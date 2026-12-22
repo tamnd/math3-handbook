@@ -49,7 +49,7 @@ def square(ax, segments, width, label):
 
 @figure("g8-rgeo-torus-line", size=(WIDE, 2.3), panels=2, alt=ALT)
 def picture(a, b):
-    square(a, A, 1.0, r"(a) $m = \frac23$")
+    square(a, A, 1.0, r"$m = \frac23$")
     a.point((0, 0), r=1.4)
-    square(b, B, 0.6, r"(b) $m = \frac{\sqrt5 - 1}{2}$")
+    square(b, B, 0.6, r"$m = \frac{\sqrt5 - 1}{2}$")
     b.point((0, 0), r=1.4)

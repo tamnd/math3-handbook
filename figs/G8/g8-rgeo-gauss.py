@@ -58,7 +58,6 @@ def picture(a, b):
         s.curve([F[k % M][0][i] for k in range(0, M + 1, 3)], bias=0.32, color="accent", width=1.1)
     s.draw()
     a.point(P0, "p", pos="above right", r=1.6)
-    a.caption = r"(a)"
     b.camera = None
     ts = np.linspace(0, 2 * math.pi, 97)[:-1]
     for k in range(16):
@@ -69,4 +68,3 @@ def picture(a, b):
     b.path([(-1.9, 0), (1.9, 0)], color="ink", width=0.8)
     b.label((1.9, 0), "y = 0", pos="above", size="footnotesize")
     b.point((0, 1), "p", pos="above right", r=1.6)
-    b.caption = r"(b)"

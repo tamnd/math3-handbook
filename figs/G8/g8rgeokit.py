@@ -73,6 +73,20 @@ def frame(S, p, first):
     return e1, np.cross(N, e1)
 
 
+def parts(cam, pts, inside, far=9.0, n=900):
+    """The curve pts on the surface of a solid, cut into pieces (seen, points). A piece is seen when the line from it
+    to the eye does not meet the solid. inside takes an array of points and says which of them are in the solid."""
+    pts, line = np.asarray(pts, float), np.linspace(0.02, far, n)[:, None] * np.asarray(cam.eye, float)
+    out = []
+    for p, q in zip(pts[:-1], pts[1:]):
+        seen = not bool(np.any(inside((p + q) / 2 + line)))
+        if out and out[-1][0] == seen:
+            out[-1][1].append(q)
+        else:
+            out.append((seen, [p, q]))
+    return out
+
+
 def fan(S, p, e1, e2, n, T, steps=300):
     """The geodesics of unit speed from p in n equal directions, each one as its points and its velocities."""
     return [geodesic(S, p, np.cos(a) * e1 + np.sin(a) * e2, T, steps) for a in 2 * np.pi * np.arange(n) / n]

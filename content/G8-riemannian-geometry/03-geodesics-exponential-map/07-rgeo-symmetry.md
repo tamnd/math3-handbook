@@ -24,7 +24,7 @@ So the geodesic stays where $f \ge |c|$. Suppose that $f(r) = |c| > 0$ at some t
 The torus of revolution with the radii $2$ and $1$ has $f(r) = 2 + \cos r$, with values from $1$ to $3$. A geodesic of unit speed from the outer equator with the angle $\psi$ to the meridian has $c = 3 \sin \psi$. For $|c| < 1$ it passes through the hole. For $1 < |c| < 3$ it stays in a band around the outer equator, as @fig:rgeo-clairaut shows.
 
 ::: figure fig:rgeo-clairaut {fig=g8-rgeo-clairaut width=1.0}
-Geodesics of unit speed on the torus of revolution with the radii $2$ and $1$, from one point of the outer equator, for $c = 0$, $0.8$, $1.5$ and $2.5$. (a) On the torus. (b) In the coordinates $\theta$ and $r$. The lines for $c = 0$ and $c = 0.8$ go around the tube. The other two turn back at $r = \pm\frac{2\pi}{3}$ and $r = \pm\frac{\pi}{3}$, where $2 + \cos r = c$.
+Geodesics of unit speed on the torus of revolution with the radii $2$ and $1$, from one point of the outer equator, for $c = 0$, $0.8$, $1.5$ and $2.5$. (a) The visible parts on the torus. (b) In the coordinates $\theta$ and $r$. The lines for $c = 0$ and $c = 0.8$ go around the tube. The other two turn back at $r = \pm\frac{2\pi}{3}$ and $r = \pm\frac{\pi}{3}$, where $2 + \cos r = c$.
 :::
 
 ## Lie groups

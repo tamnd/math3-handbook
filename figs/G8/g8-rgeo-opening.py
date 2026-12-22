@@ -63,6 +63,4 @@ def scene(ax, curve, arrows):
 @figure("g8-rgeo-opening", size=(FULL, 2.2), panels=2, view=(35, 28), alt=ALT)
 def picture(x, y):
     scene(x, P[::8], [(P[i], q) for i, q in A.items()])
-    x.caption = r"(a)"
     scene(y, [ellipse(t) for t in np.linspace(0, 2 * math.pi, 121)], B)
-    y.caption = r"(b)"

@@ -13,6 +13,7 @@ import math
 import numpy as np
 
 from g8lcckit import Scene, grid
+from g8rgeokit import parts
 from mhb.figlib import FULL, figure
 
 COLORS = {0.0: "series1", 0.8: "series2", 1.5: "series3", 2.5: "series4"}
@@ -24,6 +25,10 @@ def f(r):
 
 def torus(r, t):
     return np.array([f(r) * math.cos(t), f(r) * math.sin(t), math.sin(r)])
+
+
+def inside(p):
+    return (np.hypot(p[:, 0], p[:, 1]) - 2) ** 2 + p[:, 2] ** 2 < 1 - 1e-9
 
 
 def solve(c, stop, h=0.005):
@@ -50,10 +55,11 @@ ALT = ("On the left a torus with four curves through a point of its outer equato
        "square: a vertical line, a steep curve and two waves that turn back at the dashed heights.")
 
 
-@figure("g8-rgeo-clairaut", size=(FULL, 2.6), panels=2, ratios=(1.25, 1.0), share=False, view=(25, 38), alt=ALT)
+@figure("g8-rgeo-clairaut", size=(FULL, 2.6), panels=2, ratios=(1.25, 1.0), share=False, view=(25, 48), alt=ALT)
 def picture(a, b):
     s = Scene(a)
-    s.surface(grid(torus, -math.pi, math.pi, 0, 2 * math.pi, 24, 60), color="light", width=0.05, k=(0.35, 0.95))
+    s.surface(grid(torus, -math.pi, math.pi, 0, 2 * math.pi, 20, 48), color="light", width=0.05, k=(0.35, 0.95))
+    s.draw()
     b.camera = None
     k = math.pi
     b.path([(-k, -k), (k, -k), (k, k), (-k, k)], closed=True, color="muted", width=0.6)
@@ -63,9 +69,10 @@ def picture(a, b):
     for c, color in COLORS.items():
         q = CURVES[c]
         whole = np.vstack([-q[::-1], q[1:]])[::6]
-        s.curve([torus(r, t) for t, r in whole], bias=0.12, color=color, width=1.4)
+        for seen, piece in parts(s.cam, [torus(r, t) for t, r in whole], inside):
+            if seen:
+                a.path(piece, color=color, width=1.4)
         b.path([(t, r) for t, r in whole], color=color, width=1.2)
-    s.draw()
     a.point(torus(0, 0), r=1.6)
     b.point((0, 0), r=1.6)
     b.label((0, k), "c = 0", pos="above", color="series1", size="footnotesize")
@@ -77,7 +84,7 @@ def picture(a, b):
     b.label(CURVES[2.5][i], "2.5", pos="below", color="series4", size="footnotesize")
     for y, text in ((k, r"\pi"), (2 * k / 3, r"\frac{2\pi}{3}"), (k / 3, r"\frac{\pi}{3}"), (0, "0"), (-k, r"-\pi")):
         b.label((-k, y), text, pos="left", size="footnotesize")
-    b.label((0, -k), r"\theta", pos="below")
-    b.label((k, 0), "r", pos="right")
-    a.caption = r"(a)"
-    b.caption = r"(b)"
+    b.label((k, -k), r"\theta", pos="below")
+    for x, text in ((-k, r"-\pi"), (0, "0")):
+        b.label((x, -k), text, pos="below", size="footnotesize")
+    b.label((-k, k), "r", pos="above")

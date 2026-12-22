@@ -31,7 +31,7 @@ For $n = 1$, $\mathbb{CP}^1$ is the sphere of radius $\frac12$, and its great ci
 :::
 
 ::: figure fig:rgeo-horizontal {fig=g8-rgeo-horizontal width=1.0}
-A horizontal geodesic of $S^3$. (a) In $\mathbb{R}^3$ by stereographic projection: the horizontal great circle $\cos t \, z + \sin t \, w$ (thick) and the fibres through eight of its points. It meets each fibre at a right angle, and each fibre twice. (b) Its image on the sphere of radius $\frac12$ is a great circle, which it covers twice.
+A horizontal geodesic of $S^3$. (a) In $\mathbb{R}^3$ by stereographic projection: the horizontal great circle $\cos t \, z + \sin t \, w$ (thick, dashed where the torus hides it) and the visible parts of the fibres through eight of its points. It meets each fibre at a right angle, and each fibre twice. (b) Its image on the sphere of radius $\frac12$ is a great circle, which it covers twice.
 :::
 
 ::: check chk:rgeo-submersions

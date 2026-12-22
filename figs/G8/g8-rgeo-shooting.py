@@ -53,7 +53,7 @@ def picture(a, b):
     s = Scene(a)
     s.surface(grid(ellipsoid, 0, math.pi, 0, 2 * math.pi, 20, 40), color="light", width=0.05, k=(0.35, 0.95))
     b.camera = None
-    b.path([(0, 0.9), (2.1, 0.9), (2.1, 2.1), (0, 2.1)], closed=True, color="muted", width=0.5)
+    b.path([(0, 0.6), (2.1, 0.6), (2.1, 2.1), (0, 2.1)], closed=True, color="muted", width=0.5)
     for k in (0, 1, 2, 5):
         last = k == 5
         st = dict(color="accent" if last else "muted", width=1.6 if last else 0.8)
@@ -67,8 +67,8 @@ def picture(a, b):
     a.point(STEPS[0][0], "p", pos="above left", r=1.7)
     a.point(ellipsoid(*Q0), "q", pos="above right", r=1.7)
     b.point((0.2, 1.8), "p", pos="above", r=1.7)
-    b.point((1.7, 1.1), "q", pos="below", r=1.7)
-    b.label((1.05, 0.9), r"\theta", pos="below")
-    b.label((0, 1.5), r"\varphi", pos="left")
-    a.caption = r"(a)"
-    b.caption = r"(b)"
+    b.point((1.7, 1.1), "q", pos="above right", r=1.7)
+    b.arrow((0.75, 0.53), (1.35, 0.53), color="muted", width=0.6)
+    b.label((1.05, 0.53), r"\theta", pos="below")
+    b.arrow((-0.07, 1.65), (-0.07, 1.05), color="muted", width=0.6)
+    b.label((-0.07, 1.35), r"\varphi", pos="left")

@@ -55,5 +55,5 @@ def picture(a, b):
         b.path([p[:2] for p in RAYS[8 * k][::8]], color="accent", width=0.7)
     a.point((0, 0), r=1.5)
     b.point(P0[:2], r=1.5)
-    a.caption = r"(a) $T_pM$"
-    b.caption = r"(b) $M$"
+    a.caption = r"$T_pM$"
+    b.caption = r"$M$"

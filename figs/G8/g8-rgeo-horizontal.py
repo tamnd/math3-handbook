@@ -14,6 +14,7 @@ import math
 import numpy as np
 
 from g8lcckit import Scene, grid, sphere
+from g8rgeokit import parts
 from mhb.figlib import FULL, figure
 
 Q = math.sqrt(2)
@@ -25,6 +26,14 @@ def st(s, t):
 
 def torus(u, v):
     return np.array([(Q + math.cos(u)) * math.cos(v), (Q + math.cos(u)) * math.sin(v), math.sin(u)])
+
+
+def in_torus(p):
+    return (np.hypot(p[:, 0], p[:, 1]) - Q) ** 2 + p[:, 2] ** 2 < 1 - 1e-9
+
+
+def in_ball(p):
+    return np.sum(p * p, axis=1) < 0.25 - 1e-9
 
 
 def base(t):
@@ -44,24 +53,34 @@ ALT = ("On the left a pale torus in space with a thick circle and eight thin cir
        "on it.")
 
 
-@figure("g8-rgeo-horizontal", size=(FULL, 2.6), panels=2, ratios=(1.4, 1.0), share=False, view=(20, 48), alt=ALT)
+def thick(ax, cam, pts, inside):
+    """The thick circle, dashed where the surface hides it."""
+    for seen, piece in parts(cam, pts, inside):
+        ax.path(piece, color="accent", width=2.0 if seen else 0.9, dash="solid" if seen else "dashed")
+
+
+@figure("g8-rgeo-horizontal", size=(FULL, 2.6), panels=2, ratios=(1.4, 1.0), share=False, view=(20, 62), alt=ALT)
 def picture(a, b):
-    s = Scene(a)
-    s.surface(grid(torus, 0, 2 * math.pi, 0, 2 * math.pi, 24, 48), color="light", width=0.03, k=(0.35, 0.9),
-              opacity=0.45)
     ts = np.linspace(0, 2 * math.pi, 121)
+    s = Scene(a)
+    s.surface(grid(torus, 0, 2 * math.pi, 0, 2 * math.pi, 20, 40), color="light", width=0.03, k=(0.35, 0.95))
+    s.draw()
     for k in range(8):
-        s.curve([st(u, math.pi * k / 8) for u in ts], bias=0.02, color="muted", width=0.8)
-    s.curve([st(0, u) for u in ts], bias=0.05, color="accent", width=2.0)
+        for seen, piece in parts(s.cam, [st(u, math.pi * k / 8) for u in ts], in_torus):
+            if seen:
+                a.path(piece, color="muted", width=0.9)
+    thick(a, s.cam, [st(0, u) for u in ts], in_torus)
     for k in range(16):
-        s.dot(st(0, math.pi * k / 8), r=0.045)
-    s.draw()
-    a.caption = r"(a) $S^3$"
+        p = st(0, math.pi * k / 8)
+        if parts(s.cam, [p, p], in_torus)[0][0]:
+            a.point(p, r=1.5)
+    a.caption = r"$S^3$"
     s = Scene(b)
-    s.surface(0.5 * grid(sphere, 0, math.pi, 0, 2 * math.pi, 18, 36), color="light", width=0.03, k=(0.35, 0.9),
-              opacity=0.6)
-    s.curve([base(u / 2) for u in ts], bias=0.02, color="accent", width=2.0)
-    for k in range(8):
-        s.dot(base(math.pi * k / 8), r=0.017)
+    s.surface(0.5 * grid(sphere, 0, math.pi, 0, 2 * math.pi, 18, 36), color="light", width=0.03, k=(0.35, 0.95))
     s.draw()
-    b.caption = r"(b) $\mathbb{CP}^1$"
+    thick(b, s.cam, [base(u / 2) for u in ts], in_ball)
+    for k in range(8):
+        p = base(math.pi * k / 8)
+        if parts(s.cam, [p, p], in_ball)[0][0]:
+            b.point(p, r=1.5)
+    b.caption = r"$\mathbb{CP}^1$"

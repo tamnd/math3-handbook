@@ -52,7 +52,6 @@ def picture(a, b):
         s.curve([exp(p, e1, e2, (t, x)) for t in ts], bias=0.3, **st)
     s.draw()
     a.point(p, "p", pos="above right", r=1.6)
-    a.caption = r"(a)"
     b.camera = None
     for x in LINES:
         main = abs(x) < 1e-9
@@ -70,4 +69,3 @@ def picture(a, b):
             b.point((x, y), r=1.1)
     b.label((1.6, 0), "x^1", pos="right")
     b.label((0, 1.52), "x^2", pos="above")
-    b.caption = r"(b)"

@@ -4,8 +4,8 @@ Two balls on the unit sphere with the centre p. (a) The radius is 60 degrees. Th
 p, with the angle 130 degrees at p. (b) The radius is 120 degrees, seen from the side opposite to p. The two points
 are at 105 degrees from p, with the angle 150 degrees at p. The dashed curve has the distance 105 degrees from p.
 
-The program checks: in (a) the distance from p is less than 60 degrees on the shortest geodesic. In (b) it is 135.98
-degrees at its middle point. The geodesic has the length 2.407 and the dashed curve 2.529.
+The program checks: in (a) the distance from p is less than 60 degrees on the shortest geodesic. In (b) it is 135.99
+degrees at its middle point. The geodesic has the length 2.405 and the dashed curve 2.529.
 """
 
 import math
@@ -33,7 +33,7 @@ A = [at(I[2], I[0], I[1], R(45), t) for t in (0, R(130))]
 B = [at(I[2], I[0], I[1], R(105), t) for t in (0, R(150))]
 assert min(q[2] for q in shortest(*A)) > math.cos(R(60))
 assert round(math.degrees(math.acos(shortest(*B)[30][2])), 1) == 136.0
-assert round(math.acos(B[0] @ B[1]), 3) == 2.407 and round(math.sin(R(105)) * R(150), 3) == 2.529
+assert round(math.acos(B[0] @ B[1]), 3) == 2.405 and round(math.sin(R(105)) * R(150), 3) == 2.529
 ALT = ("Two spheres. On the left a cap around p is coloured, and the arc between two of its points stays in the cap. "
        "On the right the coloured region is a ring around a white cap. The arc between two points of the ring passes "
        "through the white cap, and a dashed curve joins them in the ring.")
@@ -42,7 +42,7 @@ ALT = ("Two spheres. On the left a cap around p is coloured, and the arc between
 def scene(ax, sign, rho, d, t0, t1):
     s = Scene(ax)
     c = s.cam
-    p = sign * c.eye + 0.3 * c.up
+    p = sign * (c.eye + 0.3 * c.up)
     p = p / np.linalg.norm(p)
     e2 = c.up - (c.up @ p) * p
     e2 = e2 / np.linalg.norm(e2)
@@ -64,6 +64,6 @@ def scene(ax, sign, rho, d, t0, t1):
 @figure("g8-rgeo-convex", size=(FULL, 2.4), panels=2, view=(30, 20), alt=ALT)
 def picture(a, b):
     scene(a, 1, 60, 45, -155, -25)
-    a.caption = r"(a) $\rho = 60^\circ$"
+    a.caption = r"$\rho = 60^\circ$"
     scene(b, -1, 120, 105, -165, -15)
-    b.caption = r"(b) $\rho = 120^\circ$"
+    b.caption = r"$\rho = 120^\circ$"
