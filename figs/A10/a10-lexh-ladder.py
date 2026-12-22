@@ -1,6 +1,6 @@
 """A10, Chapter 2, fig:lexh-ladder. The long exact sequence as a spiral.
 
-The curve is (R cos t, r sin t + h t / (2 pi)). In each turn the groups of A, B and C stand at t = 210, 270 and 330
+The curve is (R cos t, r sin t + h t / (2 pi)). In each turn the groups of A, B and C stand at t = 218, 270 and 322
 degrees in front, and the connecting morphism goes behind to the next turn. The program checks that the front of a
 turn stays above the back of the turn before.
 """
@@ -9,7 +9,7 @@ from math import cos, radians, sin
 
 from mhb.figlib import FULL, figure
 
-R, r, h = 1.9, 0.12, 1.0
+R, r, h = 1.9, 0.14, 1.0
 
 
 def at(t):
@@ -37,13 +37,13 @@ def ladder(c):
     names = ("i-1", "i", "i+1")
     for k, d in enumerate(names):
         T = 360 * k
-        piece(c, T + 219, T + 256, width=0.9)
-        piece(c, T + 284, T + 321, width=0.9)
-        for t, X in ((210, "A"), (270, "B"), (330, "C")):
+        piece(c, T + 232, T + 258, width=0.9)
+        piece(c, T + 282, T + 308, width=0.9)
+        for t, X in ((218, "A"), (270, "B"), (322, "C")):
             c.label(at(T + t), f"H^{{{d}}}({X})", pos="center")
         if k < 2:
-            piece(c, T + 342, T + 558, color="accent", width=0.9)
+            piece(c, T + 337, T + 563, color="accent", width=0.9)
             x, y = at(T + 450)
             c.label((x, y), r"\delta", pos="center", color="accent", halo=True)
-    piece(c, 90, 198, color="muted", width=0.7, dash="dashed")
-    piece(c, 1062, 1170, color="muted", width=0.7, dash="dashed")
+    piece(c, 90, 203, color="muted", width=0.7, dash="dashed")
+    piece(c, 1057, 1170, color="muted", width=0.7, dash="dashed")

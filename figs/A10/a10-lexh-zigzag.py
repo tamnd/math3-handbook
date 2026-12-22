@@ -33,7 +33,7 @@ def zigzag(c):
         c.arrow((k * DX, DY - 0.2), (k * DX, 0.2), color="muted", width=0.5, label="d" if k != 1 else None,
                 pos="right" if k == 2 else "left", at=0.5)
     s = 0.24                             # the path runs inside the grid, beside the grey arrows
-    P = {"c": (2 * DX - 0.12, DY - s), "b": (DX + s, DY - s), "db": (DX + s, s), "a": (0.12, s)}
+    P = {"c": (2 * DX - 0.12, DY - s), "b": (DX + s, DY - s), "db": (DX + s, 0.36), "a": (0.14, 0.36)}
     c.arrow((P["c"][0] - 0.12, P["c"][1]), (P["b"][0] + 0.16, P["b"][1]), color="accent", width=1.1)
     c.arrow((P["b"][0], P["b"][1] - 0.14), (P["db"][0], P["db"][1] + 0.14), color="accent", width=1.1)
     c.arrow((P["db"][0] - 0.2, P["db"][1]), (P["a"][0] + 0.12, P["a"][1]), color="accent", width=1.1)

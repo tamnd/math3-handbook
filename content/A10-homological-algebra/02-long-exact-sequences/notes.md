@@ -18,7 +18,7 @@ In Mathlib [@mathlib2026] the long exact sequence is `CategoryTheory.ShortComple
 
 Kashiwara and Schapira [@kashiwaraschapira2006, Chapter 11] treat the cone in an additive category, as we do. The signs are not the same everywhere.
 
-- Mathlib has the cone of @def:lexh-cone. But the third morphism of its cone triangle is $-\pi$. So for it the comparison with $\delta$ in @prop:lexh-triangle-sign has no sign, and the connecting morphism of @eq:lexh-cone-ses is minus the third morphism on cohomology. By @exr:lexh-negative its triangles turn by the same rule.
+- Mathlib has the cone of @def:lexh-cone. But the third morphism of its cone triangle is $-\pi$. So for it the comparison with $\delta$ in @prop:lexh-triangle-sign has no sign. By @exr:lexh-negative its triangles turn by the same rule.
 - Weibel [@weibel1994, Section 1.5] writes $d(a, b) = (-da,\ db - fa)$, with the opposite sign of $f$. The isomorphism $(a, b) \mapsto (-a, b)$ leads from one cone to the other. His shift goes the other way, so his $A[-1]$ is $A[1]$ of this book.
 
 Before you copy a statement on triangles, compare the third morphism on a small example such as @ex:lexh-sign.
