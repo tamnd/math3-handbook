@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.96pt" height="154.24pt" viewBox="0 0 336.96 154.24">
 <!-- figure n8-fpde-schrodinger from figs/N8/n8-fpde-schrodinger.py, function schrodinger; fig:fpde-schrodinger -->
-<metadata id="m3-figure">{"name": "n8-fpde-schrodinger", "source": "figs/N8/n8-fpde-schrodinger.py", "function": "schrodinger", "labels": ["fig:fpde-schrodinger"], "sha256": "455de1d836299fb8dbef96fb7d341fc6b224e1e1c39c964baba20b85a450bfa9", "alt": "For x from -2 to 7, three bumps. At t = 0 the bump has the height 1 and the center 0, and a dashed oscillating curve, the real part of the function, lies under its square root. At t = 0.1 the bump has the height 0.623 and the center 1.257. At t = 0.25 it is broad, with the height 0.303 and the center 3.142."}</metadata>
+<metadata id="m3-figure">{"name": "n8-fpde-schrodinger", "source": "figs/N8/n8-fpde-schrodinger.py", "function": "schrodinger", "labels": ["fig:fpde-schrodinger"], "sha256": "a9777bddca419a518b71f795804ded0ef51269382969c074420ef9b9c54e51ca", "alt": "For x from -2 to 7, three bumps. At t = 0 the bump has the height 1 and the center 0, and a dashed oscillating curve, the real part of the function, stays between plus and minus the square root of the bump. At t = 0.1 the bump has the height 0.623 and the center 1.257. At t = 0.25 it is broad, with the height 0.303 and the center 3.142."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

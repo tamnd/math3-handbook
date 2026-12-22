@@ -35,8 +35,9 @@ for t, mid, top, _ in TS:
         assert abs(abs(by_transform(x, t)) ** 2 - d(x)) < 1e-9
 
 ALT = ("For x from -2 to 7, three bumps. At t = 0 the bump has the height 1 and the center 0, and a dashed "
-       "oscillating curve, the real part of the function, lies under its square root. At t = 0.1 the bump has the "
-       "height 0.623 and the center 1.257. At t = 0.25 it is broad, with the height 0.303 and the center 3.142.")
+       "oscillating curve, the real part of the function, stays between plus and minus the square root of the bump. "
+       "At t = 0.1 the bump has the height 0.623 and the center 1.257. At t = 0.25 it is broad, with the height "
+       "0.303 and the center 3.142.")
 
 
 @figure("n8-fpde-schrodinger", size=(FULL * 0.9, 2.2), aspect="auto", alt=ALT)

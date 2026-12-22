@@ -2,9 +2,9 @@
 title: The free Schrödinger equation
 ---
 
-In quantum mechanics a particle at the time $t$ is described by a complex function $u(\cdot, t)$ with $\int |u|^2 = 1$, and $|u(x, t)|^2$ is the density of the probability to find it at $x$. Without forces, and in suitable units, it obeys the **free Schrödinger equation**
+In quantum mechanics a particle at the time $t$ is described by a complex function $u(\cdot, t)$. Up to a constant factor, $|u(x, t)|^2$ is the density of the probability to find it at $x$. Without forces, and in suitable units, it obeys the **free Schrödinger equation**
 $$ i u_t + \Delta u = 0 . $$ {#eq:fpde-schrodinger}
-By the table of Section 12.1 the multiplier is $h_t(\xi) = e^{-4\pi^2 i t |\xi|^2}$. It is the factor of the heat equation at the imaginary time $it$. Now $|h_t| = 1$, and $t$ may be negative.
+By the table of @sec:fpde-examples the multiplier is $h_t(\xi) = e^{-4\pi^2 i t |\xi|^2}$. It is the factor of the heat equation at the imaginary time $it$. Now $|h_t| = 1$, and $t$ may be negative.
 
 ::: theorem thm:fpde-schrodinger (The free Schrödinger equation)
 Let $f \in \mathcal{S}'(\mathbb{R}^n)$.
@@ -38,7 +38,7 @@ and $|u(x, t)| \le (4\pi|t|)^{-n/2} \, \lVert f \rVert_1$ for all $x$.
 ::: proof
 The plan is to find the transform of $g_z$ for complex $z$, and to let $z = \varepsilon + it$ tend to $it$.
 
-For $z > 0$ we have $\hat g_z(\xi) = e^{-4\pi^2 z|\xi|^2}$ by @eq:fpde-heat-kernel. For fixed $\xi$ both sides are holomorphic in $z$ for $\operatorname{Re} z > 0$, so they agree there (@thm:cif-identity).
+For $z > 0$ we have $\hat g_z(\xi) = e^{-4\pi^2 z|\xi|^2}$ by @eq:fpde-heat-kernel. For fixed $\xi$ both sides are holomorphic in $z$ for $\operatorname{Re} z > 0$, the left one by differentiation under the integral. So they agree there (@thm:cif-identity).
 
 Let $z = \varepsilon + it$ with $\varepsilon > 0$. The function $g_z * f$ has the transform $e^{-4\pi^2 (\varepsilon + it)|\xi|^2} \hat f(\xi)$. As $\varepsilon \to 0$ this tends to $h_t \hat f$ at each $\xi$, and it is at most $\lVert f \rVert_1$ in size. So it tends to $h_t \hat f$ in $\mathcal{S}'(\mathbb{R}^n)$ by dominated convergence, and $g_z * f \to u(t)$ in $\mathcal{S}'(\mathbb{R}^n)$.
 

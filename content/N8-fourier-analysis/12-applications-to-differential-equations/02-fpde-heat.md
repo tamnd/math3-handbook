@@ -17,7 +17,7 @@ $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad 
 :::
 
 ::: proof
-The integral is $\hat K_t(0) = 1$. In part 2 the substitution $x = \sqrt t \, z$ gives $\int_{|z| \ge \delta/\sqrt t} K_1(z) \, dz$, the tail of an integrable function. For part 3, both sides have the transform $e^{-4\pi^2 (s + t) |\xi|^2}$ by @thm:ftr-convolution, and @cor:ftr-injective applies. For part 4, $\partial_j^2 K_t = \big( \frac{x_j^2}{4t^2} - \frac{1}{2t} \big) K_t$, and the sum over $j$ is $\big( \frac{|x|^2}{4t^2} - \frac{n}{2t} \big) K_t = \partial_t K_t$.
+The integral is $\hat K_t(0) = 1$. In part 2 the substitution $x = \sqrt t \, z$ gives $\int_{|z| \ge \delta/\sqrt t} K_1(z) \, dz$, the tail of an integrable function. For part 3, both sides have the transform $e^{-4\pi^2 (s + t) |\xi|^2}$ by @thm:ftr-convolution, and both sides are continuous, so @cor:ftr-injective gives equality everywhere. For part 4, $\partial_j^2 K_t = \big( \frac{x_j^2}{4t^2} - \frac{1}{2t} \big) K_t$, and the sum over $j$ is $\big( \frac{|x|^2}{4t^2} - \frac{n}{2t} \big) K_t = \partial_t K_t$.
 :::
 
 @fig:fpde-heat shows the kernel on the line. The width grows like $\sqrt t$.
@@ -59,7 +59,7 @@ The plan is to move all derivatives in part 1 to the kernel, to prove part 2 on 
 
 Part 1. Let $k(x, t; y) = K_t(x - y)$. Each derivative of $k$ in $x$, $t$ and $y$ is a polynomial in $x - y$ and powers of $\frac1t$, times $k$. So for $(x, t)$ in a compact set $M \subset \mathbb{R}^n \times (0, \infty)$ it is at most $C_m (1 + |y|)^{-m}$, for every $m$. By Taylor's formula the difference quotients of $k$ in $x_j$ and in $t$ tend to the derivatives in $\mathcal{S}(\mathbb{R}^n)$, as functions of $y$. The functional $f$ is continuous on $\mathcal{S}(\mathbb{R}^n)$. So $u(x, t) = f(k(x, t; \cdot))$ has the partial derivatives $f(\partial_{x_j} k)$ and $f(\partial_t k)$. The same step applies to these, so $u$ has derivatives of all orders. In particular $u_t - \Delta u = f(\partial_t k - \Delta_x k) = 0$. The transform is part 3 of @prop:tdis-rules.
 
-Part 2. Let $g_t(\xi) = e^{-4\pi^2 t |\xi|^2}$ and $\psi \in \mathcal{S}(\mathbb{R}^n)$. We claim that $g_t \psi \to \psi$ in $\mathcal{S}(\mathbb{R}^n)$. For $0 < t \le 1$ we have $|g_t - 1| \le 4\pi^2 t |\xi|^2$. Each derivative of $g_t$ of order at least $1$ is $t \, g_t$ times a polynomial in $t$ and $\xi$. So all derivatives of $g_t - 1$ are at most $t$ times a power of $1 + |\xi|$, up to a constant, and Leibniz's rule gives the claim. For $f \in \mathcal{S}(\mathbb{R}^n)$ it gives $\hat u(\cdot, t) = g_t \hat f \to \hat f$ in $\mathcal{S}(\mathbb{R}^n)$, and the inverse transform is continuous there (@thm:ftr-schwartz-invariant). For $f \in \mathcal{S}'(\mathbb{R}^n)$ it gives $(g_t \hat f)(\psi) = \hat f(g_t \psi) \to \hat f(\psi)$, and @thm:tdis-isomorphism applies.
+Part 2. Let $\psi \in \mathcal{S}(\mathbb{R}^n)$. We claim that $\hat K_t \psi \to \psi$ in $\mathcal{S}(\mathbb{R}^n)$. For $0 < t \le 1$ we have $|\hat K_t(\xi) - 1| \le 4\pi^2 t |\xi|^2$. Each derivative of $\hat K_t$ of order at least $1$ is $t \, \hat K_t$ times a polynomial in $t$ and $\xi$. So all derivatives of $\hat K_t - 1$ are at most $t$ times a power of $1 + |\xi|$, up to a constant, and Leibniz's rule gives the claim. For $f \in \mathcal{S}(\mathbb{R}^n)$ it gives $\hat u(\cdot, t) = \hat K_t \hat f \to \hat f$ in $\mathcal{S}(\mathbb{R}^n)$, and the inverse transform is continuous there (part 1 of @thm:ftr-inversion). For $f \in \mathcal{S}'(\mathbb{R}^n)$ it gives $(\hat K_t \hat f)(\psi) = \hat f(\hat K_t \psi) \to \hat f(\psi)$, and @thm:tdis-isomorphism applies.
 
 Parts 3 and 4 are @lem:fpde-means with $K = K_1$ and $\varepsilon = \sqrt t$. A change of $f$ on a null set does not change $K_t * f$, so $\sup |f|$ can be replaced by $\lVert f \rVert_\infty$.
 :::
@@ -97,14 +97,16 @@ Then $u(\cdot, t) = K_t * f$ for $0 < t \le T$, where $f = u(\cdot, 0)$.
 :::
 
 ::: proof
+The plan is to pass to the transforms, and to test them with a solution that runs backwards.
+
 Let $u(t)$ be the tempered distribution $\psi \mapsto \int u(x, t) \psi(x) \, dx$. By @eq:fpde-growth these form a bounded family on $[0, T]$, and $t \mapsto u(t)(\psi)$ is continuous by dominated convergence.
 
 First let $\psi \in C_c^\infty(\mathbb{R}^n)$. For $0 < t < T$ we differentiate under the integral and integrate by parts: $\frac{d}{dt} u(t)(\psi) = \int \Delta u \, \psi \, dx = u(t)(\Delta \psi)$. So $u(t)(\psi) = u(0)(\psi) + \int_0^t u(s)(\Delta \psi) \, ds$ for $0 \le t \le T$. Both sides are bounded by a constant times some $q_m(\psi)$, and $C_c^\infty(\mathbb{R}^n)$ is dense in $\mathcal{S}(\mathbb{R}^n)$ (@lem:tdis-dense). Hence the formula holds for all $\psi \in \mathcal{S}(\mathbb{R}^n)$, and so does the formula for the derivative. For the transforms it says that $\hat u'(t) = -4\pi^2 |\xi|^2 \, \hat u(t)$.
 
-Now let $\chi \in C_c^\infty(\mathbb{R}^n)$ and $\varphi_t = e^{4\pi^2 t |\xi|^2} \chi$. The factor grows fast, but $\chi$ has compact support, so $\varphi_t \in C_c^\infty(\mathbb{R}^n)$ and $\varphi_t' = 4\pi^2 |\xi|^2 \varphi_t$. By @lem:fpde-product the derivative of $\hat u(t)(\varphi_t)$ on $(0, T)$ is $\hat u(t)(-4\pi^2 |\xi|^2 \varphi_t + \varphi_t') = 0$. This function is continuous on $[0, T]$, so $\hat u(t)(\varphi_t) = \hat f(\chi)$. For given $t$, every $\theta \in C_c^\infty(\mathbb{R}^n)$ is $\varphi_t$ for the choice $\chi = e^{-4\pi^2 t |\xi|^2} \theta$. So $\hat u(t) = e^{-4\pi^2 t |\xi|^2} \hat f$ on $C_c^\infty(\mathbb{R}^n)$, and by density on $\mathcal{S}(\mathbb{R}^n)$.
+Now let $\chi \in C_c^\infty(\mathbb{R}^n)$ and $\varphi_t = e^{4\pi^2 t |\xi|^2} \chi$. The factor grows fast, but $\chi$ has compact support, so $\varphi_t \in C_c^\infty(\mathbb{R}^n)$ and $\varphi_t' = 4\pi^2 |\xi|^2 \varphi_t$. By @lem:fpde-product the derivative of $\hat u(t)(\varphi_t)$ on $(0, T)$ is $\hat u(t)(-4\pi^2 |\xi|^2 \varphi_t + \varphi_t') = 0$. This function is also continuous at $0$ and $T$: in $\hat u(t)(\varphi_t - \varphi_s) + (\hat u(t) - \hat u(s))(\varphi_s)$ both terms tend to $0$ as $t \to s$, since the family is bounded. So $\hat u(t)(\varphi_t) = \hat f(\chi)$. For given $t$, every $\theta \in C_c^\infty(\mathbb{R}^n)$ is $\varphi_t$ for the choice $\chi = e^{-4\pi^2 t |\xi|^2} \theta$. So $\hat u(t) = e^{-4\pi^2 t |\xi|^2} \hat f$ on $C_c^\infty(\mathbb{R}^n)$, and by density on $\mathcal{S}(\mathbb{R}^n)$. Hence $u(\cdot, t) = K_t * f$ as distributions. Both are continuous functions, so they are equal everywhere.
 :::
 
-Without a bound such as @eq:fpde-growth, uniqueness fails. Tychonoff found a function $u$ on $\mathbb{R} \times \mathbb{R}$ with derivatives of all orders such that $u_t = u_{xx}$, $u = 0$ for $t \le 0$, and $u \ne 0$ at some points with $t > 0$ [@tychonoff1935b]. By the proposition it grows faster than every polynomial. We state this without proof; @exr:fpde-tychonoff leads to one, and N9 gives the proof in full. The same paper shows that the bound $C e^{a|x|^2}$ still gives uniqueness.
+Without a bound such as @eq:fpde-growth, uniqueness fails. Tychonoff found a function $u$ on $\mathbb{R} \times \mathbb{R}$ with derivatives of all orders such that $u_t = u_{xx}$, $u = 0$ for $t \le 0$, and $u \ne 0$ at some points with $t > 0$ [@tychonoff1935b]. By the proposition it satisfies no bound of the form @eq:fpde-growth. We state this without proof; @exr:fpde-tychonoff leads to one, and N9 gives the proof in full. The same paper shows that on the line a bound $|u(x, t)| \le C e^{a x^2}$ for $0 \le t \le T$, with any $a$ and $T$, still gives uniqueness.
 
 ## The program
 
@@ -126,7 +128,7 @@ for k := range c {
 u := Backward(c)
 ```
 
-The program solves the equation for the periodic function $\sum_m f(x + mL)$. So its error is the heat that comes in from the copies next door. @exr:fpde-heat-compute measures it.
+The program solves the equation for the function of period $L$ that equals $f$ on the interval. If $f$ is close to $0$ outside the interval, this is nearly $\sum_m f(x + mL)$, and the error is the heat that comes in from the neighbouring copies of $f$. @exr:fpde-heat-compute measures it.
 
 ::: check chk:fpde-heat
 1. Let $f = K_1$. Find $K_t * f$ without an integral.

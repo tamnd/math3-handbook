@@ -45,10 +45,10 @@ This is @eq:fpde-dalembert. The function of @thm:fpde-wave is a $C^2$ solution t
 The multipliers say the same: $C_t(\xi) = \frac12 (e^{2\pi i t \xi} + e^{-2\pi i t \xi})$ is half the sum of two translations, and $S_t$ is the transform of $\frac12 \mathbf{1}_{[-t, t]}$ for $t > 0$. @fig:fpde-wave shows the two terms.
 
 ::: figure fig:fpde-wave {fig=n8-fpde-wave width=0.95}
-The two parts of d'Alembert's formula at $t = 0$ (thin), $1$ and $2.5$. Left: $f = e^{-\pi x^2}$, $g = 0$. The bump splits into two of half the height. Right: $f = 0$, $g = e^{-\pi x^2}$. The solution rises to $\frac12$ and stays there between the two fronts.
+The two parts of d'Alembert's formula at $t = 0$ (thin), $1$ and $2.5$. Left: $f = e^{-\pi x^2}$, $g = 0$. The bump splits into two of half the height. Right: $f = 0$, $g = e^{-\pi x^2}$. The solution rises to nearly $\frac12$ and stays there between the two fronts.
 :::
 
-The value $u(x, t)$ depends only on the data in $[x - t, x + t]$. So a signal travels at most at the speed $1$. The wave equation does not smooth: if $g = 0$ and $f$ has one corner, then $u$ has two corners at each time $t \ne 0$.
+For $t > 0$ the value $u(x, t)$ depends only on the data in $[x - t, x + t]$. So a signal travels at most at the speed $1$. The wave equation does not smooth: if $g = 0$ and $f$ has one corner, then $u$ has two corners at each time $t \ne 0$.
 
 ## Energy
 
@@ -76,7 +76,7 @@ Let $f$ and $g$ vanish outside the ball of radius $r$ about $0$. The sphere of r
 Waves in $\mathbb{R}^3$ from data in the ball of radius $r = \frac12$, on the slice $x_2 = x_3 = 0$. The solution can be nonzero only in the shaded set $t - r \le |x| \le t + r$. The dashed lines are $|x| = t$. A listener at $x_1 = 2$ hears the wave from $t = 1.5$ to $t = 2.5$.
 :::
 
-The front is not sharp in every dimension. For $n = 1$ the velocity term of @eq:fpde-dalembert leaves the value $\frac12 \int g$ behind the front, as on the right of @fig:fpde-wave. For $n = 2$ the solution uses the data in the whole disc $|y - x| \le t$, and a wave on a membrane leaves a tail. In every dimension the speed is at most $1$. We state this for $n \ge 2$, and N9 proves it from the energy in a cone.
+The front is not sharp in every dimension. For $n = 1$ the velocity term of @eq:fpde-dalembert leaves the value $\frac12 \int g$ behind the front, as on the right of @fig:fpde-wave. For $n = 2$ the solution uses the data in the whole disc $|y - x| \le t$, and a wave on a membrane leaves a tail. In every dimension the speed is at most $1$. We only state these facts for $n \ge 2$, and N9 proves them.
 
 ::: algorithm alg:fpde-wave (The wave equation by two factors)
 1. input: samples $f_j$ and $g_j$ on $[-\frac L2, \frac L2)$ as in @alg:fpde-heat, and a time $t$
@@ -98,7 +98,7 @@ for k := range c {
 u := Backward(c)
 ```
 
-The answer is right as long as no wave from a copy next door has arrived. One step reaches any time $t$.
+The answer is right as long as no wave from a neighbouring copy has arrived. One step reaches any time $t$.
 
 ::: check chk:fpde-wave
 1. Let $n = 1$, $f = 0$, and let $g$ be the indicator of $[-1, 1]$. Find $u(0, t)$ for $t > 0$.

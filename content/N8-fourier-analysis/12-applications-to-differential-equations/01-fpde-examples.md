@@ -15,7 +15,7 @@ Let $u(x, t)$ depend on $x \in \mathbb{R}^n$ and on a time $t$. We take the tran
 | Laplace, $u_{xx} + u_{yy} = 0$ | $\hat u_{yy} = 4\pi^2 \xi^2 \hat u$ | $e^{-2\pi y \lvert\xi\rvert}$ |
 | Schrödinger, $i u_t + \Delta u = 0$ | $\hat u_t = -4\pi^2 i \lvert\xi\rvert^2 \hat u$ | $e^{-4\pi^2 i t \lvert\xi\rvert^2}$ |
 
-In each row $f$ is the function $u$ at $t = 0$, or at $y = 0$. The equation for waves is of second order in $t$, so it also needs the initial velocity $u_t = g$ at $t = 0$. The table shows the solution for $g = 0$. Laplace's equation has two solutions at each $\xi \ne 0$. The other one, $e^{2\pi y |\xi|}$, grows faster than any power of $|\xi|$, and we drop it. Section 12.4 says which condition on $u$ allows this.
+In each row $f$ is the function $u$ at $t = 0$, or at $y = 0$. The equation for waves is of second order in $t$, so it also needs the initial velocity $u_t = g$ at $t = 0$. The table shows the solution for $g = 0$. Laplace's equation has two solutions at each $\xi \ne 0$. The other one, $e^{2\pi y |\xi|}$, grows faster than any power of $|\xi|$, and we drop it. @sec:fpde-half-plane says which condition on $u$ allows this.
 
 ::: example ex:fpde-transport (Pure transport)
 Let $c \in \mathbb{R}$, and let $u_t + c \, u_x = 0$ on the line with $u(x, 0) = f(x)$. At the frequency $\xi$ this is $\hat u_t = -2\pi i c \xi \, \hat u$, so $\hat u(\xi, t) = e^{-2\pi i c t \xi} \hat f(\xi)$. By the rule for translations (@prop:tdis-rules) this is the transform of $u(x, t) = f(x - ct)$. The graph of $f$ moves with the speed $c$ and keeps its shape.

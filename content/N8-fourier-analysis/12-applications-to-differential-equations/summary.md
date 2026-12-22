@@ -16,9 +16,9 @@ title: Summary
 | $K_t$ | the heat kernel on the whole space | @sec:fpde-heat |
 | $C_t$ | the factor of the position in the wave equation | @sec:fpde-wave |
 | $S_t$ | the factor of the velocity in the wave equation | @sec:fpde-wave |
-| $E(t)$ | the energy of a wave at the time t | @sec:fpde-wave |
+| $E(t)$ | the energy of a wave at the time $t$ | @sec:fpde-wave |
 | $P_y$ | the Poisson kernel for the half-plane | @sec:fpde-half-plane |
 | $\tilde P_y$ | the conjugate kernel for the half-plane | @sec:fpde-half-plane |
-| $T_m$ | the operator with the multiplier m | @sec:fpde-multipliers |
+| $T_m$ | the operator with the multiplier $m$ | @sec:fpde-multipliers |
 | $h_t$ | the multiplier of the free Schrödinger equation | @sec:fpde-schrodinger |
-| $g_z$ | the heat kernel at a complex time z | @sec:fpde-schrodinger |
+| $g_z$ | the heat kernel at a complex time $z$ | @sec:fpde-schrodinger |

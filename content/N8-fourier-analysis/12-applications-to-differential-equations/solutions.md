@@ -154,7 +154,7 @@ For $t \le 0$ all terms are $0$. For $t > 0$ we have $u(0, t) = g(t) = e^{-1/t^2
 ::: solution exr:fpde-heat-compute
 The exact solution at $t = 1$ is $u(x) = w^{-1/2} e^{-\pi x^2/w}$ with $w = 1 + 4\pi$. The largest errors are $6.7 \cdot 10^{-3}$ for $L = 8$, $9.9 \cdot 10^{-8}$ for $L = 16$, and about $10^{-15}$ for $L = 24$, the size of the rounding errors.
 
-The program finds the solution for the periodic data $\sum_m f(x + mL)$, which is $\sum_m u(x + mL)$. So the error at $x$ is the sum over $m \ne 0$. It is largest at the end $x = -\frac L2$, where the copy next door adds $u(\frac L2)$. For $L = 8$ this is $w^{-1/2} e^{-16\pi/w} = 6.7 \cdot 10^{-3}$, and for $L = 16$ it is $w^{-1/2} e^{-64\pi/w} = 9.9 \cdot 10^{-8}$. More samples with the same $L$ do not help.
+The program finds the solution whose data have the period $L$ and equal $f$ on the interval. Here $f$ is at most $e^{-16\pi} < 10^{-21}$ outside, so these data are $\sum_m f(x + mL)$ up to rounding, and the solution is $\sum_m u(x + mL)$. So the error at $x$ is the sum over $m \ne 0$. It is largest at the end $x = -\frac L2$, where the neighbouring copy adds $u(\frac L2)$. For $L = 8$ this is $w^{-1/2} e^{-16\pi/w} = 6.7 \cdot 10^{-3}$, and for $L = 16$ it is $w^{-1/2} e^{-64\pi/w} = 9.9 \cdot 10^{-8}$. More samples with the same $L$ do not help.
 :::
 
 ::: solution exr:fpde-lean
