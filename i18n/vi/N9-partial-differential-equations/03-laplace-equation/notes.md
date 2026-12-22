@@ -16,7 +16,7 @@ Eberhard Hopf tìm ra nguyên lý cực đại mạnh cho các phương trình c
 
 ## Đi tiếp từ đây
 
-Chương 4 giải bài toán Dirichlet, bằng công thức Poisson cho các quả cầu và sau đó bằng phương pháp Perron cho các tập tổng quát. Chương 5 chứng minh các tính chất giá trị trung bình và một nguyên lý cực đại cho phương trình truyền nhiệt. Chương 7 tìm các hàm riêng của toán tử Laplace trong một không gian các hàm khả tích, và @thm:plp-weyl cho thấy chúng trơn. Chương 8 tìm các nghiệm có năng lượng nhỏ nhất.
+Chương 4 giải bài toán Dirichlet, bằng công thức Poisson cho các hình cầu và sau đó bằng phương pháp Perron cho các tập tổng quát. Chương 5 chứng minh các tính chất giá trị trung bình và một nguyên lý cực đại cho phương trình truyền nhiệt. Chương 7 tìm các hàm riêng của toán tử Laplace trong một không gian các hàm khả tích, và @thm:plp-weyl cho thấy chúng trơn. Chương 8 tìm các nghiệm có năng lượng nhỏ nhất.
 
 ## Sách khác
 

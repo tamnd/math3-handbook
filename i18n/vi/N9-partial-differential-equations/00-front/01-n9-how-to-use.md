@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Lấy một quả cầu đặc bán kính 1 trong $\mathbb{R}^3$ và đặt ba câu hỏi về nó.
+Lấy một hình cầu đặc bán kính 1 trong $\mathbb{R}^3$ và đặt ba câu hỏi về nó.
 
-Thứ nhất, giữ nửa trên của mặt cầu ở nhiệt độ 1 và nửa dưới ở nhiệt độ 0, rồi chờ đến khi không còn gì thay đổi. Điểm trên trục ở độ cao $1/2$ ấm đến mức nào? Nhiệt độ $u$ là nghiệm của phương trình Laplace $\Delta u = 0$ trong quả cầu, và công thức Poisson cho $u \approx 0.829$ tại điểm này.
+Thứ nhất, giữ nửa trên của mặt cầu ở nhiệt độ 1 và nửa dưới ở nhiệt độ 0, rồi chờ đến khi không còn gì thay đổi. Điểm trên trục ở độ cao $1/2$ ấm đến mức nào? Nhiệt độ $u$ là nghiệm của phương trình Laplace $\Delta u = 0$ trong hình cầu, và công thức Poisson cho $u \approx 0.829$ tại điểm này.
 
-Thứ hai, cho quả cầu có nhiệt độ 1 và toàn bộ không gian xung quanh có nhiệt độ 0, rồi để nhiệt lan đi. Một điểm cách tâm một khoảng bằng 5 ấm đến mức nào? Nhiệt độ là nghiệm của phương trình truyền nhiệt $u_t = \Delta u$. Tại $t = 1$ nó vào khoảng $0.0003$, và tại $t = 5$ vào khoảng $0.0024$. Nó dương tại mọi thời điểm $t > 0$, dù nhỏ đến đâu, nên nhiệt đến mọi nơi ngay lập tức.
+Thứ hai, cho hình cầu có nhiệt độ 1 và toàn bộ không gian xung quanh có nhiệt độ 0, rồi để nhiệt lan đi. Một điểm cách tâm một khoảng bằng 5 ấm đến mức nào? Nhiệt độ là nghiệm của phương trình truyền nhiệt $u_t = \Delta u$. Tại $t = 1$ nó vào khoảng $0.0003$, và tại $t = 5$ vào khoảng $0.0024$. Nó dương tại mọi thời điểm $t > 0$, dù nhỏ đến đâu, nên nhiệt đến mọi nơi ngay lập tức.
 
-Thứ ba, cho quả cầu phát ra một âm thanh, với áp suất 0 tại thời điểm 0, còn tốc độ thay đổi ban đầu bằng 1 trong quả cầu và bằng 0 bên ngoài. Khi nào điểm cách tâm một khoảng bằng 5 nghe thấy âm thanh? Áp suất là nghiệm của phương trình sóng $u_{tt} = \Delta u$. Nó bằng đúng 0 cho đến $t = 4$, tăng lên $0.05$ tại $t = 5$, và từ $t = 6$ trở đi lại bằng đúng 0. Âm thanh bắt đầu dứt khoát và kết thúc dứt khoát. Trong mặt phẳng, cùng dữ kiện đó cho một âm thanh không bao giờ dứt.
+Thứ ba, cho hình cầu phát ra một âm thanh, với áp suất 0 tại thời điểm 0, còn tốc độ thay đổi ban đầu bằng 1 trong hình cầu và bằng 0 bên ngoài. Khi nào điểm cách tâm một khoảng bằng 5 nghe thấy âm thanh? Áp suất là nghiệm của phương trình sóng $u_{tt} = \Delta u$. Nó bằng đúng 0 cho đến $t = 4$, tăng lên $0.05$ tại $t = 5$, và từ $t = 6$ trở đi lại bằng đúng 0. Âm thanh bắt đầu dứt khoát và kết thúc dứt khoát. Trong mặt phẳng, cùng dữ kiện đó cho một âm thanh không bao giờ dứt.
 
 Ba phương trình trông giống nhau cho ba kiểu hành vi khác nhau. Cuốn sách này giải thích vì sao. Với mỗi phương trình, sách hỏi có nghiệm hay không, nghiệm có duy nhất không, và một thay đổi nhỏ của dữ kiện có làm nghiệm thay đổi ít hay không. @fig:n9-chapter-graph cho thấy mười một chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
 
@@ -24,17 +24,17 @@ Mười một chương của cuốn sách này, với tên ngắn, trong các kh
 
 Một phương trình vi phân thường theo dõi một điểm khi thời gian trôi. Một phương trình đạo hàm riêng theo dõi cả một hàm: nhiệt độ của một vật, hình dạng của một mặt trống, mật độ xe trên một con đường. Hàm chưa biết phụ thuộc vào nhiều biến, và phương trình liên hệ các đạo hàm riêng của nó. Nhiệt, âm thanh, ánh sáng, các vật đàn hồi, chất lưu và giá cả được mô tả bằng những phương trình như vậy. Trong hình học và xác suất, chúng là công cụ chứng minh.
 
-Không có một lý thuyết chung cho mọi phương trình đạo hàm riêng. Môn học phát triển từ một vài phương trình mẫu, và cuốn sách này xử lý mỗi phương trình bằng các phương pháp riêng của nó. Cột mốc của cuốn sách là sự tồn tại và tính duy nhất của nghiệm cho ba bài toán mẫu. Bài toán Dirichlet trong một quả cầu được giải bằng công thức Poisson, và nguyên lý cực đại chứng minh rằng không có nghiệm thứ hai. Bài toán Cauchy cho phương trình truyền nhiệt được giải bằng nhân nhiệt. Bài toán Cauchy cho phương trình sóng trong $\mathbb{R}^3$ được giải bằng công thức Kirchhoff, và phương pháp năng lượng cho tính duy nhất.
+Không có một lý thuyết chung cho mọi phương trình đạo hàm riêng. Môn học phát triển từ một vài phương trình mẫu, và cuốn sách này xử lý mỗi phương trình bằng các phương pháp riêng của nó. Cột mốc của cuốn sách là sự tồn tại và tính duy nhất của nghiệm cho ba bài toán mẫu. Bài toán Dirichlet trong một hình cầu được giải bằng công thức Poisson, và nguyên lý cực đại chứng minh rằng không có nghiệm thứ hai. Bài toán Cauchy cho phương trình truyền nhiệt được giải bằng nhân nhiệt. Bài toán Cauchy cho phương trình sóng trong $\mathbb{R}^3$ được giải bằng công thức Kirchhoff, và phương pháp năng lượng cho tính duy nhất.
 
 Khi học xong cuốn sách, bạn có thể:
 
 - phân loại một phương trình tuyến tính cấp hai là eliptic, parabolic hay hyperbolic, và tìm các đường cong đặc trưng của nó;
 - giải một phương trình cấp một bằng phương pháp đường đặc trưng, và tìm thời điểm nghiệm bị vỡ;
 - chứng minh tính chất giá trị trung bình và nguyên lý cực đại trong $\mathbb{R}^n$, và dùng chúng cho tính duy nhất và cho các đánh giá sai số;
-- viết các hàm Green của một nửa không gian và của một quả cầu, và giải bài toán Dirichlet trong một quả cầu;
+- viết các hàm Green của một nửa không gian và của một hình cầu, và giải bài toán Dirichlet trong một hình cầu;
 - giải bài toán Cauchy cho phương trình truyền nhiệt, và nói vì sao tính duy nhất cần một điều kiện về độ tăng của nghiệm;
 - giải phương trình sóng trong số chiều 1, 2 và 3, và giải thích vì sao một âm thanh trong $\mathbb{R}^3$ kết thúc dứt khoát;
-- khai triển nghiệm theo các hàm riêng trên hình chữ nhật, hình tròn và quả cầu, rồi chứng minh định luật Weyl cho các trị riêng của một tập mở bị chặn;
+- khai triển nghiệm theo các hàm riêng trên hình chữ nhật, hình tròn và hình cầu, rồi chứng minh định luật Weyl cho các trị riêng của một tập mở bị chặn;
 - chứng minh tính duy nhất và tốc độ lan truyền hữu hạn bằng năng lượng;
 - giải một phương trình Hamilton-Jacobi bằng công thức Hopf-Lax, và một luật bảo toàn vô hướng có sóng xung kích;
 - tìm nghiệm cơ bản bằng biến đổi Fourier.
@@ -89,7 +89,7 @@ Hãy đặt ba câu hỏi cho mỗi bài toán mới. Có nghiệm không? Nghi�
 
 ## Ký hiệu
 
-Ký hiệu $U$ chỉ một tập mở của $\mathbb{R}^n$, bị chặn trừ khi văn bản nói khác, $\partial U$ là biên của nó, và $\nu$ là pháp tuyến đơn vị hướng ra ngoài. Ký hiệu $\Delta$ là toán tử Laplace, tổng các đạo hàm cấp hai theo $x_1, \ldots, x_n$. Đạo hàm cũng được viết bằng chỉ số, nên $u_t = \partial u/\partial t$ và $u_{xx} = \partial^2 u/\partial x^2$. Ký hiệu $\nabla u$ là gradient theo các biến không gian. Tập $U_T = U \times (0, T]$ là một hình trụ trong không gian và thời gian, và $\Gamma_T$ là biên parabolic của nó, gồm đáy và các mặt bên. Số $\omega_n$ là thể tích của quả cầu đơn vị của $\mathbb{R}^n$, nên mặt cầu đơn vị có diện tích $n\omega_n$. Ký hiệu $dS$ là độ đo diện tích trên một mặt. Đại lượng $M_u(x, r)$ là trung bình của $u$ trên mặt cầu tâm $x$ bán kính $r$. Các chữ $g$, $h$ và $f$ là giá trị ban đầu hoặc giá trị biên, tốc độ ban đầu, và nguồn. Chữ $c$ là tốc độ của sóng. Trong Chương 10, $f$ là thông lượng.
+Ký hiệu $U$ chỉ một tập mở của $\mathbb{R}^n$, bị chặn trừ khi văn bản nói khác, $\partial U$ là biên của nó, và $\nu$ là pháp tuyến đơn vị hướng ra ngoài. Ký hiệu $\Delta$ là toán tử Laplace, tổng các đạo hàm cấp hai theo $x_1, \ldots, x_n$. Đạo hàm cũng được viết bằng chỉ số, nên $u_t = \partial u/\partial t$ và $u_{xx} = \partial^2 u/\partial x^2$. Ký hiệu $\nabla u$ là gradient theo các biến không gian. Tập $U_T = U \times (0, T]$ là một hình trụ trong không gian và thời gian, và $\Gamma_T$ là biên parabolic của nó, gồm đáy và các mặt bên. Số $\omega_n$ là thể tích của hình cầu đơn vị của $\mathbb{R}^n$, nên mặt cầu đơn vị có diện tích $n\omega_n$. Ký hiệu $dS$ là độ đo diện tích trên một mặt. Đại lượng $M_u(x, r)$ là trung bình của $u$ trên mặt cầu tâm $x$ bán kính $r$. Các chữ $g$, $h$ và $f$ là giá trị ban đầu hoặc giá trị biên, tốc độ ban đầu, và nguồn. Chữ $c$ là tốc độ của sóng. Trong Chương 10, $f$ là thông lượng.
 
 Dấu của ba hàm được cố định trong toàn cuốn sách. Hàm $\Phi$ là nghiệm cơ bản với $-\Delta\Phi = \delta$. Trong $\mathbb{R}^3$ nó bằng $1/(4\pi|x|)$, nên nó dương. N7 lấy một nghiệm cơ bản $E$ của chính $\Delta$, với $\Delta E = \delta$, nên $\Phi = -E$. Hàm $G(x, y)$ là hàm Green của $-\Delta$, và nó không bao giờ âm, giống như hàm Green của $-y''$ trong N4, Chương 7. Các trị riêng $\lambda_1 \le \lambda_2 \le \cdots$ của một tập mở bị chặn là các trị riêng của $-\Delta$ với giá trị 0 trên biên, nên chúng dương. Số $N(\lambda)$ là số các trị riêng không vượt quá $\lambda$.
 

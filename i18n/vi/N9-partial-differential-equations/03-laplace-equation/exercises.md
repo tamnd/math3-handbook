@@ -40,7 +40,7 @@ Cho $u$ và $u^2$ điều hòa trên một tập mở liên thông $U$. Chứng 
 :::
 
 ::: exercise exr:plp-ball-source {level=2}
-Cho $-\Delta u = 1$ trên quả cầu đơn vị của $\mathbb{R}^n$ và $u = 0$ trên biên, với $u$ liên tục trên quả cầu đóng. Dùng @prop:plp-bound để chặn $u$ từ trên và từ dưới. Sau đó tìm $u$.
+Cho $-\Delta u = 1$ trên hình cầu đơn vị của $\mathbb{R}^n$ và $u = 0$ trên biên, với $u$ liên tục trên hình cầu đóng. Dùng @prop:plp-bound để chặn $u$ từ trên và từ dưới. Sau đó tìm $u$.
 :::
 
 ::: exercise exr:plp-gradient-subharmonic {level=2}
@@ -54,7 +54,7 @@ Cho $u$ điều hòa trên $\mathbb{R}^n$ với $u > 0$. Chứng minh rằng $u$
 ::: exercise exr:plp-gradient {level=3}
 Chứng minh chặn $|\nabla u(x)| \le \frac{n}{r} \max_{\partial B(x, r)} |u|$ của @prop:plp-gradient bằng định lý divergence.
 
-1. Với một vectơ đơn vị $e$, hãy áp dụng tính chất giá trị trung bình cho $e \cdot \nabla u$, rồi biến tích phân trên quả cầu thành một tích phân trên mặt cầu.
+1. Với một vectơ đơn vị $e$, hãy áp dụng tính chất giá trị trung bình cho $e \cdot \nabla u$, rồi biến tích phân trên hình cầu thành một tích phân trên mặt cầu.
 2. Giữ lại thừa số $|e \cdot \nu|$, và tìm hằng số tốt hơn $\frac{3}{2r}$ khi $n = 3$.
 :::
 
@@ -63,7 +63,7 @@ Cho $u$ điều hòa trên $\mathbb{R}^n$ với $|u(x)| \le C(1 + |x|)^k$ với 
 :::
 
 ::: exercise exr:plp-removable {level=3}
-Cho $n \ge 2$, và cho $u$ điều hòa và bị chặn khi $0 < |x| < R$. Chứng minh rằng $u$ thác triển được thành một hàm điều hòa trên $B(0, R)$. Bạn có thể dùng sự kiện bài toán Dirichlet trong một quả cầu có nghiệm với dữ kiện liên tục (N5 khi $n = 2$, Chương 4 với mọi $n$).
+Cho $n \ge 2$, và cho $u$ điều hòa và bị chặn khi $0 < |x| < R$. Chứng minh rằng $u$ thác triển được thành một hàm điều hòa trên $B(0, R)$. Bạn có thể dùng sự kiện bài toán Dirichlet trong một hình cầu có nghiệm với dữ kiện liên tục (N5 khi $n = 2$, Chương 4 với mọi $n$).
 
 1. Cho $0 < \rho < R$, và cho $h$ là nghiệm của bài toán trong $B(0, \rho)$ với $h = u$ trên mặt cầu. So sánh $u - h$ với một bội nhỏ của một hàm điều hòa xuyên tâm bằng $0$ khi $|x| = \rho$.
 2. Chứng minh dùng giả thiết $u$ bị chặn ở đâu? Điều kiện yếu hơn nào là đủ khi $n \ge 3$?
@@ -81,7 +81,7 @@ Cho $E = \{ x \in \mathbb{R}^n : |x| > 1 \}$.
 Cho $Q = (0, 1)^2$ và $u(x, y) = -xy$.
 
 1. Chứng minh rằng $u$ điều hòa, đạt cực đại trên $\bar Q$ tại góc $0$, với $u < u(0)$ trong $Q$, và mọi đạo hàm theo hướng tại $0$ đều bằng $0$.
-2. Chứng minh rằng không có quả cầu mở nào trong $Q$ có $0$ nằm trên biên của nó.
+2. Chứng minh rằng không có hình cầu mở nào trong $Q$ có $0$ nằm trên biên của nó.
 3. Cho $S$ là hình quạt $0 < r < 1$, $0 < \theta < \alpha$ trong tọa độ cực, với $\alpha < \pi$. Tìm một hàm điều hòa trên $S$ cho thấy cùng sự thất bại đó tại $0$.
 :::
 

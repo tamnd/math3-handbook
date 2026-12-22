@@ -23,9 +23,9 @@ Cả hai phần cũng đúng cho cực tiểu.
 $$ 0 = M - u(x) = \frac{1}{\omega_n r^n} \int_{B(x, r)} \big( M - u(y) \big) \, dy . $$
 Hàm dưới dấu tích phân liên tục và lớn hơn hay bằng $0$. Nếu nó dương tại một điểm thì nó dương ở gần điểm đó, và khi ấy tích phân cũng dương. Vậy $u = M$ trên $B(x, r)$, và $B(x, r) \subseteq W$. Vì $U$ liên thông nên $W = U$.
 
-*Phần 2.* Tập $\bar U$ là compact, nên $u$ đạt một giá trị cực đại $M$ trên $\bar U$, tại một điểm $x_0$. Nếu $x_0 \in \partial U$ thì ta đã xong. Trong trường hợp ngược lại, cho $V$ là thành phần liên thông của $U$ chứa $x_0$. Tập này mở, vì mỗi quả cầu trong $U$ quanh một điểm của $V$ là liên thông và do đó nằm trong $V$. Theo phần 1, $u = M$ trên $V$, và do tính liên tục, $u = M$ trên $\bar V$.
+*Phần 2.* Tập $\bar U$ là compact, nên $u$ đạt một giá trị cực đại $M$ trên $\bar U$, tại một điểm $x_0$. Nếu $x_0 \in \partial U$ thì ta đã xong. Trong trường hợp ngược lại, cho $V$ là thành phần liên thông của $U$ chứa $x_0$. Tập này mở, vì mỗi hình cầu trong $U$ quanh một điểm của $V$ là liên thông và do đó nằm trong $V$. Theo phần 1, $u = M$ trên $V$, và do tính liên tục, $u = M$ trên $\bar V$.
 
-Tập $V$ bị chặn và khác rỗng, nên nó không đóng: các tập con vừa mở vừa đóng duy nhất của $\mathbb{R}^n$ là $\emptyset$ và $\mathbb{R}^n$. Cho $z \in \bar V \setminus V$. Nếu $z$ thuộc $U$ thì một quả cầu trong $U$ quanh $z$ sẽ cắt $V$, và khi đó $z \in V$. Vậy $z \in \partial U$, và $u(z) = M$.
+Tập $V$ bị chặn và khác rỗng, nên nó không đóng: các tập con vừa mở vừa đóng duy nhất của $\mathbb{R}^n$ là $\emptyset$ và $\mathbb{R}^n$. Cho $z \in \bar V \setminus V$. Nếu $z$ thuộc $U$ thì một hình cầu trong $U$ quanh $z$ sẽ cắt $V$, và khi đó $z \in V$. Vậy $z \in \partial U$, và $u(z) = M$.
 
 Với cực tiểu, ta dùng $-u$.
 :::
@@ -33,11 +33,11 @@ Với cực tiểu, ta dùng $-u$.
 Phần thứ nhất là **nguyên lý cực đại mạnh cho hàm điều hòa**. Phần thứ hai không cần tập liên thông. Nó thường được gọi là nguyên lý cực đại yếu. @fig:plp-maximum minh họa ý tưởng của phần thứ nhất.
 
 ::: figure fig:plp-maximum {fig=n9-plp-maximum width=0.8}
-Một chuỗi quả cầu trong một tập liên thông $U$, đi từ $x_0$ đến $x$. Tâm của mỗi quả cầu nằm trong quả cầu đứng trước nó. Nếu $u$ đạt cực đại tại $x_0$ thì $u$ là hằng trên quả cầu thứ nhất. Vậy hàm đạt cực đại tại tâm tiếp theo, và cứ thế cho đến $x$.
+Một chuỗi hình cầu trong một tập liên thông $U$, đi từ $x_0$ đến $x$. Tâm của mỗi hình cầu nằm trong hình cầu đứng trước nó. Nếu $u$ đạt cực đại tại $x_0$ thì $u$ là hằng trên hình cầu thứ nhất. Vậy hàm đạt cực đại tại tâm tiếp theo, và cứ thế cho đến $x$.
 :::
 
 ::: pitfall pit:plp-connected (Một cực đại bên trong không làm cho $u$ là hằng)
-Cho $U$ là hợp của hai quả cầu mở có bao đóng rời nhau, $u = 1$ trên quả cầu thứ nhất và $u = 0$ trên quả cầu thứ hai. Khi đó $u$ điều hòa trên $U$ và đạt cực đại tại mọi điểm của quả cầu thứ nhất, nhưng $u$ không là hằng. Lý do là $U$ không liên thông. Phần 1 chỉ đúng trên thành phần chứa điểm cực đại. Phần 2 vẫn đúng: $u = 1$ trên biên của quả cầu thứ nhất.
+Cho $U$ là hợp của hai hình cầu mở có bao đóng rời nhau, $u = 1$ trên hình cầu thứ nhất và $u = 0$ trên hình cầu thứ hai. Khi đó $u$ điều hòa trên $U$ và đạt cực đại tại mọi điểm của hình cầu thứ nhất, nhưng $u$ không là hằng. Lý do là $U$ không liên thông. Phần 1 chỉ đúng trên thành phần chứa điểm cực đại. Phần 2 vẫn đúng: $u = 1$ trên biên của hình cầu thứ nhất.
 :::
 
 ::: pitfall pit:plp-unbounded (Tập không bị chặn)
@@ -59,7 +59,7 @@ $$ \max_{\bar U} |u_1 - u_2| = \max_{\partial U} |g_1 - g_2| . $$ {#eq:plp-depen
 Hàm $w = u_1 - u_2$ điều hòa trên $U$ và liên tục trên $\bar U$, với các giá trị biên $g_1 - g_2$. Theo phần 2 của @thm:plp-strong-maximum, áp dụng cho $w$ và cho $-w$, cả $\max w$ lẫn $\max (-w)$ đều đạt được trên $\partial U$. Số lớn hơn trong hai số này là $\max |w|$. Nếu $g_1 = g_2$ thì số đó bằng $0$.
 :::
 
-Vậy bài toán Dirichlet có hai trong ba tính chất của một bài toán đặt chỉnh (@def:pcl-well-posed): tính duy nhất và sự phụ thuộc vào dữ kiện. Sự tồn tại khó hơn. Chương 4 chứng minh nó cho các quả cầu, rồi cho nhiều tập khác.
+Vậy bài toán Dirichlet có hai trong ba tính chất của một bài toán đặt chỉnh (@def:pcl-well-posed): tính duy nhất và sự phụ thuộc vào dữ kiện. Sự tồn tại khó hơn. Chương 4 chứng minh nó cho các hình cầu, rồi cho nhiều tập khác.
 
 ::: example ex:plp-hot-side (Tâm của hình vuông)
 Cho $Q = (0, 1)^2$. Cho $u$ là một hàm điều hòa bị chặn trên $Q$, thác triển liên tục được lên $\partial Q$ trừ các góc, với giá trị $1$ trên cạnh trên và $0$ trên các cạnh còn lại. Một hàm như vậy tồn tại: chương trình vẽ @fig:plp-opening tính tổng chuỗi của nó, gồm các số hạng $\sin(k\pi x) \sinh(k\pi y)$. Giá trị của $u$ tại tâm $c$ bằng bao nhiêu?
@@ -102,7 +102,7 @@ $$ |u(x)| \le \max_{\partial U} |g| + \frac{F}{2n} \big( R^2 - |x - c|^2 \big) .
 ::: example ex:plp-square (Giữa hai hàm bậc hai)
 Cho $u$ là nghiệm của $-\Delta u = 1$ trên hình vuông $Q = (0, 1)^2$, với $u = 0$ trên $\partial Q$. Đây là độ cao của một màng dưới một tải trọng không đổi. Đặt $c = (\frac12, \frac12)$. Khi đó với mọi $x \in Q$
 $$ \frac14 \Big( \frac14 - |x - c|^2 \Big) \le u(x) \le \frac14 \Big( \frac12 - |x - c|^2 \Big) . $$ {#eq:plp-square}
-Vế phải suy ra từ phần 2 của @prop:plp-bound, vì $Q$ nằm trong quả cầu tâm $c$ với $R^2 = \frac12$. Với vế trái, trước hết $u \ge 0$ trên $Q$, theo phần 1 áp dụng cho $0$ và $u$. Hàm $v = \frac14(\frac14 - |x - c|^2)$ thỏa mãn $-\Delta v = 1$, và nó bằng $0$ trên đường tròn bán kính $\frac12$ tâm $c$, nơi $u \ge 0$. Vậy $v \le u$ trong hình tròn này, và bên ngoài nó $v \le 0 \le u$.
+Vế phải suy ra từ phần 2 của @prop:plp-bound, vì $Q$ nằm trong hình cầu tâm $c$ với $R^2 = \frac12$. Với vế trái, trước hết $u \ge 0$ trên $Q$, theo phần 1 áp dụng cho $0$ và $u$. Hàm $v = \frac14(\frac14 - |x - c|^2)$ thỏa mãn $-\Delta v = 1$, và nó bằng $0$ trên đường tròn bán kính $\frac12$ tâm $c$, nơi $u \ge 0$. Vậy $v \le u$ trong hình tròn này, và bên ngoài nó $v \le 0 \le u$.
 
 Tại tâm, $0.0625 \le u(c) \le 0.125$. Các phương trình năm điểm của @sec:plp-discrete cho $u(c) = 0.0737$.
 :::
@@ -110,5 +110,5 @@ Tại tâm, $0.0625 \le u(c) \le 0.125$. Các phương trình năm điểm của
 ::: check chk:plp-maximum
 1. Một hàm điều hòa trên một tập liên thông bị chặn $U$ liên tục trên $\bar U$, với $0 \le u \le 1$ trên $\partial U$, và cả hai giá trị đều đạt được. Đẳng thức $u(x) = 1$ có thể đúng tại một điểm $x \in U$ nào đó không?
 2. Hai bộ dữ kiện biên sai khác nhau không quá $0.01$. Hai hàm điều hòa tương ứng có thể sai khác nhau bao nhiêu trong $U$?
-3. Chặn nghiệm của $-\Delta u = f$, $|f| \le 1$, với $u = 0$ trên biên của một tập trong $\mathbb{R}^3$ nằm trong một quả cầu bán kính $1$.
+3. Chặn nghiệm của $-\Delta u = f$, $|f| \le 1$, với $u = 0$ trên biên của một tập trong $\mathbb{R}^3$ nằm trong một hình cầu bán kính $1$.
 :::

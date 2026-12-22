@@ -32,6 +32,6 @@ Sau chương này bạn có thể:
 
 ## Kiến thức cần có
 
-Từ N2 bạn cần công thức Taylor, thể tích $\omega_n$ của quả cầu đơn vị và định lý divergence (@thm:taylor-higher-order-rn, @thm:volume-ball, @thm:gauss-general). Từ N3 bạn cần các tập compact và các tập liên thông trong $\mathbb{R}^n$ (@thm:mcon-open-path-connected). Từ N6 bạn cần tọa độ cực, định lý hội tụ bị trội và các hàm làm trơn (@thm:cvar-polar, @thm:mct-dominated, @prop:lsp-mollify). N5 có các kết quả trong mặt phẳng (@thm:harm-mean-value, @thm:harm-dirichlet-disc). Chúng được dùng làm ví dụ, và không chứng minh nào dựa vào chúng, trừ khi văn bản nói rõ.
+Từ N2 bạn cần công thức Taylor, thể tích $\omega_n$ của hình cầu đơn vị và định lý divergence (@thm:taylor-higher-order-rn, @thm:volume-ball, @thm:gauss-general). Từ N3 bạn cần các tập compact và các tập liên thông trong $\mathbb{R}^n$ (@thm:mcon-open-path-connected). Từ N6 bạn cần tọa độ cực, định lý hội tụ bị trội và các hàm làm trơn (@thm:cvar-polar, @thm:mct-dominated, @prop:lsp-mollify). N5 có các kết quả trong mặt phẳng (@thm:harm-mean-value, @thm:harm-dirichlet-disc). Chúng được dùng làm ví dụ, và không chứng minh nào dựa vào chúng, trừ khi văn bản nói rõ.
 
-Trong chương này, $U$ là một tập mở trong $\mathbb{R}^n$ với $n \ge 2$, $\partial U$ là biên của nó, và $\nu$ là pháp tuyến đơn vị hướng ra ngoài. Ta viết $B(x, r)$ cho quả cầu mở và $\bar B(x, r)$ cho quả cầu đóng. Các hàm đều là hàm thực, trừ khi văn bản nói khác.
+Trong chương này, $U$ là một tập mở trong $\mathbb{R}^n$ với $n \ge 2$, $\partial U$ là biên của nó, và $\nu$ là pháp tuyến đơn vị hướng ra ngoài. Ta viết $B(x, r)$ cho hình cầu mở và $\bar B(x, r)$ cho hình cầu đóng. Các hàm đều là hàm thực, trừ khi văn bản nói khác.

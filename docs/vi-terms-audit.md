@@ -2878,7 +2878,7 @@ The N9 front matter chose these words. The registry has no N9 concepts yet; it g
 | balance law | định luật cân bằng |
 | parabolic boundary; outward unit normal; half-space | biên parabolic; pháp tuyến đơn vị hướng ra ngoài; nửa không gian |
 | spherical harmonics | hàm điều hòa cầu |
-| Newtonian potential; viscosity solution; weak solution | thế Newton; nghiệm nhớt; nghiệm yếu |
+| Newtonian potential; viscosity solution; weak solution | thế vị Newton (registry); nghiệm nhớt; nghiệm yếu |
 | well posed; ill-posed | đặt chỉnh (the registry term is bài toán đặt chỉnh); đặt không chỉnh, as in C1 |
 | free boundary; traveling front | biên tự do; sóng lan truyền |
 | Pitfall box; Link section | khung “Lỗi hay gặp”; mục “Liên kết”, as in the other volumes |
@@ -2914,7 +2914,7 @@ N9 Chapter 3 chose these words. The registry gives trung bình cầu, nguyên l�
 
 | English | Vietnamese |
 |---|---|
-| ring (between two spheres); barrier | vành khăn; hàm chắn |
+| ball; ring (between two spheres); barrier | hình cầu, as in the registry (hình cầu mở, nhân Poisson của hình cầu) and N7, never quả cầu; vành khăn; hàm chắn |
 | rigid motion; surface measure | phép dời hình; độ đo mặt |
 | Harnack's principle; maximum norm | nguyên lý Harnack; chuẩn cực đại |
 | five-point equations; sweep; residual; tolerance | các phương trình năm điểm; lượt quét; phần dư; ngưỡng sai số |

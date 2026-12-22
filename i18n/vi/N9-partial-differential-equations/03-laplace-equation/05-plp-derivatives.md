@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Chặn cho gradient
 
-Một hàm điều hòa là trung bình các giá trị của chính nó. Nếu ta dời quả cầu đi một chút thì trung bình chỉ thay đổi một chút. Điều này chặn các đạo hàm bằng độ lớn của hàm.
+Một hàm điều hòa là trung bình các giá trị của chính nó. Nếu ta dời hình cầu đi một chút thì trung bình chỉ thay đổi một chút. Điều này chặn các đạo hàm bằng độ lớn của hàm.
 
 ::: proposition prop:plp-gradient (Chặn cho các đạo hàm)
 Cho $u$ điều hòa trên $U$ và cho $\bar B(x, r) \subseteq U$.
@@ -19,17 +19,17 @@ $$ |D^\alpha u(x)| \le \Big( \frac{nk}{r} \Big)^k \max_{\bar B(x, r)} |u| . $$ {
 :::
 
 ::: proof
-*Phần 1.* Cho $e$ là một vectơ đơn vị và cho $h > 0$ đủ nhỏ để $\bar B(x, r + h) \subseteq U$. Gọi $M_h$ là giá trị lớn nhất của $|u|$ trên $\bar B(x, r + h)$. Đặt $B = B(x, r)$ và $B' = B(x + he, r)$. Theo tính chất giá trị trung bình trên cả hai quả cầu,
+*Phần 1.* Cho $e$ là một vectơ đơn vị và cho $h > 0$ đủ nhỏ để $\bar B(x, r + h) \subseteq U$. Gọi $M_h$ là giá trị lớn nhất của $|u|$ trên $\bar B(x, r + h)$. Đặt $B = B(x, r)$ và $B' = B(x + he, r)$. Theo tính chất giá trị trung bình trên cả hai hình cầu,
 $$ u(x + he) - u(x) = \frac{1}{\omega_n r^n} \Big( \int_{B' \setminus B} u \, dy - \int_{B \setminus B'} u \, dy \Big) , $$
-vì phần $B \cap B'$ triệt tiêu lẫn nhau. Một đường thẳng song song với $e$ cắt $B$ theo một khoảng, và cắt $B'$ theo cùng khoảng đó dịch đi $h$. Vậy nó cắt $B' \setminus B$ theo một tập có độ dài không quá $h$. Các đường thẳng cắt $B$ tạo thành một quả cầu số chiều $n - 1$, bán kính $r$. Do đó thể tích của $B' \setminus B$ không vượt quá $h \omega_{n-1} r^{n-1}$, và điều tương tự đúng cho $B \setminus B'$. Vì vậy
+vì phần $B \cap B'$ triệt tiêu lẫn nhau. Một đường thẳng song song với $e$ cắt $B$ theo một khoảng, và cắt $B'$ theo cùng khoảng đó dịch đi $h$. Vậy nó cắt $B' \setminus B$ theo một tập có độ dài không quá $h$. Các đường thẳng cắt $B$ tạo thành một hình cầu số chiều $n - 1$, bán kính $r$. Do đó thể tích của $B' \setminus B$ không vượt quá $h \omega_{n-1} r^{n-1}$, và điều tương tự đúng cho $B \setminus B'$. Vì vậy
 $$ \frac{|u(x + he) - u(x)|}{h} \le \frac{2 \omega_{n-1} r^{n-1}}{\omega_n r^n} \, M_h = \frac{2 \omega_{n-1}}{\omega_n r} \, M_h . $$
 Cho $h \to 0$. Do tính liên tục đều, $M_h$ dần tới giá trị lớn nhất của $|u|$ trên $\bar B(x, r)$. Theo phần 2 của @thm:plp-strong-maximum cho $u$ và $-u$, giá trị này là giá trị lớn nhất trên $\partial B(x, r)$. Vậy chặn thứ nhất đúng cho $|e \cdot \nabla u(x)|$. Nếu $\nabla u(x) \ne 0$, ta lấy $e = \nabla u(x)/|\nabla u(x)|$.
 
-Với chặn thứ hai ta cần $2\omega_{n-1} \le n\omega_n$. Quả cầu đơn vị chứa hình nón kép gồm các điểm $(y, t)$ với $y \in \mathbb{R}^{n-1}$ và $|y| < 1 - |t|$. Thể tích của hình nón kép là $\omega_{n-1} \int_{-1}^1 (1 - |t|)^{n-1} \, dt = \frac{2 \omega_{n-1}}{n}$.
+Với chặn thứ hai ta cần $2\omega_{n-1} \le n\omega_n$. Hình cầu đơn vị chứa hình nón kép gồm các điểm $(y, t)$ với $y \in \mathbb{R}^{n-1}$ và $|y| < 1 - |t|$. Thể tích của hình nón kép là $\omega_{n-1} \int_{-1}^1 (1 - |t|)^{n-1} \, dt = \frac{2 \omega_{n-1}}{n}$.
 
-*Phần 2.* Ta quy nạp theo $k$. Với $k = 1$, khẳng định suy ra từ phần 1. Cho $k \ge 2$ và viết $D^\alpha u = \partial_i (D^\beta u)$ với $|\beta| = k - 1$. Hàm $D^\beta u$ điều hòa theo @cor:plp-smooth. Đặt $M = \max_{\bar B(x, r)} |u|$. Phần 1 trên quả cầu bán kính $\frac{r}{k}$ cho
+*Phần 2.* Ta quy nạp theo $k$. Với $k = 1$, khẳng định suy ra từ phần 1. Cho $k \ge 2$ và viết $D^\alpha u = \partial_i (D^\beta u)$ với $|\beta| = k - 1$. Hàm $D^\beta u$ điều hòa theo @cor:plp-smooth. Đặt $M = \max_{\bar B(x, r)} |u|$. Phần 1 trên hình cầu bán kính $\frac{r}{k}$ cho
 $$ |D^\alpha u(x)| \le \frac{nk}{r} \max_{\bar B(x, r/k)} |D^\beta u| . $$
-Với $y \in \bar B(x, \frac{r}{k})$, quả cầu đóng tâm $y$ bán kính $\frac{(k-1) r}{k}$ nằm trong $\bar B(x, r)$. Theo giả thiết quy nạp trên quả cầu này,
+Với $y \in \bar B(x, \frac{r}{k})$, hình cầu đóng tâm $y$ bán kính $\frac{(k-1) r}{k}$ nằm trong $\bar B(x, r)$. Theo giả thiết quy nạp trên hình cầu này,
 $$ |D^\beta u(y)| \le \Big( \frac{n(k - 1) k}{(k - 1) r} \Big)^{k-1} M = \Big( \frac{nk}{r} \Big)^{k-1} M . $$
 Tích của hai chặn là @eq:plp-derivative-bound.
 :::
@@ -48,14 +48,14 @@ $$ u(x_0 + h) = \sum_\alpha \frac{D^\alpha u(x_0)}{\alpha!} \, h^\alpha . $$ {#e
 :::
 
 ::: proof
-Đặt $M = \max_{\bar B(x_0, r)} |u|$ và $s = \frac{r}{2}$. Khi đó $|h| < s$. Với mỗi điểm $y$ trên đoạn thẳng từ $x_0$ đến $x_0 + h$, quả cầu $\bar B(y, s)$ nằm trong $\bar B(x_0, r)$. Theo @eq:plp-derivative-bound và định lý đa thức,
+Đặt $M = \max_{\bar B(x_0, r)} |u|$ và $s = \frac{r}{2}$. Khi đó $|h| < s$. Với mỗi điểm $y$ trên đoạn thẳng từ $x_0$ đến $x_0 + h$, hình cầu $\bar B(y, s)$ nằm trong $\bar B(x_0, r)$. Theo @eq:plp-derivative-bound và định lý đa thức,
 $$ \sum_{|\alpha| = k} \frac{|D^\alpha u(y)|}{\alpha!} \, |h^\alpha| \le M \Big( \frac{nk}{s} \Big)^k \sum_{|\alpha| = k} \frac{|h^\alpha|}{\alpha!} = M \Big( \frac{nk}{s} \Big)^k \frac{(|h_1| + \dots + |h_n|)^k}{k!} . $$
 Ở đây $|h_1| + \dots + |h_n| \le \sqrt n \, |h|$, và $\frac{k^k}{k!} \le e^k$, vì $\frac{k^k}{k!}$ là một số hạng của chuỗi của $e^k$. Vậy vế trái không vượt quá $M q^k$ với
 $$ q = \frac{e n^{3/2} |h|}{s} = \frac{2 e n^{3/2} |h|}{r} < 1 . $$
 Với $y = x_0$, điều này cho thấy chuỗi hội tụ tuyệt đối. Theo công thức Taylor (phần 1 của @thm:taylor-higher-order-rn), hiệu giữa $u(x_0 + h)$ và tổng các số hạng với $|\alpha| < k$ là một tổng cùng dạng, với một điểm $y$ nào đó trên đoạn thẳng. Hiệu này không vượt quá $M q^k$, một số dần tới $0$.
 :::
 
-Vậy một hàm điều hòa trên một tập liên thông $U$ mà bằng $0$ trên một quả cầu nhỏ thì bằng $0$ trên toàn bộ $U$. Để thấy điều này, gọi $E$ là tập các điểm của $U$ tại đó mọi $D^\alpha u$ đều bằng $0$. Tập này đóng trong $U$. Theo @eq:plp-taylor nó mở. Nó khác rỗng, nên $E = U$.
+Vậy một hàm điều hòa trên một tập liên thông $U$ mà bằng $0$ trên một hình cầu nhỏ thì bằng $0$ trên toàn bộ $U$. Để thấy điều này, gọi $E$ là tập các điểm của $U$ tại đó mọi $D^\alpha u$ đều bằng $0$. Tập này đóng trong $U$. Theo @eq:plp-taylor nó mở. Nó khác rỗng, nên $E = U$.
 
 ## Định lý Liouville
 

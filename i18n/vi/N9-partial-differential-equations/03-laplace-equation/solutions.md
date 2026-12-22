@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:plp-mean-values
 1. Do tính đối xứng, các trung bình của $x_1^2, \dots, x_n^2$ bằng nhau, và tổng của chúng là $r^2$. Vậy mỗi trung bình bằng $\frac{r^2}{n}$. Trung bình của $x_2$ bằng $0$, nên trung bình của $3x_1^2 - x_2$ là $\frac{3r^2}{n}$.
-2. Không. Quả cầu chứa điểm $0$, nơi $u$ có thể không xác định. Với $u = \log |x|$, trung bình trên một đường tròn như vậy là $\log r$, và $\log r > \log |x|$. Thật vậy, đặt $s = |x|/r < 1$ và cho $e$ là một vectơ đơn vị. Do tính đối xứng, trung bình của $\log|x + r\xi| - \log r$ trên đường tròn đơn vị bằng trung bình của $\log |e + s\xi|$. Hàm $y \mapsto \log |e + y|$ điều hòa khi $|y| < 1$, nên trung bình này bằng $\log |e| = 0$.
+2. Không. Hình cầu chứa điểm $0$, nơi $u$ có thể không xác định. Với $u = \log |x|$, trung bình trên một đường tròn như vậy là $\log r$, và $\log r > \log |x|$. Thật vậy, đặt $s = |x|/r < 1$ và cho $e$ là một vectơ đơn vị. Do tính đối xứng, trung bình của $\log|x + r\xi| - \log r$ trên đường tròn đơn vị bằng trung bình của $\log |e + s\xi|$. Hàm $y \mapsto \log |e + y|$ điều hòa khi $|y| < 1$, nên trung bình này bằng $\log |e| = 0$.
 3. Trong @eq:plp-mollified, thừa số $\psi_\varepsilon(s)$ là hằng trên mỗi mặt cầu quanh $x$. Vậy nó ra ngoài được tích phân trên mặt cầu, và chỉ còn lại trung bình của $u$.
 :::
 
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:plp-hopf
-1. Nó âm. Nguyên lý cực đại mạnh cho $-u$ cho $u > u(z)$ bên trong quả cầu. Vậy bổ đề Hopf áp dụng được cho $-u$ và cho $\partial_\nu(-u)(z) > 0$.
+1. Nó âm. Nguyên lý cực đại mạnh cho $-u$ cho $u > u(z)$ bên trong hình cầu. Vậy bổ đề Hopf áp dụng được cho $-u$ và cho $\partial_\nu(-u)(z) > 0$.
 2. Dữ kiện phải thỏa mãn $n\omega_n = \int h \, dS = -\int f \, dx = -f \omega_n$, nên $f = -n$. Khi đó $u = \frac12 |x|^2$ là một nghiệm, vì $\Delta u = n$ và $\partial_\nu u = |x| = 1$ trên mặt cầu.
 3. Gần tâm thì $\Delta v < 0$, nên nguyên lý cực đại không áp dụng được cho $u + \eta v$ ở đó. Vành cũng cho một mặt cầu trong mà trên đó $u$ nhỏ hơn $u(z)$ một lượng cố định $m$.
 :::
@@ -47,13 +47,13 @@ reviewed_by: ""
 ::: answer chk:plp-weyl
 1. Có. Tập các điểm có $x_1$ hữu tỉ là một tập có độ đo không, nên các tích phân bằng các tích phân của $x_2$, một hàm điều hòa. Vậy $v = x_2$.
 2. Cho $\varphi \in C_c^\infty(U)$ triệt tiêu ở ngoài tập compact $K$. Khi đó $\int_U u_k \, \Delta\varphi \, dx = 0$, và $\big| \int_U (u - u_k) \Delta\varphi \, dx \big| \le \max |\Delta\varphi| \int_K |u - u_k| \, dx \to 0$. Vậy @eq:plp-weyl đúng cho $u$, và @thm:plp-weyl cho khẳng định cần chứng minh.
-3. Hàm $u$ có thể không khả tích trên $U$, mà chỉ khả tích trên các tập con compact. Ngoài ra, với $x$ gần $\partial U$ quả cầu $B(x, \varepsilon)$ ra khỏi $U$, và khi đó $\psi$ không thuộc $C_c^\infty(U)$.
+3. Hàm $u$ có thể không khả tích trên $U$, mà chỉ khả tích trên các tập con compact. Ngoài ra, với $x$ gần $\partial U$ hình cầu $B(x, \varepsilon)$ ra khỏi $U$, và khi đó $\psi$ không thuộc $C_c^\infty(U)$.
 :::
 
 ::: answer chk:plp-subharmonic
 1. Toán tử Laplace cho $2 + 2a$. Theo @prop:plp-subharmonic-rules, hàm là điều hòa dưới khi và chỉ khi $a \ge -1$.
 2. Không. Hàm $\max(x_1, 0)$ là điều hòa dưới trên $\mathbb{R}^n$, và nó bằng $0$ trên một nửa không gian.
-3. Trên mặt cầu các giá trị bằng $1$, nên $h = 1$. Phép nâng bằng $1$ trên quả cầu và bằng $|x|^2$ ở bên ngoài.
+3. Trên mặt cầu các giá trị bằng $1$, nên $h = 1$. Phép nâng bằng $1$ trên hình cầu và bằng $|x|^2$ ở bên ngoài.
 :::
 
 ::: answer chk:plp-discrete
@@ -113,7 +113,7 @@ Theo @prop:plp-subharmonic-rules, $|\nabla u|^2$ là điều hòa dưới. Nếu
 :::
 
 ::: solution exr:plp-positive
-Cho $x, y \in \mathbb{R}^n$ và $d = |x - y|$. Với $R > 0$ ta có $B(x, R) \subseteq B(y, R + d)$. Vì $u > 0$, tính chất giá trị trung bình trên cả hai quả cầu cho
+Cho $x, y \in \mathbb{R}^n$ và $d = |x - y|$. Với $R > 0$ ta có $B(x, R) \subseteq B(y, R + d)$. Vì $u > 0$, tính chất giá trị trung bình trên cả hai hình cầu cho
 $$ u(x) \le \frac{1}{\omega_n R^n} \int_{B(y, R + d)} u \, d\xi = \Big( \frac{R + d}{R} \Big)^n u(y) . $$
 Cho $R \to \infty$. Khi đó $u(x) \le u(y)$. Hai điểm có thể đổi vai trò cho nhau, nên $u(x) = u(y)$.
 
@@ -147,7 +147,7 @@ Khi $r \to \infty$ vế phải dần tới $0$. Vậy mọi đạo hàm cấp $k
 
 ::: solution exr:plp-corner
 1. $\Delta(xy) = 0$. Trong $Q$ cả hai tọa độ đều dương, nên $u < 0 = u(0)$, và $u \le 0$ trên $\bar Q$. Gradient $(-y, -x)$ bằng $0$ tại gốc tọa độ.
-2. Giả sử $B(c, \rho) \subseteq Q$ có $0$ nằm trên biên. Khi đó $|c| = \rho$. Quả cầu nằm trong $x > 0$, nên $c_1 \ge \rho$, và tương tự $c_2 \ge \rho$. Khi đó $|c| \ge \sqrt2 \, \rho > \rho$, mâu thuẫn. Vậy @thm:plp-hopf không áp dụng được tại $0$.
+2. Giả sử $B(c, \rho) \subseteq Q$ có $0$ nằm trên biên. Khi đó $|c| = \rho$. Hình cầu nằm trong $x > 0$, nên $c_1 \ge \rho$, và tương tự $c_2 \ge \rho$. Khi đó $|c| \ge \sqrt2 \, \rho > \rho$, mâu thuẫn. Vậy @thm:plp-hopf không áp dụng được tại $0$.
 3. Đặt $u = -r^{\pi/\alpha} \sin \frac{\pi\theta}{\alpha}$, tức là đối của phần ảo của $z^{\pi/\alpha}$. Hàm này điều hòa trên $S$, âm ở đó, và bằng $0$ trên hai cạnh thẳng. Vì $\frac{\pi}{\alpha} > 1$, ta có $\frac{u}{r} \to 0$ khi $r \to 0$. Vậy đạo hàm tại $0$ theo mọi hướng đều bằng $0$. Khi $\alpha = \frac\pi2$, hàm này là $-2xy$.
 :::
 
@@ -166,7 +166,7 @@ Hiệu không vượt quá $(M - m) \big( 1 - \frac1q \big)$, và $1 - \frac{R -
 2. Các đạo hàm của $e^{-\alpha|x|^2}$ là $-2\alpha x_i e^{-\alpha|x|^2}$ và $(4\alpha^2 x_i x_j - 2\alpha \delta_{ij}) e^{-\alpha|x|^2}$, trong đó $\delta_{ij}$ bằng $1$ khi $i = j$ và bằng $0$ trong các trường hợp khác. Mỗi $a_{ii}$ không vượt quá $\Lambda$. Vậy khi $\frac R2 < |x| < R$
 $$ Lv \ge 2\alpha e^{-\alpha|x|^2} \big( 2\alpha\lambda|x|^2 - n\Lambda - \beta|x| \big) \ge 2\alpha e^{-\alpha|x|^2} \Big( \frac{\alpha\lambda R^2}{2} - n\Lambda - \beta R \Big) . $$
    Biểu thức này dương khi $\alpha > \frac{2(n\Lambda + \beta R)}{\lambda R^2}$. Trong chứng minh của @thm:plp-hopf, hàm $w = u - u(z) + \eta v$ bây giờ có $Lw > 0$ trong vành khăn. Theo phần 1 nó không có cực đại trong vành khăn, nên cực đại của nó trên vành khăn đóng nằm trên một trong hai mặt cầu. Ở đó $w \le 0$. Phần còn lại của chứng minh không thay đổi.
-3. Gọi $M$ là cực đại và $W = \{ x \in U : u(x) = M \}$. Giả sử $W \ne U$. Vì $U$ liên thông và $W$ đóng trong $U$ và khác rỗng, $W$ không mở. Vậy có một $y \in W$ sao cho mỗi quả cầu quanh $y$ đều chứa điểm của $U \setminus W$. Lấy $d > 0$ với $B(y, 2d) \subseteq U$ và một điểm $p \in B(y, d)$ với $u(p) < M$. Khoảng cách $\rho$ từ $p$ tới $W$ thỏa mãn $0 < \rho \le |p - y| < d$. Quả cầu $\bar B(p, d)$ nằm trong $U$. Vậy khoảng cách đạt được tại một điểm $z \in W$, và $u < M$ trên $B(p, \rho)$.
+3. Gọi $M$ là cực đại và $W = \{ x \in U : u(x) = M \}$. Giả sử $W \ne U$. Vì $U$ liên thông và $W$ đóng trong $U$ và khác rỗng, $W$ không mở. Vậy có một $y \in W$ sao cho mỗi hình cầu quanh $y$ đều chứa điểm của $U \setminus W$. Lấy $d > 0$ với $B(y, 2d) \subseteq U$ và một điểm $p \in B(y, d)$ với $u(p) < M$. Khoảng cách $\rho$ từ $p$ tới $W$ thỏa mãn $0 < \rho \le |p - y| < d$. Hình cầu $\bar B(p, d)$ nằm trong $U$. Vậy khoảng cách đạt được tại một điểm $z \in W$, và $u < M$ trên $B(p, \rho)$.
    Theo phần 2, đạo hàm của $u$ tại $z$ theo hướng $z - p$ dương. Nhưng $z$ là một điểm của $U$ mà tại đó $u$ đạt cực đại, nên $\nabla u(z) = 0$. Đây là một mâu thuẫn, và $W = U$.
 :::
 

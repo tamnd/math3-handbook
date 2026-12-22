@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $V$ là một tập mở bị chặn trong $\mathbb{R}^n$ có biên trơn, và cho $\nu$ là pháp tuyến đơn vị hướng ra ngoài của nó. Cho $F$ là một trường vectơ lớp $C^1$ trên một tập mở chứa bao đóng $\bar V$. Khi đó
 $$ \int_V \operatorname{div} F \, dx = \int_{\partial V} F \cdot \nu \, dS . $$ {#eq:plp-divergence}
-Ở đây $dS$ là độ đo mặt của biên, một tập có số chiều $n - 1$. Đây là [[divergence-theorem|định lý divergence]]. N2 phát biểu nó cho các khối trong $\mathbb{R}^3$ ở @thm:gauss-general, và nói rằng nó đúng trong $\mathbb{R}^n$. Ta dùng dạng tổng quát mà không chứng minh. Cuốn sách này dùng nó từ đây trở đi, và các chứng minh của chương này chỉ dùng nó cho các quả cầu. Với $F = \nabla u$ ta có $\operatorname{div} F = \Delta u$ và $F \cdot \nu = \partial_\nu u$, tức là đạo hàm theo hướng pháp tuyến.
+Ở đây $dS$ là độ đo mặt của biên, một tập có số chiều $n - 1$. Đây là [[divergence-theorem|định lý divergence]]. N2 phát biểu nó cho các khối trong $\mathbb{R}^3$ ở @thm:gauss-general, và nói rằng nó đúng trong $\mathbb{R}^n$. Ta dùng dạng tổng quát mà không chứng minh. Cuốn sách này dùng nó từ đây trở đi, và các chứng minh của chương này chỉ dùng nó cho các hình cầu. Với $F = \nabla u$ ta có $\operatorname{div} F = \Delta u$ và $F \cdot \nu = \partial_\nu u$, tức là đạo hàm theo hướng pháp tuyến.
 
 Trên mặt cầu $\partial B(x, r)$, độ đo $dS$ bằng $r^{n-1}$ nhân với độ đo $\sigma$ của mặt cầu đơn vị $S^{n-1}$ (@def:cvar-surface-measure). Với $f$ liên tục,
 $$ \int_{\partial B(x, r)} f \, dS = r^{n-1} \int_{S^{n-1}} f(x + r\xi) \, d\sigma(\xi) . $$ {#eq:plp-sphere-scaling}
@@ -24,7 +24,7 @@ $$ M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} u(x + r\xi) \, d\sigma(\xi) =
 Nếu $u$ xác định tại $x$, ta đặt $M_u(x, 0) = u(x)$.
 :::
 
-Nếu $u$ liên tục trên $\bar B(x, R)$ thì $M_u(x, r)$ là một hàm liên tục của $r \in [0, R]$. Thật vậy, $u$ liên tục đều trên quả cầu compact này. Vậy khi $r$ thay đổi ít hơn một số $\delta$ nào đó, $u(x + r\xi)$ thay đổi ít hơn $\varepsilon$, đồng thời với mọi $\xi$.
+Nếu $u$ liên tục trên $\bar B(x, R)$ thì $M_u(x, r)$ là một hàm liên tục của $r \in [0, R]$. Thật vậy, $u$ liên tục đều trên hình cầu compact này. Vậy khi $r$ thay đổi ít hơn một số $\delta$ nào đó, $u(x + r\xi)$ thay đổi ít hơn $\varepsilon$, đồng thời với mọi $\xi$.
 
 ::: lemma lem:plp-mean-derivative (Đạo hàm của trung bình)
 Cho $u$ lớp $C^2$ trên một tập mở chứa $\bar B(x, R)$. Với $0 < r < R$,
@@ -34,26 +34,26 @@ $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n r^{n-1}} \int_{B(
 ::: proof
 Đạo hàm của $u(x + r\xi)$ theo $r$ là $\nabla u(x + r\xi) \cdot \xi$. Đạo hàm này liên tục trên tập compact $[0, R] \times S^{n-1}$, nên bị chặn bởi một hằng số. Độ đo $\sigma$ hữu hạn. Vậy @thm:mct-parameter-derivative cho phép lấy đạo hàm dưới dấu tích phân, và
 $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} \nabla u(x + r\xi) \cdot \xi \, d\sigma(\xi) = \frac{1}{n \omega_n r^{n-1}} \int_{\partial B(x, r)} \nabla u \cdot \nu \, dS , $$
-vì $\nu = \xi$ tại điểm $x + r\xi$. Định lý divergence @eq:plp-divergence cho quả cầu và $F = \nabla u$ cho ta khẳng định.
+vì $\nu = \xi$ tại điểm $x + r\xi$. Định lý divergence @eq:plp-divergence cho hình cầu và $F = \nabla u$ cho ta khẳng định.
 :::
 
 ::: theorem thm:plp-mean-value (Tính chất giá trị trung bình)
 Cho $u$ lớp $C^2$ trên tập mở $U \subseteq \mathbb{R}^n$.
 
-1. Nếu $u$ điều hòa trên $U$ thì với mỗi quả cầu đóng $\bar B(x, r) \subseteq U$
+1. Nếu $u$ điều hòa trên $U$ thì với mỗi hình cầu đóng $\bar B(x, r) \subseteq U$
 $$ u(x) = M_u(x, r) = \frac{1}{\omega_n r^n} \int_{B(x, r)} u \, dy . $$ {#eq:plp-mean-value}
-2. Nếu $u(x) = M_u(x, r)$ với mỗi quả cầu đóng $\bar B(x, r) \subseteq U$ thì $u$ điều hòa trên $U$.
+2. Nếu $u(x) = M_u(x, r)$ với mỗi hình cầu đóng $\bar B(x, r) \subseteq U$ thì $u$ điều hòa trên $U$.
 
 Công thức @eq:plp-mean-value cũng đúng nếu $u$ liên tục trên $\bar B(x, r)$ và điều hòa trên $B(x, r)$.
 :::
 
 ::: proof
-*Phần 1.* Quả cầu đóng là compact, nên có một quả cầu lớn hơn $\bar B(x, R)$ với $R > r$ nằm trong $U$. Theo @lem:plp-mean-derivative, đạo hàm của $s \mapsto M_u(x, s)$ bằng $0$ trên $(0, R)$. Vậy trung bình là hằng trên khoảng đó. Khi $s \to 0$, trung bình dần tới $u(x)$, và do đó $M_u(x, s) = u(x)$ với $0 < s < R$. Với quả cầu, tọa độ cực quanh $x$ (@thm:cvar-polar) cho
+*Phần 1.* Hình cầu đóng là compact, nên có một hình cầu lớn hơn $\bar B(x, R)$ với $R > r$ nằm trong $U$. Theo @lem:plp-mean-derivative, đạo hàm của $s \mapsto M_u(x, s)$ bằng $0$ trên $(0, R)$. Vậy trung bình là hằng trên khoảng đó. Khi $s \to 0$, trung bình dần tới $u(x)$, và do đó $M_u(x, s) = u(x)$ với $0 < s < R$. Với hình cầu, tọa độ cực quanh $x$ (@thm:cvar-polar) cho
 $$ \int_{B(x, r)} u \, dy = \int_0^r n \omega_n s^{n-1} M_u(x, s) \, ds = u(x) \int_0^r n \omega_n s^{n-1} \, ds = \omega_n r^n u(x) . $$ {#eq:plp-ball-from-spheres}
 
 *Khẳng định cuối.* Với $0 < s < r$, phần 1 áp dụng cho tập mở $B(x, r)$ cho $M_u(x, s) = u(x)$. Cho $s \to r$. Trung bình liên tục theo $s \in [0, r]$, nên $M_u(x, r) = u(x)$. Khi đó @eq:plp-ball-from-spheres đúng như trước.
 
-*Phần 2.* Giả sử $\Delta u(x) > 0$ tại một điểm $x \in U$ nào đó. Do tính liên tục, $\Delta u > 0$ trên một quả cầu $B(x, R)$ với $\bar B(x, R) \subseteq U$. Theo @lem:plp-mean-derivative, trung bình $M_u(x, r)$ tăng ngặt khi $0 < r < R$. Nhưng theo giả thiết nó có giá trị hằng $u(x)$. Đây là một mâu thuẫn. Nếu $\Delta u(x) < 0$, ta dùng $-u$.
+*Phần 2.* Giả sử $\Delta u(x) > 0$ tại một điểm $x \in U$ nào đó. Do tính liên tục, $\Delta u > 0$ trên một hình cầu $B(x, R)$ với $\bar B(x, R) \subseteq U$. Theo @lem:plp-mean-derivative, trung bình $M_u(x, r)$ tăng ngặt khi $0 < r < R$. Nhưng theo giả thiết nó có giá trị hằng $u(x)$. Đây là một mâu thuẫn. Nếu $\Delta u(x) < 0$, ta dùng $-u$.
 :::
 
 Trong mặt phẳng, công thức thứ nhất là @thm:harm-mean-value. @fig:plp-mean-value cho thấy một ví dụ.
@@ -65,7 +65,7 @@ Hàm điều hòa $u = e^x \cos y$. (a) Các đường mức, và đường trò
 Hàm $|x|^2$ không điều hòa, và trung bình của nó trên $\partial B(x, r)$ bằng $|x|^2 + r^2$. Hiệu $r^2$ khớp với @lem:plp-mean-derivative, vì $\Delta |x|^2 = 2n$ và $\int_0^r \frac{2n \omega_n s^n}{n \omega_n s^{n-1}} \, ds = r^2$.
 
 ::: example ex:plp-shell (Định lý Newton về vỏ cầu)
-Cho $a \in \mathbb{R}^3$, $a \ne 0$, và cho $u(x) = \frac{1}{|x - a|}$. Trung bình của $u$ trên mặt cầu $|x| = r$ bằng bao nhiêu? Theo @prop:plp-radial, $u$ điều hòa ngoài điểm $a$. Với $r < |a|$, quả cầu không chứa $a$, nên trung bình bằng $u(0) = \frac{1}{|a|}$.
+Cho $a \in \mathbb{R}^3$, $a \ne 0$, và cho $u(x) = \frac{1}{|x - a|}$. Trung bình của $u$ trên mặt cầu $|x| = r$ bằng bao nhiêu? Theo @prop:plp-radial, $u$ điều hòa ngoài điểm $a$. Với $r < |a|$, hình cầu không chứa $a$, nên trung bình bằng $u(0) = \frac{1}{|a|}$.
 
 Với $r > |a|$ có một điểm kỳ dị bên trong, và ta tính trực tiếp. Quay các trục sao cho $a$ nằm trên trục thứ ba. Với $x = r\xi$, đặt $t = \xi_3$, khi đó $|x - a|^2 = r^2 + |a|^2 - 2r|a|t$. Trong tọa độ cầu (@thm:spherical-integral), $t = \cos \theta$ và trung bình của một hàm của $t$ bằng $\frac12 \int_{-1}^1 \dots \, dt$. Vậy
 $$ M_u(0, r) = \frac12 \int_{-1}^1 \frac{dt}{\sqrt{r^2 + |a|^2 - 2r|a|t}} = \frac{(r + |a|) - \big| r - |a| \big|}{2r|a|} = \frac{1}{\max(r, |a|)} . $$ {#eq:plp-newton}
@@ -83,7 +83,7 @@ Trung bình của $1/|x - a|$ trên mặt cầu $|x| = r$ trong $\mathbb{R}^3$, 
 Phần 2 của định lý giả thiết rằng $u$ có các đạo hàm cấp hai. Bây giờ ta bỏ giả thiết này.
 
 ::: theorem thm:plp-converse (Đảo của tính chất giá trị trung bình)
-Cho $u$ liên tục trên $U$, và cho $u(x) = M_u(x, r)$ với mỗi quả cầu đóng $\bar B(x, r) \subseteq U$. Khi đó $u$ có các đạo hàm liên tục mọi cấp trên $U$, và $u$ điều hòa.
+Cho $u$ liên tục trên $U$, và cho $u(x) = M_u(x, r)$ với mỗi hình cầu đóng $\bar B(x, r) \subseteq U$. Khi đó $u$ có các đạo hàm liên tục mọi cấp trên $U$, và $u$ điều hòa.
 :::
 
 ::: proof
