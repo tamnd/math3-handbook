@@ -113,7 +113,7 @@ Suppose that it is abelian. Then $2\colon \mathbb{Z} \to \mathbb{Z}$ is the comp
 ::: solution exr:dcat-standard
 *Property 1.* Let $X$ be in the first class and $Y$ in the second one. We may replace $Y$ by $\tau^{\ge 1}Y$, so $Y^i = 0$ for $i < 1$. Let $X \leftarrow W \to Y$ be a roof. Then $H^i(W) = 0$ for $i > 0$, so $\tau^{\le 0}W \to W$ is a quasi-isomorphism, and we may replace $W$ by $\tau^{\le 0}W$. Now $W$ and $Y$ have no common degree with nonzero terms, so $W \to Y$ is $0$.
 
-*Property 2.* We have $H^i(X[1]) = H^{i+1}(X)$ and $H^i(Y[-1]) = H^{i-1}(Y)$, so the conditions become weaker.
+*Property 2.* We have $H^i(X[1]) = H^{i+1}(X)$ and $H^i(Y[-1]) = H^{i-1}(Y)$, so $X[1]$ has no cohomology above degree $-1$, and $Y[-1]$ has none below degree $2$. Both stay in their classes.
 
 *Property 3.* This is the triangle @eq:dcat-truncation for $n = 0$.
 :::
@@ -129,8 +129,8 @@ Suppose that it is abelian. Then $2\colon \mathbb{Z} \to \mathbb{Z}$ is the comp
 :::
 
 ::: solution exr:dcat-reconstruction
-1. For two Serre functors $S$ and $S'$ we have $\operatorname{Hom}(B, SA) \cong \operatorname{Hom}(A, B)^\ast \cong \operatorname{Hom}(B, S'A)$, natural in $B$ and $A$. By the Yoneda lemma $S \cong S'$. Let $\Phi\colon \mathcal{T} \to \mathcal{T}'$ be an equivalence. Then $\operatorname{Hom}(\Phi B, \Phi SA) \cong \operatorname{Hom}(A, B)^\ast \cong \operatorname{Hom}(\Phi A, \Phi B)^\ast \cong \operatorname{Hom}(\Phi B, S'\Phi A)$, and every object is isomorphic to some $\Phi B$. So $\Phi S \cong S'\Phi$.
-2. If $\operatorname{Hom}(P, P)$ is a field, then $P$ has no idempotents except $0$ and $1$, so it is not a direct sum of two nonzero objects. By @exr:dcat-one-variable, $P \cong k[x]/(p^m)[n]$ with $p$ irreducible and $m \geq 1$. Its endomorphism ring is $k[x]/(p^m)$, and this is a field exactly when $m = 1$.
+1. For two Serre functors $S$ and $S'$ we have $\operatorname{Hom}(B, SA) \cong \operatorname{Hom}(A, B)^\ast \cong \operatorname{Hom}(B, S'A)$, natural in $B$ and $A$. By the Yoneda lemma $S \cong S'$. Let $\Phi\colon \mathcal{T} \to \mathcal{T}'$ be a $k$-linear equivalence. Then $\operatorname{Hom}(\Phi B, \Phi SA) \cong \operatorname{Hom}(A, B)^\ast \cong \operatorname{Hom}(\Phi A, \Phi B)^\ast \cong \operatorname{Hom}(\Phi B, S'\Phi A)$, and every object is isomorphic to some $\Phi B$. So $\Phi S \cong S'\Phi$.
+2. If $\operatorname{Hom}(P, P)$ is a field, then $P$ has no idempotents except $0$ and $1$, so it is not a direct sum of two nonzero objects. By @exr:dcat-one-variable, $P$ is a sum of shifts of modules $k[x]/(f)$. By the Chinese remainder theorem each of them is a sum of modules $k[x]/(p^m)$. So $P \cong k[x]/(p^m)[n]$ with $p$ irreducible and $m \geq 1$. Its endomorphism ring is $k[x]/(p^m)$, and this is a field exactly when $m = 1$.
 3. This part is a project. A point $x$ of a variety of dimension $n$ gives a skyscraper sheaf $P$ with $SP \cong P[n]$, with $\operatorname{Hom}(P, P[i]) = 0$ for $i < 0$, and with a field $\operatorname{Hom}(P, P)$. These conditions use only $S$ and the shift. If the canonical or the anticanonical class is ample, no other objects satisfy them, up to shift. On an elliptic curve the canonical class is trivial, so $S$ is the shift by $1$. Then each line bundle satisfies the conditions too.
 :::
 

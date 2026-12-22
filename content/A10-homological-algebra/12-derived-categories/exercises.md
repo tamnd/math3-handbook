@@ -65,7 +65,7 @@ Prove @prop:dcat-tilt. (Hint: for property 3 take the subcomplex $A \subseteq X$
 ::: exercise exr:dcat-reconstruction {level=4 source=bondalorlov2001}
 When does a derived category determine the space? Let $\mathcal{T}$ be a $k$-linear triangulated category with finite dimensional groups of morphisms. A *Serre functor* is an equivalence $S$ of $\mathcal{T}$ with natural isomorphisms $\operatorname{Hom}(A, B) \cong \operatorname{Hom}(B, SA)^\ast$.
 
-1. Show that a Serre functor is unique up to isomorphism, and that it commutes with every equivalence up to isomorphism.
+1. Show that a Serre functor is unique up to isomorphism, and that it commutes with every $k$-linear equivalence up to isomorphism.
 2. Let $\mathcal{T}$ be the category of the complexes over $k[x]$ whose total cohomology has finite dimension. The shift by $1$ is a Serre functor on it. Show that the objects $P$ for which $\operatorname{Hom}(P, P)$ is a field are the shifts of the modules $k[x]/(p)$ with $p$ irreducible.
 3. Project. Bondal and Orlov prove that a smooth projective variety whose canonical or anticanonical class is ample can be reconstructed from its derived category of coherent sheaves. Read how they find the points with the Serre functor. Why does the method fail for an elliptic curve?
 :::

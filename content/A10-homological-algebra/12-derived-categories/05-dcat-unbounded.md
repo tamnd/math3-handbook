@@ -48,7 +48,9 @@ is exact, since each element of $X$ lies in some $X_n$. So the cone of $1 - i$ i
 
 *Part 2.* Let $X_n = \tau^{\ge -n}X$ with the quotient maps $q_n\colon X_{n+1} \to X_n$. In each degree $q_n$ is onto, and it is the identity for large $n$. So the limit of the tower is $X$, and by @thm:drvf-lim the sequence
 $$ 0 \to X \to \prod\nolimits_n X_n \xrightarrow{1 - q} \prod\nolimits_n X_n \to 0 $$ {#eq:dcat-cotelescope}
-is exact. Let $X_n \to I_n$ be quasi-isomorphisms to complexes of injective modules that are bounded below. By @prop:resl-qis-hom there are morphisms $I_{n+1} \to I_n$ over $q_n$, up to homotopy. Let $I$ be the cone of $1 - q$ on $\prod I_n$, shifted by $-1$. Products of modules are exact, so $\prod X_n \to \prod I_n$ is a quasi-isomorphism. The rest is as in part 1.
+is exact. Let $X_n \to I_n$ be quasi-isomorphisms to complexes of injective modules that are bounded below. By @prop:resl-qis-hom there are morphisms $p_n\colon I_{n+1} \to I_n$ over $q_n$, up to homotopy. Let $I$ be the cone of $1 - p$ on $\prod I_n$, shifted by $-1$. It has injective terms, and it is K-injective by @lem:dcat-k-closure.
+
+Products of modules are exact, so $\prod X_n \to \prod I_n$ is a quasi-isomorphism. As in part 1 it gives a quasi-isomorphism from $\operatorname{cone}(1 - q)[-1]$ to $I$. The morphism $x \mapsto ((x_n)_n, 0)$ from $X$ to $\operatorname{cone}(1 - q)[-1]$ is a quasi-isomorphism too. This is the dual of @prop:lexh-ses-cone for @eq:dcat-cotelescope. The composite $X \to I$ is the one we want.
 :::
 
 So every group of morphisms in $\mathsf{D}(R)$ can be computed without roofs. For all complexes $X$ and $Y$ of $R$-modules, with $P \to X$ and $Y \to I$ as in the theorem,

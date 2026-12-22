@@ -58,7 +58,7 @@ Three sizes of complexes of abelian groups, with examples. The perfect complexes
 Over $\mathbb{Z}$ the module $\mathbb{Z}/2$ is perfect, since it is isomorphic to $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$. Over $\mathbb{Z}/4$ it is not. If $P$ is a bounded complex of projective modules, then $\operatorname{Hom}(P, \mathbb{Z}/2[n]) = 0$ for all large $n$. But $\operatorname{Ext}_{\mathbb{Z}/4}^n(\mathbb{Z}/2, \mathbb{Z}/2) \neq 0$ for all $n \geq 0$. The complex $\mathbb{Z}/4 \xrightarrow{2} \mathbb{Z}/4$ of @ex:dcat-z4-complex is perfect, and its two cohomology modules are not.
 :::
 
-Such an example needs a ring of infinite global dimension.
+Over a left Noetherian ring such an example needs infinite global dimension.
 
 ::: proposition prop:dcat-perfect-finite (Rings of finite global dimension)
 Let $R$ be left Noetherian with finite global dimension. A complex $X$ is perfect exactly when $\bigoplus_i H^i(X)$ is finitely generated.

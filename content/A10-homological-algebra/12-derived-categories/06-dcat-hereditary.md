@@ -54,7 +54,7 @@ s.Rest[i-1] = chcx.Mul(s.Rest[i-1], v, k)
 s.Order[i] = diagonal(chcx.Mul(p, chcx.Mul(m, v, k), k))
 ```
 
-Step 3 changes $L^{i-1}$, which is allowed: $d$ is $0$ on $Z^{i-1}$, and the coboundaries of $L^{i-1}$ are not used again.
+Step 3 changes the basis of $L^{i-1}$. This does no harm to the step before, because $d^{i-2}$ has its values in $Z^{i-1}$, whose basis stays. The new basis of $Z^i$ does no harm to the next step, since $d^i$ is $0$ on $Z^i$.
 
 ## Two cohomology objects
 
@@ -94,5 +94,5 @@ The complex @eq:dcat-two-variables. From the generator of $H^1$ one step with $y
 ::: check chk:dcat-hereditary
 1. Which complexes of abelian groups are isomorphic in $\mathsf{D}(\mathsf{Ab})$ to a complex with zero differentials?
 2. Find $\operatorname{Hom}_{\mathsf{D}(\mathsf{Ab})}(X, X)$ for $X = \mathbb{Z}/2 \oplus \mathbb{Z}/2[-1]$.
-3. Let $X$ have $H^0(X) = \mathbb{Z}/2$ and $H^1(X) = \mathbb{Z}/2$ over $\mathbb{Z}/4$. How many isomorphism classes of such $X$ are there?
+3. Let $X$ have $H^0(X) = \mathbb{Z}/2$, $H^1(X) = \mathbb{Z}/2$ and no other cohomology over $\mathbb{Z}/4$. How many isomorphism classes of such $X$ are there?
 :::

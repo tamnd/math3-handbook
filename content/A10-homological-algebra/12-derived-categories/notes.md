@@ -8,7 +8,7 @@ After his seminar on local cohomology in 1961, Grothendieck wanted a duality the
 
 In 1978 Bernstein, Gelfand and Gelfand found that two different abelian categories of graded modules have the same bounded derived category. So the heart is not determined, and this was a surprise [@weibel1999]. The t-structures of @def:dcat-t-structure come from the work of Beilinson, Bernstein and Deligne on perverse sheaves [@beilinsonbernsteindeligne1982].
 
-For a long time most authors used complexes with a bound on one side, because their resolutions were known. In 1988 Spaltenstein resolved the unbounded ones, and he introduced the K-injective complexes [@spaltenstein1988]. Bökstedt and Neeman took the mapping telescope from topology and formed it in any triangulated category, which is our proof of @thm:dcat-unbounded [@bokstedtneeman1993]. They write that they heard of Spaltenstein's work only when their own article was already typed.
+For a long time most authors used complexes with a bound on one side, because their resolutions were known. In 1988 Spaltenstein resolved the unbounded ones, with K-injective complexes, whose definition he credits to J. Bernstein [@spaltenstein1988]. Bökstedt and Neeman took the mapping telescope from topology and formed it in any triangulated category with countable direct sums, which is our proof of @thm:dcat-unbounded [@bokstedtneeman1993]. They write that they heard of Spaltenstein's work only when their own article was already typed.
 
 ## Where it goes
 

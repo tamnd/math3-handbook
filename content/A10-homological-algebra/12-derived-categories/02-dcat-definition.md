@@ -48,7 +48,7 @@ The first sentence is @thm:tria-verdier-quotient, with the triangulated category
 The triangle $A \xrightarrow{f} B \xrightarrow{\iota} \operatorname{cone}(f) \xrightarrow{\pi} A[1]$ is distinguished in $\mathsf{K}(\mathcal{A})$, so its image is distinguished. By @prop:lexh-ses-cone, $\varphi$ is a quasi-isomorphism, and $\varphi\iota = g$. So $(1, 1, Q(\varphi))$ is an isomorphism from this image to @eq:dcat-triangle. A morphism of short exact sequences gives a morphism of the cones that commutes with $\varphi$ and $\pi$, so $h$ is natural. By @eq:lexh-sign, $H^i(h) = H^i(\pi)H^i(\varphi)^{-1} = -\delta$.
 :::
 
-In $\mathsf{K}(\mathcal{A})$ only the degreewise split sequences gave triangles. Now every short exact sequence does. For one complex $X$, @prop:chcx-truncation gives the *truncation triangle*
+In $\mathsf{K}(\mathcal{A})$ a short exact sequence gives a triangle if it is split in each degree, but not in general. Now every short exact sequence does. For one complex $X$, @prop:chcx-truncation gives the *truncation triangle*
 $$ \tau^{\le n}X \to X \to \tau^{\ge n+1}X \to (\tau^{\le n}X)[1] . $$ {#eq:dcat-truncation}
 The truncations send quasi-isomorphisms to quasi-isomorphisms, so they are functors on $\mathsf{D}(\mathcal{A})$, and @eq:dcat-truncation is natural. In particular each object of $\mathsf{D}^+(\mathcal{A})$ is isomorphic to a complex that is bounded below, namely to $\tau^{\ge n}X$ for a small $n$. The same holds for $\mathsf{D}^-(\mathcal{A})$ and $\mathsf{D}^b(\mathcal{A})$.
 
@@ -64,7 +64,7 @@ Let $X = \bigoplus X_j$ with the inclusions $u_j$, and let $f_j\colon X_j \to Y$
 
 ## Are the morphisms a set?
 
-The roofs from $A$ to $B$ use all quasi-isomorphisms $W \to A$, and these do not form a set. So nothing in the construction says that the morphisms $A \to B$ of $\mathsf{D}(\mathcal{A})$ form a set. In the cases of this volume they do. The next two sections show that $\operatorname{Hom}(A, B)$ is a set if $B$ is in $\mathsf{D}^+(\mathcal{A})$ and $\mathcal{A}$ has enough injectives. @sec:dcat-unbounded gives the same for all complexes of modules. The tool is always the following proposition.
+The roofs from $A$ to $B$ use all quasi-isomorphisms $W \to A$, and these do not form a set. So nothing in the construction says that the morphisms $A \to B$ of $\mathsf{D}(\mathcal{A})$ form a set. For a general $\mathcal{A}$ we assume it, as in @def:tria-calculus. In the cases of this volume it is true. The next two sections show that $\operatorname{Hom}(A, B)$ is a set if $B$ is in $\mathsf{D}^+(\mathcal{A})$ and $\mathcal{A}$ has enough injectives. @sec:dcat-unbounded gives the same for all complexes of modules. The tool is always the following proposition.
 
 ::: proposition prop:dcat-hom (When no roof is needed)
 Let $P$ be a complex with $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(P, N) = 0$ for every acyclic $N$. Then for every complex $X$
