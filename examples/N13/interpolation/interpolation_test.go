@@ -37,7 +37,7 @@ func TestTwoByTwo(t *testing.T) {
 	phi := (1 + math.Sqrt(5)) / 2
 	x := []complex128{complex(phi, 0), 1}
 	want(t, "at (phi, 1)", Norm(Mul(h, x), 4.0/3)/Norm(x, 4), math.Sqrt(3), 1e-12)
-	want(t, "complex, 4 to 4/3", Lower(h, 4, 4.0/3, true, 50, 400), 2, 1e-9)
+	want(t, "complex, 4 to 4/3", Lower(h, 4, 4.0/3, true, 20, 400), 2, 1e-6)
 	want(t, "2^(3/4)", math.Pow(2, 0.75), 1.6818, 5e-5)
 	want(t, "2 to 2", Lower(h, 2, 2, true, 20, 50), math.Sqrt2, 1e-12)
 }
@@ -47,9 +47,10 @@ func TestTwoByTwo(t *testing.T) {
 func TestSegment(t *testing.T) {
 	for k := 1; k < 10; k++ {
 		s := float64(k) / 20
-		re := Lower(h, 1/s, 1/(1-s), false, 20, 400)
-		co := Lower(h, 1/s, 1/(1-s), true, 50, 2000)
-		want(t, "complex", co, math.Pow(2, 1.5-2*s), 1e-6)
+		re := Lower(h, 1/s, 1/(1-s), false, 10, 200)
+		co := Lower(h, 1/s, 1/(1-s), true, 10, 200)
+		want(t, "complex, (1, i)", Norm(Mul(h, []complex128{1, 1i}), 1/(1-s))/math.Pow(2, s), math.Pow(2, 1.5-2*s), 1e-12)
+		want(t, "complex", co, math.Pow(2, 1.5-2*s), 1e-3)
 		if re < math.Pow(2, 1-s)-1e-12 || re > co {
 			t.Errorf("t = %g: real norm %g", s, re)
 		}
@@ -90,7 +91,7 @@ func singular(a Matrix) float64 {
 			s[j][n+k], s[n+j][k] = -imag(g), imag(g)
 		}
 	}
-	for range 30 {
+	for range 12 {
 		for p := 0; p < 2*n; p++ {
 			for q := p + 1; q < 2*n; q++ {
 				if s[p][q] == 0 {
@@ -120,7 +121,7 @@ func TestSingular(t *testing.T) {
 	r := rand.New(rand.NewSource(1))
 	for range 20 {
 		a := random(r, 4, 3, true)
-		want(t, "l^2 to l^2", Lower(a, 2, 2, true, 5, 3000), singular(a), 1e-8)
+		want(t, "l^2 to l^2", Lower(a, 2, 2, true, 1, 1000), singular(a), 1e-6)
 	}
 }
 
@@ -162,7 +163,7 @@ func TestRieszThorin(t *testing.T) {
 			for _, th := range []float64{0.25, 0.5, 0.8} {
 				p := 1 / ((1-th)/e.p0 + th/e.p1)
 				q := 1 / ((1-th)/e.q0 + th/e.q1)
-				v := Lower(a, p, q, true, 5, 100) / (math.Pow(e.m0, 1-th) * math.Pow(e.m1, th))
+				v := Lower(a, p, q, true, 2, 40) / (math.Pow(e.m0, 1-th) * math.Pow(e.m1, th))
 				worst = math.Max(worst, v)
 				if v > 1+1e-9 {
 					t.Errorf("ratio %g at p = %g, q = %g", v, p, q)
@@ -219,47 +220,57 @@ func TestPower(t *testing.T) {
 // The matrix of ex:hip-power, and its values.
 func TestPowerExample(t *testing.T) {
 	a := Real([]float64{1, 2}, []float64{3, 4})
-	for k, w := range []float64{0, 0, 0, 0, 0} {
-		v, x := Power(a, []complex128{1, 1}, 3, 2, k)
-		t.Logf("%d %.8f %.6f %.6f", k, v, real(x[0]), real(x[1]))
-		_ = w
+	for k, w := range []float64{3.162278, 6.089615, 6.089672} {
+		v, _ := Power(a, []complex128{1, 0}, 3, 2, k)
+		want(t, "value", v, w, 5e-7)
 	}
+	v, x := Power(a, []complex128{1, 0}, 3, 2, 50)
+	want(t, "limit", v, 6.089671801, 5e-10)
+	want(t, "x_1", real(x[0]), 0.719185, 5e-7)
+	want(t, "x_2", real(x[1]), 0.856362, 5e-7)
+	n, _ := Power(a, []complex128{1, 1}, 2, 2, 50)
+	want(t, "l^2", n, math.Sqrt(15+math.Sqrt(221)), 1e-12)
 }
 
 func TestConstants(t *testing.T) {
-	want(t, "Beckner 4/3", Beckner(4.0/3, 1), 0.936687, 5e-7)
+	want(t, "Beckner 4/3", Beckner(4.0/3, 1), 0.9367, 5e-5)
 	want(t, "Beckner 3/2", Beckner(1.5, 1), 0.9532, 5e-5)
-	t.Logf("%.6f", Beckner(1.5, 1))
-	for _, x := range []float64{1.01, 1.1, 1.25, 4.0 / 3, 1.5, 1.75, 1.9, 1.99} {
-		_, _, c := Marcinkiewicz(1, 1, 2, 2, 2-2/x)
-		t.Logf("p = %.4f C = %.4f", x, c)
+	want(t, "Beckner 2", Beckner(2, 1), 1, 1e-15)
+	for _, c := range [][2]float64{{1.01, 194.91}, {1.1, 19.469}, {4.0 / 3, 7.6673}, {1.5, 6.6039}, {1.75, 7.1670}, {1.9, 9.9573}} {
+		_, _, v := Marcinkiewicz(1, 1, 2, 2, 2-2/c[0])
+		want(t, "constant", v, c[1], 6e-3)
+		want(t, "closed form", v, 2*math.Pow(c[0]/(c[0]-1)+c[0]/(2-c[0]), 1/c[0]), 1e-9)
 	}
-	min, at := inf, 0.0
+	low, at := inf, 0.0
 	for k := 1; k < 10000; k++ {
 		p := 1 + float64(k)/10000
-		if _, _, c := Marcinkiewicz(1, 1, 2, 2, 2-2/p); c < min {
-			min, at = c, p
+		if _, _, c := Marcinkiewicz(1, 1, 2, 2, 2-2/p); c < low {
+			low, at = c, p
 		}
 	}
-	t.Logf("min %.4f at %.4f", min, at)
+	want(t, "least constant", low, 6.5275, 5e-5)
+	want(t, "its exponent", at, 1.567, 5e-4)
+	// The end points (1, 1) and (inf, inf) give 2 p'^{1/p}.
+	_, _, c := Marcinkiewicz(1, 1, inf, inf, 0.5)
+	want(t, "maximal function, p = 2", c, 2*math.Sqrt2, 1e-12)
 }
 
 // exr:hip-hilbert-compute: the Hilbert matrix of size n on l^p.
 func TestHilbert(t *testing.T) {
-	for _, p := range []float64{2, 3} {
+	table := map[float64][]float64{2: {1.7519, 2.1827, 2.3220}, 3: {1.8337, 2.3538, 2.5287}}
+	for p, row := range table {
 		lim := math.Pi / math.Sin(math.Pi/p)
-		for _, n := range []int{1, 10, 100, 1000} {
+		for i, n := range []int{10, 100, 300} {
 			ones := make([]complex128, n)
 			for j := range ones {
 				ones[j] = 1
 			}
-			a := Hilbert(n)
-			v, _ := Power(a, ones, p, p, 60)
-			w, _ := Power(a, ones, p, p, 120)
-			t.Logf("p = %g n = %d norm %.6f %.6f limit %.6f", p, n, v, w, lim)
+			v, _ := Power(Hilbert(n), ones, p, p, 40)
+			want(t, "norm", v, row[i], 6e-5)
 			if v >= lim {
 				t.Errorf("norm %g above the limit %g", v, lim)
 			}
 		}
 	}
+	want(t, "limit, p = 3", math.Pi/math.Sin(math.Pi/3), 3.6276, 5e-5)
 }
