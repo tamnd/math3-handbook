@@ -15,7 +15,7 @@ Almost surely $\mathcal{Z}$ is closed and unbounded, and its Lebesgue measure is
 ::: proof
 The path is continuous, so $\mathcal{Z}$ is closed. By @thm:bpth-lil, almost surely $B$ takes positive and negative values at arbitrarily large times. Between two such times lies a zero, so $\mathcal{Z}$ is unbounded.
 
-For the measure, let $B^n_t = B_{\lfloor nt \rfloor / n}$. The map $(t, \omega) \mapsto B^n_t(\omega)$ is constant in $t$ on each interval $[\frac kn, \frac{k+1}{n})$, so it is measurable on $[0, \infty) \times \Omega$. Each path is continuous, so $B^n_t(\omega) \to B_t(\omega)$ for all $t$ and $\omega$, and $(t, \omega) \mapsto B_t(\omega)$ is measurable. So the set $\{(t, \omega) : B_t(\omega) = 0\}$ is measurable. By Tonelli's theorem (N6, @thm:fub-tonelli) the Lebesgue measure $\lambda(\mathcal{Z})$ is a random variable, and
+For the measure, let $B^n_t = B_{\lfloor nt \rfloor / n}$. The map $(t, \omega) \mapsto B^n_t(\omega)$ is constant in $t$ on each interval $[\frac kn, \frac{k+1}{n})$, so it is measurable on $[0, \infty) \times \Omega$. Each path is continuous, so $B^n_t(\omega) \to B_t(\omega)$ for all $t$ and $\omega$, and $(t, \omega) \mapsto B_t(\omega)$ is measurable. So the set $\{(t, \omega) : B_t(\omega) = 0\}$ is measurable. By Tonelli's theorem (@thm:fub-tonelli) the Lebesgue measure $\lambda(\mathcal{Z})$ is a random variable, and
 $$ \mathbb{E}[\lambda(\mathcal{Z})] = \int_0^\infty \mathbb{P}(B_t = 0) \, dt = 0 , $$
 since $B_t \sim N(0, t)$ has no atoms for $t > 0$. A variable that is at least $0$ and has the mean $0$ is $0$ almost surely.
 :::

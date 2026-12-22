@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/G2-classical-geometry/99-back/04-g2-where-next.md
-source_hash: "d93604df"
+source_hash: "377499b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ G3 đo độ cong trên một mặt bằng dạng cơ bản thứ nhất và d�
 
 ## G8 Hình học Riemann
 
-G8 nghiên cứu độ dài, góc và độ cong trên một đa tạp có số chiều bất kỳ. Các không gian có độ cong không đổi của nó là mặt cầu, không gian Euclid và không gian hyperbolic, tức là ba hình học của cột mốc trong mỗi số chiều, và hyperboloid của Chương 10 mở rộng tới chúng với dạng $x_1^2 + \cdots + x_n^2 - x_{n+1}^2$. Các định lý so sánh đo một đa tạp bằng cách so nó với ba không gian mẫu này. G8 cần G3 và G4 Đa tạp.
+G8 nghiên cứu độ dài, góc và độ cong trên một đa tạp có số chiều bất kỳ. Các không gian có độ cong không đổi của nó là mặt cầu, không gian Euclid và không gian hyperbolic, tức là ba hình học của cột mốc trong mỗi số chiều, và hyperboloid của Chương 10 mở rộng tới chúng với dạng $x_1^2 + \cdots + x_n^2 - x_{n+1}^2$. Các định lý so sánh đo một đa tạp bằng cách so nó với ba không gian mẫu này. G8 cần G3, G4 Đa tạp và G5 Tôpô đại số.
 
 ## N5 Giải tích phức
 

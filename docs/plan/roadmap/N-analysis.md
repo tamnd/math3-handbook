@@ -340,7 +340,7 @@ level: graduate
 prereqs: [N8]
 pages: 400
 msc: [47A, 47B, 81Q, 35P]
-status: planned
+status: writing
 ```
 
 **Why read it.** The operators of quantum mechanics and of PDE are unbounded, and the spectral theorem of N7 does not apply to them. This volume gives the spectral theorem for unbounded self-adjoint operators, the tests that show an operator is self-adjoint, and the methods that locate its spectrum.
@@ -365,7 +365,7 @@ level: graduate
 prereqs: [N8]
 pages: 450
 msc: [42B, 42A]
-status: planned
+status: writing
 ```
 
 **Why read it.** Many estimates in PDE, geometry and number theory reduce to bounds for a few operators: maximal functions, singular integrals and Fourier multipliers. This volume proves those bounds and introduces the open problems of restriction and Kakeya, where the field is now most active.

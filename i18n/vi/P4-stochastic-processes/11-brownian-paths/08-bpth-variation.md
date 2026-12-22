@@ -1,12 +1,12 @@
 ---
 title: Biến phân và tích phân ngẫu nhiên
 source: content/P4-stochastic-processes/11-brownian-paths/08-bpth-variation.md
-source_hash: "d78f3e34"
+source_hash: "e8b6daad"
 translator: agent
 reviewed_by: ""
 ---
 
-P3 chứng minh rằng hầu chắc chắn quỹ đạo có biến phân toàn phần vô hạn trên mọi khoảng (P3, @prop:brown-unbounded-variation). Nhờ tính độc lập của các bước, ta thu được tốc độ tăng chính xác của các tổng. Với $t \ge 0$, đặt
+P3 chứng minh rằng hầu chắc chắn quỹ đạo có biến phân toàn phần vô hạn trên mọi khoảng (@prop:brown-unbounded-variation). Nhờ tính độc lập của các bước, ta thu được tốc độ tăng chính xác của các tổng. Với $t \ge 0$, đặt
 $$ V_n(t) = \sum_{1 \le k \le 2^n t} \big\lvert B_{k 2^{-n}} - B_{(k-1) 2^{-n}} \big\rvert . $$
 
 ::: proposition prop:bpth-infinite-variation (Tốc độ tăng của các tổng biến phân)
@@ -29,12 +29,12 @@ Một khoảng chứa các thời điểm nhị phân $r < r'$. Các tổng trê
 Tổng các giá trị tuyệt đối của số gia trên $[0, 1]$ cho năm quỹ đạo mô phỏng với $2^{20}$ bước, từ các hạt giống numpy $1$ đến $5$. (a) $V_n(1)$ theo thang logarit đối với $n$, cùng đường thẳng $\sqrt{2/\pi} \, 2^{n/2}$ nét đứt. (b) Thương $2^{-n/2} V_n(1)$. Với $n \ge 14$, mọi giá trị nằm giữa $0.791$ và $0.805$, và giới hạn là $0.7979$.
 :::
 
-Điều này có ý nghĩa gì đối với tích phân? Với $f$ liên tục và $\alpha$ có biến phân bị chặn, tích phân Riemann-Stieltjes $\int f \, d\alpha$ của N3 (@def:bv-rs-integral) tồn tại (N3, @thm:bv-rs-exists). Nó là giới hạn của các tổng $\sum_k f(x_k) (\alpha(t_k) - \alpha(t_{k-1}))$ với mọi cách chọn các điểm $x_k \in [t_{k-1}, t_k]$. Quỹ đạo của $B$ có biến phân vô hạn, và ngay tích phân đơn giản nhất cũng không tồn tại.
+Điều này có ý nghĩa gì đối với tích phân? Với $f$ liên tục và $\alpha$ có biến phân bị chặn, tích phân Riemann-Stieltjes $\int f \, d\alpha$ của N3 (@def:bv-rs-integral) tồn tại (@thm:bv-rs-exists). Nó là giới hạn của các tổng $\sum_k f(x_k) (\alpha(t_k) - \alpha(t_{k-1}))$ với mọi cách chọn các điểm $x_k \in [t_{k-1}, t_k]$. Quỹ đạo của $B$ có biến phân vô hạn, và ngay tích phân đơn giản nhất cũng không tồn tại.
 
 ::: example ex:bpth-stieltjes (Tích phân của B theo B)
 Cho $t > 0$ và $t_k = k t 2^{-n}$, $0 \le k \le 2^n$, và viết $\Delta_k = B_{t_k} - B_{t_{k-1}}$. So sánh các tổng lấy tại đầu mút trái và đầu mút phải,
 $$ L_n = \sum_{k=1}^{2^n} B_{t_{k-1}} \Delta_k , \qquad R_n = \sum_{k=1}^{2^n} B_{t_k} \Delta_k . $$
-Tổng của chúng là $\sum_k (B_{t_k}^2 - B_{t_{k-1}}^2) = B_t^2$, và hiệu của chúng là $R_n - L_n = \sum_k \Delta_k^2 \to t$ hầu chắc chắn (P3, @thm:brown-quadratic-variation). Vậy hầu chắc chắn
+Tổng của chúng là $\sum_k (B_{t_k}^2 - B_{t_{k-1}}^2) = B_t^2$, và hiệu của chúng là $R_n - L_n = \sum_k \Delta_k^2 \to t$ hầu chắc chắn (@thm:brown-quadratic-variation). Vậy hầu chắc chắn
 $$ L_n \to \tfrac12 (B_t^2 - t) , \qquad R_n \to \tfrac12 (B_t^2 + t) . $$
 Hai giới hạn khác nhau, nên hầu chắc chắn $\int_0^t B \, dB$ không tồn tại như một tích phân Riemann-Stieltjes. Cách chọn điểm có ảnh hưởng, dù phân hoạch mịn đến đâu.
 :::

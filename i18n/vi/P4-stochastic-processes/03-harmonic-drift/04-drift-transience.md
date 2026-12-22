@@ -1,7 +1,7 @@
 ---
 title: Tính tạm thời qua hàm thử
 source: content/P4-stochastic-processes/03-harmonic-drift/04-drift-transience.md
-source_hash: "1af7625b"
+source_hash: "4cd0ac00"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ \mathbb{P}_x(\tau_F < \infty) \le \frac{f(x)}{\min_F f} . $$ {#eq:drift-escap
 
 ## Bước ngẫu nhiên trong không gian
 
-P1 đã chứng minh rằng bước ngẫu nhiên đơn giản trên $\mathbb{Z}^3$ là tạm thời, bằng các cận cho số đường đi với mỗi độ dài (P1, @thm:polya-recurrence). Trong @fig:drift-zd, tỉ lệ các bước ngẫu nhiên mô phỏng đã quay lại $0$ chững lại khi $d = 3$. Một hàm thử chứng minh điều này mà không cần đếm, và cho mọi số chiều $d \ge 3$ cùng một lúc.
+P1 đã chứng minh rằng bước ngẫu nhiên đơn giản trên $\mathbb{Z}^3$ là tạm thời, bằng các cận cho số đường đi với mỗi độ dài (@thm:polya-recurrence). Trong @fig:drift-zd, tỉ lệ các bước ngẫu nhiên mô phỏng đã quay lại $0$ chững lại khi $d = 3$. Một hàm thử chứng minh điều này mà không cần đếm, và cho mọi số chiều $d \ge 3$ cùng một lúc.
 
 ::: figure fig:drift-zd {fig=p4-drift-zd width=1.0}
 Tỉ lệ trong $20\,000$ bước ngẫu nhiên đơn giản trên $\mathbb{Z}^d$ từ $0$ đã quay lại $0$ tính đến thời điểm $n$, với $d = 1$, $2$ và $3$, từ hạt giống numpy $11$. Tại $n = 10^4$, các tỉ lệ là $0.99$, $0.74$ và $0.34$. Đường nét đứt là xác suất quay lại $0.3405$ trong không gian (P1, Mục 12.5).

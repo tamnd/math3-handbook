@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G7-algebraic-varieties/00-front/01-g7-how-to-use.md
-source_hash: "478a6c68"
+source_hash: "8802a187"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,14 +44,15 @@ Cuốn sách dành cho sinh viên năm thứ tư đại học đã học xong A7
 
 Bạn không cần đa tạp trơn, bó, phạm trù, giải tích phức hay hình học xạ ảnh. Bạn cần các phần sau của những cuốn trước.
 
-- Từ A7: lộ trình của nó đến cuốn sách này. Đó là các Chương 1 đến 9, các Mục 10.1 đến 10.3, và Chương 11. Hãy đọc cả Mục 10.4 về các miền Dedekind. Các chương này cho phổ nguyên tố, địa phương hóa, mở rộng nguyên, Nullstellensatz, chuẩn hóa Noether, định lý iđêan chính của Krull, hàm Hilbert, vành định giá rời rạc và vành địa phương chính quy.
+- Từ A7: lộ trình của nó đến cuốn sách này. Đó là các Chương 1 đến 9, các Mục 10.1 đến 10.3, và Chương 11. Hãy đọc cả các Mục 10.4 và 10.5 về các miền Dedekind, cho Chương 8. Các chương này cho phổ nguyên tố, địa phương hóa, mở rộng nguyên, Nullstellensatz, chuẩn hóa Noether, định lý iđêan chính của Krull, hàm Hilbert, vành định giá rời rạc và vành địa phương chính quy.
 - Từ G1: các Chương 1 đến 4 và các Mục 5.1 và 5.2. Chúng cho tôpô, ánh xạ liên tục, không gian con và tích, không gian liên thông, không gian compact và không gian Hausdorff.
-- Từ A5: Chương 1 cho bậc của một mở rộng, Chương 2 cho kết thức, Chương 4 cho các mở rộng tách được và định lý phần tử nguyên thủy, và Chương 11 cho bậc siêu việt và định lý Lüroth.
-- Từ A4: các Chương 1 đến 6 và 11. Chúng cho iđêan và vành thương, phân tích duy nhất trong các vành đa thức, và định lý cơ sở Hilbert cùng các đa tạp đầu tiên.
-- Từ A2: Chương 10 cho các dạng toàn phương, Chương 11 cho tích tensor, và các Mục 12.1 đến 12.5 cho lũy thừa ngoài và tọa độ Plücker.
+- Từ A5: Chương 1 cho bậc của một mở rộng, Chương 2 cho kết thức, Chương 4 cho các mở rộng tách được và định lý phần tử nguyên thủy, Mục 5.1 cho các trường hữu hạn, Mục 10.1 cho biệt thức, và Chương 11 cho bậc siêu việt và định lý Lüroth.
+- Từ A4: các Chương 1 đến 7 và 9 đến 11. Chúng cho iđêan và vành thương, phân tích duy nhất trong các vành đa thức, định lý phần dư Trung Hoa, dạng chuẩn Smith và dạng chuẩn Jordan, và định lý cơ sở Hilbert cùng các đa tạp đầu tiên.
+- Từ A6: Chương 5 cho tích tensor của các đại số, các Mục 9.3 và 9.4 cho độ dài của một môđun, và Mục 12.3 cho bổ đề Nakayama.
+- Từ A2: Mục 2.2 cho không gian thương, các Mục 3.1 đến 3.4 cho không gian đối ngẫu, và Chương 10 cho các dạng toàn phương. Hãy đọc cả Chương 11 cho tích tensor, và các Mục 12.1 đến 12.5 cho lũy thừa ngoài và tọa độ Plücker.
 - Từ A3: tác động của nhóm trong Chương 4, dùng cho các Chương 11 và 12.
 
-Bao đóng của cuốn sách này cũng chứa A1, A6, F1, F3, N1 và N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:g7-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bao đóng của cuốn sách này cũng chứa A1, F1, F3, N1 và N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:g7-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu. @sec:g7-recall liệt kê những gì cuốn sách nhắc lại từ các tập trước.
 
 ## Một chương diễn ra thế nào
 
@@ -111,7 +112,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Cột mốc: các Chương 1 và 2, các Mục 3.1 đến 3.7, 4.1 đến 4.7 và 5.1 đến 5.6. Sau đó đọc các Mục 10.1 đến 10.5 và 11.1 đến 11.4.
 - Lộ trình đến G13 Lược đồ: các Chương 1 đến 8, các Mục 9.1 đến 9.4, và Chương 12.
-- Lộ trình đến A11 Nhóm đại số: các Chương 1 đến 5 và các Mục 8.1, 8.2, 10.1 đến 10.4, 10.6 và 12.1 đến 12.7.
+- Lộ trình đến A11 Nhóm đại số: các Chương 1 đến 5 và các Mục 8.1, 8.2, 10.1 đến 10.4, 10.6 và 12.1 đến 12.7. Trong Mục 8.2, hãy bỏ qua các ví dụ về đường cong phẳng trơn. Chúng dùng các Mục 6.4 và 7.5, và không có gì trên lộ trình này cần đến chúng.
 - Lộ trình đến G29 Kỳ dị: các Chương 1 đến 9.
 - Lộ trình đến A28, A30 và C32: các Chương 1 đến 5 và 10, với các Mục 6.1 đến 6.4, 7.1 đến 7.4 và 7.7.
 - Một khóa học một học kỳ: các Chương 1 đến 7, rồi các Mục 10.1 đến 10.5 và 11.1 đến 11.4.

@@ -1,7 +1,7 @@
 ---
 title: Đảo thời gian và các mạng
 source: content/P4-stochastic-processes/06-chains-queues/08-ctq-networks.md
-source_hash: "d9cc77d5"
+source_hash: "0228b7d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$ \pi(y_0) \prod_{k=1}^{n} q(y_{k-1}, y_k) \, \exp\Big( -\sum_{k=0}^{n} q(y_k) 
 Khi đó quỹ đạo của $\hat X$ thăm $y_n, \ldots, y_0$ với các bước nhảy tại $T - t_n < \cdots < T - t_1$. Xích với ma trận $\hat Q$ xuất phát từ phân phối $\pi$ gán cho quỹ đạo đảo ngược này mật độ có $\pi(y_n) \prod_k \hat q(y_k, y_{k-1})$ thay cho $\pi(y_0) \prod_k q(y_{k-1}, y_k)$ và cùng thừa số mũ, vì $\hat q(x) = q(x)$. Theo định nghĩa, $\pi(y_k) \hat q(y_k, y_{k-1}) = \pi(y_{k-1}) q(y_{k-1}, y_k)$. Ta dùng đẳng thức này với $k = n, n - 1, \ldots, 1$, và hai mật độ bằng nhau. Vậy $\hat X$ và xích với ma trận $\hat Q$ gán cùng một xác suất cho mỗi biến cố có hữu hạn bước nhảy cho đến $T$. Với $\hat X$, các xác suất này có tổng bằng $1$, vì $X$ không bùng nổ. Vậy chúng có tổng bằng $1$ đối với xích kia, và xích này không bùng nổ trước $T$ khi xuất phát từ phân phối $\pi$. Ở đây $\pi > 0$ và $T$ tùy ý, nên $\hat Q$ không bùng nổ.
 :::
 
-Một xích sinh tử có phân phối dừng thì thỏa mãn cân bằng chi tiết (P3, @eq:mkv-detailed-balance). Vậy một hàng đợi M/M/c dừng trông giống nhau theo cả hai chiều thời gian. @fig:ctq-reversal cho thấy điều này với một người phục vụ.
+Một xích sinh tử có phân phối dừng thì thỏa mãn cân bằng chi tiết (@eq:mkv-detailed-balance). Vậy một hàng đợi M/M/c dừng trông giống nhau theo cả hai chiều thời gian. @fig:ctq-reversal cho thấy điều này với một người phục vụ.
 
 ::: figure fig:ctq-reversal {fig=p4-ctq-reversal width=1.0 panels=2}
 (a) Một quỹ đạo của hàng đợi M/M/1 dừng với $\lambda = 2$ và $\mu = 3$ trên $[0, 10]$, với hạt giống numpy $5$, các lần rời đi của nó được đánh dấu trên trục. (b) Cùng quỹ đạo đó trong thời gian đảo ngược. Các dấu bây giờ là các lần đến.
@@ -43,7 +43,7 @@ Cho $X$ là một xích sinh tử không bùng nổ, có cùng tốc độ sinh 
 :::
 
 ::: proof
-Ta xây dựng xích với hai loại đồng hồ. Một đồng hồ reo cho các lần sinh, với các khoảng cách độc lập có phân phối $\operatorname{Exp}(\lambda)$, và nó không phụ thuộc vào $X_0$. Khi xích đi vào một trạng thái $k \ge 1$, một đồng hồ mới với phân phối $\operatorname{Exp}(\mu_k)$ bắt đầu chạy cho một lần chết. Xích nhảy khi đồng hồ đầu tiên trong hai đồng hồ reo. Theo tính không nhớ, tại mỗi thời điểm nhảy, phần còn lại của đồng hồ sinh có phân phối $\operatorname{Exp}(\lambda)$ và độc lập với quá khứ. Vậy thời gian lưu ở $k$ là giá trị nhỏ nhất của các biến độc lập với các phân phối $\operatorname{Exp}(\lambda)$ và $\operatorname{Exp}(\mu_k)$. Xác suất để nó vượt quá $s$ và sau đó kết thúc bằng một lần sinh là $\int_s^\infty \lambda e^{-(\lambda + \mu_k) u} \, du = e^{-(\lambda + \mu_k) s} \frac{\lambda}{\lambda + \mu_k}$. Vậy thời gian lưu có phân phối $\operatorname{Exp}(\lambda + \mu_k)$, và nó độc lập với hướng của bước nhảy. Đây là các quy tắc của xích tối tiểu. Các lần sinh đến từ đồng hồ sinh, và đồng hồ này là một quá trình Poisson (P3, @thm:mkv-poisson-increments).
+Ta xây dựng xích với hai loại đồng hồ. Một đồng hồ reo cho các lần sinh, với các khoảng cách độc lập có phân phối $\operatorname{Exp}(\lambda)$, và nó không phụ thuộc vào $X_0$. Khi xích đi vào một trạng thái $k \ge 1$, một đồng hồ mới với phân phối $\operatorname{Exp}(\mu_k)$ bắt đầu chạy cho một lần chết. Xích nhảy khi đồng hồ đầu tiên trong hai đồng hồ reo. Theo tính không nhớ, tại mỗi thời điểm nhảy, phần còn lại của đồng hồ sinh có phân phối $\operatorname{Exp}(\lambda)$ và độc lập với quá khứ. Vậy thời gian lưu ở $k$ là giá trị nhỏ nhất của các biến độc lập với các phân phối $\operatorname{Exp}(\lambda)$ và $\operatorname{Exp}(\mu_k)$. Xác suất để nó vượt quá $s$ và sau đó kết thúc bằng một lần sinh là $\int_s^\infty \lambda e^{-(\lambda + \mu_k) u} \, du = e^{-(\lambda + \mu_k) s} \frac{\lambda}{\lambda + \mu_k}$. Vậy thời gian lưu có phân phối $\operatorname{Exp}(\lambda + \mu_k)$, và nó độc lập với hướng của bước nhảy. Đây là các quy tắc của xích tối tiểu. Các lần sinh đến từ đồng hồ sinh, và đồng hồ này là một quá trình Poisson (@thm:mkv-poisson-increments).
 :::
 
 ::: theorem thm:ctq-burke (Định lý Burke)

@@ -3,7 +3,7 @@ title: "Đa tạp đại số"
 slug: algebraic-varieties
 level: undergraduate
 year: 4
-budget: 450
+budget: 467
 prerequisites: [A7, G1]
 lean_lib: G7
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-cubic-surfaces
   - 12-spaces-with-functions
 source: content/G7-algebraic-varieties/volume.yaml
-source_hash: "008cf96c"
+source_hash: "3bc8a101"
 translator: agent
 reviewed_by: ""

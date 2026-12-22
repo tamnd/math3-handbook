@@ -97,7 +97,7 @@ $$ \int_0^\infty e^{-ar^3} \, dr = \frac{1}{3} a^{-1/3} \int_0^\infty s^{-2/3} e
 ::: solution exr:ppp-time-change
 The function $m$ is continuous and increasing, with $m(0) = 0$. For $0 < y < m(\infty)$ the set $\{t : m(t) \ge y\}$ is closed and not empty, so its minimum $g(y)$ exists. Moreover $g(y) \le t$ if and only if $y \le m(t)$.
 
-Let $Y_1 < Y_2 < \cdots$ be the arrival times of $(M_t)$. By @ex:ppp-line and @prop:ppp-restriction those in $(0, m(\infty))$ form a Poisson point process with Lebesgue measure as the intensity. The image of this measure under $g$ gives $[0, t]$ the mass of $\{y < m(\infty) : y \le m(t)\}$, which is $m(t)$. The sets $[0, t]$ form a π-system and have finite mass, so the image is $\lambda(s) \, ds$ by N6, @prop:salg-sigma-finite-uniqueness. By @thm:ppp-mapping the points $g(Y_i)$ form a Poisson point process with the intensity $\lambda(s) \, ds$.
+Let $Y_1 < Y_2 < \cdots$ be the arrival times of $(M_t)$. By @ex:ppp-line and @prop:ppp-restriction those in $(0, m(\infty))$ form a Poisson point process with Lebesgue measure as the intensity. The image of this measure under $g$ gives $[0, t]$ the mass of $\{y < m(\infty) : y \le m(t)\}$, which is $m(t)$. The sets $[0, t]$ form a π-system and have finite mass, so the image is $\lambda(s) \, ds$ by @prop:salg-sigma-finite-uniqueness. By @thm:ppp-mapping the points $g(Y_i)$ form a Poisson point process with the intensity $\lambda(s) \, ds$.
 
 The number of $i$ with $Y_i < m(\infty)$ and $g(Y_i) \le t$ is the number of $i$ with $Y_i \le m(t)$ and $Y_i < m(\infty)$. The event that some $Y_i$ is equal to $m(\infty)$ has probability $0$. Outside this event the number is $M_{m(t)}$, for all $t$ at once.
 

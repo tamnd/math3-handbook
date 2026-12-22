@@ -13,12 +13,12 @@ where $\Phi$ is the distribution function of $N(0, 1)$.
 :::
 
 ::: proof
-The functional $x \mapsto \max_t x(t)$ is continuous on $C[0, 1]$. A path that is linear between the times $\frac kn$ has its maximum at one of them. So $\max_{k \le n} S_k / (\sigma \sqrt n) = \max_t \widetilde{W}_n(t) \Rightarrow \max_{t \le 1} B_t$. The limit has the law of $\lvert B_1 \rvert$ by @cor:ctm-maximum. Its distribution function $2 \Phi(a) - 1$, $a \ge 0$, is continuous, so P3, @prop:wconv-cdf gives the last claim.
+The functional $x \mapsto \max_t x(t)$ is continuous on $C[0, 1]$. A path that is linear between the times $\frac kn$ has its maximum at one of them. So $\max_{k \le n} S_k / (\sigma \sqrt n) = \max_t \widetilde{W}_n(t) \Rightarrow \max_{t \le 1} B_t$. The limit has the law of $\lvert B_1 \rvert$ by @cor:ctm-maximum. Its distribution function $2 \Phi(a) - 1$, $a \ge 0$, is continuous, so @prop:wconv-cdf gives the last claim.
 :::
 
-For the steps $\pm 1$ this is P3, @eq:brown-walk-max-limit, which comes from an exact reflection of the walk. A walk with general steps jumps over the level, and an exact reflection is not possible. The theorem shows that the jump does not matter in the limit (@fig:dnsk-maximum).
+For the steps $\pm 1$ this is @eq:brown-walk-max-limit, which comes from an exact reflection of the walk. A walk with general steps jumps over the level, and an exact reflection is not possible. The theorem shows that the jump does not matter in the limit (@fig:dnsk-maximum).
 
-The mean converges too. By Doob's $L^2$ inequality (P3, @thm:mart-doob-lp) $\mathbb{E}[\max_k S_k^2] \le 4 n \sigma^2$, so the scaled maxima are uniformly integrable, and $\mathbb{E}[\max_{k \le n} S_k] / (\sigma \sqrt n) \to \sqrt{2/\pi} = 0.7979$ (P3, @prop:wconv-ui-means).
+The mean converges too. By Doob's $L^2$ inequality (@thm:mart-doob-lp) $\mathbb{E}[\max_k S_k^2] \le 4 n \sigma^2$, so the scaled maxima are uniformly integrable, and $\mathbb{E}[\max_{k \le n} S_k] / (\sigma \sqrt n) \to \sqrt{2/\pi} = 0.7979$ (@prop:wconv-ui-means).
 
 ::: example ex:dnsk-passage (How long until the walk reaches a level)
 Let the steps have the variance $1$, and let $T$ be the first $k$ with $S_k \ge 10$. The events $\{T \le m\}$ and $\{\max_{k \le m} S_k \ge 10\}$ are the same. With $a = 10 / \sqrt m$ the proposition suggests
@@ -50,7 +50,7 @@ $$ \mathbb{P}\big(A(\widetilde{W}_{2n}) = \tfrac kn\big) = u_{2k} \, u_{2n - 2k}
 ::: proof
 Each edge of the graph of $S$ lies above or below the axis. So $2n A(\widetilde{W}_{2n})$ is the number of the edges above it. Let $b_{k,n}$ be the probability that $2k$ of the $2n$ edges are above.
 
-For $k = 0$ no edge is above, so $\max_{j \le 2n} S_j = 0$. By P3, @thm:brown-walk-reflection the probability is $\mathbb{P}(S_{2n} = 0) + \mathbb{P}(S_{2n} = 1) = u_{2n}$. For $k = n$ use the symmetry.
+For $k = 0$ no edge is above, so $\max_{j \le 2n} S_j = 0$. By @thm:brown-walk-reflection the probability is $\mathbb{P}(S_{2n} = 0) + \mathbb{P}(S_{2n} = 1) = u_{2n}$. For $k = n$ use the symmetry.
 
 Let $1 \le k \le n - 1$, and assume the claim for all smaller $n$. There are edges on both sides, so the walk comes back to $0$. Let $f_{2r}$ be the probability that the first return is at the time $2r$. Before it all edges are on one side, on each side with the probability $\frac12$, and after it the walk starts afresh. So
 $$ b_{k,n} = \frac12 \sum_{r=1}^k f_{2r} \, b_{k-r, n-r} + \frac12 \sum_{r=1}^{n-k} f_{2r} \, b_{k, n-r} = \frac12 u_{2n-2k} \sum_{r=1}^k f_{2r} u_{2k-2r} + \frac12 u_{2k} \sum_{r=1}^{n-k} f_{2r} u_{2n-2k-2r} . $$
@@ -65,7 +65,7 @@ A walk that is at $0$ at the time $2k \ge 2$ had a first return, so $\sum_{r=1}^
 ::: proof
 *The functional $A$ is continuous at $B$ almost surely.* Let $x$ be a path whose zeros have the measure $0$, and let $\lVert x_n - x \rVert_\infty \to 0$. If $x(t) \ne 0$, then $x_n(t)$ has the sign of $x(t)$ for all large $n$. By dominated convergence $A(x_n) \to A(x)$. Almost surely the zeros of $B$ have the measure $0$ (@prop:bpth-zero-set). Also $A(x)$ is the limit of the continuous functionals $\int_0^1 \min(1, j \max(x(t), 0)) \, dt$ as $j \to \infty$, so $A$ is Borel. By @cor:dnsk-functionals $A(\widetilde{W}_n) \Rightarrow A(B)$ for all steps in part 2.
 
-*The law of $A(B)$.* Use the simple walk with $2n$ steps. Let $0 < a < b < 1$. By Stirling's formula (N1, @thm:stirling) $u_{2k} \sqrt{\pi k} \to 1$ as $k \to \infty$. For $an < k \le bn$ both $k$ and $n - k$ are at least $\min(a, 1 - b) \, n$. So, uniformly in these $k$, the product in @eq:dnsk-discrete-arcsine is $\frac{1 + o(1)}{\pi \sqrt{k (n - k)}}$, and
+*The law of $A(B)$.* Use the simple walk with $2n$ steps. Let $0 < a < b < 1$. By Stirling's formula (@thm:stirling) $u_{2k} \sqrt{\pi k} \to 1$ as $k \to \infty$. For $an < k \le bn$ both $k$ and $n - k$ are at least $\min(a, 1 - b) \, n$. So, uniformly in these $k$, the product in @eq:dnsk-discrete-arcsine is $\frac{1 + o(1)}{\pi \sqrt{k (n - k)}}$, and
 $$ \mathbb{P}\big(a < A(\widetilde{W}_{2n}) \le b\big) = (1 + o(1)) \sum_{an < k \le bn} \frac1n \cdot \frac{1}{\pi \sqrt{\frac kn (1 - \frac kn)}} \longrightarrow \int_a^b \frac{ds}{\pi \sqrt{s (1 - s)}} , $$
 since the sums are Riemann sums of a continuous function on $[a, b]$. If $a$ and $b$ are not atoms of the law of $A(B)$, the left side tends to $\mathbb{P}(a < A(B) \le b)$. All but countably many $a, b$ are of this kind. So on $(0, 1)$ the law of $A(B)$ has the arcsine density. The integral of this density is $1$, so nothing is left for the points $0$ and $1$.
 

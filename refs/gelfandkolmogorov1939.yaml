@@ -1,0 +1,11 @@
+key: gelfandkolmogorov1939
+type: article
+authors: [Israel Gelfand, Andrey Kolmogorov]
+title: On rings of continuous functions on topological spaces
+journal: Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS, Nouvelle Série
+volume: 22
+year: 1939
+pages: 11-15
+url: https://zbmath.org/3035106
+open: false
+note: Shows that a compact Hausdorff space is determined up to homeomorphism by the ring of the continuous functions on it.

@@ -1,12 +1,12 @@
 ---
 title: Không đâu đơn điệu
 source: content/P4-stochastic-processes/11-brownian-paths/05-bpth-nowhere.md
-source_hash: "5342bee6"
+source_hash: "3d8b066d"
 translator: agent
 reviewed_by: ""
 ---
 
-P3 chứng minh rằng hầu hết mọi quỹ đạo không có đạo hàm tại bất kỳ thời điểm nào (P3, @thm:brown-nowhere-differentiable). Một hàm đơn điệu có đạo hàm tại hầu hết mọi thời điểm (N6, @thm:ldiff-monotone), nên hầu như không quỹ đạo nào đơn điệu trên một khoảng. Các không điểm gần thời điểm $0$ cho một chứng minh trực tiếp ngắn gọn, và chúng còn giúp định vị các cực đại.
+P3 chứng minh rằng hầu hết mọi quỹ đạo không có đạo hàm tại bất kỳ thời điểm nào (@thm:brown-nowhere-differentiable). Một hàm đơn điệu có đạo hàm tại hầu hết mọi thời điểm (@thm:ldiff-monotone), nên hầu như không quỹ đạo nào đơn điệu trên một khoảng. Các không điểm gần thời điểm $0$ cho một chứng minh trực tiếp ngắn gọn, và chúng còn giúp định vị các cực đại.
 
 ::: proposition prop:bpth-nowhere-monotone (Không có khoảng đơn điệu)
 Hầu chắc chắn quỹ đạo không đơn điệu trên bất kỳ khoảng nào có độ dài dương.
