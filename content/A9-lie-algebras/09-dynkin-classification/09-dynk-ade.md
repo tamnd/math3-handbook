@@ -52,11 +52,11 @@ The same computation works when $\sigma$ has order $2$ and no edge joins two ver
 | $E_6$ | $\{2\}, \{4\}, \{3, 5\}, \{1, 6\}$ | $F_4$ |
 | $D_4$ | $\{2\}, \{1, 3, 4\}$ | $G_2$ |
 
+In $E_6$ the orbits form the chain $\{2\}, \{4\}, \{3, 5\}, \{1, 6\}$ with two long and two short roots, so it is the chain $1, 2, 3, 4$ of $F_4$ (@fig:dynk-folding). In $A_{2n-1}$ the only long root is the last one, as in $C_n$. In $D_{n+1}$ the only short root is the last one, as in $B_n$. So the types A, D and E contain the whole classification: the other four types are their images under symmetries.
+
 ::: figure fig:dynk-folding {fig=a9-dynk-folding width=0.95}
 Folding along a symmetry: $E_6$ gives $F_4$ (left) and $D_4$ gives $G_2$ (right). The vertices of an orbit stand above each other and have the same color. The numbers of the lower diagrams are those of $F_4$ and $G_2$.
 :::
-
-In $E_6$ the orbits form the chain $\{2\}, \{4\}, \{3, 5\}, \{1, 6\}$ with two long and two short roots, so it is the chain $1, 2, 3, 4$ of $F_4$ (@fig:dynk-folding). In $A_{2n-1}$ the only long root is the last one, as in $C_n$. In $D_{n+1}$ the only short root is the last one, as in $B_n$. So the types A, D and E contain the whole classification: the other four types are their images under symmetries.
 
 ::: check chk:dynk-ade
 1. How many indecomposable representations does a quiver with the graph $D_4$ have up to isomorphism?

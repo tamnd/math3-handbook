@@ -40,13 +40,15 @@ where the sum is over the pairs of different elements. For a joined pair $2(u, u
 5. The new set is linearly independent. By rule 3 the vertices $v_i$ and $v_j$ with $j > i + 1$ are not joined, since the chain between them would close to a cycle. So $(v, v) = k + 2(k - 1)(-\tfrac12) = 1$. Let $u \in U$ be outside the chain. If $u$ were joined to two vertices of the chain, there would be a cycle. So $u$ is joined to at most one $v_i$. Then $(u, v) = (u, v_i)$, or $(u, v) = 0$ if there is none. In both cases it is one of the four numbers, and $u$ has the same edges to $v$ as to the chain.
 :::
 
+@fig:dynk-contraction shows how the last two rules work together. A graph may satisfy rule 4 at each vertex. If we shrink a chain, the edges at its ends meet in one vertex, and there may be too many of them.
+
 ::: figure fig:dynk-contraction {fig=a9-dynk-contraction width=0.95}
 Rule 5: the chain $v_1, v_2, v_3$ of single edges on the left shrinks to one vertex $v = v_1 + v_2 + v_3$ on the right. The edges to the vertices $a$, $b$, $c$ and $d$ stay, and $v$ has four edges. So by rule 4 neither graph belongs to an admissible set.
 :::
 
-@fig:dynk-contraction shows how the last two rules work together. A graph may satisfy rule 4 at each vertex. If we shrink a chain, the edges at its ends meet in one vertex, and there may be too many of them.
-
 ## Forbidden graphs
+
+@fig:dynk-forbidden shows four graphs that break the rules.
 
 ::: figure fig:dynk-forbidden {fig=a9-dynk-forbidden width=1}
 Four graphs that no admissible set has: (a) a cycle, (b) a vertex with four edges, (c) two branch points, (d) two double edges. In (c) and (d) the colored chain shrinks to a vertex with four edges.

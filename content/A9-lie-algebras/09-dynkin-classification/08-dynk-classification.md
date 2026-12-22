@@ -42,11 +42,11 @@ For a root $\beta \in \Phi$ and $x \in L_\beta$, $h' \in H'$ we have $[h', a(x)]
 *The dimension.* The root space decomposition gives $\dim L = \ell + |\Phi| = \ell + 2N$. For the exceptional types the numbers of roots are $12$, $48$, $72$, $126$ and $240$.
 :::
 
+@fig:dynk-dimensions shows how the dimensions grow with the rank.
+
 ::: figure fig:dynk-dimensions {fig=a9-dynk-dimensions width=0.95}
 The dimensions of the simple Lie algebras of rank at most $8$. The series $B_n$ and $C_n$ have equal dimensions and share one curve, which starts at $n = 2$. The five exceptional algebras are drawn in color, with their dimensions.
 :::
-
-@fig:dynk-dimensions shows how the dimensions grow with the rank.
 
 ## What the proof rests on
 
@@ -80,11 +80,11 @@ The first and the third statement are in Chapter 1 (@prop:lalg-so4). The root sy
 The root system of $\mathfrak{so}_6$ is $D_3$ with the base $\varepsilon_1 - \varepsilon_2$, $\varepsilon_2 - \varepsilon_3$, $\varepsilon_2 + \varepsilon_3$. The first root is joined to the other two by single edges, and these two are orthogonal. So the diagram is a chain with three vertices, the diagram $A_3$. By @thm:dynk-cartan-determines and @thm:dynk-isomorphism, $\mathfrak{so}_6 \cong \mathfrak{sl}_4$.
 :::
 
+So each diagram that looks like a new case in @fig:dynk-low-rank is an old one. The proof gives no explicit map. For $\mathfrak{so}_6$ the exterior square of $\mathbb{C}^4$ gives one (@exr:dynk-so6). $\mathfrak{so}_2$ has dimension $1$ and is not semisimple.
+
 ::: figure fig:dynk-low-rank {fig=a9-dynk-low-rank width=0.95}
 Equal diagrams in small rank. $B_2$ and $C_2$ differ only by an exchange of the numbers. $D_2$ and $A_1 \times A_1$ are two vertices without an edge. In $D_3$ and $A_3$ the vertex $1$ of $D_3$ is the middle of the chain.
 :::
-
-So each diagram that looks like a new case in @fig:dynk-low-rank is an old one. The proof gives no explicit map. For $\mathfrak{so}_6$ the exterior square of $\mathbb{C}^4$ gives one (@exr:dynk-so6). $\mathfrak{so}_2$ has dimension $1$ and is not semisimple.
 
 ::: check chk:dynk-classification
 1. A simple Lie algebra has rank $4$ and dimension $36$. Which algebras are possible, and how can you decide between them?

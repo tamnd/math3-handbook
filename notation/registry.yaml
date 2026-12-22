@@ -1686,6 +1686,8 @@ symbols:
         meaning: the Lefschetz number of a map f of X to itself, the alternating sum of the traces of f_* on rational homology
       - scope: G6/05-divisors-line-bundles
         meaning: the Riemann-Roch space L(D) of a divisor D, the meromorphic functions f with div f + D >= 0, and 0
+      - scope: A9/09-dynkin-classification
+        meaning: the Lie algebra L(C) with the generators e_i, f_i, h_i and the Serre relations of a Cartan matrix C
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3684,6 +3686,8 @@ symbols:
         meaning: the Cartan matrix of k[G]
       - scope: A9/08-weyl-group
         meaning: the fundamental chamber of a base of a root system
+      - scope: A9/09-dynkin-classification
+        meaning: the Cartan matrix of a base of a root system, with the pairing of alpha_i and alpha_j in place (i, j)
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -4484,6 +4488,8 @@ symbols:
         meaning: the width of the neighbourhood N_2(theta) of the central path
       - scope: C8/06-rigid-bodies
         meaning: the Euler angle between the third axis of the body and the vertical
+      - scope: A9/09-dynkin-classification
+        meaning: the highest root of an irreducible root system
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -7151,6 +7157,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: D4/12-thresholds
         meaning: the expectation threshold of an up-set F, the largest p at which F is p-small, as q(F)
+      - scope: A9/09-dynkin-classification
+        meaning: the quadratic form q(d) of a quiver
   - latex: 'd^*'
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
@@ -7397,6 +7405,8 @@ symbols:
     volume: T4
     local:
       - scope: A9/08-weyl-group
+        meaning: the number of positive roots of a root system
+      - scope: A9/09-dynkin-classification
         meaning: the number of positive roots of a root system
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
@@ -8994,10 +9004,6 @@ symbols:
   - latex: 'F_4'
     meaning: the root system of rank 4 with 48 roots, and its diagram
     concept: dynkin-diagram
-    volume: A9
-  - latex: 'L(C)'
-    meaning: the Lie algebra with the generators e_i, f_i, h_i and the Serre relations of the Cartan matrix C
-    concept: serre-relations
     volume: A9
   - latex: '\mathfrak{e}_6'
     meaning: the exceptional Lie algebra of type E_6, of dimension 78

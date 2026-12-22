@@ -25,7 +25,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 7 you need [[root-system|root systems]], [[root-system-base|bases]], root strings (@prop:rsys-strings), the construction of positive roots (@prop:rsys-add-simple), [[irreducible-root-system|irreducible root systems]] and the classical examples (@prop:rsys-classical). From Chapter 6 you need the root spaces, the copies of $\mathfrak{sl}_2$ in them and the theorem on [[cartan-subalgebra|Cartan subalgebras]] (@thm:rtsp-conjugacy). Section 9.7 uses the [[free-lie-algebra|free Lie algebra]] of Chapter 10, which does not depend on this chapter. From A1 you need [[positive-definite|positive definite]] matrices (Chapter 12). Section 9.9 mentions [[quiver|quivers]] from A6 (Chapter 1).
+From Chapter 7 you need [[root-system|root systems]], [[root-system-base|bases]], root strings (@prop:rsys-strings), the construction of positive roots (@prop:rsys-add-simple), [[irreducible-root-system|irreducible root systems]] and the classical examples (@prop:rsys-classical). From Chapter 6 you need the root spaces, the copies of $\mathfrak{sl}_2$ in them and the theorem on [[cartan-subalgebra|Cartan subalgebras]] (@thm:rtsp-conjugacy). Section 9.7 uses the free Lie algebra (@def:pbw-free) of Chapter 10, which does not depend on this chapter. From A1 you need [[positive-definite|positive definite]] matrices (Chapter 12). Section 9.9 mentions [[quiver|quivers]] from A6 (Chapter 1).
 
 ## Conventions
 
