@@ -21,7 +21,7 @@ Let $N = n_1 + \dots + n_k$, and let $z_i$ be a chart at $p_i$ with $z_i(p_i) = 
 $$ \tilde\sigma = \sigma - \sum_i d(\chi_i G_i) $$ {#eq:hodg-smooth-representative}
 is $0$ near each $p_i$. So it is a smooth closed $1$-form on $X$. A different choice of $G_i$ adds a constant $c$ to it and $- d(c \chi_i)$ to $\tilde\sigma$, so the class $[\tilde\sigma] \in H^1(X; \mathbb{C})$ depends only on $\sigma$. The map $\sigma \mapsto [\tilde\sigma]$ is linear from a space of dimension $N + g$ to a space of dimension $2g$. Let $W_0$ be its kernel. Then $\dim W_0 \ge N - g$.
 
-*Back to functions.* Let $\sigma \in W_0$. Then $\tilde\sigma = dS$ with $S$ smooth on $X$, and $\sigma = df$ for $f = S + \sum_i \chi_i G_i$ off the points $p_i$. Since $\sigma$ has type $(1, 0)$, $\bar\partial f = 0$, so $f$ is holomorphic off the $p_i$. Near $p_i$, $f - G_i$ is constant, so $f$ is meromorphic at $p_i$. Since $\sigma$ has a pole of order at most $n_i + 1$, or no pole, $f \in V$. So the linear map $d \colon V \to W$ has an image that contains $W_0$. Its kernel is the space of constants, so $\dim V \ge (N - g) + 1$.
+*Back to functions.* Let $\sigma \in W_0$. Then $\tilde\sigma = dS$ with $S$ smooth on $X$, and $\sigma = df$ for $f = S + \sum_i \chi_i G_i$ off the points $p_i$. Since $\sigma$ has type $(1, 0)$, $\bar\partial f = 0$, so $f$ is holomorphic off the $p_i$. Near $p_i$, $f - G_i$ is constant, so $f$ is meromorphic at $p_i$. Since $\sigma$ has a pole of order at most $n_i + 1$, or no pole, $f \in V$. So the image of the linear map $d$ on $V$ contains $W_0$. Its kernel is the space of constants, so $\dim V \ge (N - g) + 1$.
 
 For the last statement take $k = 1$, $p_1 = p$ and $n_1 = g + 1$. Then $\dim V \ge 2$, so $V$ contains a function that is not constant. It is not holomorphic on $X$ by @thm:rsurf-compact-constant, so it has a pole at $p$.
 :::
@@ -49,8 +49,6 @@ Let $X$ be a compact Riemann surface.
 So a compact Riemann surface has as many meromorphic functions as a curve given by equations. Chapter 8 uses this to show that every compact Riemann surface is an algebraic curve.
 
 ## Dirichlet's principle
-
-Let us return to Riemann's starting point, now with proofs.
 
 ::: definition def:hodg-energy (Dirichlet energy)
 Let $u$ be a smooth real function on $\bar{\mathbb{D}}$, that is, the restriction of a smooth function on a larger disc. Its *energy* is $E(u) = \int_{\mathbb{D}} (u_x^2 + u_y^2) \, dx \, dy = \int_{\mathbb{D}} du \wedge \star du$.

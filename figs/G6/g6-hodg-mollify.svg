@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.43pt" height="118.98pt" viewBox="0 0 358.43 118.98">
 <!-- figure g6-hodg-mollify from figs/G6/g6-hodg-mollify.py, function plot; fig:hodg-mollify -->
-<metadata id="m3-figure">{"name": "g6-hodg-mollify", "source": "figs/G6/g6-hodg-mollify.py", "function": "plot", "labels": ["fig:hodg-mollify"], "sha256": "11a65b4fab9a4f54d812641dfd8a2915c1d3b9b3fa6625ce65f5781952bdcb00", "alt": "Three panels. (a) Three bell-shaped curves with the same centre; the narrow one is the tallest. (b) A dashed graph with two jumps and a slope, and two smooth curves that round its corners, one more than the other. (c) The graph of a cubic with dots in two colours, all lying on it."}</metadata>
+<metadata id="m3-figure">{"name": "g6-hodg-mollify", "source": "figs/G6/g6-hodg-mollify.py", "function": "plot", "labels": ["fig:hodg-mollify"], "sha256": "bc2df6cc5cd1b4f6104abe007ed170d875dbd96b9a305bde9003a7d929ad5a74", "alt": "Three panels. (a) Three bell-shaped curves with the same centre; the narrow one is the tallest. (b) A dashed graph with two jumps and a slope, and two smooth curves that round its corners, one more than the other. (c) The graph of a cubic with dots in two colours, all lying on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -21,6 +21,12 @@
 </g>
 <g id="glyph-1-4">
 <path d="M 1.81 0.08 C 2.42 0.08 3.36 -0.55 3.36 -2.41 C 3.36 -3.2 3.17 -3.88 2.81 -4.33 C 2.61 -4.61 2.28 -4.84 1.84 -4.84 C 1.06 -4.84 0.31 -3.91 0.31 -2.34 C 0.31 -1.48 0.58 -0.69 1.02 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.58 C 1.98 -4.58 2.11 -4.53 2.2 -4.44 C 2.45 -4.23 2.67 -3.62 2.67 -2.56 C 2.67 -1.83 2.64 -1.33 2.53 -0.92 C 2.36 -0.27 1.97 -0.2 1.83 -0.2 C 1.08 -0.2 1 -1.56 1 -2.25 C 1 -4.2 1.48 -4.58 1.84 -4.58 Z M 1.84 -4.58 "/>
+</g>
+<g id="glyph-1-5">
+<path d="M 0.45 -0.34 C 0.45 -0.11 0.64 0.08 0.88 0.08 C 1.11 0.08 1.3 -0.11 1.3 -0.34 C 1.3 -0.58 1.11 -0.77 0.88 -0.77 C 0.64 -0.77 0.45 -0.58 0.45 -0.34 Z M 0.45 -0.34 "/>
+</g>
+<g id="glyph-1-6">
+<path d="M 1.36 -4.25 L 2.78 -4.25 C 2.16 -2.72 1.53 -1.16 0.98 0.05 L 1.05 0.11 L 1.59 0.08 C 2.05 -1.27 2.48 -2.59 3.38 -4.77 L 3.25 -4.86 C 3.11 -4.81 2.94 -4.77 2.62 -4.77 L 1 -4.77 C 0.72 -4.77 0.73 -4.84 0.59 -4.89 C 0.58 -4.89 0.56 -4.89 0.56 -4.86 C 0.56 -4.48 0.47 -4 0.41 -3.59 C 0.5 -3.56 0.58 -3.56 0.66 -3.56 C 0.83 -4.2 1.09 -4.25 1.36 -4.25 Z M 1.36 -4.25 "/>
 </g>
 <g id="glyph-2-0">
 <path d="M 1.72 -0.73 L 1.72 -2.8 C 1.72 -3.16 1.72 -3.52 1.73 -3.59 C 1.73 -3.62 1.72 -3.62 1.7 -3.62 C 1.38 -3.42 1.06 -3.28 0.53 -3.03 C 0.55 -2.97 0.56 -2.91 0.62 -2.88 C 0.89 -2.98 1.03 -3.02 1.14 -3.02 C 1.23 -3.02 1.27 -2.88 1.27 -2.67 L 1.27 -0.73 C 1.27 -0.23 1.09 -0.2 0.69 -0.19 C 0.64 -0.16 0.64 -0.03 0.69 0.02 C 0.97 0 1.19 0 1.52 0 C 1.8 0 1.94 0 2.23 0.02 C 2.28 -0.03 2.28 -0.16 2.23 -0.19 C 1.83 -0.2 1.72 -0.23 1.72 -0.73 Z M 1.72 -0.73 "/>
@@ -99,6 +105,17 @@
 <path fill="none" stroke-width="0.518" stroke="#1d4ed8" stroke-miterlimit="10" d="M -60.14 71.68 L -57.36 71.68 " transform="matrix(0.998, 0, 0, -0.998, 134.397, 93.592)"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-1" x="74.354" y="27.913"/>
+</g>
+<g fill="#b45309">
+<use xlink:href="#glyph-1-2" x="66.006" y="60.393"/>
+</g>
+<g fill="#b45309">
+<use xlink:href="#glyph-1-3" x="71.306" y="60.393"/>
+</g>
+<g fill="#b45309">
+<use xlink:href="#glyph-1-4" x="78.674" y="60.393"/>
+<use xlink:href="#glyph-1-5" x="82.375" y="60.393"/>
+<use xlink:href="#glyph-1-6" x="84.125" y="60.393"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-1-2" x="77.129" y="73.875"/>

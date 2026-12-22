@@ -75,7 +75,7 @@ so $\langle z, k' \rangle = 0$. Thus $x = k + z$ with $z \in K^\perp$. If also $
 :::
 
 ::: figure fig:hodg-projection {fig=g6-hodg-projection width=0.9}
-The proof of the projection theorem. (a) The nearest point $k$ of $K$ to $x$ is the foot of the perpendicular. (b) Two points $k_n$ and $k_m$ of $K$ that are almost nearest. The parallelogram with the sides $x - k_n$ and $x - k_m$ has the diagonals $2(x - b)$ and $k_n - k_m$, where $b$ is the midpoint of $k_n$ and $k_m$. Since $\| x - b \| \ge \delta$, the second diagonal is short.
+The proof of the projection theorem. (a) The nearest point $k$ of $K$ to $x$ is the foot of the perpendicular, and $k'$ is another point of $K$. (b) Two points $k_n$ and $k_m$ of $K$ that are almost nearest. The parallelogram with the sides $x - k_n$ and $x - k_m$ has the diagonals $2(x - b)$ and $k_n - k_m$, where $b$ is the midpoint of $k_n$ and $k_m$. Since $\| x - b \| \ge \delta$, the second diagonal is short.
 :::
 
 Completeness is used once, for the limit of $(k_n)$, the step that Riemann's argument lacked.

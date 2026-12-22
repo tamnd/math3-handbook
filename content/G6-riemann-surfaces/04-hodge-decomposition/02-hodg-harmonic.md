@@ -63,10 +63,10 @@ The harmonic differentials on $X = \mathbb{C}/\Lambda$ are the forms $a \, dx + 
 ::: proof
 The forms $dx$ and $dy$ are invariant under translations, so they are forms on $X$, and they are harmonic. Each $\alpha \in \Omega(X)$ is $c \, dz$ with $c \in \mathbb{C}$ by @prop:sdf-torus-dz. By @prop:hodg-harmonic-split the harmonic differentials are the $c \, dz + c' \, d\bar z$, and these are the combinations of $dx$ and $dy$ (@fig:hodg-harmonic-torus).
 
-The space $H^1(X; \mathbb{C})$ has dimension $2$. The form $a \, dx + b \, dy$ has the period $a \operatorname{Re} \lambda + b \operatorname{Im} \lambda$ along the segment from $0$ to $\lambda \in \Lambda$. If it is $0$ for two $\lambda$ that are independent over $\mathbb{R}$, then $a = b = 0$. So the map from the harmonic differentials to $H^1(X; \mathbb{C})$ is injective between spaces of dimension $2$, and it is bijective.
+The space $H^1(X; \mathbb{C})$ has dimension $2$ (@prop:drc-torus). The form $a \, dx + b \, dy$ has the period $a \operatorname{Re} \lambda + b \operatorname{Im} \lambda$ along the segment from $0$ to $\lambda \in \Lambda$. If it is $0$ for two $\lambda$ that are independent over $\mathbb{R}$, then $a = b = 0$. So the map from the harmonic differentials to $H^1(X; \mathbb{C})$ is injective between spaces of dimension $2$, and it is bijective.
 :::
 
-Here $H^1(X; \mathbb{C})$ is the space of the closed complex $1$-forms modulo the forms $df$ with $f$ complex. A complex form is closed or exact when its real and imaginary parts are, so $\dim_{\mathbb{C}} H^1(X; \mathbb{C}) = \dim_{\mathbb{R}} H^1(X)$.
+Here $H^1(X; \mathbb{C})$ is the space of the closed complex $1$-forms modulo the forms $df$ with $f$ complex. A complex form is closed or exact exactly when its real and imaginary parts are, so $\dim_{\mathbb{C}} H^1(X; \mathbb{C}) = \dim_{\mathbb{R}} H^1(X)$.
 
 ::: figure fig:hodg-harmonic-torus {fig=g6-hodg-harmonic-torus width=0.92}
 Three closed forms on the square torus, drawn on the unit square. The arrow at a point has the components $P$ and $Q$ of $P \, dx + Q \, dy$. (a) The harmonic form $dx$. (b) The harmonic form $dy = \star dx$. (c) The form $dx + df$ with $f = \frac{1}{8} \sin(2 \pi x) \cos(2 \pi y)$. It has the same periods as $dx$, and a larger norm.

@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:hodg-weyl
 1. Then only $\partial_u P_\varepsilon + \partial_v Q_\varepsilon = 0$ follows. The averages need not be harmonic, and $\xi$ need not be smooth.
 2. The mean value theorem is about circles. The weight must be constant on each circle about $w$ to give @eq:hodg-reproduce.
-3. $u(0) = \int_0^\infty s \log s \; \rho(s) \, ds$. For $0 < s < 1$ the factor $\log s$ is negative, so $u(0) < 0$.
+3. $u(0) = \int_0^\infty s \log s \; \kappa(s) \, ds$. For $0 < s < 1$ the factor $\log s$ is negative, so $u(0) < 0$.
 :::
 
 ::: answer chk:hodg-decomposition
@@ -129,7 +129,7 @@ Let $u_\varepsilon(w) = \langle \xi, \rho_\varepsilon(z - w) \rangle$ for $w$ in
 :::
 
 ::: solution exr:hodg-compute-dirichlet
-1. The errors are $1.06 \cdot 10^{-3}$, $2.76 \cdot 10^{-4}$, $7.07 \cdot 10^{-5}$ and $1.77 \cdot 10^{-5}$, after $45$, $184$, $712$ and $2711$ sweeps.
+1. The errors are $1.06 \cdot 10^{-3}$, $2.76 \cdot 10^{-4}$, $7.07 \cdot 10^{-5}$ and $1.77 \cdot 10^{-5}$, after about $45$, $184$, $712$ and $2711$ sweeps.
 2. The error falls by a factor near $4$. The step is halved, and the equation of the mean has an error of the fourth order in the step, which adds up to an error of the second order. The number of sweeps grows by a factor near $4$.
 3. With the step $s$, the mean of $x^2 - y^2$ over the four neighbours is $\frac{1}{4} (4x^2 + 2s^2 - 4y^2 - 2s^2) = x^2 - y^2$. So this function solves the discrete problem. The solution is unique, since the largest and the least value of the difference of two solutions occur at the boundary.
 :::

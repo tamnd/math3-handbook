@@ -58,6 +58,7 @@ def plot(a, b, c):
     for e, col in ((0.5, "series1"), (0.7, "series2"), (1.0, "series3")):
         a.curve([(x, rho(x, e)) for x in np.linspace(-e, e, 101)], color=col, width=1.0)
     a.label((0.24, rho(0.2, 0.5)), r"\varepsilon = \frac12", pos="right", size="footnotesize", color="series1")
+    a.label((0.38, 1.12), r"\varepsilon = 0.7", pos="right", size="footnotesize", color="series2")
     a.label((0.68, 0.32), r"\varepsilon = 1", pos="above right", size="footnotesize", color="series3")
     b.axes(-1.3, 1.3, 0, 1.2, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[], over=0.14)
     for p in (((-1.3, 0), (-0.6, 0)), ((-0.6, 1), (0.1, 1)), ((0.1, 0.2), (1.0, 1.1)), ((1.0, 1.1), (1.3, 1.1))):

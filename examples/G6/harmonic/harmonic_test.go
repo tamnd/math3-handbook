@@ -48,15 +48,20 @@ func TestRelaxExact(t *testing.T) {
 }
 
 // TestRelaxExp is the computation of exr:hodg-compute-dirichlet: the error for
-// e^x cos y falls by about 4 when the step is halved.
+// e^x cos y has the values that the solution prints, and it falls by about 4
+// when the step is halved.
 func TestRelaxExp(t *testing.T) {
 	g := func(x, y float64) float64 { return math.Exp(x) * math.Cos(y) }
 	prev := 0.0
-	for _, n := range []int{4, 8, 16, 32} {
+	want := []float64{1.06e-3, 2.76e-4, 7.07e-5, 1.77e-5}
+	for i, n := range []int{4, 8, 16, 32} {
 		u := grid(n, g)
 		sweeps := Relax(u, 1e-13)
 		d := deviation(u, g)
 		t.Logf("n = %2d: error %.3g after %d sweeps, centre %.8f, exact %.8f", n, d, sweeps, u[n/2][n/2], g(0.5, 0.5))
+		if math.Abs(d-want[i]) > 0.005*want[i] {
+			t.Errorf("n = %d: error %g, want %g", n, d, want[i])
+		}
 		if prev != 0 && (prev/d < 3.5 || prev/d > 4.5) {
 			t.Errorf("n = %d: error %g after %g", n, d, prev)
 		}

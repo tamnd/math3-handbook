@@ -19,14 +19,12 @@ For $(x, y)$ and $(x', y')$ in $S$ go from the first point to the second along $
 $$ |g(x, y) - g(x', y')|^2 \le 2 s \int |g_x(t, y)|^2 \, dt + 2 s \int |g_y(x', t)|^2 \, dt . $$
 Integrate over both points. On the right the two integrals appear with the factor $2 s \cdot s^3$. On the left the integral is $2 s^2 \int_S |g - c|^2 \, dA$, since the cross terms of $g - c$ integrate to $0$. This is @eq:hodg-poincare.
 
-*Constants.* Apply @eq:hodg-poincare to $g = f_n - F_i$ on $S_i$. The right side tends to $0$, since $\int_{S_i} (df_n - e) \wedge \star \overline{(df_n - e)} \le \| df_n - e \|^2$. So there are constants $c_{n, i}$ with
+*Constants.* Apply @eq:hodg-poincare to $g = f_n - F_i$ on $S_i$. The right side tends to $0$, since $\int_{S_i} (df_n - e) \wedge \star \overline{(df_n - e)} \le \| df_n - e \|^2$ by Step 5 of the proof of @thm:hodg-weyl. So there are constants $c_{n, i}$ with
 $$ \int_{S_i} |f_n - F_i - c_{n, i}|^2 \, dA \to 0 \qquad (n \to \infty) . $$ {#eq:hodg-local-constants}
-Let $W$ be a small disc in $S_i \cap S_j$. There $F_i - F_j$ is a constant $k_W$, since $d(F_i - F_j) = 0$. By @eq:hodg-local-constants for $i$ and $j$, the constants $F_i + c_{n, i} - F_j - c_{n, j} = k_W + c_{n, i} - c_{n, j}$ tend to $0$. So $c_{n, i} - c_{n, j} \to - k_W$. The left side does not depend on $W$, so $F_i - F_j$ is one constant on all of $S_i \cap S_j$.
+Let $W$ be a small disc with closure in $S_i \cap S_j$. There the areas of the two charts differ by a bounded factor. On $W$, $F_i - F_j$ is a constant $k_W$, since $d(F_i - F_j) = 0$. By @eq:hodg-local-constants for $i$ and $j$, the constants $F_i + c_{n, i} - F_j - c_{n, j} = k_W + c_{n, i} - c_{n, j}$ tend to $0$. So $c_{n, i} - c_{n, j} \to - k_W$. The left side does not depend on $W$, so $F_i - F_j$ is one constant on all of $S_i \cap S_j$.
 
 *Gluing.* Fix an index $0$. Since $X$ is connected, each $S_i$ is joined to $S_0$ by a chain of squares in which neighbours meet. So $c_{n, i} - c_{n, 0}$ converges to a number $c_i$. On $S_i \cap S_j$ we get $F_i + c_i - F_j - c_j = \lim (F_i + c_{n, i} - F_j - c_{n, j}) = 0$. So the functions $F_i + c_i$ fit together to a smooth function $F$ on $X$ with $dF = e$.
 :::
-
-On a compact surface there is also a proof through periods. The proof above works on every surface, and Chapter 9 needs it on simply connected surfaces that are not compact.
 
 ## The theorem
 
@@ -103,7 +101,7 @@ $$ \mathbb{R}^{N_1} = \operatorname{im} d_0 \oplus \operatorname{im} d_1^{\maths
 On a compact connected oriented surface, $\ker d_0$ and $\ker d_1^{\mathsf T}$ are the constants. So the ranks are $N_0 - 1$ and $N_2 - 1$, and the harmonic forms have dimension $N_1 - (N_0 - 1) - (N_2 - 1) = 2 - \chi = 2g$.
 
 ::: algorithm alg:hodg-discrete-hodge (Discrete harmonic 1-forms)
-Input: a surface glued from squares, given by the bottom and left edge of each square, its neighbours, and the ends of each edge. Output: the dimension of the space of discrete harmonic $1$-forms.
+Input: a surface glued from squares, given by the four directed sides of each square and the two ends of each edge. Output: the dimension of the space of discrete harmonic $1$-forms.
 
 1. Build the matrices $d_0$ of size $N_1 \times N_0$ and $d_1$ of size $N_2 \times N_1$, and check that $d_1 d_0 = 0$.
 2. Stack $d_1$ on $d_0^{\mathsf T}$ to a matrix $M$ with $N_1$ columns.

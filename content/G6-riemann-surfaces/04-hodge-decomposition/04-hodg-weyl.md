@@ -25,7 +25,7 @@ $$ P_\varepsilon(w) = \langle \xi, \, \rho_\varepsilon(z - w) \, dx \rangle , \q
 If $\xi$ is a smooth form $P \, dx + Q \, dy$ on $D$, then $P_\varepsilon(w) = \int \rho_\varepsilon(z - w) P(z) \, dA(z)$, the average of $P$ over a disc of radius $\varepsilon$ with the weight $\rho_\varepsilon$. @fig:hodg-mollify shows such averages.
 
 ::: figure fig:hodg-mollify {fig=g6-hodg-mollify width=0.95}
-Averages with a radial weight, drawn along a line. (a) The weights $\rho_\varepsilon$ for $\varepsilon = 0.5$, $0.7$ and $1$. (b) The averages of a rough function (dashed) for $\varepsilon = 0.25$ and $0.6$. They are smooth, and they change with $\varepsilon$. (c) The averages of the harmonic function $\operatorname{Re}(z^3 - z)$ for the same two radii lie on the function itself, by the mean value theorem.
+Averages with a radial weight, drawn along a line. (a) The weights $\rho_\varepsilon$ for $\varepsilon = 0.5$, $0.7$ and $1$. (b) The averages of a rough function (dashed) for $\varepsilon = 0.25$ (blue) and $0.6$ (orange). They are smooth, and they change with $\varepsilon$. (c) The averages of the harmonic function $\operatorname{Re}(z^3 - z)$ for the same two radii lie on the function itself, by the mean value theorem.
 :::
 
 We use one fact about norms. Let $\varphi_n$ and $\varphi$ be smooth forms with supports in one compact set $K \subseteq D$, and let the coefficients of $\varphi_n$ converge uniformly to those of $\varphi$. Then $\| \varphi_n - \varphi \|^2$ is at most the area of $K$ in the chart times $\sup (|a_n - a|^2 + |b_n - b|^2)$, where $a_n, b_n$ and $a, b$ are the coefficients. So $\varphi_n \to \varphi$ in norm, and $\langle \xi, \varphi_n \rangle \to \langle \xi, \varphi \rangle$ by Cauchy-Schwarz. Two uses of it are:
@@ -44,7 +44,7 @@ By @eq:hodg-harmonic-chart the form $P_\varepsilon \, du + Q_\varepsilon \, dv$ 
 $$ \int \rho_\delta(z - w) \, h(z) \, dA(z) = h(w) . $$ {#eq:hodg-reproduce}
 Let $\varepsilon, \delta > 0$ and $|w| < R - \varepsilon - \delta$. Apply this to $h = P_\varepsilon$ and use the rule for integrals:
 $$ P_\varepsilon(w) = \int \rho_\delta(z' - w) \, P_\varepsilon(z') \, dA(z') = \Big\langle \xi, \int \rho_\delta(z' - w) \, \rho_\varepsilon(z - z') \, dA(z') \; dx \Big\rangle . $$
-The substitution $z' \mapsto z + w - z'$ and $\rho(-z) = \rho(z)$ show that the inner integral does not change when $\varepsilon$ and $\delta$ are exchanged. So $P_\varepsilon(w) = P_\delta(w)$, and in the same way $Q_\varepsilon(w) = Q_\delta(w)$.
+The substitution $z' \mapsto z + w - z'$ shows that the inner integral does not change when $\varepsilon$ and $\delta$ are exchanged. So $P_\varepsilon(w) = P_\delta(w)$, and in the same way $Q_\varepsilon(w) = Q_\delta(w)$.
 
 For $|w| < R$ let $P(w)$ and $Q(w)$ be the common values for all $\varepsilon < (R - |w|)/2$. For $r < R$, $P = P_\varepsilon$ and $Q = Q_\varepsilon$ on $|w| < r$ for each $\varepsilon < (R - r)/2$. So $\omega = P \, dx + Q \, dy$ is a harmonic differential on $D$, by Step 1.
 
@@ -56,28 +56,28 @@ The coefficients of $\varphi_\varepsilon$ are averages of $a$ and $b$ over discs
 
 *Step 5: the norm.* Let $U = X$, and let $\chi \colon X \to [0, 1]$ be smooth with compact support. Then $\chi^2 \omega \in A^1_c(X)$ and
 $$ \| \chi \omega \|^2 = \int_X \omega \wedge \star \overline{\chi^2 \omega} = \langle \xi, \chi^2 \omega \rangle \le \| \xi \| \, \| \chi^2 \omega \| \le \| \xi \| \, \| \chi \omega \| . $$
-So $\| \chi \omega \| \le \| \xi \|$ for all $\chi$. For each $\chi'$ in @eq:hodg-norm there is a $\chi$ with $\chi = 1$ on the support of $\chi'$, so $\int \chi' \, \omega \wedge \star \bar\omega \le \| \chi \omega \|^2 \le \| \xi \|^2$, and $\| \omega \| < \infty$. By @lem:hodg-embed $\omega$ is an element of $L^2(X)$ with the same pairings as $\xi$, so it is $\xi$.
+So $\| \chi \omega \| \le \| \xi \|$ for all $\chi$. For each $\chi'$ in @eq:hodg-norm there is a $\chi$ with $\chi = 1$ on the support of $\chi'$, so $\int \chi' \, \omega \wedge \star \bar\omega \le \| \chi \omega \|^2 \le \| \xi \|^2$, and $\| \omega \| < \infty$. By @lem:hodg-embed $\omega$ is an element of $L^2(X)$ with the same pairings as $\xi$, so it is $\xi$. This step uses only that $\xi$ is smooth on $X$, so it holds for each such $\xi$.
 :::
 
 So $\mathcal{H}(X)$ is the space of the harmonic differentials of finite norm. On a compact surface it is the space of all harmonic differentials.
 
 ## The other two parts
 
-The projections of a smooth form to $E$ and $E^\star$ are also smooth. For this we solve the equation $\Delta u = \rho$ in a chart, where $\Delta u = u_{xx} + u_{yy}$.
+The projections of a smooth form to $E$ and $E^\star$ are also smooth. For this we solve the equation $\Delta u = \kappa$ in a chart, where $\Delta u = u_{xx} + u_{yy}$.
 
 ::: lemma lem:hodg-poisson (The logarithmic potential)
-Let $\rho \colon \mathbb{C} \to \mathbb{C}$ be smooth with compact support. Then
+Let $\kappa \colon \mathbb{C} \to \mathbb{C}$ be smooth with compact support. Then
 
-$$ u(z) = \frac{1}{2 \pi} \int_{\mathbb{C}} \log |w| \; \rho(z + w) \, dA(w) $$ {#eq:hodg-log-potential}
+$$ u(z) = \frac{1}{2 \pi} \int_{\mathbb{C}} \log |w| \; \kappa(z + w) \, dA(w) $$ {#eq:hodg-log-potential}
 
-is a smooth function on $\mathbb{C}$ with $\Delta u = \rho$.
+is a smooth function on $\mathbb{C}$ with $\Delta u = \kappa$.
 :::
 
 ::: proof
 In polar coordinates $w = s e^{i \theta}$ and $dA = s \, ds \, d\theta$, so
-$$ u(z) = \frac{1}{2 \pi} \int_0^{2 \pi} \int_0^{\infty} (s \log s) \, \rho(z + s e^{i \theta}) \, ds \, d\theta . $$
-The function $s \log s$ is continuous on $[0, \infty)$ with the value $0$ at $0$, and for $z$ in a bounded set the integrand is $0$ for all large $s$. So we may differentiate under the integral as often as we like (@lem:li-differentiate-under), and $\Delta u$ is the same integral with $\Delta \rho$ in place of $\rho$. Fix $z$, and let $m(s) = \frac{1}{2 \pi} \int_0^{2 \pi} \rho(z + s e^{i \theta}) \, d\theta$. In polar coordinates $\Delta = \partial_s^2 + \frac{1}{s} \partial_s + \frac{1}{s^2} \partial_\theta^2$, and the last term has the mean $0$ over $\theta$. So the mean of $\Delta \rho$ over the circle is $m'' + m'/s = (s m')'/s$, and
-$$ \Delta u(z) = \int_0^\infty \log s \; (s m'(s))' \, ds = \Big[ s \log s \; m'(s) \Big]_0^\infty - \int_0^\infty m'(s) \, ds = 0 + m(0) = \rho(z) . $$
+$$ u(z) = \frac{1}{2 \pi} \int_0^{2 \pi} \int_0^{\infty} (s \log s) \, \kappa(z + s e^{i \theta}) \, ds \, d\theta . $$
+The function $s \log s$ is continuous on $[0, \infty)$ with the value $0$ at $0$, and for $z$ in a bounded set the integrand is $0$ for all large $s$. So we may differentiate under the integral as often as we like (@lem:li-differentiate-under), and $\Delta u$ is the same integral with $\Delta \kappa$ in place of $\kappa$. Fix $z$, and let $m(s) = \frac{1}{2 \pi} \int_0^{2 \pi} \kappa(z + s e^{i \theta}) \, d\theta$. In polar coordinates $\Delta = \partial_s^2 + \frac{1}{s} \partial_s + \frac{1}{s^2} \partial_\theta^2$, and the last term has the mean $0$ over $\theta$. So the mean of $\Delta \kappa$ over the circle is $m'' + m'/s = (s m')'/s$, and
+$$ \Delta u(z) = \int_0^\infty \log s \; (s m'(s))' \, ds = \Big[ s \log s \; m'(s) \Big]_0^\infty - \int_0^\infty m'(s) \, ds = 0 + m(0) = \kappa(z) . $$
 Here $m$ is $0$ for large $s$, and $m'$ is bounded near $0$.
 :::
 
@@ -86,7 +86,7 @@ Let $\xi \in L^2(X)$ have the parts $e \in E$, $e^\star \in E^\star$ and $h \in 
 :::
 
 ::: proof
-Let $D \subseteq U$ be a chart disc and $D' \subseteq D$ a smaller concentric disc with $\overline{D'} \subseteq D$. Take $\psi \in C^\infty_c(D)$ with $\psi = 1$ on $D'$, and write $d \star \omega = \rho \, dx \wedge dy$ on $D$. By @lem:hodg-poisson there is a smooth $u$ on $D$ with $\Delta u = \psi \rho$, so $d \star du = d \star \omega$ on $D'$. The form $\psi \, du$ is in $A^1_c(X)$. We apply @thm:hodg-weyl to $e - \psi \, du$ on $D'$. Let $f \in C^\infty_c(D')$. Since $e^\star$ and $h$ are orthogonal to $df$, @eq:hodg-by-parts gives
+Let $D \subseteq U$ be a chart disc and $D' \subseteq D$ a smaller concentric disc with $\overline{D'} \subseteq D$. Take $\psi \in C^\infty_c(D)$ with $\psi = 1$ on $D'$, and write $d \star \omega = \kappa \, dx \wedge dy$ on $D$. By @lem:hodg-poisson there is a smooth $u$ on $D$ with $\Delta u = \psi \kappa$, so $d \star du = d \star \omega$ on $D'$. The form $\psi \, du$ is in $A^1_c(X)$. We apply @thm:hodg-weyl to $e - \psi \, du$ on $D'$. Let $f \in C^\infty_c(D')$. Since $e^\star$ and $h$ are orthogonal to $df$, @eq:hodg-by-parts gives
 $$ \langle e, df \rangle = \langle \xi, df \rangle = - \int \bar f \, d \star \omega = - \int \bar f \, d \star du = \langle \psi \, du, df \rangle . $$
 Also $\langle e, \star df \rangle = 0$, and $\langle \psi \, du, \star df \rangle = - \int \bar f \, d(du) = 0$. So $e - \psi \, du$ is a harmonic differential on $D'$, and $e$ is smooth on $D'$ with $de = 0$ and $d \star e = d \star du = d \star \omega$.
 
@@ -96,5 +96,5 @@ The star maps $\xi$ to $\star \xi$, whose part in $E$ is $\star e^\star$. So $\s
 ::: check chk:hodg-weyl
 1. In Step 1, what happens to $P_\varepsilon$ and $Q_\varepsilon$ if only the first equation of @eq:hodg-weak holds?
 2. Where does Step 2 use that $\rho$ is radial?
-3. Check @lem:hodg-poisson at a point: let $\rho$ depend only on $|z|$. Express $u(0)$ by an integral over $s$. What is the sign of $u(0)$ if $\rho \ge 0$ has its support in $|z| < 1$ and is not $0$?
+3. Check @lem:hodg-poisson at a point: let $\kappa$ depend only on $|z|$. Express $u(0)$ by an integral over $s$. What is the sign of $u(0)$ if $\kappa \ge 0$ has its support in $|z| < 1$ and is not $0$?
 :::

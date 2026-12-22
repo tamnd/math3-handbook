@@ -16,7 +16,7 @@ At a point inside $P$, the coordinate $z = x + iy$ is a chart. At a point inside
 The gluing has one vertex, four edges and one face, so $\chi = 1 - 4 + 1 = -2$ and the genus is $2$. The form $dz$ is invariant under translations, so it is a holomorphic differential on $X_{a, b}$. At $q$ it is $d(w^3) = 3 w^2 \, dw$, with a zero of order $2$.
 :::
 
-For general $a$ and $b$, nothing in the construction gives a second holomorphic differential, and nothing gives a nonconstant meromorphic function. There is no lattice, so there is no periodic sum like the one for $\wp$. The same holds for a surface that is made by cutting discs out of a given surface and gluing them back in another way. The chapter proves for each compact Riemann surface $X$ of genus $g$ that $\dim \Omega(X) = g$ and that $X$ has nonconstant meromorphic functions.
+For general $a$ and $b$, the construction gives no formula for a second holomorphic differential or for a nonconstant meromorphic function. There is no lattice, so there is no periodic sum like the one for $\wp$. The same holds for a surface that is made by cutting discs out of a given surface and gluing them back in another way. The chapter proves for each compact Riemann surface $X$ of genus $g$ that $\dim \Omega(X) = g$ and that $X$ has nonconstant meromorphic functions.
 
 ## Riemann's idea
 
@@ -44,7 +44,7 @@ $$ J(\varphi_\varepsilon) \le \frac{1}{4 \arctan(1/\varepsilon)^2} \int_{-1}^{1}
 So the infimum of $J$ is $0$. It is not attained: $J(\varphi) = 0$ would give $\varphi' = 0$ for $x \ne 0$, and $\varphi$ would be constant.
 :::
 
-Riemann's results were right, but the proof had a gap. Schwarz proved the existence of the harmonic functions by another method [@schwarz1870]. Hilbert returned to the least energy in 1900 and proved that the minimum exists in cases such as Riemann's [@hilbert1900]. Weyl made the method short in 1940 with orthogonal projections [@weyl1940]. We follow this last path, in the form of Donaldson's book [@donaldson2011].
+Riemann's results were right, but the proof had a gap. Schwarz proved the existence of the harmonic functions by another method [@schwarz1870]. Hilbert returned to the least energy in 1900 and proved that the minimum exists in cases such as Riemann's [@hilbert1900]. Weyl made the method short in 1940 with orthogonal projections [@weyl1940]. We follow this last path.
 
 The plan has three steps.
 
