@@ -74,7 +74,7 @@ If two measures represent $\varphi$, then @eq:pont-test shows that they give the
 
 Continuity is needed. Let $\varphi(0) = 1$ and $\varphi(x) = 0$ for $x \ne 0$. For distinct points the matrix in @eq:pont-positive-definite is the identity, so $\varphi$ is positive definite. Step 5 gives $\psi = 0$, so all the mass is lost.
 
-The theorem holds for every LCA group $G$: a continuous function is positive definite if and only if it has the form @eq:pont-measure for a finite positive Radon measure $\nu$ on $\hat G$, and $\nu$ is unique. Weil proves it in [@weil1940], and we do not.
+The theorem holds for every LCA group $G$. A continuous function is positive definite if and only if it has the form @eq:pont-measure for a finite positive Radon measure $\nu$ on $\hat G$, and $\nu$ is unique. Weil proves it in [@weil1940], and we do not.
 
 ## A test on a finite group
 
