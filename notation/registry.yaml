@@ -1327,6 +1327,8 @@ symbols:
         meaning: the annihilation operator x + (1/(2 pi)) d/dx of the harmonic oscillator
       - scope: D5/13-list-decoding
         meaning: 'the bound for the weighted degree of the interpolation polynomial'
+      - scope: C6/08-image-processing
+        meaning: the linear map that sends an image to its forward differences along the rows and the columns
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -5693,6 +5695,8 @@ symbols:
         meaning: the Fourier transform of f in L^1(R) or in L^2(R), as \hat f(\xi), and in Section 11.6 the discrete transform on Z/NZ, as \hat f(k)
       - scope: N8/12-applications-to-differential-equations
         meaning: the Fourier transform of a function or of a tempered distribution f on R^n
+      - scope: C6/08-image-processing
+        meaning: the Fourier transform of a function on the plane, as \hat f(\xi), and in Section 8.5 the discrete Fourier transform of an image, as \hat f[k, l]
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -11068,3 +11072,35 @@ symbols:
     meaning: the Hasse derivative of a polynomial Q(x, y), as Q^{[u,v]}
     concept: hasse-derivative
     volume: D5
+  # C6 Signal Processing, Chapter 8
+  - latex: 'G_s'
+    meaning: 'the Gaussian of width s in the plane with the integral 1, exp(-|x|^2/(2 s^2))/(2 pi s^2)'
+    concept: gaussian-filter
+    volume: C6
+  - latex: '\nabla f[i,j]'
+    meaning: 'the gradient of an image at a pixel, the pair of the central differences along the row and the column'
+    concept: edge-detection
+    volume: C6
+  - latex: 'S_f'
+    meaning: 'the power spectrum of a random image f, the discrete Fourier transform of its covariance'
+    concept: deconvolution
+    volume: C6
+  - latex: '\operatorname{TV}(.)'
+    meaning: 'the discrete total variation of an image, the sum of the lengths of its difference vectors'
+    concept: discrete-total-variation
+    volume: C6
+  - latex: 'c_k'
+    meaning: 'the k-th vector of the discrete cosine transform of type II'
+    concept: dct-type-two
+    volume: C6
+    local:
+      - scope: C3/11-gmres
+        meaning: the cosine of the Givens rotation G_k
+  - latex: 'Rf'
+    meaning: 'the Radon transform of a function on the plane, its integrals over all lines, as Rf(\varphi, s)'
+    concept: radon-transform
+    volume: C6
+  - latex: '\theta^\perp'
+    meaning: 'the direction (-sin phi, cos phi) of the lines at the angle phi of the Radon transform'
+    concept: radon-transform
+    volume: C6
