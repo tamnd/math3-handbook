@@ -14,7 +14,7 @@ Evens used the spectral sequence of a central subgroup to prove that the cohomol
 
 In Chapter 13 the theorem gets a short form. The derived functor $\mathbf{R}F$ of a complex is again a complex, and the theorem says that $\mathbf{R}(GF)$ is the composite of $\mathbf{R}G$ and $\mathbf{R}F$. The spectral sequence is what remains of this statement when one takes cohomology.
 
-The planned volume T6 (Class Field Theory) uses the inflation-restriction sequence for towers of number fields. The planned volume G14 (Schemes and Cohomology) uses @cor:grss-leray-cover for covers by affine open sets, where the condition holds. The planned volume G10 (Homotopy Theory) treats the spectral sequence of a fibration. For a fibration it plays the role that @eq:grss-lhs has for a group.
+The planned volume T6 (Class Field Theory) uses the inflation-restriction sequence for towers of number fields. The planned volume G14 (Cohomology of Schemes) uses @cor:grss-leray-cover for covers by affine open sets, where the condition holds. The planned volume G10 (Homotopy Theory) treats the spectral sequence of a fibration. For a fibration it plays the role that @eq:grss-lhs has for a group.
 
 Mathlib [@mathlib2026] has the inflation-restriction sequence in degree $1$ as `groupCohomology.H1InfRes`, with the proof that it is exact. It has the Čech complex of a family of objects in a category as `cechComplexFunctor`. A comment in its file on group cohomology names the spectral sequence of a normal subgroup as work to do. We did not find the theorem of Grothendieck there.
 

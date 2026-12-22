@@ -142,7 +142,7 @@ The last step is the formula of Part 1 for $g = u(xy)$. The function $f$ is the 
 
 ::: solution exr:grss-totaro
 1. The inclusion $Q \subseteq G$ is a section of $G \to Q$. Since $A^N = A$, the composite $H^n(Q, A) \to H^n(G, A) \to H^n(Q, A)$ of inflation and restriction is the identity. So inflation is injective. It is the edge morphism of the row $q = 0$, and its kernel consists of the images of the differentials that arrive there.
-2. Between the rows $0$, $1$ and $2$ there are three kinds of differentials. $d_2$ goes from the row $1$ to the row $0$ and from the row $2$ to the row $1$, and $d_3$ goes from the row $2$ to the row $0$. By Part 1 only the last one, $d_2\colon E_2^{p,2} \to E_2^{p+2,1}$, can be nonzero.
+2. Between the rows $0$, $1$ and $2$ there are three kinds of differentials. $d_2$ goes from the row $1$ to the row $0$ and from the row $2$ to the row $1$, and $d_3$ goes from the row $2$ to the row $0$. By Part 1 only the second one, $d_2\colon E_2^{p,2} \to E_2^{p+2,1}$, can be nonzero.
 3. This part is a project. For a wreath product $Q$ permutes the factors of $N = H^m$. The method of @exr:grss-dihedral-eight shows the idea: the invariant classes are restrictions of transfers and of products of conjugates.
 :::
 

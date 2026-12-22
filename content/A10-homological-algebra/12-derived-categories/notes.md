@@ -14,7 +14,7 @@ For a long time most authors used complexes with a bound on one side, because th
 
 Chapter 13 extends functors to derived categories. It uses @thm:dcat-injectives and @thm:dcat-unbounded to define $\mathbf{R}F$ and $\mathbf{L}F$, and it asks when two rings have the same derived category. The perfect complexes of @thm:dcat-perfect are the tool for that question.
 
-The planned volume G14 (Schemes and Cohomology) uses the derived category of sheaves of modules on a scheme.
+The planned volume G14 (Cohomology of Schemes) uses the derived category of sheaves of modules on a scheme.
 
 Mathlib [@mathlib2026] defines `DerivedCategory` as the localization of the complexes at the quasi-isomorphisms, for any abelian category. It also defines $\operatorname{Ext}$ as a group of morphisms between shifts, so there @thm:dcat-ext is close to the definition. K-injective complexes are the class `CochainComplex.IsKInjective`, and t-structures are `CategoryTheory.Triangulated.TStructure`.
 

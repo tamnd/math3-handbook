@@ -107,7 +107,7 @@ func Nerve(n int, facets []uint) chcx.Complex {
 }
 ```
 
-For the four sets of a cover of $S^2$ that meet as the faces of a tetrahedron it returns $\mathbb{Z}$, $0$, $\mathbb{Z}$.
+For the four sets of a cover of $S^2$ that meet as the faces of a tetrahedron the complex that it returns has the cohomology $\mathbb{Z}$, $0$, $\mathbb{Z}$.
 
 ## The first cohomology group
 
