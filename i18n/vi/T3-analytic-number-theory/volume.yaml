@@ -1,0 +1,25 @@
+code: T3
+title: Lý thuyết số giải tích
+slug: analytic-number-theory
+level: graduate
+year: 5
+budget: 450
+prerequisites: [T1, N5]
+lean_lib: T3
+chapters:
+  - 01-dirichlet-series
+  - 02-zeta-critical-strip
+  - 03-prime-number-theorem
+  - 04-characters-l-functions
+  - 05-primes-in-progressions
+  - 06-zero-free-regions
+  - 07-explicit-formula
+  - 08-siegel-walfisz
+  - 09-exponential-sums
+  - 10-large-sieve
+  - 11-bombieri-vinogradov
+  - 12-riemann-hypothesis
+source: content/T3-analytic-number-theory/volume.yaml
+source_hash: "4a1c1329"
+translator: agent
+reviewed_by: ""

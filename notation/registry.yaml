@@ -266,6 +266,8 @@ symbols:
         meaning: the part of degree m of a polynomial P of degree m, as P_m
       - scope: C6/07-wavelets
         meaning: the orthogonal projection on V_j, as P_j
+      - scope: G8/02-levi-civita-connection
+        meaning: parallel transport along a curve c for a connection on a vector bundle, as P_c
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -694,6 +696,8 @@ symbols:
         meaning: the Rayleigh quotient g^T L g / g^T D g of a graph Laplacian with the degree matrix
       - scope: A8
         meaning: the ring of the virtual characters of a finite group G, as R(G)
+      - scope: G8/02-levi-civita-connection
+        meaning: the curvature R(X, Y) = nabla_X nabla_Y - nabla_Y nabla_X - nabla_[X, Y] of a connection
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -907,6 +911,8 @@ symbols:
         scope: P3/09-conditional-expectations
       - scope: C5/06-model-selection
         meaning: the fold of row i in k-fold cross-validation, as kappa(i)
+      - scope: G13
+        meaning: the residue field of the local ring at a point x
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -2064,6 +2070,8 @@ symbols:
         meaning: the set of the neighbors of the event A_i in a dependency graph of events, as Gamma(i)
       - scope: G6/10-fuchsian-groups
         meaning: the congruence groups Gamma(N) of level N, the matrices of determinant 1 congruent to 1 mod N, up to sign
+      - scope: G13
+        meaning: 'the group or ring of the sections of a sheaf F over an open set U, as \Gamma(U, \mathcal{F})'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -2315,6 +2323,8 @@ symbols:
         meaning: the Fourier-Plancherel transform on L^2(R^n), as \mathcal{F} f
       - scope: A10
         meaning: 'a sheaf of abelian groups on a space'
+      - scope: G13
+        meaning: a sheaf on a topological space or a scheme
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -3909,6 +3919,8 @@ symbols:
         meaning: the triangular graph T(m), the line graph of the complete graph K_m
       - scope: A7/10-valuations-dedekind
         meaning: the torsion submodule of a module M over a domain, as T(M)
+      - scope: G8/02-levi-civita-connection
+        meaning: the torsion of a connection on the tangent bundle, T(X, Y) = nabla_X Y - nabla_Y X - [X, Y]
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -5618,6 +5630,8 @@ symbols:
         scope: P3/03-independence-zero-one
       - scope: C8/10-liouville-arnold
         meaning: a regular component of a common level set of the integrals
+      - scope: G13/01-locally-ringed-spaces
+        meaning: the twisted form of the constant sheaf Z on a circle
       - scope: N11/03-weak-solutions
         meaning: a triangulation of a polygon
   - latex: '\mathbb{R}_{\ell}'
@@ -5967,6 +5981,8 @@ symbols:
         meaning: the rate of the inner code, as r_0
       - scope: C6/01-lti-systems
         meaning: 'the cross-correlation r_{xy} of two signals, and the autocorrelation r_x of a signal x'
+      - scope: G13/01-locally-ringed-spaces
+        meaning: 'the matrix r_{xy} of the restriction from the smallest open set of x to that of y in a finite space'
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -8489,6 +8505,8 @@ symbols:
     local:
       - scope: T2/11-p-adic-numbers
         meaning: the closed unit ball of the completion of a number field K at a prime p, the integral closure of Z_p in it
+      - scope: G13
+        meaning: 'the structure sheaf of a ringed space X, as \mathcal{O}_X'
   - latex: '[., ., .]'
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
@@ -11072,6 +11090,9 @@ symbols:
     meaning: the affine variety in one more variable s with s f(p) = 1, a closed set that stands for D(f)
     concept: principal-open-set
     volume: G7
+    local:
+      - scope: G13
+        meaning: the open set of the points x of a locally ringed space at which a function f has a value that is not 0
   - latex: 'X(\mathbb{F}_q)'
     meaning: the set of the points of a variety X with coordinates in the finite field F_q
     volume: G7
@@ -11291,6 +11312,9 @@ symbols:
     meaning: the ring of the regular functions on an open set U of a variety X
     concept: regular-function-variety
     volume: G7
+    local:
+      - scope: G13
+        meaning: the ring of the sections of the structure sheaf of a ringed space X over an open set U
   - latex: '\mathcal{O}_{X,p}'
     meaning: the local ring of the functions that are regular near the point p of a variety X
     concept: regular-function-variety
@@ -11698,6 +11722,9 @@ symbols:
   - latex: '\mathcal{G}'
     meaning: 'a sheaf of abelian groups on a space'
     volume: A10
+    local:
+      - scope: G13
+        meaning: a second sheaf on a topological space or a scheme
   - latex: 'C^\bullet'
     meaning: 'a cochain complex, with the objects C^i and the differentials d^i'
     volume: A10
@@ -11824,6 +11851,58 @@ symbols:
     meaning: the functions with m derivatives, those of order m Hölder continuous
     concept: holder-continuous
     volume: N11
+  # G8 Riemannian Geometry, Chapter 2
+  - latex: '\nabla_X s'
+    meaning: the covariant derivative of a section s along a vector field X
+    concept: connection-vector-bundle
+    volume: G8
+  - latex: '\omega^i_j'
+    meaning: the connection forms of a connection in a frame, with nabla_X s_j = omega^i_j(X) s_i
+    concept: connection-form
+    volume: G8
+  - latex: '\Gamma^k_{ij}'
+    meaning: the Christoffel symbols of a connection on the tangent bundle in a chart
+    concept: christoffel-symbols
+    volume: G8
+  - latex: '\Omega^i_j'
+    meaning: the curvature forms of a connection in a frame
+    concept: curvature-of-connection
+    volume: G8
+  - latex: '\operatorname{Hol}_p(\nabla)'
+    meaning: the holonomy group of a connection at the point p
+    concept: holonomy-group
+    volume: G8
+  - latex: '\operatorname{Hess} f'
+    meaning: the Hessian of a function f on a Riemannian manifold
+    concept: riemannian-hessian
+    volume: G8
+  # G13 Schemes, Chapter 1
+  - latex: 'k[\varepsilon]'
+    meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
+    volume: G13
+  - latex: 's_x'
+    meaning: the germ of a section s of a sheaf at a point x
+    concept: germ
+    volume: G13
+  - latex: '\operatorname{supp} s'
+    meaning: the support of a section s of a sheaf, the closed set of the points where its germ is not 0
+    concept: support-of-section
+    volume: G13
+  - latex: '\mathcal{O}_{X,x}'
+    meaning: the stalk of the structure sheaf of a ringed space X at a point x
+    concept: structure-sheaf
+    volume: G13
+  - latex: '\mathfrak{m}_x'
+    meaning: the maximal ideal of the local ring at a point x of a locally ringed space
+    concept: locally-ringed-space
+    volume: G13
+  - latex: 'f^\flat'
+    meaning: 'the pullback of functions that belongs to a morphism f of ringed spaces, the homomorphism of sheaves of rings from \mathcal{O}_Y to f_\ast \mathcal{O}_X'
+    concept: ringed-space
+    volume: G13
+  - latex: '\mathcal{C}_X'
+    meaning: the sheaf of the continuous real functions on a space X
+    volume: G13
   # N11 Elliptic Equations, Chapter 3
   - latex: 'H^{-1}(.)'
     meaning: the dual space of H_0^1(U), the bounded linear functionals on it

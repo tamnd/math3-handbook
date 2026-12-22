@@ -3,7 +3,7 @@ title: "Quá trình ngẫu nhiên"
 slug: stochastic-processes
 level: undergraduate
 year: 4
-budget: 450
+budget: 455
 prerequisites: [P3]
 lean_lib: P4
 chapters:
@@ -21,6 +21,6 @@ chapters:
   - 12-continuous-martingales
   - 13-donsker
 source: content/P4-stochastic-processes/volume.yaml
-source_hash: "0670d92c"
+source_hash: "938a46f6"
 translator: agent
 reviewed_by: ""

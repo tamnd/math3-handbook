@@ -40,7 +40,7 @@ Let $P$ be irreducible. Let $V : S \to [0, \infty)$ tend to infinity on $S$, and
 ::: proof
 Plan: a transient chain can avoid $F$, and then $V(X_n)$ tends to infinity and to a finite limit.
 
-We may add states to $F$, so let $F \ne \emptyset$. Suppose that $P$ is transient. Then the chain visits each state only finitely often, almost surely, from each start (P1, @prop:markov-returns-geometric with the strong Markov property). Suppose first that $\mathbb{P}_y(\tau_F < \infty) = 1$ for every $y \in S$. By the Markov property at the times $1, 2, \ldots$ the chain would visit $F$ infinitely often. As $F$ is finite, it would visit some state infinitely often with a positive probability, a contradiction. So there is a $y$ with $\mathbb{P}_y(\tau_F = \infty) > 0$.
+We may add states to $F$, so let $F \ne \emptyset$. Suppose that $P$ is transient. Then the chain visits each state only finitely often, almost surely, from each start (@prop:markov-returns-geometric with the strong Markov property). Suppose first that $\mathbb{P}_y(\tau_F < \infty) = 1$ for every $y \in S$. By the Markov property at the times $1, 2, \ldots$ the chain would visit $F$ infinitely often. As $F$ is finite, it would visit some state infinitely often with a positive probability, a contradiction. So there is a $y$ with $\mathbb{P}_y(\tau_F = \infty) > 0$.
 
 By @lem:drift-supermartingale the sequence $V(X_n)$ converges to a finite limit almost surely on $\{\tau_F = \infty\}$. So it is bounded by some $M$, which depends on the path, and the path stays in the finite set $\{V \le M\}$. Then it visits some state infinitely often. This event has the probability $0$, a contradiction.
 :::
@@ -86,7 +86,7 @@ The fraction of $20\,000$ walks that are back at $0$ by the time $n$, with $p_x 
 :::
 
 ::: example ex:drift-half-exact (The return probability for c = 1/2)
-Let $c = \frac12$ with the rule of @fig:drift-birth-death. Then $p_1 = \frac34$ and $p_x = \frac{x + 1}{2x}$ for $x \ge 2$. The function $w(x) = \frac{2}{5x}$ for $x \ge 1$, with $w(0) = 1$, satisfies the system for $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. At $x \ge 2$ we have $\frac{x + 1}{2x} \cdot \frac{1}{x + 1} + \frac{x - 1}{2x} \cdot \frac{1}{x - 1} = \frac1x$, and at $1$ we have $\frac34 \cdot \frac15 + \frac14 = \frac25$. So $h \le w$, and $h$ tends to $0$. The difference $w - h$ is bounded, harmonic off $0$ and $0$ at $0$. By P3, @prop:mkv-harmonic-hitting, stopped at $\tau_0 \wedge \tau_n$, it is at most $\max(w(n), h(n))$ for each $n$. So $h = w$, and the walk returns to $0$ with the probability $h(1) = \frac25$.
+Let $c = \frac12$ with the rule of @fig:drift-birth-death. Then $p_1 = \frac34$ and $p_x = \frac{x + 1}{2x}$ for $x \ge 2$. The function $w(x) = \frac{2}{5x}$ for $x \ge 1$, with $w(0) = 1$, satisfies the system for $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. At $x \ge 2$ we have $\frac{x + 1}{2x} \cdot \frac{1}{x + 1} + \frac{x - 1}{2x} \cdot \frac{1}{x - 1} = \frac1x$, and at $1$ we have $\frac34 \cdot \frac15 + \frac14 = \frac25$. So $h \le w$, and $h$ tends to $0$. The difference $w - h$ is bounded, harmonic off $0$ and $0$ at $0$. By @prop:mkv-harmonic-hitting, stopped at $\tau_0 \wedge \tau_n$, it is at most $\max(w(n), h(n))$ for each $n$. So $h = w$, and the walk returns to $0$ with the probability $h(1) = \frac25$.
 :::
 
 ::: check chk:drift-recurrence

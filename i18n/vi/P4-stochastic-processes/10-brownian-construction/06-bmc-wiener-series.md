@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Wiener
 source: content/P4-stochastic-processes/10-brownian-construction/06-bmc-wiener-series.md
-source_hash: "7a86fc85"
+source_hash: "d941adef"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $f$ liên tục trên $[0, 1]$ với $f(0) = f(1) = 0$. Nếu $\int_0^1 f(t)
 :::
 
 ::: proof
-Mở rộng $f$ thành một hàm lẻ trên $[-1, 1]$ rồi thành một hàm trên $\mathbb{R}$ tuần hoàn chu kỳ $2$. Hàm thu được liên tục, vì $f(0) = f(1) = 0$. Theo giả thiết, nó trực giao trên $[-1, 1]$ với mỗi $\sin(k \pi t)$, và nó trực giao với hằng số và với mỗi $\cos(k \pi t)$ vì nó là hàm lẻ. Vậy $\int_{-1}^1 f p \, dt = 0$ với mỗi đa thức lượng giác $p$ chu kỳ $2$. Theo N3, @cor:sw-trigonometric với $\theta = \pi t$, có các đa thức thực $p_n$ như vậy với $p_n \to f$ đều. Do đó $\int_{-1}^1 f^2 \, dt = \lim_n \int_{-1}^1 f p_n \, dt = 0$, và $f = 0$.
+Mở rộng $f$ thành một hàm lẻ trên $[-1, 1]$ rồi thành một hàm trên $\mathbb{R}$ tuần hoàn chu kỳ $2$. Hàm thu được liên tục, vì $f(0) = f(1) = 0$. Theo giả thiết, nó trực giao trên $[-1, 1]$ với mỗi $\sin(k \pi t)$, và nó trực giao với hằng số và với mỗi $\cos(k \pi t)$ vì nó là hàm lẻ. Vậy $\int_{-1}^1 f p \, dt = 0$ với mỗi đa thức lượng giác $p$ chu kỳ $2$. Theo @cor:sw-trigonometric với $\theta = \pi t$, có các đa thức thực $p_n$ như vậy với $p_n \to f$ đều. Do đó $\int_{-1}^1 f^2 \, dt = \lim_n \int_{-1}^1 f p_n \, dt = 0$, và $f = 0$.
 :::
 
 ::: lemma lem:bmc-sine-covariance (Hiệp phương sai dưới dạng một chuỗi sin)
@@ -44,15 +44,15 @@ Khi đó các tổng riêng tạo thành một dãy Cauchy đều, và giới h�
 
 *Bước 2: cực đại trên một lưới.* Cho $G_n = \{j 4^{-n} : 0 \le j \le 4^n\}$. Biến $P_{n,m}(t)$ có phân phối chuẩn với kỳ vọng $0$ và phương sai
 $$ 2 \sum_{k=2^n}^m \frac{\sin^2(k \pi t)}{k^2 \pi^2} \le 2 \cdot 2^n \cdot \frac{1}{4^n \pi^2} \le \frac{2^{-n}}{4} . $$
-Vậy $P_{n,m}(t) = \sigma Z$ với một biến chuẩn tắc $Z$ và $\sigma \le 2^{-n/2}/2$. Với $x \ge 1$, cận đuôi Gauss (P3, @prop:brown-gaussian-tail) cho $\mathbb{P}(\lvert Z \rvert \ge x) \le e^{-x^2/2}$. Với mức $2^{-n/4}$ ta có $x \ge 2 \cdot 2^{n/4}$, nên $\mathbb{P}(\lvert P_{n,m}(t) \rvert \ge 2^{-n/4}) \le e^{-2 \cdot 2^{n/2}}$. Có $2^n$ giá trị của $m$ và $4^n + 1$ điểm lưới, nên
+Vậy $P_{n,m}(t) = \sigma Z$ với một biến chuẩn tắc $Z$ và $\sigma \le 2^{-n/2}/2$. Với $x \ge 1$, cận đuôi Gauss (@prop:brown-gaussian-tail) cho $\mathbb{P}(\lvert Z \rvert \ge x) \le e^{-x^2/2}$. Với mức $2^{-n/4}$ ta có $x \ge 2 \cdot 2^{n/4}$, nên $\mathbb{P}(\lvert P_{n,m}(t) \rvert \ge 2^{-n/4}) \le e^{-2 \cdot 2^{n/2}}$. Có $2^n$ giá trị của $m$ và $4^n + 1$ điểm lưới, nên
 $$ \mathbb{P}\Big( \max_m \max_{t \in G_n} \lvert P_{n,m}(t) \rvert \ge 2^{-n/4} \Big) \le 2^n (4^n + 1) \, e^{-2 \cdot 2^{n/2}} . $$ {#eq:bmc-block-tail}
-Các số này có tổng hữu hạn. Theo bổ đề Borel-Cantelli thứ nhất (P1, @thm:borel-cantelli-first), hầu chắc chắn cực đại trong @eq:bmc-block-tail nhỏ hơn $2^{-n/4}$ với mọi $n$ đủ lớn.
+Các số này có tổng hữu hạn. Theo bổ đề Borel-Cantelli thứ nhất (@thm:borel-cantelli-first), hầu chắc chắn cực đại trong @eq:bmc-block-tail nhỏ hơn $2^{-n/4}$ với mọi $n$ đủ lớn.
 
 *Bước 3: giữa các điểm lưới.* Đạo hàm của $P_{n,m}$ là $\sqrt2 \sum_k \xi_k \cos(k \pi t)$. Vậy $\lvert P_{n,m}' \rvert \le R_n = \sqrt2 \sum_{k = 2^n}^{2^{n+1} - 1} \lvert \xi_k \rvert$ với mọi $m$ và $t$. Mỗi $t$ có một điểm lưới cách nó không quá $4^{-n}$, do đó
 $$ \max_m \lVert P_{n,m} \rVert \le \max_m \max_{t \in G_n} \lvert P_{n,m}(t) \rvert + 4^{-n} R_n . $$
 Vì $\mathbb{E} \lvert \xi_k \rvert \le 1$, ta có $\mathbb{E}[4^{-n} R_n] \le \sqrt2 \cdot 2^{-n}$. Vậy $\sum_n 4^{-n} R_n$ có kỳ vọng hữu hạn, và nó hữu hạn hầu chắc chắn. Cùng với Bước 2, điều này chứng minh @eq:bmc-blocks.
 
-*Bước 4: phân phối.* Tập nơi các tổng riêng $S_n$ của chuỗi hội tụ đều là một biến cố. Lý do là cận trên đúng theo $t$ của một hàm liên tục bằng cận trên đúng theo các $t$ hữu tỉ. Vậy $B_t$ là một biến ngẫu nhiên. Cho $t_1, \ldots, t_l \in [0, 1]$ và $a_1, \ldots, a_l \in \mathbb{R}$. Biến $\sum_i a_i S_n(t_i)$ có phân phối chuẩn hoặc là hằng số, với kỳ vọng $0$, và phương sai của nó dần tới $v = \sum_{i,j} a_i a_j \min(t_i, t_j)$ theo @lem:bmc-sine-covariance. Vậy hàm đặc trưng của nó tại $u$ dần tới $e^{-v u^2/2}$. Bản thân biến này hội tụ hầu chắc chắn tới $\sum_i a_i B_{t_i}$, nên biến đó có phân phối $N(0, v)$. Theo P3, @prop:lind-gaussian-linear, vectơ $(B_{t_1}, \ldots, B_{t_l})$ là vectơ Gauss, và hiệp phương sai của nó là $\min(t_i, t_j)$.
+*Bước 4: phân phối.* Tập nơi các tổng riêng $S_n$ của chuỗi hội tụ đều là một biến cố. Lý do là cận trên đúng theo $t$ của một hàm liên tục bằng cận trên đúng theo các $t$ hữu tỉ. Vậy $B_t$ là một biến ngẫu nhiên. Cho $t_1, \ldots, t_l \in [0, 1]$ và $a_1, \ldots, a_l \in \mathbb{R}$. Biến $\sum_i a_i S_n(t_i)$ có phân phối chuẩn hoặc là hằng số, với kỳ vọng $0$, và phương sai của nó dần tới $v = \sum_{i,j} a_i a_j \min(t_i, t_j)$ theo @lem:bmc-sine-covariance. Vậy hàm đặc trưng của nó tại $u$ dần tới $e^{-v u^2/2}$. Bản thân biến này hội tụ hầu chắc chắn tới $\sum_i a_i B_{t_i}$, nên biến đó có phân phối $N(0, v)$. Theo @prop:lind-gaussian-linear, vectơ $(B_{t_1}, \ldots, B_{t_l})$ là vectơ Gauss, và hiệp phương sai của nó là $\min(t_i, t_j)$.
 :::
 
 Chứng minh không dùng định lý nào về sự tồn tại của chuyển động Brown. Vậy đây là một cách dựng thứ ba, trên $[0, 1]$. Các bản sao độc lập, đặt nối tiếp nhau, cho chuyển động trên $[0, \infty)$, như trong P3.

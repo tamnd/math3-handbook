@@ -1,7 +1,7 @@
 ---
 title: "Phá sản trong thời gian liên tục"
 source: content/P4-stochastic-processes/12-continuous-martingales/01-ctm-opening.md
-source_hash: "3c012a54"
+source_hash: "5533b391"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,13 +12,13 @@ Cho $B$ là một chuyển động Brown và
 $$ X_t = B_t + \mu t , \qquad \tau = \inf\{t \ge 0 : X_t \notin (-b, a)\} . $$ {#eq:ctm-opening}
 Mức thay đổi của vốn là $X_t$ với độ trôi $\mu = -\frac12$. Công ty được bán nếu $X$ đến $a = 1$ trước $-b = -2$. Vậy ta cần tìm $\mathbb{P}(X_\tau = a)$ và $\mathbb{E}[\tau]$.
 
-Với $\mu = 0$, câu trả lời nằm trong P3, @prop:brown-exit. Việc bán có xác suất $\frac{b}{a+b} = \frac23$, và thời gian trung bình là $ab = 2$. Các khoản lỗ hẳn phải làm cho việc bán ít khả năng hơn. Khó đoán hơn là ít hơn bao nhiêu, và thời gian trung bình thay đổi theo hướng nào (@fig:ctm-opening).
+Với $\mu = 0$, câu trả lời nằm trong @prop:brown-exit. Việc bán có xác suất $\frac{b}{a+b} = \frac23$, và thời gian trung bình là $ab = 2$. Các khoản lỗ hẳn phải làm cho việc bán ít khả năng hơn. Khó đoán hơn là ít hơn bao nhiêu, và thời gian trung bình thay đổi theo hướng nào (@fig:ctm-opening).
 
 ::: figure fig:ctm-opening {fig=p4-ctm-opening width=1.0}
 Sáu quỹ đạo mô phỏng của $X_t = B_t - \frac12 t$ cho đến khi thoát khỏi $(-2, 1)$, từ hạt giống numpy $7$, trên một lưới có bước lưới $\frac{1}{500}$. Đường nét đứt là độ trôi. Các điểm được đánh dấu là các điểm cuối: hai quỹ đạo kết thúc tại mức $1$ và bốn quỹ đạo tại $-2$.
 :::
 
-Một bước ngẫu nhiên cho ta một dự đoán. Cho $\frac a\delta$ và $\frac b\delta$ là các số nguyên, và xét một bước ngẫu nhiên đi một bước $\pm \delta$ sau mỗi khoảng thời gian $\delta^2$, đi lên với xác suất $\frac12 (1 + \mu \delta)$. Các bước của nó có trung bình $\mu \delta^2$, nên nó có độ trôi $\mu$ trên mỗi đơn vị thời gian, và phương sai trên mỗi đơn vị thời gian của nó gần bằng $1$. Theo P1, @prop:gamblers-ruin với $\rho = \frac{1 - \mu \delta}{1 + \mu \delta}$, nó đến $a$ trước $-b$ với xác suất
+Một bước ngẫu nhiên cho ta một dự đoán. Cho $\frac a\delta$ và $\frac b\delta$ là các số nguyên, và xét một bước ngẫu nhiên đi một bước $\pm \delta$ sau mỗi khoảng thời gian $\delta^2$, đi lên với xác suất $\frac12 (1 + \mu \delta)$. Các bước của nó có trung bình $\mu \delta^2$, nên nó có độ trôi $\mu$ trên mỗi đơn vị thời gian, và phương sai trên mỗi đơn vị thời gian của nó gần bằng $1$. Theo @prop:gamblers-ruin với $\rho = \frac{1 - \mu \delta}{1 + \mu \delta}$, nó đến $a$ trước $-b$ với xác suất
 $$ \frac{1 - \rho^{b/\delta}}{1 - \rho^{(a+b)/\delta}} \longrightarrow \frac{1 - e^{-2 \mu b}}{1 - e^{-2 \mu (a + b)}} \qquad (\delta \to 0) , $$ {#eq:ctm-walk-guess}
 vì $\rho^{1/\delta} \to e^{-2\mu}$. Với công ty này, giá trị đó là $\frac{1 - e^2}{1 - e^3} = 0.3348$. Các khoản lỗ làm xác suất bán giảm đi một nửa. Dự đoán này không phải là một chứng minh, vì ta chưa chỉ ra rằng bước ngẫu nhiên và thời điểm thoát của nó tiến tới $X$ và $\tau$.
 

@@ -1,12 +1,12 @@
 ---
 title: Định lý ergodic
 source: content/P4-stochastic-processes/02-countable-chains/06-cmc-ergodic.md
-source_hash: "7ba0ea7a"
+source_hash: "302c005b"
 translator: agent
 reviewed_by: ""
 ---
 
-P1 đã phát biểu định lý ergodic cho các xích hữu hạn và phác thảo chứng minh của nó (P1, @thm:markov-ergodic). Các chuyến đi cho chứng minh đầy đủ trên một tập đếm được. Mỗi chuyến đi từ một trạng thái cố định góp vào tổng một số hạng độc lập, và luật mạnh làm nốt phần còn lại. Với một phân phối $\pi$ trên $S$ và một hàm $f : S \to \mathbb{R}$ với $\sum_y \pi(y) |f(y)| < \infty$, ta viết $\pi(f) = \sum_y \pi(y) f(y)$.
+P1 đã phát biểu định lý ergodic cho các xích hữu hạn và phác thảo chứng minh của nó (@thm:markov-ergodic). Các chuyến đi cho chứng minh đầy đủ trên một tập đếm được. Mỗi chuyến đi từ một trạng thái cố định góp vào tổng một số hạng độc lập, và luật mạnh làm nốt phần còn lại. Với một phân phối $\pi$ trên $S$ và một hàm $f : S \to \mathbb{R}$ với $\sum_y \pi(y) |f(y)| < \infty$, ta viết $\pi(f) = \sum_y \pi(y) f(y)$.
 
 ::: theorem thm:cmc-ergodic (Định lý ergodic cho xích Markov)
 Cho $P$ tối giản và hồi quy dương, với phân phối dừng $\pi$. Cho $f : S \to \mathbb{R}$ thỏa mãn $\sum_y \pi(y) |f(y)| < \infty$. Khi đó với mỗi phân phối ban đầu $\mu$,
@@ -16,7 +16,7 @@ $$ \frac1n \sum_{k=0}^{n-1} f(X_k) \to \pi(f) \quad \mathbb{P}_\mu\text{-hầu c
 ::: proof
 Trước hết cho $f \ge 0$, và cho $\mu = \delta_x$ với một trạng thái cố định $x$. Đặt
 $$ Y_k = \sum_{j = \tau_x^{(k-1)}}^{\tau_x^{(k)} - 1} f(X_j) $$
-là tổng của $f$ trên chuyến đi thứ $k$ từ $x$. Nó là một hàm của $E_k$, nên theo @prop:cmc-excursions-iid các $Y_k$ là i.i.d. dưới $\mathbb{P}_x$. Tổng $Y_1$ tính $f(y)$ một lần cho mỗi lần thăm $y$ trong chuyến đi đầu tiên, nên $\mathbb{E}_x[Y_1] = \sum_y \mu_x(y) f(y)$ theo @eq:cmc-excursion-measure. Theo @thm:cmc-invariant-measure và @eq:cmc-kac, $\mu_x = m_x \pi$, nên $\mathbb{E}_x[Y_1] = m_x \pi(f) < \infty$. Theo luật mạnh cho các biến i.i.d. có kỳ vọng hữu hạn (P3, @prop:slaw-iid-truncation), $(Y_1 + \cdots + Y_k)/k \to m_x \pi(f)$ hầu chắc chắn.
+là tổng của $f$ trên chuyến đi thứ $k$ từ $x$. Nó là một hàm của $E_k$, nên theo @prop:cmc-excursions-iid các $Y_k$ là i.i.d. dưới $\mathbb{P}_x$. Tổng $Y_1$ tính $f(y)$ một lần cho mỗi lần thăm $y$ trong chuyến đi đầu tiên, nên $\mathbb{E}_x[Y_1] = \sum_y \mu_x(y) f(y)$ theo @eq:cmc-excursion-measure. Theo @thm:cmc-invariant-measure và @eq:cmc-kac, $\mu_x = m_x \pi$, nên $\mathbb{E}_x[Y_1] = m_x \pi(f) < \infty$. Theo luật mạnh cho các biến i.i.d. có kỳ vọng hữu hạn (@prop:slaw-iid-truncation), $(Y_1 + \cdots + Y_k)/k \to m_x \pi(f)$ hầu chắc chắn.
 
 Cho $N = V_x(n)$ là số lần thăm $x$ trước thời điểm $n$. Các thời điểm $0, \ldots, n - 1$ chứa $N - 1$ chuyến đi đầu tiên và nằm trong $N$ chuyến đi đầu tiên. Vì $f \ge 0$,
 $$ \sum_{k=1}^{N-1} Y_k \le \sum_{j=0}^{n-1} f(X_j) \le \sum_{k=1}^{N} Y_k . $$
@@ -24,10 +24,10 @@ Theo @eq:cmc-visit-fraction, $N / n \to 1/m_x$, và nói riêng $N \to \infty$. 
 
 Bây giờ cho $A$ là biến cố các trung bình của $f$ tiến đến $\pi(f)$, và cho $y \in S$. Dưới $\mathbb{P}_y$, thời điểm chạm $T = \tau_x$ hữu hạn hầu chắc chắn, theo @prop:cmc-recurrent-closed. Với $n > T$,
 $$ \frac1n \sum_{k=0}^{n-1} f(X_k) = \frac1n \sum_{k=0}^{T - 1} f(X_k) + \frac{n - T}{n} \cdot \frac{1}{n - T} \sum_{j=0}^{n - T - 1} f(X_{T + j}) . $$
-Số hạng thứ nhất là một tổng hữu hạn chia cho $n$, nên nó tiến đến $0$, và $(n - T)/n \to 1$. Vậy $\mathbf{1}_A = \mathbf{1}_A \circ \theta_T$ trên $\{T < \infty\}$. Vì $X_T = x$, tính Markov mạnh (P3, @thm:mkv-strong-markov) cho $\mathbb{P}_y(A) = \mathbb{P}_x(A) = 1$. Cuối cùng $\mathbb{P}_\mu(A) = \sum_y \mu(y) \mathbb{P}_y(A) = 1$.
+Số hạng thứ nhất là một tổng hữu hạn chia cho $n$, nên nó tiến đến $0$, và $(n - T)/n \to 1$. Vậy $\mathbf{1}_A = \mathbf{1}_A \circ \theta_T$ trên $\{T < \infty\}$. Vì $X_T = x$, tính Markov mạnh (@thm:mkv-strong-markov) cho $\mathbb{P}_y(A) = \mathbb{P}_x(A) = 1$. Cuối cùng $\mathbb{P}_\mu(A) = \sum_y \mu(y) \mathbb{P}_y(A) = 1$.
 :::
 
-Đây là **định lý ergodic cho xích Markov**. Chứng minh không dùng chu kỳ, nên định lý cũng đúng cho các xích tuần hoàn. Nếu $f \ge 0$ và $\pi(f) = \infty$ thì cùng phép kẹp đó, cùng với P3, @prop:slaw-infinite-mean, chứng tỏ rằng các trung bình tiến ra $\infty$. Với $f = \mathbf{1}_{\{y\}}$, định lý nói rằng tỉ lệ thời gian $V_y(n)/n$ ở tại $y$ tiến đến $\pi(y)$ từ mọi điểm xuất phát. Điều này mở rộng @eq:cmc-visit-fraction, vốn cần xuất phát tại $y$. Vì $0 \le V_y(n)/n \le 1$, định lý hội tụ bị trội khi đó cho
+Đây là **định lý ergodic cho xích Markov**. Chứng minh không dùng chu kỳ, nên định lý cũng đúng cho các xích tuần hoàn. Nếu $f \ge 0$ và $\pi(f) = \infty$ thì cùng phép kẹp đó, cùng với @prop:slaw-infinite-mean, chứng tỏ rằng các trung bình tiến ra $\infty$. Với $f = \mathbf{1}_{\{y\}}$, định lý nói rằng tỉ lệ thời gian $V_y(n)/n$ ở tại $y$ tiến đến $\pi(y)$ từ mọi điểm xuất phát. Điều này mở rộng @eq:cmc-visit-fraction, vốn cần xuất phát tại $y$. Vì $0 \le V_y(n)/n \le 1$, định lý hội tụ bị trội khi đó cho
 $$ \frac1n \sum_{k=0}^{n-1} P^k(x, y) \to \pi(y) \quad \text{với mọi } x, y \in S . $$ {#eq:cmc-cesaro}
 
 ::: example ex:cmc-rain-ergodic (Xích mưa dự đoán gì)
@@ -51,7 +51,7 @@ Cho $P$ tối giản và không hồi quy dương. Với mỗi phân phối ban 
 :::
 
 ::: proof
-Giả sử xích là tạm thời. Theo P1, @prop:markov-returns-geometric, số lần thăm $y$ hữu hạn $\mathbb{P}_y$-hầu chắc chắn. Dưới $\mathbb{P}_\mu$, phần quỹ đạo sau lần thăm $y$ đầu tiên là một xích xuất phát từ $y$, theo tính Markov mạnh tại $\tau_y$. Vậy số lần thăm hữu hạn $\mathbb{P}_\mu$-hầu chắc chắn, và $V_y(n)$ bị chặn. Giả sử xích là hồi quy không. Khi đó $V_y(n)/n \to 1/m_y = 0$ $\mathbb{P}_y$-hầu chắc chắn, theo @eq:cmc-visit-fraction. Phần cuối của chứng minh của @thm:cmc-ergodic, với $x = y$ và $f = \mathbf{1}_{\{y\}}$, chuyển kết quả này sang $\mathbb{P}_\mu$. Với tập hữu hạn $F$, cộng các tỉ lệ với $y \in F$.
+Giả sử xích là tạm thời. Theo @prop:markov-returns-geometric, số lần thăm $y$ hữu hạn $\mathbb{P}_y$-hầu chắc chắn. Dưới $\mathbb{P}_\mu$, phần quỹ đạo sau lần thăm $y$ đầu tiên là một xích xuất phát từ $y$, theo tính Markov mạnh tại $\tau_y$. Vậy số lần thăm hữu hạn $\mathbb{P}_\mu$-hầu chắc chắn, và $V_y(n)$ bị chặn. Giả sử xích là hồi quy không. Khi đó $V_y(n)/n \to 1/m_y = 0$ $\mathbb{P}_y$-hầu chắc chắn, theo @eq:cmc-visit-fraction. Phần cuối của chứng minh của @thm:cmc-ergodic, với $x = y$ và $f = \mathbf{1}_{\{y\}}$, chuyển kết quả này sang $\mathbb{P}_\mu$. Với tập hữu hạn $F$, cộng các tỉ lệ với $y \in F$.
 :::
 
 Vậy với mọi xích tối giản và mọi điểm xuất phát, $V_y(n)/n \to 1/m_y$, với $1/\infty = 0$. Một trạng thái tạm thời có $m_y = \infty$, vì $\tau_y^+ = \infty$ với một xác suất dương. Bước ngẫu nhiên đơn giản trên $\mathbb{Z}$ với hạt giống $4$ ở tại $0$ trong một tỉ lệ $0.0003$ của $10^6$ bước. Bước ngẫu nhiên này là hồi quy không, và $P^{2n}(0, 0) \approx 1/\sqrt{\pi n}$ dự đoán một tỉ lệ cỡ $10^{-3}$.
