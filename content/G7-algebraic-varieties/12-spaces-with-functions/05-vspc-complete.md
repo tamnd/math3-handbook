@@ -4,7 +4,7 @@ title: Completeness
 
 ## Complete varieties
 
-The line without a point has a hole that its topology does not show. In Chapter 3 a quasi-projective variety $X$ was called complete if the projections $X \times Y \to Y$ send closed sets to closed sets. The definition needs only products, so it works for every variety.
+In Chapter 3 a quasi-projective variety $X$ was called complete if the projections $X \times Y \to Y$ send closed sets to closed sets. The definition needs only products, so it works for every variety.
 
 A variety $X$ is *complete* if for every variety $Y$ the projection $X \times Y \to Y$ sends closed sets to closed sets. It is enough to test affine varieties $Y$: a subset of $Y$ is closed if its intersection with each set of an affine open cover is closed in that set. So for quasi-projective $X$ this is the old definition, and projective varieties are complete (@thm:mrat-complete).
 
@@ -30,7 +30,7 @@ There are complete varieties that are not projective. Heisuke Hironaka found smo
 
 *Nagata's theorem* [@nagata1962]. Every variety is isomorphic to an open subset of a complete variety.
 
-For curves there is no difference at all in the smooth case. In dimension $1$ the smooth projective model of Chapter 8 does the work.
+For smooth curves there is no difference at all.
 
 ::: proposition prop:vspc-curves (Complete smooth curves are projective)
 Let $C$ be a complete irreducible smooth variety of dimension $1$. Then $C$ is isomorphic to a smooth projective curve.

@@ -2,7 +2,7 @@
 title: Affine varieties without equations
 ---
 
-A closed subset of $\mathbb{A}^n$ and its image under a change of coordinates are different sets, but they are the same space with functions. From now on an *affine variety* is a space with functions that is isomorphic to a closed subset of some $\mathbb{A}^n$ with its regular functions. Its ring is $k[X] = \mathcal{O}_X(X)$. In Chapter 1 the equations came first and the ring second. We can now start with the ring.
+A closed subset of $\mathbb{A}^n$ and its image under a change of coordinates are different sets, but they are the same space with functions. From now on an *affine variety* is a space with functions that is isomorphic to a closed subset of some $\mathbb{A}^n$ with its regular functions. Its ring is $k[X] = \mathcal{O}_X(X)$. We can now start with the ring.
 
 ::: theorem thm:vspc-affine (Affine varieties and their rings)
 Let $A$ be a [[affine-algebra|affine algebra]] over $k$ without nilpotent elements other than $0$.
@@ -19,10 +19,6 @@ Let $A$ be a [[affine-algebra|affine algebra]] over $k$ without nilpotent elemen
 :::
 
 So we may say "the affine variety with the ring $A$". Its points are the maximal ideals of $A$, and we do not choose generators. A homomorphism $A \to B$ gives a morphism from the variety of $B$ to the variety of $A$, and composition is preserved.
-
-::: example ex:vspc-conic-ring (One ring, two sets of equations)
-Let $A = k[s^2, st, t^2] \subseteq k[s, t]$. With the three generators $s^2$, $st$, $t^2$ the variety is the cone $xz = y^2$ in $\mathbb{A}^3$. We can add the generator $s^2 + t^2$, which is not needed. Then the variety is the set $xz = y^2$, $w = x + z$ in $\mathbb{A}^4$. The two sets are different, and the isomorphism of part 2 is the projection that forgets $w$.
-:::
 
 ## When is an open set affine?
 

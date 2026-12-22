@@ -8,7 +8,7 @@ title: Gluing
 A **prevariety** is a space with functions that is a union of finitely many affine open subsets.
 :::
 
-An open subset is called affine if it is an affine variety with the functions of the whole space. Every quasi-projective variety is a prevariety: it has a finite cover by affine open sets. The next facts let us carry over the language of the earlier chapters.
+An open subset is called affine if it is an affine variety with the functions of the whole space. Every quasi-projective variety is a prevariety: it has a finite cover by affine open sets.
 
 ::: lemma lem:vspc-prevariety (First properties)
 Let $X$ be a prevariety.
@@ -69,7 +69,7 @@ The three pages of $\mathbb{P}^2$, drawn with real points. Each page misses one 
 
 ## Products
 
-A product of affine varieties is an affine variety, and its closed sets are more than the products of closed sets. For prevarieties we glue products of affine pieces. What we need of a product is not the construction, but the following property.
+A product of affine varieties is an affine variety, and its closed sets are more than the products of closed sets. For prevarieties we glue products of affine pieces. What we need is the following property.
 
 ::: proposition prop:vspc-products (Products of prevarieties)
 Let $X$ and $Y$ be prevarieties. There is exactly one structure of a prevariety on the set $X \times Y$ of pairs with this property: the projections to $X$ and $Y$ are morphisms, and for any space with functions $T$ and any morphisms $\alpha : T \to X$ and $\beta : T \to Y$ the map $(\alpha, \beta) : T \to X \times Y$ is a morphism. If $U \subseteq X$ and $V \subseteq Y$ are affine open sets, then $U \times V$ is an affine open subset with the ring $k[U] \otimes_k k[V]$. If $X$ and $Y$ are irreducible, then $X \times Y$ is irreducible.

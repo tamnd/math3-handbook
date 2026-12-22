@@ -34,8 +34,7 @@ Prove @prop:vspc-same-morphisms.
 
 ::: exercise exr:vspc-ufd {level=2}
 1. Let $X$ be an irreducible affine variety for which $k[X]$ is a unique factorization domain. Show that $X$ is normal.
-2. Show that the irreducible affine variety $V(xz - y^2)$ is normal but its ring is not a unique factorization domain.
-3. Let $X$ be an irreducible affine curve for which $k[X]$ is a unique factorization domain. Show that $X$ is isomorphic to an open subset of $\mathbb{A}^1$. Hint: use the smooth projective model and @prop:cdiv-line-classes.
+2. Show that the converse is false: the ring of the normal variety $V(xz - y^2)$ is not a unique factorization domain.
 :::
 
 ::: exercise exr:vspc-quartic {level=2}

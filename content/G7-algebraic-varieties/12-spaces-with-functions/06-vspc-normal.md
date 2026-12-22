@@ -4,7 +4,7 @@ title: Normalization
 
 ## Normal varieties
 
-The cusp $y^2 = x^3$ has the function $t = y/x$, which is not regular at the origin. But $t^2 = x$, so $t$ satisfies an equation with the leading coefficient $1$ over the ring of the curve. A function of this kind is bounded near each point, over $\mathbb{C}$ in the usual sense, and so it should have been regular. Varieties on which this happens for all such functions are called normal.
+The cusp $y^2 = x^3$ has the function $t = y/x$, which is not regular at the origin. But $t^2 = x$, so $t$ satisfies an equation with the leading coefficient $1$ over the ring of the curve. Varieties on which every rational function of this kind is regular are called normal.
 
 ::: definition def:vspc-normal (Normal variety)
 An irreducible variety $X$ is a **normal variety** if for each $p \in X$ the local ring $\mathcal{O}_{X,p}$ is [[integrally-closed-domain|integrally closed]] in its field of fractions $k(X)$.
@@ -94,7 +94,7 @@ The statement can be tested on an affine open cover, so let $X$ be affine with t
 By @thm:tspc-smooth-dense there is a smooth point $z$ of $Z$ in the nonempty open subset $Z \cap D(h)$. The local ring of $Z$ at $z$ is $\mathcal{O}_{X,z}/(t)$. By @thm:tspc-cotangent its maximal ideal is generated modulo its square by $n - 1$ elements, and by Nakayama's lemma these generate it. Together with $t$ we get $n$ generators of the maximal ideal of $\mathcal{O}_{X,z}$. So $\dim T_zX \le n$, and $z$ is a smooth point of $X$. This contradicts $z \in \operatorname{Sing} X$.
 :::
 
-The umbrella is singular along the line $x = y = 0$, which has dimension $1$. So the proposition shows again that it is not normal. For an irreducible surface in $\mathbb{A}^3$ the converse holds too: if its singular set is finite, it is normal. We do not need this.
+The umbrella is singular along the line $x = y = 0$, which has dimension $1$. So the proposition shows again that it is not normal.
 
 ::: check chk:vspc-normal
 1. Is the curve $xy = 0$ a normal variety? Is the curve $y = x^2$?

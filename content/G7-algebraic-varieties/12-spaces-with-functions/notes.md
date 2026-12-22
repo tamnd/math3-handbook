@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-André Weil's book of 1946 defines an "abstract variety" by representatives in affine spaces with birational correspondences between them [@weil1946]. He needed such varieties for his theory of curves over finite fields. Oscar Zariski's topology made the overlaps open sets, and in 1955 Jean-Pierre Serre described a variety by its rings of functions on open sets [@serre1955]. Section 12.2 follows this idea. Serre's paper also computes the sections of the bundles $\mathcal{O}(d)$, together with their higher cohomology.
+André Weil's book of 1946 defines an "abstract variety" by representatives in affine spaces with birational correspondences between them [@weil1946]. He needed such varieties to construct the Jacobian variety of a curve in every characteristic. In 1955 Jean-Pierre Serre described a variety by its rings of functions on open sets [@serre1955]. Section 12.2 follows this idea. Serre's paper also computes the sections of the bundles $\mathcal{O}(d)$, together with their higher cohomology.
 
-The lemma of Wei-Liang Chow is from 1956 [@chow1956]. Masayoshi Nagata showed in 1962 that every variety is an open part of a complete one [@nagata1962]. In the same year Heisuke Hironaka published a complete smooth variety of dimension $3$ that is not projective [@hironaka1962]. The proof that the ring of invariants of a finite group is finitely generated in every characteristic, by integral elements and finite modules, is Emmy Noether's of 1926 [@noether1926].
+The lemma of Wei-Liang Chow is from 1956 [@chow1956]. Masayoshi Nagata showed in 1962 that every variety is an open part of a complete one [@nagata1962]. In a paper of the same year Heisuke Hironaka constructed a complete smooth variety of dimension $3$ that is not projective [@hironaka1962]. The proof that the ring of invariants of a finite group is finitely generated in every characteristic, by integral elements and finite modules, is Emmy Noether's of 1926 [@noether1926].
 
 ## Where it goes
 

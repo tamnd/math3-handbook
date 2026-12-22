@@ -8,11 +8,11 @@ A map of the earth in an atlas is flat, and no page shows the whole globe. The a
 Two copies of the affine line, glued outside their origins in two ways. With $s = 1/t$ the result is $\mathbb{P}^1$. With $s = t$ the result is a line with two origins $o_1$ and $o_2$.
 :::
 
-If we glue by $s = t$, we get a strange object: a line with two origins. No projective space contains it. So gluing needs a rule that tells the good results from the bad ones, and we shall find it.
+If we glue by $s = t$, we get a line with two origins, which no projective space contains. So we must also find a rule that tells the good gluings from the bad ones.
 
-Why should we leave the surrounding space? Some constructions give no equations. If we remove the singular points of a curve by algebra, or divide a surface by a group of symmetries, the answer is a ring for each affine piece. The pieces must then be put together. In 1946 André Weil defined "abstract varieties" in this way. In this chapter a variety is a space whose points carry functions, and the affine varieties are its pages.
+Why should we leave the surrounding space? Some constructions give no equations. If we remove the singular points of a curve by algebra, or divide a surface by a group of symmetries, the answer is a ring for each affine piece. The pieces must then be put together. In 1946 André Weil defined "abstract varieties" in this way.
 
-The chapter then uses this freedom three times. It normalizes a variety, it divides a variety by a finite group, and it builds line bundles, whose classes on a curve are the divisor classes of Chapter 8. The last section names what the description still leaves out, and there the theory of schemes begins.
+We use this freedom three times: to normalize a variety, to divide it by a finite group, and to build line bundles. The last section names what the description still leaves out, and there the theory of schemes begins.
 
 ## Goals
 

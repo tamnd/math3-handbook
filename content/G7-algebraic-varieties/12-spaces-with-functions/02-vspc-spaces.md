@@ -22,11 +22,10 @@ A **morphism of spaces with functions** $\varphi : X \to Y$ is a continuous map 
 Regular functions on open sets of the line. Restriction goes from a large open set to a small one, and there are more functions on the small set. The functions $f_1$ on $U_1$ and $f_2$ on $U_2$ agree on $U_1 \cap U_2$, so they are the pieces of one function on $U_1 \cup U_2$.
 :::
 
-@fig:vspc-restriction shows the first two conditions. The examples that we know fit into the definition.
+@fig:vspc-restriction shows the first two conditions. There are two kinds of examples that we need.
 
 - *Quasi-projective varieties.* Let $X$ be quasi-projective with its regular functions (@def:mrat-regular). Conditions 1 and 2 hold since the definition speaks about neighbourhoods of points. If $f = G/H$ on an open set, then $1/f = H/G$ where $G \ne 0$, and with @lem:mrat-continuous this gives condition 3.
 - *Subsets.* Let $X$ be a space with functions and $Z \subseteq X$ any subset, with the subspace topology. Let $\mathcal{O}_Z(W)$ be the set of the functions on $W$ that are, near each point of $W$, restrictions of regular functions on open sets of $X$. Then $Z$ is a space with functions. A map $T \to Z$ is a morphism exactly when it is a morphism to $X$, since functions on $Z$ are locally restrictions. For open $Z$ we have $\mathcal{O}_Z(W) = \mathcal{O}_X(W)$. This is the structure that we use on every open and every closed subset.
-- *Continuous functions* on a topological space, with values in $\mathbb{R}$ in the place of $k$, satisfy the same three conditions. So do the differentiable functions on open subsets of $\mathbb{R}$. The definition describes the functions and does not say of what kind they are.
 
 ::: proposition prop:vspc-same-morphisms (The old morphisms)
 Let $X$ and $Y$ be quasi-projective varieties and $\varphi : X \to Y$ a map. The following are equivalent.
@@ -40,7 +39,7 @@ The proof is @exr:vspc-same-morphisms. In particular a quasi-projective variety 
 
 ## Morphisms to an affine variety
 
-An affine variety $Y$ in this section is a closed subset of some $\mathbb{A}^n$ with its regular functions. By @prop:mrat-to-affine, the morphisms from a quasi-projective variety to $Y$ are given by regular functions. The next proposition says the same for every space with functions. It is the reason for condition 3.
+An affine variety $Y$ in this section is a closed subset of some $\mathbb{A}^n$ with its regular functions. The next proposition extends @prop:mrat-to-affine to all spaces with functions. It is the reason for condition 3.
 
 ::: proposition prop:vspc-to-affine (Maps to an affine variety)
 Let $X$ be a space with functions and $Y \subseteq \mathbb{A}^n$ an affine variety.
