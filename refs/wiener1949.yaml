@@ -1,0 +1,10 @@
+key: wiener1949
+type: book
+authors: [Norbert Wiener]
+title: "Extrapolation, Interpolation, and Smoothing of Stationary Time Series"
+publisher: MIT Press
+year: 1949
+isbn: "9780262257190"
+doi: 10.7551/mitpress/2946.001.0001
+open: false
+note: Circulated in 1942 as a classified memorandum. It treats the prediction and the filtering of a time series in noise with Fourier methods and statistics.
