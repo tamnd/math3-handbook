@@ -19,7 +19,7 @@ Khi không có các cú kích, bánh xe là một hệ khả tích, và Chương
 Sau chương này, bạn có thể:
 
 - viết một hệ gần một hệ khả tích, và giải thích vì sao một chuỗi lũy thừa theo $\varepsilon$ có thể thất bại;
-- lấy trung bình một dao động nhanh, và cho một chặn của sai số;
+- lấy trung bình một dao động nhanh, và cho một cận của sai số;
 - giải thích vì sao một con lắc bị rung nhanh có thể đứng ngược;
 - dùng biến tác dụng làm một bất biến đoạn nhiệt;
 - giải phương trình đồng điều, và tìm các mẫu số nhỏ của nó;

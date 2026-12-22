@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:gmm-mixtures
 1. $d = 2 + 3 \cdot 2 + 3 \cdot 3 = 17$.
-2. Mọi số hạng của tổng bên trong đều ít nhất bằng 0, nên tổng ít nhất bằng một số hạng bất kỳ, và hàm logarit là hàm tăng.
+2. Mọi số hạng của tổng bên trong đều ít nhất bằng 0, nên tổng ít nhất bằng một số hạng bất kỳ, và hàm lôgarit là hàm tăng.
 3. Mật độ lớn nhất tại $x = \mu_j$, ở đó nó bằng $(2\pi)^{-1} \det(\varepsilon I)^{-1/2} = (2\pi\varepsilon)^{-1}$. Vậy phần này không vượt quá $1 / (4\pi\varepsilon)$.
 :::
 
@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:gmm-gaussian
 1. $N_1 = 1 + 0.5 + 0 = 1.5$ và $\hat\mu_1 = (1 \cdot 0 + 0.5 \cdot 2 + 0 \cdot 4) / 1.5 = \frac23$.
-2. Với một điểm ở xa mọi thành phần, mọi $a_{ij}$ đều là số âm lớn, và $e^{a_{ij}}$ được làm tròn thành 0, nên logarit của tổng sẽ là $-\infty$. Khi tách $a_{ij}$ lớn nhất ra, số hạng lớn nhất là $e^0 = 1$, và tổng nằm giữa 1 và $k$.
+2. Với một điểm ở xa mọi thành phần, mọi $a_{ij}$ đều là số âm lớn, và $e^{a_{ij}}$ được làm tròn thành 0, nên lôgarit của tổng sẽ là $-\infty$. Khi tách $a_{ij}$ lớn nhất ra, số hạng lớn nhất là $e^0 = 1$, và tổng nằm giữa 1 và $k$.
 3. $B = S^{1/2} \Sigma^{-1} S^{1/2}$, và ma trận này bằng $I$ khi $\Sigma = S$.
 :::
 
@@ -74,7 +74,7 @@ Cả bốn đều có $k - 1$ trọng số và $kp$ tọa độ trung bình. Cá
 ::: solution exr:gmm-elbo-kl
 Ở đây $F(q, \theta) = E \log Y$ và
 $$ E \, Y = \sum_{z} q(z) \frac{f(x, z; \theta)}{q(z)} = f(x; \theta) . $$
-Hàm logarit là hàm lõm, nên bất đẳng thức Jensen cho $E \log Y \le \log E \, Y = \ell(\theta)$. Với trường hợp đẳng thức, cách này cần dạng chặt của bất đẳng thức Jensen, từ phần 3 của @exr:exp-jensen-cases: với một hàm lõm ngặt, đẳng thức chỉ xảy ra khi $Y$ là hằng số. Khi đó $f(x, z; \theta) = c \, q(z)$ với mọi $z$, lấy tổng theo $z$ cho $c = f(x; \theta)$, và $q = f(\cdot \mid x; \theta)$.
+Hàm lôgarit là hàm lõm, nên bất đẳng thức Jensen cho $E \log Y \le \log E \, Y = \ell(\theta)$. Với trường hợp đẳng thức, cách này cần dạng ngặt của bất đẳng thức Jensen, từ phần 3 của @exr:exp-jensen-cases: với một hàm lõm ngặt, đẳng thức chỉ xảy ra khi $Y$ là hằng số. Khi đó $f(x, z; \theta) = c \, q(z)$ với mọi $z$, lấy tổng theo $z$ cho $c = f(x; \theta)$, và $q = f(\cdot \mid x; \theta)$.
 :::
 
 ::: solution exr:gmm-label-switching

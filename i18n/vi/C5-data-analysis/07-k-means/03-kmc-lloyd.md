@@ -67,7 +67,7 @@ Chạy @alg:kmc-lloyd từ các tâm bất kỳ, và gọi $W^t = W(\mathcal{C}^
 ::: proof
 Gọi $\ell^t$ là các nhãn được dùng ở bước cập nhật $t$, và $\mathcal{C}^t$ là phân hoạch của chúng. Bước cập nhật đặt trung bình của mỗi cụm khác rỗng của $\mathcal{C}^t$ vào $M^t$, nên $W^t = W(\mathcal{C}^t)$. Các tâm của các cụm rỗng không đóng góp gì vào $W(\mathcal{C}^t, M^t)$.
 
-Bước gán tiếp theo so sánh các số hạng của từng điểm. Một điểm giữ nhãn thì giữ số hạng của nó. Một điểm đổi nhãn thì chuyển sang một tâm gần hơn thực sự, theo quy tắc khi hòa. Vậy $W(\mathcal{C}^{t+1}, M^t) \le W^t$, với bất đẳng thức chặt nếu một nhãn thay đổi. Bước cập nhật tiếp theo thay các tâm bằng các trung bình, và @prop:kmc-mean, áp dụng cho từng cụm, cho $W^{t+1} = W(\mathcal{C}^{t+1}) \le W(\mathcal{C}^{t+1}, M^t)$. Gộp lại, ta chứng minh được phần 1.
+Bước gán tiếp theo so sánh các số hạng của từng điểm. Một điểm giữ nhãn thì giữ số hạng của nó. Một điểm đổi nhãn thì chuyển sang một tâm gần hơn thực sự, theo quy tắc khi hòa. Vậy $W(\mathcal{C}^{t+1}, M^t) \le W^t$, với bất đẳng thức ngặt nếu một nhãn thay đổi. Bước cập nhật tiếp theo thay các tâm bằng các trung bình, và @prop:kmc-mean, áp dụng cho từng cụm, cho $W^{t+1} = W(\mathcal{C}^{t+1}) \le W(\mathcal{C}^{t+1}, M^t)$. Gộp lại, ta chứng minh được phần 1.
 
 Với phần 2, giả sử các nhãn thay đổi ở mỗi bước $1, \dots, t$. Theo phần 1, các giá trị $W(\mathcal{C}^1) > W(\mathcal{C}^2) > \dots$ giảm thực sự, nên không cách gán nhãn nào xuất hiện hai lần. Có $k^n$ cách gán nhãn, nên $t \le k^n$, và thuật toán dừng. Khi dừng, bước gán trả lại đúng các nhãn cũ, và một bước cập nhật với các nhãn này cho cùng các trung bình. Vậy không bước nào làm thay đổi phân hoạch.
 
@@ -98,5 +98,5 @@ Khởi động lại có hiệu quả khi một lần chạy tốt là phổ bi�
 ::: check chk:kmc-lloyd
 1. Chạy bằng tay một bước gán và một bước cập nhật cho các điểm 0, 1, 4 và 6 trên đường thẳng, từ các tâm 0 và 1.
 2. Vì sao chứng minh của @thm:kmc-lloyd-terminates cần quy tắc rằng một điểm giữ nhãn của nó khi hòa?
-3. Một lần chạy thuật toán Lloyd dừng với một cụm rỗng. Các tâm cuối cùng của nó có thể là một cực tiểu địa phương chặt của $\varphi$ không?
+3. Một lần chạy thuật toán Lloyd dừng với một cụm rỗng. Các tâm cuối cùng của nó có thể là một cực tiểu địa phương ngặt của $\varphi$ không?
 :::

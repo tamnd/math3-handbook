@@ -21,7 +21,7 @@ Mỗi lựa chọn trong ba lựa chọn cuối tốn hai lần giải tam giác
 Vì sao điều này hiệu quả? @fig:pcd-spectra so sánh các trị riêng của $A$ và của $M^{-1} A$ với IC(0) trên lưới $15 \times 15$. 225 trị riêng của $A$ trải từ 0.0769 đến 7.923, nên $\kappa = 103.1$. Các trị riêng của $M^{-1} A$ nằm trong $[0.1202, 1.1976]$, nên $\kappa = 9.96$, và 182 trong số đó lớn hơn 0.9. Theo @prop:cgm-cluster, một cụm cùng vài giá trị ngoại lai chỉ tốn ít bước của CG.
 
 ::: figure fig:pcd-spectra {fig=c3-pcd-spectra width=0.85}
-Các trị riêng của ma trận 5 điểm $A$ của lưới $15 \times 15$ (trên) và của $M^{-1} A$ với nhân tử IC(0) $M$ (dưới), theo thang logarit. Các trị riêng thứ nhất nằm trong $[0.0769, 7.923]$; các trị riêng thứ hai nằm trong $[0.1202, 1.1976]$, và 218 trong số 225 trị riêng nằm trong $(0.5, 1.5)$.
+Các trị riêng của ma trận 5 điểm $A$ của lưới $15 \times 15$ (trên) và của $M^{-1} A$ với nhân tử IC(0) $M$ (dưới), theo thang lôgarit. Các trị riêng thứ nhất nằm trong $[0.0769, 7.923]$; các trị riêng thứ hai nằm trong $[0.1202, 1.1976]$, và 218 trong số 225 trị riêng nằm trong $(0.5, 1.5)$.
 :::
 
 Một bộ tiền điều kiện không nhất thiết phải đối xứng, và phương pháp Krylov không nhất thiết phải là CG. @sec:pcd-forms đặt $M$ ở bên trái, bên phải, hoặc cả hai bên, và cho thấy GMRES cực tiểu hóa gì trong mỗi trường hợp. @sec:pcd-equivalence chặn $\kappa(M^{-1} A)$ qua các dạng toàn phương và xét phép chia tỉ lệ đường chéo. @sec:pcd-incomplete xây dựng các phân tích không đầy đủ, và @sec:pcd-splitting xây dựng các bộ tiền điều kiện từ phép tách, đa thức và bình phương tối thiểu. @sec:pcd-saddle tiền điều kiện các hệ điểm yên ngựa, và @sec:pcd-next điểm qua những gì nằm xa hơn.

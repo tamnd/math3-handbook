@@ -92,7 +92,7 @@ Giả sử $p \ne q$ đều tốt nhất, ở khoảng cách $d > 0$, và áp d�
 
 ::: solution exr:bap-strict-convex
 1. Nếu $d = 0$ thì $f \in W$ và $f$ là xấp xỉ tốt nhất duy nhất của chính nó. Ngược lại, $u = (f - p)/d$ và $v = (f - q)/d$ có chuẩn $1$ và $u \ne v$. Khi đó $\lVert f - \frac{1}{2}(p + q) \rVert = d \lVert \frac{1}{2}(u + v) \rVert < d$, và $\frac{1}{2}(p + q) \in W$ gần hơn xấp xỉ tốt nhất, điều này không thể xảy ra.
-2. Theo luật hình bình hành, $\lVert \frac{1}{2}(u + v) \rVert_2^2 = 1 - \lVert \frac{1}{2}(u - v) \rVert_2^2 < 1$ với $u \ne v$ có chuẩn $1$.
+2. Theo đẳng thức hình bình hành, $\lVert \frac{1}{2}(u + v) \rVert_2^2 = 1 - \lVert \frac{1}{2}(u - v) \rVert_2^2 < 1$ với $u \ne v$ có chuẩn $1$.
 3. $\lVert 1 \rVert_\infty = \lVert x \rVert_\infty = 1$, và $\frac{1}{2}(1 + x)$ cũng đạt $1$ tại $x = 1$.
 :::
 

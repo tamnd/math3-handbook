@@ -18,4 +18,4 @@ C10 Phương trình đạo hàm riêng số xây dựng các bộ tiền điều
 
 ## Sách khác
 
-Saad [@saad2003] trình bày đầy đủ các phân tích không đầy đủ và các phương pháp Krylov cùng các dạng có tiền điều kiện của chúng. Axelsson [@axelsson1994] chứng minh các chặn cho MIC và SSOR. Greenbaum [@greenbaum1997] xét các bộ tiền điều kiện trong lý thuyết của các phương pháp Krylov, và Varga [@varga2000] trình bày lý thuyết về các ma trận M và các phép tách chính quy. Golub và Van Loan [@golubvanloan2013] trình bày ngắn gọn với nhiều tài liệu tham khảo.
+Saad [@saad2003] trình bày đầy đủ các phân tích không đầy đủ và các phương pháp Krylov cùng các dạng có tiền điều kiện của chúng. Axelsson [@axelsson1994] chứng minh các cận cho MIC và SSOR. Greenbaum [@greenbaum1997] xét các bộ tiền điều kiện trong lý thuyết của các phương pháp Krylov, và Varga [@varga2000] trình bày lý thuyết về các ma trận M và các phép tách chính quy. Golub và Van Loan [@golubvanloan2013] trình bày ngắn gọn với nhiều tài liệu tham khảo.

@@ -60,7 +60,7 @@ Cho $A$ có hạng cột đầy đủ, và giả sử không quá trình nào d�
 :::
 
 ::: proof
-Với CGLS, đây là @eq:cgm-ls-pythagoras. Với LSQR, $v_1$ là một bội của $A^{\mathsf T} b$, và @eq:cgm-gkl cho $A^{\mathsf T} A v_j = \mu_{j + 1} \nu_{j + 1} v_{j + 1} + (\mu_j^{2} + \nu_{j + 1}^{2}) v_j + \mu_j \nu_j v_{j - 1}$, một hệ thức truy hồi ba số hạng. Vậy các $v_j$ là các vectơ Lanczos của $A^{\mathsf T} A$ từ $A^{\mathsf T} b$, và $V_k$ sinh ra $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$. LSQR cực tiểu hóa $\lVert b - A x \rVert$ trên cùng không gian đó. Điểm cực tiểu là duy nhất, vì $x \mapsto A x$ là đơn ánh và bình phương chuẩn phần dư là một hàm lồi chặt của $A x$.
+Với CGLS, đây là @eq:cgm-ls-pythagoras. Với LSQR, $v_1$ là một bội của $A^{\mathsf T} b$, và @eq:cgm-gkl cho $A^{\mathsf T} A v_j = \mu_{j + 1} \nu_{j + 1} v_{j + 1} + (\mu_j^{2} + \nu_{j + 1}^{2}) v_j + \mu_j \nu_j v_{j - 1}$, một hệ thức truy hồi ba số hạng. Vậy các $v_j$ là các vectơ Lanczos của $A^{\mathsf T} A$ từ $A^{\mathsf T} b$, và $V_k$ sinh ra $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$. LSQR cực tiểu hóa $\lVert b - A x \rVert$ trên cùng không gian đó. Điểm cực tiểu là duy nhất, vì $x \mapsto A x$ là đơn ánh và bình phương chuẩn phần dư là một hàm lồi ngặt của $A x$.
 :::
 
 Các phép quay chỉ cần vài số ở mỗi bước.

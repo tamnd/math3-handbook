@@ -32,7 +32,7 @@ Khi học xong cuốn sách, bạn có thể:
 - đi theo đường trung tâm của một bài toán quy hoạch tuyến tính bằng một phương pháp hàm chắn, và giải thích vì sao số bước Newton tăng như $\sqrt{m} \log(1/\varepsilon)$;
 - tính các toán tử gần kề, chạy ISTA và FISTA trên lasso, và chạy ADMM trên một bài toán tách được;
 - chạy phương pháp hạ gradient ngẫu nhiên trên một tổng hữu hạn, chọn các độ dài bước của nó, và chứng minh tốc độ của nó theo kỳ vọng, có và không có giảm phương sai;
-- nói điều gì có thể và không thể bảo đảm khi không có tính lồi: hội tụ đến các điểm dừng, điều kiện Polyak-Łojasiewicz, thoát khỏi các điểm yên ngựa chặt, và độ khó của việc quyết định một điểm có là cực tiểu địa phương hay không.
+- nói điều gì có thể và không thể bảo đảm khi không có tính lồi: hội tụ đến các điểm dừng, điều kiện Polyak-Łojasiewicz, thoát khỏi các điểm yên ngựa ngặt, và độ khó của việc quyết định một điểm có là cực tiểu địa phương hay không.
 
 ## Cuốn sách này dành cho ai
 

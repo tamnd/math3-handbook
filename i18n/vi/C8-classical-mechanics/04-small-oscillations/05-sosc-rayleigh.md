@@ -30,7 +30,7 @@ Cho $\dim S = k$. Khi đó $\dim S + \dim S_k' = n + 1$, nên $S$ và $S_k'$ có
 
 Với $T_0 = I$ câu cuối là @thm:rayleigh, và @eq:sosc-minmax là dạng thực của định lý Courant và Fischer (@thm:man-courant-fischer).
 
-Một hình dạng thử $x$ cho một chặn: $\lambda_1 \le R(x)$. Chặn này tốt ngay cả với một phỏng đoán thô: tại $x = s_1$ gradient bằng $0$, nên một sai số cỡ $\varepsilon$ trong hình dạng chỉ thay đổi $R$ một bội của $\varepsilon^2$.
+Một hình dạng thử $x$ cho một cận: $\lambda_1 \le R(x)$. Cận này tốt ngay cả với một phỏng đoán thô: tại $x = s_1$ gradient bằng $0$, nên một sai số cỡ $\varepsilon$ trong hình dạng chỉ thay đổi $R$ một bội của $\varepsilon^2$.
 
 ::: example ex:sosc-trial (Tần số thấp nhất của chuỗi từ một phỏng đoán)
 Với chuỗi năm khối lượng có $k = m = 1$, lấy parabol $x_i = i(6 - i)$, tức là $x = (5, 8, 9, 8, 5)$. Các hiệu của các phần tử kề nhau, với các bức tường tại $0$, là $5, 3, 1, -1, -3, -5$. Vậy $R(x) = \frac{70}{259}$, tổng các bình phương của các hiệu chia cho tổng các bình phương của các phần tử, và $\sqrt{R(x)} = 0.519875$. Giá trị đúng là $\nu_1 = 0.517638$, thấp hơn chưa đến nửa phần trăm.
@@ -70,7 +70,7 @@ Các tần số của chuỗi năm khối lượng (hàng giữa), khi giữ kh�
 :::
 
 ::: check chk:sosc-rayleigh
-1. Dùng hình dạng thử $(1, 1)$ cho con lắc kép. Bạn được chặn nào cho $\nu_1$?
+1. Dùng hình dạng thử $(1, 1)$ cho con lắc kép. Bạn được cận nào cho $\nu_1$?
 2. Một chuỗi có hai đầu cố định được thêm một lò xo nữa giữa hai khối lượng của nó. Điều gì xảy ra với các tần số của nó?
 3. Giữ khối lượng thứ nhất của phân tử trong @ex:sosc-co2. Những số nào trong các số $0, 1, \frac{11}{3}$ có thể còn lại?
 :::

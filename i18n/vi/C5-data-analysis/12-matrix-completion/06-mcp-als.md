@@ -64,7 +64,7 @@ Vậy khi $k$ ít nhất bằng hạng của nghiệm, bài toán theo các nhâ
 @fig:mcp-als chạy ALS trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda_3 = 105.90$, nơi soft-impute cho một nghiệm hạng 16 và $f^* = 406745.80$. 20 điểm xuất phát $V_0$ chứa các số theo phân phối chuẩn tắc của các hạt giống 1 đến 20. Với $k = 12$ mọi lần chạy đều dừng tại khoảng cách $F - f^*$ gần 362.7: các nhân tử có quá ít cột cho nghiệm hạng 16. Với $k = 16$ khoảng cách sau 100 bước nằm giữa khoảng $10^{-7}$ và $2.9$, vì một số lần chạy ở lâu hơn trên một vùng phẳng. Với $k = 20$ nó nằm giữa $3.6 \times 10^{-3}$ và $8.7 \times 10^{-3}$.
 
 ::: figure fig:mcp-als {fig=c5-mcp-als width=0.85}
-Khoảng cách $F(U_t, V_t) - f^*$ của bình phương tối thiểu luân phiên trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda = 105.90$, với $k = 12$, 16 và 20 cột, mỗi trường hợp từ 20 điểm xuất phát ngẫu nhiên, trên thang logarit.
+Khoảng cách $F(U_t, V_t) - f^*$ của bình phương tối thiểu luân phiên trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda = 105.90$, với $k = 12$, 16 và 20 cột, mỗi trường hợp từ 20 điểm xuất phát ngẫu nhiên, trên thang lôgarit.
 :::
 
 ::: check chk:mcp-als

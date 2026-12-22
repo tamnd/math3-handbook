@@ -67,7 +67,7 @@ Trên thung lũng $\frac12 (x^2 + 100 y^2)$ từ $(1, 1)$, phương pháp đạt
 Với $\kappa = 10$, $100$, $1000$ và $10^4$, phương pháp hạ gradient cần $63$, $653$, $6558$ và $65609$ bước, còn phương pháp Nesterov cần $23$, $84$, $275$ và $880$ bước (`TestCountsKappa`, @fig:nest-counts). Số điều kiện lớn gấp một trăm lần thì phương pháp hạ gradient tốn khoảng gấp một trăm lần số bước, còn phương pháp Nesterov tốn khoảng gấp mười lần.
 
 ::: figure fig:nest-counts {fig=c4-nest-counts width=0.85}
-Số bước để đạt $f(x_k) < 10^{-6}$ trên $\frac12 (x^2 + \kappa y^2)$ từ $(1, 1)$, theo $\kappa$, trên các trục logarit. Phương pháp hạ gradient với bước $1/L$ nằm trên một đường thẳng có hệ số góc $1$, và phương pháp Nesterov với động lượng hằng @alg:nest-agd-strong nằm gần một đường thẳng có hệ số góc $\frac12$.
+Số bước để đạt $f(x_k) < 10^{-6}$ trên $\frac12 (x^2 + \kappa y^2)$ từ $(1, 1)$, theo $\kappa$, trên các trục lôgarit. Phương pháp hạ gradient với bước $1/L$ nằm trên một đường thẳng có hệ số góc $1$, và phương pháp Nesterov với động lượng hằng @alg:nest-agd-strong nằm gần một đường thẳng có hệ số góc $\frac12$.
 :::
 
 ## Các dãy ước lượng

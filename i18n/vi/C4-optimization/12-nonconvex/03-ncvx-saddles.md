@@ -10,7 +10,7 @@ Một điểm ε-dừng có thể là một điểm yên ngựa. Mục này bi�
 
 ## Điểm dừng bậc hai
 
-Cho $f$ thuộc lớp $C^2$. Theo @prop:kkt-second-order-unconstrained, một điểm cực tiểu địa phương $x^*$ có $\nabla f(x^*) = 0$ và ma trận Hesse $\nabla^2 f(x^*)$ nửa xác định dương, và một điểm tới hạn có ma trận Hesse xác định dương là một điểm cực tiểu địa phương chặt. Khi có ràng buộc, @thm:kkt-second-order kiểm tra ma trận Hesse của hàm Lagrange trên nón tới hạn. Ta dùng điều kiện thứ nhất làm mục tiêu. Ta viết $\lambda_{\min}(H)$ cho trị riêng nhỏ nhất của một ma trận đối xứng $H$, khi đó $H$ nửa xác định dương khi và chỉ khi $\lambda_{\min}(H) \ge 0$.
+Cho $f$ thuộc lớp $C^2$. Theo @prop:kkt-second-order-unconstrained, một điểm cực tiểu địa phương $x^*$ có $\nabla f(x^*) = 0$ và ma trận Hesse $\nabla^2 f(x^*)$ nửa xác định dương, và một điểm tới hạn có ma trận Hesse xác định dương là một điểm cực tiểu địa phương ngặt. Khi có ràng buộc, @thm:kkt-second-order kiểm tra ma trận Hesse của hàm Lagrange trên nón tới hạn. Ta dùng điều kiện thứ nhất làm mục tiêu. Ta viết $\lambda_{\min}(H)$ cho trị riêng nhỏ nhất của một ma trận đối xứng $H$, khi đó $H$ nửa xác định dương khi và chỉ khi $\lambda_{\min}(H) \ge 0$.
 
 ::: definition def:ncvx-second-order-stationary (Điểm dừng bậc hai)
 Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$. Một điểm $x$ là một **điểm dừng bậc hai** của $f$ nếu $\nabla f(x) = 0$ và $\lambda_{\min}(\nabla^2 f(x)) \ge 0$. Cho ma trận Hesse Lipschitz với hằng số $\rho$, và cho $\varepsilon > 0$. Một điểm $x$ là một điểm ε-dừng bậc hai nếu
@@ -19,11 +19,11 @@ $$ \lVert \nabla f(x) \rVert \le \varepsilon \qquad \text{and} \qquad \lambda_{\
 
 Hai dung sai co giãn như nhau: $\sqrt{\rho \varepsilon}$ có đơn vị của ma trận Hesse. Cách co giãn này đến từ phương pháp Newton với chính quy hóa bậc ba của Y. Nesterov và B. Polyak, phương pháp tìm ra những điểm như vậy [@nesterov2018, Section 4.1].
 
-::: definition def:ncvx-strict-saddle (Điểm yên ngựa chặt)
-Cho $f$ thuộc lớp $C^2$. Một điểm tới hạn $x$ của $f$ là một **điểm yên ngựa chặt** nếu $\lambda_{\min}(\nabla^2 f(x)) < 0$.
+::: definition def:ncvx-strict-saddle (Điểm yên ngựa ngặt)
+Cho $f$ thuộc lớp $C^2$. Một điểm tới hạn $x$ của $f$ là một **điểm yên ngựa ngặt** nếu $\lambda_{\min}(\nabla^2 f(x)) < 0$.
 :::
 
-Tại một điểm yên ngựa chặt có một hướng $d$ với $d^{\mathsf T} \nabla^2 f(x) d < 0$, một hướng có độ cong âm, và $f$ giảm dọc theo hướng đó ở bậc hai. Vậy một điểm yên ngựa chặt không phải là điểm cực tiểu địa phương. Mỗi điểm tới hạn của một hàm $C^2$ hoặc là một điểm dừng bậc hai, hoặc là một điểm yên ngựa chặt. Vấn đề là một điểm dừng bậc hai không nhất thiết là điểm cực tiểu địa phương. Hàm $f(x, y) = x^2 + y^3$ có một điểm tới hạn duy nhất $0$, với ma trận Hesse $\operatorname{diag}(2, 0)$, là ma trận nửa xác định dương. Thế nhưng $f(0, y) = y^3 < 0$ với $y < 0$. @sec:ncvx-hard chỉ ra rằng nói chung không có phép kiểm tra hiệu quả nào quyết định được những trường hợp như vậy. Tính dừng bậc hai là mục tiêu mà các phương pháp có thể đạt tới.
+Tại một điểm yên ngựa ngặt có một hướng $d$ với $d^{\mathsf T} \nabla^2 f(x) d < 0$, một hướng có độ cong âm, và $f$ giảm dọc theo hướng đó ở bậc hai. Vậy một điểm yên ngựa ngặt không phải là điểm cực tiểu địa phương. Mỗi điểm tới hạn của một hàm $C^2$ hoặc là một điểm dừng bậc hai, hoặc là một điểm yên ngựa ngặt. Vấn đề là một điểm dừng bậc hai không nhất thiết là điểm cực tiểu địa phương. Hàm $f(x, y) = x^2 + y^3$ có một điểm tới hạn duy nhất $0$, với ma trận Hesse $\operatorname{diag}(2, 0)$, là ma trận nửa xác định dương. Thế nhưng $f(0, y) = y^3 < 0$ với $y < 0$. @sec:ncvx-hard chỉ ra rằng nói chung không có phép kiểm tra hiệu quả nào quyết định được những trường hợp như vậy. Tính dừng bậc hai là mục tiêu mà các phương pháp có thể đạt tới.
 
 ## Một hàm có một điểm yên ngựa
 
@@ -34,13 +34,13 @@ là mô hình của chương này (@fig:ncvx-opening), với ma trận Hesse $\o
 ::: proposition prop:ncvx-saddle-example (Phương pháp hạ gradient trên một hàm có điểm yên ngựa)
 Với hàm @eq:ncvx-saddle:
 
-1. Các điểm tới hạn là $(0, 0)$, một điểm yên ngựa chặt, và $(0, \pm 1)$, hai điểm cực tiểu toàn cục, với $f = -\frac14$.
+1. Các điểm tới hạn là $(0, 0)$, một điểm yên ngựa ngặt, và $(0, \pm 1)$, hai điểm cực tiểu toàn cục, với $f = -\frac14$.
 2. Trên dải $S = \{ (x, y) : \lvert y \rvert \le \sqrt3 \}$, gradient Lipschitz với $L = 8$, và phương pháp hạ gradient với bước $t = \frac18$ ánh xạ $S$ vào chính nó.
 3. Từ một điểm xuất phát trong $S$, phương pháp hạ gradient với bước $\frac18$ hội tụ tới $(0, 1)$ nếu $y_0 > 0$, tới $(0, -1)$ nếu $y_0 < 0$, và tới điểm yên ngựa $(0, 0)$ nếu $y_0 = 0$.
 :::
 
 ::: proof
-1. Gradient bằng không khi $x = 0$ và $y(y^2 - 1) = 0$. Tại $0$ ma trận Hesse là $\operatorname{diag}(1, -1)$, nên $0$ là một điểm yên ngựa chặt. Tại $(0, \pm 1)$ nó là $\operatorname{diag}(1, 2)$. Vì $-\frac12 y^2 + \frac14 y^4 = \frac14 (y^2 - 1)^2 - \frac14$, ta có $f \ge -\frac14$, với dấu bằng xảy ra đúng tại $(0, \pm 1)$.
+1. Gradient bằng không khi $x = 0$ và $y(y^2 - 1) = 0$. Tại $0$ ma trận Hesse là $\operatorname{diag}(1, -1)$, nên $0$ là một điểm yên ngựa ngặt. Tại $(0, \pm 1)$ nó là $\operatorname{diag}(1, 2)$. Vì $-\frac12 y^2 + \frac14 y^4 = \frac14 (y^2 - 1)^2 - \frac14$, ta có $f \ge -\frac14$, với dấu bằng xảy ra đúng tại $(0, \pm 1)$.
 2. Trên $S$ các trị riêng của ma trận Hesse là $1$ và $3y^2 - 1 \in [-1, 8]$, nên gradient Lipschitz với $L = 8$ trên tập lồi $S$. Một bước với $t = \frac18$ ánh xạ $(x, y)$ thành $(\frac78 x, \varphi(y))$ với
 $$ \varphi(y) = y - \frac{y^3 - y}{8} = \frac{y (9 - y^2)}{8} . $$
 Hàm $\varphi$ là hàm lẻ, và $\varphi'(y) = (9 - 3y^2)/8 \ge 0$ trên $[-\sqrt3, \sqrt3]$. Vậy $\varphi$ tăng trên đoạn đó, và $\lvert \varphi(y) \rvert \le \varphi(\sqrt3) = 3\sqrt3/4 < \sqrt3$.
@@ -64,7 +64,7 @@ Phương pháp hạ gradient với bước $\frac18$ gần điểm yên ngựa c
 Một điểm xuất phát gần đa tạp ổn định vẫn thoát ra, nhưng muộn. Gần điểm yên ngựa, $y$ tăng khoảng $\frac98$ lần mỗi bước, nên từ $y_0 = \delta$ các điểm lặp cần khoảng $\log(1/(2\delta))/\log(9/8)$ bước để đạt $\lvert y \rvert = \frac12$. Từ $(1, \delta)$, số điểm lặp nằm trong khoảng cách $\frac12$ quanh điểm yên ngựa là $9, 29, 48, \dots, 224$ với $\delta = 10^{-1}, 10^{-2}, \dots, 10^{-12}$ (`TestSlowEscape`). Mỗi lần $\delta$ nhỏ đi $10$ lần tốn thêm khoảng $19.5$ bước, như @fig:ncvx-slow-escape cho thấy.
 
 ::: figure fig:ncvx-slow-escape {fig=c4-ncvx-slow-escape width=0.8}
-Số điểm lặp của phương pháp hạ gradient với bước $\frac18$ nằm trong khoảng cách $\frac12$ quanh điểm yên ngựa của @eq:ncvx-saddle, từ $(1, \delta)$, theo $\delta = 10^{-1}, \dots, 10^{-12}$ trên trục logarit. Các chấm là các số đếm $9, 29, 48, \dots, 224$. Đường thẳng là $\log(1/(2\delta))/\log(\frac98)$, với hệ số góc $19.55$ cho mỗi lần $\delta$ thay đổi $10$ lần. Thời gian ở gần một điểm yên ngựa tăng như $\log(1/\delta)$.
+Số điểm lặp của phương pháp hạ gradient với bước $\frac18$ nằm trong khoảng cách $\frac12$ quanh điểm yên ngựa của @eq:ncvx-saddle, từ $(1, \delta)$, theo $\delta = 10^{-1}, \dots, 10^{-12}$ trên trục lôgarit. Các chấm là các số đếm $9, 29, 48, \dots, 224$. Đường thẳng là $\log(1/(2\delta))/\log(\frac98)$, với hệ số góc $19.55$ cho mỗi lần $\delta$ thay đổi $10$ lần. Thời gian ở gần một điểm yên ngựa tăng như $\log(1/\delta)$.
 :::
 
 Hằng số là $1/\log(1 + t \lvert \lambda_{\min} \rvert)$, lớn khi độ cong âm yếu, và một đường đi có thể đi qua nhiều điểm yên ngựa liên tiếp.

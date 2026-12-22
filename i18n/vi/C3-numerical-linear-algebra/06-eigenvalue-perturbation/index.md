@@ -14,7 +14,7 @@ Trị riêng 0 của khối Jordan $J$ cấp 16 (màu đen), và 16 trị riêng
 
 Một trị riêng tính được là trị riêng đúng của một ma trận gần đó, nên độ chính xác của nó là một câu hỏi của lý thuyết nhiễu loạn. Các trị riêng của $A + E$ có thể nằm cách các trị riêng của $A$ bao xa?
 
-Với một ma trận chuẩn tắc, câu trả lời là nhiều nhất $\lVert E \rVert_2$. Với các ma trận khác, nó phụ thuộc vào việc ma trận cách tính chuẩn tắc bao xa, điều mà ta đo bằng số điều kiện của các trị riêng, độ lệch khỏi tính chuẩn tắc và các giả phổ. Các ma trận Hermite có các chặn sắc cho trị riêng và cho không gian con bất biến.
+Với một ma trận chuẩn tắc, câu trả lời là nhiều nhất $\lVert E \rVert_2$. Với các ma trận khác, nó phụ thuộc vào việc ma trận cách tính chuẩn tắc bao xa, điều mà ta đo bằng số điều kiện của các trị riêng, độ lệch khỏi tính chuẩn tắc và các giả phổ. Các ma trận Hermite có các cận sắc cho trị riêng và cho không gian con bất biến.
 
 Các chương trình nằm trong `examples/C3/pspec/`.
 

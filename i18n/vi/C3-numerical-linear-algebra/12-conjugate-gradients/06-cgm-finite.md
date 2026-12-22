@@ -26,7 +26,7 @@ A. Greenbaum đã tìm ra một mô hình giải thích định lượng sự ch
 Chạy $k$ bước CG trong dấu phẩy động trên $A x = b$. Khi đó có một ma trận đối xứng xác định dương $\hat A$, nói chung có cấp lớn hơn, với các trị riêng nằm trong những khoảng nhỏ quanh các trị riêng của $A$. Cũng có một vế phải $\hat b$ sao cho CG chính xác trên $\hat A \hat x = \hat b$ cho các chuẩn phần dư gần với các chuẩn được tính trong $k$ bước này. Độ rộng của các khoảng tiến tới 0 cùng với đơn vị làm tròn $u$.
 :::
 
-Ta không chứng minh định lý này; @exr:cgm-greenbaum phác thảo chứng minh của [@greenbaum1989]. Trong thực nghiệm, độ rộng là một bội vừa phải của $u \lVert A \rVert$. Nhiều trị riêng của $\hat A$ gần một trị riêng của $A$ tác động như một cụm hẹp. Một cụm hẹp chỉ tác động như một trị riêng khi sai số còn lớn so với $C\delta$ của @prop:cgm-cluster. Ở đây $C$ rất lớn, nên CG đặt một nghiệm gần mỗi bản sao, và mỗi bản sao tốn một bước. Đó là sự chậm trễ. Mô hình này cũng cho thấy các chặn bằng min-max của @eq:cgm-minmax trên những khoảng nhỏ vẫn đúng trong dấu phẩy động, với các khoảng thay cho các điểm [@meurantstrakos2006].
+Ta không chứng minh định lý này; @exr:cgm-greenbaum phác thảo chứng minh của [@greenbaum1989]. Trong thực nghiệm, độ rộng là một bội vừa phải của $u \lVert A \rVert$. Nhiều trị riêng của $\hat A$ gần một trị riêng của $A$ tác động như một cụm hẹp. Một cụm hẹp chỉ tác động như một trị riêng khi sai số còn lớn so với $C\delta$ của @prop:cgm-cluster. Ở đây $C$ rất lớn, nên CG đặt một nghiệm gần mỗi bản sao, và mỗi bản sao tốn một bước. Đó là sự chậm trễ. Mô hình này cũng cho thấy các cận bằng min-max của @eq:cgm-minmax trên những khoảng nhỏ vẫn đúng trong dấu phẩy động, với các khoảng thay cho các điểm [@meurantstrakos2006].
 
 @fig:cgm-greenbaum xét các trị riêng của ma trận Lanczos $J_{120}$, được dựng theo @thm:cgm-lanczos-cg từ 120 bước CG trên ma trận Strakoš. Mỗi trị riêng của $A$ có ít nhất một bản sao trong số đó, cách nó không quá $10^{-8}$. 24 trị riêng nhỏ nhất có đúng một bản sao, và số bản sao tăng theo $\lambda_i$ tới 7 cho hai trị riêng lớn nhất. 7 bản sao của $\lambda_{48} = 100$ nằm cách nó không quá $3 \cdot 10^{-13}$, chưa tới 30 đơn vị $u \lVert A \rVert$. Mười một trong 120 trị riêng có khoảng cách lớn hơn $10^{-8}$ tới mọi $\lambda_i$.
 
@@ -79,6 +79,6 @@ Vậy quy tắc phần dư có thể dừng quá sớm theo thừa số $\sqrt{\
 
 ::: check chk:cgm-finite
 1. Vì sao sự mất tính trực giao xuất hiện trước tiên ở các trị riêng lớn của ma trận Strakoš?
-2. Vì sao tổng trong @eq:cgm-estimate là một chặn dưới của $\lVert e_k \rVert_A^{2}$?
+2. Vì sao tổng trong @eq:cgm-estimate là một cận dưới của $\lVert e_k \rVert_A^{2}$?
 3. Chứng minh hai bất đẳng thức $\lVert r \rVert^{2}/\lambda_n \le \lVert e \rVert_A^{2} \le \lVert r \rVert^{2}/\lambda_1$.
 :::

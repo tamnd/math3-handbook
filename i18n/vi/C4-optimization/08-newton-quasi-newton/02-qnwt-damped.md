@@ -105,12 +105,12 @@ Số hạng thứ hai của @eq:qnwt-count là nhỏ: với $\varepsilon = 10^{-
 
 ## Hai pha trong một lần chạy
 
-Cho $f(x, y) = \log (e^{x + y} + e^{-x} + e^{-y})$, lồi chặt với điểm cực tiểu $(0, 0)$ và $f^* = \log 3$. Ở xa gốc tọa độ, một hàm mũ chiếm ưu thế, và ma trận Hesse gần bằng $0$. Tại $(10, 2)$, bước Newton có độ dài $8.9 \cdot 10^8$. Với $\alpha = \frac14$ và $\beta = \frac12$, phép tìm kiếm quay lui cắt nó còn $t = 2^{-26}$, và điểm tiếp theo là $(-1.87, 7.93)$. Các bước là
+Cho $f(x, y) = \log (e^{x + y} + e^{-x} + e^{-y})$, lồi ngặt với điểm cực tiểu $(0, 0)$ và $f^* = \log 3$. Ở xa gốc tọa độ, một hàm mũ chiếm ưu thế, và ma trận Hesse gần bằng $0$. Tại $(10, 2)$, bước Newton có độ dài $8.9 \cdot 10^8$. Với $\alpha = \frac14$ và $\beta = \frac12$, phép tìm kiếm quay lui cắt nó còn $t = 2^{-26}$, và điểm tiếp theo là $(-1.87, 7.93)$. Các bước là
 $$ 2^{-26}, \; 2^{-15}, \; \tfrac18, \; 1, \; 1, \; 1, \; 1 , $$
 và các độ giảm $\lambda(x_k)$ là $1.996 \cdot 10^4$, $367.2$, $2.952$, $0.6347$, $0.1782$, $0.008457$, $2.56 \cdot 10^{-5}$ và $2.32 \cdot 10^{-10}$ (`TestDampedPhases`). Từ $k = 3$ trở đi, $\lambda(x_{k+1}) \le \lambda(x_k)^2$. Hàm này không lồi mạnh trên toàn $\mathbb{R}^2$, nên định lý không áp dụng nguyên văn, nhưng @fig:qnwt-damped cho thấy hai pha. Phương pháp Newton thuần từ $(6, 6)$ nhảy tới khoảng $(-7.3 \cdot 10^6, -7.3 \cdot 10^6)$.
 
 ::: figure fig:qnwt-damped {fig=c4-qnwt-damped width=0.8}
-Độ giảm Newton $\lambda(x_k)$ trên thang logarit cho phương pháp Newton tắt dần trên $\log (e^{x + y} + e^{-x} + e^{-y})$ với $\alpha = \frac14$ và $\beta = \frac12$, từ ba điểm xuất phát. Các điểm rỗng đánh dấu một bước bị cắt ($t < 1$) từ $x_k$. Đường chấm đánh dấu chỗ bắt đầu pha thuần của lần chạy từ $(10, 2)$. Từ $(6, 6)$ các bước là $2^{-20}$, $\frac14$, $1$, $1$, và từ $(-8, 4)$ chúng là $2^{-12}$, $\frac12$, $1$, $1$, $1$.
+Độ giảm Newton $\lambda(x_k)$ trên thang lôgarit cho phương pháp Newton tắt dần trên $\log (e^{x + y} + e^{-x} + e^{-y})$ với $\alpha = \frac14$ và $\beta = \frac12$, từ ba điểm xuất phát. Các điểm rỗng đánh dấu một bước bị cắt ($t < 1$) từ $x_k$. Đường chấm đánh dấu chỗ bắt đầu pha thuần của lần chạy từ $(10, 2)$. Từ $(6, 6)$ các bước là $2^{-20}$, $\frac14$, $1$, $1$, và từ $(-8, 4)$ chúng là $2^{-12}$, $\frac12$, $1$, $1$, $1$.
 :::
 
 ::: check chk:qnwt-damped

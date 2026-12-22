@@ -14,7 +14,7 @@ Chương 1 đã định nghĩa một kẻ tấn công hiệu quả, và mục li
 
 ## D5 Lý thuyết mã
 
-Một mã thêm các ký hiệu vào một văn bản để có thể tìm ra và sửa các lỗi. Mục 3.8 đã xem một bước của AES như một mã, và Mục 11.9 đã dựng phép mã hóa trên giả thiết rằng một mã tuyến tính ngẫu nhiên khó giải mã. D5 Lý thuyết mã nghiên cứu khoảng cách của một mã, các chặn mà không mã nào vượt qua được, và các mã có thuật toán giải mã nhanh. Học với lỗi là bài toán giải mã một mã tuyến tính ngẫu nhiên với các lỗi nhỏ modulo $q$.
+Một mã thêm các ký hiệu vào một văn bản để có thể tìm ra và sửa các lỗi. Mục 3.8 đã xem một bước của AES như một mã, và Mục 11.9 đã dựng phép mã hóa trên giả thiết rằng một mã tuyến tính ngẫu nhiên khó giải mã. D5 Lý thuyết mã nghiên cứu khoảng cách của một mã, các cận mà không mã nào vượt qua được, và các mã có thuật toán giải mã nhanh. Học với lỗi là bài toán giải mã một mã tuyến tính ngẫu nhiên với các lỗi nhỏ modulo $q$.
 
 ## N8 Giải tích Fourier
 
@@ -34,4 +34,4 @@ Nếu bạn thích các phép quy dẫn của các Chương 1 và 2, hãy đọc
 
 ## Sách
 
-Katz và Lindell [@katzlindell2020] viết một giáo trình nhập môn với đầy đủ định nghĩa và chứng minh, gần với tinh thần của các Phần I đến III của cuốn sách này. Boneh và Shoup [@bonehshoup2023] đi xa hơn, với các chặn cụ thể, nhiều cuộc tấn công, các cặp ghép và các hệ chứng minh, trong một cuốn sách miễn phí trên web. Goldreich [@goldreich2001] trình bày phần nền tảng: hàm một chiều, tính giả ngẫu nhiên và chứng minh không tiết lộ tri thức, với mọi chứng minh đều chi tiết. Peikert [@peikert2016] viết một bài tổng quan về mười năm của mật mã học dựa trên dàn, từ bài toán học với lỗi đến các ứng dụng của nó. Micciancio và Goldwasser [@miccianciogoldwasser2002] nghiên cứu các bài toán về dàn khó đến mức nào.
+Katz và Lindell [@katzlindell2020] viết một giáo trình nhập môn với đầy đủ định nghĩa và chứng minh, gần với tinh thần của các Phần I đến III của cuốn sách này. Boneh và Shoup [@bonehshoup2023] đi xa hơn, với các cận cụ thể, nhiều cuộc tấn công, các cặp ghép và các hệ chứng minh, trong một cuốn sách miễn phí trên web. Goldreich [@goldreich2001] trình bày phần nền tảng: hàm một chiều, tính giả ngẫu nhiên và chứng minh không tiết lộ tri thức, với mọi chứng minh đều chi tiết. Peikert [@peikert2016] viết một bài tổng quan về mười năm của mật mã học dựa trên dàn, từ bài toán học với lỗi đến các ứng dụng của nó. Micciancio và Goldwasser [@miccianciogoldwasser2002] nghiên cứu các bài toán về dàn khó đến mức nào.

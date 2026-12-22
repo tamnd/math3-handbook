@@ -19,7 +19,7 @@ $$ \sum_{i=1}^n w_i \big( z_i - x_i^T b \big)^2 , \qquad \text{that is} \qquad \
 :::
 
 ::: proof
-Theo @eq:clf-gradient, bước Newton là $\beta^+ = \beta + (X^T W X)^{-1} X^T (y - p)$. Vì $W z = W X \beta + (y - p)$, ta có $X^T W z = X^T W X \beta + X^T (y - p)$, và do đó $(X^T W X)^{-1} X^T W z = \beta^+$. Tổng bình phương có trọng số là một hàm bậc hai lồi chặt theo $b$, vì $X^T W X$ xác định dương. Điểm cực tiểu của nó là nghiệm của hệ phương trình chuẩn $X^T W X \, b = X^T W z$, tức là $\beta^+$.
+Theo @eq:clf-gradient, bước Newton là $\beta^+ = \beta + (X^T W X)^{-1} X^T (y - p)$. Vì $W z = W X \beta + (y - p)$, ta có $X^T W z = X^T W X \beta + X^T (y - p)$, và do đó $(X^T W X)^{-1} X^T W z = \beta^+$. Tổng bình phương có trọng số là một hàm bậc hai lồi ngặt theo $b$, vì $X^T W X$ xác định dương. Điểm cực tiểu của nó là nghiệm của hệ phương trình chuẩn $X^T W X \, b = X^T W z$, tức là $\beta^+$.
 :::
 
 ::: lean thm:clf-irls-newton
@@ -75,7 +75,7 @@ Trên 10 số đo trung bình của 400 khối u huấn luyện, IRLS bắt đ�
 Phương pháp tăng theo gradient không cần ma trận Hesse. Vì $X^T W X \preceq \frac14 X^T X$, bước $4 / \lambda_{\max}(X^T X)$ là an toàn. Sai số $\ell(\hat\beta) - \ell$ của nó vẫn là 23.0 sau 10 bước, 5.81 sau 100 bước và 0.090 sau 100000 bước. Bán kính, chu vi và diện tích gần như cộng tuyến làm ma trận Hesse có điều kiện xấu, và các bước gradient bò chậm chạp theo hướng phẳng của nó. @fig:clf-newton so sánh hai phương pháp.
 
 ::: figure fig:clf-newton {fig=c5-clf-newton width=0.95}
-Sai số $\ell(\hat\beta) - \ell$ sau $s$ bước theo $s + 1$, cả hai trên thang logarit, cho 10 số đo trung bình của các khối u huấn luyện. IRLS (các chấm đặc) giảm từ 223 xuống dưới $10^{-9}$ trong 8 bước. Phương pháp tăng theo gradient (đường liền) vẫn ở mức 0.090 sau 100000 bước.
+Sai số $\ell(\hat\beta) - \ell$ sau $s$ bước theo $s + 1$, cả hai trên thang lôgarit, cho 10 số đo trung bình của các khối u huấn luyện. IRLS (các chấm đặc) giảm từ 223 xuống dưới $10^{-9}$ trong 8 bước. Phương pháp tăng theo gradient (đường liền) vẫn ở mức 0.090 sau 100000 bước.
 :::
 
 ## Bước đầu tiên
@@ -103,7 +103,7 @@ Vậy bước đầu tiên là hướng Fisher của @sec:clf-lda kèm một h�
 
 Với cả 30 số đo, các lớp tách được (@sec:clf-logistic), và IRLS không thể hội tụ. Các bước lặp của nó đi ra xa theo một hướng tách. Hàm log hợp lý bằng $-0.64$ sau 10 bước, $-3.0 \times 10^{-5}$ sau 20 bước và $-1.3 \times 10^{-9}$ sau 30 bước, và mỗi bước nhân nó với khoảng $0.37 \approx e^{-1}$. Ở rất xa, $\ell$ hành xử như $-c \, e^{-a t}$ dọc theo hướng đó, và một bước Newton trên hàm này dịch $t$ một lượng $1/a$. Khi đó phép kiểm tra gradient dừng chương trình ở bước 32 với $|\beta| = 7378$. Ở đó gradient nhỏ không có nghĩa là đạt cực đại.
 
-Một số hạng phạt ridge $\lambda > 0$, như trong hồi quy ridge của Chương 4 (@eq:rgl-ridge), chữa được điều này. Hàm có phạt $\ell_\lambda$ của @eq:clf-ridge lõm chặt. Nó tiến tới $-\infty$ khi $|\beta| \to \infty$: số hạng phạt lo cho các hệ số góc, còn hai lớp lo cho hệ số chặn. Vậy $\ell_\lambda$ có một điểm cực đại duy nhất. Với $\lambda = 1$, IRLS trên 30 số đo dừng sau 9 bước với $|\beta| = 3.63$, và quy tắc đã khớp mắc 2 lỗi trên 169 khối u kiểm tra. Với $\lambda = 0.1$ và $\lambda = 10$ nó cũng mắc 2 lỗi. Đây là kết quả kiểm tra tốt nhất trong chương. Chương 4 đã chọn trọng số phạt của nó trên một tập kiểm tra (@sec:rgl-choose), còn chương sau chọn các trọng số như vậy bằng kiểm định chéo.
+Một số hạng phạt ridge $\lambda > 0$, như trong hồi quy ridge của Chương 4 (@eq:rgl-ridge), chữa được điều này. Hàm có phạt $\ell_\lambda$ của @eq:clf-ridge lõm ngặt. Nó tiến tới $-\infty$ khi $|\beta| \to \infty$: số hạng phạt lo cho các hệ số góc, còn hai lớp lo cho hệ số chặn. Vậy $\ell_\lambda$ có một điểm cực đại duy nhất. Với $\lambda = 1$, IRLS trên 30 số đo dừng sau 9 bước với $|\beta| = 3.63$, và quy tắc đã khớp mắc 2 lỗi trên 169 khối u kiểm tra. Với $\lambda = 0.1$ và $\lambda = 10$ nó cũng mắc 2 lỗi. Đây là kết quả kiểm tra tốt nhất trong chương. Chương 4 đã chọn trọng số phạt của nó trên một tập kiểm tra (@sec:rgl-choose), còn chương sau chọn các trọng số như vậy bằng kiểm định chéo.
 
 ## Nhiều lớp
 

@@ -75,7 +75,7 @@ Theo [@greenbaum1989], chứng minh rằng $k$ bước của một hệ thức t
 :::
 
 ::: exercise exr:cgm-compute {level=2 compute=true}
-Dùng `examples/C3/cg` hoặc chương trình của riêng bạn. Với bài toán mẫu và $m = 15, 31, 63, 127, 255$, chạy CG đến $10^{-6}$ theo chuẩn năng lượng và kiểm tra chặn của @cor:cgm-kappa-bound ở mỗi bước. Vẽ số bước theo $m$, và so sánh với số bước của chặn.
+Dùng `examples/C3/cg` hoặc chương trình của riêng bạn. Với bài toán mẫu và $m = 15, 31, 63, 127, 255$, chạy CG đến $10^{-6}$ theo chuẩn năng lượng và kiểm tra cận của @cor:cgm-kappa-bound ở mỗi bước. Vẽ số bước theo $m$, và so sánh với số bước của cận.
 :::
 
 ::: exercise exr:cgm-lean {level=2 lean=true}
@@ -84,5 +84,5 @@ Trong Lean với Mathlib, chứng minh rằng một đa thức thực $P$ bậc 
 
 ## Cùng trao đổi
 
-- Chặn của @cor:cgm-kappa-bound là chặn tốt nhất mà $\kappa$ có thể cho, và CG thường vượt nó một thừa số hai. Bạn sẽ báo cho người lập kế hoạch tính toán chặn đó hay số bước đo được?
+- Cận của @cor:cgm-kappa-bound là cận tốt nhất mà $\kappa$ có thể cho, và CG thường vượt nó một thừa số hai. Bạn sẽ báo cho người lập kế hoạch tính toán cận đó hay số bước đo được?
 - CG trong số học dấu phẩy động mất đi tính chất mà từ đó nó được suy ra, nhưng vẫn hội tụ. Điều này nói gì về các chứng minh trong số học chính xác?

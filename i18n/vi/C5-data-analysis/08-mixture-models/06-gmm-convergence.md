@@ -25,7 +25,7 @@ $$ \theta_{t+1} - \theta^* \approx J (\theta_t - \theta^*) , $$
 trong đó $J$ là đạo hàm của ánh xạ tại $\theta^*$. Dempster, Laird và Rubin đã chứng minh rằng khi thông tin quan sát $-\nabla^2 \ell(\theta^*)$ xác định dương, các trị riêng của $J$ nằm trong $[0, 1)$ và đo phần thông tin mà các biến ẩn che giấu [@dempster1977]. Sau mỗi bước, sai số co lại theo hệ số xấp xỉ bằng trị riêng lớn nhất. Vì vậy EM có [[order-of-convergence|bậc hội tụ]] 1, và tốc độ của nó kém khi các thành phần chồng lên nhau (@fig:gmm-convergence).
 
 ::: figure fig:gmm-convergence {fig=c5-gmm-convergence width=0.85}
-Dữ liệu mô phỏng: 200 điểm từ $\mathcal{N}(0, 1)$ và 200 điểm từ $\mathcal{N}(\Delta, 1)$, hạt giống 20261221. Khoảng chênh $\ell^* - \ell(\theta_t)$ trên thang logarit theo bước $t$ của EM với $k = 2$, khởi đầu từ các trọng số $\frac12$, các trung bình $\bar x \pm s$ và cả hai phương sai bằng $s^2$. Với $\Delta = 4$ khoảng chênh co lại theo hệ số khoảng 0.55 mỗi bước và xuống dưới $10^{-6}$ sau 26 bước. Với $\Delta = 1.5$ nó co lại theo hệ số khoảng 0.9986 mỗi bước và cần 2288 bước.
+Dữ liệu mô phỏng: 200 điểm từ $\mathcal{N}(0, 1)$ và 200 điểm từ $\mathcal{N}(\Delta, 1)$, hạt giống 20261221. Khoảng chênh $\ell^* - \ell(\theta_t)$ trên thang lôgarit theo bước $t$ của EM với $k = 2$, khởi đầu từ các trọng số $\frac12$, các trung bình $\bar x \pm s$ và cả hai phương sai bằng $s^2$. Với $\Delta = 4$ khoảng chênh co lại theo hệ số khoảng 0.55 mỗi bước và xuống dưới $10^{-6}$ sau 26 bước. Với $\Delta = 1.5$ nó co lại theo hệ số khoảng 0.9986 mỗi bước và cần 2288 bước.
 :::
 
 Với $\Delta = 4$ kết quả khớp gần với sự thật. Với $\Delta = 1.5$ các bướu hòa vào nhau, và kết quả khớp xa sự thật. EM chậm thường là dấu hiệu của một hàm hợp lý phẳng.

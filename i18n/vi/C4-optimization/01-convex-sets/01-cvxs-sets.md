@@ -35,7 +35,7 @@ Dựng một tập từ các tập lồi đơn giản thường dễ hơn là ki
 
 ::: proposition prop:cvxs-operations (Các phép toán giữ tính lồi)
 1. Giao của một họ bất kỳ các tập lồi là lồi.
-2. Nếu $C \subseteq \mathbb{R}^n$ lồi và $F \colon \mathbb{R}^n \to \mathbb{R}^m$ afin, thì ảnh $F(C)$ lồi. Nếu $D \subseteq \mathbb{R}^m$ lồi, thì tạo ảnh $F^{-1}(D)$ lồi.
+2. Nếu $C \subseteq \mathbb{R}^n$ lồi và $F \colon \mathbb{R}^n \to \mathbb{R}^m$ afin, thì ảnh $F(C)$ lồi. Nếu $D \subseteq \mathbb{R}^m$ lồi, thì nghịch ảnh $F^{-1}(D)$ lồi.
 3. Nếu $A, B \subseteq \mathbb{R}^n$ lồi và $c \in \mathbb{R}$, thì $A + B$ và $cA$ lồi.
 4. Nếu $A \subseteq \mathbb{R}^n$ và $B \subseteq \mathbb{R}^m$ lồi, thì $A \times B \subseteq \mathbb{R}^{n+m}$ lồi.
 :::

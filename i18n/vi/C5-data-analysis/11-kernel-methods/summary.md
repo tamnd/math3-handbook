@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Một phương pháp chỉ dùng dữ liệu qua các tích trong có thể chạy trong một không gian đặc trưng với hạch $k(x, y) = \langle \varphi(x), \varphi(y) \rangle$ (@sec:krn-opening).
 - Một hạch xác định dương là một hàm đối xứng có các ma trận Gram nửa xác định dương (@def:krn-kernel). Tổng, tích và giới hạn của các hạch là hạch (@thm:krn-schur, @prop:krn-closure), và hạch Gauss cũng vậy (@prop:krn-gaussian).
-- Mỗi hạch xác định dương có đúng một RKHS, trong đó $f(x) = \langle f, k(\cdot, x) \rangle$ (@def:krn-rkhs, @thm:krn-moore-aronszajn). Phép định giá bị chặn bởi chuẩn (@prop:krn-evaluation).
+- Mỗi hạch xác định dương có đúng một RKHS, trong đó $f(x) = \langle f, k(\cdot, x) \rangle$ (@def:krn-rkhs, @thm:krn-moore-aronszajn). Phép lấy giá trị bị chặn bởi chuẩn (@prop:krn-evaluation).
 - Một mô hình khớp có phạt trong một RKHS có các điểm cực tiểu nằm trong số các tổng $\sum_i \alpha_i k(\cdot, x_i)$ (@thm:krn-representer). Hồi quy ridge hạch có $\alpha = (K + \lambda I)^{-1} y$ (@prop:krn-ridge, @alg:krn-ridge).
 - Máy vectơ hỗ trợ lề mềm cực tiểu hóa mất mát bản lề cộng với $\frac12 \lVert f \rVert^2$. Bài toán đối ngẫu của nó là bài toán đối ngẫu của C4 với ma trận Gram thay cho các tích trong (@thm:krn-svm-dual), và SMO giải nó (@alg:krn-svm-smo).
 - Các thành phần chính hạch là các vectơ riêng của ma trận Gram đã quy tâm $J K J$ (@def:krn-kpca, @prop:krn-centring).

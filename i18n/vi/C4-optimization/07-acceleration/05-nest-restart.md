@@ -13,7 +13,7 @@ Trên một hàm lồi mạnh, tốc độ $1/k^2$ của @alg:nest-agd quá ch�
 Trên một hàm lồi mạnh, $f(x_k)$ tăng lên hết lần này đến lần khác. @fig:nest-ripples chạy @alg:nest-agd trên thung lũng $\frac12 (x^2 + 100 y^2)$ từ $(1, 1)$ với $L = 100$. Bước đầu tiên đưa $y$ về không, nên lần chạy là một bài toán theo $x$ với $\lambda = \mu = 1$. Tọa độ $x_k$ đổi dấu sau $k = 36$, $68$, $100$ và $131$, và $f(x_k)$ có các cực tiểu địa phương tại $k = 37$, $69$, $100$, $132$ và $163$. Ta có $f(x_{100}) = 2.05 \cdot 10^{-8}$, nhưng $f(x_{200}) = 6.70 \cdot 10^{-6}$ và $f(x_{300}) = 2.13 \cdot 10^{-6}$.
 
 ::: figure fig:nest-ripples {fig=c4-nest-ripples width=0.85}
-Phương pháp Nesterov @alg:nest-agd trên $\frac12 (x^2 + 100 y^2)$ từ $(1, 1)$, trong 300 bước, trên thang logarit. Các giá trị $f(x_k)$ giảm tới $2 \cdot 10^{-8}$ gần $k = 100$ rồi lại tăng lên trên $10^{-6}$. Đường nét đứt là cận $400/(k + 1)^2$ của @thm:nest-convex-rate.
+Phương pháp Nesterov @alg:nest-agd trên $\frac12 (x^2 + 100 y^2)$ từ $(1, 1)$, trong 300 bước, trên thang lôgarit. Các giá trị $f(x_k)$ giảm tới $2 \cdot 10^{-8}$ gần $k = 100$ rồi lại tăng lên trên $10^{-6}$. Đường nét đứt là cận $400/(k + 1)^2$ của @thm:nest-convex-rate.
 :::
 
 Động lượng gây ra các gợn sóng. Trên một vectơ riêng với trị riêng $\lambda$, đặt $h = \lambda/L$. Với một động lượng hằng $m$, một bước tác động lên tọa độ $u_k$ theo
@@ -56,10 +56,10 @@ if p.F(next) > tr.F[len(tr.F)-1] { // f went up: forget the momentum
 }
 ```
 
-@fig:nest-restart lặp lại lần chạy của @fig:nest-ripples với khởi động lại. Phương pháp khởi động lại sau $k = 37$, $75$, $113$, và cứ thế tới $265$, cứ 38 bước một lần, mỗi lần tại đáy của một gợn sóng. Nó đạt $f(x_{300}) = 5.1 \cdot 10^{-27}$, so với $2.1 \cdot 10^{-6}$ khi không khởi động lại (`TestRateAndRestart`). Logarit thập phân của $f$ giảm khoảng $0.086$ mỗi bước, gấp mười lần con số $0.0087$ của phương pháp hạ gradient.
+@fig:nest-restart lặp lại lần chạy của @fig:nest-ripples với khởi động lại. Phương pháp khởi động lại sau $k = 37$, $75$, $113$, và cứ thế tới $265$, cứ 38 bước một lần, mỗi lần tại đáy của một gợn sóng. Nó đạt $f(x_{300}) = 5.1 \cdot 10^{-27}$, so với $2.1 \cdot 10^{-6}$ khi không khởi động lại (`TestRateAndRestart`). Lôgarit thập phân của $f$ giảm khoảng $0.086$ mỗi bước, gấp mười lần con số $0.0087$ của phương pháp hạ gradient.
 
 ::: figure fig:nest-restart {fig=c4-nest-restart width=0.85}
-Lần chạy của @fig:nest-ripples với khởi động lại thích nghi @alg:nest-restart, trên thang logarit. Các điểm đánh dấu những bước ngay sau một lần khởi động lại. Các giá trị giảm theo hình bậc thang, gần một đường thẳng. Đường chấm chấm là lần chạy không khởi động lại.
+Lần chạy của @fig:nest-ripples với khởi động lại thích nghi @alg:nest-restart, trên thang lôgarit. Các điểm đánh dấu những bước ngay sau một lần khởi động lại. Các giá trị giảm theo hình bậc thang, gần một đường thẳng. Đường chấm chấm là lần chạy không khởi động lại.
 :::
 
 O'Donoghue và Candès cũng khởi động lại khi $\langle \nabla f(y_k), x_{k+1} - x_k \rangle > 0$. Phép thử này không cần giá trị nào của $f$.

@@ -67,7 +67,7 @@ $$ f(x_k) = \frac12 \sum_{i=0}^{29} 2^{-i} \big( 1 - 2^{-i} \big)^{2k} . $$
 Cận @eq:gdes-convex-rate là $15/k$. Tích $k f(x_k)$ bằng $0.238$ tại $k = 1$, $0.3589$ tại $k = 100$ và $0.3606$ tại $k = 10^5$ (`TestConvexRate`).
 
 ::: figure fig:gdes-sublinear {fig=c4-gdes-sublinear width=0.8}
-Phương pháp hạ gradient với $t = 1/L$ trên @eq:gdes-octaves từ $(1, \dots, 1)$, trên các trục logarit. Cận $15/k$ của @thm:gdes-convex-rate là một đường thẳng có hệ số góc $-1$. Khoảng cách giá trị $f(x_k)$ lúc đầu cong, và từ khoảng $k = 100$ trở đi nó chạy song song với cận, ở mức khoảng $0.36/k$.
+Phương pháp hạ gradient với $t = 1/L$ trên @eq:gdes-octaves từ $(1, \dots, 1)$, trên các trục lôgarit. Cận $15/k$ của @thm:gdes-convex-rate là một đường thẳng có hệ số góc $-1$. Khoảng cách giá trị $f(x_k)$ lúc đầu cong, và từ khoảng $k = 100$ trở đi nó chạy song song với cận, ở mức khoảng $0.36/k$.
 :::
 
 Số hạng của tọa độ $i$ nhiều nhất là $\frac12 \lambda e^{-2k\lambda}$ với $\lambda = 2^{-i}$. Sau $k$ bước, các số hạng có $\lambda$ lớn hơn nhiều so với $1/k$ đã mất. Các số hạng có $\lambda < 1/k$ cộng lại nhỏ hơn $1/k$, và vài số hạng có $\lambda$ gần $1/k$ thêm một lượng cỡ $1/k$. Mỗi quãng tám của độ cong lần lượt được xóa. Tốc độ $1/k$ không phải là tốt nhất cho một phương pháp bậc nhất: Chương 7 đạt cấp $1/k^2$.

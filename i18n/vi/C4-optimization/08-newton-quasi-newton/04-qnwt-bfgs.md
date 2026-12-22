@@ -80,7 +80,7 @@ Chứng minh có ba bước [@nocedal2006, Lemma 3.1]; @exr:qnwt-wolfe-exists-pr
 
 1. Đường thẳng $\ell(t) = \varphi(0) + c_1 t \varphi'(0)$ không bị chặn dưới, và $\varphi < \ell$ gần $0^+$. Vậy có một $t' > 0$ nhỏ nhất với $\varphi(t') = \ell(t')$.
 2. Theo định lý giá trị trung bình có $t'' \in (0, t')$ với $\varphi'(t'') = (\varphi(t') - \varphi(0))/t' = c_1 \varphi'(0)$. Khi đó $c_2 \varphi'(0) < \varphi'(t'') < 0$.
-3. Vậy $t''$ thỏa mãn chặt cả hai điều kiện Wolfe mạnh, và theo tính liên tục mỗi $t$ gần $t''$ cũng vậy.
+3. Vậy $t''$ thỏa mãn ngặt cả hai điều kiện Wolfe mạnh, và theo tính liên tục mỗi $t$ gần $t''$ cũng vậy.
 
 ## Một phép tìm kiếm theo đường cho điều kiện Wolfe
 
@@ -135,7 +135,7 @@ for i := range H { // H = (I − σ s yᵀ) H (I − σ y sᵀ) + σ s sᵀ
 
 Trên hàm Rosenbrock từ $(-1.2, 1)$, BFGS đưa $\lVert \nabla f \rVert$ xuống dưới $10^{-8}$ sau $33$ bước, và xuống dưới $10^{-10}$ sau $34$ bước với $99$ giá trị của $f$. Phương pháp Newton tắt dần cần $21$ bước và phương pháp hạ gradient cần $19435$ bước (`TestRosenbrock`).
 
-Trên một hàm bậc hai lồi chặt với tìm kiếm theo đường chính xác, BFGS tới điểm cực tiểu sau nhiều nhất $n$ bước. Nếu nó cần đúng $n$ bước, thì $B_n$ là ma trận Hesse [@nocedal2006, Chapter 6] (@fig:qnwt-bfgs).
+Trên một hàm bậc hai lồi ngặt với tìm kiếm theo đường chính xác, BFGS tới điểm cực tiểu sau nhiều nhất $n$ bước. Nếu nó cần đúng $n$ bước, thì $B_n$ là ma trận Hesse [@nocedal2006, Chapter 6] (@fig:qnwt-bfgs).
 
 ::: figure fig:qnwt-bfgs {fig=c4-qnwt-bfgs width=0.7}
 Các elip $z^{\mathsf T} B_k z = 1$ của BFGS trên $\frac12 x^{\mathsf T} A x$, với $A$ có các hàng $(6, 2)$ và $(2, 3)$, từ $x_0 = (1, 1.5)$, $B_0 = I$, với tìm kiếm theo đường chính xác. $B_1$ có các trị riêng $0.985$ và $6.978$, và $B_2 = A$. Vì $B_1 s_0 = A s_0$, các elip của $B_1$ và $A$ gặp nhau trên đường thẳng của $s_0$ (nét đứt).

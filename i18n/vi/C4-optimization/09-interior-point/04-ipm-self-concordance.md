@@ -53,7 +53,7 @@ Cận này không chứa số chiều hay bất kỳ hằng số nào của $f$.
 
 Ma trận Hesse của một hàm tự tương hợp cũng cho biết một bước có thể đi xa tới đâu. Ellipsoid $\{ y : (y - x)^{\mathsf T} \nabla^2 f(x) (y - x) < 1 \}$ quanh $x$ nằm trong miền xác định của $f$ [@nesterov2018, Section 5.1]. I. Dikin đã dùng các ellipsoid này cho các quy hoạch tuyến tính năm 1967 [@dikin1967]. Với hàm chắn của một đa diện, chứng minh rất ngắn. Với $s_i = b_i - a_i^{\mathsf T} x$, @prop:ipm-barrier-convex cho
 $$ (y - x)^{\mathsf T} \nabla^2 \varphi(x) (y - x) = \sum_i \Big( \frac{a_i^{\mathsf T} (y - x)}{s_i} \Big)^2 . $$
-Nếu tổng này nhỏ hơn $1$ thì mỗi số hạng nhỏ hơn $1$, và $b_i - a_i^{\mathsf T} y = s_i - a_i^{\mathsf T}(y - x) > 0$. Vậy $y$ chấp nhận được chặt. @fig:ipm-self-concordance cho thấy các ellipsoid như vậy.
+Nếu tổng này nhỏ hơn $1$ thì mỗi số hạng nhỏ hơn $1$, và $b_i - a_i^{\mathsf T} y = s_i - a_i^{\mathsf T}(y - x) > 0$. Vậy $y$ chấp nhận được ngặt. @fig:ipm-self-concordance cho thấy các ellipsoid như vậy.
 
 ::: figure fig:ipm-self-concordance {fig=c4-ipm-self-concordance width=0.75}
 Các elip $(y - x)^{\mathsf T} \nabla^2 \varphi(x) (y - x) < 1$ của hàm chắn của tứ giác trong @fig:ipm-central-path, tại tâm giải tích, tại điểm $(1.5, 0.9)$ gần cạnh $3x + y = 6$, và tại $(0.25, 1.75)$ gần góc $(0, 2)$. Mỗi elip nằm trong tứ giác và mỏng theo các hướng của các cạnh ở gần.

@@ -85,7 +85,7 @@ Cho $X^{\mathsf T} X = W M W^{\mathsf T}$ với $W$ trực giao và $M = \operat
 :::
 
 ::: solution exr:rgl-prior-lasso
-Logarit của mật độ hậu nghiệm, sai khác một hằng số, là
+Lôgarit của mật độ hậu nghiệm, sai khác một hằng số, là
 $$ -\frac{1}{2\sigma^2} \lVert y - Xb \rVert^2 - \frac{1}{\tau} \lVert b \rVert_1 = -\frac{n}{\sigma^2} \Big( \frac{1}{2n} \lVert y - Xb \rVert^2 + \frac{\sigma^2}{n\tau} \lVert b \rVert_1 \Big) . $$
 Mốt cực đại hóa biểu thức này, nên nó cực tiểu hóa @eq:rgl-lasso với $\lambda = \sigma^2/(n\tau)$. Trong mô hình có một hệ số, mốt là $S_\lambda(y)$ với $\lambda = \sigma^2/\tau$, và nó bằng 0 khi $\lvert y \rvert \le \sigma^2/\tau$. Mật độ hậu nghiệm $\pi(b)$ dương khắp nơi. Với $y > 0$ và $b > 0$, $\pi(b)/\pi(-b) = e^{2yb/\sigma^2} > 1$. Vậy khối lượng xác suất ở phía dương lấn át khối lượng ở phía âm, và trung bình là dương. Trường hợp $y < 0$ là ảnh đối xứng. Trung bình lấy trung bình trên toàn bộ phân phối hậu nghiệm và không có lý do gì để bằng đúng 0.
 :::
@@ -99,7 +99,7 @@ Chia cho $1 + \lambda(1 - \alpha)$. Khi đó mỗi số hạng là @eq:prox-soft
 ::: solution exr:rgl-elastic-update
 Cố định mọi hệ số trừ $b_j$. Như trong chứng minh của @prop:rgl-coordinate-update, hàm mục tiêu theo $b_j$, sai khác một hằng số, là
 $$ \frac{1}{2} \Big( \frac{\lVert x_j \rVert^2}{n} + \lambda(1 - \alpha) \Big) b_j^2 - \frac{x_j^{\mathsf T} r_j}{n} b_j + \lambda\alpha \lvert b_j \rvert . $$
-Lời giải của @exr:rgl-orthonormal-net với một tọa độ cho công thức cần tìm. Với hai cột bằng nhau $x_j = x_k$, hoán đổi $b_j$ và $b_k$ trong một điểm cực tiểu $\hat b$. Phép khớp và cả hai số hạng phạt không đổi, nên kết quả cũng là một điểm cực tiểu. Với $\alpha < 1$, hàm mục tiêu lồi chặt, vì số hạng $\lambda(1 - \alpha) \lVert b \rVert^2/2$ lồi chặt. Vậy điểm cực tiểu là duy nhất, và $\hat b_j = \hat b_k$.
+Lời giải của @exr:rgl-orthonormal-net với một tọa độ cho công thức cần tìm. Với hai cột bằng nhau $x_j = x_k$, hoán đổi $b_j$ và $b_k$ trong một điểm cực tiểu $\hat b$. Phép khớp và cả hai số hạng phạt không đổi, nên kết quả cũng là một điểm cực tiểu. Với $\alpha < 1$, hàm mục tiêu lồi ngặt, vì số hạng $\lambda(1 - \alpha) \lVert b \rVert^2/2$ lồi ngặt. Vậy điểm cực tiểu là duy nhất, và $\hat b_j = \hat b_k$.
 :::
 
 ::: solution exr:rgl-wine-raw

@@ -15,7 +15,7 @@ Cho $f, g_1, \dots, g_m, h_1, \dots, h_p$ là các hàm từ $\mathbb{R}^n$ vào
 $$ \text{cực tiểu hóa } f(x) \quad \text{với ràng buộc} \quad g_i(x) \le 0 \ (i = 1, \dots, m) , \quad h_j(x) = 0 \ (j = 1, \dots, p) $$ {#eq:kkt-problem}
 có **hàm mục tiêu** $f$, các ràng buộc bất đẳng thức $g_i(x) \le 0$ và các ràng buộc đẳng thức $h_j(x) = 0$. **Tập chấp nhận được** $S$ là tập các điểm thỏa mãn mọi ràng buộc, và các phần tử của nó là các **điểm chấp nhận được**. **Giá trị tối ưu** là
 $$ p^* = \inf \{ f(x) : x \in S \} , $$
-với $p^* = +\infty$ khi $S$ rỗng và $p^* = -\infty$ khi $f$ không bị chặn dưới trên $S$. Một điểm $x^* \in S$ là một *điểm cực tiểu toàn cục* nếu $f(x^*) \le f(x)$ với mọi $x \in S$, và là một *điểm cực tiểu địa phương* nếu có $r > 0$ sao cho $f(x^*) \le f(x)$ với mọi $x \in S$ thỏa $\lVert x - x^* \rVert < r$. Điểm đó là *chặt* nếu bất đẳng thức là chặt với $x \ne x^*$.
+với $p^* = +\infty$ khi $S$ rỗng và $p^* = -\infty$ khi $f$ không bị chặn dưới trên $S$. Một điểm $x^* \in S$ là một *điểm cực tiểu toàn cục* nếu $f(x^*) \le f(x)$ với mọi $x \in S$, và là một *điểm cực tiểu địa phương* nếu có $r > 0$ sao cho $f(x^*) \le f(x)$ với mọi $x \in S$ thỏa $\lVert x - x^* \rVert < r$. Điểm đó là *ngặt* nếu bất đẳng thức là ngặt với $x \ne x^*$.
 :::
 
 Một ràng buộc $u(x) \ge v(x)$ được viết thành $v(x) - u(x) \le 0$, và một hộp $l \le x \le u$ là $2n$ ràng buộc. Trong bài toán mở đầu $n = 2$, $m = 2$ và $p = 0$, với $g_1(x, y) = x^2 + y^2 - 5$ và $g_2(x, y) = y - 1$. Điểm cực tiểu là $(2, 1)$ và $p^* = -4$. Một điểm cực tiểu thường được gọi là một nghiệm. Giá trị $p^*$ tồn tại trong mọi trường hợp, nhưng một điểm cực tiểu thì có thể không. Với $f(x) = e^x$ trên $\mathbb{R}$, $p^* = 0$ và không điểm nào đạt giá trị đó.

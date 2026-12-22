@@ -14,7 +14,7 @@ Cho $\lambda > 0$. Trong chương này lasso cực tiểu hóa
 $$ F(b) = \frac{1}{2n} \lVert y - Xb \rVert^2 + \lambda \lVert b \rVert_1 . $$ {#eq:rgl-lasso}
 Đây là @eq:prox-lasso với ma trận $X/\sqrt{n}$ và vectơ $y/\sqrt{n}$. Thừa số $1/n$ làm cho thang đo của $\lambda$ không phụ thuộc vào số hàng. Vì vậy trọng số của lasso và trọng số của hồi quy ridge trong @eq:rgl-ridge nằm trên các thang đo khác nhau.
 
-Hàm $F$ lồi và liên tục, và $F(b) \ge \lambda \lVert b \rVert_1$. Vậy tập các điểm có $F(b) \le F(0)$ đóng và bị chặn, và $F$ có một điểm cực tiểu. Nếu $X$ có hạng $p$, phần bậc hai lồi chặt, và điểm cực tiểu là duy nhất. Ma trận của các mẫu rượu vang có hạng 11. Từ đây trở đi $\hat\beta_\lambda$ ký hiệu một điểm cực tiểu của @eq:rgl-lasso, còn $\hat\beta$ không có $\lambda$ vẫn là nghiệm bình phương tối thiểu.
+Hàm $F$ lồi và liên tục, và $F(b) \ge \lambda \lVert b \rVert_1$. Vậy tập các điểm có $F(b) \le F(0)$ đóng và bị chặn, và $F$ có một điểm cực tiểu. Nếu $X$ có hạng $p$, phần bậc hai lồi ngặt, và điểm cực tiểu là duy nhất. Ma trận của các mẫu rượu vang có hạng 11. Từ đây trở đi $\hat\beta_\lambda$ ký hiệu một điểm cực tiểu của @eq:rgl-lasso, còn $\hat\beta$ không có $\lambda$ vẫn là nghiệm bình phương tối thiểu.
 
 ## Điều kiện tối ưu
 

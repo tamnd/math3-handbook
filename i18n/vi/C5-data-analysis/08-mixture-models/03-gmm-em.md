@@ -13,7 +13,7 @@ và hàm log hợp lý là $\ell(\theta) = \log f(x; \theta)$. [[conditional-den
 ## Hợp lý của dữ liệu đầy đủ
 
 ::: definition def:gmm-complete-likelihood (Hợp lý của dữ liệu đầy đủ)
-**Hợp lý của dữ liệu đầy đủ** là $f(x, z; \theta)$, hàm hợp lý mà ta có thể dùng nếu $z$ được quan sát, và logarit của nó $\ell_c(\theta; z) = \log f(x, z; \theta)$ là log hợp lý của dữ liệu đầy đủ.
+**Hợp lý của dữ liệu đầy đủ** là $f(x, z; \theta)$, hàm hợp lý mà ta có thể dùng nếu $z$ được quan sát, và lôgarit của nó $\ell_c(\theta; z) = \log f(x, z; \theta)$ là log hợp lý của dữ liệu đầy đủ.
 :::
 
 ::: lean def:gmm-complete-likelihood
@@ -97,7 +97,7 @@ Nhân với $q(z)$ và cộng theo $z$. Các $q(z)$ có tổng bằng 1, nên $\
 :::
 
 ::: proof
-Phần 1 là @prop:gmm-elbo. Với phần 2, tách logarit trong @eq:gmm-elbo:
+Phần 1 là @prop:gmm-elbo. Với phần 2, tách lôgarit trong @eq:gmm-elbo:
 $$ F(q_t, \theta) = \sum_z q_t(z) \log f(x, z; \theta) - \sum_z q_t(z) \log q_t(z) , $$
 và tổng thứ nhất là $Q(\theta \mid \theta_t)$ theo @eq:gmm-q. Trong phần 3, bất đẳng thức thứ nhất là @prop:gmm-elbo, bất đẳng thức thứ hai đúng vì $\theta_{t+1}$ cực đại hóa $Q(\cdot \mid \theta_t)$, do đó cực đại hóa $F(q_t, \cdot)$ theo phần 2, và đẳng thức là phần 1.
 :::

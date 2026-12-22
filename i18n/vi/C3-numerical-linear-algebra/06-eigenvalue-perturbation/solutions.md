@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:ept-normality
 1. $A$ tam giác với hai số một trong $N$, nên $\operatorname{dep}(A) = \sqrt{2}$.
 2. Khi đó $A = Q D Q^{*}$ với $D$ đường chéo, và $D$ giao hoán với $D^{*}$.
-3. $\theta = 2 \cdot 10^{-8}$, và chặn là $\theta^{1/2} = 1.4 \cdot 10^{-4}$.
+3. $\theta = 2 \cdot 10^{-8}$, và cận là $\theta^{1/2} = 1.4 \cdot 10^{-4}$.
 :::
 
 ::: answer chk:ept-hermitian
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:ept-subspaces
 1. $X^{\mathsf T} Y = \operatorname{diag}(1, 0)$, nên các góc là 0 và $\pi / 2$.
 2. Theo Weyl, các trị riêng của $A + E$ gần 1 và 2 nằm trong $[0.9, 2.1]$, nên $\delta = 7.9$ và sin nhiều nhất là $0.1 / 7.9 = 0.013$.
-3. Trị riêng bị nhiễu loạn nằm trong $[0.99, 1.01]$, nên khoảng cách $\delta$ của nó tới $1.001$ nhiều nhất là $0.011$. Vậy chặn ít nhất khoảng 0.9 và không nói được gì.
+3. Trị riêng bị nhiễu loạn nằm trong $[0.99, 1.01]$, nên khoảng cách $\delta$ của nó tới $1.001$ nhiều nhất là $0.011$. Vậy cận ít nhất khoảng 0.9 và không nói được gì.
 :::
 
 ::: answer chk:ept-pseudospectra
@@ -95,12 +95,12 @@ Với $s = \sin \varphi$ và $c = \cos \varphi$, $\theta = 1 + 2 s^{2}$ và $r =
 :::
 
 ::: solution exr:ept-wilkinson
-Đa thức đặc trưng $z^{2} - 3 z + 2 - c e$ có biệt thức $1 + 4 c e$, biệt thức này bằng không khi $e = -1 / (4 c) = -0.0025$. Chặn @eq:ept-wilkinson vào khoảng $\lVert A \rVert / c \approx 1$, lớn hơn 400 lần.
+Đa thức đặc trưng $z^{2} - 3 z + 2 - c e$ có biệt thức $1 + 4 c e$, biệt thức này bằng không khi $e = -1 / (4 c) = -0.0025$. Cận @eq:ept-wilkinson vào khoảng $\lVert A \rVert / c \approx 1$, lớn hơn 400 lần.
 :::
 
 ::: solution exr:ept-henrici-2x2
 1. Với $n = 2$, chứng minh cho $\delta^{2} \le \lVert E \rVert \delta + \nu \lVert E \rVert$. Nghiệm dương của phương trình bậc hai này nhiều nhất là $\lVert E \rVert + (\nu \lVert E \rVert)^{1/2}$.
-2. $\theta = n \varepsilon$, nên chặn là $n^{1/n} \varepsilon^{1/n}$, quá lớn một thừa số $n^{1/n} < 1.45$.
+2. $\theta = n \varepsilon$, nên cận là $n^{1/n} \varepsilon^{1/n}$, quá lớn một thừa số $n^{1/n} < 1.45$.
 :::
 
 ::: solution exr:ept-davis-kahan-residual
@@ -115,7 +115,7 @@ Với $S = X_2^{*} \hat{X}$, $X_2^{*} R = \Lambda_2 S - S M$. Như trong chứng
 
 ::: solution exr:ept-support
 1. $\operatorname{Re}(e^{-i \phi} x^{*} A x) = x^{*} H_\phi x$, và cực đại của nó trên các vectơ đơn vị $x$ là $\lambda_1(H_\phi)$.
-2. Theo phần 1, $W(A)$ nằm trong mỗi nửa mặt phẳng. Một điểm nằm ngoài tập lồi compact $W(A)$ được tách chặt khỏi nó bởi một đường thẳng, nên nằm ngoài một trong các nửa mặt phẳng.
+2. Theo phần 1, $W(A)$ nằm trong mỗi nửa mặt phẳng. Một điểm nằm ngoài tập lồi compact $W(A)$ được tách ngặt khỏi nó bởi một đường thẳng, nên nằm ngoài một trong các nửa mặt phẳng.
 :::
 
 ::: solution exr:ept-kreiss

@@ -76,7 +76,7 @@ Vectơ $u = (1, 1, 0, 1, 0, 0)$ là $\ge 0$, và $A^{\mathsf T} u = (-2 - 1 + 3,
 
 ## Định lý Gordan
 
-Các bất đẳng thức chặt cần thêm một bước: $Ax < 0$ có nghiệm khi và chỉ khi $Ax \le -\mathbf{1}$ có nghiệm, trong đó $\mathbf{1}$ là vectơ toàn số một. Thật vậy, nếu $Ax < 0$, thì $tx$ thỏa mãn $A(tx) \le -\mathbf{1}$ với một $t > 0$ đủ lớn.
+Các bất đẳng thức ngặt cần thêm một bước: $Ax < 0$ có nghiệm khi và chỉ khi $Ax \le -\mathbf{1}$ có nghiệm, trong đó $\mathbf{1}$ là vectơ toàn số một. Thật vậy, nếu $Ax < 0$, thì $tx$ thỏa mãn $A(tx) \le -\mathbf{1}$ với một $t > 0$ đủ lớn.
 
 ::: corollary cor:cvxs-gordan (Định lý Gordan)
 Cho $A$ là một ma trận $m \times n$. Đúng một trong hai hệ sau có nghiệm.
@@ -89,7 +89,7 @@ Cho $A$ là một ma trận $m \times n$. Đúng một trong hai hệ sau có ng
 Hệ thứ nhất có nghiệm khi và chỉ khi $Ax \le -\mathbf{1}$ có nghiệm. Theo @cor:cvxs-farkas-inequalities với $b = -\mathbf{1}$, điều này không xảy ra khi và chỉ khi có $y \ge 0$ với $A^{\mathsf T} y = 0$ và $-\mathbf{1}^{\mathsf T} y < 0$. Với $y \ge 0$ điều kiện cuối nói rằng $y \ne 0$.
 :::
 
-P. Gordan chứng minh điều này năm 1873, trước Farkas [@gordan1873]. Ở Chương 3 nó cho điều kiện Fritz John. Tại một cực tiểu địa phương với các ràng buộc bất đẳng thức, có một tổ hợp không âm của các gradient của hàm mục tiêu và của các ràng buộc tích cực, với các trọng số không đồng thời bằng 0, bằng không. T. Motzkin gộp các bất đẳng thức chặt và không chặt vào một định lý cùng loại [@motzkin1936].
+P. Gordan chứng minh điều này năm 1873, trước Farkas [@gordan1873]. Ở Chương 3 nó cho điều kiện Fritz John. Tại một cực tiểu địa phương với các ràng buộc bất đẳng thức, có một tổ hợp không âm của các gradient của hàm mục tiêu và của các ràng buộc tích cực, với các trọng số không đồng thời bằng 0, bằng không. T. Motzkin gộp các bất đẳng thức ngặt và không ngặt vào một định lý cùng loại [@motzkin1936].
 
 ::: check chk:cvxs-farkas
 1. Chứng minh rằng $x_1 + 2x_2 = -1$, $x \ge 0$ vô nghiệm, và cho một bằng chứng $y$.

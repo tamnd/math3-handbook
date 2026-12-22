@@ -84,7 +84,7 @@ Cho $\lambda > 0$.
 $$ \lVert y - Xb \rVert^2 + \lambda \lVert b \rVert^2 < \lVert y - X\hat\beta_\lambda \rVert^2 + \lambda t^2 , $$
 và vế phải là hàm mục tiêu có phạt tại $\hat\beta_\lambda$. Điều này mâu thuẫn với tính cực tiểu của $\hat\beta_\lambda$.
 
-2. Mật độ hậu nghiệm tỉ lệ với hàm hợp lý nhân với tiên nghiệm. Sai khác một hằng số, logarit của nó là
+2. Mật độ hậu nghiệm tỉ lệ với hàm hợp lý nhân với tiên nghiệm. Sai khác một hằng số, lôgarit của nó là
 $$ -\frac{1}{2\sigma^2} \lVert y - Xb \rVert^2 - \frac{1}{2\tau^2} \lVert b \rVert^2 = -\frac{1}{2\sigma^2} \Big( \lVert y - Xb \rVert^2 + \lambda \lVert b \rVert^2 \Big) . $$
 Khai triển biểu thức trong ngoặc: nó bằng $b^{\mathsf T} (X^{\mathsf T} X + \lambda I) b - 2 b^{\mathsf T} X^{\mathsf T} y + \lVert y \rVert^2$. Bổ sung thành bình phương với $M = X^{\mathsf T} X + \lambda I$. Biểu thức trong ngoặc bằng $(b - \hat\beta_\lambda)^{\mathsf T} M (b - \hat\beta_\lambda)$ cộng với một số hạng không chứa $b$. Vậy phân phối hậu nghiệm là $N(\hat\beta_\lambda, \sigma^2 M^{-1})$. Một mật độ chuẩn có trung bình tại điểm cực đại của nó.
 :::

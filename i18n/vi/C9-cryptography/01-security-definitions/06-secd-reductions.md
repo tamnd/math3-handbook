@@ -16,7 +16,7 @@ Trong phép quy dẫn, $\mathcal{B}$ thấy những gì $\mathsf{G}'$ cho nó th
 
 Hãy đọc định nghĩa từ cuối lên. Giả sử mọi kẻ tấn công có thời gian $t + s$ có lợi thế không quá $\varepsilon'$ trong $\mathsf{G}'$. Khi đó mọi kẻ tấn công có thời gian $t$ có lợi thế không quá $L\varepsilon'$ trong $\mathsf{G}$. Khi có tham số $\lambda$, cho $s$ và $L$ không quá các đa thức. Nếu mọi kẻ tấn công hiệu quả có lợi thế không đáng kể trong $\mathsf{G}'$, thì trong $\mathsf{G}$ cũng vậy, theo quy tắc 2 của @prop:secd-negligible-rules.
 
-Trong @cor:secd-many-samples, $\mathcal{B}$ biến một bộ phân biệt cho $k$ bản sao thành một bộ phân biệt cho một bản sao. Độ hao hụt của nó là $k$, và chi phí của nó là $k - 1$ mẫu. Độ hao hụt có giá tính bằng bit: với $k = 2^{20}$ bản sao, chặn $2^{-88}$ cho một bản sao trở thành $2^{-68}$ cho tất cả.
+Trong @cor:secd-many-samples, $\mathcal{B}$ biến một bộ phân biệt cho $k$ bản sao thành một bộ phân biệt cho một bản sao. Độ hao hụt của nó là $k$, và chi phí của nó là $k - 1$ mẫu. Độ hao hụt có giá tính bằng bit: với $k = 2^{20}$ bản sao, cận $2^{-88}$ cho một bản sao trở thành $2^{-68}$ cho tất cả.
 
 Giờ ta dùng phương pháp này cho một câu hỏi mà @sec:secd-games để ngỏ. Kẻ tấn công của trò chơi một thông điệp phân biệt hai thông điệp do nó chọn. Một kẻ tấn công thật có thể muốn biết chữ cái đầu của một thông điệp, và nó có thể biết trước loại thông điệp nào hay gặp. Trò chơi có bao quát trường hợp này không? Trước hết hãy xem một hệ mã thất bại. Cho $\mathrm{Enc}'(k, m)$ là bit đầu của $m$ để nguyên, theo sau là đệm dùng một lần cho các bit còn lại. Có khi chính bit đó mới là điều quan trọng.
 
@@ -60,7 +60,7 @@ Một chứng minh như vậy nói gì về một hệ thống thật? Nó nói 
 
 - Giả thiết. Chưa ai chứng minh được rằng phân tích ra thừa số là khó, hay rằng có một hệ mã khóa ngắn nào an toàn.
 - Mô hình. Kẻ tấn công của trò chơi một thông điệp thấy một bản mã và không sửa gì. Các Chương 3 và 4 cho thấy những kẻ tấn công thật làm nhiều hơn thế.
-- Độ hao hụt. Độ hao hụt $2^{40}$ với các khóa chọn cho 128 bit chỉ còn lại một chặn đã chứng minh cho 88 bit.
+- Độ hao hụt. Độ hao hụt $2^{40}$ với các khóa chọn cho 128 bit chỉ còn lại một cận đã chứng minh cho 88 bit.
 - Các kênh kề. Thời gian của một phép tính, công suất mà một con chip tiêu thụ và một nguồn bit ngẫu nhiên tồi không có trong trò chơi. Một chứng minh không nói gì về chúng.
 
 ::: check chk:secd-reductions

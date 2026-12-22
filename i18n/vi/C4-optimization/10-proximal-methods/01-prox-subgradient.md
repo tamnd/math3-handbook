@@ -66,7 +66,7 @@ for i := range x {
 Vòng lặp của nó đếm từ $k = 0$, nên $k + 1$ là số thứ tự bước của @alg:prox-subgradient.
 
 ::: figure fig:prox-subgradient {fig=c4-prox-subgradient width=1}
-Phương pháp dưới gradient trên $f(x, y) = \lvert x \rvert + 2 \lvert y \rvert$ từ $(2, 1)$ với các bước $\alpha_k = 1/\sqrt{k}$. (a) Các tập mức $f = 1, 2, 3, 4$ và các điểm lặp $x_0, \dots, x_{24}$. Các điểm lặp nhảy qua lại trục $y = 0$, nơi $f$ có nếp gấp, và tiến tới điểm cực tiểu $0$. (b) Các giá trị $f(x_k)$ (chấm), giá trị tốt nhất đến lúc đó (nét liền) và cận @eq:prox-subgradient-rate (nét đứt), theo $k$ trên thang logarit. Các giá trị đi lên ở $499$ trong $1000$ bước đầu tiên. Giá trị tốt nhất là $0.332$ tại $k = 10$, $0.0313$ tại $k = 100$ và $1.6 \cdot 10^{-5}$ tại $k = 1000$, nơi cận là $0.343$.
+Phương pháp dưới gradient trên $f(x, y) = \lvert x \rvert + 2 \lvert y \rvert$ từ $(2, 1)$ với các bước $\alpha_k = 1/\sqrt{k}$. (a) Các tập mức $f = 1, 2, 3, 4$ và các điểm lặp $x_0, \dots, x_{24}$. Các điểm lặp nhảy qua lại trục $y = 0$, nơi $f$ có nếp gấp, và tiến tới điểm cực tiểu $0$. (b) Các giá trị $f(x_k)$ (chấm), giá trị tốt nhất đến lúc đó (nét liền) và cận @eq:prox-subgradient-rate (nét đứt), theo $k$ trên thang lôgarit. Các giá trị đi lên ở $499$ trong $1000$ bước đầu tiên. Giá trị tốt nhất là $0.332$ tại $k = 10$, $0.0313$ tại $k = 100$ và $1.6 \cdot 10^{-5}$ tại $k = 1000$, nơi cận là $0.343$.
 :::
 
 Bước đầu tiên dùng $g_0 = (1, 2)$ và $\alpha_1 = 1$ và rơi vào $x_1 = (1, -1)$, với $f(x_1) = 3$. Ở đây cận còn xa mới chặt, vì nó phải đúng cho hàm xấu nhất của lớp.
