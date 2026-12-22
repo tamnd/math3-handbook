@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.36pt" height="154.83pt" viewBox="0 0 356.36 154.83">
 <!-- figure n13-hhs-subharmonic from figs/N13/n13-hhs-subharmonic.py, function subharmonic; no label -->
-<metadata id="m3-figure">{"name": "n13-hhs-subharmonic", "source": "figs/N13/n13-hhs-subharmonic.py", "function": "subharmonic", "labels": [], "sha256": "ec6429b8b9b977721273ae11db14dfc369a018ba6b0743ac1954aae29e6bb739", "alt": "Two panels with curves over the angle from 0 to 2 pi. Left, around the zero, both curves are almost constant and their means are above the value 0 at the center. Right both curves dip near the angle pi, and their means are a little above the values at the center."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hhs-subharmonic", "source": "figs/N13/n13-hhs-subharmonic.py", "function": "subharmonic", "labels": [], "sha256": "1f51e9eb7559e114be29aade4ac9386e7af6feb71537bc1444babac92c565b7d", "alt": "Two panels with curves over the angle from 0 to 2 pi. Left, around the zero, both curves vary little and their means are above the value 0 at the center. Right both curves dip near the angle pi, and their means are above the values at the center."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -185,16 +185,16 @@
 <use xlink:href="#glyph-2-0" x="231.363" y="30.262"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="263.181" y="107.557"/>
-<use xlink:href="#glyph-2-1" x="264.608" y="107.557"/>
+<use xlink:href="#glyph-2-0" x="263.181" y="90.674"/>
+<use xlink:href="#glyph-2-1" x="264.608" y="90.674"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="269.216" y="107.557"/>
+<use xlink:href="#glyph-2-0" x="269.216" y="90.674"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="270.643" y="104.946"/>
-<use xlink:href="#glyph-3-1" x="272.955" y="104.946"/>
-<use xlink:href="#glyph-3-2" x="275.566" y="104.946"/>
+<use xlink:href="#glyph-3-0" x="270.643" y="88.063"/>
+<use xlink:href="#glyph-3-1" x="272.955" y="88.063"/>
+<use xlink:href="#glyph-3-2" x="275.566" y="88.063"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="253.837" y="147.479"/>
