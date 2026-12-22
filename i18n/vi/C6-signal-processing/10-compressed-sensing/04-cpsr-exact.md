@@ -1,7 +1,7 @@
 ---
 title: "Khôi phục chính xác"
 source: content/C6-signal-processing/10-compressed-sensing/04-cpsr-exact.md
-source_hash: "fcd266ea"
+source_hash: "41d5f1f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Cho $a_1, \dots, a_{11}$ là các đỉnh của một đơn hình đều có tâ
 Không gian null sinh bởi $(1, \dots, 1)$. Một tập gồm $k$ thành phần chiếm phần $\frac{k}{11}$ của chuẩn 1, nên tính chất không gian null đúng khi và chỉ khi $k \le 5$. Độ kết hợp $\mu = \frac{1}{10}$ cho $k < 5.5$, và ở đây đó là toàn bộ sự thật.
 :::
 
-Lợi ích đến với các ma trận ngẫu nhiên. Với ma trận $64 \times 256$ của vectơ xuyên suốt, độ kết hợp, tính sau khi chuẩn hóa các cột, là $0.568$. Khi đó $\frac12 \big( 1 + \frac1\mu \big) = 1.38$, và định lý cũ chỉ áp dụng được cho các vectơ có một thành phần khác không. Ngay cả độ kết hợp nhỏ nhất mà cận Welch cho phép, $\mu = 0.108$, cũng chỉ cho $k \le 5$. Một hằng số đẳng cự nhỏ có thể có được với $k$ gần như tỉ lệ với $m$. Ta chứng minh điều này trong Mục 10.6.
+Lợi ích đến với các ma trận ngẫu nhiên. Với ma trận $64 \times 256$ của vectơ xuyên suốt, độ kết hợp, tính sau khi chuẩn hóa các cột, là $0.568$. Khi đó $\frac12 \big( 1 + \frac1\mu \big) = 1.38$, và định lý cũ chỉ áp dụng được cho các vectơ có một thành phần khác không. Ngay cả độ kết hợp nhỏ nhất mà cận Welch cho phép, $\mu = 0.108$, cũng chỉ cho $k \le 5$. Một hằng số đẳng cự nhỏ có thể có được với $k$ gần như tỉ lệ với $m$. Ta chứng minh điều này trong @sec:cpsr-random.
 
 ::: check chk:cpsr-exact
 1. Chứng minh dùng ở đâu việc $S_0$ chứa các thành phần *lớn nhất* của $h$?

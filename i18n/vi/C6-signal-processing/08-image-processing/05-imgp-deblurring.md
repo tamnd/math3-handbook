@@ -1,7 +1,7 @@
 ---
 title: "Khử độ nhòe"
 source: content/C6-signal-processing/08-image-processing/05-imgp-deblurring.md
-source_hash: "26df65b4"
+source_hash: "88c53945"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Chẳng hạn, cho $h$ là trung bình của $7$ điểm ảnh trên một hàng
 
 ## Bộ lọc Wiener
 
-Như trong Mục 4.7, ta mô tả ảnh và nhiễu qua tính chất trung bình của chúng. Cho $f$ và $w$ là các ảnh ngẫu nhiên có kỳ vọng $0$, với các phần tử có mômen cấp hai hữu hạn. Giả sử hiệp phương sai của $f$ chỉ phụ thuộc vào hiệu của các điểm ảnh,
+Như trong @sec:fltr-wiener, ta mô tả ảnh và nhiễu qua tính chất trung bình của chúng. Cho $f$ và $w$ là các ảnh ngẫu nhiên có kỳ vọng $0$, với các phần tử có mômen cấp hai hữu hạn. Giả sử hiệp phương sai của $f$ chỉ phụ thuộc vào hiệu của các điểm ảnh,
 $$ \mathbb{E} \, f[i, j] \, f[i + k, \, j + l] = r_f[k, l] \qquad \text{với mọi } i, j , $$ {#eq:imgp-stationary}
 và $w$ cũng vậy, với $r_w$. Cũng giả sử mọi phần tử của $f$ không tương quan với mọi phần tử của $w$. Các biến đổi $S_f = \hat r_f$ và $S_w = \hat r_w$ là các *phổ công suất*. Chúng là số thực và ít nhất bằng $0$, vì $\mathbb{E} |\hat f[k, l]|^2 = MN \, S_f[k, l]$. Với nhiễu trắng, $S_w = \sigma^2$.
 
@@ -35,7 +35,7 @@ $$ \hat v = \frac{\overline{\hat h} \, S_f}{|\hat h|^2 S_f + S_w} . $$ {#eq:imgp
 Sai số trung bình nhỏ nhất trên mỗi điểm ảnh là $\displaystyle \frac{1}{MN} \sum_{k, l} \frac{S_f S_w}{|\hat h|^2 S_f + S_w}$.
 :::
 
-Ý tưởng chính là ý tưởng của [[orthogonal-projection|phép chiếu trực giao]]. $Bg$ tốt nhất làm cho sai số không tương quan với mọi phần tử của $g$. Điều kiện này lại là một tích chập, và DFT giải nó theo từng tần số. Bạn thực hiện việc này trong @exr:imgp-wiener. Với $h = \delta$, tức là không nhòe, $\hat v = \frac{S_f}{S_f + S_w}$ là bộ lọc của Mục 4.7.
+Ý tưởng chính là ý tưởng của [[orthogonal-projection|phép chiếu trực giao]]. $Bg$ tốt nhất làm cho sai số không tương quan với mọi phần tử của $g$. Điều kiện này lại là một tích chập, và DFT giải nó theo từng tần số. Bạn thực hiện việc này trong @exr:imgp-wiener. Với $h = \delta$, tức là không nhòe, $\hat v = \frac{S_f}{S_f + S_w}$ là bộ lọc của @sec:fltr-wiener.
 
 Ở nơi $|\hat h|^2 S_f$ lớn hơn $S_w$ nhiều, bộ lọc gần như chia cho $\hat h$. Ở nơi nó nhỏ hơn nhiều, thừa số $\hat h \hat v$ tác động lên ảnh gần bằng $0$.
 

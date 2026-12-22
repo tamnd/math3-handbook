@@ -1,7 +1,7 @@
 ---
 title: "Lấy mẫu nén"
 source: content/C6-signal-processing/10-compressed-sensing/index.md
-source_hash: "4fd2fe80"
+source_hash: "edaf8fc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,6 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần Chương 9: vectơ thưa (@def:sprs-sparse), độ kết hợp (@def:sprs-coherence), theo đuổi cơ sở (@def:sprs-basis-pursuit) và chứng minh của @thm:sprs-basis-pursuit. Từ P1 bạn cần cận Chernoff (@thm:chernoff-bound), cận hợp (@thm:union-bound) và hàm sinh mômen (@def:mgf). Từ N3 bạn cần các lưới (@def:cpt-epsilon-net), và từ A1 định lý phổ (@thm:spectral-real). Mục 10.7 dùng các phương trình sai phân của Mục 5.3 và ma trận Vandermonde (@def:itp-vandermonde). Mục 10.5 nhắc đến lasso (@def:prox-lasso). Mục 10.8 dùng ADMM (@def:prox-admm), và biến phân toàn phần (@def:imgp-total-variation). Một bài tập dùng bất đẳng thức Hoeffding (@thm:hoeffding).
+Bạn cần Chương 9: vectơ thưa (@def:sprs-sparse), độ kết hợp (@def:sprs-coherence), theo đuổi cơ sở (@def:sprs-basis-pursuit) và chứng minh của @thm:sprs-basis-pursuit. Từ P1 bạn cần cận Chernoff (@thm:chernoff-bound), cận hợp (@thm:union-bound) và hàm sinh mômen (@def:mgf). Từ N3 bạn cần các lưới (@def:cpt-epsilon-net), và từ A1 định lý phổ (@thm:spectral-real). @sec:cpsr-lower dùng các phương trình sai phân của @sec:ztrf-difference và ma trận Vandermonde (@def:itp-vandermonde). @sec:cpsr-stable nhắc đến lasso (@def:prox-lasso). @sec:cpsr-algorithms dùng ADMM (@def:prox-admm), và biến phân toàn phần (@def:imgp-total-variation). Một bài tập dùng bất đẳng thức Hoeffding (@thm:hoeffding).
 
 Ký hiệu là ký hiệu của Chương 9. $\mathbb{K}$ là $\mathbb{R}$ hoặc $\mathbb{C}$, tích vô hướng $\langle u, v \rangle = \sum_i \overline{u_i} v_i$ tuyến tính liên hợp theo $u$, và $\lVert x \rVert$ là chuẩn Euclid. $A$ là một ma trận $m \times N$. Với một tập chỉ số $S$, trong chương này $h_S$ là vectơ có độ dài $N$ trùng với $h$ trên $S$ và bằng $0$ ở các chỗ khác, và $S^c$ là tập các chỉ số còn lại.

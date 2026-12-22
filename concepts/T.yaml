@@ -2176,10 +2176,10 @@
 - id: s-integers
   term:
     en: S-integer
-    vi: S-số nguyên
+    vi: số S-nguyên
   forms:
     en: [S-integers, ring of S-integers]
-    vi: [các S-số nguyên, vành các S-số nguyên]
+    vi: [các số S-nguyên, vành các số S-nguyên]
   home: T2/06-class-group/06-fcls-s-integers
   prerequisites: [ring-of-integers, dedekind-domain, ring-localization, prime-of-number-field]
 - id: hurwitz-division-lemma
@@ -2204,39 +2204,39 @@
 - id: unit-lattice
   term:
     en: unit lattice
-    vi: dàn đơn vị
+    vi: dàn các phần tử khả nghịch
   forms:
     en: [unit lattices]
-    vi: [các dàn đơn vị]
+    vi: [các dàn phần tử khả nghịch]
   home: T2/07-unit-theorem/02-unth-log
   prerequisites: [logarithmic-embedding, euclidean-lattice]
   mathlib: NumberField.Units.unitLattice
 - id: dirichlet-unit-theorem
   term:
     en: Dirichlet's unit theorem
-    vi: định lý đơn vị Dirichlet
+    vi: định lý Dirichlet về các phần tử khả nghịch
   forms:
     en: [Dirichlet unit theorem]
-    vi: [định lý Dirichlet về đơn vị]
+    vi: [định lý Dirichlet về phần tử khả nghịch]
   home: T2/07-unit-theorem/03-unth-dirichlet
   prerequisites: [unit-lattice, minkowski-convex-body-theorem]
 - id: fundamental-units
   term:
     en: system of fundamental units
-    vi: hệ đơn vị cơ bản
+    vi: hệ phần tử khả nghịch cơ bản
   forms:
     en: [systems of fundamental units, fundamental unit, fundamental units]
-    vi: [các hệ đơn vị cơ bản, đơn vị cơ bản]
+    vi: [các hệ phần tử khả nghịch cơ bản, phần tử khả nghịch cơ bản]
   home: T2/07-unit-theorem/04-unth-regulator
   prerequisites: [dirichlet-unit-theorem]
   mathlib: NumberField.Units.fundSystem
 - id: regulator-number-field
   term:
     en: regulator of a number field
-    vi: điều chỉnh tử của một trường số
+    vi: số điều chỉnh của một trường số
   forms:
     en: [regulators of number fields, regulator]
-    vi: [các điều chỉnh tử của trường số, điều chỉnh tử]
+    vi: [các số điều chỉnh của trường số, số điều chỉnh]
   home: T2/07-unit-theorem/04-unth-regulator
   prerequisites: [fundamental-units, lattice-covolume]
   mathlib: NumberField.Units.regulator
@@ -2253,19 +2253,19 @@
 - id: s-unit
   term:
     en: S-unit
-    vi: S-đơn vị
+    vi: phần tử S-khả nghịch
   forms:
     en: [S-units]
-    vi: [các S-đơn vị]
+    vi: [các phần tử S-khả nghịch]
   home: T2/07-unit-theorem/07-unth-s-units
   prerequisites: [dedekind-domain, dirichlet-unit-theorem]
 - id: s-unit-equation
   term:
     en: S-unit equation
-    vi: phương trình S-đơn vị
+    vi: phương trình phần tử S-khả nghịch
   forms:
     en: [S-unit equations]
-    vi: [các phương trình S-đơn vị]
+    vi: [các phương trình phần tử S-khả nghịch]
   home: T2/07-unit-theorem/07-unth-s-units
   prerequisites: [s-unit]
 # T2 Algebraic Number Theory, Chapter 10

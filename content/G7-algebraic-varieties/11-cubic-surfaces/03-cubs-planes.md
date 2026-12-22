@@ -42,7 +42,7 @@ For the residual conics, $\Delta$ is a function of the plane. By the degrees of 
 A **tritangent plane** of a smooth cubic surface $S$ is a plane that cuts $S$ in three lines.
 :::
 
-If the three lines do not pass through one point, then the plane is the tangent plane at their three common points. This is the reason for the name.
+If the three lines do not pass through one point, then the plane is the tangent plane at the three points where two of them meet. This is the reason for the name.
 
 ::: theorem thm:cubs-five-planes (Five planes through a line)
 Let $l$ be a line on a smooth cubic surface $S$.

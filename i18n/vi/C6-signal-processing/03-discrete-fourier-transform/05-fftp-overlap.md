@@ -27,9 +27,9 @@ $$ x_j[n] = \begin{cases} x[n] & \text{nếu } jB \le n < (j+1)B , \\ 0 & \text{
 (c) Đây là @prop:tgi-zero-padding cho hai tín hiệu hữu hạn có độ dài $M + 1$ và $B$, mà tích chập của chúng có độ dài $B + M \le L$.
 :::
 
-Đầu ra của hai khối kề nhau chồng lên nhau ở $M$ chỗ, và ở đó ta cộng chúng lại. Đây là **phương pháp chồng và cộng**, và @fig:fftp-overlap cho thấy nó với ba khối.
+Đầu ra của hai khối kề nhau chồng lên nhau ở $M$ chỗ, và ở đó ta cộng chúng lại. Đây là **phương pháp cộng chồng**, và @fig:fftp-overlap cho thấy nó với ba khối.
 
-::: algorithm alg:fftp-overlap-add (Phương pháp chồng và cộng)
+::: algorithm alg:fftp-overlap-add (Phương pháp cộng chồng)
 Đầu vào: một tín hiệu $x$ có $x[n] = 0$ với $n < 0$, một bộ lọc $h[0], \dots, h[M]$, một độ dài $L > M$.
 
 1. $B \leftarrow L - M$, và $H \leftarrow$ biến đổi của $h$ được nối thêm các số không đến độ dài $L$

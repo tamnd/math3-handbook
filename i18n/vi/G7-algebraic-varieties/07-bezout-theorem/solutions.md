@@ -199,7 +199,7 @@ Vậy $\delta = 28$. Lời giải này không chứng minh phát biểu về cá
 :::
 
 ::: solution exr:bzt-cayley-bacharach
-Vì $\Gamma$ hữu hạn, $F$ và $G$ không có nhân tử chung. Theo @thm:bzt-bezout cả $de$ số giao đều là $1$. Vậy $(F, G)_p$ là iđêan cực đại của $\mathcal{O}_p$ với $p \in \Gamma$, và theo @thm:bzt-noether một dạng nằm trong $(F, G)$ khi và chỉ khi nó triệt tiêu trên $\Gamma$.
+Vì $\Gamma$ hữu hạn, $F$ và $G$ không có nhân tử chung. Theo @thm:bzt-bezout cả $de$ số giao đều là $1$. Vậy $(F, G)_p$ là iđêan tối đại của $\mathcal{O}_p$ với $p \in \Gamma$, và theo @thm:bzt-noether một dạng nằm trong $(F, G)$ khi và chỉ khi nó triệt tiêu trên $\Gamma$.
 
 *Phần 1.* Giả sử $H$ có bậc $s$, triệt tiêu trên $\Gamma \setminus \{ p \}$, và $H(p) \ne 0$. Cho $\ell_1, \ell_2$ là các dạng tuyến tính độc lập triệt tiêu tại $p$. Khi đó $\ell_iH$ triệt tiêu trên $\Gamma$, vậy $\ell_iH = A_iF + B_iG$ với $\deg A_i = s + 1 - d = e - 2$ hoặc $A_i = 0$. Từ
 $$ (\ell_2A_1 - \ell_1A_2)F = (\ell_1B_2 - \ell_2B_1)G $$

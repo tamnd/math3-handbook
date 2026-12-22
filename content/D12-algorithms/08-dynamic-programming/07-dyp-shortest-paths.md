@@ -24,6 +24,9 @@ Let $G$ be a directed graph with arc weights and no cycle of negative weight. If
 Write $P$ as $P_1 P_2 P_3$, with $P_2$ the part from $u$ to $v$. If a path $Q$ from $u$ to $v$ had a smaller weight than $P_2$, then the walk $P_1 Q P_3$ would have a smaller weight than $P$. A walk from $s$ to $t$ that repeats a vertex contains a cycle, and removing the cycle does not increase the weight, since no cycle is negative. Repeat until the walk is a path. This gives a path from $s$ to $t$ lighter than $P$, which is false.
 :::
 
+::: lean prop:dyp-optimality
+:::
+
 The principle fails for the longest simple path, a path with no repeated vertex and the largest number of arcs. A longest simple path from $s$ to $t$ may contain a part from $u$ to $v$ that is not the longest from $u$ to $v$. Also, two longest parts need not join to a simple path, since they can share a vertex (@exr:dyp-longest-path). The subproblems are no longer independent: the best route from $u$ to $v$ depends on the vertices that the rest of the path has used. To remember those vertices, the state must hold a set, as in @thm:dyp-held-karp, and the table becomes exponential. In an acyclic graph no path can repeat a vertex, the principle holds again, and the longest path takes $O(n + m)$ steps.
 
 ::: check chk:dyp-shortest-paths

@@ -52,7 +52,7 @@ $$ \sum_{p \in \mathbb{P}^2} i_p(F, G) = de . $$
 $$ \varphi_m : A_m \to B , \qquad H \mapsto H(x, y, 1) . $$
 Nó là đơn ánh. Thật vậy, nếu $H(x, y, 1) = af + bg$ thì nhân với một lũy thừa cao của $z$ cho $z^rH = PF + QG$ với $P, Q \in S$. Theo phần 2 của @lem:bzt-graded, dùng $r$ lần, $H \in (F, G)$. Vậy ảnh $B_m$ của $\varphi_m$ có số chiều $de$. Vì $H$ và $zH$ có cùng một ảnh, $B_m \subseteq B_{m + 1}$, và do đó mọi $B_m$ bằng nhau. Mọi đa thức đều là $H(x, y, 1)$ với một dạng $H$ có bậc cao. Vậy $B = B_m$ và $\dim_k B = de$.
 
-*Các vành địa phương.* Vì $\dim_k B$ hữu hạn, $B$ là một vành Artin (@prop:nart-finite-algebra), và nó là tích của các địa phương hóa của nó tại các iđêan cực đại (@thm:nart-structure). Các iđêan cực đại của $B$ ứng với các điểm $p \in V(f, g)$ (@thm:avar-dictionary). Phép địa phương hóa giao hoán với phép lấy thương, vậy
+*Các vành địa phương.* Vì $\dim_k B$ hữu hạn, $B$ là một vành Artin (@prop:nart-finite-algebra), và nó là tích của các địa phương hóa của nó tại các iđêan tối đại (@thm:nart-structure). Các iđêan tối đại của $B$ ứng với các điểm $p \in V(f, g)$ (@thm:avar-dictionary). Phép địa phương hóa giao hoán với phép lấy thương, vậy
 $$ k[x, y]/(f, g) \;\cong\; \prod_{p \in V(f, g)} \mathcal{O}_p/(f, g)\mathcal{O}_p . $$ {#eq:bzt-product}
 Số chiều ở vế trái là $de$. Ở vế phải nó là tổng của các số $i_p(F, G)$. Tại mọi điểm khác số này là $0$.
 :::
@@ -84,7 +84,7 @@ $$ R(x, 1) = \alpha^e \det \mu . $$
 
 Theo dạng chuẩn Smith (A4, @thm:snf-smith) có các cơ sở của $M$ mà trong đó $\mu$ có dạng đường chéo, với các phần tử $u_ix^{n_i}$ và các $u_i$ khả nghịch. Không phần tử nào bằng $0$, vì $\det \mu \ne 0$. Vậy cấp của $R(x, 1)$ tại $0$ là $\sum n_i$. Đây cũng là số chiều của $M/gM$, một tổng của các không gian $\Lambda/(x^{n_i})$.
 
-Vành $M/gM = \Lambda[y]/(f, g)$ có số chiều hữu hạn, và một lũy thừa nào đó của $x$ bằng $0$ trong nó. Vậy các iđêan cực đại của nó ứng với các điểm chung $p$ của $f$ và $g$ trên đường thẳng $x = 0$, và địa phương hóa của nó ở đó là $\mathcal{O}_p/(f, g)$. Theo @thm:nart-structure số chiều của nó là tổng của các số $i_p(f, g)$ trên đường thẳng này.
+Vành $M/gM = \Lambda[y]/(f, g)$ có số chiều hữu hạn, và một lũy thừa nào đó của $x$ bằng $0$ trong nó. Vậy các iđêan tối đại của nó ứng với các điểm chung $p$ của $f$ và $g$ trên đường thẳng $x = 0$, và địa phương hóa của nó ở đó là $\mathcal{O}_p/(f, g)$. Theo @thm:nart-structure số chiều của nó là tổng của các số $i_p(f, g)$ trên đường thẳng này.
 :::
 
 Các cấp của các không điểm của một dạng bậc $de$ có tổng bằng $de$. Điều này chứng minh @thm:bzt-bezout lần thứ hai.

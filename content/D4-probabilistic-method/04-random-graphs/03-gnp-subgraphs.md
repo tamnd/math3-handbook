@@ -13,6 +13,9 @@ Let $H$ be a graph with $v_H \ge 1$. Its *density* is $d(H) = e_H / v_H$, and it
 $$ m(H) = \max \Big\{ \frac{e_{H'}}{v_{H'}} : H' \subseteq H, \ v_{H'} \ge 1 \Big\} . $$ {#eq:gnp-max-density}
 :::
 
+::: lean def:gnp-max-density
+:::
+
 So $m(H) \ge d(H)$, and $m(H)$ is the largest $e_H(S)/\lvert S \rvert$ over nonempty vertex sets $S$, with $e_H(S)$ the number of edges inside $S$.
 
 ::: definition def:gnp-balanced (Balanced and strictly balanced graphs)
@@ -20,6 +23,9 @@ Let $H$ be a graph with at least one edge.
 
 1. $H$ is a **balanced graph** if $m(H) = d(H)$, that is, no subgraph is denser than $H$.
 2. $H$ is a **strictly balanced graph** if $d(H') < d(H)$ for every subgraph $H' \ne H$ with $v_{H'} \ge 1$.
+:::
+
+::: lean def:gnp-balanced
 :::
 
 ::: example ex:gnp-balanced-families (Trees, cycles and complete graphs)

@@ -59,6 +59,9 @@ Let $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ be distinct, and let $z \in \hat{\mathb
 2. Three distinct points lie on exactly one circle in $\hat{\mathbb{C}}$, and $S$ maps this circle $C$ onto a circle through $0$, $1$ and $\infty$ (@thm:conf-circles). That circle is $\mathbb{R} \cup \{\infty\}$. Since $S$ is a bijection, $z \in C$ exactly when $S(z) \in \mathbb{R} \cup \{\infty\}$.
 :::
 
+::: lean thm:conf-cross-ratio
+:::
+
 ## Symmetric points
 
 Reflection in the real axis sends $z$ to $\bar z$, and it fixes the real axis. The cross-ratio carries this reflection to every circle in $\hat{\mathbb{C}}$.
@@ -83,6 +86,9 @@ Let $T$ be a Möbius map, and let $z$ and $z^*$ be symmetric with respect to a c
 
 ::: proof
 The circle $T(C)$ passes through $T z_1, T z_2, T z_3$. By @thm:conf-cross-ratio, $(T z^*, T z_1, T z_2, T z_3) = (z^*, z_1, z_2, z_3)$, which is the conjugate of $(z, z_1, z_2, z_3) = (T z, T z_1, T z_2, T z_3)$.
+:::
+
+::: lean thm:conf-symmetry
 :::
 
 Symmetric points have a picture that does not use the cross-ratio. Two points $z \ne z^*$ off $C$ are symmetric with respect to $C$ exactly when every circle through $z$ and $z^*$ meets $C$ at right angles (@exr:conf-symmetry-orthogonal). @fig:conf-symmetric shows such circles for the unit circle.

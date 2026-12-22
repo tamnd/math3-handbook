@@ -7404,10 +7404,10 @@
 - id: order-at-point-curve
   term:
     en: order at a point
-    vi: bậc tại một điểm
+    vi: cấp tại một điểm
   forms:
     en: [orders at points]
-    vi: [các bậc tại một điểm]
+    vi: [cấp tại các điểm]
   home: G7/08-divisors-riemann-roch/02-cdiv-curves
   prerequisites: [smooth-projective-curve, discrete-valuation, uniformizer]
   mathlib: IsDiscreteValuationRing.addVal
@@ -7747,6 +7747,96 @@
   home: G7/07-bezout-theorem/07-bzt-degree
   prerequisites: [hilbert-polynomial-variety]
   mathlib: none
+- id: blow-up-at-point
+  term:
+    en: blow-up of a point
+    vi: phép nổ tại một điểm
+  forms:
+    en: [blow-up, blow-ups, blow-up of the plane]
+    vi: [phép nổ, các phép nổ, phép nổ mặt phẳng]
+  home: G7/09-blowing-up/02-blw-point
+  prerequisites: [linear-projection-from-center, quasi-projective-variety]
+  mathlib: none
+- id: exceptional-curve
+  term:
+    en: exceptional curve
+    vi: đường cong ngoại lệ
+  forms:
+    en: [exceptional curves]
+    vi: [các đường cong ngoại lệ]
+  home: G7/09-blowing-up/02-blw-point
+  prerequisites: [blow-up-at-point]
+  mathlib: none
+- id: total-transform
+  term:
+    en: total transform
+    vi: biến đổi toàn phần
+  forms:
+    en: [total transforms]
+    vi: [các biến đổi toàn phần]
+  home: G7/09-blowing-up/03-blw-strict
+  prerequisites: [blow-up-at-point]
+  mathlib: none
+- id: strict-transform
+  term:
+    en: strict transform
+    vi: biến đổi ngặt
+  forms:
+    en: [strict transforms]
+    vi: [các biến đổi ngặt]
+  home: G7/09-blowing-up/03-blw-strict
+  prerequisites: [blow-up-at-point]
+  mathlib: none
+- id: tangent-cone-variety
+  term:
+    en: tangent cone to a variety
+    vi: nón tiếp xúc của đa tạp
+  forms:
+    en: [tangent cones to a variety]
+    vi: [các nón tiếp xúc của đa tạp]
+  home: G7/09-blowing-up/03-blw-strict
+  prerequisites: [zariski-tangent-space, tangent-lines-at-singular-point]
+  mathlib: none
+- id: resolution-of-curve
+  term:
+    en: resolution of singularities of a curve
+    vi: giải kỳ dị của đường cong
+  forms:
+    en: [resolutions of singularities of curves]
+    vi: [phép giải kỳ dị của đường cong]
+  home: G7/09-blowing-up/04-blw-resolution
+  prerequisites: [strict-transform, smooth-point-variety]
+  mathlib: none
+- id: infinitely-near-point
+  term:
+    en: infinitely near point
+    vi: điểm vô cùng gần
+  forms:
+    en: [infinitely near points]
+    vi: [các điểm vô cùng gần]
+  home: G7/09-blowing-up/05-blw-noether
+  prerequisites: [exceptional-curve, multiplicity-of-curve-point]
+  mathlib: none
+- id: geometric-genus-plane-curve
+  term:
+    en: geometric genus of a plane curve
+    vi: giống hình học của đường cong phẳng
+  forms:
+    en: [geometric genus]
+    vi: [giống hình học]
+  home: G7/09-blowing-up/06-blw-genus
+  prerequisites: [resolution-of-curve, infinitely-near-point]
+  mathlib: none
+- id: divisor-class-on-surface
+  term:
+    en: class on a blown-up plane
+    vi: lớp trên mặt phẳng được nổ
+  forms:
+    en: [self-intersection number, self-intersection numbers]
+    vi: [lớp của đường cong trên mặt phẳng được nổ, số tự giao, các số tự giao]
+  home: G7/09-blowing-up/08-blw-classes
+  prerequisites: [exceptional-curve, strict-transform]
+  mathlib: none
 - id: cubic-surface
   term:
     en: cubic surface
@@ -7770,10 +7860,10 @@
 - id: tritangent-plane
   term:
     en: tritangent plane
-    vi: mặt phẳng tiếp xúc ba điểm
+    vi: mặt phẳng tiếp xúc tại ba điểm
   forms:
     en: [tritangent planes]
-    vi: [các mặt phẳng tiếp xúc ba điểm]
+    vi: [các mặt phẳng tiếp xúc tại ba điểm]
   home: G7/11-cubic-surfaces/03-cubs-planes
   prerequisites: [cubic-surface]
   mathlib: none
@@ -7781,6 +7871,9 @@
   term:
     en: twenty-seven lines on a cubic surface
     vi: hai mươi bảy đường thẳng trên một mặt bậc ba
+  forms:
+    en: [27 lines on a cubic surface]
+    vi: [27 đường thẳng trên một mặt bậc ba]
   home: G7/11-cubic-surfaces/04-cubs-theorem
   prerequisites: [cubic-surface, fano-variety-of-lines, tritangent-plane]
   mathlib: none
@@ -7788,6 +7881,8 @@
   term:
     en: points in general position for cubics
     vi: các điểm ở vị trí tổng quát đối với đường bậc ba
+  forms:
+    vi: [sáu điểm ở vị trí tổng quát đối với đường bậc ba]
   home: G7/11-cubic-surfaces/06-cubs-six-points
   prerequisites: [projective-space-over-field, linear-system-of-curves]
   mathlib: none
@@ -7805,6 +7900,9 @@
   term:
     en: Clebsch diagonal surface
     vi: mặt chéo Clebsch
+  forms:
+    en: [Clebsch surface]
+    vi: [mặt Clebsch]
   home: G7/11-cubic-surfaces/08-cubs-real
   prerequisites: [twenty-seven-lines]
   mathlib: none

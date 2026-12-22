@@ -1,7 +1,7 @@
 ---
 title: Lôgarit
 source: content/N5-complex-analysis/02-complex-power-series/06-cps-logarithm.md
-source_hash: "b8c09a21"
+source_hash: "00c7a793"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Không có hàm liên tục $L$ nào trên đường tròn đơn vị $|z| = 1$ 
 Giả sử $L$ là một hàm như vậy. Với $t$ thực, các số $L(e^{it})$ và $it$ đều là lôgarit của $e^{it}$. Theo @thm:cps-exp-periodic,
 $$ L(e^{it}) = it + 2\pi i \, k(t) $$
 với một số nguyên $k(t)$. Hàm $k(t) = (L(e^{it}) - it)/(2\pi i)$ liên tục trên khoảng $[0, 2\pi]$ và nhận giá trị nguyên, nên nó là hằng theo @prop:mcon-constant. Nhưng $e^{i \cdot 0} = e^{2\pi i}$, nên $L(e^{i \cdot 0}) = L(e^{2\pi i})$, tức là $2\pi i \, k(0) = 2\pi i + 2\pi i \, k(2\pi)$. Điều này cho $k(0) = 1 + k(2\pi)$, một mâu thuẫn.
+:::
+
+::: lean prop:cps-no-global-log
 :::
 
 Chương 3 chứng tỏ rằng một nhánh tồn tại trên mỗi miền không có lỗ hổng và không chứa $0$.
