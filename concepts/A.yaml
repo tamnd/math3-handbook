@@ -6631,6 +6631,71 @@
     en: Coxeter number of a root system
   home: A9/08-weyl-group/08-wgrp-orders
   prerequisites: [simple-reflection, irreducible-root-system]
+# A9 Lie Algebras, Chapter 9: Dynkin diagrams and the classification.
+- id: cartan-matrix
+  term:
+    en: Cartan matrix
+  forms:
+    en: [Cartan matrices, Cartan matrix of a root system]
+  home: A9/09-dynkin-classification/02-dynk-cartan-matrix
+  prerequisites: [root-system-base, simple-root]
+  mathlib: RootPairing.Base.cartanMatrix
+- id: coxeter-graph
+  term:
+    en: Coxeter graph
+  forms:
+    en: [Coxeter graphs]
+  home: A9/09-dynkin-classification/03-dynk-diagrams
+  prerequisites: [cartan-matrix]
+- id: dynkin-diagram
+  term:
+    en: Dynkin diagram
+  forms:
+    en: [Dynkin diagrams]
+  home: A9/09-dynkin-classification/03-dynk-diagrams
+  prerequisites: [cartan-matrix, coxeter-graph]
+- id: admissible-set
+  term:
+    en: admissible set
+  forms:
+    en: [admissible sets, admissible sets of vectors]
+  home: A9/09-dynkin-classification/04-dynk-admissible
+  prerequisites: [coxeter-graph, inner-product]
+- id: highest-root
+  term:
+    en: highest root
+  forms:
+    en: [highest roots]
+  home: A9/09-dynkin-classification/06-dynk-construction
+  prerequisites: [irreducible-root-system, root-height]
+- id: serre-relations
+  term:
+    en: Serre relations
+  forms:
+    en: [Serre relation]
+  home: A9/09-dynkin-classification/07-dynk-isomorphism
+  prerequisites: [cartan-matrix, lie-algebra-over-field]
+- id: serre-theorem-lie
+  term:
+    en: Serre's theorem on generators and relations
+  forms:
+    en: [Serre's theorem on semisimple Lie algebras]
+  home: A9/09-dynkin-classification/07-dynk-isomorphism
+  prerequisites: [serre-relations, semisimple-lie-algebra]
+- id: exceptional-lie-algebra
+  term:
+    en: exceptional Lie algebra
+  forms:
+    en: [exceptional Lie algebras]
+  home: A9/09-dynkin-classification/08-dynk-classification
+  prerequisites: [simple-lie-algebra, dynkin-diagram]
+- id: classification-simple-lie
+  term:
+    en: classification of simple Lie algebras
+  forms:
+    en: [classification of the simple Lie algebras]
+  home: A9/09-dynkin-classification/08-dynk-classification
+  prerequisites: [simple-lie-algebra, dynkin-diagram, serre-theorem-lie]
 # A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
 - id: universal-enveloping-algebra
   term:

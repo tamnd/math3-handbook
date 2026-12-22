@@ -146,7 +146,7 @@ The table gives the coefficients $k_1, \dots, k_n$ in the numbering of @fig:dynk
 To check a row it is enough to see that the vector is the sum with these coefficients and that its products with all simple roots are $\geq 0$. In $E_8$ the highest root is $\delta$ itself. It is orthogonal to all simple roots except $\alpha_8$, and this explains why its orthogonal roots form $E_7$.
 
 ::: figure fig:dynk-g2-in-a2 {fig=a9-dynk-g2-in-a2 width=0.58}
-$G_2$ as two hexagons. The long roots, in ink, form a root system $A_2$ with the simple roots $\alpha_2$ and $3\alpha_1 + \alpha_2$. The short roots, in color, are one third of the sums of two neighbors in the outer hexagon. The highest root is $3\alpha_1 + 2\alpha_2$.
+$G_2$ as two hexagons. The long roots, in ink, form a root system $A_2$ with the simple roots $\alpha_2$ and $3\alpha_1 + \alpha_2$. The short roots, in color, are one third of the sums of two neighbors in the outer hexagon. So $2\alpha_1 + \alpha_2$ is the center of the colored triangle. The highest root is $3\alpha_1 + 2\alpha_2$.
 :::
 
 The long roots give a second way to build $G_2$ (@fig:dynk-g2-in-a2). Take the hexagon $A_2$ and add a smaller hexagon. Its corners are the centers of the six triangles that $0$ forms with two neighboring roots. In the same way $F_4$ contains $D_4$ as its long roots, and @exr:dynk-f4 starts from there.

@@ -8974,6 +8974,51 @@ symbols:
     meaning: the constraint force m x'' - F along a motion
     concept: constraint-force
     volume: C8
+  # A9 Lie Algebras, Chapter 9
+  - latex: 'T_{p,q,r}'
+    meaning: the tree of three chains with p, q and r vertices that share one end vertex
+    concept: dynkin-diagram
+    volume: A9
+  - latex: 'E_6'
+    meaning: the root system of rank 6 with 72 roots, and its diagram
+    concept: dynkin-diagram
+    volume: A9
+  - latex: 'E_7'
+    meaning: the root system of rank 7 with 126 roots, and its diagram
+    concept: dynkin-diagram
+    volume: A9
+  - latex: 'E_8'
+    meaning: the root system of rank 8 with 240 roots, and its diagram
+    concept: dynkin-diagram
+    volume: A9
+  - latex: 'F_4'
+    meaning: the root system of rank 4 with 48 roots, and its diagram
+    concept: dynkin-diagram
+    volume: A9
+  - latex: 'L(C)'
+    meaning: the Lie algebra with the generators e_i, f_i, h_i and the Serre relations of the Cartan matrix C
+    concept: serre-relations
+    volume: A9
+  - latex: '\mathfrak{e}_6'
+    meaning: the exceptional Lie algebra of type E_6, of dimension 78
+    concept: exceptional-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{e}_7'
+    meaning: the exceptional Lie algebra of type E_7, of dimension 133
+    concept: exceptional-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{e}_8'
+    meaning: the exceptional Lie algebra of type E_8, of dimension 248
+    concept: exceptional-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{f}_4'
+    meaning: the exceptional Lie algebra of type F_4, of dimension 52
+    concept: exceptional-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{g}_2'
+    meaning: the exceptional Lie algebra of type G_2, of dimension 14
+    concept: exceptional-lie-algebra
+    volume: A9
   # A9 Lie Algebras, Chapter 10
   - latex: '\iota'
     meaning: the map from a Lie algebra to its universal enveloping algebra
