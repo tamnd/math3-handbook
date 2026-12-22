@@ -83,7 +83,7 @@ So $W$ is equal almost everywhere to a harmonic function $w$ on $U \times \mathb
 *Step 4.* By @eq:psv-weak-eigen, $D(\varphi_j, \varphi_k) = \lambda_j \langle \varphi_j, \varphi_k \rangle$. So the functions $e_k = \lambda_k^{-1/2} \varphi_k$ are orthonormal in $V(U)$. If $D(u, \varphi_k) = 0$ for all $k$, then $\langle u, \varphi_k \rangle = 0$ for all $k$ and $u = 0$. So they are complete in $V(U)$. For $u \in V(U)$ we have $D(u, e_k) = \sqrt{\lambda_k} \, c_k$, and Parseval's identity (@thm:hilb-parseval) gives $D(u, u) = \sum \lambda_k c_k^2$ with convergence in $V(U)$. Conversely, let $\sum \lambda_k c_k^2 < \infty$. Then the partial sums of $\sum c_k \varphi_k$ form a Cauchy sequence in $V(U)$. The limit there is also the limit in $L^2(U)$, so it is $u$.
 :::
 
-From now on $\varphi_k$ is the smooth function of part 2. We do not claim that $\varphi_k$ is continuous up to $\partial U$. For a set with a corner that points inward, as in @fig:psv-general, it is still continuous there, but its gradient is not bounded. For wild boundaries single points can fail.
+From now on $\varphi_k$ is the smooth function of part 2. We do not claim that $\varphi_k$ is continuous up to $\partial U$. For a set with a corner that points inward, as in @fig:psv-general, one can show that it is, but its gradient is not bounded there. If a disc loses its center, the $\varphi_k$ do not change, and at this new boundary point $\varphi_1$ does not tend to $0$.
 
 ## The first eigenvalue
 
@@ -109,7 +109,7 @@ The first eigenfunction of the L-shaped region, the square $(0, 2)^2$ without it
 
 ::: check chk:psv-general
 1. The constant $1$ is in $L^2(U)$. Is it in $V(U)$?
-2. Which of the three conditions of @thm:lsp-kolmogorov-riesz fails for $U = \mathbb{R}^n$?
+2. Which of the three conditions in Step 2 still holds for $\{ v \in C_c^\infty(\mathbb{R}^n) : D(v, v) \le 1 \}$?
 3. Let $U$ be the union of two disjoint discs of radius $1$. What are $\lambda_1$ and $\lambda_2$?
 4. Which property of $e^{\sqrt\lambda s} u$ makes $U \times \mathbb{R}$ more useful than $U$?
 :::
