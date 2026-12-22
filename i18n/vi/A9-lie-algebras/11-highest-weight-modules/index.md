@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương 2 đã tìm thấy một môđun bất khả quy của $\mathfrak{sl}_2$ cho mỗi số chiều, và các trọng của nó tạo thành một xích. Với một đại số lớn hơn, các trọng là các điểm trong một không gian có số chiều cao hơn. Hình @fig:hwm-opening cho thấy các trọng của hai môđun của $\mathfrak{sl}_3$.
+Chương 2 đã tìm thấy một môđun bất khả quy của $\mathfrak{sl}_2$ cho mỗi số chiều, và các trọng của nó tạo thành một xích. Với một đại số lớn hơn, các trọng là các điểm trong một không gian có số chiều cao hơn. @fig:hwm-opening cho thấy các trọng của hai môđun của $\mathfrak{sl}_3$.
 
 ::: figure fig:hwm-opening {fig=a9-hwm-opening width=0.95}
 Các trọng của $\mathbb{C}^3$ ở bên trái, và các trọng của đối ngẫu của nó ở bên phải, với $\mathfrak{sl}_3$. Mỗi tập là tập các đỉnh của một tam giác, và hai tam giác ngược nhau. Vòng tròn đánh dấu trọng mà tại đó vectơ bị $E_{12}$, $E_{23}$ và $E_{13}$ triệt tiêu.

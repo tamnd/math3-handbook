@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương 11 đã cho mỗi môđun bất khả quy hữu hạn chiều một tên gọi, trọng cao nhất của nó. Chương ấy không nói môđun lớn đến mức nào. Hình @fig:wchf-opening cho thấy các số chiều đối với $\mathfrak{sl}_3$.
+Chương 11 đã cho mỗi môđun bất khả quy hữu hạn chiều một tên gọi, trọng cao nhất của nó. Chương ấy không nói môđun lớn đến mức nào. @fig:wchf-opening cho thấy các số chiều đối với $\mathfrak{sl}_3$.
 
 ::: figure fig:wchf-opening {fig=a9-wchf-opening width=0.8}
 Số chiều của $\mathfrak{sl}_3$-môđun bất khả quy $L(a, b)$, viết tại trọng trội $a\omega_1 + b\omega_2$. Hình cho thấy mọi cặp với $a + b \leq 4$, và cả $(3, 3)$. Hai mũi tên là các trọng cơ bản.
