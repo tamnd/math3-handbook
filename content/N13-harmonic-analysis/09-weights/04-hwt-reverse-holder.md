@@ -76,7 +76,7 @@ Let $w \in A_p$. Then @eq:hwt-share for $Q \subset 2Q$ gives $w(2Q) \le 2^{np} [
 Let $Q = [c - r, c + r]$ and $w = e^x$. Then $w(Q) = e^c (e^r - e^{-r})$, and $\frac{w(2Q)}{w(Q)} = \frac{e^{2r} - e^{-2r}}{e^r - e^{-r}} = e^r + e^{-r}$. This has no bound for $r \to \infty$. So $e^x \, dx$ is not doubling, and $e^x$ is in no class $A_p$.
 :::
 
-Conversely, Fefferman and Muckenhoupt found weights that are in no $A_p$ but have a doubling measure [@feffermanmuckenhoupt1974].
+A doubling measure is not enough for $A_p$: Fefferman and Muckenhoupt found weights that are in no $A_p$ but have a doubling measure [@feffermanmuckenhoupt1974].
 
 Gradients of solutions of elliptic equations satisfy a similar inequality with larger cubes on the right, and Gehring's lemma gives a higher exponent (N11, Chapter 7).
 
