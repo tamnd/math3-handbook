@@ -11850,3 +11850,31 @@ symbols:
     meaning: 'the homotopy colimit of a sequence, the third object of the triangle of 1 - j'
     concept: homotopy-colimit-sequence
     volume: A10
+  # A10 Homological Algebra, Chapter 13
+  - latex: '\mathbf{R}\operatorname{Hom}_{.}(., .)'
+    meaning: 'the derived Hom of two complexes of modules'
+    concept: derived-hom
+    volume: A10
+  - latex: '. \otimes^{\mathbf{L}}_{.} .'
+    meaning: 'the derived tensor product of two complexes of modules'
+    concept: derived-tensor-product
+    volume: A10
+  - latex: 'P^\vee'
+    meaning: 'the dual complex of a perfect complex P, the derived Hom of P into the ring'
+    volume: A10
+  - latex: '\mathbf{R}\Gamma'
+    meaning: 'the total derived functor of the sections of sheaves'
+    concept: total-derived-functor
+    volume: A10
+  - latex: '\mathbf{R}f_\ast'
+    meaning: 'the total derived functor of the direct image of sheaves'
+    concept: total-derived-functor
+    volume: A10
+  - latex: '\operatorname{add} T'
+    meaning: 'the direct summands of the finite direct sums of copies of a module T'
+    concept: tilting-module
+    volume: A10
+  - latex: 'H^0(\mathcal{C})'
+    meaning: 'the homotopy category of a dg category C'
+    concept: dg-enhancement
+    volume: A10
