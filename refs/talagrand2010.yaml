@@ -1,0 +1,11 @@
+key: talagrand2010
+type: inproceedings
+authors: [Michel Talagrand]
+title: Are many small sets explicitly small?
+venue: Proceedings of the Forty-Second ACM Symposium on Theory of Computing (STOC)
+publisher: Association for Computing Machinery
+pages: 13-36
+year: 2010
+doi: 10.1145/1806689.1806693
+open: false
+note: Asks a series of questions on covers, among them the fractional form of the conjecture of Kahn and Kalai, and conjectures that the fractional and the integral expectation thresholds agree up to a constant factor.

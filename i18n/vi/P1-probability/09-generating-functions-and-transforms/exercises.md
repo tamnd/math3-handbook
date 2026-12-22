@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/09-generating-functions-and-transforms/exercises.md
-source_hash: "6ebe078f"
+source_hash: "e0e59479"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Bài tập này dùng gói `examples/P1/branching` của @alg:branching.
 
 ::: exercise exr:gf-lean-mgf-normal {level=2 lean=true}
 Trong Mathlib, `ProbabilityTheory.mgf X P t` là hàm sinh mômen $\mathbb{E}[e^{tX}]$ dưới độ đo `P`, và `HasLaw X (gaussianReal μ v) P` nói rằng $X$ có phân phối $\mathcal{N}(\mu, v)$. Hãy phát biểu @prop:mgf-normal trong Lean, và chứng minh nó bằng định lý `ProbabilityTheory.mgf_gaussianReal`. Phương sai $v$ thuộc kiểu nào?
+:::
+
+::: lean exr:gf-lean-mgf-normal
 :::
 
 ::: exercise exr:gf-binary-branching {level=2}

@@ -6144,20 +6144,20 @@
 - id: ramification-index
   term:
     en: ramification index
-    vi: chỉ số rẽ nhánh
+    vi: chỉ số phân nhánh
   forms:
     en: [ramification indices, multiplicity of a holomorphic map]
-    vi: [các chỉ số rẽ nhánh, bội của ánh xạ chỉnh hình]
+    vi: [các chỉ số phân nhánh, bội của ánh xạ chỉnh hình]
   home: G6/02-branched-coverings/02-brc-degree
   prerequisites: [holomorphic-function]
   mathlib: none
 - id: ramification-point
   term:
     en: ramification point
-    vi: điểm rẽ nhánh
+    vi: điểm phân nhánh
   forms:
     en: [ramification points, branch point, branch points]
-    vi: [các điểm rẽ nhánh, điểm nhánh, các điểm nhánh]
+    vi: [các điểm phân nhánh, điểm rẽ nhánh, các điểm rẽ nhánh]
   home: G6/02-branched-coverings/02-brc-degree
   prerequisites: [ramification-index]
   mathlib: none
@@ -6204,10 +6204,10 @@
 - id: hyperelliptic-riemann-surface
   term:
     en: hyperelliptic Riemann surface
-    vi: mặt Riemann siêu elliptic
+    vi: mặt Riemann siêu eliptic
   forms:
     en: [hyperelliptic Riemann surfaces, hyperelliptic curve, hyperelliptic curves, hyperelliptic]
-    vi: [các mặt Riemann siêu elliptic, đường cong siêu elliptic]
+    vi: [các mặt Riemann siêu eliptic, đường cong siêu eliptic]
   home: G6/02-branched-coverings/04-brc-riemann-hurwitz
   prerequisites: [degree-holomorphic-map]
   mathlib: none
@@ -6300,4 +6300,214 @@
     vi: []
   home: G6/03-forms-on-surfaces/06-sdf-residues
   prerequisites: [residue-of-differential, residue-theorem, stokes-theorem-manifolds]
+  mathlib: none
+- id: harmonic-differential
+  term:
+    en: harmonic differential
+    vi: vi phân điều hòa
+  forms:
+    en: [harmonic differentials]
+    vi: [các vi phân điều hòa]
+  home: G6/04-hodge-decomposition/02-hodg-harmonic
+  prerequisites: [riemann-surface, harmonic-function, hodge-star, closed-form]
+  mathlib: none
+- id: square-integrable-form
+  term:
+    en: square integrable 1-form
+    vi: 1-dạng bình phương khả tích
+  forms:
+    en: [square integrable 1-forms]
+    vi: [các 1-dạng bình phương khả tích]
+  home: G6/04-hodge-decomposition/03-hodg-l2
+  prerequisites: [riemann-surface, completion, inner-product-space, hodge-star]
+  mathlib: none
+- id: weyl-lemma
+  term:
+    en: Weyl's lemma
+    vi: bổ đề Weyl
+  forms:
+    en: []
+    vi: []
+  home: G6/04-hodge-decomposition/04-hodg-weyl
+  prerequisites: [harmonic-differential, square-integrable-form]
+  mathlib: none
+- id: hodge-decomposition-surface
+  term:
+    en: Hodge decomposition on a compact surface
+    vi: phân tích Hodge trên mặt compact
+  forms:
+    en: []
+    vi: []
+  home: G6/04-hodge-decomposition/05-hodg-decomposition
+  prerequisites: [harmonic-differential, square-integrable-form, weyl-lemma]
+  mathlib: none
+- id: differential-second-kind
+  term:
+    en: differential of the second kind
+    vi: vi phân loại hai
+  forms:
+    en: [differentials of the second kind]
+    vi: [các vi phân loại hai]
+  home: G6/04-hodge-decomposition/06-hodg-singularities
+  prerequisites: [meromorphic-differential, residue-of-differential]
+  mathlib: none
+- id: differential-third-kind
+  term:
+    en: differential of the third kind
+    vi: vi phân loại ba
+  forms:
+    en: [differentials of the third kind]
+    vi: [các vi phân loại ba]
+  home: G6/04-hodge-decomposition/06-hodg-singularities
+  prerequisites: [meromorphic-differential, residue-of-differential]
+  mathlib: none
+- id: dirichlet-principle
+  term:
+    en: Dirichlet principle
+    vi: nguyên lý Dirichlet
+  forms:
+    en: [Dirichlet's principle]
+    vi: []
+  home: G6/04-hodge-decomposition/07-hodg-functions
+  prerequisites: [harmonic-function, dirichlet-problem]
+  mathlib: none
+- id: divisor-on-riemann-surface
+  term:
+    en: divisor on a Riemann surface
+    vi: ước trên mặt Riemann
+  forms:
+    en: [divisors on a Riemann surface]
+    vi: [các ước trên mặt Riemann]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [riemann-surface, meromorphic-function-surface]
+  mathlib: none
+- id: effective-divisor
+  term:
+    en: effective divisor
+    vi: ước hữu hiệu
+  forms:
+    en: [effective divisors]
+    vi: [các ước hữu hiệu]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [divisor-on-riemann-surface]
+  mathlib: none
+- id: degree-of-divisor
+  term:
+    en: degree of a divisor
+    vi: bậc của ước
+  forms:
+    en: [degrees of divisors]
+    vi: [bậc của các ước]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [divisor-on-riemann-surface]
+  mathlib: none
+- id: principal-divisor
+  term:
+    en: principal divisor
+    vi: ước chính
+  forms:
+    en: [principal divisors]
+    vi: [các ước chính]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [divisor-on-riemann-surface, degree-of-divisor]
+  mathlib: none
+- id: linear-equivalence-divisors
+  term:
+    en: linear equivalence of divisors
+    vi: tương đương tuyến tính của các ước
+  forms:
+    en: [linearly equivalent divisors]
+    vi: [các ước tương đương tuyến tính]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [principal-divisor, equivalence-relation]
+  mathlib: none
+- id: divisor-class-group
+  term:
+    en: divisor class group
+    vi: nhóm lớp ước
+  forms:
+    en: [divisor class groups, Picard group of a Riemann surface]
+    vi: [các nhóm lớp ước, nhóm Picard của mặt Riemann]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [linear-equivalence-divisors, quotient-group]
+  mathlib: none
+- id: canonical-divisor
+  term:
+    en: canonical divisor
+    vi: ước chính tắc
+  forms:
+    en: [canonical divisors]
+    vi: [các ước chính tắc]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [linear-equivalence-divisors, meromorphic-differential]
+  mathlib: none
+- id: riemann-roch-space
+  term:
+    en: Riemann-Roch space
+    vi: không gian Riemann-Roch
+  forms:
+    en: [Riemann-Roch spaces]
+    vi: [các không gian Riemann-Roch]
+  home: G6/05-divisors-line-bundles/03-divl-spaces
+  prerequisites: [effective-divisor, principal-divisor, vector-space, dimension]
+  mathlib: none
+- id: holomorphic-line-bundle
+  term:
+    en: holomorphic line bundle
+    vi: phân thớ đường chỉnh hình
+  forms:
+    en: [holomorphic line bundles]
+    vi: [các phân thớ đường chỉnh hình]
+  home: G6/05-divisors-line-bundles/04-divl-bundles
+  prerequisites: [riemann-surface, vector-bundle, cocycle-condition]
+  mathlib: none
+- id: line-bundle-of-divisor
+  term:
+    en: line bundle of a divisor
+    vi: phân thớ đường của ước
+  forms:
+    en: [line bundles of divisors]
+    vi: [các phân thớ đường của ước]
+  home: G6/05-divisors-line-bundles/04-divl-bundles
+  prerequisites: [holomorphic-line-bundle, divisor-on-riemann-surface, riemann-roch-space]
+  mathlib: none
+- id: canonical-bundle
+  term:
+    en: canonical bundle
+    vi: phân thớ chính tắc
+  forms:
+    en: [canonical bundles, canonical bundle of a Riemann surface]
+    vi: [các phân thớ chính tắc, phân thớ chính tắc của mặt Riemann]
+  home: G6/05-divisors-line-bundles/04-divl-bundles
+  prerequisites: [holomorphic-line-bundle, holomorphic-differential, canonical-divisor]
+  mathlib: none
+- id: degree-of-line-bundle
+  term:
+    en: degree of a line bundle
+    vi: bậc của phân thớ đường
+  forms:
+    en: [degrees of line bundles]
+    vi: [bậc của các phân thớ đường]
+  home: G6/05-divisors-line-bundles/05-divl-degree
+  prerequisites: [line-bundle-of-divisor, degree-of-divisor]
+  mathlib: none
+- id: linear-system-divisors
+  term:
+    en: linear system of divisors
+    vi: hệ tuyến tính các ước
+  forms:
+    en: [linear systems of divisors, complete linear system, complete linear systems]
+    vi: [các hệ tuyến tính các ước, hệ tuyến tính đầy đủ, các hệ tuyến tính đầy đủ]
+  home: G6/05-divisors-line-bundles/06-divl-linear-systems
+  prerequisites: [riemann-roch-space, linear-equivalence-divisors, projective-space]
+  mathlib: none
+- id: base-point-linear-system
+  term:
+    en: base point of a linear system
+    vi: điểm cơ sở của hệ tuyến tính
+  forms:
+    en: [base points of a linear system, base point of the linear system]
+    vi: [các điểm cơ sở của hệ tuyến tính]
+  home: G6/05-divisors-line-bundles/06-divl-linear-systems
+  prerequisites: [linear-system-divisors]
   mathlib: none

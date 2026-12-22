@@ -3082,6 +3082,88 @@
     vi: [tiêu chuẩn Foster, tiêu chuẩn độ trôi]
   home: P4/03-harmonic-drift/06-drift-foster
   prerequisites: [drift-of-function, positive-recurrent-state]
+- id: mixing-time
+  term:
+    en: mixing time
+    vi: thời gian trộn
+  forms:
+    en: [mixing times]
+    vi: [các thời gian trộn]
+  home: P4/04-mixing-first-look/02-mixt-distance
+  prerequisites: [total-variation-distance, stationary-distribution]
+- id: lazy-chain
+  term:
+    en: lazy chain
+    vi: xích lười
+  forms:
+    en: [lazy chains, lazy walk, lazy version]
+    vi: [các xích lười, bước đi lười]
+  home: P4/04-mixing-first-look/02-mixt-distance
+  prerequisites: [stationary-distribution]
+- id: strong-stationary-time
+  term:
+    en: strong stationary time
+    vi: thời điểm dừng mạnh
+  forms:
+    en: [strong stationary times]
+    vi: [các thời điểm dừng mạnh]
+  home: P4/04-mixing-first-look/04-mixt-sst
+  prerequisites: [stopping-time, filtration, stationary-distribution]
+- id: separation-distance
+  term:
+    en: separation distance
+    vi: khoảng cách tách
+  forms:
+    en: [separation distances]
+    vi: [các khoảng cách tách]
+  home: P4/04-mixing-first-look/04-mixt-sst
+  prerequisites: [stationary-distribution]
+- id: riffle-shuffle
+  term:
+    en: riffle shuffle
+    vi: tráo bài kiểu riffle
+  forms:
+    en: [riffle shuffles]
+    vi: [tráo kiểu riffle]
+  home: P4/04-mixing-first-look/05-mixt-riffle
+  prerequisites: [stationary-distribution]
+- id: spectral-gap-chain
+  term:
+    en: spectral gap
+    vi: khe phổ
+  forms:
+    en: [spectral gap of a chain, spectral gaps]
+    vi: [khe phổ của xích]
+  home: P4/04-mixing-first-look/06-mixt-spectral
+  prerequisites: [reversible-chain, spectral-decomposition]
+- id: relaxation-time
+  term:
+    en: relaxation time
+    vi: thời gian hồi phục
+  forms:
+    en: [relaxation times]
+    vi: [các thời gian hồi phục]
+  home: P4/04-mixing-first-look/06-mixt-spectral
+  prerequisites: [spectral-gap-chain]
+- id: chain-conductance
+  term:
+    en: conductance of a chain
+    vi: độ dẫn của xích
+  forms:
+    en: [bottleneck ratio]
+    vi: [tỉ số thắt cổ chai]
+  home: P4/04-mixing-first-look/07-mixt-conductance
+  prerequisites: [stationary-distribution]
+- id: cheeger-inequality-chain
+  term:
+    en: Cheeger inequality for chains
+    vi: bất đẳng thức Cheeger cho xích
+  forms:
+    en: [Cheeger's inequality for chains]
+    vi: [bất đẳng thức Cheeger đối với xích]
+  home: P4/04-mixing-first-look/07-mixt-conductance
+  prerequisites: [chain-conductance, spectral-gap-chain, rayleigh-quotient]
+
 # P4 Stochastic Processes, Chapter 5
 - id: point-process
   term:

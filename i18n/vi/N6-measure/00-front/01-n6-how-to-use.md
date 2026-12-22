@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N6-measure/00-front/01-n6-how-to-use.md
-source_hash: "5769d406"
+source_hash: "3ba07e35"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Mỗi chương có cùng các phần.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng đến.
 4. Các mục. Mỗi mục mở đầu bằng một hình vẽ hoặc một ví dụ giải sẵn trên một trường hợp nhỏ, như một tập hữu hạn, một khoảng hay một hàm bậc thang. Sau đó nó đưa ra định nghĩa, định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài hơn nửa trang bắt đầu bằng kế hoạch của nó trong vài bước được đánh số. Một định lý mà cuốn sách phát biểu không kèm chứng minh thì nói rõ điều đó, và nêu tên một nguồn. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
-5. Thuật toán. Mỗi chương đưa ra các thuật toán cùng chương trình viết bằng ngôn ngữ Go. Chẳng hạn σ-đại số sinh bởi một họ các tập con của một tập hữu hạn, diện tích của một tập phẳng bị kẹp giữa các hình vuông nhị phân, hàm cực đại của một dãy và số chiều của một tập tự đồng dạng. Các chương trình nằm trong thư mục `examples/N6` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng với các giá trị chính xác. Phần lớn các hình của cuốn sách được vẽ từ kết quả của những chương trình như vậy.
+5. Thuật toán. Mỗi chương đưa ra các thuật toán cùng chương trình viết bằng ngôn ngữ Go. Chẳng hạn σ-đại số sinh bởi một họ các tập con của một tập hữu hạn và diện tích của một tập phẳng bị kẹp giữa các hình vuông nhị phân. Các ví dụ khác là hàm cực đại của một dãy và số chiều của một tập tự đồng dạng. Các chương trình nằm trong thư mục `examples/N6` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng với các giá trị chính xác. Phần lớn các hình của cuốn sách được vẽ từ kết quả của những chương trình như vậy.
 6. Các khung có tên “Trong Lean”. Một số định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện của Lean có một phần lớn của lý thuyết độ đo, nên các khung này khá nhiều. Khung này cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1, Chương 12 dạy cách đọc chúng.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
@@ -67,7 +67,7 @@ Một không gian độ đo là $(X, \mathcal{A}, \mu)$: một tập $X$, một 
 
 ## Năm phần
 
-Phần I, Chương 1 đến 3, xây dựng các độ đo. Chương 1 chỉ ra chỗ tích phân Riemann hỏng và vì sao không có độ dài nào áp dụng được cho mọi tập con của đường thẳng: tập Vitali. Chương 2 thiết lập σ-đại số, độ đo và định lý π-λ, định lý chứng minh hai độ đo bằng nhau. Chương 3 xây dựng độ đo Lebesgue từ các phủ bằng khoảng và tiêu chuẩn Carathéodory, và theo cùng cách đó xây dựng độ đo của các hàm tăng. Phần II, Chương 4 đến 6, xây dựng tích phân: hàm đo được, tích phân Lebesgue theo một độ đo bất kỳ, và các định lý giới hạn của Beppo Levi, Fatou và Lebesgue. Phần III, Chương 7 đến 9, đưa ra ba cách tạo các đối tượng mới từ độ đo: tích của các độ đo và các định lý Fubini và Tonelli, các không gian $L^p$, và đạo hàm của một độ đo theo một độ đo khác. Phần IV, Chương 10 và 11, nói về độ đo trong $\mathbb{R}^n$. Chương 10 chứng minh định lý vi phân Lebesgue, cột mốc của cuốn sách, và Chương 11 chứng minh công thức đổi biến cho mọi hàm khả tích. Phần V, Chương 12 và 13, đặt độ đo lên các không gian khác: độ đo Radon trên một không gian compact địa phương, được xây dựng từ các phiếm hàm tuyến tính, và độ đo Hausdorff trên một không gian mêtric, độ đo này đo được các tập có số chiều bất kỳ.
+Phần I, Chương 1 đến 3, xây dựng các độ đo. Chương 1 chỉ ra chỗ tích phân Riemann hỏng và vì sao không có độ dài nào áp dụng được cho mọi tập con của đường thẳng: tập Vitali. Chương 2 thiết lập σ-đại số, độ đo và định lý π-λ, định lý chứng minh hai độ đo bằng nhau. Chương 3 xây dựng độ đo Lebesgue từ các phủ bằng khoảng và tiêu chuẩn Carathéodory, và theo cùng cách đó xây dựng độ đo của các hàm tăng. Phần II, Chương 4 đến 6, xây dựng tích phân: hàm đo được, tích phân Lebesgue theo một độ đo bất kỳ, và các định lý giới hạn của Beppo Levi, Fatou và Lebesgue. Phần III, Chương 7 đến 9, đưa ra ba cách tạo các đối tượng mới từ độ đo. Đó là tích của các độ đo cùng các định lý Fubini và Tonelli, các không gian $L^p$, và đạo hàm của một độ đo theo một độ đo khác. Phần IV, Chương 10 và 11, nói về độ đo trong $\mathbb{R}^n$. Chương 10 chứng minh định lý vi phân Lebesgue, cột mốc của cuốn sách, và Chương 11 chứng minh công thức đổi biến cho mọi hàm khả tích. Phần V, Chương 12 và 13, đặt độ đo lên các không gian khác: độ đo Radon trên một không gian compact địa phương, được xây dựng từ các phiếm hàm tuyến tính, và độ đo Hausdorff trên một không gian mêtric, độ đo này đo được các tập có số chiều bất kỳ.
 
 ## Các lộ trình đọc
 

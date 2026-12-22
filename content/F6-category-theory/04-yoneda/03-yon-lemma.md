@@ -18,6 +18,9 @@ is a bijection. Its inverse sends $x \in F(X)$ to the transformation $\alpha^x$ 
 $$ \theta(\alpha \circ \operatorname{Hom}(-, h)) = F(h)(\theta(\alpha)) , \qquad \theta(\beta \circ \alpha) = \beta_X(\theta(\alpha)) . $$
 :::
 
+::: lean thm:yon-lemma
+:::
+
 Here $\operatorname{Hom}(-, h) \colon \operatorname{Hom}(-, X') \Rightarrow \operatorname{Hom}(-, X)$ is the transformation $g \mapsto h \circ g$. It is natural, since $h \circ (g \circ f) = (h \circ g) \circ f$.
 
 ::: proof
@@ -66,6 +69,9 @@ Let $\mathcal{C}$ be a locally small category. Each natural transformation $\alp
 By @thm:yon-lemma, $\alpha = \alpha^h$ for exactly one $h \in \operatorname{Hom}(X, Y)$, namely $h = \alpha_X(1_X)$. For $f \colon Z \to X$, $\alpha^h_Z(f) = \operatorname{Hom}(f, Y)(h) = h \circ f$. So $\alpha^h = \operatorname{Hom}(-, h)$.
 :::
 
+::: lean cor:yon-hom
+:::
+
 ## The covariant form
 
 Every statement about $\mathcal{C}$ has a dual statement about $\mathcal{C}^{\mathrm{op}}$ (@thm:cat-duality). A functor $G \colon \mathcal{C} \to \mathsf{Set}$ is a presheaf on $\mathcal{C}^{\mathrm{op}}$, and $\operatorname{Hom}_{\mathcal{C}^{\mathrm{op}}}(-, A) = \operatorname{Hom}_{\mathcal{C}}(A, -)$. So the lemma has a second form.
@@ -76,6 +82,9 @@ Let $\mathcal{C}$ be a locally small category, let $G \colon \mathcal{C} \to \ma
 
 ::: proof
 Apply @thm:yon-lemma to the presheaf $G$ on $\mathcal{C}^{\mathrm{op}}$ and the object $A$. A morphism $f \colon A \to Y$ of $\mathcal{C}$ is a morphism $Y \to A$ of $\mathcal{C}^{\mathrm{op}}$, and $G$ sends it to $G(f)$.
+:::
+
+::: lean cor:yon-covariant
 :::
 
 The covariant form answers a question about operations. Let $U \colon \mathsf{Grp} \to \mathsf{Set}$ be the forgetful functor. A natural transformation $\tau \colon U \Rightarrow U$ is a map $\tau_G \colon G \to G$ for each group, with $\psi(\tau_G(g)) = \tau_{G'}(\psi(g))$ for each homomorphism $\psi$. The maps $g \mapsto g^n$ are such operations. Are there others? By @ex:yon-representable, $U \cong \operatorname{Hom}(\mathbb{Z}, -)$. So the operations match the elements of $U(\mathbb{Z}) = \mathbb{Z}$ by @cor:yon-covariant, and the operation for $n$ is $g \mapsto g^n$. Every operation of one variable on all groups that commutes with all homomorphisms is a power.

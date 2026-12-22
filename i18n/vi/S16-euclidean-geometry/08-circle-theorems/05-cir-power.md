@@ -1,7 +1,7 @@
 ---
 title: "Hai dây cung cắt nhau và phương tích của một điểm"
 source: content/S16-euclidean-geometry/08-circle-theorems/05-cir-power.md
-source_hash: "4e320c1f"
+source_hash: "60bb2c75"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Một mái vòm bằng đá bắc qua con đường là một phần của đư�
 Tích này cũng xuất hiện khi điểm nằm bên ngoài đường tròn.
 
 ::: proposition prop:cir-secants (Hai cát tuyến kẻ từ một điểm)
-Cho $P$ là một điểm nằm bên ngoài một đường tròn. Một đường thẳng qua $P$ cắt đường tròn tại $A$ và $B$, với $A$ nằm giữa $P$ và $B$, và một đường thẳng thứ hai qua $P$ cắt đường tròn tại $C$ và $D$, với $C$ nằm giữa $P$ và $D$. Khi đó
+Cho $P$ là một điểm nằm bên ngoài một đường tròn. Một đường thẳng qua $P$ cắt đường tròn tại $A$ và $B$, với $A$ nằm giữa $P$ và $B$. Một đường thẳng thứ hai qua $P$ cắt đường tròn tại $C$ và $D$, với $C$ nằm giữa $P$ và $D$. Khi đó
 $$PA \cdot PB = PC \cdot PD.$$
 :::
 
@@ -45,7 +45,7 @@ Hai tam giác $PAD$ và $PCB$ có chung góc tại $P$. Điểm $B$ nằm khác 
 Nếu đường thẳng thứ hai quay cho đến khi nó tiếp xúc với đường tròn thì $C$ và $D$ dồn về tiếp điểm $T$, và tích $PC \cdot PD$ trở thành $PT^2$. Định lý về góc tạo bởi tiếp tuyến và dây cung chứng minh trường hợp giới hạn này.
 
 ::: proposition prop:cir-tangent-secant (Một tiếp tuyến và một cát tuyến)
-Cho $P$ là một điểm nằm bên ngoài một đường tròn, tiếp tuyến kẻ từ $P$ tiếp xúc với đường tròn tại $T$, và một đường thẳng qua $P$ cắt đường tròn tại $A$ và $B$, với $A$ nằm giữa $P$ và $B$. Khi đó
+Cho $P$ là một điểm nằm bên ngoài một đường tròn, và tiếp tuyến kẻ từ $P$ tiếp xúc với đường tròn tại $T$. Cho một đường thẳng qua $P$ cắt đường tròn tại $A$ và $B$, với $A$ nằm giữa $P$ và $B$. Khi đó
 $$PT^2 = PA \cdot PB.$$
 :::
 

@@ -11,6 +11,9 @@ The **total variation distance** between two laws $\mu$ and $\nu$ on $S$ is
 $$ d_{TV}(\mu, \nu) = \max_{B \subseteq S} |\mu(B) - \nu(B)| . $$
 :::
 
+::: lean def:total-variation
+:::
+
 The distance is the largest difference between the probabilities that the two laws give to one event. It is between 0 and 1. It is 0 only when $\mu = \nu$, and it is 1 when the two laws live on disjoint sets. For $S$ infinite the maximum is a supremum, but the next proposition shows that it is attained.
 
 ::: proposition prop:markov-tv-formula (A formula for the distance)
@@ -33,6 +36,9 @@ The function `TV` of the Go package computes @eq:markov-tv. In the weather chain
 A **coupling** of two laws $\mu$ and $\nu$ on $S$ is a pair $(X, Y)$ of random variables on one probability space, with $X \sim \mu$ and $Y \sim \nu$.
 :::
 
+::: lean def:coupling
+:::
+
 Each pair of laws has a coupling: take $X$ and $Y$ independent. Other couplings make $X$ and $Y$ equal as often as possible.
 
 ::: lemma lem:coupling-inequality (Coupling inequality)
@@ -43,6 +49,9 @@ If $(X, Y)$ is a coupling of $\mu$ and $\nu$, then $d_{TV}(\mu, \nu) \le \mathbb
 For each event $B$,
 $$ \mu(B) - \nu(B) = \mathbb{P}(X \in B) - \mathbb{P}(Y \in B) \le \mathbb{P}(X \in B, Y \notin B) \le \mathbb{P}(X \ne Y) , $$
 because $\{X \in B\}$ is contained in the union of $\{X \in B, Y \notin B\}$ and $\{Y \in B\}$. Exchange $X$ and $Y$ for the other sign.
+:::
+
+::: lean lem:coupling-inequality
 :::
 
 To bound the distance between two laws, build two variables with these laws that are equal with high probability. For Markov chains the variables are two copies of the chain.
@@ -67,6 +76,9 @@ $$ \sum_j |\mathbb{P}(X_n = j) - \mathbb{P}(Y_n = j)| = \sum_j |\mathbb{P}(X_n =
 By @prop:markov-tv-formula, $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$. Now take $\nu = \pi$, so $\nu P^n = \pi$. For $tm \le n < (t + 1) m$,
 $$ d_{TV}(\mu P^n, \pi) \le (1 - \varepsilon)^t \le \frac{1}{1 - \varepsilon} \big((1 - \varepsilon)^{1/m}\big)^n , $$
 which is the claim with $C = \frac{1}{1 - \varepsilon}$ and $\alpha = (1 - \varepsilon)^{1/m}$. The constants $m$ and $\varepsilon$ of the lemma hold for each start of the pair chain, so $C$ and $\alpha$ do not depend on $\mu$. For $\mu$ the point mass at $i$, $|P^n(i, j) - \pi(j)| \le d_{TV}(\mu P^n, \pi) \to 0$.
+:::
+
+::: lean thm:markov-convergence
 :::
 
 The proof gives more than convergence: $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ for any two starts. @exr:markov-coupling-glue builds the coupling of the lemma behind this inequality. A chain that follows $Y$ until the time $T$ and $X$ after it is again a chain from $\nu$, and it differs from $X_n$ only when $T > n$.

@@ -20,6 +20,9 @@ $$ f(x) = \begin{cases} \dfrac{\lambda^\alpha}{\Gamma(\alpha)} \, x^{\alpha - 1}
 We write $X \sim \operatorname{Gamma}(\alpha, \lambda)$.
 :::
 
+::: lean def:gamma-law
+:::
+
 The substitution $t = \lambda x$ turns $\int_0^\infty \lambda^\alpha x^{\alpha - 1} e^{-\lambda x} \, dx$ into $\int_0^\infty t^{\alpha - 1} e^{-t} \, dt = \Gamma(\alpha)$, so $f$ is a density. The law $\operatorname{Gamma}(1, \lambda)$ is $\operatorname{Exp}(\lambda)$. For an integer $\alpha = r$, the law is the limit law of the wait for the $r$-th event, which we found above. Chapter 7 proves that a sum of $r$ independent $\operatorname{Exp}(\lambda)$ variables has the law $\operatorname{Gamma}(r, \lambda)$, the continuous partner of @prop:dl-negative-binomial-sum.
 
 The shape parameter controls the form of the density (@fig:cl-gamma). For $\alpha < 1$ the density is unbounded near 0. For $\alpha = 1$ it falls from the value $\lambda$ at 0. For $\alpha > 1$ it starts at 0, rises to its largest value at $(\alpha - 1)/\lambda$, and falls again. The rate only changes the scale: if $X \sim \operatorname{Gamma}(\alpha, \lambda)$ and $c > 0$, then $cX \sim \operatorname{Gamma}(\alpha, \lambda / c)$, by @thm:density-transform with $g(x) = cx$ on $(0, \infty)$.
@@ -79,6 +82,9 @@ As $c \to 0$ and $d \to 1$ the bracket tends to 0, since $\alpha, \beta > 0$. So
 3. For $m = 1$, $\mathrm{B}(1, n) = \int_0^1 (1 - x)^{n - 1} \, dx = \frac1n = \frac{(n - 1)!}{n!}$. If the formula holds for $m$, then part 2 gives $\mathrm{B}(m + 1, n) = \frac{m}{m + n} \cdot \frac{(m - 1)! (n - 1)!}{(m + n - 1)!} = \frac{m! \, (n - 1)!}{(m + n)!}$, which is the formula for $m + 1$.
 :::
 
+::: lean prop:cl-beta-function
+:::
+
 Part 3 suggests the general identity
 $$ \mathrm{B}(\alpha, \beta) = \frac{\Gamma(\alpha) \, \Gamma(\beta)}{\Gamma(\alpha + \beta)} , $$ {#eq:cl-beta-gamma}
 which holds for all $\alpha, \beta > 0$. Its proof writes $\Gamma(\alpha)\Gamma(\beta)$ as an integral over a quarter plane and changes the variables. Chapter 7 gives it, with the joint densities that it needs.
@@ -87,6 +93,9 @@ which holds for all $\alpha, \beta > 0$. Its proof writes $\Gamma(\alpha)\Gamma(
 Let $\alpha > 0$ and $\beta > 0$. A random variable $X$ has the **beta distribution** with the parameters $\alpha$ and $\beta$ if it has the density
 $$ f(x) = \begin{cases} \dfrac{x^{\alpha - 1} (1 - x)^{\beta - 1}}{\mathrm{B}(\alpha, \beta)} , & 0 < x < 1 , \\[1ex] 0 , & \text{otherwise.} \end{cases} $$
 We write $X \sim \operatorname{Beta}(\alpha, \beta)$.
+:::
+
+::: lean def:beta-law
 :::
 
 The law $\operatorname{Beta}(1, 1)$ is $\operatorname{Unif}(0, 1)$. The maximum of $n$ independent uniform numbers is $\operatorname{Beta}(n, 1)$, since $\mathrm{B}(n, 1) = \frac1n$. If $X \sim \operatorname{Beta}(\alpha, \beta)$, then $1 - X \sim \operatorname{Beta}(\beta, \alpha)$, by @thm:density-transform and part 1 of @prop:cl-beta-function. @fig:cl-beta shows the shapes. For $\alpha = \beta$ the density is symmetric about $\frac12$. It is U-shaped when both parameters are below 1, and it has one hump when both are above 1.
@@ -104,6 +113,9 @@ $$ \mathbb{E}[X] = \frac{\alpha}{\alpha + \beta} , \qquad \operatorname{Var}(X) 
 By @thm:lotus, $\mathbb{E}[X] = \mathrm{B}(\alpha + 1, \beta) / \mathrm{B}(\alpha, \beta) = \frac{\alpha}{\alpha + \beta}$, by part 2 of @prop:cl-beta-function. Apply part 2 twice: $\mathbb{E}[X^2] = \mathrm{B}(\alpha + 2, \beta) / \mathrm{B}(\alpha, \beta) = \frac{(\alpha + 1) \alpha}{(\alpha + \beta + 1)(\alpha + \beta)}$. Then
 $$ \operatorname{Var}(X) = \frac{\alpha (\alpha + 1)}{(\alpha + \beta)(\alpha + \beta + 1)} - \frac{\alpha^2}{(\alpha + \beta)^2} = \frac{\alpha \big( (\alpha + 1)(\alpha + \beta) - \alpha (\alpha + \beta + 1) \big)}{(\alpha + \beta)^2 (\alpha + \beta + 1)} , $$
 and the bracket in the numerator is $\beta$.
+:::
+
+::: lean prop:cl-beta-moments
 :::
 
 The mean of $\operatorname{Beta}(\alpha, \beta)$ is the fraction of $\alpha$ in $\alpha + \beta$. When both parameters grow with a fixed ratio, the variance tends to 0 and the law concentrates near its mean.

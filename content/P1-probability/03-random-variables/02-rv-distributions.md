@@ -18,6 +18,9 @@ $$ \mu_X(B) = \mathbb{P}(X \in B) = \mathbb{P}\big(X^{-1}(B)\big), \qquad B \in 
 When $\mu_X = \mu$, we say that $X$ has the distribution $\mu$ and write $X \sim \mu$.
 :::
 
+::: lean def:distribution
+:::
+
 The values $\mu_X(B)$ exist because $X$ is measurable: each $X^{-1}(B)$ is an event. This is the second reason for the definition of @sec:rv-random-variables.
 
 ::: proposition prop:rv-distribution-is-probability (A distribution is a probability on the line)
@@ -53,6 +56,9 @@ Let $\mu$ be a probability measure on $(\mathbb{R}, \mathcal{B}(\mathbb{R}))$. O
 
 ::: proof
 For each Borel set $B$, the preimage $X^{-1}(B) = B$ is in $\mathcal{B}(\mathbb{R})$, so $X$ is measurable, and $\mu_X(B) = \mu(X^{-1}(B)) = \mu(B)$.
+:::
+
+::: lean prop:rv-canonical
 :::
 
 This is why a probability book can say "let $X$ be a random variable with the distribution $\mu$" without naming a probability space: one always exists. In @sec:rv-quantiles we build another one, on the uniform space $[0, 1]$, which a computer can use.

@@ -1,7 +1,7 @@
 ---
 title: Phân phối mũ
 source: content/P1-probability/06-continuous-distributions/02-cl-exponential.md
-source_hash: "927c1743"
+source_hash: "3ed4ecb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trở lại tổng đài hỗ trợ ở @sec:dl-rare-events, nơi các cuộc g�
 Cho $\lambda > 0$. Một biến ngẫu nhiên $X$ có **phân phối mũ** với **cường độ** $\lambda$ nếu nó có mật độ
 $$ f(x) = \begin{cases} \lambda e^{-\lambda x} , & x \ge 0 , \\ 0 , & x < 0 . \end{cases} $$
 Ta viết $X \sim \operatorname{Exp}(\lambda)$.
+:::
+
+::: lean def:exponential-law
 :::
 
 Tích phân của mật độ trên $[0, b]$ bằng $1 - e^{-\lambda b}$, và nó tiến tới 1. Vậy hàm phân phối và đuôi là
@@ -68,6 +71,9 @@ $$ \mathbb{P}\Big( \frac{G_n}{n} > t \Big) = \Big( 1 - \frac{\lambda}{n} \Big)^{
 Khi $n \to \infty$, $(1 - \lambda/n)^n \to e^{-\lambda}$ theo @prop:elem-exp-limit, nên $n \ln(1 - \lambda/n) \to -\lambda$ do tính liên tục của hàm lôgarit. Ngoài ra $nt - 1 < \lfloor nt \rfloor \le nt$, nên $\lfloor nt \rfloor / n \to t$. Số mũ tiến tới $-\lambda t$, và do tính liên tục của hàm mũ, đuôi tiến tới $e^{-\lambda t}$. Vậy $\mathbb{P}(G_n / n \le t) \to 1 - e^{-\lambda t} = F(t)$. Kỳ vọng bằng $\frac1n \cdot \frac{n}{\lambda} = \frac1\lambda$ theo @prop:dl-geometric-mean-variance.
 :::
 
+::: lean prop:exponential-geometric-limit
+:::
+
 Hình (b) của @fig:cl-exponential cho thấy sự hội tụ với $\lambda = 1$. Các phương sai cũng hội tụ: $\operatorname{Var}(G_n / n) = (1 - \lambda/n) / \lambda^2 \to 1/\lambda^2$. Chương 11 gọi giới hạn như vậy là hội tụ theo phân phối.
 
 ## Không có trí nhớ
@@ -84,6 +90,9 @@ Hơn nữa, với $s \ge 0$, phân phối có điều kiện của $X - s$ khi b
 Biến cố $\{X > s + t\}$ nằm trong $\{X > s\}$, và $\mathbb{P}(X > s) = e^{-\lambda s} > 0$. Theo @eq:cl-exponential-tail,
 $$ \mathbb{P}(X > s + t \mid X > s) = \frac{\mathbb{P}(X > s + t)}{\mathbb{P}(X > s)} = \frac{e^{-\lambda (s + t)}}{e^{-\lambda s}} = e^{-\lambda t} = \mathbb{P}(X > t) . $$
 Vậy khi biết $X > s$, biến $X - s$ có đuôi $e^{-\lambda t}$ với $t \ge 0$, và nó không âm. Hàm phân phối có điều kiện của nó bằng $1 - e^{-\lambda t}$ với $t \ge 0$ và bằng 0 với $t < 0$, đó là hàm phân phối của $\operatorname{Exp}(\lambda)$.
+:::
+
+::: lean thm:exponential-memoryless
 :::
 
 @fig:cl-memoryless biểu diễn chứng minh này bằng hình vẽ. Cắt mật độ tại $s$, giữ phần bên phải, dời nó về 0 và chia cho $e^{-\lambda s}$. Kết quả chính là mật độ ban đầu. Nguyên tử không già đi.
@@ -111,6 +120,9 @@ $$ \min(X_1, \ldots, X_n) \sim \operatorname{Exp}(\lambda_1 + \cdots + \lambda_n
 Đặt $M = \min(X_1, \ldots, X_n)$ và lấy $t \ge 0$. Giá trị nhỏ nhất vượt quá $t$ khi và chỉ khi mỗi $X_i$ vượt quá $t$. Các biến cố $\{X_i \le t\}$ độc lập toàn phần, nên các phần bù $\{X_i > t\}$ của chúng cũng vậy (@prop:cp-independent-complements). Do đó
 $$ \mathbb{P}(M > t) = \prod_{i=1}^n \mathbb{P}(X_i > t) = \prod_{i=1}^n e^{-\lambda_i t} = e^{-(\lambda_1 + \cdots + \lambda_n) t} . $$
 Với $t < 0$, $\mathbb{P}(M \le t) = 0$. Đây là hàm phân phối của $\operatorname{Exp}(\lambda_1 + \cdots + \lambda_n)$, nên theo @thm:cdf-determines-distribution, $M$ có phân phối này.
+:::
+
+::: lean prop:cl-exponential-minimum
 :::
 
 Các cường độ cộng lại với nhau. Giả sử các cuộc gọi của người lớn đến với cường độ 2 cuộc mỗi phút, và các cuộc gọi của trẻ em đến với cường độ 1 cuộc mỗi phút, một cách độc lập. Khi đó cuộc gọi đầu tiên, của người lớn hay trẻ em, đến với cường độ 3.

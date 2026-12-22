@@ -27,6 +27,9 @@ of an increasing sequence. Now let $X$ be any random variable, and put $X^+ = \m
 $$ \mathbb{E}[X] = \mathbb{E}[X^+] - \mathbb{E}[X^-] . $$
 :::
 
+::: lean def:expectation-general
+:::
+
 The expectation of $X$ is the integral of $X$ over $\Omega$ with respect to $\mathbb{P}$, and it is also written $\int_\Omega X \, d\mathbb{P}$. Each $\mathbb{E}[\psi_n(X)]$ uses only the probabilities $\mathbb{P}(a \le X < b)$ and $\mathbb{P}(X \ge n)$. So the expectation depends only on the distribution of $X$: two random variables with the same distribution have the same expectation, or both have none.
 
 Why the powers of 2, and why from below? Any other way to round down, with grids that become finer, gives the same limit. This is the first part of the next theorem, and its proof needs the measure theory of N6. The second part says that the new definition does not change the old answers, and we prove it now.

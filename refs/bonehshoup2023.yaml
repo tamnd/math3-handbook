@@ -1,0 +1,9 @@
+key: bonehshoup2023
+type: book
+authors: [Dan Boneh, Victor Shoup]
+title: A Graduate Course in Applied Cryptography
+edition: Version 0.6
+year: 2023
+url: https://toc.cryptobook.us/
+open: true
+note: Free on the web, version 0.6 of January 2023. Secret-key and public-key cryptography with concrete bounds, attacks, elliptic curves, pairings, lattices and zero-knowledge protocols.

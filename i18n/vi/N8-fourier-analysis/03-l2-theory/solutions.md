@@ -96,7 +96,7 @@ Mã đã được kiểm tra với Lean 4.36.0 và Mathlib.
 :::
 
 ::: solution exr:ltwo-dirac-lebesgue
-$|\hat\mu(n)|^2 = \iint e^{-in(\theta - \varphi)} \, d\mu(\theta) \, d\mu(\varphi)$ theo định lý Fubini. Lấy tổng theo $|n| \le N$ cho $D_N(\theta - \varphi)$ dưới dấu tích phân, vì $D_N$ chẵn. Các hàm $D_N(t)/(2N + 1)$ bị chặn bởi $1$, tiến tới $1$ tại $t \in 2\pi\mathbb{Z}$ và tới $0$ ở mọi chỗ khác, vì $|D_N(t)| \le 1/|\sin(t/2)|$. Độ đo $\mu \times \mu$ hữu hạn, nên định lý hội tụ bị chặn cho giới hạn $(\mu \times \mu)(\{\theta = \varphi\})$. Theo Fubini, giới hạn này là $\int \mu(\{\varphi\}) \, d\mu(\varphi) = \sum_a \mu(\{a\})^2$, một tổng trên đếm được các nguyên tử. Nếu $\hat\mu(n) \to 0$ thì các trung bình tiến tới $0$, nên không có nguyên tử nào.
+$|\hat\mu(n)|^2 = \iint e^{-in(\theta - \varphi)} \, d\mu(\theta) \, d\mu(\varphi)$ theo định lý Fubini. Lấy tổng theo $|n| \le N$ cho $D_N(\theta - \varphi)$ dưới dấu tích phân, vì $D_N$ chẵn. Các hàm $D_N(t)/(2N + 1)$ bị chặn bởi $1$, tiến tới $1$ tại $t \in 2\pi\mathbb{Z}$ và tới $0$ ở mọi chỗ khác, vì $|D_N(t)| \le 1/|\sin(t/2)|$. Độ đo $\mu \times \mu$ hữu hạn, nên định lý hội tụ bị trội cho giới hạn $(\mu \times \mu)(\{\theta = \varphi\})$. Theo Fubini, giới hạn này là $\int \mu(\{\varphi\}) \, d\mu(\varphi) = \sum_a \mu(\{a\})^2$, một tổng trên đếm được các nguyên tử. Nếu $\hat\mu(n) \to 0$ thì các trung bình tiến tới $0$, nên không có nguyên tử nào.
 :::
 
 ::: solution exr:ltwo-sawtooth-sobolev

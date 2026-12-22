@@ -4719,6 +4719,61 @@
     vi: [các không gian mẫu nhỏ]
   home: D4/11-derandomization/05-drnd-kwise
   prerequisites: [k-wise-independent, sample-space]
+# D4 Probabilistic Method, Chapter 12
+- id: critical-probability
+  term:
+    en: critical probability
+    vi: xác suất tới hạn
+  forms:
+    en: [critical probabilities]
+    vi: [các xác suất tới hạn]
+  home: D4/12-thresholds/01-kkc-opening
+  prerequisites: [up-set, product-measure]
+- id: expectation-threshold
+  term:
+    en: expectation threshold
+    vi: ngưỡng kỳ vọng
+  forms:
+    en: [expectation thresholds, p-small family, p-small families, p-small]
+    vi: [các ngưỡng kỳ vọng, họ p-nhỏ]
+  home: D4/12-thresholds/02-kkc-expectation
+  prerequisites: [up-set, critical-probability]
+- id: fractional-expectation-threshold
+  term:
+    en: fractional expectation threshold
+    vi: ngưỡng kỳ vọng phân số
+  forms:
+    en: [fractional expectation thresholds, weakly p-small]
+    vi: [các ngưỡng kỳ vọng phân số, p-nhỏ yếu]
+  home: D4/12-thresholds/03-kkc-conjecture
+  prerequisites: [expectation-threshold]
+- id: spread-measure
+  term:
+    en: spread measure
+    vi: độ đo trải
+  forms:
+    en: [spread measures, spread family, spread families]
+    vi: [các độ đo trải, họ trải]
+  home: D4/12-thresholds/03-kkc-conjecture
+  prerequisites: [up-set, fractional-expectation-threshold]
+- id: park-pham-theorem
+  term:
+    en: Park-Pham theorem
+    vi: định lý Park-Pham
+  forms:
+    en: [theorem of Park and Pham]
+    vi: [định lý của Park và Phạm]
+  home: D4/12-thresholds/04-kkc-park-pham
+  prerequisites: [expectation-threshold, critical-probability]
+- id: sunflower
+  term:
+    en: sunflower
+    vi: hoa hướng dương
+  forms:
+    en: [sunflowers]
+    vi: [các hoa hướng dương]
+  home: D4/12-thresholds/06-kkc-sunflowers
+  prerequisites: [power-set]
 # D5 Coding Theory, Chapter 1
 - id: hamming-weight
   term:
@@ -4928,3 +4983,76 @@
     vi: [các bảng chuẩn]
   home: D5/02-linear-codes/05-lcod-syndrome
   prerequisites: [coset-leader]
+# D5 Coding Theory, Chapter 3
+- id: perfect-code
+  term:
+    en: perfect code
+    vi: mã hoàn hảo
+  forms:
+    en: [perfect codes]
+    vi: [các mã hoàn hảo]
+  home: D5/03-hamming-golay/01-hgol-opening
+  prerequisites: [block-code, minimum-distance]
+- id: hamming-code
+  term:
+    en: Hamming code
+    vi: mã Hamming
+  forms:
+    en: [Hamming codes]
+    vi: [các mã Hamming]
+  home: D5/03-hamming-golay/02-hgol-hamming
+  prerequisites: [parity-check-matrix, perfect-code]
+- id: extended-code
+  term:
+    en: extended code
+    vi: mã mở rộng
+  forms:
+    en: [extended codes, extension of a code]
+    vi: [các mã mở rộng, mở rộng của một mã]
+  home: D5/03-hamming-golay/03-hgol-modify
+  prerequisites: [linear-code]
+- id: punctured-code
+  term:
+    en: punctured code
+    vi: mã đục lỗ
+  forms:
+    en: [punctured codes, puncturing]
+    vi: [các mã đục lỗ]
+  home: D5/03-hamming-golay/03-hgol-modify
+  prerequisites: [linear-code]
+- id: shortened-code
+  term:
+    en: shortened code
+    vi: mã rút ngắn
+  forms:
+    en: [shortened codes, shortening]
+    vi: [các mã rút ngắn]
+  home: D5/03-hamming-golay/03-hgol-modify
+  prerequisites: [linear-code]
+- id: simplex-code
+  term:
+    en: simplex code
+    vi: mã đơn hình
+  forms:
+    en: [simplex codes]
+    vi: [các mã đơn hình]
+  home: D5/03-hamming-golay/04-hgol-simplex
+  prerequisites: [dual-code, hamming-code]
+- id: golay-code
+  term:
+    en: binary Golay code
+    vi: mã Golay nhị phân
+  forms:
+    en: [Golay code, Golay codes, extended Golay code]
+    vi: [mã Golay, các mã Golay, mã Golay mở rộng]
+  home: D5/03-hamming-golay/05-hgol-golay
+  prerequisites: [self-dual-code, extended-code, punctured-code]
+- id: ternary-golay-code
+  term:
+    en: ternary Golay code
+    vi: mã Golay tam phân
+  forms:
+    en: [extended ternary Golay code]
+    vi: [mã Golay tam phân mở rộng]
+  home: D5/03-hamming-golay/06-hgol-ternary
+  prerequisites: [self-dual-code, punctured-code]

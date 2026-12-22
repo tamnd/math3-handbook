@@ -1,7 +1,7 @@
 ---
 title: Các phân phối suy ra từ phân phối chuẩn
 source: content/P1-probability/06-continuous-distributions/05-cl-normal-functions.md
-source_hash: "6480e05d"
+source_hash: "a56b9c88"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ theo phương pháp của @ex:rv-square (@exr:cl-normal-square yêu cầu chứn
 Cho $k \ge 1$ là một số nguyên. **Phân phối khi bình phương** với $k$ bậc tự do là $\operatorname{Gamma}(\frac{k}{2}, \frac12)$, phân phối có mật độ
 $$ f(x) = \frac{1}{2^{k/2} \, \Gamma(k/2)} \, x^{k/2 - 1} e^{-x/2} , \qquad x > 0 , $$
 và $f(x) = 0$ với $x \le 0$. Ta viết $\chi^2(k)$.
+:::
+
+::: lean def:cl-chi-squared
 :::
 
 Theo @thm:gamma-mean-variance, $\chi^2(k)$ có kỳ vọng $\frac{k/2}{1/2} = k$ và phương sai $\frac{k/2}{1/4} = 2k$. Phân phối $\chi^2(2)$ chính là $\operatorname{Gamma}(1, \frac12) = \operatorname{Exp}(\frac12)$. @fig:cl-chi-squared vẽ các mật độ với một vài giá trị của $k$. Chương 7 chứng minh rằng tổng của các biến gamma độc lập có cùng cường độ là một biến gamma, với hình dạng bằng tổng các hình dạng. Cùng với @exr:cl-normal-square, điều này cho sự kiện sau, mà ở đây ta chỉ dùng trong các ví dụ.
@@ -46,6 +49,9 @@ Một ngọn hải đăng đứng cách một bờ biển thẳng một khoảng
 Cho $x_0 \in \mathbb{R}$ và $\gamma > 0$. Một biến ngẫu nhiên $X$ có **phân phối Cauchy** với tâm $x_0$ và tham số tỉ lệ $\gamma$ nếu nó có mật độ
 $$ f(x) = \frac{\gamma}{\pi \big( \gamma^2 + (x - x_0)^2 \big)} , \qquad x \in \mathbb{R} . $$
 Ta viết $X \sim \operatorname{Cauchy}(x_0, \gamma)$. Phân phối $\operatorname{Cauchy}(0, 1)$ là phân phối Cauchy tiêu chuẩn.
+:::
+
+::: lean def:cauchy-law
 :::
 
 ::: proposition prop:cl-cauchy-tangent (Ngọn hải đăng)

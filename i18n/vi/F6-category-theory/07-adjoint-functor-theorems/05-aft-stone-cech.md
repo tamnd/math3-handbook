@@ -1,7 +1,7 @@
 ---
 title: Compact hóa Stone-Čech
 source: content/F6-category-theory/07-adjoint-functor-theorems/05-aft-stone-cech.md
-source_hash: "bc6da751"
+source_hash: "c0a8c33a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $(K_i)_{i \in J}$ là một họ các không gian Hausdorff compact. Không 
 Cho $f, g \colon K \to L$ là các ánh xạ liên tục giữa các không gian Hausdorff compact. Bộ cân bằng của chúng trong $\mathsf{Top}$ là $E = \{ x \in K : f(x) = g(x) \}$, với tôpô con. Nó là nghịch ảnh của đường chéo $\{ (y, y) : y \in L \}$ qua ánh xạ liên tục $x \mapsto (f(x), g(x))$ vào $L \times L$. Đường chéo đóng vì $L$ là Hausdorff, nên $E$ đóng trong $K$. Khi đó $E$ compact theo @thm:tcpt-closed-subset, và Hausdorff vì là một không gian con của $K$. Vậy $E$ là một bộ cân bằng trong $\mathsf{CHaus}$.
 
 Theo @thm:lim-products-equalizers, $\mathsf{CHaus}$ đầy đủ, với mỗi giới hạn được dựng từ các tích và các bộ cân bằng giống như trong $\mathsf{Top}$. Vậy $I$ bảo toàn giới hạn.
+:::
+
+::: lean prop:aft-compact-complete
 :::
 
 Điều kiện Hausdorff được dùng hai lần: cho đường chéo đóng, và sau đó cho chặn về cỡ. Các không gian compact không Hausdorff có cùng các tích, theo định lý Tychonoff, nhưng một bộ cân bằng của hai ánh xạ vào một không gian không Hausdorff không nhất thiết đóng.
@@ -56,6 +59,9 @@ Phép bao hàm $I \colon \mathsf{CHaus} \to \mathsf{Top}$ có một liên hợp 
 Theo @prop:aft-compact-complete, $\mathsf{CHaus}$ đầy đủ và $I$ bảo toàn giới hạn. Cho $X$ là một không gian, đặt $\kappa = 2^{2^{|X|}}$, và cho $M$ là một tập với $|M| = \kappa$. Cho $\Sigma$ là tập các cặp $(K, f)$ gồm một không gian Hausdorff compact $K$ có tập nền là một tập con của $M$ và một ánh xạ liên tục $f \colon X \to K$. Một tôpô trên $A \subseteq M$ là một tập con của $\mathcal{P}(A)$, nên $\Sigma$ là một tập.
 
 Cho $g \colon X \to L$ là một ánh xạ liên tục vào một không gian Hausdorff compact. Cho $L'$ là bao đóng của $g(X)$ trong $L$. Nó compact theo @thm:tcpt-closed-subset và Hausdorff vì là một không gian con, và $g(X)$ trù mật trong $L'$. Theo @lem:aft-dense-bound, $|L'| \le 2^{2^{|g(X)|}} \le \kappa$. Chuyển tôpô của $L'$ sang một tập con của $M$ bằng một song ánh $\beta'$, gọi $K$ là kết quả và đặt $f = \beta' \circ g$. Khi đó $(K, f) \in \Sigma$, và $g$ bằng $f$ theo sau bởi phép đồng phôi $K \to L'$ và phép bao hàm $L' \to L$. Vậy $\Sigma$ là một tập nghiệm tại $X$, và @thm:aft-general cho một liên hợp trái.
+:::
+
+::: lean prop:aft-stone-cech
 :::
 
 Theo @thm:adj-unique, $\beta X$ này là không gian của @prop:adj-stone-cech, sai khác một phép đồng phôi duy nhất tương thích với các ánh xạ từ $X$. Hai chứng minh dùng những công cụ khác nhau. Chứng minh của Chương 6 cần đoạn $[0, 1]$ và các ánh xạ vào nó, và nó cho một mô hình cụ thể. Chứng minh ở đây chỉ cần định lý Tychonoff và @lem:aft-dense-bound, và đoạn đơn vị không xuất hiện. @sec:aft-special cho một chứng minh thứ ba, bằng định lý hàm tử liên hợp đặc biệt, trong đó đoạn đơn vị trở lại như một vật đối tách.

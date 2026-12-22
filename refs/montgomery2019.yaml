@@ -1,0 +1,12 @@
+key: montgomery2019
+type: article
+authors: [Richard Montgomery]
+title: Spanning trees in random graphs
+journal: Advances in Mathematics
+volume: 356
+year: 2019
+pages: "106793"
+doi: 10.1016/j.aim.2019.106793
+url: https://arxiv.org/abs/1810.03299
+open: true
+note: Proves that G(n, C log n / n) contains a given spanning tree of bounded degree whp, where C depends on the largest degree.
