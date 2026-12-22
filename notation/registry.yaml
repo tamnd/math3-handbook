@@ -1459,6 +1459,8 @@ symbols:
     local:
       - scope: N9/05-heat-equation
         meaning: the parabolic boundary of the cylinder U_T, as Gamma_T
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the graph of a morphism of varieties
   - latex: '. \circ .'
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
@@ -1578,6 +1580,8 @@ symbols:
         meaning: the relations that are both Sigma_n and Pi_n
       - scope: C4/08-newton-quasi-newton
         meaning: the radius Delta_k of the trust region at step k
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the diagonal of a quasi-projective variety Y in the product of Y with itself
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -2656,6 +2660,8 @@ symbols:
         meaning: the rate of growth of a small error at the middle axis, for a unit angular velocity
       - scope: P4/09-gaussian-processes
         meaning: the standard deviation of an Ornstein-Uhlenbeck process
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the Segre embedding of a product of two projective spaces
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -4503,6 +4509,9 @@ symbols:
     meaning: the domain of a relation R, the set of the first coordinates of its pairs
     concept: domain
     volume: F3
+    local:
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the domain of definition of a rational map, the largest open set on which it is a morphism
   - latex: '\operatorname{ran} .'
     meaning: the range of a relation R, the set of the second coordinates of its pairs
     concept: range
@@ -5655,6 +5664,8 @@ symbols:
         meaning: the modulus of the complete elliptic integral of the first kind
       - scope: P4/05-poisson-processes
         meaning: the number of points of a point process
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the quadratic Cremona transformation of the projective plane
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -7707,6 +7718,9 @@ symbols:
     meaning: the atomic part of a measure on \mathbb{R}
     concept: lebesgue-decomposition
     volume: N6
+    local:
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the Veronese embedding by all monomials of degree d
   # C4 Optimization, Chapter 3
   - latex: 'p^*'
     meaning: the optimal value of a problem, the infimum of the objective function over the feasible set
@@ -9271,6 +9285,8 @@ symbols:
         meaning: the residue field of a prime p, A_p/pA_p
       - scope: A7/12-flatness
         meaning: the residue field of a prime p, A_p/pA_p
+      - scope: G7
+        meaning: the function field of an irreducible variety X over k
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -10590,3 +10606,20 @@ symbols:
     meaning: the discrete energy of the rows k and k + 1 of the leapfrog scheme
     concept: wave-energy
     volume: N9
+  # G7 Algebraic Varieties, Chapter 3
+  - latex: '\mathcal{O}_X(U)'
+    meaning: the ring of the regular functions on an open set U of a variety X
+    concept: regular-function-variety
+    volume: G7
+  - latex: '\mathcal{O}_{X,p}'
+    meaning: the local ring of the functions that are regular near the point p of a variety X
+    concept: regular-function-variety
+    volume: G7
+  - latex: '\Sigma_{n, m}'
+    meaning: the image of the Segre embedding, a projective variety
+    concept: segre-embedding
+    volume: G7
+  - latex: 'X \dashrightarrow Y'
+    meaning: a rational map from an irreducible variety X to a variety Y
+    concept: rational-map
+    volume: G7
