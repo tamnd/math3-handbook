@@ -71,7 +71,7 @@ The mean is symmetric in the two roles. So @eq:plp-newton is also the potential 
 :::
 
 ::: figure fig:plp-shell {fig=n9-plp-shell width=0.7}
-The mean of $1/|x - a|$ over the sphere $|x| = r$ in $\mathbb{R}^3$, for $|a| = 1$. It is $1$ for $r \le 1$ and $1/r$ after that. The dots are means that the product rule of @alg:plp-means computes.
+The mean of $1/|x - a|$ over the sphere $|x| = r$ in $\mathbb{R}^3$, for $a = (0, 0.6, 0.8)$, so $|a| = 1$. It is $1$ for $r \le 1$ and $1/r$ after that. The dots are means that the product rule of @alg:plp-means computes.
 :::
 
 ## The converse for continuous functions
@@ -136,7 +136,7 @@ func Mean(u func(Point) float64, c Point, r float64, m int) float64 {
 
 The rule is exact for polynomials of degree at most $2m - 1$, up to rounding. The sum over $2m$ equal angles integrates $\cos^i \phi \sin^j \phi$ exactly for $i + j < 2m$. If $i$ or $j$ is odd, the sum is $0$. Otherwise a polynomial in $t$ of degree at most $2m - 1$ remains, and the Gauss rule with $m$ nodes is exact for it. A test computes the means of $20$ harmonic polynomials of degree at most $7$ with $m = 5$. They differ from the values at the centers by less than $10^{-12}$.
 
-For $u = 1/|x - a|$ with $|a| = 1$ and $m = 8$ the program gives $1.0000008$ at $r = \frac12$ and $0.5000004$ at $r = 2$. By @eq:plp-newton the exact means are $1$ and $\frac12$.
+For $u = 1/|x - a|$ with $a = (0, 0.6, 0.8)$, so $|a| = 1$, and $m = 8$ the program gives $1.0000008$ at $r = \frac12$ and $0.5000004$ at $r = 2$. By @eq:plp-newton the exact means are $1$ and $\frac12$.
 
 ::: check chk:plp-mean-values
 1. Find the mean of $x_1^2$ over the sphere $|x| = r$ in $\mathbb{R}^n$ without an integral. What does it give for the mean of $3x_1^2 - x_2$?

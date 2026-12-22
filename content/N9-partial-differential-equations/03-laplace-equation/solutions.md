@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:plp-mean-values
 1. By symmetry the means of $x_1^2, \dots, x_n^2$ are equal, and their sum is $r^2$. So each is $\frac{r^2}{n}$. The mean of $x_2$ is $0$, so the mean of $3x_1^2 - x_2$ is $\frac{3r^2}{n}$.
-2. No. The ball contains the point $0$, where $u$ need not be defined. For $u = \log |x|$ the mean over such a circle is $\log r$, as the plane form of @ex:plp-shell shows, and $\log r > \log |x|$.
+2. No. The ball contains the point $0$, where $u$ need not be defined. For $u = \log |x|$ the mean over such a circle is $\log r$, and $\log r > \log |x|$. Indeed, let $s = |x|/r < 1$ and let $e$ be a unit vector. By symmetry the mean of $\log|x + r\xi| - \log r$ over the unit circle is the mean of $\log |e + s\xi|$. The function $y \mapsto \log |e + y|$ is harmonic for $|y| < 1$, so this mean is $\log |e| = 0$.
 3. In @eq:plp-mollified the factor $\psi_\varepsilon(s)$ is constant on each sphere around $x$. So it comes out of the integral over the sphere, and the mean of $u$ remains.
 :::
 
@@ -55,7 +55,7 @@ title: Solutions
 ::: answer chk:plp-discrete
 1. There are four unknowns. By symmetry the two upper ones have a value $a$ and the two lower ones a value $b$. Then $4a = 1 + a + b$ and $4b = a + b$. So $a = 3b$ and $9b = 1 + b$. This gives $b = \frac18$ and $a = \frac38$.
 2. We need $N^2 \ge \frac{\pi^4}{48} \cdot 10^6$, so $N \ge 1425$. By the table the true error for the function there is smaller.
-3. By @eq:plp-energy-step it does not change $J$. The solution is the only minimum point of $J$, so another start has a larger $J$. The values cannot converge to the solution, since $J$ is continuous.
+3. By @eq:plp-energy-step it does not change $J$. The solution is the only minimum point of $J$, so another start has a larger $J$. The values cannot converge to the solution, since $J$ is continuous. They cannot converge to other values either. In a limit all changes $2d$ would be $0$, so all equations would hold, and the limit would be the solution.
 :::
 
 ::: answer chk:plp-c1-link

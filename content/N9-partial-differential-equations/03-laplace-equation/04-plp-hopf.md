@@ -35,7 +35,7 @@ So the lower limit is at least $2 \eta \alpha R e^{-\alpha R^2}$.
 This is **Hopf's boundary point lemma**, and @fig:plp-hopf shows its proof. A function such as $v$, which controls another one near a boundary point, is called a barrier. Chapter 4 uses barriers again. The ring matters: at the center of the ball $\Delta v = -2n\alpha < 0$.
 
 ::: figure fig:plp-hopf {fig=n9-plp-hopf width=0.95}
-The proof of Hopf's lemma. (a) The ring $A$ between the spheres of radius $\frac{R}{2}$ and $R$, and the boundary point $z$ with the normal $\nu$. (b) Along the radius to $z$, for $u = x_1$ in the plane with $R = 1$: the graph of $u - u(z)$ stays below $-\eta v$, which arrives at $z$ with a positive slope. Here $\alpha = 4.5$ and $\eta = 1.59$.
+The proof of Hopf's lemma. (a) The ring $A$ between the spheres of radius $\frac{R}{2}$ and $R$, and the boundary point $z$ with the normal $\nu$. (b) Along the radius to $z$, for $u = x_1$ in the plane with $R = 1$: the graph of $u - u(z)$ stays below $-\eta v$, which arrives at $z$ with a positive slope. Here $\alpha = 4.5$ and $\eta = 1.59$. Each $\alpha > 4$ makes $\Delta v > 0$ on this ring, so this smaller value also works.
 :::
 
 ::: example ex:plp-hopf-hypotheses (What the hypotheses do)

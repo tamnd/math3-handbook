@@ -33,7 +33,7 @@ A chain of balls in a connected set $U$ from $x_0$ to $x$. The center of each ba
 :::
 
 ::: pitfall pit:plp-connected (A maximum inside does not make $u$ constant)
-Let $U$ be the union of two disjoint open balls, $u = 1$ on the first and $u = 0$ on the second. Then $u$ is harmonic on $U$ and has its maximum at each point of the first ball, and $u$ is not constant. The reason is that $U$ is not connected. Part 1 holds only on the component of the maximum point. Part 2 holds: $u = 1$ on the boundary of the first ball.
+Let $U$ be the union of two open balls whose closures are disjoint, $u = 1$ on the first and $u = 0$ on the second. Then $u$ is harmonic on $U$ and has its maximum at each point of the first ball, and $u$ is not constant. The reason is that $U$ is not connected. Part 1 holds only on the component of the maximum point. Part 2 holds: $u = 1$ on the boundary of the first ball.
 :::
 
 ::: pitfall pit:plp-unbounded (Unbounded sets)

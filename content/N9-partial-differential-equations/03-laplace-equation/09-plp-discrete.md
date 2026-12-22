@@ -4,8 +4,8 @@ title: The discrete Laplace equation
 
 ## Mean values on a grid
 
-Let $Q = (0, 1)^2$ and $h = \frac1N$ with $N \ge 2$. The grid points are $(ih, jh)$ with $0 \le i, j \le N$. A grid point is interior if it lies in $Q$, and it is a boundary point if it lies on $\partial Q$ and is not a corner. Each interior point $P$ has four neighbors, at the distance $h$ to the east, west, north and south. For a function $U$ on the grid let
-$$ \Delta_h U(P) = \frac{U(E) + U(W) + U(N) + U(S) - 4U(P)}{h^2} . $$ {#eq:plp-discrete-laplacian}
+Let $Q = (0, 1)^2$ and $h = \frac1N$ with $N \ge 2$. The grid points are $(ih, jh)$ with $0 \le i, j \le N$. A grid point is interior if it lies in $Q$, and it is a boundary point if it lies on $\partial Q$ and is not a corner. Each interior point $P$ has four neighbors $P_{\mathrm e}, P_{\mathrm w}, P_{\mathrm n}, P_{\mathrm s}$ at the distance $h$ to the east, west, north and south. For a function $U$ on the grid let
+$$ \Delta_h U(P) = \frac{U(P_{\mathrm e}) + U(P_{\mathrm w}) + U(P_{\mathrm n}) + U(P_{\mathrm s}) - 4U(P)}{h^2} . $$ {#eq:plp-discrete-laplacian}
 The equation $\Delta_h U(P) = 0$ says that $U(P)$ is the mean of the values at the four neighbors. So the mean value property is the definition here, and the maximum principle follows as before.
 
 ::: lemma lem:plp-discrete-maximum (Discrete maximum principle)
@@ -21,7 +21,7 @@ $$ -\Delta_h U = f \ \text{ at the interior points} , \qquad U = g \ \text{ at t
 They are $(N - 1)^2$ linear equations for $(N - 1)^2$ unknowns. If $f = 0$ and $g = 0$, the lemma for $U$ and $-U$ gives $U = 0$. A square linear system whose homogeneous system has only the solution $0$ has exactly one solution for all data. On the grid, uniqueness gives existence at once.
 
 ::: proposition prop:plp-five-point (The error of the five-point equations)
-Let $u$ be of class $C^4$ on an open set that contains $\bar Q$, let $-\Delta u = f$ on $Q$, and let $U$ be the solution of @eq:plp-five-point with $g = u$. Let $|u_{xxxx}| \le M$ and $|u_{yyyy}| \le M$ on $\bar Q$. Then at all grid points
+Let $u$ be of class $C^4$ on an open set that contains $\bar Q$, let $-\Delta u = f$ on $Q$, and let $U$ be the solution of @eq:plp-five-point with $g = u$. Let $|u_{xxxx}| \le M$ and $|u_{yyyy}| \le M$ on $\bar Q$. Then at all interior and boundary points
 $$ |U - u| \le \frac{M h^2}{48} . $$ {#eq:plp-five-point-error}
 :::
 

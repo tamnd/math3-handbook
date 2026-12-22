@@ -84,7 +84,7 @@ Let $Q = (0, 1)^2$ and $u(x, y) = -xy$.
 ::: exercise exr:plp-harnack-1887 {level=4 source=harnack1887}
 In his book of 1887 on the logarithmic potential Harnack proved his inequality in the plane. Let $u$ be harmonic for $|z| < R$, and write $q(r) = \frac{R + r}{R - r}$.
 
-1. Let $u \ge 0$. Use the Poisson formula of N5 (@thm:harm-dirichlet-disc) to show that $\frac{1}{q(r)} u(0) \le u(z) \le q(r) u(0)$ for $|z| = r < R$.
+1. Let $u \ge 0$. Use the Poisson formula of N5 (@thm:harm-poisson-formula) to show that $\frac{1}{q(r)} u(0) \le u(z) \le q(r) u(0)$ for $|z| = r < R$.
 2. Let $m \le u \le M$ for $|z| < R$. Apply part 1 to $M - u$ and $u - m$, and show that
 $$ \max_{|z| \le r} u - \min_{|z| \le r} u \le \frac{2r}{R + r} (M - m) . $$
 3. Let $u$ be harmonic on $\mathbb{R}^2$, and let $\omega(R)$ be the difference between its supremum and its infimum for $|z| < R$. Show that $u$ is constant if $\omega(R)/R$ does not stay above a positive number as $R \to \infty$.
