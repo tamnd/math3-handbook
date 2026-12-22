@@ -110,7 +110,7 @@ Without a bound such as @eq:fpde-growth, uniqueness fails. Tychonoff found a fun
 
 ## The program
 
-On a computer we use a large interval $[-\frac L2, \frac L2)$ and $N$ samples. The discrete transform of Chapter 9 takes the function to have the period $L$, so its frequencies are the multiples of $\frac1L$.
+On a computer we use a large interval $[-\frac L2, \frac L2)$ and $N$ samples. The discrete transform (@def:fagr-fourier) takes the function to have the period $L$, so its frequencies are the multiples of $\frac1L$.
 
 ::: algorithm alg:fpde-heat (The heat equation on a large interval)
 1. input: $N$ samples $f_j = f(x_j)$ with $x_j = -\frac L2 + \frac{jL}{N}$, $N$ a power of $2$, and a time $t > 0$
