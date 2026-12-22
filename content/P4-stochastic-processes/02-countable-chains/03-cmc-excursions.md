@@ -31,7 +31,7 @@ for all $k$ and all $w_j$. This is the independence of $E_1, \ldots, E_k$, with 
 ::: example ex:cmc-rain-excursions (Excursions from a wet day)
 In the rain chain @eq:cmc-rain-chain, an excursion from the wet state has the length $1$ when the next day is wet, with the probability $1 - b$. Otherwise it is one wet day followed by a dry spell, whose length is geometric with the mean $1/a$. So
 $$ m_{\text{wet}} = \mathbb{E}_{\text{wet}}[\tau_{\text{wet}}^+] = (1 - b) + b \Big(1 + \frac1a\Big) = 1 + \frac{b}{a} = \frac{1343}{269} \approx 4.993 . $$
-This is $1/\pi(1)$, by @eq:cmc-rain-wet. In the record, two wet days of the same winter with no wet day between them are $506$ times apart. The gap is $1$ day in $265$ of them, a fraction of $0.524$ against $1 - b = 0.5$. The mean gap is $4.42$ days. As with the dry spells of @ex:cmc-rain-spells, the gaps that cross the end of a winter are lost, and they are the long ones.
+This is $1/\pi(1)$, by @eq:cmc-rain-wet. The record has $506$ pairs of successive wet days in the same winter. The gap is $1$ day in $265$ of them, a fraction of $0.524$ against $1 - b = 0.5$. The mean gap is $4.42$ days. As with the dry spells of @ex:cmc-rain-spells, the gaps that cross the end of a winter are lost, and they are the long ones.
 :::
 
 For the reflected walk @eq:cmc-reflected-walk an excursion from $0$ has the length $1$ when the walk stays at $0$, with the probability $1 - p$. Otherwise it steps to $1$, and its length is $1$ plus the time the walk needs to come down from $1$ to $0$. For $p < \frac12$ this time has the mean $1/(1 - 2p)$, by Wald's identity (P3, @thm:mart-wald) applied to the walk on $\mathbb{Z}$ with the steps $\pm 1$. Wald's identity needs a finite mean of this time, and @exr:cmc-descent proves it. So

@@ -95,6 +95,9 @@ theorem spc_lap_ones {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
 ```
 :::
 
+::: lean exr:spc-lean-ones
+:::
+
 ## Talk about it
 
 - The members of the karate club cut 11 ties, while the spectral splits cut 10. Did the members choose badly, or does the graph of ties miss what they cared about?

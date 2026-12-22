@@ -98,6 +98,9 @@ theorem eym_trace_eq_sum_eigenvalues {n : Type*} [Fintype n] [DecidableEq n]
 ```
 :::
 
+::: lean exr:eym-lean-trace
+:::
+
 ## Talk about it
 
 - Kaiser's rule, parallel analysis and the share of variance give 14, 9 and 13 components for the digits. Which would you report, and what would you say about the others?
