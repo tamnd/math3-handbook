@@ -77,7 +77,7 @@ $$ \frac{n^2}{\pi^2} \le t_{\mathrm{rel}} \le \frac{n^2}{4} . $$
 ::: proof
 1. The function $e_k(x) = e^{2 \pi i k x/n}$ on $\mathbb{Z}_n$ satisfies
 $$ P e_k(x) = \tfrac12 e_k(x) + \tfrac14 e_k(x + 1) + \tfrac14 e_k(x - 1) = \tfrac12 \big( 1 + \cos \tfrac{2 \pi k}{n} \big) e_k(x) . $$
-These $n$ functions are linearly independent, as a geometric sum shows that they are orthogonal. So they give all $n$ eigenvalues. With $u = \frac{2 \pi}{n}$ we have $\gamma = \frac12 (1 - \cos u) = \sin^2 \frac u2$. For $0 \le \frac u2 \le \frac \pi2$ the sine lies between $\frac2\pi \cdot \frac u2 = \frac un \cdot \frac n\pi = \frac 2n$ and $\frac u2 = \frac \pi n$. So $\frac{4}{n^2} \le \gamma \le \frac{\pi^2}{n^2}$.
+These $n$ functions are linearly independent, as a geometric sum shows that they are orthogonal. So they give all $n$ eigenvalues. With $u = \frac{2 \pi}{n}$ we have $\gamma = \frac12 (1 - \cos u) = \sin^2 \frac u2$. For $0 \le \frac u2 \le \frac \pi2$ the sine of $\frac u2$ lies between $\frac2\pi \cdot \frac u2 = \frac 2n$ and $\frac u2 = \frac \pi n$. So $\frac{4}{n^2} \le \gamma \le \frac{\pi^2}{n^2}$.
 
 2. For $A \subseteq \{1, \ldots, n\}$ let $\chi_A(x) = \prod_{i \in A} (-1)^{x_i}$. Pick a coordinate $i$ and put a fair bit there. If $i \notin A$, then $\chi_A$ does not change. If $i \in A$, then its new value is $+1$ or $-1$ with probability $\frac12$ each, with the mean $0$. So $P \chi_A = (1 - \frac{|A|}{n}) \chi_A$. For $A \ne B$ the product $\chi_A \chi_B$ is $\chi_C$ for the nonempty set $C$ of the elements in exactly one of them, and it has the mean $0$. So the $2^n$ functions are orthogonal, and they give all eigenvalues.
 :::
@@ -96,7 +96,7 @@ Take $\varepsilon = \frac14$ and the lazy walks on the cycle of 20 states and on
 | upper bound by $t_{\mathrm{rel}}$ | 180 | 305 |
 | upper bound by a coupling | 400 | 88 |
 
-For the cycle the lower bound is close to the truth, because few eigenvalues are near 1. For the hypercube $20$ eigenvalues are equal to $\lambda_2$, and the coupling wins. The upper bound with all eigenvalues in place of $\lambda_*$ gives 45 (@exr:mixt-l2).
+For the cycle the lower bound is close to the truth, because few eigenvalues are near 1. For the hypercube $20$ eigenvalues are equal to $\lambda_2$, and the coupling wins. A bound that uses all eigenvalues in place of $\lambda_*$ gives 45 (@exr:mixt-l2).
 :::
 
 ::: algorithm alg:mixt-gap (The spectral gap by the power method)

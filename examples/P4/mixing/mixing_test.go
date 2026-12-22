@@ -321,3 +321,20 @@ func TestTwoModes(t *testing.T) {
 		t.Errorf("d(4431) = %g, d(4432) = %g", a, b)
 	}
 }
+
+// TestSmallChains checks numbers of the text and of the exercises for some small chains.
+func TestSmallChains(t *testing.T) {
+	P, pi := GraphWalk(16, func(x, y int) bool { return x != y })
+	same(t, "t_mix of the complete graph", MixingTime(Distance(Lazy(P), pi, 10), 0.25), 2)
+	near(t, "t_rel of the walk that always moves", 1/(1-math.Cos(math.Pi/21)), 89.5, 0.05)
+	near(t, "t_rel of the lazy walk", 2/(1-math.Cos(2*math.Pi/21)), 45.0, 0.05)
+	near(t, "test function on the cycle", 12.0/408, 0.0294, 0.00005)
+	near(t, "depth 6", math.Exp(6)/2, 201.7, 0.05)
+	// The binary tree of depth 4: the children of x are 2x+1 and 2x+2.
+	P, pi = GraphWalk(31, func(x, y int) bool { return y == 2*x+1 || y == 2*x+2 || x == 2*y+1 || x == 2*y+2 })
+	same(t, "t_mix of the tree", MixingTime(Distance(Lazy(P), pi, 200), 0.25), 69)
+	near(t, "32 cards, 6 shuffles", Float(RiffleTV(32, 6)), 0.322, 0.0005)
+	near(t, "32 cards, 7 shuffles", Float(RiffleTV(32, 7)), 0.164, 0.0005)
+	near(t, "104 cards, 8 shuffles", Float(RiffleTV(104, 8)), 0.454, 0.0005)
+	near(t, "104 cards, 9 shuffles", Float(RiffleTV(104, 9)), 0.237, 0.0005)
+}

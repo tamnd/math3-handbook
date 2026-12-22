@@ -27,4 +27,4 @@ The two chapters use one inequality in opposite directions.
 | small gap | good news: the graph has two groups | bad news: the chain is slow |
 | proof of the hard half | gives the cut by a sweep (@alg:spc-sweep) | gives a bound on the gap |
 
-The proof here is the same as there. The sets $A_u$ are the sets of the sweep, read off the second eigenvector by a threshold. So the eigenvector $f_2$ also finds the bottleneck of a chain when no picture shows it. For the two cliques $f_2$ is positive on one clique and negative on the other, and the cut at $0$ is the best set. For the target with two modes it changes its sign near $15$.
+The proof here is the same as there. The sets $A_u$ are the sets of the sweep, read off the second eigenvector by a threshold. So the eigenvector $f_2$ also finds the bottleneck of a chain when no picture shows it. For the two cliques $f_2$ is positive on one clique and negative on the other, and the cut at $0$ is the best set. For the target with two modes it is $0$ at the state $15$ and has different signs on the two sides.

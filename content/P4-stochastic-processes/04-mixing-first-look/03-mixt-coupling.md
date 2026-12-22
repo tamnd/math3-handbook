@@ -68,7 +68,7 @@ A simulated lazy walk on $\{0, 1\}^8$ from the state $0$. The columns are the ti
 :::
 
 ::: pitfall pit:mixt-coupling-upper (A slow coupling does not prove slow mixing)
-The theorem bounds $d(t)$ from above. If two copies meet late, the chain may be slow, or the rule may be poor. Two independent copies of the walk on $\{0, 1\}^{20}$ need more than a million steps on average to meet, but the chain mixes in 39 steps. A lower bound needs an event that the chain cannot have reached, like the set $A$ on the cycle.
+The theorem bounds $d(t)$ from above. If two copies meet late, the chain may be slow, or the rule may be poor. Take two independent copies of the walk on $\{0, 1\}^{20}$ from uniform starts. At each time they agree with probability $2^{-20}$, so by the union bound they have met before the time 500000 with probability less than $\frac12$. But the chain mixes in 39 steps. A lower bound needs an event that the chain cannot have reached, like the set $A$ on the cycle.
 :::
 
 ::: check chk:mixt-coupling

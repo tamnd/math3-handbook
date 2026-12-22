@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.21pt" height="132.14pt" viewBox="0 0 357.21 132.14">
-<!-- figure p4-mixt-dumbbell from figs/P4/p4-mixt-dumbbell.py, function dumbbell; no label -->
-<metadata id="m3-figure">{"name": "p4-mixt-dumbbell", "source": "figs/P4/p4-mixt-dumbbell.py", "function": "dumbbell", "labels": [], "sha256": "7508844bc5d5eb541006769435185d2ef2895d99f65e988a7a644d011765c6cc", "alt": "Two groups of 8 vertices on circles. Inside each group all pairs are joined by edges. One edge joins the right end of the left group to the left end of the right group. The left group is shaded and called A."}</metadata>
+<!-- figure p4-mixt-dumbbell from figs/P4/p4-mixt-dumbbell.py, function dumbbell; fig:mixt-dumbbell -->
+<metadata id="m3-figure">{"name": "p4-mixt-dumbbell", "source": "figs/P4/p4-mixt-dumbbell.py", "function": "dumbbell", "labels": ["fig:mixt-dumbbell"], "sha256": "9eb268108e6fbda26f46a624c83752f14a3ec73a30a28be0302d48e607a444e7", "alt": "Two groups of 8 vertices on circles. Inside each group all pairs are joined by edges. One edge joins the right end of the left group to the left end of the right group. The left group is shaded and called A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

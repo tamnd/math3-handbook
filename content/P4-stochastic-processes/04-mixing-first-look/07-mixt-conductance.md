@@ -94,17 +94,17 @@ Let $S = \{0, \ldots, 30\}$ and
 $$ \pi(x) \propto \exp\Big( - 6 \Big( \frac{(x - 15)^2 - 64}{64} \Big)^2 \Big) . $$
 This law has two equal modes at $7$ and $23$, and $\pi(15) = e^{-6} \pi(7)$. The proposal steps up or down with probability $\frac12$ each. To get from one mode to the other the chain must pass the states near $15$. For $A = \{0, \ldots, 14\}$ we have $\pi(A) \approx 0.4998$ and only one way out, so
 $$ \Phi(A) = \frac{\pi(14) P(14, 15)}{\pi(A)} \approx 4.115 \cdot 10^{-4} , \qquad t_{\mathrm{mix}}(\tfrac14) \ge \frac{1}{4 \Phi(A)} \approx 607.5 . $$
-The program finds $\gamma \approx 1.574 \cdot 10^{-4}$ and $t_{\mathrm{rel}} \approx 6352$. By @thm:mixt-spectral-bounds the mixing time is at least 4403. The powers of the $31 \times 31$ matrix give $t_{\mathrm{mix}}(\frac14) = 4432$.
+The program finds $\gamma \approx 1.574 \cdot 10^{-4}$. The smallest eigenvalue is about $-0.697$, so $\gamma_* = \gamma$ and $t_{\mathrm{rel}} \approx 6352$. By @thm:mixt-spectral-bounds the mixing time is at least 4403. The powers of the $31 \times 31$ matrix give $t_{\mathrm{mix}}(\frac14) = 4432$.
 :::
 
 ::: figure fig:mixt-metropolis {fig=p4-mixt-metropolis width=1.0 panels=2}
-The Metropolis chain of @ex:mixt-two-modes. In (a) the dashed line is the bottleneck between $14$ and $15$. In (b) a path from $7$, simulated with a fixed seed, first reaches the other mode $23$ after 4992 steps. In 20000 steps it crosses twice.
+The Metropolis chain of @ex:mixt-two-modes. In (a) the dashed line is the bottleneck between $14$ and $15$. In (b) a path from $7$, simulated with a fixed seed, first reaches the other mode $23$ after 4992 steps. It is back at $7$ after 14641 steps.
 :::
 
-Look at the first 4000 steps of the path. The chain moves all the time, its averages settle, and nothing in the output shows that half of the target is missing. A user who does not know $\pi$ would report one mode. If the constant $6$ in the target grows, then $\pi(15)/\pi(7)$ falls exponentially, and with it $\Phi(A)$. The mixing time then grows at least exponentially. For this reason much work on sampling is the search for proposals that jump over a bottleneck.
+Look at the first 4000 steps of the path. The chain moves all the time, and nothing in the output shows that half of the target is missing. A user who does not know $\pi$ would report one mode. If the constant $6$ in the target grows, then $\Phi(A)$ falls exponentially, and the mixing time grows at least exponentially (@exr:mixt-depth). For this reason much work on sampling is the search for proposals that jump over a bottleneck.
 
 ::: pitfall pit:mixt-conductance-local (Fast inside is not fast)
-Inside one mode the chain of the example settles within some hundred steps. Statistics from one long run in one mode measure this speed and not the mixing time. Runs from different starts can show the problem, but only if some of them start in different modes.
+Keep the chain of the example in $A = \{0, \ldots, 14\}$ by a rejection of the step to $15$. Then its mixing time is 20, against 4432 for the full chain. Statistics from one long run in one mode measure this speed and not the mixing time. Runs from different starts can show the problem, but only if some of them start in different modes.
 :::
 
 ::: check chk:mixt-conductance

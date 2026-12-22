@@ -22,8 +22,21 @@ for t in range(STEPS):
     y = x[t] + (1 if rng.random() < 0.5 else -1)
     x[t + 1] = y if 0 <= y <= 30 and rng.random() * PI[x[t]] < PI[y] else x[t]
 FIRST = int(np.argmax(x == 23))
-LEFT = float((x <= 14).mean())
-print("first visit to 23", FIRST, "share of the time in A", round(LEFT, 3))
+BACK = FIRST + int(np.argmax(x[FIRST:] == 7))
+assert (FIRST, BACK) == (4992, 14641)
+
+# The eigenvalues, the sign of the second eigenfunction, and the mixing time of the chain that is kept in A.
+root = np.sqrt(PI)
+values, vectors = np.linalg.eigh(P * root[:, None] / root[None, :])
+assert abs(values[0] + 0.697) < 5e-4 and abs((1 - values[-2]) * 1e4 - 1.574) < 5e-4
+f2 = vectors[:, -2] / root
+assert abs(f2[15]) < 1e-9 and (f2[:15] * f2[0] > 0).all() and (f2[16:] * f2[0] < 0).all()
+INNER = P[:15, :15].copy()
+INNER[14, 14] += P[14, 15]
+law, power, steps = PI[:15] / PI[:15].sum(), np.eye(15), 0
+while 0.5 * np.abs(power - law).sum(axis=1).max() > 0.25:
+    power, steps = power @ INNER, steps + 1
+assert steps == 20
 
 ALT = ("Panel a shows the target law as bars over the states 0 to 30, with equal modes at 7 and 23 and almost no mass "
        "near 15. A dashed line between 14 and 15 marks the bottleneck. Panel b shows a path of 20000 steps that "

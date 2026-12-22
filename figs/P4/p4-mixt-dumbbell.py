@@ -20,6 +20,9 @@ vol = deg.sum()
 assert vol == 2 * (N * N - N + 1) == 114
 phi = 0.5 * A[:N, N:].sum() / deg[:N].sum()
 assert abs(phi - 1 / 114) < 1e-15
+# The second eigenfunction is positive on one clique and negative on the other.
+second = np.linalg.eigh(A / np.sqrt(np.outer(deg, deg)))[1][:, -2]
+assert (second[:N] * second[0] > 0).all() and (second[N:] * second[0] < 0).all()
 
 R, D = 1.0, 3.6
 LEFT = [(R * math.cos(2 * math.pi * k / N), R * math.sin(2 * math.pi * k / N)) for k in range(1, N + 1)]

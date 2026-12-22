@@ -79,6 +79,6 @@ A simulated top-to-random shuffle of 8 cards. The columns are the times, with th
 
 ::: check chk:mixt-sst
 1. Does the first time that $B$ is on the top satisfy @eq:mixt-sst?
-2. Show that $s(t) \le \varepsilon$ gives $\pi(f) \ge 0$ and $\mathbb{E}_x[f(X_t)] \ge (1 - \varepsilon) \pi(f)$ for each $f \ge 0$.
+2. Let $s(t) \le \varepsilon$. Show that $\mathbb{E}_x[f(X_t)] \ge (1 - \varepsilon) \pi(f)$ for each function $f \ge 0$, where $\pi(f) = \sum_y \pi(y) f(y)$.
 3. A constant time $\tau = m$ is a strong stationary time for each start. What does this say about $P^m$?
 :::

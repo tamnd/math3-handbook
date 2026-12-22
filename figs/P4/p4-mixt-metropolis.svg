@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.81pt" height="139.47pt" viewBox="0 0 372.81 139.47">
-<!-- figure p4-mixt-metropolis from figs/P4/p4-mixt-metropolis.py, function metropolis; no label -->
-<metadata id="m3-figure">{"name": "p4-mixt-metropolis", "source": "figs/P4/p4-mixt-metropolis.py", "function": "metropolis", "labels": [], "sha256": "4a7dc51d8c169c6e4716367ae32fecd5b64360a3037a018f7cf049911b3ddf67", "alt": "Panel a shows the target law as bars over the states 0 to 30, with equal modes at 7 and 23 and almost no mass near 15. A dashed line between 14 and 15 marks the bottleneck. Panel b shows a path of 20000 steps that stays near 7 for a long time, crosses to the region near 23, and later crosses again."}</metadata>
+<!-- figure p4-mixt-metropolis from figs/P4/p4-mixt-metropolis.py, function metropolis; fig:mixt-metropolis -->
+<metadata id="m3-figure">{"name": "p4-mixt-metropolis", "source": "figs/P4/p4-mixt-metropolis.py", "function": "metropolis", "labels": ["fig:mixt-metropolis"], "sha256": "3fecacdf4fca7da300e5745449dd8f6f8c1f3f2f83ad94b2876725a7271554b9", "alt": "Panel a shows the target law as bars over the states 0 to 30, with equal modes at 7 and 23 and almost no mass near 15. A dashed line between 14 and 15 marks the bottleneck. Panel b shows a path of 20000 steps that stays near 7 for a long time, crosses to the region near 23, and later crosses again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
