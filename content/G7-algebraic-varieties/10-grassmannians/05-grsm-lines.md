@@ -10,7 +10,7 @@ Let $F \ne 0$ be a form of degree $d \ge 1$ in $x_0, x_1, x_2, x_3$, and let $X 
 
 This is a guess. The **variety of lines on a surface** $X = V(F)$ is the set $\mathcal{L}(X)$ of the lines $L \in \mathrm{Gr}(2, 4)$ with $L \subset X$. It is a fibre of a projection of the incidence variety
 $$ J = \{ (L, [F]) \in \mathrm{Gr}(2, 4) \times \mathbb{P}(S_d) : F = 0 \text{ on } L \} \ \to \ \mathbb{P}(S_d) $$ {#eq:grsm-lines-incidence}
-of @prop:grsm-incidence, so it is a closed subset of $\mathrm{Gr}(2, 4)$. Here $S = k[x_0, x_1, x_2, x_3]$. To say something about it, we need at least one surface that we know completely.
+of @prop:grsm-incidence, so it is a closed subset of $\mathrm{Gr}(2, 4)$. Here $S = k[x_0, x_1, x_2, x_3]$.
 
 ::: example ex:grsm-three-lines (A cubic surface with three lines)
 Write $x, y, z, w$ for the coordinates of $\mathbb{P}^3$, and let $X$ be the surface $xyz = w^3$. In the plane $w = 0$ the equation becomes $xyz = 0$. So $X$ contains the three lines $x = w = 0$, $y = w = 0$ and $z = w = 0$ (@fig:grsm-three-lines). There are no others.
@@ -48,7 +48,7 @@ The number of the lines on a smooth cubic surface is always the same. Chapter 11
 Part 3 is about the points of an open set, and not about all surfaces of degree $d \ge 4$. The surface $x^d + w^d = y^d + z^d$ contains the line $x = y$, $w = z$ for every $d$. A plane together with any surface of degree $d - 1$ is a surface of degree $d$ with infinitely many lines.
 :::
 
-The theorem is about lines over an algebraically closed field. @exr:grsm-f2-cubic asks for a smooth cubic surface over $\mathbb{F}_2$ that contains no line with equations over $\mathbb{F}_2$.
+Over other fields part 1 can fail. @exr:grsm-f2-cubic asks for a smooth cubic surface over $\mathbb{F}_2$ that contains no line with equations over $\mathbb{F}_2$.
 
 ## Other degrees and dimensions
 

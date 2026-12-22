@@ -4,7 +4,7 @@ title: Incidence varieties
 
 ## Two projections
 
-How large is the set of all lines in $\mathbb{P}^3$ that meet a given curve? A line has four parameters. To find the lines through a point of the curve, we first choose the point, with one parameter, and then a line through it, with two parameters. That makes three. But this chooses pairs, a point *and* a line, and not lines. A line that meets the curve in two points is counted twice.
+How large is the set of all lines in $\mathbb{P}^3$ that meet a given curve? We can choose a point of the curve, with one parameter, and then a line through it, with two parameters. But this counts pairs of a point *and* a line. A line that meets the curve in two points is counted twice.
 
 So we study the pairs themselves. First take all pairs of a point and a line through it:
 $$ I = \{ (x, L) \in \mathbb{P}^3 \times \mathrm{Gr}(2, 4) : x \in L \} . $$
@@ -48,7 +48,7 @@ Let $I_X$ be the set of the pairs $(x, L)$ with $x \in X \cap L$. By part 1 of @
 The set in question is the image $Z$ of $I_X$ in $\mathrm{Gr}(2, n)$. So it is closed (@cor:mrat-image) and irreducible. For its dimension choose a point $q \notin X$, a point $x \in X$ and the line $L$ through $q$ and $x$. The set $X \cap L$ is a closed subset of $L$. It is not $L$ and not empty, so it is finite. Hence the fibre of $I_X \to Z$ over $L$ has dimension $0$. By part 1 of @thm:vdim-fibres, $0 \ge \dim I_X - \dim Z$. Since $\dim Z \le \dim I_X$, the two dimensions are equal.
 :::
 
-For a point in $\mathbb{P}^3$ we get the plane $\Pi_x$, of dimension $2$. For a line in $\mathbb{P}^3$ we get dimension $3$, in agreement with the hyperplane section of @sec:grsm-klein. For a curve the dimension is $3$ too, so it was right to expect one condition. @exr:grsm-chow shows that there is one equation, and its degree is the number of points in which a general plane meets the curve. All lines meet a surface in $\mathbb{P}^3$: the dimension is $2 + 2 = 4$.
+For a point in $\mathbb{P}^3$ we get the plane $\Pi_x$, of dimension $2$. For a line in $\mathbb{P}^3$ we get dimension $3$, in agreement with the hyperplane section of @sec:grsm-klein. For a curve the dimension is $3$, too. @exr:grsm-chow shows that there is one equation, and its degree is the number of points in which a general plane meets the curve. All lines meet a surface in $\mathbb{P}^3$: the dimension is $2 + 2 = 4$.
 
 ## Flags
 

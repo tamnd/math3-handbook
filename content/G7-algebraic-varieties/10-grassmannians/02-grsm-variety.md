@@ -14,7 +14,7 @@ $$ M = \begin{pmatrix} 1 & 0 & 2 & 3 \\ 0 & 1 & 4 & 5 \end{pmatrix} , \qquad (p_
 The six numbers are not independent: $p_{01}p_{23} - p_{02}p_{13} + p_{03}p_{12} = -2 + 12 - 10 = 0$. Two other points $[1 : 1 : 6 : 8]$ and $[1 : -1 : -2 : -2]$ of $L$ give $-2$ times these numbers, because the change of basis has the determinant $-2$.
 :::
 
-What do we know from A2? By @prop:wedge-subspace the point $[p_I(W)]$ determines $W$, for every $r$. For $r = 2$, @thm:wedge-decomposable describes the points that arise by quadratic equations. Both hold over every field. Now we want a closed set for every $r$. The next proof finds equations of a higher degree, and it needs no computation with minors.
+By @prop:wedge-subspace the point $[p_I(W)]$ determines $W$. For $r = 2$, @thm:wedge-decomposable describes the points that arise by quadratic equations. The next proof finds equations of a higher degree for every $r$.
 
 ::: theorem thm:grsm-embedding (Subspaces form a projective variety)
 Let $0 < r < n$ and $N = \binom{n}{r} - 1$. The map
@@ -81,7 +81,7 @@ A line that lies in the plane $x_0 = 0$, or in the plane $x_1 = 0$, or that meet
 
 ## Between lines and coordinates
 
-The proof of @prop:grsm-charts is also a method. From a point of $\mathbb{P}^N$ we can find the subspace, if there is one.
+The proof of @prop:grsm-charts also gives a method to find the subspace.
 
 ::: algorithm alg:grsm-plucker (Plücker coordinates and back)
 *Input:* six elements $p_{01}, p_{02}, p_{03}, p_{12}, p_{13}, p_{23}$ of a field, not all $0$. *Output:* two points that span the line with these Plücker coordinates, or the answer that there is no such line.
@@ -111,7 +111,6 @@ return u, v, false // all six numbers are 0
 ```
 
 ::: check chk:grsm-variety
-1. How many Plücker coordinates has a point of $\mathrm{Gr}(3, 6)$, and what is the dimension of this variety?
-2. Find a line in $\mathbb{P}^3$ for which exactly one of the six coordinates $p_{ij}$ is not $0$. How many such lines are there?
-3. Which line has the coordinates $(p_{01}, p_{02}, p_{03}, p_{12}, p_{13}, p_{23}) = (0, 1, 1, 1, 1, 0)$?
+1. Find a line in $\mathbb{P}^3$ for which exactly one of the six coordinates $p_{ij}$ is not $0$. How many such lines are there?
+2. Which line has the coordinates $(p_{01}, p_{02}, p_{03}, p_{12}, p_{13}, p_{23}) = (0, 1, 1, 1, 1, 0)$?
 :::

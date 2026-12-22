@@ -11,9 +11,8 @@ title: Solutions
 :::
 
 ::: answer chk:grsm-variety
-1. There are $\binom{6}{3} = 20$ coordinates, and the dimension is $3 \cdot 3 = 9$.
-2. The line through the coordinate points $[e_i]$ and $[e_j]$ has only the coordinate $p_{ij} \ne 0$. There are $6$ such lines, because a point of the Grassmannian determines the line.
-3. The relation holds, since $-1 + 1 = 0$. For $a = 0$ and $b = 2$, @alg:grsm-plucker gives the points $[0 : 0 : 1 : 1]$ and $[-1 : -1 : 0 : 0]$. So it is the line through $[0 : 0 : 1 : 1]$ and $[1 : 1 : 0 : 0]$.
+1. The line through the coordinate points $[e_i]$ and $[e_j]$ has only the coordinate $p_{ij} \ne 0$. There are $6$ such lines, because a point of the Grassmannian determines the line.
+2. The relation holds, since $-1 + 1 = 0$. For $a = 0$ and $b = 2$, @alg:grsm-plucker gives the points $[0 : 0 : 1 : 1]$ and $[-1 : -1 : 0 : 0]$. So it is the line through $[0 : 0 : 1 : 1]$ and $[1 : 1 : 0 : 0]$.
 :::
 
 ::: answer chk:grsm-klein

@@ -6,7 +6,7 @@ title: Schubert varieties
 
 Row reduction gives every subspace exactly one matrix in reduced echelon form. If we sort the subspaces by the places of the pivots, the Grassmannian falls into simple pieces.
 
-Look at $\mathrm{Gr}(2, 4)$. The two pivots stand in two of the four columns, so there are six cases (@fig:grsm-cells). In each case the entries marked by a star are free. So the case with the pivots in the columns $0$ and $1$ has four parameters, and the case with the pivots in the columns $2$ and $3$ is one line.
+Look at $\mathrm{Gr}(2, 4)$. The two pivots stand in two of the four columns, so there are six cases (@fig:grsm-cells). In each case the entries marked by a star are free.
 
 ::: figure fig:grsm-cells {fig=g7-grsm-cells width=0.95}
 The six reduced echelon forms of $\mathrm{Gr}(2, 4)$ with the columns $0, 1, 2, 3$, sorted by the number of free entries. A segment goes from a form up to a form that can become it in the limit. The points of the lower cell are then in the closure of the higher one.
@@ -40,8 +40,6 @@ $$ \sum_I q^{d(I)} = \prod_{i = 0}^{r - 1} \frac{q^n - q^i}{q^r - q^i} . $$ {#eq
 
    *Two counts.* By part 1 there are $q^{d(I)}$ of them with the pivots in $I$. This gives the sum. For the product, count the lists of $r$ independent vectors in $\mathbb{F}_q^n$. After $i$ vectors, the next one must be outside a space with $q^i$ elements. So there are $\prod_{i = 0}^{r - 1} (q^n - q^i)$ lists. Each subspace has $\prod_{i = 0}^{r - 1} (q^r - q^i)$ such lists as bases.
 :::
-
-For $r = 1$ the cell $C_{\{ i \}}$ is the set of the points $[0 : \dots : 0 : 1 : x_{i + 1} : \dots : x_{n - 1}]$. So the theorem contains the decomposition of $\mathbb{P}^{n - 1}$ into affine spaces and the count of @prop:pvar-count-space.
 
 ::: example ex:grsm-count (Lines in space over a finite field)
 We write $C_{01}$ for $C_{\{ 0, 1 \}}$, and so on. For $\mathrm{Gr}(2, 4)$ the numbers $d(I)$ are

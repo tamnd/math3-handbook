@@ -51,7 +51,7 @@ Three skew lines lie on one quadric surface, and their transversals are the line
 4. Find the zeros $[s : t]$ of the form in $\mathbb{P}^1(K)$. Return the lines $sm + tn$.
 :::
 
-In step 2 the answer is right: a space of dimension at least $3$ gives a projective space of dimension at least $2$. Its intersection with the hypersurface $Q = 0$ has dimension at least $1$ (@cor:vdim-many-equations). The function `Transversals` in `examples/G7/grassmannian` works over $\mathbb{F}_p$. For the golden ratio matrix it finds two lines over $\mathbb{F}_{11}$, one line over $\mathbb{F}_5$ and no line over $\mathbb{F}_2$ and $\mathbb{F}_3$. Over $\mathbb{F}_{11}$ the eigenvalues are $8$ and $4$, since $8 + 4 = 1$ and $8 \cdot 4 = -1$ there.
+In step 2 the answer is right: a space of dimension at least $3$ gives a projective space of dimension at least $2$. Its intersection with the hypersurface $Q = 0$ has dimension at least $1$ (@cor:vdim-many-equations). The function `Transversals` in `examples/G7/grassmannian` works over $\mathbb{F}_p$. For the golden ratio matrix it finds two lines over $\mathbb{F}_{11}$, one line over $\mathbb{F}_5$ and no line over $\mathbb{F}_2$ and $\mathbb{F}_3$.
 
 ## Rules for special positions
 

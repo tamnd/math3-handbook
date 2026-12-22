@@ -6,9 +6,8 @@ title: Summary
 - The charts $p_I \ne 0$ are affine spaces $\mathbb{A}^{r(n - r)}$. So $\mathrm{Gr}(r, n)$ is smooth, irreducible and rational, of dimension $r(n - r)$ (@prop:grsm-charts).
 - The lines of $\mathbb{P}^3$ form the Klein quadric $Q = 0$ in $\mathbb{P}^5$. Two lines meet or are equal if and only if $B(p, p') = 0$. The planes in the quadric are the sets $\Pi_a$ and $\Pi_h$, and its lines are the pencils (@prop:grsm-klein).
 - An incidence variety consists of pairs in a given position. The fibres of one projection give its dimension and show that it is irreducible, and the other projection answers the question (@prop:grsm-incidence).
-- The lines that meet an irreducible curve in $\mathbb{P}^3$ form an irreducible variety of dimension $3$ (@prop:grsm-meeting).
 - Every surface of degree $3$ in $\mathbb{P}^3$ contains a line, and a general one contains only finitely many. A general surface of degree $d \ge 4$ contains none (@thm:grsm-lines-surfaces).
-- The reduced echelon form sorts the subspaces into $\binom{n}{r}$ Schubert cells, and each cell is an affine space. Over $\mathbb{F}_q$ this gives the number of the subspaces (@thm:grsm-cells). There are $(q^2 + 1)(q^2 + q + 1)$ lines in $\mathbb{P}^3$ over $\mathbb{F}_q$.
+- The reduced echelon form sorts the subspaces into $\binom{n}{r}$ Schubert cells, and each cell is an affine space. Over $\mathbb{F}_q$ this gives the number of the subspaces (@thm:grsm-cells).
 - If $\Delta \ne 0$, exactly two lines meet four given lines in $\mathbb{P}^3$. In suitable coordinates the transversals belong to the eigenlines of a $2 \times 2$ matrix (@thm:grsm-four-lines).
 - The Schubert calculus writes "and" as a product and "or" as a sum. For lines in $\mathbb{P}^3$ it gives $\sigma_1^4 = 2\sigma_{22}$ (@prop:grsm-rules). In characteristic $0$ the numbers are correct for general flags in every Grassmannian (@thm:grsm-schubert, stated).
 
