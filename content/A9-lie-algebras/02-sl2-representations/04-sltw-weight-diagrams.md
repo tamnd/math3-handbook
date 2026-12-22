@@ -26,13 +26,13 @@ So along the even weights the multiplicities rise up to the weight $0$ and then 
 The [weight diagram]{.idx} of a module $V$ of finite dimension over $\mathfrak{sl}_2$ is the row of integers with $n_\lambda$ dots stacked over each integer $\lambda$.
 :::
 
-::: figure fig:sltw-weight-diagram {fig=a9-sltw-weight-diagram width=0.8}
-The weight diagram of a module of dimension $14$. The multiplicities for the weights from $-4$ to $4$ are $1, 0, 3, 1, 4, 1, 3, 0, 1$. The filled dots over $0$ and $1$ are the ones that @cor:sltw-count counts.
-:::
-
 @fig:sltw-weight-diagram shows an example. Suppose that $V$ is a direct sum of irreducible modules, and let $a_m$ be the number of summands isomorphic to $V(m)$. Then @eq:sltw-count-strings with one $j$ for each summand gives $n_m = a_m + a_{m+2} + a_{m+4} + \dots$ for $m \ge 0$, so
 $$ a_m = n_m - n_{m+2} \qquad (m \ge 0) . $$ {#eq:sltw-multiplicity}
 In particular the numbers $a_m$ depend only on $V$, not on the way in which it was written as a sum.
+
+::: figure fig:sltw-weight-diagram {fig=a9-sltw-weight-diagram width=0.8}
+The weight diagram of a module of dimension $14$. The multiplicities for the weights from $-4$ to $4$ are $1, 0, 3, 1, 4, 1, 3, 0, 1$. The filled dots over $0$ and $1$ are the ones that @cor:sltw-count counts.
+:::
 
 ::: corollary cor:sltw-count (The number of summands)
 Let the module $V$ of finite dimension over $\mathfrak{sl}_2(\mathbb{C})$ be a direct sum of irreducible modules. The number of summands is $\dim V_0 + \dim V_1$.
@@ -42,14 +42,14 @@ Let the module $V$ of finite dimension over $\mathfrak{sl}_2(\mathbb{C})$ be a d
 The weights of $V(m)$ are $m, m - 2, \dots, -m$, each with multiplicity $1$. If $m$ is even, $0$ is a weight of $V(m)$ and $1$ is not. If $m$ is odd, $1$ is a weight and $0$ is not. So each summand adds exactly $1$ to $\dim V_0 + \dim V_1$.
 :::
 
-::: figure fig:sltw-strings {fig=a9-sltw-strings width=0.8}
-The diagram of @fig:sltw-weight-diagram cut into strings, one row for each summand. There are $1$ string of length $5$, $2$ of length $3$, $1$ of length $2$ and $1$ of length $1$. The module is $V(4) \oplus V(2) \oplus V(2) \oplus V(1) \oplus V(0)$.
-:::
-
 ::: example ex:sltw-read-diagram (Cutting a diagram)
 For the diagram of @fig:sltw-weight-diagram, $n_4 = 1$, $n_3 = 0$, $n_2 = 3$, $n_1 = 1$ and $n_0 = 4$. The formula @eq:sltw-multiplicity gives
 $$ a_4 = 1, \qquad a_3 = 0, \qquad a_2 = 3 - 1 = 2, \qquad a_1 = 1 - 0 = 1, \qquad a_0 = 4 - 3 = 1 . $$
 So the summands are $V(4)$, $V(2)$ twice, $V(1)$ and $V(0)$ (@fig:sltw-strings). The dimensions add to $5 + 3 + 3 + 2 + 1 = 14$, and the number of summands is $n_0 + n_1 = 4 + 1 = 5$.
+:::
+
+::: figure fig:sltw-strings {fig=a9-sltw-strings width=0.8}
+The diagram of @fig:sltw-weight-diagram cut into strings, one row for each summand. There are $1$ string of length $5$, $2$ of length $3$, $1$ of length $2$ and $1$ of length $1$. The module is $V(4) \oplus V(2) \oplus V(2) \oplus V(1) \oplus V(0)$.
 :::
 
 We can also take off the longest string first. This finds out when a list of numbers belongs to no module.

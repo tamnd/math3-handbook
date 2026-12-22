@@ -30,11 +30,11 @@ Let $0 \le 2s \le m + n$. If $s \le n$, then $s \le m$ too, and $j$ can be each 
 Put $k = m + n - 2s \ge 0$. By @eq:sltw-multiplicity the number of summands $V(k)$ is the multiplicity for $s$ minus the multiplicity for $s - 1$. It is $(s + 1) - s = 1$ for $0 \le s \le n$, and $(n + 1) - (n + 1) = 0$ for $s > n$. The values $s = 0, \dots, n$ give $k = m + n, m + n - 2, \dots, m - n$.
 :::
 
+The hooks in @fig:sltw-clebsch-gordan prove the count again by a picture: the outer hook goes along the first row and down the last column. It has $m + n + 1$ cells, and what remains is the grid for $V(m - 1) \otimes V(n - 1)$. But a hook need not span a submodule. For example $f(v_0 \otimes w_0) = v_1 \otimes w_0 + v_0 \otimes w_1$ is not in the span of the first row and the last column. @exr:sltw-clebsch-gordan-vectors finds vectors that generate the summands.
+
 ::: figure fig:sltw-clebsch-gordan {fig=a9-sltw-clebsch-gordan width=0.9}
 The grid of @fig:sltw-tensor-grid cut into hooks. The outer hook runs through the weights $5, 3, 1, -1, -3, -5$ of $V(5)$, the next one through $3, 1, -1, -3$, and the last one through $1, -1$. On the right each hook is a string.
 :::
-
-The hooks in @fig:sltw-clebsch-gordan prove the count again by a picture: the outer hook goes along the first row and down the last column. It has $m + n + 1$ cells, and what remains is the grid for $V(m - 1) \otimes V(n - 1)$. But a hook need not span a submodule. For example $f(v_0 \otimes w_0) = v_1 \otimes w_0 + v_0 \otimes w_1$ is not in the span of the first row and the last column. @exr:sltw-clebsch-gordan-vectors finds vectors that generate the summands.
 
 ::: example ex:sltw-small-tensors (Small tensor products)
 The formula gives $V(1) \otimes V(1) = V(2) \oplus V(0)$, with the dimensions $4 = 3 + 1$. By @ex:sltw-primitive-adjoint the primitive vectors are $x \otimes x$ and $x \otimes y - y \otimes x$. The summand $V(2)$ has the basis $x \otimes x$, $x \otimes y + y \otimes x$, $y \otimes y$, the symmetric tensors. The summand $V(0)$ is spanned by the antisymmetric tensor.
