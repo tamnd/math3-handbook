@@ -64,7 +64,7 @@ Therefore $i(t) = i(t_*) + m(t_*)$ for $t > t_*$ near $t_*$. So $i$ is a step fu
 ::: example ex:svar-sphere-index (The index on a sphere)
 On $S^n$, $n \ge 2$, the conjugate points on a geodesic of unit speed are at the times $j\pi$, each with the multiplicity $n - 1$ (@ex:jac-sphere). So a geodesic of length $L$ has the index $(n - 1) \cdot \#\{j \ge 1 : j\pi < L\}$. We can check this without the theorem. For a parallel unit field $E \perp \gamma'$ and $j \ge 1$ the field $V_j = \sin\frac{j\pi t}{L} E$ has
 $$ I(V_j, V_j) = \lambda_j \int_0^L |V_j|^2 \, dt , \qquad \lambda_j = \frac{j^2 \pi^2}{L^2} - 1 . $$ {#eq:svar-eigenvalues}
-The fields $V_j$, for all $j$ and for $n - 1$ orthonormal $E$, are orthogonal for $I$. By Fourier series each field in $\mathcal{V}$ is a sum of them. So the index is the number of negative $\lambda_j$, each counted $n - 1$ times (@fig:svar-index). On $S^3$ it is $0$, $2$, $4$ and $6$ for $L = 3$, $4$, $7$ and $10$.
+The fields $V_j$, for all $j$ and for $n - 1$ orthonormal $E$, are orthogonal for $I$. By Fourier series each $V \in \mathcal{V}$ is a sum $\sum a_j V_j$, and $V'$ is the sum of the $a_j V_j'$ in the mean. So $I(V, V) = \sum a_j^2 I(V_j, V_j)$, and the index is the number of negative $\lambda_j$, each counted $n - 1$ times (@fig:svar-index). On $S^3$ it is $0$, $2$, $4$ and $6$ for $L = 3$, $4$, $7$ and $10$.
 :::
 
 ::: figure fig:svar-index {fig=g8-svar-index width=1.0}

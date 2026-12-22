@@ -149,7 +149,7 @@ The sum of $\mathrm{II}_B(E_i, E_i)$ over $i$ is the mean curvature vector of $B
 :::
 
 ::: solution exr:svar-cpn-index
-By @ex:jac-cpn there is an orthonormal basis of the normal Jacobi fields with $J(0) = 0$, in the sense that their values are orthogonal at each time. One has the length $\frac12 |\sin 2t|$ and two have the length $|\sin t|$. So a combination vanishes at a time $t > 0$ exactly if each field in it does.
+By @ex:jac-cpn there is a basis of the normal Jacobi fields with $J(0) = 0$ whose values are orthogonal at each time. One has the length $\frac12 |\sin 2t|$ and two have the length $|\sin t|$. So a combination vanishes at a time $t > 0$ exactly if each field in it does.
 
 - At $t = \frac{\pi}{2}, \frac{3\pi}{2}, \frac{5\pi}{2}, \dots$ only the first field vanishes. The multiplicity is $1$.
 - At $t = \pi, 2\pi, \dots$ all three vanish. The multiplicity is $3$.

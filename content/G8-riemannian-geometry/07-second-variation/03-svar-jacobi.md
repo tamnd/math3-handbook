@@ -28,7 +28,7 @@ The field $J$ has the constant function $w(b)$ in place of $w$, since $Aw(b)$ gi
 *The general case.* The field $W = V - J$ is in $\mathcal{V}$. By @eq:svar-parts $I(J, W) = 0$, so $I(V, V) = I(J, J) + I(W, W)$. By the first case $I(W, W) \ge 0$, with equality only for $W = 0$.
 :::
 
-The mixed terms are a derivative because $A'^{\mathsf{T}} A$ is symmetric. Chapters 8 and 9 use the lemma for $V(0) = 0$.
+The mixed terms are a derivative because $A'^{\mathsf{T}} A$ is symmetric. Chapter 9 uses the lemma for $V(0) = 0$.
 
 ## Before the first conjugate point
 
@@ -61,7 +61,7 @@ Let $J \ne 0$ be a Jacobi field with $J(0) = 0$ and $J(t_0) = 0$. It is orthogon
 On the sphere the argument is visible (@fig:svar-corner). Go to $-p$ along another half great circle, and then on along $\gamma$. This broken curve is as long as $\gamma$, and we can cut its corner at $-p$.
 
 ::: figure fig:svar-corner {fig=g8-svar-corner width=1.0}
-(a) The geodesic $\gamma$ of length $4$ on $S^2$ passes the conjugate point $-p$. The dashed curve goes to $-p$ along another half circle, at the angle $0.5$ from $\gamma$, and has the length $4$ too. The short cut makes it shorter. (b) The corner in coordinates along $\gamma$ and across it, with the lengths of the three parts.
+(a) The geodesic $\gamma$ of length $4$ on $S^2$ passes the conjugate point $-p$. The dashed curve goes to $-p$ along another half circle, at the angle $0.5$ from $\gamma$. With the rest of $\gamma$ it has the length $4$ too. The short cut makes it shorter. (b) The corner in coordinates along $\gamma$ and across it, with the lengths of the three parts.
 :::
 
 At the conjugate point itself, for $b = t_0$, nothing is decided. A half great circle on $S^2$ is a shortest curve. But take a surface and a direction $\alpha$ where the distance $\rho(\alpha)$ to the first conjugate point $c(\alpha)$ has $\rho'(\alpha) \ne 0$. By @eq:jac-envelope a neighbouring geodesic, followed by a part of the conjugate locus, leads to $c(\alpha)$ and has the same length $\rho(\alpha)$. The conjugate locus is not a geodesic there: otherwise all geodesics that touch it would be the same. So this curve can be made shorter, and $\gamma_\alpha$ is not shortest among near curves up to $c(\alpha)$.

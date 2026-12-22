@@ -63,7 +63,7 @@ By @def:svar-cut-point the points of $\gamma_\xi$ after the cut point are exactl
 ::: algorithm alg:svar-cut (Cut point on a surface)
 Input: the function $F(\beta, s) = \exp_p(s \, u(\beta))$, its fan with the time step $h$, and a direction $\alpha$.
 
-1. For a time $t = mh$ look for a shorter geodesic to $q = F(\alpha, t)$. At each point of the fan that is nearer to $q$ than its neighbours, start Newton's method for $F(\beta, s) = q$. Accept a solution with $s < t$ and $\beta \ne \alpha$.
+1. For a time $t = mh$ look for a shorter geodesic to $q = F(\alpha, t)$. At each point of the fan that is nearer to $q$ than its neighbours, and not farther than $2h$, start Newton's method for $F(\beta, s) = q$. Its linear equations are solved by least squares. Accept a solution with $s < t$ and $\beta$ not near $\alpha$.
 2. Bisect over $m$ to find the first $m$ for which there is one. It is a little after the cut point.
 3. From this solution start Newton's method for $F(\alpha, c) = F(\beta, c)$ in the unknowns $\beta$ and $c$. Return $c$ and $\beta$.
 :::
@@ -74,13 +74,13 @@ On the torus $\mathbb{R}^2/\mathbb{Z}^2$, with $72$ directions and $30$ times up
 
 ## The cut locus of a point of an ellipsoid
 
-We take the ellipsoid with the half axes $1$, $1.2$, $1.5$ and the point $p = (0.7821, 0.5127, 0.6804)$ of @sec:jac-computing. A direction is given by its angle in the tangent plane: $0$ is horizontal and points east, $\frac{\pi}{2}$ points up. The fan has $90$ directions and $60$ times up to $4.2$, and the geodesics are computed with steps of length $0.05$. For $20$ directions with equal angles the cut distances go from $2.93808$ to $3.62195$ (@fig:svar-cut-ellipsoid). Each one is smaller than the distance to the first conjugate point, by at least $0.0129$. For the direction $1$ the program gives $3.1524465$, and with half the step the result changes by $3 \cdot 10^{-7}$.
+We take the ellipsoid with the half axes $1$, $1.2$, $1.5$ and the point $p = (0.7821, 0.5127, 0.6804)$ of @sec:jac-computing. A direction is given by its angle in the tangent plane: $0$ is horizontal and points east, $\frac{\pi}{2}$ points up. The fan has $90$ directions and $60$ times up to $4.2$, and the geodesics are computed with steps of length $0.05$. For $20$ directions with equal angles the cut distances go from $2.93808$ to $3.62195$ (@fig:svar-cut-ellipsoid). Each one is smaller than the distance to the first conjugate point, by at least $0.0128$. For the direction $1$ the program gives $3.1524465$, and with half the step the result changes by less than $3 \cdot 10^{-7}$.
 
 ::: figure fig:svar-cut-ellipsoid {fig=g8-svar-cut-ellipsoid width=1.0}
 (a) The cut locus (thick) of $p$, seen from the opposite side, inside the conjugate locus with its four cusps, and two geodesics of the same length to one cut point. (b) The cut distance and the distance to the first conjugate point as functions of the direction. They touch at the directions $1.7209$ and $4.8625$.
 :::
 
-The computed points form an arc. The two geodesics to a cut point have the directions $\alpha$ and $\beta$ with $\alpha + \beta = 3.4419$ modulo $2\pi$, so they lie symmetric to the line with the angle $1.7209$. For $\alpha = 1.7209$ and for the opposite direction the two become one, and the cut point is the first conjugate point, at the distances $2.92666$ and $3.45612$. These are the two ends of the arc. Itoh and Kiyohara proved that the cut locus of a point of an ellipsoid is an arc of the curvature line through the opposite point $-p$ [@itohkiyohara2004]. This agrees with @thm:svar-cut-domain: the sphere without an arc is an open disc.
+The computed points form an arc. The two geodesics to a cut point have the directions $\alpha$ and $\beta$ with $\alpha + \beta = 3.4419$ modulo $2\pi$, so they lie symmetric to the line with the angle $1.7209$. For $\alpha = 1.7209$ and for the opposite direction the two become one, and the cut point is the first conjugate point, at the distances $2.92666$ and $3.45612$. These are the two ends of the arc. Itoh and Kiyohara proved that on an ellipsoid with three different axes, the cut locus of a point that is not umbilic is an arc of the curvature line through the opposite point $-p$ [@itohkiyohara2004]. This agrees with @thm:svar-cut-domain: the sphere without an arc is an open disc.
 
 ::: check chk:svar-computing
 1. On $S^2$, use one piecewise linear field with $N = 2$ pieces on $[0, L]$. For which $L$ does it show that the index is at least $1$?

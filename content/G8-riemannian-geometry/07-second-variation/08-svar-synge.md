@@ -11,9 +11,9 @@ Let $M$ have positive sectional curvature, and let $\gamma \colon [0, L] \to M$ 
 :::
 
 ::: proof
-The map $f(s, t) = \exp(sE(t))$ is a homotopy of loops. The curves $s \mapsto f(s, t)$ are geodesics, so $Z = 0$. The end terms of the first variation cancel because $E$ and $\gamma'$ close, so $\frac{d}{ds} E(c_s)|_{s=0} = 0$. Since $E' = 0$, @eq:svar-energy gives
-$$ \frac{d^2}{ds^2} E(c_s) \Big|_{s=0} = I(E, E) = -\int_0^L K(E, \gamma') \, dt < 0 . $$ {#eq:svar-synge}
-So $E(c_s) < E(\gamma)$ for small $s \ne 0$, and $L(c_s)^2 \le 2L \, E(c_s) < 2L \, E(\gamma) = L^2$.
+The map $f(s, t) = \exp(sE(t))$ is a homotopy of loops. The curves $s \mapsto f(s, t)$ are geodesics, so $Z = 0$. Since $E' = 0$, the first derivative of the length $L(c_s)$ at $s = 0$ is $0$. By @eq:svar-length
+$$ \frac{d^2}{ds^2} L(c_s) \Big|_{s=0} = I(E, E) = -\int_0^L K(E, \gamma') \, dt < 0 . $$ {#eq:svar-synge}
+So $L(c_s) < L$ for small $s \ne 0$.
 :::
 
 @fig:svar-synge shows such loops on a spheroid.
@@ -48,7 +48,7 @@ Let $M$ be compact and connected with positive sectional curvature, and let $n$ 
 :::
 
 ::: proof
-If $M$ is not orientable, its orientation cover $\tilde{M} \to M$ is connected, compact and orientable, and it has $K > 0$ in the metric of @prop:rmet-covering-metric. By @thm:svar-synge $\tilde{M}$ is simply connected. The cover has two sheets, so $\pi_1(M)$ has two elements (@thm:covr-deck-group).
+If $M$ is orientable, it is simply connected by @thm:svar-synge. If it is not, its orientation cover $\tilde{M} \to M$ is connected, compact and orientable, and it has $K > 0$ in the metric of @prop:rmet-covering-metric. By @thm:svar-synge $\tilde{M}$ is simply connected. The cover has two sheets, so $\pi_1(M)$ has two elements (@thm:covr-deck-group).
 :::
 
 ::: example ex:svar-projective-product (Projective spaces and their products)

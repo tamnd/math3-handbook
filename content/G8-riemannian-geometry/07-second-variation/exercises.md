@@ -42,7 +42,7 @@ Show that two closed geodesics on a compact connected surface with $K > 0$ have 
 :::
 
 ::: exercise exr:svar-ricci-decay {level=3}
-Let $M$ be complete and connected, $p \in M$, $c > \frac14$ and $r_0 > 0$. Suppose that $\operatorname{Ric}(v, v) \ge (n - 1) \frac{c}{r^2} |v|^2$ at each point at the distance $r \ge r_0$ from $p$. Show that $M$ is compact. Use the function $f(t) = \sqrt{t} \sin(\alpha \log\frac{t}{a})$ on a ray. Show with @ex:svar-paraboloid that $c = \frac14$ is not enough.
+Let $M$ be complete and connected, $n \ge 2$, $p \in M$, $c > \frac14$ and $r_0 > 0$. Suppose that $\operatorname{Ric}(v, v) \ge (n - 1) \frac{c}{r^2} |v|^2$ at each point at the distance $r \ge r_0$ from $p$. Show that $M$ is compact. Use the function $f(t) = \sqrt{t} \sin(\alpha \log\frac{t}{a})$ on a ray. Show with @ex:svar-paraboloid that $c = \frac14$ is not enough.
 :::
 
 ::: exercise exr:svar-weinstein {level=3}
@@ -86,7 +86,7 @@ Take the ellipsoid and the point of @sec:svar-computing and the ten directions $
 :::
 
 ::: exercise exr:svar-lean {level=2 lean=true}
-Prove in Lean that the last expression in @eq:svar-myers-sum is negative for $L > \pi/\sqrt{k}$.
+Prove in Lean that the last expression in @eq:svar-myers-sum is negative for $L > \pi/\sqrt{k}$. Leave out the factor $n - 1$.
 
 ```lean
 example (L k : ℝ) (hk : 0 < k) (hL : Real.pi / Real.sqrt k < L) :

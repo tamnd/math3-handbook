@@ -5,7 +5,7 @@ title: Is the bound sharp?
 ## Positive curvature without a bound
 
 ::: example ex:svar-paraboloid (The paraboloid)
-The paraboloid $z = \frac12 (x^2 + y^2)$ is a closed subset of $\mathbb{R}^3$, so it is complete (@prop:hori-submanifold). At the distance $r$ from the axis its curvature is $K = (1 + r^2)^{-2} > 0$ by @prop:gcv-revolution, and it is not compact (@fig:svar-paraboloid). So in @thm:svar-bonnet-myers the bound $k$ cannot be replaced by $\operatorname{Ric} > 0$. The arc length on a meridian from the lowest point is $s = \frac12 (r \sqrt{1 + r^2} + \operatorname{arsinh} r)$. For large $r$ it is close to $\frac{r^2}{2}$, so $s^2 K \to \frac14$. If $\operatorname{Ric} \ge (n - 1) c/s^2$ far from a point at the distance $s$, with some $c > \frac14$, then $M$ is compact (@exr:svar-ricci-decay).
+The paraboloid $z = \frac12 (x^2 + y^2)$ is a closed subset of $\mathbb{R}^3$, so it is complete (@prop:hori-submanifold). At the distance $r$ from the axis its curvature is $K = (1 + r^2)^{-2} > 0$ by @prop:gcv-revolution, and it is not compact (@fig:svar-paraboloid). So in @thm:svar-bonnet-myers the bound $k$ cannot be replaced by $\operatorname{Ric} > 0$. The arc length on a meridian from the lowest point is $s = \frac12 (r \sqrt{1 + r^2} + \operatorname{arsinh} r)$. For large $r$ it is close to $\frac{r^2}{2}$, so $s^2 K \to \frac14$. If $\operatorname{Ric} \ge (n - 1) c/s^2$ far from a point at the distance $s$, with some $c > \frac14$, and $n \ge 2$, then $M$ is compact (@exr:svar-ricci-decay).
 :::
 
 ::: figure fig:svar-paraboloid {fig=g8-svar-paraboloid width=0.95}
@@ -42,7 +42,7 @@ $$ \operatorname{Ric}(X, X) = \frac14 \sum_{i=2}^{n} |[X, e_i]|^2 . $$ {#eq:svar
 Suppose that this is $0$. Then $[X, Y] = 0$ for all $Y \in \mathfrak{g}$. So $\exp(sX)$ commutes with $\exp(Y)$ for all $s$ and $Y$. The elements $\exp(Y)$ generate the connected group $G$, so all $\exp(sX)$ are in the centre. For small $|s|$ they are different, so the centre is infinite, a contradiction. Hence $\operatorname{Ric}(X, X) > 0$ on the unit sphere of $\mathfrak{g}$. Left translations are isometries, so $\operatorname{Ric} > 0$ on $G$, and @cor:svar-betti applies.
 :::
 
-Since $\operatorname{ad} X$ is skew, the right side of @eq:svar-group-ricci is $-\frac14 \operatorname{tr}(\operatorname{ad} X)^2$, which does not depend on the bi-invariant metric. The groups $SU(n)$ for $n \ge 2$ and $SO(n)$ for $n \ge 3$ have finite centres. The unitary group $U(n)$ does not: its centre is a circle, and $\pi_1(U(n)) \cong \mathbb{Z}$.
+Since $\operatorname{ad} X$ is skew, the right side of @eq:svar-group-ricci is $-\frac14 \operatorname{tr}(\operatorname{ad} X)^2$, which does not depend on the bi-invariant metric. The groups $SU(n)$ for $n \ge 2$ and $SO(n)$ for $n \ge 3$ have finite centres, since only multiples of the identity commute with the whole group. The centre of the unitary group $U(n)$ is a circle. Its fundamental group is infinite: the determinant maps the loop $\operatorname{diag}(e^{2\pi i t}, 1, \dots, 1)$ to a generator of $\pi_1(S^1)$.
 
 ::: check chk:svar-sharp
 1. Compute the bound and the diameter for the product of two spheres $S^2$ of radius $2$.

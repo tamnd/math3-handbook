@@ -47,7 +47,7 @@ The unit vectors of $TM$ form a compact set. So $\operatorname{Ric}$ has a posit
 :::
 
 ::: example ex:svar-no-metric (Manifolds without a metric of positive Ricci curvature)
-The groups $\pi_1(S^1 \times S^{n-1})$, $n \ge 2$, and $\pi_1(T^n) = \mathbb{Z}^n$ are infinite (@prop:fgrp-product). So these compact manifolds have no metric with $\operatorname{Ric} > 0$. The same holds for $S^1 \times N$ with any compact connected $N$. For a surface $\operatorname{Ric} = Kg$. So a compact connected surface with $K > 0$ has a finite fundamental group, and by the list of surfaces (@thm:cw-classification, @prop:cw-surface-groups) it is $S^2$ or $\mathbb{R}P^2$.
+The groups $\pi_1(S^1 \times S^{n-1})$, $n \ge 2$, and $\pi_1(T^n) = \mathbb{Z}^n$ are infinite (@prop:fgrp-product). So these compact manifolds have no metric with $\operatorname{Ric} > 0$. The same holds for $S^1 \times N$ with any compact connected $N$. For a surface $\operatorname{Ric} = Kg$. So a compact connected surface with $K > 0$ has a finite fundamental group, and by the list of surfaces (@thm:cw-rado, which G5 states without proof, @thm:cw-classification and @prop:cw-surface-groups) it is $S^2$ or $\mathbb{R}P^2$.
 :::
 
 Chapter 12 proves $b_1(M) = 0$ with differential forms, and it also treats $\operatorname{Ric} \ge 0$.

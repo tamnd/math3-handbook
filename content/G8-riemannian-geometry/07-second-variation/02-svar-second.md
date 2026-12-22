@@ -56,11 +56,11 @@ Let $A$ and $B$ be embedded submanifolds with $\gamma(a) \in A$ and $\gamma(b) \
 $$ \langle Z, \gamma' \rangle \Big|_a^b = \langle \mathrm{II}_B(V, V), \gamma' \rangle(b) - \langle \mathrm{II}_A(V, V), \gamma' \rangle(a) . $$ {#eq:svar-ends}
 If $A$ and $B$ are totally geodesic, they are $0$.
 
-Which fields are critical? Let $V$ be smooth on the parts of the division $a = t_0 < t_1 < \dots < t_k = b$, and let $\Delta V'(t_i) = V'(t_i^+) - V'(t_i^-)$ be the jump at an inner time. On each part $\langle V', W' \rangle = \langle V', W \rangle' - \langle V'', W \rangle$, so
+Let $V$ be smooth on the parts of the division $a = t_0 < t_1 < \dots < t_k = b$, and let $\Delta V'(t_i) = V'(t_i^+) - V'(t_i^-)$ be the jump at an inner time. On each part $\langle V', W' \rangle = \langle V', W \rangle' - \langle V'', W \rangle$, so
 $$ I(V, W) = \langle V', W \rangle \Big|_a^b - \sum_{i=1}^{k-1} \langle \Delta V'(t_i), W(t_i) \rangle - \int_a^b \langle V'' + R_\gamma V, W \rangle \, dt . $$ {#eq:svar-parts}
-Take $A$ at the start only and $W(b) = 0$. For a Jacobi field $V$ the bilinear form of @eq:svar-length, with its end term, is
+Take $A$ at the start only and $W(b) = 0$. For a Jacobi field $V \perp \gamma'$ with $V(a) \in T_{\gamma(a)}A$, the bilinear form of @eq:svar-length, times $\ell$ and with its end term, is
 $$ I(V, W) - \langle \mathrm{II}_A(V, W), \gamma' \rangle(a) = -\langle V'(a) + S_{\gamma'} V(a), W(a) \rangle . $$ {#eq:svar-focal-term}
-It is $0$ for all $W(a) \in T_{\gamma(a)}A$ exactly if $V'(a) + S_{\gamma'} V(a) \perp T_{\gamma(a)}A$. This is the condition of @def:jac-focal: the critical fields are the $A$-Jacobi fields.
+The field $V$ is *critical* if this is $0$ for all $W(a) \in T_{\gamma(a)}A$, that is if $V'(a) + S_{\gamma'} V(a) \perp T_{\gamma(a)}A$. This is the condition of @def:jac-focal: the critical fields are the $A$-Jacobi fields.
 
 ::: example ex:svar-circle (The distance from a circle)
 In $\mathbb{R}^2$ let $A$ be a circle of radius $\rho$, and let $\gamma$ start at $A$, run straight to the centre and end after the length $b$ at a point $q$. The field $V(t) = (1 - \frac{t}{b}) E$ with a constant unit vector $E \perp \gamma'$ is tangent to $A$ at $t = 0$. There $\mathrm{II}_A(E, E)$ points to the centre and has the length $\frac{1}{\rho}$. So the second derivative of the length is $\frac{1}{b} - \frac{1}{\rho}$, which is negative for $b > \rho$. Behind the centre the segment is not shortest, not even among near curves from the circle to $q$. The centre is the focal point (@ex:jac-centres).
