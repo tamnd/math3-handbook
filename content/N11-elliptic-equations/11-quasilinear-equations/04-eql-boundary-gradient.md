@@ -28,7 +28,7 @@ An inequality of this kind is a **boundary gradient estimate**. It is the only s
 
 ## Domains that are curved outward
 
-When does a function satisfy the condition? Let $x_0$ and two other boundary points lie on one line, for example on a side of a square. On this side $l^- \le g \le l^+$, with equality at the inner point $x_0$. Two affine functions on a segment that are ordered and meet at an inner point are equal. So $g$ must be affine on the side. So the boundary must not contain segments. It must also not be curved inward: if $x_0$ is a mean value $\sum t_i x_i$ of other boundary points with $t_i > 0$, then $g(x_0) = \sum t_i \, g(x_i)$. The next condition excludes both, with a number.
+When does a function satisfy the condition? Let $x_0$ and two other boundary points lie on one line, for example on a side of a square. On this side $l^- \le g \le l^+$, with equality at the inner point $x_0$. Two affine functions on a segment that are ordered and meet at an inner point are equal. So $g$ must be affine on the side. Hence the boundary must not contain segments. It must also not be curved inward: if $x_0$ is a mean value $\sum t_i x_i$ of other boundary points with $t_i > 0$, then $g(x_0) = \sum t_i \, g(x_i)$. The next condition excludes both, with a number.
 
 ::: definition def:eql-uniformly-convex (Uniformly convex domains)
 A bounded open convex set $U \subset \mathbb{R}^n$ is a **uniformly convex domain** with the radius $R$ if for each $x_0 \in \partial U$ there is a ball of radius $R$ that contains $U$ and has $x_0$ on its boundary.
