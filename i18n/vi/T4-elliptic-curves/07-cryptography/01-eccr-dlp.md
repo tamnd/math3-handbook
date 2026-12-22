@@ -23,7 +23,7 @@ Lấy $E : y^2 = x^3 + x + 1$ trên $\mathbb{F}_{101}$ và $G = (8, 4)$, là m�
 $$ x(2G) = 62^2 - 2 \cdot 8 \equiv 91 , \qquad y(2G) = 62(8 - 91) - 4 \equiv 1 . $$
 Dây cung qua $G$ và $2G$ có hệ số góc $(1 - 4)/(91 - 8) = -3/83 \equiv 17$, và cho $3G = (89, 33)$. Tiếp tuyến tại $3G$ có hệ số góc $29/66 \equiv 54$, và cho $6G = (11, 38)$.
 
-Điểm $G$ có cấp 105. Thật vậy, $105G = O$, còn $35G$, $21G$ và $15G$ đều khác $O$. Vậy 105 chia hết $\#E(\mathbb{F}_{101})$. Chặn Hasse (@thm:ecff-hasse) cho $\#E(\mathbb{F}_{101}) \leq 102 + 2\sqrt{101} < 123$, nên $\#E(\mathbb{F}_{101}) = 105$ và $G$ sinh ra cả nhóm.
+Điểm $G$ có cấp 105. Thật vậy, $105G = O$, còn $35G$, $21G$ và $15G$ đều khác $O$. Vậy 105 chia hết $\#E(\mathbb{F}_{101})$. Cận Hasse (@thm:ecff-hasse) cho $\#E(\mathbb{F}_{101}) \leq 102 + 2\sqrt{101} < 123$, nên $\#E(\mathbb{F}_{101}) = 105$ và $G$ sinh ra cả nhóm.
 :::
 
 Các bội của $G$ đi qua cả 105 điểm, theo một thứ tự trông như ngẫu nhiên (@fig:eccr-opening). Điểm $Q = (64, 66)$ là $47G$, nhưng không có gì trong các tọa độ cho biết điều đó.

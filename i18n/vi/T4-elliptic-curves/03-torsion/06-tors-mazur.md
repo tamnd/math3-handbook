@@ -24,7 +24,7 @@ Vì sao danh sách dừng lại? Các bội của một điểm có cấp vô h�
 Cho $E$ được cho bởi một phương trình Weierstrass với hệ số nguyên và $\Delta \neq 0$. Khi đó $E$ chỉ có hữu hạn điểm $(x, y)$ với $x, y \in \mathbb{Z}$.
 :::
 
-Siegel chứng minh định lý này năm 1929 cho mọi đường cong afin có giống ít nhất 1 [@siegel1929]. Ta không đưa ra chứng minh, vốn dựa trên xấp xỉ Diophantus [@silverman2009, Section IX.3]. Nó không cho chặn nào về độ lớn của các điểm, nên nó không cho ta biết khi nào một phép tìm kiếm có thể dừng.
+Siegel chứng minh định lý này năm 1929 cho mọi đường cong afin có giống ít nhất 1 [@siegel1929]. Ta không đưa ra chứng minh, vốn dựa trên xấp xỉ Diophantus [@silverman2009, Section IX.3]. Nó không cho cận nào về độ lớn của các điểm, nên nó không cho ta biết khi nào một phép tìm kiếm có thể dừng.
 
 ## Định lý Mazur
 
@@ -94,7 +94,7 @@ Bảng cho một đường cong ứng với mỗi nhóm của @thm:tors-mazur. C
 
 Ba hàng đầu là $y^2 = x^3 - 2$, $x^3 + 8$ và $x^3 + 4$ từ các mục trước, với các điểm $(-2, 0)$ và $(0, 2)$ có cấp 2 và 3. Hàng $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ là $y^2 = x^3 - x$. Trong các hàng còn lại, $(0, 0)$ có cấp lớn nhất trong nhóm.
 
-Phần xoắn được xác định thế nào trong mỗi hàng? Hai chặn gặp nhau. Từ dưới, cấp của $(0, 0)$ được tính bằng cách cộng nó với chính nó. Trong bốn hàng cuối, đa thức chia bậc 2 $4x^3 + b_2x^2 + 2b_4x + b_6$ còn có ba nghiệm hữu tỉ, nên toàn bộ $E[2]$ là hữu tỉ. Từ trên, với mỗi số nguyên tố tốt $p$, phần xoắn có cấp nguyên tố cùng nhau với $p$ được nhúng vào $\tilde{E}(\mathbb{F}_p)$, theo dạng được trích dẫn của @thm:tors-reduction-injective. Trong mọi hàng, gcd của $\#\tilde{E}(\mathbb{F}_p)$ trên các số nguyên tố tốt lẻ $p < 30$ bằng cấp của nhóm được nêu, và gcd trên các số nguyên tố tốt với $30 < p < 60$ cũng vậy. Mỗi số nguyên tố $\ell$ vắng mặt trong một trong hai khoảng, nên phần $\ell$ của cấp phần xoắn chia hết cấp của nhóm được nêu. Phép thử `TestTateNormalForms` kiểm tra theo cách này mười một hàng có $a_4 = a_6 = 0$.
+Phần xoắn được xác định thế nào trong mỗi hàng? Hai cận gặp nhau. Từ dưới, cấp của $(0, 0)$ được tính bằng cách cộng nó với chính nó. Trong bốn hàng cuối, đa thức chia bậc 2 $4x^3 + b_2x^2 + 2b_4x + b_6$ còn có ba nghiệm hữu tỉ, nên toàn bộ $E[2]$ là hữu tỉ. Từ trên, với mỗi số nguyên tố tốt $p$, phần xoắn có cấp nguyên tố cùng nhau với $p$ được nhúng vào $\tilde{E}(\mathbb{F}_p)$, theo dạng được trích dẫn của @thm:tors-reduction-injective. Trong mọi hàng, gcd của $\#\tilde{E}(\mathbb{F}_p)$ trên các số nguyên tố tốt lẻ $p < 30$ bằng cấp của nhóm được nêu, và gcd trên các số nguyên tố tốt với $30 < p < 60$ cũng vậy. Mỗi số nguyên tố $\ell$ vắng mặt trong một trong hai khoảng, nên phần $\ell$ của cấp phần xoắn chia hết cấp của nhóm được nêu. Phép thử `TestTateNormalForms` kiểm tra theo cách này mười một hàng có $a_4 = a_6 = 0$.
 
 ::: check chk:tors-mazur
 1. Một đường cong trên $\mathbb{Q}$ có thể có một điểm hữu tỉ cấp 11 không? Cấp 12 thì sao?

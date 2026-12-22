@@ -10,7 +10,7 @@ Một đường cong trên $\mathbb{F}_q$ cũng là một đường cong trên m
 
 ## Các điểm trên các mở rộng
 
-Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$ với vết $a$. Theo chặn Hasse, đa thức $T^2 - aT + q$ có biệt thức $a^2 - 4q \le 0$. Vậy các nghiệm của nó là hai số phức liên hợp $\alpha$ và $\bar{\alpha}$, bằng nhau khi $a^2 = 4q$, với
+Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$ với vết $a$. Theo cận Hasse, đa thức $T^2 - aT + q$ có biệt thức $a^2 - 4q \le 0$. Vậy các nghiệm của nó là hai số phức liên hợp $\alpha$ và $\bar{\alpha}$, bằng nhau khi $a^2 = 4q$, với
 $$ \alpha + \bar{\alpha} = a , \qquad \alpha\bar{\alpha} = q , \qquad |\alpha| = \sqrt{q} . $$
 
 ::: theorem thm:ecff-extension-count (Các điểm trên các mở rộng)
@@ -63,13 +63,13 @@ Vậy toàn bộ dãy $N_1, N_2, \dots$ được mã hóa bởi $N_1$. Với $y^
 
 Cho $s$ phức và $T = q^{-s}$, để $\zeta_E(s) = Z(E/\mathbb{F}_q, q^{-s})$ là một hàm của $s$. Nó đóng vai trò của [[riemann-zeta-function|hàm zeta Riemann]]. Phương trình hàm của @thm:ecff-zeta-rational liên hệ $s$ với $1 - s$, vì $1/(q \cdot q^{-s}) = q^{-(1 - s)}$.
 
-Các không điểm của $\zeta_E$ là các $s$ với $1 - \alpha q^{-s} = 0$ hoặc $1 - \bar{\alpha}q^{-s} = 0$, tức là $q^s = \alpha$ hoặc $q^s = \bar{\alpha}$. Vì $|q^s| = q^{\operatorname{Re} s}$ và $|\alpha| = |\bar{\alpha}| = \sqrt{q}$, mọi không điểm đều có $\operatorname{Re} s = \tfrac12$. Đây là bản tương tự của [[riemann-hypothesis|giả thuyết Riemann]]. Nó tương đương với chặn Hasse. Nếu $a^2 > 4q$ thì các nghiệm của $T^2 - aT + q$ sẽ là hai số thực phân biệt có tích bằng $q$, nên một trong hai nghiệm sẽ có giá trị tuyệt đối lớn hơn $\sqrt{q}$. @fig:ecff-roots cho thấy các nghiệm ứng với các vết xuất hiện trên $\mathbb{F}_5$.
+Các không điểm của $\zeta_E$ là các $s$ với $1 - \alpha q^{-s} = 0$ hoặc $1 - \bar{\alpha}q^{-s} = 0$, tức là $q^s = \alpha$ hoặc $q^s = \bar{\alpha}$. Vì $|q^s| = q^{\operatorname{Re} s}$ và $|\alpha| = |\bar{\alpha}| = \sqrt{q}$, mọi không điểm đều có $\operatorname{Re} s = \tfrac12$. Đây là bản tương tự của [[riemann-hypothesis|giả thuyết Riemann]]. Nó tương đương với cận Hasse. Nếu $a^2 > 4q$ thì các nghiệm của $T^2 - aT + q$ sẽ là hai số thực phân biệt có tích bằng $q$, nên một trong hai nghiệm sẽ có giá trị tuyệt đối lớn hơn $\sqrt{q}$. @fig:ecff-roots cho thấy các nghiệm ứng với các vết xuất hiện trên $\mathbb{F}_5$.
 
 ::: figure fig:ecff-roots {fig=t4-ecff-roots width=0.7}
 18 nghiệm $\alpha$, $\bar{\alpha}$ của $T^2 - aT + 5$ ứng với chín vết $a = -4, \dots, 4$ được phép trên $\mathbb{F}_5$, trong mặt phẳng phức. Tất cả nằm trên đường tròn bán kính $\sqrt{5}$, và cặp nghiệm ứng với $a$ có phần thực $a/2$. Cặp $(-3 \pm i\sqrt{11})/2$ của $y^2 = x^3 + x + 1$ được đánh dấu.
 :::
 
-Weil đã chứng minh các khẳng định tương tự cho mọi đường cong xạ ảnh trơn $C$ giống $g$ trên $\mathbb{F}_q$. Hàm zeta có dạng $P(T)/((1 - T)(1 - qT))$, trong đó $P \in \mathbb{Z}[T]$ có bậc $2g$ và các nghiệm của nó có giá trị tuyệt đối $1/\sqrt{q}$. Với $g = 1$, đây là @thm:ecff-zeta-rational cùng với chặn Hasse. Năm 1949, Weil phỏng đoán các khẳng định tương tự cho các đa tạp ở mọi số chiều [@weil1949]. Bernard Dwork chứng minh tính hữu tỉ vào năm 1960, và Pierre Deligne chứng minh bản tương tự của giả thuyết Riemann vào năm 1974.
+Weil đã chứng minh các khẳng định tương tự cho mọi đường cong xạ ảnh trơn $C$ giống $g$ trên $\mathbb{F}_q$. Hàm zeta có dạng $P(T)/((1 - T)(1 - qT))$, trong đó $P \in \mathbb{Z}[T]$ có bậc $2g$ và các nghiệm của nó có giá trị tuyệt đối $1/\sqrt{q}$. Với $g = 1$, đây là @thm:ecff-zeta-rational cùng với cận Hasse. Năm 1949, Weil phỏng đoán các khẳng định tương tự cho các đa tạp ở mọi số chiều [@weil1949]. Bernard Dwork chứng minh tính hữu tỉ vào năm 1960, và Pierre Deligne chứng minh bản tương tự của giả thuyết Riemann vào năm 1974.
 
 ::: check chk:ecff-zeta
 1. Hãy tìm $\#E(\mathbb{F}_{125})$ của $y^2 = x^3 - x$, đường cong có 8 điểm trên $\mathbb{F}_5$.

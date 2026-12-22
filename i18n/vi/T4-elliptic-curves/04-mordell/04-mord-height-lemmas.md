@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mục này chứng minh các tính chất (b) và (c) của định lý xuống thang cho độ cao ngây thơ, cùng với một chặn trên cho $h(2P)$ mà @sec:mord-canonical cần. Các chứng minh đọc các công thức cộng và nhân đôi như các ánh xạ giữa các phân số và đếm chữ số.
+Mục này chứng minh các tính chất (b) và (c) của định lý xuống thang cho độ cao ngây thơ, cùng với một cận trên cho $h(2P)$ mà @sec:mord-canonical cần. Các chứng minh đọc các công thức cộng và nhân đôi như các ánh xạ giữa các phân số và đếm chữ số.
 
 ## Một mô hình nguyên
 
@@ -91,7 +91,7 @@ dùng được cho mọi $P$.
 Vậy phép nhân đôi không thể giản ước nhiều: một nhân tử chung của tử số và mẫu số của $x(2P)$ chia hết số nguyên cố định $R$.
 
 ::: example ex:mord-double-three-five (Nhân đôi trên đường cong y^2 = x^3 - 2)
-Ở đây $a = b = 0$ và $c = -2$, nên $\Phi = X^4 + 16XZ^3$ và $\Psi = 4X^3Z - 8Z^4$. Với $P = (3, 5)$, $\Phi(3, 1) = 129$ và $\Psi(3, 1) = 100$, nên $2P$ có $x = \tfrac{129}{100}$, như trong @prop:cubc-fermat-tangent. Định thức là $R = 2985984 = 1728^2$, và $\Delta = -1728$ cho đường cong này. Chặn của (c) là $\kappa'' = \log 17$.
+Ở đây $a = b = 0$ và $c = -2$, nên $\Phi = X^4 + 16XZ^3$ và $\Psi = 4X^3Z - 8Z^4$. Với $P = (3, 5)$, $\Phi(3, 1) = 129$ và $\Psi(3, 1) = 100$, nên $2P$ có $x = \tfrac{129}{100}$, như trong @prop:cubc-fermat-tangent. Định thức là $R = 2985984 = 1728^2$, và $\Delta = -1728$ cho đường cong này. Cận của (c) là $\kappa'' = \log 17$.
 :::
 
 Tổng quát, $R = \Delta^2$ cho mô hình @eq:mord-integral, với $\Delta = 16\operatorname{disc}(f)$, nhưng chứng minh chỉ dùng $R \neq 0$. Với $y^2 = x^3 - x$, ta tìm được $R = 4096 = 64^2$.

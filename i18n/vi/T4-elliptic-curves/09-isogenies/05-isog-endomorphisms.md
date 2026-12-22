@@ -33,7 +33,7 @@ với mọi số nguyên $m, n$, và $t^2 \leq 4d$ theo cùng mệnh đề đó.
 
 3. Với $K \subseteq \mathbb{C}$, mọi đẳng giống giữa các đường cong trên $\mathbb{C}$ đều đến từ một ánh xạ chỉnh hình giữa các xuyến của chúng [@silverman2009, Theorem VI.4.1]. Khi đó theo @thm:ctor-maps, $\operatorname{End}(E)$ là vành các $c \in \mathbb{C}$ với $c\Lambda \subseteq \Lambda$, và vành này giao hoán.
 
-Các khẳng định còn lại có trong [@silverman2009, Section III.9]. Đó là chặn 4 cho hạng, danh sách ba loại vành, và trường hợp một trường tổng quát có đặc số 0. Mối liên hệ với các đường cong siêu kỳ dị là [@silverman2009, Theorem V.3.1], và Deuring đã tìm ra nó [@deuring1941].
+Các khẳng định còn lại có trong [@silverman2009, Section III.9]. Đó là cận 4 cho hạng, danh sách ba loại vành, và trường hợp một trường tổng quát có đặc số 0. Mối liên hệ với các đường cong siêu kỳ dị là [@silverman2009, Theorem V.3.1], và Deuring đã tìm ra nó [@deuring1941].
 :::
 
 Với $\varphi$ trên $\mathbb{F}_q$, phần 1 chính là @lem:ecff-char-poly. Với $y^2 = x^3 + x + 1$ trên $\mathbb{F}_5$, nó cho $\varphi^2 + 3\varphi + 5 = 0$, nên $\varphi$ hành xử như $(-3 \pm \sqrt{-11})/2$.

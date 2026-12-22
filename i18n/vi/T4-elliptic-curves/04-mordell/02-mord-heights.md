@@ -24,7 +24,7 @@ Với mọi số thực $M \geq 1$, có nhiều nhất $(2M + 1)M$ số hữu t�
 Nếu $x = p/q$ ở dạng tối giản có $H(x) \leq M$, thì $p$ là một trong $2\lfloor M \rfloor + 1$ số nguyên thuộc $[-M, M]$, và $q$ là một trong $\lfloor M \rfloor$ số nguyên thuộc $[1, M]$. Các $x$ khác nhau cho các cặp $(p, q)$ khác nhau. Với khẳng định thứ hai, lấy $M = e^B$.
 :::
 
-Chặn này thô, và số lượng thật nhỏ hơn. Có ba số hữu tỉ có độ cao không quá 1, đó là $-1$, $0$ và $1$. Có bảy số có độ cao không quá 2, và 127 số có độ cao không quá 10 (@fig:mord-rationals).
+Cận này thô, và số lượng thật nhỏ hơn. Có ba số hữu tỉ có độ cao không quá 1, đó là $-1$, $0$ và $1$. Có bảy số có độ cao không quá 2, và 127 số có độ cao không quá 10 (@fig:mord-rationals).
 
 ::: figure fig:mord-rationals {fig=t4-mord-rationals width=0.95}
 127 số hữu tỉ có độ cao không quá 10 trên đoạn $[-10, 10]$, với vạch cao hơn ở các độ cao nhỏ hơn. Chúng dồn lại gần các phân số nhỏ có mẫu số nhỏ và thưa dần về phía $\pm 10$. Mỗi độ cao bị chặn cho một tập hữu hạn.

@@ -11,7 +11,7 @@ Tính $H$ và $h$ cho $-\tfrac32$ và cho $\tfrac{129}{100}$.
 :::
 
 ::: exercise exr:mord-count-three {level=1}
-Liệt kê các số hữu tỉ $x$ với $H(x) \leq 3$. Có bao nhiêu số như vậy, và số đó so với chặn trong chứng minh của @prop:mord-finite-height thế nào?
+Liệt kê các số hữu tỉ $x$ với $H(x) \leq 3$. Có bao nhiêu số như vậy, và số đó so với cận trong chứng minh của @prop:mord-finite-height thế nào?
 :::
 
 ::: exercise exr:mord-rank-x3-plus-1 {level=1}

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trên các số thực, một đa thức bậc $d$ có nhiều nhất $d$ nghiệm. Modulo một số nguyên tố, cùng chặn đó vẫn đúng, và sự kiện đơn giản này có những hệ quả mạnh. Modulo một hợp số thì nó sai.
+Trên các số thực, một đa thức bậc $d$ có nhiều nhất $d$ nghiệm. Modulo một số nguyên tố, cùng cận đó vẫn đúng, và sự kiện đơn giản này có những hệ quả mạnh. Modulo một hợp số thì nó sai.
 
 ::: definition def:zn-polynomial-congruence (Phương trình đồng dư đa thức)
 Cho $n \geq 2$ và cho $f(x) = c_d x^d + \dots + c_1 x + c_0$ có hệ số nguyên. Một **phương trình đồng dư đa thức** là một đồng dư thức $f(x) \equiv 0 \pmod n$. Các nghiệm modulo $n$ của nó là các lớp $x$ của $\mathbb{Z}/n\mathbb{Z}$ với $f(x) = 0$. Bậc của $f$ modulo $n$ là số $k$ lớn nhất với $n \nmid c_k$.

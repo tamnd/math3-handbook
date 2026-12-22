@@ -44,7 +44,7 @@ Nếu $q = 2$, thì $a$ lẻ và $d = 1$. Với một số nguyên tố lẻ $r$
 Bây giờ cho $a \geq 3$, và gọi $P$ là ước nguyên tố lớn nhất của $n$. Nếu $a^n - 1$ không có ước nguyên tố nguyên thủy nào, thì theo phần đầu, $\Phi_n(a)$ sẽ chia hết $P$. Nhưng mỗi căn nguyên thủy bậc $n$ của đơn vị $\zeta \neq 1$ có $|a - \zeta| > a - 1 \geq 2$, nên $|\Phi_n(a)| > 2^{\varphi(n)}$. Vì $P \mid n$, $\varphi(n) \geq P - 1$, và $2^{P-1} \geq P$. Vậy $|\Phi_n(a)| > P$, mâu thuẫn.
 :::
 
-Với $a = 2$, chặn $|\Phi_n(2)| > 1$ quá yếu, và thật vậy $\Phi_6(2) = 3$ là ước nguyên tố lớn nhất của 6. Chứng minh đầy đủ chặn $\Phi_n(2)$ chặt hơn [@zsigmondy1892].
+Với $a = 2$, cận $|\Phi_n(2)| > 1$ quá yếu, và thật vậy $\Phi_6(2) = 3$ là ước nguyên tố lớn nhất của 6. Chứng minh đầy đủ chặn $\Phi_n(2)$ chặt hơn [@zsigmondy1892].
 
 ## Dùng định lý
 

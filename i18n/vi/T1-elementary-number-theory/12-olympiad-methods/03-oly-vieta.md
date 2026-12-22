@@ -62,8 +62,8 @@ Cây Markov tới độ sâu 5. Sau $(1, 1, 1)$, $(1, 1, 2)$ và $(1, 2, 5)$, m�
 
 Năm 1913 Frobenius đặt giả thuyết rằng mỗi số Markov là phần tử lớn nhất của chỉ một bộ ba. Giả thuyết duy nhất này đến nay vẫn còn mở [@aigner2013]. @alg:oly-markov liệt kê cây bằng các bước nhảy, và phép kiểm thử so sánh nó với một phép tìm kiếm mọi bộ ba tới 200.
 
-::: algorithm alg:oly-markov (Các bộ ba Markov tới một chặn)
-1. cho một chặn $L$; bắt đầu một hàng đợi với $(1, 1, 1)$
+::: algorithm alg:oly-markov (Các bộ ba Markov tới một cận)
+1. cho một cận $L$; bắt đầu một hàng đợi với $(1, 1, 1)$
 2. khi hàng đợi chưa rỗng, lấy một bộ ba $(x, y, z)$ ra khỏi nó
 3. | với mỗi bước nhảy tới $(3yz - x, y, z)$, $(x, 3xz - y, z)$, $(x, y, 3xy - z)$
 4. | | sắp xếp bộ ba mới; nếu phần tử lớn nhất của nó không vượt quá $L$ và nó là mới, thêm nó vào hàng đợi

@@ -1,5 +1,5 @@
 ---
-title: Các chặn Chebyshev và định đề Bertrand
+title: Các cận Chebyshev và định đề Bertrand
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/index.md
 source_hash: "d5923bc5"
 translator: agent
@@ -20,7 +20,7 @@ Sau chương này, bạn có thể:
 
 - tính $\pi(x)$, $\theta(x)$ và $\psi(x)$ với $x$ nhỏ, và giải thích phỏng đoán $x/\log x$ của Gauss và Legendre;
 - tính số mũ của một số nguyên tố trong $n!$ bằng công thức Legendre, và trong một hệ số nhị thức bằng định lý Kummer;
-- chặn $\binom{2n}{n}$ và tích các số nguyên tố đến $n$, và suy ra các chặn Chebyshev cho $\pi(x)$;
+- chặn $\binom{2n}{n}$ và tích các số nguyên tố đến $n$, và suy ra các cận Chebyshev cho $\pi(x)$;
 - chứng minh định đề Bertrand bằng phương pháp của Erdős;
 - chứng minh rằng $\sum 1/p$ phân kỳ, và rằng có vô hạn số nguyên tố $\equiv 1 \pmod n$;
 - phát biểu định lý Dirichlet và định lý số nguyên tố.

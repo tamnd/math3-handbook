@@ -29,7 +29,7 @@ Cùng với @prop:cmul-forms-curves, định lý trả lời câu hỏi mở đ�
 
 ## Hai đa thức lớp bậc 2
 
-Với $D = -15$, chặn $3a^2 \le 15$ cho $a \le 2$, và $b$ lẻ. Các dạng rút gọn là $[1, 1, 4]$ và $[2, 1, 2]$, nên $h(-15) = 2$. Dạng $[2, -1, 2]$ không thỏa điều kiện về dấu khi $a = c$. Các nghiệm của chúng là $(-1 + \sqrt{-15})/2$ và $(-1 + \sqrt{-15})/4$, và @alg:cmul-j cho
+Với $D = -15$, cận $3a^2 \le 15$ cho $a \le 2$, và $b$ lẻ. Các dạng rút gọn là $[1, 1, 4]$ và $[2, 1, 2]$, nên $h(-15) = 2$. Dạng $[2, -1, 2]$ không thỏa điều kiện về dấu khi $a = c$. Các nghiệm của chúng là $(-1 + \sqrt{-15})/2$ và $(-1 + \sqrt{-15})/4$, và @alg:cmul-j cho
 $$ j\Big(\frac{-1 + \sqrt{-15}}{2}\Big) \approx -191657.8328 , \qquad j\Big(\frac{-1 + \sqrt{-15}}{4}\Big) \approx 632.8328 . $$
 Tổng của chúng là $-191025.0000$ và tích của chúng là $-121287375.0000$, đến các chữ số được ghi. Vậy
 $$ H_{-15}(x) = x^2 + 191025x - 121287375 , $$ {#eq:cmul-h-15}

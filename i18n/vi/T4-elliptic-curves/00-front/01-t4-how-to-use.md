@@ -23,7 +23,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 - tìm mọi điểm hữu tỉ có cấp hữu hạn trên một đường cong có hệ số nguyên, bằng định lý Nagell-Lutz và bằng phép rút gọn modulo các số nguyên tố;
 - chứng minh định lý Mordell cho các đường cong có một điểm hữu tỉ cấp 2, bằng độ cao và phương pháp xuống thang;
 - tính hạng của $y^2 = x^3 - n^2x$ với $n$ nhỏ bằng phương pháp xuống thang bậc 2, và nói phương pháp đó có thể thất bại ở đâu;
-- đếm các điểm của một đường cong trên $\mathbb{F}_p$, chứng minh chặn Hasse, và dùng nó để tìm cấp của một điểm;
+- đếm các điểm của một đường cong trên $\mathbb{F}_p$, chứng minh cận Hasse, và dùng nó để tìm cấp của một điểm;
 - chạy Diffie-Hellman trên đường cong eliptic và phương pháp phân tích thừa số của Lenstra, và giải thích vì sao các tấn công tốt nhất đã biết lên lôgarit rời rạc của một đường cong cần thời gian mũ;
 - chuyển qua lại giữa một dàn trong $\mathbb{C}$ và một đường cong $y^2 = 4x^3 - g_2x - g_3$, và đọc ra các điểm có cấp hữu hạn của đường cong từ dàn;
 - tính các đẳng giống có bậc nhỏ bằng các công thức Vélu, và tính cặp ghép Weil trên các ví dụ nhỏ;
@@ -59,7 +59,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ của các sách sau đại học. Định lý Mazur về phần xoắn của các đường cong trên $\mathbb{Q}$, định lý modula và định lý Tunnell nằm trong số đó. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ.
 
-Cuốn sách này không có khung nào chứa mã Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Nhiều định nghĩa của cuốn sách này được viết bằng Lean trong thư viện của bộ sách, và mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có các phương trình Weierstrass, các bất biến của chúng và nhóm các điểm. Nó chưa có chặn Hasse, định lý Nagell-Lutz hay định lý Mordell trên $\mathbb{Q}$, nên các định lý này chưa có chứng minh trong Lean.
+Cuốn sách này không có khung nào chứa mã Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Nhiều định nghĩa của cuốn sách này được viết bằng Lean trong thư viện của bộ sách, và mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có các phương trình Weierstrass, các bất biến của chúng và nhóm các điểm. Nó chưa có cận Hasse, định lý Nagell-Lutz hay định lý Mordell trên $\mathbb{Q}$, nên các định lý này chưa có chứng minh trong Lean.
 
 ## Cách đọc
 
@@ -90,7 +90,7 @@ Trong cuốn sách này, $h$ là một độ cao, không phải bước của m�
 
 ## Năm phần
 
-Phần I, các Chương 1 và 2, đưa ra các đường cong và nhóm của chúng. Phần này có mặt phẳng xạ ảnh, giao của đường thẳng với đường cong bậc ba, và các đường cong bậc ba kỳ dị và không kỳ dị. Sau đó là quy tắc dây cung và tiếp tuyến, chứng minh rằng quy tắc đó cho một nhóm, và các phương trình Weierstrass. Phần II, các Chương 3 đến 5, nói về các điểm hữu tỉ: các điểm có cấp hữu hạn và định lý Nagell-Lutz, độ cao và định lý Mordell, và hạng bằng phương pháp xuống thang bậc 2. Phần III, các Chương 6 và 7, đếm các điểm trên trường hữu hạn, đưa ra chặn Hasse, mà Mục 9.4 hoàn tất chứng minh, và dùng các nhóm đó cho mật mã và cho phân tích thừa số. Phần IV, các Chương 8 đến 10, chuyển sang $\mathbb{C}$: đường cong như một xuyến phức, đẳng giống và tự đồng cấu, và một cái nhìn đầu tiên về phép nhân phức. Phần V, các Chương 11 và 12, bàn về hai bài toán nổi tiếng. Đó là các số đồng dư cùng định lý Tunnell, và giả thuyết Birch và Swinnerton-Dyer cùng tính modula và định lý lớn Fermat.
+Phần I, các Chương 1 và 2, đưa ra các đường cong và nhóm của chúng. Phần này có mặt phẳng xạ ảnh, giao của đường thẳng với đường cong bậc ba, và các đường cong bậc ba kỳ dị và không kỳ dị. Sau đó là quy tắc dây cung và tiếp tuyến, chứng minh rằng quy tắc đó cho một nhóm, và các phương trình Weierstrass. Phần II, các Chương 3 đến 5, nói về các điểm hữu tỉ: các điểm có cấp hữu hạn và định lý Nagell-Lutz, độ cao và định lý Mordell, và hạng bằng phương pháp xuống thang bậc 2. Phần III, các Chương 6 và 7, đếm các điểm trên trường hữu hạn, đưa ra cận Hasse, mà Mục 9.4 hoàn tất chứng minh, và dùng các nhóm đó cho mật mã và cho phân tích thừa số. Phần IV, các Chương 8 đến 10, chuyển sang $\mathbb{C}$: đường cong như một xuyến phức, đẳng giống và tự đồng cấu, và một cái nhìn đầu tiên về phép nhân phức. Phần V, các Chương 11 và 12, bàn về hai bài toán nổi tiếng. Đó là các số đồng dư cùng định lý Tunnell, và giả thuyết Birch và Swinnerton-Dyer cùng tính modula và định lý lớn Fermat.
 
 ## Các lộ trình đọc
 
@@ -100,4 +100,4 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình tới các điểm hữu tỉ: phần cốt lõi, rồi các Chương 5, 6, 8, 11 và 12.
 - Lộ trình tới mật mã và tính toán (C9): các Chương 1 đến 4 và 6 đến 9.
 - Lộ trình tới phép nhân phức và dạng modula (T12 và T16): phần cốt lõi, rồi các Chương 5, 6, 8, 9, 10 và 12.
-- Một khóa học một học kỳ: các Chương 1 đến 7, với Chương 11 làm một đề tài. Mục 9.4 hoàn tất chứng minh chặn Hasse.
+- Một khóa học một học kỳ: các Chương 1 đến 7, với Chương 11 làm một đề tài. Mục 9.4 hoàn tất chứng minh cận Hasse.

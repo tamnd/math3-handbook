@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Phép thử Nagell-Lutz chặn trên phần xoắn bằng một danh sách hữu hạn. Việc đếm điểm trên các trường hữu hạn chặn nó theo một cách thứ hai, và hai chặn này thường gặp nhau.
+Phép thử Nagell-Lutz chặn trên phần xoắn bằng một danh sách hữu hạn. Việc đếm điểm trên các trường hữu hạn chặn nó theo một cách thứ hai, và hai cận này thường gặp nhau.
 
 ## Đường cong rút gọn và điểm rút gọn
 
@@ -69,13 +69,13 @@ Phần xoắn. Nếu $P$ có cấp hữu hạn và $\tilde{P} = \tilde{O}$ thì 
 Các điểm của $y^2 = x^3 + 1$ trên $\mathbb{F}_5$ (bên trái, 6 điểm kể cả $\tilde{O}$) và trên $\mathbb{F}_7$ (bên phải, 12 điểm). Năm điểm xoắn afin của $E(\mathbb{Q})$ rút gọn thành các chấm tô đặc. Theo mod 5, chúng lấp đầy cả nhóm. Theo mod 7, chúng tạo thành một nhóm con có chỉ số 2.
 :::
 
-Phép rút gọn đã chứng minh, không cần tìm kiếm các ứng viên của Nagell-Lutz, rằng có nhiều nhất sáu điểm xoắn. Đây là cách thông thường để xác định phần xoắn: hai hoặc ba số nguyên tố tốt cho một chặn trên, và việc tìm các điểm có độ cao nhỏ cho một chặn dưới.
+Phép rút gọn đã chứng minh, không cần tìm kiếm các ứng viên của Nagell-Lutz, rằng có nhiều nhất sáu điểm xoắn. Đây là cách thông thường để xác định phần xoắn: hai hoặc ba số nguyên tố tốt cho một cận trên, và việc tìm các điểm có độ cao nhỏ cho một cận dưới.
 
 ::: example ex:tors-x3-plus-17 (Phần xoắn của y^2 = x^3 + 17)
 Ở đây $4a^3 + 27b^2 = 7803 = 3^3 \cdot 17^2$, nên được phép lấy $p = 5$ và $p = 7$. Đếm điểm cho $\#\tilde{E}(\mathbb{F}_5) = 6$ và $\#\tilde{E}(\mathbb{F}_7) = 13$. Vì $\gcd(6, 13) = 1$ nên phần xoắn tầm thường. Mọi điểm hữu tỉ khác $O$, chẳng hạn $(-2, 3)$ hay $(2, 5)$, đều có cấp vô hạn.
 :::
 
-::: algorithm alg:tors-reduce (Một chặn cho phần xoắn bằng phép rút gọn)
+::: algorithm alg:tors-reduce (Một cận cho phần xoắn bằng phép rút gọn)
 Đầu vào: các số nguyên $a$, $b$ với $D = 4a^3 + 27b^2 \neq 0$, và một cận $N$.
 
 1. đặt $g = 0$.
@@ -108,7 +108,7 @@ func ReductionBound(a, b, maxP int64) (primes []int64, counts []int, g int) {
 }
 ```
 
-Chặn này không nhất thiết chặt. Với $y^2 = x^3 - 4x$, phần xoắn là $\{O, (0, 0), (2, 0), (-2, 0)\}$, có cấp 4, và gcd bằng 4. Với $y^2 = x^3 + 4x$, phần xoắn là nhóm cyclic cấp 4 và gcd lại bằng 4. Gcd thấy được cấp nhưng không thấy được cấu trúc.
+Cận này không nhất thiết chặt. Với $y^2 = x^3 - 4x$, phần xoắn là $\{O, (0, 0), (2, 0), (-2, 0)\}$, có cấp 4, và gcd bằng 4. Với $y^2 = x^3 + 4x$, phần xoắn là nhóm cyclic cấp 4 và gcd lại bằng 4. Gcd thấy được cấp nhưng không thấy được cấu trúc.
 
 ::: check chk:tors-reduction
 1. Với những số nguyên tố nào thì $y^2 = x^3 + 8$, như đã viết, có rút gọn tốt?

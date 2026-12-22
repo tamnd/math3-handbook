@@ -42,7 +42,7 @@ Một $\beta = u + v\sqrt d$ như vậy có $|u| \leq (\varepsilon + 1)\sqrt{|N|
 Như trong @thm:pell-all-solutions, có duy nhất một $n$ với $\varepsilon^n \sqrt{|N|} \leq \alpha < \varepsilon^{n+1} \sqrt{|N|}$. Đặt $\beta = \alpha \varepsilon^{-n}$; nó có chuẩn $N$ và nằm trong cửa sổ. Khi đó $|\beta'| = |N|/\beta$ nằm trong $(\sqrt{|N|}/\varepsilon, \sqrt{|N|}]$. Vậy $|u| = |\beta + \beta'|/2$ và $|v| = |\beta - \beta'|/(2\sqrt d)$ không vượt quá $(\varepsilon + 1)\sqrt{|N|}/2$ và $(\varepsilon + 1)\sqrt{|N|}/(2\sqrt d)$. Hai nghiệm trong cửa sổ sai khác nhau một nhân tử $\varepsilon^j$ thì có $j = 0$, vì cửa sổ ngắn hơn một nhân tử $\varepsilon$.
 :::
 
-Để tìm mọi nghiệm, liệt kê hữu hạn cặp $(u, v)$ thỏa mãn các chặn, giữ lại các cặp có chuẩn $N$, và nhân mỗi cặp với $\pm\varepsilon^n$. Nếu danh sách rỗng, phương trình không có nghiệm.
+Để tìm mọi nghiệm, liệt kê hữu hạn cặp $(u, v)$ thỏa mãn các cận, giữ lại các cặp có chuẩn $N$, và nhân mỗi cặp với $\pm\varepsilon^n$. Nếu danh sách rỗng, phương trình không có nghiệm.
 
 ::: example ex:pell-general-7 (Phương trình $x^2 - 2y^2 = 7$)
 Ở đây $\varepsilon = 3 + 2\sqrt 2 \approx 5.83$ và $\sqrt 7 \approx 2.65$, nên $|v| \leq 6.83 \cdot 2.65/(2\sqrt 2) < 6.4$. Thử $v = 0, \dots, 6$, các số $7 + 2v^2$ là số chính phương chỉ với $v = 1$ và $v = 3$. Cửa sổ $[2.65, 15.42)$ chứa $3 + \sqrt 2 \approx 4.41$ và $5 + 3\sqrt 2 \approx 9.24$, nhưng không chứa $3 - \sqrt 2$ hay $5 - 3\sqrt 2$. Vậy có hai lớp, và mọi nghiệm đều là $\pm(3 + \sqrt 2)\varepsilon^n$ hoặc $\pm(5 + 3\sqrt 2)\varepsilon^n$. @fig:pell-general cho thấy chúng.
@@ -57,5 +57,5 @@ Liên hợp của một lớp cũng là một lớp: $3 - \sqrt 2 = (5 + 3\sqrt 
 ::: check chk:pell-general
 1. Chứng tỏ rằng $x^2 - 7y^2 = -1$ không có nghiệm theo hai cách: theo môđun 7, và bằng chu kỳ của $\sqrt 7$.
 2. $\sqrt{17}$ có chu kỳ lẻ không? Tìm nghiệm dương nhỏ nhất của $x^2 - 17y^2 = -1$.
-3. Tìm chặn cửa sổ cho $|v|$ với $x^2 - 3y^2 = -2$.
+3. Tìm cận cửa sổ cho $|v|$ với $x^2 - 3y^2 = -2$.
 :::
