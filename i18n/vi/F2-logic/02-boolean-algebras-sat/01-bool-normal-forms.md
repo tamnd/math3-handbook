@@ -122,7 +122,7 @@ Ta khẳng định rằng $C_x$ chứa literal $x_i$ với mọi $i$. Nếu khô
 Phương pháp của `product` cho đúng $2^n$ mệnh đề tuyển với $\varphi_n$, nên cận này là chặt. @fig:bool-cnf-blowup so sánh hai kích thước. CNF là dạng mà các thuật toán thỏa được của @sec:bool-sat và @sec:bool-dpll cần, và @sec:bool-sat chỉ ra cách tránh sự bùng nổ này nếu ta đòi hỏi ít hơn sự tương đương.
 
 ::: figure fig:bool-cnf-blowup {fig=f2-bool-cnf-blowup width=0.5}
-Kích thước của $\varphi_n = (p_1 \wedge q_1) \vee \dots \vee (p_n \wedge q_n)$ so với số mệnh đề tuyển của CNF ngắn nhất của nó, với $n$ từ 1 đến 10, trên thang logarit. Công thức có $2n$ literal, và CNF có $2^n$ mệnh đề tuyển.
+Kích thước của $\varphi_n = (p_1 \wedge q_1) \vee \dots \vee (p_n \wedge q_n)$ so với số mệnh đề tuyển của CNF ngắn nhất của nó, với $n$ từ 1 đến 10, trên thang lôgarit. Công thức có $2n$ literal, và CNF có $2^n$ mệnh đề tuyển.
 :::
 
 ::: check chk:bool-normal-forms

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Một tập là đếm được một cách hiệu quả khi nó là miền xác định $W_e$ của một hàm bộ phận tính được. Một cách tương đương, nó là tập giá trị của một hàm như vậy, hoặc rỗng hoặc là tập giá trị của một hàm toàn phần, hoặc là phép chiếu của một quan hệ quyết định được (@def:cenum-ce, @thm:cenum-equivalent-forms, @fig:cenum-forms). Các tập c.e. đóng với phép hợp, phép giao, tạo ảnh và phép chiếu (@prop:cenum-union, @prop:cenum-projection).
+- Một tập là đếm được một cách hiệu quả khi nó là miền xác định $W_e$ của một hàm bộ phận tính được. Một cách tương đương, nó là tập giá trị của một hàm như vậy, hoặc rỗng hoặc là tập giá trị của một hàm toàn phần, hoặc là phép chiếu của một quan hệ quyết định được (@def:cenum-ce, @thm:cenum-equivalent-forms, @fig:cenum-forms). Các tập c.e. đóng với phép hợp, phép giao, nghịch ảnh và phép chiếu (@prop:cenum-union, @prop:cenum-projection).
 - Một tập quyết định được đúng khi nó và phần bù của nó là tập c.e.; bộ quyết định chờ một trong hai bộ liệt kê (@thm:cenum-complement, @alg:cenum-decide, @fig:cenum-two-listers). $K$ và $K_0$ là tập c.e. và không quyết định được, nên phần bù của chúng không là tập c.e. (@prop:cenum-k-ce).
 - Các hệ quả của một lý thuyết có tập tiên đề c.e. tạo thành một tập c.e., và một lý thuyết đầy đủ như vậy là quyết định được (@thm:cenum-theories, @prop:cenum-complete-decidable, @fig:cenum-theory).
 - Rice-Shapiro: một hàm thuộc một lớp c.e. đúng khi một phần hữu hạn của nó thuộc lớp đó. Vậy $\mathrm{Tot}$, $\overline{\mathrm{Tot}}$, $E$ và $\mathrm{Fin}$ không là tập c.e. (@thm:cenum-rice-shapiro, @prop:cenum-tot, @fig:cenum-rice-shapiro, @fig:cenum-landscape).

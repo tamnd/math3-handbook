@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- $t_M(n)$ là một trường hợp xấu nhất; các chương trình thanh ghi có chi phí đơn vị và chi phí logarit (@def:pnp-time).
+- $t_M(n)$ là một trường hợp xấu nhất; các chương trình thanh ghi có chi phí đơn vị và chi phí lôgarit (@def:pnp-time).
 - P không phụ thuộc vào mô hình, nhưng chi phí đơn vị khi có $\mathrm{mul}$ không phải là đa thức (@thm:pnp-multitape, @thm:pnp-register-cost, @prop:pnp-unit-cost).
 - Bài toán dừng bị chặn thuộc P trong hệ đơn phân và không thuộc P trong hệ nhị phân, và số học Presburger cần thời gian mũ kép (@prop:pnp-bounded-halting-decidable, @thm:pnp-fischer-rabin).
 - NP là lớp các tập $\Sigma_1$ bị chặn đa thức (@prop:pnp-np-sigma-one).

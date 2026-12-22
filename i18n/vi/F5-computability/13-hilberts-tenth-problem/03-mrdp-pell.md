@@ -26,7 +26,7 @@ $$ x_{m + 1} = 2a \, x_m - x_{m - 1} , \qquad y_{m + 1} = 2a \, y_m - y_{m - 1} 
 Theo công thức cộng, $y_{m + 1} = x_m + a y_m > y_m$, nên $y_n$ tăng và $y_n \ge n$, và tương tự $x_n$ tăng. Khi đó hệ thức truy hồi cho $(2a - 1) y_m \le y_{m + 1} \le 2a \, y_m$, nên $(2a - 1)^n \le y_{n + 1} \le (2a)^n$ (@fig:mrdp-growth). Một ước chung của $x_n$ và $y_n$ chia hết $x_n^2 - d y_n^2 = 1$, nên $\gcd(x_n, y_n) = 1$.
 
 ::: figure fig:mrdp-growth {fig=f5-mrdp-growth width=0.9}
-$y_n(a)$ với $a = 2, 4, 10$ và $1 \le n \le 12$, trên thang logarit. Mỗi dãy nằm giữa hai đường $(2a - 1)^{n - 1}$ và $(2a)^{n - 1}$, nên độ dốc cho biết $a$.
+$y_n(a)$ với $a = 2, 4, 10$ và $1 \le n \le 12$, trên thang lôgarit. Mỗi dãy nằm giữa hai đường $(2a - 1)^{n - 1}$ và $(2a)^{n - 1}$, nên độ dốc cho biết $a$.
 :::
 
 ::: theorem thm:mrdp-pell-solutions (Mọi nghiệm)

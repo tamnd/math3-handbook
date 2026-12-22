@@ -35,7 +35,7 @@ Hãy đếm các mệnh đề tuyển của bảng của Parity với $u = 1$, $
 :::
 
 ::: exercise exr:pnp-unit-add {level=2}
-Cho $P$ là một chương trình thanh ghi không có $\mathrm{mul}$, chạy với chi phí đơn vị $U$ trên các đầu vào có độ dài nhị phân $n$. Hãy chứng minh rằng chi phí logarit của nó không vượt quá $U(1 + 3(n + U))$.
+Cho $P$ là một chương trình thanh ghi không có $\mathrm{mul}$, chạy với chi phí đơn vị $U$ trên các đầu vào có độ dài nhị phân $n$. Hãy chứng minh rằng chi phí lôgarit của nó không vượt quá $U(1 + 3(n + U))$.
 :::
 
 ::: exercise exr:pnp-bh-exp {level=2}

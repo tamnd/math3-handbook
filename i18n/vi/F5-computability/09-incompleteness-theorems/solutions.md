@@ -78,7 +78,7 @@ Nó nói rằng $c$ và $d$ mã hóa một dãy bắt đầu bằng $1$, ở m�
 :::
 
 ::: solution exr:ginc-q-theorems-ce
-$\mathsf{Q}$ có tám tiên đề, nên các định lý của nó là c.e. theo @thm:cenum-theories. Chúng không quyết định được theo phần 1 của @thm:ginc-undecidable, vì $\mathfrak{N} \models \mathsf{Q}$. Các câu bị bác bỏ tạo thành tạo ảnh của tập các định lý qua $\sigma \mapsto \neg \sigma$, nên chúng là c.e. Chúng không quyết định được, vì $\mathsf{Q} \vdash \sigma$ khi và chỉ khi $\mathsf{Q}$ bác bỏ $\neg \sigma$.
+$\mathsf{Q}$ có tám tiên đề, nên các định lý của nó là c.e. theo @thm:cenum-theories. Chúng không quyết định được theo phần 1 của @thm:ginc-undecidable, vì $\mathfrak{N} \models \mathsf{Q}$. Các câu bị bác bỏ tạo thành nghịch ảnh của tập các định lý qua $\sigma \mapsto \neg \sigma$, nên chúng là c.e. Chúng không quyết định được, vì $\mathsf{Q} \vdash \sigma$ khi và chỉ khi $\mathsf{Q}$ bác bỏ $\neg \sigma$.
 :::
 
 ::: solution exr:ginc-pi-one

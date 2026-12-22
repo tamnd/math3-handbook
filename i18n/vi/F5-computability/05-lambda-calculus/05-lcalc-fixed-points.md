@@ -46,7 +46,7 @@ Bằng quy nạp theo $n$, $\mathsf{fact}\, c_n =_\beta c_{n!}$, và theo @thm:l
 Hàm Ackermann-Péter (@def:prec-ackermann) thậm chí có một hạng thức dựng mà không cần tổ hợp tử điểm bất động: $\mathsf{ack} = \lambda m.\, m\, (\lambda f n.\, n f (f c_1))\, \mathsf{succ}$ lặp lại chính phép lặp (@exr:lcalc-ackermann).
 
 ::: figure fig:lcalc-factorial {fig=f5-lcalc-factorial width=1.0}
-Số bước theo thứ tự chuẩn từ $\mathsf{fact}\, c_n$ đến $c_{n!}$, trên thang logarit, với $n \le 6$, từ $12$ đến $666\,652$. Đường nét đứt là $n!$: số bước tăng nhanh hơn một chút, vì $c_{n!}$ viết ra $n!$ phép áp dụng của $f$.
+Số bước theo thứ tự chuẩn từ $\mathsf{fact}\, c_n$ đến $c_{n!}$, trên thang lôgarit, với $n \le 6$, từ $12$ đến $666\,652$. Đường nét đứt là $n!$: số bước tăng nhanh hơn một chút, vì $c_{n!}$ viết ra $n!$ phép áp dụng của $f$.
 :::
 
 Ở đây cần thứ tự chuẩn: thứ tự áp dụng rút gọn bên dưới $\lambda f$ của $\mathsf{Y}$ và khai triển $V V$ của nó mãi mãi. Các ngôn ngữ tính đối số trước bọc lời gọi đệ quy trong một $\lambda$.

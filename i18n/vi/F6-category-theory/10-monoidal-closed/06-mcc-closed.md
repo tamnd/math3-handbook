@@ -13,7 +13,7 @@ Trong $\mathsf{Set}$, một ánh xạ $X \times A \to B$ cũng chính là một 
 ::: definition def:mcc-closed (Phạm trù monoidal đóng)
 Một phạm trù monoidal $\mathcal{C}$ là một **phạm trù monoidal đóng** khi với mỗi vật $A$, hàm tử $- \otimes A \colon \mathcal{C} \to \mathcal{C}$ có một liên hợp phải $[A, -]$. Như vậy có các song ánh
 $$ \mathcal{C}(X \otimes A, Y) \cong \mathcal{C}(X, [A, Y]) , $$ {#eq:mcc-closed}
-tự nhiên theo $X$ và $Y$. Vật $[A, Y]$ là **hom trong** của $A$ và $Y$. Đối đơn vị của phép liên hợp là phép thế giá trị $\operatorname{ev} \colon [A, Y] \otimes A \to Y$.
+tự nhiên theo $X$ và $Y$. Vật $[A, Y]$ là **hom trong** của $A$ và $Y$. Đối đơn vị của phép liên hợp là phép lấy giá trị $\operatorname{ev} \colon [A, Y] \otimes A \to Y$.
 :::
 
 ::: lean def:mcc-closed
@@ -34,10 +34,10 @@ Với các ánh xạ tuyến tính $a \colon U' \to U$ và $k \colon W \to W'$, 
 ::: lean thm:mcc-vect-closed
 :::
 
-Cùng chứng minh đó áp dụng được cho các nhóm abel với $\operatorname{Hom}(A, B)$ và cho các môđun trên một vành giao hoán. @fig:mcc-evaluation biểu diễn phép thế giá trị cho $\mathbb{Q}^2$ dưới dạng một ma trận.
+Cùng chứng minh đó áp dụng được cho các nhóm abel với $\operatorname{Hom}(A, B)$ và cho các môđun trên một vành giao hoán. @fig:mcc-evaluation biểu diễn phép lấy giá trị cho $\mathbb{Q}^2$ dưới dạng một ma trận.
 
 ::: figure fig:mcc-evaluation {fig=f6-mcc-evaluation width=0.95}
-Cấu xạ thế giá trị của một vật lũy thừa trong $\mathsf{Set}$ và của hom trong trong $\mathsf{Vect}_{\mathbb{Q}}$. (a) Ánh xạ $\operatorname{ev} \colon Z^Y \times Y \to Z$ với $Y = \{0, 1\}$ và $Z = \{0, 1\}$. Mỗi hàng là một ánh xạ $g \colon Y \to Z$, viết thành cặp $(g(0), g(1))$, và phần tử ở cột $y$ là $\operatorname{ev}(g, y) = g(y)$. (b) Ánh xạ tuyến tính $\operatorname{ev} \colon \operatorname{Hom}(\mathbb{Q}^2, \mathbb{Q}^2) \otimes \mathbb{Q}^2 \to \mathbb{Q}^2$ dưới dạng một ma trận $2 \times 8$. Vectơ cơ sở $E_{ij} \otimes e_k$ đi đến $e_i$ khi $j = k$ và đến $0$ trong trường hợp còn lại, trong đó $E_{ij}$ là ma trận đơn vị cơ sở. Chương trình kiểm tra rằng $\operatorname{ev}(A \otimes v) = A v$ với mọi ma trận nguyên $A$ và mọi vectơ $v$ có các phần tử từ $-2$ đến $2$. Nó kiểm tra trong $\mathsf{Set}$ rằng $f = \operatorname{ev} \circ (\hat{f} \times 1_Y)$ với mọi $16$ ánh xạ $f \colon Y \times Y \to Z$.
+Cấu xạ lấy giá trị của một vật lũy thừa trong $\mathsf{Set}$ và của hom trong trong $\mathsf{Vect}_{\mathbb{Q}}$. (a) Ánh xạ $\operatorname{ev} \colon Z^Y \times Y \to Z$ với $Y = \{0, 1\}$ và $Z = \{0, 1\}$. Mỗi hàng là một ánh xạ $g \colon Y \to Z$, viết thành cặp $(g(0), g(1))$, và phần tử ở cột $y$ là $\operatorname{ev}(g, y) = g(y)$. (b) Ánh xạ tuyến tính $\operatorname{ev} \colon \operatorname{Hom}(\mathbb{Q}^2, \mathbb{Q}^2) \otimes \mathbb{Q}^2 \to \mathbb{Q}^2$ dưới dạng một ma trận $2 \times 8$. Vectơ cơ sở $E_{ij} \otimes e_k$ đi đến $e_i$ khi $j = k$ và đến $0$ trong trường hợp còn lại, trong đó $E_{ij}$ là ma trận đơn vị cơ sở. Chương trình kiểm tra rằng $\operatorname{ev}(A \otimes v) = A v$ với mọi ma trận nguyên $A$ và mọi vectơ $v$ có các phần tử từ $-2$ đến $2$. Nó kiểm tra trong $\mathsf{Set}$ rằng $f = \operatorname{ev} \circ (\hat{f} \times 1_Y)$ với mọi $16$ ánh xạ $f \colon Y \times Y \to Z$.
 :::
 
 Không phải phạm trù monoidal nào cũng đóng. Trong $(\mathsf{Set}, +, \varnothing)$, hàm tử $- + A$ sẽ là một liên hợp trái, và một liên hợp trái bảo toàn đối giới hạn (@thm:adj-preserves-limits), chẳng hạn vật đầu. Nhưng $\varnothing + A \cong A$ không phải vật đầu khi $A$ khác rỗng.
@@ -137,7 +137,7 @@ Tích của một ánh xạ thương với $\mathbb{Q}$ không nhất thiết l�
 Một số không gian vẫn có lũy thừa, nhờ luật mũ của G1.
 
 ::: proposition prop:mcc-exponential-law (Không gian compact địa phương có lũy thừa)
-Cho $A$ là một không gian Hausdorff compact địa phương. Khi đó $- \times A \colon \mathsf{Top} \to \mathsf{Top}$ có liên hợp phải $C(A, -)$, với tôpô compact-mở, và đối đơn vị của nó là ánh xạ thế giá trị.
+Cho $A$ là một không gian Hausdorff compact địa phương. Khi đó $- \times A \colon \mathsf{Top} \to \mathsf{Top}$ có liên hợp phải $C(A, -)$, với tôpô compact-mở, và đối đơn vị của nó là ánh xạ lấy giá trị.
 :::
 
 ::: proof

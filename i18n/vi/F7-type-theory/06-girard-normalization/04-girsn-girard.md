@@ -132,5 +132,5 @@ func (l *Longest) Nu(m *ulc.Term) (int, error) {
 Trong bảng, với $n \ge 1$, thứ tự chuẩn tìm được một phép rút gọn dài nhất. Với $n = 0$ và $m \ge 2$ thì không: $\overline{0}$ bỏ đi đối số thứ nhất của nó, và thứ tự chuẩn bỏ đi các redex bên trong đối số đó trước khi rút gọn chúng. Số hạng thức tăng nhanh hơn $\nu$ (@fig:girsn-longest). Lệnh `girsn -nu` với hạng thức $\overline{3}\,\overline{3}$ và giới hạn $300000$ cho $\nu = 26$ sau khi tìm kiếm $175646$ hạng thức, việc này mất vài phút.
 
 ::: figure fig:girsn-longest {fig=f7-girsn-longest width=1.0}
-Bảng được vẽ thành đồ thị, có thêm dòng $\overline{3}\,\overline{3}$. Bên trái, $\nu(\overline{m}\,\overline{n})$ theo $n$ với $m = 1, 2, 3$. Bên phải, số hạng thức trong đồ thị rút gọn, theo thang logarit. Với $m = 3$, từ $n = 2$ đến $n = 3$, số này đi từ $412$ đến $175646$ trong khi $\nu$ đi từ $14$ đến $26$.
+Bảng được vẽ thành đồ thị, có thêm dòng $\overline{3}\,\overline{3}$. Bên trái, $\nu(\overline{m}\,\overline{n})$ theo $n$ với $m = 1, 2, 3$. Bên phải, số hạng thức trong đồ thị rút gọn, theo thang lôgarit. Với $m = 3$, từ $n = 2$ đến $n = 3$, số này đi từ $412$ đến $175646$ trong khi $\nu$ đi từ $14$ đến $26$.
 :::

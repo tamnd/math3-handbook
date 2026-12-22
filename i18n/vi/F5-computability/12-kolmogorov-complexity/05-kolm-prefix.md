@@ -78,7 +78,7 @@ Bản thân $\Omega$ nằm ngoài tầm với, nhưng một máy không tiền t
 Chương trình rỗng $P_0$ dừng ngay lập tức, nên $\Omega_{H, 1} = 1/2$. Sau đó $\Omega_{H, 4} = 25/32$, $\Omega_{H, 64} = 8017/8192$ và $\Omega_{H, 1024} = 2078365/2097152 \approx 0.991042$. Ở giai đoạn $1024$, có $153$ chương trình $e < 1024$ chưa dừng trong vòng $1024$ bước. @fig:kolm-omega cho thấy các giai đoạn. Mỗi $\Omega_{H, s}$ là một cận dưới, nhưng không giai đoạn nào cho biết tổng còn phải tăng thêm bao nhiêu.
 
 ::: figure fig:kolm-omega {fig=f5-kolm-omega width=1.0}
-Các xấp xỉ dưới $\Omega_{H, s}$ từ `OmegaStages`, với $s = 1, \dots, 1024$ trên thang logarit. Chúng tăng theo các bước nhảy $2^{-(2 |\mathrm{str}(e)| + 1)}$ khi các chương trình $P_e$ dừng, và $\Omega_{H, 1024} \approx 0.991042$.
+Các xấp xỉ dưới $\Omega_{H, s}$ từ `OmegaStages`, với $s = 1, \dots, 1024$ trên thang lôgarit. Chúng tăng theo các bước nhảy $2^{-(2 |\mathrm{str}(e)| + 1)}$ khi các chương trình $P_e$ dừng, và $\Omega_{H, 1024} \approx 0.991042$.
 :::
 
 ::: check chk:kolm-prefix

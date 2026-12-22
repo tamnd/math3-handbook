@@ -87,7 +87,7 @@ example (a b : ℝ) (ha : 0 ≤ a) (h : a ≤ b) : a ^ 3 ≤ b ^ 3 := sorry
 :::
 
 ::: exercise exr:tac-ext {level=2 lean=true}
-Hãy chứng minh mệnh đề của F1, Chương 5 rằng tạo ảnh của một giao là giao của các tạo ảnh. Hãy bắt đầu bằng `ext x`, và dùng `constructor` và `rintro`.
+Hãy chứng minh mệnh đề của F1, Chương 5 rằng nghịch ảnh của một giao là giao của các nghịch ảnh. Hãy bắt đầu bằng `ext x`, và dùng `constructor` và `rintro`.
 
 ```lean
 example (f : ℕ → ℕ) (A B : Set ℕ) : f ⁻¹' (A ∩ B) = f ⁻¹' A ∩ f ⁻¹' B := sorry
