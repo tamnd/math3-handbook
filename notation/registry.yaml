@@ -572,6 +572,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: N9/11-fourier-fundamental
         meaning: the outgoing solution exp(ik|x|)/(4 pi|x|) of the Helmholtz equation with a point source, as E_k
+      - scope: G7/09-blowing-up
+        meaning: the exceptional curve over the point p_i, as E_i
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -2540,6 +2542,8 @@ symbols:
         meaning: the determinant form delta(u, v) = u_1 v_2 - u_2 v_1 on C^2, an alternating form kept by SL_2
       - scope: A7/09-hilbert-samuel
         meaning: the least number of generators of an ideal of definition of a local ring A
+      - scope: G7/09-blowing-up
+        meaning: the dimension of O'/O for the local ring O of a curve at p and its integral closure O'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2800,6 +2804,8 @@ symbols:
         meaning: the Segre embedding of a product of two projective spaces
       - scope: P4/12-continuous-martingales
         meaning: a stopping time
+      - scope: G7/09-blowing-up
+        meaning: the map of a blow-up onto the variety that is blown up
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -7883,6 +7889,8 @@ symbols:
         meaning: 'an exponential variable with the mean 1'
       - scope: C6/04-filters
         meaning: 'the smallest largest error of a weighted approximation on a compact set'
+      - scope: G7/09-blowing-up
+        meaning: the exceptional curve of a blow-up
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -8755,6 +8763,9 @@ symbols:
     meaning: the homomorphism induced by a map f
     concept: induced-homomorphism
     volume: G5
+    local:
+      - scope: G7/09-blowing-up
+        meaning: the lowest part of f at the origin, the sum of its terms of the smallest degree
   - latex: 'p'
     meaning: a covering map; in Chapter 2 the map from the real line onto the circle
     concept: loop-degree
@@ -11556,6 +11567,23 @@ symbols:
     meaning: the wavelet of the analysis in a biorthogonal pair
     concept: biorthogonal-wavelet
     volume: C6
+  # G7 Algebraic Varieties, Chapter 9
+  - latex: '\widetilde{X}'
+    meaning: the blow-up of a variety X at a point
+    concept: blow-up-at-point
+    volume: G7
+  - latex: '\widetilde{C}'
+    meaning: the strict transform of a curve C
+    concept: strict-transform
+    volume: G7
+  - latex: 'C_0X'
+    meaning: the tangent cone of a variety X at the point 0
+    concept: tangent-cone-variety
+    volume: G7
+  - latex: '(d; m_1, \dots, m_r)'
+    meaning: the class of a curve on the plane blown up at r points
+    concept: divisor-class-on-surface
+    volume: G7
   # G7 Algebraic Varieties, Chapter 12
   - latex: 'A^G'
     meaning: the ring of the invariants of a group G in a ring A
