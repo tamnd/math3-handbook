@@ -15,7 +15,7 @@ Cho $n \ge r$. Chứng minh rằng thêm một cạnh bất kỳ vào $T_r(n)$ s
 :::
 
 ::: exercise exr:tur-path-caro-wei {level=1 compute=true}
-Tính cận Caro-Wei của đường đi $P_n$ có $n \ge 2$ đỉnh, và so sánh nó với $\alpha(P_n)$. Kiểm tra chặn bằng `CaroWeiBound` với $n = 8$.
+Tính cận Caro-Wei của đường đi $P_n$ có $n \ge 2$ đỉnh, và so sánh nó với $\alpha(P_n)$. Kiểm tra cận bằng `CaroWeiBound` với $n = 8$.
 :::
 
 ::: exercise exr:tur-triangle-count {level=2}

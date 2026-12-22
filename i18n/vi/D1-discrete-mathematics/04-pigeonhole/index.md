@@ -18,7 +18,7 @@ Năm vật được xếp vào bốn hộp. Dù các mũi tên ra sao, cũng có
 
 Học xong chương này, bạn có thể:
 
-- chứng minh nguyên lý chuồng bồ câu và dạng tổng quát của nó với phần nguyên trên $\lceil m/n \rceil$, và chỉ ra rằng chặn này là tốt nhất;
+- chứng minh nguyên lý chuồng bồ câu và dạng tổng quát của nó với phần nguyên trên $\lceil m/n \rceil$, và chỉ ra rằng cận này là tốt nhất;
 - chọn các hộp cho một bài toán: số dư, phần lẻ, các hình vuông nhỏ, các khoảng;
 - chứng minh định lý xấp xỉ Dirichlet và tìm các phân số tốt cho một số thực cho trước;
 - chứng minh định lý Erdős-Szekeres bằng nhãn cặp và bằng sắp xếp patience, và đưa ra các ví dụ cho thấy định lý là tốt nhất;

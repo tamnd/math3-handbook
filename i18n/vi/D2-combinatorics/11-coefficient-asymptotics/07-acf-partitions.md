@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các số phân hoạch $p(n)$ của Chương 5 tăng nhanh hơn mọi lũy thừa của $n$ và chậm hơn mọi $K^n$ với $K > 1$. Hàm sinh $P(z) = \prod_m 1/(1 - z^m)$ của chúng có bán kính 1, nên tốc độ tăng là 1, và mọi điểm của đường tròn đơn vị nơi có một $z^m = 1$ đều là một điểm kỳ dị. Các phương pháp của @sec:acf-poles và @sec:acf-singularity không áp dụng được. Cận điểm yên ngựa của @sec:acf-saddle-bound đã cho chặn trên $\log p(n) \le \pi\sqrt{2n/3}$, và mục này chỉ ra rằng chặn đó có đúng bậc và đúng hằng số.
+Các số phân hoạch $p(n)$ của Chương 5 tăng nhanh hơn mọi lũy thừa của $n$ và chậm hơn mọi $K^n$ với $K > 1$. Hàm sinh $P(z) = \prod_m 1/(1 - z^m)$ của chúng có bán kính 1, nên tốc độ tăng là 1, và mọi điểm của đường tròn đơn vị nơi có một $z^m = 1$ đều là một điểm kỳ dị. Các phương pháp của @sec:acf-poles và @sec:acf-singularity không áp dụng được. Cận điểm yên ngựa của @sec:acf-saddle-bound đã cho cận trên $\log p(n) \le \pi\sqrt{2n/3}$, và mục này chỉ ra rằng cận đó có đúng bậc và đúng hằng số.
 
-## Một chặn dưới
+## Một cận dưới
 
-::: proposition prop:acf-partition-lower (Một chặn dưới cho các phân hoạch) {lean="none: an explicit lower bound for `p(n)`, long"}
+::: proposition prop:acf-partition-lower (Một cận dưới cho các phân hoạch) {lean="none: an explicit lower bound for `p(n)`, long"}
 Với mọi $n \ge 1$, $\log p(n) \ge 2\sqrt n - 2 \log n - 6$.
 :::
 
@@ -22,7 +22,7 @@ $$ \log p(n) \ge (k - 1)(2\log k - 2/k) - 2 \bigl( (k + 1) \log k - k + 1 \bigr)
 Với $k > \sqrt n - 1$ và $\log k \le \tfrac12 \log n$, số này ít nhất là $2\sqrt n - 2\log n - 6$.
 :::
 
-Vậy $\log p(n)$ nằm giữa $2\sqrt n - O(\log n)$ và $2.565\sqrt n$. Chặn dưới chỉ đếm các phân hoạch có khoảng $\sqrt n$ phần, trong khi một phân hoạch điển hình của $n$ có khoảng $\frac{\sqrt{6n}}{2\pi} \log n$ phần, và đó là lý do nó mất hằng số. Một cách đếm tinh hơn cho kết quả đầy đủ.
+Vậy $\log p(n)$ nằm giữa $2\sqrt n - O(\log n)$ và $2.565\sqrt n$. Cận dưới chỉ đếm các phân hoạch có khoảng $\sqrt n$ phần, trong khi một phân hoạch điển hình của $n$ có khoảng $\frac{\sqrt{6n}}{2\pi} \log n$ phần, và đó là lý do nó mất hằng số. Một cách đếm tinh hơn cho kết quả đầy đủ.
 
 ::: theorem thm:acf-partition-log (Logarit của p(n)) {lean="none: rests on the two bounds"}
 $\log p(n) \sim \pi \sqrt{2n/3}$.
@@ -46,10 +46,10 @@ G. H. Hardy và S. Ramanujan chứng minh điều này năm 1918 [@hardyramanuja
 | 200 | 3972999029388 | $4.100 \cdot 10^{12}$ | 1.032 |
 | 1000 | $2.406 \cdot 10^{31}$ | $2.440 \cdot 10^{31}$ | 1.014 |
 
-Tỉ số tiến tới 1 như $1 + c/\sqrt n$, với $c \approx 0.44$. @fig:acf-partitions cho thấy các logarit. Chặn $\pi\sqrt{2n/3}$ của @prop:acf-partition-bound nằm trên $\log p(n)$ khoảng $\log(4\sqrt3 \, n)$, và logarit của @eq:acf-hardy-ramanujan khó phân biệt với $\log p(n)$.
+Tỉ số tiến tới 1 như $1 + c/\sqrt n$, với $c \approx 0.44$. @fig:acf-partitions cho thấy các logarit. Cận $\pi\sqrt{2n/3}$ của @prop:acf-partition-bound nằm trên $\log p(n)$ khoảng $\log(4\sqrt3 \, n)$, và logarit của @eq:acf-hardy-ramanujan khó phân biệt với $\log p(n)$.
 
 ::: figure fig:acf-partitions {fig=d2-acf-partitions width=0.9}
-Logarit của $p(n)$, vẽ bằng các điểm, với $n$ tới 1000, so với ba đường cong: chặn trên $\pi\sqrt{2n/3}$, logarit của công thức Hardy và Ramanujan, được tô màu, và chặn dưới $2\sqrt n - 2\log n - 6$, vẽ nét đứt. Công thức Hardy và Ramanujan nằm trên các điểm.
+Logarit của $p(n)$, vẽ bằng các điểm, với $n$ tới 1000, so với ba đường cong: cận trên $\pi\sqrt{2n/3}$, logarit của công thức Hardy và Ramanujan, được tô màu, và cận dưới $2\sqrt n - 2\log n - 6$, vẽ nét đứt. Công thức Hardy và Ramanujan nằm trên các điểm.
 :::
 
 Các bước tương tự dùng được cho nhiều tích. Các phân hoạch thành các phần phân biệt có hàm sinh $\prod_m (1 + z^m)$, và việc so sánh $\sum_m \log(1 + e^{-mt})$ với một tích phân cho $\log q(n) \le \pi\sqrt{n/3}$ với số lượng $q(n)$ của chúng, trong @exr:acf-distinct-parts.

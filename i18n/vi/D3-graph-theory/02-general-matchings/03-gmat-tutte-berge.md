@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chặn của @prop:gmat-deficiency-parity là chính xác. Định lý Tutte, áp dụng cho một đồ thị lớn hơn, cho một công thức tính $\nu(G)$, và các tập đạt được công thức này chứng minh rằng một cặp ghép là cực đại.
+Cận của @prop:gmat-deficiency-parity là chính xác. Định lý Tutte, áp dụng cho một đồ thị lớn hơn, cho một công thức tính $\nu(G)$, và các tập đạt được công thức này chứng minh rằng một cặp ghép là cực đại.
 
 ## Công thức
 

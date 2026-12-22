@@ -134,7 +134,7 @@ theorem four_pow_le (n : ℕ) (hn : 0 < n) : 4 ^ n ≤ 2 * n * (2 * n).choose n 
   rw [← Nat.centralBinom_eq_two_mul_choose]
   exact Nat.four_pow_le_two_mul_self_mul_centralBinom n hn
 ```
-3. Chặn của phần 2 nói rằng $\binom{2n}{n} \ge 4^n/(2n)$. Vì $2n < 2n + 1$ nên chặn này mạnh hơn $4^n/(2n + 1)$. Chặn của @exr:bin-central-sharp còn mạnh hơn nữa.
+3. Cận của phần 2 nói rằng $\binom{2n}{n} \ge 4^n/(2n)$. Vì $2n < 2n + 1$ nên cận này mạnh hơn $4^n/(2n + 1)$. Cận của @exr:bin-central-sharp còn mạnh hơn nữa.
 :::
 
 ::: solution exr:bin-ballot

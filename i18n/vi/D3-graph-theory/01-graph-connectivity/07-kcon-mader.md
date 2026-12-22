@@ -32,7 +32,7 @@ vì $n_{H_1} + n_{H_2} = n_H + \lvert S \rvert \le n_H + k$. Điều này mâu t
 Cuối cùng, $m_H > \gamma(n_H - k)$ cho $m_H/n_H > \gamma - \gamma k/n_H > \gamma - k$, vì $n_H > \gamma$.
 :::
 
-Hằng số 4 không phải là tốt nhất, nhưng chặn phải tăng tuyến tính theo $k$. Đồ thị $K_{k, N}$ có bậc trung bình gần $2k$, và nó không có đồ thị con $(k + 1)$-liên thông nào, vì một đỉnh ở phía lớn của nó có bậc $k$. @exr:kcon-edge-mader chứng minh kết quả tương tự cho độ liên thông cạnh.
+Hằng số 4 không phải là tốt nhất, nhưng cận phải tăng tuyến tính theo $k$. Đồ thị $K_{k, N}$ có bậc trung bình gần $2k$, và nó không có đồ thị con $(k + 1)$-liên thông nào, vì một đỉnh ở phía lớn của nó có bậc $k$. @exr:kcon-edge-mader chứng minh kết quả tương tự cho độ liên thông cạnh.
 
 ::: check chk:kcon-mader
 1. Chứng minh tìm ra đồ thị con nào trong $K_9$ với $k = 2$, và đồ thị con đó có 3-liên thông không?

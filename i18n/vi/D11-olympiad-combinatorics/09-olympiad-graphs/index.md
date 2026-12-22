@@ -22,7 +22,7 @@ Học xong chương này, bạn có thể:
 
 - biến một bài toán về người, trận đấu hoặc đồ vật thành một đồ thị, và chọn những gì là đỉnh và những gì là cạnh;
 - tìm một đường đi qua mọi người chơi của một giải đấu bằng phép chèn, và chứng minh rằng một người chơi có nhiều trận thắng nhất là một vua;
-- chứng minh rằng nhiều hơn $n^2/4$ cạnh buộc phải có một tam giác, và đưa ra một chặn dưới cho số tam giác;
+- chứng minh rằng nhiều hơn $n^2/4$ cạnh buộc phải có một tam giác, và đưa ra một cận dưới cho số tam giác;
 - dùng tính chẵn lẻ của bậc và các hành trình dọc theo các cạnh chưa dùng, và chia các đỉnh của một đồ thị bất kỳ thành hai phần có bậc chẵn bên trong;
 - áp dụng định lý Hall thông qua bậc, như trong trò ảo thuật với lá bài của Fitch Cheney và trong thời khóa biểu;
 - giải các bài toán kiểu Ramsey bằng cách chia tại một đỉnh và bằng cách đếm các tam giác đơn sắc.
