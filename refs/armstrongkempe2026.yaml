@@ -1,0 +1,8 @@
+key: armstrongkempe2026
+type: preprint
+authors: [Scott Armstrong, Julia Kempe]
+title: Formalization of De Giorgi-Nash-Moser Theory in Lean
+year: 2026
+arxiv: "2604.05984"
+open: true
+note: A preprint of April 7, 2026 with a Lean 4 development of the local bound for subsolutions, the weak Harnack inequality, Harnack's inequality and the interior Hölder estimate.

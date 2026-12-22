@@ -13,7 +13,7 @@ The third plate is made of a million small pieces of different metals, in an ord
 The answer is the theorem of De Giorgi, Nash and Moser, the milestone of this book. The temperature is always continuous inside the plate. Away from the edge, its change over a short distance $d$ is at most a constant times $d^{\gamma}$. The exponent $\gamma > 0$ depends only on the dimension and on the numbers 1 and 4. The second plate shows that $\gamma$ can be no larger than $1/2$ here. @fig:n11-chapter-graph shows the twelve chapters of the book in five parts and how they depend on each other.
 
 ::: figure fig:n11-chapter-graph {fig=n11-front-chapter-graph width=0.95}
-The twelve chapters of this book, with short titles, in frames for the five parts. The shaded Chapters 1, 2, 3, 4 and 9 hold the proof of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it, and Chapter 8 uses all of Chapters 1 to 7. A chapter often uses only a few sections of a chapter that it uses, and the reading paths below take this into account. Only the arrows that no other path of arrows gives are drawn.
+The twelve chapters of this book, with short titles, in frames for the five parts. The shaded Chapters 1, 2, 3, 4 and 9 hold the proof of the milestone, except for one lemma of Chapter 5. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it, and Chapter 8 uses all of Chapters 1 to 7. A chapter often uses only a few sections of a chapter that it uses, and the reading paths below take this into account. Only the arrows that no other path of arrows gives are drawn.
 :::
 
 ## Why read it
@@ -65,7 +65,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-A few theorems are stated without proof, because their proofs need other tools or a book of their own. The best constant in Sobolev's inequality and the theorem of Evans and Krylov on convex equations are two of them. The text marks each of them and says where to find its proof. Six chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are N12 Spectral Theory, N13 Harmonic Analysis, N17 Calculus of Variations, N20 Geometric Measure Theory and P4 Stochastic Processes. No later section of this book uses a Link section.
+A few theorems are stated without proof, because their proofs need other tools or a book of their own. The best constant in Sobolev's inequality and the theorem of Evans and Krylov on convex equations are two of them. The text marks each of them and says where to find its proof. Chapters 7, 8 and 10 end with a part that shows where the chapter meets a book outside the closure. These books are N13 Harmonic Analysis, N12 Spectral Theory and P4 Stochastic Processes. No later section of this book uses these parts.
 
 ## How to read
 
@@ -107,11 +107,11 @@ Part IV, Chapters 9 and 10, takes away every condition on the coefficients but t
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:n11-chapter-graph checks this section by section.
+You can read the book in order. The paths below are shorter. Each path holds every section that its proofs use, and the program of @fig:n11-chapter-graph checks this section by section.
 
-- The milestone: Sections 1.1 to 1.6, 2.1 to 2.6, 3.1, 3.2 and 4.3, and then Sections 9.1 to 9.3.
+- The milestone: Sections 1.1 to 1.6, 2.1 to 2.6, 3.1, 3.2 and 4.3. Take two statements with their proofs from later sections: @prop:ewk-dual in Section 3.3 and @lem:emx-volume in Section 5.4. Then read Sections 9.1 to 9.3.
 - The path to N17 Calculus of Variations: Chapters 1 to 6, Sections 7.1 to 7.3, 7.7 and 7.8, and Chapters 9, 11 and 12.
 - The path to N22 Evolution Equations: Chapters 1 to 5, and Sections 6.1 to 6.7, 7.1 to 7.6 and 8.1 to 8.4.
 - The path to C10 Numerical PDE: Chapters 1 to 4, and Sections 5.1 to 5.5, 5.8 and 5.9.
-- The path to C18 Continuum Mechanics and Fields and to G15 Complex Geometry: Chapters 1 to 6, and Sections 7.1 to 7.3, 7.7, 8.1 to 8.6 and 9.1 to 9.6. Then read Chapter 11 and Sections 12.1 to 12.3.
+- The path to C18 Continuum Mechanics and Fields is also the path to G15 Complex Geometry. Read Chapters 1 to 6, and Sections 7.1 to 7.3, 7.7, 8.1 to 8.6 and 9.1 to 9.6. Then read Chapter 11 and Sections 12.1 to 12.3.
 - A course of one semester: Chapters 1 to 3, and Sections 4.1 to 4.6, 5.1 to 5.5, 6.1 to 6.7 and 9.1 to 9.3. The rest of Chapter 9 can serve as a project.

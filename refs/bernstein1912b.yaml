@@ -1,0 +1,11 @@
+key: bernstein1912b
+type: article
+authors: [Sergei Bernstein]
+title: "Sur les équations du calcul des variations"
+journal: "Annales scientifiques de l'École Normale Supérieure, série 3"
+volume: 29
+year: 1912
+pages: 431-485
+doi: 10.24033/asens.651
+open: true
+note: In French. Solves the Dirichlet problem for quasilinear equations in the plane with bounds for the solution and its gradient that are found before the solution.
