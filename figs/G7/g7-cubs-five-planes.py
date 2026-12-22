@@ -11,7 +11,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _cubs import meeting, tensor  # noqa: E402
+from _cubs import real_lines  # noqa: E402
 
 from mhb.figlib import figure, tint  # noqa: E402
 
@@ -49,10 +49,7 @@ for i, t in enumerate(TH):
     for sign, m in ((1, (s - u) / 2), (-1, (s + u) / 2)):
         assert all(abs(F((sign * h + m * r, 1, r * z, r * w))) < 1e-9 for r in np.linspace(-2, 2, 7))
         LINES.append((i, sign * h, m))
-if __name__ == "__main__":
-    print(d, e, f)
-    for n in LINES:
-        print(n)
+assert len(real_lines(F, (1, 0, 0, 0), (0, 1, 0, 0))) >= 11          # this also checks that there are 27 complex lines
 R, H = 1.15, 1.45
 place = lambda i, r, h: np.array([r * np.cos(TH[i]), r * np.sin(TH[i]), h])
 
@@ -63,7 +60,7 @@ ALT = ("Five upright planes in pale colours that all contain one thick vertical 
 @figure("g7-cubs-five-planes", size=(4.4, 3.5), view=(18, 24), alt=ALT)
 def five_planes(cv):
     for i in range(5):
-        cv.polygon3([place(i, -R, -H), place(i, R, -H), place(i, R, H), place(i, -R, H)], fill="light", k=0.72 - 0.0 * i,
+        cv.polygon3([place(i, -R, -H), place(i, R, -H), place(i, R, H), place(i, -R, H)], fill="light", k=0.72,
                     opacity=0.75, edge="muted")
     for i, h, m in LINES:
         cv.segment3(place(i, -R, h - m * R), place(i, R, h + m * R), color="accent", width=1.3)

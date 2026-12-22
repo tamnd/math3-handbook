@@ -55,7 +55,7 @@ A basis $G_0, \dots, G_3$ of $W$ gives a rational map $\mathbb{P}^2 \dashrightar
 ::: proof
 *Part 1, the six points.* We choose the coordinates such that $q_1 = ([0 : 1], [0 : 1])$. The birational map
 $$ \chi : \mathbb{P}^2 \dashrightarrow \mathbb{P}^1 \times \mathbb{P}^1 , \qquad [u_0 : u_1 : u_2] \mapsto ([u_0 : u_1], [u_0 : u_2]) $$ {#eq:cubs-chi}
-is not defined at $p_1 = [0 : 0 : 1]$ and $p_2 = [0 : 1 : 0]$. By @prop:blw-quadric the blow-up of $\mathbb{P}^1 \times \mathbb{P}^1$ at $q_1$ is the blow-up of $\mathbb{P}^2$ at $p_1$ and $p_2$. The map $\chi$ is an isomorphism from the part $u_0 \ne 0$ to the part $x \ne 0$, $z \ne 0$. This part contains $q_2, \dots, q_5$, by part 1 of @prop:cubs-contraction. Let $p_3, \dots, p_6$ be the corresponding points of the plane. Then by @prop:cubs-contraction $S$ is the blow-up of $\mathbb{P}^2$ at $p_1, \dots, p_6$.
+is not defined at $p_1 = [0 : 0 : 1]$ and $p_2 = [0 : 1 : 0]$. By @prop:blw-quadric with $[X : Y : Z] = [u_0 : u_2 : u_1]$ the blow-up of $\mathbb{P}^1 \times \mathbb{P}^1$ at $q_1$ is the blow-up of $\mathbb{P}^2$ at $p_1$ and $p_2$. The map $\chi$ is an isomorphism from the part $u_0 \ne 0$ to the part $x \ne 0$, $z \ne 0$. This part contains $q_2, \dots, q_5$, by part 1 of @prop:cubs-contraction. Let $p_3, \dots, p_6$ be the corresponding points of the plane. Then by @prop:cubs-contraction $S$ is the blow-up of $\mathbb{P}^2$ at $p_1, \dots, p_6$.
 
 *Part 1, the equations.* Since $P$ and $R$ vanish at $q_1$, they have no terms $y^2w$ and $yw^2$. The other terms of $P(u_0, u_1, u_0, u_2)$ and $R(u_0, u_1, u_0, u_2)$ contain $u_0$. So
 $$ P(u_0, u_1, u_0, u_2) = u_0C , \qquad R(u_0, u_1, u_0, u_2) = u_0D $$ {#eq:cubs-two-conics}

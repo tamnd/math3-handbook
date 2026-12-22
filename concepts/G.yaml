@@ -7592,7 +7592,7 @@
     en: twenty-seven lines on a cubic surface
     vi: hai mươi bảy đường thẳng trên một mặt bậc ba
   home: G7/11-cubic-surfaces/04-cubs-theorem
-  prerequisites: [cubic-surface, tritangent-plane]
+  prerequisites: [cubic-surface, fano-variety-of-lines, tritangent-plane]
   mathlib: none
 - id: points-general-position-cubic
   term:
