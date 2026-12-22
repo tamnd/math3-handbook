@@ -1,8 +1,8 @@
 """N9, Chapter 1, fig:pcl-characteristics. The two families of characteristics of u_tt = u_xx (c = 1).
 
-The solid lines are x - t = k/2 and the dashed lines x + t = k/2, clipped to |x| <= 2, 0 <= t <= 2. The program checks
-that the end points of each segment lie on its line and in the window, and that a sample F(x + t) + G(x - t) solves the
-equation by differences.
+The solid lines are x - t = k and the dashed lines x + t = k for multiples k of 1/2, clipped to |x| <= 2, 0 <= t <= 2.
+The program checks that the end points of each segment lie on its line and in the window, and that a sample
+F(x + t) + G(x - t) solves the equation by differences.
 """
 
 import math
@@ -22,10 +22,11 @@ def clip(k, s):
     return (k - s * min(ts), min(ts)), (k - s * max(ts), max(ts))
 
 
-SEGMENTS = [(s, clip(i / 2, s)) for s in (1, -1) for i in range(-7, 8)]
-for number, (s, ends) in enumerate(SEGMENTS):
+LINES = [(s, s * i / 2) for s in (1, -1) for i in range(-3, 8)]
+SEGMENTS = [(s, clip(k, s)) for s, k in LINES]
+for (s, k), (_, ends) in zip(LINES, SEGMENTS):
     for x, t in ends:
-        assert abs(x + s * t - ((number % 15) - 7) / 2) < 1e-12 and abs(x) <= XM + 1e-12 and 0 <= t <= TM
+        assert abs(x + s * t - k) < 1e-12 and abs(x) <= XM + 1e-12 and 0 <= t <= TM
 
 
 def u(x, t):
