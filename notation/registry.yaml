@@ -256,6 +256,8 @@ symbols:
         meaning: the Poisson kernel for the half-plane, P_y(x) = y/(pi (x^2 + y^2))
       - scope: N9/07-separation-eigenfunctions
         meaning: the Legendre polynomial of degree l, as P_l
+      - scope: N9/11-fourier-fundamental
+        meaning: the part of degree m of a polynomial P of degree m, as P_m
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -546,6 +548,8 @@ symbols:
         meaning: the energy E_k of Nesterov's method from Chapter 7
       - meaning: the congruent number curve y^2 = x^3 - n^2 x, as E_n
         scope: T4/11-congruent-numbers
+      - scope: N9/11-fourier-fundamental
+        meaning: the outgoing solution exp(ik|x|)/(4 pi|x|) of the Helmholtz equation with a point source, as E_k
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -2528,6 +2532,8 @@ symbols:
     local:
       - scope: P2/04-maximum-likelihood
         meaning: the score of a sample of size n, the derivative of the log-likelihood in the parameter
+      - scope: N9/11-fourier-fundamental
+        meaning: sin(2 pi t|xi|)/(2 pi|xi|), the transform of the wave kernel, as S_t(xi)
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -3892,6 +3898,8 @@ symbols:
         meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
       - scope: D4/09-janson
         meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
+      - scope: N9/11-fourier-fundamental
+        meaning: the frequency of a plane wave with the wave vector k, as omega(k)
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -4926,6 +4934,8 @@ symbols:
         meaning: the Wronskian of a basis of the holomorphic differentials in a chart z, as W_z
       - scope: P4/08-branching-processes
         meaning: the ratio Z_n/m^n of the size of generation n to its mean, a martingale
+      - scope: N9/11-fourier-fundamental
+        meaning: the wave kernel at the time t, a positive measure on R^n, as W_t
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -8550,6 +8560,8 @@ symbols:
         meaning: the Weyl group of a root system
       - scope: P4/08-branching-processes
         meaning: the limit of the ratios Z_n/m^n of a branching process
+      - scope: N9/11-fourier-fundamental
+        meaning: the forward fundamental solution of the wave operator
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -10565,4 +10577,13 @@ symbols:
   - latex: 'E^{k+1/2}'
     meaning: the discrete energy of the rows k and k + 1 of the leapfrog scheme
     concept: wave-energy
+    volume: N9
+  # N9 Partial Differential Equations, Chapter 11
+  - latex: 'P(\partial)'
+    meaning: the differential operator with the constant coefficients of the polynomial P
+    concept: pde-fundamental-solution
+    volume: N9
+  - latex: '\Box'
+    meaning: the wave operator with speed 1, the second derivative in t minus the Laplacian in x
+    concept: wave-equation
     volume: N9

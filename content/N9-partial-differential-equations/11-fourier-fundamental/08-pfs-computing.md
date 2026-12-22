@@ -36,15 +36,15 @@ func KleinGordon(mu float64) Factors {
 }
 ```
 
-The program takes the fast transform from the package of N8 (@alg:fpde-heat). There the user knows one equation at a time. Here the equation is an argument.
+The program takes the fast transform from the package of N8 (@alg:fpde-heat).
 
-*Exact in time.* Let $g$ and $h$ be trigonometric polynomials with $|j| < \frac N2$. The discrete transform finds their coefficients without an error, since the $N$ waves are orthogonal on the grid. So the result is the exact solution at the grid points, up to rounding, for each $t$. There is no time step and no Courant number. The leapfrog scheme of @sec:pwv-leapfrog needs $k\delta \ll 1$ and many steps. In our test with $N = 64$ and $t = 7.3$ the largest error is below $10^{-12}$ for all three equations, and the energy of Klein-Gordon is constant to $10^{-10}$.
+*Exact in time.* Let $g$ and $h$ be trigonometric polynomials with $|j| < \frac N2$. The discrete transform finds their coefficients without an error, since the $N$ waves are orthogonal on the grid. So the result is the exact solution at the grid points, up to rounding, for each $t$. There is no time step and no Courant number as in @sec:pwv-leapfrog. In our test with $N = 64$ and $t = 7.3$ the largest error is below $10^{-12}$ for all three equations, and the energy of Klein-Gordon is constant to $10^{-10}$.
 
-*The error from sampling.* A coefficient with $|j| \ge \frac N2$ is counted at another index. For smooth data these coefficients fall faster than any power of $\frac1N$, so a moderate $N$ is enough.
+*The error from sampling.* A coefficient with $|j| \ge \frac N2$ is counted at another index. For smooth data it is smaller than any power of $\frac1N$, so a moderate $N$ is enough.
 
 *The error from the period.* For data on the whole line we choose $\ell$ so large that $g$ and $h$ are small outside $[-\frac\ell2, \frac\ell2]$. The computed function is then nearly the solution for the periodic data $\sum_j g(x + j\ell)$. By linearity it is $\sum_j u(x + j\ell, t)$, the sum of $u$ and its shifted copies. For heat with $g = e^{-x^2}$ we know $u = (1 + 4t)^{-1/2} e^{-x^2/(1 + 4t)}$ from @eq:pht-gaussian-solution. The error is largest at the ends $x = \pm\frac\ell2$, where the nearest copy is as large as $u$ itself:
 $$ \text{error} \approx \frac{1}{\sqrt{1 + 4t}} \, e^{-\ell^2/(4(1 + 4t))} . $$ {#eq:pfs-period-error}
-For $t = 1$ and $\ell = 16$ this is $1.2 \cdot 10^{-6}$. For waves the copies arrive after a finite time. If the data are $0$ for $|x| > a$, then the error at $|x| \le b$ is $0$ as long as $|t| \le \ell - a - b$. So a fast solver knows nothing of infinity, and the user must choose the period from the support of the kernel.
+For $t = 1$ and $\ell = 16$ this is $1.2 \cdot 10^{-6}$. For waves the copies arrive after a finite time. If the data are $0$ for $|x| > a$, then the error at $|x| \le b$ is $0$ as long as $|t| \le \ell - a - b$.
 
 ::: check chk:pfs-computing
 1. Give the factors $\alpha$ and $\beta$ for $u_t + cu_x = 0$. Why must the program be changed for them?

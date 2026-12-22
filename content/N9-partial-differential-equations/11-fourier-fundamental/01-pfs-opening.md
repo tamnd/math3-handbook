@@ -6,19 +6,19 @@ title: From products to equations
 
 Let $P(z) = \sum_{|\alpha| \le m} a_\alpha z^\alpha$ be a polynomial in $z \in \mathbb{C}^n$ with complex coefficients, and let $P(\partial) = \sum_{|\alpha| \le m} a_\alpha \partial^\alpha$ be the operator with these coefficients. A wave $e^{2\pi i x \cdot \xi}$ is an eigenfunction of each derivative, and $P(\partial) e^{2\pi i x \cdot \xi} = P(2\pi i \xi) \, e^{2\pi i x \cdot \xi}$. By @prop:tdis-rules the transform turns the operator into a product:
 $$ \widehat{P(\partial) u}(\xi) = P(2\pi i \xi) \, \hat u(\xi) \qquad \text{for } u \in \mathcal{S}'(\mathbb{R}^n) . $$ {#eq:pfs-symbol}
-We call the function $P(2\pi i \xi)$ the *symbol* of $P(\partial)$. So the equation $P(\partial)u = f$ becomes the division $\hat u = \hat f / P(2\pi i \xi)$. Two things can go wrong.
+We call the function $P(2\pi i \xi)$ the *symbol* of $P(\partial)$. So $P(\partial)u = f$ becomes the division $\hat u = \hat f / P(2\pi i \xi)$. Two things can go wrong.
 
-First, the symbol can have real zeros. For the Laplacian it is $-4\pi^2|\xi|^2$, with one zero. For the wave operator $\partial_t^2 - \Delta$ and the dual variables $(\xi, \tau)$ it is $4\pi^2(|\xi|^2 - \tau^2)$, which vanishes on a cone. Near a zero the reciprocal can fail to be integrable, and then it is not a distribution by itself.
+First, the symbol can have real zeros. For the Laplacian it is $-4\pi^2|\xi|^2$, with one zero. For the wave operator $\partial_t^2 - \Delta$ and the dual variables $(\xi, \tau)$ it is $4\pi^2(|\xi|^2 - \tau^2)$, which vanishes on a cone. Near a zero the reciprocal can fail to be integrable.
 
-Second, the solution can grow. The transform of $u$ exists only for tempered $u$. The equation $u' - u = 0$ on the line has the solutions $ce^x$, and for $c \ne 0$ the transform does not see them. In the time $t$ the heat equation gives the factor $e^{-4\pi^2 t|\xi|^2}$, which is small for $t > 0$. For $t < 0$ it grows faster than each power of $|\xi|$, and it takes most functions out of $\mathcal{S}'(\mathbb{R}^n)$.
+Second, the solution can grow. The transform of $u$ exists only for tempered $u$. The equation $u' - u = 0$ on the line has the solutions $ce^x$, and for $c \ne 0$ the transform does not see them.
 
-For heat and waves we avoid the zeros: we transform in $x$ only and solve an ordinary equation in $t$. For the general operator we move the integration away from the zeros in @sec:pfs-malgrange.
+For heat and waves we avoid the zeros: we transform in $x$ only and solve an ordinary equation in $t$. For the general operator we leave the real points in @sec:pfs-malgrange.
 
 ## Fundamental solutions and their signs
 
-A [[fundamental-solution|fundamental solution]] of $P(\partial)$ is an $E \in \mathcal{D}'(\mathbb{R}^n)$ with $P(\partial)E = \delta$ (@def:lcvx-fundamental). For $f \in C_c^\infty(\mathbb{R}^n)$ the function $E * f$ is smooth and solves $P(\partial)(E * f) = f$ (@prop:lcvx-solve). If $E$ is tempered, then $P(2\pi i \xi) \hat E = 1$.
+A [[pde-fundamental-solution|fundamental solution]] of $P(\partial)$ is an $E \in \mathcal{D}'(\mathbb{R}^n)$ with $P(\partial)E = \delta$ (@def:lcvx-fundamental). For $f \in C_c^\infty(\mathbb{R}^n)$ the function $E * f$ is smooth and solves $P(\partial)(E * f) = f$ (@prop:lcvx-solve). If $E$ is tempered, then $P(2\pi i \xi) \hat E = 1$.
 
-The sign depends on the operator. The volumes choose different ones for the Laplacian:
+The sign depends on the operator, and the volumes differ for the Laplacian:
 
 | Volume | Operator | Fundamental solution in $\mathbb{R}^3$ | In $\mathbb{R}^2$ |
 | --- | --- | --- | --- |
@@ -28,14 +28,14 @@ The sign depends on the operator. The volumes choose different ones for the Lapl
 In this chapter $\Phi$ always belongs to $-\Delta$, so $-\Delta\Phi = \delta$. For evolution equations we take the operators $\partial_t - \Delta$ and $\partial_t^2 - \Delta$, for which the solutions are positive.
 
 ::: example ex:pfs-oscillator (The operator with two zeros)
-Let $P(\partial) = \frac{d^2}{dx^2} + 1$ on the line. The symbol $1 - 4\pi^2\xi^2$ vanishes at $\xi = \pm\frac{1}{2\pi}$, and $\frac{1}{1 - 4\pi^2\xi^2}$ is not integrable there. An ordinary equation helps. Let $H$ be the indicator of $(0, \infty)$ and $E = H(x) \sin x$. Then $E' = H(x) \cos x$, since $\sin 0 = 0$, and $E'' = \delta - H(x) \sin x$, since $\cos 0 = 1$. So $E'' + E = \delta$.
+Let $P(\partial) = \frac{d^2}{dx^2} + 1$ on the line. The symbol $1 - 4\pi^2\xi^2$ vanishes at $\xi = \pm\frac{1}{2\pi}$. An ordinary equation helps. Let $H$ be the indicator of $(0, \infty)$ and $E = H(x) \sin x$. Then $E' = H(x) \cos x$, since $\sin 0 = 0$, and $E'' = \delta - H(x) \sin x$, since $\cos 0 = 1$. So $E'' + E = \delta$.
 
-Physically, $E$ is the motion of an oscillator that rests until a unit push at the time $0$. The solution without a past is not the only one. We may add $a \cos x + b \sin x$, and $\frac12 \sin|x| = E - \frac12 \sin x$ is even.
+$E$ is the motion of an oscillator that rests until a unit push at the time $0$. It is not the only fundamental solution. We may add $a \cos x + b \sin x$, and $\frac12 \sin|x| = E - \frac12 \sin x$ is even.
 :::
 
 ## A lemma on testing
 
-To use $P(\partial)E = \delta$ on other distributions we need test functions of the form $P(-\partial)\psi$. The operator $P(-\partial) = \sum a_\alpha (-1)^{|\alpha|} \partial^\alpha$ is the transpose of $P(\partial)$: we have $\langle P(\partial)u, \varphi \rangle = \langle u, P(-\partial)\varphi \rangle$. The *support* of $u$ is the complement of the largest open set on which $u$ is $0$.
+The operator $P(-\partial) = \sum a_\alpha (-1)^{|\alpha|} \partial^\alpha$ is the transpose of $P(\partial)$: we have $\langle P(\partial)u, \varphi \rangle = \langle u, P(-\partial)\varphi \rangle$. The *support* of $u$ is the complement of the largest open set on which $u$ is $0$.
 
 ::: lemma lem:pfs-testing (Testing with a shifted function)
 Let $F \in \mathcal{D}'(\mathbb{R}^n)$ and $\varphi \in C_c^\infty(\mathbb{R}^n)$, and put $\psi(y) = \langle F, \varphi(y + \cdot) \rangle$ for $y \in \mathbb{R}^n$.
