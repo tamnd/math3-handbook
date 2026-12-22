@@ -6689,6 +6689,33 @@
   prerequisites: [lie-algebra-over-field, free-algebra]
   mathlib: FreeLieAlgebra
 # A9 Lie Algebras, Chapter 11: highest weight modules.
+- id: weight-lattice
+  term:
+    en: weight lattice
+    vi: dàn trọng
+  forms:
+    en: [weight lattices]
+    vi: [các dàn trọng]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-of-module, coroot, root-lattice]
+- id: fundamental-weight
+  term:
+    en: fundamental weight
+    vi: trọng cơ bản
+  forms:
+    en: [fundamental weights]
+    vi: [các trọng cơ bản]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-lattice, root-system-base]
+- id: dominant-weight
+  term:
+    en: dominant weight
+    vi: trọng trội
+  forms:
+    en: [dominant weights, dominant integral weight, dominant integral weights]
+    vi: [các trọng trội]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-lattice, fundamental-weight, weyl-chamber]
 - id: highest-weight-vector
   term:
     en: highest weight vector

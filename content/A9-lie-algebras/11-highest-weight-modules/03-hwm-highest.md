@@ -29,7 +29,7 @@ In $\mathfrak{sl}_n$ the algebra $\mathfrak{n}^+$ consists of the strictly upper
 
 ## Weights in modules of any dimension
 
-In a module of infinite dimension $H$ need not have an eigenvector. For example, take $\mathfrak{sl}_2$ and the module $U(\mathfrak{sl}_2)$. If $hu = cu$ for a number $c$, then $(h - c)u = 0$, and $u = 0$ by @cor:pbw-domain. But when the weight spaces are large enough to generate the module, they behave as in finite dimension.
+In a module of infinite dimension $H$ need not have an eigenvector.
 
 ::: lemma lem:hwm-weights (Weight spaces and submodules)
 Let $V$ be a $\mathfrak{g}$-module of any dimension.
@@ -55,13 +55,13 @@ It is $1$ at $c_i$ and $0$ at the other $c_j$. The operator $P_i(h)$ multiplies 
 Let $V$ be a $\mathfrak{g}$-module and $\lambda \in H^*$. A **highest weight vector** of weight $\lambda$ in $V$ is a nonzero vector $v \in V_\lambda$ with $xv = 0$ for all $x \in \mathfrak{n}^+$. It is also called a maximal vector.
 :::
 
-For $\mathfrak{sl}_2$ with $\Delta = \{\alpha\}$ and $\mathfrak{n}^+ = \mathbb{C}e$ these are the primitive vectors of @def:sltw-primitive. The table in @sec:hwm-opening lists one highest weight vector in each of four modules of $\mathfrak{sl}_3$.
+For $\mathfrak{sl}_2$ with $\Delta = \{\alpha\}$ and $\mathfrak{n}^+ = \mathbb{C}e$ these are the primitive vectors of @def:sltw-primitive.
 
 ::: definition def:hwm-highest-weight-module (Highest weight module)
 A $\mathfrak{g}$-module $V$ is a **highest weight module** of highest weight $\lambda$ if it contains a highest weight vector $v$ of weight $\lambda$ with $V = U(\mathfrak{g})v$.
 :::
 
-By @exr:pbw-modules, $U(\mathfrak{g})v$ is the smallest submodule that contains $v$. So $v$ generates $V$. A highest weight module is not $0$, because $v \neq 0$.
+By @exr:pbw-modules, $U(\mathfrak{g})v$ is the smallest submodule that contains $v$. So $v$ generates $V$.
 
 ::: pitfall pit:hwm-generates (One such vector need not generate)
 A highest weight vector generates a submodule, which can be smaller than the module. In $\mathbb{C}^3 \otimes \mathbb{C}^3$ the vectors $e_1 \otimes e_1$ and $e_1 \otimes e_2 - e_2 \otimes e_1$ are both highest weight vectors, with the weights $2\varepsilon_1$ and $\varepsilon_1 + \varepsilon_2$. The first generates a submodule of symmetric tensors, and the second one of skew-symmetric tensors.
@@ -99,12 +99,12 @@ So $V$ is the sum of the spaces $V_{\lambda - \gamma}$ with $\gamma \in Q^+$. Th
 
 4. Let $W \neq V$ be a submodule. By @lem:hwm-weights it is the direct sum of the spaces $W \cap V_\mu$. If $W \cap V_\lambda \neq 0$, then $v \in W$ by statement 3, and $W = V$. So
 $$ W \subseteq \bigoplus_{\mu \neq \lambda} V_\mu . $$
-Let $N$ be the sum of all submodules $W \neq V$. It lies in the same direct sum, so $v \notin N$ and $N \neq V$. So $N$ is a submodule other than $V$ that contains all the others. It is maximal, and no other submodule is maximal. The irreducible quotients of $V$ are the quotients by maximal submodules, so $V/N$ is the only one.
+Let $N$ be the sum of all submodules $W \neq V$. It lies in the same direct sum, so $v \notin N$ and $N \neq V$. So $N$ is the only maximal submodule, and $V/N$ is the only irreducible quotient.
 :::
 
 By statements 2 and 3 the highest weight of $V$ is the largest weight for the order @eq:hwm-order. So $V$ determines $\lambda$, and it determines $v$ up to a factor.
 
-The proof of statement 4 did not need finite dimension. In finite dimension Weyl's theorem gives more.
+In finite dimension Weyl's theorem gives more.
 
 ::: corollary cor:hwm-irreducible (Finite dimension)
 A highest weight module of finite dimension is irreducible.
@@ -123,5 +123,4 @@ By @cor:hwm-irreducible, $S^2\mathbb{C}^3$ is irreducible. With $\lambda = 2\var
 ::: check chk:hwm-highest
 1. Let $V$ be the adjoint module of $\mathfrak{sl}_n$ with $n \geq 2$. Find a highest weight vector, and write its weight in terms of the simple roots.
 2. Let $V$ and $V'$ be highest weight modules with different highest weights. Can $V \oplus V'$ be a highest weight module?
-3. Which weights $\mu$ of the adjoint module of $\mathfrak{sl}_3$ satisfy $\mu \leq \alpha_1$?
 :::

@@ -18,7 +18,7 @@ By @lem:hwm-simple-step such maps exist when $\lambda(h_\alpha)$ is an integer $
 $$ \rho = \tfrac12\sum_{\beta \in \Phi^+} \beta . $$ {#eq:hwm-rho}
 For $\mathfrak{sl}_2$ this is $\rho = \tfrac12\alpha$, so $\rho(h) = 1$. For $\mathfrak{sl}_3$ it is $\rho = \alpha_1 + \alpha_2$, and $\rho(h_{\alpha_1}) = \rho(h_{\alpha_2}) = 2 - 1 = 1$.
 
-In general $\rho(h_\alpha) = 1$ for every simple root $\alpha$. To see this, let $s_\alpha(\mu) = \mu - \mu(h_\alpha)\alpha$ be the reflection of $\alpha$. It maps roots to roots (@thm:rtsp-euclidean). A positive root $\beta \neq \alpha$ has a positive coefficient at a simple root other than $\alpha$, and $s_\alpha(\beta)$ has the same coefficient there. So $s_\alpha(\beta)$ is positive, and it is not $\alpha$. So $s_\alpha$ permutes the positive roots other than $\alpha$, and it sends $\alpha$ to $-\alpha$. This gives $s_\alpha(\rho) = \rho - \alpha$, and $\rho(h_\alpha) = 1$. So the submodule above has the highest weight
+In general $\rho(h_\alpha) = 1$ for every simple root $\alpha$. For $s_\alpha$ permutes the positive roots other than $\alpha$ (@lem:wgrp-simple-permutes), and it sends $\alpha$ to $-\alpha$. This gives $s_\alpha(\rho) = \rho - \alpha$, and $\rho(h_\alpha) = 1$. So the submodule above has the highest weight
 $$ \lambda - (\lambda + \rho)(h_\alpha)\,\alpha = s_\alpha(\lambda + \rho) - \rho . $$ {#eq:hwm-dot}
 The right side makes sense for every positive root $\alpha$. For $\mathfrak{sl}_2$ it is the reflection $\lambda \mapsto -\lambda - 2$.
 
@@ -38,10 +38,6 @@ Both theorems hold for every semisimple $\mathfrak{g}$ over $\mathbb{C}$ and all
 Let $\mathfrak{g} = \mathfrak{sl}_3$ and $\lambda = 0$, so $\lambda + \rho = \rho = \alpha_1 + \alpha_2$. The steps with the three reflections, repeated as long as possible, reach the weights
 $$ 0, \quad -\alpha_1, \quad -\alpha_2, \quad -2\alpha_1 - \alpha_2, \quad -\alpha_1 - 2\alpha_2, \quad -2\alpha_1 - 2\alpha_2 . $$
 After the shift by $\rho$ they are the six roots, so these are six different weights. By the two theorems $M(0)$ contains exactly the six Verma modules with these highest weights. At $-2\alpha_1 - 2\alpha_2$ no $(\mu + \rho)(h_\alpha)$ is positive, so $M(-2\alpha_1 - 2\alpha_2)$ is irreducible.
-
-The dimensions of the six modules give a check. Take the signs $+, -, -, +, +, -$ in the order above. The alternating sum of the six partition functions is
-$$ p(\gamma) - p(\gamma - \alpha_1) - p(\gamma - \alpha_2) + p(\gamma - 2\alpha_1 - \alpha_2) + p(\gamma - \alpha_1 - 2\alpha_2) - p(\gamma - 2\alpha_1 - 2\alpha_2) . $$
-By @eq:hwm-partition-a2 this is $1$ for $\gamma = 0$. A program finds $0$ for all other $\gamma = a\alpha_1 + b\alpha_2$ with $a, b \leq 12$. These are the multiplicities of the trivial module $L(0)$. Chapter 12 proves a formula of this kind for every $L(\lambda)$ of finite dimension.
 :::
 
 ## The category of these modules
@@ -52,16 +48,15 @@ Verma modules and their quotients live in a category of modules that Bernstein, 
 - $V$ is the direct sum of its weight spaces.
 - There are finitely many $\lambda_1, \dots, \lambda_r \in H^*$ such that every weight $\mu$ of $V$ satisfies $\mu \leq \lambda_i$ for some $i$.
 
-By @thm:hwm-structure every highest weight module is an object, with $r = 1$. The homomorphisms are those of $\mathfrak{g}$-modules. Humphreys wrote a book about this category [@humphreys2008].
+By @thm:hwm-structure every highest weight module is an object, with $r = 1$. Humphreys wrote a book about this category [@humphreys2008].
 
-Every irreducible object $V$ is one of the $L(\lambda)$. To see this, start with a weight $\mu$ of $V$. Only finitely many $\nu \in H^*$ satisfy $\mu \leq \nu \leq \lambda_i$ for some $i$. So $V$ has a weight $\nu \geq \mu$ that no other weight of $V$ exceeds. A nonzero vector $v \in V_\nu$ is a highest weight vector, because $L_\beta v \subseteq V_{\nu + \beta} = 0$ for $\beta \in \Phi^+$. It generates $V$, and @thm:hwm-classification applies.
+Every irreducible object $V$ is one of the $L(\lambda)$. For the third property leaves only finitely many weights above a given one, so $V$ has a maximal weight $\lambda$. A nonzero vector of $V_\lambda$ is a highest weight vector that generates $V$.
 
 ## Algebras of infinite dimension
 
-The construction needs a decomposition like @eq:hwm-triangular, a PBW theorem and an order on the weights. It does not need $\dim \mathfrak{g}$ to be finite, and @thm:pbw-theorem holds for every dimension. Kac-Moody algebras have such a decomposition and may have infinitely many positive roots. They have Verma modules and irreducible quotients $L(\lambda)$ of the same kind [@kac1990, Chapter 9]. Their weight spaces also have finite dimension. The volume A20 treats these algebras.
+The construction needs a decomposition like @eq:hwm-triangular, a PBW theorem and an order on the weights. It does not need $\dim \mathfrak{g}$ to be finite. Kac-Moody algebras have such a decomposition and may have infinitely many positive roots. They have Verma modules and irreducible quotients $L(\lambda)$ of the same kind [@kac1990, Chapter 9]. The volume A20 treats these algebras.
 
 ::: check chk:hwm-limits
 1. Let $\mathfrak{g} = \mathfrak{sl}_2$. For which $\lambda$ is there a $\mu \neq \lambda$ with $\mu \preceq \lambda$? Compare with @prop:hwm-sl2-verma.
 2. For $\mathfrak{sl}_3$ let $\lambda(h_{\alpha_1}) = \lambda(h_{\alpha_2}) = -\tfrac12$. For which positive root can you make a step below $\lambda$, and which weight do you reach?
-3. Is $U(\mathfrak{g})$, with $\mathfrak{g}$ acting by left multiplication, an object of the category $\mathcal{O}$?
 :::

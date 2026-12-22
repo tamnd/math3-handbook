@@ -550,6 +550,8 @@ symbols:
         meaning: a positive linear functional on C_c(X), or a bounded linear functional on C_0(X)
       - scope: G2/04-wallpaper-groups
         meaning: the lattice of the translation vectors of a group
+      - scope: A9
+        meaning: the weight lattice of a root system
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -2894,6 +2896,8 @@ symbols:
     concept: unit-ball-volume
     volume: N2
     local:
+      - scope: A9
+        meaning: the i-th fundamental weight, as \omega_i
       - meaning: the initial ordinal with index alpha, the alpha-th infinite cardinal as an ordinal
         scope: F3
       - meaning: the loop s -> (cos 2 pi n s, sin 2 pi n s) in the circle, as omega_n
@@ -9091,4 +9095,8 @@ symbols:
   - latex: '\mu \preceq \lambda'
     meaning: a chain of reflections, shifted by rho, leads from lambda down to mu
     concept: verma-module
+    volume: A9
+  - latex: '\Lambda^+'
+    meaning: the set of the dominant weights
+    concept: dominant-weight
     volume: A9

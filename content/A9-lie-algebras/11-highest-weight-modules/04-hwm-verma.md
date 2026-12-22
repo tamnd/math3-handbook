@@ -2,7 +2,7 @@
 title: Verma modules
 ---
 
-Let $\lambda \in H^*$. In a highest weight module, $\mathfrak{b}$ acts on the line $\mathbb{C}v$ in a way that $\lambda$ fixes. We now start from this line and let the rest of $\mathfrak{g}$ act as freely as possible.
+Let $\lambda \in H^*$. We start from a line on which $\mathfrak{b}$ acts through $\lambda$, and let the rest of $\mathfrak{g}$ act as freely as possible.
 
 ## The construction
 
@@ -32,7 +32,7 @@ Let $\lambda \in H^*$, and let $y_1, \dots, y_N$ be the basis of $\mathfrak{n}^-
 :::
 
 ::: proof
-1. In the basis @eq:hwm-pbw-order of $U(\mathfrak{g})$ each element is a product $y^aw$, where $w = h_1^{b_1} \cdots x_N^{c_N}$ runs through a PBW basis of $U(\mathfrak{b})$. So every element of $U(\mathfrak{g})$ is a sum $\sum_a y^aw_a$ with unique $w_a \in U(\mathfrak{b})$, almost all $0$. This is the statement. In @cor:pbw-injective the basis of the subalgebra comes first in the order, and $U(\mathfrak{g})$ is free as a left module. Here it comes last, and this gives the right side.
+1. In the basis @eq:hwm-pbw-order of $U(\mathfrak{g})$ each element is a product $y^aw$, where $w = h_1^{b_1} \cdots x_N^{c_N}$ runs through a PBW basis of $U(\mathfrak{b})$. So every element of $U(\mathfrak{g})$ is a sum $\sum_a y^aw_a$ with unique $w_a \in U(\mathfrak{b})$, almost all $0$. This is the statement.
 
 2. By part 1, $U(\mathfrak{g}) = \bigoplus_a y^aU(\mathfrak{b})$, and $w \mapsto y^aw$ is an isomorphism of right modules $U(\mathfrak{b}) \to y^aU(\mathfrak{b})$. By @prop:tnsm-direct-sums and @prop:tnsm-unit,
 $$ M(\lambda) \cong \bigoplus_a \bigl(U(\mathfrak{b}) \otimes_{U(\mathfrak{b})} \mathbb{C}_\lambda\bigr) \cong \bigoplus_a \mathbb{C}, $$
@@ -41,7 +41,7 @@ where $y^a \otimes 1$ corresponds to the number $1$ in the summand $a$. So the v
 3. By part 2 with $a = 0$, $v_\lambda \neq 0$. For $h \in H$ and $x \in \mathfrak{n}^+$, @eq:hwm-change-sides gives $hv_\lambda = 1 \otimes \lambda(h) = \lambda(h)v_\lambda$ and $xv_\lambda = 1 \otimes 0 = 0$. Also $u \otimes z = zuv_\lambda$, so $v_\lambda$ generates $M(\lambda)$.
 :::
 
-Part 2 says that $M(\lambda)$ has infinite dimension for every $\lambda$, also for $\lambda = 0$. As modules over $\mathfrak{n}^-$ all Verma modules are isomorphic. The weight $\lambda$ enters when $H$ and $\mathfrak{n}^+$ act.
+Part 2 says that $M(\lambda)$ has infinite dimension for every $\lambda$, also for $\lambda = 0$.
 
 ## The universal property
 
@@ -118,9 +118,6 @@ For $B_2$ let $\alpha_1$ be the long simple root and $\alpha_2$ the short one. T
 | $a = 0$ | $1$ | $1$ | $1$ | $1$ | $1$ | $1$ |
 | $a = 1$ | $1$ | $2$ | $3$ | $3$ | $3$ | $3$ |
 | $a = 2$ | $1$ | $2$ | $4$ | $5$ | $6$ | $6$ |
-| $a = 3$ | $1$ | $2$ | $4$ | $6$ | $8$ | $9$ |
-
-The row $a = 1$ stops at $3$: one $\alpha_1$ can take $0$, $1$ or $2$ copies of $\alpha_2$ with it.
 
 ## The irreducible quotients
 
@@ -131,8 +128,6 @@ $$ L(\lambda) = M(\lambda)/N(\lambda) . $$ {#eq:hwm-irreducible}
 1. For every $\lambda \in H^*$, $L(\lambda)$ is an irreducible highest weight module of highest weight $\lambda$.
 2. Every irreducible highest weight module of highest weight $\lambda$ is isomorphic to $L(\lambda)$.
 3. If $L(\lambda) \cong L(\mu)$, then $\lambda = \mu$.
-
-So $\lambda \mapsto L(\lambda)$ is a bijection from $H^*$ to the set of isomorphism classes of irreducible highest weight modules.
 :::
 
 ::: proof
@@ -141,14 +136,11 @@ So $\lambda \mapsto L(\lambda)$ is a bijection from $H^*$ to the set of isomorph
 2. Let $V$ be such a module. By @prop:hwm-verma-universal, $V \cong M(\lambda)/N$ for a submodule $N$, and $N$ is maximal because $V$ is irreducible. By @thm:hwm-structure, $N = N(\lambda)$.
 
 3. Let $\psi : L(\lambda) \to L(\mu)$ be an isomorphism. Then $\lambda$ is a weight of $L(\mu)$, so $\lambda \leq \mu$ by @thm:hwm-structure. With $\psi^{-1}$ we get $\mu \leq \lambda$. So $\lambda = \mu$.
-
-By 1 the map is defined, by 2 it is surjective, and by 3 it is injective.
 :::
 
-This answers the first question of @sec:hwm-opening for highest weight modules: the highest weight fixes the irreducible module. So the irreducible module $S^2\mathbb{C}^3$ of @ex:hwm-sym2 is $L(2\varepsilon_1)$. The Verma module $M(2\varepsilon_1)$ has multiplicity $2$ at $2\varepsilon_1 - \alpha_1 - \alpha_2$, but in $L(2\varepsilon_1)$ the multiplicity is $1$. In general $N(\lambda)$ is hard to describe, and so are the multiplicities of $L(\lambda)$. For $\mathfrak{sl}_2$ we can find it completely.
+This answers the first question of @sec:hwm-opening for highest weight modules: the highest weight fixes the irreducible module. So the irreducible module $S^2\mathbb{C}^3$ of @ex:hwm-sym2 is $L(2\varepsilon_1)$. For $\mathfrak{sl}_2$ we can describe $N(\lambda)$ completely.
 
 ::: check chk:hwm-verma
-1. Let $w \in U(\mathfrak{b})$ have an inverse in $U(\mathfrak{g})$, and suppose that $w$ acts on $\mathbb{C}_\lambda$ as $0$. Show that the tensor product @eq:hwm-verma would be $0$. Why is there no such $w$?
-2. For $\mathfrak{sl}_3$ compute $\dim M(\lambda)_{\lambda - \gamma}$ for $\gamma = 4\alpha_1 + 2\alpha_2$, and list the monomials $y^av_\lambda$ for $\gamma = \alpha_1 + \alpha_2$.
-3. What is $L(0)$? Which weights has $N(0)$?
+1. For $\mathfrak{sl}_3$ compute $\dim M(\lambda)_{\lambda - \gamma}$ for $\gamma = 4\alpha_1 + 2\alpha_2$, and list the monomials $y^av_\lambda$ for $\gamma = \alpha_1 + \alpha_2$.
+2. What is $L(0)$? Which weights has $N(0)$?
 :::
