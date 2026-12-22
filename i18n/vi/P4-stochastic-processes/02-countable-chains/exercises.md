@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P4-stochastic-processes/02-countable-chains/exercises.md
-source_hash: "ebbe134b"
+source_hash: "690bc3e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Trong xích mưa @eq:cmc-rain-chain, một đợt mưa là một chuỗi ngày m
 :::
 
 ::: exercise exr:cmc-walk-transient {level=1}
-Cho $0 < p < 1$ với $p \ne \frac12$, và cho $q = 1 - p$. Với bước ngẫu nhiên trên $\mathbb{Z}$ với $P(x, x + 1) = p$ và $P(x, x - 1) = q$, hãy chứng tỏ rằng $P^{2n}(0, 0) = \binom{2n}{n} (pq)^n \le (4pq)^n$. Từ đó, cùng với P1, @thm:recurrence-criterion, hãy suy ra rằng bước ngẫu nhiên là tạm thời mà không dùng luật mạnh.
+Cho $0 < p < 1$ với $p \ne \frac12$, và cho $q = 1 - p$. Với bước ngẫu nhiên trên $\mathbb{Z}$ với $P(x, x + 1) = p$ và $P(x, x - 1) = q$, hãy chứng tỏ rằng $P^{2n}(0, 0) = \binom{2n}{n} (pq)^n \le (4pq)^n$. Từ đó, cùng với @thm:recurrence-criterion, hãy suy ra rằng bước ngẫu nhiên là tạm thời mà không dùng luật mạnh.
 :::
 
 ::: exercise exr:cmc-two-step {level=1}
@@ -27,7 +27,7 @@ Cho $P$ là một xích trên một tập hữu hạn $S$.
 
 1. Hãy chứng tỏ rằng có một trạng thái hồi quy.
 2. Hãy chứng tỏ rằng mỗi lớp đóng là hồi quy.
-3. Từ @thm:cmc-positive-recurrence và P1, @thm:stationary-exists-unique, hãy suy ra rằng một xích tối giản trên $S$ là hồi quy dương.
+3. Từ @thm:cmc-positive-recurrence và @thm:stationary-exists-unique, hãy suy ra rằng một xích tối giản trên $S$ là hồi quy dương.
 :::
 
 ::: exercise exr:cmc-reflected-walk {level=2}
@@ -39,7 +39,7 @@ Cho $P$ là bước ngẫu nhiên phản xạ @eq:cmc-reflected-walk.
 :::
 
 ::: exercise exr:cmc-ehrenfest {level=3 source=ehrenfest1907}
-Trong xích Ehrenfest với $N$ quả bóng, trạng thái là số quả bóng trong bình thứ nhất. Ở mỗi bước, một trong $N$ quả bóng được chọn ngẫu nhiên đều và được chuyển sang bình kia. Phân phối dừng của xích là $\pi(k) = \binom{N}{k} 2^{-N}$ (P1, @ex:markov-ehrenfest-stationary).
+Trong xích Ehrenfest với $N$ quả bóng, trạng thái là số quả bóng trong bình thứ nhất. Ở mỗi bước, một trong $N$ quả bóng được chọn ngẫu nhiên đều và được chuyển sang bình kia. Phân phối dừng của xích là $\pi(k) = \binom{N}{k} 2^{-N}$ (@ex:markov-ehrenfest-stationary).
 
 1. Hãy tìm thời gian quay lại trung bình về $N$ và về $N/2$, với $N$ chẵn.
 2. Với $N = 10$, hãy so sánh chúng với các trung bình mô phỏng $1023.0$ qua $3000$ lần quay lại $10$ và $4.06$ qua $10^5$ lần quay lại $5$.
@@ -70,7 +70,7 @@ Cho $P$ tối giản trên $S$.
 Cho $P$ là bước ngẫu nhiên phản xạ @eq:cmc-reflected-walk với $p < \frac12$, và cho $k \ge 1$.
 
 1. Hãy chứng tỏ rằng trước $\tau_0$, bước ngẫu nhiên xuất phát từ $k$ di chuyển như bước ngẫu nhiên trên $\mathbb{Z}$ với cùng các bước.
-2. Hãy dùng đẳng thức Wald (P3, @thm:mart-wald) để chứng tỏ rằng $\mathbb{E}_k[\tau_0] = k / (1 - 2p)$.
+2. Hãy dùng đẳng thức Wald (@thm:mart-wald) để chứng tỏ rằng $\mathbb{E}_k[\tau_0] = k / (1 - 2p)$.
 3. Hãy kiểm tra rằng kết quả này khớp với @eq:cmc-reflected-m0, và với $200$ bước của @pit:cmc-slow-start.
 :::
 
@@ -107,7 +107,7 @@ Cho $P$ tối giản và hồi quy, dương hoặc không, và cố định $x$.
 
 1. Hãy chứng tỏ rằng $V_y(n) / V_x(n) \to \mu_x(y)$ $\mathbb{P}_x$-hầu chắc chắn, với độ đo chuyến đi @eq:cmc-excursion-measure.
 2. Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}$, hãy suy ra rằng $V_y(n) / V_0(n) \to 1$ với mỗi $y$, mặc dù $V_y(n) / n \to 0$.
-3. Cho $P$ hồi quy không. Từ phần 1, hãy suy ra rằng $V_x(n)/n \to 0$ $\mathbb{P}_x$-hầu chắc chắn, mà không dùng P3, @prop:slaw-infinite-mean.
+3. Cho $P$ hồi quy không. Từ phần 1, hãy suy ra rằng $V_x(n)/n \to 0$ $\mathbb{P}_x$-hầu chắc chắn, mà không dùng @prop:slaw-infinite-mean.
 :::
 
 ::: exercise exr:cmc-doeblin1938 {level=4 source=doeblin1938}
@@ -131,7 +131,7 @@ Hãy dùng `SimulateWinters`, `Spells` và `Mean` của `examples/P4/chains` v�
 :::
 
 ::: exercise exr:cmc-lean-reversible {level=2 lean=true}
-Mathlib định nghĩa một hạch khả nghịch dưới tên `ProbabilityTheory.Kernel.IsReversible`, và chứng minh bằng `Kernel.IsReversible.invariant` rằng một độ đo khả nghịch là bất biến. Đây là P1, @prop:detailed-balance-stationary cho các hạch. Hãy chứng minh rằng một độ đo khả nghịch là bất biến đối với hạch hai bước, và viết tính bất biến dưới dạng một tích phân.
+Mathlib định nghĩa một hạch khả nghịch dưới tên `ProbabilityTheory.Kernel.IsReversible`, và chứng minh bằng `Kernel.IsReversible.invariant` rằng một độ đo khả nghịch là bất biến. Đây là @prop:detailed-balance-stationary cho các hạch. Hãy chứng minh rằng một độ đo khả nghịch là bất biến đối với hạch hai bước, và viết tính bất biến dưới dạng một tích phân.
 
 ```lean
 import Mathlib.Probability.Kernel.Invariance

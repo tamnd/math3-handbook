@@ -1,0 +1,11 @@
+key: ambrosesinger1953
+type: article
+authors: [Warren Ambrose, Isadore M. Singer]
+title: A theorem on holonomy
+journal: Transactions of the American Mathematical Society
+volume: 75
+year: 1953
+pages: 428-443
+doi: 10.1090/S0002-9947-1953-0063739-1
+open: true
+note: It proves that the Lie algebra of the holonomy group is spanned by the values of the curvature, carried to one point by parallel transport.

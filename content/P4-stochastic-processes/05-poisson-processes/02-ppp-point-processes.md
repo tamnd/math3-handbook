@@ -31,7 +31,7 @@ In this case $\int f \, dN$ and $\int f \, dN'$ have the same law for each measu
 :::
 
 ::: proof
-*From 1 to 3, and the last claim.* If $f = \sum_j a_j \mathbf{1}_{A_j}$ is simple, then $\int f \, dN = \sum_j a_j N(A_j)$ is a function of finitely many counts, so its law is the same for $N'$. For a general $f$ take simple $f_n \uparrow f$ (N6, @thm:mfn-simple-approx). For each $\omega$, $\int f_n \, dN \uparrow \int f \, dN$ by monotone convergence (N6, @thm:mct-monotone). So for each real $t$ the events $\{\int f_n \, dN > t\}$ increase to $\{\int f \, dN > t\}$, and $\mathbb{P}(\int f \, dN > t)$ is the same for $N'$. The laws of the integrals agree, and hence so do the values of $L_N$ and $L_{N'}$.
+*From 1 to 3, and the last claim.* If $f = \sum_j a_j \mathbf{1}_{A_j}$ is simple, then $\int f \, dN = \sum_j a_j N(A_j)$ is a function of finitely many counts, so its law is the same for $N'$. For a general $f$ take simple $f_n \uparrow f$ (@thm:mfn-simple-approx). For each $\omega$, $\int f_n \, dN \uparrow \int f \, dN$ by monotone convergence (@thm:mct-monotone). So for each real $t$ the events $\{\int f_n \, dN > t\}$ increase to $\{\int f \, dN > t\}$, and $\mathbb{P}(\int f \, dN > t)$ is the same for $N'$. The laws of the integrals agree, and hence so do the values of $L_N$ and $L_{N'}$.
 
 *From 3 to 2.* Let $A_1, \ldots, A_k$ be disjoint, let $s_1, \ldots, s_k \in (0, 1)$, and take $f = \sum_j (-\ln s_j) \mathbf{1}_{A_j}$. Then
 $$ L_N(f) = \mathbb{E}\big[s_1^{N(A_1)} \cdots s_k^{N(A_k)}\big] = \sum_{n_1, \ldots, n_k} \mathbb{P}(N(A_1) = n_1, \ldots, N(A_k) = n_k) \, s_1^{n_1} \cdots s_k^{n_k} , $$

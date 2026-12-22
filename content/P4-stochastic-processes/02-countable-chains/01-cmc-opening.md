@@ -17,7 +17,7 @@ The wet days come in clusters (@fig:cmc-opening). A model in which each day is w
 
 The estimate of the probability of a step from dry to wet is the fraction of the dry days that a wet day follows. So $a = 269/2148 \approx 0.1252$ and $b = 265/530 = 0.5$, with the transition matrix
 $$ P = \begin{pmatrix} 1 - a & a \\ b & 1 - b \end{pmatrix} , \qquad \text{states } 0 = \text{dry}, \ 1 = \text{wet} . $$ {#eq:cmc-rain-chain}
-The chain is irreducible and aperiodic on a finite set. By P1, @thm:stationary-exists-unique it has one stationary law, $\pi = (b, a) / (a + b)$, and by P1, @thm:markov-ergodic the fraction of wet days tends to
+The chain is irreducible and aperiodic on a finite set. By @thm:stationary-exists-unique it has one stationary law, $\pi = (b, a) / (a + b)$, and by @thm:markov-ergodic the fraction of wet days tends to
 $$ \pi(1) = \frac{a}{a + b} = \frac{269}{1343} \approx 0.2003 . $$ {#eq:cmc-rain-wet}
 The record has the fraction $0.1979$. This agreement is no test of the model, because $a$ and $b$ come from the same days. The second question has a direct answer. After a dry day, each next day stays dry with the probability $1 - a$, independently of the earlier steps. So a dry spell has a geometric length with the mean $1/a = 2148/269 \approx 7.985$ days, and a wet spell has the mean $1/b = 2$ days.
 

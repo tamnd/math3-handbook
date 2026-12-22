@@ -1,7 +1,7 @@
 ---
 title: Định lý Kolmogorov-Chentsov
 source: content/P4-stochastic-processes/10-brownian-construction/03-bmc-chentsov.md
-source_hash: "20b67686"
+source_hash: "e83feae1"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $$ \lvert X_t - X_s \rvert \le M_m + 2 \sum_{n > m} M_n \le 2 K \sum_{n \ge m} 2
 
 *Bước 3: bản sửa đổi.* Cho $\Omega_0$ là tập mọi $\omega$ sao cho với mỗi số nguyên $N \ge 1$ và mỗi số hữu tỉ $\gamma \in (0, \beta/\alpha)$, các thương $\lvert X_t - X_s \rvert / \lvert t - s \rvert^\gamma$ bị chặn trên các cặp $s \ne t$ trong $D \cap [0, N]$. Đây là đếm được điều kiện trên đếm được biến. Vậy $\Omega_0$ là một biến cố, và $\mathbb{P}(\Omega_0) = 1$ theo hai bước đầu.
 
-Với $\omega \in \Omega_0$, quỹ đạo trên $D \cap [0, N]$ liên tục đều với mỗi $N$. Vậy theo N3, @thm:cmpl-extension, nó có một mở rộng liên tục duy nhất $t \mapsto \tilde X_t(\omega)$ lên $[0, \infty)$. Với $\omega \notin \Omega_0$, đặt $\tilde X_t(\omega) = 0$ với mọi $t$. Các cận cho các thương được bảo toàn khi qua giới hạn, và một cận cho một bậc trên $[0, N]$ cho một cận cho mỗi bậc nhỏ hơn. Vậy mọi quỹ đạo của $\tilde X$ có các tính chất đã nêu. Cho $\tau_n(t)$ là điểm lớn nhất của $D_n$ trong $[0, t]$. Khi đó $\tilde X_t = \lim_n X_{\tau_n(t)} \mathbf{1}_{\Omega_0}$ là một giới hạn của các biến ngẫu nhiên, nên $\tilde X_t$ là một biến ngẫu nhiên.
+Với $\omega \in \Omega_0$, quỹ đạo trên $D \cap [0, N]$ liên tục đều với mỗi $N$. Vậy theo @thm:cmpl-extension, nó có một mở rộng liên tục duy nhất $t \mapsto \tilde X_t(\omega)$ lên $[0, \infty)$. Với $\omega \notin \Omega_0$, đặt $\tilde X_t(\omega) = 0$ với mọi $t$. Các cận cho các thương được bảo toàn khi qua giới hạn, và một cận cho một bậc trên $[0, N]$ cho một cận cho mỗi bậc nhỏ hơn. Vậy mọi quỹ đạo của $\tilde X$ có các tính chất đã nêu. Cho $\tau_n(t)$ là điểm lớn nhất của $D_n$ trong $[0, t]$. Khi đó $\tilde X_t = \lim_n X_{\tau_n(t)} \mathbf{1}_{\Omega_0}$ là một giới hạn của các biến ngẫu nhiên, nên $\tilde X_t$ là một biến ngẫu nhiên.
 
 *Bước 4: đây là một bản sửa đổi.* Cố định $t$. Theo bất đẳng thức Markov và @eq:bmc-moment, với $\varepsilon > 0$ và $T \ge t$,
 $$ \mathbb{P}\big(\lvert X_{\tau_n(t)} - X_t \rvert > \varepsilon\big) \le \varepsilon^{-\alpha} \, C_T \, 2^{-n (1 + \beta)} \to 0 . $$

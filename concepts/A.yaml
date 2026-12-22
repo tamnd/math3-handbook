@@ -7723,6 +7723,120 @@
     vi: [trụ của một cấu xạ]
   home: A10/02-long-exact-sequences/05-lexh-ses-cone
   prerequisites: [cone-of-morphism, homotopy-of-complexes]
+- id: projective-object
+  term:
+    en: projective object
+    vi: vật xạ ảnh
+  forms:
+    en: [projective objects]
+    vi: [các vật xạ ảnh]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [abelian-category, projective-module]
+  mathlib: CategoryTheory.Projective
+- id: injective-object
+  term:
+    en: injective object
+    vi: vật nội xạ
+  forms:
+    en: [injective objects]
+    vi: [các vật nội xạ]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [abelian-category, injective-module]
+  mathlib: CategoryTheory.Injective
+- id: enough-injectives
+  term:
+    en: enough injectives
+    vi: đủ vật nội xạ
+  forms:
+    en: [enough projectives, enough injective objects]
+    vi: [đủ vật xạ ảnh]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [injective-object, projective-object]
+  mathlib: CategoryTheory.EnoughInjectives
+- id: injective-resolution
+  term:
+    en: injective resolution
+    vi: giải thức nội xạ
+  forms:
+    en: [injective resolutions]
+    vi: [các giải thức nội xạ]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [injective-object, quasi-isomorphism]
+  mathlib: CategoryTheory.InjectiveResolution
+- id: comparison-theorem-resolutions
+  term:
+    en: comparison theorem for resolutions
+    vi: định lý so sánh các giải thức
+  forms:
+    en: [comparison theorem]
+  home: A10/03-resolutions/03-resl-comparison
+  prerequisites: [injective-resolution, projective-resolution, homotopy-of-complexes]
+- id: horseshoe-lemma
+  term:
+    en: horseshoe lemma
+    vi: bổ đề móng ngựa
+  home: A10/03-resolutions/04-resl-horseshoe
+  prerequisites: [projective-resolution, injective-resolution]
+- id: grothendieck-category
+  term:
+    en: Grothendieck category
+    vi: phạm trù Grothendieck
+  forms:
+    en: [Grothendieck categories]
+    vi: [các phạm trù Grothendieck]
+  home: A10/03-resolutions/05-resl-enough-injectives
+  prerequisites: [abelian-category, enough-injectives]
+  mathlib: CategoryTheory.IsGrothendieckAbelian
+- id: schanuel-lemma
+  term:
+    en: "Schanuel's lemma"
+    vi: bổ đề Schanuel
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [projective-object]
+- id: syzygy-module
+  term:
+    en: syzygy module
+    vi: môđun syzygy
+  forms:
+    en: [syzygy modules, syzygy, syzygies]
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [projective-resolution]
+- id: projective-dimension
+  term:
+    en: projective dimension
+    vi: chiều xạ ảnh
+  forms:
+    en: [projective dimensions]
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [projective-object, projective-resolution]
+  mathlib: CategoryTheory.projectiveDimension
+- id: injective-dimension
+  term:
+    en: injective dimension
+    vi: chiều nội xạ
+  forms:
+    en: [injective dimensions]
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [injective-resolution]
+  mathlib: CategoryTheory.injectiveDimension
+- id: essential-extension
+  term:
+    en: essential extension
+    vi: mở rộng cốt yếu
+  forms:
+    en: [essential extensions]
+    vi: [các mở rộng cốt yếu]
+  home: A10/03-resolutions/08-resl-hulls
+  prerequisites: [submodule]
+- id: injective-hull
+  term:
+    en: injective hull
+    vi: bao nội xạ
+  forms:
+    en: [injective hulls]
+    vi: [các bao nội xạ]
+  home: A10/03-resolutions/08-resl-hulls
+  prerequisites: [essential-extension, injective-module]
 - id: tor-functor
   term:
     en: Tor functor

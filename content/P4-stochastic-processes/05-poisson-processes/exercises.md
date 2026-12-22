@@ -61,7 +61,7 @@ Fit a two-level rate to the coal data whose change is at the start of a year $18
 :::
 
 ::: exercise exr:ppp-existence {level=3}
-Build each Poisson point process on $\mathbb{R}$ from the homogeneous one on $[0, \infty)$: find a measurable $g \colon [0, \Lambda(\mathbb{R})) \to \mathbb{R}$ that sends Lebesgue measure to the σ-finite measure $\Lambda$. Use quantile functions (P1, @thm:quantile-transform) on pieces of finite mass.
+Build each Poisson point process on $\mathbb{R}$ from the homogeneous one on $[0, \infty)$: find a measurable $g \colon [0, \Lambda(\mathbb{R})) \to \mathbb{R}$ that sends Lebesgue measure to the σ-finite measure $\Lambda$. Use quantile functions (@thm:quantile-transform) on pieces of finite mass.
 :::
 
 ::: exercise exr:ppp-lines {level=3}

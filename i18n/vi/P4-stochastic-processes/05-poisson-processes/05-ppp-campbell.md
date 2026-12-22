@@ -1,7 +1,7 @@
 ---
 title: Phép đánh dấu và định lý Campbell
 source: content/P4-stochastic-processes/05-poisson-processes/05-ppp-campbell.md
-source_hash: "deaecae2"
+source_hash: "ff1b56c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Với một tập Borel $C \subseteq S \times M$, đặt $\hat\Lambda(C) = \int 
 Gọi $\hat N$ là quá trình điểm của các cặp, và đặt $e^{-F(x)} = \int e^{-g(x, y)} \, K(x, dy) \in [0, 1]$, với $F(x) = \infty$ khi tích phân bằng $0$. Khi đã biết các điểm, các dấu là độc lập, nên
 $$ \mathbb{E}\Big[\exp\Big(-\int g \, d\hat N\Big) \Bigm| \kappa, X_1, X_2, \ldots\Big] = \prod_{i=1}^{\kappa} e^{-F(X_i)} = \exp\Big(-\int F \, dN\Big) . $$
 Với $\kappa = \infty$, ta dùng các tích hữu hạn và định lý hội tụ bị trội. Theo @eq:ppp-laplace,
-$$ L_{\hat N}(g) = \exp\Big(-\int (1 - e^{-F(x)}) \, \Lambda(dx)\Big) = \exp\Big(-\int \int (1 - e^{-g(x, y)}) \, K(x, dy) \, \Lambda(dx)\Big) = \exp\Big(-\int (1 - e^{-g}) \, d\hat\Lambda\Big) . $$
+$$ \begin{aligned} L_{\hat N}(g) &= \exp\Big(-\int (1 - e^{-F(x)}) \, \Lambda(dx)\Big) \\ &= \exp\Big(-\int \int (1 - e^{-g(x, y)}) \, K(x, dy) \, \Lambda(dx)\Big) \\ &= \exp\Big(-\int (1 - e^{-g}) \, d\hat\Lambda\Big) . \end{aligned} $$
 Theo @prop:ppp-laplace, $\hat N$ là một quá trình điểm Poisson với cường độ $\hat\Lambda$.
 :::
 

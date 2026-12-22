@@ -1,7 +1,7 @@
 ---
 title: Nhiều chiều và không gian quỹ đạo
 source: content/P4-stochastic-processes/10-brownian-construction/07-bmc-dimensions.md
-source_hash: "663b366d"
+source_hash: "d708d113"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ Cho $B$ là một chuyển động Brown $d$ chiều và $Q$ là một ma trận
 :::
 
 ::: proof
-Cho $W_t = Q B_t$. Hầu hết mọi quỹ đạo của $W$ đều liên tục. Với hữu hạn thời điểm $t_1, \ldots, t_m$, các biến $B^i_{t_k}$ tạo thành một vectơ Gauss, vì chúng đến từ $d$ vectơ Gauss độc lập. Vậy các biến $W^i_{t_k}$, tuyến tính theo các biến đó, cũng tạo thành một vectơ Gauss (P3, @prop:lind-gaussian-linear). Các hiệp phương sai của chúng là
+Cho $W_t = Q B_t$. Hầu hết mọi quỹ đạo của $W$ đều liên tục. Với hữu hạn thời điểm $t_1, \ldots, t_m$, các biến $B^i_{t_k}$ tạo thành một vectơ Gauss, vì chúng đến từ $d$ vectơ Gauss độc lập. Vậy các biến $W^i_{t_k}$, tuyến tính theo các biến đó, cũng tạo thành một vectơ Gauss (@prop:lind-gaussian-linear). Các hiệp phương sai của chúng là
 $$ \operatorname{Cov}(W^i_s, W^j_t) = \sum_{k, l} Q_{ik} Q_{jl} \operatorname{Cov}(B^k_s, B^l_t) = \sum_k Q_{ik} Q_{jk} \min(s, t) = \begin{cases} \min(s, t) & i = j , \\ 0 & i \ne j , \end{cases} $$
-vì $Q Q^{\mathsf T}$ là ma trận đơn vị. Với $i = j$, điều này chứng tỏ mỗi $W^i$ là một chuyển động Brown. Để có tính độc lập, cố định $i \ge 2$. Theo P3, @prop:lind-uncorrelated-independent, các giá trị của $W^i$ tại hữu hạn thời điểm độc lập với các giá trị của $W^1, \ldots, W^{i-1}$ tại hữu hạn thời điểm. Các biến cố như vậy tạo thành các π-hệ sinh ra hai σ-đại số, nên $W^i$ độc lập với $(W^1, \ldots, W^{i-1})$ theo P3, @thm:indep-pi-system. Điều này đúng với $i = 2, \ldots, d$, nên mọi tọa độ đều độc lập.
+vì $Q Q^{\mathsf T}$ là ma trận đơn vị. Với $i = j$, điều này chứng tỏ mỗi $W^i$ là một chuyển động Brown. Để có tính độc lập, cố định $i \ge 2$. Theo @prop:lind-uncorrelated-independent, các giá trị của $W^i$ tại hữu hạn thời điểm độc lập với các giá trị của $W^1, \ldots, W^{i-1}$ tại hữu hạn thời điểm. Các biến cố như vậy tạo thành các π-hệ sinh ra hai σ-đại số, nên $W^i$ độc lập với $(W^1, \ldots, W^{i-1})$ theo @thm:indep-pi-system. Điều này đúng với $i = 2, \ldots, d$, nên mọi tọa độ đều độc lập.
 
 Với một vectơ đơn vị $u$, lấy một ma trận trực giao $Q$ có hàng đầu tiên là $u$.
 :::
@@ -47,16 +47,16 @@ Không gian mêtric $(C, \rho)$ đầy đủ và khả li, nên $C$ là một kh
 :::
 
 ::: proof
-*Tính đầy đủ.* Cho $(w_k)$ là một dãy Cauchy theo $\rho$. Khi đó với mỗi $n$, nó là một dãy Cauchy đều trên $[0, n]$, nên nó hội tụ đều ở đó tới một hàm liên tục (N3, @cor:cmpl-continuous-functions). Các giới hạn với các $n$ khác nhau trùng nhau và xác định một $w \in C$ với $\rho(w_k, w) \to 0$.
+*Tính đầy đủ.* Cho $(w_k)$ là một dãy Cauchy theo $\rho$. Khi đó với mỗi $n$, nó là một dãy Cauchy đều trên $[0, n]$, nên nó hội tụ đều ở đó tới một hàm liên tục (@cor:cmpl-continuous-functions). Các giới hạn với các $n$ khác nhau trùng nhau và xác định một $w \in C$ với $\rho(w_k, w) \to 0$.
 
-*Tính khả li.* Với mỗi $n$, không gian $C[0, n]$ có một tập con đếm được trù mật (N3, @cor:sw-separable). Kéo dài mỗi hàm $g$ của tập đó bằng hằng số $g(n)$ trên $[n, \infty)$, và cho $A_n \subseteq C$ là tập các hàm này. Hợp $A$ của các $A_n$ là đếm được. Cho $w \in C$ và $\varepsilon > 0$. Chọn $n$ với $2^{-n} < \varepsilon/2$ và $g \in A_n$ với $\lvert g - w \rvert < \varepsilon/2$ trên $[0, n]$. Khi đó $\rho(g, w) < \varepsilon/2 + \sum_{j > n} 2^{-j} < \varepsilon$. Vậy $A$ trù mật.
+*Tính khả li.* Với mỗi $n$, không gian $C[0, n]$ có một tập con đếm được trù mật (@cor:sw-separable). Kéo dài mỗi hàm $g$ của tập đó bằng hằng số $g(n)$ trên $[n, \infty)$, và cho $A_n \subseteq C$ là tập các hàm này. Hợp $A$ của các $A_n$ là đếm được. Cho $w \in C$ và $\varepsilon > 0$. Chọn $n$ với $2^{-n} < \varepsilon/2$ và $g \in A_n$ với $\lvert g - w \rvert < \varepsilon/2$ trên $[0, n]$. Khi đó $\rho(g, w) < \varepsilon/2 + \sum_{j > n} 2^{-j} < \varepsilon$. Vậy $A$ trù mật.
 
 *Các tập Borel.* Mỗi tọa độ $w \mapsto w(t)$ liên tục theo $\rho$, nên nó đo được Borel, và $\mathcal{C}$ nằm trong σ-đại số Borel. Ngược lại, cố định $v \in C$. Vì các hàm đều liên tục,
 $$ \max_{0 \le t \le n} \lvert v(t) - w(t) \rvert = \sup \{ \lvert v(q) - w(q) \rvert : q \in [0, n] \text{ hữu tỉ} \} $$
 là một cận trên đúng của đếm được hàm $\mathcal{C}$-đo được của $w$. Vậy $w \mapsto \rho(v, w)$ là $\mathcal{C}$-đo được, và mỗi hình cầu mở nằm trong $\mathcal{C}$. Cho $G$ là một tập mở. Trong một không gian khả li, nó là hợp của các hình cầu nằm trong nó có tâm thuộc $A$ và bán kính hữu tỉ. Đây là một hợp đếm được, nên $G \in \mathcal{C}$.
 :::
 
-P3 đã phát biểu phần cuối mà không chứng minh. Bây giờ độ đo Wiener $\mathbb{W}$ (P3, @def:brown-wiener-measure) là một phân phối trên một không gian Ba Lan, và lý thuyết hội tụ yếu của P3, Chương 5 áp dụng được cho nó. Phần cuối của cuốn sách dùng nó cho giới hạn của các bước ngẫu nhiên.
+P3 đã phát biểu phần cuối mà không chứng minh. Bây giờ độ đo Wiener $\mathbb{W}$ (@def:brown-wiener-measure) là một phân phối trên một không gian Ba Lan, và lý thuyết hội tụ yếu của P3, Chương 5 áp dụng được cho nó. Phần cuối của cuốn sách dùng nó cho giới hạn của các bước ngẫu nhiên.
 
 Hãy so sánh điều này với Mục 1.6. Trong $\mathbb{R}^{[0, \infty)}$, tập $C$ không đo được, và ít hàm đáng quan tâm của một quỹ đạo là biến ngẫu nhiên. Trong chính $C$, $\mathcal{C}$ chứa mọi tập mở, nên mỗi hàm liên tục của quỹ đạo là một biến ngẫu nhiên. Ví dụ là $\max_{0 \le t \le 1} w(t)$ và $\int_0^1 w(t)^2 \, dt$. Một quá trình $X$ có mọi quỹ đạo liên tục cũng chính là một phần tử ngẫu nhiên của $C$. Thật vậy, ánh xạ $\omega \mapsto X(\omega)$ đo được theo $\mathcal{C}$ khi và chỉ khi mỗi $X_t$ là một biến ngẫu nhiên.
 

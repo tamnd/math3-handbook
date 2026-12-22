@@ -1,0 +1,36 @@
+---
+title: The largest mean
+---
+
+For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ the [[hardy-littlewood-maximal-function|maximal function]] of N6 is
+$$ Mf(x) = \sup_{r > 0} \frac{1}{|B_r(x)|} \int_{B_r(x)} |f(y)| \, dy . $$ {#eq:hmx-centred}
+Its balls have their center at $x$. If the ball may have $x$ at any place inside, we get the uncentred maximal function
+$$ \widetilde{M}f(x) = \sup_{B \ni x} \frac{1}{|B|} \int_{B} |f(y)| \, dy , $$ {#eq:hmx-uncentred}
+where $B$ runs through the open balls that hold $x$. The second supremum is over more balls, so $Mf \le \widetilde{M}f$. In the other direction, a ball $B$ of radius $r$ that holds $x$ lies in $B_{2r}(x)$, whose measure is $2^n |B|$. So
+$$ Mf(x) \le \widetilde{M}f(x) \le 2^n Mf(x) . $$ {#eq:hmx-two-means}
+
+## The block
+
+Let $n = 1$ and $f = 1_{[0, 1]}$. Let $x > 1$. The interval $(x - r, x + r)$ meets the block for $r > x - 1$. For $x - 1 < r \le x$ the mean is $\frac12 - \frac{x - 1}{2r}$, and this grows with $r$. For $r \ge x$ it is $\frac{1}{2r}$, and this falls. So $r = x$ is the best radius, and $Mf(x) = \frac{1}{2x}$. For $0 < x < 1$ a short interval lies in the block, so $Mf(x) = 1$. By symmetry $Mf(x) = Mf(1 - x)$.
+
+Let $\alpha < \frac12$. For $x > 1$ we have $Mf(x) > \alpha$ exactly if $x < \frac{1}{2\alpha}$. With the symmetric part, the set $\{Mf > \alpha\}$ is the interval from $1 - \frac{1}{2\alpha}$ to $\frac{1}{2\alpha}$, of length $\frac1\alpha - 1$.
+
+For the uncentred function and $x > 1$, an interval that holds $x$ and has a part $s \le 1$ of its length in the block is longer than $x - 1 + s$. The quotient $\frac{s}{x - 1 + s}$ grows with $s$, so the supremum is $\frac1x$. The intervals $(0, x + \varepsilon)$ come near to it. So $\widetilde{M}f(x) = \frac1x$ for $x > 1$, and $|\{\widetilde{M}f > \alpha\}| = \frac2\alpha - 1$ for $0 < \alpha < 1$. At $\alpha = \frac14$ the two lengths are $3$ and $7$, as in @fig:hmx-opening.
+
+## What the block shows
+
+The norm of the block in $L^1$ is $1$. So a [[weak-type-inequality|weak type inequality]] $|\{Mf > \alpha\}| \le \frac{C}{\alpha} \lVert f \rVert_1$ needs $C \ge 1$ for centred intervals, and $C \ge 2$ for all intervals. We prove that $2$ is enough for all intervals. For centred intervals the best constant is known too, and it is a strange number: @exr:hmx-melas.
+
+The integral of $Mf$ over the line is infinite here. By @prop:ldiff-maximal-not-integrable this happens for each $f \ne 0$. So $M$ maps no $f \ne 0$ of $L^1$ into $L^1$.
+
+Three questions lead through the chapter.
+
+1. *Which means?* Can cubes, dyadic cubes, rectangles or a decreasing kernel take the place of balls?
+2. *Which measure?* The proof of N6 and @eq:hmx-two-means use that $|B_{2r}| = 2^n |B_r|$, and a general measure has no such property.
+3. *What is left at $p = 1$?* The weak bound remains, but for which $f$ is $Mf$ integrable on a ball?
+
+::: check chk:hmx-opening
+1. Find $Mf(x)$ and $\widetilde{M}f(x)$ at $x = 5$ for $f = 1_{[0, 1]}$.
+2. Let $f = 1_{[0, 1]}$. For which $x$ is $Mf(x) = f(x)$?
+3. Let $g(x) = f(rx)$ with $r > 0$. Express $Mg$ by $Mf$. What does the weak bound for $f$ say for $g$?
+:::

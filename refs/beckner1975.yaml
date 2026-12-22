@@ -1,0 +1,12 @@
+key: beckner1975
+type: article
+authors: [William Beckner]
+title: Inequalities in Fourier analysis
+journal: Annals of Mathematics. Second Series
+volume: 102
+number: 1
+year: 1975
+pages: 159-182
+doi: 10.2307/1970980
+open: false
+note: Finds the best constant in the Hausdorff-Young inequality on R^n for all exponents, with equality for Gaussian functions, and the best constant in Young's inequality for convolutions.

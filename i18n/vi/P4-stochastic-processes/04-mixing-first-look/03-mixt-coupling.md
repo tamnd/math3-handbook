@@ -1,7 +1,7 @@
 ---
 title: Ghép cặp hai bản sao
 source: content/P4-stochastic-processes/04-mixing-first-look/03-mixt-coupling.md
-source_hash: "3c7ce085"
+source_hash: "16690a9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Hướng chứng minh: trong phép ghép cặp, ở mỗi bước có đúng m�
 
 *Cận trên.* Giả sử hai bước đi đang ở hai trạng thái khác nhau. Một đồng xu cân đối chọn bước đi sẽ di chuyển, và một đồng xu cân đối thứ hai chọn hướng của nó. Bước đi kia đứng yên. Mỗi bước đi di chuyển với xác suất $\frac12$, và khi đó đi theo mỗi hướng với xác suất $\frac12$, nên mỗi bước đi là một bước đi lười. Sau lần gặp nhau đầu tiên, chúng di chuyển cùng nhau.
 
-Cho $k \in \{1, \ldots, n - 1\}$ là khoảng cách từ $x$ đến $y$ tính theo chiều dương. Hiệu $D_t$ của hai bước đi thay đổi $+1$ hoặc $-1$ ở mỗi bước, mỗi khả năng với xác suất $\frac12$, và chúng gặp nhau khi hiệu này chạm $0$ hoặc $n$. Vậy $T_{x, y}$ là độ dài của ván chơi công bằng trong bài toán phá sản của con bạc, xuất phát từ $k$ với hai đầu mút $0$ và $n$. Trung bình của nó là $k(n - k) \le \frac{n^2}{4}$ (P1, @prop:gamblers-ruin). Bất đẳng thức Markov cho $\mathbb{P}(T_{x, y} > t) \le \frac{n^2}{4t}$, và @thm:mixt-coupling-bound áp dụng được. Với $t = n^2$, cận này bằng $\frac14$.
+Cho $k \in \{1, \ldots, n - 1\}$ là khoảng cách từ $x$ đến $y$ tính theo chiều dương. Hiệu $D_t$ của hai bước đi thay đổi $+1$ hoặc $-1$ ở mỗi bước, mỗi khả năng với xác suất $\frac12$, và chúng gặp nhau khi hiệu này chạm $0$ hoặc $n$. Vậy $T_{x, y}$ là độ dài của ván chơi công bằng trong bài toán phá sản của con bạc, xuất phát từ $k$ với hai đầu mút $0$ và $n$. Trung bình của nó là $k(n - k) \le \frac{n^2}{4}$ (@prop:gamblers-ruin). Bất đẳng thức Markov cho $\mathbb{P}(T_{x, y} > t) \le \frac{n^2}{4t}$, và @thm:mixt-coupling-bound áp dụng được. Với $t = n^2$, cận này bằng $\frac14$.
 
 *Cận dưới.* Viết $X_t = S_t \bmod n$ với $S_t$ là một bước đi lười trên $\mathbb{Z}$ xuất phát từ $0$. Các bước của nó có trung bình $0$ và phương sai $\frac12$, nên $\operatorname{Var}(S_t) = \frac t2$. Cho $A$ là tập các trạng thái $y \bmod n$ với $|y| < \frac n4$. Kiểm tra các trường hợp $n = 4m + r$ với $r = 0, 1, 2, 3$ cho thấy $A$ có nhiều nhất $\frac{n + 1}{2}$ phần tử. Nếu $X_t \notin A$ thì $|S_t| \ge \frac n4$, và theo bất đẳng thức Chebyshev
 $$ \mathbb{P}_0(X_t \notin A) \le \frac{t/2}{(n/4)^2} = \frac{8t}{n^2} . $$
