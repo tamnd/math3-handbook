@@ -10090,7 +10090,7 @@
   forms:
     en: [Hadamard three lines theorem]
     vi: [định lý ba đường thẳng Hadamard]
-  home: N13/02-interpolation/02-hip-three-lines
+  home: N13/02-interpolation-of-operators/02-hip-three-lines
   prerequisites: [holomorphic-function]
   mathlib: Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip
 - id: riesz-thorin-theorem
@@ -10100,14 +10100,14 @@
   forms:
     en: [theorem of Riesz and Thorin, Riesz-Thorin interpolation theorem]
     vi: [định lý Riesz-Thorin]
-  home: N13/02-interpolation/03-hip-riesz-thorin
+  home: N13/02-interpolation-of-operators/03-hip-riesz-thorin
   prerequisites: [lp-space, three-lines-theorem]
   mathlib: none
 - id: schur-test
   term:
     en: Schur test
     vi: tiêu chuẩn Schur
-  home: N13/02-interpolation/04-hip-kernels
+  home: N13/02-interpolation-of-operators/04-hip-kernels
   prerequisites: [lp-space]
   mathlib: none
 - id: sublinear-operator
@@ -10117,7 +10117,7 @@
   forms:
     en: [sublinear operators, sublinear]
     vi: [các toán tử dưới tuyến tính, dưới tuyến tính]
-  home: N13/02-interpolation/05-hip-marcinkiewicz
+  home: N13/02-interpolation-of-operators/05-hip-marcinkiewicz
   prerequisites: [lp-space]
   mathlib: none
 - id: marcinkiewicz-interpolation-theorem
@@ -10127,7 +10127,7 @@
   forms:
     en: [theorem of Marcinkiewicz, Marcinkiewicz theorem]
     vi: [định lý Marcinkiewicz]
-  home: N13/02-interpolation/05-hip-marcinkiewicz
+  home: N13/02-interpolation-of-operators/05-hip-marcinkiewicz
   prerequisites: [sublinear-operator, weak-type-inequality]
   mathlib: none
 - id: decreasing-rearrangement
@@ -10137,7 +10137,7 @@
   forms:
     en: [decreasing rearrangements]
     vi: [các bản sắp xếp lại giảm]
-  home: N13/02-interpolation/06-hip-lorentz
+  home: N13/02-interpolation-of-operators/06-hip-lorentz
   prerequisites: [lp-norm]
   mathlib: none
 - id: lorentz-space
@@ -10147,7 +10147,7 @@
   forms:
     en: [Lorentz spaces]
     vi: [các không gian Lorentz]
-  home: N13/02-interpolation/06-hip-lorentz
+  home: N13/02-interpolation-of-operators/06-hip-lorentz
   prerequisites: [decreasing-rearrangement, lp-space]
   mathlib: none
 - id: restricted-weak-type
@@ -10157,7 +10157,7 @@
   forms:
     en: [restricted weak types]
     vi: [các kiểu yếu hạn chế]
-  home: N13/02-interpolation/06-hip-lorentz
+  home: N13/02-interpolation-of-operators/06-hip-lorentz
   prerequisites: [weak-type-inequality]
   mathlib: none
 - id: hardy-littlewood-sobolev-inequality
@@ -10167,7 +10167,7 @@
   forms:
     en: ["inequality of Hardy, Littlewood and Sobolev"]
     vi: [bất đẳng thức HLS]
-  home: N13/02-interpolation/07-hip-fractional
+  home: N13/02-interpolation-of-operators/07-hip-fractional
   prerequisites: [hardy-littlewood-maximal-function, lp-norm]
   mathlib: none
 - id: analytic-family-of-operators
@@ -10177,7 +10177,7 @@
   forms:
     en: [analytic families of operators, analytic family]
     vi: [các họ giải tích các toán tử, họ giải tích]
-  home: N13/02-interpolation/08-hip-stein
+  home: N13/02-interpolation-of-operators/08-hip-stein
   prerequisites: [holomorphic-function, three-lines-theorem]
   mathlib: none
 - id: stein-interpolation-theorem
@@ -10187,6 +10187,6 @@
   forms:
     en: [theorem of Stein on interpolation]
     vi: [định lý nội suy của Stein]
-  home: N13/02-interpolation/08-hip-stein
+  home: N13/02-interpolation-of-operators/08-hip-stein
   prerequisites: [analytic-family-of-operators, riesz-thorin-theorem]
   mathlib: none

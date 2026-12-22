@@ -104,6 +104,14 @@ $$ \frac{\lVert Hf \rVert_p^p}{\lVert f \rVert_p^p} \ge \frac{(p')^p}{\log N} \i
 The factor $(1 - y^{-1/p'})^p$ tends to $1$ as $y \to \infty$, so the right side tends to $(p')^p$ as $N \to \infty$.
 :::
 
+::: solution exr:hip-maximal
+Let $g = f$ where $|f| > \lambda\alpha$, $g = 0$ elsewhere, and $h = f - g$. Then $Mh \le \lambda\alpha$, so $Mf > \alpha$ implies $Mg > (1 - \lambda)\alpha$. By the weak bound the set $\{Mf > \alpha\}$ has measure at most $\frac{3^n}{(1-\lambda)\alpha} \int_{\{|f| > \lambda\alpha\}} |f| \, dx$. The layer-cake formula and Tonelli's theorem give
+$$ \lVert Mf \rVert_p^p \le \frac{3^n p}{1 - \lambda} \int |f| \int_0^{|f|/\lambda} \alpha^{p-2} \, d\alpha \, dx = \frac{3^n p}{(p - 1)(1 - \lambda) \lambda^{p-1}} \lVert f \rVert_p^p . $$
+The product $(1 - \lambda) \lambda^{p-1}$ is largest at $\lambda = \frac{p-1}{p} = \frac{1}{p'}$, where it is $\frac1p (p')^{1-p}$. Since $\frac{p}{p-1} = p'$, the constant is $3^n p \, (p')^p$, and its $p$-th root is $p' (3^n p)^{1/p}$.
+
+As $p \to 1$ this grows like $\frac{3^n}{p - 1}$, and the constant $2 (3^n p')^{1/p}$ of @ex:hip-maximal grows like $\frac{2 \cdot 3^n}{p - 1}$. So the order is the same. As $p \to \infty$ the new constant tends to $1$ and the old one to $2$. The limit $1$ is the best one, because $Mf \ge |f|$ almost everywhere.
+:::
+
 ::: solution exr:hip-finite
 *The bound.* From @eq:uncp-dft we read $\lVert \hat f \rVert_\infty \le \frac1N \lVert f \rVert_1$. Plancherel's theorem says $\lVert \hat f \rVert_2 = N^{-1/2} \lVert f \rVert_2$. With $\frac1p = 1 - \frac\theta2$, @thm:hip-riesz-thorin gives the constant $N^{-(1-\theta)} N^{-\theta/2} = N^{-1/p}$.
 
@@ -118,14 +126,6 @@ Let $H$ be the subgroup that the differences $j - j'$ generate. Then $A \subsete
 From $G(1) = 1$ we get $\sum_k \widehat{f_1}(k) h_1(k) = N^{-1/2}$, where $\lVert h_1 \rVert_2 = 1$ and $\lVert \widehat{f_1} \rVert_2 = N^{-1/2}$. This is equality in the inequality of Cauchy and Schwarz, so $\widehat{f_1} = N^{-1/2} \, \overline{h_1}$, and its support is $B$. By the inversion formula, for $h \in H$,
 $$ f_1(j + h) = \sum_{k \in B} \widehat{f_1}(k) \, e^{2\pi i (j + h) k/N} = e^{2\pi i h b/N} f_1(j) . $$
 So $A = a + H$, and $f_1(j) = c_1 e^{2\pi i j b/N}$ on $A$. Since $f$ has the argument of $f_1$ and $|f| = |f_1|^{2/p}$, it has the same form.
-:::
-
-::: solution exr:hip-maximal
-Let $g = f$ where $|f| > \lambda\alpha$, $g = 0$ elsewhere, and $h = f - g$. Then $Mh \le \lambda\alpha$, so $Mf > \alpha$ implies $Mg > (1 - \lambda)\alpha$. By the weak bound the set $\{Mf > \alpha\}$ has measure at most $\frac{3^n}{(1-\lambda)\alpha} \int_{\{|f| > \lambda\alpha\}} |f| \, dx$. The layer-cake formula and Tonelli's theorem give
-$$ \lVert Mf \rVert_p^p \le \frac{3^n p}{1 - \lambda} \int |f| \int_0^{|f|/\lambda} \alpha^{p-2} \, d\alpha \, dx = \frac{3^n p}{(p - 1)(1 - \lambda) \lambda^{p-1}} \lVert f \rVert_p^p . $$
-The product $(1 - \lambda) \lambda^{p-1}$ is largest at $\lambda = \frac{p-1}{p} = \frac{1}{p'}$, where it is $\frac1p (p')^{1-p}$. Since $\frac{p}{p-1} = p'$, the constant is $3^n p \, (p')^p$, and its $p$-th root is $p' (3^n p)^{1/p}$.
-
-As $p \to 1$ this grows like $\frac{3^n}{p - 1}$, and the constant $2 (3^n p')^{1/p}$ of @ex:hip-maximal grows like $\frac{2 \cdot 3^n}{p - 1}$. So the order is the same. As $p \to \infty$ the new constant tends to $1$ and the old one to $2$. The limit $1$ is the best one, because $Mf \ge |f|$ almost everywhere.
 :::
 
 ::: solution exr:hip-hls-ends

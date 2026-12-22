@@ -5,8 +5,7 @@ title: Kernels
 Many operators have the form $Tf(y) = \int_X K(y, x) f(x) \, d\mu(x)$ with a measurable kernel $K$. What do bounds on $K$ say about $T$?
 
 ::: corollary cor:hip-young (Young's inequality) {lean="none: Mathlib has convolution but not Young's inequality for its norms"}
-Let $1 \le p, q, r \le \infty$ with $1 + \frac1q = \frac1p + \frac1r$. If $f \in L^p(\mathbb{R}^n)$ and $g \in L^r(\mathbb{R}^n)$, then $f * g$ exists almost everywhere, and
-$$ \lVert f * g \rVert_q \le \lVert f \rVert_p \lVert g \rVert_r . $$
+Let $1 \le p, q, r \le \infty$ with $1 + \frac1q = \frac1p + \frac1r$. If $f \in L^p(\mathbb{R}^n)$ and $g \in L^r(\mathbb{R}^n)$, then $f * g$ exists almost everywhere, and $\lVert f * g \rVert_q \le \lVert f \rVert_p \lVert g \rVert_r$.
 :::
 
 ::: proof
@@ -25,7 +24,7 @@ $$ \int_X |K(y, x)| \, u(x)^{p'} d\mu(x) \le A^{p'} v(y)^{p'} , \qquad \int_Y |K
 for almost every $y$ and almost every $x$. Then $\int_X K(y, x) f(x) \, d\mu(x)$ converges absolutely for almost every $y$ if $f \in L^p(\mu)$, and the operator $T$ with the kernel $K$ satisfies $\lVert Tf \rVert_p \le A B \lVert f \rVert_p$.
 :::
 
-This is the **Schur test**. The proof splits the integrand as $|K|^{1/p'} u \cdot |K|^{1/p} u^{-1} |f|$ and uses Hölder's inequality and Tonelli's theorem. @exr:hip-schur asks for it. Take $u = v = 1$. If $\int |K(y, x)| \, d\mu(x) \le A_\infty$ for almost every $y$ and $\int |K(y, x)| \, d\nu(y) \le A_1$ for almost every $x$, then the norm on $L^p$ is at most $A_\infty^{1/p'} A_1^{1/p}$, as in @thm:hip-riesz-thorin. The weights help when these integrals diverge.
+This is the **Schur test**. The proof splits the integrand as $|K|^{1/p'} u \cdot |K|^{1/p} u^{-1} |f|$ and uses Hölder's inequality and Tonelli's theorem (@exr:hip-schur). Take $u = v = 1$. If $\int |K(y, x)| \, d\mu(x) \le A_\infty$ for almost every $y$ and $\int |K(y, x)| \, d\nu(y) \le A_1$ for almost every $x$, then the norm on $L^p$ is at most $A_\infty^{1/p'} A_1^{1/p}$, as in @thm:hip-riesz-thorin. The weights help when these integrals diverge.
 
 ::: proposition prop:hip-hilbert-kernel (The kernel $\frac{1}{x + y}$) {lean="none: Mathlib has neither this operator nor its norm"}
 Let $1 < p < \infty$. The operator $Tf(y) = \int_0^\infty \frac{f(x)}{x + y} \, dx$ is bounded on $L^p(0, \infty)$, and its norm is exactly $\frac{\pi}{\sin(\pi/p)}$.

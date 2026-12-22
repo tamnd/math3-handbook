@@ -30,12 +30,12 @@ Prove @prop:hip-schur.
 Show with @prop:hip-schur that Hardy's operator has norm at most $p'$ on $L^p(0, \infty)$, $1 < p < \infty$. Show that no smaller constant works.
 :::
 
-::: exercise exr:hip-finite {level=2}
-Let $1 < p < 2$, and let $\hat f$ be the transform on $\mathbb{Z}/N\mathbb{Z}$ of @eq:uncp-dft. With $\ell^p$ norms for the counting measure show that $\lVert \hat f \rVert_{p'} \le N^{-1/p} \lVert f \rVert_p$. Show that equality holds for $f \ne 0$ exactly if $f = c \, e^{2\pi i jm/N} 1_{a + H}$ with a subgroup $H$.
-:::
-
 ::: exercise exr:hip-maximal {level=2}
 Repeat the proof of @thm:hip-marcinkiewicz for the maximal function with the cut at $|f| > \lambda \alpha$, $0 < \lambda < 1$. Choose the best $\lambda$, and show that $\lVert Mf \rVert_p \le p' (3^n p)^{1/p} \lVert f \rVert_p$. Compare the behaviour for $p \to 1$ and $p \to \infty$ with @ex:hip-maximal.
+:::
+
+::: exercise exr:hip-finite {level=3}
+Let $1 < p < 2$, and let $\hat f$ be the transform on $\mathbb{Z}/N\mathbb{Z}$ of @eq:uncp-dft. With $\ell^p$ norms for the counting measure show that $\lVert \hat f \rVert_{p'} \le N^{-1/p} \lVert f \rVert_p$. Show that equality holds for $f \ne 0$ exactly if $f = c \, e^{2\pi i jm/N} 1_{a + H}$ with a subgroup $H$.
 :::
 
 ::: exercise exr:hip-hls-ends {level=3}

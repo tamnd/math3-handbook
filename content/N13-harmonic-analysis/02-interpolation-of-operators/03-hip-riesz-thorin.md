@@ -16,8 +16,6 @@ Let $E_n = Y_n \cap \{ |g| \le n \}$ and $g_n = g 1_{E_n}$. Write $\operatorname
 Let $q = \infty$. If $\{ |g| > K \}$ had positive measure, there would be $\delta > 0$, $n$ and a set $B \subseteq E_n$ with $0 < \nu(B) < \infty$ and $|g| \ge K + \delta$ on $B$. For $h = \overline{\operatorname{sgn} g} \, 1_B$ we would get $\int g h \ge (K + \delta) \nu(B) = (K + \delta) \lVert h \rVert_1$, a contradiction.
 :::
 
-We write $L^{p_0}(\mu) + L^{p_1}(\mu)$ for the space of the sums $g + h$ with $g \in L^{p_0}(\mu)$ and $h \in L^{p_1}(\mu)$.
-
 ::: theorem thm:hip-riesz-thorin (Riesz-Thorin theorem) {lean="none: new; Mathlib has the three lines theorem but no interpolation of operators"}
 Let $\nu$ be $\sigma$-finite, and let $1 \le p_0, p_1, q_0, q_1 \le \infty$. Let $T$ be a linear map from the space $L^{p_0}(\mu) + L^{p_1}(\mu)$ of complex functions to the measurable functions on $Y$, with
 $$ \lVert Tf \rVert_{q_0} \le M_0 \lVert f \rVert_{p_0} \quad (f \in L^{p_0}) , \qquad \lVert Tf \rVert_{q_1} \le M_1 \lVert f \rVert_{p_1} \quad (f \in L^{p_1}) . $$
@@ -25,7 +23,7 @@ Let $0 < \theta < 1$, and let $p$ and $q$ be as in @eq:hip-theta. Then $L^p(\mu)
 $$ \lVert Tf \rVert_q \le M_0^{1 - \theta} M_1^{\theta} \, \lVert f \rVert_p \qquad (f \in L^p(\mu)) . $$ {#eq:hip-riesz-thorin}
 :::
 
-The proof moves $f$ along an analytic path. The function $|f|^{p/p_0}$ is in $L^{p_0}$, and $|f|^{p/p_1}$ is in $L^{p_1}$. So we change the exponent of $|f|$ from $\frac{p}{p_0}$ to $\frac{p}{p_1}$ along the strip and keep the argument of $f$ fixed. On a vertical line only the argument of $|f|^{P(z)}$ changes. This is the place where the scalars must be complex.
+The proof moves $f$ along an analytic path. The function $|f|^{p/p_0}$ is in $L^{p_0}$, and $|f|^{p/p_1}$ is in $L^{p_1}$. So we change the exponent of $|f|$ from $\frac{p}{p_0}$ to $\frac{p}{p_1}$ along the strip and keep the argument of $f$ fixed. On a vertical line only the argument of $|f|^{P(z)}$ changes. Here the scalars must be complex.
 
 ::: proof
 *The case $p_0 = p_1$.* Then $p = p_0$, and $Tf$ lies in $L^{q_0}$ and in $L^{q_1}$ for $f \in L^p$. By @eq:hip-log-convex, $\lVert Tf \rVert_q \le \lVert Tf \rVert_{q_0}^{1-\theta} \lVert Tf \rVert_{q_1}^{\theta}$, which is at most the right side of @eq:hip-riesz-thorin. From now on $p_0 \ne p_1$, so $1 < p < \infty$.
@@ -40,15 +38,11 @@ Since $T$ is linear,
 $$ F(z) = \sum_{k, l} |a_k|^{P(z)} |b_l|^{Q(z)} e^{i (\alpha_k + \beta_l)} \int_{B_l} T 1_{A_k} \, d\nu . $$
 The integrals are finite, because $T 1_{A_k} \in L^{q_0}(\nu)$ and $\nu(B_l) < \infty$. So $F$ is a finite sum of terms $c \, e^{\lambda z}$ with real $\lambda$. It is entire, and bounded on $S$.
 
-*The two sides.* Let $z = iy$. If $p_0 < \infty$, then $\operatorname{Re} P(iy) = \frac{p}{p_0}$, so $|f_{iy}|^{p_0} = |f|^p$ and $\lVert f_{iy} \rVert_{p_0} = 1$. If $p_0 = \infty$, then $\operatorname{Re} P(iy) = 0$, so $|f_{iy}| \le 1$. In the same way $\lVert h_{iy} \rVert_{q_0'} \le 1$. (If $q' = \infty$, then $q_0 = q_1 = 1$ and $h_z = h$.) By Hölder's inequality and the first bound on $T$,
-$$ |F(iy)| \le \lVert T f_{iy} \rVert_{q_0} \lVert h_{iy} \rVert_{q_0'} \le M_0 . $$
-The same computation at $z = 1 + iy$ gives $|F(1 + iy)| \le M_1$. By @thm:hip-three-lines
-$$ \Big| \int_Y (Tf) \, h \, d\nu \Big| = |F(\theta)| \le M_0^{1 - \theta} M_1^{\theta} . $$
-This holds for all $h \in S(\nu)$ with norm $1$ in $L^{q'}$, and $Tf$ is integrable over sets of finite measure. So @lem:hip-converse gives @eq:hip-riesz-thorin for $f \in S(\mu)$.
+*The two sides.* Let $z = iy$. If $p_0 < \infty$, then $\operatorname{Re} P(iy) = \frac{p}{p_0}$, so $|f_{iy}|^{p_0} = |f|^p$ and $\lVert f_{iy} \rVert_{p_0} = 1$. If $p_0 = \infty$, then $\operatorname{Re} P(iy) = 0$, so $|f_{iy}| \le 1$. In the same way $\lVert h_{iy} \rVert_{q_0'} \le 1$. (If $q' = \infty$, then $q_0 = q_1 = 1$ and $h_z = h$.) Hölder's inequality and the first bound on $T$ give $|F(iy)| \le \lVert T f_{iy} \rVert_{q_0} \lVert h_{iy} \rVert_{q_0'} \le M_0$. The same computation at $z = 1 + iy$ gives $|F(1 + iy)| \le M_1$. By @thm:hip-three-lines, $\big| \int_Y (Tf) h \, d\nu \big| = |F(\theta)| \le M_0^{1 - \theta} M_1^{\theta}$. This holds for all $h \in S(\nu)$ with norm $1$ in $L^{q'}$, and $Tf$ is integrable over sets of finite measure. So @lem:hip-converse gives @eq:hip-riesz-thorin for $f \in S(\mu)$.
 
 *All of $L^p$.* We may assume that $p_0 < p < p_1$; otherwise exchange the two end points and replace $\theta$ by $1 - \theta$. Let $f \in L^p(\mu)$, let $E = \{ |f| > 1 \}$, and write $f = g + h$ with $g = f 1_E$ and $h = f - g$. Then $|g|^{p_0} \le |f|^p$, and $|h|^{p_1} \le |f|^p$ if $p_1 < \infty$, and $|h| \le 1$. So $g \in L^{p_0}$ and $h \in L^{p_1}$, which proves the inclusion.
 
-Choose simple functions $s_n$ with $|s_n| \le |f|$ and $s_n \to f$, uniformly on the set where $|f| \le 1$. Since $s_n$ is simple and lies in $L^p$, it is in $S(\mu)$. Let $g_n = s_n 1_E$ and $h_n = s_n - g_n$. Then $|g_n - g|^{p_0} \le 2^{p_0} |f|^p$, so $g_n \to g$ in $L^{p_0}$ by dominated convergence. In the same way $h_n \to h$ in $L^{p_1}$ if $p_1 < \infty$, and for $p_1 = \infty$ this is the uniform convergence. Hence $T g_n \to T g$ in $L^{q_0}$ and $T h_n \to T h$ in $L^{q_1}$. A subsequence converges almost everywhere in both cases, so $T s_n \to T f$ almost everywhere along it. By Fatou's lemma (or directly, if $q = \infty$)
+Choose simple functions $s_n$ with $|s_n| \le |f|$ and $s_n \to f$, uniformly on the set where $|f| \le 1$. Since $s_n$ is simple and lies in $L^p$, it is in $S(\mu)$. Let $g_n = s_n 1_E$ and $h_n = s_n - g_n$. Then $|g_n - g|^{p_0} \le 2^{p_0} |f|^p$, so $g_n \to g$ in $L^{p_0}$ by dominated convergence. In the same way $h_n \to h$ in $L^{p_1}$, by uniform convergence if $p_1 = \infty$. Hence $T g_n \to T g$ in $L^{q_0}$ and $T h_n \to T h$ in $L^{q_1}$. A subsequence converges almost everywhere in both cases, so $T s_n \to T f$ almost everywhere along it. By Fatou's lemma (or directly, if $q = \infty$)
 $$ \lVert T f \rVert_q \le \liminf_n \lVert T s_n \rVert_q \le M_0^{1-\theta} M_1^{\theta} \liminf_n \lVert s_n \rVert_p \le M_0^{1-\theta} M_1^{\theta} \lVert f \rVert_p . $$
 :::
 
@@ -75,7 +69,7 @@ The same proof gives $\lVert \hat f \rVert_{\ell^{p'}} \le \lVert f \rVert_{L^p(
 ::: example ex:hip-gaussian (Gaussians)
 Let $f(x) = e^{-\pi |x|^2}$ on $\mathbb{R}^n$. Then $\hat f = f$ (@thm:ftr-gaussian), and $\lVert f \rVert_p = p^{-n/(2p)}$. So
 $$ \frac{\lVert \hat f \rVert_{p'}}{\lVert f \rVert_p} = \bigg( \frac{p^{1/p}}{(p')^{1/p'}} \bigg)^{n/2} . $$
-For $n = 1$ this is $0.9367$ at $p = \frac43$ and $0.9532$ at $p = \frac32$. The block of the opening gave less, $0.9036$ at $p = \frac43$. Beckner proved that the ratio above is the norm of $\mathcal{F}$ from $L^p$ to $L^{p'}$ [@beckner1975]; see @exr:hip-beckner.
+For $n = 1$ this is $0.9367$ at $p = \frac43$ and $0.9532$ at $p = \frac32$. The block of the opening gave $0.9036$ at $p = \frac43$. Beckner proved that the ratio above is the norm of $\mathcal{F}$ from $L^p$ to $L^{p'}$ [@beckner1975]; see @exr:hip-beckner.
 :::
 
 ## Real scalars are not enough
@@ -91,7 +85,7 @@ Let $A = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$, so that $Ax = (x_1 + x_
 
 *From $\ell^4$ to $\ell^{4/3}$.* This is the midpoint of the first two. With complex scalars the theorem gives the bound $(2 \sqrt2)^{1/2} (\sqrt2)^{1/2} = 2$, and the vector $(1, i)$ attains it. For real scalars the theorem would give $2^{1/2} (\sqrt2)^{1/2} = 2^{3/4} = 1.6818$. Now let $\varphi = \frac{1 + \sqrt5}{2}$ and $x = (\varphi, 1)$. Then $Ax = (\varphi^2, \varphi^{-1})$. Since $\varphi^4 + 1 = 3 \varphi^2$,
 $$ \lVert x \rVert_4^4 = 3 \varphi^2 , \qquad \lVert Ax \rVert_{4/3}^{4/3} = \varphi^{8/3} + \varphi^{-4/3} = \varphi^{-4/3} (\varphi^4 + 1) = 3 \varphi^{2/3} , $$
-and $\lVert Ax \rVert_{4/3} / \lVert x \rVert_4 = 3^{3/4} \varphi^{1/2} / (3^{1/4} \varphi^{1/2}) = \sqrt3 = 1.7321$. This is above $1.6818$. The number $\sqrt3$ is the real norm (third question below).
+and $\lVert Ax \rVert_{4/3} / \lVert x \rVert_4 = 3^{3/4} \varphi^{1/2} / (3^{1/4} \varphi^{1/2}) = \sqrt3 = 1.7321$. This is above $1.6818$, and it is the real norm (third question below).
 :::
 
 @fig:hip-real-complex follows the two norms on the whole segment from $\ell^\infty \to \ell^1$ to $\ell^2 \to \ell^2$.

@@ -32,7 +32,7 @@ Let $f, g$ be measurable, $\alpha \ge 0$ and $s, t > 0$.
 
 3. Let $a = f^*(s)$ and $b = g^*(t)$ be finite. The set $\{ |f + g| > a + b \}$ lies in $\{ |f| > a \} \cup \{ |g| > b \}$, so its measure is at most $s + t$.
 
-4. By Tonelli's theorem $\int |fg| \, d\mu = \int_0^\infty \! \int_0^\infty \mu\big( \{ |f| > \alpha \} \cap \{ |g| > \beta \} \big) \, d\alpha \, d\beta$. The integrand is at most $\min(d_f(\alpha), d_g(\beta))$. This is the length of the intersection of the intervals $\{ f^* > \alpha \}$ and $\{ g^* > \beta \}$, because both start at $0$. The same formula for $f^*$ and $g^*$ completes the proof.
+4. By Tonelli's theorem $\int |fg| \, d\mu = \int_0^\infty \! \int_0^\infty \mu\big( \{ |f| > \alpha \} \cap \{ |g| > \beta \} \big) \, d\alpha \, d\beta$. The integrand is at most $\min(d_f(\alpha), d_g(\beta))$. This is the length of $\{ f^* > \alpha \} \cap \{ g^* > \beta \}$, because both intervals start at $0$. The same formula for $f^*$ and $g^*$ completes the proof.
 :::
 
 By parts 1 and 2 the strong and the weak norm are two norms of $t^{1/p} f^*(t)$ for the measure $\frac{dt}{t}$. There is a scale between them.
@@ -85,25 +85,22 @@ $$ \lVert Tf \rVert_q \le C M_0^{1-\theta} M_1^{\theta} \lVert f \rVert_p \qquad
 So $T$ has exactly one extension to a bounded operator from $L^p(\mu)$ to $L^q(\nu)$.
 :::
 
-The proof cuts $f$ and a test function into pieces that are close to multiples of indicator functions. For each pair of pieces we use the better of two bounds. The Schur test sums them.
+The proof cuts $f$ and a test function into pieces that are close to multiples of indicator functions. Each pair of pieces has two bounds. The Schur test sums the better ones.
 
 ::: proof
-Since $p_0 \ne p_1$ and $q_0 \ne q_1$, we have $1 < p < \infty$ and $1 < q < \infty$. We may assume $M_0, M_1 > 0$.
+Since $p_0 \ne p_1$ and $q_0 \ne q_1$, we have $1 < p < \infty$ and $1 < q < \infty$. If some $M_j$ is $0$, the hypothesis holds with every constant $\varepsilon > 0$ in its place, and $\varepsilon \to 0$ in the bound gives $Tf = 0$. So we may assume $M_0, M_1 > 0$.
 
 *Step 1: two indicator functions.* Let $E$ and $F$ have finite measure. By parts 4 and 2 of @prop:hip-rearrangement, with $1_F^* = 1_{(0, \nu(F))}$,
 $$ \int_F |T 1_E| \, d\nu \le \int_0^{\nu(F)} (T 1_E)^*(t) \, dt \le M_j \mu(E)^{1/p_j} \int_0^{\nu(F)} t^{-1/q_j} \, dt = K_j \, \mu(E)^{1/p_j} \nu(F)^{1/q_j'} , $$
 where $K_j = q_j' M_j$. The last integral is finite because $q_j > 1$. So $Tf$ is integrable over each set of finite measure, for each $f \in S(\mu)$.
 
-*Step 2: functions between $0$ and $1$.* Let $\varphi$ be a simple function with $0 \le \varphi \le 1$ and $\varphi = 0$ outside $E$, and let $\psi$ be the same for $F$. If $0 = c_0 < c_1 < \dots < c_m \le 1$ are $0$ and the values of $\varphi$, then $\varphi = \sum_i (c_i - c_{i-1}) 1_{\{\varphi \ge c_i\}}$. The coefficients have a sum of at most $1$. The same holds for $\psi$. By linearity and Step 1
-$$ \Big| \int_Y (T\varphi) \, \psi \, d\nu \Big| \le K_j \, \mu(E)^{1/p_j} \nu(F)^{1/q_j'} \qquad (j = 0, 1) . $$
+*Step 2: functions between $0$ and $1$.* Let $\varphi$ be a simple function with $0 \le \varphi \le 1$ and $\varphi = 0$ outside $E$, and let $\psi$ be the same for $F$. If $0 = c_0 < c_1 < \dots < c_m \le 1$ are $0$ and the values of $\varphi$, then $\varphi = \sum_i (c_i - c_{i-1}) 1_{\{\varphi \ge c_i\}}$. The coefficients have a sum of at most $1$. The same holds for $\psi$. By linearity and Step 1, $\big| \int_Y (T\varphi) \psi \, d\nu \big| \le K_j \, \mu(E)^{1/p_j} \nu(F)^{1/q_j'}$ for $j = 0, 1$.
 
 *Step 3: the pieces.* Let $f \in S(\mu)$ with $f \ge 0$. For $k \in \mathbb{Z}$ let $E_k = \{ f^*(2^{k+1}) < f \le f^*(2^k) \}$. By the definition of $f^*$, $\mu(E_k) \le d_f(f^*(2^{k+1})) \le 2^{k+1}$. The function $f^*$ is $\lVert f \rVert_\infty$ near $t = 0$, and it is $0$ for $t \ge \mu\{ f \ne 0 \}$. So only finitely many $E_k$ are not empty, and almost everywhere $f = \sum_k f^*(2^k) \, \varphi_k$ with simple functions $0 \le \varphi_k \le 1_{E_k}$. Let $a_k = 2^{k/p} f^*(2^k)$. Since $f^*$ is decreasing, $2^{k-1} f^*(2^k)^p \le \int_{2^{k-1}}^{2^k} (f^*)^p \, dt$, and the sum over $k$ gives $\lVert a \rVert_{\ell^p} \le 2^{1/p} \lVert f \rVert_p$. In the same way we write $h \in S(\nu)$, $h \ge 0$, as $h = \sum_l h^*(2^l) \psi_l$, and $b_l = 2^{l/q'} h^*(2^l)$ has $\lVert b \rVert_{\ell^{q'}} \le 2^{1/q'} \lVert h \rVert_{q'}$.
 
 *Step 4: the kernel.* By Step 2, with $L_j = 2^{1/p_j + 1/q_j'} K_j$,
 $$ \Big| \int_Y (Tf) \, h \, d\nu \Big| \le \sum_{k, l} a_k b_l N(k, l) , \qquad N(k, l) = \min_{j = 0, 1} L_j \, 2^{k (\frac{1}{p_j} - \frac1p) + l (\frac{1}{q_j'} - \frac{1}{q'})} . $$
-Let $a = \frac{1}{p_0} - \frac{1}{p_1}$, $b = \frac{1}{q_1} - \frac{1}{q_0}$ and $w = ak + bl$. By @eq:hip-theta the exponent is $\theta w$ for $j = 0$ and $-(1 - \theta) w$ for $j = 1$. Choose the real number $w_0$ with $2^{w_0} = L_1 / L_0$. At $w = w_0$ both numbers in the minimum are $L = L_0^{1-\theta} L_1^\theta$. So with $\eta = \min(\theta, 1 - \theta)$
-$$ N(k, l) \le L \, 2^{-\eta |ak + bl - w_0|} . $$
-Here $a$ and $b$ are not $0$. For fixed $l$ the numbers $ak + bl - w_0$ with $k \in \mathbb{Z}$ have the distance $|a|$ from each other, so $\sum_k N(k, l) \le L D_a$ with $D_a = 2 / (1 - 2^{-\eta |a|})$. For fixed $k$ the sum over $l$ is at most $L D_b$.
+Let $a = \frac{1}{p_0} - \frac{1}{p_1}$, $b = \frac{1}{q_1} - \frac{1}{q_0}$ and $w = ak + bl$. By @eq:hip-theta the exponent is $\theta w$ for $j = 0$ and $-(1 - \theta) w$ for $j = 1$. Choose the real number $w_0$ with $2^{w_0} = L_1 / L_0$. At $w = w_0$ both numbers in the minimum are $L = L_0^{1-\theta} L_1^\theta$. So $N(k, l) \le L \, 2^{-\eta |ak + bl - w_0|}$ with $\eta = \min(\theta, 1 - \theta)$. Here $a$ and $b$ are not $0$. For fixed $l$ the numbers $ak + bl - w_0$ with $k \in \mathbb{Z}$ have the distance $|a|$ from each other, so $\sum_k N(k, l) \le L D_a$ with $D_a = 2 / (1 - 2^{-\eta |a|})$. For fixed $k$ the sum over $l$ is at most $L D_b$.
 
 *Step 5: the sum.* By @prop:hip-schur with counting measures and $u = v = 1$, the matrix $N$ has norm at most $LD$ on $\ell^p$, with $D = \max(D_a, D_b)$. So the double sum is at most $L D \lVert a \rVert_{\ell^p} \lVert b \rVert_{\ell^{p'}}$. Because $p \le q$, we have $q' \le p'$ and $\lVert b \rVert_{\ell^{p'}} \le \lVert b \rVert_{\ell^{q'}}$. Together,
 $$ \Big| \int_Y (Tf) \, h \, d\nu \Big| \le 2^{1/p + 1/q'} L D \, \lVert f \rVert_p \lVert h \rVert_{q'} \qquad (f, h \ge 0) . $$

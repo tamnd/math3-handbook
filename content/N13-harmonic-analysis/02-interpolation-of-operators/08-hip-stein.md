@@ -5,9 +5,7 @@ title: Operators that depend on $z$
 In the proof of @thm:hip-riesz-thorin the functions $f_z$ and $h_z$ moved with $z$, and $T$ did not. Stein saw that $T$ may also depend analytically on $z$.
 
 ::: definition def:hip-analytic-family (Analytic family) {lean="none: Mathlib has no families of operators on simple functions"}
-For each $z$ in the strip $S$ let $T_z$ be a linear map from $S(\mu)$ to the functions on $Y$ that are integrable over each set of finite measure. The maps $T_z$ form an **analytic family of operators** of admissible growth if for all $f \in S(\mu)$ and $h \in S(\nu)$ the function
-$$ z \mapsto \int_Y (T_z f) \, h \, d\nu $$
-is continuous on $S$ and holomorphic inside $S$, and there are constants $A < \infty$ and $a < \pi$ with $\big| \int_Y (T_z f) h \, d\nu \big| \le \exp( A e^{a |\operatorname{Im} z|} )$. The constants may depend on $f$ and $h$.
+For each $z$ in the strip $S$ let $T_z$ be a linear map from $S(\mu)$ to the functions on $Y$ that are integrable over each set of finite measure. The maps $T_z$ form an **analytic family of operators** of admissible growth if for all $f \in S(\mu)$ and $h \in S(\nu)$ the function $H(z) = \int_Y (T_z f) \, h \, d\nu$ is continuous on $S$ and holomorphic inside $S$, and $|H(z)| \le \exp( A e^{a |\operatorname{Im} z|} )$. The constants $A < \infty$ and $a < \pi$ may depend on $f$ and $h$.
 :::
 
 The growth condition is that of @prop:hip-growth.
@@ -28,8 +26,7 @@ The strip of Stein's theorem, with the bounds on its two sides. The factor $e^{\
 ::: proof
 Let $f \in S(\mu)$ and $h \in S(\nu)$ with $\lVert f \rVert_p = \lVert h \rVert_{q'} = 1$. Let $f_z$ and $h_z$ be as in the proof of @thm:hip-riesz-thorin, with $f_z = f$ if $p = \infty$. Put
 $$ F(z) = \int_Y (T_z f_z) \, h_z \, d\nu = \sum_{k,l} |a_k|^{P(z)} |b_l|^{Q(z)} e^{i(\alpha_k + \beta_l)} \int_{B_l} T_z 1_{A_k} \, d\nu . $$
-This is a finite sum of products of a bounded exponential function and a function that is analytic by assumption. So $F$ is continuous on $S$, holomorphic inside, and it satisfies the growth condition @eq:hip-growth with some $A$ and some $a < \pi$. On the two sides Hölder's inequality gives, as before,
-$$ |F(iy)| \le M_0 e^{c|y|} , \qquad |F(1 + iy)| \le M_1 e^{c|y|} . $$
+Each term is a bounded exponential function times a function from the definition. So $F$ is continuous on $S$, holomorphic inside, and satisfies @eq:hip-growth with some $A$ and some $a < \pi$. On the two sides Hölder's inequality gives, as before, $|F(iy)| \le M_0 e^{c|y|}$ and $|F(1 + iy)| \le M_1 e^{c|y|}$.
 
 Let $\kappa > 0$ and $G(z) = F(z) \, e^{\kappa (z - \theta)^2}$. For $z = x + iy$ the new factor has the modulus $e^{\kappa (x - \theta)^2 - \kappa y^2} \le e^{\kappa}$, so $G$ satisfies the growth condition too. Since $c|y| - \kappa y^2 \le \frac{c^2}{4\kappa}$,
 $$ |G(iy)| \le M_0 \, e^{\kappa \theta^2 + \frac{c^2}{4\kappa}} , \qquad |G(1 + iy)| \le M_1 \, e^{\kappa (1 - \theta)^2 + \frac{c^2}{4\kappa}} . $$

@@ -25,14 +25,14 @@ so $\log \lVert f \rVert_p$ is a convex function of $\frac1p$. @exr:hip-log-conv
 Let $g \in L^1(\mathbb{R}^n)$ and $Tf = f * g$. By @prop:lsp-young-convolution, $T$ is of type $(p, p)$ with norm at most $\lVert g \rVert_1$ for $1 \le p \le \infty$. So the type diagram contains the diagonal from $(0, 0)$ to $(1, 1)$. If $g$ is bounded too, then $\lVert f * g \rVert_\infty \le \lVert g \rVert_\infty \lVert f \rVert_1$ adds the corner $(1, 0)$, and @cor:hip-young adds the triangle between the three points.
 :::
 
-The second example is the Fourier transform. It is defined on $L^1(\mathbb{R}^n) + L^2(\mathbb{R}^n)$, the space of the sums $g + h$ with $g \in L^1$ and $h \in L^2$ (N8, Section 6.7). Its type diagram contains $(1, 0)$ and $(\frac12, \frac12)$ with the constant $1$. By N8 no point off the line $\frac1p + \frac1q = 1$ belongs to the diagram, and by the chirps of @eq:plch-chirp no point with $p > 2$ does.
+Let $L^{p_0}(\mu) + L^{p_1}(\mu)$ be the space of the sums $g + h$ with $g \in L^{p_0}(\mu)$ and $h \in L^{p_1}(\mu)$. The second example is the Fourier transform, defined on $L^1(\mathbb{R}^n) + L^2(\mathbb{R}^n)$ (N8, Section 6.7). Its type diagram contains $(1, 0)$ and $(\frac12, \frac12)$ with the constant $1$. By N8 no point off the line $\frac1p + \frac1q = 1$ belongs to the diagram, and by the chirps of @eq:plch-chirp no point with $p > 2$ does.
 
-Let $f \in L^{4/3}(\mathbb{R}^n)$. We can cut $f$ at a height $A > 0$ into the part $g = f 1_{\{|f| > A\}}$ and the part $h = f - g$. On $\{ |f| > A \}$ we have $|f| \le A^{-1/3} |f|^{4/3}$, and on the rest $|f|^2 \le A^{2/3} |f|^{4/3}$. So
+We can cut $f \in L^{4/3}(\mathbb{R}^n)$ at a height $A > 0$ into $g = f 1_{\{|f| > A\}}$ and $h = f - g$. On $\{ |f| > A \}$ we have $|f| \le A^{-1/3} |f|^{4/3}$, and on the rest $|f|^2 \le A^{2/3} |f|^{4/3}$. So
 $$ \lVert \hat g \rVert_\infty \le \lVert g \rVert_1 \le A^{-1/3} \lVert f \rVert_{4/3}^{4/3} , \qquad \lVert \hat h \rVert_2^2 = \lVert h \rVert_2^2 \le A^{2/3} \lVert f \rVert_{4/3}^{4/3} . $$
 No single $A$ shows that $\hat f$ lies in $L^4$. There are two ways to go on.
 
 - Let $A$ depend on the height at which we look at $\hat f$. This is the method of Marcinkiewicz (@sec:hip-marcinkiewicz). It needs neither linearity nor strong bounds, but its constant is larger than needed.
-- Join $f$ to a function in $L^1$ and to a function in $L^2$ by a path $f_z$ that is analytic in $z$, and use the maximum principle. This is the method of Thorin (@sec:hip-riesz-thorin). It needs a linear operator and complex scalars, and it gives the constant $1$ here.
+- Join $f$ to functions in $L^1$ and in $L^2$ by a path $f_z$ that is analytic in $z$, and use the maximum principle. This is the method of Thorin (@sec:hip-riesz-thorin). It needs a linear operator and complex scalars, and it gives the constant $1$ here.
 
 ::: check chk:hip-opening
 1. An operator is of type $(2, 6)$ and of type $(4, 4)$. Which $p$ and $q$ belong to the midpoint of the segment?

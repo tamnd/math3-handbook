@@ -21,7 +21,7 @@ where $B = \big( \frac{n \omega_n}{(n - a) p' - n} \big)^{1/p'}$ for $p > 1$ and
 :::
 
 ::: proof
-We cut the integral at a radius $r$. Near $x$ the maximal function bounds it, and far from $x$ the norm of $f$ does (@fig:hip-hedberg).
+We cut the integral at a radius $r$. The maximal function bounds the near part, and the norm of $f$ bounds the far part (@fig:hip-hedberg).
 
 *The near part.* For $y \ne 0$ we have $|y|^{a-n} = (n - a) \int_{|y|}^\infty s^{a - n - 1} \, ds$. By Tonelli's theorem
 $$ \int_{B_r(0)} |f(x - y)| \, |y|^{a - n} \, dy = (n - a) \int_0^\infty s^{a - n - 1} \int_{\{|y| < \min(r, s)\}} |f(x - y)| \, dy \, ds . $$
@@ -39,10 +39,10 @@ The two bounds of the proof for $n = 1$, $a = \frac12$, $p = \frac43$, $f = 1_{[
 :::
 
 ::: theorem thm:hip-hls (Hardy-Littlewood-Sobolev inequality) {lean="none: Mathlib has the Gagliardo-Nirenberg-Sobolev inequality but no fractional integrals"}
-Let $0 < a < n$, $1 \le p < \frac na$ and $\frac1q = \frac1p - \frac an$. For $f \in L^p(\mathbb{R}^n)$ the integral in @eq:hip-fractional converges absolutely for almost every $x$.
+Let $0 < a < n$, $1 \le p < \frac na$ and $\frac1q = \frac1p - \frac an$. For $f \in L^p(\mathbb{R}^n)$ the integral in @eq:hip-fractional converges absolutely for almost every $x$. The next bounds hold with a constant $C$ that depends on $n$, $a$ and $p$ only.
 
-1. If $p > 1$, then $\lVert T_a f \rVert_q \le C \lVert f \rVert_p$ with a constant $C$ that depends on $n$, $a$ and $p$ only.
-2. If $p = 1$, then $q = \frac{n}{n - a}$ and $\lVert T_a f \rVert_{q,\infty} \le C \lVert f \rVert_1$ with a constant $C$ that depends on $n$ and $a$ only.
+1. If $p > 1$, then $\lVert T_a f \rVert_q \le C \lVert f \rVert_p$.
+2. If $p = 1$, then $q = \frac{n}{n - a}$ and $\lVert T_a f \rVert_{q,\infty} \le C \lVert f \rVert_1$.
 :::
 
 ::: proof

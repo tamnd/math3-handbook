@@ -5,8 +5,7 @@ title: The theorem of Marcinkiewicz
 The maximal function $M$ satisfies $\lVert Mf \rVert_\infty \le \lVert f \rVert_\infty$ and has a weak bound on $L^1$. It is not linear, and on $L^1$ it has no strong bound, so @thm:hip-riesz-thorin says nothing about it. But it has a weaker property.
 
 ::: definition def:hip-sublinear (Sublinear operator) {lean="none: Mathlib states this property inside single theorems and has no name for it"}
-Let $T$ map a linear space $D$ of measurable functions on $X$ to the measurable functions on $Y$. $T$ is **sublinear** if for all $f, g \in D$ and all scalars $c$, almost everywhere,
-$$ |T(f + g)| \le |Tf| + |Tg| , \qquad |T(cf)| = |c| \, |Tf| . $$
+Let $T$ map a linear space $D$ of measurable functions on $X$ to the measurable functions on $Y$. $T$ is **sublinear** if $|T(f + g)| \le |Tf| + |Tg|$ and $|T(cf)| = |c| \, |Tf|$ almost everywhere, for all $f, g \in D$ and all scalars $c$.
 :::
 
 Every linear operator is sublinear, and so is a supremum $\sup_j |T_j f|$ of linear operators, if it is finite almost everywhere.
@@ -24,19 +23,19 @@ The function $f(x) = x^{-1/2}$ on $(0, 6)$, cut at the height $A = 1$. The large
 :::
 
 ::: proof
-*Normalization.* We may assume $M_0, M_1 > 0$. Replace $T$ by $sT$ and $\nu$ by $c \nu$ with $s, c > 0$. This changes the weak constant $M_j$ into $s c^{1/q_j} M_j$, and the norm of $T$ from $L^p$ to $L^q$ by the factor $s c^{1/q}$. Because $q_0 \ne q_1$, we can choose $c$ and then $s$ with $s c^{1/q_j} M_j = 1$ for $j = 0, 1$. Then $s c^{1/q} = M_0^{\theta - 1} M_1^{-\theta}$. So it is enough to prove the theorem for $M_0 = M_1 = 1$, and also for $\lVert f \rVert_p = 1$.
+*Normalization.* We may assume $M_0, M_1 > 0$: each larger constant is allowed too, and it can tend to $M_j$ at the end. Replace $T$ by $sT$ and $\nu$ by $c \nu$ with $s, c > 0$. This changes the weak constant $M_j$ into $s c^{1/q_j} M_j$, and the norm of $T$ from $L^p$ to $L^q$ by the factor $s c^{1/q}$. Because $q_0 \ne q_1$, we can choose $c$ and then $s$ with $s c^{1/q_j} M_j = 1$ for $j = 0, 1$. Then $s c^{1/q} = M_0^{\theta - 1} M_1^{-\theta}$. So it is enough to prove the theorem for $M_0 = M_1 = 1$, and also for $\lVert f \rVert_p = 1$.
 
 Since $q$ lies strictly between $q_0$ and $q_1$, it is finite, and $p \le q$ is finite too. The layer-cake formula for $|Tf|^q$ gives, with the distribution function $d_{Tf}(\alpha) = \nu\{ |Tf| > \alpha \}$ of @def:hmx-distribution,
 $$ \lVert Tf \rVert_q^q = q \int_0^\infty \alpha^{q-1} d_{Tf}(\alpha) \, d\alpha = 2^q \, q \int_0^\infty \alpha^{q-1} d_{Tf}(2\alpha) \, d\alpha . $$ {#eq:hip-layer}
 
 *The case $p_0 = p_1$.* Here $p = p_0$, and $d_{Tf}(\alpha) \le \min(\alpha^{-q_0}, \alpha^{-q_1})$. If some $q_j = \infty$, then $|Tf| \le 1$, and $d_{Tf}(\alpha) = 0$ for $\alpha \ge 1$. The first form in @eq:hip-layer, cut at $\alpha = 1$, gives $\lVert Tf \rVert_q^q \le \frac{q}{|q - q_0|} + \frac{q}{|q - q_1|}$, without the term of an infinite $q_j$. This is at most $C^q$, because $r_j \ge 1$.
 
-*The cut.* Now let $p_0 < p_1$. This is no restriction, since we can exchange the two end points. For $\alpha > 0$ let $A = \alpha^\sigma$ with a real number $\sigma \ne 0$ that we choose below. Let $g = f$ where $|f| > A$ and $g = 0$ elsewhere, and let $h = f - g$. Put
+*The cut.* Now let $p_0 < p_1$; otherwise we exchange the two end points. For $\alpha > 0$ let $A = \alpha^\sigma$ with a real number $\sigma \ne 0$ that we choose below. Let $g = f$ where $|f| > A$ and $g = 0$ elsewhere, and let $h = f - g$. Put
 $$ G_0(\alpha) = \int_{\{|f| > A\}} |f|^{p_0} \, d\mu \le A^{p_0 - p} , \qquad G_1(\alpha) = \int_{\{|f| \le A\}} |f|^{p_1} \, d\mu \le A^{p_1 - p} \quad (p_1 < \infty) . $$
-The two bounds hold because $|f|^{p_0} \le A^{p_0 - p} |f|^p$ on the first set and $|f|^{p_1} \le A^{p_1 - p} |f|^p$ on the second, and $\lVert f \rVert_p = 1$. So $g \in L^{p_0}$ and $h \in L^{p_1}$. From $|Tf| \le |Tg| + |Th|$ we get
+The two bounds hold because $|f|^{p_j} \le A^{p_j - p} |f|^p$ on the set of $G_j$, and $\lVert f \rVert_p = 1$. So $g \in L^{p_0}$ and $h \in L^{p_1}$. From $|Tf| \le |Tg| + |Th|$ we get
 $$ d_{Tf}(2\alpha) \le d_{Tg}(\alpha) + d_{Th}(\alpha) . $$ {#eq:hip-split}
 
-*The case $q_0, q_1 < \infty$.* Then $p_1 < \infty$. The weak bounds give $d_{Tg}(\alpha) \le \alpha^{-q_0} G_0(\alpha)^{r_0}$ and $d_{Th}(\alpha) \le \alpha^{-q_1} G_1(\alpha)^{r_1}$. Tonelli's theorem needs the first power of $G_j$. Since $r_j \ge 1$ and $G_j \le A^{p_j - p}$, we have $G_j^{r_j} \le A^{(p_j - p)(r_j - 1)} G_j$. Hence, by Tonelli's theorem,
+*The case $q_0, q_1 < \infty$.* Then $p_1 < \infty$. The weak bounds give $d_{Tg}(\alpha) \le \alpha^{-q_0} G_0(\alpha)^{r_0}$ and $d_{Th}(\alpha) \le \alpha^{-q_1} G_1(\alpha)^{r_1}$. We need the first power of $G_j$. Since $r_j \ge 1$ and $G_j \le A^{p_j - p}$, we have $G_j^{r_j} \le A^{(p_j - p)(r_j - 1)} G_j$. Hence, by Tonelli's theorem,
 $$ \int_0^\infty \alpha^{q-1} d_{Tg}(\alpha) \, d\alpha \le \int_X |f|^{p_0} \int_{\{ \alpha : \, \alpha^\sigma < |f| \}} \alpha^{e_0 - 1} \, d\alpha \, d\mu , \qquad e_0 = q - q_0 + \sigma (p_0 - p)(r_0 - 1) . $$
 We want the result to be a multiple of $\int |f|^p \, d\mu = 1$. The inner integral is over $(0, |f|^{1/\sigma})$ if $\sigma > 0$, and over $(|f|^{1/\sigma}, \infty)$ if $\sigma < 0$. It equals $\frac{1}{|e_0|} |f|^{e_0/\sigma}$ if $e_0$ and $\sigma$ have the same sign. So we need $e_0 = \sigma (p - p_0)$, and this means $q - q_0 = \sigma r_0 (p - p_0)$. Then $e_0 = \frac{q - q_0}{r_0}$ has the sign of $\sigma$, and the integral is $\frac{r_0}{|q - q_0|}$. In the same way the integral with $d_{Th}$ is at most
 $$ \int_X |f|^{p_1} \int_{\{ \alpha : \, \alpha^\sigma \ge |f| \}} \alpha^{e_1 - 1} \, d\alpha \, d\mu = \frac{r_1}{|q - q_1|} , \qquad \text{if} \quad q - q_1 = \sigma \, r_1 \, (p - p_1) . $$

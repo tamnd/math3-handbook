@@ -43,7 +43,7 @@ The sum over $i$ and the equation for $x$ give $\lVert Af \rVert_q^q \le \lambda
 :::
 
 ::: example ex:hip-power (Three runs)
-Let $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$, $p = 3$ and $q = 2$, with the start $(1, 0)$. The values are $3.162278$, $6.089615$, $6.089672$, and later ones agree to six decimals. The limit is $6.089671801$, at $x = (0.719185, 0.856362)$. By part 3 it is the norm. @thm:hip-riesz-thorin with the end points $\ell^2 \to \ell^2$ and $\ell^\infty \to \ell^2$ gives the bound $5.4650^{2/3} \cdot 7.6158^{1/3} = 6.1042$.
+Let $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$, $p = 3$ and $q = 2$, with the start $(1, 0)$. The values are $3.162278$, $6.089615$, $6.089672$, and the limit is $6.089671801$, at $x = (0.719185, 0.856362)$. By part 3 it is the norm. @thm:hip-riesz-thorin with the end points $\ell^2 \to \ell^2$ and $\ell^\infty \to \ell^2$ gives the bound $5.4650^{2/3} \cdot 7.6158^{1/3} = 6.1042$.
 
 For the matrix of @ex:hip-real-complex, $p = 4$ and $q = \frac43$, the best of 20 real starts gives $1.732051$, and the best of 20 complex starts gives $2$. The matrix has a negative entry, so a run gives only a lower bound.
 

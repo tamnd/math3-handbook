@@ -909,7 +909,7 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
-      - scope: N13/02-interpolation
+      - scope: N13/02-interpolation-of-operators
         meaning: the closed strip where Re z is between 0 and 1
       - scope: D5/03-hamming-golay
         meaning: the 6 x 6 matrix of signs in the generator matrix [I | S] of the extended ternary Golay code
@@ -8075,7 +8075,7 @@ symbols:
     local:
       - scope: N8/10-pontryagin-duality
         meaning: the function x -> the conjugate of f(-x) on an abelian group
-      - scope: N13/02-interpolation
+      - scope: N13/02-interpolation-of-operators
         meaning: the decreasing rearrangement of f
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*

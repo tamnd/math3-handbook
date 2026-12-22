@@ -46,10 +46,10 @@ If $|F| \le M_0$ on $\operatorname{Re} z = 0$ and $|F| \le M_1$ on $\operatornam
 ::: proof
 Let $G$ be as in the last proof. It satisfies @eq:hip-growth with another $A$. Let $a < b < \pi$ with $b > 0$, and put $G_\varepsilon(z) = G(z) \exp\big( {-2\varepsilon} \cos( b (z - \frac12) ) \big)$. The real part of $\cos(b(z - \frac12))$ is $\cos(b(x - \frac12)) \cosh(by) \ge \cos(\frac b2) \cosh(by)$, and $c = \cos \frac b2 > 0$ because $b < \pi$. So
 $$ |G_\varepsilon(x + iy)| \le |G(x + iy)| \, e^{-2\varepsilon c \cosh(by)} \le \exp\big( A e^{a|y|} - \varepsilon c \, e^{b|y|} \big) . $$
-The right side tends to $0$ as $|y| \to \infty$, since $b > a$. On the two sides of the strip $|G_\varepsilon| \le |G| \le 1$. As before, the maximum principle on large rectangles gives $|G_\varepsilon| \le 1$ on $S$, and $\varepsilon \to 0$ gives $|G| \le 1$.
+The right side tends to $0$ as $|y| \to \infty$, since $b > a$, and $|G_\varepsilon| \le |G| \le 1$ on the two sides of the strip. As before, the maximum principle gives $|G_\varepsilon| \le 1$ on $S$, and $\varepsilon \to 0$ gives $|G| \le 1$.
 :::
 
-The function of @eq:hip-bad-growth has $a = \pi$, so the condition $a < \pi$ cannot be weakened to $a \le \pi$. The map $z \mapsto e^{i\theta z}$ takes the strip to a sector of the angle $\theta$. There the condition becomes that of @prop:uncp-phragmen-lindelof.
+The function of @eq:hip-bad-growth has $a = \pi$, so $a < \pi$ cannot be weakened to $a \le \pi$. The map $z \mapsto e^{i\theta z}$ takes the strip to a sector of the angle $\theta$. There the condition becomes that of @prop:uncp-phragmen-lindelof.
 
 ::: check chk:hip-three-lines
 1. Let $F(z) = \frac{1}{1 + z}$. Find $M_x$, and check that $\log M_x$ is convex.
