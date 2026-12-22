@@ -5167,10 +5167,10 @@
 - id: cyclic-code
   term:
     en: cyclic code
-    vi: mã vòng
+    vi: mã cyclic
   forms:
     en: [cyclic codes]
-    vi: [các mã vòng]
+    vi: [các mã cyclic]
   home: D5/06-cyclic-codes/01-cycc-opening
   prerequisites: [linear-code, quotient-ring]
 - id: generator-polynomial
@@ -5179,7 +5179,7 @@
     vi: đa thức sinh
   forms:
     en: [generator polynomials, generator polynomial of a cyclic code]
-    vi: [các đa thức sinh, đa thức sinh của mã vòng]
+    vi: [các đa thức sinh, đa thức sinh của mã cyclic]
   home: D5/06-cyclic-codes/02-cycc-ideals
   prerequisites: [cyclic-code, principal-ideal]
 - id: check-polynomial
@@ -5197,13 +5197,13 @@
     vi: cụm lỗi
   forms:
     en: [bursts of errors, burst error, burst errors, cyclic burst]
-    vi: [các cụm lỗi, cụm lỗi vòng]
+    vi: [các cụm lỗi, cụm lỗi cyclic]
   home: D5/06-cyclic-codes/03-cycc-encoding
   prerequisites: [cyclic-code]
 - id: defining-set
   term:
     en: defining set of a cyclic code
-    vi: tập xác định của mã vòng
+    vi: tập xác định của mã cyclic
   forms:
     en: [defining set, defining sets]
     vi: [tập xác định]
