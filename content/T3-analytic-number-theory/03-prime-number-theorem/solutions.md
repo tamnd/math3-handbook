@@ -238,7 +238,31 @@ The quotient of the two counts is $25.5$. The bound $x^{3/4}$ would give $100^{3
 ::: solution exr:anpt-lean
 The bound says $\lvert \psi(x) - \theta(x) \rvert \le 2 \sqrt x \log x$ for $x \ge 1$. So the difference is $O(\sqrt x \log x)$, and this is $o(x)$. The statement $\psi \sim x$ means that $\psi(x) - x$ is $o(x)$, and $\psi(x) - x$ is the sum of $\psi(x) - \theta(x)$ and $\theta(x) - x$.
 
-LEANBLOCK
+```lean
+import Mathlib.NumberTheory.LSeries.WeakPNT
 
-Mathlib also has the first half as `Chebyshev.isLittleO_psi_sub_theta_id`, which makes the proof one line long.
+open Filter Asymptotics Chebyshev
+
+theorem psi_of_theta (h : θ ~[atTop] (id : ℝ → ℝ)) : ψ ~[atTop] (id : ℝ → ℝ) := by
+  have hb : (fun x ↦ ψ x - θ x) =O[atTop] fun x ↦ √x * Real.log x := by
+    refine IsBigO.of_bound 2 ?_
+    filter_upwards [eventually_ge_atTop 1] with x hx
+    have h1 := abs_psi_sub_theta_le_sqrt_mul_log hx
+    have h2 : 0 ≤ √x * Real.log x := mul_nonneg (Real.sqrt_nonneg x) (Real.log_nonneg hx)
+    rw [Real.norm_eq_abs, Real.norm_eq_abs, abs_of_nonneg h2]
+    linarith
+  have hl : (fun x ↦ √x * Real.log x) =o[atTop] (id : ℝ → ℝ) := by
+    have h1 := (isBigO_refl (fun x : ℝ ↦ √x) atTop).mul_isLittleO
+      (isLittleO_log_rpow_atTop (r := 1 / 2) (by norm_num))
+    refine h1.congr' EventuallyEq.rfl ?_
+    filter_upwards [eventually_ge_atTop 0] with x hx
+    rw [← Real.sqrt_eq_rpow, Real.mul_self_sqrt hx, id]
+  have hs : ψ - (id : ℝ → ℝ) = (fun x ↦ ψ x - θ x) + (θ - id) := by
+    ext x
+    simp
+  rw [IsEquivalent, hs]
+  exact (hb.trans_isLittleO hl).add h
+```
+
+Mathlib also has the first half as `Chebyshev.isLittleO_psi_sub_theta_id`, which makes the proof much shorter: `(isLittleO_psi_sub_theta_id.add h).congr_left fun x ↦ by simp`.
 :::
