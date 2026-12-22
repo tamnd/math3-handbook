@@ -25,7 +25,7 @@ Such an $S''$ exists, since $S$ itself lies inside $W \cup S$. So $|T(S, W)| \le
 3. $T(S, W) \cup W$ contains the member $S''$ of $\mathcal{H}'$.
 
 ::: figure fig:kkc-fragment {fig=d4-kkc-fragment width=1}
-A minimal fragment. The family has four members. Among them, $S$ and $S''$ lie inside $W \cup S$, and so does a third member with $3$ points outside $W$, which is not drawn. The member $S$ has $4$ points outside $W$ and $S''$ has $2$, so $S''$ wins, and the fragment $T(S, W) = S'' \setminus W$ is the pair of larger points. It lies inside $S$ and misses $W$.
+A minimal fragment. The family has four members. Among them, $S$ and $S''$ lie inside $W \cup S$, and so does a third member with $3$ points outside $W$, which is not drawn. The member $S$ has $4$ points outside $W$ and $S''$ has $2$, so $S''$ wins, and the fragment $T(S, W) = S'' \setminus W$ is the pair of larger dots. It lies inside $S$ and misses $W$.
 :::
 
 The fragment is the part of $S$ that is still needed after $W$ is given, in the cheapest way that the family allows. If $W$ is a random set with many points, most fragments are small. The next lemma makes this precise.

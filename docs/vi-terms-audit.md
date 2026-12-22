@@ -2698,3 +2698,18 @@ D5 Chapter 3 chose these words.
 | discriminant; Lloyd's theorem | biệt thức; định lý Lloyd |
 | squares modulo $p$ | các bình phương modulo $p$ |
 | design; Steiner system | thiết kế; hệ Steiner |
+
+D5 Chapter 4 (bounds) chose these words. The registry gives cận Singleton, mã MDS, cận Hamming, cận Plotkin, cận Gilbert-Varshamov and họ mã tốt tiệm cận. The registry said chặn for these bounds until this chapter; it now says cận, as the D5 lead asked, forms included (cận xếp cầu, cận GV, cận Varshamov). By the coordinator's decision, the other named bounds of concepts/D.yaml say cận too: cận điểm yên ngựa (D2 Chapter 11) and cận Caro-Wei (D3 Chapter 8, D4 Chapter 1), which said chặn.
+
+| English | Vietnamese |
+|---|---|
+| maximum distance separable code; MDS conjecture | mã tách được khoảng cách cực đại; giả thuyết MDS |
+| upper / lower bound; meet the bound; true value | cận trên / cận dưới; đạt cận; giá trị đúng |
+| sphere packing bound; Elias-Bassalygo bound | cận xếp cầu; cận Elias-Bassalygo |
+| linear programming bound | cận quy hoạch tuyến tính |
+| greedy choice; greedy code (lexicode) | cách chọn tham lam; mã tham lam |
+| (column) separates pairs; free (column) | (cột) tách các cặp; (cột) tự do |
+| average distance; error term | khoảng cách trung bình; số hạng sai số |
+| explicit good codes; algebraic curve | các mã tốt tường minh; đường cong đại số |
+| short words (of a random code, small weight) | các từ có trọng số nhỏ |
+| storage system; preprint | hệ thống lưu trữ; bản thảo |

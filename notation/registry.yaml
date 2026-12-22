@@ -301,6 +301,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: A9
         meaning: the fundamental chamber of a base Delta, the vectors with a positive inner product with each simple root
+      - scope: P4/06-chains-queues
+        meaning: 'Erlang''s probability of waiting, as C(c, a)'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -636,6 +638,8 @@ symbols:
         meaning: the orthogonal space of a subspace U of a Lie algebra under a symmetric invariant form
       - meaning: the dual code of a linear code, the words orthogonal to all codewords
         scope: D5/02-linear-codes
+      - scope: N8/10-pontryagin-duality
+        meaning: the annihilator of a subgroup H, the characters of the group that are 1 on H
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -689,6 +693,8 @@ symbols:
         meaning: the rotation that takes body components to space components, the position of a rigid body
       - scope: P4/05-poisson-processes
         meaning: the adjustment coefficient of the ruin probability, and the distance to the nearest point
+      - scope: P4/06-chains-queues
+        meaning: 'the sum of the mean holding times along the jump chain; in Section 6.8 the routing matrix'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -916,6 +922,8 @@ symbols:
         meaning: the share of the smaller body in the total mass; also an element of the dual of a Lie algebra
       - scope: C8/06-rigid-bodies
         meaning: the number mgl/I_3 of Kovalevskaya's top
+      - scope: P4/06-chains-queues
+        meaning: 'the service rate'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1899,6 +1907,8 @@ symbols:
         meaning: the sum chi(S) of the colors of the points of a set S under a coloring chi of the points with +1 and -1
       - scope: N8/09-finite-abelian-groups
         meaning: the value of a character of a finite abelian group, or of a Dirichlet character
+      - scope: N8/10-pontryagin-duality
+        meaning: the value of a character of a locally compact abelian group at a point
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -2569,6 +2579,8 @@ symbols:
         meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
       - scope: N8/09-finite-abelian-groups
         meaning: the convolution of two functions on a finite abelian group G, the mean of f(x - y) g(y) over y in G
+      - scope: N8/10-pontryagin-duality
+        meaning: the convolution of two functions on a locally compact abelian group G, the integral of f(x - y) g(y) dy over G for a Haar measure
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -3104,6 +3116,8 @@ symbols:
         meaning: the product of two σ-algebras or of two measures, as \mathcal{A} \otimes \mathcal{B} and \mu \otimes \nu
       - scope: G5
         meaning: the tensor product of two abelian groups and its elements a \otimes b
+      - scope: N8/10-pontryagin-duality
+        meaning: the character (x, y) -> chi(x) psi(y) of a product of two groups
   - latex: '. \otimes_{.} .'
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
@@ -3287,6 +3301,8 @@ symbols:
         scope: P3/04-strong-law
       - meaning: the holding times
         scope: P3/12-markov-processes
+      - scope: P4/06-chains-queues
+        meaning: 'the holding times'
       - scope: P4/08-branching-processes
         meaning: the number of children of the first n individuals, a sum of i.i.d. variables
   - latex: '\operatorname{ord}(.)'
@@ -3993,6 +4009,8 @@ symbols:
         meaning: the principal series character induced from B
       - scope: D4/05-local-lemma
         meaning: the van der Waerden number W(2, k), the least n such that every 2-coloring of {1, ..., n} has a monochromatic k-term arithmetic progression, as W(k)
+      - scope: N8/10-pontryagin-duality
+        meaning: the characters chi with |chi - 1| < epsilon on a compact set K, as W(K, \varepsilon)
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4549,6 +4567,8 @@ symbols:
         meaning: the fixed value of the momentum of a cyclic coordinate; also the factor of a similarity
       - scope: C8/07-hamiltonian-mechanics
         meaning: the damping rate in p' = -dU/dq - c p
+      - scope: P4/06-chains-queues
+        meaning: 'the number of servers'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -4566,6 +4586,8 @@ symbols:
         meaning: the Euler angle between the third axis of the body and the vertical
       - scope: D5/04-bounds
         meaning: the number 1 - 1/q for an alphabet of q letters
+      - scope: P4/06-chains-queues
+        meaning: 'a bound on the rates'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -4575,6 +4597,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: C8/06-rigid-bodies
         meaning: the fixed plane on which the inertia ellipsoid rolls
+      - scope: P4/06-chains-queues
+        meaning: 'the jump matrix'
   # C3 Numerical Linear Algebra, Chapter 3
   - latex: 'W_{.}'
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
@@ -4629,6 +4653,8 @@ symbols:
         meaning: the tautological one-form on a cotangent bundle, the sum of p_i dq^i
       - scope: C9
         meaning: the security parameter, which every algorithm gets as the word 1^lambda
+      - scope: P4/06-chains-queues
+        meaning: 'the arrival rate'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5144,6 +5170,8 @@ symbols:
         meaning: the Fourier transform of f in L^1(R^n) or in L^2(R), as \hat f(\xi)
       - scope: N8/09-finite-abelian-groups
         meaning: the Fourier transform of a function f on a finite abelian group G, the mean of f(x) times the conjugate of chi(x), as \hat f(\chi)
+      - scope: N8/10-pontryagin-duality
+        meaning: the Fourier transform of f in L^1(G) for a locally compact abelian group G, the integral of f times the conjugate of the character chi, as \hat f(\chi)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -5361,6 +5389,9 @@ symbols:
     meaning: the treatment effect of group i
     concept: treatment-effect
     volume: P2
+    local:
+      - scope: P4/06-chains-queues
+        meaning: 'the outside rate of a station in a network'
   - latex: '\operatorname{SST}'
     meaning: the total sum of squares about the grand mean
     concept: between-group-sum-of-squares
@@ -5465,6 +5496,8 @@ symbols:
         meaning: the wave e^{i n theta} on the circle, as e_n
       - scope: N8/06-plancherel
         meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
+      - scope: N8/10-pontryagin-duality
+        meaning: the evaluation chi -> chi(x) at a point x of G, a character of the dual group, as e_x; on the circle also the wave e_n(theta) = e^{i n theta}
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -6845,6 +6878,9 @@ symbols:
     meaning: the translate x \mapsto f(x + h) of a function f, as \tau_h f
     concept: translation
     volume: N6
+    local:
+      - scope: N8/10-pontryagin-duality
+        meaning: the translate x -> f(x - h) of a function f on a group, as \tau_h f
   # G4 Manifolds, Chapter 6
   - latex: 'g_{\alpha\beta}'
     meaning: the transition function of two local trivializations of a vector bundle, with values in the invertible matrices
@@ -7008,6 +7044,8 @@ symbols:
         meaning: 'the Hamiltonian function in the new canonical coordinates, K(P) for a complete integral'
       - scope: P4/05-poisson-processes
         meaning: the kernel of the laws of the marks of a Poisson process
+      - scope: P4/06-chains-queues
+        meaning: 'the matrix I + Q/\theta'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -7132,6 +7170,8 @@ symbols:
         meaning: the Fourier transform of a function or of a tempered distribution T, the functional phi -> T(\hat phi)
       - scope: N8/09-finite-abelian-groups
         meaning: the dual group of a finite abelian group G, its characters under multiplication, as \hat G
+      - scope: N8/10-pontryagin-duality
+        meaning: the dual group of a locally compact abelian group G, as \hat G
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -7187,6 +7227,9 @@ symbols:
     meaning: the convex conjugate of a function f, f^*(y) = sup_x (<y, x> - f(x))
     concept: convex-conjugate
     volume: C4
+    local:
+      - scope: N8/10-pontryagin-duality
+        meaning: the function x -> the conjugate of f(-x) on an abelian group
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -7283,6 +7326,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: D4/12-thresholds
         meaning: the expectation threshold of an up-set F, the largest p at which F is p-small, as q(F)
+      - scope: P4/06-chains-queues
+        meaning: 'the rate of jumps from x to y, and the rate of leaving x, as q(x)'
   - latex: 'd^*'
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
@@ -7913,6 +7958,8 @@ symbols:
     local:
       - meaning: the number of renewals by the time t
         scope: P3/04-strong-law
+      - scope: P4/06-chains-queues
+        meaning: 'the Yule process'
   # P3 Probability Theory, Chapter 13
   - latex: '\mathbb{W}'
     meaning: the Wiener measure on the space of continuous paths
@@ -7951,6 +7998,8 @@ symbols:
         scope: P3/04-strong-law
       - meaning: the jump chain
         scope: P3/12-markov-processes
+      - scope: P4/06-chains-queues
+        meaning: 'the jump chain'
   - latex: '\varepsilon_n'
     meaning: independent random signs, each 1 or -1 with the probability \frac12
     volume: P3
@@ -8063,6 +8112,8 @@ symbols:
         meaning: the monodromy representation of a branched covering, from pi_1 of the base minus the branch points to S_n
       - scope: P4/05-poisson-processes
         meaning: the jump law of a compound Poisson process
+      - scope: P4/06-chains-queues
+        meaning: 'the load a/c of a server'
       - scope: P4/08-branching-processes
         meaning: the largest eigenvalue of the mean matrix
   - latex: 'k_i'
@@ -8953,6 +9004,9 @@ symbols:
   - latex: 'a'
     meaning: the probability of a step from dry to wet
     volume: P4
+    local:
+      - scope: P4/06-chains-queues
+        meaning: 'the offered load \lambda/\mu'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -9428,6 +9482,15 @@ symbols:
     meaning: the root system of rank 2 with twelve roots
     concept: root-system
     volume: A9
+  # P4 Stochastic Processes, Chapter 6, symbol tables
+  - latex: '\zeta'
+    meaning: the explosion time
+    concept: explosion-time
+    volume: P4
+  - latex: '\partial'
+    meaning: the point outside S where the minimal chain is after \zeta
+    concept: minimal-chain
+    volume: P4
   # P4 Stochastic Processes, Chapter 8
   - latex: 'p_k'
     meaning: the probability that an individual has k children

@@ -19,7 +19,7 @@ For $s = 0$ and $n \to \infty$ the right side tends to $\frac{m}{m - 1}$. So the
 
 Now let $u > 0$ and $s = e^{-u/m^n}$, so that $f_n(s) = \mathbb{E}[e^{-u W_n}]$. Then $m^n (1 - s) \to u$, and $W_n \to W$ gives
 $$ \mathbb{E}[e^{-uW}] = 1 - \frac{1}{1/a + 1/u} = q + (1 - q) \, \frac{a}{a + u} . $$
-The last fraction belongs to the exponential law with the mean $\frac1a$. These means determine the law, by the argument with polynomials for @prop:brp-yaglom. So $W = 0$ with probability $q$, and given survival $W$ is exponential with the mean $\frac{m}{m - 1}$. For $m = 2$, half of the lines die out, and a surviving line has a size of about $2^n$ times an exponential variable with the mean 2.
+The last fraction belongs to the exponential law with the mean $\frac1a$. These means determine the law, by the argument with polynomials for @prop:brp-yaglom. So $W = 0$ with probability $q$, and given survival $W$ is exponential with the mean $\frac{m}{m - 1}$. For $m = 2$, half of the lines die out, and a surviving line has a size of about $2^n$ times an exponential variable with the mean 2. The Yule process of Chapter 6 has a limit of the same kind in continuous time (@prop:ctq-yule).
 :::
 
 But for other laws the limit can be $0$ on survival. Then $m^n$ is the wrong measure of the size. The theorem of this section says exactly when. Its condition is a little stronger than a finite mean.
