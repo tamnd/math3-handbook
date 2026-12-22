@@ -3,9 +3,7 @@ title: Where a Dirichlet series converges
 ---
 
 ::: definition def:ands-dirichlet-series (Dirichlet series)
-Let $a_1, a_2, \dots$ be complex numbers. The Dirichlet series with these coefficients is the series
-$$ F(s) = \sum_{n = 1}^{\infty} \frac{a_n}{n^s} $$
-with the complex variable $s = \sigma + it$. It converges at $s$ if the partial sums $\sum_{n \le N} a_n n^{-s}$ have a limit.
+Let $a_1, a_2, \dots$ be complex numbers. The Dirichlet series with these coefficients is the series $F(s) = \sum_{n = 1}^{\infty} a_n n^{-s}$ with the complex variable $s = \sigma + it$. It converges at $s$ if the partial sums $\sum_{n \le N} a_n n^{-s}$ have a limit.
 :::
 
 A power series converges in a disc, and it converges absolutely at each point inside. For Dirichlet series both parts of this picture change. Look at the alternating series
@@ -52,7 +50,7 @@ At $s = 1$ the series $\sum \frac{1}{n \log n}$ diverges by the integral test. T
 
 ## The two abscissas
 
-Let $\sigma_c$ be the infimum of the numbers $\operatorname{Re} s$ of the points $s$ where the series converges. By @thm:ands-convergence it converges for $\sigma > \sigma_c$, and it diverges for $\sigma < \sigma_c$. The number $\sigma_c$ is the **abscissa of convergence** of the series. We put $\sigma_c = -\infty$ if it converges everywhere and $\sigma_c = \infty$ if it converges nowhere. On the line $\sigma = \sigma_c$ the series can converge at all points, at some points or at none.
+Let $\sigma_c$ be the infimum of the real parts of the points where the series converges. By @thm:ands-convergence it converges for $\sigma > \sigma_c$, and it diverges for $\sigma < \sigma_c$. The number $\sigma_c$ is the **abscissa of convergence** of the series. We put $\sigma_c = -\infty$ if it converges everywhere and $\sigma_c = \infty$ if it converges nowhere. On the line $\sigma = \sigma_c$ both can happen.
 
 Absolute convergence depends only on $\sigma$, and it is better for a larger $\sigma$. So there is also a number $\sigma_a$ such that the series converges absolutely for $\sigma > \sigma_a$ and does not for $\sigma < \sigma_a$. It is the **abscissa of absolute convergence**.
 
@@ -61,14 +59,12 @@ For every Dirichlet series $\sigma_c \le \sigma_a \le \sigma_c + 1$.
 :::
 
 ::: proof
-The first inequality is true because absolute convergence gives convergence. For the second let the series converge at $s_0$, and let $\sigma > \sigma_0 + 1$. The terms $a_n n^{-s_0}$ tend to 0, so there is a $C$ with $\lvert a_n \rvert n^{-\sigma_0} \le C$ for all $n$. Then $\lvert a_n n^{-s} \rvert \le C n^{-(\sigma - \sigma_0)}$, and $\sum n^{-(\sigma - \sigma_0)}$ converges. So $\sigma_a \le \sigma_0 + 1$ for each such $\sigma_0$.
+Absolute convergence gives convergence, so $\sigma_c \le \sigma_a$. For the second inequality let the series converge at $s_0$, and let $\sigma > \sigma_0 + 1$. The terms $a_n n^{-s_0}$ tend to 0, so $\lvert a_n \rvert \le C n^{\sigma_0}$ for a constant $C$. Then $\lvert a_n n^{-s} \rvert \le C n^{-(\sigma - \sigma_0)}$, and $\sum n^{-(\sigma - \sigma_0)}$ converges.
 :::
 
 The alternating series has $\sigma_c = 0$ and $\sigma_a = 1$, so the distance 1 occurs. For coefficients $\ge 0$ the two numbers are equal. In @exr:ands-gap you build a series for each distance between 0 and 1.
 
 ## The function as an integral
-
-If you know the sums $A(x)$, you know $F(s)$.
 
 ::: proposition prop:ands-integral-formula (Integral formula)
 Let $A(x) = \sum_{n \le x} a_n$, and let $\sigma_c$ be the abscissa of convergence of $F(s) = \sum a_n n^{-s}$. For each $\theta > \max(0, \sigma_c)$ we have $A(x) = O(x^\theta)$ for $x \ge 1$. The constant depends on $\theta$ and the sequence. For $\sigma > \max(0, \sigma_c)$
@@ -84,10 +80,10 @@ $$ \sum_{n \le x} \frac{a_n}{n^s} = \frac{A(x)}{x^s} + s \int_1^x \frac{A(u)}{u^
 The first term is at most $2C x^{\theta - \sigma}$ and tends to 0. The integrand is at most $2C u^{\theta - \sigma - 1}$, so the integral converges absolutely.
 :::
 
-For $a_n = 1$ the formula says $\zeta(s) = s \int_1^\infty \lfloor x \rfloor x^{-s - 1}\, dx$ for $\sigma > 1$. For the alternating series $A(x)$ is only 1 or 0, and the integral converges absolutely for $\sigma > 0$, although the series does not for $\sigma \le 1$.
+For the alternating series $A(x)$ is only 1 or 0, and the integral converges absolutely for $\sigma > 0$, although the series does not for $\sigma \le 1$.
 
 ::: pitfall pit:ands-zero
-The condition $\sigma > 0$ is necessary. Let $a_1 = 1$ and $a_n = 0$ for $n \ge 2$. Then $F(s) = 1$ for all $s$ and $\sigma_c = -\infty$. But $A(x) = 1$ for $x \ge 1$, and $\int_1^\infty x^{-s - 1}\, dx$ diverges for $\sigma \le 0$.
+The condition $\sigma > 0$ is necessary. Let $a_1 = 1$ and $a_n = 0$ for $n \ge 2$. Then $F(s) = 1$ for all $s$. But $A(x) = 1$ for $x \ge 1$, and $\int_1^\infty x^{-s - 1}\, dx$ diverges for $\sigma \le 0$.
 :::
 
 What changes when the series converges at $0$? Then $A(x)$ has the limit $F(0)$, and in general this limit is not 0. We take the tail $R(x) = F(0) - A(x) = \sum_{n > x} a_n$ in place of $A(x)$. For every $\sigma > \sigma_c$, also for a negative one, we get

@@ -78,12 +78,10 @@ $$ \sum_{p > y} \Big( \log \Big( 1 - \frac1p \Big) + \frac1p \Big) = -\sum_{p > 
 and all terms of this double sum have one sign. So the sums are equal, and @eq:ands-mertens-constant gives the claim.
 :::
 
-Here $\zeta(n) - 1 \le 2^{-n} + \int_2^\infty t^{-n}\, dt = 2^{-n} \big( 1 + \frac{2}{n - 1} \big)$. With $y = 1$ the first terms are
-$$ 0.577216 - 0.248850 - 0.061345 - 0.007252 + 0.002866 - 0.001188 = 0.261446 , $$
-for $k = 2, 3, 5, 6, 7$. The error is about $5 \cdot 10^{-5}$. The terms fall like $2^{-k}$. With the primes 2, 3, 5 and 7 taken out they fall like $11^{-k}$.
+Here $\zeta(n) - 1 \le 2^{-n} + \int_2^\infty t^{-n}\, dt = 2^{-n} \big( 1 + \frac{2}{n - 1} \big)$. With $y = 1$ the terms up to $k = 7$ give $0.5772 - 0.2489 - 0.0613 - 0.0073 + 0.0029 - 0.0012 = 0.2614$. The error is about $5 \cdot 10^{-5}$. The terms fall like $2^{-k}$. With the primes 2, 3, 5 and 7 taken out they fall like $11^{-k}$.
 
 ::: algorithm alg:ands-mertens-constant (The constant of Mertens)
-**Input:** a bound $y$ for the primes, a last index $K$ and a number of terms $n$.
+**Input:** a bound $y$ for the primes, a last index $K$ and a length $n$ for the sums.
 
 1. set $b = \sum_{m \le n} \frac1m - \log(n + \frac12)$, a value for $\gamma$
 2. for each prime $p \le y$ add $\log(1 - \frac1p) + \frac1p$ to $b$

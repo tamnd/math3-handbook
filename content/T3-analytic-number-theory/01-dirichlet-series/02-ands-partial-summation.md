@@ -16,26 +16,23 @@ $$ \sum_{m \le n \le x} a_n f(n) = A(x) f(x) - \int_m^x A(t) f'(t)\, dt . $$ {#e
 :::
 
 ::: proof
-For $m \le n \le x$ we have $f(n) = f(x) - \int_n^x f'(t)\, dt$. Multiply by $a_n$ and add:
-$$ \sum_{m \le n \le x} a_n f(n) = A(x) f(x) - \sum_{m \le n \le x} \int_n^x a_n f'(t)\, dt . $$
-The term $n$ contributes $a_n f'(t)$ to the integrand exactly for the points $t \ge n$. So the finite sum of the integrals is one integral over $[m, x]$ with the integrand $f'(t) \sum_{m \le n \le t} a_n = A(t) f'(t)$.
+For $m \le n \le x$ we have $f(n) = f(x) - \int_n^x f'(t)\, dt$. Multiply by $a_n$ and add over $n$. The terms with $f(x)$ give $A(x) f(x)$. In the integrals the term $n$ contributes $a_n f'(t)$ to the integrand exactly for the points $t \ge n$. So their sum is one integral over $[m, x]$ with the integrand $f'(t) \sum_{m \le n \le t} a_n = A(t) f'(t)$.
 :::
 
-This is **partial summation**. For real numbers, $m = 1$ and an integer $x$ it is @prop:bv-abel-summation. Here $x$ is real, and $a_n$ and $f$ may be complex, as we need for $f(t) = t^{-s}$.
+This is **partial summation**. You know it from @prop:bv-abel-summation for real numbers. We need complex $a_n$ and $f$, as in $f(t) = t^{-s}$.
 
 ## Estimates and their signs
 
 Let $g(x) > 0$. We write $f(x) = O(g(x))$ for $x \ge x_0$ if there is a constant $C$ with $\lvert f(x) \rvert \le C g(x)$ for all $x \ge x_0$. An equation such as $H(x) = \log x + \gamma + O(\frac1x)$ says that the difference of $H(x)$ and $\log x + \gamma$ is $O(\frac1x)$. We write $f(x) = o(g(x))$ if $f(x)/g(x) \to 0$, and $f(x) \sim g(x)$ if $f(x)/g(x) \to 1$, for $x \to \infty$. If the constant depends on a letter, the letter is an index. For example, $\log x = O_\varepsilon(x^\varepsilon)$ for $x \ge 1$ and each $\varepsilon > 0$, with the constant $\frac{1}{e\varepsilon}$.
 
-Four rules are enough for this chapter. Each one follows from the definition.
+Three rules are used again and again. Each one follows from the definition.
 
-- $O(g) + O(h) = O(g + h)$ and $O(g) \cdot O(h) = O(gh)$.
 - If $f(t) = O(g(t))$ for $t \ge x_0$, then $\int_{x_0}^x f(t)\, dt = O\big( \int_{x_0}^x g(t)\, dt \big)$. The same holds for a sum.
 - If $\int_{x_0}^\infty g(t)\, dt$ converges, then $\int_{x_0}^x f(t)\, dt = c + O\big( \int_x^\infty g(t)\, dt \big)$ with the constant $c = \int_{x_0}^\infty f(t)\, dt$. This is how a constant such as $\gamma$ appears.
 - If $f(x) = O(g(x))$ and $g$ is bounded, then $e^{f(x)} = 1 + O(g(x))$.
 
 ::: pitfall pit:ands-exponential
-You cannot take the exponential of an error that does not tend to 0. From $\log F(x) = G(x) + O(1)$ you get only that $F(x)/e^{G(x)}$ lies between two positive constants. And $f \sim g$ does not give $e^f \sim e^g$: take $f(x) = x + \log x$ and $g(x) = x$. In the same way, you cannot differentiate an estimate.
+You cannot take the exponential of an error that does not tend to 0. From $\log F(x) = G(x) + O(1)$ you get only that $F(x)/e^{G(x)}$ lies between two positive constants. You also cannot differentiate an estimate.
 :::
 
 ## Two sums that come back
@@ -68,11 +65,10 @@ $$ \sum_{n \le x} \log n = (x - \{x\}) \log x - \int_1^x \frac{t - \{t\}}{t}\, d
 The last three terms lie between $1 - \log x$ and $1 + \log x$.
 :::
 
-
 ::: example ex:ands-theta-pi (From π to θ)
-Let $a_n = 1$ when $n$ is a prime and $a_n = 0$ otherwise. Then $A(t) = \pi(t)$. With $f(t) = \log t$ and $m = 2$ we get
-$$ \theta(x) = \sum_{p \le x} \log p = \pi(x) \log x - \int_2^x \frac{\pi(t)}{t}\, dt . $$ {#eq:ands-theta-pi}
-By @thm:cheb-bounds $\pi(t) \le \frac{4t}{\log t}$ for $t \ge 2$. (T1 has this for integers. The function $\frac{t}{\log t}$ increases from $t = e$ on, and for $2 \le t < 3$ we have $\pi(t) = 1$.) So the integral is at most $\int_2^x \frac{4\, dt}{\log t}$. Cut it at $\sqrt x$. The first part is at most $\frac{4 \sqrt x}{\log 2}$, and the second at most $\frac{4x}{\log \sqrt x}$. So $\theta(x) = \pi(x) \log x + O\big( \frac{x}{\log x} \big)$ for $x \ge 2$. For $x = 10^6$ the two terms are $\pi(x) \log x = 1\,084\,490$ and $\theta(x) = 998\,484$, and without the integral the error is almost 9 percent.
+Let $a_n = 1$ when $n$ is a prime and $a_n = 0$ otherwise. Then $A(t) = \pi(t)$. With $f(t) = \log t$ and $m = 2$ we get $\theta(x) = \sum_{p \le x} \log p = \pi(x) \log x - \int_2^x \frac{\pi(t)}{t}\, dt$.
+
+By @thm:cheb-bounds $\pi(t) \le \frac{4t}{\log t}$ for $t \ge 2$. (T1 has this for integers, and it follows for real $t$.) So the integral is at most $\int_2^x \frac{4\, dt}{\log t}$. Cut it at $\sqrt x$. The first part is at most $\frac{4 \sqrt x}{\log 2}$, and the second at most $\frac{4x}{\log \sqrt x}$. So $\theta(x) = \pi(x) \log x + O\big( \frac{x}{\log x} \big)$ for $x \ge 2$. For $x = 10^6$ the two terms are $\pi(x) \log x = 1\,084\,490$ and $\theta(x) = 998\,484$, and without the integral the error is almost 9 percent.
 :::
 
 ::: check chk:ands-partial-summation

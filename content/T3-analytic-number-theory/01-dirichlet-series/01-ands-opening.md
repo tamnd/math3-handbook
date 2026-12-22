@@ -2,9 +2,7 @@
 title: From a sequence to a function
 ---
 
-Start with ten values. The numbers $\tau(1), \dots, \tau(10)$ are
-$$ 1,\ 2,\ 2,\ 3,\ 2,\ 4,\ 2,\ 4,\ 3,\ 4 , $$
-and their sum is 27, so the average is $2.7$. We write $D(x) = \sum_{n \le x} \tau(n)$ and compare $D(x)/x$ with $\log x$.
+Start with ten values. The numbers $\tau(1), \dots, \tau(10)$ are 1, 2, 2, 3, 2, 4, 2, 4, 3, 4, and their sum is 27, so the average is $2.7$. We write $D(x) = \sum_{n \le x} \tau(n)$ and compare $D(x)/x$ with $\log x$.
 
 | $x$ | $D(x)$ | $D(x)/x$ | $\log x$ | difference |
 | --- | --- | --- | --- | --- |

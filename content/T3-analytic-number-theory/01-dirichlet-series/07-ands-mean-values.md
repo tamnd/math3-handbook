@@ -21,7 +21,7 @@ The lattice points with $ab \le 30$. The first sum of the lemma, here with $y = 
 
 ## The mean value of a function
 
-If $\frac1x \sum_{n \le x} f(n)$ has a limit for $x \to \infty$, the limit is the **mean value of an arithmetic function** $f$. What is the mean value of $\mu(n)^2$, that is, which part of the integers is squarefree? One quarter of the integers is divisible by 4, one ninth by 9, and so on. If these conditions were independent, the answer would be $\prod_p (1 - \frac{1}{p^2}) = \frac{1}{\zeta(2)} = 0.6079$. The next theorem proves it.
+If $\frac1x \sum_{n \le x} f(n)$ has a limit for $x \to \infty$, the limit is the **mean value of an arithmetic function** $f$. For $\mu(n)^2$ it is the part of the integers that is squarefree. One quarter of the integers is divisible by 4, one ninth by 9, and so on. If these conditions were independent, the answer would be $\prod_p (1 - \frac{1}{p^2}) = \frac{1}{\zeta(2)} = 0.6079$. The next theorem proves it.
 
 ::: theorem thm:ands-mean-value (Mean value of a convolution)
 Let $f = \mathbf{1} * g$ with $\sum_{n = 1}^\infty \frac{\lvert g(n) \rvert}{n} < \infty$. Then $f$ has the mean value $\sum_{n = 1}^\infty \frac{g(n)}{n}$.
@@ -36,8 +36,7 @@ Divide by $x$. The first term tends to $\sum \frac{g(d)}{d}$. For the error term
 In terms of functions, $\sum f(n) n^{-s} = \zeta(s)\, G(s)$, where $G$ is the series of $g$, and the mean value is $G(1)$. For $f(n) = \mu(n)^2$ the table of @sec:ands-euler-product gives $G(s) = \frac{1}{\zeta(2s)}$.
 
 ::: corollary cor:ands-squarefree (Squarefree numbers)
-For $x \ge 1$
-$$ \sum_{n \le x} \mu(n)^2 = \frac{6}{\pi^2}\, x + O(\sqrt x) . $$
+For $x \ge 1$ we have $\sum_{n \le x} \mu(n)^2 = \frac{6}{\pi^2}\, x + O(\sqrt x)$.
 :::
 
 ::: proof
@@ -64,9 +63,7 @@ $$ D(x) = \sum_{n \le x} \tau(n) = x \log x + (2\gamma - 1)\, x + O(\sqrt x) . $
 :::
 
 ::: proof
-Take $f = g = \mathbf{1}$ and $y = z = \sqrt x$ in @lem:ands-hyperbola. Then $F(u) = G(u) = \lfloor u \rfloor$, and
-$$ D(x) = 2 \sum_{a \le \sqrt x} \Big\lfloor \frac xa \Big\rfloor - \lfloor \sqrt x \rfloor^2 . $$
-In the first sum we drop the integer parts and make an error of at most 1 for each $a$. In the second term $\lfloor \sqrt x \rfloor = \sqrt x + O(1)$, so its square is $x + O(\sqrt x)$. With @eq:ands-harmonic at the point $\sqrt x$
+Take $f = g = \mathbf{1}$ and $y = z = \sqrt x$ in @lem:ands-hyperbola. Then $F(u) = G(u) = \lfloor u \rfloor$, and $D(x) = 2 \sum_{a \le \sqrt x} \lfloor \frac xa \rfloor - \lfloor \sqrt x \rfloor^2$. Without the integer parts the first sum changes by at most 1 for each $a$. The square of $\lfloor \sqrt x \rfloor = \sqrt x + O(1)$ is $x + O(\sqrt x)$. With @eq:ands-harmonic at the point $\sqrt x$
 $$ D(x) = 2x \Big( \log \sqrt x + \gamma + O\Big( \frac{1}{\sqrt x} \Big) \Big) - x + O(\sqrt x) = x \log x + (2\gamma - 1)\, x + O(\sqrt x) . $$
 :::
 
@@ -82,16 +79,10 @@ The last column gets smaller, so the exponent $\frac12$ is probably too large. W
 
 How many pairs of integers $(a, b)$ have $a^2 + b^2 \le x$? The number is $\sum_{0 \le n \le x} r_2(n)$, where $r_2(n)$ is the number of pairs with $a^2 + b^2 = n$. The sum starts at $n = 0$ here, and $r_2(0) = 1$ counts the origin.
 
-| $x$ | pairs | $\pi x$ | error |
-| --- | --- | --- | --- |
-| $10^2$ | 317 | 314.16 | 2.84 |
-| $10^4$ | 31 417 | 31 415.93 | 1.07 |
-| $10^6$ | 3 141 549 | 3 141 592.65 | $-43.65$ |
+For $x = 10^4$ there are 31 417 pairs, and $\pi x = 31\,415.93$. For $x = 10^6$ there are 3 141 549 pairs, and $\pi x$ is larger by $43.65$.
 
 ::: proposition prop:ands-circle (Lattice points in a disc)
-For $x \ge 1$
-$$ \sum_{0 \le n \le x} r_2(n) = \pi x + O(\sqrt x) . $$
-The estimate is also true for the sum from $n = 1$.
+For $x \ge 1$ we have $\sum_{0 \le n \le x} r_2(n) = \pi x + O(\sqrt x)$. The estimate is also true for the sum from $n = 1$.
 :::
 
 The idea is in @fig:ands-circle. Put a square of side 1 around each lattice point of the disc. The total area of the squares is the number that we want. Their union is almost the disc of radius $\sqrt x$. @exr:ands-circle asks you to complete the proof.

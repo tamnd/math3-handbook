@@ -29,9 +29,7 @@ Let $f_1(n) = \lvert f(n) \rvert n^{-\sigma}$ and $g_1(n) = \lvert g(n) \rvert n
 $$ \sum_{n \le N} \frac{\lvert (f * g)(n) \rvert}{n^\sigma} \le \sum_{ab \le N} f_1(a)\, g_1(b) \le \sum_{a = 1}^\infty f_1(a) \sum_{b = 1}^\infty g_1(b) , $$
 so the series of $f * g$ converges absolutely. For its value compare the partial sums:
 $$ \sum_{a \le N} \frac{f(a)}{a^s} \sum_{b \le N} \frac{g(b)}{b^s} - \sum_{n \le N} \frac{(f * g)(n)}{n^s} = \sum_{\substack{a, b \le N \\ ab > N}} \frac{f(a) g(b)}{(ab)^s} . $$
-In each term on the right $a > \sqrt N$ or $b > \sqrt N$. So the absolute value of the right side is at most
-$$ \sum_{a > \sqrt N} f_1(a) \sum_{b} g_1(b) + \sum_{a} f_1(a) \sum_{b > \sqrt N} g_1(b) , $$
-and this tends to 0 for $N \to \infty$.
+In each term on the right $a > \sqrt N$ or $b > \sqrt N$. So the absolute value of the right side is at most $\sum_{a > \sqrt N} f_1(a) \sum_b g_1(b) + \sum_a f_1(a) \sum_{b > \sqrt N} g_1(b)$, and this tends to 0 for $N \to \infty$.
 :::
 
 The theorem is about absolute convergence. When $F$ and $G$ converge only conditionally at $s$, the proof fails at its first line. But the equation $F(s) G(s) = \sum (f * g)(n) n^{-s}$ is still true at each $s$ to the right of the abscissas $\sigma_c$ of all three series. The three functions are holomorphic there, and the equation holds for large $\sigma$.

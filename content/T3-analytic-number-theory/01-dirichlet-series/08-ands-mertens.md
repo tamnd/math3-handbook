@@ -35,9 +35,7 @@ The two sums in @eq:ands-mertens-first differ by the prime powers $p^k$ with $k 
 $$ \sum_{p \le x} \frac1p = \frac{L(x)}{\log x} + \int_2^x \frac{L(t)}{t \log^2 t}\, dt = 1 + \frac{r(x)}{\log x} + \int_2^x \frac{dt}{t \log t} + \int_2^x \frac{r(t)}{t \log^2 t}\, dt . $$ {#eq:ands-mertens-parts}
 The first integral is $\log \log x - \log \log 2$. The second converges for $x \to \infty$, since $\int \frac{dt}{t \log^2 t} = -\frac{1}{\log t}$, and the part after $x$ is at most $\frac{C}{\log x}$. This proves @eq:ands-mertens-second with $B = 1 - \log \log 2 + \int_2^\infty \frac{r(t)}{t \log^2 t}\, dt$.
 
-**The product.** Let $c = \sum_p \big( -\log(1 - \frac1p) - \frac1p \big)$. The term of $p$ is $\sum_{k \ge 2} \frac{1}{k p^k}$, which lies between 0 and $\frac{1}{p^2}$. So the series converges, and the part with $p > x$ is $O(\frac1x)$. Then
-$$ \sum_{p \le x} \log \Big( 1 - \frac1p \Big) = -\sum_{p \le x} \frac1p - c + O\Big( \frac1x \Big) = -\log \log x - B - c + O\Big( \frac{1}{\log x} \Big) . $$
-@lem:ands-mertens-constant says that $B + c = \gamma$. The exponential function gives @eq:ands-mertens-third.
+**The product.** Let $c = \sum_p \big( -\log(1 - \frac1p) - \frac1p \big)$. The term of $p$ is $\sum_{k \ge 2} \frac{1}{k p^k}$, which lies between 0 and $\frac{1}{p^2}$. So the series converges, and the part with $p > x$ is $O(\frac1x)$. Then $\sum_{p \le x} \log(1 - \frac1p) = -\sum_{p \le x} \frac1p - c + O(\frac1x) = -\log \log x - B - c + O(\frac{1}{\log x})$. By @lem:ands-mertens-constant we have $B + c = \gamma$. The exponential function gives @eq:ands-mertens-third.
 :::
 
 ::: lemma lem:ands-mertens-constant (The constant)
@@ -53,12 +51,9 @@ The boundary term $P(x) x^{-\delta}$ tends to 0 because $P(x) \le H(x)$. In the 
 $$ -\log(1 - e^{-\delta}) = \sum_{n = 1}^\infty \frac{e^{-\delta n}}{n} = \delta \int_0^\infty H(u)\, e^{-\delta u}\, du , $$ {#eq:ands-mean-h}
 with $H(u) = 0$ for $u < 1$. Let $\rho(u) = P(e^u) - H(u) - (B - \gamma)$. For $u \ge 1$ we have $e^u \ge 2$, so @eq:ands-mertens-second and @eq:ands-harmonic give $\lvert \rho(u) \rvert \le \frac Cu$. For $0 \le u \le 1$ the function $\rho$ is bounded, and we may take the same $C$ as its bound. Now $\delta \int_0^\infty e^{-\delta u}\, du = 1$, so the difference of the two integrals is
 $$ \sum_p \frac{1}{p^{1 + \delta}} + \log(1 - e^{-\delta}) = B - \gamma + \delta \int_0^\infty \rho(u)\, e^{-\delta u}\, du . $$ {#eq:ands-compare-means}
-We cut the last integral at $1$ and at $\frac1\delta$. The last term is at most
-$$ C\delta \Big( 1 + \int_1^{1/\delta} \frac{du}{u} + \delta \int_{1/\delta}^\infty e^{-\delta u}\, du \Big) \le C \delta \Big( 2 + \log \frac1\delta \Big) $$
-in absolute value, and this tends to 0 for $\delta \to 0$.
+We cut the last integral at $1$ and at $\frac1\delta$. The last term is at most $C\delta \big( 1 + \int_1^{1/\delta} \frac{du}{u} + \delta \int_{1/\delta}^\infty e^{-\delta u}\, du \big) \le C \delta ( 2 + \log \frac1\delta )$ in absolute value, and this tends to 0 for $\delta \to 0$.
 
-By @eq:ands-log-zeta the sum on the left side is $\log \zeta(1 + \delta) - \sum_p \sum_{k \ge 2} \frac{1}{k p^{k(1 + \delta)}}$. The term of $p$ in the double sum is between 0 and $\frac{1}{p^2}$ for all $\delta \ge 0$. By the test of Weierstrass (@prop:nsp-m-test) the sum is continuous in $\delta$, and it tends to $c$, its value at $\delta = 0$. Finally $\delta\, \zeta(1 + \delta) \to 1$ and $\frac{1 - e^{-\delta}}{\delta} \to 1$, so the logarithms of these two numbers tend to 0. Their sum is $\log \zeta(1 + \delta) + \log(1 - e^{-\delta})$.
-So the left side of @eq:ands-compare-means tends to $-c$, and the right side to $B - \gamma$. This is $B = \gamma - c$.
+By @eq:ands-log-zeta the sum on the left side is $\log \zeta(1 + \delta) - \sum_p \sum_{k \ge 2} \frac{1}{k p^{k(1 + \delta)}}$. The term of $p$ in the double sum is between 0 and $\frac{1}{p^2}$ for all $\delta \ge 0$. By the test of Weierstrass (@prop:nsp-m-test) the sum is continuous in $\delta$, and it tends to $c$, its value at $\delta = 0$. Finally $\delta\, \zeta(1 + \delta) \to 1$ and $\frac{1 - e^{-\delta}}{\delta} \to 1$, so the logarithms of these two numbers tend to 0. Their sum is $\log \zeta(1 + \delta) + \log(1 - e^{-\delta})$. So the left side of @eq:ands-compare-means tends to $-c$, and the right side to $B - \gamma$. This is $B = \gamma - c$.
 :::
 
 @fig:ands-mertens shows how fast the sum of $\frac1p$ comes to its limit.
@@ -84,9 +79,7 @@ $$ \liminf_{n \to \infty} \frac{\varphi(n) \log \log n}{n} = e^{-\gamma} = 0.561
 :::
 
 ::: proof
-Let $n$ be large. At most $\frac{\log n}{\log \log n}$ primes $p > \log n$ divide $n$, since their product is at most $n$. For them
-$$ \prod_{p \mid n,\ p > \log n} \Big( 1 - \frac1p \Big) \ge \Big( 1 - \frac{1}{\log n} \Big)^{\log n/\log \log n} \to 1 . $$
-The primes $p \le \log n$ that divide $n$ are some of all primes up to $\log n$. So by @eq:ands-mertens-third
+Let $n$ be large. At most $\frac{\log n}{\log \log n}$ primes $p > \log n$ divide $n$, since their product is at most $n$. The product of $1 - \frac1p$ over them is at least $(1 - \frac{1}{\log n})^{\log n/\log \log n}$, and this tends to 1. The primes $p \le \log n$ that divide $n$ are some of all primes up to $\log n$. So by @eq:ands-mertens-third
 $$ \frac{\varphi(n)}{n} \ge (1 + o(1)) \prod_{p \le \log n} \Big( 1 - \frac1p \Big) = (1 + o(1))\, \frac{e^{-\gamma}}{\log \log n} . $$
 This shows that the lower limit is at least $e^{-\gamma}$.
 
