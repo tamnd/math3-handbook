@@ -1,7 +1,7 @@
 ---
 title: Không gian con trên một trường hữu hạn
 source: content/D2-combinatorics/04-q-analogues/04-qan-subspaces.md
-source_hash: "84cf3ec5"
+source_hash: "c8ea50cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Với $n = 2$ định lý cho $(p^2 - 1)(p^2 - p)$ ma trận khả nghịch, t�
 
 ## Đếm các không gian con
 
-::: theorem thm:qan-subspace-count (Không gian con trên $\mathbb{F}_p$)
+::: theorem thm:qan-subspace-count (Không gian con trên $\mathbb{F}_p$) {lean="none: needs the count of subspaces by ordered bases with `GL_k`, long"}
 Với $0 \le k \le n$, số không gian con số chiều $k$ của $\mathbb{F}_p^n$ là $\binom{n}{k}_p$, giá trị của hệ số nhị thức Gauss tại $q = p$.
 :::
 
@@ -65,7 +65,7 @@ $$ \{\text{không gian con số chiều } k \text{ của } \mathbb{F}_p^n\} \lon
 
 Bây giờ phân loại các ma trận này theo các cột trụ $c_1 < c_2 < \dots < c_k$. Dạng bậc thang rút gọn cố định phần lớn các phần tử. Hàng $i$ có số 1 ở cột $c_i$, các số không ở bên trái nó, và các số không ở các cột trụ khác. Các phần tử còn lại của hàng $i$ nằm bên phải $c_i$, trong các cột không chứa phần tử trụ. Các phần tử này là tự do: mỗi cách chọn chúng cho một ma trận ở dạng bậc thang rút gọn với cùng các phần tử trụ.
 
-::: proposition prop:qan-rref-cells (Các phần tử tự do tạo thành một phân hoạch)
+::: proposition prop:qan-rref-cells (Các phần tử tự do tạo thành một phân hoạch) {lean="none: needs reduced echelon forms, not in Mathlib"}
 Cho $1 \le c_1 < \dots < c_k \le n$, và gọi $\lambda_i$ là số phần tử tự do ở hàng $i$ của một ma trận $k \times n$ ở dạng bậc thang rút gọn với các cột trụ $c_1, \dots, c_k$. Khi đó
 $$ \lambda_i = (n - k) - (c_i - i) , $$ {#eq:qan-free-row}
 và $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_k \ge 0$ là một phân hoạch nằm vừa hộp $k \times (n - k)$. Ánh xạ từ các tập cột trụ đến các phân hoạch này là một song ánh.

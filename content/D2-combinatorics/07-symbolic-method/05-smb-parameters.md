@@ -36,7 +36,7 @@ With $x$ for the vertices and $u$ for the leaves, a plane tree is a leaf or a ro
 $$ P(x, u) = xu + x \frac{P(x, u)}{1 - P(x, u)} , $$ {#eq:smb-narayana-bgf}
 and @exr:smb-narayana-bgf computes the first rows from this equation. The cycle lemma of Chapter 1 gives a closed form.
 
-::: proposition prop:smb-narayana (The Narayana formula)
+::: proposition prop:smb-narayana (The Narayana formula) {lean="none: needs a bijection or Lagrange inversion"}
 For $n \ge 1$ and $1 \le k \le n$,
 $$ N(n, k) = \frac{1}{n} \binom{n}{k} \binom{n}{k-1} . $$ {#eq:smb-narayana}
 :::

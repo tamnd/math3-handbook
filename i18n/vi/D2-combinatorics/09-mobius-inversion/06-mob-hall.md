@@ -1,7 +1,7 @@
 ---
 title: Định lý Hall và vòng cổ
 source: content/D2-combinatorics/09-mobius-inversion/06-mob-hall.md
-source_hash: "bab96f17"
+source_hash: "32850f5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hệ thức truy hồi tính $\mu(s, t)$ từ các giá trị nằm dưới $t$.
 
 ## Xích và hàm Möbius
 
-::: theorem thm:mob-hall (Định lý Hall)
+::: theorem thm:mob-hall (Định lý Hall) {lean="none: needs chains in the incidence algebra, long"}
 Cho $s < t$ trong một tập sắp thứ tự hữu hạn địa phương, và gọi $c_i$ là số các xích $s = u_0 < u_1 < \dots < u_i = t$ có độ dài $i$. Khi đó
 $$ \mu(s, t) = -c_1 + c_2 - c_3 + \dots = \sum_{i \ge 1} (-1)^i c_i . $$ {#eq:mob-hall}
 :::
@@ -46,7 +46,7 @@ Các từ $0001$, $0011$ và $0111$ là các từ Lyndon. Từ $0101 = (01)^2$ k
 6 vòng cổ nhị phân độ dài 4, mỗi vòng cổ vẽ thành bốn hạt trên một đường tròn với các phép quay của nó liệt kê bên dưới. 3 vòng cổ nguyên thủy được tô màu, với các từ Lyndon $0001$, $0011$ và $0111$ của chúng ở trên cùng. Các vòng cổ $0000$, $1111$ và $0101$ là lũy thừa của các từ ngắn hơn, và chúng có ít hơn 4 phép quay.
 :::
 
-::: lemma lem:mob-primitive (Căn nguyên thủy)
+::: lemma lem:mob-primitive (Căn nguyên thủy) {lean="none: primitive roots of words, long"}
 Mỗi từ $w$ độ dài $n \ge 1$ bằng $u^{n/d}$ với đúng một từ nguyên thủy $u$, có độ dài $d$ chia hết $n$. Một từ nguyên thủy độ dài $n$ có $n$ phép quay khác nhau, và tất cả chúng đều nguyên thủy.
 :::
 
@@ -56,7 +56,7 @@ Gọi $\rho$ là phép quay một từ đi một vị trí. Chứng minh của @
 Một từ $w$ có đúng $d$ phép quay khác nhau, nên một từ nguyên thủy có $n$ phép quay. Một phép quay của $u^m$ là $(u')^m$, với $u'$ là một phép quay của $u$, nên các phép quay của một từ nguyên thủy đều nguyên thủy.
 :::
 
-::: theorem thm:mob-lyndon-count (Đếm các từ Lyndon)
+::: theorem thm:mob-lyndon-count (Đếm các từ Lyndon) {lean="none: rests on lem:mob-primitive and Lyndon factorization"}
 Số các từ Lyndon độ dài $n$ trên $k$ chữ cái là
 $$ M_k(n) = \frac{1}{n} \sum_{d \mid n} \mu(d) \, k^{n/d} . $$ {#eq:mob-lyndon}
 Đó cũng là số các vòng cổ nguyên thủy độ dài $n$ trên $k$ chữ cái.
@@ -110,7 +110,7 @@ for i < n {
 
 Cùng số đếm đó xuất hiện trong đại số. Một đa thức trên $\mathbb{F}_p$ là monic nếu hệ số cao nhất của nó bằng 1, và bất khả quy nếu nó có bậc ít nhất 1 và không phải là tích của hai đa thức bậc nhỏ hơn. Ta lấy từ đại số sự kiện rằng mỗi đa thức monic là tích của các đa thức monic bất khả quy theo đúng một cách, không kể thứ tự các nhân tử.
 
-::: corollary cor:mob-irreducible-count (Đa thức bất khả quy)
+::: corollary cor:mob-irreducible-count (Đa thức bất khả quy) {lean="none: the count of irreducible polynomials over `F_p` is not in Mathlib; long"}
 Gọi $I_n$ là số các đa thức monic bất khả quy bậc $n$ trên $\mathbb{F}_p$. Khi đó
 $$ p^n = \sum_{d \mid n} d \, I_d \quad \text{và} \quad I_n = \frac{1}{n} \sum_{d \mid n} \mu(d) \, p^{n/d} = M_p(n) . $$
 Đặc biệt $I_n \ge 1$ với mọi $n \ge 1$.

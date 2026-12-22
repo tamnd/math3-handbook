@@ -1,7 +1,7 @@
 ---
 title: Nghịch thế và mã Lehmer
 source: content/D2-combinatorics/03-permutation-statistics/02-pst-inversions.md
-source_hash: "8cb985af"
+source_hash: "bb26a9df"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Vậy $c_i$ đếm các nghịch thế có đầu trái tại vị trí $i$, và
 $$ \operatorname{inv}(w) = c_1 + c_2 + \dots + c_n . $$ {#eq:pst-inv-code}
 Có $n - i$ vị trí sau $i$, nên $0 \le c_i \le n - i$. Với $w = 35142$ mã là $(2, 3, 0, 1, 0)$: sau số 3 là các phần tử nhỏ hơn 1 và 2, sau số 5 là 1, 4 và 2, và cứ thế.
 
-::: proposition prop:pst-lehmer-bijection (Mã Lehmer là một song ánh)
+::: proposition prop:pst-lehmer-bijection (Mã Lehmer là một song ánh) {lean="none: no Lehmer code in Mathlib; injectivity is a long proof"}
 Ánh xạ $w \mapsto L(w)$ là một song ánh từ $S_n$ đến tập các dãy số nguyên $(c_1, \dots, c_n)$ với $0 \le c_i \le n - i$.
 :::
 
@@ -97,7 +97,7 @@ tức là viết thứ hạng trong [hệ đếm giai thừa]{.idx}. Phép thử
 
 ## Đa thức sinh
 
-::: theorem thm:pst-inversion-gf (Đa thức nghịch thế)
+::: theorem thm:pst-inversion-gf (Đa thức nghịch thế) {lean="none: needs the insertion bijection on `Perm (Fin n)`"}
 Với mỗi $n \ge 1$,
 $$ \sum_{w \in S_n} q^{\operatorname{inv}(w)} = (1)(1 + q)(1 + q + q^2) \cdots (1 + q + \dots + q^{n-1}) . $$ {#eq:pst-inversion-gf}
 :::
