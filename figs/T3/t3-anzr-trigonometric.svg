@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.66pt" height="173.85pt" viewBox="0 0 301.66 173.85">
 <!-- figure t3-anzr-trigonometric from figs/T3/t3-anzr-trigonometric.py, function trigonometric; fig:anzr-trigonometric -->
-<metadata id="m3-figure">{"name": "t3-anzr-trigonometric", "source": "figs/T3/t3-anzr-trigonometric.py", "function": "trigonometric", "labels": ["fig:anzr-trigonometric"], "sha256": "c2f967da37fc00a42d4b46cb1f1f1802881d86254d2d4db8e6f6758707c2f07b", "alt": "Four graphs over one period from 0 to 2 pi. The solid one is the sum. It falls from 8 to 0 at pi, where it touches the axis, and rises to 8 again. The constant 3 is dotted. The dashed graph of 4 cos theta goes from 4 to -4 at pi and back. The dash-dotted graph of cos 2 theta goes between 1 and -1, and it is 1 at 0, at pi and at 2 pi."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anzr-trigonometric", "source": "figs/T3/t3-anzr-trigonometric.py", "function": "trigonometric", "labels": ["fig:anzr-trigonometric"], "sha256": "8e208d6d0f885562b6b3b2d305e53cfbc70c51142b93ccb3d7bc00f3d043bf49", "alt": "Four graphs over one period from 0 to 2 pi. The solid one is the sum. It falls from 8 to 0 at pi, where it touches the axis, and rises to 8 again. The constant 3 is dotted. The dashed graph of 4 cos theta goes from 4 to -4 at pi and back. The dash-dotted graph of cos 2 theta goes between 1 and -1, and it is 1 at 0, at pi and at 2 pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,18 +91,18 @@
 <use xlink:href="#glyph-1-4" x="8.642" y="12.52"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="86.095" y="103.765"/>
+<use xlink:href="#glyph-2-0" x="79.321" y="135.572"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.34 71.83 L -68.81 71.83 " transform="matrix(0.999, 0, 0, -0.999, 158.357, 177.267)"/>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.34 71.83 L -68.81 71.83 " transform="matrix(0.999, 0, 0, -0.999, 151.583, 209.074)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="86.471" y="111.409"/>
+<use xlink:href="#glyph-2-1" x="79.697" y="143.216"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="198.717" y="103.765"/>
-<use xlink:href="#glyph-2-0" x="201.493" y="103.765"/>
+<use xlink:href="#glyph-2-2" x="206.85" y="136.653"/>
+<use xlink:href="#glyph-2-0" x="209.627" y="136.653"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.35 71.83 L -66.03 71.83 " transform="matrix(0.999, 0, 0, -0.999, 270.979, 177.267)"/>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.34 71.83 L -66.03 71.83 " transform="matrix(0.999, 0, 0, -0.999, 279.112, 210.155)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="200.481" y="111.409"/>
+<use xlink:href="#glyph-2-1" x="208.615" y="144.296"/>
 </g>
 </svg>

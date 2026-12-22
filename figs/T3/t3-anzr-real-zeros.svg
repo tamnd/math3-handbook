@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.08pt" height="193.11pt" viewBox="0 0 320.08 193.11">
 <!-- figure t3-anzr-real-zeros from figs/T3/t3-anzr-real-zeros.py, function real_zeros; fig:anzr-real-zeros -->
-<metadata id="m3-figure">{"name": "t3-anzr-real-zeros", "source": "figs/T3/t3-anzr-real-zeros.py", "function": "real_zeros", "labels": ["fig:anzr-real-zeros"], "sha256": "3ec2d57fb5b30502af4eea0759496ab2b058a5b978d5f52ece8540208adf2cb2", "alt": "A bundle of 122 thin curves over the interval from one half to 1, all of them above the horizontal axis. Their values at 1 lie between 0.2 and 3. The higher curves leave the picture at the top, at the height 3. The lowest one at the left end is thick. It is almost flat at first, at the height 0.07, and rises to 0.25 at 1. No curve touches the axis."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anzr-real-zeros", "source": "figs/T3/t3-anzr-real-zeros.py", "function": "real_zeros", "labels": ["fig:anzr-real-zeros"], "sha256": "b685e99a81e9747c4460c7d33a0649bfe243ea5cfdebd579ef93efbb23084cf8", "alt": "A bundle of 122 thin curves over the interval from one half to 1, all of them above the horizontal axis. Their values at 1 lie between 0.2 and 3. The higher curves leave the picture at the top, at the height 3. The lowest one at the left end is thick. It is almost flat at first, at the height 0.07, and rises to 0.25 at 1. No curve touches the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

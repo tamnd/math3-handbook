@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.26pt" height="169.29pt" viewBox="0 0 355.26 169.29">
 <!-- figure t3-anzr-borel from figs/T3/t3-anzr-borel.py, function borel; fig:anzr-borel -->
-<metadata id="m3-figure">{"name": "t3-anzr-borel", "source": "figs/T3/t3-anzr-borel.py", "function": "borel", "labels": ["fig:anzr-borel"], "sha256": "de81e4a870817e1f69d47330b63f7893f3068c3c2cae94129e54d8bb1b098cfd", "alt": "Two panels. Left: the unit disc with three circles about 0, of the radii 0.25 (solid), 0.5 (dashed) and 0.7 (dotted). A dot marks the point minus one half on the middle circle. Right: the half-plane to the left of the vertical line through 1 is shaded. The three images are circles around 0 that are not centred at 0. They cross the real axis at -0.67 and 0.4, at -2 and 0.67, and at -4.67 and 0.82. The dot is now at -2, the point of the middle circle that is farthest from 0."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anzr-borel", "source": "figs/T3/t3-anzr-borel.py", "function": "borel", "labels": ["fig:anzr-borel"], "sha256": "da47bc02b8425b00c5ec5a6afa8aef2b23a66e1c4bc7637780a3ec44d84d49ff", "alt": "Two panels. Left: the unit disc with three circles about 0, of the radii 0.25 (solid), 0.5 (dashed) and 0.7 (dotted). A dot marks the point minus one half on the middle circle. Right: the half-plane to the left of the vertical line through 1 is shaded. The three images are circles around 0 that are not centred at 0. They cross the real axis at -0.67 and 0.4, at -2 and 0.67, and at -4.67 and 0.82. The dot is now at -2, the point of the middle circle that is farthest from 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,15 +90,15 @@
 <use xlink:href="#glyph-0-2" x="222.373" y="86.759"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="262.932" y="86.759"/>
-<use xlink:href="#glyph-0-3" x="268.075" y="86.759"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="299.962" y="125.777"/>
 <use xlink:href="#glyph-0-3" x="305.105" y="125.777"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="305.105" y="34.345"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="254.034" y="86.985"/>
+<use xlink:href="#glyph-0-3" x="259.177" y="86.985"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="339.127" y="85.699"/>
