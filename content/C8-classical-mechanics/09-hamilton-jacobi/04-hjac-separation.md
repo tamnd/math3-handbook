@@ -41,7 +41,7 @@ Under the root is $2m(E - U_{\mathrm{eff}}(r))$ with the effective potential (@d
 $$ \int\frac{m\,dr}{w_r} = t + \text{const} , \qquad \theta - \int\frac{M\,dr}{r^2w_r} = \text{const} . $$ {#eq:hjac-central-motion}
 :::
 
-@fig:hjac-separation shows the two momenta for the running orbit of Chapter 1, with $m = 1$, $U = -1/r$, $E = -0.28$ and $M = 1.2$.
+@fig:hjac-separation shows the two momenta for the running orbit of @ex:nwtn-running-elements, with $m = 1$, $U = -1/r$, $E = -0.28$ and $M = 1.2$.
 
 ::: figure fig:hjac-separation {fig=c8-hjac-separation width=0.95}
 The separated momenta of the running orbit. (a) The curve $p_r^2 = 2(E + 1/r) - M^2/r^2$ between the turning points $r = 1$ and $r = 18/7$. (b) The momentum $p_\theta = 1.2$ does not depend on $\theta$.
@@ -74,6 +74,30 @@ removes this, because $dr/ds$ also vanishes at the ends, at the same rate as $w_
 :::
 
 ```go file=examples/C8/hamjac/hamjac.go region=quadrature
+
+// Quadrature returns the time and the angle along a central orbit from the
+// turning point rmin to the point r(s1), for the mass m, the potential energy
+// u, the energy e and the angular momentum mm. It uses n equal steps with
+// three Gauss points each.
+func Quadrature(m float64, u func(float64) float64, e, mm, rmin, rmax, s1 float64, n int) (t, theta float64) {
+    node := [3]float64{-math.Sqrt(0.6), 0, math.Sqrt(0.6)}
+    weight := [3]float64{5.0 / 9, 8.0 / 9, 5.0 / 9}
+    mid, half := (rmin+rmax)/2, (rmax-rmin)/2
+    step := s1 / float64(n)
+    for k := 0; k < n; k++ {
+        for i, x := range node {
+            s := step * (float64(k) + (1+x)/2)
+            w := step / 2 * weight[i]
+            r := mid - half*math.Cos(s)
+            dr := half * math.Sin(s)
+            wr := math.Sqrt(2*m*(e-u(r)) - mm*mm/(r*r))
+            t += w * m / wr * dr
+            theta += w * mm / (r * r * wr) * dr
+        }
+    }
+    return t, theta
+}
+
 ```
 
 No Gauss point is an end of its part. So $w_r > 0$ at every point that we use. A circular orbit has $r_{\min} = r_{\max}$ and is not admitted. For $s_1 = \pi$ the results are half of the radial period and half of the angle in one radial period.

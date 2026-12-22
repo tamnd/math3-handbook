@@ -2,7 +2,7 @@
 
 The centers (-1, 0) and (1, 0) have the strengths 0.2 and 1. (a) From (2, 0) with the velocity (0.4, 0.8), up to
 t = 20: cosh xi <= 2.152996 and cos eta >= 0.458301. (b) From (2.2, 0) with the velocity (0, 1.1), up to t = 40:
-1.926075 <= cosh xi <= 2.2. The program asserts that E and F of eq:hjac-two-centers-f are constant to 1e-8 along the
+1.926074 <= cosh xi <= 2.2. The program asserts that E and F of eq:hjac-two-centers-f are constant to 1e-8 along the
 Runge-Kutta solutions, and that the bounds are the zeros of the separated right sides.
 """
 
@@ -42,7 +42,7 @@ def xi(z, e, f):
 
 
 assert abs(xi(2.152996, EA, FA)) < 2e-6 and abs(FA + 0.8 * 0.458301 - EA * 0.458301 ** 2) < 2e-6
-assert abs(xi(1.926075, EB, FB)) < 2e-6 and abs(xi(2.2, EB, FB)) < 1e-9
+assert abs(xi(1.926074, EB, FB)) < 2e-6 and abs(xi(2.2, EB, FB)) < 1e-9
 assert CHA.max() < 2.152997 and COA.min() > 0.4583 and CHB.min() > 1.926074 and CHB.max() < 2.200001
 
 
@@ -67,7 +67,7 @@ def two_centers(a, b):
     a.path(ellipse(2.152996), color="muted", width=style.VECTOR, dash="dashed", closed=True)
     a.path(branch(0.458301, 2.05), color="muted", width=style.VECTOR, dash="dashed")
     a.path([(float(x), float(y)) for x, y in A[::25, :2]], color="accent", width=style.VECTOR)
-    for ch in (1.926075, 2.2):
+    for ch in (1.926074, 2.2):
         b.path(ellipse(ch), color="muted", width=style.VECTOR, dash="dashed", closed=True)
     b.path([(float(x), float(y)) for x, y in B[::40, :2]], color="accent", width=style.VECTOR)
     for c in (a, b):

@@ -2,7 +2,7 @@
 title: Two fixed centers
 ---
 
-A point in a plane is attracted by two fixed centers. Its angular momentum is not constant, but Euler solved the problem by integrals. The right coordinates are ellipses and hyperbolas with the centers as their foci [@arnold1989, §47].
+A point in a plane is attracted by two fixed centers. Its angular momentum is not constant, but the problem is solved by integrals all the same. The right coordinates are ellipses and hyperbolas with the centers as their foci [@arnold1989, §47], [@jacobi1866, Lecture 29].
 
 ## Elliptic coordinates
 
@@ -42,7 +42,7 @@ Let $c = 1$, $k_1 = 0.2$ and $k_2 = 1$. @fig:hjac-two-centers shows two motions.
 
 (a) Start at $(2, 0)$ with the velocity $(0.4, 0.8)$. Then $E = -2/3$ and $F = -0.506667$. By @eq:hjac-two-centers-momenta, $\cosh\xi \le 2.152996$ and $\cos\eta \ge 0.458301$. So the body stays inside an ellipse and on one side of a branch of a hyperbola.
 
-(b) Start at $(2.2, 0)$ with the velocity $(0, 1.1)$. Then $E = -0.290833$ and $F = 1.232367$. The right side for $\eta$ is always positive, and $1.926075 \le \cosh\xi \le 2.2$. The body goes round both centers between two confocal ellipses.
+(b) Start at $(2.2, 0)$ with the velocity $(0, 1.1)$. Then $E = -0.290833$ and $F = 1.232367$. The right side for $\eta$ is always positive, and $1.926074 \le \cosh\xi \le 2.2$. The body goes round both centers between two confocal ellipses.
 
 Along the Runge-Kutta solutions, up to $t = 20$ and $t = 40$, the computed values of $E$ and $F$ stay constant up to $10^{-8}$.
 :::

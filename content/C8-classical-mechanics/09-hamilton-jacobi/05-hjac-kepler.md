@@ -2,7 +2,7 @@
 title: The Kepler problem again
 ---
 
-Chapter 1 solved the Kepler problem with the Runge-Lenz vector. Now we solve it in space by separation, and we get canonical coordinates in which five of six variables are constant [@goldsteinpoolesafko2002, Chapter 10].
+Chapter 1 solved the Kepler problem with the Runge-Lenz vector (@thm:nwtn-runge-lenz). Now we solve it in space by separation, and we get canonical coordinates in which five of six variables are constant [@goldsteinpoolesafko2002, Chapter 10].
 
 ## Spherical coordinates
 
@@ -59,7 +59,7 @@ From $E = -k/(2a)$ we get $H$. Its derivative $mk^2/\Lambda^3 = \sqrt{k/(ma^3)}$
 
 *Where $p_r > 0$ and $p_\vartheta < 0$.* Put $E = -mk^2/(2\Lambda^2)$ into $S$. The result is a generating function with the new momenta $\Lambda$, $M$, $M_3$. By @eq:hjac-kepler-derivatives and the chain rule its derivatives in them are $u - e\sin u = \ell$, $\psi - f = g$ and $h$. So the map, call it $\Delta$, is canonical there by @prop:hjac-generating.
 
-*Everywhere.* The map $\Delta$ is smooth on $\mathcal{D}$. Indeed $e\cos u = 1 - r/a$, $e\sin u = \mathbf{x} \cdot \mathbf{p}/\Lambda$ and $e > 0$ make $u$ and $\ell$ smooth. The angles $g$ and $h$ are angles between vectors that are smooth and not $0$. Let $\sigma$ be the difference of the pulled back form and $\omega$. The flow of $H$ keeps $\omega$. The map $\Delta$ carries it to $\ell \mapsto \ell + 2\pi s/T(\Lambda)$, the flow of @eq:hjac-delaunay-h, which keeps the new form. So the flow of $H$ keeps $\sigma$. If $g \ne \pi/2$, then somewhere on the orbit $0 < f < \pi$ and $\cos(f + g) > 0$, that is $p_r > 0$ and $p_\vartheta < 0$. There $\sigma = 0$, and so $\sigma = 0$ along the whole orbit. The states with $g = \pi/2$ have no interior point, and $\sigma$ is continuous. So $\sigma = 0$ on $\mathcal{D}$.
+*Everywhere.* The map $\Delta$ is smooth on $\mathcal{D}$. Indeed $e\cos u = 1 - r/a$, $e\sin u = \mathbf{x} \cdot \mathbf{p}/\Lambda$ and $e > 0$ make $u$ and $\ell$ smooth. The angles $g$ and $h$ are angles between vectors that are smooth and not $0$. Let $\sigma$ be the difference of the pulled back form and $\omega$. The flow of $H$ keeps $\omega$. The map $\Delta$ carries it to $\ell \mapsto \ell + 2\pi s/T(\Lambda)$, the flow of @eq:hjac-delaunay-h, which keeps the new form. So the flow of $H$ keeps $\sigma$. If $g \ne \pi/2$, then somewhere on the orbit $0 < f < \pi$ and $\cos(f + g) > 0$, that is $p_r > 0$ and $p_\vartheta < 0$. There $\sigma = 0$, and so $\sigma = 0$ along the whole orbit. A small rotation of the state about $\mathbf{M}$ changes $g$, so the states with $g = \pi/2$ have no interior point. And $\sigma$ is continuous. So $\sigma = 0$ on $\mathcal{D}$.
 
 A canonical map is a local diffeomorphism. The six values determine the ellipse, its place in space and the place of the body on it, and every value in the given set occurs. So $\Delta$ is a bijection, and hence a diffeomorphism.
 :::
@@ -79,6 +79,42 @@ For a circular orbit there is no nearest point, and $\ell$ and $g$ are not defin
 :::
 
 ```go file=examples/C8/hamjac/hamjac.go region=delaunay
+
+// Variables returns the Delaunay variables of the state (x, p) of a mass m in
+// the potential energy -k/r. It fails if the orbit is not an ellipse with
+// 0 < e < 1, or if its plane is the plane x3 = 0.
+func Variables(m, k float64, x, p kepler.Vec) (Delaunay, error) {
+    r := x.Norm()
+    e := p.Dot(p)/(2*m) - k/r
+    am := x.Cross(p)
+    a := p.Cross(am).Scale(1 / m).Add(x.Scale(-k / r))
+    if e >= 0 || am.Norm() == 0 || a.Norm() == 0 || (am[0] == 0 && am[1] == 0) {
+        return Delaunay{}, ErrState
+    }
+    axis := -k / (2 * e)
+    lambda := math.Sqrt(m * k * axis)
+    ec, es := 1-r/axis, x.Dot(p)/lambda // e cos u and e sin u
+    node := kepler.Vec{-am[1], am[0], 0}
+    return Delaunay{
+        L:      angle(math.Atan2(es, ec) - es),
+        G:      angle(math.Atan2(am.Cross(node).Dot(a)/am.Norm(), node.Dot(a))),
+        H:      angle(math.Atan2(am[0], -am[1])),
+        Lambda: lambda, M: am.Norm(), M3: am[2],
+    }, nil
+}
+
+// angle moves an angle to the interval [0, 2 pi).
+func angle(x float64) float64 {
+    x = math.Mod(x, 2*math.Pi)
+    if x < 0 {
+        x += 2 * math.Pi
+    }
+    if x >= 2*math.Pi {
+        x = 0
+    }
+    return x
+}
+
 ```
 
 Near the excluded cases the vectors in steps 5 and 6 are short, and the angles get large errors.
@@ -90,7 +126,7 @@ Let $m = k = 1$ and $a = 25/14$. Then $\Lambda = \sqrt{25/14} = 1.336306$, $H = 
 @fig:hjac-delaunay compares two angles along this orbit.
 
 ::: figure fig:hjac-delaunay {fig=c8-hjac-delaunay width=0.8}
-Two periods of the running orbit, computed with @alg:hjac-delaunay along a Runge-Kutta solution. The mean anomaly $\ell$ (accent) grows along a line of slope $0.419066$. The angle $f$ at the center (dashed) grows fast near the nearest point and slowly far from it. Both grow by $2\pi$ in each period.
+Two periods of the running orbit along a Runge-Kutta solution. The mean anomaly $\ell$ (accent), from step 5 of @alg:hjac-delaunay, grows along a line of slope $0.419066$. The angle $f$ at the center (dashed) grows fast near the nearest point and slowly far from it. Both grow by $2\pi$ in each period.
 :::
 
 The variables are most useful when $H$ is a little different from the Kepler problem, for example for the moon. Then all of them except $\ell$ change slowly. Chapter 11 treats such small disturbances.

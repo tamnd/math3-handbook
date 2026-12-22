@@ -13,7 +13,7 @@ If $H$ does not depend on $t$, the stationary equation for a function $S(q)$ and
 $$ H\Bigl( q, \frac{\partial S}{\partial q} \Bigr) = E . $$ {#eq:hjac-stationary}
 :::
 
-If $S(q)$ solves @eq:hjac-stationary, then $S(q) - Et$ solves @eq:hjac-time. The equation is not linear, since the momenta appear in $H$ as squares. Only the derivatives of $S$ appear. So with $S$ also $S + c$ is a solution for each constant $c$.
+If $S(q)$ solves @eq:hjac-stationary, then $S(q) - Et$ solves @eq:hjac-time. In mechanics the momenta usually appear in $H$ as squares, and then the equation is not linear. Only the derivatives of $S$ appear. So with $S$ also $S + c$ is a solution for each constant $c$.
 
 For $H = \frac1{2m}\lvert p \rvert^2 + U(q)$ in $\mathbb{R}^3$ the stationary equation says $\lvert \nabla S \rvert^2 = 2m(E - U)$.
 

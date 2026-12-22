@@ -168,25 +168,25 @@ func TestTwoCenters(t *testing.T) {
 		chmin, chmax, cmn float64
 	}{
 		{kepler.Vec{2, 0, 0}, kepler.Vec{0.4, 0.8, 0}, 20, -2.0 / 3, 1e-12, -0.506667, 1, 2.152996, 0.458301},
-		{kepler.Vec{2.2, 0, 0}, kepler.Vec{0, 1.1, 0}, 40, -0.290833, 5e-7, 1.232367, 1.926075, 2.2, -1},
+		{kepler.Vec{2.2, 0, 0}, kepler.Vec{0, 1.1, 0}, 40, -0.290833, 5e-7, 1.232367, 1.926074, 2.2, -1},
 	} {
 		s := kepler.State{X: o.x, V: o.v}
 		e0, f0 := c.Integrals(s.X, s.V)
 		near(t, "E", e0, o.e, o.etol)
 		near(t, "F", f0, o.f, 5e-7)
 		// The bounds are zeros of the right sides of the separated equations.
-		xi := func(z float64) float64 { return e0*z*z + 1.2*z - f0 }
+		root := func(b, c, sign float64) float64 { return (-b + sign*math.Sqrt(b*b+4*e0*c)) / (2 * e0) }
 		eta := func(z float64) float64 { return f0 + 0.8*z - e0*z*z }
-		near(t, "X(chmax)", xi(o.chmax), 0, 2e-6)
+		near(t, "chmax", root(1.2, f0, -1), o.chmax, 5e-7)
 		if o.chmin > 1 {
-			near(t, "X(chmin)", xi(o.chmin), 0, 2e-6)
+			near(t, "chmin", root(1.2, f0, 1), o.chmin, 5e-7)
 			for z := -1.0; z <= 1; z += 0.01 {
 				if eta(z) <= 0 {
 					t.Errorf("Y(%g) = %g", z, eta(z))
 				}
 			}
 		} else {
-			near(t, "Y(cmn)", eta(o.cmn), 0, 2e-6)
+			near(t, "cmn", (0.8-math.Sqrt(0.64+4*e0*f0))/(2*e0), o.cmn, 5e-7)
 		}
 		const h = 0.002
 		lo, hi, co := 9.0, 0.0, 9.0
@@ -230,8 +230,8 @@ func TestParabolic(t *testing.T) {
 	beta := -c0
 	p := func(z float64) float64 { return e0*z*z + 1 - b/2*z*z*z*z + beta }
 	q := func(z float64) float64 { return e0*z*z + 1 + b/2*z*z*z*z - beta }
-	near(t, "p_sigma^2/2", p(1.444627), 0, 2e-6)
-	near(t, "p_tau^2/2", q(1.770447), 0, 2e-6)
-	near(t, "sigma", sig, 1.444627, 1e-6)
-	near(t, "tau", tau, 1.770447, 1e-6)
+	near(t, "p_sigma^2/2", p(1.444627), 0, 6e-7)
+	near(t, "p_tau^2/2", q(1.770447), 0, 5e-7)
+	near(t, "sigma", sig, 1.444627, 5e-7)
+	near(t, "tau", tau, 1.770447, 5e-7)
 }

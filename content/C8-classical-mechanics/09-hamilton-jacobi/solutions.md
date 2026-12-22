@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:hjac-two-centers
 1. At rest at $(0, y)$ both terms of @eq:hjac-two-centers-f are $0$, so $F = 0$. On the $x$-axis $xp_y - yp_x = 0$, so $F = \frac12c^2p_x^2 + cx\bigl( \frac{k_1}{x + c} - \frac{k_2}{x - c} \bigr)$.
 2. $H = (p_\xi^2 + p_\eta^2)/(2c^2(\cosh^2\xi - \cos^2\eta))$ is the free particle in elliptic coordinates, and $F = \frac12\bigl( (xp_y - yp_x)^2 + c^2p_x^2 \bigr)$. The angular momentum and $p_x$ are both constant here.
-3. On the segment $\xi = 0$, so $\cosh\xi = 1$. But $\cosh\xi \ge 1.926075$ along the motion.
+3. On the segment $\xi = 0$, so $\cosh\xi = 1$. But $\cosh\xi \ge 1.926074$ along the motion.
 :::
 
 ::: answer chk:hjac-fronts

@@ -13,7 +13,7 @@ Let $V$ be an open set of points $(q, t)$ with $t > t_0$. For each $(q, t) \in V
 $$ \mathcal{S}(q, t) = \int_{t_0}^tL\bigl( \gamma_{q, t}(s), \gamma_{q, t}'(s), s \bigr)\,ds . $$ {#eq:hjac-principal}
 :::
 
-In Chapter 3 the letter $S$ means the action of any curve. Here only motions are admitted, and $\mathcal{S}$ is a function on $V$, not on a space of curves.
+In Chapter 3 the letter $S$ means the action of any curve (@def:varp-action). Here only motions are admitted, and $\mathcal{S}$ is a function on $V$, not on a space of curves.
 
 When does such a family exist? If the derivative of the end $q$ with respect to $p_0$ is invertible at one motion, then @thm:inverse-function gives a family near it. For short times this is the case. Indeed $q = q_0 + (t - t_0)\,\partial H/\partial p(q_0, p_0, t_0) + O((t - t_0)^2)$, and the same holds for the derivatives in $p_0$, uniformly on compact sets of $p_0$. The matrix $\partial^2H/\partial p^2$ is invertible, since $L$ is hyperregular. So the derivative of $q$ is invertible for small $t - t_0 > 0$. At $t = t_0$ itself all motions are at $q_0$, and $\mathcal{S}$ has a singularity there.
 
@@ -39,12 +39,12 @@ For $q_0 = 0$ and $q = \nu = 1$ this is the value $\frac12\cot t$ of @ex:varp-os
 At $\nu t = \pi$ formula @eq:hjac-principal-oscillator breaks down. The motions from $q_0$ are $q(t) = q_0\cos\nu t + \frac{p_0}\nu\sin\nu t$, and at $t = \pi/\nu$ all of them are at $-q_0$, for every $p_0$ (@fig:hjac-principal). To this point there are infinitely many motions, and to every other point at this time there is none. So $\mathcal{S}$ is not defined there as a function of $q$. In Chapter 3 the same time appeared as the end of the interval on which the action has a minimum (@prop:varp-short-minimum).
 
 ::: figure fig:hjac-principal {fig=c8-hjac-principal width=0.85}
-Motions of the oscillator with $\nu = 1$ from $q_0 = \frac12$ at $t = 0$, for first momenta from $-2$ to $2$. Between the dashed lines each point $(q, t)$ lies on exactly one motion. At $t = \pi$ all motions meet at $q = -\frac12$.
+Motions of the oscillator with $\nu = 1$ from $q_0 = \frac12$ at $t = 0$, for first momenta from $-2$ to $2$. Between the $q$-axis and the dashed line each point $(q, t)$ lies on exactly one motion. At $t = \pi$ all motions meet at $q = -\frac12$.
 :::
 
 ## Characteristics
 
-We can also start with any first values $S(q, t_0) = \sigma(q)$. Let each point $q$ start with the momentum $p = \partial\sigma/\partial q$ and move by Hamilton's equations, and let $S$ grow along the motion at the rate $p \cdot q' - H = L$. As long as the motions do not cross, this gives one value at each point, and the result solves @eq:hjac-time. The motions are the characteristics of the partial differential equation. So Hamilton's equations and the Hamilton-Jacobi equation are two forms of one problem [@evans2010, Section 3.3].
+We can also start with any first values $S(q, t_0) = \sigma(q)$. Let each point $q$ start with the momentum $p = \partial\sigma/\partial q$ and move by Hamilton's equations, and let $S$ grow along the motion at the rate $p \cdot q' - H = L$. As long as the map from the start $q$ to the position at the time $t$ is a diffeomorphism, this gives one value at each point, and the result solves @eq:hjac-time. The motions are the characteristics of the partial differential equation. So Hamilton's equations and the Hamilton-Jacobi equation are two forms of one problem [@evans2010, Section 3.3].
 
 ## The characteristic function
 
@@ -55,7 +55,7 @@ Suppose that $\partial^2\mathcal{S}/\partial t^2 \ne 0$ at a point of $V$. Near 
 $$ W(q, E) = \mathcal{S}(q, t(q, E)) + E\,t(q, E) . $$ {#eq:hjac-characteristic}
 :::
 
-The number $E = -\partial\mathcal{S}/\partial t$ is the energy of the motion, by @eq:hjac-dprincipal. So $W$ comes from $\mathcal{S}$ by the same step that makes $H$ from $L$, now in the pair $(t, E)$. From $dW = d\mathcal{S} + E\,dt + t\,dE$ we get
+The number $E = -\partial\mathcal{S}/\partial t$ is the energy of the motion, by @eq:hjac-dprincipal. So $W$ comes from $-\mathcal{S}$ by the same step that makes $H$ from $L$, now in the pair $(t, E)$. From $dW = d\mathcal{S} + E\,dt + t\,dE$ we get
 $$ dW = p\,dq + t\,dE , \qquad \text{so} \qquad H\Bigl( q, \frac{\partial W}{\partial q} \Bigr) = E , \qquad \frac{\partial W}{\partial E} = t . $$ {#eq:hjac-dw}
 Along the motion $L + H = p \cdot q'$, and so $W = \int_0^tp \cdot q'\,ds$. This is the reduced action of @def:varp-reduced-action, taken along the motion.
 

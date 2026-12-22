@@ -22,8 +22,8 @@ for t in np.linspace(0.01, 3.13, 50):
     assert np.all(np.diff([q(p, t) for p in P0]) > 0)
 
 ALT = ("Nine curves over the time axis start at one point at height one half, spread out, and meet again at the time pi "
-       "at height minus one half. After this point they spread out once more. Dashed vertical lines stand at the "
-       "times 0 and pi.")
+       "at height minus one half. After this point they spread out once more. A dashed vertical line stands at "
+       "the time pi.")
 
 
 @figure("c8-hjac-principal", size=(4.5, 2.5), aspect="auto", alt=ALT)
