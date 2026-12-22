@@ -1,7 +1,7 @@
 ---
 title: Các đồ thị không phẳng
 source: content/D1-discrete-mathematics/13-colorings-planar/06-nonplanar-graphs.md
-source_hash: "f45a3b0b"
+source_hash: "eb0cc6ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các hình vẽ của $K_5$ và $K_{3,3}$, mỗi hình có một giao điểm, �
 
 ## Đồ thị phẳng có ít cạnh
 
-::: proposition prop:planar-edge-bound (Đồ thị phẳng có ít cạnh)
+::: proposition prop:planar-edge-bound (Đồ thị phẳng có ít cạnh) {lean="none: rests on Euler's formula and the handshake for faces"}
 Cho $G$ là một đồ thị phẳng liên thông có $v \ge 3$ đỉnh và $e$ cạnh. Khi đó
 $$ e \le 3v - 6 . $$ {#eq:col-planar-edges}
 Nếu $G$ không có tam giác thì $e \le 2v - 4$.
@@ -28,7 +28,7 @@ Nếu $G$ không có tam giác, một mặt có độ dài 3 sẽ được bao b
 
 Cận này đạt được bởi các đồ thị phẳng trong đó mọi mặt là một tam giác, chẳng hạn $K_4$ với $6 = 3 \cdot 4 - 6$ cạnh, và hình bát diện và hình hai mươi mặt của @fig:platonic-graphs.
 
-::: corollary cor:col-k5-k33 ($K_5$ và $K_{3,3}$ không phẳng)
+::: corollary cor:col-k5-k33 ($K_5$ và $K_{3,3}$ không phẳng) {lean="none: rests on prop:planar-edge-bound"}
 Đồ thị đầy đủ $K_5$ và đồ thị hai phía đầy đủ $K_{3,3}$ không phẳng.
 :::
 
@@ -42,7 +42,7 @@ Cận này đạt được bởi các đồ thị phẳng trong đó mọi mặt
 
 ## Một đỉnh có bậc nhỏ
 
-::: corollary cor:col-degree-five (Một đỉnh có bậc nhiều nhất năm)
+::: corollary cor:col-degree-five (Một đỉnh có bậc nhiều nhất năm) {lean="none: rests on prop:planar-edge-bound"}
 Mỗi đồ thị phẳng có ít nhất một đỉnh có một đỉnh bậc nhiều nhất 5.
 :::
 
@@ -54,7 +54,7 @@ Cho $H$ là một thành phần liên thông của đồ thị. Nếu $H$ có nh
 
 Mỗi đồ thị con của một đồ thị phẳng cũng phẳng, vì một hình vẽ của đồ thị chứa một hình vẽ của đồ thị con. Một phép chia nhỏ của một đồ thị $H$ thay các cạnh của $H$ bằng các đường đi có các đỉnh bên trong là mới và khác nhau. Một hình vẽ của một phép chia nhỏ cho một hình vẽ của $H$: đọc mỗi đường đi như một cung. Vậy một đồ thị chứa $K_5$ hoặc $K_{3,3}$, hoặc một phép chia nhỏ của một trong hai đồ thị này, thì không phẳng. Năm 1930 K. Kuratowski chứng minh rằng đây là các vật cản duy nhất [@kuratowski1930].
 
-::: theorem thm:col-kuratowski (Định lý Kuratowski)
+::: theorem thm:col-kuratowski (Định lý Kuratowski) {lean="none: needs plane drawings and a long proof of both directions"}
 Một đồ thị là phẳng khi và chỉ khi nó không có đồ thị con nào là một phép chia nhỏ của $K_5$ hoặc của $K_{3,3}$.
 :::
 
