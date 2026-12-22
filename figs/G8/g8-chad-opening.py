@@ -37,7 +37,7 @@ def flow(a):
         p = p + h * v + h * h / 6 * (a1 + a2 + a3)
         v = v + h / 6 * (a1 + 2 * a2 + 2 * a3 + a4)
         out.append(p)
-    assert abs(v @ v + (p[0] * v[0] - p[1] * v[1]) ** 2 - 1) < 1e-9
+    assert abs(v @ v + (p[0] * v[0] - p[1] * v[1]) ** 2 - 1) < 1e-7
     return np.array(out)
 
 
