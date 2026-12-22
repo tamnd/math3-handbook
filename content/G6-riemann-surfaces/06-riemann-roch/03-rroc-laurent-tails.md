@@ -37,7 +37,7 @@ that is, $\mathcal{T}(D)$ modulo the tails of the meromorphic functions. Its dim
 The class of $r$ in $H^1(D)$ is $0$ exactly when there is $f \in \mathcal{M}(X)$ with $\operatorname{ord}_p(r_p - f) \geq - D(p)$ for each $p$.
 
 ::: example ex:rroc-h1-sphere (The sphere)
-Let $X = \mathbb{P}^1$. Given $r \in \mathcal{R}$, the sum of its principal parts at the points of $\mathbb{C}$, plus a polynomial for the principal part at $\infty$, is a rational function $f$ such that all $r_p - f$ are holomorphic. So $H^1(0) = 0$. Now let $D = -2 [0]$. We need $r_0 - f$ to vanish to the order $2$ at $0$. The function $f$ is determined up to a constant, so we can reach $r_0(0) = f(0)$, and then the coefficient of $z$ in $r_0 - f$ is a number that depends linearly on $r$ and is $0$ on $\mathcal{R}(D) + \mathcal{M}(X)$. So $h^1(-2 [0]) = 1$. The family with $r_0 = z$ and $r_p = 0$ for $p \neq 0$ gives a basis.
+Let $X = \mathbb{P}^1$. Let $r \in \mathcal{R}$. Add its principal parts at the points of $\mathbb{C}$ and a polynomial for the principal part at $\infty$. The sum is a rational function $f$ such that all $r_p - f$ are holomorphic. So $H^1(0) = 0$. Now let $D = -2 [0]$. We need $r_0 - f$ to vanish to the order $2$ at $0$. The function $f$ is determined up to a constant, so we can reach $(r_0 - f)(0) = 0$. Then the coefficient of $z$ in $r_0 - f$ is a number that depends linearly on $r$. It is $0$ exactly for $r \in \mathcal{R}(D) + \mathcal{M}(X)$. So $h^1(-2 [0]) = 1$. The family with $r_0 = z$ and $r_p = 0$ for $p \neq 0$ gives a basis.
 :::
 
 ## Two divisors

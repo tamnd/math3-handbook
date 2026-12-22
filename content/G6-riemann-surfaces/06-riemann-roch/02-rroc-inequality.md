@@ -6,7 +6,7 @@ Section 4.7 found functions by counting differentials. We repeat the count and k
 
 ## Differentials with zero residues
 
-Let $D = \sum_{i} n_i \, p_i$ be an effective divisor on $X$, with different points $p_i$ and $n_i \geq 1$. Let $W(D)$ be the set of the meromorphic differentials $\sigma$ on $X$, with $0$ included, that are holomorphic outside the $p_i$ and have at each $p_i$ the residue $0$ and a pole of order at most $n_i + 1$, or no pole. For $D = 0$ this is $\Omega(X)$. If $f \in L(D)$, then $df \in W(D)$, since the derivative of $z^{-n}$ is $-n z^{-n - 1}$ and an exact differential has no residue.
+Let $D = \sum_{i} n_i \, p_i$ be an effective divisor on $X$, with different points $p_i$ and $n_i \geq 1$. Let $W(D)$ be the set of the meromorphic differentials $\sigma$ on $X$ that are holomorphic outside the $p_i$ and satisfy two conditions at each $p_i$. The residue is $0$, and $\sigma$ has no pole or a pole of order at most $n_i + 1$. The differential $0$ belongs to $W(D)$. For $D = 0$ this is $\Omega(X)$. If $f \in L(D)$, then $df \in W(D)$, since the derivative of $z^{-n}$ is $-n z^{-n - 1}$ and an exact differential has no residue.
 
 Each $\sigma \in W(D)$ has a class in $H^1(X; \mathbb{C})$. As in @eq:hodg-smooth-representative, let $G_i$ be a primitive of $\sigma$ near $p_i$ and $\chi_i$ a cutoff function that is $1$ near $p_i$. Then $\tilde\sigma = \sigma - \sum_i d(\chi_i G_i)$ is smooth and closed on $X$, and the class $[\tilde\sigma]$ depends only on $\sigma$. Its periods are the integrals of $\sigma$ along cycles that avoid the $p_i$.
 
