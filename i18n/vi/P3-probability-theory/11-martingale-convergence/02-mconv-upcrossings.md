@@ -48,7 +48,7 @@ $$ (H \cdot X)_n \ge (b - a) \, U_n[a, b] - (X_n - a)^- . $$ {#eq:mconv-strategy
 @fig:mconv-upcrossings cho thấy một quỹ đạo cùng các lần vượt lên của nó và lợi nhuận của nhà giao dịch.
 
 ::: figure fig:mconv-upcrossings {fig=p3-mconv-upcrossings width=1.0 panels=2}
-Chiến lược mua thấp trên một bước ngẫu nhiên công bằng gồm $200$ bước, từ hạt giống numpy $10$, với $a = -2$ và $b = 2$. (a) Quỹ đạo, với các khoảng giữ được tô đậm. Mỗi đoạn tô đậm kết thúc tại $b$ là một lần vượt lên. (b) Lợi nhuận $(H \cdot X)_n$ của nhà giao dịch (nét đậm) và cận dưới $(b - a) U_n - (X_n - a)^-$ của @eq:mconv-strategy (nét mảnh).
+Chiến lược mua thấp trên một bước ngẫu nhiên công bằng gồm $200$ bước, từ hạt giống numpy $10$, với $a = -2$ và $b = 2$. (a) Quỹ đạo, với các thời gian lưu được tô đậm. Mỗi đoạn tô đậm kết thúc tại $b$ là một lần vượt lên. (b) Lợi nhuận $(H \cdot X)_n$ của nhà giao dịch (nét đậm) và cận dưới $(b - a) U_n - (X_n - a)^-$ của @eq:mconv-strategy (nét mảnh).
 :::
 
 ## Bất đẳng thức lần vượt lên của Doob

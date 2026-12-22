@@ -96,7 +96,7 @@ Trong phần 3, một biến cố của $\sigma(X_{n+1}, \ldots)$ có dạng $\{
 ::: solution exr:indep-limsup-tail
 1. Với mỗi $m$, $\limsup_n X_n = \limsup_{n \ge m} X_n$ đo được đối với $\sigma(X_m, X_{m+1}, \ldots)$. Với các trung bình, $S_n / n = S_{m-1} / n + (S_n - S_{m-1}) / n$, và số hạng thứ nhất dần tới $0$, vì $S_{m-1}$ hữu hạn. Vậy $\limsup_n S_n / n = \limsup_n (S_n - S_{m-1}) / n$, và biến này đo được đối với $\sigma(X_m, X_{m+1}, \ldots)$.
 2. Chứng minh tương tự vẫn đúng, vì $S_{m-1} / \sqrt{n} \to 0$.
-3. Lấy $X_1$ là một bit cân đối và $X_n = 0$ với $n \ge 2$. Khi đó $\limsup_n S_n = X_1$, trong khi σ-đại số đuôi là tầm thường, nên $X_1$ không phải là một biến đuôi. Trong trường hợp tổng quát, một hoán vị hữu hạn giữ nguyên $S_n$ với $n$ lớn, nên mỗi biến cố $\{\limsup_n S_n > a\}$ có dạng $\{X \in B\}$ với một tập đối xứng $B$, và nó khả hoán.
+3. Lấy $X_1$ là một bit cân đối và $X_n = 0$ với $n \ge 2$. Khi đó $\limsup_n S_n = X_1$, trong khi σ-đại số đuôi là tầm thường, nên $X_1$ không phải là một biến đuôi. Trong trường hợp tổng quát, một hoán vị hữu hạn giữ nguyên $S_n$ với $n$ lớn, nên mỗi biến cố $\{\limsup_n S_n > a\}$ có dạng $\{X \in B\}$ với một tập đối xứng $B$, và nó hoán đổi được.
 4. Với các bước độc lập cùng phân phối, @prop:indep-tail-constant làm cho các biến của phần 1 và phần 2 là hằng số hầu chắc chắn. @thm:indep-hewitt-savage làm cho $\limsup_n S_n$ là hằng số hầu chắc chắn, như trong @prop:indep-walk-return-01.
 :::
 
@@ -120,7 +120,7 @@ Trong phần 3, một biến cố của $\sigma(X_{n+1}, \ldots)$ có dạng $\{
 ::: solution exr:indep-grouping-proof
 1. Cho $\mathcal{P}_k$ là lớp các giao hữu hạn $A_{i_1} \cap \cdots \cap A_{i_r}$ với các $i_j \in I_k$ phân biệt và $A_{i_j} \in \mathcal{F}_{i_j}$. Giao của hai tập như vậy lại là một tập như vậy, vì hai biến cố của cùng một $\mathcal{F}_i$ giao nhau thành một biến cố của $\mathcal{F}_i$. Vậy $\mathcal{P}_k$ là một π-hệ. Nó chứa mỗi $\mathcal{F}_i$ với $i \in I_k$ và nằm trong $\mathcal{G}_k$, nên nó sinh ra $\mathcal{G}_k$. Với các $k_1, \ldots, k_s$ phân biệt và $C_j \in \mathcal{P}_{k_j}$, các tập chỉ số của các $C_j$ rời nhau, vì các $I_k$ rời nhau. Tính độc lập của các $\mathcal{F}_i$ cho $\mathbb{P}(C_1 \cap \cdots \cap C_s)$ bằng tích các xác suất của mọi biến cố $A_i$ trong các $C_j$, và tích này bằng $\mathbb{P}(C_1) \cdots \mathbb{P}(C_s)$. Bây giờ @thm:indep-pi-system áp dụng được.
 2. Lấy các khối $\{1, 2\}$, $\{3, 4, 5\}$ và $\{6, 7, \ldots\}$. Ánh xạ $\omega \mapsto (X_6(\omega), X_7(\omega), \ldots)$ đo được từ $\sigma(X_6, X_7, \ldots)$ vào σ-đại số tích, nên $h(X_6, X_7, \ldots)$ đo được đối với $\mathcal{G}_3$. Tương tự, $f(X_1, X_2)$ đo được đối với $\mathcal{G}_1$ và $g(X_3, X_4, X_5)$ đo được đối với $\mathcal{G}_2$. Phần 1 cho tính độc lập.
-3. Lấy các bit $B_1$, $B_2$ và $B_3 = B_1 \oplus B_2$ của @ex:indep-xor, chúng độc lập đôi một. Các khối $\{1, 2\}$ và $\{3\}$ rời nhau, nhưng $B_3$ là một hàm của $(B_1, B_2)$, và nó không phải là hằng số. Vậy $\sigma(B_1, B_2)$ và $\sigma(B_3)$ không độc lập.
+3. Lấy các bit $B_1$, $B_2$ và $B_3 = B_1 \oplus B_2$ của @ex:indep-xor, chúng độc lập từng đôi. Các khối $\{1, 2\}$ và $\{3\}$ rời nhau, nhưng $B_3$ là một hàm của $(B_1, B_2)$, và nó không phải là hằng số. Vậy $\sigma(B_1, B_2)$ và $\sigma(B_3)$ không độc lập.
 :::
 
 ::: solution exr:indep-kochen-stone
@@ -132,9 +132,9 @@ với mọi $n \ge k$. Vì $m_n \to \infty$, thừa số thứ nhất dần tớ
 :::
 
 ::: solution exr:indep-hewitt-savage-iid
-1. Các biến hằng độc lập với nhau và với $X_1$. Tập $B = \{x : x_n = 1 \text{ với ít nhất một } n\}$ đối xứng, nên biến cố $\{X \in B\} = \{X_1 = 1\}$ khả hoán, và xác suất của nó bằng $\frac12$. Các biến không có cùng một phân phối.
+1. Các biến hằng độc lập với nhau và với $X_1$. Tập $B = \{x : x_n = 1 \text{ với ít nhất một } n\}$ đối xứng, nên biến cố $\{X \in B\} = \{X_1 = 1\}$ hoán đổi được, và xác suất của nó bằng $\frac12$. Các biến không có cùng một phân phối.
 2. Chứng minh dùng sự kiện hoán vị $\pi$ đổi chỗ hai khối giữ nguyên phân phối của dãy. Điều này cho $\mathbb{P}(A \mathbin{\triangle} A'_n) = \mathbb{P}(A \mathbin{\triangle} A_n)$ và $\mathbb{P}(A'_n) = \mathbb{P}(A_n)$. Ở đây phép đổi chỗ đưa $X_1$ tới vị trí $n + 1$, và phân phối thay đổi.
-3. Một hoán vị hữu hạn giữ nguyên $S_n$ với $n$ lớn hơn vị trí lớn nhất mà nó di chuyển, nên biến cố này khả hoán. Theo @thm:indep-hewitt-savage, xác suất của nó bằng $0$ hoặc $1$.
+3. Một hoán vị hữu hạn giữ nguyên $S_n$ với $n$ lớn hơn vị trí lớn nhất mà nó di chuyển, nên biến cố này hoán đổi được. Theo @thm:indep-hewitt-savage, xác suất của nó bằng $0$ hoặc $1$.
 :::
 
 ::: solution exr:indep-longest-run-biased
@@ -160,7 +160,7 @@ Với các bit, định lý de Finetti, mà Hewitt và Savage mở rộng, phát
 $$ \mathbb{P}(X_1 = x_1, \ldots, X_n = x_n) = \int_0^1 \theta^{s} (1 - \theta)^{n - s} \, \mu(d\theta), \quad s = x_1 + \cdots + x_n , $$
 với mọi $n$ và mọi $x \in \{0, 1\}^n$. Vậy khi biết một tham số ngẫu nhiên $\Theta$ có phân phối $\mu$, dãy là độc lập cùng phân phối.
 
-Với $X_n = B$, trong đó $B$ là một bit cân đối, dãy là hoán đổi được, và $\mu$ đặt $\frac12$ tại $0$ và $\frac12$ tại $1$. Tập $\{x : x_n = 1 \text{ với mọi } n\}$ đối xứng, và biến cố tương ứng $\{B = 1\}$ có xác suất $\frac12$. Với bình Pólya, bắt đầu với một bi đỏ và một bi đen và thêm một bi cùng màu với bi được rút, $\mu$ là phân phối đều. Biến cố giới hạn của tỉ lệ các lần rút được bi đỏ không vượt quá $\frac12$ là khả hoán, và xác suất của nó bằng $\frac12$. Vậy một dãy hoán đổi được không độc lập cùng phân phối có thể có các biến cố khả hoán với xác suất nằm ngặt giữa $0$ và $1$.
+Với $X_n = B$, trong đó $B$ là một bit cân đối, dãy là hoán đổi được, và $\mu$ đặt $\frac12$ tại $0$ và $\frac12$ tại $1$. Tập $\{x : x_n = 1 \text{ với mọi } n\}$ đối xứng, và biến cố tương ứng $\{B = 1\}$ có xác suất $\frac12$. Với bình Pólya, bắt đầu với một bi đỏ và một bi đen và thêm một bi cùng màu với bi được rút, $\mu$ là phân phối đều. Biến cố giới hạn của tỉ lệ các lần rút được bi đỏ không vượt quá $\frac12$ là hoán đổi được, và xác suất của nó bằng $\frac12$. Vậy một dãy hoán đổi được không độc lập cùng phân phối có thể có các biến cố hoán đổi được với xác suất nằm ngặt giữa $0$ và $1$.
 :::
 
 ::: solution exr:indep-longest-run-compute

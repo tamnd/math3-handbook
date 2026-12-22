@@ -1,5 +1,5 @@
 ---
-title: Biến cố khả hoán và luật Hewitt-Savage
+title: Biến cố hoán đổi được và luật Hewitt-Savage
 source: content/P3-probability-theory/03-independence-zero-one/06-indep-hewitt-savage.md
 source_hash: "b8ec23dc"
 translator: agent
@@ -52,17 +52,17 @@ Một hoán vị của $n$ bước đầu tiên không làm thay đổi $S_m$ v�
 Một hoán vị hữu hạn của một dãy. Ở trên là các bước $X_1, \ldots, X_{12}$ của một bước ngẫu nhiên với hạt giống $2$ và các tổng $S_n$ bên dưới chúng. Ở dưới là cùng các bước đó sau hoán vị đảo ngược các vị trí từ $1$ đến $5$. Các tổng $S_n$ với $n \ge 5$ không thay đổi, nên các biến cố như $\{S_n = 0 \text{ vô hạn lần}\}$ không thay đổi.
 :::
 
-## Biến cố khả hoán
+## Biến cố hoán đổi được
 
 Một hoán vị hữu hạn của $\mathbb{N} = \{1, 2, \ldots\}$ là một song ánh $\pi$ của $\mathbb{N}$ với $\pi(i) = i$ với mọi $i$ nằm ngoài một tập hữu hạn. Nó tác động lên các dãy theo quy tắc $(x \circ \pi)_i = x_{\pi(i)}$.
 
-::: definition def:indep-exchangeable (σ-đại số khả hoán)
-Cho $X = (X_1, X_2, \ldots)$ là một dãy biến ngẫu nhiên thực, tức là một phần tử ngẫu nhiên của $\mathbb{R}^{\mathbb{N}}$ với σ-đại số tích. Một tập $B$ của σ-đại số tích là đối xứng nếu $x \circ \pi \in B$ khi và chỉ khi $x \in B$, với mọi hoán vị hữu hạn $\pi$ và mọi $x \in \mathbb{R}^{\mathbb{N}}$. Một biến cố $\{X \in B\}$ với $B$ là một tập đối xứng là một biến cố khả hoán. Các biến cố này lập thành **σ-đại số khả hoán** của $X$.
+::: definition def:indep-exchangeable (σ-đại số hoán đổi được)
+Cho $X = (X_1, X_2, \ldots)$ là một dãy biến ngẫu nhiên thực, tức là một phần tử ngẫu nhiên của $\mathbb{R}^{\mathbb{N}}$ với σ-đại số tích. Một tập $B$ của σ-đại số tích là đối xứng nếu $x \circ \pi \in B$ khi và chỉ khi $x \in B$, với mọi hoán vị hữu hạn $\pi$ và mọi $x \in \mathbb{R}^{\mathbb{N}}$. Một biến cố $\{X \in B\}$ với $B$ là một tập đối xứng là một biến cố hoán đổi được. Các biến cố này lập thành **σ-đại số hoán đổi được** của $X$.
 :::
 
-Các tập đối xứng lập thành một σ-đại số, vì các điều kiện được bảo toàn qua phần bù và hợp đếm được. Do đó các biến cố khả hoán lập thành một σ-đại số. Mỗi biến cố đuôi đều khả hoán. Thật vậy, với mỗi $n$, một biến cố đuôi $A$ có dạng $\{X \in B_n\}$ với $B_n$ thuộc $\sigma(x_{n+1}, x_{n+2}, \ldots)$, σ-đại số của các tọa độ sau $n$. Tập $B_n$ có thể thay đổi theo $n$, nên ta đặt $B = \limsup_n B_n$. Khi đó $A = \limsup_n \{X \in B_n\} = \{X \in B\}$, và $B = \limsup_{n \ge m} B_n$ thuộc $\sigma(x_{m+1}, x_{m+2}, \ldots)$ với mỗi $m$. Một hoán vị hữu hạn $\pi$ giữ nguyên mọi vị trí sau một $m$ nào đó, và $B$ chỉ phụ thuộc vào các vị trí này. Do đó $x \circ \pi \in B$ khi và chỉ khi $x \in B$.
+Các tập đối xứng lập thành một σ-đại số, vì các điều kiện được bảo toàn qua phần bù và hợp đếm được. Do đó các biến cố hoán đổi được lập thành một σ-đại số. Mỗi biến cố đuôi đều hoán đổi được. Thật vậy, với mỗi $n$, một biến cố đuôi $A$ có dạng $\{X \in B_n\}$ với $B_n$ thuộc $\sigma(x_{n+1}, x_{n+2}, \ldots)$, σ-đại số của các tọa độ sau $n$. Tập $B_n$ có thể thay đổi theo $n$, nên ta đặt $B = \limsup_n B_n$. Khi đó $A = \limsup_n \{X \in B_n\} = \{X \in B\}$, và $B = \limsup_{n \ge m} B_n$ thuộc $\sigma(x_{m+1}, x_{m+2}, \ldots)$ với mỗi $m$. Một hoán vị hữu hạn $\pi$ giữ nguyên mọi vị trí sau một $m$ nào đó, và $B$ chỉ phụ thuộc vào các vị trí này. Do đó $x \circ \pi \in B$ khi và chỉ khi $x \in B$.
 
-σ-đại số khả hoán lớn hơn. Sau đây là các biến cố khả hoán không phải là biến cố đuôi:
+σ-đại số hoán đổi được lớn hơn. Sau đây là các biến cố hoán đổi được không phải là biến cố đuôi:
 
 1. $\{S_n = 0 \text{ với vô hạn } n\}$, và $\{S_n > 0 \text{ với vô hạn } n\}$;
 2. $\{\limsup_n S_n > 0\}$, và biến $\limsup_n S_n$;
@@ -70,7 +70,7 @@ Các tập đối xứng lập thành một σ-đại số, vì các điều ki�
 
 ## Luật 0-1 Hewitt-Savage
 
-Chứng minh xấp xỉ một biến cố khả hoán bằng một biến cố của $n$ bước đầu tiên.
+Chứng minh xấp xỉ một biến cố hoán đổi được bằng một biến cố của $n$ bước đầu tiên.
 
 ::: lemma lem:indep-approximation (Xấp xỉ bằng một phần hữu hạn)
 Cho $\mathcal{F}_1 \subseteq \mathcal{F}_2 \subseteq \cdots$ là các σ-đại số, và cho $A \in \sigma\big(\bigcup_n \mathcal{F}_n\big)$. Với mỗi $\varepsilon > 0$ có $n$ và $A_n \in \mathcal{F}_n$ với $\mathbb{P}(A \mathbin{\triangle} A_n) < \varepsilon$.
@@ -82,10 +82,10 @@ Gọi $\mathcal{G}$ là lớp các biến cố $A$ có tính chất này. Nó ch
 Lớp này chứa $\Omega$. Nó đóng với phép lấy phần bù, vì $A^c \mathbin{\triangle} A_n^c = A \mathbin{\triangle} A_n$. Cho $A^{(1)}, A^{(2)}, \ldots$ thuộc $\mathcal{G}$, có hợp là $A$. Theo tính liên tục, có $K$ với $\mathbb{P}\big(A \setminus \bigcup_{k \le K} A^{(k)}\big) < \varepsilon / 2$. Với mỗi $k \le K$, lấy $n_k$ và $B_k \in \mathcal{F}_{n_k}$ với $\mathbb{P}(A^{(k)} \mathbin{\triangle} B_k) < \varepsilon / (2K)$. Đặt $n = \max_k n_k$ và $B = \bigcup_{k \le K} B_k \in \mathcal{F}_n$. Một điểm của $A \mathbin{\triangle} B$ nằm trong $A \setminus \bigcup_{k \le K} A^{(k)}$ hoặc trong một $A^{(k)} \mathbin{\triangle} B_k$ nào đó, nên $\mathbb{P}(A \mathbin{\triangle} B) < \varepsilon / 2 + K \cdot \varepsilon / (2K) = \varepsilon$.
 :::
 
-Bây giờ ta có thể chứng minh **luật 0-1 Hewitt-Savage**, luật 0-1 cho các biến cố khả hoán.
+Bây giờ ta có thể chứng minh **luật 0-1 Hewitt-Savage**, luật 0-1 cho các biến cố hoán đổi được.
 
 ::: theorem thm:indep-hewitt-savage (Luật 0-1 Hewitt-Savage)
-Cho $X_1, X_2, \ldots$ độc lập và cùng phân phối. Khi đó mỗi biến cố khả hoán có xác suất $0$ hoặc $1$.
+Cho $X_1, X_2, \ldots$ độc lập và cùng phân phối. Khi đó mỗi biến cố hoán đổi được có xác suất $0$ hoặc $1$.
 :::
 
 ::: proof
@@ -99,7 +99,7 @@ trong đó bước ở giữa dùng việc biến cố là cùng một hàm củ
 4. Ta có $|\mathbb{P}(A) - \mathbb{P}(A_n)| \le \varepsilon_n$ và $|\mathbb{P}(A) - \mathbb{P}(A_n \cap A'_n)| \le \mathbb{P}(A \mathbin{\triangle} A_n) + \mathbb{P}(A \mathbin{\triangle} A'_n) = 2 \varepsilon_n$. Cho $n \to \infty$ trong bước 3: $\mathbb{P}(A) = \mathbb{P}(A)^2$.
 :::
 
-Luật này cần một phân phối chung cho mọi số hạng. Trong bước 2, hoán vị không được làm thay đổi phân phối của dãy. @exr:indep-hewitt-savage-iid đưa ra các số hạng độc lập với các phân phối khác nhau và một biến cố khả hoán có xác suất $\frac12$.
+Luật này cần một phân phối chung cho mọi số hạng. Trong bước 2, hoán vị không được làm thay đổi phân phối của dãy. @exr:indep-hewitt-savage-iid đưa ra các số hạng độc lập với các phân phối khác nhau và một biến cố hoán đổi được có xác suất $\frac12$.
 
 ## Bước ngẫu nhiên
 
@@ -112,7 +112,7 @@ Cho $S_n = X_1 + \cdots + X_n$ với các bước thực $X_n$ độc lập cùn
 :::
 
 ::: proof
-Phần 1 và khẳng định thứ nhất của phần 2 là @thm:indep-hewitt-savage, cùng với @prop:indep-tail-constant cho σ-đại số khả hoán thay cho σ-đại số đuôi. Chứng minh của mệnh đề đó chỉ dùng việc mỗi biến cố $\{Y \le y\}$ có xác suất $0$ hoặc $1$.
+Phần 1 và khẳng định thứ nhất của phần 2 là @thm:indep-hewitt-savage, cùng với @prop:indep-tail-constant cho σ-đại số hoán đổi được thay cho σ-đại số đuôi. Chứng minh của mệnh đề đó chỉ dùng việc mỗi biến cố $\{Y \le y\}$ có xác suất $0$ hoặc $1$.
 
 Với khẳng định thứ hai của phần 2, viết $S_n = X_1 + S'_n$ với $S'_n = X_2 + \cdots + X_n$. Dãy $(X_2, X_3, \ldots)$ có cùng phân phối với $(X_1, X_2, \ldots)$, nên cũng có $\limsup_n S'_n = c$ hầu chắc chắn. Nếu $c$ hữu hạn thì $c = \limsup_n S_n = X_1 + c$, và $X_1 = 0$ hầu chắc chắn. Do đó $c$ không hữu hạn.
 
@@ -122,11 +122,11 @@ Với phần 3, bước ngẫu nhiên $-S_n$ có các bước với cùng phân 
 Với [[simple-random-walk|bước ngẫu nhiên đơn giản]] có các bước $\pm 1$, phần 3 nói rằng bước ngẫu nhiên vượt lên trên mọi mức và xuống dưới mọi mức vô hạn lần. Một bước ngẫu nhiên với các bước $\pm 1$ không thể nhảy qua $0$, nên nó thăm $0$ vô hạn lần, với xác suất $1$. Đây là tính hồi quy của bước ngẫu nhiên trong P1, Chương 12, với một chứng minh không cần đếm đường đi. Với $p = 0.6$, luật mạnh cho $S_n / n \to 0.2$, nên $S_n \to \infty$ và bước ngẫu nhiên chỉ thăm $0$ hữu hạn lần.
 
 ::: pitfall pit:indep-ever-returns (Không phải mọi câu hỏi về một bước ngẫu nhiên đều có câu trả lời 0 hoặc 1)
-Biến cố “bước ngẫu nhiên quay lại $0$ ít nhất một lần” có xác suất $0.8$ khi $p = 0.6$, như trong @ex:indep-walk-returns. Nó không khả hoán. Các bước $+1, -1, +1, +1, +1, \ldots$, với $+1$ từ vị trí $3$ trở đi, cho một bước ngẫu nhiên quay lại $0$ tại thời điểm $2$. Đổi chỗ các vị trí $2$ và $3$: các bước $+1, +1, -1, +1, +1, \ldots$ cho các tổng $1, 2, 1, 2, 3, \ldots$, và bước ngẫu nhiên không bao giờ quay lại. Các luật 0-1 không nói gì về biến cố này.
+Biến cố “bước ngẫu nhiên quay lại $0$ ít nhất một lần” có xác suất $0.8$ khi $p = 0.6$, như trong @ex:indep-walk-returns. Nó không hoán đổi được. Các bước $+1, -1, +1, +1, +1, \ldots$, với $+1$ từ vị trí $3$ trở đi, cho một bước ngẫu nhiên quay lại $0$ tại thời điểm $2$. Đổi chỗ các vị trí $2$ và $3$: các bước $+1, +1, -1, +1, +1, \ldots$ cho các tổng $1, 2, 1, 2, 3, \ldots$, và bước ngẫu nhiên không bao giờ quay lại. Các luật 0-1 không nói gì về biến cố này.
 :::
 
 ::: check chk:indep-hewitt-savage
-1. $\{S_n = 0 \text{ với ít nhất một } n \ge 100\}$ có phải là một biến cố khả hoán không? Còn $\{S_n = 0 \text{ với vô hạn } n\}$ thì sao?
+1. $\{S_n = 0 \text{ với ít nhất một } n \ge 100\}$ có phải là một biến cố hoán đổi được không? Còn $\{S_n = 0 \text{ với vô hạn } n\}$ thì sao?
 2. Cho các bước có phân phối đều trên $\{-1, 0, 1\}$. @prop:indep-walk-return-01 nói gì về $\limsup_n S_n$?
 3. Trong bước 2 của chứng minh @thm:indep-hewitt-savage, vì sao hoán vị phải đổi chỗ cả các khối, chứ không chỉ chuyển vị trí $1$ tới vị trí $n + 1$?
 :::

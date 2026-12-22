@@ -119,7 +119,7 @@ Cho các $X_n$ độc lập, với $X_n = n$ với xác suất $q_n = 1/(2n^2)$,
 :::
 
 ::: exercise exr:slaw-lean {level=2 lean=true}
-Trong Mathlib, `strong_law_ae` là luật mạnh cho các biến độc lập đôi một, cùng phân phối và khả tích. Hãy chứng minh luật mạnh cho các bình phương $X_n^2$ của một dãy độc lập cùng phân phối có mômen bậc hai hữu hạn. Dùng `iIndepFun.comp` và `iIndepFun.indepFun` để có tính độc lập đôi một của các bình phương, và `IdentDistrib.comp` để có phân phối chung của chúng.
+Trong Mathlib, `strong_law_ae` là luật mạnh cho các biến độc lập từng đôi, cùng phân phối và khả tích. Hãy chứng minh luật mạnh cho các bình phương $X_n^2$ của một dãy độc lập cùng phân phối có mômen bậc hai hữu hạn. Dùng `iIndepFun.comp` và `iIndepFun.indepFun` để có tính độc lập từng đôi của các bình phương, và `IdentDistrib.comp` để có phân phối chung của chúng.
 
 ```lean
 open MeasureTheory ProbabilityTheory Filter Topology Finset

@@ -65,7 +65,7 @@ Có 9999 bé trai với tổng cộng $\sum_k k \cdot (\text{số bé trai có }
 :::
 
 ::: solution exr:brp-gf-criticality
-1. Với $s \le q$, ta có $f_n(0) \le f_n(s) \le f_n(q) = q$, và $f_n(0) \to q$. Với $q < s < 1$, hàm $f$ lồi chặt, vì $q < 1$ và $p_1 < 1$ cho $f$ một số hạng với $k \ge 2$. Vậy $f(s) < s$ trên $(q, 1)$. Do đó $f_n(s)$ giảm tới một nghiệm của $f(x) = x$ trong $[q, s]$, tức là $q$.
+1. Với $s \le q$, ta có $f_n(0) \le f_n(s) \le f_n(q) = q$, và $f_n(0) \to q$. Với $q < s < 1$, hàm $f$ lồi ngặt, vì $q < 1$ và $p_1 < 1$ cho $f$ một số hạng với $k \ge 2$. Vậy $f(s) < s$ trên $(q, 1)$. Do đó $f_n(s)$ giảm tới một nghiệm của $f(x) = x$ trong $[q, s]$, tức là $q$.
 2. Với $0 < s < 1$, ta có $s^K \, \mathbb{P}(1 \le Z_n \le K) \le \sum_{k \ge 1} \mathbb{P}(Z_n = k) s^k = f_n(s) - f_n(0) \to 0$.
 3. Nó cho thấy tại một thời điểm cố định muộn, một kích thước vừa phải là khó xảy ra, nên $Z_n \to \infty$ theo xác suất trên biến cố sống sót. Nó không loại trừ việc một đường đi quay lại các kích thước vừa phải hết lần này đến lần khác tại những thời điểm hiếm hoi. Định lý loại trừ điều này hầu chắc chắn, nhờ tính tạm thời.
 :::
@@ -129,7 +129,7 @@ Với $s < 1$, giá trị $e^{-m(1 - s)}$ nhỏ hơn khi $m$ lớn hơn, nên $q
 
 ::: solution exr:brp-dying-lines
 1. Một cây hữu hạn $t$ có xác suất $\prod_v p_{c(v)}$. Số nút là $1 + \sum_v c(v)$, nên $\prod_v q^{c(v) - 1} = q^{-1}$. Do đó xác suất của $t$ khi biết dòng tuyệt chủng, $\frac1q \prod_v p_{c(v)}$, bằng $\prod_v p_{c(v)} q^{c(v) - 1}$. Các số $p_k q^{k-1}$ tạo thành một phân phối, vì $f(q)/q = 1$, và hàm sinh của chúng là $f(qs)/q$. Vậy mọi cây hữu hạn có các xác suất của quá trình phân nhánh này, và quá trình đó tuyệt chủng hầu chắc chắn, vì các xác suất có tổng bằng 1.
-2. Trung bình là $f'(q)$. Hàm lồi $f(s) - s$ bằng $0$ tại $q$ và tại $1$ và âm ở giữa, và nó lồi chặt, nên $f'(q) < 1$. Với phân phối Lotka, $f'(q) = 0.871$.
+2. Trung bình là $f'(q)$. Hàm lồi $f(s) - s$ bằng $0$ tại $q$ và tại $1$ và âm ở giữa, và nó lồi ngặt, nên $f'(q) < 1$. Với phân phối Lotka, $f'(q) = 0.871$.
 3. Chúng trông như những gia đình có trung bình $0.871$ con trai, và có nhiều người đàn ông không có con trai hơn: $p_0/q = 0.566$ thay vì $0.498$. Từ những hồ sơ như vậy, người ta sẽ kết luận rằng mọi họ đều phải tuyệt chủng.
 :::
 

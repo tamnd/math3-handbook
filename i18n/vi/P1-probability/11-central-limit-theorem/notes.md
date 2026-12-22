@@ -18,7 +18,7 @@ Francis Galton chế tạo bảng của mình, mà ông gọi là quincunx, tron
 
 Chương 12 phát biểu một định lý giới hạn trung tâm cho xích Markov, nơi các số hạng phụ thuộc nhau: thời gian ở trong một trạng thái xấp xỉ chuẩn, với một phương sai có tính đến các tương quan. Chương 13 dùng xấp xỉ chuẩn cho khoảng sai số của các mô phỏng, và nó lật ngược định lý: tổng các biến đều là một cách thô để tạo các biến chuẩn, và có những phương pháp tốt hơn.
 
-Thống kê dựa trên định lý này. Khoảng tin cậy, kiểm định giả thuyết và khoảng sai số của hồi quy đều là các xấp xỉ chuẩn. Định lý giới hạn trung tâm nhiều chiều, trong Tập P3, nói rằng tổng các vectơ ngẫu nhiên xấp xỉ chuẩn với ma trận hiệp phương sai của một số hạng. Chuyển động Brown là giới hạn của một bước đi ngẫu nhiên với các bước cỡ $\frac{1}{\sqrt n}$, và định lý giới hạn trung tâm cho các số gia chuẩn của nó. Trong vật lý, phân phối chuẩn của vận tốc một phân tử và sự lan truyền của nhiệt đều đến từ tổng của nhiều hiệu ứng ngẫu nhiên nhỏ.
+Thống kê dựa trên định lý này. Khoảng tin cậy, kiểm định giả thuyết và khoảng sai số của hồi quy đều là các xấp xỉ chuẩn. Định lý giới hạn trung tâm nhiều chiều, trong Tập P3, nói rằng tổng các vectơ ngẫu nhiên xấp xỉ chuẩn với ma trận hiệp phương sai của một số hạng. Chuyển động Brown là giới hạn của một bước ngẫu nhiên với các bước cỡ $\frac{1}{\sqrt n}$, và định lý giới hạn trung tâm cho các số gia chuẩn của nó. Trong vật lý, phân phối chuẩn của vận tốc một phân tử và sự lan truyền của nhiệt đều đến từ tổng của nhiều hiệu ứng ngẫu nhiên nhỏ.
 
 ## Đọc thêm
 

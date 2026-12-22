@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hai bổ đề của Borel và Cantelli trong P1 quyết định xem có vô hạn biến cố của một dãy xảy ra hay không. Bổ đề thứ nhất không cần tính độc lập. Trong P1, bổ đề thứ hai cần tính độc lập toàn phần, và mục này chỉ ra rằng tính độc lập đôi một là đủ, thậm chí ít hơn nữa cũng đủ. Ví dụ là ví dụ của phần mở đầu: các chuỗi mặt ngửa liên tiếp dài.
+Hai bổ đề của Borel và Cantelli trong P1 quyết định xem có vô hạn biến cố của một dãy xảy ra hay không. Bổ đề thứ nhất không cần tính độc lập. Trong P1, bổ đề thứ hai cần tính độc lập toàn phần, và mục này chỉ ra rằng tính độc lập từng đôi là đủ, thậm chí ít hơn nữa cũng đủ. Ví dụ là ví dụ của phần mở đầu: các chuỗi mặt ngửa liên tiếp dài.
 
 ::: example ex:indep-run-events (Các chuỗi liên tiếp bắt đầu tại $n$)
 Tung một đồng xu cân đối mãi mãi. Với $c > 0$ và $n \ge 2$, đặt $r_n = \lceil c \log_2 n \rceil$, và gọi $A_n$ là biến cố các lần tung $n, n + 1, \ldots, n + r_n - 1$ đều ra mặt ngửa: một chuỗi ít nhất $r_n$ mặt ngửa liên tiếp bắt đầu tại $n$. Đặt $A_1 = \varnothing$. Khi đó $\mathbb{P}(A_n) = 2^{-r_n}$, và
@@ -41,9 +41,9 @@ Với $c \le 1$, chuỗi phân kỳ, nhưng bổ đề thứ hai của P1 không
 
 Chứng minh bổ đề thứ hai trong P1 dùng quy tắc nhân cho vô hạn biến cố. Chứng minh sau đây chỉ dùng kỳ vọng và phương sai, thông qua bất đẳng thức Chebyshev. Gọi $N_n = \sum_{k \le n} \mathbf{1}_{A_k}$ là số biến cố trong $A_1, \ldots, A_n$ xảy ra, và đặt $m_n = \mathbb{E}[N_n] = \sum_{k \le n} \mathbb{P}(A_k)$.
 
-::: theorem thm:indep-borel-cantelli-pairwise (Bổ đề thứ hai cho các biến cố độc lập đôi một)
+::: theorem thm:indep-borel-cantelli-pairwise (Bổ đề thứ hai cho các biến cố độc lập từng đôi)
 1. Giả sử $m_n \to \infty$ và $\operatorname{Var}(N_n) / m_n^2 \to 0$. Khi đó $N_n / m_n \to 1$ theo xác suất, và $\mathbb{P}(\limsup_n A_n) = 1$.
-2. Nếu các biến cố $A_n$ độc lập đôi một và $\sum_n \mathbb{P}(A_n) = \infty$ thì $\operatorname{Var}(N_n) \le m_n$, và do đó $\mathbb{P}(\limsup_n A_n) = 1$.
+2. Nếu các biến cố $A_n$ độc lập từng đôi và $\sum_n \mathbb{P}(A_n) = \infty$ thì $\operatorname{Var}(N_n) \le m_n$, và do đó $\mathbb{P}(\limsup_n A_n) = 1$.
 :::
 
 ::: proof
@@ -53,7 +53,7 @@ và đây chính là $N_n / m_n \to 1$ theo xác suất. Gọi $N_\infty = \lim_
 $$ \mathbb{P}(N_\infty \ge K) \ge \mathbb{P}(N_n \ge m_n / 2) \ge 1 - \frac{4 \operatorname{Var}(N_n)}{m_n^2} \to 1 , $$
 và $\mathbb{P}(N_\infty \ge K) = 1$ với mỗi $K$. Các biến cố $\{N_\infty \ge K\}$ giảm về $\{N_\infty = \infty\}$ khi $K \to \infty$, nên biến cố này có xác suất $1$.
 
-Với phần 2, các hàm chỉ thị $\mathbf{1}_{A_k}$ độc lập đôi một, nên theo @prop:indep-variance-pairwise
+Với phần 2, các hàm chỉ thị $\mathbf{1}_{A_k}$ độc lập từng đôi, nên theo @prop:indep-variance-pairwise
 $$ \operatorname{Var}(N_n) = \sum_{k \le n} \mathbb{P}(A_k) \big(1 - \mathbb{P}(A_k)\big) \le m_n . $$
 Do đó $\operatorname{Var}(N_n) / m_n^2 \le 1 / m_n \to 0$, và phần 1 áp dụng được.
 :::

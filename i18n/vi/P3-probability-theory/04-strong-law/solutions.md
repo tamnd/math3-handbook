@@ -206,5 +206,5 @@ example {Ω : Type*} {m : MeasurableSpace Ω} (μ : Measure Ω) [IsProbabilityMe
     (fun i ↦ (hident i).comp (measurable_id.pow_const 2))
 ```
 
-Các bình phương nhận được bằng cách hợp các $X_i$ với ánh xạ đo được $x \mapsto x^2$. `iIndepFun.comp` giữ nguyên tính độc lập toàn phần, và `iIndepFun.indepFun` cho tính độc lập đôi một mà `strong_law_ae` yêu cầu. `IdentDistrib.comp` cho biết mỗi $X_i^2$ có phân phối của $X_0^2$. Luật mạnh trong Mathlib là dạng của Etemadi (@thm:fub-strong-law), dạng này chỉ cần tính độc lập đôi một.
+Các bình phương nhận được bằng cách hợp các $X_i$ với ánh xạ đo được $x \mapsto x^2$. `iIndepFun.comp` giữ nguyên tính độc lập toàn phần, và `iIndepFun.indepFun` cho tính độc lập từng đôi mà `strong_law_ae` yêu cầu. `IdentDistrib.comp` cho biết mỗi $X_i^2$ có phân phối của $X_0^2$. Luật mạnh trong Mathlib là dạng của Etemadi (@thm:fub-strong-law), dạng này chỉ cần tính độc lập từng đôi.
 :::

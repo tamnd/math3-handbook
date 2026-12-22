@@ -25,9 +25,9 @@ Sau chương này, bạn có thể:
 - định nghĩa các σ-đại số độc lập, và kiểm tra tính độc lập trên một π-hệ các họ sinh;
 - dùng bổ đề nhóm để chứng tỏ rằng các hàm của các khối rời nhau của một họ độc lập là độc lập;
 - đồng nhất tính độc lập với một phân phối tích, và tính kỳ vọng của các tích bằng định lý Fubini;
-- dựng $2^k - 1$ bit độc lập đôi một từ $k$ bit cân đối, và dùng chúng để khử ngẫu nhiên một thuật toán;
+- dựng $2^k - 1$ bit độc lập từng đôi từ $k$ bit cân đối, và dùng chúng để khử ngẫu nhiên một thuật toán;
 - chứng minh bổ đề thứ hai của Borel và Cantelli từ một cận cho phương sai, và chứng minh rằng chuỗi mặt ngửa liên tiếp dài nhất tăng như $\log_2 n$;
-- nhận ra các biến cố đuôi và các biến cố khả hoán, và chứng minh các luật 0-1 của Kolmogorov và của Hewitt và Savage;
+- nhận ra các biến cố đuôi và các biến cố hoán đổi được, và chứng minh các luật 0-1 của Kolmogorov và của Hewitt và Savage;
 - dùng một luật 0-1 cùng một cận để tính bán kính của một chuỗi lũy thừa ngẫu nhiên và để quyết định khi nào một bước ngẫu nhiên quay lại vô hạn lần.
 
 ## Kiến thức cần có

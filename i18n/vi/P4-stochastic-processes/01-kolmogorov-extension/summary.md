@@ -34,5 +34,5 @@ reviewed_by: ""
 | $T_0$ | một tập đếm được các tọa độ mà một biến cố phụ thuộc vào | @sec:kext-countable |
 | $P_n$ | hạch của bước $n$, từ $E^{n+1}$ đến $E$ | @sec:kext-ionescu |
 | $\lambda_n$ | phân phối của $n + 1$ số hạng đầu tiên của một dãy | @sec:kext-ionescu |
-| $\mathcal{E}_X$ | σ-đại số khả hoán của một dãy | @sec:kext-uses |
+| $\mathcal{E}_X$ | σ-đại số hoán đổi được của một dãy | @sec:kext-uses |
 | $\Lambda_\omega$ | phân phối ngẫu nhiên của định lý de Finetti | @sec:kext-uses |
