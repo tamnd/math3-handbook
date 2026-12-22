@@ -9580,3 +9580,42 @@
   home: N9/04-green-poisson/06-pgn-perron
   prerequisites: [perron-method]
   mathlib: none
+
+# N8 Fourier Analysis, Chapter 12: First applications to differential equations.
+- id: heat-kernel
+  term:
+    en: heat kernel
+    vi: nhân nhiệt
+  forms:
+    en: [heat kernels]
+    vi: [các nhân nhiệt]
+  home: N8/12-applications-to-differential-equations/02-fpde-heat
+  prerequisites: [heat-equation, fourier-transform]
+- id: wave-equation
+  term:
+    en: wave equation
+    vi: phương trình sóng
+  home: N8/12-applications-to-differential-equations/03-fpde-wave
+  prerequisites: [laplacian, fourier-transform-distribution]
+- id: poisson-kernel-half-plane
+  term:
+    en: Poisson kernel for the half-plane
+    vi: nhân Poisson cho nửa mặt phẳng
+  home: N8/12-applications-to-differential-equations/04-fpde-half-plane
+  prerequisites: [poisson-kernel, fourier-transform]
+- id: fourier-multiplier
+  term:
+    en: Fourier multiplier
+    vi: nhân tử Fourier
+  forms:
+    en: [Fourier multipliers]
+    vi: [các nhân tử Fourier]
+  home: N8/12-applications-to-differential-equations/05-fpde-multipliers
+  prerequisites: [fourier-transform-distribution, temperate-growth]
+  mathlib: TemperedDistribution.fourierMultiplierCLM
+- id: free-schrodinger-equation
+  term:
+    en: free Schrödinger equation
+    vi: phương trình Schrödinger tự do
+  home: N8/12-applications-to-differential-equations/06-fpde-schrodinger
+  prerequisites: [laplacian, fourier-multiplier]

@@ -250,6 +250,8 @@ symbols:
         meaning: the hyperplane P_alpha orthogonal to a root alpha
       - scope: N9/01-examples-classification
         meaning: the polydisc of radius r about 0 in C^n, as P_r
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the Poisson kernel for the half-plane, P_y(x) = y/(pi (x^2 + y^2))
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -456,6 +458,8 @@ symbols:
         meaning: the column group C_t of a tableau t, the permutations that keep each column of t as a set
       - scope: A9
         meaning: the root system of rank n of sp(2n)
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the function cos(2 pi t|xi|) of xi, the factor of the position in the wave equation, as C_t
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -2298,6 +2302,8 @@ symbols:
         meaning: the kick of a splitting method, as K_a
       - scope: N9
         meaning: the heat kernel on R^n at the time t, as K_t
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the heat kernel on R^n, K_t(x) = (4 pi t)^(-n/2) e^(-|x|^2/(4t))
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -2345,6 +2351,8 @@ symbols:
         meaning: the Dirichlet energy of a function u, the integral of u_x^2 + u_y^2, as E(u)
       - scope: C8/10-liouville-arnold
         meaning: the energy as a function of the actions, H = E(I)
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the energy of a solution of the wave equation at the time t
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2484,6 +2492,8 @@ symbols:
         meaning: the Green operator T_G f(t) = integral of G(t, s) f(s) w(s) ds of a Sturm-Liouville problem
       - scope: N9/05-heat-equation
         meaning: the time 1/(4a) up to which data with the growth constant a have a solution, as T_a
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the operator with the Fourier multiplier m, u -> F^{-1}(m hat u), as T_m
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -5399,6 +5409,8 @@ symbols:
         meaning: the Fourier transform of f in L^1(G) for a locally compact abelian group G, the integral of f times the conjugate of the character chi, as \hat f(\chi)
       - scope: N8/11-uncertainty
         meaning: the Fourier transform of f in L^1(R) or in L^2(R), as \hat f(\xi), and in Section 11.6 the discrete transform on Z/NZ, as \hat f(k)
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the Fourier transform of a function or of a tempered distribution f on R^n
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -6195,6 +6207,8 @@ symbols:
     local:
       - scope: N8/08-tempered-distributions
         meaning: the convolution of functions on R^n, and the convolution T * phi of a tempered distribution T with a Schwartz function phi, the function x -> T(phi(x - .))
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the convolution of functions on R^n, or of a tempered distribution with a Schwartz function
   - latex: '\square'
     meaning: the sort of the kinds in a pure type system
     concept: pure-type-system
@@ -7433,6 +7447,8 @@ symbols:
         meaning: the dual group of a finite abelian group G, its characters under multiplication, as \hat G
       - scope: N8/10-pontryagin-duality
         meaning: the dual group of a locally compact abelian group G, as \hat G
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the Fourier transform of a function or of a tempered distribution, in the space variable x only when there is also a time
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -7645,6 +7661,8 @@ symbols:
         meaning: 'one step of the Störmer-Verlet method with the step h, as S_h'
       - scope: D5/08-berlekamp-welch
         meaning: 'a syndrome'
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the function sin(2 pi t|xi|)/(2 pi|xi|) of xi, the factor of the velocity in the wave equation, as S_t
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -8208,6 +8226,8 @@ symbols:
         meaning: the map xi -> xi + t F(xi) from the start of a characteristic line to its point at the time t, written Phi_t
       - scope: N9/04-green-poisson
         meaning: the fundamental solution of the Laplacian, the potential of a point charge 1 at the origin
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the fundamental solution 1/(4 pi|x|) of -Delta on R^3
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -8479,6 +8499,8 @@ symbols:
         meaning: the infimum of the derivative of the speed F
       - scope: P4/08-branching-processes
         meaning: the mean number of children
+      - scope: N8/12-applications-to-differential-equations
+        meaning: a Fourier multiplier, a function on R^n
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -9223,6 +9245,8 @@ symbols:
         meaning: the coroot of a root alpha, the multiple of t_alpha with alpha(h_alpha) = 2
       - scope: A9/08-weyl-group
         meaning: the Coxeter number of an irreducible root system, the order of the product of all simple reflections
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the multiplier e^(-4 pi^2 i t|xi|^2) of the free Schrödinger equation, as h_t
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -10178,3 +10202,12 @@ symbols:
     meaning: the class of solutions on R^n x [0, T] with a bound |u(x, t)| <= B exp(b |x|^2)
     concept: heat-equation
     volume: N9
+  # N8 Fourier Analysis, Chapter 12
+  - latex: '\tilde P_y'
+    meaning: the conjugate kernel x/(pi (x^2 + y^2)) for the half-plane
+    concept: poisson-kernel-half-plane
+    volume: N8
+  - latex: 'g_z'
+    meaning: the heat kernel on R^n at a complex time z with positive real part
+    concept: heat-kernel
+    volume: N8

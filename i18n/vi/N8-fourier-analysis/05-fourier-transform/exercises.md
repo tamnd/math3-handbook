@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N8-fourier-analysis/05-fourier-transform/exercises.md
-source_hash: "9d20a89d"
+source_hash: "e968cf06"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ \int_{-\infty}^{\infty} e^{-|x|} \, \frac{\sin \pi x}{\pi x} \, dx = \frac{2}
 Cho $f \in \mathcal{S}(\mathbb{R})$. Giả sử $u(t, x)$ là nghiệm của $\partial_t u = \partial_x^2 u$ với $t > 0$, trong đó $u(t, \cdot) \in \mathcal{S}(\mathbb{R})$, được phép lấy đạo hàm dưới dấu tích phân, và $u(t, \cdot) \to f$ trong $L^1$ khi $t \to 0$.
 
 1. Chứng tỏ rằng $\hat u(t, \xi) = e^{-4\pi^2 t \xi^2} \hat f(\xi)$.
-2. Suy ra $u(t, \cdot) = H_t * f$ với $H_t(x) = \frac{1}{\sqrt{4\pi t}} e^{-x^2/(4t)}$, và liên hệ $H_t$ với nhân $G_\delta$ của @eq:ftr-gauss-kernel.
+2. Suy ra $u(t, \cdot) = K_t * f$ với $K_t(x) = \frac{1}{\sqrt{4\pi t}} e^{-x^2/(4t)}$, và liên hệ $K_t$ với nhân $G_\delta$ của @eq:ftr-gauss-kernel.
 :::
 
 ::: exercise exr:ftr-lean {level=2 lean=true}
