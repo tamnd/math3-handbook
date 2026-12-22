@@ -160,7 +160,7 @@ In polar coordinates the integral over $|x| > 2|y|$ of the first term is $2^n n\
 :::
 
 ::: solution exr:hcz-llogl
-*Part 1.* By the proof of @prop:hcz-symbol the truncated integrals are at most $\int |\Omega(\theta)| \big( 2 \log \frac{1}{|\omega \cdot \theta|} + C \big) d\sigma$. For $a \ge 0$ and $b \ge 0$ we have $ab \le a \log(1 + a) + e^b$. To see this, note that for fixed $a > 0$ the maximum of $ab - e^b$ over $b$ is at $b = \log a$, and it is $a \log a - a$. So $ab \le a \log(1 + a) + e^b$. With $a = 4|\Omega|$ and $b = \frac12 \log \frac{1}{|\omega \cdot \theta|}$ the integral is at most
+*Part 1.* By the proof of @prop:hcz-symbol the truncated integrals are at most $\int |\Omega(\theta)| \big( 2 \log \frac{1}{|\omega \cdot \theta|} + C \big) d\sigma$. For $a \ge 0$ and $b \ge 0$ we have $ab \le a \log(1 + a) + e^b$. To see this, note that for fixed $a > 0$ the maximum of $ab - e^b$ over $b$ is at $b = \log a$, and it is $a \log a - a$. With $a = 4|\Omega|$ and $b = \frac12 \log \frac{1}{|\omega \cdot \theta|}$ the integral is at most
 $$ \int 4|\Omega| \log(1 + 4|\Omega|) \, d\sigma + \int |\omega \cdot \theta|^{-1/2} \, d\sigma + C \int |\Omega| \, d\sigma . $$
 The second integral does not depend on $\omega$. It is finite, because $|x_1|^{-1/2}$ is integrable on the unit ball. So the truncated integrals have a bound that does not depend on $\varepsilon$, $R$ and $\xi$. The limit and the convergence on $L^2$ follow by dominated convergence, as in the proposition.
 
@@ -177,7 +177,7 @@ The function `Ratios` of the package computes $\partial_1 \partial_2 u = -R_1 R_
 | $0.2$ | $0.567$ | $0.342$ | $0.157$ | $0.477$ | $0.481$ | $0.732$ |
 | $0.1$ | $0.728$ | $0.351$ | $0.157$ | $0.470$ | $0.477$ | $0.838$ |
 
-For $p = 2$ each ratio is at most $\frac12$, because $|\xi_1 \xi_2| \le \frac12 |\xi|^2$. Near $0$ the function $f_\varepsilon$ is like $\Delta u_\varepsilon$ in @ex:hcz-endpoints, a high peak, and its ratio grows for $p$ near $1$. The function $h_\varepsilon$ is like $\Delta v_\varepsilon$, a bounded function with a corner, and its ratio grows for large $p$. For each fixed $p$ with $1 < p < \infty$ the ratios stay bounded.
+For $p = 2$ each ratio is at most $\frac12$, because $|\xi_1 \xi_2| \le \frac12 |\xi|^2$. Near $0$ the function $f_\varepsilon$ is like $\Delta u_\varepsilon$ in @ex:hcz-endpoints, a high peak, and its ratio grows for $p$ near $1$. The function $h_\varepsilon$ is like $\Delta v_\varepsilon$, a bounded function with a corner, and its ratio grows for large $p$. For each fixed $p$ with $1 < p < \infty$ the ratios stay bounded. Chapter 6 carries such bounds from $\mathbb{R}^n$ to the torus.
 :::
 
 ::: solution exr:hcz-lean

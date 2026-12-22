@@ -69,7 +69,9 @@ $$ \lVert Tf \rVert_p \le C_n \, A \max(p, p') \, \lVert f \rVert_p \qquad (f \i
 with a larger constant $C_n$. So $T$ has exactly one continuous extension to $L^p(\mathbb{R}^n)$.
 :::
 
-In part 2, $Tf$ is defined because $L^p \subseteq L^1 + L^2$: the extension to $L^1$ and the operator on $L^2$ agree on $L^1 \cap L^2$, so $T(f_1 + f_2) = Tf_1 + Tf_2$ does not depend on the choice of the parts. In part 1 the good part is treated with the bound on $L^2$. For the bad part we give up a set around the cubes, which is small, and outside this set we use @eq:hcz-subtract.
+In part 2, $Tf$ is defined because $L^p \subseteq L^1 + L^2$: the extension to $L^1$ and the operator on $L^2$ agree on $L^1 \cap L^2$, so $T(f_1 + f_2) = Tf_1 + Tf_2$ does not depend on the choice of the parts. The extensions in parts 1 to 3 agree on $L^p \cap L^q$ for $1 \le p, q < \infty$. For $f$ in both spaces let $f_i = f$ where $|x| \le i$ and $|f(x)| \le i$, and $f_i = 0$ elsewhere. Then $f_i \in L^2$, and $f_i \to f$ in both norms. So $Tf_i$ tends in measure to both values of $Tf$. We write $Tf$ for all of them.
+
+In part 1 the good part is treated with the bound on $L^2$. For the bad part we give up a set around the cubes, which is small, and outside this set we use @eq:hcz-subtract.
 
 ::: proof
 We may divide $T$ and $K$ by $A$. So let $A = 1$.
@@ -98,7 +100,7 @@ Let $p \ge 3$, so $p' \le \frac32$. For $f \in L^2 \cap L^p$ and a simple functi
 $$ \Big| \int (Tf) \, h \, dx \Big| = \Big| \int f \, (T'h) \, dx \Big| \le \lVert f \rVert_p \lVert T'h \rVert_{p'} \le \frac{6 C_n}{p' - 1} \lVert f \rVert_p \lVert h \rVert_{p'} . $$
 By @lem:hip-converse, $\lVert Tf \rVert_p \le 6 C_n (p - 1) \lVert f \rVert_p$. Since $L^2 \cap L^p$ is dense in $L^p$, the extension to $L^p$ exists and is unique (@thm:cmpl-extension).
 
-For $\frac32 < p < 3$ we interpolate again. $T$ is linear on $L^{4/3} + L^4$: on $L^{4/3} \cap L^4$, which lies in $L^2$, both definitions of $T$ are the operator on $L^2$. By the cases above, $T$ is of type $(\frac43, \frac43)$ and of type $(4, 4)$ with the constant $24 C_n$. So @thm:hip-marcinkiewicz gives the constant $2 \big( \frac{p}{p - 4/3} + \frac{p}{4 - p} \big)^{1/p} \cdot 24 C_n$. This is at most $2 \cdot 12 \cdot 24 C_n$ for these $p$.
+For $\frac32 < p < 3$ we interpolate again. $T$ is linear on $L^{4/3} + L^4$ (cut $f$ at a height: both parts are in $L^2$ if $f$ is): on $L^{4/3} \cap L^4$, which lies in $L^2$, both definitions of $T$ are the operator on $L^2$. By the cases above, $T$ is of type $(\frac43, \frac43)$ and of type $(4, 4)$ with the constant $24 C_n$. So @thm:hip-marcinkiewicz gives the constant $2 \big( \frac{p}{p - 4/3} + \frac{p}{4 - p} \big)^{1/p} \cdot 24 C_n$. This is at most $2 \cdot 12 \cdot 24 C_n$ for these $p$.
 :::
 
 The constant in part 3 has the right size at both ends. For $H$ the block $1_{[0, 1]}$ shows that it must grow at least like $\frac{1}{p - 1}$ for $p \to 1$, because $|H 1_{[0, 1]}| \ge \frac{1}{\pi x}$ for $x > 1$ and $\big( \int_1^\infty x^{-p} dx \big)^{1/p} = (p - 1)^{-1/p}$. By duality it grows at least like $p$ for $p \to \infty$.

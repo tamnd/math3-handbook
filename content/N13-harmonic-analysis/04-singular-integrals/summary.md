@@ -6,9 +6,9 @@ title: Summary
 - An operator with a bound on $L^2$ and a kernel with Hörmander's condition has the weak bound on $L^1$ and bounds on $L^p$ for $1 < p \le 2$. If the transposed kernel satisfies the condition too, the bounds hold for $1 < p < \infty$ (@thm:hcz-weak).
 - For a convolution three conditions on $K$ are enough: size, smoothness, and bounded integrals over shells. The truncations have uniform bounds, and they converge if the integrals over shells do (@thm:hcz-main).
 - A kernel $\Omega(x / |x|) |x|^{-n}$ needs $\int \Omega \, d\sigma = 0$. Its symbol has a formula (@prop:hcz-symbol). For odd $\Omega \in L^1$ the bound follows from the line (@thm:hcz-rotations).
-- The Riesz transforms have the symbols $-i \xi_j / |\xi|$. So $\lVert \partial_i \partial_j u \rVert_p \le \lVert H \rVert_p^2 \lVert \Delta u \rVert_p$ (@cor:hcz-riesz-norm), and they are the only operators that turn with the coordinates (@prop:hcz-riesz-rotation).
+- The Riesz transforms have the symbols $-i \xi_j / |\xi|$. So $\lVert \partial_i \partial_j u \rVert_p \le \lVert H \rVert_p^2 \lVert \Delta u \rVert_p$ (@cor:hcz-riesz-norm). Up to a constant factor they are the only bounded operators on $L^2(\mathbb{R}^n)$ that commute with translations and dilations and turn with the coordinates under all orthogonal maps (@prop:hcz-riesz-rotation).
 - The largest truncation is bounded at a point by maximal functions of $Tf$ and $f$ (@thm:hcz-cotlar). This gives convergence almost everywhere (@cor:hcz-pointwise).
-- All of this holds for values in Hilbert spaces, with constants that do not depend on their dimensions (@thm:hcz-vector).
+- The weak bound and the bounds on $L^p$ hold for values in Hilbert spaces of finite dimension, with constants that do not depend on the dimensions (@thm:hcz-vector).
 
 ## Symbols
 

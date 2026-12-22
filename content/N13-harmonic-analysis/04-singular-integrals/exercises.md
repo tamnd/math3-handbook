@@ -15,7 +15,7 @@ Find the symbol of $R_1 R_2$ on $\mathbb{R}^n$, and its kernel in the plane.
 :::
 
 ::: exercise exr:hcz-scaling {level=1}
-Let $T$ be the singular integral of a kernel with $K(rx) = r^{-n} K(x)$, and suppose that $\lVert Tf \rVert_q \le C \lVert f \rVert_p$ for all $f \in C^1(\mathbb{R}^n)$ with compact support. Show that $p = q$ or $T = 0$.
+Let $1 < p, q < \infty$. Let $T$ be the singular integral of a kernel with $K(rx) = r^{-n} K(x)$, and suppose that $\lVert Tf \rVert_q \le C \lVert f \rVert_p$ for all $f \in C^1(\mathbb{R}^n)$ with compact support. Show that $p = q$ or $T = 0$.
 :::
 
 ::: exercise exr:hcz-gradient {level=2}
@@ -66,7 +66,7 @@ Let $\Omega$ be continuous on $S^{n-1}$ with mean $0$, let $w(t)$ be the largest
 ::: exercise exr:hcz-llogl {level=4 source=calderonzygmund1956}
 Let $n \ge 2$, and let $\Omega$ be even with mean $0$ and $\int |\Omega| \log(2 + |\Omega|) \, d\sigma < \infty$. No smoothness is given.
 
-1. Show that the formula @eq:hcz-symbol gives a bounded $m$, and that the truncations converge on $L^2$ to the operator $T$ with the multiplier $m$.
+1. Show that the formula @eq:hcz-symbol gives a bounded $m$, and that the truncations $T_{\varepsilon,R} f$ converge in $L^2$ to the operator $T$ with the multiplier $m$.
 2. The paper shows that $R_j T$ has a kernel $\Omega_j(x / |x|) |x|^{-n}$ with $\Omega_j$ odd and integrable. Use this to bound $T$ on $L^p$ for $1 < p < \infty$.
 :::
 

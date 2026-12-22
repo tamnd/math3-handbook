@@ -26,13 +26,7 @@ $$ \int_{|x - y| > \varepsilon} \frac{f(y)}{|x - y|} \, dy = \log \frac x\vareps
 For $\varepsilon \to 0$ this grows to $\infty$ at each point of the block, and so does its norm in each $L^p$. The kernel $\frac1x$ has the same size. There the two logarithms are subtracted, and the limit $\log \frac{x}{1 - x}$ is finite.
 :::
 
-The proof of a bound has three steps, and each uses one space.
-
-1. On $L^2$ the Fourier transform decides, as in @eq:hcz-second-l2. For a general kernel we must show that the transform of the kernel is bounded.
-2. On $L^1$ no strong bound holds. A weak bound follows from step 1, because each $f \in L^1$ is a sum of a function in $L^2$ and of small parts with integral $0$. For such parts the cancellation comes from the function, and the kernel must only be smooth.
-3. For $1 < p < 2$ we interpolate, and for $p > 2$ we use duality.
-
-Section 4.2 makes the parts, Section 4.3 does steps 2 and 3, and Section 4.4 does step 1.
+The proof has three steps. On $L^2$ the Fourier transform decides, as in @eq:hcz-second-l2 (Section 4.4). On $L^1$ no strong bound holds. A weak bound follows from the one on $L^2$, because each $f$ is a sum of a function in $L^2$ and of small parts with integral $0$ (Sections 4.2 and 4.3). For $1 < p < 2$ we interpolate, and for $p > 2$ we use duality.
 
 ::: check chk:hcz-opening
 1. Show that for $i \ne j$ the constant in @eq:hcz-second-l2 can be replaced by $\frac12$.

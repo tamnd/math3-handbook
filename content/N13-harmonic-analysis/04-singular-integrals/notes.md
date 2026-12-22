@@ -4,13 +4,13 @@ title: Notes
 
 ## History
 
-In 1928 M. Riesz published his bound for the Hilbert transform on $L^p$, with a proof by analytic functions [@riesz1928]. Singular integrals in several variables were studied by Tricomi, Giraud and Mikhlin before 1940, for smooth functions or on $L^2$. In 1952 Calderón and Zygmund proved the bounds on $L^p$ with the cut of a function at a height [@calderonzygmund1952]. Their paper of 1956 contains the method of rotations and treats kernels with no smoothness [@calderonzygmund1956]. Hörmander found the integral condition on the kernel in 1960 [@hormander1960].
+In 1928 M. Riesz published his bound for the Hilbert transform on $L^p$, with a proof by analytic functions [@riesz1928]. Tricomi studied singular integrals in two variables in 1928, and Giraud and Mikhlin studied such integrals before 1952. In 1952 Calderón and Zygmund proved the bounds on $L^p$ with the cut of a function at a height [@calderonzygmund1952]. Their paper of 1956 contains the method of rotations and treats kernels with no smoothness [@calderonzygmund1956]. Hörmander found the integral condition on the kernel in 1960 [@hormander1960].
 
 The inequality for the maximal truncation is from 1955 [@cotlar1955]. Benedek, Calderón and Panzone treated values in Banach spaces in 1962 [@benedek1962]. David and Journé found the T1 theorem in 1984 [@davidjourne1984].
 
 ## Where it goes
 
-Chapter 5 uses the theorem with values in a Hilbert space to cut a function into frequency bands. Chapter 6 needs Hörmander's condition for multipliers, and Chapter 7 treats the end $p = \infty$ with $\mathrm{BMO}$. Chapter 8 treats the end $p = 1$ with Hardy spaces and the Riesz transforms, and Chapter 9 adds weights. N11 uses the bound of the second derivatives for elliptic equations.
+Chapter 5 uses the theorem with values in a Hilbert space, and Chapter 6 uses Hörmander's condition for multipliers. Chapters 7 and 8 treat the ends $p = \infty$ and $p = 1$, and Chapter 9 adds weights. N11 uses the bound of the second derivatives.
 
 ## Other books
 

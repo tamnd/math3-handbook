@@ -10,7 +10,7 @@ The function $u = e^{-|x|^2}$ on the square $|x_1|, |x_2| \le 2.5$, its Laplacia
 
 The Laplacian is the sum of the $n$ pure second derivatives, and in this sum large terms can cancel. Suppose that we know only the size of $\Delta u$ in $L^p$. Is there a constant $C$ with
 $$ \lVert \partial_i \partial_j u \rVert_p \le C \, \lVert \Delta u \rVert_p $$ {#eq:hcz-question}
-for every $u$, or can $\partial_i \partial_j u$ be much larger than $\Delta u$? For $p = 2$ the Fourier transform gives the constant $1$. For $p = 1$ and $p = \infty$ there is no such constant. The theorem of this chapter says that there is one for each $p$ with $1 < p < \infty$. It holds for all operators whose kernels have the size $|x|^{-n}$, some smoothness, and enough cancellation. This is the milestone of the book.
+for every $u$, or can $\partial_i \partial_j u$ be much larger than $\Delta u$? For $p = 2$ the Fourier transform gives the constant $1$. For $p = 1$ and $p = \infty$ there is no such constant if $n \ge 2$. The theorem of this chapter says that there is one for each $p$ with $1 < p < \infty$. It holds for all operators whose kernels have the size $|x|^{-n}$, some smoothness, and enough cancellation. This is the milestone of the book.
 
 ## Goals
 

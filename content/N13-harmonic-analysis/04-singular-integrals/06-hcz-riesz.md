@@ -42,7 +42,7 @@ $$ T_j (f_\rho) = \sum_{k=1}^n \rho_{kj} \, (T_k f)_\rho \qquad (j = 1, \dots, n
 Then there is a $c \in \mathbb{C}$ with $T_j = c R_j$ for all $j$. The Riesz transforms satisfy these conditions.
 :::
 
-The proof is @exr:hcz-riesz-rotation. In terms of the multipliers, @eq:hcz-covariance says that the vector $m = (m_1, \dots, m_n)$ satisfies $m(\rho\xi) = \rho \, m(\xi)$. So $m(\xi)$ is fixed by all $\rho$ that fix $\xi$, and it is a multiple of $\xi$. In the plane the reflections are needed: a rotation that fixes $\xi \ne 0$ is the identity, and the pair $(-R_2, R_1)$ commutes with all rotations in the sense of @eq:hcz-covariance.
+A bounded operator on $L^2(\mathbb{R}^n)$ has a bounded multiplier exactly if it commutes with translations, as Chapter 3 used on the line. The proof of the proposition is @exr:hcz-riesz-rotation. In terms of the multipliers, @eq:hcz-covariance says $m(\rho\xi) = \rho \, m(\xi)$ for $m = (m_1, \dots, m_n)$. So $m(\xi)$ is fixed by all $\rho$ that fix $\xi$, and it is a multiple of $\xi$. In the plane the reflections are needed: the pair $(-R_2, R_1)$ satisfies @eq:hcz-covariance for all rotations.
 
 ::: example ex:hcz-square (The Riesz transform of a square)
 Let $f$ be the indicator function of $Q = [0, 1]^2$. Since $\frac{x_1 - y_1}{|x - y|^3} = \partial_{y_1} \frac{1}{|x - y|}$, we can integrate over $y_1$ first. For $x$ outside $Q$ and $x_1 \ne 0, 1$
@@ -51,7 +51,7 @@ The same formula holds inside $Q$: on the circle $|x - y| = \varepsilon$ that we
 :::
 
 ::: figure fig:hcz-riesz {fig=n13-hcz-riesz width=0.95}
-The Riesz transform $R_1 f$ of the indicator function $f$ of the unit square. Left: the values in the plane, blue for positive and red for negative. They are odd about the line $x_1 = \frac12$. Right: the values on the line $x_2 = \frac12$. At the sides $x_1 = 0$ and $x_1 = 1$ (dashed) they tend to $-\infty$ and $\infty$ like a logarithm.
+The Riesz transform $R_1 f$ of the indicator function $f$ of the unit square. Left: the values in the plane, blue for positive and red for negative. The color changes at the heights $\pm 0.05$, $\pm 0.1$, $\pm 0.2$, $\pm 0.4$ and $\pm 0.8$. The values are odd about the line $x_1 = \frac12$. Right: the values on the line $x_2 = \frac12$. At the sides $x_1 = 0$ (the vertical axis) and $x_1 = 1$ (dashed) they tend to $-\infty$ and $\infty$ like a logarithm.
 :::
 
 ::: check chk:hcz-riesz

@@ -4,7 +4,7 @@ title: Homogeneous kernels
 
 Let $\Omega$ be a function on the sphere $S^{n-1}$, and let $K(x) = \Omega(x / |x|) \, |x|^{-n}$. Then $K(rx) = r^{-n} K(x)$ for $r > 0$. By polar coordinates
 $$ \int_{r < |x| < R} K(x) \, dx = \log \frac Rr \int_{S^{n-1}} \Omega \, d\sigma . $$
-So @eq:hcz-cancel holds only if $\Omega$ has mean $0$, and then the integral is $0$ for all $r$ and $R$. If moreover $\Omega$ is continuously differentiable, then $\nabla K(rx) = r^{-n-1} \nabla K(x)$. So $|\nabla K(x)| \le A |x|^{-n-1}$, and @thm:hcz-main applies with the limit $L = 0$. For these kernels we can compute the multiplier of $T$. It is called the symbol of $T$.
+So @eq:hcz-cancel holds only if $\Omega$ has mean $0$, and then the integral is $0$ for all $r$ and $R$. If moreover $\Omega$ is continuously differentiable, then $\nabla K(rx) = r^{-n-1} \nabla K(x)$. So $|\nabla K(x)| \le A |x|^{-n-1}$, and @thm:hcz-main applies with the limit $L = 0$. For these kernels we can compute the multiplier of $T$. As in Chapter 3, we call it the symbol of $T$.
 
 ::: proposition prop:hcz-symbol (The symbol of a homogeneous kernel) {lean="none: new; Mathlib has multipliers of tempered distributions, but no symbol of a singular kernel"}
 Let $\Omega$ be a bounded Borel function on $S^{n-1}$ with $\int \Omega \, d\sigma = 0$. For $\xi \ne 0$ and $\omega = \xi / |\xi|$ let
@@ -54,7 +54,7 @@ $$ \lVert H_{\theta,\varepsilon} f - H_{\theta,\varepsilon'} f \rVert_p \to 0 , 
 
 *Minkowski's integral inequality.* Let $G$ be a Borel function of $x$ and $\theta$, and let $\mu$ be a finite measure on the sphere. Then
 $$ \Big\lVert \int |G(\cdot, \theta)| \, d\mu(\theta) \Big\rVert_p \le \int \lVert G(\cdot, \theta) \rVert_p \, d\mu(\theta) . $$ {#eq:hcz-minkowski}
-Let the right side be finite. For $h \ge 0$ with $\lVert h \rVert_{p'} \le 1$ Tonelli's theorem and Hölder's inequality bound the integral of $h \int |G| \, d\mu$ by the right side. Now use @lem:hip-converse.
+Let the right side be finite. For $h \ge 0$ with $\lVert h \rVert_{p'} \le 1$ Tonelli's theorem and Hölder's inequality bound the integral of $h \int |G| \, d\mu$ by the right side. With $h$ a multiple of $1_E$ this shows that the function is integrable over each set $E$ of finite measure. Now use @lem:hip-converse.
 
 *All directions.* The function $\frac{1}{|t|} 1_{\{|t| > \varepsilon\}}$ is in $L^{p'}(\mathbb{R})$. So $\int_{|t| > \varepsilon} |f(x - t\theta)| \frac{dt}{|t|} \le C \lVert f_{x'} \rVert_p$ by Hölder's inequality, and the norm of this function of $x$ in $L^p$ of a ball of radius $\rho$ is at most $C (2\rho)^{1/p} \lVert f \rVert_p$. By @eq:hcz-minkowski with $d\mu = |\Omega| d\sigma$, the integral of $|\Omega(\theta)| \, |f(x - t\theta)| \frac{1}{|t|}$ over $\theta$ and $|t| > \varepsilon$ is finite for almost every $x$. So polar coordinates and Fubini's theorem give, first with $\theta$ and then with $-\theta$ as the variable,
 $$ T_\varepsilon f(x) = \int_{S^{n-1}} \Omega(\theta) \int_\varepsilon^\infty f(x - r\theta) \, \frac{dr}{r} \, d\sigma = - \int_{S^{n-1}} \Omega(\theta) \int_\varepsilon^\infty f(x + r\theta) \, \frac{dr}{r} \, d\sigma . $$
@@ -63,7 +63,7 @@ $$ T_\varepsilon f(x) = \frac\pi2 \int_{S^{n-1}} \Omega(\theta) \, H_{\theta,\va
 By @eq:hcz-minkowski, $\lVert T_\varepsilon f - T_{\varepsilon'} f \rVert_p \le \frac\pi2 \int |\Omega| \, \lVert H_{\theta,\varepsilon} f - H_{\theta,\varepsilon'} f \rVert_p \, d\sigma$. This tends to $0$ by dominated convergence, so the limit $Tf$ exists. In the same way $\lVert T_\varepsilon f \rVert_p \le \frac\pi2 \int |\Omega| \, \lVert H_{\theta,\varepsilon} f \rVert_p \, d\sigma$, and @eq:hcz-direction gives @eq:hcz-rotations in the limit.
 :::
 
-This is the **method of rotations**. The operator is a mean of Hilbert transforms, so its constant does not grow with the dimension if $\int |\Omega| \, d\sigma$ does not. For an even $\Omega$ the two rays would give the kernel $\frac{1}{|t|}$ on a line, which has no bound. The way out is to write an even operator with two odd ones, as the next section does for $T_{ij}$ and @exr:hcz-llogl does for rough kernels.
+This is the **method of rotations**. For an even $\Omega$ the two rays would give the kernel $\frac{1}{|t|}$ on a line, which has no bound. The way out is to write an even operator with two odd ones, as the next section does for $T_{ij}$.
 
 ::: check chk:hcz-homogeneous
 1. Compute @eq:hcz-symbol for $n = 1$ and $\Omega(\pm 1) = \pm \frac1\pi$.

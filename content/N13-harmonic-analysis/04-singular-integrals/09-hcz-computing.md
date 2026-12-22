@@ -12,7 +12,7 @@ A table of $2^{nm}$ numbers stands for a function on the cube $[0, 2^m)^n$ that 
 5. return $g$ and the stopping cubes; $b = a - g$
 :::
 
-Step 2 is needed because a stopping cube can be larger than the cube of the table. After it no larger dyadic cube has a mean above $\alpha$. Step 4 goes from large cubes to small ones, so it finds the largest cubes. The number of steps is at most a constant times the last $N$.
+Step 2 is needed because a stopping cube can be larger than the cube of the table. The number of steps is at most a constant times the last $N$.
 
 ```go file=examples/N13/singular/singular.go region=decompose
 F, S := sums(a)

@@ -50,8 +50,9 @@ assert abs(sum(map(sum, F)) - sum(map(sum, G))) < 1e-9
 assert sum(s * s for _, _, s in CUBES) <= sum(map(sum, F))
 
 ALT = ("Two unit squares in shades of gray. Left: a function with a small dark spot at the upper left and a wide gray hill "
-       "at the lower right, with the outlines of the stopping squares: small ones around the spot and larger ones on the "
-       "hill. Right: the good part, which has one gray level on each stopping square and equals f outside.")
+       "at the lower right, with the outlines of the stopping squares: one large square over the spot, another on the "
+       "hill, and small ones along their edges. Right: the good part, which has one gray level on each stopping square and "
+       "equals f outside.")
 
 
 def tone(v):
@@ -66,8 +67,8 @@ def paint(c, H):
             while e < M and tone(H[e][j]) == tone(H[i][j]):
                 e += 1
             if tone(H[i][j]) < 0.96:
-                c.region([(i / M, j / M), (e / M, j / M), (e / M, (j + 1) / M), (i / M, (j + 1) / M)], color="ink",
-                         k=tone(H[i][j]))
+                t = min(1, (j + 1.05) / M)  # rows overlap a little
+                c.region([(i / M, j / M), (e / M, j / M), (e / M, t), (i / M, t)], color="ink", k=tone(H[i][j]))
             i = e
 
 

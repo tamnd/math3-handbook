@@ -33,9 +33,9 @@ $$ \bigg| \int_{\varepsilon < |x| < R} K(x) \, e^{-2\pi i x \cdot \xi} \, dx \bi
 So $\lVert T_{\varepsilon,R} f \rVert_2 \le C_n A \lVert f \rVert_2$ for all $f \in L^2(\mathbb{R}^n)$.
 :::
 
-The proof is @exr:hcz-l2, and here is its idea. The integral at $\xi$ is split at $|x| = \frac{1}{|\xi|}$, the length of one period of the wave. For smaller $|x|$ the wave is almost $1$. So we replace it by $1$, which is allowed by @eq:hcz-cancel, and the error is at most $2\pi |x| |\xi|$ times $A |x|^{-n}$, which is integrable near $0$. For larger $|x|$ the wave oscillates. With $z = \frac{\xi}{2 |\xi|^2}$ we have $e^{-2\pi i z \cdot \xi} = -1$, so a shift by $z$ changes the sign of the wave. The integral is therefore half of an integral with $k(x) - k(x - z)$, and @lem:hcz-truncated bounds it. Each of the three conditions is used once.
+The proof is @exr:hcz-l2. The integral is split at $|x| = \frac{1}{|\xi|}$, the length of one period of the wave. For smaller $|x|$ the wave is almost $1$, and @eq:hcz-cancel applies. For larger $|x|$ a shift by $z = \frac{\xi}{2|\xi|^2}$ changes the sign of the wave. So the integral is half of one with $k(x) - k(x - z)$, and @lem:hcz-truncated bounds it. The size @eq:hcz-size bounds the error for small $|x|$, and also the shell that the shift leaves over.
 
-The bound on $L^2$ follows from Plancherel's theorem, since $T_{\varepsilon,R}$ has the multiplier in @eq:hcz-l2. Conversely, the norm of $T_{\varepsilon,R}$ on $L^2$ is the largest absolute value of this multiplier (@exr:fpde-multiplier-norm), and its value at $\xi = 0$ is the integral in @eq:hcz-cancel. So if the truncations are bounded on $L^2$ by one constant $A$, then @eq:hcz-cancel holds. The condition of cancellation is necessary.
+The bound on $L^2$ follows from Plancherel's theorem, since $T_{\varepsilon,R}$ has the multiplier in @eq:hcz-l2. The condition @eq:hcz-cancel is also necessary. Its integral is the value of this multiplier at $\xi = 0$, so its absolute value is at most the norm of $T_{\varepsilon,R}$ on $L^2$ (@exr:fpde-multiplier-norm).
 
 ## The theorem
 
@@ -69,9 +69,9 @@ The last term tends to $0$ for $\varepsilon \to 0$. So $T_\varepsilon f \to Tf$ 
 *Part 3.* Let $f \in L^2$ be $0$ outside the compact set $E$, and let $x \notin E$. For each $\varepsilon$ below the distance of $x$ from $E$ we have $T_\varepsilon f(x) = \int K(x - y) f(y) \, dy$. A subsequence of $T_\varepsilon f$ converges to $Tf$ almost everywhere, and this gives @eq:hcz-off-diagonal. Each $T_\varepsilon$ commutes with translations, so $T$ does so too.
 :::
 
-This is the **Calderón-Zygmund theorem**. The operators $T_\varepsilon$ and $T$ are called singular integrals. If $K(x - y)$ is a Calderón-Zygmund kernel, then @eq:hcz-size and @eq:hcz-smooth hold with a larger constant by @eq:hcz-kernel-hormander. So such a $K$ with @eq:hcz-cancel and a limit $L$ gives a Calderón-Zygmund operator. All constants depend only on $n$, $A$ and $p$, and $A$ enters as a factor.
+This is the **Calderón-Zygmund theorem**. The operators $T_\varepsilon$ and $T$ are called singular integrals. If $K(x - y)$ is a Calderón-Zygmund kernel, then @eq:hcz-size and @eq:hcz-smooth hold with a larger constant by @eq:hcz-kernel-hormander. So such a $K$ with @eq:hcz-cancel and a limit $L$ gives a Calderón-Zygmund operator.
 
-For $n = 1$ and $K(x) = \frac{1}{\pi x}$ the integral in @eq:hcz-cancel is $0$. For $f \in C^1(\mathbb{R})$ with compact support the limit of $T_\varepsilon f(x)$ is $Hf(x)$ for almost every $x$, by @prop:plch-principal-value. Both $T$ and $H$ are continuous on $L^2$, so $T = H$. We get the theorem of M. Riesz (@thm:hht-riesz) again, with a proof that uses no analytic functions, and one more fact that we need in the next section:
+For $n = 1$ and $K(x) = \frac{1}{\pi x}$ the integral in @eq:hcz-cancel is $0$. Here $T = H$: both are continuous on $L^2$, and for $f \in C^1(\mathbb{R})$ with compact support both are the limit of $T_\varepsilon f(x)$ for almost every $x$ (@prop:plch-principal-value). So the theorem of M. Riesz (@thm:hht-riesz) follows again, without analytic functions. We also need this:
 $$ H_\varepsilon f(x) = \frac1\pi \int_{|y| > \varepsilon} \frac{f(x - y)}{y} \, dy \ \to \ Hf \quad \text{in } L^p(\mathbb{R}) , \qquad \lVert H_\varepsilon f \rVert_p \le h_p \lVert f \rVert_p , $$ {#eq:hcz-hilbert}
 for $1 < p < \infty$, with a constant $h_p$ that does not depend on $\varepsilon$ and $f$.
 
@@ -82,7 +82,7 @@ The bound @eq:hcz-cancel does not say that the integrals have a limit.
 ::: example ex:hcz-imaginary-power (An imaginary power)
 Let $s \ne 0$ be real and $K(x) = |x|^{-n + is}$ on $\mathbb{R}^n$. Then $|K(x)| = |x|^{-n}$ and $|\nabla K(x)| = |{-n} + is| \, |x|^{-n-1}$, so the first two conditions hold (@exr:hcz-gradient). By polar coordinates
 $$ \int_{r < |x| < R} |x|^{-n + is} \, dx = n \omega_n \int_r^R t^{is - 1} \, dt = \frac{n \omega_n}{is} \big( R^{is} - r^{is} \big) . $$ {#eq:hcz-imaginary}
-This is at most $\frac{2 n \omega_n}{|s|}$ in absolute value. So the truncations are bounded on each $L^p$, $1 < p < \infty$. But $\varepsilon^{is} = e^{is \log \varepsilon}$ goes around the unit circle for $\varepsilon \to 0$, and it has no limit. In @eq:hcz-three-parts the last term is $\frac{n \omega_n}{is} (1 - \varepsilon^{is}) f(x)$, and the other two terms converge. So $T_\varepsilon f(x)$ converges for no $x$ with $f(x) \ne 0$: it approaches a circle of radius $\frac{n \omega_n}{|s|} |f(x)|$, and turns on it. @fig:hcz-truncations shows this.
+This is at most $\frac{2 n \omega_n}{|s|}$ in absolute value. So the truncations are bounded on each $L^p$, $1 < p < \infty$. But $\varepsilon^{is} = e^{is \log \varepsilon}$ goes around the unit circle for $\varepsilon \to 0$, and it has no limit. In @eq:hcz-three-parts the last term is $\frac{n \omega_n}{is} (1 - \varepsilon^{is}) f(x)$, and the other two terms converge. So for $f \in C^1(\mathbb{R}^n)$ with compact support, $T_\varepsilon f(x)$ converges for no $x$ with $f(x) \ne 0$: it approaches a circle of radius $\frac{n \omega_n}{|s|} |f(x)|$, and turns on it. @fig:hcz-truncations shows this.
 :::
 
 ::: figure fig:hcz-truncations {fig=n13-hcz-truncations width=0.95}

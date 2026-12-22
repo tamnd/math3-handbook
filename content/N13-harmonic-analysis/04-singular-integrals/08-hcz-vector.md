@@ -21,7 +21,7 @@ If we apply @thm:hcz-weak to each entry of the matrix $K$, the constants grow wi
 
 *Duality.* The adjoint $T^{\mathsf a}$ of $T$ on $L^2$ has the kernel $K(y, x)^{\mathsf a}$ off the diagonal, by the argument in part 3 of @thm:hcz-weak. The norm of a linear map is the norm of its adjoint, so the steps above hold for $T^{\mathsf a}$. Let $p \ge 3$, and let $\varphi \ge 0$ be a simple function that is $0$ outside a set of finite measure. With $e = Tf / |Tf|$, or $0$ where $Tf = 0$,
 $$ \int |Tf| \, \varphi \, dx = \int \langle Tf, \varphi e \rangle \, dx = \int \langle f, T^{\mathsf a}(\varphi e) \rangle \, dx \le 6 C_n \, p \, \lVert f \rVert_p \lVert \varphi \rVert_{p'} . $$
-So @lem:hip-converse gives the bound for $|Tf|$. For $\frac32 < p < 3$ we interpolate between $\frac43$ and $4$, again with $S$.
+For a complex simple $h$ use $\varphi = |h|$. So @lem:hip-converse gives the bound for $|Tf|$. For $\frac32 < p < 3$ we interpolate between $\frac43$ and $4$, again with $S$.
 
 *Part 2.* The proof of @lem:hcz-truncated and the bound @eq:hcz-l2 use only the triangle inequality, so they hold for the operator norm. In orthonormal bases Plancherel's theorem holds for each component, and the sum over the components gives $\lVert T_{\varepsilon,R} f \rVert_2 \le C_n A \lVert f \rVert_2$. The truncated kernel and its reflection satisfy Hörmander's condition with the constant $C_n A$. Now use part 1.
 :::
@@ -34,7 +34,7 @@ for all $N$, with one constant. By monotone convergence the same holds for infin
 
 ## The end points
 
-At $p = 1$ and $p = \infty$ the bounds on $L^p$ fail, for the Hilbert transform of a block (Section 4.3) and also for our first question.
+At $p = 1$ and $p = \infty$ the bounds on $L^p$ fail. The Hilbert transform of $1_{[0,1]}$ is $\frac1\pi \log \big| \frac{x}{x - 1} \big|$ (@exr:plch-hilbert-interval). It is not integrable at $\infty$, and not bounded near $0$ and $1$. The bounds also fail for our first question.
 
 ::: example ex:hcz-endpoints (No bound for $p = 1$ and $p = \infty$)
 In the plane let $\chi$ be a smooth function with compact support and $\chi = 1$ on the unit disk. For $0 < \varepsilon < 1$ let
@@ -47,13 +47,13 @@ On the disk $|\Delta v_\varepsilon| \le \frac92$, because $2 |x_1 x_2| \le |x|^2
 @fig:hcz-type collects what holds. At $p = 1$ the weak bound remains. For a strong bound we must make the space at the end smaller or larger. Chapter 7 shows that $T$ maps $L^\infty$ to the space $\mathrm{BMO}$ of functions of bounded mean oscillation. Chapter 8 shows that it maps the Hardy space $H^1$, a subspace of $L^1$, to $L^1$.
 
 ::: figure fig:hcz-type {fig=n13-hcz-type width=0.72}
-The type diagram of a Calderón-Zygmund operator on the diagonal $q = p$. At $\frac1p = \frac12$ (black point) the bound is a hypothesis. For $0 < \frac1p < 1$ (thick line) it is a theorem. At the open points the bound on $L^p$ fails for the Hilbert transform. For $\frac1p = 1$ there are the weak bound and $H^1 \to L^1$, and for $\frac1p = 0$ there is $L^\infty \to \mathrm{BMO}$.
+The type diagram of a Calderón-Zygmund operator on the diagonal $q = p$. At $\frac1p = \frac12$ (black point) the bound is a hypothesis, and for $0 < \frac1p < 1$ (thick line) it is a theorem. At the open points it fails for the Hilbert transform, and the labels show what holds there.
 :::
 
-A bound on $L^2$ was a hypothesis in this theory. For a convolution the condition @eq:hcz-cancel gives it. For other kernels there is a criterion.
+For a convolution, @eq:hcz-cancel gives the bound on $L^2$. For other kernels there is a criterion.
 
 ::: remark rem:hcz-t1 (The T1 theorem)
-Let $T$ be a continuous linear map from $\mathcal{S}(\mathbb{R}^n)$ to $\mathcal{S}'(\mathbb{R}^n)$ that has a Calderón-Zygmund kernel off the diagonal. The **T1 theorem** says that $T$ extends to a bounded operator on $L^2(\mathbb{R}^n)$ if and only if three things hold [@davidjourne1984]. The functions $T1$ and $T'1$, which one must define with care, are in $\mathrm{BMO}$. Also $|\langle T\varphi, \psi \rangle| \le C r^n$ for all $\varphi$ and $\psi$ that are smooth bumps of height $1$ on the same ball of radius $r$, with one $C$ for all balls. So it is enough to test $T$ on the function $1$ and on bumps. We do not use this theorem.
+Let $T$ be a continuous linear map from $\mathcal{S}(\mathbb{R}^n)$ to $\mathcal{S}'(\mathbb{R}^n)$. Let $K$ be a Calderón-Zygmund kernel with $\langle T\varphi, \psi \rangle = \iint K(x, y) \varphi(y) \psi(x) \, dy \, dx$ for all $\varphi$, $\psi \in C_c^\infty(\mathbb{R}^n)$ with disjoint supports. The **T1 theorem** says that $T$ extends to a bounded operator on $L^2(\mathbb{R}^n)$ if and only if three things hold [@davidjourne1984]. The functions $T1$ and $T'1$, which one must define with care, are in $\mathrm{BMO}$. Also $|\langle T\varphi, \psi \rangle| \le C r^n$ for all $\varphi$ and $\psi$ that are smooth bumps of height $1$ on the same ball of radius $r$, with one $C$ for all balls. So it is enough to test $T$ on the function $1$ and on bumps. We do not use this theorem.
 :::
 
 ::: check chk:hcz-vector

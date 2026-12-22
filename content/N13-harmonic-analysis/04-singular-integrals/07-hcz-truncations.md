@@ -10,7 +10,7 @@ The integral converges absolutely, as in Section 4.4. For fixed $x$ it is contin
 In this section $T^*$ is the maximal truncation. It is not the adjoint of $T$. It is not linear, but it is sublinear.
 :::
 
-For the Hilbert transform Chapter 3 proves Cotlar's inequality $H^* f \le C (M(Hf) + Mf)$ (@thm:hht-cotlar). The general form has a power $r < 1$. With it the inequality is also useful for $f \in L^1$, where $M(Tf)$ can be infinite everywhere.
+For the Hilbert transform Chapter 3 proves Cotlar's inequality $H^* f \le C (M(Hf) + Mf)$ (@thm:hht-cotlar). It follows there from a form with the power $\frac12$, and here we allow each power $r < 1$. With the power the inequality is also useful for $f \in L^1$, where $M(Tf)$ can be infinite everywhere.
 
 ::: theorem thm:hcz-cotlar (Cotlar's inequality) {lean="none: new; the Carleson project proves a form of it, but Mathlib does not"}
 Let $T$ be a Calderón-Zygmund operator with the constants $A$ and $\delta$.
@@ -26,7 +26,7 @@ The idea is to compare $T_\varepsilon f(x)$ with $Tf$ at the points $w$ near $x$
 ::: proof
 *Part 1.* Let $f_1 = f$ on $\{|x - y| \le \varepsilon\}$, $f_1 = 0$ elsewhere, and $f_2 = f - f_1$. Let $B = B_{\varepsilon/2}(x)$. By @prop:hcz-kernel-formula almost every $w \in B$ satisfies $Tf_2(w) = \int K(w, y) f_2(y) \, dy$. For $|x - y| > \varepsilon$ we have $|x - y| > 2|x - w|$, so condition 3 of @def:hcz-kernel gives
 $$ |T_\varepsilon f(x) - Tf_2(w)| \le A \Big( \frac\varepsilon2 \Big)^\delta \int_{|x - y| > \varepsilon} \frac{|f(y)|}{|x - y|^{n + \delta}} \, dy \le \frac{2^n \omega_n}{2^\delta - 1} \, A \, Mf(x) . $$
-For the last step cut the domain into the shells $2^k \varepsilon < |x - y| \le 2^{k+1} \varepsilon$. On such a shell the integral is at most $(2^k \varepsilon)^{-n-\delta} \, \omega_n (2^{k+1} \varepsilon)^n \, Mf(x)$. Since $Tf_2 = Tf - Tf_1$, we get for almost every $w \in B$
+For the last step cut the domain into the shells $2^k \varepsilon < |x - y| \le 2^{k+1} \varepsilon$. On such a shell the integral is at most $(2^k \varepsilon)^{-n-\delta} \, \omega_n (2^{k+1} \varepsilon)^n \, Mf(x)$. The function $f_1$ is in $L^1 \cap L^p$, and both extensions of $T$ agree there, as we saw after @thm:hcz-weak. Since $Tf_2 = Tf - Tf_1$, we get for almost every $w \in B$
 $$ |T_\varepsilon f(x)| \le |Tf(w)| + |Tf_1(w)| + C A \, Mf(x) . $$
 Take the $r$-th power, which is subadditive for $r < 1$, and the mean over $w \in B$. The first term gives at most $M(|Tf|^r)(x)$. The second is bounded by @prop:hmx-kolmogorov and the weak bound for $f_1 \in L^1$:
 $$ \frac{1}{|B|} \int_B |Tf_1|^r \, dw \le \frac{1}{1 - r} \Big( \frac{C A}{|B|} \lVert f_1 \rVert_1 \Big)^r \le \frac{1}{1 - r} \big( 2^n C A \, Mf(x) \big)^r . $$
