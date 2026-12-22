@@ -18,7 +18,7 @@ After this chapter you can:
 - compute with $p$-adic numbers by their digits;
 - find a root of a polynomial in $\mathbb{Z}_p$ from a good approximation, and say how fast Newton's method converges;
 - bound the number of zeros of a $p$-adic power series, and use the bound to solve $x^2 + 7 = 2^n$;
-- decide whether a conic $ax^2 + by^2 + cz^2 = 0$ has a rational point by a look at finitely many fields $\mathbb{Q}_p$;
+- decide whether a conic $ax^2 + by^2 + cz^2 = 0$ has a rational point by a look at $\mathbb{R}$ and finitely many fields $\mathbb{Q}_p$;
 - list all absolute values on a number field, and read the primes over $p$ and the products $ef$ from a factorization over $\mathbb{Q}_p$.
 
 ## Prerequisites

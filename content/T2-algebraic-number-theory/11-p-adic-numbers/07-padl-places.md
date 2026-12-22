@@ -6,7 +6,7 @@ Let $K$ be a number field of degree $n$. Which absolute values does $K$ have?
 
 ## The completion at a prime
 
-Let $\mathfrak{p}$ be a prime of $K$ over $p$, with ramification index $e$ and residue degree $f$. For $x \in K^\times$ let $v_{\mathfrak{p}}(x)$ be the exponent of $\mathfrak{p}$ in the ideal $(x)$. This is a discrete valuation, and its ring is the localization of $\mathcal{O}_K$ at $\mathfrak{p}$ (A7, @prop:dede-local). So
+Let $\mathfrak{p}$ be a prime of $K$ over $p$, with ramification index $e$ and residue degree $f$. For $x \in K^\times$ let $v_{\mathfrak{p}}(x)$ be the exponent of $\mathfrak{p}$ in the ideal $(x)$. This is a discrete valuation, and its ring is the localization of $\mathcal{O}_K$ at $\mathfrak{p}$ (A7, @prop:dede-local and @eq:dede-ideal-valuation). So
 $$ \lvert x \rvert_{\mathfrak{p}} = (\operatorname{N}\mathfrak{p})^{-v_{\mathfrak{p}}(x)} $$ {#eq:padl-prime-value}
 is a nonarchimedean absolute value on $K$. Let $K_{\mathfrak{p}}$ be the completion, a field by @lem:padl-completion, and let $\mathcal{O}_{\mathfrak{p}}$ be its closed unit ball. We fix $\pi \in \mathcal{O}_K$ with $v_{\mathfrak{p}}(\pi) = 1$. As for $\mathbb{Z}_p$, the ring $\mathcal{O}_{\mathfrak{p}}$ is a discrete valuation ring with uniformizer $\pi$.
 
@@ -67,7 +67,7 @@ An embedding $\sigma \colon K \to \mathbb{C}$ gives the absolute value $\lvert \
 2. It is enough to take $x \in \mathcal{O}_K$, since every element of $K^\times$ is a quotient of such elements. Only the primes that divide $(x)$ have $\lvert x \rvert_{\mathfrak{p}} \neq 1$. The norm of ideals is multiplicative (@thm:idfn-norm-multiplicative). So the product over all primes is $1/\operatorname{N}(x\mathcal{O}_K)$, and this is $1/\lvert \operatorname{N}(x) \rvert$ by @prop:idfn-norm-principal. The product over the embeddings is $\lvert \operatorname{N}(x) \rvert$ by @prop:nrmd-embeddings.
 :::
 
-So the places of $K$ lie over the places of $\mathbb{Q}$, and over each of them the local degrees have the sum $n$ (@fig:padl-places). For $\infty$ this is $r + 2s = n$ with $r$ real and $s$ pairs of complex embeddings.
+So the places of $K$ lie over the places of $\mathbb{Q}$, and over each of them the local degrees have the sum $n$ (@fig:padl-places). For $\infty$ this is $r_1 + 2r_2 = n$ with $r_1$ real embeddings and $r_2$ pairs of complex ones.
 
 ::: figure fig:padl-places {fig=t2-padl-places width=0.95}
 The places of $\mathbb{Q}(\sqrt[3]2)$ over the places $2, 3, 5, 7, 31, \infty$ of $\mathbb{Q}$. Each box has the local degree as its width, so all columns have the width $3$.

@@ -84,7 +84,7 @@ Sums and products are computed as in school, from the lowest place on, with carr
 The sum and the product of $\frac13$ and $\frac72$ in $\mathbb{Q}_5$, with six digits. The lowest digit stands on the right, and the small numbers are the carries.
 :::
 
-A computer keeps finitely many digits. In @alg:padl-arithmetic a number $x$ is stored as $p^v u$ with $u$ known modulo $p^n$. If $u$ is a unit, then $n$ is the number of correct digits. A sum can lose digits: if $x$ and $y$ are known with six digits and their first four digits are opposite, then $x + y$ has two known digits.
+A computer keeps finitely many digits. In @alg:padl-arithmetic a number $x$ is stored as $p^v u$ with $u$ known modulo $p^n$. If $u$ is a unit, then $n$ is the number of correct digits. A sum can lose digits: if the units $x$ and $y$ are known with six digits and $x + y$ has the valuation $4$, then $x + y$ has two known digits.
 
 ::: algorithm alg:padl-arithmetic (Arithmetic with stated precision)
 Input: two $p$-adic numbers $p^v(u + O(p^n))$ in the form of the type `Num`. Output: their sum and their product with the digits that are certain.

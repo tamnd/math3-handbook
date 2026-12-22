@@ -96,7 +96,7 @@ Let $x$ be a nonzero rational number. Then $\lvert x \rvert_p = 1$ for all prime
 $$ \lvert x \rvert_\infty \cdot \prod_p \lvert x \rvert_p = 1 . $$ {#eq:padl-product}
 :::
 
-This is the **product formula**. It is the unique factorization of $x$ in another form (@exr:padl-product). It says that a rational number cannot be small at all places. This is the reason for the exact powers $\lvert p \rvert_p = p^{-1}$: with another choice of the exponents $s$ the product would not be $1$.
+This is the **product formula**. It is the unique factorization of $x$ in another form (@exr:padl-product). It says that a rational number cannot be small at all places. This is the reason for the exact powers $\lvert p \rvert_p = p^{-1}$: if we keep the usual absolute value at $\infty$, then every other choice of the exponents $s$ breaks the formula.
 
 ::: check chk:padl-absolute-values
 1. Find $\lvert x \rvert$ for $x = \frac{18}{25}$ at all places of $\mathbb{Q}$, and check the product formula.
