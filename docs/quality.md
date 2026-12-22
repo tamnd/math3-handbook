@@ -117,6 +117,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | I004 | No word of the banned list of the language | fault |
 | I005 | The text of a translation is in Unicode NFC | fault |
 | I006 | Each label of a figure of a translated volume is in the sidecar of its program, and each entry of a sidecar is a label of its figures | warning |
+| I007 | Each name in the map `alt:` of a sidecar is a figure of its program, with its alt as text | fault |
 
 ### The web reader (P)
 
