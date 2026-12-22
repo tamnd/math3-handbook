@@ -1,7 +1,7 @@
 ---
 title: "Nén một bức ảnh"
 source: content/C6-signal-processing/08-image-processing/07-imgp-jpeg.md
-source_hash: "7450fed7"
+source_hash: "1cd3f087"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ và không điểm ảnh nào sai lệch quá $1$.
 Từ trái sang phải: một bức ảnh có $96 \times 96$ điểm ảnh, và chính bức ảnh đó sau @alg:imgp-jpeg với các tỉ lệ $0.4$, $2$ và $8$.
 :::
 
-Trong $9216$ hệ số có $1370$, $745$ và $336$ hệ số khác $0$. Căn của sai số bình phương trung bình là $3.05$, $7.05$ và $13.04$ mức xám. Ở tỉ lệ $8$, các gợn sóng lấp đầy mỗi khối có một cạnh. Các sóng con của Mục 7.9 tránh được các khối.
+Trong $9216$ hệ số có $1370$, $745$ và $336$ hệ số khác $0$. Căn của sai số bình phương trung bình là $3.05$, $7.05$ và $13.04$ mức xám. Ở tỉ lệ $8$, các gợn sóng lấp đầy mỗi khối có một cạnh. Các sóng con của @sec:wvlt-image tránh được các khối.
 
 ::: check chk:imgp-jpeg
 1. Mọi điểm ảnh của một khối có giá trị $140$. $Y$ là gì, và tệp chứa gì với tỉ lệ $1$?

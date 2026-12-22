@@ -1,7 +1,7 @@
 ---
 title: "Hình tròn và cái trống"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/03-psv-disc.md
-source_hash: "bfd3e638"
+source_hash: "2408d615"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ func Zeros(m int, max float64) []float64 {
 ```
 
 ::: check chk:psv-disc
-1. Ba trị riêng thấp nhất của một hình tròn bán kính $2$, kể cả bội, là những số nào?
+1. Ba trị riêng khác nhau thấp nhất của một hình tròn bán kính $2$ là những số nào, và bội của chúng là bao nhiêu?
 2. Vì sao cần điều kiện “$R$ bị chặn gần $0$”, và chứng minh dùng nó ở đâu?
 3. Khai triển $f = 1$ theo các hàm $J_0(j_{0,k} r)$. Hãy dùng $\big( x J_1(x) \big)' = x J_0(x)$.
 4. Một cái trống có âm thấp nhất $100$ Hz được thay bằng một cái trống có bán kính gấp đôi và cùng $c$. Tìm hai âm thấp nhất của nó.

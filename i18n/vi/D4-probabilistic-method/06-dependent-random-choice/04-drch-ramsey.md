@@ -1,7 +1,7 @@
 ---
 title: Số Ramsey của đồ thị hai phía thưa
 source: content/D4-probabilistic-method/06-dependent-random-choice/04-drch-ramsey.md
-source_hash: "387e77f5"
+source_hash: "daf07f69"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ D1 Chương 14 định nghĩa [[ramsey-number|số Ramsey]] $R(s, t)$ cho các �
 
 ::: definition def:drch-graph-ramsey (Số Ramsey của đồ thị)
 Cho $H$ là một đồ thị. **Số Ramsey của đồ thị** $H$, ký hiệu $r(H)$, là số nguyên dương nhỏ nhất $N$ sao cho mọi cách tô các cạnh của $K_N$ bằng màu đỏ và màu xanh đều có một bản sao [[monochromatic|đơn sắc]] của $H$. Một bản sao đơn sắc là một [[subgraph|đồ thị con]] của $K_N$, đẳng cấu với $H$, có mọi cạnh cùng một màu.
+:::
+
+::: lean def:drch-graph-ramsey
 :::
 
 Cho $H$ có $k$ đỉnh. Khi đó $H$ là một đồ thị con của $K_k$, nên $r(H) \le R(k, k)$, và $r(H)$ tồn tại theo @thm:ramsey-finite. Ngoài ra $r(H) \ge k$, vì $K_{k-1}$ có quá ít đỉnh. Với đồ thị đầy đủ, $r(K_k) = R(k, k)$, và $R(k, k) > 2^{k/2}$ theo @thm:erdos-lower-bound. Vậy $r(H)$ có thể lớn theo hàm mũ của số đỉnh của $H$.

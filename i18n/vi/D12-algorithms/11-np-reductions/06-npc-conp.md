@@ -1,7 +1,7 @@
 ---
 title: "coNP và những gì còn mở"
 source: content/D12-algorithms/11-np-reductions/06-npc-conp.md
-source_hash: "caa1f2cc"
+source_hash: "5d94dcdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một chứng chỉ chứng minh một câu trả lời có. Với CLIQUE, một
 
 ::: definition def:npc-class-conp (Lớp coNP)
 **Lớp coNP** là tập các bài toán quyết định $L$ sao cho $\overline L \in \mathrm{NP}$.
+:::
+
+::: lean def:npc-class-conp
 :::
 
 Vậy $L \in \mathrm{coNP}$ khi các thể hiện không của nó có chứng chỉ mà một bộ kiểm chứng kiểm tra được trong thời gian đa thức. Các đồ thị không có chu trình Hamilton tạo thành một bài toán trong coNP. Các số nguyên tố cũng vậy, vì phần bù của chúng, gồm các hợp số và các xâu không phải là số ở đúng dạng, thuộc NP. Một bài toán là coNP-đầy đủ nếu nó thuộc coNP và mọi bài toán trong coNP đều quy dẫn được về nó. Vì $x \in A \iff f(x) \in B$ cũng chính là $x \in \overline A \iff f(x) \in \overline B$, một phép quy dẫn từ $A$ tới $B$ cũng là một phép quy dẫn từ $\overline A$ tới $\overline B$. Vậy phần bù của một bài toán NP-đầy đủ là coNP-đầy đủ. Các đồ thị không có chu trình Hamilton là một ví dụ, một khi Chương 12 chỉ ra rằng HAM-CYCLE là NP-đầy đủ.

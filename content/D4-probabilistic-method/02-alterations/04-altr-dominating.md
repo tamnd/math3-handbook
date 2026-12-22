@@ -6,6 +6,9 @@ title: Dominating sets
 A set $D$ of vertices of a graph $G$ is a **dominating set** if each vertex of $G$ is in $D$ or has a neighbor in $D$. The [domination number]{.idx} $\gamma(G)$ is the least size of a dominating set of $G$.
 :::
 
+::: lean def:altr-dominating-set
+:::
+
 The set of all vertices dominates, so $\gamma(G) \le n$. Let $\Delta$ be the maximum degree. Each vertex dominates at most $\Delta + 1$ vertices, so $\gamma(G) \ge n / (\Delta + 1)$. A random set dominates most vertices when its vertices have many neighbors, and a repair step adds the vertices that it misses.
 
 ::: theorem thm:altr-dominating (Dominating sets by a random set) {lean="none: a random set with a real probability and the estimate `(1 - p)^(δ + 1) ≤ exp(-p(δ + 1))`; the proof is long"}

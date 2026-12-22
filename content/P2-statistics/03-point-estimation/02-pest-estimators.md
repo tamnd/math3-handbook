@@ -10,12 +10,18 @@ A factory numbers its machines $1, 2, \dots, N$ in the order it makes them. Sara
 Let $\{P_\theta : \theta \in \Theta\}$ be a model for the data $X$, and let $g(\theta)$ be the number we want to know. An **estimator** of $g(\theta)$ is a statistic $T = t(X)$ used to guess $g(\theta)$. Here $t$ is a known function on the sample space, and it does not depend on $\theta$. The value $t(x)$ at the observed data is the estimate.
 :::
 
+::: lean def:pest-estimator
+:::
+
 The definition asks little: the constant $T = 7$ is an estimator. The quality of an estimator is not in the definition. It comes from the law of $T$ under each $P_\theta$, which Chapter 2 calls the [[sampling-distribution|sampling distribution]] of $T$ (@def:sdist-sampling-distribution). An estimator of $\theta$ is often written $\hat\theta$, and $\hat\theta_n$ when we want to show the size $n$ of the sample.
 
 ::: definition def:pest-bias (Bias and unbiased estimators)
 Let $T$ be an estimator of $g(\theta)$ with $E_\theta |T| < \infty$ for each $\theta$. The **bias** of $T$ is the function
 $$ b_T(\theta) = E_\theta T - g(\theta) , \qquad \theta \in \Theta . $$
 The estimator is **unbiased** when $b_T(\theta) = 0$ for every $\theta \in \Theta$.
+:::
+
+::: lean def:pest-bias
 :::
 
 ::: example ex:pest-mean-variance-bias
@@ -45,6 +51,9 @@ The **mean squared error** of an estimator $T$ of $g(\theta)$ is the function
 $$ \operatorname{MSE}_T(\theta) = E_\theta \big( T - g(\theta) \big)^2 , \qquad \theta \in \Theta . $$
 :::
 
+::: lean def:pest-mse
+:::
+
 The square root of the variance of $T$ is the [[standard-error|standard error]] of $T$. The next theorem splits the mean squared error into a part from the bias and a part from the variance.
 
 ::: theorem thm:pest-bias-variance (Bias and variance)
@@ -56,6 +65,9 @@ $$ \operatorname{MSE}_T(\theta) = \operatorname{Var}_\theta T + b_T(\theta)^2 . 
 Fix $\theta$ and put $m = E_\theta T$. Then $T - g(\theta) = (T - m) + b_T(\theta)$, where $b_T(\theta) = m - g(\theta)$ is a number. Square and take the mean:
 $$ E_\theta (T - g(\theta))^2 = E_\theta (T - m)^2 + 2 b_T(\theta) \, E_\theta (T - m) + b_T(\theta)^2 . $$
 The middle term is 0, because $E_\theta(T - m) = 0$. The first term is $\operatorname{Var}_\theta T$ (@def:variance).
+:::
+
+::: lean thm:pest-bias-variance
 :::
 
 So an estimator can fail in two ways. Its values can be centred away from the target, or they can be spread widely around their centre. @fig:pest-bias-variance shows the four cases. For an unbiased estimator the mean squared error is the variance.

@@ -1,0 +1,11 @@
+key: ville1958
+type: report
+authors: [Jean Ville]
+last_names: [Ville]
+title: Theory and applications of the notion of complex signal
+series: Report T-92, translated from the French by I. Selin
+publisher: The RAND Corporation, Santa Monica
+year: 1958
+url: https://www.rand.org/pubs/translations/T92.html
+open: true
+note: English translation of a French paper of 1948. Defines a distribution of the energy of a signal over time and frequency, and the instantaneous frequency by the complex (analytic) signal.

@@ -53,6 +53,9 @@ $$ g'(0) = \varphi_{f(w)}'(f(w)) \, f'(w) \, \varphi_{-w}'(0) = \frac{f'(w) (1 -
 In the case of equality $g$ is a turn by the Schwarz lemma, so $f = \varphi_{-f(w)} \circ g \circ \varphi_w$ is an automorphism.
 :::
 
+::: lean thm:conf-schwarz-pick
+:::
+
 The **Schwarz-Pick lemma** says that the quantity $\rho(z, w) = \big| \frac{z - w}{1 - \bar w z} \big|$ does not grow under holomorphic maps of the disc into itself, and that the automorphisms keep it. The second form measures lengths: a short curve at $z$ of Euclidean length $\ell$ has the "size" $\frac{2 \ell}{1 - |z|^2}$, and holomorphic maps do not increase it. The factor $2$ is a convention that makes the curvature of the geometry equal to $-1$.
 
 ## The hyperbolic distance
@@ -73,6 +76,9 @@ Let $f \colon \mathbb{D} \to \mathbb{D}$ be holomorphic. Then $d(f(z), f(w)) \le
 
 ::: proof
 The function $t \mapsto 2 \operatorname{artanh} t$ increases on $[0, 1)$, so the first claim is @thm:conf-schwarz-pick. An automorphism $f$ and its inverse both do not increase $d$, so $f$ keeps $d$.
+:::
+
+::: lean cor:conf-hyperbolic-contraction
 :::
 
 With this distance the disc becomes a model of the hyperbolic plane of non-Euclidean geometry. The geodesics are the diameters and the arcs of circles that meet the unit circle at right angles, such as the images of the radii in @fig:conf-disc-automorphism. G2 treats this geometry, and here we use only the distance.

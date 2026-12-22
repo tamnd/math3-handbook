@@ -1,7 +1,7 @@
 ---
 title: Mã bằng phép xóa
 source: content/D4-probabilistic-method/02-alterations/06-altr-codes.md
-source_hash: "5571cee6"
+source_hash: "998503bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ từ.
 Đặt $V = V(n, d - 1)$ và $q = 1/V$. Đưa mỗi từ của $\{0, 1\}^n$ vào một tập $S$ với xác suất $q$, độc lập với các từ khác. Gọi một cặp $\{u, v\}$ gồm hai từ phân biệt là gần nếu $d_H(u, v) \le d - 1$. Mỗi từ gần với $V - 1$ từ khác, nên có $2^n (V - 1)/2$ cặp gần. Một cặp gần nằm trong $S$ với xác suất $q^2$. Cho $Y$ là số cặp gần nằm trong $S$. Theo tính tuyến tính của kỳ vọng,
 $$ \mathbb{E} \bigl[ \lvert S \rvert - Y \bigr] = 2^n q - \frac{2^n (V - 1)}{2} q^2 \ge \frac{2^n}{V} - \frac{2^n}{2V} = \frac{2^{n - 1}}{V} . $$
 Cố định một kết cục với $\lvert S \rvert - Y$ ít nhất bằng giá trị trung bình này. Bỏ một từ của mỗi cặp gần trong $S$. Có nhiều nhất $Y$ từ bị bỏ, và không còn cặp gần nào. Do đó các từ còn lại tạo thành một mã có khoảng cách nhỏ nhất ít nhất $d$ và có ít nhất $2^{n - 1}/V$ từ.
+:::
+
+::: lean thm:altr-codes
 :::
 
 Chứng minh này chính là chứng minh của @thm:altr-independent trên một đồ thị khác. Các từ là các đỉnh, các cặp gần là các cạnh, và mọi đỉnh có bậc $V - 1$. Một cách chọn tham lam cho kết quả tốt hơn gấp 2 lần. Lấy một từ bất kỳ, bỏ mọi từ gần với nó, và lặp lại. Mỗi bước bỏ nhiều nhất $V$ từ, nên có ít nhất $2^n / V$ bước. Đây là cận Gilbert-Varshamov [@gilbert1952].

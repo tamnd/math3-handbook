@@ -1,7 +1,7 @@
 ---
 title: Tính chất đơn điệu và ngưỡng
 source: content/D4-probabilistic-method/04-random-graphs/02-gnp-monotone.md
-source_hash: "168bfba0"
+source_hash: "3955eae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $Q$ là một tính chất của các đồ thị trên $[n]$, đóng với 
 4. $Q$ là *không tầm thường* nếu nó chứa một đồ thị nào đó trên $[n]$ nhưng không chứa tất cả các đồ thị đó.
 
 Một dãy $Q = (Q_n)$ là tăng, giảm hay không tầm thường khi $Q_n$ có tính chất đó, với mọi $n$ đủ lớn.
+:::
+
+::: lean def:gnp-monotone
 :::
 
 Chứa một tam giác và liên thông là các tính chất tăng, tức là các [tính chất đồ thị tăng]{.idx}, còn không chứa tam giác là một tính chất giảm. Một tính chất tăng không tầm thường chứa $K_n$ nhưng không chứa đồ thị rỗng.
@@ -59,6 +62,9 @@ Cho $Q = (Q_n)$ là một tính chất tăng không tầm thường. Một hàm 
 
 1. nếu $p / p^* \to 0$ thì $\mathbb{P}_p(Q_n) \to 0$;
 2. nếu $p / p^* \to \infty$ thì $\mathbb{P}_p(Q_n) \to 1$.
+:::
+
+::: lean def:gnp-threshold
 :::
 
 Một ngưỡng là một cấp độ lớn: với $p^*$ là ngưỡng, mỗi $a p^*$ với một hằng số $a > 0$ cũng là một ngưỡng.

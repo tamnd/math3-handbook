@@ -1,7 +1,7 @@
 ---
 title: Xích Markov thời gian liên tục và hàng đợi
 source: content/P4-stochastic-processes/06-chains-queues/index.md
-source_hash: "6ab8640a"
+source_hash: "11aafbfd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Số người gọi, đang chờ hoặc đang được phục vụ, trong một 
 
 P3 đã dựng những xích như vậy trên các tập trạng thái hữu hạn, từ một xích nhảy và các đồng hồ mũ. Chương này làm việc trên các tập đếm được. Khi đó xuất hiện một hiện tượng mới: xích có thể thực hiện vô hạn bước nhảy trong một thời gian hữu hạn. Nửa sau của chương áp dụng lý thuyết cho các hàng đợi nhiều người phục vụ và cho các mạng hàng đợi.
 
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy. Mọi dữ liệu của chương này đều là dữ liệu mô phỏng.
+Mọi dữ liệu của chương này đều là dữ liệu mô phỏng.
 
 ## Mục tiêu
 

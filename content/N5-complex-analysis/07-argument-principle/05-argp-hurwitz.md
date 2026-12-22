@@ -19,6 +19,9 @@ Part 1. The limit $f$ is holomorphic by @thm:cif-weierstrass. The circle is comp
 Part 2. Suppose that $f(a) = 0$. Since $f$ is not identically $0$ on the region $U$, its zeros are isolated (@prop:cif-zeros-isolated), so there is $r > 0$ with $\bar D(a, r) \subseteq U$ and no zero of $f$ on $\bar D(a, r)$ except $a$. By part 1, $f_n$ has a zero in $D(a, r)$ for large $n$, a contradiction.
 :::
 
+::: lean thm:argp-hurwitz
+:::
+
 We call @thm:argp-hurwitz **Hurwitz's theorem**. Part 1 with small $r$ says that the zeros of $f_n$ converge to the zeros of $f$, and that each zero of $f$ attracts as many zeros of $f_n$ as its order.
 
 ::: example ex:argp-hurwitz-examples (The hypotheses are needed)

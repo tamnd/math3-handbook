@@ -1,7 +1,7 @@
 ---
 title: "Theo đuổi cơ sở"
 source: content/C6-signal-processing/09-sparse-representations/08-sprs-basis-pursuit.md
-source_hash: "450cd14a"
+source_hash: "3d611da0"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Tỉ lệ các vectơ mà mỗi phương pháp tìm được trong số $50$ vec
 
 Cả hai phương pháp tìm được mọi vectơ với $k \le 9$, gấp ba lần giới hạn của các định lý. Với $k = 20$, phương pháp tham lam tìm được $23$ trong số $50$ vectơ, còn theo đuổi cơ sở vẫn tìm được tất cả. Với $k = 25$, các số này là $0$ và $26$. Thứ tự này không phải là một quy luật. Với các thành phần có độ lớn $1, \frac45, (\frac45)^2, \dots$ và $k = 25$, phương pháp tham lam tìm được cả $50$ vectơ, còn theo đuổi cơ sở tìm được $31$ (@exr:sprs-compute).
 
-Nếu $y$ có nhiễu, ràng buộc $Ax = y$ quá chặt. Khi thay ràng buộc bằng một số hạng phạt, bài toán trở thành [[lasso]] (@def:prox-lasso). Mục 10.5 cho cận của sai số với dạng có ràng buộc $\lVert Az - y \rVert \le \varepsilon$, và chỉ ra hai dạng liên hệ với nhau thế nào.
+Nếu $y$ có nhiễu, ràng buộc $Ax = y$ quá chặt. Khi thay ràng buộc bằng một số hạng phạt, bài toán trở thành [[lasso]] (@def:prox-lasso). @sec:cpsr-stable cho cận của sai số với dạng có ràng buộc $\lVert Az - y \rVert \le \varepsilon$, và chỉ ra hai dạng liên hệ với nhau thế nào.
 
 ::: check chk:sprs-basis-pursuit
 1. Theo đuổi cơ sở trả về gì nếu các cột của $A$ là một cơ sở trực chuẩn?

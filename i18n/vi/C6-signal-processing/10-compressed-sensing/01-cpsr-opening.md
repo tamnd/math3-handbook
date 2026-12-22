@@ -1,7 +1,7 @@
 ---
 title: "Một lần chụp ngắn hơn"
 source: content/C6-signal-processing/10-compressed-sensing/01-cpsr-opening.md
-source_hash: "e3cd2732"
+source_hash: "ca0b8831"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Vectơ xuyên suốt, $64$ phép đo của nó, nghiệm có chuẩn Euclid nh�
 
 $64$ số liệu bằng một phần tư độ dài của $x$. Nếu có ai cho ta biết $8$ vị trí, thì $8$ phương trình là đủ để tìm $8$ giá trị. Vậy ta trả thêm $56$ phương trình vì không biết các vị trí.
 
-Không ai chọn ma trận này một cách kỹ lưỡng. Đây là điểm chính của chương: một ma trận ngẫu nhiên là một ma trận đo tốt, và không cần điều chỉnh nó theo tín hiệu. Ta cần ba bước. Trước hết ta hỏi những ma trận nào làm cho theo đuổi cơ sở thành công (các Mục 10.2 đến 10.4). Sau đó ta cho phép có nhiễu và các vectơ chỉ gần thưa (Mục 10.5). Cuối cùng ta chứng minh rằng các ma trận ngẫu nhiên có tính chất đó khi $m$ đủ lớn, và không ma trận nào có nó khi $m$ quá nhỏ (các Mục 10.6 và 10.7).
+Không ai chọn ma trận này một cách kỹ lưỡng. Đây là điểm chính của chương: một ma trận ngẫu nhiên là một ma trận đo tốt, và không cần điều chỉnh nó theo tín hiệu. Ta cần ba bước. Trước hết ta hỏi những ma trận nào làm cho theo đuổi cơ sở thành công (các Mục 10.2 đến 10.4). Sau đó ta cho phép có nhiễu và các vectơ chỉ gần thưa (@sec:cpsr-stable). Cuối cùng ta chứng minh rằng các ma trận ngẫu nhiên có tính chất đó khi $m$ đủ lớn, và không ma trận nào có nó khi $m$ quá nhỏ (các Mục 10.6 và 10.7).
 
 ::: check chk:cpsr-opening
 1. Một ma trận $64 \times 256$ có hạng $64$. Số chiều của không gian null của nó là bao nhiêu?

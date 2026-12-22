@@ -1,7 +1,7 @@
 ---
 title: "Lập luận trao đổi"
 source: content/D12-algorithms/07-greedy/02-grd-exchange.md
-source_hash: "b0d2926c"
+source_hash: "59c9b9da"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Một máy phải chạy $n$ công việc, từng công việc một và không 
 
 ::: definition def:grd-lateness (Độ trễ)
 Độ trễ của công việc $j$ trong một lịch là $L_j = \max(0, C_j - d_j)$. Độ trễ lớn nhất của lịch là $L_{\max} = \max_j L_j$. Một cặp công việc là một nghịch thế nếu $i$ chạy trước $j$ nhưng $d_i > d_j$.
+:::
+
+::: lean def:grd-lateness
 :::
 
 Quy tắc hạn chót sớm nhất trước (EDF) chạy các công việc theo thứ tự tăng dần của hạn chót, và nó bỏ qua các thời gian $p_j$. Nó mất $O(n \log n)$ bước cho phép sắp xếp.
