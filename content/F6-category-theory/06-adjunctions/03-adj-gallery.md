@@ -18,6 +18,9 @@ The unit is $\pi_G \colon G \to G^{\mathrm{ab}}$, and the counit $\varepsilon_A 
 By part 3 of A3, @prop:hom-abelianization, the quotient map $\pi_G$ is a universal arrow from $G$ to $I$. So @thm:adj-universal-arrows gives a left adjoint, with the unit $\pi$. The functor that the theorem builds sends $f$ to the one homomorphism $h$ with $h \circ \pi_G = \pi_H \circ f$, and this is $f^{\mathrm{ab}}$. For an abelian group $A$ the commutator subgroup is trivial. By @thm:adj-unit-counit, the counit $\varepsilon_A$ is the transpose of $1_A$: the homomorphism $A^{\mathrm{ab}} \to A$ with $\varepsilon_A \circ \pi_A = 1_A$. Since $\pi_A$ is the isomorphism $A \to A/\{0\}$, $\varepsilon_A$ is its inverse.
 :::
 
+::: lean prop:adj-abelianization
+:::
+
 For example, $S_3^{\mathrm{ab}} = S_3/A_3 \cong \mathbb{Z}/2$, the sign. So the homomorphisms from $S_3$ to an abelian group $A$ are the homomorphisms $\mathbb{Z}/2 \to A$, one for each element $a$ of $A$ with $2a = 0$. The free group on $S$ has the abelianization $\mathbb{Z}^{(S)}$, as @sec:adj-preserves shows by composing adjunctions.
 
 ## The group ring and the units
@@ -40,6 +43,9 @@ where both bijections send a map to itself.
 
 ::: proof
 Every map $f \colon D(S) \to X$ is continuous, since $f^{-1}(V)$ is open in $D(S)$ for every $V$. Every map $g \colon X \to I(S)$ is continuous, since $g^{-1}(\varnothing) = \varnothing$ and $g^{-1}(S) = X$ are open. So in both equations the two sides hold the same maps. The bijections are identities, so the naturality says that composing with a continuous map $u$ and then forgetting the topology is the same as forgetting first and then composing with $U(u)$. This holds since $U$ does not change the maps.
+:::
+
+::: lean prop:adj-discrete-indiscrete
 :::
 
 The unit of $D \dashv U$ is the identity map $S \to U(D(S))$, and the counit $D(U(X)) \to X$ is the identity map of the points, which is continuous from the discrete topology to the topology of $X$. For $U \dashv I$ the unit is the identity map $X \to I(U(X))$, continuous into the indiscrete topology. @fig:adj-gallery draws the three functors, with the symbol $\bot$ between two functors when the upper one is left adjoint to the lower one.
@@ -78,10 +84,13 @@ In $\mathsf{Set}$, a map of two variables is a map of one variable whose values 
 2. By part 1 of G1, @thm:fsp-exponential-law, if $f$ is continuous then each $\hat f(x)$ is continuous and $\hat f \colon X \to C(Y, Z)$ is continuous. By part 2 of that theorem, for $Y$ locally compact Hausdorff, a continuous $g \colon X \to C(Y, Z)$ is $\hat f$ for the continuous map $f(x, y) = g(x)(y)$. So $f \mapsto \hat f$ is a bijection between the continuous maps. The naturality is the computation of part 1, since $C(Y, k)$ is composition with $k$ and $u \times 1_Y$ is continuous.
 :::
 
+::: lean prop:adj-exponential
+:::
+
 The counit at $Z$ is the evaluation map $\mathrm{ev} \colon Z^Y \times Y \to Z$, $(g, y) \mapsto g(y)$, the transpose of $1_{Z^Y}$. The unit at $X$ is $X \to (X \times Y)^Y$, $x \mapsto (y \mapsto (x, y))$. By @eq:adj-transpose, each $f \colon X \times Y \to Z$ is $\mathrm{ev} \circ (\hat f \times 1_Y)$, and @fig:adj-exponential shows this for three small sets. The proposition gives the count $|Z|^{|X| |Y|} = (|Z|^{|Y|})^{|X|}$ for finite sets.
 
 ::: figure fig:adj-exponential {fig=f6-adj-exponential width=0.85}
-A map $X \times Y \to Z$ and its curried form, on finite sets. Left: a map $f \colon X \times Y \to Z$ factors as $\mathrm{ev} \circ (\hat f \times 1_Y)$, where $\mathrm{ev} \colon Z^Y \times Y \to Z$ evaluates and $\hat f \colon X \to Z^Y$ is the curried form. The arrow $\hat f \times 1_Y$ is dashed. Right: $X = \{0, 1, 2\}$, $Y = \{0, 1\}$ and $Z = \{0, 1\}$, with $f(x, y) = 1$ when $x + y$ is odd. The grid shows the values of $f$, a filled dot for $1$, and each column is the map $\hat f(x) \colon Y \to Z$. The program checks that currying is a bijection from the $2^6 = 64$ maps $X \times Y \to Z$ to the $(2^2)^3 = 64$ maps $X \to Z^Y$, that $\mathrm{ev} \circ (\hat f \times 1_Y) = f$ for each $f$, and the naturality in $X$: for $u \colon X' \to X$, the curried form of $f \circ (u \times 1_Y)$ is $\hat f \circ u$.
+A map $X \times Y \to Z$ and its curried form, on finite sets. Left: a map $f \colon X \times Y \to Z$ factors as $\mathrm{ev} \circ (\hat f \times 1_Y)$, where $\mathrm{ev} \colon Z^Y \times Y \to Z$ evaluates and $\hat f \colon X \to Z^Y$ is the curried form. The arrow $\hat f \times 1_Y$ is dashed. Right: $X = \{0, 1, 2\}$, $Y = \{0, 1\}$ and $Z = \{0, 1\}$, with $f(x, y) = 1$ when $x + y$ is odd. The grid shows the values of $f$, a filled dot for $1$, and each column is the map $\hat f(x) \colon Y \to Z$. The program checks that currying is a bijection from the $2^6 = 64$ maps $X \times Y \to Z$ to the $(2^2)^3 = 64$ maps $X \to Z^Y$, and that $\mathrm{ev} \circ (\hat f \times 1_Y) = f$ for each $f$. It also checks the naturality in $X$: for $u \colon X' \to X$, the curried form of $f \circ (u \times 1_Y)$ is $\hat f \circ u$.
 :::
 
 The second part of @prop:adj-exponential is the exponential law of G1 in the language of adjunctions. For some spaces $Y$, such as $\mathbb{Q}$, the functor $- \times Y$ has no right adjoint on $\mathsf{Top}$. The product with $\mathbb{Q}$ does not preserve some quotient maps, and @sec:adj-preserves shows that a left adjoint preserves colimits, such as quotients.

@@ -144,6 +144,8 @@ symbols:
         meaning: the spectral norm of a matrix, its largest singular value
       - scope: N2
         meaning: the Euclidean norm of a vector of R^n, and the operator norm of a linear map or a matrix
+      - scope: G6/04-hodge-decomposition
+        meaning: the norm of a square integrable 1-form
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -1633,6 +1635,8 @@ symbols:
         meaning: the potential energy, as U(r) for a central field
       - scope: C8/02-lagrangian-mechanics
         meaning: the potential energy U(q) of a mechanical system
+      - scope: A9
+        meaning: the universal enveloping algebra of a Lie algebra L
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2076,6 +2080,8 @@ symbols:
         meaning: the Euclidean group of the plane, as E(2)
       - meaning: the group of the points of an elliptic curve E with coordinates in a field K, with the point O, as E(K)
         scope: T4
+      - scope: G6/04-hodge-decomposition
+        meaning: the Dirichlet energy of a function u, the integral of u_x^2 + u_y^2, as E(u)
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3664,6 +3670,8 @@ symbols:
         scope: G4
       - scope: C4/10-proximal-methods
         meaning: the augmented Lagrangian L_rho(x, z, y) of the ADMM problem, and L_0 its Lagrange function
+      - scope: A9
+        meaning: the part of degree m of the free Lie algebra on a set X, as L_m(X)
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -6699,6 +6707,8 @@ symbols:
         meaning: the total energy T + U of a motion
       - scope: C8/02-lagrangian-mechanics
         meaning: the energy function of a Lagrangian, the sum of v^i dL/dv^i minus L
+      - scope: G6/04-hodge-decomposition
+        meaning: the closure of the forms df with f smooth of compact support
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -6905,6 +6915,9 @@ symbols:
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
     volume: C4
+    local:
+      - scope: A9
+        meaning: the free Lie algebra on a set X; with an index m, its part of degree m
   # N6 Measure, Chapter 10
   - latex: 'L^1_{\mathrm{loc}}(\mathbb{R}^n)'
     meaning: the space of locally integrable functions on \mathbb{R}^n
@@ -7582,6 +7595,9 @@ symbols:
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
     volume: P3
+    local:
+      - scope: G6/04-hodge-decomposition
+        meaning: the completion of the smooth 1-forms with compact support on a Riemann surface X, as L^2(X)
   - latex: '\mathbb{P}_Y'
     meaning: the law of Y
     volume: P3
@@ -8029,6 +8045,19 @@ symbols:
   - latex: '\operatorname{per}_{.}'
     meaning: the period map of a closed 1-form omega, from H_1(X, Z) to C, as per_omega
     concept: period-of-closed-form
+    volume: G6
+  # G6 Riemann Surfaces, Chapter 4
+  - latex: 'A^1_c(.)'
+    meaning: the smooth complex 1-forms with compact support on a Riemann surface X, as A^1_c(X)
+    concept: square-integrable-form
+    volume: G6
+  - latex: '\mathcal{H}(.)'
+    meaning: the space of the harmonic differentials of finite norm on a Riemann surface X, as \mathcal{H}(X)
+    concept: harmonic-differential
+    volume: G6
+  - latex: 'E^\star'
+    meaning: the closure of the forms star df with f of compact support, in the square integrable 1-forms; E is the closure of the forms df
+    concept: square-integrable-form
     volume: G6
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
@@ -8588,3 +8617,20 @@ symbols:
     meaning: a reduction, an adversary that runs another adversary
     concept: security-reduction
     volume: C9
+  # A9 Lie Algebras, Chapter 10
+  - latex: '\iota'
+    meaning: the map from a Lie algebra to its universal enveloping algebra
+    concept: universal-enveloping-algebra
+    volume: A9
+  - latex: 'U_p(.)'
+    meaning: the span in U(L) of the products of at most p elements of L
+    concept: filtered-algebra
+    volume: A9
+  - latex: '\operatorname{gr} .'
+    meaning: the associated graded algebra of a filtered algebra A
+    concept: associated-graded-algebra
+    volume: A9
+  - latex: '\ell_m'
+    meaning: the dimension of the part of degree m of the free Lie algebra on n letters
+    concept: free-lie-algebra
+    volume: A9

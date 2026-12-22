@@ -1,0 +1,9 @@
+title: "Các đại số nửa đơn và định lý Weyl về tính hoàn toàn khả quy"
+budget: 30
+concepts: [abstract-jordan-decomposition, semisimple-element-lie, casimir-element, weyl-complete-reducibility]
+figures: [a9-ssla-opening, a9-ssla-jordan, a9-ssla-dual-bases, a9-ssla-casimir-values, a9-ssla-codim-one, a9-ssla-hom-trick, a9-ssla-isotypic, a9-ssla-whitehead, a9-ssla-no-complement, a9-ssla-averaging]
+sources: [weyl1925, casimir1931, casimirwaerden1935, humphreys1972, erdmannwildon2006, jacobson1962, hall2015, mathlib2026]
+source: content/A9-lie-algebras/05-semisimple-weyl/chapter.yaml
+source_hash: "154875b6"
+translator: agent
+reviewed_by: ""

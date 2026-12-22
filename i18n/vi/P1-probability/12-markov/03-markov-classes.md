@@ -1,7 +1,7 @@
 ---
 title: Các lớp và chu kỳ
 source: content/P1-probability/12-markov/03-markov-classes.md
-source_hash: "dde980f7"
+source_hash: "e6bf9fc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một số trạng thái của một xích có thể đến được nhau và m�
 
 ::: definition def:markov-accessible (Trạng thái đến được và trạng thái liên thông)
 Cho $P$ là một ma trận chuyển trên $S$. Một trạng thái $j$ [đến được]{.idx} từ một trạng thái $i$, viết là $i \to j$, nếu $P^n(i, j) > 0$ với một $n \ge 0$ nào đó. Các trạng thái $i$ và $j$ liên thông với nhau, viết là $i \leftrightarrow j$, nếu $i \to j$ và $j \to i$.
+:::
+
+::: lean def:markov-accessible
 :::
 
 Theo @eq:markov-paths, $P^n(i, j) > 0$ đúng khi đồ thị chuyển có một hành trình độ dài $n$ từ $i$ đến $j$ dọc theo các mũi tên: một tổng các số hạng không âm là dương khi có một số hạng dương. Vậy $i \to j$ khi đồ thị có một hành trình có hướng từ $i$ đến $j$. Mỗi trạng thái đến được từ chính nó, với hành trình độ dài 0, vì $P^0(i, i) = 1$.
@@ -35,10 +38,16 @@ Nói bằng lời: một cách để đi từ $i$ đến $k$ trong $m + n$ bư�
 Các lớp tương đương của $\leftrightarrow$ (@def:equivalence-class) là các **lớp liên thông** của xích. Một tập trạng thái $C$ là một **lớp đóng** nếu nó là một lớp liên thông và $P(i, j) = 0$ với mọi $i \in C$ và $j \notin C$. Một trạng thái $i$ với $P(i, i) = 1$ là một **trạng thái hấp thụ**.
 :::
 
+::: lean def:communicating-class
+:::
+
 Một xích đi vào một lớp đóng thì không bao giờ rời nó. Một trạng thái hấp thụ $i$ tự nó tạo thành lớp đóng $\{i\}$. Trong bài toán phá sản của con bạc, các trạng thái 0 và $N$ là hấp thụ. Các trạng thái $1, \dots, N - 1$ tạo thành một lớp, và lớp này không đóng: từ 1 xích đi đến 0 với xác suất $q$.
 
 ::: definition def:irreducible-chain (Xích tối giản)
 Một xích là **tối giản** nếu mọi trạng thái của nó liên thông với nhau, tức là $S$ là một lớp liên thông.
+:::
+
+::: lean def:irreducible-chain
 :::
 
 Xích thời tiết là tối giản, vì mọi phần tử của ma trận của nó đều dương. Bước ngẫu nhiên đơn giản trên $\mathbb{Z}$ là tối giản: nó đi từ $i$ đến $j > i$ trong $j - i$ bước sang phải. Xích Ehrenfest là tối giản vì cùng lý do. Một bước ngẫu nhiên trên một đồ thị là tối giản đúng khi đồ thị [[connected-graph|liên thông]] (@def:connected), vì các mũi tên của nó là các cạnh của đồ thị, theo cả hai chiều.
@@ -61,6 +70,9 @@ Xích Ehrenfest di chuyển một quả bóng ở mỗi bước. Vậy số qu�
 Cho $i$ là một trạng thái với $P^n(i, i) > 0$ với một $n \ge 1$ nào đó, và cho $R(i) = \{n \ge 1 : P^n(i, i) > 0\}$ là tập các thời điểm quay lại có thể có. **Chu kỳ** $d(i)$ của $i$ là ước chung lớn nhất của $R(i)$: số nguyên dương lớn nhất chia hết mọi phần tử của $R(i)$. Trạng thái $i$ là không tuần hoàn nếu $d(i) = 1$. Một xích là **không tuần hoàn** nếu mọi trạng thái của nó đều không tuần hoàn.
 :::
 
+::: lean def:period
+:::
+
 Ước chung lớn nhất của một tập vô hạn các số nguyên dương tồn tại, và nó là ước chung lớn nhất của hữu hạn phần tử của tập. Liệt kê các phần tử $a_1 < a_2 < \cdots$ của tập và cho $g_k$ là ước chung lớn nhất của $a_1, \dots, a_k$ (@def:gcd, lấy hai số một lần). Khi đó $g_{k+1}$ chia hết $g_k$, nên $g_1 \ge g_2 \ge \cdots \ge 1$. Một dãy số nguyên dương không tăng thì là hằng từ một $k$ nào đó trở đi. Giá trị cuối cùng của nó chia hết mọi $a_k$, và nó là số lớn nhất có tính chất này.
 
 Tập $R(i)$ đóng với phép cộng: nếu $m, n \in R(i)$ thì $P^{m+n}(i, i) \ge P^m(i, i) P^n(i, i) > 0$ theo @eq:markov-ck-lower. Nếu $P(i, i) > 0$ thì $1 \in R(i)$ và $d(i) = 1$.
@@ -71,6 +83,9 @@ Hai trạng thái liên thông với nhau có cùng chu kỳ. Đặc biệt, m�
 
 ::: proof
 Cho $i \leftrightarrow j$ với $i \ne j$. Lấy $a$ và $b$ với $P^a(i, j) > 0$ và $P^b(j, i) > 0$. Theo @eq:markov-ck-lower, $P^{a+b}(i, i) \ge P^a(i, j) P^b(j, i) > 0$, nên $a + b \in R(i)$. Với $n \in R(j)$, hành trình từ $i$ đến $j$, rồi từ $j$ quay lại $j$ trong $n$ bước, rồi từ $j$ đến $i$ cho $P^{a+n+b}(i, i) \ge P^a(i, j) P^n(j, j) P^b(j, i) > 0$. Vậy $d(i)$ chia hết cả $a + b$ và $a + n + b$, và nó chia hết hiệu $n$ của chúng. Do đó $d(i)$ là một ước chung của $R(j)$, và $d(i) \le d(j)$. Cùng lập luận với $i$ và $j$ đổi chỗ cho $d(j) \le d(i)$.
+:::
+
+::: lean prop:markov-period-class
 :::
 
 ::: example ex:markov-ehrenfest-period (Xích Ehrenfest có chu kỳ 2)
@@ -101,6 +116,9 @@ Cho $A$ là một tập các số nguyên dương đóng với phép cộng và 
 Chứng minh được để lại cho @exr:markov-large-returns.
 :::
 
+::: lean lem:markov-aperiodic-power
+:::
+
 ::: proposition prop:markov-positive-power (Các lũy thừa dương)
 Cho $P$ là ma trận chuyển của một xích tối giản không tuần hoàn trên một tập hữu hạn $S$. Khi đó có một $n_0$ với $P^n(i, j) > 0$ với mọi trạng thái $i, j$ và mọi $n \ge n_0$.
 :::
@@ -109,6 +127,9 @@ Cho $P$ là ma trận chuyển của một xích tối giản không tuần hoà
 Với mỗi trạng thái $i$, tập $R(i)$ đóng với phép cộng và có ước chung lớn nhất bằng 1, nên theo @lem:markov-aperiodic-power nó chứa mọi $n \ge N_i$. Với mỗi cặp $i, j$ chọn $m_{ij}$ với $P^{m_{ij}}(i, j) > 0$, theo tính tối giản. Với $n \ge N_i + m_{ij}$, @eq:markov-ck-lower cho
 $$ P^n(i, j) \ge P^{n - m_{ij}}(i, i) \, P^{m_{ij}}(i, j) > 0 . $$
 Lấy $n_0$ là số lớn nhất trong hữu hạn số $N_i + m_{ij}$.
+:::
+
+::: lean prop:markov-positive-power
 :::
 
 Mệnh đề không đúng với các xích tuần hoàn: trong xích Ehrenfest, $P^n(0, 0) = 0$ với mọi $n$ lẻ. Nó cũng không đúng với các xích không tối giản, khi một số $P^n(i, j)$ bằng 0 với mọi $n$. Mục 7 dùng nó để làm cho hai bản sao của một xích gặp nhau.

@@ -186,7 +186,7 @@ entries:
     reason: Praise tells the reader how to feel; show the property instead.
     use: stable, reliable
     context: outside its technical sense, as in robust statistics
-    allow: [relatively robust]
+    allow: [relatively robust, robust statistics, robust scaling, robust z-score, robust principal component analysis, robust PCA, robust estimate, robust estimates]
   - phrase: seamless
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.

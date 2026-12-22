@@ -62,6 +62,9 @@ This exercise uses the package `examples/P1/branching` of @alg:branching.
 In Mathlib, `ProbabilityTheory.mgf X P t` is the mgf $\mathbb{E}[e^{tX}]$ under the measure `P`, and `HasLaw X (gaussianReal μ v) P` says that $X$ has the law $\mathcal{N}(\mu, v)$. State @prop:mgf-normal in Lean, and prove it with the theorem `ProbabilityTheory.mgf_gaussianReal`. In what type is the variance $v$?
 :::
 
+::: lean exr:gf-lean-mgf-normal
+:::
+
 ::: exercise exr:gf-binary-branching {level=2}
 In a branching process, each member has two children with the probability $p$ and no children with the probability $q = 1 - p$.
 

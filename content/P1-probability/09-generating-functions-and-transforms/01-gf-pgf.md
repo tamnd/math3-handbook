@@ -16,6 +16,9 @@ $$ G_X(s) = \mathbb{E}[s^X] = \sum_{k=0}^{\infty} p_k s^k , $$
 for each real number $s$ for which the series converges absolutely. Here $s^0 = 1$, also for $s = 0$.
 :::
 
+::: lean def:pgf
+:::
+
 We write pgf for short. For $|s| \le 1$ we have $\sum_k p_k |s|^k \le \sum_k p_k = 1$. So the series converges absolutely on $[-1, 1]$, and its [[radius-of-convergence]] $R$ is at least 1 (@prop:ps-radius). The pgf depends only on the law of $X$, so we also speak of the pgf of a law.
 
 ::: example ex:gf-pgf-examples (Example: pgfs of the classic laws)
@@ -67,6 +70,9 @@ Part 1. The values at 0 and 1 follow from the definition. On $[0, 1)$ the deriva
 Part 3. The functions $G_X$ and $G_Y$ are equal on the open interval $(0, \varepsilon)$, so their derivatives of each order are equal there. The derivatives of a power series are continuous inside the radius. Let $s \to 0$ from the right: $G_X^{(k)}(0) = G_Y^{(k)}(0)$ for each $k$. By part 2, $\mathbb{P}(X = k) = \mathbb{P}(Y = k)$ for each $k$.
 :::
 
+::: lean prop:gf-pgf-properties
+:::
+
 For the die, $G'(1)$ was the mean. The same holds for every pgf, with a limit in place of the value when the radius is 1.
 
 ::: proposition prop:gf-pgf-moments (Moments from a pgf)
@@ -78,6 +84,9 @@ $$ \operatorname{Var}(X) = G''(1) + G'(1) - G'(1)^2 . $$
 
 ::: proof
 For $0 \le s < 1$, $G'(s) = \sum_{k \ge 1} k p_k s^{k-1}$, a series with nonnegative coefficients. By @lem:gf-limit-at-one its limit is $\sum_k k p_k = \mathbb{E}[X]$. In the same way $G''(s) = \sum_{k \ge 2} k (k-1) p_k s^{k-2}$ tends to $\sum_k k(k-1) p_k = \mathbb{E}[X(X-1)]$ (@thm:lotus). If $\mathbb{E}[X^2] < \infty$, then $\mathbb{E}[X^2] = \mathbb{E}[X(X-1)] + \mathbb{E}[X]$ by linearity, and @prop:variance-formula gives $\operatorname{Var}(X) = \mathbb{E}[X^2] - \mathbb{E}[X]^2$.
+:::
+
+::: lean prop:gf-pgf-moments
 :::
 
 If $R > 1$, then $G$ is differentiable at 1, and the limits are the values $G'(1)$ and $G''(1)$. In the same way the $k$-th derivative at 1 gives the factorial moment $\mathbb{E}[X (X-1) \cdots (X - k + 1)]$.

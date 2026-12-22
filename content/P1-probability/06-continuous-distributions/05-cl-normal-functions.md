@@ -16,6 +16,9 @@ $$ f(x) = \frac{1}{2^{k/2} \, \Gamma(k/2)} \, x^{k/2 - 1} e^{-x/2} , \qquad x > 
 and $f(x) = 0$ for $x \le 0$. We write $\chi^2(k)$.
 :::
 
+::: lean def:cl-chi-squared
+:::
+
 By @thm:gamma-mean-variance, $\chi^2(k)$ has the mean $\frac{k/2}{1/2} = k$ and the variance $\frac{k/2}{1/4} = 2k$. The law $\chi^2(2)$ is $\operatorname{Gamma}(1, \frac12) = \operatorname{Exp}(\frac12)$. @fig:cl-chi-squared shows the densities for a few values of $k$. Chapter 7 proves that a sum of independent gamma variables with the same rate is gamma, with the shapes added. With @exr:cl-normal-square this gives the following fact, which we use here only in examples.
 
 If $Z_1, \ldots, Z_k$ are independent and standard normal, then $Z_1^2 + \cdots + Z_k^2 \sim \chi^2(k)$.
@@ -42,6 +45,9 @@ A lighthouse stands at the distance $\gamma$ from a straight shore, opposite the
 Let $x_0 \in \mathbb{R}$ and $\gamma > 0$. A random variable $X$ has the **Cauchy distribution** with the centre $x_0$ and the scale $\gamma$ if it has the density
 $$ f(x) = \frac{\gamma}{\pi \big( \gamma^2 + (x - x_0)^2 \big)} , \qquad x \in \mathbb{R} . $$
 We write $X \sim \operatorname{Cauchy}(x_0, \gamma)$. The law $\operatorname{Cauchy}(0, 1)$ is the standard Cauchy law.
+:::
+
+::: lean def:cauchy-law
 :::
 
 ::: proposition prop:cl-cauchy-tangent (The lighthouse)

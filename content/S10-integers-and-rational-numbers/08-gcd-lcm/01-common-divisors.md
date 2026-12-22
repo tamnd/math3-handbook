@@ -56,7 +56,7 @@ Step 3. Divide: $84 \div 42 = 2$ and $126 \div 42 = 3$.
 Step 4. So $\tfrac{84}{126} = \tfrac{2}{3}$, and 2 and 3 are coprime.
 :::
 
-::: pitfall pit:gcl-greatest (Greatest, not just common)
+::: pitfall pit:gcl-greatest (Greatest, not only common)
 3 is a common divisor of 12 and 18, but it is not the greatest. If you divide $\tfrac{12}{18}$ by 3, you get $\tfrac{4}{6}$, which is not in simplest form. Look for the largest common divisor, or simplify again until the numerator and the denominator are coprime.
 :::
 

@@ -5,7 +5,7 @@ title: The tensor product
 The outer product of the last section solves the problem for $F^m$ and $F^n$, but it uses coordinates. We now state the property that we want, with no bases, and then build a space that has it.
 
 ::: definition def:tp-tensor-product (Tensor product)
-Let $V$ and $W$ be vector spaces over $F$. A **tensor product** of $V$ and $W$ is a vector space $V \otimes W$ with a bilinear map $V \times W \to V \otimes W$, written $(v, w) \mapsto v \otimes w$, such that for every vector space $U$ and every bilinear map $\beta : V \times W \to U$ there is exactly one linear map $\tilde\beta : V \otimes W \to U$ with
+Let $V$ and $W$ be vector spaces over $F$. A **tensor product** of $V$ and $W$ is a vector space $V \otimes W$ with a bilinear map $V \times W \to V \otimes W$, written $(v, w) \mapsto v \otimes w$, with the following property. For every vector space $U$ and every bilinear map $\beta : V \times W \to U$ there is exactly one linear map $\tilde\beta : V \otimes W \to U$ with
 $$ \tilde\beta(v \otimes w) = \beta(v, w) \quad \text{for all } v \in V, \ w \in W. $$ {#eq:tp-universal}
 The elements of $V \otimes W$ are called tensors.
 :::
@@ -22,7 +22,7 @@ Let $V$ and $W$ be vector spaces over $F$.
 ::: proof
 *Uniqueness.* The universal property of $T$, applied to the bilinear map $\otimes'$, gives a linear $\varphi : T \to T'$ with $\varphi(v \otimes w) = v \otimes' w$, and the property of $T'$ gives a linear $\psi$ in the other direction. The composite $\psi \circ \varphi$ and the identity of $T$ both send $v \otimes w$ to $v \otimes w$, so by the uniqueness in the universal property of $T$ they are equal. @exr:tp-unique asks you to complete this argument.
 
-*Existence.* Let $E$ be the vector space with one basis vector $\delta_{(v, w)}$ for each pair $(v, w) \in V \times W$: its elements are the finite sums $\sum_k c_k \delta_{(v_k, w_k)}$, and two such sums are equal only when they have the same coefficient at each pair. Let $R$ be the subspace of $E$ spanned by all vectors of the four forms
+*Existence.* Let $E$ be the vector space with one basis vector $\delta_{(v, w)}$ for each pair $(v, w) \in V \times W$. Its elements are the finite sums $\sum_k c_k \delta_{(v_k, w_k)}$, and two such sums are equal only when they have the same coefficient at each pair. Let $R$ be the subspace of $E$ spanned by all vectors of the four forms
 $$ \delta_{(v + v', w)} - \delta_{(v, w)} - \delta_{(v', w)}, \quad \delta_{(cv, w)} - c\,\delta_{(v, w)}, \quad \delta_{(v, w + w')} - \delta_{(v, w)} - \delta_{(v, w')}, \quad \delta_{(v, cw)} - c\,\delta_{(v, w)}. $$
 Put $T = E / R$ (@def:quo-quotient-space) and let $v \otimes w$ be the class of $\delta_{(v, w)}$. The map $\otimes$ is bilinear because $R$ contains the four differences: for example $(v + v') \otimes w - v \otimes w - v' \otimes w$ is the class of an element of $R$, which is zero.
 

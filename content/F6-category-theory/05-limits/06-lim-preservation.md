@@ -18,6 +18,9 @@ Let $F \colon \mathcal{C} \to \mathcal{E}$ be a functor, and let $D \colon J \to
 Preserving, reflecting and creating colimits are the dual properties.
 :::
 
+::: lean def:lim-preserves
+:::
+
 Two facts make these properties easy to use. First, a cone $(T, t)$ that is isomorphic to a limit $(L, p)$ by an isomorphism of cones $m \colon T \to L$ is itself a limit. A cone $(S, s)$ factors through $L$ by exactly one $h$, so it factors through $T$ by $m^{-1} \circ h$ and by no other morphism. Second, by @thm:lim-unique, a functor preserves the limit of $D$ as soon as it sends one limit of $D$ to a limit.
 
 Creation is the strongest of the three properties.
@@ -28,6 +31,9 @@ Let $F$ create the limits of $D$, and let $F \circ D$ have a limit. Then $D$ has
 
 ::: proof
 Let $(M, q)$ be a limit of $F \circ D$. By the definition there is a cone $(T, t)$ over $D$ with $(F(T), F t)$ isomorphic to $(M, q)$. By the first fact above, $(F(T), F t)$ is a limit of $F \circ D$. Since $F$ reflects the limits of $D$, $(T, t)$ is a limit of $D$. Since $F$ sends this limit to a limit, it preserves the limit of $D$.
+:::
+
+::: lean lem:lim-creates-preserves
 :::
 
 ## Hom-functors
@@ -44,6 +50,9 @@ for each diagram $D$ with a limit, by the map $h \mapsto (p_i \circ h)_i$.
 Let $(L, p)$ be a limit of $D \colon J \to \mathcal{C}$. By @prop:lim-set, a limit of the diagram $i \mapsto \operatorname{Hom}(X, D(i))$ is the set $K$ of the compatible families: the families $(h_i)$ with $h_i \colon X \to D(i)$ and $D(u) \circ h_i = h_j$ for each $u \colon i \to j$. Such a family is a cone over $D$ with apex $X$. By @def:lim-limit it is $(p_i \circ h)_i$ for exactly one $h \colon X \to L$. So the map $h \mapsto (p_i \circ h)_i$ is a bijection from $\operatorname{Hom}(X, L)$ to $K$.
 
 The bijection is an isomorphism of cones: the image of the cone $\operatorname{Hom}(X, p)$ has the legs $h \mapsto p_i \circ h$, and these are the projections of $K$ after the bijection. So $\operatorname{Hom}(X, L)$ with these legs is a limit, by the first fact of this section.
+:::
+
+::: lean thm:lim-hom-preserves
 :::
 
 The theorem says that a morphism into a limit is a compatible family of morphisms into the pieces. Three cases are familiar.
@@ -68,6 +77,9 @@ Let $D \colon J \to \mathsf{Grp}$ be a diagram with $J$ small, and let $(M, q)$ 
 For the reflection, let $(T, t)$ be a cone in $\mathsf{Grp}$ whose image is a limit in $\mathsf{Set}$. Two elements $a, b \in T$ with $t_i(a) = t_i(b)$ for all $i$ are equal. Indeed, the maps from a one-point set to $a$ and to $b$ factor the same cone over $U \circ D$, and a cone factors through a limit in only one way. Let $(S, s)$ be a cone of groups. There is exactly one map $h \colon S \to T$ with $t_i \circ h = s_i$. For $x, y \in S$,
 $$ t_i(h(xy)) = s_i(xy) = s_i(x) s_i(y) = t_i(h(x)) \, t_i(h(y)) = t_i(h(x) h(y)) $$
 for all $i$, so $h(xy) = h(x) h(y)$. So $h$ is a homomorphism, and it is the only one that factors the cone, since it is the only map of sets.
+:::
+
+::: lean prop:lim-grp-creates
 :::
 
 The same proof shows that the forgetful functors from $\mathsf{Ab}$, $\mathsf{Ring}$, $\mathsf{CRing}$ and $\mathsf{Mod}_R$ to $\mathsf{Set}$ create limits. These categories have all limits because $\mathsf{Set}$ has them, by @lem:lim-creates-preserves. The forgetful functors do not preserve colimits.
@@ -106,6 +118,9 @@ $$ p_{i, Y} \circ L(f) \circ m_X = D(i)(f) \circ t_{i, X} = t_{i, Y} \circ T(f) 
 They factor the same cone over $D_Y$, so they are equal, and $m$ is natural. It is the only morphism of cones, since each component is unique.
 :::
 
+::: lean thm:lim-pointwise
+:::
+
 The dual statement computes colimits at each object, so $[\mathcal{C}, \mathsf{Set}]$ is complete and cocomplete. Three examples follow.
 
 1. *Actions.* The $G$-sets are the functors $\mathsf{B}G \to \mathsf{Set}$. The product of two $G$-sets $X$ and $Y$ is $X \times Y$ with $g \cdot (x, y) = (g \cdot x, g \cdot y)$. The coproduct is the disjoint union, with $G$ acting on each part.
@@ -121,6 +136,9 @@ $$ \lim_{i} \lim_{j} D(i, j) \cong \lim_{(i, j)} D(i, j) \cong \lim_{j} \lim_{i}
 
 ::: proof
 A cone with apex $T$ over the diagram $i \mapsto \lim_j D(i, j)$ is a family of morphisms $T \to \lim_j D(i, j)$ that is compatible in $i$. By @def:lim-limit, each such morphism is a family $T \to D(i, j)$ that is compatible in $j$. So the cone is a family $t_{ij} \colon T \to D(i, j)$ that is compatible with the morphisms of $I$ and of $J$. These generate the morphisms of $I \times J$, so this is a cone over $D$. The correspondence is natural in $T$, so the two limits represent the same presheaf $\operatorname{Cone}(-, D)$, and they are isomorphic by @prop:lim-representation and @thm:yon-unique. The second isomorphism follows by symmetry.
+:::
+
+::: lean cor:lim-commute
 :::
 
 For example, $(X \times Y) \times Z \cong X \times (Y \times Z)$, since both are the limit of the discrete diagram on three objects. The kernel of $f \times f' \colon A \times A' \to B \times B'$ in $\mathsf{Grp}$ is $\ker f \times \ker f'$, since a kernel is an equalizer, and equalizers commute with products. Limits do not commute with colimits in general. @sec:lim-filtered finds a case where they do.

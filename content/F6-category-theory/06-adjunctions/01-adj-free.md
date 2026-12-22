@@ -27,6 +27,9 @@ $$ (k \circ h \circ F(u))(s') = k(h(u(s'))) = \big(U(k) \circ \varphi_{S, G}(h) 
 and the two maps $S' \to U(G')$ agree.
 :::
 
+::: lean prop:adj-free-group
+:::
+
 @fig:adj-free shows the bijection for $S = \{a, b\}$ and $G = S_3$. Let $\varphi(a) = (1\,2)$ and $\varphi(b) = (1\,2\,3)$, and let $\bar\varphi$ be the homomorphism that these values define. We compose permutations from right to left, as in A3. So $\bar\varphi(ab) = (1\,2)(1\,2\,3) = (2\,3)$, since $1 \mapsto 2 \mapsto 1$, $2 \mapsto 3 \mapsto 3$ and $3 \mapsto 1 \mapsto 2$. In the same way $\bar\varphi(ba) = (1\,3)$ and $\bar\varphi(b^2) = (1\,3\,2)$. Every element of $S_3$ is a value, so $\bar\varphi$ is onto.
 
 The bijection counts homomorphisms. A map $\{a, b\} \to S_3$ is a pair of elements of $S_3$, so there are $6^2 = 36$ homomorphisms $F(\{a, b\}) \to S_3$. In general, the homomorphisms from the free group on $n$ letters to a finite group $G$ number $|G|^n$.

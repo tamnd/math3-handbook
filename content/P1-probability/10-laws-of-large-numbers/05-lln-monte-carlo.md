@@ -22,6 +22,9 @@ with a probability at least $1 - \delta$. This is the method of **Monte Carlo in
 7. return the estimate $\overline{y}$ and the error bar $\varepsilon$
 :::
 
+::: lean alg:monte-carlo
+:::
+
 Step 5 updates the mean of the first $i$ values with no large sum. The Go function `Mean` of `examples/P1/montecarlo` runs the loop for any bounded random variable, given as a function `draw` that returns one sample. It also keeps the sum of squared deviations, for the standard error of Chapter 11.
 
 ```go file=examples/P1/montecarlo/montecarlo.go region=mean

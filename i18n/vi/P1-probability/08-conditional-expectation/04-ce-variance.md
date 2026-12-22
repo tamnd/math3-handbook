@@ -1,7 +1,7 @@
 ---
 title: Công thức phương sai có điều kiện
 source: content/P1-probability/08-conditional-expectation/04-ce-variance.md
-source_hash: "35cb9fce"
+source_hash: "136262f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Tổng này không phải ngẫu nhiên. Chọn ngẫu nhiên một trong mườ
 Cho $\mathbb{E}[Y^2] < \infty$, cho $X$ rời rạc hoặc cho $(X, Y)$ có mật độ đồng thời, và đặt $g(x) = \mathbb{E}[Y \mid X = x]$. **Phương sai có điều kiện** của $Y$ khi biết $X = x$ là phương sai của $Y$ theo phân phối có điều kiện,
 $$ \operatorname{Var}(Y \mid X = x) = \mathbb{E}\big[(Y - g(x))^2 \mid X = x\big] = \mathbb{E}[Y^2 \mid X = x] - g(x)^2 . $$
 Phương sai có điều kiện của $Y$ khi biết $X$ là biến ngẫu nhiên $\operatorname{Var}(Y \mid X) = v(X)$, trong đó $v(x) = \operatorname{Var}(Y \mid X = x)$.
+:::
+
+::: lean def:conditional-variance
 :::
 
 Dạng thứ hai của $\operatorname{Var}(Y \mid X = x)$ là @prop:variance-formula cho xác suất $\mathbb{P}(\cdot \mid X = x)$. Với @prop:ce-take-out, biến ngẫu nhiên này được viết là $\operatorname{Var}(Y \mid X) = \mathbb{E}\big[(Y - \mathbb{E}[Y \mid X])^2 \mid X\big] = \mathbb{E}[Y^2 \mid X] - \mathbb{E}[Y \mid X]^2$.

@@ -18,6 +18,9 @@ $$ \mathbb{E}[X] = \sum_{x \in S} x \, p_X(x) . $$
 If the sum of $|x| \, p_X(x)$ is infinite, then $X$ has no expectation.
 :::
 
+::: lean def:expectation-discrete
+:::
+
 When $S$ is finite, the condition holds, and $\mathbb{E}[X]$ is a finite weighted mean, as for the die. When $S$ is infinite, list it as $x_1, x_2, \ldots$ The condition says that the series $\sum_k x_k \, p_X(x_k)$ converges absolutely. Then each listing gives the same sum, by @prop:ser-rearrange-absolute, and $\mathbb{E}[X]$ is well defined.
 
 For a random variable $X \ge 0$ the terms are nonnegative, and the sum $\sum_x x \, p_X(x)$ always has a value in $[0, \infty]$. We then write $\mathbb{E}[X] = \infty$ when the sum diverges. This is a convenient way to speak, but such an $X$ has no expectation in the sense of @def:expectation-discrete.

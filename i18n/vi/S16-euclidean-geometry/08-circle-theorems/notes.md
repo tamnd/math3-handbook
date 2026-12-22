@@ -1,18 +1,18 @@
 ---
 title: "Ghi chú"
 source: content/S16-euclidean-geometry/08-circle-theorems/notes.md
-source_hash: "9c5bc7f7"
+source_hash: "40ab9e4a"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Quyển III của bộ *Cơ sở* của Euclid là quyển về đường tròn, và phần lớn chương này có trong đó [@heath1908, Volume 2]. Mệnh đề 1 tìm tâm của một đường tròn cho trước bằng đường trung trực của một dây cung. Mệnh đề 3 nói rằng một đường thẳng đi qua tâm chia đôi một dây cung khi và chỉ khi nó vuông góc với dây cung đó, chính là @thm:cir-chord-perp. Các Mệnh đề 16 đến 19 nói về tiếp tuyến: đường thẳng vuông góc với một đường kính tại đầu mút của nó nằm bên ngoài đường tròn, và tiếp tuyến vuông góc với bán kính tại tiếp điểm. Euclid không có một từ chung để chỉ một đường thẳng gặp một đường cong tại một điểm. Định nghĩa của ông về một đường thẳng “tiếp xúc” với đường tròn là định nghĩa ta dùng, và nó chỉ đúng với đường tròn, như @pit:cir-touch-cross cho thấy.
+Quyển III của bộ *Cơ sở* của Euclid là quyển về đường tròn, và phần lớn chương này có trong đó [@heath1908, Volume 2]. Mệnh đề 1 tìm tâm của một đường tròn cho trước bằng đường trung trực của một dây cung. Mệnh đề 3 nói rằng một đường thẳng đi qua tâm chia đôi một dây cung khi và chỉ khi nó vuông góc với dây cung đó, chính là @thm:cir-chord-perp. Các Mệnh đề 16 đến 19 nói về tiếp tuyến. Đường thẳng vuông góc với một đường kính tại đầu mút của nó nằm bên ngoài đường tròn, và tiếp tuyến vuông góc với bán kính tại tiếp điểm. Euclid không có một từ chung để chỉ một đường thẳng gặp một đường cong tại một điểm. Định nghĩa của ông về một đường thẳng “tiếp xúc” với đường tròn là định nghĩa ta dùng, và nó chỉ đúng với đường tròn, như @pit:cir-touch-cross cho thấy.
 
 Mệnh đề 20 là định lý góc nội tiếp: góc ở tâm gấp đôi góc nội tiếp khi cả hai cùng chắn một cung. Euclid vẽ đường kính đi qua đỉnh góc, như chứng minh của ta, và các hình vẽ của ông cho thấy tâm nằm trong góc và nằm ngoài góc. Phần bình luận của Heath bàn về các trường hợp mà Euclid bỏ qua. Mệnh đề 21 cho @cor:cir-same-arc, Mệnh đề 22 cho @thm:cir-cyclic, Mệnh đề 31 cho góc nội tiếp chắn nửa đường tròn, và Mệnh đề 32 cho @thm:cir-tangent-chord. Các Mệnh đề 35 và 36 là hai dây cung cắt nhau và tiếp tuyến với cát tuyến. Euclid phát biểu chúng bằng hình chữ nhật: hình chữ nhật có các cạnh $PA$ và $PB$ có cùng diện tích với hình chữ nhật có các cạnh $PC$ và $PD$. Ông chứng minh chúng bằng định lý Pythagore và diện tích, không dùng tam giác đồng dạng, vì lý thuyết tỉ lệ của ông đến sau, ở Quyển V.
 
-Góc nội tiếp chắn nửa đường tròn có câu chuyện lâu đời nhất. Nhà văn Diogenes Laertius, vào thế kỷ thứ ba sau Công nguyên, dẫn lời một tác giả trước đó là Pamphile, người kể rằng Thales xứ Miletus là người đầu tiên vẽ một tam giác vuông nội tiếp trong một đường tròn, và ông đã dâng một con bò lên các vị thần vì điều đó [@heath1908; @oconnor1999ts]. Câu chuyện được kể khoảng tám trăm năm sau thời Thales, nên nó không phải là bằng chứng tốt. Ở nhiều nước, kết quả này vẫn được gọi là định lý Thales.
+Góc nội tiếp chắn nửa đường tròn có câu chuyện lâu đời nhất. Nhà văn Diogenes Laertius, vào thế kỷ thứ ba sau Công nguyên, dẫn lời một tác giả trước đó là Pamphile. Theo Pamphile, Thales xứ Miletus là người đầu tiên vẽ một tam giác vuông nội tiếp trong một đường tròn, và ông đã dâng một con bò lên các vị thần vì điều đó [@heath1908; @oconnor1999ts]. Câu chuyện được kể khoảng tám trăm năm sau thời Thales, nên nó không phải là bằng chứng tốt. Ở nhiều nước, kết quả này vẫn được gọi là định lý Thales.
 
 Tên gọi phương tích của một điểm mới hơn nhiều. Jakob Steiner dùng từ *Potenz* cho tích $PA \cdot PB$ trong một bài báo năm 1826, và ông dùng nó để nghiên cứu các họ đường tròn [@steiner1826b]. Sách tiếng Pháp vẫn gọi nó là *puissance* của điểm. Coxeter và Greitzer trình bày theo cách hiện đại [@coxeter1967].
 

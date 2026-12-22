@@ -1,7 +1,7 @@
 ---
 title: Vật không và cấu xạ không
 source: content/F6-category-theory/09-abelian-categories/01-abc-zero.md
-source_hash: "8c91a719"
+source_hash: "2f294454"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong $\mathsf{Ab}$, nhóm tầm thường $0$ có đúng một đồng cấu t�
 
 ::: definition def:abc-zero (Vật không và cấu xạ không)
 Cho $\mathcal{C}$ là một phạm trù. Một **vật không** của $\mathcal{C}$ là một vật $0$ vừa là vật đầu vừa là vật cuối. Nếu $\mathcal{C}$ có một vật không $0$, thì với các vật $X$ và $Y$, **cấu xạ không** $0_{X, Y} \colon X \to Y$ là hợp thành $X \to 0 \to Y$ của cấu xạ duy nhất $X \to 0$ và cấu xạ duy nhất $0 \to Y$.
+:::
+
+::: lean def:abc-zero
 :::
 
 Ta viết $0$ thay cho $0_{X, Y}$ khi $X$ và $Y$ đã rõ. Hai vật không $0$ và $0'$ đẳng cấu với nhau qua một đẳng cấu duy nhất $u \colon 0 \to 0'$, vì cả hai đều là vật đầu. Hợp thành $X \to 0' \to Y$ bằng $X \to 0 \xrightarrow{u} 0' \to Y$, vì các cấu xạ đi vào và đi ra từ $0'$ là duy nhất. Đây chính là $X \to 0 \to Y$, nên cấu xạ không không phụ thuộc vào việc chọn vật không. Với các cấu xạ $f \colon Y \to Z$ và $g \colon W \to X$,

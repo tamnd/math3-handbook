@@ -14,6 +14,9 @@ The function $M g$ is the envelope. Since $f$ and $g$ both integrate to 1, $M \g
 Let $f$, $g$ and $M$ satisfy @eq:sim-envelope. The **rejection sampler** for $f$ with the proposal $g$ repeats these steps: draw $Y$ with the density $g$ and $V$ uniform on $[0, 1]$, independent of $Y$ and of all earlier draws. If $V M g(Y) \le f(Y)$, the sampler accepts and returns $X = Y$. Otherwise it rejects and starts again. Its cost $N$ is the number of rounds up to the first acceptance.
 :::
 
+::: lean def:rejection-sampler
+:::
+
 The point $(Y, V M g(Y))$ is uniform under the graph of $M g$: its first coordinate has the density $g$, and given the first coordinate, its height is uniform up to $M g(Y)$. The test keeps the points under the graph of $f$. These points are uniform under $f$, and the first coordinate of a uniform point under the graph of $f$ has the density $f$. @fig:rejection shows the points.
 
 ::: figure fig:rejection {fig=p1-rejection width=1}
@@ -42,12 +45,18 @@ $$ \mathbb{P}(N = k, \ X \le x) = \Big( 1 - \frac1M \Big)^{k-1} \frac{F(x)}{M} =
 Sum over $k \ge 1$: $\mathbb{P}(X \le x) = F(x)$, which is part 2. Then the last display reads $\mathbb{P}(N = k, X \le x) = \mathbb{P}(N = k) \mathbb{P}(X \le x)$, and this is the independence of $N$ and $X$ (@thm:jd-independence-criterion).
 :::
 
+::: lean thm:rejection-correct
+:::
+
 ::: algorithm alg:rejection (Rejection sampling)
 Input: the target density $f$, a proposal density $g$ with a sampler, and $M$ with $f \le M g$. Output: one sample of $f$, and the number of rounds.
 
 1. For $k = 1, 2, \dots$:
 2. | Draw $Y$ from $g$ and $V$ uniform on $[0, 1)$.
 3. | If $V M g(Y) \le f(Y)$, return $Y$ and $k$.
+:::
+
+::: lean alg:rejection
 :::
 
 The Go function `Reject` of the package is the algorithm. It writes the test as $V M g(Y) \le f(Y)$, with no division, so the test also works where $g(Y)$ is small or 0.

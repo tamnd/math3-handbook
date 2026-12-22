@@ -1,7 +1,7 @@
 ---
 title: Bộ cân bằng và bộ đối cân bằng
 source: content/F6-category-theory/05-limits/02-lim-equalizers.md
-source_hash: "d8655129"
+source_hash: "0bab7023"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một tích đặt các vật cạnh nhau. Phép dựng tiếp theo bắt đầu
 Cho $f, g \colon X \to Y$ là các cấu xạ của một phạm trù $\mathcal{C}$. Một **bộ cân bằng** của $f$ và $g$ là một cấu xạ $e \colon E \to X$ với $f \circ e = g \circ e$, sao cho điều sau đúng. Với mỗi cấu xạ $h \colon T \to X$ với $f \circ h = g \circ h$, có đúng một $u \colon T \to E$ với $e \circ u = h$.
 
 Một **bộ đối cân bằng** của $f$ và $g$ là một cấu xạ $q \colon Y \to Q$ với $q \circ f = q \circ g$, sao cho với mỗi $k \colon Y \to Z$ với $k \circ f = k \circ g$, có đúng một $v \colon Q \to Z$ với $v \circ q = k$.
+:::
+
+::: lean def:lim-equalizer
 :::
 
 Một bộ đối cân bằng trong $\mathcal{C}$ là một bộ cân bằng trong $\mathcal{C}^{\mathrm{op}}$. @fig:lim-equalizer vẽ cả hai tính chất cho cùng một cặp ánh xạ giữa các tập hữu hạn.
@@ -40,6 +43,9 @@ Cho $f \colon G \to H$ là một đồng cấu nhóm. Phép bao hàm $\ker f \to
 
 ::: proof
 Theo @ex:lim-equalizers, bộ cân bằng của $f$ và $1$ là nhóm con $\{x \in G : f(x) = 1\}$, chính là [[group-kernel|hạt nhân]] của $f$. Với các nhóm abel, $f(x) = g(x)$ đúng khi $(f - g)(x) = 0$, nên bộ cân bằng của $f$ và $g$ là $\ker(f - g)$, cũng là bộ cân bằng của $f - g$ và $0$.
+:::
+
+::: lean prop:lim-kernel-equalizer
 :::
 
 Vậy trong $\mathsf{Ab}$, mọi bộ cân bằng đều là một hạt nhân. Chương 9 lấy hạt nhân và đối hạt nhân làm nền tảng của các phạm trù abel.
