@@ -20,9 +20,9 @@ Cũng luật nhóm ấy còn có công dụng thứ hai. Khi tính modulo một 
 
 Sau chương này, bạn có thể:
 
-- phát biểu bài toán logarit rời rạc trên một đường cong, và chạy tay phép trao đổi Diffie-Hellman trên một đường cong trên một trường nhỏ;
+- phát biểu bài toán lôgarit rời rạc trên một đường cong, và chạy tay phép trao đổi Diffie-Hellman trên một đường cong trên một trường nhỏ;
 - tính $nP$ bằng khoảng $2 \log_2 n$ phép toán nhóm, bằng phương pháp nhân đôi và cộng hoặc bằng thang Montgomery, và trong tọa độ Jacobi mà không cần phép nghịch đảo;
-- giải các bài toán logarit rời rạc nhỏ bằng các bước nhỏ và bước lớn, bằng phương pháp rho và bằng Pohlig-Hellman, và giải thích các cỡ khóa;
+- giải các bài toán lôgarit rời rạc nhỏ bằng các bước nhỏ và bước lớn, bằng phương pháp rho và bằng Pohlig-Hellman, và giải thích các cỡ khóa;
 - phân tích thừa số một số bằng phương pháp của Lenstra, và giải thích vì sao ước xuất hiện;
 - kiểm tra một chứng chỉ tính nguyên tố gồm các đường cong eliptic;
 - ký và xác minh bằng ECDSA, và khôi phục khóa bí mật từ hai chữ ký dùng cùng một số dùng một lần.

@@ -85,7 +85,7 @@ Các điểm có $y = 0$ là $O$ và các điểm $T$ cấp 2, tại đó $h(2T)
 $$ \kappa = \max\bigl(\log C,\ 4h(T) \text{ for the rational points } T \text{ of order } 2\bigr) $$
 dùng được cho mọi $P$.
 
-*Phần (c).* Với $y \neq 0$, cùng phân số đó chặn trên $H(2P)$: $|\Phi(m, e^2)| \leq (1 + 2|b| + 8|c| + |b^2 - 4ac|)H^4$ và $|\Psi(m, e^2)| \leq 4(1 + |a| + |b| + |c|)H^4$. Vậy $\kappa''$ có thể là logarit của hệ số lớn hơn. Với $y = 0$ ta có $h(2P) = 0$.
+*Phần (c).* Với $y \neq 0$, cùng phân số đó chặn trên $H(2P)$: $|\Phi(m, e^2)| \leq (1 + 2|b| + 8|c| + |b^2 - 4ac|)H^4$ và $|\Psi(m, e^2)| \leq 4(1 + |a| + |b| + |c|)H^4$. Vậy $\kappa''$ có thể là lôgarit của hệ số lớn hơn. Với $y = 0$ ta có $h(2P) = 0$.
 :::
 
 Vậy phép nhân đôi không thể giản ước nhiều: một nhân tử chung của tử số và mẫu số của $x(2P)$ chia hết số nguyên cố định $R$.

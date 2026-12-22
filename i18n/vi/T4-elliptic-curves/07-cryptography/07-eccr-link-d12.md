@@ -19,7 +19,7 @@ Hàm $L_x[\alpha, c]$ của @eq:eccr-subexp nội suy giữa hai đầu mút. V�
 | Phương pháp | Bài toán | Thời gian chạy |
 |---|---|---|
 | Nhân đôi và cộng | $nP$ với $n$ dài $\ell$ bit | $O(\ell)$ phép toán nhóm |
-| Bước nhỏ bước lớn, rho | logarit rời rạc trong một nhóm cấp $n$ | $\sqrt{n} = L_n[1, 1/2]$ |
+| Bước nhỏ bước lớn, rho | lôgarit rời rạc trong một nhóm cấp $n$ | $\sqrt{n} = L_n[1, 1/2]$ |
 | Pohlig-Hellman | như trên, $q$ là ước nguyên tố lớn nhất của $n$ | khoảng $\sqrt{q}$ |
 | Phương pháp đường cong eliptic | một ước nguyên tố $p$ của $n$ | $L_p[1/2, \sqrt{2}]$ |
 | Sàng trường số | các ước của $n$ | $L_n[1/3, (64/9)^{1/3}]$ |

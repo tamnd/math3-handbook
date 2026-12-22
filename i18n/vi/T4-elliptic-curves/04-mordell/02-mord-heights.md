@@ -11,7 +11,7 @@ Một độ cao đo số chữ số cần để viết một số ra. Với các
 ::: definition def:mord-height (Độ cao của một số hữu tỉ)
 Viết một số hữu tỉ $x \neq 0$ dưới dạng tối giản $p/q$, với $q > 0$, và viết $0 = 0/1$. Độ cao của nó là
 $$ H(x) = \max(|p|, q) , $$
-và độ cao logarit của nó là $h(x) = \log H(x)$.
+và độ cao lôgarit của nó là $h(x) = \log H(x)$.
 :::
 
 Vậy $H(3) = 3$, $H(-\tfrac{22}{7}) = 22$ và $H(\tfrac{999}{1000}) = 1000$: độ cao bỏ qua độ lớn của $x$ như một số thực. Vì $H(x) \geq 1$ nên $h(x) \geq 0$.
@@ -44,7 +44,7 @@ Nó phụ thuộc vào phương trình, không chỉ vào đường cong sai kh�
 Tính chất thứ nhất trong kế hoạch của @sec:mord-statement suy ra từ @prop:mord-finite-height. Mỗi $x$ cho nhiều nhất hai điểm $(x, y)$, vì $y$ là nghiệm của một phương trình bậc hai. Vậy với mọi $B$, tập các điểm có $h(P) \leq B$ hữu hạn, với nhiều nhất $2(2e^B + 1)e^B + 1$ phần tử.
 
 ::: example ex:mord-37a-heights (Độ cao của các bội trên đường cong có chuẩn dẫn 37)
-Trên $y^2 + y = x^3 - x$, lấy $P = (0, 0)$. Các bội $nP$ với $n \leq 12$ có các tọa độ $x$ và độ cao ngây thơ sau, các logarit được làm tròn đến bốn chữ số thập phân.
+Trên $y^2 + y = x^3 - x$, lấy $P = (0, 0)$. Các bội $nP$ với $n \leq 12$ có các tọa độ $x$ và độ cao ngây thơ sau, các lôgarit được làm tròn đến bốn chữ số thập phân.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -72,7 +72,7 @@ Gói `examples/T4/height` tính độ cao bằng số nguyên chính xác. Nó l
 3. trả về $\log \max(|p|, q)$
 :::
 
-Logarit của một số nguyên lớn được lấy từ 60 bit đầu và độ dài bit của nó, vì một số thực dấu phẩy động không chứa được một số nguyên dài hàng nghìn bit.
+Lôgarit của một số nguyên lớn được lấy từ 60 bit đầu và độ dài bit của nó, vì một số thực dấu phẩy động không chứa được một số nguyên dài hàng nghìn bit.
 
 ```go file=examples/T4/height/height.go region=naive
 // Height is h(r) = log max(|p|, q) for r = p/q in lowest terms, q > 0.

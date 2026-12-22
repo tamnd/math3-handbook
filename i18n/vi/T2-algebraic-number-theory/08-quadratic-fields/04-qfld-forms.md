@@ -71,7 +71,7 @@ Cho $n$ là một số nguyên dương. Dạng $f_{\mathfrak{a}}$ nhận giá tr
 Vì $f_{\mathfrak{a}}$ và $f_{\mathfrak{a}'}$ có cùng các giá trị, ta có thể tìm một iđêan $\mathfrak{c}$ trong lớp của $\mathfrak{a}'$. Nếu $n = f_{\mathfrak{a}}(x, y)$, đặt $\xi = \alpha x + \beta y$. Khi đó $\xi \in \mathfrak{a}$, nên $\xi\mathcal{O}_K = \mathfrak{a}\mathfrak{c}$ với một iđêan $\mathfrak{c}$ của $\mathcal{O}_K$. Ở đây $\operatorname{N}(\xi) = n\operatorname{N}\mathfrak{a} > 0$, nên $\operatorname{N}\mathfrak{c} = n$ và $\mathfrak{c}$ nằm trong lớp nghịch đảo. Ngược lại, nếu $\mathfrak{a}\mathfrak{c} = \xi\mathcal{O}_K$ với $\operatorname{N}(\xi) > 0$ và $\operatorname{N}\mathfrak{c} = n$ thì $\xi \in \mathfrak{a}$ và $f_{\mathfrak{a}}$ nhận giá trị $\operatorname{N}(\xi)/\operatorname{N}\mathfrak{a} = n$.
 :::
 
-Với một số nguyên tố $p$, điều này rất chính xác. Nếu $p$ quán tính thì không dạng nào có biệt thức $d$ nhận giá trị $p$. Nếu $p = \mathfrak{p}\mathfrak{p}'$ hoặc $p = \mathfrak{p}^2$ với tư cách iđêan thì các dạng có giá trị $p$ là các dạng trong lớp của $\mathfrak{p}$ và của $\mathfrak{p}'$. Hai lớp này nghịch đảo của nhau.
+Với một số nguyên tố $p$, điều này rất chính xác. Nếu $p$ trơ thì không dạng nào có biệt thức $d$ nhận giá trị $p$. Nếu $p = \mathfrak{p}\mathfrak{p}'$ hoặc $p = \mathfrak{p}^2$ với tư cách iđêan thì các dạng có giá trị $p$ là các dạng trong lớp của $\mathfrak{p}$ và của $\mathfrak{p}'$. Hai lớp này nghịch đảo của nhau.
 
 ## Các dạng rút gọn
 

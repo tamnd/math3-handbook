@@ -51,7 +51,7 @@ Cho $K$ là một mở rộng Galois của $\mathbb{Q}$ có bậc $n$. Các số
 :::
 
 ::: proof
-Hữu hạn số nguyên tố rẽ nhánh trong $K$ (@thm:ramk-discriminant). Với các số nguyên tố khác, mọi bậc thặng dư trên $p$ bằng nhau, vì $K$ là Galois (@thm:ramk-transitive), và $efg = n$ với $e = 1$. Vậy $n_1(p) = n$ nếu $p$ phân rã hoàn toàn, và $n_1(p) = 0$ nếu không. Theo @lem:dzet-degree-one, tổng của $p^{-s}$ theo các số nguyên tố phân rã hoàn toàn là $\frac1n\log\frac{1}{s-1} + O(1)$.
+Hữu hạn số nguyên tố phân nhánh trong $K$ (@thm:ramk-discriminant). Với các số nguyên tố khác, mọi bậc thặng dư trên $p$ bằng nhau, vì $K$ là Galois (@thm:ramk-transitive), và $efg = n$ với $e = 1$. Vậy $n_1(p) = n$ nếu $p$ phân rã hoàn toàn, và $n_1(p) = 0$ nếu không. Theo @lem:dzet-degree-one, tổng của $p^{-s}$ theo các số nguyên tố phân rã hoàn toàn là $\frac1n\log\frac{1}{s-1} + O(1)$.
 :::
 
 ::: example ex:dzet-shares (Ba trường)
@@ -74,7 +74,7 @@ Cho $K$ và $L$ là các mở rộng Galois hữu hạn của $\mathbb{Q}$ trong
 Cho $K = \mathbb{Q}(\sqrt[3]2)$, và cho $L$ là bao đóng Galois của nó. Theo @prop:ramk-split-subfield, các số nguyên tố phân rã hoàn toàn trong $K$ và trong $L$ là như nhau, nhưng $K \neq L$. Với các trường không Galois, ngay cả toàn bộ hàm zeta cũng không xác định trường sai khác một đẳng cấu (@exr:dzet-perlis).
 :::
 
-Phân rã hoàn toàn là một hình dạng có thể có. Trong một mở rộng Galois, mỗi số nguyên tố không rẽ nhánh có một [[frobenius-element|phần tử Frobenius]], sai khác liên hợp, và nó phân rã hoàn toàn khi phần tử này là $1$. Định lý Chebotarev xử lý mọi phần tử theo cùng một cách. A5 phát biểu nó với mật độ tự nhiên (@thm:cgal-chebotarev). Với một mở rộng Galois $K/\mathbb{Q}$ có nhóm $G$ và một lớp liên hợp $C$ của $G$, các số nguyên tố có phần tử Frobenius nằm trong $C$ có mật độ $\lvert C\rvert/\lvert G\rvert$.
+Phân rã hoàn toàn là một hình dạng có thể có. Trong một mở rộng Galois, mỗi số nguyên tố không phân nhánh có một [[frobenius-element|phần tử Frobenius]], sai khác liên hợp, và nó phân rã hoàn toàn khi phần tử này là $1$. Định lý Chebotarev xử lý mọi phần tử theo cùng một cách. A5 phát biểu nó với mật độ tự nhiên (@thm:cgal-chebotarev). Với một mở rộng Galois $K/\mathbb{Q}$ có nhóm $G$ và một lớp liên hợp $C$ của $G$, các số nguyên tố có phần tử Frobenius nằm trong $C$ có mật độ $\lvert C\rvert/\lvert G\rvert$.
 
 Theo @prop:dzet-natural-density, chúng có cùng mật độ Dirichlet đó. Với $C = \{1\}$, đây là @thm:dzet-split-density. Với $K = \mathbb{Q}(\zeta_m)$, phần tử Frobenius của $p$ đưa $\zeta_m$ tới $\zeta_m^p$, và phát biểu là @thm:dzet-dirichlet. Vậy chương này chứng minh hai trường hợp của định lý Chebotarev, với mật độ Dirichlet. Trường hợp tổng quát do Chebotarev chứng minh [@chebotarev1926].
 

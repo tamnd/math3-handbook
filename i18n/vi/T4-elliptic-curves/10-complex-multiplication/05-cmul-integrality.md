@@ -73,7 +73,7 @@ Mệnh đề không cho biết số nguyên đó là số nào. Một phép tín
 $$ e^{\pi\sqrt{163}} = 262537412640768743.99999999999925\ldots , \qquad j(\tau) = -640320^3 . $$
 
 ::: figure fig:cmul-q-series {fig=t4-cmul-q-series width=0.85}
-Các tổng riêng $S_n = 1/q + 744 + c_1q + \cdots + c_nq^n$ của @eq:cmul-q-expansion tại $\tau = (1 + \sqrt{-163})/2$, với $S_{-1} = 1/q$. Đồ thị cho thấy sai số $|S_n - j(\tau)|$ trên thang logarit với $n = -1, 0, 1, \dots, 5$. Nó giảm từ khoảng 744 với $S_{-1}$ xuống $7.5 \cdot 10^{-13}$ với $S_0$, rồi giảm 15 bậc độ lớn trở lên sau mỗi số hạng.
+Các tổng riêng $S_n = 1/q + 744 + c_1q + \cdots + c_nq^n$ của @eq:cmul-q-expansion tại $\tau = (1 + \sqrt{-163})/2$, với $S_{-1} = 1/q$. Đồ thị cho thấy sai số $|S_n - j(\tau)|$ trên thang lôgarit với $n = -1, 0, 1, \dots, 5$. Nó giảm từ khoảng 744 với $S_{-1}$ xuống $7.5 \cdot 10^{-13}$ với $S_0$, rồi giảm 15 bậc độ lớn trở lên sau mỗi số hạng.
 :::
 
 ## Trở lại với mật mã học

@@ -13,7 +13,7 @@ reviewed_by: ""
 
 Cận với thừa số $\frac{n!}{n^n}(\frac4\pi)^{r_2}$ đến từ hình học của các số. Năm 1891, Minkowski áp dụng cận của mình cho giá trị nhỏ nhất của một dạng toàn phương vào các iđêan [@minkowski1891]. Hurwitz suy ra tính hữu hạn từ một bổ đề giống @lem:fcls-hurwitz năm 1895, như bước đầu tiên của một nền tảng mới cho lý thuyết iđêan [@hurwitz1895a]. Ông trở lại với bổ đề này năm 1919 [@hurwitz1919]. Bằng định lý của Minkowski về các dạng tuyến tính, ông chứng tỏ rằng với $n > 1$, các bội $t < \sqrt{\lvert d_K\rvert}$ là đủ.
 
-Hilbert nghiên cứu các mở rộng không rẽ nhánh của một trường số có nhóm Galois abel. Vào khoảng năm 1900, ông phát biểu các định lý mà ông chờ đợi cho chúng trong trường hợp tổng quát. Chúng nằm trong mục cuối của bản năm 1902 của bài báo của ông về các trường abel tương đối [@hilbert1898]. Chúng được những người khác chứng minh về sau, và trường của @sec:fcls-s-integers mang tên ông.
+Hilbert nghiên cứu các mở rộng không phân nhánh của một trường số có nhóm Galois abel. Vào khoảng năm 1900, ông phát biểu các định lý mà ông chờ đợi cho chúng trong trường hợp tổng quát. Chúng nằm trong mục cuối của bản năm 1902 của bài báo của ông về các trường abel tương đối [@hilbert1898]. Chúng được những người khác chứng minh về sau, và trường của @sec:fcls-s-integers mang tên ông.
 
 Phương trình $x^2 + d = y^3$ thường được gọi là phương trình Mordell, vì ông nghiên cứu nó trong một bài báo dài năm 1914 [@mordell1914]. Phương pháp của @thm:fcls-cubes là một biến thể của điều Euler đã làm với $d = 2$. Về sau Mordell chứng tỏ rằng với mọi số nguyên $d \neq 0$, phương trình chỉ có hữu hạn nghiệm nguyên [@mordell1923], và T4 xét các phương trình như vậy dưới dạng các đường cong eliptic.
 

@@ -23,7 +23,7 @@ Trong **thuật toán chữ ký số trên đường cong eliptic**, khóa bí m
 Một chữ ký $(r, s)$ tạo bởi @def:eccr-ecdsa với bí mật $d$ vượt qua phép xác minh với khóa công khai $Q = dG$.
 :::
 
-Chứng minh là @exr:eccr-ecdsa-proof. Theo hiểu biết hiện nay, chỉ người nắm giữ $d$ mới tạo ra được $s$: chưa có cách giả mạo nào được biết là nhanh hơn việc giải logarit rời rạc.
+Chứng minh là @exr:eccr-ecdsa-proof. Theo hiểu biết hiện nay, chỉ người nắm giữ $d$ mới tạo ra được $s$: chưa có cách giả mạo nào được biết là nhanh hơn việc giải lôgarit rời rạc.
 
 ::: example ex:eccr-ecdsa-small (Một chữ ký trên $\mathbb{F}_{97}$)
 Xét $y^2 = x^3 + x + 4$ trên $\mathbb{F}_{97}$. Nó có 89 điểm, và 89 là số nguyên tố, nên $G = (0, 2)$ có cấp $N = 89$. Cho $d = 13$, nên $Q = 13G = (41, 75)$.

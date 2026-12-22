@@ -133,7 +133,7 @@ $\bar{E}$ có dạng @eq:mord-two-torsion với $\bar{a}$ và $\bar{b}$, nên @p
 $$ \frac{(8y)^2}{4(4x)^2} = \frac{y^2}{x^2} , \qquad \frac{8y\,(16x^2 - 16b)}{8 \cdot 16x^2} = \frac{y(x^2 - b)}{x^2} . $$
 Vậy $\bar{\alpha}$ là một đồng cấu với hạt nhân $\phi(\Gamma)$.
 
-Bây giờ đến tạo ảnh. Đặt $u = w^2 - a$ và $s = \bar{y}/w$. Phương trình của $\bar{E}$ tại $\bar{x} = w^2$ cho $s^2 = u^2 - 4b$. Với $x = (u + s)/2$, điều này nói rằng $b/x = (u - s)/2$. Vậy $x + a + b/x = u + a = w^2$, tức là $y^2 = x^3 + ax^2 + bx$ với $y = wx$. Ngoài ra $\phi(x, y) = (w^2, w(x - b/x)) = (w^2, ws) = (\bar{x}, \bar{y})$. Cuối cùng $x \neq 0$, vì $u + s = 0$ sẽ cho $4b = u^2 - s^2 = 0$.
+Bây giờ đến nghịch ảnh. Đặt $u = w^2 - a$ và $s = \bar{y}/w$. Phương trình của $\bar{E}$ tại $\bar{x} = w^2$ cho $s^2 = u^2 - 4b$. Với $x = (u + s)/2$, điều này nói rằng $b/x = (u - s)/2$. Vậy $x + a + b/x = u + a = w^2$, tức là $y^2 = x^3 + ax^2 + bx$ với $y = wx$. Ngoài ra $\phi(x, y) = (w^2, w(x - b/x)) = (w^2, ws) = (\bar{x}, \bar{y})$. Cuối cùng $x \neq 0$, vì $u + s = 0$ sẽ cho $4b = u^2 - s^2 = 0$.
 :::
 
 ::: solution exr:mord-index-formula

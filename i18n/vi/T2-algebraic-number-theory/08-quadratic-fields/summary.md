@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Một trường bậc hai được đặt tên bằng biệt thức $d$ của nó, một biệt thức cơ bản (@def:qfld-fundamental). Một số như vậy là tích của các biệt thức nguyên tố theo một cách duy nhất (@lem:qfld-prime-discriminants).
-- Đặc trưng $\chi_d$ cho biết một số nguyên tố phân rã thế nào: $1$ là phân rã, $-1$ là quán tính, $0$ là rẽ nhánh (@def:qfld-character). Nó chỉ phụ thuộc vào thặng dư modulo $\lvert d \rvert$ (@thm:qfld-character).
+- Đặc trưng $\chi_d$ cho biết một số nguyên tố phân rã thế nào: $1$ là phân rã, $-1$ là trơ, $0$ là phân nhánh (@def:qfld-character). Nó chỉ phụ thuộc vào thặng dư modulo $\lvert d \rvert$ (@thm:qfld-character).
 - Đúng năm trường bậc hai ảo có phép chia theo chuẩn, là các trường với $d = -3, -4, -7, -8, -11$ (@thm:qfld-norm-euclidean). Trường với $d = -19$ chỉ có các iđêan chính, nhưng không có hàm Euclid.
 - Chuẩn trên một iđêan với một cơ sở định hướng là một dạng, và các lớp hẹp của iđêan tương ứng với các lớp dạng (@thm:qfld-forms). Các giá trị của một dạng là chuẩn của các iđêan trong lớp của nó (@lem:qfld-values).
 - Với $d < 0$, mỗi lớp có đúng một dạng rút gọn, và $h(d)$ là số các dạng đó (@thm:qfld-reduced). Tích của các lớp có một công thức theo các hệ số (@prop:qfld-composition).

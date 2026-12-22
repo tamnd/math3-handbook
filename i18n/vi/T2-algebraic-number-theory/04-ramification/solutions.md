@@ -16,12 +16,12 @@ reviewed_by: ""
 
 ::: answer chk:ramk-efg
 1. Mọi $e_i$ là $1$, nên các $f_i$ có tổng là $4$. Các danh sách là $4$; $1, 3$; $2, 2$; $1, 1, 2$ và $1, 1, 1, 1$.
-2. $e_1 + e_2 = 5$, nên các cặp là $(1, 4)$, $(2, 3)$, $(3, 2)$ và $(4, 1)$. Trong mỗi cặp có một số lớn hơn $1$, nên $\mathfrak{p}$ rẽ nhánh.
+2. $e_1 + e_2 = 5$, nên các cặp là $(1, 4)$, $(2, 3)$, $(3, 2)$ và $(4, 1)$. Trong mỗi cặp có một số lớn hơn $1$, nên $\mathfrak{p}$ phân nhánh.
 3. Cho $\mathfrak{p}$ là một nguyên tố của $K$ trên $p$, và $\mathfrak{P}$ là một nguyên tố của $L$ trên $\mathfrak{p}$. Các số $e$ và $f$ của $\mathfrak{P}$ trên $p$ là $1$, và chúng là bội của các số của $\mathfrak{p}$. Vậy mọi nguyên tố của $K$ trên $p$ có $e = f = 1$.
 :::
 
 ::: answer chk:ramk-kummer-dedekind
-1. Ở đây $d = -7$. Số nguyên tố $2$ phân rã hoàn toàn, vì $-7 \equiv 1 \pmod 8$. Số $11$ cũng vậy, vì $-7 \equiv 4 = 2^2$. Các số nguyên tố $3$ và $5$ quán tính, vì $-7 \equiv 2 \pmod 3$ và $-7 \equiv 3 \pmod 5$ không là bình phương. Số nguyên tố $7$ rẽ nhánh.
+1. Ở đây $d = -7$. Số nguyên tố $2$ phân rã hoàn toàn, vì $-7 \equiv 1 \pmod 8$. Số $11$ cũng vậy, vì $-7 \equiv 4 = 2^2$. Các số nguyên tố $3$ và $5$ trơ, vì $-7 \equiv 2 \pmod 3$ và $-7 \equiv 3 \pmod 5$ không là bình phương. Số nguyên tố $7$ phân nhánh.
 2. Tích là $x^3 + 11x^2 + 33x + 20 \equiv x^3 - 2$. Biệt thức của $x^2 + 7x + 5$ là $29 \equiv 7$, và các bình phương modulo $11$ là $0, 1, 3, 4, 5, 9$. Vậy nhân tử này bất khả quy. Các nguyên tố là $(11, \theta + 4)$ có chuẩn $11$ và $(11, \theta^2 + 7\theta + 5)$ có chuẩn $121$.
 3. Cho $x = a + bi$ với $x\mathbb{Z}[i] \subseteq \mathbb{Z}[2i]$. Khi đó $x$ và $ix = -b + ai$ thuộc $\mathbb{Z}[2i]$, nên $b$ và $a$ là số chẵn. Ngược lại $2\mathbb{Z}[i] \subseteq \mathbb{Z}[2i]$. Vậy dẫn tử là $2\mathbb{Z}[i]$.
 :::
@@ -34,20 +34,20 @@ reviewed_by: ""
 
 ::: answer chk:ramk-discriminant
 1. Chỉ $23$. Modulo $23$ ta có $x^3 - x - 1 \equiv (x - 10)^2(x - 3)$. Hai nguyên tố có $e = 2$ và $e = 1$, cả hai với $f = 1$.
-2. $-283 = m^2d_K$ với chỉ số $m$, và $283$ là số nguyên tố. Vậy $m = 1$ và $d_K = -283$, và chỉ $283$ rẽ nhánh.
-3. $21 \equiv 1 \pmod 4$, nên $d_K = 21$, và $3$ và $7$ rẽ nhánh. $15 \equiv 3 \pmod 4$, nên $d_K = 60$, và $2$, $3$ và $5$ rẽ nhánh.
+2. $-283 = m^2d_K$ với chỉ số $m$, và $283$ là số nguyên tố. Vậy $m = 1$ và $d_K = -283$, và chỉ $283$ phân nhánh.
+3. $21 \equiv 1 \pmod 4$, nên $d_K = 21$, và $3$ và $7$ phân nhánh. $15 \equiv 3 \pmod 4$, nên $d_K = 60$, và $2$, $3$ và $5$ phân nhánh.
 :::
 
 ::: answer chk:ramk-different
 1. Một cơ sở nguyên là $1, \omega$ với $\omega = (1 + \sqrt5)/2$. Cho $\alpha = x + y\sqrt5$. Khi đó $\operatorname{Tr}(\alpha) = 2x = a$ và $\operatorname{Tr}(\alpha\omega) = x + 5y = b$ phải là số nguyên. Vậy $\sqrt5\,\alpha = 5y + x\sqrt5 = \frac{(2b - a) + a\sqrt5}{2}$ là một số nguyên tùy ý của trường, vì $2b - a \equiv a \pmod 2$. Đối ngẫu là $\frac{1}{\sqrt5}\mathcal{O}_K$, và iđêan sai phân là $(\sqrt5)$ với chuẩn $5 = d_K$.
-2. Ở đây $e = p - 1$ không chia hết cho $p$. Vậy số mũ là $p - 2$. Chuẩn của $(1 - \zeta_p)$ là $p$, không số nguyên tố nào khác rẽ nhánh, và $\operatorname{N}\mathfrak{D} = p^{p-2}$. Đây là giá trị tuyệt đối của biệt thức.
+2. Ở đây $e = p - 1$ không chia hết cho $p$. Vậy số mũ là $p - 2$. Chuẩn của $(1 - \zeta_p)$ là $p$, không số nguyên tố nào khác phân nhánh, và $\operatorname{N}\mathfrak{D} = p^{p-2}$. Đây là giá trị tuyệt đối của biệt thức.
 3. Biệt thức của đa thức cũng là $-44$, nên chỉ số là $1$. Modulo $2$ đa thức là $(x + 1)^3$. Vậy $e = 3$, và số mũ là $2$, vì $2 \nmid 3$. Modulo $11$ nó là $(x - 3)^2(x - 6)$. Vậy $e = 2$ và $e = 1$, với các số mũ $1$ và $0$. Chuẩn của iđêan sai phân là $2^2 \cdot 11 = 44$.
 :::
 
 ::: answer chk:ramk-galois
 1. $e > 1$ và $efg = 6$ cho $(2, 1, 3)$, $(2, 3, 1)$, $(3, 1, 2)$, $(3, 2, 1)$ và $(6, 1, 1)$.
-2. Số nguyên tố $2$ rẽ nhánh trong $\mathbb{Q}(i)$ và quán tính trong $\mathbb{Q}(\sqrt5)$. Vậy $e = f = 2$ và $g = 1$. Do đó $D$ là cả nhóm, và $I = \operatorname{Gal}(L/\mathbb{Q}(\sqrt5))$. Số nguyên tố $5$ rẽ nhánh trong $\mathbb{Q}(\sqrt5)$ và phân rã trong $\mathbb{Q}(i)$. Vậy $e = g = 2$ và $f = 1$, và $D = I = \operatorname{Gal}(L/\mathbb{Q}(i))$.
-3. Trường cố định của $A_3$ là $\mathbb{Q}(\omega)$. Trong đó $7 = (3 + \omega)(2 - \omega)$, vì $\omega^2 = -1 - \omega$. Hai thừa số sinh ra các nguyên tố có chuẩn $7$, và mỗi nguyên tố đó quán tính trong $L$.
+2. Số nguyên tố $2$ phân nhánh trong $\mathbb{Q}(i)$ và trơ trong $\mathbb{Q}(\sqrt5)$. Vậy $e = f = 2$ và $g = 1$. Do đó $D$ là cả nhóm, và $I = \operatorname{Gal}(L/\mathbb{Q}(\sqrt5))$. Số nguyên tố $5$ phân nhánh trong $\mathbb{Q}(\sqrt5)$ và phân rã trong $\mathbb{Q}(i)$. Vậy $e = g = 2$ và $f = 1$, và $D = I = \operatorname{Gal}(L/\mathbb{Q}(i))$.
+3. Trường cố định của $A_3$ là $\mathbb{Q}(\omega)$. Trong đó $7 = (3 + \omega)(2 - \omega)$, vì $\omega^2 = -1 - \omega$. Hai thừa số sinh ra các nguyên tố có chuẩn $7$, và mỗi nguyên tố đó trơ trong $L$.
 :::
 
 ::: answer chk:ramk-frobenius
@@ -58,7 +58,7 @@ reviewed_by: ""
 
 ::: answer chk:ramk-shapes
 1. $p$ phân rã hoàn toàn trong $K$ khi và chỉ khi nó phân rã hoàn toàn trong bao đóng Galois, tức là khi lớp Frobenius của nó là phần tử đơn vị. Mật độ là $1/n!$.
-2. Trong một mở rộng Galois bậc $3$, một số nguyên tố không rẽ nhánh thì phân rã hoàn toàn hoặc quán tính. Nhóm có một phần tử cấp $1$ và hai phần tử cấp $3$. Các tỉ lệ là $\frac13$ và $\frac23$.
+2. Trong một mở rộng Galois bậc $3$, một số nguyên tố không phân nhánh thì phân rã hoàn toàn hoặc trơ. Nhóm có một phần tử cấp $1$ và hai phần tử cấp $3$. Các tỉ lệ là $\frac13$ và $\frac23$.
 3. $109 = 1^2 + 27 \cdot 2^2$ và $127 = 10^2 + 27 \cdot 1^2$.
 :::
 
@@ -81,7 +81,7 @@ Các nhân tử không có nghiệm trong $\mathbb{F}_2$, nên chúng bất kh�
 :::
 
 ::: solution exr:ramk-sqrt-23
-$-23 \equiv 1 \pmod 4$, nên $d_K = -23$, và chỉ $23$ rẽ nhánh, $(23) = (\sqrt{-23})^2$. Vì $-23 \equiv 1 \pmod 8$, $2$ phân rã hoàn toàn. Vì $-23 \equiv 1 \pmod 3$, $3$ cũng vậy. Vì $-23 \equiv 2 \pmod 5$ không là một bình phương, $5$ quán tính.
+$-23 \equiv 1 \pmod 4$, nên $d_K = -23$, và chỉ $23$ phân nhánh, $(23) = (\sqrt{-23})^2$. Vì $-23 \equiv 1 \pmod 8$, $2$ phân rã hoàn toàn. Vì $-23 \equiv 1 \pmod 3$, $3$ cũng vậy. Vì $-23 \equiv 2 \pmod 5$ không là một bình phương, $5$ trơ.
 :::
 
 ::: solution exr:ramk-cbrt7
@@ -96,7 +96,7 @@ Cho $\theta = \sqrt[3]{7}$. Biệt thức của $x^3 - 7$ là $-27 \cdot 49$, n�
 ::: solution exr:ramk-cbrt10
 Với $\theta^3 = 10$ ta tính được $b^2 = (7 + 4\theta + \theta^2)/3$ và $b^3 = (19 + 7\theta + 4\theta^2)/3$. Vậy $b^3 - b^2 - 3b - 3 = 0$, vì các hệ số của $\theta$ và $\theta^2$ triệt tiêu và $\frac{19 - 7}{3} - 1 - 3 = 0$. Số $b$ không hữu tỉ, nên bậc của nó là $3$, và $x^3 - x^2 - 3x - 3$ là đa thức tối tiểu của nó. Modulo $3$ nó là $x^2(x - 1)$. Vì chỉ số của $b$ là $1$,
 $$ (3) = (3, b)^2(3, b - 1) . $$
-Vậy $3$ rẽ nhánh, nhưng không rẽ nhánh hoàn toàn. Phân tích $x^3 - 10 \equiv (x - 1)^3$ không nói gì về điều này, vì $3$ chia hết chỉ số của $\theta$.
+Vậy $3$ phân nhánh, nhưng không phân nhánh hoàn toàn. Phân tích $x^3 - 10 \equiv (x - 1)^3$ không nói gì về điều này, vì $3$ chia hết chỉ số của $\theta$.
 :::
 
 ::: solution exr:ramk-tower
@@ -124,11 +124,11 @@ Cho $N$ là một mở rộng Galois của $\mathbb{Q}$ chứa $KL$, với nhóm
 ::: solution exr:ramk-i-sqrt5
 Theo @exr:ramk-composite và @chk:ramk-efg, $p$ phân rã hoàn toàn trong $L = \mathbb{Q}(i, \sqrt5)$ khi và chỉ khi nó phân rã hoàn toàn trong $\mathbb{Q}(i)$ và trong $\mathbb{Q}(\sqrt5)$. Điều này nghĩa là $p \equiv 1 \pmod 4$ và $p \equiv \pm 1 \pmod 5$, tức là $p \equiv 1, 9 \pmod{20}$.
 
-Với $p = 2$ ta có $e = f = 2$, $g = 1$, và với $p = 5$ ta có $e = g = 2$, $f = 1$ (@chk:ramk-galois). Mọi số nguyên tố khác không rẽ nhánh, vì $d_L = 400$. Nhóm phân rã của nó là cyclic, và nhóm của $L$ là tích của hai nhóm cấp $2$. Vậy nếu $p$ không phân rã hoàn toàn thì $f = 2$ và $g = 2$. Một số nguyên tố quán tính sẽ có nhóm phân rã cyclic cấp $4$, và không có nhóm nào như thế.
+Với $p = 2$ ta có $e = f = 2$, $g = 1$, và với $p = 5$ ta có $e = g = 2$, $f = 1$ (@chk:ramk-galois). Mọi số nguyên tố khác không phân nhánh, vì $d_L = 400$. Nhóm phân rã của nó là cyclic, và nhóm của $L$ là tích của hai nhóm cấp $2$. Vậy nếu $p$ không phân rã hoàn toàn thì $f = 2$ và $g = 2$. Một số nguyên tố trơ sẽ có nhóm phân rã cyclic cấp $4$, và không có nhóm nào như thế.
 :::
 
 ::: solution exr:ramk-eisenstein
-1. Cho $a^n = -(c_{n-1}a^{n-1} + \dots + c_1a + c_0)$, trong đó $p$ chia hết mọi $c_i$ và $p^2 \nmid c_0$. Cho $\mathfrak{p}$ là một nguyên tố của $K$ trên $p$, với định giá $v$ và chỉ số rẽ nhánh $e = v(p)$. Khi đó $a^n \in p\mathcal{O}_K$, nên $v(a) \geq 1$. Ta có $v(c_0) = e$, và $v(c_ia^i) \geq e + i\,v(a) > e$ với $i \geq 1$. Vậy $n\,v(a) = v(a^n) = e$. Vì $e \leq n$, ta được $e = n$ và $v(a) = 1$. Vậy $p$ rẽ nhánh hoàn toàn.
+1. Cho $a^n = -(c_{n-1}a^{n-1} + \dots + c_1a + c_0)$, trong đó $p$ chia hết mọi $c_i$ và $p^2 \nmid c_0$. Cho $\mathfrak{p}$ là một nguyên tố của $K$ trên $p$, với định giá $v$ và chỉ số phân nhánh $e = v(p)$. Khi đó $a^n \in p\mathcal{O}_K$, nên $v(a) \geq 1$. Ta có $v(c_0) = e$, và $v(c_ia^i) \geq e + i\,v(a) > e$ với $i \geq 1$. Vậy $n\,v(a) = v(a^n) = e$. Vì $e \leq n$, ta được $e = n$ và $v(a) = 1$. Vậy $p$ phân nhánh hoàn toàn.
 2. Chuẩn của $a\mathcal{O}_K = \mathfrak{p}\mathfrak{b}$, trong đó $\mathfrak{p} \nmid \mathfrak{b}$, là $p \cdot \operatorname{N}\mathfrak{b}$, và $p \nmid \operatorname{N}\mathfrak{b}$, vì $\mathfrak{p}$ là nguyên tố duy nhất trên $p$. Vậy $p$ chia hết $\operatorname{N}(a)$ đúng một lần. Cho $g(x)$ là đa thức đặc trưng của phép nhân với $a$ trên $K$. Rút gọn của nó là đa thức đặc trưng của phép nhân với $a$ trên $\mathcal{O}_K/p\mathcal{O}_K = \mathcal{O}_K/\mathfrak{p}^n$. Ánh xạ này là lũy linh, vì $a^n \in \mathfrak{p}^n$. Vậy $\bar g(x) = x^n$, và $p$ chia hết mọi hệ số của $g(x)$ sau hệ số đầu tiên. Hệ số tự do là $\pm\operatorname{N}(a)$. Vậy $g(x)$ là Eisenstein tại $p$. Nó bất khả quy với nghiệm $a$, nên nó là đa thức tối tiểu của $a$, và $[\mathbb{Q}(a) : \mathbb{Q}] = n$.
 :::
 
@@ -139,12 +139,12 @@ Với $p = 2$ ta có $e = f = 2$, $g = 1$, và với $p = 5$ ta có $e = g = 2$,
 
 2. Nhóm của $L/L^D$ là $D$. Nó hoán vị bắc cầu các nguyên tố của $L$ trên $\mathfrak{P} \cap L^D$, và nó cố định $\mathfrak{P}$. Vậy $\mathfrak{P}$ là nguyên tố duy nhất. Cho $e'$ và $f'$ là các số của $\mathfrak{P}$ trên $\mathfrak{P} \cap L^D$. Khi đó $e'f' = \lvert D \rvert = ef$. Theo @eq:ramk-tower-ef, $e'$ chia hết $e$ và $f'$ chia hết $f$. Vậy $e' = e$ và $f' = f$, và các số của $\mathfrak{P} \cap L^D$ trên $\mathfrak{p}$ là $1$ và $1$.
 
-3. Cho $\ell'$ là trường thặng dư của $\mathfrak{P} \cap L^I$. Nhóm của $L/L^I$ là $I$, và nó cũng là nhóm phân rã và nhóm quán tính của $\mathfrak{P}$ trong mở rộng này. Theo phần 1, $I \to \operatorname{Gal}(\ell/\ell')$ là toàn ánh. Nhưng mọi phần tử của $I$ tác động như ánh xạ đồng nhất trên $\ell$. Vậy $\ell = \ell'$, và $\mathfrak{P}$ có bậc thặng dư $1$ trên $\mathfrak{P} \cap L^I$. Chỉ số rẽ nhánh của nó là $\lvert I \rvert = e = [L : L^I]$, nên $\mathfrak{P} \cap L^I$ rẽ nhánh hoàn toàn trong $L$. Cùng với phần 2 và @eq:ramk-tower-ef, $\mathfrak{P} \cap L^I$ có các số $1$ và $f$ trên $\mathfrak{P} \cap L^D$. Vì $[L^I : L^D] = \lvert D \rvert/\lvert I \rvert = f$, nguyên tố $\mathfrak{P} \cap L^D$ quán tính trong $L^I$.
+3. Cho $\ell'$ là trường thặng dư của $\mathfrak{P} \cap L^I$. Nhóm của $L/L^I$ là $I$, và nó cũng là nhóm phân rã và nhóm quán tính của $\mathfrak{P}$ trong mở rộng này. Theo phần 1, $I \to \operatorname{Gal}(\ell/\ell')$ là toàn ánh. Nhưng mọi phần tử của $I$ tác động như ánh xạ đồng nhất trên $\ell$. Vậy $\ell = \ell'$, và $\mathfrak{P}$ có bậc thặng dư $1$ trên $\mathfrak{P} \cap L^I$. Chỉ số phân nhánh của nó là $\lvert I \rvert = e = [L : L^I]$, nên $\mathfrak{P} \cap L^I$ phân nhánh hoàn toàn trong $L$. Cùng với phần 2 và @eq:ramk-tower-ef, $\mathfrak{P} \cap L^I$ có các số $1$ và $f$ trên $\mathfrak{P} \cap L^D$. Vì $[L^I : L^D] = \lvert D \rvert/\lvert I \rvert = f$, nguyên tố $\mathfrak{P} \cap L^D$ trơ trong $L^I$.
 :::
 
 ::: solution exr:ramk-unramified
-1. Ta có $L = \mathbb{Q}(i, \sqrt5)$ và $d_L = 400$, nên một nguyên tố trên $p \neq 2, 5$ không rẽ nhánh trên $\mathbb{Q}$, và cũng không rẽ nhánh trên $K$. Cho $\mathfrak{P}$ là một nguyên tố của $L$ trên $2$. Vì $2$ không rẽ nhánh trong $\mathbb{Q}(\sqrt5)$, chỉ số rẽ nhánh của $\mathfrak{P}$ trên $2$ nhiều nhất là $[L : \mathbb{Q}(\sqrt5)] = 2$. Nhưng nó đã là $2$ trong $K$. Vậy nó là $1$ từ $K$ tới $L$. Với $5$ hãy dùng $\mathbb{Q}(i)$ theo cùng cách.
-2. Các chuẩn trên $K$ là $x^2 + 5y^2$. Một nguyên tố có chuẩn $2$, $3$ hoặc $7$ không là iđêan chính, vì $x^2 + 5y^2$ không là số nào trong các số này. Các số nguyên tố $2$, $3$ và $7$ quán tính trong $\mathbb{Q}(\sqrt5)$, nên mọi nguyên tố của $L$ trên chúng có bậc thặng dư chẵn. Trong $K$ các nguyên tố của chúng có bậc thặng dư $1$. Vậy các nguyên tố này của $K$ quán tính trong $L$.
+1. Ta có $L = \mathbb{Q}(i, \sqrt5)$ và $d_L = 400$, nên một nguyên tố trên $p \neq 2, 5$ không phân nhánh trên $\mathbb{Q}$, và cũng không phân nhánh trên $K$. Cho $\mathfrak{P}$ là một nguyên tố của $L$ trên $2$. Vì $2$ không phân nhánh trong $\mathbb{Q}(\sqrt5)$, chỉ số phân nhánh của $\mathfrak{P}$ trên $2$ nhiều nhất là $[L : \mathbb{Q}(\sqrt5)] = 2$. Nhưng nó đã là $2$ trong $K$. Vậy nó là $1$ từ $K$ tới $L$. Với $5$ hãy dùng $\mathbb{Q}(i)$ theo cùng cách.
+2. Các chuẩn trên $K$ là $x^2 + 5y^2$. Một nguyên tố có chuẩn $2$, $3$ hoặc $7$ không là iđêan chính, vì $x^2 + 5y^2$ không là số nào trong các số này. Các số nguyên tố $2$, $3$ và $7$ trơ trong $\mathbb{Q}(\sqrt5)$, nên mọi nguyên tố của $L$ trên chúng có bậc thặng dư chẵn. Trong $K$ các nguyên tố của chúng có bậc thặng dư $1$. Vậy các nguyên tố này của $K$ trơ trong $L$.
 
    Các nguyên tố khác là iđêan chính. Chúng là $(\sqrt{-5})$, $(11)$ và hai nguyên tố $(3 \pm 2\sqrt{-5})$ trên $29$. Số nguyên tố $5$ phân rã trong $\mathbb{Q}(i)$, nên $L$ có ít nhất hai nguyên tố trên nó, và $(\sqrt{-5})$ phân rã hoàn toàn. Số nguyên tố $11$ phân rã trong $\mathbb{Q}(\sqrt5)$, nên $(11)$ phân rã hoàn toàn trong $L$. Số nguyên tố $29$ là $9$ modulo $20$ và phân rã hoàn toàn trong $L$ (@exr:ramk-i-sqrt5), và các nhân tử của nó trong $K$ cũng vậy.
 :::
@@ -158,13 +158,13 @@ Với $p = 2$ ta có $e = f = 2$, $g = 1$, và với $p = 5$ ta có $e = g = 2$,
 ::: solution exr:ramk-three-quadratics
 Không số nào trong $13$, $17$ và $221 = 13 \cdot 17$ là một bình phương trong $\mathbb{Q}$, nên không có nghiệm hữu tỉ. Với $p = 2$ lấy $x = 1$. Modulo $13$ ta có $17 \equiv 2^2$, và modulo $17$ ta có $13 \equiv 8^2$. Với một $p$ khác, nếu $13$ và $17$ không là bình phương modulo $p$ thì tích $221$ của chúng là một bình phương, vì ký hiệu Legendre có tính nhân.
 
-Cho $L = \mathbb{Q}(\sqrt{13}, \sqrt{17})$. Nhóm của nó có cấp $4$ và không cyclic. Một số nguyên tố không rẽ nhánh có nhóm phân rã $D$ cyclic, nên $\lvert D \rvert \leq 2$. Các số nguyên tố rẽ nhánh là $13$ và $17$. Với chúng $\lvert D \rvert = ef = 2$, vì $13$ phân rã trong $\mathbb{Q}(\sqrt{17})$ và $17$ phân rã trong $\mathbb{Q}(\sqrt{13})$. Vậy trường $L^D$ chứa một trong các trường $\mathbb{Q}(\sqrt{13})$, $\mathbb{Q}(\sqrt{17})$ và $\mathbb{Q}(\sqrt{221})$, và $p$ phân rã trong đó theo @prop:ramk-split-subfield. Điều này cho một nghiệm của một trong ba nhân tử.
+Cho $L = \mathbb{Q}(\sqrt{13}, \sqrt{17})$. Nhóm của nó có cấp $4$ và không cyclic. Một số nguyên tố không phân nhánh có nhóm phân rã $D$ cyclic, nên $\lvert D \rvert \leq 2$. Các số nguyên tố phân nhánh là $13$ và $17$. Với chúng $\lvert D \rvert = ef = 2$, vì $13$ phân rã trong $\mathbb{Q}(\sqrt{17})$ và $17$ phân rã trong $\mathbb{Q}(\sqrt{13})$. Vậy trường $L^D$ chứa một trong các trường $\mathbb{Q}(\sqrt{13})$, $\mathbb{Q}(\sqrt{17})$ và $\mathbb{Q}(\sqrt{221})$, và $p$ phân rã trong đó theo @prop:ramk-split-subfield. Điều này cho một nghiệm của một trong ba nhân tử.
 :::
 
 ::: solution exr:ramk-infinitely-many
 Cho $L$ là bao đóng Galois của $K$, và $L = \mathbb{Q}(a)$ với một số nguyên $a$ và đa thức tối tiểu $f(x)$ của nó.
 
-*Một số nguyên tố $p$ chia hết một giá trị $f(m)$ nào đó và không chia hết $\operatorname{disc} f$ thì phân rã hoàn toàn trong $K$.* Một $p$ như thế không chia hết chỉ số của $a$, và $p$ không rẽ nhánh. Đa thức $\bar f(x)$ có một nghiệm, nên một nguyên tố nào đó của $L$ trên $p$ có $f = 1$. Theo @thm:ramk-transitive tất cả chúng có $e = f = 1$. Vậy $p$ phân rã hoàn toàn trong $L$, và do đó trong $K$.
+*Một số nguyên tố $p$ chia hết một giá trị $f(m)$ nào đó và không chia hết $\operatorname{disc} f$ thì phân rã hoàn toàn trong $K$.* Một $p$ như thế không chia hết chỉ số của $a$, và $p$ không phân nhánh. Đa thức $\bar f(x)$ có một nghiệm, nên một nguyên tố nào đó của $L$ trên $p$ có $f = 1$. Theo @thm:ramk-transitive tất cả chúng có $e = f = 1$. Vậy $p$ phân rã hoàn toàn trong $L$, và do đó trong $K$.
 
 *Vô hạn số nguyên tố chia hết các giá trị của $f(x)$.* Nếu $f(0) = 0$ thì $f(x) = x$, và điều này rõ ràng. Nếu không, cho $c = f(0)$, và giả sử chỉ $p_1, \dots, p_s$ chia hết các giá trị. Cho $P$ là tích của chúng. Khi đó $f(cPt) = c\,(1 + P\,w(t))$, trong đó $w(t)$ là một đa thức với hệ số nguyên và không là hằng số. Với một số nguyên $t$ lớn, số $1 + P\,w(t)$ khác $\pm 1$. Nó có một ước nguyên tố, và ước này không là số nào trong các $p_i$. Đây là một mâu thuẫn. Chỉ có hữu hạn số nguyên tố chia hết $\operatorname{disc} f$, nên khẳng định được suy ra.
 :::
@@ -182,7 +182,7 @@ Có $1229$ số nguyên tố nhỏ hơn $10000$, nên còn lại $1228$. Hàm `F
 | --- | --- | --- | --- |
 | phân rã hoàn toàn | 193 | 0.1572 | 0.1667 |
 | các chuẩn $p$ và $p^2$ | 627 | 0.5106 | 0.5000 |
-| quán tính | 408 | 0.3322 | 0.3333 |
+| trơ | 408 | 0.3322 | 0.3333 |
 
 Nhóm là $S_3$, vì biệt thức $-23$ không là một bình phương. Năm số nguyên tố đầu tiên phân rã hoàn toàn là $59$, $101$, $167$, $173$ và $211$.
 :::

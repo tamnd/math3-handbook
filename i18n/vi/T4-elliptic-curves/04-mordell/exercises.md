@@ -65,7 +65,7 @@ $$ f_1 = -12X^2Z - 8aXZ^2 + (4a^2 - 16b)Z^3 , \qquad g_1 = 3X^3 - aX^2Z - 5bXZ^2
 :::
 
 ::: exercise exr:mord-alpha-hom {level=3}
-Chứng minh khẳng định sau @prop:mord-alpha-hom: $\bar{\alpha}$ là một đồng cấu với hạt nhân $\phi(\Gamma)$. Với hạt nhân, chứng tỏ rằng $\bar{x} = w^2$ với $w \neq 0$ có tạo ảnh $x = (w^2 - a + \bar{y}/w)/2$, $y = wx$.
+Chứng minh khẳng định sau @prop:mord-alpha-hom: $\bar{\alpha}$ là một đồng cấu với hạt nhân $\phi(\Gamma)$. Với hạt nhân, chứng tỏ rằng $\bar{x} = w^2$ với $w \neq 0$ có nghịch ảnh $x = (w^2 - a + \bar{y}/w)/2$, $y = wx$.
 :::
 
 ::: exercise exr:mord-index-formula {level=3}

@@ -19,7 +19,7 @@ Chứng tỏ rằng $2$ có bậc thặng dư $3$ trong $\mathbb{Q}(\zeta_7)$, b
 :::
 
 ::: exercise exr:ramk-sqrt-23 {level=1}
-Những số nguyên tố nào rẽ nhánh trong $\mathbb{Q}(\sqrt{-23})$? Các số $2$, $3$ và $5$ phân tích như thế nào ở đó?
+Những số nguyên tố nào phân nhánh trong $\mathbb{Q}(\sqrt{-23})$? Các số $2$, $3$ và $5$ phân tích như thế nào ở đó?
 :::
 
 ::: exercise exr:ramk-cbrt7 {level=2}
@@ -27,7 +27,7 @@ Chứng tỏ rằng $\mathbb{Z}[\sqrt[3]{7}]$ là vành các số nguyên của 
 :::
 
 ::: exercise exr:ramk-cbrt10 {level=2}
-Cho $\theta = \sqrt[3]{10}$, $K = \mathbb{Q}(\theta)$ và $b = (1 + \theta + \theta^2)/3$. Khi đó $\mathcal{O}_K = \mathbb{Z}[b]$ (@ex:nfld-power-basis). Tìm đa thức tối tiểu của $b$, và phân tích $(3)$. Số $3$ có rẽ nhánh hoàn toàn không, như phân tích của $x^3 - 10$ modulo $3$ gợi ra?
+Cho $\theta = \sqrt[3]{10}$, $K = \mathbb{Q}(\theta)$ và $b = (1 + \theta + \theta^2)/3$. Khi đó $\mathcal{O}_K = \mathbb{Z}[b]$ (@ex:nfld-power-basis). Tìm đa thức tối tiểu của $b$, và phân tích $(3)$. Số $3$ có phân nhánh hoàn toàn không, như phân tích của $x^3 - 10$ modulo $3$ gợi ra?
 :::
 
 ::: exercise exr:ramk-tower {level=2}
@@ -39,13 +39,13 @@ Cho $K$ và $L$ là các trường số, và cho $p$ phân rã hoàn toàn trong
 :::
 
 ::: exercise exr:ramk-i-sqrt5 {level=2}
-Những số nguyên tố nào phân rã hoàn toàn trong $\mathbb{Q}(i, \sqrt5)$? Với các số nguyên tố khác $e$, $f$ và $g$ là gì, và vì sao không số nguyên tố nào quán tính?
+Những số nguyên tố nào phân rã hoàn toàn trong $\mathbb{Q}(i, \sqrt5)$? Với các số nguyên tố khác $e$, $f$ và $g$ là gì, và vì sao không số nguyên tố nào trơ?
 :::
 
 ::: exercise exr:ramk-eisenstein {level=2}
 Cho $K$ có bậc $n$, và cho $p$ là một số nguyên tố.
 
-1. Cho $K = \mathbb{Q}(a)$, trong đó đa thức tối tiểu của $a$ là Eisenstein tại $p$. Chứng tỏ rằng $p$ rẽ nhánh hoàn toàn trong $K$.
+1. Cho $K = \mathbb{Q}(a)$, trong đó đa thức tối tiểu của $a$ là Eisenstein tại $p$. Chứng tỏ rằng $p$ phân nhánh hoàn toàn trong $K$.
 2. Cho $p\mathcal{O}_K = \mathfrak{p}^n$, và cho $a \in \mathfrak{p}$ với $a \notin \mathfrak{p}^2$. Chứng tỏ rằng $K = \mathbb{Q}(a)$, và đa thức tối tiểu của $a$ là Eisenstein tại $p$.
 :::
 
@@ -56,7 +56,7 @@ Chứng minh @prop:ramk-decomposition. Với phần 1, cho $\bar a$ sinh ra $\el
 ::: exercise exr:ramk-unramified {level=3}
 Cho $K = \mathbb{Q}(\sqrt{-5})$ và $L = K(i)$.
 
-1. Chứng tỏ rằng không nguyên tố nào của $K$ rẽ nhánh trong $L$, mà không dùng @cor:ramk-tower.
+1. Chứng tỏ rằng không nguyên tố nào của $K$ phân nhánh trong $L$, mà không dùng @cor:ramk-tower.
 2. Với các nguyên tố của $K$ trên $2, 3, 5, 7, 11$ và $29$, kiểm tra rằng một nguyên tố phân rã hoàn toàn trong $L$ khi và chỉ khi nó là một iđêan chính.
 :::
 

@@ -49,7 +49,7 @@ Cho $P_1, \dots, P_8$ là các điểm phân biệt của $\mathbb{P}^2(K)$, kh�
 :::
 
 ::: proof
-Ánh xạ thế giá trị $S_3 \to K^8$ có hạt nhân số chiều $10 - 8 = 2$ nếu nó là toàn ánh. Nó là toàn ánh nếu với mỗi $j$ có một đường bậc ba triệt tiêu tại bảy điểm còn lại nhưng không triệt tiêu tại $P_j$.
+Ánh xạ lấy giá trị $S_3 \to K^8$ có hạt nhân số chiều $10 - 8 = 2$ nếu nó là toàn ánh. Nó là toàn ánh nếu với mỗi $j$ có một đường bậc ba triệt tiêu tại bảy điểm còn lại nhưng không triệt tiêu tại $P_j$.
 
 Cố định $j$, viết $S = P_j$, và gọi các điểm còn lại là $R_1, \dots, R_7$. Giả sử mọi đường bậc ba qua $R_1, \dots, R_7$ đều triệt tiêu tại $S$. Với một cặp $\{a, b\}$, gọi $L_{ab}$ là đường thẳng qua $R_a$ và $R_b$, và gọi $Q_{ab}$ là cônic qua năm điểm $R_k$ còn lại, có được từ @lem:glaw-conic-five. Đường bậc ba $L_{ab} Q_{ab}$ triệt tiêu tại cả bảy điểm $R_k$, nên $S$ nằm trên $L_{ab}$ hoặc trên $Q_{ab}$.
 
