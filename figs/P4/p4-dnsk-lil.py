@@ -42,7 +42,7 @@ ALT = ("Two panels with a logarithmic scale from 10 to 10 million. In panel a fo
 @figure("p4-dnsk-lil", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(a, b):
     ticks = {"xticks": [1, 3, 5, 7], "xticklabels": ["10", "10^3", "10^5", "10^7"]}
-    a.axes(1, 7, -3, 3, xlabel="n", ylabel="", yticks=[-2, 2], over=0.6, zero="", halo=True, **ticks)
+    a.axes(1, 7.6, -3, 3, xlabel="n", ylabel="", yticks=[-2, 2], over=0.6, zero="", halo=True, **ticks)
     b.axes(1, 7, 0, 1.5, xlabel="n", ylabel="", yticks=[1], over=0.6, zero="", halo=True, **ticks)
     env = [(1 + k / 10, math.sqrt(2 * math.log(math.log(10) * (1 + k / 10)))) for k in range(61)]
     for sign in (1, -1):
