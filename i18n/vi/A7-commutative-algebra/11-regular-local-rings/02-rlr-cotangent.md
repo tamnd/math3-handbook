@@ -34,7 +34,7 @@ Cho $(A, \mathfrak{m}, k)$ là một vành địa phương Noether.
 
 ::: proof
 1. Đây là bổ đề Nakayama cho $M = \mathfrak{m}$ (A6, @prop:jrad-minimal-generators).
-2. Theo phần 1, $\mathfrak{m}$ có $\operatorname{edim} A$ phần tử sinh. Đây là chặn @eq:hsam-embedding, hay định lý độ cao Krull (@cor:kpit-local-finite).
+2. Theo phần 1, $\mathfrak{m}$ có $\operatorname{edim} A$ phần tử sinh. Đây là cận @eq:hsam-embedding, hay định lý độ cao Krull (@cor:kpit-local-finite).
 :::
 
 A6 đã báo trước con số $\dim_k \mathfrak{m}/\mathfrak{m}^2$ ở cuối chương về bổ đề Nakayama. Ở đó nó đếm các phần tử sinh. Ở đây nó còn đo xem một điểm cần bao nhiêu tọa độ.

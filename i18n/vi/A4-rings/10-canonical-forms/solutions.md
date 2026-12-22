@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:canf-presentation
 1. $xI - A = \begin{pmatrix} x - 1 & -1 \\ 0 & x - 1 \end{pmatrix}$. Phần tử $-1$ khả nghịch và định thức là $(x - 1)^2$, nên dạng chuẩn Smith là $\operatorname{diag}(1, (x - 1)^2)$.
 2. Modulo $K$, $x e_1 \equiv Ae_1 = 2e_1$, nên $x^2 e_1 \equiv 4 e_1$, và $x e_2 \equiv 3 e_2$. Vậy $x^2 e_1 + x e_2 \equiv (4, 3)$.
-3. Tích các phần tử trên đường chéo là $\det(xI - A) = \chi_A$ nhân một phần tử khả nghịch, và $\chi_A$ đơn khởi bậc $n$, nên nó khác $0$.
+3. Tích các phần tử trên đường chéo là $\det(xI - A) = \chi_A$ nhân một phần tử khả nghịch, và $\chi_A$ monic bậc $n$, nên nó khác $0$.
 :::
 
 ::: answer chk:canf-rational
@@ -78,7 +78,7 @@ $\chi_A = x^2 - 5x - 2$. $A^2 = \begin{pmatrix} 7 & 10 \\ 15 & 22 \end{pmatrix}$
 
 ::: solution exr:canf-smith-three
 $$ xI - A = \begin{pmatrix} x - 3 & -1 & 0 \\ 1 & x - 1 & 0 \\ 0 & 0 & x - 2 \end{pmatrix} . $$
-Đổi chỗ hai hàng đầu. Trừ hàng thứ hai cho $x - 3$ lần hàng đầu mới, và trừ cột thứ hai cho $x - 1$ lần cột đầu. Phần tử ở vị trí $(2, 2)$ trở thành $-1 - (x - 3)(x - 1) = -(x - 2)^2$. Vậy $xI - A \approx \operatorname{diag}(1, -(x - 2)^2, x - 2)$. Đổi chỗ hai hàng cuối và hai cột cuối, và làm cho các phần tử đơn khởi: dạng chuẩn Smith là $\operatorname{diag}(1, x - 2, (x - 2)^2)$. Khi đó
+Đổi chỗ hai hàng đầu. Trừ hàng thứ hai cho $x - 3$ lần hàng đầu mới, và trừ cột thứ hai cho $x - 1$ lần cột đầu. Phần tử ở vị trí $(2, 2)$ trở thành $-1 - (x - 3)(x - 1) = -(x - 2)^2$. Vậy $xI - A \approx \operatorname{diag}(1, -(x - 2)^2, x - 2)$. Đổi chỗ hai hàng cuối và hai cột cuối, và làm cho các phần tử monic: dạng chuẩn Smith là $\operatorname{diag}(1, x - 2, (x - 2)^2)$. Khi đó
 $$ R(A) = (2) \oplus \begin{pmatrix} 0 & -4 \\ 1 & 4 \end{pmatrix}, \qquad J = J_1(2) \oplus J_2(2) . $$
 :::
 
@@ -135,9 +135,9 @@ Phần thực và phần ảo của $AS = SB$ cho $AU = UB$ và $AV = VB$. Vậy
 :::
 
 ::: solution exr:canf-classes-three
-Theo @thm:canf-similarity, ta đếm các danh sách $d_1 \mid \dots \mid d_s$ các đa thức đơn khởi có tổng các bậc là $3$.
+Theo @thm:canf-similarity, ta đếm các danh sách $d_1 \mid \dots \mid d_s$ các đa thức monic có tổng các bậc là $3$.
 
-- $s = 1$: một đa thức bậc ba đơn khởi bất kỳ, $q^3$ danh sách.
+- $s = 1$: một đa thức bậc ba monic bất kỳ, $q^3$ danh sách.
 - $s = 2$: $\deg d_1 = 1$ và $\deg d_2 = 2$, với $d_1 = x - a$ chia hết $d_2 = (x - a)(x - b)$, $q^2$ danh sách.
 - $s = 3$: $d_1 = d_2 = d_3 = x - a$, $q$ danh sách.
 
@@ -152,7 +152,7 @@ Vậy có $q^3 + q^2 + q$ lớp. Với $\mathrm{GL}_3$, loại các danh sách c
 
 ::: solution exr:canf-weierstrass
 1. Lấy $P = B^{-1}$ và $Q = I$: $B^{-1}(xB - A) = xI - B^{-1}A$.
-2. Nếu $P(xB - A)Q = xB' - A'$ với $P$ và $Q$ là các ma trận hằng khả nghịch, thì $P$ và $Q$ khả nghịch trên $F[x]$, và hai chùm có cùng dạng chuẩn Smith theo @prop:snf-minors. Ngược lại, theo phần 1, các chùm tương đương chặt với $xI - M$ và $xI - M'$ với $M = B^{-1}A$ và $M' = B'^{-1}A'$, có cùng dạng chuẩn Smith. Theo @thm:canf-similarity, $M' = S^{-1}MS$ với một ma trận hằng khả nghịch $S$. Khi đó $xI - M' = S^{-1}(xI - M)S$, và các chùm tương đương chặt.
+2. Nếu $P(xB - A)Q = xB' - A'$ với $P$ và $Q$ là các ma trận hằng khả nghịch, thì $P$ và $Q$ khả nghịch trên $F[x]$, và hai chùm có cùng dạng chuẩn Smith theo @prop:snf-minors. Ngược lại, theo phần 1, các chùm tương đương ngặt với $xI - M$ và $xI - M'$ với $M = B^{-1}A$ và $M' = B'^{-1}A'$, có cùng dạng chuẩn Smith. Theo @thm:canf-similarity, $M' = S^{-1}MS$ với một ma trận hằng khả nghịch $S$. Khi đó $xI - M' = S^{-1}(xI - M)S$, và các chùm tương đương ngặt.
 3. Bài báo gọi các nhân tử $(x - \lambda)^e$ là *Elementartheiler*, nguồn gốc của tên gọi ước sơ cấp. Bài báo làm việc với chùm theo hai biến, $uB - vA$ theo ký hiệu của ta, và chỉ cần định thức của nó không đồng nhất bằng $0$.
 :::
 

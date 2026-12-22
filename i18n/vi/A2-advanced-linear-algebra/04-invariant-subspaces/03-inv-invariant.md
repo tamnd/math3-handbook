@@ -46,7 +46,7 @@ Cho $V$ hữu hạn chiều, cho $v \neq 0$, và cho $d$ là chỉ số đầu t
 Chỉ số $d$ tồn tại, vì $V$ không có danh sách độc lập nào dài hơn $\dim V$. Theo cách chọn $d$, các vectơ $v, \dots, T^{d-1} v$ độc lập tuyến tính (A1, @prop:add-vector), nên $\dim U = d$. Toán tử $T$ gửi $T^i v$ tới $T^{i+1} v$. Với $i < d - 1$, đây là một trong các vectơ sinh ra $U$, và với $i = d - 1$ nó thuộc $U$ theo cách chọn $d$. Vậy $U$ là bất biến. Nếu $W$ bất biến và chứa $v$, thì theo quy nạp nó chứa mỗi $T^i v$, nên nó chứa $U$.
 :::
 
-Chương 7 gọi $U$ là không gian con xyclic của $v$ và xây dựng dạng chính tắc hữu tỉ từ những không gian con như vậy. Với một vectơ riêng, $d = 1$ và $U$ là đường thẳng của nó.
+Chương 7 gọi $U$ là không gian con cyclic của $v$ và xây dựng dạng chính tắc hữu tỉ từ những không gian con như vậy. Với một vectơ riêng, $d = 1$ và $U$ là đường thẳng của nó.
 
 ::: definition def:inv-restriction (Thu hẹp)
 Cho $U$ bất biến dưới $T$. **Thu hẹp** của $T$ lên $U$ là toán tử $T|_U \colon U \to U$ cho bởi $T|_U(u) = Tu$.

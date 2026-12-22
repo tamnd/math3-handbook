@@ -7780,7 +7780,7 @@
 - id: derangement-school
   term:
     en: derangement
-    vi: hoán vị không điểm cố định
+    vi: hoán vị không điểm bất động
   forms:
     en: [derangements]
   home: S21/06-complements-inclusion-exclusion/04-inx-derange
@@ -7897,7 +7897,7 @@
 - id: likelihood-ratio-school
   term:
     en: likelihood ratio
-    vi: tỉ số khả năng
+    vi: tỉ số hợp lý
   forms:
     en: [likelihood ratios]
   home: S21/10-bayes-rule/04-bay-update

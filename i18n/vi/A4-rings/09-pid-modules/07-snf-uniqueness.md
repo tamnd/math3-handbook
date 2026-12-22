@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một môđun có nhiều biểu diễn, và các dạng chuẩn Smith của chúng khác nhau. Các ma trận $(2)$ và $\operatorname{diag}(1, 2)$ đều biểu diễn $\mathbb{Z}/2$. Vậy @prop:snf-minors, khẳng định rằng một ma trận có một dạng chuẩn Smith, không chỉ ra rằng các nhân tử bất biến của một môđun được xác định tốt. Ta cần các bất biến của chính môđun. Hạng đến từ môđun con xoắn, và các ước sơ cấp đến từ việc đếm số chiều trên các trường $R/(p)$.
+Một môđun có nhiều trình bày, và các dạng chuẩn Smith của chúng khác nhau. Các ma trận $(2)$ và $\operatorname{diag}(1, 2)$ đều trình bày $\mathbb{Z}/2$. Vậy @prop:snf-minors, khẳng định rằng một ma trận có một dạng chuẩn Smith, không chỉ ra rằng các nhân tử bất biến của một môđun được xác định tốt. Ta cần các bất biến của chính môđun. Hạng đến từ môđun con xoắn, và các ước sơ cấp đến từ việc đếm số chiều trên các trường $R/(p)$.
 
 ::: theorem thm:snf-uniqueness (Tính duy nhất của các bất biến)
 Cho $M$ là một môđun hữu hạn sinh trên một miền iđêan chính $R$. Trong @thm:snf-structure, hạng $s$ và các nhân tử bất biến $d_1, \dots, d_t$, mỗi nhân tử sai khác một phần tử khả nghịch, được xác định bởi $M$. Trong @thm:snf-elementary, các ước sơ cấp được xác định bởi $M$, sai khác các phần tử khả nghịch và thứ tự của chúng. Vậy hai $R$-môđun hữu hạn sinh đẳng cấu khi và chỉ khi chúng có cùng hạng và cùng các nhân tử bất biến.
@@ -44,7 +44,7 @@ Các ước sơ cấp $p^3, p^2, p^2, p$ của một môđun dưới dạng mộ
 :::
 
 ::: pitfall pit:snf-matrix-not-module (Một ma trận không phải là một môđun)
-Hai ma trận biểu diễn của cùng một môđun không nhất thiết tương đương. Chúng có thể có cỡ khác nhau, và chúng có thể khác nhau bởi các phần tử khả nghịch trên đường chéo, như $(2)$ và $\operatorname{diag}(1, 2)$. Điều @thm:snf-uniqueness khẳng định là các phần tử không khả nghịch trên đường chéo, và số cột không được thêm vào để làm ma trận thành vuông, là như nhau với mọi ma trận biểu diễn.
+Hai ma trận trình bày của cùng một môđun không nhất thiết tương đương. Chúng có thể có cỡ khác nhau, và chúng có thể khác nhau bởi các phần tử khả nghịch trên đường chéo, như $(2)$ và $\operatorname{diag}(1, 2)$. Điều @thm:snf-uniqueness khẳng định là các phần tử không khả nghịch trên đường chéo, và số cột không được thêm vào để làm ma trận thành vuông, là như nhau với mọi ma trận trình bày.
 :::
 
 ::: check chk:snf-uniqueness

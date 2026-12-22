@@ -20,4 +20,4 @@ Gói `profinite` kiểm tra các con số của chương: họ `Odd`, các lũy 
 
 ## Sách khác
 
-[@dummitfoote2004, Section 14.9] trình bày các nhóm Galois vô hạn và tôpô Krull, với $\overline{\mathbb{F}}_p$ và các tháp chia đường tròn làm ví dụ. Neukirch [@neukirch1999, Chapter IV, Section 1] phát biểu định lý cơ bản cho các mở rộng vô hạn và dùng nó cho lý thuyết trường lớp. Ribes và Zalesskii [@ribeszalesskii2010] là tài liệu tham khảo về các nhóm profinite, các nhóm con đóng của chúng và các biểu diễn của chúng.
+[@dummitfoote2004, Section 14.9] trình bày các nhóm Galois vô hạn và tôpô Krull, với $\overline{\mathbb{F}}_p$ và các tháp chia đường tròn làm ví dụ. Neukirch [@neukirch1999, Chapter IV, Section 1] phát biểu định lý cơ bản cho các mở rộng vô hạn và dùng nó cho lý thuyết trường lớp. Ribes và Zalesskii [@ribeszalesskii2010] là tài liệu tham khảo về các nhóm profinite, các nhóm con đóng của chúng và các trình bày của chúng.

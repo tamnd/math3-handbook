@@ -49,7 +49,7 @@ Nếu $M$ được sinh bởi $n$ phần tử, thì $M$ là một thương của
 ::: lean prop:noeth-fg-module
 :::
 
-Do đó, trên một vành Noether, mọi môđun hữu hạn sinh có một biểu diễn bởi một ma trận có hữu hạn cột, theo nghĩa của @def:modh-presentation. Môđun các quan hệ là một môđun con của $R^n$, và nó hữu hạn sinh. Trên $\mathbb{Z}$, đây là sự kiện mà Chương 9 dùng. @exr:modh-not-finitely-generated của Chương 8 chỉ ra một vành mà ở đó điều này sai.
+Do đó, trên một vành Noether, mọi môđun hữu hạn sinh có một trình bày bởi một ma trận có hữu hạn cột, theo nghĩa của @def:modh-presentation. Môđun các quan hệ là một môđun con của $R^n$, và nó hữu hạn sinh. Trên $\mathbb{Z}$, đây là sự kiện mà Chương 9 dùng. @exr:modh-not-finitely-generated của Chương 8 chỉ ra một vành mà ở đó điều này sai.
 
 ::: example ex:noeth-q-not-noetherian (Các môđun không Noether)
 $\mathbb{Z}$-môđun $\mathbb{Q}$ không phải là môđun Noether. Dây chuyền

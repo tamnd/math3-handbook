@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:artw-commutative
 1. Trên $\mathbb{Q}$, $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$ cho $\mathbb{Q} \times \mathbb{Q} \times \mathbb{Q}(i)$. Trên $\mathbb{C}$ nó tách thành bốn nhân tử tuyến tính, và điều này cho $\mathbb{C}^4$.
 2. $x^2 + 1$ bất khả quy trên $\mathbb{F}_3$, vì $-1$ không là số chính phương modulo $3$, nên vành này là trường $\mathbb{F}_9$. Trên $\mathbb{F}_2$, $x^2 + 1 = (x + 1)^2$, nên $x + 1$ là một phần tử lũy linh khác không và vành này không nửa đơn.
-3. Khi và chỉ khi $n$ không có nhân tử bình phương. Khi đó $\mathbb{Z}/n$ là một tích các trường $\mathbb{F}_p$. Nếu $p^2 \mid n$, thì $n/p$ là một phần tử lũy linh khác không.
+3. Khi và chỉ khi $n$ không có ước chính phương. Khi đó $\mathbb{Z}/n$ là một tích các trường $\mathbb{F}_p$. Nếu $p^2 \mid n$, thì $n/p$ là một phần tử lũy linh khác không.
 :::
 
 ## Bài tập

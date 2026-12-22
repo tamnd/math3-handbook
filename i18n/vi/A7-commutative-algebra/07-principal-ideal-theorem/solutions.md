@@ -120,8 +120,8 @@ Theo A4, @prop:ufd-prime-criterion, $A$ là một miền phân tích duy nhất.
 
 ::: solution exr:kpit-polynomial-bound
 1. Theo @thm:lclz-fibre, các iđêan nguyên tố của $A[x]$ nằm trên một iđêan nguyên tố $\mathfrak{p}$ của $A$ tương ứng, kể cả quan hệ bao hàm, với các iđêan nguyên tố của $A[x] \otimes_A k(\mathfrak{p}) \cong k(\mathfrak{p})[x]$. Đây là một miền iđêan chính, và các xích của nó có nhiều nhất hai iđêan nguyên tố.
-2. Chặn dưới trong chứng minh của @thm:kpit-polynomial đúng với mọi vành. Giả sử $\dim A = r$ hữu hạn. Một xích gồm $m + 1$ iđêan nguyên tố của $A[x]$ co về nhiều nhất $r + 1$ iđêan nguyên tố phân biệt của $A$, vì các co này lập thành một xích. Theo phần 1, mỗi iđêan đó là co của nhiều nhất hai iđêan nguyên tố của xích. Vậy $m + 1 \le 2(r + 1)$, và $m \le 2r + 1$. Nếu $\dim A = \infty$ thì không có gì phải chứng minh.
-3. Chỉ có chặn trên dùng đến giả thiết đó. Nó cần @cor:kpit-local-finite cho độ cao hữu hạn $d$ và @thm:kpit-converse trong vành địa phương Noether $A_{\mathfrak{p}}$. Nó cũng cần @thm:kpit-height trong $A_{\mathfrak{p}}[x]$, vành này là Noether theo A4, @thm:noeth-hilbert-basis.
+2. Cận dưới trong chứng minh của @thm:kpit-polynomial đúng với mọi vành. Giả sử $\dim A = r$ hữu hạn. Một xích gồm $m + 1$ iđêan nguyên tố của $A[x]$ co về nhiều nhất $r + 1$ iđêan nguyên tố phân biệt của $A$, vì các co này lập thành một xích. Theo phần 1, mỗi iđêan đó là co của nhiều nhất hai iđêan nguyên tố của xích. Vậy $m + 1 \le 2(r + 1)$, và $m \le 2r + 1$. Nếu $\dim A = \infty$ thì không có gì phải chứng minh.
+3. Chỉ có cận trên dùng đến giả thiết đó. Nó cần @cor:kpit-local-finite cho độ cao hữu hạn $d$ và @thm:kpit-converse trong vành địa phương Noether $A_{\mathfrak{p}}$. Nó cũng cần @thm:kpit-height trong $A_{\mathfrak{p}}[x]$, vành này là Noether theo A4, @thm:noeth-hilbert-basis.
 :::
 
 ::: solution exr:kpit-nagata
@@ -134,8 +134,8 @@ Viết $V_i$ cho khối biến thứ $i$, nên $\mathfrak{p}_i = (V_i)$. Một �
 :::
 
 ::: solution exr:kpit-not-noetherian
-1. Ánh xạ $A \to D$, $f \mapsto f(0)$, là toàn ánh, vì $D \subseteq A$ như các hằng số. Hạt nhân của nó là $\mathfrak{q} = sK[s]$, vì mọi đa thức không có hạng tử hằng đều nằm trong $A$. Vì $D$ là miền nguyên nên $\mathfrak{q}$ là nguyên tố. Iđêan $\mathfrak{m}$ là hạt nhân của ánh xạ lên $D/tD \cong k$, nên nó là tối đại.
-2. Phần tử $t$ nằm trong $\mathfrak{m}$. Nếu $f \in \mathfrak{m}$ thì $f/t \in K[s]$ có hạng tử hằng $f(0)/t \in D$, nên $f/t \in A$ và $f \in tA$. Vậy $\mathfrak{m} = tA$ là nguyên tố và tối tiểu trên $(t)$. Ngoài ra $0 \neq s \in \mathfrak{q}$, và $\mathfrak{q} \subsetneq \mathfrak{m}$ vì $t \notin \mathfrak{q}$. Vậy $(0) \subsetneq \mathfrak{q} \subsetneq \mathfrak{m}$, và $\operatorname{ht}(\mathfrak{m}) \ge 2$.
+1. Ánh xạ $A \to D$, $f \mapsto f(0)$, là toàn ánh, vì $D \subseteq A$ như các hằng số. Hạt nhân của nó là $\mathfrak{q} = sK[s]$, vì mọi đa thức không có hạng tử tự do đều nằm trong $A$. Vì $D$ là miền nguyên nên $\mathfrak{q}$ là nguyên tố. Iđêan $\mathfrak{m}$ là hạt nhân của ánh xạ lên $D/tD \cong k$, nên nó là tối đại.
+2. Phần tử $t$ nằm trong $\mathfrak{m}$. Nếu $f \in \mathfrak{m}$ thì $f/t \in K[s]$ có hạng tử tự do $f(0)/t \in D$, nên $f/t \in A$ và $f \in tA$. Vậy $\mathfrak{m} = tA$ là nguyên tố và tối tiểu trên $(t)$. Ngoài ra $0 \neq s \in \mathfrak{q}$, và $\mathfrak{q} \subsetneq \mathfrak{m}$ vì $t \notin \mathfrak{q}$. Vậy $(0) \subsetneq \mathfrak{q} \subsetneq \mathfrak{m}$, và $\operatorname{ht}(\mathfrak{m}) \ge 2$.
 3. Vành $A$ không phải Noether. Mỗi $s/t^n$ nằm trong $A$, và $s/t^n = t \cdot s/t^{n + 1}$, nên $(s/t^n) \subseteq (s/t^{n + 1})$. Nếu $s/t^{n + 1} = g \cdot s/t^n$ với $g \in A$ thì $g = 1/t$ trong miền nguyên $K[s]$, nhưng $g(0) = 1/t \notin D$. Vậy xích $(s) \subsetneq (s/t) \subsetneq (s/t^2) \subsetneq \dots$ không bao giờ dừng.
 :::
 
@@ -149,7 +149,7 @@ Viết $V_i$ cho khối biến thứ $i$, nên $\mathfrak{p}_i = (V_i)$. Một �
 ::: solution exr:kpit-compute
 Với $(xy, xz)$, chương trình liệt kê các tập $\{x\}$ và $\{y, z\}$, nên các iđêan nguyên tố tối tiểu là $(x)$ và $(y, z)$ và độ cao là $1$. Tập không điểm là mặt phẳng $x = 0$ cùng với trục $x$. Với $(xy, yz, xz)$, chương trình liệt kê $\{x, y\}$, $\{x, z\}$ và $\{y, z\}$, nên độ cao là $2$. Tập không điểm là hợp của ba trục tọa độ. Ma trận có các hàng $(x, y, z, w)$ và $(y, z, w, v)$ có $\binom{4}{2} = 6$ định thức con:
 $$ xz - y^2 , \quad xw - yz , \quad xv - yw , \quad yw - z^2 , \quad yv - zw , \quad zv - w^2 . $$
-Các định thức con này triệt tiêu trên nón trên đường cong chuẩn tắc hữu tỉ $(s^4 : s^3 t : s^2 t^2 : s t^3 : t^4)$ trong không gian xạ ảnh bốn chiều. Việc chúng xác định đúng nón này được phát biểu ở đây mà không chứng minh.
+Các định thức con này triệt tiêu trên nón trên đường cong hữu tỉ chuẩn tắc $(s^4 : s^3 t : s^2 t^2 : s t^3 : t^4)$ trong không gian xạ ảnh bốn chiều. Việc chúng xác định đúng nón này được phát biểu ở đây mà không chứng minh.
 :::
 
 ::: solution exr:kpit-lean

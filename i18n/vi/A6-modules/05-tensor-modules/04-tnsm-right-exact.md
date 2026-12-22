@@ -88,11 +88,11 @@ Cả hai ánh xạ đều $R$-tuyến tính đối với tác động của @pro
 
 Với $x = \sum_i x_i e_i$ và $y = \sum_j y_j f_j$, ta có $x \otimes y = \sum_{i, j} x_i y_j\, e_i \otimes f_j$, với ma trận hệ số $x y^{\mathsf T}$. Chẳng hạn, trong $\mathbb{Z}^2 \otimes \mathbb{Z}^3$, $(1, 2) \otimes (3, -1, 4)$ có các hệ số $\begin{pmatrix} 3 & -1 & 4 \\ 6 & -2 & 8 \end{pmatrix}$. Một tensor thuần có ma trận hệ số hạng không quá $1$, nên $e_1 \otimes f_1 + e_2 \otimes f_2$ không phải là một tensor thuần.
 
-## Tích tensor từ một biểu diễn
+## Tích tensor từ một trình bày
 
-Tính khớp phải biến một biểu diễn của $M$ thành một biểu diễn của $M \otimes_R N$. Cho $R$ giao hoán và cho $M = R^l / AR^k$ với $A$ là một ma trận cỡ $l \times k$ (@def:modh-presentation), sao cho $R^k \xrightarrow{A} R^l \to M \to 0$ là khớp. Theo @thm:tnsm-right-exact và mục 1 của @thm:tnsm-free,
+Tính khớp phải biến một trình bày của $M$ thành một trình bày của $M \otimes_R N$. Cho $R$ giao hoán và cho $M = R^l / AR^k$ với $A$ là một ma trận cỡ $l \times k$ (@def:modh-presentation), sao cho $R^k \xrightarrow{A} R^l \to M \to 0$ là khớp. Theo @thm:tnsm-right-exact và mục 1 của @thm:tnsm-free,
 $$ N^k \xrightarrow{\ A\ } N^l \to M \otimes_R N \to 0 $$
-là khớp, trong đó $A$ tác động trên các cột phần tử của $N$: $e_j \otimes n$ đi tới $Ae_j \otimes n = \sum_i a_{ij}\, e_i \otimes n$, tức là cột $(a_{1j} n, \dots, a_{lj} n)$. Vậy $M \otimes_R N \cong N^l / AN^k$. Với $N = R/I$, đây là môđun được biểu diễn bởi $A$ với các phần tử của ma trận được đọc theo modulo $I$.
+là khớp, trong đó $A$ tác động trên các cột phần tử của $N$: $e_j \otimes n$ đi tới $Ae_j \otimes n = \sum_i a_{ij}\, e_i \otimes n$, tức là cột $(a_{1j} n, \dots, a_{lj} n)$. Vậy $M \otimes_R N \cong N^l / AN^k$. Với $N = R/I$, đây là môđun được trình bày bởi $A$ với các phần tử của ma trận được đọc theo modulo $I$.
 
 Lấy $M = \mathbb{Z}^2/A\mathbb{Z}^2$ với $A = \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$. Theo modulo $2$, $A$ bằng $0$, nên $M \otimes \mathbb{Z}/2 \cong (\mathbb{Z}/2)^2$. Theo modulo $5$, $A$ bằng $\begin{pmatrix} 4 & 1 \\ 1 & 4 \end{pmatrix}$, có hạng $1$ trên $\mathbb{Z}/5$, nên $M \otimes \mathbb{Z}/5 \cong \mathbb{Z}/5$. Dạng chuẩn Smith $\operatorname{diag}(2, 10)$ của $A$ cho $M \cong \mathbb{Z}/2 \oplus \mathbb{Z}/10$, và @eq:tnsm-groups cho cùng kết quả. Phương pháp này không cần dạng chuẩn Smith.
 

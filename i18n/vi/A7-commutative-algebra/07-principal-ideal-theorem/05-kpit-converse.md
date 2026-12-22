@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý độ cao chặn độ cao của một iđêan nguyên tố bởi số phần tử sinh của một iđêan mà nó tối tiểu trên đó. Chặn này đạt được với một iđêan nào đó.
+Định lý độ cao chặn độ cao của một iđêan nguyên tố bởi số phần tử sinh của một iđêan mà nó tối tiểu trên đó. Cận này đạt được với một iđêan nào đó.
 
 ::: theorem thm:kpit-converse (Định lý đảo của định lý độ cao)
 Cho $A$ là một vành Noether và $\mathfrak{p}$ là một iđêan nguyên tố có độ cao $n$.

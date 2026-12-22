@@ -59,9 +59,9 @@ Một $R$-môđun $M$ là một **môđun cyclic** khi $M = Rm$ với một ph�
 ::: lean def:modh-cyclic
 :::
 
-Các $\mathbb{Z}$-môđun cyclic là các nhóm cyclic. Các môđun con cyclic của $R$ là các iđêan chính của nó. Với một toán tử $T$, môđun con cyclic của $V_T$ sinh bởi $v$ là không gian con xyclic căng bởi $v, Tv, T^2 v, \dots$ của A2, Chương 7.
+Các $\mathbb{Z}$-môđun cyclic là các nhóm cyclic. Các môđun con cyclic của $R$ là các iđêan chính của nó. Với một toán tử $T$, môđun con cyclic của $V_T$ sinh bởi $v$ là không gian con cyclic căng bởi $v, Tv, T^2 v, \dots$ của A2, Chương 7.
 
-@fig:modh-z-module vẽ một môđun con của $\mathbb{Z}^2$. Đó là môđun con $N = \mathbb{Z}(2, 0) + \mathbb{Z}(1, 3)$ sinh bởi hai vectơ. Nó là một lưới điểm, và các tịnh tiến của nó lát kín mặt phẳng.
+@fig:modh-z-module vẽ một môđun con của $\mathbb{Z}^2$. Đó là môđun con $N = \mathbb{Z}(2, 0) + \mathbb{Z}(1, 3)$ sinh bởi hai vectơ. Nó là một dàn điểm, và các tịnh tiến của nó lát kín mặt phẳng.
 
 ::: figure fig:modh-z-module {fig=a4-modh-z-module width=0.6}
 Môđun con $N$ của $\mathbb{Z}^2$ sinh bởi $(2, 0)$ và $(1, 3)$, vẽ bằng các chấm lớn giữa các điểm của $\mathbb{Z}^2$. Hình bình hành tô đậm với các cạnh $(2, 0)$ và $(1, 3)$ chứa $6$ điểm của $\mathbb{Z}^2$, và các tịnh tiến của nó theo $N$ lát kín mặt phẳng.
@@ -82,7 +82,7 @@ Phép nhân được xác định tốt: nếu $m + N = m' + N$, thì $rm - rm' 
 
 Các không gian thương của A2, các nhóm thương của nhóm abel trong A3, và các vành thương $R/I$ như các $R$-môđun đều là các trường hợp của định nghĩa này.
 
-::: example ex:modh-quotient (Một thương của lưới phẳng)
+::: example ex:modh-quotient (Một thương của dàn phẳng)
 Cho $N = \mathbb{Z}(2, 0) + \mathbb{Z}(1, 3)$ trong $\mathbb{Z}^2$, như trong @fig:modh-z-module. Định nghĩa $\varphi: \mathbb{Z}^2 \to \mathbb{Z}/6$ bởi $\varphi(a, b) = 3a - b$ modulo $6$. Nó là một đồng cấu. Nó là toàn ánh, vì $\varphi(0, -1) = 1$. Hạt nhân của nó là $N$. Thứ nhất, $\varphi(2, 0) = 6 = 0$ và $\varphi(1, 3) = 0$, nên $N \subseteq \ker \varphi$. Thứ hai, cho $3a - b = 6t$. Khi đó $b = 3(a - 2t)$, và
 $$ (a, b) = t(2, 0) + (a - 2t)(1, 3) \in N . $$
 Vậy $\mathbb{Z}^2 / N$ có sáu phần tử. Các lớp của $(0, 0), (0, 1), \dots, (0, 5)$ phân biệt, vì $\varphi$ biến chúng thành $0, -1, \dots, -5$. Vậy thương là cyclic, sinh bởi lớp của $(0, 1)$, và định lý tiếp theo cho $\mathbb{Z}^2/N \cong \mathbb{Z}/6$. @fig:modh-quotient cho thấy sáu lớp.

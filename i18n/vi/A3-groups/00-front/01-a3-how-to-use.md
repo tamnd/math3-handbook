@@ -25,7 +25,7 @@ Học xong cuốn sách, bạn có thể:
 - tính toán với hoán vị, chứng minh rằng nhóm thay phiên $A_n$ là nhóm đơn với $n \ge 5$, và tính cấp của một nhóm hoán vị từ các phần tử sinh của nó, kể cả nhóm của khối Rubik;
 - xây dựng nhóm dưới dạng tích trực tiếp và tích nửa trực tiếp, và phân loại các nhóm abel hữu hạn sinh;
 - tách một nhóm hữu hạn thành các mảnh đơn, và quyết định nó có giải được hay lũy linh không;
-- đọc một biểu diễn bằng phần tử sinh và quan hệ của một nhóm, và tìm cấp của nhóm từ đó bằng phép liệt kê lớp kề;
+- đọc một trình bày bằng phần tử sinh và quan hệ của một nhóm, và tìm cấp của nhóm từ đó bằng phép liệt kê lớp kề;
 - liệt kê 28 nhóm có cấp nhiều nhất 15, và chứng minh rằng danh sách đó là đầy đủ.
 
 ## Cuốn sách này dành cho ai

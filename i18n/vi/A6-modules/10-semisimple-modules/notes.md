@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Năm 1899, Maschke chứng minh rằng một nhóm hữu hạn các phép thế tuyến tính với hệ số phức giữ cố định một không gian con thì cũng giữ cố định một phần bù của nó [@maschke1899]. Bài báo năm 1898 của ông chứng minh một trường hợp riêng của kết quả này [@maschke1898]. Năm 1905, Schur đưa ra một nền tảng mới cho lý thuyết đặc trưng của nhóm hữu hạn [@schur1905]. Bước đầu tiên của nó là bổ đề của @thm:ssm-schur, phát biểu cho ma trận: một ma trận đan xen hai biểu diễn bất khả quy thì bằng $0$ hoặc khả nghịch.
 
-Năm 1908, Wedderburn nghiên cứu các đại số hữu hạn chiều trên một trường bất kỳ [@wedderburn1908]. Ông chứng minh rằng một đại số không có iđêan lũy linh là tích của các đại số ma trận trên các đại số chia, đó là điều ngược lại của @prop:ssm-matrix-ring cho các đại số. Năm 1929, Noether viết lại lý thuyết bằng ngôn ngữ môđun [@noether1929]. Một biểu diễn trở thành một môđun trên đại số nhóm, và tính khả quy hoàn toàn trở thành tính nửa đơn của @thm:ssm-equivalent.
+Năm 1908, Wedderburn nghiên cứu các đại số hữu hạn chiều trên một trường bất kỳ [@wedderburn1908]. Ông chứng minh rằng một đại số không có iđêan lũy linh là tích của các đại số ma trận trên các đại số chia, đó là điều ngược lại của @prop:ssm-matrix-ring cho các đại số. Năm 1929, Noether viết lại lý thuyết bằng ngôn ngữ môđun [@noether1929]. Một biểu diễn trở thành một môđun trên đại số nhóm, và tính hoàn toàn khả quy trở thành tính nửa đơn của @thm:ssm-equivalent.
 
 ## Đi tiếp từ đây
 

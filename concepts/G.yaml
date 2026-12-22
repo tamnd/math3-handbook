@@ -1544,10 +1544,10 @@
 - id: evaluation-map
   term:
     en: evaluation map
-    vi: ánh xạ định giá
+    vi: ánh xạ lấy giá trị
   forms:
     en: [evaluation maps, evaluation]
-    vi: [phép định giá]
+    vi: [phép lấy giá trị]
   home: G1/12-function-spaces/04-fsp-evaluation
   prerequisites: [compact-open-topology, product-topology]
   mathlib: ContinuousEval
@@ -3563,10 +3563,10 @@
 - id: maximal-atlas
   term:
     en: maximal atlas
-    vi: tập bản đồ cực đại
+    vi: tập bản đồ tối đại
   forms:
     en: [maximal atlases, maximal smooth atlas]
-    vi: [các tập bản đồ cực đại]
+    vi: [các tập bản đồ tối đại]
   home: G4/01-smooth-manifolds/03-smf-atlases
   prerequisites: [smooth-atlas]
   mathlib: StructureGroupoid.maximalAtlas
@@ -4107,7 +4107,7 @@
     vi: phân thớ vectơ
   forms:
     en: [vector bundles, smooth vector bundle, smooth vector bundles, line bundle, line bundles, rank of a vector bundle]
-    vi: [các phân thớ vectơ, phân thớ đường thẳng]
+    vi: [các phân thớ vectơ, phân thớ đường]
   home: G4/06-vector-bundles/02-vbd-definition
   prerequisites: [smooth-manifold, tangent-bundle]
   mathlib: VectorBundle
@@ -4231,7 +4231,7 @@
     vi: phân thớ tự nhiên
   forms:
     en: [tautological bundles, canonical line bundle]
-    vi: [các phân thớ tự nhiên, phân thớ đường thẳng tự nhiên]
+    vi: [các phân thớ tự nhiên, phân thớ đường tự nhiên]
   home: G4/06-vector-bundles/06-vbd-tautological
   prerequisites: [real-projective-space, grassmannian, vector-bundle]
 - id: clutching-function
@@ -5203,10 +5203,10 @@
 - id: maximal-tree-of-graph
   term:
     en: maximal tree of a graph
-    vi: cây cực đại của đồ thị
+    vi: cây tối đại của đồ thị
   forms:
     en: [maximal tree, maximal trees]
-    vi: [cây cực đại]
+    vi: [cây tối đại]
   home: G5/03-van-kampen/04-svk-graphs
   prerequisites: [topological-graph, path-connected-space]
 - id: bouquet-of-circles

@@ -69,7 +69,7 @@ Nếu $h$ không có nghiệm bội thì $\mathbb{Q}[t]/(h) \cong K \otimes_{\ma
 ::: proof
 Ma trận có các phần tử hữu tỉ, nên $h \in \mathbb{Q}[t]$. Theo @prop:tp-kronecker-eigen, áp dụng cho $C(f)$ và $s\,C(g)$, các trị riêng của nó tính cả bội là các tổng $\gamma_{ij} = \alpha_i + s\beta_j$, như trong @eq:tnsm-kronecker-sum.
 
-Cho $\theta : \mathbb{Q}[t] \to A = K \otimes_{\mathbb{Q}} L$, có số chiều $mn$, gửi $t$ đến $\tau$. Vì $\dim A$ hữu hạn, $\ker \theta = (p_0)$ với một đa thức monic $p_0$. Phần 3 của @thm:tnsm-algebra ghép phép thế giá trị tại $\alpha_i$ trên $K$ và tại $\beta_j$ trên $L$ thành $\chi_{ij} : A \to \mathbb{C}$, với $\chi_{ij}(\tau) = \gamma_{ij}$. Vậy $p_0(\gamma_{ij}) = \chi_{ij}(p_0(\tau)) = 0$ với $mn$ nghiệm phân biệt của $h$, và $h$ chia hết $p_0$. Nhưng $\mathbb{Q}[t]/(p_0)$ nhúng vào $A$, nên $\deg p_0 \leq mn$. Do đó $p_0 = h$, và $\theta$ là toàn ánh lên $A$.
+Cho $\theta : \mathbb{Q}[t] \to A = K \otimes_{\mathbb{Q}} L$, có số chiều $mn$, gửi $t$ đến $\tau$. Vì $\dim A$ hữu hạn, $\ker \theta = (p_0)$ với một đa thức monic $p_0$. Phần 3 của @thm:tnsm-algebra ghép phép lấy giá trị tại $\alpha_i$ trên $K$ và tại $\beta_j$ trên $L$ thành $\chi_{ij} : A \to \mathbb{C}$, với $\chi_{ij}(\tau) = \gamma_{ij}$. Vậy $p_0(\gamma_{ij}) = \chi_{ij}(p_0(\tau)) = 0$ với $mn$ nghiệm phân biệt của $h$, và $h$ chia hết $p_0$. Nhưng $\mathbb{Q}[t]/(p_0)$ nhúng vào $A$, nên $\deg p_0 \leq mn$. Do đó $p_0 = h$, và $\theta$ là toàn ánh lên $A$.
 
 Các đa thức bất khả quy trên $\mathbb{Q}$ có các nghiệm phân biệt, vì chúng nguyên tố cùng nhau với đạo hàm của chúng. Vậy $\gamma_{ij} = \gamma_{kl}$ với $(i, j) \neq (k, l)$ buộc $j \neq l$ và $s = (\alpha_k - \alpha_i)/(\beta_j - \beta_l)$. Điều này loại đi hữu hạn giá trị $s$.
 :::

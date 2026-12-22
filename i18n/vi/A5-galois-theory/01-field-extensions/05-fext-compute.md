@@ -118,7 +118,7 @@ Cho $L/K$ là một mở rộng hữu hạn bậc $n$, cho $\beta, \gamma \in L$
 1. $\mu_{\beta\gamma} = \mu_\beta \circ \mu_\gamma$ và $\mu_{\beta + \gamma} = \mu_\beta + \mu_\gamma$. Định thức có tính nhân và vết có tính cộng.
 2. $\mu_c$ là $c$ lần ánh xạ đồng nhất của một không gian có số chiều $n$.
 3. Nếu $\beta \neq 0$, thì $\mu_{\beta^{-1}}$ là một nghịch đảo của $\mu_\beta$, nên $\det \mu_\beta \neq 0$. Và $\mu_0 = 0$.
-4. Theo @prop:fext-operator-minpoly, đa thức đặc trưng $\det(xI - \mu_\alpha)$ là $m_\alpha$. Số hạng tự do của nó là $\det(-\mu_\alpha) = (-1)^n N(\alpha)$, và hệ số của $x^{n-1}$ của nó là $-\operatorname{tr} \mu_\alpha$.
+4. Theo @prop:fext-operator-minpoly, đa thức đặc trưng $\det(xI - \mu_\alpha)$ là $m_\alpha$. Hạng tử tự do của nó là $\det(-\mu_\alpha) = (-1)^n N(\alpha)$, và hệ số của $x^{n-1}$ của nó là $-\operatorname{tr} \mu_\alpha$.
 :::
 
 ::: example ex:fext-norms (Chuẩn và vết)

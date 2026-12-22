@@ -12,10 +12,10 @@ Một nhóm abel thường được cho bởi các phần tử sinh và quan h�
 $$ 2e_1 + 2e_2 = 0, \qquad -2e_1 + 4e_2 = 0 . $$
 Viết mỗi quan hệ thành một cột các hệ số. Nhóm đó là $G = \mathbb{Z}^2 / A\mathbb{Z}^2$ với
 $$ A = \begin{pmatrix} 2 & -2 \\ 2 & 4 \end{pmatrix} , $$
-vì các phần tử $a_1e_1 + a_2e_2$ mà các quan hệ buộc phải bằng $0$ chính là các tổ hợp nguyên của các cột. Ở đây $\Delta_1 = 2$ và $\Delta_2 = \det A = 12$, nên dạng chuẩn Smith là $\operatorname{diag}(2, 6)$ và $G \cong \mathbb{Z}/2 \oplus \mathbb{Z}/6$. @fig:pidm-relations vẽ lưới $A\mathbb{Z}^2$ bên trong $\mathbb{Z}^2$.
+vì các phần tử $a_1e_1 + a_2e_2$ mà các quan hệ buộc phải bằng $0$ chính là các tổ hợp nguyên của các cột. Ở đây $\Delta_1 = 2$ và $\Delta_2 = \det A = 12$, nên dạng chuẩn Smith là $\operatorname{diag}(2, 6)$ và $G \cong \mathbb{Z}/2 \oplus \mathbb{Z}/6$. @fig:pidm-relations vẽ dàn $A\mathbb{Z}^2$ bên trong $\mathbb{Z}^2$.
 
 ::: figure fig:pidm-relations {fig=a6-pidm-relations width=0.9}
-Trái: lưới $\mathbb{Z}^2$, trong đó các điểm của $A\mathbb{Z}^2$ sinh bởi các quan hệ $(2, 2)$ và $(-2, 4)$ được đánh dấu. Ô sinh bởi hai quan hệ được tô màu, và $12$ điểm của nó, tính một góc, là các phần tử của $G = \mathbb{Z}^2 / A\mathbb{Z}^2$. Phải: cũng $12$ phần tử đó xếp thành một bảng $2 \times 6$ ô, tức nhóm $\mathbb{Z}/2 \oplus \mathbb{Z}/6$ mà dạng chuẩn Smith cho ra.
+Trái: dàn $\mathbb{Z}^2$, trong đó các điểm của $A\mathbb{Z}^2$ sinh bởi các quan hệ $(2, 2)$ và $(-2, 4)$ được đánh dấu. Ô sinh bởi hai quan hệ được tô màu, và $12$ điểm của nó, tính một góc, là các phần tử của $G = \mathbb{Z}^2 / A\mathbb{Z}^2$. Phải: cũng $12$ phần tử đó xếp thành một bảng $2 \times 6$ ô, tức nhóm $\mathbb{Z}/2 \oplus \mathbb{Z}/6$ mà dạng chuẩn Smith cho ra.
 :::
 
 Với một nhóm abel hữu hạn sinh bất kỳ, các bước như sau.

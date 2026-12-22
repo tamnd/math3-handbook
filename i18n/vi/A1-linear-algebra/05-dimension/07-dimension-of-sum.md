@@ -27,9 +27,9 @@ Vectơ $\mathbf{y} = c_1\mathbf{w}_1 + \dots + c_q\mathbf{w}_q$ thuộc $W$. The
 
 Công thức trông giống phép đếm số phần tử của hợp hai tập hữu hạn, $|S \cup T| + |S \cap T| = |S| + |T|$. Chứng minh chính là phép đếm đó, thực hiện trên các cơ sở. Sự tương tự dừng lại ở ba không gian con: công thức cho ba tập hữu hạn không có phiên bản tương ứng cho số chiều (@exr:three-lines).
 
-Kết hợp với @thm:direct-sum-criterion, định lý cho một cách kiểm tra tổng trực tiếp bằng phép đếm: tổng $U + W$ là tổng trực tiếp khi và chỉ khi $\dim (U + W) = \dim U + \dim W$. Định lý còn cho một chặn dưới cho giao. Vì $U + W$ nằm trong $V$, nên $\dim (U + W) \le \dim V$ theo @prop:subspace-dimension, và do đó
+Kết hợp với @thm:direct-sum-criterion, định lý cho một cách kiểm tra tổng trực tiếp bằng phép đếm: tổng $U + W$ là tổng trực tiếp khi và chỉ khi $\dim (U + W) = \dim U + \dim W$. Định lý còn cho một cận dưới cho giao. Vì $U + W$ nằm trong $V$, nên $\dim (U + W) \le \dim V$ theo @prop:subspace-dimension, và do đó
 $$ \dim (U \cap W) \ge \dim U + \dim W - \dim V . $$ {#eq:intersection-bound}
-Với hai mặt phẳng trong $\mathbb{R}^3$, chặn dưới là $2 + 2 - 3 = 1$, nên chúng cắt nhau ít nhất theo một đường thẳng. Với hai đường thẳng trong $\mathbb{R}^3$, chặn dưới là $1 + 1 - 3 < 0$, và nó không cho biết gì.
+Với hai mặt phẳng trong $\mathbb{R}^3$, cận dưới là $2 + 2 - 3 = 1$, nên chúng cắt nhau ít nhất theo một đường thẳng. Với hai đường thẳng trong $\mathbb{R}^3$, cận dưới là $1 + 1 - 3 < 0$, và nó không cho biết gì.
 
 ## Ví dụ trong bốn chiều
 

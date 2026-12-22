@@ -150,7 +150,7 @@ Với phần 1, một hàng khác không có hạng 1. Với chiều ngược l�
 :::
 
 ::: hint exr:oddtown
-Trên $\mathbb{F}_2$, $\mathbf{v}_i \cdot \mathbf{v}_i$ là số thành viên của câu lạc bộ $i$ và $\mathbf{v}_i \cdot \mathbf{v}_j$ là số thành viên chung, cả hai đều lấy trong $\mathbb{F}_2$. Vậy $\mathbf{v}_i \cdot \mathbf{v}_i = 1$ và $\mathbf{v}_i \cdot \mathbf{v}_j = 0$ với $i \neq j$. Lấy tích vô hướng của một phụ thuộc với $\mathbf{v}_j$. $n$ câu lạc bộ một người đạt đúng chặn này. Với các câu lạc bộ có số thành viên chẵn, hãy ghép mọi người thành từng cặp và lấy mọi hợp của các cặp.
+Trên $\mathbb{F}_2$, $\mathbf{v}_i \cdot \mathbf{v}_i$ là số thành viên của câu lạc bộ $i$ và $\mathbf{v}_i \cdot \mathbf{v}_j$ là số thành viên chung, cả hai đều lấy trong $\mathbb{F}_2$. Vậy $\mathbf{v}_i \cdot \mathbf{v}_i = 1$ và $\mathbf{v}_i \cdot \mathbf{v}_j = 0$ với $i \neq j$. Lấy tích vô hướng của một phụ thuộc với $\mathbf{v}_j$. $n$ câu lạc bộ một người đạt đúng cận này. Với các câu lạc bộ có số thành viên chẵn, hãy ghép mọi người thành từng cặp và lấy mọi hợp của các cặp.
 :::
 
 ::: hint exr:equal-sum-squares

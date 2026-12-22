@@ -25,7 +25,7 @@ Ma trận trong ngoặc là ma trận đường chéo, với các phần tử $\
 ::: lean thm:pca-svd
 :::
 
-Định lý cũng cho một chặn trên của số hướng có phương sai dương. Hạng của $X_c$ không vượt quá $d$, và không vượt quá $N - 1$, vì $d$ cột của nó nằm trong không gian con của $\mathbb{R}^N$ gồm các vectơ có tổng các thành phần bằng 0. Vậy có nhiều nhất $\min(N - 1, d)$ số $\lambda_k$ dương. Hai điểm có một hướng với phương sai dương, đó là hướng từ điểm này đến điểm kia.
+Định lý cũng cho một cận trên của số hướng có phương sai dương. Hạng của $X_c$ không vượt quá $d$, và không vượt quá $N - 1$, vì $d$ cột của nó nằm trong không gian con của $\mathbb{R}^N$ gồm các vectơ có tổng các thành phần bằng 0. Vậy có nhiều nhất $\min(N - 1, d)$ số $\lambda_k$ dương. Hai điểm có một hướng với phương sai dương, đó là hướng từ điểm này đến điểm kia.
 
 ::: example ex:pca-five-svd
 Với năm điểm, @ex:pca-five-directions cho $\lambda_1 = 9$ và $\lambda_2 = 1$. Vậy $\sigma_1 = \sqrt{4 \cdot 9} = 6$ và $\sigma_2 = \sqrt{4 \cdot 1} = 2$. Các vectơ kỳ dị trái là các vectơ điểm thành phần chính chia cho các giá trị kỳ dị:

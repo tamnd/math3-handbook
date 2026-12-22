@@ -114,7 +114,7 @@ Bước đầu tiên dùng $s^i \varphi(b_j) = \varphi(b_j) s^i$, nên nó cần
 Ta viết $f(s)$ cho $\Phi(f)$ khi $\varphi$ đã rõ. Mệnh đề này cho phần lớn các đồng cấu của tập sách này.
 
 ::: example ex:pring-universal (Các ánh xạ xác định bởi giá trị của x)
-1. Với $c \in R$, ánh xạ $R[x] \to R$, $f \mapsto f(c)$, là phép thế giá trị tại $c$ (Chương 1). Ở đây $S = R$, $\varphi$ là ánh xạ đồng nhất, và $s = c$.
+1. Với $c \in R$, ánh xạ $R[x] \to R$, $f \mapsto f(c)$, là phép lấy giá trị tại $c$ (Chương 1). Ở đây $S = R$, $\varphi$ là ánh xạ đồng nhất, và $s = c$.
 2. Phép rút gọn modulo một số nguyên tố $p$ là ánh xạ $\mathbb{Z}[x] \to \mathbb{F}_p[x]$ rút gọn từng hệ số. Ở đây $\varphi : \mathbb{Z} \to \mathbb{F}_p[x]$ là phép rút gọn, và $s = x$. Ta viết $\bar f$ cho ảnh của $f$. @sec:pring-gauss-lemma dùng ánh xạ này.
 3. Ánh xạ $f(x) \mapsto f(x + 1)$ từ $R[x]$ vào $R[x]$ đến từ $s = x + 1$. Ánh xạ $f(x) \mapsto f(x - 1)$ hoàn tác nó, nên nó là một tự đẳng cấu của $R[x]$. Chương 6 dùng nó để kiểm tra tính bất khả quy của đa thức.
 4. Ánh xạ $\mathbb{Z}[x] \to \mathbb{C}$ với $x \mapsto i$ có ảnh $\mathbb{Z}[i]$. Hạt nhân của nó là $(x^2 + 1)$, nên $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$ theo định lý đẳng cấu thứ nhất (@thm:rquo-first-isomorphism).

@@ -103,12 +103,12 @@ Chỉ có hữu hạn iđêan nguyên tố $\mathfrak{p}$ với $v_{\mathfrak{p}
 Phần tử sinh thứ nhất được chọn tự do. Trong @fig:dede-two-generators, nó là $3 \in Q$.
 
 ::: figure fig:dede-two-generators {fig=a7-dede-two-generators width=0.62}
-Iđêan $Q = (3, 1 + \sqrt{-5})$ dưới dạng một lưới các điểm tô đặc, với hai phần tử sinh được đánh dấu bằng mũi tên. Các bội của $3$ trong vành được khoanh tròn. Chúng tạo thành lưới $3\mathbb{Z}[\sqrt{-5}]$, có chỉ số $3$ trong $Q$, và phần tử sinh thứ hai nằm ngoài lưới này.
+Iđêan $Q = (3, 1 + \sqrt{-5})$ dưới dạng một dàn các điểm tô đặc, với hai phần tử sinh được đánh dấu bằng mũi tên. Các bội của $3$ trong vành được khoanh tròn. Chúng tạo thành dàn $3\mathbb{Z}[\sqrt{-5}]$, có chỉ số $3$ trong $Q$, và phần tử sinh thứ hai nằm ngoài dàn này.
 :::
 
-## Iđêan dưới dạng lưới
+## Iđêan dưới dạng dàn
 
-Cho $d$ là một số nguyên không phải là số chính phương. Một iđêan khác không của $\mathbb{Z}[\sqrt d]$ là một lưới con của $\mathbb{Z} \oplus \mathbb{Z}\sqrt d$ có chỉ số hữu hạn. Theo A4, @prop:snf-sublattice-count, sau khi đổi chỗ hai tọa độ, nó có đúng một cơ sở $a$, $b + c\sqrt d$ với $a, c > 0$ và $0 \le b < a$, và chỉ số của nó là $ac$. Ta gọi đó là dạng Hermite $[a, b, c]$. Chẳng hạn, $P = [2, 1, 1]$, $Q = [3, 1, 1]$, $Q' = [3, 2, 1]$ và $(2) = [2, 0, 2]$. Bốn tích của các phần tử cơ sở sinh ra tích của hai iđêan trên $\mathbb{Z}$, nên máy tính có thể kiểm tra $P^2 = (2)$ bằng các phép biến đổi hàng.
+Cho $d$ là một số nguyên không phải là số chính phương. Một iđêan khác không của $\mathbb{Z}[\sqrt d]$ là một dàn con của $\mathbb{Z} \oplus \mathbb{Z}\sqrt d$ có chỉ số hữu hạn. Theo A4, @prop:snf-sublattice-count, sau khi đổi chỗ hai tọa độ, nó có đúng một cơ sở $a$, $b + c\sqrt d$ với $a, c > 0$ và $0 \le b < a$, và chỉ số của nó là $ac$. Ta gọi đó là dạng Hermite $[a, b, c]$. Chẳng hạn, $P = [2, 1, 1]$, $Q = [3, 1, 1]$, $Q' = [3, 2, 1]$ và $(2) = [2, 0, 2]$. Bốn tích của các phần tử cơ sở sinh ra tích của hai iđêan trên $\mathbb{Z}$, nên máy tính có thể kiểm tra $P^2 = (2)$ bằng các phép biến đổi hàng.
 
 ::: algorithm alg:dede-lattice (Tích các iđêan của $\mathbb{Z}[\sqrt d]$)
 Đầu vào: các iđêan khác không $I$ và $J$ ở dạng Hermite. Đầu ra: dạng Hermite của $IJ$.

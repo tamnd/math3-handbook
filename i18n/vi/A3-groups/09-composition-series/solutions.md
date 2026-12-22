@@ -99,7 +99,7 @@ Một nhóm abel đơn $S$ là nhóm cyclic cấp nguyên tố. Mọi nhóm con 
 
 ::: solution exr:jh-p-group-orders
 1. Số hạng $G_{n-k}$ của @prop:jh-p-group-series có cấp $p^k$ và chuẩn tắc trong $G$.
-2. Phía dưới $H$, dùng @prop:jh-p-group-series cho $H$. Phía trên $H$, ta chứng minh bằng quy nạp theo $|G|$ rằng một nhóm con thực sự $H$ nằm với chỉ số $p$ trong một nhóm con $H'$ mà trong đó nó chuẩn tắc. Gọi $Z$ là tâm của $G$, tâm này không tầm thường (@prop:act-p-group-center). Nếu $Z \not\subseteq H$ thì $H$ chuẩn tắc trong $HZ$ và $H \subsetneq HZ$. Lấy một nhóm con của $HZ/H$ có cấp $p$ và tạo ảnh của nó. Nếu $Z \subseteq H$, áp dụng giả thiết quy nạp cho $H/Z$ trong $G/Z$, rồi nâng trở lại theo định lý tương ứng. Lặp lại bước này cho tới khi đạt tới $G$.
+2. Phía dưới $H$, dùng @prop:jh-p-group-series cho $H$. Phía trên $H$, ta chứng minh bằng quy nạp theo $|G|$ rằng một nhóm con thực sự $H$ nằm với chỉ số $p$ trong một nhóm con $H'$ mà trong đó nó chuẩn tắc. Gọi $Z$ là tâm của $G$, tâm này không tầm thường (@prop:act-p-group-center). Nếu $Z \not\subseteq H$ thì $H$ chuẩn tắc trong $HZ$ và $H \subsetneq HZ$. Lấy một nhóm con của $HZ/H$ có cấp $p$ và nghịch ảnh của nó. Nếu $Z \subseteq H$, áp dụng giả thiết quy nạp cho $H/Z$ trong $G/Z$, rồi nâng trở lại theo định lý tương ứng. Lặp lại bước này cho tới khi đạt tới $G$.
 :::
 
 ::: solution exr:jh-direct-cancel

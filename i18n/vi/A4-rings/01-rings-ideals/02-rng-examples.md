@@ -38,10 +38,10 @@ Vành $C[0, 1]$ có các tích của những hàm khác không mà bằng không
 
 Các số nguyên Gauss là các số phức $a + bi$ với $a$ và $b$ thuộc $\mathbb{Z}$. Chúng tạo thành vành $\mathbb{Z}[i]$. Tổng của hai số nguyên Gauss là một số nguyên Gauss, và tích cũng vậy:
 $$ (a + bi)(c + di) = (ac - bd) + (ad + bc)i . $$
-Các tiên đề vành đúng vì chúng đúng trong $\mathbb{C}$. Trên mặt phẳng, $\mathbb{Z}[i]$ là lưới các điểm có tọa độ nguyên, như trong @fig:rng-gaussian-lattice. Phép nhân với $i$ gửi $a + bi$ tới $-b + ai$, đó là một phép quay một phần tư vòng quanh $0$, nên nó ánh xạ lưới lên chính nó.
+Các tiên đề vành đúng vì chúng đúng trong $\mathbb{C}$. Trên mặt phẳng, $\mathbb{Z}[i]$ là dàn các điểm có tọa độ nguyên, như trong @fig:rng-gaussian-lattice. Phép nhân với $i$ gửi $a + bi$ tới $-b + ai$, đó là một phép quay một phần tư vòng quanh $0$, nên nó ánh xạ dàn lên chính nó.
 
 ::: figure fig:rng-gaussian-lattice {fig=a4-rng-gaussian-lattice width=0.6}
-Các số nguyên Gauss như lưới các điểm nguyên của mặt phẳng. Bốn điểm được khoanh tròn là $1, i, -1, -i$. Điểm $z = 2 + i$ đi tới $iz = -1 + 2i$ qua một phép quay một phần tư vòng, và các điểm $z, iz, -z, -iz$ là các đỉnh của một hình vuông tâm $0$.
+Các số nguyên Gauss như dàn các điểm nguyên của mặt phẳng. Bốn điểm được khoanh tròn là $1, i, -1, -i$. Điểm $z = 2 + i$ đi tới $iz = -1 + 2i$ qua một phép quay một phần tư vòng, và các điểm $z, iz, -z, -iz$ là các đỉnh của một hình vuông tâm $0$.
 :::
 
 Tương tự, $\mathbb{Z}[\sqrt{2}] = \{a + b\sqrt{2} : a, b \in \mathbb{Z}\}$ là một vành nằm trong $\mathbb{R}$, vì

@@ -38,17 +38,17 @@ Cả hai giả thiết đều cần thiết.
 2. Cho $R = \mathbb{Z}/6$, một vành iđêan chính có ước của không. Môđun con $\{0, 2, 4\}$ của $R^1$ có $3$ phần tử. Một $R$-môđun tự do hạng $k$ có $6^k$ phần tử, nên môđun con này không tự do.
 :::
 
-Định lý cho ta các biểu diễn hữu hạn, mà ta cần cho phần còn lại của chương.
+Định lý cho ta các trình bày hữu hạn, mà ta cần cho phần còn lại của chương.
 
-::: proposition prop:snf-presentation-exists (Biểu diễn hữu hạn)
+::: proposition prop:snf-presentation-exists (Trình bày hữu hạn)
 Cho $R$ là một miền iđêan chính và $M$ là một $R$-môđun sinh bởi $n$ phần tử.
 
 1. Mọi môđun con của $M$ được sinh bởi không quá $n$ phần tử.
-2. $M$ có một ma trận biểu diễn cỡ $n \times k$ với $k \leq n$ và với các cột độc lập tuyến tính.
+2. $M$ có một ma trận trình bày cỡ $n \times k$ với $k \leq n$ và với các cột độc lập tuyến tính.
 :::
 
 ::: proof
-Cho $\pi: R^n \to M$ gửi $e_i$ đến phần tử sinh thứ $i$. Nó là toàn ánh, theo @prop:modh-quotient-of-free. Với một môđun con $L$ của $M$, tạo ảnh $\pi^{-1}(L)$ là một môđun con của $R^n$. Theo @thm:snf-submodule-free, nó có một cơ sở gồm không quá $n$ phần tử, và ảnh của chúng sinh ra $L$. Điều này chứng minh phần 1. Với phần 2, lấy $L = 0$: hạt nhân $K = \ker \pi$ có một cơ sở $c_1, \dots, c_k$ với $k \leq n$. Ma trận với các cột $c_j$ sinh ra $K$, nên nó biểu diễn $R^n / K \cong M$, và các cột của nó độc lập tuyến tính.
+Cho $\pi: R^n \to M$ gửi $e_i$ đến phần tử sinh thứ $i$. Nó là toàn ánh, theo @prop:modh-quotient-of-free. Với một môđun con $L$ của $M$, nghịch ảnh $\pi^{-1}(L)$ là một môđun con của $R^n$. Theo @thm:snf-submodule-free, nó có một cơ sở gồm không quá $n$ phần tử, và ảnh của chúng sinh ra $L$. Điều này chứng minh phần 1. Với phần 2, lấy $L = 0$: hạt nhân $K = \ker \pi$ có một cơ sở $c_1, \dots, c_k$ với $k \leq n$. Ma trận với các cột $c_j$ sinh ra $K$, nên nó trình bày $R^n / K \cong M$, và các cột của nó độc lập tuyến tính.
 :::
 
 ::: lean prop:snf-presentation-exists

@@ -2381,10 +2381,10 @@
 - id: tangent-cone
   term:
     en: tangent cone
-    vi: nón tiếp tuyến
+    vi: nón tiếp xúc
   forms:
     en: [tangent cones, tangent direction, tangent directions]
-    vi: [các nón tiếp tuyến, hướng tiếp tuyến, các hướng tiếp tuyến]
+    vi: [các nón tiếp xúc, hướng tiếp tuyến, các hướng tiếp tuyến]
   home: C4/03-optimality-kkt/03-kkt-convex-set
   prerequisites: [convex-cone]
   mathlib: tangentConeAt
@@ -3140,7 +3140,7 @@
 - id: logarithmic-barrier
   term:
     en: logarithmic barrier
-    vi: hàm chắn logarit
+    vi: hàm chắn lôgarit
   forms:
     en: [log barrier, barrier method, barrier function]
     vi: [hàm chắn, phương pháp hàm chắn]
@@ -3407,10 +3407,10 @@
 - id: strict-saddle-point
   term:
     en: strict saddle point
-    vi: điểm yên ngựa chặt
+    vi: điểm yên ngựa ngặt
   forms:
     en: [strict saddle points, strict saddle, strict saddles]
-    vi: [các điểm yên ngựa chặt]
+    vi: [các điểm yên ngựa ngặt]
   home: C4/12-nonconvex/03-ncvx-saddles
   prerequisites: [saddle-point, hessian-matrix]
 - id: piyavskii-algorithm

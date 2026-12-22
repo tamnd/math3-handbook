@@ -1,5 +1,5 @@
 ---
-title: "Phép lọc và đại số phân bậc"
+title: "Bộ lọc và đại số phân bậc"
 source: content/A9-lie-algebras/10-enveloping-pbw/03-pbw-filtrations.md
 source_hash: "a60d8297"
 translator: agent
@@ -20,7 +20,7 @@ $$ U_p(L) = \text{không gian sinh bởi các tích } \iota(x_1) \cdots \iota(x_
 
 ## Đại số phân bậc liên kết
 
-Số hạng đầu của một đa thức bậc $p$ là phần còn lại của nó khi ta bỏ qua các số hạng có bậc nhỏ hơn $p$. Định nghĩa tiếp theo làm điều này trong một đại số lọc.
+Hạng tử cao nhất của một đa thức bậc $p$ là phần còn lại của nó khi ta bỏ qua các hạng tử có bậc nhỏ hơn $p$. Định nghĩa tiếp theo làm điều này trong một đại số lọc.
 
 ::: definition def:pbw-graded (Đại số phân bậc liên kết) {lean="none: Mathlib has no associated graded algebra of a filtered algebra in the book form"}
 Cho $A$ là một đại số lọc. Khi đó **đại số phân bậc liên kết** của $A$ là
@@ -30,7 +30,7 @@ với $a \in A_p$ và $b \in A_q$. Ta viết $\operatorname{gr}_p A$ cho $A_p/A_
 
 Tích được xác định tốt: nếu $a$ thay đổi một phần tử của $A_{p-1}$, thì $ab$ thay đổi một phần tử của $A_{p-1}A_q \subseteq A_{p+q-1}$, và với $b$ cũng vậy. Nó có tính kết hợp vì tích của $A$ có tính kết hợp, và đơn vị của nó là lớp của $1$ trong $A_0$. Nếu các số chiều hữu hạn, thì
 $$ \dim A_p = \sum_{q=0}^{p} \dim \operatorname{gr}_q A . $$ {#eq:pbw-gr-dim}
-Vậy $\operatorname{gr} A$ có độ lớn của $A$, nhưng tích của nó chỉ giữ lại các số hạng đầu.
+Vậy $\operatorname{gr} A$ có độ lớn của $A$, nhưng tích của nó chỉ giữ lại các hạng tử cao nhất.
 
 ::: example ex:pbw-weyl-graded (Đại số phân bậc của đại số Weyl)
 Cho $k$ có đặc số $0$. Trong $A = A_1(k)$ các toán tử $x^i\partial^j$ lập thành một cơ sở. Thật vậy, cho $D = \sum_j g_j(x)\partial^j$ là một toán tử khác không, và cho $j$ là chỉ số nhỏ nhất với $g_j \neq 0$. Khi đó $D(x^j) = j!\, g_j \neq 0$. Vậy $A_p$ có cơ sở $x^i\partial^j$ với $j \le p$. Vì $\partial x - x\partial = 1 \in A_0$, lớp $\xi$ của $\partial$ trong $\operatorname{gr}_1 A$ giao hoán với $x$. Vậy $\operatorname{gr} A = k[x, \xi]$. Đại số $A$ không giao hoán, nhưng $\operatorname{gr} A$ là một vành đa thức.
@@ -39,7 +39,7 @@ Cho $k$ có đặc số $0$. Trong $A = A_1(k)$ các toán tử $x^i\partial^j$ 
 Điều tương tự xảy ra với $U(L)$, vì móc của hai phần tử có bậc nhỏ hơn tích của chúng.
 
 ::: proposition prop:pbw-surjection (Từ các đa thức lên đại số phân bậc) {lean="none: needs the associated graded algebra of the enveloping algebra, which Mathlib does not have"}
-Cho $L$ là một đại số Lie, và cho $\operatorname{gr} U(L)$ có được từ phép lọc @eq:pbw-filtration.
+Cho $L$ là một đại số Lie, và cho $\operatorname{gr} U(L)$ có được từ bộ lọc @eq:pbw-filtration.
 
 1. Đại số $\operatorname{gr} U(L)$ giao hoán và sinh bởi các lớp của các phần tử $\iota(x)$ trong $\operatorname{gr}_1 U(L)$.
 2. Có đúng một đồng cấu đại số $\varphi \colon S(L) \to \operatorname{gr} U(L)$ đưa $x \in L$ đến lớp của $\iota(x)$ trong $\operatorname{gr}_1 U(L)$. Nó ánh xạ $S^p(L)$ lên toàn bộ $\operatorname{gr}_p U(L)$ với mỗi $p$.
@@ -57,25 +57,25 @@ Với $\mathfrak{sl}_2$, $n = 3$ và các cận cho $p = 0, 1, 2, 3$ là $1$, $4
 :::
 
 ::: figure fig:pbw-filtration {fig=a9-pbw-filtration width=0.95}
-Bốn mảnh đầu tiên của phép lọc của $U(\mathfrak{sl}_2)$, mảnh này nằm trong mảnh kia. Mỗi vành cho thấy các đơn thức mới có trong nó: $1$, $3$, $6$ và $10$ đơn thức. Vậy các mảnh sinh bởi $1$, $4$, $10$ và $20$ đơn thức.
+Bốn mảnh đầu tiên của bộ lọc của $U(\mathfrak{sl}_2)$, mảnh này nằm trong mảnh kia. Mỗi vành cho thấy các đơn thức mới có trong nó: $1$, $3$, $6$ và $10$ đơn thức. Vậy các mảnh sinh bởi $1$, $4$, $10$ và $20$ đơn thức.
 :::
 
-## Số hạng đầu và ước của không
+## Hạng tử cao nhất và ước của không
 
-Các đại số phân bậc giúp chuyển các tính chất. Cho $A$ là một đại số lọc. Với $a \neq 0$ trong $A$, cho $p$ là chỉ số nhỏ nhất với $a \in A_p$. Lớp của $a$ trong $\operatorname{gr}_p A$ khác $0$. Ta gọi $p$ là bậc của $a$, và gọi lớp này là số hạng đầu $\operatorname{lt}(a)$.
+Các đại số phân bậc giúp chuyển các tính chất. Cho $A$ là một đại số lọc. Với $a \neq 0$ trong $A$, cho $p$ là chỉ số nhỏ nhất với $a \in A_p$. Lớp của $a$ trong $\operatorname{gr}_p A$ khác $0$. Ta gọi $p$ là bậc của $a$, và gọi lớp này là hạng tử cao nhất $\operatorname{lt}(a)$.
 
-::: lemma lem:pbw-leading (Các số hạng đầu nhân với nhau) {lean="none: needs the associated graded algebra of the enveloping algebra, which Mathlib does not have"}
+::: lemma lem:pbw-leading (Các hạng tử cao nhất nhân với nhau) {lean="none: needs the associated graded algebra of the enveloping algebra, which Mathlib does not have"}
 Cho $A$ là một đại số lọc sao cho $\operatorname{gr} A$ không có ước của không. Khi đó $A$ không có ước của không. Với $a, b \neq 0$ trong $A$, $\deg(ab) = \deg a + \deg b$ và $\operatorname{lt}(ab) = \operatorname{lt}(a)\operatorname{lt}(b)$.
 :::
 
 ::: proof
-Cho $a$ có bậc $p$ và $b$ có bậc $q$. Khi đó $ab \in A_{p+q}$, và lớp của nó trong $\operatorname{gr}_{p+q} A$ là $\operatorname{lt}(a)\operatorname{lt}(b) \neq 0$. Vậy $ab \notin A_{p+q-1}$. Điều này cho thấy $ab \neq 0$, bậc của nó là $p + q$, và số hạng đầu của nó là gì.
+Cho $a$ có bậc $p$ và $b$ có bậc $q$. Khi đó $ab \in A_{p+q}$, và lớp của nó trong $\operatorname{gr}_{p+q} A$ là $\operatorname{lt}(a)\operatorname{lt}(b) \neq 0$. Vậy $ab \notin A_{p+q-1}$. Điều này cho thấy $ab \neq 0$, bậc của nó là $p + q$, và hạng tử cao nhất của nó là gì.
 :::
 
 Theo @ex:pbw-weyl-graded, đại số Weyl trong đặc số $0$ không có ước của không. Với $U(L)$, trước hết ta cần biết $\operatorname{gr} U(L)$.
 
 ::: check chk:pbw-filtrations
-1. Cho $L$ như trong @ex:pbw-affine. Tìm số hạng đầu của $xy - yx - y + 2yx^2$ trong $\operatorname{gr} U(L)$, dưới dạng một đa thức theo $\bar x$ và $\bar y$, nếu $\operatorname{gr} U(L)$ là $k[\bar x, \bar y]$.
+1. Cho $L$ như trong @ex:pbw-affine. Tìm hạng tử cao nhất của $xy - yx - y + 2yx^2$ trong $\operatorname{gr} U(L)$, dưới dạng một đa thức theo $\bar x$ và $\bar y$, nếu $\operatorname{gr} U(L)$ là $k[\bar x, \bar y]$.
 2. @ex:pbw-upper-bound cho các cận nào với $\mathfrak{sl}_3$ và $p = 1, 2$?
 3. Cho $A = k[t]/(t^2)$ với $A_0 = k$ và $A_p = A$ với $p \ge 1$. Tìm $\operatorname{gr} A$.
 :::

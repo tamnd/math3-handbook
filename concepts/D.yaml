@@ -198,10 +198,10 @@
 - id: derangement
   term:
     en: derangement
-    vi: hoán vị không điểm cố định
+    vi: hoán vị không điểm bất động
   forms:
     en: [derangements]
-    vi: [các hoán vị không điểm cố định]
+    vi: [các hoán vị không điểm bất động]
   home: D1/05-inclusion-exclusion/03-derangements
   prerequisites: [permutation, inclusion-exclusion]
   mathlib: derangements
@@ -4436,10 +4436,10 @@
 - id: strictly-balanced-graph
   term:
     en: strictly balanced graph
-    vi: đồ thị cân bằng chặt
+    vi: đồ thị cân bằng ngặt
   forms:
     en: [strictly balanced graphs]
-    vi: [các đồ thị cân bằng chặt]
+    vi: [các đồ thị cân bằng ngặt]
   home: D4/04-random-graphs/03-gnp-subgraphs
   prerequisites: [balanced-graph]
 - id: giant-component
@@ -4547,10 +4547,10 @@
 - id: certifiable-function
   term:
     en: certifiable function
-    vi: hàm có chứng nhận
+    vi: hàm có chứng chỉ
   forms:
     en: [certifiable functions]
-    vi: [các hàm có chứng nhận]
+    vi: [các hàm có chứng chỉ]
   home: D4/07-exposure-martingales/05-expo-talagrand
   prerequisites: [talagrand-inequality, median]
 - id: up-set
@@ -5333,10 +5333,10 @@
 - id: error-evaluator-polynomial
   term:
     en: error evaluator polynomial
-    vi: đa thức định giá lỗi
+    vi: đa thức tính giá trị lỗi
   forms:
     en: [error evaluator polynomials, error evaluator]
-    vi: [các đa thức định giá lỗi]
+    vi: [các đa thức tính giá trị lỗi]
   home: D5/08-berlekamp-welch/03-bwd-syndromes
   prerequisites: [error-locator-polynomial]
 - id: key-equation

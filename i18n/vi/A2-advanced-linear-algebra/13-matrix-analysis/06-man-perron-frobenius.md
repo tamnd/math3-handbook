@@ -62,7 +62,7 @@ Cho $A \ge 0$ là một ma trận bất khả quy $n \times n$ và $r = \rho(A)$
 ::: lean thm:man-perron-frobenius
 :::
 
-Ta gọi $r = \rho(A)$ là **nghiệm Perron** của $A$. Vectơ riêng dương $x$ có tổng các phần tử bằng $1$ là vectơ Perron. Bước 1 đã tìm ra $r$ như giá trị lớn nhất của $r(x)$, và vectơ trái $u$ của bước 4 cho một chặn trên tương ứng.
+Ta gọi $r = \rho(A)$ là **nghiệm Perron** của $A$. Vectơ riêng dương $x$ có tổng các phần tử bằng $1$ là vectơ Perron. Bước 1 đã tìm ra $r$ như giá trị lớn nhất của $r(x)$, và vectơ trái $u$ của bước 4 cho một cận trên tương ứng.
 
 ::: corollary cor:man-collatz-wielandt (Collatz và Wielandt)
 Cho $A \ge 0$ bất khả quy với nghiệm Perron $r$. Với mọi $x > 0$,
@@ -71,19 +71,19 @@ Nói riêng, $r$ nằm giữa tổng hàng nhỏ nhất và tổng hàng lớn n
 :::
 
 ::: proof
-Cho $m$ và $M$ là hai chặn, nên $mx \le Ax \le Mx$. Nhân với $u^{\mathsf T}$ với $u > 0$ như trong bước 4: $m \, u^{\mathsf T} x \le r \, u^{\mathsf T} x \le M \, u^{\mathsf T} x$. Chia cho $u^{\mathsf T} x > 0$. Với các tổng hàng, lấy $x = (1, \dots, 1)$.
+Cho $m$ và $M$ là hai cận, nên $mx \le Ax \le Mx$. Nhân với $u^{\mathsf T}$ với $u > 0$ như trong bước 4: $m \, u^{\mathsf T} x \le r \, u^{\mathsf T} x \le M \, u^{\mathsf T} x$. Chia cho $u^{\mathsf T} x > 0$. Với các tổng hàng, lấy $x = (1, \dots, 1)$.
 :::
 
 ::: lean cor:man-collatz-wielandt
 :::
 
-@fig:man-perron-cone cho thấy hình học của điều này. Một ma trận dương biến nón $Q$ gồm các vectơ $x \ge 0$ vào chính nó, và các lũy thừa của nó kéo nón lại sát vào đường thẳng của vectơ Perron. Trên đường đi, hai chặn của @cor:man-collatz-wielandt khép dần về $r$.
+@fig:man-perron-cone cho thấy hình học của điều này. Một ma trận dương biến nón $Q$ gồm các vectơ $x \ge 0$ vào chính nó, và các lũy thừa của nó kéo nón lại sát vào đường thẳng của vectơ Perron. Trên đường đi, hai cận của @cor:man-collatz-wielandt khép dần về $r$.
 
 ::: figure fig:man-perron-cone {fig=a2-man-perron-cone width=0.95}
-(a) Với $A = \begin{bmatrix} 1 & 1 \\ 1/4 & 1 \end{bmatrix}$, có các trị riêng $3/2$ và $1/2$, các nón $A(Q) \supset A^2(Q) \supset A^3(Q)$ khép dần về đường thẳng của vectơ Perron $(2, 1)$. (b) Với một ma trận không âm $4 \times 4$ $M$ có $r \approx 3.548$, các chặn của @cor:man-collatz-wielandt với $x = M^k (1, 1, 1, 1)$, $k = 0, \dots, 12$. Chúng bắt đầu tại các tổng hàng $3$ và $4$.
+(a) Với $A = \begin{bmatrix} 1 & 1 \\ 1/4 & 1 \end{bmatrix}$, có các trị riêng $3/2$ và $1/2$, các nón $A(Q) \supset A^2(Q) \supset A^3(Q)$ khép dần về đường thẳng của vectơ Perron $(2, 1)$. (b) Với một ma trận không âm $4 \times 4$ $M$ có $r \approx 3.548$, các cận của @cor:man-collatz-wielandt với $x = M^k (1, 1, 1, 1)$, $k = 0, \dots, 12$. Chúng bắt đầu tại các tổng hàng $3$ và $4$.
 :::
 
-Các chặn cho một phép tính kèm theo thanh sai số của chính nó. `examples/A2/perron` chạy phương pháp lũy thừa của A1 trên $A + I$ và dừng khi hai chặn khớp nhau trong một dung sai tương đối:
+Các cận cho một phép tính kèm theo thanh sai số của chính nó. `examples/A2/perron` chạy phương pháp lũy thừa của A1 trên $A + I$ và dừng khi hai cận khớp nhau trong một dung sai tương đối:
 
 ```go file=examples/A2/perron/perron.go region=power
 x := make([]float64, n)
@@ -113,7 +113,7 @@ for step := 1; step <= maxSteps; step++ {
 
 Phép dịch đi $I$ là quan trọng. Các trị riêng của $A + I$ là các $\lambda + 1$, và $|\lambda + 1| \le |\lambda| + 1 \le r + 1$, với dấu bằng chỉ khi $\lambda = r$. Vậy $r + 1$ lớn hơn về độ lớn so với mọi trị riêng khác của $A + I$, kể cả khi $A$ không nguyên thủy, như với phép dịch vòng.
 
-Bây giờ chứng minh của @thm:perron-positive trở nên ngắn. Cho $P > 0$ là ma trận ngẫu nhiên. Khi đó $P$ nguyên thủy, và vectơ $(1, \dots, 1)$ là một vectơ riêng dương của $P^{\mathsf T}$ ứng với trị riêng $1$. Theo phần 3 cho $P^{\mathsf T}$, $\rho(P) = 1$. Khi đó các phần 1, 2 và 4 cho một trạng thái dừng dương $q$, bội 1 và chặn $|\lambda| < 1$. Sự hội tụ $P^k x \to q$ là chủ đề của mục tiếp theo.
+Bây giờ chứng minh của @thm:perron-positive trở nên ngắn. Cho $P > 0$ là ma trận ngẫu nhiên. Khi đó $P$ nguyên thủy, và vectơ $(1, \dots, 1)$ là một vectơ riêng dương của $P^{\mathsf T}$ ứng với trị riêng $1$. Theo phần 3 cho $P^{\mathsf T}$, $\rho(P) = 1$. Khi đó các phần 1, 2 và 4 cho một trạng thái dừng dương $q$, bội 1 và cận $|\lambda| < 1$. Sự hội tụ $P^k x \to q$ là chủ đề của mục tiếp theo.
 
 ::: check chk:man-perron-frobenius
 1. Trong các ma trận $\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$, $\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ và $\begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}$, ma trận nào bất khả quy, và ma trận nào nguyên thủy?

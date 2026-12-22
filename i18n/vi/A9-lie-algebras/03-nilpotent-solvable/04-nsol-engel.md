@@ -39,7 +39,7 @@ Lấy $L = \mathfrak{n}_3$ tác động lên $V = k^3$. Không gian $K$ sinh b�
 :::
 
 ::: corollary cor:nsol-strict-triangular (Một cờ bị các toán tử lũy linh đẩy xuống) {lean="none: the flag form of Engel's theorem; Mathlib states nilpotency, not a flag of subspaces"}
-Cho $V$ có số chiều $n \ge 1$ và cho $L \subseteq \mathfrak{gl}(V)$ như trong @thm:nsol-engel-common. Khi đó có một cờ $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ (A2, @def:inv-flag) với $x V_i \subseteq V_{i-1}$ cho mọi $x \in L$ và mọi $i \ge 1$. Trong một cơ sở $v_1, \dots, v_n$ với $V_i = \operatorname{span}(v_1, \dots, v_i)$, mọi phần tử của $L$ có ma trận tam giác trên chặt. Nói riêng $L$ là một đại số Lie lũy linh.
+Cho $V$ có số chiều $n \ge 1$ và cho $L \subseteq \mathfrak{gl}(V)$ như trong @thm:nsol-engel-common. Khi đó có một cờ $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ (A2, @def:inv-flag) với $x V_i \subseteq V_{i-1}$ cho mọi $x \in L$ và mọi $i \ge 1$. Trong một cơ sở $v_1, \dots, v_n$ với $V_i = \operatorname{span}(v_1, \dots, v_i)$, mọi phần tử của $L$ có ma trận tam giác trên ngặt. Nói riêng $L$ là một đại số Lie lũy linh.
 :::
 
 ::: proof

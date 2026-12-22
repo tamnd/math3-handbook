@@ -25,10 +25,10 @@ Tính duy nhất. Cho $qg + r = q'g + r'$, cả hai đều có số dư đúng l
 ::: lean thm:pring-division
 :::
 
-Chứng minh này là phép chia dài, như trong các tập sách phổ thông. Mỗi bước loại bỏ số hạng cao nhất của số dư. @fig:pring-long-division trình bày các bước chia $x^4 + 3x + 1$ cho $x^2 - x + 2$.
+Chứng minh này là phép chia dài, như trong các tập sách phổ thông. Mỗi bước loại bỏ hạng tử cao nhất của số dư. @fig:pring-long-division trình bày các bước chia $x^4 + 3x + 1$ cho $x^2 - x + 2$.
 
 ::: figure fig:pring-long-division {fig=a4-pring-long-division width=0.85}
-Phép chia dài $x^4 + 3x + 1$ cho $x^2 - x + 2$ trong $\mathbb{Z}[x]$. Mỗi hàng ô là một đa thức, với một cột cho mỗi lũy thừa của $x$. Mỗi số hạng $x^2$, $x$ và $-1$ của thương loại bỏ một số hạng cao nhất. Thương là $x^2 + x - 1$, và số dư là $3$.
+Phép chia dài $x^4 + 3x + 1$ cho $x^2 - x + 2$ trong $\mathbb{Z}[x]$. Mỗi hàng ô là một đa thức, với một cột cho mỗi lũy thừa của $x$. Mỗi hạng tử $x^2$, $x$ và $-1$ của thương loại bỏ một hạng tử cao nhất. Thương là $x^2 + x - 1$, và số dư là $3$.
 :::
 
 ::: example ex:pring-long-division (Một phép chia trên các số nguyên)
@@ -71,11 +71,11 @@ Cho $R$ là một vành giao hoán, $f \in R[x]$ và $c \in R$.
 
 1. $f = (x - c)q + f(c)$ với một đa thức $q$ nào đó trong $R[x]$.
 2. $x - c$ chia hết $f$ khi và chỉ khi $f(c) = 0$.
-3. Hạt nhân của phép thế giá trị tại $c$ là iđêan $(x - c)$, và $R[x]/(x - c) \cong R$.
+3. Hạt nhân của phép lấy giá trị tại $c$ là iđêan $(x - c)$, và $R[x]/(x - c) \cong R$.
 :::
 
 ::: proof
-Theo @thm:pring-division, $f = (x - c)q + r$ với $r$ là một hằng số. Phép thế giá trị tại $c$ là một đồng cấu (@prop:pring-universal), nên $f(c) = 0 \cdot q(c) + r = r$. Đây là phần 1, và phần 2 suy ra từ nó. Hạt nhân của phép thế giá trị gồm các $f$ với $f(c) = 0$, tức là các bội của $x - c$ theo phần 2. Ánh xạ là toàn ánh, vì một hằng số $a$ đi tới $a$. Định lý đẳng cấu thứ nhất (@thm:rquo-first-isomorphism) cho phần 3.
+Theo @thm:pring-division, $f = (x - c)q + r$ với $r$ là một hằng số. Phép lấy giá trị tại $c$ là một đồng cấu (@prop:pring-universal), nên $f(c) = 0 \cdot q(c) + r = r$. Đây là phần 1, và phần 2 suy ra từ nó. Hạt nhân của phép lấy giá trị gồm các $f$ với $f(c) = 0$, tức là các bội của $x - c$ theo phần 2. Ánh xạ là toàn ánh, vì một hằng số $a$ đi tới $a$. Định lý đẳng cấu thứ nhất (@thm:rquo-first-isomorphism) cho phần 3.
 :::
 
 ::: lean prop:pring-factor-theorem

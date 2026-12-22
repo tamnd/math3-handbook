@@ -69,7 +69,7 @@ Vậy $\lVert A \rVert_1$ là tổng cột lớn nhất của các $|a_{ij}|$, v
 :::
 
 ::: proof
-Cho $\lVert x \rVert_\infty = 1$. Khi đó $|(Ax)_i| \le \sum_j |a_{ij}| \, |x_j| \le \sum_j |a_{ij}|$, nên $\lVert A \rVert_\infty$ không vượt quá tổng hàng lớn nhất. Giả sử hàng $i$ có tổng lớn nhất, và đặt $x_j = \overline{a_{ij}} / |a_{ij}|$, hoặc $x_j = 1$ khi $a_{ij} = 0$. Khi đó $\lVert x \rVert_\infty = 1$ và $(Ax)_i = \sum_j |a_{ij}|$, nên chặn này đạt được. Công thức cho $\lVert A \rVert_1$ là @exr:man-one-norm. Với chuẩn 2, viết $A = U \Sigma V^*$ theo @cor:spec-svd. Vì $U$ và $V$ là unita, $\lVert A x \rVert_2 = \lVert \Sigma V^* x \rVert_2$ và $\lVert V^* x \rVert_2 = \lVert x \rVert_2$, và độ kéo giãn lớn nhất của $\Sigma$ là $\sigma_1$, như trong @thm:norm-sigma.
+Cho $\lVert x \rVert_\infty = 1$. Khi đó $|(Ax)_i| \le \sum_j |a_{ij}| \, |x_j| \le \sum_j |a_{ij}|$, nên $\lVert A \rVert_\infty$ không vượt quá tổng hàng lớn nhất. Giả sử hàng $i$ có tổng lớn nhất, và đặt $x_j = \overline{a_{ij}} / |a_{ij}|$, hoặc $x_j = 1$ khi $a_{ij} = 0$. Khi đó $\lVert x \rVert_\infty = 1$ và $(Ax)_i = \sum_j |a_{ij}|$, nên cận này đạt được. Công thức cho $\lVert A \rVert_1$ là @exr:man-one-norm. Với chuẩn 2, viết $A = U \Sigma V^*$ theo @cor:spec-svd. Vì $U$ và $V$ là unita, $\lVert A x \rVert_2 = \lVert \Sigma V^* x \rVert_2$ và $\lVert V^* x \rVert_2 = \lVert x \rVert_2$, và độ kéo giãn lớn nhất của $\Sigma$ là $\sigma_1$, như trong @thm:norm-sigma.
 :::
 
 ::: lean prop:man-norm-formulas

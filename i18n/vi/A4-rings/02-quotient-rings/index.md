@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Tô màu mỗi số nguyên Gauss $a + bi$ theo số dư của $a - 2b$ khi chia cho 5. Mặt phẳng được chia thành năm màu (@fig:rquo-opening). Các điểm cùng một màu, là các bội của $2 + i$, tạo thành một lưới vuông nghiêng, và mỗi màu khác là một phép tịnh tiến của lưới đó. Cộng hoặc nhân hai điểm, và màu của kết quả chỉ phụ thuộc vào màu của hai điểm. Vậy năm màu tự tạo thành một vành, và đó là vành $\mathbb{Z}/5$. Vành này là thương của $\mathbb{Z}[i]$ theo iđêan $(2 + i)$.
+Tô màu mỗi số nguyên Gauss $a + bi$ theo số dư của $a - 2b$ khi chia cho 5. Mặt phẳng được chia thành năm màu (@fig:rquo-opening). Các điểm cùng một màu, là các bội của $2 + i$, tạo thành một dàn vuông nghiêng, và mỗi màu khác là một phép tịnh tiến của dàn đó. Cộng hoặc nhân hai điểm, và màu của kết quả chỉ phụ thuộc vào màu của hai điểm. Vậy năm màu tự tạo thành một vành, và đó là vành $\mathbb{Z}/5$. Vành này là thương của $\mathbb{Z}[i]$ theo iđêan $(2 + i)$.
 
 ::: figure fig:rquo-opening {fig=a4-rquo-opening width=0.9}
 Các số nguyên Gauss $a + bi$ với $\lvert a \rvert, \lvert b \rvert \le 3$, mỗi số được đánh dấu bằng lớp của nó modulo $2 + i$. Các điểm lớn là các bội của $2 + i$. Hình vuông nét đứt với các đỉnh $0$, $2 + i$, $1 + 3i$ và $-1 + 2i$ chứa đúng một điểm của mỗi lớp. Bên phải: tên của năm lớp.

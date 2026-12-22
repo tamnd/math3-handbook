@@ -6,12 +6,12 @@ translator: agent
 reviewed_by: ""
 ---
 
-## Biểu diễn
+## Trình bày
 
 Cho $M$ là một $R$-môđun hữu hạn sinh, sinh ra bởi $m_1, \dots, m_n$. Theo @prop:modh-quotient-of-free, ánh xạ $\pi: R^n \to M$ với $\pi(e_i) = m_i$ là toàn ánh, và $M \cong R^n / K$ với $K = \ker\pi$. Một phần tử $(r_1, \dots, r_n)$ của $K$ là một *quan hệ* giữa các phần tử sinh: $r_1 m_1 + \dots + r_n m_n = 0$. Nếu $K$ được sinh ra bởi hữu hạn quan hệ, ta đặt chúng làm các cột của một ma trận.
 
-::: definition def:modh-presentation (Ma trận biểu diễn)
-Cho $A$ là một ma trận cỡ $n \times k$ trên $R$, và cho $AR^k$ là môđun con của $R^n$ sinh ra bởi các cột của nó. Ma trận $A$ là một **ma trận biểu diễn** của môđun $R^n / AR^k$, và của mọi môđun đẳng cấu với nó.
+::: definition def:modh-presentation (Ma trận trình bày)
+Cho $A$ là một ma trận cỡ $n \times k$ trên $R$, và cho $AR^k$ là môđun con của $R^n$ sinh ra bởi các cột của nó. Ma trận $A$ là một **ma trận trình bày** của môđun $R^n / AR^k$, và của mọi môđun đẳng cấu với nó.
 :::
 
 ::: lean def:modh-presentation
@@ -20,20 +20,20 @@ Cho $A$ là một ma trận cỡ $n \times k$ trên $R$, và cho $AR^k$ là mô�
 Môđun $R^n/AR^k$ có $n$ phần tử sinh, là các lớp của $e_1, \dots, e_n$, và $k$ quan hệ, là các cột của $A$. Nó là đối hạt nhân của ánh xạ $R^k \to R^n$, $v \mapsto Av$. Dưới dạng một dãy khớp,
 $$ R^k \xrightarrow{\ A\ } R^n \to M \to 0 . $$
 
-::: example ex:modh-presentations (Biểu diễn trên các số nguyên)
-1. Ma trận cỡ $1 \times 1$ là $(n)$ biểu diễn $\mathbb{Z}/n$: một phần tử sinh $e$ và một quan hệ $ne = 0$.
-2. Ma trận cỡ $2 \times 1$ là $\binom{2}{0}$ biểu diễn $\mathbb{Z}/2 \oplus \mathbb{Z}$: hai phần tử sinh, và một quan hệ $2e_1 = 0$. Phần tử sinh thứ hai không có quan hệ nào, nên nó sinh ra một bản sao của $\mathbb{Z}$.
-3. Ma trận đường chéo $\operatorname{diag}(d_1, \dots, d_n)$ biểu diễn $\mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_n$.
-4. Ma trận $\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ biểu diễn $\mathbb{Z}^2/N \cong \mathbb{Z}/6$, theo @ex:modh-quotient. Một ma trận không phải đường chéo vẫn có thể biểu diễn một môđun cyclic.
+::: example ex:modh-presentations (Trình bày trên các số nguyên)
+1. Ma trận cỡ $1 \times 1$ là $(n)$ trình bày $\mathbb{Z}/n$: một phần tử sinh $e$ và một quan hệ $ne = 0$.
+2. Ma trận cỡ $2 \times 1$ là $\binom{2}{0}$ trình bày $\mathbb{Z}/2 \oplus \mathbb{Z}$: hai phần tử sinh, và một quan hệ $2e_1 = 0$. Phần tử sinh thứ hai không có quan hệ nào, nên nó sinh ra một bản sao của $\mathbb{Z}$.
+3. Ma trận đường chéo $\operatorname{diag}(d_1, \dots, d_n)$ trình bày $\mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_n$.
+4. Ma trận $\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ trình bày $\mathbb{Z}^2/N \cong \mathbb{Z}/6$, theo @ex:modh-quotient. Một ma trận không phải đường chéo vẫn có thể trình bày một môđun cyclic.
 :::
 
-Trên $\mathbb{Z}$ mọi môđun hữu hạn sinh đều có một ma trận biểu diễn: hạt nhân $K$ là một nhóm con của $\mathbb{Z}^n$, và nó hữu hạn sinh theo A3 (@cor:fab-subgroup-fg). Trên một vành tổng quát, $K$ không nhất thiết hữu hạn sinh (@exr:modh-not-finitely-generated). Chương 11 chỉ ra rằng nó hữu hạn sinh mỗi khi $R$ là một vành Noether.
+Trên $\mathbb{Z}$ mọi môđun hữu hạn sinh đều có một ma trận trình bày: hạt nhân $K$ là một nhóm con của $\mathbb{Z}^n$, và nó hữu hạn sinh theo A3 (@cor:fab-subgroup-fg). Trên một vành tổng quát, $K$ không nhất thiết hữu hạn sinh (@exr:modh-not-finitely-generated). Chương 11 chỉ ra rằng nó hữu hạn sinh mỗi khi $R$ là một vành Noether.
 
-## Thay đổi biểu diễn
+## Thay đổi trình bày của một môđun
 
-Các ma trận khác nhau có thể biểu diễn cùng một môđun. Các phép biến đổi hàng và cột của A1 thay đổi ma trận nhưng giữ nguyên môđun.
+Các ma trận khác nhau có thể trình bày cùng một môđun. Các phép biến đổi hàng và cột của A1 thay đổi ma trận nhưng giữ nguyên môđun.
 
-::: proposition prop:modh-change-presentation (Các ma trận tương đương biểu diễn cùng một môđun)
+::: proposition prop:modh-change-presentation (Các ma trận tương đương trình bày cùng một môđun)
 Cho $A$ là một ma trận cỡ $n \times k$ trên $R$, và cho $P$ và $Q$ là các ma trận khả nghịch trên $R$ có cỡ $n \times n$ và $k \times k$. Khi đó $R^n / AR^k \cong R^n / (PAQ)R^k$.
 :::
 
@@ -46,17 +46,17 @@ Vì $Q$ khả nghịch, $v \mapsto Qv$ ánh xạ $R^k$ lên $R^k$, nên $(AQ)R^k
 
 Trên $\mathbb{Z}$ các ma trận khả nghịch là các ma trận có định thức $\pm 1$ (@prop:modh-free-matrices). Vậy các phép biến đổi sơ cấp của A3, Chương 8 được phép dùng. Chúng đổi chỗ hai hàng hoặc hai cột, cộng một bội nguyên của một hàng hoặc cột vào một hàng hoặc cột khác, và đổi dấu một hàng hoặc một cột. Dạng Smith của A3 (@thm:fab-smith) dùng chúng để làm $A$ thành ma trận đường chéo, và khi đó ta đọc ra môđun như trong Ví dụ 3. Chương 9 làm điều tương tự trên mọi miền iđêan chính.
 
-Một biểu diễn của môđun của một toán tử đã có trong A2.
+Một trình bày của môđun của một toán tử đã có trong A2.
 
 ::: proposition prop:modh-operator-presentation (Môđun của một toán tử)
-Cho $A$ là một ma trận cỡ $n \times n$ trên một trường $F$, và $V_A$ là $F[x]$-môđun $F^n$ với $x$ tác động như $A$. Khi đó $xI - A$ là một ma trận biểu diễn của $V_A$: $V_A \cong F[x]^n / (xI - A)F[x]^n$.
+Cho $A$ là một ma trận cỡ $n \times n$ trên một trường $F$, và $V_A$ là $F[x]$-môđun $F^n$ với $x$ tác động như $A$. Khi đó $xI - A$ là một ma trận trình bày của $V_A$: $V_A \cong F[x]^n / (xI - A)F[x]^n$.
 :::
 
 ::: proof
 Đây là @lem:rcf-presentation của A2. Ánh xạ $F[x]^n \to V_A$ với $e_i \mapsto e_i$ là toàn ánh, và hạt nhân của nó được sinh ra bởi các cột của $xI - A$.
 :::
 
-Vậy dạng hữu tỉ của A2 là dạng Smith của ma trận biểu diễn $xI - A$ trên $F[x]$, được đọc như một môđun. Chương 10 kể lại câu chuyện này bằng lý thuyết của Chương 9.
+Vậy dạng hữu tỉ của A2 là dạng Smith của ma trận trình bày $xI - A$ trên $F[x]$, được đọc như một môđun. Chương 10 kể lại câu chuyện này bằng lý thuyết của Chương 9.
 
 ## Cấp của một môđun trên các số nguyên
 
@@ -199,13 +199,13 @@ Lấy $A = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$. Ở hàng $1$, bước
 :::
 
 ::: figure fig:modh-presentation {fig=a4-modh-presentation width=0.9}
-Từ một biểu diễn đến một môđun. Trái: ma trận $A$ với các cột $(2, 0)$ và $(1, 3)$, hai quan hệ trên hai phần tử sinh. Giữa: dạng bậc thang $H$ của nó với các phần tử trụ $1$ và $6$. Phải: sáu đại diện $(0, j)$, mỗi đại diện cho một phần tử của $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/6$.
+Từ một trình bày đến một môđun. Trái: ma trận $A$ với các cột $(2, 0)$ và $(1, 3)$, hai quan hệ trên hai phần tử sinh. Giữa: dạng bậc thang $H$ của nó với các phần tử trụ $1$ và $6$. Phải: sáu đại diện $(0, j)$, mỗi đại diện cho một phần tử của $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/6$.
 :::
 
 Các phép kiểm thử của gói so sánh thuật toán với một phép tìm kiếm trong hộp. Chúng lấy các ma trận nhỏ ngẫu nhiên, và kiểm tra rằng mọi vectơ $Av$ với $v$ có các phần tử nhỏ đều rút gọn về $0$. Với các ma trận vuông, chúng kiểm tra rằng cấp là $|\det A|$, và rằng các vectơ có các phần tử từ $0$ đến cấp trừ $1$ rơi vào đúng chừng ấy lớp. Các phần tử của ma trận có thể tăng lên trong các phép biến đổi cột. Gói dùng số nguyên 64 bit và dừng với một lỗi khi tràn số, nên nó hợp với các ví dụ nhỏ. Chương 9 thêm các phép biến đổi hàng và tính dạng Smith.
 
 ::: check chk:modh-presentations
-1. Viết một ma trận biểu diễn của $\mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}$.
+1. Viết một ma trận trình bày của $\mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}$.
 2. Dùng @prop:modh-quotient-order để tìm cấp của $\mathbb{Z}^2 / A\mathbb{Z}^2$ với $A = \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$.
-3. Chạy @alg:modh-quotient-order trên ma trận cỡ $1 \times 2$ là $(4 \ \ 6)$. Nó biểu diễn môđun nào?
+3. Chạy @alg:modh-quotient-order trên ma trận cỡ $1 \times 2$ là $(4 \ \ 6)$. Nó trình bày môđun nào?
 :::

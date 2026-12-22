@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Iđêan các định thức con
 
-Trên một miền iđêan chính, @prop:snf-minors đọc ra các nhân tử bất biến từ các định thức con của một ma trận biểu diễn. Trên các vành khác có thể không có dạng Smith, nhưng Fitting đã chứng minh rằng các iđêan các định thức con chỉ phụ thuộc vào môđun [@fitting1936].
+Trên một miền iđêan chính, @prop:snf-minors đọc ra các nhân tử bất biến từ các định thức con của một ma trận trình bày. Trên các vành khác có thể không có dạng Smith, nhưng Fitting đã chứng minh rằng các iđêan các định thức con chỉ phụ thuộc vào môđun [@fitting1936].
 
 Với một ma trận $B$ trên $R$, gọi $I_r(B)$ là iđêan sinh bởi các định thức con cỡ $r \times r$ của nó, với $I_0(B) = R$, và $I_r(B) = 0$ nếu $B$ không có ma trận con cỡ $r \times r$. Khai triển theo một cột cho $I_r(B) \subseteq I_{r-1}(B)$. Cho $M$ được sinh bởi $m_1, \dots, m_n$. Các quan hệ, tức các $v \in R^n$ với $\sum_i v_i m_i = 0$, tạo thành một môđun con $K$, và $M \cong R^n / K$.
 
@@ -17,9 +17,9 @@ Cho $M$ được sinh bởi $m_1, \dots, m_n$, với môđun các quan hệ $K$.
 $$ \operatorname{Fitt}_0(M) \subseteq \operatorname{Fitt}_1(M) \subseteq \operatorname{Fitt}_2(M) \subseteq \dots \subseteq R . $$
 :::
 
-Trong thực tế, ta dùng một ma trận biểu diễn $A$ (@def:modh-presentation), các cột của nó sinh ra $K$.
+Trong thực tế, ta dùng một ma trận trình bày, ký hiệu là $A$ (@def:modh-presentation), các cột của nó sinh ra $K$.
 
-::: lemma lem:talg-fitting-matrix (Định thức con của một ma trận biểu diễn)
+::: lemma lem:talg-fitting-matrix (Định thức con của một ma trận trình bày)
 Giả sử các cột của một ma trận $A$ cỡ $n \times k$ sinh ra các quan hệ $K$ của $m_1, \dots, m_n$. Khi đó $\operatorname{Fitt}_j(M) = I_{n-j}(A)$ với $0 \leq j < n$. Với các ma trận $B$ và $C$, $I_r(BC) \subseteq I_r(B)$, và $I_r(PB) = I_r(B)$ với mỗi ma trận khả nghịch $P$.
 :::
 
@@ -53,20 +53,20 @@ Cho $B$ là một ma trận cỡ $n \times n$ có các cột nằm trong $K$, v�
 
 ## Ví dụ
 
-Trên một miền iđêan chính, nếu $M$ có ma trận biểu diễn $\operatorname{diag}(d_1, \dots, d_n)$ với $d_1 \mid d_2 \mid \dots \mid d_n$, thì @prop:snf-minors cho
+Trên một miền iđêan chính, nếu $M$ có ma trận trình bày $\operatorname{diag}(d_1, \dots, d_n)$ với $d_1 \mid d_2 \mid \dots \mid d_n$, thì @prop:snf-minors cho
 $$ \operatorname{Fitt}_j(M) = (d_1 d_2 \cdots d_{n-j}) \qquad (0 \leq j \leq n) . $$ {#eq:talg-fitting-pid}
 Vậy các iđêan Fitting xác định $M$ sai khác một đẳng cấu (@exr:talg-fitting1936).
 
 ::: example ex:talg-fitting-zmzn (Các nhóm $\mathbb{Z}/m \oplus \mathbb{Z}/n$)
-Ma trận biểu diễn $\operatorname{diag}(m, n)$ cho
+Ma trận trình bày $\operatorname{diag}(m, n)$ cho
 $$ \operatorname{Fitt}_0 = (mn) , \qquad \operatorname{Fitt}_1 = (m, n) = (\gcd(m, n)) , \qquad \operatorname{Fitt}_2 = \mathbb{Z} . $$
 Vậy $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ và $\mathbb{Z}/2 \oplus \mathbb{Z}/12$ đều cho $(24) \subseteq (2) \subseteq \mathbb{Z}$, và chúng đẳng cấu. Nhóm $\mathbb{Z}/24$ có $\operatorname{Fitt}_1 = \mathbb{Z}$, nên nó khác hai nhóm kia.
 :::
 
 ::: example ex:talg-fitting-xy (Hai môđun trên $k[x, y]$)
-Cho $R = k[x, y]$ trên một trường $k$. Môđun $k = R/(x, y)$ có ma trận biểu diễn $\begin{bmatrix} x & y \end{bmatrix}$, nên $\operatorname{Fitt}_0(k) = (x, y)$, tức linh hóa tử, và $\operatorname{Fitt}_1(k) = R$.
+Cho $R = k[x, y]$ trên một trường $k$. Môđun $k = R/(x, y)$ có ma trận trình bày $\begin{bmatrix} x & y \end{bmatrix}$, nên $\operatorname{Fitt}_0(k) = (x, y)$, tức linh hóa tử, và $\operatorname{Fitt}_1(k) = R$.
 
-Bây giờ lấy $I = (x, y)$ với các phần tử sinh $x$ và $y$. Nếu $ax + by = 0$, thì phần tử nguyên tố $x$ chia hết $by$, nên $b = xg$ và $a = -yg$. Vậy ma trận biểu diễn là cột $(-y, x)$, không có định thức con cỡ $2 \times 2$ nào, và
+Bây giờ lấy $I = (x, y)$ với các phần tử sinh $x$ và $y$. Nếu $ax + by = 0$, thì phần tử nguyên tố $x$ chia hết $by$, nên $b = xg$ và $a = -yg$. Vậy ma trận trình bày là cột $(-y, x)$, không có định thức con cỡ $2 \times 2$ nào, và
 $$ \operatorname{Fitt}_0(I) = 0 , \qquad \operatorname{Fitt}_1(I) = (x, y) , \qquad \operatorname{Fitt}_2(I) = R . $$
 Vì $\operatorname{Fitt}_1(I) \neq R$, $I$ không là iđêan chính: điều này chứng minh lại @prop:pring-not-principal.
 :::
@@ -105,7 +105,7 @@ for _, rows := range subsets(n, r) {
 ```
 
 ::: figure fig:talg-fitting {fig=a6-talg-fitting width=0.95}
-Nhóm $M \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2$ với ma trận biểu diễn $A = \begin{bmatrix} 2 & 0 & 6 \\ 0 & 4 & 2 \end{bmatrix}$. Các định thức con $[ij]$ cỡ $2 \times 2$, trên các cột $i$ và $j$, cho $\operatorname{Fitt}_0(M) = (4)$, và các phần tử của ma trận cho $\operatorname{Fitt}_1(M) = (2)$. Theo @eq:talg-fitting-pid, $d_1 = 2$ và $d_1 d_2 = 4$.
+Nhóm $M \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2$ với ma trận trình bày $A = \begin{bmatrix} 2 & 0 & 6 \\ 0 & 4 & 2 \end{bmatrix}$. Các định thức con $[ij]$ cỡ $2 \times 2$, trên các cột $i$ và $j$, cho $\operatorname{Fitt}_0(M) = (4)$, và các phần tử của ma trận cho $\operatorname{Fitt}_1(M) = (2)$. Theo @eq:talg-fitting-pid, $d_1 = 2$ và $d_1 d_2 = 4$.
 :::
 
 ::: check chk:talg-fitting

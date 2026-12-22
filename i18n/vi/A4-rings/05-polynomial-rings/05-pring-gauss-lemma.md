@@ -82,7 +82,7 @@ Cho $f$ là một đa thức nguyên bản trong $R[x]$ có bậc ít nhất là
 Từ nguyên bản là cần thiết trong phần 2. Đa thức $2x + 2$ bất khả quy trong $\mathbb{Q}[x]$, vì nó có bậc $1$. Trong $\mathbb{Z}[x]$ nó bằng $2 \cdot (x + 1)$, và không nhân tử nào khả nghịch.
 
 ::: example ex:pring-gauss-tests (Các phép kiểm tra trên các số nguyên)
-1. $x^3 - 3x + 1$ có bất khả quy trong $\mathbb{Q}[x]$ không? Một phân tích trên $\mathbb{Q}$ sẽ có một nhân tử bậc $1$, nên có một nghiệm hữu tỉ. Theo phần 1 nó sẽ có một nhân tử $bx + a$ trong $\mathbb{Z}[x]$, và so sánh số hạng cao nhất và số hạng tự do cho $b = \pm 1$ và $a = \pm 1$. Các giá trị tại $\pm 1$ là $-1$ và $3$, nên không có nghiệm. Đa thức bất khả quy trên $\mathbb{Q}$.
+1. $x^3 - 3x + 1$ có bất khả quy trong $\mathbb{Q}[x]$ không? Một phân tích trên $\mathbb{Q}$ sẽ có một nhân tử bậc $1$, nên có một nghiệm hữu tỉ. Theo phần 1 nó sẽ có một nhân tử $bx + a$ trong $\mathbb{Z}[x]$, và so sánh hạng tử cao nhất và hạng tử tự do cho $b = \pm 1$ và $a = \pm 1$. Các giá trị tại $\pm 1$ là $-1$ và $3$, nên không có nghiệm. Đa thức bất khả quy trên $\mathbb{Q}$.
 2. Đa thức $x^4 + 1$ không có nghiệm hữu tỉ. Trên $\mathbb{Q}$ nó có thể là tích của hai đa thức bậc hai. Theo phần 1 ta có thể lấy chúng monic trong $\mathbb{Z}[x]$: $(x^2 + ax + b)(x^2 + cx + d)$. Khi đó $bd = 1$, $a + c = 0$ và $b + d + ac = 0$. Vậy $b = d = \pm 1$ và $a^2 = \pm 2$, vốn không có nghiệm nguyên. Vậy $x^4 + 1$ bất khả quy trên $\mathbb{Q}$. @exr:pring-x4-plus-1 điền các bước chi tiết.
 :::
 

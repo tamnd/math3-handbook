@@ -78,7 +78,7 @@ $$
 \operatorname{ad} e = \begin{pmatrix} 0 & -2 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}, \quad \operatorname{ad} h = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & -2 \end{pmatrix}, \quad \operatorname{ad} f = \begin{pmatrix} 0 & 0 & 0 \\ -1 & 0 & 0 \\ 0 & 2 & 0 \end{pmatrix}.
 $$
 
-Các ánh xạ $\operatorname{ad} e$ và $\operatorname{ad} f$ là tam giác chặt, nên chúng lũy linh, với $(\operatorname{ad} e)^3 = (\operatorname{ad} f)^3 = 0$. Chẳng hạn $f \mapsto h \mapsto -2e \mapsto 0$. Ánh xạ $\operatorname{ad} h$ có trị riêng $2 \ne 0$, nên $h$ không ad-lũy linh. Theo @thm:nsol-engel, $\mathfrak{sl}_2$ không lũy linh.
+Các ánh xạ $\operatorname{ad} e$ và $\operatorname{ad} f$ là tam giác ngặt, nên chúng lũy linh, với $(\operatorname{ad} e)^3 = (\operatorname{ad} f)^3 = 0$. Chẳng hạn $f \mapsto h \mapsto -2e \mapsto 0$. Ánh xạ $\operatorname{ad} h$ có trị riêng $2 \ne 0$, nên $h$ không ad-lũy linh. Theo @thm:nsol-engel, $\mathfrak{sl}_2$ không lũy linh.
 :::
 
 ::: solution exr:nsol-solvable-closed
@@ -195,5 +195,5 @@ Với @thm:nsol-engel-common, cho $W = L \subseteq \mathfrak{gl}(V)$, một tậ
 ::: solution exr:nsol-vector-fields
 1. Gọi $D_p$ là ánh xạ $u \mapsto pu'$ của $\mathbb{C}[x]$. Khi đó $D_p D_q u - D_q D_p u = p(qu')' - q(pu')' = (pq' - p'q)u'$, nên $[D_p, D_q] = D_{pq' - p'q}$. Ánh xạ $p\,\partial \mapsto D_p$ tuyến tính và là đơn ánh, vì $D_p(x) = p$. Vậy móc này khớp với hoán tử của các ánh xạ, và đồng nhất thức Jacobi đúng. Các trường $x^j\,\partial$ độc lập, nên số chiều là vô hạn.
 2. $[e, h] = [\partial, -2x\,\partial] = -2\,\partial = -2e$, $[e, f] = [\partial, -x^2\,\partial] = -2x\,\partial = h$, và $[h, f] = [-2x\,\partial, -x^2\,\partial] = 2(2x^2 - x^2)\,\partial = 2x^2\,\partial = -2f$. Đây là các móc của $\mathfrak{sl}_2$, và $e, h, f$ độc lập.
-3. Cho $L$ là một đại số con có số chiều $n$, và cho $D$ là tập các bậc của các đa thức $p$ với $p\,\partial \in L$ và $p \ne 0$. Phép rút gọn theo hàng bằng các hạng tử dẫn đầu cho một cơ sở có các bậc phân biệt, nên $D$ có $n$ phần tử. Nếu $p = x^a + \dots$ và $q = x^b + \dots$, thì $pq' - p'q = (b - a)x^{a+b-1} + \dots$. Vậy nếu $a, b \in D$ và $a \ne b$, thì $a + b - 1 \in D$. Gọi $m$ là phần tử lớn nhất của $D$. Nếu một $a \in D$ nào đó có $2 \le a < m$, thì $a + m - 1 > m$ nằm trong $D$, điều này không thể. Vậy $D \subseteq \{0, 1, m\}$, và $n \le 3$.
+3. Cho $L$ là một đại số con có số chiều $n$, và cho $D$ là tập các bậc của các đa thức $p$ với $p\,\partial \in L$ và $p \ne 0$. Phép rút gọn theo hàng bằng các hạng tử cao nhất cho một cơ sở có các bậc phân biệt, nên $D$ có $n$ phần tử. Nếu $p = x^a + \dots$ và $q = x^b + \dots$, thì $pq' - p'q = (b - a)x^{a+b-1} + \dots$. Vậy nếu $a, b \in D$ và $a \ne b$, thì $a + b - 1 \in D$. Gọi $m$ là phần tử lớn nhất của $D$. Nếu một $a \in D$ nào đó có $2 \le a < m$, thì $a + m - 1 > m$ nằm trong $D$, điều này không thể. Vậy $D \subseteq \{0, 1, m\}$, và $n \le 3$.
 :::

@@ -60,7 +60,7 @@ Nếu $S' = P^{\mathsf T} S P$, thì $x \mapsto P^{-1} x P$ đưa đại số c�
 
 ## Ma trận tam giác và đại số Heisenberg
 
-Các ma trận tam giác trên $n \times n$ tạo thành một đại số Lie $\mathfrak{b}_n$, và các ma trận tam giác trên chặt tạo thành $\mathfrak{n}_n$. Mọi móc trong $\mathfrak{b}_n$ nằm trong $\mathfrak{n}_n$.
+Các ma trận tam giác trên $n \times n$ tạo thành một đại số Lie $\mathfrak{b}_n$, và các ma trận tam giác trên ngặt tạo thành $\mathfrak{n}_n$. Mọi móc trong $\mathfrak{b}_n$ nằm trong $\mathfrak{n}_n$.
 
 ::: definition def:lalg-heisenberg (Đại số Lie Heisenberg) {lean="none: Mathlib has no Heisenberg Lie algebra in v4.36.0"}
 Trên $k$, **đại số Lie Heisenberg** là đại số Lie có cơ sở $x, y, z$ và các móc $[x, y] = z, [x, z] = 0, [y, z] = 0$.

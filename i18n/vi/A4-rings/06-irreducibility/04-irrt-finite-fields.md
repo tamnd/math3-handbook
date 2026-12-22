@@ -95,7 +95,7 @@ $$ p^n - n N_p(n) = \sum_{d \mid n,\, d < n} d \, N_p(d) \leq \sum_{d=1}^{m} p^d
 Vậy gần như đúng một tỉ lệ $1/n$ các đa thức monic bậc $n$ là bất khả quy. @fig:irrt-count so sánh $N_2(n)$ với $2^n/n$. Có một sự tương tự với các số nguyên tố. Một số có $n$ chữ số là số nguyên tố với xác suất khoảng $1/(n \ln 10)$, theo định lý số nguyên tố, và một đa thức bậc $n$ bất khả quy với xác suất khoảng $1/n$. Với đa thức, số hạng sai số nhỏ và dễ chứng minh.
 
 ::: figure fig:irrt-count {fig=a4-irrt-count width=0.9}
-Số $N_2(n)$ các đa thức monic bất khả quy bậc $n$ trên $\mathbb{F}_2$ với $n = 1, \dots, 12$, vẽ thành các chấm, bên cạnh đường cong $2^n/n$, trên thang logarit. Các giá trị là $2, 1, 2, 3, 6, 9, 18, 30, 56, 99, 186, 335$. Từ $n = 5$ trở đi, khó phân biệt các chấm với đường cong.
+Số $N_2(n)$ các đa thức monic bất khả quy bậc $n$ trên $\mathbb{F}_2$ với $n = 1, \dots, 12$, vẽ thành các chấm, bên cạnh đường cong $2^n/n$, trên thang lôgarit. Các giá trị là $2, 1, 2, 3, 6, 9, 18, 30, 56, 99, 186, 335$. Từ $n = 5$ trở đi, khó phân biệt các chấm với đường cong.
 :::
 
 ## Đếm bằng tìm kiếm

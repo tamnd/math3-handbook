@@ -42,7 +42,7 @@ Các phần tử $e_i$ là duy nhất modulo $I$, vì đẳng cấu xác định
 ::: example ex:rcrt-x2-minus-1 (Một vành thương của vành đa thức hữu tỉ)
 Trong $\mathbb{Q}[x]$ các iđêan $(x - 1)$ và $(x + 1)$ nguyên tố cùng nhau, vì
 $$ \tfrac12 (x + 1) - \tfrac12 (x - 1) = 1 . $$
-Tích của chúng là $(x^2 - 1)$. Phép thế giá trị tại $1$ và tại $-1$ cho $\mathbb{Q}[x]/(x - 1) \cong \mathbb{Q}$ và $\mathbb{Q}[x]/(x + 1) \cong \mathbb{Q}$ (@prop:pring-factor-theorem). Vậy định lý cho
+Tích của chúng là $(x^2 - 1)$. Phép lấy giá trị tại $1$ và tại $-1$ cho $\mathbb{Q}[x]/(x - 1) \cong \mathbb{Q}$ và $\mathbb{Q}[x]/(x + 1) \cong \mathbb{Q}$ (@prop:pring-factor-theorem). Vậy định lý cho
 $$ \mathbb{Q}[x]/(x^2 - 1) \cong \mathbb{Q} \times \mathbb{Q}, \qquad f \mapsto (f(1), f(-1)) . $$
 Các phần tử là $e_1 = \tfrac12 (x + 1)$, với các giá trị $(1, 0)$, và $e_2 = \tfrac12 (1 - x)$, với các giá trị $(0, 1)$. Lớp của $a + bx$ đi đến $(a + b, a - b)$, và $(s, t)$ đến từ $s e_1 + t e_2$.
 :::

@@ -55,7 +55,7 @@ Hạng và số khuyết của các lũy thừa $D^k$ của phép lấy đạo h
 
 Định lý hạng và số khuyết loại bỏ nhiều ánh xạ trước cả khi ta nhìn vào chúng. Ảnh của $T$ là một không gian con của $W$, nên số chiều của nó không vượt quá $\dim W$. Hạt nhân bằng $\{\mathbf{0}\}$ khi và chỉ khi số chiều của nó bằng 0.
 
-::: corollary cor:dimension-bounds (Chặn của số chiều)
+::: corollary cor:dimension-bounds (Cận của số chiều)
 Cho $V$ và $W$ hữu hạn chiều, và $T \colon V \to W$ là ánh xạ tuyến tính. Nếu $T$ là đơn ánh thì $\dim V \le \dim W$. Nếu $T$ là toàn ánh thì $\dim V \ge \dim W$.
 :::
 

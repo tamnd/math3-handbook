@@ -3039,10 +3039,10 @@
 - id: strict-derivative
   term:
     en: strict derivative
-    vi: đạo hàm chặt
+    vi: đạo hàm ngặt
   forms:
     en: [strictly differentiable, strict differentiability, strict derivatives]
-    vi: [khả vi chặt]
+    vi: [khả vi ngặt]
   home: N3/11-banach-derivatives/05-bder-c1
   prerequisites: [frechet-derivative]
   mathlib: HasStrictFDerivAt
@@ -3702,16 +3702,16 @@
 - id: isolated-singularity
   term:
     en: isolated singularity
-    vi: điểm bất thường cô lập
+    vi: điểm kỳ dị cô lập
   forms:
     en: [isolated singularities, singularity, singularities]
-    vi: [các điểm bất thường cô lập]
+    vi: [các điểm kỳ dị cô lập]
   home: N5/05-laurent/03-laur-classification
   prerequisites: [holomorphic-function, isolated-point]
 - id: removable-singularity
   term:
     en: removable singularity
-    vi: điểm bất thường bỏ được
+    vi: điểm kỳ dị bỏ được
   forms:
     en: [removable singularities, removable]
     vi: [bỏ được]
@@ -3730,10 +3730,10 @@
 - id: essential-singularity
   term:
     en: essential singularity
-    vi: điểm bất thường cốt yếu
+    vi: điểm kỳ dị cốt yếu
   forms:
     en: [essential singularities]
-    vi: [các điểm bất thường cốt yếu]
+    vi: [các điểm kỳ dị cốt yếu]
   home: N5/05-laurent/03-laur-classification
   prerequisites: [isolated-singularity, laurent-series]
 - id: principal-part
@@ -5134,7 +5134,7 @@
 - id: strict-lyapunov-function
   term:
     en: strict Lyapunov function
-    vi: hàm Lyapunov chặt
+    vi: hàm Lyapunov ngặt
   forms:
     en: [strict Lyapunov functions]
   home: N4/10-lyapunov/03-lyap-asymptotic
@@ -7615,10 +7615,10 @@
 - id: strictly-convex-space
   term:
     en: strictly convex space
-    vi: không gian lồi chặt
+    vi: không gian lồi ngặt
   forms:
     en: [strictly convex spaces]
-    vi: [các không gian lồi chặt]
+    vi: [các không gian lồi ngặt]
   home: N7/01-banach-spaces/05-bsp-convexity
   prerequisites: [normed-space, convex-set]
   mathlib: StrictConvexSpace
@@ -9905,7 +9905,6 @@
     vi: luật Weyl
   forms:
     en: ["Weyl law"]
-    vi: [định luật Weyl]
   home: N9/07-separation-eigenfunctions/08-psv-weyl
   prerequisites: [domain-monotonicity, dirichlet-eigenvalue]
   mathlib: none

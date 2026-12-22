@@ -13,7 +13,7 @@ reviewed_by: ""
 - Một môđun tự do có một cơ sở, và một đồng cấu đi ra từ nó có thể gửi cơ sở đến bất cứ đâu (@thm:modh-free-universal). Mọi môđun là thương của một môđun tự do (@prop:modh-quotient-of-free). Trên một vành giao hoán khác không, $R^m \cong R^n$ chỉ khi $m = n$ (@thm:modh-rank). Một ma trận trên $R$ khả nghịch khi và chỉ khi định thức của nó là một phần tử khả nghịch. $\mathbb{Z}/n$ và $\mathbb{Q}$ không tự do trên $\mathbb{Z}$ (@prop:modh-q-not-free).
 - Một dãy khớp ngắn $0 \to N \to M \to P \to 0$ chẻ ra khi và chỉ khi $M \cong N \oplus P$ tương thích với các ánh xạ (@thm:modh-split). Mọi dãy khớp ngắn kết thúc ở một môđun tự do đều chẻ ra (@prop:modh-free-splits). Dãy $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$ thì không.
 - $Rm \cong R/\operatorname{Ann}(m)$ (@prop:modh-cyclic). Trên một miền nguyên, các phần tử xoắn tạo thành một môđun con, và $M/M_{\mathrm{tors}}$ không xoắn (@prop:modh-torsion-submodule).
-- Một ma trận $A$ biểu diễn môđun $R^n / AR^k$ (@def:modh-presentation). Các ma trận tương đương biểu diễn các môđun đẳng cấu, và $xI - A$ biểu diễn $V_A$ trên $F[x]$. Trên $\mathbb{Z}$, phép rút gọn cột về dạng bậc thang cho cấp của $\mathbb{Z}^n / A\mathbb{Z}^k$ bằng tích các phần tử trụ, và bằng $|\det A|$ với một ma trận vuông (@alg:modh-quotient-order, @prop:modh-quotient-order).
+- Một ma trận $A$ trình bày môđun $R^n / AR^k$ (@def:modh-presentation). Các ma trận tương đương trình bày các môđun đẳng cấu, và $xI - A$ trình bày $V_A$ trên $F[x]$. Trên $\mathbb{Z}$, phép rút gọn cột về dạng bậc thang cho cấp của $\mathbb{Z}^n / A\mathbb{Z}^k$ bằng tích các phần tử trụ, và bằng $|\det A|$ với một ma trận vuông (@alg:modh-quotient-order, @prop:modh-quotient-order).
 
 ## Ký hiệu
 

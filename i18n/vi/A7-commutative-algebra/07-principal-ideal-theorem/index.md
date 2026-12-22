@@ -12,7 +12,7 @@ Một phương trình trong không gian xác định một mặt, và hai phươ
 Đường bậc ba xoắn trong bản đồ $w = 1$, ở đó nó là đường cong $(z^3, z^2, z)$. Hai mặt bậc hai $xz = y^2$ và $y = z^2$ đều chứa nó. Chúng còn có chung đường thẳng $y = z = 0$, vẽ bằng nét đứt, nên riêng hai trong ba phương trình không xác định được đường bậc ba.
 :::
 
-Định lý iđêan chính Krull nói rằng trong một vành Noether, một iđêan nguyên tố tối tiểu trên một phần tử có độ cao không quá $1$. Định lý độ cao của ông mở rộng điều này cho $n$ phần tử và độ cao không quá $n$, và một định lý đảo cho thấy chặn này đạt được. Từ đó suy ra mọi vành địa phương Noether có chiều hữu hạn, và suy ra chiều của vành đa thức $A[x]$. Các định lý này cũng cho một tiêu chuẩn phân tích duy nhất bằng các iđêan nguyên tố có độ cao $1$, và một chặn cho chiều của một thớ. Ví dụ của Nagata cho thấy bản thân một vành Noether có thể có chiều vô hạn.
+Định lý iđêan chính Krull nói rằng trong một vành Noether, một iđêan nguyên tố tối tiểu trên một phần tử có độ cao không quá $1$. Định lý độ cao của ông mở rộng điều này cho $n$ phần tử và độ cao không quá $n$, và một định lý đảo cho thấy cận này đạt được. Từ đó suy ra mọi vành địa phương Noether có chiều hữu hạn, và suy ra chiều của vành đa thức $A[x]$. Các định lý này cũng cho một tiêu chuẩn phân tích duy nhất bằng các iđêan nguyên tố có độ cao $1$, và một cận cho chiều của một thớ. Ví dụ của Nagata cho thấy bản thân một vành Noether có thể có chiều vô hạn.
 
 ## Mục tiêu
 

@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Trên một trường hữu hạn, có hữu hạn ma trận mỗi cỡ, nên có hữu hạn lớp đồng dạng, và ta có thể đếm chúng. @thm:canf-similarity biến phép đếm này thành phép đếm các danh sách nhân tử bất biến. Jordan tìm ra dạng của ông năm 1870 cho các ma trận trên các trường $\mathbb{Z}/p$, khi nghiên cứu các nhóm ma trận khả nghịch trên chúng.
 
-Cho $F$ là một trường hữu hạn có $q$ phần tử. Trước hết ta đếm các đa thức đơn khởi bậc $2$. Có $q^2$ đa thức như vậy, $x^2 + bx + c$. Các đa thức khả quy là $(x - a)^2$, có $q$ đa thức, và $(x - a)(x - b)$ với $a \neq b$, có $q(q - 1)/2$ đa thức. Vậy có
+Cho $F$ là một trường hữu hạn có $q$ phần tử. Trước hết ta đếm các đa thức monic bậc $2$. Có $q^2$ đa thức như vậy, $x^2 + bx + c$. Các đa thức khả quy là $(x - a)^2$, có $q$ đa thức, và $(x - a)(x - b)$ với $a \neq b$, có $q(q - 1)/2$ đa thức. Vậy có
 $$ q^2 - q - \frac{q(q - 1)}{2} = \frac{q^2 - q}{2} $$
-đa thức bất khả quy đơn khởi bậc $2$ trên $F$.
+đa thức bất khả quy monic bậc $2$ trên $F$.
 
 ::: proposition prop:canf-classes-gl2 (Các lớp ma trận 2 nhân 2 trên một trường hữu hạn)
 Cho $F$ là một trường hữu hạn có $q$ phần tử.
@@ -28,7 +28,7 @@ Cho $F$ là một trường hữu hạn có $q$ phần tử.
 :::
 
 ::: proof
-1. Theo @thm:canf-similarity, các lớp tương ứng với các danh sách $d_1 \mid \dots \mid d_s$ các đa thức đơn khởi có bậc ít nhất $1$ với tổng các bậc là $2$. Hoặc $s = 2$, và khi đó $d_1 = x - a$ chia hết $d_2$ bậc $1$, nên $d_2 = d_1$. Hoặc $s = 1$, và $d_1$ là một đa thức bậc hai đơn khởi bất kỳ. Phân loại các đa thức bậc hai như trên cho bốn hàng, và $q + q + q(q - 1)/2 + (q^2 - q)/2 = q^2 + q$.
+1. Theo @thm:canf-similarity, các lớp tương ứng với các danh sách $d_1 \mid \dots \mid d_s$ các đa thức monic có bậc ít nhất $1$ với tổng các bậc là $2$. Hoặc $s = 2$, và khi đó $d_1 = x - a$ chia hết $d_2$ bậc $1$, nên $d_2 = d_1$. Hoặc $s = 1$, và $d_1$ là một đa thức bậc hai monic bất kỳ. Phân loại các đa thức bậc hai như trên cho bốn hàng, và $q + q + q(q - 1)/2 + (q^2 - q)/2 = q^2 + q$.
 
 Về kích thước, $\mathrm{GL}_2(F)$ tác động lên các ma trận bởi $S \cdot A = SAS^{-1}$, và các lớp là các quỹ đạo. Theo định lý quỹ đạo-nhóm con ổn định (@thm:act-orbit-stabilizer), một lớp có $\lvert \mathrm{GL}_2(F) \rvert / \lvert Z(A) \rvert$ phần tử, trong đó $Z(A) = \{ S : SA = AS \}$ là [[centralizer|tâm hóa tử]] của $A$ trong $\mathrm{GL}_2(F)$, và $\lvert \mathrm{GL}_2(F) \rvert = (q^2 - 1)(q^2 - q)$. Một ma trận vô hướng giao hoán với mọi $S$, nên lớp của nó có một phần tử. Cho $A$ không vô hướng. Khi đó có một $v$ không phải vectơ riêng, và $v, Av$ là một cơ sở. Nếu $SA = AS$, viết $Sv = sv + tAv$. Khi đó $S$ và $sI + tA$ bằng nhau trên $v$, và trên $Av$ vì $S(Av) = A(Sv)$. Vậy $Z(A)$ là tập các $sI + tA$ khả nghịch.
 

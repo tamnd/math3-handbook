@@ -9,7 +9,7 @@ reviewed_by: ""
 Bây giờ ta áp dụng định lý cấu trúc của Chương 9 cho $V_A$. Vành $F[x]$ là một miền iđêan chính, và $V_A$ hữu hạn sinh, nên @thm:snf-structure áp dụng được. Dạng chính tắc hữu tỉ của A2 là điều định lý nói ra trong cơ sở mà nó gợi ý.
 
 ::: definition def:canf-rational-form (Dạng hữu tỉ của một ma trận)
-Cho $A$ là một ma trận cỡ $n \times n$ trên $F$ với các nhân tử bất biến $d_1 \mid d_2 \mid \dots \mid d_s$, các phần tử đơn khởi có bậc ít nhất $1$ trên đường chéo của dạng chuẩn Smith của $xI - A$. Ma trận
+Cho $A$ là một ma trận cỡ $n \times n$ trên $F$ với các nhân tử bất biến $d_1 \mid d_2 \mid \dots \mid d_s$, các phần tử monic có bậc ít nhất $1$ trên đường chéo của dạng chuẩn Smith của $xI - A$. Ma trận
 $$ R(A) = C(d_1) \oplus C(d_2) \oplus \dots \oplus C(d_s) $$
 là [[rational-canonical-form|dạng chính tắc hữu tỉ]] của $A$. Ở đây $C(d)$ là ma trận đồng hành của A2 (@def:rcf-companion), với các số một ở dưới đường chéo và $-a_0, \dots, -a_{k-1}$ ở cột cuối, với $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$.
 :::
@@ -20,7 +20,7 @@ là [[rational-canonical-form|dạng chính tắc hữu tỉ]] của $A$. Ở đ
 Bước đầu tiên là một cơ sở của một hạng tử cyclic.
 
 ::: lemma lem:canf-companion-basis (Một môđun cyclic và ma trận đồng hành của nó)
-Cho $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$ đơn khởi bậc $k \geq 1$, và cho $\bar f$ là lớp của $f$ trong $F[x]/(d)$. Các lớp $\bar 1, \bar x, \dots, \bar x^{k-1}$ tạo thành một cơ sở của $F[x]/(d)$ trên $F$. Trong cơ sở này, phép nhân với $x$ có ma trận $C(d)$.
+Cho $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$ monic bậc $k \geq 1$, và cho $\bar f$ là lớp của $f$ trong $F[x]/(d)$. Các lớp $\bar 1, \bar x, \dots, \bar x^{k-1}$ tạo thành một cơ sở của $F[x]/(d)$ trên $F$. Trong cơ sở này, phép nhân với $x$ có ma trận $C(d)$.
 :::
 
 ::: proof
@@ -33,15 +33,15 @@ Mỗi $f$ có một số dư $r$ bậc nhỏ hơn $k$ khi chia cho $d$, và $\ba
 ::: theorem thm:canf-rational (Dạng chính tắc hữu tỉ)
 Cho $A$ là một ma trận cỡ $n \times n$ trên một trường $F$ với các nhân tử bất biến $d_1 \mid \dots \mid d_s$. Khi đó
 $$ V_A \cong F[x]/(d_1) \oplus \dots \oplus F[x]/(d_s) $$
-như các $F[x]$-môđun, và $A$ đồng dạng với $R(A)$. Nếu $A$ đồng dạng với $C(e_1) \oplus \dots \oplus C(e_t)$ với các $e_i$ đơn khởi có bậc ít nhất $1$ và $e_1 \mid \dots \mid e_t$, thì $t = s$ và $e_i = d_i$ với mỗi $i$.
+như các $F[x]$-môđun, và $A$ đồng dạng với $R(A)$. Nếu $A$ đồng dạng với $C(e_1) \oplus \dots \oplus C(e_t)$ với các $e_i$ monic có bậc ít nhất $1$ và $e_1 \mid \dots \mid e_t$, thì $t = s$ và $e_i = d_i$ với mỗi $i$.
 :::
 
 ::: proof
-Theo @thm:canf-presentation, $xI - A$ biểu diễn $V_A$. Dạng chuẩn Smith $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ của nó cũng biểu diễn $V_A$ (@prop:modh-change-presentation). Vậy
+Theo @thm:canf-presentation, $xI - A$ trình bày $V_A$. Dạng chuẩn Smith $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ của nó cũng trình bày $V_A$ (@prop:modh-change-presentation). Vậy
 $$ V_A \cong \big(F[x]/(1)\big)^{n - s} \oplus F[x]/(d_1) \oplus \dots \oplus F[x]/(d_s) , $$
 và $F[x]/(1) = 0$. Ghép các cơ sở của @lem:canf-companion-basis cho các hạng tử. Kết quả là một cơ sở của $V_A$ trên $F$, và $x$ tác động lên nó bởi $R(A)$. Mà $x$ tác động lên $V_A$ như $A$, nên $A$ và $R(A)$ là các ma trận của cùng một toán tử trong hai cơ sở, và chúng đồng dạng.
 
-Về tính duy nhất, cho $A$ đồng dạng với $B = C(e_1) \oplus \dots \oplus C(e_t)$. Khi đó $V_A \cong V_B$ (@prop:modh-operator-presentation, hoặc trực tiếp: $S$ với $B = S^{-1}AS$ cho đẳng cấu $v \mapsto Sv$ từ $V_B$ đến $V_A$). Theo @lem:canf-companion-basis, $V_B \cong F[x]/(e_1) \oplus \dots \oplus F[x]/(e_t)$. Các $e_i$ không khả nghịch, vì bậc của chúng ít nhất là $1$. Vậy cả hai danh sách đều là các nhân tử bất biến của cùng một môđun, và @thm:snf-uniqueness cho $t = s$ và $e_i = d_i$, vì cả hai danh sách đều đơn khởi.
+Về tính duy nhất, cho $A$ đồng dạng với $B = C(e_1) \oplus \dots \oplus C(e_t)$. Khi đó $V_A \cong V_B$ (@prop:modh-operator-presentation, hoặc trực tiếp: $S$ với $B = S^{-1}AS$ cho đẳng cấu $v \mapsto Sv$ từ $V_B$ đến $V_A$). Theo @lem:canf-companion-basis, $V_B \cong F[x]/(e_1) \oplus \dots \oplus F[x]/(e_t)$. Các $e_i$ không khả nghịch, vì bậc của chúng ít nhất là $1$. Vậy cả hai danh sách đều là các nhân tử bất biến của cùng một môđun, và @thm:snf-uniqueness cho $t = s$ và $e_i = d_i$, vì cả hai danh sách đều monic.
 :::
 
 Đây là @thm:rcf-rational-form của A2. Phần tồn tại là chứng minh của A2, nay bằng ngôn ngữ môđun. Phần duy nhất là mới. A2 lấy nó từ các định thức con của $xI - A$, một tính chất của ma trận. Ở đây nó đến từ @thm:snf-uniqueness, một tính chất của môđun $V_A$, và không có ma trận nào tham gia. Cùng lập luận đó với @thm:snf-elementary thay cho @thm:snf-structure cho dạng ước sơ cấp của A2 (@thm:rcf-elementary-form): $A$ đồng dạng với tổng trực tiếp của các $C(q)$ lấy trên các ước sơ cấp $q$ của nó.
@@ -63,7 +63,7 @@ Chứng minh cũng là một phương pháp. Ta tính dạng chuẩn Smith của
 Đầu vào: một ma trận $A$ cỡ $n \times n$ trên $\mathbb{Q}$. Đầu ra: các nhân tử bất biến $d_1 \mid \dots \mid d_s$ của $A$ và ma trận $R(A)$.
 
 1. lập ma trận $xI - A$ trên $\mathbb{Q}[x]$
-2. tìm dạng chuẩn Smith $\operatorname{diag}(e_1, \dots, e_n)$ của nó bằng @alg:snf-smith, với các $e_i$ đơn khởi
+2. tìm dạng chuẩn Smith $\operatorname{diag}(e_1, \dots, e_n)$ của nó bằng @alg:snf-smith, với các $e_i$ monic
 3. đặt $d_1, \dots, d_s$ là các $e_i$ có bậc ít nhất $1$, theo thứ tự
 4. với mỗi $i$, viết ra $C(d_i)$
 5. trả về $d_1, \dots, d_s$ và $C(d_1) \oplus \dots \oplus C(d_s)$

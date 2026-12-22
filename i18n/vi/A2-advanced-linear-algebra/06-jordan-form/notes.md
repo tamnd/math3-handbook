@@ -22,4 +22,4 @@ Chương 7 bỏ giả thiết $\chi_T$ tách thành các nhân tử bậc nhất
 
 ## Sách khác
 
-[@axler2024, Chapter 8] chứng minh dạng Jordan từ các vectơ riêng suy rộng và các toán tử lũy linh, như chương này, không dùng định thức. [@hoffmankunze1971, Chapter 7] có được dạng Jordan từ dạng hữu tỉ và phân tích xyclic. [@hornjohnson2013, Chapter 3] chứng minh dạng Jordan cho các ma trận phức, đếm các khối bằng hạng của các lũy thừa, và đưa ra dạng Jordan thực ở Mục 3.4. [@roman2008, Chapter 8] trình bày dạng Jordan bằng ngôn ngữ môđun. [@golubwilkinson1976] trình bày đầy đủ bài toán số.
+[@axler2024, Chapter 8] chứng minh dạng Jordan từ các vectơ riêng suy rộng và các toán tử lũy linh, như chương này, không dùng định thức. [@hoffmankunze1971, Chapter 7] có được dạng Jordan từ dạng hữu tỉ và phân tích cyclic. [@hornjohnson2013, Chapter 3] chứng minh dạng Jordan cho các ma trận phức, đếm các khối bằng hạng của các lũy thừa, và đưa ra dạng Jordan thực ở Mục 3.4. [@roman2008, Chapter 8] trình bày dạng Jordan bằng ngôn ngữ môđun. [@golubwilkinson1976] trình bày đầy đủ bài toán số.

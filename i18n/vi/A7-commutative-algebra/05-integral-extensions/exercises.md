@@ -59,7 +59,7 @@ Cho $A = k[x^2, x^3] \subseteq k[x]$, vành các đa thức không có số hạ
 :::
 
 ::: exercise exr:intx-discriminant {level=2}
-1. Tìm cơ sở đối ngẫu của $1, \sqrt{-5}$ đối với dạng vết của $\mathbb{Q}(\sqrt{-5})$, và kiểm tra rằng $\mathbb{Z}[\sqrt{-5}]$ có chỉ số $20$ trong lưới căng bởi cơ sở đối ngẫu.
+1. Tìm cơ sở đối ngẫu của $1, \sqrt{-5}$ đối với dạng vết của $\mathbb{Q}(\sqrt{-5})$, và kiểm tra rằng $\mathbb{Z}[\sqrt{-5}]$ có chỉ số $20$ trong dàn căng bởi cơ sở đối ngẫu.
 2. Chứng minh rằng cơ sở $1, \sqrt 2, \sqrt 3, \sqrt 6$ của $\mathbb{Q}(\sqrt 2, \sqrt 3)$ có biệt thức $9216 = 2^{10} \cdot 3^2$.
 3. Chứng minh rằng $(\sqrt 2 + \sqrt 6)/2$ nguyên trên $\mathbb{Z}$. Vậy $\mathbb{Z}[\sqrt 2, \sqrt 3]$ không đóng nguyên, dù @exr:intx-sqrt2-sqrt3 đã tìm ra một phần tử nguyên sinh ra trường.
 :::

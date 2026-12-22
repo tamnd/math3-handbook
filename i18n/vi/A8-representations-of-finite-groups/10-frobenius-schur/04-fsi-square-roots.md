@@ -67,7 +67,7 @@ Một biểu diễn trên $\mathbb{Q}$ là một biểu diễn bởi các ma tr�
 @exr:fsi-young-real chứng minh kiểu thực mà không cần Chương 9. Một hoán vị với $\sigma^2 = 1$ hoặc giữ cố định $n$, hoặc đổi chỗ $n$ với một trong $n - 1$ điểm còn lại. Vậy các số đếm $a_n$ thỏa mãn $a_n = a_{n-1} + (n - 1)a_{n-2}$, và chúng bằng $1, 2, 4, 10, 26, 76, 232, 764$ với $n = 1, \dots, 8$. @fig:fsi-involutions so sánh hai vế tới $n = 10$, và các phép kiểm thử kiểm tra chúng với $n \le 8$.
 
 ::: figure fig:fsi-involutions {fig=a8-fsi-involutions width=0.9}
-Các hoán vị của $n$ điểm có bình phương $1$ (cột) và $\sum_\lambda f^\lambda$ (chấm), trên thang logarit với $n = 1, \dots, 10$. Cả hai đều là $1, 2, 4, 10, 26, 76, 232, 764, 2620, 9496$.
+Các hoán vị của $n$ điểm có bình phương $1$ (cột) và $\sum_\lambda f^\lambda$ (chấm), trên thang lôgarit với $n = 1, \dots, 10$. Cả hai đều là $1, 2, 4, 10, 26, 76, 232, 764, 2620, 9496$.
 :::
 
 ::: check chk:fsi-square-roots

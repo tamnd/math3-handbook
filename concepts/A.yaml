@@ -2689,7 +2689,7 @@
 - id: cyclic-subspace
   term:
     en: cyclic subspace
-    vi: không gian con xyclic
+    vi: không gian con cyclic
   forms:
     en: [cyclic subspaces]
   home: A2/07-rational-form/02-rcf-cyclic
@@ -3309,7 +3309,7 @@
 - id: module-presentation
   term:
     en: presentation matrix
-    vi: ma trận biểu diễn
+    vi: ma trận trình bày
   forms:
     en: [presentation matrices]
   home: A4/08-modules/08-modh-presentations
@@ -3360,7 +3360,7 @@
 - id: operator-presentation
   term:
     en: presentation of an operator
-    vi: biểu diễn của một toán tử
+    vi: trình bày của một toán tử
   forms:
     en: [presentations of an operator]
   home: A4/10-canonical-forms/02-canf-presentation
@@ -5342,7 +5342,7 @@
     vi: lớp kép
   forms:
     en: [double cosets, double coset decomposition]
-    vi: [các lớp kép, lớp ghép kép]
+    vi: [các lớp kép, lớp kề kép]
   home: A8/06-mackey-theory/01-mck-opening
   prerequisites: [coset, subgroup, orbit]
   mathlib: DoubleCoset.doubleCoset
