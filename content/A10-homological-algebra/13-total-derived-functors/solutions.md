@@ -32,7 +32,7 @@ $$ \dots \to R^nG(H^0(B)) \to H^n(\mathbf{R}G(B)) \to R^{n-1}G(H^1(B)) \xrightar
 ::: answer chk:tdrf-duality
 1. $(P[1])^\vee \cong P^\vee[-1]$.
 2. Use @eq:tdrf-evaluation. The functor $P^\vee \otimes_R -$ keeps direct sums.
-3. $R$ is an injective $R$-module (@thm:resl-baer), so the dual is $\operatorname{Hom}_R(\mathbb{Z}/2, R) \cong \mathbb{Z}/2$ in degree $0$. The map $\operatorname{ev}$ is an isomorphism of modules. The complex is not perfect. The free resolution with all maps $2$ gives $\operatorname{Tor}_n^R(\mathbb{Z}/2, \mathbb{Z}/2) = \mathbb{Z}/2$ for all $n \geq 0$, and for a perfect complex these groups are $0$ for large $n$.
+3. $R$ is an injective $R$-module (@thm:injf-baer), so the dual is $\operatorname{Hom}_R(\mathbb{Z}/2, R) \cong \mathbb{Z}/2$ in degree $0$. The map $\operatorname{ev}$ is an isomorphism of modules. The complex is not perfect. The free resolution with all maps $2$ gives $\operatorname{Tor}_n^R(\mathbb{Z}/2, \mathbb{Z}/2) = \mathbb{Z}/2$ for all $n \geq 0$, and for a perfect complex these groups are $0$ for large $n$.
 :::
 
 ::: answer chk:tdrf-sheaves
@@ -146,7 +146,7 @@ Let $\mathcal{F}(R)$ be the class of the objects $X$ in the hint. For $P = R$ th
 
 We claim that $\operatorname{gl.dim} R$ is finite exactly when for all $X$ and $Y$ in $\mathcal{F}(R)$ the space $\operatorname{Hom}_{\mathsf{D}(R)}(X, Y[n])$ is $0$ for all large $n$. The second condition does not change under the equivalence, so the claim gives the result.
 
-If $\operatorname{gl.dim} R = d$ is finite, let $X$ and $Y$ be in $\mathcal{F}(R)$. By truncation they are built by finitely many cones from shifted modules. For modules $\operatorname{Hom}(M, N[n]) = \operatorname{Ext}^n_R(M, N) = 0$ for $n > d$. So the condition holds. For the converse let $X = Y$ be the direct sum of the simple modules. Then $\operatorname{Ext}^n_R(X, X) = 0$ for $n > d$, for some $d$. The minimal projective resolution of a simple module then ends at degree $d$ (@thm:exto-dimension-shifting). Each finite dimensional module has a finite filtration with simple layers, so its projective dimension is at most $d$. The global dimension is the supremum for the cyclic modules, so it is at most $d$.
+If $\operatorname{gl.dim} R = d$ is finite, let $X$ and $Y$ be in $\mathcal{F}(R)$. By truncation they are built by finitely many cones from shifted modules. For modules $\operatorname{Hom}(M, N[n]) = \operatorname{Ext}^n_R(M, N) = 0$ for $n > d$. So the condition holds. For the converse let $X = Y$ be the direct sum of the simple modules. Then $\operatorname{Ext}^n_R(X, X) = 0$ for $n > d$, for some $d$. Each finite dimensional module $N$ has a finite filtration with simple layers. So $\operatorname{Ext}^{d+1}_R(M, N) = 0$ for all finite dimensional $M$ and $N$. Let $P_\bullet \to M$ be a resolution by finitely generated projective modules, and let $0 \to N \to P_d \to K \to 0$ be its part in degree $d$, where $K$ is the image in $P_{d-1}$ (in $M$ if $d = 0$). Then $\operatorname{Ext}^1_R(K, N) \cong \operatorname{Ext}^{d+1}_R(M, N) = 0$. So the sequence splits, $K$ is projective, and $\operatorname{pd} M \leq d$. The global dimension is the supremum for the cyclic modules, so it is at most $d$.
 :::
 
 ::: solution exr:tdrf-broue
