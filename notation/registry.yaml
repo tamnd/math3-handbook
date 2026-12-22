@@ -9531,6 +9531,7 @@ symbols:
     meaning: the maximal ideal (x_1 - a_1, ..., x_n - a_n) of the polynomials that vanish at a point a of k^n
     concept: hilbert-nullstellensatz
     volume: A7
+  # A7 Commutative Algebra, Chapter 9
   - latex: '\operatorname{HS}_{.}(.)'
     meaning: the Hilbert series of a graded module M, the sum of the H_M(n) t^n
     concept: hilbert-series
