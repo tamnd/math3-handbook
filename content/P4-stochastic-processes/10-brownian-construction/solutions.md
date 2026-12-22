@@ -141,8 +141,7 @@ since the first odd $k > m$ is at most $m + 2$ and $\frac{2}{k^2} \ge \int_k^{k+
 $$ \varphi(r') - \varphi(r) = \ln \frac{1 + y + \ln(r/r')}{1 + y} \le \ln\big(1 + \ln(r/r')\big) \le \ln(r/r') . $$
 3. Let $\omega_d$ be the area of the unit sphere. The density of $U$ is at most $1$. With $v = \ln(\sqrt d / R)$, part 1 gives
 $$ \mathbb{E}\big[\lvert X_t - X_s \rvert^d ; \lvert s - U \rvert \ge 2h\big] \le (2h)^d \int_0^{\sqrt d} \frac{\omega_d R^{d-1} \, dR}{R^d (1 + \ln(\sqrt d / R))^d} = (2h)^d \omega_d \int_0^\infty \frac{dv}{(1 + v)^d} = \frac{\omega_d (2h)^d}{d - 1} . $$
-This is finite since $d \ge 2$. By part 2 the other part is at most the sum over the two radii of $\omega_d \int_0^r \ln(r/R)^d R^{d-1} \, dR = \omega_d r^d \int_0^1 \ln(1/u)^d u^{d-1} \, du$, and $r \le 3h$. So the bound holds with $\alpha = d$ and $\beta = 0$.
-Let $Y$ be a modification of $X$. Almost surely $Y_q = X_q$ for all $q$ with rational coordinates, and $U$ is not one of them. As $q \to U$ along these points, $Y_q = \varphi(\lvert q - U \rvert) \to \infty$. So $Y$ is unbounded on the compact cube, and its path is not continuous.
+This is finite since $d \ge 2$. By part 2 the other part is at most the sum over the two radii of $\omega_d \int_0^r \ln(r/R)^d R^{d-1} \, dR = \omega_d r^d \int_0^1 \ln(1/u)^d u^{d-1} \, du$, and $r \le 3h$. So the bound holds with $\alpha = d$ and $\beta = 0$. Let $Y$ be a modification of $X$. Almost surely $Y_q = X_q$ for all $q$ with rational coordinates, and $U$ is not one of them. As $q \to U$ along these points, $Y_q = \varphi(\lvert q - U \rvert) \to \infty$. So $Y$ is unbounded on the compact cube, and its path is not continuous.
 :::
 
 ::: solution exr:bmc-chentsov1956

@@ -17,8 +17,8 @@ TOP = 4.4
 assert max(float(q.max()) for q in Q) < TOP
 
 ALT = ("Two panels. In the first one five broken lines start at different heights and come together near the dashed "
-       "height 1 as n grows to 16. In the second one a staircase with 16 steps lies near the dashed line from 0 to 1, "
-       "and a fine curve lies closer to it.")
+       "height 1 as n grows to 16. In the second one a staircase with 16 steps ends at the height 0.49, under the "
+       "dashed line from 0 to 1, and a fine curve follows this line closely.")
 
 
 @figure("p4-bmc-quadratic", size=(FULL, 1.95), panels=2, share=False, aspect="auto", alt=ALT)

@@ -8,7 +8,7 @@ A computer draws a Brownian path at finitely many times and joins the points. @f
 One simulated Brownian path on three grids, from numpy seed $2$. The path is drawn at the times $k 2^{-n}$ for (a) $n = 4$, (b) $n = 8$ and (c) $n = 16$. The values at the coarse times are the same in the three panels.
 :::
 
-A picture on a grid is no proof. The laws of the values at finitely many times do not decide whether the paths are continuous, and Chapter 1 left us there: its process has the right laws and paths of which we know nothing.
+A picture on a grid is no proof. The laws of the values at finitely many times do not decide whether the paths are continuous. Chapter 1 left us there: its process has the right laws, and of its paths we know nothing.
 
 This chapter closes the gap. The main tool is a theorem of Kolmogorov and Chentsov: if the increments of a process are small enough on average, the process can be changed on null sets so that its paths are continuous. With Chapter 1 it gives Brownian motion, and it says how rough the paths can be. A random series of sines gives Brownian motion once more. The same method works in several dimensions, for random surfaces and for other Gaussian processes.
 

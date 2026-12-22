@@ -12,7 +12,7 @@ from _bmc import max_steps, walk
 M = max_steps(walk(2, 20))
 J = np.arange(21)
 K = {g: np.maximum.accumulate(2.0 ** (g * J) * M) for g in (0.4, 0.5, 0.6)}
-assert np.ptp(K[0.4][2:]) == 0 and abs(K[0.4][20] - 2.38) < 5e-3 and K[0.4][1] < K[0.4][2]
+assert np.ptp(K[0.4][3:]) == 0 and abs(K[0.4][20] - 2.38) < 5e-3 and K[0.4][2] < K[0.4][3]
 assert abs(K[0.5][4] - 2.93) < 5e-3 and abs(K[0.5][20] - 5.59) < 5e-3
 assert abs(K[0.6][4] - 3.61) < 5e-3 and abs(K[0.6][20] - 22.38) < 5e-3
 

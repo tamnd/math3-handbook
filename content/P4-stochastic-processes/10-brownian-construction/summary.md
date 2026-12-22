@@ -15,7 +15,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $B$ | a Brownian motion | @sec:bmc-opening |
-| $\tilde X$ | a modification of the process $X$ | @sec:bmc-chentsov |
+| $\tilde{X}$ | a modification of the process $X$ | @sec:bmc-chentsov |
 | $\alpha, \beta$ | the exponents in the moment condition | @sec:bmc-chentsov |
 | $\gamma$ | a Hölder order | @sec:bmc-chentsov |
 | $D_n$ | the dyadic grid of the mesh $2^{-n}$ | @sec:bmc-chentsov |

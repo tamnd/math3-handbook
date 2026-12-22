@@ -24,7 +24,7 @@ ALT = ("Three panels with the same random path over the times from 0 to 1. The f
 @figure("p4-bmc-opening", size=(FULL, 1.75), panels=3, share=False, aspect="auto", alt=ALT)
 def opening(*panels):
     for c, n in zip(panels, (4, 8, 16)):
-        c.axes(0, 1, -1.5, 1.5, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.05, zero="")
+        c.axes(0, 1, -1.5, 1.5, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.13, zero="")
         b = PATH[::2 ** (16 - n)]
         c.curve(thin(np.linspace(0, 1, len(b)), b), color="series1", width=0.9 if n == 4 else 0.5)
         if n == 4:

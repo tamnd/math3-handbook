@@ -26,7 +26,7 @@ This program makes no error at the grid times, but it says nothing about the tim
 
 Two facts stand against a quick answer. First, the path has uncountably many times, and a grid sees finitely many of them. Section 1.6 showed that an event of the product σ-algebra on $\mathbb{R}^{[0, \infty)}$ is decided by the values at countably many times (@thm:kext-countable-coordinates). So the set of the continuous paths is not an event there, and the process of Chapter 1 does not even let us ask for its probability (@prop:kext-continuous-not-measurable).
 
-Second, the finite-dimensional laws do not decide the question. If $U$ is uniform on $[0, 1]$ and independent of a Brownian motion $B$, then $B_t + \mathbf{1}_{\{t = U\}}$ has the same finite-dimensional laws as $B$, and its paths have a jump. So the best that we can hope for is this: some process with these laws, on the same probability space and equal to the given one at each fixed time with probability $1$, has continuous paths.
+Second, the finite-dimensional laws do not decide the question. If $U$ is uniform on $[0, 1]$ and independent of a Brownian motion $B$, then $B_t + \mathbf{1}_{\{t = U\}}$ has the same finite-dimensional laws as $B$, and its paths have a jump. So we can hope for no more than this: some process on the same probability space has continuous paths and is equal to the given one at each fixed time with probability $1$.
 
 P3 gave one answer with Lévy's midpoints (P3, @thm:brown-levy-construction). That construction uses the special form of the Gaussian laws. In this chapter we look for a condition on the increments that works for any process. @fig:bmc-map shows the way.
 

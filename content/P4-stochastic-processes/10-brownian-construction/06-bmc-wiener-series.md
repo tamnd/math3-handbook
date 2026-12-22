@@ -65,7 +65,7 @@ The sums at the times $j/m$ are the imaginary parts of one discrete Fourier tran
 ```go file=examples/P4/brownian/brownian.go region=wiener
 // WienerPath returns the partial sum
 //
-//    xi[0] t + sqrt(2) sum_{k=1}^{n} xi[k] sin(k pi t)/(k pi)
+//	xi[0] t + sqrt(2) sum_{k=1}^{n} xi[k] sin(k pi t)/(k pi)
 //
 // at the times t = j/m, where n = len(xi)-1 and m is a power of 2. At these
 // times the sines of k and k + 2m agree, so one Fourier transform of length 2m

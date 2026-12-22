@@ -4,7 +4,7 @@ title: The Kolmogorov-Chentsov theorem
 
 Suppose that we know a process at the dyadic times. If its path there is uniformly continuous, it extends to a continuous path on all times. So the question is whether the steps on the dyadic grids shrink fast enough, for all grids at once. A bound on the moments of the increments decides it.
 
-Recall from N3 that a function $f$ on a set $A \subseteq \mathbb{R}$ is [[holder-continuous|Hölder continuous]] of order $\gamma > 0$ if there is an $L$ with $\lvert f(t) - f(s) \rvert \le L \lvert t - s \rvert^\gamma$ for all $s, t \in A$. On a bounded set a larger $\gamma$ is a stronger demand. N3 takes $\gamma \le 1$. We allow $\gamma > 1$ too, but then only the constant functions on an interval have the property.
+Recall from N3 that a function $f$ on a set $A \subseteq \mathbb{R}$ is Hölder continuous of order $\gamma > 0$ if there is an $L$ with $\lvert f(t) - f(s) \rvert \le L \lvert t - s \rvert^\gamma$ for all $s, t \in A$. On a bounded set a larger $\gamma$ is a stronger demand. N3 takes $\gamma \le 1$. We allow $\gamma > 1$ too, but then only the constant functions on an interval have the property.
 
 ::: theorem thm:bmc-kolmogorov-chentsov (Kolmogorov-Chentsov theorem)
 Let $(X_t)_{t \ge 0}$ be a real process. Suppose that there are $\alpha, \beta > 0$, and for each $T > 0$ a constant $C_T$, such that

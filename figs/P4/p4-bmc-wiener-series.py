@@ -23,7 +23,7 @@ ALT = ("Three panels over the times from 0 to 1. A smooth wave with 4 sines, a c
 @figure("p4-bmc-wiener-series", size=(FULL, 1.75), panels=3, share=False, aspect="auto", alt=ALT)
 def series(*panels):
     for c, n in zip(panels, (4, 16, 256)):
-        c.axes(0, 1, -0.5, 2.5, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[1, 2], over=0.05, zero="")
+        c.axes(0, 1, -0.5, 2.5, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[1, 2], over=0.13, zero="")
         if n < 256:
             c.path(thin(T, SUMS[256], 250), color="muted", width=0.4)
         c.curve([(float(t), round(float(y), 4)) for t, y in zip(T[::4 if n < 256 else 1], SUMS[n][::4 if n < 256 else 1])],

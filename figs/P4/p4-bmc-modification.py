@@ -25,7 +25,7 @@ ALT = ("Two panels with the same ragged path over the times from 0 to 1. In the 
 @figure("p4-bmc-modification", size=(FULL, 1.8), panels=2, share=False, aspect="auto", alt=ALT)
 def modification(a, b):
     for c, name in ((a, "B_t"), (b, "B'_t")):
-        c.axes(0, 1, -0.5, 2.2, xlabel="t", ylabel=name, xticks=[0.5, 1], yticks=[1, 2], over=0.05, zero="")
+        c.axes(0, 1, -0.5, 2.2, xlabel="t", ylabel=name, xticks=[0.5, 1], yticks=[1, 2], over=0.08, zero="")
         c.curve(thin(np.linspace(0, 1, N + 1), B), color="series1", width=0.6)
     b.path([(U, 0), (U, AT + 1)], color="muted", width=0.5, dash="dashed")
     b.point((U, AT), color="series1", hollow=True, r=1.7)

@@ -16,7 +16,7 @@ assert np.all(X[0] == 0) and np.all(X[:, 0] == 0)
 CAM = Camera(-135, 32, (0.5, 0.5, 0))
 SCALE = 0.45
 
-ALT = ("A rough grey-blue surface over a square, drawn as a mesh of small patches. It is flat at height 0 along the two "
+ALT = ("A rough shaded surface over a square, drawn as a mesh of small patches. It is flat at height 0 along the two "
        "edges x = 0 and y = 0, and it has ridges and valleys that grow away from them.")
 
 

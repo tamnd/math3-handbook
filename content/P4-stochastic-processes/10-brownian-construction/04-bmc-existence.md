@@ -34,7 +34,7 @@ $$ K_n(\gamma) = \max_{j \le n} 2^{j \gamma} M_j $$ {#eq:bmc-dyadic-quotient}
 controls the Hölder quotient of the path on $D_n$, up to a factor that depends on $\gamma$ only. And $K_n(\gamma)$ is itself a maximum of Hölder quotients. @fig:bmc-holder shows it for one path.
 
 ::: figure fig:bmc-holder {fig=p4-bmc-holder width=1.0}
-The dyadic Hölder quotient $K_n(\gamma)$ of one simulated path with $2^{20}$ steps, from numpy seed $2$, for the orders $\gamma = 0.4$, $0.5$ and $0.6$. For $\gamma = 0.4$ it keeps the value $2.38$ from $n = 2$ on. From $n = 4$ to $n = 20$ it grows from $2.93$ to $5.59$ for $\gamma = 0.5$, and from $3.61$ to $22.38$ for $\gamma = 0.6$.
+The dyadic Hölder quotient $K_n(\gamma)$ of one simulated path with $2^{20}$ steps, from numpy seed $2$, for the orders $\gamma = 0.4$, $0.5$ and $0.6$. For $\gamma = 0.4$ it keeps the value $2.38$ from $n = 3$ on. From $n = 4$ to $n = 20$ it grows from $2.93$ to $5.59$ for $\gamma = 0.5$, and from $3.61$ to $22.38$ for $\gamma = 0.6$.
 :::
 
 ## Two constructions

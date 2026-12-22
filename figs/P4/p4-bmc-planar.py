@@ -27,5 +27,5 @@ def planar(*panels):
         c.path([(round(float(x), 4), round(float(y), 4)) for x, y in P], color="series1", width=0.35)
         c.point((0, 0), color="ink", r=1.9)
         c.point(tuple(float(v) for v in P[-1]), color="series2", r=1.9)
-        c.label((0, 0), "0", pos="below left", size="footnotesize", halo=True)
+        c.label((0, 0), "0", pos="above right", size="footnotesize")
         c.label(tuple(float(v) for v in P[-1]), "B_1" if P is B else "Q B_1", size="footnotesize", color="series2", halo=True)

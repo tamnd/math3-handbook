@@ -18,7 +18,7 @@ PAIRS = [((np.linspace(0, 1, 9), lev[3]), (T, lev[12])),
          ((T[::16], wiener(xi[:9], T[::16])), (T, wiener(xi, T)))]
 assert np.allclose(lev[12][::512], lev[3])
 for _, (t, y) in PAIRS:
-    assert -1 < float(y.min()) and float(y.max()) < 2
+    assert -0.9 < float(y.min()) and float(y.max()) < 2
 
 ALT = ("Three panels over the times from 0 to 1, each with a ragged grey path and a simple curve through its large "
        "shape. In the first two the simple curve is a broken line with nine dots on the grey path. In the third one "
@@ -28,7 +28,7 @@ ALT = ("Three panels over the times from 0 to 1, each with a ragged grey path an
 @figure("p4-bmc-three-constructions", size=(FULL, 1.75), panels=3, share=False, aspect="auto", alt=ALT)
 def three(*panels):
     for i, (c, ((t0, y0), (t1, y1)), words) in enumerate(zip(panels, PAIRS, ("midpoints", "dyadic times", "sines"))):
-        c.axes(0, 1, -1, 2, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[1, 2], over=0.05, zero="")
+        c.axes(0, 1, -0.9, 2.2, xlabel="t", ylabel="", xticks=[0.5, 1] if i < 2 else [1], yticks=[1, 2], over=0.13, zero="")
         c.path(thin(t1, y1, 300), color="muted", width=0.4)
         c.curve([(float(t), round(float(y), 4)) for t, y in zip(t0, y0)], color="series1", width=1.1)
         if i < 2:
