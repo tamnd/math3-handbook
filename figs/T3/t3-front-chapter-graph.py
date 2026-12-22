@@ -12,7 +12,7 @@ from mhb.figlib import FULL, figure, tint
 
 TITLES = {1: "Dirichlet series", 2: "Zeta function", 3: "Prime numbers", 4: "Characters", 5: "Progressions",
           6: "Zero-free regions", 7: "Explicit formula", 8: "Siegel-Walfisz", 9: "Exponential sums",
-          10: "Large sieve", 11: "Primes on average", 12: "Riemann hypothesis"}
+          10: "Large sieve", 11: "Many moduli", 12: "The hypothesis"}
 PARTS = {"I": [1, 2, 3], "II": [4, 5], "III": [6, 7, 8], "IV": [9, 10, 11, 12]}
 MILESTONE = {11}   # the chapter that has the milestone
 # The chapters that each chapter uses, from the section plans of docs/plan/64_t3.md, Sections 3 and 4.
