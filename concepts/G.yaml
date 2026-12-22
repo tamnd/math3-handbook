@@ -8453,7 +8453,6 @@
   home: G8/04-curvature/08-rcur-groups
   prerequisites: [riemannian-submersion, sectional-curvature]
   mathlib: none
-
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis

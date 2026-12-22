@@ -2,7 +2,8 @@
 
 Normal coordinates of the unit sphere: exp_p(x) = cos|x| p + (sin|x|/|x|)(x^1 e_1 + x^2 e_2). (a) The grid lines
 x^1, x^2 = -1.2, -0.8, ..., 1.2 on the sphere. (b) The same grid in the plane, with the unit vectors of the metric
-at the nine points with x^1, x^2 in {-1.2, 0, 1.2}, at the scale 0.25.
+at the nine points with x^1, x^2 in {-1.2, 0, 1.2}, at the scale 0.25. The corners of the grid have the distance
+1.7 > pi/2 from p. They lie just behind the edge of the sphere, and only the visible parts of the lines are drawn.
 
 At the distance r the metric is dr^2 + sin(r)^2 dtheta^2. The Euclidean unit vector orthogonal to the radius has the
 length sin(r)/r. So the unit vectors form an ellipse with the half axes 1 (along the radius) and r/sin r. For r =
@@ -14,6 +15,7 @@ import math
 import numpy as np
 
 from g8lcckit import Scene, grid, sphere
+from g8rgeokit import parts
 from mhb.figlib import FULL, figure
 
 
@@ -24,6 +26,10 @@ def unit(v):
 def exp(p, e1, e2, x):
     r = math.hypot(*x)
     return p if r < 1e-12 else math.cos(r) * p + math.sin(r) / r * (x[0] * e1 + x[1] * e2)
+
+
+def in_ball(x):
+    return np.sum(x * x, axis=1) < 1 - 1e-9
 
 
 E3 = np.eye(3)
@@ -44,13 +50,17 @@ def picture(a, b):
     e2 = unit(c.up - (c.up @ p) * p)
     e1 = np.cross(e2, p)
     s.surface(grid(sphere, 0, math.pi, 0, 2 * math.pi, 18, 36), color="light", width=0.05, k=(0.35, 0.95))
-    ts = np.linspace(-1.2, 1.2, 49)
-    for x in LINES:
+    s.draw()
+    a.path([math.cos(t) * c.right + math.sin(t) * c.up for t in np.linspace(0, 2 * math.pi, 181)[:-1]], closed=True,
+           color="muted", width=0.6)  # the edge of the sphere
+    ts = np.linspace(-1.2, 1.2, 97)
+    for x in sorted(LINES, key=lambda x: -abs(x)):
         main = abs(x) < 1e-9
         st = dict(color="accent" if main else "ink", width=1.2 if main else 0.6)
-        s.curve([exp(p, e1, e2, (x, t)) for t in ts], bias=0.3, **st)
-        s.curve([exp(p, e1, e2, (t, x)) for t in ts], bias=0.3, **st)
-    s.draw()
+        for line in ([(x, t) for t in ts], [(t, x) for t in ts]):
+            for seen, piece in parts(c, [exp(p, e1, e2, y) for y in line], in_ball):
+                if seen:
+                    a.path(piece, **st)
     a.point(p, "p", pos="above right", r=1.6)
     b.camera = None
     for x in LINES:

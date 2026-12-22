@@ -25,4 +25,5 @@ title: Summary
 | $\exp_p$ | the exponential map at $p$ | @sec:rgeo-exp |
 | $B_\rho(p)$ | the open ball of the distance $d$ | @sec:rgeo-gauss |
 | $\operatorname{inj}(p)$ | the injectivity radius at $p$ | @sec:rgeo-gauss |
+| $L(c)$ | the length of the curve $c$ | @sec:rgeo-first-variation |
 | $E(c)$ | the energy of the curve $c$ | @sec:rgeo-first-variation |

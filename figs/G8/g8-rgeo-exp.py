@@ -4,7 +4,7 @@ The exponential map of the graph z = 1.2 exp(-(x^2 + y^2)) at the point p with x
 plane with 24 rays of length 3.2 and the circles of radius 0.8, 1.6, 2.4 and 3.2. (b) The images, seen from above. The
 dashed circle x^2 + y^2 = 1 marks the bump.
 
-The program solves the geodesic equation for 96 directions. It checks that the speed stays 1, and that two of the
+The program solves the geodesic equation for 192 directions. It checks that the speed stays 1, and that two of the
 images of rays near the axis cross behind the bump.
 """
 

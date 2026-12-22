@@ -81,7 +81,7 @@ For each $p \in M$ take $W_p$ and $\varepsilon_p$ from @lem:rgeo-uniformly-norma
 :::
 
 ::: pitfall pit:rgeo-injectivity-zero (The infimum can be zero)
-Each $\operatorname{inj}(p)$ is positive, but $\operatorname{inj}(M)$ can be $0$ if $M$ is not compact. In the open unit disc of $\mathbb{R}^2$, $\exp_p$ is defined on $B_\rho(0)$ only for $\rho \le 1 - |p|$. So $\operatorname{inj}(p) = 1 - |p|$. It can also happen when all geodesics run for all times, as on a surface of revolution with circles of length $2\pi e^{-r}$ (@exr:rgeo-cylinder).
+Each $\operatorname{inj}(p)$ is positive, but $\operatorname{inj}(M)$ can be $0$ if $M$ is not compact. In the open unit disc of $\mathbb{R}^2$, $\exp_p$ is defined on $B_\rho(0)$ only for $\rho \le 1 - |p|$. So $\operatorname{inj}(p) = 1 - |p|$. It can also happen when all geodesics run for all times, as for the metric $dr^2 + e^{-2r} d\theta^2$ on $\mathbb{R} \times S^1$ (@exr:rgeo-cylinder).
 :::
 
 ::: check chk:rgeo-gauss

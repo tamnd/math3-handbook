@@ -1,7 +1,7 @@
 """G8, Chapter 3, fig:rgeo-gauss.
 
 Geodesic circles and radial geodesics. (a) The ellipsoid with the half axes 2, 1.5 and 1: the radii 0.3, 0.6, ...,
-1.5 and 24 radial geodesics. (b) The half-plane: around (0, 1) the radii 0.4, 0.8 and 1.2. The circle of radius r is
+1.5 and 16 radial geodesics. (b) The half-plane: around (0, 1) the radii 0.4, 0.8 and 1.2. The circle of radius r is
 the Euclidean circle with the centre (0, cosh r) and the radius sinh r. The radial geodesics are the images of the
 line t -> i e^t under the rotations z -> (cos(a) z + sin(a))/(-sin(a) z + cos(a)).
 
@@ -43,7 +43,7 @@ for r in (0.4, 0.8, 1.2):
         n = z - m
         assert abs(d[0] * n[1] - d[1] * n[0]) / np.linalg.norm(d) / np.linalg.norm(n) < 1e-8
         assert abs(cmath.acosh(1 + ((z[0]) ** 2 + (z[1] - 1) ** 2) / (2 * z[1])).real - r) < 1e-9
-ALT = ("On the left an ellipsoid with a point p, five closed curves around it and 24 curves from p that cross them. On "
+ALT = ("On the left an ellipsoid with a point p, five closed curves around it and 16 curves from p that cross them. On "
        "the right three circles around the point p in the half-plane. Their centres move up as the radius grows. "
        "Circular arcs from p cross them at right angles.")
 
@@ -52,12 +52,13 @@ ALT = ("On the left an ellipsoid with a point p, five closed curves around it an
 def picture(a, b):
     s = Scene(a)
     s.surface(grid(ellipsoid, 0, math.pi, 0, 2 * math.pi, 20, 40), color="light", width=0.05, k=(0.35, 0.95))
-    for k in range(0, M, 10):
+    for k in range(0, M, 15):
         s.curve(F[k][0][::12], bias=0.3, color="muted", width=0.6)
     for i in (60, 120, 180, 240, 300):
         s.curve([F[k % M][0][i] for k in range(0, M + 1, 3)], bias=0.32, color="accent", width=1.1)
     s.draw()
-    a.point(P0, "p", pos="above right", r=1.6)
+    a.point(P0, r=1.6)
+    a.label(F[187][0][90], "p", pos="center")  # between two rays and between the first two circles
     b.camera = None
     ts = np.linspace(0, 2 * math.pi, 97)[:-1]
     for k in range(16):
@@ -67,4 +68,5 @@ def picture(a, b):
                color="accent", width=1.1)
     b.path([(-1.9, 0), (1.9, 0)], color="ink", width=0.8)
     b.label((1.9, 0), "y = 0", pos="above", size="footnotesize")
-    b.point((0, 1), "p", pos="above right", r=1.6)
+    b.point((0, 1), r=1.6)
+    b.label(ray(-math.pi / 32, 0.6), "p", pos="center")
