@@ -54,6 +54,9 @@ So $\Gamma$ is a [[meromorphic-function]] on $\mathbb{C}$.
 By @eq:gz-gamma-shift, $(z + n) \Gamma(z) = \frac{\Gamma(z + n + 1)}{z (z + 1) \cdots (z + n - 1)}$ near $-n$. The right side is holomorphic at $-n$, with the value $\frac{\Gamma(1)}{(-n)(-n + 1) \cdots (-1)} = \frac{(-1)^n}{n!}$. This is not $0$, so the pole is simple, and the residue follows from @prop:res-simple-pole.
 :::
 
+::: lean prop:gz-gamma-residues
+:::
+
 ## Pictures of the gamma function
 
 @fig:gz-gamma-real shows $\Gamma$ on the real line. Between two poles the sign is constant, and it alternates from one interval to the next, as @eq:gz-gamma-shift shows. The turning values become small as $x \to -\infty$.

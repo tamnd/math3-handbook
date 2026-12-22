@@ -11,6 +11,9 @@ For the data of a one-way layout, the total, between-group and within-group sums
 $$ \operatorname{SST} = \sum_{i,j} (Y_{ij} - \overline{Y}_{\cdot\cdot})^2 , \qquad \operatorname{SSB} = \sum_i n_i (\overline{Y}_{i\cdot} - \overline{Y}_{\cdot\cdot})^2 , \qquad \operatorname{SSW} = \sum_{i,j} (Y_{ij} - \overline{Y}_{i\cdot})^2 . $$
 :::
 
+::: lean def:anova-sums-of-squares
+:::
+
 $\operatorname{SSB}$ is the **between-group sum of squares**: it is large when the group means are far apart. $\operatorname{SSW}$ is the **within-group sum of squares**: it measures the scatter inside the groups, and $\frac{\operatorname{SSW}}{N - k}$ pools the $k$ sample variances, with the weights $n_i - 1$.
 
 ::: theorem thm:anova-decomposition (The decomposition of the sums of squares)
@@ -21,6 +24,9 @@ For any numbers $y_{ij}$, $\operatorname{SST} = \operatorname{SSB} + \operatorna
 Write $y_{ij} - \overline{y}_{\cdot\cdot} = (\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot}) + (y_{ij} - \overline{y}_{i\cdot})$ and square:
 $$ \operatorname{SST} = \sum_{i,j}(\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot})^2 + \sum_{i,j}(y_{ij} - \overline{y}_{i\cdot})^2 + 2\sum_i (\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot}) \sum_j (y_{ij} - \overline{y}_{i\cdot}) . $$
 The first sum is $\operatorname{SSB}$, since its term does not depend on $j$. The second is $\operatorname{SSW}$. In the last term the inner sum is $n_i\overline{y}_{i\cdot} - n_i\overline{y}_{i\cdot} = 0$ for each $i$.
+:::
+
+::: lean thm:anova-decomposition
 :::
 
 @fig:anova-decomposition shows the split for each of Lan's twenty plots. The squares of the lower parts add to $\operatorname{SSB} = 85$, and the squares of the upper parts add to $\operatorname{SSW} = 48$.
@@ -39,6 +45,9 @@ The centred data vector $\mathbf{y} - \overline{y}_{\cdot\cdot}\mathbf{1}$, its 
 
 ::: definition def:anova-mean-square (Mean squares and the F statistic)
 The **mean square** between groups is $\operatorname{MSB} = \frac{\operatorname{SSB}}{k - 1}$, and the mean square within groups is $\operatorname{MSW} = \frac{\operatorname{SSW}}{N - k}$. The $F$ statistic is $F = \frac{\operatorname{MSB}}{\operatorname{MSW}}$.
+:::
+
+::: lean def:anova-mean-square
 :::
 
 Each mean square is a sum of squares divided by its degrees of freedom. There are $k$ group means, tied by one linear relation to the grand mean, so $\operatorname{SSB}$ has $k - 1$ degrees of freedom. Each group of $n_i$ deviations adds to 0, so $\operatorname{SSW}$ has $\sum_i (n_i - 1) = N - k$. The degrees of freedom add up as the sums do: $(k - 1) + (N - k) = N - 1$. The **ANOVA table** lists, for each source of variation, the sum of squares, the degrees of freedom, the mean square and the $F$ statistic.
@@ -130,6 +139,9 @@ For $k = 2$, $F = T^2$, where $T$ is the pooled two-sample $t$ statistic of @pro
 With $k = 2$, $\overline{y}_{\cdot\cdot} = \frac{n_1\overline{y}_{1\cdot} + n_2\overline{y}_{2\cdot}}{n_1 + n_2}$, so $\overline{y}_{1\cdot} - \overline{y}_{\cdot\cdot} = \frac{n_2}{N}(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})$ and $\overline{y}_{2\cdot} - \overline{y}_{\cdot\cdot} = -\frac{n_1}{N}(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})$. Then
 $$ \operatorname{SSB} = \frac{n_1n_2^2 + n_2n_1^2}{N^2}(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})^2 = \frac{(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})^2}{\frac{1}{n_1} + \frac{1}{n_2}} . $$
 $\operatorname{MSB} = \operatorname{SSB}$, and $\operatorname{MSW}$ is the pooled variance $s_p^2$ with $N - 2$ degrees of freedom. So $F = \frac{(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})^2}{s_p^2(1/n_1 + 1/n_2)} = T^2$. If $T \sim t(N - 2)$, then $T^2 \sim F(1, N - 2)$, and $\mathbb{P}(T^2 \ge t^2) = \mathbb{P}(|T| \ge |t|)$.
+:::
+
+::: lean prop:anova-f-two-groups
 :::
 
 ::: check chk:anova-sums-of-squares

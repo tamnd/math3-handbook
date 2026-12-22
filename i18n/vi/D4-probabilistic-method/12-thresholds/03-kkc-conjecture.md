@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết và dạng phân số của nó"
 source: content/D4-probabilistic-method/12-thresholds/03-kkc-conjecture.md
-source_hash: "a39f7b35"
+source_hash: "bd5f411b"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \sum_{T \subseteq S} g(T) \ge 1 \quad \text{với mỗi } S \in \mathcal{H} .
 Chi phí của nó tại $p$ là $\sum_{T \subseteq X} g(T) \, p^{|T|}$. Họ tăng là *$p$-nhỏ yếu* khi nó có một phủ yếu với chi phí tại $p$ nhiều nhất là $1/2$. **Ngưỡng kỳ vọng phân số** $q_f(\mathcal{F})$ là cận trên đúng của các $p \in [0, 1]$ mà tại đó $\mathcal{F}$ là $p$-nhỏ yếu.
 :::
 
+::: lean def:kkc-fractional
+:::
+
 Chi phí của một phủ yếu cố định không giảm theo $p$. Vậy nếu $\mathcal{F}$ là $p$-nhỏ yếu thì nó là $p'$-nhỏ yếu với mỗi $p' \le p$. Hàm chỉ thị của một phủ $\mathcal{G}$, tức là hàm bằng $1$ trên $\mathcal{G}$ và bằng $0$ ở chỗ khác, là một phủ yếu có cùng chi phí. Vậy mỗi họ tăng $p$-nhỏ đều là $p$-nhỏ yếu.
 
 ::: proposition prop:kkc-fractional (Ngưỡng phân số nằm ở giữa) {lean="none: `q_f ≤ p_c` needs a duality argument; the proof is long"}
@@ -52,6 +55,9 @@ Một cận trên cho $q_f$, và do đó cho $q$, đến từ một phần tử 
 Cho $\mathcal{H}$ là một họ khác rỗng các tập con của $X$, và cho $\tau > 0$. Một độ đo xác suất $\nu$ trên $\mathcal{H}$ là một **độ đo trải** với tham số $\tau$, hay $\tau$-trải, khi
 $$ \nu \big( \{ S \in \mathcal{H} : T \subseteq S \} \big) \le \tau^{|T|} \quad \text{với mỗi } T \subseteq X . $$
 Họ $\mathcal{H}$ là $\tau$-trải khi độ đo đều trên $\mathcal{H}$ là $\tau$-trải.
+:::
+
+::: lean def:kkc-spread
 :::
 
 Với $T = \emptyset$, điều kiện trở thành $1 \le 1$. Với một điểm $x$, nó nói rằng một phần tử ngẫu nhiên chứa $x$ với xác suất nhiều nhất là $\tau$. Với $T$ lớn hơn, cận giảm theo $|T|$, như với một tập có các điểm được chọn độc lập với xác suất $\tau$.

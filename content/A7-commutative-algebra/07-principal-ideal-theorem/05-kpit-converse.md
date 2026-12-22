@@ -20,6 +20,9 @@ At the end $I_n \subseteq \mathfrak{p}$, so $\mathfrak{p}$ contains a prime $\ma
 2. By @cor:kpit-local-finite, $d = \operatorname{ht}(\mathfrak{m})$ is finite. Apply part 1 to $\mathfrak{m}$. Every prime lies in $\mathfrak{m}$, so $\mathfrak{m}$ is the only prime that contains $(x_1, \dots, x_d)$, and that ideal has radical $\mathfrak{m}$.
 :::
 
+::: lean thm:kpit-converse
+:::
+
 The proof chooses each $x_i$ by prime avoidance, as @fig:kpit-converse shows. Part 1 does not say that $\mathfrak{p}$ is the radical of $(x_1, \dots, x_n)$. Other primes may be minimal over it too, as for the twisted cubic in @sec:kpit-examples. The elements of part 2 are a system of parameters, a notion that Chapter 9 studies.
 
 ::: figure fig:kpit-converse {fig=a7-kpit-converse width=0.9}

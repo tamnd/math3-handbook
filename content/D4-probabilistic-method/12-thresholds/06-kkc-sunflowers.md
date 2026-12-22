@@ -8,6 +8,9 @@ The idea of the proof of @sec:kkc-park-pham first appeared in a different proble
 Let $r \ge 1$. A family of $r$ distinct sets $S_1, \dots, S_r$ is a **sunflower** with $r$ petals when all the pairwise intersections $S_i \cap S_j$ with $i \ne j$ are the same set $K$. The set $K$ is the *kernel*, and the sets $S_i \setminus K$ are the *petals*.
 :::
 
+::: lean def:kkc-sunflower
+:::
+
 The petals of a sunflower are pairwise disjoint, since a point in two petals would lie in an intersection, and so in $K$. Conversely, distinct sets that all contain $K$ and whose parts outside $K$ are pairwise disjoint form a sunflower. Pairwise disjoint sets form a sunflower with the empty kernel. One set is a sunflower with one petal, and any two distinct sets form a sunflower with two petals. @fig:kkc-sunflower shows an example.
 
 ::: figure fig:kkc-sunflower {fig=d4-kkc-sunflower width=0.5}
@@ -26,6 +29,9 @@ For $r = 1$ any one member is a sunflower. Let $r \ge 2$, and use induction on $
 Let $w \ge 1$, and let $\mathcal{A}$ be a family of more than $w! \, (r - 1)^w$ distinct sets of size $w$. Choose a largest subfamily $D_1, \dots, D_k$ of pairwise disjoint members. If $k \ge r$, then $D_1, \dots, D_r$ is a sunflower with the empty kernel. Otherwise $k \le r - 1$, and the union $U = D_1 \cup \dots \cup D_k$ has at most $w (r - 1)$ points. Each member of $\mathcal{A}$ meets $U$, since otherwise it could join the disjoint subfamily. So some point $x \in U$ lies in more than
 $$ \frac{w! \, (r - 1)^w}{w (r - 1)} = (w - 1)! \, (r - 1)^{w-1} $$
 members of $\mathcal{A}$. Remove $x$ from these members. The results are distinct sets of size $w - 1$, more than $(w - 1)! (r - 1)^{w-1}$ of them. By induction, $r$ of them form a sunflower with a kernel $K$. Adding $x$ back gives $r$ distinct members of $\mathcal{A}$ whose pairwise intersections are all $K \cup \{x\}$.
+:::
+
+::: lean thm:kkc-erdos-rado
 :::
 
 The bound cannot drop below $(r - 1)^w$. Take $w$ disjoint blocks of $r - 1$ points each, and the $(r - 1)^w$ sets with one point in each block. Suppose that $r$ of them form a sunflower. They are distinct, so in some block $B$ they do not all pick the same point. If two of them picked the same point of $B$, that point would lie in the kernel, and then all of them would pick it. So the $r$ sets pick $r$ distinct points of $B$, which has only $r - 1$ points. So the family has no sunflower with $r$ petals. Erdős and Rado conjectured that $C_r^w$ sets suffice, for a constant $C_r$ that depends only on $r$ [@erdosrado1960]. This is the *sunflower conjecture*. A preprint of OpenAI, dated November 24, 2026, claims a proof, with a formal proof in Lean for the statement given here [@openai2026b]. It is not refereed at the time of writing, and this chapter does not use it. The preprint leaves open whether $C_r$ can be of order $r$.

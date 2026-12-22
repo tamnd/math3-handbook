@@ -12,6 +12,9 @@ $$ A[It] = \Big\{ \sum_{n} a_n t^n : a_n \in I^n \Big\} = A \oplus It \oplus I^2
 of the polynomial ring $A[t]$.
 :::
 
+::: lean def:acmp-rees-algebra
+:::
+
 It is closed under products, since $I^m I^n \subseteq I^{m+n}$. The variable $t$ records the power of $I$ (@fig:acmp-rees). The element $6t$ of $\mathbb{Z}[(2)t]$ lies in degree $1$, and $6 = 6t^0$ is another element, in degree $0$. The element $t$ is not in $\mathbb{Z}[(2)t]$, since $1 \notin (2)$.
 
 ::: figure fig:acmp-rees {fig=a7-acmp-rees width=0.7}
@@ -24,6 +27,9 @@ If $A$ is a Noetherian ring and $I$ is an ideal of $A$, then $A[It]$ is a Noethe
 
 ::: proof
 Let $I = (a_1, \dots, a_s)$. Each element of $I^n$ is a sum of terms $a\, a_{i_1} \cdots a_{i_n}$ with $a \in A$. So $A[It]$ is generated as an $A$-algebra by $a_1t, \dots, a_st$, and the map $A[x_1, \dots, x_s] \to A[It]$ with $x_i \mapsto a_it$ is onto. By A4, @cor:noeth-polynomials, the ring $A[x_1, \dots, x_s]$ and its quotients are Noetherian.
+:::
+
+::: lean prop:acmp-rees-noetherian
 :::
 
 For an $I$-filtration $(M_n)$ of $M$, let $M^* = \bigoplus_{n \ge 0} M_nt^n$ be the group of the finite sums $\sum m_nt^n$ with $m_n \in M_n$. It is a module over $A[It]$ by $(at^i)(mt^n) = (am)\,t^{i+n}$, since $I^iM_n \subseteq M_{i+n}$.
@@ -40,6 +46,9 @@ $$ M_{n+1} = \sum_{j=0}^{c} I^{n+1-j}M_j = I \sum_{j=0}^{c} I^{n-j}M_j \subseteq
 So $M_{n+1} = IM_n$.
 :::
 
+::: lean lem:acmp-stable-finite
+:::
+
 ## The lemma
 
 ::: theorem thm:acmp-artin-rees (Artin-Rees lemma)
@@ -51,6 +60,9 @@ $$ I^nN \subseteq N \cap I^nM \subseteq I^{n-c}N \qquad \text{for all } n \ge c 
 
 ::: proof
 The filtration $(I^nM)$ is stable, so $M^* = \bigoplus I^nM\,t^n$ is a finitely generated $A[It]$-module by @lem:acmp-stable-finite. Put $N^* = \bigoplus (N \cap I^nM)\,t^n$. It is closed under $A[It]$, since $I^i(N \cap I^nM) \subseteq N \cap I^{i+n}M$. So it is a submodule of $M^*$. By @prop:acmp-rees-noetherian the ring $A[It]$ is Noetherian, so $N^*$ is finitely generated (A4, @prop:noeth-fg-module). By @lem:acmp-stable-finite, now for the finitely generated module $N$, the filtration $(N \cap I^nM)$ is stable. This is @eq:acmp-artin-rees, and @eq:acmp-sandwich follows since $N \cap I^cM \subseteq N$.
+:::
+
+::: lean thm:acmp-artin-rees
 :::
 
 This statement is the **Artin-Rees lemma**. By @eq:acmp-sandwich the topology that $N$ inherits from $M$ is the $I$-adic topology of $N$. We call the least $c$ in @eq:acmp-artin-rees the shift.

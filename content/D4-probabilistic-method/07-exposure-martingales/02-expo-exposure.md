@@ -117,6 +117,9 @@ Let $f$ be a real function on the graphs with the vertex set $[n]$.
 2. $f$ is a **vertex Lipschitz function** if $|f(H) - f(H')| \le 1$ for all graphs $H$ and $H'$ that agree on every pair that does not contain a vertex $v$, for some $v \in [n]$.
 :::
 
+::: lean def:expo-lipschitz
+:::
+
 A vertex Lipschitz function is edge Lipschitz, since a pair contains a vertex. The number of edges is edge Lipschitz but not vertex Lipschitz for $n \ge 3$. The chromatic number is vertex Lipschitz: if $H$ and $H'$ agree off the vertex $v$, color $H' - v$ as $H - v$ and give $v$ a new color, so $\chi(H') \le \chi(H - v) + 1 \le \chi(H) + 1$. The same argument applies to the clique number and the independence number. These are [[lipschitz-map|Lipschitz maps]] with the constant 1 (N3, @def:mcont-lipschitz) for the distance that counts the pairs or the vertices in which two graphs differ.
 
 ## The bounded differences inequality

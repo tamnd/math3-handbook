@@ -10,6 +10,9 @@ title: Lower bounds
 Let $n \ge 1$. A **Hadamard matrix** of order $n$ is an $n \times n$ matrix $H$ with entries in $\{-1, 1\}$ such that $H^{\mathsf T} H = n I$.
 :::
 
+::: lean def:dsc-hadamard
+:::
+
 The condition says that two different columns of $H$ agree in exactly half of their entries. The matrix $Q = H/\sqrt{n}$ has $Q^{\mathsf T} Q = I$, so it is an [[orthogonal-matrix|orthogonal matrix]] (@def:orthogonal-matrix). By @prop:orthogonal-matrix, also $H H^{\mathsf T} = n I$, and
 $$ \lVert H x \rVert^2 = n \lVert x \rVert^2 \quad \text{for every } x \in \mathbb{R}^n . $$ {#eq:dsc-hadamard-norm}
 In the words of A1, the [[symmetric-matrix|symmetric matrix]] $H^{\mathsf T} H = n I$ has the single [[eigenvalue|eigenvalue]] $n$, and its [[rayleigh-quotient|Rayleigh quotient]] (@def:rayleigh-quotient) is $n$ at every $x \ne 0$. If we multiply a row of $H$ by $-1$, the products $H^{\mathsf T} H$ do not change. So from each Hadamard matrix we get one whose first column is all ones.
