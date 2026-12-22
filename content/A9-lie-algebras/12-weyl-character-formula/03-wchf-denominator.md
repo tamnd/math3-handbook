@@ -28,7 +28,7 @@ For $A_2$ we get $\rho = \alpha_1 + \alpha_2$. For $B_2$ the positive roots are 
 :::
 
 ::: figure fig:wchf-rho {fig=a9-wchf-rho width=0.98}
-The positive roots of $A_2$, $B_2$ and $G_2$ as thin arrows, and the Weyl vector $\rho$ as a thick arrow. The shaded part is the fundamental chamber. In each case $\rho$ is the sum of the two fundamental weights, which are the dashed arrows on the walls of the chamber.
+The positive roots of $A_2$, $B_2$ and $G_2$ as thin arrows, and the Weyl vector $\rho$ as a thick arrow. The shaded part is the fundamental chamber. In each case $\rho$ is the sum of the two fundamental weights, which are the ends of the dashed lines on the walls of the chamber. For $A_2$ the arrow of $\rho$ covers the third root $\alpha_1 + \alpha_2$.
 :::
 
 ## Alternating sums

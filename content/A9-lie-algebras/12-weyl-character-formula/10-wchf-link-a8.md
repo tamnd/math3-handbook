@@ -19,7 +19,7 @@ By @prop:wchf-tensor-sl3, $\chi_{L(1, 1)}(t) = \lvert t_1 + t_2 + t_3\rvert^2 - 
 :::
 
 ::: figure fig:wchf-torus {fig=a9-wchf-torus width=0.8}
-The character of $L(1, 1)$ on the diagonal matrices $\operatorname{diag}(e^{iu}, e^{iv}, e^{-i(u + v)})$ of $SU(3)$, for $u$ and $v$ from $-\pi$ to $\pi$. Large dots mean large values. The three marked points with the value $8$ are the multiples of the identity. At the six points with the value $-1$ the eigenvalues are the three cube roots of $1$.
+The character of $L(1, 1)$ on the diagonal matrices $\operatorname{diag}(e^{iu}, e^{iv}, e^{-i(u + v)})$ of $SU(3)$, for $u$ and $v$ from $-\pi$ to $\pi$. Large dots mean large values. The three marked points with the value $8$ are the multiples of the identity. At the six points with the value $-1$ the eigenvalues are the three cube roots of $1$. The value $0$ is marked at $\operatorname{diag}(1, -1, -1)$.
 :::
 
 ## Orthogonality {#sec:wchf-link-a8-orthogonality link=A8}
