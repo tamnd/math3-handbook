@@ -3764,6 +3764,8 @@ T3 fixed these words from its plan, before its chapters. The words of T1, T2 and
 | Weyl differencing; Vaughan's identity | phép lấy hiệu Weyl; đồng nhất thức Vaughan |
 | large sieve inequality; large sieve for characters | bất đẳng thức sàng lớn; sàng lớn cho đặc trưng |
 | well-spaced points; Dirichlet polynomial | các điểm tách nhau (the definition says the distance $\delta$); đa thức Dirichlet |
+| Landau's lemma; Mertens' theorems | bổ đề Landau; các định lý Mertens (định lý Mertens về tích Cauchy, used in D2, is another theorem) |
+| Stirling's formula in the plane; Phragmén-Lindelöf theorem for a strip | công thức Stirling trong mặt phẳng phức; định lý Phragmén-Lindelöf cho một dải, as nguyên lý Phragmén-Lindelöf cho một hình quạt in N8 |
 | level of distribution; modulus, moduli | mức phân bố; môđun |
 
 ### 5.24 Homological algebra (A10)
