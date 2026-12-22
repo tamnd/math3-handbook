@@ -873,6 +873,8 @@ symbols:
         meaning: the part of the newborn that reaches a given age, a function S(a)
       - scope: C8/11-perturbation-kam
         meaning: the solution of the homological equation
+      - scope: G6/10-fuchsian-groups
+        meaning: the map z -> -1/z of the upper half-plane
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1941,6 +1943,8 @@ symbols:
         meaning: the vector space of the smooth sections of a vector bundle E
       - scope: D4/05-local-lemma
         meaning: the set of the neighbors of the event A_i in a dependency graph of events, as Gamma(i)
+      - scope: G6/10-fuchsian-groups
+        meaning: the congruence groups Gamma(N) of level N, the matrices of determinant 1 congruent to 1 mod N, up to sign
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -2427,6 +2431,8 @@ symbols:
         meaning: the total variation distance of two laws, Delta(X, Y)
       - scope: N8/11-uncertainty
         meaning: the spread of a function f in L^2(R), the standard deviation of the density |f|^2/||f||^2, as \Delta(f)
+      - scope: G6/10-fuchsian-groups
+        meaning: the triangle group Delta(p, q, r) with the angles pi/p, pi/q, pi/r
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -4847,6 +4853,8 @@ symbols:
         meaning: the breaking time of a C^1 solution of u_t + a(u) u_x = 0
       - scope: P4/08-branching-processes
         meaning: the final size of an epidemic
+      - scope: G6/10-fuchsian-groups
+        meaning: the map z -> z + 1 of the upper half-plane
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -10450,6 +10458,9 @@ symbols:
   - latex: 'X(\mathbb{F}_q)'
     meaning: the set of the points of a variety X with coordinates in the finite field F_q
     volume: G7
+    local:
+      - scope: G6/10-fuchsian-groups
+        meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
   - latex: '\varphi^*'
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
@@ -10573,6 +10584,27 @@ symbols:
     meaning: the smallest eigenvalue of the five-point matrix with the step h
     concept: dirichlet-eigenvalue
     volume: N9
+  # G6 Riemann Surfaces, Chapter 10
+  - latex: '\Gamma_p'
+    meaning: the stabilizer of the point p in the Fuchsian group
+    concept: elliptic-point-fuchsian
+    volume: G6
+  - latex: 'D_p'
+    meaning: the Dirichlet domain with the centre p
+    concept: dirichlet-domain
+    volume: G6
+  - latex: 'X_0(N)'
+    meaning: the modular curve of the group Gamma_0(N)
+    concept: modular-curve
+    volume: G6
+  - latex: '\mathcal{M}_g'
+    meaning: the moduli space of compact Riemann surfaces of genus g
+    concept: moduli-space-surfaces
+    volume: G6
+  - latex: '\mathcal{T}_g'
+    meaning: the Teichmüller space of genus g
+    concept: teichmuller-space
+    volume: G6
   # N9 Partial Differential Equations, Chapter 8
   - latex: 'E^{k+1/2}'
     meaning: the discrete energy of the rows k and k + 1 of the leapfrog scheme

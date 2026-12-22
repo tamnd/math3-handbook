@@ -115,7 +115,7 @@ There is a short proof of the Nullstellensatz over an uncountable field such as 
 :::
 
 ::: exercise exr:nlst-compute {level=2 compute=true}
-Let $f = x^2 + y^2 - 1$ and $g = x - 1$ in $\mathbb{Q}[x, y]$. Use @alg:nlst-certificate to show that $y^2$ lies in $(f, g)$, and print the coefficients. Search for $y = uf + vg$ with $N = 0, 1, \dots, 4$. Then prove that $y \notin (f, g)$ for every $N$, and find $V(f, g)$ and $\operatorname{rad}(f, g)$.
+Let $f = x^2 + y^2 - 1$ and $g = x - 1$ in $\mathbb{Q}[x, y]$. Use @alg:nlst-certificate to show that $y^2$ lies in $(f, g)$, and print the coefficients. Search for $y = uf + vg$ with $N = 0, 1, \dots, 4$. Then prove that $y \notin (f, g)$, so that no certificate exists for any $N$, and find $V(f, g)$ and $\operatorname{rad}(f, g)$.
 :::
 
 ::: exercise exr:nlst-lean {level=2 lean=true}

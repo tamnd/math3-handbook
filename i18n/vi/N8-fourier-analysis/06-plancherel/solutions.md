@@ -82,7 +82,7 @@ Khai triển $\cos(x - y) = \cos x \cos y + \sin x \sin y$. Số hạng có $\fr
 :::
 
 ::: solution exr:plch-hilbert-interval
-Cho $c = \frac{a + b}{2}$ và $r = \frac{b - a}{2}$, nên $\mathbf{1}_{[a, b]}(x) = \mathbf{1}_{[-1, 1]}(\frac{x - c}{r})$. Hàm nhân $-i \operatorname{sgn}(\xi)$ không đổi dưới $\xi \mapsto r \xi$ với $r > 0$, nên $H$ giao hoán với phép co giãn này và với các phép tịnh tiến. Theo @eq:plch-hilbert-box,
+Cho $c = \frac{a + b}{2}$ và $r = \frac{b - a}{2}$, nên $\mathbf{1}_{[a, b]}(x) = \mathbf{1}_{[-1, 1]}(\frac{x - c}{r})$. Nhân tử $-i \operatorname{sgn}(\xi)$ không đổi dưới $\xi \mapsto r \xi$ với $r > 0$, nên $H$ giao hoán với phép co giãn này và với các phép tịnh tiến. Theo @eq:plch-hilbert-box,
 $$ H \mathbf{1}_{[a, b]}(x) = \frac{1}{\pi} \ln \Big| \frac{(x - c)/r + 1}{(x - c)/r - 1} \Big| = \frac{1}{\pi} \ln \Big| \frac{x - a}{x - b} \Big| . $$
 Hàm này thực, và @thm:plch-hilbert-unitary cho $\lVert H \mathbf{1}_{[a, b]} \rVert_2^2 = b - a$.
 :::

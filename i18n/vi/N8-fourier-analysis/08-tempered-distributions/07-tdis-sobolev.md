@@ -15,7 +15,7 @@ $$ \lVert T \rVert_{H^s}^2 = \int_{\mathbb{R}^n} (1 + |\xi|^2)^s \, |\hat T(\xi)
 
 Theo @thm:tdis-l2-restriction, $H^0(\mathbb{R}^n) = L^2(\mathbb{R}^n)$ với cùng chuẩn. Trọng số tăng theo $s$, nên $H^t \subset H^s$ với $t > s$ (@fig:tdis-sobolev). Với $s \ge 0$ các phần tử là các hàm trong $L^2$. Với $s < 0$ chúng không nhất thiết là hàm, nhưng biến đổi của chúng thì luôn là hàm. Định nghĩa này là định nghĩa của $H^s(\mathbb{T})$ (@def:ltwo-sobolev), với tích phân trên các tần số $\xi \in \mathbb{R}^n$ thay cho tổng trên $n \in \mathbb{Z}$, và cho phép $s$ âm.
 
-Hàm nhân $(1 + |\xi|^2)^{s/2}$ là hàm tăng ôn hòa. Vậy $J_s T$, biến đổi ngược của $(1 + |\xi|^2)^{s/2} \hat T$, xác định với mỗi $T \in \mathcal{S}'(\mathbb{R}^n)$, và $J_s$ là một song ánh của $\mathcal{S}'(\mathbb{R}^n)$ với nghịch đảo $J_{-s}$. Các toán tử $J_{-s}$ với $s > 0$ là các thế vị Bessel. Theo định nghĩa, $J_s$ ánh xạ $H^s(\mathbb{R}^n)$ lên $L^2(\mathbb{R}^n)$ và giữ nguyên chuẩn. Vậy $H^s(\mathbb{R}^n)$ là một không gian Hilbert.
+Nhân tử $(1 + |\xi|^2)^{s/2}$ là hàm tăng ôn hòa. Vậy $J_s T$, biến đổi ngược của $(1 + |\xi|^2)^{s/2} \hat T$, xác định với mỗi $T \in \mathcal{S}'(\mathbb{R}^n)$, và $J_s$ là một song ánh của $\mathcal{S}'(\mathbb{R}^n)$ với nghịch đảo $J_{-s}$. Các toán tử $J_{-s}$ với $s > 0$ là các thế vị Bessel. Theo định nghĩa, $J_s$ ánh xạ $H^s(\mathbb{R}^n)$ lên $L^2(\mathbb{R}^n)$ và giữ nguyên chuẩn. Vậy $H^s(\mathbb{R}^n)$ là một không gian Hilbert.
 
 ::: figure fig:tdis-sobolev {fig=n8-tdis-sobolev width=0.85}
 Các trọng số $(1 + \xi^2)^s$ trên $[-2, 2]$ với $s = -1, 0, 1, 2$. Tại $\xi = 1$ chúng là $\frac12, 1, 2, 4$.

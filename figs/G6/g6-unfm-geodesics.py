@@ -1,4 +1,4 @@
-"""G6, Chapter 9, fig:unfm-geodesics. Geodesics of the disc and of the upper half plane.
+"""G6, Chapter 9, fig:unfm-geodesics. Geodesics of the disc and of the upper half-plane.
 
 (a) The geodesics through a = 0.45 + 0.2i are the images of the diameters under the automorphism w -> (w + a)/(1 + conj(a) w).
 Five of them are drawn, one is the diameter through a. The dashed one has the ends e^(i t) for t = arg a + 64 and arg a + 140
@@ -56,7 +56,7 @@ assert all((z * cmath.exp(-1j * PHI)).imag > 0.2 for z in DASH)
 
 ALT = ("Two panels. (a) The unit disc. Five solid curves pass through a point a on the right. One is a diameter, the others are "
        "circular arcs that meet the unit circle at right angles. A dashed arc cuts off a part of the disc at the top. (b) The upper "
-       "half plane over the real line, with half circles of several sizes standing on the line and two vertical half lines.")
+       "half-plane over the real line, with half circles of several sizes standing on the line and two vertical half lines.")
 
 
 def xy(z):
