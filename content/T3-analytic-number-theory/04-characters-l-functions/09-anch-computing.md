@@ -7,7 +7,7 @@ title: Computing L-functions
 ::: algorithm alg:anch-character-table (All characters modulo q)
 **Input:** an integer $q \ge 1$.
 
-1. For each odd prime power $P = p^k$ in $q$, find a primitive root $g$ modulo $P$ and store the index of each unit $g^j$. For $P = 4$ use $g = 3$. For $P = 2^k$ with $k \ge 3$ store the two numbers $i$ and $j$ with $n \equiv (-1)^i 5^j$.
+1. For each odd prime power $P = p^k$ in $q$, find a primitive root $g$ modulo $P$ and store the index of each unit $g^j$. For $P = 4$ use $g = 3$, and skip $P = 2$. For $P = 2^k$ with $k \ge 3$ store the two numbers $i$ and $j$ with $n \equiv (-1)^i 5^j$.
 2. Let $m$ be the least common multiple of the numbers $m_1, \dots, m_r$ of values of these indices.
 3. For each vector $(j_1, \dots, j_r)$ with $0 \le j_i < m_i$ and each $n$ prime to $q$, store $h(n) = \sum_i j_i \operatorname{ind}_i(n) \frac{m}{m_i}$ modulo $m$.
 
@@ -105,7 +105,7 @@ For $D = -163$ the first zero is near $0$ (@fig:anch-real-line), and a search ca
 $L(\sigma, \chi_D)$ for $0 \le \sigma \le 2$ and $D = -4$ (solid), $-3$ (dashed), $5$ (dotted) and $-163$ (dash-dotted). The dots are the values at $\sigma = 1$. No curve reaches $0$ for $\sigma > 0$, but the last one stays below $0.25$ from $\frac12$ to $1$.
 :::
 
-By @thm:argp-argument-principle the number of zeros of $\xi(s, \chi)$ in a rectangle is the number of turns of $\xi(s, \chi)$ around $0$ on the boundary. For $\chi_{-4}$ and the rectangle $-\frac12 \le \sigma \le \frac32$, $0 \le t \le 30$ the program counts $10$ turns, and $Z$ has $10$ changes of sign for $0 < t < 30$. So all zeros up to the height $30$ are on the critical line and simple. This is not a proof, because the rounding errors are not bounded. Section 7.7 has a formula for the number of zeros.
+By @thm:argp-argument-principle the number of zeros of $\xi(s, \chi)$ in a rectangle is the number of turns of $\xi(s, \chi)$ around $0$ on the boundary. For $\chi_{-4}$ and the rectangle $-\frac12 \le \sigma \le \frac32$, $0 \le t \le 30$ the program counts $10$ turns, and $Z$ has $10$ changes of sign for $0 < t < 30$. So all zeros up to the height $30$ are on the critical line and simple. This is not a proof, because the rounding errors are not bounded. Section 7.3 has a formula for the number of zeros.
 
 ::: check chk:anch-computing
 1. How many steps does @alg:anch-l-value need for $L(\frac12 + 100i, \chi)$ with $q = 100$, roughly?

@@ -1,0 +1,12 @@
+key: hanlin2011
+type: book
+authors: [Qing Han, Fanghua Lin]
+title: Elliptic Partial Differential Equations
+edition: 2
+publisher: American Mathematical Society
+series: Courant Lecture Notes in Mathematics 1
+year: 2011
+isbn: 978-0-8218-5313-9
+doi: 10.1090/cln/001
+open: false
+note: Lecture notes. Chapter 2 is on maximum principles, with a priori bounds, the principle in thin and small domains, and moving planes. Chapter 3 is on Hölder estimates by integrals.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.27pt" height="151.92pt" viewBox="0 0 255.27 151.92">
 <!-- figure t3-anch-gauss-sum from figs/T3/t3-anch-gauss-sum.py, function gauss_sum; fig:anch-gauss-sum -->
-<metadata id="m3-figure">{"name": "t3-anch-gauss-sum", "source": "figs/T3/t3-anch-gauss-sum.py", "function": "gauss_sum", "labels": ["fig:anch-gauss-sum"], "sha256": "c2ca091c3b7a068c777f7995c30057804c04fb49708046bd111cbca78b0a807d", "alt": "A path of twelve arrows of the same length that begins at the center of a dashed half circle. The arrows are numbered from 1 to 12. The path turns to the left, crosses itself once and ends at a point on the circle."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anch-gauss-sum", "source": "figs/T3/t3-anch-gauss-sum.py", "function": "gauss_sum", "labels": ["fig:anch-gauss-sum"], "sha256": "5579e7f86dca6630b6d8e808dcf891ea5a62dae7c77a18c037eeb260471ae6dc", "alt": "A path of twelve arrows of the same length that begins at the center of a dashed half circle. The arrows are numbered from 1 to 12. The path goes to the left, crosses itself once and ends at a point on the circle. A thin line joins the center to this point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -86,42 +86,42 @@
 <path fill="#1f2328" d="M 128.96 127.39 C 128.96 126.46 128.2 125.7 127.27 125.7 C 126.34 125.7 125.58 126.46 125.58 127.39 C 125.58 128.32 126.34 129.08 127.27 129.08 C 128.2 129.08 128.96 128.32 128.96 127.39 Z M 128.96 127.39 "/>
 <path fill="#1f2328" d="M 9.59 91.18 C 9.59 90.14 8.75 89.29 7.71 89.29 C 6.66 89.29 5.82 90.14 5.82 91.18 C 5.82 92.22 6.66 93.07 7.71 93.07 C 8.75 93.07 9.59 92.22 9.59 91.18 Z M 9.59 91.18 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="137.129" y="114.091"/>
+<use xlink:href="#glyph-0-0" x="144.535" y="128.196"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="137.355" y="110.395"/>
+<use xlink:href="#glyph-0-1" x="152.11" y="101.237"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="121.64" y="75.487"/>
+<use xlink:href="#glyph-0-2" x="122.347" y="75.572"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="145.92" y="72.575"/>
+<use xlink:href="#glyph-0-3" x="145.27" y="72.829"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="139.023" y="110.169"/>
+<use xlink:href="#glyph-0-4" x="122.488" y="104.799"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="125.23" y="136.429"/>
+<use xlink:href="#glyph-0-5" x="122.488" y="144.682"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="100.78" y="136.432"/>
+<use xlink:href="#glyph-0-6" x="101.458" y="136.262"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="87.014" y="110.169"/>
+<use xlink:href="#glyph-0-7" x="98.942" y="99.598"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="83.368" y="110.841"/>
+<use xlink:href="#glyph-0-8" x="84.583" y="105.725"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="57.499" y="107.88"/>
-<use xlink:href="#glyph-0-9" x="60.732" y="107.88"/>
+<use xlink:href="#glyph-0-0" x="59.223" y="116.416"/>
+<use xlink:href="#glyph-0-9" x="62.457" y="116.416"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="54.135" y="106.403"/>
-<use xlink:href="#glyph-0-0" x="57.369" y="106.403"/>
+<use xlink:href="#glyph-0-0" x="45.09" y="93.287"/>
+<use xlink:href="#glyph-0-0" x="48.324" y="93.287"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="15.948" y="108.727"/>
-<use xlink:href="#glyph-0-1" x="19.181" y="108.727"/>
+<use xlink:href="#glyph-0-0" x="16.259" y="108.105"/>
+<use xlink:href="#glyph-0-1" x="19.492" y="108.105"/>
 </g>
 </svg>

@@ -72,7 +72,7 @@ $$ \int_2^x \frac{dt}{\log^k t} = \frac{x}{\log^k x} - \frac{2}{\log^k 2} + k \i
 We start with $k = 1$ and use the formula $K$ times. The result is the sum of the statement, a constant that depends on $K$, and the integral $K! \int_2^x \frac{dt}{\log^{K + 1} t}$. We cut this integral at $\sqrt x$. Up to $\sqrt x$ it is at most $\frac{\sqrt x}{\log^{K + 1} 2}$, and from there on at most $\frac{x}{\log^{K + 1} \sqrt x} = \frac{2^{K + 1} x}{\log^{K + 1} x}$. All of this is $O_K\big( \frac{x}{\log^{K + 1} x} \big)$.
 :::
 
-@fig:anpt-li shows that three terms are much better than one. Are 25 terms better than three? For $x = 10^6$ the partial sums are as follows.
+@fig:anpt-li shows that three terms are much better than one. Are 25 terms better than 12? For $x = 10^6$ the partial sums are as follows.
 
 | $K$ | 1 | 2 | 3 | 6 | 12 | 25 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -86,6 +86,6 @@ The sum of the first $K$ terms of the expansion, divided by $\operatorname{li}(x
 
 ::: check chk:anpt-equivalents
 1. Which prime powers does $\psi(100)$ count that $\theta(100)$ does not? How many are there?
-2. Show with $\pi(x) \ge \frac{cx}{\log x}$, and without the prime number theorem, that $\log p_n \sim \log n$.
+2. Show with $\pi(x) \ge \frac{cx}{\log x}$ for a constant $c > 0$, and without the prime number theorem, that $\log p_n \sim \log n$.
 3. Find a constant $a$ such that $\frac{x}{\log x - a} = \frac{x}{\log x} + \frac{x}{\log^2 x} + O\big( \frac{x}{\log^3 x} \big)$ for large $x$.
 :::

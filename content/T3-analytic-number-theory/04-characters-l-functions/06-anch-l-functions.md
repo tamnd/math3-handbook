@@ -37,7 +37,7 @@ For part 3 compare the Euler products. If $p \nmid q$, then $\chi(p) = \chi^*(p)
 ::: example ex:anch-l-one (Two values at 1)
 By @thm:ands-convergence, $L(1, \chi)$ is the limit of $L(s, \chi)$ as $s$ decreases to $1$. For $\chi_{-4}$ it is Leibniz's series $1 - \frac13 + \frac15 - \frac17 + \cdots = \frac\pi4 = 0.785398\ldots$ For $\chi_5$ use @eq:anch-chi-expansion with $g(\chi_5) = \sqrt5$. For $0 < \theta < 1$ the series $\sum_{n \ge 1} \frac{e(n\theta)}{n}$ is $-\log(1 - e(\theta))$, with the real part $-\log(2 \sin \pi\theta)$. So
 $$ L(1, \chi_5) = - \frac{1}{\sqrt5} \sum_{a = 1}^4 \chi_5(a) \log\Big( 2 \sin \frac{\pi a}{5} \Big) = \frac{2}{\sqrt5} \log \frac{\sin(2\pi/5)}{\sin(\pi/5)} = \frac{2}{\sqrt5} \log \frac{1 + \sqrt5}{2} = 0.430409\ldots $$
-The last step is $\frac{\sin 2x}{\sin x} = 2 \cos x$ and $2 \cos \frac\pi5 = \frac{1 + \sqrt5}{2}$. @exr:anch-l-one-odd has a formula for all odd characters.
+The last step is $\frac{\sin 2x}{\sin x} = 2 \cos x$ and $2 \cos \frac\pi5 = \frac{1 + \sqrt5}{2}$.
 :::
 
 ## Continuation by the Hurwitz zeta function

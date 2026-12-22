@@ -79,7 +79,7 @@ Lines of the heat flux near a disc whose conductivity differs from the conductiv
 :::
 
 ::: pitfall pit:ewk-nondivergence (Do not carry out the divergence)
-For smooth $A$ we can write $\operatorname{div}(A \nabla u) = \sum a_{ij} \, \partial_{ij} u + \sum (\partial_i a_{ij}) \, \partial_j u$. For a jumping $A$ the right side has no meaning: the first term is a jump times a point mass. The equations $-\operatorname{div}(A \nabla u) = f$ and $-\sum a_{ij} \, \partial_{ij} u = f$ are different problems. The first has the theory of this chapter. Chapters 5 to 8 treat the second, mostly for better coefficients, and Chapter 10 treats it for coefficients that are only measurable.
+For smooth $A$ we can write $\operatorname{div}(A \nabla u) = \sum a_{ij} \, \partial_{ij} u + \sum (\partial_i a_{ij}) \, \partial_j u$. For a jumping $A$ the right side has no meaning: the first term is a jump times a point mass for $n = 1$, and a jump times a measure on the interface for $n \ge 2$. The equations $-\operatorname{div}(A \nabla u) = f$ and $-\sum a_{ij} \, \partial_{ij} u = f$ are different problems. The first has the theory of this chapter. Chapters 5 to 8 treat the second, mostly for better coefficients, and Chapter 10 treats it for coefficients that are only measurable.
 :::
 
 ::: check chk:ewk-definition

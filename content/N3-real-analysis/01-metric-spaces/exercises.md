@@ -108,7 +108,7 @@ Let $1 < p < \infty$, and let $q$ be given by $\tfrac1p + \tfrac1q = 1$. For a r
 Let $\Omega$ be the set of the sequences $x = (x_1, x_2, \dots)$ with each $x_k$ equal to 0 or 1. For $x \ne y$ put $d(x, y) = 2^{-m}$, where $m$ is the least $k$ with $x_k \ne y_k$, and put $d(x, x) = 0$.
 
 1. Prove that $d$ is an ultrametric on $\Omega$, with $d(x, y) \le \tfrac12$.
-2. Show that the closed ball $\overline{B}(x, 2^{-m})$ is the set of the sequences that agree with $x$ in the first $m$ terms. Show that it is the union of two disjoint closed balls of radius $2^{-m-1}$, and draw the balls as a binary tree, as in @fig:ms-p-adic-tree.
+2. Let $m \ge 1$. Show that the closed ball $\overline{B}(x, 2^{-m})$ is the set of the sequences that agree with $x$ in the first $m - 1$ terms. Show that it is the union of two disjoint closed balls of radius $2^{-m-1}$, and draw the balls as a binary tree, as in @fig:ms-p-adic-tree.
 3. Let $f(x) = \sum_k 2x_k / 3^k$. Show that $3^{-m} \le |f(x) - f(y)| \le 3^{1-m}$ when $d(x, y) = 2^{-m}$. Deduce that $f$ is injective.
 4. Show that the subspace metric of $\ell^\infty$ on $\Omega$ is the discrete metric.
 :::

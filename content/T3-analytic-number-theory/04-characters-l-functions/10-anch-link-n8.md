@@ -19,6 +19,6 @@ The waves $n \mapsto e(\frac{an}{q})$ are the characters of the additive group $
 $$ \hat\chi(a) = \frac1q \sum_{n \bmod q} \chi(n) \, e\Big( \frac{-an}{q} \Big) = \frac{\chi(-1) \, g(\chi)}{q} \, \overline{\chi(a)} , $$
 by @eq:anch-gauss-shift. The inversion formula @thm:fagr-inversion is @eq:anch-chi-expansion. Plancherel's identity (@thm:fagr-plancherel) says $\frac{\varphi(q)}{q} = \varphi(q) \frac{|g(\chi)|^2}{q^2}$, and this is $|g(\chi)| = \sqrt q$.
 
-In the indices of @eq:anch-index-form the sums $\sum_a c_a \chi(a)$ for all $\chi$ are Fourier transforms on a product of cyclic groups, so the fast Fourier transform (@thm:fagr-fft) can find all of them together.
+In the indices of @eq:anch-index-form the sums $\sum_a c_a \chi(a)$ for all $\chi$ are Fourier transforms on a product of cyclic groups, so the idea of the fast Fourier transform (@thm:fagr-fft) finds all of them together.
 
 N8 proves Dirichlet's theorem up to one point: that $L(1, \chi) \neq 0$ for $\chi \neq \chi_0$. Chapter 5 of this book gives the proof.

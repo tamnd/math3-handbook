@@ -16,7 +16,7 @@ TITLES = {1: "Dirichlet series", 2: "Zeta function", 3: "Prime numbers", 4: "Cha
 PARTS = {"I": [1, 2, 3], "II": [4, 5], "III": [6, 7, 8], "IV": [9, 10, 11, 12]}
 MILESTONE = {11}   # the chapter that has the milestone
 # The chapters that each chapter uses, from the section plans of docs/plan/64_t3.md, Sections 3 and 4.
-USES = {2: [1], 3: [1, 2], 4: [1, 2], 5: [1, 3, 4], 6: [2, 4, 5], 7: [1, 2, 3, 4, 6], 8: [4, 5, 6, 7],
+USES = {2: [1], 3: [1], 4: [1, 2], 5: [1, 3, 4], 6: [2, 4, 5], 7: [1, 2, 3, 4, 6], 8: [4, 5, 6, 7],
         9: [1, 2, 4, 6, 8], 10: [1, 2, 4], 11: [1, 4, 8, 9, 10], 12: [1, 2, 3, 4, 6, 7, 9, 10]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
@@ -32,7 +32,7 @@ def reach(edges):
 USED = {(u, c) for c, us in USES.items() for u in us}
 FULL_REACH = reach(USED)
 ARROWS = sorted((a, b) for a, b in USED if not any((a, m) in FULL_REACH and (m, b) in FULL_REACH for m in TITLES))
-assert ARROWS == [(1, 2), (2, 3), (2, 4), (3, 5), (4, 5), (4, 10), (5, 6), (6, 7), (7, 8), (8, 9), (9, 11), (9, 12),
+assert ARROWS == [(1, 2), (1, 3), (2, 4), (3, 5), (4, 5), (4, 10), (5, 6), (6, 7), (7, 8), (8, 9), (9, 11), (9, 12),
                   (10, 11), (10, 12)]
 assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 assert {a for a, b in FULL_REACH if b == 11} == set(range(1, 11))   # as the caption says
@@ -46,14 +46,19 @@ SEC_USES = {
     (1, 10): [(1, 6), (1, 7)],
     (2, 1): [(1, 5)], (2, 3): [(2, 1), (2, 2), (1, 2)], (2, 4): [(2, 1), (2, 3)], (2, 5): [(2, 1), (2, 3), (2, 4)], (2, 6): [(2, 3), (2, 4)],
     (2, 7): [(2, 3)], (2, 8): [(2, 1), (2, 3), (2, 4), (2, 6)], (2, 9): [(2, 1), (2, 3), (2, 4), (2, 8)], (2, 10): [(2, 2)],
-    (3, 1): [(1, 2)], (3, 2): [(3, 1), (1, 2)], (3, 3): [(3, 2), (1, 4), (2, 1)], (3, 4): [(3, 2), (3, 3), (1, 3)],
-    (3, 6): [(3, 4), (1, 2), (1, 4), (1, 7)], (3, 7): [(3, 2), (1, 4), (1, 8)], (3, 8): [(3, 4), (1, 8)], (3, 9): [(3, 2), (3, 4)],
+    (3, 2): [(3, 1), (1, 2)], (3, 3): [(3, 2), (1, 3), (1, 4)], (3, 4): [(3, 2), (3, 3), (1, 3)], (3, 5): [(3, 4), (1, 3)],
+    (3, 6): [(3, 3), (3, 4), (1, 2), (1, 3), (1, 4), (1, 7)], (3, 7): [(3, 2), (1, 2), (1, 7), (1, 8)], (3, 8): [(3, 2), (3, 4), (1, 8)], (3, 9): [(3, 2), (3, 4)],
     (3, 10): [(3, 5)],
-    (4, 5): [(4, 3), (4, 4)], (4, 6): [(4, 2), (4, 3), (1, 3), (1, 5), (2, 3)], (4, 7): [(4, 5), (4, 6), (2, 2)],
-    (4, 8): [(4, 7), (2, 4), (2, 5), (2, 6)], (4, 9): [(4, 2), (4, 6), (4, 7)], (4, 10): [(4, 2)],
-    (5, 2): [(5, 1), (4, 2), (4, 6), (1, 5)], (5, 4): [(5, 2), (4, 4), (4, 5), (4, 6), (1, 2), (1, 6)],
-    (5, 5): [(5, 3), (5, 4), (4, 2), (1, 8)], (5, 6): [(5, 3), (5, 4), (4, 6), (3, 3), (3, 4)], (5, 7): [(5, 6), (3, 2)],
-    (5, 8): [(5, 5), (5, 6), (4, 4)], (5, 9): [(5, 5), (5, 7), (4, 9)], (5, 10): [(5, 4), (4, 4)],
+    (4, 1): [(1, 5)], (4, 4): [(4, 2), (4, 3)], (4, 5): [(4, 2), (4, 3), (4, 4), (2, 2)],
+    (4, 6): [(4, 2), (4, 3), (4, 5), (1, 2), (1, 3), (1, 5), (2, 3)], (4, 7): [(4, 4), (4, 5), (4, 6), (2, 2), (2, 4)],
+    (4, 8): [(4, 6), (4, 7), (2, 4), (2, 5), (2, 6)], (4, 9): [(4, 2), (4, 3), (4, 6), (4, 7), (4, 8), (2, 9)],
+    (4, 10): [(4, 2), (4, 5)],
+    (5, 1): [(4, 1), (4, 2)], (5, 2): [(5, 1), (4, 2), (4, 6), (1, 5)], (5, 3): [(5, 2), (4, 2), (4, 6)],
+    (5, 4): [(5, 2), (5, 3), (4, 4), (4, 5), (4, 6), (1, 2), (1, 4), (1, 6)],
+    (5, 5): [(5, 3), (5, 4), (4, 2), (4, 6), (1, 2), (1, 3), (1, 8), (3, 2)],
+    (5, 6): [(5, 2), (5, 3), (5, 4), (4, 2), (4, 6), (3, 2), (3, 3), (3, 4)], (5, 7): [(5, 2), (5, 6), (3, 2)],
+    (5, 8): [(5, 5), (5, 6), (4, 4)], (5, 9): [(5, 2), (5, 5), (5, 7), (4, 9), (1, 3), (1, 9), (3, 9)],
+    (5, 10): [(5, 4), (4, 4)],
     (6, 1): [(2, 1)], (6, 3): [(6, 2), (2, 5)], (6, 5): [(6, 3), (6, 4), (4, 2), (4, 6), (5, 4)], (6, 6): [(6, 5), (4, 4)],
     (6, 7): [(6, 5), (4, 6), (5, 4)], (6, 8): [(6, 2), (6, 3)], (6, 9): [(6, 3), (4, 4), (4, 9), (2, 3)],
     (7, 1): [(2, 6), (3, 2)], (7, 2): [(1, 3)], (7, 3): [(2, 4), (2, 5), (2, 6), (4, 8)], (7, 4): [(7, 3), (2, 6)],
@@ -99,14 +104,14 @@ def sections(*parts):
 
 
 # The reading paths of the front matter contain every section that their sections use.
-TO_8 = sections((1, 1, 6), (2, 1, 6), (2, 8), (3, 1, 2), (4, 1, 8), (5, 1, 2), (5, 4), (6, 1, 7), (7, 2, 7), (8, 2, 3),
+TO_8 = sections((1, 1, 6), (2, 1, 6), (2, 8), (3, 1, 2), (4, 1, 8), (5, 1, 4), (6, 1, 7), (7, 2, 7), (8, 2, 3),
                 (8, 5, 6))
 MAIN = TO_8 | sections((9, 1, 2), (9, 6), (10, 1, 3), (10, 5), (10, 8), (11, 1, 4))
 PATHS = {
     "milestone": MAIN,
     "T9": MAIN | sections((1, 7, 8), (10, 4), (10, 6, 7), (11, 5, 8)),
     "T7": sections((1, 1, 6), (2, 1, 5), (4, 1, 7), (7, 2), (9, 1, 2), (9, 8)),
-    "T18": sections((1, 1, 7), (2, 1, 8), (3, 1, 2), (4, 1, 8), (5, 1, 2), (5, 4), (6, 1, 8), (7, 2, 8), (9, 1, 2),
+    "T18": sections((1, 1, 7), (2, 1, 8), (3, 1, 2), (4, 1, 8), (5, 1, 4), (6, 1, 8), (7, 2, 8), (9, 1, 2),
                     (9, 4, 5), (10, 1, 3), (10, 6), (12, 1), (12, 3, 6)),
     "T19": TO_8 | sections((9, 1, 3), (9, 6, 7)),
     "one semester": sections(1, 2, 3, (4, 1, 8), (5, 1, 6), (6, 1, 4), (7, 1, 6)),
@@ -139,7 +144,9 @@ for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
 g = 0.08
 GAP_Y = (FRAME["I"][1] + FRAME["II"][3]) / 2   # the height between the frames of Parts I and II
 GAP_X = (FRAME["I"][2] + FRAME["III"][0]) / 2  # the line between the frame of Part III and the others
-ROUTE = {(2, 4): [(XS[1], BOX[2][1] - g), (XS[1], GAP_Y), (XS[0], GAP_Y), (XS[0], BOX[4][3] + g)],
+TOP = BOX[2][3] + 0.45   # the height of the line from Chapter 1 over Chapter 2 to Chapter 3
+ROUTE = {(1, 3): [(XS[0], BOX[1][3] + g), (XS[0], TOP), (XS[2], TOP), (XS[2], BOX[3][3] + g)],
+         (2, 4): [(XS[1], BOX[2][1] - g), (XS[1], GAP_Y), (XS[0], GAP_Y), (XS[0], BOX[4][3] + g)],
          (5, 6): [(BOX[5][2] + g, YS[2]), (GAP_X, YS[2]), (GAP_X, YS[3]), (BOX[6][0] - g, YS[3])],
          (10, 12): [(XS[0], BOX[10][1] - g), (XS[0], YS[0]), (BOX[12][0] - g, YS[0])],
          (9, 12): [(XS[2], BOX[9][1] - g), (XS[2], YS[0]), (BOX[12][2] + g, YS[0])]}
@@ -177,7 +184,7 @@ assert not any(cross(*s, *t) for e in SEGS for f in SEGS if e < f for s in SEGS[
 
 ALT = ("Twelve small boxes, one for each chapter of the book, with its number and a short title, in four labeled frames "
        "for the four parts. The box of Chapter 11, which has the milestone, is shaded. Part I is the top row, with "
-       "Chapters 1, 2 and 3 from left to right and arrows from 1 to 2 and from 2 to 3. Part II is the row below it, with "
+       "Chapters 1, 2 and 3 from left to right, an arrow from 1 to 2, and an arrow from 1 over 2 to 3. Part II is the row below it, with "
        "Chapter 4 on the left, Chapter 5 on the right and an arrow from 4 to 5. An arrow goes from 2 down and left to 4, "
        "and one goes from 3 straight down to 5. Part III is a column on the right, with Chapter 6 at the top, 7 below it "
        "and 8 at the bottom, and arrows down from 6 to 7 and from 7 to 8. An arrow goes from 5 right and up to 6. Part IV "

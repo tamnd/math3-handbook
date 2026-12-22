@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:anpt-opening
 1. About $\frac{1000}{\log 10^8} = 54.3$.
 2. At $x = 10$ the errors are $0.3$ and $1.1$, so $\frac{x}{\log x}$ is better. It is still better at $10^2$, with $3.3$ against $4.1$. From the line $10^3$ on $\operatorname{li}(x)$ is better.
-3. Six values do not decide a limit. Values above 1 that come down can have the limit 1, and from $10^3$ on these values do come down.
+3. Five values do not decide a limit. Values above 1 that come down can have the limit 1, and from $10^3$ on these values do come down.
 :::
 
 ::: answer chk:anpt-equivalents
@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:anpt-selberg
 1. The values are $0$, $\log^2 2$, $\log 2 \log 4 + \log^2 2 = 3 \log^2 2$, $2 \log 2 \log 3$ and $0$. For $n = 6$ the sum over the divisors $1, 2, 3, 6$ is $\log^2 2 + \log^2 3 + 2 \log 2 \log 3 = (\log 2 + \log 3)^2 = \log^2 6$.
 2. For the $n$ with exactly one or exactly two different prime factors.
-3. $h(1) = 4\gamma^2 - 2\gamma = 0.178$ and $\log^2 1 = 0$. $h(2) = 2 \log 2 - 4\gamma + 4\gamma^2 = 0.410$ and $\log^2 2 = 0.480$. In general the functions are not near each other. For a prime $n$ we have $h(n) = 2 \log n - 4\gamma + 4\gamma^2$, which is much smaller than $\log^2 n$. Only the sums agree.
+3. $h(1) = 4\gamma^2 - 2\gamma = 0.178$ and $\log^2 1 = 0$. $h(2) = 2 \log 2 - 4\gamma + 4\gamma^2 = 0.410$ and $\log^2 2 = 0.480$. In general the functions are not near each other. For a prime $n$ we have $h(n) = 2 \log n - 4\gamma + 4\gamma^2$, which is much smaller than $\log^2 n$ when $n$ is large. Only the sums agree.
 :::
 
 ::: answer chk:anpt-uses
@@ -124,7 +124,7 @@ for every $z \ge 1$. Let $z \to \infty$. The upper limit is 0, and $\psi(x) \sim
 ::: solution exr:anpt-k-primes
 For $k = 1$ this is the prime number theorem. Let $k \ge 2$ and $j = k - 1$, and let $l = \log \log x$. All constants depend on $k$.
 
-*Two sums.* Let $\Omega(m)$ be the number of prime factors of $m$ with multiplicity, and $S(x) = \sum \frac1m$ over all $m \le x$ with $\Omega(m) = j$. We show $S(x) = \frac{l^j}{j!} + O(l^{j - 1})$. Let $P(x) = \sum_{p \le x} \frac1p = l + O(1)$ (@thm:ands-mertens). An $m$ with $j$ different primes comes from exactly $j!$ ordered tuples of primes, and any other $m$ from fewer. So $j!\, S(x) \ge P(x^{1/j})^j = (l + O(1))^j$. On the other side, the $m$ with different primes add at most $P(x)^j$ to $j!\, S(x)$. The others have the form $p^2 m'$ with $\Omega(m') = j - 2$, and they add at most $j! \sum_p \frac{1}{p^2} \cdot P(x)^{j - 2} = O(l^{j - 1})$.
+*Two sums.* Let $\Omega(m)$ be the number of prime factors of $m$ with multiplicity, and $S(x) = \sum \frac1m$ over all $m \le x$ with $\Omega(m) = j$. We show $S(x) = \frac{l^j}{j!} + O(l^{j - 1})$. Let $P(x) = \sum_{p \le x} \frac1p = l + O(1)$ (@thm:ands-mertens). An $m$ with $j$ different primes comes from exactly $j!$ ordered tuples of primes, and any other $m$ from fewer. So $j!\, S(x) \ge P(x^{1/j})^j = (l + O(1))^j$. On the other side, the $m$ with different primes add at most $P(x)^j$ to $j!\, S(x)$. The others (there are none for $j = 1$) have the form $p^2 m'$ with $\Omega(m') = j - 2$, and they add at most $j! \sum_p \frac{1}{p^2} \cdot P(x)^{j - 2} = O(l^{j - 1})$.
 
 In the same way, with ordered tuples and $\log m = \log p_1 + \dots + \log p_j$,
 $$ \sum_{m \le x,\ \Omega(m) = j} \frac{\log m}{m} \le j \sum_{p \le x} \frac{\log p}{p} \cdot P(x)^{j - 1} = O(l^{j - 1} \log x) . $$
@@ -149,7 +149,7 @@ We write $r = \lvert w \rvert$. On $C$ we have $\frac{\lvert dw \rvert}{\lvert w
 
 *Outside, the part with $f$.* For $r > 1$ we have $r \le 1 + R \le 2$, so $\lvert K(w) \rvert \le \frac{3(r - 1)}{R}$. For $j \ge 1$ we have $r^j \ge 1 + j(r - 1)$, so $r^{-j}(r - 1) \le \frac1j$. With $j = N$ the bound is $\frac{3B}{RN}$, and this tends to 0.
 
-*Outside, the part with $f_N$.* The bound is $\frac3R \sum_{n < N} \lvert a_n \rvert\, r^{-(N - n)}(r - 1)$. Fix a number $H < N$. The terms with $n \ge H$ add at most $\varepsilon_H \sum_{j \ge 1} r^{-j}(r - 1) = \varepsilon_H$. The terms with $n < H$ add at most $\frac{\varepsilon_0 H}{N - H}$. For $N \to \infty$ the upper limit of this part is at most $\frac{3 \varepsilon_H}{R}$. This holds for every $H$, and $\varepsilon_H \to 0$. So the limit is 0.
+*Outside, the part with $f_N$.* The bound is $\frac3R \sum_{n < N} \lvert a_n \rvert\, r^{-(N - n)}(r - 1)$. Fix a number $H$, and let $N > H$. The terms with $n \ge H$ add at most $\varepsilon_H \sum_{j \ge 1} r^{-j}(r - 1) = \varepsilon_H$. The terms with $n < H$ add at most $\frac{\varepsilon_0 H}{N - H}$. For $N \to \infty$ the upper limit of this part is at most $\frac{3 \varepsilon_H}{R}$. This holds for every $H$, and $\varepsilon_H \to 0$. So the limit is 0.
 
 All parts tend to 0, and $f_N(1) \to f(1)$. The condition $a_n \to 0$ is needed: for $a_n = (-1)^n$ the function $\frac{1}{1 + w}$ is holomorphic at 1, but the series diverges.
 :::

@@ -4,7 +4,7 @@ title: Schauder's fixed point theorem
 
 Compactness also helps with equations that are not linear. N3 stated Brouwer's theorem: each continuous map of the closed unit ball of $\mathbb{R}^n$ into itself has a fixed point (@thm:cmap-brouwer). Schauder proved the same for compact convex sets of Banach spaces in 1930 [@schauder1930]. The proof approximates the map by maps on sets of finite dimension. In this section the scalars are real. A complex normed space is also a real one, so this is no restriction.
 
-::: lemma lem:fred-brouwer-convex (Brouwer's theorem for compact convex sets)
+::: lemma lem:fred-brouwer-convex (Brouwer's theorem for compact convex sets) {lean="none: Mathlib has no fixed point theorem of Brouwer"}
 Let $E$ be a real normed space of finite dimension, and let $C \subseteq E$ be nonempty, compact and convex. Then each continuous map $f \colon C \to C$ has a fixed point.
 :::
 
@@ -20,7 +20,7 @@ So $r$ is continuous, and $f \circ r$ maps $\bar B$ continuously into $C \subset
 Left: a continuous map $f$ of a closed disc into itself, drawn as arrows from points $p$ to $f(p)$, and its fixed point. Right: the approximation in the proof of @thm:fred-schauder-fixed-point. The points $x_i$ form an $\varepsilon$-net of the set, and $P_\varepsilon(x)$ is an average of the $x_i$ within the distance $\varepsilon$ of $x$, so it lies in their convex hull.
 :::
 
-::: theorem thm:fred-schauder-fixed-point (Schauder's fixed point theorem)
+::: theorem thm:fred-schauder-fixed-point (Schauder's fixed point theorem) {lean="none: the proof needs the fixed point theorem of Brouwer, which Mathlib does not have"}
 1. Let $C$ be a nonempty compact convex subset of a normed space $X$. Each continuous map $f \colon C \to C$ has a fixed point.
 2. Let $D$ be a nonempty closed bounded convex subset of a Banach space $X$, and let $f \colon D \to D$ be continuous with $f(D)$ relatively compact. Then $f$ has a fixed point.
 :::
@@ -38,7 +38,7 @@ $P_\varepsilon$ is continuous on $C$, with values in the convex hull $C_\varepsi
 
 N3 proved Peano's theorem with Euler polygons (@thm:asc-peano, and @exr:asc-peano-rn for systems). Schauder's theorem gives a second proof, with no approximate solutions.
 
-::: corollary cor:fred-peano (Peano's theorem for systems)
+::: corollary cor:fred-peano (Peano's theorem for systems) {lean="none: the proof needs the fixed point theorem of Schauder; Mathlib has only the theorem of Picard and Lindelöf, which needs a Lipschitz condition"}
 Let $t_0 \in \mathbb{R}$, $u_0 \in \mathbb{R}^n$ and $a, r, b > 0$. Let $G$ be continuous on $R = [t_0, t_0 + a] \times \{ u : |u - u_0| \le r \}$, with $|G| \le b$ on $R$. Put $h = \min(a, r/b)$. Then the problem $u' = G(t, u)$, $u(t_0) = u_0$ has a solution on $J = [t_0, t_0 + h]$.
 :::
 
@@ -50,7 +50,7 @@ Then $|(\Phi u)(t) - u_0| \le b h \le r$, so $\Phi(D) \subseteq D$. Also $|(\Phi
 
 The theorem gives existence only. The problem $u' = 2 \sqrt{|u|}$, $u(0) = 0$ has the solutions $u = 0$ and $u = t^2$, so the contraction principle, which gives exactly one solution, does not apply to it.
 
-::: corollary cor:fred-nonlinear (A nonlinear integral equation)
+::: corollary cor:fred-nonlinear (A nonlinear integral equation) {lean="none: an application of the fixed point theorem of Schauder, which Mathlib does not have"}
 Let $k$ be continuous on $[0, 1]^2$, and let $g \in C[0, 1]$, with real values. Then the equation
 $$ u(x) = g(x) + \int_0^1 k(x, y) \sin u(y) \, dy $$
 has a solution $u \in C[0, 1]$.

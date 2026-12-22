@@ -1,0 +1,12 @@
+key: kontsevich2003
+type: article
+authors: [Maxim Kontsevich]
+title: Deformation quantization of Poisson manifolds
+journal: Letters in Mathematical Physics
+volume: 66
+number: 3
+year: 2003
+pages: 157-216
+doi: 10.1023/B:MATH.0000027508.00421.bf
+open: false
+note: Proves that each Poisson structure on a manifold comes from a deformation of the algebra of functions.

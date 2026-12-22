@@ -26,7 +26,7 @@ This is Dirichlet's proof for $q = 4$. Its one fact about $L$ is that near $s = 
 
 ## The same for another modulus
 
-Let $q = 5$. We look for functions $\chi$ with $\chi(mn) = \chi(m) \chi(n)$ and the period $5$ that are not $0$ at $1, 2, 3, 4$. Choose $\chi(2) = z$. Then $\chi(4) = z^2$. Since $8 = 5 + 3$, $\chi(3) = z^3$, and $16 = 15 + 1$ gives $\chi(1) = z^4$. But $\chi(1) = \chi(1)^2$, so $\chi(1) = 1$ and $z^4 = 1$. There are four choices, $z = 1, i, -1, -i$:
+Let $q = 5$. We look for functions $\chi$ with $\chi(mn) = \chi(m) \chi(n)$ and the period $5$ that are $0$ at $5$ and not $0$ at $1, 2, 3, 4$. Choose $\chi(2) = z$. Then $\chi(4) = z^2$. Since $8 = 5 + 3$, $\chi(3) = z^3$, and $16 = 15 + 1$ gives $\chi(1) = z^4$. But $\chi(1) = \chi(1)^2$, so $\chi(1) = 1$ and $z^4 = 1$. There are four choices, $z = 1, i, -1, -i$:
 
 | $n$ | $1$ | $2$ | $3$ | $4$ | $5$ |
 |---|---|---|---|---|---|
