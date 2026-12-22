@@ -1,0 +1,5 @@
+title: "Poincaré recurrence"
+budget: 21
+concepts: [return-time-to-set, induced-transformation, kac-return-theorem, rokhlin-tower, syndetic-set, van-der-waerden-number, wandering-set, conservative-map, hopf-decomposition]
+figures: [n16-prc-opening, n16-prc-poincare, n16-prc-kac, n16-prc-golden, n16-prc-geometric, n16-prc-rokhlin, n16-prc-periods, n16-prc-vdw, n16-prc-hopf]
+sources: [poincare1890, zermelo1896, boltzmann1896, waerden1927, hopf1937, kakutani1943, halmos1944, kac1947, rokhlin1948, furstenbergweiss1978, furstenberg1981, petersen1983, graham1990, boshernitzan1993, einsiedler2011, mathlib2026]

@@ -11610,3 +11610,87 @@
   home: N16/01-measure-preserving/09-mps-computing
   prerequisites: [transfer-operator, stochastic-matrix]
   mathlib: none
+- id: return-time-to-set
+  term:
+    en: return time to a set
+    vi: thời gian quay lại một tập hợp
+  forms:
+    en: [return times to a set]
+    vi: [các thời gian quay lại một tập hợp]
+  home: N16/02-recurrence/03-prc-return
+  prerequisites: [sigma-algebra]
+  mathlib: none
+- id: induced-transformation
+  term:
+    en: induced transformation
+    vi: biến đổi cảm sinh
+  forms:
+    en: [induced transformations]
+    vi: [các biến đổi cảm sinh]
+  home: N16/02-recurrence/03-prc-return
+  prerequisites: [return-time-to-set]
+  mathlib: none
+- id: kac-return-theorem
+  term:
+    en: Kac's return time theorem
+    vi: định lý thời gian quay lại của Kac
+  home: N16/02-recurrence/03-prc-return
+  prerequisites: [return-time-to-set]
+  mathlib: none
+- id: rokhlin-tower
+  term:
+    en: Rokhlin tower
+    vi: tháp Rokhlin
+  forms:
+    en: [Rokhlin towers]
+    vi: [các tháp Rokhlin]
+  home: N16/02-recurrence/04-prc-towers
+  prerequisites: [return-time-to-set]
+  mathlib: none
+- id: syndetic-set
+  term:
+    en: syndetic set
+    vi: tập hợp syndetic
+  forms:
+    en: [syndetic sets]
+    vi: [các tập hợp syndetic]
+  home: N16/02-recurrence/05-prc-return-bounds
+  prerequisites: []
+  mathlib: none
+- id: van-der-waerden-number
+  term:
+    en: van der Waerden number
+    vi: số van der Waerden
+  forms:
+    en: [van der Waerden numbers]
+    vi: [các số van der Waerden]
+  home: N16/02-recurrence/06-prc-vdw
+  prerequisites: []
+  mathlib: none
+- id: wandering-set
+  term:
+    en: wandering set
+    vi: tập hợp lang thang
+  forms:
+    en: [wandering sets]
+    vi: [các tập hợp lang thang]
+  home: N16/02-recurrence/07-prc-infinite
+  prerequisites: [sigma-algebra]
+  mathlib: none
+- id: conservative-map
+  term:
+    en: conservative map
+    vi: ánh xạ bảo toàn
+  forms:
+    en: [conservative maps]
+    vi: [các ánh xạ bảo toàn]
+  home: N16/02-recurrence/07-prc-infinite
+  prerequisites: [wandering-set]
+  mathlib: MeasureTheory.Conservative
+- id: hopf-decomposition
+  term:
+    en: Hopf decomposition
+    vi: phân tích Hopf
+  home: N16/02-recurrence/07-prc-infinite
+  prerequisites: [conservative-map]
+  mathlib: none
