@@ -71,4 +71,5 @@ A source is no obstacle. @exr:pne-source shows that the solution of $-\Delta u =
 ::: check chk:pne-laplace
 1. The Neumann problem on two disjoint discs has solutions. How many free constants has the general solution?
 2. For $U = (0, 1)$, which function with $v(0) = 0$ and $v(1) = 1$ has the least $\int_0^1 v'^2 \, dx$? Show that $v = x^2$ satisfies @eq:pne-pythagoras.
+3. Let $u$ be harmonic and of class $C^2$ on $\bar U$, and let $v \in \mathcal{A}$ with $D(v) \le D(u) + \varepsilon$. What can you say about $\nabla v - \nabla u$?
 :::

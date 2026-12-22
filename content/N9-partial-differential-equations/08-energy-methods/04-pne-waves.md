@@ -23,6 +23,8 @@ $$ \sqrt{2 E(t)} \le \sqrt{2 E(0)} + \int_0^t \lVert f(\cdot, s) \rVert \, ds \q
 :::
 
 ::: proof
+The plan: compute $E'$ once with the source, and read off the three parts.
+
 By @eq:pne-by-ut, with $\Delta u = u_{tt} - f$,
 $$ E'(t) = \int_U u_t \, u_{tt} \, dx - \int_U u_t \, \Delta u \, dx + \int_{\partial U} u_t \, \partial_\nu u \, dS = \int_U u_t f \, dx + \int_{\partial U} u_t \, \partial_\nu u \, dS . $$ {#eq:pne-energy-rate}
 
@@ -35,11 +37,12 @@ $$ E'(t) = \int_U u_t \, u_{tt} \, dx - \int_U u_t \, \Delta u \, dx + \int_{\pa
 
 Part 3 is the dependence on the data: small changes of $g$, $\nabla g$, $h$ and $f$ in the mean give small changes of $u$, $\nabla u$ and $u_t$ in the mean. Existence is another matter. A solution of this class needs conditions where the edge of $U$ meets $t = 0$, for example $g = b$ and $h = b_t$ on $\partial U$ (compare @prop:pwv-reflection). For $b = f = 0$ Chapter 7 builds solutions from eigenfunctions.
 
-The formula @eq:pne-energy-rate is a balance. The source does the work $\int u_t f$, and the edge does the work $\int u_t \, \partial_\nu u$. A fixed end pulls but does not move, so it does no work. On all of $\mathbb{R}^n$, @prop:fpde-wave-energy proves with the Fourier transform that the energy is constant, for more general solutions.
+The formula @eq:pne-energy-rate is a balance. The source does the work $\int u_t f$, and the edge does the work $\int u_t \, \partial_\nu u$. Someone who shakes one end of a rope moves this end ($u_t \ne 0$) and pulls ($\partial_\nu u \ne 0$), and so the energy enters. A fixed end pulls but does not move, so it does no work. On all of $\mathbb{R}^n$, @prop:fpde-wave-energy proves with the Fourier transform that the energy is constant, for more general solutions.
 
 If $u(x, t)$ is a solution, so is $u(x, T - t)$. So the state $(u, u_t)$ at one time determines the past as well as the future. For heat this is a much harder question (@sec:pne-backward).
 
 ::: check chk:pne-waves
 1. A string on $(0, \pi)$ with fixed ends has $g = 2 \sin x$, $h = \sin 3x$ and $c = 1$. Compute its energy.
 2. At an end with a spring, $\partial_\nu u = -\kappa u$ with $\kappa > 0$. Which quantity is constant now?
+3. Can a wave on $U$ with $u = 0$ on $\partial U$ and $f = 0$ come to rest in a finite time?
 :::

@@ -117,17 +117,7 @@ func TestLeapfrogEnergy(t *testing.T) {
 	const n, lambda = 100, 0.9
 	delta := 1.0 / n
 	tau := lambda * delta
-	// The plucked string with the corner (1/4, 1), from rest.
-	g := make([]float64, n+1)
-	for j := range g {
-		x := float64(j) * delta
-		g[j] = math.Min(4*x, 4*(1-x)/3)
-	}
-	g[n] = 0
-	next := append([]float64(nil), g...)
-	for j := 1; j < n; j++ {
-		next[j] += lambda * lambda / 2 * (g[j+1] - 2*g[j] + g[j-1])
-	}
+	g, next := plucked(n, lambda)
 	lo, hi := Energies(g, next, 1, delta, tau, 100000)
 	t.Logf("energy from %.15f to %.15f, difference %.2e", lo, hi, hi-lo)
 	near(t, "energy", hi, lo, 1e-10*lo)
@@ -147,22 +137,39 @@ func TestLeapfrogEnergy(t *testing.T) {
 	}
 }
 
-// TestAboveOne has the numbers of exr:pne-leapfrog-energy.
-func TestAboveOne(t *testing.T) {
+// plucked returns the first two rows for the plucked string with the corner
+// (1/4, 1), from rest.
+func plucked(n int, lambda float64) (g, next []float64) {
+	g = make([]float64, n+1)
+	for j := 1; j < n; j++ {
+		x := float64(j) / float64(n)
+		g[j] = math.Min(4*x, 4*(1-x)/3)
+	}
+	next = append([]float64(nil), g...)
+	for j := 1; j < n; j++ {
+		next[j] += lambda * lambda / 2 * (g[j+1] - 2*g[j] + g[j-1])
+	}
+	return g, next
+}
+
+// TestThreeNumbers has the numbers of exr:pne-leapfrog-energy.
+func TestThreeNumbers(t *testing.T) {
 	const n = 100
-	for _, lambda := range []float64{0.9, 1, 1.05} {
-		g := make([]float64, n+1)
-		for j := 1; j < n; j++ {
-			x := float64(j) / n
-			g[j] = math.Min(4*x, 4*(1-x)/3)
-		}
-		next := append([]float64(nil), g...)
-		for j := 1; j < n; j++ {
-			next[j] += lambda * lambda / 2 * (g[j+1] - 2*g[j] + g[j-1])
-		}
-		for _, steps := range []int{10, 20, 30, 40, 50, 60, 80, 100, 200, 1000, 100000} {
-			lo, hi := Energies(g, next, 1, 1.0/n, lambda/n, steps)
-			t.Logf("lambda = %g, steps %d: %.6f to %.6f, difference %.2e", lambda, steps, lo, hi, hi-lo)
-		}
+	run := func(lambda float64, steps int) (lo, hi float64) {
+		g, next := plucked(n, lambda)
+		return Energies(g, next, 1, 1.0/n, lambda/n, steps)
+	}
+	for i, lambda := range []float64{0.9, 1} {
+		lo, hi := run(lambda, 100000)
+		near(t, "energy", lo, []float64{2.637867, 2.631111}[i], 1e-6)
+		near(t, "change", hi-lo, 0, 1e-12)
+	}
+	lo, hi := run(1.05, 20)
+	near(t, "energy", lo, 2.627467, 1e-6)
+	near(t, "change", hi-lo, 0, 1e-7)
+	lo, _ = run(1.05, 40)
+	t.Logf("lambda = 1.05: least energy in 40 steps %.4g", lo)
+	if lo > -100 {
+		t.Errorf("lambda = 1.05: least energy in 40 steps %g", lo)
 	}
 }

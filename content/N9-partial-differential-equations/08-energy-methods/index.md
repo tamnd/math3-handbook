@@ -8,7 +8,7 @@ A hot rod and a stretched string start with the same shape, and the ends of both
 Two energies on the interval $(0, 1)$ with the values $0$ at the ends, each divided by its value at $t = 0$. The start is $g(x) = \sin \pi x + \frac12 \sin 3\pi x$. The heat equation $u_t = u_{xx}$ gives $\frac12 \int_0^1 u^2 \, dx$, and the wave equation $u_{tt} = u_{xx}$ with $u_t = 0$ at $t = 0$ gives $\frac12 \int_0^1 (u_t^2 + u_x^2) \, dx$.
 :::
 
-Such an integral can be followed with the equation only, when no formula for $u$ is known. A solution with the data $0$ has the energy $0$, so it is $0$. Hence a problem has at most one solution. This chapter uses the idea for all three model equations, and always in the same way: multiply, integrate by parts, and look at the sign.
+Such an integral can be followed with the equation only, when no formula for $u$ is known. A solution with the data $0$ has the energy $0$, so it is $0$. Hence the problem has at most one solution. This chapter uses the idea for all three model equations, and always in the same way: multiply, integrate by parts, and look at the sign.
 
 ## Goals
 
@@ -16,7 +16,7 @@ After this chapter you can:
 
 - prove uniqueness for the Dirichlet, Neumann and Robin problems, and for heat and waves on a bounded set;
 - find the function with the least Dirichlet integral, and say when there is none;
-- prove that waves have finite speed in every dimension;
+- prove that waves have finite speed in every dimension, and that the Cauchy problem in $\mathbb{R}^3$ is well posed;
 - bound the decay of heat and of damped waves, and prove that the past of a heat flow is unique;
 - find the energy that a difference scheme keeps or loses.
 

@@ -95,4 +95,5 @@ For the plucked string with $N = 100$, $\lambda = 0.9$ and the start @eq:pwv-lea
 ::: check chk:pne-schemes
 1. Show that $\lVert D U^k \rVert$ also does not grow in the Crank-Nicolson scheme. Multiply @eq:pne-crank by $U^{k+1} - U^k$.
 2. For $\mu = 10$ and $N = 20$ compute the factor of the mode $m = 19$.
+3. For $N = 2$ the leapfrog scheme has one unknown $U_1^k$. For which $\lambda$ is its energy positive for all rows that are not zero?
 :::

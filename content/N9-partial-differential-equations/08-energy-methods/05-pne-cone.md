@@ -31,7 +31,7 @@ So $e' \le 0$ on $(0, t_0)$. The derivatives of $u$ are continuous up to $t = 0$
 *Part 2.* Here $\nabla u = 0$ and $u_t = 0$ on $B_{t_0}$ at $t = 0$, so $e(0) = 0$. Since $0 \le e(t) \le e(0)$, we get $u_t = 0$ in the cone. If $(x, t)$ is in the cone, then so is $(x, s)$ for $0 \le s \le t$. Hence $u(x, t) = u(x, 0) + \int_0^t u_t(x, s) \, ds = 0$.
 :::
 
-@fig:pne-cone shows this balance. The vector $-u_t \nabla u$ is the flow of energy. Its size is at most the density $q$, so energy moves at most with the speed $1$.
+@fig:pne-cone shows this balance. The vector $-u_t \nabla u$ is the flow of energy. Its size is at most the density $q$, so energy moves at most with the speed $1$. What leaves the ball is not lost: it is outside.
 
 ::: figure fig:pne-cone {fig=n9-pne-cone width=0.95}
 (a) The backward cone for $n = 1$, with the tip $(0, 1)$. The slices shrink with the speed $1$, and energy can leave through the edge but not enter. (b) The energy $e(t)$ in the slices for $u = \frac12 (g(x + t) + g(x - t))$ with $g(x) = e^{-10x^2}$, divided by $e(0)$. For comparison, the energy in the fixed interval $(-1, 1)$, on the same scale.
@@ -75,5 +75,6 @@ This is the third part of the milestone of this book, after the ball and the Cau
 
 ::: check chk:pne-cone
 1. Let $u_{tt} = 4 \Delta u$ in $\mathbb{R}^2$. On which set must two sets of data agree so that the solutions agree at $((0, 0), 3)$?
-2. A $C^2$ wave in $\mathbb{R}^n$ has $h = 0$ and $g = 5$ for $|x| \le 2$. What is $u(0, t)$ for $t \le 2$?
+2. Let $n = 1$. Show that $e' = 0$ for all $t$ in @eq:pne-cone-rate only if $u$ is constant in the cone.
+3. A $C^2$ wave in $\mathbb{R}^n$ has $h = 0$ and $g = 5$ for $|x| \le 2$. What is $u(0, t)$ for $t \le 2$?
 :::

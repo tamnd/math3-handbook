@@ -33,5 +33,6 @@ The function $u = x^2 + 2t$ solves the heat equation on $(0, 1)$, and $\int_0^1 
 
 ::: check chk:pne-opening
 1. Which boundary conditions other than $w = 0$ and $\partial_\nu w = 0$ make the boundary integral in @eq:pne-heat-energy at most $0$?
-2. Compute both sides of @eq:pne-laplace-energy for $w = xy$ on the unit disc.
+2. Let $w_t = \Delta w - w$ on $U$ with $w = 0$ on $\partial U$. What is the derivative of $\frac12 \int_U w^2 \, dx$?
+3. Compute both sides of @eq:pne-laplace-energy for $w = xy$ on the unit disc.
 :::

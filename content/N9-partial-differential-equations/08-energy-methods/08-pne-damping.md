@@ -43,7 +43,7 @@ This is $\frac12 \int_0^1 g'^2 \, dx = \frac12 \big( 16 \cdot \frac14 + \frac{16
 Kinetic and potential energy of the plucked string of @ex:pne-plucked, computed with $4000$ terms of the series, and their sum $\frac83$.
 :::
 
-On the whole line the balance becomes exact.
+On the whole line the wave runs away, and then the balance is exact.
 
 ::: proposition prop:pne-equipartition (Equal halves)
 Let $g \in C^2(\mathbb{R})$ and $h \in C^1(\mathbb{R})$ be $0$ for $|x| \ge R$, and let $u$ solve $u_{tt} = u_{xx}$ with these data. Then for all $t \ge R$
@@ -54,5 +54,6 @@ This is **equipartition of energy**: each half gets the same. The reason is d'Al
 
 ::: check chk:pne-damping
 1. For which $a$ is the damping of a square membrane with the side $1$ best, and what is the best rate?
-2. Let $g = 0$ and let $h \ne 0$ satisfy $h = 0$ for $|x| \ge R$. What are the two halves at $t = 0$ and at $t = R$?
+2. Let $U = (0, 1)$ and $a = 3$. Find $\beta$ and $\omega > 0$ for which $e^{-\beta t} \cos(\omega t) \sin \pi x$ solves @eq:pne-damped. Which rate does @prop:pne-damped give?
+3. Let $g = 0$ and let $h \ne 0$ satisfy $h = 0$ for $|x| \ge R$. What are the two halves at $t = 0$ and at $t = R$?
 :::

@@ -30,7 +30,7 @@ For $M = N!$ the right side is $\pi \sum_{n \le N} n! \, n^{-4}$, which is not b
 (a) The partial sums of $g$ with $3$ and with $5$ terms for $0 \le \theta \le \pi$. The later terms change the sum by less than $\sum_{n > 5} n^{-2} < 0.182$. (b) The Dirichlet integral of the partial sum of $u$ with $N$ terms over the whole disc, divided by $\pi$, for $N = 1, \dots, 10$, on a logarithmic scale.
 :::
 
-So the Dirichlet problem for $g$ has a solution, and Dirichlet's principle cannot find it. Hadamard published this argument with the frequencies $2^{2p}$ and the coefficients $2^{-p}$ [@hadamard1906b].
+So the Dirichlet problem for $g$ has a solution, and Dirichlet's principle cannot find it. Hadamard published this argument with the frequencies $2^{2p}$ and the coefficients $2^{-p}$ [@hadamard1906b]. The function $g$ is continuous, but its graph is so rough that a membrane over it would need infinite energy.
 
 ## An infimum that is not attained
 
@@ -50,6 +50,8 @@ $$ -\int_U u \, \Delta\psi \, dx = \int_U f \psi \, dx \qquad \text{for all } \p
 :::
 
 ::: proof
+The plan: read $\int_U f v \, dx$ as a functional on a Hilbert space, and represent it.
+
 *Part 1.* The map $\ell(v) = \int_U f v \, dx$ is linear on $V(U)$. By the Cauchy-Schwarz inequality and @eq:psv-poincare, $|\ell(v)| \le \lVert f \rVert \lVert v \rVert \le \frac d\pi \lVert f \rVert D(v)^{1/2}$, where $U$ lies between two parallel planes at the distance $d$. So $\ell$ is bounded. By the Riesz-Fréchet theorem (@thm:hilb-riesz-frechet) there is exactly one $u \in V(U)$ with $D(u, v) = \ell(v)$ for all $v$.
 
 *Part 2.* Let $\varphi = v - u \in V(U)$. Then $J(u + \varphi) = J(u) + D(u, \varphi) - \ell(\varphi) + \frac12 D(\varphi)$, and the two terms in the middle cancel. If $D(\varphi) = 0$, then $\varphi = 0$ by @eq:psv-poincare.
@@ -57,11 +59,12 @@ $$ -\int_U u \, \Delta\psi \, dx = \int_U f \psi \, dx \qquad \text{for all } \p
 *Part 3.* Test functions are in $V(U)$. For $v = \psi$ part 1 gives $\int_U \nabla u \cdot \nabla\psi \, dx = \int_U f \psi \, dx$. By @eq:psv-gradient, with $\partial_i \psi$ in place of $\psi$, the left side is $-\int_U u \, \Delta\psi \, dx$.
 :::
 
-This is existence, for every bounded open set. The price is a weaker meaning. We do not claim that $u$ has second derivatives, or that $u(x) \to 0$ at each boundary point. The value $0$ on $\partial U$ is only in the statement $u \in V(U)$. But a classical solution is found again: let $u_0 \in C^2(U) \cap C(\bar U)$ with $-\Delta u_0 = f$, $u_0 = 0$ on $\partial U$ and $D(u_0) < \infty$. Then $u_0 \in V(U)$ by @prop:psv-classical. By parts $D(u_0, \psi) = \int_U f \psi \, dx$ for test functions $\psi$, and by limits for all $v \in V(U)$. So $u_0 = u$.
+This is existence, for every bounded open set. The price is a weaker meaning. We do not claim that $u$ has second derivatives, or that $u(x) \to 0$ at each boundary point. The value $0$ on $\partial U$ is only in the statement $u \in V(U)$. If $f = 0$ on an open $W \subseteq U$, then $u$ is harmonic there after a change on a null set, by Weyl's lemma (@thm:plp-weyl). And a classical solution is found again: let $u_0 \in C^2(U) \cap C(\bar U)$ with $-\Delta u_0 = f$, $u_0 = 0$ on $\partial U$ and $D(u_0) < \infty$. Then $u_0 \in V(U)$ by @prop:psv-classical. By parts $D(u_0, \psi) = \int_U f \psi \, dx$ for test functions $\psi$, and by limits for all $v \in V(U)$. So $u_0 = u$.
 
-Boundary values come in through one known function. Let $G$ be of class $C^2$ on $\bar U$, and let $w$ be the solution in $V(U)$ for the source $\Delta G$. Then $D(w, \varphi) = -D(G, \varphi)$ for all $\varphi \in V(U)$, and as in @eq:pne-expand the function $G + w$ has the least Dirichlet integral in the class $G + V(U)$. So Riemann's plan works as soon as such a $G$ has the given boundary values.
+Boundary values come in through one known function. Let $G$ be of class $C^2$ on $\bar U$, and let $w$ be the solution in $V(U)$ for the source $\Delta G$. Then $D(w, \varphi) = -D(G, \varphi)$ for all $\varphi \in V(U)$, and as in @eq:pne-expand the function $G + w$ has the least Dirichlet integral in the class $G + V(U)$. So Riemann's plan works as soon as one such function $G$ has the given boundary values.
 
 ::: check chk:pne-counterexample
 1. For which $s > 0$ does the function $\sum_{k=1}^\infty 2^{-sk} \, r^{2^k} \cos(2^k \theta)$ have a finite Dirichlet integral on the unit disc?
 2. Let $f = 1$ and $U = (0, 1)$. Find $u$ and the least value of $J$.
+3. Where does the proof of @thm:pne-weak use that $V(U)$ is complete?
 :::

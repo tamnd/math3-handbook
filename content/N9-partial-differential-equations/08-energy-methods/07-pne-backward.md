@@ -2,7 +2,7 @@
 title: Backward in time
 ---
 
-You find a body with the temperature $0$ everywhere. Its surface was always kept at $0$. Could it have been warm an hour ago? The past of a heat flow does not depend continuously on the present (@ex:pht-backward). But it is unique.
+You find a body with the temperature $0$ everywhere. Its surface was always kept at $0$. Could it have been warm an hour ago? The past of a heat flow does not depend continuously on the present (@ex:pht-backward). Small errors now are large errors then. But the question is about uniqueness, and here the answer is good.
 
 ::: definition def:pne-backward (Backward uniqueness)
 A problem of evolution has **backward uniqueness** if two of its solutions on $[0, T]$ that agree at the time $T$ agree at all times $0 \le t \le T$.
@@ -44,6 +44,7 @@ $$ \lVert w(\cdot, t) \rVert \le \lVert w(\cdot, 0) \rVert^{1 - t/T} \, \lVert w
 Suppose that we know a bound $\lVert w(\cdot, 0) \rVert \le M$ and measure the present with an error $\lVert w(\cdot, T) \rVert \le \delta$. Then the past at the time $t > 0$ is known up to $M^{1 - t/T} \delta^{t/T}$. This tends to $0$ with $\delta$, but slowly for small $t$, and at $t = 0$ it gives nothing.
 
 ::: check chk:pne-backward
-1. Does the proof work with $\partial_\nu u_1 = \partial_\nu u_2$ in place of $u_1 = u_2$ on $\partial U$?
-2. Let $M = 1$, $T = 1$ and $\delta = 10^{-6}$. How well is the past known at $t = \frac12$ and at $t = \frac{1}{10}$?
+1. Let $w = e^{-\pi^2 t} \sin \pi x$ on $(0, 1)$. Compute $y$, $y'$ and $y''$, and check @eq:pne-log-convex.
+2. Does the proof work with $\partial_\nu u_1 = \partial_\nu u_2$ in place of $u_1 = u_2$ on $\partial U$?
+3. Let $M = 1$, $T = 1$ and $\delta = 10^{-6}$. How well is the past known at $t = \frac12$ and at $t = \frac{1}{10}$?
 :::
