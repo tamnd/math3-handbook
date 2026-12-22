@@ -31,6 +31,9 @@ Let $G = (V, E)$ be a directed graph with capacities $c$, and give each vertex $
 $$f(V, v) - f(v, V) = d(v) \quad \text{for each } v \in V.$$
 :::
 
+::: lean def:flw-circulation
+:::
+
 A vertex with $d(v) > 0$ consumes $d(v)$ units, and a vertex with $d(v) < 0$ supplies $-d(v)$ units. Summing the condition over all $v$ gives $0 = \sum_v d(v)$, as in @sec:flw-networks. So the total supply must equal the total demand $D = \sum_{d(v) > 0} d(v)$, and we assume this from now on. The graph has no source or sink here. Add them.
 
 ::: proposition prop:flw-circulation (Circulations by a flow)
@@ -45,6 +48,9 @@ A circulation $f$ gives a flow of value $D$: put $-d(v)$ on each arc $(s^*, v)$ 
 The cut of the new network with $S = \{s^*\} \cup (V \setminus A)$ has the capacity
 $$\sum_{v \in A,\, d(v) < 0} \bigl( -d(v) \bigr) + \sum_{v \notin A,\, d(v) > 0} d(v) + c(V \setminus A, A).$$
 It is at least $D$ exactly when $c(V \setminus A, A) \ge \sum_{v \in A} d(v)$. Each cut of the new network has this form for some $A$. The cut with $T = \{t^*\}$ has capacity $D$, so the maximum flow is at most $D$. By @thm:flw-max-flow-min-cut it equals $D$ exactly when all cuts have capacity at least $D$. The last claim is @thm:flw-integrality.
+:::
+
+::: lean prop:flw-circulation
 :::
 
 The condition says that the demand of each set $A$ is at most what can flow into $A$. For $A = V$ and $A = \emptyset$ it gives $0 \le 0$. Lower bounds on the flow of arcs reduce to demands too (@exr:flw-lower-bounds).

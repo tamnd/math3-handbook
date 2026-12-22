@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý bất biến Donsker"
 source: content/P4-stochastic-processes/13-donsker/index.md
-source_hash: "0174a116"
+source_hash: "8ed98fc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,6 @@ Các bước ngẫu nhiên với $n = 10$, $100$ và $10^4$ bước, vẽ trên 
 :::
 
 Ta chứng minh cột mốc này của cuốn sách theo hai cách. Chứng minh thứ nhất dùng tính compact trong không gian các quỹ đạo liên tục. Chứng minh thứ hai tìm thấy bước ngẫu nhiên bên trong một quỹ đạo Brown. Sau đó ta dùng định lý để tìm các phân phối giới hạn, và dùng phép nhúng để chứng minh luật logarit lặp.
-
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy.
 
 ## Mục tiêu
 

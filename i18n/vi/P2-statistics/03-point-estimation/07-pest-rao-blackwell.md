@@ -1,7 +1,7 @@
 ---
 title: Rao-Blackwell và Lehmann-Scheffé
 source: content/P2-statistics/03-point-estimation/07-pest-rao-blackwell.md
-source_hash: "0f37936e"
+source_hash: "f766652f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \operatorname{Var}_\theta \delta = E_\theta \operatorname{Var}_\theta(\delta 
 Vì $\delta$ và $\delta^*$ có cùng độ chệch, @thm:pest-bias-variance biến đẳng thức này của các phương sai thành đẳng thức của các sai số bình phương trung bình trong 2. Số hạng $\operatorname{Var}_\theta(\delta \mid T) = E_\theta\big( (\delta - \delta^*)^2 \mid T \big)$ không âm (@def:conditional-variance), nên bất đẳng thức đúng. Dấu bằng nghĩa là $E_\theta(\delta - \delta^*)^2 = 0$, nên $\delta = \delta^*$ với xác suất 1.
 :::
 
+::: lean thm:pest-rao-blackwell
+:::
+
 Đây là **định lý Rao-Blackwell**, theo tên C. R. Rao (1945) và David Blackwell (1947).
 
 ::: example ex:pest-poisson-rao-blackwell
@@ -51,6 +54,9 @@ Các phân phối mẫu của hai ước lượng không chệch của $e^{-\lam
 ::: definition def:pest-complete (Thống kê đầy đủ)
 Một thống kê $T$ là đầy đủ cho mô hình, hay là một **thống kê đầy đủ**, khi với mọi hàm $\phi$ với $E_\theta |\phi(T)| < \infty$ với mọi $\theta$,
 $$ E_\theta \phi(T) = 0 \ \text{ với mọi } \theta \in \Theta \quad \text{kéo theo} \quad P_\theta\big( \phi(T) = 0 \big) = 1 \ \text{ với mọi } \theta \in \Theta . $$
+:::
+
+::: lean def:pest-complete
 :::
 
 Vậy không hàm nào của $T$ khác 0 là một ước lượng không chệch của 0. Một cách tương đương, hai hàm của $T$ cùng không chệch cho một $g(\theta)$ trùng nhau với xác suất 1, vì hiệu của chúng không chệch cho 0.

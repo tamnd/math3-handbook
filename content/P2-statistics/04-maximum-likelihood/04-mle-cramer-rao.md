@@ -35,6 +35,9 @@ The variances of three unbiased estimators of a Poisson mean from $n = 10$ count
 An unbiased estimator $T$ of $g(\theta)$ is an **efficient estimator** when its variance equals the Cramér-Rao bound $\frac{g'(\theta)^2}{n I(\theta)}$ for every $\theta \in \Theta$.
 :::
 
+::: lean def:mle-efficient
+:::
+
 An efficient estimator is the minimum variance unbiased estimator of Chapter 3, but the converse fails: the best unbiased estimator need not reach the bound. The proof of @thm:mle-cramer-rao tells when the bound is reached. Equality in the Cauchy-Schwarz inequality holds only when the two random variables are proportional.
 
 ::: corollary cor:mle-efficiency (When the bound is reached)

@@ -1,7 +1,7 @@
 ---
 title: Tỉ số kép
 source: content/N5-complex-analysis/09-conformal/03-conf-cross-ratio.md
-source_hash: "fec5b1e7"
+source_hash: "acc37e6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ Cho $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ phân biệt, và cho $z \in \hat{\math
 2. Ba điểm phân biệt nằm trên đúng một đường tròn trong $\hat{\mathbb{C}}$, và $S$ ánh xạ đường tròn $C$ này lên một đường tròn qua $0$, $1$ và $\infty$ (@thm:conf-circles). Đường tròn đó là $\mathbb{R} \cup \{\infty\}$. Vì $S$ là một song ánh, $z \in C$ đúng khi $S(z) \in \mathbb{R} \cup \{\infty\}$.
 :::
 
+::: lean thm:conf-cross-ratio
+:::
+
 ## Điểm đối xứng
 
 Phép đối xứng qua trục thực gửi $z$ tới $\bar z$, và nó giữ cố định trục thực. Tỉ số kép chuyển phép đối xứng này sang mọi đường tròn trong $\hat{\mathbb{C}}$.
@@ -87,6 +90,9 @@ Cho $T$ là một ánh xạ Möbius, và cho $z$ và $z^*$ đối xứng qua m�
 
 ::: proof
 Đường tròn $T(C)$ đi qua $T z_1, T z_2, T z_3$. Theo @thm:conf-cross-ratio, $(T z^*, T z_1, T z_2, T z_3) = (z^*, z_1, z_2, z_3)$, là liên hợp của $(z, z_1, z_2, z_3) = (T z, T z_1, T z_2, T z_3)$.
+:::
+
+::: lean thm:conf-symmetry
 :::
 
 Các điểm đối xứng có một hình ảnh không dùng đến tỉ số kép. Hai điểm $z \ne z^*$ không nằm trên $C$ là đối xứng qua $C$ đúng khi mọi đường tròn qua $z$ và $z^*$ cắt $C$ theo góc vuông (@exr:conf-symmetry-orthogonal). @fig:conf-symmetric cho thấy những đường tròn như vậy với đường tròn đơn vị.

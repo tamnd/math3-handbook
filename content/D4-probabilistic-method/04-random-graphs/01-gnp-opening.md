@@ -13,6 +13,9 @@ Let $n \ge 1$ and $N = \binom{n}{2}$.
 A property of graphs on $[n]$ is a set $Q$ of graphs with the vertex set $[n]$. We write $\mathbb{P}_p(Q) = \mathbb{P}(G(n, p) \in Q)$.
 :::
 
+::: lean def:gnp-model
+:::
+
 The binomial model is due to E. N. Gilbert and the uniform model to P. Erdős and A. Rényi. The name [Erdős-Rényi random graph]{.idx} often means the first one, where the pairs are independent.
 
 ## The number of edges

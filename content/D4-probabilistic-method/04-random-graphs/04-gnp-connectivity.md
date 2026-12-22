@@ -81,6 +81,9 @@ Let $Q = (Q_n)$ be a nontrivial increasing property. A function $p^* = p^*(n)$ w
 A threshold function that is not, up to a constant factor, a sharp threshold is called a [coarse threshold]{.idx}.
 :::
 
+::: lean def:gnp-sharp-threshold
+:::
+
 ::: corollary cor:gnp-connectivity-sharp (Connectivity has a sharp threshold) {lean="none: rests on thm:gnp-connectivity"}
 The function $\ln n / n$ is a sharp threshold for connectivity, and also for the property of having no isolated vertex.
 :::

@@ -53,7 +53,7 @@ For $1 \le n \le k$ let $H_n$ be the $n \times n$ matrix with the entries $y_{i+
 So $x$ is determined by the $2k$ numbers $y_0, \dots, y_{2k-1}$.
 :::
 
-The idea is that the sequence $y_j$ satisfies a difference equation, as in Section 5.3. Let $p$ be the monic polynomial whose zeros are the $r$ numbers $t_i$ with $x_i \ne 0$. We multiply $p(t_i) = 0$ by $x_i t_i^{\,j}$ and add over $i$:
+The idea is that the sequence $y_j$ satisfies a difference equation, as in @sec:ztrf-difference. Let $p$ be the monic polynomial whose zeros are the $r$ numbers $t_i$ with $x_i \ne 0$. We multiply $p(t_i) = 0$ by $x_i t_i^{\,j}$ and add over $i$:
 $$ y_{j+r} + c_{r-1} y_{j+r-1} + \dots + c_0 y_j = 0 , \qquad j = 0, \dots, r - 1 . $$ {#eq:cpsr-recurrence}
 These are $r$ linear equations for the coefficients. When we know the zeros, the values $x_i$ come from a system with a Vandermonde matrix (@def:itp-vandermonde). @exr:cpsr-prony asks for the proof.
 

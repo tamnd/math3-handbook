@@ -19,8 +19,6 @@ Simulated tosses and walks on the times $1$ to $50$, from numpy seed $1$. (a) Th
 
 A program makes finitely many tosses, but the strong law is a statement about the whole infinite sequence. So we need one probability space that carries all the tosses at once. For Brownian motion we need a random function of $t \in [0, \infty)$, and at first we know only its laws at finitely many times. When do such laws come from one random path, and how much do they fix? This chapter answers both questions.
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy, so their samples differ from those of the Go examples.
-
 ## Goals
 
 After this chapter you can:

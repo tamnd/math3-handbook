@@ -1,7 +1,7 @@
 ---
 title: "Matroid"
 source: content/D12-algorithms/07-greedy/05-grd-matroids.md
-source_hash: "6c1ef7c9"
+source_hash: "8f126516"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ Một **matroid** là một cặp $M = (E, \mathcal{I})$ gồm một tập hữu
 Một cặp có các tính chất 1 và 2 là một hệ độc lập. Tính chất 3 là tiên đề trao đổi.
 :::
 
+::: lean def:grd-matroid
+:::
+
 Các cột của một ma trận tạo thành một matroid, với các tập cột độc lập tuyến tính là các tập độc lập. Khi đó tiên đề trao đổi là bổ đề trao đổi Steinitz của đại số tuyến tính. Một ví dụ thứ hai không có cấu trúc gì cả. Matroid đều $U_{k,n}$ có $n$ phần tử, và các tập độc lập của nó là các tập có nhiều nhất $k$ phần tử. Tiên đề trao đổi đúng, vì có thể thêm bất kỳ phần tử nào của $J \setminus I$ vào $I$ khi $|I| < |J| \le k$.
 
 ::: definition def:grd-graphic-matroid (Matroid đồ thị)
 **Matroid đồ thị** $M(G)$ của một đồ thị $G = (V, E)$ có tập nền $E$, và một tập cạnh là độc lập nếu nó là một [[forest|rừng]], tức là nếu nó không chứa chu trình nào.
+:::
+
+::: lean def:grd-graphic-matroid
 :::
 
 ::: proposition prop:grd-graphic-is-matroid (Các rừng tạo thành một matroid)
@@ -46,6 +52,9 @@ Không phải hệ độc lập nào cũng là một matroid. Trong đường đ
 
 ::: definition def:grd-matroid-base (Cơ sở và hạng)
 Một **cơ sở của matroid** là một tập độc lập tối đại: không thể thêm phần tử nào vào nó. Hạng $r(A)$ của một tập $A \subseteq E$ là kích thước lớn nhất của một tập con độc lập của $A$.
+:::
+
+::: lean def:grd-matroid-base
 :::
 
 Mọi cơ sở của một matroid có cùng kích thước. Thật vậy, nếu $B$ và $B'$ là các cơ sở với $|B| < |B'|$, tiên đề trao đổi sẽ cho một phần tử của $B'$ có thể thêm vào $B$, nên $B$ sẽ không tối đại. Cùng lập luận đó bên trong một tập $A$ cho thấy mọi tập con độc lập tối đại của $A$ có $r(A)$ phần tử. Trong matroid đồ thị của một đồ thị liên thông, các cơ sở là các cây khung, và hạng của $E$ là $n - 1$. Trong $U_{k,n}$, các cơ sở là các tập có $k$ phần tử.

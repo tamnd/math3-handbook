@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn thưa"
 source: content/C6-signal-processing/09-sparse-representations/index.md
-source_hash: "5ace1d3d"
+source_hash: "44f884a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,6 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ A1 bạn cần bình phương tối thiểu (@thm:least-squares-unique) và không gian null (@def:null-space). Từ N7 bạn cần phép chiếu trực giao (@thm:hilb-decomposition), đẳng thức Parseval (@thm:hilb-parseval) và hệ Haar (@prop:hilb-haar-complete). Từ P1 bạn cần phân phối chuẩn (@def:normal-law) và cận cho xác suất của một hợp các biến cố (@thm:union-bound). Từ C4 bạn cần ngưỡng mềm (@def:prox-soft-thresholding) và quy hoạch tuyến tính (@def:lpsx-linear-program). Mục 9.5 tiếp tục bất đẳng thức Donoho-Stark (@thm:uncp-donoho-stark).
+Từ A1 bạn cần bình phương tối thiểu (@thm:least-squares-unique) và không gian null (@def:null-space). Từ N7 bạn cần phép chiếu trực giao (@thm:hilb-decomposition), đẳng thức Parseval (@thm:hilb-parseval) và hệ Haar (@prop:hilb-haar-complete). Từ P1 bạn cần phân phối chuẩn (@def:normal-law) và cận cho xác suất của một hợp các biến cố (@thm:union-bound). Từ C4 bạn cần ngưỡng mềm (@def:prox-soft-thresholding) và quy hoạch tuyến tính (@def:lpsx-linear-program). @sec:sprs-uncertainty tiếp tục bất đẳng thức Donoho-Stark (@thm:uncp-donoho-stark).
 
 Ở đây $\mathbb{K}$ là $\mathbb{R}$ hoặc $\mathbb{C}$, và $\langle u, v \rangle = \sum_i \overline{u_i} v_i$. Chuẩn $\lVert x \rVert$ không có chỉ số dưới là chuẩn Euclid. Một ma trận $A$ có $m$ hàng và $N$ cột $a_1, \dots, a_N$. Với một tập chỉ số $S$, $A_S$ là ma trận gồm các cột $a_j$ với $j \in S$, và $x_S$ gồm các thành phần của $x$ có các chỉ số này.

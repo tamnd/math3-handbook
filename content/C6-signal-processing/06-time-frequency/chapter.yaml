@@ -1,0 +1,5 @@
+title: "Time-frequency analysis and the uncertainty principle"
+budget: 29
+concepts: [spectrogram, constant-overlap-add, griffin-lim-algorithm, hilbert-space-frame, dual-frame, gabor-frame, balian-low-theorem, modified-discrete-cosine-transform, analytic-signal, instantaneous-frequency, chirp, wigner-distribution]
+figures: [c6-tfrq-whistles, c6-tfrq-windows, c6-tfrq-overlap, c6-tfrq-griffin-lim, c6-tfrq-frames, c6-tfrq-lattice, c6-tfrq-extremes, c6-tfrq-mdct, c6-tfrq-wigner]
+sources: [gabor1946, wigner1932, ville1958, duffinschaeffer1952, balian1981, low1985, battle1988, benedetto1994, princenbradley1986, griffinlim1984, daubechiesgrossmannmeyer1986, hudson1974, mallat2009, grochenig2001, daubechies1992, oppenheimschafer2010, mathlib2026]

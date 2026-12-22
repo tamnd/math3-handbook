@@ -41,6 +41,9 @@ Let $f = u + iv$ on the open set $U$. Suppose that $u_x$, $u_y$, $v_x$ and $v_y$
 A map with continuous partial derivatives has a total derivative at each point (@thm:c1-implies-differentiable). Apply @thm:hol-cauchy-riemann at each point.
 :::
 
+::: lean thm:hol-cr-sufficient
+:::
+
 ::: example ex:hol-exponential-cr (A function that Chapter 2 calls the exponential)
 Let $f(x + iy) = e^x \cos y + i e^x \sin y$. Then $u_x = e^x \cos y = v_y$ and $u_y = -e^x \sin y = -v_x$, and the partial derivatives are continuous. By @thm:hol-cr-sufficient, $f$ is complex differentiable on $\mathbb{C}$ with $f' = u_x + i v_x = f$. The only real functions with $g' = g$ are the multiples of $e^x$, and this $f$ is a complex function with the same property and $f(0) = 1$.
 :::

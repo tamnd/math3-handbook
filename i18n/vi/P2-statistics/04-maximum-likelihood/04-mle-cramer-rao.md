@@ -1,7 +1,7 @@
 ---
 title: Cận Cramér-Rao
 source: content/P2-statistics/04-maximum-likelihood/04-mle-cramer-rao.md
-source_hash: "4418f9df"
+source_hash: "ded53ced"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Phương sai của ba ước lượng không chệch của một trung bình Poi
 
 ::: definition def:mle-efficient (Ước lượng hiệu quả)
 Một ước lượng không chệch $T$ của $g(\theta)$ là một **ước lượng hiệu quả** khi phương sai của nó bằng cận Cramér-Rao $\frac{g'(\theta)^2}{n I(\theta)}$ với mọi $\theta \in \Theta$.
+:::
+
+::: lean def:mle-efficient
 :::
 
 Một ước lượng hiệu quả là ước lượng không chệch phương sai nhỏ nhất của Chương 3, nhưng điều ngược lại không đúng: ước lượng không chệch tốt nhất không nhất thiết đạt cận. Chứng minh của @thm:mle-cramer-rao cho biết khi nào cận được đạt. Dấu bằng trong bất đẳng thức Cauchy-Schwarz chỉ xảy ra khi hai biến ngẫu nhiên tỉ lệ với nhau.
