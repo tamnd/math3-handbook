@@ -124,7 +124,7 @@ Let $\varepsilon > 0$ and $G(z) = F(z) e^{i(\tau + \varepsilon) z}$ in the upper
 :::
 
 ::: hint exr:uncp-hardy-polynomial
-As in @eq:uncp-hardy-F, $|F(\xi + i\eta)| \le K' (1 + |\eta|)^m e^{\pi \eta^2}$. In the first quadrant $|z + i| \ge \frac{1 + |z|}{\sqrt2}$. Apply the argument of @thm:uncp-hardy to $e^{\pi z^2} F(z) (z + i)^{-m}$ there, and to similar quotients in the other quadrants. So $e^{\pi z^2} F(z)$ is an entire function of polynomial growth, that is a polynomial of degree at most $m$ (@prop:cif-polynomial-growth). Then invert the transform.
+As in @eq:uncp-hardy-entire, $|F(\xi + i\eta)| \le K' (1 + |\eta|)^m e^{\pi \eta^2}$. In the first quadrant $|z + i| \ge \frac{1 + |z|}{\sqrt2}$. Apply the argument of @thm:uncp-hardy to $e^{\pi z^2} F(z) (z + i)^{-m}$ there, and to similar quotients in the other quadrants. So $e^{\pi z^2} F(z)$ is an entire function of polynomial growth, that is a polynomial of degree at most $m$ (@prop:cif-polynomial-growth). Then invert the transform.
 :::
 
 ::: hint exr:uncp-half-line

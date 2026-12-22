@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.5pt" height="140.43pt" viewBox="0 0 350.5 140.43">
 <!-- figure n8-uncp-opening from figs/N8/n8-uncp-opening.py, function opening; fig:uncp-opening -->
-<metadata id="m3-figure">{"name": "n8-uncp-opening", "source": "figs/N8/n8-uncp-opening.py", "function": "opening", "labels": ["fig:uncp-opening"], "sha256": "7e5997e5473ba6cd6f76e6f78f04100081f8deef460fac091d7a6ba9511bf70e", "alt": "Two panels. Left: the Gaussians exp(-pi a x^2) for a = 1/4, 1 and 4, all of height 1; the one for a = 4 is the narrowest. Right: their transforms, of the heights 2, 1 and 1/2; the one for a = 4 is the lowest and the widest. Dots mark each curve at half of its height, and the product of the two widths there is 0.8825 for every a."}</metadata>
+<metadata id="m3-figure">{"name": "n8-uncp-opening", "source": "figs/N8/n8-uncp-opening.py", "function": "opening", "labels": ["fig:uncp-opening"], "sha256": "42d3ccdb151d37e404281a86878632d5ce5d4f67c54100e90ef185f7845ec894", "alt": "Two panels. Left: the Gaussians exp(-pi a x^2) for a = 1/4, 1 and 4, all of height 1; the one for a = 4 is the narrowest. Right: their transforms, of the heights 2, 1 and 1/2; the one for a = 4 is the lowest and the widest. Dots mark each curve at half of its height, and the product of the two widths there is 0.8825 for every a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -80,7 +80,7 @@
 <path fill="none" stroke-width="0.996" stroke="#0d9488" stroke-dasharray="1.494 0.996" stroke-miterlimit="10" d="M 22.34 -104.14 L 65.54 -104.14 L 65.96 -104.12 L 67.29 -104.12 L 67.75 -104.09 L 68.2 -104.09 L 68.65 -104.06 L 69.08 -104.03 L 69.54 -103.98 L 69.99 -103.95 L 70.42 -103.86 L 70.87 -103.78 L 71.32 -103.69 L 71.77 -103.55 L 72.2 -103.38 L 72.65 -103.15 L 73.11 -102.9 L 73.53 -102.59 L 73.98 -102.19 L 74.44 -101.74 L 74.89 -101.17 L 75.32 -100.52 L 75.77 -99.72 L 76.22 -98.79 L 76.65 -97.71 L 77.1 -96.47 L 77.56 -95.05 L 77.98 -93.43 L 78.44 -91.59 L 78.89 -89.55 L 79.34 -87.25 L 79.77 -84.76 L 80.22 -82.04 L 80.68 -79.06 L 81.1 -75.89 L 81.55 -72.54 L 82.01 -69 L 82.46 -65.31 L 82.89 -61.51 L 83.34 -57.63 L 83.79 -53.75 L 84.22 -49.86 L 84.67 -46.06 L 85.13 -42.41 L 85.58 -38.95 L 86.01 -35.72 L 86.46 -32.8 L 86.91 -30.24 L 87.34 -28.06 L 87.79 -26.33 L 88.25 -25.06 L 88.67 -24.29 L 89.12 -24.04 L 89.57 -24.29 L 90.03 -25.06 L 90.45 -26.33 L 90.91 -28.06 L 91.36 -30.24 L 91.79 -32.8 L 92.24 -35.72 L 92.69 -38.95 L 93.15 -42.41 L 93.57 -46.06 L 94.03 -49.86 L 94.48 -53.75 L 94.9 -57.63 L 95.36 -61.51 L 95.81 -65.31 L 96.27 -69 L 96.69 -72.54 L 97.14 -75.89 L 97.6 -79.06 L 98.02 -82.04 L 98.48 -84.76 L 98.93 -87.25 L 99.38 -89.55 L 99.81 -91.59 L 100.26 -93.43 L 100.72 -95.05 L 101.14 -96.47 L 101.6 -97.71 L 102.05 -98.79 L 102.47 -99.72 L 102.93 -100.52 L 103.38 -101.17 L 103.84 -101.74 L 104.26 -102.19 L 104.71 -102.59 L 105.17 -102.9 L 105.59 -103.15 L 106.04 -103.38 L 106.5 -103.55 L 106.95 -103.69 L 107.38 -103.78 L 107.83 -103.86 L 108.28 -103.95 L 108.71 -103.98 L 109.16 -104.03 L 109.62 -104.06 L 110.07 -104.09 L 110.5 -104.09 L 110.95 -104.12 L 112.28 -104.12 L 112.73 -104.14 L 155.94 -104.14 " transform="matrix(0.996, 0, 0, -0.996, -8.881, 2.233)"/>
 </g>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 70.22 -29.65 L 84.39 -30.98 " transform="matrix(0.996, 0, 0, -0.996, -8.881, 2.233)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 115 -94.54 L 100.83 -95.41 " transform="matrix(0.996, 0, 0, -0.996, -8.881, 2.233)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 112.79 -94.14 L 100.83 -95.41 " transform="matrix(0.996, 0, 0, -0.996, -8.881, 2.233)"/>
 <path fill="#1d4ed8" d="M 55.34 66.07 C 55.34 65.25 54.67 64.58 53.85 64.58 C 53.03 64.58 52.36 65.25 52.36 66.07 C 52.36 66.89 53.03 67.55 53.85 67.55 C 54.67 67.55 55.34 66.89 55.34 66.07 Z M 55.34 66.07 "/>
 <path fill="#1d4ed8" d="M 107.43 66.07 C 107.43 65.25 106.76 64.58 105.94 64.58 C 105.12 64.58 104.45 65.25 104.45 66.07 C 104.45 66.89 105.12 67.55 105.94 67.55 C 106.76 67.55 107.43 66.89 107.43 66.07 Z M 107.43 66.07 "/>
 <path fill="#b45309" d="M 68.36 66.07 C 68.36 65.25 67.69 64.58 66.87 64.58 C 66.04 64.58 65.38 65.25 65.38 66.07 C 65.38 66.89 66.04 67.55 66.87 67.55 C 67.69 67.55 68.36 66.89 68.36 66.07 Z M 68.36 66.07 "/>
@@ -140,13 +140,13 @@
 <use xlink:href="#glyph-3-2" x="54.577" y="33.841"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-0" x="108.897" y="98.471"/>
+<use xlink:href="#glyph-3-0" x="106.695" y="98.076"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-1" x="113.974" y="98.471"/>
+<use xlink:href="#glyph-3-1" x="111.772" y="98.076"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-3" x="120.406" y="98.471"/>
+<use xlink:href="#glyph-3-3" x="118.204" y="98.076"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-5-0" x="73.144" y="132.751"/>
