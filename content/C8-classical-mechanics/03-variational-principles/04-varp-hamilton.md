@@ -18,7 +18,7 @@ For a natural system $L = T - U$. The action is the integral of the kinetic ener
 A smooth curve $\gamma \colon [a, b] \to Q$ is a motion of $(Q, L)$ if and only if it is stationary for the action.
 :::
 
-This is **Hamilton's principle**. When one chart contains the whole curve, it is @thm:varp-euler-lagrange. The general proof cuts $[a, b]$ into pieces, and you do it in @exr:varp-hamilton-principle. The statement names no chart. So a curve that satisfies Lagrange's equations in one family of charts satisfies them in every chart. This is a second proof of the theorem of Chapter 2, Section 2.4.
+This is **Hamilton's principle**. When one chart contains the whole curve, it is @thm:varp-euler-lagrange. The general proof cuts $[a, b]$ into pieces, and you do it in @exr:varp-hamilton-principle. The statement names no chart. So a curve that satisfies Lagrange's equations in one family of charts satisfies them in every chart. This is a second proof of @thm:lagm-coordinate-free.
 
 ## Stationary is not least
 

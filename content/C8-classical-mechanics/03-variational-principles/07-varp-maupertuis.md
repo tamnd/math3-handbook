@@ -12,7 +12,7 @@ $$ S_0(\gamma) = \int_a^b \sum_i p_i \, (q^i)' \, dt = \int_\gamma \sum_i p_i \,
 with $p_i$ taken at $(\gamma, \gamma')$.
 :::
 
-The number $\sum_i p_i v^i$ is the derivative of $L$ at $v$ in the direction $v$ of the fiber, so it does not depend on the chart. With the energy function of Chapter 2, written here as $H_L = \sum_i p_i v^i - L$, it is $L + H_L$. For a natural system it is $\lvert v \rvert_g^2$, twice the kinetic energy.
+The number $\sum_i p_i v^i$ is the derivative of $L$ at $v$ in the direction $v$ of the fiber, so it does not depend on the chart. With the energy function (@def:lagm-energy-function), written here as $H_L = \sum_i p_i v^i - L$, it is $L + H_L$. For a natural system it is $\lvert v \rvert_g^2$, twice the kinetic energy.
 
 ::: theorem thm:varp-maupertuis (Maupertuis's principle)
 Let $\gamma \colon [a, b] \to Q$ be a motion with the energy $E$. Let $\gamma_s \colon [a_s, b_s] \to Q$, for $\lvert s \rvert < \varepsilon$, be curves with $\gamma_0 = \gamma$ that all start at $\gamma(a)$, end at $\gamma(b)$ and have the energy $E$ at each time. Let $a_s$ and $b_s$ be smooth in $s$, with $a_s < b_s$, and let $\gamma_s(a_s + u(b_s - a_s))$ be smooth in $(s, u)$ for $0 \le u \le 1$. Then $S_0(\gamma_s)$ has the derivative $0$ at $s = 0$.

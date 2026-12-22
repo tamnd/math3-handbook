@@ -32,7 +32,7 @@ Conversely, let $n = 1$, let @eq:varp-beltrami hold, and let each subinterval of
 
 The proof is @exr:varp-beltrami. It rests on the identity
 $$ \frac{d}{dt}\big( q' \cdot L_v - L \big) = q' \cdot \Big( \frac{d}{dt} L_v - L_q \Big) . $$ {#eq:varp-beltrami-identity}
-In mechanics the left side of @eq:varp-beltrami is the energy of Chapter 2, Section 2.5. For $n = 1$ it reduces the Euler-Lagrange equation to an equation of the first order.
+In mechanics the left side of @eq:varp-beltrami is the energy function (@def:lagm-energy-function). For $n = 1$ it reduces the Euler-Lagrange equation to an equation of the first order.
 
 ::: pitfall pit:varp-constants (Constant solutions of the first integral)
 A constant curve has $q' = 0$, so it satisfies @eq:varp-beltrami for every $L$. It solves the Euler-Lagrange equation only if $L_q = 0$ there. After each use of @eq:varp-beltrami, check where $q' = 0$.
