@@ -4822,3 +4822,109 @@
   home: D5/01-codes-channel/05-chan-entropy
   prerequisites: [binary-entropy-function]
   mathlib: Real.qaryEntropy
+# D5 Coding Theory, Chapter 2
+- id: linear-code
+  term:
+    en: linear code
+    vi: mã tuyến tính
+  forms:
+    en: [linear codes, '[n, k] code', '[n, k, d] code']
+    vi: [các mã tuyến tính, 'mã [n, k]', 'mã [n, k, d]']
+  home: D5/02-linear-codes/01-lcod-opening
+  prerequisites: [subspace, block-code]
+- id: generator-matrix
+  term:
+    en: generator matrix
+    vi: ma trận sinh
+  forms:
+    en: [generator matrices, systematic form]
+    vi: [các ma trận sinh, dạng hệ thống]
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [linear-code, basis]
+- id: information-set
+  term:
+    en: information set
+    vi: tập thông tin
+  forms:
+    en: [information sets]
+    vi: [các tập thông tin]
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [generator-matrix]
+- id: equivalent-codes
+  term:
+    en: equivalent codes
+    vi: các mã tương đương
+  forms:
+    en: [equivalent code]
+    vi: [mã tương đương]
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [linear-code, permutation]
+- id: code-automorphism-group
+  term:
+    en: automorphism group of a code
+    vi: nhóm tự đẳng cấu của mã
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [linear-code, permutation]
+- id: parity-check-matrix
+  term:
+    en: parity check matrix
+    vi: ma trận kiểm tra chẵn lẻ
+  forms:
+    en: [parity check matrices, check matrix]
+    vi: [các ma trận kiểm tra chẵn lẻ, ma trận kiểm tra]
+  home: D5/02-linear-codes/03-lcod-parity
+  prerequisites: [linear-code, null-space]
+- id: dual-code
+  term:
+    en: dual code
+    vi: mã đối ngẫu
+  forms:
+    en: [dual codes]
+    vi: [các mã đối ngẫu]
+  home: D5/02-linear-codes/04-lcod-dual
+  prerequisites: [linear-code, dot-product]
+- id: self-orthogonal-code
+  term:
+    en: self-orthogonal code
+    vi: mã tự trực giao
+  forms:
+    en: [self-orthogonal codes, doubly even code]
+    vi: [các mã tự trực giao, mã chẵn kép]
+  home: D5/02-linear-codes/04-lcod-dual
+  prerequisites: [dual-code]
+- id: self-dual-code
+  term:
+    en: self-dual code
+    vi: mã tự đối ngẫu
+  forms:
+    en: [self-dual codes]
+    vi: [các mã tự đối ngẫu]
+  home: D5/02-linear-codes/04-lcod-dual
+  prerequisites: [dual-code, self-orthogonal-code]
+- id: syndrome
+  term:
+    en: syndrome
+    vi: hội chứng
+  forms:
+    en: [syndromes]
+    vi: [các hội chứng]
+  home: D5/02-linear-codes/05-lcod-syndrome
+  prerequisites: [parity-check-matrix]
+- id: coset-leader
+  term:
+    en: coset leader
+    vi: đại diện lớp kề
+  forms:
+    en: [coset leaders]
+    vi: [các đại diện lớp kề]
+  home: D5/02-linear-codes/05-lcod-syndrome
+  prerequisites: [coset, hamming-weight]
+- id: standard-array
+  term:
+    en: standard array
+    vi: bảng chuẩn
+  forms:
+    en: [standard arrays]
+    vi: [các bảng chuẩn]
+  home: D5/02-linear-codes/05-lcod-syndrome
+  prerequisites: [coset-leader]

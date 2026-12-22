@@ -8,4 +8,4 @@ pages: 1002-1010
 year: 1947
 doi: 10.1090/S0002-9904-1947-08927-8
 open: true
-note: Proves that the mean return time to a state is the reciprocal of its stationary probability, and uses it on the Ehrenfest model.
+note: Cited for the formula for the mean return time to a set of a stationary sequence, which makes the mean return time to a state of a chain the reciprocal of its stationary probability.

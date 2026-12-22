@@ -1,0 +1,11 @@
+key: hurwitz1893
+type: article
+authors: [Adolf Hurwitz]
+title: Ueber algebraische Gebilde mit eindeutigen Transformationen in sich
+journal: Mathematische Annalen
+volume: 41
+year: 1893
+pages: 403-442
+doi: 10.1007/BF01443420
+open: false
+note: In German. Proves that a compact Riemann surface of genus g at least 2 has at most 84(g - 1) automorphisms, by the formula for the quotient map. It also studies the points that are now called Weierstrass points.

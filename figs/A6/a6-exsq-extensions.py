@@ -57,7 +57,7 @@ def draw(c, e, title):
     for m in e["mid"]:
         grp = e["g"](m)
         c.point((XS[1], ys[m]), r=1.8, color="accent" if grp == 1 else "ink")
-        c.label((XS[1], ys[m]), name(m), pos="above right", size="tiny", gap=1.6)
+        c.label((XS[1], ys[m]), name(m), pos="above right", size="tiny", gap=1.6, halo=True)
         c.arrow((XS[1] + 0.1, ys[m]), (XS[2] - 0.1, YE[grp]), color="muted", width=0.3)
     c.label((XS[1], -1.05), title, pos="center", size="footnotesize")
 

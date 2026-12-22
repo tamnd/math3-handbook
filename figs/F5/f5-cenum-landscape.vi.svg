@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.66pt" height="140.47pt" viewBox="0 0 286.66 140.47">
 <!-- figure f5-cenum-landscape from figs/F5/f5-cenum-landscape.py, function landscape; fig:cenum-landscape -->
-<metadata id="m3-figure">{"name": "f5-cenum-landscape", "source": "figs/F5/f5-cenum-landscape.py", "function": "landscape", "labels": ["fig:cenum-landscape"], "sha256": "ffd646c33e42baf8bc64c834c2c5c09949d4a36edd036fc9a1858be9ca5f9738", "alt": "A large frame marked all sets holds two overlapping ovals, c.e. on the left and co-c.e. on the right. The overlap is marked decidable and holds the empty set and the even numbers. The left part holds K and K_0; the right part holds the complements of K and K_0 and E. Outside both ovals, inside the frame, are Tot and Fin."}</metadata>
+<metadata id="m3-figure">{"name": "f5-cenum-landscape", "source": "figs/F5/f5-cenum-landscape.py", "function": "landscape", "labels": ["fig:cenum-landscape"], "sha256": "44c3b80dfb546380e7aed04169c030523e389db07367e5921b423d6d34a0403a", "alt": "A large frame marked all sets holds two overlapping ovals, c.e. on the left and co-c.e. on the right. The overlap is marked decidable and holds the empty set and the even numbers. The left part holds K and K_0; the right part holds the complements of K and K_0 and E. Outside both ovals, inside the frame, are Tot and Fin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,36 +154,36 @@
 <use xlink:href="#glyph-1-1" x="206.62" y="18.804"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-0-6" x="114.718" y="55.445"/>
-<use xlink:href="#glyph-0-7" x="118.212" y="55.445"/>
-<use xlink:href="#glyph-0-8" x="121.902" y="55.445"/>
-<use xlink:href="#glyph-0-9" x="125.48" y="55.445"/>
-<use xlink:href="#glyph-0-3" x="128.585" y="55.445"/>
+<use xlink:href="#glyph-0-6" x="114.718" y="67.588"/>
+<use xlink:href="#glyph-0-7" x="118.212" y="67.588"/>
+<use xlink:href="#glyph-0-8" x="121.902" y="67.588"/>
+<use xlink:href="#glyph-0-9" x="125.48" y="67.588"/>
+<use xlink:href="#glyph-0-3" x="128.585" y="67.588"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-0-10" x="132.518" y="55.445"/>
-<use xlink:href="#glyph-0-11" x="136.033" y="55.445"/>
-<use xlink:href="#glyph-0-12" x="137.916" y="55.445"/>
-<use xlink:href="#glyph-0-13" x="141.681" y="55.445"/>
+<use xlink:href="#glyph-0-10" x="132.518" y="67.588"/>
+<use xlink:href="#glyph-0-11" x="136.033" y="67.588"/>
+<use xlink:href="#glyph-0-12" x="137.916" y="67.588"/>
+<use xlink:href="#glyph-0-13" x="141.681" y="67.588"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-0-10" x="147.156" y="55.445"/>
-<use xlink:href="#glyph-0-14" x="150.672" y="55.445"/>
-<use xlink:href="#glyph-0-15" x="154.361" y="55.445"/>
-<use xlink:href="#glyph-0-16" x="157.842" y="55.445"/>
+<use xlink:href="#glyph-0-10" x="147.156" y="67.588"/>
+<use xlink:href="#glyph-0-14" x="150.672" y="67.588"/>
+<use xlink:href="#glyph-0-15" x="154.361" y="67.588"/>
+<use xlink:href="#glyph-0-16" x="157.842" y="67.588"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="135.218" y="76.182"/>
+<use xlink:href="#glyph-2-0" x="135.218" y="85.615"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="126.967" y="94.262"/>
-<use xlink:href="#glyph-0-18" x="129.676" y="94.262"/>
+<use xlink:href="#glyph-0-17" x="126.967" y="102.367"/>
+<use xlink:href="#glyph-0-18" x="129.676" y="102.367"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="134.915" y="94.262"/>
-<use xlink:href="#glyph-0-13" x="137.888" y="94.262"/>
-<use xlink:href="#glyph-0-19" x="141.626" y="94.262"/>
-<use xlink:href="#glyph-0-12" x="144.801" y="94.262"/>
+<use xlink:href="#glyph-0-16" x="134.915" y="102.367"/>
+<use xlink:href="#glyph-0-13" x="137.888" y="102.367"/>
+<use xlink:href="#glyph-0-19" x="141.626" y="102.367"/>
+<use xlink:href="#glyph-0-12" x="144.801" y="102.367"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="78.167" y="67.123"/>

@@ -22,7 +22,7 @@ def productive(c):
     c.polygon([(0, 0), (4.2, 0), (4.2, 2.4), (0, 2.4)], color="ink", width=0.5)
     c.label((0.1, 2.3), r"\mathbb{N}", pos="below right")
     c.polygon(oval(2.3, 1.15, 1.6, 0.9), fill=tint("accent", 0.85), color="accent", width=0.6)
-    c.label((3.6, 1.8), "Y", pos="center", color="accent")
+    c.label((3.5, 1.35), "Y", pos="center", color="accent")
     c.polygon(oval(1.8, 1.15, 0.75, 0.5), fill="white", color="ink", width=0.5)
     c.label((1.8, 1.15), "W_e", pos="center")
     c.point((3.2, 0.9), color="ink", r=2.0)

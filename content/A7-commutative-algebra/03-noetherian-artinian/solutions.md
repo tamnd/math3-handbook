@@ -81,7 +81,7 @@ $A$ is a quotient of $k[x, y]$, so it is Noetherian. A prime of $k[x, y]$ that c
 :::
 
 ::: solution exr:nart-square-zero
-Every element of $A$ is $c + u$ with $c \in k$ and $u \in \mathfrak{m}$, and $\mathfrak{m}^2 = 0$. An ideal other than $A$ contains no unit, so it lies in $\mathfrak{m}$, and it is a $k$-subspace. Conversely, if $V \subseteq \mathfrak{m}$ is a subspace and $v \in V$, then $(c + u)v = cv \in V$. For $k = \mathbb{F}_2$ the space $\mathfrak{m}$ has the four subspaces $0$, $(x)$, $(y)$, $(x + y)$ and $\mathfrak{m}$ itself, so $A$ has six ideals. A composition series is $0 \subseteq (x) \subseteq \mathfrak{m} \subseteq A$, of length $3$.
+Every element of $A$ is $c + u$ with $c \in k$ and $u \in \mathfrak{m}$, and $\mathfrak{m}^2 = 0$. An ideal other than $A$ contains no unit, so it lies in $\mathfrak{m}$, and it is a $k$-subspace. Conversely, if $V \subseteq \mathfrak{m}$ is a subspace and $v \in V$, then $(c + u)v = cv \in V$. For $k = \mathbb{F}_2$ the space $\mathfrak{m}$ has five subspaces: $0$, $(x)$, $(y)$, $(x + y)$ and $\mathfrak{m}$ itself. With $A$ itself this gives six ideals. A composition series is $0 \subseteq (x) \subseteq \mathfrak{m} \subseteq A$, of length $3$.
 :::
 
 ::: solution exr:nart-product-primes
