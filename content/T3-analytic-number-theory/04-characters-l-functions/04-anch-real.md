@@ -35,15 +35,15 @@ $$ \chi_D(2) = \begin{cases} 1 & \text{if } D \equiv 1 \pmod 8 , \\ -1 & \text{i
 
 *Step 4: the sign.* From the formulas, $\chi_{-4}(-1) = -1$, $\chi_8(-1) = 1$ and $\chi_{-8}(-1) = -1$. By @prop:rcp-jacobi-rules, $\chi_{p^*}(-1) = \big( \frac{-1}{p} \big) = (-1)^{\frac{p - 1}{2}}$, which is the sign of $p^*$. So part 2 holds for prime discriminants, and both sides of it are multiplicative.
 
-*Step 5: the symbol.* Let $n > 0$ be odd. Both sides of $\chi_D(n) = \big( \frac Dn \big)$ are multiplicative in $D$, so let $D$ be a prime discriminant. We have $\big( \frac{-4}{n} \big) = \big( \frac{-1}{n} \big) = \chi_{-4}(n)$ and $\big( \frac 8n \big) = \big( \frac 2n \big) = \chi_8(n)$, and their product is the case $-8$. For $D = p^*$ and $p \nmid n$ use @thm:rcp-jacobi-reciprocity:
+*Step 5: the symbol.* Let $n > 0$ be odd. Both sides of $\chi_D(n) = \big( \frac Dn \big)$ are multiplicative in $D$, so let $D$ be a prime discriminant. We have $\big( \frac{-4}{n} \big) = \big( \frac{-1}{n} \big) = \chi_{-4}(n)$ and $\big( \frac 8n \big) = \big( \frac 2n \big) = \chi_8(n)$, and their product is the case $-8$. Let $D = p^*$. For $p \mid n$ both sides are $0$, and for $p \nmid n$ use @thm:rcp-jacobi-reciprocity:
 $$ \Big( \frac{p^*}{n} \Big) = \Big( \frac{-1}{n} \Big)^{\frac{p - 1}{2}} \Big( \frac pn \Big) = (-1)^{\frac{p - 1}{2} \cdot \frac{n - 1}{2}} \Big( \frac pn \Big) = \Big( \frac np \Big) . $$
 For the prime $2$ and odd $D$, note that $\big( \frac 2p \big) = 1$ if $p \equiv \pm 1 \pmod 8$, that is $p^* \equiv 1 \pmod 8$, and $\big( \frac 2p \big) = -1$ if $p^* \equiv 5 \pmod 8$. Since $5 \cdot 5 \equiv 1$ modulo $8$, the product over the $p \mid D$ is $1$ for $D \equiv 1$ and $-1$ for $D \equiv 5$.
 :::
 
-So $\big( \frac Dn \big)$ is a function of $n$ with the period $|D|$. This is quadratic reciprocity in another form.
+So for odd $n > 0$ the symbol $\big( \frac Dn \big)$ depends only on $n$ modulo $|D|$.
 
 ::: example ex:anch-minus-163 (A character with many equal values)
-Let $D = -163$, a prime discriminant. Here $\chi_D(p) = -1$ for all twelve primes $p \le 37$, and $\chi_D(41) = \chi_D(43) = 1$. So for $n \le 40$, $\chi_D(n)$ is $1$ or $-1$ as the number of prime factors of $n$ is even or odd.
+Let $D = -163$, a prime discriminant. Here $\chi_D(p) = -1$ for all twelve primes $p \le 37$, and $\chi_D(41) = \chi_D(43) = 1$. So for $n \le 40$, $\chi_D(n)$ is $1$ or $-1$ as the number of prime factors of $n$, counted with multiplicity, is even or odd.
 :::
 
 In T2, $\chi_D$ is the character of the quadratic field with the discriminant $D$, and $\chi_D(p)$ says how the prime $p$ splits there.

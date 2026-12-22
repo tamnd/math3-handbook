@@ -113,7 +113,7 @@ There are $2^{\omega(r)}$ divisors $e$, where $\omega(r)$ is the number of prime
 The sums $\sum_{n \le x} \big( \frac{n}{1009} \big)$ for $0 \le x \le 1009$, on two scales. Left: the dashed lines are at $\pm\sqrt{1009} = \pm 31.8$, and the largest absolute value is $18$. Right: the dotted lines are at $\pm\sqrt q \log q = \pm 219.7$.
 :::
 
-The bound says something for an interval of length $N$ only if $N > \sqrt q \log q$. For $q = 100003$ the bound is $3640.8$ and the truth is $263$. The factor $\log q$ is probably too large, but some partial sum always reaches $\frac{\sqrt q}{2\pi}$ (@exr:anch-lower-sum).
+The bound says something for an interval of length $N$ only if $N > \sqrt q \log q$. For $q = 100003$ the bound is $3640.8$ and the truth is $263$. The factor $\log q$ is probably too large, but for primitive $\chi$ some partial sum reaches $\frac{\sqrt q}{2\pi}$ (@exr:anch-lower-sum).
 
 ::: check chk:anch-gauss-sums
 1. Let $\chi$ be the primitive character modulo $12$. Find $g(\chi)$ without adding four complex numbers.
