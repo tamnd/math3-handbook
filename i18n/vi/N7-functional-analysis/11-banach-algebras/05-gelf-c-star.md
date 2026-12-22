@@ -1,7 +1,7 @@
 ---
-title: "C*-đại số"
+title: "$C^*$-đại số"
 source: content/N7-functional-analysis/11-banach-algebras/05-gelf-c-star.md
-source_hash: "73e109b9"
+source_hash: "099c2e3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Nếu $a$ khả nghịch, thì $a^*$ khả nghịch, với $(a^*)^{-1} = (a^{-1}
 
 Trong ví dụ 2, nếu $T$ chuẩn tắc, thì mỗi đa thức theo $T$ và $T^*$ giao hoán với mọi đa thức khác như vậy, nên $C^*(T)$ giao hoán. Các phần tử tự liên hợp, chuẩn tắc và unita của $B(H)$ lần lượt là các toán tử [[self-adjoint-operator|tự liên hợp]], các [[normal-operator|toán tử chuẩn tắc]] và các [[unitary-operator|toán tử unita]].
 
-## Phổ trong một C*-đại số
+## Phổ trong một $C^*$-đại số
 
 Với các toán tử tự liên hợp, @thm:sptr-self-adjoint đã chỉ ra rằng phổ là thực, và @thm:sptr-normal-radius chỉ ra rằng $r(T) = \lVert T \rVert$ với $T$ chuẩn tắc. Cả hai sự kiện đều đúng trong mỗi C*-đại số. Các chứng minh chỉ dùng @eq:gelf-c-star.
 
