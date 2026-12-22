@@ -18,12 +18,12 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $r_j$ | the Rademacher functions | @sec:hlp-khinchin |
-| $A_p, B_p$ | the constants in Khinchin's inequality | @sec:hlp-khinchin |
 | $\Delta_j f$ | the piece of $f$ at the frequencies of size $2^j$ | @sec:hlp-decomposition |
 | $\Delta_{<j} f$ | the sum of the pieces below $j$ | @sec:hlp-decomposition |
-| $Sf$ | the square function | @sec:hlp-decomposition |
+| $Sf$ | the square function of $f$ | @sec:hlp-decomposition |
 | $S_I f$ | the part of $f$ with the frequencies in $I$ | @sec:hlp-sharp |
-| $D_j f$ | the sharp piece | @sec:hlp-sharp |
-| $g(f)$, $Af$ | the function $g$ of $f$ and the area integral | @sec:hlp-g-function |
+| $D_j f$ | the sharp piece of $f$ | @sec:hlp-sharp |
+| $g(f)$ | the function of Littlewood and Paley from the Poisson extension | @sec:hlp-g-function |
+| $Af$ | the area integral | @sec:hlp-g-function |
 | $[f]_\gamma$ | the Hölder seminorm | @sec:hlp-norms |
 | $V_j f$ | the smooth partial sum on the circle | @sec:hlp-lacunary |

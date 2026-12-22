@@ -12,7 +12,7 @@ $$ g(f)(x) = \Big( \int_0^\infty |\partial_t u(x, t)|^2 \, t \, dt \Big)^{1/2} ,
 Both have values in $[0, \infty]$ and are defined at every $x$. The derivative $\partial_t u$ is continuous in the half-space, so by Tonelli's theorem both are Borel functions. The function $g(f)(x)$ reads $\partial_t u$ on the vertical line over $x$, and the area integral $Af(x)$ reads it in the cone over $x$ in which we took nontangential limits. The factor $t^{1-n}$ keeps the units: a slice of the cone at the height $t$ has the measure $\omega_n t^n$. @fig:hlp-g-function shows the size of $t^{1/2} |\partial_t u|$, whose square $g(f)$ integrates.
 
 ::: figure fig:hlp-g-function {fig=n13-hlp-g-function width=0.95}
-Left: the Poisson extension $u(x, t)$ of $f = 1_{[-1, 1]}$. Right: $t^{1/2} |\partial_t u(x, t)|$, darker where it is larger. It is large over the two jumps of $f$. On the vertical line over $x$ the integral of its square is $g(f)(x)^2$.
+Left: the Poisson extension $u(x, t)$ of $f = 1_{[-1, 1]}$. Right: $t^{1/2} |\partial_t u(x, t)|$, darker where it is larger. It is large near the two jumps of $f$, on both sides of the vertical lines over them. On the vertical line over $x$ the integral of its square is $g(f)(x)^2$.
 :::
 
 For $p = 2$ we can compute the norm. The transform of $\partial_t u(\cdot, t)$ is $-2\pi |\xi| e^{-2\pi t |\xi|} \hat f(\xi)$. Plancherel's theorem and Tonelli's theorem give
