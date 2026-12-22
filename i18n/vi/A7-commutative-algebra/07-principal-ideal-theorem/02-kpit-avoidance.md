@@ -1,7 +1,7 @@
 ---
 title: "Tránh nguyên tố và độ cao"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/02-kpit-avoidance.md
-source_hash: "680349ea"
+source_hash: "937dc12c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Tích $a_2 \cdots a_n$ nằm ngoài iđêan nguyên tố $\mathfrak{p}_1$, vì k
 Chứng minh dùng việc các $\mathfrak{p}_i$ là nguyên tố. Với các iđêan không nguyên tố, khẳng định sai (@exr:kpit-avoidance-fails). Hình @fig:kpit-avoidance minh họa hai trường hợp.
 
 ::: figure fig:kpit-avoidance {fig=a7-kpit-avoidance width=0.75}
-Tránh nguyên tố. Một iđêan $I$ nằm trong hợp của ba iđêan nguyên tố thì nằm trong một trong số chúng. Trong (a), $I$ cắt cả ba và không nằm trong hợp của chúng: một phần tử $a$ nào đó của $I$ tránh được tất cả. Trong (b), $I$ nằm trong $\mathfrak{p}_2$.
+Tránh nguyên tố. Một iđêan $I$ nằm trong hợp của ba iđêan nguyên tố thì nằm trong một trong số chúng. Trong (a), $I$ không nằm trong iđêan nào trong ba iđêan, nên nó không nằm trong hợp của chúng: một phần tử $a$ nào đó của $I$ tránh được tất cả. Trong (b), $I$ nằm trong $\mathfrak{p}_2$.
 :::
 
 ## Độ cao của một iđêan

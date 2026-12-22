@@ -1,7 +1,7 @@
 ---
 title: "Thớ"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/08-kpit-fibres.md
-source_hash: "92a8d576"
+source_hash: "389da546"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cho $A$ là $k[x, y]$ địa phương hóa tại $(x, y)$, và $B$ là $k[x, u]$
 Ánh xạ $(x, u) \mapsto (x, xu)$ của @ex:kpit-blow-up. Các đường thẳng nằm ngang $u = c$ của mặt phẳng trong (a) đi đến các đường thẳng $y = cx$ qua gốc tọa độ trong (b). Đường thẳng $x = 0$, vẽ đậm, đi đến gốc tọa độ. Nó là thớ trên gốc tọa độ, có chiều $1$.
 :::
 
-Đẳng thức xảy ra trong @eq:kpit-fibre khi $\varphi$ có tính đi xuống, cho các iđêan nguyên tố của $B$ và co của chúng về $A$. Chương 12 chứng minh đẳng thức cho các đồng cấu phẳng, vốn có tính đi xuống. Vậy ánh xạ của @ex:kpit-blow-up không phẳng, và nó không có tính đi xuống.
+Đẳng thức xảy ra trong @eq:kpit-fibre khi $\varphi$ có tính đi xuống, cho các iđêan nguyên tố của $B$ và co của chúng về $A$. Chương 12 chứng minh đẳng thức cho các đồng cấu phẳng, vốn có tính đi xuống. Đẳng thức không xảy ra với ánh xạ của @ex:kpit-blow-up, nên ánh xạ này không có tính đi xuống, và do đó nó không phẳng.
 
 Hình @fig:kpit-map tổng hợp các kết quả của chương.
 

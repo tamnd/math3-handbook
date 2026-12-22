@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/solutions.md
-source_hash: "59594035"
+source_hash: "c4b00a2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Trong cả hai trường hợp, $a \in I$ không nằm trong $I_j$ nào. Điều
 :::
 
 ::: solution exr:kpit-avoidance-fails
-Vành $A$ có cơ sở $1, x, y$ trên $\mathbb{F}_2$, với $x^2 = xy = y^2 = 0$. Vậy $\mathfrak{m} = \{0, x, y, x + y\}$. Một bội của $x$ có dạng $(a + bx + cy)x = ax$ với $a \in \mathbb{F}_2$, nên $(x) = \{0, x\}$. Tương tự $(y) = \{0, y\}$ và $(x + y) = \{0, x + y\}$. Hợp của chúng là $\mathfrak{m}$, tập này có bốn phần tử và không nằm trong iđêan nào trong số đó. Các iđêan này không nguyên tố: $y \cdot y = 0$ nằm trong $(x)$ trong khi $y$ thì không, và tương tự cho các iđêan còn lại. Vậy không iđêan nào trong ba iđêan là nguyên tố, trong khi dạng mạnh hơn của @exr:kpit-avoidance chỉ cho phép nhiều nhất hai iđêan như vậy.
+Vành $A$ có cơ sở $1, x, y$ trên $\mathbb{F}_2$, với $x^2 = xy = y^2 = 0$. Vậy $\mathfrak{m} = \{0, x, y, x + y\}$. Một bội của $x$ có dạng $(a + bx + cy)x = ax$ với $a \in \mathbb{F}_2$, nên $(x) = \{0, x\}$. Tương tự $(y) = \{0, y\}$ và $(x + y) = \{0, x + y\}$. Hợp của chúng là $\mathfrak{m}$, tập này có bốn phần tử và không nằm trong iđêan nào trong số đó. Các iđêan này không nguyên tố: $y \cdot y = 0$ nằm trong $(x)$ trong khi $y$ thì không, và tương tự cho các iđêan còn lại. Vậy không iđêan nào trong ba iđêan là nguyên tố, trong khi dạng mạnh hơn của @exr:kpit-avoidance chỉ cho phép nhiều nhất hai iđêan không nguyên tố.
 :::
 
 ::: solution exr:kpit-local-finite
@@ -96,7 +96,7 @@ Xem $f = xy - zw$ như một đa thức bậc $1$ theo $x$ trên $R = k[y, z, w]
 :::
 
 ::: solution exr:kpit-height-quotient
-1. Viết $\bar A = A/(x)$ và $\bar{\mathfrak{p}} = \mathfrak{p}/(x)$, và cho $h = \operatorname{ht}(\bar{\mathfrak{p}})$. Theo @cor:kpit-local-finite, số này hữu hạn. Theo @thm:kpit-converse trong vành Noether $\bar A$, có $y_1, \dots, y_h \in \mathfrak{p}$ mà $\bar{\mathfrak{p}}$ là một iđêan nguyên tố tối tiểu trên các lớp của chúng. Cho $\mathfrak{q}$ là một iđêan nguyên tố với $(x, y_1, \dots, y_h) \subseteq \mathfrak{q} \subseteq \mathfrak{p}$. Khi đó $\mathfrak{q}/(x)$ là một iđêan nguyên tố của $\bar A$ chứa các lớp của các $y_i$ và nằm trong $\bar{\mathfrak{p}}$, nên $\mathfrak{q} = \mathfrak{p}$. Vậy $\mathfrak{p}$ là tối tiểu trên $h + 1$ phần tử, và $\operatorname{ht}(\mathfrak{p}) \le h + 1$ theo @thm:kpit-height.
+1. Viết $x = x_1$, $\bar A = A/(x)$ và $\bar{\mathfrak{p}} = \mathfrak{p}/(x)$, và cho $h = \operatorname{ht}(\bar{\mathfrak{p}})$. Theo @cor:kpit-local-finite, số này hữu hạn. Theo @thm:kpit-converse trong vành Noether $\bar A$, có $y_1, \dots, y_h \in \mathfrak{p}$ mà $\bar{\mathfrak{p}}$ là một iđêan nguyên tố tối tiểu trên các lớp của chúng. Cho $\mathfrak{q}$ là một iđêan nguyên tố với $(x, y_1, \dots, y_h) \subseteq \mathfrak{q} \subseteq \mathfrak{p}$. Khi đó $\mathfrak{q}/(x)$ là một iđêan nguyên tố của $\bar A$ chứa các lớp của các $y_i$ và nằm trong $\bar{\mathfrak{p}}$, nên $\mathfrak{q} = \mathfrak{p}$. Vậy $\mathfrak{p}$ là tối tiểu trên $h + 1$ phần tử, và $\operatorname{ht}(\mathfrak{p}) \le h + 1$ theo @thm:kpit-height.
 2. Trường hợp $n = 1$ là phần 1. Với $n \ge 2$, phần 1 cho $\operatorname{ht}(\mathfrak{p}) \le \operatorname{ht}(\mathfrak{p}/(x_1)) + 1$. Trong vành Noether $A/(x_1)$, iđêan nguyên tố $\mathfrak{p}/(x_1)$ chứa các lớp của $x_2, \dots, x_n$. Thương của $A/(x_1)$ theo các lớp đó là $A/I$, và ảnh của $\mathfrak{p}$ ở đó là $\mathfrak{p}/I$. Theo giả thiết quy nạp, $\operatorname{ht}(\mathfrak{p}/(x_1)) \le \operatorname{ht}(\mathfrak{p}/I) + n - 1$. Cộng lại ta được khẳng định. Khi $\mathfrak{p}$ là tối tiểu trên $I$, vế phải bằng $n$, và ta tìm lại được @thm:kpit-height.
 :::
 
