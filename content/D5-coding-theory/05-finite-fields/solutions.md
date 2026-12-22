@@ -122,7 +122,7 @@ For the words themselves, $v(x)^2 = v(x^2)$ over $\mathbb{F}_2$. So $v * v = v$ 
 ::: hint exr:ffc-zech-large
 1. In characteristic 2, $1 + (1 + g^i) = g^i$ gives the first rule, and $(1 + g^i)^2 = 1 + g^{2i}$ the second. For the third, divide $1 + g^i$ by $g^i$.
 2. We have $g^{10} = g^4 + 1$ and $g^8 = g^3 \cdot g^5 = g^5 + g^3 = g^3 + g^2 + 1$. So $g^{18} = (g^4 + 1)(g^3 + g^2 + 1) = g + 1$. By doubling, the 30 residues $i \ne 0$ form the six cosets of $1, 3, 5, 7, 11, 15$, and one value in each is enough. The value $Z(1) = 18$ gives $Z(18) = 1$ in the coset of 5 and $Z(30) = 17$ in that of 15. Then $Z(17) = 30$ is in the coset of 3, $Z(14) = Z(17) - 17 = 13$ in that of 7, and $Z(13) = 14$ in that of 11. Since $3 \equiv 2 \cdot 17$, $Z(3) = 2 Z(17) = 60 \equiv 29$.
-3. The numbers of classes are 6, 8 and 31, as `TestZechClasses` in `examples/D5/gf` finds.
+3. The numbers of classes are 4, 8 and 31, as `TestZechClasses` in `examples/D5/gf` finds.
 :::
 
 ::: solution exr:ffc-degree-eight

@@ -124,7 +124,7 @@ func TestZech(t *testing.T) {
 // TestZechClasses checks the three rules of exr:ffc-zech-large and counts the classes that they make of the residues
 // i != 0 modulo q-1.
 func TestZechClasses(t *testing.T) {
-	for q, want := range map[int]int{8: 1, 32: 1, 64: 6, 256: 8, 2048: 31} {
+	for q, want := range map[int]int{8: 1, 32: 1, 64: 4, 256: 8, 2048: 31} {
 		f, n := Of(q), q-1
 		z := func(i int) int {
 			v, ok := f.Zech(i % n)
