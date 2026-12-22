@@ -2080,6 +2080,8 @@ symbols:
         meaning: the degree of a divisor, the sum of its coefficients, or of a line bundle
       - scope: G6/06-riemann-roch
         meaning: the degree of a divisor, the sum of its coefficients, or of a holomorphic map or a polynomial
+      - scope: G7/07-bezout-theorem
+        meaning: the degree of a projective variety X, as deg X
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -3992,6 +3994,8 @@ symbols:
     local:
       - scope: G7/06-plane-curves
         meaning: the order of a function or a form G at a smooth point p of a curve, as ord_p(G)
+      - scope: G7/07-bezout-theorem
+        meaning: the order of a form G at a smooth point p of a curve, as ord_p(G)
   - latex: '\operatorname{ind}_{.}(.)'
     meaning: the index of a unit to the base of a primitive root, its discrete logarithm
     concept: discrete-logarithm
@@ -4504,6 +4508,8 @@ symbols:
         meaning: the Verma module of highest weight lambda, as M(lambda)
       - scope: P4/11-brownian-paths
         meaning: the largest increment of a path over a time h in [0, 1], as M(h)
+      - scope: G7/07-bezout-theorem
+        meaning: the graded module M with the degrees moved by a, as M(-a)
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -8466,6 +8472,8 @@ symbols:
     local:
       - scope: A7/09-hilbert-samuel
         meaning: the Hilbert polynomial of a graded module M
+      - scope: G7/07-bezout-theorem
+        meaning: the Hilbert polynomial of a projective variety X or of a graded module M, as P_X and P_M
   - latex: '\psi_{j,k}'
     meaning: the Haar function 2^{j/2} psi(2^j x - k) on [0, 1], with psi = 1 on [0, 1/2) and -1 on [1/2, 1)
     concept: complete-orthonormal-system
@@ -9441,6 +9449,9 @@ symbols:
     meaning: the residue of a meromorphic differential omega at a point p, as Res_p omega
     concept: residue-of-differential
     volume: G6
+    local:
+      - scope: G7/07-bezout-theorem
+        meaning: the resultant of two forms F and G with respect to the variable y, as Res_y(F, G)
   - latex: '\operatorname{per}_{.}'
     meaning: the period map of a closed 1-form omega, from H_1(X, Z) to C, as per_omega
     concept: period-of-closed-form
@@ -9530,6 +9541,8 @@ symbols:
       - scope: A9
         meaning: the multiplicity of the weight mu in the irreducible module L(lambda), as m_lambda(mu)
       - scope: G7/06-plane-curves
+        meaning: the multiplicity of the point p on the curve F, as m_p(F)
+      - scope: G7/07-bezout-theorem
         meaning: the multiplicity of the point p on the curve F, as m_p(F)
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
@@ -10985,6 +10998,29 @@ symbols:
   - latex: '\check{\mathbb{P}}^n'
     meaning: the dual projective space, whose points are the hyperplanes of projective n-space
     concept: dual-variety
+    volume: G7
+  # G7 Algebraic Varieties, Chapter 7
+  - latex: 'i_p(F, G)'
+    meaning: the intersection number of two plane curves F and G at a point p, the dimension of the local ring of the plane at p modulo F and G
+    concept: intersection-number-plane-curves
+    volume: G7
+  - latex: '(F, G)_p'
+    meaning: the ideal that two forms F and G generate in the local ring of the plane at p
+    concept: intersection-number-plane-curves
+    volume: G7
+  - latex: 'S_m'
+    meaning: the part of degree m of the ring S = k[x, y, z], the forms of degree m with 0
+    volume: G7
+  - latex: 'A_m'
+    meaning: the part of degree m of a graded ring A
+    volume: G7
+  - latex: '\deg X'
+    meaning: the degree of a projective variety X, (dim X)! times the leading coefficient of its Hilbert polynomial
+    concept: degree-of-projective-variety
+    volume: G7
+  - latex: 'i_Z(X, F)'
+    meaning: the multiplicity of a component Z of the intersection of a projective variety X with the hypersurface F = 0
+    concept: degree-of-projective-variety
     volume: G7
   # A7 Commutative Algebra, Chapter 11
   - latex: '\operatorname{edim} .'
