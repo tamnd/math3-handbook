@@ -1,0 +1,8 @@
+key: dimitrov2019
+type: preprint
+authors: [Vesselin Dimitrov]
+title: A proof of the Schinzel-Zassenhaus conjecture on polynomials
+year: 2019
+arxiv: "1912.12545"
+open: true
+note: Theorem 1 says that an irreducible monic integer polynomial of degree n > 1 that is not cyclotomic has a root of absolute value at least 2^(1/(4n)).

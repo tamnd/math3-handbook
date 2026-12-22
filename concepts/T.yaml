@@ -1543,3 +1543,82 @@
     vi: [các đường cong Frey]
   home: T4/12-bsd-modularity/05-bsdm-fermat
   prerequisites: [fermat-last-theorem, elliptic-curve-field, curve-conductor]
+# T2 Algebraic Number Theory, Chapter 1
+- id: number-field
+  term:
+    en: number field
+    vi: trường số
+  forms:
+    en: [number fields, algebraic number field, algebraic number fields]
+    vi: [các trường số, trường số đại số]
+  home: T2/01-number-fields/02-nfld-fields
+  prerequisites: [extension-degree, primitive-element-theorem]
+  mathlib: NumberField
+- id: ring-of-integers
+  term:
+    en: ring of integers
+    vi: vành các số nguyên
+  forms:
+    en: [rings of integers, integer of a number field, integers of a number field]
+    vi: [các vành số nguyên, số nguyên của một trường số]
+  home: T2/01-number-fields/03-nfld-integers
+  prerequisites: [number-field, integral-closure, element-minimal-polynomial]
+  mathlib: NumberField.RingOfIntegers
+- id: signature-number-field
+  term:
+    en: signature of a number field
+    vi: ký số của trường số
+  forms:
+    en: [signatures of number fields, real embedding, real embeddings]
+    vi: [ký số của các trường số, phép nhúng thực]
+  home: T2/01-number-fields/04-nfld-embeddings
+  prerequisites: [number-field, separable-extension, complex-conjugation]
+- id: totally-real-field
+  term:
+    en: totally real field
+    vi: trường hoàn toàn thực
+  forms:
+    en: [totally real fields, totally real]
+    vi: [các trường hoàn toàn thực, hoàn toàn thực]
+  home: T2/01-number-fields/04-nfld-embeddings
+  prerequisites: [signature-number-field]
+  mathlib: NumberField.IsTotallyReal
+- id: integral-basis
+  term:
+    en: integral basis
+    vi: cơ sở nguyên
+  forms:
+    en: [integral bases]
+    vi: [các cơ sở nguyên]
+  home: T2/01-number-fields/05-nfld-basis
+  prerequisites: [ring-of-integers, field-trace, free-module]
+  mathlib: NumberField.integralBasis
+- id: power-integral-basis
+  term:
+    en: power integral basis
+    vi: cơ sở nguyên lũy thừa
+  forms:
+    en: [power integral bases, monogenic field, monogenic fields]
+    vi: [các cơ sở nguyên lũy thừa, trường đơn sinh]
+  home: T2/01-number-fields/05-nfld-basis
+  prerequisites: [integral-basis]
+- id: house-of-integer
+  term:
+    en: house of an algebraic integer
+    vi: nhà của số nguyên đại số
+  forms:
+    en: [houses of algebraic integers]
+    vi: [nhà của các số nguyên đại số]
+  home: T2/01-number-fields/06-nfld-house
+  prerequisites: [ring-of-integers, signature-number-field]
+  mathlib: NumberField.house
+- id: kronecker-theorem-unit-disc
+  term:
+    en: Kronecker's theorem on conjugates
+    vi: định lý Kronecker về các liên hợp
+  forms:
+    en: [Kronecker's theorem on roots of unity]
+    vi: [định lý Kronecker về căn của đơn vị]
+  home: T2/01-number-fields/06-nfld-house
+  prerequisites: [house-of-integer, root-of-unity]
+  mathlib: NumberField.Embeddings.pow_eq_one_of_norm_le_one

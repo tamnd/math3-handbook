@@ -1010,7 +1010,7 @@ The P4 front and back matter chose these words. The registry gives phân phối 
 | explosion, explosion time; network (of queues) | sự bùng nổ, thời điểm bùng nổ; mạng hàng đợi |
 | renewal function, renewal reward, renewal equation, residual life | hàm đổi mới, phần thưởng đổi mới, phương trình đổi mới, thời gian còn lại (as P3) |
 | arithmetic law (renewal theory) | phân phối có dạng lưới |
-| total progeny, offspring law, criticality, several types | tổng số hậu duệ, phân phối số con, tính tới hạn, nhiều kiểu |
+| total progeny, offspring law, criticality, several types | tổng số con cháu, phân phối của số con, tính tới hạn, nhiều loại |
 | epidemic, basic reproduction number, family line, male line | dịch bệnh, số sinh sản cơ bản, dòng họ, dòng nam |
 | covariance function, spectral measure, Gaussian process regression | hàm hiệp phương sai, độ đo phổ, hồi quy quá trình Gauss |
 | Wiener's series, Kolmogorov-Chentsov theorem, Blumenthal's law | chuỗi Wiener, định lý Kolmogorov-Chentsov, luật Blumenthal |
@@ -1104,6 +1104,29 @@ P4 Chapter 6 (continuous-time Markov chains and queues) chose these words. The r
 | reversed Q-matrix; equilibrium | ma trận Q đảo thời gian; trạng thái cân bằng |
 | arrival; departure; flow into, out of | lần đến; lần rời đi; dòng chảy vào, ra |
 | difference quotient; integral test | tỉ sai phân; tiêu chuẩn tích phân |
+
+P4 Chapter 7 (renewal theory) chose these words. The registry gives quá trình đổi mới, hàm đổi mới, định lý đổi mới sơ cấp, phương trình đổi mới, định lý đổi mới Blackwell, khả tích Riemann trực tiếp, định lý đổi mới then chốt, định lý đổi mới có thưởng, quá trình tái sinh, định luật Little, hàng đợi M/G/1 and định lý giới hạn trung tâm cho xích Markov. The six registry entries of this chapter that said "định lí" now say "định lý", as everywhere else. Residual life is thời gian còn lại, as in the P4 front matter. A weather record is chuỗi số liệu. As in Chapters 5 and 6, an arrival rate is cường độ.
+
+| English | Vietnamese |
+|---|---|
+| residual life; age; inspection paradox | thời gian còn lại; tuổi; nghịch lý kiểm tra |
+| arithmetic (lattice) law; span | phân phối có dạng lưới; bước |
+| locally bounded; upper sum; lower sum | bị chặn địa phương; tổng trên; tổng dưới |
+| size-biased law; reward; cycle | phân phối thiên lệch theo kích thước; phần thưởng; chu kỳ |
+| regeneration times; block sum; Foster's criterion | các thời điểm tái sinh; tổng khối; tiêu chuẩn Foster |
+| Pollaczek-Khinchine formula; load; drift | công thức Pollaczek-Khinchine; cường độ tải; độ trôi |
+| standardized count; geometric tails; fluctuations | số đếm chuẩn hóa; đuôi hình học; dao động |
+
+P4 Chapter 8 (branching processes) chose these words. The registry gives quá trình phân nhánh, tổng số con cháu and quá trình phân nhánh nhiều loại, and the P4 front and back matter now use the same words in place of tổng số hậu duệ and nhiều kiểu. The words of an epidemic follow the N4 chapter: dễ nhiễm, đang nhiễm, đã hồi phục.
+
+| English | Vietnamese |
+|---|---|
+| line (of descent); individual; founder; descendants | dòng họ, dòng; cá thể; cá thể gốc; con cháu |
+| spine; tree with a spine; change of law | xương sống; cây có xương sống; phép đổi phân phối |
+| Lotka's law; Yaglom's law; Borel law; Dwass's formula | phân phối Lotka; định luật Yaglom; phân phối Borel; công thức Dwass |
+| scaled size; mean matrix; singular process | kích thước co giãn; ma trận trung bình; quá trình suy biến |
+| susceptible; infective; recovered; immune | dễ nhiễm; đang nhiễm; đã hồi phục; miễn dịch |
+| final size; outbreak; case; contact | quy mô cuối cùng; đợt bùng phát; ca; tiếp xúc |
 
 ### 5.6 Category theory (F6)
 
