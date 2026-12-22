@@ -10938,7 +10938,7 @@
   forms:
     en: [measure-preserving maps, measure-preserving transformation]
     vi: [phép biến đổi bảo toàn độ đo]
-  home: N16/01-systems/02-mps-systems
+  home: N16/01-measure-preserving/02-mps-systems
   prerequisites: [image-measure]
   mathlib: MeasureTheory.MeasurePreserving
 - id: measure-preserving-system
@@ -10948,7 +10948,7 @@
   forms:
     en: [measure-preserving systems]
     vi: [các hệ bảo toàn độ đo]
-  home: N16/01-systems/02-mps-systems
+  home: N16/01-measure-preserving/02-mps-systems
   prerequisites: [measure-preserving-map]
   mathlib: MeasureTheory.MeasurePreserving
 - id: standard-probability-space
@@ -10958,7 +10958,7 @@
   forms:
     en: [standard probability spaces, Lebesgue-Rokhlin space]
     vi: [không gian Lebesgue-Rokhlin]
-  home: N16/01-systems/02-mps-systems
+  home: N16/01-measure-preserving/02-mps-systems
   prerequisites: [borel-set, radon-measure]
   mathlib: none
 - id: toral-endomorphism
@@ -10968,7 +10968,7 @@
   forms:
     en: [toral endomorphisms]
     vi: [các tự đồng cấu của hình xuyến]
-  home: N16/01-systems/03-mps-torus
+  home: N16/01-measure-preserving/03-mps-torus
   prerequisites: [measure-preserving-map]
   mathlib: none
 - id: bernoulli-shift
@@ -10978,7 +10978,7 @@
   forms:
     en: [Bernoulli shifts]
     vi: [các phép dịch Bernoulli]
-  home: N16/01-systems/04-mps-shifts
+  home: N16/01-measure-preserving/04-mps-shifts
   prerequisites: [shift-map, cylinder-set, measure-preserving-system]
   mathlib: none
 - id: markov-shift
@@ -10988,7 +10988,7 @@
   forms:
     en: [Markov shifts]
     vi: [các phép dịch Markov]
-  home: N16/01-systems/04-mps-shifts
+  home: N16/01-measure-preserving/04-mps-shifts
   prerequisites: [bernoulli-shift, stationary-distribution]
   mathlib: none
 - id: transfer-operator
@@ -10998,7 +10998,7 @@
   forms:
     en: [transfer operators, Perron-Frobenius operator, Ruelle operator]
     vi: [toán tử Perron-Frobenius]
-  home: N16/01-systems/05-mps-density
+  home: N16/01-measure-preserving/05-mps-density
   prerequisites: [measure-preserving-map]
   mathlib: none
 - id: skew-product
@@ -11008,7 +11008,7 @@
   forms:
     en: [skew products]
     vi: [các tích lệch]
-  home: N16/01-systems/06-mps-constructions
+  home: N16/01-measure-preserving/06-mps-constructions
   prerequisites: [measure-preserving-system, product-measure]
   mathlib: none
 - id: factor-of-system
@@ -11018,7 +11018,7 @@
   forms:
     en: [factors of a system]
     vi: [các nhân tử của một hệ]
-  home: N16/01-systems/06-mps-constructions
+  home: N16/01-measure-preserving/06-mps-constructions
   prerequisites: [measure-preserving-system]
   mathlib: none
 - id: natural-extension
@@ -11028,7 +11028,7 @@
   forms:
     en: [natural extensions]
     vi: [các mở rộng tự nhiên]
-  home: N16/01-systems/06-mps-constructions
+  home: N16/01-measure-preserving/06-mps-constructions
   prerequisites: [factor-of-system, standard-probability-space]
   mathlib: none
 - id: koopman-operator
@@ -11038,7 +11038,7 @@
   forms:
     en: [Koopman operators]
     vi: [các toán tử Koopman]
-  home: N16/01-systems/07-mps-koopman
+  home: N16/01-measure-preserving/07-mps-koopman
   prerequisites: [measure-preserving-system, unitary-operator]
   mathlib: MeasureTheory.Lp.compMeasurePreserving
 - id: ergodic-system
@@ -11048,7 +11048,7 @@
   forms:
     en: [ergodic systems, ergodic transformation]
     vi: [các hệ ergodic, phép biến đổi ergodic]
-  home: N16/01-systems/08-mps-ergodic
+  home: N16/01-measure-preserving/08-mps-ergodic
   prerequisites: [measure-preserving-system, invariant-set]
   mathlib: Ergodic
 - id: ulam-method
@@ -11058,6 +11058,6 @@
   forms:
     en: [method of Ulam]
     vi: [phương pháp của Ulam]
-  home: N16/01-systems/09-mps-computing
+  home: N16/01-measure-preserving/09-mps-computing
   prerequisites: [transfer-operator, stochastic-matrix]
   mathlib: none
