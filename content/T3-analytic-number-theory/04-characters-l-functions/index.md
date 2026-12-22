@@ -17,10 +17,9 @@ After this chapter you can:
 - write down all characters modulo $q$, and write one residue class as a mean over them;
 - find the conductor of a character, and find the primitive character behind it;
 - list the real primitive characters, and compute their values by the Jacobi symbol;
-- compute the absolute value of a Gauss sum, and the exact value for a real character;
-- bound the sum of a character over any interval by $\sqrt q \log q$;
+- compute the Gauss sum of a real character, and bound a sum of $\chi(n)$ over any interval;
 - continue $L(s, \chi)$ to the whole plane, and prove its functional equation;
-- write $L'(s, \chi)/L(s, \chi)$ as a sum over zeros, and find the first zeros with a computer.
+- write $\frac{L'}{L}(s, \chi)$ as a sum over zeros, and find the first zeros with a computer.
 
 ## Prerequisites
 

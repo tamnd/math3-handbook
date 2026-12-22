@@ -75,16 +75,7 @@ p := zeta.Power(float64(q), s)
 return p * value, cmplx.Abs(p) * bound
 ```
 
-The table has approximations of $L(1, \chi_{-4}) = \frac\pi4 = 0.785398163397\ldots$
-
-| $N$ | $K$ | result | bound for the error |
-|---|---|---|---|
-| $1$ | $1$ | $0.785886766638$ | $1.1 \cdot 10^{-3}$ |
-
-| $5$ | $2$ | $0.785398144337$ | $7.5 \cdot 10^{-8}$ |
-| $5$ | $5$ | $0.785398163404$ | $1.6 \cdot 10^{-11}$ |
-
-The first $1000$ terms of Leibniz's series give only $0.784898$. The cost is about $\varphi(q) (N + K)$ steps, and $N$ must be a little larger than $\frac{|t|}{2}$, as in Section 2.9.
+For $L(1, \chi_{-4}) = \frac\pi4 = 0.785398163397\ldots$ and $N = K = 5$ the program gives $0.785398163404$ with the bound $1.6 \cdot 10^{-11}$. The cost is about $\varphi(q) (N + K)$ steps, and $N$ must be a little larger than $\frac{|t|}{2}$, as in Section 2.9.
 
 ## Zeros
 
@@ -108,10 +99,10 @@ return func(t float64) float64 {
 | $5$ | $0.430409$ | $0.231751$ | $6.648453$, $9.831444$ |
 | $-163$ | $0.246069$ | $0.068532$ | $0.202901$, $2.368534$, $4.055069$ |
 
-For $\zeta$ the first zero is at $14.13$. For $D = -163$ the first zero is far below all others (@fig:anch-real-line), and a search can miss it. With steps of length $\frac12$ from $t = -\frac14$ the zeros $\pm 0.202901$ are in the same step, and $Z$ has the same sign at both ends. So begin at $t = 0$, and compute $L(\frac12, \chi)$ first: a small value is a warning.
+For $D = -163$ the first zero is near $0$ (@fig:anch-real-line), and a search can miss it. With steps of length $\frac12$ from $t = -\frac14$ the zeros $\pm 0.202901$ are in the same step, and $Z$ has the same sign at both ends. So begin at $t = 0$.
 
 ::: figure fig:anch-real-line {fig=t3-anch-real-line width=0.85}
-$L(\sigma, \chi_D)$ for $0 \le \sigma \le 2$ and $D = -4$ (solid), $-3$ (dashed), $5$ (dotted) and $-163$ (dash-dotted). The dots are the values at $\sigma = 1$. No curve reaches $0$ for $\sigma > 0$. The last one stays below $0.25$ from $\frac12$ to $1$.
+$L(\sigma, \chi_D)$ for $0 \le \sigma \le 2$ and $D = -4$ (solid), $-3$ (dashed), $5$ (dotted) and $-163$ (dash-dotted). The dots are the values at $\sigma = 1$. No curve reaches $0$ for $\sigma > 0$, but the last one stays below $0.25$ from $\frac12$ to $1$.
 :::
 
 By @thm:argp-argument-principle the number of zeros of $\xi(s, \chi)$ in a rectangle is the number of turns of $\xi(s, \chi)$ around $0$ on the boundary. For $\chi_{-4}$ and the rectangle $-\frac12 \le \sigma \le \frac32$, $0 \le t \le 30$ the program counts $10$ turns, and $Z$ has $10$ changes of sign for $0 < t < 30$. So all zeros up to the height $30$ are on the critical line and simple. This is not a proof, because the rounding errors are not bounded. Section 7.7 has a formula for the number of zeros.
@@ -119,5 +110,4 @@ By @thm:argp-argument-principle the number of zeros of $\xi(s, \chi)$ in a recta
 ::: check chk:anch-computing
 1. How many steps does @alg:anch-l-value need for $L(\frac12 + 100i, \chi)$ with $q = 100$, roughly?
 2. For complex $\chi$, why must a search for zeros also use negative $t$?
-3. Why can the program compare $\chi^2$ with $\chi_0$ exactly, although it uses floating-point numbers for $L(s, \chi)$?
 :::

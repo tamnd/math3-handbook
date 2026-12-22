@@ -29,17 +29,15 @@ For the principal character this is $L(s, \chi_0) = \zeta(s) \prod_{p \mid q} (1
 ::: proof
 Part 1 is @thm:ands-euler-product, since $|\chi(n)| \le 1$ and $\chi$ is completely multiplicative.
 
-For part 2 let $A(t) = \sum_{x < n \le t} \chi(n)$. By @eq:anch-trivial-sum, $|A(t)| \le q$. By partial summation (@thm:ands-partial-summation) the sum over $x < n \le y$ is $A(y) y^{-s} + s \int_x^y A(t) t^{-s - 1} \, dt$. As $y \to \infty$ the first term tends to $0$, and the integral converges absolutely and is at most $q \frac{x^{-\sigma}}{\sigma}$. This gives the first bound, and $A(t) = \sum_{n \le t} \chi(n)$ with $x = 1$ gives the second one. By @thm:ands-convergence the sum is holomorphic for $\sigma > 0$.
+For part 2 let $A(t) = \sum_{x < n \le t} \chi(n)$. By @eq:anch-trivial-sum, $|A(t)| \le q$. By partial summation (@thm:ands-partial-summation) the sum over $x < n \le y$ is $A(y) y^{-s} + s \int_x^y A(t) t^{-s - 1} \, dt$. As $y \to \infty$ the first term tends to $0$, and the integral of the absolute values is at most $q \frac{x^{-\sigma}}{\sigma}$. This gives the first bound, and $A(t) = \sum_{n \le t} \chi(n)$ with $x = 1$ gives the second one. By @thm:ands-convergence the sum is holomorphic for $\sigma > 0$.
 
 For part 3 compare the Euler products. If $p \nmid q$, then $\chi(p) = \chi^*(p)$. If $p \mid q$, the finite product cancels the factor of $L(s, \chi^*)$.
 :::
 
-So all facts about $L(s, \chi)$ follow from facts about primitive characters and a finite product, which is not $0$ for $\sigma > 0$.
-
 ::: example ex:anch-l-one (Two values at 1)
 By @thm:ands-convergence, $L(1, \chi)$ is the limit of $L(s, \chi)$ as $s$ decreases to $1$. For $\chi_{-4}$ it is Leibniz's series
 $$ L(1, \chi_{-4}) = 1 - \tfrac13 + \tfrac15 - \tfrac17 + \cdots = \tfrac\pi4 = 0.785398\ldots $$
-For $\chi_5$ use @eq:anch-chi-expansion with $g(\chi_5) = \sqrt5$. The series $\sum_{n \ge 1} \frac{e(n\theta)}{n}$ is $-\log(1 - e(\theta))$ if $\theta$ is not an integer, with the real part $-\log(2 \sin \pi\theta)$ for $0 < \theta < 1$. So
+For $\chi_5$ use @eq:anch-chi-expansion with $g(\chi_5) = \sqrt5$. For $0 < \theta < 1$ the series $\sum_{n \ge 1} \frac{e(n\theta)}{n}$ is $-\log(1 - e(\theta))$, with the real part $-\log(2 \sin \pi\theta)$. So
 $$ L(1, \chi_5) = - \frac{1}{\sqrt5} \sum_{a = 1}^4 \chi_5(a) \log\Big( 2 \sin \frac{\pi a}{5} \Big) = \frac{2}{\sqrt5} \log \frac{\sin(2\pi/5)}{\sin(\pi/5)} = \frac{2}{\sqrt5} \log \frac{1 + \sqrt5}{2} = 0.430409\ldots $$
 The last step is $\frac{\sin 2x}{\sin x} = 2 \cos x$ and $2 \cos \frac\pi5 = \frac{1 + \sqrt5}{2}$. @exr:anch-l-one-odd has a formula for all odd characters.
 :::
@@ -50,10 +48,10 @@ A character is constant on each class $a$ modulo $q$. So $L(s, \chi)$ is a finit
 
 ::: definition def:anch-hurwitz (Hurwitz zeta function)
 For $0 < a \le 1$ and $\sigma > 1$ the **Hurwitz zeta function** is
-$$ \zeta(s, a) = \sum_{n = 0}^\infty \frac{1}{(n + a)^s} . $$ {#eq:anch-hurwitz}
+$$ \zeta(s, a) = \sum_{n = 0}^\infty \frac{1}{(n + a)^s} . $$
 :::
 
-So $\zeta(s, 1) = \zeta(s)$ and $\zeta(s, \frac12) = \sum_{n \ge 0} \frac{2^s}{(2n + 1)^s} = (2^s - 1) \zeta(s)$. For every character $\chi$ modulo $q$ and $\sigma > 1$
+So $\zeta(s, 1) = \zeta(s)$ and $\zeta(s, \frac12) = \sum_{n \ge 0} \frac{2^s}{(2n + 1)^s} = (2^s - 1) \zeta(s)$ (@fig:anch-hurwitz). For every character $\chi$ modulo $q$ and $\sigma > 1$
 $$ L(s, \chi) = q^{-s} \sum_{a = 1}^q \chi(a) \, \zeta\Big( s, \frac aq \Big) . $$ {#eq:anch-l-hurwitz}
 
 The Euler-Maclaurin formula of Section 2.3 works for $\zeta(s, a)$ too. Let $T_k(s, x) = \frac{B_{2k}}{(2k)!} \, s (s + 1) \cdots (s + 2k - 2) \, x^{1 - s - 2k}$, the term @eq:anzf-em-term with the real number $x > 0$ in place of $N$.
@@ -70,7 +68,7 @@ $$ \zeta(s, a) = \sum_{n = 0}^{N - 1} \frac{1}{(n + a)^s} + \frac{x^{1 - s}}{s -
 ::: proof
 Use the proof of @thm:anzf-zeta-em for $f(u) = (u + a)^{-s}$ on $[N, \infty)$ in place of $u^{-s}$. Steps 1 and 2 give @eq:anch-hurwitz-em with
 $$ R = \frac{s (s + 1) \cdots (s + 2K + 1)}{(2K + 2)!} \int_N^\infty \frac{B_{2K + 2} - \tilde B_{2K + 2}(u)}{(u + a)^{s + 2K + 2}} \, du , $$
-which is holomorphic for $\sigma > -2K - 1$. Steps 3 and 4 use that $u \mapsto (u + a)^{-\sigma - 2K - 2}$ is positive, decreasing and convex, and that $N$ is an integer. They give the bound. The only pole is that of $\frac{x^{1 - s}}{s - 1}$, with the residue $1$.
+which is holomorphic for $\sigma > -2K - 1$. Steps 3 and 4 give the bound, since $(u + a)^{-\sigma - 2K - 2}$ is positive, decreasing and convex in $u$. The only pole is that of $\frac{x^{1 - s}}{s - 1}$, with the residue $1$.
 
 Part 2 follows from @eq:anch-l-hurwitz. At $s = 1$ the residue of the right side is $\frac1q \sum_a \chi(a)$, which is $0$ for $\chi \neq \chi_0$ and $\frac{\varphi(q)}{q}$ for $\chi_0$. The formulas hold everywhere by @thm:cif-identity.
 
@@ -104,11 +102,10 @@ First let $\sigma \ge \frac12$. Cut the series at $x = q(|t| + 2) = e^{\mathcal{
 
 Now let $\sigma < \frac12$. Then $\mathcal{L} < 2c$, so $q$ and $|t|$ are bounded in terms of $c$. Also $\sigma \ge 1 - c$, because $q \ge 3$ and $\mathcal{L} > 1$. So $s$ lies in a compact set, and there are finitely many characters $\chi$. Hence $|L(s, \chi)|$ is bounded in terms of $c$.
 
-For the derivative use Cauchy's estimate @eq:cif-estimates on the circle with the center $s$ and the radius $\frac{1}{\mathcal{L}} < 1$. For a point $s'$ on it let $\mathcal{L}'$ be the number @eq:anch-script-l at $s'$. Then $|t'| \le |t| + 1$ and $\mathcal{L}' \le \mathcal{L} + \log\frac32 \le 2\mathcal{L}$. So $\sigma' \ge 1 - \frac{c + 1}{\mathcal{L}} \ge 1 - \frac{2c + 2}{\mathcal{L}'}$. By the first part with $2c + 2$ in place of $c$, $|L(s', \chi)| = O_c(\mathcal{L})$. Hence $|L'(s, \chi)| \le \mathcal{L} \cdot O_c(\mathcal{L})$.
+For the derivative use Cauchy's estimate @eq:cif-estimates on the circle with the center $s$ and the radius $\frac{1}{\mathcal{L}} < 1$. For a point $s'$ on it let $\mathcal{L}'$ be the number @eq:anch-script-l. Then $|t'| \le |t| + 1$ and $\mathcal{L}' \le \mathcal{L} + \log\frac32 \le 2\mathcal{L}$. So $\sigma' \ge 1 - \frac{c + 1}{\mathcal{L}} \ge 1 - \frac{2c + 2}{\mathcal{L}'}$. By the first part with $2c + 2$ in place of $c$, $L(s', \chi) = O_c(\mathcal{L})$.
 :::
 
 ::: check chk:anch-l-functions
 1. Let $\chi$ be the character modulo $6$ that is induced from $\chi_{-3}$. Find $L(0, \chi)$ in two ways.
-2. How many terms of $\sum \chi_{-4}(n) \frac1n$ does @eq:anch-l-tail ask for if the error must be below $10^{-6}$?
-3. Why is $L(s, \chi)$ entire for $\chi \neq \chi_0$, although each $\zeta(s, \frac aq)$ has a pole?
+2. Why is $L(s, \chi)$ entire for $\chi \neq \chi_0$, although each $\zeta(s, \frac aq)$ has a pole?
 :::

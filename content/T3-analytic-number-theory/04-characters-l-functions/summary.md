@@ -18,16 +18,13 @@ title: Summary
 | Symbol | Meaning | Section |
 |---|---|---|
 | $\chi_0$ | the principal character modulo $q$ | 4.2 |
-
 | $\chi^*$, $q^*$ | the primitive character that induces $\chi$, and its modulus | 4.3 |
 | $\varphi^*(q)$ | the number of primitive characters modulo $q$ | 4.3 |
 | $\chi_D$ | the real primitive character of the discriminant $D$ | 4.4 |
 | $g(\chi)$ | the Gauss sum of $\chi$ | 4.5 |
 | $L(s, \chi)$ | the L-function of $\chi$ | 4.6 |
-
 | $\mathcal{L}$ | $\log(q (\lvert t \rvert + 2))$ | 4.6 |
 | $a$ | $0$ for an even character and $1$ for an odd one | 4.7 |
-
 | $W(\chi)$ | the root number of $\chi$ | 4.7 |
 | $\xi(s, \chi)$ | the completed L-function | 4.7 |
 | $B(\chi)$ | the constant in the product | 4.8 |

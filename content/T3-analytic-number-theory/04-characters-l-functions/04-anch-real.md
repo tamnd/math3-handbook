@@ -7,7 +7,7 @@ A **real character** is a character whose values are $0$, $1$ and $-1$. The Lege
 ## Building blocks
 
 We need three characters at the prime $2$. For odd $n$ let
-$$ \chi_{-4}(n) = (-1)^{\frac{n - 1}{2}} , \qquad \chi_8(n) = (-1)^{\frac{n^2 - 1}{8}} , \qquad \chi_{-8}(n) = \chi_{-4}(n) \, \chi_8(n) , $$ {#eq:anch-chi-two}
+$$ \chi_{-4}(n) = (-1)^{\frac{n - 1}{2}} , \qquad \chi_8(n) = (-1)^{\frac{n^2 - 1}{8}} , \qquad \chi_{-8}(n) = \chi_{-4}(n) \, \chi_8(n) , $$
 and let the values at even $n$ be $0$. At $n = 1, 3, 5, 7$ the values of $\chi_8$ are $1, -1, -1, 1$. For an odd prime $p$ put $p^* = (-1)^{\frac{p - 1}{2}} p$ and $\chi_{p^*}(n) = \big( \frac np \big)$. So $p^* \equiv 1 \pmod 4$. For example $3^* = -3$ and $5^* = 5$.
 
 ::: definition def:anch-fundamental (Fundamental discriminants)
@@ -22,7 +22,7 @@ The factors are determined by $D$: for each odd prime $p \mid D$ one of them is 
 1. The real primitive characters with a modulus greater than $1$ are the characters $\chi_D$ of the fundamental discriminants $D$. The modulus of $\chi_D$ is $|D|$, and different $D$ give different characters.
 2. $\chi_D(-1)$ is the sign of $D$.
 3. For odd $n > 0$ the value $\chi_D(n)$ is the Jacobi symbol $\big( \frac Dn \big)$. At the prime $2$
-$$ \chi_D(2) = \begin{cases} 1 & \text{if } D \equiv 1 \pmod 8 , \\ -1 & \text{if } D \equiv 5 \pmod 8 , \\ 0 & \text{if } D \text{ is even.} \end{cases} $$ {#eq:anch-chi-two-rule}
+$$ \chi_D(2) = \begin{cases} 1 & \text{if } D \equiv 1 \pmod 8 , \\ -1 & \text{if } D \equiv 5 \pmod 8 , \\ 0 & \text{if } D \text{ is even.} \end{cases} $$
 :::
 
 ::: proof
@@ -40,7 +40,7 @@ $$ \Big( \frac{p^*}{n} \Big) = \Big( \frac{-1}{n} \Big)^{\frac{p - 1}{2}} \Big( 
 For the prime $2$ and odd $D$, note that $\big( \frac 2p \big) = 1$ if $p \equiv \pm 1 \pmod 8$, that is $p^* \equiv 1 \pmod 8$, and $\big( \frac 2p \big) = -1$ if $p^* \equiv 5 \pmod 8$. Since $5 \cdot 5 \equiv 1$ modulo $8$, the product over the $p \mid D$ is $1$ for $D \equiv 1$ and $-1$ for $D \equiv 5$.
 :::
 
-By part 3, $\big( \frac Dn \big)$ is a function of $n$ with the period $|D|$. This is quadratic reciprocity in another form.
+So $\big( \frac Dn \big)$ is a function of $n$ with the period $|D|$. This is quadratic reciprocity in another form.
 
 ::: example ex:anch-minus-163 (A character with many equal values)
 Let $D = -163$, a prime discriminant. Here $\chi_D(p) = -1$ for all twelve primes $p \le 37$, and $\chi_D(41) = \chi_D(43) = 1$. So for $n \le 40$, $\chi_D(n)$ is $1$ or $-1$ as the number of prime factors of $n$ is even or odd.

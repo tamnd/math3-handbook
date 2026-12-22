@@ -7,7 +7,7 @@ The character modulo $12$ with the values $1, -1, 1, -1$ at $1, 5, 7, 11$ is the
 ## Induced characters
 
 Let $d$ divide $q$, and let $\psi$ be a character modulo $d$. The function
-$$ \chi(n) = \begin{cases} \psi(n) & \text{if } \gcd(n, q) = 1 , \\ 0 & \text{otherwise} \end{cases} $$ {#eq:anch-induced}
+$$ \chi(n) = \begin{cases} \psi(n) & \text{if } \gcd(n, q) = 1 , \\ 0 & \text{otherwise} \end{cases} $$
 is a character modulo $q$. It is the **induced character modulo q** of $\psi$, and we say that $\psi$ *induces* $\chi$.
 
 ::: lemma lem:anch-induced (When a character is induced)
@@ -19,7 +19,7 @@ This character modulo $d$ is unique.
 ::: proof
 If $\psi$ induces $\chi$, then $\chi(n) = \psi(n) = \psi(1) = 1$ for such $n$.
 
-Now assume @eq:anch-induced-test. Each class $n$ modulo $d$ with $\gcd(n, d) = 1$ contains a number prime to $q$. For this let $r$ be the product of the primes that divide $q$ but divide neither $d$ nor $n$, and put $m = n + dr$. A prime factor $p$ of $q$ divides exactly one of the numbers $n$ and $dr$: if $p \mid d$, then $p \nmid n$, and if $p \nmid d$, then $p \mid r$ exactly when $p \nmid n$. So $p \nmid m$, and $\gcd(m, q) = 1$.
+Now assume @eq:anch-induced-test. Each class $n$ modulo $d$ with $\gcd(n, d) = 1$ contains a number prime to $q$. For this let $r$ be the product of the primes that divide $q$ but divide neither $d$ nor $n$, and put $m = n + dr$. A prime factor $p$ of $q$ divides exactly one of the numbers $n$ and $dr$. So $p \nmid m$, and $\gcd(m, q) = 1$.
 
 Put $\psi(n) = \chi(m)$. This does not depend on the choice of $m$. If $m'$ is another choice, let $u$ be a solution of $m' \equiv mu$ modulo $q$. Then $u$ is prime to $q$ and $u \equiv 1$ modulo $d$, so $\chi(u) = 1$ and $\chi(m') = \chi(m)$. With $\psi(n) = 0$ for $\gcd(n, d) > 1$ we get a character modulo $d$, since the product of two choices is a choice for the product. It induces $\chi$. Any other character that induces $\chi$ has the same value at $m$.
 :::
@@ -44,7 +44,7 @@ For part 1 let $e = \gcd(d, d')$, and let $n$ be prime to $q$ with $n \equiv 1$ 
 For part 2 let $f$ be the greatest common divisor of all moduli from which $\chi$ is induced, and use part 1. In part 3 the uniqueness is in @lem:anch-induced. A character that induces $\chi^*$ also induces $\chi$, so its modulus is not less than $f$.
 :::
 
-The number $f$ is the **conductor of a character** $\chi$. A character is a **primitive character** if its conductor is its modulus. So each character $\chi$ is induced by exactly one primitive character $\chi^*$. The principal character modulo $q$ has the conductor $1$, so it is primitive only for $q = 1$. If $\chi(-1) = \pm 1$, then $\chi^*(-1)$ is the same number, since $-1$ is prime to $q$.
+The number $f$ is the **conductor of a character** $\chi$. A character is a **primitive character** if its conductor is its modulus. The principal character modulo $q$ has the conductor $1$, so it is primitive only for $q = 1$. Always $\chi^*(-1) = \chi(-1)$.
 
 ::: example ex:anch-conductors (Conductors)
 In the order of @ex:anch-five-eight-twelve the conductors are $1, 5, 5, 5$ modulo $5$, then $1, 4, 8, 8$ modulo $8$ and $1, 3, 4, 12$ modulo $12$.
@@ -82,6 +82,5 @@ The divisors of $24$, with a line between $d$ and $d'$ if $\frac{d'}{d}$ is prim
 
 ::: check chk:anch-primitive-characters
 1. A character modulo $15$ has $\chi(11) = 1$ and $\chi(7) = -1$. Can its conductor be $3$? Can it be $5$?
-2. How many primitive characters are there modulo $9$, modulo $16$ and modulo $45$?
-3. Let $\chi$ modulo $35$ be primitive. Are $\chi^2$ and $\bar\chi$ always primitive modulo $35$?
+2. Let $\chi$ modulo $35$ be primitive. Are $\chi^2$ and $\bar\chi$ always primitive modulo $35$?
 :::

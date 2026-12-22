@@ -25,11 +25,11 @@ Let $q \ge 1$.
 
 1. There are exactly $\varphi(q)$ characters modulo $q$.
 2. If $\gcd(a, q) = 1$ and $a \not\equiv 1 \pmod q$, there is a character $\chi$ modulo $q$ with $\chi(a) \neq 1$.
-3. Let $q = q_1 q_2$ with $\gcd(q_1, q_2) = 1$. Each character modulo $q$ is in exactly one way a product $\chi_1 \chi_2$ of a character $\chi_1$ modulo $q_1$ and a character $\chi_2$ modulo $q_2$, and each such product is a character modulo $q$.
+3. Let $q = q_1 q_2$ with $\gcd(q_1, q_2) = 1$. The characters modulo $q$ are the products $\chi_1 \chi_2$ of a character $\chi_1$ modulo $q_1$ and a character $\chi_2$ modulo $q_2$, and $\chi$ determines $\chi_1$ and $\chi_2$.
 :::
 
 ::: proof
-*Step 1: prime powers with a primitive root.* Let $q$ be $1$, $2$, $4$ or a power of an odd prime. Then $q$ has a primitive root $g$ (@prop:ord-lift-prime-power). The number $\omega = \chi(g)$ decides $\chi$, and $\omega^{\varphi(q)} = 1$. Now let $\omega$ be any of the $\varphi(q)$ complex numbers with $\omega^{\varphi(q)} = 1$. Put $\chi(n) = \omega^{\operatorname{ind}_g(n)}$ if $\gcd(n, q) = 1$, and $\chi(n) = 0$ otherwise. By @prop:ord-index-rules this is a character. So part 1 holds. If $a \equiv g^j$ with $0 < j < \varphi(q)$, the choice $\omega = e(\frac{1}{\varphi(q)})$ gives $\chi(a) = e(\frac{j}{\varphi(q)}) \neq 1$.
+*Step 1: prime powers with a primitive root.* For $q = 1$ the theorem is clear. Let $q$ be $2$, $4$ or a power of an odd prime. Then $q$ has a primitive root $g$ (@prop:ord-lift-prime-power). The number $\omega = \chi(g)$ decides $\chi$, and $\omega^{\varphi(q)} = 1$. Now let $\omega$ be any of the $\varphi(q)$ complex numbers with $\omega^{\varphi(q)} = 1$. Put $\chi(n) = \omega^{\operatorname{ind}_g(n)}$ if $\gcd(n, q) = 1$, and $\chi(n) = 0$ otherwise. By @prop:ord-index-rules this is a character. So part 1 holds. If $a \equiv g^j$ with $0 < j < \varphi(q)$, the choice $\omega = e(\frac{1}{\varphi(q)})$ gives $\chi(a) = e(\frac{j}{\varphi(q)}) \neq 1$.
 
 *Step 2: powers of 2.* Let $q = 2^k$ with $k \ge 3$. By @prop:ord-two-power each odd $n$ is congruent to exactly one number $(-1)^i 5^j$ with $0 \le i < 2$ and $0 \le j < 2^{k - 2}$. For a product the exponents $i$ add modulo $2$, and the exponents $j$ add modulo $2^{k - 2}$. As in Step 1, the characters are the functions
 $$ \chi\big( (-1)^i 5^j \big) = \varepsilon^i \omega^j , \qquad \varepsilon = \pm 1 , \quad \omega^{2^{k - 2}} = 1 . $$ {#eq:anch-two-power}
@@ -40,7 +40,7 @@ Their number is $2 \cdot 2^{k - 2} = \varphi(2^k)$. If $a \not\equiv 1$ has $i =
 *Step 4: all moduli.* By part 3 the numbers of characters multiply, and so does $\varphi$. This gives part 1. If $a \not\equiv 1$ modulo $q$, then $a \not\equiv 1$ modulo one of the prime powers in $q$. Take a character with $\chi_1(a) \neq 1$ for this prime power and the principal character for the rest.
 :::
 
-The proof gives a formula. Let $m_1, \dots, m_r$ be the numbers $\varphi(p^k)$ for the prime powers in $q$, where a factor $2^k$ with $k \ge 3$ gives the two numbers $2$ and $2^{k - 2}$. Each $n$ prime to $q$ has a vector of indices $\operatorname{ind}_i(n)$ modulo $m_i$. The characters are
+The proof gives a formula. Let $m_1, \dots, m_r$ be the numbers $\varphi(p^k)$ for the prime powers in $q$, where $2^k$ with $k \ge 3$ gives the two numbers $2$ and $2^{k - 2}$. Each $n$ prime to $q$ has an index $\operatorname{ind}_i(n)$ modulo each $m_i$. The characters are
 $$ \chi(n) = e\Big( \frac{j_1 \operatorname{ind}_1(n)}{m_1} + \cdots + \frac{j_r \operatorname{ind}_r(n)}{m_r} \Big) , \qquad 0 \le j_i < m_i . $$ {#eq:anch-index-form}
 
 ::: example ex:anch-five-eight-twelve (Four characters modulo 5, 8 and 12)
@@ -53,7 +53,7 @@ The table of Section 4.1 has the four characters modulo $5$. Modulo $8$ the unit
 | $\varepsilon = 1$, $\omega = -1$ | $1$ | $-1$ | $-1$ | $1$ |
 | $\varepsilon = -1$, $\omega = -1$ | $1$ | $1$ | $-1$ | $-1$ |
 
-Modulo $12 = 3 \cdot 4$ the characters are products. Their values at $5, 7, 11$ are $1, 1, 1$ and $-1, 1, -1$ (from $3$), $1, -1, -1$ (from $4$) and $-1, -1, 1$ (the product). Modulo $8$ and $12$ all values are real, because $n^2 \equiv 1$ for each unit $n$.
+Modulo $12 = 3 \cdot 4$ the characters are products. Their values at $5, 7, 11$ are $1, 1, 1$ and $-1, 1, -1$ (from $3$), $1, -1, -1$ (from $4$) and $-1, -1, 1$ (the product). Modulo $8$ and $12$ all values are real, because $n^2 \equiv 1$ for each unit $n$ (@fig:anch-table).
 :::
 
 ::: figure fig:anch-table {fig=t3-anch-table width=0.95}
@@ -74,6 +74,8 @@ For @eq:anch-orthogonality-n, the character $\chi\bar\psi$ is principal exactly 
 For @eq:anch-orthogonality-chi, choose $a'$ with $aa' \equiv 1$ modulo $q$. Then $\overline{\chi(a)} \chi(n) = \chi(a'n)$, and $a'n \equiv 1$ exactly when $n \equiv a$. So let $a = 1$ and $S = \sum_\chi \chi(n)$. If $n \equiv 1$, all $\varphi(q)$ terms are $1$. If $\gcd(n, q) > 1$, all terms are $0$. In the other cases @thm:anch-count gives a character $\psi$ with $\psi(n) \neq 1$. As $\chi$ runs through all characters, so does $\psi\chi$. Hence $\psi(n) S = S$, and $S = 0$.
 :::
 
+For @eq:anch-orthogonality-n multiply two rows of a table (@fig:anch-orthogonality).
+
 ::: figure fig:anch-orthogonality {fig=t3-anch-orthogonality width=0.9}
 Left: the table of the six characters modulo $7$ with $\chi_j(3^k) = e(\frac{jk}{6})$. The columns are the powers of $3$, and each cell shows the direction of the value. Right: the products $\chi_1(n) \overline{\chi_3(n)}$ of two rows. The six directions add to $0$.
 :::
@@ -83,10 +85,8 @@ $$ \sum_{n \equiv a \, (q)} c_n = \frac{1}{\varphi(q)} \sum_\chi \overline{\chi(
 
 For $\chi \neq \chi_0$ the sum over a full period is $0$, so only the last incomplete period counts:
 $$ \Big| \sum_{M < n \le M + N} \chi(n) \Big| \le \varphi(q) < q \qquad (\chi \neq \chi_0, \text{ all integers } M \text{ and } N \ge 0). $$ {#eq:anch-trivial-sum}
-Section 4.5 replaces $q$ by about $\sqrt q$.
 
 ::: check chk:anch-characters
 1. How many characters modulo $24$ are there, and what are their possible values?
-2. For which $q$ is $\chi_0$ the only character modulo $q$?
-3. Find $\sum_\chi \chi(n)^2$ over the characters modulo $5$ for $n = 2$ and $n = 4$.
+2. Find $\sum_\chi \chi(n)^2$ over the characters modulo $5$ for $n = 2$ and $n = 4$.
 :::

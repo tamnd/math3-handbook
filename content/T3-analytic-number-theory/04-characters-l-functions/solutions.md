@@ -7,19 +7,16 @@ title: Solutions
 ::: answer chk:anch-opening
 1. Choose $\chi(2) = z$. Then $\chi(1) = \chi(4) = z^2$ must be $1$. So $z = 1$ or $z = -1$: there are two functions, $1, 1, 0$ and $1, -1, 0$ at $n = 1, 2, 3$.
 2. The conjugates of the values $z^2$ at $4$ for the four rows: $1, -1, 1, -1$.
-3. It is negative.
 :::
 
 ::: answer chk:anch-characters
 1. $\varphi(24) = 8$ characters. Each unit $n$ modulo $24$ has $n^2 \equiv 1$, so the values are $0$, $1$ and $-1$.
-2. For $\varphi(q) = 1$, so for $q = 1$ and $q = 2$.
-3. $\chi(n)^2 = \chi(n^2)$. For $n = 2$ the class of $4$ is not $1$, so the sum is $0$. For $n = 4$ we have $16 \equiv 1$, so the sum is $4$.
+2. $\chi(n)^2 = \chi(n^2)$. For $n = 2$ the class of $4$ is not $1$, so the sum is $0$. For $n = 4$ we have $16 \equiv 1$, so the sum is $4$.
 :::
 
 ::: answer chk:anch-primitive-characters
 1. Not $3$: $7 \equiv 1$ modulo $3$, but $\chi(7) \neq 1$. The conductor is $5$. The numbers $n$ prime to $15$ with $n \equiv 1$ modulo $5$ are $1$ and $11$, and $\chi$ is $1$ at both. The conductor is not $1$, because $\chi \neq \chi_0$.
-2. $\varphi^*(9) = 9 (1 - \frac13)^2 = 4$, $\varphi^*(16) = 16 \cdot \frac14 = 4$, and $\varphi^*(45) = 4 \cdot 3 = 12$.
-3. $\bar\chi$ is always primitive, since the test @eq:anch-induced-test is the same for $\chi$ and $\bar\chi$. But $\chi^2$ is not, for example if the factor modulo $5$ is the Legendre symbol. Its square is principal.
+2. $\bar\chi$ is always primitive, since the test @eq:anch-induced-test is the same for $\chi$ and $\bar\chi$. But $\chi^2$ is not, for example if the factor modulo $5$ is the Legendre symbol. Its square is principal.
 :::
 
 ::: answer chk:anch-real
@@ -31,31 +28,26 @@ title: Solutions
 ::: answer chk:anch-gauss-sums
 1. It is $\chi_{12}$, and $12 > 0$. So $g(\chi) = \sqrt{12} = 2 \sqrt3$.
 2. The terms for $a$ and $-a$ cancel, since $\chi(-a) = -\chi(a)$ and the cosine is even.
-3. Let the interval have $N < 1009$ integers, and let only one of the values $1$ and $-1$ occur. At most one of the integers is divisible by $1009$. So the sum has absolute value at least $N - 1$. The bound is $219.7$. So $N \ge 221$ is enough.
 :::
 
 ::: answer chk:anch-l-functions
 1. From the sum: $L(0, \chi) = -\frac16 (1 - 5) = \frac23$. From @eq:anch-l-induced: $L(0, \chi_{-3}) (1 - \chi_{-3}(2)) = \frac13 \cdot 2 = \frac23$.
-2. The bound is $\frac{4 |s|}{\sigma x} = \frac4x$ for $s = 1$. So it asks for all $n \le 4 \cdot 10^6$.
-3. The residues are $1$ for all $a$, so in the sum with the weights $\chi(a)$ they give $\sum_a \chi(a) = 0$.
+2. The residues are $1$ for all $a$, so in the sum with the weights $\chi(a)$ they give $\sum_a \chi(a) = 0$.
 :::
 
 ::: answer chk:anch-functional
 1. At $t = 1$ we get $\theta(1, \chi) = -\theta(1, \chi)$, so $\theta(1, \chi) = 0$. At $s = \frac12$ we get $\xi(\frac12, \chi) = 0$, so $L(\frac12, \chi) = 0$. By @cor:anch-real-root-number this case does not happen.
 2. $\xi(1, \chi) = \frac3\pi \Gamma(1) L(1, \chi) = \frac{1}{\sqrt3}$ and $\xi(0, \chi) = \big( \frac3\pi \big)^{1/2} \sqrt\pi \, L(0, \chi) = \sqrt3 \, L(0, \chi)$. They are equal, so $L(0, \chi) = \frac13$.
-3. The identity $\sum_r \chi(r) e(\frac{mr}{8}) = \bar\chi(m) g(\chi)$ fails. Here $g(\chi) = 0$, but for $m = 2$ the left side is $\sum_r \chi(r) e(\frac r4) = 4i$.
 :::
 
 ::: answer chk:anch-zeros
 1. $\bar\chi$ is even and primitive too. So they are $0, -2, -4, \dots$
 2. $1 - \bar\rho = 0.4 + 7i$ for $L(s, \chi)$, and $\bar\rho = 0.6 - 7i$ and $1 - \rho = 0.4 - 7i$ for $L(s, \bar\chi)$.
-3. $\chi_5(2) = -1$, so the zeros come from $2^{s} = -1$. The heights are the odd multiples of $\frac{\pi}{\log 2} = 4.5324$.
 :::
 
 ::: answer chk:anch-computing
 1. Take $N = 60$ and $K = 20$, for example. There are $\varphi(100) = 40$ classes, so about $40 \cdot 80 = 3200$ steps.
 2. The zeros of $L(s, \chi)$ are not symmetric about the real axis. Those below it are the conjugates of the zeros of $L(s, \bar\chi)$ above it.
-3. It stores integers $h(n)$ with $\chi(n) = e(\frac{h(n)}{m})$. The question is whether $2h(n) \equiv 0 \pmod m$ for all $n$ prime to $q$.
 :::
 
 ## Exercises

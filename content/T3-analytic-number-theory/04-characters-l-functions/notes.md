@@ -10,7 +10,7 @@ Hurwitz continued $L(s, \chi)$ for real characters in 1882 and proved the functi
 
 ## Where it goes
 
-Chapter 5 proves $L(1, \chi) \neq 0$ and Dirichlet's theorem, and it uses @thm:anch-polya-vinogradov for the size of an error. Chapter 6 puts @prop:anch-near-one and @cor:anch-log-derivative together and finds a region without zeros, with one possible exception for real characters. Chapter 7 counts the zeros of $L(s, \chi)$ and writes $\psi(x, \chi)$ as a sum over them. Chapter 8 bounds $L(1, \chi_D)$ from below for all $D$. Chapter 10 uses the Gauss sums of all primitive characters at the same time, in the large sieve.
+Chapter 5 proves $L(1, \chi) \neq 0$ and Dirichlet's theorem. Chapter 6 uses @prop:anch-near-one and @cor:anch-log-derivative to find a region without zeros, with one possible exception for real characters. Chapter 7 counts the zeros of $L(s, \chi)$ and writes $\psi(x, \chi)$ as a sum over them. Chapter 8 bounds $L(1, \chi_D)$ from below for all $D$. Chapter 10 uses the Gauss sums of all primitive characters at the same time, in the large sieve.
 
 ## Other books
 

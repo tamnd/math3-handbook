@@ -2,7 +2,7 @@
 title: Gauss sums and character sums
 ---
 
-What happens if we multiply $\chi(n)$ by $e(\frac nq)$ and add over $n$ modulo $q$? For the character modulo $5$ with $\chi(2) = i$ the sum is $-1.1756 + 1.9021 i$, and its absolute value is $2.2361 = \sqrt5$. For the character modulo $4$ the sum is $i - (-i) = 2i$. The size $\sqrt q$ is no accident.
+Multiply $\chi(n)$ by $e(\frac nq)$ and add over $n$ modulo $q$. For the character modulo $5$ with $\chi(2) = i$ the sum is $-1.1756 + 1.9021 i$, with the absolute value $2.2361 = \sqrt5$. For the character modulo $4$ it is $i - (-i) = 2i$. The size $\sqrt q$ is no accident.
 
 ## The size of a Gauss sum
 
@@ -18,7 +18,7 @@ $$ |g(\chi)| = \sqrt q , \qquad g(\bar\chi) = \chi(-1) \, \overline{g(\chi)} , \
 :::
 
 ::: proof
-Let $S(a)$ be the left side of @eq:anch-gauss-shift. If $\gcd(a, q) = 1$, let $n' = an$. Then $\chi(n) = \overline{\chi(a)} \chi(n')$, and $n'$ runs modulo $q$ as $n$ does. So $S(a) = \overline{\chi(a)} \, g(\chi)$.
+Let $S(a)$ be the left side of @eq:anch-gauss-shift. If $\gcd(a, q) = 1$, let $n' = an$. Then $\chi(n) = \overline{\chi(a)} \chi(n')$, and $n'$ runs modulo $q$ as $n$ does. So $S(a) = \overline{\chi(a)} \, g(\chi)$, for every character.
 
 Let $\gcd(a, q) = d > 1$. The right side is $0$. Put $r = \frac qd$. The number $e(\frac{an}{q})$ depends only on $n$ modulo $r$. Since $\chi$ is primitive, it is not induced from $r$. By @lem:anch-induced there is an $m$ with $\gcd(m, q) = 1$, $m \equiv 1 \pmod r$ and $\chi(m) \neq 1$. Replace $n$ by $mn$. The number $e(\frac{an}{q})$ does not change, so $S(a) = \chi(m) S(a)$, and $S(a) = 0$.
 
@@ -27,15 +27,16 @@ $$ \sum_{m, n \bmod q} \chi(m) \overline{\chi(n)} \sum_{a \bmod q} e\Big( \frac{
 because the sum over $a$ is $q$ for $m = n$ and $0$ for $m \neq n$. So $|g(\chi)|^2 = q$. Finally the conjugate of $g(\chi)$ is $\sum_n \bar\chi(n) e(\frac{-n}{q}) = \chi(-1) g(\bar\chi)$. Multiply by $g(\chi)$ to get the last formula.
 :::
 
+For $q = 13$ the theorem says where a path with twelve steps ends (@fig:anch-gauss-sum).
+
 ::: figure fig:anch-gauss-sum {fig=t3-anch-gauss-sum width=0.6}
 The Gauss sum of the character modulo $13$ with $\chi(2) = e(\frac1{12})$. The twelve terms $\chi(n) e(\frac{n}{13})$ of length $1$ are placed end to end, for $n = 1, \dots, 12$. The path ends on the circle with the radius $\sqrt{13}$ (dashed).
 :::
 
-For a character that is not primitive the theorem can fail. The character modulo $8$ that is induced from $\chi_{-4}$ has the Gauss sum $0$ (see @exr:anch-gauss-induced).
+For a character that is not primitive the theorem can fail. The character modulo $8$ induced from $\chi_{-4}$ has the Gauss sum $0$ (see @exr:anch-gauss-induced).
 
 Use @eq:anch-gauss-shift for $\bar\chi$ and divide by $g(\bar\chi) \neq 0$:
 $$ \chi(n) = \frac{1}{g(\bar\chi)} \sum_{a \bmod q} \bar\chi(a) \, e\Big( \frac{an}{q} \Big) \qquad (n \in \mathbb{Z}) . $$ {#eq:anch-chi-expansion}
-Now the variable $n$ is no longer inside $\chi$.
 
 ::: lemma lem:anch-gauss-product (Gauss sum of a product)
 Let $\gcd(q_1, q_2) = 1$, and let $\chi_1$ and $\chi_2$ be characters modulo $q_1$ and $q_2$. Then $g(\chi_1 \chi_2) = \chi_1(q_2) \, \chi_2(q_1) \, g(\chi_1) \, g(\chi_2)$.
@@ -66,8 +67,7 @@ For even $k$ the factor before the integral is $1$. For odd $k$ it is $i^{-N}$, 
 :::
 
 ::: corollary cor:anch-real-gauss (Gauss sum of a real character)
-For every fundamental discriminant $D$,
-$g(\chi_D) = \sqrt D$ if $D > 0$, and $g(\chi_D) = i \sqrt{|D|}$ if $D < 0$.
+For every fundamental discriminant $D$, $g(\chi_D) = \sqrt D$ if $D > 0$, and $g(\chi_D) = i \sqrt{|D|}$ if $D < 0$.
 :::
 
 ::: proof
@@ -85,7 +85,7 @@ How large is $\sum \chi(n)$ over an interval? The bound @eq:anch-trivial-sum is 
 | largest sum | $7$ | $18$ | $130$ | $263$ | $756$ |
 | $\sqrt p$ | $10.0$ | $31.8$ | $100.0$ | $316.2$ | $1000.0$ |
 
-The sums have about the size of $\sqrt p$. The **Pólya-Vinogradov inequality** proves nearly this.
+The sums have about the size of $\sqrt p$ (@fig:anch-polya-vinogradov). The **Pólya-Vinogradov inequality** proves nearly this.
 
 ::: theorem thm:anch-polya-vinogradov (Pólya-Vinogradov inequality)
 Let $\chi$ be a character modulo $q$ with $\chi \neq \chi_0$. Then for all integers $M$ and $N \ge 0$
@@ -110,7 +110,7 @@ There are $2^{\omega(r)}$ divisors $e$, where $\omega(r)$ is the number of prime
 :::
 
 ::: figure fig:anch-polya-vinogradov {fig=t3-anch-polya-vinogradov width=0.95}
-The sums $\sum_{n \le x} \big( \frac{n}{1009} \big)$ for $0 \le x \le 1009$. The largest absolute value is $18$. The dashed lines are at $\pm\sqrt{1009} = \pm 31.8$, and $\sqrt q \log q = 219.7$ is far outside.
+The sums $\sum_{n \le x} \big( \frac{n}{1009} \big)$ for $0 \le x \le 1009$, on two scales. Left: the dashed lines are at $\pm\sqrt{1009} = \pm 31.8$, and the largest absolute value is $18$. Right: the dotted lines are at $\pm\sqrt q \log q = \pm 219.7$.
 :::
 
 The bound says something for an interval of length $N$ only if $N > \sqrt q \log q$. For $q = 100003$ the bound is $3640.8$ and the truth is $263$. The factor $\log q$ is probably too large, but some partial sum always reaches $\frac{\sqrt q}{2\pi}$ (@exr:anch-lower-sum).
@@ -118,5 +118,4 @@ The bound says something for an interval of length $N$ only if $N > \sqrt q \log
 ::: check chk:anch-gauss-sums
 1. Let $\chi$ be the primitive character modulo $12$. Find $g(\chi)$ without adding four complex numbers.
 2. Let $\chi$ be primitive modulo $q$ with $\chi(-1) = -1$. Show that $\sum_a \chi(a) \cos \frac{2\pi a}{q} = 0$.
-3. How long must an interval be so that @thm:anch-polya-vinogradov proves that the Legendre symbol modulo $1009$ takes both values $1$ and $-1$ there?
 :::

@@ -53,8 +53,7 @@ Let $\chi$ be a primitive character modulo $q > 1$, and let $S(t) = \sum_{n \le 
 :::
 
 ::: exercise exr:anch-l-one-odd {level=2}
-Let $\chi$ be an odd primitive character modulo $q$. Use the functional equation and @prop:anch-continuation to show that $L(1, \chi) = \frac{\pi i \, g(\chi)}{q^2} \sum_{a = 1}^q a \bar\chi(a)$.
-Find $L(1, \chi_{-7})$. (T2 reads the sum for $\chi_D$ as a class number.)
+Let $\chi$ be an odd primitive character modulo $q$. Use the functional equation and @prop:anch-continuation to show that $L(1, \chi) = \frac{\pi i \, g(\chi)}{q^2} \sum_{a = 1}^q a \bar\chi(a)$. Find $L(1, \chi_{-7})$. (T2 reads the sum for $\chi_D$ as a class number.)
 :::
 
 ::: exercise exr:anch-negative-values {level=2}
@@ -109,11 +108,11 @@ For an odd prime $p$ let $M(p)$ be the largest value of $\big| \sum_{n \le x} \b
 :::
 
 ::: exercise exr:anch-lean {level=2 lean=true}
-In Mathlib a character modulo $q$ is a `DirichletCharacter ℂ q`, a function on `ZMod q`, and the principal one is `1`. Prove in Lean that the sum of a character $\chi \neq \chi_0$ over a complete set of residues is $0$. Follow the proof of @thm:anch-orthogonality and do not use a finished lemma on sums.
+In Mathlib a character modulo $q$ is a `DirichletCharacter ℂ q`, a function on `ZMod q`, and the principal one is `1`. Prove in Lean that the sum of a character $\chi \neq \chi_0$ over a complete set of residues is $0$, as in the proof of @thm:anch-orthogonality.
 :::
 
 ## Talk about it
 
 - Explain to a friend why complex numbers help to count primes that end in the digit $7$.
-- Teach the difference between the period and the conductor of a character with the character $1, 0, 0, 0, 1, 0$.
-- Project: choose a modulus $q \le 50$ and draw the partial sums of all primitive characters modulo $q$ as paths in the plane. Compare the pictures for even and odd characters.
+- Teach the difference between the least period and the conductor of a character.
+- Project: for some $q \le 50$ draw the partial sums of all primitive characters modulo $q$ as paths in the plane. Compare even and odd characters.

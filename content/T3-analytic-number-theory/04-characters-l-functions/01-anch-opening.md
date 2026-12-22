@@ -8,7 +8,7 @@ title: Two classes modulo 4
 | primes $4k + 3$ up to $x$ | 13 | 87 | 619 | 4 808 | 39 322 |
 
 To compare the classes, define
-$$ \chi(n) = \begin{cases} 1 & \text{if } n = 4k + 1 , \\ -1 & \text{if } n = 4k + 3 , \\ 0 & \text{if } n \text{ is even.} \end{cases} $$ {#eq:anch-chi-four}
+$$ \chi(n) = \begin{cases} 1 & \text{if } n = 4k + 1 , \\ -1 & \text{if } n = 4k + 3 , \\ 0 & \text{if } n \text{ is even.} \end{cases} $$
 Then $\sum_{p \le x} \chi(p)$ is the first number of the table minus the second one.
 
 ## Why this function is good
@@ -40,5 +40,4 @@ Take the mean of the four rows with the weights $1, -i, -1, i$, the conjugates o
 ::: check chk:anch-opening
 1. Find all functions of this kind modulo $3$.
 2. Which weights pick out the class of $4$ modulo $5$?
-3. The primes $4k + 1$ up to $x$ are fewer than the primes $4k + 3$ in the whole table. Which sign does $\sum_{p \le x} \chi(p)$ have for these $x$?
 :::
