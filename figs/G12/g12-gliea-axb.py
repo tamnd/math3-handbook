@@ -2,7 +2,7 @@
 
 The group of the maps x -> a x + b with a > 0 as a half-plane, with b to the right and a upward. (a) The left-invariant
 fields a d_a (accent) and a d_b (ink). (b) The right-invariant fields a d_a + b d_b (accent) and d_b (ink). The arrows
-are 0.32 times the vectors.
+are 0.28 times the vectors.
 
 The program finds the fields by difference quotients of the translations and compares them with the formulas.
 """
@@ -31,7 +31,7 @@ for a in AS:
             assert np.allclose((product(E + h * v, g) - product(E - h * v, g)) / (2 * h), k(a, b), atol=1e-7)
 for f, k in zip(LEFT, RIGHT):
     assert np.allclose(f(*E), k(*E))
-SCALE = 0.32
+SCALE = 0.28
 ALT = ("Two half-planes with arrows at the points of a grid. On the left the arrows go up and to the right, and they are "
        "longer higher up. On the right one arrow at each point goes away from the origin, and the other one goes to the "
        "right with the same length everywhere.")

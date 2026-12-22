@@ -58,4 +58,4 @@ def semidirect(l, r):
     flag(r, R @ R2, END)
     r.label(0.55 * B, "b", pos="above", gap=4)
     r.label((B + END) / 2, "Rb'", pos="above", gap=5)
-    r.label(END, "(b + Rb', RR')", pos="below", gap=5)
+    r.label(END, "(b + Rb', RR')", pos="below", gap=10)

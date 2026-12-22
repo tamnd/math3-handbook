@@ -36,7 +36,7 @@ def coset(l, r):
         else:
             l.arc((0, 0), rad, -math.degrees(W * k), math.degrees(W * k), color="accent" if k % 2 else "ink", width=1.4)
     l.label((1, 0), "U", pos="left", gap=4)
-    l.label((-1.78, 0), "U^7", pos="right", gap=4)
+    l.label((-1.78, 0), "U^7", pos="right", gap=9)
     r.circle((-1.5, 0), 1.0, color="accent", width=1.4)
     r.circle((1.5, 0), 1.0, color="ink", width=1.0, dash="dashed")
     r.arc((-1.5, 0), 1.0, -math.degrees(W), math.degrees(W), color="accent", width=3.0)

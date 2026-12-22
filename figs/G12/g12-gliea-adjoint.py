@@ -27,12 +27,12 @@ def hat(w):
     return np.array([[0, -w[2], w[1]], [w[2], 0, -w[0]], [-w[1], w[0], 0]])
 
 
-W = 1.5 * direction(48, -112)
+W = 1.5 * direction(60, 70)
 RW = R @ W
 assert np.allclose(R @ hat(W) @ R.T, hat(RW))
 
 
-def ring(w, n=72, r=0.5):
+def ring(w, n=72, r=0.38):
     """The circle of radius r around the vector w, with its center at 0.62 w, in the direction of the turns about w."""
     u = w / np.linalg.norm(w)
     a = np.cross((0, 0, 1), u)
@@ -46,9 +46,9 @@ assert np.allclose([R @ p for p in C1], C2)
 for k in (5, 20, 50):
     g = R @ rot(W, 2 * math.pi * k / 72) @ R.T
     assert np.allclose(g @ C2[0], C2[k])
-ALT = ("Two pictures in space with a vertical axis. On the left a vector w leans to the left, with a circle around it. "
-       "On the right the vector and its circle are turned about the vertical axis and lean to the right. An arc with an "
-       "arrow at the bottom shows the turn.")
+ALT = ("Two pictures in space with a vertical axis. On the left a vector w leans to the right, with a circle around it. "
+       "On the right the vector and its circle are turned about the vertical axis and lean to the left. An arc with an "
+       "arrow on the horizontal circle shows the turn.")
 
 
 def scene(ax, w, c, name, pos):
@@ -73,4 +73,4 @@ def adjoint(a, b):
     h = np.array([W[0], W[1], 0]) / math.hypot(W[0], W[1])
     b.path([(0, 0, 0), 0.9 * h], color="muted", width=0.5, dash="dashed")
     b.path([0.9 * rot((0, 0, 1), s * TURN) @ h for s in np.linspace(0, 1, 30)], color="ink", width=1.0, arrow="->")
-    b.label(0.9 * rot((0, 0, 1), TURN / 2) @ h, r"70^\circ", pos="below", gap=4)
+    b.label(0.9 * rot((0, 0, 1), TURN / 4) @ h, r"70^\circ", pos="above right", gap=3)

@@ -56,7 +56,7 @@ def scene(ax, m):
     for a, b in edges():
         ax.segment3(p[a], p[b], color="ink", width=0.8)
         ax.segment3(q[a], q[b], color="muted", width=0.5, dash="dashed")
-    for e, name, pos, length in (((1, 0, 0), "x", "below", 1.75), ((0, 1, 0), "y", "right", 1.6),
+    for e, name, pos, length in (((1, 0, 0), "x", "below", 1.75), ((0, 1, 0), "y", "right", 1.9),
                                  ((0, 0, 1), "z", "above", 1.25)):
         ax.arrow3((0, 0, 0), length * np.array(e, float), color="ink", width=0.5, label=name, pos=pos)
 

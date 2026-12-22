@@ -52,6 +52,7 @@ for z in (-1.7, -1.2, 1.0, 1.5):
             v = f(z, t)
             assert abs(v @ killing(SL) @ v - k) < 1e-9
 EYE = -60.0
+BACK = math.radians(EYE + 180)
 CUT0, CUT1 = math.radians(EYE + 45), math.radians(EYE + 315)
 ALT = ("On the left a sphere. On the right three nested surfaces around a vertical axis with the front quarter cut away: "
        "a hyperboloid with one sheet outside, a double cone inside it, and two bowls inside the cone, one above and one "
@@ -76,15 +77,20 @@ def real_forms(a, b):
         s.surface(lambda u, t: two(sign * math.cosh(u), t), np.linspace(0, math.acosh(TOP), 6), ts, "accent",
                   k=(0.3, 0.85))
     for t in (CUT0, CUT1):
-        s.curve([one(z, t) for z in np.linspace(-TOP, TOP, 31)], color="ink", width=1.0)
-        s.curve([cone(z, t) for z in np.linspace(-TOP, TOP, 15)], color="ink", width=1.0)
+        s.curve([one(z, t) for z in np.linspace(-TOP, TOP, 31)], bias=0.5, color="ink", width=1.0)
+        s.curve([cone(z, t) for z in np.linspace(-TOP, TOP, 15)], bias=0.5, color="ink", width=1.0)
         for sign in (1, -1):
-            s.curve([two(sign * math.cosh(u), t) for u in np.linspace(0, math.acosh(TOP), 15)], color="accent",
-                    width=1.4)
+            s.curve([two(sign * math.cosh(u), t) for u in np.linspace(0, math.acosh(TOP), 15)], bias=0.5,
+                    color="accent", width=1.4)
     s.draw()
     right = np.array([math.cos(math.radians(EYE + 90)), math.sin(math.radians(EYE + 90)), 0.0])
-    b.path([(0, 0, TOP), (0, 0, TOP + 0.75)], color="ink", width=0.5, arrow="->")
-    b.label((0, 0, TOP + 0.75), "z", pos="right", gap=3)
+    b.path([(0, 0, TOP), (0, 0, TOP + 1.0)], color="ink", width=0.5, arrow="->")
+    b.label((0, 0, TOP + 1.0), "z", pos="right", gap=3)
     b.label(right * 1.15, r"\kappa = 8", pos="right", gap=5)
-    b.label(two(-TOP, 0) * np.array([0, 0, 1]), r"\kappa = -8", pos="below", gap=16)
-    b.label(two(TOP, 0) * np.array([0, 0, 1]) - 0.55 * right, r"\kappa = -8", pos="above", gap=16)
+    b.label(two(-TOP, 0) * np.array([0, 0, 1]), r"\kappa = -8", pos="below", gap=16, color="accent")
+    up = np.array([0, 0, 1.0])
+    for p, x, name, color in ((two(TOP, BACK + 0.8), -1.4, r"\kappa = -8", "accent"),
+                              (cone(TOP, BACK - 0.7), 1.4, r"\kappa = 0", "ink")):
+        tip = x * right + (TOP + 0.95) * up
+        b.path([p, tip], color="muted", width=0.5)
+        b.label(tip, name, pos="above", gap=3, color=color)

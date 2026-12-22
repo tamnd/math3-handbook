@@ -50,7 +50,7 @@ def components(l, r):
     l.circle((0, 0), 1.3, color="ink", width=1.0, dash="dashed")
     l.point((1, 0))
     l.point((1.3, 0))
-    l.label((0.15, 0.35), r"\det = 1", pos="right", gap=0, color="accent")
+    l.label((0.06, 0.25), r"\det = 1", pos="right", gap=0, color="accent", size="footnotesize")
     l.label((0.95, 1.05), r"\det = -1", pos="above right", gap=2)
     cross(r, 2.6)
     for s in (1, -1):
