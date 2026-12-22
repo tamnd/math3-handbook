@@ -1,7 +1,7 @@
 ---
 title: Dáng điệu tại biên và hàm Koebe
 source: content/N5-complex-analysis/10-riemann-mapping/07-rmt-boundary.md
-source_hash: "29716945"
+source_hash: "bedafa38"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Kích thước của một miền đơn liên, khi nhìn từ một điểm, đ�
 $$ k(z) = \frac{z}{(1 - z)^2} = \sum_{n=1}^{\infty} n z^n, \qquad z \in \mathbb{D}. $$ {#eq:rmt-koebe}
 :::
 
+::: lean def:rmt-koebe-function
+:::
+
 ::: proposition prop:rmt-koebe-image (Ảnh của hàm Koebe)
 Hàm Koebe đơn diệp trên $\mathbb{D}$, với $k(0) = 0$ và $k'(0) = 1$, và $k(\mathbb{D}) = \mathbb{C} \setminus (-\infty, -\frac14]$.
 :::
@@ -39,6 +42,9 @@ Hàm Koebe đơn diệp trên $\mathbb{D}$, với $k(0) = 0$ và $k'(0) = 1$, v�
 Với $z \in \mathbb{D}$ ta có
 $$ k(z) = \frac14 \left( \left( \frac{1 + z}{1 - z} \right)^2 - 1 \right). $$
 Ánh xạ Möbius $z \mapsto \frac{1 + z}{1 - z}$ đưa $\mathbb{D}$ song ánh lên nửa mặt phẳng phải $\{ \operatorname{Re} w > 0 \}$. Ánh xạ $w \mapsto w^2$ đưa nửa mặt phẳng phải song ánh lên $\mathbb{C} \setminus (-\infty, 0]$. Bước cuối $v \mapsto \frac14 (v - 1)$ đưa $\mathbb{C} \setminus (-\infty, 0]$ lên $\mathbb{C} \setminus (-\infty, -\frac14]$. Hợp thành của các ánh xạ đơn ánh là đơn ánh. Chuỗi lũy thừa cho $k(0) = 0$ và $k'(0) = 1$.
+:::
+
+::: lean prop:rmt-koebe-image
 :::
 
 @fig:rmt-koebe-function cho thấy ảnh của các đường tròn và các bán kính. Các đường tròn gần biên gấp lại quanh vết cắt, và bán kính từ $0$ tới $-1$ kết thúc tại đầu mút $-\frac14$ của vết cắt.

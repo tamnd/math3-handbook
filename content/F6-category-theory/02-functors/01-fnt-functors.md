@@ -15,6 +15,9 @@ Let $\mathcal{C}$ and $\mathcal{D}$ be categories. A **functor** $F \colon \math
 such that $F(1_X) = 1_{F(X)}$ for each object $X$, and $F(g \circ f) = F(g) \circ F(f)$ whenever $g \circ f$ is defined.
 :::
 
+::: lean def:fnt-functor
+:::
+
 We often write $FX$ and $Ff$ for $F(X)$ and $F(f)$. The two laws say that $F$ sends each commutative diagram of $\mathcal{C}$ to a commutative diagram of $\mathcal{D}$. A triangle $h = g \circ f$ goes to the triangle $F(h) = F(g) \circ F(f)$.
 
 Two functors always exist. The identity functor $1_{\mathcal{C}}$ sends each object and each morphism to itself. For an object $D$ of $\mathcal{D}$, the constant functor with value $D$ sends each object to $D$ and each morphism to $1_D$. Two functors $F \colon \mathcal{C} \to \mathcal{D}$ and $G \colon \mathcal{D} \to \mathcal{E}$ have a composite $G \circ F$, with $(G \circ F)(X) = G(F(X))$ and $(G \circ F)(f) = G(F(f))$. It is a functor, since $G(F(g \circ f)) = G(F(g) \circ F(f)) = G(F(g)) \circ G(F(f))$, and the same holds for identities.
@@ -59,6 +62,9 @@ Let $F \colon \mathcal{C} \to \mathcal{D}$ be a functor. If $f \colon X \to Y$ i
 
 ::: proof
 $F(f^{-1}) \circ F(f) = F(f^{-1} \circ f) = F(1_X) = 1_{F(X)}$, and in the same way $F(f) \circ F(f^{-1}) = 1_{F(Y)}$.
+:::
+
+::: lean prop:fnt-preserves-iso
 :::
 
 The proposition is a quick test that two objects are not isomorphic. The spaces $\mathbb{R}$ and $\mathbb{R} \setminus \{0\}$ are not homeomorphic, since $\pi_0$ sends them to sets with $1$ and $2$ elements. The groups $S_3$ and $\mathbb{Z}/6$ are not isomorphic, since abelianization sends them to $\mathbb{Z}/2$ and $\mathbb{Z}/6$. The exercise in Lean at the end of the chapter proves the proposition in Mathlib.

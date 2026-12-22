@@ -24,6 +24,9 @@ For $p = 13$ the squares are $1, 4, 9, 3, 12, 10$, the squares of $1, \dots, 6$.
 Let $p$ be a prime with $p \equiv 1 \pmod 4$. The **Paley graph** $P(p)$ has the residues modulo $p$ as its vertices, and $x$ and $y$ are adjacent when $x - y$ is a nonzero square.
 :::
 
+::: lean def:srg-paley-graph
+:::
+
 Since $-1$ is a square, $y - x = (-1)(x - y)$ is a square exactly when $x - y$ is, and the rule is symmetric. Each vertex has $(p - 1)/2$ neighbours. The graph $P(5)$ is $C_5$, since the squares modulo 5 are $1$ and $4$. @fig:srg-paley shows $P(13)$.
 
 ::: figure fig:srg-paley {fig=d3-srg-paley width=0.85}

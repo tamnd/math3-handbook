@@ -1,7 +1,7 @@
 ---
 title: Đường đi có trọng số trong một đồ thị
 source: content/D2-combinatorics/02-lgv/01-lgv-weighted-paths.md
-source_hash: "3cba98b9"
+source_hash: "e012b15b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $R$ là một vành giao hoán, chẳng hạn $\mathbb{Z}$ hay một vành �
 Cho $G$ là một đồ thị có hướng hữu hạn không có chu trình với các trọng số trong một vành giao hoán $R$. [Trọng số]{.idx} $w(P)$ của một đường đi $P$ là tích các trọng số của các cạnh của nó, và một đường đi độ dài 0 có trọng số 1. Với các đỉnh $u$ và $v$, đặt
 $$ m(u, v) = \sum_{P \colon u \to v} w(P) , $$
 tổng lấy trên mọi đường đi từ $u$ tới $v$. Với các nguồn $a_1, \dots, a_k$ và các đích $b_1, \dots, b_k$, **ma trận đường đi** là ma trận $k \times k$ $M = \bigl( m(a_i, b_j) \bigr)_{i,j=1}^{k}$.
+:::
+
+::: lean def:lgv-path-matrix
 :::
 
 Khi mọi trọng số bằng 1, $m(u, v)$ là số đường đi từ $u$ tới $v$. Các trọng số là biến số ghi lại các bước mà một đường đi thực hiện, như trọng số của một tập có trọng đã làm trong Chương 1.

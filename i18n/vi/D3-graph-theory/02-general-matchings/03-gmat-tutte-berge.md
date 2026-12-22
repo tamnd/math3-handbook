@@ -1,7 +1,7 @@
 ---
 title: Công thức Tutte-Berge
 source: content/D3-graph-theory/02-general-matchings/03-gmat-tutte-berge.md
-source_hash: "761907e2"
+source_hash: "90aaa4b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Hai vế phải bằng nhau theo định nghĩa của $\operatorname{def}(G)$, v
 
 ::: definition def:gmat-barrier (Rào chắn)
 Một **rào chắn** của một đồ thị $G$ là một tập đỉnh $S$ với $\operatorname{odd}(G - S) - \lvert S \rvert = \operatorname{def}(G)$.
+:::
+
+::: lean def:gmat-barrier
 :::
 
 Một đồ thị có thể có nhiều rào chắn. Nếu $G$ có cặp ghép hoàn hảo thì tập rỗng là một rào chắn. Với một chu trình lẻ, tập rỗng cũng là một rào chắn, vì nó để lại một thành phần lẻ và $\nu = (n - 1)/2$. @fig:gmat-barrier cho thấy một rào chắn có ba đỉnh.

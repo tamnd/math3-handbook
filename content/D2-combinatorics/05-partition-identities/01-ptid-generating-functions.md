@@ -18,6 +18,9 @@ $$ (a; q)_n = (1 - a)(1 - aq)(1 - aq^2) \cdots (1 - aq^{n-1}) , $$ {#eq:ptid-q-p
 with $(a; q)_0 = 1$. The infinite product $(a; q)_\infty = \prod_{i \ge 0} (1 - a q^i)$ is defined when each power of $q$ comes from finitely many factors. We write $(q)_n = (q; q)_n = (1 - q)(1 - q^2) \cdots (1 - q^n)$.
 :::
 
+::: lean def:ptid-q-pochhammer
+:::
+
 The notation $(q)_k$ is the one of Chapter 4, where it was the denominator of @eq:qan-box-limit. The $q$-factorial of @def:qan-q-factorial is $[n]_q! = (q)_n / (1 - q)^n$. The infinite product $(a; q)_\infty$ is defined when $a = \pm q^j$ with $j \ge 1$, and when $a = x q^j$ with $j \ge 1$ and a second variable $x$. It is not defined for $a = 1$ or $a = q^{-1}$, since then a factor is 0 or has a negative power.
 
 The products for the main classes of partitions are now short:
@@ -42,6 +45,9 @@ The partitions with exactly $k$ parts have the series $q^k / (q)_k$.
 Conjugation is a bijection of the partitions of $n$ that turns the number of parts into the largest part (@thm:conjugate-partition). So the two counts agree, and the series is the one of @eq:gf-partitions-at-most with parts at most $k$. A partition with exactly $k$ parts has a first column of $k$ cells. Remove it, and a partition of $n - k$ with at most $k$ parts remains. This is a bijection, which gives the factor $q^k$.
 :::
 
+::: lean prop:ptid-at-most-k-parts
+:::
+
 Chapter 4 found the same series as the limit of a Gaussian binomial coefficient (@cor:qan-box-limit), and as a coefficient in Euler's products (@thm:qan-euler-infinite). The partitions into exactly $k$ distinct parts have the series $q^{k(k+1)/2} / (q)_k$ (@eq:qan-distinct-by-parts): remove the staircase $k, k - 1, \dots, 1$ from the parts. We use the same move with other staircases in @sec:ptid-triple-product and @sec:ptid-rogers-ramanujan.
 
 ## The Durfee square
@@ -50,6 +56,9 @@ The Ferrers diagram of a partition starts with a square of cells in its upper le
 
 ::: definition def:ptid-durfee-square (Durfee square)
 Let $\lambda = (\lambda_1, \dots, \lambda_\ell)$ be a partition. Its **Durfee square** is the largest square of $d \times d$ cells in the upper left corner of its Ferrers diagram. Its side $d$ is the largest $i$ with $\lambda_i \ge i$, and $d = 0$ for the empty partition.
+:::
+
+::: lean def:ptid-durfee-square
 :::
 
 The square of side $i$ fits in the diagram exactly when the first $i$ rows have at least $i$ cells, that is, when $\lambda_i \ge i$. If $\lambda_i \ge i$, then $\lambda_{i-1} \ge \lambda_i \ge i > i - 1$, so the values of $i$ with $\lambda_i \ge i$ form an interval $1, \dots, d$. The Durfee square of $\lambda'$ is the reflection of the Durfee square of $\lambda$, so both have the same side.

@@ -1,0 +1,12 @@
+key: whittaker1915
+type: article
+authors: [E. T. Whittaker]
+title: On the functions which are represented by the expansions of the interpolation-theory
+journal: Proceedings of the Royal Society of Edinburgh
+volume: 35
+year: 1915
+pages: 181-194
+doi: 10.1017/S0370164600017806
+url: https://zenodo.org/records/1428702
+open: true
+note: Introduces the cardinal function of a table of values at equally spaced points, the series of the sampling theorem.

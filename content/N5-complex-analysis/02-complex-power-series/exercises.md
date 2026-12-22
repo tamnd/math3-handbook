@@ -67,6 +67,9 @@ Write each number as $x + iy$, exactly and to three decimals.
 3. Find the statement of `Complex.log_exp`. Which hypothesis corresponds to the strip of @prop:cps-exp-strip?
 :::
 
+::: lean exr:cps-lean
+:::
+
 ::: exercise exr:cps-holomorphic-recentering {level=3}
 A second proof of @thm:cps-holomorphic, from @thm:cps-recentering.
 

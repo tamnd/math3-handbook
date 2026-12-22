@@ -1,7 +1,7 @@
 ---
 title: Hàm giải tích
 source: content/N5-complex-analysis/02-complex-power-series/08-cps-analytic.md
-source_hash: "25ad0dcc"
+source_hash: "958e8534"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ N1 gọi một hàm thực là [[analytic-function|giải tích]] tại một đ
 Cho $U \subseteq \mathbb{C}$ là tập mở. Một hàm $f : U \to \mathbb{C}$ là **giải tích** tại $c \in U$ khi có $r > 0$ và các số phức $a_n$ với
 $$ f(z) = \sum_{n=0}^{\infty} a_n (z - c)^n \qquad \text{với } |z - c| < r . $$
 Nó là một **hàm giải tích biến phức** trên $U$ khi nó giải tích tại mỗi điểm của $U$.
+:::
+
+::: lean def:cps-analytic
 :::
 
 Theo @prop:cps-coefficients, các hệ số tại $c$ là $a_n = f^{(n)}(c)/n!$, nên chuỗi tại mỗi điểm là chuỗi Taylor của $f$ tại đó.
@@ -29,6 +32,9 @@ $$ \sum_{n=0}^{\infty} \sum_{k=0}^{\infty} u_{n,k} = \sum_{k=0}^{\infty} \sum_{n
 Với các số hạng $|u_{n,k}| \ge 0$, mỗi tổng lặp bằng cận trên đúng $S$ của các tổng hữu hạn $\sum_{(n,k) \in F} |u_{n,k}|$ trên các tập hữu hạn $F$. Gọi $A$ và $B$ là vế trái và vế phải, và cho $\varepsilon > 0$. Chọn một tập hữu hạn $F$ với $\sum_{F} |u_{n,k}| > S - \varepsilon$. Khi đó $A - \sum_F u_{n,k}$ là tổng lặp của các số hạng ở ngoài $F$, nên môđun của nó không quá $S - \sum_F |u_{n,k}| < \varepsilon$. Điều tương tự đúng với $B$, nên $|A - B| < 2\varepsilon$, và $A = B$.
 :::
 
+::: lean lem:cps-double-series
+:::
+
 ::: theorem thm:cps-recentering (Chuỗi lũy thừa là giải tích trong đĩa của nó)
 Cho $f(z) = \sum_{n=0}^{\infty} a_n (z - c)^n$ có bán kính $R > 0$, và cho $|b - c| = r < R$. Khi đó
 $$ f(z) = \sum_{k=0}^{\infty} b_k (z - b)^k \quad \text{với } |z - b| < R - r , \qquad b_k = \sum_{n=k}^{\infty} \binom{n}{k} a_n (b - c)^{n-k} = \frac{f^{(k)}(b)}{k!} . $$ {#eq:cps-recentering}
@@ -41,6 +47,9 @@ $$ a_n (z - c)^n = a_n \big( (z - b) + (b - c) \big)^n = \sum_{k=0}^{n} \binom{n
 Đặt $u_{n,k} = \binom{n}{k} a_n (b - c)^{n-k} (z - b)^k$ với $k \le n$ và $u_{n,k} = 0$ với $k > n$. Khi đó
 $$ \sum_n \sum_k |u_{n,k}| = \sum_n |a_n| (r + s)^n < \infty , $$
 vì $r + s < R$ và chuỗi hội tụ tuyệt đối bên trong đĩa của nó (@thm:cps-cauchy-hadamard). Theo @lem:cps-double-series ta có thể cộng theo $n$ trước, và điều đó cho $f(z) = \sum_k b_k (z - b)^k$. Chuỗi của $b_k$ hội tụ tuyệt đối, vì nó là một phần của chuỗi kép. Chuỗi mới có bán kính ít nhất $R - r$, nên @prop:cps-coefficients cho $b_k = f^{(k)}(b)/k!$.
+:::
+
+::: lean thm:cps-recentering
 :::
 
 Bán kính thực sự quanh $b$ có thể lớn hơn $R - r$. @fig:cps-recentering cho thấy trường hợp $f(z) = 1/(1 - z)$, với $c = 0$, $R = 1$ và $b = -1/2$. Ở đây
@@ -65,6 +74,9 @@ $$ \frac{1}{g(z)} = \frac{1}{b_0} \sum_{m=0}^{\infty} u(z)^m . $$
 Mỗi $u^m$ là một chuỗi lũy thừa có các hệ số với môđun không quá môđun các hệ số của $v^m$. Vì $\sum_m v(|z - c|)^m < \infty$, @lem:cps-double-series cho phép ta gom các lũy thừa của $z - c$, và điều đó cho một chuỗi lũy thừa của $1/g$. Khi đó $f/g = f \cdot (1/g)$.
 :::
 
+::: lean prop:cps-analytic-operations
+:::
+
 Vậy các hàm hữu tỉ giải tích ở nơi mẫu số khác $0$, và $e^z$, $\sin z$ và $\cos z$ giải tích trên $\mathbb{C}$ theo @thm:cps-recentering.
 
 ::: example ex:cps-log-analytic (Lôgarit chính là giải tích)
@@ -79,6 +91,9 @@ Một hàm giải tích trên một tập mở $U$ thì chỉnh hình trên $U$,
 
 ::: proof
 Theo @thm:cps-holomorphic, $f$ khả vi phức tại mỗi $c \in U$, và $f'$ là chuỗi đạo hàm gần $c$, lại là một chuỗi lũy thừa quanh $c$. Quy nạp và @prop:cps-coefficients cho phần còn lại.
+:::
+
+::: lean cor:cps-analytic-holomorphic
 :::
 
 Chương 4 chứng minh điều ngược lại. Trên đường thẳng thực, điều ngược lại không đúng (@pit:cps-real-series).

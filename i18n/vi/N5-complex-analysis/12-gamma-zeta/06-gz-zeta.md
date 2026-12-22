@@ -1,7 +1,7 @@
 ---
 title: Hàm zeta
 source: content/N5-complex-analysis/12-gamma-zeta/06-gz-zeta.md
-source_hash: "f9841c5f"
+source_hash: "34063499"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Với $n \ge 1$ đặt $n^{-s} = e^{-s \ln n}$. Khi đó $|n^{-s}| = n^{-\sigma}
 ::: definition def:gz-zeta (Hàm zeta Riemann)
 Với $\operatorname{Re} s > 1$, **hàm zeta Riemann** là
 $$ \zeta(s) = \sum_{n = 1}^{\infty} \frac{1}{n^s} . $$ {#eq:gz-zeta}
+:::
+
+::: lean def:gz-zeta
 :::
 
 Trên mỗi nửa mặt phẳng $\sigma \ge \sigma_0 > 1$ các số hạng bị chặn bởi $n^{-\sigma_0}$, và $\sum n^{-\sigma_0}$ hội tụ. Theo tiêu chuẩn M (@prop:nsp-m-test) chuỗi hội tụ đều ở đó, nên $\zeta$ chỉnh hình trên $\operatorname{Re} s > 1$ theo @thm:cif-weierstrass. Với $s = \sigma$ thực, đó là tổng của N1, và $\zeta(\sigma) \to \infty$ khi $\sigma \to 1^+$, vì [[harmonic-series|chuỗi điều hòa]] phân kỳ. Chương 6 đã tính $\zeta(2) = \frac{\pi^2}{6}$ (@prop:res-basel). Các giá trị tại các số nguyên chẵn có trong @sec:gz-functional-equation.
@@ -33,6 +36,9 @@ $$ \prod_{p \le N} \frac{1}{1 - p^{-s}} = \sum_{n \in S_N} \frac{1}{n^s} , $$
 trong đó $S_N$ là tập các số nguyên $n \ge 1$ có mọi ước nguyên tố không vượt quá $N$. Mọi $n \le N$ đều thuộc $S_N$, nên hiệu với $\zeta(s)$ không vượt quá $\sum_{n > N} n^{-\sigma}$, và tổng này dần tới $0$.
 
 Với khẳng định thứ hai, $|1 - p^{-s}| \le 1 + p^{-\sigma}$, và $\prod_{p \le N} (1 + p^{-\sigma}) \le \sum_{n \le M} n^{-\sigma} \le \zeta(\sigma)$ với một $M$ lớn, bằng cùng phép khai triển đó. Vậy mỗi tích riêng trong @eq:gz-euler-product có môđun ít nhất bằng $\frac{1}{\zeta(\sigma)}$, và giới hạn cũng vậy.
+:::
+
+::: lean thm:gz-euler-product
 :::
 
 Công thức @eq:gz-euler-product là **tích Euler** của $\zeta$. Nó là một dạng của tính phân tích duy nhất, được viết thành một đồng nhất thức giữa các hàm. @fig:gz-euler-product cho thấy các tích riêng tại $s = 2$.
@@ -57,6 +63,9 @@ $$ \zeta(s) - \frac{1}{s - 1} = \sum_{n = 1}^{\infty} \int_n^{n + 1} \big( n^{-s
 Mỗi số hạng là hàm nguyên, theo @prop:cif-integral-holomorphic. Với $n \le x \le n + 1$,
 $$ |n^{-s} - x^{-s}| = \Big| s \int_n^x u^{-s - 1} \, du \Big| \le \frac{|s|}{n^{\sigma + 1}} . $$
 Vậy trên tập $\sigma \ge \sigma_0 > 0$, $|s| \le R$, số hạng thứ $n$ không vượt quá $R n^{-\sigma_0 - 1}$. Theo tiêu chuẩn M, chuỗi hội tụ đều ở đó, và tổng của nó chỉnh hình trên $\operatorname{Re} s > 0$. Nó cho thác triển. Hàm $\frac{1}{s - 1}$ có một cực điểm đơn tại $1$ với thặng dư $1$.
+:::
+
+::: lean thm:gz-zeta-continuation
 :::
 
 Một công thức thứ hai cho thác triển dùng chuỗi đan dấu. Với $\operatorname{Re} s > 1$,

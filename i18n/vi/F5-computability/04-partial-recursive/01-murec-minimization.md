@@ -1,7 +1,7 @@
 ---
 title: "Tìm kiếm không bị chặn"
 source: content/F5-computability/04-partial-recursive/01-murec-minimization.md
-source_hash: "1a94a789"
+source_hash: "c692e897"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Toán tử $\mu$ còn được gọi là toán tử μ, hay phép tìm kiếm kh
 1. mọi $f(x, y)$ đều xác định và không cái nào bằng $0$, nên phép tìm kiếm không bao giờ dừng;
 2. một $f(x, z)$ nào đó không xác định trước khi gặp số $0$ đầu tiên, nên việc tính $f(x, z)$ không bao giờ dừng và phép tìm kiếm không bao giờ vượt qua $z$.
 
-Trường hợp thứ hai không phải là một chi tiết kỹ thuật. Một thuật toán không thể bỏ qua $f(x, z)$, vì nó không thể biết rằng việc tính $f(x, z)$ sẽ không bao giờ kết thúc. Một $\mu$ nhìn vượt qua các giá trị không xác định sẽ quyết định được một chương trình có dừng hay không. Cho $g(e, 0)$ bằng $0$ khi chương trình $P_e$ dừng trên đầu vào $e$ và không xác định trong trường hợp ngược lại, hàm mà một chương trình tính được bằng cách chạy $P_e$ trên $e$ rồi ghi $0$, và cho $g(e, 1) = 0$. (Chương 6 xây dựng chương trình phổ dụng chạy $P_e$.) Một phép tìm kiếm bỏ qua các giá trị không xác định sẽ trả về $0$ khi $P_e$ dừng trên $e$ và $1$ khi nó không dừng, và Chương 6 chứng minh rằng không chương trình nào làm được điều đó.
+Trường hợp thứ hai không phải là một chi tiết kỹ thuật. Một thuật toán không thể bỏ qua $f(x, z)$, vì nó không thể biết rằng việc tính $f(x, z)$ sẽ không bao giờ kết thúc. Một $\mu$ nhìn vượt qua các giá trị không xác định sẽ quyết định được một chương trình có dừng hay không. Cho $g(e, 0)$ bằng $0$ khi chương trình $P_e$ dừng trên đầu vào $e$ và không xác định trong trường hợp ngược lại. Một chương trình tính được giá trị này bằng cách chạy $P_e$ trên $e$ rồi ghi $0$. Cho $g(e, 1) = 0$. (Chương 6 xây dựng chương trình phổ dụng chạy $P_e$.) Một phép tìm kiếm bỏ qua các giá trị không xác định sẽ trả về $0$ khi $P_e$ dừng trên $e$ và $1$ khi nó không dừng. Chương 6 chứng minh rằng không chương trình nào làm được điều đó.
 
 ::: figure fig:murec-search {fig=f5-murec-search width=1.0}
 Hai phép tìm kiếm. Ở trên, $\mu y \, [\, (x + 1) \mathbin{\dot -} (y + 1)^2 = 0 \,]$ tại $x = 10$: các giá trị $10$, $7$, $2$, $0$ với $y = 0, 1, 2, 3$, nên phép tìm kiếm dừng ở $3$, căn bậc hai nguyên của $10$. Ở dưới, một hàm bằng $2$ tại $y = 0$, không xác định tại $y = 1$ và bằng $0$ tại $y = 2$: phép tìm kiếm chờ mãi tại $y = 1$, và phép cực tiểu hóa không xác định, mặc dù $f(x, 2) = 0$.

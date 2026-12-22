@@ -6,7 +6,7 @@ A dart lands at the point $(X, Y)$, where $X$ and $Y$ are independent and standa
 
 ## The change of variables in the plane {#sec:jd-plane-link link=N2}
 
-This part uses the change of variables in double integrals from N2, Chapter 11. Nothing later in P1 depends on this part.
+This part uses the change of variables in double integrals from N2, Chapter 11. Later in P1 only the Box-Muller transform of @sec:sim-normal uses it.
 
 Let $D$ and $E$ be open sets of the plane, and let $T : D \to E$ be a bijection with the inverse $S : E \to D$. Write $S(u, v) = (x(u, v), y(u, v))$, and assume that $T$ and $S$ have continuous partial derivatives. The Jacobian of $S$ is the determinant
 $$ J_S(u, v) = \frac{\partial x}{\partial u} \frac{\partial y}{\partial v} - \frac{\partial x}{\partial v} \frac{\partial y}{\partial u} . $$

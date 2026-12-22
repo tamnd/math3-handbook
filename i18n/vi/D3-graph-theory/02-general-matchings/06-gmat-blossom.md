@@ -1,7 +1,7 @@
 ---
 title: Thuật toán bông hoa của Edmonds
 source: content/D3-graph-theory/02-general-matchings/06-gmat-blossom.md
-source_hash: "7efa4390"
+source_hash: "90c4e9b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Trường hợp cuối là trường hợp mà phép tìm kiếm trên đồ th�
 
 ::: definition def:gmat-blossom (Bông hoa)
 Cho $M$ là một cặp ghép của $G$. Một **bông hoa** đối với $M$ là một chu trình lẻ $B$ của $G$ có $(\lvert B \rvert - 1)/2$ cạnh nằm trong $M$. Đế của nó là đỉnh duy nhất của $B$ mà các cạnh này bỏ sót. Đồ thị $G/B$ thu được từ $G$ bằng cách co $B$ thành một đỉnh $v_B$, bỏ đi các khuyên và các cạnh song song, và $M/B$ là $M$ bỏ đi các cạnh của $B$.
+:::
+
+::: lean def:gmat-blossom
 :::
 
 Trong trường hợp cuối ở trên, chu trình lẻ là một bông hoa có đế $b$, và đường đi trên cây từ gốc tới $b$ là cuống của nó. Trong $G/B$, đỉnh $v_B$ thế chỗ của $b$, nên rừng vẫn là một rừng xen kẽ, và $v_B$ chẵn. @fig:gmat-blossom cho thấy một phép tìm kiếm gặp một bông hoa.

@@ -53,6 +53,9 @@ Let $A_1, \dots, A_n$ be subsets of a finite set $U$, and let $S_j$ be the sum o
 3. Let $g(n) = \sum_{d \mid n} \mu(d) \, \varphi(d)$. Show that $g(p^a) = 2 - p$ for $a \ge 1$, and that $g(mn) = g(m) g(n)$ when $\gcd(m, n) = 1$.
 :::
 
+::: lean exr:mob-totient
+:::
+
 ::: exercise exr:mob-lyndon-six {level=2 compute=true}
 1. List the 9 binary Lyndon words of length 6.
 2. Find the Lyndon factorization of $0110100110010110$ by @alg:mob-duval.

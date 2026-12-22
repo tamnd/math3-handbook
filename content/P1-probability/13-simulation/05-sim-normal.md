@@ -12,7 +12,7 @@ $$ R = \sqrt{-2 \ln U_1} , \qquad \Theta = 2\pi U_2 , \qquad Z_1 = R \cos\Theta 
 Then $Z_1$ and $Z_2$ are independent, and each is standard normal.
 :::
 
-We leave the proof to @exr:sim-box-muller-full. It computes the density of $(Z_1, Z_2)$ with the change of variables of @thm:jd-change-of-variables, as in @ex:jd-polar-normal.
+We leave the proof to @exr:sim-box-muller-full. It computes the density of $(Z_1, Z_2)$ as in @ex:jd-polar-normal, and it takes @thm:jd-change-of-variables from Chapter 7, whose proof rests on N2. That theorem says that if $T$ is a smooth bijection between open sets of the plane with a smooth inverse $S$, then $T(X, Y)$ has the density $f(S(u, v)) \, |J_S(u, v)|$. Here $f$ is the density of $(X, Y)$, and $J_S$ is the Jacobian of $S$.
 
 ::: algorithm alg:box-muller (The Box-Muller transform)
 Input: a source of uniform numbers. Output: two independent standard normal samples.

@@ -37,6 +37,9 @@ $$ \left| \frac{f(z + h) - f(z)}{h} - g(z) \right| \le \frac{|h|}{2} \sum_{n=2}^
 The sum on the right is finite, since the second derived series converges absolutely at $r < R$ (@lem:cps-derived-radius). So the left side tends to $0$ as $h \to 0$, and $f'(z) = g(z)$.
 :::
 
+::: lean thm:cps-holomorphic
+:::
+
 The derived series is again a power series with the radius $R$. So we can apply the theorem again, as often as we like.
 
 ::: corollary cor:cps-smooth (All derivatives)
@@ -59,6 +62,9 @@ Put $z = c$ in @cor:cps-smooth. All terms with $n > k$ vanish, and the term with
 For part 2, let $d_n = a_n - b_n$, and suppose that some $d_n$ is not $0$. Let $m$ be the least such $n$. Near $c$,
 $$ f(z) - g(z) = (z - c)^m \, q(z) , \qquad q(z) = \sum_{n=m}^{\infty} d_n (z - c)^{n-m} . $$
 The power series $q$ has a positive radius, so it is continuous at $c$, and $q(c) = d_m \ne 0$. So $q(z) \ne 0$ for $z$ near $c$. For $z \ne c$ near $c$ we get $f(z) \ne g(z)$, which contradicts $f(z_k) = g(z_k)$ for large $k$.
+:::
+
+::: lean prop:cps-coefficients
 :::
 
 Part 2 is stronger than the uniqueness theorem of N1 (@cor:ps-uniqueness). Chapter 4 extends it to regions, as the identity theorem.

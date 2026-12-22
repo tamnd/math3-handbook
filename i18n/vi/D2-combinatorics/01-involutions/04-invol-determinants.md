@@ -1,7 +1,7 @@
 ---
 title: Định thức như các tổng có dấu
 source: content/D2-combinatorics/01-involutions/04-invol-determinants.md
-source_hash: "d609e11c"
+source_hash: "7a04d293"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Giờ hãy đếm các trận mà người chơi nhỏ hơn thắng. Các trận
 Theo @thm:invol-signed-sum và @eq:invol-tournament-sum, tích là tổng có dấu trên các điểm bất động, tức là các giải đấu có các điểm số phân biệt. Theo @lem:invol-distinct-scores, đó là các giải đấu bắc cầu. Một giải đấu bắc cầu có các điểm số $s_k = \sigma(k) - 1$ với một hoán vị $\sigma$ của $[n]$, và mỗi $\sigma$ cho một giải đấu như vậy. Người chơi $i$ thắng $j$ đúng khi $\sigma(i) > \sigma(j)$. Vậy với $i < j$, người chơi nhỏ hơn thắng đúng khi $(i, j)$ là một nghịch thế của $\sigma$, và $(-1)^{e(T)} = \operatorname{sgn} \sigma$. Tổng trên các điểm bất động là
 $$ \sum_{\sigma} \operatorname{sgn} \sigma \; x_1^{\sigma(1) - 1} \cdots x_n^{\sigma(n) - 1} = \det \bigl( x_i^{\,j-1} \bigr) $$
 theo @thm:det-formula.
+:::
+
+::: lean thm:invol-vandermonde-tournaments
 :::
 
 @fig:invol-tournament cho thấy một cặp của phép đối hợp với $n = 4$. Trong $2^6 = 64$ giải đấu trên $[4]$, $4! = 24$ giải đấu bắc cầu còn lại, và 40 giải đấu kia triệt tiêu thành 20 cặp.

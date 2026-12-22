@@ -27,5 +27,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-<!-- mhb:allow C006 S11 is a prerequisite of S24 through S12 to S23, which are not written yet -->
 You need the [[vector>|vectors]], [[linear-combination>|linear combinations]], [[line>|lines]] and [[plane>|planes]] of Chapter 1, and the [[linear-equation|linear equations]] and [[solution-set|solution sets]] of school algebra (S11). @sec:networks uses Ohm's law for a resistor, which the section states again.

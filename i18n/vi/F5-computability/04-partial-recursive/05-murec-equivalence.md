@@ -1,7 +1,7 @@
 ---
 title: "Sự tương đương của các mô hình"
 source: content/F5-computability/04-partial-recursive/05-murec-equivalence.md
-source_hash: "79106d15"
+source_hash: "61bef5fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Các hàm sau của các mã là đệ quy nguyên thủy.
 4. Độ dài, các phần tử và $\operatorname{cons}$ là đệ quy nguyên thủy theo @prop:prec-coding. Phép nối của các danh sách $u$ và $v$ là $C(u, v, \operatorname{lh}(u))$ với $C(u, v, 0) = v$ và $C(u, v, n + 1) = \operatorname{cons}(\operatorname{entry}(u, \operatorname{lh}(u) \mathbin{\dot -} n), C(u, v, n))$, hàm đặt các phần tử của $u$ vào trước $v$ từ phần tử cuối tới phần tử đầu. Phép đảo ngược của $u$ là $R(u, \operatorname{lh}(u))$ với $R(u, 0) = 0$ và $R(u, n + 1) = \operatorname{cons}(\operatorname{entry}(u, n + 1), R(u, n))$.
 :::
 
-Phần 2 là lý do vì sao việc chọn mã không quan trọng: một hàm trên các xâu là tính được với một mã khi và chỉ khi nó tính được với mã kia, vì hai mã khác nhau bởi các phép chuyển đệ quy nguyên thủy ở cả hai phía. Cùng lập luận đó đúng cho hai mã bất kỳ tính được từ nhau. Một máy Turing tính trực tiếp trên các từ. Nó cho cùng các hàm trên các xâu như việc tính trên các mã. Điều này suy ra từ @thm:turm-equivalence và từ các máy Turing biến một từ thành chữ số đơn phân của mã của nó và ngược lại. Các máy như vậy có thể được xây dựng bằng các phương pháp của Chương 2, và tập sách không dùng sự kiện này.
+Phần 2 là lý do vì sao việc chọn mã không quan trọng. Một hàm trên các xâu là tính được với một mã khi và chỉ khi nó tính được với mã kia, vì hai mã khác nhau bởi các phép chuyển đệ quy nguyên thủy ở cả hai phía. Cùng lập luận đó đúng cho hai mã bất kỳ tính được từ nhau. Một máy Turing tính trực tiếp trên các từ. Nó cho cùng các hàm trên các xâu như việc tính trên các mã. Điều này suy ra từ @thm:turm-equivalence và từ các máy Turing biến một từ thành chữ số đơn phân của mã của nó và ngược lại. Các máy như vậy có thể được xây dựng bằng các phương pháp của Chương 2, và tập sách không dùng sự kiện này.
 
 ::: check chk:murec-equivalence
 1. Tính $\zeta(-3)$, $\zeta(3)$, và số nguyên có mã $8$.

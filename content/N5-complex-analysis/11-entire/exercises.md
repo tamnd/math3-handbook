@@ -77,6 +77,9 @@ Use @alg:ent-sine-product, in Go or in another language.
 Mathlib states the sine product as `Complex.tendsto_euler_sin_prod`: for each complex $z$ the partial products $\pi z \prod_{j < n} (1 - z^2/(j + 1)^2)$ tend to $\sin \pi z$. State this in Lean for a general $z$. Then deduce that at $z = \frac{1}{2}$ the partial products tend to $1$.
 :::
 
+::: lean exr:ent-lean-euler
+:::
+
 ::: exercise exr:ent-weierstrass-proof {level=3}
 This exercise looks at the choice of the $p_n$ in @thm:ent-weierstrass.
 

@@ -22,8 +22,8 @@ Học xong cuốn sách, bạn có thể:
 
 - tính độ dài, số chiều và khoảng cách tối thiểu của một mã tuyến tính từ một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng;
 - dựng các mã Hamming, Golay, Reed-Solomon, BCH và Reed-Muller, và chứng minh khoảng cách tối thiểu của chúng;
-- chứng minh các chặn Singleton, Hamming, Plotkin và Gilbert-Varshamov, và đặt một họ mã lên mặt phẳng của tốc độ và khoảng cách tương đối;
-- xem một mã cyclic là một iđêan của $\mathbb{F}_q[x]/(x^n - 1)$, và đọc một chặn cho khoảng cách của nó từ các nghiệm của nó;
+- chứng minh các cận Singleton, Hamming, Plotkin và Gilbert-Varshamov, và đặt một họ mã lên mặt phẳng của tốc độ và khoảng cách tương đối;
+- xem một mã cyclic là một iđêan của $\mathbb{F}_q[x]/(x^n - 1)$, và đọc một cận cho khoảng cách của nó từ các nghiệm của nó;
 - giải mã một mã Reed-Solomon tới một nửa khoảng cách bằng các thuật toán của Berlekamp và Welch, của Peterson, Gorenstein và Zierler, của Sugiyama, và của Berlekamp và Massey;
 - tính đa thức đếm trọng số của một mã đối ngẫu bằng đồng nhất thức MacWilliams, và chặn cỡ của một mã bằng quy hoạch tuyến tính;
 - tìm các thiết kế trong các từ của một mã bằng định lý Assmus-Mattson;
@@ -56,7 +56,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Mười sáu bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo kinh điển. Một bài tập yêu cầu bạn tính toán bằng chương trình của chương, và một bài yêu cầu bạn viết một chứng minh trong Lean. Mỗi bài tập có lời giải hoặc gợi ý.
 
-Một số định lý được phát biểu không chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Trong số đó có định lý Tietäväinen-van Lint về mã hoàn hảo ở Chương 3 và định lý Gleason về mã tự đối ngẫu ở Chương 10. Chặn của McEliece, Rodemich, Rumsey và Welch ở Chương 10 và các đồ thị giãn nở tường minh ở Chương 12 cũng chỉ được phát biểu. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ mà phép tính với tới được.
+Một số định lý được phát biểu không chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Trong số đó có định lý Tietäväinen-van Lint về mã hoàn hảo ở Chương 3 và định lý Gleason về mã tự đối ngẫu ở Chương 10. Cận của McEliece, Rodemich, Rumsey và Welch ở Chương 10 và các đồ thị giãn nở tường minh ở Chương 12 cũng chỉ được phát biểu. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ mà phép tính với tới được.
 
 Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có khoảng cách Hamming, các hàm entropy, trường hữu hạn, đa thức với thuật toán Euclid, định thức Vandermonde và phép nội suy Lagrange. Nó không có các mã tuyến tính, cyclic, Reed-Solomon, BCH, Reed-Muller hay Golay, không có đa thức đếm trọng số, hệ Steiner, đồ thị giãn nở hay giải mã danh sách. Vì vậy phần lớn các định lý về mã chưa có chứng minh Lean.
 
@@ -67,7 +67,7 @@ Hãy đọc mỗi chứng minh với một cây bút chì. Trước khi đọc m
 Cuốn sách giữ ba quy tắc.
 
 - Mỗi chương mở đầu bằng một câu hỏi về một mã mà bạn có thể cầm trong tay, và một chương trình trả lời trường hợp nhỏ bằng tìm kiếm.
-- Mỗi bộ giải mã là một chương trình. Nó gửi các từ ngẫu nhiên qua một kênh, giải mã chúng, và in số lần thất bại bên cạnh chặn của định lý. Hạt giống được cố định, và văn bản cho biết hạt giống và số lần thử.
+- Mỗi bộ giải mã là một chương trình. Nó gửi các từ ngẫu nhiên qua một kênh, giải mã chúng, và in số lần thất bại bên cạnh cận của định lý. Hạt giống được cố định, và văn bản cho biết hạt giống và số lần thử.
 - Mỗi chương có tám hình, và Chương 13 có mười. Một chương trình vẽ mỗi hình, và một gói Go trong `examples/D5` tính các số của chương, nên bạn có thể tính lại chúng.
 
 Bạn có thể kiểm tra một số con số của cuốn sách ngay bây giờ. Mã Hamming độ dài 7 có 16 từ: 1 từ trọng số 0, 7 từ trọng số 3, 7 từ trọng số 4 và 1 từ trọng số 7. Mã Golay nhị phân có $2^{12}$ từ độ dài 23, và các quả cầu bán kính 3 quanh chúng lấp đầy không gian mà không chồng lên nhau. Quả thật $2^{12}(1 + 23 + 253 + 1771) = 2^{23}$. Lấy một mã Reed-Solomon độ dài 32 và số chiều 4 trên $\mathbb{F}_{32}$. Giải mã duy nhất sửa được 14 lỗi, thuật toán Sudan 19 lỗi, và thuật toán Guruswami-Sudan 22 lỗi.
@@ -86,7 +86,7 @@ Một tham chiếu như “A5, Mệnh đề 5.3” chỉ đến một kết qu�
 
 ## Bốn phần
 
-Phần I, Chương 1 đến 4, nói về mã và các giới hạn của chúng. Chương 1 định nghĩa mã, khoảng cách và kênh có nhiễu, và chứng minh định lý Shannon cho kênh đối xứng nhị phân. Chương 2 biến một mã thành một không gian con, cho bởi một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng. Chương 3 dựng các mã Hamming và Golay, có các quả cầu lấp đầy không gian mà không chồng lên nhau. Chương 4 chứng minh các chặn mà mọi mã đều tuân theo, và chặn Gilbert-Varshamov mà các mã tốt đạt tới.
+Phần I, Chương 1 đến 4, nói về mã và các giới hạn của chúng. Chương 1 định nghĩa mã, khoảng cách và kênh có nhiễu, và chứng minh định lý Shannon cho kênh đối xứng nhị phân. Chương 2 biến một mã thành một không gian con, cho bởi một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng. Chương 3 dựng các mã Hamming và Golay, có các quả cầu lấp đầy không gian mà không chồng lên nhau. Chương 4 chứng minh các cận mà mọi mã đều tuân theo, và chặn Gilbert-Varshamov mà các mã tốt đạt tới.
 
 Phần II, Chương 5 đến 9, dựng mã từ đại số. Chương 5 chuẩn bị số học của trường hữu hạn và gói Go cho nó. Chương 6 chỉ ra rằng các mã cyclic là các iđêan. Chương 7 dựng các mã Reed-Solomon và BCH từ các giá trị và các nghiệm của đa thức. Chương 8 giải mã các mã Reed-Solomon tới một nửa khoảng cách bằng bốn thuật toán, và bắt đầu với thuật toán của Berlekamp và Welch. Chương 9 dùng đa thức nhiều biến cho các mã Reed-Muller, và giải mã chúng bằng bỏ phiếu.
 

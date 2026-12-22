@@ -34,6 +34,9 @@ A kernel asks each outside vertex to reach $K$ in one step. If we allow two step
 A **semi-kernel** of a directed graph $D$ is an independent set $S$ such that every vertex outside $S$ reaches $S$ along a directed path of length at most 2.
 :::
 
+::: lean def:dig-semi-kernel
+:::
+
 Every kernel is a semi-kernel. Chvátal and Lovász used the arcs the other way round, with paths from $S$ to the other vertices. The two forms are the same theorem, applied to $D$ and to $D$ with all arcs reversed.
 
 ::: theorem thm:dig-semi-kernel (Chvátal and Lovász)

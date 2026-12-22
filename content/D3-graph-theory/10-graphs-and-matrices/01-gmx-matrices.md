@@ -26,6 +26,9 @@ The matrices $A$ and $L$ are symmetric. So their eigenvalues are real (@thm:symm
 The **spectrum** of a graph $G$ is the list $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_n$ of the eigenvalues of its adjacency matrix, each as often as its multiplicity. The Laplacian spectrum is the list $\mu_1 \le \mu_2 \le \dots \le \mu_n$ of the eigenvalues of $L$.
 :::
 
+::: lean def:gmx-spectrum
+:::
+
 A new numbering of the vertices replaces $A$ by $P^{\mathsf T}AP$ for a permutation matrix $P$, and this has the same eigenvalues. So the spectrum depends only on the graph. The sum of the eigenvalues is the trace, and the eigenvalues of $A^k$ are the numbers $\lambda_i^k$. So @eq:gmx-traces gives
 $$ \sum_i \lambda_i = 0 , \qquad \sum_i \lambda_i^2 = 2m , \qquad \sum_i \lambda_i^3 = 6 \cdot (\text{the number of triangles}) . $$
 For $L$, the vector $\mathbf{1}$ of ones satisfies $L\mathbf{1} = \mathbf{0}$, so $\mu_1 = 0$. By @eq:gmx-laplacian-form, $\mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$ for all $\mathbf{x}$, so every $\mu_i \ge 0$. If $G$ is $k$-regular, then $L = kI - A$ and $\mu_i = k - \lambda_i$.
@@ -58,6 +61,9 @@ The spectra of six graphs, each on a line from $-3$ to $4$. A dot is an eigenval
 
 ::: definition def:gmx-cospectral (Cospectral graphs)
 Two graphs are **cospectral** if they have the same spectrum.
+:::
+
+::: lean def:gmx-cospectral
 :::
 
 Isomorphic graphs are cospectral. The converse fails. The star $K_{1,4}$ has the spectrum $2, 0, 0, 0, -2$ by @prop:gmx-spectra-examples. The cycle $C_4$ has the eigenvalues $2, 0, 0, -2$, and an isolated vertex adds the eigenvalue 0. So $K_{1,4}$ and $C_4$ with an extra vertex are cospectral, as @fig:gmx-cospectral shows. One of them is connected and the other is not, and their degrees differ. So the spectrum does not tell us whether a graph is connected. It does tell $n$, $m$ and the number of triangles. The Laplacian spectra of the two graphs differ: $0, 1, 1, 1, 5$ for the star and $0, 0, 2, 2, 4$ for the other graph. Two zeros show the two components, by @thm:laplacian-components.

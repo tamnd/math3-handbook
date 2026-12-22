@@ -1,0 +1,10 @@
+# The labels of figs/D5/d5-chan-opening.py in Vietnamese.
+'data': 'dữ liệu'
+'sent': 'gửi đi'
+'received': 'nhận được'
+'corrected': 'đã sửa'
+'data read': 'đọc dữ liệu'
+'encode: checks at the places 1, 2, 4': 'mã hóa: bit kiểm tra ở vị trí 1, 2, 4'
+'the wire flips bit 5': 'đường dây lật bit 5'
+'syndrome 101 = 5: flip bit 5': 'hội chứng 101 = 5: lật bit 5'
+'read the places 3, 5, 6, 7': 'đọc các vị trí 3, 5, 6, 7'

@@ -86,7 +86,7 @@ The stack of @alg:prec-ackermann on the input $2, 1$, one column for each step $
 2. $A$ is total by its definition. A register program can keep the stack $a_1, \dots, a_k$, with $a_k$ on top, in one register as the number $\operatorname{code}(a_k, \dots, a_1)$ of @prop:prec-coding, top first. Then popping is $\operatorname{hd}$ and $\operatorname{tl}$, pushing $a$ is $z \mapsto \operatorname{cons}(a, z)$, and the test for two numbers is $\operatorname{lh}(z) \ge 2$. These are computable by @prop:prec-coding and @thm:prec-computable. So @alg:prec-ackermann is a macro program with a loop, and @prop:rgm-macro turns it into a register program. By part 1 it computes $A$.
 :::
 
-The number of passes of the loop of this program is not known in advance, and it grows with $A$: a step raises the largest number on the stack by at most $1$, so the run takes at least $A(m, n) - \max(m, n)$ steps (@exr:prec-compute). Let $N(m, n)$ be the number of steps. By the proof of part 1,
+The number of passes of the loop of this program is not known in advance, and it grows with $A$. A step raises the largest number on the stack by at most $1$, so the run takes at least $A(m, n) - \max(m, n)$ steps (@exr:prec-compute). Let $N(m, n)$ be the number of steps. By the proof of part 1,
 $$ N(0, n) = 1, \qquad N(m + 1, 0) = 1 + N(m, 1), \qquad N(m + 1, n + 1) = 1 + N(m + 1, n) + N(m, A(m + 1, n)). $$
 So $N(1, n) = 2n + 2$, and the rows $m = 2$ and $m = 3$ begin
 

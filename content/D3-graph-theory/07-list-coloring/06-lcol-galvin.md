@@ -13,8 +13,14 @@ A **kernel** of a directed graph $D$ is a set $K$ of vertices with these two pro
 - every vertex outside $K$ is the tail of an arc whose head is in $K$.
 :::
 
+::: lean def:lcol-kernel
+:::
+
 ::: definition def:lcol-kernel-perfect (Kernel-perfect directed graph)
 A directed graph $D$ is **kernel-perfect** if for every set $S$ of vertices the subgraph $D[S]$ induced by $S$ has a kernel.
+:::
+
+::: lean def:lcol-kernel-perfect
 :::
 
 Not every directed graph has a kernel. @fig:lcol-kernel shows the directed triangle. A kernel can contain at most one of its vertices, since any two are joined by an arc. But one vertex receives no arc from the vertex that it points to. The second graph has two kernels. A directed graph without directed cycles is kernel-perfect (@exr:lcol-acyclic-kernel). Chapter 9 studies tournaments, in which any two vertices are joined by an arc. There a kernel is one vertex that receives an arc from every other vertex, so most tournaments have no kernel.
@@ -59,6 +65,9 @@ The set $K$ is a matching, so no two of its edges share an end, and it is indepe
 
 ::: definition def:lcol-list-chromatic-index (List chromatic index)
 The **list chromatic index** $\operatorname{ch}'(G)$ of a graph $G$ is the least $k$ such that for every assignment of lists of size $k$ to the edges, the edges have a proper coloring from their lists. Thus $\operatorname{ch}'(G) = \operatorname{ch}(L(G))$.
+:::
+
+::: lean def:lcol-list-chromatic-index
 :::
 
 Equal lists show that $\operatorname{ch}'(G) \ge \chi'(G) \ge \Delta(G)$.

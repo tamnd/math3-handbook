@@ -10,6 +10,9 @@ $$ f(z) = \sum_{n=0}^{\infty} a_n (z - c)^n \qquad \text{for } |z - c| < r . $$
 It is an **analytic function of a complex variable** on $U$ when it is analytic at each point of $U$.
 :::
 
+::: lean def:cps-analytic
+:::
+
 By @prop:cps-coefficients the coefficients at $c$ are $a_n = f^{(n)}(c)/n!$, so the series at each point is the Taylor series of $f$ there.
 
 ## Moving the centre
@@ -25,6 +28,9 @@ $$ \sum_{n=0}^{\infty} \sum_{k=0}^{\infty} u_{n,k} = \sum_{k=0}^{\infty} \sum_{n
 For terms $|u_{n,k}| \ge 0$ each iterated sum equals the supremum $S$ of the finite sums $\sum_{(n,k) \in F} |u_{n,k}|$ over finite sets $F$. Let $A$ and $B$ be the left and the right side, and let $\varepsilon > 0$. Choose a finite set $F$ with $\sum_{F} |u_{n,k}| > S - \varepsilon$. Then $A - \sum_F u_{n,k}$ is the iterated sum of the terms outside $F$, so its modulus is at most $S - \sum_F |u_{n,k}| < \varepsilon$. The same holds for $B$, so $|A - B| < 2\varepsilon$, and $A = B$.
 :::
 
+::: lean lem:cps-double-series
+:::
+
 ::: theorem thm:cps-recentering (A power series is analytic in its disc)
 Let $f(z) = \sum_{n=0}^{\infty} a_n (z - c)^n$ have the radius $R > 0$, and let $|b - c| = r < R$. Then
 $$ f(z) = \sum_{k=0}^{\infty} b_k (z - b)^k \quad \text{for } |z - b| < R - r , \qquad b_k = \sum_{n=k}^{\infty} \binom{n}{k} a_n (b - c)^{n-k} = \frac{f^{(k)}(b)}{k!} . $$ {#eq:cps-recentering}
@@ -37,6 +43,9 @@ $$ a_n (z - c)^n = a_n \big( (z - b) + (b - c) \big)^n = \sum_{k=0}^{n} \binom{n
 Put $u_{n,k} = \binom{n}{k} a_n (b - c)^{n-k} (z - b)^k$ for $k \le n$ and $u_{n,k} = 0$ for $k > n$. Then
 $$ \sum_n \sum_k |u_{n,k}| = \sum_n |a_n| (r + s)^n < \infty , $$
 since $r + s < R$ and the series converges absolutely inside its disc (@thm:cps-cauchy-hadamard). By @lem:cps-double-series we may sum over $n$ first, which gives $f(z) = \sum_k b_k (z - b)^k$. The series for $b_k$ converges absolutely, as part of the double series. The new series has a radius of at least $R - r$, so @prop:cps-coefficients gives $b_k = f^{(k)}(b)/k!$.
+:::
+
+::: lean thm:cps-recentering
 :::
 
 The true radius about $b$ can be larger than $R - r$. @fig:cps-recentering shows the case $f(z) = 1/(1 - z)$, with $c = 0$, $R = 1$ and $b = -1/2$. Here
@@ -61,6 +70,9 @@ $$ \frac{1}{g(z)} = \frac{1}{b_0} \sum_{m=0}^{\infty} u(z)^m . $$
 Each $u^m$ is a power series whose coefficients have moduli at most those of $v^m$. Since $\sum_m v(|z - c|)^m < \infty$, @lem:cps-double-series lets us collect the powers of $z - c$, which gives a power series for $1/g$. Then $f/g = f \cdot (1/g)$.
 :::
 
+::: lean prop:cps-analytic-operations
+:::
+
 So rational functions are analytic where the denominator is not $0$, and $e^z$, $\sin z$ and $\cos z$ are analytic on $\mathbb{C}$ by @thm:cps-recentering.
 
 ::: example ex:cps-log-analytic (The principal logarithm is analytic)
@@ -75,6 +87,9 @@ An analytic function on an open set $U$ is holomorphic on $U$, and all its deriv
 
 ::: proof
 By @thm:cps-holomorphic, $f$ is complex differentiable at each $c \in U$, and $f'$ is the derived series near $c$, again a power series about $c$. Induction and @prop:cps-coefficients give the rest.
+:::
+
+::: lean cor:cps-analytic-holomorphic
 :::
 
 Chapter 4 proves the converse. On the real line the converse fails (@pit:cps-real-series).

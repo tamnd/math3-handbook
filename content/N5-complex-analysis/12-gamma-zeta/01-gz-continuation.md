@@ -10,6 +10,9 @@ A holomorphic function is often given by a formula that has a meaning only on pa
 A **function element** is a pair $(f, D)$, where $D$ is an open disc and $f$ is holomorphic on $D$. A function element $(g, E)$ is a **direct analytic continuation** of $(f, D)$ if $D \cap E \ne \emptyset$ and $f = g$ on $D \cap E$.
 :::
 
+::: lean def:gz-function-element
+:::
+
 The intersection of two discs is convex, so it is connected. By the [[identity-theorem]] (@thm:cif-identity), the disc $E$ and the values of $f$ on a small disc in $D \cap E$ decide $g$. So for a given $E$ there is at most one direct continuation. The relation is symmetric, but it is not transitive: $(g, E)$ can continue $(f, D)$ and $(h, F)$ can continue $(g, E)$, while $f \ne h$ on $D \cap F$. In @ex:gz-log-chain a chain of direct continuations of the logarithm returns to its first disc with new values.
 
 ::: example ex:gz-geometric (The geometric series)

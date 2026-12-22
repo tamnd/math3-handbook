@@ -10,6 +10,9 @@ Some constructions reverse arrows. A linear map $T \colon V \to W$ gives the dua
 A **contravariant functor** from $\mathcal{C}$ to $\mathcal{D}$ is a functor $F \colon \mathcal{C}^{\mathrm{op}} \to \mathcal{D}$.
 :::
 
+::: lean def:fnt-contravariant
+:::
+
 Written out, a contravariant functor assigns to each object $X$ an object $F(X)$, and to each $f \colon X \to Y$ of $\mathcal{C}$ a morphism $F(f) \colon F(Y) \to F(X)$, such that
 $$ F(1_X) = 1_{F(X)} , \qquad F(g \circ f) = F(f) \circ F(g) . $$
 The order of the composite is reversed, since $g \circ f$ in $\mathcal{C}$ is $f \circ g$ in $\mathcal{C}^{\mathrm{op}}$. A functor in the sense of @def:fnt-functor is called covariant when we want to stress the difference.
@@ -44,6 +47,9 @@ Let $\mathcal{C}$ be locally small, and let $X$ be an object of $\mathcal{C}$.
 
 1. The **hom-functor** $\operatorname{Hom}(X, -) \colon \mathcal{C} \to \mathsf{Set}$ sends $Y$ to $\operatorname{Hom}(X, Y)$, and $g \colon Y \to Y'$ to the map $h \mapsto g \circ h$.
 2. The hom-functor $\operatorname{Hom}(-, X) \colon \mathcal{C}^{\mathrm{op}} \to \mathsf{Set}$ sends $Y$ to $\operatorname{Hom}(Y, X)$, and $f \colon Y' \to Y$ to the map $h \mapsto h \circ f$, from $\operatorname{Hom}(Y, X)$ to $\operatorname{Hom}(Y', X)$.
+:::
+
+::: lean def:fnt-hom-functors
 :::
 
 The laws are associativity and the identity laws of $\mathcal{C}$: $(g' \circ g) \circ h = g' \circ (g \circ h)$ and $1 \circ h = h$. The dash marks the place of the variable.

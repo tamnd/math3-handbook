@@ -21,6 +21,9 @@ Let $a_{n,k}$ be the number of compositions of $n$ with parts in $\{1, 2\}$ and 
 2. Show that $a_{n,k} = \binom{n-k}{k}$, and deduce $F_{n+1} = \sum_{k} \binom{n-k}{k}$.
 :::
 
+::: lean exr:smb-parts-one-two
+:::
+
 ::: exercise exr:smb-odd-parts {level=2 lean=true}
 1. Show that the coefficients of $(1 - x^2)/(1 - x - x^2)$ are the Fibonacci numbers $F_n$ for $n \ge 1$, so that $n$ has $F_n$ compositions into odd parts.
 2. List the compositions of 5 into odd parts.

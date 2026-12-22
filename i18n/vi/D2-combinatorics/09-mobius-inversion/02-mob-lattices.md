@@ -1,7 +1,7 @@
 ---
 title: Dàn
 source: content/D2-combinatorics/09-mobius-inversion/02-mob-lattices.md
-source_hash: "48dd8bd4"
+source_hash: "0a5924b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong các tập con của một tập hợp, hai tập $S$ và $T$ có một t�
 
 ::: definition def:mob-lattice (Dàn)
 Một **dàn** là một tập sắp thứ tự $L$ trong đó hai phần tử $s, t$ bất kỳ có một [[least-upper-bound|cận trên nhỏ nhất]] $s \vee t$, gọi là supremum của chúng, và một [[greatest-lower-bound|cận dưới lớn nhất]] $s \wedge t$, gọi là infimum của chúng.
+:::
+
+::: lean def:mob-lattice
 :::
 
 Theo F1, cận trên nhỏ nhất là duy nhất khi nó tồn tại, nên $s \vee t$ và $s \wedge t$ được định nghĩa tốt. Bằng quy nạp, mỗi tập con hữu hạn khác rỗng của $L$ có một supremum và một infimum. Vậy một dàn hữu hạn có một phần tử nhỏ nhất $\hat{0}$, là infimum của mọi phần tử của nó, và một phần tử lớn nhất $\hat{1}$. Mỗi đoạn của một dàn lại là một dàn, với cùng các infimum và supremum.
@@ -42,6 +45,9 @@ Dàn thứ tư là dàn của @fig:mob-opening.
 
 ::: definition def:mob-partition-lattice (Dàn phân hoạch)
 Cho $\sigma$ và $\tau$ là các phân hoạch tập hợp của $[n]$. Khi đó $\sigma$ mịn hơn $\tau$, viết là $\sigma \le \tau$, nếu mỗi khối của $\sigma$ nằm trong một khối của $\tau$. Các phân hoạch tập hợp của $[n]$ sắp theo quan hệ mịn hơn tạo thành **dàn phân hoạch** $\Pi_n$.
+:::
+
+::: lean def:mob-partition-lattice
 :::
 
 Quan hệ mịn hơn là một thứ tự bộ phận. Phần tử nhỏ nhất $\hat{0}$ của $\Pi_n$ là phân hoạch thành $n$ tập một phần tử, và phần tử lớn nhất $\hat{1}$ là phân hoạch có một khối. Infimum $\sigma \wedge \tau$ có các khối là các giao khác rỗng của một khối của $\sigma$ với một khối của $\tau$. Supremum $\sigma \vee \tau$ đặt $i$ và $j$ vào cùng một khối khi có một dãy $i = i_0, i_1, \dots, i_m = j$ mà hai phần tử kề nhau bất kỳ nằm trong cùng một khối của $\sigma$ hoặc của $\tau$. Vậy $\Pi_n$ là một dàn. Số phần tử của nó là [[bell-number|số Bell]] của D1, và nó phân bậc với hạng $n - k$ cho một phân hoạch thành $k$ khối. Có $S(n, k)$ phần tử hạng $n - k$.

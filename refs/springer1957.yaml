@@ -1,0 +1,9 @@
+key: springer1957
+type: book
+authors: [George Springer]
+title: Introduction to Riemann Surfaces
+publisher: Addison-Wesley
+address: Reading, Massachusetts
+year: 1957
+open: false
+note: A first course on Riemann surfaces. Treats their topology, the Hilbert space of differentials, harmonic and meromorphic differentials with their periods, and the Riemann-Roch theorem.

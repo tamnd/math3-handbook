@@ -1,7 +1,7 @@
 ---
 title: Phạm trù các phạm trù
 source: content/F6-category-theory/02-functors/07-fnt-cat.md
-source_hash: "a4079537"
+source_hash: "4d018146"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Khi đó có đúng một hàm tử $F \colon \mathcal{C} \times \mathcal{D} \to
 Trong $\mathcal{C} \times \mathcal{D}$, $(f, g) = (f, 1_{Y'}) \circ (1_X, g) = (1_{X'}, g) \circ (f, 1_Y)$. Vậy một hàm tử $F$ có các thu hẹp đã cho phải có $F(X, Y) = L_X(Y)$ và $F(f, g) = L_{X'}(g) \circ M_Y(f)$, nên $F$ là duy nhất. Định nghĩa $F$ theo cách này. Khi đó $F(1_X, g) = L_X(g) \circ M_Y(1_X) = L_X(g)$ và $F(f, 1_Y) = L_{X'}(1_Y) \circ M_Y(f) = M_Y(f)$, nên $F$ có các thu hẹp đã cho, và $F(1_X, 1_Y) = 1$. Với $(f_2, g_2) \circ (f_1, g_1)$, trong đó $f_1 \colon X \to X'$, $f_2 \colon X' \to X''$, $g_1 \colon Y \to Y'$ và $g_2 \colon Y' \to Y''$,
 $$ F(f_2, g_2) \circ F(f_1, g_1) = L_{X''}(g_2) \circ M_{Y'}(f_2) \circ L_{X'}(g_1) \circ M_Y(f_1) . $$
 Giả thiết cho $f_2$ và $g_1$ thay cặp ở giữa bằng $L_{X''}(g_1) \circ M_Y(f_2)$. Sau đó các luật của $L_{X''}$ và $M_Y$ cho $L_{X''}(g_2 \circ g_1) \circ M_Y(f_2 \circ f_1) = F(f_2 \circ f_1, g_2 \circ g_1)$.
+:::
+
+::: lean thm:fnt-bifunctor
 :::
 
 Với $\operatorname{Hom}$, giả thiết chính là tính kết hợp: hợp thành với $g$ ở phía sau và với $f$ ở phía trước có thể làm theo thứ tự nào cũng được. Định lý có một bản đồng hành cho các phép biến đổi tự nhiên. Cho $F, G \colon \mathcal{C} \times \mathcal{D} \to \mathcal{E}$ là các hàm tử và $\alpha_{X, Y} \colon F(X, Y) \to G(X, Y)$ là một họ cấu xạ. Nếu $\alpha$ tự nhiên theo $X$ với mỗi $Y$ cố định, và tự nhiên theo $Y$ với mỗi $X$ cố định, thì nó là tự nhiên như một phép biến đổi $F \Rightarrow G$. Hình vuông ứng với $(f, g)$ tách thành hình vuông ứng với $(f, 1)$ đặt cạnh hình vuông ứng với $(1, g)$, theo phép phân tích trong chứng minh. Vậy “tự nhiên theo từng biến” và “tự nhiên” có cùng một nghĩa.

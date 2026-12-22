@@ -1,7 +1,7 @@
 ---
 title: Đường cong eliptic và luật cộng
 source: content/N5-complex-analysis/13-elliptic/05-ell-curves.md
-source_hash: "4c2ee438"
+source_hash: "248eeaec"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Phương trình vi phân @eq:ell-differential-equation nói rằng điểm $(\wp
 Cho $g_2, g_3 \in \mathbb{C}$ với $g_2^3 - 27 g_3^2 \ne 0$. **Đường cong eliptic** với các bất biến này là tập
 $$ E = \{ (x, y) \in \mathbb{C}^2 : y^2 = 4x^3 - g_2 x - g_3 \} \cup \{ O \} , $$
 trong đó $O$ là một điểm bổ sung, *điểm vô cùng*.
+:::
+
+::: lean def:ell-elliptic-curve
 :::
 
 Điều kiện về $g_2$ và $g_3$ nói rằng đa thức bậc ba $4x^3 - g_2 x - g_3$ có ba nghiệm phân biệt. Khi đó đường cong không có điểm kỳ dị: hai đạo hàm riêng của $y^2 - 4x^3 + g_2 x + g_3$ là $2y$ và $-(12 x^2 - g_2)$, và chúng cùng triệt tiêu chỉ tại một nghiệm bội của đa thức bậc ba. @exr:ell-real-cubics xét một đường cong mà điều này không đúng.

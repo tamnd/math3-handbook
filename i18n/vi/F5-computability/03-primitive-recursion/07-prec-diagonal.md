@@ -1,7 +1,7 @@
 ---
 title: "Một lập luận đường chéo"
 source: content/F5-computability/03-primitive-recursion/07-prec-diagonal.md
-source_hash: "81286a12"
+source_hash: "06276df5"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Các hạng thức khác nhau nhận các mã khác nhau, vì một mã xác đ�
 $$ [\operatorname{zero}] = 1, \quad [\operatorname{succ}] = 2, \quad [\operatorname{proj}^1_1] = 76, \quad [\operatorname{zero} \circ \operatorname{zero}] = 88, $$
 theo sau là $150$, $297$ và $462$ cho $\operatorname{succ} \circ \operatorname{zero}$, $\operatorname{zero} \circ \operatorname{succ}$ và $\operatorname{succ} \circ \operatorname{succ}$. Mã thứ tám là của $\operatorname{proj}^1_1 \circ \operatorname{zero}$, bằng $4\,769\,413$. Các mã tăng nhanh theo độ sâu của một hạng thức: hạng thức $\operatorname{add}$ của @prop:prec-arithmetic có một mã gồm $196$ chữ số.
 
-Cho $f_0, f_1, f_2, \dots$ là các hạng thức có số ngôi $1$ theo thứ tự các mã của chúng, và cũng viết $f_e$ cho hàm của hạng thức đó. Mọi hàm đệ quy nguyên thủy một biến là $f_e$ với một $e$ nào đó, thực ra với vô hạn $e$, vì nó có một hạng thức $t$ có số ngôi $1$ theo @def:prec-primitive-recursive, và $\operatorname{proj}^1_1 \circ t$, $\operatorname{proj}^1_1 \circ (\operatorname{proj}^1_1 \circ t)$, $\dots$ là các hạng thức khác cho cùng một hàm.
+Cho $f_0, f_1, f_2, \dots$ là các hạng thức có số ngôi $1$ theo thứ tự các mã của chúng, và cũng viết $f_e$ cho hàm của hạng thức đó. Mọi hàm đệ quy nguyên thủy một biến là $f_e$ với một $e$ nào đó, thực ra với vô hạn $e$. Nó có một hạng thức $t$ có số ngôi $1$ theo @def:prec-primitive-recursive, và $\operatorname{proj}^1_1 \circ t$, $\operatorname{proj}^1_1 \circ (\operatorname{proj}^1_1 \circ t)$, $\dots$ là các hạng thức khác cho cùng một hàm.
 
 ::: theorem thm:prec-diagonal (Hàm đường chéo)
 Hàm $d(e) = f_e(e) + 1$ là toàn phần và tính được, và nó không là đệ quy nguyên thủy.

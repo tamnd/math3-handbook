@@ -1,7 +1,7 @@
 ---
 title: Hàm mũ phức
 source: content/N5-complex-analysis/02-complex-power-series/04-cps-exponential.md
-source_hash: "ba2aca49"
+source_hash: "d2e6907b"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ N1 định nghĩa [[exponential-function|hàm mũ]] trên đường thẳng th�
 ::: definition def:cps-exp (Hàm mũ phức)
 **Hàm mũ phức** là hàm $\exp \colon \mathbb{C} \to \mathbb{C}$ với
 $$ \exp z = e^z = \sum_{n=0}^{\infty} \frac{z^n}{n!} = 1 + z + \frac{z^2}{2} + \frac{z^3}{6} + \cdots . $$ {#eq:cps-exp-series}
+:::
+
+::: lean def:cps-exp
 :::
 
 Trên đường thẳng thực, hàm mũ phức trùng với hàm mũ thực. Theo @thm:cps-holomorphic nó chỉnh hình trên $\mathbb{C}$, và chuỗi đạo hàm của nó chính là nó:
@@ -27,6 +30,9 @@ Với mọi số phức $z$ và $w$, $e^{z + w} = e^z e^w$. Đặc biệt $e^z \
 Cả hai chuỗi hội tụ tuyệt đối, nên tích Cauchy của chúng hội tụ tới $e^z e^w$ (@thm:cauchy-product). Theo công thức nhị thức, số hạng bậc $n$ của nó là
 $$ \sum_{k=0}^{n} \frac{z^k}{k!} \cdot \frac{w^{n-k}}{(n - k)!} = \frac{1}{n!} \sum_{k=0}^{n} \binom{n}{k} z^k w^{n-k} = \frac{(z + w)^n}{n!} . $$
 Vậy tích Cauchy là chuỗi của $e^{z+w}$. Với $w = -z$ ta được $e^z e^{-z} = e^0 = 1$, nên $e^z \ne 0$ và $e^{-z} = 1/e^z$.
+:::
+
+::: lean thm:cps-exp-add
 :::
 
 @exr:cps-exp-unique cho một chứng minh thứ hai bằng đạo hàm.
@@ -47,6 +53,9 @@ $$ e^{iy} = \sum_{k=0}^{\infty} \frac{(-1)^k y^{2k}}{(2k)!} + i \sum_{k=0}^{\inf
 Khi đó @eq:cps-euler suy ra từ @thm:cps-exp-add. Vì $\cos^2 y + \sin^2 y = 1$ (@prop:sin-sq-add-cos-sq), ta được $|e^{iy}| = 1$ và $|e^{x+iy}| = e^x$.
 :::
 
+::: lean prop:cps-euler-formula
+:::
+
 Vậy mỗi $w \ne 0$ có dạng $w = |w| e^{i\theta}$ với $\theta$ là một acgumen của $w$, và $e^{i\pi} = -1$.
 
 @fig:cps-exp-grid cho thấy $e^z$ làm gì với các đường thẳng. Một đường nằm ngang $y = b$ đi tới tia xuất phát từ $0$ theo góc $b$. Một đường thẳng đứng $x = a$ đi tới đường tròn bán kính $e^a$.
@@ -65,12 +74,18 @@ Với mọi $z$, $e^{z + 2\pi i} = e^z$. Hơn nữa $e^z = 1$ khi và chỉ khi 
 Theo @eq:cps-euler, $e^{2\pi i} = \cos 2\pi + i \sin 2\pi = 1$, và quy tắc cộng cho $e^{z + 2\pi i} = e^z$. Giả sử $e^{x + iy} = 1$. Khi đó $e^x = 1$, nên $x = 0$, và $\cos y = 1$, $\sin y = 0$. Các không điểm của hàm sin là các số $k\pi$ (@prop:elem-periodic), và $\cos k\pi = (-1)^k$, nên $y = k\pi$ với $k$ chẵn. Khẳng định cuối suy ra từ đó, vì $e^z = e^w$ nghĩa là $e^{z - w} = 1$.
 :::
 
+::: lean thm:cps-exp-periodic
+:::
+
 ::: proposition prop:cps-exp-strip (Dải cơ bản)
 Cho $S = \{ z : -\pi < \operatorname{Im} z \le \pi \}$. Hàm mũ ánh xạ $S$ một đối một lên $\mathbb{C} \setminus \{0\}$. Nó ánh xạ dải mở $-\pi < \operatorname{Im} z < \pi$ lên mặt phẳng bỏ đi tia $(-\infty, 0]$.
 :::
 
 ::: proof
 Giá trị $0$ không bao giờ đạt được, theo @thm:cps-exp-add. Cho $w \ne 0$, và cho $\theta \in (-\pi, \pi]$ là [[principal-value-argument|acgumen chính]] của $w$ (@def:hol-argument). Khi đó $z = \ln |w| + i\theta$ nằm trong $S$, và $e^z = |w| e^{i\theta} = w$. Nếu $z, z' \in S$ có $e^z = e^{z'}$ thì $z - z' = 2\pi i k$ theo @thm:cps-exp-periodic. Phần ảo của $z$ và $z'$ chênh nhau ít hơn $2\pi$, nên $k = 0$. Ảnh của đường thẳng $\operatorname{Im} z = \pi$ là tia mở $(-\infty, 0)$, và điều đó cho khẳng định thứ hai.
+:::
+
+::: lean prop:cps-exp-strip
 :::
 
 @fig:cps-exp-strip cho thấy dải và ảnh của nó. Một hình chữ nhật $a < \operatorname{Re} z < b$ trong dải đi tới hình vành khăn $e^a < |w| < e^b$.

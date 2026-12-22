@@ -1,7 +1,7 @@
 ---
 title: "Nhắc lại đồ thị có hướng"
 source: content/D3-graph-theory/09-directed-graphs/01-dig-basics.md
-source_hash: "49390f36"
+source_hash: "5af7d49c"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,10 +25,16 @@ $$ \sum_{v \in X} \bigl(\deg^{+}(v) - \deg^{-}(v)\bigr) = a^{+}(X) - a^{-}(X) . 
 Mỗi cung thêm 1 vào bậc ra của đuôi và 1 vào bậc vào của đầu của nó, nên cả hai tổng đều bằng $m$. Trong @eq:dig-degree-sum, một cung có cả hai đầu mút trong $X$ thêm $1 - 1 = 0$ vào vế trái. Một cung rời khỏi $X$ thêm 1, một cung đi vào $X$ thêm $-1$, và một cung không có đầu mút nào trong $X$ không thêm gì.
 :::
 
+::: lean prop:dig-degree-sum
+:::
+
 ## Đồ thị có hướng không chu trình
 
 ::: definition def:dig-topological-order (Đồ thị có hướng không chu trình và thứ tự tôpô)
 Một **đồ thị có hướng không chu trình** là một đồ thị có hướng không có chu trình có hướng. Một **thứ tự tôpô** của một đồ thị có hướng $D$ là một thứ tự $v_1, v_2, \dots, v_n$ của các đỉnh sao cho mọi cung đều đi về phía trước: với mỗi cung $v_i v_j$ ta có $i < j$.
+:::
+
+::: lean def:dig-topological-order
 :::
 
 Một [nguồn]{.idx} là một đỉnh có bậc vào 0, và một [đích]{.idx} là một đỉnh có bậc ra 0. Trong một thứ tự tôpô, đỉnh đầu tiên là một nguồn và đỉnh cuối cùng là một đích.
@@ -41,6 +47,9 @@ Một đồ thị có hướng có một thứ tự tôpô khi và chỉ khi nó
 Cho $v_1, \dots, v_n$ là một thứ tự tôpô. Dọc theo một chu trình có hướng, chỉ số của đỉnh tăng sau mỗi cung, nên nó không thể quay về điểm xuất phát. Vậy $D$ không có chu trình có hướng.
 
 Ngược lại, cho $D$ không có chu trình có hướng và có $n \ge 1$ đỉnh. Trước hết, $D$ có một nguồn. Lấy một đường đi có hướng dài nhất $P$, với đỉnh đầu tiên $u$. Một cung $wu$ với $w$ nằm trên $P$ khép một chu trình có hướng, và một cung $wu$ với $w$ nằm ngoài $P$ cho một đường đi dài hơn. Vậy không cung nào đi vào $u$. Bây giờ dùng quy nạp theo $n$. Đặt nguồn $u$ lên đầu. Đồ thị $D - u$ không có chu trình có hướng, nên theo quy nạp nó có một thứ tự tôpô, và ta đặt thứ tự đó sau $u$. Mọi cung tại $u$ đều rời khỏi $u$, nên chúng đi về phía trước.
+:::
+
+::: lean thm:dig-topological-order
 :::
 
 Chứng minh này là một thuật toán. Nó bỏ một nguồn lặp đi lặp lại, và nó thất bại đúng khi đồ thị có một chu trình có hướng. A. B. Kahn đưa ra nó năm 1962 cho mạng lưới công việc của các dự án lớn [@kahn1962].

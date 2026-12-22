@@ -21,10 +21,16 @@ $$ \sum_{v \in X} \bigl(\deg^{+}(v) - \deg^{-}(v)\bigr) = a^{+}(X) - a^{-}(X) . 
 Each arc adds 1 to the out-degree of its tail and 1 to the in-degree of its head, so both sums are $m$. In @eq:dig-degree-sum, an arc with both ends in $X$ adds $1 - 1 = 0$ to the left side. An arc that leaves $X$ adds 1, an arc that enters $X$ adds $-1$, and an arc with no end in $X$ adds nothing.
 :::
 
+::: lean prop:dig-degree-sum
+:::
+
 ## Directed acyclic graphs
 
 ::: definition def:dig-topological-order (Directed acyclic graph and topological order)
 A **directed acyclic graph** is a directed graph with no directed cycle. A **topological order** of a directed graph $D$ is an order $v_1, v_2, \dots, v_n$ of its vertices such that every arc goes forward: for each arc $v_i v_j$ we have $i < j$.
+:::
+
+::: lean def:dig-topological-order
 :::
 
 A [source]{.idx} is a vertex with in-degree 0, and a [sink]{.idx} is a vertex with out-degree 0. In a topological order the first vertex is a source and the last is a sink.
@@ -37,6 +43,9 @@ A directed graph has a topological order if and only if it is acyclic.
 Let $v_1, \dots, v_n$ be a topological order. Along a directed cycle the index of the vertex grows at each arc, so it cannot come back to its start. So $D$ is acyclic.
 
 Conversely, let $D$ be acyclic with $n \ge 1$ vertices. First, $D$ has a source. Take a longest directed path $P$, with the first vertex $u$. An arc $wu$ with $w$ on $P$ closes a directed cycle, and an arc $wu$ with $w$ off $P$ gives a longer path. So no arc enters $u$. Now use induction on $n$. Put the source $u$ first. The graph $D - u$ is acyclic, so it has a topological order by induction, and we put it after $u$. Every arc at $u$ leaves $u$, so it goes forward.
+:::
+
+::: lean thm:dig-topological-order
 :::
 
 The proof is an algorithm. It removes a source again and again, and it fails exactly when the graph has a directed cycle. A. B. Kahn gave it in 1962 for the networks of large projects [@kahn1962].

@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng như một không gian mêtric
 source: content/N5-complex-analysis/01-holomorphic/03-hol-plane-topology.md
-source_hash: "6086075c"
+source_hash: "92ce2786"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Các hàm của giải tích phức sống trên các tập mở, và phần l�
 
 ::: definition def:hol-region (Miền)
 Một **miền** là một [[connected-set|tập liên thông]] mở khác rỗng $U \subseteq \mathbb{C}$.
+:::
+
+::: lean def:hol-region
 :::
 
 Mặt phẳng, đĩa $\mathbb{D}$, nửa mặt phẳng $\operatorname{Re} z > 0$, hình vành khăn $1 < |z| < 2$ và mặt phẳng có vết cắt $\mathbb{C} \setminus (-\infty, 0]$ là các miền. Tập $\{ z : |z| \neq 1 \}$ mở nhưng không phải là một miền: hai tập mở $\mathbb{D}$ và $\{|z| > 1\}$ tách nó ra. Nhiều sách gọi miền là một “domain”. Trong một miền, ta có thể đi từ một điểm bất kỳ tới một điểm bất kỳ khác dọc theo các đoạn thẳng.

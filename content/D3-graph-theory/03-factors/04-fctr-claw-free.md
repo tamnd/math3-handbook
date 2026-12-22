@@ -12,6 +12,9 @@ The *claw* is the star $K_{1,3}$: a center $s$ with three neighbours $a$, $b$ an
 A graph $G$ is a **claw-free graph** when no induced subgraph of $G$ is a claw. Equivalently, no vertex of $G$ has three neighbours that are pairwise not adjacent.
 :::
 
+::: lean def:fctr-claw-free
+:::
+
 @fig:fctr-claw shows a claw and a claw-free graph. An induced subgraph of a claw-free graph is claw-free, since an induced claw of the subgraph is also an induced claw of $G$.
 
 ::: figure fig:fctr-claw {fig=d3-fctr-claw width=0.6}

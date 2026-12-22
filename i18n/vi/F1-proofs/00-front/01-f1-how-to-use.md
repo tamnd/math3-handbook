@@ -53,7 +53,7 @@ Mỗi chương có cùng các phần sau.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau và trong phần mềm, và các sách khác.
 9. Một bản tóm tắt, với một bảng các ký hiệu của chương.
-10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và nhiều bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các cuốn sách kinh điển. Các bài có đánh dấu (Tính toán) yêu cầu bạn chạy một chương trình của chương, sửa nó, và giải thích điều bạn thấy. Các bài có đánh dấu (Lean) cho một phát biểu Lean với từ `sorry` thay cho chứng minh, và yêu cầu bạn hoàn thành chứng minh. Cuốn sách có 212 bài tập, và mỗi bài có lời giải hoặc gợi ý ở cuối chương của nó.
+10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và nhiều bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các cuốn sách kinh điển. Các bài có đánh dấu (Tính trên máy) yêu cầu bạn chạy một chương trình của chương, sửa nó, và giải thích điều bạn thấy. Các bài có đánh dấu (Lean) cho một phát biểu Lean với từ `sorry` thay cho chứng minh, và yêu cầu bạn hoàn thành chứng minh. Cuốn sách có 212 bài tập, và mỗi bài có lời giải hoặc gợi ý ở cuối chương của nó.
 11. “Cùng trao đổi”: các câu hỏi để thảo luận với một người bạn hay một nhóm, một ý tưởng để giải thích cho người chưa đọc chương, và một dự án nhỏ để trình bày cho người khác.
 
 ## Cách đọc

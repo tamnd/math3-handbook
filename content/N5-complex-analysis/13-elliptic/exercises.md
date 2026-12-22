@@ -69,3 +69,6 @@ Run the program of @alg:ell-wp for $\omega_1 = 1$, $\omega_2 = 0.4 + 1.1i$ and $
 ::: exercise exr:ell-lean {level=2 lean=true}
 In Mathlib a lattice is given by a `PeriodPair` `L`, and `L.weierstrassP` and `L.derivWeierstrassP` are $\wp$ and $\wp'$. Prove that $\wp$ is even, and that $\wp'(\frac{\omega_1}{2}) = 0$, as in the proof of @prop:ell-distinct-roots. Use `PeriodPair.weierstrassP_neg`, `PeriodPair.derivWeierstrassP_neg` and `PeriodPair.derivWeierstrassP_add_coe`.
 :::
+
+::: lean exr:ell-lean
+:::
