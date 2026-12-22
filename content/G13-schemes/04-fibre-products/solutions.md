@@ -42,7 +42,7 @@ title: Solutions
 1. They are $\operatorname{Spec}\mathbb{Z}/2^a3^b$ with $a, b \ge 1$.
 2. It is the open immersion of $D(x)$. It is not a closed immersion, because its image is not closed. The homomorphism $k[x] \to k[x, x^{-1}]$ is not surjective either.
 3. The image is open and closed in $X$. Conversely, each open and closed subset gives such an $i$. For $X = \operatorname{Spec} A$ they belong to the idempotents of $A$.
-4. The ring is $k[x, y]/(y - x^3, y) = k[x]/(x^3)$. It is one point, and the ring has the dimension $3$. The line $y = 0$ is a tangent at a point of inflection.
+4. The ring is $k[x, y]/(y - x^3, y) = k[x]/(x^3)$. It is one point, and the ring has the dimension $3$ over $k$. The line $y = 0$ is a tangent at a point of inflection.
 :::
 
 ::: answer chk:fpr-reduced

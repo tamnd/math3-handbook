@@ -104,7 +104,7 @@ The conic $y = x^2$ in the piece $z = 1$ with the lines $y = 1$, $y = 0$ and $y 
 
 ::: check chk:fpr-immersions
 1. Which closed subschemes of $\operatorname{Spec}\mathbb{Z}$ have the underlying set $\{(2), (3)\}$?
-2. Is $\operatorname{Spec} k[x, 1/x] \to \operatorname{Spec} k[x]$ a closed immersion, an open immersion or none of the two?
+2. Is $\operatorname{Spec} k[x, 1/x] \to \operatorname{Spec} k[x]$ a closed immersion, an open immersion or neither?
 3. Let $i$ be a closed immersion and an open immersion. What can you say about its image?
-4. Find the intersection of the curves $y = x^3$ and $y = 0$ in $\mathbb{A}^2_k$. How many points has it, and what is the dimension of its ring?
+4. Find the intersection of the curves $y = x^3$ and $y = 0$ in $\mathbb{A}^2_k$. How many points has it, and what is the dimension of its ring over $k$?
 :::

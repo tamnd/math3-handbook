@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/04-fibre-products/exercises.md
-source_hash: "3ad17296"
+source_hash: "13cd41d3"
 translator: agent
 reviewed_by: ""
 ---

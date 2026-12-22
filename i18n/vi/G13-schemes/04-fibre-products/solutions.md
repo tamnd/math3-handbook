@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G13-schemes/04-fibre-products/solutions.md
-source_hash: "9c0e29be"
+source_hash: "91d0970b"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ reviewed_by: ""
 1. Chúng là $\operatorname{Spec}\mathbb{Z}/2^a3^b$ với $a, b \ge 1$.
 2. Nó là phép nhúng mở của $D(x)$. Nó không phải là một phép nhúng đóng, vì ảnh của nó không đóng. Đồng cấu $k[x] \to k[x, x^{-1}]$ cũng không toàn ánh.
 3. Ảnh vừa mở vừa đóng trong $X$. Ngược lại, mỗi tập con vừa mở vừa đóng cho một $i$ như vậy. Với $X = \operatorname{Spec} A$, các tập này ứng với các phần tử lũy đẳng của $A$.
-4. Vành là $k[x, y]/(y - x^3, y) = k[x]/(x^3)$. Đó là một điểm, và vành có số chiều $3$. Đường thẳng $y = 0$ là tiếp tuyến tại một điểm uốn.
+4. Vành là $k[x, y]/(y - x^3, y) = k[x]/(x^3)$. Đó là một điểm, và vành có số chiều $3$ trên $k$. Đường thẳng $y = 0$ là tiếp tuyến tại một điểm uốn.
 :::
 
 ::: answer chk:fpr-reduced

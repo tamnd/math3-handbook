@@ -41,7 +41,7 @@ Use @prop:lim-pasting.
 :::
 
 ::: exercise exr:fpr-chart-of-blowup {level=2}
-Let $k$ be a field and $f : \mathbb{A}^2_k \to \mathbb{A}^2_k$ the morphism $(x, y) \mapsto (x, xy)$. Let $P$ be a point of the target, closed or not, with the coordinates $a, b \in \kappa(P)$. Find the fibre over $P$. What is the image of $f$? Is it open, closed or none of the two?
+Let $k$ be a field and $f : \mathbb{A}^2_k \to \mathbb{A}^2_k$ the morphism $(x, y) \mapsto (x, xy)$. Let $P$ be a point of the target, closed or not, with the coordinates $a, b \in \kappa(P)$. Find the fibre over $P$. What is the image of $f$? Is it open, closed or neither?
 :::
 
 ::: exercise exr:fpr-surjective {level=2}

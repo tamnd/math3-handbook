@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng"
 source: content/G13-schemes/04-fibre-products/06-fpr-immersions.md
-source_hash: "b0bae700"
+source_hash: "d1e0cc58"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,5 +110,5 @@ Conic $y = x^2$ trong mảnh $z = 1$ với các đường thẳng $y = 1$, $y = 
 1. Những lược đồ con đóng nào của $\operatorname{Spec}\mathbb{Z}$ có tập nền $\{(2), (3)\}$?
 2. Cấu xạ $\operatorname{Spec} k[x, 1/x] \to \operatorname{Spec} k[x]$ là một phép nhúng đóng, một phép nhúng mở hay không phải loại nào trong hai loại?
 3. Cho $i$ vừa là một phép nhúng đóng vừa là một phép nhúng mở. Bạn có thể nói gì về ảnh của nó?
-4. Tìm giao của các đường cong $y = x^3$ và $y = 0$ trong $\mathbb{A}^2_k$. Nó có bao nhiêu điểm, và vành của nó có số chiều bao nhiêu?
+4. Tìm giao của các đường cong $y = x^3$ và $y = 0$ trong $\mathbb{A}^2_k$. Nó có bao nhiêu điểm, và vành của nó có số chiều bao nhiêu trên $k$?
 :::
