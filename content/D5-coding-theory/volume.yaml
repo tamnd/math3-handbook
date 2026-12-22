@@ -11,7 +11,7 @@ chapters:
   - 02-linear-codes
   - 03-hamming-golay
   - 04-bounds
-  - 05-finite-fields
+  - 05-finite-fields-coding
   - 06-cyclic-codes
   - 07-reed-solomon-bch
   - 08-berlekamp-welch

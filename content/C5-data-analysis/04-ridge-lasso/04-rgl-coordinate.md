@@ -18,6 +18,9 @@ $$ \frac{1}{2n} \lVert r_j - x_j s \rVert^2 + \lambda \lvert s \rvert + C = a \B
 where $C$ and $C'$ do not depend on $s$. By @prop:prox-soft-thresholding the bracket has the unique minimizer $S_{\lambda/a}(c/a)$. From @eq:prox-soft, $S_{\lambda/a}(c/a) = S_\lambda(c)/a$ for $a > 0$.
 :::
 
+::: lean prop:rgl-coordinate-update
+:::
+
 The update needs $x_j^{\mathsf T} r_j$. Keep the full residual $r = y - Xb$ up to date. Then $x_j^{\mathsf T} r_j = x_j^{\mathsf T} r + \lVert x_j \rVert^2 b_j$, and a change of $b_j$ by $\delta$ changes $r$ by $-\delta x_j$. Each update costs $O(n)$ operations, and a sweep over all coordinates costs $O(np)$, as one gradient step does.
 
 ::: algorithm alg:rgl-lasso-cd (Coordinate descent for the lasso)

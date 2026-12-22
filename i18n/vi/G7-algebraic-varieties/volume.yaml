@@ -1,0 +1,25 @@
+code: G7
+title: "Đa tạp đại số"
+slug: algebraic-varieties
+level: undergraduate
+year: 4
+budget: 450
+prerequisites: [A7, G1]
+lean_lib: G7
+chapters:
+  - 01-affine-varieties
+  - 02-projective-varieties
+  - 03-morphisms-rational-maps
+  - 04-dimension
+  - 05-tangent-spaces
+  - 06-plane-curves
+  - 07-bezout
+  - 08-divisors-riemann-roch
+  - 09-blowing-up
+  - 10-grassmannians
+  - 11-cubic-surfaces
+  - 12-spaces-with-functions
+source: content/G7-algebraic-varieties/volume.yaml
+source_hash: "4cd578d5"
+translator: agent
+reviewed_by: ""

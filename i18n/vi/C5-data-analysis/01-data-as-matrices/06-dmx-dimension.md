@@ -1,7 +1,7 @@
 ---
 title: "Lời nguyền của số chiều"
 source: content/C5-data-analysis/01-data-as-matrices/06-dmx-dimension.md
-source_hash: "ce92b26e"
+source_hash: "d8894be0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $V_d$ là thể tích của quả cầu đơn vị trong $\mathbb{R}^d$. Qu�
 Thể tích của quả cầu đơn vị trong $\mathbb{R}^d$ là
 $$ V_d = \frac{\pi^{d/2}}{\Gamma(d/2 + 1)} , $$
 với [[gamma-function|hàm gamma]] $\Gamma$. Tỷ phần $V_d / 2^d$ của hình lập phương $[-1, 1]^d$ nằm trong quả cầu giảm về 0 khi $d \to \infty$, và $V_d \to 0$ cũng vậy.
+:::
+
+::: lean prop:dmx-ball-volume
 :::
 
 @exr:dmx-ball-volume chứng minh công thức bằng quy nạp theo $d$ và các giới hạn bằng công thức Stirling. Các tỷ phần là 0.785 trong mặt phẳng, 0.524 trong không gian, 0.164 với $d = 5$, 0.0025 với $d = 10$ và $2.5 \times 10^{-8}$ với $d = 20$. Một điểm được rút đều từ hình lập phương trong $\mathbb{R}^{20}$ hầu như không bao giờ rơi vào quả cầu. Nó nằm gần biên và lệch về một góc, và một góc cách tâm một khoảng $\sqrt{d}$ trong khi các mặt chỉ cách tâm một khoảng 1.

@@ -23,6 +23,9 @@ Both parts hold also when the loss is $L(f(x_1) + \beta, \dots, f(x_n) + \beta)$
 The subspace $S$ has finite dimension, so it has an orthonormal basis, and each $f \in \mathcal{H}$ has an orthogonal projection $f_S$ on $S$ (@def:orthogonal-projection, @prop:orth-projection-formula). The difference $f - f_S$ is orthogonal to each $k(\cdot, x_i)$, so by the reproducing property $f(x_i) - f_S(x_i) = \langle f - f_S, k(\cdot, x_i) \rangle_{\mathcal{H}} = 0$. The loss term is the same for $f$ and $f_S$. By Pythagoras (@prop:orth-pythagoras), $\lVert f \rVert^2 = \lVert f_S \rVert^2 + \lVert f - f_S \rVert^2 \ge \lVert f_S \rVert^2$, so $\Omega(\lVert f_S \rVert) \le \Omega(\lVert f \rVert)$. This proves part 1. If $f \notin S$, then $\lVert f - f_S \rVert > 0$ and $\lVert f_S \rVert < \lVert f \rVert$. For a strictly increasing $\Omega$ this gives $J(f_S) < J(f)$, so $f$ is not a minimizer. The offset $\beta$ enters only the loss, and the argument holds for each fixed $\beta$.
 :::
 
+::: lean thm:krn-representer
+:::
+
 On $S$ the problem has $n$ unknowns. For $f = \sum_i \alpha_i k(\cdot, x_i)$ the reproducing property gives
 $$ f(x_j) = \sum_i \alpha_i k(x_j, x_i) = (K \alpha)_j , \qquad \lVert f \rVert_{\mathcal{H}}^2 = \sum_{i, l} \alpha_i \alpha_l \, k(x_i, x_l) = \alpha^{\mathsf T} K \alpha , $$ {#eq:krn-finite}
 with the Gram matrix $K$ of the data. The fit needs $K$ and nothing else.
@@ -41,6 +44,9 @@ The problem @eq:krn-ridge has exactly one minimizer, $\hat f = \sum_{i = 1}^n \a
 The matrix $K + \lambda I$ is positive definite, since $K$ is positive semidefinite, so it is invertible. By part 2 of @thm:krn-representer every minimizer lies in $S$, and by @eq:krn-finite the objective on $S$ is $J(\alpha) = \lVert y - K \alpha \rVert^2 + \lambda \alpha^{\mathsf T} K \alpha$. Let $\alpha^* = (K + \lambda I)^{-1} y$ and $r \in \mathbb{R}^n$. Expanding, and using $K (y - K \alpha^*) = \lambda K \alpha^*$,
 $$ J(\alpha^* + r) = J(\alpha^*) - 2 r^{\mathsf T} K \big(y - (K + \lambda I) \alpha^*\big) + r^{\mathsf T} (K^2 + \lambda K) r = J(\alpha^*) + r^{\mathsf T} (K^2 + \lambda K) r \ge J(\alpha^*) . $$
 So $\hat f$ is a minimizer. If $r^{\mathsf T} (K^2 + \lambda K) r = 0$, then $\lVert K r \rVert^2 = 0$ and $r^{\mathsf T} K r = 0$, so $\sum_i r_i k(\cdot, x_i)$ has norm 0 by @eq:krn-finite, and the function does not change. So the minimizer in $\mathcal{H}$ is unique. The fitted values are $K \alpha^*$.
+:::
+
+::: lean prop:krn-ridge
 :::
 
 With the linear kernel on $\mathbb{R}^p$, $K = X X^{\mathsf T}$ and $\hat f(x) = x^{\mathsf T} X^{\mathsf T} (X X^{\mathsf T} + \lambda I)^{-1} y$. By an identity of @exr:krn-ridge-linear it equals $x^{\mathsf T} (X^{\mathsf T} X + \lambda I)^{-1} X^{\mathsf T} y$, the fit of [[ridge-regression|ridge regression]], which C3 calls Tikhonov regularization. The first form solves a system of size $n$, the second one of size $p$.

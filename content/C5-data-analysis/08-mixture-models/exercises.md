@@ -98,6 +98,9 @@ theorem gmm_log_le_sub_one (x : ℝ) (hx : 0 < x) : Real.log x ≤ x - 1 := by
 ```
 :::
 
+::: lean exr:gmm-lean-log
+:::
+
 ## Talk about it
 
 - BIC picks four components for Old Faithful. Would you report four kinds of eruption to a geologist?

@@ -22,7 +22,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 
 - dựng một quá trình từ các phân phối hữu hạn chiều của nó trên một tập chỉ số bất kỳ, và nói phân phối của nó thấy được những biến cố nào;
 - quyết định xem một xích trên một tập đếm được là tạm thời, hồi quy không hay hồi quy dương, bằng tính toán, bằng các chuyến đi và bằng các hàm thử, và chứng minh định lý ergodic;
-- chặn thời gian trộn của một xích bằng phép ghép cặp, bằng một thời điểm cân bằng mạnh, bằng khe phổ và bằng độ dẫn;
+- chặn thời gian trộn của một xích bằng phép ghép cặp, bằng một thời điểm đạt phân phối dừng mạnh, bằng khe phổ và bằng độ dẫn;
 - dựng các quá trình điểm Poisson trên các không gian tổng quát, ánh xạ và đánh dấu chúng, và tính toán với định lý Campbell;
 - dựng một xích thời gian liên tục từ ma trận Q của nó trên một tập đếm được, quyết định xem nó có bùng nổ không, và tìm phân phối dài hạn của nó, với các hàng đợi và các mạng hàng đợi làm ví dụ;
 - chứng minh các định lý đổi mới và dùng chúng cho tuổi của một quá trình, phần thưởng đổi mới, định luật Little và hàng đợi M/G/1;
@@ -83,7 +83,7 @@ Tập $S$ là một không gian trạng thái đếm được, và $P$ là một
 
 Phần I, Chương 1, đặt nền móng. Nó định nghĩa một quá trình bằng các phân phối hữu hạn chiều của nó và chứng minh định lý mở rộng Kolmogorov cho một không gian Ba Lan và một tập chỉ số bất kỳ. Nó cũng cho thấy σ-đại số tích không thấy được những biến cố nào, chẳng hạn biến cố một quỹ đạo là liên tục, và nó suy ra định lý Ionescu-Tulcea từ định lý mở rộng.
 
-Phần II, các Chương 2 đến 4, nghiên cứu các xích trên một tập đếm được. Chương 2 cắt một quỹ đạo thành các chuyến đi, dựng các độ đo bất biến từ chúng, và chứng minh định lý ergodic và sự hội tụ theo phân phối. Chương 3 quyết định tính hồi quy và tính tạm thời bằng các hàm điều hòa và siêu điều hòa, và chứng minh tiêu chuẩn Foster. Chương 4 hỏi một xích trộn nhanh đến mức nào, và trả lời bằng phép ghép cặp, các thời điểm cân bằng mạnh, khe phổ và độ dẫn.
+Phần II, các Chương 2 đến 4, nghiên cứu các xích trên một tập đếm được. Chương 2 cắt một quỹ đạo thành các chuyến đi, dựng các độ đo bất biến từ chúng, và chứng minh định lý ergodic và sự hội tụ theo phân phối. Chương 3 quyết định tính hồi quy và tính tạm thời bằng các hàm điều hòa và siêu điều hòa, và chứng minh tiêu chuẩn Foster. Chương 4 hỏi một xích trộn nhanh đến mức nào, và trả lời bằng phép ghép cặp, các thời điểm đạt phân phối dừng mạnh, khe phổ và độ dẫn.
 
 Phần III, các Chương 5 đến 8, nghiên cứu các bước nhảy, các hàng đợi và các quần thể. Chương 5 dựng các quá trình điểm Poisson trên các không gian tổng quát, với phép ánh xạ, phép tỉa, phép đánh dấu và định lý Campbell. Chương 6 dựng các xích thời gian liên tục trên một tập đếm được từ ma trận Q của chúng, với sự bùng nổ, định lý ergodic, các hàng đợi nhiều người phục vụ và các mạng hàng đợi. Chương 7 chứng minh các định lý đổi mới và dùng chúng cho các hàng đợi và cho định lý giới hạn trung tâm cho xích. Chương 8 nghiên cứu các quá trình phân nhánh, tính tới hạn của chúng, tổng số hậu duệ, trường hợp nhiều kiểu và các dịch bệnh.
 

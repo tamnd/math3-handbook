@@ -1,7 +1,7 @@
 ---
 title: "Không gian Schwartz"
 source: content/N8-fourier-analysis/05-fourier-transform/05-ftr-schwartz.md
-source_hash: "a0175066"
+source_hash: "dce455d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ \lVert f \rVert_{\alpha, \beta} = \sup_{x \in \mathbb{R}^n} \big| x^\alpha \,
 với mọi đa chỉ số $\alpha$ và $\beta$. Các phần tử của nó là **các hàm giảm nhanh**. Một dãy $f_k$ hội tụ tới $f$ trong $\mathcal{S}(\mathbb{R}^n)$ khi $\lVert f_k - f \rVert_{\alpha, \beta} \to 0$ với mọi $\alpha$ và $\beta$.
 :::
 
-Các đại lượng $\lVert \cdot \rVert_{\alpha, \beta}$ là các nửa chuẩn Schwartz. Mỗi đại lượng là một nửa chuẩn, và cùng nhau chúng tách các hàm. N7 Chương 12 nghiên cứu tổng quát các không gian có một họ nửa chuẩn như vậy. Ở đây ta chỉ cần sự hội tụ của dãy mà chúng xác định. Một ánh xạ tuyến tính $T$ từ $\mathcal{S}(\mathbb{R}^n)$ vào chính nó là liên tục khi mỗi $\lVert Tf \rVert_{\alpha, \beta}$ không vượt quá một hằng số nhân với một tổng hữu hạn các nửa chuẩn của $f$. Khi đó $f_k \to f$ kéo theo $T f_k \to T f$.
+Các đại lượng $\lVert \cdot \rVert_{\alpha, \beta}$ là các nửa chuẩn Schwartz. Mỗi đại lượng là một nửa chuẩn, và cùng nhau chúng tách các hàm. N7 Chương 12 nghiên cứu tổng quát các không gian có một họ nửa chuẩn như vậy (@def:lcvx-locally-convex). Ở đây ta chỉ cần sự hội tụ của dãy mà chúng xác định. Một ánh xạ tuyến tính $T$ từ $\mathcal{S}(\mathbb{R}^n)$ vào chính nó là liên tục khi mỗi $\lVert Tf \rVert_{\alpha, \beta}$ không vượt quá một hằng số nhân với một tổng hữu hạn các nửa chuẩn của $f$. Khi đó $f_k \to f$ kéo theo $T f_k \to T f$.
 
 Điều kiện này nói rằng $\partial^\beta f(x)$ giảm nhanh hơn mọi lũy thừa của $|x|$. Vì $(1 + |x|^2)^N$ là một tổng hữu hạn các đơn thức $x^{2\alpha}$, và $|x^\alpha| \le (1 + |x|^2)^{|\alpha|}$, nó tương đương với
 $$ \sup_{x} \, (1 + |x|^2)^N |\partial^\beta f(x)| < \infty \quad \text{với mọi } N \text{ và } \beta . $$ {#eq:ftr-schwartz-weight}
