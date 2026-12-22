@@ -3905,6 +3905,8 @@ symbols:
         meaning: the within-cluster sum of squares of a partition or of one cluster
       - scope: A8/06-mackey-theory
         meaning: the principal series character induced from B
+      - scope: A9/08-weyl-group
+        meaning: the Weyl group of the root system Phi, as W(Phi)
       - scope: D4/05-local-lemma
         meaning: the van der Waerden number W(2, k), the least n such that every 2-coloring of {1, ..., n} has a monochromatic k-term arithmetic progression, as W(k)
   # D3 Graph Theory, Chapter 2
@@ -8730,6 +8732,10 @@ symbols:
   # A9 Lie Algebras, Chapter 8
   - latex: '\operatorname{Inv}(.)'
     meaning: the set of the positive roots that an element w of the Weyl group sends to negative roots
+    concept: weyl-group-length
+    volume: A9
+  - latex: 'n(.)'
+    meaning: the number of elements of Inv(w) for an element w of the Weyl group, equal to the length of w, as n(w)
     concept: weyl-group-length
     volume: A9
   - latex: 'w_0'
