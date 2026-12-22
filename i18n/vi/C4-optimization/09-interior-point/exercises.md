@@ -79,7 +79,7 @@ Chạy @alg:ipm-primal-dual trên bài toán khẩu phần của Chương 5 ở 
 :::
 
 ::: exercise exr:ipm-barrier-counts-compute {level=2 compute=true}
-Lấy một quy hoạch tuyến tính ngẫu nhiên "cực tiểu hóa $\langle c, x \rangle$ với ràng buộc $Ax \le b$" với $m = 100$ bất đẳng thức theo $n = 50$ biến và một điểm chấp nhận được chặt đã biết. Chạy phương pháp hàm chắn @alg:ipm-barrier từ $t_0 = 1$ đến khe đối ngẫu $10^{-6}$ với $\kappa = 2$, $10$, $50$ và $100$. Đếm số lần định tâm và số bước Newton, và vẽ khe đối ngẫu $m/t$ theo tổng số bước Newton. Giá trị $\kappa$ nào tốt nhất, và kết quả này so với cận của @thm:ipm-self-concordant-newton như thế nào?
+Lấy một quy hoạch tuyến tính ngẫu nhiên "cực tiểu hóa $\langle c, x \rangle$ với ràng buộc $Ax \le b$" với $m = 100$ bất đẳng thức theo $n = 50$ biến và một điểm chấp nhận được ngặt đã biết. Chạy phương pháp hàm chắn @alg:ipm-barrier từ $t_0 = 1$ đến khe đối ngẫu $10^{-6}$ với $\kappa = 2$, $10$, $50$ và $100$. Đếm số lần định tâm và số bước Newton, và vẽ khe đối ngẫu $m/t$ theo tổng số bước Newton. Giá trị $\kappa$ nào tốt nhất, và kết quả này so với cận của @thm:ipm-self-concordant-newton như thế nào?
 :::
 
 ::: exercise exr:ipm-lean-neg-log {level=2 lean=true}

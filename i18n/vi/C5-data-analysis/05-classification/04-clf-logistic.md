@@ -30,7 +30,7 @@ $$ \ell(\beta) = \sum_{i=1}^n \big( y_i \log p_i + (1 - y_i) \log (1 - p_i) \big
 ::: proposition prop:clf-concave (Hàm log hợp lý là lõm)
 Cho $p = (p_1, \dots, p_n)$ và $W = \operatorname{diag}(p_i (1 - p_i))$. Gradient và ma trận Hesse của $\ell$ là
 $$ \nabla \ell(\beta) = X^T (y - p) , \qquad \nabla^2 \ell(\beta) = -X^T W X . $$ {#eq:clf-gradient}
-Do đó $\ell$ lõm, và lõm chặt khi $X$ có hạng cột đầy đủ.
+Do đó $\ell$ lõm, và lõm ngặt khi $X$ có hạng cột đầy đủ.
 :::
 
 ::: proof
@@ -51,13 +51,13 @@ Một hàm lõm không nhất thiết đạt cận trên đúng của nó. Ở �
 ::: theorem thm:clf-logistic-existence (Albert và Anderson)
 Cho $X$ có hạng cột đầy đủ. Ta gọi các lớp là tách được nếu có một $b \ne 0$ với
 $$ x_i^T b \ge 0 \text{ for every } y_i = 1 \quad \text{and} \quad x_i^T b \le 0 \text{ for every } y_i = 0 . $$
-Sự tách là hoàn toàn nếu mọi bất đẳng thức này đều chặt, và là gần hoàn toàn trong trường hợp còn lại. Ước lượng hợp lý cực đại $\hat\beta$ tồn tại khi và chỉ khi các lớp không tách được, và khi đó nó là duy nhất.
+Sự tách là hoàn toàn nếu mọi bất đẳng thức này đều ngặt, và là gần hoàn toàn trong trường hợp còn lại. Ước lượng hợp lý cực đại $\hat\beta$ tồn tại khi và chỉ khi các lớp không tách được, và khi đó nó là duy nhất.
 :::
 
 ::: proof
-Mỗi số hạng của @eq:clf-loglik, $-\log (1 + e^{-s_i \eta_i})$, tăng theo $s_i \eta_i$. Giả sử các lớp được tách bởi $b$. Khi đó $s_i x_i^T b \ge 0$ với mọi $i$, nên $t \mapsto \ell(\beta + t b)$ không giảm trên $t \ge 0$, với mọi $\beta$. Nếu $\beta$ là một điểm cực đại thì $\ell(\beta + t b) = \ell(\beta)$ với mọi $t \in [0, 1]$. Điều này mâu thuẫn với tính lõm chặt của @prop:clf-concave, vì $b \ne 0$.
+Mỗi số hạng của @eq:clf-loglik, $-\log (1 + e^{-s_i \eta_i})$, tăng theo $s_i \eta_i$. Giả sử các lớp được tách bởi $b$. Khi đó $s_i x_i^T b \ge 0$ với mọi $i$, nên $t \mapsto \ell(\beta + t b)$ không giảm trên $t \ge 0$, với mọi $\beta$. Nếu $\beta$ là một điểm cực đại thì $\ell(\beta + t b) = \ell(\beta)$ với mọi $t \in [0, 1]$. Điều này mâu thuẫn với tính lõm ngặt của @prop:clf-concave, vì $b \ne 0$.
 
-Giả sử các lớp không tách được. Với một vectơ đơn vị $b$, đặt $g(b) = \max_i (-s_i x_i^T b)$. Khi đó $g(b) > 0$ với mọi vectơ đơn vị $b$: nếu $g(b) \le 0$ thì $b$ sẽ tách các lớp. Vì $g$ liên tục trên mặt cầu đơn vị compact, ta có $g(b) \ge m > 0$ trên đó. Viết $\beta = r b$ với $r = |\beta|$ và $|b| = 1$. Có một $i$ với $s_i \eta_i \le -r m$, nên số hạng của nó nhiều nhất là $-\log (1 + e^{r m}) < -r m$. Mọi số hạng khác đều âm, do đó $\ell(\beta) < -r m$. Vậy tập $\{\beta : \ell(\beta) \ge \ell(0)\}$ nằm trong quả cầu bán kính $-\ell(0) / m = n \log 2 / m$. Tập đó đóng và bị chặn, nên hàm liên tục $\ell$ có một điểm cực đại trên nó, và điểm cực đại này là một điểm cực đại trên $\mathbb{R}^q$. Nó là duy nhất vì $\ell$ lõm chặt.
+Giả sử các lớp không tách được. Với một vectơ đơn vị $b$, đặt $g(b) = \max_i (-s_i x_i^T b)$. Khi đó $g(b) > 0$ với mọi vectơ đơn vị $b$: nếu $g(b) \le 0$ thì $b$ sẽ tách các lớp. Vì $g$ liên tục trên mặt cầu đơn vị compact, ta có $g(b) \ge m > 0$ trên đó. Viết $\beta = r b$ với $r = |\beta|$ và $|b| = 1$. Có một $i$ với $s_i \eta_i \le -r m$, nên số hạng của nó nhiều nhất là $-\log (1 + e^{r m}) < -r m$. Mọi số hạng khác đều âm, do đó $\ell(\beta) < -r m$. Vậy tập $\{\beta : \ell(\beta) \ge \ell(0)\}$ nằm trong quả cầu bán kính $-\ell(0) / m = n \log 2 / m$. Tập đó đóng và bị chặn, nên hàm liên tục $\ell$ có một điểm cực đại trên nó, và điểm cực đại này là một điểm cực đại trên $\mathbb{R}^q$. Nó là duy nhất vì $\ell$ lõm ngặt.
 :::
 
 ::: lean thm:clf-logistic-existence

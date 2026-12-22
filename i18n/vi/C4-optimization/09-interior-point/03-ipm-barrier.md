@@ -83,7 +83,7 @@ Cặp $(x^*(t), \lambda^*(t))$ thỏa mãn các điều kiện KKT @eq:kkt-condi
 Cận $m/t$ gợi ý phương pháp: định tâm với một $t$ nào đó, tăng $t$ theo một hệ số, và định tâm lại từ điểm cuối cùng.
 
 ::: algorithm alg:ipm-barrier (Phương pháp hàm chắn)
-Đầu vào: một $x$ chấp nhận được chặt, một tham số đầu tiên $t_0 > 0$, một hệ số $\kappa > 1$ và một dung sai $\varepsilon > 0$.
+Đầu vào: một $x$ chấp nhận được ngặt, một tham số đầu tiên $t_0 > 0$, một hệ số $\kappa > 1$ và một dung sai $\varepsilon > 0$.
 1. đặt $t = t_0$
 2. lặp lại:
 3. | định tâm: cực tiểu hóa $t f + \varphi$ bằng Newton tắt dần từ $x$, và đặt $x$ bằng điểm cực tiểu
@@ -115,7 +115,7 @@ Sau lần định tâm thứ $j + 1$ tham số là $t_0 \kappa^j$, và phép th�
 
 Với bài toán "cực tiểu hóa $x$ trên $[0, 1]$" từ $t_0 = 1$, với $\kappa = 2$ và $\varepsilon = 10^{-3}$, hệ quả cho $k = \lfloor \log_2 2000 \rfloor + 1 = 11$, và phương pháp cần $12$ bước định tâm (`TestBarrierInterval`). Số bước định tâm giảm khi $\kappa$ tăng, nhưng mỗi lần định tâm bắt đầu xa đích hơn và cần nhiều bước Newton hơn. @sec:ipm-self-concordance chặn số bước Newton của một lần định tâm, và @exr:ipm-barrier-counts-compute đo sự đánh đổi này.
 
-Phương pháp cần một điểm xuất phát chấp nhận được chặt. Khi chưa biết điểm nào như vậy, một pha đầu giải bài toán "cực tiểu hóa $s$ với ràng buộc $g_i(x) \le s$" từ một $x$ bất kỳ và một $s$ lớn, và dừng ngay khi $s < 0$ [@boyd2004, Section 11.4].
+Phương pháp cần một điểm xuất phát chấp nhận được ngặt. Khi chưa biết điểm nào như vậy, một pha đầu giải bài toán "cực tiểu hóa $s$ với ràng buộc $g_i(x) \le s$" từ một $x$ bất kỳ và một $s$ lớn, và dừng ngay khi $s < 0$ [@boyd2004, Section 11.4].
 
 ::: check chk:ipm-barrier
 Với bài toán "cực tiểu hóa $x + y$ với ràng buộc $\lvert x \rvert \le 1$ và $\lvert y \rvert \le 1$", viết với $m = 4$ bất đẳng thức, tìm đường trung tâm $x^*(t)$. Kiểm tra cận $f(x^*(t)) - p^* \le 4/t$ tại $t = 1$, và chứng tỏ rằng $x^*(t) + (1, 1)$ xấp xỉ $(1/t, 1/t)$ với $t$ lớn.

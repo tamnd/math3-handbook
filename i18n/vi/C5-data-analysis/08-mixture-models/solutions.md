@@ -74,7 +74,7 @@ Cả bốn đều có $k - 1$ trọng số và $kp$ tọa độ trung bình. Cá
 ::: solution exr:gmm-elbo-kl
 Ở đây $F(q, \theta) = E \log Y$ và
 $$ E \, Y = \sum_{z} q(z) \frac{f(x, z; \theta)}{q(z)} = f(x; \theta) . $$
-Hàm logarit là hàm lõm, nên bất đẳng thức Jensen cho $E \log Y \le \log E \, Y = \ell(\theta)$. Với trường hợp đẳng thức, cách này cần dạng chặt của bất đẳng thức Jensen, từ phần 3 của @exr:exp-jensen-cases: với một hàm lõm ngặt, đẳng thức chỉ xảy ra khi $Y$ là hằng số. Khi đó $f(x, z; \theta) = c \, q(z)$ với mọi $z$, lấy tổng theo $z$ cho $c = f(x; \theta)$, và $q = f(\cdot \mid x; \theta)$.
+Hàm logarit là hàm lõm, nên bất đẳng thức Jensen cho $E \log Y \le \log E \, Y = \ell(\theta)$. Với trường hợp đẳng thức, cách này cần dạng ngặt của bất đẳng thức Jensen, từ phần 3 của @exr:exp-jensen-cases: với một hàm lõm ngặt, đẳng thức chỉ xảy ra khi $Y$ là hằng số. Khi đó $f(x, z; \theta) = c \, q(z)$ với mọi $z$, lấy tổng theo $z$ cho $c = f(x; \theta)$, và $q = f(\cdot \mid x; \theta)$.
 :::
 
 ::: solution exr:gmm-label-switching

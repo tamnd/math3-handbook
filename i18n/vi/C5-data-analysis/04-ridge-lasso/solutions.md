@@ -99,7 +99,7 @@ Chia cho $1 + \lambda(1 - \alpha)$. Khi đó mỗi số hạng là @eq:prox-soft
 ::: solution exr:rgl-elastic-update
 Cố định mọi hệ số trừ $b_j$. Như trong chứng minh của @prop:rgl-coordinate-update, hàm mục tiêu theo $b_j$, sai khác một hằng số, là
 $$ \frac{1}{2} \Big( \frac{\lVert x_j \rVert^2}{n} + \lambda(1 - \alpha) \Big) b_j^2 - \frac{x_j^{\mathsf T} r_j}{n} b_j + \lambda\alpha \lvert b_j \rvert . $$
-Lời giải của @exr:rgl-orthonormal-net với một tọa độ cho công thức cần tìm. Với hai cột bằng nhau $x_j = x_k$, hoán đổi $b_j$ và $b_k$ trong một điểm cực tiểu $\hat b$. Phép khớp và cả hai số hạng phạt không đổi, nên kết quả cũng là một điểm cực tiểu. Với $\alpha < 1$, hàm mục tiêu lồi chặt, vì số hạng $\lambda(1 - \alpha) \lVert b \rVert^2/2$ lồi chặt. Vậy điểm cực tiểu là duy nhất, và $\hat b_j = \hat b_k$.
+Lời giải của @exr:rgl-orthonormal-net với một tọa độ cho công thức cần tìm. Với hai cột bằng nhau $x_j = x_k$, hoán đổi $b_j$ và $b_k$ trong một điểm cực tiểu $\hat b$. Phép khớp và cả hai số hạng phạt không đổi, nên kết quả cũng là một điểm cực tiểu. Với $\alpha < 1$, hàm mục tiêu lồi ngặt, vì số hạng $\lambda(1 - \alpha) \lVert b \rVert^2/2$ lồi ngặt. Vậy điểm cực tiểu là duy nhất, và $\hat b_j = \hat b_k$.
 :::
 
 ::: solution exr:rgl-wine-raw

@@ -115,7 +115,7 @@ Với $S = X_2^{*} \hat{X}$, $X_2^{*} R = \Lambda_2 S - S M$. Như trong chứng
 
 ::: solution exr:ept-support
 1. $\operatorname{Re}(e^{-i \phi} x^{*} A x) = x^{*} H_\phi x$, và cực đại của nó trên các vectơ đơn vị $x$ là $\lambda_1(H_\phi)$.
-2. Theo phần 1, $W(A)$ nằm trong mỗi nửa mặt phẳng. Một điểm nằm ngoài tập lồi compact $W(A)$ được tách chặt khỏi nó bởi một đường thẳng, nên nằm ngoài một trong các nửa mặt phẳng.
+2. Theo phần 1, $W(A)$ nằm trong mỗi nửa mặt phẳng. Một điểm nằm ngoài tập lồi compact $W(A)$ được tách ngặt khỏi nó bởi một đường thẳng, nên nằm ngoài một trong các nửa mặt phẳng.
 :::
 
 ::: solution exr:ept-kreiss

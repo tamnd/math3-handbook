@@ -67,7 +67,7 @@ Với điểm 3, $a = \frac{2 + 1}{2} = 1.5$ và $b = \frac{4 + 5}{2} = 4.5$, n�
 :::
 
 ::: solution exr:kmc-mean-gradient
-Mỗi số hạng $\lVert y_i - c \rVert^2 = (y_i - c)^{\mathsf T} (y_i - c)$ có gradient theo $c$ là $2 (c - y_i)$. Vậy $\nabla f(c) = 2 \sum_i (c - y_i) = 2 m (c - \bar y)$, và ma trận Hessian là $2 m I$. Ma trận Hessian xác định dương, nên $f$ lồi chặt, và điểm tới hạn duy nhất $c = \bar y$ của nó là điểm cực tiểu duy nhất. Vì $f$ là một đa thức bậc 2, khai triển Taylor tại $\bar y$ là chính xác: $f(c) = f(\bar y) + 0 + \frac12 (c - \bar y)^{\mathsf T} (2 m I) (c - \bar y) = f(\bar y) + m \lVert c - \bar y \rVert^2$. Đây là @eq:kmc-mean.
+Mỗi số hạng $\lVert y_i - c \rVert^2 = (y_i - c)^{\mathsf T} (y_i - c)$ có gradient theo $c$ là $2 (c - y_i)$. Vậy $\nabla f(c) = 2 \sum_i (c - y_i) = 2 m (c - \bar y)$, và ma trận Hessian là $2 m I$. Ma trận Hessian xác định dương, nên $f$ lồi ngặt, và điểm tới hạn duy nhất $c = \bar y$ của nó là điểm cực tiểu duy nhất. Vì $f$ là một đa thức bậc 2, khai triển Taylor tại $\bar y$ là chính xác: $f(c) = f(\bar y) + 0 + \frac12 (c - \bar y)^{\mathsf T} (2 m I) (c - \bar y) = f(\bar y) + m \lVert c - \bar y \rVert^2$. Đây là @eq:kmc-mean.
 :::
 
 ::: solution exr:kmc-move-point

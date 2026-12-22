@@ -62,7 +62,7 @@ Với $g = 0$, @eq:cvxf-subgradient trở thành $f(y) \ge f(x^*)$ với mọi $
 
 Đây là dạng của các điều kiện tối ưu mà các Chương 3 và 10 dùng. Để cực tiểu hóa một hàm lồi khả vi $f \colon \mathbb{R}^n \to \mathbb{R}$ trên một tập lồi đóng $C$, áp dụng nó cho $f + \iota_C$. Vì $f$ hữu hạn khắp nơi, dưới vi phân tại $x \in C$ là $\nabla f(x) + N_C(x)$ [@rockafellar1970, Theorem 23.8], trong đó
 $$ N_C(x) = \partial \iota_C(x) = \{ g : \langle g, y - x \rangle \le 0 \text{ với mọi } y \in C \} $$ {#eq:cvxf-normal-cone}
-là nón pháp tuyến của $C$ tại $x$, mà Chương 3 nghiên cứu (@exr:cvxf-normal-cone). Vậy $x^*$ cực tiểu hóa $f$ trên $C$ khi và chỉ khi $-\nabla f(x^*) \in N_C(x^*)$, tức là $\langle \nabla f(x^*), y - x^* \rangle \ge 0$ với mọi $y \in C$. Với $f(x) = \frac12 \lVert x - z \rVert^2$, đó là @eq:cvxs-obtuse, tiêu chuẩn cho hình chiếu của $z$ lên $C$ trong @thm:cvxs-projection. Tại một điểm trong của $C$, nón pháp tuyến là $\{ 0 \}$, và điều kiện là $\nabla f(x^*) = 0$. Tại một góc của một đa giác, nó là nón nằm giữa các pháp tuyến ngoài của hai cạnh.
+là nón pháp tuyến của $C$ tại $x$, mà Chương 3 nghiên cứu (@exr:cvxf-normal-cone). Vậy $x^*$ cực tiểu hóa $f$ trên $C$ khi và chỉ khi $-\nabla f(x^*) \in N_C(x^*)$, tức là $\langle \nabla f(x^*), y - x^* \rangle \ge 0$ với mọi $y \in C$. Với $f(x) = \frac12 \lVert x - z \rVert^2$, đó là @eq:cvxs-obtuse, tiêu chuẩn cho hình chiếu của $z$ lên $C$ trong @thm:cvxs-projection. Tại một điểm trong của $C$, nón pháp tuyến là $\{ 0 \}$, và điều kiện là $\nabla f(x^*) = 0$. Tại một góc của một đa giác, nó là nón nằm giữa các pháp tuyến hướng ra ngoài của hai cạnh.
 
 ## Phép tính dưới vi phân
 

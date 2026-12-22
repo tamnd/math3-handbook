@@ -50,7 +50,7 @@ Cho $f(x_n) < 0$. Dây cung từ $(x_n, f(x_n))$ đến $(b, f(b))$ nằm trên 
 
 Theo định lý giá trị trung bình, $f(x_n) = f'(\xi_n) e_n$ với $\xi_n$ nằm giữa $x_n$ và $p$. Trừ $p$ khỏi @eq:nle-chord với $a = x_n$, ta được
 $$ e_{n + 1} = e_n \Bigl( 1 - \frac{f'(\xi_n)(b - x_n)}{f(b) - f(x_n)} \Bigr) , $$
-và biểu thức trong ngoặc tiến đến giới hạn trong @eq:nle-falsi-rate. Tính lồi chặt cho $f(b) = f(b) - f(p) > f'(p)(b - p) > 0$, nên giới hạn nằm trong $(0, 1)$.
+và biểu thức trong ngoặc tiến đến giới hạn trong @eq:nle-falsi-rate. Tính lồi ngặt cho $f(b) = f(b) - f(p) > f'(p)(b - p) > 0$, nên giới hạn nằm trong $(0, 1)$.
 :::
 
 Với $x^3 - 2x - 5$, ta có $f'(p) = 11.1614$ và $b - p = 0.9054$, nên tốc độ là $1 - 10.106/16 = 0.3684$. Con số này tốt hơn $\tfrac12$ của phương pháp chia đôi, và phương pháp dây cung cần 33 điểm thay vì 52. Nhưng khoảng chứa nghiệm $[x_n, 3]$ không bao giờ ngắn hơn $0.905$.

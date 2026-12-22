@@ -38,7 +38,7 @@ Cho $\lambda > 0$. Mọi điểm cực tiểu của @eq:rgl-lasso có cùng các
 :::
 
 ::: proof
-Cho $\hat b$ và $\tilde b$ là các điểm cực tiểu với giá trị nhỏ nhất $m$, và giả sử $X\hat b \ne X\tilde b$. Hàm $u \mapsto \lVert y - u \rVert^2$ lồi chặt, và $\lVert \cdot \rVert_1$ lồi. Vậy tại trung điểm $c = (\hat b + \tilde b)/2$,
+Cho $\hat b$ và $\tilde b$ là các điểm cực tiểu với giá trị nhỏ nhất $m$, và giả sử $X\hat b \ne X\tilde b$. Hàm $u \mapsto \lVert y - u \rVert^2$ lồi ngặt, và $\lVert \cdot \rVert_1$ lồi. Vậy tại trung điểm $c = (\hat b + \tilde b)/2$,
 $$ F(c) < \frac12 F(\hat b) + \frac12 F(\tilde b) = m , $$
 điều này không thể xảy ra. Vậy $X\hat b = X\tilde b$, hai phần bậc hai bằng nhau, và đẳng thức $F(\hat b) = F(\tilde b)$ cho $\lVert \hat b \rVert_1 = \lVert \tilde b \rVert_1$. Phần dư như nhau, nên các hiệp phương sai và $E$ cũng như nhau.
 :::
@@ -46,7 +46,7 @@ $$ F(c) < \frac12 F(\hat b) + \frac12 F(\tilde b) = m , $$
 ::: lean prop:rgl-fit-unique
 :::
 
-Theo @eq:rgl-kkt, mọi hệ số khác không của mọi điểm cực tiểu đều có chỉ số nằm trong $E$. Bản thân các hệ số có thể khác nhau: với hai cột bằng nhau, mọi cách chia một hệ số giữa chúng với cùng dấu đều cho cùng một giá trị $F$. R. J. Tibshirani đã chỉ ra rằng điểm cực tiểu là duy nhất khi các cột ở vị trí tổng quát, điều này đúng với xác suất 1 khi các phần tử của $X$ có phân phối liên tục [@tibshirani2013]. Nếu $X$ có hạng $p$, như với dữ liệu rượu vang, tính duy nhất là hiển nhiên từ tính lồi chặt của $F$.
+Theo @eq:rgl-kkt, mọi hệ số khác không của mọi điểm cực tiểu đều có chỉ số nằm trong $E$. Bản thân các hệ số có thể khác nhau: với hai cột bằng nhau, mọi cách chia một hệ số giữa chúng với cùng dấu đều cho cùng một giá trị $F$. R. J. Tibshirani đã chỉ ra rằng điểm cực tiểu là duy nhất khi các cột ở vị trí tổng quát, điều này đúng với xác suất 1 khi các phần tử của $X$ có phân phối liên tục [@tibshirani2013]. Nếu $X$ có hạng $p$, như với dữ liệu rượu vang, tính duy nhất là hiển nhiên từ tính lồi ngặt của $F$.
 
 ## Các đoạn thẳng
 

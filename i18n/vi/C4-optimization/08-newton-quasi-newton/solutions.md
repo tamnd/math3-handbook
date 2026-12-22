@@ -139,7 +139,7 @@ Bước 2. Theo định lý giá trị trung bình có $t'' \in (0, t')$ với
 $$ \varphi'(t'') = \frac{\varphi(t') - \varphi(0)}{t'} = \frac{\ell(t') - \varphi(0)}{t'} = c_1 \varphi'(0) . $$
 Vì $c_1 < c_2$ và $\varphi'(0) < 0$, ta được $c_2 \varphi'(0) < \varphi'(t'') < 0$, nên $\lvert \varphi'(t'') \rvert < c_2 \lvert \varphi'(0) \rvert$.
 
-Bước 3. Tại $t''$ cả hai điều kiện Wolfe mạnh đều đúng chặt: $h(t'') < 0$ theo Bước 1, và $\lvert \varphi'(t'') \rvert < c_2 \lvert \varphi'(0) \rvert$ theo Bước 2. Các hàm $h$ và $\lvert \varphi' \rvert$ liên tục, nên có $\varepsilon > 0$ sao cho cả hai bất đẳng thức chặt đúng trên $(t'' - \varepsilon, t'' + \varepsilon) \subset (0, t')$. Mỗi $t$ như vậy cũng thỏa mãn các điều kiện Wolfe, vì $\varphi'(t) \ge -\lvert \varphi'(t) \rvert \ge -c_2 \lvert \varphi'(0) \rvert = c_2 \varphi'(0)$.
+Bước 3. Tại $t''$ cả hai điều kiện Wolfe mạnh đều đúng ngặt: $h(t'') < 0$ theo Bước 1, và $\lvert \varphi'(t'') \rvert < c_2 \lvert \varphi'(0) \rvert$ theo Bước 2. Các hàm $h$ và $\lvert \varphi' \rvert$ liên tục, nên có $\varepsilon > 0$ sao cho cả hai bất đẳng thức ngặt đúng trên $(t'' - \varepsilon, t'' + \varepsilon) \subset (0, t')$. Mỗi $t$ như vậy cũng thỏa mãn các điều kiện Wolfe, vì $\varphi'(t) \ge -\lvert \varphi'(t) \rvert \ge -c_2 \lvert \varphi'(0) \rvert = c_2 \varphi'(0)$.
 :::
 
 ::: solution exr:qnwt-two-loop-proof

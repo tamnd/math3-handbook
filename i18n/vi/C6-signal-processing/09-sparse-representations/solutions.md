@@ -140,7 +140,7 @@ Cho $Az = y$. Vì $|\langle a_j, \nu \rangle| \le 1$ với mọi $j$,
 $$ \langle \nu, y \rangle = \sum_j z_j \langle a_j, \nu \rangle \le \sum_j |z_j| |\langle a_j, \nu \rangle| \le \lVert z \rVert_1 . $$
 Với $z = x$ chỉ các chỉ số $j \in S$ đóng góp, và $x_j \langle a_j, \nu \rangle = x_j \operatorname{sign}(x_j) = |x_j|$. Vậy $\langle \nu, y \rangle = \lVert x \rVert_1$, và $x$ là một nghiệm.
 
-Cho $z$ là một nghiệm bất kỳ. Khi đó mọi bước ở trên là đẳng thức với $z$. Nếu $z_j \ne 0$ với một $j \notin S$ nào đó, thì bước cuối là bất đẳng thức chặt, vì $|\langle a_j, \nu \rangle| < 1$. Vậy $z$ có giá trong $S$, và $A_S z_S = y = A_S x_S$. Các cột của $A_S$ độc lập tuyến tính, nên $z = x$.
+Cho $z$ là một nghiệm bất kỳ. Khi đó mọi bước ở trên là đẳng thức với $z$. Nếu $z_j \ne 0$ với một $j \notin S$ nào đó, thì bước cuối là bất đẳng thức ngặt, vì $|\langle a_j, \nu \rangle| < 1$. Vậy $z$ có giá trong $S$, và $A_S z_S = y = A_S x_S$. Các cột của $A_S$ độc lập tuyến tính, nên $z = x$.
 
 Với ví dụ, lấy các cột $a_1 = (1, 0)$, $a_2 = (0, 1)$, $a_3 = (0, -1)$ và $x = (1, 1, 0)$. Vectơ $\nu = (1, 1)$ có các tích vô hướng $1, 1, -1$. Với $y = (1, 1) = a_1 + a_2 = a_1 - a_3$, các vectơ $(1, 1, 0)$ và $(1, 0, -1)$ đều là nghiệm, với chuẩn 1 bằng $2$.
 :::

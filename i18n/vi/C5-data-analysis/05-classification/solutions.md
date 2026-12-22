@@ -73,7 +73,7 @@ Như trong chứng minh của @thm:clf-bayes-optimal, chi phí kỳ vọng của
 :::
 
 ::: solution exr:clf-concave
-Hàm log hợp lý chỉ phụ thuộc vào $\beta$ qua $X \beta$. Nếu $X v = 0$ với một $v \ne 0$ nào đó, thì $\ell(\beta + t v) = \ell(\beta)$ với mọi $t$, nên $\ell$ là hằng trên một đường thẳng và không lõm chặt. Mỗi số hạng của @eq:clf-loglik lõm chặt theo $\eta_i$, nên $\eta \mapsto \ell$ lõm chặt theo $\eta = X \beta$. Nếu $\hat\beta$ là một điểm cực đại, mọi điểm cực đại đều có cùng $X \beta = X \hat\beta$, và tập các điểm cực đại là $\hat\beta + \ker X$.
+Hàm log hợp lý chỉ phụ thuộc vào $\beta$ qua $X \beta$. Nếu $X v = 0$ với một $v \ne 0$ nào đó, thì $\ell(\beta + t v) = \ell(\beta)$ với mọi $t$, nên $\ell$ là hằng trên một đường thẳng và không lõm ngặt. Mỗi số hạng của @eq:clf-loglik lõm ngặt theo $\eta_i$, nên $\eta \mapsto \ell$ lõm ngặt theo $\eta = X \beta$. Nếu $\hat\beta$ là một điểm cực đại, mọi điểm cực đại đều có cùng $X \beta = X \hat\beta$, và tập các điểm cực đại là $\hat\beta + \ker X$.
 :::
 
 ::: solution exr:clf-softmax-hessian

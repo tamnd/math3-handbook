@@ -77,7 +77,7 @@ Số hạng tuyến tính không xuất hiện trong $E$. Nhưng nó làm thay �
 :::
 
 ::: solution exr:hmec-involution
-Vì $f'' > 0$, $f'$ tăng chặt, và nó nhận mọi giá trị thực. Vậy $f'(v) = p$ có đúng một nghiệm $v(p)$, và $v$ thuộc lớp $C^1$ với $v'(p) = 1/f''(v(p))$ theo định lý hàm ngược. Khi đó
+Vì $f'' > 0$, $f'$ tăng ngặt, và nó nhận mọi giá trị thực. Vậy $f'(v) = p$ có đúng một nghiệm $v(p)$, và $v$ thuộc lớp $C^1$ với $v'(p) = 1/f''(v(p))$ theo định lý hàm ngược. Khi đó
 $$ g'(p) = v + pv'(p) - f'(v)v'(p) = v , \qquad g''(p) = v'(p) = \frac{1}{f''(v)} > 0 . $$
 Hàm $g'$ nhận mọi giá trị thực $v$, cụ thể là tại $p = f'(v)$. Vậy công thức dùng được cho $g$. Giá trị của nó tại $v$ là $vp - g(p)$ với $g'(p) = v$, tức là với $p = f'(v)$. Nó bằng $vp - (pv - f(v)) = f(v)$.
 :::
