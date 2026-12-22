@@ -16,7 +16,7 @@ with $8 = 2 + 6$. The space $H$ is the part on which all of $H$ acts as $0$. @fi
 The nine places of a $3 \times 3$ matrix. A place $(i, j)$ off the diagonal carries the function $\varepsilon_i - \varepsilon_j$. The three shades above the diagonal return below it for the opposite functions. The diagonal places belong to $H$.
 :::
 
-One element of $H$ is not enough for this splitting. For $h = \operatorname{diag}(1, 0, -1)$ both $E_{12}$ and $E_{23}$ have the eigenvalue $1$, so the eigenspace of $\operatorname{ad} h$ for $1$ is a plane. The element $\operatorname{diag}(1, -1, 0)$ separates these two, with the eigenvalues $2$ and $-1$. The functions on all of $H$ separate all six.
+Not every element of $H$ is enough for this splitting. For $h = \operatorname{diag}(1, 0, -1)$ both $E_{12}$ and $E_{23}$ have the eigenvalue $1$, so the eigenspace of $\operatorname{ad} h$ for $1$ is a plane. The element $\operatorname{diag}(1, -1, 0)$ separates these two, with the eigenvalues $2$ and $-1$. The functions on all of $H$ separate all six.
 
 ## What the functions know about brackets
 
@@ -32,7 +32,7 @@ Does every semisimple Lie algebra over $\mathbb{C}$ have a subalgebra $H$ and a 
 
 - With each function also its negative occurs, and no other multiple.
 - Each function belongs to one line in $L$.
-- The hexagon is regular, so it goes to itself under a reflection in each of its lines of symmetry.
+- The hexagon goes to itself under the reflection in the line orthogonal to each of the six vectors.
 
 Sections 6.2 to 6.4 build $H$, and Sections 6.5 to 6.8 prove the three properties for all $L$.
 

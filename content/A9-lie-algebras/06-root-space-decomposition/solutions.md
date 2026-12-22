@@ -127,7 +127,7 @@ There are ten parameters. $H$ is given by $a$ and $b$, that is, $h = \operatorna
 | $v$ | $E_{32} + E_{41}$ | $-\varepsilon_1 - \varepsilon_2$ |
 | $w$ | $E_{42}$ | $-2\varepsilon_2$ |
 
-In each row with two places both differences agree. For $q$ they are $a - (-b)$ at $(1, 4)$ and $b - (-a)$ at $(2, 3)$. The eight functions are different and not $0$, so the elements that commute with $H$ are those with only $a$ and $b$. So $H$ is maximal toral, and each root space is the line of the matrix in its row.
+In each row with two places both differences agree. For $q$ they are $a - (-b)$ at $(1, 4)$ and $b - (-a)$ at $(2, 3)$. Each $\operatorname{ad} h$ is diagonal in the basis of the table and a basis of $H$, so $H$ is toral. The eight functions are different and not $0$, so the elements that commute with $H$ are those with only $a$ and $b$. So $H$ is maximal toral, and each root space is the line of the matrix in its row.
 :::
 
 ::: solution exr:rtsp-sln-length
@@ -145,7 +145,7 @@ For $x_i \in L_i$ the operator $\operatorname{ad}(x_1 + x_2)$ acts on $L_1$ as $
 
 For $\alpha \in \Phi_1$ let $\tilde\alpha \in H^*$ be the function $h_1 + h_2 \mapsto \alpha(h_1)$, and define $\tilde\beta$ for $\beta \in \Phi_2$ in the same way. For $x \in (L_1)_\alpha$, $[h_1 + h_2, x] = \alpha(h_1)x$. So these root spaces belong to the weights $\tilde\alpha$, and $L$ is the sum of $H$ and the spaces for all $\tilde\alpha$ and $\tilde\beta$. So the roots of $L$ are the functions $\tilde\alpha$ and $\tilde\beta$.
 
-The Killing form of $L$ is $0$ between $L_1$ and $L_2$, since $\operatorname{ad} x_1 \operatorname{ad} x_2 = 0$ on $L$. So for $\alpha \in \Phi_1$ the element $t_{\tilde\alpha}$ is $t_\alpha \in H_1$: it has the right values on $H_1$, and it gives $0$ on $H_2$. So $(\tilde\beta, \tilde\alpha) = \tilde\beta(t_{\tilde\alpha}) = 0$.
+The Killing form of $L$ is $0$ between $L_1$ and $L_2$, since $\operatorname{ad} x_1 \operatorname{ad} x_2 = 0$ on $L$. On $L_1$ it is the Killing form of $L_1$ (@prop:kill-ideal-restriction). So for $\alpha \in \Phi_1$ the element $t_{\tilde\alpha}$ is $t_\alpha \in H_1$: it has the right values on $H_1$, and it gives $0$ on $H_2$. So $(\tilde\beta, \tilde\alpha) = \tilde\beta(t_{\tilde\alpha}) = 0$.
 :::
 
 ::: solution exr:rtsp-compute
@@ -204,15 +204,15 @@ $$ 0 = \sum_{i=a}^b (\beta(h) + 2i) = (b - a + 1)(\beta(h) + a + b), \qquad \bet
 :::
 
 ::: solution exr:rtsp-so-odd
-Let $L = \mathfrak{so}_{2n+1}$, the operators $x$ of $V$ with $\beta(xu, u') + \beta(u, xu') = 0$.
+Let $L = \mathfrak{so}_{2n+1}$, the operators $x$ of $V$ with $B(xu, u') + B(u, xu') = 0$.
 
-*The image lies in $L$.* Let $y = \varphi(v \wedge w)$. The map $(v, w) \mapsto y$ is bilinear and alternating, so $\varphi$ is defined on $\Lambda^2V$. Now $\beta(yu, u') = \beta(w, u)\beta(v, u') - \beta(v, u)\beta(w, u')$. Exchanging $u$ and $u'$ changes the sign, so $\beta(yu, u') + \beta(u, yu') = 0$.
+*The image lies in $L$.* Let $y = \varphi(v \wedge w)$. The map $(v, w) \mapsto y$ is bilinear and alternating, so $\varphi$ is defined on $\Lambda^2V$. Now $B(yu, u') = B(w, u)B(v, u') - B(v, u)B(w, u')$. Exchanging $u$ and $u'$ changes the sign, so $B(yu, u') + B(u, yu') = 0$.
 
-*$\varphi$ is a homomorphism.* For $x \in L$, use $\beta(w, xu) = -\beta(xw, u)$:
-$$ \begin{aligned} [x, y]u &= x(yu) - y(xu) \\ &= \beta(w, u)xv - \beta(v, u)xw + \beta(xw, u)v - \beta(xv, u)w \\ &= \varphi(xv \wedge w)u + \varphi(v \wedge xw)u . \end{aligned} $$
+*$\varphi$ is a homomorphism.* For $x \in L$, use $B(w, xu) = -B(xw, u)$:
+$$ \begin{aligned} [x, y]u &= x(yu) - y(xu) \\ &= B(w, u)xv - B(v, u)xw + B(xw, u)v - B(xv, u)w \\ &= \varphi(xv \wedge w)u + \varphi(v \wedge xw)u . \end{aligned} $$
 So $[x, \varphi(v \wedge w)] = \varphi(x(v \wedge w))$.
 
-*$\varphi$ is bijective.* For a basis vector $e_a$ let $e_{\bar a}$ be the one with $\beta(e_a, e_{\bar a}) = 1$, so $\bar i = i'$, $\overline{i'} = i$, $\bar o = o$. Then $\varphi(e_a \wedge e_b) = E_{a\bar b} - E_{b\bar a}$. For different pairs $a \neq b$ these matrices are independent, since they use different places. So $\varphi$ is injective. Both spaces have dimension $n(2n + 1)$, so $\varphi$ is an isomorphism.
+*$\varphi$ is bijective.* For a basis vector $e_a$ let $e_{\bar a}$ be the one with $B(e_a, e_{\bar a}) = 1$, so $\bar i = i'$, $\overline{i'} = i$, $\bar o = o$. Then $\varphi(e_a \wedge e_b) = E_{a\bar b} - E_{b\bar a}$. For different pairs $a \neq b$ these matrices are independent, since they use different places. So $\varphi$ is injective. Both spaces have dimension $n(2n + 1)$, so $\varphi$ is an isomorphism.
 
 *The roots.* $V$ has the weights $\varepsilon_i, -\varepsilon_i, 0$, each with multiplicity $1$. If $v$ and $w$ have the weights $\mu$ and $\nu$, then $v \wedge w$ has the weight $\mu + \nu$. So the weights of $\Lambda^2V$ are the sums over the pairs of two different basis vectors. The pairs $\varepsilon_i, -\varepsilon_i$ give the weight $0$ with multiplicity $n = \dim H$. The others are $\pm\varepsilon_i \pm \varepsilon_j$ with $i < j$, and $\pm\varepsilon_i + 0$, each once. So $\Phi$ has $4 \cdot \tfrac12n(n - 1) + 2n = 2n^2$ elements, as in the table.
 :::
@@ -227,7 +227,7 @@ So $[x, \varphi(v \wedge w)] = \varphi(x(v \wedge w))$.
 
 2. The map $x \mapsto gxg^{-1}$ is an automorphism of $\mathfrak{sl}_n$. So it maps a maximal toral subalgebra $T$ onto a maximal toral subalgebra, and by part 1 this lies in $D$. $D$ is toral, so $gTg^{-1} = D$ and $T = g^{-1}Dg$.
 
-3. Let $x \in K$. By @thm:minp-jordan-chevalley and @eq:ssla-ad-parts, $\operatorname{ad} x_s$ is a polynomial in $\operatorname{ad} x$. It has no constant term: for $x \neq 0$ the equation $[x, x] = 0$ shows that $0$ is an eigenvalue of $\operatorname{ad} x$, and $\operatorname{ad} x_s$ is $0$ on its eigenvector $x$. So the polynomial has the value $0$ at $0$. Since $[x, K] \subseteq K$, we get $[x_s, K] \subseteq K$. So $x_s \in N(K) = K$, and $x_n = x - x_s \in K$.
+3. Let $x \in K$. By @thm:ssla-abstract-jordan, $\operatorname{ad} x_s$ is the diagonalizable part of $\operatorname{ad} x$. So it is a polynomial in $\operatorname{ad} x$ (@thm:minp-jordan-chevalley). It has no constant term: for $x \neq 0$ the equation $[x, x] = 0$ shows that $0$ is an eigenvalue of $\operatorname{ad} x$, and $\operatorname{ad} x_s$ is $0$ on its eigenvector $x$. So the polynomial has the value $0$ at $0$. Since $[x, K] \subseteq K$, we get $[x_s, K] \subseteq K$. So $x_s \in N(K) = K$, and $x_n = x - x_s \in K$.
 
 $K$ is nilpotent, so $\operatorname{ad} x$ is nilpotent on $K$. So $\operatorname{ad} x_s$, a polynomial in $\operatorname{ad} x$ without constant term, is nilpotent on $K$. It is also diagonalizable. So $[x_s, K] = 0$. By @prop:rtsp-commuting-toral, the span $T$ of the $x_s$ is a toral subalgebra. It lies in $K$, and $[T, K] = 0$. Each element of $T$ is semisimple and in $K$, so it is its own part $x_s$. So $T$ is the set of the $x_s$.
 
@@ -241,7 +241,7 @@ So $\mathfrak{n} = 0$ and $K = T$ is a toral subalgebra. It is maximal: a larger
 :::
 
 ::: solution exr:rtsp-g2
-1. Let $r - q = \beta(h_\alpha) = -3$ for the string of $\beta$ along $\alpha$. So $q \geq 3$, and $\beta + \alpha$, $\beta + 2\alpha$, $\beta + 3\alpha$ are roots. The value of $\gamma = 3\alpha + \beta$ at $h_\beta$ is $3 \cdot (-1) + 2 = -1$. By @cor:rtsp-reflection-closed, $\gamma + \beta = 3\alpha + 2\beta$ is a root. With each root its negative is a root. This gives the $12$ functions. They are different, since $\alpha$ and $\beta$ are independent.
+1. Since $\beta(h_\alpha) = -3 \neq \pm2$, we have $\beta \neq \pm\alpha$. Let $r - q = \beta(h_\alpha) = -3$ for the string of $\beta$ along $\alpha$. So $q \geq 3$, and $\beta + \alpha$, $\beta + 2\alpha$, $\beta + 3\alpha$ are roots. The value of $\gamma = 3\alpha + \beta$ at $h_\beta$ is $3 \cdot (-1) + 2 = -1$. By @cor:rtsp-reflection-closed, $\gamma + \beta = 3\alpha + 2\beta$ is a root. With each root its negative is a root. This gives the $12$ functions. They are different, since $\alpha$ and $\beta$ are independent.
 
 2. From $2(\beta, \alpha)/(\alpha, \alpha) = -3$ and $2(\beta, \alpha)/(\beta, \beta) = -1$ we get $(\beta, \beta) = 3(\alpha, \alpha)$. Choose the unit such that $(\alpha, \alpha) = 1$. Then $(\beta, \beta) = 3$ and $(\alpha, \beta) = -\tfrac32$. So $\cos\theta = -\tfrac{3}{2\sqrt3} = -\tfrac{\sqrt3}{2}$, and the angle from $\alpha$ to $\beta$ is $150$ degrees. In coordinates $\alpha = (1, 0)$ and $\beta = (-\tfrac32, \tfrac{\sqrt3}{2})$. This gives:
 

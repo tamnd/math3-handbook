@@ -65,7 +65,7 @@ Let $h = E_{11} - E_{22} = \operatorname{diag}(1, -1, 0)$. The six roots have th
 In $\mathfrak{sl}_3$ every root space is a line, and $[L_\alpha, L_\beta]$ is all of $L_{\alpha + \beta}$ when this is a root space. The proposition gives neither fact. It does not exclude that $2\alpha$ is a root together with $\alpha$. For these facts we need one more tool, a copy of $\mathfrak{sl}_2$ for each root.
 
 ::: check chk:rtsp-decomposition
-1. Let $\alpha$ and $\beta$ be roots with $\alpha + \beta \neq 0$, and let $x \in L_\alpha$. What is $\kappa(x, x)$? Can $\kappa$ be $0$ on all of $L_\alpha \oplus L_{-\alpha}$?
+1. Let $\alpha$ be a root, and let $x \in L_\alpha$. What is $\kappa(x, x)$? Can $\kappa$ be $0$ on all of $L_\alpha \oplus L_{-\alpha}$?
 2. Write $x = E_{12} + 2E_{21} + \operatorname{diag}(1, 1, -2)$ in $\mathfrak{sl}_3$ as a sum along the root space decomposition, and compute $\kappa(x, x)$ from it.
 3. $L$ has dimension $14$, and $H$ has dimension $2$. What is the sum of the dimensions of the root spaces? Why must the number of roots be even?
 :::

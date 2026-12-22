@@ -82,7 +82,7 @@ Input: a basis of a Lie algebra $L \subseteq \mathfrak{gl}_n$, and a basis $a_1,
 4. Return the lists $w$ with the kept parts.
 :::
 
-The list $w$ holds the values of a weight on the basis of $H$. The parts lie in $L$ by part 2 of @prop:rtsp-weight-decomposition, applied to the space $L$ inside the module $\mathfrak{gl}_n$. The parts for $w$ span $L_w$, since each element of $L_w$ is a combination of basis elements and equals its own part for $w$. In Go the diagonal matrices are given as lists `diag`, and the function `position` computes $w_{ij}$.
+The list $w$ holds the values of a weight on the basis of $H$. The space $H$ acts on $\mathfrak{gl}_n$ by commuting diagonalizable operators that map $L$ into $L$. Their restrictions to $L$ are diagonalizable (@lem:inv-restriction-diagonalizable), so $L$ has a basis of common eigenvectors (@lem:rtsp-common-basis), and the parts lie in $L$. The parts for $w$ span $L_w$, since each element of $L_w$ is a combination of basis elements and equals its own part for $w$. In Go the diagonal matrices are given as lists `diag`, and the function `position` computes $w_{ij}$.
 
 ```go file=examples/A9/roots/roots.go region=weights
 spaces := map[string]*Space{}
@@ -110,7 +110,7 @@ return spaces
 ```
 
 ::: example ex:rtsp-so3-weights (Parts in $\mathfrak{so}_3$)
-Let $L$ be the algebra of the symmetric form with $\beta(e_1, e_2) = 1$, $\beta(e_3, e_3) = 1$ and the other values $0$. We meet it again in Section 6.9 as a copy of $\mathfrak{so}_3$. It has the basis $E_{11} - E_{22}$, $E_{13} - E_{32}$, $E_{23} - E_{31}$. Let $H$ be the line of $a = E_{11} - E_{22}$, so $a_{11} = 1$, $a_{22} = -1$, $a_{33} = 0$. The places $(1, 3)$ and $(3, 2)$ both have $w = 1$. So $E_{13} - E_{32}$ is one part of weight $1$. In the same way $E_{23} - E_{31}$ has the weight $-1$. The dimensions are $1 + 1 + 1 = 3$.
+Let $L$ be the algebra of the symmetric form $B$ with $B(e_1, e_2) = 1$, $B(e_3, e_3) = 1$ and the other values $0$. We meet it again in Section 6.9 as a copy of $\mathfrak{so}_3$. It has the basis $E_{11} - E_{22}$, $E_{13} - E_{32}$, $E_{23} - E_{31}$. Let $H$ be the line of $a = E_{11} - E_{22}$, so $a_{11} = 1$, $a_{22} = -1$, $a_{33} = 0$. The places $(1, 3)$ and $(3, 2)$ both have $w = 1$. So $E_{13} - E_{32}$ is one part of weight $1$. In the same way $E_{23} - E_{31}$ has the weight $-1$. The dimensions are $1 + 1 + 1 = 3$.
 :::
 
 ## The Killing form pairs opposite weights

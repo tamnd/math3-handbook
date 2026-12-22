@@ -75,7 +75,7 @@ Give a second proof of @prop:rtsp-string that does not use @cor:sltw-count. For 
 :::
 
 ::: exercise exr:rtsp-so-odd {level=3}
-Let $V = \mathbb{C}^{2n+1}$ with the symmetric form $\beta$ of Section 6.9. For $v, w \in V$ let $\varphi(v \wedge w)$ be the operator $u \mapsto \beta(w, u)v - \beta(v, u)w$. Show that $\varphi$ is an isomorphism of $\mathfrak{so}_{2n+1}$-modules from $\Lambda^2V$ onto $\mathfrak{so}_{2n+1}$. Deduce the roots of $\mathfrak{so}_{2n+1}$ from the weights of $V$.
+Let $V = \mathbb{C}^{2n+1}$ with the symmetric form $B$ of Section 6.9. For $v, w \in V$ let $\varphi(v \wedge w)$ be the operator $u \mapsto B(w, u)v - B(v, u)w$. Show that $\varphi$ is an isomorphism of $\mathfrak{so}_{2n+1}$-modules from $\Lambda^2V$ onto $\mathfrak{so}_{2n+1}$. Deduce the roots of $\mathfrak{so}_{2n+1}$ from the weights of $V$.
 :::
 
 ::: exercise exr:rtsp-nilpotent-cartan {level=3}
@@ -92,7 +92,7 @@ Let $n \geq 2$, and let $D$ be the space of diagonal matrices in $\mathfrak{sl}_
 4. Show that $K = T$, and that $K$ is a maximal toral subalgebra. Consider the weight spaces of $T$ on $\mathbb{C}^n$, and use @exr:rtsp-nilpotent-cartan.
 :::
 
-::: exercise exr:rtsp-g2 {level=4 source=killing1888}
+::: exercise exr:rtsp-g2 {level=4 source=killing1888b}
 Killing studied the roots of the characteristic equation $\det(t - \operatorname{ad} x) = 0$. Let $\dim H = 2$, and let $\alpha, \beta \in \Phi$ with $\beta(h_\alpha) = -3$ and $\alpha(h_\beta) = -1$.
 
 1. Show that the $12$ functions $\pm\alpha$, $\pm\beta$, $\pm(\alpha + \beta)$, $\pm(2\alpha + \beta)$, $\pm(3\alpha + \beta)$, $\pm(3\alpha + 2\beta)$ are roots.

@@ -6,17 +6,15 @@ For $\mathfrak{sl}_n$ the diagonal matrices served as $H$. In the algebra of ske
 
 ## One model for $\mathfrak{so}_m$ and $\mathfrak{sp}_{2n}$
 
-For a square matrix $S$, the matrices $x$ with $x^TS + Sx = 0$ form a Lie algebra (@def:lalg-classical). It is $\mathfrak{so}_m$ for $S = I$ and $\mathfrak{sp}_{2n}$ for $S = J_n$. We write $i' = n + i$ for $1 \leq i \leq n$ and $o = 2n + 1$, and use the following forms:
+For a square matrix $S$, the matrices $x$ with $x^TS + Sx = 0$ form a Lie algebra (@def:lalg-classical). It is $\mathfrak{so}_m$ for $S = I$ and $\mathfrak{sp}_{2n}$ for $S = J_n$. We write $i' = n + i$ for $1 \leq i \leq n$ and $o = 2n + 1$, and use the following forms $B$. In Chapter 1 the letter of the form was $\beta$, which is a root here.
 
-- for $\mathfrak{so}_{2n}$, the symmetric form with $\beta(e_i, e_{i'}) = \beta(e_{i'}, e_i) = 1$ and all other values $0$, so $S = \begin{bmatrix} 0 & I \\ I & 0 \end{bmatrix}$;
-- for $\mathfrak{so}_{2n+1}$, the same values, with one more basis vector $e_o$ and $\beta(e_o, e_o) = 1$;
-- for $\mathfrak{sp}_{2n}$, the alternating form with $\beta(e_i, e_{i'}) = 1 = -\beta(e_{i'}, e_i)$, so $S = J_n$ as in Chapter 1.
-
-With $e_{1'}, \dots, e_{n'}$ in the opposite order the matrix of the form on $\mathbb{C}^{2n}$ would be antidiagonal, as in some other books.
+- for $\mathfrak{so}_{2n}$, the symmetric form with $B(e_i, e_{i'}) = B(e_{i'}, e_i) = 1$ and all other values $0$, so $S = \begin{bmatrix} 0 & I \\ I & 0 \end{bmatrix}$;
+- for $\mathfrak{so}_{2n+1}$, the same values, with one more basis vector $e_o$ and $B(e_o, e_o) = 1$;
+- for $\mathfrak{sp}_{2n}$, the alternating form with $B(e_i, e_{i'}) = 1 = -B(e_{i'}, e_i)$, so $S = J_n$ as in Chapter 1.
 
 How is it related to skew-symmetric matrices? In $\mathbb{C}^{2n}$ with the standard form $\mathbf{v}^T\mathbf{w}$ and the standard basis $u_1, \dots, u_{2n}$, the vectors
 $$ e_k = \tfrac{1}{\sqrt2}(u_k + iu_{n+k}), \qquad e_{k'} = \tfrac{1}{\sqrt2}(u_k - iu_{n+k}) $$ {#eq:rtsp-change-basis}
-have $e_k^Te_k = \tfrac12(1 - 1) = 0$ and $e_k^Te_{k'} = \tfrac12(1 + 1) = 1$. Let $P$ be the matrix with these columns, and with one more column $u_o$ when $m$ is odd. Then $P^TP = S$, and by Chapter 1 the map $x \mapsto P^{-1}xP$ is an isomorphism from the skew-symmetric matrices onto the algebra of $S$. This needs $i \in \mathbb{C}$. Over $\mathbb{R}$ the two algebras are different. The skew-symmetric matrix $E_{n+k,k} - E_{k,n+k}$ maps $u_k$ to $u_{n+k}$ and $u_{n+k}$ to $-u_k$. So it has $e_k$ as an eigenvector with the eigenvalue $-i$, and $e_{k'}$ with the eigenvalue $i$. In the new model it is $-i(E_{kk} - E_{k'k'})$, a diagonal matrix.
+have $e_k^Te_k = \tfrac12(1 - 1) = 0$ and $e_k^Te_{k'} = \tfrac12(1 + 1) = 1$. Let $P$ be the matrix with these columns, and with one more column $u_o$ when $m$ is odd. Then $P^TP = S$, and by Chapter 1 the map $x \mapsto P^{-1}xP$ is an isomorphism from the skew-symmetric matrices onto the algebra of $S$. This needs $i \in \mathbb{C}$. Over $\mathbb{R}$ the two algebras are not isomorphic for $m \geq 3$. The skew-symmetric matrix $E_{n+k,k} - E_{k,n+k}$ maps $u_k$ to $u_{n+k}$ and $u_{n+k}$ to $-u_k$. So it has $e_k$ as an eigenvector with the eigenvalue $-i$, and $e_{k'}$ with the eigenvalue $i$. In the new model it is $-i(E_{kk} - E_{k'k'})$, a diagonal matrix.
 
 In all three cases let $H$ be the set of the matrices
 $$ h = \sum_{i=1}^n h_i(E_{ii} - E_{i'i'}), \qquad \varepsilon_i(h) = h_i . $$ {#eq:rtsp-classical-h}
@@ -40,7 +38,7 @@ In $\pm\varepsilon_i \pm \varepsilon_j$ all four choices of signs occur.
 ::: proof
 The algebra $\mathfrak{sl}_{n+1}$ is @ex:rtsp-sln-roots. Let $L$ be one of the other three. It is semisimple by @ex:kill-semisimple.
 
-*$H$ is maximal toral.* Each $h \in H$ is diagonal and lies in $L$, since $\beta(he_i, e_{i'}) + \beta(e_i, he_{i'}) = h_i - h_i = 0$ and $he_o = 0$. So $\operatorname{ad} h$ is diagonalizable on $\mathfrak{gl}_m$, and on the invariant subspace $L$ as well (@lem:inv-restriction-diagonalizable). So $H$ is toral. Let $x \in L$ commute with $H$. Then $x$ maps each weight space of $\mathbb{C}^m$ into itself. The weights $\pm\varepsilon_1, \dots, \pm\varepsilon_n$, and $0$ when $m$ is odd, are different, so these spaces are the lines of the basis vectors. So $x$ is diagonal, with entries $d_i$, $d_{i'}$, $d_o$. The condition $\beta(xe_i, e_{i'}) + \beta(e_i, xe_{i'}) = 0$ gives $d_{i'} = -d_i$, and $2\beta(xe_o, e_o) = 0$ gives $d_o = 0$. So $x \in H$.
+*$H$ is maximal toral.* Each $h \in H$ is diagonal and lies in $L$, since $B(he_i, e_{i'}) + B(e_i, he_{i'}) = h_i - h_i = 0$ and $he_o = 0$. So $\operatorname{ad} h$ is diagonalizable on $\mathfrak{gl}_m$, and on the invariant subspace $L$ as well (@lem:inv-restriction-diagonalizable). So $H$ is toral. Let $x \in L$ commute with $H$. Then $x$ maps each weight space of $\mathbb{C}^m$ into itself. The weights $\pm\varepsilon_1, \dots, \pm\varepsilon_n$, and $0$ when $m$ is odd, are different, so these spaces are the lines of the basis vectors. So $x$ is diagonal, with entries $d_i$, $d_{i'}$, $d_o$. The condition $B(xe_i, e_{i'}) + B(e_i, xe_{i'}) = 0$ gives $d_{i'} = -d_i$, and $2B(xe_o, e_o) = 0$ gives $d_o = 0$. So $x \in H$.
 
 *Root vectors.* The following matrices lie in $L$ and are eigenvectors of every $\operatorname{ad} h$. The indices satisfy $i \neq j$, and in the rows with $\varepsilon_i + \varepsilon_j$ we take $i < j$.
 
@@ -53,8 +51,8 @@ The algebra $\mathfrak{sl}_{n+1}$ is @ex:rtsp-sln-roots. Let $L$ be one of the o
 | $2\varepsilon_i$, $-2\varepsilon_i$ | none | $E_{ii'}$, $E_{i'i}$ |
 
 We check the second row. The matrix $x = E_{ij'} \mp E_{ji'}$ maps $e_{j'}$ to $e_i$ and $e_{i'}$ to $\mp e_j$, and the other basis vectors to $0$. The only pair that gives a condition is $e_{j'}, e_{i'}$:
-$$ \beta(xe_{j'}, e_{i'}) + \beta(e_{j'}, xe_{i'}) = \beta(e_i, e_{i'}) \mp \beta(e_{j'}, e_j) = 1 \mp \beta(e_{j'}, e_j) . $$
-In the symmetric case $\beta(e_{j'}, e_j) = 1$, and the upper sign gives $0$. In the alternating case $\beta(e_{j'}, e_j) = -1$, and the lower sign gives $0$. The two places $(i, j')$ and $(j, i')$ both have the weight $\varepsilon_i + \varepsilon_j$, so $x$ is an eigenvector. The other rows are checked in the same way.
+$$ B(xe_{j'}, e_{i'}) + B(e_{j'}, xe_{i'}) = B(e_i, e_{i'}) \mp B(e_{j'}, e_j) = 1 \mp B(e_{j'}, e_j) . $$
+In the symmetric case $B(e_{j'}, e_j) = 1$, and the upper sign gives $0$. In the alternating case $B(e_{j'}, e_j) = -1$, and the lower sign gives $0$. The two places $(i, j')$ and $(j, i')$ both have the weight $\varepsilon_i + \varepsilon_j$, so $x$ is an eigenvector. The other rows are checked in the same way.
 
 *There are no other roots.* The functions in the table are different and not $0$, so these vectors and a basis of $H$ are linearly independent. We count the pairs. The first three rows give $n(n - 1) + 2 \cdot \tfrac12n(n - 1) = 2n(n - 1)$ vectors, and the last rows give $2n$ more in their cases. So together with $H$ there are $2n(n - 1) + n = n(2n - 1)$ independent elements in $\mathfrak{so}_{2n}$, and $2n(n - 1) + 2n + n = n(2n + 1)$ in $\mathfrak{so}_{2n+1}$ and $\mathfrak{sp}_{2n}$. These are the dimensions of the algebras (@prop:lalg-classical-dimensions). So the vectors form a basis of $L$, and every root is in the list.
 :::
@@ -71,16 +69,16 @@ So $\varepsilon_1, \dots, \varepsilon_n$ is an orthogonal basis of $E$ with vect
 Here $n = 2$ and $m = 5$. The eight roots are $\pm\varepsilon_1$, $\pm\varepsilon_2$ and $\pm\varepsilon_1 \pm \varepsilon_2$ (@fig:rtsp-so5), and $2 + 8 = 10 = \dim\mathfrak{so}_5$. By @eq:rtsp-classical-form the short roots $\pm\varepsilon_i$ have $(\alpha, \alpha) = \tfrac16$, and the long ones have $\tfrac13$. The ratio of the lengths is $\sqrt2$. Take $\alpha = \varepsilon_2$ and $\beta = \varepsilon_1 - \varepsilon_2$. The string of $\beta$ along $\alpha$ is $\varepsilon_1 - \varepsilon_2$, $\varepsilon_1$, $\varepsilon_1 + \varepsilon_2$, so $r = 0$, $q = 2$ and $\langle\beta, \alpha\rangle = -2$. This agrees with $\beta(2a_2) = -2$. In the other direction $\langle\alpha, \beta\rangle = \varepsilon_2(a_1 - a_2) = -1$. The coroot of the sum $\alpha + \beta = \varepsilon_1$ is $2a_1$, but $h_\alpha + h_\beta = a_1 + a_2$. So coroots do not add as roots do.
 :::
 
-::: figure fig:rtsp-so5 {fig=a9-rtsp-so5 width=0.5}
-The eight roots of $\mathfrak{so}_5$: four short roots $\pm\varepsilon_i$ on the axes and four long roots $\pm\varepsilon_1 \pm \varepsilon_2$ on the diagonals.
+::: figure fig:rtsp-so5 {fig=a9-rtsp-so5 width=0.6}
+The eight roots of $\mathfrak{so}_5$: four short roots $\pm\varepsilon_i$ on the axes and four long roots $\pm\varepsilon_1 \pm \varepsilon_2$ on the diagonals. Under each root stands its root vector, with $1' = 3$, $2' = 4$ and $o = 5$.
 :::
 
 ::: example ex:rtsp-sp4 (The roots of $\mathfrak{sp}_4$)
-The eight roots are $\pm2\varepsilon_1$, $\pm2\varepsilon_2$ and $\pm\varepsilon_1 \pm \varepsilon_2$ (@fig:rtsp-sp4). Now the roots on the axes are long, with $(\alpha, \alpha) = \tfrac{4}{12} = \tfrac13$, and the ones on the diagonals are short, with $\tfrac{2}{12} = \tfrac16$. The picture is that of $\mathfrak{so}_5$, turned by $45$ degrees and with its axes and diagonals exchanged. Chapter 9 shows that the two algebras are isomorphic.
+The eight roots are $\pm2\varepsilon_1$, $\pm2\varepsilon_2$ and $\pm\varepsilon_1 \pm \varepsilon_2$ (@fig:rtsp-sp4). Now the roots on the axes are long, with $(\alpha, \alpha) = \tfrac{4}{12} = \tfrac13$, and the ones on the diagonals are short, with $\tfrac{2}{12} = \tfrac16$. The picture is that of $\mathfrak{so}_5$ turned by $45$ degrees, so the axes and the diagonals change places. Chapter 9 shows that the two algebras are isomorphic.
 :::
 
-::: figure fig:rtsp-sp4 {fig=a9-rtsp-sp4 width=0.5}
-The eight roots of $\mathfrak{sp}_4$: four long roots $\pm2\varepsilon_i$ on the axes and four short roots $\pm\varepsilon_1 \pm \varepsilon_2$ on the diagonals.
+::: figure fig:rtsp-sp4 {fig=a9-rtsp-sp4 width=0.6}
+The eight roots of $\mathfrak{sp}_4$: four long roots $\pm2\varepsilon_i$ on the axes and four short roots $\pm\varepsilon_1 \pm \varepsilon_2$ on the diagonals. Under each root stands its root vector, with $1' = 3$ and $2' = 4$.
 :::
 
 ::: example ex:rtsp-so4 (The roots of $\mathfrak{so}_4$)

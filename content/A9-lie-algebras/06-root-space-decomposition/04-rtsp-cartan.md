@@ -74,7 +74,7 @@ The third example shows that a Cartan subalgebra need not be abelian in general.
 
 ## The choice of $H$
 
-Two maximal toral subalgebras of $L$ can be different. In $\mathfrak{sl}_2$ the lines $\mathbb{C}h$ and $\mathbb{C}(e + f)$ are both maximal. Does the choice matter for what follows? The answer is a theorem of Chevalley. We state it without a proof. The products in it are automorphisms of $L$: if $\operatorname{ad} x$ is nilpotent, then $\exp(\operatorname{ad} x)$ is an automorphism of $L$.
+Two maximal toral subalgebras of $L$ can be different. In $\mathfrak{sl}_2$ the lines $\mathbb{C}h$ and $\mathbb{C}(e + f)$ are both maximal. Does the choice matter for what follows? The answer is a theorem of Chevalley. We state it without a proof. The products in it are automorphisms of $L$: if $\operatorname{ad} x$ is nilpotent, then $\exp(\operatorname{ad} x)$ is an automorphism of $L$. Indeed $D = \operatorname{ad} x$ is a derivation, so $\frac{D^n}{n!}[y, z] = \sum_{i + j = n} [\frac{D^i}{i!}y, \frac{D^j}{j!}z]$. The sums over $n$ are finite since $D$ is nilpotent, and $\exp(-D)$ is the inverse of $\exp D$.
 
 ::: theorem thm:rtsp-conjugacy (Chevalley's conjugacy theorem, without proof)
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$, and let $K$ and $K'$ be Cartan subalgebras of $L$. Then there are ad-nilpotent elements $x_1, \dots, x_r \in L$ such that the automorphism $g = \exp(\operatorname{ad} x_1) \cdots \exp(\operatorname{ad} x_r)$ satisfies $g(K) = K'$.
