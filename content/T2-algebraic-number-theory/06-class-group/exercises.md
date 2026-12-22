@@ -85,7 +85,7 @@ No case of this is proved.
 
 1. Show that $\frac1p < c_p < \frac{1}{p - 1}$, and compute $c_3$, $c_5$ and $c_7$ to three decimals.
 2. Compute the true shares for $\lvert d_K\rvert < 10^3$ and $\lvert d_K\rvert < 10^4$, and compare.
-3. The prime $2$ is left out for a reason. Show that $h_K$ is even if at least two prime numbers divide $d_K$.
+3. The prime $2$ is left out for a reason. Show that for an imaginary quadratic field $K$ the number $h_K$ is even if at least two prime numbers divide $d_K$.
 :::
 
 ::: exercise exr:fcls-compute {level=2 compute=true}

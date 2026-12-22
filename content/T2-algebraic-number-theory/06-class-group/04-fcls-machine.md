@@ -40,7 +40,7 @@ The map $G \to \operatorname{Cl}(K)$ is well defined, because $\Lambda' \subsete
 So the search gives the upper half of the work, and the second part tells us exactly what remains for the lower half. For $\mathbb{Q}(\sqrt{-14})$ the known relations gave a cyclic group of order $4$, and its only element of prime order is $2c$ in additive notation. This is why the test of one ideal was enough in @ex:fcls-minus-14. For $\mathbb{Z}/2 \times \mathbb{Z}/2$ there are three elements of order $2$, and we tested three ideals.
 
 ::: algorithm alg:fcls-class-group (A group that maps onto the class group)
-Input: the ring $\mathcal{O}_K$, a bound such that the primes of norm at most this bound generate $\operatorname{Cl}(K)$, and a search size $s$. Output: the primes, the relations from the elements with coordinates in $\{-s, \dots, s\}$, and the rank and the invariant factors of the quotient group $G$.
+Input: the ring $\mathcal{O}_K$, given as $\mathbb{Z}[x]/(F)$, a bound such that the primes of norm at most this bound generate $\operatorname{Cl}(K)$, and a search size $s$. Output: the primes, the relations from the elements with coordinates in $\{-s, \dots, s\}$, and the rank and the invariant factors of the quotient group $G$.
 
 ```go file=examples/T2/classgroup/classgroup.go region=group
 // Group returns the primes of norm at most bound, the relations that the
@@ -73,11 +73,11 @@ func Group(r ideals.Ring, bound float64, size int64) (ps []ideals.Ideal, rel [][
 
 The functions `Primes` and `Factor` find the primes among the ideals of small norm and divide them out with the ideal arithmetic of Chapter 3. For the field $\mathbb{Q}(\sqrt[3]{7})$ and coordinates up to $2$ the program finds $29$ relations among $5$ primes and the group $\mathbb{Z}/3$. We found the same group with $3$ elements.
 
-The answer of @alg:fcls-class-group is an upper bound: $h_K$ divides the product of the factors. If the bound is $M_K$ and the product is $1$, then $h_K = 1$ is proved. In all other cases a proof needs the second part of @prop:fcls-search, so we need a test for principal ideals.
+The answer of @alg:fcls-class-group is an upper bound: if the rank is $0$, then $h_K$ divides the product of the factors. If the bound is $M_K$, the rank is $0$ and the product is $1$, then $h_K = 1$ is proved. In all other cases a proof needs the second part of @prop:fcls-search, so we need a test for principal ideals.
 
 ## Is this ideal principal?
 
-There are two ways to prove that an ideal $\mathfrak{a}$ of norm $n$ is not principal. The first is a congruence that excludes the norms $\pm n$, as for $\mathbb{Q}(\sqrt{10})$ and $\mathbb{Q}(\sqrt[3]{7})$. It is short, but there need not be such a congruence. The second is to test all elements of bounded size, and this always works. For an imaginary quadratic field the norm is a positive form, so only finitely many elements have the norm $n$. For a real quadratic field the units of @ex:nfld-quadratic-units help.
+There are two ways to prove that an ideal $\mathfrak{a}$ of norm $n$ is not principal. The first is a congruence that excludes the norms $\pm n$, as for $\mathbb{Q}(\sqrt{10})$ and $\mathbb{Q}(\sqrt[3]{7})$. It is short, but there need not be such a congruence. The second is to test all elements of bounded size, and this always works. For an imaginary quadratic field the norm is a positive form, so only finitely many elements have the norm $n$. A real quadratic field has a unit greater than $1$, because Pell's equation has a solution (@thm:pell-existence), and such a unit helps.
 
 ::: lemma lem:fcls-real-generator (A generator of bounded size)
 Let $K \subset \mathbb{R}$ be a real quadratic field, let $\varepsilon > 1$ be a unit of $\mathcal{O}_K$, and let $\mathfrak{a}$ be a principal ideal of norm $n$. Then $\mathfrak{a}$ has a generator $\gamma$ with $\lvert \gamma \rvert < \sqrt{n\varepsilon}$ and $\lvert \gamma' \rvert \leq \sqrt{n\varepsilon}$, where $\gamma'$ is the conjugate. In particular $\lvert \gamma - \gamma' \rvert < 2\sqrt{n\varepsilon}$.
@@ -89,13 +89,13 @@ Let $\gamma_0$ be a generator. The numbers $\varepsilon^j\gamma_0$ with $j \in \
 
 For $\gamma = x + y\sqrt d$ this gives $\lvert y \rvert\sqrt d < \sqrt{n\varepsilon}$, so only finitely many $y$ remain, and for each of them $x^2 = dy^2 \pm n$ has at most four solutions. In $\mathbb{Q}(\sqrt{82})$ no congruence can prove what we want, and @exr:fcls-sqrt-82 uses the lemma. The lemma needs any unit greater than $1$, and T1 finds one with the continued fraction of $\sqrt d$. For fields of higher degree the role of $\varepsilon$ is played by the unit theorem of Chapter 7.
 
-So for a quadratic field a program can decide whether two ideals are in one class: $[\mathfrak{a}] = [\mathfrak{b}]$ exactly when $\mathfrak{a}\mathfrak{b}'$ is principal, where $\mathfrak{b}'$ is the conjugate ideal, since $\mathfrak{b}\mathfrak{b}' = (\operatorname{N}\mathfrak{b})$ (@lem:idfn-conjugate). The function `Classes` of our package goes through all ideals of norm at most $M_K$ and keeps one of each class. By @thm:fcls-finite no class is missed, so the length of its list is $h_K$. If the group $G$ of @alg:fcls-class-group has this order, then $G \cong \operatorname{Cl}(K)$ by @prop:fcls-search. This proves the answer. If $G$ is infinite or larger, the search size was too small, and the program doubles it.
+So for a quadratic field a program can decide whether two ideals are in one class: $[\mathfrak{a}] = [\mathfrak{b}]$ exactly when $\mathfrak{a}\mathfrak{b}'$ is principal, where $\mathfrak{b}'$ is the conjugate ideal, since $\mathfrak{b}\mathfrak{b}' = (\operatorname{N}\mathfrak{b})$ (@lem:idfn-conjugate). The function `Classes` of our package goes through all ideals of norm at most $M_K$ and keeps one of each class. By @thm:fcls-finite no class is missed, so the length of its list is $h_K$. If the group $G$ of @alg:fcls-class-group has this order, then $G \cong \operatorname{Cl}(K)$ by @prop:fcls-search. This proves the answer. If $G$ is infinite or larger, the search size was too small, and we double it. This comes to an end. The group $\Lambda$ is finitely generated, and each relation is a difference of two relations from elements of $\mathcal{O}_K$, because $\alpha = (\alpha\beta)/\beta$ with a suitable $\beta$ whose ideal is a product of our primes.
 
 For the $243$ quadratic fields with $\lvert d \rvert \leq 200$ the size $2$ is enough in $40$ cases, the size $4$ in $110$, the size $8$ in $202$ and the size $16$ in $242$. The last field needs the size $32$. The same class numbers come out of the reduced forms of Chapter 8, which know nothing of ideals.
 
 ## Larger discriminants
 
-@fig:fcls-growth shows the class numbers for the $305$ imaginary quadratic fields with $-1000 < d_K < 0$. The largest value is $h_K = 36$ at $d_K = -959$. The next ones are $33$ at $-839$, $32$ at $-791$ and $31$ at $-719$ and $-911$. But $d_K = -163$ has $h_K = 1$.
+@fig:fcls-growth shows the class numbers for the $305$ imaginary quadratic fields with $-1000 < d_K < 0$. The largest value is $h_K = 36$ at $d_K = -959$. The next ones are $33$ at $-839$, $32$ at $-791$ and $31$ at $-719$ and $-911$. But $d_K = -163$ has $h_K = 1$. Chapter 8 draws the same fields again and counts their classes with quadratic forms. Here we mark the fields whose class number is divisible by $3$, for which @thm:fcls-cubes in the next section says nothing.
 
 ::: figure fig:fcls-growth {fig=t2-fcls-growth width=0.9}
 The class numbers of the imaginary quadratic fields with $-1000 < d_K < 0$ against $\sqrt{\lvert d_K \rvert}$. The dark dots are the $84$ fields with $3 \mid h_K$. The line is $h = \sqrt{\lvert d_K\rvert}$. The last dot of height $1$ is $d_K = -163$.

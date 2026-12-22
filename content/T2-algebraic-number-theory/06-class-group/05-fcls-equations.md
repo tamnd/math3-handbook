@@ -20,7 +20,7 @@ Since $-d \equiv 2$ or $3 \pmod 4$, we have $\mathcal{O}_K = \mathbb{Z}[\sqrt{-d
 
 *The ideals $(\delta)$ and $(\delta')$ are coprime.* Let a prime $\mathfrak{p}$ over the prime number $p$ divide both. Then $\mathfrak{p}$ contains $y^3$ and $\delta - \delta' = 2\sqrt{-d}$, so $p$ divides $y$ and $\operatorname{N}(2\sqrt{-d}) = 4d$. Since $y$ is odd, $p$ is odd and divides $d$. Then $p$ divides $x^2 = y^3 - d$, so $p^2$ divides $x^2$ and $y^3$, and $p^2 \mid d$. But $d$ is squarefree.
 
-*A cube root.* The product of the coprime ideals $(\delta)$ and $(\delta')$ is $(y)^3$. So $(\delta) = \mathfrak{a}^3$ for an ideal $\mathfrak{a}$ (@prop:idfn-product-power). The ideal $\mathfrak{a}^3$ is principal and $3$ is prime to $h_K$. So $\mathfrak{a}$ is principal (@lem:idfn-power-principal). This is the only place where the proof uses the class number. Let $\mathfrak{a} = (\gamma)$. Then $\delta$ is a unit times $\gamma^3$. Since $d > 1$, the units of $\mathbb{Z}[\sqrt{-d}]$ are $1$ and $-1$ (@ex:nfld-quadratic-units), and both are cubes. So we can choose $\gamma = a + b\sqrt{-d}$ with $\delta = \gamma^3$.
+*A cube root.* The product of the coprime ideals $(\delta)$ and $(\delta')$ is $(y)^3$. So $(\delta) = \mathfrak{a}^3$ for an ideal $\mathfrak{a}$ (@prop:idfn-product-power). The ideal $\mathfrak{a}^3$ is principal and $3$ is prime to $h_K$. So $\mathfrak{a}$ is principal (@lem:idfn-power-principal). This is the only place where the proof uses the class number. Let $\mathfrak{a} = (\gamma)$. Then $\delta$ is a unit times $\gamma^3$. Since $d > 1$, a unit $u + v\sqrt{-d}$ of $\mathbb{Z}[\sqrt{-d}]$ has $u^2 + dv^2 = 1$, so $v = 0$. The units are $1$ and $-1$, and both are cubes. So we can choose $\gamma = a + b\sqrt{-d}$ with $\delta = \gamma^3$.
 
 *Two coefficients.* We expand:
 $$ x + \sqrt{-d} = (a + b\sqrt{-d})^3 = a(a^2 - 3b^2d) + b(3a^2 - b^2d)\sqrt{-d} . $$
@@ -83,9 +83,9 @@ The first row is the theorem of Fermat and Euler that T1 proves with a division 
 
 ## The cases that are left out
 
-Both hypotheses on $d$ are needed. For $16$ of the $79$ numbers, the first of them $d = 26$, $29$ and $38$, the class number is divisible by $3$. Then the ideal $\mathfrak{a}$ need not be principal. For $d = 26$ there are extra solutions, and @exr:fcls-fails-26 finds the wrong step.
+Neither hypothesis can be dropped, as $d = 26$ and $d = 11$ show. For $16$ of the $79$ numbers, the first of them $d = 26$, $29$ and $38$, the class number is divisible by $3$. Then the ideal $\mathfrak{a}$ need not be principal. For $d = 26$ there are extra solutions, and @exr:fcls-fails-26 finds the wrong step.
 
-For $d \equiv 3 \pmod 4$ the ring $\mathcal{O}_K$ is larger than $\mathbb{Z}[\sqrt{-d}]$, and $\gamma$ can have half integers as coordinates. If $d \equiv 3 \pmod 8$, the proof changes only in the last step.
+For $d \equiv 3 \pmod 4$ the ring $\mathcal{O}_K$ is larger than $\mathbb{Z}[\sqrt{-d}]$, and $\gamma$ can have half integers as coordinates. Let $d \equiv 3 \pmod 8$ and $d > 3$. Then a congruence modulo $8$ shows that $y$ is odd, the units are still $1$ and $-1$, and only the last step changes.
 
 ::: example ex:fcls-eleven (The equation $x^2 + 11 = y^3$)
 Here $h_K = 1$. If $y$ is even, then $x^2 \equiv -11 \equiv 5 \pmod 8$, which is impossible. So $y$ is odd, the ideals $(\delta)$ and $(\delta')$ are coprime as before, and $\delta = \gamma^3$ with $\gamma = \frac12(u + v\sqrt{-11})$, where $u$ and $v$ are both even or both odd. The coefficient of $\sqrt{-11}$ gives
