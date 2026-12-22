@@ -39,6 +39,6 @@ def plot(*axes):
         for i in range(8):
             for j in range(8):
                 x, y = (i + 0.5) / 8, (j + 0.5) / 8
-                p, q = (0.055 * float(v) for v in f(x, y))
+                p, q = (0.031 * float(v) for v in f(x, y))
                 ax.arrow((x - p, y - q), (x + p, y + q), color="accent", width=0.6)
         ax.label((0.5, 1), name, pos="above", size="footnotesize")

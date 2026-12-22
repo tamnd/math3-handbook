@@ -48,10 +48,10 @@ for e in (0.25, 0.6):
 
 ALT = ("Three panels. (a) Three bell-shaped curves with the same centre; the narrow one is the tallest. (b) A dashed "
        "graph with two jumps and a slope, and two smooth curves that round its corners, one more than the other. (c) The "
-       "graph of a cubic with two sets of dots, small and hollow, all lying on it.")
+       "graph of a cubic with dots in two colours, all lying on it.")
 
 
-@figure("g6-hodg-mollify", size=(FULL, 1.7), panels=3, aspect="auto", share=False, alt=ALT)
+@figure("g6-hodg-mollify", size=(FULL * 0.95, 1.7), panels=3, aspect="auto", share=False, alt=ALT)
 def plot(a, b, c):
     top = rho(0, 0.5)
     a.axes(-1.1, 1.1, 0, top * 1.05, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[], over=0.12)

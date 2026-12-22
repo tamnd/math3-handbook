@@ -48,7 +48,7 @@ def plot(ax):
         assert abs(abs(c + r - P) - k * abs(c + r - Q)) < 1e-12
         ax.circle((c, 0), r, color="muted", width=0.6, dash="dashed")
     ax.segment((0, -1.85), (0, 1.85), color="muted", width=0.6, dash="dashed")
-    S = np.exp(np.linspace(-6, 6, 97))
+    S = np.tan(np.linspace(0, math.pi / 2, 121)[1:-1])
     for t in ANGLES:
         ax.path([(Q, 0)] + [xy(flow(s, t)) for s in S] + [(P, 0)], color="accent", width=0.9)
         a, b = flow(1.13, t), flow(1.17, t)

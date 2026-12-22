@@ -25,7 +25,7 @@ $$ P_\varepsilon(w) = \langle \xi, \, \rho_\varepsilon(z - w) \, dx \rangle , \q
 If $\xi$ is a smooth form $P \, dx + Q \, dy$ on $D$, then $P_\varepsilon(w) = \int \rho_\varepsilon(z - w) P(z) \, dA(z)$, the average of $P$ over a disc of radius $\varepsilon$ with the weight $\rho_\varepsilon$. @fig:hodg-mollify shows such averages.
 
 ::: figure fig:hodg-mollify {fig=g6-hodg-mollify width=0.95}
-Averages with a radial weight, drawn along a line. (a) The weights $\rho_\varepsilon$ for three radii $\varepsilon$. (b) The averages of a rough function, a step plus a ramp, are smooth, and they change with $\varepsilon$. (c) The averages of the harmonic function $\operatorname{Re}(z^3 - z)$ along the real axis lie on the function itself for all $\varepsilon$, by the mean value theorem.
+Averages with a radial weight, drawn along a line. (a) The weights $\rho_\varepsilon$ for $\varepsilon = 0.5$, $0.7$ and $1$. (b) The averages of a rough function (dashed) for $\varepsilon = 0.25$ and $0.6$. They are smooth, and they change with $\varepsilon$. (c) The averages of the harmonic function $\operatorname{Re}(z^3 - z)$ for the same two radii lie on the function itself, by the mean value theorem.
 :::
 
 We use one fact about norms. Let $\varphi_n$ and $\varphi$ be smooth forms with supports in one compact set $K \subseteq D$, and let the coefficients of $\varphi_n$ converge uniformly to those of $\varphi$. Then $\| \varphi_n - \varphi \|^2$ is at most the area of $K$ in the chart times $\sup (|a_n - a|^2 + |b_n - b|^2)$, where $a_n, b_n$ and $a, b$ are the coefficients. So $\varphi_n \to \varphi$ in norm, and $\langle \xi, \varphi_n \rangle \to \langle \xi, \varphi \rangle$ by Cauchy-Schwarz. Two uses of it are:

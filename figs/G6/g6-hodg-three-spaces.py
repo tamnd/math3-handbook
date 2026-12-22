@@ -26,7 +26,7 @@ ALT = ("Three axes from one point 0: E to the right, the space of harmonic forms
 
 @figure("g6-hodg-three-spaces", size=(FULL * 0.62, 2.3), alt=ALT)
 def plot(ax):
-    ax.region([pr(p) for p in ((0, 0, 0), (1.85, 0, 0), (1.85, 0, 1.4), (0, 0, 1.4))], color="accent", k=0.9)
+    ax.region([pr(p) for p in ((0, 0, 0), (1.85, 0, 0), (1.85, 0, 1.4), (0, 0, 1.4))], color="series1", k=0.9)
     for end, name, pos in (((2.1, 0, 0), "E", "right"), ((0, 1.5, 0), r"E^\star", "below left"),
                            ((0, 0, 1.6), r"\mathcal{H}(X)", "above")):
         ax.arrow(pr((0, 0, 0)), pr(end), color="ink", width=0.7)
@@ -38,7 +38,7 @@ def plot(ax):
         ax.segment(pr(p), pr(q), color="muted", width=0.5, dash="dashed")
     ax.arrow(pr((0, 0, 0)), pr(OM), color="series2", width=1.2)
     ax.label(pr(OM), r"\omega", pos="right", size="footnotesize", color="series2")
-    for p, name, pos in (((e, 0, 0), "e", "below right"), ((0, s, 0), r"e^\star", "above left"), ((0, 0, h), "h", "left")):
+    for p, name, pos in (((e, 0, 0), "e", "below right"), ((0, s, 0), r"e^\star", "above left"), ((0, 0, h), "h", "above left")):
         ax.point(pr(p), r=1.6)
         ax.label(pr(p), name, pos=pos, size="footnotesize")
-    ax.label(pr((1.83, 0, 1.38)), r"d\omega = 0", pos="below left", size="footnotesize", color="accent")
+    ax.label(pr((1.83, 0, 1.38)), r"d\omega = 0", pos="below left", size="footnotesize", color="series1")

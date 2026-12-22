@@ -1,7 +1,7 @@
 """G6, Chapter 4, fig:hodg-bump. A cut off pole, its correction, and the harmonic difference, on the square torus.
 
 All three functions are drawn along the line y = 0.12 for x from -1/2 to 1/2. The cutoff function chi is 1 for
-|z| <= 0.2 and 0 for |z| >= 0.4, with a smooth step between. The harmonic function Re v = Re zeta(z) - pi x is known by
+|z| <= 0.15 and 0 for |z| >= 0.48, with a smooth step between. The harmonic function Re v = Re zeta(z) - pi x is known by
 ex:hodg-second-kind-torus, so the correction is Re u = Re(chi/z) - Re v. The program checks that Re u is harmonic near p
 by its mean over circles, where chi = 1.
 """
@@ -32,7 +32,7 @@ for z in (0.31 + 0.12j, -0.2 + 0.4j, 0.45 - 0.33j):
                     if (w := complex(m, n)) != 0)
     assert abs(dipole(z) - (d.real - math.pi * z.real)) < 1e-2
 
-R0, R1, Y = 0.2, 0.4, 0.12
+R0, R1, Y = 0.15, 0.48, 0.12
 
 
 def chi(r):
@@ -50,23 +50,23 @@ def corr(z):
     return cut(z) - dipole(z)
 
 
-C = 0.08 * np.exp(2j * math.pi * np.arange(64) / 64)
+C = 0.05 * np.exp(2j * math.pi * np.arange(64) / 64)
 for w in (0.05 + 0.03j, -0.04 + 0.06j):
     assert abs(np.mean(corr(w + C)) - corr(np.array(w))) < 1e-9
 XS = np.linspace(-0.5, 0.5, 241)
 Z = XS + 1j * Y
 
 ALT = ("Three graphs over the same interval. (a) A curve with a low and a high peak on the two sides of p, equal to 0 "
-       "near both ends. (b) A smooth curve that is close to 0 near p and has one bump on each side. (c) The difference: "
+       "near both ends. (b) A smooth wave of small height. (c) The difference: "
        "the same two peaks, and then a smooth descent to 0 at the ends.")
 
 
-@figure("g6-hodg-bump", size=(FULL * 0.98, 1.7), panels=3, aspect="auto", alt=ALT)
+@figure("g6-hodg-bump", size=(FULL * 0.95, 1.7), panels=3, aspect="auto", alt=ALT)
 def plot(a, b, c):
     for ax, f, name, col in ((a, cut, r"\operatorname{Re}(\chi / z)", "series1"),
                              (b, corr, r"\operatorname{Re} u", "series2"),
-                             (c, dipole, r"\operatorname{Re} v", "accent")):
+                             (c, dipole, r"\operatorname{Re} v", "series3")):
         ax.axes(-0.5, 0.5, -4.6, 4.6, xlabel="x", ylabel="", xticks=[-0.5, 0.5], xticklabels=[r"-\frac12", r"\frac12"],
-                yticks=[-4, 4], over=0.04)
+                yticks=[4], over=0.13)
         ax.curve(list(zip(XS, f(Z))), color=col, width=1.1)
-        ax.label((0.3, 4.0), name, pos="center", size="footnotesize", color=col)
+        ax.label((-0.29, 3.2), name, pos="center", size="footnotesize", color=col)

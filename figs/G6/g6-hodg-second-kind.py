@@ -108,4 +108,4 @@ def plot(ax):
     ax.label((0.5, 0), r"\operatorname{Re} v = 0", pos="right", size="footnotesize")
     ax.label((0.25, 0.5), r"\operatorname{Re} v > 0", pos="above", size="footnotesize", color="series1")
     ax.label((-0.25, 0.5), r"\operatorname{Re} v < 0", pos="above", size="footnotesize", color="series2")
-    ax.label((0, 0), "p", pos="above", size="footnotesize", gap=5, halo=True)
+    ax.label((0.052, 0), "p", pos="center", size="footnotesize")

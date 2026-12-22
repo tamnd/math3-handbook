@@ -91,7 +91,7 @@ for m, n in ((8, 0), (-8, 0), (6, 6), (0, 8), (-6, 7)):
     z = complex(m, n) * H
     assert abs(F[P0[0] + m, P0[1] + n] - C0 - (1 / z).real) < 0.25
 F -= C0
-LEVELS = [s * v for v in (0.35, 0.8, 1.4, 2.2, 3.4, 5.2, 8) for s in (1, -1)] + [0.0]
+LEVELS = [s * v for v in (0.12, 0.35, 0.8, 1.4, 2.2, 3.4, 5.2, 8) for s in (1, -1)]
 XS, YS = np.arange(N + NA + 1) * H, np.arange(N + NB + 1) * H
 
 
@@ -153,9 +153,9 @@ ALT = ("An L-shaped polygon. Its opposite sides carry the letters A, B, C and D 
 def plot(ax):
     L = [(0, 0), (1 + A, 0), (1 + A, 1), (1, 1), (1, 1 + B), (0, 1 + B)]
     for v, runs in CURVES.items():
-        col = "muted" if v == 0 else "series1" if v > 0 else "series2"
+        col = "series1" if v > 0 else "series2"
         for run in runs:
-            if len(run) > 3:
+            if len(run) > 60:
                 run = run[:1] + run[1:-1:2] + run[-1:]
             ax.path(run, color=col, width=0.6)
     ax.polygon(L, color="ink", width=1.0)
@@ -163,7 +163,7 @@ def plot(ax):
     ax.segment((0, 1), (0.03, 1), width=0.6)
     p = (P0[0] * H, P0[1] * H)
     ax.point(p, r=1.6)
-    ax.label(p, "p", pos="above", size="footnotesize", gap=9, halo=True)
+    ax.label((p[0] + 0.062, p[1]), "p", pos="center", size="footnotesize")
     for q, s, pos in (((0, 0.5), "A", "left"), ((1 + A, 0.5), "A", "right"), ((0, 1 + B / 2), "B", "left"),
                       ((1, 1 + B / 2), "B", "right"), ((0.5, 0), "C", "below"), ((0.5, 1 + B), "C", "above"),
                       ((1 + A / 2, 0), "D", "below"), ((1 + A / 2, 1), "D", "above")):
