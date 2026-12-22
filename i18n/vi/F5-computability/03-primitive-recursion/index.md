@@ -1,7 +1,7 @@
 ---
 title: "Hàm đệ quy nguyên thủy và hàm Ackermann"
 source: content/F5-computability/03-primitive-recursion/index.md
-source_hash: "69fcf74a"
+source_hash: "11f36974"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Chúng có phải là mọi hàm toàn phần tính được không? Không. @fi
 Các giá trị $A(m, n)$ của hàm Ackermann-Péter của @def:prec-ackermann với $m, n \le 4$. Mỗi hàng là hàng trước được lặp: $A(m + 1, n + 1) = A(m, A(m + 1, n))$. Các hàng $m = 0, 1, 2, 3$ là $n + 1$, $n + 2$, $2n + 3$ và $2^{n + 3} - 3$. Trong hàng $m = 4$, giá trị $A(4, n)$ là một tháp gồm $n + 3$ số hai, trừ đi $3$: $A(4, 0) = 2^{2^{2}} - 3 = 13$, $A(4, 1) = 2^{2^{2^{2}}} - 3 = 65\,533$, và $A(4, 2) = 2^{65\,536} - 3$ có $19\,729$ chữ số thập phân.
 :::
 
-Mục thứ nhất đặt ra các hàm ban đầu và phép hợp, và mục thứ hai thêm phép đệ quy nguyên thủy và chứng minh rằng mọi hàm được định nghĩa như vậy đều tính được. Mục thứ ba xây dựng các vị từ và phép tìm kiếm bị chặn, và chứng tỏ rằng các mã của Chương 1 là đệ quy nguyên thủy. Mục thứ tư đưa ra một ngôn ngữ lập trình, LOOP, trong đó số lượt của mỗi vòng lặp được cố định khi vào vòng, và chứng minh rằng nó tính đúng các hàm đệ quy nguyên thủy. Mục thứ năm cho phép một phép đệ quy nhìn vào mọi giá trị trước đó. Mục thứ sáu nghiên cứu hàm Ackermann-Péter: nó tính được, và nó tăng nhanh hơn mọi hàm đệ quy nguyên thủy. Mục thứ bảy chứng minh cùng loại kết quả đó bằng một lập luận đường chéo, và rút ra bài học dẫn tới các hàm bộ phận của Chương 4. Gói Go `examples/F5/prec` tính giá trị các hạng thức đệ quy nguyên thủy và đếm các lời gọi, chạy các chương trình LOOP, và tính hàm Ackermann-Péter bằng một ngăn xếp, để bạn tự kiểm tra được mỗi con số trong bài.
+Mục thứ nhất đặt ra các hàm ban đầu và phép hợp, và mục thứ hai thêm phép đệ quy nguyên thủy và chứng minh rằng mọi hàm được định nghĩa như vậy đều tính được. Mục thứ ba xây dựng các vị từ và phép tìm kiếm bị chặn, và chứng tỏ rằng các mã của Chương 1 là đệ quy nguyên thủy. Mục thứ tư đưa ra một ngôn ngữ lập trình, LOOP, trong đó số lượt của mỗi vòng lặp được cố định khi vào vòng, và chứng minh rằng nó tính đúng các hàm đệ quy nguyên thủy. Mục thứ năm cho phép một phép đệ quy nhìn vào mọi giá trị trước đó. Mục thứ sáu nghiên cứu hàm Ackermann-Péter: nó tính được, và nó tăng nhanh hơn mọi hàm đệ quy nguyên thủy. Mục thứ bảy chứng minh cùng loại kết quả đó bằng một lập luận đường chéo, và rút ra bài học dẫn tới các hàm bộ phận của Chương 4. Gói Go `examples/F5/prec` tính giá trị các hạng thức đệ quy nguyên thủy và đếm các lời gọi, chạy các chương trình LOOP, và tính hàm Ackermann-Péter bằng một ngăn xếp. Với nó, bạn có thể tự kiểm tra mỗi con số trong bài.
 
 ## Mục tiêu
 

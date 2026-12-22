@@ -92,7 +92,7 @@ grades: [1]
 prereqs: []
 pages: 150
 msc: [97F]
-status: planned
+status: released
 ```
 
 **Why read it.** You will learn to count anything you see, and to read and write numbers up to 100. You will add and subtract small numbers in your head. Every later book in this series builds on these skills.
@@ -118,7 +118,7 @@ grades: [1, 2]
 prereqs: [S1]
 pages: 170
 msc: [97F]
-status: planned
+status: released
 ```
 
 **Why read it.** You will add and subtract big numbers on paper, step by step, and check that your answer is right. You will also measure lengths, read a clock and count money.
@@ -144,7 +144,7 @@ grades: [2, 3]
 prereqs: [S2]
 pages: 200
 msc: [97F]
-status: planned
+status: released
 ```
 
 **Why read it.** Multiplying is a fast way to add equal groups. You will learn the times tables with their patterns, share things fairly, and solve stories with all four operations.
@@ -170,7 +170,7 @@ grades: [3, 4]
 prereqs: [S3]
 pages: 200
 msc: [97F]
-status: planned
+status: released
 ```
 
 **Why read it.** How many people live in your city? How far is the Moon? You will read and write numbers that large, and multiply and divide any whole numbers on paper.
@@ -196,7 +196,7 @@ grades: [3, 4, 5]
 prereqs: [S4]
 pages: 220
 msc: [97F]
-status: planned
+status: released
 ```
 
 **Why read it.** Half a cake, three quarters of an hour, two thirds of the class: fractions are numbers too, and they sit between the whole numbers. You will learn to compute with them and to see why each rule works.
@@ -222,7 +222,7 @@ grades: [4, 5]
 prereqs: [S5]
 pages: 200
 msc: [97F]
-status: planned
+status: released
 ```
 
 **Why read it.** Heights, race times and the prices in a shop use decimals. Sales and test scores use percent. You will compute with both and change from one form to another.
@@ -248,7 +248,7 @@ grades: [3, 4, 5]
 prereqs: [S6]
 pages: 220
 msc: [97G]
-status: planned
+status: released
 ```
 
 **Why read it.** How much fence goes around a garden? How much paint covers a wall? How much water fills a tank? You will measure angles and find the size of flat shapes and of boxes.
@@ -274,7 +274,7 @@ grades: [5]
 prereqs: [S7]
 pages: 180
 msc: [97H, 97K]
-status: planned
+status: released
 ```
 
 **Why read it.** Many things follow a hidden rule. You will find the rule, write it with a letter (this is the start of algebra), and draw it on a grid. You will also tell stories with data and say how likely something is.
@@ -302,7 +302,7 @@ grades: [6, 7]
 prereqs: [S8]
 pages: 260
 msc: [97F, 97M]
-status: planned
+status: released
 ```
 
 **Why read it.** Recipes, maps, speeds, prices per kilogram and price changes all use ratios. This is the mathematics that adults use most often in daily life, and it is the bridge from arithmetic to algebra.
@@ -328,7 +328,7 @@ grades: [6, 7]
 prereqs: [S8]
 pages: 240
 msc: [97F]
-status: planned
+status: released
 ```
 
 **Why read it.** Temperatures below zero, debts and depths under the sea need numbers less than zero. You will learn the rules for negative numbers and, for the first time, the reasons why the rules must be so.
@@ -354,7 +354,7 @@ grades: [6, 7, 8]
 prereqs: [S9, S10]
 pages: 300
 msc: [97H]
-status: planned
+status: released
 ```
 
 **Why read it.** You will turn a word problem into an equation, and solve the equation by steps that always work. After this volume, a problem that took a page of trial and error takes three lines.
@@ -380,7 +380,7 @@ grades: [7, 8]
 prereqs: [S11]
 pages: 300
 msc: [97G]
-status: planned
+status: released
 ```
 
 **Why read it.** You will slide, flip, turn and stretch shapes, find out why the angles of a triangle add up to 180°, prove the Pythagorean theorem with a picture, and measure distances that you cannot walk.
@@ -406,7 +406,7 @@ grades: [6, 7, 8]
 prereqs: [S9]
 pages: 240
 msc: [97K]
-status: planned
+status: released
 ```
 
 **Why read it.** You will ask a question, collect data, and find the story in the numbers. You will also learn how likely an event is, and check your answer with an experiment.
@@ -432,7 +432,7 @@ grades: [8]
 prereqs: [S12, S13]
 pages: 300
 msc: [97H]
-status: planned
+status: released
 ```
 
 **Why read it.** A taxi fare, a phone plan and a burning candle follow straight-line rules. You will read and write these rules, draw them, and solve two equations at once to find where two rules agree.
@@ -460,7 +460,7 @@ grades: [9]
 prereqs: [S14]
 pages: 360
 msc: [97H]
-status: planned
+status: released
 ```
 
 **Why read it.** Throw a ball and its path is a parabola. Quadratic equations answer the questions that linear ones cannot: the side of a field from its area, the highest point of a throw, the best price. This volume finishes the first course of algebra.
@@ -486,7 +486,7 @@ grades: [9, 10]
 prereqs: [S15]
 pages: 380
 msc: [97G]
-status: planned
+status: released
 ```
 
 **Why read it.** Geometry is where people first learned to prove. You will build chains of reasons from a few axioms to theorems that surprise you, such as the fact that the three altitudes of every triangle meet in one point.
@@ -512,7 +512,7 @@ grades: [10, 11]
 prereqs: [S15]
 pages: 340
 msc: [97H, 97I]
-status: planned
+status: released
 ```
 
 **Why read it.** Functions are the language of science. You will see a formula as a picture, change the picture by changing the formula, and read the roots and the shape of a graph from its formula.
@@ -538,7 +538,7 @@ grades: [10, 11]
 prereqs: [S17]
 pages: 280
 msc: [97I]
-status: planned
+status: released
 ```
 
 **Why read it.** Bacteria, savings, radioactive atoms and viral videos grow or shrink by multiplying. Logarithms turn multiplication into addition, and they answer the question "how long until it doubles?"
@@ -564,7 +564,7 @@ grades: [10, 11]
 prereqs: [S16, S17]
 pages: 340
 msc: [97G, 97I]
-status: planned
+status: released
 ```
 
 **Why read it.** You will measure the height of a mountain and the distance to a ship without going there, and describe every wave and every rotation with two functions, sine and cosine.
@@ -590,7 +590,7 @@ grades: [11]
 prereqs: [S18]
 pages: 280
 msc: [97I]
-status: planned
+status: released
 ```
 
 **Why read it.** Savings plans, loans and the growth of populations follow sequences. You will also meet the infinite for the first time: can infinitely many numbers add up to a finite number?
@@ -616,7 +616,7 @@ grades: [11, 12]
 prereqs: [S20]
 pages: 320
 msc: [97K]
-status: planned
+status: released
 ```
 
 **Why read it.** How many passwords of eight characters are there? How many ways to seat ten guests? What does a positive medical test tell you? Counting answers the first questions, and probability the last.
@@ -642,7 +642,7 @@ grades: [11, 12]
 prereqs: [S21]
 pages: 300
 msc: [97K]
-status: planned
+status: released
 ```
 
 **Why read it.** Polls, medical trials, sports and science make claims from data. You will learn when the data supports a claim and when it does not, and how sure you can be.
@@ -668,7 +668,7 @@ grades: [11, 12]
 prereqs: [S19, S20]
 pages: 320
 msc: [97G, 97H]
-status: planned
+status: released
 ```
 
 **Why read it.** Forces, velocities and moves in the plane are arrows that add. Complex numbers make every polynomial equation solvable and turn a rotation into a multiplication. Both are the first tools of physics and engineering.
@@ -694,7 +694,7 @@ grades: [12]
 prereqs: [S21, S23]
 pages: 340
 msc: [97I, 97G]
-status: planned
+status: released
 ```
 
 **Why read it.** This volume brings all the tools of school together and makes you ready for calculus. You meet the conic sections and the curves of polar coordinates, and you see, with numbers and pictures, the two questions that calculus answers: how steep is a curve, and how large is the area under it?

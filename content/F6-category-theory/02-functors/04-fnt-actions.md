@@ -16,6 +16,9 @@ Let $G$ be a group. A functor $F \colon \mathsf{B}G \to \mathsf{Set}$ is the sam
 The laws of a functor are $F(1) = 1_X$ and $F(gh) = F(g) \circ F(h)$. Applied to $x$, they read $1 \cdot x = x$ and $(gh) \cdot x = g \cdot (h \cdot x)$, the two axioms of an action. Each $F(g)$ is a bijection, with inverse $F(g^{-1})$, by @prop:fnt-preserves-iso.
 :::
 
+::: lean prop:fnt-actions
+:::
+
 @fig:fnt-action draws the action of $S_3$ on $\{1, 2, 3\}$ in this way. The functor sends the one object to the set of three points, and each element to the permutation that it is.
 
 ::: figure fig:fnt-action {fig=f6-fnt-action width=0.85}

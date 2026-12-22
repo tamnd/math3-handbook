@@ -1,7 +1,7 @@
 ---
 title: Định lý Montel
 source: content/N5-complex-analysis/10-riemann-mapping/02-rmt-montel.md
-source_hash: "56f9f666"
+source_hash: "a4069a95"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Trong $\mathbb{C}$ mọi dãy bị chặn đều có một dãy con hội tụ. 
 Cho $U$ mở. Một họ $\mathcal{F}$ các hàm trên $U$ là **bị chặn địa phương** nếu với mỗi tập compact $K \subseteq U$ có một số $M_K$ với $|f(z)| \le M_K$ với mọi $f \in \mathcal{F}$ và mọi $z \in K$.
 :::
 
+::: lean def:rmt-locally-bounded
+:::
+
 Điều này tương đương với việc đòi hỏi một cận gần mỗi điểm: mỗi $a \in U$ có một đĩa $D(a, r)$ trên đó mọi phần tử của $\mathcal{F}$ bị chặn bởi cùng một số. Thật vậy, một tập compact được phủ bởi hữu hạn đĩa như vậy. Một họ bị chặn trên toàn bộ $U$ bởi một số là một **họ bị chặn địa phương**, nhưng điều ngược lại sai. Họ $\{ n z^n : n \ge 1 \}$ trên $\mathbb{D}$ bị chặn bởi $\max_n n r^n$ trên $\bar D(0, r)$, và nó không bị chặn trên $\mathbb{D}$.
 
 ::: definition def:rmt-normal-family (Họ chuẩn tắc)
 Một họ $\mathcal{F} \subseteq H(U)$ là một **họ chuẩn tắc** nếu mọi dãy trong $\mathcal{F}$ có một dãy con hội tụ đều địa phương trên $U$.
+:::
+
+::: lean def:rmt-normal-family
 :::
 
 Giới hạn không nhất thiết thuộc $\mathcal{F}$, nhưng nó thuộc $H(U)$ theo @thm:cif-weierstrass. Theo ngôn ngữ không gian mêtric, $\mathcal{F}$ chuẩn tắc khi và chỉ khi bao đóng của nó trong $H(U)$ compact. Một số sách cũng cho phép các dãy con tiến tới $\infty$ đều địa phương. Ở đây ta không cho phép.
@@ -52,6 +58,9 @@ Một họ bị chặn địa phương $\mathcal{F} \subseteq H(U)$ là chuẩn 
 Cho $(f_k)$ là một dãy trong $\mathcal{F}$ và cho $(K_n)$ là một dãy vét cạn của $U$. Trên tập compact $K_1$ các hàm $f_k$ bị chặn bởi cùng một số và đồng liên tục theo @prop:rmt-equicontinuous. Khi đó các phần thực $\operatorname{Re} f_k$ trên $K_1$ là một họ bị chặn và đồng liên tục trong $C(K_1)$, nên theo định lý Arzelà-Ascoli (@thm:asc-arzela-ascoli) một dãy con của chúng hội tụ đều trên $K_1$. Áp dụng định lý một lần nữa cho các phần ảo của dãy con này. Kết quả là một dãy con $(f_{1, k})$ của $(f_k)$ hội tụ đều trên $K_1$.
 
 Tương tự, $(f_{1, k})$ có một dãy con $(f_{2, k})$ hội tụ đều trên $K_2$, và cứ thế. Dãy đường chéo $g_k = f_{k, k}$ là một dãy con của $(f_k)$, và từ chỉ số $n$ trở đi nó là một dãy con của $(f_{n, k})$, như trong @prop:asc-diagonal. Vậy $(g_k)$ hội tụ đều trên mọi $K_n$. Mọi tập con compact của $U$ nằm trong một $K_n$ nào đó, nên $(g_k)$ hội tụ đều địa phương. Giới hạn của nó chỉnh hình theo @thm:cif-weierstrass.
+:::
+
+::: lean thm:rmt-montel
 :::
 
 Ta gọi @thm:rmt-montel là **định lý Montel**. Nó cho tính compact miễn phí một khi đã biết một cận, và các cận trong định lý ánh xạ đến từ đĩa: một họ các ánh xạ vào $\mathbb{D}$ bị chặn bởi $1$. Điều ngược lại cũng đúng: một họ chuẩn tắc thì bị chặn địa phương (@exr:rmt-montel-converse). Vậy trong $H(U)$ một tập có bao đóng compact khi và chỉ khi nó bị chặn địa phương, giống như trong $\mathbb{C}^n$, nơi một tập có bao đóng compact khi và chỉ khi nó bị chặn.

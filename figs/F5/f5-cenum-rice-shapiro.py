@@ -5,7 +5,7 @@ program checks the values drawn for x = 0, ..., 9, that the first 0 is at x = 2,
 takes the value 0 while psi on {0, 1} does not.
 """
 
-from mhb.figlib import FULL, figure, tint
+from mhb.figlib import FILL, FULL, figure, tint
 
 N = 10
 PSI = [(x * x + 3) % 7 for x in range(N)]
@@ -21,8 +21,8 @@ ALT = ("Axes with x from 0 to 9 and values from 0 to 6. Dots mark psi(x) = (x^2 
 @figure("f5-cenum-rice-shapiro", size=(FULL * 0.9, 1.9), alt=ALT)
 def rice_shapiro(c):
     c.view(-1.0, 15.5, -1.3, 7.6)
-    c.path([(-0.4, -0.3), (2.4, -0.3), (2.4, 6.6), (-0.4, 6.6)], closed=True, color=None, fill=tint("accent", 0.88))
-    c.axes(0, N - 0.5, 0, 6.5, xlabel="x", ylabel="", xticks=range(N), yticks=range(0, 7, 2), over=0.4)
+    c.path([(-0.4, -0.3), (2.4, -0.3), (2.4, 6.6), (-0.4, 6.6)], closed=True, color=None, fill=tint("accent", 0.88), layer=FILL)
+    c.axes(0, N - 0.5, 0, 6.5, xlabel="x", ylabel="", xticks=range(N), yticks=range(0, 7, 2), over=0.4, halo=True)
     for x, y in enumerate(PSI):
         c.point((x, y), color="accent" if x <= FIRST else "ink", hollow=x > FIRST, r=2.0)
     c.circle((FIRST, 0), 0.45, color="accent", width=0.6)

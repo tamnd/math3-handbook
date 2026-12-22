@@ -22,6 +22,9 @@ So we may add such edges, and then add more with the new degrees, as long as the
 Let $G$ have $n$ vertices. Add an edge $uv$ between two vertices that are not adjacent with $\deg(u) + \deg(v) \ge n$, with the degrees in the current graph, as long as such a pair exists. The result is the **closure of a graph** $G$, written $\operatorname{cl}(G)$.
 :::
 
+::: lean def:ham-closure
+:::
+
 The definition depends on a choice of the order of the edges. The next proposition shows that the result does not.
 
 ::: proposition prop:ham-closure-unique (The closure is well defined)

@@ -10,6 +10,9 @@ V. G. Vizing proved in 1964 that every simple graph has $\chi'(G) \le \Delta(G) 
 Let $c$ be a partial edge coloring of $G$, and let $uv_0$ be an edge without a color. A **Vizing fan** at $u$ is a sequence $v_0, v_1, \dots, v_k$ of different neighbours of $u$ such that for $1 \le i \le k$ the edge $uv_i$ has a color, and this color is free at $v_{i-1}$. The fan is *maximal* if no neighbour of $u$ can be added at the end.
 :::
 
+::: lean def:ecol-fan
+:::
+
 @fig:ecol-fan shows a fan with $k = 2$. A maximal fan is easy to find. Start with $v_0$. While some edge $uw$ with $w$ not yet in the fan has a color that is free at the last vertex, add $w$.
 
 ::: figure fig:ecol-fan {fig=d3-ecol-fan width=0.5}
@@ -59,6 +62,9 @@ Every simple graph $G$ has $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
 
 ::: proof
 The lower bound is @eq:col-index-lower. For the upper bound, start with no colored edges and apply @thm:ecol-misra-gries once for each edge.
+:::
+
+::: lean thm:ecol-vizing
 :::
 
 The proof needs a simple graph: the fan uses different neighbours of $u$, one edge to each. @sec:ecol-multigraphs shows that multigraphs can need more colors.

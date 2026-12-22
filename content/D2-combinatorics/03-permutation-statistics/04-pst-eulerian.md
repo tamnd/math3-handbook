@@ -10,6 +10,9 @@ The number of descents does not have the distribution of the inversions. Its num
 For $1 \le k \le n$, the **Eulerian number** $A(n, k)$ is the number of permutations $w \in S_n$ with $\operatorname{des}(w) = k - 1$. The [Eulerian polynomial]{.idx} is $A_n(x) = \sum_{k=1}^{n} A(n, k) \, x^k$.
 :::
 
+::: lean def:pst-eulerian-number
+:::
+
 So $A_n(x) = \sum_{w \in S_n} x^{\operatorname{des}(w) + 1}$, the generating polynomial of $\operatorname{des} + 1$. The shift by one makes the identities below cleaner. We follow Knuth [@knuth1998, Section 5.1.3]; other books count by $\operatorname{des}(w) = k$ and shift the index. For $n = 3$ the permutation $123$ has no descent, $132$, $213$, $231$ and $312$ have one, and $321$ has two. So $A(3, 1) = 1$, $A(3, 2) = 4$, $A(3, 3) = 1$.
 
 ::: proposition prop:pst-eulerian-recurrence (The recurrence for the Eulerian numbers)

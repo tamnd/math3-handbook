@@ -1,7 +1,7 @@
 ---
 title: Các ma trận của một đồ thị
 source: content/D3-graph-theory/10-graphs-and-matrices/01-gmx-matrices.md
-source_hash: "81609a9b"
+source_hash: "5c8b92e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Các ma trận $A$ và $L$ là đối xứng. Vậy các trị riêng của chú
 
 ::: definition def:gmx-spectrum (Phổ của đồ thị)
 **Phổ của đồ thị** $G$ là danh sách $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_n$ các trị riêng của ma trận kề của nó, mỗi trị riêng xuất hiện số lần bằng bội của nó. Phổ Laplace là danh sách $\mu_1 \le \mu_2 \le \dots \le \mu_n$ các trị riêng của $L$.
+:::
+
+::: lean def:gmx-spectrum
 :::
 
 Một cách đánh số mới cho các đỉnh thay $A$ bởi $P^{\mathsf T}AP$ với một ma trận hoán vị $P$, và ma trận này có cùng các trị riêng. Vậy phổ chỉ phụ thuộc vào đồ thị. Tổng các trị riêng là vết, và các trị riêng của $A^k$ là các số $\lambda_i^k$. Vậy @eq:gmx-traces cho
@@ -62,6 +65,9 @@ Phổ của sáu đồ thị, mỗi phổ trên một đường thẳng từ $-3
 
 ::: definition def:gmx-cospectral (Đồ thị đồng phổ)
 Hai đồ thị là **đồ thị đồng phổ** nếu chúng có cùng phổ.
+:::
+
+::: lean def:gmx-cospectral
 :::
 
 Các đồ thị đẳng cấu thì đồng phổ. Chiều ngược lại sai. Hình sao $K_{1,4}$ có phổ $2, 0, 0, 0, -2$ theo @prop:gmx-spectra-examples. Chu trình $C_4$ có các trị riêng $2, 0, 0, -2$, và một đỉnh cô lập thêm trị riêng 0. Vậy $K_{1,4}$ và $C_4$ cùng một đỉnh thêm vào là đồng phổ, như @fig:gmx-cospectral cho thấy. Một đồ thị liên thông còn đồ thị kia thì không, và bậc của chúng khác nhau. Vậy phổ không cho biết một đồ thị có liên thông hay không. Nó cho biết $n$, $m$ và số tam giác. Phổ Laplace của hai đồ thị khác nhau: $0, 1, 1, 1, 5$ với hình sao và $0, 0, 2, 2, 4$ với đồ thị kia. Hai số 0 chỉ ra hai thành phần liên thông, theo @thm:laplacian-components.

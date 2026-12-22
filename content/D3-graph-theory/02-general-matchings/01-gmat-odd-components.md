@@ -26,6 +26,9 @@ $$ \operatorname{def}(G) = \max_{S \subseteq V(G)} \bigl( \operatorname{odd}(G -
 where $S$ runs over all sets of vertices, the empty set included.
 :::
 
+::: lean def:gmat-deficiency
+:::
+
 The empty set gives $\operatorname{def}(G) \ge \operatorname{odd}(G) \ge 0$. Tutte's condition says that $\operatorname{def}(G) = 0$.
 
 ::: proposition prop:gmat-deficiency-parity (The deficiency bound)

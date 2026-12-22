@@ -1,7 +1,7 @@
 ---
 title: Không gian H(U)
 source: content/N5-complex-analysis/10-riemann-mapping/01-rmt-space.md
-source_hash: "03abb252"
+source_hash: "12204fe6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:rmt-exhaustion (Dãy vét cạn bởi các tập compact)
 Một *dãy vét cạn* của tập mở $U$ là một dãy các tập compact $K_1, K_2, \dots$ có hợp bằng $U$ sao cho mỗi $K_n$ nằm trong phần trong của $K_{n+1}$.
+:::
+
+::: lean def:rmt-exhaustion
 :::
 
 Mọi tập mở $U \ne \mathbb{C}$ đều có một dãy vét cạn. Đặt

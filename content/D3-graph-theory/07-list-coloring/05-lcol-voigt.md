@@ -59,6 +59,9 @@ A planar bipartite graph has no triangle, so it is 4-choosable. A third method g
 An **orientation** of a graph $G$ is a directed graph $D$ on $V(G)$ that has, for each edge $uv$ of $G$, exactly one of the arcs $uv$ and $vu$, and no other arcs. We write $\deg^{+}_D(v)$ for the out-degree of $v$ in $D$.
 :::
 
+::: lean def:lcol-orientation
+:::
+
 The bound $\operatorname{ch}(G) \le \operatorname{col}(G)$ of @prop:lcol-choice-bounds uses an order of the vertices, and each vertex sees only the earlier ones. An orientation is a more general tool. Orient each edge from the later end to the earlier end. Then $\deg^{+}_D(v)$ is the number of earlier neighbours, and lists of size $\deg^{+}_D(v) + 1$ are enough. An orientation from an order has no directed cycle. Alon and Tarsi found a condition that allows directed cycles [@alon1992].
 
 An [Eulerian subgraph]{.idx} of $D$ is a set $F$ of arcs in which each vertex is the tail of as many arcs as it is the head of. The empty set is one. Call $F$ even or odd as $|F|$ is even or odd.

@@ -34,6 +34,9 @@ The **Turán density** of a graph $H$ is
 $$ \pi(H) = \lim_{n \to \infty} \frac{\operatorname{ex}(n, H)}{\binom{n}{2}} . $$
 :::
 
+::: lean def:tur-turan-density
+:::
+
 By @thm:tur-erdos-simonovits, $\pi(H) = 1 - \frac{1}{\chi(H) - 1}$ for every $H$ with an edge. So $\pi(K_3) = \pi(C_5) = \pi(\text{Petersen graph}) = \frac{1}{2}$, $\pi(K_4) = \frac{2}{3}$, and $\pi(H) = 0$ for bipartite $H$. The values $1 - 1/r$ are the only possible densities. @fig:tur-erdos-stone shows the densities for three graphs.
 
 ::: figure fig:tur-erdos-stone {fig=d3-tur-erdos-stone width=0.75}

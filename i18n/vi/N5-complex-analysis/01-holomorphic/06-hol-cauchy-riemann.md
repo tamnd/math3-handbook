@@ -1,7 +1,7 @@
 ---
 title: Các phương trình Cauchy-Riemann
 source: content/N5-complex-analysis/01-holomorphic/06-hol-cauchy-riemann.md
-source_hash: "f2e5b3aa"
+source_hash: "3bb5ce00"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Khi đó $f'(a) = u_x + i v_x = v_y - i u_y$, và định thức Jacobi tại $a
 Đồng nhất $h = s + it$ với vectơ $(s, t)$. Giả sử $f'(a) = c = p + iq$ tồn tại. Theo @prop:hol-linear-approximation, $f(a + h) = f(a) + ch + o(|h|)$, và $h \mapsto ch$ là tuyến tính. Vậy $f$ có đạo hàm toàn phần $h \mapsto ch$ tại $a$, với ma trận @eq:hol-rotation-matrix. Theo @thm:jacobian-represents-derivative, các phần tử của ma trận là các đạo hàm riêng: $u_x = p = v_y$ và $v_x = q = -u_y$.
 
 Ngược lại, giả sử đạo hàm toàn phần tồn tại và @eq:hol-cauchy-riemann đúng. Đặt $p = u_x(a)$ và $q = v_x(a)$. Khi đó ma trận Jacobi là $\begin{pmatrix} p & -q \\ q & p \end{pmatrix}$, nên đạo hàm toàn phần là $h \mapsto ch$ với $c = p + iq$. Theo định nghĩa của đạo hàm toàn phần, $|f(a + h) - f(a) - ch| / |h| \to 0$, và đó chính là @eq:hol-linear-approximation. Định thức bằng $p^2 + q^2 = |c|^2$.
+:::
+
+::: lean thm:hol-cauchy-riemann
 :::
 
 Các phương trình @eq:hol-cauchy-riemann là **các phương trình Cauchy-Riemann**. Chúng nói rằng đạo hàm thực là một phép quay và một phép co giãn. @fig:hol-small-square cho thấy điều này nghĩa là gì với một hình vuông nhỏ gần một điểm $z_0$: ảnh của nó qua $z^2$ gần với một hình vuông được quay một góc bằng một acgumen của $f'(z_0)$ và co giãn với hệ số $|f'(z_0)|$.
@@ -53,6 +56,9 @@ Các phương trình có một dạng ngắn gọn theo các biến $z = x + iy$
 ::: definition def:hol-wirtinger (Đạo hàm Wirtinger)
 Với một hàm $f$ có các đạo hàm riêng $f_x$ và $f_y$, các **đạo hàm Wirtinger** là
 $$ \frac{\partial f}{\partial z} = \frac12 \Big( \frac{\partial f}{\partial x} - i \frac{\partial f}{\partial y} \Big), \qquad \frac{\partial f}{\partial \bar z} = \frac12 \Big( \frac{\partial f}{\partial x} + i \frac{\partial f}{\partial y} \Big) . $$ {#eq:hol-wirtinger}
+:::
+
+::: lean def:hol-wirtinger
 :::
 
 Với $f = u + iv$, phần thực của $2\,\partial f / \partial \bar z$ là $u_x - v_y$ và phần ảo của nó là $u_y + v_x$. Vậy các phương trình Cauchy-Riemann là một phương trình phức duy nhất

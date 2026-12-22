@@ -1,7 +1,7 @@
 ---
 title: "Các trị riêng"
 source: content/D3-graph-theory/11-strongly-regular/02-srg-eigenvalues.md
-source_hash: "879a0ac3"
+source_hash: "e74f0a71"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ A^2 = kI + aA + c(J - I - A) . $$ {#eq:srg-matrix}
 
 ::: proof
 Phần tử của $A^2$ tại $(u, v)$ là số hành trình độ dài 2 từ $u$ tới $v$. Với $u = v$ đó là bậc của $u$. Với $u \ne v$ đó là số đỉnh kề chung của $u$ và $v$. Ma trận $J - I - A$ là ma trận kề của phần bù. Vậy ở vế phải, phần tử tại $(u, u)$ là $k$, phần tử tại một cặp kề nhau là $a$, và phần tử tại một cặp không kề nhau là $c$. Vậy hai vế bằng nhau đúng khi ba điều kiện của @def:srg-strongly-regular đều đúng.
+:::
+
+::: lean thm:srg-matrix-equation
 :::
 
 Vì $G$ là $k$-chính quy, $A\mathbf 1 = k\mathbf 1$, và $k$ là một trị riêng. Phương trình xác định các trị riêng còn lại.

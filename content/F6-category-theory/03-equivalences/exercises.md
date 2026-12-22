@@ -118,6 +118,9 @@ example {C D E : Type*} [Category C] [Category D] [Category E] (F : C ⥤ D) (G 
 Mathlib has this as `Functor.Faithful.comp`. Its structure `Equivalence`, written `C ≌ D`, holds the functors and the natural isomorphisms `unitIso` and `counitIso`.
 :::
 
+::: lean exr:eqv-lean-faithful
+:::
+
 ## Talk about it
 
 - Explain to a friend who knows linear algebra why "a matrix is the same as a linear map" is true and false. Which half is @prop:eqv-mat-not-iso, and which half is @thm:eqv-mat-vect?

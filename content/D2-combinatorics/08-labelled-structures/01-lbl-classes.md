@@ -11,6 +11,9 @@ A labelled object of size $n$ is an object built on the set $[n] = \{1, \dots, n
 $$ A(x) = \sum_{\alpha \in \mathcal{A}} \frac{x^{\lvert \alpha \rvert}}{\lvert \alpha \rvert !} = \sum_{n \ge 0} a_n \frac{x^n}{n!} . $$ {#eq:lbl-class-egf}
 :::
 
+::: lean def:lbl-labelled-class
+:::
+
 Here "built on $[n]$" has the meaning of the examples: a graph with the vertex set $[n]$, a word that uses each of $1, \dots, n$ once, a partition of the set $[n]$. In this chapter each class is labelled and each series is exponential, so we write $A(x)$ with no hat. The [[exponential-generating-function|exponential generating function]] is the one of D1, and only the point of view is new. As in Chapter 7, it is a sum over objects, and each object of size $n$ gives the term $x^n/n!$.
 
 The first labelled classes are these.

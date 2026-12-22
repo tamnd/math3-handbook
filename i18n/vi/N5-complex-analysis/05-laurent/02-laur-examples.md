@@ -1,7 +1,7 @@
 ---
 title: Tính chuỗi Laurent
 source: content/N5-complex-analysis/05-laurent/02-laur-examples.md
-source_hash: "247ba810"
+source_hash: "ffc08498"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ $$ \frac{z}{e^z - 1} + \frac{z}{2} = \frac{z}{2} \cdot \frac{e^z + 1}{e^z - 1} .
 Thay $z$ bằng $-z$ và nhân cả tử và mẫu của phân thức với $-e^z$. Vế phải không đổi, nên nó là một hàm chẵn. Chuỗi của nó không có lũy thừa lẻ, và các hệ số của nó là các hệ số của @eq:laur-bernoulli trừ tại $n = 1$. Vậy $B_n = 0$ với $n \ge 3$ lẻ.
 
 4. Đặt $z = 2iw$ trong hàm chẵn của phần 3. Vì $e^{2iw} + 1 = 2 e^{iw} \cos w$ và $e^{2iw} - 1 = 2i e^{iw} \sin w$ (@eq:cps-sin-cos-exp), nó trở thành $iw \cos w / (i \sin w) = w \cot w$. Chuỗi của nó là $\sum_k B_{2k} (2iw)^{2k}/(2k)!$, với $|2iw| < 2\pi$, tức là $|w| < \pi$. Chia cho $w$.
+:::
+
+::: lean prop:laur-bernoulli
 :::
 
 Phần 2 tính các số lần lượt từng số một. Với $n = 2$ nó cho $1 - \frac32 + 3B_2 = 0$, nên $B_2 = \frac16$. Với $n = 4$ nó cho $B_4 = -\frac{1}{30}$, và tiếp theo $B_6 = \frac{1}{42}$. Từ đó suy ra chuỗi Laurent @eq:laur-cot của $\cot z$ trên đĩa thủng $0 < |z| < \pi$. Trong lý thuyết số, cũng các số này cho các tổng $1^m + 2^m + \dots + N^m$, và Chương 12 dùng chúng để tìm các tổng $\sum 1/n^{2k}$.

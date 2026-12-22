@@ -1,7 +1,7 @@
 ---
 title: Cây phẳng
 source: content/D2-combinatorics/12-lagrange-inversion/03-lgi-plane-trees.md
-source_hash: "0b367206"
+source_hash: "37e276a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một cây phẳng có một thứ tự trên các con của mỗi nút. [Thứ 
 
 ::: definition def:lgi-lukasiewicz-word (Từ Łukasiewicz)
 **Từ Łukasiewicz** của một cây phẳng là dãy các số con của các nút của nó, theo thứ tự trước. Từ của một dãy các cây phẳng, tức là một [rừng phẳng]{.idx}, là phép ghép nối các từ của các cây của nó.
+:::
+
+::: lean def:lgi-lukasiewicz-word
 :::
 
 Một cây có $n$ nút có $n - 1$ cạnh, và mỗi cạnh nối một nút với cha của nó. Vậy các chữ của từ của nó có tổng $n - 1$. @fig:lgi-lukasiewicz cho thấy một cây có chín nút và từ $3\,0\,2\,0\,1\,0\,1\,1\,0$. Đọc từ từ bên trái, và ghi lại số $p_j$ các cây con còn phải đọc sau $j$ chữ. Lúc đầu $p_0 = 1$, là cả cây. Một chữ $c$ đọc một nút và mở ra $c$ cây con của nó, nên $p_j = p_{j-1} + c_j - 1$.
@@ -80,6 +83,9 @@ Một [cây m-phân]{.idx}, với $m \ge 1$, là một cây phẳng trong đó m
 ::: definition def:lgi-fuss-catalan (Số Fuss-Catalan)
 Với $m \ge 1$ và $n \ge 0$, **số Fuss-Catalan** là
 $$ C^{(m)}_n = \frac{1}{(m - 1) n + 1} \binom{mn}{n} . $$
+:::
+
+::: lean def:lgi-fuss-catalan
 :::
 
 Với $m = 2$, đây là các số Catalan $C_n$, và với $m = 3$, chúng là $1, 1, 3, 12, 55, 273, \dots$.

@@ -13,6 +13,9 @@ Let $G$ be a permutation group on a set with $n$ elements, and let $p_1, p_2, \d
 $$ Z(G) = \frac{1}{\lvert G \rvert} \sum_{g \in G} p_1^{m_1(g)} p_2^{m_2(g)} \cdots p_n^{m_n(g)} . $$
 :::
 
+::: lean def:pol-cycle-index
+:::
+
 Each element gives a monomial of degree $c(g)$, with weight $n$ when $p_j$ counts $j$. The identity gives $p_1^n$. The coefficients are positive rationals that add up to 1. With all $p_j = k$, each monomial becomes $k^{c(g)}$. So @eq:pol-colour-count says that the number of colourings of $X$ with $k$ colours up to $G$ is the value of $Z(G)$ at $p_1 = p_2 = \dots = k$.
 
 For the corners of a square under $D_4$, the identity gives $p_1^4$. The turns by one and three places are 4-cycles, and the turn by two places has two 2-cycles. Two reflections have axes through opposite corners, and they fix two corners and swap the other two. The other two reflections have axes through the midpoints of opposite sides, and they swap the corners in two pairs. So
@@ -53,6 +56,9 @@ where the sum runs over the cycle types $m$ with $\sum_j j \, m_j = n$.
 
 ::: proof
 Write a pattern of empty brackets: $m_1$ brackets with one place, then $m_2$ brackets with two places, and so on. Fill the $n$ places with the numbers $1, \dots, n$ in one of $n!$ orders, and read each bracket as a cycle. Each permutation of cycle type $m$ arises. It arises $z_m$ times: each cycle of length $j$ can start at any of its $j$ places, and the $m_j$ cycles of length $j$ can come in any of $m_j!$ orders.
+:::
+
+::: lean lem:pol-cycle-type-count
 :::
 
 For $n = 3$ the cycle types are $(3, 0, 0)$, $(1, 1, 0)$ and $(0, 0, 1)$, with $z_m = 6$, $2$ and $3$. So

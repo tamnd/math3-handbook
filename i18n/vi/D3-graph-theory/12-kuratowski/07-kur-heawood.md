@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị trên các mặt"
 source: content/D3-graph-theory/12-kuratowski/07-kur-heawood.md
-source_hash: "c428bb9e"
+source_hash: "78b36a98"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Vẽ một đồ thị trong mặt phẳng, và nhìn các cạnh tại một đ
 
 ::: definition def:kur-rotation-system (Hệ quay)
 Một **hệ quay** của một đồ thị $G$ là một cách chọn một thứ tự vòng của $N(v)$ cho mỗi đỉnh $v$. Một [cạnh định hướng]{.idx} là một cạnh có hướng, $(u, v)$ với một cạnh $uv$. Cạnh định hướng sau $(u, v)$ là $(v, w)$, trong đó $w$ đứng sau $u$ trong thứ tự vòng tại $v$. Một **đường đi mặt** là một chu trình các cạnh định hướng theo quy tắc này. Ta viết $f$ cho số đường đi mặt.
+:::
+
+::: lean def:kur-rotation-system
 :::
 
 Quy tắc này là một hoán vị của các cạnh định hướng: cạnh định hướng trước $(v, w)$ là $(u, v)$, trong đó $u$ đứng trước $w$ tại $v$. Vậy mỗi cạnh định hướng nằm trong đúng một đường đi mặt. @alg:kur-faces đi theo quy tắc này.

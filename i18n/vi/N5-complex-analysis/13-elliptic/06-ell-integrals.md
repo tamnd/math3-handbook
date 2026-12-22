@@ -1,7 +1,7 @@
 ---
 title: Tích phân eliptic và trung bình cộng-nhân
 source: content/N5-complex-analysis/13-elliptic/06-ell-integrals.md
-source_hash: "16d078ae"
+source_hash: "267b5279"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này cho thấy $\wp$ đảo ngược một tích phân eliptic như thế
 
 ::: definition def:ell-elliptic-integral (Tích phân eliptic)
 Một **tích phân eliptic** là một tích phân $\int R(t, \sqrt{p(t)}) \, dt$, trong đó $R$ là một hàm hữu tỉ hai biến và $p$ là một đa thức bậc $3$ hoặc $4$ với các nghiệm phân biệt.
+:::
+
+::: lean def:ell-elliptic-integral
 :::
 
 Tích phân $K$ của @eq:conf-k là một ví dụ, với $p(t) = (1 - t^2)(1 - k^2 t^2)$. Với $t = \sin \varphi$ nó trở thành
@@ -42,6 +45,9 @@ Chu kỳ $T$ của một con lắc dao động tới góc $\theta_0$, chia cho c
 Với $a \ge b > 0$, cho $a_0 = a$, $b_0 = b$ và
 $$ a_{n+1} = \frac{a_n + b_n}{2} , \qquad b_{n+1} = \sqrt{a_n b_n} . $$ {#eq:ell-agm}
 Giới hạn chung $M(a, b)$ của hai dãy là **trung bình cộng-nhân** của $a$ và $b$.
+:::
+
+::: lean def:ell-agm
 :::
 
 Giới hạn tồn tại. Theo bất đẳng thức giữa trung bình cộng và trung bình nhân, $b_n \le b_{n+1} \le a_{n+1} \le a_n$. Vậy $(a_n)$ giảm, $(b_n)$ tăng, và cả hai hội tụ. Ngoài ra

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.14pt" height="132.15pt" viewBox="0 0 366.14 132.15">
 <!-- figure f5-kolm-kraft from figs/F5/f5-kolm-kraft.py, function kraft; fig:kolm-kraft -->
-<metadata id="m3-figure">{"name": "f5-kolm-kraft", "source": "figs/F5/f5-kolm-kraft.py", "function": "kraft", "labels": ["fig:kolm-kraft"], "sha256": "0de8c2383620b103686ee88da18ec4b3867c3ae02dbbb81aa37988dc6bc58c66", "alt": "A binary tree drawn down from its root, left for 0 and right for 1. Its leaves are the seven codes 0, 100, 101, 11000, 11001, 11010 and 11011, and the node 111 is drawn dashed for the codes of e from 7 on. Below the tree a bar for the interval from 0 to 1, cut into the intervals of the leaves: one half for 0, two eighths, four thirty-seconds. Together they cover 7/8, and the last eighth belongs to 111."}</metadata>
+<metadata id="m3-figure">{"name": "f5-kolm-kraft", "source": "figs/F5/f5-kolm-kraft.py", "function": "kraft", "labels": ["fig:kolm-kraft"], "sha256": "08ca7b0e12f37664be4e2f47c7440bea0804b3d06bc13ed272938c3867bfaa36", "alt": "A binary tree drawn down from its root, left for 0 and right for 1. Its leaves are the seven codes 0, 100, 101, 11000, 11001, 11010 and 11011, and the node 111 is drawn dashed for the codes of e from 7 on. Below the tree a bar for the interval from 0 to 1, cut into the intervals of the leaves: one half for 0, two eighths, four thirty-seconds. Together they cover 7/8, and the last eighth belongs to 111."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,6 +90,7 @@
 <use xlink:href="#glyph-0-0" x="241.756" y="63.315"/>
 <use xlink:href="#glyph-0-1" x="245.435" y="63.315"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 343.67 57.53 L 310.71 57.53 C 310.16 57.53 309.72 57.97 309.72 58.52 L 309.72 64.43 C 309.72 64.97 310.16 65.42 310.71 65.42 L 343.67 65.42 C 344.22 65.42 344.66 64.97 344.66 64.43 L 344.66 58.52 C 344.66 57.97 344.22 57.53 343.67 57.53 Z M 343.67 57.53 "/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-1" x="311.205" y="63.315"/>
 <use xlink:href="#glyph-0-1" x="314.884" y="63.315"/>

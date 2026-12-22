@@ -1,0 +1,12 @@
+key: proctor1982
+type: article
+authors: [Robert A. Proctor]
+title: "Solution of Two Difficult Combinatorial Problems with Linear Algebra"
+journal: The American Mathematical Monthly
+volume: 89
+number: 10
+year: 1982
+pages: "721-734"
+doi: 10.1080/00029890.1982.11995524
+open: false
+note: Proves the unimodality and the antichain theorem for the partitions in a box with explicit linear operators and no algebraic geometry.

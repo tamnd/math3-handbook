@@ -1,7 +1,7 @@
 ---
 title: q-số nguyên và q-giai thừa
 source: content/D2-combinatorics/04-q-analogues/01-qan-integers.md
-source_hash: "fb1bead3"
+source_hash: "79e50fb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ [n]_q = 1 + q + q^2 + \dots + q^{n-1} , $$ {#eq:qan-q-integer}
 với $[0]_q = 0$.
 :::
 
+::: lean def:qan-q-integer
+:::
+
 Vậy $[1]_q = 1$, $[2]_q = 1 + q$ và $[3]_q = 1 + q + q^2$. Tại $q = 1$ mỗi số hạng trong $n$ số hạng bằng 1, nên $[n]_1 = n$. Với $q \ne 1$ tổng của cấp số nhân cho
 $$ [n]_q = \frac{1 - q^n}{1 - q} = \frac{q^n - 1}{q - 1} . $$ {#eq:qan-q-integer-quotient}
 Thương có dạng $0/0$ tại $q = 1$, còn tổng @eq:qan-q-integer không gặp vấn đề gì ở đó. Vì vậy ta định nghĩa $[n]_q$ bằng tổng và dùng thương khi $q \ne 1$.
@@ -36,6 +39,9 @@ Tại $q = 2$ thương @eq:qan-q-integer-quotient bằng $2^n - 1$, và tại m�
 Với một số nguyên $n \ge 0$, **q-giai thừa** là tích
 $$ [n]_q! = [1]_q \, [2]_q \cdots [n]_q , $$ {#eq:qan-q-factorial}
 với $[0]_q! = 1$.
+:::
+
+::: lean def:qan-q-factorial
 :::
 
 Các giá trị đầu tiên là

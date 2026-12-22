@@ -12,6 +12,9 @@ Most coefficients are 0, the others are $\pm 1$, and the signs come in pairs. Th
 For an integer $k \ge 1$, the **pentagonal number** with index $k$ is $k(3k - 1)/2$. For every integer $k$, the numbers $k(3k - 1)/2$ are the generalized pentagonal numbers.
 :::
 
+::: lean def:ptid-pentagonal-number
+:::
+
 The pentagonal numbers are $1, 5, 12, 22, 35, \dots$. They count the dots in the nested pentagons of @fig:ptid-pentagonal-numbers. The pentagon with index $k$ has $k$ dots on each side, and it adds $3k - 2$ new dots to the pentagon before it, so the total is $1 + 4 + 7 + \dots + (3k - 2) = k(3k - 1)/2$. For $k = -j$ with $j \ge 1$ the formula gives $j(3j + 1)/2$, so the generalized pentagonal numbers are
 $$ 0, 1, 2, 5, 7, 12, 15, 22, 26, 35, 40, \dots , $$
 the values at $k = 0, 1, -1, 2, -2, 3, -3, \dots$. Two different integers $k$ and $j$ never give the same value: $k(3k - 1) = j(3j - 1)$ means $(k - j)(3k + 3j - 1) = 0$, and $3k + 3j - 1 \ne 0$.
@@ -23,6 +26,9 @@ The pentagonal numbers $1, 5, 12, 22$ as nested pentagons of dots. All the penta
 ::: theorem thm:ptid-pentagonal (Euler's pentagonal number theorem)
 As formal power series in $q$,
 $$ \prod_{j \ge 1} (1 - q^j) = \sum_{k = -\infty}^{\infty} (-1)^k q^{k(3k-1)/2} = 1 + \sum_{k \ge 1} (-1)^k \bigl( q^{k(3k-1)/2} + q^{k(3k+1)/2} \bigr) . $$ {#eq:ptid-pentagonal}
+:::
+
+::: lean thm:ptid-pentagonal
 :::
 
 This is the **pentagonal number theorem**. The coefficient of $q^n$ in $(q; q)_\infty$ is $(-1)^k$ when $n = k(3k - 1)/2$ for an integer $k$, and 0 for the other $n$. Only one $k$ can occur, since the generalized pentagonal numbers are distinct. On the right of @eq:ptid-pentagonal, only the terms with $|k| \le n$ affect the coefficient of $q^n$, so the sum is a formal power series.

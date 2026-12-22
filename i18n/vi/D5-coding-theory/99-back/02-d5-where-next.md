@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ bạn có thể dựng một mã tuyến tính, tìm khoảng cách của nó và giải mã nó bằng hội chứng, và bạn có thể nói nó tới gần các chặn đến mức nào. Bạn có thể xem một mã cyclic là một iđêan, và giải mã một mã Reed-Solomon tới một nửa khoảng cách bằng cách tìm đa thức có các nghiệm đánh dấu các lỗi. Bạn có thể tính các trọng số của một mã đối ngẫu bằng đồng nhất thức MacWilliams và tìm các thiết kế trong các từ của một mã. Bạn có thể giải mã một mã giãn nở trong thời gian tuyến tính. Bạn đã đọc chứng minh thuật toán Guruswami-Sudan, thuật toán vượt quá một nửa khoảng cách và trả về một danh sách ngắn. Các kỹ năng này mở ra nhiều con đường.
+Bây giờ bạn có thể dựng một mã tuyến tính, tìm khoảng cách của nó và giải mã nó bằng hội chứng, và bạn có thể nói nó tới gần các cận đến mức nào. Bạn có thể xem một mã cyclic là một iđêan, và giải mã một mã Reed-Solomon tới một nửa khoảng cách bằng cách tìm đa thức có các nghiệm đánh dấu các lỗi. Bạn có thể tính các trọng số của một mã đối ngẫu bằng đồng nhất thức MacWilliams và tìm các thiết kế trong các từ của một mã. Bạn có thể giải mã một mã giãn nở trong thời gian tuyến tính. Bạn đã đọc chứng minh thuật toán Guruswami-Sudan, thuật toán vượt quá một nửa khoảng cách và trả về một danh sách ngắn. Các kỹ năng này mở ra nhiều con đường.
 
 ## P19 Lý thuyết mã hiện đại
 
@@ -30,7 +30,7 @@ Hai cuốn sách về sau bắt đầu từ D16. D22 Lý thuyết đồ thị ph
 
 ## Song song với cuốn sách này
 
-P5 Lý thuyết thông tin trình bày entropy và dung lượng kênh, và chứng minh định lý Shannon cho mọi kênh rời rạc không nhớ; Chương 1 đã chứng minh nó cho một kênh. D4 Phương pháp xác suất chứng minh chặn Gilbert-Varshamov bằng cách xóa các từ khỏi một mã ngẫu nhiên, còn Chương 4 chọn từng từ một. G2 Hình học cổ điển trình bày các mặt phẳng xạ ảnh hữu hạn, mà Chương 3 và 11 đã gặp dưới dạng bảy bộ ba của mã Hamming. T1 Lý thuyết số sơ cấp chứng minh các sự kiện về bình phương theo modulo một số nguyên tố mà Mục 6.6 đã phát biểu. A8 Biểu diễn của nhóm hữu hạn trình bày các đặc trưng của mọi nhóm hữu hạn, còn Chương 10 đã dùng các đặc trưng của nhóm cộng của một trường.
+P5 Lý thuyết thông tin trình bày entropy và dung lượng kênh, và chứng minh định lý Shannon cho mọi kênh rời rạc không nhớ; Chương 1 đã chứng minh nó cho một kênh. D4 Phương pháp xác suất chứng minh cận Gilbert-Varshamov bằng cách xóa các từ khỏi một mã ngẫu nhiên, còn Chương 4 chọn từng từ một. G2 Hình học cổ điển trình bày các mặt phẳng xạ ảnh hữu hạn, mà Chương 3 và 11 đã gặp dưới dạng bảy bộ ba của mã Hamming. T1 Lý thuyết số sơ cấp chứng minh các sự kiện về bình phương theo modulo một số nguyên tố mà Mục 6.6 đã phát biểu. A8 Biểu diễn của nhóm hữu hạn trình bày các đặc trưng của mọi nhóm hữu hạn, còn Chương 10 đã dùng các đặc trưng của nhóm cộng của một trường.
 
 ## Sách
 

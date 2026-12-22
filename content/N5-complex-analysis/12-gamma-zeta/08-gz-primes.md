@@ -26,11 +26,17 @@ $$ |P(\sigma)| \le \frac{8}{(\sigma - 1)^3} \cdot C^4 (\sigma - 1)^4 \cdot C' = 
 which tends to $0$ as $\sigma \to 1^+$. This contradicts $|P(\sigma)| \ge 1$.
 :::
 
+::: lean thm:gz-no-zeros-line
+:::
+
 ## The prime number theorem
 
 ::: theorem thm:gz-prime-number (Prime number theorem)
 As $x \to \infty$,
 $$ \pi(x) \sim \frac{x}{\ln x} , \quad \text{that is,} \quad \lim_{x \to \infty} \frac{\pi(x) \ln x}{x} = 1 . $$
+:::
+
+::: lean thm:gz-prime-number
 :::
 
 Hadamard [@hadamard1896] and de la Vallée Poussin [@vallee1896] proved it in 1896, independently. Both proofs rest on @thm:gz-no-zeros-line, together with bounds for $\zeta$ near the line $\operatorname{Re} s = 1$ and a contour integral of $\zeta'(s)/\zeta(s)$. The volume on analytic number theory gives a complete proof. At $x = 10^6$, $\pi(x) = 78498$ and $x / \ln x \approx 72382$, so the ratio is $1.08$. It tends to $1$ slowly.

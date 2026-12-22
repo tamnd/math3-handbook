@@ -12,6 +12,9 @@ $$ \sum_{a \in A} \operatorname{sgn} a = \lvert A^+ \rvert - \lvert A^- \rvert ,
 where $A^+$ and $A^-$ are the elements with the sign $1$ and with the sign $-1$.
 :::
 
+::: lean def:invol-signed-set
+:::
+
 For a signed set of subsets of $[n]$ the usual sign is $(-1)^{\lvert S \rvert}$. With this sign, the signed sum of all subsets of $[n]$ is $\sum_k (-1)^k \binom{n}{k}$, which is $(1 - 1)^n = 0$ for $n \ge 1$ by @eq:bin-alternating. A signed set can also carry a weight, and then its generating function is $\sum_{a} \operatorname{sgn}(a)\, x^{w(a)}$, a series with integer coefficients of either sign.
 
 ## Involutions that reverse the sign
@@ -19,6 +22,9 @@ For a signed set of subsets of $[n]$ the usual sign is $(-1)^{\lvert S \rvert}$.
 ::: definition def:invol-sign-reversing (Sign-reversing involution)
 An **involution** of a set $A$ is a map $\iota: A \to A$ with $\iota(\iota(a)) = a$ for every $a \in A$. An element with $\iota(a) = a$ is a [fixed point]{.idx} of $\iota$, and $\operatorname{Fix} \iota$ is the set of the fixed points. If $A$ is a signed set, $\iota$ is a **sign-reversing involution** when
 $$ \operatorname{sgn} \iota(a) = -\operatorname{sgn} a \qquad \text{for every } a \notin \operatorname{Fix} \iota . $$
+:::
+
+::: lean def:invol-sign-reversing
 :::
 
 An involution is a bijection, since it is its own inverse. It splits $A$ into the fixed points and the pairs $\{a, \iota(a)\}$ with $a \neq \iota(a)$. When $\iota$ reverses signs, each pair holds one positive and one negative element.
@@ -31,6 +37,9 @@ If $A$ also has a weight and $w(\iota(a)) = w(a)$ for all $a$, the same holds wi
 
 ::: proof
 The set $A \setminus \operatorname{Fix} \iota$ is a disjoint union of pairs $\{a, \iota(a)\}$. In each pair the two signs are opposite, so the pair adds $\operatorname{sgn} a + \operatorname{sgn} \iota(a) = 0$ to the sum. With a weight, the pair adds $(\operatorname{sgn} a + \operatorname{sgn} \iota(a))\,x^{w(a)} = 0$, because both elements have the same weight. Only the fixed points remain.
+:::
+
+::: lean thm:invol-signed-sum
 :::
 
 The theorem turns an algebraic question into a search: to evaluate an alternating sum, find a set that it counts with signs, and an involution that cancels as much as it can. A good involution leaves few fixed points, all of one sign. The first example has no fixed points at all.
@@ -50,6 +59,9 @@ $$ \sum_{k=0}^{m} (-1)^k \binom{n}{k} = (-1)^m \binom{n-1}{m} . $$ {#eq:invol-al
 Let $A$ be the set of subsets $S \subseteq [n]$ with $\lvert S \rvert \le m$, with the sign $(-1)^{\lvert S \rvert}$. Its signed sum is the left side. Toggle $n$ when the result stays in $A$:
 $$ \iota(S) = \begin{cases} S \triangle \{n\} & \text{if } \lvert S \triangle \{n\} \rvert \le m , \\ S & \text{otherwise.} \end{cases} $$
 If $\iota(S) = S \triangle \{n\} = T$, then $T \triangle \{n\} = S$ is in $A$, so $\iota(T) = S$. So $\iota$ is an involution, and it changes the size by one off its fixed points. A set $S$ is fixed exactly when adding $n$ would give $m + 1$ elements, that is, when $n \notin S$ and $\lvert S \rvert = m$. These are the $m$-subsets of $[n - 1]$, each with the sign $(-1)^m$. Now apply @thm:invol-signed-sum.
+:::
+
+::: lean prop:invol-alternating-binomial
 :::
 
 @fig:invol-pairing draws the proof for $n = 4$ and $m = 2$. The sum $1 - 4 + 6 = 3$ is the number of circled sets.

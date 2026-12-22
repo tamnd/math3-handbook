@@ -30,6 +30,9 @@ If each $f_n$ is continuous on $E$, then $f$ is continuous on $E$.
 For each $z$ the series converges absolutely by comparison with $\sum M_n$. The tail of $\sum f_k(z)$ after $n$ terms has modulus at most $\sum_{k > n} M_k$, which gives @eq:cps-m-test. The right side does not depend on $z$ and tends to $0$, so the convergence is uniform. The last claim follows from @thm:nsp-uniform-limit.
 :::
 
+::: lean prop:cps-m-test
+:::
+
 The M-test asks for absolute bounds. It cannot see a series that converges uniformly only because its terms cancel, and @exr:cps-fejer gives such a series. For power series, however, the M-test is the main tool.
 
 ::: pitfall pit:cps-uniform-open

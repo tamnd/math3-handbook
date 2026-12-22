@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/06-transfer-matrix/exercises.md
-source_hash: "4b5f9a92"
+source_hash: "80e5812f"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Một từ vòng độ dài $n$ là một từ $a_1 \cdots a_n$ trong đó $a_n$
 
 1. Dựng một ôtômat hữu hạn với các trạng thái 0, 1 và 2, số dư modulo 3 của số đã đọc đến lúc đó, chấp nhận các bội của 3.
 2. Chứng tỏ rằng số từ độ dài $n$ mà nó chấp nhận là $(2^n + 2)/3$ với $n$ chẵn và $(2^n + 1)/3$ với $n$ lẻ.
+:::
+
+::: lean exr:tfm-multiples-of-three
 :::
 
 ::: exercise exr:tfm-short-patterns {level=2}

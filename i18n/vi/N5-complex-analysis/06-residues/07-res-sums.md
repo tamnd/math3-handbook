@@ -1,7 +1,7 @@
 ---
 title: Tổng của chuỗi
 source: content/N5-complex-analysis/06-residues/07-res-sums.md
-source_hash: "b2406877"
+source_hash: "b54b1941"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ \sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 
 ::: proof
 Áp dụng @thm:res-series-sum cho $f(z) = \frac{1}{z^2}$, có cực điểm duy nhất là $0$. Theo @sec:res-residues, thặng dư của $\frac{\pi \cot \pi z}{z^2}$ tại $0$ là $-\frac{\pi^2}{3}$, từ @eq:res-cot-series. Vậy $\sum_{n \ne 0} \frac{1}{n^2} = \frac{\pi^2}{3}$, và các số hạng với $n$ và $-n$ bằng nhau.
+:::
+
+::: lean prop:res-basel
 :::
 
 @fig:res-basel cho thấy chuỗi hội tụ chậm như thế nào. Sai số sau $N$ số hạng là $\sum_{n > N} \frac{1}{n^2}$, nằm giữa $\frac{1}{N + 1}$ và $\frac{1}{N}$ theo tiêu chuẩn tích phân của N1. Phép tính thặng dư cho ngay giới hạn.

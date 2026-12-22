@@ -1,7 +1,7 @@
 ---
 title: Vật lý trong mặt phẳng
 source: content/N5-complex-analysis/08-harmonic/07-harm-physics.md
-source_hash: "260edf12"
+source_hash: "1bde637d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Mô hình thứ ba là dòng chảy lý tưởng. Một dòng chảy phẳng v�
 
 ::: definition def:harm-complex-potential (Thế phức)
 Cho $\varphi$ điều hòa trên một miền $U$, và cho $\psi$ là một liên hợp điều hòa của $\varphi$. Hàm chỉnh hình $\Phi = \varphi + i\psi$ là **thế phức** của dòng chảy với trường vận tốc $\nabla \varphi$. Hàm $\varphi$ là thế vận tốc, và $\psi$ là hàm dòng.
+:::
+
+::: lean def:harm-complex-potential
 :::
 
 Vận tốc, như một số phức, là $v = \varphi_x + i\varphi_y$. Các phương trình Cauchy-Riemann cho $\Phi' = \varphi_x + i\psi_x = \varphi_x - i\varphi_y$. Vậy

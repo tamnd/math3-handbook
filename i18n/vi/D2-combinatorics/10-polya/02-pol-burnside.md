@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Burnside
 source: content/D2-combinatorics/10-polya/02-pol-burnside.md
-source_hash: "a44b01ff"
+source_hash: "fc630490"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \frac{1}{\lvert G \rvert} \sum_{g \in G} \operatorname{fix}(g) . $$ {#eq:pol-
 Đếm các cặp $(g, y)$ với $g \in G$, $y \in Y$ và $g \cdot y = y$. Với một $g$ cố định có $\operatorname{fix}(g)$ cặp như vậy, nên số các cặp là $\sum_g \operatorname{fix}(g)$. Với một $y$ cố định có $\lvert G_y \rvert$ cặp. Theo @thm:pol-orbit-stabilizer, $\lvert G_y \rvert = \lvert G \rvert / \lvert G \cdot y \rvert$. Lấy tổng trên các điểm $y$ của một quỹ đạo $O$: mỗi số hạng bằng $\lvert G \rvert / \lvert O \rvert$, và có $\lvert O \rvert$ số hạng, nên quỹ đạo cho $\lvert G \rvert$. Do đó số các cặp bằng $\lvert G \rvert$ nhân với số các quỹ đạo.
 :::
 
+::: lean thm:pol-burnside
+:::
+
 Nói theo lời của bổ đề, số các quỹ đạo là trung bình số điểm bất động của một phần tử của $G$. Với các vòng cổ của @fig:pol-necklace-orbits, phép xoay $e$ giữ cố định cả 16 từ, $\rho^2$ giữ cố định 4 từ $0000$, $0101$, $1010$ và $1111$, và $\rho$ và $\rho^3$ mỗi phép giữ cố định $0000$ và $1111$. Trung bình là $(16 + 2 + 4 + 2)/4 = 6$.
 
 Với các cách tô màu, các điểm bất động dễ đếm.
@@ -33,6 +36,9 @@ Cho $g$ là một hoán vị của $X$ có $c(g)$ chu trình, và cho $K$ là m�
 Theo @eq:pol-colouring-action, $g \cdot f = f$ nghĩa là $f \circ g^{-1} = f$, tương đương với $f \circ g = f$. Vậy $f(g(x)) = f(x)$ với mọi $x$, và $f$ nhận cùng một giá trị trên $x, g(x), g^2(x), \dots$, chu trình của $x$. Ngược lại, một cách tô màu hằng trên các chu trình thỏa mãn $f(g(x)) = f(x)$. Một cách tô màu hằng trên các chu trình là một cách chọn một màu cho mỗi chu trình trong $c(g)$ chu trình.
 :::
 
+::: lean lem:pol-fixed-colourings
+:::
+
 Vậy số các cách tô màu $X$ bằng $k$ màu sai khác $G$ là
 $$ \frac{1}{\lvert G \rvert} \sum_{g \in G} k^{c(g)} . $$ {#eq:pol-colour-count}
 Với hình lập phương, một phép quay $90$ độ quanh trục thẳng đứng có các chu trình $\{\text{mặt trên}\}$, $\{\text{mặt dưới}\}$ và 4 mặt bên, nên nó giữ cố định $2^3 = 8$ trong 64 cách tô bằng hai màu. @sec:pol-cycle-index tìm các chu trình của cả 24 phép quay, và trung bình là 10.
@@ -41,6 +47,9 @@ Với hình lập phương, một phép quay $90$ độ quanh trục thẳng đ�
 
 ::: definition def:pol-necklace (Vòng cổ)
 Một **vòng cổ** gồm $n$ hạt với $k$ màu là một quỹ đạo của các cách tô màu các vị trí $\{0, 1, \dots, n - 1\}$ bằng $k$ màu dưới nhóm cyclic $C_n$.
+:::
+
+::: lean def:pol-necklace
 :::
 
 Một cách tô màu các vị trí là một từ độ dài $n$, nên một vòng cổ là một từ sai khác các phép xoay, như trong D1 và Chương 7. Phép xoay $\rho^r$ đưa $i$ đến $i + r$, nên chu trình của nó đi qua $i$ là tập $i + \{0, r, 2r, \dots\}$ theo modulo $n$. @fig:pol-fixed-points vẽ các chu trình này với $n = 6$.
@@ -72,6 +81,9 @@ Cho $p$ là một số nguyên tố và $k \ge 1$. Khi đó $N_k(p) = (k^p - k)/
 Các ước của $p$ là $1$ và $p$, và $\varphi(p) = p - 1$. Vậy $p \, N_k(p) = k^p + (p - 1) k$, cho ta công thức. Vì $N_k(p)$ là một số nguyên, $p$ chia hết $k^p - k$.
 :::
 
+::: lean cor:pol-fermat
+:::
+
 Chứng minh cũng đếm các vòng cổ. $k$ từ hằng được mọi phép xoay giữ cố định. Với mỗi từ khác, cỡ quỹ đạo của nó chia hết $p$ theo @thm:pol-orbit-stabilizer, và nó khác 1. Vậy $k^p - k$ từ còn lại rơi vào các quỹ đạo gồm $p$ từ. Chứng minh [[fermat-little-theorem|định lý Fermat nhỏ]] bằng vòng cổ này được S. W. Golomb công bố năm 1956.
 
 ## Vòng tay
@@ -80,6 +92,9 @@ Một vòng cổ gồm các hạt xâu trên một sợi dây cũng có thể đ
 
 ::: definition def:pol-bracelet (Vòng tay)
 Một **vòng tay** gồm $n$ hạt với $k$ màu là một quỹ đạo của các cách tô màu các vị trí $\{0, 1, \dots, n - 1\}$ bằng $k$ màu dưới nhóm nhị diện $D_n$.
+:::
+
+::: lean def:pol-bracelet
 :::
 
 Mỗi vòng tay là một vòng cổ hoặc hợp của hai vòng cổ là ảnh gương của nhau. @fig:pol-bracelets cho thấy ví dụ nhị phân nhỏ nhất, có 6 hạt.

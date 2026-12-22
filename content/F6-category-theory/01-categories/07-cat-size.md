@@ -14,12 +14,18 @@ The objects of $\mathsf{Set}$ do not form a set. The same holds for $\mathsf{Grp
 The objects of $\mathsf{Set}$ are all sets, and no set contains every set (F3, @thm:zfc-no-universal-set). For $\mathsf{Grp}$, each set $S$ gives the trivial group on the one-point set $\{S\}$. If the groups formed a set, then the union of their underlying sets would be a set. It would contain each set $S$, since $S \in \{S\}$, and this is again impossible. The other categories have the same proof, with the trivial ring, the zero space and the one-point space on $\{S\}$.
 :::
 
+::: lean prop:cat-no-set-of-sets
+:::
+
 So $\operatorname{ob} \mathsf{Set}$ is a proper class (F3, @def:zfc-class). A class is given by a formula, and we may speak of its members, but we may not collect it into a set or take its power set. A category such as $\mathsf{Set}$ is therefore not a set with structure, as a group is. It is a class of objects with a family of hom-sets.
 
 ## Small and locally small
 
 ::: definition def:cat-small (Small and locally small categories)
 A category $\mathcal{C}$ is a **small category** when its objects form a set. It is a **locally small category** when each hom-set $\mathcal{C}(X, Y)$ is a set. A category that is not small is *large*.
+:::
+
+::: lean def:cat-small
 :::
 
 @def:cat-category already asks that each $\mathcal{C}(X, Y)$ be a set, so in this book every category is locally small. Books that allow classes as hom-sets call our categories locally small and add the word when it matters.

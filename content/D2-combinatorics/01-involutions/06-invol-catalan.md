@@ -10,16 +10,25 @@ D1 found the Catalan numbers in four families: binary trees, Dyck paths, bracket
 A **Dyck path** of semilength $n$ is a word in the letters $U$ and $D$ with $n$ letters of each kind such that each prefix has at least as many letters $U$ as letters $D$. As a path in the plane it uses the steps $U = (1, 1)$ and $D = (1, -1)$ from $(0, 0)$ to $(2n, 0)$ and never goes below the horizontal axis.
 :::
 
+::: lean def:invol-dyck-path
+:::
+
 This is the definition of @sec:catalan-numbers. We say "semilength $n$" for the length $2n$, so that the index matches $C_n$. By @prop:gf-dyck-count there are $C_n$ Dyck paths of semilength $n$.
 
 ::: definition def:invol-plane-tree (Plane tree)
 A **plane tree** is a [[rooted-tree|rooted tree]] in which the children of each vertex are put in an order, from left to right. Equivalently, a plane tree is a root together with a finite list $(T_1, \dots, T_k)$ of plane trees, $k \ge 0$, the subtrees of the children of the root in order.
 :::
 
+::: lean def:invol-plane-tree
+:::
+
 D1 called these trees ordered trees. A plane tree is not a binary tree. A vertex of a plane tree can have any number of children, and a single child is not a left or a right child. There is one plane tree with no edge, one with one edge, two with two edges (a path, and a root with two children), and five with three edges.
 
 ::: definition def:invol-noncrossing-partition (Noncrossing partition)
 A partition of $[n]$ into blocks is a **noncrossing partition** if there are no $a < b < c < d$ such that $a$ and $c$ lie in one block and $b$ and $d$ lie in another block.
+:::
+
+::: lean def:invol-noncrossing-partition
 :::
 
 Put the points $1, \dots, n$ in order on a circle and draw each block as the polygon on its points. Then the partition is noncrossing exactly when no two of these polygons meet. Of the 15 partitions of $[4]$, only $\{1, 3\}, \{2, 4\}$ is crossing, and @fig:invol-noncrossing shows the other 14. The noncrossing partitions were first studied as a family by Kreweras [@kreweras1972].
@@ -55,6 +64,9 @@ Map 4. The elements $1, \dots, i$ lie in blocks whose least element is at most $
 So the following reading inverts the map. Keep a stack of the open blocks with the room left in each. At the $i$-th letter $D$, let $b$ be the number of letters $U$ right before it. If $b > 0$, then $i$ opens a new block with $b$ elements, which goes on top of the stack if $b > 1$. If $b = 0$, then $i$ joins the block on top of the stack, which leaves the stack when it is full. The prefix condition makes the stack non-empty when it is needed. The reading puts $i$ only into the block on top, so it makes no crossing. Indeed, if $a < a' < i < d$ with $a, i \in B$ and $a', d \in B'$, then $B'$ was above $B$ on the stack when $i$ arrived, since $d$ was still missing. So every Dyck path comes from exactly one noncrossing partition.
 
 All four families now have the size of the Dyck paths, which is $C_n$ by @prop:gf-dyck-count.
+:::
+
+::: lean thm:invol-catalan-bijections
 :::
 
 @fig:invol-plane-tree-dyck shows map 1 for a tree with five edges. Each edge gives a matched pair: its letter $U$ and the letter $D$ that returns to the same height.
@@ -129,6 +141,9 @@ $$ C_n = \frac{1}{2n + 1} \binom{2n + 1}{n} = \frac{1}{n + 1} \binom{2n}{n} . $$
 Let $W$ be the set of words with $n + 1$ letters $U = +1$ and $n$ letters $D = -1$, so $\lvert W \rvert = \binom{2n+1}{n}$ and each word has the sum 1. Count the pairs $(w, r)$ with $w \in W$, $0 \le r \le 2n$, and the rotation of $w$ by $r$ good. By the cycle lemma with $k = 1$, each $w$ has exactly one such $r$, so there are $\binom{2n+1}{n}$ pairs. On the other hand, a good word $g$ is the rotation by $r$ of exactly one word, the rotation of $g$ by $2n + 1 - r$, for each of the $2n + 1$ values of $r$. So the number of good words is $\binom{2n+1}{n}/(2n + 1)$.
 
 A good word starts with $U$, and the rest stays at height at least 1 and ends at height 1. So the good words are the words $UP$ with $P$ a Dyck path of semilength $n$. Finally, $\frac{1}{2n+1}\binom{2n+1}{n} = \frac{(2n)!}{n!\,(n+1)!} = \frac{1}{n+1}\binom{2n}{n}$.
+:::
+
+::: lean cor:invol-catalan-third-proof
 :::
 
 The same count with $a$ letters $+1$ and $b$ letters $-1$ gives the [[ballot-problem|ballot theorem]] of D1 again.

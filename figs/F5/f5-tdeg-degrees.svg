@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.91pt" height="160.15pt" viewBox="0 0 232.91 160.15">
 <!-- figure f5-tdeg-degrees from figs/F5/f5-tdeg-degrees.py, function degrees; fig:tdeg-degrees -->
-<metadata id="m3-figure">{"name": "f5-tdeg-degrees", "source": "figs/F5/f5-tdeg-degrees.py", "function": "degrees", "labels": ["fig:tdeg-degrees"], "sha256": "4fa174f179ba37d299d72459926aedf8860153b11ac3c2faac61257f45fa9c52", "alt": "A vertical chain 0, 0', 0'' with an arrow labelled jump from each to the next. A shaded diamond spans from 0 to 0' and is labelled degrees at or below 0'. Inside it are a on the left and b on the right, joined to 0 below and to a join b above, which lies below 0'. A dashed diamond from 0' to 0'' holds the degrees between 0' and 0''."}</metadata>
+<metadata id="m3-figure">{"name": "f5-tdeg-degrees", "source": "figs/F5/f5-tdeg-degrees.py", "function": "degrees", "labels": ["fig:tdeg-degrees"], "sha256": "a677bbf00e058b4eb697281143867119bf5d2c5ad94917451db46f517a9ea4e8", "alt": "A vertical chain 0, 0', 0'' with an arrow labelled jump from each to the next. A shaded diamond spans from 0 to 0' and is labelled degrees at or below 0'. Inside it are a on the left and b on the right, joined to 0 below and to a join b above, which lies below 0'. A dashed diamond from 0' to 0'' holds the degrees between 0' and 0''."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -86,9 +86,11 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="114.12" y="150.323"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 87.87 109.18 L 82.37 109.18 C 81.82 109.18 81.38 109.62 81.38 110.17 L 81.38 115.21 C 81.38 115.75 81.82 116.2 82.37 116.2 L 87.87 116.2 C 88.42 116.2 88.86 115.75 88.86 115.21 L 88.86 110.17 C 88.86 109.62 88.42 109.18 87.87 109.18 Z M 87.87 109.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="82.863" y="114.624"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 150.78 108.03 L 144.95 108.03 C 144.41 108.03 143.96 108.48 143.96 109.02 L 143.96 116.36 C 143.96 116.9 144.41 117.34 144.95 117.34 L 150.78 117.34 C 151.32 117.34 151.77 116.9 151.77 116.36 L 151.77 109.02 C 151.77 108.48 151.32 108.03 150.78 108.03 Z M 150.78 108.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="145.448" y="115.743"/>
 </g>

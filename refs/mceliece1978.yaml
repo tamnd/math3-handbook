@@ -1,0 +1,9 @@
+key: mceliece1978
+type: report
+authors: [Robert J. McEliece]
+title: A public-key cryptosystem based on algebraic coding theory
+publisher: Jet Propulsion Laboratory, DSN Progress Report 42-44
+year: 1978
+pages: 114-116
+url: https://ipnpr.jpl.nasa.gov/progress_report2/42-44/44N.PDF
+note: Hides a Goppa code with a fast decoder behind a mixed generator matrix. The example has length 1024, dimension about 524 and 50 errors.

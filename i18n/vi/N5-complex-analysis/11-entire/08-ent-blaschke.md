@@ -1,7 +1,7 @@
 ---
 title: Tích Blaschke
 source: content/N5-complex-analysis/11-entire/08-ent-blaschke.md
-source_hash: "c9861971"
+source_hash: "472e94ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ B(z) = e^{i\theta} \prod_{k=1}^{n} \frac{z - a_k}{1 - \bar a_k z} , \qquad a_
 Với một dãy $a_1, a_2, \dots$ trong $\mathbb{D} \setminus \{0\}$ và $m \ge 0$, **tích Blaschke** vô hạn là
 $$ B(z) = z^m \prod_{n=1}^{\infty} \frac{|a_n|}{a_n} \, \frac{a_n - z}{1 - \bar a_n z} , $$ {#eq:ent-blaschke-infinite}
 khi tích hội tụ.
+:::
+
+::: lean def:ent-blaschke
 :::
 
 Một tích Blaschke hữu hạn chỉnh hình trên một đĩa $D(0, R)$ với $R > 1$, có các không điểm $a_k$, và $|B| = 1$ trên đường tròn theo @prop:conf-phi. Theo nguyên lý môđun cực đại, $|B| < 1$ trên $\mathbb{D}$. Với $n = 1$, các tích Blaschke hữu hạn là các tự đẳng cấu của đĩa (@thm:conf-disc-automorphisms). @fig:ent-blaschke cho thấy một tích bậc $3$.

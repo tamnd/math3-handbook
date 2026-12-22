@@ -16,6 +16,9 @@ $$ |f(a)| \le \frac{1}{2\pi} \int_0^{2\pi} |f(a + re^{it})| \, dt \le |f(a)| . $
 So the middle integral equals $|f(a)|$, and the continuous function $|f(a)| - |f(a + re^{it})| \ge 0$ has the integral $0$. So it vanishes for all $t$, and $|f| = |f(a)|$ on each circle $C(a, r)$. Thus $|f|$ is constant on the disc $D(a, R)$, and $f$ is constant on it by @prop:hol-modulus-constant. By @thm:cif-identity, $f$ is constant on $U$.
 :::
 
+::: lean thm:cif-maximum-modulus
+:::
+
 This is the **maximum modulus principle**. A nonconstant holomorphic function has no largest modulus inside its region. For a bounded region it gives the place where the largest value is: on the boundary.
 
 ::: corollary cor:cif-maximum-boundary (The maximum is on the boundary)
@@ -24,6 +27,9 @@ Let $U$ be a bounded region, and let $f$ be continuous on the closure $\bar U$ a
 
 ::: proof
 The closure $\bar U$ is closed and bounded, so compact (@thm:cpt-heine-borel), and $|f|$ attains its largest value at some point $b$ of $\bar U$ (@thm:mcont-extreme-value). If $b \in U$, then $|f|$ has a local maximum at $b$, and $f$ is constant on $U$ by @thm:cif-maximum-modulus. By continuity it is constant on $\bar U$, and the largest value is attained on $\partial U$ as well, which is not empty because $U$ is bounded and $\mathbb{C}$ is connected.
+:::
+
+::: lean cor:cif-maximum-boundary
 :::
 
 So a bound on the boundary is a bound inside: if $|f| \le M$ on $\partial U$, then $|f| \le M$ on $U$. This is how most inequalities for holomorphic functions are proved, from Schwarz's lemma in Chapter 9 to the growth theorems of Chapter 11.
@@ -46,6 +52,9 @@ Let $U$ be a region and $f$ holomorphic on $U$ with no zero in $U$. If $|f|$ has
 
 ::: proof
 The function $1/f$ is holomorphic on $U$, and $|1/f|$ has a local maximum where $|f|$ has a local minimum. Apply @thm:cif-maximum-modulus.
+:::
+
+::: lean cor:cif-minimum-modulus
 :::
 
 The minimum principle gives a second proof of @thm:cif-fta. Let $p$ be a nonconstant polynomial. Since $|p(z)| \to \infty$ as $|z| \to \infty$, the smallest value of $|p|$ on a large closed disc is attained inside it. By @cor:cif-minimum-modulus, $p$ must have a zero there.

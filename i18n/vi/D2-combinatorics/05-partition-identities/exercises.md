@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/05-partition-identities/exercises.md
-source_hash: "dedc1c0c"
+source_hash: "8599cf8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $p_{\le k}(n)$ là số phân hoạch của $n$ thành nhiều nhất $k$ ph
 1. Chứng minh $p_{\le 2}(n) = \lfloor n/2 \rfloor + 1$.
 2. Tính $p_{\le 3}(n)$ với $n \le 12$ từ @eq:ptid-at-most-k-parts.
 3. Kiểm tra rằng $p_{\le 3}(n)$ là số nguyên gần $(n + 3)^2/12$ nhất với $n \le 12$.
+:::
+
+::: lean exr:ptid-at-most-k
 :::
 
 ::: exercise exr:ptid-twice {level=2}

@@ -10,6 +10,9 @@ The matrices so far had binomial coefficients as entries. This section takes a s
 Let $\mu_0, \mu_1, \mu_2, \dots$ be a sequence of numbers, and let $n \ge 1$ and $s \ge 0$. The Hankel matrix of order $n$ and shift $s$ is the $n \times n$ matrix $(\mu_{i+j+s})_{i,j=0}^{n-1}$. Its determinant is a **Hankel determinant** of the sequence. We write $H_n = \det(\mu_{i+j})_{i,j=0}^{n-1}$ for the shift 0.
 :::
 
+::: lean def:lgv-hankel-determinant
+:::
+
 We number the rows and the columns from 0 here, so that the entry in the corner is $\mu_0$. For the Catalan numbers $1, 1, 2, 5, 14, 42, \dots$ the first three Hankel determinants of shift 0 are
 $$ \det(1) = 1 , \qquad \det \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} = 1 , \qquad \det \begin{pmatrix} 1 & 1 & 2 \\ 1 & 2 & 5 \\ 2 & 5 & 14 \end{pmatrix} = 1 . $$
 
@@ -28,6 +31,9 @@ We prove the first equation with the graph above and @thm:lgv-lemma. The second 
 The paths do not meet, so the $n$ heights $y_0, \dots, y_{n-1}$ are distinct even numbers in $\{0, 2, \dots, 2n - 2\}$. There are $n$ such numbers, so each of them occurs once. Only a path with $\min(i, \sigma(i)) = n - 1$ can reach the height $2n - 2$, so $\sigma(n - 1) = n - 1$ and $y_{n-1} = 2n - 2$. Then the height $2n - 4$ needs $\min(i, \sigma(i)) \ge n - 2$ with $i \ne n - 1$, so $\sigma(n - 2) = n - 2$ and $y_{n-2} = 2n - 4$. Going down in this way gives $\sigma = \mathrm{id}$ and $y_i = 2i$ for all $i$.
 
 A path from $(-2i, 0)$ to $(0, 2i)$ in $2i$ steps must use only steps $U$, and a path from $(0, 2i)$ to $(2i, 0)$ only steps $D$. So $P_i$ is the tent $U^{2i} D^{2i}$. The tents do not meet, since $P_i$ is at the height $2i - \lvert x \rvert$ on the line $x$. So there is exactly one nonintersecting family, with sign $+1$ and weight 1, and the determinant is 1.
+:::
+
+::: lean thm:lgv-catalan-hankel
 :::
 
 @fig:lgv-hankel-dyck shows the family of tents for $n = 4$. The steps here are not the steps E and N, so @lem:lgv-crossing does not apply. The count of the heights on the line $x = 0$ takes its place: it gives $\sigma = \mathrm{id}$ and the family in one argument.
