@@ -8,6 +8,28 @@ One fixed increment has the law $N(0, h)$, so its size is $\sqrt h$. The maximum
 
 ::: algorithm alg:bpth-modulus (The largest increments of a path)
 ```go file=examples/P4/bmpaths/bmpaths.go region=modulus
+// Largest takes a path on a grid and returns the largest |B(t+h) - B(t)| over
+// the grid times t, where h is w steps of the grid.
+func Largest(b []float64, w int) float64 {
+    top := 0.0
+    for k := w; k < len(b); k++ {
+        top = max(top, math.Abs(b[k]-b[k-w]))
+    }
+    return top
+}
+
+// LargestIncrements takes a path at the times k/2^n. It returns the largest
+// increments for h = 2^-j with j = 0, ..., n.
+func LargestIncrements(b []float64) []float64 {
+    var out []float64
+    for w := len(b) - 1; w >= 1; w /= 2 {
+        out = append(out, Largest(b, w))
+    }
+    return out
+}
+
+// Levy returns sqrt(2 h log(1/h)).
+func Levy(h float64) float64 { return math.Sqrt(2 * h * math.Log(1/h)) }
 ```
 :::
 
@@ -23,7 +45,7 @@ The table shows one simulated path with $2^{20}$ steps, from the Go seed $1$. Th
 
 The third column does not settle: the largest increment is not of the size $\sqrt h$. The fourth column is a guess. There are $1/h$ disjoint increments, and the largest of $n$ independent $N(0, 1)$ variables is near $\sqrt{2 \log n}$. The last column stays near $1$. In the last row the maximum runs over the $2^{20}$ disjoint steps only, so it misses the increments that start between two grid times.
 
-This gives the first question.
+The chapter asks three questions.
 
 1. *Small scales.* Is $M(h) / \sqrt{2 h \log(1/h)}$ close to $1$ for all small $h$, for almost every path? @sec:bpth-modulus answers yes.
 2. *Large times.* $B_t$ has the size $\sqrt t$ at one fixed time $t$. How large does it get along the way? @sec:bpth-lil finds the bound $\sqrt{2 t \log \log t}$, and time inversion turns it into the size of the path near a fixed time.

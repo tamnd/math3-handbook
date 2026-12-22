@@ -47,5 +47,5 @@ This example shows what the rational times can do and what they cannot. A proper
 ::: check chk:bpth-nowhere
 1. Is the maximum of $B$ on $[0, 1]$ attained at one time only, almost surely?
 2. Why is the sum of independent variables without atoms if one of them has the law $N(0, \sigma^2)$ with $\sigma > 0$?
-3. Is $t = 0$ a local minimum of $\lvert B \rvert$? Is it a strict one, almost surely?
+3. At how many times in $[0, 1]$ is the minimum of $B$ attained, almost surely? Answer the same question for $\lvert B \rvert$.
 :::

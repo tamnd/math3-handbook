@@ -26,6 +26,22 @@ A program sees zeros only through sign changes between two grid times.
 
 ::: algorithm alg:bpth-zeros (Sign changes on dyadic grids)
 ```go file=examples/P4/bmpaths/bmpaths.go region=zeros
+// SignChanges takes a path at the times k/2^n and returns, for each
+// j = 0, ..., n, the number of intervals [k h, (k+1) h] with h = 2^-j and
+// k >= 1 whose two end values have different signs.
+func SignChanges(b []float64) []int {
+    var out []int
+    for w := len(b) - 1; w >= 1; w /= 2 {
+        count := 0
+        for k := w; k+w < len(b); k += w {
+            if (b[k] > 0) != (b[k+w] > 0) {
+                count++
+            }
+        }
+        out = append(out, count)
+    }
+    return out
+}
 ```
 :::
 

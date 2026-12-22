@@ -59,6 +59,33 @@ The double logarithm grows so slowly that an ordinary simulation covers a tiny r
 
 ::: algorithm alg:bpth-lil (The quotient of the law on a logarithmic clock)
 ```go file=examples/P4/bmpaths/bmpaths.go region=lil
+// LogPath returns B(t)/sqrt(t) at the times t = e^(kd) for k = 0, ..., n.
+// From t to t' the value is multiplied by sqrt(t/t'), and the increment
+// B(t') - B(t) adds a normal variable with the variance 1 - t/t'.
+func LogPath(rng *rand.Rand, n int, d float64) []float64 {
+    keep, sd := math.Exp(-d/2), math.Sqrt(-math.Expm1(-d))
+    x := make([]float64, n+1)
+    x[0] = rng.NormFloat64()
+    for k := 1; k <= n; k++ {
+        x[k] = keep*x[k-1] + sd*rng.NormFloat64()
+    }
+    return x
+}
+
+// Peaks returns, for each j = 1, 2, ..., the largest B(t)/sqrt(2 t log log t)
+// over the times of the path with 2^j <= log t < 2^(j+1).
+func Peaks(x []float64, d float64) []float64 {
+    var out []float64
+    end := float64(len(x)-1) * d
+    for lo := 2.0; 2*lo <= end; lo *= 2 {
+        top := math.Inf(-1)
+        for k := int(math.Ceil(lo / d)); float64(k)*d < 2*lo; k++ {
+            top = max(top, x[k]/math.Sqrt(2*math.Log(float64(k)*d)))
+        }
+        out = append(out, top)
+    }
+    return out
+}
 ```
 :::
 
