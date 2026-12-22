@@ -77,7 +77,7 @@ Tổng thứ nhất là điều ta đã có với một phương trình. Tổng 
 :::
 
 ::: remark rem:esy-close (Hệ số gần với hằng số)
-Sự ghép yếu không gây hại. Cho $a > 0$, $0 < \gamma_0 < 1$, và giả sử $|A(x) \xi - a \xi| \le \varepsilon a |\xi|$ với mọi $\xi$ và hầu khắp $x$. Nếu $\varepsilon$ đủ nhỏ, với ngưỡng chỉ phụ thuộc vào $n$, $N$ và $\gamma_0$, thì mọi nghiệm yếu của $\operatorname{div}(A \nabla u) = 0$ liên tục Hölder với số mũ $\gamma_0$ trên các tập compact. Để chứng minh, ta so sánh $u$ với các nghiệm của $\operatorname{div}(a \nabla v) = 0$, như trong Bước 1 của chứng minh của @thm:esy-linear, với $\varepsilon^2$ thay cho $R_0^{2\gamma}$ và $b = n - 2 + 2\gamma_0$. Sau đó dùng bất đẳng thức Poincaré và @thm:esc-campanato. Vậy trong mọi ví dụ kiểu De Giorgi, tỉ số $\frac{a_1}{a_0}$ cách $1$ một khoảng dương.
+Sự ghép yếu không gây hại. Cho $a > 0$, $0 < \gamma_0 < 1$, và giả sử $|A(x) \xi - a \xi| \le \varepsilon a |\xi|$ với mọi $\xi$ và hầu khắp $x$. Nếu $\varepsilon$ đủ nhỏ, với ngưỡng chỉ phụ thuộc vào $n$, $N$ và $\gamma_0$, thì mọi nghiệm yếu của $\operatorname{div}(A \nabla u) = 0$ liên tục Hölder với số mũ $\gamma_0$ trên các tập compact. Để chứng minh, ta so sánh $u$ với các nghiệm $v$ của $\operatorname{div}(a \nabla v) = 0$, như trong Bước 1 của chứng minh của @thm:esy-linear, với $\varepsilon^2$ thay cho $R_0^{2\gamma}$ và $b = n - 2 + 2\gamma_0$. Sau đó dùng bất đẳng thức Poincaré và @thm:esc-campanato. Vậy trong mọi ví dụ kiểu De Giorgi, tỉ số $\frac{a_1}{a_0}$ cách $1$ một khoảng dương.
 :::
 
 Với $n = 2$, công thức cho $\gamma < 1$, và nghiệm liên tục Hölder. Đây không phải là ngẫu nhiên, như ta sẽ thấy trong @sec:esy-plane.
