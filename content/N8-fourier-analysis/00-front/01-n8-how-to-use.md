@@ -104,6 +104,6 @@ You can read the book in order. The paths below are shorter, and each path after
 - The core, for every reader: Chapters 1, 2, 3, 5 and 6.
 - The path to N9 Partial Differential Equations and N11 Elliptic Equations: the core, then Sections 4.1, 4.5 and 4.6, Sections 7.1 to 7.3, and Chapters 8 and 12.
 - The path to N12 Spectral Theory and N13 Harmonic Analysis: the core, then Sections 4.1, 4.5 and 4.6, Sections 7.1 to 7.3 and 7.6, and Chapter 8. After these come Sections 9.1 to 9.3 and Chapters 10 and 11.
-- The path to C6 Signal Processing: the core, then Sections 4.1, 4.5 and 4.6, Sections 7.1 to 7.3 and 7.6, Chapter 9 and Sections 11.1, 11.2 and 11.7.
+- The path to C6 Signal Processing: the core, then Sections 4.1, 4.5 and 4.6 and Sections 7.1 to 7.3 and 7.6. After these come Chapter 9 and Sections 11.1, 11.2 and 11.7.
 - The path to D8 Additive Combinatorics: Chapter 1, Sections 2.1 to 2.6, Chapter 3, Section 4.4, Chapter 9 and Section 11.6.
 - A course of one semester: Chapters 1 to 3, Sections 4.1 to 4.6, Chapters 5 and 6, and Sections 7.1 to 7.4 and 8.1 to 8.5. Chapter 9 can serve as a project.

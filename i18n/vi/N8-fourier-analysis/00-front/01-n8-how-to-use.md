@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N8-fourier-analysis/00-front/01-n8-how-to-use.md
-source_hash: "dbd082e9"
+source_hash: "b5853a54"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,6 +108,6 @@ Bạn có thể đọc sách theo thứ tự. Các lộ trình dưới đây ng�
 - Phần cốt lõi, cho mọi người đọc: các Chương 1, 2, 3, 5 và 6.
 - Lộ trình tới N9 Phương trình đạo hàm riêng và N11 Phương trình eliptic: phần cốt lõi, rồi các Mục 4.1, 4.5 và 4.6, các Mục 7.1 đến 7.3, và các Chương 8 và 12.
 - Lộ trình tới N12 Lý thuyết phổ và N13 Giải tích điều hòa: phần cốt lõi, rồi các Mục 4.1, 4.5 và 4.6, các Mục 7.1 đến 7.3 và 7.6, và Chương 8. Sau đó là các Mục 9.1 đến 9.3 và các Chương 10 và 11.
-- Lộ trình tới C6 Xử lý tín hiệu: phần cốt lõi, rồi các Mục 4.1, 4.5 và 4.6, các Mục 7.1 đến 7.3 và 7.6, Chương 9 và các Mục 11.1, 11.2 và 11.7.
+- Lộ trình tới C6 Xử lý tín hiệu: phần cốt lõi, rồi các Mục 4.1, 4.5 và 4.6, và các Mục 7.1 đến 7.3 và 7.6. Sau đó là Chương 9 và các Mục 11.1, 11.2 và 11.7.
 - Lộ trình tới D8 Tổ hợp cộng tính: Chương 1, các Mục 2.1 đến 2.6, Chương 3, Mục 4.4, Chương 9 và Mục 11.6.
 - Một khóa học một học kỳ: các Chương 1 đến 3, các Mục 4.1 đến 4.6, các Chương 5 và 6, và các Mục 7.1 đến 7.4 và 8.1 đến 8.5. Chương 9 có thể dùng làm một đồ án.
