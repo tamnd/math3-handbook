@@ -49,7 +49,7 @@ Look at what the proof used. To find a line on *every* cubic surface, we did not
 The form $F$ may have multiple factors or several factors. For $F = w^3$ the statement of part 1 is easy, for a smooth cubic surface it is not. The number of the lines on a smooth cubic surface is always the same. Chapter 11 proves this and finds the number, and its proof starts from one line, by part 1.
 
 ::: pitfall pit:grsm-special (General does not mean every)
-Part 3 is about the points of an open set, and not about all surfaces of degree $d \ge 4$. The surface $x^d + w^d = y^d + z^d$ contains the line $x = y$, $w = z$ for every $d$. A plane together with any surface of degree $d - 1$ is a surface of degree $d$ with infinitely many lines. The set $\pi(J)$ of all surfaces with a line has dimension at most $N + 3 - d$. So the forms whose surface contains a line satisfy at least $d - 3$ conditions.
+Part 3 is about the points of an open set, and not about all surfaces of degree $d \ge 4$. The surface $x^d + w^d = y^d + z^d$ contains the line $x = y$, $w = z$ for every $d$. A plane together with any surface of degree $d - 1$ is a surface of degree $d$ with infinitely many lines. The set $\pi(J)$ of all surfaces with a line has dimension at most $N + 3 - d$. So its codimension in $\mathbb{P}(S_d)$ is at least $d - 3$.
 :::
 
 A real picture shows less than the theorem says. The theorem is about lines over an algebraically closed field. A cubic surface with real coefficients contains a line over $\mathbb{C}$, and we do not see this line if its equations are not real. Over a finite field the same can happen: @exr:grsm-f2-cubic asks for a smooth cubic surface over $\mathbb{F}_2$ that contains no line with equations over $\mathbb{F}_2$.
