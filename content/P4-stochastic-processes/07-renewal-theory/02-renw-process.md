@@ -11,7 +11,7 @@ In this chapter $(S_n)$ is always such a process, $X$ is a variable with the law
 $$ \{N_t \ge n\} = \{S_n \le t\} . $$ {#eq:renw-inverse}
 By the strong law $S_n \to \infty$ almost surely, so $N_t$ is finite for all $t$ at once. For exponential gaps the counting process is the Poisson process.
 
-P3 proved that $N_t / t \to 1 / \mu$ almost surely for a finite $\mu$. The proof there works for $\mu = \infty$ too, with P3, @prop:slaw-infinite-mean in place of the strong law with a finite mean. So
+P3 proved that $N_t / t \to 1 / \mu$ almost surely for a finite $\mu$. The proof there works for $\mu = \infty$ too, with @prop:slaw-infinite-mean in place of the strong law with a finite mean. So
 $$ \frac{N_t}{t} \to \frac1\mu \quad \text{almost surely, for each } \mu \in (0, \infty] . $$ {#eq:renw-rate}
 @fig:renw-counting shows five paths.
 
@@ -45,7 +45,7 @@ By @eq:renw-window no window of a given length can expect too many renewals, whe
 
 ## Wald's identity at the next renewal
 
-Let $\mathcal{F}_n$ be the $\sigma$-algebra of $X_1, \ldots, X_n$. The proof used that $N_t + 1$, the index of the first renewal after $t$, is a [[stopping-time]], since $\{N_t + 1 \le n\} = \{S_n > t\} \in \mathcal{F}_n$. Its mean $U(t) + 1$ is finite. So for $\mu < \infty$ Wald's identity (P3, @thm:mart-wald) gives
+Let $\mathcal{F}_n$ be the $\sigma$-algebra of $X_1, \ldots, X_n$. The proof used that $N_t + 1$, the index of the first renewal after $t$, is a [[stopping-time]], since $\{N_t + 1 \le n\} = \{S_n > t\} \in \mathcal{F}_n$. Its mean $U(t) + 1$ is finite. So for $\mu < \infty$ Wald's identity (@thm:mart-wald) gives
 $$ \mathbb{E}[S_{N_t + 1}] = \mu \, (U(t) + 1) . $$ {#eq:renw-wald}
 
 The time $S_{N_t + 1}$ is $t$ plus the wait $R_t = S_{N_t + 1} - t$ until the next renewal. So @eq:renw-wald is the same as

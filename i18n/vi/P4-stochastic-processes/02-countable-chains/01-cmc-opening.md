@@ -1,7 +1,7 @@
 ---
 title: Mưa mùa đông ở Los Angeles
 source: content/P4-stochastic-processes/02-countable-chains/01-cmc-opening.md
-source_hash: "a0857ffc"
+source_hash: "7141a20d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Các ngày mưa đến thành từng cụm (@fig:cmc-opening). Một mô hình t
 
 Ước lượng của xác suất một bước từ khô sang mưa là tỉ lệ các ngày khô được theo sau bởi một ngày mưa. Vậy $a = 269/2148 \approx 0.1252$ và $b = 265/530 = 0.5$, với ma trận chuyển
 $$ P = \begin{pmatrix} 1 - a & a \\ b & 1 - b \end{pmatrix} , \qquad \text{các trạng thái } 0 = \text{khô}, \ 1 = \text{mưa} . $$ {#eq:cmc-rain-chain}
-Xích này tối giản và không tuần hoàn trên một tập hữu hạn. Theo P1, @thm:stationary-exists-unique nó có một phân phối dừng duy nhất, $\pi = (b, a) / (a + b)$, và theo P1, @thm:markov-ergodic tỉ lệ ngày mưa tiến đến
+Xích này tối giản và không tuần hoàn trên một tập hữu hạn. Theo @thm:stationary-exists-unique nó có một phân phối dừng duy nhất, $\pi = (b, a) / (a + b)$, và theo @thm:markov-ergodic tỉ lệ ngày mưa tiến đến
 $$ \pi(1) = \frac{a}{a + b} = \frac{269}{1343} \approx 0.2003 . $$ {#eq:cmc-rain-wet}
 Bản ghi có tỉ lệ $0.1979$. Sự khớp này không phải là một phép kiểm định mô hình, vì $a$ và $b$ được tính từ chính các ngày đó. Câu hỏi thứ hai có câu trả lời trực tiếp. Sau một ngày khô, mỗi ngày tiếp theo vẫn khô với xác suất $1 - a$, độc lập với các bước trước đó. Vậy một đợt khô có độ dài phân phối hình học với kỳ vọng $1/a = 2148/269 \approx 7.985$ ngày, và một đợt mưa có kỳ vọng $1/b = 2$ ngày.
 

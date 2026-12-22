@@ -1,12 +1,12 @@
 ---
 title: Hồi quy dương và hồi quy không
 source: content/P4-stochastic-processes/02-countable-chains/05-cmc-positive.md
-source_hash: "af2aba2d"
+source_hash: "40c2cba8"
 translator: agent
 reviewed_by: ""
 ---
 
-Một trạng thái hồi quy quay lại với xác suất $1$, nhưng thời gian trung bình để quay lại có thể vô hạn. P1 gọi một trạng thái hồi quy là hồi quy dương khi thời gian quay lại trung bình $m_x$ của nó hữu hạn (P1, @def:positive-recurrent). Trường hợp còn lại được đặt tên riêng ở đây, vì trên một tập đếm được nó xảy ra với cả những xích đơn giản như bước ngẫu nhiên trên $\mathbb{Z}$.
+Một trạng thái hồi quy quay lại với xác suất $1$, nhưng thời gian trung bình để quay lại có thể vô hạn. P1 gọi một trạng thái hồi quy là hồi quy dương khi thời gian quay lại trung bình $m_x$ của nó hữu hạn (@def:positive-recurrent). Trường hợp còn lại được đặt tên riêng ở đây, vì trên một tập đếm được nó xảy ra với cả những xích đơn giản như bước ngẫu nhiên trên $\mathbb{Z}$.
 
 ::: definition def:cmc-null-recurrent (Trạng thái hồi quy không)
 Một trạng thái hồi quy $x$ là một **trạng thái hồi quy không** nếu $m_x = \mathbb{E}_x[\tau_x^+] = \infty$.
@@ -26,18 +26,18 @@ $$ \pi(x) = \frac{1}{m_x} \quad \text{với mỗi } x \in S . $$ {#eq:cmc-kac}
 :::
 
 ::: proof
-Cho $x$ là hồi quy dương. Theo P1, @prop:markov-recurrence-class mọi trạng thái đều hồi quy. Theo @thm:cmc-invariant-measure, $\mu_x$ là bất biến, và theo @eq:cmc-excursion-mass tổng khối lượng của nó là $m_x < \infty$. Vậy $\mu_x / m_x$ là một phân phối dừng, và 1 kéo theo 3.
+Cho $x$ là hồi quy dương. Theo @prop:markov-recurrence-class mọi trạng thái đều hồi quy. Theo @thm:cmc-invariant-measure, $\mu_x$ là bất biến, và theo @eq:cmc-excursion-mass tổng khối lượng của nó là $m_x < \infty$. Vậy $\mu_x / m_x$ là một phân phối dừng, và 1 kéo theo 3.
 
-Cho $\pi$ là một phân phối dừng. Trước hết giả sử xích là tạm thời. Với mọi $x$ và $y$, phân tích theo lần đến đầu tiên (P3, @eq:mkv-first-passage) cho $\sum_n P^n(x, y) \le 1 + \sum_n P^n(y, y)$, và tổng này hữu hạn theo P1, @thm:recurrence-criterion. Vậy $P^n(x, y) \to 0$ khi $n \to \infty$. Trong $\pi(y) = \sum_x \pi(x) P^n(x, y)$, mỗi số hạng không vượt quá $\pi(x)$, và $\sum_x \pi(x) = 1$. Theo định lý hội tụ bị trội cho tổng, $\pi(y) = 0$ với mỗi $y$, điều này không thể xảy ra. Vậy xích là hồi quy. Cố định $x$. Theo @thm:cmc-invariant-measure, $\pi = \pi(x) \mu_x$ với $\pi(x) > 0$. Lấy tổng trên $S$ cùng với @eq:cmc-excursion-mass: $1 = \pi(x) m_x$. Vậy $m_x = 1/\pi(x) < \infty$ với mỗi $x$, và 3 kéo theo 2. Cũng đẳng thức đó cho @eq:cmc-kac và tính duy nhất. Khẳng định 2 kéo theo ngay khẳng định 1.
+Cho $\pi$ là một phân phối dừng. Trước hết giả sử xích là tạm thời. Với mọi $x$ và $y$, phân tích theo lần đến đầu tiên (@eq:mkv-first-passage) cho $\sum_n P^n(x, y) \le 1 + \sum_n P^n(y, y)$, và tổng này hữu hạn theo @thm:recurrence-criterion. Vậy $P^n(x, y) \to 0$ khi $n \to \infty$. Trong $\pi(y) = \sum_x \pi(x) P^n(x, y)$, mỗi số hạng không vượt quá $\pi(x)$, và $\sum_x \pi(x) = 1$. Theo định lý hội tụ bị trội cho tổng, $\pi(y) = 0$ với mỗi $y$, điều này không thể xảy ra. Vậy xích là hồi quy. Cố định $x$. Theo @thm:cmc-invariant-measure, $\pi = \pi(x) \mu_x$ với $\pi(x) > 0$. Lấy tổng trên $S$ cùng với @eq:cmc-excursion-mass: $1 = \pi(x) m_x$. Vậy $m_x = 1/\pi(x) < \infty$ với mỗi $x$, và 3 kéo theo 2. Cũng đẳng thức đó cho @eq:cmc-kac và tính duy nhất. Khẳng định 2 kéo theo ngay khẳng định 1.
 :::
 
-Công thức @eq:cmc-kac là **công thức Kac**: thời gian quay lại trung bình về một trạng thái là nghịch đảo của xác suất dừng của nó. P1 đã chứng minh công thức này cho các xích hữu hạn (P1, @thm:stationary-exists-unique). Với xích mưa, nó cho $m_{\text{mưa}} = 1343/269 \approx 4.993$, như @ex:cmc-rain-excursions đã tính từ các chuyến đi, và $m_{\text{khô}} = 1343/1074 \approx 1.2505$.
+Công thức @eq:cmc-kac là **công thức Kac**: thời gian quay lại trung bình về một trạng thái là nghịch đảo của xác suất dừng của nó. P1 đã chứng minh công thức này cho các xích hữu hạn (@thm:stationary-exists-unique). Với xích mưa, nó cho $m_{\text{mưa}} = 1343/269 \approx 4.993$, như @ex:cmc-rain-excursions đã tính từ các chuyến đi, và $m_{\text{khô}} = 1343/1074 \approx 1.2505$.
 
 Theo @thm:cmc-positive-recurrence, tính hồi quy dương là một tính chất của lớp, và tính hồi quy không cũng vậy. Vậy một xích tối giản thuộc đúng một trong ba loại: tạm thời, hồi quy không hoặc hồi quy dương. Định lý cũng cho một phép thử. Một xích tối giản hồi quy là hồi quy dương khi và chỉ khi một độ đo bất biến của nó có tổng khối lượng hữu hạn. Lý do là mọi độ đo bất biến của nó đều là bội của một độ đo (@thm:cmc-invariant-measure).
 
 ## Bước ngẫu nhiên đơn giản
 
-Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}$, độ đo bất biến $\lambda(x) = 1$ có tổng khối lượng vô hạn, nên bước ngẫu nhiên là hồi quy không, như trong P1, @ex:markov-walk-null. Đuôi của thời điểm quay lại cho thấy nó quay lại chậm đến mức nào.
+Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}$, độ đo bất biến $\lambda(x) = 1$ có tổng khối lượng vô hạn, nên bước ngẫu nhiên là hồi quy không, như trong @ex:markov-walk-null. Đuôi của thời điểm quay lại cho thấy nó quay lại chậm đến mức nào.
 
 ::: proposition prop:cmc-srw-null (Thời điểm quay lại của bước ngẫu nhiên trên Z)
 Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}$ và mỗi $n \ge 1$,
@@ -46,7 +46,7 @@ Nói riêng, $m_0 = \infty$, và $0$ là hồi quy không.
 :::
 
 ::: proof
-Đặt $u_n = P^{2n}(0, 0) = \binom{2n}{n} 4^{-n}$ và $g_n = \mathbb{P}_0(\tau_0^+ = 2n)$. Thời điểm quay lại là số chẵn, và phân tích theo lần đến đầu tiên (P3, @eq:mkv-first-passage) có dạng $u_n = \sum_{m=1}^{n} g_m u_{n-m}$ với $n \ge 1$. Với $U(s) = \sum_{n \ge 0} u_n s^n$ và $G(s) = \sum_{n \ge 1} g_n s^n$ khi $0 \le s < 1$, điều này nói rằng $U = 1 + G U$. Chuỗi nhị thức Newton cho $\binom{2n}{n} 4^{-n} = (-1)^n \binom{-1/2}{n}$, nên $U(s) = (1 - s)^{-1/2}$ và $G(s) = 1 - (1 - s)^{1/2}$. Đặt $t_n = \mathbb{P}_0(\tau_0^+ > 2n) = 1 - g_1 - \cdots - g_n$. Khi đó
+Đặt $u_n = P^{2n}(0, 0) = \binom{2n}{n} 4^{-n}$ và $g_n = \mathbb{P}_0(\tau_0^+ = 2n)$. Thời điểm quay lại là số chẵn, và phân tích theo lần đến đầu tiên (@eq:mkv-first-passage) có dạng $u_n = \sum_{m=1}^{n} g_m u_{n-m}$ với $n \ge 1$. Với $U(s) = \sum_{n \ge 0} u_n s^n$ và $G(s) = \sum_{n \ge 1} g_n s^n$ khi $0 \le s < 1$, điều này nói rằng $U = 1 + G U$. Chuỗi nhị thức Newton cho $\binom{2n}{n} 4^{-n} = (-1)^n \binom{-1/2}{n}$, nên $U(s) = (1 - s)^{-1/2}$ và $G(s) = 1 - (1 - s)^{1/2}$. Đặt $t_n = \mathbb{P}_0(\tau_0^+ > 2n) = 1 - g_1 - \cdots - g_n$. Khi đó
 $$ \sum_{n \ge 0} t_n s^n = \frac{1 - G(s)}{1 - s} = (1 - s)^{-1/2} = U(s) , $$
 và các hệ số bằng nhau: $t_n = u_n$.
 
@@ -63,7 +63,7 @@ Công thức Stirling cho $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ (@fig:cmc-r
 
 Một xích sinh tử trên $\mathbb{N}$ di chuyển nhiều nhất $1$ ở mỗi bước. Nó có
 $$ P(k, k + 1) = p_k , \qquad P(k, k - 1) = q_k , \qquad P(k, k) = 1 - p_k - q_k , $$ {#eq:cmc-birth-death}
-với $q_0 = 0$, $p_k > 0$ khi $k \ge 0$, $q_k > 0$ khi $k \ge 1$ và $p_k + q_k \le 1$ với mọi $k$ (@fig:cmc-birth-death). Xích này tối giản. Bước ngẫu nhiên phản xạ @eq:cmc-reflected-walk là trường hợp $p_k = p$, $q_k = 1 - p$. P3 đã tìm các phân phối dừng của cùng các xích đó trong thời gian liên tục (P3, @prop:mkv-birth-death-stationary).
+với $q_0 = 0$, $p_k > 0$ khi $k \ge 0$, $q_k > 0$ khi $k \ge 1$ và $p_k + q_k \le 1$ với mọi $k$ (@fig:cmc-birth-death). Xích này tối giản. Bước ngẫu nhiên phản xạ @eq:cmc-reflected-walk là trường hợp $p_k = p$, $q_k = 1 - p$. P3 đã tìm các phân phối dừng của cùng các xích đó trong thời gian liên tục (@prop:mkv-birth-death-stationary).
 
 ::: figure fig:cmc-birth-death {fig=p4-cmc-birth-death width=1.0}
 Một xích sinh tử trên $\mathbb{N}$. Từ $k$, nó bước lên với xác suất $p_k$, bước xuống với xác suất $q_k$, và đứng yên với xác suất $r_k = 1 - p_k - q_k$.

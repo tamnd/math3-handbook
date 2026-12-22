@@ -2,7 +2,7 @@
 title: Bombs on London and earthquakes
 ---
 
-Suppose that $537$ bombs fall at independent points, each uniform on Clarke's area. The number of hits in a fixed square is then $\operatorname{Bin}(537, 1/576)$, which is close to $\operatorname{Poisson}(0.9323)$ (P1, @thm:poisson-limit). This explains the table, but the model has a flaw. The counts in two disjoint regions are not independent: if all $537$ bombs fall in the west, none falls in the east. For regions with the shares $p$ and $q$ of the area, the covariance of the two counts is $-537 pq$.
+Suppose that $537$ bombs fall at independent points, each uniform on Clarke's area. The number of hits in a fixed square is then $\operatorname{Bin}(537, 1/576)$, which is close to $\operatorname{Poisson}(0.9323)$ (@thm:poisson-limit). This explains the table, but the model has a flaw. The counts in two disjoint regions are not independent: if all $537$ bombs fall in the west, none falls in the east. For regions with the shares $p$ and $q$ of the area, the covariance of the two counts is $-537 pq$.
 
 The dependence comes from the fixed total. Let the total be random too, with a Poisson law. The Go function `Sample` draws a number $\kappa$ of points from $\operatorname{Poisson}(50)$ and puts $\kappa$ independent uniform points in the unit square. In $10^4$ runs with seed $1$ the number of points has the mean $49.96$ and the variance $49.58$. The covariance of the counts in the strip $x < 0.3$ and in the rest is $0.06$. With exactly $50$ points it would be $-50 \cdot 0.3 \cdot 0.7 = -10.5$. So a Poisson total appears to make the counts independent. @sec:ppp-poisson proves it, and @fig:ppp-plane shows one run.
 

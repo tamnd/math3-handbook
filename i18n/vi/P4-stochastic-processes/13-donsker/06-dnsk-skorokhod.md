@@ -1,7 +1,7 @@
 ---
 title: "Bước ngẫu nhiên bên trong một quỹ đạo Brown"
 source: content/P4-stochastic-processes/13-donsker/06-dnsk-skorokhod.md
-source_hash: "a5558778"
+source_hash: "adee979f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Sự hội tụ theo phân phối không nói gì về một bước ngẫu nhi�
 
 Nếu không thêm điều kiện nào thì câu trả lời rất đơn giản. Trước hết ta lấy ngẫu nhiên $\xi$, độc lập với $B$, rồi chờ đến khi $B$ đạt tới mức $\xi$. Nhưng theo @prop:ctm-first-passage, thời điểm này có trung bình vô hạn nếu $\xi \ne 0$, và nó không dùng được cho một bước ngẫu nhiên. Ta muốn một thời điểm có trung bình $\mathbb{E}[\xi^2]$.
 
-Nếu $\xi$ chỉ có hai giá trị $u < 0 < v$ và có trung bình $0$, thời điểm thoát khỏi $(u, v)$ giải được bài toán. Theo P3, @prop:brown-exit,
+Nếu $\xi$ chỉ có hai giá trị $u < 0 < v$ và có trung bình $0$, thời điểm thoát khỏi $(u, v)$ giải được bài toán. Theo @prop:brown-exit,
 $$ \mathbb{P}(B_\tau = u) = \frac{v}{v - u} , \qquad \mathbb{P}(B_\tau = v) = \frac{-u}{v - u} , \qquad \mathbb{E}[\tau] = -uv . $$ {#eq:dnsk-two-levels}
 Với một phân phối tổng quát, ta lấy hai mức một cách ngẫu nhiên.
 
@@ -107,7 +107,7 @@ $$ \max_{0 \le t \le 1} \lvert \widetilde{W}_n(t) - B^{(n)}_t \rvert \to 0 \qqua
 :::
 
 ::: proof
-Khẳng định đầu tiên là quy tắc co giãn (P3, @thm:brown-invariance). Thời điểm $\tau_k$ là một tổng của $k$ biến độc lập cùng phân phối có trung bình $1$. Theo luật mạnh (P3, @prop:slaw-iid-truncation), $\frac{\tau_k}{k} \to 1$ hầu chắc chắn, và do đó
+Khẳng định đầu tiên là quy tắc co giãn (@thm:brown-invariance). Thời điểm $\tau_k$ là một tổng của $k$ biến độc lập cùng phân phối có trung bình $1$. Theo luật mạnh (@prop:slaw-iid-truncation), $\frac{\tau_k}{k} \to 1$ hầu chắc chắn, và do đó
 $$ \frac1n \max_{k \le n} \lvert \tau_k - k \rvert \to 0 \qquad \text{hầu chắc chắn.} $$ {#eq:dnsk-times}
 Cho $0 < \delta \le \frac12$ và $n \ge \frac1\delta$, và giả sử cực đại trong @eq:dnsk-times không vượt quá $\delta n$. Cho $\frac{k-1}{n} \le t \le \frac kn$. Giá trị $\widetilde{W}_n(t)$ nằm giữa các giá trị tại hai đầu của khoảng. Đó là các giá trị của $B^{(n)}$ tại các thời điểm $\frac{\tau_{k-1}}{n}$ và $\frac{\tau_k}{n}$. Cả hai thời điểm đều nằm trong $[0, 2]$, và khoảng cách từ chúng đến $t$ không vượt quá $\delta + \frac1n \le 2 \delta$. Vậy $\lvert \widetilde{W}_n(t) - B^{(n)}_t \rvert$ không vượt quá môđun liên tục của $B^{(n)}$ trên $[0, 2]$ tại $2 \delta$. Phân phối của môđun này là như nhau với mọi $n$. Do đó
 $$ \limsup_{n \to \infty} \mathbb{P}\big(\lVert \widetilde{W}_n - B^{(n)} \rVert_\infty > \varepsilon\big) \le \mathbb{P}\big(\max\{\lvert B_s - B_t \rvert : s, t \le 2, \ \lvert s - t \rvert \le 2 \delta\} > \varepsilon\big) , $$

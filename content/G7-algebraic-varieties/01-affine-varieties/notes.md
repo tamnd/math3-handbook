@@ -12,7 +12,7 @@ Motzkin and Taussky proved in 1955 that the variety of commuting pairs of matric
 
 ## Where it goes
 
-Chapter 2 adds the points at infinity and proves the same dictionary for projective varieties. Chapter 3 defines functions on open sets that are not principal, and maps that are given by fractions. Chapters 4 and 5 treat the dimension and the tangent spaces. Chapter 12 returns to the closed points of the spectrum and allows nilpotent functions.
+Chapter 2 adds the points at infinity and proves the same dictionary for projective varieties. Chapter 3 defines functions on open sets that are not principal, and maps that are given by fractions. Chapters 4 and 5 treat the dimension and the tangent spaces. The last section of Chapter 12 returns to the closed points of the spectrum, and says what nilpotent functions add.
 
 In Mathlib [@mathlib2026], `MvPolynomial.zeroLocus` and `MvPolynomial.vanishingIdeal` are the maps $V$ and $I$ for polynomials. The strong Nullstellensatz is `MvPolynomial.vanishingIdeal_zeroLocus_eq_radical`, and part 3 of @thm:avar-dictionary for $X = \mathbb{A}^n$ is `MvPolynomial.isMaximal_iff_eq_vanishingIdeal_singleton`. The closed points of a topological space are `closedPoints`.
 

@@ -8,7 +8,7 @@ Convergence in law says nothing about a single walk. For statements that hold al
 
 The answer is simple without a further condition. Draw $\xi$ first, independently of $B$, and wait until $B$ reaches the level $\xi$. But by @prop:ctm-first-passage this time has an infinite mean if $\xi \ne 0$, and it is of no use for a walk. We want a time with the mean $\mathbb{E}[\xi^2]$.
 
-If $\xi$ has only two values $u < 0 < v$ and the mean $0$, the exit time from $(u, v)$ solves the problem. By P3, @prop:brown-exit
+If $\xi$ has only two values $u < 0 < v$ and the mean $0$, the exit time from $(u, v)$ solves the problem. By @prop:brown-exit
 $$ \mathbb{P}(B_\tau = u) = \frac{v}{v - u} , \qquad \mathbb{P}(B_\tau = v) = \frac{-u}{v - u} , \qquad \mathbb{E}[\tau] = -uv . $$ {#eq:dnsk-two-levels}
 For a general law we draw the two levels at random.
 
@@ -103,7 +103,7 @@ $$ \max_{0 \le t \le 1} \lvert \widetilde{W}_n(t) - B^{(n)}_t \rvert \to 0 \qqua
 :::
 
 ::: proof
-The first claim is the scaling rule (P3, @thm:brown-invariance). The time $\tau_k$ is a sum of $k$ i.i.d. variables with the mean $1$. By the strong law (P3, @prop:slaw-iid-truncation) $\frac{\tau_k}{k} \to 1$ almost surely, and so
+The first claim is the scaling rule (@thm:brown-invariance). The time $\tau_k$ is a sum of $k$ i.i.d. variables with the mean $1$. By the strong law (@prop:slaw-iid-truncation) $\frac{\tau_k}{k} \to 1$ almost surely, and so
 $$ \frac1n \max_{k \le n} \lvert \tau_k - k \rvert \to 0 \qquad \text{almost surely.} $$ {#eq:dnsk-times}
 Let $0 < \delta \le \frac12$ and $n \ge \frac1\delta$, and suppose that the maximum in @eq:dnsk-times is at most $\delta n$. Let $\frac{k-1}{n} \le t \le \frac kn$. The value $\widetilde{W}_n(t)$ lies between the values at the ends of the interval, which are $B^{(n)}$ at the times $\frac{\tau_{k-1}}{n}$ and $\frac{\tau_k}{n}$. Both times lie in $[0, 2]$, and their distance to $t$ is at most $\delta + \frac1n \le 2 \delta$. So $\lvert \widetilde{W}_n(t) - B^{(n)}_t \rvert$ is at most the modulus of continuity of $B^{(n)}$ on $[0, 2]$ at $2 \delta$. The law of this modulus is the same for all $n$. Hence
 $$ \limsup_{n \to \infty} \mathbb{P}\big(\lVert \widetilde{W}_n - B^{(n)} \rVert_\infty > \varepsilon\big) \le \mathbb{P}\big(\max\{\lvert B_s - B_t \rvert : s, t \le 2, \ \lvert s - t \rvert \le 2 \delta\} > \varepsilon\big) , $$

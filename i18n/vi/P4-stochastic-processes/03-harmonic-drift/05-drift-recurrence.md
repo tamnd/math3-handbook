@@ -1,7 +1,7 @@
 ---
 title: Tính hồi quy qua độ trôi
 source: content/P4-stochastic-processes/03-harmonic-drift/05-drift-recurrence.md
-source_hash: "c13b620e"
+source_hash: "3dbbb2eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Cho $P$ tối giản. Cho $V : S \to [0, \infty)$ tiến ra vô cùng trên $S$,
 ::: proof
 Kế hoạch: một xích tạm thời có thể tránh $F$, và khi đó $V(X_n)$ vừa tiến ra vô cùng vừa tiến đến một giới hạn hữu hạn.
 
-Ta có thể thêm trạng thái vào $F$, nên giả sử $F \ne \emptyset$. Giả sử $P$ tạm thời. Khi đó, từ mỗi điểm xuất phát, hầu chắc chắn xích chỉ thăm mỗi trạng thái hữu hạn lần (P1, @prop:markov-returns-geometric cùng với tính Markov mạnh). Trước hết giả sử $\mathbb{P}_y(\tau_F < \infty) = 1$ với mọi $y \in S$. Theo tính Markov tại các thời điểm $1, 2, \ldots$, xích sẽ thăm $F$ vô hạn lần. Vì $F$ hữu hạn, với một xác suất dương xích sẽ thăm một trạng thái nào đó vô hạn lần, một mâu thuẫn. Vậy có một $y$ với $\mathbb{P}_y(\tau_F = \infty) > 0$.
+Ta có thể thêm trạng thái vào $F$, nên giả sử $F \ne \emptyset$. Giả sử $P$ tạm thời. Khi đó, từ mỗi điểm xuất phát, hầu chắc chắn xích chỉ thăm mỗi trạng thái hữu hạn lần (@prop:markov-returns-geometric cùng với tính Markov mạnh). Trước hết giả sử $\mathbb{P}_y(\tau_F < \infty) = 1$ với mọi $y \in S$. Theo tính Markov tại các thời điểm $1, 2, \ldots$, xích sẽ thăm $F$ vô hạn lần. Vì $F$ hữu hạn, với một xác suất dương xích sẽ thăm một trạng thái nào đó vô hạn lần, một mâu thuẫn. Vậy có một $y$ với $\mathbb{P}_y(\tau_F = \infty) > 0$.
 
 Theo @lem:drift-supermartingale, dãy $V(X_n)$ hội tụ hầu chắc chắn đến một giới hạn hữu hạn trên $\{\tau_F = \infty\}$. Vậy dãy bị chặn bởi một số $M$ nào đó, phụ thuộc vào quỹ đạo, và quỹ đạo ở lại trong tập hữu hạn $\{V \le M\}$. Khi đó nó thăm một trạng thái nào đó vô hạn lần. Biến cố này có xác suất $0$, một mâu thuẫn.
 :::
@@ -90,7 +90,7 @@ Tỉ lệ trong $20\,000$ bước ngẫu nhiên đã quay lại $0$ tính đến
 :::
 
 ::: example ex:drift-half-exact (Xác suất quay lại khi c = 1/2)
-Cho $c = \frac12$ với quy tắc của @fig:drift-birth-death. Khi đó $p_1 = \frac34$ và $p_x = \frac{x + 1}{2x}$ với $x \ge 2$. Hàm $w(x) = \frac{2}{5x}$ với $x \ge 1$, cùng với $w(0) = 1$, thỏa mãn hệ phương trình cho $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. Tại $x \ge 2$ ta có $\frac{x + 1}{2x} \cdot \frac{1}{x + 1} + \frac{x - 1}{2x} \cdot \frac{1}{x - 1} = \frac1x$, và tại $1$ ta có $\frac34 \cdot \frac15 + \frac14 = \frac25$. Vậy $h \le w$, và $h$ tiến đến $0$. Hiệu $w - h$ bị chặn, điều hòa ngoài $0$ và bằng $0$ tại $0$. Theo P3, @prop:mkv-harmonic-hitting, với phép dừng tại $\tau_0 \wedge \tau_n$, hiệu này không vượt quá $\max(w(n), h(n))$ với mỗi $n$. Vậy $h = w$, và bước ngẫu nhiên quay lại $0$ với xác suất $h(1) = \frac25$.
+Cho $c = \frac12$ với quy tắc của @fig:drift-birth-death. Khi đó $p_1 = \frac34$ và $p_x = \frac{x + 1}{2x}$ với $x \ge 2$. Hàm $w(x) = \frac{2}{5x}$ với $x \ge 1$, cùng với $w(0) = 1$, thỏa mãn hệ phương trình cho $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. Tại $x \ge 2$ ta có $\frac{x + 1}{2x} \cdot \frac{1}{x + 1} + \frac{x - 1}{2x} \cdot \frac{1}{x - 1} = \frac1x$, và tại $1$ ta có $\frac34 \cdot \frac15 + \frac14 = \frac25$. Vậy $h \le w$, và $h$ tiến đến $0$. Hiệu $w - h$ bị chặn, điều hòa ngoài $0$ và bằng $0$ tại $0$. Theo @prop:mkv-harmonic-hitting, với phép dừng tại $\tau_0 \wedge \tau_n$, hiệu này không vượt quá $\max(w(n), h(n))$ với mỗi $n$. Vậy $h = w$, và bước ngẫu nhiên quay lại $0$ với xác suất $h(1) = \frac25$.
 :::
 
 ::: check chk:drift-recurrence
