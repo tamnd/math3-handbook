@@ -66,7 +66,7 @@ Let $\mathfrak{p}$ be a prime of $K$, and let $e_i$, $f_i$ and $g$ be as in @thm
 In a quadratic field these cases cover every $p$. The sum of the $e_if_i$ is $2$, so $p$ splits completely, is inert, or is totally ramified. The rule for $\mathbb{Z}[\sqrt{-5}]$ in A7, @prop:dede-quadratic-primes, now reads: $2$ and $5$ ramify, $3$ and $7$ split completely, and $11$ is inert (@fig:ramk-spec).
 
 ::: figure fig:ramk-spec {fig=t2-ramk-spec width=0.95}
-The primes of $\mathbb{Z}[\sqrt{-5}]$ over $2$, $3$, $5$, $7$ and $11$. Over $2$ and $5$ the two sheets touch, and there is one prime with $e = 2$. Over $3$ and $7$ there are two primes with $e = f = 1$. Over $11$ there is one large point, the prime $(11)$ with $f = 2$.
+The primes of $\mathbb{Z}[\sqrt{-5}]$ over $2$, $3$, $5$, $7$ and $11$. Over $2$ and $5$ the two sheets touch, and there is one prime with $e = 2$. Over $3$ and $7$ there are two primes with $e = f = 1$. Over $11$ the sheets also join, in one large point, but there $e = 1$: it is the prime $(11)$ with $f = 2$.
 :::
 
 A field of degree $3$ has more shapes, and three of them are in @fig:ramk-efg. The next section shows how to find them. Over $5$ there are two primes with different residue degrees. So $5$ is neither inert nor does it split completely.

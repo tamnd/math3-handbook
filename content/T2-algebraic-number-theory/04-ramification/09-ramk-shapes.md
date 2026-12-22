@@ -22,16 +22,16 @@ The shares of the three shapes in $\mathbb{Q}(\sqrt[3]{2})$ among the primes fro
 
 ## No congruence decides
 
-For a quadratic field the shape of $p$ depends only on $p$ modulo $\lvert d_K \rvert$. For $K = \mathbb{Q}(\sqrt[3]{2})$ there is no such number.
+For a quadratic field the shape of $p$ depends only on $p$ modulo $\lvert d_K \rvert$, as Chapter 8 proves. For $K = \mathbb{Q}(\sqrt[3]{2})$ there is no such number.
 
 ::: proposition prop:ramk-no-congruence (Complete splitting is not a congruence in a nonabelian field)
-Let $K \neq \mathbb{Q}$ be a number field, let $L$ be its Galois closure over $\mathbb{Q}$, and suppose that $\operatorname{Gal}(L/\mathbb{Q})$ is not abelian. Then for every $m \geq 1$ there are infinitely many primes $p \equiv 1 \pmod m$ that split completely in $K$, and infinitely many primes $p \equiv 1 \pmod m$ that do not.
+Let $K$ be a number field, let $L$ be its Galois closure over $\mathbb{Q}$, and suppose that $\operatorname{Gal}(L/\mathbb{Q})$ is not abelian. Then for every $m \geq 1$ there are infinitely many primes $p \equiv 1 \pmod m$ that split completely in $K$, and infinitely many primes $p \equiv 1 \pmod m$ that do not.
 :::
 
 ::: proof
-We use Chebotarev's theorem. Let $M = L(\zeta_m)$, a Galois extension of $\mathbb{Q}$. A prime that is unramified in $M$ and has the Frobenius element $1$ there splits completely in $M$. So it splits completely in $K$ and in $\mathbb{Q}(\zeta_m)$, and it is $1$ modulo $m$ by @thm:ramk-cyclotomic. There are infinitely many of these primes.
+We use Chebotarev's theorem. Let $M = L(\zeta_m)$, a Galois extension of $\mathbb{Q}$. A prime that is unramified in $M$ and has the Frobenius element $1$ there splits completely in $M$. So it splits completely in $K$ and in $\mathbb{Q}(\zeta_m)$, and it is $1$ modulo $m$ by @thm:ramk-cyclotomic. There are infinitely many of these primes. Here and below we leave out the finitely many primes that divide $m$.
 
-The field $L$ is not contained in $\mathbb{Q}(\zeta_m)$, because $\operatorname{Gal}(L/\mathbb{Q})$ would be a quotient of an abelian group. So $M \neq \mathbb{Q}(\zeta_m)$, and there is $\sigma \neq 1$ in $\operatorname{Gal}(M/\mathbb{Q}(\zeta_m))$. Infinitely many primes $p$ have $\sigma$ in their Frobenius class. The class of $\sigma$ lies in the normal subgroup $\operatorname{Gal}(M/\mathbb{Q}(\zeta_m))$, so $p \equiv 1 \pmod m$ for $p \nmid m$. Since $\sigma \neq 1$ and $M = L(\zeta_m)$, the restriction of $\sigma$ to $L$ is not $1$. So $p$ does not split completely in $L$, and by @prop:ramk-split-subfield it does not split completely in $K$.
+The field $L$ is not contained in $\mathbb{Q}(\zeta_m)$, because $\operatorname{Gal}(L/\mathbb{Q})$ would be a quotient of an abelian group. So $M \neq \mathbb{Q}(\zeta_m)$, and there is $\sigma \neq 1$ in $\operatorname{Gal}(M/\mathbb{Q}(\zeta_m))$. Infinitely many primes $p$ have $\sigma$ in their Frobenius class. The class of $\sigma$ lies in the normal subgroup $\operatorname{Gal}(M/\mathbb{Q}(\zeta_m))$, so $p \equiv 1 \pmod m$. Since $\sigma \neq 1$ and $M = L(\zeta_m)$, the restriction of $\sigma$ to $L$ is not $1$. So $p$ does not split completely in $L$, and by @prop:ramk-split-subfield it does not split completely in $K$.
 :::
 
 So the pair $19$ and $109$ of Section 1 has infinitely many companions for each modulus. The complete statement is that the primes that split completely in $K$ are given by congruences exactly when the Galois closure of $K$ is abelian over $\mathbb{Q}$. The article [@wyman1972] explains this with many examples. One direction is @prop:ramk-no-congruence. The other uses the Kronecker-Weber theorem (A5, @thm:cycl-kronecker-weber), which puts every abelian field into some $\mathbb{Q}(\zeta_m)$.

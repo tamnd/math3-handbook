@@ -21,7 +21,7 @@ An element $\sigma$ of $G$ with @eq:ramk-frobenius is in $D(\mathfrak{P})$, beca
 
 ## Dedekind's theorem again
 
-A5 defined the Frobenius class of $p$ for a polynomial, with @thm:cgal-dedekind. The proof there chose a homomorphism from a ring of roots to a finite field. The kernel of that homomorphism is a prime over $p$. Here is the theorem in the language of this chapter.
+A5 defined the Frobenius class of $p$ for a polynomial, with @thm:cgal-dedekind. Its class is the Frobenius class of this section, by the following argument. That proof takes the roots of $\bar f$ in any order, and a new order does not change the class. Let $a_1, \dots, a_n$ be the roots of $f(x)$. Take a prime $\mathfrak{P}$ over $p$, and let $\beta_i$ be the class of $a_i$ modulo $\mathfrak{P}$. Then the product over $G$ in that proof reduces modulo $\mathfrak{P}$ to the product over the same set $G$. So $T = G$ there, and we can take $\tau_0 = 1$. The class of $p$ is then the class of the permutation $\pi$ with $\beta_i^p = \beta_{\pi(i)}$, and by @eq:ramk-frobenius this is $\operatorname{Frob}_{\mathfrak{P}}$ as a permutation of the roots. Here is the theorem in the language of this chapter.
 
 ::: proposition prop:ramk-cycles (Cycles and factors)
 Let $f(x) \in \mathbb{Z}[x]$ be monic with distinct roots, let $L$ be its splitting field, and let $p$ be a prime that does not divide $\operatorname{disc} f$. Then $p$ is unramified in $L$. For every prime $\mathfrak{P}$ of $L$ over $p$, the element $\operatorname{Frob}_{\mathfrak{P}}$ permutes the roots of $f$ in cycles. The lengths of the cycles are the degrees of the irreducible factors of $f$ modulo $p$.
@@ -104,16 +104,16 @@ Also, $2$ is a square modulo $q$ exactly when $q \equiv \pm 1 \pmod 8$.
 :::
 
 ::: proof
-Let $\zeta = \zeta_q$. By A5, @prop:cycl-quadratic-subfield the sum $\tau = \sum_{a=1}^{q-1}\left(\frac aq\right)\zeta^a$ satisfies $\tau^2 = q^*$. So $E = \mathbb{Q}(\sqrt{q^*})$ is a subfield of $\mathbb{Q}(\zeta)$. We look at the restriction of $\sigma_p$ to $E$ in two ways.
+Let $\zeta = \zeta_q$. By A5, @prop:cycl-quadratic-subfield the sum $s = \sum_{a=1}^{q-1}\left(\frac aq\right)\zeta^a$ satisfies $s^2 = q^*$. So $E = \mathbb{Q}(\sqrt{q^*})$ is a subfield of $\mathbb{Q}(\zeta)$. We look at the restriction of $\sigma_p$ to $E$ in two ways.
 
-First, $\sigma_p(\tau) = \sum_a \left(\frac aq\right)\zeta^{pa}$. With $b = pa$ we have $\left(\frac aq\right) = \left(\frac pq\right)\left(\frac bq\right)$, so $\sigma_p(\tau) = \left(\frac pq\right)\tau$. So $\sigma_p$ is the identity on $E$ exactly when $p$ is a square modulo $q$.
+First, $\sigma_p(s) = \sum_a \left(\frac aq\right)\zeta^{pa}$. With $b = pa$ we have $\left(\frac aq\right) = \left(\frac pq\right)\left(\frac bq\right)$, so $\sigma_p(s) = \left(\frac pq\right)s$. So $\sigma_p$ is the identity on $E$ exactly when $p$ is a square modulo $q$.
 
 Second, $\sigma_p$ is the Frobenius element of $p$ in $\mathbb{Q}(\zeta)$, so its restriction is the Frobenius element of $p$ in $E$. It is the identity exactly when $p$ splits completely in $E$. We have $q^* \equiv 1 \pmod 4$, so $p$ does not divide $d_E = q^*$, and @prop:ramk-quadratic applies. An odd $p$ splits completely exactly when $\left(\frac{q^*}{p}\right) = 1$. The prime $2$ splits completely exactly when $q^* \equiv 1 \pmod 8$, that is, when $q \equiv \pm 1 \pmod 8$.
 
 The two answers agree. For odd $p$ this is the first equation. The second follows with $\left(\frac{-1}{p}\right) = (-1)^{(p-1)/2}$ (T1, @thm:qres-supplements).
 :::
 
-T1 gave two proofs of the law, in @thm:rcp-reciprocity and with Gauss sums, and remarked that raising to the power $q$ acts on the field of the roots of unity in two ways. This is now a precise statement. The one way is the action of $\sigma_p$ on $\zeta$, and the other is the splitting of $p$ in the quadratic field. The question "is $q^*$ a square modulo $p$?" asks about infinitely many primes $p$, and the answer has a period in $p$ because $E$ is inside a cyclotomic field.
+T1 gave two proofs of the law, in @thm:rcp-reciprocity and with Gauss sums in @sec:rcp-gauss-proof. It remarked that raising to the power $q$ acts on the field of the roots of unity in two ways. This is now a precise statement. The one way is the action of $\sigma_p$ on $\zeta$, and the other is the splitting of $p$ in the quadratic field. The question "is $q^*$ a square modulo $p$?" asks about infinitely many primes $p$, and the answer has a period in $p$ because $E$ is inside a cyclotomic field.
 
 ::: check chk:ramk-frobenius
 1. Find $f$ and $g$ for $p = 2$ in $\mathbb{Q}(\zeta_{15})$ and for $p = 7$ in $\mathbb{Q}(\zeta_{20})$.

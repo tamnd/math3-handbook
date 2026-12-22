@@ -2,7 +2,7 @@
 title: The different
 ---
 
-The discriminant is a number. It says that a prime over $p$ has $e > 1$, but it does not say which one, and it says nothing about an extension $L$ of $K$. In this section we find an ideal of $\mathcal{O}_L$ whose prime factors are exactly the ramified primes $\mathfrak{P}$. Its norm is the absolute value of the discriminant. The idea is to ask how much larger than $\mathcal{O}_L$ a set can be when all traces must stay integral.
+The discriminant is a number. It says that a prime over $p$ has $e > 1$, but it does not say which one, and it says nothing about an extension $L$ of $K$. In this section we find an ideal of $\mathcal{O}_L$ whose prime factors are exactly the ramified primes $\mathfrak{P}$. For $K = \mathbb{Q}$ its norm is $\lvert d_L \rvert$. The idea is to ask how much larger than $\mathcal{O}_L$ a set can be when all traces must stay integral.
 
 ## The dual of the ring of integers
 

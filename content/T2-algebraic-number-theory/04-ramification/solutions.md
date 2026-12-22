@@ -154,7 +154,7 @@ For $p = 2$ we have $e = f = 2$, $g = 1$, and for $p = 5$ we have $e = g = 2$, $
 ::: solution exr:ramk-three-quadratics
 None of $13$, $17$ and $221 = 13 \cdot 17$ is a square in $\mathbb{Q}$, so there is no rational root. For $p = 2$ take $x = 1$. Modulo $13$ we have $17 \equiv 2^2$, and modulo $17$ we have $13 \equiv 8^2$. For another $p$, if $13$ and $17$ are not squares modulo $p$, then their product $221$ is a square, because the Legendre symbol is multiplicative.
 
-Let $L = \mathbb{Q}(\sqrt{13}, \sqrt{17})$. Its group has order $4$ and is not cyclic. An unramified prime has a cyclic decomposition group $D$, so $\lvert D \rvert \leq 2$. So the field $L^D$ contains one of $\mathbb{Q}(\sqrt{13})$, $\mathbb{Q}(\sqrt{17})$ and $\mathbb{Q}(\sqrt{221})$, and $p$ splits in it by @prop:ramk-split-subfield. This gives a root of one of the three factors.
+Let $L = \mathbb{Q}(\sqrt{13}, \sqrt{17})$. Its group has order $4$ and is not cyclic. An unramified prime has a cyclic decomposition group $D$, so $\lvert D \rvert \leq 2$. The ramified primes are $13$ and $17$. For them $\lvert D \rvert = ef = 2$, since $13$ splits in $\mathbb{Q}(\sqrt{17})$ and $17$ splits in $\mathbb{Q}(\sqrt{13})$. So the field $L^D$ contains one of $\mathbb{Q}(\sqrt{13})$, $\mathbb{Q}(\sqrt{17})$ and $\mathbb{Q}(\sqrt{221})$, and $p$ splits in it by @prop:ramk-split-subfield. This gives a root of one of the three factors.
 :::
 
 ::: solution exr:ramk-infinitely-many
