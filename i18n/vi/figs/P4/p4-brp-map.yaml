@@ -1,0 +1,9 @@
+# The labels of figs/P4/p4-brp-map.py in Vietnamese.
+"$m < 1$: dies fast": "$m < 1$: tuyệt chủng nhanh"
+"$m = 1$: dies slowly": "$m = 1$: tuyệt chủng chậm"
+"$m > 1$: can live forever": "$m > 1$: có thể sống mãi"
+"total progeny": "tổng số con cháu"
+"several types": "nhiều loại"
+'$\rho(M) \text{ in place of } m$': '$\rho(M) \text{ thay cho } m$'
+"epidemics": "dịch bệnh"
+'$R_0 \text{ in place of } m$': '$R_0 \text{ thay cho } m$'

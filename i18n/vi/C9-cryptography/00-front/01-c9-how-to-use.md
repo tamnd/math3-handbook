@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C9-cryptography/00-front/01-c9-how-to-use.md
-source_hash: "58ca85a9"
+source_hash: "286a3ded"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,8 @@ Khi học xong cuốn sách, bạn có thể:
 - chọn một đường cong eliptic an toàn, phá một đường cong dị thường và một đường cong có bậc nhúng nhỏ, và dựng từ một cặp ghép một phép mã hóa dùng tên làm khóa;
 - định nghĩa chữ ký số, chứng minh sự an toàn của chữ ký Lamport, chữ ký băm toàn miền và chữ ký Schnorr, và giải thích cuộc trao đổi mở đầu một kết nối web;
 - viết một chứng minh không tiết lộ tri thức cùng với bộ mô phỏng của nó, chứng minh rằng bài toán tô 3 màu có một chứng minh như vậy, và biến một cuộc đối thoại thành một chữ ký hoặc một chứng minh ngắn;
-- chứng minh định lý Minkowski, chạy thuật toán LLL, chứng minh sự an toàn của sơ đồ Regev từ bài toán học với lỗi, và giải thích vì sao độ khó của bài toán này suy ra từ trường hợp xấu nhất của các bài toán về dàn;
+- chặn độ dài vectơ ngắn nhất của một dàn bằng định lý Minkowski, và chạy thuật toán LLL;
+- chứng minh sự an toàn của sơ đồ Regev từ bài toán học với lỗi, và giải thích vì sao độ khó của bài toán này suy ra từ trường hợp xấu nhất của các bài toán về dàn;
 - nhân bằng phép biến đổi lý thuyết số, và mô tả ba tiêu chuẩn hậu lượng tử của năm 2024 cùng các chứng minh đằng sau chúng.
 
 ## Cuốn sách này dành cho ai
@@ -58,7 +59,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Mười tám bài tập trên một thang bốn bậc, và hai mươi bài trong Chương 10. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần một lựa chọn phương pháp hoặc hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu. Một bài tập yêu cầu bạn tính toán bằng chương trình của chương, và một bài yêu cầu bạn viết một chứng minh bằng Lean. Mọi bài tập đều có lời giải hoặc gợi ý.
 
-Một vài định lý được phát biểu mà không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Coppersmith về các nghiệm nhỏ trong Chương 5 và bước lượng tử của định lý Regev trong Chương 10 nằm trong số đó. Cuốn sách đánh dấu mỗi định lý như vậy và nói có thể tìm chứng minh của nó ở đâu.
+Một vài định lý được phát biểu mà không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Coppersmith về các nghiệm nhỏ trong Chương 5, định lý Minkowski và bước lượng tử của định lý Regev trong Chương 10 nằm trong số đó. Cuốn sách đánh dấu mỗi định lý như vậy và nói có thể tìm chứng minh của nó ở đâu.
 
 Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện Mathlib của Lean có trường hữu hạn, ký hiệu Legendre và ký hiệu Jacobi, phân số hội tụ, nhóm của một đường cong eliptic, các dàn và định lý Minkowski. Nó không có hệ mã nào, không có trò chơi an toàn, không có chữ ký và không có bài toán học với lỗi. Vì vậy các bài tập Lean của cuốn sách này làm việc với phần đại số, phần đếm và các bất đẳng thức bên trong các chứng minh.
 
@@ -93,7 +94,7 @@ Phần II, các Chương 5 đến 7, nói về khóa công khai. Chương 5 đ�
 
 Phần III, các Chương 8 và 9, nói về chữ ký và chứng minh. Chương 8 dựng chữ ký từ hàm một chiều, từ RSA và từ lôgarit rời rạc, và giải thích các chứng chỉ. Chương 9 định nghĩa chứng minh không tiết lộ tri thức bằng một bộ mô phỏng, chứng minh rằng bài toán tô 3 màu có một chứng minh như vậy, và biến các cuộc đối thoại thành các chứng minh ngắn không cần đối thoại.
 
-Phần IV, các Chương 10 và 11, nói về các dàn. Chương 10 chứng minh định lý Minkowski, rút gọn các cơ sở bằng thuật toán LLL, và đi đến cột mốc, sơ đồ Regev cùng sự an toàn của nó. Chương 11 thêm cấu trúc của một vành, và mô tả các tiêu chuẩn ML-KEM, ML-DSA và SLH-DSA.
+Phần IV, các Chương 10 và 11, nói về các dàn. Chương 10 chặn độ dài vectơ ngắn nhất của một dàn bằng định lý Minkowski, rút gọn các cơ sở bằng thuật toán LLL, và đi đến cột mốc, sơ đồ Regev cùng sự an toàn của nó. Chương 11 thêm cấu trúc của một vành, và mô tả các tiêu chuẩn ML-KEM, ML-DSA và SLH-DSA.
 
 ## Các lộ trình đọc
 
