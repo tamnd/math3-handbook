@@ -1,7 +1,7 @@
 ---
 title: "Không điểm của mã cyclic"
 source: content/D5-coding-theory/06-cyclic-codes/04-cycc-zeros.md
-source_hash: "a28dca6b"
+source_hash: "5a2f8a29"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Mã cyclic nhị phân độ dài 23 với đa thức sinh trong @eq:cycc-golay-
 :::
 
 ::: proof
-Đánh số các vị trí của $\mathcal{G}_{23}$ từ 1 đến 23. Với $i = 0, 1, \dots, 22$, chuyển chữ cái của $x^i$ tới vị trí mang số đứng thứ $i + 1$ trong danh sách
+Đánh số các vị trí của $\mathcal{G}_{23}$ từ 1 đến 23. Với $i = 0, 1, \dots, 22$, chuyển chữ cái của $x^i$ tới vị trí là số hạng thứ $i + 1$ của danh sách
 $$ \begin{gathered} 1, 2, 3, 4, 5, 12, 17, 21, 19, 18, 14, 10, \\ 16, 22, 20, 9, 7, 15, 8, 6, 13, 11, 23 . \end{gathered} $$
 Các từ $g, xg, \dots, x^{11} g$ tạo thành một cơ sở của mã cyclic. Phép thử `TestGolay` trong `examples/D5/cyclic` kiểm tra rằng phép hoán vị đưa cả mười hai từ này vào $\mathcal{G}_{23}$. Vậy nó đưa mã cyclic vào $\mathcal{G}_{23}$. Hai mã đều có số chiều 12, nên chúng tương đương.
 :::

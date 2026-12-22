@@ -1,7 +1,7 @@
 ---
 title: "Các đối xứng của mã cyclic"
 source: content/D5-coding-theory/06-cyclic-codes/07-cycc-limits.md
-source_hash: "17adbdea"
+source_hash: "eb948663"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Khoảng cách tối thiểu của một mã thặng dư bậc hai nhị phân l
 Gọi $w$ là trọng số nhỏ nhất của một từ khác không của $\widehat{C}$. Số này chẵn. Các ánh xạ của @prop:cycc-gleason-prange có thể chuyển mỗi vị trí tới mọi vị trí khác. Một trong số chúng chuyển một chữ cái khác không của một từ như vậy tới vị trí $\infty$. Xóa chữ cái này, ta được một từ mã của $C$ có trọng số $w - 1$. Không có từ mã khác không nào của $C$ có trọng số nhỏ hơn, vì phép mở rộng tăng trọng số nhiều nhất 1. Vậy khoảng cách tối thiểu là $w - 1$.
 :::
 
-Với $p = 23$, các ánh xạ của định lý tạo thành một nhóm có $23 (23^2 - 1)/2 = 6072$ phần tử. Nhóm tự đẳng cấu của $\mathcal{G}_{24}$ là nhóm Mathieu $M_{24}$ có $244823040$ phần tử [@macwilliams1977].
+Với $p = 23$, các ánh xạ của @prop:cycc-gleason-prange tạo thành một nhóm có $23 (23^2 - 1)/2 = 6072$ phần tử. Nhóm tự đẳng cấu của $\mathcal{G}_{24}$ là nhóm Mathieu $M_{24}$ có $244823040$ phần tử [@macwilliams1977].
 
 ## Những gì còn mở và những gì tiếp theo
 
