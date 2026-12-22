@@ -1,7 +1,7 @@
 ---
 title: "Chỗ các định lý dừng lại"
 source: content/A9-lie-algebras/03-nilpotent-solvable/06-nsol-limits.md
-source_hash: "aaf1c6a5"
+source_hash: "c2b920e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Trên $\mathbb{Q}$ phần tử ở góc là $-2$. Theo mod $3$ nó là $1$, và 
 Các ánh xạ $x$ và $y$ với $p = 3$ trên cơ sở $e_0, e_1, e_2$, đặt trên một đường tròn. Các mũi tên của $x$ đi một vòng quanh đường tròn, và $y$ nhân $e_i$ với $i$. Móc $[y, x]$ chuyển $e_i$ thành $(i + 1 - i)e_{i+1}$ với $i = 0, 1$, và $e_2$ thành $(0 - 2)e_0 = e_0$, vì $-2 = 1$ theo mod $3$. Vậy $[y, x] = x$.
 :::
 
-::: proposition prop:nsol-char-p (Một đại số giải được không có vectơ riêng chung)
+::: proposition prop:nsol-char-p (Một đại số giải được không có vectơ riêng chung) {lean="none: an explicit example in characteristic p; Mathlib has no such example"}
 Cho $k$ là một trường đặc số $p > 0$, và cho $x$ và $y$ là các ánh xạ ở trên của $V = k^p$. Khi đó $[y, x] = x$, nên không gian $L$ sinh bởi $x$ và $y$ là một đại số con giải được của $\mathfrak{gl}(V)$ có số chiều $2$. Nhưng $x$ và $y$ không có vectơ riêng chung.
 :::
 

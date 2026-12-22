@@ -6,7 +6,7 @@ Each $x \in \mathfrak{b}_n$ has $x e_1 = x_{11} e_1$, so $e_1$ is a common eigen
 
 The main step of the proof is the next lemma, and characteristic $0$ enters in its last line.
 
-::: lemma lem:nsol-invariance (The invariance lemma)
+::: lemma lem:nsol-invariance (The invariance lemma) {lean="none: Mathlib uses the invariance lemma only inside its proof of Lie's theorem, in a private form"}
 Let $k$ be a field of characteristic $0$, let $L$ be a subalgebra of $\mathfrak{gl}(V)$, let $I$ be an ideal of $L$, and let $\lambda \colon I \to k$ be linear. Then the space
 
 $$
@@ -101,7 +101,7 @@ for _, x := range ws { // the invariance lemma
 return eigenvectorIn(z, ws)
 ```
 
-::: corollary cor:nsol-triangular (Solvable algebras are triangular)
+::: corollary cor:nsol-triangular (Solvable algebras are triangular) {lean="none: the flag form of Lie's theorem; Mathlib gives a common eigenvector, not a full flag"}
 Let $V$ have dimension $n \ge 1$ over $\mathbb{C}$.
 
 1. If $L \subseteq \mathfrak{gl}(V)$ is solvable, then there is a flag $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ with $x V_i \subseteq V_i$ for every $x \in L$ and every $i$. In a basis adapted to the flag, every element of $L$ is upper triangular.
@@ -115,7 +115,7 @@ Let $V$ have dimension $n \ge 1$ over $\mathbb{C}$.
 
 Two commuting operators $S$ and $T$ span an abelian, so solvable, Lie algebra. For it @thm:nsol-lie and @cor:nsol-triangular give A2, @prop:inv-common-eigenvector and @prop:inv-simultaneous-triangular over $\mathbb{C}$. Here the lemma is the fact that $T$ maps each eigenspace of $S$ into itself.
 
-::: corollary cor:nsol-derived-nilpotent (The derived algebra is nilpotent)
+::: corollary cor:nsol-derived-nilpotent (The derived algebra is nilpotent) {lean="none: needs the flag form of Lie's theorem, which Mathlib does not state"}
 Let $L$ be a solvable Lie algebra of finite dimension over $\mathbb{C}$. Then $[L, L]$ is nilpotent.
 :::
 
@@ -125,7 +125,7 @@ By @cor:nsol-triangular, part 1, applied to the solvable algebra $\operatorname{
 
 For example $[\mathfrak{b}_n, \mathfrak{b}_n] = \mathfrak{n}_n$ is nilpotent. The converse holds over every field. If $[L, L]$ is nilpotent, it is solvable by @prop:nsol-nilpotent-solvable. Also $L/[L, L]$ is abelian, so $L$ is solvable by @prop:nsol-solvable-closed.
 
-::: corollary cor:nsol-irreducible-one (Irreducible modules of solvable algebras)
+::: corollary cor:nsol-irreducible-one (Irreducible modules of solvable algebras) {lean="none: needs Lie's theorem over an algebraically closed field in the form of irreducible modules; Mathlib does not state it"}
 Let $L$ be a solvable Lie algebra over $\mathbb{C}$, and let $V$ be an irreducible $L$-module of finite dimension. Then $\dim V = 1$.
 :::
 

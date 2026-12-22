@@ -1,7 +1,7 @@
 ---
 title: "Phép phân loại các sơ đồ"
 source: content/A9-lie-algebras/09-dynkin-classification/05-dynk-classification-diagrams.md
-source_hash: "3c760d34"
+source_hash: "b79cabfd"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Với các số nguyên $p, q, r \geq 1$ cho $T_{p,q,r}$ là cây có ba nhánh 
 
 ## Định lý
 
-::: theorem thm:dynk-diagrams (Các sơ đồ Dynkin liên thông)
+::: theorem thm:dynk-diagrams (Các sơ đồ Dynkin liên thông) {lean="none: the classification of Dynkin diagrams; Mathlib does not have it in v4.36.0"}
 Sơ đồ Dynkin của mọi cơ sở nghiệm của một hệ nghiệm bất khả quy là một trong các sơ đồ
 $$ A_n \ (n \geq 1), \quad B_n \ (n \geq 2), \quad C_n \ (n \geq 3), \quad D_n \ (n \geq 4), \quad E_6, \quad E_7, \quad E_8, \quad F_4, \quad G_2 $$
 của @fig:dynk-opening, và không có hai sơ đồ nào trong đó là như nhau.

@@ -1,7 +1,7 @@
 ---
 title: "Tính toán trong U(sl2)"
 source: content/A9-lie-algebras/10-enveloping-pbw/05-pbw-sl2.md
-source_hash: "9d64e8bc"
+source_hash: "2fb35f30"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Tập hợp gồm $20$ đơn thức có bậc không quá $3$, xếp theo trọn
 Trong phần này $k = \mathbb{C}$. Cho
 $$ c = ef + fe + \tfrac12 h^2 = 2fe + h + \tfrac12 h^2 \in U(\mathfrak{sl}_2) . $$ {#eq:pbw-c}
 
-::: proposition prop:pbw-center-sl2 (Tâm của $U(\mathfrak{sl}_2)$)
+::: proposition prop:pbw-center-sl2 (Tâm của $U(\mathfrak{sl}_2)$) {lean="none: needs the PBW theorem and the Casimir element, which Mathlib does not have"}
 Trên $\mathbb{C}$ tâm của $U(\mathfrak{sl}_2)$ là $\mathbb{C}[c]$, và các lũy thừa $1, c, c^2, \dots$ độc lập tuyến tính.
 :::
 

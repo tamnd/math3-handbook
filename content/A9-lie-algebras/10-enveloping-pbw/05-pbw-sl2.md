@@ -65,7 +65,7 @@ The $20$ monomials of degree at most $3$ by their weight under $\operatorname{ad
 In this part $k = \mathbb{C}$. Let
 $$ c = ef + fe + \tfrac12 h^2 = 2fe + h + \tfrac12 h^2 \in U(\mathfrak{sl}_2) . $$ {#eq:pbw-c}
 
-::: proposition prop:pbw-center-sl2 (The center of $U(\mathfrak{sl}_2)$)
+::: proposition prop:pbw-center-sl2 (The center of $U(\mathfrak{sl}_2)$) {lean="none: needs the PBW theorem and the Casimir element, which Mathlib does not have"}
 Over $\mathbb{C}$ the center of $U(\mathfrak{sl}_2)$ is $\mathbb{C}[c]$, and the powers $1, c, c^2, \dots$ are linearly independent.
 :::
 

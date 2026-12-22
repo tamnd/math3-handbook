@@ -3535,6 +3535,22 @@ G7 Chapter 8 added these words.
 | gap; Clifford's bound | khoảng trống; cận Clifford |
 | stable subspace; finite rank; commutator (Tate's proof) | không gian con ổn định; hạng hữu hạn; hoán tử |
 
+G7 Chapter 9 added these words.
+
+| English | Vietnamese |
+|---|---|
+| blow-up; to blow up; blown-up plane | phép nổ; nổ (một điểm); mặt phẳng được nổ |
+| exceptional curve, set; direction (a point of $E$) | đường cong, tập ngoại lệ; hướng |
+| total transform; strict transform | biến đổi toàn phần; biến đổi ngặt |
+| tangent cone; Möbius band | nón tiếp xúc; dải Möbius |
+| resolution of singularities; infinitely near point | phép giải kỳ dị; điểm vô cùng gần |
+| total ring of fractions; zero ring | vành thương toàn phần; vành không |
+| geometric genus; self-intersection number | giống hình học; số tự giao |
+| class of a curve on a blown-up plane | lớp của một đường cong trên mặt phẳng được nổ |
+| to contract; contraction | co (thành một điểm); phép co |
+| chain; diagram, dot, edge | xích; sơ đồ, chấm, cạnh |
+| conditions of adjunction (of adjoint curves and surfaces) | các điều kiện phụ hợp |
+
 G7 Chapter 10 added these words.
 
 | English | Vietnamese |

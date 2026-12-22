@@ -1,7 +1,7 @@
 ---
 title: "Các hệ nghiệm cổ điển"
 source: content/A9-lie-algebras/07-root-systems/09-rsys-classical.md
-source_hash: "e6fe2053"
+source_hash: "dca432d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hạng $2$ có bốn hệ nghiệm. Trong mọi hạng $n \geq 1$ có các hệ 
 
 ## Bốn dãy
 
-::: proposition prop:rsys-classical (Các hệ nghiệm $A_n$, $B_n$, $C_n$, $D_n$)
+::: proposition prop:rsys-classical (Các hệ nghiệm $A_n$, $B_n$, $C_n$, $D_n$) {lean="none: Mathlib does not construct the root systems of types A, B, C and D"}
 Cho $E = \mathbb{R}^n$ với các loại $B_n$, $C_n$ và $D_n$. Với $A_n$ cho $E$ là không gian các vectơ trong $\mathbb{R}^{n+1}$ có tổng các tọa độ bằng $0$. Các tập sau là các hệ nghiệm hạng $n$ với các cơ sở nghiệm đã ghi. Trong các danh sách $i \neq j$, và mọi cách chọn dấu đều xuất hiện.
 
 | Loại | Các nghiệm | Số nghiệm | Cơ sở nghiệm |

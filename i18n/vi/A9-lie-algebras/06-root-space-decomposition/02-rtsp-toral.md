@@ -1,7 +1,7 @@
 ---
 title: "Đại số con xuyến"
 source: content/A9-lie-algebras/06-root-space-decomposition/02-rtsp-toral.md
-source_hash: "0d8979f3"
+source_hash: "c70ad73e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$. Một **đại
 
 Vậy $\operatorname{ad} x : L \to L$ chéo hóa được với mọi $x \in T$. Tên gọi đến từ các nhóm ma trận, ở đó tập các ma trận đường chéo khả nghịch được gọi là một xuyến.
 
-::: proposition prop:rtsp-toral-abelian (Các đại số con xuyến abel)
+::: proposition prop:rtsp-toral-abelian (Các đại số con xuyến abel) {lean="none: Mathlib has no toral subalgebras; it works with Cartan subalgebras instead"}
 Cho $T$ là một đại số con xuyến của một đại số Lie nửa đơn $L$ trên $\mathbb{C}$. Khi đó $[x, y] = 0$ với mọi $x, y \in T$.
 :::
 
@@ -38,7 +38,7 @@ Không gian sinh bởi các phần tử nửa đơn có thể chứa những ph�
 
 Để kiểm tra trên các phần tử giao hoán, ta cần một cơ sở gồm các vectơ riêng chung cho nhiều hơn hai toán tử. Trường hợp hai toán tử là @thm:inv-simultaneous-diagonal.
 
-::: lemma lem:rtsp-common-basis (Nhiều toán tử giao hoán)
+::: lemma lem:rtsp-common-basis (Nhiều toán tử giao hoán) {lean="none: simultaneous diagonalization of a family of commuting operators in the book form; Mathlib states it differently"}
 Cho $S_1, \dots, S_r$ là các toán tử chéo hóa được trên một không gian hữu hạn chiều $V$ trên $\mathbb{C}$, với $S_iS_j = S_jS_i$ với mọi $i, j$. Khi đó $V$ có một cơ sở mà các vectơ của nó là vectơ riêng của mọi $S_i$.
 :::
 
@@ -46,7 +46,7 @@ Cho $S_1, \dots, S_r$ là các toán tử chéo hóa được trên một không
 Ta dùng quy nạp theo $r$. Với $r = 1$ đây là định nghĩa của chéo hóa được. Với $r > 1$, cho $V = E_1 \oplus \dots \oplus E_s$ là cách tách thành các không gian riêng của $S_r$. Mỗi $E_j$ bất biến dưới $S_1, \dots, S_{r-1}$ (@prop:inv-commuting-eigenspaces), và các hạn chế của chúng lên $E_j$ chéo hóa được (@lem:inv-restriction-diagonalizable). Theo quy nạp mỗi $E_j$ có một cơ sở gồm các vectơ riêng chung của $S_1, \dots, S_{r-1}$. Chúng cũng là vectơ riêng của $S_r$, vì chúng nằm trong $E_j$. Các cơ sở của $E_1, \dots, E_s$ gộp lại thành một cơ sở của $V$.
 :::
 
-::: proposition prop:rtsp-commuting-toral (Các phần tử nửa đơn giao hoán)
+::: proposition prop:rtsp-commuting-toral (Các phần tử nửa đơn giao hoán) {lean="none: needs toral subalgebras, which Mathlib does not have"}
 Cho $x_1, \dots, x_r$ là các phần tử nửa đơn của $L$ giao hoán với nhau. Khi đó không gian sinh bởi chúng là một đại số con xuyến. Nếu $T$ là một đại số con xuyến và $x \in L$ nửa đơn với $[x, T] = 0$, thì $T + \mathbb{C}x$ là một đại số con xuyến.
 :::
 
@@ -58,7 +58,7 @@ Không gian sinh là một đại số con, vì mọi móc trong nó bằng $0$.
 
 Đại số con $0$ là đại số con xuyến, nên có các đại số con xuyến. Ta cần nhiều hơn.
 
-::: lemma lem:rtsp-toral-exists (Sự tồn tại)
+::: lemma lem:rtsp-toral-exists (Sự tồn tại) {lean="none: needs toral subalgebras and the abstract Jordan decomposition; Mathlib has neither"}
 Mọi đại số Lie nửa đơn $L$ trên $\mathbb{C}$ có một đại số con xuyến khác không. Vậy các đại số con xuyến tối đại của nó khác $0$.
 :::
 

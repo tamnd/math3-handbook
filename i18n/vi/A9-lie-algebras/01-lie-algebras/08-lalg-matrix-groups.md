@@ -1,7 +1,7 @@
 ---
 title: "Đại số Lie từ các nhóm ma trận"
 source: content/A9-lie-algebras/01-lie-algebras/08-lalg-matrix-groups.md
-source_hash: "1d8d2cad"
+source_hash: "789c8c57"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Hàm mũ ma trận của @def:matrix-exponential cho các đường cong trong c
 
 Nếu $X \in \mathfrak{so}_n$, thì $X^{\mathsf T} = -X$, và $(e^{tX})^{\mathsf T} = e^{-tX} = (e^{tX})^{-1}$. Vậy $e^{tX} \in O_n$. Nếu $X \in \mathfrak{sp}_{2n}$, thì $X^{\mathsf T} J_n = J_n(-X)$. Quy nạp cho $(X^{\mathsf T})^k J_n = J_n (-X)^k$, và lấy tổng chuỗi ta được $e^{tX^{\mathsf T}} J_n = J_n e^{-tX}$. Vậy $(e^{tX})^{\mathsf T} J_n e^{tX} = J_n e^{-tX} e^{tX} = J_n$, và $e^{tX} \in Sp_{2n}(\mathbb{R})$.
 
-::: proposition prop:lalg-det-exp (Định thức của một hàm mũ)
+::: proposition prop:lalg-det-exp (Định thức của một hàm mũ) {lean="none: the proof triangularizes the matrix over ℂ and takes the exponential of a triangular matrix; the proof is long"}
 Với mọi ma trận thực hoặc phức $n \times n$ $X$, $\det e^{X} = e^{\operatorname{tr} X}$.
 :::
 
@@ -46,7 +46,7 @@ Các ma trận đối xứng của $SL_2(\mathbb{R})$ có các hàng $(1 + a, b)
 
 ## Hoán tử nhóm
 
-::: proposition prop:lalg-group-commutator (Hoán tử nhóm)
+::: proposition prop:lalg-group-commutator (Hoán tử nhóm) {lean="none: an expansion of exponentials to second order; the analysis of the error terms is long"}
 Cho $X$ và $Y$ là các ma trận thực $n \times n$, và đặt $C(t) = e^{tX} e^{tY} e^{-tX} e^{-tY}$. Khi đó
 $$ C(t) = I + t^2 [X, Y] + t^3 R(t) , $$ {#eq:lalg-group-commutator}
 trong đó mỗi phần tử của $R(t)$ là một chuỗi lũy thừa theo $t$ hội tụ với mọi $t$. Nói riêng $R(t)$ bị chặn khi $|t| \le 1$.

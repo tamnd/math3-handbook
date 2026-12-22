@@ -1,7 +1,7 @@
 ---
 title: "Các iđêan đơn"
 source: content/A9-lie-algebras/04-killing-form/06-kill-simple-ideals.md
-source_hash: "fe304591"
+source_hash: "8443f639"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Ngược lại, cho $L = L_1 \oplus \dots \oplus L_m$ với $m \ge 1$ và các i
 
 ## Mọi iđêan và mọi thương
 
-::: corollary cor:kill-ideals (Iđêan, đại số dẫn xuất và thương)
+::: corollary cor:kill-ideals (Iđêan, đại số dẫn xuất và thương) {lean="none: needs Cartan's criterion for ideals and quotients, which Mathlib does not have"}
 Cho $L = L_1 \oplus \dots \oplus L_m$ là nửa đơn, với các iđêan đơn $L_i$.
 
 1. Mọi iđêan của $L$ là tổng của các $L_i$ mà nó chứa. Vậy $L$ có đúng $2^m$ iđêan.

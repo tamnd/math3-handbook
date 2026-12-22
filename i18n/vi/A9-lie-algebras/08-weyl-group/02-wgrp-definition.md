@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Weyl"
 source: content/A9-lie-algebras/08-weyl-group/02-wgrp-definition.md
-source_hash: "68289829"
+source_hash: "f1bbda1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Theo @prop:rsys-decomposition mọi nhóm Weyl là một tích trực tiếp c�
 
 Ta dùng các hệ nghiệm của @prop:rsys-classical. Một hoán vị có dấu của $\mathbb{R}^n$ là một ánh xạ tuyến tính với $w\varepsilon_i = c_i\varepsilon_{\sigma(i)}$, trong đó $\sigma$ là một hoán vị và mỗi $c_i$ là $1$ hoặc $-1$. Ta nói rằng $w$ có một lần đổi dấu tại $i$ nếu $c_i = -1$.
 
-::: proposition prop:wgrp-classical (Các nhóm Weyl của các kiểu cổ điển)
+::: proposition prop:wgrp-classical (Các nhóm Weyl của các kiểu cổ điển) {lean="none: Mathlib does not compute the Weyl groups of the classical types"}
 
 1. $W(A_n)$ đẳng cấu với $S_{n+1}$. Nó gồm các ánh xạ $\varepsilon_i \mapsto \varepsilon_{w(i)}$ với $w \in S_{n+1}$, thu hẹp xuống các vectơ có tổng tọa độ $0$. Cấp của nó là $(n + 1)!$.
 2. $W(B_n) = W(C_n)$ là nhóm mọi hoán vị có dấu của $\mathbb{R}^n$. Cấp của nó là $2^nn!$.
