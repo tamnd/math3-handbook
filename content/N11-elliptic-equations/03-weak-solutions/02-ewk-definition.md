@@ -11,7 +11,7 @@ is in **divergence form** with the coefficients $A$, $b$, $c$. It is **uniformly
 $$ A(x) \xi \cdot \xi \ge a_0 |\xi|^2 , \qquad |A(x) \xi| \le a_1 |\xi| . $$ {#eq:ewk-elliptic}
 :::
 
-The matrix $A$ need not be symmetric. For $A = I$, $b = 0$, $c = 0$ we get $L = -\Delta$. All operators in this chapter are uniformly elliptic in divergence form, and the bounds $a_0$, $a_1$ belong to $A$.
+The matrix $A$ need not be symmetric. For $A = I$, $b = 0$, $c = 0$ we get $L = -\Delta$. The operators $L$ in this chapter are uniformly elliptic in divergence form, and the bounds $a_0$, $a_1$ belong to $A$.
 
 In a wooden beam heat runs along the fibers more easily than across them. Then $A(x)$ is a symmetric matrix, and its eigenvectors are the directions along and across. For symmetric $A$ the condition @eq:ewk-elliptic says that all eigenvalues lie in $[a_0, a_1]$. In a picture: the set $\{ \xi : A(x) \xi \cdot \xi = 1 \}$ is an ellipse or ellipsoid between two spheres that do not depend on $x$ (@fig:ewk-ellipse).
 
@@ -79,7 +79,7 @@ Lines of the heat flux near a disc whose conductivity differs from the conductiv
 :::
 
 ::: pitfall pit:ewk-nondivergence (Do not carry out the divergence)
-For smooth $A$ we can write $\operatorname{div}(A \nabla u) = \sum a_{ij} \, \partial_{ij} u + \sum (\partial_i a_{ij}) \, \partial_j u$. For a jumping $A$ the right side has no meaning: the first term is a jump times a point mass. The equations $-\operatorname{div}(A \nabla u) = f$ and $-\sum a_{ij} \, \partial_{ij} u = f$ are different problems. The first has the theory of this chapter. The second waits until Chapter 10.
+For smooth $A$ we can write $\operatorname{div}(A \nabla u) = \sum a_{ij} \, \partial_{ij} u + \sum (\partial_i a_{ij}) \, \partial_j u$. For a jumping $A$ the right side has no meaning: the first term is a jump times a point mass. The equations $-\operatorname{div}(A \nabla u) = f$ and $-\sum a_{ij} \, \partial_{ij} u = f$ are different problems. The first has the theory of this chapter. Chapters 5 to 8 treat the second, mostly for better coefficients, and Chapter 10 treats it for coefficients that are only measurable.
 :::
 
 ::: check chk:ewk-definition
