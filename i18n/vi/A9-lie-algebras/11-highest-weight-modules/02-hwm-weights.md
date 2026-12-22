@@ -13,7 +13,7 @@ Các trọng của mọi môđun hữu hạn chiều nằm trong một dàn củ
 Với $\lambda \in H^*$ và $\alpha \in \Phi$ ta viết $\langle\lambda, \alpha\rangle = \lambda(h_\alpha)$. Khi $\lambda$ là một nghiệm, đây là số nguyên $\langle\lambda, \alpha\rangle$ của Chương 7, theo @eq:rtsp-cartan-integer. Vậy do tính tuyến tính, nó là phép ghép cặp của Chương 7 trên không gian thực $E$ sinh bởi các nghiệm. Phép phản xạ $s_\alpha(\lambda) = \lambda - \langle\lambda, \alpha\rangle\alpha$ mở rộng ra $H^*$, và tác động của $W$ cũng vậy.
 
 ::: definition def:hwm-weight-lattice (Dàn trọng)
-Ta gọi **dàn trọng** của $\Phi$ là $\Lambda = \{\lambda \in H^* : \langle\lambda, \alpha\rangle \in \mathbb{Z} \text{ với mọi } \alpha \in \Phi\}$.
+Theo định nghĩa, **dàn trọng** của $\Phi$ là $\Lambda = \{\lambda \in H^* : \langle\lambda, \alpha\rangle \in \mathbb{Z} \text{ với mọi } \alpha \in \Phi\}$.
 :::
 
 $\Lambda$ là một nhóm con của $H^*$. Nó chứa [[root-lattice|dàn nghiệm]] $Q$ (@thm:rtsp-euclidean).
@@ -21,7 +21,7 @@ $\Lambda$ là một nhóm con của $H^*$. Nó chứa [[root-lattice|dàn nghi�
 Các đối nghiệm $h_{\alpha_1}, \dots, h_{\alpha_\ell}$ của các nghiệm đơn tạo thành một cơ sở của $H$. Thật vậy, đẳng cấu $H \cong H^*$ của dạng Killing đưa $h_{\alpha_i}$ đến $2\alpha_i/(\alpha_i, \alpha_i)$, và $\Delta$ là một cơ sở của $H^*$. Vậy cơ sở đối ngẫu tồn tại.
 
 ::: definition def:hwm-fundamental-weight (Trọng cơ bản)
-Ta gọi **các trọng cơ bản** $\omega_1, \dots, \omega_\ell \in H^*$ là các phần tử với $\langle\omega_i, \alpha_j\rangle = \delta_{ij}$ với $1 \leq i, j \leq \ell$.
+Theo định nghĩa, các **trọng cơ bản** $\omega_1, \dots, \omega_\ell \in H^*$ là các phần tử thỏa mãn $\langle\omega_i, \alpha_j\rangle = \delta_{ij}$ với $1 \leq i, j \leq \ell$.
 :::
 
 ::: proposition prop:hwm-lattice-basis (Một cơ sở của dàn trọng)
@@ -57,7 +57,7 @@ Dàn trọng của $A_2$. Các chấm lớn là dàn nghiệm $Q$. Các chấm n
 :::
 
 ::: figure fig:hwm-fundamental-b2 {fig=a9-hwm-fundamental-b2 width=0.62}
-Các nghiệm và các trọng cơ bản của $B_2$. Miền tô đậm là buồng cơ bản. Các chấm là các điểm của $\Lambda$, và các chấm lớn thuộc $Q$.
+Các nghiệm và các trọng cơ bản của $B_2$. Miền được tô màu là buồng cơ bản. Các chấm là các điểm của $\Lambda$, và các chấm lớn thuộc $Q$.
 :::
 
 ## Trọng của các môđun hữu hạn chiều
@@ -77,7 +77,7 @@ Theo @prop:sltw-symmetric, $m$ là một số nguyên, và điều này chứng 
 :::
 
 ::: definition def:hwm-dominant (Trọng trội)
-Một **trọng trội**, còn gọi là trọng nguyên trội, là một $\lambda \in \Lambda$ với $\langle\lambda, \alpha_i\rangle \geq 0$ với $1 \leq i \leq \ell$. Tập các trọng trội là $\Lambda^+$.
+Một **trọng trội**, còn gọi là trọng nguyên trội, là một $\lambda \in \Lambda$ thỏa mãn $\langle\lambda, \alpha_i\rangle \geq 0$ với $1 \leq i \leq \ell$. Tập các trọng trội là $\Lambda^+$.
 :::
 
 Vậy các trọng trội là các điểm của $\Lambda$ nằm trong [[weyl-chamber|buồng cơ bản]] đóng $\overline{C}$ của @eq:wgrp-closed-chamber.

@@ -34,7 +34,7 @@ Thương $M(m)/N$ có số chiều $m + 1$. Cơ sở của nó là tập các l�
 Môđun con $N$ sinh bởi $v_{m+1}$, một vectơ trọng cao nhất của $M(m)$ không sinh ra toàn bộ môđun này. @fig:hwm-verma-sl2 cho thấy trường hợp $m = 3$.
 
 ::: figure fig:hwm-verma-sl2 {fig=a9-hwm-verma-sl2 width=0.95}
-Môđun Verma $M(3)$ của $\mathfrak{sl}_2$, với các trọng ở dưới các vectơ cơ sở. Toán tử $e$ đưa $v_4$ đến $0$, nên không có mũi tên nào dẫn từ phần tô đậm sang bên trái. Phần tô đậm là môđun con $M(-3 - 2) = M(-5)$, và thương là $V(3)$.
+Môđun Verma $M(3)$ của $\mathfrak{sl}_2$, với các trọng ở dưới các vectơ cơ sở. Toán tử $e$ đưa $v_4$ đến $0$, nên không có mũi tên nào dẫn từ phần được tô màu sang bên trái. Phần được tô màu là môđun con $M(-3 - 2) = M(-5)$, và thương là $V(3)$.
 :::
 
 ::: example ex:hwm-sl2-zero (Trọng 0)
