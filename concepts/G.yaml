@@ -7471,3 +7471,64 @@
   home: G7/06-plane-curves/08-pcrv-systems
   prerequisites: [algebraic-plane-curve, projective-space-over-field]
   mathlib: none
+- id: cubic-surface
+  term:
+    en: cubic surface
+    vi: mặt bậc ba
+  forms:
+    en: [cubic surfaces]
+    vi: [các mặt bậc ba]
+  home: G7/11-cubic-surfaces/02-cubs-points
+  prerequisites: [projective-variety, projective-tangent-space]
+  mathlib: none
+- id: eckardt-point
+  term:
+    en: Eckardt point
+    vi: điểm Eckardt
+  forms:
+    en: [Eckardt points]
+    vi: [các điểm Eckardt]
+  home: G7/11-cubic-surfaces/02-cubs-points
+  prerequisites: [cubic-surface]
+  mathlib: none
+- id: tritangent-plane
+  term:
+    en: tritangent plane
+    vi: mặt phẳng tiếp xúc ba điểm
+  forms:
+    en: [tritangent planes]
+    vi: [các mặt phẳng tiếp xúc ba điểm]
+  home: G7/11-cubic-surfaces/03-cubs-planes
+  prerequisites: [cubic-surface]
+  mathlib: none
+- id: twenty-seven-lines
+  term:
+    en: twenty-seven lines on a cubic surface
+    vi: hai mươi bảy đường thẳng trên một mặt bậc ba
+  home: G7/11-cubic-surfaces/04-cubs-theorem
+  prerequisites: [cubic-surface, tritangent-plane]
+  mathlib: none
+- id: points-general-position-cubic
+  term:
+    en: points in general position for cubics
+    vi: các điểm ở vị trí tổng quát đối với đường bậc ba
+  home: G7/11-cubic-surfaces/06-cubs-six-points
+  prerequisites: [projective-space-over-field, linear-system-of-curves]
+  mathlib: none
+- id: double-six
+  term:
+    en: double-six
+    vi: bộ sáu kép
+  forms:
+    en: [double-sixes]
+    vi: [các bộ sáu kép]
+  home: G7/11-cubic-surfaces/07-cubs-configuration
+  prerequisites: [twenty-seven-lines]
+  mathlib: none
+- id: clebsch-diagonal-surface
+  term:
+    en: Clebsch diagonal surface
+    vi: mặt chéo Clebsch
+  home: G7/11-cubic-surfaces/08-cubs-real
+  prerequisites: [twenty-seven-lines]
+  mathlib: none

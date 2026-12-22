@@ -4,7 +4,7 @@ title: The theorem
 
 ## Three and three times eight
 
-Now the number $27$ is a short count. It is enough to look at one plane.
+Now the number $27$ is a short count. It is enough to look at one plane (@fig:cubs-count).
 
 ::: theorem thm:cubs-27 (The 27 lines)
 Every smooth cubic surface in $\mathbb{P}^3$ over an algebraically closed field contains exactly $27$ lines. This holds in every characteristic.
@@ -23,7 +23,7 @@ $$ 3 + 8 + 8 + 8 = 27 . $$ {#eq:cubs-count}
 The count of @thm:cubs-27. The triangle is a tritangent plane with its three lines. Each other line of the surface meets exactly one side, and each side meets eight of them.
 :::
 
-The proof did not find the equations of the lines, but it gives a way to compute them. From one line the zeros of a form of degree $5$ give ten others, and three such steps give all (@fig:cubs-count). These lines are the **twenty-seven lines on a cubic surface**.
+The proof did not find the equations of the lines, but it gives a way to compute them. From one line the zeros of a form of degree $5$ give ten others, and three such steps give all. These lines are the **twenty-seven lines on a cubic surface**.
 
 The surface must be smooth. The surface $xyz = w^3$ has three lines (@ex:grsm-three-lines), and the surface of Cayley in @sec:cubs-real has nine. A cone over a cubic curve contains infinitely many. The field must be algebraically closed: over $\mathbb{R}$ the Fermat surface has three lines.
 

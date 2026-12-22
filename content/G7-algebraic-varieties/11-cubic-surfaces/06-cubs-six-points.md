@@ -31,10 +31,10 @@ At points $q$ other than the $q_i$ the map $T \to U$ is an isomorphism with the 
 ## From the quadric to the plane
 
 ::: definition def:cubs-general (Six points in general position)
-We say that six different points of $\mathbb{P}^2$ are **six points in general position for cubics** if no three of them lie on a line and not all six lie on a conic.
+We say that six different points of $\mathbb{P}^2$ are six **points in general position for cubics** if no three of them lie on a line and not all six lie on a conic.
 :::
 
-The cubic forms in $u_0, u_1, u_2$ have $10$ coefficients. Each point gives one linear condition.
+@fig:cubs-six-points shows an example. The cubic forms in $u_0, u_1, u_2$ have $10$ coefficients. Each point gives one linear condition.
 
 ::: lemma lem:cubs-dimension (Cubics through six points)
 Let $p_1, \dots, p_6$ be six points in general position for cubics. The cubic forms that vanish at all six points form a vector space $W$ of dimension $4$.
@@ -88,7 +88,7 @@ at $p$. So $P = R = 0$ at $p$, and $q = ([x : y], [z : w])$ is a common zero. We
 Six points in general position for cubics, here the corners of a regular pentagon and its centre. Left: the $15$ lines through two of the points. Right: the $6$ conics through five of them. On the blown-up plane these curves and the six exceptional curves become the $27$ lines of a cubic surface.
 :::
 
-@fig:cubs-six-points shows an example. A plane section of $S$ belongs to a cubic curve through the six points. For a tritangent plane this cubic consists of a line $c_{ij}$ and a conic, or of three lines.
+A plane section of $S$ belongs to a cubic curve through the six points. For a tritangent plane this cubic consists of a line $c_{ij}$ and a conic, or of three lines.
 
 ::: check chk:cubs-six-points
 1. Six points lie on a conic, no three on a line. Which curve does the map given by the cubics through them send to one point?

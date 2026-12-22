@@ -36,6 +36,8 @@ Let $\operatorname{char} k = 2$. If $b = d = e = 0$, then $q = ax^2 + cy^2 + fs^
 
 For the residual conics, $\Delta$ is a function of the plane. By the degrees of $a, \dots, f$, each of its five terms is $0$ or a form of degree $5$ in $\lambda$ and $\mu$. For example the degree of $acf$ is $1 + 1 + 3$, and the degree of $bde$ is $1 + 2 + 2$. So if $\Delta \ne 0$, then there are at most five planes with $\Delta = 0$. Other coordinates with the same line $l$ change $\Delta$ only by a linear substitution of $\lambda, \mu$ and a constant factor, by the proof of @lem:cubs-conic.
 
+@fig:cubs-five-planes shows what we are going to prove.
+
 ::: definition def:cubs-tritangent (Tritangent plane)
 A **tritangent plane** of a smooth cubic surface $S$ is a plane that cuts $S$ in three lines.
 :::
@@ -72,7 +74,7 @@ where $c_1$ is the coefficient of $y^2w$ in $F$. At $p$ the derivatives of $F$ b
 A line $l$ of a smooth cubic surface, drawn in the middle, and its five tritangent planes. Each plane contains two more lines of the surface. The surface itself is not drawn. Lines in different planes do not meet.
 :::
 
-So each line of $S$ meets exactly ten others (@fig:cubs-five-planes).
+So each line of $S$ meets exactly ten others.
 
 ::: example ex:cubs-fermat-planes (A line of the Fermat surface)
 Let $\operatorname{char} k \ne 3$, and let $l$ be the line $x + y = z + w = 0$ of the Fermat surface. We use $u = x + y$ and $v = z + w$ in place of $y$ and $w$. Since $x^3 + y^3 = u(3x^2 - 3ux + u^2)$, the plane $u = \lambda s$, $v = \mu s$ has the residual conic
