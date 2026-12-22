@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.79pt" height="174.98pt" viewBox="0 0 367.79 174.98">
-<!-- figure g13-aff-basis from figs/G13/g13-aff-basis.py, function basis; no label -->
-<metadata id="m3-figure">{"name": "g13-aff-basis", "source": "figs/G13/g13-aff-basis.py", "function": "basis", "labels": [], "sha256": "220721d97826f05f0a5435897270eef2b1bab2d25d59ddc97434af4bfcb3c124", "alt": "Three copies of the line Spec Z with the primes 2, 3, 5, 7, 11 and 13. In the first copy, D(6), the points 2 and 3 are missing and drawn hollow. In the second, D(10), 2 and 5 are missing, and in the third, D(15), 3 and 5. Over each point stands the value of the term 6, 10 or -15 there: 0 at the missing points, and not 0 at the others. A last row says that the three values at each prime add up to 1."}</metadata>
+<!-- figure g13-aff-basis from figs/G13/g13-aff-basis.py, function basis; fig:aff-basis -->
+<metadata id="m3-figure">{"name": "g13-aff-basis", "source": "figs/G13/g13-aff-basis.py", "function": "basis", "labels": ["fig:aff-basis"], "sha256": "220721d97826f05f0a5435897270eef2b1bab2d25d59ddc97434af4bfcb3c124", "alt": "Three copies of the line Spec Z with the primes 2, 3, 5, 7, 11 and 13. In the first copy, D(6), the points 2 and 3 are missing and drawn hollow. In the second, D(10), 2 and 5 are missing, and in the third, D(15), 3 and 5. Over each point stands the value of the term 6, 10 or -15 there: 0 at the missing points, and not 0 at the others. A last row says that the three values at each prime add up to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

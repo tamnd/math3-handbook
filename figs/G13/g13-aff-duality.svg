@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.5pt" height="117.43pt" viewBox="0 0 363.5 117.43">
-<!-- figure g13-aff-duality from figs/G13/g13-aff-duality.py, function duality; no label -->
-<metadata id="m3-figure">{"name": "g13-aff-duality", "source": "figs/G13/g13-aff-duality.py", "function": "duality", "labels": [], "sha256": "94bde060010b1b603dd6e8a424aacb3c024bf2bfb3c222fcea359c3c10752fa6", "alt": "Two squares. Left, four rings: Z at the top left, Z[i] at the top right, F_5 at the bottom left and F_5 x F_5 at the bottom right, with arrows from left to right and from top to bottom. Right, the spectra of the four rings at the same corners, with every arrow reversed, from right to left and from bottom to top."}</metadata>
+<!-- figure g13-aff-duality from figs/G13/g13-aff-duality.py, function duality; fig:aff-duality -->
+<metadata id="m3-figure">{"name": "g13-aff-duality", "source": "figs/G13/g13-aff-duality.py", "function": "duality", "labels": ["fig:aff-duality"], "sha256": "94bde060010b1b603dd6e8a424aacb3c024bf2bfb3c222fcea359c3c10752fa6", "alt": "Two squares. Left, four rings: Z at the top left, Z[i] at the top right, F_5 at the bottom left and F_5 x F_5 at the bottom right, with arrows from left to right and from top to bottom. Right, the spectra of the four rings at the same corners, with every arrow reversed, from right to left and from bottom to top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

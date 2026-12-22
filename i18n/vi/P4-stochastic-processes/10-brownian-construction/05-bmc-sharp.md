@@ -1,7 +1,7 @@
 ---
 title: Số mũ 1/2 là tối ưu
 source: content/P4-stochastic-processes/10-brownian-construction/05-bmc-sharp.md
-source_hash: "b540469e"
+source_hash: "db9dabd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho $B$ là một chuyển động Brown. Hầu chắc chắn không có khoản
 ::: proof
 Cố định các số hữu tỉ $0 \le a < b$, và đặt
 $$ Q_n = \sum_{k=1}^{2^n} \big(B_{t_k} - B_{t_{k-1}}\big)^2 , \qquad t_k = a + k (b - a) 2^{-n} . $$
-Quá trình $W_t = B_{a+t} - B_a$ là một chuyển động Brown (P3, @thm:brown-invariance). Các $Q_n$ là các tổng bình phương của nó trên $[0, b - a]$ dọc theo các phân hoạch có bước lưới $(b - a) 2^{-n}$, và các bước lưới này có tổng hữu hạn. Vậy $Q_n \to b - a$ hầu chắc chắn (P3, @thm:brown-quadratic-variation). Cho $\Omega_{a,b}$ là một biến cố có xác suất $1$ trên đó điều này đúng, và cho $\Omega_0$ là giao của các $\Omega_{a,b}$ trên mọi cặp hữu tỉ. Biến cố này có xác suất $1$, vì các cặp là đếm được.
+Quá trình $W_t = B_{a+t} - B_a$ là một chuyển động Brown (@thm:brown-invariance). Các $Q_n$ là các tổng bình phương của nó trên $[0, b - a]$ dọc theo các phân hoạch có bước lưới $(b - a) 2^{-n}$, và các bước lưới này có tổng hữu hạn. Vậy $Q_n \to b - a$ hầu chắc chắn (@thm:brown-quadratic-variation). Cho $\Omega_{a,b}$ là một biến cố có xác suất $1$ trên đó điều này đúng, và cho $\Omega_0$ là giao của các $\Omega_{a,b}$ trên mọi cặp hữu tỉ. Biến cố này có xác suất $1$, vì các cặp là đếm được.
 
 Cho $\omega \in \Omega_0$, và giả sử quỹ đạo liên tục Hölder trên một khoảng $[a', b']$ nào đó với bậc $\gamma > \frac12$ và hằng số $L$. Chọn các số hữu tỉ $a < b$ trong $[a', b']$. Khi đó
 $$ Q_n \le 2^n \, L^2 \big((b - a) 2^{-n}\big)^{2\gamma} = L^2 (b - a)^{2\gamma} \, 2^{-n (2\gamma - 1)} \to 0 . $$
@@ -41,7 +41,7 @@ Hầu chắc chắn quỹ đạo của $B$ không liên tục Hölder bậc $\fr
 :::
 
 ::: proof
-Như trên, chỉ cần xét một khoảng $[a, b]$ có hai đầu mút hữu tỉ, và nhờ phép dịch và phép co giãn của P3, @thm:brown-invariance, ta lấy $[0, 1]$. Cho $L > 0$. Các biến $Z_{n,k} = 2^{n/2} (B_{(k+1) 2^{-n}} - B_{k 2^{-n}})$, $0 \le k < 2^n$, độc lập với phân phối $N(0, 1)$. Đặt $q = \mathbb{P}(\lvert Z_{n,k} \rvert \le L) < 1$. Nếu quỹ đạo liên tục Hölder bậc $\frac12$ với hằng số $L$, thì $\lvert Z_{n,k} \rvert \le L$ với mọi $n$ và $k$. Với mỗi $n$, điều này có xác suất nhiều nhất là $q^{2^n}$, một số dần tới $0$. Vậy nó có xác suất $0$, và hợp trên $L = 1, 2, \ldots$ là một tập có độ đo không.
+Như trên, chỉ cần xét một khoảng $[a, b]$ có hai đầu mút hữu tỉ, và nhờ phép dịch và phép co giãn của @thm:brown-invariance, ta lấy $[0, 1]$. Cho $L > 0$. Các biến $Z_{n,k} = 2^{n/2} (B_{(k+1) 2^{-n}} - B_{k 2^{-n}})$, $0 \le k < 2^n$, độc lập với phân phối $N(0, 1)$. Đặt $q = \mathbb{P}(\lvert Z_{n,k} \rvert \le L) < 1$. Nếu quỹ đạo liên tục Hölder bậc $\frac12$ với hằng số $L$, thì $\lvert Z_{n,k} \rvert \le L$ với mọi $n$ và $k$. Với mỗi $n$, điều này có xác suất nhiều nhất là $q^{2^n}$, một số dần tới $0$. Vậy nó có xác suất $0$, và hợp trên $L = 1, 2, \ldots$ là một tập có độ đo không.
 :::
 
 Cả hai kết quả đều nói về cả một khoảng và không nói gì về một thời điểm riêng lẻ. Chương 11 tìm cỡ chính xác của bước lớn nhất, và @exr:bmc-paley1933 chỉ ra rằng không có thời điểm nào mà tại đó quỹ đạo có bậc lớn hơn $\frac12$.

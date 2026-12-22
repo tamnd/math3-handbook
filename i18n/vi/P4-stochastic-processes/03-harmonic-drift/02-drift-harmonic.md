@@ -1,7 +1,7 @@
 ---
 title: Hàm điều hòa của một xích
 source: content/P4-stochastic-processes/03-harmonic-drift/02-drift-harmonic.md
-source_hash: "7261dace"
+source_hash: "3961a00d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $D \subseteq S$. Một hàm $f : S \to \mathbb{R}$ là điều hòa trên $D
 
 Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}^d$, điều kiện này nói rằng $f(x)$ là trung bình các giá trị của $f$ tại $2d$ điểm lân cận của $x$. Một [[harmonic-function|hàm điều hòa]] trên một tập mở của $\mathbb{R}^d$ bằng trung bình của nó trên mỗi quả cầu nhỏ nằm trong tập đó, và điều này giải thích cái tên.
 
-P3 đã cho thấy các hàm như vậy làm gì dọc theo một quỹ đạo. Nếu $f$ bị chặn và điều hòa trên $S$ thì $f(X_n)$ là một martingale (P3, @prop:mkv-chain-martingale). Nếu $f$ bị chặn và điều hòa ngoài một tập $A$ thì $f(X_{n \wedge \tau_A})$ là một martingale. Nếu thêm vào đó $\tau_A < \infty$ hầu chắc chắn thì $f(x) = \mathbb{E}_x[f(X_{\tau_A})]$ (P3, @prop:mkv-harmonic-hitting).
+P3 đã cho thấy các hàm như vậy làm gì dọc theo một quỹ đạo. Nếu $f$ bị chặn và điều hòa trên $S$ thì $f(X_n)$ là một martingale (@prop:mkv-chain-martingale). Nếu $f$ bị chặn và điều hòa ngoài một tập $A$ thì $f(X_{n \wedge \tau_A})$ là một martingale. Nếu thêm vào đó $\tau_A < \infty$ hầu chắc chắn thì $f(x) = \mathbb{E}_x[f(X_{\tau_A})]$ (@prop:mkv-harmonic-hitting).
 
 ::: example ex:drift-two-ends (Một bước ngẫu nhiên giữa hai đầu)
 Một bước ngẫu nhiên trên $\{0, \ldots, 20\}$ bước lên với xác suất $p$ và bước xuống với xác suất $1 - p$, và nó dừng lại tại $0$ và $20$. Hàm $f(x) = \mathbb{P}_x(\tau_{20} < \tau_0)$ điều hòa trên $\{1, \ldots, 19\}$, với $f(0) = 0$ và $f(20) = 1$. Với $p = \frac12$, điều này cho $f(x) = x/20$. Với $p = 0.6$ và $r = (1 - p)/p = \frac23$, nó cho $f(x) = (1 - r^x)/(1 - r^{20})$, theo bài toán phá sản của con bạc trong P1. @fig:drift-harmonic cho thấy cả hai trường hợp.
@@ -47,7 +47,7 @@ $$ u_n(x) = \mathbb{E}_x\Big[ \sum_{k < \min(\tau_A, n)} c(X_k) + \varphi(X_{\ta
 Khi đó $u_0 = 0$. Cũng bước lập luận như trên cho $u_{n+1} = \varphi$ trên $A$ và $u_{n+1} = c + Pu_n$ ngoài $A$. Bây giờ ta có $w \ge 0 = u_0$. Nếu $w \ge u_n$ thì $w \ge \varphi = u_{n+1}$ trên $A$ và $w \ge c + Pw \ge c + Pu_n = u_{n+1}$ ngoài $A$. Vậy $w \ge u_n$ với mỗi $n$, theo quy nạp. Khi $n \to \infty$, các chi phí tăng đến chi phí toàn phần, nên $u_n \uparrow u$ theo định lý hội tụ đơn điệu, và $w \ge u$.
 :::
 
-Vậy $u$ là **nghiệm không âm nhỏ nhất** của hệ @eq:drift-system, trong số mọi nghiệm có giá trị trong $[0, \infty]$. Có hai trường hợp được gặp đi gặp lại. Với $c = 0$ và $\varphi = 1$, hàm $u$ là xác suất chạm $h(x) = \mathbb{P}_x(\tau_A < \infty)$. Với $c = 1$ và $\varphi = 0$, nó là thời gian chạm trung bình $\mathbb{E}_x[\tau_A]$. P1 đã chứng minh hai trường hợp này cho các nghiệm của hệ (P1, @thm:first-step-analysis). Ta sẽ cần đến câu cuối của định lý, ở đó $w$ chỉ thỏa mãn các bất đẳng thức.
+Vậy $u$ là **nghiệm không âm nhỏ nhất** của hệ @eq:drift-system, trong số mọi nghiệm có giá trị trong $[0, \infty]$. Có hai trường hợp được gặp đi gặp lại. Với $c = 0$ và $\varphi = 1$, hàm $u$ là xác suất chạm $h(x) = \mathbb{P}_x(\tau_A < \infty)$. Với $c = 1$ và $\varphi = 0$, nó là thời gian chạm trung bình $\mathbb{E}_x[\tau_A]$. P1 đã chứng minh hai trường hợp này cho các nghiệm của hệ (@thm:first-step-analysis). Ta sẽ cần đến câu cuối của định lý, ở đó $w$ chỉ thỏa mãn các bất đẳng thức.
 
 ::: example ex:drift-walk-minimal (Bước ngẫu nhiên trên các số tự nhiên)
 Một bước ngẫu nhiên trên $\mathbb{N}$ bước lên với xác suất $p$ và bước xuống với xác suất $q = 1 - p$. Ta tìm $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. Hệ phương trình là $h(0) = 1$ và $h(x) = p h(x + 1) + q h(x - 1)$ với $x \ge 1$. Với $r = q/p \ne 1$, các nghiệm của hệ là $h(x) = 1 - B + B r^x$ với các số thực $B$.

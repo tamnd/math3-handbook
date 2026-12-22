@@ -58,7 +58,7 @@ If $S' = P^{\mathsf T} S P$, then $x \mapsto P^{-1} x P$ takes the algebra of $S
 
 The upper triangular $n \times n$ matrices form a Lie algebra $\mathfrak{b}_n$, and the strictly upper triangular ones form $\mathfrak{n}_n$. Every bracket in $\mathfrak{b}_n$ lies in $\mathfrak{n}_n$.
 
-::: definition def:lalg-heisenberg (Heisenberg Lie algebra)
+::: definition def:lalg-heisenberg (Heisenberg Lie algebra) {lean="none: Mathlib has no Heisenberg Lie algebra in v4.36.0"}
 The **Heisenberg Lie algebra** over $k$ is the Lie algebra with basis $x, y, z$ and the brackets $[x, y] = z, [x, z] = 0, [y, z] = 0$.
 :::
 

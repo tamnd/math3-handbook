@@ -6,7 +6,7 @@ The submodules of a Verma module of $\mathfrak{sl}_2$ are again Verma modules. F
 
 ## Maps between Verma modules
 
-::: proposition prop:hwm-verma-injective (Maps are injective)
+::: proposition prop:hwm-verma-injective (Maps are injective) {lean="none: Mathlib has no Verma modules and no PBW theorem"}
 Let $\lambda, \mu \in H^*$. Every nonzero homomorphism $M(\mu) \to M(\lambda)$ is injective. If one exists, then $\mu \leq \lambda$.
 :::
 

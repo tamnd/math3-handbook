@@ -1,12 +1,12 @@
 ---
 title: Xích từ các bước nhảy và các đồng hồ
 source: content/P4-stochastic-processes/06-chains-queues/02-ctq-construction.md
-source_hash: "5b98801c"
+source_hash: "4a5e9f46"
 translator: agent
 reviewed_by: ""
 ---
 
-Cho $S$ là một tập đếm được và $Q$ là một [[q-matrix|ma trận Q]] trên $S$ (P3, @def:mkv-q-matrix). Như vậy $q(x, y) \ge 0$ là tốc độ nhảy từ $x$ đến $y \ne x$, và $q(x) = -q(x, x) = \sum_{y \ne x} q(x, y)$ là hữu hạn. Ta cho phép $\sup_x q(x) = \infty$. Xích nhảy $(Y_n)$ có ma trận $\Pi$, và khi biết xích nhảy, các thời gian lưu $S_1, S_2, \ldots$ độc lập với $S_n \sim \operatorname{Exp}(q(Y_{n-1}))$ (P3, @def:mkv-jump-chain). Các thời điểm nhảy là $J_0 = 0$ và $J_n = S_1 + \cdots + S_n$.
+Cho $S$ là một tập đếm được và $Q$ là một [[q-matrix|ma trận Q]] trên $S$ (@def:mkv-q-matrix). Như vậy $q(x, y) \ge 0$ là tốc độ nhảy từ $x$ đến $y \ne x$, và $q(x) = -q(x, x) = \sum_{y \ne x} q(x, y)$ là hữu hạn. Ta cho phép $\sup_x q(x) = \infty$. Xích nhảy $(Y_n)$ có ma trận $\Pi$, và khi biết xích nhảy, các thời gian lưu $S_1, S_2, \ldots$ độc lập với $S_n \sim \operatorname{Exp}(q(Y_{n-1}))$ (@def:mkv-jump-chain). Các thời điểm nhảy là $J_0 = 0$ và $J_n = S_1 + \cdots + S_n$.
 
 Một trạng thái $x$ với $q(x) = 0$ là trạng thái hấp thụ. Ở đó thời gian lưu bằng $\infty$. Khi đó xích nhảy lặp lại $x$, nhưng các bước này không bao giờ được nhìn thấy.
 
@@ -36,7 +36,7 @@ Mọi tổng hàng đều bằng $1$ với mọi $t$ đúng khi $Q$ không bùng
 Một quỹ đạo của xích tối tiểu. Xích nhảy $Y_0, Y_1, \ldots$ cho độ cao của các bậc, và các thời gian lưu $S_1, S_2, \ldots$ cho độ dài của chúng. Các chấm tô đặc thuộc về quỹ đạo, vì quỹ đạo liên tục bên phải.
 :::
 
-Định nghĩa này là một thuật toán. P3, @alg:mkv-gillespie chạy một xích với một ma trận hữu hạn. Với một tập đếm được, một hàm liệt kê các bước nhảy ra khỏi một trạng thái. Hàm `visit` có thể kết thúc lần chạy, chẳng hạn khi xích đạt một mức cao. Một xích bùng nổ cần điều này, vì vòng lặp sẽ không bao giờ đi đến mốc thời gian cuối.
+Định nghĩa này là một thuật toán. @alg:mkv-gillespie chạy một xích với một ma trận hữu hạn. Với một tập đếm được, một hàm liệt kê các bước nhảy ra khỏi một trạng thái. Hàm `visit` có thể kết thúc lần chạy, chẳng hạn khi xích đạt một mức cao. Một xích bùng nổ cần điều này, vì vòng lặp sẽ không bao giờ đi đến mốc thời gian cuối.
 
 ::: algorithm alg:ctq-gillespie (Chạy một xích trên một tập đếm được)
 ```go file=examples/P4/queues/queues.go region=gillespie
@@ -80,14 +80,14 @@ $$ P_h(x, x) \ge e^{-q(x) h}, \qquad |P_{t+h}(x, y) - P_t(x, y)| \le 1 - e^{-q(x
 :::
 
 ::: proof
-Cho $A$ là một biến cố cố định các giá trị $X_{s_1}, \ldots, X_{s_k}$ tại hữu hạn thời điểm không quá $s$. Các biến cố như vậy sinh ra $\mathcal{F}_s$, và chúng đóng đối với phép giao. Trên $B_n = \{J_n \le s < J_{n+1}, Y_n = x\}$, biến cố $A$ chỉ phụ thuộc vào $Y_0, \ldots, Y_n$ và $S_1, \ldots, S_n$. Khi biết các biến này, với $J_n \le s$ và $Y_n = x$, biến cố $B_n$ nói rằng $S_{n+1} > s - J_n$. Thời gian lưu $S_{n+1}$ có phân phối $\operatorname{Exp}(q(x))$. Theo tính không nhớ (P1, @thm:exponential-memoryless), phần còn lại $S_{n+1} - (s - J_n)$ trên $B_n$ lại có phân phối $\operatorname{Exp}(q(x))$. Nếu $q(x) = 0$, cả hai đều bằng $\infty$. Các bước nhảy và các thời gian lưu về sau không phụ thuộc vào $S_{n+1}$, và chúng tuân theo các quy tắc của cách dựng từ $Y_n = x$. Vậy trên $A \cap B_n$, quá trình sau $s$ là một xích tối tiểu xuất phát từ $x$. Lấy tổng theo $n$.
+Cho $A$ là một biến cố cố định các giá trị $X_{s_1}, \ldots, X_{s_k}$ tại hữu hạn thời điểm không quá $s$. Các biến cố như vậy sinh ra $\mathcal{F}_s$, và chúng đóng đối với phép giao. Trên $B_n = \{J_n \le s < J_{n+1}, Y_n = x\}$, biến cố $A$ chỉ phụ thuộc vào $Y_0, \ldots, Y_n$ và $S_1, \ldots, S_n$. Khi biết các biến này, với $J_n \le s$ và $Y_n = x$, biến cố $B_n$ nói rằng $S_{n+1} > s - J_n$. Thời gian lưu $S_{n+1}$ có phân phối $\operatorname{Exp}(q(x))$. Theo tính không nhớ (@thm:exponential-memoryless), phần còn lại $S_{n+1} - (s - J_n)$ trên $B_n$ lại có phân phối $\operatorname{Exp}(q(x))$. Nếu $q(x) = 0$, cả hai đều bằng $\infty$. Các bước nhảy và các thời gian lưu về sau không phụ thuộc vào $S_{n+1}$, và chúng tuân theo các quy tắc của cách dựng từ $Y_n = x$. Vậy trên $A \cap B_n$, quá trình sau $s$ là một xích tối tiểu xuất phát từ $x$. Lấy tổng theo $n$.
 
 Với $A$ là toàn không gian và $X_0 = x$, điều này cho $P_{s+t}(x, y) = \sum_z P_s(x, z) P_t(z, y)$. Cận thứ nhất của @eq:ctq-continuity đúng vì một xích với $S_1 > h$ vẫn còn ở $x$ tại thời điểm $h$. Với cận thứ hai, ta viết
 $$ P_{t+h}(x, y) - P_t(x, y) = \big(P_h(x, x) - 1\big) P_t(x, y) + \sum_{z \ne x} P_h(x, z) P_t(z, y) . $$
 Số hạng thứ nhất nằm trong $[-(1 - P_h(x, x)), 0]$ và số hạng thứ hai nằm trong $[0, 1 - P_h(x, x)]$.
 :::
 
-Vậy với mỗi cặp $x, y$, hàm $t \mapsto P_t(x, y)$ liên tục, và $P_t(x, x) > 0$ với mọi $t$. Ta cũng cần khởi động lại xích tại các thời điểm ngẫu nhiên. Cho $H$ là một thời điểm nhảy $J_N$, trong đó $N$ là một [[stopping-time|thời điểm dừng]] của dãy các cặp $(Y_n, S_n)$. Các cặp này tạo thành một xích Markov thời gian rời rạc. Xét trên $\{H < \infty\}$. Theo [[strong-markov-property|tính Markov mạnh]] trong thời gian rời rạc (P3, @thm:mkv-strong-markov), khi biết $X_H$, quá trình sau $H$ là một xích tối tiểu xuất phát từ $X_H$, độc lập với quá khứ cho đến $H$.
+Vậy với mỗi cặp $x, y$, hàm $t \mapsto P_t(x, y)$ liên tục, và $P_t(x, x) > 0$ với mọi $t$. Ta cũng cần khởi động lại xích tại các thời điểm ngẫu nhiên. Cho $H$ là một thời điểm nhảy $J_N$, trong đó $N$ là một [[stopping-time|thời điểm dừng]] của dãy các cặp $(Y_n, S_n)$. Các cặp này tạo thành một xích Markov thời gian rời rạc. Xét trên $\{H < \infty\}$. Theo [[strong-markov-property|tính Markov mạnh]] trong thời gian rời rạc (@thm:mkv-strong-markov), khi biết $X_H$, quá trình sau $H$ là một xích tối tiểu xuất phát từ $X_H$, độc lập với quá khứ cho đến $H$.
 
 ::: example ex:ctq-first-rates (Hai xích cần ghi nhớ)
 Một xích sinh thuần túy trên $\{1, 2, 3, \ldots\}$ chỉ nhảy từ $n$ đến $n + 1$, với tốc độ $b_n > 0$. Với $b_n = n$, đó là **quá trình Yule** tốc độ $1$, ký hiệu $(N_t)$: mỗi cá thể trong $n$ cá thể tách đôi với tốc độ $1$, độc lập với các cá thể khác. Xích thứ hai có $b_n = n^2$. Trong cả hai trường hợp $Y_n = Y_0 + n$, và mọi tính ngẫu nhiên đều nằm ở các đồng hồ.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.89pt" height="155.28pt" viewBox="0 0 361.89 155.28">
-<!-- figure g13-aff-embedded from figs/G13/g13-aff-embedded.py, function embedded; no label -->
-<metadata id="m3-figure">{"name": "g13-aff-embedded", "source": "figs/G13/g13-aff-embedded.py", "function": "embedded", "labels": [], "sha256": "46edd1243501cc3020b2d5c5e269a3e77839b151440d1040b499ed48e1306b3f", "alt": "Three copies of a vertical line in the plane. The first, with the ideal (x), is a bare line. The second, with the ideal (x^2, xy), has a short double arrow across the line at the origin only. The third, with the ideal (x^2), has such double arrows at every marked point, and a shaded band around the line."}</metadata>
+<!-- figure g13-aff-embedded from figs/G13/g13-aff-embedded.py, function embedded; fig:aff-embedded -->
+<metadata id="m3-figure">{"name": "g13-aff-embedded", "source": "figs/G13/g13-aff-embedded.py", "function": "embedded", "labels": ["fig:aff-embedded"], "sha256": "46edd1243501cc3020b2d5c5e269a3e77839b151440d1040b499ed48e1306b3f", "alt": "Three copies of a vertical line in the plane. The first, with the ideal (x), is a bare line. The second, with the ideal (x^2, xy), has a short double arrow across the line at the origin only. The third, with the ideal (x^2), has such double arrows at every marked point, and a shaded band around the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

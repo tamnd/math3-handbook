@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.13pt" height="142.19pt" viewBox="0 0 377.13 142.19">
-<!-- figure g13-aff-opening from figs/G13/g13-aff-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "g13-aff-opening", "source": "figs/G13/g13-aff-opening.py", "function": "opening", "labels": [], "sha256": "9324822efa5d1f2c9fae9da353bf6bec42dc57dc14cedb42f0fecf519b6f665c", "alt": "A horizontal line with six marked places, the primes 2, 3, 5, 7, 11 and 13. A curve, the graph of 90, crosses the line at 2 and at 5 and touches it at 3, and it stays above the line at 7, 11 and 13. Under each prime stand the value of 90 modulo the prime, which is 0, 0, 0, 6, 2 and 12, and the order of the zero, which is 1, 2, 1, 0, 0, 0."}</metadata>
+<!-- figure g13-aff-opening from figs/G13/g13-aff-opening.py, function opening; fig:aff-opening -->
+<metadata id="m3-figure">{"name": "g13-aff-opening", "source": "figs/G13/g13-aff-opening.py", "function": "opening", "labels": ["fig:aff-opening"], "sha256": "9324822efa5d1f2c9fae9da353bf6bec42dc57dc14cedb42f0fecf519b6f665c", "alt": "A horizontal line with six marked places, the primes 2, 3, 5, 7, 11 and 13. A curve, the graph of 90, crosses the line at 2 and at 5 and touches it at 3, and it stays above the line at 7, 11 and 13. Under each prime stand the value of 90 modulo the prime, which is 0, 0, 0, 6, 2 and 12, and the order of the zero, which is 1, 2, 1, 0, 0, 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

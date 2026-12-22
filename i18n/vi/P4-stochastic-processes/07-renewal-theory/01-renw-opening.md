@@ -1,14 +1,14 @@
 ---
 title: Thay bóng đèn
 source: content/P4-stochastic-processes/07-renewal-theory/01-renw-opening.md
-source_hash: "2027d27b"
+source_hash: "c6e81f8e"
 translator: agent
 reviewed_by: ""
 ---
 
 Một chiếc đèn sáng cả ngày lẫn đêm. Khi bóng đèn của nó hỏng, một bóng mới được lắp vào ngay. Tuổi thọ của các bóng đèn độc lập và có cùng một phân phối, với trung bình 2 nghìn giờ. Trong mười năm, tức là $87.6$ nghìn giờ, chiếc đèn cần bao nhiêu bóng? Và nếu bạn nhìn vào chiếc đèn vào một ngày nào đó, thì bóng đèn đang sáng ở đó đã bao nhiêu tuổi, và nó còn sáng được bao lâu nữa?
 
-Ta đo thời gian bằng nghìn giờ, và cho tuổi thọ có [[gamma-distribution|phân phối gamma]] với tham số hình dạng $2$ và cường độ $1$ (P1, @def:gamma-law). Hàm mật độ của nó là $x e^{-x}$ và trung bình của nó là $2$. @fig:renw-opening cho thấy một chiếc đèn mô phỏng. Một chương trình chạy 200000 chiếc đèn như vậy trong mười năm, từ hạt giống 1, rồi lấy trung bình:
+Ta đo thời gian bằng nghìn giờ, và cho tuổi thọ có [[gamma-distribution|phân phối gamma]] với tham số hình dạng $2$ và cường độ $1$ (@def:gamma-law). Hàm mật độ của nó là $x e^{-x}$ và trung bình của nó là $2$. @fig:renw-opening cho thấy một chiếc đèn mô phỏng. Một chương trình chạy 200000 chiếc đèn như vậy trong mười năm, từ hạt giống 1, rồi lấy trung bình:
 
 | tại thời điểm $87.6$ | trung bình trên các đèn |
 | --- | --- |
@@ -18,7 +18,7 @@ Ta đo thời gian bằng nghìn giờ, và cho tuổi thọ có [[gamma-distrib
 
 Số thứ nhất gần $87.6 / 2 = 43.8$, nhưng không bằng nó. Hai số còn lại trông như sai. Toàn bộ đời sống của bóng đèn mà ta gặp có trung bình khoảng $3$, trong khi các bóng đèn có tuổi thọ trung bình $2$.
 
-Một đời sống dài phủ nhiều phần của trục thời gian hơn một đời sống ngắn, nên một lần nhìn tại một thời điểm cố định gặp một đời sống dài thường xuyên hơn. P3 đã gặp nghịch lý kiểm tra này cho quá trình Poisson (P3, @prop:mkv-inspection), khi tuổi thọ có phân phối mũ. Chương này tìm các con số cho mọi phân phối của tuổi thọ.
+Một đời sống dài phủ nhiều phần của trục thời gian hơn một đời sống ngắn, nên một lần nhìn tại một thời điểm cố định gặp một đời sống dài thường xuyên hơn. P3 đã gặp nghịch lý kiểm tra này cho quá trình Poisson (@prop:mkv-inspection), khi tuổi thọ có phân phối mũ. Chương này tìm các con số cho mọi phân phối của tuổi thọ.
 
 ## Động đất như các lần đổi mới
 
@@ -28,7 +28,7 @@ Danh mục của USGS có 457 trận động đất với độ lớn từ 7 tr�
 
 Một quá trình với các khoảng cách độc lập cùng phân phối, có phân phối tổng quát, là một mô hình rộng hơn. Nếu các khoảng cách không có phân phối mũ thì thời gian kể từ sự kiện gần nhất có ảnh hưởng đến tương lai.
 
-P3 đã chứng minh rằng số sự kiện đến thời điểm $t$, chia cho $t$, tiến tới $1/\mu$ khi các khoảng cách có trung bình $\mu$ (P3, @prop:slaw-renewal). Bây giờ ta hỏi về trung bình của số này, và về tuổi cùng thời gian đến sự kiện kế tiếp. Ta cũng hỏi về chi phí trên một đơn vị thời gian, nếu mỗi khoảng cách có một chi phí.
+P3 đã chứng minh rằng số sự kiện đến thời điểm $t$, chia cho $t$, tiến tới $1/\mu$ khi các khoảng cách có trung bình $\mu$ (@prop:slaw-renewal). Bây giờ ta hỏi về trung bình của số này, và về tuổi cùng thời gian đến sự kiện kế tiếp. Ta cũng hỏi về chi phí trên một đơn vị thời gian, nếu mỗi khoảng cách có một chi phí.
 
 ::: check chk:renw-opening
 1. Một chuyến xe buýt đến đúng 10 phút một lần. Bạn đến vào một thời điểm có phân phối đều. Trung bình của khoảng cách mà bạn rơi vào là bao nhiêu, và thời gian chờ trung bình của bạn là bao nhiêu?

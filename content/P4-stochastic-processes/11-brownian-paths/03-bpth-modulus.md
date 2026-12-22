@@ -13,7 +13,7 @@ In particular, for $x \ge 1$ we have $\mathbb{P}(Z \ge x) \ge \varphi(x) / (2x)$
 :::
 
 ::: proof
-The upper bound is P3, @prop:brown-gaussian-tail. The derivative of $\varphi(u)/u$ is $-\varphi(u) (1 + u^{-2})$, so
+The upper bound is @prop:brown-gaussian-tail. The derivative of $\varphi(u)/u$ is $-\varphi(u) (1 + u^{-2})$, so
 $$ \frac{\varphi(x)}{x} = \int_x^\infty \varphi(u) \Big(1 + \frac{1}{u^2}\Big) \, du \le \Big(1 + \frac{1}{x^2}\Big) \, \mathbb{P}(Z \ge x) , $$
 which is the lower bound. For $x \ge 1$ use $1 + x^2 \le 2x^2$ and $2 / \sqrt{2\pi} < 1$.
 :::
@@ -29,8 +29,8 @@ $$ \lim_{h \downarrow 0} \; \sup_{0 \le t \le 1 - h} \frac{\lvert B_{t+h} - B_t 
 Let $\omega(h)$ be the largest $\lvert B_t - B_s \rvert$ over $s, t \in [0, 1]$ with $\lvert t - s \rvert \le h$, and $M(h)$ the largest one with $\lvert t - s \rvert = h$. So $M(h) \le \omega(h)$. Let $0 < \varepsilon < 1$. We show that almost surely $\omega(h) \le (1 + 2\varepsilon) g(h)$ and $M(h) \ge (1 - 2\varepsilon) g(h)$ for all small $h$. The two limits follow from this for $\varepsilon = \frac1k$, $k = 2, 3, \ldots$, outside of one null event.
 
 *Step 1: grid times.* Choose $\delta \in (0, \frac12)$ with $(1 - \delta)(1 + \varepsilon)^2 > 1 + \delta$. For $n \ge 2$ let $K_n$ be the set of the pairs $0 \le i < j \le 2^n$ with $k = j - i \le 2^{n\delta}$. There are at most $2^n \cdot 2^{n\delta}$ pairs. For one pair, @lem:bpth-tails gives
-$$ \mathbb{P}\Big( \lvert B_{j 2^{-n}} - B_{i 2^{-n}} \rvert > (1 + \varepsilon) \, g(k 2^{-n}) \Big) = 2 \, \mathbb{P}\Big( Z > (1 + \varepsilon) \sqrt{2 \log(2^n / k)} \Big) \le \Big(\frac{k}{2^n}\Big)^{(1 + \varepsilon)^2} \le 2^{-n (1 - \delta)(1 + \varepsilon)^2} . $$
-The lemma applies, since $2 \log(2^n/k) \ge 2 n (1 - \delta) \log 2 \ge n \log 2 \ge 1$. The sum of these bounds over $K_n$ is at most $2^{n (1 + \delta) - n (1 - \delta)(1 + \varepsilon)^2}$, and this has a finite sum over $n$. By P1, @thm:borel-cantelli-first, almost surely there is an $N$ such that
+$$ \begin{aligned} \mathbb{P}\Big( \lvert B_{j 2^{-n}} - B_{i 2^{-n}} \rvert > (1 + \varepsilon) \, g(k 2^{-n}) \Big) &= 2 \, \mathbb{P}\Big( Z > (1 + \varepsilon) \sqrt{2 \log(2^n / k)} \Big) \\ &\le \Big(\frac{k}{2^n}\Big)^{(1 + \varepsilon)^2} \le 2^{-n (1 - \delta)(1 + \varepsilon)^2} . \end{aligned} $$
+The lemma applies, since $2 \log(2^n/k) \ge 2 n (1 - \delta) \log 2 \ge n \log 2 \ge 1$. The sum of these bounds over $K_n$ is at most $2^{n (1 + \delta) - n (1 - \delta)(1 + \varepsilon)^2}$, and this has a finite sum over $n$. By @thm:borel-cantelli-first, almost surely there is an $N$ such that
 $$ \lvert B_{j 2^{-n}} - B_{i 2^{-n}} \rvert \le (1 + \varepsilon) \, g\big((j - i) 2^{-n}\big) \qquad \text{for all } n \ge N \text{ and } (i, j) \in K_n . $$ {#eq:bpth-grid-pairs}
 The case $j = i + 1$ bounds each step of the level $l \ge N$ by $2 g(2^{-l})$.
 

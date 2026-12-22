@@ -1,7 +1,7 @@
 ---
 title: "Các hệ nghiệm của các sơ đồ"
 source: content/A9-lie-algebras/09-dynkin-classification/06-dynk-construction.md
-source_hash: "e169549b"
+source_hash: "027d27ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Câu hỏi thứ nhất của Mục 9.1 đã được trả lời. Bây giờ ta
 
 Để tìm các nghiệm đơn giữa nhiều vectơ, ta dùng một hàm tuyến tính.
 
-::: lemma lem:dynk-base-test (Một tiêu chuẩn cho cơ sở nghiệm)
+::: lemma lem:dynk-base-test (Một tiêu chuẩn cho cơ sở nghiệm) {lean="none: needs Weyl chambers and the generation by simple reflections, which Mathlib does not have"}
 Cho $\Phi$ là một hệ nghiệm có hạng $n$ trong $E$, và cho $\gamma \in E$ là một vectơ sao cho $(\gamma, \beta)$ là một số nguyên khác $0$ với mọi $\beta \in \Phi$. Nếu $\alpha_1, \dots, \alpha_n$ là $n$ nghiệm khác nhau với $(\gamma, \alpha_i) = 1$, thì chúng tạo thành một cơ sở nghiệm của $\Phi$. Chiều cao của một nghiệm $\beta$ đối với cơ sở nghiệm này là $(\gamma, \beta)$.
 :::
 
@@ -23,7 +23,7 @@ Vectơ $\gamma$ chính quy. Một nghiệm dương $\beta \in \Phi^+(\gamma)$ c�
 
 ## $F_4$ và $E_8$
 
-::: proposition prop:dynk-exceptional-roots (Các hệ nghiệm $F_4$, $E_8$, $E_7$ và $E_6$)
+::: proposition prop:dynk-exceptional-roots (Các hệ nghiệm $F_4$, $E_8$, $E_7$ và $E_6$) {lean="none: Mathlib does not construct the root systems F4, E6, E7 and E8 from lattices"}
 Trong các danh sách sau, mọi cách chọn dấu đều xuất hiện, trừ khi có một điều kiện được nêu ra.
 
 1. Tập gồm $24$ vectơ $\pm\varepsilon_i \pm \varepsilon_j$ với $i < j$ và $24$ vectơ $\pm\varepsilon_i$ và $\tfrac12(\pm\varepsilon_1 \pm \varepsilon_2 \pm \varepsilon_3 \pm \varepsilon_4)$ là một hệ nghiệm trong $\mathbb{R}^4$. Nó có cơ sở nghiệm
@@ -70,7 +70,7 @@ Số $30$ trong @fig:dynk-e8-petrie là cấp của một tích của tám phép
 
 ## Cả chín kiểu
 
-::: theorem thm:dynk-root-systems (Các hệ nghiệm bất khả quy và các sơ đồ)
+::: theorem thm:dynk-root-systems (Các hệ nghiệm bất khả quy và các sơ đồ) {lean="none: needs the classification of Dynkin diagrams, which Mathlib does not have"}
 1. Với mỗi kiểu trong chín kiểu của @thm:dynk-diagrams có một hệ nghiệm bất khả quy với một cơ sở nghiệm có sơ đồ này.
 2. Các hệ nghiệm thuộc các kiểu khác nhau không đẳng cấu với nhau. Mọi cơ sở nghiệm của một hệ nghiệm bất khả quy có cùng sơ đồ Dynkin.
 
@@ -97,7 +97,7 @@ Trong biểu đồ Hasse của $G_2$ ở Chương 7 có một nghiệm ở trên
 Cho $\Phi$ bất khả quy với một cơ sở nghiệm $\Delta$. Theo định nghĩa, **nghiệm cao nhất** của $\Phi$ đối với $\Delta$ là nghiệm dương $\theta$ có chiều cao lớn nhất.
 :::
 
-::: proposition prop:dynk-highest (Nghiệm cao nhất là duy nhất)
+::: proposition prop:dynk-highest (Nghiệm cao nhất là duy nhất) {lean="none: the uniqueness of the highest root needs a long argument on irreducible root systems; Mathlib does not have it"}
 Cho $\Phi$ bất khả quy với một cơ sở nghiệm $\alpha_1, \dots, \alpha_n$. Có đúng một nghiệm dương $\theta$ sao cho không có $\theta + \alpha_i$ nào là nghiệm. Mọi hệ số của $\theta$ đều dương. Với mọi nghiệm $\beta$ hiệu $\theta - \beta$ là một tổ hợp của các nghiệm đơn với các hệ số nguyên $\geq 0$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.11pt" height="100.49pt" viewBox="0 0 375.11 100.49">
-<!-- figure g13-aff-gaussian from figs/G13/g13-aff-gaussian.py, function gaussian; no label -->
-<metadata id="m3-figure">{"name": "g13-aff-gaussian", "source": "figs/G13/g13-aff-gaussian.py", "function": "gaussian", "labels": [], "sha256": "54332809e772f8cb7e7d5f5628efdf1b252864eed0e7736636c9fe2ac11ea990", "alt": "A horizontal line, Spec Z, with the primes from 2 to 29 and the point (0) at the right end. Over each prime stands its fibre in Spec Z[i]. Over 2 there is one dot with a ring around it. Over 3, 7, 11, 19 and 23 there is one large hollow dot. Over 5, 13, 17 and 29 there are two dots, with the names 2 +- i, 3 +- 2i, 4 +- i and 5 +- 2i."}</metadata>
+<!-- figure g13-aff-gaussian from figs/G13/g13-aff-gaussian.py, function gaussian; fig:aff-gaussian -->
+<metadata id="m3-figure">{"name": "g13-aff-gaussian", "source": "figs/G13/g13-aff-gaussian.py", "function": "gaussian", "labels": ["fig:aff-gaussian"], "sha256": "54332809e772f8cb7e7d5f5628efdf1b252864eed0e7736636c9fe2ac11ea990", "alt": "A horizontal line, Spec Z, with the primes from 2 to 29 and the point (0) at the right end. Over each prime stands its fibre in Spec Z[i]. Over 2 there is one dot with a ring around it. Over 3, 7, 11, 19 and 23 there is one large hollow dot. Over 5, 13, 17 and 29 there are two dots, with the names 2 +- i, 3 +- 2i, 4 +- i and 5 +- 2i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

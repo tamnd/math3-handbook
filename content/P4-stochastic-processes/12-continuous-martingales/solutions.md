@@ -130,7 +130,7 @@ Let $n \to \infty$, and add $\mathbb{E}[M_\infty ; A \cap \{\tau = \infty\}]$ on
 With seed $6$ the fractions in the ten classes are
 
 | class | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | simulated | 0.2061 | 0.0912 | 0.0738 | 0.0665 | 0.0635 | 0.0642 | 0.0666 | 0.0741 | 0.0914 | 0.2028 |
 | exact | 0.2048 | 0.0903 | 0.0738 | 0.0669 | 0.0641 | 0.0641 | 0.0669 | 0.0738 | 0.0903 | 0.2048 |
 
@@ -154,7 +154,7 @@ example (B : ℝ≥0 → Ω → ℝ) (hB : IsBrownianReal B P) :
 :::
 
 ::: solution exr:ctm-enlarge
-Let $s < s_n < t$ with $s_n \downarrow s$, and let $A \in \mathcal{F}_{s+}$. Then $A \in \mathcal{F}_{s_n}$, so $\mathbb{E}[M_t ; A] = \mathbb{E}[M_{s_n} ; A]$. The variables $M_{s_n} = \mathbb{E}[M_t \mid \mathcal{F}_{s_n}]$ are uniformly integrable (P3, @prop:mconv-cexp-ui) and tend to $M_s$, so they converge in $L^1$. Hence $\mathbb{E}[M_t ; A] = \mathbb{E}[M_s ; A]$, and $M_s$ is $\mathcal{F}_{s+}$-measurable. A set of $\bar{\mathcal{F}}_s$ differs from such an $A$ by a null set, which changes neither mean.
+Let $s < s_n < t$ with $s_n \downarrow s$, and let $A \in \mathcal{F}_{s+}$. Then $A \in \mathcal{F}_{s_n}$, so $\mathbb{E}[M_t ; A] = \mathbb{E}[M_{s_n} ; A]$. The variables $M_{s_n} = \mathbb{E}[M_t \mid \mathcal{F}_{s_n}]$ are uniformly integrable (@prop:mconv-cexp-ui) and tend to $M_s$, so they converge in $L^1$. Hence $\mathbb{E}[M_t ; A] = \mathbb{E}[M_s ; A]$, and $M_s$ is $\mathcal{F}_{s+}$-measurable. A set of $\bar{\mathcal{F}}_s$ differs from such an $A$ by a null set, which changes neither mean.
 :::
 
 ::: solution exr:ctm-second-moment

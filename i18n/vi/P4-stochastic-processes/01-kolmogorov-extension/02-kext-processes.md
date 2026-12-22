@@ -1,7 +1,7 @@
 ---
 title: Quá trình và phân phối của chúng
 source: content/P4-stochastic-processes/01-kolmogorov-extension/02-kext-processes.md
-source_hash: "3903785d"
+source_hash: "9e6949a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $(\Omega, \mathcal{F}, \mathbb{P})$ là một không gian xác suất, $(E, 
 
 Vậy một quá trình là một hàm ngẫu nhiên. Để nói điều này chính xác, gọi $E^T$ là tập mọi hàm $\omega \colon T \to E$. Với $J \subseteq T$, gọi $\pi_J \colon E^T \to E^J$ là phép thu hẹp $\omega \mapsto \omega|_J$, và viết $\pi_t$ cho tọa độ $\omega \mapsto \omega(t)$. Với $I \subseteq J$, gọi $\pi_{JI} \colon E^J \to E^I$ là phép thu hẹp từ $J$ xuống $I$. Khi đó
 $$ \pi_I = \pi_{JI} \circ \pi_J , \qquad \pi_{IH} \circ \pi_{JI} = \pi_{JH} \qquad \text{với } H \subseteq I \subseteq J . $$ {#eq:kext-proj-compose}
-σ-đại số tích $\mathcal{E}^{\otimes T}$ trên $E^T$ là σ-đại số sinh bởi các tọa độ, tức là σ-đại số nhỏ nhất làm cho mỗi $\pi_t$ đo được. Với hai thừa số, đó là σ-đại số của N6, @def:fub-product-sigma, và với $T = \mathbb{N}$ và $E = \mathbb{R}$, đó là σ-đại số của P3. Ánh xạ $\omega \mapsto (X_t(\omega))_{t \in T}$ từ $\Omega$ vào $E^T$ là một phần tử ngẫu nhiên của $(E^T, \mathcal{E}^{\otimes T})$ theo @prop:pspace-measurable-generator, vì nghịch ảnh của $\pi_t^{-1}(B)$ là biến cố $\{X_t \in B\}$. Phân phối $\mu_X$ của nó (@def:pspace-law) là phân phối của quá trình.
+σ-đại số tích $\mathcal{E}^{\otimes T}$ trên $E^T$ là σ-đại số sinh bởi các tọa độ, tức là σ-đại số nhỏ nhất làm cho mỗi $\pi_t$ đo được. Với hai thừa số, đó là σ-đại số của @def:fub-product-sigma, và với $T = \mathbb{N}$ và $E = \mathbb{R}$, đó là σ-đại số của P3. Ánh xạ $\omega \mapsto (X_t(\omega))_{t \in T}$ từ $\Omega$ vào $E^T$ là một phần tử ngẫu nhiên của $(E^T, \mathcal{E}^{\otimes T})$ theo @prop:pspace-measurable-generator, vì nghịch ảnh của $\pi_t^{-1}(B)$ là biến cố $\{X_t \in B\}$. Phân phối $\mu_X$ của nó (@def:pspace-law) là phân phối của quá trình.
 
 ## Các tập trụ
 

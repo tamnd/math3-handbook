@@ -1,7 +1,7 @@
 ---
 title: Tính tới hạn
 source: content/P4-stochastic-processes/08-branching-processes/02-brp-criticality.md
-source_hash: "b418eba3"
+source_hash: "103a4d33"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Cho một quá trình phân nhánh. Phân phối $(p_k)_{k \ge 0}$ của số co
 $$ f(s) = \sum_{k=0}^{\infty} p_k s^k \quad (0 \le s \le 1) , \qquad m = f'(1) = \mathbb{E}[\xi] \in [0, \infty] , \qquad \sigma^2 = \operatorname{Var}(\xi) \text{ nếu } m < \infty . $$
 :::
 
-Trong cả chương, dòng bắt đầu với một cá thể, $Z_0 = 1$, và $p_1 < 1$. Nếu $p_1 = 1$ thì mỗi thế hệ có đúng một thành viên, và không có gì để nghiên cứu. Phép lặp thứ $n$ của $f$ là $f_n$, với $f_0(s) = s$ và $f_{n+1} = f \circ f_n$. Nó là hàm sinh của $Z_n$, và $\mathbb{E}[Z_n] = m^n$ (P1, @prop:gf-generation-pgf). Vậy $\mathbb{P}(Z_n = 0) = f_n(0)$, và các số này tăng tới [[extinction-probability|xác suất tuyệt chủng]] $q$, nghiệm nhỏ nhất của $f(s) = s$ trong $[0, 1]$ (P1, @thm:extinction-probability).
+Trong cả chương, dòng bắt đầu với một cá thể, $Z_0 = 1$, và $p_1 < 1$. Nếu $p_1 = 1$ thì mỗi thế hệ có đúng một thành viên, và không có gì để nghiên cứu. Phép lặp thứ $n$ của $f$ là $f_n$, với $f_0(s) = s$ và $f_{n+1} = f \circ f_n$. Nó là hàm sinh của $Z_n$, và $\mathbb{E}[Z_n] = m^n$ (@prop:gf-generation-pgf). Vậy $\mathbb{P}(Z_n = 0) = f_n(0)$, và các số này tăng tới [[extinction-probability|xác suất tuyệt chủng]] $q$, nghiệm nhỏ nhất của $f(s) = s$ trong $[0, 1]$ (@thm:extinction-probability).
 
 Các kích thước tạo thành một xích Markov trên $\{0, 1, 2, \ldots\}$, trong đó $0$ là trạng thái hấp thụ. Ta luôn dùng một tính chất. Nếu thế hệ $j$ có $k$ thành viên thì các thế hệ sau đến từ $k$ dòng độc lập:
 $$ \text{khi biết } Z_j = k, \text{ quá trình } (Z_{j+n})_{n \ge 0} \text{ là tổng của } k \text{ bản sao độc lập của } (Z_n)_{n \ge 0} . $$ {#eq:brp-property}
@@ -28,7 +28,7 @@ Cho $p_1 < 1$. Hầu chắc chắn, hoặc $Z_n = 0$ với mọi $n$ đủ lớn
 ::: proof
 Ta chứng tỏ rằng mỗi trạng thái $k \ge 1$ của xích là tạm thời. Nếu $p_0 > 0$, xích đi từ $k$ đến $0$ trong một bước với xác suất $p_0^k > 0$, và sau đó nó không bao giờ quay lại $k$. Nếu $p_0 = 0$ thì mỗi cá thể có ít nhất một con, nên các kích thước không bao giờ giảm. Xích rời $k$ trong một bước với xác suất $1 - p_1^k > 0$, và sau đó nó luôn ở trên $k$.
 
-Một trạng thái tạm thời chỉ được thăm hữu hạn lần, hầu chắc chắn (P1, @prop:markov-returns-geometric). Lấy hợp của các biến cố ngoại lệ theo $k = 1, 2, \ldots$. Hầu chắc chắn, với mỗi $K$, xích chỉ ở trong $\{1, \ldots, K\}$ hữu hạn lần. Nếu nó không bao giờ bằng $0$ thì với mỗi $K$ ta có $Z_n > K$ với mọi $n$ đủ lớn, tức là $Z_n \to \infty$. Các khẳng định còn lại là @thm:extinction-probability của P1.
+Một trạng thái tạm thời chỉ được thăm hữu hạn lần, hầu chắc chắn (@prop:markov-returns-geometric). Lấy hợp của các biến cố ngoại lệ theo $k = 1, 2, \ldots$. Hầu chắc chắn, với mỗi $K$, xích chỉ ở trong $\{1, \ldots, K\}$ hữu hạn lần. Nếu nó không bao giờ bằng $0$ thì với mỗi $K$ ta có $Z_n > K$ với mọi $n$ đủ lớn, tức là $Z_n \to \infty$. Các khẳng định còn lại là @thm:extinction-probability của P1.
 :::
 
 Vậy với mọi trung bình, không dòng nào sống mãi ở một kích thước vừa phải. Trong trường hợp tới hạn, kích thước trung bình bằng 1 ở mỗi thế hệ, thế mà dòng vẫn tuyệt chủng: một vài dòng lớn giữ cho trung bình bằng 1.

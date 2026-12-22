@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.11pt" height="161.23pt" viewBox="0 0 340.11 161.23">
-<!-- figure g13-aff-line from figs/G13/g13-aff-line.py, function line; no label -->
-<metadata id="m3-figure">{"name": "g13-aff-line", "source": "figs/G13/g13-aff-line.py", "function": "line", "labels": [], "sha256": "dd3617fb38dd229dc43171eb10ca4130df328c537f13dac132970943e3549ce1", "alt": "Left, the complex plane as the closed points of Spec C[x], with the points -1.2, 1 + i and 1 - i marked as three points. Right, only the upper half of the plane, as the closed points of Spec R[x]. The edge of the half plane is the real line with the point -1.2, and 1 + i is marked inside as one point with the ideal (x^2 - 2x + 2). In each picture a large hollow dot outside of the plane stands for the generic point."}</metadata>
+<!-- figure g13-aff-line from figs/G13/g13-aff-line.py, function line; fig:aff-line -->
+<metadata id="m3-figure">{"name": "g13-aff-line", "source": "figs/G13/g13-aff-line.py", "function": "line", "labels": ["fig:aff-line"], "sha256": "dd3617fb38dd229dc43171eb10ca4130df328c537f13dac132970943e3549ce1", "alt": "Left, the complex plane as the closed points of Spec C[x], with the points -1.2, 1 + i and 1 - i marked as three points. Right, only the upper half of the plane, as the closed points of Spec R[x]. The edge of the half plane is the real line with the point -1.2, and 1 + i is marked inside as one point with the ideal (x^2 - 2x + 2). In each picture a large hollow dot outside of the plane stands for the generic point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

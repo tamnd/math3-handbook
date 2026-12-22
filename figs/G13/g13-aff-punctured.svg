@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.27pt" height="157.6pt" viewBox="0 0 371.27 157.6">
-<!-- figure g13-aff-punctured from figs/G13/g13-aff-punctured.py, function punctured; no label -->
-<metadata id="m3-figure">{"name": "g13-aff-punctured", "source": "figs/G13/g13-aff-punctured.py", "function": "punctured", "labels": [], "sha256": "03cbc5bd9328b7ef95fa320245d5316c10784df66587ae951d1c85128d46ae44", "alt": "Three shaded squares. In the first the vertical line x = 0 is missing and drawn dashed: this is D(x), with the functions k[x, y]_x. In the second the horizontal line y = 0 is missing: this is D(y), with the functions k[x, y]_y. In the third only the origin is missing, drawn as a hollow dot: this is the union, with the functions k[x, y]."}</metadata>
+<!-- figure g13-aff-punctured from figs/G13/g13-aff-punctured.py, function punctured; fig:aff-punctured -->
+<metadata id="m3-figure">{"name": "g13-aff-punctured", "source": "figs/G13/g13-aff-punctured.py", "function": "punctured", "labels": ["fig:aff-punctured"], "sha256": "03cbc5bd9328b7ef95fa320245d5316c10784df66587ae951d1c85128d46ae44", "alt": "Three shaded squares. In the first the vertical line x = 0 is missing and drawn dashed: this is D(x), with the functions k[x, y]_x. In the second the horizontal line y = 0 is missing: this is D(y), with the functions k[x, y]_y. In the third only the origin is missing, drawn as a hollow dot: this is the union, with the functions k[x, y]."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
