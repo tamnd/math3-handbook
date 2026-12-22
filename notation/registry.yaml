@@ -1304,6 +1304,8 @@ symbols:
         meaning: the integral closure of a domain A in its field of fractions, as \overline{A}
       - meaning: an algebraic closure of a field k, as \overline{k}
         scope: A7/06-nullstellensatz
+      - meaning: an algebraic closure of a field k, as \overline{k}
+        scope: G13/04-fibre-products
       - scope: G7/02-projective-varieties
         meaning: the projective closure of an affine variety X, as \overline{X}
   - latex: '\lvert . \rvert'
@@ -1728,6 +1730,8 @@ symbols:
         meaning: the diagonal of a quasi-projective variety Y in the product of Y with itself
       - scope: G7/12-spaces-with-functions
         meaning: 'the diagonal of a prevariety X in the product of X with itself'
+      - scope: G13
+        meaning: 'the diagonal morphism of an S-scheme X to the fibre product of X with X over S'
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -12158,6 +12162,38 @@ symbols:
     volume: G13
   - latex: 'Y_0'
     meaning: the space of the closed points of a scheme Y of finite type over an algebraically closed field
+    volume: G13
+
+  # G13 Schemes, Chapter 4
+  - latex: 'X \times_S Y'
+    meaning: 'the fibre product of two schemes X and Y over a scheme S'
+    concept: fibre-product-of-schemes
+    volume: G13
+  - latex: '\operatorname{Hom}_S(X, Y)'
+    meaning: the set of the S-morphisms from X to Y, for two schemes over S
+    concept: scheme-over-base
+    volume: G13
+  - latex: '\mathbb{A}^n_S'
+    meaning: affine n-space over a scheme S, the base change of affine n-space over the integers
+    volume: G13
+  - latex: '\mathbb{P}^n_S'
+    meaning: projective n-space over a scheme S, the base change of projective n-space over the integers
+    volume: G13
+  - latex: 'X_s'
+    meaning: the fibre over a point s of S of a morphism from X to S, a scheme over the residue field of s
+    concept: fibre-of-morphism
+    volume: G13
+  - latex: "X_{S'}"
+    meaning: "the base change of an S-scheme X along a morphism from S' to S"
+    concept: base-change-of-scheme
+    volume: G13
+  - latex: 'X_A'
+    meaning: the base change of a scheme X to the spectrum of a ring A
+    concept: base-change-of-scheme
+    volume: G13
+  - latex: 'X_{\mathrm{red}}'
+    meaning: the reduced closed subscheme of X with all points of X
+    concept: reduced-induced-structure
     volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
