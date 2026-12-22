@@ -181,3 +181,69 @@ func TestIdealCounts(t *testing.T) {
 		t.Errorf("Q(sqrt(-5)): %d ideals", got)
 	}
 }
+
+// The numbers in the solutions of the exercises: the error in the circle
+// problem for all n up to 10^6, two sums over omega(n), and the remainders in
+// Dirichlet's paper.
+func TestExercises(t *testing.T) {
+	const n = 1_000_000
+	r2 := make([]int, n+1)
+	for a := 0; a*a <= n; a++ {
+		for b := 0; a*a+b*b <= n; b++ {
+			w := 4
+			if a == 0 {
+				w /= 2
+			}
+			if b == 0 {
+				w /= 2
+			}
+			r2[a*a+b*b] += w
+		}
+	}
+	points, squares := r2[0], 0.0
+	var best2, best4 float64 // the records of |E| x^(-1/2) and |E| x^(-1/4)
+	var at2, at4 int
+	for m := 1; m <= n; m++ {
+		points += r2[m]
+		x := float64(m)
+		e := math.Abs(float64(points) - math.Pi*x)
+		squares += e * e
+		if v := e / math.Sqrt(x); v > best2 {
+			best2, at2 = v, m
+		}
+		if v := e / math.Pow(x, 0.25); v > best4 {
+			best4, at4 = v, m
+		}
+	}
+	if at2 != 5 || math.Abs(best2-2.367) > 5e-4 || at4 != 574560 || math.Abs(best4-7.282) > 5e-4 {
+		t.Errorf("records of the circle problem: %.4f at %d, %.4f at %d", best2, at2, best4, at4)
+	}
+	if m := math.Sqrt(squares/n) / math.Pow(n, 0.25); math.Abs(m-1.302) > 5e-4 {
+		t.Errorf("mean error of the circle problem: %.4f", m)
+	}
+
+	two, omega, far := 0, 0, 0 // far counts the exceptions in the theorem of Turán
+	l := math.Log(math.Log(n))
+	Blocks(n, 1<<14, func(b *Block) {
+		for _, w := range b.Omega {
+			two += 1 << w
+			omega += w
+			if math.Abs(float64(w)-l) > math.Pow(l, 0.75) {
+				far++
+			}
+		}
+	})
+	if two != 9185685 || math.Abs(float64(omega)/n-2.8537) > 5e-5 || math.Abs(float64(far)/n-0.045) > 5e-4 {
+		t.Errorf("sums over omega: %d, %d, %d", two, omega, far)
+	}
+
+	small := 0
+	for d := 1; d <= n; d++ {
+		if 2*(n%d) < d {
+			small++
+		}
+	}
+	if small != 613772 || n-small != DivisorSum(2*n)-n-2*DivisorSum(n) {
+		t.Errorf("%d divisors with a small remainder", small)
+	}
+}
