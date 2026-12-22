@@ -53,7 +53,7 @@ The cosets $gH$ are homeomorphic to $H$, by the multiplication with $g$. The com
 
 So an open subgroup $H$ of $K^\times$ contains some $U_K^{(n)}$, and a computation modulo $\pi^n$ decides if a unit is in $H$. For example, the squares in $\mathbb{Q}_2^\times$ have the index 8 and contain $U_K^{(3)}$, the units that are 1 modulo 8 (@prop:padl-squares).
 
-::: example ex:lcmp-squares-char-two (The squares of $\mathbb{F}_2((t))$)
+::: example ex:lcmp-squares-char-two (Squares in characteristic 2)
 Let $K = \mathbb{F}_2((t))$. In characteristic 2 we have $(\sum a_it^i)^2 = \sum a_it^{2i}$. So the squares are the series in which only even powers of $t$ occur. The set of these is closed. The unit $1 + t^{2n + 1}$ is not a square, and it goes to 1 for $n \to \infty$. So the group of squares in $K^\times$ is not open. By the lemma its index is infinite. In $\mathbb{Q}_2$ the index is 8.
 :::
 

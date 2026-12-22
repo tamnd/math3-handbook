@@ -1,6 +1,6 @@
 """T5, Chapter 2, fig:lcmp-opening. Two squares from four digits: with carries in Q_7 and without in F_7[[t]].
 
-The program finds the digits of the root of x^2 = 2 in Q_7 that starts with 3 and the coefficients of the root of
+The program finds the digits of the root of x^2 = 8 in Q_7 that starts with 1 and the coefficients of the root of
 1 + t over F_7, and it checks the sums, the carries and the results.
 """
 
@@ -28,19 +28,19 @@ def root_series(target):
     return a
 
 
-A, B = root_padic(2, 3), root_series([1, 1, 0, 0])
-assert A == [3, 1, 2, 6] and B == [1, 4, 6, 4]
+A, B = root_padic(8, 1), root_series([1, 1, 0, 0])
+assert A == [1, 4, 2, 1] and B == [1, 4, 6, 4]
 SA, SB = sums(A), sums(B)
-assert SA == [9, 6, 13, 40] and SB == [1, 8, 28, 56]
+assert SA == [1, 8, 20, 18] and SB == [1, 8, 28, 56]
 CARRY, RA = [0], []
 for s in SA:
     RA.append((s + CARRY[-1]) % P)
     CARRY.append((s + CARRY[-1]) // P)
 RB = [s % P for s in SB]
-assert CARRY == [0, 1, 1, 2, 6] and RA == [2, 0, 0, 0] and RB == [1, 1, 0, 0]
+assert CARRY == [0, 0, 1, 3, 3] and RA == [1, 1, 0, 0] and RB == [1, 1, 0, 0]
 
-ALT = ("Two tables with the columns 0 to 3. Left, for Q_7: digits 3, 1, 2, 6, sums 9, 6, 13, 40, carries 1, 1, 2 "
-       "that go one column to the right, results 2, 0, 0, 0. Right, for power series over F_7: digits 1, 4, 6, 4, "
+ALT = ("Two tables with the columns 0 to 3. Left, for Q_7: digits 1, 4, 2, 1, sums 1, 8, 20, 18, carries 0, 1, 3 "
+       "that go one column to the right, results 1, 1, 0, 0. Right, for power series over F_7: digits 1, 4, 6, 4, "
        "sums 1, 8, 28, 56, no carries, results 1, 1, 0, 0.")
 
 

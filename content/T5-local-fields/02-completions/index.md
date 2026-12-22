@@ -2,7 +2,11 @@
 title: Completions
 ---
 
-Look for a power series $y = a_0 + a_1t + a_2t^2 + \cdots$ with coefficients in $\mathbb{F}_7$ and $y^2 = 1 + t$. With $a_0 = 1$ there is exactly one, and it starts with $1 + 4t + 6t^2 + 4t^3$. Now replace $t$ by the prime 7 and look for a square root of $1 + 7 = 8$ in $\mathbb{Q}_7$. With the first digit 1 there is exactly one again, and its digits are $1, 4, 2, 1, \ldots$ The first two agree with the coefficients of the series, and the third does not.
+Look for a power series $y = a_0 + a_1t + a_2t^2 + \cdots$ with coefficients in $\mathbb{F}_7$ and $y^2 = 1 + t$. With $a_0 = 1$ there is exactly one, and it starts with $1 + 4t + 6t^2 + 4t^3$. Now replace $t$ by the prime 7 and look for a square root of $1 + 7 = 8$ in $\mathbb{Q}_7$. With the first digit 1 there is exactly one again, and its digits are $1, 4, 2, 1, \ldots$ The first two agree with the coefficients of the series, and the third does not. @fig:lcmp-opening checks both roots by multiplication.
+
+::: figure fig:lcmp-opening {fig=t5-lcmp-opening width=0.95}
+The squares of the two roots, computed from four digits $a_n$. The numbers $c_n$ are the sums of the products $a_ia_j$ with $i + j = n$. (a) In $\mathbb{Q}_7$ the sums of products have carries, which move one place to the right. (b) In $\mathbb{F}_7[[t]]$ each sum is reduced modulo 7 and nothing is carried.
+:::
 
 Both numbers come from one computation. At each step a linear congruence modulo 7 gives the next digit. The two computations differ in one point: in $\mathbb{Q}_7$ the digits have carries, and in the field of series they have none.
 

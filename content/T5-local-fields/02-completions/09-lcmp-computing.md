@@ -50,20 +50,18 @@ What about the inverse? By @eq:lcmp-inverse-distance units with $\lvert x - y \r
 We could find the digits of $u^{-1}$ one by one, as in @sec:lcmp-opening. It is faster to double their number in each step.
 
 ::: algorithm alg:lcmp-inverse (Inverse of a unit)
-**Input.** The first $N$ digits of a unit $u \in \mathcal{O}_K$.
-**Output.** The first $N$ digits of $u^{-1}$.
-
-1. Find $w \in S$ with $uw \equiv 1 \pmod \pi$ in the residue field. Set $n = 1$.
-2. While $n < N$: replace $n$ by $\min(2n, N)$, and then $w$ by $w(2 - uw)$ modulo $\pi^n$.
-3. Return $w$.
+1. given the first $N$ digits of a unit $u \in \mathcal{O}_K$
+2. find $w \in S$ with $uw \equiv 1 \pmod \pi$, and put $n = 1$
+3. while $n < N$: replace $n$ by $\min(2n, N)$, and then $w$ by $w(2 - uw)$ modulo $\pi^n$
+4. output $w$, the first $N$ digits of $u^{-1}$
 :::
 
 ::: proposition prop:lcmp-inverse (The number of digits doubles)
-If $uw \equiv 1 \pmod{\pi^n}$, then $w' = w(2 - uw)$ satisfies $uw' \equiv 1 \pmod{\pi^{2n}}$. So the algorithm is correct, and step 2 runs $\lceil \log_2 N \rceil$ times.
+If $uw \equiv 1 \pmod{\pi^n}$, then $w' = w(2 - uw)$ satisfies $uw' \equiv 1 \pmod{\pi^{2n}}$. So the algorithm is correct, and step 3 runs $\lceil \log_2 N \rceil$ times.
 :::
 
 ::: proof
-Let $uw = 1 + h$ with $\lvert h \rvert \leq \lvert \pi \rvert^n$. Then $uw' = (1 + h)(1 - h) = 1 - h^2$, and $\lvert h^2 \rvert \leq \lvert \pi \rvert^{2n}$. The reduction modulo $\pi^n$ in step 2 changes $uw$ by a multiple of $\pi^n$ only. After $r$ rounds $n = \min(2^r, N)$.
+Let $uw = 1 + h$ with $\lvert h \rvert \leq \lvert \pi \rvert^n$. Then $uw' = (1 + h)(1 - h) = 1 - h^2$, and $\lvert h^2 \rvert \leq \lvert \pi \rvert^{2n}$. The reduction modulo $\pi^n$ in step 3 changes $uw$ by a multiple of $\pi^n$ only. After $r$ rounds $n = \min(2^r, N)$.
 :::
 
 ```go file=examples/T5/completion/completion.go region=inverse
@@ -89,11 +87,13 @@ Let $u = 3$ in $\mathbb{Z}_5$. We start with $w = 2$, since $3 \cdot 2 = 6 = 1 +
 Let $u = 1 + t + t^2$ in $\mathbb{F}_2[[t]]$. In characteristic 2 the step is $w \mapsto -uw^2 = uw^2$. It gives $1$, then $1 + t$ modulo $t^2$, then $(1 + t + t^2)(1 + t^2) \equiv 1 + t + t^3$ modulo $t^4$. These are the digits $1, 1, 0, 1$ of @ex:lcmp-fibonacci.
 :::
 
+@fig:lcmp-inverse compares the algorithm with the method that finds one digit in each step.
+
 ::: figure fig:lcmp-inverse {fig=t5-lcmp-inverse width=0.8}
-The number of correct digits of $\frac13$ in $\mathbb{Z}_5$ after each step, on a logarithmic scale. The points on the steep line belong to @alg:lcmp-inverse. Those on the lower curve belong to the method that finds one digit in each step.
+The number of correct digits of $\frac13$ in $\mathbb{Z}_5$ after each step, on a logarithmic scale. The points on the steep line belong to @alg:lcmp-inverse. Those on the lower curve belong to the other method.
 :::
 
-@fig:lcmp-inverse compares the two methods. For 1,000 digits the doubling needs 10 steps. The last step has two multiplications of elements with 1,000 digits, and all steps before it together cost less than the last one. For $x = \pi^mu$ we store $m$ and the digits of $u$. Then $x^{-1} = \pi^{-m}u^{-1}$ has as many known digits as $x$.
+For 1,000 digits the doubling needs 10 steps. The last step has two multiplications of elements with 1,000 digits, and all steps before it together cost less than the last one. For $x = \pi^mu$ we store $m$ and the digits of $u$. Then $x^{-1} = \pi^{-m}u^{-1}$ has as many known digits as $x$.
 
 ::: pitfall pit:lcmp-cancel (Digits are lost by subtraction)
 Let $x$ and $y$ be units that are known modulo $\pi^N$, with the same first $m$ digits. Then $x - y = \pi^mz$, and $z$ is known modulo $\pi^{N - m}$ only. In $\mathbb{Q}_5$ let $x = 1 + 5^3$ and $y = 1$ be known modulo $5^4$. The difference is $5^3z$, and of $z$ we know one digit. So $\frac{1}{x - y}$ has one known digit, although $x$ and $y$ have four.

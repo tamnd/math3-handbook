@@ -4,13 +4,13 @@ title: Local fields
 
 ## Finitely many digits
 
-$\mathbb{Z}_p$ is compact. T2 proved it by the choice of digits: infinitely many numbers have the same first digit, infinitely many of these have the same second digit, and so on. The proof needs that there are finitely many digits. In $\mathbb{C}[[t]]$ it stops at the first step, and the constants $1, 2, 3, \ldots$ have no convergent subsequence. Their mutual distances are all equal to 1.
+$\mathbb{Z}_p$ is compact. T2 proved it by the choice of digits: infinitely many numbers have the same first digit, infinitely many of these have the same second digit, and so on. The proof needs that there are finitely many digits. In $\mathbb{C}[[t]]$ it stops at the first step, and the constants $1, 2, 3, \ldots$ have no convergent subsequence. Their mutual distances are all equal to 1. @fig:lcmp-compact shows the two cases.
 
 ::: figure fig:lcmp-compact {fig=t5-lcmp-compact width=0.95}
 (a) The residue field has $q = 3$ elements. The three discs of radius $\lvert \pi \rvert$ cover $\mathcal{O}_K$, and so do the nine discs of radius $\lvert \pi \rvert^2$. (b) The residue field is infinite. The discs of radius $\lvert \pi \rvert$ are an infinite cover by disjoint open sets, and no disc can be left out.
 :::
 
-@fig:lcmp-compact shows the two cases. The theorem says that compactness holds under three conditions, and that all of them are needed.
+The theorem says that compactness holds under three conditions, and that all of them are needed.
 
 ::: theorem thm:lcmp-locally-compact (Locally compact fields)
 Let $K$ be a field with a nontrivial nonarchimedean absolute value. The following are equivalent.

@@ -18,13 +18,9 @@ The two rules are the same rule. An approximation is right modulo the $n$-th pow
 
 ## With carries and without
 
-Now check the results by multiplication, as in @fig:lcmp-opening. Take the digits $a_0, a_1, a_2, a_3$ and compute the sums $c_n = \sum_{i + j = n} a_ia_j$. For $3, 1, 2, 6$ they are $9, 6, 13, 40$. In $\mathbb{Q}_7$ these numbers are not digits. We write $9 = 2 + 1 \cdot 7$, keep 2 and carry 1. Then $6 + 1 = 0 + 1 \cdot 7$, $13 + 1 = 0 + 2 \cdot 7$ and $40 + 2 = 0 + 6 \cdot 7$. The square has the digits $2, 0, 0, 0$. For the series the sums are $1, 8, 28, 56$. We reduce each of them modulo 7 and get $1, 1, 0, 0$, the coefficients of $1 + t$. Nothing is carried.
+Now check the results by multiplication. Take the digits $a_0, a_1, a_2, a_3$ and compute the sums $c_n = \sum_{i + j = n} a_ia_j$. For $3, 1, 2, 6$ they are $9, 6, 13, 40$. In $\mathbb{Q}_7$ these numbers are not digits. We write $9 = 2 + 1 \cdot 7$, keep 2 and carry 1. Then $6 + 1 = 0 + 1 \cdot 7$, $13 + 1 = 0 + 2 \cdot 7$ and $40 + 2 = 0 + 6 \cdot 7$. The square has the digits $2, 0, 0, 0$. For the series the sums are $1, 8, 28, 56$. We reduce each of them modulo 7 and get $1, 1, 0, 0$, the coefficients of $1 + t$. Nothing is carried, as in part (b) of @fig:lcmp-opening.
 
-::: figure fig:lcmp-opening {fig=t5-lcmp-opening width=0.95}
-Two squares computed from four digits. (a) In $\mathbb{Q}_7$ the sums of products have carries, which move one place to the right. (b) In $\mathbb{F}_7[[t]]$ each sum is reduced modulo 7 and nothing is carried.
-:::
-
-What happens if we put $t = 7$ in the second problem? Then we look for $\sqrt 8$ in $\mathbb{Q}_7$.
+Put $t = 7$ in the second problem. Then we look for $\sqrt 8$ in $\mathbb{Q}_7$, the root in part (a) of the figure.
 
 ::: example ex:lcmp-root-eight (The square root of $1 + 7$)
 Start with the digit 1. For $x_1 = 1$ the rule asks for $2s \equiv \frac{8 - 1}{7} = 1$, so $s = 4$ and $x_2 = 29$, as for the series. Next, $29^2 = 841 = 8 + 17 \cdot 49$, so $2s \equiv -17 \equiv 4 \pmod 7$ and $s = 2$. The series has 6 in this place. The reason is a carry: in $(1 + 4 \cdot 7)^2 = 1 + 8 \cdot 7 + 16 \cdot 49$ the coefficient $8 = 1 + 7$ gives one more unit in the place of 49. So 16 becomes 17.
