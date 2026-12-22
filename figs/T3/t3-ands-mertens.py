@@ -24,15 +24,15 @@ for i, p in enumerate(PS):
         if i:
             PTS.append((math.log10(p), before))
         PTS.append((math.log10(p), after))
+        for k in range(1, 8 if p < 60 else 1):
+            x = p + (end - p) * k / 8
+            PTS.append((math.log10(x), S - math.log(math.log(x))))
     elif math.log10(p) > PTS[-1][0] + 0.02:  # a jump is thinner than the line here: draw its middle
         PTS.append((math.log10(p), (before + after) / 2))
-        if p < 60:
-            for k in range(1, 8):
-                x = p + (end - p) * k / 8
-                PTS.append((math.log10(x), S - math.log(math.log(x))))
 PTS.append((6, S - math.log(math.log(10 ** 6))))
 assert abs(seen[100] - 0.27564) < 5e-6 and abs(seen[1000] - 0.26544) < 5e-6 and abs(seen[10 ** 6] - 0.26154) < 5e-6
 assert low > B
+assert sum(1 for x, _ in PTS if x < math.log10(60)) > 7 * 17  # the curve between the small primes
 TOP = max(y for _, y in PTS)
 ALT = ("A jagged curve over a logarithmic axis from 2 to one million. It starts at 0.87 at x = 2, jumps up at each prime "
        "and falls between the primes. From x = 100 on it is close to the dashed horizontal line at 0.26149, and it stays "
