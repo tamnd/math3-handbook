@@ -54,7 +54,9 @@ Test functions for the walk on $\mathbb{Z}^3$. (a) The function $|x|^{-1/2}$ wit
 :::
 
 ::: pitfall pit:drift-critical-power (The harmonic power)
-The function $|z|^{2 - d}$ is harmonic on $\mathbb{R}^d \setminus \{0\}$, and it looks like the natural choice. But for $\alpha = d - 2$ the main term in the proof is $0$, and the sign of $Pf - f$ is the sign of the error. For $d = 3$ this difference is about $0.00058$ at $(4, 0, 0)$ and $-0.00074$ at $(2, 2, 2)$. Panel (b) of @fig:drift-test-function shows both signs in every direction of the picture. So $|x|^{2 - d}$ is not superharmonic for the walk off a finite set that we can see, and the proof needs $\alpha < d - 2$.
+The function $|z|^{2 - d}$ is harmonic on $\mathbb{R}^d \setminus \{0\}$, and it looks like the natural choice. But for $\alpha = d - 2$ the main term in the proof is $0$, and the sign of $Pf - f$ is the sign of the error. For $d = 3$ this difference is about $0.00058$ at $(4, 0, 0)$ and $-0.00074$ at $(2, 2, 2)$. On the axis it is positive at every $n \ge 2$, since
+$$ \frac{1}{n + 1} + \frac{1}{n - 1} + \frac{4}{\sqrt{n^2 + 1}} \ge \frac2n \Big( 1 + \frac{1}{n^2} + \frac{1}{n^4} \Big) + \frac4n \Big( 1 - \frac{1}{2 n^2} \Big) > \frac6n . $$
+So $|x|^{-1}$ is not superharmonic off any finite set (@fig:drift-test-function (b)), and the proof needs $\alpha < d - 2$.
 :::
 
 ::: check chk:drift-transience
