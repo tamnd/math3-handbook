@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:grob-bases
 1. Không. Iđêan chứa $(x - z) - (x - y) = y - z$, và đơn thức cao nhất $y$ của nó không phải là bội của $x$.
-2. Có. Nó là một tập hữu hạn các phần tử khác không của $I$. Các đơn thức cao nhất của nó nằm trong $\operatorname{in}(I)$, và riêng các đơn thức cao nhất của $G$ đã sinh ra $\operatorname{in}(I)$.
+2. Có. Nó là một tập hữu hạn các phần tử khác không của $I$. Các đơn thức cao nhất của nó nằm trong $\operatorname{in}(I)$, và riêng các đơn thức cao nhất của $G$ đã đủ sinh ra iđêan này.
 3. Có. Phép chia biến $x^3y^2$ thành $y^4$ rồi thành $y^2$. Vậy phần dư của $x^3y^2 - y^2$ là $0$.
 :::
 
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:grob-elimination
-1. Cơ sở rút gọn theo lex là $\{x - y, y^2 - 1\}$, như @sec:grob-opening gợi ý và @exr:grob-reduced-example chứng minh. Vậy $I_1 = (y^2 - 1)$. Các không điểm là $(1, 1)$ và $(-1, -1)$, hai điểm này bằng nhau trong đặc số $2$.
+1. Cơ sở rút gọn theo lex là $\{x - y, y^2 - 1\}$, như @sec:grob-opening gợi ý và @exr:grob-reduced-example chứng minh. Vậy $I_1 = (y^2 - 1)$. Các không điểm là $(1, 1)$ và $(-1, -1)$, hai điểm này trùng nhau trong đặc số $2$.
 2. Bằng tay, $t = x - 1$ và $y = (x - 1)^2$. Theo lex với $t > x > y$, cơ sở rút gọn của $(x - t - 1, y - t^2)$ là $\{t - x + 1,\ x^2 - 2x - y + 1\}$. Vậy iđêan khử sinh bởi $x^2 - 2x - y + 1$.
 3. Tập $\{x^2 - y\}$ là một cơ sở Gröbner theo lex, nên $I_1 = (0)$ và tập không điểm của nó là cả trục. Hình chiếu gồm các $y \ge 0$, vì $y = x^2$.
 :::
@@ -59,7 +59,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:grob-order-quadrics
-Lex và grlex: $x^2, xy, xz, y^2, yz, z^2$. Các bậc bằng nhau, nên grlex dùng lex, và hai danh sách bằng nhau. Grevlex: $x^2, xy, y^2, xz, yz, z^2$. Ở đây lũy thừa của $z$ được so sánh trước, và lũy thừa nhỏ hơn thắng. Vậy $xz$ và $y^2$ đổi chỗ.
+Lex và grlex: $x^2, xy, xz, y^2, yz, z^2$. Các bậc bằng nhau, nên grlex dùng lex, và hai danh sách trùng nhau. Grevlex: $x^2, xy, y^2, xz, yz, z^2$. Ở đây lũy thừa của $z$ được so sánh trước, và lũy thừa nhỏ hơn thắng. Vậy $xz$ và $y^2$ đổi chỗ.
 :::
 
 ::: solution exr:grob-two-remainders
@@ -105,9 +105,9 @@ Các đơn thức chuẩn là $1$ và $y$, nên số chiều là $2$. Thay $x$ b
 ::: solution exr:grob-node
 Với hệ số cao nhất $1$, các phần tử sinh là $g_1 = t^2 - x - 1$ và $t^3 - t - y$. Trừ $t g_1$ khỏi phần tử thứ hai để được $tx - y$, vì $t^3 - t - y - t^3 + tx + t = tx - y$. Vậy $I = (g_1, g_2)$ với $g_2 = tx - y$. Khi đó
 $$ S(g_1, g_2) = x(t^2 - x - 1) - t(tx - y) = ty - x^2 - x , $$
-là mới; gọi nó là $g_3$. Tiếp theo
+là một phần tử mới; gọi nó là $g_3$. Tiếp theo
 $$ S(g_2, g_3) = y(tx - y) - x(ty - x^2 - x) = x^3 + x^2 - y^2 , $$
-là mới; gọi nó là $g_4$. Các cặp khác có biểu diễn chuẩn:
+là một phần tử mới; gọi nó là $g_4$. Các cặp khác có biểu diễn chuẩn:
 
 - $S(g_1, g_3) = y g_1 - t g_3 = tx^2 + tx - xy - y = (x + 1) g_2$;
 - $S(g_1, g_4) = x^3 g_1 - t^2 g_4 = (y^2 - x^2) g_1 - (x + 1) g_4$, với đơn thức cao nhất $t^2x^2$;
@@ -118,7 +118,7 @@ Vậy cơ sở rút gọn là $\{t^2 - x - 1,\ tx - y,\ ty - x^2 - x,\ x^3 + x^2
 :::
 
 ::: solution exr:grob-quotient
-Vì $P$ là một miền nguyên, $g \in (f)$ xác định $g/f \in P$. Nếu $h \in (I : f)$, thì $hf \in I \cap (f)$ và $h = (hf)/f$. Đảo lại, nếu $g \in I \cap (f)$, thì $(g/f) f = g \in I$, nên $g/f \in (I : f)$. Nếu $g = \sum_i a_i h_i$, thì $g/f = \sum_i a_i (h_i/f)$, và điều đó chứng minh phát biểu về các phần tử sinh.
+Vì $P$ là một miền nguyên, $g \in (f)$ xác định $g/f \in P$. Nếu $h \in (I : f)$, thì $hf \in I \cap (f)$ và $h = (hf)/f$. Ngược lại, nếu $g \in I \cap (f)$, thì $(g/f) f = g \in I$, nên $g/f \in (I : f)$. Nếu $g = \sum_i a_i h_i$, thì $g/f = \sum_i a_i (h_i/f)$, và điều đó chứng minh phát biểu về các phần tử sinh.
 
 Với $I = (x^2, xy)$, ta có $I \subseteq (x)$, nên $I \cap (x) = I$, và $(I : x) = (x, y)$. Một đơn thức nằm trong $I \cap (y)$ đúng khi nó là bội của $y$ và là bội của $x^2$ hoặc $xy$, tức là bội của $xy$. Vậy $I \cap (y) = (xy)$ và $(I : y) = (x)$.
 :::
@@ -128,13 +128,13 @@ Cho $\Delta_i$ là tập các đơn thức mà $\mathrm{LM}(f_i)$ chia hết và
 
 *Sự tồn tại.* Thuật toán dùng $i$ đầu tiên mà $\mathrm{LM}(f_i)$ chia hết $\mathrm{LM}(p)$. Vậy $\mathrm{LM}(p) = \mathrm{LM}(t f_i) \in \Delta_i$ với mỗi hạng tử $t$ được đưa vào $q_i$.
 
-*Tính duy nhất.* Các điều kiện đúng cho các hiệu và cho các bội với hằng số, vì chúng chỉ ràng buộc những đơn thức nào xuất hiện. Vậy chỉ cần chứng minh rằng $\sum_i q_i f_i + r = 0$ kéo theo $q_1 = \dots = q_s = r = 0$. Đơn thức cao nhất của một $q_i f_i$ khác không là $\mathrm{LM}(q_i)\,\mathrm{LM}(f_i) \in \Delta_i$, và đơn thức cao nhất của một $r$ khác không nằm trong $\Delta_0$. Vậy các đơn thức cao nhất này đôi một khác nhau. Nếu có số hạng khác $0$, thì đơn thức lớn nhất trong số này không thể triệt tiêu, mâu thuẫn.
+*Tính duy nhất.* Các điều kiện đúng cho các hiệu và cho các bội với hằng số, vì chúng chỉ ràng buộc việc những đơn thức nào xuất hiện. Vậy chỉ cần chứng minh rằng $\sum_i q_i f_i + r = 0$ kéo theo $q_1 = \dots = q_s = r = 0$. Đơn thức cao nhất của một $q_i f_i$ khác không là $\mathrm{LM}(q_i)\,\mathrm{LM}(f_i) \in \Delta_i$, và đơn thức cao nhất của một $r$ khác không nằm trong $\Delta_0$. Vậy các đơn thức cao nhất này đôi một khác nhau. Nếu có số hạng khác $0$, thì đơn thức lớn nhất trong số này không thể triệt tiêu, mâu thuẫn.
 
 *Tính tuyến tính.* Cho $f$ và $g$ có các thương $q_i, q_i'$ và các phần dư $r, r'$, và cho $a \in k$. Khi đó $q_i + a q_i'$ và $r + a r'$ thỏa mãn các điều kiện cho $f + ag$. Theo tính duy nhất, chúng là các thương và phần dư của đa thức này.
 :::
 
 ::: solution exr:grob-criterion
-1. Một biểu diễn chuẩn của $S(g_i, g_j)$ có mọi $\mathrm{LM}(a_l g_l) \le \mathrm{LM}(S(g_i, g_j)) < L_{ij}$. Nếu $S(g_i, g_j) = 0$, thì mọi $a_l$ bằng $0$. Vậy cặp này là tốt. Trong chứng minh (3) suy ra (1) của @thm:grob-criterion, biểu diễn chuẩn được dùng một lần, cho chặn của $v_j a_{jl} g_l$. Ở đây $e$ là chỉ số cuối cùng trong $J$, và $v_j L_{je} = x^\delta$ theo phần 2 của @lem:grob-cancellation. Nếu cặp $(j, e)$ là tốt, thì $\mathrm{LM}(v_j a_{jl} g_l) < v_j L_{je} = x^\delta$. Đó là tất cả những gì chứng minh cần.
+1. Một biểu diễn chuẩn của $S(g_i, g_j)$ có mọi $\mathrm{LM}(a_l g_l) \le \mathrm{LM}(S(g_i, g_j)) < L_{ij}$. Nếu $S(g_i, g_j) = 0$, thì mọi $a_l$ bằng $0$. Vậy cặp này là tốt. Trong chứng minh (3) kéo theo (1) của @thm:grob-criterion, biểu diễn chuẩn được dùng một lần, cho chặn của $v_j a_{jl} g_l$. Ở đây $e$ là chỉ số cuối cùng trong $J$, và $v_j L_{je} = x^\delta$ theo phần 2 của @lem:grob-cancellation. Nếu cặp $(j, e)$ là tốt, thì $\mathrm{LM}(v_j a_{jl} g_l) < v_j L_{je} = x^\delta$. Đó là tất cả những gì chứng minh cần.
 2. Vì $\mathrm{LM}(g_i)$ và $\mathrm{LM}(g_l)$ chia hết $L_{ij}$, nên $L_{il}$ cũng vậy, và tương tự $L_{lj}$ chia hết $L_{ij}$. Theo @eq:grob-s-polynomial, các hạng tử có $g_l$ triệt tiêu trong
 $$ \frac{L_{ij}}{L_{il}}\, S(g_i, g_l) + \frac{L_{ij}}{L_{lj}}\, S(g_l, g_j) = S(g_i, g_j) . $$
 Thay hai biểu thức của các cặp tốt vào. Khi đó mọi tích nhỏ hơn $(L_{ij}/L_{il}) L_{il} = L_{ij}$ hoặc $(L_{ij}/L_{lj}) L_{lj} = L_{ij}$. Vậy $(i, j)$ là tốt. Một cặp và cặp đảo của nó cùng tốt, vì $S(g_j, g_i) = -S(g_i, g_j)$.
@@ -146,7 +146,7 @@ Trình tự này là quan trọng. Một cặp chỉ có thể được bỏ qua
 
 ::: solution exr:grob-reduced
 1. Việc bỏ $g$ không làm thay đổi iđêan sinh bởi các đơn thức cao nhất, nên ta vẫn có một cơ sở Gröbner. Cuối cùng, không đơn thức cao nhất nào chia hết một đơn thức cao nhất khác. Bây giờ cho $r$ là phần dư của $g$ khi chia cho các phần tử còn lại. Bước đầu tiên chuyển $\mathrm{LT}(g)$ sang phần dư, vì không đơn thức cao nhất nào khác chia hết nó. Vậy $\mathrm{LT}(r) = \mathrm{LT}(g)$. Ngoài ra $r \in I$, nên tập mới vẫn là một cơ sở Gröbner, với cùng các đơn thức cao nhất. Không hạng tử nào của $r$ chia hết cho đơn thức cao nhất của một phần tử khác. Điều này vẫn đúng trong các bước sau, vì các đơn thức cao nhất không thay đổi. Sau một vòng, và sau khi chia cho các hệ số cao nhất, cơ sở là rút gọn. Theo @thm:grob-reduced, nó là cơ sở rút gọn duy nhất.
-2. Chúng bằng nhau. Trước hết, $xy - z = x(y - x^2) - (z - x^3)$ nằm trong iđêan thứ nhất, và $x^2 - y$ cũng vậy. Đảo lại, $x^3 - z = x(x^2 - y) + (xy - z)$ nằm trong iđêan thứ hai. Ta cũng có thể so sánh các cơ sở rút gọn, cả hai đều là @eq:grob-cubic-lex.
+2. Chúng bằng nhau. Trước hết, $xy - z = x(y - x^2) - (z - x^3)$ nằm trong iđêan thứ nhất, và $x^2 - y$ cũng vậy. Ngược lại, $x^3 - z = x(x^2 - y) + (xy - z)$ nằm trong iđêan thứ hai. Ta cũng có thể so sánh các cơ sở rút gọn, cả hai đều là @eq:grob-cubic-lex.
 3. Cho $G$ là cơ sở Gröbner rút gọn của $I$. Nó sinh ra $IK$ trên $K[x_1, \dots, x_n]$. Các S-đa thức và các phép chia là cùng những tính toán trong $P$ và trong $K[x_1, \dots, x_n]$, nên mọi phần dư bằng $0$. Theo @thm:grob-criterion, $G$ là một cơ sở Gröbner của $IK$, và @def:grob-reduced không nhắc đến trường. Vậy nó là cơ sở rút gọn. Cho $f \in IK \cap P$. Phần dư của nó khi chia cho $G$ là $0$, và phép chia diễn ra trong $P$. Vậy $f \in I$. Bao hàm còn lại đúng vì $I \subseteq IK$.
 :::
 
@@ -159,9 +159,9 @@ Vậy $h_3 \in I$, và cả ba đều là các biểu diễn chuẩn. Trong bi�
 :::
 
 ::: solution exr:grob-finite
-1. Theo @prop:grob-macaulay, số chiều của $P/I$ là số các đơn thức chuẩn. Đây cũng là số chiều của $P/\operatorname{in}(I)$. Theo A4, @prop:noeth-standard-basis, nó hữu hạn đúng khi với mỗi $i$, có một lũy thừa $x_i^N$ nằm trong $\operatorname{in}(I)$. Điều này có nghĩa là có một $\mathrm{LM}(g)$ với $g \in G$ chia hết $x_i^N$, nên $\mathrm{LM}(g)$ là một lũy thừa của $x_i$. Đảo lại, một lũy thừa của $x_i$ là đơn thức cao nhất thì nằm trong $\operatorname{in}(I)$.
+1. Theo @prop:grob-macaulay, số chiều của $P/I$ là số các đơn thức chuẩn. Đây cũng là số chiều của $P/\operatorname{in}(I)$. Theo A4, @prop:noeth-standard-basis, nó hữu hạn đúng khi với mỗi $i$, có một lũy thừa $x_i^N$ nằm trong $\operatorname{in}(I)$. Điều này có nghĩa là có một $\mathrm{LM}(g)$ với $g \in G$ chia hết $x_i^N$, nên $\mathrm{LM}(g)$ là một lũy thừa của $x_i$. Ngược lại, một lũy thừa của $x_i$ là đơn thức cao nhất thì nằm trong $\operatorname{in}(I)$.
 2. Cho $a^{(1)}, \dots, a^{(m)} \in \overline{k}^n$ là các không điểm khác nhau của $I$. Với $i \ne j$, chọn một tọa độ $c$ với $a^{(i)}_c \ne a^{(j)}_c$, và cho $p_i$ là tích theo các $j \ne i$ của các nhân tử $(x_c - a^{(j)}_c)/(a^{(i)}_c - a^{(j)}_c)$. Khi đó $p_i(a^{(i)}) = 1$ và $p_i(a^{(j)}) = 0$ với $j \ne i$. Giả sử $\sum_i c_i p_i$ với $c_i \in \overline{k}$ nằm trong iđêan mà $I$ sinh ra trên $\overline{k}$. Giá trị tại $a^{(i)}$ bằng $0$, nên $c_i = 0$. Vậy các lớp của các $p_i$ độc lập, và $m$ không vượt quá số chiều của vành thương trên $\overline{k}$. Theo phần 3 của @exr:grob-reduced, cơ sở Gröbner rút gọn không thay đổi, nên số chiều này là $\dim_k P/I$.
-3. Nếu $x = 0$, thì $y^2 = x^3 = 0$, cho $(0, 0)$. Nếu $x \ne 0$, thì $xy^2 = x$ cho $y^2 = 1$, và khi đó $x^3 = 1$. Vì $6 \ne 0$, có ba $x$ như vậy và hai $y$ như vậy. Điều này cho thêm sáu không điểm, nên có $7 < 8$ không điểm. Vậy chặn ở phần 2 không nhất thiết đạt được. Iđêan $(x_1^2)$ với $n = 1$ cũng cho thấy điều này, với một không điểm và số chiều $2$.
+3. Nếu $x = 0$, thì $y^2 = x^3 = 0$, và ta được $(0, 0)$. Nếu $x \ne 0$, thì $xy^2 = x$ cho $y^2 = 1$, và khi đó $x^3 = 1$. Vì $6 \ne 0$, có ba $x$ như vậy và hai $y$ như vậy. Điều này cho thêm sáu không điểm, nên có $7 < 8$ không điểm. Vậy chặn ở phần 2 không nhất thiết đạt được. Iđêan $(x_1^2)$ với $n = 1$ cũng cho thấy điều này, với một không điểm và số chiều $2$.
 :::
 
 ::: solution exr:grob-buchberger-thesis

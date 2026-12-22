@@ -26,7 +26,7 @@ S-đa thức của $f = x^3 - y^2$ và $g = xy^2 - x$, với $x^ay^b$ tại $(a,
 ::: lemma lem:grob-cancellation (Triệt tiêu)
 Cố định một thứ tự đơn thức, và cho $x^\delta$ là một đơn thức.
 
-1. Cho $p_1, \dots, p_e \in P$ khác không với $\mathrm{LM}(p_j) = x^\delta$ với mọi $j$, và cho $c_1, \dots, c_e \in k$. Giả sử $\sum_j c_j p_j$ bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$. Khi đó $\sum_j c_j p_j$ là một tổ hợp tuyến tính trên $k$ của $S(p_1, p_e), \dots, S(p_{e - 1}, p_e)$. Mỗi S-đa thức này bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$.
+1. Cho $p_1, \dots, p_e \in P$ khác không sao cho $\mathrm{LM}(p_j) = x^\delta$ với mọi $j$, và cho $c_1, \dots, c_e \in k$. Giả sử $\sum_j c_j p_j$ bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$. Khi đó $\sum_j c_j p_j$ là một tổ hợp tuyến tính trên $k$ của $S(p_1, p_e), \dots, S(p_{e - 1}, p_e)$. Mỗi S-đa thức này bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$.
 2. Cho $f, g \in P$ khác không, và cho $u, v$ là các đơn thức với $u\,\mathrm{LM}(f) = v\,\mathrm{LM}(g) = x^\delta$. Khi đó bội chung nhỏ nhất $L$ của $\mathrm{LM}(f)$ và $\mathrm{LM}(g)$ chia hết $x^\delta$, và $S(uf, vg) = (x^\delta/L)\, S(f, g)$.
 :::
 
@@ -49,28 +49,28 @@ Cố định một thứ tự đơn thức. Cho $g_1, \dots, g_s \in P$ khác kh
 :::
 
 ::: proof
-*(1) suy ra (2).* Vì $S(g_i, g_j) \in I$, đây là @cor:grob-membership.
+*(1) kéo theo (2).* Vì $S(g_i, g_j) \in I$, đây là @cor:grob-membership.
 
-*(2) suy ra (3).* Một phép chia có phần dư $0$ cho một biểu diễn chuẩn, theo tính chất 2 của @thm:grob-division.
+*(2) kéo theo (3).* Một phép chia có phần dư $0$ cho một biểu diễn chuẩn, theo tính chất 2 của @thm:grob-division.
 
-*(3) suy ra (1).* Cho $f \in I$ khác không. Ta chứng minh rằng có một $\mathrm{LM}(g_i)$ chia hết $\mathrm{LM}(f)$. Viết
+*(3) kéo theo (1).* Cho $f \in I$ khác không. Ta chứng minh rằng có một $\mathrm{LM}(g_i)$ chia hết $\mathrm{LM}(f)$. Viết
 $$ f = h_1 g_1 + \dots + h_s g_s , $$ {#eq:grob-representation}
-và cho $x^\delta$ là đơn thức lớn nhất trong các đơn thức $\mathrm{LM}(h_i g_i)$ với $h_i \ne 0$. Có nhiều phương trình như vậy. Theo @prop:grob-well-ordered, ta có thể chọn một phương trình mà $x^\delta$ là nhỏ nhất. Khi đó $\mathrm{LM}(f) \le x^\delta$. Nếu chúng bằng nhau, thì $\mathrm{LM}(f) = \mathrm{LM}(h_i)\,\mathrm{LM}(g_i)$ với một $i$ nào đó, và ta đã chứng minh xong.
+và cho $x^\delta$ là đơn thức lớn nhất trong các đơn thức $\mathrm{LM}(h_i g_i)$ với $h_i \ne 0$. Có nhiều đẳng thức như vậy. Theo @prop:grob-well-ordered, ta có thể chọn một đẳng thức mà $x^\delta$ là nhỏ nhất. Khi đó $\mathrm{LM}(f) \le x^\delta$. Nếu chúng bằng nhau, thì $\mathrm{LM}(f) = \mathrm{LM}(h_i)\,\mathrm{LM}(g_i)$ với một $i$ nào đó, và ta đã chứng minh xong.
 
-Giả sử $\mathrm{LM}(f) < x^\delta$. Ta tìm một phương trình có đơn thức lớn nhất nhỏ hơn, và đó là một mâu thuẫn. Cho $J$ là tập các $i$ với $\mathrm{LM}(h_i g_i) = x^\delta$. Với $i \in J$, viết $\mathrm{LT}(h_i) = c_i u_i$ với $c_i \in k$ và một đơn thức $u_i$, và đặt $p_i = u_i g_i$. Khi đó $\mathrm{LM}(p_i) = x^\delta$, và
+Giả sử $\mathrm{LM}(f) < x^\delta$. Ta tìm một đẳng thức mà đơn thức lớn nhất của nó nhỏ hơn, và đó là một mâu thuẫn. Cho $J$ là tập các $i$ với $\mathrm{LM}(h_i g_i) = x^\delta$. Với $i \in J$, viết $\mathrm{LT}(h_i) = c_i u_i$ với $c_i \in k$ và một đơn thức $u_i$, và đặt $p_i = u_i g_i$. Khi đó $\mathrm{LM}(p_i) = x^\delta$, và
 $$ f = \sum_{i \in J} c_i p_i + \sum_{i \in J} \bigl(h_i - \mathrm{LT}(h_i)\bigr) g_i + \sum_{i \notin J} h_i g_i . $$ {#eq:grob-split}
 Mọi tích trong hai tổng cuối bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$. Điều tương tự đúng với $f$, và do đó đúng với $\sum_{i \in J} c_i p_i$. Cho $e$ là chỉ số lớn nhất trong $J$. Theo phần 1 của @lem:grob-cancellation, có các $b_j \in k$ với
 $$ \sum_{i \in J} c_i p_i = \sum_{j \in J,\ j \ne e} b_j\, S(p_j, p_e) . $$
 Theo phần 2, $S(p_j, p_e) = v_j\, S(g_j, g_e)$ với một đơn thức $v_j$. Theo (3), $S(g_j, g_e) = \sum_l a_{jl}\, g_l$ là một biểu diễn chuẩn. Vậy với $a_{jl} \ne 0$
 $$ \mathrm{LM}(v_j a_{jl} g_l) \le v_j\,\mathrm{LM}\bigl(S(g_j, g_e)\bigr) = \mathrm{LM}\bigl(S(p_j, p_e)\bigr) < x^\delta . $$
-Thay tổng thứ nhất trong @eq:grob-split bằng $\sum_j \sum_l b_j v_j a_{jl}\, g_l$, và gom các bội của mỗi $g_l$ lại. Kết quả là một phương trình có dạng @eq:grob-representation, trong đó mọi tích bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$. Điều này mâu thuẫn với cách chọn $x^\delta$.
+Thay tổng thứ nhất trong @eq:grob-split bằng $\sum_j \sum_l b_j v_j a_{jl}\, g_l$, và gom các bội của mỗi $g_l$ lại. Kết quả là một đẳng thức có dạng @eq:grob-representation, trong đó mọi tích bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$. Điều này mâu thuẫn với cách chọn $x^\delta$.
 :::
 
 Ta gọi định lý này là **tiêu chuẩn Buchberger**. Nó biến một phép kiểm tra vô hạn thành một phép kiểm tra hữu hạn. Điều kiện 3 dễ dùng hơn trong các chứng minh, vì một biểu diễn chuẩn vẫn là biểu diễn chuẩn khi danh sách dài thêm.
 
 Trong ứng dụng đầu tiên, ta chứng minh khẳng định về cầu thang. Cho $g_1 = x^3 - y^2$, $g_2 = xy^2 - x$ và $g_3 = y^4 - y^2$, theo grlex. Khi đó
 $$ S(g_1, g_2) = x^3 - y^4 = g_1 - g_3 , \qquad S(g_1, g_3) = x^3y^2 - y^6 = y^2 g_1 - y^2 g_3 , \qquad S(g_2, g_3) = 0 . $$
-Trong hai phương trình đầu, không tích nào có đơn thức cao nhất lớn hơn đơn thức cao nhất của vế trái. Vậy chúng là các biểu diễn chuẩn, và $\{g_1, g_2, g_3\}$ là một cơ sở Gröbner.
+Trong hai đẳng thức đầu, không tích nào có đơn thức cao nhất lớn hơn đơn thức cao nhất của vế trái. Vậy chúng là các biểu diễn chuẩn, và $\{g_1, g_2, g_3\}$ là một cơ sở Gröbner.
 
 ## Thuật toán
 
@@ -85,7 +85,7 @@ Cố định một thứ tự đơn thức, và cho $f_1, \dots, f_s \in P$. Cho
 :::
 
 ::: proof
-*Thủ tục dừng.* Cho $r \ne 0$ được thêm vào $G$. Không $\mathrm{LM}(g)$ nào với $g \in G$ chia hết $\mathrm{LM}(r)$, nên $\mathrm{LM}(r)$ không nằm trong iđêan sinh bởi các $\mathrm{LM}(g)$ này. Vậy iđêan đơn thức này lớn lên thực sự với mỗi phần tử mới. Vành $P$ là vành Noether (A4, @cor:noeth-polynomials), nên các iđêan trong $P$ thỏa mãn điều kiện dây chuyền tăng. Do đó chỉ có hữu hạn phần tử được thêm vào, và chỉ có hữu hạn cặp.
+*Thủ tục dừng.* Giả sử $r \ne 0$ được thêm vào $G$. Không $\mathrm{LM}(g)$ nào với $g \in G$ chia hết $\mathrm{LM}(r)$, nên $\mathrm{LM}(r)$ không nằm trong iđêan sinh bởi các $\mathrm{LM}(g)$ này. Vậy iđêan đơn thức này lớn lên thực sự với mỗi phần tử mới. Vành $P$ là vành Noether (A4, @cor:noeth-polynomials), nên các iđêan trong $P$ thỏa mãn điều kiện dây chuyền tăng. Do đó chỉ có hữu hạn phần tử được thêm vào, và chỉ có hữu hạn cặp.
 
 *Thủ tục đúng.* Mọi S-đa thức và mọi phần dư nằm trong $I = (f_1, \dots, f_s)$, nên $G$ luôn sinh ra $I$. Cho $g, g'$ là một cặp trong danh sách cuối cùng. Khi cặp này được xử lý, phép chia cho $S(g, g') = \sum_i q_i g_i + r$ với các phần tử $g_i$ của danh sách tại thời điểm đó. Nếu $r = 0$, đây là một biểu diễn chuẩn. Nếu $r \ne 0$, thì $r$ nằm trong danh sách cuối cùng và $\mathrm{LM}(r) \le \mathrm{LM}(S(g, g'))$, nên đây cũng là một biểu diễn chuẩn. Theo @thm:grob-criterion, $G$ là một cơ sở Gröbner của $I$.
 :::
@@ -105,7 +105,7 @@ Cố định một thứ tự đơn thức. Mọi iđêan $I$ của $P$ có đú
 :::
 
 ::: proof
-Cho $M$ là tập các đơn thức trong $\operatorname{in}(I)$ mà không đơn thức nào khác của $\operatorname{in}(I)$ chia hết. Mọi đơn thức của $\operatorname{in}(I)$ có một ước trong $M$, đó là một ước trong $\operatorname{in}(I)$ có bậc nhỏ nhất. Vậy $M$ sinh ra $\operatorname{in}(I)$. Đảo lại, một tập các đơn thức sinh ra $\operatorname{in}(I)$ thì chứa $M$, theo A4, @lem:noeth-monomial-membership. Vậy $M$ hữu hạn, theo bổ đề Dickson. Viết $M = \{m_1, \dots, m_s\}$.
+Cho $M$ là tập các đơn thức trong $\operatorname{in}(I)$ mà không đơn thức nào khác của $\operatorname{in}(I)$ chia hết. Mọi đơn thức của $\operatorname{in}(I)$ có một ước trong $M$, đó là một ước trong $\operatorname{in}(I)$ có bậc nhỏ nhất. Vậy $M$ sinh ra $\operatorname{in}(I)$. Ngược lại, một tập các đơn thức sinh ra $\operatorname{in}(I)$ thì chứa $M$, theo A4, @lem:noeth-monomial-membership. Vậy $M$ hữu hạn, theo bổ đề Dickson. Viết $M = \{m_1, \dots, m_s\}$.
 
 *Sự tồn tại.* Cho $r_i$ là phần dư của $m_i$ modulo $I$, và cho $g_i = m_i - r_i \in I$. Không hạng tử nào của $r_i$ nằm trong $\operatorname{in}(I)$, nhưng $m_i$ thì có. Vậy $m_i$ xuất hiện trong $g_i$ với hệ số $1$, và $g_i \ne 0$. Đơn thức cao nhất của $g_i$ nằm trong $\operatorname{in}(I)$, và $m_i$ là đơn thức duy nhất của $g_i$ nằm trong đó. Vậy $\mathrm{LT}(g_i) = m_i$, và $\{g_1, \dots, g_s\}$ là một cơ sở Gröbner. Nó rút gọn, vì không $m_j$ nào chia hết một hạng tử của $r_i$, và không $m_j$ nào với $j \ne i$ chia hết $m_i$.
 
@@ -115,7 +115,7 @@ Cho $M$ là tập các đơn thức trong $\operatorname{in}(I)$ mà không đơ
 Vậy hai iđêan bằng nhau đúng khi các cơ sở Gröbner rút gọn của chúng theo cùng một thứ tự bằng nhau. Nói riêng, $I = P$ đúng khi cơ sở rút gọn là $\{1\}$.
 
 ::: algorithm alg:grob-buchberger (Cơ sở Gröbner rút gọn)
-Đầu vào: một danh sách `fs` các đa thức với hệ số hữu tỉ, các hạng tử của mỗi đa thức theo thứ tự bất kỳ. Đầu ra của `Buchberger`: cơ sở Gröbner của @thm:grob-algorithm. Đầu ra của `Reduced`: cơ sở rút gọn, theo chứng minh sự tồn tại của @thm:grob-reduced, với đơn thức cao nhất lớn nhất đứng trước. Hàm `minimal` kiểm tra xem $\mathrm{LM}(g_i)$ có phải là một trong các $m_j$ hay không, và chọn một phần tử cho mỗi $m_j$.
+Đầu vào: một danh sách `fs` các đa thức với hệ số hữu tỉ, các hạng tử của mỗi đa thức theo thứ tự bất kỳ. Đầu ra của `Buchberger`: cơ sở Gröbner của @thm:grob-algorithm. Đầu ra của `Reduced`: cơ sở rút gọn, theo chứng minh sự tồn tại của @thm:grob-reduced, với phần tử có đơn thức cao nhất lớn nhất đứng trước. Hàm `minimal` kiểm tra xem $\mathrm{LM}(g_i)$ có phải là một trong các $m_j$ hay không, và chọn một phần tử cho mỗi $m_j$.
 
 ```go file=examples/A7/groebner/groebner.go region=buchberger
 // sorted returns a copy of f with its terms sorted by o.
@@ -177,6 +177,6 @@ $$ x^2 - y, \qquad xy - z, \qquad xz - y^2, \qquad y^3 - z^2 . $$ {#eq:grob-cubi
 
 ::: check chk:grob-buchberger
 1. Tính $S(f, g)$ với $f = 2x^2y - z$ và $g = 3xy^2 + 1$ theo lex.
-2. Kiểm tra bằng tay các hàng $(2, 4)$ và $(3, 4)$ của @fig:grob-buchberger.
+2. Kiểm tra các hàng $(2, 4)$ và $(3, 4)$ của @fig:grob-buchberger bằng tay.
 3. Tìm cơ sở Gröbner rút gọn của $(2x + 4y,\ x + y)$ theo lex. Thuật toán làm gì với các đa thức bậc $1$?
 :::

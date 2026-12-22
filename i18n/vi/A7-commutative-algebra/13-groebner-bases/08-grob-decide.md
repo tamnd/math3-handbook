@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với thuật toán Buchberger, nhiều câu hỏi về các iđêan của $P$ trở thành các tính toán hữu hạn. Tính thuộc iđêan là @cor:grob-membership, và sự bằng nhau của các iđêan là @thm:grob-reduced. Mục này thêm vào các không điểm, căn và giao, rồi hỏi một tính toán tốn bao nhiêu. Nếu hệ số của các đa thức đã cho nằm trong một trường con của $k$, chẳng hạn $\mathbb{Q}$ trong $\mathbb{C}$, thì mọi tính toán đều ở lại trong trường con ấy.
+Với thuật toán Buchberger, nhiều câu hỏi về các iđêan của $P$ trở thành các tính toán hữu hạn. Với tính thuộc iđêan, đó là @cor:grob-membership, và với sự bằng nhau của các iđêan, đó là @thm:grob-reduced. Mục này xét thêm không điểm, căn và giao, rồi hỏi một tính toán tốn bao nhiêu. Nếu hệ số của các đa thức đã cho nằm trong một trường con của $k$, chẳng hạn $\mathbb{Q}$ trong $\mathbb{C}$, thì mọi tính toán đều ở lại trong trường con ấy.
 
 ## Không điểm và căn
 
@@ -24,9 +24,9 @@ Mệnh đề này đúng trên mọi trường. Nó quyết định $f$ có tri�
 
 *Chứng chỉ.* Nếu cơ sở là $\{1\}$, thì có các $g_i$ với $1 = \sum_i g_i f_i$. Để tìm chúng, hãy ghi lại, với mỗi phần tử mới, cách nó được tạo ra từ các phần tử sinh. Lấy $f_1 = x^2$ và $f_2 = 1 - xy$ theo lex. Hai bước đầu là
 $$ S(f_1, f_2) = y f_1 + x f_2 = x , \qquad S(x, f_2) = y \cdot x + f_2 = 1 . $$
-Thế phương trình thứ nhất vào phương trình thứ hai:
+Thế đẳng thức thứ nhất vào đẳng thức thứ hai:
 $$ 1 = y^2 f_1 + (1 + xy) f_2 . $$
-Đây là chứng chỉ của @ex:nlst-degree với $d = 2$. Ta không cần chặn nào cho bậc, nên phương pháp này thay thế việc tìm kiếm của @alg:nlst-certificate. Hãy đọc $y$ như biến mới $t$. Khi đó cùng tính toán ấy cho thấy $x \in \operatorname{rad}((x^2))$.
+Đây là chứng chỉ của @ex:nlst-degree với $d = 2$. Ta không cần chặn nào cho bậc, nên phương pháp này thay thế việc tìm kiếm của @alg:nlst-certificate. Hãy xem $y$ là biến mới $t$. Khi đó cùng tính toán ấy cho thấy $x \in \operatorname{rad}((x^2))$.
 
 ## Giao và thương
 
@@ -37,7 +37,7 @@ Cho $I = (f_1, \dots, f_s)$ và $J = (h_1, \dots, h_m)$ là các iđêan của $
 ::: proof
 Cho $f \in I \cap J$. Khi đó $tf$ và $(1 - t)f$ nằm trong $U$, và tổng $f$ của chúng cũng vậy.
 
-Đảo lại, cho $f \in U \cap P$, nên $f = \sum_i a_i t f_i + \sum_j b_j (1 - t) h_j$ với $a_i, b_j \in P[t]$. Vì $f$ không chứa $t$, ta có thể thế giá trị bất kỳ cho $t$. Với $t = 1$ ta được $f = \sum_i a_i(1) f_i \in I$, và với $t = 0$ ta được $f = \sum_j b_j(0) h_j \in J$.
+Ngược lại, cho $f \in U \cap P$. Khi đó $f = \sum_i a_i t f_i + \sum_j b_j (1 - t) h_j$ với $a_i, b_j \in P[t]$. Vì $f$ không chứa $t$, ta có thể thế giá trị bất kỳ cho $t$. Với $t = 1$ ta được $f = \sum_i a_i(1) f_i \in I$, và với $t = 0$ ta được $f = \sum_j b_j(0) h_j \in J$.
 :::
 
 Vậy một cơ sở Gröbner của $U$ theo lex với $t$ là biến lớn nhất cho một cơ sở Gröbner của $I \cap J$, theo @thm:grob-elimination. Với $I = (x)$ và $J = (x^2, y)$ trong $k[x, y]$, cơ sở rút gọn của $U = (tx, (1 - t)x^2, (1 - t)y)$ theo lex với $t > x > y$ là
@@ -48,7 +48,7 @@ Vậy $(x) \cap (x^2, y) = (x^2, xy)$, một phân tích nguyên sơ của Chư�
 
 Khẳng định của @thm:grob-algorithm không cho chặn nào cho số bước, và cơ sở có thể lớn hơn nhiều so với dữ liệu vào. Theo lex, @exr:grob-mayr-meyer có các phần tử sinh bậc $d$ mà cơ sở của chúng có một phần tử bậc $d^{n - 1}$. Chặn tổng quát của Hermann cho tính thuộc iđêan là hàm mũ kép theo $n$. Ta đã thấy nó cho các chứng chỉ trong @eq:nlst-hermann.
 
-Một phương pháp tốt hơn có thể tránh được điều này không? Mayr và Meyer được ghi nhận là những người đưa ra câu trả lời không [@mayrmeyer1982]. Với các số nguyên $n, d \ge 2$, họ đưa ra một iđêan có các phần tử sinh bậc không quá $cd$ với không quá $cn$ biến, trong đó $c$ là một hằng số. Một phần tử nào đó của iđêan chỉ là tổ hợp của các phần tử sinh với những hệ số có bậc là hàm mũ kép theo $n$. Ta phát biểu điều này như [@swanson2003] thuật lại, và không chứng minh nó. Vậy tính thuộc iđêan quyết định được, nhưng không có thuật toán nhanh nào viết ra được các hệ số trong mọi trường hợp. Nhiều iđêan dùng trong thực tế còn xa trường hợp xấu nhất này. Chọn thứ tự tốt sẽ có ích, và grevlex thường cho các cơ sở nhỏ.
+Một phương pháp tốt hơn có thể tránh được điều này không? Mayr và Meyer được ghi nhận là những người đưa ra câu trả lời phủ định [@mayrmeyer1982]. Với các số nguyên $n, d \ge 2$, họ đưa ra một iđêan có các phần tử sinh bậc không quá $cd$ với không quá $cn$ biến, trong đó $c$ là một hằng số. Có một phần tử của iđêan mà mọi cách viết nó thành tổ hợp của các phần tử sinh đều cần hệ số có bậc là hàm mũ kép theo $n$. Ta phát biểu điều này như [@swanson2003] thuật lại, và không chứng minh nó. Vậy tính thuộc iđêan quyết định được, nhưng không có thuật toán nhanh nào viết ra được các hệ số trong mọi trường hợp. Nhiều iđêan dùng trong thực tế còn xa trường hợp xấu nhất này. Chọn thứ tự tốt sẽ có ích, và grevlex thường cho các cơ sở nhỏ.
 
 @fig:grob-map cho thấy các phần của chương phụ thuộc lẫn nhau ra sao.
 

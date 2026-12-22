@@ -11,9 +11,9 @@ reviewed_by: ""
 - Một cơ sở Gröbner của $I$ là một tập hữu hạn các phần tử khác không của $I$ mà các đơn thức cao nhất của chúng sinh ra $\operatorname{in}(I)$. Mọi iđêan có một cơ sở như vậy, và cơ sở này sinh ra $I$ (@prop:grob-exists).
 - Modulo một cơ sở Gröbner, phần dư là duy nhất (@prop:grob-unique-remainder), và $f \in I$ đúng khi phần dư ấy bằng $0$ (@cor:grob-membership).
 - Các phần tử sinh khác không tạo thành một cơ sở Gröbner đúng khi mọi S-đa thức của chúng có phần dư $0$ (@thm:grob-criterion). Thuật toán Buchberger thêm vào các phần dư khác $0$, và nó dừng (@thm:grob-algorithm).
-- Mỗi iđêan có đúng một cơ sở Gröbner rút gọn với mỗi thứ tự (@thm:grob-reduced). Điều này quyết định hai iđêan có bằng nhau hay không.
+- Mỗi iđêan có đúng một cơ sở Gröbner rút gọn với mỗi thứ tự (@thm:grob-reduced). Nhờ đó, ta quyết định được hai iđêan có bằng nhau hay không.
 - Với một cơ sở Gröbner theo lex, các phần tử không có $x_1, \dots, x_l$ tạo thành một cơ sở Gröbner của iđêan khử $I_l$ (@thm:grob-elimination). Với các điểm $(t^2, t^3)$, điều này cho $y^3 - z^2$.
-- Các đơn thức chuẩn cho một cơ sở của $P/I$. Nếu $I$ thuần nhất, thì $I$ và $\operatorname{in}(I)$ có cùng hàm Hilbert, với mọi thứ tự (@prop:grob-macaulay). Đường bậc ba xoắn có $3d + 1$.
+- Các đơn thức chuẩn cho một cơ sở của $P/I$. Nếu $I$ thuần nhất, thì $I$ và $\operatorname{in}(I)$ có cùng hàm Hilbert, với mọi thứ tự (@prop:grob-macaulay). Với đường bậc ba xoắn, hàm này là $3d + 1$.
 - Đa thức $f$ nằm trong $\operatorname{rad}(I)$ đúng khi $I$ và $1 - tf$ có cơ sở rút gọn $\{1\}$ (@prop:grob-radical-membership). Khử $t$ khỏi $tI$ và $(1 - t)J$ cho $I \cap J$ (@prop:grob-intersection).
 
 ## Ký hiệu

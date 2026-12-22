@@ -27,7 +27,7 @@ Cố định một thứ tự đơn thức, và cho $I$ là một iđêan của 
 *Phần 2.* Cho $f \in I$, và chia $f$ cho các phần tử của cơ sở Gröbner $G$, với phần dư $r$. Khi đó $r = f - \sum_i q_i g_i$ nằm trong $I$. Nếu $r \ne 0$, thì $\mathrm{LM}(r) \in \operatorname{in}(I)$ chia hết cho một $\mathrm{LM}(g_i)$ nào đó, trái với tính chất 1 của @thm:grob-division. Vậy $r = 0$, và $f$ nằm trong iđêan sinh bởi $G$.
 :::
 
-A4 dùng lập luận này theo lex để chứng minh định lý cơ sở Hilbert (@prop:noeth-leading-terms). Nó không cho phương pháp nào để tìm $G$, vì $\operatorname{in}(I)$ liên quan đến mọi phần tử của $I$.
+A4 dùng lập luận này với thứ tự lex để chứng minh định lý cơ sở Hilbert (@prop:noeth-leading-terms). Nó không cho phương pháp nào để tìm $G$, vì $\operatorname{in}(I)$ liên quan đến mọi phần tử của $I$.
 
 ::: proposition prop:grob-unique-remainder (Phần dư là duy nhất)
 Cố định một thứ tự đơn thức. Cho $G$ là một cơ sở Gröbner của một iđêan $I$, và cho $f \in P$.
@@ -39,7 +39,7 @@ Cố định một thứ tự đơn thức. Cho $G$ là một cơ sở Gröbner 
 ::: proof
 Chia $f$ cho $G$, với phần dư $r$. Khi đó $f - r \in I$ theo @eq:grob-division. Không hạng tử nào của $r$ chia hết cho một $\mathrm{LM}(g)$ với $g \in G$. Các đơn thức này sinh ra $\operatorname{in}(I)$, nên không hạng tử nào của $r$ nằm trong $\operatorname{in}(I)$. Điều này chứng minh sự tồn tại.
 
-Cho $r'$ có cùng hai tính chất ấy. Khi đó $r - r' = (f - r') - (f - r)$ nằm trong $I$. Nếu nó khác $0$, đơn thức cao nhất của nó nằm trong $\operatorname{in}(I)$. Nhưng đơn thức này xuất hiện trong $r$ hoặc trong $r'$, mâu thuẫn. Vậy $r = r'$. Điều này chứng minh phần 1. Phần dư có hai tính chất ấy với mọi thứ tự của $G$, và điều đó chứng minh phần 2.
+Giả sử $r'$ cũng có hai tính chất ấy. Khi đó $r - r' = (f - r') - (f - r)$ nằm trong $I$. Nếu nó khác $0$, đơn thức cao nhất của nó nằm trong $\operatorname{in}(I)$. Nhưng đơn thức này xuất hiện trong $r$ hoặc trong $r'$, mâu thuẫn. Vậy $r = r'$. Điều này chứng minh phần 1. Phần dư có hai tính chất ấy với mọi thứ tự của $G$, và điều đó chứng minh phần 2.
 :::
 
 Phần 1 không nhắc đến $G$. Vậy $r$ chỉ phụ thuộc vào $f$, $I$ và thứ tự đơn thức, và ta gọi nó là *phần dư của $f$ modulo $I$*.
@@ -54,7 +54,7 @@ Cho $r, r'$ là hai phần dư. Nếu $r = r'$, thì $f - f' = (f - r) - (f' - r
 
 ## Một cầu thang
 
-Cho $I = (x^3 - y^2,\ xy^2 - x)$ trong $k[x, y]$ với grlex. Phương trình
+Cho $I = (x^3 - y^2,\ xy^2 - x)$ trong $k[x, y]$ với grlex. Đẳng thức
 $$ x^2(xy^2 - x) - (y^2 - 1)(x^3 - y^2) = y^4 - y^2 $$ {#eq:grob-staircase}
 cho một phần tử có đơn thức cao nhất $y^4$ không phải là bội của $x^3$ hay $xy^2$. @sec:grob-buchberger sẽ cho thấy rằng $x^3 - y^2$, $xy^2 - x$, $y^4 - y^2$ tạo thành một cơ sở Gröbner. Vậy $\operatorname{in}(I) = (x^3, xy^2, y^4)$. @fig:grob-staircase vẽ các đơn thức của $\operatorname{in}(I)$ thành một miền có biên là một cầu thang. Một phần dư modulo $I$ là một tổ hợp của tám đơn thức nằm dưới cầu thang, đó là $1, y, y^2, y^3, x, xy, x^2, x^2y$.
 

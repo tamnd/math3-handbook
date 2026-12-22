@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong các bài tập này, $k$ là một trường và $P = k[x_1, \dots, x_n]$, với $x_1 > \dots > x_n$ và $x > y > z$ trong mọi thứ tự, trừ khi có cho một thứ tự khác của các biến.
+Trong các bài tập này, $k$ là một trường và $P = k[x_1, \dots, x_n]$, với $x_1 > \dots > x_n$ và $x > y > z$ trong mọi thứ tự, trừ khi đề bài cho một thứ tự khác của các biến.
 
 ::: exercise exr:grob-order-quadrics {level=1}
-Viết sáu đơn thức bậc $2$ theo $x, y, z$ từ lớn nhất đến nhỏ nhất theo lex, grlex và grevlex. Hai danh sách nào trong ba danh sách bằng nhau, và những đơn thức nào đổi chỗ trong danh sách thứ ba?
+Viết sáu đơn thức bậc $2$ theo $x, y, z$ từ lớn nhất đến nhỏ nhất theo lex, grlex và grevlex. Hai danh sách nào trong ba danh sách trùng nhau, và những đơn thức nào đổi chỗ trong danh sách thứ ba?
 :::
 
 ::: exercise exr:grob-two-remainders {level=1}
@@ -55,7 +55,7 @@ Trong @thm:grob-division, các thương không duy nhất. Cho $f_1, \dots, f_s$
 ::: exercise exr:grob-criterion {level=3}
 Cho $g_1, \dots, g_s \in P$ khác không, và cho $L_{ij}$ là bội chung nhỏ nhất của $\mathrm{LM}(g_i)$ và $\mathrm{LM}(g_j)$. Gọi cặp $(i, j)$ là *tốt* nếu $S(g_i, g_j) = \sum_l a_l g_l$ với $\mathrm{LM}(a_l g_l) < L_{ij}$ mỗi khi $a_l \ne 0$.
 
-1. Chứng minh rằng một cặp là tốt nếu $S(g_i, g_j)$ có một biểu diễn chuẩn. Chứng minh rằng $\{g_1, \dots, g_s\}$ là một cơ sở Gröbner của $(g_1, \dots, g_s)$ nếu mọi cặp là tốt.
+1. Chứng minh rằng một cặp là tốt nếu $S(g_i, g_j)$ có một biểu diễn chuẩn. Chứng minh rằng $\{g_1, \dots, g_s\}$ là một cơ sở Gröbner của $(g_1, \dots, g_s)$ nếu mọi cặp đều tốt.
 2. Giả sử $\mathrm{LM}(g_l)$ chia hết $L_{ij}$, và các cặp $(i, l)$ và $(l, j)$ là tốt. Chứng minh rằng $(i, j)$ là tốt. Với năm đa thức $g_1, \dots, g_5$ của @fig:grob-buchberger, hãy tìm năm cặp không cần kiểm tra.
 :::
 
@@ -85,7 +85,7 @@ Cho $G$ là một cơ sở Gröbner của một iđêan $I \ne P$.
 Hãy đọc Mục 5 và 6 của luận án Buchberger. Các mục này đi từ mọi tích của các đơn thức đến các cặp phần tử sinh như thế nào, và những cặp nào có thể bỏ qua?
 
 1. Chứng minh quy tắc của ông: nếu $\mathrm{LM}(f)$ và $\mathrm{LM}(g)$ không có biến chung, thì $S(f, g)$ có một biểu diễn chuẩn theo $f$ và $g$.
-2. Ví dụ đầu tiên của luận án là iđêan $(x^2 - 2y + x,\ xz - z,\ z^2 - 2z + y)$, của $\mathbb{Q}[x, y, z]$, với tên khác cho các biến. Hãy chạy thuật toán theo grlex, và liệt kê các cặp mà quy tắc bỏ qua. Tìm cơ sở Gröbner rút gọn và một cơ sở của $\mathbb{Q}[x, y, z]/I$.
+2. Ví dụ đầu tiên của luận án là iđêan $(x^2 - 2y + x,\ xz - z,\ z^2 - 2z + y)$ của $\mathbb{Q}[x, y, z]$, với tên khác cho các biến. Hãy chạy thuật toán theo grlex, và liệt kê các cặp mà quy tắc bỏ qua. Tìm cơ sở Gröbner rút gọn và một cơ sở của $\mathbb{Q}[x, y, z]/I$.
 :::
 
 ::: exercise exr:grob-mayr-meyer {level=4 source=mayrmeyer1982}

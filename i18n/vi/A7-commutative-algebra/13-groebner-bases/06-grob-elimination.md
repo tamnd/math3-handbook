@@ -17,9 +17,9 @@ Cho $G$ là một cơ sở Gröbner của $I$ theo lex với $x_1 > x_2 > \dots 
 :::
 
 ::: proof
-Gọi $x_{l + 1}, \dots, x_n$ là các biến sau. Theo lex, một đơn thức chứa một trong các biến $x_1, \dots, x_l$ lớn hơn mọi đơn thức của các biến sau. Vậy nếu $\mathrm{LM}(g)$ chỉ có các biến sau, thì mọi hạng tử của $g$ chỉ có các biến sau, và $g \in k[x_{l + 1}, \dots, x_n]$.
+Gọi $x_{l + 1}, \dots, x_n$ là các biến cuối. Theo lex, một đơn thức chứa một trong các biến $x_1, \dots, x_l$ lớn hơn mọi đơn thức theo các biến cuối. Vậy nếu $\mathrm{LM}(g)$ chỉ có các biến cuối, thì mọi hạng tử của $g$ chỉ có các biến cuối, và $g \in k[x_{l + 1}, \dots, x_n]$.
 
-Tập $G_l$ hữu hạn và gồm các phần tử khác không của $I_l$. Cho $f \in I_l$ khác không. Vì $f \in I$, có một $\mathrm{LM}(g)$ với $g \in G$ chia hết $\mathrm{LM}(f)$. Vậy $\mathrm{LM}(g)$ chỉ có các biến sau, và $g \in G_l$. Điều này cho thấy $G_l$ là một cơ sở Gröbner của $I_l$. Các điều kiện của @def:grob-reduced đúng với $G$, nên chúng đúng với tập con $G_l$.
+Tập $G_l$ hữu hạn và gồm các phần tử khác không của $I_l$. Cho $f \in I_l$ khác không. Vì $f \in I$, có một $\mathrm{LM}(g)$ với $g \in G$ chia hết $\mathrm{LM}(f)$. Vậy $\mathrm{LM}(g)$ chỉ có các biến cuối, và $g \in G_l$. Điều này cho thấy $G_l$ là một cơ sở Gröbner của $I_l$. Các điều kiện của @def:grob-reduced đúng với $G$, nên chúng đúng với tập con $G_l$.
 :::
 
 Chứng minh chỉ dùng một tính chất của lex, và @exr:grob-elimination dùng tính chất ấy để nghiên cứu các thứ tự khác. Nói chung, một thứ tự phân bậc không có tính chất này.
@@ -46,11 +46,11 @@ func Eliminate(l int, fs []Poly) []Poly {
 
 Cho $p, q \in k[t]$. Một đường cong trong mặt phẳng được cho bởi $y = p(t)$, $z = q(t)$. Những đa thức $F \in k[y, z]$ nào thỏa mãn $F(p, q) = 0$? Chúng tạo thành hạt nhân của đồng cấu vành $k[y, z] \to k[t]$ với $y \mapsto p$ và $z \mapsto q$. Ta khẳng định rằng hạt nhân này là một iđêan khử:
 $$ \{F \in k[y, z] : F(p, q) = 0\} = (y - p,\ z - q) \cap k[y, z] , $$ {#eq:grob-implicit}
-trong đó $(y - p, z - q)$ là một iđêan của $k[t, y, z]$. Thế $y = p$ và $z = q$ vào một phần tử $F$ của vế phải. Các phần tử sinh trở thành $0$, nên $F(p, q) = 0$. Đảo lại, modulo iđêan này ta có thể thay $y$ bằng $p$ và $z$ bằng $q$, nên $F - F(p, q)$ nằm trong iđêan với mọi $F \in k[y, z]$. Nếu $F(p, q) = 0$, thì $F$ nằm trong đó. Chứng minh này cũng đúng cho số tham số và số tọa độ bất kỳ.
+trong đó $(y - p, z - q)$ là một iđêan của $k[t, y, z]$. Thế $y = p$ và $z = q$ vào một phần tử $F$ của vế phải. Các phần tử sinh trở thành $0$, nên $F(p, q) = 0$. Ngược lại, modulo iđêan này ta có thể thay $y$ bằng $p$ và $z$ bằng $q$, nên $F - F(p, q)$ nằm trong iđêan với mọi $F \in k[y, z]$. Nếu $F(p, q) = 0$, thì $F$ nằm trong đó. Chứng minh này cũng đúng cho số tham số và số tọa độ bất kỳ.
 
 *Điểm lùi.* Với $p = t^2$ và $q = t^3$, ta cần một cơ sở Gröbner của $(y - t^2, z - t^3)$ theo lex với $t > y > z$. Đây là lần chạy của @fig:grob-buchberger với $t$ thay cho $x$. Vậy cơ sở rút gọn là
 $$ t^2 - y, \qquad ty - z, \qquad tz - y^2, \qquad y^3 - z^2 , $$
-và $I_1 = (y^3 - z^2)$. Mọi đa thức triệt tiêu đồng nhất theo $t$ trên các điểm $(t^2, t^3)$ là một bội của $y^3 - z^2$. @fig:grob-elimination cho thấy hình học của việc này: quên $t$ là chiếu đường cong không gian $(t, t^2, t^3)$ xuống mặt phẳng. Ở đây các điểm này lấp đầy đường cong. Một không điểm $(a, b)$ của $y^3 - z^2$ với $a \ne 0$ đến từ $t = b/a$, vì $t^2 = b^2/a^2 = a$ và $t^3 = ab/a = b$. Nếu $a = 0$, thì $b = 0$, và $t = 0$ cho điểm này.
+và $I_1 = (y^3 - z^2)$. Mọi đa thức triệt tiêu đồng nhất theo $t$ trên các điểm $(t^2, t^3)$ là một bội của $y^3 - z^2$. @fig:grob-elimination cho thấy ý nghĩa hình học: quên $t$ đi chính là chiếu đường cong không gian $(t, t^2, t^3)$ xuống mặt phẳng. Ở đây các điểm này lấp đầy đường cong. Một không điểm $(a, b)$ của $y^3 - z^2$ với $a \ne 0$ đến từ $t = b/a$, vì $t^2 = b^2/a^2 = a$ và $t^3 = ab/a = b$. Nếu $a = 0$, thì $b = 0$, và $t = 0$ cho điểm này.
 
 ::: figure fig:grob-elimination {fig=a7-grob-elimination width=0.65}
 Đường cong $(t, t^2, t^3)$ trong không gian với các tọa độ $t, y, z$, với $-1 \le t \le 1$. Bóng của nó trên một bức tường song song với mặt phẳng $(y, z)$ là đường cong có điểm lùi $y^3 = z^2$. Các đường nét đứt chạy theo hướng của $t$ và nối ba điểm với bóng của chúng.

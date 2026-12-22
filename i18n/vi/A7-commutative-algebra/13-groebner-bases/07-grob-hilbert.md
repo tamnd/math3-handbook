@@ -20,7 +20,7 @@ Một iđêan là thuần nhất khi nó sinh bởi các đa thức thuần nh�
 Cố định một thứ tự đơn thức bất kỳ, và cho $I$ là một iđêan của $P$.
 
 1. Các lớp của các đơn thức chuẩn của $I$ tạo thành một cơ sở của $k$-không gian vectơ $P/I$.
-2. Nếu $I$ thuần nhất, thì $H_{P/I}(d) = H_{P/\operatorname{in}(I)}(d)$ với mọi $d \ge 0$. Cả hai đếm các đơn thức chuẩn bậc $d$.
+2. Nếu $I$ thuần nhất, thì $H_{P/I}(d) = H_{P/\operatorname{in}(I)}(d)$ với mọi $d \ge 0$. Cả hai đều đếm số đơn thức chuẩn bậc $d$.
 :::
 
 ::: proof

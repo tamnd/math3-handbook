@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho $I$ là một iđêan của $k[x_1, \dots, x_n]$, cho bởi các phần tử sinh. Một đa thức $f$ có nằm trong $I$ hay không? Với một biến, phép chia có dư trả lời câu hỏi này: với $g \ne 0$, đa thức $f$ nằm trong $(g)$ đúng khi phép chia $f$ cho $g$ có phần dư $0$. Với nhiều biến, ta có thể chia cho nhiều đa thức, lần lượt từng đa thức một. Nhưng khi đó phần dư phụ thuộc vào thứ tự mà ta dùng chúng. @fig:grob-opening chia $x^2y + xy^2 + y^2$ cho $xy - 1$ và $y^2 - 1$ theo cả hai thứ tự, và hai phần dư $x + y + 1$ và $2x + 1$ khác nhau.
+Cho $I$ là một iđêan của $k[x_1, \dots, x_n]$, cho bởi các phần tử sinh. Một đa thức $f$ có nằm trong $I$ hay không? Với một biến, phép chia có dư trả lời câu hỏi này: với $g \ne 0$, đa thức $f$ nằm trong $(g)$ đúng khi nó có phần dư $0$ khi chia cho $g$. Với nhiều biến, ta có thể chia cho nhiều đa thức, lần lượt từng đa thức một. Nhưng khi đó phần dư phụ thuộc vào thứ tự mà ta dùng chúng. @fig:grob-opening chia $x^2y + xy^2 + y^2$ cho $xy - 1$ và $y^2 - 1$ theo cả hai thứ tự, và hai phần dư $x + y + 1$ và $2x + 1$ khác nhau.
 
 ::: figure fig:grob-opening {fig=a7-grob-opening width=0.95}
 Hai phép chia của $x^2y + xy^2 + y^2$. Bên trái, mỗi bước dùng $xy - 1$ nếu có thể, nếu không thì dùng $y^2 - 1$. Bên phải, mỗi bước thử $y^2 - 1$ trước. Mỗi mũi tên ghi bội được trừ đi. Dòng cuối là phần dư.
