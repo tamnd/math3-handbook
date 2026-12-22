@@ -33,7 +33,7 @@ func TestCounts(t *testing.T) {
 			t.Errorf("square, %d: %d, want %d", lambda, got, want)
 		}
 	}
-	for lambda, want := range map[float64]int{100: 21, 1000: 232} {
+	for lambda, want := range map[float64]int{100: 21, 1000: 232, 10000: 2456} {
 		if got := CountDisc(lambda); got != want {
 			t.Errorf("disc, %v: %d, want %d", lambda, got, want)
 		}

@@ -55,7 +55,7 @@ For $n = 2$ the law is $N(\lambda) \approx \frac{|U| \lambda}{4\pi}$. This is $\
 |---|---|---|---|---|
 | $100$ | $69$ | $78.5$ | $21$ | $25$ |
 | $1000$ | $756$ | $785.4$ | $232$ | $250$ |
-| $10000$ | $7754$ | $7854.0$ | | |
+| $10000$ | $7754$ | $7854.0$ | $2456$ | $2500$ |
 
 The count for the square is a count of lattice points with $m, k \ge 1$ in a quarter disc. The count for the disc uses @alg:psv-bessel-zeros, and each zero of $J_m$ with $m \ge 1$ counts twice. @fig:psv-weyl shows that the count stays below the law.
 :::

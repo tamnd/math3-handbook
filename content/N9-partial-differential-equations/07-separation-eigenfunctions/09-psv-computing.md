@@ -62,7 +62,7 @@ The package gives the following first eigenvalues. The L-shaped region is the on
 For the disc the grid replaces the circle by a staircase. The error is about proportional to $h$, and the last value is still $0.7$ percent too small. For the L-shaped region the sides fit the grid. There the trouble is the corner that points inward, where the gradient of $\varphi_1$ is not bounded. The errors are $0.0486$, $0.0273$, $0.0128$ and $0.0056$. They fall more slowly than for the square, as @fig:psv-lshape shows.
 
 ::: figure fig:psv-lshape {fig=n9-psv-lshape width=0.8}
-The error $|\lambda_1^h - \lambda_1|$ against the step $h$ on logarithmic scales, for the unit square, the L-shaped region and the unit disc. The dashed lines have the slopes $2$, $\frac43$ and $1$.
+The error $|\lambda_1^h - \lambda_1|$ against the step $h$ on logarithmic scales, for three regions. At $h = \frac{1}{10}$ they are, from top to bottom, the unit disc, the unit square and the L-shaped region. The dashed lines have, in this order, the slopes $1$, $2$ and $\frac43$.
 :::
 
 Fox, Henrici and Moler computed the first eigenvalues of the L-shaped region to many digits [@foxhenricimoler1967]. Their idea is close to this chapter. They took combinations of products of Bessel functions and sines around the corner. Each of these solves $-\Delta u = \lambda u$ exactly, so only the boundary values remain to be fitted. We have not proved that $\lambda_1^h \to \lambda_1$ for a general region. The bounds of this chapter still give a check: by @cor:psv-monotone the L-shaped region has $4.93 \le \lambda_1 \le 12.34$.
