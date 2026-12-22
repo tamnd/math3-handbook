@@ -39,13 +39,13 @@ ALT = ("Two panels. Left: three sine waves starting at 0 at the origin, with fre
 
 @figure("n12-spub-halfline", size=(FULL, 1.9), panels=2, aspect="auto", share=False, alt=ALT)
 def halfline(a, b):
-    a.axes(0, XMAX, -1.2, 1.2, xlabel="x", ylabel="", xticks=[math.pi, 2 * math.pi, 3 * math.pi, 4 * math.pi],
-           xticklabels=[r"$\pi$", r"$2\pi$", r"$3\pi$", r"$4\pi$"], yticks=[-1, 1])
+    a.axes(0, XMAX, -1.25, 1.2, xlabel="x", ylabel="", origin=(0, -1.25),
+           xticks=[math.pi, 2 * math.pi, 3 * math.pi, 4 * math.pi], xticklabels=[r"$\pi$", r"$2\pi$", r"$3\pi$", r"$4\pi$"], yticks=[-1, 0, 1])
     for k, col in zip(KS, COLS):
         a.function(lambda x, k=k: np.sin(k * x), 0, XMAX, n=400, color=col, width=1.0)
     a.label((math.pi, 1.0), r"k = \tfrac12", pos="above", size="scriptsize", color="series1")
     a.label((math.pi / 2, 1.0), "k = 1", pos="above left", size="scriptsize", color="series2")
-    a.label((7 * math.pi / 4, -1.0), "k = 2", pos="below", size="scriptsize", color="series3")
+    a.label((9 * math.pi / 4, 1.0), "k = 2", pos="above", size="scriptsize", color="series3")
     b.axes(0, 5, 0, 0.75, xlabel="x, k", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[0.25, 0.5])
     b.function(u, 0, 5, n=300, color="series1")
     for k, s in DOTS:

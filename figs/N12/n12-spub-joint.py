@@ -33,9 +33,10 @@ ALT = ("Two square panels showing the plane with axes lambda_1 and lambda_2. Lef
 
 @figure("n12-spub-joint", size=(FULL, 2.4), panels=2, aspect="equal", alt=ALT)
 def joint(a, b):
-    for p in (a, b):
-        p.axes(-2.4, 2.4, -2.4, 2.4, xlabel=r"\lambda_1", ylabel=r"\lambda_2", xticks=[-2, -1, 1, 2],
-               yticks=[-2, -1, 1, 2])
+    a.axes(-2.4, 2.4, -2.4, 2.4, xlabel=r"\lambda_1", ylabel=r"\lambda_2", xticks=[-2, -1, 1, 2],
+           yticks=[-2, -1, 1, 2])
+    b.axes(-2.4, 2.4, -2.4, 2.4, xlabel=r"\lambda_1", ylabel=r"\lambda_2", origin=(-2.4, -2.4),
+           xticks=[-2, -1, 0, 1, 2], yticks=[-2, -1, 0, 1, 2])
     a.region([(CX - R, -2.4), (CX + R, -2.4), (CX + R, 2.4), (CX - R, 2.4)], color="accent", k=0.9)
     a.region(DISC, color="accent", k=0.6, edge="accent", width=0.8)
     a.path([(CX - R, 0), (CX + R, 0)], color="accent", width=2.2)

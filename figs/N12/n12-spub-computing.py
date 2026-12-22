@@ -64,7 +64,9 @@ def computing(a, b):
            origin=(0, FLOOR), zero="")
     for L, col in ((10, "series1"), (20, "series2"), (40, "series3")):
         a.curve([(t, log10(e)) for t, e in zip(TS, ERR[L])], color=col)
-        a.curve([(t, log10(image(L, t))) for t in TS], color=col, width=0.8, dash="dashed")
+    for L in (10, 20):
+        pts = [(t, log10(image(L, t))) for t in TS if image(L, t) > 1e-15]
+        a.curve(pts, color="ink", width=0.7, dash="dashed")
     a.label((1, log10(e10)), "L = 10", pos="above left", size="scriptsize", color="series1")
     a.label((1, log10(e20)), "L = 20", pos="above left", size="scriptsize", color="series2")
     a.label((1, log10(ERR[40][-1])), "L = 40", pos="above left", size="scriptsize", color="series3")
