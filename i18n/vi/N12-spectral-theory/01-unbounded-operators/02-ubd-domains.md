@@ -1,7 +1,7 @@
 ---
 title: "Các toán tử có miền xác định"
 source: content/N12-spectral-theory/01-unbounded-operators/02-ubd-domains.md
-source_hash: "5b3f4f69"
+source_hash: "c3b2c864"
 translator: agent
 reviewed_by: ""
 ---
