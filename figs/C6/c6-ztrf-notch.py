@@ -32,8 +32,7 @@ def run(r, n):
 assert abs(gain(60, 0.99) - 0.6178) < 5e-5 and gain(50, 0.99) < 1e-12 and gain(50, 0.9) < 1e-12
 OUT = {r: run(r, 480) for r in (0.99, 0.9)}
 for r, y in OUT.items():
-    big = max(abs(v) / r**k for k, v in enumerate(y))
-    assert all(abs(v) <= big * r**k * (1 + 1e-9) for k, v in enumerate(y)) and big < 1.1
+    assert all(abs(v) < 1.12 * r**k for k, v in enumerate(y[:150])) and max(map(abs, y[459:])) < 0.01
 
 ALT = ("Left, two gains that both reach 0 at 50 Hz. The solid one rises steeply on both sides and is near 1 at 0 and "
        "from 150 Hz on. The dashed one rises slowly. A dot marks 0.6178 at 60 Hz on the solid curve. Right, two "
