@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.83pt" height="108.5pt" viewBox="0 0 273.83 108.5">
 <!-- figure s16-cgr-asa from figs/S16/s16-cgr-proofs.py, function asa; fig:cgr-asa -->
-<metadata id="m3-figure">{"name": "s16-cgr-asa", "source": "figs/S16/s16-cgr-proofs.py", "function": "asa", "labels": ["fig:cgr-asa"], "sha256": "70561c0e6057a5f401630d4f7db4e32c6a60c24b8f4176a3ee447293e7e4e5cc"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-asa", "source": "figs/S16/s16-cgr-proofs.py", "function": "asa", "labels": ["fig:cgr-asa"], "sha256": "13c88f5c16d98e34af28d8f09f160fb9a08ed8f76f24d9fc2ed60a964761c561", "alt": "(a) The shaded triangle ABC; AB has one tick, the angle at A one arc, the angle at B two. (b) The shaded triangle DEF, DE with one tick; DF runs on, dashed, past F to C', and a dashed segment joins C' to E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -115,11 +115,11 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="82.287" y="100.591"/>
 </g>
+<path fill="#f4e5da" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 214.61 -75.91 L 289.33 -75.91 L 240.78 -31.1 Z M 214.61 -75.91 " transform="matrix(0.995, 0, 0, -0.995, -27.472, -1.187)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 251.98 -78.92 L 251.98 -72.94 " transform="matrix(0.995, 0, 0, -0.995, -27.472, -1.187)"/>
 <path fill="none" stroke-width="0.498" stroke="#0d9488" stroke-miterlimit="10" d="M 224.59 -75.91 L 224.56 -75.46 L 224.53 -75 L 224.48 -74.58 L 224.42 -74.12 L 224.34 -73.67 L 224.22 -73.25 L 224.08 -72.82 L 223.94 -72.37 L 223.77 -71.97 L 223.57 -71.55 L 223.37 -71.15 L 223.15 -70.75 L 222.89 -70.38 L 222.63 -70.02 L 222.35 -69.65 L 222.07 -69.31 L 221.76 -68.97 L 221.44 -68.65 L 221.1 -68.37 L 220.77 -68.06 L 220.03 -67.55 L 219.63 -67.32 " transform="matrix(0.995, 0, 0, -0.995, -27.472, -1.187)"/>
 <path fill="none" stroke-width="0.498" stroke="#0d9488" stroke-miterlimit="10" d="M 282 -69.16 L 281.8 -69.39 L 281.6 -69.65 L 281.37 -69.9 L 281.2 -70.16 L 281 -70.44 L 280.83 -70.69 L 280.66 -70.98 L 280.24 -71.83 L 280.1 -72.14 L 279.98 -72.45 L 279.9 -72.74 L 279.78 -73.05 L 279.7 -73.36 L 279.61 -73.67 L 279.55 -73.98 L 279.5 -74.3 L 279.44 -74.64 L 279.39 -75.26 L 279.36 -75.6 L 279.36 -75.91 " transform="matrix(0.995, 0, 0, -0.995, -27.472, -1.187)"/>
 <path fill="none" stroke-width="0.498" stroke="#0d9488" stroke-miterlimit="10" d="M 279.81 -67.12 L 279.53 -67.44 L 279.27 -67.78 L 278.99 -68.09 L 278.76 -68.43 L 278.51 -68.77 L 278.28 -69.14 L 278.08 -69.51 L 277.88 -69.87 L 277.69 -70.24 L 277.51 -70.61 L 277.18 -71.41 L 277.06 -71.8 L 276.92 -72.2 L 276.81 -72.59 L 276.69 -72.99 L 276.61 -73.42 L 276.55 -73.81 L 276.49 -74.24 L 276.44 -74.67 L 276.41 -75.09 L 276.38 -75.49 L 276.38 -75.91 " transform="matrix(0.995, 0, 0, -0.995, -27.472, -1.187)"/>
-<path fill="#f4e5da" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 214.61 -75.91 L 289.33 -75.91 L 240.78 -31.1 Z M 214.61 -75.91 " transform="matrix(0.995, 0, 0, -0.995, -27.472, -1.187)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 240.78 -31.1 L 249.91 -15.39 " transform="matrix(0.995, 0, 0, -0.995, -27.472, -1.187)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 289.33 -75.91 L 249.91 -15.39 " transform="matrix(0.995, 0, 0, -0.995, -27.472, -1.187)"/>
 <path fill="#1f2328" d="M 222.68 14.13 C 222.68 13.37 222.05 12.75 221.29 12.75 C 220.52 12.75 219.9 13.37 219.9 14.13 C 219.9 14.9 220.52 15.52 221.29 15.52 C 222.05 15.52 222.68 14.9 222.68 14.13 Z M 222.68 14.13 "/>

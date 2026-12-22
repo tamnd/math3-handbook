@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc và tiên đề về đường tròn"
 source: content/S16-euclidean-geometry/11-constructions/01-cns-rules.md
-source_hash: "390bfd19"
+source_hash: "fea88fa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ thì hai đường tròn có một điểm chung ở mỗi phía của đường
 Điều kiện này nói rằng ba số $d$, $r$ và $s$ thỏa mãn bất đẳng thức tam giác: mỗi số nhỏ hơn tổng của hai số kia. Thật vậy, $|r - s| < d$ nghĩa là $r < s + d$ và $s < r + d$. @fig:cns-two-circles cho thấy tiên đề và hai cách mà nó có thể không áp dụng được.
 
 ::: figure fig:cns-two-circles {fig=s16-cns-two-circles width=0.95}
-Hai đường tròn có tâm $A$ và $B$, bán kính $r$ và $s$, và $d = AB$. (a) Hai đường tròn ở quá xa nhau. (b) Tiên đề cho các điểm chung $P$ và $Q$, mỗi điểm ở một phía của $AB$. (c) Một đường tròn nằm trong đường tròn kia.
+Hai đường tròn có tâm $A$ và $B$, bán kính $r$ và $s$, và $d = AB$. (a) Hai đường tròn ở quá xa nhau: $d > r + s$. (b) Ở đây $|r - s| < d < r + s$, và tiên đề cho các điểm chung $P$ và $Q$, mỗi điểm ở một phía của $AB$. (c) Một đường tròn nằm trong đường tròn kia: $d < |r - s|$.
 :::
 
 ::: proposition prop:cns-two-circles (Khi nào hai đường tròn cắt nhau)

@@ -5,7 +5,7 @@ same for a quadrilateral with a dent at D.
 fig:pgm-properties: (a) a parallelogram with the diagonal AC and the two pairs of equal alternate angles; (b) the
 diagonals meet at O, and the triangles AOB and COD.
 fig:pgm-diagonals: (a) a convex quadrilateral whose diagonals cross at O; (b) a quadrilateral with a dent at D,
-whose diagonal BD lies outside.
+whose diagonal BD lies inside and whose diagonal AC (dashed) lies outside.
 fig:pgm-tests: (a) diagonals that bisect each other; (b) one pair of sides equal and parallel, with the diagonal AC.
 fig:pgm-crossed: four rods, two of length 5 and two of length 3: (a) a parallelogram; (b) a crossed frame with
 AB = CD and BC = DA whose sides AB and CD cross.
@@ -132,7 +132,7 @@ def properties(a, b):
 
 ALT_PGM_DIAGONALS = ("(a) A shaded convex quadrilateral ABCD, A at the bottom left; its diagonals cross at O. (b) A "
                      "shaded ABCD with a dent at D: A bottom left, B bottom right, C at the top, D pushed in. The "
-                     "dashed diagonal BD lies inside the shape; the diagonal AC lies outside it, across the dent.")
+                     "diagonal BD lies inside the shape; the dashed diagonal AC lies outside it, across the dent.")
 
 
 @figure("s16-pgm-diagonals", size=(3.6, 1.5), panels=2, alt=ALT_PGM_DIAGONALS)
@@ -147,8 +147,8 @@ def diagonals(a, b):
     names(a, {"A": A, "B": B, "C": C, "D": D})
     A, B, C, D = P(0, 0), P(2.1, 0.1), P(1.3, 1.5), P(1.0, 0.55)
     quad(b, [A, B, C, D], fill=FILL)
-    b.segment(A, C, color="series3")
-    b.segment(B, D, color="series3", dash="dashed")
+    b.segment(A, C, color="series3", dash="dashed")
+    b.segment(B, D, color="series3")
     names(b, {"A": A, "B": B, "C": C}, centre=(1.1, 0.55))
     b.label(D, "D", pos="left", gap=3)
 
