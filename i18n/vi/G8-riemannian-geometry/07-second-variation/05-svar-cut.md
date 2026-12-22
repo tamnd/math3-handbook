@@ -1,7 +1,7 @@
 ---
 title: "Quỹ tích cắt"
 source: content/G8-riemannian-geometry/07-second-variation/05-svar-cut.md
-source_hash: "b9170243"
+source_hash: "63474e86"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $\xi \in S_p$, $\gamma = \gamma_\xi$ và $0 < t_0 < \infty$.
 Vậy $c(\xi)$ là thời điểm đầu tiên của một trong hai sự kiện. Nó không quá khoảng cách đến điểm liên hợp đầu tiên. Nếu $K \le 0$, chỉ sự kiện thứ hai có thể xảy ra (@prop:jac-nonpositive). Quan hệ này đối xứng: nếu $q$ là một điểm cắt của $p$, thì $p$ là một điểm cắt của $q$ (@exr:svar-cut-symmetric).
 
 ::: example ex:svar-cut-examples (Bốn quỹ tích cắt)
-*Mặt cầu $S^n$.* Ở đây $c = \pi$ và $\operatorname{Cut}(p) = \{-p\}$. Cả hai sự kiện đều xảy ra tại đó.
+*Mặt cầu $S^n$, $n \ge 2$.* Ở đây $c = \pi$ và $\operatorname{Cut}(p) = \{-p\}$. Cả hai sự kiện đều xảy ra tại đó.
 
 *Xuyến vuông $\mathbb{R}^2/\mathbb{Z}^2$.* Khoảng cách từ $0$ là $d(0, [x]) = \min_{m \in \mathbb{Z}^2} |x - m|$. Vậy $\gamma_\xi$ ngắn nhất chừng nào $t\xi$ không gần một điểm khác của dàn hơn so với gốc, tức là $t \max(|\xi_1|, |\xi_2|) \le \frac12$. Quỹ tích cắt là ảnh của biên của hình vuông $[-\frac12, \frac12]^2$, gồm hai đường tròn có một điểm chung (@fig:svar-cut-torus). Điểm chung $(\frac12, \frac12)$ là điểm cuối của bốn đường trắc địa ngắn nhất, mỗi điểm khác là điểm cuối của hai đường. Không có điểm liên hợp nào.
 

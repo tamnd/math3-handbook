@@ -1,7 +1,7 @@
 ---
 title: "Biến phân bậc hai"
 source: content/G8-riemannian-geometry/07-second-variation/02-svar-second.md
-source_hash: "02db19fd"
+source_hash: "a6fbc0ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Cho $V$ trơn trên các phần của phân hoạch $a = t_0 < t_1 < \dots < t_k
 $$ I(V, W) = \langle V', W \rangle \Big|_a^b - \sum_{i=1}^{k-1} \langle \Delta V'(t_i), W(t_i) \rangle - \int_a^b \langle V'' + R_\gamma V, W \rangle \, dt . $$ {#eq:svar-parts}
 Bây giờ chỉ lấy $A$ ở điểm đầu và cho $W(b) = 0$. Cho $V \perp \gamma'$ là một trường Jacobi với $V(a) \in T_{\gamma(a)}A$. Khi đó dạng song tuyến tính của @eq:svar-length, nhân với $\ell$ và kể cả số hạng ở đầu mút, là
 $$ I(V, W) - \langle \mathrm{II}_A(V, W), \gamma' \rangle(a) = -\langle V'(a) + S_{\gamma'} V(a), W(a) \rangle . $$ {#eq:svar-focal-term}
-Trường $V$ gọi là *tới hạn* nếu biểu thức này bằng $0$ với mọi $W(a) \in T_{\gamma(a)}A$, tức là nếu $V'(a) + S_{\gamma'} V(a) \perp T_{\gamma(a)}A$. Đây là điều kiện của @def:jac-focal: các trường tới hạn là các trường $A$-Jacobi.
+Trường $V$ gọi là *tới hạn* nếu biểu thức này bằng $0$ với mọi $W(a) \in T_{\gamma(a)}A$, tức là nếu $V'(a) + S_{\gamma'} V(a) \perp T_{\gamma(a)}A$. Đây là điều kiện của @def:jac-focal: các trường tới hạn là các trường $A$-Jacobi vuông góc với $\gamma'$.
 
 ::: example ex:svar-circle (Khoảng cách từ một đường tròn)
 Trong $\mathbb{R}^2$, cho $A$ là một đường tròn bán kính $\rho$, và cho $\gamma$ xuất phát từ $A$, chạy thẳng về phía tâm và kết thúc sau độ dài $b$ tại một điểm $q$. Trường $V(t) = (1 - \frac{t}{b}) E$ với một vectơ đơn vị hằng $E \perp \gamma'$ tiếp xúc với $A$ tại $t = 0$. Ở đó $\mathrm{II}_A(E, E)$ hướng về tâm và có độ dài $\frac{1}{\rho}$. Vậy đạo hàm cấp hai của độ dài là $\frac{1}{b} - \frac{1}{\rho}$, và số này âm với $b > \rho$. Khi vượt quá tâm, đoạn thẳng không còn ngắn nhất, kể cả khi chỉ so với các đường cong ở gần đi từ đường tròn đến $q$. Tâm là tiêu điểm (@ex:jac-centres).
