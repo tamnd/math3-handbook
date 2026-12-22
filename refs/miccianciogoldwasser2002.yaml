@@ -1,0 +1,9 @@
+key: miccianciogoldwasser2002
+type: book
+authors: [Daniele Micciancio, Shafi Goldwasser]
+title: "Complexity of Lattice Problems: A Cryptographic Perspective"
+publisher: Springer
+year: 2002
+doi: 10.1007/978-1-4615-0897-7
+open: false
+note: The shortest and closest vector problems, basis reduction, the hardness of approximation, and hash functions and ciphers from lattices.

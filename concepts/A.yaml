@@ -6310,24 +6310,30 @@
 - id: primitive-vector
   term:
     en: primitive vector
+    vi: vectơ nguyên thủy
   forms:
     en: [primitive vectors]
+    vi: [các vectơ nguyên thủy]
   home: A9/02-sl2-representations/02-sltw-weights
   prerequisites: [lie-module, eigenvector, special-linear-lie-algebra]
   mathlib: IsSl2Triple.HasPrimitiveVectorWith
 - id: sl2-triple
   term:
     en: sl2-triple
+    vi: bộ ba sl2
   forms:
     en: [sl2-triples]
+    vi: [các bộ ba sl2]
   home: A9/02-sl2-representations/05-sltw-triples
   prerequisites: [special-linear-lie-algebra, lie-algebra-homomorphism]
   mathlib: IsSl2Triple
 - id: clebsch-gordan-formula
   term:
     en: Clebsch-Gordan formula
+    vi: công thức Clebsch-Gordan
   forms:
     en: [Clebsch-Gordan rule]
+    vi: [quy tắc Clebsch-Gordan]
   home: A9/02-sl2-representations/06-sltw-tensor
   prerequisites: [tensor-product, irreducible-lie-module, primitive-vector]
 - id: abstract-jordan-decomposition
@@ -6358,3 +6364,60 @@
     en: [Weyl's complete reducibility theorem]
   home: A9/05-semisimple-weyl/05-ssla-weyl
   prerequisites: [semisimple-lie-algebra, semisimple-module, casimir-element]
+# A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
+- id: universal-enveloping-algebra
+  term:
+    en: universal enveloping algebra
+    vi: đại số bao phổ dụng
+  forms:
+    en: [universal enveloping algebras, enveloping algebra, enveloping algebras]
+    vi: [các đại số bao phổ dụng, đại số bao]
+  home: A9/10-enveloping-pbw/02-pbw-universal
+  prerequisites: [lie-algebra-over-field, tensor-algebra]
+  mathlib: UniversalEnvelopingAlgebra
+- id: filtered-algebra
+  term:
+    en: filtered algebra
+    vi: đại số lọc
+  forms:
+    en: [filtered algebras, filtration of an algebra]
+    vi: [các đại số lọc, lọc của một đại số]
+  home: A9/10-enveloping-pbw/03-pbw-filtrations
+  prerequisites: [algebra-over-ring]
+- id: associated-graded-algebra
+  term:
+    en: associated graded algebra
+    vi: đại số phân bậc liên kết
+  forms:
+    en: [associated graded algebras]
+    vi: [các đại số phân bậc liên kết]
+  home: A9/10-enveloping-pbw/03-pbw-filtrations
+  prerequisites: [filtered-algebra]
+- id: pbw-theorem
+  term:
+    en: Poincaré-Birkhoff-Witt theorem
+    vi: định lý Poincaré-Birkhoff-Witt
+  forms:
+    en: [PBW theorem]
+    vi: [định lý PBW]
+  home: A9/10-enveloping-pbw/04-pbw-theorem
+  prerequisites: [universal-enveloping-algebra, associated-graded-algebra, symmetric-algebra]
+- id: pbw-basis
+  term:
+    en: PBW basis
+    vi: cơ sở PBW
+  forms:
+    en: [PBW bases]
+    vi: [các cơ sở PBW]
+  home: A9/10-enveloping-pbw/04-pbw-theorem
+  prerequisites: [pbw-theorem]
+- id: free-lie-algebra
+  term:
+    en: free Lie algebra
+    vi: đại số Lie tự do
+  forms:
+    en: [free Lie algebras]
+    vi: [các đại số Lie tự do]
+  home: A9/10-enveloping-pbw/06-pbw-free
+  prerequisites: [lie-algebra-over-field, free-algebra]
+  mathlib: FreeLieAlgebra
