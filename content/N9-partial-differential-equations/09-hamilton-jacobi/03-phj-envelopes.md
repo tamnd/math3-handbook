@@ -2,7 +2,7 @@
 title: Envelopes
 ---
 
-For a linear equation we add known solutions to build new ones. For a nonlinear equation sums are of no use, but there is another way. The equation @eq:phj-general contains only the value and the slope of $u$ at a point. So a function that has at each point the same value and the same slope as some member of the family is a solution too.
+For a linear equation we add known solutions to build new ones. For a nonlinear equation sums are of no use, but there is another way. The equation @eq:phj-general contains only the value and the slope of $u$ at a point. Take a family of solutions. A function that has at each point the same value and the same slope as some member of the family is a solution too.
 
 ::: proposition prop:phj-envelope (An envelope of solutions is a solution)
 Let $N \subseteq \mathbb{R}^n$ and $A \subseteq \mathbb{R}^m$ be open, and let $u(x; a)$ be of class $C^1$ on $N \times A$. For each $a \in A$ let $u(\cdot; a)$ solve $F(\nabla u, u, x) = 0$ on $N$. Let $\phi \colon N \to A$ be of class $C^1$ with
@@ -22,10 +22,10 @@ Where a smooth family has a maximum or a minimum over $a$ at a point inside $A$,
 
 The equation
 $$ u = xu' + f(u') $$ {#eq:phj-clairaut}
-for a function of one variable is Clairaut's equation. For each number $a$ the line $u = ax + f(a)$ is a solution, as we see at once by putting $u' = a$. The condition @eq:phj-envelope is $x + f'(a) = 0$.
+for a function of one variable, with $f$ of class $C^1$, is Clairaut's equation. For each number $a$ the line $u = ax + f(a)$ is a solution, as we see at once by putting $u' = a$. The condition @eq:phj-envelope is $x + f'(a) = 0$.
 
 ::: example ex:phj-clairaut (Tangents of a parabola)
-Let $f(a) = -\frac{a^2}{4}$. The lines are $u = ax - \frac{a^2}{4}$, and the condition gives $a = 2x$. The envelope is $u = 2x^2 - x^2 = x^2$. The lines are the tangents of this parabola, as @fig:phj-envelope shows. The equation $u = xu' - \frac14 u'^2$ is $(u' - 2x)^2 = 4(x^2 - u)$. So through a point below the parabola there are two solutions, the two tangents. Above the parabola there is no solution.
+Let $f(a) = -\frac{a^2}{4}$. The lines are $u = ax - \frac{a^2}{4}$, and the condition gives $a = 2x$. The envelope is $u = 2x^2 - x^2 = x^2$. The lines are the tangents of this parabola, as @fig:phj-envelope shows. The equation $u = xu' - \frac14 u'^2$ is $(u' - 2x)^2 = 4(x^2 - u)$. So near a point below the parabola there are exactly two solutions through it, the two tangents. Above the parabola there is no solution.
 :::
 
 ::: figure fig:phj-envelope {fig=n9-phj-envelope width=0.7}

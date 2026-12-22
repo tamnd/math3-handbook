@@ -87,7 +87,7 @@ For fixed $q$ the function $p \cdot q - H(p)$ is continuous and tends to $-\inft
 $$ (DH(p) - DH(r)) \cdot (p - r) = \int_0^1 (p - r) \cdot D^2H(r + s(p - r))(p - r) \, ds > 0 . $$
 The matrix $D^2H$ is invertible, so the inverse $P$ is of class $C^1$ (@thm:inverse-function). Now $L(q) = P(q) \cdot q - H(P(q))$. We differentiate:
 $$ L_{q_i} = P_i + \sum_k \big( q_k - H_{p_k}(P) \big) \frac{\partial P_k}{\partial q_i} = P_i , $$
-since $DH(P(q)) = q$. So $DL = P$, $L$ is of class $C^2$, and $D^2L(q) = D^2H(P(q))^{-1}$, which is positive definite again. So $L$ is convex. It is superlinear, since $L(q) \ge M|q| - \max_{|p| = M} H(p)$ for each $M > 0$. Therefore $p \cdot q - L(q)$ has a maximum in $q$ for fixed $p$. There $p = DL(q) = P(q)$, so $q = DH(p)$, and the value is $p \cdot q - (p \cdot q - H(p)) = H(p)$.
+since $DH(P(q)) = q$. So $DL = P$, $L$ is of class $C^2$, and $D^2L(q) = D^2H(P(q))^{-1}$, which is positive definite again. So $L$ is convex. It is superlinear, since $L(q) \ge M|q| - \max_{|p| = M} H(p)$ for each $M > 0$. Therefore $p \cdot q - L(q)$ has a maximum in $q$ for fixed $p$. There $p = DL(q) = P(q)$, so $q = DH(p)$, and the value is $p \cdot q - (p \cdot q - H(p)) = H(p)$. Part 2 holds with $q = DH(p)$ (@prop:ext-convex-tangent), since $H$ is convex.
 :::
 
 ::: solution exr:phj-ellipse
@@ -111,7 +111,7 @@ So $(2\lambda - \lambda^2)\frac{r^2}{2t} \le K\lambda r$. We divide by $\lambda 
 ::: solution exr:phj-stability
 Let $c = \sup |g - g_1|$, and assume that it is finite. Then $g \le g_1 + c$. The formula with $g_1 + c$ gives $v + c$. By part 1 of @exr:phj-lipschitz-slope, whose proof works for every $H$ here, $u \le v + c$. We exchange $g$ and $g_1$ and get $|u - v| \le c$.
 
-Let $H$ be of class $C^2$ and uniformly convex. The data are the bounded Lipschitz functions $g$ with the distance $\sup |g - g_1|$. The solutions are the Lipschitz functions with the properties 2 and 3 of @thm:phj-unique, with the distance $\sup |u - v|$ over $\mathbb{R}^n \times [0, \infty)$. For each $g$ there is exactly one solution, and it depends continuously on $g$ by the bound.
+Let $H$ be of class $C^2$ and uniformly convex. The data are the bounded Lipschitz functions $g$ with the distance $\sup |g - g_1|$. The solutions are the Lipschitz functions that are bounded at $t = 0$ and have the properties 2 and 3 of @thm:phj-unique. Their distance is $\sup |u - v|$ over $\mathbb{R}^n \times [0, \infty)$, which is finite by the bound. For each $g$ there is exactly one solution, and it depends continuously on $g$ by the bound.
 :::
 
 ::: solution exr:phj-semiconcave-data

@@ -4,7 +4,7 @@ title: Characteristics that carry the slope
 
 We now consider an equation of the first order in its most general form,
 $$ F(\nabla u, u, x) = 0 , $$ {#eq:phj-general}
-where $F(p, z, x)$ is a real function of class $C^2$ on an open set $W \subseteq \mathbb{R}^n \times \mathbb{R} \times \mathbb{R}^n$. A solution $u$ is understood to satisfy $(\nabla u(x), u(x), x) \in W$. For the eikonal equation with the speed $c$ we can take $F = \frac12 \big( |p|^2 - c(x)^{-2} \big)$.
+where $F(p, z, x)$ is a real function of class $C^2$ on an open set $W \subseteq \mathbb{R}^n \times \mathbb{R} \times \mathbb{R}^n$. A solution $u$ is understood to satisfy $(\nabla u(x), u(x), x) \in W$. For the eikonal equation with a speed $c$ of class $C^2$ we can take $F = \frac12 \big( |p|^2 - c(x)^{-2} \big)$.
 
 For a quasilinear equation the coefficients give a direction. Here a direction is not visible at first, so we differentiate the equation. Let $u$ be of class $C^2$. The derivative of @eq:phj-general in $x_i$ is
 $$ \sum_{j=1}^n F_{p_j} u_{x_j x_i} + F_z u_{x_i} + F_{x_i} = 0 . $$ {#eq:phj-differentiated}
