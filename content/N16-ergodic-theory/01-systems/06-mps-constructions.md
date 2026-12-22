@@ -2,11 +2,10 @@
 title: New systems from old
 ---
 
-Two systems $(X, \mathcal{B}, \mu, T)$ and $(Y, \mathcal{C}, \nu, S)$ have a product: the map $(x, y) \mapsto (Tx, Sy)$ on $X \times Y$ with the product measure $\mu \times \nu$, which N6 writes $\mu \otimes \nu$. It keeps the measure of each rectangle $A \times B$, and the rectangles form a π-system. In the next construction the map on $Y$ depends on the point $x$.
+Two systems $(X, \mathcal{B}, \mu, T)$ and $(Y, \mathcal{C}, \nu, S)$ have a product: the map $(x, y) \mapsto (Tx, Sy)$ on $X \times Y$ with the product measure $\mu \times \nu$, which N6 writes $\mu \otimes \nu$. It keeps the measure of each rectangle $A \times B$, and the rectangles form a π-system. Now let the map on $Y$ depend on $x$.
 
 ::: definition def:mps-skew (Skew product)
-Let $(X, \mathcal{B}, \mu, T)$ be a system and $(Y, \mathcal{C}, \nu)$ a probability space. For each $x \in X$ let $S_x : Y \to Y$ be a map that keeps $\nu$, such that $(x, y) \mapsto S_x y$ is measurable. The **skew product** of $T$ with the maps $S_x$ is
-$$ F(x, y) = (Tx, S_x y) \qquad \text{on } X \times Y . $$
+Let $(X, \mathcal{B}, \mu, T)$ be a system and $(Y, \mathcal{C}, \nu)$ a probability space. For each $x \in X$ let $S_x : Y \to Y$ be a map that keeps $\nu$, such that $(x, y) \mapsto S_x y$ is measurable. The **skew product** of $T$ with the maps $S_x$ is the map $F(x, y) = (Tx, S_x y)$ of $X \times Y$.
 :::
 
 ::: proposition prop:mps-skew (Skew products keep the product measure)
@@ -20,9 +19,7 @@ The last step uses that $T$ keeps $\mu$. Now apply @prop:mps-integral.
 :::
 
 ::: example ex:mps-skew (Squares in an orbit)
-The map $F(x, y) = (x + \alpha, y + x)$ on $\mathbb{T}^2$ is a skew product of a rotation with rotations, so it keeps $m$. Its orbit from $(x, y)$ is
-$$ F^n(x, y) = \left( x + n \alpha , \ y + n x + \tfrac{n(n-1)}{2} \alpha \right) . $$
-The second coordinate contains $n^2 \alpha$. Chapter 5 uses such maps to study the numbers $n^2 \alpha$ modulo $1$. @fig:mps-skew shows an orbit.
+The map $F(x, y) = (x + \alpha, y + x)$ on $\mathbb{T}^2$ is a skew product of a rotation with rotations, so it keeps $m$. The second coordinate of $F^n(x, y)$ is $y + n x + \frac{n(n-1)}{2} \alpha$ (@fig:mps-skew). Chapter 5 uses such maps to study the numbers $n^2 \alpha$ modulo $1$.
 :::
 
 ::: figure fig:mps-skew {fig=n16-mps-skew width=0.95}
@@ -39,12 +36,10 @@ If $Y$ is standard and $\varphi$ is measurable on $X$ with $\varphi_*\mu = \nu$,
 
 ## Making a system invertible
 
-A map that is not invertible forgets. After one step of the doubling map we no longer know the first digit of $x$. We can keep the past: replace the point $x$ by a whole history of points.
+After one step of the doubling map the first digit of $x$ is lost. We can keep the past if we replace the point $x$ by a whole history of points.
 
 ::: theorem thm:mps-natural-extension (Natural extension)
-Let $(X, \mathcal{B}, \mu, T)$ be a standard system. Let $\widehat{X}$ be the set of the histories
-$$ \widehat{x} = (x_0, x_1, x_2, \dots) \in X^{\mathbb{N}} \qquad \text{with } T x_{i+1} = x_i \text{ for each } i \ge 0 , $$
-and let $\widehat{T}(x_0, x_1, \dots) = (T x_0, x_0, x_1, \dots)$ and $\varphi(\widehat{x}) = x_0$.
+Let $(X, \mathcal{B}, \mu, T)$ be a standard system. Let $\widehat{X}$ be the set of the histories $\widehat{x} = (x_0, x_1, x_2, \dots) \in X^{\mathbb{N}}$ with $T x_{i+1} = x_i$ for each $i \ge 0$. Let $\widehat{T}(x_0, x_1, \dots) = (T x_0, x_0, x_1, \dots)$ and $\varphi(\widehat{x}) = x_0$.
 
 1. There is exactly one probability $\widehat{\mu}$ on the Borel sets of $\widehat{X}$ with $\widehat{\mu} \{ \widehat{x} : x_n \in B \} = \mu(B)$ for each $n \ge 0$ and each $B \in \mathcal{B}$.
 2. The system $(\widehat{X}, \widehat{\mu}, \widehat{T})$ is standard and invertible, and $\varphi$ is a factor map to $X$.
@@ -57,9 +52,7 @@ The system $\widehat{X}$ is the **natural extension** of $X$. By part 4 it is th
 ::: proof
 Let $X$ be a Borel set of the compact metric space $K$. The product $K^{\mathbb{N}}$ is compact and metric.
 
-*Uniqueness and part 3.* For $n \le m$ we have $x_n = T^{m-n} x_m$ on $\widehat{X}$. So
-$$ \{ x_n \in B \} \cap \{ x_m \in C \} = \{ x_m \in T^{-(m-n)}B \cap C \} , $$
-and the sets $\{ x_n \in B \}$ form a π-system. It generates the Borel sets of $\widehat{X}$, since these come from the coordinates. By @thm:salg-uniqueness there is at most one $\widehat{\mu}$. The inverse of $\widehat{T}$ deletes the first coordinate, so $\widehat{T}^n \varphi^{-1}(B) = \{ x_n \in B \}$.
+*Uniqueness and part 3.* For $n \le m$ we have $x_n = T^{m-n} x_m$ on $\widehat{X}$. So $\{ x_n \in B \} \cap \{ x_m \in C \} = \{ x_m \in T^{-(m-n)}B \cap C \}$, and the sets $\{ x_n \in B \}$ form a π-system. It generates the Borel sets of $\widehat{X}$, since these come from the coordinates. By @thm:salg-uniqueness there is at most one $\widehat{\mu}$. The inverse of $\widehat{T}$ deletes the first coordinate, so $\widehat{T}^n \varphi^{-1}(B) = \{ x_n \in B \}$.
 
 *Existence.* Let $F$ be a continuous function on $K^{\mathbb{N}}$ that depends on the coordinates $x_0, \dots, x_n$ only. Put
 $$ \Lambda F = \int_X F(T^n x, T^{n-1} x, \dots, Tx, x) \, d\mu(x) . $$ {#eq:mps-lambda}
@@ -69,17 +62,15 @@ For each $n$ the coordinates $(x_0, \dots, x_n)$ have under $\widehat{\mu}$ the 
 
 *Part 2.* The map $\widehat{T}$ and its inverse are measurable. For $n \ge 1$ the preimage of $\{ x_n \in B \}$ under $\widehat{T}$ is $\{ x_{n-1} \in B \}$, and for $n = 0$ it is $\{ x_0 \in T^{-1}B \}$. Both have the measure $\mu(B)$. By @prop:mps-pi-system $\widehat{T}$ keeps $\widehat{\mu}$. The relations $\varphi \circ \widehat{T} = T \circ \varphi$ and $\varphi_*\widehat{\mu} = \mu$ hold by definition.
 
-*Part 4.* Let $\psi$ be defined on $Z'$, and let $S$ be a bijection of the set $Z_1$ of measure $1$. The set $Z'' = \bigcap_{n \in \mathbb{Z}} S^n(Z' \cap Z_1)$ has the measure $1$ and $SZ'' = Z''$. For $z \in Z''$ put
-$$ \Psi(z) = \left( \psi(z), \psi(S^{-1}z), \psi(S^{-2}z), \dots \right) . $$
-From $T \psi(S^{-i-1}z) = \psi(S^{-i}z)$ we see that $\Psi(z) \in \widehat{X}$ and $\Psi(Sz) = \widehat{T}\Psi(z)$. The measure $\Psi_*\lambda$ gives $\{ x_n \in B \}$ the value $\lambda \{ \psi(S^{-n}z) \in B \} = \mu(B)$. By part 1 it is $\widehat{\mu}$.
+*Part 4.* Let $\psi$ be defined on $Z'$, and let $S$ be a bijection of the set $Z_1$ of measure $1$. The set $Z'' = \bigcap_{n \in \mathbb{Z}} S^n(Z' \cap Z_1)$ has the measure $1$ and $SZ'' = Z''$. For $z \in Z''$ put $\Psi(z) = (\psi(z), \psi(S^{-1}z), \psi(S^{-2}z), \dots)$. From $T \psi(S^{-i-1}z) = \psi(S^{-i}z)$ we see that $\Psi(z) \in \widehat{X}$ and $\Psi(Sz) = \widehat{T}\Psi(z)$. The measure $\Psi_*\lambda$ gives $\{ x_n \in B \}$ the value $\lambda \{ \psi(S^{-n}z) \in B \} = \mu(B)$. By part 1 it is $\widehat{\mu}$.
 :::
 
 A point $\widehat{x}$ of the natural extension of the doubling map is a point $x_0$ with one binary digit for each step into the past, since $x_{i+1}$ is $\frac{x_i}{2}$ or $\frac{x_i + 1}{2}$. Put these digits into a second coordinate $y$. This gives the *baker's map* of $[0, 1)^2$,
 $$ B(x, y) = \left( 2x \bmod 1 , \ \frac{y + \lfloor 2x \rfloor}{2} \right) . $$ {#eq:mps-baker}
-It stretches the square to twice its width and half its height, cuts it, and puts the right half on the left half, as a baker does with dough (@fig:mps-baker).
+It stretches the square to twice its width and half its height, cuts it, and puts the right half on the left half (@fig:mps-baker).
 
 ::: figure fig:mps-baker {fig=n16-mps-baker width=0.95}
-Two steps of the baker's map. The left half of the square is shaded. After one step it is the lower half, and after two steps it is two strips of height $\frac14$. Its area stays $\frac12$.
+Two steps of the baker's map. The left half of the square is shaded. Its area stays $\frac12$.
 :::
 
 ::: proposition prop:mps-baker (Baker's map)

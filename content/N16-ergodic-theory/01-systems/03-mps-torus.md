@@ -5,14 +5,11 @@ title: Rotations and toral maps
 The torus $\mathbb{T}^d$ is the cube $[0, 1)^d$ with addition modulo $1$ in each coordinate, and its measure is Lebesgue measure $m$. For $d = 1$ it is the circle $\mathbb{T}$. In this section $A$ is a matrix, and in all others it is a set.
 
 ::: example ex:mps-rotation (Rotations and translations)
-For $\alpha \in \mathbb{R}^d$ the map $R_\alpha x = x + \alpha \bmod 1$ on $\mathbb{T}^d$ is a *translation*, and for $d = 1$ it is the *rotation* by $\alpha$. It keeps $m$. To see this, extend $f \ge 0$ on $\mathbb{T}^d$ to a periodic function on $\mathbb{R}^d$. The integral of such a function is the same over each cube of side $1$, so
-$$ \int_{[0,1)^d} f(x + \alpha) \, dx = \int_{\alpha + [0,1)^d} f(x) \, dx = \int_{[0,1)^d} f(x) \, dx . $$
+For $\alpha \in \mathbb{R}^d$ the map $R_\alpha x = x + \alpha \bmod 1$ on $\mathbb{T}^d$ is a *translation*, and for $d = 1$ it is the *rotation* by $\alpha$. It keeps $m$. To see this, extend $f \ge 0$ on $\mathbb{T}^d$ to a periodic function on $\mathbb{R}^d$. The integral of such a function is the same over each cube of side $1$. So $\int f(x + \alpha) \, dx = \int f(x) \, dx$ over $[0, 1)^d$.
 The inverse is $R_{-\alpha}$, so the system is invertible.
 :::
 
-A matrix can fold the torus several times over itself, and then this argument is not enough. Fourier coefficients do the work. For $k \in \mathbb{Z}^d$ let
-$$ e_k(x) = e^{2 \pi i \, k \cdot x} , \qquad x \in \mathbb{T}^d . $$ {#eq:mps-waves}
-We call these functions waves. They satisfy $\int e_0 \, dm = 1$ and $\int e_k \, dm = 0$ for $k \ne 0$, since the integral over a coordinate $x_j$ with $k_j \ne 0$ is $0$.
+A matrix can fold the torus several times over itself, and then this argument is not enough. We use Fourier coefficients. For $k \in \mathbb{Z}^d$ let $e_k(x) = e^{2 \pi i \, k \cdot x}$ on $\mathbb{T}^d$. We call these functions waves. For $k \ne 0$ we have $\int e_k \, dm = 0$, since the integral over a coordinate $x_j$ with $k_j \ne 0$ is $0$.
 
 ::: lemma lem:mps-fourier (Fourier coefficients fix a measure)
 Let $\nu$ be a probability on the Borel sets of $\mathbb{T}^d$ with $\int e_k \, d\nu = 0$ for each $k \in \mathbb{Z}^d$ with $k \ne 0$. Then $\nu = m$. The waves $e_k$ form an orthonormal basis of $L^2(\mathbb{T}^d, m)$.
@@ -24,9 +21,7 @@ The finite linear combinations of waves form an algebra of continuous functions 
 The waves are orthonormal, since $e_k \overline{e_l} = e_{k - l}$. The continuous functions are dense in $L^2$ (@thm:rmk-cc-dense), and a limit in the maximum norm is a limit in $L^2$. So the combinations of waves are dense in $L^2$.
 :::
 
-Let $A$ be a $d \times d$ matrix of integers. If $x \in \mathbb{R}^d$ changes by an integer vector, then $Ax$ changes by an integer vector. So
-$$ T \colon \mathbb{T}^d \to \mathbb{T}^d , \qquad T x = Ax \bmod 1 $$ {#eq:mps-toral}
-is well defined and continuous. It is the **toral endomorphism** of $A$. For $d = 1$ and $A = (2)$ it is the doubling map.
+Let $A$ be a $d \times d$ matrix of integers. If $x \in \mathbb{R}^d$ changes by an integer vector, then $Ax$ changes by an integer vector. So the map $T x = Ax \bmod 1$ of $\mathbb{T}^d$ is well defined and continuous. It is the **toral endomorphism** of $A$. For $d = 1$ and $A = (2)$ it is the doubling map.
 
 ::: theorem thm:mps-toral (Toral maps)
 Let $T$ be the toral endomorphism of a $d \times d$ matrix $A$ of integers.
@@ -43,13 +38,13 @@ Let $\det A \ne 0$ and $k \ne 0$. Then $A^{\mathsf T} k \ne 0$, so $\int e_k \, 
 :::
 
 ::: example ex:mps-toral (One preimage and six)
-The [[hyperbolic-toral-automorphism|cat map]] of @def:sst-cat-map has the matrix with the rows $(2, 1)$ and $(1, 1)$ and the determinant $1$. So it keeps $m$ and is invertible, and each point has one preimage. @fig:mps-cat shows how it works: the matrix shears the unit square into a long parallelogram of area $1$, and the pieces of it go back into the square and fill it without overlap.
+The [[hyperbolic-toral-automorphism|cat map]] of @def:sst-cat-map has the matrix with the rows $(2, 1)$ and $(1, 1)$ and the determinant $1$. So it keeps $m$ and is invertible, and each point has one preimage (@fig:mps-cat).
 
 The matrix $\operatorname{diag}(2, 3)$ has the determinant $6$. Its map keeps $m$ and is not invertible. The preimages of $(u, v)$ are the points $\left( \frac{u + i}{2}, \frac{v + j}{3} \right)$ with $i \in \{0, 1\}$ and $j \in \{0, 1, 2\}$. These are $6$ points. @exr:mps-det-preimages shows that $T$ takes each value $\lvert \det A \rvert$ times.
 :::
 
 ::: figure fig:mps-cat {fig=n16-mps-cat width=0.95}
-The cat map. Left: the image of the unit square under the matrix, cut by the lines of the integer grid into four pieces. Right: the same pieces after reduction modulo $1$. They fill the unit square, and each point is covered once.
+The cat map. Left: the image of the unit square under the matrix, cut by the integer grid into four pieces. Right: the pieces modulo $1$ fill the unit square, and each point is covered once.
 :::
 
 ::: check chk:mps-torus

@@ -12,7 +12,7 @@ $$ \mathcal{L} g(y) = \sum_{Tx = y} \frac{g(x)}{\lvert T'(x) \rvert} , $$ {#eq:m
 where $x$ runs through the preimages of $y$ in $\bigcup_j I_j$.
 :::
 
-The factor $1 / \lvert T'(x) \rvert$ is there since $T$ stretches a short interval at $x$ by $\lvert T'(x) \rvert$, and its mass is spread over the longer interval.
+The map stretches a short interval at $x$ by the factor $\lvert T'(x) \rvert$, so its density is divided by this number.
 
 ::: proposition prop:mps-transfer (Transfer operator and invariant densities)
 Let $f, g, \rho$ be measurable functions on $I$ with values in $[0, \infty)$.
@@ -31,11 +31,9 @@ where $x_j(y)$ is the preimage of $y$ in $I_j$. Add these equations. All terms a
 The measure $\rho \, dm$ may be infinite in part 2. If $\int \rho \, dm = 1$, we get a system.
 
 ::: example ex:mps-logistic (The logistic map, in two ways)
-Let $Tx = 4x(1 - x)$ on $(0, 1)$ and $0 < y < 1$. The preimages of $y$ are $x = \frac12 (1 \pm \sqrt{1 - y})$, and at both $\lvert T'(x) \rvert = 4 \lvert 1 - 2x \rvert = 4 \sqrt{1 - y}$ and $x(1 - x) = \frac{y}{4}$. For
-$$ \rho(x) = \frac{1}{\pi \sqrt{x(1 - x)}} $$ {#eq:mps-logistic}
-both preimages have $\rho(x) = \frac{2}{\pi \sqrt{y}}$. So $\mathcal{L}\rho(y) = 2 \cdot \frac{2}{\pi \sqrt y} \cdot \frac{1}{4 \sqrt{1 - y}} = \rho(y)$.
+Let $Tx = 4x(1 - x)$ on $(0, 1)$ and $0 < y < 1$. The preimages of $y$ are $x = \frac12 (1 \pm \sqrt{1 - y})$, and at both $\lvert T'(x) \rvert = 4 \lvert 1 - 2x \rvert = 4 \sqrt{1 - y}$ and $x(1 - x) = \frac{y}{4}$. Let $\rho(x) = \frac{1}{\pi \sqrt{x(1 - x)}}$. Then $\rho(x) = \frac{2}{\pi \sqrt{y}}$ at both preimages. So $\mathcal{L}\rho(y) = 2 \cdot \frac{2}{\pi \sqrt y} \cdot \frac{1}{4 \sqrt{1 - y}} = \rho(y)$.
 
-The second way explains the formula. The [[tent-map|tent map]] $x \mapsto 1 - \lvert 1 - 2x \rvert$ keeps $m$, since each interval has two preimages of half its length. By @prop:orb-tent-logistic the function $\psi(x) = \sin^2(\pi x / 2)$ satisfies $\psi \circ \text{tent} = T \circ \psi$. So $T$ keeps $\psi_* m$. The density of $\psi_* m$ is the derivative of $\psi^{-1}(t) = \frac{2}{\pi} \arcsin \sqrt t$, and this is $\rho(t)$. N10 finds the same density for its invariant integral (@prop:erg-logistic-density).
+The second way explains the formula. The [[tent-map|tent map]] $x \mapsto 1 - \lvert 1 - 2x \rvert$ keeps $m$, since each interval has two preimages of half its length. By @prop:orb-tent-logistic the function $\psi(x) = \sin^2(\pi x / 2)$ satisfies $\psi \circ \text{tent} = T \circ \psi$. So $T$ keeps $\psi_* m$. The density of $\psi_* m$ is the derivative of $\psi^{-1}(t) = \frac{2}{\pi} \arcsin \sqrt t$, and this is $\rho(t)$. See also @prop:erg-logistic-density.
 :::
 
 ::: example ex:mps-gauss (The Gauss map)
@@ -45,18 +43,16 @@ So $\rho$ is invariant, and $\int_0^1 \rho \, dm = 1$. Chapter 6 uses this densi
 :::
 
 ::: example ex:mps-golden (The golden map)
-Let $\varphi = \frac{1 + \sqrt 5}{2}$, so $\varphi^2 = \varphi + 1$ and $\frac{1}{\varphi} = \varphi - 1$. The map $Tx = \varphi x \bmod 1$ sends $(0, \frac1\varphi)$ onto $(0, 1)$, and $(\frac1\varphi, 1)$ onto $(0, \frac1\varphi)$. We look for a density with the value $a$ on the first interval and $b$ on the second. A point $y < \frac1\varphi$ has a preimage in each interval, and a point $y > \frac1\varphi$ has one, in the first. So $\mathcal{L}\rho = \rho$ says
-$$ \frac{a + b}{\varphi} = a , \qquad \frac{a}{\varphi} = b . $$
-Both equations say $a = \varphi b$. The total mass $\frac{a}{\varphi} + b \left( 1 - \frac1\varphi \right) = b \left( 1 + \frac{1}{\varphi^2} \right)$ is $1$. This gives
+Let $\varphi = \frac{1 + \sqrt 5}{2}$, so $\varphi^2 = \varphi + 1$ and $\frac{1}{\varphi} = \varphi - 1$. The map $Tx = \varphi x \bmod 1$ sends $(0, \frac1\varphi)$ onto $(0, 1)$, and $(\frac1\varphi, 1)$ onto $(0, \frac1\varphi)$. We look for a density with the value $a$ on the first interval and $b$ on the second. A point $y < \frac1\varphi$ has a preimage in each interval, and a point $y > \frac1\varphi$ has one, in the first. So $\mathcal{L}\rho = \rho$ says $\frac{a + b}{\varphi} = a$ and $\frac{a}{\varphi} = b$. Both equations say $a = \varphi b$. The total mass $\frac{a}{\varphi} + b \left( 1 - \frac1\varphi \right) = b \left( 1 + \frac{1}{\varphi^2} \right)$ is $1$. This gives
 $$ a = \frac{5 + 3 \sqrt 5}{10} = 1.1708\ldots , \qquad b = \frac{5 + \sqrt 5}{10} = 0.7236\ldots . $$ {#eq:mps-golden}
-The first interval has the measure $\frac{a}{\varphi} = b = 0.7236\ldots$. So in a long orbit we expect a share of about $72.4$ percent of the points in $(0, \frac1\varphi)$, and not the share $\frac1\varphi = 0.618\ldots$ of its length.
+The first interval has the measure $\frac{a}{\varphi} = b = 0.7236\ldots$. Its length is only $\frac1\varphi = 0.6180\ldots$.
 :::
 
 ::: figure fig:mps-densities {fig=n16-mps-densities width=1.0}
 Three invariant densities (curves) and the histograms of one orbit of $2 \cdot 10^5$ points for each map. Left: the logistic map. Middle: the Gauss map. Right: the golden map.
 :::
 
-@fig:mps-densities shows that the histogram of an orbit follows the invariant density. Chapter 3 proves this for almost every orbit. The measure can also be infinite. Boole's map $Tx = x - \frac1x$ on the line keeps Lebesgue measure $m$, since $\mathcal{L} 1 = 1$ (@exr:mps-boole). It is not a system in our sense, since $m(\mathbb{R}) = \infty$.
+@fig:mps-densities shows that the histogram of an orbit follows the invariant density. Chapter 3 proves this for almost every orbit. Boole's map $Tx = x - \frac1x$ on the line keeps Lebesgue measure $m$, since $\mathcal{L} 1 = 1$ (@exr:mps-boole).
 
 ::: check chk:mps-density
 1. Find $\mathcal{L}1$ for the doubling map and for $x \mapsto x^2$ on $(0, 1)$.

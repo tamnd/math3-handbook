@@ -4,9 +4,7 @@ title: Shifts
 
 Throw a coin again and again and write down the results. When one day has passed, the list starts one place later, and its law is the same. This is a measure-preserving map.
 
-Let $\Sigma_k$ be the space of the sequences $x = (x_0, x_1, x_2, \dots)$ with symbols in $\{0, \dots, k - 1\}$. Let $\Sigma_k^{\pm}$ be the space of the two-sided sequences $(x_i)_{i \in \mathbb{Z}}$. The [[shift-map|shift]] is $(\sigma x)_i = x_{i+1}$ on both. For a word $w = w_0 w_1 \dots w_{n-1}$ the [[cylinder-set|cylinder]] is
-$$ [w] = \{ x : x_0 = w_0 , \dots , x_{n-1} = w_{n-1} \} . $$
-Both spaces are compact and metric. In $\Sigma_k$ two cylinders are disjoint, or one contains the other. So the cylinders and $\emptyset$ form a π-system, and they generate the Borel sets.
+Let $\Sigma_k$ be the space of the sequences $x = (x_0, x_1, x_2, \dots)$ with symbols in $\{0, \dots, k - 1\}$. Let $\Sigma_k^{\pm}$ be the space of the two-sided sequences $(x_i)_{i \in \mathbb{Z}}$. The [[shift-map|shift]] is $(\sigma x)_i = x_{i+1}$ on both. For a word $w = w_0 w_1 \dots w_{n-1}$ the [[cylinder-set|cylinder]] $[w]$ is the set of the $x$ with $x_i = w_i$ for $0 \le i < n$. Both spaces are compact and metric. In $\Sigma_k$ two cylinders are disjoint, or one contains the other. So the cylinders and $\emptyset$ form a π-system, and they generate the Borel sets.
 
 ::: lemma lem:mps-cylinders (A measure from the values of cylinders)
 Let $c(w) \ge 0$ be a number for each word $w$ of length at least $1$, with
@@ -35,7 +33,7 @@ $$ \mu_{p,P}[w] = p_{w_0} P_{w_0 w_1} P_{w_1 w_2} \cdots P_{w_{n-2} w_{n-1}} . $
 Let $\pi$ be a stationary law, $\pi P = \pi$. The system $(\Sigma_k, \mu_{\pi,P}, \sigma)$ is the **Markov shift** of $P$ and $\pi$.
 :::
 
-This is the law of the Markov chain with the first law $p$ and the transition matrix $P$. If each row of $P$ is $p$, it is the Bernoulli shift of $p$. An irreducible matrix $P$ has exactly one stationary law, and all its entries are positive (@thm:stationary-exists-unique). In A1 the columns of a stochastic matrix add to $1$, and a steady state satisfies $P \mathbf{q} = \mathbf{q}$ (@def:steady-state). To compare the two books, transpose the matrix.
+This is the law of the Markov chain with the first law $p$ and the transition matrix $P$. If each row of $P$ is $p$, it is the Bernoulli shift of $p$. An irreducible matrix $P$ has exactly one stationary law, and all its entries are positive (@thm:stationary-exists-unique). In A1 the columns of a stochastic matrix add to $1$ (@def:steady-state), so its matrices are the transposes of ours.
 
 ::: theorem thm:mps-stationary (Stationary laws and invariant laws)
 Let $P$ be a stochastic matrix and $p$ a probability vector. The shift keeps $\mu_{p,P}$ exactly if $pP = p$.
@@ -48,7 +46,7 @@ If $pP = p$, the sum in brackets is $p_{w_0}$ and the right side is $\mu_{p,P}[w
 :::
 
 ::: example ex:mps-markov (Two states)
-Let $P$ have the rows $(0.9, 0.1)$ and $(0.5, 0.5)$. The equation $\pi P = \pi$ gives $0.1 \, \pi_0 = 0.5 \, \pi_1$, so $\pi = (\frac56, \frac16)$. The cylinder of $010$ has the measure $\frac56 \cdot \frac1{10} \cdot \frac12 = \frac1{24}$. A symbol is $0$ with the frequency $\frac56$, but after a $1$ it is $0$ with the probability $\frac12$ only. @fig:mps-markov shows all words of length $3$.
+Let $P$ have the rows $(0.9, 0.1)$ and $(0.5, 0.5)$. The equation $\pi P = \pi$ gives $0.1 \, \pi_0 = 0.5 \, \pi_1$, so $\pi = (\frac56, \frac16)$. The cylinder of $010$ has the measure $\frac56 \cdot \frac1{10} \cdot \frac12 = \frac1{24}$. @fig:mps-markov shows all words of length $3$.
 
 ```go file=examples/N16/systems/systems.go region=cylinder
 // Cylinder returns the measure of the cylinder [w] of the Markov shift.
@@ -63,7 +61,7 @@ func Cylinder(pi []float64, p [][]float64, w []int) float64 {
 :::
 
 ::: figure fig:mps-markov {fig=n16-mps-markov width=0.95}
-The chain of @ex:mps-markov. Left: its graph with the transition probabilities. Right: the unit square, cut into the cylinders of length $3$. The width of a column is the measure of the first symbol, and the area of a box is the measure of its cylinder.
+The chain of @ex:mps-markov. Left: its graph with the transition probabilities. Right: the unit square, cut into the cylinders of length $3$. The area of a box is the measure of its cylinder.
 :::
 
 ## From coins to the doubling map
@@ -78,7 +76,7 @@ Let $\mu$ be the measure of the one-sided Bernoulli shift of $(\frac12, \frac12)
 From $2 \sum_i x_i 2^{-i-1} = x_0 + \sum_i x_{i+1} 2^{-i-1}$ we get $T(h(x)) = h(\sigma x)$. Let $J = [a 2^{-n}, (a+1) 2^{-n})$ with $0 \le a < 2^n$, and let $w$ be the word of the $n$ binary digits of $a$. The set $h^{-1}(J)$ differs from $[w]$ in at most two sequences, and single sequences have the measure $0$. So $\mu(h^{-1}J) = 2^{-n} = m(J)$. These intervals and $\emptyset$ form a π-system that generates the Borel sets, and @prop:mps-pi-system gives $h_*\mu = m$. A point with two binary expansions is of the form $a / 2^n$, and both its expansions are constant from some place on.
 :::
 
-So the doubling map and the coin shift are the same system up to null sets. Chapter 9 calls such systems isomorphic. A statement on coins is now a statement on binary digits.
+So the doubling map and the coin shift are the same system up to null sets. Chapter 9 calls such systems isomorphic.
 
 ::: check chk:mps-shifts
 1. Find $\mu_{p,P}(\sigma^{-1}[0])$ for the matrix of @ex:mps-markov and $p = (1, 0)$.

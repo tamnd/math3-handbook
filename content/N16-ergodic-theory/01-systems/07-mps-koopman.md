@@ -2,7 +2,7 @@
 title: The operator of a system
 ---
 
-A map $T$ can be complicated, but $f \mapsto f \circ T$ is linear. So the tools of N7 apply to it. In this section $L^2 = L^2(X, \mu)$ has complex functions and the inner product $\langle f, g \rangle = \int f \overline{g} \, d\mu$.
+The map $f \mapsto f \circ T$ is linear, whatever $T$ is. In this section $L^2 = L^2(X, \mu)$ has complex functions and the inner product $\langle f, g \rangle = \int f \overline{g} \, d\mu$.
 
 ::: definition def:mps-koopman (Koopman operator)
 The **Koopman operator** of the system $(X, \mathcal{B}, \mu, T)$ is $U_T : L^2 \to L^2$, $U_T f = f \circ T$.
@@ -21,16 +21,16 @@ The first and the third operator permute the basis of the waves up to factors of
 2. If $(X, \mathcal{B}, \mu)$ is standard and $U_T$ is unitary, then $T$ is invertible modulo null sets.
 :::
 
-Part 2 has to build the inverse map from an operator. It needs a lemma on inverses.
+For part 2 we need a lemma on inverses.
 
 ::: lemma lem:mps-inverse (Measurable inverse)
-Let $X_0$ be a Borel subset of a compact metric space $K$, let $\mu$ be a finite measure on its Borel sets, and let $\theta : X_0 \to L$ be a Borel measurable one-to-one map to a compact metric space $L$. Then there is a Borel set $X_1 \subseteq X_0$ with $\mu(X_0 \setminus X_1) = 0$ such that $\theta(X_1)$ is a Borel set and $\theta^{-1} : \theta(X_1) \to X_1$ is Borel measurable.
+Let $X_0$ be a Borel subset of a compact metric space $K$, and let $\mu$ be a finite measure on its Borel sets. Let $\theta : X_0 \to L$ be a Borel measurable one-to-one map to a compact metric space $L$. Then there is a Borel set $X_1 \subseteq X_0$ with $\mu(X_0 \setminus X_1) = 0$ such that $\theta(X_1)$ is a Borel set and $\theta^{-1} : \theta(X_1) \to X_1$ is Borel measurable.
 :::
 
 ::: proof
 Let $y_1, y_2, \dots$ be dense in $L$, and let $d$ be the metric of $L$. The map $\theta$ is continuous on a set $C$ if all functions $h_j(x) = d(\theta(x), y_j)$ are continuous on $C$. Indeed, let $x_n \to x$ in $C$ and choose $j$ with $h_j(x) < \varepsilon$. Then $h_j(x_n) < \varepsilon$ for large $n$, and $d(\theta(x_n), \theta(x)) < 2 \varepsilon$.
 
-Fix $n$. By @prop:rmk-lusin each $h_j$ equals a continuous function on $K$ outside a set of measure less than $2^{-n-j}$. So all $h_j$ are continuous on a Borel set whose complement in $X_0$ has a measure less than $2^{-n}$. By @thm:rmk-regular it contains a compact set $C_n$ with $\mu(X_0 \setminus C_n) < 2^{-n}$. Put $K_n = C_1 \cup \dots \cup C_n$. The map $\theta$ is continuous on $K_n$, since it is continuous on finitely many closed sets with this union. The set $X_1 = \bigcup_n K_n$ has full measure in $X_0$.
+Fix $n$. By @prop:rmk-lusin each $h_j$, with the value $0$ outside $X_0$, equals a continuous function on $K$ outside a set of measure less than $2^{-n-j}$. So all $h_j$ are continuous on a Borel set whose complement in $X_0$ has a measure less than $2^{-n}$. By @thm:rmk-regular it contains a compact set $C_n$ with $\mu(X_0 \setminus C_n) < 2^{-n}$. Put $K_n = C_1 \cup \dots \cup C_n$. The map $\theta$ is continuous on $K_n$, since it is continuous on finitely many closed sets with this union. The set $X_1 = \bigcup_n K_n$ has full measure in $X_0$.
 
 Let $F \subseteq K$ be closed. Then $\theta(F \cap X_1) = \bigcup_n \theta(F \cap K_n)$ is a countable union of compact sets, so it is a Borel set. For $F = K$ this is the first claim. The set $\theta(F \cap X_1)$ is the preimage of $F \cap X_1$ under $\theta^{-1}$, and the sets $F \cap X_1$ generate the Borel sets of $X_1$. So $\theta^{-1}$ is measurable.
 :::

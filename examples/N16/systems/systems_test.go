@@ -118,10 +118,10 @@ func TestGolden(t *testing.T) {
 }
 
 func TestBetaMaps(t *testing.T) {
-	for _, c := range []struct{ beta, zero, one, err float64 }{
-		{1.5, 1.5510, 0.5170, 1e-4},
-		{1.8, 1.2317, 0.5474, 2e-3},
-		{math.Pi, 1.3231, 0.9019, 1e-3},
+	for _, c := range []struct{ beta, zero, one, err, half, orbit float64 }{
+		{1.5, 1.5510, 0.5170, 1e-4, 0.6657, 0.6659},
+		{1.8, 1.2317, 0.5474, 2e-3, 0.5979, 0.5982},
+		{math.Pi, 1.3231, 0.9019, 1e-3, 0.5482, 0.5486},
 	} {
 		density, jumps := Parry(c.beta, 60)
 		near(t, "density at 0", density(0), c.zero, 5e-5)
@@ -132,6 +132,7 @@ func TestBetaMaps(t *testing.T) {
 		for _, v := range cells[:512] {
 			mass += v / 1024
 		}
-		near(t, "share of [0, 1/2)", Share(c.beta, 0.1234, 0.5, 1000000), mass, 5e-3)
+		near(t, "measure of [0, 1/2)", mass, c.half, 5e-4)
+		near(t, "share of [0, 1/2)", Share(c.beta, 0.1234, 0.5, 1000000), c.orbit, 5e-5)
 	}
 }

@@ -36,7 +36,7 @@ So $\lVert f \circ T \rVert_p = \lVert f \rVert_p$ for $1 \le p \le \infty$. If 
 
 ## Standard spaces
 
-Most theorems of this book hold for every probability space. Some need points that measurable sets can separate, and compact sets.
+Most theorems of this book hold for every probability space. Some need more structure.
 
 ::: definition def:mps-standard (Standard space)
 A **standard probability space** is $(X, \mathcal{B}, \mu)$, where $X$ is a Borel subset of a compact metric space $K$, $\mathcal{B}$ is the family of the Borel sets of $X$, and $\mu$ is a probability on $\mathcal{B}$. A space that a bijection, measurable in both directions, turns into such a space is also standard. A system on a standard probability space is a standard system.
@@ -50,8 +50,6 @@ The interval $[0, 1)$ and the torus are standard. So is $\mathbb{R}$ with a prob
 Our σ-algebra is not completed. A subset of a null set need not be in $\mathcal{B}$.
 
 ## Invertible systems
-
-A null set does not count, so it must not decide if a map is invertible.
 
 ::: definition def:mps-invertible (Invertible system)
 A system $(X, \mathcal{B}, \mu, T)$ is invertible modulo null sets, for short *invertible*, if there is an $X' \in \mathcal{B}$ with $\mu(X') = 1$ such that $T$ maps $X'$ one-to-one onto $X'$ and the inverse $X' \to X'$ is measurable.

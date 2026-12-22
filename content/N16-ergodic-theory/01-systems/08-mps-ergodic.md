@@ -2,7 +2,7 @@
 title: Ergodic systems
 ---
 
-The rotation by $\frac13$ moves the set $E = [0, \frac16) \cup [\frac13, \frac12) \cup [\frac23, \frac56)$ onto itself. So a point of $E$ stays in $E$ for ever, and its complement does the same. The system consists of two smaller systems, each with half of the measure. A system that cannot be split in this way is the main object of this book.
+The rotation by $\frac13$ moves the set $E = [0, \frac16) \cup [\frac13, \frac12) \cup [\frac23, \frac56)$ onto itself. So a point of $E$ stays in $E$ for ever, and its complement does the same. The system consists of two smaller systems. This section studies the systems that cannot be split in this way.
 
 A set $A \in \mathcal{B}$ is [[invariant-set|invariant]] if $T^{-1}A = A$: a point is in $A$ exactly if its image is in $A$.
 
@@ -70,7 +70,7 @@ In the two-sided shift let $\varepsilon > 0$. By @lem:indep-approximation there 
 A product of two ergodic systems need not be ergodic. Let $\alpha$ be irrational. On $\mathbb{T}^2$ the map $R_\alpha \times R_\alpha$ keeps the difference $x - y$, so the function $e^{2 \pi i (x - y)}$ is invariant and not constant. Chapter 4 studies the systems whose product with each ergodic system is ergodic.
 :::
 
-These four systems come back in every part of the book.
+These four systems come back in all parts of the book.
 
 | System | Measure | Invertible | Ergodic |
 | --- | --- | --- | --- |
@@ -81,6 +81,6 @@ These four systems come back in every part of the book.
 
 ::: check chk:mps-ergodic
 1. Which maps of $\{1, \dots, n\}$ with the measure $\frac1n$ for each point are ergodic?
-2. Is the tent map ergodic? Use the function $c_n$ of its even extension, or its form on digits.
+2. Is the tent map ergodic? Write an invariant function as a series $\sum_{n \ge 0} a_n \cos(\pi n x)$.
 3. A Markov shift has the matrix $P = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$ and $\pi = (\frac12, \frac12)$. Find an invariant set of measure $\frac12$.
 :::
