@@ -38,7 +38,7 @@ $$ \lvert I_K(m) - h_K\kappa_Km\rvert \leq C\,m^{1-1/n} \qquad \text{for all } m
 Here $0 \leq 1 - \frac1n < 1$. So @thm:dzet-tauberian-easy applies with $c = h_K\kappa_K$ and $b = 1 - \frac1n$. The number $h_K\kappa_K$ is positive, and it is the right side of @eq:dzet-class-number-formula.
 :::
 
-@fig:dzet-parts shows where each factor comes from. The left side is built from the prime ideals. The right side contains the invariants of the field from Chapters 2 to 7.
+@fig:dzet-parts shows where each factor comes from. The left side is built from the prime ideals. The right side contains the invariants of the field from Chapters 1 to 7.
 
 ::: figure fig:dzet-parts {fig=t2-dzet-parts width=0.95}
 The factors of the residue of $\zeta_K$ at $s = 1$, each with its meaning and with the chapter where it is found.

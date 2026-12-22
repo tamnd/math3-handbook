@@ -9,7 +9,7 @@ How many points of a lattice lie in a large body? The first guess is the volume 
 The error comes from the boundary, so the boundary must not be too wild. For $x \in \mathbb{R}^n$ let $\lVert x \rVert$ be the Euclidean length.
 
 ::: definition def:dzet-lipschitz-boundary (Lipschitz boundary)
-A bounded set $D \subset \mathbb{R}^n$ has a **Lipschitz boundary** if finitely many maps $\varphi_1, \dots, \varphi_J \colon [0,1]^{n-1} \to \mathbb{R}^n$ have images that together contain the boundary $\partial D$, and if there is a constant $L$ with $\lVert \varphi_j(x) - \varphi_j(y) \rVert \leq L\lVert x - y \rVert$ for all $j$ and all $x, y$.
+A bounded set $D \subset \mathbb{R}^n$ has a **Lipschitz boundary** if finitely many maps $\varphi_1, \dots, \varphi_J \colon [0,1]^{n-1} \to \mathbb{R}^n$ have images that together contain the boundary $\partial D$. The maps must be Lipschitz maps: there is a constant $L$ with $\lVert \varphi_j(x) - \varphi_j(y) \rVert \leq L\lVert x - y \rVert$ for all $j$ and all $x, y$.
 :::
 
 For $n = 1$ the cube $[0,1]^0$ is one point, and the condition says that $\partial D$ is finite. A disc has a Lipschitz boundary with $J = 1$ and $\varphi_1(x) = (\cos 2\pi x, \sin 2\pi x)$. So does each polygon, with one map for each side.

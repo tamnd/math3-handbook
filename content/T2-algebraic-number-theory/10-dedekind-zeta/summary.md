@@ -24,4 +24,4 @@ title: Summary
 | $\chi^*$ | the primitive character behind $\chi$ | @sec:dzet-l-functions |
 | $L(s, \chi)$ | the Dirichlet L-function of $\chi$ | @sec:dzet-l-functions |
 | $G_d(k)$ | the Gauss sum of $\chi_d$ | @sec:dzet-quadratic |
-| $\Lambda_K(s)$ | $\zeta_K(s)$ with its factors for the embeddings | @sec:dzet-functional-equation |
+| $\Lambda_K(s)$ | the completed Dedekind zeta function of $K$ | @sec:dzet-functional-equation |

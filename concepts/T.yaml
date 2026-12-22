@@ -2210,3 +2210,4 @@
     vi: [các mật độ Dirichlet]
   home: T2/10-dedekind-zeta/08-dzet-density
   prerequisites: [dirichlet-series, prime-number]
+  mathlib: NumberField.Set.HasDirichletDensity

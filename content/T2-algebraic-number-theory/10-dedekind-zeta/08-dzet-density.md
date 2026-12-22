@@ -50,12 +50,12 @@ Let $K$ be a Galois extension of $\mathbb{Q}$ of degree $n$. The primes that spl
 Finitely many primes ramify in $K$ (@thm:ramk-discriminant). For the other primes all residue degrees over $p$ are equal, because $K$ is Galois (@thm:ramk-transitive), and $efg = n$ with $e = 1$. So $n_1(p) = n$ if $p$ splits completely, and $n_1(p) = 0$ otherwise. By @lem:dzet-degree-one the sum of $p^{-s}$ over the primes that split completely is $\frac1n\log\frac{1}{s-1} + O(1)$.
 :::
 
-::: figure fig:dzet-density {fig=t2-dzet-density width=0.85}
-The share of the primes that split completely among the first $N$ primes, for $N \leq 10000$: in $\mathbb{Q}(i)$, in $\mathbb{Q}(\zeta_5)$ and in the splitting field of $x^3 - 2$. The dashed lines are $\frac12$, $\frac14$ and $\frac16$.
-:::
-
 ::: example ex:dzet-shares (Three fields)
 Among the first $10000$ primes, $4984$ split completely in $\mathbb{Q}(i)$, $2484$ in $\mathbb{Q}(\zeta_5)$, and $1634$ in the splitting field of $x^3 - 2$ (@fig:dzet-density). The degrees are $2$, $4$ and $6$. For the third field no congruence describes these primes (@prop:ramk-no-congruence).
+:::
+
+::: figure fig:dzet-density {fig=t2-dzet-density width=0.85}
+The share of the primes that split completely among the first $N$ primes, for $N \leq 10000$: in $\mathbb{Q}(i)$, in $\mathbb{Q}(\zeta_5)$ and in the splitting field of $x^3 - 2$. The dashed lines are $\frac12$, $\frac14$ and $\frac16$.
 :::
 
 ## The primes determine the field

@@ -98,7 +98,7 @@ The right side is not bounded for $s \to 1$. A finite sum would be bounded.
 The main term is the same for each class $a$. So no class is preferred, and @fig:dzet-progressions shows this for $m = 20$. That the numbers of primes up to $x$ in the classes are equal in the limit is a deeper theorem, proved by de la Vallée Poussin [@vallee1896].
 
 ::: figure fig:dzet-progressions {fig=t2-dzet-progressions width=0.85}
-The $1227$ primes below $10000$ other than $2$ and $5$, in the eight classes modulo $20$ that are prime to $20$. The dashed line is the mean $1227/8$. Each class ends in its own way: the primes that end in $7$ are those of the classes $7$ and $17$.
+The $1227$ primes below $10000$ other than $2$ and $5$, in the eight classes modulo $20$ that are prime to $20$. The dashed line is the mean $1227/8$. The primes that end in $7$ are those of the classes $7$ and $17$.
 :::
 
 ::: check chk:dzet-l-functions
