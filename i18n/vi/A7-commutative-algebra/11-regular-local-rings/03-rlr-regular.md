@@ -2,7 +2,7 @@
 title: "Vành địa phương chính quy"
 label: sec:rlr-regular
 source: content/A7-commutative-algebra/11-regular-local-rings/03-rlr-regular.md
-source_hash: "9ab88330"
+source_hash: "89502b41"
 translator: agent
 reviewed_by: ""
 ---

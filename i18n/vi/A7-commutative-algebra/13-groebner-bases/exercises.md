@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/13-groebner-bases/exercises.md
-source_hash: "515a2a72"
+source_hash: "368836f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Cho $I = (y - x^2, z - x^3)$. Tìm các hạng tử cao nhất của hai phần 
 Cố định một thứ tự đơn thức và một iđêan $I$ của $P$, và cho $W$ là không gian con trên $k$ sinh bởi các đơn thức chuẩn.
 
 1. Chứng minh rằng $P = I \oplus W$, và phần dư modulo $I$ là phép chiếu của $P$ lên $W$. Vậy nó $k$-tuyến tính theo $f$. Chứng minh thêm rằng $fg$ và tích các phần dư của $f$ và $g$ có cùng phần dư.
-2. Cho $G$ là một tập hữu hạn các phần tử khác không của $I$. Giả sử mọi $f \in I$ có phần dư $0$ khi chia cho $G$, với một thứ tự nào đó của $G$. Chứng minh rằng $G$ là một cơ sở Gröbner của $I$.
+2. Cho $G$ là một tập hữu hạn các phần tử khác không của $I$. Giả sử mọi $f \in I$ có phần dư $0$ khi chia cho $G$, với một thứ tự nào đó của $G$, có thể phụ thuộc vào $f$. Chứng minh rằng $G$ là một cơ sở Gröbner của $I$.
 :::
 
 ::: exercise exr:grob-s-pair {level=2}

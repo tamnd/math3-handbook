@@ -1,7 +1,7 @@
 ---
 title: "Khử biến"
 source: content/A7-commutative-algebra/13-groebner-bases/06-grob-elimination.md
-source_hash: "47b20ec9"
+source_hash: "015a8c8c"
 translator: agent
 reviewed_by: ""
 ---

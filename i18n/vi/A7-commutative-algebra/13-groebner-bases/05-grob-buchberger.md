@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Buchberger"
 source: content/A7-commutative-algebra/13-groebner-bases/05-grob-buchberger.md
-source_hash: "d229a213"
+source_hash: "d30155eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ Cố định một thứ tự đơn thức, và cho $f_1, \dots, f_s \in P$. Cho
 
 ## Cơ sở rút gọn
 
-Một cơ sở Gröbner không phải là duy nhất, vì ta có thể thêm vào bất kỳ phần tử nào khác của $I$. Trong số đó, có một cơ sở được xác định bởi $I$ và thứ tự.
+Một cơ sở Gröbner không phải là duy nhất, vì ta có thể thêm vào bất kỳ phần tử khác không nào khác của $I$. Trong số đó, có một cơ sở được xác định bởi $I$ và thứ tự.
 
 ::: definition def:grob-reduced (Cơ sở Gröbner rút gọn)
 Một cơ sở Gröbner $G$ là một **cơ sở Gröbner rút gọn** khi $\mathrm{LC}(g) = 1$ với mọi $g \in G$, và không hạng tử nào của $g$ chia hết cho $\mathrm{LM}(g')$ với bất kỳ $g' \in G$ nào mà $g' \ne g$.

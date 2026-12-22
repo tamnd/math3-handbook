@@ -1,7 +1,7 @@
 ---
 title: "Các họ phẳng"
 source: content/A7-commutative-algebra/12-flatness/08-flt-families.md
-source_hash: "8fca758e"
+source_hash: "a6808239"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Các phép kiểm thử trong `examples/A7/flatness` có ba môđun nhỏ. Ma tr
 
 ::: example ex:flt-families (Bốn họ trên một đường thẳng)
 1. Cho $f \in k[x, y]$ là một đa thức khác hằng, và gửi $t$ thành $f$. Khi đó $k[t] \to k[x, y]$ phẳng. Thật vậy, $k[x, y]$ là một miền nguyên và $k[t] \to k[x, y]$ là đơn ánh, vì $f$ siêu việt trên $k$. Vậy không có xoắn. Các thớ là các đường cong $f = c$. Với $f = xy$, đây là họ của @sec:flt-opening.
-2. Đồng cấu $k[x] \to k[x, y]/(xy)$ không phẳng, vì $x \cdot y = 0$ và $y \neq 0$. Thớ trên $x = a$ là $k[y]/(ay)$, một điểm khi $a \neq 0$ và một đường thẳng khi $a = 0$. Hai trục là một thành viên của họ phẳng $xy = t$, nhưng chúng không phải là một họ phẳng trên trục $x$.
+2. Đồng cấu $k[x] \to k[x, y]/(xy)$ không phẳng, vì $x \cdot y = 0$ và $y \neq 0$. Thớ trên $x = a$ là $k[y]/(ay)$, một điểm khi $a \neq 0$ và một đường thẳng khi $a = 0$. Hai trục là một thành viên của họ phẳng $xy = t$, nhưng trên trục $x$ thì chúng không phải là một họ phẳng.
 3. Trong họ $k[t] \to k[x, t]/(x^2 - t)$, vành là tự do với cơ sở $1, x$. Thớ trên $t = c$ là $k[x]/(x^2 - c)$. Trong đặc số khác $2$ và với $k$ đóng đại số, nó gồm hai điểm khi $c \ne 0$. Khi $c = 0$ nó là một điểm với vành thớ $k[x]/(x^2)$, vẫn có số chiều $2$ trên $k$. Trong đặc số $2$ mọi thớ đều thuộc loại này, vì $x^2 - c = (x - \sqrt{c})^2$. Một họ phẳng bảo toàn số đếm này khi các điểm nhập lại với nhau.
 4. Bản đồ của phép nổ @eq:flt-blow-up có một đáy với chiều $2$. Ở đây xoắn không phải là một phép thử: $k[x, u]$ là một miền nguyên chứa $k[x, xu]$, nên nó không xoắn trên $k[x, y]$. Nó vẫn không phẳng, theo công thức chiều (@ex:flt-dimension).
 :::

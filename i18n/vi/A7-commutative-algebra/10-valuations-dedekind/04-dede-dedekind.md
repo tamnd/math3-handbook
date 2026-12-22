@@ -1,7 +1,7 @@
 ---
 title: "Miền Dedekind"
 source: content/A7-commutative-algebra/10-valuations-dedekind/04-dede-dedekind.md
-source_hash: "d1681bfe"
+source_hash: "b7df5475"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Theo @thm:intx-finite-closure, $B$ là một $A$-môđun hữu hạn sinh và l�
 Với $A = \mathbb{Z}$, điều này chứng minh điều Chương 5 đã báo trước: vành các số nguyên $\mathcal{O}_L$ của mọi trường số $L$ là một miền Dedekind. Với $A = k[x]$, nó cho vành tọa độ của nhiều đường cong (@exr:dede-hyperelliptic).
 
 ::: remark rem:dede-inseparable (Các mở rộng không tách được)
-Chứng minh trên chỉ dùng tính tách được thông qua @thm:intx-finite-closure. Với một mở rộng hữu hạn $L/K$ bất kỳ, trong đó $A$ không phải là trường, chọn $b_1, \dots, b_n \in B$ sinh ra $L$ trên $K$. Vành $A' = A[b_1, \dots, b_n]$ là một $A$-môđun hữu hạn sinh. Vậy nó là một miền nguyên Noether có số chiều $1$ với trường các thương $L$, và $B$ là bao đóng nguyên của nó. Định lý của Krull và Akizuki, mà ta không chứng minh và không dùng ở nơi khác, nói rằng bao đóng nguyên của một miền nguyên Noether có số chiều $1$ là vành Noether có số chiều $1$ [@swansonhuneke2006, Theorem 4.9.2]. Vậy $B$ là một miền Dedekind. Khi không có tính tách được, $B$ không nhất thiết là một $A$-môđun hữu hạn sinh.
+Chứng minh trên chỉ dùng tính tách được thông qua @thm:intx-finite-closure. Với một mở rộng hữu hạn $L/K$ bất kỳ, trong đó $A$ không phải là trường, chọn $b_1, \dots, b_n \in B$ sinh ra $L$ trên $K$. Vành $A' = A[b_1, \dots, b_n]$ là một $A$-môđun hữu hạn sinh. Vậy nó là một miền nguyên Noether có số chiều $1$ với trường các thương $L$, và $B$ là bao đóng nguyên của nó. Định lý của Krull và Akizuki, mà ta không chứng minh và chỉ dùng trong nhận xét này, nói rằng bao đóng nguyên của một miền nguyên Noether có số chiều $1$ là vành Noether có số chiều $1$ [@swansonhuneke2006, Theorem 4.9.2]. Vậy $B$ là một miền Dedekind. Khi không có tính tách được, $B$ không nhất thiết là một $A$-môđun hữu hạn sinh.
 :::
 
 ::: check chk:dede-dedekind

@@ -1,7 +1,7 @@
 ---
 title: "Môđun trên một miền Dedekind"
 source: content/A7-commutative-algebra/10-valuations-dedekind/07-dede-modules.md
-source_hash: "2b8cfdb8"
+source_hash: "11d215b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Với các iđêan phân khác không $I$ và $J$ của $R$, ta có $I \oplus J 
 :::
 
 ::: proof
-Nhân $J$ với một phần tử của $R$ chỉ thay hai vế bằng các môđun đẳng cấu, nên cho $J \subseteq R$. Theo @prop:dede-crt, có một $\lambda \in I^{-1}$ khác không với $v_{\mathfrak{p}}(\lambda) = v_{\mathfrak{p}}(I^{-1})$ với mọi iđêan nguyên tố $\mathfrak{p}$ chia hết $J$. Khi đó $I' = \lambda I$ là một iđêan của $R$, và không iđêan nguyên tố nào chia hết cả $I'$ và $J$. Vậy $I' + J = R$. Ánh xạ
+Nhân $J$ với một phần tử khác không của $R$ chỉ thay hai vế bằng các môđun đẳng cấu, nên cho $J \subseteq R$. Theo @prop:dede-crt, có một $\lambda \in I^{-1}$ khác không với $v_{\mathfrak{p}}(\lambda) = v_{\mathfrak{p}}(I^{-1})$ với mọi iđêan nguyên tố $\mathfrak{p}$ chia hết $J$. Khi đó $I' = \lambda I$ là một iđêan của $R$, và không iđêan nguyên tố nào chia hết cả $I'$ và $J$. Vậy $I' + J = R$. Ánh xạ
 $$ I' \oplus J \to R, \qquad (a, b) \mapsto a + b $$
 là toàn ánh, và hạt nhân của nó là $\{(c, -c) : c \in I' \cap J\} \cong I' \cap J$. Đây là $I'J$, vì hai iđêan nguyên tố cùng nhau. Vì $R$ tự do, dãy này chẻ ra, và $I \oplus J \cong I' \oplus J \cong R \oplus I'J \cong R \oplus IJ$.
 :::
