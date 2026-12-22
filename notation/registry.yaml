@@ -1844,6 +1844,8 @@ symbols:
         meaning: the span of the commutators ab - ba in an algebra A, as [A, A]
       - scope: A9
         meaning: the bracket [x, y] of two elements of a Lie algebra; for subspaces I and J, the span [I, J] of the brackets [x, y] with x in I and y in J
+      - scope: A10/10-grothendieck-spectral-sequence
+        meaning: 'the commutator of two elements of a group, and for two subgroups F and R the subgroup [F, R] that the commutators generate'
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -6965,6 +6967,9 @@ symbols:
     meaning: the s-dimensional Hausdorff measure on a metric space
     concept: hausdorff-measure
     volume: N6
+    local:
+      - scope: A10/10-grothendieck-spectral-sequence
+        meaning: 'the presheaf of the groups H^q(V, F) of a sheaf F'
   - latex: '\mathcal{H}^{.}_{.}'
     meaning: the Hausdorff sums H^s_delta, the least sums of (diam U_j)^s over covers by sets of diameter at most delta
     concept: hausdorff-measure
@@ -11935,6 +11940,19 @@ symbols:
   - latex: 'B_r^{p,q}'
     meaning: 'the subobject of the first page at (p, q) that is a coboundary before page r'
     concept: page-spectral-sequence
+    volume: A10
+  # A10 Homological Algebra, Chapter 10
+  - latex: '\operatorname{inf}'
+    meaning: 'the inflation from a quotient group to the group'
+    concept: inflation-restriction-sequence
+    volume: A10
+  - latex: '\check{C}^{.}(., .)'
+    meaning: 'the Čech cochains of an open cover with values in a presheaf'
+    concept: cech-complex-cover
+    volume: A10
+  - latex: '\check{H}^{.}(., .)'
+    meaning: 'the Čech cohomology of an open cover with values in a presheaf'
+    concept: cech-complex-cover
     volume: A10
   # A10 Homological Algebra, Chapter 2
   - latex: '\operatorname{cyl}(.)'
