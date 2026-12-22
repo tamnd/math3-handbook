@@ -1,7 +1,7 @@
 ---
 title: "Các hạch xác định dương"
 source: content/C5-data-analysis/11-kernel-methods/02-krn-kernels.md
-source_hash: "169423cb"
+source_hash: "5af3131c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Xuyên suốt mục này, $\mathcal{X}$ là một tập khác rỗng, tập các
 ::: definition def:krn-kernel (Hạch xác định dương)
 Một hàm $k \colon \mathcal{X} \times \mathcal{X} \to \mathbb{R}$ là một **hạch xác định dương** trên $\mathcal{X}$ nếu $k(x, y) = k(y, x)$ với mọi $x, y$, và nếu với mọi $n \ge 1$ và mọi điểm $x_1, \dots, x_n \in \mathcal{X}$, ma trận Gram $K \in \mathbb{R}^{n \times n}$ với $K_{ij} = k(x_i, x_j)$ là nửa xác định dương (@def:positive-semidefinite). Tức là, với mọi $c \in \mathbb{R}^n$,
 $$ c^{\mathsf T} K c = \sum_{i = 1}^n \sum_{j = 1}^n c_i c_j \, k(x_i, x_j) \ge 0 . $$ {#eq:krn-psd}
+:::
+
+::: lean def:krn-kernel
 :::
 
 Tên gọi này là một truyền thống. Các ma trận Gram chỉ cần nửa xác định dương, và một số tác giả nói hạch nửa xác định dương cho cùng khái niệm này. Với $n = 1$, định nghĩa cho $k(x, x) \ge 0$. Với $n = 2$, ma trận có định thức không âm, nên $k(x, y)^2 \le k(x, x) \, k(y, y)$, bất đẳng thức Cauchy-Schwarz của hạch.
@@ -33,6 +36,9 @@ Nếu $A, B \in \mathbb{R}^{n \times n}$ nửa xác định dương thì $A \cir
 Theo định lý phổ (@thm:spectral-real), $B = \sum_{l = 1}^n \mu_l v_l v_l^{\mathsf T}$ với các trị riêng $\mu_l \ge 0$ và các vectơ riêng trực chuẩn $v_l$. Khi đó $B_{ij} = \sum_l \mu_l v_{li} v_{lj}$, và với $c \in \mathbb{R}^n$
 $$ c^{\mathsf T} (A \circ B) c = \sum_{l = 1}^n \mu_l \sum_{i, j} (c_i v_{li}) A_{ij} (c_j v_{lj}) = \sum_{l = 1}^n \mu_l \, (c \circ v_l)^{\mathsf T} A \, (c \circ v_l) \ge 0 , $$
 vì mỗi $\mu_l \ge 0$ và mỗi dạng toàn phương của $A$ đều không âm.
+:::
+
+::: lean thm:krn-schur
 :::
 
 ::: proposition prop:krn-closure (Các quy tắc cho hạch)
@@ -57,6 +63,9 @@ Tính đối xứng là rõ ràng trong mỗi phần. Cố định các điểm 
 6. Gọi $F$ là ma trận đường chéo với các phần tử $f(x_i)$. Ma trận Gram là $F K_1 F$, và $c^{\mathsf T} F K_1 F c = (F c)^{\mathsf T} K_1 (F c) \ge 0$.
 :::
 
+::: lean prop:krn-closure
+:::
+
 Phần 1 với $\varphi(x) = x$ cho thấy hạch tuyến tính $\langle x, y \rangle$ trên $\mathbb{R}^p$ là xác định dương. Ma trận Gram của nó là ma trận Gram $X X^{\mathsf T}$ của Chương 1 (@def:dmx-gram). Cùng với các phần 2 và 5, hạch đa thức $(\langle x, y \rangle + r)^d$ là xác định dương với $r \ge 0$ và mỗi bậc $d$. Với $r = 0$ và $d = 2$ trong mặt phẳng, nó là tích trong của các đặc trưng $(x_1^2, \sqrt2 \, x_1 x_2, x_2^2)$, như @exr:krn-square-features cho thấy.
 
 ## Hạch Gauss
@@ -73,6 +82,9 @@ Với mỗi $\sigma > 0$, hạch Gauss @eq:krn-gaussian là một hạch xác đ
 Khai triển bình phương, $\lVert x - y \rVert^2 = \lVert x \rVert^2 - 2 \langle x, y \rangle + \lVert y \rVert^2$. Khi đó
 $$ k(x, y) = f(x) \, \exp\Big( \frac{\langle x, y \rangle}{\sigma^2} \Big) \, f(y) , \qquad f(x) = \exp\Big( -\frac{\lVert x \rVert^2}{2 \sigma^2} \Big) . $$
 Hàm $\langle x, y \rangle / \sigma^2$ là một bội dương của hạch tuyến tính, nên nó là một hạch theo các phần 1 và 2 của @prop:krn-closure. Hàm mũ của nó là một hạch theo phần 5, và các thừa số $f(x)$ và $f(y)$ giữ nguyên tính chất này theo phần 6.
+:::
+
+::: lean prop:krn-gaussian
 :::
 
 Chứng minh cho một ánh xạ đặc trưng có số chiều vô hạn. Chuỗi của hàm mũ có số hạng $\langle x, y \rangle^m / (\sigma^{2m} m!)$ với mỗi bậc $m$, một tích trong của các đơn thức bậc $m$, với các trọng số giảm nhanh theo bậc.
