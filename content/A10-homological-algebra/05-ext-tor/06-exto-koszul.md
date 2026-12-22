@@ -12,15 +12,13 @@ This is the [[koszul-complex|Koszul complex]] of the sequence, and the modules o
 
 Let $e_i$ be the generator of $K(x_i)$ in degree $-1$. For $S = \{i_1 < \dots < i_p\}$ let $e_S$ be the tensor product of the $e_i$ with $i \in S$ and of the generators $1$ of degree $0$ at the other places. These elements are a basis in degree $-p$. The signs of @def:chcx-tensor-complex give
 $$ d(e_S) = \sum_{j=1}^p (-1)^{j-1} x_{i_j}\, e_{S \setminus \{i_j\}} . $$ {#eq:exto-koszul-d}
-So the module in degree $-p$ is $\Lambda^p(R^n)$, with $e_S = e_{i_1} \wedge \dots \wedge e_{i_p}$ (@thm:talg-exterior-basis), and it is free of rank $\binom{n}{p}$. For $n = 2$ we get $d(e_{12}) = x_1e_2 - x_2e_1$, as in A6.
+So the module in degree $-p$ is $\Lambda^p(R^n)$, with $e_S = e_{i_1} \wedge \dots \wedge e_{i_p}$ (@thm:talg-exterior-basis), and it is free of rank $\binom{n}{p}$ (@fig:exto-koszul). For $n = 2$ we get $d(e_{12}) = x_1e_2 - x_2e_1$, as in A6.
 
 ::: figure fig:exto-koszul {fig=a10-exto-koszul width=0.95}
 The Koszul complex on two and on three elements. The vertices are the sets $S$, and an edge removes one element of $S$. The colored edges have the sign $-1$. Each square has an odd number of colored edges, so $d^2 = 0$.
 :::
 
-@fig:exto-koszul shows the complex as a square and as a cube.
-
-The first and the last homology modules are easy to find:
+The first and the last homology modules are
 $$ H_0(x_1, \dots, x_n; M) = M/(x_1, \dots, x_n)M, \qquad H_n(x_1, \dots, x_n; M) = \{m \in M : x_im = 0 \text{ for all } i\} . $$
 Each $x_i$ acts as $0$ on all homology modules. Indeed $d(e_i \wedge u) = x_iu - e_i \wedge du$, so $e_i \wedge -$ is a homotopy from the multiplication by $x_i$ to $0$.
 

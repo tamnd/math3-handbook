@@ -12,11 +12,11 @@ Apply two functors that belong to the group $\mathbb{Z}/4$.
 
 *Homomorphisms out of $\mathbb{Z}/4$.* The functor $\operatorname{Hom}(\mathbb{Z}/4, -)$ is left exact. We have $\operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}) = 0$, and $\operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}/6)$ has the two elements $0$ and $g$ with $g(1) = 3$. So $g$ does not lift to $\mathbb{Z}$. A surjection is lost, and the cokernel has two elements.
 
+@fig:exto-opening shows both. Are they the same two elements?
+
 ::: figure fig:exto-opening {fig=a10-exto-opening width=0.95}
 The two losses. Left: multiplication by $6$ on $\mathbb{Z}/4$, with the colored kernel. Right: the homomorphism $g\colon \mathbb{Z}/4 \to \mathbb{Z}/6$ has no lift to $\mathbb{Z}$, since $4y = 0$ forces $y = 0$.
 :::
-
-@fig:exto-opening shows both. Are they the same two elements?
 
 ## What the lost homomorphism builds
 
@@ -31,8 +31,6 @@ What is the group $E$? We have $y = 3u$ with $u \equiv a \bmod 2$. Each element 
 1. What comes to the left of $\mathbb{Z} \otimes N \to \mathbb{Z} \otimes N$, and what comes to the right of $\operatorname{Hom}(M, \mathbb{Z}/6)$? Chapter 4 gives the names: the left derived functors of $\otimes$ and the right derived functors of $\operatorname{Hom}$. They are Tor (@sec:exto-tor) and Ext (@sec:exto-ext). Both losses are the kernel of $6$ on a group $\mathbb{Z}/4$ (@ex:exto-opening).
 2. Two modules enter, and we may resolve the first or the second. Is the result the same?
 3. Does every element of $\operatorname{Ext}^1$ come from an extension, and what do the elements of $\operatorname{Ext}^n$ describe? The answers are in @sec:exto-extensions and @sec:exto-yoneda.
-
-Then the chapter applies both functors: to rings of polynomials (@sec:exto-koszul to @sec:exto-hilbert), and to complexes over a principal ideal domain (@sec:exto-kunneth).
 
 ::: check chk:exto-opening
 1. Replace $\mathbb{Z}/4$ by $\mathbb{Z}/5$. What are the two losses?

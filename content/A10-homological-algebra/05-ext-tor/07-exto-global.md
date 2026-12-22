@@ -20,7 +20,7 @@ We use left modules in the whole section.
 3. $\operatorname{gl.dim} \mathbb{Z}/4 = \infty$ by @ex:exto-tor-z4, and $\operatorname{gl.dim} k[x]/(x^2) = \infty$ by @ex:exto-algebras.
 :::
 
-Auslander proved that it is enough to test the cyclic modules.
+Auslander proved that the cyclic modules are enough.
 
 ::: theorem thm:exto-cyclic-test (Auslander's test)
 $\operatorname{gl.dim} R = \sup_I \operatorname{pd}(R/I)$, where $I$ runs through the left ideals of $R$.

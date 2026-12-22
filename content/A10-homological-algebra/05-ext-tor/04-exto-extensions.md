@@ -94,11 +94,11 @@ $$ \lambda''d_1y = [ihy,\ i'h'y] = i''(hy + h'y) . $$
 So $h'' = h + h'$, and the classes add. The class of $(E, -i, p)$ is $-c(\xi)$, since $-h$ takes the place of $h$. The rest follows from @thm:exto-extensions.
 :::
 
+@fig:exto-baer shows a sum. In general the Baer sum of $E_k$ and $E_{k'}$ in @eq:exto-ek is $E_{k + k'}$: we have $m(e, e') = (ku, k'u') \sim ((k + k')u, 0)$.
+
 ::: figure fig:exto-baer {fig=a10-exto-baer width=0.95}
 The Baer sum of two extensions of $\mathbb{Z}/3$ by $\mathbb{Z}/3$, both of the class $k = 1$. The pairs $(e, e')$ over the same element of $A$ form three blocks. The quotient identifies the pairs on a colored line. Three steps of $(e, e')$ lead to $(u, u) \sim (2u, 0)$, so the sum has $k = 2$.
 :::
-
-@fig:exto-baer shows a sum. In general the Baer sum of $E_k$ and $E_{k'}$ in @eq:exto-ek is $E_{k + k'}$: we have $m(e, e') = (ku, k'u') \sim ((k + k')u, 0)$.
 
 ::: algorithm alg:exto-baer (Baer sum of extensions of finite cyclic groups)
 Input: $m, n \geq 1$ and two extensions of $\mathbb{Z}/m$ by $\mathbb{Z}/n$, each given by its $k$ in @eq:exto-ek. Output: the $k$ of the Baer sum, found from the group $E''$.

@@ -37,11 +37,11 @@ All terms are in degrees $\leq 0$. Read the double complexes in the opposite cat
 If $Q$ is a projective resolution, $H_i(M \otimes_R Q)$ is $\operatorname{Tor}_i^R(M, N)$ by definition. So $H_i(P \otimes_R N) \cong \operatorname{Tor}_i^R(M, N)$ for every flat $P$. With this $P$ fixed, the first statement gives the claim for every flat $Q$. The morphisms in @eq:exto-tor-balance commute with lifts of homomorphisms of $M$ and $N$, so the isomorphisms are natural.
 :::
 
+In @fig:exto-balance the walk is a staircase. For $i = 1$ take a cycle in $P_1 \otimes N$. Lift it to $P_1 \otimes Q_0$, map it to $P_0 \otimes Q_0$, lift the result to $P_0 \otimes Q_1$, and map it to $M \otimes Q_1$.
+
 ::: figure fig:exto-balance {fig=a10-exto-balance width=0.95}
 The double complex $P_p \otimes_R Q_q$ with the two edges $P_p \otimes_R N$ and $M \otimes_R Q_q$. The rows and the columns are exact when we add the edges. So a class can walk from one edge to the other along a diagonal.
 :::
-
-In @fig:exto-balance the walk is a staircase. For $i = 1$ take a cycle in $P_1 \otimes N$. Lift it to $P_1 \otimes Q_0$, map it to $P_0 \otimes Q_0$, lift the result to $P_0 \otimes Q_1$, and map it to $M \otimes Q_1$.
 
 If $R$ is commutative, all $\operatorname{Tor}_i^R(M, N)$ are $R$-modules, and the swap of the factors gives $\operatorname{Tor}_i^R(M, N) \cong \operatorname{Tor}_i^R(N, M)$.
 

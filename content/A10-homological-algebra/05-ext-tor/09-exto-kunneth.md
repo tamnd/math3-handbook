@@ -24,11 +24,11 @@ The sequence $0 \to B^p \to Z^p \to H^p(C) \to 0$ is a flat resolution of $H^p(C
 *The splitting.* Let all $C^p$ be projective. Then $B^{p+1}$ is projective (@cor:exto-pid), so $C^p = Z^p \oplus L^p$ for a submodule $L^p$. Define $\rho\colon C \to H(C)$ as the projection to $Z^p$ followed by $Z^p \to H^p(C)$, where $H(C)$ has zero differentials. Then $\rho d = 0$, so $\rho$ is a morphism of complexes, and it induces the identity on cohomology. Take $\rho'\colon D \to H(D)$ in the same way. Then $\rho \otimes \rho'$ induces a map $H^n(C \otimes_R D) \to \bigoplus H^p(C) \otimes_R H^q(D)$ that splits the first map.
 :::
 
+With homology indices the Tor term of $H_n(C \otimes_R D)$ has $p + q = n - 1$ (@fig:exto-kunneth).
+
 ::: figure fig:exto-kunneth {fig=a10-exto-kunneth width=0.95}
 The two sums in the Künneth theorem for homology, with $C = D$ the complex of the projective plane. A dot at $(p, q)$ is the tensor product of $H_p$ and $H_q$, and it counts for $n = p + q$. A colored ring is their $\operatorname{Tor}_1$, and it counts for $n = p + q + 1$.
 :::
-
-With homology indices the Tor term of $H_n(C \otimes_R D)$ has $p + q = n - 1$.
 
 ::: example ex:exto-projective-planes (Two projective planes)
 Let $C$ be the complex $\mathbb{Z} \xrightarrow{2} \mathbb{Z} \xrightarrow{0} \mathbb{Z}$ in the homology degrees $2, 1, 0$. It computes the homology of the real projective plane: $H_0 = \mathbb{Z}$, $H_1 = \mathbb{Z}/2$ and $H_2 = 0$. In @fig:exto-kunneth we read
