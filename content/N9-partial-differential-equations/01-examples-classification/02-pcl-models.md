@@ -49,7 +49,7 @@ In the plane, $x^2 - y^2$ and $e^x \cos y$ are harmonic: the second derivatives 
 
 ## A map of equations
 
-Three more names occur often. Burgers' equation $u_t + u u_x = 0$ is a transport equation whose velocity is the unknown itself, and Chapter 10 shows that its solutions can break. The plate equation $u_{tt} + \Delta^2 u = 0$, with $\Delta^2 u = \Delta(\Delta u)$, has order $4$. The Schrödinger equation $i u_t + \Delta u = 0$ has complex solutions, with $|u|^2$ the density of a probability.
+Three more names occur often. Burgers' equation $u_t + u u_x = 0$ is a transport equation whose velocity is the unknown itself, and Chapter 10 shows that its solutions can break. The plate equation $u_{tt} + \Delta^2 u = 0$, with $\Delta^2 u = \Delta(\Delta u)$, has order $4$. The Schrödinger equation $i u_t + \Delta u = 0$ has complex solutions, with $|u|^2$ the density of a probability. @fig:pcl-map collects the equations.
 
 ::: figure fig:pcl-map {fig=n9-pcl-map width=0.95}
 The equations of this section. The rows give the order and the columns the type, from Section 1.3. The three types are for real equations of order 2, so the last column holds the others.

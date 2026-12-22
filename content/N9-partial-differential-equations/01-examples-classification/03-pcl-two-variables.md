@@ -123,7 +123,7 @@ For $y < 0$ equation @eq:pcl-characteristic-ode is $y\, y'^2 + 1 = 0$, that is $
 $$ x \pm \tfrac23 (-y)^{3/2} = \text{const} . $$ {#eq:pcl-tricomi-curves}
 At a point $(x_0, 0)$ two of these curves meet with a common vertical tangent. For $\xi = x + \frac23 (-y)^{3/2}$, $\eta = x - \frac23 (-y)^{3/2}$ and $s = \sqrt{-y}$ we have $\xi_y = -s$, $\eta_y = s$, $\xi_{yy} = \frac{1}{2s}$ and $\eta_{yy} = -\frac{1}{2s}$. So $A = C = 0$ and $B = -2s^2$. The equation becomes $-4s^2 v_{\xi\eta} + \frac{1}{2s} (v_\xi - v_\eta) = 0$. Since $\xi - \eta = \frac43 s^3$, this is
 $$ v_{\xi\eta} = \frac{v_\xi - v_\eta}{6 (\xi - \eta)} . $$
-The coefficient has no limit on the line $y = 0$, where $\xi = \eta$ and the type changes.
+The coefficient has no limit on the line $y = 0$, where $\xi = \eta$ and the type changes. @fig:pcl-tricomi shows the curves.
 :::
 
 ::: figure fig:pcl-tricomi {fig=n9-pcl-tricomi width=0.85}
