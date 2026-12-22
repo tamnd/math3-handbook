@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C8-classical-mechanics/05-symmetry-noether/notes.md
-source_hash: "fc2fcf0f"
+source_hash: "893f59ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,4 +16,4 @@ G4, Chương 12, đã cho các nhóm, ánh xạ mũ của chúng và các tác �
 
 ## Sách khác
 
-[@arnold1989, §20 and Appendix 5] là nguồn gần nhất. [@marsdenratiu1999, Chapters 9, 11 and 12] trình bày đầy đủ các nhóm Lie và các ánh xạ động lượng. [@josesaletan1998, Chapter 3] trình bày định lý Noether với nhiều ví dụ. [@landau1976, §§6-10] suy ra các định luật bảo toàn từ các đối xứng của không gian và thời gian trong vài trang.
+[@arnold1989, §20 and Appendix 5] là nguồn gần nhất. [@marsdenratiu1999, Chapters 9, 11 and 12] trình bày đầy đủ các nhóm Lie và các ánh xạ động lượng. [@josesaletan1998, Chapter 3] trình bày định lý Noether với nhiều ví dụ. [@landau1976, Chapter II] suy ra các định luật bảo toàn từ các đối xứng của không gian và thời gian trong vài trang.

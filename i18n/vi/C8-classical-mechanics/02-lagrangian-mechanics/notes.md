@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/notes.md
-source_hash: "74947627"
+source_hash: "3e298ad6"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,4 +16,4 @@ Các công cụ đến từ N2, Chương 9 (các nhân tử), từ N4, Chương 
 
 ## Sách khác
 
-[@arnold1989, Chapter 4] là nguồn gần nhất cho quan điểm đa tạp, và §27 của nó bàn về các hệ quy chiếu quay. [@marsdenratiu1999, Chapters 7 and 8] đi xa hơn với các hệ Lagrangian trên các đa tạp và với các hệ quay. [@josesaletan1998, Chapter 2] trình bày chi tiết các ràng buộc và các ví dụ. [@landau1976, §§1-5] suy ra dạng của $L$ từ các phép đối xứng của không gian và thời gian.
+[@arnold1989, Chapter 4] là nguồn gần nhất cho quan điểm đa tạp, và §27 của nó bàn về các hệ quy chiếu quay. [@marsdenratiu1999, Chapters 7 and 8] đi xa hơn với các hệ Lagrangian trên các đa tạp và với các hệ quay. [@josesaletan1998, Chapter 2] trình bày chi tiết các ràng buộc và các ví dụ. [@landau1976, Chapter I] suy ra dạng của $L$ từ các phép đối xứng của không gian và thời gian.
