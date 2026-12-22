@@ -108,7 +108,7 @@ If $\langle a, b \rangle = 0$, the reflection maps $b$ to $-b$. If $2\langle a, 
 :::
 
 ::: solution exr:rmet-sl2
-Suppose there is one, and let $h = \begin{pmatrix} 2 & 0 \\ 0 & \frac12 \end{pmatrix}$ and $X = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$, a tangent vector at the unit element, since $\det(1 + tX) = 1$. Then $\mathrm{Ad}(h)X = hXh^{-1} = 4X$. By @eq:rmet-ad-invariant, $|X| = |4X| = 4|X|$, so $X = 0$, which is false.
+Suppose there is one, and let $h = \begin{pmatrix} 2 & 0 \\ 0 & \frac12 \end{pmatrix}$ and $X = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$, a tangent vector at the unit element, since $\det(1 + tX) = 1$. Then $\operatorname{Ad}(h)X = hXh^{-1} = 4X$. By @eq:rmet-ad-invariant, $|X| = |4X| = 4|X|$, so $X = 0$, which is false.
 :::
 
 ::: solution exr:rmet-so3-invariant
@@ -116,8 +116,8 @@ Let $\bar{g}$ be the round metric and $N$ the north pole. The rotations about th
 :::
 
 ::: solution exr:rmet-berger
-1. Let the metric have the value $B$ at the unit element $e$. For $h \in SU(2)$ let $C_h(x) = hxh^{-1}$, and let $B'(X, Y) = B(\mathrm{Ad}(h)X, \mathrm{Ad}(h)Y)$. Since $C_h \circ L_x = L_{C_h(x)} \circ C_h$, the map $C_h$ is an isometry from the left-invariant metric of $B'$ to that of $B$: this holds at $e$, and left translations carry it to each point. It remains to choose $h$. On $T_eSU(2)$ the basis $X_1, X_2, X_3$ is orthonormal for $\frac12 \operatorname{Re} \operatorname{tr}(X^*Y)$. By the spectral theorem there is a second orthonormal basis $w_1, w_2, w_3$ for this product that is orthogonal for $B$. After a change of the sign of $w_3$ the map $X_i \mapsto w_i$ is a rotation. By @thm:lgp-su2-so3 each rotation is $\mathrm{Ad}(h)$ for some $h$. For this $h$, $B'(X_i, X_j) = B(w_i, w_j) = 0$ for $i \ne j$.
-2. Let $k$ be the diagonal matrix with the entries $\lambda, \bar{\lambda}$, $|\lambda| = 1$. Then $\mathrm{Ad}(k)X_1 = X_1$, and $\mathrm{Ad}(k)$ rotates the plane of $X_2$ and $X_3$. So it keeps $B$, and $R_k$ is an isometry, as in the proof of @eq:rmet-ad-invariant. By @eq:lgp-su2, $Ak$ has the first column $(\lambda\alpha, \lambda\beta)$, so the fibres of $H$ are the sets $\{ Ak \}$. The vertical space at $A$ is spanned by $d(L_A)X_1$, and the horizontal space by $d(L_A)X_2$, $d(L_A)X_3$. Neither depends on $\epsilon$, nor does the metric on the horizontal space. For $\epsilon = 1$ the metric is that of $S^3$, and $\frac12 H$ is a Riemannian submersion. So it is one for each $\epsilon$. The fibre $t \mapsto A \exp(tX_1)$, $0 \le t \le 2\pi$, has the length $2\pi\epsilon$.
+1. Let the metric have the value $B$ at the unit element $e$. For $h \in SU(2)$ let $C_h(x) = hxh^{-1}$, and let $B'(X, Y) = B(\operatorname{Ad}(h)X, \operatorname{Ad}(h)Y)$. Since $C_h \circ L_x = L_{C_h(x)} \circ C_h$, the map $C_h$ is an isometry from the left-invariant metric of $B'$ to that of $B$: this holds at $e$, and left translations carry it to each point. It remains to choose $h$. On $T_eSU(2)$ the basis $X_1, X_2, X_3$ is orthonormal for $\frac12 \operatorname{Re} \operatorname{tr}(X^*Y)$. By the spectral theorem there is a second orthonormal basis $w_1, w_2, w_3$ for this product that is orthogonal for $B$. After a change of the sign of $w_3$ the map $X_i \mapsto w_i$ is a rotation. By @thm:lgp-su2-so3 each rotation is $\operatorname{Ad}(h)$ for some $h$. For this $h$, $B'(X_i, X_j) = B(w_i, w_j) = 0$ for $i \ne j$.
+2. Let $k$ be the diagonal matrix with the entries $\lambda, \bar{\lambda}$, $|\lambda| = 1$. Then $\operatorname{Ad}(k)X_1 = X_1$, and $\operatorname{Ad}(k)$ rotates the plane of $X_2$ and $X_3$. So it keeps $B$, and $R_k$ is an isometry, as in the proof of @eq:rmet-ad-invariant. By @eq:lgp-su2, $Ak$ has the first column $(\lambda\alpha, \lambda\beta)$, so the fibres of $H$ are the sets $\{ Ak \}$. The vertical space at $A$ is spanned by $d(L_A)X_1$, and the horizontal space by $d(L_A)X_2$, $d(L_A)X_3$. Neither depends on $\epsilon$, nor does the metric on the horizontal space. For $\epsilon = 1$ the metric is that of $S^3$, and $\frac12 H$ is a Riemannian submersion. So it is one for each $\epsilon$. The fibre $t \mapsto A \exp(tX_1)$, $0 \le t \le 2\pi$, has the length $2\pi\epsilon$.
 :::
 
 ::: solution exr:rmet-cpn-isotropic
@@ -141,7 +141,9 @@ Now let $x, y$ be real and $w = u + iv$. Then $du^2 + dv^2 = dw \, d\bar{w} = \f
 :::
 
 ::: solution exr:rmet-grid-error
-The outputs are $1.763802$, $1.763767$ and $1.763746$, with the errors $0.001055$, $0.001019$ and $0.000999$. With $m = 10$ and $200$ steps the output is TENOUT and the error is TENERR, smaller by the factor TENFAC. The largest angle between neighbouring steps goes from $\arctan\frac15$ to $\arctan\frac1{10}$, about one half, and the excess of the worst direction depends on its square, so we expect a factor of about $4$.
+The outputs are $1.763802$, $1.763767$ and $1.763746$, with the errors $0.001055$, $0.001019$ and $0.000999$. With $m = 10$ and $200$ steps the output is $1.762891$ and the error is $0.000144$, smaller by the factor $6.93$.
+
+The size of this factor has a reason. A direction in a gap of the angle $a$ between two neighbouring steps costs an excess of at most about $a^2/8$. The slope of the geodesic runs through all values from $1$ to $-1$, so the part of the arc with directions in this gap is of order $a$. The gap adds a term of order $a^3$ to the error. The widest gaps lie beside the slopes $0$ and $\pm 1$, and their size is about $1/m$. So the error is of order $1/m^3$, and we expect a factor near $8$ from $m = 5$ to $m = 10$. The error of the midpoint rule changes this a little.
 :::
 
 ::: solution exr:rmet-lean-speed

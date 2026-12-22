@@ -72,7 +72,7 @@ for pq.Len() > 0 {
 The excess does not go to $0$. For $N = 200$ and $m = 1, 2, 3, 5$ it is $2.61$, $0.69$, $0.23$ and $0.06$ percent. So the number of directions decides, not the mesh width.
 
 ::: figure fig:rmet-grid {fig=g8-rmet-grid width=1.0}
-Shortest grid paths from $(-1, 1)$ to $(1, 1)$ in the half-plane, for the mesh width $\frac18$, with the arc of the geodesic. Left: with the $8$ steps of $m = 1$ the length is GRIDONE. Right: with the $80$ steps of $m = 5$ it is GRIDFIVE. The distance is $1.7627$.
+Shortest grid paths from $(-1, 1)$ to $(1, 1)$ in the half-plane, for the mesh width $\frac18$, with the arc of the geodesic. Left: with the $8$ steps of $m = 1$ the length is $1.8090$. Right: with the $80$ steps of $m = 5$ it is $1.7672$. The distance is $1.7627$.
 :::
 
 ::: pitfall

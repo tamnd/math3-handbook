@@ -50,8 +50,8 @@ It is smooth, since its components in the frame of the left-invariant fields $E_
 A **bi-invariant metric** on a Lie group is a Riemannian metric for which all left translations and all right translations are isometries.
 :::
 
-For $h \in G$ let $\mathrm{Ad}(h)$ be the differential at $e$ of the map $x \mapsto hxh^{-1}$. It is a linear map of $T_eG$, it is smooth in $h$, and $\mathrm{Ad}(gh) = \mathrm{Ad}(g)\mathrm{Ad}(h)$. Since $R_h(x) = xh = h(h^{-1}xh)$, we have $d(R_h)_e = d(L_h)_e \circ \mathrm{Ad}(h^{-1})$. Right translations commute with left translations. So for a left-invariant metric all $R_h$ are isometries exactly if they are isometries at the point $e$, that is, if
-$$ \langle \mathrm{Ad}(h)X, \mathrm{Ad}(h)Y \rangle_e = \langle X, Y \rangle_e \qquad \text{for all } h \in G, \ X, Y \in T_eG . $$ {#eq:rmet-ad-invariant}
+For $h \in G$ let $\operatorname{Ad}(h)$ be the differential at $e$ of the map $x \mapsto hxh^{-1}$. It is a linear map of $T_eG$, it is smooth in $h$, and $\operatorname{Ad}(gh) = \operatorname{Ad}(g)\operatorname{Ad}(h)$. Since $R_h(x) = xh = h(h^{-1}xh)$, we have $d(R_h)_e = d(L_h)_e \circ \operatorname{Ad}(h^{-1})$. Right translations commute with left translations. So for a left-invariant metric all $R_h$ are isometries exactly if they are isometries at the point $e$, that is, if
+$$ \langle \operatorname{Ad}(h)X, \operatorname{Ad}(h)Y \rangle_e = \langle X, Y \rangle_e \qquad \text{for all } h \in G, \ X, Y \in T_eG . $$ {#eq:rmet-ad-invariant}
 
 ::: proposition prop:rmet-biinvariant (Compact groups have a bi-invariant metric)
 Each compact Lie group $G$ has a bi-invariant metric.
@@ -62,8 +62,8 @@ We take the mean of an inner product over the group. First we need an integral t
 $$ \int_G (u \circ R_h) \, \mu = \int_G R_h^*(u\mu) = \int_G u \, \mu . $$ {#eq:rmet-group-integral}
 
 Let $\langle \cdot, \cdot \rangle_0$ be any inner product on $T_eG$, and put
-$$ \langle X, Y \rangle_e = \int_G u_{X, Y} \, \mu , \qquad u_{X, Y}(g) = \langle \mathrm{Ad}(g)X, \mathrm{Ad}(g)Y \rangle_0 . $$ {#eq:rmet-average}
-This is bilinear and symmetric. For $X \ne 0$ the function $u_{X, X}$ is positive, since $\mathrm{Ad}(g)$ is invertible, so $\langle X, X \rangle_e > 0$. For $h \in G$ we have $u_{\mathrm{Ad}(h)X, \mathrm{Ad}(h)Y}(g) = u_{X, Y}(gh)$, because $\mathrm{Ad}(g)\mathrm{Ad}(h) = \mathrm{Ad}(gh)$. By @eq:rmet-group-integral this gives @eq:rmet-ad-invariant. So the left-invariant metric with the value $\langle \cdot, \cdot \rangle_e$ at $e$ is bi-invariant.
+$$ \langle X, Y \rangle_e = \int_G u_{X, Y} \, \mu , \qquad u_{X, Y}(g) = \langle \operatorname{Ad}(g)X, \operatorname{Ad}(g)Y \rangle_0 . $$ {#eq:rmet-average}
+This is bilinear and symmetric. For $X \ne 0$ the function $u_{X, X}$ is positive, since $\operatorname{Ad}(g)$ is invertible, so $\langle X, X \rangle_e > 0$. For $h \in G$ we have $u_{\operatorname{Ad}(h)X, \operatorname{Ad}(h)Y}(g) = u_{X, Y}(gh)$, because $\operatorname{Ad}(g)\operatorname{Ad}(h) = \operatorname{Ad}(gh)$. By @eq:rmet-group-integral this gives @eq:rmet-ad-invariant. So the left-invariant metric with the value $\langle \cdot, \cdot \rangle_e$ at $e$ is bi-invariant.
 :::
 
 The proof uses compactness only for the integral. A group that is not compact can fail to have such a metric (@exr:rmet-sl2).

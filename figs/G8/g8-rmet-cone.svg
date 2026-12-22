@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.35pt" height="77.11pt" viewBox="0 0 327.35 77.11">
 <!-- figure g8-rmet-cone from figs/G8/g8-rmet-cone.py, function cone; no label -->
-<metadata id="m3-figure">{"name": "g8-rmet-cone", "source": "figs/G8/g8-rmet-cone.py", "function": "cone", "labels": [], "sha256": "e0ca6f8467ef0b74b6927499b95bde141b0d149f96d4c36ddace4d985dedb297", "alt": "Three surfaces seen from a little above: a pointed cone, a flat disc, and a cone whose tip is replaced by a round cap."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rmet-cone", "source": "figs/G8/g8-rmet-cone.py", "function": "cone", "labels": [], "sha256": "21bb71eb50c7c2969811dbc63814b6c862fc8f7987f565e4c77edac4cde56f86", "alt": "Three surfaces seen from a little above: a pointed cone, a flat disc, and a cone whose tip is replaced by a round cap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

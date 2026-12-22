@@ -70,7 +70,7 @@ For $n = 1$, $|\langle w, v \rangle|^2 = |w|^2 |v|^2$, so the metric is $\frac{|
 By @eq:sie-hopf-chart the Hopf map $H \colon S^3 \to S^2$, $H(z_1, z_2) = (2z_1\bar{z}_2, |z_1|^2 - |z_2|^2)$, is $z_1/z_2$ in the stereographic chart. So $\frac12 H$ is a Riemannian submersion from $S^3$ onto $S^2(\frac12)$.
 
 ::: figure fig:rmet-hopf {fig=g8-rmet-hopf width=1.0}
-The Riemannian submersion $\frac12 H \colon S^3 \to S^2(\frac12)$. Left: the circle of latitude $30$ degrees on the base, with eight points. Right: the fibres over these points, in $\mathbb{R}^3$ by stereographic projection. The thick dark curve is a horizontal lift of the circle. It crosses each fibre at a right angle, and it does not close.
+The Riemannian submersion $\frac12 H \colon S^3 \to S^2(\frac12)$. Left: the circle of latitude $30$ degrees on the base, with eight points. Right: the fibres over these points, in $\mathbb{R}^3$ by stereographic projection. The thin dark circle is the fibre over the dark point. The thick curve from dot to dot is a horizontal lift of the circle. It crosses each fibre at a right angle, and it does not close.
 :::
 
 ::: example ex:rmet-hopf-lift (A lift that does not close)

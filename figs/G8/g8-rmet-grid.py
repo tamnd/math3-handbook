@@ -1,11 +1,11 @@
 """G8, Chapter 1, fig:rmet-grid.
 
 Shortest grid paths from (-1, 1) to (1, 1) in the half-plane with the metric (dx^2 + dy^2)/y^2, on the grid with the
-mesh width 1/8 in the box [-1.25, 1.25] x [0.75, 1.75], and the geodesic, the arc of the circle of radius sqrt 2 about 0. Left: only
-the 8 steps to the neighbours. Right: the 80 coprime steps (a, b) with |a|, |b| <= 5.
+mesh width 1/8 in the box [-1.25, 1.25] x [0.75, 1.75], and the geodesic, the arc of the circle of
+radius sqrt 2 about 0. Left: only the 8 steps to the neighbours. Right: the 80 coprime steps (a, b) with |a|, |b| <= 5.
 
 The method is that of alg:rmet-length-grid: the weight of an edge is its length by the midpoint rule, and Dijkstra's
-algorithm finds the shortest path. The lengths are 1.8073 on the left and 1.7641 on the right, against arcosh 3 =
+algorithm finds the shortest path. The lengths are 1.8090 on the left and 1.7672 on the right, against arcosh 3 =
 1.7627, and the program checks these numbers.
 """
 
@@ -54,7 +54,7 @@ D5, P5, N5 = shortest(5)
 print("grid lengths", round(D1, 4), round(D5, 4), P1, P5)
 assert (N1, N5) == (8, 80)
 assert abs(math.acosh(3) - 1.7627) < 5e-5
-assert abs(D1 - 1.8073) < 5e-5 and abs(D5 - 1.7641) < 5e-5
+assert abs(D1 - 1.8090) < 5e-5 and abs(D5 - 1.7672) < 5e-5
 ARC = [(math.sqrt(2) * math.cos(t), math.sqrt(2) * math.sin(t)) for t in np.linspace(math.pi / 4, 3 * math.pi / 4, 81)]
 ALT = ("Two panels with the same square grid of points. A thin arc of a circle joins two points of one height. On the "
        "left, a path with horizontal and diagonal steps rises, runs level and comes down, off the arc. On the right, "

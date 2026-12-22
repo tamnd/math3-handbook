@@ -66,7 +66,7 @@ def opening(a, b):
         b.arrow((x, m - 0.3), (x, m + 0.25), width=0.7)
         b.arrow((x, m - 0.75), (x, m - 0.2), width=0.7)
     for p, q in PIECES:
-        b.segment(p, q, color="accent", width=1.0)
+        b.segment(p, q, color="series3", width=1.0)
     b.label((m, 0), "u", pos="below", size="footnotesize", gap=4)
     b.label((0, m), "v", pos="left", size="footnotesize", gap=4)
     b.label((T * 0.80, T * 0.2), "K = 0", pos="center", size="footnotesize")

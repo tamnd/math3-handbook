@@ -13,7 +13,7 @@ import math
 import numpy as np
 
 from mhb.figlib import FULL, figure
-from rmetkit import Scene, grid
+from rmetkit import Scene
 
 T, L, W = 2 * math.pi, 2.0, 0.4
 

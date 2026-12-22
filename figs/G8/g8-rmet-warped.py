@@ -55,8 +55,11 @@ def warped(*c):
     for i, (f, _, r0, r1, _) in enumerate(CASES):
         a = c[i]
         a.camera = None
-        a.axes(min(r0, 0), r1, 0, 1.8, xlabel="r", ylabel="", xticks=ticks[i][0], xticklabels=ticks[i][1], yticks=[1],
-               zero="", over=0.25)
+        a.axes(min(r0, 0), r1, 0, 1.8, xlabel="r", ylabel="", xticks=ticks[i][0], xticklabels=ticks[i][1],
+               yticks=[] if i == 1 else [1], zero="", over=0.25)
+        if i == 1:
+            a.path([(-0.06, 1), (0.06, 1)], width=0.7)
+            a.label((0, 1), "1", pos="below right", size="footnotesize")
         a.function(f, r0, r1, color=COL[i], width=1.1)
         a.label(((r0 + r1) / 2, 2.05), NAME[i], pos="above", size="footnotesize")
         s = Scene(c[3 + i])

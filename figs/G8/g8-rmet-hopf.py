@@ -5,8 +5,9 @@ the Hopf map pi = H/2 over these points, great circles of S^3 drawn in R^3 by th
 (x1, x2, x3)/(1 - x4), on the torus over the circle, and a horizontal lift of the circle, a curve that crosses each
 fibre at a right angle.
 
-The points over the latitude 30 degrees have |z1|^2 = 3/4 and |z2|^2 = 1/4. The lift is z(t) = (c e^{i s^2 t},
-s e^{-i c^2 t}) with c^2 = 3/4, s^2 = 1/4 and 0 <= t <= 2 pi. The program checks that its velocity is orthogonal to iz,
+The points over the latitude 30 degrees have |z1|^2 = 3/4 and |z2|^2 = 1/4. The lift is z(t) = e^{iu} (c e^{i s^2 t},
+s e^{-i c^2 t}) with c^2 = 3/4, s^2 = 1/4 and 0 <= t <= 2 pi; the turn u = 0.6 pi of the start puts the lift on the
+side that the reader sees. The program checks that its velocity is orthogonal to iz,
 that it covers the circle once, that its length is pi cos 30 = 2.7207, equal to that of the circle, and that it ends at
 i z(0), a quarter of a turn further along the first fibre.
 """
@@ -22,8 +23,12 @@ LAT = math.radians(30)
 C, S = math.sqrt(3) / 2, 0.5
 
 
+START = 0.6 * math.pi
+
+
 def lift(t):
-    return C * np.exp(1j * S * S * t), S * np.exp(-1j * C * C * t)
+    u = np.exp(1j * START)
+    return u * C * np.exp(1j * S * S * t), u * S * np.exp(-1j * C * C * t)
 
 
 TS = np.linspace(0, 2 * math.pi, 401)
@@ -36,8 +41,8 @@ for t0, t1 in zip(TS, TS[1:]):
     length += math.sqrt(sum(abs(b) ** 2 for b in d)) * (t1 - t0)
     assert np.allclose(hopf(*z), sphere(t, LAT), atol=1e-12)
 assert abs(length - math.pi * math.cos(LAT)) < 1e-6 and abs(length - 2.7207) < 5e-5
-end = lift(2 * math.pi)
-assert abs(end[0] - 1j * C) < 1e-12 and abs(end[1] - 1j * S) < 1e-12
+start, end = lift(0), lift(2 * math.pi)
+assert abs(end[0] - 1j * start[0]) < 1e-12 and abs(end[1] - 1j * start[1]) < 1e-12
 
 N = 8
 BASE = [2 * math.pi * k / N for k in range(N)]
@@ -58,7 +63,7 @@ ALT = ("Two panels. On the left, a sphere with eight dots on a circle of latitud
        "them at right angles and starts and ends on the same circle, at two different points.")
 
 
-@figure("g8-rmet-hopf", size=(FULL, 2.6), panels=2, ratios=(1, 1.7), view=(-60, 40), share=False, alt=ALT)
+@figure("g8-rmet-hopf", size=(FULL, 2.6), panels=2, ratios=(1, 1.7), view=(63, 50), share=False, alt=ALT)
 def hopf_fig(a, b):
     s = Scene(a)
     s.surface(grid(lambda u, v: sphere(u, v, 0.5), 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 36, 18), color="muted",
@@ -74,5 +79,5 @@ def hopf_fig(a, b):
         s.curve(fibre(t), color="ink" if i == 0 else "series1", width=0.9 if i == 0 else 0.7, bias=0.08)
     s.curve([stereo_s3(*lift(t)) for t in np.linspace(0, 2 * math.pi, 241)], color="series2", width=1.5, bias=0.1)
     for t in (0, 2 * math.pi):
-        s.dot(stereo_s3(*lift(t)), r=0.09, color="series2", bias=0.3)
+        s.dot(stereo_s3(*lift(t)), r=0.05, color="series2", bias=0.3)
     s.draw()

@@ -65,6 +65,9 @@ func TestGridDistance(t *testing.T) {
 		t.Logf("M = %d: %d steps, d = %.6f, error %.3f percent", m, len(Steps(m)), d, 100*(d-exact)/exact)
 		near(t, "error in percent", 100*(d-exact)/exact, percent[m], 5e-3)
 	}
+	gr := Grid{X: -1.25, Y: 0.5, H: 0.0125, NX: 200, NY: 200, M: 10}
+	d, _ := gr.Distance(HalfPlane, [2]int{20, 40}, [2]int{180, 40})
+	t.Logf("M = 10: d = %.6f, error %.6f, the error with M = 5 is %.3f times as large", d, d-exact, 0.000999/(d-exact))
 	if n := len(Steps(5)); n != 80 {
 		t.Errorf("%d steps of size at most 5", n)
 	}
@@ -256,4 +259,12 @@ func HalfPlaneNorm(p, v Point) float64 { return Metric(HalfPlane).Norm(p, v) }
 func TestSaddle(t *testing.T) {
 	g := func(p Point) (E, F, G float64) { return 1 + p[1]*p[1], p[0] * p[1], 1 + p[0]*p[0] }
 	near(t, "density", Metric(g).Area(Point{0.3, 0.7}), math.Sqrt(1+0.09+0.49), 1e-12)
+}
+
+// The line v = 2u + 1 on the torus of revolution with the radii 2 and 0.8 and
+// on the flat torus, for 0 <= u <= 2 pi.
+func TestLineOnTorus(t *testing.T) {
+	line := Curve(func(s float64) Point { return Point{s, 2*s + 1} }, 0, 2*math.Pi, 2000)
+	near(t, "torus of revolution", Length(Revolution(2, 0.8), line, 1), 16.2517, 5e-5)
+	near(t, "flat torus", Length(Euclid, line, 1), 14.0496, 5e-5)
 }
