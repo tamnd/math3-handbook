@@ -20,7 +20,7 @@ If $x[n] = f(\frac nF)$ for a real function $f$ with a continuous second derivat
 
 The idea of the proof is that $Hx$ is a sum of boxes, one for each sample, and $Lx$ is a sum of triangles, and a triangle is the convolution of two boxes. @exr:smpl-hold asks for the details.
 
-If $f$ satisfies the hypotheses in part 1 of @thm:smpl-spectrum and its samples have a finite sum of sizes, we can put @eq:smpl-spectrum into @eq:smpl-hold. Then $\widehat{Hx}(\xi) = e^{-\pi i \xi/F} \operatorname{sinc}(\frac \xi F) \sum_k \hat f(\xi + kF)$. So the staircase has three effects. The factor $e^{-\pi i \xi/F}$ is a delay by half a step. The factor $\operatorname{sinc}(\frac \xi F)$ weakens the high tones of the band. And the copies with $k \ne 0$ are smaller but still there. @fig:smpl-hold shows the factors.
+If $f$ satisfies the hypotheses in part 1 of @thm:smpl-spectrum, we can put @eq:smpl-spectrum into @eq:smpl-hold. Then $\widehat{Hx}(\xi) = e^{-\pi i \xi/F} \operatorname{sinc}(\frac \xi F) \sum_k \hat f(\xi + kF)$. So the staircase has three effects. The factor $e^{-\pi i \xi/F}$ is a delay by half a step. The factor $\operatorname{sinc}(\frac \xi F)$ weakens the high tones of the band. And the copies with $k \ne 0$ are smaller but still there. @fig:smpl-hold shows the factors.
 
 ::: figure fig:smpl-hold {fig=c6-smpl-hold width=0.95}
 (a) A function (thin), its samples, their zero-order hold (solid) and the lines between the samples (dashed), with $F = 1$. (b) The factors $|\operatorname{sinc}(\frac \xi F)|$ of the hold (solid) and $\operatorname{sinc}(\frac \xi F)^2$ of the lines (dashed).

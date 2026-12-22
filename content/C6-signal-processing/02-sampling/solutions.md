@@ -56,7 +56,7 @@ Here $r = 5000 > 4000$, so $\nu_0 = 3000$ and $s = -1$. You hear $3000$ Hz, and 
 :::
 
 ::: solution exr:smpl-eighty-decibels
-We need $6.02\, B + 1.76 \ge 80$, so $B \ge 12.995$. This gives $B = 13$, with the ratio $6.0206 \cdot 13 + 1.7609 = 80.03$ dB.
+We need $6.0206\, B + 1.7609 \ge 80$, so $B \ge 12.995$. This gives $B = 13$, with the ratio $6.0206 \cdot 13 + 1.7609 = 80.03$ dB.
 :::
 
 ::: solution exr:smpl-every-second
@@ -155,7 +155,7 @@ The $M$ pieces fold to the same place, and there their amplitudes add, not their
 :::
 
 ::: hint exr:smpl-landau
-Let $A$ be the operator that keeps the frequencies in $T$, then the times in an interval $I$ of length $R$, then the frequencies in $T$ again. Its trace is $|T|R$. Show that the sum of the squares of its eigenvalues is $|T|R$ minus a term that is small against $R$. So about $|T|R$ eigenvalues are close to $1$, and almost all the others are close to $0$. If there are fewer sample times near $I$ than eigenvalues close to $1$, a combination of the eigenfunctions is $0$ at all these times. Its energy is almost all in $I$, and the sum of the squares of its samples is small. This contradicts stability.
+Let $A$ be the operator that keeps the frequencies in $T$, then the times in an interval $I$ of length $R$, then the frequencies in $T$ again. Its trace is $|T|R$. Show that the sum of the squares of its eigenvalues is $|T|R$ minus a term that is small against $R$. So about $|T|R$ eigenvalues are close to $1$, and almost all the others are close to $0$. If there are fewer sample times near $I$ than eigenvalues close to $1$, a combination of the eigenfunctions is $0$ at all these times. Its energy is almost all in $I$, and the sum of the squares of its samples is small, because the times are at least $d$ apart. This contradicts stability.
 :::
 
 ::: solution exr:smpl-sigma-delta-run

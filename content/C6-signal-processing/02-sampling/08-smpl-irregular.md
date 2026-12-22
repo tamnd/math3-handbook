@@ -55,25 +55,25 @@ Apply this to $h = f - f_k$, which is band-limited by induction. By @eq:smpl-ite
 So every gap must be shorter than $\frac1W$, the step of the Nyquist rate. The program `Irregular` in `examples/C6/sampling/` uses functions of period $1$ with the frequencies $|k| \le K$. The proof is the same with Fourier series in place of the transform, and with $W = 2K$.
 
 ::: algorithm alg:smpl-irregular (Reconstruction from uneven samples)
-1. input: times $t_j$ in one period, the values $y_j = f(t_j)$, a number $K$ such that $f$ has only the frequencies $|k| \le K$, and how many steps to take. The largest gap is less than $\frac{1}{2K}$.
+1. input: times $t_j$ in one period, the values $y_j = f(t_j)$, a number $K$ such that $f$ has only the frequencies $|k| \le K$, and how many steps to take. The largest gap, also across the end of the period, is less than $\frac{1}{2K}$.
 2. Start with the guess $0$.
 3. In each step subtract the guess at $t_j$ from $y_j$. Hold these rests from midpoint to midpoint, and add the Fourier coefficients for $|k| \le K$ of this step function to the guess.
 4. output: the guess, with an error that falls by the factor $2K\delta$ or more in each step.
 :::
 
 ::: example ex:smpl-irregular (Nine uneven samples)
-A function of period $1$ has the frequencies $|k| \le 3$, so $W = 6$. It is given at nine times with the largest gap $\delta = 0.14$, so $\delta W = 0.84$. @fig:smpl-irregular shows the first two guesses and the errors. After $8$ steps the bound is $0.84^8 = 0.25$ of $\lVert f \rVert$, and the error is $0.0006$.
+A function of period $1$ has the frequencies $|k| \le 3$, so $W = 6$. It is given at nine times with the largest gap $\delta = 0.14$, so $\delta W = 0.84$. @fig:smpl-irregular shows the first two guesses and the errors. After $8$ steps the bound is $0.84^8 = 0.25$ of $\lVert f \rVert$, and the error is $0.0006$ of it.
 :::
 
 ::: figure fig:smpl-irregular {fig=c6-smpl-irregular width=0.95}
-(a) The function (solid), its nine samples, the first guess (orange dashes) and the second guess (blue dashes). (b) The norm of the error after $k$ steps divided by $\lVert f \rVert$ (dots), and the bound $(\delta W)^k$ (gray line).
+(a) The function (solid), its nine samples, the first guess (dotted) and the second guess (dashed). (b) The norm of the error after $k$ steps divided by $\lVert f \rVert$ (dots), and the bound $(\delta W)^k$ (gray line).
 :::
 
 ## How many samples are needed
 
-Let $T$ be a finite union of bounded intervals with the total length $|T|$. Suppose that sampling at the times $t_j$ is stable: the energy of every function with the spectrum in $T$ is at most a constant times the sum of the squares of its samples. Take the smallest number of sample times in any interval of length $R$, and divide it by $R$. Landau proved that the lower limit of this quotient for $R \to \infty$ is at least $|T|$ [@landau1967]. We state this theorem without a proof (@exr:smpl-landau).
+Let $T$ be a finite union of bounded intervals with the total length $|T|$. Let any two of the times $t_j$ be at least some $d > 0$ apart. Suppose that the sampling is stable: the energy of every function with the spectrum in $T$ is at most a constant times the sum of the squares of its samples. Take the smallest number of sample times in any interval of length $R$, and divide it by $R$. Landau proved that the lower limit of this quotient for $R \to \infty$ is at least $|T|$ [@landau1967]. We state this theorem without a proof (@exr:smpl-landau).
 
-So the length of the spectrum counts, and not its highest frequency. The rate $2B$ in @prop:smpl-bandpass is the length of the two bands, so no stable method needs fewer samples.
+So the length of the spectrum counts, and not its highest frequency. The rate $2B$ in @prop:smpl-bandpass is the length of the two bands, so no stable method works with fewer samples.
 
 ::: check chk:smpl-irregular
 1. A signal lives in the band from $30$ to $40$ kHz. Which rate does @prop:smpl-bandpass give? To which frequency does a tone of $33$ kHz fold?

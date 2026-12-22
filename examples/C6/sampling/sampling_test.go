@@ -40,7 +40,9 @@ func TestFold(t *testing.T) {
 	}
 	// The wheel: 24 pictures a second, 23 turns a second.
 	a, s := Fold(23, 24)
-	t.Log("wheel", a, s)
+	if a != 1 || s != -1 {
+		t.Errorf("wheel: %g, %g", a, s)
+	}
 }
 
 func TestLostSample(t *testing.T) {
@@ -53,6 +55,65 @@ func TestLostSample(t *testing.T) {
 	near(t, "lost sample at 3", LostSample(g, 3, 3000), 1, 1e-6)
 }
 
+// smallestEigenvalue returns the smallest eigenvalue of I - A for K lost
+// samples in a row, where A has the entries sinc((j-k)/lambda)/lambda. It uses
+// inverse iteration, and the matrix is symmetric and positive definite.
+func smallestEigenvalue(K int, lambda float64) float64 {
+	v := make([]float64, K)
+	for i := range v {
+		v[i] = 1 + float64(i%2)
+	}
+	size := 0.0
+	for range 30 {
+		m := make([][]float64, K)
+		for j := range m {
+			m[j] = make([]float64, K+1)
+			for k := range K {
+				m[j][k] = -Sinc(float64(j-k)/lambda) / lambda
+			}
+			m[j][j]++
+			m[j][K] = v[j]
+		}
+		for p := range K {
+			for j := p + 1; j < K; j++ {
+				q := m[j][p] / m[p][p]
+				for k := p; k <= K; k++ {
+					m[j][k] -= q * m[p][k]
+				}
+			}
+		}
+		size = 0
+		for j := K - 1; j >= 0; j-- {
+			s := m[j][K]
+			for k := j + 1; k < K; k++ {
+				s -= m[j][k] * v[k]
+			}
+			v[j] = s / m[j][j]
+			size += v[j] * v[j]
+		}
+		size = math.Sqrt(size)
+		for j := range v {
+			v[j] /= size
+		}
+	}
+	return 1 / size
+}
+
+func TestOversampling(t *testing.T) {
+	near(t, "one lost sample", smallestEigenvalue(1, 2), 0.5, 1e-12)
+	near(t, "ten lost samples", smallestEigenvalue(10, 2), 5.4355e-7, 1e-11)
+	for _, c := range []struct {
+		N     int
+		value float64
+	}{{10, 2.7465}, {1000, 5.6479}} {
+		s := 0.0
+		for n := -c.N; n <= c.N; n++ {
+			s += math.Abs(Sinc(0.5 - float64(n)))
+		}
+		near(t, "sum of the sizes of sinc", s, c.value, 5.1e-5)
+	}
+}
+
 // testFunction is band-limited to [-1/2, 1/2], and its size is at most 1.
 func testFunction(t float64) float64 {
 	return 0.8*Sinc(t) - 0.5*Sinc(t-2)
@@ -60,7 +121,7 @@ func testFunction(t float64) float64 {
 
 // variation returns the integral of |g'| over the line for the kernel g.
 func variation() float64 {
-	const R, step = 400, 1e-4
+	const R, step = 400, 1e-3
 	s, last := 0.0, Kernel(0)
 	for i := 1; i <= R/step; i++ {
 		v := Kernel(float64(i) * step)
@@ -77,8 +138,26 @@ func variation() float64 {
 	return 2 * (s + c/R)
 }
 
+// signError is SigmaDeltaError for the bits that are the signs of the samples.
+func signError(f func(float64) float64, F, T float64) float64 {
+	n0 := int(F * T)
+	q := make([]float64, 2*n0+1)
+	for n := range q {
+		q[n] = 1
+		if f(float64(n-n0)/F) < 0 {
+			q[n] = -1
+		}
+	}
+	worst := 0.0
+	for i := range 801 {
+		x := -4 + float64(i)/100
+		worst = math.Max(worst, math.Abs(f(x)-Decode(q, n0, F, x)))
+	}
+	return worst
+}
+
 func TestSigmaDelta(t *testing.T) {
-	// The constant 0.4 in units of 1/10. The state is exactly 0 at step 5, and
+	// The constant 0.4 in units of 1/10. At step 5 the state plus the input is exactly 0, and
 	// a sum of numbers of type float64 can miss that, so the loop uses integers.
 	state, bits, sum := 0, "", 0
 	for range 10 {
@@ -113,14 +192,16 @@ func TestSigmaDelta(t *testing.T) {
 	for i := -4000; i <= 4000; i++ {
 		size = math.Max(size, math.Abs(testFunction(float64(i)/200)))
 	}
-	atMost(t, "size of the test function", size, 1)
+	near(t, "size of the test function", size, 0.8128, 5.1e-5)
 	C := variation()
 	t.Logf("largest value %.4f, C = %.4f", size, C)
 	near(t, "C", C, 5.298, 1e-3)
 	printed := []float64{0.2126, 0.0832, 0.0264, 0.0081, 0.0051}
+	noMemory := []float64{1.2207, 1.2133, 1.2113, 1.2108, 1.2105}
 	for i, lambda := range []float64{8, 16, 32, 64, 128} {
 		e := SigmaDeltaError(testFunction, lambda, 30)
-		near(t, "printed error", e, printed[i], 1e-4)
+		near(t, "printed error", e, printed[i], 5.1e-5)
+		near(t, "error without memory", signError(testFunction, lambda, 30), noMemory[i], 5.1e-5)
 		t.Logf("lambda %4g: error %.4f, bound %.4f", lambda, e, C/lambda)
 		atMost(t, "sigma-delta error", e, C/lambda)
 	}
@@ -138,6 +219,9 @@ func TestQuantizer(t *testing.T) {
 		got := SNR(x, 1)
 		t.Logf("B = %g: rule %.2f dB, measured %.2f dB", B, rule, got)
 		near(t, "SNR", got, rule, 0.2)
+		if B == 8 {
+			near(t, "printed SNR", got, 50.02, 5.1e-3)
+		}
 	}
 	near(t, "8 bits", 10*math.Log10(1.5*math.Pow(4, 8)), 49.9, 0.05)
 	near(t, "hold at F/2", 20*math.Log10(Sinc(0.5)), -3.9224, 5e-5)

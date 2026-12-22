@@ -41,6 +41,7 @@ for _ in range(8):
 errs = [float(np.linalg.norm(g - coef) / np.linalg.norm(coef)) for g in guesses]
 assert all(b <= FACTOR * a for a, b in zip(errs, errs[1:]))
 assert errs[1] > 0.05
+assert round(errs[8], 4) == 0.0006, errs[8]
 
 ALT = ("Two panels. Left, over one period: a smooth curve through nine samples at uneven times, the first guess, which "
        "has the same shape and is too low at the hills, and the second guess, which is close to the curve. Right: the "
@@ -55,7 +56,7 @@ def irregular(left, right):
     left.axes(0, 1, -top, top, xlabel="t", ylabel="", xticks=[0, 0.5, 1], yticks=[-1, 0, 1], over=0.05, zero="",
               origin=(0.0, -top))
     left.construction((0, 0), (1, 0))
-    for c, col, w, dash in ((coef, "ink", 0.8, "solid"), (guesses[1], "series2", 0.9, "dashed"),
+    for c, col, w, dash in ((coef, "ink", 0.8, "solid"), (guesses[1], "series2", 0.9, "dotted"),
                             (guesses[2], "series1", 0.9, "dashed")):
         left.polyline(list(zip(S.tolist(), at(c, S).tolist())), color=col, width=w, dash=dash)
     for t in times:

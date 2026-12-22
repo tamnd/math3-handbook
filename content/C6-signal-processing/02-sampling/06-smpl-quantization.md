@@ -31,7 +31,7 @@ The mean square of a sine with the amplitude $A$ is $\frac{A^2}{2}$, here $\frac
 The ratio in @eq:smpl-snr is the signal-to-noise ratio. One more bit halves the step and adds $6.02$ dB. With $16$ bits the ratio is $98.09$ dB. With $8$ bits it is $49.93$ dB, and our program measured $50.02$ dB.
 
 ::: example ex:smpl-quiet-tone (A quiet tone)
-Let $\Delta = 1$, and let the input be $0.4 \sin(2\pi \nu t)$. Every rounded value is $0$. The tone is gone, and the error is the tone itself with a minus sign, which is far from random. A louder tone, $0.75 \sin(2\pi \nu t)$, becomes a list of the values $-1$, $0$ and $1$. Its spectrum has new tones at $3\nu$, $5\nu$ and at many folded frequencies (@fig:smpl-dither). The strongest is only about $10$ dB below the tone.
+Let $\Delta = 1$, and let the input be $0.4 \sin(2\pi \nu t)$. Every rounded value is $0$. The tone is gone, and the error is the tone itself with a minus sign, which is far from random. A louder tone, $0.75 \sin(2\pi \nu t)$, becomes a list of the values $-1$, $0$ and $1$. Its spectrum has new tones at $3\nu$, $5\nu$ and at many folded frequencies (@fig:smpl-dither). The strongest is only about $12$ dB below the tone.
 :::
 
 ## Noise that helps
@@ -63,7 +63,7 @@ For a list fix all inputs. The errors $\psi(x_j + D_j)$ are then functions of di
 The errors of all samples are [[white-noise|white noise]] with the variance $\frac{\Delta^2}{12}$ (@def:ltis-white-noise), and this is no longer a model.
 
 ::: figure fig:smpl-dither {fig=c6-smpl-dither width=0.95}
-The spectrum of $0.75 \sin(2\pi \nu t)$ after rounding with the step $1$, for $1000$ samples and $\nu = 0.051 F$. (a) Without dither the error is a set of new tones (black lines). (b) With subtracted dither the error is a flat floor.
+The spectrum of $0.75 \sin(2\pi \nu t)$ after rounding with the step $1$, for $1000$ samples and $\nu = 0.051 F$. (a) Without dither the error is a set of new tones (black lines). (b) With subtracted dither the error is a flat floor. The levels are relative to the input tone. In (b) they are the mean of $200$ runs.
 :::
 
 ::: example ex:smpl-dithered-tone (The quiet tone again)

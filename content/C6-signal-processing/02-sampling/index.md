@@ -10,7 +10,7 @@ The heard frequency against the played frequency at $8000$ samples per second. A
 
 N8 proved that a function without high frequencies can be found again from its samples. This chapter asks what remains of that theorem in practice. Real signals have high frequencies. Real samples are rounded, some are lost, and some come at uneven times.
 
-Each of these faults has a mathematical answer. A filter before the sampling is the best choice in the sense of least squares. A higher rate makes the samples depend on each other, so that a lost one can be found again. Noise added before the rounding makes the error independent of the signal. And with a memory, one bit per sample is enough.
+A filter before the sampling is the best choice in the sense of least squares. A higher rate makes the samples depend on each other, so that a lost one can be found again. Noise that is added before the rounding and subtracted after it makes the error independent of the signal. And with a memory, one bit per sample is enough.
 
 The programs are in `examples/C6/sampling/`.
 

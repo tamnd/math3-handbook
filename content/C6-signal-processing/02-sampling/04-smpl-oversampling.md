@@ -40,7 +40,7 @@ Put $u = Ft$ and $a = \frac cF = 1 - \frac1\lambda$. The error is at most $\vare
 (a) The kernel $\operatorname{sinc}(u)$ (dashed) and the fast kernel $\operatorname{sinc}(u) \operatorname{sinc}(\frac u2)$ (solid), with $u = Ft$. (b) Their transforms, up to the factor $\frac1F$, a box and a trapezoid.
 :::
 
-At $\lambda = 2$ the error constant is $\sqrt2$, against $\infty$ at the Nyquist rate.
+At $\lambda = 2$ the error constant is at most $\sqrt2$, against $\infty$ at the Nyquist rate.
 
 ## A lost sample
 
