@@ -16,6 +16,9 @@ $$ x = \pm (d_0 . d_1 d_2 \ldots d_{p - 1})_\beta \cdot \beta^{e} = \pm \Bigl( d
 with digits $d_i \in \{0, 1, \dots, \beta - 1\}$ and an exponent $e_{\min} \le e \le e_{\max}$. The number is normal if $d_0 \ne 0$. It is subnormal if $d_0 = 0$ and $e = e_{\min}$. The number $0$ is in the system. The integer $\beta$ is the base and $p$ is the precision.
 :::
 
+::: lean def:flp-system
+:::
+
 A normal number $x$ has $\beta^{e} \le \lvert x \rvert < \beta^{e + 1}$. Write $x = \pm M \beta^{e - p + 1}$ with the integer $M = (d_0 d_1 \ldots d_{p - 1})_\beta$; then $\beta^{p - 1} \le M < \beta^{p}$ if $x$ is normal and $0 < M < \beta^{p - 1}$ if it is subnormal. In base 2 the leading digit of a normal number is 1 and is not stored.
 
 ::: example ex:flp-toy (A toy system)
@@ -43,6 +46,9 @@ In each interval $[\beta^{e}, \beta^{e + 1})$ the numbers of the system are equa
 Let $x$ be a real number with $\lvert x \rvert \ge \beta^{e_{\min}}$, and let $e$ be the integer with $\beta^{e} \le \lvert x \rvert < \beta^{e + 1}$. The **unit in the last place** of $x$ is $\operatorname{ulp}(x) = \beta^{e - p + 1}$. For $\lvert x \rvert < \beta^{e_{\min}}$ it is $\operatorname{ulp}(x) = \beta^{e_{\min} - p + 1}$.
 :::
 
+::: lean def:flp-ulp
+:::
+
 So $\operatorname{ulp}(x)$ is the gap between the two numbers of the system next to $x$. In double precision $\operatorname{ulp}(1) = 2^{-52}$ and $\operatorname{ulp}(10^{16}) = 2$; above $2^{53}$ the gap exceeds 1, and $2^{53} + 1$ is not stored. For a normal $x$, $\beta^{-p} \lvert x \rvert < \operatorname{ulp}(x) \le \beta^{1 - p} \lvert x \rvert$: the relative spacing is the same near $10^{-300}$ as near $10^{300}$, and this is the reason for the name floating point. @fig:flp-spacing shows the staircase of the gaps.
 
 ::: figure fig:flp-spacing {fig=c1-flp-spacing width=0.95}
@@ -52,6 +58,9 @@ The gap $\operatorname{ulp}(x)$ of double precision. (a) For $x$ from $1/4$ to $
 ::: definition def:flp-unit-roundoff (Unit roundoff)
 The machine epsilon of $F(\beta, p, e_{\min}, e_{\max})$ is $\varepsilon_{\mathrm{mach}} = \operatorname{ulp}(1) = \beta^{1 - p}$. The **unit roundoff** is
 $$ u = \frac{1}{2} \beta^{1 - p} = \frac{\varepsilon_{\mathrm{mach}}}{2} . $$ {#eq:flp-u}
+:::
+
+::: lean def:flp-unit-roundoff
 :::
 
 This agrees with the [[machine-epsilon|machine epsilon]] of A2 (@def:nla-machine-epsilon). In double precision $u = 2^{-53} \approx 1.11 \cdot 10^{-16}$, and in single precision $u = 2^{-24} \approx 5.96 \cdot 10^{-8}$. A format keeps about $-\log_{10} u$ decimal digits: 16 in double and 7 in single precision. In Go, `math.Nextafter(x, y)` is the next number after `x` towards `y`, which gives the gap:

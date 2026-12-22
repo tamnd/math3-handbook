@@ -1,0 +1,9 @@
+title: "Mã Reed-Muller"
+budget: 21
+concepts: [reed-muller-code, u-u-plus-v-construction, majority-logic-decoding, hadamard-code]
+figures: [d5-rmc-opening, d5-rmc-cube, d5-rmc-recursion, d5-rmc-params, d5-rmc-majority, d5-rmc-hadamard, d5-rmc-butterfly, d5-rmc-decode]
+sources: [muller1954, reed1954, plotkin1960, paley1933, kasami1968, ghorpade2024, massey1992, rice2024, kudekar2017, arikan2009, macwilliams1977, huffmanpless2003]
+source: content/D5-coding-theory/09-reed-muller/chapter.yaml
+source_hash: "341336dd"
+translator: agent
+reviewed_by: ""

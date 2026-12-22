@@ -22,6 +22,9 @@ $$ \lvert \operatorname{fl}(x) - x \rvert \le \frac{1}{2} \beta^{e - p + 1} = \f
 Put $\delta = (\operatorname{fl}(x) - x)/x$. For the second form, $\operatorname{fl}(x) \ge \beta^{e}$, because $\beta^{e}$ is in $F$ and rounding keeps the order, so the same bound is at most $u \operatorname{fl}(x)$; put $\eta = (x - \operatorname{fl}(x))/\operatorname{fl}(x)$.
 :::
 
+::: lean thm:flp-rounding
+:::
+
 This is @prop:num-rounding of N1 for any system. For the tie $x = 1 + u$, $\lvert \delta \rvert = u/(1 + u)$, the worst case. @fig:flp-rounding shows the relative error for many real numbers.
 
 ::: figure fig:flp-rounding {fig=c1-flp-rounding width=0.9}
@@ -40,6 +43,9 @@ $$ \operatorname{fl}(x \operatorname{op} y) = (x \operatorname{op} y)(1 + \delta
 and $\operatorname{fl}(\sqrt{x}) = \sqrt{x} (1 + \delta)$ with $\lvert \delta \rvert \le u$, as long as no result overflows or falls below $\beta^{e_{\min}}$ in size. The $\delta$ may be different for each operation.
 :::
 
+::: lean def:flp-standard-model
+:::
+
 By the second form of @thm:flp-rounding we may also use $\operatorname{fl}(x \operatorname{op} y) = (x \operatorname{op} y) / (1 + \eta)$ with $\lvert \eta \rvert \le u$. The model allows any error of size $u$, so its bounds hold on every computer that follows the standard. Some exact facts of the hardware do not follow from it, and a few algorithms use them. Here is the most useful one.
 
 ::: lemma lem:flp-sterbenz (Sterbenz's lemma)
@@ -50,6 +56,9 @@ Let $x$ and $y$ be numbers of $F$ with $\beta = 2$ and $y/2 \le x \le 2y$. Then 
 Both numbers are positive. Suppose $y \le x$; the other case is the same with $x$ and $y$ exchanged. Let $y = M_y 2^{e - p + 1}$ with $e$ the exponent of $y$ and an integer $0 < M_y < 2^{p}$. The exponent of $x$ is at least $e$, so $x = M_x 2^{e - p + 1}$ with an integer $M_x$. Then
 $$ x - y = (M_x - M_y) \, 2^{e - p + 1} , \qquad 0 \le x - y \le 2y - y = y , $$
 so $0 \le M_x - M_y \le M_y < 2^{p}$. Every $M 2^{e - p + 1}$ with an integer $0 \le M < 2^{p}$ and $e \ge e_{\min}$ is in $F$, so $x - y$ is in $F$.
+:::
+
+::: lean lem:flp-sterbenz
 :::
 
 So the subtraction of two close numbers makes no new error. But @sec:flp-cancellation shows the dark side: it keeps the old errors of $x$ and $y$, which become large compared with the result.

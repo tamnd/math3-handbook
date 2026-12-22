@@ -10,7 +10,7 @@ Giờ bạn mô tả được một hệ tuyến tính bằng đáp ứng xung v
 
 ## C5 Phân tích dữ liệu
 
-Mục 10.9 đã nêu tên hai láng giềng của cột mốc. Bổ đề Johnson-Lindenstrauss đưa nhiều điểm vào một không gian ít chiều mà gần như giữ nguyên khoảng cách giữa chúng, với cùng loại chặn đuôi như ở Mục 10.6. Hoàn thiện ma trận điền vào các chỗ trống của một bảng có hạng thấp, với chuẩn hạt nhân thay cho chuẩn 1. C5 Phân tích dữ liệu chứng minh bổ đề này trong Chương 10 và nghiên cứu bài toán hoàn thiện ma trận trong Chương 12, cùng nhiều phương pháp khác để tìm cấu trúc trong dữ liệu. Cuốn đó cần P2 Thống kê và D3 Lý thuyết đồ thị, cùng với C3 và C4.
+Mục 10.9 đã nêu tên hai láng giềng của cột mốc. Bổ đề Johnson-Lindenstrauss đưa nhiều điểm vào một không gian ít chiều mà gần như giữ nguyên khoảng cách giữa chúng, với cùng loại cận đuôi như ở Mục 10.6. Hoàn thiện ma trận điền vào các chỗ trống của một bảng có hạng thấp, với chuẩn hạt nhân thay cho chuẩn 1. C5 Phân tích dữ liệu chứng minh bổ đề này trong Chương 10 và nghiên cứu bài toán hoàn thiện ma trận trong Chương 12, cùng nhiều phương pháp khác để tìm cấu trúc trong dữ liệu. Cuốn đó cần P2 Thống kê và D3 Lý thuyết đồ thị, cùng với C3 và C4.
 
 ## D5 Lý thuyết mã
 

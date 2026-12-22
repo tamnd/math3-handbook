@@ -12,6 +12,9 @@ A cycle in a bipartite graph alternates between the two sides, so it has the sam
 Let $G$ be bipartite with sides of sizes $a$ and $b$. If $G$ is Hamiltonian, then $a = b$. If $G$ is traceable, then $\lvert a - b \rvert \le 1$.
 :::
 
+::: lean prop:ham-bipartite-count
+:::
+
 The proposition is a special case of @thm:ham-tough-necessary. If $a < b$, the removal of the side with $a$ vertices leaves $b$ isolated vertices, so $t(G) \le a/b < 1$. The Herschel graph of @fig:ham-opening is the standard example. It has 11 vertices, 18 edges and sides of 5 and 6 vertices, so it has no Hamiltonian cycle. It is planar and 3-connected, so it is the graph of a polyhedron. It has a Hamiltonian path, in line with the proposition.
 
 ## The Petersen graph

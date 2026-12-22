@@ -1,0 +1,9 @@
+title: "Định lý lấy mẫu"
+budget: 27
+concepts: [folding-frequency, anti-aliasing-filter, oversampling, zero-order-hold, uniform-quantizer, quantization-error, dither, sigma-delta-modulation, bandpass-sampling, irregular-sampling, downsampling, upsampling]
+figures: [c6-smpl-folding, c6-smpl-copies, c6-smpl-prefilter, c6-smpl-kernels, c6-smpl-hold, c6-smpl-quantizer, c6-smpl-dither, c6-smpl-sigma-delta, c6-smpl-irregular]
+sources: [oppenheimschafer2010, mallat2009, whittaker1915, kotelnikov1933, shannon1949b, bennett1948, landau1967, grochenig1992, daubechiesdevore2003]
+source: content/C6-signal-processing/02-sampling/chapter.yaml
+source_hash: "953861e9"
+translator: agent
+reviewed_by: ""

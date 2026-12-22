@@ -1,7 +1,7 @@
 ---
 title: Cận điểm yên ngựa
 source: content/D2-combinatorics/11-coefficient-asymptotics/04-acf-saddle-bound.md
-source_hash: "b3a2232c"
+source_hash: "43088ec2"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ a(r) = n , \qquad\text{trong đó}\quad a(r) = \frac{r A'(r)}{A(r)} . $$ {#eq
 
 ::: definition def:acf-saddle-point (Điểm yên ngựa)
 Cho $a_n \ge 0$, và cho $A$ có ít nhất hai hệ số khác không. [Điểm yên ngựa]{.idx} của $A(r)/r^n$ là nghiệm $r = r_n$ của @eq:acf-saddle-equation trong $(0, R)$, khi nghiệm này tồn tại. Chặn $a_n \le A(r_n)/r_n^n$ là **cận điểm yên ngựa**.
+:::
+
+::: lean def:acf-saddle-point
 :::
 
 Cái tên đến từ mặt phẳng phức, nơi $r_n$ là một điểm yên ngựa của $\lvert A(z) / z^n \rvert$: @sec:acf-saddle-point cho thấy mặt này. Nghiệm là duy nhất khi nó tồn tại. Viết $p_k = a_k r^k / A(r)$: các số này không âm và có tổng bằng 1, và $a(r) = \sum k \, p_k$ là trung bình của $k$ theo các trọng số này. Đạo hàm của nó thỏa mãn

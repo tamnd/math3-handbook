@@ -1,7 +1,7 @@
 ---
 title: Đa tập, tập và vòng
 source: content/D2-combinatorics/07-symbolic-method/03-smb-multiset.md
-source_hash: "fe16c324"
+source_hash: "6f74b3fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,6 +122,9 @@ Với $\mathcal{B} = \mathcal{I}$, đây là chuỗi $\prod_n (1 + x^n)$ của c
 
 ::: definition def:smb-cycle (Phép dựng vòng)
 Cho $\mathcal{B}$ là một lớp với $b_0 = 0$. Một vòng của $\mathcal{B}$ là một dãy $(\beta_1, \dots, \beta_k)$ với $k \ge 1$, sai khác một phép quay: các dãy $(\beta_1, \dots, \beta_k)$ và $(\beta_{j+1}, \dots, \beta_k, \beta_1, \dots, \beta_j)$ cho cùng một vòng. **Phép dựng vòng** $\operatorname{CYC}(\mathcal{B})$ là lớp các vòng này, với kích thước của dãy.
+:::
+
+::: lean def:smb-cycle
 :::
 
 ::: theorem thm:smb-cycle (Phép dựng vòng) {lean="none: needs `log` of power series and the Möbius computation"}

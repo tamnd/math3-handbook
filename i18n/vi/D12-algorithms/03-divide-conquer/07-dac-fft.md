@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier nhanh"
 source: content/D12-algorithms/03-divide-conquer/07-dac-fft.md
-source_hash: "4f5483b8"
+source_hash: "f49ed264"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$
 trong đó $A(x) = \sum_j a_j x^j$. Nó cũng được gọi là biến đổi Fourier rời rạc của $a$.
 :::
 
+::: lean def:dac-transform
+:::
+
 Theo quy tắc Horner, phép biến đổi cần $\Theta(n^2)$ phép toán. Các căn của đơn vị cho phép cách tách của @sec:dac-point-value ở mỗi mức, nhờ bổ đề tiếp theo. @fig:dac-roots-of-unity minh họa nó với $n = 8$.
 
 ::: lemma lem:dac-halving (Bổ đề chia đôi)
@@ -28,6 +31,9 @@ Cho $n$ chẵn và $\omega$ là một căn nguyên thủy bậc $n$ của đơn 
 
 ::: proof
 Số $z = \omega^{n/2}$ có $z^2 = \omega^n = 1$, nên $z = \pm 1$, và $z \ne 1$, vì $\omega$ nguyên thủy và $0 < n/2 < n$. Vậy $z = -1$. Tiếp theo, $(\omega^2)^j = 1$ đúng khi $n$ chia hết $2j$, tức là khi $n/2$ chia hết $j$. Vậy $\omega^2$ là một căn nguyên thủy bậc $(n/2)$ của đơn vị.
+:::
+
+::: lean lem:dac-halving
 :::
 
 ::: figure fig:dac-roots-of-unity {fig=d12-dac-roots-of-unity width=0.8}
@@ -84,6 +90,9 @@ Với $n = 2^k$, @alg:dac-fft tính biến đổi của $a$ với $\frac{n}{2} \
 Tính đúng suy ra bằng quy nạp theo $k$ từ hai công thức ở trên. Các nửa là các biến đổi với căn $\omega^2$, là một căn nguyên thủy bậc $(n/2)$ của đơn vị theo @lem:dac-halving. Gọi $M(n)$ và $S(n)$ là số phép nhân và số phép cộng. Khi đó $M(1) = S(1) = 0$, và $M(n) = 2M(n/2) + n/2$ và $S(n) = 2S(n/2) + n$. Mỗi mức của cây đệ quy thực hiện $n/2$ phép nhân và $n$ phép cộng, và có $k = \log_2 n$ mức. Vậy $M(n) = \frac{n}{2} \log_2 n$ và $S(n) = n \log_2 n$.
 :::
 
+::: lean thm:dac-fft
+:::
+
 ## Không dùng đệ quy
 
 Các lá của cây đệ quy chứa các đầu vào theo một thứ tự mới. Với $n = 8$, phép tách đầu tiên đặt $a_0, a_2, a_4, a_6$ sang trái, và phép tách thứ hai đặt $a_0, a_4$ trước $a_2, a_6$. Các lá chứa $a_0, a_4, a_2, a_6, a_1, a_5, a_3, a_7$. Phần tử $a_j$ đi tới vị trí có 3 chữ số nhị phân là các chữ số của $j$ theo thứ tự ngược lại: $a_1 = a_{001}$ đi tới vị trí $100 = 4$. Một chương trình có thể hoán vị mảng theo thứ tự đảo bit này, rồi kết hợp tại chỗ các khối có độ dài $2, 4, \dots, n$, từ các lá đi lên. Bước của dòng 6 trên hai phần tử được gọi là một phép bướm, theo hình dạng của nó khi vẽ trong @fig:dac-butterfly. Hàm `FFTIter` của gói Go làm điều này, và @alg:dac-ntt dưới đây có cùng các vòng lặp.
@@ -110,6 +119,9 @@ $$
 Tổng bên trong bằng $n$ nếu $n$ chia hết $l - j$, và bằng 0 trong trường hợp còn lại (@prop:uni-power-sums). Với $0 \le j, l < n$, $n$ chia hết $l - j$ chỉ khi $l = j$. Vậy tổng bằng $n a_j$.
 :::
 
+::: lean prop:dac-inverse-transform
+:::
+
 Phép biến đổi ngược cũng là một phép biến đổi, nên FFT tính nó trong $O(n \log n)$ phép toán.
 
 ::: theorem thm:dac-convolution (Tích bằng FFT)
@@ -118,6 +130,9 @@ Cho $A$ và $B$ là các đa thức bậc nhỏ hơn $n$, và gọi $N$ là lũy
 
 ::: proof
 Vectơ $\hat a$ chứa các giá trị $A(\omega^k)$, $\hat b$ chứa $B(\omega^k)$, và tích của chúng chứa $C(\omega^k)$ với $0 \le k < N$. Bậc của $C$ nhiều nhất là $2n - 2 < N$, nên các giá trị này là biến đổi của các hệ số của $C$, được thêm số không cho đủ độ dài $N$. @prop:dac-inverse-transform cho lại các hệ số. Ba phép biến đổi cần $O(N \log N)$ phép toán và các tích cần $N$, và $N < 4n$.
+:::
+
+::: lean thm:dac-convolution
 :::
 
 Hàm `PolyMulFFT` của gói Go làm theo định lý với `FFTIter`. Hai vectơ mỗi vectơ có $10^6$ phần tử cần khoảng $10^{12}$ tích theo công thức tích chập. Với $N = 2^{21}$, ba phép biến đổi cần khoảng $2 \cdot 10^8$ phép toán.

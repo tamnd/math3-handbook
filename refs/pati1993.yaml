@@ -1,0 +1,11 @@
+key: pati1993
+type: inproceedings
+authors: [Y. C. Pati, R. Rezaiifar, P. S. Krishnaprasad]
+title: "Orthogonal matching pursuit: recursive function approximation with applications to wavelet decomposition"
+venue: Proceedings of the 27th Asilomar Conference on Signals, Systems and Computers
+publisher: IEEE
+year: 1993
+pages: 40-44
+doi: 10.1109/ACSSC.1993.342465
+open: false
+note: Adds to matching pursuit the orthogonal projection on all chosen vectors in each step.

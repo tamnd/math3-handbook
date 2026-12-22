@@ -22,6 +22,9 @@ $$ \dfrac{\Gamma \vdash M : \bot}{\Gamma \vdash \operatorname{abort}_A M : A}\ {
 A proof term of $A$ in the context $\Gamma$ is a term $M$ with $\Gamma \vdash M : A$.
 :::
 
+::: lean def:cuho-proof-term
+:::
+
 The context $\Gamma$ is a list of distinct variables with formulas, as in @def:stlc-context. A term in which only $\lambda$ and application occur is a term of the implicational fragment; the rest of this section is about these terms, and @sec:cuho-connectives treats the others. Since each term former has one typing rule, each term has at most one type in a given context, and the derivation of $\Gamma \vdash M : A$ is determined by $M$, as for @prop:stlc-unique-type.
 
 ## From derivations to terms and back
@@ -162,12 +165,18 @@ Part 1 is by induction on $D$, and we give the cases for implication. If $D$ is 
 Part 2 is by induction on the derivation of $\Delta \vdash M : A$, and each typing rule becomes the rule of logic of the same name. The rule var becomes a leaf with the label of the variable, and ${\to}\mathrm{E}$ becomes the rule ${\to}\mathrm{E}$. The rule ${\to}\mathrm{I}$ for $\lambda x{:}B.M_1$ becomes the rule ${\to}\mathrm{I}$ with the label of $x$, which discharges the leaves of $x$ and no others, since the labels of different variables differ. Part 3 holds because each step of one map undoes one step of the other.
 :::
 
+::: lean prop:cuho-proof-to-term
+:::
+
 ::: theorem thm:cuho-curry-howard (Curry-Howard correspondence)
 Let $\Gamma = B_1, \dots, B_k$ be formulas. Then $\Gamma \vdash_{\mathrm{i}} A$ if and only if there is a proof term $M$ with $x_1 : B_1, \dots, x_k : B_k \vdash M : A$. In particular $\vdash_{\mathrm{i}} A$ if and only if $A$, read as a type, has a closed term.
 :::
 
 ::: proof
 If $\Gamma \vdash_{\mathrm{i}} A$, take an intuitionistic derivation $D$ of $A$ with open assumptions in $\Gamma$. Part 1 of @prop:cuho-proof-to-term gives $\Delta \vdash M : A$ with the formulas of $\Delta$ in $\Gamma$. Replace each variable of $\Delta$ of the formula $B_i$ by $x_i$; two variables of the same formula become one, which keeps the type of $M$. Weakening adds the $x_i$ that do not occur. Conversely, part 2 turns a term into an intuitionistic derivation of $A$ whose open assumptions have formulas among $B_1, \dots, B_k$.
+:::
+
+::: lean thm:cuho-curry-howard
 :::
 
 The correspondence holds for each connective: @sec:cuho-connectives gives the cases of the proof for $\wedge$, $\vee$ and $\bot$. It is the **Curry-Howard correspondence**: formulas are types, intuitionistic derivations are proof terms, and the derivable formulas are the types that have closed terms.

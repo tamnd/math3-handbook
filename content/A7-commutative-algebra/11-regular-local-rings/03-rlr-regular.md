@@ -17,7 +17,7 @@ By @prop:rlr-dim-edim this says that $\mathfrak{m}$ has a set of $\dim A$ genera
 - The ring $\mathbb{Z}[x]_{(p, x)}$ has the maximal ideal $(p, x)$, and $0 \subset (p) \subset (p, x)$ gives $\dim \ge 2$. So it is regular of dimension $2$, and it contains no field.
 :::
 
-At the origin the node, the cusp and the cone are not regular, by @ex:rlr-edim. @fig:rlr-edim compares them with a line.
+At the origin the node, the cusp and the cone are not regular, by @ex:rlr-edim. @fig:rlr-edim compares the two curves with a line.
 
 ::: figure fig:rlr-edim {fig=a7-rlr-edim width=0.95}
 A line, a node and a cusp at the origin, with the dimension and the embedding dimension of the local ring. The ring is regular for the line, where the numbers agree. The two singular curves have the numbers $1$ and $2$.

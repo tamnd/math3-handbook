@@ -1,7 +1,7 @@
 ---
 title: Các số trong máy tính
 source: content/C1-numerical-analysis/01-floating-point/01-flp-numbers.md
-source_hash: "1f1902e8"
+source_hash: "02ad87de"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ N1 đã mô tả các số của `float64` (@def:num-float). Các định dạng
 Cho $\beta \ge 2$ và $p \ge 1$ là các số nguyên, và cho $e_{\min} < e_{\max}$ là các số nguyên. Hệ dấu phẩy động $F(\beta, p, e_{\min}, e_{\max})$ là tập các số thực
 $$ x = \pm (d_0 . d_1 d_2 \ldots d_{p - 1})_\beta \cdot \beta^{e} = \pm \Bigl( d_0 + \frac{d_1}{\beta} + \dots + \frac{d_{p - 1}}{\beta^{p - 1}} \Bigr) \beta^{e} , $$ {#eq:flp-system}
 với các chữ số $d_i \in \{0, 1, \dots, \beta - 1\}$ và một số mũ $e_{\min} \le e \le e_{\max}$. Số đó là chuẩn nếu $d_0 \ne 0$. Nó là dưới chuẩn nếu $d_0 = 0$ và $e = e_{\min}$. Số $0$ thuộc hệ. Số nguyên $\beta$ là cơ số và $p$ là độ chính xác.
+:::
+
+::: lean def:flp-system
 :::
 
 Một số chuẩn $x$ có $\beta^{e} \le \lvert x \rvert < \beta^{e + 1}$. Viết $x = \pm M \beta^{e - p + 1}$ với số nguyên $M = (d_0 d_1 \ldots d_{p - 1})_\beta$; khi đó $\beta^{p - 1} \le M < \beta^{p}$ nếu $x$ là số chuẩn và $0 < M < \beta^{p - 1}$ nếu nó là số dưới chuẩn. Trong cơ số 2, chữ số đầu của một số chuẩn là 1 và không được lưu.
@@ -47,6 +50,9 @@ Trong mỗi khoảng $[\beta^{e}, \beta^{e + 1})$, các số của hệ cách đ
 Cho $x$ là một số thực với $\lvert x \rvert \ge \beta^{e_{\min}}$, và cho $e$ là số nguyên với $\beta^{e} \le \lvert x \rvert < \beta^{e + 1}$. **Đơn vị ở vị trí cuối** của $x$ là $\operatorname{ulp}(x) = \beta^{e - p + 1}$. Với $\lvert x \rvert < \beta^{e_{\min}}$, nó là $\operatorname{ulp}(x) = \beta^{e_{\min} - p + 1}$.
 :::
 
+::: lean def:flp-ulp
+:::
+
 Vậy $\operatorname{ulp}(x)$ là khoảng cách giữa hai số của hệ nằm cạnh $x$. Trong độ chính xác kép, $\operatorname{ulp}(1) = 2^{-52}$ và $\operatorname{ulp}(10^{16}) = 2$; trên $2^{53}$, khoảng cách vượt quá 1, và $2^{53} + 1$ không được lưu. Với một số chuẩn $x$, $\beta^{-p} \lvert x \rvert < \operatorname{ulp}(x) \le \beta^{1 - p} \lvert x \rvert$: khoảng cách tương đối gần $10^{-300}$ cũng như gần $10^{300}$, và đây là lý do của cái tên dấu phẩy động. @fig:flp-spacing cho thấy bậc thang của các khoảng cách.
 
 ::: figure fig:flp-spacing {fig=c1-flp-spacing width=0.95}
@@ -56,6 +62,9 @@ Khoảng cách $\operatorname{ulp}(x)$ của độ chính xác kép. (a) Với $
 ::: definition def:flp-unit-roundoff (Đơn vị làm tròn)
 Epsilon máy của $F(\beta, p, e_{\min}, e_{\max})$ là $\varepsilon_{\mathrm{mach}} = \operatorname{ulp}(1) = \beta^{1 - p}$. **Đơn vị làm tròn** là
 $$ u = \frac{1}{2} \beta^{1 - p} = \frac{\varepsilon_{\mathrm{mach}}}{2} . $$ {#eq:flp-u}
+:::
+
+::: lean def:flp-unit-roundoff
 :::
 
 Điều này khớp với [[machine-epsilon|epsilon máy]] của A2 (@def:nla-machine-epsilon). Trong độ chính xác kép $u = 2^{-53} \approx 1.11 \cdot 10^{-16}$, và trong độ chính xác đơn $u = 2^{-24} \approx 5.96 \cdot 10^{-8}$. Một định dạng giữ khoảng $-\log_{10} u$ chữ số thập phân: 16 chữ số trong độ chính xác kép và 7 chữ số trong độ chính xác đơn. Trong Go, `math.Nextafter(x, y)` là số kế tiếp sau `x` theo hướng `y`, và nó cho khoảng cách:

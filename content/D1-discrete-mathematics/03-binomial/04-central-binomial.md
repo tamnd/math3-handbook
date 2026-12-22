@@ -8,6 +8,9 @@ Row $2n$ of Pascal's triangle has an odd number of entries, $2n + 1$, and so a m
 For $n \ge 0$, the **central binomial coefficient** is $\binom{2n}{n}$.
 :::
 
+::: lean def:central-binomial
+:::
+
 The first values, for $n = 0, 1, \dots, 8$, are
 $$ 1, \ 2, \ 6, \ 20, \ 70, \ 252, \ 924, \ 3432, \ 12870 . $$
 Each is roughly 4 times the one before, and a little less. The rest of the section makes this precise.
@@ -40,6 +43,9 @@ $$ \frac{4^n}{2n + 1} \le \binom{2n}{n} \le 4^n . $$
 
 ::: proof
 Row $2n$ has $2n + 1$ entries, and by @cor:bin-row-sum they add up to $2^{2n} = 4^n$. All entries are positive, so the one entry $\binom{2n}{n}$ is at most the sum $4^n$. By @prop:bin-unimodal, $\binom{2n}{n}$ is the largest of the $2n + 1$ entries, so it is at least their average, which is $4^n / (2n + 1)$.
+:::
+
+::: lean prop:central-binomial-bounds
 :::
 
 The proof uses two facts only, the sum of the row and the place of its peak. @fig:central-binomial shows them in row 20: the bars add up to $2^{20}$, their average height is $2^{20}/21$, and the middle bar stands above the average.

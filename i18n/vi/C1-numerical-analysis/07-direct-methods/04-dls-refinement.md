@@ -1,7 +1,7 @@
 ---
 title: Tinh chỉnh lặp
 source: content/C1-numerical-analysis/07-direct-methods/04-dls-refinement.md
-source_hash: "e49fc69f"
+source_hash: "73b1e860"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\hat{L} \hat{U} \approx PA$ là các nhân tử được tính và $x_0$ l�
 1. tính phần dư $r_k = b - A x_k$;
 2. giải $A d_k = r_k$ với các nhân tử $\hat{L}$ và $\hat{U}$;
 3. đặt $x_{k + 1} = x_k + d_k$.
+:::
+
+::: lean def:dls-refinement
 :::
 
 Trong hàm Go `Refine`, một bước là vòng lặp dưới đây. Cờ `extra` chọn cách tính phần dư: `Residual` tính nó trong độ chính xác làm việc, còn `Residual2` tính nó bằng một phép nhân cộng hợp nhất và một phép cộng không sai số, sao cho nó chính xác đến khoảng gấp đôi độ chính xác làm việc.
@@ -48,6 +51,9 @@ $$ \lVert e_{k + 1} \rVert \le \frac{\eta}{1 - \eta} \lVert e_k \rVert + \frac{\
 Đặt $F = A^{-1} E_k$. Vì $\lVert F \rVert < 1$, ma trận $I + F$ khả nghịch với $\lVert (I + F)^{-1} \rVert \le 1/(1 - \eta)$ theo chuỗi Neumann, và $A + E_k = A(I + F)$. Vì $r_k = -A e_k$,
 $$ e_{k + 1} = e_k + d_k = (A + E_k)^{-1} \bigl( (A + E_k) e_k - A e_k + f_k \bigr) = (I + F)^{-1} A^{-1} (E_k e_k + f_k) . $$
 Lấy chuẩn: $\lVert e_{k + 1} \rVert \le (\eta \lVert e_k \rVert + \varphi)/(1 - \eta)$. Thừa số $c = \eta/(1 - \eta)$ nhỏ hơn 1 vì $\eta < \frac{1}{2}$. Bằng quy nạp, $\lVert e_k \rVert \le c^{k} \lVert e_0 \rVert + \frac{\varphi}{1 - \eta}(1 + c + \dots + c^{k - 1})$, và tổng này dần tới $\frac{\varphi}{1 - \eta} \cdot \frac{1}{1 - c} = \frac{\varphi}{1 - 2\eta}$.
+:::
+
+::: lean thm:dls-refinement
 :::
 
 Bây giờ hãy thế các độ lớn vào. Theo @thm:dls-wilkinson, $E_k$ là sai số ngược của một phép giải, nên $\eta \approx \kappa(A) \gamma_{3n} n^{2} \rho_n$, và điều kiện $\eta < \frac{1}{2}$ đòi hỏi $A$ không có điều kiện quá xấu so với độ chính xác. Số hạng $f_k$ là sai số của phần dư.

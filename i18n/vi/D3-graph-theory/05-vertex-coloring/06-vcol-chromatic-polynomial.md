@@ -1,7 +1,7 @@
 ---
 title: Đa thức sắc độ
 source: content/D3-graph-theory/05-vertex-coloring/06-vcol-chromatic-polynomial.md
-source_hash: "9e8a363c"
+source_hash: "0b92c75e"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ P(G, k) = P(G - e, k) - P(G / e, k) . $$ {#eq:vcol-deletion-contraction}
 
 ::: proof
 Cho $e = uv$. Các cách tô màu đúng của $G - e$ chia thành hai nhóm. Trong nhóm thứ nhất, $u$ và $v$ có màu khác nhau. Đây là các cách tô màu đúng của $G$. Trong nhóm thứ hai, $u$ và $v$ có cùng màu. Một cách tô như vậy cho một cách tô màu đúng của $G/e$, với màu chung trên đỉnh được nhập. Mỗi cách tô màu đúng của $G/e$ đến từ đúng một cách tô trong nhóm này. Vậy $P(G - e, k) = P(G, k) + P(G/e, k)$.
+:::
+
+::: lean thm:vcol-deletion-contraction
 :::
 
 Các đồ thị ở vế phải có ít cạnh hơn. Một đồ thị không có cạnh nào có $k^n$ cách tô màu, nên quy nạp theo số cạnh cho thấy $P(G, k)$ là một đa thức theo $k$. @fig:vcol-deletion-contraction áp dụng công thức truy hồi cho $C_4$.

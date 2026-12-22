@@ -1,7 +1,7 @@
 ---
 title: Công thức Binet và tỉ số vàng
 source: content/D1-discrete-mathematics/06-recurrence-relations/05-binet.md
-source_hash: "8a21bcab"
+source_hash: "1213a52d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Quy tắc Fibonacci $F_n = F_{n-1} + F_{n-2}$ có đa thức đặc trưng $x^2 
 
 ::: definition def:golden-ratio (Tỉ số vàng)
 **Tỉ số vàng** là số $\phi = \frac{1 + \sqrt{5}}{2} \approx 1.618$. Ta viết $\psi = \frac{1 - \sqrt{5}}{2} \approx -0.618$ cho nghiệm còn lại của $x^2 - x - 1$.
+:::
+
+::: lean def:golden-ratio
 :::
 
 Hai nghiệm của $x^2 - x - 1$ có tổng bằng 1 và tích bằng $-1$, nên
@@ -46,6 +49,9 @@ Với mọi $n \ge 0$, $F_n$ là số nguyên gần $\phi^n / \sqrt{5}$ nhất.
 Theo @eq:rec-binet, $F_n - \phi^n/\sqrt{5} = -\psi^n/\sqrt{5}$. Vì $\lvert \psi \rvert < 1$ và $\sqrt{5} > 2$, hiệu này có giá trị tuyệt đối nhỏ hơn $\frac12$.
 :::
 
+::: lean prop:rec-fib-nearest
+:::
+
 Vậy $F_n$ tăng như một lũy thừa của $\phi$, gấp khoảng 1.618 lần sau mỗi bước, như @fig:rec-growth đã cho thấy. Tính theo chữ số thập phân, $F_n$ có khoảng $n \log_{10} \phi \approx 0.209 n$ chữ số: $F_{100} = 354224848179261915075$ có 21 chữ số. Thương của hai số liền nhau tiến gần tới $\phi$, như trong @fig:rec-ratio.
 
 ::: proposition prop:rec-fib-ratio (Thương của hai số liền nhau)
@@ -56,6 +62,9 @@ số này âm khi $n$ lẻ, dương khi $n$ chẵn, và có giá trị tuyệt �
 
 ::: proof
 Theo @eq:rec-binet, $\sqrt{5} (F_{n+1} - \phi F_n) = \phi^{n+1} - \psi^{n+1} - \phi^{n+1} + \phi \psi^n = \psi^n (\phi - \psi) = \sqrt{5} \, \psi^n$. Chia cho $F_n \ge 1$. Dấu là dấu của $\psi^n$, và $\lvert \psi \rvert < 0.62$.
+:::
+
+::: lean prop:rec-fib-ratio
 :::
 
 ::: figure fig:rec-ratio {fig=d1-fibonacci-ratio width=0.85}
@@ -79,6 +88,9 @@ Cố định $m \ge 1$ và dùng quy nạp mạnh theo $n$. Với $n = 0$, vế 
 Với $m = n = k \ge 1$, công thức cho $F_{2k} = F_k F_{k+1} + F_{k-1} F_k = F_k (F_{k+1} + F_{k-1})$, và $F_{k-1} = F_{k+1} - F_k$. Với $m = k + 1$ và $n = k$, nó cho $F_{2k+1} = F_{k+1}^2 + F_k^2$. Cả hai cũng đúng với $k = 0$, vì $F_0 = 0$ và $F_1 = 1$.
 :::
 
+::: lean prop:rec-doubling
+:::
+
 Các công thức nhân đôi đưa cặp $(F_k, F_{k+1})$ tới $(F_{2k}, F_{2k+1})$, và sau đó một phép cộng cho $(F_{2k+1}, F_{2k+2})$. Viết $n$ trong cơ số 2 và đọc các bit của nó từ trái sang. Nếu $k$ là số tạo bởi các bit đã đọc, bit tiếp theo $\beta$ biến $k$ thành $2k + \beta$.
 
 ::: algorithm alg:fast-doubling (Nhân đôi nhanh)
@@ -88,6 +100,9 @@ Các công thức nhân đôi đưa cặp $(F_k, F_{k+1})$ tới $(F_{2k}, F_{2k
 4. | đặt $(c, d) = \bigl( a(2b - a), \; a^2 + b^2 \bigr)$
 5. | nếu $\beta_i = 1$ thì đặt $(a, b) = (d, c + d)$, ngược lại đặt $(a, b) = (c, d)$
 6. trả về $a$
+:::
+
+::: lean alg:fast-doubling
 :::
 
 Trước mỗi vòng, $(a, b) = (F_k, F_{k+1})$, trong đó $k$ là số tạo bởi các bit đã đọc; lúc bắt đầu $k = 0$. Theo @prop:rec-doubling, vòng lặp đặt $(a, b) = (F_{2k+\beta_i}, F_{2k+\beta_i+1})$, và đây là bất biến cho $k$ tiếp theo. Sau vòng cuối, $k = n$. Vòng lặp chạy $\ell \approx \log_2 n$ lần, mỗi lần với một vài phép nhân. Trong Go, với các số nguyên lớn của gói `math/big`:

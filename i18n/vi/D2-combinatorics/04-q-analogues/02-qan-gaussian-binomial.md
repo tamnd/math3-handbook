@@ -1,7 +1,7 @@
 ---
 title: Hệ số nhị thức Gauss
 source: content/D2-combinatorics/04-q-analogues/02-qan-gaussian-binomial.md
-source_hash: "a123cf5a"
+source_hash: "f51c1540"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $$ [n]_q! = \Bigl( \sum_{u \in W(n, k)} q^{\operatorname{inv}(u)} \Bigr) \, [k]_
 Chia cho $[k]_q! \, [n - k]_q!$, đa thức này khác đa thức không.
 :::
 
+::: lean thm:qan-inversions-of-words
+:::
+
 Định lý trả lời phần đầu của @exr:pst-maj-q-binomial. Phần thứ hai nói rằng chỉ số chính có cùng đa thức trên $W(n, k)$, nên các hệ số nhị thức Gauss cũng là Mahon trên các từ.
 
 ::: proposition prop:qan-polynomial (Các nhị thức Gauss là đa thức)
@@ -56,6 +59,9 @@ Với $0 \le k \le n$, $\binom{n}{k}_q$ là một đa thức theo $q$ có bậc 
 
 ::: proof
 Theo @thm:qan-inversions-of-words hệ số của $q^i$ đếm các từ có $i$ nghịch thế. Từ duy nhất không có nghịch thế là $0^{n-k} 1^k$, và từ duy nhất có $k (n - k)$ nghịch thế, số lớn nhất có thể, là $1^k 0^{n-k}$.
+:::
+
+::: lean prop:qan-polynomial
 :::
 
 ::: corollary cor:qan-q-to-one (Giá trị tại q = 1)
@@ -121,6 +127,9 @@ $$ \binom{n}{k}_q = \binom{n}{n - k}_q \qquad \text{và} \qquad q^{k(n-k)} \bino
 
 ::: proof
 Đẳng thức thứ nhất đúng vì định nghĩa @eq:qan-gaussian đối xứng theo $k$ và $n - k$. Với đẳng thức thứ hai, viết $\binom{n}{k}_q = \sum_i a_i q^i$, trong đó $a_i$ là số từ trong $W(n, k)$ có $i$ nghịch thế. Phép đảo ngược thứ tự các chữ biến $W(n, k)$ thành chính nó. Một từ có $k(n - k)$ cặp gồm một số 1 và một số 0. Một cặp như vậy là nghịch thế của từ đảo ngược đúng khi cặp tương ứng không phải nghịch thế của $u$, nên $i$ nghịch thế trở thành $k(n - k) - i$. Do đó $a_i = a_{k(n-k)-i}$, chính là đẳng thức thứ hai.
+:::
+
+::: lean prop:qan-symmetry
 :::
 
 Đẳng thức thứ hai nói rằng các hệ số đọc xuôi và đọc ngược như nhau: đa thức là đối xứng. @fig:qan-coefficients cho thấy các hệ số của $\binom{8}{4}_q$. Chúng tăng đến giữa rồi giảm.

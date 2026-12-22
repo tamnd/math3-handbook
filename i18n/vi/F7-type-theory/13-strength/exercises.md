@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/13-strength/exercises.md
-source_hash: "fea9bc89"
+source_hash: "20a47ebc"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Hãy chạy mô hình tập hợp hữu hạn trên mọi hạng thức có ki�
 
 ::: exercise exr:tstr-lean-zfset {level=2 lean=true}
 Trong Lean với Mathlib, hãy chạy `#check ZFSet` và `#check @Cardinal.IsInaccessible.univ`. Hãy đọc các cấp vũ trụ trong đầu ra: `ZFSet.{u}` nằm trong vũ trụ nào, và định lý nói bản số nào là không đạt tới được? Hãy chứng minh bằng Mathlib rằng `Cardinal.univ.{0, 1}` là không đạt tới được và là bản số của `Cardinal.{0}`, và liên hệ nó với $\kappa_0$ của @fig:tstr-universes.
+:::
+
+::: lean exr:tstr-lean-zfset
 :::
 
 ::: exercise exr:tstr-system-t {level=3}

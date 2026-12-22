@@ -43,6 +43,9 @@ The proposition tells us how to go back. The first leaf removed is the smallest 
 5. add the edge between the two elements left in $V$
 :::
 
+::: lean alg:pruefer
+:::
+
 In @fig:pruefer the vertices that do not occur in $(6, 4, 6, 8, 4, 8)$ are 1, 2, 3, 5 and 7, so the first edge is $16$. Then 1 is gone, and the smallest vertex that does not occur in $(4, 6, 8, 4, 8)$ is 2, which gives the edge $24$. The function `Decode` of `examples/D1/pruefer` numbers the vertices from 0. It keeps for each vertex one more than the number of its places in the rest of the code. A vertex with the value 1 is then a leaf of the tree that is left:
 
 ```go file=examples/D1/pruefer/pruefer.go region=decode

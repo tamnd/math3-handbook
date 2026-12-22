@@ -10,6 +10,9 @@ Euler's question asks for a round trip that uses each edge once. The same questi
 A **Hamiltonian cycle** of a graph $G$ is a cycle that contains every vertex of $G$. A [Hamiltonian path]{.idx} is a path that contains every vertex. A graph with a Hamiltonian cycle is [Hamiltonian]{.idx}.
 :::
 
+::: lean def:hamiltonian-cycle
+:::
+
 In 1857 Hamilton invented a game, the Icosian game, on the corners of a dodecahedron. The player must find a round trip along the edges that visits all 20 corners. @fig:hamilton-dodecahedron shows the graph flat and one solution. The graphs $K_n$ and $C_n$ for $n \ge 3$ are Hamiltonian. The hypercube $Q_d$ for $d \ge 2$ is Hamiltonian too, by a list of binary words in which two neighbours differ in one place (@exr:conn-gray-code).
 
 ::: figure fig:hamilton-dodecahedron {fig=d1-hamilton-dodecahedron width=0.4}
@@ -24,6 +27,9 @@ Let $G$ be a Hamiltonian graph and $S$ a nonempty set of $k$ vertices. Then $G -
 
 ::: proof
 Let $C$ be a Hamiltonian cycle. Remove the $k$ vertices of $S$ from $C$. The cycle falls into at most $k$ pieces, each a path or empty, and these paths contain all vertices of $G - S$. Each path lies in one component of $G - S$, so there are at most $k$ components.
+:::
+
+::: lean prop:conn-hamilton-components
 :::
 
 So $K_{p,q}$ with $p < q$ is not Hamiltonian: the removal of the $p$ vertices of the smaller side leaves $q$ isolated vertices. A bipartite graph with an odd number of vertices is not Hamiltonian either, since a cycle alternates between the two sides and has an even length. The Petersen graph is not Hamiltonian, but neither test shows it. @exr:conn-petersen-hamilton gives a proof by cases.

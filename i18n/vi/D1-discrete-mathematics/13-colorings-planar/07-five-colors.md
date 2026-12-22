@@ -1,7 +1,7 @@
 ---
 title: Định lý năm màu
 source: content/D1-discrete-mathematics/13-colorings-planar/07-five-colors.md
-source_hash: "ed38f298"
+source_hash: "40ada837"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Với năm màu kế hoạch đó chỉ thất bại khi $v$ có năm đỉnh k�
 
 ::: definition def:col-kempe-chain (Xích Kempe)
 Cho $c$ là một cách tô màu một đồ thị $G$, và cho $i \ne j$ là hai màu. Cho $G_{ij}$ là đồ thị con của $G$ cảm sinh bởi các đỉnh có màu $i$ hoặc $j$. Một **xích Kempe** theo các màu $i$ và $j$ là một thành phần liên thông của $G_{ij}$. Với một đỉnh $u$ có màu $i$ hoặc $j$, xích Kempe của $u$ là thành phần liên thông của $G_{ij}$ chứa $u$.
+:::
+
+::: lean def:col-kempe-chain
 :::
 
 ::: lemma lem:col-kempe-swap (Đổi các màu trên một xích)

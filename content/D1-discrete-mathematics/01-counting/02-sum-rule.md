@@ -49,6 +49,9 @@ Let $A$ be a finite set and $B \subseteq A$. Then $\lvert A \setminus B \rvert =
 The sets $B$ and $A \setminus B$ are disjoint and their union is $A$. By @thm:sum-rule, $\lvert A \rvert = \lvert B \rvert + \lvert A \setminus B \rvert$.
 :::
 
+::: lean cor:cnt-complement
+:::
+
 The complement helps when the objects you want are many and the others are few. Of the integers in $[100]$, the multiples of 5 are $5, 10, \dots, 100$, which is 20 numbers, so $100 - 20 = 80$ integers in $[100]$ are not multiples of 5. The next section uses the complement for numbers that contain a given digit.
 
 ::: pitfall pit:cnt-overlap (Cases that overlap)
