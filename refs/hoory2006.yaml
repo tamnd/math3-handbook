@@ -1,0 +1,12 @@
+key: hoory2006
+type: article
+authors: [Shlomo Hoory, Nathan Linial, Avi Wigderson]
+title: Expander graphs and their applications
+journal: Bulletin of the American Mathematical Society
+volume: 43
+number: 4
+year: 2006
+pages: 439-561
+doi: 10.1090/s0273-0979-06-01126-8
+open: true
+note: "A survey of expander graphs. Section 10 treats lossless expanders, and Section 12 treats codes from expanders and their decoding in linear time."

@@ -46,7 +46,7 @@ Let $a \in \mathbb{R}^2$ with $a \ne 0$, let $c \in \mathbb{R}$, and let $L = \{
 :::
 
 ::: exercise exr:pfo-cube-root {level=3}
-Let $u_t + uu_x = 0$ with $g \in C^3(\mathbb{R})$ bounded, and let $T = -1/\min g'$ be finite and positive. Suppose that $g'(\xi) = -\frac1T$ at one point $\xi_0$ only, and that $g'''(\xi_0) > 0$. Let $x^* = \xi_0 + Tg(\xi_0)$.
+Let $u_t + uu_x = 0$ with $g \in C^3(\mathbb{R})$ bounded, and let $T = -1/\min g'$ be finite and positive. Suppose that $g'(\xi) = -\frac1T$ only at isolated points, that $\xi_0$ is one of them, and that $g'''(\xi_0) > 0$. Let $x^* = \xi_0 + Tg(\xi_0)$.
 
 1. Show that $\Phi_T'(\xi_0) = \Phi_T''(\xi_0) = 0$ and $\Phi_T'''(\xi_0) = Tg'''(\xi_0)$, and that $\Phi_T$ is a bijection of $\mathbb{R}$. So $u(x, T) = g(\Phi_T^{-1}(x))$ is defined.
 2. Show that, as $x \to x^*$,

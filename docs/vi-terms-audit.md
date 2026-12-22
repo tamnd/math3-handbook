@@ -2686,6 +2686,14 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | time average; space average | trung bình theo thời gian; trung bình theo không gian |
 | arithmetic-geometric mean; modulus; node (of a quadrature rule) | trung bình cộng-nhân; môđun; điểm nút |
 | rosette orbit; ring (in the plane) | quỹ đạo hình hoa thị; vành |
+| kick; perturbation; secular term (Chapter 11) | cú kích; nhiễu; số hạng trường kỳ |
+| averaging principle; averaged potential | nguyên lý trung bình hóa; thế lấy trung bình |
+| homological equation; Diophantine | phương trình đồng điều; Diophantus |
+| invariant circle; island; annulus | đường tròn bất biến; đảo; hình vành khăn |
+| twist map; twist theorem; return map | ánh xạ xoắn; định lý xoắn; ánh xạ quay về |
+| overlap (of resonances); Arnold diffusion | sự chồng lấn; khuếch tán Arnold |
+| slab; strip; gap; layer | tấm; dải; khe; lớp |
+| golden number; pigeonhole principle | tỉ số vàng; nguyên lý chuồng bồ câu |
 
 "Inertia tensor" is tensor quán tính, not tenxơ quán tính, because all other tensor terms of the registry use the spelling "tensor".
 

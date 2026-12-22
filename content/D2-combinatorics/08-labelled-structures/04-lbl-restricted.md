@@ -6,7 +6,7 @@ A condition on the sizes of the parts is a condition on the class $\mathcal{C}$ 
 
 ## Parts of restricted sizes
 
-::: proposition prop:lbl-restricted-blocks (Restricted cycles and blocks)
+::: proposition prop:lbl-restricted-blocks (Restricted cycles and blocks) {lean="none: rests on the exponential formula"}
 Let $R$ be a set of positive integers.
 
 1. The permutations of $[n]$ with each cycle length in $R$ have the exponential generating function $\exp \bigl( \sum_{k \in R} x^k/k \bigr)$.
@@ -19,7 +19,7 @@ The cycles of length $k$ on $[k]$ are $(k - 1)!$ objects, with the series $x^k/k
 
 For $R = \{1, 2\}$ in part 1, the permutations have only fixed points and 2-cycles. These are the involutions, the permutations $\sigma$ with $\sigma \circ \sigma$ the identity.
 
-::: proposition prop:lbl-involutions (Involutions)
+::: proposition prop:lbl-involutions (Involutions) {lean="none: rests on the exponential formula; the recurrence needs a bijection on `Perm (Fin n)`"}
 Let $t_n$ be the number of involutions of $[n]$. Then
 $$ \sum_{n \ge 0} t_n \frac{x^n}{n!} = \exp \Bigl( x + \frac{x^2}{2} \Bigr) , \qquad t_n = \sum_{j \ge 0} \frac{n!}{j! \, 2^j \, (n - 2j)!} , $$ {#eq:lbl-involutions}
 and $t_n = t_{n-1} + (n - 1) t_{n-2}$ for $n \ge 2$.
@@ -45,7 +45,7 @@ A derangement is a permutation with no cycle of length 1. So $R = \{2, 3, \dots\
 
 This is the series @eq:gf-derangement-egf of D1, found there from the fixed points. Here it comes from the cycles. The odd cycles give a series with a square root, and a recurrence that is easier to use than the series.
 
-::: proposition prop:lbl-odd-cycles (Odd cycles)
+::: proposition prop:lbl-odd-cycles (Odd cycles) {lean="none: rests on the exponential formula"}
 Let $a_n$ be the number of permutations of $[n]$ whose cycles all have odd length. Their series $A(x) = \exp \sum_{k \text{ odd}} x^k/k$ satisfies $A(x)^2 = \frac{1 + x}{1 - x}$, and
 $$ a_{2m} = \bigl( 1 \cdot 3 \cdots (2m - 1) \bigr)^2 , \qquad a_{2m+1} = (2m + 1) \, a_{2m} . $$ {#eq:lbl-odd-cycles}
 :::
@@ -83,7 +83,7 @@ The last claim is @eq:ptn-rising of D1, and the coefficient of $u^k$ in the seco
 
 At $u = 1$ the second series of @eq:lbl-stirling-bgf is $\exp(\exp x - 1)$. If we treat $\exp$ as a function of a real number, then $\exp(\exp x - 1) = e^{-1} \sum_m \exp(mx)/m!$, and the coefficient of $x^n/n!$ in $\exp(mx)$ is $m^n$. This suggests a formula for $B_n$ as an infinite sum. The proof needs a little care, since the formal series and the real sum live in different worlds.
 
-::: theorem thm:lbl-dobinski (Dobiński's formula)
+::: theorem thm:lbl-dobinski (Dobiński's formula) {lean="none: needs the Bell series `exp(e^x - 1)`, not in Mathlib"}
 For each $n \ge 0$,
 $$ B_n = \frac{1}{e} \sum_{m \ge 0} \frac{m^n}{m!} . $$ {#eq:lbl-dobinski}
 :::
