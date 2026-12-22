@@ -149,5 +149,28 @@ The size of this factor has a reason. A direction in a gap of the angle $a$ betw
 ::: solution exr:rmet-lean-speed
 By the quotient rule the derivatives are $\frac{2(1 - t^2)}{(1 + t^2)^2}$ and $\frac{-4t}{(1 + t^2)^2}$. The sum of the squares is $\frac{4(1 - t^2)^2 + 16t^2}{(1 + t^2)^4} = \frac{4(1 + t^2)^2}{(1 + t^2)^4}$, the square of $\frac{2}{1 + t^2}$.
 
-LEANBLOCK
+In Lean the first two parts state the derivatives, and the third is the sum of the squares.
+
+```lean
+example (t : ℝ) :
+    HasDerivAt (fun s : ℝ => 2 * s / (1 + s ^ 2))
+      (2 * (1 - t ^ 2) / (1 + t ^ 2) ^ 2) t ∧
+    HasDerivAt (fun s : ℝ => (1 - s ^ 2) / (1 + s ^ 2))
+      (-4 * t / (1 + t ^ 2) ^ 2) t ∧
+    (2 * (1 - t ^ 2) / (1 + t ^ 2) ^ 2) ^ 2
+      + (-4 * t / (1 + t ^ 2) ^ 2) ^ 2 = (2 / (1 + t ^ 2)) ^ 2 := by
+  have h : 1 + t ^ 2 ≠ 0 := by positivity
+  have hsq : HasDerivAt (fun s : ℝ => s ^ 2) (2 * t) t := by
+    simpa using hasDerivAt_pow 2 t
+  have hlin : HasDerivAt (fun s : ℝ => 2 * s) 2 t := by
+    simpa using (hasDerivAt_id t).const_mul 2
+  have hd := hsq.const_add 1
+  refine ⟨?_, ?_, ?_⟩
+  · refine (hlin.div hd h).congr_deriv ?_
+    ring
+  · refine ((hsq.const_sub 1).div hd h).congr_deriv ?_
+    ring
+  · field_simp
+    ring
+```
 :::
