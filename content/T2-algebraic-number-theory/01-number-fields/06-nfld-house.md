@@ -39,7 +39,7 @@ $$ \lvert a_k \rvert \leq \binom{d}{k}B^k \qquad (1 \leq k \leq d) . $$ {#eq:nfl
 The $a_k$ are rational integers by @prop:nfld-minimal-polynomial. So there are finitely many choices for each $a_k$, and finitely many polynomials $m_\alpha$ of degree at most $n$. Each has at most $n$ roots.
 :::
 
-Both hypotheses are needed. The numbers $\sqrt[k]{2}$ all have house at most $2$, but their degrees grow. And the bound must hold for all conjugates: the powers of $\sqrt 2 - 1$ are infinitely many integers of degree $2$ in the interval $(0, 1)$. The number $\alpha$ must also be an integer, since there are infinitely many rational numbers between $0$ and $1$.
+All hypotheses are needed. The numbers $\sqrt[k]{2}$ all have house at most $2$, but their degrees grow. And the bound must hold for all conjugates: the powers of $\sqrt 2 - 1$ are infinitely many integers of degree $2$ in the interval $(0, 1)$. The number $\alpha$ must also be an integer, since there are infinitely many rational numbers between $0$ and $1$.
 
 The proof is an algorithm, if we can decide whether the roots of a polynomial lie in a disc. A computation of the roots with rounding errors fails when a root lies on the circle. The next test uses only rational numbers.
 

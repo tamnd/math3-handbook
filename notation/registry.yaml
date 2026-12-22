@@ -313,6 +313,8 @@ symbols:
         meaning: 'Erlang''s probability of waiting, as C(c, a)'
       - scope: D5/08-berlekamp-welch
         meaning: 'the connection polynomial of a register'
+      - scope: D5/12-expander-codes
+        meaning: the binary code of a Tanner graph G, as C(G)
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -350,6 +352,8 @@ symbols:
         meaning: the largest proper submodule of the Verma module M(lambda), as N(lambda)
       - scope: A7/10-valuations-dedekind
         meaning: the norm N(I) of a nonzero ideal I of a Dedekind domain A, the number of elements of A/I, and the norm a^2 - d b^2 of a + b sqrt(d)
+      - scope: D5/12-expander-codes
+        meaning: the set of the checks that are joined to at least one position of S, as N(S)
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -784,6 +788,8 @@ symbols:
         meaning: the local monodromy round the branch point b_i, as sigma_i
       - scope: T2/01-number-fields
         meaning: the i-th embedding of a number field into C, as sigma_i
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the i-th embedding of a number field into C, as sigma_i
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1076,6 +1082,8 @@ symbols:
         meaning: the exponent of a test function
       - scope: D5/07-reed-solomon-bch
         meaning: 'an element of order n'
+      - scope: D5/12-expander-codes
+        meaning: the expansion of a bipartite expander, with more than alpha c |S| neighbours for each small set S
 
   # S22 Chapter 11
 
@@ -1861,6 +1869,8 @@ symbols:
         meaning: 'the polynomial of the syndromes'
       - scope: N9/02-transport-characteristics
         meaning: the part of the newborn that reaches the age a, as S(a)
+      - scope: D5/11-assmus-mattson
+        meaning: a Steiner system, as S(t, k, v)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -1892,6 +1902,8 @@ symbols:
         meaning: the friction coefficient of an oscillator
       - scope: C8/11-perturbation-kam
         meaning: a constant of the Diophantine condition
+      - scope: D5/12-expander-codes
+        meaning: the size of the small sets of a bipartite expander, as a fraction of n
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -3256,6 +3268,8 @@ symbols:
     local:
       - scope: A3
         meaning: the index of a subgroup H in G, the number of its left cosets
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the degree of an extension of number fields, or the index of a subgroup of the ring of integers
   - latex: '.[x]'
     meaning: the polynomials in x with coefficients in a field
     concept: polynomial
@@ -4295,6 +4309,8 @@ symbols:
         meaning: 'the left unitor of a monoidal category, from $I \otimes A$ to $A$'
       - scope: C5/09-spectral-clustering
         meaning: the j-th smallest eigenvalue of a graph Laplacian, as lambda_j
+      - scope: D5/11-assmus-mattson
+        meaning: the number of blocks through s given points, as lambda_s
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -4358,6 +4374,8 @@ symbols:
         scope: D5/02-linear-codes
       - scope: A7/09-hilbert-samuel
         meaning: the multiplicity of a module M for an ideal of definition q, as e(q, M), and of a local ring A, as e(A)
+      - scope: D5/12-expander-codes
+        meaning: the number of the pairs (s, t) with s in S and t in T that are joined by an edge, as e(S, T)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -4678,6 +4696,8 @@ symbols:
         meaning: the unknown function of a partial differential equation
       - scope: P4/08-branching-processes
         meaning: an eigenvector of the mean matrix, the values of one individual of each type
+      - scope: D5/12-expander-codes
+        meaning: the number of the unsatisfied checks
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -4793,6 +4813,8 @@ symbols:
         meaning: 'the number of servers'
       - scope: A9/08-weyl-group
         meaning: the product of all simple reflections in the order of their numbers
+      - scope: D5/12-expander-codes
+        meaning: the degree of the positions in a Tanner graph
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -4895,6 +4917,8 @@ symbols:
         meaning: the Courant number b tau / h of an explicit scheme
       - scope: N9/05-heat-equation
         meaning: the ratio tau / h^2 of a scheme for the heat equation; also the factor of a change of scale
+      - scope: D5/12-expander-codes
+        meaning: the largest size of an eigenvalue of a regular graph other than the first one
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5495,6 +5519,8 @@ symbols:
         meaning: the rank r_n of the boundary homomorphism of degree n
       - scope: C4/10-proximal-methods
         meaning: the primal residual r_k = A x_k + B z_k - c of ADMM
+      - scope: D5/12-expander-codes
+        meaning: the rate of the inner code, as r_0
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -5559,6 +5585,8 @@ symbols:
     local:
       - scope: T4/10-complex-multiplication
         meaning: the discriminant of an imaginary quadratic field K
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the discriminant of a number field K, with its sign, the discriminant of an integral basis
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'
     meaning: the signed-rank statistic, the sum of the ranks of the sizes |X_i| over the positive X_i
@@ -5628,6 +5656,8 @@ symbols:
         meaning: the Dirac delta distribution at a point a, phi -> phi(a), as \delta_a
       - scope: G6/08-algebraic-curves
         meaning: the number that measures how singular a plane curve is at a point q, as \delta_q
+      - scope: D5/12-expander-codes
+        meaning: the relative distance of the inner code, as delta_0
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -9093,6 +9123,8 @@ symbols:
         meaning: a basis vector v_j of the stabilizer, a discrete subgroup of R^n
       - scope: A9
         meaning: the vector 1 \otimes 1 that generates the Verma module M(lambda), as v_lambda
+      - scope: D5/11-assmus-mattson
+        meaning: the largest weight for which equal supports mean multiples, as v_0
   # D4 Probabilistic Method, Chapter 12
   - latex: 'p_c(.)'
     meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
@@ -9391,6 +9423,8 @@ symbols:
         scope: T4/10-complex-multiplication
       - meaning: the discriminant of a basis w_1, ..., w_n of a field extension, det(Tr(w_i w_j)), or of a ring with a Z-basis
         scope: A7/05-integral-extensions
+      - meaning: the discriminant of a basis w_1, ..., w_n of a number field, det(Tr(w_i w_j)), or of a polynomial
+        scope: T2/02-norm-trace-discriminant
   - latex: '\operatorname{herdisc}(.)'
     meaning: the hereditary discrepancy of a set system, the largest discrepancy of a restriction
     concept: hereditary-discrepancy
@@ -9439,6 +9473,8 @@ symbols:
     local:
       - scope: C8/04-small-oscillations
         meaning: the amplitude of the motion of a pivot
+      - scope: D5/12-expander-codes
+        meaning: the degree of the checks in a Tanner graph, or a bound for it, and the degree of a regular graph
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -9609,6 +9645,9 @@ symbols:
     meaning: the words (Tr(y_1), ..., Tr(y_n)) with y in the code D
     concept: field-trace
     volume: D5
+    local:
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the trace of an element of a number field, from the field to Q
   # D5 Coding Theory, Chapter 9
   - latex: '\operatorname{RM}(r, m)'
     meaning: the Reed-Muller code of order r and length 2^m
@@ -10327,6 +10366,30 @@ symbols:
   - latex: '\mathfrak{M}'
     meaning: the maximal ideal of the local ring of k[x_1, ..., x_r] at the origin
     volume: A7
+  # D5 Coding Theory, Chapter 11
+  - latex: '\operatorname{supp}(c)'
+    meaning: the support of the codeword c
+    concept: codeword-support
+    volume: D5
+  - latex: 't\text{-}(v, k, \lambda)'
+    meaning: the parameters of a design
+    concept: t-design
+    volume: D5
+  - latex: 'C^T'
+    meaning: the code C punctured on T
+    volume: D5
+  - latex: 'D_T'
+    meaning: the dual of the code C punctured on T, the dual code of C shortened on T
+    volume: D5
+  # D5 Coding Theory, Chapter 12
+  - latex: 'v'
+    meaning: the number of the wrong positions of a word
+    concept: bit-flipping-algorithm
+    volume: D5
+  - latex: 'G_{1000}'
+    meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
+    concept: tanner-graph
+    volume: D5
   # T2 Algebraic Number Theory, Chapter 1
   - latex: 'r_1'
     meaning: the number of real embeddings of a number field
@@ -10343,6 +10406,19 @@ symbols:
   - latex: 'w_K'
     meaning: the number of roots of unity in a number field K
     concept: number-field
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 2
+  - latex: '\operatorname{N}_{.}(.)'
+    meaning: the norm of an element from a field L to a subfield K, as N_(L/K)(a)
+    concept: field-norm
+    volume: T2
+  - latex: '\operatorname{N}(.)'
+    meaning: the norm of an element of a number field, from the field to Q
+    concept: field-norm
+    volume: T2
+  - latex: '\operatorname{disc} .'
+    meaning: the discriminant of a polynomial f, as disc f, or of the basis of powers 1, a, ..., a^(n-1), as disc Z[a]
+    concept: polynomial-discriminant
     volume: T2
   # T2 Algebraic Number Theory, Chapter 3
   - latex: '\operatorname{N}\mathfrak{a}'

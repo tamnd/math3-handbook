@@ -18,7 +18,7 @@ Let $K$ be a number field of degree $n$, and let $\mu_K$ be the set of all roots
 3. A real embedding is injective, and it sends $\mu_K$ to real roots of unity. These are $1$ and $-1$.
 :::
 
-By part 3, a field of odd degree contains only $\pm 1$, and so does every totally real field. Part 2 bounds $w_K$, because $\varphi(m)$ grows with $m$. Its converse fails: $\varphi(4) = 2$ divides the degree of $\mathbb{Q}(\sqrt 2)$, but this field has no root of unity of order $4$. @exr:nfld-roots-of-unity proves the finiteness in another way, with the bound $w_K \leq 2n^2$.
+By part 3, a field of odd degree contains only $\pm 1$, and so does every totally real field. Part 2 bounds $w_K$, because $\varphi(m)$ tends to infinity with $m$ (@exr:nfld-roots-of-unity). Its converse fails: $\varphi(4) = 2$ divides the degree of $\mathbb{Q}(\sqrt 2)$, but this field has no root of unity of order $4$. @exr:nfld-roots-of-unity proves the finiteness in another way, with the bound $w_K \leq 2n^2$.
 
 ::: example ex:nfld-quadratic-units (Quadratic fields)
 Let $K$ be a quadratic field, and let $m = w_K$. Then $\varphi(m)$ divides $2$ and $m$ is even. The even $m$ with $\varphi(m) \leq 2$ are $2$, $4$ and $6$. If $m = 4$, then $i \in K$ and $K = \mathbb{Q}(i)$. If $m = 6$, then $\zeta_6 = (1 + \sqrt{-3})/2$ is in $K$ and $K = \mathbb{Q}(\sqrt{-3})$. So

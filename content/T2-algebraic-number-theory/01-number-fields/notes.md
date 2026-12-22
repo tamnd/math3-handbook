@@ -8,7 +8,7 @@ Gauss announced in 1831 his second memoir on biquadratic residues, which works w
 
 Dedekind gave the definition that this chapter uses. In 1871 he defined the integers of a field of algebraic numbers as the roots of monic polynomials with integer coefficients, in a supplement to Dirichlet's lectures [@dedekind1871]. His memoir of 1877 explains the theory at length [@dedekind1877], and Stillwell translated it into English [@dedekind1996]. It shows with the numbers $a + b\sqrt{-5}$ why unique factorization fails. Hilbert's report of 1897 organized the theory of Kummer, Dedekind and Kronecker [@hilbert1897].
 
-Kronecker's paper of 1857 has two theorems on monic equations with integer coefficients [@kronecker1857]. @thm:nfld-kronecker goes back to it. Schinzel and Zassenhaus refined both theorems in 1965 and asked how close to $1$ the largest conjugate can be [@schinzelzassenhaus1965]. Dimitrov answered their question in 2019 [@dimitrov2019].
+Kronecker's paper of 1857 has two theorems on monic equations with integer coefficients [@kronecker1857]. By the first, the roots are roots of unity if they all have absolute value $1$, and @thm:nfld-kronecker goes back to it. The second is close to @exr:nfld-two-cos. Schinzel and Zassenhaus refined both theorems in 1965 [@schinzelzassenhaus1965]. They conjectured that a nonzero integer of degree $n$ that is not a root of unity has a house of at least $1 + c/n$, with a constant $c > 0$. Dimitrov proved this in 2019 [@dimitrov2019].
 
 ## Where it goes
 

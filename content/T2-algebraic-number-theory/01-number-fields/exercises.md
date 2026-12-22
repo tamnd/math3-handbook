@@ -93,7 +93,7 @@ Let $M_n$ be the smallest house greater than $1$ of an algebraic integer of degr
 
 1. Show that $M_n$ exists and that $M_n \leq 2^{1/n}$.
 2. Show that $M_1 = 2$ and $M_2 = \sqrt 2$.
-3. Schinzel and Zassenhaus asked how close to $1$ the numbers $M_n$ come. Dimitrov proved $M_n \geq 2^{1/(4n)}$ for $n > 1$ [@dimitrov2019]. Deduce that $n(M_n - 1)$ lies between two positive constants for $n > 1$.
+3. Schinzel and Zassenhaus conjectured that $M_n \geq 1 + c/n$ with a constant $c > 0$. Dimitrov proved $M_n \geq 2^{1/(4n)}$ for $n > 1$ [@dimitrov2019]. Deduce that $n(M_n - 1)$ lies between two positive constants for $n > 1$.
 4. Compute $M_3$, and compare it with $2^{1/3}$.
 :::
 
