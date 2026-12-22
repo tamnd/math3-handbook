@@ -2,7 +2,7 @@
 title: A proof without volumes
 ---
 
-The first proof used the geometry of numbers of Chapter 5. Adolf Hurwitz found a proof that uses only the pigeonhole principle [@hurwitz1919]. Its idea is a weak form of the division with remainder.
+The first proof used the geometry of numbers of Chapter 5. Adolf Hurwitz found another proof in 1895 [@hurwitz1895a]. It rests on a weak form of the division with remainder. We prove this lemma with the pigeonhole principle.
 
 ## Almost a division
 
@@ -19,7 +19,7 @@ where $\sigma$ runs through the embeddings of $K$ in $\mathbb{C}$.
 
 For an imaginary quadratic field the lemma has a picture. Divide by $b$ and put $z = a/b$. The norm is the square of the absolute value, so the lemma asks for $\lvert tz - w \rvert < 1$, that is,
 $$ \Bigl\lvert z - \frac wt \Bigr\rvert < \frac1t . $$
-So the open discs of radius $1/t$ around the points $w/t$ with $w \in \mathcal{O}_K$ and $t \leq T$ must cover the plane. @fig:fcls-hurwitz shows this for $\mathbb{Q}(\sqrt{-5})$.
+So the open discs of radius $1/t$ around the points $w/t$ with $w \in \mathcal{O}_K$ and $t \leq T$ must cover all points of $K$. It is enough that they cover the plane. @fig:fcls-hurwitz shows this for $\mathbb{Q}(\sqrt{-5})$.
 
 ::: figure fig:fcls-hurwitz {fig=t2-fcls-hurwitz width=0.85}
 The integers of $\mathbb{Q}(\sqrt{-5})$ in the complex plane. On the left, the discs of radius $1$ around the integers leave gaps, so there is no division with remainder. On the right, the discs of radius $\frac12$ around the halves of integers fill the gaps, so $T = 2$ is enough.
@@ -41,7 +41,7 @@ Now put $\mathfrak{c} = T!\,b^{-1}\mathfrak{a}$. By the inclusion, $\mathfrak{c}
 By the unique factorization of ideals, $(T!)$ has only finitely many divisors. So there are only finitely many classes.
 :::
 
-The proof uses no volume and no discriminant. It needs only that $\mathcal{O}_K$ has a finite basis and that the norm of a nonzero integer is a positive integer up to sign. The same argument also works for the coordinate rings of curves over finite fields.
+The proof uses no volume and no discriminant. It needs only a finite basis of $\mathcal{O}_K$, the norm with its integer values, and the unique factorization of ideals. The same argument also works for the coordinate rings of smooth affine curves over finite fields.
 
 ## Comparing the two proofs
 
@@ -53,7 +53,7 @@ But @fig:fcls-hurwitz shows that $T = 2$ is enough here. Then every class contai
 
 To see that the discs cover the plane, it is enough to look at one cell. By symmetry and translation let $z = x + yi$ with $0 \leq x \leq \frac12$ and $0 \leq y \leq \frac12\sqrt5$. If $x^2 + y^2 < 1$, then $z$ is in the disc around $0$. Otherwise $y \geq \sqrt{1 - x^2} \geq \frac12\sqrt3$. So $z$ has a vertical distance of at most $\frac12\sqrt5 - \frac12\sqrt3 < 0.26$ from the line $y = \frac12\sqrt5$. The points $\frac12\sqrt{-5}$ and $\frac12(1 + \sqrt{-5})$ lie on this line, and one of them has a horizontal distance of at most $\frac14$ from $z$. So $z$ is at a distance less than $\frac12$ from it.
 
-In general the first proof gives the better bound, and it is the one for computations. The second proof needs less theory, and it is the one that computer proofs prefer: the library of Lean derives the finiteness from a lemma of this kind (see the notes).
+In general the first proof gives the better bound, and it is the one for computations. The second proof needs less theory, and it is the one that Mathlib uses: this library of Lean derives the finiteness from a lemma of this kind (see the notes).
 
 ::: check chk:fcls-second-proof
 1. Compute $C$, $m$ and $T$ from @eq:fcls-hurwitz-constant for $\mathbb{Q}(i)$ with the basis $1, i$. Which $T$ is best possible?
