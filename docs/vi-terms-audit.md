@@ -2366,6 +2366,14 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | Poincaré's recurrence theorem | định lý hồi quy Poincaré |
 | non-squeezing theorem | định lý không nén được |
 | running system | hệ xuyên suốt |
+| running orbit; running units (Chapter 1) | quỹ đạo xuyên suốt; các đơn vị xuyên suốt |
+| frame; closed system; event | hệ quy chiếu; hệ kín; sự kiện |
+| torque; turning point (of a motion) | mômen lực; điểm quay lại |
+| semi-major / semi-minor axis | bán trục lớn / bán trục nhỏ |
+| nearest / farthest point (of an orbit) | điểm gần nhất / điểm xa nhất |
+| eccentric anomaly; mean anomaly; mean motion | dị thường tâm sai; dị thường trung bình; chuyển động trung bình |
+| orbit elements; escape speed; impact parameter | các yếu tố quỹ đạo; tốc độ thoát; tham số va chạm |
+| law of areas; Binet's equation | định luật diện tích; phương trình Binet |
 
 ### 5.15 Fourier analysis (N8)
 
@@ -2385,3 +2393,27 @@ N8 Chapter 5 chose these words. "Trapezoid rule" is công thức hình thang, as
 | compact support; mollifier; smoothing kernel | giá compact; hàm làm trơn; nhân làm trơn |
 | Gaussian means; round trip | trung bình Gauss; cả lượt đi và về |
 | uncertainty principle; characteristic function | nguyên lý bất định; hàm đặc trưng |
+
+### 5.16 Coding theory (D5)
+
+Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concepts/D.yaml`.
+
+| English | Vietnamese |
+|---|---|
+| sender; receiver; wire | bên gửi; bên nhận; đường dây |
+| place (of a word); flip a bit | vị trí; lật bit |
+| crossover / erasure probability | xác suất lật / xác suất xóa |
+| repetition code; parity code | mã lặp; mã chẵn lẻ |
+| even weight code | mã trọng số chẵn |
+| extended Hamming code; tetracode | mã Hamming mở rộng; tetracode |
+| majority vote | bỏ phiếu theo đa số |
+| nearest codeword / maximum likelihood decoding | giải mã theo từ mã gần nhất / hợp lý cực đại |
+| decoder; list decoder | bộ giải mã; bộ giải mã danh sách |
+| capacity; converse | dung lượng; phần đảo |
+| bound (noun); Singleton / Hamming / Gilbert-Varshamov bound | cận; cận Singleton / Hamming / Gilbert-Varshamov |
+| perfect code | mã hoàn hảo |
+| systematic form; doubly even | dạng hệ thống; chẵn kép |
+| syndrome decoding; leader | giải mã bằng hội chứng; đại diện |
+| information set decoding; guess | giải mã theo tập thông tin; lần đoán |
+| three-dimensional matching | bài toán ghép bộ ba |
+| NP-hard; NP-complete | NP-khó; NP-đầy đủ |

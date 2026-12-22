@@ -1,0 +1,12 @@
+key: shannon1949b
+type: article
+authors: [Claude E. Shannon]
+title: Communication in the presence of noise
+journal: Proceedings of the IRE
+volume: 37
+number: 1
+year: 1949
+pages: 10-21
+doi: 10.1109/JRPROC.1949.232969
+open: false
+note: Theorem 1 is the sampling theorem, which Shannon calls common knowledge in the communication art. The paper names the Nyquist interval and derives the capacity of a channel with white noise.

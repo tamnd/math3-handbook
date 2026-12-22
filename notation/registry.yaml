@@ -425,6 +425,8 @@ symbols:
     local:
       - scope: C5/09-spectral-clustering
         meaning: the volume of a vertex set, the sum of the degrees of its vertices
+      - scope: N8/07-poisson-summation
+        meaning: the volume of a cell of a lattice L
   - latex: '\ker .'
     meaning: the kernel of a linear map, the vectors that it sends to 0
     concept: kernel
@@ -642,6 +644,8 @@ symbols:
         scope: G6
       - meaning: a parity check matrix of a linear code
         scope: D5/02-linear-codes
+      - scope: N8/06-plancherel
+        meaning: the Hilbert transform on L^2(R), as H f, the multiplier -i sgn(xi)
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1785,6 +1789,8 @@ symbols:
         meaning: the hat matrix H_lambda = X (X^T X + lambda I)^{-1} X^T of ridge regression
       - scope: N8
         meaning: the heat kernel on the circle H_t, the sum over n of e^{-n^2 t} e^{in theta}
+      - scope: N8/06-plancherel
+        meaning: the n-th Hermite polynomial of the physicists, (-1)^n e^{x^2} (d/dx)^n e^{-x^2}, as H_n
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -1850,6 +1856,9 @@ symbols:
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
     volume: P1
+    local:
+      - scope: N8/06-plancherel
+        meaning: the Fourier-Plancherel transform on L^2(R^n), as \mathcal{F} f
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -2367,6 +2376,10 @@ symbols:
         meaning: the convolution of two integrable functions on the circle, the mean of f(theta - t) g(t) over the circle
       - scope: N8/05-fourier-transform
         meaning: the convolution of two integrable functions on R^n, the integral of f(x - y) g(y) dy
+      - scope: N8/06-plancherel
+        meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
+      - scope: N8/07-poisson-summation
+        meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -4807,6 +4820,10 @@ symbols:
         meaning: the n-th Fourier coefficient of f on the circle, as \hat f(n)
       - scope: N8/05-fourier-transform
         meaning: the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx, as \hat f(\xi)
+      - scope: N8/06-plancherel
+        meaning: the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx, as \hat f(\xi)
+      - scope: N8/07-poisson-summation
+        meaning: the Fourier transform of f in L^1(R^n) or in L^2(R), as \hat f(\xi)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -5108,6 +5125,8 @@ symbols:
         meaning: the multiplicity e_p of a holomorphic map at a point p, the k of the local form z to z^k
       - scope: N8
         meaning: the wave e^{i n theta} on the circle, as e_n
+      - scope: N8/06-plancherel
+        meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -5635,6 +5654,8 @@ symbols:
     local:
       - scope: D4/04-random-graphs
         meaning: the binomial random graph G(n, p) on [n], each pair an edge with probability p independently; with an integer m in place of p, the uniform random graph G(n, m)
+      - scope: N8/07-poisson-summation
+        meaning: the quadratic Gauss sum, the sum of e^{2 pi i n^2/N} over n mod N
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -6869,6 +6890,9 @@ symbols:
     meaning: the parameter of a self-concordant barrier, which bounds the duality gap by vartheta/t
     concept: self-concordant-function
     volume: C4
+    local:
+      - scope: N8/07-poisson-summation
+        meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
   # C4 Optimization, Chapter 10
   - latex: 'x^\circ'
     meaning: the vector x° with few nonzero entries that generates the data b of a lasso
@@ -8183,6 +8207,27 @@ symbols:
     meaning: the inverse Fourier transform of f, the integral of f(xi) e^{2 pi i x.xi} d xi
     concept: fourier-inversion-formula
     volume: N8
+  # N8 Fourier Analysis, Chapter 6
+  - latex: 'h_{.}'
+    meaning: the n-th Hermite function H_n(sqrt(2 pi) x) e^{-pi x^2} on R, as h_n
+    concept: hermite-function
+    volume: N8
+  - latex: "p'"
+    meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
+    concept: hausdorff-young-inequality
+    volume: N8
+  # N8 Fourier Analysis, Chapter 7
+  - latex: 'f_{\mathrm{per}}'
+    meaning: the periodization of f, the sum of f(x + n) over the integers n
+    concept: periodization
+    volume: N8
+  - latex: 'L^*'
+    meaning: the dual lattice of L, the vectors w with w.v an integer for all v in L
+    concept: dual-lattice
+    volume: N8
+  - latex: '\operatorname{sinc}(.)'
+    meaning: the function sin(pi u)/(pi u), with the value 1 at 0
+    volume: N8
   # A7 Commutative Algebra, Chapter 1
   - latex: '\operatorname{Spec} .'
     meaning: the prime spectrum of a commutative ring A, the set of its prime ideals with the Zariski topology
@@ -8201,6 +8246,9 @@ symbols:
     meaning: the localization of A at the powers of f
     concept: ring-localization
     volume: A7
+    local:
+      - scope: N8/06-plancherel
+        meaning: the autocorrelation of f in L^2, the integral of conj(f(y)) f(y + x) over y
   - latex: 'A_{\mathfrak{p}}'
     meaning: the localization of A at the complement of a prime p
     concept: ring-localization

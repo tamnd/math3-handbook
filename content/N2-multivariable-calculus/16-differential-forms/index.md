@@ -25,3 +25,9 @@ After this chapter you can:
 - compute pullbacks, and write the change of variables formula as the invariance of an integral under pullback;
 - integrate a form over a singular cube, compute the boundary of a cube, and prove Stokes's theorem for cubes;
 - state the Poincaré lemma, and show with the angle form that a closed form need not be exact.
+
+## Prerequisites
+
+From Chapters 4 to 6 you need the total derivative (@def:total-derivative), the chain rule (@thm:chain-rule-rn) and Schwarz's theorem on mixed partial derivatives (@thm:schwarz). From Chapters 10 and 11 you need Fubini's theorem on boxes (@thm:fubini-box) and the change of variables theorem (@thm:change-of-variables).
+
+From Chapter 12 you need line integrals (@def:line-integral-vector), the gradient theorem (@thm:gradient-theorem), star-shaped sets and the Poincaré lemma for fields (@def:star-shaped, @thm:poincare-lemma). You also need the angle form (@prop:angle-form-not-exact). From Chapter 13 you need Green's theorem (@thm:green-general), and from Chapter 14 the flux integral (@def:flux-integral). From Chapter 15 you need the theorems of Stokes and Gauss (@thm:stokes-surface, @thm:gauss-general) and the rules $\operatorname{curl} \nabla f = \mathbf{0}$ and $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ (@prop:curl-grad-zero, @prop:div-curl-zero). From A1 you need the determinant as a signed volume (@def:determinant, @thm:det-volume).
