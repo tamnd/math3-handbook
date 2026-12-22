@@ -6,7 +6,7 @@ A microphone produces a function of time, and a computer stores a list of number
 
 ## Band-limited functions
 
-In this section $f \in L^2(\mathbb{R})$, and $\hat f$ is its Fourier transform in the sense of Chapter 6. It is a function in $L^2(\mathbb{R})$ with $\lVert \hat f \rVert_2 = \lVert f \rVert_2$, and it agrees with the integral when $f \in L^1 \cap L^2$.
+In this section $f \in L^2(\mathbb{R})$, and $\hat f$ is its transform $\mathcal{F} f$ (@def:plch-transform-l2). By @thm:plch-plancherel $\lVert \hat f \rVert_2 = \lVert f \rVert_2$, and $\hat f$ agrees with the integral when $f \in L^1 \cap L^2$.
 
 ::: definition def:psum-band-limited (Band-limited function)
 Let $W > 0$. A function $f \in L^2(\mathbb{R})$ is **band-limited** to $[-\frac W2, \frac W2]$ if $\hat f(\xi) = 0$ for almost every $\xi$ with $|\xi| > \frac W2$. The **Nyquist rate** of $f$ is the smallest $W \ge 0$ with this property.
@@ -14,7 +14,7 @@ Let $W > 0$. A function $f \in L^2(\mathbb{R})$ is **band-limited** to $[-\frac 
 
 The Nyquist rate is twice the highest frequency in $f$, and it counts samples per unit of time. We use the same word for a finite sum of waves $\cos 2\pi\nu x$ and $\sin 2\pi\nu x$. Such a sum is not in $L^2(\mathbb{R})$, but its frequencies can be read off, and its Nyquist rate is twice the largest one.
 
-A band-limited function is smooth, up to a change on a null set. By the Cauchy-Schwarz inequality $\int |\hat f| \le \sqrt W \, \lVert \hat f \rVert_2$, so $\hat f$ is integrable. The inverse transform of Chapter 6 is then given by the integral, and
+A band-limited function is smooth, up to a change on a null set. By the Cauchy-Schwarz inequality $\int |\hat f| \le \sqrt W \, \lVert \hat f \rVert_2$, so $\hat f$ is integrable. By @thm:plch-plancherel the inverse transform is then given by the integral, and
 $$ f(x) = \int_{-W/2}^{W/2} \hat f(\xi) \, e^{2\pi i x\xi} \, d\xi $$ {#eq:psum-band-inverse}
 for almost every $x$. The right side is continuous in $x$, and we always take $f$ to be this continuous function. Then its values at single points have a meaning, and
 $$ |f(x)| \le \sqrt W \, \lVert f \rVert_2 \qquad (x \in \mathbb{R}) . $$ {#eq:psum-band-sup}
@@ -24,7 +24,7 @@ No function other than $0$ is both band-limited and zero outside a bounded inter
 
 Write
 $$ \operatorname{sinc}(u) = \frac{\sin \pi u}{\pi u}, \qquad \operatorname{sinc}(0) = 1 . $$
-It is $1$ at $0$ and $0$ at every other integer. By @ex:ftr-four and inversion, $\operatorname{sinc}$ has the transform $\mathbf{1}_{[-1/2, 1/2]}$ in the sense of Chapter 6.
+It is $1$ at $0$ and $0$ at every other integer. By @ex:ftr-four and @thm:plch-plancherel, $\operatorname{sinc}$ has the transform $\mathbf{1}_{[-1/2, 1/2]}$ in $L^2(\mathbb{R})$.
 
 ::: theorem thm:psum-sampling (Sampling theorem)
 Let $f \in L^2(\mathbb{R})$ be band-limited to $[-\frac W2, \frac W2]$ and continuous. Then

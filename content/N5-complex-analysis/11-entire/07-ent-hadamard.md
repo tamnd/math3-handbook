@@ -10,6 +10,9 @@ The factor $e^{g}$ in the Weierstrass theorem can be any entire function without
 Let $a_1, a_2, \dots$ be nonzero complex numbers with $|a_n| \to \infty$ and a finite exponent of convergence. The [genus]{.idx} of the sequence is the least integer $p \ge 0$ with $\sum_n |a_n|^{-(p + 1)} < \infty$. The product $\prod_n E_p(z/a_n)$ for this $p$ is the [canonical product]{.idx} of the sequence.
 :::
 
+::: lean def:ent-genus
+:::
+
 By @thm:ent-weierstrass with all $p_n = p$, the canonical product converges and is entire. If $\lambda$ is the exponent of convergence, then $p \le \lambda \le p + 1$. The zeros of $\sin \pi z$ other than $0$ have the genus $1$, and those of $\cos \sqrt{z}$ have the genus $0$.
 
 ## The theorem

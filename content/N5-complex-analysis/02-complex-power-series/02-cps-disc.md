@@ -30,6 +30,9 @@ Let $|z| > R$. Then $1/|z| < \rho$, so $|a_n|^{1/n} > 1/|z|$ for infinitely many
 The number $R \in [0, \infty]$ of @thm:cps-cauchy-hadamard is the [[radius-of-convergence]] of the power series @eq:cps-power-series. The open disc $D(c, R) = \{ z : |z - c| < R \}$ is its **disc of convergence**. It is the whole plane if $R = \infty$, and it is empty if $R = 0$. The circle $|z - c| = R$ is the circle of convergence.
 :::
 
+::: lean def:cps-disc-of-convergence
+:::
+
 The theorem says nothing about the points of the circle of convergence (@ex:cps-boundary). When the ratios of the coefficients converge, they give the radius without a limit superior. If $a_n \ne 0$ for large $n$ and $|a_n/a_{n+1}| \to L$, then $R = L$, by the same argument as in N1 (@prop:ps-ratio-radius).
 
 ::: example ex:cps-radii (Radii of convergence)

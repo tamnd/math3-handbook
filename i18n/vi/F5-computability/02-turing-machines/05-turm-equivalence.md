@@ -1,7 +1,7 @@
 ---
 title: Máy Turing và máy thanh ghi
 source: content/F5-computability/02-turing-machines/05-turm-equivalence.md
-source_hash: "01ecad57"
+source_hash: "c8d74781"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ Các thanh ghi $R_0 = 3$, $R_1 = 2$, $R_2 = 0$ và $R_3 = 1$ trên một băng, 
 
 ::: algorithm alg:turm-from-regm (Dịch một chương trình thanh ghi thành một máy Turing)
 1. đầu vào: một chương trình $P = I_1, \dots, I_n$ cho các hàm $k$ biến, nêu tên các thanh ghi $R_0, \dots, R_m$
-2. chuẩn bị: trên $1^{x_1} \sqcup \cdots \sqcup 1^{x_k}$, viết $\#$ lên mỗi ký hiệu trống giữa các khối và sau khối cuối cùng; thêm $\#$ cho các thanh ghi $R_{k + 1}, \dots, R_m$; đi ngược lại và viết $\#\$$ ở bên trái, khối rỗng của $R_0$; chuyển sang trạng thái của $I_1$ trên ô bên phải $\$$
-3. $\mathrm{inc}(r)$: đi qua $r$ dấu phân cách; viết $1$ lên ô đầu tiên của khối của $R_r$ và dịch phần còn lại của băng sang phải một ô, mang một ký hiệu trong trạng thái; đi ngược lại tới $\$$ và chuyển sang trạng thái của lệnh tiếp theo
-4. $\mathrm{dec}(r, j)$: đi qua $r$ dấu phân cách; trên một $\#$ thì khối rỗng, nên đi ngược lại và chuyển sang trạng thái của $I_j$; trên một $1$ thì đánh dấu nó là $X$, đi ngược lại tới $\$$, dịch băng từ $\$$ tới dấu đánh dấu sang phải một ô, việc này xóa số $1$, và chuyển sang trạng thái của lệnh tiếp theo
+2. chuẩn bị: trên $1^{x_1} \sqcup \cdots \sqcup 1^{x_k}$, viết $\#$ lên mỗi ký hiệu trống giữa các khối và sau khối cuối cùng. Thêm $\#$ cho các thanh ghi $R_{k + 1}, \dots, R_m$. Đi ngược lại và viết $\#\$$ ở bên trái, khối rỗng của $R_0$; chuyển sang trạng thái của $I_1$ trên ô bên phải $\$$
+3. $\mathrm{inc}(r)$: đi qua $r$ dấu phân cách; viết $1$ lên ô đầu tiên của khối của $R_r$ và dịch phần còn lại của băng sang phải một ô, mang một ký hiệu trong trạng thái. Đi ngược lại tới $\$$ và chuyển sang trạng thái của lệnh tiếp theo
+4. $\mathrm{dec}(r, j)$: đi qua $r$ dấu phân cách. Trên một $\#$ thì khối rỗng, nên đi ngược lại và chuyển sang trạng thái của $I_j$. Trên một $1$ thì đánh dấu nó là $X$ và đi ngược lại tới $\$$. Dịch băng từ $\$$ tới dấu đánh dấu sang phải một ô, việc này xóa số $1$, và chuyển sang trạng thái của lệnh tiếp theo
 5. $\mathrm{halt}$, hoặc một số nằm ngoài $1, \dots, n$: xóa mọi khối trừ khối của $R_0$, xóa $\$$ và các dấu phân cách, và dừng trên số $1$ đầu tiên của $R_0$
 :::
 
@@ -63,7 +63,7 @@ Ta viết một chương trình macro, mà @prop:rgm-macro biến thành một c
 2. *Một bước.* Với mỗi trạng thái $q$ có một khối các dòng. Nó tính $a = R \bmod d$ và đi, bằng một phép thử $a$ với $0, 1, \dots, d - 1$, tới một khối cho cặp $(q, a)$. Nếu $\delta(q, a) = (b, D, p)$, khối đó tính @eq:turm-move-numbers cho $b$ và $D$ và đi tới khối của $p$. Nếu $\delta(q, a)$ không xác định, nó đi tới phần đầu ra.
 3. *Đầu ra.* Khi $M$ dừng với $1^y$ từ đầu đọc trở đi và mọi ô khác trống, các chữ số của $R$ là $y$ chữ số một rồi đến các chữ số không. Chương trình đếm các chữ số $1$ ở phần thấp của $R$, mỗi lần chia cho $d$, và dừng với $y$ trong $R_0$.
 
-Bằng quy nạp theo $t$, khi chương trình đi vào khối của một trạng thái lần thứ $(t+1)$ tính trên toàn bộ lần chạy, $L$ và $R$ là hai nửa của băng của $M$ sau $t$ bước, và trạng thái đó là trạng thái của $M$. Vậy chương trình dừng đúng khi $M$ dừng, với $f(x_1, \dots, x_k)$ trong $R_0$.
+Xét lúc chương trình đi vào khối của một trạng thái lần thứ $(t+1)$ tính trên toàn bộ lần chạy. Bằng quy nạp theo $t$, khi đó $L$ và $R$ là hai nửa của băng của $M$ sau $t$ bước, và trạng thái đó là trạng thái của $M$. Vậy chương trình dừng đúng khi $M$ dừng, với $f(x_1, \dots, x_k)$ trong $R_0$.
 :::
 
 ::: theorem thm:turm-equivalence (Máy Turing và máy thanh ghi trùng khớp)

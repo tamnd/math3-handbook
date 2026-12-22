@@ -34,10 +34,10 @@ def oracle(c):
         c.path([(x0, 0), (x0 + CW, 0), (x0 + CW, 0.5), (x0, 0.5)], closed=True, color="ink", width=0.4,
                fill=tint("accent", 0.8) if is_prime(x) else None)
         c.label((x0 + CW / 2, 0), str(x), pos="below", size="scriptsize", color="muted")
-    for x, ans in QS:
-        cx = x * CW + CW / 2
-        c.arrow((cx, 1.25), (cx, 0.58), width=0.5, color="accent" if ans else "ink")
-        c.label((cx, 1.25), r"\text{yes}" if ans else r"\text{no}", pos="above", size="scriptsize",
+    for k, (x, ans) in enumerate(QS):
+        cx, top = x * CW + CW / 2, 1.5 if k % 2 else 1.15   # staggered, so the Vietnamese answers do not touch
+        c.arrow((cx, top), (cx, 0.58), width=0.5, color="accent" if ans else "ink")
+        c.label((cx, top), r"\text{yes}" if ans else r"\text{no}", pos="above", size="scriptsize",
                 color="accent" if ans else "ink")
     c.label((10.2, 0.9), rf"\text{{output }} {OUT}", pos="center", size="footnotesize")
     c.label((10.2, 0.4), rf"{STEPS} \text{{ steps}}", pos="center", size="footnotesize")

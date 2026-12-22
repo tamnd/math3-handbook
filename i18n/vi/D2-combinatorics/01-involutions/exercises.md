@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/01-involutions/exercises.md
-source_hash: "fb27bd94"
+source_hash: "ca9f38f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Trong ví dụ của @sec:invol-garsia-milne, tính $\Phi(a)$ với cả sáu đ
 
 ::: exercise exr:invol-ring-weights {level=3 lean=true}
 Cho $\iota$ là một phép đối hợp của một tập hữu hạn $A$, và cho $g: A \to R$ là một hàm vào một vành giao hoán với $g(\iota(a)) = -g(a)$ với mọi $a \notin \operatorname{Fix} \iota$. Chứng minh rằng $\sum_{a \in A} g(a) = \sum_{a \in \operatorname{Fix} \iota} g(a)$. Giải thích tại sao @thm:invol-signed-sum và dạng có trọng của nó là các trường hợp đặc biệt.
+:::
+
+::: lean exr:invol-ring-weights
 :::
 
 ::: exercise exr:invol-tournaments-small {level=3 compute=true}

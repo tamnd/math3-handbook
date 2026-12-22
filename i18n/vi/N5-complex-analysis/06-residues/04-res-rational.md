@@ -1,7 +1,7 @@
 ---
 title: Hàm hữu tỉ trên đường thẳng
 source: content/N5-complex-analysis/06-residues/04-res-rational.md
-source_hash: "64f0f2dd"
+source_hash: "951834fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $f$ liên tục trên $S_R$ với mọi $R$ đủ lớn, và đặt $M(R) = 
 
 ::: proof
 Độ dài của $S_R$ là $\pi R$. Theo [[length-estimate|ước lượng theo độ dài]] (@thm:cint-estimate), $\big| \int_{S_R} f \, dz \big| \le \pi R M(R)$.
+:::
+
+::: lean prop:res-arc-estimate
 :::
 
 @fig:res-half-circle so sánh cận này với độ lớn thực sự của tích phân cho $f(z) = \frac{1}{1 + z^4}$. Trên $S_R$ với $R > 1$ ta có $|1 + z^4| \ge R^4 - 1$, nên $M(R) \le \frac{1}{R^4 - 1}$, và cận $\frac{\pi R}{R^4 - 1}$ giảm như $R^{-3}$.
@@ -63,6 +66,9 @@ nếu giới hạn tồn tại.
 2. Cho $f$ liên tục trên $[a, b]$ trừ tại một điểm $c \in (a, b)$. Giá trị chính của nó trên $[a, b]$ là
 $$ \operatorname{PV} \int_a^b f(x) \, dx = \lim_{\varepsilon \to 0^+} \Big( \int_a^{c - \varepsilon} f(x) \, dx + \int_{c + \varepsilon}^{b} f(x) \, dx \Big) , $$
 nếu giới hạn tồn tại.
+:::
+
+::: lean def:res-principal-value
 :::
 
 Cả hai đều là một **giá trị chính Cauchy**. Một tích phân suy rộng theo nghĩa của N1 (@def:improper-integral) cho hai đầu di chuyển độc lập. Nếu nó hội tụ, giá trị chính tồn tại và có cùng giá trị. Điều ngược lại sai. Hàm $\frac{x}{1 + x^2}$ lẻ, nên $\int_{-R}^{R} = 0$ và giá trị chính bằng $0$, nhưng $\int_0^R \frac{x \, dx}{1 + x^2} = \frac12 \ln(1 + R^2) \to \infty$. Tương tự, $\operatorname{PV} \int_{-1}^{1} \frac{dx}{x} = 0$, trong khi $\int_0^1 \frac{dx}{x}$ phân kỳ.

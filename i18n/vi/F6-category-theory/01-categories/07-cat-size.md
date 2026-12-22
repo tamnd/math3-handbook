@@ -1,7 +1,7 @@
 ---
 title: Một phạm trù lớn đến đâu?
 source: content/F6-category-theory/01-categories/07-cat-size.md
-source_hash: "e3b80361"
+source_hash: "942f65fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ Các vật của $\mathsf{Set}$ không tạo thành một tập. Điều này c�
 Các vật của $\mathsf{Set}$ là mọi tập, và không có tập nào chứa mọi tập (F3, @thm:zfc-no-universal-set). Với $\mathsf{Grp}$, mỗi tập $S$ cho nhóm tầm thường trên tập một điểm $\{S\}$. Nếu các nhóm tạo thành một tập thì hợp của các tập nền của chúng sẽ là một tập. Tập đó sẽ chứa mọi tập $S$, vì $S \in \{S\}$, và điều này lại không thể xảy ra. Các phạm trù khác có cùng chứng minh, với vành tầm thường, không gian vectơ không và không gian một điểm trên $\{S\}$.
 :::
 
+::: lean prop:cat-no-set-of-sets
+:::
+
 Vậy $\operatorname{ob} \mathsf{Set}$ là một lớp thực sự (F3, @def:zfc-class). Một lớp được cho bởi một công thức, và ta có thể nói về các phần tử của nó, nhưng không được gom nó thành một tập hay lấy tập lũy thừa của nó. Vì vậy một phạm trù như $\mathsf{Set}$ không phải là một tập có cấu trúc như một nhóm. Nó là một lớp các vật cùng với một họ các tập hom.
 
 ## Nhỏ và nhỏ địa phương
 
 ::: definition def:cat-small (Phạm trù nhỏ và phạm trù nhỏ địa phương)
 Một phạm trù $\mathcal{C}$ là một **phạm trù nhỏ** khi các vật của nó tạo thành một tập. Nó là một **phạm trù nhỏ địa phương** khi mỗi tập hom $\mathcal{C}(X, Y)$ là một tập. Một phạm trù không nhỏ được gọi là *lớn*.
+:::
+
+::: lean def:cat-small
 :::
 
 @def:cat-category đã đòi hỏi mỗi $\mathcal{C}(X, Y)$ là một tập, nên trong cuốn sách này mọi phạm trù đều nhỏ địa phương. Những cuốn sách cho phép tập hom là lớp gọi các phạm trù của ta là nhỏ địa phương và thêm chữ này khi cần.

@@ -13,6 +13,9 @@ title: Exercises
 2. Compute $t_n$ for $n \le 6$ with the sum in @eq:lbl-involutions, and check the recurrence of @prop:lbl-involutions.
 :::
 
+::: lean exr:lbl-involutions-small
+:::
+
 ::: exercise exr:lbl-connected-small {level=1 compute=true}
 1. Draw the 4 connected graphs on $[3]$.
 2. For each of the six shapes of @fig:lbl-opening, find the number $s$ of its symmetries, and check that $24/s$ is its number of labelled graphs.
@@ -37,6 +40,9 @@ Let $a_n$ be the number of permutations of $[n]$ whose cycles all have length at
 1. Count the mappings of $[n]$ with no fixed point directly.
 2. Show that their series is $\exp(-T(x))/(1 - T(x))$, by removing the cycles of length 1 in @thm:lbl-mappings.
 3. Check the coefficients of this series for $n \le 3$.
+:::
+
+::: lean exr:lbl-no-fixed-maps
 :::
 
 ::: exercise exr:lbl-zigzag-eight {level=2 compute=true}

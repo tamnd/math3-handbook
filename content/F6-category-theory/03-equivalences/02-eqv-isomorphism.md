@@ -10,6 +10,9 @@ The strict notion of sameness comes first. It is the notion of isomorphism of Ch
 A functor $F \colon \mathcal{C} \to \mathcal{D}$ is an **isomorphism of categories** when there is a functor $G \colon \mathcal{D} \to \mathcal{C}$ with $G \circ F = 1_{\mathcal{C}}$ and $F \circ G = 1_{\mathcal{D}}$. Then $\mathcal{C}$ and $\mathcal{D}$ are isomorphic, and we write $\mathcal{C} \cong \mathcal{D}$.
 :::
 
+::: lean def:eqv-isomorphism
+:::
+
 The definition makes sense for large categories too, such as $\mathsf{Ab}$, although $\mathsf{Cat}$ holds only the small ones. The equations are equations of functors: $G(F(X)) = X$ for each object and $G(F(f)) = f$ for each morphism.
 
 ::: proposition prop:eqv-iso-bijective (Isomorphisms are bijective)
@@ -20,6 +23,9 @@ A functor $F \colon \mathcal{C} \to \mathcal{D}$ is an isomorphism of categories
 If $G$ is an inverse, then $G$ is an inverse map of $F$ on objects, and $f \mapsto F(f)$ has the inverse $g \mapsto G(g)$ on each hom-set. Conversely, let $F$ be a bijection on objects and fully faithful. Let $G$ be the inverse map on objects. For $g \colon Y \to Y'$ in $\mathcal{D}$, let $G(g)$ be the one morphism $f \colon G(Y) \to G(Y')$ with $F(f) = g$. Then $F(G(g' \circ g)) = g' \circ g = F(G(g') \circ G(g))$, and $F$ is faithful, so $G(g' \circ g) = G(g') \circ G(g)$. In the same way $G(1_Y) = 1_{G(Y)}$. So $G$ is a functor, and both composites are identities by construction.
 :::
 
+::: lean prop:eqv-iso-bijective
+:::
+
 ## Examples
 
 ::: proposition prop:eqv-ab-zmod (Abelian groups are Z-modules)
@@ -28,6 +34,9 @@ The categories $\mathsf{Ab}$ and $\mathsf{Mod}_{\mathbb{Z}}$ are isomorphic.
 
 ::: proof
 An abelian group $A$ is a $\mathbb{Z}$-module for exactly one scalar multiplication: $n a = a + \dots + a$ with $n$ terms for $n > 0$, $0 a = 0$, and $(-n) a = -(n a)$. Indeed, the axioms of a module force $1 a = a$ and $(m + n) a = m a + n a$, and these fix $n a$ for all $n$ by induction. Conversely, this multiplication satisfies the axioms; for example $n(a + b) = n a + n b$ holds because $A$ is commutative. So the rule that sends $A$ to this module is a bijection from the abelian groups to the $\mathbb{Z}$-modules, with inverse the forgetful map. A homomorphism of groups $f$ satisfies $f(n a) = n f(a)$, by induction on $n$, so it is $\mathbb{Z}$-linear. A $\mathbb{Z}$-linear map is a homomorphism. So the hom-sets are equal, and @prop:eqv-iso-bijective applies.
+:::
+
+::: lean prop:eqv-ab-zmod
 :::
 
 ::: example ex:eqv-isomorphisms (More isomorphisms of categories)
@@ -47,6 +56,9 @@ The categories $\mathrm{Mat}_K$ and $\mathsf{FinVect}_K$ are not isomorphic.
 
 ::: proof
 In $\mathrm{Mat}_K$, two isomorphic objects are equal, since an invertible matrix is square. In $\mathsf{FinVect}_K$, the spaces $K$ and $\{(x, x) : x \in K\} \subseteq K^2$ are different and isomorphic. An isomorphism of categories $F \colon \mathsf{FinVect}_K \to \mathrm{Mat}_K$ would send them to two different objects of $\mathrm{Mat}_K$, which are isomorphic by @prop:fnt-preserves-iso. That is impossible.
+:::
+
+::: lean prop:eqv-mat-not-iso
 :::
 
 The same argument shows that $\mathsf{FinSet}$ is not isomorphic to its full subcategory on the sets $\{0, \dots, n - 1\}$. In both cases the difference is a matter of copies: one category keeps many isomorphic copies of an object, and the other keeps one. The next section gives a notion of sameness that ignores this difference.

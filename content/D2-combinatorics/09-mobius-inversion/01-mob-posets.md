@@ -12,8 +12,14 @@ We write $s \le t$ for the order of a poset $P$, where F1 writes $s \preceq t$, 
 A **chain** in a poset $P$ is a subset $C \subseteq P$ in which each two elements are comparable: $s \le t$ or $t \le s$. A finite chain with $k + 1$ elements has the length $k$. A chain is maximal if no other element of $P$ can be added to it with the result still a chain.
 :::
 
+::: lean def:mob-chain
+:::
+
 ::: definition def:mob-antichain (Antichain)
 An **antichain** in a poset $P$ is a subset $A \subseteq P$ in which no two different elements are comparable.
+:::
+
+::: lean def:mob-antichain
 :::
 
 We write a finite chain as $u_0 < u_1 < \dots < u_k$. Its length counts the steps, not the elements. A chain and an antichain meet in at most one element, since two elements of both would be comparable and not comparable. @fig:mob-chains shows a chain and an antichain in the divisors of 36.
@@ -34,8 +40,14 @@ The largest antichain of subsets of $[n]$ has size $\binom{n}{\lfloor n/2 \rfloo
 Let $P$ be a poset and $s \le t$ in $P$. The **interval** $[s, t]$ is the set of the $u \in P$ with $s \le u \le t$, with the order of $P$.
 :::
 
+::: lean def:mob-interval
+:::
+
 ::: definition def:mob-locally-finite (Locally finite poset)
 A poset is **locally finite** if each of its intervals is a finite set.
+:::
+
+::: lean def:mob-locally-finite
 :::
 
 An interval contains its ends, and $[s, s] = \{s\}$. Each interval $[s, t]$ is a poset with the least element $s$ and the greatest element $t$. Every finite poset is locally finite, and so are the next three infinite posets.
@@ -52,6 +64,9 @@ The subsets of $[n]$ split into the levels of the sets of size $k$, and each ste
 
 ::: definition def:mob-graded (Graded poset)
 A finite poset $P$ with a least element $\hat{0}$ is **graded** of rank $n$ if each maximal chain of $P$ has length $n$. Its rank function $\rho$ gives to each $t \in P$ the length of a maximal chain of the interval $[\hat{0}, t]$.
+:::
+
+::: lean def:mob-graded
 :::
 
 The rank function is well defined. Let $t \in P$, and fix a maximal chain $D$ of the elements $u \ge t$. A maximal chain of $[\hat{0}, t]$ followed by $D$ is a maximal chain of $P$, so its length is $n$ minus the length of $D$, the same for each chain of $[\hat{0}, t]$. The same argument gives $\rho(t) = \rho(s) + 1$ whenever $t$ covers $s$, and $\rho(\hat{0}) = 0$. So you read the rank of an element in the Hasse diagram as its number of steps above $\hat{0}$, along any path that goes up.

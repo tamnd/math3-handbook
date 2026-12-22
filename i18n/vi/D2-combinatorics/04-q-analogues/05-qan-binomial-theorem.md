@@ -1,7 +1,7 @@
 ---
 title: Định lý q-nhị thức
 source: content/D2-combinatorics/04-q-analogues/05-qan-binomial-theorem.md
-source_hash: "a002b426"
+source_hash: "75819d10"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Hệ số $q + q^2 + q^3$ bằng $q \binom{3}{2}_q$, và $q^3 = q^3 \binom{3}{3}
 ::: theorem thm:qan-q-binomial-theorem (Định lý q-nhị thức)
 Với mỗi $n \ge 0$,
 $$ \prod_{i=0}^{n-1} (1 + q^i x) = \sum_{k=0}^{n} q^{\binom{k}{2}} \binom{n}{k}_q x^k . $$ {#eq:qan-q-binomial}
+:::
+
+::: lean thm:qan-q-binomial-theorem
 :::
 
 Đẳng thức này là **định lý q-nhị thức**. Tại $q = 1$ nó là định lý nhị thức $(1 + x)^n = \sum_k \binom{n}{k} x^k$ (@prop:bin-expansion). Ta đưa ra hai chứng minh: một bằng quy nạp, dùng một quy tắc $q$-Pascal, và một bằng cách đếm phân hoạch.

@@ -54,6 +54,9 @@ In the example of @sec:invol-garsia-milne, compute $\Phi(a)$ for all six fixed p
 Let $\iota$ be an involution of a finite set $A$, and let $g: A \to R$ be a function into a commutative ring with $g(\iota(a)) = -g(a)$ for every $a \notin \operatorname{Fix} \iota$. Prove that $\sum_{a \in A} g(a) = \sum_{a \in \operatorname{Fix} \iota} g(a)$. Explain why @thm:invol-signed-sum and its weighted form are special cases.
 :::
 
+::: lean exr:invol-ring-weights
+:::
+
 ::: exercise exr:invol-tournaments-small {level=3 compute=true}
 1. List the 8 tournaments on $[3]$ with their signs, weights and partners under the involution of @thm:invol-vandermonde-tournaments, and check that the fixed points give the six terms of the determinant.
 2. Find all tournaments on $[4]$ with the scores $(1, 1, 2, 2)$, and their partners.

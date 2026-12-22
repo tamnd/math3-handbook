@@ -76,6 +76,9 @@ Mathlib writes the integral over $C(c, R)$ as `∮ z in C(c, R), f z`.
 3. Why does the second lemma need no condition on $R$?
 :::
 
+::: lean exr:cint-lean
+:::
+
 ::: exercise exr:cint-goursat-rectangle {level=3}
 Let $f$ be holomorphic on an open set $U$, and let $Q \subseteq U$ be a closed rectangle with sides parallel to the axes.
 

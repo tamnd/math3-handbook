@@ -13,6 +13,9 @@ $$ A^2 = kI + aA + c(J - I - A) . $$ {#eq:srg-matrix}
 The entry of $A^2$ at $(u, v)$ is the number of walks of length 2 from $u$ to $v$. For $u = v$ this is the degree of $u$. For $u \ne v$ it is the number of common neighbours of $u$ and $v$. The matrix $J - I - A$ is the adjacency matrix of the complement. So on the right side, the entry at $(u, u)$ is $k$, the entry at an adjacent pair is $a$, and the entry at a nonadjacent pair is $c$. So the two sides agree exactly when the three conditions of @def:srg-strongly-regular hold.
 :::
 
+::: lean thm:srg-matrix-equation
+:::
+
 Since $G$ is $k$-regular, $A\mathbf 1 = k\mathbf 1$, and $k$ is an eigenvalue. The equation fixes the others.
 
 ::: theorem thm:srg-three-eigenvalues (Three eigenvalues)

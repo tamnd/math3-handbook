@@ -16,8 +16,9 @@ PARTS = {
 }
 PART_OF = {n: p for p, (_, chs) in PARTS.items() for n in (int(c.split()[0]) for c in chs)}
 # The chapters of this book that each chapter uses (the "Prerequisites" of its index).
-USES = {2: [1], 3: [1, 2], 4: [1, 3], 5: [2, 3, 4], 6: [1, 3, 4, 5], 7: [1, 2, 3, 4, 5, 6], 8: [2, 3, 4, 7],
-        9: [3, 4, 5, 6, 7], 10: [2, 4, 7, 9], 11: [6, 7, 9, 10], 12: [1, 2, 4, 5, 10],
+USES = {2: [1], 3: [1, 2], 4: [1, 3], 5: [2, 3, 4], 6: [1, 2, 3, 4, 5], 7: [1, 2, 3, 4, 5, 6],
+        8: [2, 3, 4, 5, 6, 7], 9: [1, 3, 4, 5, 6, 7, 8], 10: [1, 2, 4, 5, 7, 9], 11: [4, 5, 6, 7, 9, 10],
+        12: [1, 2, 3, 4, 5, 10],
         13: [3, 4, 5, 6, 7, 10, 11, 12]}
 assert sorted(PART_OF) == list(range(1, 14)) and sorted(USES) == list(range(2, 14))
 # Each chapter uses only chapters that come before it, so the chapters form no cycle.

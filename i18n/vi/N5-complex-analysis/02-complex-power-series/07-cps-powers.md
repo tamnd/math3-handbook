@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa và căn
 source: content/N5-complex-analysis/02-complex-power-series/07-cps-powers.md
-source_hash: "95b26645"
+source_hash: "0a373ef5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với $x > 0$ và $a$ thực, N1 định nghĩa [[real-power|lũy thừa với s
 Cho $L$ là một nhánh của lôgarit trên một tập mở $U$, và cho $a \in \mathbb{C}$. Hàm $z \mapsto e^{a L(z)}$ trên $U$ là một nhánh của **lũy thừa phức** $z^a$. Với $z \ne 0$, **lũy thừa chính** là
 $$ z^a = e^{a \operatorname{Log} z} . $$ {#eq:cps-principal-power}
 **Căn bậc hai chính** là $\sqrt{z} = z^{1/2} = e^{\frac12 \operatorname{Log} z} = \sqrt{|z|} \, e^{i \operatorname{Arg}(z)/2}$, với $\sqrt{0} = 0$.
+:::
+
+::: lean def:cps-power
 :::
 
 Một nhánh $e^{aL(z)}$ của lũy thừa chỉnh hình trên $U$, vì nó là hợp của các hàm chỉnh hình, và quy tắc hàm hợp cho

@@ -43,7 +43,7 @@ COL = [0.0, 1.9, 4.0, 6.6]
 
 
 def word(w):
-    return r"\mathrm{" + w + "}"
+    return r"\text{" + w + "}"
 
 
 @figure("f5-cenum-theory", size=(FULL, 2.0), alt=ALT)

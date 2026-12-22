@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh và các phép biến đổi
 source: content/P1-probability/09-generating-functions-and-transforms/index.md
-source_hash: "f3660972"
+source_hash: "e01668ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,4 +28,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 3 và 4, bạn cần hàm khối xác suất, mật độ, kỳ vọng, các mômen và phương sai (@def:pmf, @def:density, @def:expectation-general, @def:moment, @prop:variance-formula). Từ Chương 5, bạn cần các phân phối rời rạc kinh điển (@sec:dl-table). Từ Chương 6, bạn cần các phân phối mũ, chuẩn và gamma, và từ Chương 7, bạn cần các biến ngẫu nhiên độc lập và kỳ vọng của một tích (@def:independent-random-variables, @thm:expectation-product-independent). Từ môn giải tích, bạn cần chuỗi lũy thừa, bán kính hội tụ và đạo hàm của chúng (@def:power-series, @def:radius-of-convergence, @thm:power-series-differentiable), tích của các chuỗi lũy thừa (@prop:ps-product), định lý giá trị trung gian (@thm:intermediate-value) và định lý giá trị trung bình (@thm:mean-value).
+Từ Chương 1, bạn cần tính liên tục của xác suất (@thm:continuity-of-probability). Từ Chương 3 và 4, bạn cần hàm khối xác suất, mật độ, kỳ vọng, các mômen và phương sai (@def:pmf, @def:density, @def:expectation-general, @def:moment, @prop:variance-formula). Từ Chương 5, bạn cần các phân phối rời rạc kinh điển (@sec:dl-table). Từ Chương 6, bạn cần các phân phối mũ, chuẩn và gamma, và từ Chương 7, bạn cần các biến ngẫu nhiên độc lập và kỳ vọng của một tích (@def:independent-random-variables, @thm:expectation-product-independent). Từ Chương 8, bạn cần đẳng thức Wald (@thm:wald-identity). Từ môn giải tích, bạn cần chuỗi lũy thừa, bán kính hội tụ và đạo hàm của chúng (@def:power-series, @def:radius-of-convergence, @thm:power-series-differentiable), tích của các chuỗi lũy thừa (@prop:ps-product), định lý giá trị trung gian (@thm:intermediate-value) và định lý giá trị trung bình (@thm:mean-value).

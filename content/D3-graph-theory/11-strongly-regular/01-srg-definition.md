@@ -12,6 +12,9 @@ Let $G$ be a graph with $n$ vertices that is neither complete nor without edges.
 3. every two distinct nonadjacent vertices have exactly $c$ common neighbours.
 :::
 
+::: lean def:srg-strongly-regular
+:::
+
 We exclude $K_n$ and its complement, because one of $a$ and $c$ has no meaning for them.
 
 ## Examples
@@ -40,6 +43,9 @@ The complement of a strongly regular graph with the parameters $(n, k, a, c)$ is
 The complement $\bar G$ is $(n - k - 1)$-regular, and it is neither complete nor without edges. Let $u$ and $v$ be distinct. A common neighbour of $u$ and $v$ in $\bar G$ is a vertex other than $u$ and $v$ outside $N(u) \cup N(v)$. If $u$ and $v$ are adjacent in $\bar G$, then $N(u) \cup N(v)$ has $2k - c$ elements, none of them $u$ or $v$, and $n - 2 - (2k - c)$ vertices remain. If $u$ and $v$ are adjacent in $G$, then $N(u) \cup N(v)$ has $2k - a$ elements, two of them $u$ and $v$, and $n - 2 - (2k - a - 2)$ vertices remain.
 :::
 
+::: lean prop:srg-complement
+:::
+
 The Petersen graph gives $(10, 6, 3, 4)$, the parameters of $T(5)$, as it must. The four parameters are not independent.
 
 ::: theorem thm:srg-parameter-relation (The parameter relation)
@@ -49,6 +55,9 @@ $$ k(k - a - 1) = (n - k - 1)c . $$ {#eq:srg-relation}
 
 ::: proof
 Fix a vertex $v$. Let $N$ be the set of its $k$ neighbours and $M$ the set of the $n - k - 1$ other vertices that are not adjacent to $v$. We count the edges between $N$ and $M$ in two ways (@fig:srg-double-count). A vertex $w \in N$ has $k$ neighbours: $v$, then $a$ vertices in $N$, since these are the common neighbours of $v$ and $w$, and the other $k - a - 1$ in $M$. A vertex $x \in M$ has exactly $c$ neighbours in $N$, the common neighbours of $v$ and $x$. So the number of edges is $k(k - a - 1) = (n - k - 1)c$.
+:::
+
+::: lean thm:srg-parameter-relation
 :::
 
 ::: figure fig:srg-double-count {fig=d3-srg-double-count width=0.55}

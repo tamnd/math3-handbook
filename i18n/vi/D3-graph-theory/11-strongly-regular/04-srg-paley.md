@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị Paley"
 source: content/D3-graph-theory/11-strongly-regular/04-srg-paley.md
-source_hash: "075e0d07"
+source_hash: "5257f13b"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Với $p = 13$ các số chính phương là $1, 4, 9, 3, 12, 10$, bình phươn
 
 ::: definition def:srg-paley-graph (Đồ thị Paley)
 Cho $p$ là một số nguyên tố với $p \equiv 1 \pmod 4$. **Đồ thị Paley** $P(p)$ có các thặng dư modulo $p$ làm các đỉnh, và $x$ và $y$ kề nhau khi $x - y$ là một số chính phương khác 0.
+:::
+
+::: lean def:srg-paley-graph
 :::
 
 Vì $-1$ là số chính phương, $y - x = (-1)(x - y)$ là số chính phương đúng khi $x - y$ là số chính phương, và quy tắc này đối xứng. Mỗi đỉnh có $(p - 1)/2$ đỉnh kề. Đồ thị $P(5)$ là $C_5$, vì các số chính phương modulo 5 là $1$ và $4$. @fig:srg-paley cho thấy $P(13)$.

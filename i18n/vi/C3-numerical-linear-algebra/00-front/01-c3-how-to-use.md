@@ -52,7 +52,7 @@ Mỗi chương có cùng các phần.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau và trong phần mềm, và các sách khác.
 8. Một bản tóm tắt.
-9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các sách kinh điển. Các bài tập có đánh dấu (Tính toán) yêu cầu bạn chạy một chương trình của chương, thay đổi nó, và giải thích điều bạn thấy. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
+9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các sách kinh điển. Các bài tập có đánh dấu (Tính trên máy) yêu cầu bạn chạy một chương trình của chương, thay đổi nó, và giải thích điều bạn thấy. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
 Cuốn sách này không có hộp nào chứa mã Lean. Một số định lý của sách cũng được chứng minh bằng Lean, một chương trình máy tính kiểm tra mọi bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có chuẩn ma trận, phần bù Schur, phân tích Cholesky, định lý Gershgorin, định lý phổ, giá trị kỳ dị và đa thức Chebyshev. Mathlib không có mô hình của số học dấu phẩy động và không có các thuật toán như QR Householder, thuật toán QR hay gradient liên hợp, nên các định lý về chúng chưa có chứng minh Lean.
 
@@ -81,5 +81,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Phương pháp thưa và phương pháp lặp: Chương 1, rồi Chương 8 đến 13.
 - Lộ trình đến C10 Phương trình đạo hàm riêng số: Chương 1, 3, 8, 9, 12 và 13.
 - Lộ trình đến C5 Phân tích dữ liệu và C26 Đại số tuyến tính số ngẫu nhiên: Chương 1, 2, 4, 5, 6 và 10.
-- Cho nhà khoa học và kỹ sư: Chương 1, 3, 4, 5, 8, 11, 12 và 13, với mọi bài tập (Tính toán).
+- Cho nhà khoa học và kỹ sư: Chương 1, 3, 4, 5, 8, 11, 12 và 13, với mọi bài tập (Tính trên máy).
 - Một khóa học một học kỳ: Chương 1 đến 5, 7 và 12.

@@ -50,6 +50,9 @@ $$ \sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 Apply @thm:res-series-sum to $f(z) = \frac{1}{z^2}$, whose only pole is $0$. By @sec:res-residues the residue of $\frac{\pi \cot \pi z}{z^2}$ at $0$ is $-\frac{\pi^2}{3}$, from @eq:res-cot-series. So $\sum_{n \ne 0} \frac{1}{n^2} = \frac{\pi^2}{3}$, and the terms with $n$ and $-n$ are equal.
 :::
 
+::: lean prop:res-basel
+:::
+
 @fig:res-basel shows how slowly the series converges. The error after $N$ terms is $\sum_{n > N} \frac{1}{n^2}$, which lies between $\frac{1}{N + 1}$ and $\frac{1}{N}$ by the integral test of N1. The residue computation gives the limit at once.
 
 ::: figure fig:res-basel {fig=n5-res-basel width=0.6}

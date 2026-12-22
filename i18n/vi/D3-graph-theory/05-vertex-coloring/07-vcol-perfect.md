@@ -1,7 +1,7 @@
 ---
 title: Đồ thị hoàn hảo và đồ thị dây cung
 source: content/D3-graph-theory/05-vertex-coloring/07-vcol-perfect.md
-source_hash: "32eed60d"
+source_hash: "96260470"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các mục 5.3 và 5.4 đã cho thấy $\chi(G)$ có thể lớn hơn $\omega(G)
 
 ::: definition def:vcol-perfect (Đồ thị hoàn hảo)
 Đồ thị $G$ là một **đồ thị hoàn hảo** nếu $\chi(H) = \omega(H)$ với mọi đồ thị con cảm sinh $H$ của $G$.
+:::
+
+::: lean def:vcol-perfect
 :::
 
 Hợp rời của $K_4$ và $C_5$ có $\chi = \omega = 4$, nhưng nó không hoàn hảo: đồ thị con cảm sinh $C_5$ của nó có $\chi = 3$ và $\omega = 2$. Không đồ thị hoàn hảo nào chứa một chu trình lẻ $C_{2r+1}$ với $r \ge 2$ làm đồ thị con cảm sinh.
@@ -34,6 +37,9 @@ Một [dây cung]{.idx} của một chu trình $C$ trong $G$ là một cạnh c�
 
 ::: definition def:vcol-chordal (Đồ thị dây cung)
 Một đồ thị là **đồ thị dây cung** nếu mọi chu trình độ dài ít nhất 4 trong nó đều có một dây cung. Một đỉnh $v$ là **đỉnh đơn hình** nếu các đỉnh kề của nó tạo thành một clique. Một **thứ tự khử hoàn hảo** của $G$ là một thứ tự $v_1, \dots, v_n$ của các đỉnh của nó trong đó mỗi $v_i$ là đỉnh đơn hình trong đồ thị con cảm sinh $G[\{v_i, \dots, v_n\}]$.
+:::
+
+::: lean def:vcol-chordal
 :::
 
 Vậy trong một thứ tự khử hoàn hảo, các đỉnh kề đứng sau của mỗi đỉnh tạo thành một clique. Mọi đồ thị con cảm sinh của một đồ thị dây cung đều là đồ thị dây cung. Cây và đồ thị đầy đủ là đồ thị dây cung, và các đồ thị khoảng của Mục 5.1 cũng vậy (@exr:vcol-interval-chordal). Chu trình $C_n$ với $n \ge 4$ không phải là đồ thị dây cung.

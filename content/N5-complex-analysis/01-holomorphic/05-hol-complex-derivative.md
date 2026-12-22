@@ -12,6 +12,9 @@ $$ f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h} $$ {#eq:hol-difference-quoti
 exists, where $h$ runs through the complex numbers $h \neq 0$ with $a + h \in U$. The number $f'(a)$ is the **complex derivative** of $f$ at $a$.
 :::
 
+::: lean def:hol-complex-differentiable
+:::
+
 As in N1, the definition can be put in a form without division.
 
 ::: proposition prop:hol-linear-approximation (Differentiability by a linear approximation)
@@ -22,6 +25,9 @@ with $r(0) = 0$. In this case $f$ is continuous at $a$.
 
 ::: proof
 Given the limit, put $r(h) = (f(a + h) - f(a))/h - c$ for $h \neq 0$. Conversely, @eq:hol-linear-approximation gives $(f(a + h) - f(a))/h = c + r(h) \to c$. Then $f(a + h) - f(a) = (c + r(h)) h \to 0$.
+:::
+
+::: lean prop:hol-linear-approximation
 :::
 
 So near $a$ the function $f$ is close to the map $z \mapsto f(a) + c(z - a)$. By @sec:hol-polar this map turns by an argument of $c$ and scales by $|c|$, when $c \neq 0$. The complex derivative asks that $f$ look like a turn and a scaling near $a$, and this is the source of its strength.
@@ -38,6 +44,9 @@ If $f$ is complex differentiable at $a$ and $g$ at $f(a)$, then $g \circ f$ is c
 The proofs of N1 for the sum, product and quotient (@thm:derivative-rules) and the chain rule (@thm:chain-rule) use only the field operations, the continuity of $f$ and $g$ at $a$, and the rules for limits. All of these hold for complex numbers, so the proofs carry over word for word. For the chain rule, the form @eq:hol-linear-approximation avoids division by $f(a + h) - f(a)$, which may be $0$.
 :::
 
+::: lean prop:hol-rules
+:::
+
 The constant functions have the derivative $0$, and $z' = 1$. So the product rule and induction give $(z^n)' = n z^{n - 1}$ for $n \ge 1$, and each polynomial $p(z) = \sum_{k=0}^{n} c_k z^k$ with complex coefficients is complex differentiable at each point, with $p'(z) = \sum_{k=1}^{n} k c_k z^{k - 1}$. A rational function $p/q$ is complex differentiable at each point where $q \neq 0$. For example $(1/z)' = -1/z^2$ for $z \neq 0$.
 
 ## A function with no complex derivative
@@ -50,6 +59,9 @@ The function $f(z) = \bar z$ is not complex differentiable at any point.
 
 ::: proof
 The difference quotient is $(\overline{a + h} - \bar a)/h = \bar h / h$. For real $h$ it is $1$, and for purely imaginary $h$ it is $-1$. So it has no limit as $h \to 0$.
+:::
+
+::: lean prop:hol-conjugate-nowhere
 :::
 
 The same test shows that $\operatorname{Re} z$, $\operatorname{Im} z$ and $|z|$ have no complex derivative anywhere: along the real direction and the imaginary direction the difference quotients have different limits. The reason is geometric. @fig:hol-conjugate shows a small square and its image under $z \mapsto \bar z$. The image is a reflected square, and its corners run in the opposite direction. A map $z \mapsto cz$ turns and scales, and it never reflects.

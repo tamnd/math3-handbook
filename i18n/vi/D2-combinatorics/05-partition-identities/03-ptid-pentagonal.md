@@ -1,7 +1,7 @@
 ---
 title: Định lý số ngũ giác
 source: content/D2-combinatorics/05-partition-identities/03-ptid-pentagonal.md
-source_hash: "963500d7"
+source_hash: "7a365a4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Phần lớn các hệ số bằng 0, các hệ số còn lại bằng $\pm 1$, 
 Với số nguyên $k \ge 1$, **số ngũ giác** chỉ số $k$ là $k(3k - 1)/2$. Với mọi số nguyên $k$, các số $k(3k - 1)/2$ là các số ngũ giác mở rộng.
 :::
 
+::: lean def:ptid-pentagonal-number
+:::
+
 Các số ngũ giác là $1, 5, 12, 22, 35, \dots$. Chúng đếm các chấm trong các ngũ giác lồng nhau của @fig:ptid-pentagonal-numbers. Ngũ giác chỉ số $k$ có $k$ chấm trên mỗi cạnh, và nó thêm $3k - 2$ chấm mới vào ngũ giác trước nó, nên tổng là $1 + 4 + 7 + \dots + (3k - 2) = k(3k - 1)/2$. Với $k = -j$ và $j \ge 1$, công thức cho $j(3j + 1)/2$, nên các số ngũ giác mở rộng là
 $$ 0, 1, 2, 5, 7, 12, 15, 22, 26, 35, 40, \dots , $$
 các giá trị tại $k = 0, 1, -1, 2, -2, 3, -3, \dots$. Hai số nguyên khác nhau $k$ và $j$ không bao giờ cho cùng một giá trị: $k(3k - 1) = j(3j - 1)$ nghĩa là $(k - j)(3k + 3j - 1) = 0$, và $3k + 3j - 1 \ne 0$.
@@ -27,6 +30,9 @@ Các số ngũ giác $1, 5, 12, 22$ dưới dạng các ngũ giác chấm lồng
 ::: theorem thm:ptid-pentagonal (Định lý số ngũ giác của Euler)
 Dưới dạng chuỗi lũy thừa hình thức theo $q$,
 $$ \prod_{j \ge 1} (1 - q^j) = \sum_{k = -\infty}^{\infty} (-1)^k q^{k(3k-1)/2} = 1 + \sum_{k \ge 1} (-1)^k \bigl( q^{k(3k-1)/2} + q^{k(3k+1)/2} \bigr) . $$ {#eq:ptid-pentagonal}
+:::
+
+::: lean thm:ptid-pentagonal
 :::
 
 Đây là **định lý số ngũ giác**. Hệ số của $q^n$ trong $(q; q)_\infty$ bằng $(-1)^k$ khi $n = k(3k - 1)/2$ với một số nguyên $k$, và bằng 0 với các $n$ khác. Chỉ có thể có một $k$, vì các số ngũ giác mở rộng phân biệt. Ở vế phải của @eq:ptid-pentagonal, chỉ các số hạng với $|k| \le n$ ảnh hưởng đến hệ số của $q^n$, nên tổng là một chuỗi lũy thừa hình thức.

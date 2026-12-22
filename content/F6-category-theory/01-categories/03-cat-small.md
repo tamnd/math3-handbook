@@ -12,6 +12,9 @@ A monoid is a group without the inverses. We fix the definition here.
 A **monoid** is a set $M$ with an associative product $M \times M \to M$ and an element $1 \in M$ with $1 m = m = m 1$ for all $m \in M$. A monoid homomorphism $\varphi \colon M \to N$ satisfies $\varphi(mn) = \varphi(m) \varphi(n)$ and $\varphi(1) = 1$.
 :::
 
+::: lean def:cat-monoid
+:::
+
 Examples of monoids are $(\mathbb{N}, +, 0)$ and $(\mathbb{Z}, \cdot, 1)$. Others are the words over an alphabet under concatenation with the empty word as $1$, the maps $X \to X$ of a set under composition, and the $n \times n$ matrices over a field under the product. Every group is a monoid.
 
 A monoid is a category with one object. Compare the two definitions. A category with one object $*$ has one hom-set $\mathcal{C}(*, *)$, any two of its morphisms compose, composition is associative, and $1_*$ is a unit. That is a monoid. Conversely, a monoid gives a category in this way.
@@ -57,6 +60,9 @@ The second kind of small category has at most one arrow between two objects.
 A **preorder** on a set $P$ is a relation $\le$ that is reflexive and transitive. A partial order is a preorder that is also antisymmetric (F1).
 :::
 
+::: lean def:cat-preorder
+:::
+
 The relation "divides" on $\mathbb{Z}$ is a preorder and not a partial order, since $2$ divides $-2$ and $-2$ divides $2$. The relation $|x| \le |y|$ on $\mathbb{C}$ is another.
 
 ::: example ex:cat-preorder-category (The category of a preorder)
@@ -71,6 +77,9 @@ Let $\mathcal{C}$ be a thin category whose objects form a set $P$. Write $X \le 
 
 ::: proof
 The identity $1_X$ gives $X \le X$. If $X \le Y$ and $Y \le Z$, then a morphism $X \to Y$ and a morphism $Y \to Z$ compose to a morphism $X \to Z$, so $X \le Z$. Since $\mathcal{C}$ is thin, it has one morphism $X \to Y$ for each pair with $X \le Y$ and none for the other pairs. That is the category of the preorder.
+:::
+
+::: lean prop:cat-thin
 :::
 
 In a thin category every diagram commutes, since two paths with the same ends have composites with the same ends. The diagrams in a poset therefore say only which arrows exist. This is why only existence mattered in panel (d) of @fig:cat-opening.
@@ -144,6 +153,9 @@ The third example is linear algebra with the vector spaces removed.
 Let $K$ be a field. The **category of matrices** $\mathrm{Mat}_K$ has the natural numbers $0, 1, 2, \dots$ as objects. A morphism $A \colon m \to n$ is an $n \times m$ matrix over $K$. The composite of $A \colon m \to n$ and $B \colon n \to p$ is the product $BA$, and the identity of $n$ is the identity matrix $I_n$.
 :::
 
+::: lean def:cat-matrices
+:::
+
 The axioms are associativity of the matrix product and $I_n A = A = A I_m$ (A1). The order of the sizes is chosen so that a matrix $A \colon m \to n$ acts on columns $K^m \to K^n$, and the composite $B \circ A$ is the product $BA$ in that order. There is one matrix with $0$ rows or $0$ columns of each size, the empty matrix, so the object $0$ has exactly one morphism to each object and from each object. In $\mathrm{Mat}_K$ the objects are numbers, not spaces, and the morphisms are tables of numbers, not maps. Chapter 3 shows that $\mathrm{Mat}_K$ and the category of finite dimensional spaces over $K$ are the same in every property that categories can see.
 
 ## Discrete and finite categories
@@ -152,6 +164,9 @@ At the other end from a monoid is a category with as few morphisms as possible.
 
 ::: definition def:cat-discrete (Discrete category)
 A **discrete category** is a category whose only morphisms are the identities. Each set $S$ gives the discrete category with the objects $S$ and the hom-sets $\{1_x\}$ from $x$ to $x$ and $\varnothing$ from $x$ to $y \neq x$.
+:::
+
+::: lean def:cat-discrete
 :::
 
 A discrete category is the category of the preorder of equality. The smallest examples have names, and @fig:cat-finite draws them.

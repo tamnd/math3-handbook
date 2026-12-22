@@ -45,7 +45,8 @@ def listers(c):
         for x, _, s in found:
             hit = (x, s) == (X, STAGE)
             c.point((DX * s, y), color="accent" if hit else "ink")
-            c.label((DX * s, y), str(x), pos="above", size="scriptsize", color="accent" if hit else "ink")
+            c.label((DX * s, y), str(x), pos="above", size="scriptsize", color="accent" if hit else "ink",
+                    halo=True)
     for s in range(0, S + 1, 5):
         c.label((DX * s, -1.0), str(s), pos="below", size="tiny", color="muted")
     c.label((DX * S + 0.3, -1.0), r"\text{stage}", pos="below right", size="tiny", color="muted")

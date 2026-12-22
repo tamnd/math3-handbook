@@ -1,7 +1,7 @@
 ---
 title: Lớp một và lớp hai
 source: content/D3-graph-theory/06-edge-coloring/04-ecol-classes.md
-source_hash: "3865d7b1"
+source_hash: "45fcac3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Theo định lý Vizing, $\chi'(G)$ nhận một trong hai giá trị. Điều n
 Một đồ thị đơn $G$ có ít nhất một cạnh thuộc **lớp một** nếu $\chi'(G) = \Delta(G)$, và thuộc **lớp hai** nếu $\chi'(G) = \Delta(G) + 1$.
 :::
 
+::: lean def:ecol-class
+:::
+
 Các đồ thị hai phía thuộc lớp một theo @thm:ecol-konig. Theo @prop:col-round-robin, $K_n$ thuộc lớp một khi $n$ chẵn và thuộc lớp hai khi $n$ lẻ. Các chu trình lẻ thuộc lớp hai. Một đồ thị $r$-chính quy thuộc lớp một khi và chỉ khi nó có một phân tích 1-nhân tử, vì khi đó mỗi lớp màu của một cách tô màu cạnh bằng $r$ màu là một cặp ghép hoàn hảo.
 
 ## Quá nhiều cạnh
@@ -20,6 +23,9 @@ Lý do đơn giản nhất để thuộc lớp hai là một phép đếm. Một
 
 ::: definition def:ecol-overfull (Đồ thị quá đầy)
 Một đồ thị $G$ có $n$ đỉnh và $m$ cạnh là một **đồ thị quá đầy** nếu $m > \Delta(G) \lfloor n/2 \rfloor$.
+:::
+
+::: lean def:ecol-overfull
 :::
 
 Một đồ thị quá đầy có một số lẻ đỉnh, vì khi $n$ chẵn tổng các bậc cho $2m \le \Delta n$.
@@ -62,6 +68,9 @@ Một đồ thị bậc ba có cầu không có phân tích 1-nhân tử (@prop:
 
 ::: definition def:ecol-snark (Snark)
 Một **snark** là một đồ thị bậc ba không có cầu và thuộc lớp hai.
+:::
+
+::: lean def:ecol-snark
 :::
 
 Đồ thị Petersen là snark nhỏ nhất. Một số tác giả còn đòi chu vi vòng ít nhất là 5 và độ liên thông cao hơn, để loại các snark được dựng từ các snark nhỏ hơn theo những cách hiển nhiên. J. Petersen tìm ra đồ thị của ông năm 1898 cho mục đích này [@petersen1898]. Nó cho thấy một đồ thị bậc ba không có cầu không nhất thiết có ba cặp ghép hoàn hảo rời nhau, dù nó có một cặp ghép hoàn hảo theo định lý của ông (@thm:match-petersen). Trong nhiều thập kỷ người ta chỉ biết rất ít snark. R. Isaacs dựng các họ vô hạn năm 1975 [@isaacs1975], và M. Gardner đặt tên cho chúng năm 1976 theo sinh vật khó tìm trong một bài thơ của Lewis Carroll.

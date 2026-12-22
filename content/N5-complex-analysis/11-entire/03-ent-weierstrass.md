@@ -13,6 +13,9 @@ The **elementary factors** are the entire functions
 $$ E_0(w) = 1 - w , \qquad E_p(w) = (1 - w) \exp \Big( w + \frac{w^2}{2} + \cdots + \frac{w^p}{p} \Big) \quad (p \ge 1) . $$
 :::
 
+::: lean def:ent-elementary-factor
+:::
+
 Each $E_p$ has one zero, at $w = 1$, and it is simple. Near $w = 0$, $E_p(w)$ is close to $1$ to the order $p + 1$, with a bound that holds on the whole closed disc.
 
 ::: proposition prop:ent-elementary-bound (Bound for the elementary factors)

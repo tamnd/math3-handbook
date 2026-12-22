@@ -1,0 +1,12 @@
+key: riesz1928
+type: article
+authors: [Marcel Riesz]
+title: Sur les fonctions conjuguées
+journal: Mathematische Zeitschrift
+volume: 27
+number: 1
+year: 1928
+pages: 218-244
+doi: 10.1007/BF01171098
+open: false
+note: Proves that the conjugate function of a function in L^p of the circle is again in L^p for 1 < p < infinity, with a bound on its norm, and deduces the convergence in L^p of Fourier series.

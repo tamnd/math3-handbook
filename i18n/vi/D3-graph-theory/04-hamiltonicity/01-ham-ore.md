@@ -1,7 +1,7 @@
 ---
 title: Dirac và Ore
 source: content/D3-graph-theory/04-hamiltonicity/01-ham-ore.md
-source_hash: "8828588f"
+source_hash: "e013e1f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ D1 đã định nghĩa một chu trình Hamilton là một chu trình đi qua m�
 
 ::: definition def:ham-hamiltonian-path (Đường đi Hamilton và đồ thị Hamilton)
 Một **đường đi Hamilton** của một đồ thị $G$ là một đường đi chứa mọi đỉnh của $G$. Một **đồ thị Hamilton** là một đồ thị có một chu trình Hamilton. Một **đồ thị có đường đi Hamilton** là một đồ thị có một đường đi Hamilton.
+:::
+
+::: lean def:ham-hamiltonian-path
 :::
 
 Một đồ thị Hamilton thì có đường đi Hamilton: bỏ đi một cạnh của chu trình. Chiều ngược lại sai. Đường đi $P_n$ có đường đi Hamilton, và với $n \ge 3$ nó không có chu trình nào. Hai câu hỏi gần nhau, và một mẹo biến câu hỏi thứ hai thành câu hỏi thứ nhất. *Phép nối* $G \vee K_1$ là đồ thị $G$ thêm một đỉnh mới $y$ kề với mọi đỉnh của $G$.

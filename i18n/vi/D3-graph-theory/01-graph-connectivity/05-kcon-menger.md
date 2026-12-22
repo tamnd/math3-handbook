@@ -1,7 +1,7 @@
 ---
 title: Định lý Menger
 source: content/D3-graph-theory/01-graph-connectivity/05-kcon-menger.md
-source_hash: "0a75072b"
+source_hash: "38127911"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Nhiều tuyến đường rời nhau giữa hai thị trấn buộc mọi tập 
 
 ::: definition def:kcon-disjoint-paths (Các đường đi rời nhau)
 Các đường đi từ một đỉnh $x$ đến một đỉnh $y$ là **các đường đi rời trong** khi không có hai đường nào chung một đỉnh khác $x$ và $y$. Với các tập $A, B \subseteq V(G)$, một [đường đi $A$-$B$]{.idx} là một đường đi mà đỉnh đầu tiên là đỉnh duy nhất của nó trong $A$ và đỉnh cuối cùng là đỉnh duy nhất của nó trong $B$. Một tập $X$ các đỉnh [tách $A$ khỏi $B$]{.idx} khi mọi đường đi $A$-$B$ đều có một đỉnh trong $X$.
+:::
+
+::: lean def:kcon-disjoint-paths
 :::
 
 Một đỉnh của $A \cap B$ là một đường đi $A$-$B$ có độ dài 0. Một hành trình từ $A$ đến $B$ chứa một đường đi $A$-$B$: rút nó thành một đường đi, rồi giữ phần từ đỉnh cuối cùng của nó trong $A$ đến đỉnh kế tiếp trong $B$.

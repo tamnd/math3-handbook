@@ -16,6 +16,9 @@ Let $f$ be continuous on $S_R$ for all large $R$, and let $M(R) = \max_{S_R} |f|
 The length of $S_R$ is $\pi R$. By the [[length-estimate]] (@thm:cint-estimate), $\big| \int_{S_R} f \, dz \big| \le \pi R M(R)$.
 :::
 
+::: lean prop:res-arc-estimate
+:::
+
 @fig:res-half-circle compares this bound with the true size of the integral for $f(z) = \frac{1}{1 + z^4}$. On $S_R$ with $R > 1$ we have $|1 + z^4| \ge R^4 - 1$, so $M(R) \le \frac{1}{R^4 - 1}$, and the bound $\frac{\pi R}{R^4 - 1}$ falls like $R^{-3}$.
 
 ::: figure fig:res-half-circle {fig=n5-res-half-circle width=0.6}
@@ -59,6 +62,9 @@ if the limit exists.
 2. Let $f$ be continuous on $[a, b]$ except at a point $c \in (a, b)$. Its principal value on $[a, b]$ is
 $$ \operatorname{PV} \int_a^b f(x) \, dx = \lim_{\varepsilon \to 0^+} \Big( \int_a^{c - \varepsilon} f(x) \, dx + \int_{c + \varepsilon}^{b} f(x) \, dx \Big) , $$
 if the limit exists.
+:::
+
+::: lean def:res-principal-value
 :::
 
 Both are a **Cauchy principal value**. An improper integral in the sense of N1 (@def:improper-integral) lets the two ends move independently. If it converges, the principal value exists and has the same value. The converse is false. The function $\frac{x}{1 + x^2}$ is odd, so $\int_{-R}^{R} = 0$ and the principal value is $0$, but $\int_0^R \frac{x \, dx}{1 + x^2} = \frac12 \ln(1 + R^2) \to \infty$. In the same way, $\operatorname{PV} \int_{-1}^{1} \frac{dx}{x} = 0$, while $\int_0^1 \frac{dx}{x}$ diverges.

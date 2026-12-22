@@ -31,8 +31,8 @@ def degrees(c):
     for k, p in PTS.items():
         c.point(p, color="accent" if k in ("a", "b", "ab") else "ink", r=2.0)
     c.label(PTS["0"], r"\mathbf{0}", pos="below")
-    c.label(PTS["a"], r"\mathbf{a}", pos="left")
-    c.label(PTS["b"], r"\mathbf{b}", pos="right")
+    c.label(PTS["a"], r"\mathbf{a}", pos="left", halo=True)
+    c.label(PTS["b"], r"\mathbf{b}", pos="right", halo=True)
     c.label(PTS["ab"], r"\mathbf{a} \vee \mathbf{b}", pos="right", size="footnotesize")
     c.label(PTS["j1"], r"\mathbf{0}'", pos="left")
     c.label(PTS["j2"], r"\mathbf{0}''", pos="above")

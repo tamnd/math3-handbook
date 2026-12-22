@@ -10,6 +10,9 @@ Chapter 2 found maximum matchings with the blossom algorithm. A determinant give
 Let $G$ be a graph with the vertices $1, \dots, n$, and take a variable $x_{ij}$ for each edge $ij$ with $i < j$. The **Tutte matrix** $T(G)$ is the $n \times n$ matrix with the entry $x_{ij}$ at $(i, j)$ and $-x_{ij}$ at $(j, i)$ for each edge $ij$ with $i < j$, and $0$ at every other position.
 :::
 
+::: lean def:gmx-tutte-matrix
+:::
+
 The matrix is skew-symmetric: $T^{\mathsf T} = -T$. Its determinant is a polynomial in the variables $x_{ij}$, with integer coefficients. @exr:gmat-tutte-matrix asked for the following theorem of Tutte [@tutte1947]. We prove it here.
 
 ::: theorem thm:gmx-tutte-matrix (Tutte's determinant theorem)

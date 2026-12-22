@@ -99,3 +99,6 @@ Let $u$ be harmonic and bounded on the punctured disc $D'(0, 1)$.
 ::: exercise exr:harm-lean {level=2 lean=true}
 Mathlib states the mean value property as `InnerProductSpace.HarmonicOnNhd.circleAverage_eq`. If $f$ is harmonic on a neighbourhood of `closedBall c |R|`, then `circleAverage f c R = f c`. Use it to show that for two harmonic functions $u$ and $w$ on such a neighbourhood, the circle average of $u - w$ is $u(c) - w(c)$.
 :::
+
+::: lean exr:harm-lean
+:::

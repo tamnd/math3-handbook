@@ -1,7 +1,7 @@
 ---
 title: Tích phân Fourier
 source: content/N5-complex-analysis/06-residues/05-res-fourier.md
-source_hash: "ab8fdd72"
+source_hash: "bc4b5785"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ $$ e^{-z^2} = e^{-x^2 + b^2 - 2ibx} = e^{b^2} e^{-x^2} e^{-i\xi x} . $$
 Trên các cạnh thẳng đứng $z = \pm R + it$ với $t$ giữa $0$ và $b$, và $|e^{-z^2}| = e^{-R^2 + t^2} \le e^{-R^2 + b^2}$. Các cạnh này có độ dài $|b|$, nên các tích phân của chúng dần tới $0$. Cạnh trên chạy từ phải sang trái, và do đó
 $$ \int_{-R}^{R} e^{-x^2} \, dx - e^{b^2} \int_{-R}^{R} e^{-x^2} e^{-i\xi x} \, dx \to 0 . $$
 Tích phân thứ nhất dần tới $\sqrt\pi$, và $e^{-b^2} = e^{-\xi^2/4}$.
+:::
+
+::: lean prop:res-gaussian-fourier
 :::
 
 ::: figure fig:res-rectangle {fig=n5-res-rectangle width=0.6}

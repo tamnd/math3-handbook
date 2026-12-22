@@ -16,6 +16,9 @@ By @thm:cif-analytic, $f(z) = \sum_{n \ge 1} c_n z^n$ on $\mathbb{D}$, with no c
 If $|f(z_0)| = |z_0|$ with $z_0 \ne 0$, or $|f'(0)| = 1$, then $|g|$ takes its largest value $1$ at a point of $\mathbb{D}$. By the maximum modulus principle (@thm:cif-maximum-modulus) $g$ is a constant of modulus $1$, so $g = e^{i\theta}$ and $f(z) = e^{i\theta} z$.
 :::
 
+::: lean thm:conf-schwarz-lemma
+:::
+
 The name **Schwarz lemma** refers to @thm:conf-schwarz-lemma. @fig:conf-schwarz shows it for a map of the disc into itself: each circle $|z| = r$ goes to a curve inside the same circle.
 
 ::: figure fig:conf-schwarz {fig=n5-conf-schwarz width=0.45}
@@ -57,6 +60,9 @@ The **Schwarz-Pick lemma** says that the quantity $\rho(z, w) = \big| \frac{z - 
 ::: definition def:conf-hyperbolic-distance (Hyperbolic distance)
 The **hyperbolic distance** on $\mathbb{D}$ is
 $$ d(z, w) = \log \frac{1 + \rho(z, w)}{1 - \rho(z, w)} = 2 \operatorname{artanh} \rho(z, w) , \qquad \rho(z, w) = \left| \frac{z - w}{1 - \bar w z} \right| . $$ {#eq:conf-hyperbolic-distance}
+:::
+
+::: lean def:conf-hyperbolic-distance
 :::
 
 For $0 \le r < 1$ we get $d(0, r) = \log \frac{1 + r}{1 - r}$, which tends to $\infty$ as $r \to 1$. So the unit circle is infinitely far from each point of the disc. The same number is the integral $\int_0^r \frac{2 \, dt}{1 - t^2}$, the hyperbolic length of the segment $[0, r]$. One can show that $d(z, w)$ is the smallest hyperbolic length $\int_\gamma \frac{2 |dz|}{1 - |z|^2}$ of a curve from $z$ to $w$, and that $d$ is a [[metric]] on $\mathbb{D}$. We use these facts without proof.

@@ -941,6 +941,7 @@ P3 Chapter 12 (Markov processes) chose these words. The registry gives hạch Ma
 | state space, initial law, stationary law | không gian trạng thái, phân phối ban đầu, phân phối dừng (as P1 Chapter 12) |
 | visit, first visit; return; excursion | thăm, lần thăm đầu tiên (as P1); lần quay lại; chuyến đi |
 | hitting time, first step analysis, harmonic | thời điểm chạm, phân tích bước đầu, điều hòa |
+| first return time (P4 Chapter 2, concept return-time) | thời điểm quay lại đầu tiên; the mean return time is thời gian quay lại trung bình, as P1 and P3 write it. Not thời điểm trở về. The return time of a flow (5.1) stays thời gian quay về |
 | shift (operator), shifted process, coordinate process, path space | phép dịch, quá trình dịch, quá trình tọa độ, không gian quỹ đạo |
 | Chapman-Kolmogorov equation; backward / forward equation | phương trình Chapman-Kolmogorov; phương trình ngược / phương trình xuôi Kolmogorov |
 | matrix exponential, semigroup, explosion, jump times, jump matrix | hàm mũ ma trận, nửa nhóm, sự bùng nổ, các thời điểm nhảy, ma trận nhảy |
@@ -2273,7 +2274,35 @@ A7 Chapter 2 (localization) and the G6 front and back matter chose these words. 
 | Laurent tails; canonical curve; moduli | đuôi Laurent; đường cong chính tắc; moduli |
 | properly discontinuously; period parallelogram | gián đoạn thực sự; hình bình hành chu kỳ |
 
+A7 Chapter 3 (Noetherian and Artinian rings) chose these words. Chains are xích, and the two conditions are the điều kiện dây chuyền tăng and giảm, as in A4. The factors of a chain of modules are thương, and the factors of a product of rings are nhân tử.
+
+| English | Vietnamese |
+|---|---|
+| fat point; thick (in a direction); embedded point | điểm béo; dày; điểm nhúng |
+| maximal chain; chain lemma | xích tối đại; bổ đề xích |
+| strong induction; renumbering | quy nạp mạnh; đánh số lại |
+| local factors; natural map | nhân tử địa phương; ánh xạ tự nhiên |
+| principal ideal ring; graded ring | vành iđêan chính; vành phân bậc |
+| Akizuki's theorem; Cohen's theorem; Hopkins-Levitzki theorem | định lý Akizuki; định lý Cohen; định lý Hopkins-Levitzki |
+| Krull's principal ideal theorem | định lý iđêan chính của Krull |
+| prime power; exactly divides | lũy thừa nguyên tố; là lũy thừa lớn nhất chia hết |
+| filtration; subquotient | dãy lọc; thương của môđun con |
+| Euclidean algorithm; the tests (of a program) | thuật toán Euclid; các bài kiểm thử |
+
 ### 5.13 Lie algebras (A9)
+
+A9 Chapter 1 (Lie algebras and examples) chose these words. The registry gives đại số Lie trên một trường, hằng số cấu trúc, đại số Lie abel, đại số Lie tuyến tính tổng quát, đại số Lie tuyến tính đặc biệt, đại số Lie trực giao, đại số Lie symplectic, đại số Lie Heisenberg, đại số Lie con, iđêan Lie, đại số Lie thương, tâm của đại số Lie, đại số dẫn xuất, đại số Lie đơn, đồng cấu đại số Lie, phép suy dẫn của đại số Lie, phép suy dẫn trong, biểu diễn phụ hợp, biểu diễn của đại số Lie, môđun Lie and môđun Lie bất khả quy.
+
+| English | Vietnamese |
+|---|---|
+| commutator of matrices; group commutator | hoán tử; hoán tử nhóm |
+| anticommutative; associative algebra | phản giao hoán; đại số kết hợp |
+| classical algebras; tangent vector | các đại số cổ điển; vectơ tiếp xúc |
+| skew-symmetric; alternating | phản đối xứng; thay phiên |
+| natural module; trivial module; dual module | môđun tự nhiên; môđun tầm thường; môđun đối ngẫu |
+| pure tensor; dual basis | tensor thuần; cơ sở đối ngẫu |
+| universal enveloping algebra; universal cover | đại số bao phổ dụng; phủ phổ dụng |
+| infinitesimal transformation | phép biến đổi vô cùng bé |
 
 A9 Chapter 3 (solvable and nilpotent algebras) chose these words. The registry gives dãy dẫn xuất của đại số Lie, đại số Lie giải được, căn của đại số Lie, dãy tâm dưới của đại số Lie, đại số Lie lũy linh, phần tử ad-lũy linh, định lý Engel, định lý Lie and đại số Lie nửa đơn.
 
@@ -2292,6 +2321,18 @@ A9 Chapter 3 (solvable and nilpotent algebras) chose these words. The registry g
 | Cartan subalgebra; Cartan's criteria | đại số con Cartan; tiêu chuẩn Cartan |
 | Levi splitting; complete reducibility | sự tách Levi; tính hoàn toàn khả quy |
 | solvable by quadrature | giải được bằng cầu phương |
+
+A9 Chapter 4 (the Killing form and Cartan's criteria) chose these words. The registry gives dạng vết, dạng song tuyến bất biến, dạng Killing, tiêu chuẩn Cartan cho tính giải được and tiêu chuẩn Cartan cho tính nửa đơn. "Căn" is the radical of a form ($\operatorname{rad} \kappa$) and the radical of an algebra ($\operatorname{Rad} L$); the text gives the symbol with the word.
+
+| English | Vietnamese |
+|---|---|
+| orthogonal space of an ideal | không gian trực giao của một iđêan |
+| trace lemma; test operator | bổ đề vết; toán tử thử |
+| simple ideal; restriction | iđêan đơn; thu hẹp |
+| real form; negative definite | dạng thực; xác định âm |
+| complex span | không gian sinh phức |
+| conjugation; automorphism | phép liên hợp; tự đẳng cấu |
+| companion matrix; algebraically independent | ma trận đồng hành; độc lập đại số |
 
 ### 5.14 Classical mechanics (C8)
 
@@ -2325,3 +2366,54 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | Poincaré's recurrence theorem | định lý hồi quy Poincaré |
 | non-squeezing theorem | định lý không nén được |
 | running system | hệ xuyên suốt |
+| running orbit; running units (Chapter 1) | quỹ đạo xuyên suốt; các đơn vị xuyên suốt |
+| frame; closed system; event | hệ quy chiếu; hệ kín; sự kiện |
+| torque; turning point (of a motion) | mômen lực; điểm quay lại |
+| semi-major / semi-minor axis | bán trục lớn / bán trục nhỏ |
+| nearest / farthest point (of an orbit) | điểm gần nhất / điểm xa nhất |
+| eccentric anomaly; mean anomaly; mean motion | dị thường tâm sai; dị thường trung bình; chuyển động trung bình |
+| orbit elements; escape speed; impact parameter | các yếu tố quỹ đạo; tốc độ thoát; tham số va chạm |
+| law of areas; Binet's equation | định luật diện tích; phương trình Binet |
+
+### 5.15 Fourier analysis (N8)
+
+N8 Chapter 5 chose these words. "Trapezoid rule" is công thức hình thang, as in the registry. "Rapidly decreasing" (the Schwartz condition) is giảm nhanh, a registry form of the Schwartz space.
+
+| English | Vietnamese |
+|---|---|
+| transform; inverse transform | biến đổi, phép biến đổi; biến đổi ngược |
+| translation; modulation; dilation | phép tịnh tiến; phép điều biến; phép co giãn |
+| decay (of a transform); smoothness | sự giảm; độ trơn |
+| box, triangle (functions) | hàm hộp, hàm tam giác |
+| Gaussian; Cauchy density | hàm Gauss; mật độ Cauchy |
+| half-width; step count | nửa độ rộng; số bước |
+| envelope; truncated integral | đường bao; tích phân bị cắt |
+| improper integral; Dirichlet integral | tích phân suy rộng; tích phân Dirichlet |
+| Schwartz seminorm; tempered distribution | nửa chuẩn Schwartz; phân bố tăng chậm |
+| compact support; mollifier; smoothing kernel | giá compact; hàm làm trơn; nhân làm trơn |
+| Gaussian means; round trip | trung bình Gauss; cả lượt đi và về |
+| uncertainty principle; characteristic function | nguyên lý bất định; hàm đặc trưng |
+
+### 5.16 Coding theory (D5)
+
+Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concepts/D.yaml`.
+
+| English | Vietnamese |
+|---|---|
+| sender; receiver; wire | bên gửi; bên nhận; đường dây |
+| place (of a word); flip a bit | vị trí; lật bit |
+| crossover / erasure probability | xác suất lật / xác suất xóa |
+| repetition code; parity code | mã lặp; mã chẵn lẻ |
+| even weight code | mã trọng số chẵn |
+| extended Hamming code; tetracode | mã Hamming mở rộng; tetracode |
+| majority vote | bỏ phiếu theo đa số |
+| nearest codeword / maximum likelihood decoding | giải mã theo từ mã gần nhất / hợp lý cực đại |
+| decoder; list decoder | bộ giải mã; bộ giải mã danh sách |
+| capacity; converse | dung lượng; phần đảo |
+| bound (noun); Singleton / Hamming / Gilbert-Varshamov bound | cận; cận Singleton / Hamming / Gilbert-Varshamov |
+| perfect code | mã hoàn hảo |
+| systematic form; doubly even | dạng hệ thống; chẵn kép |
+| syndrome decoding; leader | giải mã bằng hội chứng; đại diện |
+| information set decoding; guess | giải mã theo tập thông tin; lần đoán |
+| three-dimensional matching | bài toán ghép bộ ba |
+| NP-hard; NP-complete | NP-khó; NP-đầy đủ |

@@ -10,6 +10,9 @@ The examples of the last section replaced a category by a smaller one with one o
 A category is a **skeletal category** when any two isomorphic objects of it are equal. A **skeleton** of a category $\mathcal{C}$ is a full subcategory $\mathcal{S}$ of $\mathcal{C}$ that is skeletal and contains an object isomorphic to each object of $\mathcal{C}$.
 :::
 
+::: lean def:eqv-skeleton
+:::
+
 So a skeleton has exactly one object in each class of isomorphic objects of $\mathcal{C}$, and all the morphisms of $\mathcal{C}$ between these objects.
 
 ::: example ex:eqv-skeletons (Skeletons)
@@ -31,6 +34,9 @@ Isomorphism of objects is an equivalence relation, by @prop:cat-iso-compose. Cho
 Let $\mathcal{S}$ be any skeleton. Its inclusion functor $I$ is fully faithful, since $\mathcal{S}$ is a full subcategory, and each object of $\mathcal{C}$ is isomorphic to an object of $\mathcal{S}$. By @thm:eqv-criterion, $I$ is an equivalence.
 
 Let $\mathcal{S}'$ be a second skeleton, with inclusion $I'$. By @prop:eqv-inverse and @prop:eqv-compose, there is an equivalence $F \colon \mathcal{S} \to \mathcal{S}'$, the composite of $I$ with an inverse equivalence of $I'$. By @thm:eqv-criterion, $F$ is fully faithful and each object of $\mathcal{S}'$ is isomorphic to some $F(X)$, hence equal to it, as $\mathcal{S}'$ is skeletal. So $F$ is surjective on objects. If $F(X) = F(X')$, then $X \cong X'$ by @lem:eqv-reflect, so $X = X'$, as $\mathcal{S}$ is skeletal. So $F$ is a bijection on objects, and it is an isomorphism by @prop:eqv-iso-bijective.
+:::
+
+::: lean thm:eqv-skeleton
 :::
 
 The same argument proves a general fact: an equivalence between two skeletal categories is an isomorphism. Then @exr:eqv-skeletons-iso shows that two categories are equivalent exactly when their skeletons are isomorphic. So up to equivalence, a category is known by a skeleton, and a skeleton is known up to isomorphism. @fig:eqv-skeleton shows a skeleton of the finite sets.

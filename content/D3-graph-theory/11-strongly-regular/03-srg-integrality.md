@@ -21,6 +21,9 @@ Suppose $f = g$. Then $2k + (n - 1)(a - c) = 0$, so $a - c = -2k/(n - 1)$. Since
 A strongly regular graph with the parameters $(4c + 1, 2c, c - 1, c)$ for some $c \ge 1$ is a **conference graph**.
 :::
 
+::: lean def:srg-conference-graph
+:::
+
 The cycle $C_5$ is the conference graph with $c = 1$, and its eigenvalues $\frac12(-1 \pm \sqrt5)$ are irrational. @sec:srg-paley builds a conference graph for each prime $p$ with $p \equiv 1 \pmod 4$. All the other graphs in the table of @sec:srg-eigenvalues have integer eigenvalues, as the theorem says.
 
 The condition rules out many parameter sets that pass @eq:srg-relation. Take $(17, 4, 0, 1)$. The relation holds, since $4 \cdot 3 = 12 \cdot 1$. But $\Delta = 1 + 12 = 13$ is not a square, and $f = g$ would need $k = 8$. So no graph has these parameters. A graph with $(17, 4, 0, 1)$ would be a 4-regular graph of girth 5 and diameter 2 on 17 vertices, and @sec:srg-moore shows why it fails.

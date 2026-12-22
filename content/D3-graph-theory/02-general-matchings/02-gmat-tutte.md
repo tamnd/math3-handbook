@@ -10,6 +10,9 @@ D1 stated Tutte's theorem and proved that its condition is necessary. Here we pr
 A graph $G$ has a perfect matching if and only if $\operatorname{odd}(G - S) \le \lvert S \rvert$ for every set $S$ of vertices of $G$.
 :::
 
+::: lean thm:gmat-tutte
+:::
+
 The proof adds edges to $G$ as long as no perfect matching appears. Edges do not help the condition fail. Let the edge $e$ join two components of $G - S$. Then two odd components become one even component, an odd and an even component become one odd component, or two even components become one even component. So $\operatorname{odd}(G + e - S) \le \operatorname{odd}(G - S)$ for every $S$.
 
 ::: proof
@@ -58,6 +61,9 @@ Let $G$ be bipartite with the sides $X$ and $Y$, and let $\lvert N(T) \rvert \ge
 The set $T = X$ gives $\lvert Y \rvert \ge \lvert X \rvert$. Add $\lvert Y \rvert - \lvert X \rvert$ new vertices to $X$, each adjacent to all of $Y$. Hall's condition still holds, since a set with a new vertex has all of $Y$ as its neighbours. So we may assume $\lvert X \rvert = \lvert Y \rvert$. Let $H$ be $G$ with all edges between vertices of $Y$ added, and let $S$ be a set of vertices of $H$.
 
 In $H - S$ the vertices of $Y - S$ lie in one component. Every other component is a single vertex $x \in X - S$ with $N(x) \subseteq S$. Let $T$ be the set of these vertices. Then $N(T) \subseteq S \cap Y$, and Hall's condition gives $\lvert T \rvert \le \lvert S \rvert$. So $\operatorname{odd}(H - S) \le \lvert S \rvert + 1$. Now $H$ has $2 \lvert X \rvert$ vertices, so @prop:gmat-deficiency-parity gives $\operatorname{odd}(H - S) \le \lvert S \rvert$. By @thm:gmat-tutte, $H$ has a perfect matching. No vertex of $X$ is matched inside $X$, so the $\lvert X \rvert$ vertices of $X$ use all of $Y$. So no edge inside $Y$ is used, and the matching lies in $G$.
+:::
+
+::: lean prop:gmat-hall-from-tutte
 :::
 
 ::: check chk:gmat-tutte

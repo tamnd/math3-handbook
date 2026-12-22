@@ -1,7 +1,7 @@
 ---
 title: Đồ thị có hướng và đường tăng
 source: content/D3-graph-theory/01-graph-connectivity/06-kcon-directed.md
-source_hash: "9a3e9ed4"
+source_hash: "9579030a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chứng minh của Göring cho định lý Menger thì ngắn, nhưng nó không
 
 ::: definition def:kcon-directed-graph (Đồ thị có hướng)
 Một **đồ thị có hướng** $D$ là một tập hữu hạn $V(D)$ các đỉnh cùng với một tập $A(D)$ các [cung]{.idx}, mỗi cung là một cặp có thứ tự $(u, v)$ gồm hai đỉnh khác nhau, viết là $uv$. Cung $uv$ đi từ [đuôi]{.idx} $u$ của nó đến [đầu]{.idx} $v$ của nó. **Bậc ra** $\deg^{+}(v)$ của một đỉnh $v$ là số cung có đuôi $v$, và **bậc vào** $\deg^{-}(v)$ là số cung có đầu $v$.
+:::
+
+::: lean def:kcon-directed-graph
 :::
 
 Mỗi cung có một đuôi và một đầu, nên
@@ -38,6 +41,9 @@ Quy nạp theo $k$. Cho $k \ge 1$ và đi từ $s$ dọc theo các cung của $F
 
 ::: definition def:kcon-residual-graph (Đồ thị thặng dư)
 Cho $F$ là một luồng đơn vị trong $D$. **Đồ thị thặng dư** $D_F$ có các đỉnh của $D$ và một cung cho mỗi cung $uv$ của $D$: cung $uv$ nếu $uv \notin F$, và cung đảo ngược $vu$ nếu $uv \in F$. Một [đường tăng]{.idx} cho $F$ là một đường đi có hướng từ $s$ đến $t$ trong $D_F$.
+:::
+
+::: lean def:kcon-residual-graph
 :::
 
 Mỗi cung của $D_F$ nhớ cung của $D$ mà nó sinh ra từ đó. Một cung đảo ngược trong một đường tăng có nghĩa là một đường đi của $F$ nhường cung $uv$ và đi theo một tuyến khác.

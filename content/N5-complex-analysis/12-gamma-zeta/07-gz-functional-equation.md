@@ -11,11 +11,17 @@ For $t > 0$ the **theta function** is
 $$ \theta(t) = \sum_{n = -\infty}^{\infty} e^{-\pi n^2 t} = 1 + 2 \sum_{n = 1}^{\infty} e^{-\pi n^2 t} . $$ {#eq:gz-theta}
 :::
 
+::: lean def:gz-theta
+:::
+
 The series converges fast, and the same series defines a holomorphic function of $t$ on the half plane $\operatorname{Re} t > 0$. Jacobi wrote it in the variable $\tau = it$, as $\sum e^{\pi i n^2 \tau}$ for $\operatorname{Im} \tau > 0$. As $t \to \infty$, $\theta(t) \to 1$. As $t \to 0^+$ it grows, and the next result tells how.
 
 ::: proposition prop:gz-theta (Transformation of theta)
 For every $t > 0$,
 $$ \theta\Big( \frac1t \Big) = \sqrt t \, \theta(t) . $$ {#eq:gz-theta-transform}
+:::
+
+::: lean prop:gz-theta
 :::
 
 The proof uses the Poisson summation formula of Fourier analysis, which N8 proves, and the fact that the Gaussian $e^{-\pi x^2}$ is its own Fourier transform. The second fact is a contour integral, and @exr:gz-theta-proof gives the details. @fig:gz-theta shows the identity.
@@ -49,6 +55,9 @@ Next, $1/\Gamma$ is entire by @cor:gz-gamma-no-zeros, so $\zeta(s) = \pi^{s/2} \
 For @eq:gz-asymmetric, write @eq:gz-functional-equation as $\zeta(1 - s) = \pi^{1/2 - s} \, \Gamma(\frac s2) \, \zeta(s) / \Gamma(\frac{1 - s}{2})$. The reflection formula @eq:gz-reflection at $z = \frac{1 - s}{2}$ gives $1/\Gamma(\frac{1 - s}{2}) = \Gamma(\frac{1 + s}{2}) \cos(\frac{\pi s}{2}) / \pi$. Then @thm:gz-duplication at $z = \frac s2$ gives $\Gamma(\frac s2) \Gamma(\frac{s + 1}{2}) = 2^{1 - s} \sqrt\pi \, \Gamma(s)$, and the factors combine to @eq:gz-asymmetric.
 :::
 
+::: lean thm:gz-functional-equation
+:::
+
 ## The values at the integers
 
 At $s = 0$, $\Lambda(s) \sim -\frac1s$ and $\Gamma(\frac s2) \sim \frac2s$, so $\zeta(0) = -\frac12$. At $s = -2k$ with $k \ge 1$ the function $1/\Gamma(\frac s2)$ has a simple zero, and $\Lambda(-2k) = \Lambda(1 + 2k)$ is finite and not zero. So $\zeta$ has simple zeros at $-2, -4, -6$ and at all the negative even integers. These are the trivial zeros. @fig:gz-zeta-real shows them.
@@ -70,6 +79,9 @@ $$ \zeta(-n) = (-1)^n \, \frac{B_{n + 1}}{n + 1} . $$
 
 ::: proof
 For $n = 0$ both sides are $-\frac12$. For even $n \ge 2$ both sides are $0$, since $B_{n + 1} = 0$ by @prop:laur-bernoulli. For odd $n = 2k - 1$, put $s = 2k$ in @eq:gz-asymmetric. Since $\cos \pi k = (-1)^k$ and $\Gamma(2k) = (2k - 1)!$, @eq:gz-zeta-even gives $\zeta(1 - 2k) = -\frac{B_{2k}}{2k}$.
+:::
+
+::: lean prop:gz-zeta-bernoulli
 :::
 
 ## Where the other zeros lie

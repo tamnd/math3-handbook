@@ -12,6 +12,9 @@ Draw a graph in the plane, and look at the edges at a vertex $v$ in the counterc
 A **rotation system** of a graph $G$ is a choice of a cyclic order of $N(v)$ for each vertex $v$. A [dart]{.idx} is an edge with a direction, $(u, v)$ for an edge $uv$. The dart after $(u, v)$ is $(v, w)$, where $w$ follows $u$ in the cyclic order at $v$. A **face walk** is a cycle of darts under this rule. We write $f$ for the number of face walks.
 :::
 
+::: lean def:kur-rotation-system
+:::
+
 The rule is a permutation of the darts: the dart before $(v, w)$ is $(u, v)$, where $u$ comes before $w$ at $v$. So each dart lies in exactly one face walk. @alg:kur-faces follows the rule.
 
 ::: algorithm alg:kur-faces (Face tracing)

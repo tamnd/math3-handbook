@@ -46,6 +46,9 @@ Prove $\det(C_{i+j+1})_{i,j=0}^{n-1} = 1$ with the sources $A_i = (-2i, 0)$ and 
 Prove @thm:lgv-lemma with another involution. Fix a topological order. In a family where two paths meet, let $v$ be the first vertex in this order that lies on two or more paths. Let $i < j$ be the two least indices of paths through $v$, and swap the tails of $P_i$ and $P_j$ at $v$. Show that this map is an involution that keeps the weight and reverses the sign.
 :::
 
+::: lean exr:lgv-other-involution
+:::
+
 ::: exercise exr:lgv-macmahon-two {level=3 compute=true}
 Show that for $a = 2$ both sides of @eq:lgv-macmahon equal
 $$ \binom{b + c}{b} \frac{(b + c + 1)!}{(b + 1)!\,(c + 1)!} . $$

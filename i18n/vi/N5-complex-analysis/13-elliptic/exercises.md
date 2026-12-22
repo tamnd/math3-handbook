@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/13-elliptic/exercises.md
-source_hash: "7e220e55"
+source_hash: "ac422f57"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,4 +72,7 @@ Chạy chương trình của @alg:ell-wp với $\omega_1 = 1$, $\omega_2 = 0.4 +
 
 ::: exercise exr:ell-lean {level=2 lean=true}
 Trong Mathlib, một dàn được cho bởi một `PeriodPair` `L`, và `L.weierstrassP` và `L.derivWeierstrassP` là $\wp$ và $\wp'$. Chứng minh rằng $\wp$ chẵn, và $\wp'(\frac{\omega_1}{2}) = 0$, như trong chứng minh của @prop:ell-distinct-roots. Dùng `PeriodPair.weierstrassP_neg`, `PeriodPair.derivWeierstrassP_neg` và `PeriodPair.derivWeierstrassP_add_coe`.
+:::
+
+::: lean exr:ell-lean
 :::

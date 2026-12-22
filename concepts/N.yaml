@@ -8729,6 +8729,56 @@
   home: N8/05-fourier-transform/06-ftr-inversion
   prerequisites: [fourier-transform]
   mathlib: SchwartzMap.integral_fourier_mul_eq
+- id: plancherel-theorem
+  term:
+    en: Plancherel's theorem
+    vi: định lý Plancherel
+  forms:
+    en: [Plancherel theorem, theorem of Plancherel]
+    vi: [định lý của Plancherel]
+  home: N8/06-plancherel/03-plch-extension
+  prerequisites: [lp-space, unitary-operator, parseval-identity, dense-subset]
+  mathlib: MeasureTheory.Lp.norm_fourier_eq
+- id: fourier-transform-l2
+  term:
+    en: Fourier-Plancherel transform
+    vi: biến đổi Fourier-Plancherel
+  forms:
+    en: [Fourier transform on L^2, L^2 Fourier transform]
+    vi: [biến đổi Fourier trên L^2]
+  home: N8/06-plancherel/03-plch-extension
+  prerequisites: [lp-space, isometry, dense-subset]
+  mathlib: MeasureTheory.Lp.fourierTransformₗᵢ
+- id: hermite-function
+  term:
+    en: Hermite function
+    vi: hàm Hermite
+  forms:
+    en: [Hermite functions]
+    vi: [các hàm Hermite]
+  home: N8/06-plancherel/04-plch-hermite
+  prerequisites: [complete-orthonormal-system, eigenvector]
+  mathlib: none
+- id: hilbert-transform
+  term:
+    en: Hilbert transform
+    vi: biến đổi Hilbert
+  forms:
+    en: [Hilbert transforms]
+    vi: [các biến đổi Hilbert]
+  home: N8/06-plancherel/06-plch-hilbert
+  prerequisites: [unitary-operator, cauchy-principal-value, lp-space]
+  mathlib: none
+- id: hausdorff-young-inequality
+  term:
+    en: Hausdorff-Young inequality
+    vi: bất đẳng thức Hausdorff-Young
+  forms:
+    en: [inequality of Hausdorff and Young, Hausdorff-Young theorem]
+    vi: [định lý Hausdorff-Young]
+  home: N8/06-plancherel/07-plch-lp
+  prerequisites: [lp-norm, lp-space]
+  mathlib: none
 # N8 Fourier Analysis, Chapter 7: The Poisson summation formula and theta functions.
 - id: poisson-summation-formula
   term:
@@ -8768,7 +8818,7 @@
     en: [band-limited functions, band-limited]
     vi: [các hàm có băng tần giới hạn, có băng tần giới hạn]
   home: N8/07-poisson-summation/06-psum-sampling
-  prerequisites: [fourier-transform, lp-space]
+  prerequisites: [fourier-transform-l2, lp-space]
   mathlib: none
 - id: shannon-sampling-theorem
   term:

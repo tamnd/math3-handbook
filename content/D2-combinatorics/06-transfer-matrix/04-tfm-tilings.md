@@ -10,6 +10,9 @@ The opening of the chapter asked for the tilings of a strip by dominoes. This se
 A domino is a rectangle of $1 \times 2$ or $2 \times 1$ unit squares. A **domino tiling** of a board of $m$ rows and $n$ columns of unit squares is a set of dominoes that covers each square of the board once. Each domino lies on two squares of the board that share a side.
 :::
 
+::: lean def:tfm-domino-tiling
+:::
+
 A tiling is a [[perfect-matching|perfect matching]] of the grid graph whose vertices are the squares, as in the exercises of D1 on matchings. A board with $mn$ odd has no tiling, since each domino covers two squares.
 
 Number the rows $0, 1, \dots, m - 1$ and the columns $1, \dots, n$. Cut the board along the line between the columns $j$ and $j + 1$. A domino that lies flat may cross the cut, and the state of the cut is the set of rows in which a domino crosses it. We write a state as a word of $m$ bits, or as the number whose binary digits they are, with row $r$ as the bit of $2^r$. The cut before the first column and the cut after the last column have the state 0, since no domino leaves the board.
@@ -22,6 +25,9 @@ The number of domino tilings of a $2 \times n$ strip is the Fibonacci number $F_
 
 ::: proof
 From the state 0 a column is one upright domino, back to the state 0, or two flat dominoes, to the state 3. From the state 3 the column is full, and the next state is 0. The states 1 and 2 cannot be reached from 0. So the transfer matrix on the states 0 and 3 is the Fibonacci matrix of @sec:tfm-walks, and the entry $(0, 0)$ of its $n$-th power is $F_{n+1}$, by the inverse we found there.
+:::
+
+::: lean prop:tfm-domino-2n
 :::
 
 This is the count $d_n$ of @exr:rec-domino-strip, now found as walks.

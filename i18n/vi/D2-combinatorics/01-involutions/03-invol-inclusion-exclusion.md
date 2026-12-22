@@ -1,7 +1,7 @@
 ---
 title: Bao hàm và loại trừ như một phép đối hợp
 source: content/D2-combinatorics/01-involutions/03-invol-inclusion-exclusion.md
-source_hash: "92b5a259"
+source_hash: "900edf53"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \Bigl\lvert U \setminus \bigcup_{i=1}^n A_i \Bigr\rvert = \sum_{J \subseteq [
 
 ::: proof
 Cặp $(x, T)$ nằm trong $\Omega$ đúng khi $x \in A_T$. Vậy với mỗi $J \subseteq [n]$, các cặp với $T = J$ chính là các phần tử của $A_J$, và tổng có dấu của $\Omega$ là vế phải. Ánh xạ giữ nguyên $x$, nên nó giữ nguyên $P(x)$ và phần tử nhỏ nhất $i_0$ của nó. Tập $T \triangle \{i_0\}$ lại là một tập con của $P(x)$. Bật tắt $i_0$ hai lần cho lại $T$, nên $\iota$ là một phép đối hợp, và ở ngoài các điểm bất động nó thay đổi $\lvert T \rvert$ đi một. Nếu $P(x) \neq \varnothing$, thì $(x, T)$ không bất động. Nếu $P(x) = \varnothing$, thì $T = \varnothing$ là lựa chọn duy nhất. Vậy các điểm bất động là các cặp $(x, \varnothing)$ với $P(x) = \varnothing$, tất cả đều dương, và @thm:invol-signed-sum cho công thức.
+:::
+
+::: lean prop:invol-inclusion-exclusion
 :::
 
 Chứng minh dùng khuôn mẫu của @sec:invol-signed-sets. Phần tử $x$ xác định một vị trí, tức là tính chất nhỏ nhất của nó, và phép đối hợp thay đổi $T$ tại vị trí đó. Việc thay đổi $T$ không làm dịch chuyển vị trí, vì vị trí chỉ phụ thuộc vào $x$. @fig:invol-toggle cho thấy các cặp với ba phần tử.
@@ -43,6 +46,9 @@ $$ D_n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)! . $$
 
 ::: proof
 Đây là @prop:invol-inclusion-exclusion với $U$ là các hoán vị của $[n]$ và $A_i$ là các hoán vị giữ cố định $i$. Để đếm các cặp với $\lvert T \rvert = k$, hãy chọn tập $T$ theo $\binom{n}{k}$ cách rồi chọn một hoán vị giữ cố định mỗi điểm của $T$, tức là một hoán vị của $n - k$ điểm còn lại.
+:::
+
+::: lean prop:invol-derangement-involution
 :::
 
 Với $n = 3$ tổng có dấu là $6 - 3 \cdot 2 + 3 \cdot 1 - 1 = 2$, và hai hoán vị không điểm cố định là $231$ và $312$. Trong 16 cặp của $\Omega_3$, phép đối hợp ghép 14 cặp thành bảy đôi. Chẳng hạn, phép đồng nhất có các điểm bất động $1, 2, 3$, và phép đối hợp ghép $(123, T)$ với $(123, T \triangle \{1\})$ với mỗi $T$.

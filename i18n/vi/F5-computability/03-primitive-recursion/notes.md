@@ -1,18 +1,18 @@
 ---
 title: Ghi chú
 source: content/F5-computability/03-primitive-recursion/notes.md
-source_hash: "c10aca6b"
+source_hash: "0bb1ace8"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Năm 1888, Dedekind chứng minh rằng một hàm trên các số tự nhiên có thể được định nghĩa bằng cách cho giá trị của nó tại $0$ và một quy tắc cho giá trị tiếp theo, và ông đã định nghĩa phép cộng, phép nhân và lũy thừa theo cách này [@dedekind1888]. Năm 1923, Skolem xây dựng số học của các số tự nhiên từ những định nghĩa như vậy và các chứng minh bằng quy nạp, không dùng lượng từ trên mọi số [@skolem1923]. Bài báo của ông là khởi đầu của cái mà ngày nay được gọi là số học đệ quy nguyên thủy.
+Năm 1888, Dedekind chứng minh rằng một hàm trên các số tự nhiên có thể được định nghĩa bằng cách cho giá trị của nó tại $0$ và một quy tắc cho giá trị tiếp theo. Ông đã định nghĩa phép cộng, phép nhân và lũy thừa theo cách này [@dedekind1888]. Năm 1923, Skolem xây dựng số học của các số tự nhiên từ những định nghĩa như vậy và các chứng minh bằng quy nạp, không dùng lượng từ trên mọi số [@skolem1923]. Bài báo của ông là khởi đầu của cái mà ngày nay được gọi là số học đệ quy nguyên thủy.
 
-Năm 1931, Gödel dùng lớp này để đánh số các công thức và các chứng minh của một hệ hình thức, và chứng tỏ rằng “$x$ là số của một chứng minh của công thức có số $y$” thuộc lớp này [@godel1931]. Ông gọi các hàm này là đệ quy; tên gọi đệ quy nguyên thủy xuất hiện muộn hơn, để phân biệt chúng với các lớp rộng hơn, trong đó có các hàm μ-đệ quy của Chương 4.
+Năm 1931, Gödel dùng lớp này để đánh số các công thức và các chứng minh của một hệ hình thức. Ông chứng tỏ rằng “$x$ là số của một chứng minh của công thức có số $y$” thuộc lớp này [@godel1931]. Ông gọi các hàm này là đệ quy; tên gọi đệ quy nguyên thủy xuất hiện muộn hơn, để phân biệt chúng với các lớp rộng hơn, trong đó có các hàm μ-đệ quy của Chương 4.
 
-Ackermann, khi làm việc với chương trình Hilbert về nền tảng của số học, đã đưa ra năm 1928 một hàm ba đối số, mà các mức đầu tiên là phép cộng, phép nhân và lũy thừa, và chứng minh rằng nó tăng quá nhanh so với lớp này [@ackermann1928]. Năm 1935, Péter biến nó thành một hàm hai đối số, được định nghĩa bằng một phép đệ quy lồng, và ra khỏi lớp vừa bằng sự tăng trưởng của nó vừa bằng một lập luận đường chéo [@peter1935]. Năm 1948, Robinson đưa ra dạng đơn giản của @def:prec-ackermann [@robinson1948], dạng mà hầu hết các sách dùng.
+Ackermann, khi làm việc với chương trình Hilbert về nền tảng của số học, đã đưa ra năm 1928 một hàm ba đối số, mà các mức đầu tiên là phép cộng, phép nhân và lũy thừa. Ông chứng minh rằng nó tăng quá nhanh so với lớp này [@ackermann1928]. Năm 1935, Péter biến nó thành một hàm hai đối số, được định nghĩa bằng một phép đệ quy lồng, và ra khỏi lớp vừa bằng sự tăng trưởng của nó vừa bằng một lập luận đường chéo [@peter1935]. Năm 1948, Robinson đưa ra dạng đơn giản của @def:prec-ackermann [@robinson1948], dạng mà hầu hết các sách dùng.
 
 Năm 1967, Meyer và Ritchie định nghĩa các chương trình LOOP [@meyer1967]. Họ chứng minh @thm:prec-loop, và phân loại các hàm đệ quy nguyên thủy theo độ sâu của các vòng lặp thành một hệ thứ bậc, trong đó độ sâu chặn cả sự tăng trưởng của các giá trị lẫn thời gian của một lần chạy.
 

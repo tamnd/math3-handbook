@@ -21,7 +21,7 @@ ROWS = [
     ("x : X ⊢ x : X", r"\mathrm{var}", r"N \in R \Rightarrow x[x := N] \in R", False),
     ("⊢ λx.x : " + BODY, r"{\to}\mathrm{I}", r"\lambda x.x \in R \to R", False),
     ("⊢ λx.x : ∀X." + BODY, r"{\forall}\mathrm{I}", r"\lambda x.x \in \textstyle\bigcap_{R} R \to R", False),
-    ("⊢ λx.x : " + INSTANCE, r"{\forall}\mathrm{E}", r"R = [\![\mathrm{Nat}]\!]\rho:\ \lambda x.x \in [\![\mathrm{Nat} \to \mathrm{Nat}]\!]\rho", True),
+    ("⊢ λx.x : " + INSTANCE, r"{\forall}\mathrm{E}", r"R = \lBrack \mathrm{Nat}\rBrack \rho:\ \lambda x.x \in \lBrack \mathrm{Nat} \to \mathrm{Nat}\rBrack \rho", True),
 ]
 assert ROWS[-1][0].endswith(INSTANCE) and ROWS[2][0].endswith("∀X." + BODY)
 H = 1.75

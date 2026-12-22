@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Schwarz
 source: content/N5-complex-analysis/09-conformal/05-conf-schwarz.md
-source_hash: "17dd6aef"
+source_hash: "919e1215"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Nếu $|f(z_0)| = |z_0|$ với một $z_0 \ne 0$, hoặc nếu $|f'(0)| = 1$, th
 Theo @thm:cif-analytic, $f(z) = \sum_{n \ge 1} c_n z^n$ trên $\mathbb{D}$, không có số hạng tự do vì $f(0) = 0$. Vậy $g(z) = \sum_{n \ge 1} c_n z^{n-1}$ chỉnh hình trên $\mathbb{D}$, với $g(z) = \frac{f(z)}{z}$ khi $z \ne 0$ và $g(0) = c_1 = f'(0)$. Cho $0 < r < 1$. Trên đường tròn $|z| = r$ ta có $|g(z)| < \frac{1}{r}$, vì $|f| < 1$. Theo @cor:cif-maximum-boundary, cùng chặn đó đúng trên đĩa đóng $|z| \le r$. Cố định $z$ và cho $r \to 1$: khi đó $|g(z)| \le 1$, đó chính là @eq:conf-schwarz.
 
 Nếu $|f(z_0)| = |z_0|$ với $z_0 \ne 0$, hoặc $|f'(0)| = 1$, thì $|g|$ đạt giá trị lớn nhất $1$ tại một điểm của $\mathbb{D}$. Theo nguyên lý môđun cực đại (@thm:cif-maximum-modulus), $g$ là một hằng số có môđun $1$, nên $g = e^{i\theta}$ và $f(z) = e^{i\theta} z$.
+:::
+
+::: lean thm:conf-schwarz-lemma
 :::
 
 Tên **bổ đề Schwarz** chỉ @thm:conf-schwarz-lemma. @fig:conf-schwarz minh họa nó cho một ánh xạ từ đĩa vào chính nó: mỗi đường tròn $|z| = r$ đi tới một đường cong nằm bên trong cùng đường tròn đó.
@@ -61,6 +64,9 @@ Trong trường hợp đẳng thức, $g$ là một phép quay theo bổ đề S
 ::: definition def:conf-hyperbolic-distance (Khoảng cách hyperbolic)
 **Khoảng cách hyperbolic** trên $\mathbb{D}$ là
 $$ d(z, w) = \log \frac{1 + \rho(z, w)}{1 - \rho(z, w)} = 2 \operatorname{artanh} \rho(z, w) , \qquad \rho(z, w) = \left| \frac{z - w}{1 - \bar w z} \right| . $$ {#eq:conf-hyperbolic-distance}
+:::
+
+::: lean def:conf-hyperbolic-distance
 :::
 
 Với $0 \le r < 1$ ta được $d(0, r) = \log \frac{1 + r}{1 - r}$, số này dần tới $\infty$ khi $r \to 1$. Vậy đường tròn đơn vị cách xa vô hạn mọi điểm của đĩa. Cùng số đó là tích phân $\int_0^r \frac{2 \, dt}{1 - t^2}$, độ dài hyperbolic của đoạn $[0, r]$. Có thể chứng minh rằng $d(z, w)$ là độ dài hyperbolic $\int_\gamma \frac{2 |dz|}{1 - |z|^2}$ nhỏ nhất của một đường cong từ $z$ tới $w$, và rằng $d$ là một [[metric|mêtric]] trên $\mathbb{D}$. Ta dùng các sự kiện này mà không chứng minh.

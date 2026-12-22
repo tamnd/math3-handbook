@@ -20,6 +20,9 @@ $$ h'(z) = -\sum_{n \in \mathbb{Z}} \frac{1}{(z - n)^2} . $$
 Chapter 6 proved $\sum_{n \in \mathbb{Z}} (n + a)^{-2} = \pi^2/\sin^2 \pi a$ for real $a$ (@eq:res-shifted-squares). The proof uses only that $a$ is not an integer, so the formula holds for each $a \in \mathbb{C} \setminus \mathbb{Z}$. With $a = -z$ it gives $h'(z) = -\pi^2/\sin^2 \pi z$, which is the derivative of $\pi \cot \pi z$. So $\pi \cot \pi z - h(z)$ is constant on the region $\mathbb{C} \setminus \mathbb{Z}$ (@thm:hol-zero-derivative). Both functions are odd, so the constant $c$ satisfies $c = -c$, and $c = 0$.
 :::
 
+::: lean prop:ent-cotangent
+:::
+
 @fig:ent-cotangent shows the partial sums. They converge slowly: the tail $\sum_{n > N} \frac{2x}{x^2 - n^2}$ is close to $-\frac{2x}{N}$.
 
 ::: figure fig:ent-cotangent {fig=n5-ent-cotangent width=0.56}
@@ -40,6 +43,9 @@ $$ \frac{S'(z)}{S(z)} = \frac{1}{z} + \sum_{n=1}^{\infty} \frac{-2z/n^2}{1 - z^2
 Let $q = S/\sin \pi z$ on $\mathbb{C} \setminus \mathbb{Z}$. Then
 $$ q' = q \Big( \frac{S'}{S} - \frac{\pi \cos \pi z}{\sin \pi z} \Big) = 0 , $$
 so $q$ is a constant $c$ on this region. As $z \to 0$, both $S(z)/(\pi z)$ and $\sin(\pi z)/(\pi z)$ tend to $1$, so $c = 1$. Thus $S = \sin \pi z$ off the integers, and at the integers both sides are $0$.
+:::
+
+::: lean thm:ent-sine-product
 :::
 
 ## Wallis and Euler

@@ -11,6 +11,9 @@ Let $\mathcal{B}$ be a class with no object of size 0. The **sequence constructi
 $$ \operatorname{SEQ}(\mathcal{B}) = \mathcal{E} + \mathcal{B} + \mathcal{B} \times \mathcal{B} + \mathcal{B} \times \mathcal{B} \times \mathcal{B} + \cdots . $$
 :::
 
+::: lean def:smb-sequence
+:::
+
 The empty sequence, with $k = 0$, is the object of size 0. The condition $b_0 = 0$ is needed. If $\mathcal{B}$ had an object $\varepsilon$ of size 0, then the sequences $(\varepsilon)$, $(\varepsilon, \varepsilon)$, $(\varepsilon, \varepsilon, \varepsilon)$ and so on would all have the size 0, and $\operatorname{SEQ}(\mathcal{B})$ would not be a class.
 
 ::: theorem thm:smb-sequence (The sequence construction)
@@ -30,6 +33,9 @@ The words over an alphabet of $m$ letters are $\operatorname{SEQ}(\mathcal{Z} + 
 A **composition of an integer** $n \ge 0$ is a sequence $(c_1, \dots, c_k)$ of positive integers with $c_1 + \dots + c_k = n$. The $c_i$ are its parts, and $k$ is the number of parts.
 :::
 
+::: lean def:smb-composition
+:::
+
 A [[integer-partition|partition]] is a composition with the order of the parts forgotten. The compositions of 3 are $3$, $2 + 1$, $1 + 2$ and $1 + 1 + 1$, while 3 has only three partitions. @fig:smb-compositions draws the compositions of 4.
 
 ::: figure fig:smb-compositions {fig=d2-smb-compositions width=0.85}
@@ -46,6 +52,9 @@ For $S$ the set of all positive integers, the series is $(1 - x)/(1 - 2x)$, and 
 Let $\mathcal{I}_S$ be the class of the integers in $S$, with $s$ of size $s$. Its generating function is $\sum_{s \in S} x^s$, and the compositions with parts in $S$ are $\operatorname{SEQ}(\mathcal{I}_S)$. So @eq:smb-compositions is @eq:smb-sequence. For all positive integers, $\sum_{s \ge 1} x^s = x/(1 - x)$, and
 $$ \frac{1}{1 - \frac{x}{1 - x}} = \frac{1 - x}{1 - 2x} = 1 + \sum_{n \ge 1} 2^{n-1} x^n . $$
 The compositions with $k$ parts are $\mathcal{I}^k$, with the series $x^k/(1 - x)^k$, and its coefficient of $x^n$ is $\binom{n-1}{k-1}$ by @eq:gf-negative-powers.
+:::
+
+::: lean prop:smb-compositions
 :::
 
 The picture of @fig:smb-compositions gives the same counts without series. A composition of $n$ is a set of cuts among the $n - 1$ gaps of a bar, and a composition with $k$ parts is a set of $k - 1$ cuts. The series pays off when the parts are restricted.

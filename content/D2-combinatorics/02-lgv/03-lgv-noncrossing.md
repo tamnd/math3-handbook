@@ -61,6 +61,9 @@ $$ m(A_1, B_1) = m(A_2, B_2) = \binom{n}{k} , \quad m(A_1, B_2) = \binom{n}{k+1}
 So @prop:lgv-two-paths gives the count. One pair that does not meet is $N^{n-k} E^k$ from $A_1$ with $E^k N^{n-k}$ from $A_2$. The first path has $x \le k$ and $y \ge 1$. The second runs along $y = 0$ and then along $x = k + 1$. So they share no point, and the count is at least 1.
 :::
 
+::: lean prop:lgv-log-concave-binomial
+:::
+
 @fig:lgv-two-paths shows the two kinds of pairs. The proof gives more than the inequality: it counts the difference. A proof by algebra writes $\binom{n}{k-1}\binom{n}{k+1} / \binom{n}{k}^2 = \frac{k (n - k)}{(k + 1)(n - k + 1)} < 1$ in one line, but it does not say what the difference counts. The paths give a proof by counting, and the same method shows that many other sequences are log-concave (@exr:lgv-log-concave).
 
 ::: figure fig:lgv-two-paths {fig=d2-lgv-two-paths width=1.0}

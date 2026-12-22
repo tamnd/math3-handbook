@@ -1,7 +1,7 @@
 ---
 title: Các biến thể
 source: content/F5-computability/02-turing-machines/04-turm-variants.md
-source_hash: "ffdae7fb"
+source_hash: "d2e16b66"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,10 +55,10 @@ Ba băng thành một băng. Ở trên, một máy với ba băng, các đầu �
 
 ::: algorithm alg:turm-multitape (Mô phỏng $k$ băng trên một băng)
 1. đầu vào: một máy $M$ với $k$ băng và một từ $w$ độ dài $n$
-2. viết $\triangleright$ bên trái $w$; quét sang phải, biến mỗi ký hiệu $a$ của $w$ thành cột với $a$ trên rãnh $1$, các ký hiệu trống trên các rãnh khác, và mọi dấu đầu đọc trong cột đầu tiên; viết $\triangleleft$ sau cột cuối cùng, cách $\triangleright$ ít nhất một cột; đi ngược lại tới $\triangleright$
+2. viết $\triangleright$ bên trái $w$. Quét sang phải, biến mỗi ký hiệu $a$ của $w$ thành cột với $a$ trên rãnh $1$, các ký hiệu trống trên các rãnh khác, và mọi dấu đầu đọc trong cột đầu tiên. Viết $\triangleleft$ sau cột cuối cùng, cách $\triangleright$ ít nhất một cột, rồi đi ngược lại tới $\triangleright$
 3. quét sang phải tới $\triangleleft$, giữ trong trạng thái ký hiệu dưới mỗi dấu đầu đọc; cho $a_1, \dots, a_k$ là các ký hiệu đã đọc
 4. nếu $\delta(q, a_1, \dots, a_k)$ không xác định thì dừng; ngược lại cho nó là $(b_1, \dots, b_k, D_1, \dots, D_k, p)$
-5. quét sang trái tới $\triangleright$; tại dấu của đầu đọc $i$, viết $b_i$ trên rãnh $i$ và dịch dấu một cột theo $D_i$; nếu dấu dịch lên $\triangleleft$ hoặc $\triangleright$, trước tiên dịch dấu đầu mút đó ra ngoài một ô, việc này thêm một cột trống
+5. quét sang trái tới $\triangleright$; tại dấu của đầu đọc $i$, viết $b_i$ trên rãnh $i$ và dịch dấu một cột theo $D_i$. Nếu dấu dịch lên $\triangleleft$ hoặc $\triangleright$, trước tiên dịch dấu đầu mút đó ra ngoài một ô, việc này thêm một cột trống
 6. đặt $q \leftarrow p$ và đi tới bước 3
 :::
 

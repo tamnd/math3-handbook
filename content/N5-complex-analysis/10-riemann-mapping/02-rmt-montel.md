@@ -10,10 +10,16 @@ In $\mathbb{C}$ every bounded sequence has a convergent subsequence. In $C(U)$ t
 Let $U$ be open. A family $\mathcal{F}$ of functions on $U$ is **locally bounded** if for each compact $K \subseteq U$ there is a number $M_K$ with $|f(z)| \le M_K$ for all $f \in \mathcal{F}$ and all $z \in K$.
 :::
 
+::: lean def:rmt-locally-bounded
+:::
+
 It is the same to ask for a bound near each point: each $a \in U$ has a disc $D(a, r)$ on which all members of $\mathcal{F}$ are bounded by one number. Indeed, a compact set is covered by finitely many such discs. A family that is bounded on all of $U$ by one number is a **locally bounded family**, but the converse fails. The family $\{ n z^n : n \ge 1 \}$ on $\mathbb{D}$ is bounded by $\max_n n r^n$ on $\bar D(0, r)$, and it is not bounded on $\mathbb{D}$.
 
 ::: definition def:rmt-normal-family (Normal family)
 A family $\mathcal{F} \subseteq H(U)$ is a **normal family** if every sequence in $\mathcal{F}$ has a subsequence that converges locally uniformly on $U$.
+:::
+
+::: lean def:rmt-normal-family
 :::
 
 The limit need not lie in $\mathcal{F}$, but it lies in $H(U)$ by @thm:cif-weierstrass. In the language of metric spaces, $\mathcal{F}$ is normal exactly when its closure in $H(U)$ is compact. Some books also allow subsequences that tend to $\infty$ locally uniformly. We do not.
@@ -48,6 +54,9 @@ A locally bounded family $\mathcal{F} \subseteq H(U)$ is normal. The limits of i
 Let $(f_k)$ be a sequence in $\mathcal{F}$ and let $(K_n)$ be an exhaustion of $U$. On the compact set $K_1$ the functions $f_k$ are bounded by one number and equicontinuous by @prop:rmt-equicontinuous. The real parts $\operatorname{Re} f_k$ on $K_1$ are then a bounded and equicontinuous family in $C(K_1)$, so by the Arzelà-Ascoli theorem (@thm:asc-arzela-ascoli) a subsequence of them converges uniformly on $K_1$. Apply the theorem again to the imaginary parts of this subsequence. The result is a subsequence $(f_{1, k})$ of $(f_k)$ that converges uniformly on $K_1$.
 
 In the same way $(f_{1, k})$ has a subsequence $(f_{2, k})$ that converges uniformly on $K_2$, and so on. The diagonal sequence $g_k = f_{k, k}$ is a subsequence of $(f_k)$, and from the index $n$ on it is a subsequence of $(f_{n, k})$, as in @prop:asc-diagonal. So $(g_k)$ converges uniformly on every $K_n$. Every compact subset of $U$ lies in some $K_n$, so $(g_k)$ converges locally uniformly. Its limit is holomorphic by @thm:cif-weierstrass.
+:::
+
+::: lean thm:rmt-montel
 :::
 
 We call @thm:rmt-montel **Montel's theorem**. It gives compactness for free once a bound is known, and the bounds in the mapping theorem come from the disc: a family of maps into $\mathbb{D}$ is bounded by $1$. The converse holds too: a normal family is locally bounded (@exr:rmt-montel-converse). So in $H(U)$ a set has a compact closure exactly when it is locally bounded, as in $\mathbb{C}^n$, where a set has a compact closure exactly when it is bounded.
