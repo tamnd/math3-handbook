@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-James Mercer's theorem on the expansion of a kernel is from 1909 [@mercer1909]. Norbert Wiener put the law of Brownian motion on a space of functions in 1923 [@wiener1923]. George Uhlenbeck and Leonard Ornstein treated the velocity and the displacement of a particle with friction in 1930 [@uhlenbeckornstein1930]. Joseph Doob's book of 1953 treats stationary and Gaussian processes at length [@doob1953]. The name fractional Brownian motion is from the paper of Benoit Mandelbrot and John Van Ness of 1968 [@mandelbrotvanness1968]. Kari Karhunen and Michel Loève gave their names to the expansion of Section 9.6.
+James Mercer's theorem on the expansion of a kernel is from 1909 [@mercer1909]. Norbert Wiener put the law of Brownian motion on a space of functions in 1923 [@wiener1923]. George Uhlenbeck and Leonard Ornstein treated the velocity and the displacement of a particle with friction in 1930 [@uhlenbeckornstein1930]. Joseph Doob's book of 1953 treats stationary and Gaussian processes at length [@doob1953]. Benoit Mandelbrot and John Van Ness studied fractional Brownian motions under this name in 1968 [@mandelbrotvanness1968]. Kari Karhunen and Michel Loève gave their names to the expansion of Section 9.6.
 
 The covariance for Mauna Loa is that of Carl Rasmussen and Christopher Williams (2006). Their data end in 2003 [@rasmussenwilliams2006, Section 5.4.3].
 

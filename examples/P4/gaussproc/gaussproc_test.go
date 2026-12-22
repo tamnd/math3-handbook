@@ -238,3 +238,48 @@ func TestMaunaLoaFit(t *testing.T) {
 		t.Errorf("free shape %g, want nearly 0", p[7])
 	}
 }
+
+// TestDecade2006 repeats the test of the text ten years earlier: the months to December 2005 fix the parameters, and
+// the ten years after them are held out.
+func TestDecade2006(t *testing.T) {
+	ms, err := data.CO2("../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	train, rest := Split(ms, 2005)
+	test := Record{rest.Time[:120], rest.Value[:120]}
+	_, y := Center(train.Value)
+	l := GridLikelihood(y)
+	if len(y) != 574 {
+		t.Fatalf("%d months to 2005, want 574", len(y))
+	}
+	for _, c := range []struct {
+		p                     []float64
+		l, mean, err, half    float64
+		inside                int
+	}{
+		{[]float64{81.95, 76.89, 2.729, 127.4, 1.487, 0.6966, 1.143, 1, 0.1934, 0.1333, 0.1935},
+			-128.22, 1.84, 4.63, 3.53, 94},
+		{[]float64{37.03, 20.08, 2.721, 127.2, 1.484, 0.5384, 0.9103, 1, 0.1879, 0.1287, 0.1929},
+			-130.16, -0.72, 0.60, 9.84, 120},
+	} {
+		s, err := Predict(train, test, c.p)
+		if err != nil {
+			t.Fatal(err)
+		}
+		mean, _, inside := s.Summary()
+		near(t, "log likelihood to 2005", l(c.p), c.l, 5e-3)
+		near(t, "mean error 2006 to 2015", mean, c.mean, 5e-3)
+		near(t, "error in December 2015", s.Err[119], c.err, 5e-3)
+		near(t, "half width in December 2015", s.Half[119], c.half, 5e-3)
+		if inside != c.inside {
+			t.Errorf("%d months inside the band, want %d", inside, c.inside)
+		}
+	}
+	if os.Getenv("GPR_FIT") == "" {
+		return
+	}
+	p, v := FitMaunaLoa(y, false, 30, newRNG(1))
+	near(t, "best of 30 starts to 2005", v, -128.22, 5e-3)
+	near(t, "its trend length", p[1], 76.89, 0.2)
+}
