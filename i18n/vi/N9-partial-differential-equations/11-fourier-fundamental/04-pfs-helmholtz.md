@@ -18,7 +18,7 @@ $$ \int_0^\infty K_t(x) \, dt = \frac{\Gamma(\frac n2 - 1)}{4\pi^{n/2}} \, |x|^{
 2. Trên $\mathbb{R}^n$ ta có $-\Delta\Phi = \delta$ theo nghĩa phân bố.
 :::
 
-Với phần 1, đặt $s = \frac{|x|^2}{4t}$. Khi đó $dt = -\frac{|x|^2}{4s^2} \, ds$, và $\int_0^\infty K_t(x) \, dt = \frac{|x|^{2-n}}{4\pi^{n/2}} \int_0^\infty s^{n/2 - 2} e^{-s} \, ds$. Tích phân cuối là $\Gamma(\frac n2 - 1)$, và nó hội tụ tại $s = 0$ đúng khi $n > 2$. Dạng thứ hai của hằng số suy ra từ $n\omega_n = 2\pi^{n/2}/\Gamma(\frac n2)$ và $\Gamma(\frac n2) = (\frac n2 - 1)\Gamma(\frac n2 - 1)$. Với phần 2, chú ý rằng $-\Delta K_t = -\partial_t K_t$. Vậy tích phân theo $t$ là giá trị tại $t = 0$, tức là $\delta$, trừ đi giá trị tại $\infty$, tức là $0$. @exr:pfs-laplace-proof làm điều này chính xác. N8 có phần 1 khi $n = 3$ (@eq:fpde-heat-newton), và @thm:pgn-newtonian chứa phần 2. @fig:pfs-laplace cho thấy thế vị đầy dần lên ra sao.
+Với phần 1, đặt $s = \frac{|x|^2}{4t}$. Khi đó $dt = -\frac{|x|^2}{4s^2} \, ds$, và $\int_0^\infty K_t(x) \, dt = \frac{|x|^{2-n}}{4\pi^{n/2}} \int_0^\infty s^{n/2 - 2} e^{-s} \, ds$. Tích phân cuối là $\Gamma(\frac n2 - 1)$, và nó hội tụ tại $s = 0$ khi và chỉ khi $n > 2$. Dạng thứ hai của hằng số suy ra từ $n\omega_n = 2\pi^{n/2}/\Gamma(\frac n2)$ và $\Gamma(\frac n2) = (\frac n2 - 1)\Gamma(\frac n2 - 1)$. Với phần 2, chú ý rằng $-\Delta K_t = -\partial_t K_t$. Vậy tích phân theo $t$ là giá trị tại $t = 0$, tức là $\delta$, trừ đi giá trị tại $\infty$, tức là $0$. @exr:pfs-laplace-proof trình bày lập luận này một cách chặt chẽ. N8 có phần 1 khi $n = 3$ (@eq:fpde-heat-newton), và @thm:pgn-newtonian chứa phần 2. @fig:pfs-laplace cho thấy thế vị đầy dần lên ra sao.
 
 ::: figure fig:pfs-laplace {fig=n9-pfs-laplace width=0.8}
 Các tích phân $\int_0^T K_t(x) \, dt$ trong $\mathbb{R}^3$ theo $r = |x|$ với $T = \frac1{16}, \frac14, 1, 4$, và giới hạn $\Phi = \frac{1}{4\pi r}$ của chúng (nét đậm). Mỗi số $T$ đứng dưới đường cong của nó. Tại $r = 1$, giới hạn là $\frac{1}{4\pi} = 0.0796$. Tích phân đến $T = 4$ đạt $0.0576$ tại đó, vì nhiệt rời đi chậm.
@@ -50,14 +50,14 @@ Cho $k > 0$.
 
 1. Ta có $-\Delta E_k - k^2 E_k = \delta$ trên $\mathbb{R}^3$.
 2. Cho $f \in C_c^\infty(\mathbb{R}^3)$. Khi đó $u = E_k * f$ là nghiệm của phương trình Helmholtz @eq:pfs-helmholtz trên $\mathbb{R}^3$ và thỏa mãn điều kiện Sommerfeld @eq:pfs-sommerfeld.
-3. Hàm $u$ này là hàm duy nhất lớp $C^2$ trên $\mathbb{R}^3$ là nghiệm của @eq:pfs-helmholtz và thỏa mãn @eq:pfs-sommerfeld. Chỉ cần giả sử rằng $\int_{|x| = R} |\partial_r u - iku|^2 \, dS \to 0$ khi $R \to \infty$.
+3. Hàm $u$ này là hàm duy nhất thuộc lớp $C^2$ trên $\mathbb{R}^3$ vừa là nghiệm của @eq:pfs-helmholtz vừa thỏa mãn @eq:pfs-sommerfeld. Chỉ cần giả sử rằng $\int_{|x| = R} |\partial_r u - iku|^2 \, dS \to 0$ khi $R \to \infty$.
 :::
 
 ::: proof
-*Phần 1.* Ta dùng nhân sóng. Cho $\varphi \in C_c^\infty(\mathbb{R}^3)$ bằng $0$ khi $|x| \ge R$, và cho $\chi \in C_c^\infty(\mathbb{R})$ bằng $1$ trên $[-1, R + 1]$. Thử $\Box W = \delta$ bằng $\varphi(x) e^{ikt} \chi(t)$. Trên giá của $W$ ta có $|x| = t$. Ở nơi mà ngoài ra $\varphi(x) \ne 0$, thời gian nằm trong $[0, R]$, và tại đó $\chi = 1$. Vậy
+*Phần 1.* Ta dùng nhân sóng. Cho $\varphi \in C_c^\infty(\mathbb{R}^3)$ bằng $0$ khi $|x| \ge R$, và cho $\chi \in C_c^\infty(\mathbb{R})$ bằng $1$ trên $[-1, R + 1]$. Thử $\Box W = \delta$ bằng $\varphi(x) e^{ikt} \chi(t)$. Trên giá của $W$ ta có $|x| = t$. Nếu thêm vào đó $\varphi(x) \ne 0$ thì thời gian nằm trong $[0, R]$, và tại đó $\chi = 1$. Vậy
 $$ \varphi(0) = \int_0^\infty \frac{1}{4\pi t} \int_{|x| = t} \big( -k^2\varphi - \Delta\varphi \big) e^{ikt} \, dS \, dt = \int_{\mathbb{R}^3} \frac{e^{ik|x|}}{4\pi|x|} \big( -\Delta\varphi - k^2\varphi \big) \, dx . $$
 
-*Phần 2.* Phương trình là @prop:lcvx-solve. Cho $f = 0$ bên ngoài $B(0, \rho)$, và cho $|x| \ge 2\rho$, $|y| \le \rho$ và $z = x - y$. Với các vectơ đơn vị $x' = \frac{x}{|x|}$ và $z' = \frac{z}{|z|}$, ta được
+*Phần 2.* Phương trình suy ra từ @prop:lcvx-solve. Cho $f = 0$ bên ngoài $B(0, \rho)$, và cho $|x| \ge 2\rho$, $|y| \le \rho$ và $z = x - y$. Với các vectơ đơn vị $x' = \frac{x}{|x|}$ và $z' = \frac{z}{|z|}$, ta được
 $$ (\partial_r - ik) E_k(x - y) = E_k(z) \Big( ik \, (x' \cdot z' - 1) - \frac{x' \cdot z'}{|z|} \Big) . $$
 Ở đây $|z| \ge \frac{|x|}{2}$. Ngoài ra $|x' - z'| \le \frac{2|y|}{|x|}$ và $1 - x' \cdot z' = \frac12|x' - z'|^2 \le \frac{2\rho^2}{|x|^2}$. Vậy biểu thức không vượt quá $\frac{C}{|x|^2}$, với $C$ chỉ phụ thuộc vào $k$ và $\rho$. Ta nhân với $f(y)$ rồi lấy tích phân, và phép lấy đạo hàm đi vào dưới dấu tích phân.
 

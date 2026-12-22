@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Một chớp nhiệt
 
-Cho vật thể $\mathbb{R}^n$ lạnh cho đến khi một đơn vị nhiệt xuất hiện tại điểm $0$ ở thời điểm $0$. Khi đó nhiệt độ là [[heat-kernel|nhân nhiệt]] $K_t(x) = (4\pi t)^{-n/2} e^{-|x|^2/(4t)}$ của @prop:pht-kernel. Trong không gian và thời gian, đây là một hàm duy nhất
+Giả sử vật thể $\mathbb{R}^n$ lạnh cho đến khi một đơn vị nhiệt xuất hiện tại điểm $0$ ở thời điểm $0$. Khi đó nhiệt độ là [[heat-kernel|nhân nhiệt]] $K_t(x) = (4\pi t)^{-n/2} e^{-|x|^2/(4t)}$ của @prop:pht-kernel. Trong không gian và thời gian, đây là một hàm duy nhất
 $$ E(x, t) = K_t(x) \ \text{ với } t > 0 , \qquad E(x, t) = 0 \ \text{ với } t \le 0 . $$ {#eq:pfs-heat}
 Vì $\int K_t \, dx = 1$ với mỗi $t > 0$, tích phân của $E$ trên $\mathbb{R}^n \times (-T, T)$ bằng $T$. Vậy $E$ khả tích địa phương và xác định một phân bố ôn hòa.
 

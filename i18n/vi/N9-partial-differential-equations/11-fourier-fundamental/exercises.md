@@ -100,4 +100,4 @@ Trong Lean với Mathlib, cho $x$, $y$ và $z$ là ba số thực khác nhau. Ch
 - Hai người tìm được hai nghiệm cơ bản khác nhau của cùng một toán tử. Họ có thể kiểm tra cả hai bằng cách nào, và nên dùng nghiệm nào?
 - Nhiệt đến mọi nơi cùng một lúc, còn âm thanh thì không. Bạn thấy điều này ở đâu trong các hình của $E$ và $W$?
 - Vì sao một hòn đá ném xuống ao tạo ra các vòng tròn có bước sóng khác nhau, mặc dù cú rơi không có bước sóng nào?
-- Dự án: hãy ghi âm mười giây của một lò xo hoặc một sợi dây kim loại dài được gõ một lần. Vẽ một hình của thời gian theo tần số bằng các biến đổi ngắn. Tìm thời điểm đến của mỗi tần số, và so sánh vận tốc nhóm với mô hình $u_{tt} + a^2 u_{xxxx} = 0$.
+- Dự án: hãy ghi âm mười giây của một lò xo hoặc một sợi dây kim loại dài được gõ một lần. Vẽ một hình biểu diễn thời gian theo tần số bằng các biến đổi Fourier thời gian ngắn. Tìm thời điểm đến của mỗi tần số, và so sánh vận tốc nhóm với mô hình $u_{tt} + a^2 u_{xxxx} = 0$.

@@ -42,7 +42,7 @@ func KleinGordon(mu float64) Factors {
 
 Chương trình lấy biến đổi nhanh từ gói của N8 (@alg:fpde-heat).
 
-*Chính xác theo thời gian.* Cho $g$ và $h$ là các đa thức lượng giác với $|j| < \frac N2$. Biến đổi rời rạc tìm các hệ số của chúng mà không có sai số, vì $N$ sóng này trực giao trên lưới. Vậy kết quả là nghiệm chính xác tại các điểm lưới, sai khác sai số làm tròn, với mỗi $t$. Không có bước thời gian và không có số Courant như trong @sec:pwv-leapfrog. Trong phép thử của chúng tôi với $N = 64$ và $t = 7.3$, sai số lớn nhất nhỏ hơn $10^{-12}$ cho cả ba phương trình. Trong phép thử thứ hai với $N = 256$, chúng tôi tính năng lượng của Klein-Gordon từ đầu ra, bằng một tỉ sai phân theo $t$. Nó khớp với giá trị chính xác đến $10^{-6}$.
+*Chính xác theo thời gian.* Cho $g$ và $h$ là các đa thức lượng giác với $|j| < \frac N2$. Biến đổi rời rạc tìm các hệ số của chúng mà không có sai số, vì $N$ sóng này trực giao trên lưới. Vậy kết quả là nghiệm chính xác tại các điểm lưới, sai khác sai số làm tròn, với mỗi $t$. Không có bước thời gian và không có số Courant như trong @sec:pwv-leapfrog. Trong phép thử với $N = 64$ và $t = 7.3$, sai số lớn nhất nhỏ hơn $10^{-12}$ cho cả ba phương trình. Trong phép thử thứ hai với $N = 256$, ta tính năng lượng của Klein-Gordon từ đầu ra, bằng một tỉ sai phân theo $t$. Nó khớp với giá trị chính xác đến $10^{-6}$.
 
 *Sai số do lấy mẫu.* Một hệ số với $|j| \ge \frac N2$ bị tính vào một chỉ số khác. Với dữ kiện trơn, hệ số này nhỏ hơn mọi lũy thừa của $\frac1N$, nên một $N$ vừa phải là đủ.
 

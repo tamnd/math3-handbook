@@ -50,7 +50,7 @@ $$ \frac{1}{4\pi t} \int_{|x| = t} \chi(x_1, x_2) \, dS(x) = \frac{2}{4\pi t} \i
 
 *Bước 6: phương trình.* Toán tử $\Box$ là chuyển vị của chính nó, và $\Box\varphi$ có biến đổi $\hat\varphi_{tt} + 4\pi^2|\xi|^2 \hat\varphi$. Theo Bước 5 và định lý Fubini, áp dụng được vì $|S_t| \le t$,
 $$ \langle \Box W, \varphi \rangle = \langle W, \Box\varphi \rangle = \int_{\mathbb{R}^n} \int_0^\infty S_t \, \big( \hat\varphi_{tt} + 4\pi^2|\xi|^2 \hat\varphi \big) \, dt \, d\xi . $$
-Cố định $\xi$. Ta tích phân từng phần hai lần theo $t$. Các số hạng tại $t$ lớn bằng $0$. Vì $\partial_t^2 S_t = -4\pi^2|\xi|^2 S_t$, các tích phân triệt tiêu nhau, và tích phân bên trong là $-S_0 \hat\varphi_t(\xi, 0) + (\partial_t S_t)|_{t=0} \, \hat\varphi(\xi, 0)$. Ở đây $S_0 = 0$, và $\partial_t S_t = \cos(2\pi t|\xi|)$ bằng $1$ tại $t = 0$. Vậy $\langle \Box W, \varphi \rangle = \int \hat\varphi(\xi, 0) \, d\xi = \varphi(0, 0)$.
+Cố định $\xi$. Ta lấy tích phân từng phần hai lần theo $t$. Các số hạng tại $t$ lớn bằng $0$. Vì $\partial_t^2 S_t = -4\pi^2|\xi|^2 S_t$, các tích phân triệt tiêu nhau, và tích phân bên trong là $-S_0 \hat\varphi_t(\xi, 0) + (\partial_t S_t)|_{t=0} \, \hat\varphi(\xi, 0)$. Ở đây $S_0 = 0$, và $\partial_t S_t = \cos(2\pi t|\xi|)$ bằng $1$ tại $t = 0$. Vậy $\langle \Box W, \varphi \rangle = \int \hat\varphi(\xi, 0) \, d\xi = \varphi(0, 0)$.
 
 *Bước 7: giá.* Khi $n = 1$ và $n = 2$, mật độ dương trên nón mở $|x| < t$ và bằng $0$ bên ngoài bao đóng của nón này. Khi $n = 3$, một hàm thử bằng $0$ trên mặt cho $\langle W, \varphi \rangle = 0$. Một hàm thử $\varphi \ge 0$ với $\varphi(x, t) > 0$ tại một điểm của mặt có $t > 0$ cho một giá trị dương. Giá là tập đóng, nên nó chứa gốc tọa độ.
 :::

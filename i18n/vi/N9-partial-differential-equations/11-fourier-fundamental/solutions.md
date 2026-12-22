@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:pfs-opening
-1. Ký hiệu là $4\pi^2|\xi|^2 + q$. Nó không có không điểm thực đúng khi $q > 0$. Với $q = 0$, nó triệt tiêu tại $0$, và với $q < 0$, nó triệt tiêu trên một mặt cầu.
+1. Ký hiệu là $4\pi^2|\xi|^2 + q$. Nó không có không điểm thực khi và chỉ khi $q > 0$. Với $q = 0$, nó triệt tiêu tại $0$, và với $q < 0$, nó triệt tiêu trên một mặt cầu.
 2. Ta có $u(x) = \int_0^\pi \sin(x - y) \, dy = \cos(x - \pi) - \cos x = -2\cos x$.
 3. Đó là $\frac13 E$, và phân bố phản xạ $E(-x)$.
 :::
@@ -63,7 +63,7 @@ Toán tử $\frac{d}{dx} + 2$ có ký hiệu $2\pi i\xi + 2$ không có không �
 :::
 
 ::: solution exr:pfs-first-order
-Cho $E = H(x)e^{-ax}$. Khi đó $E' = \delta - aE$, vì $e^0 = 1$. Nghiệm kia là $E - e^{-ax} = -H(-x)e^{-ax}$. Nghiệm thứ nhất ôn hòa đúng khi $a \ge 0$ và nghiệm thứ hai ôn hòa đúng khi $a \le 0$.
+Cho $E = H(x)e^{-ax}$. Khi đó $E' = \delta - aE$, vì $e^0 = 1$. Nghiệm kia là $E - e^{-ax} = -H(-x)e^{-ax}$. Nghiệm thứ nhất ôn hòa khi và chỉ khi $a \ge 0$ và nghiệm thứ hai ôn hòa khi và chỉ khi $a \le 0$.
 :::
 
 ::: solution exr:pfs-third-order
@@ -93,7 +93,7 @@ Tích phân của $\varphi_\theta$ trên một đường tròn bằng $0$. Tích
 :::
 
 ::: solution exr:pfs-difference
-1. Ta có $P(\partial)(E_1 - E_2) = \delta - \delta = 0$, và $P(\partial)(E + u) = \delta$ nếu $P(\partial)u = 0$. Hàm $xH(x)$ là một nghiệm cơ bản của $\frac{d^2}{dx^2}$, vì đạo hàm của nó là $H$. Một phân bố với $u'' = 0$ là $a + bx$. Vậy mọi nghiệm cơ bản là $xH(x) + a + bx$, và $\frac12|x|$ là nghiệm với $a = 0$, $b = -\frac12$.
+1. Ta có $P(\partial)(E_1 - E_2) = \delta - \delta = 0$, và $P(\partial)(E + u) = \delta$ nếu $P(\partial)u = 0$. Hàm $xH(x)$ là một nghiệm cơ bản của $\frac{d^2}{dx^2}$, vì đạo hàm của nó là $H$. Một phân bố với $u'' = 0$ có dạng $a + bx$. Vậy mọi nghiệm cơ bản đều có dạng $xH(x) + a + bx$, và $\frac12|x|$ là nghiệm với $a = 0$, $b = -\frac12$.
 2. Cho $D$ là hiệu của hai nghiệm cơ bản tiến ôn hòa. Khi đó $(2\pi i\tau + 4\pi^2|\xi|^2)\hat D = 0$. Thừa số này trơn và chỉ triệt tiêu tại $(0, 0)$. Một hàm thử $\chi$ có giá tránh $(0, 0)$ bằng thừa số này nhân với một hàm thử khác, nên $\hat D(\chi) = 0$. Vậy giá của $\hat D$ là tập rỗng hoặc là gốc tọa độ. Theo @prop:lcvx-point-support, $\hat D$ là một tổng hữu hạn các đạo hàm của $\delta$, và $D$ là một đa thức. Vì $D = 0$ khi $t < 0$, nó là đa thức không.
 :::
 
@@ -141,7 +141,7 @@ Phần 1 cũng áp dụng cho toán tử nhiệt. Một nghiệm ôn hòa của 
 ::: solution exr:pfs-malgrange1956
 1. Cho $p(z) = \sum_q c_q z^q$ với $c_m = a$, và $p^*(z) = z^m \, \overline{p(1/\bar z)} = \sum_q \overline{c_q} z^{m - q}$. Đây là một đa thức với $p^*(0) = \bar a$, và $|p^*| = |p|$ khi $|z| = 1$. Theo tính chất giá trị trung bình, $\bar aF(0) = \frac{1}{2\pi} \int p^*(e^{i\theta})F(e^{i\theta}) \, d\theta$. Lấy môđun.
 2. Hệ số của $z^m$ trong $p$ là $P_m(\eta)$, và $F(0) = \hat\varphi(\xi)$. Tích $p(z)F(z)$ là biến đổi của $e^{-z\eta \cdot x} P(\partial)\varphi$ tại $\xi$, nhờ một phép tích phân từng phần. Vậy $|P_m(\eta)\hat\varphi(\xi)|$ không vượt quá trung bình theo $\theta$ của môđun các biến đổi này với $z = e^{i\theta}$. Ta lấy chuẩn trong $L^2$ theo $\xi$, dùng bất đẳng thức Minkowski cho tích phân và định lý Plancherel, và chú ý rằng $|e^{-z\eta \cdot x}| \le e^{|\eta|R}$ khi $|x| \le R$ và $|z| = 1$.
-3. Toán tử $P(-\partial)$ có phần bậc cao nhất $(-1)^m P_m$. Vậy $\lVert\varphi\rVert \le C\lVert P(-\partial)\varphi \rVert$ với mọi $\varphi \in C_c^\infty(U)$. Trên không gian con gồm mọi $P(-\partial)\varphi$ trong $L^2(U)$, ánh xạ $P(-\partial)\varphi \mapsto \int f\varphi \, dx$ được xác định đúng đắn, tuyến tính, và bị chặn bởi $C\lVert f \rVert$. Theo định lý Hahn-Banach và định lý Riesz, có một $u \in L^2(U)$ với $\int u \, P(-\partial)\varphi \, dx = \int f\varphi \, dx$ với mọi $\varphi$. Đây là $P(\partial)u = f$.
+3. Toán tử $P(-\partial)$ có phần bậc cao nhất $(-1)^m P_m$. Vậy $\lVert\varphi\rVert \le C\lVert P(-\partial)\varphi \rVert$ với mọi $\varphi \in C_c^\infty(U)$. Trên không gian con gồm mọi $P(-\partial)\varphi$ trong $L^2(U)$, ánh xạ $P(-\partial)\varphi \mapsto \int f\varphi \, dx$ xác định tốt, tuyến tính, và bị chặn bởi $C\lVert f \rVert$. Theo định lý Hahn-Banach và định lý Riesz, có một $u \in L^2(U)$ sao cho $\int u \, P(-\partial)\varphi \, dx = \int f\varphi \, dx$ với mọi $\varphi$. Đây là $P(\partial)u = f$.
 :::
 
 ::: solution exr:pfs-lewy1957
@@ -157,7 +157,7 @@ Phần 1 cũng áp dụng cho toán tử nhiệt. Một nghiệm ôn hòa của 
    | --- | --- | --- | --- | --- |
    | sai số | $1.8 \cdot 10^{-2}$ | $3.3 \cdot 10^{-4}$ | $1.2 \cdot 10^{-6}$ | $9.2 \cdot 10^{-10}$ |
 
-   Công thức @eq:pfs-period-error cho cùng các chữ số.
+   Công thức @eq:pfs-period-error cho đúng các chữ số này.
 2. Sai số là $2.5 \cdot 10^{-6}$. Nó đến từ hai bản tịnh tiến gần nhất, có tâm $\pm 8$, và $\frac{2}{\sqrt5} e^{-64/5}$ là số này.
 3. Ta cần $\frac{1}{\sqrt{17}} e^{-\ell^2/68} < 10^{-6}$, tức là $\ell > 29.04$. Với $\ell = 30$, chương trình cho $4.3 \cdot 10^{-7}$.
 :::

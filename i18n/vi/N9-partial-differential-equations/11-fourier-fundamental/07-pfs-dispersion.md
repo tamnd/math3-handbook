@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Sóng phẳng
 
-Đặt $u(x, t) = e^{i(k \cdot x - \omega t)}$ vào một phương trình với hệ số hằng, với $k \in \mathbb{R}^n$ và $\omega \in \mathbb{C}$. Mỗi $\partial_{x_l}$ cho thừa số $ik_l$ và mỗi $\partial_t$ cho thừa số $-i\omega$.
+Thay $u(x, t) = e^{i(k \cdot x - \omega t)}$ vào một phương trình với hệ số hằng, với $k \in \mathbb{R}^n$ và $\omega \in \mathbb{C}$. Mỗi $\partial_{x_l}$ cho thừa số $ik_l$ và mỗi $\partial_t$ cho thừa số $-i\omega$.
 
 ::: definition def:pfs-dispersion (Hệ thức tán sắc)
 Cho $P(\partial_x, \partial_t)$ là một toán tử với hệ số hằng trên $\mathbb{R}^n \times \mathbb{R}$. **Hệ thức tán sắc** của nó là phương trình $P(ik, -i\omega) = 0$ giữa vectơ sóng $k \in \mathbb{R}^n$ và tần số $\omega$. Cho $\omega(k)$ là một nghiệm thực và khả vi của phương trình này. Với $k \ne 0$, *tốc độ pha* là $\frac{\omega(k)}{|k|}$, và *vận tốc nhóm* là gradient $\nabla\omega(k)$. Khi $n = 1$, vận tốc nhóm là $\omega'(k)$.
@@ -24,20 +24,20 @@ Các đỉnh sóng đi theo hướng của $k$ với tốc độ pha. Ở đây 
 | Schrödinger, $iu_t + u_{xx} = 0$ | $\omega = k^2$ | $k$ | $2k$ |
 | Korteweg-de Vries tuyến tính, $u_t + u_x + u_{xxx} = 0$ | $\omega = k - k^3$ | $1 - k^2$ | $1 - 3k^2$ |
 
-Các tốc độ pha trong bảng là $\frac{\omega}{k}$ với dấu của hướng. Trong hai hàng đầu, chúng không phụ thuộc vào $k$. Trong các hàng khác, các sóng có $k$ khác nhau tách ra, và điều này được gọi là *sự tán sắc*. Với phương trình truyền nhiệt, $\omega = -ik^2$ không thực. Sóng nhỏ dần, và không có gì lan truyền.
+Các tốc độ pha trong bảng là $\frac{\omega}{k}$, trong đó dấu cho biết hướng. Trong hai hàng đầu, chúng không phụ thuộc vào $k$. Trong các hàng khác, các sóng có $k$ khác nhau tách ra, và điều này được gọi là *sự tán sắc*. Với phương trình truyền nhiệt, $\omega = -ik^2$ không thực. Sóng nhỏ dần, và không có gì lan truyền.
 
 ::: figure fig:pfs-dispersion {fig=n9-pfs-dispersion width=0.75}
 Nhánh $\omega \ge 0$ hoặc nhánh duy nhất của năm hệ thức: vận chuyển với $c = \frac12$, sóng, Klein-Gordon với $\mu = 1$, Schrödinger, và Korteweg-de Vries tuyến tính. Độ dốc của một đường cong là vận tốc nhóm, và độ dốc của đường thẳng từ gốc tọa độ đến điểm là tốc độ pha. Đường cong cuối có độ dốc $0$ tại $k = \frac{1}{\sqrt3} = 0.577$.
 :::
 
-## Vì sao bó sóng đi với đạo hàm
+## Vì sao bó sóng đi với vận tốc bằng đạo hàm
 
 Xét một tổng các sóng có $k$ gần một $k_0$ cố định trên đường thẳng, $u(x, t) = \int_{\mathbb{R}} a(k) \, e^{i(kx - \omega(k)t)} \, dk$, trong đó $a$ và $k^2 a$ khả tích. Đặt $\omega_0 = \omega(k_0)$, $\omega_0' = \omega'(k_0)$ và $A(y) = \int a(k_0 + q) e^{iqy} \, dq$. Nếu thay $\omega(k_0 + q)$ bằng $\omega_0 + \omega_0' q$, ta được
 $$ u(x, t) \approx e^{i(k_0 x - \omega_0 t)} \, A(x - \omega_0' t) . $$ {#eq:pfs-packet}
 Các đỉnh sóng trong thừa số thứ nhất đi với tốc độ pha $\frac{\omega_0}{k_0}$. Đường bao $|A|$ đi với vận tốc nhóm $\omega_0'$ (@fig:pfs-packet). Đây là một phép xấp xỉ, và ta có thể chặn sai số của nó. Nếu $|\omega''| \le M$ thì công thức Taylor và $|e^{i\alpha} - 1| \le |\alpha|$ cho thấy hai vế khác nhau không quá $\frac{M|t|}{2} \int |a(k_0 + q)| \, q^2 \, dq$. Vậy công thức tốt trong một thời gian dài nếu $a$ tập trung gần $k_0$. Sau đó đường bao trải rộng ra (@ex:fpde-packet).
 
 ::: figure fig:pfs-packet {fig=n9-pfs-packet width=0.95}
-Một bó sóng của phương trình Klein-Gordon với $\mu = 4$, $k_0 = 3$, $\omega_0 = 5$ và đường bao $e^{-x^2/8}$ tại $t = 0$, tức là $a(k) = \sqrt{2/\pi} \, e^{-2(k-3)^2}$. Các đường cong là $\operatorname{Re} u$ tại các thời điểm $0$, $4$ và $8$, được tính từ tích phân. Đường bao nét đứt là $|A(x - 0.6t)|$ của phép xấp xỉ @eq:pfs-packet. Dấu chấm đánh dấu một đỉnh sóng, đi với tốc độ xấp xỉ tốc độ pha $\frac53$ và chạy xuyên qua bó sóng. Tại $t = 8$, giá trị $|u|$ chính xác có giá trị lớn nhất $0.984$ thay cho $1$.
+Một bó sóng của phương trình Klein-Gordon với $\mu = 4$, $k_0 = 3$, $\omega_0 = 5$ và đường bao $e^{-x^2/8}$ tại $t = 0$, tức là $a(k) = \sqrt{2/\pi} \, e^{-2(k-3)^2}$. Các đường cong là $\operatorname{Re} u$ tại các thời điểm $0$, $4$ và $8$, được tính từ tích phân. Đường bao nét đứt là $|A(x - 0.6t)|$ của phép xấp xỉ @eq:pfs-packet. Dấu chấm đánh dấu một đỉnh sóng, đi với tốc độ xấp xỉ tốc độ pha $\frac53$ và chạy xuyên qua bó sóng. Tại $t = 8$, hàm $|u|$ chính xác có giá trị lớn nhất $0.984$ thay vì $1$.
 :::
 
 ## Phương trình Klein-Gordon

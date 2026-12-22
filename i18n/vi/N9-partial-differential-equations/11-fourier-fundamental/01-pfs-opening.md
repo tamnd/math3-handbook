@@ -22,9 +22,9 @@ Với nhiệt và sóng, ta chỉ biến đổi theo $x$ và giải một phươ
 
 Một [[pde-fundamental-solution|nghiệm cơ bản]] của $P(\partial)$ là một $E \in \mathcal{D}'(\mathbb{R}^n)$ với $P(\partial)E = \delta$ (@def:lcvx-fundamental). Với $f \in C_c^\infty(\mathbb{R}^n)$, hàm $E * f$ trơn và là nghiệm của $P(\partial)(E * f) = f$ (@prop:lcvx-solve). Nếu $E$ ôn hòa thì $P(2\pi i \xi) \hat E = 1$.
 
-Dấu phụ thuộc vào toán tử, và các tập khác nhau ở toán tử Laplace:
+Dấu phụ thuộc vào toán tử, và các cuốn sách dùng dấu khác nhau cho toán tử Laplace:
 
-| Tập | Toán tử | Nghiệm cơ bản trong $\mathbb{R}^3$ | Trong $\mathbb{R}^2$ |
+| Cuốn | Toán tử | Nghiệm cơ bản trong $\mathbb{R}^3$ | Trong $\mathbb{R}^2$ |
 | --- | --- | --- | --- |
 | N7 | $\Delta$ | $-\frac{1}{4\pi\lvert x\rvert}$ | $\frac{1}{2\pi} \log\lvert x\rvert$ |
 | N8 và N9 | $-\Delta$ | $\Phi(x) = \frac{1}{4\pi\lvert x\rvert}$ | $\Phi(x) = -\frac{1}{2\pi} \log\lvert x\rvert$ |
@@ -32,7 +32,7 @@ Dấu phụ thuộc vào toán tử, và các tập khác nhau ở toán tử La
 Trong chương này, $\Phi$ luôn ứng với $-\Delta$, nên $-\Delta\Phi = \delta$. Với các phương trình tiến hóa, ta lấy các toán tử $\partial_t - \Delta$ và $\partial_t^2 - \Delta$, vì khi đó các nghiệm là dương.
 
 ::: example ex:pfs-oscillator (Toán tử có hai không điểm)
-Cho $P(\partial) = \frac{d^2}{dx^2} + 1$ trên đường thẳng. Ký hiệu $1 - 4\pi^2\xi^2$ triệt tiêu tại $\xi = \pm\frac{1}{2\pi}$. Một phương trình vi phân thường giúp ta. Cho $H$ là hàm chỉ thị của $(0, \infty)$ và $E = H(x) \sin x$. Khi đó $E' = H(x) \cos x$ vì $\sin 0 = 0$, và $E'' = \delta - H(x) \sin x$ vì $\cos 0 = 1$. Vậy $E'' + E = \delta$.
+Cho $P(\partial) = \frac{d^2}{dx^2} + 1$ trên đường thẳng. Ký hiệu $1 - 4\pi^2\xi^2$ triệt tiêu tại $\xi = \pm\frac{1}{2\pi}$. Ở đây ta dùng một phương trình vi phân thường. Cho $H$ là hàm chỉ thị của $(0, \infty)$ và $E = H(x) \sin x$. Khi đó $E' = H(x) \cos x$ vì $\sin 0 = 0$, và $E'' = \delta - H(x) \sin x$ vì $\cos 0 = 1$. Vậy $E'' + E = \delta$.
 
 Hàm $E$ là chuyển động của một vật dao động đứng yên cho đến khi nhận một cú đẩy đơn vị tại thời điểm $0$. Đây không phải là nghiệm cơ bản duy nhất. Ta có thể cộng thêm $a \cos x + b \sin x$, và hàm $\frac12 \sin|x| = E - \frac12 \sin x$ là hàm chẵn.
 :::
