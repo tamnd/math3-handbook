@@ -1,0 +1,12 @@
+key: forney1966gmd
+type: article
+authors: [G. David Forney Jr.]
+title: Generalized minimum distance decoding
+journal: IEEE Transactions on Information Theory
+volume: 12
+number: 2
+year: 1966
+pages: 125-131
+doi: 10.1109/tit.1966.1053873
+open: false
+note: "Uses the reliability of each received letter to erase the least reliable letters before an algebraic decoder with errors and erasures."

@@ -17,7 +17,7 @@ Neither family is asymptotically good, and no subfamily is.
 There are $q^r - 1$ nonzero vectors, and each line has $q - 1$ of them, so $n = (q^r - 1)/(q - 1)$. The columns contain a multiple of each unit vector, so $H_r$ has rank $r$.
 
 1. Two columns lie on different lines, so they are independent. For two columns $u$ and $v$, a multiple of $u + v$ is a third column, and the three are dependent. By @thm:lcod-columns, $d = 3$. So $\delta = 3/n \to 0$, and $R = 1 - r/n \to 1$ since $n \ge q^{r-1}$.
-2. Let $m \in \mathbb{F}_q^r$ be nonzero. The position of the column $h$ in the codeword $m H_r$ is $m \cdot h$. The vectors $x$ with $m \cdot x = 0$ form a subspace with $q^{r-1}$ elements. So $q^r - q^{r-1}$ vectors have $m \cdot x \ne 0$, and they fill $(q^r - q^{r-1})/(q - 1) = q^{r-1}$ lines without 0. So every nonzero codeword has weight $q^{r-1}$. Then $\delta = q^{r-1}(q - 1)/(q^r - 1) > (q - 1)/q = \theta$, and $R = r/n \to 0$.
+2. Let $m \in \mathbb{F}_q^r$ be nonzero. The codeword $m H_r$ has the letter $m \cdot h$ in the position of the column $h$ of $H_r$. The vectors $x$ with $m \cdot x = 0$ form a subspace with $q^{r-1}$ elements. So $q^r - q^{r-1}$ vectors have $m \cdot x \ne 0$, and they fill $(q^r - q^{r-1})/(q - 1) = q^{r-1}$ lines without 0. So every nonzero codeword has weight $q^{r-1}$. Then $\delta = q^{r-1}(q - 1)/(q^r - 1) > (q - 1)/q = \theta$, and $R = r/n \to 0$.
 
 In a subfamily whose lengths tend to infinity the same limits hold, so no $\delta_0 > 0$ works for the first family and no $R_0 > 0$ for the second.
 :::
@@ -42,7 +42,7 @@ The table of $A_2(n, d)$ has better upper bounds than ours. The best ones for sm
 
 ## Codes by deletion {#sec:cbd-link-d4 link=D4}
 
-D4 proves a bound of the same kind for binary codes by the method of alterations (@thm:altr-codes). It takes random words, and deletes one word from each pair that is too close. The result is $2^{n-1}/V_2(n, d - 1)$, half of the greedy bound. For linear codes one cannot delete single words. There @prop:cbd-random-linear counts the short words that a random code contains, and a code without any of them needs no repair.
+D4 proves a bound of the same kind for binary codes by the method of alterations (@thm:altr-codes). It takes random words, and deletes one word from each pair that is too close. The result is $2^{n-1}/V_2(n, d - 1)$, half of the greedy bound. For linear codes one cannot delete single words. There @prop:cbd-random-linear counts the nonzero words of low weight that a random code contains, and a code without any of them needs no repair.
 
 ::: check chk:cbd-explicit
 1. A family of binary codes has $d = 101$ for every length. Can it be asymptotically good?

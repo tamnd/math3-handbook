@@ -45,7 +45,7 @@ Các thớ của $\operatorname{Spec}\mathbb{Z}[i] \to \operatorname{Spec}\mathb
 Phép thử này cũng dùng được cho $\mathbb{Z}[\sqrt{d}] = \mathbb{Z}[x]/(x^2 - d)$ với $d$ không chính phương. Chương trình dưới đây phân tích $x^2 - d$ theo môđun $p$ bằng `rings.Fibre`, hàm tìm nghiệm của gói `rings` của A7, và gọi tên trường hợp. Các phép kiểm thử chạy nó cho $\mathbb{Z}[i]$ trên $2, 3, 5, 7, 13$ và cho $\mathbb{Z}[\sqrt{-5}]$ trên $2, 3, 5, 7$.
 
 ::: algorithm alg:lclz-fibre-quadratic (Thớ của $\mathbb{Z} \to \mathbb{Z}[\sqrt{d}]$ trên $p$)
-Đầu vào: một số nguyên $d$ không chính phương, và một số nguyên tố $p$. Đầu ra: phân rã, trơ hoặc rẽ nhánh, cùng các nghiệm của $x^2 - d$ theo môđun $p$.
+Đầu vào: một số nguyên $d$ không chính phương, và một số nguyên tố $p$. Đầu ra: phân rã, trơ hoặc phân nhánh, cùng các nghiệm của $x^2 - d$ theo môđun $p$.
 
 ```go file=examples/A7/localize/localize.go region=fibre-quadratic
 pts := rings.Fibre(0, -d, p) // the roots of x^2 - d in F_p, or one point -1 when there is none

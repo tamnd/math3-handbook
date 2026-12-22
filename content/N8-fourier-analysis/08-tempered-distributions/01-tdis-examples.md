@@ -34,7 +34,7 @@ The examples suggest three steps.
 2. Define the transform of a functional $T$ by $\hat T(\varphi) = T(\hat \varphi)$. This makes sense since $\hat \varphi$ is again in $\mathcal{S}(\mathbb{R}^n)$.
 3. Transfer the theorems of Chapters 5 and 6 from the test functions to the functionals.
 
-Step 2 is the reason for the Schwartz space. The transform of a test function with compact support never has compact support, unless the function is $0$. So the functionals on $C_c^\infty(\mathbb{R}^n)$, the distributions of N7, are too many for step 2. We must take those that extend to $\mathcal{S}(\mathbb{R}^n)$.
+Step 2 is the reason for the Schwartz space. The transform of a test function with compact support never has compact support, unless the function is $0$. So the functionals on $C_c^\infty(\mathbb{R}^n)$, the distributions of N7 (@def:lcvx-distribution), are too many for step 2. We must take those that extend to $\mathcal{S}(\mathbb{R}^n)$.
 
 ::: check chk:tdis-examples
 1. What number does the formula $\int \hat f \, \varphi = \int f \, \hat \varphi$ assign to $f = 1$ and $\varphi(x) = e^{-\pi (x - 1)^2}$?

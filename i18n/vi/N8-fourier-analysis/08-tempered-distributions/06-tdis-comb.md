@@ -1,7 +1,7 @@
 ---
 title: "Phân bố tuần hoàn và lược Dirac"
 source: content/N8-fourier-analysis/08-tempered-distributions/06-tdis-comb.md
-source_hash: "4e7094e6"
+source_hash: "6c5ad545"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Trái: lược của dàn $2\mathbb{Z}$, với một khối lượng đơn vị 
 
 N7 phát biểu chuỗi @eq:tdis-comb-series mà không chứng minh, cho chu kỳ $2\pi$. Phép đổi biến $x \mapsto \frac{x}{2\pi}$, phần 4 của @prop:tdis-operations, biến $\delta_k$ thành $2\pi \delta_{2\pi k}$. Vậy @eq:tdis-comb-series trở thành
 $$ \frac{1}{2\pi} \sum_{k \in \mathbb{Z}} e^{ikx} = \sum_{k \in \mathbb{Z}} \delta_{2\pi k} , $$ {#eq:tdis-comb-angle}
-và đây là phát biểu đó, với sự hội tụ ngay cả trong $\mathcal{S}'(\mathbb{R})$. Chuỗi không hội tụ tại điểm $x$ nào, vì các số hạng của nó có giá trị tuyệt đối $1$. @fig:tdis-delta vẽ hai tổng riêng.
+và đây là phát biểu đó (@eq:lcvx-comb), với sự hội tụ ngay cả trong $\mathcal{S}'(\mathbb{R})$. Chuỗi không hội tụ tại điểm $x$ nào, vì các số hạng của nó có giá trị tuyệt đối $1$. @fig:tdis-delta vẽ hai tổng riêng.
 
 ::: figure fig:tdis-delta {fig=n8-tdis-delta width=0.95}
 Các tổng riêng $\sum_{|k| \le N} e^{2\pi i k x}$ của lược với $N = 2$ (nét đứt) và $N = 8$ (nét liền) trên $[-1.5, 1.5]$. Các đỉnh tại các số nguyên có độ cao $2N + 1 = 5$ và $17$. Giữa các đỉnh, các tổng dao động và không dần tới $0$, nhưng tích phân của chúng với một hàm thử thì có.

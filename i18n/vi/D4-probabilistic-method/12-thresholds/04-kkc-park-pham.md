@@ -1,7 +1,7 @@
 ---
 title: "Định lý Park-Pham"
 source: content/D4-probabilistic-method/12-thresholds/04-kkc-park-pham.md
-source_hash: "a6cd3049"
+source_hash: "832ffb6f"
 translator: agent
 reviewed_by: ""
 ---
