@@ -10,8 +10,14 @@ A tree is a graph that holds together and has nothing more than it needs to hold
 A **tree** is a connected graph with no cycle.
 :::
 
+::: lean def:tree
+:::
+
 ::: definition def:forest (Forest)
 A **forest** is a graph with no cycle. A graph with no cycle is also called [acyclic]{.idx}.
+:::
+
+::: lean def:forest
 :::
 
 Each component of a forest is a connected graph with no cycle, so it is a tree, and a forest is a union of trees with no common vertices. The path $P_n$ and the star $K_{1,n-1}$ are trees. The cycle $C_n$ is not, and neither is $K_n$ for $n \ge 3$. The graph with one vertex is a tree, and the graph with no vertex is not, since it has no component and we do not call it connected.
@@ -30,6 +36,9 @@ We use two facts from Chapter 10. An edge lies on no cycle exactly when it is a 
 Let $G$ be a forest. We use induction on $m$. For $m = 0$ each vertex is a component, and $c = n$. For $m \ge 1$ take an edge $e$. It lies on no cycle, so it is a bridge, and $G - e$ is a forest with $m - 1$ edges and $c + 1$ components. By induction $m - 1 = n - (c + 1)$, so $m = n - c$.
 
 Let $G$ have a cycle, and let $e$ be an edge of the cycle. Then $e$ is not a bridge, so $G - e$ has $n$ vertices, $m - 1$ edges and $c$ components. By @prop:conn-edges-components, $c \ge n - (m - 1)$, so $m \ge n - c + 1$.
+:::
+
+::: lean prop:tree-forest-edges
 :::
 
 A tree is a connected forest, so a tree with $n$ vertices has exactly $n - 1$ edges. A forest of 3 trees on 20 vertices has 17 edges, whatever the shape of the trees.

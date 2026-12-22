@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ và cây đệ quy của nó"
 source: content/D12-algorithms/03-divide-conquer/01-dac-pattern.md
-source_hash: "29db0078"
+source_hash: "a4b1a918"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ với $T(n) = \Theta(1)$ cho các kích thước nhỏ. Một cây cho thấy ch
 
 ::: definition def:dac-recursion-tree (Cây đệ quy)
 **Cây đệ quy** của hệ thức truy hồi ở trên, với kích thước $n$, là một cây có gốc mà các nút được gán nhãn bằng các kích thước. Gốc có kích thước $n$. Một nút có kích thước $m$ không nhỏ có một con với mỗi kích thước $m_1, \dots, m_a$ của các lời gọi trên $m$, và một nút có kích thước nhỏ là một lá. Chi phí của một nút có kích thước $m$ là $f(m)$, và chi phí của một lá là $T(m)$.
+:::
+
+::: lean def:dac-recursion-tree
 :::
 
 Bằng [[strong-induction|quy nạp mạnh]] theo $n$, $T(n)$ là tổng chi phí của mọi nút của cây. Cây của gốc là gốc cùng với các cây của các con của nó ở bên dưới, và các chi phí cộng lại đúng như hệ thức truy hồi. Tổng này được tính tốt nhất theo từng mức. Mức $j$ chứa các nút ở độ sâu $j$, và tổng của mức là tổng chi phí của các nút này.

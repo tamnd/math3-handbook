@@ -60,6 +60,9 @@ $$ \operatorname{inv}(u) = \operatorname{inv}(u') + \operatorname{inv}(u'') + j 
 Sum $q^{\operatorname{inv}(u)}$ over the words with a given $j$. By @thm:qan-inversions-of-words this gives the term $j$ of the right side of @eq:qan-q-vandermonde. Add the terms over $j$.
 :::
 
+::: lean thm:qan-q-vandermonde
+:::
+
 In the box, the cut is a diagonal line. The path of $u$ crosses the line $x + y = m$ at the point $(j, m - j)$ after $m$ steps. @fig:qan-q-vandermonde shows the three parts of the cells above the path. The cells above the first part of the path form a partition in a box $(m - j) \times j$, and those above the second part form a partition in a box $(n - k + j) \times (k - j)$. Between them lies a rectangle of $j$ columns and $n - k + j$ rows, all above the path. Its $j (n - k + j)$ cells give the power of $q$.
 
 ::: figure fig:qan-q-vandermonde {fig=d2-qan-q-vandermonde width=0.6}

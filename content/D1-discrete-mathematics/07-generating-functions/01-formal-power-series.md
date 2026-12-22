@@ -12,10 +12,16 @@ $$ A(x) = \sum_{n \ge 0} a_n x^n = a_0 + a_1 x + a_2 x^2 + \dots . $$
 The number $a_n$ is the coefficient of $x^n$ in $A(x)$, and we write it $[x^n] A(x)$. Two formal power series are equal when they have the same coefficient of $x^n$ for each $n \ge 0$.
 :::
 
+::: lean def:formal-power-series
+:::
+
 The letter $x$ is a symbol that marks the places of the coefficients. It is not a number, and we never put a number in for it in this chapter, except in the Link of Section 7. So the question of convergence does not come up: $\sum_{n \ge 0} n! \, x^n$ is a formal power series as good as any other, although it converges for no $x \ne 0$. A polynomial is a formal power series with finitely many nonzero coefficients. The coefficients may also be complex numbers; all the rules below stay the same. We say "series" for "formal power series" when no confusion is possible.
 
 ::: definition def:ordinary-generating-function (Ordinary generating function)
 The **ordinary generating function** of a sequence $(a_n)_{n \ge 0}$ is the formal power series $\sum_{n \ge 0} a_n x^n$.
+:::
+
+::: lean def:ordinary-generating-function
 :::
 
 So a sequence and its generating function are the same object written in two ways. The word "ordinary" separates it from the exponential generating functions of Section 6, and we leave it out when no confusion is possible. Some first examples:
@@ -83,6 +89,9 @@ A series has the derivative 0 exactly when it is a constant $a_0$.
 The first two rules hold coefficient by coefficient. For the product, the coefficient of $x^n$ in $(AB)'$ is $(n + 1)$ times the coefficient of $x^{n+1}$ in $AB$, that is
 $$ (n + 1) \sum_{k=0}^{n+1} a_k b_{n+1-k} = \sum_{k=0}^{n+1} k \, a_k b_{n+1-k} + \sum_{k=0}^{n+1} (n + 1 - k) \, a_k b_{n+1-k} . $$
 In the first sum the term $k = 0$ is zero, and the term for $k \ge 1$ is $(k a_k) b_{n-(k-1)}$; so the first sum is the coefficient of $x^n$ in $A' B$. In the same way the second sum is the coefficient of $x^n$ in $A B'$. Last, $A' = 0$ means $(n + 1) a_{n+1} = 0$ for each $n \ge 0$, that is, $a_m = 0$ for each $m \ge 1$.
+:::
+
+::: lean prop:gf-derivative
 :::
 
 By induction the product rule gives $(A^k)' = k A^{k-1} A'$ for each $k \ge 1$. The derivative lets us move between sequences such as $a_n$ and $n a_n$, and Section 4 uses it to find the Catalan numbers.

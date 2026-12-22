@@ -38,6 +38,9 @@ $$
 **Universal hashing** draws the hash function at random from a universal family.
 :::
 
+::: lean def:dst-universal-family
+:::
+
 If $h(x)$ is uniform on the slots and independent for different keys, the collision probability is exactly $1/m$. This assumption is called [simple uniform hashing]{.idx}. It is a model of hash functions and not a method: a table of independent random values for all of $U$ would be too large. A universal family gives the same bound on collisions with a small description of $h$.
 
 ::: theorem thm:dst-chaining (Expected cost with chaining)
@@ -46,6 +49,9 @@ Let a table with chaining hold $n$ keys in $m$ slots, with $\alpha = n/m$, and l
 
 ::: proof
 Let $k_1, \dots, k_n$ be the keys in the table, and let $I_j$ be the [[indicator-variable|indicator]] of the event $h(k_j) = h(k)$. If $k$ is not in the table, then $k_j \ne k$ for each $j$, so $\mathbb{E}[I_j] \le 1/m$. The length of the chain is $\sum_j I_j$, and by the linearity of expectation its mean is at most $n/m = \alpha$. If $k = k_i$, then $I_i = 1$, and the other $n - 1$ terms have means of at most $1/m$, so the mean is at most $1 + (n - 1)/m < 1 + \alpha$. Each operation computes $h(k)$ and scans one chain.
+:::
+
+::: lean thm:dst-chaining
 :::
 
 The expectation is over the choice of $h$, and the keys are fixed before $h$ is drawn. No input is bad, but each table can be unlucky. Under simple uniform hashing the bounds of @thm:dst-chaining hold with the same proof. Carter and Wegman [@carter1979] gave the following family.
