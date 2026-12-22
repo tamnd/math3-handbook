@@ -2905,6 +2905,17 @@ D5 Chapter 7 (Reed-Solomon and BCH codes) chose these words. The registry gives 
 | telemetry; compact disc; frame; delay | dữ liệu đo xa; đĩa compact; khung; độ trễ |
 | geometric sum; transform | tổng cấp số nhân; phép biến đổi |
 
+D5 Chapter 9 (Reed-Muller codes) chose these words. The registry gives mã Reed-Muller, phép dựng (u | u + v), giải mã theo đa số and mã Hadamard. The order of an RM code is bậc, and the order of a Hadamard matrix is cấp. Polar codes are mã cực.
+
+| English | Vietnamese |
+|---|---|
+| reduced polynomial; total degree; subcube | đa thức rút gọn; bậc toàn phần; khối lập phương con |
+| generalized Reed-Muller code; chain (of codes) | mã Reed-Muller tổng quát; dãy lồng nhau |
+| vote; tie; pass (of an algorithm); layer | phiếu bầu; hòa phiếu; lượt duyệt; tầng |
+| Sylvester's construction; complement (of a word) | phép dựng Sylvester; từ bù |
+| fast transform; local decoding; polar codes | phép biến đổi nhanh; giải mã cục bộ; mã cực |
+| ground station; spacecraft; transmitter | trạm mặt đất; tàu vũ trụ; máy phát |
+
 ### 5.17 Partial differential equations (N9)
 
 The N9 front matter chose these words. The registry has no N9 concepts yet; it gives phương trình truyền nhiệt, toán tử Laplace, hàm Green, tính chất giá trị trung bình, phân bố ôn hòa, hàm làm trơn and định lý divergence, and the front matter follows it. When the N9 chapters make some of the words below registry concepts, the registry term rules.
