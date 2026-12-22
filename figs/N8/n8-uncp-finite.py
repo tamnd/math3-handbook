@@ -38,6 +38,6 @@ def finite(*cs):
                 c.point((j, y), color="accent" if j in sup else "ink", hollow=j not in sup, r=2.0)
         for j in (0, 3, 6, 9):
             c.label((j, 0), str(j), pos="below", size="scriptsize", gap=4)
+        c.label((0, 2.6), "f", pos="left", size="scriptsize", gap=5)
+        c.label((0, 0), r"\hat f", pos="left", size="scriptsize", gap=5)
         c.caption = rf"${len(s)} \cdot {len(t)} = {len(s) * len(t)}$"
-    cs[0].label((0, 2.6), "f", pos="left", size="scriptsize", gap=5)
-    cs[0].label((0, 0), r"\hat f", pos="left", size="scriptsize", gap=5)

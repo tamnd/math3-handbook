@@ -57,14 +57,13 @@ def band(h, x0, x1, y0, y1):
 
 @figure("n8-uncp-spectrogram", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def spectrogram(left, right):
-    left.axes(-2, 2, -1.1, 1.1, xlabel="t", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-1, 1], over=0.15, origin=(-2, 0),
-              zero="", bare=("x-2", "x-1", "x1", "x2"))
+    left.axes(-2.1, 2, -1.25, 1.1, xlabel="t", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=[-1, 0, 1], over=0.15,
+              origin=(-2.1, -1.25))
+    left.segment((-2.1, 0), (2, 0), color="muted", width=0.4)
     left.function(lambda t: math.cos(PI * C * t * t), -2, 2, n=900, color="accent", width=0.8)
-    for t in (-1, 0, 1, 2):
-        left.label((t, -1.1), str(t), pos="below", size="footnotesize", gap=2)
-    for q, k in zip(reversed(LEVELS), (0.12, 0.26, 0.42, 0.6)):
+    for q, k in zip(reversed(LEVELS), (0.86, 0.7, 0.54, 0.38)):
         right.region(band(HALF[q], -2, 2, -4, 4), color="accent", k=k)
-    right.axes(-2, 2, -4, 4, xlabel="x", ylabel=r"\xi", xticks=[-2, -1, 0, 1, 2], yticks=[-4, -2, 0, 2, 4], over=0.2,
-               origin=(-2, -4))
+    right.axes(-2.2, 2, -4.5, 4, xlabel="x", ylabel=r"\xi", xticks=[-2, -1, 0, 1, 2], yticks=[-4, -2, 0, 2, 4], over=0.6,
+               origin=(-2.2, -4.5))
     right.segment((-2, -4), (2, 4), color="ink", width=0.8)
     right.label((-0.6, 2.4), r"\xi = 2x", pos="center", size="scriptsize")

@@ -50,8 +50,11 @@ def box(c, s, dash, fill):
 @figure("n8-uncp-heisenberg", size=(FULL * 0.9, 1.9), panels=2, share=True, alt=ALT)
 def heisenberg(left, right):
     for c in (left, right):
-        c.axes(-0.85, 0.85, -0.42, 0.42, xlabel="x", ylabel=r"\xi", xticks=[-0.5, 0.5], yticks=[],
-               xticklabels=[r"-\frac12", r"\frac12"], over=0.08, zero="")
+        c.axes(-0.85, 0.85, -0.4, 0.4, xlabel="x", ylabel=r"\xi", xticks=[-0.5, 0, 0.5], yticks=[-0.25, 0, 0.25],
+               xticklabels=[r"-\tfrac12", "0", r"\tfrac12"], yticklabels=[r"-\tfrac14", "0", r"\tfrac14"], over=0.08,
+               origin=(-0.85, -0.4))
+        c.segment((-0.85, 0), (0.85, 0), color="muted", width=0.4)
+        c.segment((0, -0.4), (0, 0.4), color="muted", width=0.4)
     box(left, G1, "solid", True)
     box(left, G4, "dashed", False)
     box(right, E, "solid", True)

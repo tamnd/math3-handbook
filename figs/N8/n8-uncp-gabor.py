@@ -39,8 +39,9 @@ ALT = ("Two panels. Left: the real part of g_{0,0}, a Gaussian with its centre a
 
 @figure("n8-uncp-gabor", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(1.35, 1), alt=ALT)
 def gabor(left, right):
-    left.axes(-1.4, 3.4, -1.3, 1.35, xlabel="t", ylabel="", xticks=[-1, 0, 1, 2, 3], yticks=[-1, 1], over=0.2,
-              origin=(-1.4, 0), zero="", bare=("x2",))
+    left.axes(-1.4, 3.4, -1.35, 1.35, xlabel="t", ylabel="", xticks=[-1, 0, 1, 2, 3], yticks=[-1, 0, 1], over=0.2,
+              origin=(-1.4, -1.35))
+    left.segment((-1.4, 0), (3.4, 0), color="muted", width=0.4)
     left.function(g, -1.4, 1.4, n=200, color="accent", width=1.0)
     left.function(lambda t: g(t - 2) * math.cos(2 * PI * 3 * t), 0.6, 3.4, n=600, color="accent", width=1.0)
     left.label((0.25, g(0.25)), "g_{0,0}", pos="right", size="scriptsize", gap=3)

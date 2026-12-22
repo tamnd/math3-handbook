@@ -42,8 +42,9 @@ ALT = ("Two panels. Left: sin(pi x)/(pi x), solid, with zeros at the nonzero int
 
 @figure("n8-uncp-paley-wiener", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def paley_wiener(left, right):
-    left.axes(-3.2, 3.2, -0.3, 1.1, xlabel="x", ylabel="", xticks=[-3, -2, -1, 1, 2, 3], yticks=[1], over=0.25, zero="",
-              bare=("x-1", "x1"))
+    left.axes(-3.2, 3.2, -0.35, 1.1, xlabel="x", ylabel="", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 1], over=0.25,
+              origin=(-3.2, -0.35))
+    left.segment((-3.2, 0), (3.2, 0), color="muted", width=0.4)
     right.axes(0, 2, 0, 13, xlabel="y", ylabel="", xticks=[1, 2], yticks=[PI, 2 * PI, 4 * PI],
                yticklabels=[r"\pi", r"2\pi", r"4\pi"], over=0.2)
     for m, col, dash in ((0.5, "series1", "solid"), (1, "series2", "dashed")):
@@ -51,8 +52,7 @@ def paley_wiener(left, right):
         right.function(lambda y, m=m: growth(m, y), 0, 2, n=200, color=col, width=1.0, dash=dash)
         right.segment((0, 0), (2, 4 * PI * m), color="ink", width=0.7, dash="dotted")
         right.point((2, growth(m, 2)), color=col, r=1.5)
+        right.label((2, growth(m, 2)), "M = 1" if m == 1 else r"M = \tfrac12", pos="right", size="scriptsize",
+                    color=col, gap=4)
     left.label((0.6, sinc(0.5, 0.6)), r"M = \tfrac12", pos="above right", size="scriptsize", color="series1", gap=2)
     left.label((-0.3, sinc(1, 0.3)), "M = 1", pos="left", size="scriptsize", color="series2", gap=8)
-    right.label((1.45, growth(0.5, 1.45)), r"M = \tfrac12", pos="below right", size="scriptsize",
-                color="series1", gap=2)
-    right.label((1.45, growth(1, 1.45)), "M = 1", pos="below right", size="scriptsize", color="series2", gap=2)
