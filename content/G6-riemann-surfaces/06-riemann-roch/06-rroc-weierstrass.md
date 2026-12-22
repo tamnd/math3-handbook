@@ -86,6 +86,8 @@ Let $X$ be a compact Riemann surface of genus $2$, with a basis $\omega_1, \omeg
 Let $K = \operatorname{div} \omega_2$. By @prop:rroc-canonical, $\omega_1$ and $\omega_2$ have no common zero. So $f$ is not constant, and at each zero $p$ of $\omega_2$ it has a pole of the order $\operatorname{ord}_p \omega_2$. Hence $\deg f = \deg K = 2$. The rest is the case $g = 2$ of the next proposition. The branch points are different, because a fibre of $f$ contains at most one ramification point.
 :::
 
+@fig:rroc-genus-two shows the map $f$ and the six points.
+
 ::: figure fig:rroc-genus-two {fig=g6-rroc-genus-two width=0.9}
 The map $f = \omega_1/\omega_2$ of a surface of genus $2$ to $\mathbb{P}^1$. It identifies the points that the half turn about the dashed axis exchanges. The six fixed points on the axis (above) are the ramification points of $f$, and they are the Weierstrass points. Their images (below) are the six branch points.
 :::
@@ -121,7 +123,7 @@ So no element of $G$ except the identity fixes a flex outside the coordinate poi
 :::
 
 ::: figure fig:rroc-flexes {fig=g6-rroc-flexes width=0.6}
-The real points of the Klein quartic in the plane $x + y + z = 1$, drawn so that the rotation $\beta$ is a rotation by a third of a turn. The dots are the real flexes. Three of them are the coordinate points, with the tangent lines shown. The other flexes, up to the total of $24$, are not real.
+The real points of the Klein quartic in the plane $x + y + z = 1$, drawn so that the rotation $\beta$ is a rotation by a third of a turn. The dots are the six real flexes, which a computer found from the second derivatives. Three of them are the coordinate points, with the tangent lines shown. The other $18$ flexes are not real.
 :::
 
 ## Gaps by computer
