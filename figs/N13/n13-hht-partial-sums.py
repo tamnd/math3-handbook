@@ -46,8 +46,8 @@ ALT = ("Two panels. Left: the curve |x|^(-1/2) with a pole at 0 over (-1/2, 1/2)
 @figure("n13-hht-partial-sums", size=(FULL * 0.95, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def partial_sums(left, right):
     top = 13
-    left.axes(-0.5, 0.5, 0, top, xlabel="x", ylabel="", xticks=[-0.5, 0.5], xticklabels=[r"-\frac12", r"\frac12"],
-              yticks=[5, 10], over=0.05)
+    left.axes(-0.5, 0.5, 0, 16, xlabel="x", ylabel="", xticks=[-0.5, 0, 0.5],
+              xticklabels=[r"-\frac12", "0", r"\frac12"], yticks=[5, 10, 15], origin=(-0.5, 0), zero="", over=0.05)
     xs = np.linspace(-0.5, 0.5, 801)
     for sign in (-1, 1):
         ys = np.linspace(1 / top ** 2, 0.5, 800)

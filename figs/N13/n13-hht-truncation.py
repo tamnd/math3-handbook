@@ -46,7 +46,8 @@ XS = [k / 4000 for k in range(-2000, 2001)]
 
 @figure("n13-hht-truncation", size=(4.2, 2.6), aspect="auto", alt=ALT)
 def truncation(c):
-    c.axes(-0.5, 0.5, LOW, 0.12, xlabel="x", ylabel="", xticks=[-0.4, -0.2, 0.2, 0.4], yticks=[], over=0.03, zero="")
+    c.axes(-0.5, 0.5, LOW, 0.12, xlabel="x", ylabel="", xticks=[-0.4, -0.2, 0.2, 0.4], yticks=[], over=0.03, zero="",
+           bare="x0.4")
     for sign in (-1, 1):
         c.path([(x, Hf(x)) for x in XS if x * sign > 0 and Hf(x) >= LOW], color="muted", width=0.6)
     for e, w in zip(EPS, (1.5, 1.5, 1.5)):
@@ -56,7 +57,7 @@ def truncation(c):
     c.label((-0.2, H(0.2, -0.2)), r"\varepsilon = 0.2", pos="below left", color="accent", size="scriptsize")
     c.label((-0.05, H(0.05, -0.05)), r"\varepsilon = 0.05", pos="left", color="accent", size="scriptsize", gap=5)
     c.label((-0.01, H(0.01, -0.01)), r"\varepsilon = 0.01", pos="left", color="accent", size="scriptsize", gap=5)
-    c.label((0, H(0.2, 0)), "-0.512", pos="above right", size="scriptsize")
+    c.label((0, H(0.2, 0)), "-0.512", pos="above left", size="scriptsize", gap=4)
     c.label((0.04, H(0.05, 0)), "-0.954", pos="right", size="scriptsize", gap=5)
     c.label((0.01, H(0.01, 0)), "-1.466", pos="right", size="scriptsize", gap=5)
-    c.label((0.4, Hf(0.4)), "Hf", pos="above left", color="muted", size="scriptsize")
+    c.label((0.3, Hf(0.3)), "Hf", pos="below right", color="muted", size="scriptsize")

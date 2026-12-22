@@ -48,8 +48,11 @@ XS = np.linspace(-2.5, 2.5, 401)
 @figure("n13-hht-square", size=(FULL * 0.95, 2.0), panels=2, share=True, aspect="auto", alt=ALT)
 def square(left, right):
     for c in (left, right):
-        c.axes(-2.5, 2.5, -0.6, 1, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-0.5, 0.5, 1],
-               yticklabels=[r"-\frac12", r"\frac12", "1"], over=0.15)
+        c.axes(-2.5, 2.5, -0.6, 1, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2],
+               yticks=[0.5, 1] if c is left else [-0.5, 0.5, 1],
+               yticklabels=[r"\frac12", "1"] if c is left else [r"-\frac12", r"\frac12", "1"], over=0.15)
+    left.path([(-0.05, -0.5), (0.05, -0.5)], color="ink", width=0.5)
+    left.label((0.08, -0.5), r"-\frac12", pos="right", size="scriptsize", gap=3)
     left.path([(-2.5, 0), (-1, 0), (0, 1), (1, 0), (2.5, 0)], color="ink", width=1.2)
     left.path([(x, float(Hf(x))) for x in XS], color="accent", width=1.4)
     left.label((0.4, 0.6), "f", pos="above right", size="scriptsize")

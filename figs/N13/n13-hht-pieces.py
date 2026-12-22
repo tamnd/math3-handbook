@@ -61,7 +61,7 @@ assert [V[int(a)] - g(a) for a in CUTS[:-1]] == [0, 0, -2, -1, 2, 0, 0, -2, 1, 0
 @figure("n13-hht-pieces", size=(FULL * 0.95, 1.9), panels=3, share=True, aspect="auto", alt=ALT)
 def pieces(one, two, three):
     for c, h, cap in ((one, lambda x: V[int(x)], "$f$"), (two, g, "$g$"), (three, lambda x: V[int(x)] - g(x), "$b$")):
-        c.axes(0, 8, -2 if c is three else 0, 4, xlabel="x", ylabel="", xticks=[4, 7] if c is not three else [2, 8],
+        c.axes(0, 8, -2 if c is three else 0, 4, xlabel="x", ylabel="", xticks=[4, 7],
                yticks=[2, 4] if c is not three else [-2, 2, 4], over=0.5)
         pts = steps(h)
         c.path(pts, color="ink" if c is one else "accent", width=1.2)

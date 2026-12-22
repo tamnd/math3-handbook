@@ -61,7 +61,7 @@ The first part keeps the frequencies $\pm N$ with the factor $\frac12$, and the 
 @fig:hht-partial-sums shows partial sums of a function with a singular point.
 
 ::: figure fig:hht-partial-sums {fig=n13-hht-partial-sums width=0.95}
-Left: the function $|x|^{-1/2}$ on $(-\frac12, \frac12)$, continued with period $1$, and its partial sums for $N = 4$ and $N = 16$. Right: the distance $\lVert S_N f - f \rVert_{3/2}$ for $N = 1, 2, 4, \dots, 64$. It decreases like $N^{-1/6}$. The function is in $L^p$ for $p < 2$ and not in $L^2$.
+Left: the function $|x|^{-1/2}$ on $(-\frac12, \frac12)$, continued with period $1$, and its partial sums for $N = 4$ and $N = 16$. Right: the distance $\lVert S_N f - f \rVert_{3/2}$ for $N = 1, 2, 4, \dots, 64$. The dashed curve is a multiple of $N^{-1/6}$. The function is in $L^p$ for $p < 2$ and not in $L^2$.
 :::
 
 ::: example ex:hht-cos-log (A function in $L^1$ whose conjugate series is not from $L^1$)
