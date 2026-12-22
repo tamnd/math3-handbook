@@ -51,7 +51,7 @@ Tập không điểm của $f = z(x^2 + y^2 - 1)$ trong $\mathbb{R}^3$. Nó có 
 :::
 
 ::: example ex:kpit-quadric-cone (Một nón theo bốn biến)
-Cho $A = k[x, y, z, w]/(xw - yz)$, một miền nguyên có chiều $3$ vì $xw - yz$ bất khả quy. Các iđêan nguyên tố của $A$ chứa $x$ đến từ các iđêan nguyên tố của $k[x, y, z, w]$ chứa $(x, yz)$. Vậy các iđêan nguyên tố tối tiểu của $(x)$ trong $A$ là $(x, y)$ và $(x, z)$, và cả hai có độ cao $1$ theo @prop:kpit-principal-prime. Trong $k[x, y, z, w]$ chúng có độ cao $2$. Mục @sec:kpit-consequences chứng tỏ rằng chúng không phải iđêan chính trong $A$.
+Cho $A = k[x, y, z, w]/(xw - yz)$, một miền nguyên có chiều $3$ vì $xw - yz$ bất khả quy. Các iđêan nguyên tố của $A$ chứa $x$ đến từ các iđêan nguyên tố của $k[x, y, z, w]$ chứa $(x, yz)$. Vậy các iđêan nguyên tố tối tiểu của $(x)$ trong $A$ là $(x, y)$ và $(x, z)$, và cả hai có độ cao $1$ theo @prop:kpit-principal-prime. Trong $k[x, y, z, w]$ chúng có độ cao $2$. @sec:kpit-consequences chứng tỏ rằng chúng không phải iđêan chính trong $A$.
 :::
 
 ::: check chk:kpit-principal

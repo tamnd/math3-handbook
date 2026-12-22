@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể vẽ phổ của một vành, địa phương hóa tại một iđêan nguyên tố, và tách một vành Artin thành các nhân tử địa phương. Bạn có thể tìm một phân tích nguyên sơ cùng các iđêan nguyên tố liên kết của nó, và quyết định một phần tử có nguyên hay không. Bạn đã chứng minh định lý không điểm Hilbert, chuẩn hóa Noether và định lý iđêan chính của Krull. Bạn đã dựng các phép bổ sung đầy đủ và các hàm Hilbert-Samuel, và chứng minh định lý số chiều. Bạn có thể phân tích các iđêan trong một miền Dedekind và tính nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$. Bạn có thể quyết định một điểm có chính quy hay không, kiểm tra tính phẳng của một môđun, và tính toán với cơ sở Gröbner. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể vẽ phổ của một vành, địa phương hóa tại một iđêan nguyên tố, và tách một vành Artin thành các nhân tử địa phương. Bạn có thể tìm một phân tích nguyên sơ cùng các iđêan nguyên tố liên kết của nó, và quyết định một phần tử có nguyên hay không. Bạn đã chứng minh định lý không điểm Hilbert, chuẩn hóa Noether và định lý iđêan chính của Krull. Bạn đã dựng các đầy đủ hóa và các hàm Hilbert-Samuel, và chứng minh định lý số chiều. Bạn có thể phân tích các iđêan trong một miền Dedekind và tính nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$. Bạn có thể quyết định một điểm có chính quy hay không, kiểm tra tính phẳng của một môđun, và tính toán với cơ sở Gröbner. Các kỹ năng này mở ra nhiều con đường.
 
 ## G7 Đa tạp đại số
 
