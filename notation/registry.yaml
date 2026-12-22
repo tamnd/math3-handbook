@@ -585,6 +585,8 @@ symbols:
         meaning: the inner product of two class functions of G, the mean of f(g) times the conjugate of h(g), linear in the first slot
       - scope: G6
         meaning: the inner product of two smooth 1-forms with compact support, the integral of omega wedge star of the conjugate of eta, linear in the first slot
+      - scope: A9
+        meaning: the integer beta(h_alpha) = 2(beta, alpha)/(alpha, alpha) for two roots
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -654,6 +656,8 @@ symbols:
         scope: D5/02-linear-codes
       - scope: N8/06-plancherel
         meaning: the Hilbert transform on L^2(R), as H f, the multiplier -i sgn(xi)
+      - scope: A9
+        meaning: a maximal toral subalgebra of a semisimple Lie algebra
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1505,6 +1509,9 @@ symbols:
     meaning: the open interval from a to b
     concept: interval
     volume: N1
+    local:
+      - scope: A9
+        meaning: the bilinear form on the dual space of H that comes from the Killing form
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -2972,6 +2979,8 @@ symbols:
         meaning: the Chebyshev polynomial C_l = T_l of degree l, renamed because T_k is the Lanczos matrix
       - scope: G5
         meaning: the group C_n(X) of the singular n-chains of a space, and the n-th group of a chain complex
+      - scope: A9
+        meaning: the centralizer of a subset K of a Lie algebra L
   - latex: '\mathrm{Gr}(., .)'
     meaning: the Grassmannian, the set of the k-dimensional subspaces of a vector space, as \mathrm{Gr}(k, V)
     concept: plucker-coordinates
@@ -4127,6 +4136,8 @@ symbols:
         meaning: the field norm of β, the determinant of multiplication by β
       - scope: N6/13-hausdorff
         meaning: the number N_delta(E) of the grid cubes of side delta that meet a set E
+      - scope: A9
+        meaning: the normalizer of a subalgebra K of a Lie algebra L
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -4463,6 +4474,8 @@ symbols:
         meaning: the point t_i of vertex i in the spectral embedding
       - scope: C4/10-proximal-methods
         meaning: 'the sequence t_k of FISTA, t_0 = 1 and t_{k+1} = (1 + sqrt(1 + 4 t_k^2))/2'
+      - scope: A9
+        meaning: the element of H that represents a linear function lambda on H under the Killing form
   - latex: 'F(.)'
     meaning: the F distribution F(m, n) with m and n degrees of freedom
     concept: f-distribution
@@ -4922,6 +4935,8 @@ symbols:
         meaning: the constant of smoothness L_max of all the terms f_i of a finite sum
       - scope: D4/07-exposure-martingales
         meaning: the length of a longest increasing subsequence of a uniform random permutation of [n], as L_n
+      - scope: A9
+        meaning: the weight space of alpha in the adjoint module, the root space when alpha is a root
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -6167,6 +6182,8 @@ symbols:
         meaning: the eigenspace of h for the eigenvalue lambda in a module V of sl_2, the weight space of lambda
       - scope: C4/10-proximal-methods
         meaning: the energy V_k of the convergence proof of ADMM
+      - scope: A9/06-root-space-decomposition
+        meaning: the weight space of mu in a module V, for a toral subalgebra H
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -6699,6 +6716,8 @@ symbols:
         meaning: the energy function of a Lagrangian, the sum of v^i dL/dv^i minus L
       - scope: G6/04-hodge-decomposition
         meaning: the closure of the forms df with f smooth of compact support
+      - scope: A9
+        meaning: the real span of the roots, with the inner product from the Killing form
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -6980,6 +6999,8 @@ symbols:
         meaning: the Young subgroup S_lambda of the permutations that keep each block of the partition lambda
       - scope: N8
         meaning: the partial sum of order N of the Fourier series of f, the sum of hat f(n) e^{i n theta} over |n| <= N, as S_N f
+      - scope: A9
+        meaning: the copy of sl_2 that belongs to a root alpha
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -7442,6 +7463,8 @@ symbols:
         meaning: the angle from one nearest point of an orbit to the next
       - scope: D4/11-derandomization
         meaning: the potential of a position of a Maker-Breaker game, the sum of 2^{-f(A)} over the alive winning sets
+      - scope: A9
+        meaning: the set of the roots of a semisimple Lie algebra with respect to H
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -8329,6 +8352,9 @@ symbols:
     meaning: the n-th Hermite function H_n(sqrt(2 pi) x) e^{-pi x^2} on R, as h_n
     concept: hermite-function
     volume: N8
+    local:
+      - scope: A9
+        meaning: the coroot of a root alpha, the multiple of t_alpha with alpha(h_alpha) = 2
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -8559,6 +8585,11 @@ symbols:
   - latex: 'c_V'
     meaning: the Casimir element of the trace form of a faithful module V
     concept: casimir-element
+    volume: A9
+  # A9 Lie Algebras, Chapter 6
+  - latex: '\varepsilon_i'
+    meaning: the function that gives the i-th entry of a diagonal matrix, a weight of the diagonal matrices
+    concept: weight-of-module
     volume: A9
   # C8 Classical Mechanics, Chapter 2
   - latex: '\boldsymbol{\Omega}'
