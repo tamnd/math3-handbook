@@ -2,7 +2,7 @@
 title: Uncertainty for two bases
 ---
 
-The spikes and the sinusoids are two orthonormal bases of $\mathbb{C}^m$. The Donoho-Stark inequality (@thm:uncp-donoho-stark) says that no vector is sparse in both. The proof uses one fact about the two bases: each product of a spike and a sinusoid is small. So it works for any two bases with a small coherence.
+The spikes and the sinusoids are two orthonormal bases of $\mathbb{C}^m$. The Donoho-Stark inequality (@thm:uncp-donoho-stark) says that no nonzero vector is sparse in both. The proof uses one fact about the two bases: each product of a spike and a sinusoid is small. So it works for any two bases with a small coherence.
 
 Let $u_1, \dots, u_m$ and $v_1, \dots, v_m$ be orthonormal bases of $\mathbb{K}^m$, and let $(U \ V)$ be the dictionary of all $2m$ vectors. Its coherence is $\mu = \max_{i,j} |\langle u_i, v_j \rangle|$. Since $\sum_j |\langle u_i, v_j \rangle|^2 = \lVert u_i \rVert^2 = 1$, one of the $m$ terms is at least $\frac1m$. So
 $$ \frac{1}{\sqrt m} \le \mu \le 1 . $$ {#eq:sprs-two-bases-mu}

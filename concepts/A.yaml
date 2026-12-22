@@ -6685,10 +6685,10 @@
 - id: leading-term
   term:
     en: leading term of a polynomial
-    vi: hạng tử dẫn đầu của đa thức
+    vi: hạng tử cao nhất của đa thức
   forms:
     en: [leading terms of a polynomial]
-    vi: [các hạng tử dẫn đầu của đa thức]
+    vi: [các hạng tử cao nhất của đa thức]
   home: A7/13-groebner-bases/02-grob-orders
   prerequisites: [monomial-order]
 - id: initial-ideal
