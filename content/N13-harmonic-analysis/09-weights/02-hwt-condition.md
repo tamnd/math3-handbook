@@ -21,7 +21,7 @@ The weight $|x|^{1/2}$ (left) and its dual weight $|x|^{-1/2}$ for $p = 2$ (righ
 :::
 
 ::: example ex:hwt-half (The weight $|x|^{1/2}$ on the line)
-Let $p = 2$. On $[0, 1]$ the means of $w = |x|^{1/2}$ and $\frac1w$ are $\frac23$ and $2$, with the product $\frac43$ (@fig:hwt-means). By scaling this is so for each interval with one end at $0$. For the interval $[-s, 1]$ with $0 \le s \le 1$ the product is
+Let $p = 2$. On $[0, 1]$ the means of $w = |x|^{1/2}$ and $\frac1w$ are $\frac23$ and $2$, with the product $\frac43$. By scaling this is so for each interval with one end at $0$. For the interval $[-s, 1]$ with $0 \le s \le 1$ the product is
 $$ \frac43 \cdot \frac{(1 + s^{3/2})(1 + s^{1/2})}{(1 + s)^2} = \frac43 \, (1 + t - 2t^2) , \qquad t = \frac{\sqrt s}{1 + s} \in \Big[0, \frac12\Big] . $$ {#eq:hwt-half}
 The largest value is at $t = \frac14$. It is $\frac43 \cdot \frac98 = \frac32$, for $\sqrt s = 2 - \sqrt3$ and $s = 7 - 4 \sqrt3 = 0.0718$. For the interval $[r, 1]$ with $0 < r < 1$ and $u = \sqrt r$ the product is $\frac43 \cdot \frac{1 + u + u^2}{(1 + u)^2} < \frac43$. Every interval is one of these up to scaling and reflection. So $[|x|^{1/2}]_{A_2} = \frac32$ (@fig:hwt-half).
 :::

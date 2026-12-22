@@ -4,7 +4,6 @@ title: Which measures?
 
 Let $w > 0$ be a locally integrable function on $\mathbb{R}^n$, and let $1 < p < \infty$. We ask if there is a constant $C$ with
 $$ \int (Mf)^p \, w \, dx \le C \int |f|^p \, w \, dx \qquad \text{for all measurable } f . $$ {#eq:hwt-question}
-A constant multiple of $w$ has the same answer.
 
 ## Two test functions
 

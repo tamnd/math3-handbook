@@ -2,7 +2,7 @@
 title: Reverse Hölder
 ---
 
-By Hölder's inequality the mean of $w$ over $Q$ is at most $\big( \frac{1}{|Q|} \int_Q w^{1+\varepsilon} \, dx \big)^{1/(1+\varepsilon)}$. For an $A_p$ weight the reverse inequality holds with a constant, for all cubes and one $\varepsilon > 0$. This is the **reverse Hölder property** of $w$. This small gain is what we need for the strong bound.
+By Hölder's inequality the mean of $w$ over $Q$ is at most $\big( \frac{1}{|Q|} \int_Q w^{1+\varepsilon} \, dx \big)^{1/(1+\varepsilon)}$. For an $A_p$ weight the reverse inequality holds with a constant, for all cubes and one $\varepsilon > 0$. This is the **reverse Hölder property** of $w$.
 
 ::: theorem thm:hwt-reverse-holder (Reverse Hölder inequality) {lean="none: new; the stopping argument is not in Mathlib"}
 Let $1 \le p < \infty$ and $w \in A_p$. Put $\eta = 1 - \frac{2^{-p}}{[w]_{A_p}}$ and define $\varepsilon > 0$ by $2^{(n+1) \varepsilon} = \eta^{-1/2}$. Then for each cube $Q$
@@ -50,7 +50,7 @@ Hence $[w]_{A_q} \le D^{p-1} [w]_{A_p}$.
 *Part 2.* If $M$ is bounded on $L^p(w)$, Markov's inequality gives @eq:hwt-weak, and $w \in A_p$ by @thm:hwt-weak. Now let $w \in A_p$, and let $q$ be as in part 1. By @thm:hwt-weak, $M$ is of weak type $(q, q)$ for the measure $w \, dx$. Also $\lVert Mf \rVert_\infty \le \lVert f \rVert_\infty$, and $L^\infty(w) = L^\infty$. The operator $M$ is sublinear on $L^q(w) + L^\infty(w)$, where it has finite values almost everywhere. So @thm:hip-marcinkiewicz gives the bound on $L^p(w)$.
 :::
 
-This answers the question of Section 9.1. By part 1 the set of all $p$ with $w \in A_p$ is an open interval $(p_0, \infty)$ or, if it contains $1$, the interval $[1, \infty)$.
+By part 1 the set of all $p$ with $w \in A_p$ is an open interval $(p_0, \infty)$ or, if it contains $1$, the interval $[1, \infty)$.
 
 ## The class $A_\infty$ and doubling
 

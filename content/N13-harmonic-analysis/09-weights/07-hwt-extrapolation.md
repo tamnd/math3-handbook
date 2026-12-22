@@ -53,7 +53,7 @@ We use the theorem twice. First take the pairs $(|f|, |T_j f|)$ for all $j$ and 
 Put $f = f_j$ and add over $j$. For the pair of $F = (\sum_j |f_j|^r)^{1/r}$ and $G = (\sum_j |T_j f_j|^r)^{1/r}$ this gives $\int G^r \, W \, dx \le \varphi_1([W]_{A_r})^r \int F^r \, W \, dx$. This is @eq:hwt-start for all pairs $(F, G)$. The theorem with the exponent $r$ in the hypothesis and $p$ in the conclusion is @eq:hwt-vector.
 :::
 
-The operators need not be linear. For $T_j = M$ and $w = 1$ the corollary is the inequality of Fefferman and Stein in Section 5.5 (@exr:hwt-fefferman-stein). The exchange of sum and integral takes place on $L^r$, and the weights carry the result to $L^p$.
+The operators need not be linear. For $T_j = M$ and $w = 1$ the corollary is the inequality of Fefferman and Stein in Section 5.5 (@exr:hwt-fefferman-stein).
 
 ::: check chk:hwt-extrapolation
 1. Which weight $W$ does the proof give if $p = r = 2$ and $\mathcal{R}' h$ and $\mathcal{R} k$ are equal?
