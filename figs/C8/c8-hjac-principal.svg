@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.39pt" height="172.52pt" viewBox="0 0 320.39 172.52">
 <!-- figure c8-hjac-principal from figs/C8/c8-hjac-principal.py, function principal; fig:hjac-principal -->
-<metadata id="m3-figure">{"name": "c8-hjac-principal", "source": "figs/C8/c8-hjac-principal.py", "function": "principal", "labels": ["fig:hjac-principal"], "sha256": "8e660ac67524f1a01904f349c2d087982799bf48b9ae5e665c022d8b6de027f0", "alt": "Nine curves over the time axis start at one point at height one half, spread out, and meet again at the time pi at height minus one half. After this point they spread out once more. Dashed vertical lines stand at the times 0 and pi."}</metadata>
+<metadata id="m3-figure">{"name": "c8-hjac-principal", "source": "figs/C8/c8-hjac-principal.py", "function": "principal", "labels": ["fig:hjac-principal"], "sha256": "09b57b4e6e95a33dde408918ba05de25628e4488c023df91ba20b6dd0fc4f078", "alt": "Nine curves over the time axis start at one point at height one half, spread out, and meet again at the time pi at height minus one half. After this point they spread out once more. A dashed vertical line stands at the time pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

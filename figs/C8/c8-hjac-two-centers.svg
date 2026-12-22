@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.72pt" height="169.38pt" viewBox="0 0 358.72 169.38">
 <!-- figure c8-hjac-two-centers from figs/C8/c8-hjac-two-centers.py, function two_centers; fig:hjac-two-centers -->
-<metadata id="m3-figure">{"name": "c8-hjac-two-centers", "source": "figs/C8/c8-hjac-two-centers.py", "function": "two_centers", "labels": ["fig:hjac-two-centers"], "sha256": "29d668212eada91cece0bb8827a82ba5d0238f4f6e83b37606badfa5911d2c58", "alt": "Two panels with two dots, the centers. On the left a curve winds about the right dot; it stays inside a dashed ellipse and to the right of a dashed branch of a hyperbola that passes between the dots. On the right a curve runs round both dots several times between two dashed ellipses."}</metadata>
+<metadata id="m3-figure">{"name": "c8-hjac-two-centers", "source": "figs/C8/c8-hjac-two-centers.py", "function": "two_centers", "labels": ["fig:hjac-two-centers"], "sha256": "201076921711008f9bfb2b5aafa7d4e6b4dcaef80850f7bc6a9aca7ac0d5ebe2", "alt": "Two panels with two dots, the centers. On the left a curve winds about the right dot; it stays inside a dashed ellipse and to the right of a dashed branch of a hyperbola that passes between the dots. On the right a curve runs round both dots several times between two dashed ellipses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

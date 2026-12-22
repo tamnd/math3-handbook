@@ -117,10 +117,10 @@ example (f : ℝ → ℝ) (hf : Continuous f) (x : ℝ) :
 
 ::: solution exr:hjac-time
 Use $(q, P, t)$ as coordinates of the space of states and times. This is possible near each point of the domain, by @eq:hjac-mixed. Then $dS = p\,dq + Q\,dP + \frac{\partial S}{\partial t}dt$. Take $d$ of both sides, and use $d\frac{\partial S}{\partial t} = dK - dH$. The result is
-$$ \sum_i dq^i \wedge dp_i + dH \wedge dt = \sum_i dQ^i \wedge dP_i + dK \wedge dt . $$ {#eq:hjac-extended}
+$$ \sum_i dq^i \wedge dp_i + dH \wedge dt = \sum_i dQ^i \wedge dP_i + dK \wedge dt . $$
 Call this form $\Omega_H$. A curve $(q(t), p(t), t)$ with the tangent vector $V$ solves Hamilton's equations for $H$ if and only if $i_V\Omega_H = 0$. Indeed, $V$ has the components $q'$, $p'$ and $1$, so
 $$ i_V\Omega_H = \sum_i \Bigl( q'^i - \frac{\partial H}{\partial p_i} \Bigr) dp_i - \sum_i \Bigl( p_i' + \frac{\partial H}{\partial q^i} \Bigr) dq^i + c\,dt $$
-with some number $c$. If $i_V\Omega_H = 0$, then all the brackets are $0$. If the brackets are $0$, then $c = i_V\Omega_H(V) = \Omega_H(V, V) = 0$, and so $i_V\Omega_H = 0$. The right side of @eq:hjac-extended has the same form in $(Q, P)$ and $K$. So the same condition on the same curve says that $(Q(t), P(t))$ solves Hamilton's equations for $K$.
+with some number $c$. If $i_V\Omega_H = 0$, then all the brackets are $0$. If the brackets are $0$, then $c = i_V\Omega_H(V) = \Omega_H(V, V) = 0$, and so $i_V\Omega_H = 0$. The right side of the first equation has the same form in $(Q, P)$ and $K$. So the same condition on the same curve says that $(Q(t), P(t))$ solves Hamilton's equations for $K$.
 :::
 
 ::: solution exr:hjac-jacobi
@@ -162,6 +162,7 @@ With $\beta = -F$ the equations @eq:hjac-quotient are @eq:hjac-two-centers-momen
 3. Off the segment let $F = -(A_1 - HB_1) = A_2 - HB_2$. The functions $A_1$ and $B_1$ depend only on $(\xi, p_\xi)$, and $A_2$, $B_2$ only on $(\eta, p_\eta)$. So $\{A_1, HD\} = \{A_1, A_1 + A_2\} = 0$ and $\{B_1, HD\} = \{B_1, A_1\}$, where $HD = A_1 + A_2$ and $D = B_1 + B_2$. By the product rule
 $$ D\{A_1, H\} = -H\{A_1, B_1\} , \qquad D\{B_1, H\} = \{B_1, A_1\} . $$
 So $D\{A_1 - HB_1, H\} = -H\{A_1, B_1\} - H\{B_1, A_1\} = 0$, and $F$ is constant along each motion.
+
    Now compute $F = \frac12p_\eta^2 + c(k_1 - k_2)\cos\eta + Hc^2\cos^2\eta$ in $x$, $y$. From $p_\eta = -c\cosh\xi\sin\eta\,p_x + c\sinh\xi\cos\eta\,p_y$ and @eq:hjac-elliptic one gets, by multiplying out,
 $$ p_\eta^2 + c^2\cos^2\eta\,(p_x^2 + p_y^2) - (xp_y - yp_x)^2 = c^2p_x^2\bigl( \cos^2\eta + \cosh^2\xi\sin^2\eta - \sinh^2\xi\sin^2\eta \bigr) = c^2p_x^2 . $$
 The rest is $c\cos\eta\bigl( k_1(1 - \frac{c\cos\eta}{r_1}) - k_2(1 + \frac{c\cos\eta}{r_2}) \bigr)$. Since $r_1 - c\cos\eta = r_2 + c\cos\eta = c\cosh\xi$, it is $c\cos\eta \cdot c\cosh\xi\,(k_1/r_1 - k_2/r_2) = cx(k_1/r_1 - k_2/r_2)$. This is @eq:hjac-two-centers-f. The formula is smooth away from the two centers, and so is $\{F, H\}$. This bracket is $0$ at all states off the segment. These states are dense, so it is $0$ on the segment too.

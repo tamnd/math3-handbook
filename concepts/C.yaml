@@ -4365,8 +4365,8 @@
   prerequisites: [hamilton-principal-function]
 - id: separation-of-variables-hj
   term:
-    en: separation of variables in the Hamilton-Jacobi equation
-    vi: tách biến trong phương trình Hamilton-Jacobi
+    en: additive separation of variables
+    vi: tách biến cộng tính
   home: C8/09-hamilton-jacobi/04-hjac-separation
   prerequisites: [complete-integral]
 - id: delaunay-variables

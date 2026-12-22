@@ -6,7 +6,7 @@ For one degree of freedom one integral solves the Hamilton-Jacobi equation. For 
 
 ## The idea
 
-We look for a solution $S(q, P) = S_1(q^1, P) + \dots + S_n(q^n, P)$. This is the method of **separation of variables in the Hamilton-Jacobi equation**. Each $S_j$ depends on one of the positions, but it may depend on all the parameters $P$. Then $p_j = \partial S/\partial q^j$ is a function $w_j(q^j, P)$ of its own position and the parameters.
+We look for a solution $S(q, P) = S_1(q^1, P) + \dots + S_n(q^n, P)$. This is the method of **additive separation of variables**. Each $S_j$ depends on one of the positions, but it may depend on all the parameters $P$. Then $p_j = \partial S/\partial q^j$ is a function $w_j(q^j, P)$ of its own position and the parameters.
 
 ::: proposition prop:hjac-separation (Separation)
 Let $I_1, \dots, I_n$ be open intervals and $V \subseteq \mathbb{R}^n$ open. Let $w_j(q^j, P)$ be smooth on $I_j \times V$ and $K$ smooth on $V$, with
