@@ -60,7 +60,7 @@ For $0 \leq j \leq g - 1$ this has no pole at the points with $u = 0$. For $j \g
 
 Let $C \subset \mathbb{P}^2$ be a smooth projective plane curve of degree $d$, given by $F(X, Y, Z)$, and let $f(x, y) = F(x, y, 1)$ define its affine part. By Section 2.5, $C$ is connected, so it is a compact Riemann surface, of genus $(d - 1)(d - 2)/2$. On the affine part $f_x \, dx + f_y \, dy = 0$, since $f = 0$ there. So
 $$ \frac{dx}{f_y} = - \frac{dy}{f_x} $$ {#eq:sdf-plane-form}
-where both denominators are not $0$. For a polynomial $P(x, y)$ let $\omega_P$ be the differential on the affine part that is $P \, dx/f_y$ where $f_y \neq 0$ and $- P \, dy/f_x$ where $f_x \neq 0$. By smoothness these two sets cover the affine part.
+where both denominators are not $0$. For a polynomial $P(x, y)$ let $\omega_P$ be the differential on the affine part that is $P \, dx/f_y$ where $f_y \neq 0$ and $- P \, dy/f_x$ where $f_x \neq 0$. By smoothness these two sets cover the affine part. Neither $f_x$ nor $f_y$ is $0$ on all of $C$ when $d \geq 2$. For example, if $f_y$ were, the irreducible $F$ would divide $F_Y$, which has lower degree, so $F_Y = 0$. Then $F$ would be a polynomial in $X$ and $Z$, and $(0 : 1 : 0)$ would be a singular point of $C$.
 
 ::: theorem thm:sdf-plane-curve-differentials (Differentials on a smooth plane curve)
 Let $C$ be a smooth projective plane curve of degree $d \geq 3$. For each polynomial $P(x, y)$ of degree at most $d - 3$, $\omega_P$ extends to a holomorphic differential on $C$. If $P \neq 0$, then $\omega_P \neq 0$. So the $\omega_P$ form a vector space of dimension $(d - 1)(d - 2)/2$ in $\Omega(C)$.
@@ -73,9 +73,9 @@ Let $C$ be a smooth projective plane curve of degree $d \geq 3$. For each polyno
 $$ G_s(s, t) = F_Y(1, s, t) = t^{d - 1} f_y(1/t, s/t) . $$
 Since $\deg P \leq d - 3$, $Q(s, t) = t^{d - 3} P(1/t, s/t)$ is a polynomial. With $dx = - dt/t^2$,
 $$ \omega_P = \frac{P \, dx}{f_y} = - \frac{t^{3 - d} \, Q}{t^{1 - d} \, G_s} \, \frac{dt}{t^2} = - \frac{Q \, dt}{G_s} . $$ {#eq:sdf-plane-infinity}
-This holds where $t \neq 0$ and $G_s \neq 0$. Where $t \neq 0$ and $G_t \neq 0$, $G_s \, ds + G_t \, dt = 0$ turns it into $Q \, ds/G_t$. By the first step, applied to $G$ and $Q$, the last two expressions define a holomorphic differential on the part $X \neq 0$ of $C$, points with $t = 0$ included. It agrees with $\omega_P$ on $t \neq 0$.
+This holds where $t \neq 0$ and $G_s \neq 0$. Where $t \neq 0$ and $G_t \neq 0$, $G_s \, ds + G_t \, dt = 0$ turns it into $Q \, ds/G_t$. By the first step, applied to $G$ and $Q$, the last two expressions define a holomorphic differential on the part $X \neq 0$ of $C$, points with $t = 0$ included. It agrees with $\omega_P$ where $t \neq 0$ and $f_y \neq 0$, so by @prop:rsurf-identity wherever $t \neq 0$.
 
-*Independence.* Let $\omega_P = 0$. Near a point of the affine part one of $dx/f_y$ and $- dy/f_x$ is a differential without zeros, so $P = 0$ at each point of the affine part, an infinite set. The polynomial $F$ is irreducible by @exr:rsurf-irreducible, so $f$ is irreducible too, since $Z$ does not divide $F$. If $P \neq 0$, then $f$ does not divide $P$, because $\deg P < d$. Then $f$ and $P$ have finitely many common zeros, a contradiction. The polynomials of degree at most $d - 3$ have the basis $x^a y^b$ with $a + b \leq d - 3$, which has $\binom{d - 1}{2}$ elements.
+*Independence.* Let $\omega_P = 0$. Near a point of the affine part one of $dx/f_y$ and $- dy/f_x$ is a differential without zeros, so $P = 0$ at each point of the affine part, an infinite set. The polynomial $f$ is irreducible, since $F$ is irreducible (@exr:rsurf-irreducible) and is not a multiple of $Z$. If $P \neq 0$, then $f$ does not divide $P$, because $\deg P < d$. Then $f$ and $P$ have finitely many common zeros, a contradiction. The polynomials of degree at most $d - 3$ have the basis $x^a y^b$ with $a + b \leq d - 3$, which has $\binom{d - 1}{2}$ elements.
 :::
 
 ::: example ex:sdf-klein-fermat (The Klein quartic and the Fermat curves)
