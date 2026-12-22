@@ -6,8 +6,6 @@ A radar sends a short signal and waits for its echo, which is weak and covered b
 
 ## Correlation of signals
 
-We slide the known shape along the record and measure the agreement.
-
 ::: definition def:ltis-correlation (Correlation)
 Let $x, y \in \ell^2$. The **cross-correlation** of $x$ and $y$ is the signal
 $$ r_{xy}[k] = \sum_{n \in \mathbb{Z}} x[n+k]\, \overline{y[n]} . $$ {#eq:ltis-correlation}
@@ -37,7 +35,7 @@ Let $x \in \ell^2$.
 $$ \mathbb{E}\big[ w[n]\, \overline{w[k]} \big] = 0 \quad \text{for } n \ne k . $$ {#eq:ltis-white}
 :::
 
-For real variables, @eq:ltis-white says that $w[n]$ and $w[k]$ are [[uncorrelated]] (@def:covariance). Independent variables with mean $0$ and the same variance are an example. The name comes from white light, which contains all frequencies.
+For real variables, @eq:ltis-white says that $w[n]$ and $w[k]$ are [[uncorrelated]] (@def:covariance). Independent variables with mean $0$ and the same variance are an example.
 
 For a finite $h$ the output at the time $n$ is the sum $\sum_k h[k]\, w[n-k]$. When we multiply out the square, only the terms with equal times have a mean different from $0$, as in @thm:variance-of-sum. So
 $$ \mathbb{E}\, \lvert (h * w)[n] \rvert^2 = \sigma^2 \sum_k \lvert h[k] \rvert^2 = \sigma^2\, \lVert h \rVert_2^2 . $$ {#eq:ltis-noise-gain}
@@ -62,7 +60,7 @@ The filter with $h = \tilde s$, or a multiple of it, is the **matched filter** f
 If the signal comes $k_0$ steps later, the best time to look is $k_0$. For a signal with the samples $s[0], \dots, s[M]$ the matched filter needs the future. The filter $h[n] = \overline{s[M-n]}$ is causal and gives the same output $M$ steps later.
 
 ::: algorithm alg:ltis-matched (Find a known shape by correlation)
-Input: a real record $y[0], \dots, y[K-1]$ that contains $A\,s$ at an unknown position, with $A > 0$ and a real shape $s[0], \dots, s[M]$, $M < K$.
+Input: a real record $y[0], \dots, y[K-1]$ that contains $A\,s$ at an unknown position, with $A > 0$ and a real shape $s[0], \dots, s[M]$ that is not $0$, $M < K$.
 1. for $k = 0, 1, \dots, K - 1 - M$: set $c[k] = \sum_{n=0}^{M} y[k+n]\, s[n]$
 2. let $k_0$ be the first $k$ at which $c[k]$ is largest
 3. return the position $k_0$ and the size $c[k_0] / \sum_n s[n]^2$

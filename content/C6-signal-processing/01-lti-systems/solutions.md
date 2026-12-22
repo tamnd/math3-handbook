@@ -66,7 +66,7 @@ The copies are $1 \cdot (1, -1)$ from the time $0$, $2 \cdot (1, -1)$ from the t
 ::: solution exr:ltis-average-response
 $\hat h(\omega) = \frac13 (1 + e^{-i\omega} + e^{-2i\omega}) = \frac13 e^{-i\omega} (1 + 2 \cos \omega)$. The zeros are $\omega = \pm \frac{2\pi}{3}$. The filter removes every signal with the period $3$ and the mean $0$, since the average runs over a full period.
 
-The average of twelve values has $\hat h(\omega) = \frac{1}{12} \sum_{k=0}^{11} e^{-ik\omega}$. By the geometric sum this is $0$ exactly when $e^{-12i\omega} = 1$ and $e^{-i\omega} \ne 1$, that is, at $\omega = \frac{2\pi j}{12}$ for $j = 1, \dots, 11$. These tones together give all patterns with the period of twelve months and the mean $0$. So the average removes the change of the prices with the seasons and leaves the slow trend.
+The average of twelve values has $\hat h(\omega) = \frac{1}{12} \sum_{k=0}^{11} e^{-ik\omega}$. By the geometric sum this is $0$ exactly when $e^{-12i\omega} = 1$ and $e^{-i\omega} \ne 1$, that is, at $\omega = \frac{2\pi j}{12}$ for $j = 1, \dots, 11$. These tones together give all patterns with the period of twelve months and the mean $0$. So the average removes the change with the seasons and leaves the slow trend.
 :::
 
 ::: solution exr:ltis-chain
@@ -110,7 +110,7 @@ The response is $h[n] = a^n$ for $n \ge 0$, and $\sum_n n\, a^n e^{-in\omega} = 
 ::: solution exr:ltis-noise-gain
 (a) By @eq:ltis-noise-gain the variance is $\sigma^2 \sum_n \lvert h[n] \rvert^2$. By the Cauchy-Schwarz inequality with the constant $1$ on the $L$ taps, $1 = \lvert \sum_n h[n] \rvert^2 \le L \sum_n \lvert h[n] \rvert^2$. So the variance is at least $\sigma^2/L$. Equality holds only when all $L$ taps are equal, and then each is $\frac1L$.
 
-(b) $\sum_{n \ge 0} (1-a)^2 a^{2n} = \frac{(1-a)^2}{1-a^2} = \frac{1-a}{1+a}$. This is $\frac1L$ for $L = \frac{1+a}{1-a}$. By @eq:ltis-linear-phase the causal average of $L$ samples has the delay $\frac{L-1}{2} = \frac{a}{1-a}$, the same as the recursion at $\omega = 0$ (@exr:ltis-delay-at-zero). For $a = 0.9$ this gives $L = 19$ and the delay $9$. So the recursion with one stored value removes as much white noise as the average of the last 19 samples, with the same delay for slow signals.
+(b) $\sum_{n \ge 0} (1-a)^2 a^{2n} = \frac{(1-a)^2}{1-a^2} = \frac{1-a}{1+a}$. This is $\frac1L$ for $L = \frac{1+a}{1-a}$, when this is an integer. By @eq:ltis-linear-phase the causal average of $L$ samples has the delay $\frac{L-1}{2} = \frac{a}{1-a}$, the same as the recursion at $\omega = 0$ (@exr:ltis-delay-at-zero). For $a = 0.9$ this gives $L = 19$ and the delay $9$. So the recursion with one stored value removes as much white noise as the average of the last 19 samples, with the same delay for slow signals.
 :::
 
 ::: solution exr:ltis-banach-limit

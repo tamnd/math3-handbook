@@ -52,7 +52,7 @@ A smoother should keep constants, so $\sum_n h[n] = 1$. Let its input be a const
 
 (a) Show that a filter with $L$ taps cannot make the variance of the noise smaller than $\sigma^2/L$, and that the plain average is the only one that reaches this value.
 
-(b) Show that the recursion with $h[n] = (1-a)\, a^n$ has the output variance $\frac{1-a}{1+a} \sigma^2$. For which $L$ does the average of $L$ samples give the same variance? Compare the delays of the two filters at $\omega = 0$.
+(b) Let $0 < a < 1$. Show that the recursion with $h[n] = (1-a)\, a^n$ for $n \ge 0$ has the output variance $\frac{1-a}{1+a} \sigma^2$. For which $L$ does the average of $L$ samples give the same variance? Compare the delays of the two filters at $\omega = 0$.
 :::
 
 ::: exercise exr:ltis-banach-limit {level=3}
@@ -93,3 +93,9 @@ theorem ltis_energy_half : ∑' n : ℕ, ((1 / 2 : ℝ) ^ n) ^ 2 = 4 / 3 := by
   sorry
 ```
 :::
+
+## Talk about it
+
+- Explain to a friend why the answer to one knock gives the answer to every record. Where do you use that the system treats all times in the same way?
+- Teach the matched filter in your own words, with a clap and its echo as the example.
+- Project: smooth a record of your own, such as daily steps, with the three smoothers. Show the four plots.

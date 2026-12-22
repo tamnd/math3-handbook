@@ -2,8 +2,6 @@
 title: Convolution of sequences
 ---
 
-The sum of @thm:ltis-convolution makes sense for many pairs of signals.
-
 ## Slide, multiply, add
 
 ::: definition def:ltis-convolution (Convolution of sequences)
@@ -55,10 +53,10 @@ Let $\mathbf 1$ be the constant signal $1$, let $d = \delta - S\delta$ be the re
 The average of three neighbors needs the sample $x[n+1]$ at the time $n$. While the record arrives, a machine does not have it yet.
 
 ::: definition def:ltis-causal (Causal systems, finite and infinite responses)
-A **causal system** is a system $T$ for which $(Tx)[n] = (Tz)[n]$ whenever $x[k] = z[k]$ for all $k \le n$. A filter has a **finite impulse response** (FIR) if its $h$ is a finite signal, and an **infinite impulse response** (IIR) otherwise. The numbers $h[k]$ of an FIR filter are its [taps]{.idx}.
+A **causal system** is a system $T$ such that for each $n$, $(Tx)[n] = (Tz)[n]$ whenever $x[k] = z[k]$ for all $k \le n$. A filter has a **finite impulse response** (FIR) if its $h$ is a finite signal, and an **infinite impulse response** (IIR) otherwise. The numbers $h[k]$ of an FIR filter are its [taps]{.idx}.
 :::
 
-A filter is causal if and only if $h[n] = 0$ for all $n < 0$. Then only the $k \le n$ count in @eq:ltis-convolution. Conversely, for $n < 0$ the signals $\delta$ and $0$ agree at all times $k \le n$, so a causal system has $h[n] = 0$. An FIR filter of [order]{.idx} $M$ has the $M + 1$ taps $h[0], \dots, h[M]$. Every FIR filter becomes causal when we delay it enough: $\frac13(x[n] + x[n-1] + x[n-2])$ is the average of three, one step later.
+A filter is causal if and only if $h[n] = 0$ for all $n < 0$. Then only the $k \le n$ count in @eq:ltis-convolution. Conversely, for $n < 0$ the signals $\delta$ and $0$ agree at all times $k \le n$, so a causal system has $h[n] = 0$. A causal FIR filter of [order]{.idx} $M$ has the $M + 1$ taps $h[0], \dots, h[M]$. Every FIR filter becomes causal when we delay it enough: $\frac13(x[n] + x[n-1] + x[n-2])$ is the average of three, one step later.
 
 ::: example ex:ltis-polynomial (A finite filter as a product of polynomials)
 Give the finite signal $(h[0], \dots, h[M])$ the polynomial $H(t) = h[0] + h[1] t + \dots + h[M] t^M$. The coefficient of $t^n$ in $X(t) H(t)$ is $\sum_k x[k] h[n-k]$. So finite signals convolve as their polynomials multiply. For instance $(1 + 2t + 3t^2)(1 + t) = 1 + 3t + 5t^2 + 3t^3$ gives $(1, 2, 3) * (1, 1) = (1, 3, 5, 3)$.

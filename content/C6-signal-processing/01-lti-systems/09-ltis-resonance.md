@@ -10,4 +10,4 @@ N4 solves an equation such as @eq:ltis-rc with the Laplace transform $V(s) = \in
 
 With a coil in series, the equation gets a second derivative and the form $y'' + c\, y' + \omega_0^2\, y = \omega_0^2\, u$, that of a mass on a spring with friction $c$. For $u = \cos \omega t$ the gain is $\omega_0^2$ times the amplitude in @prop:lsys-resonance. For $\omega_0 = 1$ and $c = 0.25$ it has a peak of $4.03$ near $\omega = \omega_0$: a tone there comes out four times as large as it went in. So the resonance of N4 is a sharp peak of a frequency response.
 
-The circuit with one capacitor has no peak. A recursion with two old outputs can have one, and Chapter 3 places it at a chosen frequency.
+The circuit with one capacitor has no peak. A recursion with two old outputs can have one, and Chapter 5 places it at a chosen frequency.

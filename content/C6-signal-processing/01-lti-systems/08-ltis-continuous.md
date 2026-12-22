@@ -10,7 +10,7 @@ A capacitor with the capacitance $C$ and the voltage $v$ holds the charge $Cv$, 
 $$ RC\, v'(t) + v(t) = u(t) . $$ {#eq:ltis-rc}
 The product $RC$ is a time.
 
-In continuous time a signal is a function $f(t)$, and the convolution is the integral $\int h(s)\, u(t - s)\, ds$ of @def:fub-convolution.
+In continuous time a signal is a function $f(t)$, and the convolution is the integral $\int h(s)\, u(t - s)\, ds$ of @def:fub-convolution, here with $h$ integrable and $u$ bounded.
 
 ::: figure fig:ltis-rc {fig=c6-ltis-rc width=1}
 (a) The circuit with a resistor and a capacitor. (b) Its answer to a step of the input from $0$ to $1$ at the time $0$, with $RC = 1$ ms, and the values of the recursion @eq:ltis-rc-recursion at $8000$ samples a second. The dots lie on the curve.
@@ -52,7 +52,7 @@ This is the recursion of Section 1.1 with the factor $a$ in place of $0.9$, exce
 Take $RC = 1$ ms and $8000$ samples a second, so $T = \frac{1}{8000}$ s and $a = e^{-1/8} = 0.8825$. For the step from $0$ to $1$ the recursion gives $1 - a^n$, and the circuit gives $1 - e^{-t/RC}$. These agree at every $t = nT$, as @fig:ltis-rc shows. For a random input with 200 steps the test in `examples/C6/lti/` finds an agreement to $10^{-12}$.
 :::
 
-The agreement is exact only for inputs that are constant between samples. A tone is not such an input. At $4000$ hertz the recursion has the gain $-24.09$ dB and the circuit $-28.01$ dB.
+The agreement is exact only for inputs that are constant between samples. A tone is not such an input. The tone with $\xi$ hertz has $\omega = 2\pi \xi T$ radians per sample. At $4000$ hertz, where $\omega = \pi$, the recursion has the gain $-24.09$ dB and the circuit $-28.01$ dB.
 
 ::: check chk:ltis-continuous
 1. The input of the circuit is $5$ volts for all time. What is the voltage on the capacitor, by @eq:ltis-rc-frequency?

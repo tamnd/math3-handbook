@@ -9,7 +9,7 @@ from mhb.figlib import FULL, figure
 
 from _ltis import HANN, THIRD, Ax, noise, recursion
 
-N = 400
+N = 401
 S = [math.cos(2 * math.pi * n / 100) for n in range(N)]
 X = [s + w for s, w in zip(S, noise(1, N, 0.4))]
 
@@ -21,12 +21,12 @@ def three(w):
 
 
 def rms(y, d=0):
-    return math.sqrt(sum((y[n] - S[n - d]) ** 2 for n in range(100, N - 1)) / (N - 101))
+    return math.sqrt(sum((y[n] - S[n - d]) ** 2 for n in range(100, 400)) / 300)
 
 
 YS = [X, three(THIRD), three(HANN), recursion(0.9, 0.1, X)]
 for y, d, want in ((YS[0], 0, 0.386), (YS[1], 0, 0.217), (YS[2], 0, 0.229), (YS[3], 0, 0.350), (YS[3], 8, 0.128)):
-    assert abs(rms(y, d) - want) < 0.0025, (rms(y, d), want)
+    assert abs(rms(y, d) - want) < 0.0005, (rms(y, d), want)
 
 ALT = ("Four plots of 200 samples between -2 and 2, each with the same thin cosine of two periods. The record jumps "
        "around the cosine. The average of three neighbors and the average with the weights 1/4, 1/2, 1/4 follow the "

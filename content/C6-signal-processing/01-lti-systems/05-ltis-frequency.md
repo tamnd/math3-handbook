@@ -2,14 +2,14 @@
 title: The frequency response
 ---
 
-In Section 1.1 a tone came out of each smoother multiplied by a number. This section computes the number from $h$ for every frequency.
+This section computes the number by which a filter multiplies a tone.
 
 ## The transform of a signal
 
 ::: definition def:ltis-frequency-response (Transform of a signal, frequency response)
 The [transform of a signal]{.idx} $x \in \ell^1$ is the function
 $$ \hat x(\omega) = \sum_{n \in \mathbb{Z}} x[n]\, e^{-in\omega}, \qquad \omega \in \mathbb{R} . $$ {#eq:ltis-transform}
-For $x \in \ell^2$ we use the same formula, where the sum is the limit in $L^2$ over a period of the sums over $\lvert n \rvert \le N$. The **frequency response** of a filter with the impulse response $h \in \ell^1$ or $h \in \ell^2$ is the function $\hat h$.
+For $x \in \ell^2$ we use the same formula, where the sum is the limit in $L^2$ over a period of the sums over $\lvert n \rvert \le N$. Then $\hat x$ is determined only outside a null set. The **frequency response** of a filter with the impulse response $h \in \ell^1$ or $h \in \ell^2$ is the function $\hat h$.
 :::
 
 For $x \in \ell^1$ the series converges uniformly by the M-test (@thm:weierstrass-m-test), so $\hat x$ is continuous, and $\lvert \hat x(\omega) \rvert \le \lVert x \rVert_1$. The function has the period $2\pi$, so the interval $[-\pi, \pi]$ contains everything, and the fastest tone has $\omega = \pi$.

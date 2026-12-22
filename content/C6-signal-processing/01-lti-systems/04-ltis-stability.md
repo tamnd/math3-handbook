@@ -26,7 +26,7 @@ $$ x[k] = \frac{\overline{h[-k]}}{\lvert h[-k] \rvert} \quad \text{if } h[-k] \n
 This signal is bounded by $1$, and $x[k]\, h[-k] = \lvert h[-k] \rvert$. Since $(x * h)[0]$ exists, $\sum_k \lvert h[-k] \rvert < \infty$, that is, $h \in \ell^1$. For $h \ne 0$ the same input has $\lVert x \rVert_\infty = 1$ and $(x * h)[0] = \lVert h \rVert_1$. So the norm is at least $\lVert h \rVert_1$.
 :::
 
-The input @eq:ltis-worst-input is the response reversed, with only its signs kept (@fig:ltis-worst-input).
+See @fig:ltis-worst-input.
 
 ::: figure fig:ltis-worst-input {fig=c6-ltis-worst-input width=1}
 The worst bounded input. (a) The impulse response $h[n] = 0.8^n \cos \frac{\pi n}{3}$ for $n \ge 0$. (b) The input with the values $1$ and $-1$ that has the sign of $h[-k]$ at each time $k \le 0$. (c) The output reaches $\lVert h \rVert_1 \approx 3.525$ at the time $0$. No input bounded by $1$ can go higher.
@@ -40,7 +40,7 @@ For $h[n] = 0.8^n \cos \frac{\pi n}{3}$ the cosine runs through $1, \frac12, -\f
 
 The recursion $y[n] = a\,y[n-1] + x[n]$ has $h[n] = a^n$ for $n \ge 0$. By the geometric series it is stable exactly for $\lvert a \rvert < 1$, and its norm is then $\frac{1}{1 - \lvert a \rvert}$.
 
-Every FIR filter is stable. A stable filter also maps each $\ell^p$ to itself, by @prop:ltis-convolution-rules[(a)]. The next section finds the norm for $p = 2$.
+Every FIR filter is stable. The next section finds the norm on $\ell^2$.
 
 ::: check chk:ltis-stability
 1. Is the filter with $h[n] = \frac{1}{n+1}$ for $n \ge 0$ stable? Give a bounded input that shows your answer.

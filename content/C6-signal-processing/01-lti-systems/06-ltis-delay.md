@@ -2,8 +2,6 @@
 title: Gain, phase and delay
 ---
 
-The size of $\hat h(\omega)$ says how strong a tone comes out. The angle says how late.
-
 ## The gain in decibels
 
 Write $\hat h(\omega) = g(\omega)\, e^{i\theta(\omega)}$ with $g(\omega) = \lvert \hat h(\omega) \rvert$. The function $g$ is the [gain]{.idx} of the filter, and $\theta$, defined up to multiples of $2\pi$ where $g \ne 0$, is its [phase]{.idx}. The power of a tone, the mean of the squared samples, is multiplied by $g^2$. So the gain in [[decibel|decibels]] (@def:lsc-decibel) is $10 \log_{10} g^2 = 20 \log_{10} g$. A gain of $\frac{1}{10}$ is $-20$ dB, and half the power is $-3.01$ dB. In a chain of filters the decibels add. @fig:ltis-responses shows the gains of the three smoothers.
@@ -16,7 +14,7 @@ The recursion halves the power already at $\omega = 0.105$, a period of about 60
 
 ## Two delays
 
-A tone $e^{i\omega n}$ comes out as $g\, e^{i(\omega n + \theta)} = g\, e^{i\omega(n + \theta/\omega)}$. So it is late by $-\theta(\omega)/\omega$ samples, the [phase delay]{.idx}. In @ex:ltis-smoothers this was $0.507/\omega = 8.07$ samples. But a tone never starts and never ends. To send a message, we must change something, for instance its size. When does the change arrive?
+A tone $e^{i\omega n}$ comes out as $g\, e^{i(\omega n + \theta)} = g\, e^{i\omega(n + \theta/\omega)}$. So for $\omega \ne 0$ it is late by $-\theta(\omega)/\omega$ samples, the [phase delay]{.idx}. We take the $\theta$ that is continuous from $\theta(0) = 0$. In @ex:ltis-smoothers this was $0.507/\omega = 8.07$ samples. But a tone never starts and never ends. To send a message, we must change something, for instance its size. When does the change arrive?
 
 Take two tones with the close frequencies $\omega_0 \pm \varepsilon$. Their sum is $2 \cos(\varepsilon n)\, e^{i\omega_0 n}$: a fast tone, the [carrier]{.idx}, inside the slow [envelope]{.idx} $2 \cos \varepsilon n$. If the gain is $1$ near $\omega_0$, the filter adds the phases $\theta(\omega_0 \pm \varepsilon) \approx \theta(\omega_0) \pm \varepsilon\, \theta'(\omega_0)$. So the envelope becomes about $2 \cos\big( \varepsilon (n + \theta'(\omega_0)) \big)$. It is late by $-\theta'(\omega_0)$ samples.
 
@@ -45,7 +43,7 @@ $$ \tau(\omega) = \operatorname{Re} \frac{0.9\, e^{-i\omega}}{1 - 0.9\, e^{-i\om
 At $\omega = 0$ the gain is stationary and $\tau(0) = \frac{0.09}{0.01} = 9$. At the frequency $\frac{2\pi}{100}$ of @ex:ltis-smoothers the group delay has already fallen to $6.51$, while the phase delay is $8.07$. At $\omega = \pi$ the group delay is $-\frac{0.9}{1.9} \approx -0.47$.
 :::
 
-The recursion has a stationary gain only at $0$ and $\pi$. To see the delay on a carrier, multiply $h[n]$ by $e^{i\omega_0 n}$. This moves the frequency response by $\omega_0$, so at $\omega_0$ the new filter has the gain $1$, the phase $0$ and the group delay $9$ (@fig:ltis-delay). The largest error of the shifted envelope is $0.026$. The bound of @prop:ltis-group-delay, with $\varepsilon = \frac{1}{40}$, $M = 1$ and $\sum_k k^2 \lvert h[k] \rvert = 171$, is $\frac{171 + 81}{3200} \approx 0.079$.
+To see the delay on a carrier, multiply $h[n]$ by $e^{i\omega_0 n}$. This moves the frequency response by $\omega_0$, so at $\omega_0$ the new filter has the gain $1$, the phase $0$ and the group delay $9$ (@fig:ltis-delay). The largest error of the shifted envelope is $0.026$. The bound of @prop:ltis-group-delay, with $\varepsilon = \frac{1}{40}$, $M = 1$ and $\sum_k k^2 \lvert h[k] \rvert = 171$, is $\frac{171 + 81}{3200} \approx 0.079$.
 
 ::: figure fig:ltis-delay {fig=c6-ltis-delay width=1}
 A slow envelope on a carrier, before and after a filter with the group delay 9 there. The input is $x[n] = e^{-(n/40)^2/2}\, e^{i\omega_0 n}$ with $\omega_0 = \frac{2\pi}{10}$, and the filter is the recursion $y[n] = 0.9\, e^{i\omega_0} y[n-1] + 0.1\, x[n]$. The panels show the real parts. The envelope moves by 9 samples, and the carrier inside it does not move.

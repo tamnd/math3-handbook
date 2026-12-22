@@ -80,15 +80,13 @@ func TestGains(t *testing.T) {
 	}
 	near(t, "gain at pi", cmplx.Abs(Response(recB, recA, math.Pi)), 1./19, 1e-15)
 	near(t, "gain at pi in dB", DB(cmplx.Abs(Response(recB, recA, math.Pi))), -25.575, 5e-4)
-	for _, w := range []float64{2 * math.Pi / 100, 0.1, 0.5, 1, 2, math.Pi} {
-		r := Response(recB, recA, w)
-		t.Logf("recursion at %.5f: gain %.6f, %.4f dB, phase %.5f, delay %.5f", w, cmplx.Abs(r), DB(cmplx.Abs(r)),
-			cmplx.Phase(r), GroupDelay(recB, recA, w))
-	}
-	t.Logf("third at pi %.4f dB", DB(1./3))
+	r := Response(recB, recA, 2*math.Pi/100)
+	near(t, "phase of the slow tone", cmplx.Phase(r), -0.507, 5e-4)
+	near(t, "lag of the slow tone", -cmplx.Phase(r)*100/(2*math.Pi), 8.07, 5e-3)
+	near(t, "group delay of the slow tone", GroupDelay(recB, recA, 2*math.Pi/100), 6.51, 5e-3)
 	w := math.Acos((1.81 - 0.02) / 1.8)
 	near(t, "half power", DB(cmplx.Abs(Response(recB, recA, w))), -3.0103, 1e-4)
-	t.Logf("half power of the recursion at ω = %.6f", w)
+	near(t, "frequency of half power", w, 0.105, 5e-4)
 }
 
 // The group delay of the recursion is a/(1−a) = 9 at 0 and −0.9/1.9 at π, and a symmetric filter with M + 1 taps has
@@ -118,7 +116,7 @@ func record(n int) (s, x []float64) {
 // by the delay of the smoother.
 func TestSmoothers(t *testing.T) {
 	const N, from = 400, 100
-	s, x := record(N)
+	s, x := record(N + 1)
 	rms := func(y []float64, d int) float64 {
 		e := 0.0
 		for n := from; n < N; n++ {
@@ -126,11 +124,11 @@ func TestSmoothers(t *testing.T) {
 		}
 		return math.Sqrt(e / (N - from))
 	}
-	t.Logf("x: %.4f", rms(x, 0))
-	t.Logf("third: %.4f, moved by 1: %.4f", rms(Filter(third, nil, x), 0), rms(Filter(third, nil, x), 1))
-	t.Logf("hann: %.4f, moved by 1: %.4f", rms(Filter(hann, nil, x), 0), rms(Filter(hann, nil, x), 1))
-	t.Logf("recursion: %.4f, moved by 8: %.4f, by 9: %.4f", rms(Filter(recB, recA, x), 0),
-		rms(Filter(recB, recA, x), 8), rms(Filter(recB, recA, x), 9))
+	near(t, "record", rms(x, 0), 0.386, 5e-4)
+	near(t, "third", rms(Filter(third, nil, x)[1:], 0), 0.217, 5e-4)
+	near(t, "hann", rms(Filter(hann, nil, x)[1:], 0), 0.229, 5e-4)
+	near(t, "recursion", rms(Filter(recB, recA, x), 0), 0.350, 5e-4)
+	near(t, "recursion moved by 8", rms(Filter(recB, recA, x), 8), 0.128, 5e-4)
 }
 
 // The Barker code has the autocorrelation 13 at 0 and at most 1 in size elsewhere, which is 11.14 dB of gain.
@@ -141,10 +139,11 @@ func TestBarker(t *testing.T) {
 		near(t, "side", r[k], float64((k+1)%2), 0)
 	}
 	near(t, "gain in dB", 10*math.Log10(13), 11.14, 5e-3)
-	codes := LowSides(13)
-	t.Logf("%d of %d sequences of 13 signs: %013b", len(codes), 1<<13, codes)
-	for n := 2; n <= 16; n++ {
-		t.Logf("n = %d: %d", n, len(LowSides(n)))
+	counts := []int{4, 4, 8, 4, 0, 4, 0, 0, 0, 4, 0, 4, 0, 0, 0}
+	for i, want := range counts {
+		if got := len(LowSides(i + 2)); got != want {
+			t.Errorf("%d codes of length %d, want %d", got, i+2, want)
+		}
 	}
 }
 
@@ -166,12 +165,12 @@ func TestFind(t *testing.T) {
 			second = math.Max(second, math.Abs(v))
 		}
 	}
-	t.Logf("seed 1: k = %d, size %.4f, peak %.3f, second %.3f", k, size, c[k], second)
-	for seed := uint64(1); seed <= 12; seed++ {
-		y := put(NewRand(seed), Barker13)
-		k, size := Find(y, Barker13)
-		t.Logf("seed %d: %d %.3f", seed, k, size)
+	if k != 90 {
+		t.Errorf("found at %d", k)
 	}
+	near(t, "peak of the search", c[k], 16.23, 5e-3)
+	near(t, "second value", second, 9.42, 5e-3)
+	near(t, "size", size, 1.25, 5e-3)
 	r := NewRand(1)
 	code, pulse := 0, 0
 	const runs = 5000
@@ -183,7 +182,8 @@ func TestFind(t *testing.T) {
 			pulse++
 		}
 	}
-	t.Logf("found: code %.4f, pulse %.4f", float64(code)/runs, float64(pulse)/runs)
+	near(t, "share found with the code", float64(code)/runs, 0.794, 5e-4)
+	near(t, "share found with one pulse", float64(pulse)/runs, 0.051, 5e-4)
 }
 
 // The recursion of the circuit agrees with the exact solution, the sum of the charging curves of the single steps.
@@ -205,11 +205,8 @@ func TestCircuit(t *testing.T) {
 	near(t, "corner", f, 159.155, 5e-4)
 	near(t, "gain at the corner", DB(1/cmplx.Abs(complex(1, 2*math.Pi*RC*f))), -3.0103, 1e-4)
 	a := math.Exp(-T / RC)
-	for _, f := range []float64{f, 440, 1000, 4000} {
-		w := 2 * math.Pi * f / 8000
-		t.Logf("%.3f Hz: circuit %.4f dB, recursion %.4f dB", f, DB(1/cmplx.Abs(complex(1, 2*math.Pi*RC*f))),
-			DB(cmplx.Abs(Response([]float64{1 - a}, []float64{a}, w))))
-	}
+	near(t, "circuit at 4000 Hz", DB(1/cmplx.Abs(complex(1, 2*math.Pi*RC*4000))), -28.01, 5e-3)
+	near(t, "recursion at 4000 Hz", DB(cmplx.Abs(Response([]float64{1 - a}, []float64{a}, math.Pi))), -24.09, 5e-3)
 }
 
 // The filter 0.8ⁿcos(πn/3) has the sum of sizes 1.72/0.488 and a smaller largest gain.
@@ -227,7 +224,8 @@ func TestWorstInput(t *testing.T) {
 			g, at = v, w
 		}
 	}
-	t.Logf("‖h‖₁ = %.5f, largest gain %.5f at %.4f", s, g, at)
+	near(t, "largest gain", g, 2.793, 5e-4)
+	near(t, "place of the largest gain", at, 1.056, 1e-3)
 }
 
 // The Hilbert filter cut at N has a gain that tends to 1 away from 0 and π, and the sum of sizes grows like a logarithm.
@@ -246,6 +244,10 @@ func TestHilbert(t *testing.T) {
 			}
 			top = math.Max(top, v)
 		}
-		t.Logf("N = %d: sum of sizes %.4f, gain at π/2 %.5f, largest %.5f", N, s, g, top)
+		if sum := map[int]float64{31: 3.02, 127: 3.90}[N]; sum != 0 {
+			near(t, "sum of sizes", s, sum, 5e-3)
+			near(t, "largest gain", top, 1.18, 5e-3)
+		}
+		near(t, "gain at π/2", g, 1, 1/float64(N))
 	}
 }
