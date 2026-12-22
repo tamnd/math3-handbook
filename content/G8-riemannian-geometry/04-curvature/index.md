@@ -10,7 +10,7 @@ The numbers that describe a metric at one point. (a) For $n = 2, 3, 4$: the valu
 
 For $n = 2$ one number remains, and it is the Gauss curvature. For $n = 3$ there are $6$ numbers, and for $n = 4$ there are $20$. They are the components of a tensor.
 
-Section 4.2 finds this tensor. Section 4.3 gives a number to each plane in a tangent space, and Section 4.4 takes averages. Sections 4.5 and 4.6 read the curvature from small balls and from surfaces inside the manifold. Sections 4.7 and 4.8 compute it. Section 4.9 proves the theorem of Gauss and Bonnet for each compact surface with a metric.
+Sections 4.2 to 4.4 find this tensor, its values on planes and its averages. Sections 4.5 and 4.6 read it from small balls and from submanifolds. Sections 4.7 and 4.8 compute it, and Section 4.9 proves the theorem of Gauss and Bonnet.
 
 ## Goals
 

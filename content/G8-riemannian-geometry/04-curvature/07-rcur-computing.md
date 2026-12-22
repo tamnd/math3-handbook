@@ -106,7 +106,7 @@ func Riemann(g Metric, x []float64) (h, inv [][]float64, R [][][][]float64) {
 }
 ```
 
-The function `Ricci` of the package takes the traces. In the tests, for $20$ random metrics in dimension $4$ the symmetries of @prop:rcur-symmetries hold up to $2 \cdot 10^{-16}$. The three models give $1$, $0$ and $-1$ up to $10^{-10}$, and @prop:rcur-warped and @prop:rcur-conformal agree with the direct computation.
+In the tests, for $20$ random metrics in dimension $4$ the symmetries of @prop:rcur-symmetries hold up to $2 \cdot 10^{-16}$. The three models give $1$, $0$ and $-1$ up to $10^{-10}$, and @prop:rcur-warped and @prop:rcur-conformal agree with the direct computation.
 
 ::: check chk:rcur-computing
 1. For which $f > 0$ does $dr^2 + f(r)^2 ds^2$ on $I \times S^{n-1}$ have $K(\partial_r, X) = 0$ for all $X$?

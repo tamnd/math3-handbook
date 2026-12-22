@@ -2,7 +2,7 @@
 title: Gauss and Bonnet for every metric
 ---
 
-Let $M$ be a compact surface with a Riemannian metric, connected or not. It need not lie in $\mathbb{R}^3$. Let $dA$ be its area measure and $\chi(M) = V - E + F$, computed from a smooth triangulation (@thm:pou-triangulation). G3 proved $\int K \, dA = 2\pi \chi$ for surfaces in $\mathbb{R}^3$. The proof here uses a vector field, which is only continuous. The index of an isolated zero is the winding number of @def:ggb-index.
+Let $M$ be a compact surface with a Riemannian metric, connected or not. Let $dA$ be its area measure and $\chi(M) = V - E + F$, computed from a smooth triangulation (@thm:pou-triangulation). G3 proved $\int K \, dA = 2\pi \chi$ for surfaces in $\mathbb{R}^3$. The proof here uses a vector field, which is only continuous. The index of an isolated zero is the winding number of @def:ggb-index.
 
 ## The indices of a field
 
