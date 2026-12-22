@@ -87,6 +87,9 @@ func TestRightAngles(t *testing.T) {
 	a, b := Vec{math.Pi / 2, 0, 0}, Vec{0, math.Pi / 2, 0}
 	c := product(a, b)
 	same(t, "c", fmt.Sprintf("%.4f", c), "[1.2092 1.2092 1.2092]")
+	d := product(b, a)
+	same(t, "other order", fmt.Sprintf("%.4f", d), "[1.2092 1.2092 -1.2092]")
+	same(t, "between", fmt.Sprintf("%.2f", Norm(product(c, Comb(-1, d, 0, d)))*180/math.Pi), "120.00")
 	same(t, "sum", fmt.Sprintf("%.2f", Norm(Comb(1, a, 1, b))*180/math.Pi), "127.28")
 	z := Parts(Cross, a, b, 12)
 	for n, w := range map[int]string{2: "0.5120", 3: "0.0599", 6: "0.0040", 12: "0.000020"} {

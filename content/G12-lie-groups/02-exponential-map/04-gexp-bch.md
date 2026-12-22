@@ -46,7 +46,7 @@ Here $\ell(w) \cdot (w - 1)/\log w = 1$ is used as an identity of power series i
 The integral contains $X$, $Y$ and $\operatorname{ad}$, and nothing else of the group. The condition is sufficient, not necessary. For $\mathfrak{so}(3)$ it says that the two angles together are less than $\ln 2$, which is $39.7^\circ$. For matrices with the operator norm it is $|X| + |Y| < \frac{1}{2} \ln 2$.
 
 ::: figure fig:gexp-domain {fig=g12-gexp-domain width=0.8}
-The norms $(|X|, |Y|)$ for which the text proves convergence: below the outer line for a norm with $C = 1$, and below the inner line for a norm with $C = 2$. The dashed lines are the pairs for which the bound of @thm:gexp-dynkin for the error after degree $6$ is $0.1$ and $0.01$, for $C = 1$. The marked point is the pair of @ex:gexp-small-turns.
+The norms $(|X|, |Y|)$ for which the text proves convergence: below the outer line for a norm with $C = 1$, and below the inner line for a norm with $C = 2$. The dashed lines are the pairs for which the bound of @thm:gexp-dynkin for the error after degree $10$ is $0.1$ and $0.01$, for $C = 1$. The marked point is the pair of @ex:gexp-small-turns.
 :::
 
 ## Dynkin's series
