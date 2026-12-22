@@ -1,0 +1,13 @@
+key: geck2017
+type: article
+authors: [Meinolf Geck]
+title: On the construction of semisimple Lie algebras and Chevalley groups
+journal: Proceedings of the American Mathematical Society
+volume: 145
+number: 8
+year: 2017
+pages: 3233-3247
+doi: 10.1090/proc/13600
+url: https://arxiv.org/abs/1602.04583
+open: true
+note: Builds a semisimple Lie algebra over the complex numbers from its root system by explicit matrices, without a choice of signs and without free Lie algebras.
