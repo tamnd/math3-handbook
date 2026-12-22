@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.5pt" height="147.2pt" viewBox="0 0 283.5 147.2">
 <!-- figure t2-unth-boxes from figs/T2/t2-unth-boxes.py, function plot; fig:unth-boxes -->
-<metadata id="m3-figure">{"name": "t2-unth-boxes", "source": "figs/T2/t2-unth-boxes.py", "function": "plot", "labels": ["fig:unth-boxes"], "sha256": "41f1f5e4a00f4b3d2f922d8d130131e6af7842eee3ab7a022310e4fa5cb65e07", "alt": "A slanted pattern of dots around the origin and three rectangles with the same center and the same area. The first is nearly a square, the second is longer and lower, and the third is long and thin. Each rectangle contains a marked dot."}</metadata>
+<metadata id="m3-figure">{"name": "t2-unth-boxes", "source": "figs/T2/t2-unth-boxes.py", "function": "plot", "labels": ["fig:unth-boxes"], "sha256": "c7a17b211ec270d090509d07644154d79255012498e4782ae6b5f65405f0b426", "alt": "A slanted pattern of dots around the origin and three rectangles with the same center and the same area. The first is nearly a square, the second is longer and lower, and the third is long and thin. Each rectangle contains a marked dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,17 +85,17 @@
 <use xlink:href="#glyph-1-0" x="155.067" y="56.599"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="173.751" y="104.083"/>
+<use xlink:href="#glyph-1-0" x="194.879" y="102.617"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="179.197" y="104.083"/>
+<use xlink:href="#glyph-1-1" x="200.325" y="102.617"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="186.097" y="104.697"/>
+<use xlink:href="#glyph-1-2" x="207.226" y="103.231"/>
 </g>
-<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -56.81 79.7 L -53.11 79.7 " transform="matrix(0.995, 0, 0, -0.995, 247.418, 176.888)"/>
+<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -56.81 79.7 L -53.11 79.7 " transform="matrix(0.995, 0, 0, -0.995, 268.546, 175.422)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="190.909" y="104.083"/>
+<use xlink:href="#glyph-1-3" x="212.037" y="102.617"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="237.712" y="71.799"/>

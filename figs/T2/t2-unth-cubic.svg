@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.53pt" height="229.81pt" viewBox="0 0 261.53 229.81">
 <!-- figure t2-unth-cubic from figs/T2/t2-unth-cubic.py, function plot; fig:unth-cubic -->
-<metadata id="m3-figure">{"name": "t2-unth-cubic", "source": "figs/T2/t2-unth-cubic.py", "function": "plot", "labels": ["fig:unth-cubic"], "sha256": "4ae48ee9fe926735b1b7066d775530c6e740a11f02e0f69045f49bc23ebe21a2", "alt": "On the left a vertical line with five evenly spaced points for the exponents -2 to 2. On the right the complex plane with five points on circles around 0. The points turn around 0 and lie nearer to 0 for larger exponents."}</metadata>
+<metadata id="m3-figure">{"name": "t2-unth-cubic", "source": "figs/T2/t2-unth-cubic.py", "function": "plot", "labels": ["fig:unth-cubic"], "sha256": "573a4fe11492b4038699547dfc70d6ab777636271c1aff69847d99aae869791b", "alt": "On the left a vertical line with five evenly spaced points for the exponents -2 to 2. On the right the complex plane with five points on circles around 0. The points turn around 0 and lie nearer to 0 for larger exponents."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,6 +130,6 @@
 <use xlink:href="#glyph-0-1" x="173.71" y="118.835"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="130.206" y="124.613"/>
+<use xlink:href="#glyph-0-0" x="125.085" y="136.514"/>
 </g>
 </svg>

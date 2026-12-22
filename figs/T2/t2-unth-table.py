@@ -14,7 +14,7 @@ ROWS = [  # signature, generator field, polynomial with the leading coefficient 
     ((3, 0), r"\mathbb{Q}(a)", (1, 1, -2, -1)),
     ((1, 1), r"\mathbb{Q}(\sqrt[3]2)", (1, 0, 0, -2)),
     ((4, 0), r"\mathbb{Q}(\sqrt2, \sqrt3)", (1, 0, -10, 0, 1)),
-    ((2, 1), r"\mathbb{Q}(\sqrt[4]2)", (1, 0, 0, 0, -2)),
+    ((2, 1), r"\mathbb{Q}(\sqrt[4\,]2)", (1, 0, 0, 0, -2)),
     ((0, 2), r"\mathbb{Q}(\zeta_5)", (1, 1, 1, 1, 1)),
 ]
 for (r1, r2), _, f in ROWS:

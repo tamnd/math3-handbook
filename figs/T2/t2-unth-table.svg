@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.25pt" height="210.54pt" viewBox="0 0 271.25 210.54">
 <!-- figure t2-unth-table from figs/T2/t2-unth-table.py, function plot; fig:unth-table -->
-<metadata id="m3-figure">{"name": "t2-unth-table", "source": "figs/T2/t2-unth-table.py", "function": "plot", "labels": ["fig:unth-table"], "sha256": "cb55c636d615c286be6206754fe782baadd96c798566a81514c2663d39239538", "alt": "A table with eight rows, one for each signature of degree 1 to 4. Each row has a field, one filled dot for each real embedding, one circle for each complex pair, and the rank. The ranks are 0, 1, 0, 2, 1, 3, 2 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "t2-unth-table", "source": "figs/T2/t2-unth-table.py", "function": "plot", "labels": ["fig:unth-table"], "sha256": "61ff6e540b35fc2bd340af716e11bc730baff1ac376c6f0f77a1e9ff5a4c48aa", "alt": "A table with eight rows, one for each signature of degree 1 to 4. Each row has a field, one filled dot for each real embedding, one circle for each complex pair, and the rank. The ranks are 0, 1, 0, 2, 1, 3, 2 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -262,19 +262,19 @@
 <use xlink:href="#glyph-1-8" x="246.41" y="156.836"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="75.635" y="181.242"/>
-<use xlink:href="#glyph-1-4" x="81.215" y="181.242"/>
+<use xlink:href="#glyph-1-1" x="75.221" y="181.242"/>
+<use xlink:href="#glyph-1-4" x="80.801" y="181.242"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="84.889" y="178.15"/>
+<use xlink:href="#glyph-2-1" x="84.475" y="178.15"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="83.423" y="181.858"/>
+<use xlink:href="#glyph-1-5" x="83.837" y="181.858"/>
 </g>
-<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -61.42 76.95 L -57.71 76.95 " transform="matrix(0.997, 0, 0, -0.997, 149.498, 251.5)"/>
+<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -60.59 76.95 L -56.88 76.95 " transform="matrix(0.997, 0, 0, -0.997, 149.084, 251.5)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="88.248" y="181.242"/>
-<use xlink:href="#glyph-1-6" x="91.944" y="181.242"/>
+<use xlink:href="#glyph-1-3" x="88.662" y="181.242"/>
+<use xlink:href="#glyph-1-6" x="92.358" y="181.242"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="246.41" y="181.009"/>
