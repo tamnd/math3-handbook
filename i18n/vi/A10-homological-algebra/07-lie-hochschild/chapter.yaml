@@ -1,0 +1,9 @@
+title: "Đối đồng điều của đại số Lie và đối đồng điều Hochschild"
+budget: 30
+concepts: [lie-algebra-cohomology, chevalley-eilenberg-complex, whitehead-lemmas, enveloping-algebra-associative, hochschild-cohomology, derivation-into-module, separable-algebra, square-zero-extension, first-order-deformation, obstruction-class, hochschild-homology]
+figures: [a10-lieh-opening, a10-lieh-complex, a10-lieh-extension, a10-lieh-heisenberg, a10-lieh-casimir, a10-lieh-table, a10-lieh-associativity, a10-lieh-wedderburn, a10-lieh-koszul]
+sources: [weibel1994, weibel1999, whitehead1936, whitehead1937, chevalleyeilenberg1948, levi1905, wedderburn1908, jacobson1962, hochschild1945, gerstenhaber1964, hochschildkostantrosenberg1962, loday1998, kontsevich2003, buchweitzgreenmadsensolberg2005, maschke1899, mathlib2026]
+source: content/A10-homological-algebra/07-lie-hochschild/chapter.yaml
+source_hash: "4a7f1c34"
+translator: agent
+reviewed_by: ""
