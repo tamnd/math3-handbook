@@ -222,9 +222,8 @@ func TestRandom(t *testing.T) {
 			}
 		}
 	}
-	t.Logf("complexes with d_r not 0 in one of the sequences: %v", count)
-	if count[2] < 10 || count[3] == 0 {
-		t.Errorf("the random complexes are too simple: %v", count)
+	if count[2] != 58 || count[3] != 16 {
+		t.Errorf("complexes with d_r not 0 in one of the sequences: %v", count)
 	}
 }
 
