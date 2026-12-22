@@ -8,7 +8,7 @@ title: The dual group
 A character of an LCA group $G$ is a continuous homomorphism $\chi \colon G \to \mathbb{T}$. As a function with complex values it is continuous and satisfies @eq:pont-wave.
 :::
 
-On a finite group every homomorphism is continuous, and these are the characters of A5 and of Chapter 9. The group $\mathbb{R}$ also has homomorphisms into $\mathbb{T}$ that are not continuous (@exr:pont-dual-examples).
+On a finite group every homomorphism is continuous, and these are the characters of A5 and of @def:fagr-character. The group $\mathbb{R}$ also has homomorphisms into $\mathbb{T}$ that are not continuous (@exr:pont-dual-examples).
 
 The product $(\chi \psi)(x) = \chi(x) \psi(x)$ of two characters is a character. The constant function $1$ is the neutral element, and the inverse of $\chi$ is $\overline{\chi}$. So the characters form an abelian group, and we give it a topology. For a compact set $K \subseteq G$ and $\varepsilon > 0$ let
 $$ W(K, \varepsilon) = \{ \chi : |\chi(x) - 1| < \varepsilon \text{ for all } x \in K \} . $$ {#eq:pont-neighbourhood}

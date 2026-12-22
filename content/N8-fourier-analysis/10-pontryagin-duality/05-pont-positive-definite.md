@@ -78,7 +78,7 @@ The theorem holds for every LCA group $G$. A continuous function is positive def
 
 ## A test on a finite group
 
-On $\mathbb{Z}/N\mathbb{Z}$ the theorem becomes a computation. Let $Z(l) = \sum_j z_j e^{2\pi i jl/N}$. The inversion formula of Chapter 9 gives
+On $\mathbb{Z}/N\mathbb{Z}$ the theorem becomes a computation. Let $Z(l) = \sum_j z_j e^{2\pi i jl/N}$. The inversion formula @eq:fagr-inversion gives
 $$ \sum_{j, k} f(j - k) \, z_j \overline{z_k} = \frac1N \sum_{l=0}^{N-1} \hat f(l) \, |Z(l)|^2 , \qquad \hat f(l) = \sum_j f(j) e^{-2\pi i jl/N} . $$ {#eq:pont-finite-positive}
 Since $z \mapsto Z$ is a bijection of $\mathbb{C}^N$, $f$ is positive definite if and only if $\hat f(l) \ge 0$ for every $l$.
 

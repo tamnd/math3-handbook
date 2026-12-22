@@ -39,7 +39,7 @@ Let $G$ be an LCA group.
 
 On a compact group the characters are orthogonal. Let the Haar measure have total mass $1$. If $\chi \ne 1$, choose $h$ with $\chi(h) \ne 1$. By invariance $\int \chi(x) \, dx = \chi(h) \int \chi(x) \, dx$, so
 $$ \int_G \chi(x) \, \overline{\psi(x)} \, dx = \begin{cases} 1 , & \chi = \psi , \\ 0 , & \chi \ne \psi . \end{cases} $$ {#eq:pont-orthogonal}
-This gives the orthonormal system $e_n$ on $\mathbb{T}$ and the orthogonality relations of Chapter 9.
+This gives the orthonormal system $e_n$ on $\mathbb{T}$ and the orthogonality relations of @thm:fagr-orthogonality.
 
 ## Products
 
@@ -57,7 +57,7 @@ So the dual of $\mathbb{R}^n$ is $\mathbb{R}^n$ with the characters $e^{2\pi i x
 Left: the torus $\mathbb{T}^2$, drawn as the square $[0, 2\pi)^2$ with opposite sides glued, and the lines on which the character $e^{i(2\theta_1 + \theta_2)}$ has the value $1$. Right: its dual $\mathbb{Z}^2$ with the point $(2, 1)$ of this character. The arrows have the direction $(2, 1)$, perpendicular to the lines.
 :::
 
-A finite abelian group $G$ is a product of cyclic groups, so $\hat G$ is isomorphic to $G$, as in Chapter 9.
+A finite abelian group $G$ is a product of cyclic groups, so $\hat G$ is isomorphic to $G$ by @prop:fagr-product.
 
 ::: algorithm alg:pont-characters (The characters of a finite product of cyclic groups)
 1. input: the orders $n_1, \dots, n_r$ and an element $x = (x_1, \dots, x_r)$.

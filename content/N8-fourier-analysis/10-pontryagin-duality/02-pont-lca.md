@@ -75,7 +75,7 @@ for every $x$. Both functions on the left vanish outside $A + B$, since $y_j \in
 3. If $G$ is discrete with the mass $m$ at each point, then $\frac1m$ at $0$ and $0$ elsewhere is a unit. Suppose now that $G$ is not discrete and that $u$ is a unit. Points have measure $0$, so by regularity there is an open $V \ni 0$ with $\int_V |u| < 1$. By @thm:rmk-urysohn-lch there is a continuous $g$ with $g(0) = 1$, $0 \le g \le 1$ and compact support in $V \cap (-V)$. By part 2, $u * g = g$ everywhere, but $|(u * g)(0)| = \big| \int u(y) g(-y) \, dy \big| \le \int_V |u| < 1$, a contradiction.
 :::
 
-When $G$ has a countable base, Fubini's theorem applies, and $f * g$ is given by the integral for almost every $x$, as in N6. On $\mathbb{T}$ the measure $\frac{d\theta}{2\pi}$ gives the convolution of Chapter 1. On $\mathbb{Z}/N\mathbb{Z}$ with counting measure $f * g$ is a sum, so it is $N$ times the convolution of Chapter 9, which is a mean.
+When $G$ has a countable base, Fubini's theorem applies, and $f * g$ is given by the integral for almost every $x$, as in N6. On $\mathbb{T}$ the measure $\frac{d\theta}{2\pi}$ gives the convolution of Chapter 1. On $\mathbb{Z}/N\mathbb{Z}$ with counting measure $f * g$ is a sum, so it is $N$ times the convolution of @def:fagr-convolution, which is a mean.
 
 ::: check chk:pont-lca
 1. Which of the groups $\mathbb{Z}$, $\mathbb{T}^2$, $\mathbb{R} \times \mathbb{Z}/2\mathbb{Z}$ are compact, and which are discrete?

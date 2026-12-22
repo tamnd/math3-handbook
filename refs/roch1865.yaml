@@ -1,0 +1,11 @@
+key: roch1865
+type: article
+authors: [Gustav Roch]
+title: Ueber die Anzahl der willkürlichen Constanten in algebraischen Functionen
+journal: Journal für die reine und angewandte Mathematik
+volume: 64
+year: 1865
+pages: 372-376
+doi: 10.1515/crll.1865.64.372
+open: false
+note: In German. Counts the constants in the functions with given poles and adds to the inequality of Riemann the term that makes it an equation, the Riemann-Roch theorem.

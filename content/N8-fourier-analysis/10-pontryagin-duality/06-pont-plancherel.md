@@ -35,7 +35,7 @@ In general one starts from Bochner's theorem on $G$. For $f \in C_c(G)$ it gives
 
 ## The factors in the four cases
 
-@fig:pont-scalings shows the pairs of measures. For $\mathbb{R}$ with the characters written as $e^{ix\xi}$ the dual measure is $\frac{d\xi}{2\pi}$, since $\xi$ is then $2\pi$ times our coordinate. If $\mathbb{Z}/N\mathbb{Z}$ has total mass $1$, then $\hat f$ is the mean of Chapter 9, and the dual measure is counting measure. So the inversion formula of Chapter 9 has no factor.
+@fig:pont-scalings shows the pairs of measures. For $\mathbb{R}$ with the characters written as $e^{ix\xi}$ the dual measure is $\frac{d\xi}{2\pi}$, since $\xi$ is then $2\pi$ times our coordinate. If $\mathbb{Z}/N\mathbb{Z}$ has total mass $1$, then $\hat f$ is the mean @eq:fagr-transform, and the dual measure is counting measure. So the inversion formula @eq:fagr-inversion has no factor.
 
 ::: figure fig:pont-scalings {fig=n8-pont-scalings width=0.95}
 Haar measures and their duals. Each bar gives the mass of a point of a discrete group, or the density with respect to $dx$, $d\theta$ or $d\xi$. Left: the measures of the groups, the last one with total mass $1$. Right: the dual measures in the same order.

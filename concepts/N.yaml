@@ -8961,3 +8961,198 @@
   home: N8/10-pontryagin-duality/07-pont-duality
   prerequisites: [dual-group, circle-group]
   mathlib: none
+
+- id: finite-abelian-character
+  term:
+    en: character of a finite abelian group
+    vi: đặc trưng của nhóm abel hữu hạn
+  forms:
+    en: [characters of a finite abelian group]
+    vi: [các đặc trưng của nhóm abel hữu hạn]
+  home: N8/09-finite-abelian-groups/02-fagr-characters
+  prerequisites: [root-of-unity]
+  mathlib: AddChar
+- id: finite-dual-group
+  term:
+    en: dual of a finite abelian group
+    vi: nhóm đối ngẫu của nhóm abel hữu hạn
+  forms:
+    en: [duals of finite abelian groups, dual group of a finite abelian group, dual groups of finite abelian groups]
+    vi: [các nhóm đối ngẫu của nhóm abel hữu hạn]
+  home: N8/09-finite-abelian-groups/03-fagr-fourier
+  prerequisites: [finite-abelian-character]
+  mathlib: none
+- id: fourier-transform-finite-abelian
+  term:
+    en: Fourier transform on finite abelian groups
+    vi: biến đổi Fourier trên nhóm abel hữu hạn
+  forms:
+    en: [Fourier transform on a finite abelian group, Fourier transforms on finite abelian groups]
+    vi: [các biến đổi Fourier trên nhóm abel hữu hạn]
+  home: N8/09-finite-abelian-groups/03-fagr-fourier
+  prerequisites: [finite-abelian-character, finite-dual-group]
+  mathlib: none
+- id: dirichlet-character
+  term:
+    en: Dirichlet character
+    vi: đặc trưng Dirichlet
+  forms:
+    en: [Dirichlet characters]
+    vi: [các đặc trưng Dirichlet]
+  home: N8/09-finite-abelian-groups/04-fagr-dirichlet
+  prerequisites: [finite-abelian-character]
+  mathlib: DirichletCharacter
+- id: walsh-hadamard-transform
+  term:
+    en: Walsh-Hadamard transform
+    vi: biến đổi Walsh-Hadamard
+  forms:
+    en: [Walsh-Hadamard transforms]
+    vi: [các biến đổi Walsh-Hadamard]
+  home: N8/09-finite-abelian-groups/05-fagr-uses
+  prerequisites: [fourier-transform-finite-abelian]
+  mathlib: none
+- id: cooley-tukey-algorithm
+  term:
+    en: Cooley-Tukey algorithm
+    vi: thuật toán Cooley-Tukey
+  forms:
+    en: [Cooley-Tukey algorithms]
+    vi: [các thuật toán Cooley-Tukey]
+  home: N8/09-finite-abelian-groups/06-fagr-fft
+  prerequisites: [discrete-fourier-transform]
+  mathlib: none
+
+- id: seminorm
+  term:
+    en: seminorm
+    vi: nửa chuẩn
+  forms:
+    en: [seminorms]
+    vi: [các nửa chuẩn]
+  home: N7/12-schwartz-distributions/02-lcvx-seminorms
+  prerequisites: [vector-space, normed-space]
+  mathlib: Seminorm
+- id: topological-vector-space
+  term:
+    en: topological vector space
+    vi: không gian vectơ tôpô
+  forms:
+    en: [topological vector spaces]
+    vi: [các không gian vectơ tôpô]
+  home: N7/12-schwartz-distributions/02-lcvx-seminorms
+  prerequisites: [vector-space, topological-space, hausdorff-space]
+- id: locally-convex-space
+  term:
+    en: locally convex space
+    vi: không gian lồi địa phương
+  forms:
+    en: [locally convex spaces]
+    vi: [các không gian lồi địa phương]
+  home: N7/12-schwartz-distributions/02-lcvx-seminorms
+  prerequisites: [seminorm, topological-vector-space]
+  mathlib: LocallyConvexSpace
+- id: frechet-space
+  term:
+    en: Fréchet space
+    vi: không gian Fréchet
+  forms:
+    en: [Fréchet spaces]
+    vi: [các không gian Fréchet]
+  home: N7/12-schwartz-distributions/03-lcvx-frechet
+  prerequisites: [locally-convex-space, complete-metric-space]
+- id: smooth-test-function
+  term:
+    en: smooth function with compact support
+    vi: hàm trơn có giá compact
+  forms:
+    en: [smooth functions with compact support]
+    vi: [các hàm trơn có giá compact]
+  home: N7/12-schwartz-distributions/04-lcvx-test-functions
+  prerequisites: [smooth-function, function-support]
+  mathlib: TestFunction
+- id: test-function-space
+  term:
+    en: space of test functions
+    vi: không gian các hàm thử
+  forms:
+    en: [spaces of test functions]
+    vi: [các không gian hàm thử]
+  home: N7/12-schwartz-distributions/04-lcvx-test-functions
+  prerequisites: [smooth-test-function, frechet-space, uniform-convergence]
+  mathlib: TestFunction
+- id: schwartz-distribution
+  term:
+    en: Schwartz distribution
+    vi: phân bố Schwartz
+  forms:
+    en: [Schwartz distributions]
+    vi: [các phân bố Schwartz]
+  home: N7/12-schwartz-distributions/05-lcvx-distributions
+  prerequisites: [test-function-space, linear-functional]
+  mathlib: Distribution
+- id: dirac-delta-distribution
+  term:
+    en: Dirac delta distribution
+    vi: phân bố delta Dirac
+  forms:
+    en: [Dirac delta distributions]
+    vi: [các phân bố delta Dirac]
+  home: N7/12-schwartz-distributions/05-lcvx-distributions
+  prerequisites: [schwartz-distribution, dirac-measure]
+  mathlib: Distribution.delta
+- id: principal-value-distribution
+  term:
+    en: principal value of 1/x
+    vi: giá trị chính của 1/x
+  forms:
+    en: [principal value distribution]
+    vi: [phân bố giá trị chính]
+  home: N7/12-schwartz-distributions/05-lcvx-distributions
+  prerequisites: [schwartz-distribution, improper-integral]
+- id: order-of-distribution
+  term:
+    en: order of a distribution
+    vi: cấp của phân bố
+  forms:
+    en: [orders of distributions]
+    vi: [cấp của các phân bố]
+  home: N7/12-schwartz-distributions/05-lcvx-distributions
+  prerequisites: [schwartz-distribution]
+- id: support-of-distribution
+  term:
+    en: support of a distribution
+    vi: giá của phân bố
+  forms:
+    en: [supports of distributions]
+    vi: [giá của các phân bố]
+  home: N7/12-schwartz-distributions/05-lcvx-distributions
+  prerequisites: [schwartz-distribution, function-support]
+- id: distributional-derivative
+  term:
+    en: derivative of a distribution
+    vi: đạo hàm của phân bố
+  forms:
+    en: [derivatives of distributions, distributional derivative]
+    vi: [đạo hàm của các phân bố, đạo hàm theo nghĩa phân bố]
+  home: N7/12-schwartz-distributions/06-lcvx-derivatives
+  prerequisites: [schwartz-distribution, partial-derivative]
+  mathlib: Distribution.lineDerivCLM
+- id: distribution-convergence
+  term:
+    en: convergence of distributions
+    vi: sự hội tụ của các phân bố
+  forms:
+    en: [convergence in the sense of distributions]
+    vi: [hội tụ theo nghĩa phân bố]
+  home: N7/12-schwartz-distributions/06-lcvx-derivatives
+  prerequisites: [schwartz-distribution]
+- id: pde-fundamental-solution
+  term:
+    en: fundamental solution of a differential operator
+    vi: nghiệm cơ bản của toán tử vi phân
+  forms:
+    en: [fundamental solutions of differential operators]
+    vi: [các nghiệm cơ bản của toán tử vi phân]
+  home: N7/12-schwartz-distributions/07-lcvx-fundamental
+  prerequisites: [distributional-derivative, dirac-delta-distribution]
