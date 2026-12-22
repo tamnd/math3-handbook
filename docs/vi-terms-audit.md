@@ -1168,6 +1168,18 @@ P4 Chapter 12 (martingales in continuous time) chose these words. The registry g
 | transience (of Brownian motion); annulus | tính tạm thời; hình vành khăn |
 | exit point; regular boundary point | điểm thoát; điểm biên chính quy |
 
+P4 Chapter 13 (Donsker's invariance principle) chose these words. The registry gives nguyên lý bất biến Donsker, phép nhúng Skorokhod and luật logarit lặp. The mapping theorem of weak convergence is định lý ánh xạ liên tục; the mapping theorem of Chapter 5, on Poisson processes, is định lý ánh xạ. A logarithmic scale is thang lôgarit, as in the other volumes.
+
+| English | Vietnamese |
+|---|---|
+| rescaled walk; polygon; edge (of its graph) | bước ngẫu nhiên co giãn; đường gấp khúc; đoạn |
+| functional; uniformly small modulus | phiếm hàm; môđun nhỏ đều |
+| rise (of a walk); look (at the data) | đoạn đi lên; lần nhìn |
+| empirical process; confidence band | quá trình thực nghiệm; dải tin cậy |
+| jointly normal; invariant under rotations; sector | có phân phối chuẩn đồng thời; bất biến dưới các phép quay; hình quạt |
+| absolutely continuous path; trapezoid rule | quỹ đạo liên tục tuyệt đối; quy tắc hình thang |
+| behind (in a game); reading task | bị dẫn; bài tập đọc tài liệu |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
@@ -3398,9 +3410,34 @@ N9 Chapter 9 (the Hamilton-Jacobi equation) chose these words. The registry give
 | corner that points up; corner that points down | điểm gãy hướng lên; điểm gãy hướng xuống |
 | fast sweeping; Hopf-Lax solution | phương pháp quét nhanh; nghiệm Hopf-Lax |
 | Snell's law of refraction; Young's inequality; Rademacher's theorem | định luật khúc xạ Snell; bất đẳng thức Young; định lý Rademacher |
+
+N9 Chapter 10 (conservation laws) chose these words. The registry gives luật bảo toàn vô hướng, phương trình Burgers, nghiệm tích phân, điều kiện Rankine-Hugoniot, sóng loãng, điều kiện entropy, sóng xung kích, nghiệm entropy, công thức Lax-Oleinik, bài toán Riemann, phép biến đổi Cole-Hopf and lược đồ Godunov. A flux is thông lượng and the data are dữ kiện, as in the earlier N9 chapters; a transport equation is phương trình vận chuyển, as in the registry.
+
+| English | Vietnamese |
+|---|---|
+| weak solution; jump; fan; breaking time | nghiệm yếu; bước nhảy; quạt; thời điểm vỡ |
+| strictly convex; uniformly convex; strictly concave | lồi ngặt; lồi đều; lõm ngặt |
+| contraction theorem; doubling variables; one-sided bound | định lý co; nhân đôi biến; chặn một phía |
+| viscosity; vanishing viscosity; traveling wave; N-wave | độ nhớt; độ nhớt triệt tiêu; sóng chạy; sóng N |
+| conservative scheme; monotone scheme; cell; chord | lược đồ bảo toàn; lược đồ đơn điệu; ô; dây cung |
+| traffic flow; traffic light; queue; density | dòng giao thông; đèn giao thông; hàng xe; mật độ |
+| gas dynamics; momentum | động lực học chất khí; động lượng |
+
+N9 Chapter 11 (the Fourier transform method and fundamental solutions) chose these words. The registry gives nghiệm cơ bản tiến, phương trình Helmholtz, điều kiện bức xạ Sommerfeld, định lý Malgrange-Ehrenpreis, toán tử hypoelliptic, hệ thức tán sắc and phương trình Klein-Gordon. A parametrix stays parametrix. The dual variables of the transform are biến đối ngẫu.
+
+| English | Vietnamese |
+|---|---|
+| symbol (of an operator); transpose; reflected distribution; total mass | ký hiệu; chuyển vị; phân bố phản xạ; khối lượng toàn phần |
+| flash (of heat); wave kernel; solid cone | chớp nhiệt; nhân sóng; nón đặc |
+| forward solution; backward solution | nghiệm tiến; nghiệm lùi |
+| outgoing wave; incoming wave; outgoing solution | sóng đi ra; sóng đi vào; nghiệm đi ra |
+| wave number; wave vector; wave length; crest | số sóng; vectơ sóng; bước sóng; đỉnh sóng |
+| phase speed; group velocity; dispersion | tốc độ pha; vận tốc nhóm; sự tán sắc |
+| periodic solver; copies (by a period) | chương trình giải tuần hoàn; bản tịnh tiến |
+
 ### 5.18 Algebraic geometry (G7)
 
-G7 Chapters 1 to 4 chose these words. The volume writes afin, as P3 Chapter 8 does.
+G7 Chapters 1 to 7 chose these words. The volume writes afin, as P3 Chapter 8 does.
 
 | English | Vietnamese |
 |---|---|
@@ -3453,3 +3490,44 @@ G7 Chapters 1 to 4 chose these words. The volume writes afin, as P3 Chapter 8 do
 | separating transcendence basis; perfect field | cơ sở siêu việt tách; trường hoàn chỉnh |
 | lying over; height (of a prime) | tính nằm trên; độ cao |
 | strictly upper triangular; leading coefficient; monic | tam giác trên chặt; hệ số cao nhất; monic |
+| tangent space; projective tangent space; linear part | không gian tiếp xúc; không gian tiếp xúc xạ ảnh; phần tuyến tính |
+| order (of a zero, a function, a power series); order of contact | cấp; cấp tiếp xúc. The word bậc is only for the degree |
+| smooth point; singular point; singular locus | điểm trơn; điểm kỳ dị (with y); tập các điểm kỳ dị |
+| derivation at p; differential; local parameters | phép đạo hàm tại p; vi phân; các tham số địa phương |
+| to meet transversally; transversal intersection | cắt nhau hoành; giao hoành |
+| dual projective space; dual variety; biduality | không gian xạ ảnh đối ngẫu; đa tạp đối ngẫu; song đối ngẫu |
+| generic smoothness; resolution of singularities | tính trơn tổng quát; giải kỳ dị |
+| multiplicity; simple, double, triple, fourfold point | bội; điểm đơn, điểm kép, điểm bội ba, điểm bội bốn |
+| ordinary multiple point; tacnode; branch; lowest part | điểm bội thường; điểm tự tiếp xúc; nhánh; phần thấp nhất |
+| formal equivalence; formal change of coordinates | tương đương hình thức; phép đổi tọa độ hình thức |
+| completing the square; normal form | bổ sung thành bình phương; dạng chuẩn |
+| flex; bitangent; Hessian curve | điểm uốn; tiếp tuyến kép; đường cong Hesse |
+| discrete valuation ring; uniformizer | vành định giá rời rạc; phần tử đơn trị hóa |
+| linear system; pencil; base point | hệ tuyến tính; chùm; điểm cơ sở |
+| affine part | phần afin |
+| intersection number; multiplicity of a component | số giao; bội của một thành phần |
+| degree of a projective variety; Hilbert polynomial | bậc của đa tạp xạ ảnh; đa thức Hilbert |
+| homogeneous coordinate ring; exact sequence; onto | vành tọa độ thuần nhất; dãy khớp; toàn ánh |
+| quartic; quintic; repeated factor; leading term | đường bậc bốn; đường bậc năm; nhân tử bội; số hạng cao nhất |
+| resultant with respect to y; to kill a module | kết thức theo y; linh hóa một môđun |
+| general linear section; general plane | thiết diện tuyến tính tổng quát; mặt phẳng tổng quát |
+| Veronese surface; Segre variety; dual curve | mặt Veronese; đa tạp Segre; đường cong đối ngẫu |
+| Pascal's theorem; Cayley-Bacharach theorem | định lý Pascal; định lý Cayley-Bacharach |
+
+### 5.19 Algebraic number theory (T2)
+
+T2 Chapters 1 to 5, 8, 9 and 11 chose these words.
+
+| English | Vietnamese |
+|---|---|
+| number field; ring of integers; integral basis | trường số; vành các số nguyên; cơ sở nguyên |
+| embedding; signature; norm; trace | phép nhúng; ký số; chuẩn; vết |
+| discriminant; different; conductor | biệt thức; iđêan sai phân; dẫn tử |
+| ideal class group; class number | nhóm lớp iđêan; số lớp |
+| ramified; totally ramified; inert; splits | rẽ nhánh; rẽ nhánh hoàn toàn; quán tính; phân rã |
+| residue degree | bậc thặng dư |
+| lattice; covolume; Minkowski bound | dàn; đối thể tích; cận Minkowski |
+| reduced form; genus | dạng rút gọn; giống |
+| root of unity; character | căn của đơn vị; đặc trưng |
+| valuation; place; completion | định giá; chỗ của một trường số; bổ sung đầy đủ |
+| local-global principle | nguyên lý địa phương-toàn cục |

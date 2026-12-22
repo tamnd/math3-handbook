@@ -12,8 +12,6 @@ This chapter studies events that come back after i.i.d. gaps of any law. The vis
 
 The first half finds the mean number of events, in $[0, t]$ and in a window far out, and with it the age of the bulb. The second half uses the cycles: for costs per unit of time, for the mean number of customers in a queue, and for the central limit theorem for Markov chains. At the end the theorem predicts how much the number of wet days in a winter at Los Angeles changes from year to year, and the record varies more than that.
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy.
-
 ## Goals
 
 After this chapter you can:
