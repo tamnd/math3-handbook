@@ -50,11 +50,11 @@ assert (pictures[15] == face).all()
 assert all(p.sum() == face.sum() for p in pictures)
 
 
-def outline(a):
-    """One closed polygon with the area of the dark pixels: in each row up and down along the runs of dark pixels, back
+def outline(a, rows):
+    """One closed polygon with the area of the dark pixels in the rows: in each row up and down along the runs of dark pixels, back
     along the lower side of the row, and up the left side of the picture to the next row."""
     pts = []
-    for y in range(N):
+    for y in rows:
         row = [0] + [int(v) for v in a[:, y]] + [0]
         up = [x for x in range(N) if row[x + 1] > row[x]]
         down = [x for x in range(1, N + 1) if row[x + 1] < row[x]]
@@ -63,12 +63,13 @@ def outline(a):
         for p, q in zip(up, down):
             pts += [(p, y), (p, y + 1), (q, y + 1), (q, y)]
         pts.append((0, y))
-    return pts + [(0, N)]
+    return pts + [(0, rows[-1] + 1)]
 
 
 @figure("n16-prc-opening", size=(FULL * 0.95, 3.6), panels=6, cols=3, alt=ALT)
 def opening(*canvases):
     for c, t in zip(canvases, STEPS):
-        c.path(outline(pictures[t]), color=None, closed=True, fill=tint("accent", 0.0))
+        for y in range(0, N, 4):   # TeX cannot read a path of the whole picture in one line
+            c.path(outline(pictures[t], range(y, y + 4)), color=None, closed=True, fill=tint("accent", 0.0))
         c.path([(0, 0), (N, 0), (N, N), (0, N)], closed=True, color="ink", width=0.4)
         c.label((N / 2, 0), f"step {t}", pos="below", math=False, size="footnotesize", gap=3)

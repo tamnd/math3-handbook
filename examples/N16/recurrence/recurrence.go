@@ -70,7 +70,6 @@ func Rotation(p, q, a int) map[int]int {
 // up to a change of the names of the colors. The number W(r, k) is n + 1.
 func Longest(r, k int) (int, [][]int) {
 	best, found := 0, [][]int{}
-	// region vdw
 	c := []int{}
 	var extend func(used int)
 	extend = func(used int) {
@@ -90,7 +89,26 @@ func Longest(r, k int) (int, [][]int) {
 	}
 	extend(0)
 	return best, found
-	// endregion
+}
+
+// Mixed returns the least n for which each coloring of 1, ..., n by the colors
+// 0, ..., len(k)-1 has a progression of k[q] terms in the color q, for some q.
+// All lengths are at least 2.
+func Mixed(k ...int) int {
+	best, c := 0, []int{}
+	var extend func()
+	extend = func() {
+		best = max(best, len(c))
+		for q := range k {
+			c = append(c, q)
+			if !ends(c, k[q]) {
+				extend()
+			}
+			c = c[:len(c)-1]
+		}
+	}
+	extend()
+	return best + 1
 }
 
 // ends reports whether a progression of k terms in one color ends at the last

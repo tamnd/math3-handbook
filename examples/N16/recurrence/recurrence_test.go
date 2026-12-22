@@ -114,6 +114,14 @@ func TestLongest(t *testing.T) {
 	}
 }
 
+func TestMixed(t *testing.T) {
+	for _, v := range [][3]int{{3, 3, 9}, {3, 4, 18}, {3, 5, 22}, {3, 6, 32}, {4, 4, 35}} {
+		if got := Mixed(v[0], v[1]); got != v[2] {
+			t.Errorf("lengths %d, %d: got %d, want %d", v[0], v[1], got, v[2])
+		}
+	}
+}
+
 func TestPeriod(t *testing.T) {
 	for n, want := range map[int]int{1: 1, 2: 3, 5: 10, 10: 30, 50: 150, 124: 15, 128: 96, 150: 300, 250: 750} {
 		if got := Period(n); got != want {
