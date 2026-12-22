@@ -68,9 +68,7 @@ On a surface, transport around the boundary of a disc turns each vector by $\int
 | 0.4 | 0.656210 | 0.656210 |
 | 0.5 | 1.016184 | 1.016184 |
 
-::: pitfall pit:lcc-coordinate-length
-The components of a parallel vector change even when the vector keeps its length. So test the length by $g_{ij} v^i v^j$ at the end point, and not by $\sum_i (v^i)^2$.
-:::
+The components of a parallel vector change even when the vector keeps its length. So test the length by $g_{ij} v^i v^j$, and not by $\sum_i (v^i)^2$.
 
 ::: check chk:lcc-computing
 1. Compute $\sin(x + \varepsilon)$ and $1/(x + \varepsilon)$ with $\varepsilon^2 = 0$.

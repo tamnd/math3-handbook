@@ -2,7 +2,7 @@
 title: Frames, groups and operators
 ---
 
-In an orthonormal frame the connection matrix is skew-symmetric, so it has fewer entries than there are Christoffel symbols. This section also writes the Hessian, the divergence and the equation of Killing fields with $\nabla$.
+In an orthonormal frame the connection matrix is skew-symmetric, so it has fewer entries than there are Christoffel symbols.
 
 ## The first equation of Cartan
 
@@ -19,10 +19,8 @@ $$ \theta^i(T(X, Y)) = X(\theta^i(Y)) - Y(\theta^i(X)) - \theta^i([X, Y]) + (\om
 by @eq:dfm-invariant-formula. So @eq:lcc-cartan-first says that the connection is metric and has no torsion. By @thm:lcc-levi-civita there is exactly one such connection.
 :::
 
-So you can compute $d\theta^i$ and guess skew forms that satisfy the equation.
-
 ::: example ex:lcc-warped-frame (Rotational metrics with a frame)
-For $g = dr^2 + f(r)^2 d\theta^2$ take $\theta^1 = dr$ and $\theta^2 = f \, d\theta$. Then $d\theta^1 = 0$ and $d\theta^2 = f' \, dr \wedge d\theta$. The guess $\omega^2_1 = f' \, d\theta = -\omega^1_2$ works: $-\omega^2_1 \wedge \theta^1 = -f' \, d\theta \wedge dr = d\theta^2$, and $-\omega^1_2 \wedge \theta^2 = f' f \, d\theta \wedge d\theta = 0$. The curvature is $\Omega^2_1 = d\omega^2_1 = f'' \, dr \wedge d\theta = \frac{f''}{f} \, \theta^1 \wedge \theta^2$. For $f = \sin r$ the factor is $-1$, as in @eq:lcc-sphere-curvature. For $f = \sinh r$ it is $+1$, and for $f = r$ it is $0$.
+For $g = dr^2 + f(r)^2 d\theta^2$ take $\theta^1 = dr$ and $\theta^2 = f \, d\theta$. Then $d\theta^1 = 0$ and $d\theta^2 = f' \, dr \wedge d\theta$. Guess skew forms that satisfy the equation: the choice $\omega^2_1 = f' \, d\theta = -\omega^1_2$ works: $-\omega^2_1 \wedge \theta^1 = -f' \, d\theta \wedge dr = d\theta^2$, and $-\omega^1_2 \wedge \theta^2 = f' f \, d\theta \wedge d\theta = 0$. The curvature is $\Omega^2_1 = d\omega^2_1 = f'' \, dr \wedge d\theta = \frac{f''}{f} \, \theta^1 \wedge \theta^2$. For $f = \sin r$ the factor is $-1$, as in @eq:lcc-sphere-curvature. For $f = \sinh r$ it is $+1$, and for $f = r$ it is $0$.
 :::
 
 ## Lie groups
@@ -39,7 +37,7 @@ For left-invariant fields @eq:lcc-curvature and Jacobi's identity then give $R(X
 
 ## The Hessian
 
-Let $f$ be a smooth function on a Riemannian manifold. The gradient has $\langle \operatorname{grad} f, Y \rangle = Yf$ (@def:tlie-gradient). In $\mathbb{R}^n$ the matrix of second derivatives is the derivative of the gradient.
+Let $f$ be a smooth function on a Riemannian manifold. The gradient has $\langle \operatorname{grad} f, Y \rangle = Yf$ (@def:tlie-gradient).
 
 ::: definition def:lcc-hessian (Hessian)
 The **Hessian on a Riemannian manifold** of a function $f$ is the bilinear form
@@ -48,7 +46,7 @@ $$ \operatorname{Hess} f(X, Y) = \langle \nabla_X \operatorname{grad} f, Y \rang
 
 The two expressions agree because $\nabla$ is metric. The second one shows that the form is symmetric: the difference for $(X, Y)$ and $(Y, X)$ is $[X, Y] f - (\nabla_X Y - \nabla_Y X) f = -T(X, Y) f = 0$. In a chart
 $$ \operatorname{Hess} f(\partial_i, \partial_j) = \partial_i \partial_j f - \Gamma^k_{ij} \, \partial_k f . $$ {#eq:lcc-hessian-chart}
-At a critical point of $f$ the second term is $0$, and the Hessian does not depend on the metric.
+At a critical point of $f$ the second term is $0$, and the Hessian does not depend on the metric. @fig:lcc-hessian shows four critical points.
 
 ::: figure fig:lcc-hessian {fig=g8-lcc-hessian width=1.0}
 The height function on a torus that stands upright, with the circle radii $2$ and $1$. (a) The four critical points, at the heights $3$, $1$, $-1$ and $-3$. (b) The height near each critical point, as the graph of half the Hessian. Its eigenvalues are $-1$ and $-\frac{1}{3}$ at the top, $-1$ and $1$ at the two saddle points, and $1$ and $\frac{1}{3}$ at the bottom.
@@ -67,9 +65,7 @@ $$ \operatorname{tr} \nabla X = \frac{1}{\sqrt{G}} \, \partial_i \big( \sqrt{G} 
 ::: proof
 For 1, @eq:lcc-nabla-chart gives $\operatorname{tr} \nabla X = \partial_i X^i + \Gamma^i_{ij} X^j$. In @eq:lcc-christoffel with $k = i$ two terms cancel, and $\Gamma^i_{ij} = \frac{1}{2} g^{il} \, \partial_j g_{il} = \frac{1}{2} \, \partial_j \log G$, by the derivative of a determinant. This is @eq:lcc-divergence. In an oriented chart $dV_g = \sqrt{G} \, dx^1 \wedge \dots \wedge dx^n$. By @thm:dfm-cartan $\mathcal{L}_X dV_g = d(\iota_X dV_g) = \partial_i(\sqrt{G} \, X^i) \, dx^1 \wedge \dots \wedge dx^n$, which is the same function times $dV_g$.
 
-For 2, cover the support of $X$ by finitely many chart domains, and take functions $\chi_\alpha$ of a partition of unity with $\sum_\alpha \chi_\alpha = 1$ on the support (@thm:pou-partition-exists). Then $\operatorname{div} X = \sum_\alpha \operatorname{div}(\chi_\alpha X)$, and each field $\chi_\alpha X$ has compact support in one chart. There the density is $\sqrt{G} \, dx^1 \cdots dx^n$, so
-$$ \int_M \operatorname{div}(\chi_\alpha X) \, dV_g = \int_{\mathbb{R}^n} \partial_i \big( \sqrt{G} \, \chi_\alpha X^i \big) \, dx^1 \cdots dx^n = 0 . $$
-In the $i$-th term, integrate over $x^i$ first.
+For 2, cover the support of $X$ by finitely many chart domains, and take functions $\chi_\alpha$ of a partition of unity with $\sum_\alpha \chi_\alpha = 1$ on the support (@thm:pou-partition-exists). Then $\operatorname{div} X = \sum_\alpha \operatorname{div}(\chi_\alpha X)$, and each field $\chi_\alpha X$ has compact support in one chart. There the density is $\sqrt{G} \, dx^1 \cdots dx^n$. So the integral of $\operatorname{div}(\chi_\alpha X)$ is the integral of $\partial_i(\sqrt{G} \, \chi_\alpha X^i)$ over $\mathbb{R}^n$. It is $0$, as you see if you integrate the $i$-th term over $x^i$ first.
 :::
 
 So $\Delta f = \operatorname{div} \operatorname{grad} f$ is the trace of the Hessian, and $\int_M \Delta f \, dV_g = 0$ on each compact $M$.
@@ -82,9 +78,7 @@ $$ \langle \nabla_Y X, Z \rangle + \langle Y, \nabla_Z X \rangle = 0 \qquad \tex
 :::
 
 ::: proof
-By the product rule for $\mathcal{L}_X$ and then the metric rule for $\nabla$,
-$$ (\mathcal{L}_X g)(Y, Z) = X \langle Y, Z \rangle - \langle [X, Y], Z \rangle - \langle Y, [X, Z] \rangle = \langle \nabla_X Y - [X, Y], Z \rangle + \langle Y, \nabla_X Z - [X, Z] \rangle . $$
-There is no torsion, so this is the left side of @eq:lcc-killing. A Killing field is a field with $\mathcal{L}_X g = 0$ (@def:tlie-killing).
+The product rule gives $(\mathcal{L}_X g)(Y, Z) = X \langle Y, Z \rangle - \langle [X, Y], Z \rangle - \langle Y, [X, Z] \rangle$. Use the metric rule for the first term, and $\nabla_X Y - [X, Y] = \nabla_Y X$. The result is the left side of @eq:lcc-killing. A Killing field is a field with $\mathcal{L}_X g = 0$ (@def:tlie-killing).
 :::
 
 A Killing field has the divergence $0$, since the trace of a skew map is $0$.

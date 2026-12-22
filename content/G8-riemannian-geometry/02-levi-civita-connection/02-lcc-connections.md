@@ -31,11 +31,10 @@ By additivity we must show that $(\nabla_X s)_p = 0$ if $s = 0$ near $p$, and al
 
 Let $s = 0$ on an open $U \ni p$. Take a smooth function $f$ with $f(p) = 1$ and support in $U$. Then $fs = 0$, so $0 = \nabla_X(fs)_p = (Xf)(p) \, s_p + f(p) (\nabla_X s)_p = (\nabla_X s)_p$.
 
-Let $X_p = 0$. Take a chart $(U, (x^i))$ at $p$ with $X = X^i \partial_i$ on $U$, and a function $\chi$ with $\chi(p) = 1$ and support in $U$. The fields $\chi \partial_i$ and the functions $\chi X^i$ are defined on all of $M$ if we extend them by $0$. Now $\chi^2 X = (\chi X^i)(\chi \partial_i)$, so
-$$ (\nabla_X s)_p = \chi(p)^2 (\nabla_X s)_p = (\nabla_{\chi^2 X} s)_p = X^i(p) \, (\nabla_{\chi \partial_i} s)_p = 0 . $$
+Let $X_p = 0$. Take a chart $(U, (x^i))$ at $p$ with $X = X^i \partial_i$ on $U$, and a function $\chi$ with $\chi(p) = 1$ and support in $U$. The fields $\chi \partial_i$ and the functions $\chi X^i$ are defined on all of $M$ if we extend them by $0$. Now $\chi^2 X = (\chi X^i)(\chi \partial_i)$, so $(\nabla_X s)_p = (\nabla_{\chi^2 X} s)_p = X^i(p) \, (\nabla_{\chi \partial_i} s)_p = 0$.
 :::
 
-So $\nabla_v s \in E_p$ makes sense for one vector $v \in T_pM$ and a section $s$ that is defined near $p$ only. To compute it, extend $v$ and $s$ from a neighbourhood of $p$ to $M$ with a bump function. So a connection on $E$ restricts to each open set.
+So $\nabla_v s \in E_p$ makes sense for one vector $v \in T_pM$ and a section $s$ that is defined near $p$ only. So a connection on $E$ restricts to each open set.
 
 ## All connections on a bundle
 
@@ -58,7 +57,7 @@ So the connections on $E$ form an affine space with no natural origin. Its trans
 
 Let $s_1, \dots, s_r$ be a frame of $E$ over an open set $U$. Each $\nabla_X s_j$ is a combination of the $s_i$, with coefficients that are linear over functions in $X$. So there are $1$-forms $\omega^i_j$ on $U$ with
 $$ \nabla_X s_j = \omega^i_j(X) \, s_i . $$ {#eq:lcc-connection-forms}
-The forms $\omega^i_j$ are the **connection forms** of $\nabla$ in the frame, and $\omega = (\omega^i_j)$ is their matrix. The upper index is the row, so column $j$ holds the derivative of $s_j$. This choice is fixed for the whole book. For a section $s = y^j s_j$ the product rule gives
+The forms $\omega^i_j$ are the **connection forms** of $\nabla$ in the frame, and $\omega = (\omega^i_j)$ is their matrix. The upper index is the row, so column $j$ holds the derivative of $s_j$. For a section $s = y^j s_j$ the product rule gives
 $$ \nabla_X s = \big( X y^i + \omega^i_j(X) \, y^j \big) s_i , \qquad \text{in short} \quad \nabla s = dy + \omega y $$ {#eq:lcc-local-formula}
 for the column $y$ of components. On the tangent bundle with the frame $\partial_1, \dots, \partial_n$ of a chart, one writes
 $$ \nabla_{\partial_i} \partial_j = \Gamma^k_{ij} \, \partial_k , \qquad \omega^k_j = \Gamma^k_{ij} \, dx^i . $$ {#eq:lcc-gamma}

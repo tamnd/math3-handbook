@@ -2,7 +2,7 @@
 title: Curvature of a connection
 ---
 
-In $\mathbb{R}^n$ the derivatives along two coordinate directions commute. For a connection the failure to commute is a tensor, and you can see it by carrying a vector around a small loop.
+In $\mathbb{R}^n$ the derivatives along two coordinate directions commute. For a connection the failure to commute is a tensor, and you can see it when you carry a vector around a small loop, as in @fig:lcc-loop.
 
 ::: figure fig:lcc-loop {fig=g8-lcc-loop width=1.0}
 Transport around small squares on the unit sphere. (a) The square with sides $s = t = 0.4$ in the coordinates $\varphi$ and $\theta$ near $\varphi = 60^\circ$. A vector goes along $\partial_\varphi$ first and then along $\partial_\theta$, and comes back turned. (b) The angle divided by $st$, for smaller and smaller squares. It tends to $\sin 60^\circ = 0.866$, the area of the parallelogram of $\partial_\varphi$ and $\partial_\theta$.
@@ -24,9 +24,7 @@ In the frame $s'_j = a^i_j s_i$ it is $\Omega' = a^{-1} \, \Omega \, a$.
 :::
 
 ::: proof
-Differentiate $\nabla_Y s_j = \omega^k_j(Y) \, s_k$ along $X$, exchange $X$ and $Y$, and subtract. Then subtract $\nabla_{[X, Y]} s_j = \omega^i_j([X, Y]) \, s_i$. The coefficient of $s_i$ is
-$$ X\big( \omega^i_j(Y) \big) - Y\big( \omega^i_j(X) \big) - \omega^i_j([X, Y]) + \omega^i_k(X) \, \omega^k_j(Y) - \omega^i_k(Y) \, \omega^k_j(X) . $$
-The first three terms are $d\omega^i_j(X, Y)$ by @eq:dfm-invariant-formula, and the last two are $(\omega^i_k \wedge \omega^k_j)(X, Y)$. The last claim holds because $R(X, Y)$ is a linear map of the fibre, and $\Omega(X, Y)$ is its matrix.
+Differentiate $\nabla_Y s_j = \omega^k_j(Y) \, s_k$ along $X$, exchange $X$ and $Y$, and subtract. Then subtract $\nabla_{[X, Y]} s_j = \omega^i_j([X, Y]) \, s_i$. The coefficient of $s_i$ has two parts. The part $X(\omega^i_j(Y)) - Y(\omega^i_j(X)) - \omega^i_j([X, Y])$ is $d\omega^i_j(X, Y)$ by @eq:dfm-invariant-formula. The part $\omega^i_k(X) \, \omega^k_j(Y) - \omega^i_k(Y) \, \omega^k_j(X)$ is $(\omega^i_k \wedge \omega^k_j)(X, Y)$. The last claim holds because $R(X, Y)$ is a linear map of the fibre, and $\Omega(X, Y)$ is its matrix.
 :::
 
 For a line bundle $\omega \wedge \omega = 0$ and $a$ commutes with $\Omega$. So $\Omega = d\omega$ is one $2$-form on all of $M$.
@@ -34,7 +32,7 @@ For a line bundle $\omega \wedge \omega = 0$ and $a$ commutes with $\Omega$. So 
 ::: example ex:lcc-sphere-curvature (The sphere)
 From @eq:lcc-sphere-forms, $\Omega^2_1 = d(\cos\varphi \, d\theta) = -\sin\varphi \, d\varphi \wedge d\theta$, since the other terms have a factor $\omega^1_1$ or $\omega^2_2$, which is $0$. On the orthonormal pair $e_1, e_2$ this is $-1$. So
 $$ R(e_1, e_2) e_1 = -e_2 , \qquad R(e_1, e_2) e_2 = e_1 , \qquad \langle R(e_1, e_2) e_2, e_1 \rangle = 1 . $$ {#eq:lcc-sphere-curvature}
-The last number is the Gaussian curvature of the unit sphere. Use this line to check signs.
+The last number is the Gaussian curvature of the unit sphere.
 :::
 
 ::: example ex:lcc-tautological-curvature (The tautological line bundle)
@@ -55,7 +53,7 @@ A **flat connection** is a connection with the curvature $0$.
 A connection $\nabla$ on $E \to M$ is flat if and only if each point of $M$ has a neighbourhood on which $E$ has a parallel frame.
 :::
 
-In components, a parallel section $s = y^j s_j$ solves $dy = -\omega y$. There are more equations than unknown functions, so we use the theorem of Frobenius on the total space.
+In components, a parallel section $s = y^j s_j$ solves $dy = -\omega y$. We use the theorem of Frobenius on the total space.
 
 ::: proof
 If $s_1, \dots, s_r$ is a parallel frame, then $\omega = 0$ and $\Omega = 0$ there.

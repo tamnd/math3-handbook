@@ -22,12 +22,10 @@ because in @eq:lcc-along-chart both sides are $(\partial_s \partial_t f^k + \Gam
 Let $M$ be a Riemannian manifold. There is exactly one connection on $TM$ that is metric and has no torsion.
 :::
 
-It is the **Levi-Civita connection** of $M$. The proof computes $\langle \nabla_X Y, Z \rangle$ from the two conditions, and then uses the result as the definition.
+It is the **Levi-Civita connection** of $M$. The proof finds a formula for $\langle \nabla_X Y, Z \rangle$, and then uses it as the definition.
 
 ::: proof
-Uniqueness. Let $\nabla$ satisfy both conditions. Write the metric condition three times:
-$$ \begin{aligned} X \langle Y, Z \rangle &= \langle \nabla_X Y, Z \rangle + \langle Y, \nabla_X Z \rangle , \\ Y \langle Z, X \rangle &= \langle \nabla_Y Z, X \rangle + \langle Z, \nabla_Y X \rangle , \\ Z \langle X, Y \rangle &= \langle \nabla_Z X, Y \rangle + \langle X, \nabla_Z Y \rangle . \end{aligned} $$
-Add the first two lines and subtract the third. Replace $\nabla_Y X$ by $\nabla_X Y - [X, Y]$, and use $\nabla_Y Z - \nabla_Z Y = [Y, Z]$ and $\nabla_X Z - \nabla_Z X = -[Z, X]$. The result is
+Uniqueness. Let $\nabla$ satisfy both conditions. Write the metric condition @eq:lcc-metric for $X \langle Y, Z \rangle$, for $Y \langle Z, X \rangle$ and for $Z \langle X, Y \rangle$. Add the first two equations and subtract the third. Replace $\nabla_Y X$ by $\nabla_X Y - [X, Y]$, and use $\nabla_Y Z - \nabla_Z Y = [Y, Z]$ and $\nabla_X Z - \nabla_Z X = -[Z, X]$. The result is
 $$ \begin{aligned} 2 \langle \nabla_X Y, Z \rangle = {} & X \langle Y, Z \rangle + Y \langle Z, X \rangle - Z \langle X, Y \rangle \\ & + \langle [X, Y], Z \rangle - \langle [Y, Z], X \rangle + \langle [Z, X], Y \rangle . \end{aligned} $$ {#eq:lcc-koszul}
 The right side does not contain $\nabla$, and $\langle \cdot, \cdot \rangle$ is not degenerate. So $\nabla_X Y$ is determined.
 
@@ -80,7 +78,7 @@ For $N = \mathbb{R}^m$ the connection $\bar{\nabla}$ is the ordinary derivative.
 
 Let $g' = e^{2u} g$. In @eq:lcc-koszul the derivatives of the factor $e^{2u}$ give three extra terms, and
 $$ \nabla'_X Y = \nabla_X Y + (Xu) Y + (Yu) X - \langle X, Y \rangle \operatorname{grad} u . $$ {#eq:lcc-conformal}
-Here the inner product and the gradient belong to $g$. @exr:lcc-conformal asks for the details. The half-plane is a test, with $u = -\log y$ and $\operatorname{grad} u = -\frac{1}{y} \partial_y$. For $X = Y = \partial_x$ the formula gives $\frac{1}{y} \partial_y$, as in @eq:lcc-half-plane-gamma.
+Here the inner product and the gradient belong to $g$. @exr:lcc-conformal asks for the details.
 
 ::: pitfall pit:lcc-torsion-frame
 In a frame that does not come from a chart, no torsion does not mean symmetric symbols. For an orthonormal frame $\nabla_{e_i} e_j - \nabla_{e_j} e_i = [e_i, e_j]$, and the bracket need not vanish. Use @eq:lcc-christoffel only for coordinate fields.

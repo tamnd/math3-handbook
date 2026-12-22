@@ -27,11 +27,7 @@ For the derivative $\nabla_X Y$ of $Y$ along $X$ we therefore ask for two rules:
 1. at $p$ it depends on $X$ only through the vector $X_p$, and it is linear in it;
 2. it is linear in $Y$ over $\mathbb{R}$, and $\nabla_X(fY) = (Xf) Y + f \, \nabla_X Y$.
 
-The tangent part of the derivative in $\mathbb{R}^3$ has both properties. So do many other operators. On $\mathbb{R}^2$ take a constant vector $a$, and let $\nabla_X Y$ be the ordinary derivative of $Y$ along $X$ plus $\langle a, X \rangle Y$. Both rules hold for each $a$. So the rules do not choose one derivative. The next sections study all of them at once, and in Section 2.7 the metric makes the choice.
-
-::: pitfall pit:lcc-zero-components
-"The components of $Y$ are constant in my chart, so $Y$ does not change." This statement is about the chart. By @eq:lcc-second-derivatives another chart can say the opposite. On the sphere no nonzero field near a point has the derivative $0$ in all directions, whatever the chart (Section 2.5).
-:::
+The tangent part of the derivative in $\mathbb{R}^3$ has both properties. So do many other operators, such as the ordinary derivative on $\mathbb{R}^2$ plus $\langle a, X \rangle Y$ with a constant vector $a$. So the rules do not choose one derivative. The next sections study all of them at once, and in Section 2.7 the metric makes the choice.
 
 ::: check chk:lcc-opening
 1. For which circles $\varphi = \text{const}$ on the unit sphere has the tangent part of $X'$ in @eq:lcc-opening the length $1/\sqrt{2}$?

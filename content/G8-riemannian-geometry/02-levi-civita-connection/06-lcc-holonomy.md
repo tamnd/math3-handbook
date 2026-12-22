@@ -2,7 +2,7 @@
 title: Horizontal planes and holonomy
 ---
 
-A connection is also a field of planes in the total space $E$. This picture explains the curvature, and it leads to a description of all flat bundles over a manifold.
+A connection is also a field of planes in the total space $E$. This picture explains the curvature (@fig:lcc-horizontal), and it leads to a description of all flat bundles.
 
 ## The horizontal planes
 
@@ -62,19 +62,17 @@ The inverse in part 2 is there because $c \mapsto P_c$ reverses products. The sa
 ::: proof
 Part 1. Let $U \subseteq M$ be connected and evenly covered, with a sheet $\tilde{U}$. Each orbit over $U$ has exactly one point in $\tilde{U} \times \mathbb{R}^r$. This gives a bijection $E_\rho|_U \to U \times \mathbb{R}^r$. Another sheet $\gamma \tilde{U}$ changes it by the constant matrix $\rho(\gamma)$. So the bijections are the local trivializations of a vector bundle, and all transition matrices are locally constant. By @eq:lcc-change-of-frame with $da = 0$, the trivial connections agree. Their curvature is $0$.
 
-Part 2. By @lem:lcc-homotopy, $\rho$ is well defined, and it is a homomorphism. For $x \in \tilde{M}$ take a path from $\tilde{p}$ to $x$, and let $c_x$ be its image in $M$. All such paths are homotopic, so $\Phi(x, v) = P_{c_x} v$ is a well-defined map $\tilde{M} \times E_p \to E$. For fixed $v$ it is, near each point, a parallel section composed with $q$. So $\Phi$ is smooth, and it takes the trivial connection to $\nabla$. A path from $\tilde{p}$ to $\gamma x$, for $\gamma = [c]$, is the lift of $c$ followed by $\gamma$ applied to the path to $x$. So
-$$ \Phi(\gamma x, \rho(\gamma) v) = P_{c_x} P_c \, \rho(\gamma) v = P_{c_x} v = \Phi(x, v) . $$
-So $\Phi$ is constant on orbits. The fibres of $q$ are orbits and each $P_{c_x}$ is an isomorphism. So $\Phi$ gives a bijection $E_\rho \to E$ that is linear on fibres and takes parallel frames to parallel frames.
+Part 2. By @lem:lcc-homotopy, $\rho$ is well defined, and it is a homomorphism. For $x \in \tilde{M}$ take a path from $\tilde{p}$ to $x$, and let $c_x$ be its image in $M$. All such paths are homotopic, so $\Phi(x, v) = P_{c_x} v$ is a well-defined map $\tilde{M} \times E_p \to E$. For fixed $v$ it is, near each point, a parallel section composed with $q$. So $\Phi$ is smooth, and it takes the trivial connection to $\nabla$. A path from $\tilde{p}$ to $\gamma x$, for $\gamma = [c]$, is the lift of $c$ followed by $\gamma$ applied to the path to $x$. So $\Phi(\gamma x, \rho(\gamma) v) = P_{c_x} P_c \, \rho(\gamma) v = P_{c_x} v = \Phi(x, v)$, and $\Phi$ is constant on orbits. The fibres of $q$ are orbits and each $P_{c_x}$ is an isomorphism. So $\Phi$ gives a bijection $E_\rho \to E$ that is linear on fibres and takes parallel frames to parallel frames.
 
 Part 3. In $E_\rho$ the parallel section along $c$ from the class of $(\tilde{p}, v)$ ends at the class of $(\gamma \tilde{p}, v)$, which is the class of $(\tilde{p}, \rho(\gamma)^{-1} v)$. So the transport is $\rho(\gamma)^{-1}$. An isomorphism that keeps the connections commutes with transport. Its value $h$ at $p$ satisfies $h \rho(\gamma)^{-1} = \sigma(\gamma)^{-1} h$. Conversely $(x, v) \mapsto (x, hv)$ passes to the quotients.
 :::
 
-::: figure fig:lcc-flat-bundle {fig=g8-lcc-flat-bundle width=1.0}
-The two flat line bundles with a metric over the circle. (a) The cylinder, with $\rho(1) = 1$. The parallel section closes. (b) The Möbius band, with $\rho(1) = -1$. The parallel section starts at the height $0.6$ and comes back at the height $-0.6$.
-:::
-
 ::: example ex:lcc-circle (Flat bundles over the circle)
 Here $\pi_1 = \mathbb{Z}$, and $\rho$ is given by one matrix $\rho(1)$. For real line bundles with a metric connection, $\rho(1) = \pm 1$, as in @fig:lcc-flat-bundle. The complex line bundle of @pit:lcc-local-only with $\nabla = d + ia \, d\theta$ has the parallel sections $y_0 e^{-ia\theta}$. So its holonomy is $e^{-2\pi ia}$, and $\rho(1) = e^{2\pi ia}$. Two of these connections are isomorphic exactly if the numbers $a$ differ by an integer.
+:::
+
+::: figure fig:lcc-flat-bundle {fig=g8-lcc-flat-bundle width=1.0}
+The two flat line bundles with a metric over the circle. (a) The cylinder, with $\rho(1) = 1$. The parallel section closes. (b) The Möbius band, with $\rho(1) = -1$. The parallel section starts at the height $0.6$ and comes back at the height $-0.6$.
 :::
 
 On a simply connected manifold each flat bundle is trivial, by part 2. So the tangent bundle of $S^2$ has no flat connection, since each field on $S^2$ has a zero (@thm:ggb-poincare-hopf).
@@ -90,14 +88,12 @@ Let $\nabla$ be a connection on a real or complex vector bundle $E$.
 :::
 
 ::: proof
-For 1, take $d$ of @eq:lcc-structure. Then
-$$ d\Omega = d\omega \wedge \omega - \omega \wedge d\omega = (\Omega - \omega \wedge \omega) \wedge \omega - \omega \wedge (\Omega - \omega \wedge \omega) = \Omega \wedge \omega - \omega \wedge \Omega . $$
+For 1, take $d$ of @eq:lcc-structure. Then $d\Omega = d\omega \wedge \omega - \omega \wedge d\omega$. Put $d\omega = \Omega - \omega \wedge \omega$, and the terms with three factors $\omega$ cancel.
+
 For 2, $\operatorname{tr}(a^{-1} \Omega a) = \operatorname{tr} \Omega$. A $2$-form commutes with a $1$-form, so $\operatorname{tr}(\Omega \wedge \omega) = \Omega^i_j \wedge \omega^j_i = \omega^j_i \wedge \Omega^i_j = \operatorname{tr}(\omega \wedge \Omega)$, and $d \operatorname{tr} \Omega = 0$ by 1. For 3, two $1$-forms anticommute, so $\operatorname{tr}(\omega \wedge \omega) = -\operatorname{tr}(\omega \wedge \omega) = 0$. So $\operatorname{tr} \Omega = d \operatorname{tr} \omega$ in each frame. The matrix of $\nabla'$ is $\omega + A$. The form $\operatorname{tr} A$ is defined on all of $M$, since $A$ has values in $\operatorname{End} E$.
 :::
 
-Chapter 4 writes part 1 without a frame, for the tangent bundle.
-
-By part 3 the class of $\operatorname{tr} \Omega$ in de Rham cohomology belongs to the bundle, and not to the connection. For a real bundle this class is $0$: a metric connection has a skew-symmetric matrix $\Omega$ in orthonormal frames, so $\operatorname{tr} \Omega = 0$. For a complex bundle it need not be $0$. On the tautological bundle over $\mathbb{C}P^1$ the integral of $\Omega$ is $2\pi i$ for one connection by @eq:lcc-tautological-integral, and so for each one by @thm:stk-stokes. So this bundle has no flat connection.
+By part 3 the class of $\operatorname{tr} \Omega$ in de Rham cohomology belongs to the bundle, and not to the connection. For a real bundle this class is $0$: a metric connection has a skew-symmetric matrix $\Omega$ in orthonormal frames, so $\operatorname{tr} \Omega = 0$. For a complex bundle it need not be $0$. On the tautological bundle the integral of $\Omega$ is $2\pi i$ for each connection, by @eq:lcc-tautological-integral and @thm:stk-stokes. So this bundle has no flat connection.
 
 ::: check chk:lcc-holonomy
 1. What is the holonomy group of the trivial connection? What is it for the Möbius band in @fig:lcc-flat-bundle?

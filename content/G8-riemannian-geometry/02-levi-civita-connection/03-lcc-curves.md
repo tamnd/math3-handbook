@@ -2,11 +2,11 @@
 title: Along a curve
 ---
 
-A vector that is carried along a curve is defined at the points of the curve only. A connection still differentiates it. The equation "the derivative is $0$" is linear, and its solutions carry vectors from one fibre to another.
+A connection also differentiates a vector that is defined at the points of a curve only. The equation "the derivative is $0$" is linear, and its solutions carry vectors from fibre to fibre, as in @fig:lcc-transport.
 
 ## The derivative along a curve
 
-Let $c \colon I \to M$ be a smooth curve. A section of $E$ along $c$ is a smooth map $s \colon I \to E$ with $s(t) \in E_{c(t)}$. Where $c$ crosses itself, $s$ can have two values.
+Let $c \colon I \to M$ be a smooth curve. A section of $E$ along $c$ is a smooth map $s \colon I \to E$ with $s(t) \in E_{c(t)}$.
 
 ::: theorem thm:lcc-along-curve (Covariant derivative along a curve)
 Let $\nabla$ be a connection on $E \to M$, and let $c \colon I \to M$ be a smooth curve. There is exactly one map $D_t$ from sections along $c$ to sections along $c$ that is additive and has these properties:
@@ -35,7 +35,7 @@ A **parallel section** along $c$ is a section $s$ along $c$ with $D_t s = 0$. A 
 :::
 
 ::: figure fig:lcc-transport {fig=g8-lcc-transport width=1.0}
-Transport on the ellipsoid with the half axes $2$, $1.5$ and $1$. (a) A closed curve and one vector, carried around it in the direction of the arrow. (b) The point where the curve starts and ends, seen from nearer. The vector comes back turned by $37.6^\circ$.
+Transport on the ellipsoid with the half axes $2$, $1.5$ and $1$. (a) A closed curve and one vector, carried around it in the direction of the arrow. (b) The tangent plane at the point where the curve starts and ends. The vector comes back turned by $37.6^\circ$.
 :::
 
 ::: theorem thm:lcc-parallel-transport (Parallel transport)
@@ -43,7 +43,7 @@ Let $\nabla$ be a connection on $E$, let $c \colon [a, b] \to M$ be a piecewise 
 :::
 
 ::: proof
-Since $[a, b]$ is compact, it is a union of finitely many intervals $[t_{m-1}, t_m]$, on each of which $c$ is smooth and stays in the domain of a frame. In the frame, $D_t s = 0$ says
+Since $[a, b]$ is compact, it is a union of finitely many intervals $[t_{m-1}, t_m]$, on each of which $c$ is smooth and stays in the domain of a frame. There $D_t s = 0$ says
 $$ \dot{y}(t) = -\omega(c'(t)) \, y(t) . $$ {#eq:lcc-parallel-equation}
 The matrix is continuous on a compact interval, so the right side is Lipschitz in $y$. By @thm:cmap-picard-lindelof there is exactly one solution on all of $[t_{m-1}, t_m]$ for each initial value. The value at the end of each interval is the initial value for the next one.
 
@@ -66,14 +66,14 @@ Carry a basis of $E_p$ along $c$. This gives parallel sections $u_1(t), \dots, u
 ::: example ex:lcc-latitude (The circles of latitude)
 Take the connection by projection on the unit sphere, and the circle $\varphi = \text{const}$ with $\theta = t$. By @eq:lcc-sphere-forms the components of a parallel field in the frame $e_1, e_2$ satisfy $\dot{y}^1 = \cos\varphi \, y^2$ and $\dot{y}^2 = -\cos\varphi \, y^1$. So the vector turns with constant speed $\cos\varphi$ against the frame, from $e_2$ towards $e_1$. After one round it has turned by $-2\pi\cos\varphi$, and this is the same rotation as by
 $$ 2\pi (1 - \cos\varphi) . $$ {#eq:lcc-latitude-angle}
-For $\varphi = 60^\circ$ the angle is $\pi$: every vector comes back as its negative. For $\varphi = 30^\circ$ it is $0.8418$, or $48.2^\circ$. On the equator it is $2\pi$, which is no rotation. This angle is the area of the cap inside the circle, as @thm:lgb-holonomy says for $K = 1$.
+For $\varphi = 60^\circ$ the angle is $\pi$: every vector comes back as its negative. For $\varphi = 30^\circ$ it is $0.8418$, or $48.2^\circ$. On the equator it is $2\pi$, which is no rotation. This angle is the area of the cap inside the circle, as @thm:lgb-holonomy says for $K = 1$. @fig:lcc-latitude shows the three circles.
 :::
 
 ::: figure fig:lcc-latitude {fig=g8-lcc-latitude width=1.0}
 Transport around three circles of latitude, at $30^\circ$, $60^\circ$ and $90^\circ$ from the pole. The vector starts at the front and points north, and it goes east around the circle. The thick arrow is the vector when it is back, turned by $48.2^\circ$, by $180^\circ$ and by $0$.
 :::
 
-You can see the angle without an equation. The cone that touches the sphere along the circle has the same tangent planes there, so it gives the same transport. A cone without its tip rolls out flat, and in the plane a parallel vector is constant. The slant length of the cone is $\tan\varphi$ and the length of the circle is $2\pi\sin\varphi$. So the cone rolls out to a sector with the angle $2\pi \sin\varphi / \tan\varphi = 2\pi\cos\varphi$.
+You can see the angle without an equation. The cone that touches the sphere along the circle has the same tangent planes there, so it gives the same transport. A cone without its tip rolls out flat, and in the plane a parallel vector is constant. The slant length of the cone is $\tan\varphi$ and the length of the circle is $2\pi\sin\varphi$. So the cone rolls out to a sector with the angle $2\pi \sin\varphi / \tan\varphi = 2\pi\cos\varphi$ (@fig:lcc-cone).
 
 ::: figure fig:lcc-cone {fig=g8-lcc-cone width=1.0}
 The same transport on a flat piece of paper. (a) The cone that touches the sphere along the circle at $60^\circ$ from the pole. (b) The cone cut open along the thick line and rolled out: a sector with the angle $2\pi\cos 60^\circ = \pi$. The arrows are parallel in the plane. At the first edge the arrow points to the tip, and at the last edge it points away from it.

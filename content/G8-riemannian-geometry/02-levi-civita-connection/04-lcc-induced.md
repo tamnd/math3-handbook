@@ -2,7 +2,7 @@
 title: New connections from old ones
 ---
 
-A connection on $E$ and one on $F$ give connections on all the bundles that linear algebra builds from $E$ and $F$. One principle finds them all: the product rule must hold for every natural pairing.
+A connection on $E$ and one on $F$ give connections on all the bundles that linear algebra builds from $E$ and $F$. The product rule finds them all.
 
 ::: proposition prop:lcc-induced (Induced connections)
 Let $E$ and $F$ be bundles over $M$ with connections, all written $\nabla$. There are unique connections on the following bundles with the given rules, for sections $s$ of $E$ and $u$ of $F$.

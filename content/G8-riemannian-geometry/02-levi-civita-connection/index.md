@@ -8,11 +8,11 @@ Walk once around a circle of latitude on the unit sphere and carry an arrow with
 A tangent field on the unit sphere and its derivative. (a) The unit field $X$ that points east along the circle at $60^\circ$ from the north pole. (b) Its derivative $X'$ along the circle, taken in $\mathbb{R}^3$. It has length $1$ and points at the axis, so it is not tangent to the sphere. (c) The tangent part of $X'$. It has length $\cos 60^\circ = 0.5$ and points north.
 :::
 
-A manifold that does not lie in $\mathbb{R}^N$ has no outer space in which to differentiate and then project. This chapter says what a derivative of a vector field should be, and finds the one that belongs to a Riemannian metric.
+A manifold that does not lie in $\mathbb{R}^N$ has no outer space in which to differentiate and then project. This chapter finds the derivative that belongs to a Riemannian metric.
 
-The chapter defines a connection on any vector bundle by two rules, and describes it by a matrix of $1$-forms (Sections 2.1 and 2.2). It carries vectors along curves (Section 2.3) and builds new connections from old ones (Section 2.4). The curvature of a connection vanishes exactly when parallel frames exist near each point (Section 2.5). A connection with curvature $0$ is described by a homomorphism from the fundamental group (Section 2.6).
+Two rules define a connection on any vector bundle, and a matrix of $1$-forms describes it (Sections 2.1 and 2.2). It carries vectors along curves (Section 2.3) and passes to other bundles (Section 2.4). Its curvature vanishes exactly when parallel frames exist near each point (Section 2.5). Then a homomorphism from the fundamental group describes it (Section 2.6).
 
-On the tangent bundle of a Riemannian manifold one connection keeps the metric and has no torsion. This is the theorem of Levi-Civita (Section 2.7). Orthonormal frames compute it, and it gives the Hessian and the divergence (Section 2.8). A program computes transport (Section 2.9).
+On the tangent bundle of a Riemannian manifold exactly one connection keeps the metric and has no torsion (Section 2.7). Orthonormal frames compute it, and it gives the Hessian and the divergence (Section 2.8). A program computes transport (Section 2.9).
 
 ## Goals
 
@@ -20,12 +20,12 @@ After this chapter you can:
 
 - decide whether an operator on sections is a connection, and compute its matrix of $1$-forms in a frame;
 - carry a vector along a curve by solving a linear differential equation;
-- compute the curvature of a connection by the structure equation, and test whether parallel frames exist;
+- compute the curvature by the structure equation, and test whether parallel frames exist;
 - describe flat bundles by homomorphisms of the fundamental group;
 - prove the theorem of Levi-Civita, and compute Christoffel symbols from a metric;
-- find the connection forms of an orthonormal frame from $d\theta^i = -\omega^i_j \wedge \theta^j$;
-- use the Hessian, the divergence and the equation of Killing fields in terms of $\nabla$;
-- compute parallel transport for any metric by dual numbers and Runge-Kutta steps.
+- find the connection forms of an orthonormal frame;
+- write the Hessian, the divergence and the Killing equation with $\nabla$;
+- compute parallel transport by dual numbers and Runge-Kutta steps.
 
 ## Prerequisites
 
