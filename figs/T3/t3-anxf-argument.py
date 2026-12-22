@@ -34,8 +34,9 @@ ALT = ("A saw over T from 0 to 200. After a smooth start it jumps up by 1 at eac
 
 @figure("t3-anxf-argument", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def argument(c):
-    c.axes(0, 200, -1.1, 1.1, xlabel="T", ylabel="S(T)", xticks=[50, 100, 150, 200], yticks=[-1, -0.5, 0.5, 1], over=4, zero="",
+    c.axes(0, 206, -1.1, 1.1, xlabel="", ylabel="S(T)", xticks=[50, 100, 150, 200], yticks=[-1, -0.5, 0.5, 1], over=0.2, zero="",
            bare=("x50", "x100", "x150", "x200"))
+    c.label((206.2, 0), "T", pos="right")
     for x in (50, 100, 150, 200):
         c.label((x, -1.1), str(x), pos="below", size="footnotesize")
     c.curve(LINE, color="series1", width=0.8)

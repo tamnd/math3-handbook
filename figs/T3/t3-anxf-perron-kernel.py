@@ -33,7 +33,7 @@ ALT = ("Three curves over log y from minus 1 to 1, near a gray step from 0 to 1 
 
 @figure("t3-anxf-perron-kernel", size=(FULL, 2.6), aspect="auto", alt=ALT)
 def draw(c):
-    c.axes(-1, 1, -0.3, 1.4, xlabel=r"\log y", ylabel="", xticks=[-1, -0.5, 0.5, 1], yticks=[0.5, 1], over=0.06, zero="")
+    c.axes(-1, 1.12, -0.3, 1.4, xlabel=r"\log y", ylabel="", xticks=[-1, -0.5, 0.5, 1], yticks=[0.5, 1], over=0.06, zero="")
     c.segment((-1, 0), (0, 0), color="muted", width=2.0)
     c.segment((0, 1), (1, 1), color="muted", width=2.0)
     for T, color, dash in ((5, "series3", "dotted"), (20, "series2", "dashed"), (80, "series1", "solid")):
