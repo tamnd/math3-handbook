@@ -1,7 +1,7 @@
 ---
 title: "Phủ"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/09-cdiv-hurwitz.md
-source_hash: "7c0f6b99"
+source_hash: "c615357f"
 translator: agent
 reviewed_by: ""
 ---
