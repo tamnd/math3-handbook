@@ -82,7 +82,7 @@ The proof above is complete except for one point that we only sketched: the uppe
 
 ## Edges that do not matter
 
-Polar coordinates map the rectangle $[0, R] \times [0, 2\pi]$ onto the disc of radius $R$, but this map is no diffeomorphism: the whole edge $r = 0$ goes to the origin, and the edges $\theta = 0$ and $\theta = 2\pi$ go to the same segment. These bad points lie on the edge of the rectangle, a set of content zero, and they do no harm.
+Polar coordinates map the rectangle $[0, R] \times [0, 2\pi]$ onto the disc of radius $R$, but this map is no diffeomorphism. The whole edge $r = 0$ goes to the origin, and the edges $\theta = 0$ and $\theta = 2\pi$ go to the same segment. These bad points lie on the edge of the rectangle, a set of content zero, and they do no harm.
 
 ::: corollary cor:cov-boundary (Change of variables with a bad edge)
 Let $U \subseteq \mathbb{R}^n$ be open, let $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ be of class $C^1$, and let $D \subseteq U$ be compact and Jordan measurable. Suppose that $\boldsymbol{\Phi}$ is one to one on the interior of $D$ and that $\det J_{\boldsymbol{\Phi}} \ne 0$ there. Then $\boldsymbol{\Phi}(D)$ is Jordan measurable, and @eq:cov-formula holds for each $f$ that is continuous on $\boldsymbol{\Phi}(D)$.

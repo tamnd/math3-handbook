@@ -1,7 +1,7 @@
 ---
 title: "Loại trừ các quỹ đạo tuần hoàn"
 source: content/N4-ordinary-differential-equations/11-phase-plane/07-phpl-dulac.md
-source_hash: "64358a30"
+source_hash: "db712da0"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $$ \operatorname{div} (B \mathbf{f}) = -\frac{e}{y} + 0 < 0 \quad \text{trên } 
 Góc phần tư là tập lồi, nên theo @thm:phpl-dulac không có quỹ đạo đóng nào nằm trong $Q$. Đây là khẳng định của @pit:phpl-lv-fragile.
 :::
 
-Cùng hàm $B = 1 / (x y)$ đó không cho thông tin gì với chính hệ Lotka-Volterra @eq:phpl-lotka-volterra, tức là trường hợp $e = 0$: khi đó $\operatorname{div}(B \mathbf{f}) = 0$ trên toàn bộ $Q$, và hệ có một quỹ đạo đóng đi qua mọi điểm của $Q$ trừ $\mathbf{p}$. Khi $\operatorname{div}(B \mathbf{f}) = 0$ trên một tập hình sao, trường $(-B g, B f)$ có rot vô hướng bằng $0$, nên nó là gradient của một hàm $H$ theo @thm:poincare-lemma, và $H$ là một tích phân đầu: $\frac{d}{dt} H(\mathbf{x}) = -B g f + B f g = 0$. Với $B = 1/(xy)$, hàm $H$ này, sai khác dấu, chính là hàm @eq:phpl-lv-integral.
+Cùng hàm $B = 1 / (x y)$ đó không cho thông tin gì với chính hệ Lotka-Volterra @eq:phpl-lotka-volterra, tức là trường hợp $e = 0$. Khi đó $\operatorname{div}(B \mathbf{f}) = 0$ trên toàn bộ $Q$, và hệ có một quỹ đạo đóng đi qua mọi điểm của $Q$ trừ $\mathbf{p}$. Khi $\operatorname{div}(B \mathbf{f}) = 0$ trên một tập hình sao, trường $(-B g, B f)$ có rot vô hướng bằng $0$, nên nó là gradient của một hàm $H$ theo @thm:poincare-lemma, và $H$ là một tích phân đầu: $\frac{d}{dt} H(\mathbf{x}) = -B g f + B f g = 0$. Với $B = 1/(xy)$, hàm $H$ này, sai khác dấu, chính là hàm @eq:phpl-lv-integral.
 
 Với các loài cạnh tranh @eq:phpl-competition, cùng hàm $B = 1/(xy)$ cho $\operatorname{div}(B \mathbf{f}) = -1/y - 1/x < 0$ trên $Q$, và một lần nữa không có quỹ đạo đóng nào nằm trong $Q$. @ex:phpl-competition-no-cycle đã tìm ra điều này bằng chỉ số. Phép thử Dulac không cần biết các điểm cân bằng, và nó dùng được cho $x' = x(a_1 - b_1 x - c_1 y)$, $y' = y(a_2 - b_2 x - c_2 y)$ với mọi $b_1, c_2 > 0$, kể cả khi điểm cân bằng trong $Q$ là một điểm nút chỉ số $1$.
 

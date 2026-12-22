@@ -97,7 +97,7 @@ As $a \to 0$, $e \to 0$ and $x(\varphi) \to 0$ uniformly, so $T \to 2\pi / w'(0)
 ::: solution exr:phpl-index-higher
 1. On the unit circle $\bar z^2 = e^{-2 i \varphi}$, whose angle $-2\varphi$ changes by $-4\pi$. The index is $-2$.
 2. $z^n = e^{i n \varphi}$ has the index $n$, and $\bar z^n$ has the index $-n$. So every integer is the index of an equilibrium.
-3. $\mathbf{f}(\cos\varphi, \sin\varphi) = (\cos^2\varphi, -\sin\varphi)$ has a first component $\ge 0$, and it is $(0, \mp 1)$ only at $\varphi = \pm\frac{\pi}{2}$. So its angle stays in $[-\frac{\pi}{2}, \frac{\pi}{2}]$, and its change is $0$. The index is $0$. Near $\mathbf{0}$ the field points to the right everywhere off the $y$-axis, and towards the $x$-axis: on the left the orbits come in as at a node, on the right they leave as at a saddle, a saddle-node.
+3. $\mathbf{f}(\cos\varphi, \sin\varphi) = (\cos^2\varphi, -\sin\varphi)$ has a first component $\ge 0$, and it is $(0, \mp 1)$ only at $\varphi = \pm\frac{\pi}{2}$. So its angle stays in $[-\frac{\pi}{2}, \frac{\pi}{2}]$, and its change is $0$. The index is $0$. Near $\mathbf{0}$ the field points to the right everywhere off the $y$-axis, and towards the $x$-axis. On the left the orbits come in as at a node, and on the right they leave as at a saddle: the point is a saddle-node.
 4. For $n \ge 2$ and in part 3, $\det D\mathbf{f}(\mathbf{0}) = 0$, so @prop:phpl-index-types does not apply. For $n = 1$ the determinants are $1$ and $-1$, and the indices agree with it.
 :::
 
@@ -176,14 +176,14 @@ Along an orbit $dx = f \, dt$ and $dy = g \, dt$, so $f \, dy - g \, dx = 0$ and
 :::
 
 ::: solution exr:phpl-volterra-paper
-1. Volterra's equations are $x' = x(a - b y)$ for the prey and $y' = y(-c + d x)$ for the predators, with $a$ the growth rate of the prey without predators, $c$ the death rate of the predators without prey, and $b$, $d$ the rates of the encounters.
+1. Volterra's equations are $x' = x(a - b y)$ for the prey and $y' = y(-c + d x)$ for the predators. Here $a$ is the growth rate of the prey without predators, $c$ the death rate of the predators without prey, and $b$, $d$ the rates of the encounters.
 2. The law of the periodic cycle says that the populations vary periodically, with a period that depends only on the constants and the initial values. The law of the conservation of the averages says that the averages over a period are independent of the initial values. They are the first statement of @thm:phpl-lotka-volterra and @eq:phpl-lv-averages.
 3. The new system is $x' = x(a - \varepsilon - b y)$, $y' = y(-c - \varepsilon + d x)$, again of the form of @def:phpl-lotka-volterra, with $a - \varepsilon > 0$ and $c + \varepsilon$ in place of $a$ and $c$. By @eq:phpl-lv-averages the averages are $(c + \varepsilon)/d$ and $(a - \varepsilon)/b$.
 4. During the war $\varepsilon$ was smaller. By part 3 the average of the predators rose and that of the prey fell, so the share of the predators in the catches rose, as D'Ancona had found.
 :::
 
 ::: solution exr:phpl-lotka-paper
-1. Lotka's host plays the part of the prey $x$ and the parasite that of the predator $y$. The constant $a$ is the rate of increase of the hosts without parasites, $c$ the rate of decrease of the parasites without hosts, $b$ the rate at which parasites destroy hosts, and $d$ the rate at which hosts feed parasites.
+1. Lotka's host plays the part of the prey $x$ and the parasite that of the predator $y$. The constant $a$ is the rate of increase of the hosts without parasites, $c$ the rate of decrease of the parasites without hosts. The constant $b$ is the rate at which parasites destroy hosts, and $d$ the rate at which hosts feed parasites.
 2. Separating the variables gives $\frac{a - b y}{y} \, dy = \frac{-c + d x}{x} \, dx$. Integration gives $a \log y - b y = -c \log x + d x + \text{const}$, which is $H(x, y) = \text{const}$.
 3. With $x = c/d + u$ and $y = a/b + v$, the linear equations are $u' = -\frac{b c}{d} v$ and $v' = \frac{a d}{b} u$. So $u'' = -a c \, u$, with the period $2\pi / \sqrt{a c}$.
 4. For @ex:phpl-lv-numbers, $a c = 2$ and $2\pi/\sqrt2 = 4.4429$. The periods $4.4455$ to $5.3754$ grow with the size of the cycle, so the period of small oscillations is only the limit for small cycles.

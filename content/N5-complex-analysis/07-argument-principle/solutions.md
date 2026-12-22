@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:argp-stability
 1. The first one is $(z + 1)^3$, with all zeros at $-1$, so it is stable. For the second one, $a b = 2 < 3 = c$, so it is not stable. Its zeros are near $-1.28$ and $0.14 \pm 1.53 i$.
-2. If $c = 0$, then $0$ is a zero. If $b = 0$ and $c > 0$, the zeros $\pm i \sqrt c$ lie on the axis. Otherwise $p(iy) = (c - y^2) + i b y$ has no zero. For $b > 0$ and $c > 0$ the curve comes from the direction $-1$ in the lower half plane, crosses the negative imaginary axis, the point $c > 0$ and the positive imaginary axis, and returns to the direction $-1$ in the upper half plane. The argument increases by $2\pi$, so $L - R = 2$ and $L = 2$. For $b < 0$ the curve runs the other way, the change is $-2\pi$ and $R = 2$. For $c < 0$ the curve stays in the left half plane, the change is $0$ and $L = R = 1$.
+2. If $c = 0$, then $0$ is a zero. If $b = 0$ and $c > 0$, the zeros $\pm i \sqrt c$ lie on the axis. Otherwise $p(iy) = (c - y^2) + i b y$ has no zero. For $b > 0$ and $c > 0$ the curve comes from the direction $-1$ in the lower half plane and crosses the negative imaginary axis, the point $c > 0$ and the positive imaginary axis. Then it returns to the direction $-1$ in the upper half plane. The argument increases by $2\pi$, so $L - R = 2$ and $L = 2$. For $b < 0$ the curve runs the other way, the change is $-2\pi$ and $R = 2$. For $c < 0$ the curve stays in the left half plane, the change is $0$ and $L = R = 1$.
 3. By the rule for cubics, it is stable exactly when $k > 0$ and $2 \cdot 3 > k$, that is $0 < k < 6$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/12-markov/exercises.md
-source_hash: "fe8a7393"
+source_hash: "bb77d9ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Một bước ngẫu nhiên trên $\{0, 1, \dots, N\}$ di chuyển từ 0 đến
 :::
 
 ::: exercise exr:markov-period-gcd {level=2}
-Một trạng thái $i$ nằm trên hai chu trình của đồ thị chuyển, có độ dài 3 và 5, và xích không có cách nào khác để quay lại $i$ ngoài việc đi vòng quanh các chu trình này theo một thứ tự nào đó. Hãy tìm chu kỳ của $i$. Hãy tìm tập $R(i)$, và số $N$ nhỏ nhất với $n \in R(i)$ với mọi $n \ge N$. Hãy so sánh với cận $q^2$ của @exr:markov-large-returns.
+Một trạng thái $i$ nằm trên hai chu trình của đồ thị chuyển, có độ dài 3 và 5. Xích không có cách nào khác để quay lại $i$ ngoài việc đi vòng quanh các chu trình này theo một thứ tự nào đó. Hãy tìm chu kỳ của $i$. Hãy tìm tập $R(i)$, và số $N$ nhỏ nhất với $n \in R(i)$ với mọi $n \ge N$. Hãy so sánh với cận $q^2$ của @exr:markov-large-returns.
 :::
 
 ::: exercise exr:markov-biased-walk {level=2}
