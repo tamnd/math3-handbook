@@ -3,7 +3,7 @@
 (a) The graph of (x^2 - y^2)/2 with 16 geodesics of length 2 from the origin and the closed curve of their ends.
 (b) The same directions in the plane, with the circle of radius 2.
 
-The geodesics solve p'' = -(Hess h(p', p')/(1 + |grad h|^2)) grad h with 400 steps of the classical method of Runge and
+The geodesics solve p'' = -(Hess h(p', p')/(1 + |grad h|^2)) grad h with 100 steps of the classical method of Runge and
 Kutta. The program checks the speed, that K = -1/(1 + x^2 + y^2)^2 at the origin is -1, and that the distance of two
 neighbouring ends along the curve is larger than in the plane. It prints the length of the curve of the ends.
 """
@@ -15,7 +15,7 @@ import numpy as np
 from mhb.figlib import FULL, figure
 from rmetkit import Scene, grid
 
-T, STEPS, N = 2.0, 400, 16
+T, STEPS, N = 2.0, 100, 16
 
 
 def lift(p):
@@ -42,7 +42,7 @@ def flow(a):
 
 
 RAYS = [flow(2 * math.pi * k / N) for k in range(N)]
-CIRCLE = [lift(flow(2 * math.pi * k / 240)[-1]) for k in range(241)]
+CIRCLE = [lift(flow(2 * math.pi * k / 160)[-1]) for k in range(161)]
 LEN = sum(np.linalg.norm(q - p) for p, q in zip(CIRCLE, CIRCLE[1:]))
 assert abs(math.dist(CIRCLE[0], CIRCLE[-1])) < 1e-12 and LEN > 2 * math.pi * T
 print("length of the curve of the ends", round(LEN, 4), "in the plane", round(2 * math.pi * T, 4))
@@ -57,7 +57,7 @@ def picture(a, b):
               edge="muted", width=0.05, k=(0.6, 0.94), opacity=0.7)
     s.draw()
     for r in RAYS:
-        a.path([lift(p) for p in r[::20]], color="series1", width=1.0)
+        a.path([lift(p) for p in r[::5]], color="series1", width=1.0)
     a.path(CIRCLE, color="series2", width=1.1)
     a.point((0, 0, 0), r=1.5)
     b.camera = None

@@ -54,7 +54,7 @@ for i in range(1, 1000):
 GAP = [dist(z, CEN) for z in WALK]
 assert all(g <= RAD / math.sqrt(i + 1) + 1e-9 for i, g in enumerate(GAP))
 print("centre", round(CEN.real, 5), round(CEN.imag, 5), "r", round(RAD, 5), "points on the ball", ON)
-print("distances after 1, 10, 100, 1000 steps", [round(GAP[i - 1], 5) for i in (1, 2, 10, 100, 1000)])
+print("d(c_i, c) for i = 1, 2, 10, 100, 1000", [round(GAP[i - 1], 5) for i in (1, 2, 10, 100, 1000)])
 ALT = ("On the left a disc with five points. A circle passes through three of them and contains the others. A path that turns "
        "often leads from one point to the centre of the circle. On the right a falling curve with many small steps below a "
        "straight falling line.")
