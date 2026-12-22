@@ -1,7 +1,7 @@
 ---
 title: Tập thống trị
 source: content/D4-probabilistic-method/02-alterations/04-altr-dominating.md
-source_hash: "64677ab7"
+source_hash: "053b176e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một tập $D$ gồm các đỉnh của một đồ thị $G$ là một **tập
 
 Tập mọi đỉnh là tập thống trị, nên $\gamma(G) \le n$. Cho $\Delta$ là bậc lớn nhất. Mỗi đỉnh thống trị nhiều nhất $\Delta + 1$ đỉnh, nên $\gamma(G) \ge n / (\Delta + 1)$. Một tập ngẫu nhiên thống trị phần lớn các đỉnh khi các đỉnh của nó có nhiều láng giềng, và một bước sửa thêm vào các đỉnh mà nó bỏ sót.
 
-::: theorem thm:altr-dominating (Tập thống trị từ một tập ngẫu nhiên) {lean="none: a random set with real probability and the estimate `(1 - p)^{δ + 1} ≤ e^{-p(δ + 1)}`; the proof is long"}
+::: theorem thm:altr-dominating (Tập thống trị từ một tập ngẫu nhiên) {lean="none: a random set with a real probability and the estimate `(1 - p)^(δ + 1) ≤ exp(-p(δ + 1))`; the proof is long"}
 Cho $G$ là một đồ thị có $n$ đỉnh và bậc nhỏ nhất $\delta$. Khi đó
 $$ \gamma(G) \le \frac{n \bigl( 1 + \ln(\delta + 1) \bigr)}{\delta + 1} . $$ {#eq:altr-dominating}
 :::

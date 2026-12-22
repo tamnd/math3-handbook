@@ -20,7 +20,7 @@ where the sum is over the primes $p \le x$ and $M \approx 0.2615$ is a constant 
 
 ## Turán's proof
 
-::: theorem thm:smm-hardy-ramanujan (Hardy and Ramanujan) {lean="none: needs Mertens' estimate `∑_{p ≤ N} 1/p = ln ln N + O(1)`, not in Mathlib"}
+::: theorem thm:smm-hardy-ramanujan (Hardy and Ramanujan) {lean="none: needs Mertens' estimate that the sum of 1/p over the primes p ≤ N is ln ln N + O(1), which is not in Mathlib"}
 Let $g(N) \to \infty$ as $N \to \infty$, and let $n$ be uniform in $[N]$. Then
 $$ \mathbb{P}\Bigl( \lvert \omega(n) - \ln \ln N \rvert > g(N) \sqrt{\ln \ln N} \Bigr) \to 0 , $$
 and the same holds for $\Omega(n)$ in place of $\omega(n)$.

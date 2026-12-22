@@ -1,7 +1,7 @@
 ---
 title: Số ước nguyên tố
 source: content/D4-probabilistic-method/03-second-moment/03-smm-hardy-ramanujan.md
-source_hash: "c7cc97ee"
+source_hash: "af127487"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ trong đó tổng lấy trên các số nguyên tố $p \le x$ và $M \approx 0.
 
 ## Chứng minh của Turán
 
-::: theorem thm:smm-hardy-ramanujan (Hardy và Ramanujan) {lean="none: needs Mertens' estimate `∑_{p ≤ N} 1/p = ln ln N + O(1)`, not in Mathlib"}
+::: theorem thm:smm-hardy-ramanujan (Hardy và Ramanujan) {lean="none: needs Mertens' estimate that the sum of 1/p over the primes p ≤ N is ln ln N + O(1), which is not in Mathlib"}
 Cho $g(N) \to \infty$ khi $N \to \infty$, và cho $n$ có phân phối đều trong $[N]$. Khi đó
 $$ \mathbb{P}\Bigl( \lvert \omega(n) - \ln \ln N \rvert > g(N) \sqrt{\ln \ln N} \Bigr) \to 0 , $$
 và điều tương tự đúng với $\Omega(n)$ thay cho $\omega(n)$.
