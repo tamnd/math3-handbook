@@ -51,7 +51,7 @@ For $k = 1$ the theorem gives one nodal domain, so $\varphi_1$ has one sign. For
 ::: example ex:eei-square-ten (The eigenvalue 10 of a square)
 On $(0, \pi)^2$ the eigenvalues are $j^2 + k^2 = 2, 5, 5, 8, 10, 10, \dots$, so $\lambda_5 = \lambda_6 = 10$. Take
 $$ u_t = \sin x \sin 3y + t \, \sin 3x \sin y = \sin x \sin y \, \big( 1 + 2 \cos 2y + t \, (1 + 2 \cos 2x) \big) . $$ {#eq:eei-square-ten}
-The second form uses $\sin 3y = \sin y \, (1 + 2 \cos 2y)$. For $t = 0$ the nodal set consists of two lines, and there are $3$ nodal domains. For $t = 1$ it is the closed curve $\cos 2x + \cos 2y = -1$, which does not meet the boundary. It leaves $2$ domains. For $t = -1$ it is $\cos 2x = \cos 2y$, the two diagonals, with $4$ domains. By the theorem $5$ is the limit. No function in this family reaches it. The number changes at $t = \frac13$: for $0 \le t \le \frac13$ the nodal lines end on the sides $x = 0$ and $x = \pi$, and for $\frac13 < t < 3$ they do not meet the boundary.
+The second form uses $\sin 3y = \sin y \, (1 + 2 \cos 2y)$. For $t = 0$ the nodal set consists of two lines, and there are $3$ nodal domains. For $t = 1$ it is the closed curve $\cos 2x + \cos 2y = -1$, which does not meet the boundary. It leaves $2$ domains. For $t = -1$ it is $\cos 2x = \cos 2y$, the two diagonals, with $4$ domains. By the theorem $5$ is the limit. No function in this family reaches it. The number changes at $t = \frac13$: for $0 \le t \le \frac13$ the nodal lines end on the sides $x = 0$ and $x = \pi$, and for $\frac13 < t < 3$ they do not meet the boundary (@fig:eei-nodal).
 :::
 
 ::: figure fig:eei-nodal {fig=n11-eei-nodal width=0.95}

@@ -9,7 +9,7 @@ A drop of ink sits in a channel, and the water flows to the right with the speed
 ::: example ex:eei-drift (Drift on an interval)
 Let $Lu = -u'' + bu'$ on $(0, 1)$ with a constant $b$. Put $u = e^{bx/2} v$. Then $Lu = e^{bx/2} \big( -v'' + \frac{b^2}{4} v \big)$. So $Lu = \lambda u$ with $u(0) = u(1) = 0$ means $-v'' = \big( \lambda - \frac{b^2}4 \big) v$, and
 $$ \lambda_k = k^2 \pi^2 + \frac{b^2}{4} , \qquad u_k = e^{bx/2} \sin k \pi x . $$ {#eq:eei-drift}
-For $b = 4$ the first one is $\pi^2 + 4 = 13.8696$ with $u_1 = e^{2x} \sin \pi x > 0$. The drift pushes the ink against a wall, so it disappears faster.
+For $b = 4$ the first one is $\pi^2 + 4 = 13.8696$ with $u_1 = e^{2x} \sin \pi x > 0$. The drift pushes the ink against a wall, so it disappears faster (@fig:eei-principal).
 :::
 
 ::: figure fig:eei-principal {fig=n11-eei-principal width=0.8}
@@ -21,7 +21,7 @@ In one dimension a change of the unknown function removes the drift. In the plan
 ::: example ex:eei-rotation (Stirring)
 Let $U$ be the unit disc and $Lu = -\Delta u + \beta \, \partial_\theta u$, where $\partial_\theta = x \partial_y - y \partial_x$ is the derivative along circles. The functions $u = J_m(j_{m,k} r) \, e^{\pm i m \theta}$ of @thm:psv-disc satisfy $-\Delta u = j_{m,k}^2 u$ and $\partial_\theta u = \pm i m u$. So the eigenvalues are
 $$ \lambda = j_{m,k}^2 \pm i \beta m , \qquad m \ge 0 , \ k \ge 1 . $$ {#eq:eei-rotation}
-For $\beta \ne 0$ only those with $m = 0$ are real. The smallest real part belongs to $j_{0,1}^2 = 5.783$. This number is real, its eigenfunction $J_0(j_{0,1} r)$ is positive, and it does not depend on $\beta$.
+For $\beta \ne 0$ only those with $m = 0$ are real. The smallest real part belongs to $j_{0,1}^2 = 5.783$. This number is real, its eigenfunction $J_0(j_{0,1} r)$ is positive, and it does not depend on $\beta$ (@fig:eei-complex).
 :::
 
 ::: figure fig:eei-complex {fig=n11-eei-complex width=0.95}

@@ -68,7 +68,7 @@ On $\partial U$ we have $u = 0$ and $\nabla u = (\partial_\nu u) \nu$, so $F \cd
 *Part 2.* If $x \in \partial U$, then the segment from $0$ to $x$ lies in $\bar U$. So the direction $-x$ does not point strictly out of $U$, which means $x \cdot \nu \ge 0$. The right side of @eq:eei-pohozaev is $\ge 0$. For $p > 2^*$ the factor on the left side is negative, so $\int |u|^p = 0$. For $p = 2^*$ the left side is $0$. If $u > 0$, then $\partial_\nu u < 0$ on $\partial U$ by @cor:emx-positive, so $x \cdot \nu = 0$ on all of $\partial U$. But $\int_{\partial U} x \cdot \nu \, dS = n |U| > 0$.
 :::
 
-The equality @eq:eei-pohozaev is the **Pohozaev identity**. The proof is the one of Hadamard's formula: we move the domain by $V(x) = x$, and we compare the changes. The two integrals in $J$ scale with different powers. Only for $p = 2^*$ do these powers agree. Then a solution can shrink to a point without a change of energy, and a minimizing sequence does this.
+The equality @eq:eei-pohozaev is the **Pohozaev identity**. The proof is the one of Hadamard's formula: we move the domain by $V(x) = x$, and we compare the changes. The two integrals in $J$ scale with different powers. Only for $p = 2^*$ do these powers agree. Then a solution can shrink to a point without a change of energy, and a minimizing sequence does this. In the unit ball @fig:eei-pohozaev shows what happens for $p$ near $2^*$.
 
 ::: figure fig:eei-pohozaev {fig=n11-eei-pohozaev width=0.8}
 The largest value $u(0)$ of the positive radial solution of $-\Delta u = u^{p-1}$ in the unit ball of $\mathbb{R}^3$, against $p$. It is $6.897$ for $p = 4$ and $7.22$ for $p = 5.5$. It has a minimum of $5.98$ near $p = 4.75$, and it grows without bound for $p \to 6 = 2^*$ and for $p \to 2$.

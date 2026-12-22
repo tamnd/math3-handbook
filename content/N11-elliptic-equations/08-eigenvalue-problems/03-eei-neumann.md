@@ -35,7 +35,7 @@ For Dirichlet eigenvalues a smaller domain has higher tones. Many readers expect
 ::: example ex:eei-rectangles (A rectangle in a square)
 The rectangle $(0, l) \times (0, h)$ has the eigenfunctions $\cos \frac{j \pi x}{l} \cos \frac{k \pi y}{h}$ with the Neumann eigenvalues
 $$ \pi^2 \Big( \frac{j^2}{l^2} + \frac{k^2}{h^2} \Big) , \qquad j, k = 0, 1, 2, \dots $$ {#eq:eei-rectangle}
-(@exr:eei-neumann-rectangle). So $\mu_2 = \pi^2 / \max(l, h)^2$: only the longer side counts. The unit square has $\mu_2 = \pi^2 = 9.870$. A rectangle with the sides $1.3$ and $0.1$, turned by $45$ degrees, fits into this square, because $\frac{1.3 + 0.1}{\sqrt2} = 0.990 < 1$. It has $\mu_2 = \frac{\pi^2}{1.69} = 5.840$. The smaller set has the *lower* eigenvalue.
+(@exr:eei-neumann-rectangle). So $\mu_2 = \pi^2 / \max(l, h)^2$: only the longer side counts. The unit square has $\mu_2 = \pi^2 = 9.870$. A rectangle with the sides $1.3$ and $0.1$, turned by $45$ degrees, fits into this square, because $\frac{1.3 + 0.1}{\sqrt2} = 0.990 < 1$. It has $\mu_2 = \frac{\pi^2}{1.69} = 5.840$. The smaller set has the *lower* eigenvalue (@fig:eei-neumann).
 :::
 
 ::: figure fig:eei-neumann {fig=n11-eei-neumann width=0.95}
