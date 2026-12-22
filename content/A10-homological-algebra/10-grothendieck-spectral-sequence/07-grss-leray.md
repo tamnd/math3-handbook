@@ -76,6 +76,35 @@ Left: three arcs that cover a circle. Right: each arc is a corner of a triangle,
 If all nonempty intersections are connected, the Čech complex of a constant sheaf depends only on the list of the nonempty intersections, the *nerve* of the cover. The function `Nerve` builds this complex from the maximal intersections.
 
 ```go file=examples/A10/grss/cech.go region=nerve
+func Nerve(n int, facets []uint) chcx.Complex {
+    basis := make([][]uint, n) // basis[p]: the sets of p+1 indices
+    number := map[uint]int{}
+    for s := uint(1); s < 1<<n; s++ {
+        for _, f := range facets {
+            if s&^f == 0 {
+                p := bits.OnesCount(s) - 1
+                number[s] = len(basis[p])
+                basis[p] = append(basis[p], s)
+                break
+            }
+        }
+    }
+    c := chcx.Complex{Dims: []int{len(basis[0])}}
+    for p := 1; p < n && len(basis[p]) > 0; p++ {
+        d := chcx.Zero(len(basis[p]), len(basis[p-1]))
+        for row, s := range basis[p] {
+            sign := int64(1)
+            for rest := s; rest != 0; rest &= rest - 1 {
+                i := rest & -rest // the next index of s
+                d[row][number[s&^i]] = sign
+                sign = -sign
+            }
+        }
+        c.Dims = append(c.Dims, len(basis[p]))
+        c.Diff = append(c.Diff, d)
+    }
+    return c
+}
 ```
 
 For the four sets of a cover of $S^2$ that meet as the faces of a tetrahedron it returns $\mathbb{Z}$, $0$, $\mathbb{Z}$.
