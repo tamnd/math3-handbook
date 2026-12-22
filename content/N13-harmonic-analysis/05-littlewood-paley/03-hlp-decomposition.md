@@ -43,7 +43,7 @@ The proof of part 2 of @thm:hmx-fatou shows that the last integral tends to $0$ 
 *Part 3.* Now $t = 2^{1-j} \to \infty$. By Hölder's inequality $|f * \Phi_t(x)| \le \lVert f \rVert_p \lVert \Phi_t \rVert_{p'} = t^{-n/p} \lVert f \rVert_p \lVert \Phi \rVert_{p'} \to 0$. Let $1 < p < \infty$. For $g \in C_c(\mathbb{R}^n)$ @cor:hip-young gives $\lVert g * \Phi_t \rVert_p \le \lVert g \rVert_1 \lVert \Phi_t \rVert_p = t^{-n/p'} \lVert g \rVert_1 \lVert \Phi \rVert_p \to 0$. As $C_c(\mathbb{R}^n)$ is dense in $L^p$ and $\lVert f * \Phi_t \rVert_p \le \lVert \Phi \rVert_1 \lVert f \rVert_p$ for all $t$, the same limit holds for every $f \in L^p$.
 :::
 
-Each limit in the proposition can fail at the end points. For $f = 1$ all $\Delta_j f$ are $0$, because $\int \psi \, dx = \hat\psi(0) = 0$. So for bounded functions we need the low part $\Delta_{<0} f$. For $f \in L^1$ the integral of each $\Delta_j f$ is $0$, so the sum over $\mathbb{Z}$ cannot converge to $f$ in $L^1$ if $\int f \, dx \ne 0$.
+The limits of part 3 can fail at the end points. For $f = 1$ all $\Delta_j f$ are $0$, because $\int \psi \, dx = \hat\psi(0) = 0$. So for bounded functions we need the low part $\Delta_{<0} f$. For $f \in L^1$ the integral of each $\Delta_j f$ is $0$, so the sum over $\mathbb{Z}$ cannot converge to $f$ in $L^1$ if $\int f \, dx \ne 0$.
 
 ::: example ex:hlp-sign (The pieces of a jump)
 Let $n = 1$ and $f = \operatorname{sgn}$. As $\int \psi \, dx = 0$,
