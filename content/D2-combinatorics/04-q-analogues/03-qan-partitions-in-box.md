@@ -20,7 +20,7 @@ Read the cells above the path row by row from the top. A row of the box at a gre
 
 Conversely, a partition $\lambda$ that fits in the box $(n - k) \times k$ has a unique path along the lower right edge of its diagram, from $(0, 0)$ to $(k, n - k)$. So words, paths and partitions in the box are three views of one family.
 
-::: theorem thm:qan-partitions-in-box (Partitions in a box)
+::: theorem thm:qan-partitions-in-box (Partitions in a box) {lean="none: needs the bijection of partitions in a box with words; long"}
 For integers $a, b \ge 0$,
 $$ \sum_{\lambda \text{ fits in the box } a \times b} q^{|\lambda|} = \binom{a + b}{a}_q , $$ {#eq:qan-box}
 where $|\lambda|$ is the sum of the parts of $\lambda$. So the coefficient of $q^m$ in $\binom{a + b}{a}_q$ is the number of partitions of $m$ into at most $a$ parts, each at most $b$.
@@ -38,7 +38,7 @@ The proof of @thm:qan-pascal sorted the words by their last letter. In the box, 
 
 Let the width $b$ of the box grow. A partition of $m$ with at most $a$ parts fits in the box $a \times b$ once $b \ge m$. So for each $m$ the coefficient of $q^m$ in $\binom{a + b}{a}_q$ is the number of partitions of $m$ into at most $a$ parts, once $b \ge m$. By conjugation this is also the number of partitions of $m$ with parts at most $a$, and D1 counted these by the product @eq:gf-partitions-at-most. This proves the next corollary.
 
-::: corollary cor:qan-box-limit (The box without a right side)
+::: corollary cor:qan-box-limit (The box without a right side) {lean="none: rests on thm:qan-partitions-in-box"}
 For each $a \ge 0$, as formal power series in $q$,
 $$ \lim_{b \to \infty} \binom{a + b}{a}_q = \sum_{\lambda \text{ has at most } a \text{ parts}} q^{|\lambda|} = \frac{1}{(1 - q)(1 - q^2) \cdots (1 - q^a)} . $$ {#eq:qan-box-limit}
 The limit means that for each $m$ the coefficient of $q^m$ is the same for all $b \ge m$.
