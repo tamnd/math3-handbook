@@ -86,6 +86,8 @@ symbols:
     local:
       - scope: A8/08-symmetric-group
         meaning: the tabloid of a filling t, the filling up to the order inside each row, as {t}
+      - scope: C8/08-canonical-transformations
+        meaning: 'the Poisson bracket \{f, g\} = omega(X_f, X_g) of two functions on a phase space'
   - latex: \le
     macro: \le
     meaning: is less than or equal to
@@ -214,6 +216,8 @@ symbols:
         meaning: the moment of inertia of a body about an axis
       - scope: D11/10-combinatorial-geometry
         meaning: the number of lattice points inside a lattice polygon
+      - scope: C8/08-canonical-transformations
+        meaning: 'the second coordinate (q^2 + p^2)/2 of the oscillator, with the angle phi; the identity block inside J keeps the general meaning'
   - latex: 'A^{-1}'
     meaning: the inverse of a square matrix A
     concept: inverse-matrix
@@ -395,6 +399,8 @@ symbols:
         meaning: the multiplication operator M_g f = g f by a bounded function g
       - scope: C4/10-proximal-methods
         meaning: the Moreau envelope M_{lambda f} of f with the parameter lambda
+      - scope: C8/08-canonical-transformations
+        meaning: 'a component of the angular momentum, as M_1, and the momentum function of a one-parameter group, as M_xi'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -605,6 +611,8 @@ symbols:
         meaning: the prism operator of a homotopy, from C_n(X) to C_{n+1}(Y)
       - scope: P4/02-countable-chains
         meaning: the transition matrix of a chain on a countable space
+      - scope: C8/08-canonical-transformations
+        meaning: 'a linear map of R^(2n) or its matrix, tested by P^T J P = J'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -654,6 +662,8 @@ symbols:
         scope: D5/02-linear-codes
       - scope: N8/06-plancherel
         meaning: the Hilbert transform on L^2(R), as H f, the multiplier -i sgn(xi)
+      - scope: C8/08-canonical-transformations
+        meaning: 'the Hamiltonian, a function on the phase space'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1087,6 +1097,8 @@ symbols:
         meaning: the diagonal matrix of the degrees of a weighted graph
       - scope: A8/11-modular-representations
         meaning: the decomposition matrix of G at p
+      - scope: C8/08-canonical-transformations
+        meaning: 'the derivative matrix of a map, as D Phi'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2039,6 +2051,8 @@ symbols:
         meaning: the intersection K_s = K n sHs^-1 in the Mackey formula
       - scope: A8/09-young-tableaux
         meaning: the Kostka number K_{lambda mu}, the number of semistandard tableaux of shape lambda and content mu
+      - scope: C8/08-canonical-transformations
+        meaning: 'the kick of a splitting method, as K_a, and the modified Hamiltonian H + h^2 H_2, as K_h'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -2539,6 +2553,8 @@ symbols:
         meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
       - scope: P4/03-harmonic-drift
         meaning: a hitting probability as a function of the start
+      - scope: C8/08-canonical-transformations
+        meaning: 'the step of a numerical method, and a diffeomorphism of the configuration space whose cotangent lift is hat h'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -2812,6 +2828,8 @@ symbols:
         meaning: the Runge-Lenz vector x' x M - k x/|x| of the Kepler problem
       - scope: C8/02-lagrangian-mechanics
         meaning: the vector potential of a magnetic field
+      - scope: C8/08-canonical-transformations
+        meaning: 'the Runge-Lenz vector (p x M)/m - k q/|q| of the Kepler problem'
   - latex: 'w(., .)'
     meaning: the winding number of a closed curve around a point
     concept: winding-number
@@ -4922,6 +4940,8 @@ symbols:
         meaning: the constant of smoothness L_max of all the terms f_i of a finite sum
       - scope: D4/07-exposure-martingales
         meaning: the length of a longest increasing subsequence of a uniform random permutation of [n], as L_n
+      - scope: C8/08-canonical-transformations
+        meaning: 'the drift of a splitting method, the flow of the kinetic energy, as L_a'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -6230,6 +6250,8 @@ symbols:
     local:
       - scope: G5
         meaning: the group Z_n(C) of the cycles of degree n of a chain complex
+      - scope: C8/08-canonical-transformations
+        meaning: 'the time-dependent vector field of the Moser argument, as Z_t'
   - latex: '\operatorname{lev}_{.}'
     meaning: 'the level of fill of position $(i, j)$'
     concept: level-of-fill
@@ -6980,6 +7002,8 @@ symbols:
         meaning: the Young subgroup S_lambda of the permutations that keep each block of the partition lambda
       - scope: N8
         meaning: the partial sum of order N of the Fourier series of f, the sum of hat f(n) e^{i n theta} over |n| <= N, as S_N f
+      - scope: C8/08-canonical-transformations
+        meaning: 'one step of the Störmer-Verlet method with the step h, as S_h'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -7101,6 +7125,9 @@ symbols:
     meaning: the canonical height of a point P, the limit of h(2^n P)/4^n
     concept: canonical-height
     volume: T4
+    local:
+      - scope: C8/08-canonical-transformations
+        meaning: 'the cotangent lift of a diffeomorphism h of the configuration space'
   - latex: '\bar{E}'
     meaning: the curve y^2 = x^3 - 2ax^2 + (a^2 - 4b)x paired with y^2 = x^3 + ax^2 + bx by the 2-isogeny
     volume: T4
@@ -7296,6 +7323,8 @@ symbols:
         scope: C5
       - scope: C5/08-mixture-models
         meaning: the derivative of the EM map at its limit
+      - scope: C8/08-canonical-transformations
+        meaning: 'the 2n by 2n matrix with the blocks 0, I, -I, 0, of the standard symplectic form'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -7442,6 +7471,8 @@ symbols:
         meaning: the angle from one nearest point of an orbit to the next
       - scope: D4/11-derandomization
         meaning: the potential of a position of a Maker-Breaker game, the sum of 2^{-f(A)} over the alive winning sets
+      - scope: C8/08-canonical-transformations
+        meaning: 'a canonical map between phase spaces'
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -8590,3 +8621,12 @@ symbols:
     meaning: the dimension of the part of degree m of the free Lie algebra on n letters
     concept: free-lie-algebra
     volume: A9
+  # C8 Classical Mechanics, Chapter 8
+  - latex: '\mathbf{D}'
+    meaning: 'the scaled Runge-Lenz vector of the Kepler problem, with {D_1, D_2} = M_3'
+    concept: poisson-bracket
+    volume: C8
+  - latex: '\tilde{H}'
+    meaning: 'the modified Hamiltonian of a symplectic integrator'
+    concept: symplectic-integrator
+    volume: C8

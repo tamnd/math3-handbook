@@ -4324,3 +4324,69 @@
     vi: lực Coriolis
   home: C8/02-lagrangian-mechanics/06-lagm-rotating
   prerequisites: [lagrange-equations, cross-product]
+- id: canonical-transformation
+  term:
+    en: canonical transformation
+    vi: phép biến đổi chính tắc
+  forms:
+    en: [canonical transformations, canonical map, canonical maps]
+    vi: [các phép biến đổi chính tắc, ánh xạ chính tắc]
+  home: C8/08-canonical-transformations/01-cano-opening
+  prerequisites: [symplectic-form, hamiltonian-vector-field]
+- id: canonical-coordinates
+  term:
+    en: canonical coordinates
+    vi: tọa độ chính tắc
+  forms:
+    en: [canonical coordinate]
+  home: C8/08-canonical-transformations/01-cano-opening
+  prerequisites: [canonical-transformation, symplectic-form]
+- id: poisson-bracket
+  term:
+    en: Poisson bracket
+    vi: móc Poisson
+  forms:
+    en: [Poisson brackets]
+    vi: [các móc Poisson]
+  home: C8/08-canonical-transformations/02-cano-poisson
+  prerequisites: [hamiltonian-vector-field, lie-bracket-vector-fields]
+- id: poisson-theorem-integrals
+  term:
+    en: "Poisson's theorem"
+    vi: định lý Poisson
+  home: C8/08-canonical-transformations/03-cano-integrals
+  prerequisites: [poisson-bracket, first-integral]
+- id: cotangent-lift
+  term:
+    en: cotangent lift
+    vi: nâng đối tiếp xúc
+  forms:
+    en: [cotangent lifts]
+    vi: [các nâng đối tiếp xúc]
+  home: C8/08-canonical-transformations/04-cano-tests
+  prerequisites: [cotangent-bundle, canonical-transformation]
+- id: symplectic-euler-method
+  term:
+    en: symplectic Euler method
+    vi: phương pháp Euler symplectic
+  forms:
+    en: [symplectic Euler]
+  home: C8/08-canonical-transformations/06-cano-integrators
+  prerequisites: [euler-method, symplectic-integrator]
+- id: stormer-verlet-method
+  term:
+    en: Störmer-Verlet method
+    vi: phương pháp Störmer-Verlet
+  forms:
+    en: [Störmer-Verlet, Verlet method, leapfrog method]
+  home: C8/08-canonical-transformations/06-cano-integrators
+  prerequisites: [symplectic-euler-method]
+- id: symplectic-integrator
+  term:
+    en: symplectic integrator
+    vi: phương pháp tích phân symplectic
+  forms:
+    en: [symplectic integrators]
+    vi: [các phương pháp tích phân symplectic]
+  home: C8/08-canonical-transformations/06-cano-integrators
+  prerequisites: [canonical-transformation, euler-method]
