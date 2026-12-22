@@ -69,7 +69,7 @@ Cho $C \ne \mathbb{F}_q^n$ là một mã tuyến tính hoàn hảo trên $\mathb
 :::
 
 ::: exercise exr:macw-compute {level=3 compute=true}
-Giải bài toán quy hoạch tuyến tính cho $A_2(n, d)$ với $d \in \{4, 6, 8\}$ và $d \le n \le 24$ bằng phân số chính xác, và kiểm tra mỗi chứng nhận. So sánh kết quả với @fig:cbd-opening khi $n \le 9$, và với các cận trên trong bảng của Brouwer [@brouwer2026]. Với những $(n, d)$ nào thì phần nguyên bằng cận trên tốt nhất?
+Giải bài toán quy hoạch tuyến tính cho $A_2(n, d)$ với $d \in \{4, 6, 8\}$ và $d \le n \le 24$ bằng phân số chính xác, và kiểm tra mỗi chứng chỉ. So sánh kết quả với @fig:cbd-opening khi $n \le 9$, và với các cận trên trong bảng của Brouwer [@brouwer2026]. Với những $(n, d)$ nào thì phần nguyên bằng cận trên tốt nhất?
 :::
 
 ::: exercise exr:macw-paper {level=4 source=macwilliams1963}

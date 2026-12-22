@@ -84,7 +84,7 @@ Số clique là Lipschitz theo cạnh và Lipschitz theo đỉnh. Phần 1 của
 :::
 
 ::: solution exr:expo-distinct-values
-Nếu $X(y) \ge s$, ta chọn $s$ vị trí mà tại đó $y$ có các giá trị phân biệt. Mỗi $z$ trùng với $y$ tại các vị trí đó có ít nhất $s$ giá trị phân biệt, nên $X$ là một hàm có chứng nhận. Đổi $\xi_i$ làm mất nhiều nhất một giá trị và thêm nhiều nhất một giá trị, nên $X$ thay đổi không quá 1. Với một trung vị nguyên $m \ge 1$, @cor:expo-median cho $\mathbb{P}(X \le m - t\sqrt{m}) \le 2e^{-t^2/4}$, và $\mathbb{P}(X \ge b) \le 2e^{-t^2/4}$ khi $b - t\sqrt{b} \ge m$. Vì $X \le K$ nên thang đo không quá $\sqrt{K}$, trong khi @thm:expo-bounded-differences cho $\sqrt{N}$. Thang đo thứ nhất tốt hơn khi $K$ nhỏ hơn $N$ nhiều.
+Nếu $X(y) \ge s$, ta chọn $s$ vị trí mà tại đó $y$ có các giá trị phân biệt. Mỗi $z$ trùng với $y$ tại các vị trí đó có ít nhất $s$ giá trị phân biệt, nên $X$ là một hàm có chứng chỉ. Đổi $\xi_i$ làm mất nhiều nhất một giá trị và thêm nhiều nhất một giá trị, nên $X$ thay đổi không quá 1. Với một trung vị nguyên $m \ge 1$, @cor:expo-median cho $\mathbb{P}(X \le m - t\sqrt{m}) \le 2e^{-t^2/4}$, và $\mathbb{P}(X \ge b) \le 2e^{-t^2/4}$ khi $b - t\sqrt{b} \ge m$. Vì $X \le K$ nên thang đo không quá $\sqrt{K}$, trong khi @thm:expo-bounded-differences cho $\sqrt{N}$. Thang đo thứ nhất tốt hơn khi $K$ nhỏ hơn $N$ nhiều.
 :::
 
 ::: solution exr:expo-lis-compute

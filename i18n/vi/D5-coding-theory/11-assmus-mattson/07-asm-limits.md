@@ -24,7 +24,7 @@ Số từ có mỗi trọng số $i \le 55$ mà mã của một mặt phẳng x�
 Không có hệ Steiner $S(2, 11, 111)$. Vậy không có mặt phẳng xạ ảnh cấp 10.
 :::
 
-Chứng minh dựa trên một tính toán dài [@lam1989]. Chính Lam đã bàn về các lỗi phần cứng có thể xảy ra [@lam1991]. Năm 2021, một chương trình thứ hai thực hiện lại một phần chính của cuộc tìm kiếm, với các chứng nhận mà các chương trình khác có thể kiểm tra [@bright2021]. Vậy các điều kiện chia hết, và cả bất đẳng thức Fisher, là cần nhưng không đủ.
+Chứng minh dựa trên một tính toán dài [@lam1989]. Chính Lam đã bàn về các lỗi phần cứng có thể xảy ra [@lam1991]. Năm 2021, một chương trình thứ hai thực hiện lại một phần chính của cuộc tìm kiếm, với các chứng chỉ mà các chương trình khác có thể kiểm tra [@bright2021]. Vậy các điều kiện chia hết, và cả bất đẳng thức Fisher, là cần nhưng không đủ.
 
 ## Sự tồn tại trong trường hợp tổng quát
 

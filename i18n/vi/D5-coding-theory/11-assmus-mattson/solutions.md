@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:asm-limits
 1. Ta có $\lambda_1 = 42/6 = 7$ và $b = 43$. Bất đẳng thức Fisher đòi hỏi $b \ge 43$ và không loại trừ nó. Đây là mặt phẳng cấp 6, và một định lý khác loại trừ nó.
 2. Trọng số là $11 + 11 - 2 = 20$.
-3. Không. Đó là một khẳng định về thiết kế, và chứng minh của nó phụ thuộc vào các chương trình. Các chương trình độc lập có chứng nhận làm cho khả năng có lỗi nhỏ đi.
+3. Không. Đó là một khẳng định về thiết kế, và chứng minh của nó phụ thuộc vào các chương trình. Các chương trình độc lập có chứng chỉ làm cho khả năng có lỗi nhỏ đi.
 :::
 
 ## Bài tập

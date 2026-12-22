@@ -42,7 +42,7 @@ Cho $C$ là mã BCH độ dài $n$ trên $\mathbb{F}_q$ với khoảng cách thi
 Gọi $F$ là trường mở rộng chứa $\alpha$. Vì $2t \le \delta - 1$, các số $1, \dots, 2t$ nằm trong tập xác định. Vậy $c(\alpha^j) = 0$, và $S_j = e(\alpha^j) = \sum_l Y_l X_l^j$ với các $X_l = \alpha^{i_l} \in F$ phân biệt và các $Y_l \in \mathbb{F}_q$ khác không. Các Mục 8.3 đến 8.6 chỉ dùng mã thông qua công thức này, với $F$ đóng vai trò trường. Vậy chúng cho $\Lambda$, và công thức Forney cho các giá trị.
 :::
 
-Với $q = 2$, mọi giá trị lỗi đều bằng 1, nên chỉ cần các không điểm của $\Lambda$, và không cần đến đa thức định giá. Ngoài ra $S_{2j} = S_j^2$ (@prop:ffc-conjugate-spectrum), nên chỉ cần tính các hội chứng có chỉ số lẻ.
+Với $q = 2$, mọi giá trị lỗi đều bằng 1, nên chỉ cần các không điểm của $\Lambda$, và không cần đến đa thức tính giá trị. Ngoài ra $S_{2j} = S_j^2$ (@prop:ffc-conjugate-spectrum), nên chỉ cần tính các hội chứng có chỉ số lẻ.
 
 ::: example ex:bwd-bch (Ba bit sai)
 Mã BCH nhị phân $[15, 5, 7]$ của @ex:rsb-fifteen có $t = 3$. Cho $\alpha^4 = \alpha + 1$, và cho các bit 2, 5 và 11 bị sai. Các hội chứng $S_1, \dots, S_6$ là $\alpha^6, \alpha^{12}, \alpha^8, \alpha^9, \alpha^{10}, \alpha$. Ở đây $S_6 = S_3^2 = \alpha^{16} = \alpha$. Thuật toán Berlekamp-Massey tìm được $L = 3$ và

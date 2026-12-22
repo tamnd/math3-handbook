@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 - chứng minh bất đẳng thức hiệu bị chặn và dùng nó cho các hàm của đồ thị ngẫu nhiên;
 - chứng minh rằng whp sắc số của $G(n, n^{-\alpha})$ nhận một trong bốn giá trị khi $\alpha > 5/6$;
 - chặn số độc lập của $G(n, 1/2)$ và các lân cận của những tập lớn trong hình lập phương;
-- chứng minh bất đẳng thức Talagrand trên các không gian tích hữu hạn, và dùng nó cho các hàm có chứng nhận;
+- chứng minh bất đẳng thức Talagrand trên các không gian tích hữu hạn, và dùng nó cho các hàm có chứng chỉ;
 - chỉ ra rằng dãy con tăng dài nhất của một hoán vị ngẫu nhiên cách trung vị của nó không quá $O(n^{1/4})$.
 
 ## Kiến thức cần có

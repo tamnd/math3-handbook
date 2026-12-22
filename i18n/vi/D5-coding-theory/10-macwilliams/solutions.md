@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:macw-lp
 1. Khoảng cách của ba cặp là 1, 2 và 1. Mỗi cặp được đếm hai lần, nên phân bố là $(1, \frac{4}{3}, \frac{2}{3}, 0)$.
 2. Lấy $\beta = 1 + K_1/(2d - n)$, như trong @ex:macw-plotkin. Giá trị của nó tại 0 là $1 + n/(2d - n)$.
-3. Chưa chứng minh được gì, vì một chứng nhận cần $\beta_k \ge 0$. Trước hết phải tìm một $\beta$ đúng bằng phân số chính xác.
+3. Chưa chứng minh được gì, vì một chứng chỉ cần $\beta_k \ge 0$. Trước hết phải tìm một $\beta$ đúng bằng phân số chính xác.
 :::
 
 ## Bài tập
