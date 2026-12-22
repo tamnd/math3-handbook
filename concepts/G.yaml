@@ -9324,3 +9324,81 @@
   home: G13/08-quasi-coherent-sheaves/09-qcoh-serre
   prerequisites: [sheaf-of-modules, twisting-sheaf]
   mathlib: none
+- id: proj-of-graded-ring
+  term:
+    en: Proj of a graded ring
+    vi: Proj của một vành phân bậc
+  home: G13/07-proj/02-prj-proj
+  prerequisites: [graded-ring, homogeneous-ideal, projective-space-over-ring, scheme]
+  mathlib: AlgebraicGeometry.Proj
+- id: irrelevant-ideal
+  term:
+    en: irrelevant ideal
+    vi: iđêan không liên quan
+  home: G13/07-proj/02-prj-proj
+  prerequisites: [graded-ring, homogeneous-ideal]
+  mathlib: HomogeneousIdeal.irrelevant
+- id: weighted-projective-space
+  term:
+    en: weighted projective space
+    vi: không gian xạ ảnh có trọng số
+  forms:
+    en: [weighted projective space, weighted projective spaces]
+    vi: [không gian xạ ảnh có trọng số, các không gian xạ ảnh có trọng số]
+  home: G13/07-proj/03-prj-examples
+  prerequisites: [proj-of-graded-ring]
+  mathlib: none
+- id: saturation-of-ideal
+  term:
+    en: saturation of a homogeneous ideal
+    vi: phép bão hòa của một iđêan thuần nhất
+  home: G13/07-proj/03-prj-examples
+  prerequisites: [proj-of-graded-ring, closed-subscheme, irrelevant-ideal]
+  mathlib: none
+- id: projective-morphism
+  term:
+    en: projective morphism
+    vi: cấu xạ xạ ảnh
+  forms:
+    en: [projective morphism, projective morphisms]
+    vi: [cấu xạ xạ ảnh, các cấu xạ xạ ảnh]
+  home: G13/07-proj/06-prj-projective
+  prerequisites: [proj-of-graded-ring, closed-immersion-schemes, base-change-of-scheme, proper-morphism]
+  mathlib: none
+- id: blow-up-of-subscheme
+  term:
+    en: blow-up of a closed subscheme
+    vi: phép nổ một lược đồ con đóng
+  forms:
+    en: [blow-up of a closed subscheme, blow-ups of closed subschemes]
+    vi: [phép nổ một lược đồ con đóng, các phép nổ lược đồ con đóng]
+  home: G13/07-proj/07-prj-blow-up
+  prerequisites: [proj-of-graded-ring, rees-algebra, closed-subscheme, blow-up-at-point]
+  mathlib: none
+- id: exceptional-divisor-scheme
+  term:
+    en: exceptional divisor of a blow-up
+    vi: ước ngoại lệ của một phép nổ
+  forms:
+    en: [exceptional divisor of a blow-up, exceptional divisors of blow-ups]
+    vi: [ước ngoại lệ của một phép nổ, các ước ngoại lệ của các phép nổ]
+  home: G13/07-proj/07-prj-blow-up
+  prerequisites: [blow-up-of-subscheme, exceptional-curve]
+  mathlib: none
+- id: quasi-projective-morphism
+  term:
+    en: quasi-projective morphism
+    vi: cấu xạ tựa xạ ảnh
+  forms:
+    en: [quasi-projective morphism, quasi-projective morphisms]
+    vi: [cấu xạ tựa xạ ảnh, các cấu xạ tựa xạ ảnh]
+  home: G13/07-proj/08-prj-chow
+  prerequisites: [projective-morphism, open-immersion-schemes, quasi-compact-morphism]
+  mathlib: none
+- id: chow-lemma
+  term:
+    en: "Chow's lemma"
+    vi: bổ đề Chow
+  home: G13/07-proj/08-prj-chow
+  prerequisites: [projective-morphism, quasi-projective-morphism, proper-morphism]
+  mathlib: none

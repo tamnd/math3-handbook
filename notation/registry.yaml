@@ -7053,6 +7053,8 @@ symbols:
         meaning: the ideal of the x with xa in P, for an ideal P and a ring element a
       - scope: A7/04-primary-decomposition
         meaning: 'the ideal quotient (I : x), the a with ax in I'
+      - scope: G13/07-proj
+        meaning: 'the ideal of the F with x_i^N F in I for some N, as (I : x_i^\infty)'
   # F7 Type Theory, Chapter 10
   - latex: '\triangle'
     meaning: 'the third sort of the system λU⁻ of Hurkens, with the axiom □ : △'
@@ -8840,6 +8842,9 @@ symbols:
     meaning: the quadratic twist dy^2 = x^3 + ax + b of an elliptic curve E by d, as E^{(d)}
     concept: quadratic-twist
     volume: T4
+    local:
+      - scope: G13/07-proj
+        meaning: 'the graded ring with the part of degree nd of S in degree n, as S_\bullet^{(d)}'
   # T4 Elliptic Curves, Chapter 12
   - latex: 'N'
     meaning: the conductor of an elliptic curve over Q
@@ -12471,6 +12476,42 @@ symbols:
     volume: G13
   - latex: '\Gamma_\ast(\mathcal{F})'
     meaning: the direct sum of the global sections of all twists of a sheaf on projective space
+    volume: G13
+  # G13 Schemes, Chapter 7
+  - latex: 'S_\bullet'
+    meaning: a graded ring with the parts S_n in the degrees n >= 0
+    volume: G13
+  - latex: 'S_{(f)}'
+    meaning: the part of degree 0 of the localization of a graded ring at a homogeneous element f
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: 'D_+(f)'
+    meaning: the set of the points of Proj whose homogeneous prime does not contain f
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: 'V_+(I)'
+    meaning: the closed subset, or the closed subscheme, of Proj of a homogeneous ideal I
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: '\operatorname{Proj} S_\bullet'
+    meaning: the scheme of the homogeneous primes of a graded ring S that do not contain the irrelevant ideal
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: '\mathbb{P}_A(a_0, \dots, a_n)'
+    meaning: the weighted projective space over a ring A, Proj of a polynomial ring with the degrees a_0, ..., a_n
+    concept: weighted-projective-space
+    volume: G13
+  - latex: 'I^{\mathrm{sat}}'
+    meaning: the saturation of a homogeneous ideal I
+    concept: saturation-of-ideal
+    volume: G13
+  - latex: '\operatorname{Bl}_Z X'
+    meaning: the blow-up of a scheme X in a closed subscheme Z
+    concept: blow-up-of-subscheme
+    volume: G13
+  - latex: 'A[I/f]'
+    meaning: the subring of A_f that A and the fractions a/f with a in I generate
+    concept: blow-up-of-subscheme
     volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
