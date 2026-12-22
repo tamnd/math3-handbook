@@ -42,11 +42,13 @@ Let $C$ be $\mathbb{Z} \xrightarrow{4} \mathbb{Z}$ in the degrees $0$ and $1$, a
 Let $c = 1$ be the generator of $C^0$. Then $dc = 4 = 2 \cdot 2$, so $\delta[c]$ is the class of $2$ in $\mathbb{Z}/4$. It is not $0$. But its reduction modulo $2$ is $0$, so $\beta = 0$.
 :::
 
+For $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ the same computation gives $dc = 2 \cdot 1$, and $\beta$ is an isomorphism. @fig:lexh-bockstein compares the two.
+
 ::: figure fig:lexh-bockstein {fig=a10-lexh-bockstein width=0.95}
 Two traces of a cyclic group modulo $2$. Left: for $H^1(C) = \mathbb{Z}/2$, the morphism $\beta$ joins the two traces. Right: for $H^1(C) = \mathbb{Z}/4$, the lower class goes to $2$ in $\mathbb{Z}/4$, whose reduction is $0$, and $\beta$ does not see the pair.
 :::
 
-For $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ the same computation gives $dc = 2 \cdot 1$, and $\beta$ is an isomorphism. @fig:lexh-bockstein compares the two. In general, let $p$ be a prime and let $H^{i+1}(C)$ be finitely generated. The rank of $\beta$ on $H^i(C/pC)$ is the number of summands $\mathbb{Z}/p$ in the decomposition of $H^{i+1}(C)$ into cyclic groups of prime power or infinite order. Each summand $\mathbb{Z}/p^k$ of it has one element of order $p$ up to multiples, namely $p^{k-1}$, and its reduction modulo $p$ is not $0$ exactly when $k = 1$. The summands with $k = 2$ need a second operation, on the cohomology of $\beta$ (@exr:lexh-couple). Chapter 8 makes this into a spectral sequence.
+In general, let $p$ be a prime and let $H^{i+1}(C)$ be finitely generated. The rank of $\beta$ on $H^i(C/pC)$ is the number of summands $\mathbb{Z}/p$ in the decomposition of $H^{i+1}(C)$ into cyclic groups of prime power or infinite order. Each summand $\mathbb{Z}/p^k$ of it has one element of order $p$ up to multiples, namely $p^{k-1}$, and its reduction modulo $p$ is not $0$ exactly when $k = 1$. The summands with $k = 2$ need a second operation, on the cohomology of $\beta$ (@exr:lexh-couple). Chapter 8 makes this into a spectral sequence.
 
 ::: check chk:lexh-bockstein
 1. Let $H^i(C) = \mathbb{Z}/6$ for $i = 3$ and $0$ otherwise, for a complex $C$ of torsion-free groups. Find the orders of the groups $H^i(C/4C)$.
