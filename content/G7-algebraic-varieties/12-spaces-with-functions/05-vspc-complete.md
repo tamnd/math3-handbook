@@ -4,9 +4,7 @@ title: Completeness
 
 ## Complete varieties
 
-In Chapter 3 a quasi-projective variety $X$ was called complete if the projections $X \times Y \to Y$ send closed sets to closed sets. The definition needs only products, so it works for every variety.
-
-A variety $X$ is *complete* if for every variety $Y$ the projection $X \times Y \to Y$ sends closed sets to closed sets. It is enough to test affine varieties $Y$: a subset of $Y$ is closed if its intersection with each set of an affine open cover is closed in that set. So for quasi-projective $X$ this is the old definition, and projective varieties are complete (@thm:mrat-complete).
+The definition of Chapter 3 needs only products, so it works for every variety. A variety $X$ is *complete* if for every variety $Y$ the projection $X \times Y \to Y$ sends closed sets to closed sets. It is enough to test affine varieties $Y$: a subset of $Y$ is closed if its intersection with each set of an affine open cover is closed in that set. So for quasi-projective $X$ this is the old definition, and projective varieties are complete (@thm:mrat-complete).
 
 ::: proposition prop:vspc-complete (Images of complete varieties)
 Let $X$ be a complete variety.
@@ -24,7 +22,7 @@ Let $X$ be a complete variety.
 
 ## How far are varieties from projective ones?
 
-There are complete varieties that are not projective. Heisuke Hironaka found smooth ones of dimension $3$, and @exr:vspc-hironaka constructs one by gluing. But two theorems say that the difference is not large. We state them without proof.
+Heisuke Hironaka found complete smooth varieties of dimension $3$ that are not projective, and @exr:vspc-hironaka constructs one by gluing. But two theorems, which we do not prove, say that the difference is not large.
 
 *Chow's lemma* [@hartshorne1977, Exercise II.4.10]. Let $X$ be a complete irreducible variety. There are an irreducible projective variety $X'$ and a surjective morphism $X' \to X$ that is an isomorphism over a nonempty open subset of $X$.
 
@@ -48,7 +46,7 @@ Let $K = k(C)$. It is a finitely generated field of transcendence degree $1$ ove
 *The end.* Suppose that $\varphi(p) = \varphi(p') = q$, and let $\beta$ and $\beta'$ be local inverses with $\beta(q) = p$ and $\beta'(q) = p'$. Near $q$ both belong to the identity of $K$, so they agree on a nonempty open set. Since $C$ is separated, they agree near $q$, and $p = \beta(q) = \beta'(q) = p'$. So $\varphi$ is bijective. Its inverse is $\beta$ near each point $q$, and $\beta$ is a morphism.
 :::
 
-Both conditions on $C$ were used. The line $\mathbb{A}^1$ is separated and not complete, and $\varphi$ is the inclusion into $\mathbb{P}^1$. If we glue two copies of $\mathbb{P}^1$ outside one point, we get a smooth prevariety that maps onto $\mathbb{P}^1$, and two points go to the same point.
+Both conditions on $C$ were used. For the line $\mathbb{A}^1$, which is not complete, $\varphi$ is the inclusion into $\mathbb{P}^1$. If we glue two copies of $\mathbb{P}^1$ outside one point, we get a smooth prevariety that maps onto $\mathbb{P}^1$, and two points go to the same point.
 
 ::: check chk:vspc-complete
 1. Let $X$ be a complete variety that is also affine and irreducible. Show that $X$ is a point.

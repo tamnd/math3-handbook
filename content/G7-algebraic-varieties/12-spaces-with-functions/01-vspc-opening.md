@@ -14,10 +14,8 @@ Take two copies $X_1$ and $X_2$ of $\mathbb{A}^1$ with the coordinates $t$ and $
 1. Glue by $s = 1/t$. A point $t \to 0$ on the first page is a point $s \to \infty$ on the second one. The two origins are far from each other, and the result is $\mathbb{P}^1$.
 2. Glue by $s = t$. Each point $t \ne 0$ is on both pages at the same place, and only the two origins $o_1$ and $o_2$ are different. This is the *line with two origins*.
 
-In the second space every open set that contains $o_1$ meets every open set that contains $o_2$. That is no surprise, since in the Zariski topology two nonempty open sets of a line always meet. But the regular functions cannot see the difference either. A function near $o_1$ is a quotient $a/b$ of polynomials with $b(0) \ne 0$. The same quotient is a function near $o_2$ with the same value. No function separates $o_1$ from $o_2$.
+In the second space the regular functions do not separate $o_1$ from $o_2$. A function near $o_1$ is a quotient $a/b$ of polynomials with $b(0) \ne 0$. The same quotient is a function near $o_2$ with the same value.
 :::
-
-Section 12.4 finds the condition on a gluing that excludes the second example.
 
 ::: check chk:vspc-opening
 1. Glue two copies of $\mathbb{A}^1$ outside their origins by $s = 2/t$, for $\operatorname{char} k \ne 2$. Is the result isomorphic to $\mathbb{P}^1$?

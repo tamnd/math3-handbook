@@ -2,7 +2,7 @@
 title: Line bundles
 ---
 
-A form of degree $d$ is not a function on $\mathbb{P}^n$, because $F(cx) = c^dF(x)$. But on each page $x_i \ne 0$ the quotient $F/x_i^d$ is a function. On the overlap of two pages the two functions differ by the factor $(x_j/x_i)^d$. So a form is a function whose value changes by a known rule when we turn the page. We now make a space for such objects.
+A form of degree $d$ is not a function on $\mathbb{P}^n$, because $F(cx) = c^dF(x)$. But on each page $x_i \ne 0$ the quotient $F/x_i^d$ is a function. On the overlap of two pages the two functions differ by the factor $(x_j/x_i)^d$. So a form is a function whose value changes by a known rule when we turn the page.
 
 ## Transition functions
 
@@ -53,7 +53,7 @@ The functions $F/x_i^d$ are regular on $U_i$, and they satisfy @eq:vspc-section.
 For $n = 1$ the space has dimension $d + 1$ for $d \ge 0$. A section of $\mathcal{O}(d)$ that is not $0$ has $d$ zeros, counted with multiplicity (@fig:vspc-bundles). For $n = 0$ the proposition is false: every line bundle on a point has a space of sections of dimension $1$.
 
 ::: figure fig:vspc-bundles {fig=g7-vspc-bundles width=0.95}
-Sections of $\mathcal{O}(1)$ and $\mathcal{O}(2)$ on $\mathbb{P}^1$, on both pages, with real points. Above, $s_0 = 1 - t$ and $s_1 = s - 1$ have the common zero $t = s = 1$. Below, $s_0 = t - t^2$ and $s_1 = s - 1$. The zero $t = 0$ is only on the first page, and the zero $t = 1$ is on both.
+Sections of $\mathcal{O}(1)$ and $\mathcal{O}(2)$ on $\mathbb{P}^1$, on both pages, with real points. Above, $s_0 = 1 - t$ and $s_1 = s - 1$ have the common zero $t = s = 1$. Below, $s_0 = t - t^2$ and $s_1 = s - 1$.
 :::
 
 We can count the sections a second time, without the proposition. Let the page $U_0$ carry a polynomial $\sum p_et^e$ and the page $U_1$ a polynomial $\sum q_es^e$, both of degree at most $M$. The rule $s_0(t) = t^ds_1(1/t)$ is a system of linear equations for the coefficients: the power $t^e$ gives $p_e = q_{d - e}$, where a coefficient with an index outside $0, \dots, M$ is $0$.
@@ -77,7 +77,7 @@ for e := min(0, d-M); e <= max(M, d); e++ { // the power t^e
 return 2*(M+1) - rank(rows, p)
 ```
 
-With $M = 10$ and $p = 7$ the program returns $1, 2, 3, 4, 5, 6, 7$ for $d = 0, 1, \dots, 6$, and $0$ for negative $d$. This agrees with $\dim S_d = d + 1$.
+With $M = 10$ and $p = 7$ the program returns $d + 1 = \dim S_d$ for $0 \le d \le 6$, and $0$ for $-6 \le d < 0$.
 
 ## Line bundles on a curve
 
@@ -96,8 +96,6 @@ Let $C$ be a smooth projective curve. The map $D \mapsto \mathcal{O}(D)$ induces
 
 *Surjective.* Let $\mathcal{L}$ have the transition functions $g_{ij}$ for the cover $U_1, \dots, U_r$. Since $C$ is irreducible, all intersections are nonempty, and the $g_{ij}$ are nonzero elements of $k(C)$. Put $f_i = g_{i1}$. By @eq:vspc-cocycle $g_{ij}f_j = g_{ij}g_{j1} = g_{i1} = f_i$ on a nonempty open set, so in $k(C)$. Hence $f_i/f_j = g_{ij}$ has no zeros and no poles on $U_i \cap U_j$, and $\operatorname{div} f_i = \operatorname{div} f_j$ there. So there is one divisor $D$ with $D = \operatorname{div} f_i$ on $U_i$ for all $i$. The bundle $\mathcal{O}(D)$ has the transition functions $f_i/f_j = g_{ij}$, and $\mathcal{O}(D) \cong \mathcal{L}$.
 :::
-
-The functions $f_i = g_{i1}$ in the last step are a section of $\mathcal{L}$ with poles: over $U_1$ it is the constant $1$. This is why each line bundle on an irreducible curve comes from a divisor.
 
 On $\mathbb{P}^1$ let $D = d \, q$ with $q = [0 : 1]$, the point $x_0 = 0$. Local equations are $f_0 = 1$ on $U_0$ and $f_1 = (x_0/x_1)^d$ on $U_1$. So $f_0/f_1 = (x_1/x_0)^d$, and $\mathcal{O}(D) = \mathcal{O}(d)$. By @prop:cdiv-line-classes every divisor on $\mathbb{P}^1$ is equivalent to such a $D$. So every line bundle on $\mathbb{P}^1$ is isomorphic to exactly one $\mathcal{O}(d)$, and $\operatorname{Pic}(\mathbb{P}^1) \cong \mathbb{Z}$. The same holds for $\mathbb{P}^n$ with $n \ge 1$ (@exr:vspc-picard-pn).
 

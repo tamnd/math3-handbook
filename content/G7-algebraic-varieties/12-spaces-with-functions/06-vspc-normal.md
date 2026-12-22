@@ -18,7 +18,7 @@ The cone $X = V(xz - y^2)$ has the ring $A = k[s^2, st, t^2]$, whose elements ar
 
 ## The integral closure is finite
 
-Let $A$ be an affine domain with the field of fractions $K$. We want to use the integral closure of $A$ in $K$ as a ring of functions, so it must be finitely generated. A7 proves this for separable extensions (@thm:intx-finite-closure). The next lemma supplies the separability in characteristic $p$.
+Let $A$ be an affine domain with the field of fractions $K$. To be a ring of functions, the integral closure of $A$ in $K$ must be finitely generated. A7 proves this for separable extensions (@thm:intx-finite-closure), and the next lemma supplies the separability.
 
 ::: lemma lem:vspc-separable (A separable Noether normalization)
 Let $A = k[a_1, \dots, a_n]$ be an affine domain with field of fractions $K$. There are algebraically independent $y_1, \dots, y_d \in A$ such that $A$ is a finite algebra over $k[y_1, \dots, y_d]$ and $K$ is a finite separable extension of $k(y_1, \dots, y_d)$.
@@ -75,7 +75,7 @@ Let $\varphi : Z \to X$ be dominant with $Z$ normal. Then $\varphi^* : A \to \ma
 :::
 
 ::: figure fig:vspc-normalize {fig=g7-vspc-normalize width=0.9}
-The normalization of the node separates the two branches at the double point. The normalization of the cusp is bijective, and it makes the sharp point smooth. In both cases the line above is $\mathbb{A}^1$ with the coordinate $t$.
+The normalization of the node separates the two branches at the double point. The normalization of the cusp is bijective. In both cases the line above has the coordinate $t$.
 :::
 
 ::: figure fig:vspc-umbrella {fig=g7-vspc-umbrella width=0.95}
@@ -94,7 +94,7 @@ The statement can be tested on an affine open cover, so let $X$ be affine with t
 By @thm:tspc-smooth-dense there is a smooth point $z$ of $Z$ in the nonempty open subset $Z \cap D(h)$. The local ring of $Z$ at $z$ is $\mathcal{O}_{X,z}/(t)$. By @thm:tspc-cotangent its maximal ideal is generated modulo its square by $n - 1$ elements, and by Nakayama's lemma these generate it. Together with $t$ we get $n$ generators of the maximal ideal of $\mathcal{O}_{X,z}$. So $\dim T_zX \le n$, and $z$ is a smooth point of $X$. This contradicts $z \in \operatorname{Sing} X$.
 :::
 
-The umbrella is singular along the line $x = y = 0$, which has dimension $1$. So the proposition shows again that it is not normal.
+The umbrella is singular along the line $x = y = 0$, so the proposition shows again that it is not normal.
 
 ::: check chk:vspc-normal
 1. Is the curve $xy = 0$ a normal variety? Is the curve $y = x^2$?

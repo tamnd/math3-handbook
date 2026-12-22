@@ -55,7 +55,7 @@ Let gluing data with @eq:vspc-inverse and @eq:vspc-triple be given.
 3. Since $\psi_i' = \psi_j' \circ \varphi_{ij}$ on $U_{ij}$, part 2 gives a unique morphism $\theta : X \to X'$ with $\theta \circ \psi_i = \psi_i'$. The proof of part 2 works for $X'$ as well, and it gives a morphism $\theta' : X' \to X$. The composites fix the images of all $\psi_i$ and $\psi_i'$, so they are identity maps.
 :::
 
-The proof used only that each $X_i$ is a prevariety. So prevarieties can be glued in the same way, and we shall do this too.
+The proof used only that each $X_i$ is a prevariety, so prevarieties can be glued in the same way.
 
 ::: example ex:vspc-atlas (The plane from three pages)
 The projective plane has three affine pieces with $x_i \ne 0$, each a copy of $\mathbb{A}^2$. Let $(u, v) = (x_1/x_0, x_2/x_0)$ be the coordinates on the first page and $(u', v') = (x_0/x_1, x_2/x_1)$ on the second one. The overlap is $u \ne 0$ on the first page and $u' \ne 0$ on the second one, and
@@ -69,7 +69,7 @@ The three pages of $\mathbb{P}^2$, drawn with real points. Each page misses one 
 
 ## Products
 
-A product of affine varieties is an affine variety, and its closed sets are more than the products of closed sets. For prevarieties we glue products of affine pieces. What we need is the following property.
+A product of affine varieties is an affine variety, and its closed sets are more than the products of closed sets. For prevarieties we glue products of affine pieces.
 
 ::: proposition prop:vspc-products (Products of prevarieties)
 Let $X$ and $Y$ be prevarieties. There is exactly one structure of a prevariety on the set $X \times Y$ of pairs with the following property. The projections to $X$ and $Y$ are morphisms, and for any morphisms $\alpha : T \to X$ and $\beta : T \to Y$ of a space with functions $T$ the map $(\alpha, \beta) : T \to X \times Y$ is a morphism. If $U \subseteq X$ and $V \subseteq Y$ are affine open sets, then $U \times V$ is an affine open subset with the ring $k[U] \otimes_k k[V]$. If $X$ and $Y$ are irreducible, then $X \times Y$ is irreducible.
@@ -112,7 +112,7 @@ For the gluing by $s = 1/t$ the set $\Gamma_{12}$ is the hyperbola $ts = 1$, a c
 :::
 
 ::: figure fig:vspc-diagonal {fig=g7-vspc-diagonal width=0.95}
-The part of the diagonal in the piece $X_1 \times X_2$, with real points. On the left, for $s = 1/t$, it is closed. On the right, for $s = t$, it lacks the point $(0, 0)$ of its closure. That point is the pair of the two origins.
+The part of the diagonal in the piece $X_1 \times X_2$, with real points. On the left, for $s = 1/t$, it is closed. On the right, for $s = t$, it lacks the point $(0, 0)$ of its closure.
 :::
 
 If $T$ is irreducible and $\alpha = \beta$ on a nonempty open set, then $\alpha = \beta$ everywhere for a separated target. We shall use this in each of the next three sections. In a variety the intersection of two affine open sets is affine (@exr:vspc-affine-intersection). The plane with two origins shows that this can fail in a prevariety (@exr:vspc-plane-two-origins).

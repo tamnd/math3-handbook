@@ -23,6 +23,7 @@ ALT = ("Two pictures. In each one there are two horizontal lines above, with the
 @figure("g7-vspc-opening", size=(FULL, 2.6), panels=2, alt=ALT)
 def opening(a, b):
     for c, glue, rule in ((a, lambda t: 1 / t, "s = 1/t"), (b, lambda t: t, "s = t")):
+        c.view(-3.5, 2.8, -2.45, 2.1)
         for t in T:
             c.segment((t, Y1), (glue(t), Y2), color="muted", width=0.5)
         for y, name, o, side in ((Y1, "t", "o_1", "above"), (Y2, "s", "o_2", "below")):

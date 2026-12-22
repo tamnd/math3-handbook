@@ -2,10 +2,10 @@
 title: Quotients by finite groups
 ---
 
-Let the group with two elements act on the plane by $(x, y) \mapsto (-x, -y)$. What space has the pairs $\{ p, -p \}$ as its points? A function on this space is a function $f$ on the plane with $f(p) = f(-p)$. For $\operatorname{char} k \ne 2$ the polynomials with this property are those without terms of odd degree, so they form the ring $k[x^2, xy, y^2]$. This is the ring of the cone. So the plane modulo $\pm 1$ should be the cone $xz = y^2$ (@fig:vspc-quotient).
+What space has the pairs $\{ p, -p \}$ of points of the plane as its points? A function on it is a function $f$ on the plane with $f(p) = f(-p)$. For $\operatorname{char} k \ne 2$ the polynomials with this property are those without terms of odd degree, so they form the ring $k[x^2, xy, y^2]$. This is the ring of the cone. So the plane modulo $\pm 1$ should be the cone $xz = y^2$ (@fig:vspc-quotient).
 
 ::: figure fig:vspc-quotient {fig=g7-vspc-quotient width=0.95}
-The map $(s, t) \mapsto (s^2, st, t^2)$ from the plane to the cone $xz = y^2$, with real points. The points $p$ and $-p$ have the same image. Half of the plane covers one nappe of the cone, and the two halves of its edge are glued. The other nappe comes from points with imaginary coordinates.
+The map $(s, t) \mapsto (s^2, st, t^2)$ from the plane to the cone $xz = y^2$, with real points. Half of the plane covers one nappe of the cone, and the two halves of its edge are glued. The other nappe comes from points with imaginary coordinates.
 :::
 
 ## The ring of invariants

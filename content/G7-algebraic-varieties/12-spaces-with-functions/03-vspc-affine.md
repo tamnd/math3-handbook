@@ -32,7 +32,7 @@ Let $U$ be a space with functions such that $A = \mathcal{O}_U(U)$ is an affine 
 A ring of functions with values in a field has no nilpotent elements other than $0$, so $Y$ exists. If $\varepsilon$ is an isomorphism, then $U$ is affine. If $U$ is affine, then $U$ and $Y$ are affine varieties and $\varepsilon^*$ is an isomorphism of their rings. So $\varepsilon$ is an isomorphism by part 2 of @thm:vspc-affine.
 :::
 
-For the plane without the origin, $\mathcal{O}_U(U) = k[x, y]$ by @prop:mrat-punctured. So $Y = \mathbb{A}^2$, and $\varepsilon$ is the inclusion, which misses the origin. The ring sees the point that is not there. For $\mathbb{P}^1$ the ring is $k$, the variety $Y$ is one point, and $\varepsilon$ forgets everything. A space with too few functions is not affine, and it must be described on smaller pages.
+For the plane without the origin, $\mathcal{O}_U(U) = k[x, y]$ by @prop:mrat-punctured. So $Y = \mathbb{A}^2$, and $\varepsilon$ is the inclusion, which misses the origin. For $\mathbb{P}^1$ the ring is $k$, and $Y$ is one point. A space with too few functions is not affine, and we must describe it on smaller pages.
 
 ::: check chk:vspc-affine
 1. What is the affine variety with the ring $k \times k$? What are its maximal ideals?
