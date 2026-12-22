@@ -6666,6 +6666,8 @@ symbols:
     local:
       - scope: G7/12-spaces-with-functions
         meaning: 'a line bundle on a variety'
+      - scope: N16
+        meaning: the transfer operator of a map of an interval
       - scope: T3/04-characters-l-functions
         meaning: the logarithm of q(|t| + 2)
   - latex: 'm_n(.)'
@@ -12256,28 +12258,6 @@ symbols:
     meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
     concept: mean-curvature-vector
     volume: G8
-  # G8 Riemannian Geometry, Chapter 5
-  - latex: 'R_\gamma'
-    meaning: the symmetric map X -> R(X, \gamma')\gamma' along a geodesic \gamma
-    concept: jacobi-field
-    volume: G8
-  - latex: 'A''A^{-1}'
-    meaning: the matrix U of the radial curvature equation, from the matrix A of the Jacobi fields that vanish at a point
-    concept: radial-curvature-equation
-    volume: G8
-  # G8 Riemannian Geometry, Chapter 6
-  - latex: '\bar{B}_r(p)'
-    meaning: the closed ball of radius r around the point p, the points with a distance of at most r from p
-    concept: hopf-rinow-theorem
-    volume: G8
-  - latex: 'C_\lambda'
-    meaning: the hyperbolic cylinder, the quotient of the hyperbolic plane by the maps z -> lambda^k z
-    concept: closed-geodesic
-    volume: G8
-  - latex: '\operatorname{Iso}(M)'
-    meaning: the isometry group of a Riemannian manifold M
-    concept: isometry-group-riemannian
-    volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
     meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
@@ -12384,24 +12364,6 @@ symbols:
   - latex: 'X_{\mathrm{red}}'
     meaning: the reduced closed subscheme of X with all points of X
     concept: reduced-induced-structure
-    volume: G13
-
-  # G13 Schemes, Chapter 5
-  - latex: 'X_\eta'
-    meaning: the generic fibre of a scheme X over an integral scheme with the generic point η
-    volume: G13
-  - latex: 'f_\eta'
-    meaning: the morphism that f induces on the generic fibres
-    volume: G13
-  - latex: 'X_V'
-    meaning: the preimage of an open set V of the base in X
-    volume: G13
-  - latex: 'f_V'
-    meaning: the restriction of f to the preimages of an open set V of the base
-    volume: G13
-  # G13 Schemes, Chapter 6
-  - latex: 'X_R'
-    meaning: the base change of a scheme X over S to the spectrum of a valuation ring R
     volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
@@ -12673,6 +12635,69 @@ symbols:
     meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
     concept: syzygy-module
     volume: A10
+  # N16 Ergodic Theory, Chapter 1
+  - latex: 'R_\alpha'
+    meaning: the rotation of the circle by alpha, or the translation of the torus by the vector alpha
+    volume: N16
+  - latex: 'e_k'
+    meaning: the wave e^(2 pi i k.x) on the torus, for an integer vector k
+    volume: N16
+  - latex: '\Sigma_k'
+    meaning: the space of the one-sided sequences of k symbols
+    volume: N16
+  - latex: '\Sigma_k^{\pm}'
+    meaning: the space of the two-sided sequences of k symbols
+    volume: N16
+  - latex: '[w]'
+    meaning: the cylinder of a word w, the set of the sequences that begin with w
+    volume: N16
+  - latex: '\widehat{T}'
+    meaning: the map of the natural extension of a system with the map T
+    concept: natural-extension
+    volume: N16
+  - latex: 'U_T'
+    meaning: the Koopman operator of a map T, which sends f to the composite of f and T
+    concept: koopman-operator
+    volume: N16
+  # G8 Riemannian Geometry, Chapter 5
+  - latex: 'R_\gamma'
+    meaning: the symmetric map X -> R(X, \gamma')\gamma' along a geodesic \gamma
+    concept: jacobi-field
+    volume: G8
+  - latex: 'A''A^{-1}'
+    meaning: the matrix U of the radial curvature equation, from the matrix A of the Jacobi fields that vanish at a point
+    concept: radial-curvature-equation
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 6
+  - latex: '\bar{B}_r(p)'
+    meaning: the closed ball of radius r around the point p, the points with a distance of at most r from p
+    concept: hopf-rinow-theorem
+    volume: G8
+  - latex: 'C_\lambda'
+    meaning: the hyperbolic cylinder, the quotient of the hyperbolic plane by the maps z -> lambda^k z
+    concept: closed-geodesic
+    volume: G8
+  - latex: '\operatorname{Iso}(M)'
+    meaning: the isometry group of a Riemannian manifold M
+    concept: isometry-group-riemannian
+    volume: G8
+  # G13 Schemes, Chapter 5
+  - latex: 'X_\eta'
+    meaning: the generic fibre of a scheme X over an integral scheme with the generic point η
+    volume: G13
+  - latex: 'f_\eta'
+    meaning: the morphism that f induces on the generic fibres
+    volume: G13
+  - latex: 'X_V'
+    meaning: the preimage of an open set V of the base in X
+    volume: G13
+  - latex: 'f_V'
+    meaning: the restriction of f to the preimages of an open set V of the base
+    volume: G13
+  # G13 Schemes, Chapter 6
+  - latex: 'X_R'
+    meaning: the base change of a scheme X over S to the spectrum of a valuation ring R
+    volume: G13
   # N13 Harmonic Analysis, Chapter 5
   - latex: 'r_j'
     meaning: the Rademacher functions on [0, 1)
