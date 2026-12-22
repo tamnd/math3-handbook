@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Từ đây trở đi $k$ là một trường con của $\mathbb{C}$. Ta hỏi khi nào một đại số Lie $L$ các toán tử là giải được. Định lý Lie nói rằng một $L$ giải được là tam giác trên $\mathbb{C}$. Trong một cơ sở tam giác hóa, một phần tử của $[L, L]$ là tam giác chặt, nên tích của nó với mọi phần tử của $L$ có vết $0$. Tiêu chuẩn Cartan nói rằng các vết bằng không này là đủ.
+Từ đây trở đi $k$ là một trường con của $\mathbb{C}$. Ta hỏi khi nào một đại số Lie $L$ các toán tử là giải được. Định lý Lie nói rằng một $L$ giải được là tam giác trên $\mathbb{C}$. Trong một cơ sở tam giác hóa, một phần tử của $[L, L]$ là tam giác ngặt, nên tích của nó với mọi phần tử của $L$ có vết $0$. Tiêu chuẩn Cartan nói rằng các vết bằng không này là đủ.
 
 ## Bổ đề vết
 
@@ -73,7 +73,7 @@ Cho $L$ là một đại số Lie giải được trên $k \subseteq \mathbb{C}$
 :::
 
 ::: proof
-Ta có thể lấy $V \neq 0$. Ảnh của $L$ trong $\mathfrak{gl}(V)$ giải được theo @prop:nsol-solvable-closed. Trong một cơ sở của $V$ nó là một đại số Lie các ma trận trên $k$. Cho $L' \subseteq \mathfrak{gl}_m(\mathbb{C})$ là không gian sinh phức của nó. Dãy dẫn xuất của $L'$ gồm các không gian sinh phức của các số hạng của dãy dẫn xuất của ảnh, nên $L'$ giải được. Theo @cor:nsol-triangular có một ma trận phức khả nghịch $P$ sao cho mọi ma trận của $P^{-1}L'P$ là tam giác trên. Hoán tử của hai ma trận tam giác trên là tam giác trên chặt. Vậy với $x \in [L, L]$ và $y \in L$, ma trận $P^{-1}x_Vy_VP$ là tích của một ma trận tam giác trên chặt và một ma trận tam giác trên. Đường chéo của nó bằng $0$, và $\beta_V(x, y) = 0$. Khẳng định cuối là điều này với $V = L$, cùng với @cor:kill-solvable-killing.
+Ta có thể lấy $V \neq 0$. Ảnh của $L$ trong $\mathfrak{gl}(V)$ giải được theo @prop:nsol-solvable-closed. Trong một cơ sở của $V$ nó là một đại số Lie các ma trận trên $k$. Cho $L' \subseteq \mathfrak{gl}_m(\mathbb{C})$ là không gian sinh phức của nó. Dãy dẫn xuất của $L'$ gồm các không gian sinh phức của các số hạng của dãy dẫn xuất của ảnh, nên $L'$ giải được. Theo @cor:nsol-triangular có một ma trận phức khả nghịch $P$ sao cho mọi ma trận của $P^{-1}L'P$ là tam giác trên. Hoán tử của hai ma trận tam giác trên là tam giác trên ngặt. Vậy với $x \in [L, L]$ và $y \in L$, ma trận $P^{-1}x_Vy_VP$ là tích của một ma trận tam giác trên ngặt và một ma trận tam giác trên. Đường chéo của nó bằng $0$, và $\beta_V(x, y) = 0$. Khẳng định cuối là điều này với $V = L$, cùng với @cor:kill-solvable-killing.
 :::
 
 Trên $\mathfrak{b}_2$ dạng $\kappa$ triệt tiêu trên $[L, L] \times L$, đúng như phải thế, nhưng không triệt tiêu trên $L \times L$. Vậy một đại số giải được có thể có $\kappa \neq 0$. Mọi đại số lũy linh có $\kappa = 0$ (@exr:kill-heisenberg).

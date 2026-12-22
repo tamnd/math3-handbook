@@ -25,7 +25,7 @@ Cho $m$ là một phần tử của một $R$-môđun. Khi đó $Rm \cong R / \o
 ::: lean prop:modh-cyclic
 :::
 
-Với $R = \mathbb{Z}$, đây là khẳng định của A3 rằng một nhóm cyclic là $\mathbb{Z}/n$ hoặc $\mathbb{Z}$. Với một toán tử $T$ và một vectơ $v$, nó nói rằng không gian con xyclic căng bởi $v, Tv, T^2 v, \dots$ đẳng cấu với $F[x]/(p)$, trong đó $p$ là đa thức monic có bậc nhỏ nhất với $p(T)v = 0$.
+Với $R = \mathbb{Z}$, đây là khẳng định của A3 rằng một nhóm cyclic là $\mathbb{Z}/n$ hoặc $\mathbb{Z}$. Với một toán tử $T$ và một vectơ $v$, nó nói rằng không gian con cyclic căng bởi $v, Tv, T^2 v, \dots$ đẳng cấu với $F[x]/(p)$, trong đó $p$ là đa thức monic có bậc nhỏ nhất với $p(T)v = 0$.
 
 ## Xoắn
 

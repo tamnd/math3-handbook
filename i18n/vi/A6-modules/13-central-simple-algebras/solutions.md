@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:csa-central-simple
-1. Không. Tâm của nó là $k$, nhưng các ma trận tam giác trên chặt lập thành một iđêan, nên nó không đơn.
+1. Không. Tâm của nó là $k$, nhưng các ma trận tam giác trên ngặt lập thành một iđêan, nên nó không đơn.
 2. Số chiều là $4 \cdot 4 = 16$. Nó là đại số đơn tâm theo @thm:csa-tensor.
 3. $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{H} \cong \mathbb{H} \otimes_{\mathbb{R}} \mathbb{C}$, và @thm:csa-tensor với $A = \mathbb{H}$ và đại số đơn $B = \mathbb{C}$ cho thấy nó đơn.
 :::

@@ -45,9 +45,9 @@ Theo cách viết của @eq:sltw-box-three ba hạng tử là ba dây $1 + q + \
 
 Phép phản xạ một biểu đồ qua đường chéo của nó đưa hộp $a \times b$ đến hộp $b \times a$. Vậy $S^aV(b)$ và $S^bV(a)$ có cùng các bội, và theo @prop:sltw-complete-reducibility chúng đẳng cấu. Đẳng cấu này được gọi là luật thuận nghịch Hermite. Với $a = 2$ và $b = 3$ nó nói rằng $S^2V(3) \cong S^3V(2) \cong V(6) \oplus V(2)$, có số chiều $10$.
 
-Stanley dùng tác động này cho một phát biểu mạnh hơn. Sắp thứ tự các phân hoạch trong hộp theo quan hệ bao hàm của các biểu đồ. Một tập các phân hoạch trong đó không phân hoạch nào chứa một phân hoạch khác được gọi là một đối xích. Mọi phân hoạch có cùng kích thước $s$ tạo thành một đối xích, có $p(s)$ phần tử.
+Stanley dùng tác động này cho một phát biểu mạnh hơn. Sắp thứ tự các phân hoạch trong hộp theo quan hệ bao hàm của các biểu đồ. Một tập các phân hoạch trong đó không phân hoạch nào chứa một phân hoạch khác được gọi là một phản xích. Mọi phân hoạch có cùng kích thước $s$ tạo thành một phản xích, có $p(s)$ phần tử.
 
-Định lý Stanley nói rằng không đối xích nào trong hộp $a \times b$ có nhiều hơn $p(\lfloor ab/2 \rfloor)$ phần tử [@stanley1980].
+Định lý Stanley nói rằng không phản xích nào trong hộp $a \times b$ có nhiều hơn $p(\lfloor ab/2 \rfloor)$ phần tử [@stanley1980].
 
 @exr:sltw-partitions-in-a-box chứng minh nó bằng toán tử $f$.
 

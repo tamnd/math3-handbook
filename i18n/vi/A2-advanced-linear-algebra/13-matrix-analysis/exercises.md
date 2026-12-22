@@ -94,7 +94,7 @@ Cho $A \ge 0$ bất khả quy.
 Cho $P$ là một ma trận ngẫu nhiên bất khả quy.
 
 1. Dùng @thm:man-perron-frobenius để chứng minh rằng $P$ có đúng một trạng thái dừng, và nó dương.
-2. Tìm trạng thái dừng của bước đi ngẫu nhiên đơn giản trên một chu trình 4 trạng thái, và chứng minh rằng $P^k e_1$ không hội tụ.
+2. Tìm trạng thái dừng của bước ngẫu nhiên đơn giản trên một chu trình 4 trạng thái, và chứng minh rằng $P^k e_1$ không hội tụ.
 :::
 
 ::: exercise exr:man-hilbert-digits {level=2 compute=true}

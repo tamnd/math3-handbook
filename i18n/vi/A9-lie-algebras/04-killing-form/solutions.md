@@ -165,7 +165,7 @@ Vậy $Ex = 0$ với mọi $x$, vì $\kappa$ không suy biến. Do đó $D = \op
 :::
 
 ::: solution exr:kill-char-poly
-1. Cho $p_j(x) = \operatorname{tr}((\operatorname{ad} x)^j)$. Theo các đồng nhất thức Newton, mỗi $c_i$ là một đa thức theo $p_1, \dots, p_i$ với các hệ số hữu tỉ. Vậy chỉ cần chứng minh rằng $p_j$ là bất biến. Đặt $a = \operatorname{ad} x$ và $b = \operatorname{ad} y$. Khi đó $\operatorname{ad}(x + s[y, x]) = a + s[b, a]$. Theo quy tắc tích và $\operatorname{tr}(uv) = \operatorname{tr}(vu)$, đạo hàm của $\operatorname{tr}((a + s[b, a])^j)$ tại $s = 0$ là
+1. Cho $p_j(x) = \operatorname{tr}((\operatorname{ad} x)^j)$. Theo các hằng đẳng thức Newton, mỗi $c_i$ là một đa thức theo $p_1, \dots, p_i$ với các hệ số hữu tỉ. Vậy chỉ cần chứng minh rằng $p_j$ là bất biến. Đặt $a = \operatorname{ad} x$ và $b = \operatorname{ad} y$. Khi đó $\operatorname{ad}(x + s[y, x]) = a + s[b, a]$. Theo quy tắc tích và $\operatorname{tr}(uv) = \operatorname{tr}(vu)$, đạo hàm của $\operatorname{tr}((a + s[b, a])^j)$ tại $s = 0$ là
 $$ j\operatorname{tr}(a^{j-1}[b, a]) = j\operatorname{tr}(a^{j-1}ba) - j\operatorname{tr}(a^{j-1}ab) = j\operatorname{tr}(a^jb) - j\operatorname{tr}(a^jb) = 0 . $$
 Với các trị riêng $\lambda_i$ của $\operatorname{ad} x$, $c_2 = \sum_{i<j}\lambda_i\lambda_j = \tfrac12(p_1^2 - p_2)$, và $p_2(x) = \kappa(x, x)$. Nếu $L = [L, L]$, thì $\operatorname{ad} x$ là một tổng các hoán tử, nên $p_1 = 0$ và $c_2(x) = -\tfrac12\kappa(x, x)$.
 2. Trước hết cho $x = \operatorname{diag}(a_1, a_2, a_3)$. Các trị riêng của $\operatorname{ad} x$ là $0$ hai lần và $\pm(a_i - a_j)$ với $i < j$. Cho $u_1, u_2, u_3$ là ba bình phương $(a_i - a_j)^2$. Khi đó $\det(T - \operatorname{ad} x) = T^2(T^2 - u_1)(T^2 - u_2)(T^2 - u_3)$, và

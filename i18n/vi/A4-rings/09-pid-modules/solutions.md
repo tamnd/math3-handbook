@@ -24,7 +24,7 @@ reviewed_by: ""
 1. Ở đây $g = 2 = 1 \cdot 10 + (-2) \cdot 4$, nên $s = 1$, $t = -2$, và $U = \begin{pmatrix} 1 & -2 \\ -2 & 5 \end{pmatrix}$. Khi đó $\det U = 5 - 4 = 1$, và $U(10, 4) = (10 - 8, -20 + 20) = (2, 0)$.
 2. Phần tử ở góc $2$ chia hết phần còn lại của hàng đầu và cột đầu, đều là $0$, nhưng không chia hết phần tử $3$. Bước 4 của chứng minh cộng hàng $2$ vào hàng $1$, ta được $\begin{pmatrix} 2 & 3 \\ 0 & 3 \end{pmatrix}$. Một bước Bézout trên các cột đưa ước chung lớn nhất $1$ vào góc. Kết quả là $\operatorname{diag}(1, 6)$, vì định thức vẫn là $6$, sai khác dấu.
 3. Các phần tử có ước chung lớn nhất $\Delta_1 = 1$. Các định thức con cỡ $2 \times 2$ là $60$, $90$ và $60$, có ước chung lớn nhất $\Delta_2 = 30$. Vậy dạng là $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 30 & 0 \end{pmatrix}$.
-4. Định thức của $xI - A$ là đa thức đặc trưng $\chi_A$, đơn khởi bậc $n$ nên khác $0$. Tích các phần tử trên đường chéo của dạng chuẩn Smith là $\det(P(xI - A)Q)$, bằng $\chi_A$ nhân một phần tử khả nghịch. Vậy không phần tử nào trên đường chéo bằng $0$.
+4. Định thức của $xI - A$ là đa thức đặc trưng $\chi_A$, monic bậc $n$ nên khác $0$. Tích các phần tử trên đường chéo của dạng chuẩn Smith là $\det(P(xI - A)Q)$, bằng $\chi_A$ nhân một phần tử khả nghịch. Vậy không phần tử nào trên đường chéo bằng $0$.
 :::
 
 ::: answer chk:snf-stacked

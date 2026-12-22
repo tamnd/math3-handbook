@@ -56,7 +56,7 @@ Cho $R$ là một vành giao hoán với $1 \neq 0$.
 :::
 
 ::: pitfall pit:rquo-no-one (Một vành không có phần tử đơn vị)
-Trong sách này một vành có $1$. Không có nó, định lý có thể sai. Trang bị cho nhóm $(\mathbb{Q}, +)$ phép nhân $ab = 0$ với mọi $a$ và $b$. Khi đó mọi nhóm con đều là một iđêan. Giả sử $H$ là một iđêan tối đại. Khi đó $\mathbb{Q}/H$ sẽ là một nhóm không có nhóm con nào ngoài chính nó và $\{0\}$, nên nó là nhóm xyclic cấp một số nguyên tố $p$. Khi đó $pa \in H$ với mọi số hữu tỉ $a$. Nhưng mọi số hữu tỉ đều bằng $p \cdot (a/p)$, nên $H = \mathbb{Q}$, mâu thuẫn. Vậy vành này không có iđêan tối đại.
+Trong sách này một vành có $1$. Không có nó, định lý có thể sai. Trang bị cho nhóm $(\mathbb{Q}, +)$ phép nhân $ab = 0$ với mọi $a$ và $b$. Khi đó mọi nhóm con đều là một iđêan. Giả sử $H$ là một iđêan tối đại. Khi đó $\mathbb{Q}/H$ sẽ là một nhóm không có nhóm con nào ngoài chính nó và $\{0\}$, nên nó là nhóm cyclic cấp một số nguyên tố $p$. Khi đó $pa \in H$ với mọi số hữu tỉ $a$. Nhưng mọi số hữu tỉ đều bằng $p \cdot (a/p)$, nên $H = \mathbb{Q}$, mâu thuẫn. Vậy vành này không có iđêan tối đại.
 :::
 
 Bổ đề Zorn chứng minh $M$ tồn tại, nhưng không nói cách tìm nó (@pit:fld-zorn-not-algorithm). Với các vành của sách này, thường có thể tìm trực tiếp một iđêan tối đại. Trong $F[x]$, một iđêan thực sự $(f)$ nằm trong $(g)$ với mỗi nhân tử bất khả quy $g$ của $f$, như @sec:rquo-adjoin chỉ ra. Trong ví dụ tiếp theo, tính compact làm công việc của bổ đề Zorn.

@@ -71,7 +71,7 @@ $$ F[x]/(x - a) \cong F . $$
 :::
 
 ::: example ex:rquo-integer-adjoin (Các vành $\mathbb{Z}[i]$ và $\mathbb{Z}[\sqrt 2]$)
-Phép lấy giá trị tại $\sqrt 2$ ánh xạ $\mathbb{Z}[x]$ vào $\mathbb{R}$, và ảnh của nó là $\mathbb{Z}[\sqrt 2] = \{a + b\sqrt 2 : a, b \in \mathbb{Z}\}$. Hạt nhân chứa $x^2 - 2$. Vì $x^2 - 2$ là đa thức đơn khởi, phép chia cho nó thực hiện được trên $\mathbb{Z}$: $f = q \cdot (x^2 - 2) + a + bx$ với $a$ và $b$ nguyên. Nếu $f(\sqrt 2) = 0$ thì $a + b\sqrt 2 = 0$. Vì $\sqrt 2$ vô tỉ, $b = 0$ và khi đó $a = 0$. Vậy
+Phép lấy giá trị tại $\sqrt 2$ ánh xạ $\mathbb{Z}[x]$ vào $\mathbb{R}$, và ảnh của nó là $\mathbb{Z}[\sqrt 2] = \{a + b\sqrt 2 : a, b \in \mathbb{Z}\}$. Hạt nhân chứa $x^2 - 2$. Vì $x^2 - 2$ là đa thức monic, phép chia cho nó thực hiện được trên $\mathbb{Z}$: $f = q \cdot (x^2 - 2) + a + bx$ với $a$ và $b$ nguyên. Nếu $f(\sqrt 2) = 0$ thì $a + b\sqrt 2 = 0$. Vì $\sqrt 2$ vô tỉ, $b = 0$ và khi đó $a = 0$. Vậy
 $$ \mathbb{Z}[x]/(x^2 - 2) \cong \mathbb{Z}[\sqrt 2] . $$
 Cùng lập luận với phép lấy giá trị tại $i$ cho $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$, vì $a + bi = 0$ buộc $a = b = 0$.
 :::

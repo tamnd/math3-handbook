@@ -120,7 +120,7 @@ Theo @thm:nart-structure, $A$ là một tích hữu hạn của các vành đị
 
 ::: solution exr:nart-hopkins
 1. Cho $L_1$ là cột thứ nhất, tức là các ma trận chỉ có phần tử ở vị trí $(1, 1)$, và $L_2$ là các ma trận chỉ có phần tử ở vị trí $(1, 2)$. Phép nhân trái với một ma trận tam giác trên biến $L_1$, $L_2$ và $L_1 + L_2$ vào chính chúng. Vậy $0 \subseteq L_1 \subseteq L_1 + L_2 \subseteq T$ là một xích iđêan trái có các thương với số chiều $1$ trên $k$, do đó là môđun đơn. Độ dài là $3$.
-2. Tập $N$ các ma trận tam giác trên chặt là một iđêan hai phía với $N^2 = 0$, nên nó nằm trong căn Jacobson. Thương $T/N \cong k \times k$ có căn bằng không, nên $N$ là căn.
+2. Tập $N$ các ma trận tam giác trên ngặt là một iđêan hai phía với $N^2 = 0$, nên nó nằm trong căn Jacobson. Thương $T/N \cong k \times k$ có căn bằng không, nên $N$ là căn.
 3. Các thương $J^i/J^{i + 1}$ của xích $R \supseteq J \supseteq \dots \supseteq J^n = 0$ là các môđun trên vành nửa đơn $R/J$, nên chúng là tổng của các môđun đơn. Chúng là Artin, vì là thương của môđun con của $R$, nên mỗi thương là một tổng hữu hạn. Độ dài cộng tính dọc theo xích, như trong @lem:nart-chain-length.
 :::
 

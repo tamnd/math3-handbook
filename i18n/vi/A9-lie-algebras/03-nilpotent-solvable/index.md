@@ -12,7 +12,7 @@ Móc của hai ma trận $3 \times 3$ tam giác trên có các số 0 trên đư
 Hình dạng của $\mathfrak{b}_3$ và của các số hạng trong dãy dẫn xuất của nó. Các ô tô đậm là các phần tử có thể khác không. Có $6$ ô cho $\mathfrak{b}_3$, $3$ ô phía trên đường chéo cho $[\mathfrak{b}_3, \mathfrak{b}_3]$, ô ở góc cho số hạng kế tiếp, và không còn ô nào ở cuối.
 :::
 
-Định lý Engel nói rằng một đại số Lie gồm các ma trận lũy linh là tam giác trên chặt trong một cơ sở thích hợp. Định lý Lie nói rằng trên $\mathbb{C}$ một đại số Lie giải được gồm các ma trận là tam giác trên trong một cơ sở thích hợp.
+Định lý Engel nói rằng một đại số Lie gồm các ma trận lũy linh là tam giác trên ngặt trong một cơ sở thích hợp. Định lý Lie nói rằng trên $\mathbb{C}$ một đại số Lie giải được gồm các ma trận là tam giác trên trong một cơ sở thích hợp.
 
 ## Mục tiêu
 
@@ -20,7 +20,7 @@ Sau chương này, bạn có thể:
 
 - tính dãy dẫn xuất và dãy tâm dưới của một đại số Lie các ma trận, và quyết định nó có giải được hay lũy linh không;
 - chứng minh rằng các đại số Lie giải được đóng với đại số con, thương và mở rộng, và một đại số Lie hữu hạn chiều có căn;
-- chứng minh định lý Engel và dùng nó để chỉ ra rằng một đại số Lie gồm các ma trận lũy linh là tam giác trên chặt trong một cơ sở nào đó;
+- chứng minh định lý Engel và dùng nó để chỉ ra rằng một đại số Lie gồm các ma trận lũy linh là tam giác trên ngặt trong một cơ sở nào đó;
 - chứng minh định lý Lie trên $\mathbb{C}$ bằng bổ đề bất biến, và tìm một vectơ riêng chung của một đại số giải được theo các bước của chứng minh;
 - đưa ra các ví dụ cho thấy định lý Lie không còn đúng ở đâu trong đặc số $p$ và trên $\mathbb{R}$;
 - liệt kê các đại số Lie có số chiều $3$ trên $\mathbb{C}$ theo số chiều của đại số dẫn xuất;

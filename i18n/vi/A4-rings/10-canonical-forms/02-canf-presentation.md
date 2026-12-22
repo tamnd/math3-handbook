@@ -25,7 +25,7 @@ $K \subseteq \ker \varepsilon$. Cột $j$ của $xI - A$ là $x e_j - \sum_i a_{
 
 $\ker \varepsilon \subseteq K$. Trước hết ta chỉ ra rằng mỗi $f \in F[x]^n$ đồng dư modulo $K$ với một cột hằng. Với một cột hằng $c$, cột $(xI - A)c = xc - Ac$ nằm trong $K$, nên $xc \equiv Ac$, lại là một cột hằng. Quy nạp theo $k$, $x^k c$ đồng dư với cột hằng $A^k c$. Mỗi $f$ là một tổng các số hạng $x^k c$, nên $f \equiv c'$ với một cột hằng $c'$ nào đó. Bây giờ cho $\varepsilon(f) = 0$. Vì $K \subseteq \ker \varepsilon$, nên $\varepsilon(c') = \varepsilon(f) = 0$. Nhưng $\varepsilon(c') = c'$, nên $c' = 0$ và $f \in K$.
 
-Ánh xạ thứ nhất là đơn ánh. Đặt $M = xI - A$ và $\chi_A = \det M$, một đa thức đơn khởi bậc $n$, nên $\chi_A \neq 0$. Ma trận phụ hợp thỏa $\operatorname{adj}(M)\, M = \chi_A I$ trên mọi vành giao hoán, vì đây là một đẳng thức đa thức theo các phần tử (@prop:adjugate). Nếu $Mg = 0$, thì $\chi_A g = 0$, nên mỗi phần tử của $g$ bằng $0$, vì $F[x]$ là một miền.
+Ánh xạ thứ nhất là đơn ánh. Đặt $M = xI - A$ và $\chi_A = \det M$, một đa thức monic bậc $n$, nên $\chi_A \neq 0$. Ma trận phụ hợp thỏa $\operatorname{adj}(M)\, M = \chi_A I$ trên mọi vành giao hoán, vì đây là một đẳng thức đa thức theo các phần tử (@prop:adjugate). Nếu $Mg = 0$, thì $\chi_A g = 0$, nên mỗi phần tử của $g$ bằng $0$, vì $F[x]$ là một miền.
 
 Định lý đẳng cấu thứ nhất cho môđun (@thm:modh-isomorphism-theorems) cho $V_A \cong F[x]^n / K$.
 :::
@@ -52,7 +52,7 @@ Vậy $V_A \cong \mathbb{Q}[x]/(1) \oplus \mathbb{Q}[x]/(1) \oplus \mathbb{Q}[x]
 Từ ma trận $xI - A$ của @ex:canf-presentation tới dạng chuẩn Smith của nó và tới môđun mà nó biểu diễn. Bên trái: $xI - A$, với phần tử khả nghịch $-1$ được tô đậm. Ở giữa: dạng chuẩn Smith, với hai phần tử khả nghịch và nhân tử bất biến $(x - 1)^2(x - 2)$. Bên phải: môđun $V_A$, một môđun cyclic trên $\mathbb{Q}[x]$ với cơ sở $v, Av, A^2 v$ trên $\mathbb{Q}$.
 :::
 
-Định thức của $xI - A$ là $\chi_A$, và tích các phần tử trên đường chéo của dạng chuẩn Smith bằng nó, sai khác một phần tử khả nghịch. Vậy không phần tử nào trên đường chéo bằng $0$, và dạng chuẩn Smith là $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ với các $d_i$ đơn khởi có bậc ít nhất $1$. Các $d_i$ này là các nhân tử bất biến của A2 (@def:rcf-invariant-factors).
+Định thức của $xI - A$ là $\chi_A$, và tích các phần tử trên đường chéo của dạng chuẩn Smith bằng nó, sai khác một phần tử khả nghịch. Vậy không phần tử nào trên đường chéo bằng $0$, và dạng chuẩn Smith là $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ với các $d_i$ monic có bậc ít nhất $1$. Các $d_i$ này là các nhân tử bất biến của A2 (@def:rcf-invariant-factors).
 
 ::: check chk:canf-presentation
 1. Viết ra ma trận biểu diễn của $V_A$ với $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, và tìm dạng chuẩn Smith của nó.

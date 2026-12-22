@@ -27,7 +27,7 @@ Các độ dài móc của $(4, 3, 2, 1)$, viết trong các ô. Các ô tô đ�
 
 Đặt $F(\lambda) = n!/\prod h(i, j)$ với $\lambda \vdash n$, và $F(\emptyset) = 1$. Ta muốn chứng minh $F(\lambda) = f^\lambda$. Theo @sec:symr-lattice, $f^\lambda$ được xác định bởi $f^\emptyset = 1$ và hệ thức truy hồi $f^\lambda = \sum_c f^{\lambda - c}$ lấy trên các góc $c$ của $\lambda$, trong đó $\lambda - c$ là $\lambda$ bỏ đi $c$. Vậy chỉ cần chứng minh
 $$ \sum_c \frac{F(\lambda - c)}{F(\lambda)} = 1 . $$ {#eq:ytab-hook-sum}
-Greene, Nijenhuis và Wilf tìm ra lý do vì sao tổng các số này bằng $1$: chúng là xác suất của các điểm kết thúc của một bước đi ngẫu nhiên.
+Greene, Nijenhuis và Wilf tìm ra lý do vì sao tổng các số này bằng $1$: chúng là xác suất của các điểm kết thúc của một bước ngẫu nhiên.
 
 Bước đi trên móc của $\lambda$ chọn một ô của $\lambda$, mỗi ô với xác suất $1/n$. Chừng nào ô $(a, b)$ chưa là một góc, nó chuyển tới một trong $h(a, b) - 1$ ô khác trong móc của nó, mỗi ô với xác suất $1/(h(a, b) - 1)$. Mỗi bước đều đi sang phải hoặc xuống dưới, nên bước đi kết thúc tại một góc. @fig:ytab-hook-walk cho thấy một bước đi.
 

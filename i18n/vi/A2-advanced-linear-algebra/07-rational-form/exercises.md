@@ -16,7 +16,7 @@ $$ \begin{bmatrix} 2 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 2 \end{bmatrix}, \quad \beg
 :::
 
 ::: exercise exr:rcf-cyclic-vector {level=1}
-Cho $A$ là ma trận thứ ba của @exr:rcf-three-by-three. Chứng tỏ rằng $e_1$ không phải là một vectơ xyclic của $A$, và $v = (0, 1, 1)$ là một vectơ xyclic. Tìm $S$ với $S^{-1} A S = C(\chi_A)$.
+Cho $A$ là ma trận thứ ba của @exr:rcf-three-by-three. Chứng tỏ rằng $e_1$ không phải là một vectơ cyclic của $A$, và $v = (0, 1, 1)$ là một vectơ cyclic. Tìm $S$ với $S^{-1} A S = C(\chi_A)$.
 :::
 
 ::: exercise exr:rcf-smith-forms {level=2}
@@ -72,11 +72,11 @@ Chứng tỏ rằng có đúng $14$ lớp đồng dạng các ma trận cỡ $3 
 :::
 
 ::: exercise exr:rcf-commutant {level=3}
-Cho $T$ xyclic. Chứng minh rằng mọi toán tử $S$ với $ST = TS$ là một đa thức theo $T$. Tìm một toán tử $T$ không xyclic mà với nó điều này sai.
+Cho $T$ cyclic. Chứng minh rằng mọi toán tử $S$ với $ST = TS$ là một đa thức theo $T$. Tìm một toán tử $T$ không cyclic mà với nó điều này sai.
 :::
 
 ::: exercise exr:rcf-max-vector {level=3}
-Chứng minh không dùng dạng Smith rằng mọi $T$ có một vectơ $v$ với $m_{T,v} = m_T$. Suy ra trực tiếp @cor:rcf-cyclic-test: nếu $m_T = \chi_T$ thì $T$ xyclic.
+Chứng minh không dùng dạng Smith rằng mọi $T$ có một vectơ $v$ với $m_{T,v} = m_T$. Suy ra trực tiếp @cor:rcf-cyclic-test: nếu $m_T = \chi_T$ thì $T$ cyclic.
 :::
 
 ::: exercise exr:rcf-cancellation {level=3}

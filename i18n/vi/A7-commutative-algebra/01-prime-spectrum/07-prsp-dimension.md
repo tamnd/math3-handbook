@@ -57,7 +57,7 @@ $$ \operatorname{ht}(\mathfrak{p}) + \dim A/\mathfrak{p} \le \dim A . $$ {#eq:pr
 Lấy một xích $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r = \mathfrak{p}$ trong $A$ và một xích $\mathfrak{q}_0 \subsetneq \dots \subsetneq \mathfrak{q}_s$ trong $A/\mathfrak{p}$. Theo định lý tương ứng, các $\mathfrak{q}_i$ là $\mathfrak{p}'_i/\mathfrak{p}$ với các iđêan nguyên tố $\mathfrak{p} \subseteq \mathfrak{p}'_0 \subsetneq \dots \subsetneq \mathfrak{p}'_s$ của $A$. Khi đó $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r \subseteq \mathfrak{p}'_0 \subsetneq \dots \subsetneq \mathfrak{p}'_s$, và bỏ $\mathfrak{p}'_0$ nếu nó bằng $\mathfrak{p}$ thì còn lại một xích có độ dài ít nhất $r + s$. Vậy $r + s \le \dim A$, và lấy cận trên đúng theo cả hai xích ta được @eq:prsp-height-dim.
 :::
 
-Bất đẳng thức có thể chặt. Cho $A = k[x] \times k$. Theo @eq:prsp-spec-product, $\operatorname{Spec} A$ là một đường thẳng cùng với một điểm nữa, iđêan nguyên tố $\mathfrak{p} = k[x] \times 0$. Khi đó $\dim A = 1$, trong khi $\operatorname{ht}(\mathfrak{p}) = 0$ và $\dim A/\mathfrak{p} = \dim k = 0$. Với các miền nguyên kiểu hữu hạn trên một trường, Chương 6 cho thấy đẳng thức xảy ra.
+Bất đẳng thức có thể ngặt. Cho $A = k[x] \times k$. Theo @eq:prsp-spec-product, $\operatorname{Spec} A$ là một đường thẳng cùng với một điểm nữa, iđêan nguyên tố $\mathfrak{p} = k[x] \times 0$. Khi đó $\dim A = 1$, trong khi $\operatorname{ht}(\mathfrak{p}) = 0$ và $\dim A/\mathfrak{p} = \dim k = 0$. Với các miền nguyên kiểu hữu hạn trên một trường, Chương 6 cho thấy đẳng thức xảy ra.
 
 ## Vành đa thức
 

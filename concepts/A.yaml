@@ -2689,7 +2689,7 @@
 - id: cyclic-subspace
   term:
     en: cyclic subspace
-    vi: không gian con xyclic
+    vi: không gian con cyclic
   forms:
     en: [cyclic subspaces]
   home: A2/07-rational-form/02-rcf-cyclic
@@ -5342,7 +5342,7 @@
     vi: lớp kép
   forms:
     en: [double cosets, double coset decomposition]
-    vi: [các lớp kép, lớp ghép kép]
+    vi: [các lớp kép, lớp kề kép]
   home: A8/06-mackey-theory/01-mck-opening
   prerequisites: [coset, subgroup, orbit]
   mathlib: DoubleCoset.doubleCoset

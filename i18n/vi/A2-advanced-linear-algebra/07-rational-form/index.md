@@ -23,7 +23,7 @@ Công cụ là một sự thay đổi góc nhìn. Một toán tử $T$ trên $V$
 Học xong chương này, bạn có thể:
 
 - xem một toán tử $T$ trên $V$ như một môđun trên $F[x]$, và chuyển đổi qua lại giữa hai ngôn ngữ;
-- tìm các không gian con xyclic, và viết ma trận đồng hành của một đa thức chuẩn hóa;
+- tìm các không gian con cyclic, và viết ma trận đồng hành của một đa thức chuẩn hóa;
 - đưa một ma trận trên $F[x]$ về dạng Smith của nó, và tìm dạng đó từ các ước chung lớn nhất của các định thức con;
 - tìm các nhân tử bất biến và dạng chính tắc hữu tỉ của một ma trận vuông;
 - xét xem hai ma trận có đồng dạng hay không trên một trường bất kỳ, bằng số học chính xác;

@@ -64,7 +64,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:alt-sign-cycle-type
-1. Gọi $c$ là số chu trình. Các kiểu của $S_6$ và dấu $(-1)^{6 - c}$ của chúng là: $1^6$ chẵn, $2+1^4$ lẻ, $2+2+1+1$ chẵn, $2+2+2$ lẻ, $3+1^3$ chẵn, $3+2+1$ lẻ, $3+3$ chẵn, $4+1+1$ lẻ, $4+2$ chẵn, $5+1$ chẵn, $6$ lẻ. Ở đây $1^k$ chỉ $k$ điểm cố định.
+1. Gọi $c$ là số chu trình. Các kiểu của $S_6$ và dấu $(-1)^{6 - c}$ của chúng là: $1^6$ chẵn, $2+1^4$ lẻ, $2+2+1+1$ chẵn, $2+2+2$ lẻ, $3+1^3$ chẵn, $3+2+1$ lẻ, $3+3$ chẵn, $4+1+1$ lẻ, $4+2$ chẵn, $5+1$ chẵn, $6$ lẻ. Ở đây $1^k$ chỉ $k$ điểm bất động.
 2. Nếu $\sigma$ có cấp lẻ, thì mọi độ dài chu trình đều chia hết cấp đó, nên mọi chu trình đều có độ dài lẻ và là hoán vị chẵn.
 3. Không: $(1\ 2)(3\ 4)$ là hoán vị chẵn và có cấp 2.
 :::

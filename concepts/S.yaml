@@ -7780,7 +7780,7 @@
 - id: derangement-school
   term:
     en: derangement
-    vi: hoán vị không điểm cố định
+    vi: hoán vị không điểm bất động
   forms:
     en: [derangements]
   home: S21/06-complements-inclusion-exclusion/04-inx-derange

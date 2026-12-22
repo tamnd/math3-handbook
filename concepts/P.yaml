@@ -2226,7 +2226,7 @@
 - id: exchangeable-sigma-algebra
   term:
     en: exchangeable σ-algebra
-    vi: σ-đại số khả hoán
+    vi: σ-đại số hoán đổi được
   forms:
     en: [exchangeable event, exchangeable events]
   home: P3/03-independence-zero-one/06-indep-hewitt-savage

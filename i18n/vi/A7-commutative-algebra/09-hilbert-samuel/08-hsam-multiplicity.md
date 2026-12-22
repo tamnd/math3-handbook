@@ -60,7 +60,7 @@ Một đường thẳng $y = ax$ đi qua điểm nút của $y^2 = x^2 + x^3$. N
 $$ \ell(A/u^nA) = n\,\ell(A/(u)) , \qquad e((u), A) = \ell(A/(u)) \ge e(A) . $$ {#eq:hsam-one-parameter}
 Trên đường cong nút, tham số $x$ cho $2 = e(A)$, còn tiếp tuyến $y - x$ cho $3$.
 
-*Điều mà bội bỏ sót.* Vành địa phương của $k[x, y]/(x^2, xy)$ tại gốc tọa độ có các tầng $1, 2, 1, 1, \dots$, nên $\ell(A/\mathfrak{m}^n) = n + 1$ với $n \ge 2$. Số chiều của nó là $1$ và $e(A) = 1$, dù vành này không phải là một miền nguyên. Phần tử thừa ra $x$ chỉ làm thay đổi hạng tử hằng.
+*Điều mà bội bỏ sót.* Vành địa phương của $k[x, y]/(x^2, xy)$ tại gốc tọa độ có các tầng $1, 2, 1, 1, \dots$, nên $\ell(A/\mathfrak{m}^n) = n + 1$ với $n \ge 2$. Số chiều của nó là $1$ và $e(A) = 1$, dù vành này không phải là một miền nguyên. Phần tử thừa ra $x$ chỉ làm thay đổi hạng tử tự do.
 
 *Một mặt phẳng và một đường thẳng.* Cho $A$ là vành địa phương của $k[x, y, z]/(xy, xz)$ tại gốc tọa độ, một mặt phẳng và một đường thẳng gặp nhau tại một điểm. Các đơn thức bậc $n \ge 1$ nằm ngoài $(xy, xz)$ là $x^n$ và $n + 1$ đơn thức theo $y, z$. Theo @lem:hsam-vertex, các tầng là $1, 3, 4, 5, \dots$, và $\ell(A/\mathfrak{m}^n) = \binom{n + 1}{2} + n - 1$ với $n \ge 1$. Số chiều là $2$ và $e(A) = 1$. Đường thẳng chỉ làm thay đổi các hạng tử bậc thấp hơn.
 

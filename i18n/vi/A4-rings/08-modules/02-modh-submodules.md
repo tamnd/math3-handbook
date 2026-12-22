@@ -59,7 +59,7 @@ Một $R$-môđun $M$ là một **môđun cyclic** khi $M = Rm$ với một ph�
 ::: lean def:modh-cyclic
 :::
 
-Các $\mathbb{Z}$-môđun cyclic là các nhóm cyclic. Các môđun con cyclic của $R$ là các iđêan chính của nó. Với một toán tử $T$, môđun con cyclic của $V_T$ sinh bởi $v$ là không gian con xyclic căng bởi $v, Tv, T^2 v, \dots$ của A2, Chương 7.
+Các $\mathbb{Z}$-môđun cyclic là các nhóm cyclic. Các môđun con cyclic của $R$ là các iđêan chính của nó. Với một toán tử $T$, môđun con cyclic của $V_T$ sinh bởi $v$ là không gian con cyclic căng bởi $v, Tv, T^2 v, \dots$ của A2, Chương 7.
 
 @fig:modh-z-module vẽ một môđun con của $\mathbb{Z}^2$. Đó là môđun con $N = \mathbb{Z}(2, 0) + \mathbb{Z}(1, 3)$ sinh bởi hai vectơ. Nó là một lưới điểm, và các tịnh tiến của nó lát kín mặt phẳng.
 

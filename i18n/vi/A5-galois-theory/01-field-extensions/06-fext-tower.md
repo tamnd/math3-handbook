@@ -90,7 +90,7 @@ Cho $E$ và $F$ là các trường trung gian của $L/K$, với $E/K$ hữu h�
 2. Theo 1, $[EF : K]$ hữu hạn. Theo @cor:fext-degree-divides, $[E : K]$ và $[F : K]$ chia hết $[EF : K]$. Chúng nguyên tố cùng nhau, nên tích của chúng chia hết nó, và 1 chặn nó bởi tích đó.
 :::
 
-Phần 2 lại cho bậc 6 của @ex:fext-sqrt2-cbrt3, với $E = \mathbb{Q}(\sqrt 2)$ và $F = \mathbb{Q}(\sqrt[3]{3})$. Khi các bậc không nguyên tố cùng nhau, cận có thể là chặt.
+Phần 2 lại cho bậc 6 của @ex:fext-sqrt2-cbrt3, với $E = \mathbb{Q}(\sqrt 2)$ và $F = \mathbb{Q}(\sqrt[3]{3})$. Khi các bậc không nguyên tố cùng nhau, cận có thể là ngặt.
 
 ::: example ex:fext-compositum-strict (Một trường hợp thành bậc 6, không phải 9)
 Cho $E = \mathbb{Q}(\theta)$ và $F = \mathbb{Q}(\omega\theta)$ với $\theta = \sqrt[3]{2}$, hai trường bậc 3. Trường hợp thành của chúng chứa $\omega = \omega\theta/\theta$, nên nó là $\mathbb{Q}(\theta, \omega)$, có bậc $6 < 3 \cdot 3$. Ở đây $[EF : F] = 2$, nhỏ hơn $[E : K] = 3$.

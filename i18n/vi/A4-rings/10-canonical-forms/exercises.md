@@ -81,15 +81,15 @@ Cho $A$ là một ma trận cỡ $n \times n$ trên $F$.
 :::
 
 ::: exercise exr:canf-weierstrass {level=4 source=weierstrass1868}
-Weierstrass phân loại các cặp dạng toàn phương, tức là các chùm $xB - A$ gồm các ma trận đối xứng, theo các ước sơ cấp của $xB - A$ trên $F[x]$ [@weierstrass1868]. Hai chùm $xB - A$ và $xB' - A'$ gồm các ma trận cỡ $n \times n$ trên $F$ là *tương đương chặt* nếu $P(xB - A)Q = xB' - A'$ với các ma trận hằng khả nghịch $P$ và $Q$.
+Weierstrass phân loại các cặp dạng toàn phương, tức là các chùm $xB - A$ gồm các ma trận đối xứng, theo các ước sơ cấp của $xB - A$ trên $F[x]$ [@weierstrass1868]. Hai chùm $xB - A$ và $xB' - A'$ gồm các ma trận cỡ $n \times n$ trên $F$ là *tương đương ngặt* nếu $P(xB - A)Q = xB' - A'$ với các ma trận hằng khả nghịch $P$ và $Q$.
 
-1. Cho $B$ và $B'$ khả nghịch. Chứng minh rằng $xB - A$ tương đương chặt với $xI - B^{-1}A$.
-2. Chứng minh định lý của Weierstrass cho các chùm như vậy: $xB - A$ và $xB' - A'$ tương đương chặt khi và chỉ khi chúng có cùng dạng chuẩn Smith trên $F[x]$.
+1. Cho $B$ và $B'$ khả nghịch. Chứng minh rằng $xB - A$ tương đương ngặt với $xI - B^{-1}A$.
+2. Chứng minh định lý của Weierstrass cho các chùm như vậy: $xB - A$ và $xB' - A'$ tương đương ngặt khi và chỉ khi chúng có cùng dạng chuẩn Smith trên $F[x]$.
 3. Tìm tên mà bài báo đặt cho các ước sơ cấp, và điều kiện trên định thức của chùm mà bài báo cần thay cho “$B$ khả nghịch”.
 :::
 
 ::: exercise exr:canf-frobenius {level=4 source=frobenius1879}
-Frobenius đọc các nhân tử bất biến của $xI - A$ từ các ước chung lớn nhất của các định thức con của nó [@frobenius1879]. Nhân tử cuối cho đa thức tối tiểu. Cho $\Delta_{n-1}$ là ước chung lớn nhất đơn khởi của các định thức con cỡ $(n - 1) \times (n - 1)$ của $xI - A$.
+Frobenius đọc các nhân tử bất biến của $xI - A$ từ các ước chung lớn nhất của các định thức con của nó [@frobenius1879]. Nhân tử cuối cho đa thức tối tiểu. Cho $\Delta_{n-1}$ là ước chung lớn nhất monic của các định thức con cỡ $(n - 1) \times (n - 1)$ của $xI - A$.
 
 1. Chứng minh rằng $m_A = \chi_A / \Delta_{n-1}$, bằng @prop:snf-minors và @thm:canf-cayley-hamilton.
 2. Các phần tử của ma trận phụ hợp $\operatorname{adj}(xI - A)$ là các định thức con này, sai khác dấu. Vậy $\operatorname{adj}(xI - A) = \Delta_{n-1} C(x)$ với một ma trận $C(x)$ trên $F[x]$. Chứng minh rằng $(xI - A) C(x) = m_A(x) I$.

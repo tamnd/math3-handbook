@@ -78,7 +78,7 @@ $$
 \operatorname{ad} e = \begin{pmatrix} 0 & -2 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}, \quad \operatorname{ad} h = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & -2 \end{pmatrix}, \quad \operatorname{ad} f = \begin{pmatrix} 0 & 0 & 0 \\ -1 & 0 & 0 \\ 0 & 2 & 0 \end{pmatrix}.
 $$
 
-Các ánh xạ $\operatorname{ad} e$ và $\operatorname{ad} f$ là tam giác chặt, nên chúng lũy linh, với $(\operatorname{ad} e)^3 = (\operatorname{ad} f)^3 = 0$. Chẳng hạn $f \mapsto h \mapsto -2e \mapsto 0$. Ánh xạ $\operatorname{ad} h$ có trị riêng $2 \ne 0$, nên $h$ không ad-lũy linh. Theo @thm:nsol-engel, $\mathfrak{sl}_2$ không lũy linh.
+Các ánh xạ $\operatorname{ad} e$ và $\operatorname{ad} f$ là tam giác ngặt, nên chúng lũy linh, với $(\operatorname{ad} e)^3 = (\operatorname{ad} f)^3 = 0$. Chẳng hạn $f \mapsto h \mapsto -2e \mapsto 0$. Ánh xạ $\operatorname{ad} h$ có trị riêng $2 \ne 0$, nên $h$ không ad-lũy linh. Theo @thm:nsol-engel, $\mathfrak{sl}_2$ không lũy linh.
 :::
 
 ::: solution exr:nsol-solvable-closed
