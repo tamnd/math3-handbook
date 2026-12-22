@@ -1,7 +1,7 @@
 ---
 title: "Nhiều tham số"
 source: content/N13-harmonic-analysis/06-multipliers/07-hml-product.md
-source_hash: "c9e2611b"
+source_hash: "428e03fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,5 +87,5 @@ với $u \in \mathcal{S}(\mathbb{R}^2)$. Trong @exr:hml-heat ta xét trường h
 ::: check chk:hml-product
 1. Hàm $m(\xi) = \operatorname{sgn}(\xi_1) \operatorname{sgn}(\xi_2)$ có thỏa mãn các giả thiết của @thm:hml-product không? Của @thm:hml-mikhlin thì sao?
 2. Hàm $m(\xi) = \operatorname{sgn}(\xi_1 - \xi_2)$ có thỏa mãn các giả thiết của @thm:hml-product không? Nó có phải là một nhân tử không?
-3. Tìm $\lambda$ sao cho $m(\lambda \xi_1, \lambda^2 \xi_2)$ là giá trị tại một điểm của đường cong $\xi_1^4 + \xi_2^2 = 1$, với $\xi = (1, 0)$ và với $\xi = (0, 4)$.
+3. Tìm $\lambda$ sao cho $(\lambda \xi_1, \lambda^2 \xi_2)$ nằm trên đường cong $\xi_1^4 + \xi_2^2 = 1$, với $\xi = (1, 0)$ và với $\xi = (0, 4)$.
 :::
