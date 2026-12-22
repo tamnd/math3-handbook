@@ -68,5 +68,5 @@ If $y$ has noise, the constraint $Ax = y$ is too strict. A penalty takes its pla
 ::: check chk:sprs-basis-pursuit
 1. What does basis pursuit return if the columns of $A$ are an orthonormal basis?
 2. Let $\nu$ satisfy @eq:sprs-certificate for $x$. For which other vectors is it a certificate?
-3. Let $x$ be the only solution of basis pursuit for $Ax$. Show that the columns of $A_S$ with $S = \operatorname{supp} x$ are independent.
+3. Let $\mathbb{K} = \mathbb{R}$, and let $x$ be the only solution of basis pursuit for $y = Ax$. Show that the columns of $A_S$ with $S = \operatorname{supp} x$ are independent.
 :::
