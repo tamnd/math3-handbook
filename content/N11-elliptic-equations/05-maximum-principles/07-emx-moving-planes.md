@@ -61,6 +61,6 @@ Positive solutions of $-\Delta u = u^3$ in the annulus $1 < |x| < 2$ with $u = 0
 ::: check chk:emx-moving-planes
 1. For which $x_1$ is $w_\lambda$ on the axis defined if $R = 1$ and $\lambda = 0.4$? Check the values in @fig:emx-moving-plane (b).
 2. Where does the proof use $u > 0$ in $B$?
-3. Let $n = 1$ and $R = 1$. Prove the theorem in this case with the energy $\frac12 (u')^2 + F(u)$, where $F' = f$.
+3. Let $n = 1$ and $R = 1$. Prove the theorem in this case with the uniqueness theorem for initial value problems: reflect $u$ at a point where $u' = 0$.
 4. Can $\varphi'(R) = 0$ happen? Can it happen if $f(0) \ge 0$?
 :::
