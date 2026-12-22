@@ -380,6 +380,9 @@ symbols:
     meaning: the sign of a permutation, +1 or -1
     concept: permutation-sign
     volume: A1
+    local:
+      - scope: N8/08-tempered-distributions
+        meaning: the sign function on R, with the value -1 for x < 0, 0 for x = 0 and 1 for x > 0
   - latex: 'M_{.}'
     meaning: the minor of a square matrix for row i and column j
     concept: minor
@@ -426,6 +429,8 @@ symbols:
       - scope: C5/09-spectral-clustering
         meaning: the volume of a vertex set, the sum of the degrees of its vertices
       - scope: N8/07-poisson-summation
+        meaning: the volume of a cell of a lattice L
+      - scope: N8/08-tempered-distributions
         meaning: the volume of a cell of a lattice L
   - latex: '\ker .'
     meaning: the kernel of a linear map, the vectors that it sends to 0
@@ -1850,6 +1855,8 @@ symbols:
         meaning: a norm named by its subscript, the Hilbert-Schmidt norm with HS and the L^2 norm of a kernel with L^2
       - scope: N8/03-l2-theory
         meaning: a norm of a function on the circle named by its subscript, the L^p norm with p, the uniform norm with \infty and the Sobolev norm with H^s
+      - scope: N8/08-tempered-distributions
+        meaning: a norm or seminorm of a function named by its subscript, the L^2 norm with 2, the Sobolev norm with H^s and the Schwartz seminorm with alpha, beta
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -1878,6 +1885,8 @@ symbols:
     volume: P1
     local:
       - scope: N8/06-plancherel
+        meaning: the Fourier-Plancherel transform on L^2(R^n), as \mathcal{F} f
+      - scope: N8/08-tempered-distributions
         meaning: the Fourier-Plancherel transform on L^2(R^n), as \mathcal{F} f
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
@@ -3695,6 +3704,8 @@ symbols:
     local:
       - scope: A4/09-pid-modules
         meaning: the dimension c_k(p) of p^{k-1}T / p^k T over R/(p), the number of elementary divisors p^e with e at least k
+      - scope: N8/08-tempered-distributions
+        meaning: the n-th Fourier coefficient c_n(T) of a periodic distribution T
   - latex: '\operatorname{SEQ}(.)'
     meaning: the class SEQ(B) of the finite sequences of objects of a class B
     concept: sequence-construction
@@ -5041,6 +5052,8 @@ symbols:
         meaning: the i-th face map of the standard simplex, as delta_i
       - scope: A8
         meaning: the function on a group with the value 1 at x and 0 elsewhere, as \delta_x
+      - scope: N8/08-tempered-distributions
+        meaning: the delta at a point a, the functional phi -> phi(a), and the Dirac comb of a lattice L, the sum of the deltas at its points, as \delta_L
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -5205,6 +5218,8 @@ symbols:
         meaning: the coboundary of cochains, and the connecting homomorphism of a long exact sequence in cohomology
       - meaning: 'the relative distance d/n of a code'
         scope: D5/01-codes-channel
+      - scope: N8/08-tempered-distributions
+        meaning: the delta at 0, the functional phi -> phi(0)
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -5616,6 +5631,9 @@ symbols:
     meaning: the sort of the types in a pure type system
     concept: pure-type-system
     volume: F7
+    local:
+      - scope: N8/08-tempered-distributions
+        meaning: the convolution of functions on R^n, and the convolution T * phi of a tempered distribution T with a Schwartz function phi, the function x -> T(phi(x - .))
   - latex: '\square'
     meaning: the sort of the kinds in a pure type system
     concept: pure-type-system
@@ -6374,6 +6392,8 @@ symbols:
         meaning: the n-th cohomology H^n(C; G) of a cochain complex, the singular cohomology H^n(X; G) of a space and H^n(X, A; G) of a pair
       - scope: N8/03-l2-theory
         meaning: the Sobolev space H^s(T) of order s on the circle, the f in L^2 with the sum of (1 + n^2)^s |\hat f(n)|^2 finite
+      - scope: N8/08-tempered-distributions
+        meaning: the Sobolev space H^s(R^n) of order s, the tempered distributions T with (1 + |xi|^2)^{s/2} \hat T in L^2
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -6771,6 +6791,8 @@ symbols:
         meaning: the n-th Fourier-Stieltjes coefficient of a measure mu on the circle, the integral of e^{-in theta} d mu, as \hat\mu(n)
       - scope: A9
         meaning: the skew-symmetric 3 \times 3 matrix \hat{v} of a vector v in R^3, with \hat{v} w = v \times w
+      - scope: N8/08-tempered-distributions
+        meaning: the Fourier transform of a function or of a tempered distribution T, the functional phi -> T(\hat phi)
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -8302,6 +8324,18 @@ symbols:
     volume: N8
   - latex: '\operatorname{sinc}(.)'
     meaning: the function sin(pi u)/(pi u), with the value 1 at 0
+    volume: N8
+  # N8 Fourier Analysis, Chapter 8
+  - latex: "\\mathcal{S}'(.)"
+    meaning: the space of tempered distributions on R^n, as S'(R^n)
+    concept: tempered-distribution
+    volume: N8
+  - latex: 'q_N'
+    meaning: the sum of the Schwartz seminorms with |alpha| and |beta| at most N
+    concept: tempered-distribution
+    volume: N8
+  - latex: '\operatorname{pv} \frac1x'
+    meaning: the principal value of 1/x, the limit of the integrals of phi(x)/x over |x| >= epsilon
     volume: N8
   # A7 Commutative Algebra, Chapter 1
   - latex: '\operatorname{Spec} .'
