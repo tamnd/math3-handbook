@@ -34,7 +34,7 @@ func Boost(l float64, p Point) Point {
 	return Point{c*p[0] + s*p[2], p[1], s*p[0] + c*p[2]}
 }
 
-// region: points
+// region points
 
 // Dist returns the distance d from <p - q, p - q> = 2 cosh d - 2 = 4 sinh^2(d/2), which stays accurate for small d.
 func Dist(p, q Point) float64 {
@@ -53,7 +53,9 @@ func Along(p, q Point, t float64) Point {
 	return x
 }
 
-// region: triangle
+// endregion
+
+// region triangle
 
 // ThirdSide returns the side opposite the angle gamma between the sides a and b.
 func ThirdSide(a, b, gamma float64) float64 {
@@ -70,6 +72,8 @@ func Angles(f func(float64) float64, a, b, c float64) [3]float64 {
 	return [3]float64{half(fa, fb, fc), half(fb, fc, fa), half(fc, fa, fb)}
 }
 
+// endregion
+
 // Chords returns the distance from the point at the fraction s of the side pq to the point at the fraction t of the
 // side pr, and the same distance in the plane triangle with the same sides.
 func Chords(p, q, r Point, s, t float64) (curved, flat float64) {
@@ -78,7 +82,7 @@ func Chords(p, q, r Point, s, t float64) (curved, flat float64) {
 	return Dist(Along(p, q, s), Along(p, r, t)), math.Sqrt(max(s*s*c*c+t*t*b*b-2*s*t*inner, 0))
 }
 
-// region: centre
+// region walk
 
 // Farthest returns the index of a point of A with the greatest distance from c, and this distance.
 func Farthest(A []Point, c Point) (k int, r float64) {
@@ -102,7 +106,9 @@ func Walk(A []Point, c Point, n int) []Point {
 	return out
 }
 
-// region: ball
+// endregion
+
+// region ball
 
 // Ball returns the centre and the radius of the smallest ball that contains the points of A, and the number of
 // rounds. It starts with the point A[k].
@@ -119,6 +125,8 @@ func Ball(A []Point, k int) (c Point, r float64, rounds int) {
 		rounds++
 	}
 }
+
+// endregion
 
 // small finds the smallest ball for at most four points: one of the balls that two or three of them fix.
 func small(S []Point) (c Point, r float64, by []Point) {
@@ -140,8 +148,6 @@ func small(S []Point) (c Point, r float64, by []Point) {
 	}
 	return c, r, by
 }
-
-// region: end
 
 // normal returns a vector x with <x, p> = <x, q> = <x, s>.
 func normal(p, q, s Point) [3]float64 {
