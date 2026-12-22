@@ -30,10 +30,10 @@ Chứng minh cho $A = W R K^{-1} W^{\mathsf T}$, trong đó $K = [g, e_1, \dots,
 Hai ma trận cấp 10 với các trị riêng $1, 2, \dots, 10$, được dựng như trong chứng minh của @thm:gmr-any-curve. Các vòng tròn rỗng đánh dấu các phần dư được cho trước, và các đường nối các phần dư mà GMRES tính được. Cả hai đạt 0 ở bước 10.
 :::
 
-Vậy một chặn cho GMRES chỉ dùng các trị riêng không thể đúng với mọi ma trận. Nó phải dùng thêm $\kappa(X)$, hoặc một tập như $W(A)$ hay $\Lambda_\varepsilon(A)$ nhìn thấy được tính không chuẩn tắc. Định lý cũng cho phép $f_0 = \dots = f_{n - 1}$: GMRES có thể không tiến chút nào cho đến bước $n$. Arioli, Pták và Strakoš mô tả mọi cặp $A$, $b$ với một đường cong cho trước và các trị riêng cho trước [@arioli1998]. @sec:gmr-restart đưa ra một ma trận đơn giản làm được điều này.
+Vậy một cận cho GMRES chỉ dùng các trị riêng không thể đúng với mọi ma trận. Nó phải dùng thêm $\kappa(X)$, hoặc một tập như $W(A)$ hay $\Lambda_\varepsilon(A)$ nhìn thấy được tính không chuẩn tắc. Định lý cũng cho phép $f_0 = \dots = f_{n - 1}$: GMRES có thể không tiến chút nào cho đến bước $n$. Arioli, Pták và Strakoš mô tả mọi cặp $A$, $b$ với một đường cong cho trước và các trị riêng cho trước [@arioli1998]. @sec:gmr-restart đưa ra một ma trận đơn giản làm được điều này.
 
 ::: check chk:gmr-any-curve
 1. Vì sao $\lVert r_k \rVert = f_k$ khi $A \mathcal{K}_k(A, b)$ được sinh bởi $w_1, \dots, w_k$?
 2. Vì sao $b, w_1, \dots, w_{n - 1}$ là một cơ sở?
-3. Định lý nói gì về các chặn chỉ dùng các trị riêng?
+3. Định lý nói gì về các cận chỉ dùng các trị riêng?
 :::

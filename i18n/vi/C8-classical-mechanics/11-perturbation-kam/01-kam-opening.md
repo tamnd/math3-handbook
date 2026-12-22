@@ -16,7 +16,7 @@ trong đó $H_0$ và $H_1$ trơn. Hàm $H_0$ là phần khả tích, và $\varep
 $$ \varphi' = \nu(I) + \varepsilon\frac{\partial H_1}{\partial I} , \qquad I' = -\varepsilon\frac{\partial H_1}{\partial\varphi} . $$ {#eq:kam-equations}
 Với $\varepsilon = 0$ các tác dụng là hằng số, và mỗi xuyến $I = \text{const}$ là bất biến. Với $\varepsilon > 0$ các tác dụng di chuyển, nhưng chậm. Nếu $\lvert\partial H_1/\partial\varphi\rvert \le C$, thì
 $$ \lvert I(t) - I(0)\rvert \le C\varepsilon t . $$ {#eq:kam-trivial}
-Chặn này nói rằng không có gì xảy ra trong những thời gian ngắn so với $1/\varepsilon$. Tại thời điểm $1/\varepsilon$ nó cho phép một thay đổi cỡ $1$. Vậy có hai câu hỏi.
+Cận này nói rằng không có gì xảy ra trong những thời gian ngắn so với $1/\varepsilon$. Tại thời điểm $1/\varepsilon$ nó cho phép một thay đổi cỡ $1$. Vậy có hai câu hỏi.
 
 1. Các tác dụng làm gì cho đến thời điểm $1/\varepsilon$? Các trung bình trả lời câu này, trong @sec:kam-averaging và @sec:kam-adiabatic.
 2. Chúng làm gì với mọi thời gian? Định lý KAM trả lời câu này cho phần lớn các xuyến, trong @sec:kam-theorem.
@@ -46,7 +46,7 @@ Chuỗi hội tụ với mọi $t$ và $\varepsilon$. Nhưng nghiệm bị chặ
 Một số hạng tăng theo $t$ như vậy được gọi là số hạng trường kỳ. Cách chữa là sửa tần số cùng lúc với nghiệm, và ta làm điều này trong @sec:kam-small-divisors. Với hai tần số trở lên xuất hiện một khó khăn thứ hai. Khi đó chuỗi có các mẫu số $\langle z, \nu\rangle$ với $z \in \mathbb{Z}^n$. Chúng bằng $0$ tại một [[resonant-torus|xuyến cộng hưởng]], và với một $H_0$ không suy biến các xuyến cộng hưởng trù mật theo @prop:larn-resonant-dense. Vậy trên mỗi tập mở các tác dụng có vài số hạng vô hạn, trừ khi tử số của chúng triệt tiêu.
 
 ::: check chk:kam-opening
-1. Giải @eq:kam-equations với $H_0 = \nu I$, $H_1 = \cos\varphi$ và $n = 1$. @eq:kam-trivial có phải là một chặn tốt với $t$ lớn không?
+1. Giải @eq:kam-equations với $H_0 = \nu I$, $H_1 = \cos\varphi$ và $n = 1$. @eq:kam-trivial có phải là một cận tốt với $t$ lớn không?
 2. Giải chúng với $H_0 = I_1$, $H_1 = \cos\varphi_2$ và $n = 2$. Bây giờ @eq:kam-trivial nói gì?
 3. Bao nhiêu số hạng của @eq:kam-secular là đủ để có sai số dưới $10^{-3}$ tại $t = 1/\varepsilon$?
 :::

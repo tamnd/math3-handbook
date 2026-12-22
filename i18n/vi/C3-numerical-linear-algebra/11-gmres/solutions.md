@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:gmr-any-curve
 1. $A x$ chạy trên bao tuyến tính của $w_1, \dots, w_k$, nên $r_k$ tốt nhất là $b$ trừ đi hình chiếu của nó, $\sum_{j > k} g_j w_j$, có chuẩn $f_k$.
 2. $b = \sum_j g_j w_j$ với $g_n = f_{n - 1} \ne 0$, nên $w_n$ nằm trong bao tuyến tính của $b, w_1, \dots, w_{n - 1}$.
-3. Không có chặn nào chỉ dùng các trị riêng mà đúng với mọi ma trận. Một chặn phải dùng thêm các vectơ riêng hoặc tính không chuẩn tắc.
+3. Không có cận nào chỉ dùng các trị riêng mà đúng với mọi ma trận. Một cận phải dùng thêm các vectơ riêng hoặc tính không chuẩn tắc.
 :::
 
 ::: answer chk:gmr-restart
@@ -102,8 +102,8 @@ $H_k = V_k^{\mathsf T} A V_k$ vừa đối xứng vừa Hessenberg, nên $h_{ik}
 :::
 
 ::: solution exr:gmr-chebyshev-interval
-1. Lấy $p(z) = C_k \bigl( (b + a - 2 z) / (b - a) \bigr) / C_k(t_0)$ với $t_0 = (\kappa + 1) / (\kappa - 1)$. Trên $[a, b]$, $\lvert p \rvert \le 1 / C_k(t_0)$, và $t_0 + \sqrt{t_0^2 - 1} = (\sqrt{\kappa} + 1) / (\sqrt{\kappa} - 1)$, nên @eq:bap-chebyshev-outside cho chặn cùng với @eq:gmr-eigbound.
-2. Các trị riêng nằm trong $[0.4, 3.6]$, nên $\kappa = 9$ và tốc độ là $1/2$. Với $\kappa(X) \approx 6 \cdot 10^{11}$, chặn $2 \kappa(X) \, 2^{-k}$ chỉ xuống dưới 1 tại $k = 41$, sau khi GMRES đã kết thúc tại $k = 40$.
+1. Lấy $p(z) = C_k \bigl( (b + a - 2 z) / (b - a) \bigr) / C_k(t_0)$ với $t_0 = (\kappa + 1) / (\kappa - 1)$. Trên $[a, b]$, $\lvert p \rvert \le 1 / C_k(t_0)$, và $t_0 + \sqrt{t_0^2 - 1} = (\sqrt{\kappa} + 1) / (\sqrt{\kappa} - 1)$, nên @eq:bap-chebyshev-outside cho cận cùng với @eq:gmr-eigbound.
+2. Các trị riêng nằm trong $[0.4, 3.6]$, nên $\kappa = 9$ và tốc độ là $1/2$. Với $\kappa(X) \approx 6 \cdot 10^{11}$, cận $2 \kappa(X) \, 2^{-k}$ chỉ xuống dưới 1 tại $k = 41$, sau khi GMRES đã kết thúc tại $k = 40$.
 :::
 
 ::: solution exr:gmr-any-curve-2x2
@@ -112,8 +112,8 @@ $g = (0, 1)^{\mathsf T}$, $b = e_2$, $w_1 = e_1$. $\chi(z) = z^2 - 3 z + 2$, nê
 
 ::: solution exr:gmr-pseudo-disc
 1. $L = 2 \pi \rho$ và $\max_\Gamma \lvert 1 - z / 2 \rvert^k = (\rho / 2)^k$.
-2. Chặn là $193 \cdot 0.965^k$: khoảng 66 tại $k = 30$, và xuống dưới 1 lần đầu tại $k = 148$.
-3. Chặn dùng một họ đa thức và chuẩn của $p(A)$ lấy từ chu tuyến. Đa thức tối tiểu cho $p(A) = 0$, nhưng nó lớn trên $\Gamma$, nên chặn không thể thấy điểm kết thúc ở bước $n$.
+2. Cận là $193 \cdot 0.965^k$: khoảng 66 tại $k = 30$, và xuống dưới 1 lần đầu tại $k = 148$.
+3. Cận dùng một họ đa thức và chuẩn của $p(A)$ lấy từ chu tuyến. Đa thức tối tiểu cho $p(A) = 0$, nhưng nó lớn trên $\Gamma$, nên cận không thể thấy điểm kết thúc ở bước $n$.
 :::
 
 ::: hint exr:gmr-two-sided
@@ -132,7 +132,7 @@ Với phần 2, chứng minh rằng $\hat{r}^{\mathsf T} \psi_k(A) \varphi_k(A) 
 :::
 
 ::: hint exr:gmr-mgs-stable
-Chứng minh [@paige2006] dùng một kết quả của Björck và Paige: MGS trên $B$ tương đương về mặt số với phân tích QR Householder trên $\begin{pmatrix} 0 \\ B \end{pmatrix}$. Paige, Rozložník và Strakoš kết hợp điều này với một chặn của sự mất tính trực giao bằng giá trị kỳ dị nhỏ nhất của một $[r_0, A V_k]$ đã co giãn, giá trị này chỉ nhỏ sau khi phần dư bình phương tối thiểu đã nhỏ.
+Chứng minh [@paige2006] dùng một kết quả của Björck và Paige: MGS trên $B$ tương đương về mặt số với phân tích QR Householder trên $\begin{pmatrix} 0 \\ B \end{pmatrix}$. Paige, Rozložník và Strakoš kết hợp điều này với một cận của sự mất tính trực giao bằng giá trị kỳ dị nhỏ nhất của một $[r_0, A V_k]$ đã co giãn, giá trị này chỉ nhỏ sau khi phần dư bình phương tối thiểu đã nhỏ.
 :::
 
 ::: solution exr:gmr-compute

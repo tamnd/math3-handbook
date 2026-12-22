@@ -97,8 +97,8 @@ Cho $A$ đối xứng xác định dương với mọi trị riêng nằm trong 
 
 1. Chứng minh rằng với $k \ge r$, sai số của phương pháp gradient liên hợp thỏa mãn
 $$ \lVert e_k \rVert_A \le 2 \left( \frac{\sqrt{b/a} - 1}{\sqrt{b/a} + 1} \right)^{k - r} \lVert e_0 \rVert_A . $$
-2. Áp dụng điều này cho ma trận có cụm của @fig:itm-clusters. Chặn này hứa hẹn bao nhiêu bước cho tám chữ số?
-3. Vì sao lập luận cho một chặn tồi hơn nhiều khi một giá trị ngoại lai $\mu$ nằm dưới $a$, gần 0?
+2. Áp dụng điều này cho ma trận có cụm của @fig:itm-clusters. Cận này hứa hẹn bao nhiêu bước cho tám chữ số?
+3. Vì sao lập luận cho một cận tồi hơn nhiều khi một giá trị ngoại lai $\mu$ nằm dưới $a$, gần 0?
 :::
 
 ::: exercise exr:itm-laplacian-kronecker {level=3}

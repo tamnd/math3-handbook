@@ -96,7 +96,7 @@ Cho $A$ khả nghịch. Phương pháp phần dư cực tiểu tổng quát, **G
 
 GMRES dựng một cơ sở trực chuẩn của $\mathcal{K}_k(A, b)$ bằng quá trình Arnoldi của Tập A2 (@prop:nla-arnoldi), rồi giải một bài toán bình phương tối thiểu nhỏ [@saad1986]. Giống phương pháp gradient liên hợp, nó kết thúc sau nhiều nhất $n$ bước trong số học chính xác, và phần dư của nó là $\min \lVert p(A) b \rVert_2$ trên $p \in \mathcal{P}_k$. Khác với phương pháp gradient liên hợp, nó không có hệ thức truy hồi ngắn: bước $k$ cần cả $k$ vectơ cơ sở, nên khối lượng tính toán và bộ nhớ tăng theo $k$. Trong thực tế, người ta khởi động lại nó sau một số bước cố định, và phương pháp khởi động lại có thể bị chững lại.
 
-Ví dụ: với một ma trận chuẩn tắc $A$, phần dư GMRES thỏa mãn $\lVert r_k \rVert_2 \le \min_{p \in \mathcal{P}_k} \max_i \lvert p(\lambda_i) \rvert \, \lVert b \rVert_2$. Phản ví dụ: với một ma trận xa ma trận chuẩn tắc, chặn này nói chung không đúng, và các trị riêng không quyết định tốc độ của GMRES [@greenbaum1997].
+Ví dụ: với một ma trận chuẩn tắc $A$, phần dư GMRES thỏa mãn $\lVert r_k \rVert_2 \le \min_{p \in \mathcal{P}_k} \max_i \lvert p(\lambda_i) \rvert \, \lVert b \rVert_2$. Phản ví dụ: với một ma trận xa ma trận chuẩn tắc, cận này nói chung không đúng, và các trị riêng không quyết định tốc độ của GMRES [@greenbaum1997].
 
 ::: check chk:itm-preconditioning
 1. Vì sao $M = A$ làm cho phương pháp gradient liên hợp có tiền điều kiện kết thúc sau một bước, và vì sao nó vô dụng?
