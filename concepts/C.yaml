@@ -4324,3 +4324,61 @@
     vi: lực Coriolis
   home: C8/02-lagrangian-mechanics/06-lagm-rotating
   prerequisites: [lagrange-equations, cross-product]
+- id: cyclic-coordinate
+  term:
+    en: cyclic coordinate
+    vi: tọa độ cyclic
+  forms:
+    en: [cyclic coordinates, ignorable coordinate]
+  home: C8/05-symmetry-noether/01-symn-opening
+  prerequisites: [lagrangian-system, lagrange-equations]
+- id: tangent-lift
+  term:
+    en: tangent lift
+    vi: nâng tiếp xúc
+  forms:
+    en: [tangent lifts]
+  home: C8/05-symmetry-noether/02-symn-actions
+  prerequisites: [tangent-bundle, differential-of-manifold-map]
+- id: symmetry-lagrangian-system
+  term:
+    en: symmetry of a Lagrangian system
+    vi: đối xứng của hệ Lagrangian
+  forms:
+    en: [symmetries of a Lagrangian system]
+  home: C8/05-symmetry-noether/02-symn-actions
+  prerequisites: [tangent-lift, lagrangian-system, diffeomorphism]
+- id: noether-theorem
+  term:
+    en: Noether's theorem
+    vi: định lý Noether
+  home: C8/05-symmetry-noether/03-symn-noether
+  prerequisites: [symmetry-lagrangian-system, first-integral]
+- id: momentum-map
+  term:
+    en: momentum map
+    vi: ánh xạ động lượng
+  forms:
+    en: [momentum maps]
+  home: C8/05-symmetry-noether/04-symn-momentum-map
+  prerequisites: [noether-theorem, smooth-group-action, lie-algebra-of-group, dual-space]
+- id: routhian
+  term:
+    en: Routh's function
+    vi: hàm Routh
+  forms:
+    en: [Routhian]
+  home: C8/05-symmetry-noether/06-symn-routh
+  prerequisites: [cyclic-coordinate, implicit-function]
+- id: mechanical-similarity
+  term:
+    en: mechanical similarity
+    vi: đồng dạng cơ học
+  home: C8/05-symmetry-noether/07-symn-similarity
+  prerequisites: [conservative-field, lagrange-equations]
+- id: virial-theorem
+  term:
+    en: virial theorem
+    vi: định lý virial
+  home: C8/05-symmetry-noether/07-symn-similarity
+  prerequisites: [mechanical-similarity, angular-momentum]
