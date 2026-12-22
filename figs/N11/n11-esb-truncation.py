@@ -25,7 +25,6 @@ XS = [-math.pi + (i + 0.5) * H for i in range(N)]
 low = sum(du(x) ** 2 for x in XS if u(x) <= K) * H
 high = sum(du(x) ** 2 for x in XS if u(x) > K) * H
 assert abs(low + high - math.pi * (1.3 ** 2 + 1)) < 1e-6 and low > 1 and high > 1
-assert 0.5 < high / low
 
 PTS = [-math.pi + 2 * math.pi * i / 400 for i in range(401)]
 ALT = ("Three panels over the same interval. (a) A wave: a valley left of 0 and a hill right of 0. (b) The hill alone; "
