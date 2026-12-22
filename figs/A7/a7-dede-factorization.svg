@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.88pt" height="187.74pt" viewBox="0 0 237.88 187.74">
 <!-- figure a7-dede-factorization from figs/A7/a7-dede-factorization.py, function factorization; fig:dede-factorization -->
-<metadata id="m3-figure">{"name": "a7-dede-factorization", "source": "figs/A7/a7-dede-factorization.py", "function": "factorization", "labels": ["fig:dede-factorization"], "sha256": "de36619524e91ec3928c49a37fdff72a36320f92b1dfd02ddea42ddc56fc72ae", "alt": "Four points P, P, Q, Q' in the middle row. Upward, the two points P join at (2) and the points Q and Q' join at (3); then (2) and (3) join at (6). Downward, the first P and Q join at (1 + sqrt(-5)), the second P and Q' join at (1 - sqrt(-5)); then these two join at a second (6)."}</metadata>
+<metadata id="m3-figure">{"name": "a7-dede-factorization", "source": "figs/A7/a7-dede-factorization.py", "function": "factorization", "labels": ["fig:dede-factorization"], "sha256": "a15b66e9c82ae563a65e4ff880ca2901e85b88fd79db863b2ead5901ae58839d", "alt": "Four points P, P, Q, Q' in the middle row. Upward, the two points P join at (2) and the points Q and Q' join at (3); then (2) and (3) join at (6). Downward, the first P and Q join at (1 + sqrt(-5)), the second P and Q' join at (1 - sqrt(-5)); then these two join at a second (6)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

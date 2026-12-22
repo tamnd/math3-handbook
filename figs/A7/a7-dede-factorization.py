@@ -30,7 +30,7 @@ ALT = ("Four points P, P, Q, Q' in the middle row. Upward, the two points P join
        "(3); then (2) and (3) join at (6). Downward, the first P and Q join at (1 + sqrt(-5)), the second P and Q' join "
        "at (1 - sqrt(-5)); then these two join at a second (6).")
 
-COL, TWO = "accent", "series2"
+COL = "accent"
 XS = [0.0, 1.5, 3.0, 4.5]
 NAMES = ["P", "P", "Q", "Q'"]
 
