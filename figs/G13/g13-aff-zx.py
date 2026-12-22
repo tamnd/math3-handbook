@@ -68,7 +68,8 @@ def zx(c):
             c.point((x, height(p, r)), color="muted", r=1.0)
         for r in ROOTS[p]:
             c.point((x, height(p, r)), color="accent", r=2.2)
-            c.label((x + 0.06, height(p, r)), f"r = {r}", pos="right" if p == 5 else "left", size="scriptsize", gap=5)
+            at = (x - 0.17, MID) if p == 2 else (x + 0.08, height(p, r) + math.copysign(0.3, height(p, r) - MID))
+            c.label(at, f"r = {r}", pos="left" if p == 2 else "right", size="scriptsize", gap=3)
         if not ROOTS[p]:
             c.point((x, MID), color="accent", hollow=True, r=3.4)
         for r in HALF[p]:

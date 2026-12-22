@@ -40,7 +40,7 @@ This thickening remembers the value at the origin and all derivatives of first o
 :::
 
 ::: figure fig:aff-thickening {fig=g13-aff-thickening width=0.95}
-Left: the point $0$ on the line and its thickenings, with a basis of each ring over $k$. Right: a point in the plane, its thickening of first order, and three closed subschemes $\operatorname{Spec} k[\varepsilon]$ in it. Each of these has one point and one direction. All schemes on the left have the same space, so the size in the picture stands for the ring.
+Left: the point $0$ on the line and two of its thickenings, with their rings. Right: a point in the plane, its thickening of first order, and three closed subschemes $\operatorname{Spec} k[\varepsilon]$ in it. Each of these has one point and one direction. All schemes on the left have the same space, so the size in the picture stands for the ring.
 :::
 
 By @thm:aff-adjunction a morphism from $\operatorname{Spec} k[\varepsilon]$ to a plane curve is a pair of dual numbers that solves the equation. This gives the tangent vectors without any limit.

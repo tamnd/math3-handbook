@@ -7,7 +7,7 @@ title: A gallery
 You can test a new idea on a small list of examples. @fig:aff-gallery draws eight spectra, and the table gives their points. In it $R$ is a [[discrete-valuation-ring|discrete valuation ring]] with field of fractions $K$ and residue field $k_R$, for example $\mathbb{Z}_{(p)}$, and $k$ is a field.
 
 ::: figure fig:aff-gallery {fig=g13-aff-gallery width=0.95}
-Eight spectra. A filled dot is a closed point, and a hollow dot is a point that is not closed. A bar at a point means that there are nilpotent functions near it. In the last picture the lines go from a point to its specializations: the generic point of the plane, three of the infinitely many curves through the origin, and the origin.
+Eight spectra. A filled dot is a closed point, and a hollow dot is a point that is not closed. A wide bar at a point means that its stalk has nilpotent elements. In the last picture the lines go from a point to its specializations: the generic point of the plane, three of the infinitely many curves through the origin, and the origin.
 :::
 
 | ring | points | residue fields | nilpotent functions |

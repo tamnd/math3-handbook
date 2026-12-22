@@ -31,5 +31,6 @@ def thickening(a, b):
     b.circle((0, 0), 0.42, color=None, fill=tint("accent", 0.7))
     for u, v in DIRECTIONS:
         b.arrow((0, 0), (1.1 * u, 1.1 * v), color="accent", width=1.1)
-    b.point((0, 0), "p", pos="below", color="ink", size="small", gap=9)
+    b.point((0, 0), color="ink")
+    b.label((0, -0.42), "p", pos="below", size="small", gap=3)
     b.label((-2, 1.5), r"\mathbb{A}^2_k", pos="below right", size="small", gap=3)
