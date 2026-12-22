@@ -34,4 +34,4 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 ## Fourier analysis
 
 14. Find a solution $u(\theta, t)$ of $u_t = u_{\theta\theta}$ on the circle with $u(\theta, 0) = \cos\theta + \cos 3\theta$. Which of its two terms is larger at $\theta = 0$ and $t = 1$, and by which factor?
-15. Let $f$ be a Schwartz function on $\mathbb{R}$. The equation $u - u'' = f$ has a Schwartz solution $u$. Find $\hat{u}$ in terms of $\hat{f}$. Why is there no zero in the denominator, and what goes wrong for $u + u'' = f$?
+15. Use the Fourier transform of N8, $\hat{f}(\xi) = \int f(x)\,e^{-2\pi i x\xi}\,dx$. Let $f$ be a Schwartz function on $\mathbb{R}$. The equation $u - u'' = f$ has a Schwartz solution $u$. Find $\hat{u}$ in terms of $\hat{f}$. Why is there no zero in the denominator, and what goes wrong for $u + u'' = f$?

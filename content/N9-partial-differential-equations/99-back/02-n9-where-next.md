@@ -26,11 +26,11 @@ The Einstein equations are a system of nonlinear wave equations. The cone of Sec
 
 ## C23 Mathematical Biology
 
-Section 2.6 followed a population with ages, and Chapter 5 the diffusion of heat. C23 lets a population grow and spread at the same time. Its milestone is the minimal speed $2\sqrt{rD}$ of a travelling front, where $r$ is the rate of growth and $D$ the rate of diffusion. It needs N10 Dynamical Systems and P4 Stochastic Processes as well.
+Section 2.6 followed a population with ages, and Chapter 5 the diffusion of heat. C23 lets a population grow and spread at the same time. Its milestone is the minimal speed $2\sqrt{rD}$ of a traveling front, where $r$ is the rate of growth and $D$ the rate of diffusion. It needs N10 Dynamical Systems and P4 Stochastic Processes as well.
 
 ## C18 Continuum Mechanics and Fields
 
-Chapter 1 derived the model equations from balance laws. C18 does this for solids, fluids and electromagnetic fields, and proves the first theorems on each. It meets the shocks of Chapter 10 in gases and elastic bodies. It needs N11 and C8.
+Chapter 1 derived the model equations from balance laws. C18 does this for solids, fluids and electromagnetic fields, and proves the first theorems on each. It meets the shocks of Chapter 10 in gases and elastic bodies. It also treats free boundaries, such as the edge of melting ice. It needs N11 and C8.
 
 ## Alongside this book
 

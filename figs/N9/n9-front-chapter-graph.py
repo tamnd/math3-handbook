@@ -52,7 +52,7 @@ SEC_USES = {
     (5, 8): [(5, 2), (5, 5)], (5, 9): [(5, 2), (3, 9)], (5, 10): [(5, 2)],
     (6, 1): [(1, 2), (2, 1)], (6, 4): [(6, 2), (3, 2)], (6, 5): [(6, 2), (6, 4)], (6, 7): [(6, 5)],
     (6, 8): [(6, 5), (6, 6), (5, 3)], (6, 9): [(6, 2), (2, 8)],
-    (7, 1): [(1, 2), (5, 5)], (7, 3): [(7, 1)], (7, 4): [(7, 1), (3, 1), (4, 4)], (7, 5): [(7, 1), (3, 7)],
+    (7, 1): [(1, 2), (5, 5)], (7, 3): [(7, 1)], (7, 4): [(7, 1), (3, 1), (4, 4)], (7, 5): [(7, 1), (3, 3), (3, 7)],
     (7, 6): [(7, 5), (5, 5)], (7, 7): [(7, 5)], (7, 8): [(7, 2), (7, 7)], (7, 9): [(7, 7), (3, 9)],
     (8, 1): [(1, 2), (1, 5)], (8, 2): [(8, 1), (3, 3)], (8, 3): [(8, 2), (7, 5)], (8, 4): [(8, 1), (6, 1)],
     (8, 5): [(8, 4), (6, 5)], (8, 6): [(8, 1), (7, 5)], (8, 8): [(8, 4), (7, 6), (6, 2)],
@@ -110,7 +110,7 @@ for name, path in PATHS.items():
     missing = set().union(*(sec_uses(*x) for x in path)) - path
     assert not missing, (name, missing)
 
-# The layout, in the units of the canvas: (x, y) is the centre of a chapter box. Part I is the left column, Part II
+# The layout, in the units of the canvas: (x, y) is the center of a chapter box. Part I is the left column, Part II
 # the wide middle, Part III the right column and Part IV the top row. The rows are the same in every part, so the
 # arrows 1 to 3, 3 to 4, 2 to 6, 5 to 7, 6 to 8 and 9 to 10 run straight across. The arrow from 5 to 10 goes up the gap
 # between Parts I and II and crosses the arrow from 2 to 6, the one crossing. The arrow from 4 to 11 goes round the
@@ -179,7 +179,7 @@ assert not any(meets(p, q, BOX[n]) for segs in SEGS.values() for p, q in segs fo
 CROSSINGS = {(e, f) for e in SEGS for f in SEGS if e < f and any(cross(*s, *t) for s in SEGS[e] for t in SEGS[f])}
 assert CROSSINGS == {((2, 6), (5, 10))}
 
-ALT = ("Eleven small boxes, one for each chapter of the book, with its number and a short title, in four labelled "
+ALT = ("Eleven small boxes, one for each chapter of the book, with its number and a short title, in four labeled "
        "frames for the four parts. The boxes of Chapters 3, 4, 5, 6 and 8, which hold the proof of the milestone, are "
        "shaded. Part I is the left column, with Chapter 1 at the bottom and Chapter 2 at the top and an arrow up from 1 "
        "to 2. Part II is the wide middle, with Chapters 3, 5 and 6 from bottom to top on its left, arrows up from 3 to "
