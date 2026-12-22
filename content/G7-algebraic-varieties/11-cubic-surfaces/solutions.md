@@ -60,14 +60,6 @@ title: Solutions
 
 ## Exercises
 
-::: solution exr:cubs-two-sections
-In the plane $x + y = 0$ we have $x^3 + y^3 = 0$, so the section is $z^3 + w^3 = \prod_\omega (z + \omega w)$. The lines are $x + y = z + \omega w = 0$ with $\omega^3 = 1$. All three contain $[1 : -1 : 0 : 0]$.
-
-In the plane $x + y + z + w = 0$ we put $w = -(x + y + z)$. Then
-$$ x^3 + y^3 + z^3 - (x + y + z)^3 = -3(x + y)(y + z)(z + x) . $$
-The lines are $x + y = z + w = 0$, $y + z = x + w = 0$ and $z + x = y + w = 0$. A common point satisfies $x + y = y + z = z + x = 0$, so $x = z = -y$ and $2x = 0$. If $\operatorname{char} k \ne 2$, there is no common point. If $\operatorname{char} k = 2$, the point $[1 : 1 : 1 : 1]$ is on all three lines.
-:::
-
 ::: solution exr:cubs-triple-plane
 The derivatives are $yz$, $xz$, $xy$ and $-3w^2$. They are all $0$ exactly when $w = 0$ and two of $x, y, z$ are $0$. So the singular points are $[1 : 0 : 0 : 0]$, $[0 : 1 : 0 : 0]$ and $[0 : 0 : 1 : 0]$.
 
@@ -77,11 +69,9 @@ In the plane $z = cx$ the section is $cx^2y - w^3$. For $c \ne 0$ it is irreduci
 :::
 
 ::: solution exr:cubs-clebsch-line
-On the line we have $x_1 = -x_0$, $x_3 = -x_2$ and $x_4 = 0$. The sum of the coordinates is $0$, and so is the sum of the cubes $x_0^3 - x_0^3 + x_2^3 - x_2^3 + 0$.
-
-The point $[1 : -1 : 0 : 0 : 0]$ lies on the lines with $x_0 + x_1 = 0$, where two of $x_2, x_3, x_4$ have the sum $0$ and the third one is $0$. These are
+By @prop:cubs-clebsch the surface contains the lines with $x_0 + x_1 = 0$, where two of $x_2, x_3, x_4$ have the sum $0$ and the third one is $0$. These are
 $$ x_0 + x_1 = x_2 + x_3 = x_4 = 0 , \quad x_0 + x_1 = x_2 + x_4 = x_3 = 0 , \quad x_0 + x_1 = x_3 + x_4 = x_2 = 0 . $$
-By @prop:cubs-three-lines there are no more.
+All three contain the point $[1 : -1 : 0 : 0 : 0]$. By @prop:cubs-three-lines at most three lines of a smooth cubic surface pass through one point, so there are no more.
 :::
 
 ::: solution exr:cubs-ten
@@ -89,6 +79,18 @@ The lines that meet $a_1$ are $b_2, \dots, b_6$ and $c_{12}, \dots, c_{16}$. The
 
 The lines that meet $c_{12}$ are $a_1, a_2, b_1, b_2$ and the six $c_{ij}$ with $i, j \in \{3, 4, 5, 6\}$. The planes contain $c_{12}$ and one of the pairs
 $$ a_1, b_2 \qquad a_2, b_1 \qquad c_{34}, c_{56} \qquad c_{35}, c_{46} \qquad c_{36}, c_{45} . $$
+:::
+
+::: solution exr:cubs-fermat-tritangent
+*First kind.* Let $x_i$ and $x_j$ be two of the four coordinates and $x_m, x_n$ the other two. Let $\omega^3 = 1$. In the plane $x_i + \omega x_j = 0$ we have $x_i^3 + x_j^3 = 0$, so the section is $x_m^3 + x_n^3 = \prod_\eta (x_m + \eta x_n)$ with $\eta^3 = 1$. These are three lines, and all of them contain the point with $x_m = x_n = 0$. There are $6 \cdot 3 = 18$ such planes.
+
+*Second kind.* Consider first the plane $x + y + z + w = 0$. We put $w = -(x + y + z)$. Then
+$$ x^3 + y^3 + z^3 - (x + y + z)^3 = -3(x + y)(y + z)(z + x) . $$
+The lines are $x + y = z + w = 0$, $y + z = x + w = 0$ and $z + x = y + w = 0$. A common point satisfies $x + y = y + z = z + x = 0$, so $x = z = -y$ and $2x = 0$. Since $\operatorname{char} k \ne 2$, there is no common point, and the lines form a triangle.
+
+The multiplications of $y$, $z$, $w$ by cube roots of $1$ send the surface to itself. So the planes $x + \omega_1y + \omega_2z + \omega_3w = 0$ with $\omega_i^3 = 1$ are tritangent planes, too, and their lines form a triangle. There are $3^3 = 27$ such planes.
+
+*No others.* The planes in the two lists are different, and $18 + 27 = 45$. By @prop:cubs-numbers these are all. So the three lines pass through one point exactly in the $18$ planes of the first kind.
 :::
 
 ::: solution exr:cubs-triple-cover
@@ -102,7 +104,7 @@ $$ a_1, b_2 \qquad a_2, b_1 \qquad c_{34}, c_{56} \qquad c_{35}, c_{46} \qquad c
 ::: solution exr:cubs-third-line
 Let $H$ be the plane that $l$ and $m$ span. By @prop:cubs-plane-sections the section $S \cap H$ consists of three different lines, and two of them are $l$ and $m$. The third one is $n$. A tritangent plane that contains $l$ and $m$ is $H$, so $n$ is unique.
 
-The third line meets both others. By @prop:cubs-meeting the line $c_{12}$ is the only line that meets $a_1$ and $b_2$. For $a_1, c_{12}$ it is $b_2$, and for $c_{12}, c_{34}$ it is $c_{56}$.
+The third line meets both others. By @prop:cubs-meeting the line $c_{12}$ is the only line that meets $a_1$ and $b_2$. For $a_1, c_{12}$ it is $b_2$, and for $c_{14}, c_{26}$ it is $c_{35}$.
 
 Let $m'$ be a line of $S$ that meets neither $l$ nor $m$. Then $m'$ does not lie in $H$. It meets $H$ in a point of $S \cap H = l \cup m \cup n$. This point is not on $l$ or $m$, so it is on $n$.
 :::
@@ -159,7 +161,7 @@ So the residual conic has $a = -\mu$, $b = 0$, $c = -\lambda$, $d = \lambda\mu$,
 $$ \Delta = -ae^2 - cd^2 = \lambda^2\mu^3 + \lambda^3\mu^2 = \lambda^2\mu^2(\lambda + \mu) . $$
 The double zeros are the planes $\lambda = 0$, that is $x + y = 0$, and $z + w = 0$. Each of them contains two of the four singular points. The simple zero is the plane $x + y + z + w = 0$, which contains no singular point.
 
-*Part 3.* Let $F = x^2z + w^3$. The surface is a cone over a cubic curve with the vertex $[0 : 1 : 0 : 0]$, and it contains the line $z = w = 0$. The point $[0 : 0 : 1 : 0]$ is singular and not on the line. In @eq:cubs-sorted we have $a = z$, $f = w^3$ and $b = c = d = e = 0$. So each term of $\Delta$ is $0$. Indeed each residual conic $\lambda x^2 + \mu^3s^2$ is a pair of lines through the vertex.
+*Part 3.* Let $F = x^2z + w^3$. The surface is a cone over a cubic curve with the vertex $[0 : 1 : 0 : 0]$, and it contains the line $z = w = 0$. The point $[0 : 0 : 1 : 0]$ is singular and not on the line. In @eq:cubs-sorted we have $a = z$, $f = w^3$ and $b = c = d = e = 0$. So each term of $\Delta$ is $0$. Indeed each form $\lambda x^2 + \mu^3s^2$ is a product of two linear forms in $x$ and $s$, so the residual conic consists of lines through the vertex.
 :::
 
 ::: solution exr:cubs-seventy-two
@@ -225,9 +227,18 @@ For $n = 0$ and $t = 0, 1, 2$ this is $27$, $15$, $7$. For $n = 2$ and $t = 0, 1
 ::: solution exr:cubs-monodromy
 *Part 1.* The proof of @thm:cubs-six-points gives for each choice of two skew lines, of one of their transversals and of an order of the four others a map $S \to \mathbb{P}^2$ and an ordered six $(a_1, \dots, a_6)$. The choice can be found again from the six: the two skew lines are $b_2$ and $b_1$, the transversal is $c_{12}$, and the four others are $a_3, \dots, a_6$. So the $27 \cdot 16 \cdot 5 \cdot 24 = 51840$ choices give different ordered sixes. By @thm:cubs-group there are only $51840$ ordered sixes, so each one occurs.
 
-*Part 2.* The cubics through the six points are the solutions of six linear equations for ten coefficients. For points in $V$ these equations have rank $6$ by @lem:cubs-dimension. Let $V'$ be the open set where a given minor of size $6$ is not $0$. Here Cramer's rule gives a basis of the solutions. After multiplication by the minor its coefficients are polynomials in the coordinates of the points. A matrix in $\mathrm{GL}_4(k)$ changes this basis into any other basis. So the pairs in $V' \times \mathrm{GL}_4(k)$ give all surfaces that come from points of $V'$, in all coordinates, with their ordered sixes. By part 1 the images of the sets $V' \times \mathrm{GL}_4(k)$ cover $M$. Each $V'$ is an open subset of $(\mathbb{P}^2)^6$, so it is irreducible, and the product with the open subset $\mathrm{GL}_4(k)$ of $\mathbb{A}^{16}$ is irreducible, too. Each two nonempty sets $V'$ have a common point, because $V$ is irreducible.
+*Part 2.* The cubics through the six points are the solutions of six linear equations for ten coefficients. For points in $V$ these equations have rank $6$ by @lem:cubs-dimension. Let $V'$ be the open subset of $V$ where a given minor of size $6$ and one given coordinate of each point are not $0$. We set these six coordinates to $1$. Here Cramer's rule gives a basis of the solutions. After multiplication by the minor its coefficients are polynomials in the coordinates of the points. A matrix in $\mathrm{GL}_4(k)$ changes this basis into any other basis. So the pairs in $V' \times \mathrm{GL}_4(k)$ give all surfaces that come from points of $V'$, in all coordinates, with their ordered sixes. By part 1 the images of the sets $V' \times \mathrm{GL}_4(k)$ cover $M$. Each $V'$ is an open subset of $(\mathbb{P}^2)^6$, so it is irreducible, and the product with the open subset $\mathrm{GL}_4(k)$ of $\mathbb{A}^{16}$ is irreducible, too. Each two nonempty sets $V'$ have a common point, because $V$ is irreducible.
 
-*Part 3.* Let $U$ be the set of the smooth complex cubic surfaces. The zeros of $\Delta$ are simple by @thm:cubs-five-planes, so the $27$ lines move continuously with the surface, and near a given surface they can be named without a conflict. So $M \to U$ is a covering whose fibres are the sets of the $51840$ ordered sixes. The lines $b_j$ and $c_{ij}$ are spanned by the images of two points of the conics and lines of @thm:cubs-six-points. So they depend continuously on the points and the basis, and so do the lines $a_i$. Hence the maps $V' \times \mathrm{GL}_4(\mathbb{C}) \to M$ of part 2 are continuous. By the fact in the exercise the sets $V' \times \mathrm{GL}_4(\mathbb{C})$ are connected, and so are their images. Each two of the images have a common point, so $M$ is connected. A connected covering of an open set of a projective space is connected by paths.
+*Part 3.* Let $U$ be the set of the smooth complex cubic surfaces. We show first that the $27$ lines move continuously with the surface.
+
+Let smooth surfaces $S_n$ converge to a smooth surface $S$. The lines of $\mathbb{P}^3$ form the projective variety $\mathrm{Gr}(2, 4)$, which is compact. So on a subsequence the $27$ lines of $S_n$ converge, and the limits are lines of $S$. We claim that the limits are different. Suppose that two lines $l_n \ne l_n'$ of $S_n$ have the same limit $l$. We pass to a subsequence where $l_n$ and $l_n'$ always meet or are always skew.
+
+- *They meet.* Then a limit of their planes cuts $S$ in a cubic that contains $l$ twice, against @prop:cubs-plane-sections.
+- *They are skew.* By @prop:cubs-transversals there is a line $m_n$ of $S_n$ that meets both. On a subsequence it has a limit $m$, and $m \ne l$ by the first case. The plane of $m_n$ and $l_n$ and the plane of $m_n$ and $l_n'$ are different, and both converge to the plane of $m$ and $l$. So the form $\Delta$ for the line $m$ of $S$ is $0$ or has a multiple zero, against @thm:cubs-five-planes.
+
+Hence the limits are all $27$ lines of $S$. So the lines move continuously with the surface, and near a given surface they can be named without a conflict.
+
+So $M \to U$ is a covering whose fibres are the sets of the $51840$ ordered sixes. The lines $b_j$ and $c_{ij}$ are spanned by the images of two points of the conics and lines of @thm:cubs-six-points. So they depend continuously on the points and the basis, and so do the lines $a_i$, since $a_i$ is the third line in the plane of $b_j$ and $c_{ij}$. Hence the maps $V' \times \mathrm{GL}_4(\mathbb{C}) \to M$ of part 2 are continuous. By the fact in the exercise the sets $V' \times \mathrm{GL}_4(\mathbb{C})$ are connected, and so are their images. Each two of the images have a common point, so $M$ is connected. A connected covering of an open set of a projective space is connected by paths.
 
 Let $\sigma$ be a symmetry of the lines of $S$. A path in $M$ joins $(S; a_1, \dots, a_6)$ to $(S; \sigma(a_1), \dots, \sigma(a_6))$. Its image in $U$ is a closed path. Lines that meet stay lines that meet along the path, so the path gives a symmetry. This symmetry and $\sigma$ agree on $a_1, \dots, a_6$. By part 2 of @thm:cubs-group they are equal.
 :::

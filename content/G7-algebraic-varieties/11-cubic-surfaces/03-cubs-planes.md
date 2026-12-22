@@ -48,7 +48,7 @@ If the three lines do not pass through one point, then the plane is the tangent 
 Let $l$ be a line on a smooth cubic surface $S$.
 
 1. Exactly five tritangent planes $H_1, \dots, H_5$ contain $l$. Their parameters are the zeros of $\Delta$, and each zero is simple.
-2. Let $l_i$ and $l_i'$ be the other two lines of $S$ in $H_i$. The ten lines $l_1, l_1', \dots, l_5, l_5'$ are different, and they are all lines of $S$ that meet $l$ and are not equal to $l$.
+2. Let $l_i$ and $l_i'$ be the other two lines of $S$ in $H_i$. The ten lines $l_1, l_1', \dots, l_5, l_5'$ are different, they meet $l$, and every line of $S$ that meets $l$ and is not equal to $l$ is one of them.
 3. If $i \ne j$, then $l_i$ and $l_i'$ do not meet $l_j$ or $l_j'$.
 :::
 
@@ -84,7 +84,7 @@ $$ \Delta = 36\lambda\mu(\lambda^3 + \mu^3) - 27\lambda\mu^4 - 27\lambda^4\mu = 
 This form has five simple zeros: $\lambda = 0$, $\mu = 0$ and $\lambda = -\omega\mu$ with $\omega^3 = 1$. The plane $\mu = 0$ is $z + w = 0$. It contains $l$ and the lines $x + \omega y = z + w = 0$ for the two other cube roots $\omega \ne 1$.
 :::
 
-The equation of $S$ entered the proof only through one derivative at one point. If $S$ has a singular point outside $l$, then $\Delta$ gets a multiple zero, and there are fewer planes (@exr:cubs-multiple-root).
+Once we know that $H$ cuts $S$ in three different lines, the proof uses the smoothness of $S$ only through one derivative at one point. If $S$ has a singular point outside $l$, then $\Delta$ is $0$ or has a multiple zero (@exr:cubs-multiple-root).
 
 ::: check chk:cubs-planes
 1. Let $l$ be the line of @ex:cubs-fermat-planes. For which of its five planes do the three lines pass through one point, if $\operatorname{char} k \ne 2$?

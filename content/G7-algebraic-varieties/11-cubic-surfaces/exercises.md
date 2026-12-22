@@ -4,20 +4,20 @@ title: Exercises
 
 As always in this book, $k$ is an algebraically closed field of any characteristic, unless the exercise says otherwise.
 
-::: exercise exr:cubs-two-sections {level=1}
-Let $\operatorname{char} k \ne 3$. Find the lines of the Fermat surface that lie in the plane $x + y = 0$, and those in the plane $x + y + z + w = 0$. Do the three lines pass through one point?
-:::
-
 ::: exercise exr:cubs-triple-plane {level=1}
 Find all singular points of the surface $xyz = w^3$ for $\operatorname{char} k \ne 3$. Which planes $z = cw$ and $z = cx$ cut the surface in a cubic with a multiple factor? Compare with @prop:cubs-plane-sections.
 :::
 
 ::: exercise exr:cubs-clebsch-line {level=1}
-Check that the line $x_0 + x_1 = x_2 + x_3 = x_4 = 0$ lies on the Clebsch diagonal surface. Which three lines of the surface pass through $[1 : -1 : 0 : 0 : 0]$?
+Which three lines of the Clebsch diagonal surface pass through the point $[1 : -1 : 0 : 0 : 0]$? Why are there no more lines through it?
 :::
 
 ::: exercise exr:cubs-ten {level=1}
 List in Schläfli's notation the ten lines that meet $a_1$, and sort them into the five tritangent planes through $a_1$. Do the same for $c_{12}$.
+:::
+
+::: exercise exr:cubs-fermat-tritangent {level=2}
+Let $\operatorname{char} k \ne 2, 3$. List the $45$ tritangent planes of the Fermat surface. In which of them do the three lines pass through one point?
 :::
 
 ::: exercise exr:cubs-triple-cover {level=2}
@@ -29,7 +29,7 @@ Let $\operatorname{char} k \ne 3$, and let $f(x, y, z)$ be a smooth form of degr
 :::
 
 ::: exercise exr:cubs-third-line {level=2}
-Let $l$ and $m$ be two lines of a smooth cubic surface $S$ that meet. Show that there is exactly one line $n$ of $S$ such that $l, m, n$ are the lines of a tritangent plane. Find $n$ for the pairs $a_1, b_2$ and $a_1, c_{12}$ and $c_{12}, c_{34}$. Show that a line of $S$ that meets neither $l$ nor $m$ meets $n$.
+Let $l$ and $m$ be two lines of a smooth cubic surface $S$ that meet. Show that there is exactly one line $n$ of $S$ such that $l, m, n$ are the lines of a tritangent plane. Find $n$ for the pairs $a_1, b_2$ and $a_1, c_{12}$ and $c_{14}, c_{26}$. Show that a line of $S$ that meets neither $l$ nor $m$ meets $n$.
 :::
 
 ::: exercise exr:cubs-skew-pairs {level=2}

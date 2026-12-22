@@ -35,15 +35,15 @@ func (F Cubic) Contains(f Field, L Line) bool {
 }
 ```
 
-| Surface | Field | Lines | Points | Eckardt points |
+| Surface | Field | Lines | Points | Points on three lines over $\mathbb{F}_q$ |
 | --- | --- | --- | --- | --- |
 | Fermat | $\mathbb{F}_4$ | $27$ | $45$ | $45$ |
 | Fermat | $\mathbb{F}_5$ | $3$ | $31$ | $0$ |
 | Fermat | $\mathbb{F}_7$ | $27$ | $99$ | $18$ |
 | Clebsch | $\mathbb{F}_7$ | $15$ | $85$ | $10$ |
 | Clebsch | $\mathbb{F}_{11}$ | $27$ | $199$ | $10$ |
-| Cayley | $\mathbb{F}_5$ | $9$ | $41$ | |
-| Cayley | $\mathbb{F}_7$ | $9$ | $71$ | |
+| Cayley | $\mathbb{F}_5$ | $9$ | $41$ | $4$ |
+| Cayley | $\mathbb{F}_7$ | $9$ | $71$ | $4$ |
 
 The table shows how the lines depend on the field. The Fermat surface needs the cube roots of $1$. They are in $\mathbb{F}_4$ and $\mathbb{F}_7$, but $\mathbb{F}_5$ contains only the root $1$. The Clebsch surface needs a root of $\rho^2 + \rho = 1$. It is in $\mathbb{F}_{11}$, where $\rho = 3$, but not in $\mathbb{F}_7$. In the rows with $27$ lines the number of points follows a rule.
 

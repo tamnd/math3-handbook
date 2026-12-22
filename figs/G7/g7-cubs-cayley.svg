@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.07pt" height="240.14pt" viewBox="0 0 241.07 240.14">
 <!-- figure g7-cubs-cayley from figs/G7/g7-cubs-cayley.py, function cayley; fig:cubs-cayley -->
-<metadata id="m3-figure">{"name": "g7-cubs-cayley", "source": "figs/G7/g7-cubs-cayley.py", "function": "cayley", "labels": ["fig:cubs-cayley"], "sha256": "95d283bbd813bd3a2433151810ce21bd4a80e8a76729e9149dcdb01b1f9c5787", "alt": "A surface with a closed part in the middle that looks like a swollen tetrahedron with four sharp corners. At each corner the surface goes on in a cone. Six dark lines run along the edges of the tetrahedron, and three thinner lines form a triangle above it. The corners are marked."}</metadata>
+<metadata id="m3-figure">{"name": "g7-cubs-cayley", "source": "figs/G7/g7-cubs-cayley.py", "function": "cayley", "labels": ["fig:cubs-cayley"], "sha256": "50f03d56c38b2169e9df527c7881efbb7ffc78c30606a2a3cdbea30c1ad24ab1", "alt": "A surface with a closed part in the middle that looks like a swollen tetrahedron with four sharp corners. At each corner the surface goes on in a cone. Six dark lines run along the edges of the tetrahedron, and three more lines form a triangle above it. The corners are marked."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 177 208 L 210 208 L 210 239.25 L 177 239.25 Z M 177 208 "/>

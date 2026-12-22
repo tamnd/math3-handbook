@@ -71,7 +71,7 @@ By part 2 this is the number of symmetries. Each six has $6! = 720$ orders, and 
 
 By the proof the permutations of the numbers and $s$ generate the whole group. In A9 this group appears again as the Weyl group of the root system $E_6$. The map $s$ has a geometric meaning: it comes from the quadratic map of @prop:mrat-cremona with the points $p_1, p_2, p_3$.
 
-Each ordered six also comes from geometry. The proof of @thm:cubs-six-points starts with two skew lines $l = b_2$ and $m = b_1$, one transversal $n_1 = c_{12}$, and an order of the four others. These are $27 \cdot 16 \cdot 5 \cdot 24 = 51840$ choices, and they give different ordered sixes $(a_1, \dots, a_6)$. So for each six there is a morphism $S \to \mathbb{P}^2$ that contracts its lines.
+Each ordered six also comes from geometry: it consists of the lines $a_1, \dots, a_6$ for a suitable map as in @thm:cubs-six-points (part 1 of @exr:cubs-monodromy). So for each six there is a morphism $S \to \mathbb{P}^2$ that contracts its lines.
 
 ## Double-sixes
 

@@ -29,7 +29,7 @@ AT = [(c - CENTRE) / R for c in CORNERS]
 M = np.linalg.inv(np.column_stack([m * np.append(p, 1) for m, p in zip((1, 1, 1, MU), AT)]))
 
 ALT = ("A surface with a closed part in the middle that looks like a swollen tetrahedron with four sharp corners. At each "
-       "corner the surface goes on in a cone. Six dark lines run along the edges of the tetrahedron, and three thinner "
+       "corner the surface goes on in a cone. Six dark lines run along the edges of the tetrahedron, and three more "
        "lines form a triangle above it. The corners are marked.")
 
 
