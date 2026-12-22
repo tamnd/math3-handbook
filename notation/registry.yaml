@@ -672,6 +672,8 @@ symbols:
         meaning: the configuration space of a system
       - scope: A9
         meaning: the root lattice of a root system, the integral combinations of the roots
+      - scope: D5/06-cyclic-codes
+        meaning: the set of the nonzero squares modulo a prime p
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -2407,6 +2409,8 @@ symbols:
         meaning: the row group R_t of a tableau t, the permutations that keep each row of t as a set
       - scope: N7/10-compact-spectral-theorem
         meaning: the Rayleigh quotient R_T(x) = <x, T x> / ||x||^2 of a self-adjoint operator T
+      - scope: D5/06-cyclic-codes
+        meaning: the ring F_q[x]/(x^n - 1), whose elements are the words of length n, as R_n
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -2760,6 +2764,8 @@ symbols:
         meaning: the pulse of one electron in shot noise
       - scope: G6/06-riemann-roch
         meaning: the polynomial h of a hyperelliptic surface y^2 = h(x)
+      - scope: D5/06-cyclic-codes
+        meaning: the check polynomial (x^n - 1)/g of a cyclic code
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4138,6 +4144,8 @@ symbols:
         meaning: a measure on the subsets of [n], as the product measure mu_p with the probabilities p_i
       - scope: N7/10-compact-spectral-theorem
         meaning: the nonzero eigenvalues mu_n of a compact self-adjoint operator, ordered by decreasing modulus
+      - scope: D5/06-cyclic-codes
+        meaning: the permutation i -> ui of the positions of a cyclic code, for u prime to the length n
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -4578,6 +4586,8 @@ symbols:
         meaning: the kinetic energy of a rigid body
       - scope: C8/07-hamiltonian-mechanics
         meaning: the kinetic energy
+      - scope: D5/06-cyclic-codes
+        meaning: the defining set of a cyclic code
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -7634,6 +7644,8 @@ symbols:
     local:
       - scope: P4/05-poisson-processes
         meaning: a point process, a random counting measure; N(A) is its count in A
+      - scope: D5/06-cyclic-codes
+        meaning: the set of the non-squares modulo a prime p
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -9087,6 +9099,8 @@ symbols:
         meaning: the Legendre transform of a convex function f
       - scope: C8/09-hamilton-jacobi
         meaning: 'the angle in the plane of the orbit from the ascending node to the nearest point'
+      - scope: D5/06-cyclic-codes
+        meaning: the generator polynomial of a cyclic code
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx

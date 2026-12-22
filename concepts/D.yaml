@@ -5163,3 +5163,67 @@
     vi: tìm kiếm Chien
   home: D5/05-finite-fields-coding/06-ffc-polynomials
   prerequisites: [multiplicative-generator]
+# D5 Coding Theory, Chapter 6
+- id: cyclic-code
+  term:
+    en: cyclic code
+    vi: mã vòng
+  forms:
+    en: [cyclic codes]
+    vi: [các mã vòng]
+  home: D5/06-cyclic-codes/01-cycc-opening
+  prerequisites: [linear-code, quotient-ring]
+- id: generator-polynomial
+  term:
+    en: generator polynomial
+    vi: đa thức sinh
+  forms:
+    en: [generator polynomials, generator polynomial of a cyclic code]
+    vi: [các đa thức sinh, đa thức sinh của mã vòng]
+  home: D5/06-cyclic-codes/02-cycc-ideals
+  prerequisites: [cyclic-code, principal-ideal]
+- id: check-polynomial
+  term:
+    en: check polynomial
+    vi: đa thức kiểm tra
+  forms:
+    en: [check polynomials]
+    vi: [các đa thức kiểm tra]
+  home: D5/06-cyclic-codes/02-cycc-ideals
+  prerequisites: [generator-polynomial, parity-check-matrix]
+- id: burst-error
+  term:
+    en: burst of errors
+    vi: cụm lỗi
+  forms:
+    en: [bursts of errors, burst error, burst errors, cyclic burst]
+    vi: [các cụm lỗi, cụm lỗi vòng]
+  home: D5/06-cyclic-codes/03-cycc-encoding
+  prerequisites: [cyclic-code]
+- id: defining-set
+  term:
+    en: defining set of a cyclic code
+    vi: tập xác định của mã vòng
+  forms:
+    en: [defining set, defining sets]
+    vi: [tập xác định]
+  home: D5/06-cyclic-codes/04-cycc-zeros
+  prerequisites: [generator-polynomial, cyclotomic-coset]
+- id: generating-idempotent
+  term:
+    en: generating idempotent
+    vi: lũy đẳng sinh
+  forms:
+    en: [generating idempotents]
+    vi: [các lũy đẳng sinh]
+  home: D5/06-cyclic-codes/05-cycc-idempotent
+  prerequisites: [generator-polynomial, idempotent-element]
+- id: quadratic-residue-code
+  term:
+    en: quadratic residue code
+    vi: mã thặng dư bậc hai
+  forms:
+    en: [quadratic residue codes]
+    vi: [các mã thặng dư bậc hai]
+  home: D5/06-cyclic-codes/06-cycc-qr
+  prerequisites: [defining-set]
