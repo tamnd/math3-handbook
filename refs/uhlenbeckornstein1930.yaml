@@ -1,0 +1,12 @@
+key: uhlenbeckornstein1930
+type: article
+authors: [G. E. Uhlenbeck, L. S. Ornstein]
+title: On the theory of the Brownian motion
+journal: Physical Review
+volume: 36
+number: 5
+year: 1930
+pages: 823-841
+doi: 10.1103/PhysRev.36.823
+open: false
+note: Calculates the mean values of the powers of the velocity and of the displacement of a free particle in Brownian motion with friction, and shows that both follow normal laws. It also treats a harmonically bound particle.
