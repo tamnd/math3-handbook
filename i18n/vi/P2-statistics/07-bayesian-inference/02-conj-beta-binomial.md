@@ -1,7 +1,7 @@
 ---
 title: "Beta và nhị thức"
 source: content/P2-statistics/07-bayesian-inference/02-conj-beta-binomial.md
-source_hash: "eebb1de9"
+source_hash: "71d7051c"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ E(p \mid k) = \frac{a + k}{a + b + n} = w_n \frac{k}{n} + (1 - w_n) \frac{a}{
 Viết $a + k = n \cdot \frac{k}{n} + (a + b) \cdot \frac{a}{a+b}$ rồi chia cho $a + b + n$.
 :::
 
+::: lean prop:conj-posterior-mean-weights
+:::
+
 Kỳ vọng hậu nghiệm nằm giữa giá trị ước lượng hợp lý cực đại $\frac kn$ và kỳ vọng tiên nghiệm, và dữ liệu nhận trọng số $w_n$. Trong @ex:conj-seeds, $w_{20} = \frac{20}{24}$ và $0.667 = \frac{5}{6} \cdot 0.7 + \frac16 \cdot 0.5$. Khi $n$ tăng, $w_n \to 1$, và tiên nghiệm ngày càng ít quan trọng (@fig:conj-weights). Phương sai hậu nghiệm không vượt quá $\frac{1}{4(a + b + n + 1)}$, nên nó dần về 0. @sec:conj-large-samples biến hai sự kiện này thành một chứng minh rằng hậu nghiệm tập trung tại giá trị thật của $p$.
 
 ::: figure fig:conj-weights {fig=p2-conj-weights width=0.8}
@@ -51,6 +54,9 @@ Vậy hậu nghiệm sau $y$, với tiên nghiệm $\pi(\cdot \mid x)$, chính l
 
 ::: proof
 Do tính độc lập, $f(x, y \mid \theta) = f(x \mid \theta) f(y \mid \theta)$. Vậy $\pi(\theta \mid x, y) \propto \pi(\theta) f(x \mid \theta) f(y \mid \theta) \propto \pi(\theta \mid x) f(y \mid \theta)$, vì $\pi(\theta \mid x)$ là $\pi(\theta) f(x \mid \theta)$ chia cho một hằng số.
+:::
+
+::: lean prop:conj-sequential
 :::
 
 Với tiên nghiệm beta, mỗi lần thành công cộng 1 vào $a$, và mỗi lần thất bại cộng 1 vào $b$. Sau tất cả các phép thử, thứ tự không quan trọng. Hậu nghiệm của hôm qua là tiên nghiệm của hôm nay, và một người học cập nhật mỗi ngày đi đến cùng niềm tin với một người chờ đủ toàn bộ dữ liệu. @fig:conj-sequential cho thấy hậu nghiệm sau 0, 1, 5, 20 và 100 lần tung.

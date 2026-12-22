@@ -24,6 +24,9 @@ $$ \sum_{T \subseteq S} g(T) \ge 1 \quad \text{for each } S \in \mathcal{H} . $$
 Its cost at $p$ is $\sum_{T \subseteq X} g(T) \, p^{|T|}$. The up-set is *weakly $p$-small* when it has a weak cover of cost at most $1/2$ at $p$. The **fractional expectation threshold** $q_f(\mathcal{F})$ is the supremum of the $p \in [0, 1]$ at which $\mathcal{F}$ is weakly $p$-small.
 :::
 
+::: lean def:kkc-fractional
+:::
+
 The cost of a fixed weak cover does not decrease in $p$. So if $\mathcal{F}$ is weakly $p$-small, it is weakly $p'$-small for each $p' \le p$. The indicator of a cover $\mathcal{G}$, the function that is $1$ on $\mathcal{G}$ and $0$ elsewhere, is a weak cover with the same cost. So each $p$-small up-set is weakly $p$-small.
 
 ::: proposition prop:kkc-fractional (The fractional threshold lies between) {lean="none: `q_f ≤ p_c` needs a duality argument; the proof is long"}
@@ -48,6 +51,9 @@ An upper bound for $q_f$, and so for $q$, comes from a random minimal element th
 Let $\mathcal{H}$ be a nonempty family of subsets of $X$, and let $\tau > 0$. A probability measure $\nu$ on $\mathcal{H}$ is a **spread measure** with parameter $\tau$, or $\tau$-spread, when
 $$ \nu \big( \{ S \in \mathcal{H} : T \subseteq S \} \big) \le \tau^{|T|} \quad \text{for each } T \subseteq X . $$
 The family $\mathcal{H}$ is $\tau$-spread when the uniform measure on $\mathcal{H}$ is $\tau$-spread.
+:::
+
+::: lean def:kkc-spread
 :::
 
 For $T = \emptyset$ the condition reads $1 \le 1$. For a single point $x$ it says that a random member holds $x$ with probability at most $\tau$. For larger $T$ the bound falls with $|T|$, as it would for a set whose points were chosen independently with probability $\tau$.

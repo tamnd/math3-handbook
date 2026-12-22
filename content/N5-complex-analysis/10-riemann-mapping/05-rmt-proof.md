@@ -16,6 +16,9 @@ $$ g_0(z) = \frac{\rho}{h(z) + h(a)} $$
 is holomorphic and injective on $U$ with $|g_0| \le 1$. It is not constant, so $|g_0| < 1$ by the maximum modulus principle. The map $\varphi_{g_0(a)} \circ g_0$ lies in $\mathcal{S}_a$, since $\varphi_{g_0(a)}$ is an automorphism of the disc that sends $g_0(a)$ to $0$ (@prop:conf-phi).
 :::
 
+::: lean prop:rmt-nonempty
+:::
+
 ## A largest derivative
 
 ::: proposition prop:rmt-extremal (The extremal map)

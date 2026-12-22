@@ -1,7 +1,7 @@
 ---
 title: Kiểm định Kolmogorov-Smirnov
 source: content/P2-statistics/08-rank-permutation-tests/07-perm-ks.md
-source_hash: "a63ae816"
+source_hash: "0849fb2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các kiểm định cho đến giờ hỏi về một tâm. Đôi khi câu hỏi
 Với một mẫu i.i.d. có hàm phân phối thực nghiệm $F_n$ và một hàm phân phối liên tục $F_0$, thống kê Kolmogorov-Smirnov là
 $$ D_n = \sup_x |F_n(x) - F_0(x)| . $$
 **Kiểm định Kolmogorov-Smirnov** của $H_0$: “phân phối là $F_0$” bác bỏ khi $D_n$ lớn.
+:::
+
+::: lean def:perm-ks
 :::
 
 Theo [[glivenko-cantelli-theorem|định lý Glivenko-Cantelli]], $D_n \to 0$ hầu chắc chắn dưới $H_0$ (@thm:desc-glivenko-cantelli). Dưới một phân phối khác $F$, $D_n$ tiến về $\sup_x |F(x) - F_0(x)| > 0$. P1 đã phát biểu rằng phân phối của $D_n$ dưới $H_0$ không phụ thuộc vào $F_0$ (@prop:sim-ks-free) và để chứng minh lại làm bài tập. Đây là chứng minh, cùng với một công thức tính $D_n$ trong $n$ bước.

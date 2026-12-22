@@ -1,7 +1,7 @@
 ---
 title: "Phép nội suy: các định lý Riesz-Thorin và Marcinkiewicz"
 source: content/N13-harmonic-analysis/02-interpolation-of-operators/index.md
-source_hash: "ff54ea8d"
+source_hash: "0918885f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sau chương này bạn có thể:
 
 - đọc từ một biểu đồ kiểu xem những cận nào suy ra từ hai cận khác;
 - chứng minh định lý ba đường thẳng, và nói nó cho phép độ tăng nào;
-- chứng minh định lý của Riesz và Thorin, và suy ra các bất đẳng thức Hausdorff-Young và Young;
+- chứng minh định lý của Riesz và Thorin, và suy ra bất đẳng thức Hausdorff-Young cùng bất đẳng thức Young cho tích chập;
 - chặn một toán tử bằng tiêu chuẩn Schur, và tìm chuẩn chính xác với nhân $\frac{1}{x + y}$;
 - chứng minh định lý Marcinkiewicz, và nói hằng số của nó tăng thế nào ở gần các đầu mút;
 - làm việc với bản sắp xếp lại giảm và với các không gian Lorentz;

@@ -1,0 +1,9 @@
+title: "Hàm tử dẫn xuất giữa các phạm trù dẫn xuất"
+budget: 28
+concepts: [total-derived-functor, adapted-class, derived-hom, derived-tensor-product, projection-formula-derived, tilting-module, derived-equivalence, tilting-complex, dg-enhancement]
+figures: [a10-tdrf-opening, a10-tdrf-universal, a10-tdrf-recipe, a10-tdrf-composite, a10-tdrf-truncation, a10-tdrf-adjunction, a10-tdrf-dual, a10-tdrf-summands, a10-tdrf-tilting, a10-tdrf-gluing]
+sources: [verdier1996, weibel1994, gelfandmanin2003, kashiwaraschapira2006, rickard1989, keller1994, keller2006, happel1987, brennerbutler1980, luntsorlov2010, rizzardovandenbergh2019, broue1990, scholze2021, scholze2022, commelin2022, mathlib2026]
+source: content/A10-homological-algebra/13-total-derived-functors/chapter.yaml
+source_hash: "e480358b"
+translator: agent
+reviewed_by: ""

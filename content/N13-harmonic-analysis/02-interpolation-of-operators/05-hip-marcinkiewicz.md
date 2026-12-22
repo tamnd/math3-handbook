@@ -54,7 +54,7 @@ This is the **Marcinkiewicz interpolation theorem**. It allows weak bounds, subl
 
 Near an end point $C$ grows like $|q - q_j|^{-1/q}$. It must tend to $\infty$ if there is no strong bound at the end point. For the end points $(1, 1)$ and $(2, 2)$ the constant is
 $$ C(p) = 2 \Big( \frac{p}{p - 1} + \frac{p}{2 - p} \Big)^{1/p} \qquad (1 < p < 2) . $$
-@fig:hip-constant shows it. It is $19.469$ at $p = 1.1$ and $7.6673$ at $p = \frac43$. For the Fourier transform on the line the true constant at $p = \frac43$ is $0.9367$.
+@fig:hip-constant shows it. It is $19.469$ at $p = 1.1$ and $7.6673$ at $p = \frac43$. The Fourier transform has the end points $(1, \infty)$ and $(2, 2)$. At $p = \frac43$ the theorem gives the constant $2 \cdot 2^{1/4} = 2.3784$ for it, and on the line the true constant is $0.9367$.
 
 ::: figure fig:hip-constant {fig=n13-hip-constant width=0.7}
 The constant $C(p)$ for the end points $(1, 1)$ and $(2, 2)$. The least value $6.5275$ is at $p = 1.567$.

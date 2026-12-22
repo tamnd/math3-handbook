@@ -1,7 +1,7 @@
 ---
 title: "Hai nhân tố"
 source: content/P2-statistics/11-analysis-of-variance/05-anova-two-way.md
-source_hash: "f3f7464c"
+source_hash: "e2142ad0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ Y_{ijl} = \mu + \alpha_i + \beta_j + \gamma_{ij} + \varepsilon_{ijl} , \qquad
 trong đó các $\varepsilon_{ijl}$ độc lập có phân phối $\mathcal{N}(0, \sigma^2)$ và $\sum_i \alpha_i = \sum_j \beta_j = 0$, $\sum_i \gamma_{ij} = 0$ với mỗi $j$, $\sum_j \gamma_{ij} = 0$ với mỗi $i$. Việc phân tích mô hình này là **phân tích phương sai hai nhân tố**. Một thiết kế có cùng số đơn vị trong mọi ô là **thiết kế cân bằng**.
 :::
 
+::: lean def:anova-two-way-model
+:::
+
 Các $\alpha_i$ và $\beta_j$ là các hiệu ứng chính. Trung bình ô là $\mu_{ij} = \mu + \alpha_i + \beta_j + \gamma_{ij}$.
 
 ::: definition def:anova-interaction (Tương tác)
 **Hiệu ứng tương tác** của ô $(i, j)$ là $\gamma_{ij} = \mu_{ij} - \overline{\mu}_{i\cdot} - \overline{\mu}_{\cdot j} + \overline{\mu}_{\cdot\cdot}$, trong đó một dấu chấm là trung bình theo chỉ số đó. Hai nhân tố tương tác khi có một $\gamma_{ij} \ne 0$.
+:::
+
+::: lean def:anova-interaction
 :::
 
 Khi không có tương tác, hiệu ứng của việc đổi giống là như nhau dưới mỗi phương án, và các đường trung bình ô theo $j$ song song với nhau (@fig:anova-interaction).

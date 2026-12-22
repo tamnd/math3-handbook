@@ -1,7 +1,7 @@
 ---
 title: Dự báo và cỡ mẫu
 source: content/P2-statistics/05-interval-estimation/07-cint-prediction.md
-source_hash: "093bd817"
+source_hash: "f8651bcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một khoảng tin cậy nói về một tham số. Một bệnh nhân đang câ
 ::: definition def:cint-prediction-interval (Khoảng dự báo)
 Cho $X_1, \ldots, X_n, X_{n+1}$ là i.i.d. với phân phối $P_\theta$, trong đó $X_{n+1}$ là một giá trị tương lai mà ta không thấy. Một **khoảng dự báo** với mức $1 - \alpha$ là một khoảng ngẫu nhiên $[L, U]$, tính từ $X_1, \ldots, X_n$, với
 $$ P_\theta(L \le X_{n+1} \le U) \ge 1 - \alpha \quad \text{với mọi } \theta . $$
+:::
+
+::: lean def:cint-prediction-interval
 :::
 
 Cả $[L, U]$ và $X_{n+1}$ đều ngẫu nhiên. Xác suất tính đến hai nguồn sai số: sai số trong các giá trị ước lượng của phân phối, và độ tản mát của giá trị mới quanh trung bình của nó.
@@ -54,6 +57,9 @@ Trước một nghiên cứu, ta có thể chọn $n$ để khoảng có một n
 
 ::: proof
 Phần 1 là bất đẳng thức $z_{\alpha/2} \frac{\sigma}{\sqrt n} \le E$, giải theo $n$. Với phần 2, $\hat p(1 - \hat p) \le \frac14$ với mọi $\hat p \in [0, 1]$, với dấu bằng tại $\frac12$, nên nửa độ rộng không quá $\frac{z_{\alpha/2}}{2\sqrt n}$, và ta áp dụng phần 1 với $\sigma = \frac12$.
+:::
+
+::: lean prop:cint-sample-size
 :::
 
 ::: example ex:cint-poll (Một cuộc thăm dò và một phép thử pin)

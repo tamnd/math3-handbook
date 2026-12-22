@@ -14,6 +14,9 @@ $$ \ln m^{\underline{s}} \ge \int_{m-s}^{m} \ln x \, dx = m \ln m - (m - s) \ln 
 with $0 \ln 0 = 0$. Since $\ln (m - s) \le \ln m$, the right side is at least $m \ln m - (m - s) \ln m - s = s \ln m - s$.
 :::
 
+::: lean lem:kkc-falling
+:::
+
 ## Hamilton cycles
 
 ::: theorem thm:kkc-hamilton (Hamilton cycles) {lean="none: rests on cor:kkc-fknp"}

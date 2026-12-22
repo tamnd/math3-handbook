@@ -8,8 +8,14 @@ By @prop:intx-tower the integral elements of $B$ form a ring. This ring is the m
 Let $A \subseteq B$. The **integral closure** of $A$ in $B$ is the subring of the elements of $B$ that are integral over $A$. The ring $A$ is integrally closed in $B$ when its integral closure in $B$ is $A$ itself. For a domain $A$ with field of fractions $K$, the integral closure of $A$ means its integral closure $\overline{A}$ in $K$.
 :::
 
+::: lean def:intx-closure
+:::
+
 ::: definition def:intx-normal (Integrally closed domain)
 A domain $A$ is an **integrally closed domain** when it is integrally closed in its field of fractions, that is, when $\overline{A} = A$. Another name is normal domain.
+:::
+
+::: lean def:intx-normal
 :::
 
 The integral closure $C$ of $A$ in $B$ is integrally closed in $B$. Indeed, an element of $B$ integral over $C$ is integral over $A$ by part 4 of @prop:intx-tower, so it lies in $C$. For a number field $K$, the integral closure of $\mathbb{Z}$ in $K$ is the ring of the integers of $K$ that Dedekind chose (@sec:intx-opening), written $\mathcal{O}_K$.
@@ -26,6 +32,9 @@ $$ a^n = -b\,(a_1 a^{n-1} + a_2 a^{n-2} b + \dots + a_n b^{n-1}) . $$
 If $b$ is not a unit, a prime element $p$ divides $b$, hence $a^n$, hence $a$. This contradicts the choice of $a$ and $b$. So $b$ is a unit and $x \in A$.
 :::
 
+::: lean prop:intx-ufd-normal
+:::
+
 So $\mathbb{Z}$, $k[x_1, \dots, x_n]$ and $\mathbb{Z}[i]$ are integrally closed. In particular a rational number that is integral over $\mathbb{Z}$ is an integer, and $\tfrac12$ is not integral. The ring $k[x^2, x^3]$ is not integrally closed, since $x = x^3/x^2$ lies in its field of fractions and is a root of $T^2 - x^2$ (@exr:intx-cusp).
 
 Over an integrally closed domain, the minimal polynomial of an integral element has its coefficients in the domain. This is the tool for all explicit computations.
@@ -36,6 +45,9 @@ Let $A$ be an integrally closed domain with field of fractions $K$, let $L$ be a
 
 ::: proof
 Let $f \in A[x]$ be monic with $f(b) = 0$. So $b$ is algebraic over $K$, and $m_b$ divides $f$ in $K[x]$ by A5, @def:fext-minimal-polynomial. In a splitting field $M$ of $m_b$ over $L$, write $m_b = (x - b_1) \cdots (x - b_r)$. Each $b_j$ is a root of $f$, so it is integral over $A$. The coefficients of $m_b$ are, up to sign, the elementary symmetric polynomials in $b_1, \dots, b_r$. By part 3 of @prop:intx-tower they are integral over $A$. They lie in $K$, so they lie in $A$.
+:::
+
+::: lean lem:intx-minpoly
 :::
 
 ## Quadratic fields
@@ -56,6 +68,9 @@ Conversely, let $x = r + s\sqrt d$ be integral over $\mathbb{Z}$. If $s = 0$, th
 $$ t^2 \equiv d w^2 \pmod 4 . $$
 Squares are $0$ or $1$ modulo $4$. If $d \equiv 2, 3 \pmod 4$ and $w$ is odd, then $t^2 \equiv d$ is impossible. So $w$ is even, then $t$ is even, and $x = t/2 + (w/2)\sqrt d \in \mathbb{Z}[\sqrt d]$. If $d \equiv 1 \pmod 4$, then $t^2 \equiv w^2$, so $t \equiv w \pmod 2$, and
 $$ x = \frac{t + w\sqrt d}{2} = \frac{t - w}{2} + w \cdot \frac{1 + \sqrt d}{2} \in \mathbb{Z}\Bigl[\frac{1 + \sqrt d}{2}\Bigr] . $$
+:::
+
+::: lean prop:intx-quadratic
 :::
 
 For $d = -1$ and $d = -5$ the ring of integers is $\mathbb{Z}[i]$ and $\mathbb{Z}[\sqrt{-5}]$. For $d = -3$ it is $\mathbb{Z}[\omega]$, as in @sec:intx-opening, and for $d = 5$ it is $\mathbb{Z}[(1 + \sqrt 5)/2]$, so $\mathbb{Z}[\sqrt 5]$ is not integrally closed (@fig:intx-quadratic).
@@ -91,6 +106,9 @@ The tests in `examples/A7/integral` find $t = n = 1$ for $\omega$, the norm $\tf
 $$ \Bigl(\frac cs\Bigr)^n + \frac{a_1}{s}\Bigl(\frac cs\Bigr)^{n-1} + \dots + \frac{a_n}{s^n} = 0 , $$
 so $c/s$ is integral over $S^{-1}A$. Conversely, let $b/s \in S^{-1}B$ be integral over $S^{-1}A$, with an equation whose coefficients have the denominators $s_1, \dots, s_n$. Multiply it by $(st)^n$ with $t = s_1 \cdots s_n$. This gives $(tb)^n + \alpha_1 (tb)^{n-1} + \dots + \alpha_n = 0$ in $S^{-1}B$ with $\alpha_i \in A$. So some $u \in S$ kills the left side in $B$, by @eq:lclz-equivalence. Multiplying by $u^{n-1}$ shows that $utb$ is a root of $X^n + u\alpha_1 X^{n-1} + \dots + u^n \alpha_n$. So $utb \in C$, and $b/s = utb/(uts) \in S^{-1}C$.
 2. Let $K$ be the field of fractions of $A$ and $C$ the integral closure of $A$ in $K$. For a prime $\mathfrak{p}$ and $S = A \setminus \mathfrak{p}$ we have $S^{-1}K = K$, so by part 1 the integral closure of $A_{\mathfrak{p}}$ is $C_{\mathfrak{p}}$. If $C = A$, then $C_{\mathfrak{p}} = A_{\mathfrak{p}}$ for every $\mathfrak{p}$. The second condition implies the third. If $C_{\mathfrak{m}} = A_{\mathfrak{m}}$ for every maximal $\mathfrak{m}$, then the $A$-module $C/A$ has $(C/A)_{\mathfrak{m}} = C_{\mathfrak{m}}/A_{\mathfrak{m}} = 0$, so $C/A = 0$ by @prop:lclz-exact-local.
+:::
+
+::: lean prop:intx-normal-local
 :::
 
 So among domains, being integrally closed is a local property (@def:lclz-local-property), as Chapter 2 announced. The ring must be a domain from the start: the local rings of $k \times k$ are fields, but $k \times k$ is not a domain. Chapter 10 uses this to reduce questions about rings of integers to local rings.
