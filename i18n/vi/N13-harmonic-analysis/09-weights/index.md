@@ -14,13 +14,13 @@ Với $w = |x|^a$ trên đường thẳng, nó đúng khi và chỉ khi $-1 < a 
 Các cặp $(p, a)$ mà với chúng hàm cực đại trên đường thẳng bị chặn trên $L^p$ với độ đo $|x|^a \, dx$. Các giới hạn $a = -1$ và $a = p - 1$ không thuộc tập này. Các điểm đánh dấu $a = \frac12$ và $a = 1$ với $p = 2$: điểm thứ nhất nằm trong tập, còn điểm thứ hai thì không.
 :::
 
-Muckenhoupt tìm ra một điều kiện quyết định điều này cho mọi hàm trọng. Với $p = 2$ nó nói rằng tích của trung bình của $w$ và trung bình của $\frac1w$ có cùng một cận cho mọi hình lập phương. Với $w = |x|^{1/2}$ tích lớn nhất là $\frac32$. Cũng điều kiện đó cho các cận với mọi toán tử Calderón-Zygmund.
+Muckenhoupt tìm ra một điều kiện quyết định điều này cho mọi hàm trọng. Với $p = 2$ nó nói rằng tích của trung bình của $w$ và trung bình của $\frac1w$ có cùng một cận cho mọi hình lập phương. Với $w = |x|^{1/2}$ tích lớn nhất là $\frac32$. Cũng từ điều kiện đó suy ra các cận cho mọi toán tử Calderón-Zygmund.
 
 ## Mục tiêu
 
 Sau chương này bạn có thể:
 
-- quyết định các hàm trọng đơn giản có thỏa mãn điều kiện $A_p$ hay không, và tính đặc trưng của chúng;
+- xác định xem các hàm trọng đơn giản có thỏa mãn điều kiện $A_p$ hay không, và tính đặc trưng của chúng;
 - chứng minh các cận yếu và cận mạnh cho hàm cực đại với một hàm trọng;
 - dùng tính chất Hölder ngược để thay đổi số mũ $p$;
 - phân tích một hàm trọng thành thừa số bằng thuật toán Rubio de Francia;

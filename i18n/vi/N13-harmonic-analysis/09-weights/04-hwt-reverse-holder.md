@@ -1,7 +1,7 @@
 ---
 title: "Hölder ngược"
 source: content/N13-harmonic-analysis/09-weights/04-hwt-reverse-holder.md
-source_hash: "a4f36932"
+source_hash: "43b9ab55"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Với $w \in A_p$ ta có thể chọn $q$, một cận của $[w]_{A_q}$ và $C$
 $$ w_Q \Big( \frac{1}{|Q|} \int_Q w^{-1/(q-1)} \, dx \Big)^{q-1} = w_Q \Big( \frac{1}{|Q|} \int_Q v^{1 + \varepsilon} \, dx \Big)^{(p-1)/(1 + \varepsilon)} \le D^{p-1} \, w_Q \, (v_Q)^{p-1} . $$
 Do đó $[w]_{A_q} \le D^{p-1} [w]_{A_p}$.
 
-*Phần 2.* Nếu $M$ bị chặn trên $L^p(w)$, bất đẳng thức Markov cho @eq:hwt-weak, và $w \in A_p$ theo @thm:hwt-weak. Bây giờ cho $w \in A_p$, và cho $q$ như trong phần 1. Theo @thm:hwt-weak, $M$ có kiểu yếu $(q, q)$ đối với độ đo $w \, dx$. Ta cũng có $\lVert Mf \rVert_\infty \le \lVert f \rVert_\infty$, và $L^\infty(w) = L^\infty$. Toán tử $M$ dưới tuyến tính trên $L^q(w) + L^\infty(w)$, và ở đó nó có giá trị hữu hạn hầu khắp nơi. Vậy @thm:hip-marcinkiewicz cho cận trên $L^p(w)$.
+*Phần 2.* Nếu $M$ bị chặn trên $L^p(w)$, bất đẳng thức Markov cho @eq:hwt-weak, và $w \in A_p$ theo @thm:hwt-weak. Bây giờ cho $w \in A_p$, và cho $q$ như trong phần 1. Theo @thm:hwt-weak, $M$ có kiểu yếu $(q, q)$ đối với độ đo $w \, dx$. Ta cũng có $\lVert Mf \rVert_\infty \le \lVert f \rVert_\infty$, và $L^\infty(w) = L^\infty$. Toán tử $M$ dưới tuyến tính trên $L^q(w) + L^\infty(w)$, và ở đó nó có giá trị hữu hạn hầu khắp nơi. Vậy @thm:hip-marcinkiewicz cho cận trong $L^p(w)$.
 :::
 
 Nếu $w$ thuộc một $A_p$ nào đó, thì theo phần 1 tập mọi $p$ như vậy là một khoảng mở $(p_0, \infty)$, hoặc là khoảng $[1, \infty)$ nếu nó chứa $1$.
@@ -80,7 +80,7 @@ Cho $w \in A_p$. Khi đó @eq:hwt-share với $Q \subset 2Q$ cho $w(2Q) \le 2^{n
 Cho $Q = [c - r, c + r]$ và $w = e^x$. Khi đó $w(Q) = e^c (e^r - e^{-r})$, và $\frac{w(2Q)}{w(Q)} = \frac{e^{2r} - e^{-2r}}{e^r - e^{-r}} = e^r + e^{-r}$. Số này không có cận khi $r \to \infty$. Vậy $e^x \, dx$ không phải là độ đo nhân đôi, và $e^x$ không thuộc lớp $A_p$ nào.
 :::
 
-Chiều đảo không đúng: Fefferman và Muckenhoupt tìm ra các hàm trọng không thuộc $A_p$ nào nhưng có độ đo nhân đôi [@feffermanmuckenhoupt1974].
+Có độ đo nhân đôi là chưa đủ để thuộc $A_p$: Fefferman và Muckenhoupt tìm ra các hàm trọng không thuộc $A_p$ nào nhưng có độ đo nhân đôi [@feffermanmuckenhoupt1974].
 
 Gradient của các nghiệm của phương trình eliptic thỏa mãn một bất đẳng thức tương tự, với các hình lập phương lớn hơn ở vế phải. Khi đó bổ đề Gehring cho một số mũ cao hơn (N11, Chương 7).
 

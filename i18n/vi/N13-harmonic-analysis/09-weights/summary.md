@@ -12,8 +12,8 @@ reviewed_by: ""
 - Mỗi trọng $A_p$ có tính chất Hölder ngược (@thm:hwt-reverse-holder). Vậy $w$ thuộc $A_q$ với một $q < p$ nào đó.
 - Thuật toán Rubio de Francia cho các hàm trội thuộc $A_1$ (@lem:hwt-algorithm). Mỗi trọng $A_p$ là $w_1 w_2^{1-p}$ với $w_1$ và $w_2$ là các trọng $A_1$ (@thm:hwt-jones).
 - Lôgarit của một trọng $A_2$ thuộc BMO. Với hàm thực $b \in \mathrm{BMO}$ và $c > 0$ nhỏ, hàm $e^{cb}$ là một trọng $A_2$ (@prop:hwt-log).
-- Các toán tử Calderón-Zygmund bị chặn trên $L^p(w)$ với $w \in A_p$ và $1 < p < \infty$ (@thm:hwt-singular). Với biến đổi Hilbert điều kiện này là cần (@prop:hwt-necessary).
-- Các cận trên $L^r(W)$ với mọi $W \in A_r$ và một $r$ cho các cận trên $L^p(w)$ với mọi $w \in A_p$ và mọi $p$ (@thm:hwt-extrapolation), và các cận cho các dãy hàm (@cor:hwt-vector).
+- Các toán tử Calderón-Zygmund bị chặn trên $L^p(w)$ với $w \in A_p$ và $1 < p < \infty$ (@thm:hwt-singular). Với biến đổi Hilbert đây cũng là điều kiện cần (@prop:hwt-necessary).
+- Các cận trong $L^r(W)$ với mọi $W \in A_r$ và một $r$ cho các cận trong $L^p(w)$ với mọi $w \in A_p$ và mọi $p$ (@thm:hwt-extrapolation), và các cận cho các dãy hàm (@cor:hwt-vector).
 - Chuẩn của $M$ trên $L^p(w)$ không quá $C [w]_{A_p}^{1/(p-1)}$ (@thm:hwt-buckley). Một toán tử thưa trên $L^2(w)$ có chuẩn không quá $\frac4\eta [w]_{A_2}$ (@thm:hwt-sparse).
 
 ## Ký hiệu

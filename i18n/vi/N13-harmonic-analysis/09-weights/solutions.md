@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:hwt-reverse-holder
 1. Chỉ với $\varepsilon < 1$, vì $w^{1 + \varepsilon} = |x|^{-(1 + \varepsilon)/2}$ phải khả tích ở gần $0$.
-2. Với $2^{nk}$ cận của $|Q_j \cap U_{k+1}|$ sẽ là $\frac{2^n \alpha_k}{\alpha_{k+1}} |Q_j| = |Q_j|$, và điều này không nói gì. Thương của hai độ cao phải lớn hơn $2^n$.
+2. Với $2^{nk}$ cận của $|Q_j \cap U_{k+1}|$ sẽ là $\frac{2^n \alpha_k}{\alpha_{k+1}} |Q_j| = |Q_j|$, và điều này không cho thông tin gì. Thương của hai độ cao phải lớn hơn $2^n$.
 3. Trên $L^4(w)$ thì có, vì $A_3 \subseteq A_4$. Trên $L^{2.9}(w)$ điều này phụ thuộc vào $w$. Ta biết rằng $w \in A_q$ với một $q < 3$ nào đó, nhưng $q$ có thể lớn hơn $2.9$. Một ví dụ là $|x|^{1.95}$, hàm này chỉ thuộc $A_q$ với $q > 2.95$.
 :::
 
@@ -123,7 +123,7 @@ Hàm $w^s$ dương hầu khắp nơi, và bất đẳng thức thứ nhất cho 
 :::
 
 ::: solution exr:hwt-log
-*Phần 1.* Đặt $b = \log w$. Vì $|b| \le w + \frac1w$, hàm $b$ khả tích địa phương. Theo bất đẳng thức Jensen cho hàm mũ $e^{b_Q} \le w_Q$ và $e^{-b_Q} \le (\frac1w)_Q$. Vậy
+*Phần 1.* Đặt $b = \log w$. Vì $|b| \le w + \frac1w$, hàm $b$ khả tích địa phương. Theo bất đẳng thức Jensen cho hàm mũ, ta có $e^{b_Q} \le w_Q$ và $e^{-b_Q} \le (\frac1w)_Q$. Vậy
 $$ (e^{b - b_Q})_Q = w_Q \, e^{-b_Q} \le w_Q \Big( \frac1w \Big)_Q \le [w]_{A_2} , \qquad (e^{b_Q - b})_Q = \Big( \frac1w \Big)_Q e^{b_Q} \le [w]_{A_2} . $$
 Vì $e^{|y|} \le e^y + e^{-y}$, trung bình của $e^{|b - b_Q|}$ trên $Q$ không quá $2 [w]_{A_2}$. Lại theo bất đẳng thức Jensen, $\exp \big( \frac{1}{|Q|} \int_Q |b - b_Q| \, dx \big) \le 2 [w]_{A_2}$. Lấy lôgarit rồi lấy cận trên đúng theo $Q$.
 
@@ -166,7 +166,7 @@ Do đó $\lVert Mf \rVert_{L^p(w)} \ge \frac{1}{2\delta} \lVert f \rVert_{L^p(w)
 *Phần 1, từ hàm trọng sang dãy.* Đặt $F = (\sum_j |f_j|^2)^{1/2}$ và $G = (\sum_j |T_j f_j|^2)^{1/2}$. Vì $s$ là số mũ liên hợp của $\frac p2$, $\lVert G \rVert_p^2 = \lVert G^2 \rVert_{p/2}$ là cận trên đúng của $\int G^2 u \, dx$ theo $u \ge 0$ với $\lVert u \rVert_s = 1$. Với hàm $U$ ứng với $u$ ta có
 $$ \int G^2 \, u \, dx = \sum_j \int |T_j f_j|^2 \, u \, dx \le B^2 \sum_j \int |f_j|^2 \, U \, dx = B^2 \int F^2 \, U \, dx \le B^2 \, \lVert F \rVert_p^2 . $$
 
-*Phần 1, từ dãy sang hàm trọng.* Cho $u \ge 0$ với $\lVert u \rVert_s = 1$. Các hàm $u \ne 0$ khác suy ra nhờ một thừa số, và với $u = 0$ lấy $U = 0$. Tập $E = \{U \in L^s : U \ge 0, \ \lVert U \rVert_s \le 1\}$ lồi và đóng theo chuẩn, nên nó đóng yếu. Nó nằm trong hình cầu đơn vị của $L^s$, và hình cầu này compact yếu theo @prop:refl-ellp và @thm:wtop-reflexive-ball. Vậy $E$ compact yếu. Với $T \in \mathcal{T}$ và $f \in L^p$ hàm
+*Phần 1, từ dãy sang hàm trọng.* Cho $u \ge 0$ với $\lVert u \rVert_s = 1$. Với các hàm $u \ne 0$ khác, kết quả suy ra nhờ một thừa số, và với $u = 0$ ta lấy $U = 0$. Tập $E = \{U \in L^s : U \ge 0, \ \lVert U \rVert_s \le 1\}$ lồi và đóng theo chuẩn, nên nó đóng yếu. Nó nằm trong hình cầu đơn vị của $L^s$, và hình cầu này compact yếu theo @prop:refl-ellp và @thm:wtop-reflexive-ball. Vậy $E$ compact yếu. Với $T \in \mathcal{T}$ và $f \in L^p$ hàm
 $$ \Lambda_{T, f}(U) = \int |Tf|^2 \, u \, dx - B^2 \int |f|^2 \, U \, dx $$
 liên tục yếu trên $E$, vì $|f|^2 \in L^{p/2}$. Ta tìm một $U \in E$ với $\Lambda_{T, f}(U) \le 0$ với mọi $T$ và $f$. Các tập $\{U \in E : \Lambda_{T, f}(U) \le 0\}$ đóng yếu. Nhờ tính compact, chỉ cần tìm $U$ cho hữu hạn cặp $(T_1, f_1), \dots, (T_N, f_N)$.
 
@@ -178,7 +178,7 @@ Chọn $U \in E$ với $\int F^2 U \, dx = \lVert F^2 \rVert_{p/2}$. Với $F \n
 
 *Phần 2.* Đặt $u_0 = u$, và gọi $u_{k+1}$ là hàm $U$ ứng với $u_k$. Khi đó $\lVert u_k \rVert_s \le \lVert u \rVert_s$. Đặt $W = \sum_{k \ge 0} 2^{-k} u_k$. Vậy $W \ge u$ và $\lVert W \rVert_s \le 2 \lVert u \rVert_s$. Theo định lý hội tụ đơn điệu
 $$ \int |Tf|^2 \, W \, dx = \sum_{k=0}^\infty 2^{-k} \int |Tf|^2 \, u_k \, dx \le B^2 \sum_{k=0}^\infty 2^{-k} \int |f|^2 \, u_{k+1} \, dx \le 2 B^2 \int |f|^2 \, W \, dx . $$
-Cho $\mathcal{T} = \{H\}$, và cho cận với các dãy đúng trên $L^p(\mathbb{R})$. Nếu $u > 0$, thì $W$ là một hàm trọng, vì $L^s \subset L^1_{\mathrm{loc}}$. Theo @prop:hwt-necessary, $W \in A_2$. Vậy mỗi $u > 0$ trong $L^s$ có một hàm trội thuộc $A_2$ với chuẩn không quá $2 \lVert u \rVert_s$, và $[W]_{A_2}$ có một cận chỉ phụ thuộc vào $B$.
+Cho $\mathcal{T} = \{H\}$, và giả sử cận với các dãy đúng trên $L^p(\mathbb{R})$. Nếu $u > 0$, thì $W$ là một hàm trọng, vì $L^s \subset L^1_{\mathrm{loc}}$. Theo @prop:hwt-necessary, $W \in A_2$. Vậy mỗi $u > 0$ trong $L^s$ có một hàm trội thuộc $A_2$ với chuẩn không quá $2 \lVert u \rVert_s$, và $[W]_{A_2}$ có một cận chỉ phụ thuộc vào $B$.
 
 Bài báo [@rubiodefrancia1984] xây dựng lý thuyết về các thừa số và về ngoại suy trên những sự tương đương như vậy. Bước chuyển sang $L^p(w)$ với mọi $p$ và mọi $w \in A_p$ nằm trong bài, theo phương pháp ngắn hơn của @thm:hwt-extrapolation.
 :::

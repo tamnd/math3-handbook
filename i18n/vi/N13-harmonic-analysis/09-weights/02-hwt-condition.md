@@ -48,7 +48,7 @@ $$ w_Q \le C \, w(x) \qquad \text{với hầu hết mọi } x \in Q . $$ {#eq:hw
 Số $C$ nhỏ nhất như vậy là đặc trưng $[w]_{A_1}$.
 :::
 
-Cho $w \in A_1$. Có đếm được hình lập phương mà tâm và cạnh là hữu tỉ, nên có một tập có độ đo không mà ở ngoài nó @eq:hwt-a1 đúng với tất cả chúng. Vì $w_Q$ liên tục theo $Q$, ở đó bất đẳng thức đúng với mọi hình lập phương mở có $x \in Q$. Một hình cầu nằm trong hình lập phương có cùng tâm và có cạnh bằng hai lần bán kính của nó. Vậy cận thứ nhất dưới đây đúng hầu khắp nơi, và cận thứ hai suy ra từ @eq:hwt-lower:
+Cho $w \in A_1$. Các hình lập phương có tâm và cạnh hữu tỉ là đếm được. Vì vậy có một tập có độ đo không sao cho ở ngoài tập đó @eq:hwt-a1 đúng với mọi hình lập phương như vậy. Vì $w_Q$ liên tục theo $Q$, ở đó bất đẳng thức đúng với mọi hình lập phương mở có $x \in Q$. Một hình cầu nằm trong hình lập phương có cùng tâm và có cạnh bằng hai lần bán kính của nó. Vậy cận thứ nhất dưới đây đúng hầu khắp nơi, và cận thứ hai suy ra từ @eq:hwt-lower:
 $$ Mw \le \frac{2^n}{\omega_n} \, [w]_{A_1} \, w , \qquad\quad Mw \le C w \ \text{ hầu khắp nơi kéo theo } \ [w]_{A_1} \le \omega_n n^{n/2} \, C . $$ {#eq:hwt-a1-maximal}
 
 Nếu $w \in A_1$ và $p > 1$, thì $v \le ([w]_{A_1} / w_Q)^{1/(p-1)}$ trên $Q$. Vậy $A_1 \subseteq A_p$ và $[w]_{A_p} \le [w]_{A_1}$. Cũng như vậy, $A_p \subseteq A_q$ với $p < q$ (@exr:hwt-nested).

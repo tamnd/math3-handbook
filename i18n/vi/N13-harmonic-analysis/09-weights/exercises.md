@@ -15,7 +15,7 @@ Từ định nghĩa, chứng minh rằng $w \in A_p$ kéo theo $w^{1 - p'} \in A
 :::
 
 ::: exercise exr:hwt-constant {level=1}
-Chứng minh rằng $[w]_{A_2} \ge 1$ với mỗi hàm trọng. Chứng minh rằng $[w]_{A_2} = 1$ chỉ khi $w$ là hằng số hầu khắp nơi.
+Chứng minh rằng $[w]_{A_2} \ge 1$ với mỗi hàm trọng. Chứng minh rằng $[w]_{A_2} = 1$ chỉ khi $w$ bằng một hằng số hầu khắp nơi.
 :::
 
 ::: exercise exr:hwt-dilation {level=1}
@@ -72,7 +72,7 @@ Cho $2 < p < \infty$ và $s = (\frac p2)'$. Cho $\mathcal{T}$ là một tập c�
 :::
 
 ::: exercise exr:hwt-a2-theorem {level=4 source=lerner2013}
-1. Cho $f \ge 0$ bị chặn có giá compact. Tìm một họ thưa $\mathcal{S}$ các hình lập phương nhị phân với hằng số $\frac12$ và $M_d f \le 2^{n+1} \mathcal{A}_{\mathcal{S}} f$.
+1. Cho $f \ge 0$ bị chặn và có giá compact. Tìm một họ thưa $\mathcal{S}$ các hình lập phương nhị phân với hằng số $\frac12$ và $M_d f \le 2^{n+1} \mathcal{A}_{\mathcal{S}} f$.
 2. Suy ra @eq:hwt-a2-theorem từ @eq:hwt-domination.
 3. Chứng minh rằng cận $\lVert Hf \rVert_{L^2(w)} \le C \, [w]_{A_2}^s \, \lVert f \rVert_{L^2(w)}$ với mọi $w \in A_2$ đòi hỏi $s \ge 1$.
 :::

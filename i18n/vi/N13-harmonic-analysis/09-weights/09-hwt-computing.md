@@ -34,9 +34,9 @@ for i := range w {
 return best, from, to
 ```
 
-Chi phí là $O(m^2)$, cho mọi khoảng trong $\frac12 m(m+1)$ khoảng. Kết quả là một cận dưới của $[w]_{A_p}$, và nó không thể giảm khi ta chia mỗi ô thành các phần bằng nhau. Với $|x|^{1/2}$ trên $[0, 1]$ chương trình tìm được $\frac43$, và trên $[-1, 1]$ với $2000$ ô nó tìm được $1.500000$. Ở đó một khoảng tốt nhất là $[-0.070, 0.975]$, và thương của hai phần của nó là $0.0718$ như trong @ex:hwt-half. Với hàm trọng có bước nhảy với $t = 9$ nó tìm được $\frac{100}{36} = 2.778$.
+Chi phí là $O(m^2)$, cho mọi khoảng trong $\frac12 m(m+1)$ khoảng. Kết quả là một cận dưới của $[w]_{A_p}$, và nó không thể giảm khi ta chia mỗi ô thành các phần bằng nhau. Với $|x|^{1/2}$ trên $[0, 1]$ chương trình tìm được $\frac43$, và trên $[-1, 1]$ với $2000$ ô nó tìm được $1.500000$. Ở đó một khoảng tốt nhất là $[-0.070, 0.975]$, và thương của hai phần của nó là $0.0718$ như trong @ex:hwt-half. Với hàm trọng có bước nhảy và $t = 9$ nó tìm được $\frac{100}{36} = 2.778$.
 
-Một bảng hữu hạn không bao giờ chứng tỏ được rằng $w \in A_p$, vì $[w]_{A_p}$ là một cận trên đúng theo mọi cỡ. Với $|x|$ và $p = 2$ trung bình của $\frac{1}{|x|}$ trên ô đầu tiên là vô hạn. Nếu dùng các giá trị tại các điểm giữa thay cho các trung bình, chương trình tìm được các số hữu hạn, và chúng tăng như $\log m$.
+Một bảng hữu hạn không bao giờ chứng tỏ được rằng $w \in A_p$, vì $[w]_{A_p}$ là một cận trên đúng theo mọi cỡ. Với $|x|$ và $p = 2$ trung bình của $\frac{1}{|x|}$ trên ô đầu tiên là vô hạn. Nếu dùng các giá trị tại trung điểm các ô thay cho các trung bình, chương trình tìm được các số hữu hạn, và chúng tăng như $\log m$.
 
 ## Một hàm trội thuộc $A_1$
 
@@ -60,7 +60,7 @@ for k := 1; k <= terms; k++ {
 return g
 ```
 
-Ta lấy $S$ là hàm cực đại của bảng: $(Mh)_i$ là trung bình lớn nhất của $h$ trên các khối ô chứa ô $i$. Một hợp hữu hạn các khoảng là hợp của một số khoảng trong chúng mà mỗi điểm bị phủ không quá hai lần. Vậy tổng của $h$ trên $\{Mh > \alpha\}$ ít nhất bằng $\frac\alpha2$ nhân với số ô trong tập này. Như trong chứng minh của @thm:hmx-dyadic, điều này cho $\lVert Mh \rVert_2 \le 2 \cdot 2 \lVert h \rVert_2$, và ta lấy $B = 4$. Vì $Mh \le \max h$, số hạng thứ $k$ không quá $8^{-k} \max h$. Vậy $N = 20$ số hạng cho @lem:hwt-algorithm, không kể sai số làm tròn.
+Ta lấy $S$ là hàm cực đại của bảng: $(Mh)_i$ là trung bình lớn nhất của $h$ trên các khối ô chứa ô $i$. Một hợp hữu hạn các khoảng là hợp của một số khoảng trong chúng, chọn sao cho mỗi điểm bị phủ không quá hai lần. Vậy tổng của $h$ trên $\{Mh > \alpha\}$ ít nhất bằng $\frac\alpha2$ nhân với số ô trong tập này. Như trong chứng minh của @thm:hmx-dyadic, điều này cho $\lVert Mh \rVert_2 \le 2 \cdot 2 \lVert h \rVert_2$, và ta lấy $B = 4$. Vì $Mh \le \max h$, số hạng thứ $k$ không quá $8^{-k} \max h$. Vậy $N = 20$ số hạng cho @lem:hwt-algorithm, không kể sai số làm tròn.
 
 Với $20$ bảng ngẫu nhiên gồm $256$ ô, phép thử tìm được $h \le g$, $\lVert g \rVert_2 \le 1.2 \lVert h \rVert_2$ và $Mg \le 8g$.
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nếu không có thêm thông tin, một cận trên $L^2(dx)$ không cho cận nào trên $L^p$. Nhưng một cận trên $L^2(w)$ với mọi $w \in A_2$ chứa các cận với mọi $p$. Thuật toán Rubio de Francia chọn các hàm trọng.
+Nếu không có thêm thông tin, một cận trong $L^2(dx)$ không cho cận nào trong $L^p$. Nhưng một cận trong $L^2(w)$ với mọi $w \in A_2$ chứa các cận với mọi $p$. Thuật toán Rubio de Francia chọn các hàm trọng.
 
 ::: theorem thm:hwt-extrapolation (Định lý ngoại suy Rubio de Francia) {lean="none: new; Mathlib has no classes of weights"}
 Cho $1 < r < \infty$ và cho $\varphi : [1, \infty) \to [0, \infty)$ là hàm tăng. Cho $\mathcal{F}$ là một họ các cặp $(f, g)$ gồm các hàm đo được $\ge 0$ trên $\mathbb{R}^n$ sao cho với mọi $(f, g) \in \mathcal{F}$ và mọi $W \in A_r$
@@ -41,7 +41,7 @@ Gộp lại, $\int g h \, w \, dx \le \varphi(a^r) \, J \le 4 \varphi(a^r) \big(
 Chứng minh không giả thiết rằng $\lVert g \rVert_{L^p(w)}$ hữu hạn, và nó bao gồm cả $p < r$ lẫn $p > r$. Nếu ta xét riêng hai trường hợp này, mỗi trường hợp chỉ cần một trong hai thuật toán [@duoandikoetxea2001, Chapter 7].
 
 ::: example ex:hwt-extrapolate-hilbert (Một số mũ là đủ)
-Giả sử ta chỉ biết @eq:hwt-singular với $p = 2$. Lấy $r = 2$, và các cặp $(|f|, |Tf|)$ với $f$ bị chặn có giá compact. Gọi $\varphi(t)$ là cận trên đúng của các chuẩn của $T$ trên $L^2(W)$ theo mọi $W$ có $[W]_{A_2} \le t$. Nó hữu hạn theo @eq:hwt-singular với $p = 2$, và nó tăng. Định lý cho @eq:hwt-singular với $T$, mọi $p$ và mọi $w \in A_p$. Với $w = 1$ đây là các cận trên $L^p(\mathbb{R}^n)$, $1 < p < \infty$.
+Giả sử ta chỉ biết @eq:hwt-singular với $p = 2$. Lấy $r = 2$, và các cặp $(|f|, |Tf|)$ với $f$ bị chặn có giá compact. Gọi $\varphi(t)$ là cận trên đúng của các chuẩn của $T$ trên $L^2(W)$ theo mọi $W$ có $[W]_{A_2} \le t$. Nó hữu hạn theo @eq:hwt-singular với $p = 2$, và nó tăng. Định lý cho @eq:hwt-singular với $T$, mọi $p$ và mọi $w \in A_p$. Với $w = 1$ đây là các cận trong $L^p(\mathbb{R}^n)$, $1 < p < \infty$.
 :::
 
 ## Các dãy hàm

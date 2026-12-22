@@ -60,7 +60,7 @@ Vậy $T$ có đúng một thác triển liên tục lên $L^p(w)$. Thác triể
 ::: proof
 Cho $f$ bị chặn và $f = 0$ ở ngoài $B_R(0)$.
 
-*Một tích phân hữu hạn.* Với $|x| \ge 2R$ và $|y| < R$ ta có $\frac12 |x| \le |x - y| < 2 |x|$. Vậy $T^* f(x) \le A \big( \frac{2}{|x|} \big)^n \lVert f \rVert_1$ và $Mf(x) \ge \frac{\lVert f \rVert_1}{\omega_n (2 |x|)^n}$, và do đó ở đó $T^* f \le 4^n \omega_n A \, Mf$. Với $N > 0$ đặt $I_N = \int_0^N p \, \alpha^{p-1} \, w(\{T^* f > \alpha\}) \, d\alpha$. Phần của tập nằm trong $B_{2R}(0)$ đóng góp không quá $N^p \, w(B_{2R}(0)) < \infty$. Phần ở ngoài đóng góp không quá $(4^n \omega_n A)^p \int (Mf)^p \, w \, dx$, và số này hữu hạn theo @thm:hwt-muckenhoupt. Vậy $I_N < \infty$.
+*Một tích phân hữu hạn.* Với $|x| \ge 2R$ và $|y| < R$ ta có $\frac12 |x| \le |x - y| < 2 |x|$. Vậy $T^* f(x) \le A \big( \frac{2}{|x|} \big)^n \lVert f \rVert_1$ và $Mf(x) \ge \frac{\lVert f \rVert_1}{\omega_n (2 |x|)^n}$, nên tại đó $T^* f \le 4^n \omega_n A \, Mf$. Với $N > 0$ đặt $I_N = \int_0^N p \, \alpha^{p-1} \, w(\{T^* f > \alpha\}) \, d\alpha$. Phần của tập nằm trong $B_{2R}(0)$ đóng góp không quá $N^p \, w(B_{2R}(0)) < \infty$. Phần ở ngoài đóng góp không quá $(4^n \omega_n A)^p \int (Mf)^p \, w \, dx$, và số này hữu hạn theo @thm:hwt-muckenhoupt. Vậy $I_N < \infty$.
 
 *Phép trừ.* Tập $\{T^* f > 2\alpha\}$ nằm trong hợp của tập trong @eq:hwt-good-lambda và $\{Mf > \gamma \alpha\}$. Ta nhân với $p \alpha^{p-1}$ và lấy tích phân trên $(0, N)$. Ở vế trái ta dùng phép thế $2 \alpha$:
 $$ 2^{-p} I_{2N} \le D \, (C_0 A \gamma)^\theta I_N + \gamma^{-p} \int (Mf)^p \, w \, dx . $$

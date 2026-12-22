@@ -25,13 +25,13 @@ Chuỗi hội tụ hầu khắp nơi và trong $L^p(\mu)$, và
 ::: proof
 Ta có $\lVert S^k h \rVert_p \le B^k \lVert h \rVert_p$, nên tổng các chuẩn của các số hạng không quá $\sum_k 2^{-k} \lVert h \rVert_p = 2 \lVert h \rVert_p$. Theo bất đẳng thức Minkowski và định lý hội tụ đơn điệu, chuỗi hội tụ trong $L^p(\mu)$ và hầu khắp nơi. Điều này cho 2, và 1 đúng vì mọi số hạng đều $\ge 0$.
 
-Với 3, gọi $h_N$ là tổng các số hạng có $k \le N$. Vì $S$ dưới cộng tính,
+Để chứng minh 3, gọi $h_N$ là tổng các số hạng có $k \le N$. Vì $S$ dưới cộng tính,
 $$ S(\mathcal{R} h) \le S(h_N) + S(\mathcal{R} h - h_N) \le \sum_{k=0}^N \frac{S^{k+1} h}{(2B)^k} + S(\mathcal{R} h - h_N) \le 2B \, \mathcal{R} h + S(\mathcal{R} h - h_N) . $$
 Chuẩn của số hạng cuối không quá $B \lVert \mathcal{R} h - h_N \rVert_p$, và số này dần tới $0$. Vậy một dãy con của các số hạng này dần tới $0$ hầu khắp nơi.
 :::
 
 ::: figure fig:hwt-algorithm {fig=n13-hwt-algorithm width=0.95}
-Trái: một hàm $h$ trên $[0, 1]$ (xám) và các tổng riêng của $\mathcal{R} h$ với hai đến năm số hạng, với hàm cực đại của một bảng và $B = 4$. Phải: $\mathcal{R} h$ và, nét đứt, $\frac18 M(\mathcal{R} h)$, hàm này không lớn hơn hàm kia ở bất kỳ đâu.
+Trái: một hàm $h$ trên $[0, 1]$ (xám) và các tổng riêng của $\mathcal{R} h$ với hai đến năm số hạng, với hàm cực đại của một bảng và $B = 4$. Phải: $\mathcal{R} h$ và, nét đứt, $\frac18 M(\mathcal{R} h)$, hàm sau không lớn hơn hàm trước tại bất kỳ điểm nào.
 :::
 
 ## Định lý Jones
@@ -41,7 +41,7 @@ Cho $1 < p < \infty$ và cho $w$ là một hàm trọng. Khi đó $w \in A_p$ kh
 $$ [w_1 w_2^{1-p}]_{A_p} \le [w_1]_{A_1} \, [w_2]_{A_1}^{p-1} . $$ {#eq:hwt-jones}
 :::
 
-Đây là **phân tích Jones** của $w$. Trong chứng minh một hàm $g$ phải thỏa mãn hai điều kiện kiểu $A_1$. Ta đưa cả hai vào một toán tử $S$.
+Đây là **phân tích Jones** của $w$. Trong chứng minh một hàm $g$ phải thỏa mãn hai điều kiện kiểu $A_1$. Ta đưa cả hai vào cùng một toán tử $S$.
 
 ::: proof
 *Các tích.* Cho $w = w_1 w_2^{1-p}$ và $v = w^{1 - p'} = w_1^{1 - p'} w_2$. Trên một hình lập phương $Q$ ta có $\frac{1}{w_i} \le \frac{[w_i]_{A_1}}{(w_i)_Q}$ hầu khắp nơi. Vậy
