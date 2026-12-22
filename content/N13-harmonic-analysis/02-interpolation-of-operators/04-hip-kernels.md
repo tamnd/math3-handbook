@@ -31,7 +31,7 @@ Let $1 < p < \infty$. The operator $Tf(y) = \int_0^\infty \frac{f(x)}{x + y} \, 
 :::
 
 ::: proof
-*The upper bound.* The kernel is homogeneous: for $0 < a < 1$ the substitution $x = y t$ and @eq:res-keyhole give
+*The upper bound.* The kernel is homogeneous: for $0 < a < 1$ the substitution $x = y t$ and @eq:res-keyhole with $1 - a$ in place of $a$ give, since $\sin \pi (1 - a) = \sin \pi a$,
 $$ \int_0^\infty \frac{x^{-a}}{x + y} \, dx = y^{-a} \int_0^\infty \frac{t^{-a}}{1 + t} \, dt = \frac{\pi}{\sin \pi a} \, y^{-a} . $$
 We use $u(x) = v(x) = x^{-1/(p p')}$ in @prop:hip-schur. Then $u^{p'} = x^{-1/p}$ and $v^p = y^{-1/p'}$. The two conditions hold with $A^{p'} = \frac{\pi}{\sin(\pi/p)}$ and $B^p = \frac{\pi}{\sin(\pi/p')}$. These two numbers are equal, because $\frac{\pi}{p'} = \pi - \frac{\pi}{p}$. So $AB = \frac{\pi}{\sin(\pi/p)}$.
 
@@ -43,7 +43,7 @@ For each $s \in (0, 1)$ the inner interval increases to $(0, \infty)$ as $N \to 
 @exr:hip-hilbert-compute treats the Hilbert matrix of @thm:bop-hilbert-inequality on $\ell^p$.
 
 ::: example ex:hip-hardy (Hardy's operator)
-Let $Hf(y) = \frac1y \int_0^y f(x) \, dx$ on $(0, \infty)$, the mean of $f$ over $(0, y)$. Its kernel is $\frac1y 1_{\{x < y\}}$. Let $1 < p < \infty$. We have $Hf(y) = \int_0^1 f(ty) \, dt$, and the function $y \mapsto f(ty)$ has the norm $t^{-1/p} \lVert f \rVert_p$. So $\lVert Hf \rVert_p \le \int_0^1 t^{-1/p} \, dt \, \lVert f \rVert_p = p' \, \lVert f \rVert_p$ by the triangle inequality for integrals. This is Hardy's inequality. @exr:hip-hardy proves it with the Schur test, and shows that $p'$ is the best constant.
+Let $Hf(y) = \frac1y \int_0^y f(x) \, dx$ on $(0, \infty)$, the mean of $f$ over $(0, y)$. Its kernel is $\frac1y 1_{\{x < y\}}$. Let $1 < p < \infty$. We have $Hf(y) = \int_0^1 f(ty) \, dt$, and the function $y \mapsto f(ty)$ has the norm $t^{-1/p} \lVert f \rVert_p$. So $\lVert Hf \rVert_p \le \int_0^1 t^{-1/p} \, dt \, \lVert f \rVert_p = p' \, \lVert f \rVert_p$ by Minkowski's integral inequality (proved in the solution of @exr:hip-beckner). This is Hardy's inequality. @exr:hip-hardy proves it with the Schur test, and shows that $p'$ is the best constant.
 :::
 
 ::: check chk:hip-kernels

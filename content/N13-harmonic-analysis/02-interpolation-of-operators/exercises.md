@@ -65,7 +65,7 @@ Let $A_p(n)$ be the norm of $\mathcal{F}$ from $L^p(\mathbb{R}^n)$ to $L^{p'}(\m
 :::
 
 ::: exercise exr:hip-zygmund {level=4 source=zygmund1956}
-Prove a bound at the end point $1$. Let $\nu(Y) < \infty$, and let $T$ be sublinear, of weak type $(1, 1)$ with the constant $M_0$ and of weak type $(r, r)$ with the constant $M_1$, $1 < r < \infty$. Show that
+Prove a bound at the end point $1$. Let $\mu$ be $\sigma$-finite and $\nu(Y) < \infty$, and let $T$ be sublinear on $L^1(\mu) + L^r(\mu)$, of weak type $(1, 1)$ with the constant $M_0$ and of weak type $(r, r)$ with the constant $M_1$, $1 < r < \infty$. Show that
 $$ \int_Y |Tf| \, d\nu \le 2 \nu(Y) + 2 M_0 \int_X |f| \log^+ |f| \, d\mu + \frac{2 M_1^r}{r - 1} \int_X |f| \, d\mu . $$
 :::
 

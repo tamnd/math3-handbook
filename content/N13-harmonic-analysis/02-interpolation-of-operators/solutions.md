@@ -192,7 +192,7 @@ For $\alpha > 1$ let $g = f 1_{\{|f| > \alpha\}}$ and $h = f - g$. Then $g \in L
 $$ d_{Tf}(2\alpha) \le \frac{M_0}{\alpha} \int_{\{|f| > \alpha\}} |f| \, d\mu + \frac{M_1^r}{\alpha^r} \int_{\{|f| \le \alpha\}} |f|^r \, d\mu . $$
 We integrate over $\alpha > 1$ and use Tonelli's theorem. The first term gives $M_0 \int |f| \int_1^{\max(1, |f|)} \frac{d\alpha}{\alpha} \, d\mu = M_0 \int |f| \log^+ |f| \, d\mu$. The second term gives
 $$ M_1^r \int |f|^r \int_{\max(1, |f|)}^\infty \alpha^{-r} \, d\alpha \, d\mu = \frac{M_1^r}{r - 1} \int |f|^r \max(1, |f|)^{1 - r} \, d\mu \le \frac{M_1^r}{r - 1} \int |f| \, d\mu . $$
-For $|f| \ge 1$ the last integrand is $|f|$, and for $|f| < 1$ it is $|f|^r \le |f|$. Twice the sum of the two terms gives the claim. This is a bound of the kind that Zygmund's paper studies at the end point [@zygmund1956].
+For $|f| \ge 1$ the last integrand is $|f|$, and for $|f| < 1$ it is $|f|^r \le |f|$. Twice the sum of the two terms gives the claim. Zygmund's paper is about operators with two weak bounds of this kind [@zygmund1956].
 :::
 
 ::: solution exr:hip-hilbert-compute

@@ -8,7 +8,7 @@ The maximal function $M$ satisfies $\lVert Mf \rVert_\infty \le \lVert f \rVert_
 Let $T$ map a linear space $D$ of measurable functions on $X$ to the measurable functions on $Y$. $T$ is **sublinear** if $|T(f + g)| \le |Tf| + |Tg|$ and $|T(cf)| = |c| \, |Tf|$ almost everywhere, for all $f, g \in D$ and all scalars $c$.
 :::
 
-Every linear operator is sublinear, and so is a supremum $\sup_j |T_j f|$ of linear operators, if it is finite almost everywhere.
+Every linear operator is sublinear, and so is a supremum $\sup_j |T_j f|$ of countably many linear operators, if it is finite almost everywhere.
 
 ::: theorem thm:hip-marcinkiewicz (Marcinkiewicz interpolation theorem) {lean="none: new; the Carleson project has a version, but Mathlib does not"}
 Let $\mu$ and $\nu$ be $\sigma$-finite, let $1 \le p_0 \le q_0 \le \infty$ and $1 \le p_1 \le q_1 \le \infty$, and let $q_0 \ne q_1$. Let $T$ be a sublinear operator on $L^{p_0}(\mu) + L^{p_1}(\mu)$ that is of weak type $(p_0, q_0)$ with the constant $M_0$ and of weak type $(p_1, q_1)$ with the constant $M_1$. For $0 < \theta < 1$ let $p$ and $q$ be as in @eq:hip-theta. Then
@@ -35,17 +35,17 @@ $$ G_0(\alpha) = \int_{\{|f| > A\}} |f|^{p_0} \, d\mu \le A^{p_0 - p} , \qquad G
 The two bounds hold because $|f|^{p_j} \le A^{p_j - p} |f|^p$ on the set of $G_j$, and $\lVert f \rVert_p = 1$. So $g \in L^{p_0}$ and $h \in L^{p_1}$. From $|Tf| \le |Tg| + |Th|$ we get
 $$ d_{Tf}(2\alpha) \le d_{Tg}(\alpha) + d_{Th}(\alpha) . $$ {#eq:hip-split}
 
-*The case $q_0, q_1 < \infty$.* Then $p_1 < \infty$. The weak bounds give $d_{Tg}(\alpha) \le \alpha^{-q_0} G_0(\alpha)^{r_0}$ and $d_{Th}(\alpha) \le \alpha^{-q_1} G_1(\alpha)^{r_1}$. We need the first power of $G_j$. Since $r_j \ge 1$ and $G_j \le A^{p_j - p}$, we have $G_j^{r_j} \le A^{(p_j - p)(r_j - 1)} G_j$. Hence, by Tonelli's theorem,
-$$ \int_0^\infty \alpha^{q-1} d_{Tg}(\alpha) \, d\alpha \le \int_X |f|^{p_0} \int_{\{ \alpha : \, \alpha^\sigma < |f| \}} \alpha^{e_0 - 1} \, d\alpha \, d\mu , \qquad e_0 = q - q_0 + \sigma (p_0 - p)(r_0 - 1) . $$
-We want the result to be a multiple of $\int |f|^p \, d\mu = 1$. The inner integral is over $(0, |f|^{1/\sigma})$ if $\sigma > 0$, and over $(|f|^{1/\sigma}, \infty)$ if $\sigma < 0$. It equals $\frac{1}{|e_0|} |f|^{e_0/\sigma}$ if $e_0$ and $\sigma$ have the same sign. So we need $e_0 = \sigma (p - p_0)$, and this means $q - q_0 = \sigma r_0 (p - p_0)$. Then $e_0 = \frac{q - q_0}{r_0}$ has the sign of $\sigma$, and the integral is $\frac{r_0}{|q - q_0|}$. In the same way the integral with $d_{Th}$ is at most
+*The case $q_0, q_1 < \infty$.* Then $p_1 < \infty$. The weak bounds give $d_{Tg}(\alpha) \le \alpha^{-q_0} G_0(\alpha)^{r_0}$ and $d_{Th}(\alpha) \le \alpha^{-q_1} G_1(\alpha)^{r_1}$. So @eq:hip-split gives $d_{Tf}(2\alpha) \le \alpha^{-q_0} G_0(\alpha)^{r_0} + \alpha^{-q_1} G_1(\alpha)^{r_1}$. The functions $G_j$ are monotone in $\alpha$, so they are measurable. We need the first power of $G_j$. Since $r_j \ge 1$ and $G_j \le A^{p_j - p}$, we have $G_j^{r_j} \le A^{(p_j - p)(r_j - 1)} G_j$. Hence, by Tonelli's theorem,
+$$ \int_0^\infty \alpha^{q-1-q_0} G_0(\alpha)^{r_0} \, d\alpha \le \int_X |f|^{p_0} \int_{\{ \alpha : \, \alpha^\sigma < |f| \}} \alpha^{e_0 - 1} \, d\alpha \, d\mu , \qquad e_0 = q - q_0 + \sigma (p_0 - p)(r_0 - 1) . $$
+We want the result to be a multiple of $\int |f|^p \, d\mu = 1$. The inner integral is over $(0, |f|^{1/\sigma})$ if $\sigma > 0$, and over $(|f|^{1/\sigma}, \infty)$ if $\sigma < 0$. It equals $\frac{1}{|e_0|} |f|^{e_0/\sigma}$ if $e_0$ and $\sigma$ have the same sign. So we need $e_0 = \sigma (p - p_0)$, and this means $q - q_0 = \sigma r_0 (p - p_0)$. Then $e_0 = \frac{q - q_0}{r_0}$ has the sign of $\sigma$, and the integral is $\frac{r_0}{|q - q_0|}$. In the same way the integral with $G_1$ is at most
 $$ \int_X |f|^{p_1} \int_{\{ \alpha : \, \alpha^\sigma \ge |f| \}} \alpha^{e_1 - 1} \, d\alpha \, d\mu = \frac{r_1}{|q - q_1|} , \qquad \text{if} \quad q - q_1 = \sigma \, r_1 \, (p - p_1) . $$
 Both conditions on $\sigma$ say that
 $$ \sigma = \frac{q}{p} \cdot \frac{\frac{1}{q_j} - \frac1q}{\frac{1}{p_j} - \frac1p} \qquad (j = 0, 1) . $$ {#eq:hip-sigma}
-The two quotients are equal, because the three points $(\frac1p, \frac1q)$ and $(\frac{1}{p_j}, \frac{1}{q_j})$ lie on one line. So one $\sigma$ satisfies both, and $\sigma \ne 0$ since $q_0 \ne q_1$. By @eq:hip-layer and @eq:hip-split, $\lVert Tf \rVert_q^q \le 2^q q \big( \frac{r_0}{|q - q_0|} + \frac{r_1}{|q - q_1|} \big) = C^q$.
+The two quotients are equal, because the three points $(\frac1p, \frac1q)$ and $(\frac{1}{p_j}, \frac{1}{q_j})$ lie on one line. So one $\sigma$ satisfies both, and $\sigma \ne 0$ since $q_0 \ne q_1$. By @eq:hip-layer and the bound for $d_{Tf}(2\alpha)$, $\lVert Tf \rVert_q^q \le 2^q q \big( \frac{r_0}{|q - q_0|} + \frac{r_1}{|q - q_1|} \big) = C^q$.
 
-*The case $q_1 = \infty$.* We take $\sigma$ from @eq:hip-sigma again. For $j = 1$ it says $\sigma = \frac{p_1}{p_1 - p}$, and $\sigma = 1$ if $p_1 = \infty$. So $\lVert h \rVert_{p_1} \le A^{(p_1 - p)/p_1} = \alpha$ if $p_1 < \infty$, and $|h| \le A = \alpha$ if $p_1 = \infty$. Hence $|Th| \le \alpha$ almost everywhere, and $d_{Th}(\alpha) = 0$. The term with $d_{Tg}$ is as before, because $q_0 < \infty$.
+*The case $q_1 = \infty$.* We take $\sigma$ from @eq:hip-sigma again. For $j = 1$ it says $\sigma = \frac{p_1}{p_1 - p}$, and $\sigma = 1$ if $p_1 = \infty$. So $\lVert h \rVert_{p_1} \le A^{(p_1 - p)/p_1} = \alpha$ if $p_1 < \infty$, and $|h| \le A = \alpha$ if $p_1 = \infty$. Hence $|Th| \le \alpha$ almost everywhere, and $d_{Th}(\alpha) = 0$. The term with $G_0$ is as before, because $q_0 < \infty$.
 
-*The case $q_0 = \infty$.* Now @eq:hip-sigma for $j = 0$ says $\sigma = -\frac{p_0}{p - p_0}$, so $\lVert g \rVert_{p_0} \le A^{(p_0 - p)/p_0} = \alpha$ and $d_{Tg}(\alpha) = 0$. The term with $d_{Th}$ is as before, because $q_1 < \infty$ and so $p_1 < \infty$.
+*The case $q_0 = \infty$.* Now @eq:hip-sigma for $j = 0$ says $\sigma = -\frac{p_0}{p - p_0}$, so $\lVert g \rVert_{p_0} \le A^{(p_0 - p)/p_0} = \alpha$ and $d_{Tg}(\alpha) = 0$. The term with $G_1$ is as before, because $q_1 < \infty$ and so $p_1 < \infty$.
 :::
 
 This is the **Marcinkiewicz interpolation theorem**. It allows weak bounds, sublinear operators and real scalars. The price is the constant $C$ and the condition $p_j \le q_j$.

@@ -27,7 +27,7 @@ For $p = q = 2$ this is the usual power method for the matrix $A^* A$.
 Let $1 < p, q < \infty$, and let $\lVert A \rVert$ be the norm of $A \ne 0$ from $\ell^p$ to $\ell^q$.
 
 1. The values $\lVert Ax \rVert_q$ never fall from one step to the next, and none is above $\lVert A \rVert$.
-2. Let $A$ have entries at least $0$, and let $p \ge q$. If a vector $x$ with entries $x_j > 0$ and $\lVert x \rVert_p = 1$ satisfies $A^{T} (Ax)^{q-1} = \lambda^q x^{p-1}$, with powers taken entry by entry, then $\lVert A \rVert = \lambda$.
+2. Let $A$ have entries at least $0$, and let $p \ge q$. If a vector $x$ with entries $x_j > 0$ and $\lVert x \rVert_p = 1$ satisfies $A^{T} (Ax)^{q-1} = \lambda^q x^{p-1}$ with $\lambda > 0$, and with powers taken entry by entry, then $\lVert A \rVert = \lambda$.
 3. If all entries of $A$ are positive and $p \ge q$, then the values converge to $\lVert A \rVert$ from each start with entries at least $0$.
 :::
 

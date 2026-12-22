@@ -2,7 +2,7 @@
 title: The three lines theorem
 ---
 
-Let $S = \{ z \in \mathbb{C} : 0 \le \operatorname{Re} z \le 1 \}$, a closed strip. The maximum modulus principle bounds an analytic function on a bounded region by its values on the boundary. The strip is not bounded, so the next proof multiplies the function by a factor that tends to $0$ at infinity.
+Let $S = \{ z \in \mathbb{C} : 0 \le \operatorname{Re} z \le 1 \}$, a closed strip. With a measure, as in $S(\mu)$ and $S(\nu)$, the letter still means the simple functions. The maximum modulus principle bounds an analytic function on a bounded region by its values on the boundary. The strip is not bounded, so the next proof multiplies the function by a factor that tends to $0$ at infinity.
 
 ::: theorem thm:hip-three-lines (Three lines theorem)
 Let $F$ be continuous and bounded on $S$ and holomorphic inside $S$. For $0 \le x \le 1$ let $M_x = \sup_{y \in \mathbb{R}} |F(x + iy)|$. Then
@@ -38,18 +38,18 @@ $$ |F(x + iy)| = \exp\big( e^{-\pi y} \sin \pi x \big) . $$ {#eq:hip-bad-growth}
 On the two sides of the strip $|F| = 1$. On the line $x = \frac12$ its size is $\exp(e^{\pi |y|})$ for $y < 0$.
 
 ::: proposition prop:hip-growth (Three lines with growth) {lean="none: Mathlib has the bounded case, and its Phragmen-Lindelof file has a strip version with other hypotheses"}
-Let $F$ be continuous on $S$ and holomorphic inside $S$. Suppose that there are constants $A < \infty$ and $a < \pi$ with
+Let $F$ be continuous on $S$ and holomorphic inside $S$. Suppose that there are constants $A \ge 0$ and $0 \le a < \pi$ with
 $$ |F(x + iy)| \le \exp\big( A e^{a |y|} \big) \qquad (0 \le x \le 1, \ y \in \mathbb{R}) . $$ {#eq:hip-growth}
 If $|F| \le M_0$ on $\operatorname{Re} z = 0$ and $|F| \le M_1$ on $\operatorname{Re} z = 1$, then @eq:hip-three-lines holds.
 :::
 
 ::: proof
-Let $G$ be as in the last proof. It satisfies @eq:hip-growth with another $A$. Let $a < b < \pi$ with $b > 0$, and put $G_\varepsilon(z) = G(z) \exp\big( {-2\varepsilon} \cos( b (z - \frac12) ) \big)$. The real part of $\cos(b(z - \frac12))$ is $\cos(b(x - \frac12)) \cosh(by) \ge \cos(\frac b2) \cosh(by)$, and $c = \cos \frac b2 > 0$ because $b < \pi$. So
+Let $G$ be as in the last proof. It satisfies @eq:hip-growth with another $A$. Let $a < b < \pi$, and put $G_\varepsilon(z) = G(z) \exp\big( {-2\varepsilon} \cos( b (z - \frac12) ) \big)$. The real part of $\cos(b(z - \frac12))$ is $\cos(b(x - \frac12)) \cosh(by) \ge \cos(\frac b2) \cosh(by)$, and $c = \cos \frac b2 > 0$ because $b < \pi$. So
 $$ |G_\varepsilon(x + iy)| \le |G(x + iy)| \, e^{-2\varepsilon c \cosh(by)} \le \exp\big( A e^{a|y|} - \varepsilon c \, e^{b|y|} \big) . $$
 The right side tends to $0$ as $|y| \to \infty$, since $b > a$, and $|G_\varepsilon| \le |G| \le 1$ on the two sides of the strip. As before, the maximum principle gives $|G_\varepsilon| \le 1$ on $S$, and $\varepsilon \to 0$ gives $|G| \le 1$.
 :::
 
-The function of @eq:hip-bad-growth has $a = \pi$, so $a < \pi$ cannot be weakened to $a \le \pi$. The map $z \mapsto e^{i\theta z}$ takes the strip to a sector of the angle $\theta$. There the condition becomes that of @prop:uncp-phragmen-lindelof.
+The function of @eq:hip-bad-growth has $a = \pi$, so $a < \pi$ cannot be weakened to $a \le \pi$. The map $z \mapsto e^{i\theta z}$ takes the strip to a sector of the angle $\theta$. At infinity the condition becomes that of @prop:uncp-phragmen-lindelof.
 
 ::: check chk:hip-three-lines
 1. Let $F(z) = \frac{1}{1 + z}$. Find $M_x$, and check that $\log M_x$ is convex.

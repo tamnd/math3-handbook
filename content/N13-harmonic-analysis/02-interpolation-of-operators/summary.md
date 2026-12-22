@@ -8,7 +8,7 @@ title: Summary
 - The Schur test bounds an operator by its kernel and two weights (@prop:hip-schur), and it gives the exact norm for $\frac{1}{x + y}$ (@prop:hip-hilbert-kernel).
 - A sublinear operator with weak bounds at two points with $p_j \le q_j$ and $q_0 \ne q_1$ has strong bounds between them (@thm:hip-marcinkiewicz).
 - The rearrangement $f^*$ has the same distribution function as $f$, and $t^{1/p} f^*(t)$ defines the Lorentz spaces (@def:hip-rearrangement, @def:hip-lorentz).
-- For a linear operator, weak bounds on indicator functions are enough if $p \le q$ and $q_j > 1$ (@thm:hip-restricted).
+- For a linear operator, weak bounds on indicator functions are enough if $p_0 \ne p_1$, $q_0 \ne q_1$, $q_j > 1$ and $p \le q$ (@thm:hip-restricted).
 - Fractional integration maps $L^p$ to $L^q$ for $\frac1q = \frac1p - \frac an$ and $1 < p < \frac na$ (@thm:hip-hls).
 - Riesz-Thorin also holds for an analytic family $T_z$ (@thm:hip-stein).
 - The power method gives lower bounds for the norm of a matrix, and the norm itself if the entries are positive and $p \ge q$ (@alg:hip-norm, @prop:hip-power).

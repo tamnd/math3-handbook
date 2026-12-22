@@ -46,7 +46,7 @@ Choose simple functions $s_n$ with $|s_n| \le |f|$ and $s_n \to f$, uniformly on
 $$ \lVert T f \rVert_q \le \liminf_n \lVert T s_n \rVert_q \le M_0^{1-\theta} M_1^{\theta} \liminf_n \lVert s_n \rVert_p \le M_0^{1-\theta} M_1^{\theta} \lVert f \rVert_p . $$
 :::
 
-By the **Riesz-Thorin theorem** the type diagram of a linear operator is convex, and the logarithm of the norm is a convex function on it.
+By the **Riesz-Thorin theorem** the type diagram of a linear operator on $S(\mu)$ is convex if $\nu$ is $\sigma$-finite, and the logarithm of the norm is a convex function on it.
 
 ::: remark rem:hip-extension (Operators on simple functions)
 If $T$ is defined only on $S(\mu)$, with the two bounds there, the proof gives @eq:hip-riesz-thorin on $S(\mu)$. For $p < \infty$ this space is dense in $L^p(\mu)$, so $T$ has exactly one extension to a bounded operator $L^p(\mu) \to L^q(\nu)$. A second such extension, on $L^r(\mu)$ with $r < \infty$, agrees with it on $L^p \cap L^r$, because the functions $s_n$ of the last step converge to $f$ in both norms.
@@ -54,7 +54,7 @@ If $T$ is defined only on $S(\mu)$, with the two bounds there, the proof gives @
 
 ## The Hausdorff-Young inequality
 
-Here is the proof that N8 left out at @thm:plch-hausdorff-young.
+Here is the proof that N8 left out at @thm:plch-hausdorff-young. We write $\mathcal{F} f = \hat f$ for the transform of N8.
 
 ::: corollary cor:hip-hausdorff-young (Hausdorff-Young inequality) {lean="none: Mathlib has the transform on L1 and on L2, but not this inequality"}
 Let $1 \le p \le 2$ and $f \in L^p(\mathbb{R}^n)$. Then $\lVert \mathcal{F} f \rVert_{p'} \le \lVert f \rVert_p$.

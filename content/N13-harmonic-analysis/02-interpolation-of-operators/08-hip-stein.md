@@ -5,7 +5,7 @@ title: Operators that depend on $z$
 In the proof of @thm:hip-riesz-thorin the functions $f_z$ and $h_z$ moved with $z$, and $T$ did not. Stein saw that $T$ may also depend analytically on $z$.
 
 ::: definition def:hip-analytic-family (Analytic family) {lean="none: Mathlib has no families of operators on simple functions"}
-For each $z$ in the strip $S$ let $T_z$ be a linear map from $S(\mu)$ to the functions on $Y$ that are integrable over each set of finite measure. The maps $T_z$ form an **analytic family of operators** of admissible growth if for all $f \in S(\mu)$ and $h \in S(\nu)$ the function $H(z) = \int_Y (T_z f) \, h \, d\nu$ is continuous on $S$ and holomorphic inside $S$, and $|H(z)| \le \exp( A e^{a |\operatorname{Im} z|} )$. The constants $A < \infty$ and $a < \pi$ may depend on $f$ and $h$.
+For each $z$ in the strip $S$ let $T_z$ be a linear map from $S(\mu)$ to the functions on $Y$ that are integrable over each set of finite measure. The maps $T_z$ form an **analytic family of operators** of admissible growth if for all $f \in S(\mu)$ and $h \in S(\nu)$ the function $H(z) = \int_Y (T_z f) \, h \, d\nu$ is continuous on $S$ and holomorphic inside $S$, and $|H(z)| \le \exp( A e^{a |\operatorname{Im} z|} )$. The constants $A \ge 0$ and $0 \le a < \pi$ may depend on $f$ and $h$.
 :::
 
 The growth condition is that of @prop:hip-growth.
@@ -40,7 +40,7 @@ This is the **Stein interpolation theorem**. The factor is at most $e^{c/2}$.
 ::: example ex:hip-bessel (Powers of a multiplier)
 On $\mathbb{R}$ let $T_z f$ be the function with the transform $(1 + \xi^2)^{-z} \hat f(\xi)$. For $f, h \in S(\mu)$ Plancherel's theorem gives $\int (T_z f) \overline{h} \, dx = \int (1 + \xi^2)^{-z} \hat f \, \overline{\hat h} \, d\xi$. This function of $z$ is bounded by $\lVert f \rVert_2 \lVert h \rVert_2$ on $S$, it is continuous by dominated convergence, and it is holomorphic inside $S$ by Fubini's theorem and @thm:cif-morera.
 
-For $\operatorname{Re} z = 0$ the multiplier has modulus $1$, so $\lVert T_{iy} f \rVert_2 = \lVert f \rVert_2$. For $\operatorname{Re} z = 1$ the function $T_{1+iy} f$ is the convolution of $f$ with a function that is at most $\int \frac{d\xi}{1 + \xi^2} = \pi$. So $\lVert T_{1+iy} f \rVert_\infty \le \pi \lVert f \rVert_1$. With $c = 0$ the theorem gives $\lVert T_\theta f \rVert_{p'} \le \pi^\theta \lVert f \rVert_p$ for $\frac1p = \frac{1 + \theta}{2}$. For $\theta = \frac12$ the norm from $L^{4/3}$ to $L^4$ is at most $\sqrt\pi = 1.7725$.
+For $\operatorname{Re} z = 0$ the multiplier has modulus $1$, so $\lVert T_{iy} f \rVert_2 = \lVert f \rVert_2$. For $\operatorname{Re} z = 1$ the function $T_{1+iy} f$ is the convolution of $f$ with a function whose modulus is at most $\int \frac{d\xi}{1 + \xi^2} = \pi$. So $\lVert T_{1+iy} f \rVert_\infty \le \pi \lVert f \rVert_1$. With $c = 0$ the theorem gives $\lVert T_\theta f \rVert_{p'} \le \pi^\theta \lVert f \rVert_p$ for $\frac1p = \frac{1 + \theta}{2}$. For $\theta = \frac12$ the norm from $L^{4/3}$ to $L^4$ is at most $\sqrt\pi = 1.7725$.
 :::
 
 ::: check chk:hip-stein

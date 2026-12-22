@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-W. H. Young bounded Fourier coefficients for the exponents $p' = 4, 6, \dots$ [@young1912], by a convolution: $\lVert \hat f \rVert_4^2 = \lVert f * f \rVert_2 \le \lVert f \rVert_{4/3}^2$. Hausdorff treated all $p' \ge 2$ [@hausdorff1923]. M. Riesz proved the convexity of the logarithm of the norm in 1926, for real bilinear forms and exponents with $p_j \le q_j$ [@rieszm1926]. His student Thorin found the proof with the three lines theorem, and the full square, in the thesis of 1948 [@thorin1948].
+W. H. Young bounded Fourier coefficients for the exponents $p' = 4, 6, \dots$ [@young1912], by a convolution: $\lVert \hat f \rVert_4^2 = \lVert f * f \rVert_2 \le \lVert f \rVert_{4/3}^2$. Hausdorff treated all $p' \ge 2$ [@hausdorff1923]. M. Riesz proved the convexity of the logarithm of the norm in 1926, for bilinear forms and exponents with $p_j \le q_j$ [@rieszm1926]. His student Thorin extended the theorem to complex scalars and the full square in 1939 [@thorin1939]. His thesis of 1948 has the proof by analytic functions in a strip, and more general theorems [@thorin1948].
 
-Marcinkiewicz announced his theorem in a note of two pages in 1939 [@marcinkiewicz1939]. He died in the war, and Zygmund published the proofs in 1956 [@zygmund1956]. Stein's theorem on analytic families is from the same year [@stein1956]. Stein and Weiss proved the theorem on indicator functions in 1959 [@steinweiss1959], and Hunt studied the spaces $L^{p,q}$ [@hunt1966].
+Marcinkiewicz announced his theorem in a note of two pages in 1939 [@marcinkiewicz1939]. He died in the war, and Zygmund published the proofs in 1956 [@zygmund1956]. Stein's theorem on analytic families is from the same year [@stein1956]. Stein and Weiss proved the theorem on indicator functions in 1959 [@steinweiss1959], and Hunt studied the spaces $L^{p,q}$ [@hunt1966]. Lorentz had introduced spaces of this kind in 1950 [@lorentz1950].
 
-Hardy and Littlewood treated fractional integrals on the line in 1928 [@hardylittlewood1928], and Sobolev treated $\mathbb{R}^n$ in 1938 [@sobolev1938]. The proof here is Hedberg's [@hedberg1972]. Beckner found the best constant of the Hausdorff-Young inequality [@beckner1975].
+Hardy and Littlewood treated fractional integrals on the line in 1928 [@hardylittlewood1928], and Sobolev treated $\mathbb{R}^n$ in 1938 [@sobolev1938]. The proof here is Hedberg's [@hedberg1972]. Babenko found the best constant of the Hausdorff-Young inequality for $p' = 4, 6, \dots$ in 1961 [@babenko1961], and Beckner found it for all $p$ [@beckner1975].
 
 ## Where it goes
 

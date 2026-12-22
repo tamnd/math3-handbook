@@ -63,7 +63,7 @@ This is the case $q_2 = \infty$. For $q_2 < \infty$ we write $(t^{1/p} f^*)^{q_2
 3. By part 3 of @prop:hip-rearrangement, $(f + g)^*(t) \le f^*(\frac t2) + g^*(\frac t2)$. We use Minkowski's inequality in $L^q(\frac{dt}{t})$ and substitute $t = 2s$, which gives the factor $2^{1/p}$.
 :::
 
-Part 3 has an extra factor, so $\lVert \cdot \rVert_{p,q}$ is only a quasi-norm. The next proof avoids infinite sums in $L^{p,q}$.
+Part 3 has an extra factor. For $1 \le q \le p$ the triangle inequality holds without it, but for $q > p$ it can fail. So in general $\lVert \cdot \rVert_{p,q}$ is only a quasi-norm. The next proof avoids infinite sums in $L^{p,q}$.
 
 ::: example ex:hip-lorentz (A power that is only in weak $L^p$)
 On $\mathbb{R}^n$ let $f(x) = |x|^{-n/p}$. Then $\{ |f| > \alpha \}$ is the ball of radius $\alpha^{-p/n}$, so $d_f(\alpha) = \omega_n \alpha^{-p}$ and $f^*(t) = (\omega_n / t)^{1/p}$. So $t^{1/p} f^*(t) = \omega_n^{1/p}$, and $f$ is in weak $L^p$. But it is in no $L^{p,q}$ with $q < \infty$, because $\int_0^\infty \frac{dt}{t} = \infty$.
