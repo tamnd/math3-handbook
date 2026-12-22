@@ -62,5 +62,5 @@ For the second eigenvalue the disc is not the best shape. Two equal discs with t
 1. Test @eq:eei-hadamard on the interval $(0, l)$ with $V(x) = x$ and $\varphi = \sqrt{2/l} \, \sin \frac{\pi x}{l}$.
 2. In the unit square the right side moves outward with the speed $1$. Find the rate of change of $\lambda_1$ from @eq:eei-hadamard, and compare with $\pi^2 (1 + \frac{1}{(1 + t)^2})$.
 3. Why can @eq:eei-hadamard fail for the eigenvalue $\lambda_2 = \lambda_3$ of a square?
-4. Which bound does @eq:eei-volume give for $\lambda_k$ in dimension $1$ and $k = 1$? Compare with the true value.
+4. Which bound does @eq:eei-volume give for $\lambda_1$ in dimension $1$? Compare with the true value.
 :::

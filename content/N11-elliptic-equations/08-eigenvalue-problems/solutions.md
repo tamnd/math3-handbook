@@ -27,7 +27,7 @@ title: Solutions
 ::: answer chk:eei-principal
 1. $\pi^2 + 4$ again. The map $x \mapsto 1 - x$ changes the sign of $u'$ and of $b$, and the drift pushes the ink against the other wall.
 2. In the claim about too large factors. It excludes that $u_R$ is a fixed point of $S$ itself. Without it we could not say that $\lVert u_R \rVert = R$.
-3. $\lambda_1$ becomes $\lambda_1 + c$, and $\varphi_1$ stays.
+3. $\lambda_1$ becomes $\lambda_1 + \beta$, and $\varphi_1$ stays.
 4. By part 3 of @thm:eei-principal $0$ is not an eigenvalue. So @cor:esc-fredholm gives exactly one solution. If $f \ge 0$, then $L(-u) \le 0$ and $-u = 0$ on $\partial U$, and @thm:eei-maximum gives $-u \le 0$.
 5. No. For a symmetric operator $w = \varphi_2$ has $\frac{Lw}{w} = \lambda_2 > \lambda_1$ at all these points.
 :::
@@ -148,7 +148,7 @@ In $U$ we have $0 < l_i < h$, so $v > 0$, and $v = 0$ on $\partial U$. Part 1 wi
 :::
 
 ::: solution exr:eei-translation
-1. For $V = e$ the sets $U_t$ are translates of $U$, so $\lambda(t)$ is constant. Hence $\int_{\partial U} (\partial_\nu \varphi)^2 \, \nu \cdot e \, dS = 0$ for each $e$, which means $\int_{\partial U} (\partial_\nu \varphi)^2 \, \nu \, dS = 0$. For $V = (-y, x)$ the map $x \mapsto x + tV$ is a rotation times $\sqrt{1 + t^2}$. So $\lambda(t) = \frac{\lambda}{1 + t^2}$ has the derivative $0$, and
+1. For $V = e$ the sets $U_t$ are translates of $U$, so $\lambda(t)$ is constant. Hence $\int_{\partial U} (\partial_\nu \varphi)^2 \, \nu \cdot e \, dS = 0$ for each $e$, which means $\int_{\partial U} (\partial_\nu \varphi)^2 \, \nu \, dS = 0$. For $V = (-y, x)$ the map $x \mapsto x + tV$ is a rotation times $\sqrt{1 + t^2}$. So $\lambda(t) = \frac{\lambda}{1 + t^2}$ has the derivative $0$ at $t = 0$, and
 $$ \int_{\partial U} (\partial_\nu \varphi)^2 \, (x \nu_2 - y \nu_1) \, dS = 0 . $$
 2. Let $X = (e \cdot \nabla u) \nabla u - \frac12 |\nabla u|^2 e + F(u) e$. Then
 $$ \operatorname{div} X = \nabla (e \cdot \nabla u) \cdot \nabla u + (e \cdot \nabla u) \Delta u - \tfrac12 \, e \cdot \nabla |\nabla u|^2 + f(u) \, e \cdot \nabla u = 0 , $$
@@ -194,7 +194,7 @@ $$ \frac{d}{dt} E_R(u^t) = \int_{B_R} \big( \nabla u^t \cdot \nabla \partial_t u
 $$ E_R(u) \le E_R(u^T) + C \int_{\partial B_R} \int_0^T \partial_t u^t \, dt \, dS = E_R(u^T) + C \int_{\partial B_R} (u^T - u) \, dS . $$
 The last term is at most $C' R^2$. We show $E_R(u^T) \to 0$ for $T \to \infty$ and fixed $R$. The continuous functions $z = 1 - u^T$ decrease to $0$, so by Dini's theorem they converge uniformly on $\bar B_{R+1}$. They satisfy $-\Delta z = -u^T (1 + u^T) \, z$, and the right side goes to $0$ uniformly too. By @thm:ecz-interior and @thm:esm-embedding with $p > 3$ also $\nabla z \to 0$ uniformly on $\bar B_R$.
 3. Let $\varphi = \partial_3 u$ and $\sigma = \partial_i u / \partial_3 u$ for $i = 1, 2$. As in the proof of @thm:eei-de-giorgi-plane, $\operatorname{div}(\varphi^2 \nabla \sigma) = 0$. Here $\int_{B_R} \varphi^2 \sigma^2 \le \int_{B_R} |\nabla u|^2 \le 2 E_R(u) \le C R^2$. By the lemma both quotients are constant. So $\nabla u$ has a constant direction, and the level sets are planes.
-4. Without the condition the limits of $u(x', x_3)$ for $x_3 \to \pm\infty$ are functions of $x' \in \mathbb{R}^2$. They solve the same equation, and they are stable, because $u$ is stable. In the plane every stable bounded solution depends on one variable: stability gives a positive solution $\varphi$ of the linear equation, which replaces $\partial_y u$ in the proof of the theorem. So the upper limit is $\pm 1$ or a profile. Its energy in a cylinder of radius and height $R$ is at most $C R^2$. Then the argument of part 2 works with this limit instead of $1$.
+4. Without the condition the limits of $u(x', x_3)$ for $x_3 \to \pm\infty$ are functions of $x' \in \mathbb{R}^2$. They solve the same equation, and they are stable, because $u$ is stable. In the plane every stable bounded solution depends on one variable: stability gives a positive solution $\varphi$ of the linear equation, which replaces $\partial_y u$ in the proof of the theorem. So the limit for $x_3 \to +\infty$ is $\pm 1$ or a profile. Its energy in a cylinder of radius and height $R$ is at most $C R^2$. Then the argument of part 2 works with this limit instead of $1$.
 :::
 
 ::: solution exr:eei-compute-nodal

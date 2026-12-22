@@ -36,7 +36,7 @@ For $n \ge 3$ the function $v = |x|^{-(n-2)/2}$ satisfies $-\Delta v = \frac{(n-
 $$ \int |\nabla \xi|^2 \, dx \ge \frac{(n-2)^2}{4} \int \frac{\xi^2}{|x|^2} \, dx \qquad \text{for all } \xi \in C_c^\infty(\mathbb{R}^n \setminus \{0\}) . $$ {#eq:eei-hardy}
 This is Hardy's inequality. The constant is the best one: for $\xi = |x|^{-(n-2)/2} \, \psi(\log |x|)$ the quotient of the two integrals is $\frac{(n-2)^2}{4} + \int \psi'^2 / \int \psi^2$, and the last fraction is as small as we like.
 
-Now let $u = -2 \log |x|$. It satisfies $-\Delta u = \frac{2(n-2)}{|x|^2} = f(u)$ with $f(s) = 2(n-2) e^s$, and $f'(u) = f(u)$. So $u$ is stable exactly if $2(n-2) \le \frac{(n-2)^2}{4}$, which means $n \ge 10$. An unbounded function can be stable, but only in high dimensions.
+Now let $u = -2 \log |x|$. It satisfies $-\Delta u = \frac{2(n-2)}{|x|^2} = f(u)$ with $f(s) = 2(n-2) e^s$, and $f'(u) = f(u)$. So $u$ is stable exactly if $2(n-2) \le \frac{(n-2)^2}{4}$, which means $n \ge 10$. This unbounded solution is stable, but only in high dimensions.
 :::
 
 This example is a limit for what can be true. Let $U$ be bounded with a smooth boundary, and let $f \ge 0$ be increasing and convex with $f(s)/s \to \infty$. Cabré, Figalli, Ros-Oton and Serra proved in 2020 that stable solutions of class $C^2$ on $\bar U$ with $u = 0$ on $\partial U$ have a bound that depends only on $U$ and $f$, if $n \le 9$ [@cabre2020]. We do not prove this.
