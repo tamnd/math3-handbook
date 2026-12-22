@@ -6,7 +6,7 @@ Each running surface of Chapter 1 comes with a map to $\mathbb{P}^1$. This secti
 
 ## Powers on the sphere
 
-Let $n \ge 1$ and let $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ be $f(z) = z^n$, with $f(\infty) = \infty$. In the chart $u = 1/z$ at $\infty$ the map is again $u \mapsto u^n$, so $f$ is holomorphic. A point $w \ne 0, \infty$ has the $n$ preimages $a, a \zeta, \dots, a \zeta^{n-1}$, where $a^n = w$ and $\zeta = e^{2 \pi i / n}$. The points $0$ and $\infty$ have one preimage each. When $w$ runs once round the circle $|w| = r$ in the positive sense, the preimage $a = r^{1/n} e^{i t / n}$ runs from $a$ to $a \zeta$. So a loop round $0$ moves each preimage to the next, as in @fig:brc-opening for $n = 3$.
+Let $n \ge 1$ and let $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ be $f(z) = z^n$, with $f(\infty) = \infty$. In the chart $u = 1/z$ at $\infty$ the map is again $u \mapsto u^n$, so $f$ is holomorphic. A point $w \ne 0, \infty$ has the $n$ preimages $a, a \zeta, \dots, a \zeta^{n-1}$, where $a^n = w$ and $\zeta = e^{2 \pi i / n}$. The points $0$ and $\infty$ have one preimage each. When $w = r e^{i t}$ runs once round the circle $|w| = r$, for $t$ from $0$ to $2 \pi$, the preimage $r^{1/n} e^{i t / n}$ runs from $r^{1/n}$ to $r^{1/n} \zeta$. So a loop round $0$ moves each preimage to the next, as in @fig:brc-opening for $n = 3$.
 
 ## The hyperelliptic surface of genus two
 

@@ -124,7 +124,7 @@ Follow the proof of @thm:brc-hurwitz-bound. Every case except $h = 0$, $r = 3$, 
 ::: solution exr:brc-hurwitz1891
 1. A local monodromy at a branch point is not $1$, so in $S_2$ it is $(1 \, 2)$. The product $(1 \, 2)^{|B|}$ is $1$ exactly when $|B|$ is even, and then the list is transitive when $B$ is not empty. Conjugation in $S_2$ is trivial, so the covering is unique. Its genus is $|B|/2 - 1$.
 2. Choose $\tau_1, \tau_2, \tau_3$ among the $3$ transpositions in $27$ ways. Then $\tau_4 = (\tau_1 \tau_2 \tau_3)^{-1}$ is odd, so it is a transposition. The list is transitive unless all four are equal, which happens in $3$ lists, so $24$ lists are transitive. They generate $S_3$, whose centralizer in $S_3$ is trivial, so $S_3$ acts freely on them by conjugation, and there are $24 / 6 = 4$ classes, so $4$ coverings.
-3. $2g - 2 = 3 (-2) + 4$, so $g = 1$.
+3. $2g - 2 = 3 (-2) + 4 = -2$, so $g = 0$.
 :::
 
 ::: solution exr:brc-macbeath1965
