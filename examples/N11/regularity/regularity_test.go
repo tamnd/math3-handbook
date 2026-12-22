@@ -105,3 +105,20 @@ func TestGraded(t *testing.T) {
 		t.Errorf("smallest angle %.3f", smallest)
 	}
 }
+
+// With the grading g the order in the energy norm is min(1, 2g/3), as long as
+// this is not close to 1.
+func TestGrading(t *testing.T) {
+	const g = 1.25
+	u, grad := Corner()
+	var e float64
+	for _, n := range []int{4, 8, 16, 32} {
+		m := Graded(fem.Corner(n), g)
+		_, b := Errors(m, Harmonic(m, u), u, grad)
+		t.Logf("n=%d energy %.5f (%.3f)", n, b, order(e, b))
+		if n == 32 {
+			near(t, "order in energy", order(e, b), 2*g/3, 0.05)
+		}
+		e = b
+	}
+}
