@@ -48,14 +48,14 @@ Cho $X$ là một đa tạp tựa xạ ảnh bất khả quy.
 $$ \{ Z \subseteq X \text{ bất khả quy, đóng}, \ Z \cap U \ne \emptyset \} \longrightarrow \{ W \subseteq U \text{ bất khả quy, đóng} \} , $$ {#eq:vdim-open-chains}
 và nó giữ các bao hàm theo cả hai chiều.
 
-*Trường hợp tổng quát.* Xét một xích @eq:vdim-chain trong $X$, và chọn một tập mở afin $U$ chứa một điểm của $Z_0$. Mọi $Z_i$ gặp $U$, nên các $Z_i \cap U$ lập thành một xích có cùng độ dài trong $U$. Nếu không thể thêm gì vào xích thứ nhất thì không thể thêm gì vào xích thứ hai. Theo trường hợp afin độ dài nhiều nhất là $\operatorname{trdeg}_k k(U)$, với đẳng thức nếu không thể thêm gì. Mà $k(U) = k(X)$ theo Chương 3. Điều này chứng minh 1 và 2. Phần 3 suy ra từ 1, vì các tập con mở và các đa tạp song hữu tỉ có cùng trường hàm.
+*Trường hợp tổng quát.* Xét một xích @eq:vdim-chain trong $X$, và chọn một tập mở afin $U$ chứa một điểm của $Z_0$ (@prop:mrat-affine-basis). Mọi $Z_i$ gặp $U$, nên các $Z_i \cap U$ lập thành một xích có cùng độ dài trong $U$. Nếu không thể thêm gì vào xích thứ nhất thì không thể thêm gì vào xích thứ hai. Theo trường hợp afin độ dài nhiều nhất là $\operatorname{trdeg}_k k(U)$, với đẳng thức nếu không thể thêm gì. Mà $k(U) = k(X)$ (@prop:mrat-function-field). Điều này chứng minh 1 và 2. Phần 3 suy ra từ 1, vì các tập con mở và các đa tạp song hữu tỉ có cùng trường hàm (@cor:mrat-birational).
 :::
 
 Bậc siêu việt là số lớn nhất các hàm độc lập đại số. Vậy số chiều là số các tọa độ có thể chuyển động tự do.
 
 ::: example ex:vdim-first-dimensions (Những số chiều đầu tiên)
 1. Ta có $k(\mathbb{A}^n) = k(\mathbb{P}^n) = k(x_1, \dots, x_n)$, nên $\mathbb{A}^n$ và $\mathbb{P}^n$ có số chiều $n$. Một không gian con tuyến tính $\mathbb{P}(W)$ với $\dim W = d + 1$ đẳng cấu với $\mathbb{P}^d$ và có số chiều $d$.
-2. Đường bậc ba xoắn đẳng cấu với $\mathbb{P}^1$, nên nó là một đường cong.
+2. Đường bậc ba xoắn đẳng cấu với $\mathbb{P}^1$ (@prop:mrat-veronese), nên nó là một đường cong.
 3. Nhóm $\mathrm{GL}_n(k)$ là một tập con mở khác rỗng của $\mathbb{A}^{n^2}$, nên số chiều của nó là $n^2$.
 4. Đa tạp $V(xz, yz)$ có các thành phần có số chiều $2$ và $1$. Vậy số chiều của nó là $2$, và nó không có số chiều thuần. Tập con mở $z \ne 0$ của nó có số chiều $1$.
 :::

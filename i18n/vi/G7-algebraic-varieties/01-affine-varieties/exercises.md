@@ -131,3 +131,10 @@ example (k : Type*) [Field k] :
   sorry
 ```
 :::
+
+## Cùng trao đổi
+
+- Giải thích cho một người bạn vì sao hình thực của một đường cong có thể giấu đi các điểm.
+- Thảo luận: hai tập con mở khác rỗng của một đường thẳng luôn gặp nhau. Những thói quen nào từ $\mathbb{R}^n$ không còn đúng ở đây?
+- Dạy lại ý chính: làm sao một vành các hàm có thể biết hình dạng của một đa tạp?
+- Dự án: chọn một đường cong phẳng được tham số hóa. Đếm các điểm của nó trên $\mathbb{F}_7$ từ phương trình và từ tham số, và giải thích mỗi sự khác nhau.

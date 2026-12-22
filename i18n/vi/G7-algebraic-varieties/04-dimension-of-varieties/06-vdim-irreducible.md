@@ -17,7 +17,7 @@ Thớ của phép chiếu thứ hai trên $a$ là chính siêu phẳng đó, m�
 :::
 
 ::: theorem thm:vdim-irreducible (Bất khả quy nhờ các thớ)
-Cho $\varphi : X \to Y$ là một cấu xạ toàn ánh của các đa tạp tựa xạ ảnh chuyển các tập đóng thành các tập đóng, chẳng hạn với $X$ xạ ảnh. Giả sử rằng $Y$ bất khả quy và mọi thớ của $\varphi$ bất khả quy và có cùng số chiều $e$. Khi đó $X$ bất khả quy, và $\dim X = \dim Y + e$.
+Cho $\varphi : X \to Y$ là một cấu xạ toàn ánh của các đa tạp tựa xạ ảnh chuyển các tập đóng thành các tập đóng, chẳng hạn với $X$ xạ ảnh (@cor:mrat-image). Giả sử rằng $Y$ bất khả quy và mọi thớ của $\varphi$ bất khả quy và có cùng số chiều $e$. Khi đó $X$ bất khả quy, và $\dim X = \dim Y + e$.
 :::
 
 ::: proof
@@ -65,7 +65,7 @@ là một đẳng cấu của các đa tạp. Cho $BC = A$. Các cột của $B$
 Các ma trận có hạng đúng bằng $r$ lập thành một tập con mở khác rỗng của $M_r$. Trên các điểm của nó các thớ của $\mu$ có số chiều $\dim \mathrm{GL}_r(k) = r^2$. Theo phần 2 của @thm:vdim-fibres số này là $mr + rn - \dim M_r$. Vậy $\dim M_r = r(m + n - r)$, và $mn - r(m + n - r) = (m - r)(n - r)$.
 :::
 
-Số các định thức con cỡ $(r + 1) \times (r + 1)$ thường lớn hơn đối chiều rất nhiều. Với các ma trận $2 \times 3$ có hạng nhiều nhất là $1$ có ba định thức con, và đối chiều là $2$. Đa tạp xạ ảnh có nón là $M_1(2, 3)$ là đa tạp Segre $\mathbb{P}^1 \times \mathbb{P}^2 \subseteq \mathbb{P}^5$ (Chương 3). Số chiều của nó là $3 = 4 - 1$, phù hợp với @lem:vdim-cone.
+Số các định thức con cỡ $(r + 1) \times (r + 1)$ thường lớn hơn đối chiều rất nhiều. Với các ma trận $2 \times 3$ có hạng nhiều nhất là $1$ có ba định thức con, và đối chiều là $2$. Đa tạp xạ ảnh có nón là $M_1(2, 3)$ là đa tạp Segre $\mathbb{P}^1 \times \mathbb{P}^2 \subseteq \mathbb{P}^5$ (@prop:mrat-segre). Số chiều của nó là $3 = 4 - 1$, phù hợp với @lem:vdim-cone.
 
 ::: check chk:vdim-irreducible
 1. Tìm số chiều của đa tạp mọi ma trận $n \times n$ có định thức $0$, trước hết bằng một phương trình, sau đó bằng @eq:vdim-determinantal.

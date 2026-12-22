@@ -98,7 +98,7 @@ Cho $q \in Y$. Thớ $\varphi^{-1}(q)$ là đóng trong $X$, và nó không là 
 :::
 
 ::: solution exr:vdim-plane-to-line
-Cho $\varphi : \mathbb{P}^n \to \mathbb{P}^1$ là một cấu xạ không là hằng. Ảnh của nó là đóng trong $\mathbb{P}^1$ theo Chương 3, bất khả quy, và không là một điểm. Vậy nó là $\mathbb{P}^1$. Chọn hai điểm khác nhau $q$ và $q'$ của $\mathbb{P}^1$, một thành phần $Z$ của $\varphi^{-1}(q)$ và một thành phần $Z'$ của $\varphi^{-1}(q')$. Theo @thm:vdim-fibres cả hai có số chiều ít nhất là $n - 1$. Vì $2(n - 1) \ge n$ với $n \ge 2$, các tập $Z$ và $Z'$ có một điểm chung theo @thm:vdim-intersection. Nhưng các thớ khác nhau thì rời nhau, mâu thuẫn.
+Cho $\varphi : \mathbb{P}^n \to \mathbb{P}^1$ là một cấu xạ không là hằng. Ảnh của nó là đóng trong $\mathbb{P}^1$ (@cor:mrat-image), bất khả quy, và không là một điểm. Vậy nó là $\mathbb{P}^1$. Chọn hai điểm khác nhau $q$ và $q'$ của $\mathbb{P}^1$, một thành phần $Z$ của $\varphi^{-1}(q)$ và một thành phần $Z'$ của $\varphi^{-1}(q')$. Theo @thm:vdim-fibres cả hai có số chiều ít nhất là $n - 1$. Vì $2(n - 1) \ge n$ với $n \ge 2$, các tập $Z$ và $Z'$ có một điểm chung theo @thm:vdim-intersection. Nhưng các thớ khác nhau thì rời nhau, mâu thuẫn.
 :::
 
 ::: solution exr:vdim-two-surfaces
@@ -119,7 +119,7 @@ Do đó chỉ cần xét mỗi $X_i$, và ta có thể giả sử rằng $X$ b�
 
 *Phần 1, $X$ bất khả quy.* Nếu $m \le r - s$ thì tập đó là $X$ theo phần 1 của @thm:vdim-fibres. Cho $m > r - s$, và cho $V \subseteq Y$ là tập mở của phần 2 của định lý đó. Nếu $\varphi(p) \in V$ thì $e(p) = r - s < m$. Vậy tập đó nằm trong $X' = \varphi^{-1}(Y \setminus V)$. Đây là một tập con đóng của $X$ và không là toàn bộ $X$, nên $\dim X' < r$. Với $p \in X'$ toàn bộ thớ đi qua $p$ nằm trong $X'$, nên $e(p)$ là cùng một số đối với $\varphi : X' \to Y$. Theo quy nạp tập đó là đóng trong $X'$, và do đó trong $X$.
 
-*Phần 2.* Với $m \ge 0$ số chiều của $\varphi^{-1}(q)$ ít nhất là $m$ khi và chỉ khi $q = \varphi(p)$ với một điểm $p$ có $e(p) \ge m$. Vậy tập trong phần 2 là ảnh của tập đóng của phần 1, và nó là đóng theo giả thiết. Nếu $X$ là xạ ảnh thì mỗi tập con đóng của $X$ là xạ ảnh, và ảnh của nó là đóng theo Chương 3.
+*Phần 2.* Với $m \ge 0$ số chiều của $\varphi^{-1}(q)$ ít nhất là $m$ khi và chỉ khi $q = \varphi(p)$ với một điểm $p$ có $e(p) \ge m$. Vậy tập trong phần 2 là ảnh của tập đóng của phần 1, và nó là đóng theo giả thiết. Nếu $X$ là xạ ảnh thì mỗi tập con đóng của $X$ là xạ ảnh, và ảnh của nó là đóng (@cor:mrat-image).
 :::
 
 ::: solution exr:vdim-nilpotent
@@ -139,7 +139,7 @@ Ta cần nhận xét này: với hữu hạn đa tạp xạ ảnh khác rỗng $
 
 1. Cho $L_0$ là một dạng tuyến tính không triệt tiêu trên thành phần nào của $X$. Theo @thm:vdim-hypersurface mỗi thành phần của $X \cap V(L_0)$ có số chiều nhiều nhất là $r - 1$. Lặp lại điều này với một dạng $L_1$ không triệt tiêu trên thành phần nào của $X \cap V(L_0)$, và cứ thế. Sau $r + 1$ bước không còn gì, nên $X \cap V(L_0, \dots, L_r) = \emptyset$. Không gian con tuyến tính $\Lambda = V(L_0, \dots, L_r)$ có số chiều ít nhất là $n - r - 1$. Theo phần 2 số chiều của nó nhỏ hơn $n - r$, vì nó không gặp $X$. Vậy số đó là $n - r - 1$.
 2. Cho $\Lambda$ là một không gian con tuyến tính có số chiều $s \ge n - r$, và cho $X_1$ là một thành phần của $X$ có số chiều $r$. Khi đó $r + s \ge n$, nên $X_1 \cap \Lambda \ne \emptyset$ theo @thm:vdim-intersection.
-3. Cho $M = \mathbb{A}^{(r + 1)(n + 1)}$. Tập $Z$ mọi $(x, (L_0, \dots, L_r))$ trong $X \times M$ với $L_0(x) = \dots = L_r(x) = 0$ là đóng, vì các phương trình này là thuần nhất theo $x$ và là đa thức theo các hệ số của các $L_i$. Theo Chương 3 ảnh của $Z$ trong $M$ là đóng, vì $X$ là xạ ảnh. Ảnh này gồm các danh sách có một không điểm chung trong $X$. Vậy các danh sách khác lập thành một tập mở, và nó khác rỗng theo phần 1.
+3. Cho $M = \mathbb{A}^{(r + 1)(n + 1)}$. Tập $Z$ mọi $(x, (L_0, \dots, L_r))$ trong $X \times M$ với $L_0(x) = \dots = L_r(x) = 0$ là đóng, vì các phương trình này là thuần nhất theo $x$ và là đa thức theo các hệ số của các $L_i$ (@prop:mrat-product). Theo @thm:mrat-complete ảnh của $Z$ trong $M$ là đóng. Ảnh này gồm các danh sách có một không điểm chung trong $X$. Vậy các danh sách khác lập thành một tập mở, và nó khác rỗng theo phần 1.
 :::
 
 ::: solution exr:vdim-two-quadrics

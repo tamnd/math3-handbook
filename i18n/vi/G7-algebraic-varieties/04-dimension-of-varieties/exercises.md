@@ -104,3 +104,10 @@ example {X : Type*} [TopologicalSpace X] (Y : Set X) :
   sorry
 ```
 :::
+
+## Cùng trao đổi
+
+- Giải thích cho một người bạn vì sao các không điểm chung của hai phương trình trong không gian có thể chứa một mặt phẳng, mặc dù mỗi phương trình riêng nó mô tả một mặt.
+- Thảo luận với nhóm của bạn: ánh xạ $(x, y) \mapsto (x, xy)$ co một đường thẳng về một điểm. Bạn biết những ánh xạ nào khác giữa các mặt có một thớ quá lớn, và các điểm như vậy có thể nằm ở đâu trong đích?
+- Dạy lại ý chính bằng lời của bạn: làm sao ta có thể tìm số chiều của một tập ma trận mà không giải một phương trình nào cho các phần tử của chúng?
+- Dự án: đếm các không điểm của ba hệ phương trình do bạn chọn trên $\mathbb{F}_2$, $\mathbb{F}_3$, $\mathbb{F}_5$ và $\mathbb{F}_7$ bằng một chương trình. Vẽ lôgarit của số các không điểm theo $\log q$, đọc một số chiều từ mỗi độ dốc, và so sánh nó với một chứng minh.
