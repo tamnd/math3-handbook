@@ -3516,7 +3516,7 @@ G7 Chapters 1 to 7 chose these words. The volume writes afin, as P3 Chapter 8 do
 
 ### 5.19 Algebraic number theory (T2)
 
-T2 Chapters 1 to 5, 8, 9 and 11 chose these words.
+T2 chose these words.
 
 | English | Vietnamese |
 |---|---|
@@ -3531,6 +3531,23 @@ T2 Chapters 1 to 5, 8, 9 and 11 chose these words.
 | root of unity; character | căn của đơn vị; đặc trưng |
 | valuation; place; completion | định giá; chỗ của một trường số; bổ sung đầy đủ |
 | local-global principle | nguyên lý địa phương-toàn cục |
+| finiteness of the class group; relation matrix | tính hữu hạn của nhóm lớp; ma trận quan hệ |
+| S-integer; S-unit; S-unit equation | số S-nguyên; phần tử S-khả nghịch; phương trình phần tử S-khả nghịch |
+| unit theorem; unit rank; unit lattice | định lý về các phần tử khả nghịch; hạng của nhóm các phần tử khả nghịch; dàn các phần tử khả nghịch |
+| fundamental unit; system of fundamental units; regulator | phần tử khả nghịch cơ bản; hệ phần tử khả nghịch cơ bản; số điều chỉnh |
+| logarithmic embedding; CM field; real subfield | phép nhúng lôgarit; trường CM; trường con thực |
+| Artin's bound; norm equation; descent | cận Artin; phương trình chuẩn; phép xuống thang |
+| squarefree; cube-free | không có nhân tử bình phương; không có nhân tử lập phương |
+| Dirichlet series; Euler product; summation by parts | chuỗi Dirichlet; tích Euler; phép lấy tổng từng phần |
+| simple pole; residue; to continue (a function) | cực điểm đơn; thặng dư; thác triển |
+| lattice point; Lipschitz boundary; tame boundary | điểm dàn; biên Lipschitz; biên hiền |
+| Dedekind zeta function; completed zeta function | hàm zeta Dedekind; hàm zeta đầy đủ |
+| analytic class number formula; functional equation | công thức giải tích cho số lớp; phương trình hàm |
+| primitive character; character modulo m | đặc trưng nguyên thủy; đặc trưng modulo m |
+| quadratic residue; non-residue | thặng dư bậc hai; phi thặng dư bậc hai |
+| Dirichlet density; natural density | mật độ Dirichlet; mật độ tự nhiên |
+| composite (of two fields) | trường hợp thành |
+| leading coefficient (of an expansion at a point) | hệ số dẫn đầu; of a polynomial: hệ số cao nhất |
 
 ### 5.20 Signal processing (C6)
 
