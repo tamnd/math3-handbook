@@ -132,6 +132,6 @@ For $d = 3$ the program returns $1, 4, 10, 20, 35, 56$.
 
 ::: check chk:pbw-theorem
 1. Let $L$ be as in @ex:pbw-affine. Which of $1, x, y, xy, yx, x^2, y^2$ can you leave out to get a basis of $U_2(L)$?
-2. Let $x, y \in L$ be linearly independent. Show that $xy \neq 0$ and that $xy$ and $yx$ are linearly independent in $U(L)$.
+2. Let $x, y \in L$ be linearly independent. Show that $xy \neq 0$ in $U(L)$. When are $xy$ and $yx$ linearly independent?
 3. Where does the proof of @lem:pbw-module-on-s use $[x, x] = 0$?
 :::
