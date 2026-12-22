@@ -1,6 +1,6 @@
 // Package maximum computes with maximum principles on a grid for N11 Elliptic
 // Equations: difference schemes whose matrix has the right signs, and monotone
-// iteration for -u'' = f(u).
+// iteration for -u_xx = f(u).
 package maximum
 
 import "math"
@@ -12,7 +12,7 @@ import "math"
 // values.
 type Tri struct{ Lo, Di, Up []float64 }
 
-// Scheme discretizes -u'' + b u' + c u on (0, 1) with the step h = 1/n. The
+// Scheme discretizes -u_xx + b u' + c u on (0, 1) with the step h = 1/n. The
 // difference for u' is centered where |b|h <= 2 or upwind is false. Elsewhere
 // it is one-sided, against the drift.
 func Scheme(n int, b, c func(x float64) float64, upwind bool) Tri {
@@ -66,7 +66,7 @@ func (m Tri) Solve(f []float64, left, right float64) []float64 {
 
 // region monotone
 
-// Monotone returns the iterates of -u'' + K u = f(u_old) + K u_old on the grid
+// Monotone returns the iterates of -u_xx + K u = f(u_old) + K u_old on the grid
 // i/n in (0, 1) with the boundary values 0. It starts from u and does the
 // given number of steps.
 func Monotone(f func(s float64) float64, K float64, u []float64, steps int) [][]float64 {
@@ -97,7 +97,7 @@ func Grid(n int, f func(x float64) float64) []float64 {
 }
 
 // Threshold finds by bisection the largest mu for which the scheme for
-// -u'' - mu u on (0, 1) with the step 1/n turns the right side 1 into a
+// -u_xx - mu u on (0, 1) with the step 1/n turns the right side 1 into a
 // positive grid function.
 func Threshold(n int) float64 {
 	one := Grid(n, func(float64) float64 { return 1 })

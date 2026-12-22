@@ -61,7 +61,7 @@ func TestSigns(t *testing.T) {
 	}
 }
 
-// The solution of -u'' + 40u' = 0 with u(0) = 0 and u(1) = 1.
+// The solution of -u_xx + 40u' = 0 with u(0) = 0 and u(1) = 1.
 func TestDrift(t *testing.T) {
 	zero := func(n int) []float64 { return make([]float64, n) }
 	coarse := Scheme(10, constant(40), constant(0), false).Solve(zero(10), 0, 1)

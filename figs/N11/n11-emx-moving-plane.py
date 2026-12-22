@@ -29,8 +29,9 @@ ALT = ("(a) A unit circle with a vertical line at x_1 = 0.4. The cap to the righ
        "start at 0 for x_1 = 0.2, 0.4 and 0.6 and end at x_1 = 1 with the heights 0.64, 0.96 and 0.96.")
 
 
-@figure("n11-emx-moving-plane", size=(FULL * 0.95, 2.4), panels=2, share=False, aspect=["equal", "auto"], alt=ALT)
+@figure("n11-emx-moving-plane", size=(FULL * 0.95, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(one, two):
+    one.aspect = "equal"
     one.view(-1.15, 1.25, -1.2, 1.3)
     one.polygon(IMAGE, fill="light!35", color="light!35", width=0.2, layer=0)
     one.polygon(ARC, fill="accent!30", color="accent!30", width=0.2, layer=0)
