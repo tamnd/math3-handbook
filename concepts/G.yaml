@@ -7471,3 +7471,63 @@
   home: G7/06-plane-curves/08-pcrv-systems
   prerequisites: [algebraic-plane-curve, projective-space-over-field]
   mathlib: none
+- id: intersection-number-plane-curves
+  term:
+    en: intersection number of two plane curves
+    vi: số giao của hai đường cong phẳng
+  forms:
+    en: [intersection numbers of two plane curves, intersection numbers of plane curves]
+    vi: [các số giao của hai đường cong phẳng]
+  home: G7/07-bezout-theorem/02-bzt-number
+  prerequisites: [algebraic-plane-curve, multiplicity-of-curve-point, local-ring]
+  mathlib: none
+- id: bezout-theorem-plane
+  term:
+    en: "Bézout's theorem for projective plane curves"
+    vi: định lý Bézout cho các đường cong phẳng xạ ảnh
+  forms:
+    en: ["Bézout's theorem for plane curves"]
+    vi: [định lý Bézout cho đường cong phẳng]
+  home: G7/07-bezout-theorem/04-bzt-theorem
+  prerequisites: [intersection-number-plane-curves, projective-space-over-field, graded-ring]
+  mathlib: none
+- id: max-noether-theorem
+  term:
+    en: "Noether's fundamental theorem"
+    vi: định lý cơ bản của Noether
+  forms:
+    en: [the fundamental theorem of Max Noether]
+    vi: [định lý cơ bản của Max Noether]
+  home: G7/07-bezout-theorem/06-bzt-noether
+  prerequisites: [bezout-theorem-plane, homogeneous-ideal]
+  mathlib: none
+- id: cayley-bacharach-cubics
+  term:
+    en: Cayley-Bacharach theorem for cubics
+    vi: định lý Cayley-Bacharach cho các đường cong bậc ba
+  forms:
+    en: [Cayley-Bacharach theorem for plane cubics]
+    vi: [định lý Cayley-Bacharach cho đường cong bậc ba]
+  home: G7/07-bezout-theorem/06-bzt-noether
+  prerequisites: [max-noether-theorem]
+  mathlib: none
+- id: hilbert-polynomial-variety
+  term:
+    en: Hilbert polynomial of a projective variety
+    vi: đa thức Hilbert của đa tạp xạ ảnh
+  forms:
+    en: [Hilbert polynomials of projective varieties]
+    vi: [các đa thức Hilbert của đa tạp xạ ảnh]
+  home: G7/07-bezout-theorem/07-bzt-degree
+  prerequisites: [hilbert-polynomial, homogeneous-ideal]
+  mathlib: none
+- id: degree-of-projective-variety
+  term:
+    en: degree of a projective variety
+    vi: bậc của đa tạp xạ ảnh
+  forms:
+    en: [degrees of projective varieties]
+    vi: [các bậc của đa tạp xạ ảnh]
+  home: G7/07-bezout-theorem/07-bzt-degree
+  prerequisites: [hilbert-polynomial-variety]
+  mathlib: none
