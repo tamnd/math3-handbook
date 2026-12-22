@@ -10495,6 +10495,144 @@
   home: N11/06-schauder-estimates/08-esc-bootstrap
   prerequisites: [schauder-estimate]
   mathlib: none
+# N11 Elliptic Equations, Chapter 7
+- id: stopping-cubes
+  term:
+    en: stopping cubes
+    vi: các khối lập phương dừng
+  forms:
+    en: [stopping cube, stopping intervals]
+    vi: [khối lập phương dừng, các khoảng dừng]
+  home: N11/07-lp-estimates/02-ecz-cubes
+  prerequisites: [lebesgue-point]
+  mathlib: none
+- id: calderon-zygmund-inequality
+  term:
+    en: Calderón-Zygmund inequality
+    vi: bất đẳng thức Calderón-Zygmund
+  home: N11/07-lp-estimates/04-ecz-inequality
+  prerequisites: [stopping-cubes, weak-type-inequality, fourier-multiplier]
+  mathlib: none
+- id: strong-solution-elliptic
+  term:
+    en: strong solution
+    vi: nghiệm mạnh
+  forms:
+    en: [strong solutions]
+    vi: [các nghiệm mạnh]
+  home: N11/07-lp-estimates/05-ecz-variable
+  prerequisites: [sobolev-space-domain, calderon-zygmund-inequality]
+  mathlib: none
+- id: reverse-holder-inequality
+  term:
+    en: reverse Hölder inequality
+    vi: bất đẳng thức Hölder ngược
+  forms:
+    en: [reverse Hölder inequalities]
+    vi: [các bất đẳng thức Hölder ngược]
+  home: N11/07-lp-estimates/08-ecz-meyers
+  prerequisites: [holder-inequality]
+  mathlib: none
+- id: gehring-lemma
+  term:
+    en: Gehring's lemma
+    vi: bổ đề Gehring
+  home: N11/07-lp-estimates/08-ecz-meyers
+  prerequisites: [reverse-holder-inequality]
+  mathlib: none
+- id: meyers-theorem
+  term:
+    en: Meyers' theorem
+    vi: định lý Meyers
+  home: N11/07-lp-estimates/08-ecz-meyers
+  prerequisites: [gehring-lemma, caccioppoli-inequality]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 8
+- id: neumann-eigenvalue
+  term:
+    en: Neumann eigenvalue
+    vi: trị riêng Neumann
+  forms:
+    en: [Neumann eigenvalues]
+    vi: [các trị riêng Neumann]
+  home: N11/08-eigenvalue-problems/03-eei-neumann
+  prerequisites: [dirichlet-eigenvalue, natural-boundary-condition]
+  mathlib: none
+- id: principal-eigenvalue
+  term:
+    en: principal eigenvalue
+    vi: trị riêng chính
+  forms:
+    en: [principal eigenvalues]
+    vi: [các trị riêng chính]
+  home: N11/08-eigenvalue-problems/04-eei-principal
+  prerequisites: [nondivergence-form-operator, maximum-principle-elliptic, schauder-estimate]
+  mathlib: none
+- id: nodal-domain
+  term:
+    en: nodal domain
+    vi: miền nút
+  forms:
+    en: [nodal domains]
+    vi: [các miền nút]
+  home: N11/08-eigenvalue-problems/05-eei-nodal
+  prerequisites: [nodal-set]
+  mathlib: none
+- id: courant-nodal-theorem
+  term:
+    en: Courant's nodal domain theorem
+    vi: định lý miền nút Courant
+  home: N11/08-eigenvalue-problems/05-eei-nodal
+  prerequisites: [nodal-domain, dirichlet-eigenvalue]
+  mathlib: none
+- id: hadamard-variation-formula
+  term:
+    en: Hadamard's variation formula
+    vi: công thức biến phân Hadamard
+  home: N11/08-eigenvalue-problems/06-eei-shape
+  prerequisites: [dirichlet-eigenvalue]
+  mathlib: none
+- id: faber-krahn-inequality
+  term:
+    en: Faber-Krahn inequality
+    vi: bất đẳng thức Faber-Krahn
+  home: N11/08-eigenvalue-problems/06-eei-shape
+  prerequisites: [dirichlet-eigenvalue]
+  mathlib: none
+- id: ground-state-solution
+  term:
+    en: ground state solution
+    vi: nghiệm trạng thái cơ bản
+  forms:
+    en: [ground state solutions]
+    vi: [các nghiệm trạng thái cơ bản]
+  home: N11/08-eigenvalue-problems/07-eei-ground-state
+  prerequisites: [weak-solution-elliptic, sobolev-exponent, rellich-kondrachov-theorem]
+  mathlib: none
+- id: pohozaev-identity
+  term:
+    en: Pohozaev identity
+    vi: đồng nhất thức Pohozaev
+  home: N11/08-eigenvalue-problems/07-eei-ground-state
+  prerequisites: [sobolev-exponent, star-shaped]
+  mathlib: none
+- id: allen-cahn-equation
+  term:
+    en: Allen-Cahn equation
+    vi: phương trình Allen-Cahn
+  home: N11/08-eigenvalue-problems/08-eei-stable
+  prerequisites: []
+  mathlib: none
+- id: stable-solution
+  term:
+    en: stable solution
+    vi: nghiệm ổn định
+  forms:
+    en: [stable solutions]
+    vi: [các nghiệm ổn định]
+  home: N11/08-eigenvalue-problems/08-eei-stable
+  prerequisites: [allen-cahn-equation]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube
