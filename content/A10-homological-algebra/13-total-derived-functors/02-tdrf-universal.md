@@ -60,7 +60,7 @@ Part 2 holds because we may choose $s_A = s$. The left side is the same statemen
 @fig:tdrf-recipe is the rule of computation.
 
 ::: figure fig:tdrf-recipe {fig=a10-tdrf-recipe width=0.95}
-The recipe. Replace $A$ by an object $L$ of the adapted class, then apply $F$. If another object $L'$ is chosen, a quasi-isomorphism joins $L$ and $L'$ inside the class, and $F$ makes it an isomorphism.
+The recipe. Replace $A$ by an object $L$ of the adapted class, then apply $F$. If another object $L'$ is chosen, two quasi-isomorphisms $L \to N \leftarrow L'$ join it with $L$ inside the class, and $F$ makes them isomorphisms.
 :::
 
 The examples that we need are the following.

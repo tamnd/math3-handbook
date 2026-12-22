@@ -35,7 +35,7 @@ The dual module $\operatorname{Hom}(\mathbb{Z}/n, \mathbb{Z})$ is $0$ and forget
 :::
 
 ::: figure fig:tdrf-dual {fig=a10-tdrf-dual width=0.9}
-Duality is a mirror at degree $0$. The complex $P$ of $\mathbb{Z}/n$ is in the degrees $-1$ and $0$. Its mirror image has the cohomology $\mathbb{Z}/n$ in degree $1$, and a second reflection gives $P$ back.
+Duality is a mirror at degree $0$. The complex $P$ of $\mathbb{Z}/n$ is in the degrees $-1$ and $0$. Its mirror image has the cohomology $\mathbb{Z}/n$ in degree $1$, and a second reflection gives a complex isomorphic to $P$.
 :::
 
 @exr:tdrf-duality-groups treats all complexes with finitely generated cohomology groups.
