@@ -1,7 +1,7 @@
 ---
 title: "Các thớ thặng dư và hạng của chúng"
 source: content/G13-schemes/08-quasi-coherent-sheaves/07-qcoh-fibres.md
-source_hash: "138b641b"
+source_hash: "fad2f946"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,6 @@ Tập các điểm có hạng ít nhất là $r$ là đóng và chứa $\eta$, n
 ::: check chk:qcoh-fibres
 1. Tìm hạng của bó của $\mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}$ tại mọi điểm của $\operatorname{Spec}\mathbb{Z}$, và tìm tập mở trong @cor:qcoh-generic-free.
 2. Cho $C$ là điểm nút $\operatorname{Spec} k[x, y]/(xy)$ và $\mathcal{F}$ là bó của $k[x, y]/(x)$. Tìm hạng tại mọi điểm. Vì sao đây không phải là phản ví dụ cho @thm:qcoh-constant-rank?
-3. Cho $\mathcal{F}$ là kiểu hữu hạn trên một lược đồ rút gọn liên thông, với hạng hằng địa phương. Bó $\mathcal{F}$ có phải là tự do địa phương với một hạng duy nhất không?
+3. Cho $\mathcal{F}$ là tựa mạch lạc và kiểu hữu hạn trên một lược đồ rút gọn liên thông, với hạng hằng địa phương. Bó $\mathcal{F}$ có phải là tự do địa phương với một hạng duy nhất không?
 4. Cho một bó kiểu hữu hạn mà linh hóa tử của nó định nghĩa một lược đồ con đóng không rút gọn và giá của nó là một điểm của mặt phẳng.
 :::

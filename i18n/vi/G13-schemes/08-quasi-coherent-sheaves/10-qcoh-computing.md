@@ -1,7 +1,7 @@
 ---
 title: "Tính hạng bằng máy"
 source: content/G13-schemes/08-quasi-coherent-sheaves/10-qcoh-computing.md
-source_hash: "03f600af"
+source_hash: "5d723f2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Hình vẽ che khuất một phần của giá. Nhân tử thứ hai của $\det
 
 ## Các số chiều của một môđun phân bậc
 
-Với một môđun phân bậc trên $S = k[x_0, \dots, x_n]$, mỗi phần $M_d$ là một không gian vectơ có số chiều hữu hạn. Gọi $M$ là đối hạt nhân của $\Phi : \bigoplus_j S(-b_j) \to \bigoplus_i S(-a_i)$, như trong @cor:qcoh-graded-presentation.
+Với một môđun phân bậc hữu hạn sinh trên $S = k[x_0, \dots, x_n]$, mỗi phần $M_d$ là một không gian vectơ có số chiều hữu hạn. Gọi $M$ là đối hạt nhân của $\Phi : \bigoplus_j S(-b_j) \to \bigoplus_i S(-a_i)$, như trong @cor:qcoh-graded-presentation.
 
 ::: algorithm alg:qcoh-degree (Số chiều trong một bậc)
 *Đầu vào:* một trường $k$, các bậc $a_i$ và $b_j$, ma trận $\Phi$ với các phần tử $\Phi_{ij} \in S_{b_j - a_i}$, và $d \in \mathbb{Z}$. *Đầu ra:* số $\dim_k M_d$.

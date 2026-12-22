@@ -1,7 +1,7 @@
 ---
 title: "Các bó tựa mạch lạc"
 source: content/G13-schemes/08-quasi-coherent-sheaves/04-qcoh-quasi-coherent.md
-source_hash: "c5a1b50d"
+source_hash: "e405825b"
 translator: agent
 reviewed_by: ""
 ---
