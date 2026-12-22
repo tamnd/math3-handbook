@@ -141,7 +141,7 @@ open MeasureTheory FourierTransform TemperedDistribution
 
 example : 𝓕 (delta (0 : ℝ)) =
     (volume : Measure ℝ).toTemperedDistribution :=
-  fourier_delta_zero ℝ
+  fourier_delta_zero
 ```
 
 The code was checked with Lean 4.36.0 and Mathlib.
