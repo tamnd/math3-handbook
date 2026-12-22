@@ -5876,7 +5876,7 @@
     vi: [độ cao của một iđêan nguyên tố]
   home: A7/01-prime-spectrum/07-prsp-dimension
   prerequisites: [prime-chain]
-  mathlib: Ideal.primeHeight
+  mathlib: Ideal.height
 - id: ring-localization
   term:
     en: localization of a ring
