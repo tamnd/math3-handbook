@@ -1,7 +1,7 @@
 ---
 title: Cây không gán nhãn
 source: content/D2-combinatorics/07-symbolic-method/06-smb-trees.md
-source_hash: "40f206eb"
+source_hash: "7d727a5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Hai cây có gốc là đẳng cấu nếu có một song ánh giữa các tập
 Gọi $\mathcal{H}$ là lớp các cây có gốc không gán nhãn, với $h_n$ cây cỡ $n$. Xóa gốc của một cây. Các cây con tại các con của gốc là các cây có gốc, và các loại của chúng tạo thành một đa tập. Hai cây có gốc đẳng cấu đúng khi các đa tập này bằng nhau. Thật vậy, một đẳng cấu gửi các con của một gốc thành các con của gốc kia và mỗi cây con thành một cây con đẳng cấu. Ngược lại, các đẳng cấu của các cây con, ghép cặp với nhau, cho một đẳng cấu của các cây. Vậy
 $$ \mathcal{H} \cong \mathcal{Z} \times \operatorname{MSET}(\mathcal{H}) . $$ {#eq:smb-rooted-class}
 
-::: theorem thm:smb-rooted-trees (Cây có gốc)
+::: theorem thm:smb-rooted-trees (Cây có gốc) {lean="none: needs unlabelled rooted trees as multisets, and `exp`"}
 Chuỗi $H(x) = \sum_n h_n x^n$ của các cây có gốc không gán nhãn thỏa mãn
 $$ H(x) = x \prod_{n \ge 1} \frac{1}{(1 - x^n)^{h_n}} = x \exp \Bigl( \sum_{k \ge 1} \frac{H(x^k)}{k} \Bigr) . $$ {#eq:smb-rooted-trees}
 Vậy $h_1 = 1$ và, với $c_k = \sum_{d \mid k} d \, h_d$,
@@ -71,7 +71,7 @@ Bài kiểm thử của nó so sánh $h_n$ với $n \le 11$ với một phép t�
 
 Một cây không có gốc là một cây tự do. Phiên bản không gán nhãn của nó là một lớp các cây đẳng cấu, và một cây có $n$ đỉnh cho nhiều nhất $n$ cây có gốc, một cây cho mỗi đỉnh làm gốc, ít hơn khi cây có các đối xứng. Otter đã tìm ra hệ thức chính xác năm 1948 [@otter1948].
 
-::: theorem thm:smb-otter (Công thức Otter)
+::: theorem thm:smb-otter (Công thức Otter) {lean="none: dissimilarity theorem, long"}
 Chuỗi $F(x) = \sum_{n \ge 1} f_n x^n$ của các [cây tự do]{.idx} không gán nhãn thỏa mãn
 $$ F(x) = H(x) - \frac{1}{2} \bigl( H(x)^2 - H(x^2) \bigr) . $$ {#eq:smb-otter}
 :::

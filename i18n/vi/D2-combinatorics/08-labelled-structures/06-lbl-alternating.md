@@ -1,7 +1,7 @@
 ---
 title: Hoán vị luân phiên
 source: content/D2-combinatorics/08-labelled-structures/06-lbl-alternating.md
-source_hash: "9cd1c0a6"
+source_hash: "b336bdf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ E_0, \dots, E_{10} = 1, \ 1, \ 1, \ 2, \ 5, \ 16, \ 61, \ 272, \ 1385, \ 7936
 
 ## Tách tại nhãn lớn nhất
 
-::: lemma lem:lbl-zigzag-recurrence (Hệ thức truy hồi zigzag)
+::: lemma lem:lbl-zigzag-recurrence (Hệ thức truy hồi zigzag) {lean="none: needs a bijection on alternating permutations, long"}
 Với $n \ge 1$,
 $$ 2 E_{n+1} = \sum_{k=0}^{n} \binom{n}{k} E_k \, E_{n-k} . $$ {#eq:lbl-zigzag-recurrence}
 :::
@@ -50,7 +50,7 @@ Ta dùng các chuỗi hình thức của cosin và sin,
 $$ \cos x = \sum_{m \ge 0} (-1)^m \frac{x^{2m}}{(2m)!} , \qquad \sin x = \sum_{m \ge 0} (-1)^m \frac{x^{2m+1}}{(2m+1)!} , $$
 và các chuỗi $\sec x = 1/\cos x$ và $\tan x = \sin x/\cos x$, tồn tại vì $\cos x$ có số hạng tự do 1. Lấy từng số hạng, $(\sin x)' = \cos x$ và $(\cos x)' = -\sin x$. Vậy $(\cos^2 x + \sin^2 x)' = 0$, và $\cos^2 x + \sin^2 x = 1$, vì một chuỗi có đạo hàm 0 bằng số hạng tự do của nó. Trong N1, các chuỗi này là các hàm cùng tên.
 
-::: theorem thm:lbl-andre (Định lý André)
+::: theorem thm:lbl-andre (Định lý André) {lean="none: rests on the zigzag recurrence and the series of `sec` and `tan`"}
 Các số zigzag Euler có hàm sinh mũ
 $$ \sum_{n \ge 0} E_n \frac{x^n}{n!} = \sec x + \tan x . $$ {#eq:lbl-andre}
 Vậy $E_{2m}$ bằng $(2m)!$ lần hệ số của $x^{2m}$ trong $\sec x$, và $E_{2m+1}$ bằng $(2m+1)!$ lần hệ số của $x^{2m+1}$ trong $\tan x$.
@@ -72,7 +72,7 @@ Các số $E_{2m}$ là các [số sec]{.idx} $1, 1, 5, 61, 1385$, và các số 
 
 Chuỗi cần một phép chia. Một tam giác các phép cộng cho cùng các số, và nó tách $E_n$ theo phần tử đầu tiên.
 
-::: proposition prop:lbl-boustrophedon (Bảng boustrophedon)
+::: proposition prop:lbl-boustrophedon (Bảng boustrophedon) {lean="none: a long bijection"}
 Với $0 \le k \le n$, gọi $T(n, k)$ là số hoán vị xuống-lên của $[n + 1]$ có phần tử đầu tiên là $k + 1$. Khi đó $T(0, 0) = 1$, $T(n, 0) = 0$ với $n \ge 1$, và
 $$ T(n, k) = T(n, k - 1) + T(n - 1, n - k) \qquad (1 \le k \le n) . $$ {#eq:lbl-boustrophedon}
 Hơn nữa $T(n, n) = E_n$ và $\sum_{k} T(n, k) = E_{n+1}$.

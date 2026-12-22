@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A7-commutative-algebra/05-integral-extensions/solutions.md
-source_hash: "836aa855"
+source_hash: "9aa65a6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:intx-going-down
 1. Các iđêan nguyên tố nằm trên $(5)$ là $(2 + i)$ và $(2 - i)$. Một iđêan nguyên tố nằm trên $(5)$ chứa $5 = (2 + i)(2 - i)$, nên nó chứa $2 + i$ hoặc $2 - i$. Cả $(2 + i)$ và $(2 - i)$ đều nằm trên $(5)$, nên theo @prop:intx-incomparability iđêan nguyên tố đó là một trong hai iđêan này. Modulo $(x - 2, 2 - i)$ ta có $i \equiv 2$, nên $2 + i \equiv 4 \not\equiv 0$ trong $\mathbb{F}_5$. Chỉ có $(2 - i)$ nằm bên trong.
 2. Nếu $as = 0$ trong miền nguyên $B$, thì $a = 0$ hoặc $s = 0$. Nhưng $0 \in \mathfrak{p}'$ và $0 \in \mathfrak{q}$.
-3. Có. Vành cơ sở $\mathbb{Z}$ đóng nguyên, và chỉ vành cơ sở cần đóng nguyên. Dù sao tính đi xuống vẫn đúng: mọi $\mathfrak{q}$ nằm trên $(p)$ đều chứa $(0)$, iđêan nằm trên $(0)$.
+3. Có. Vành cơ sở $\mathbb{Z}$ đóng nguyên, và $\mathbb{Z}[\sqrt{-3}]$ là một miền nguyên. Bản thân nó không cần đóng nguyên. Trực tiếp: mọi $\mathfrak{q}$ nằm trên $(p)$ đều chứa $(0)$, iđêan nằm trên $(0)$.
 :::
 
 ::: answer chk:intx-gaussian

@@ -3520,6 +3520,52 @@
     vi: [hệ số lây nhiễm cơ bản]
   home: P4/08-branching-processes/07-brp-epidemics
   prerequisites: [reed-frost-model]
+- id: modification-of-process
+  term:
+    en: modification of a process
+    vi: bản sửa đổi của một quá trình
+  forms:
+    en: [modifications of a process, version of a process]
+    vi: [phiên bản của một quá trình]
+  home: P4/10-brownian-construction/02-bmc-modifications
+  prerequisites: [stochastic-process, finite-dimensional-distributions]
+- id: indistinguishable-processes
+  term:
+    en: indistinguishable processes
+    vi: các quá trình không phân biệt được
+  forms:
+    en: [indistinguishable]
+    vi: [không phân biệt được]
+  home: P4/10-brownian-construction/02-bmc-modifications
+  prerequisites: [modification-of-process]
+- id: kolmogorov-chentsov-theorem
+  term:
+    en: Kolmogorov-Chentsov theorem
+    vi: định lý Kolmogorov-Chentsov
+  forms:
+    en: [Kolmogorov continuity theorem]
+    vi: [định lý liên tục Kolmogorov]
+  home: P4/10-brownian-construction/03-bmc-chentsov
+  prerequisites: [modification-of-process, holder-continuous]
+- id: wiener-series
+  term:
+    en: Wiener series
+    vi: chuỗi Wiener
+  forms:
+    en: [Paley-Wiener series]
+    vi: [chuỗi Paley-Wiener]
+  home: P4/10-brownian-construction/06-bmc-wiener-series
+  prerequisites: [brownian-motion, uniform-convergence]
+- id: multidimensional-brownian-motion
+  term:
+    en: d-dimensional Brownian motion
+    vi: chuyển động Brown d chiều
+  forms:
+    en: [Brownian motion in several dimensions]
+    vi: [chuyển động Brown nhiều chiều]
+  home: P4/10-brownian-construction/07-bmc-dimensions
+  prerequisites: [brownian-motion, random-vector]
+
 - id: covariance-function
   term:
     en: covariance function
