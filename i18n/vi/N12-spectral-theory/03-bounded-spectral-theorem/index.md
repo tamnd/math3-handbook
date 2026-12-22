@@ -9,7 +9,7 @@ reviewed_by: ""
 Một ma trận tự liên hợp là đường chéo trong một cơ sở trực chuẩn gồm các vectơ riêng, và N7 đã mở rộng điều này cho các toán tử tự liên hợp compact (@thm:cst-spectral). Toán tử nhân $M_x$ trên $L^2[0, 1]$ là tự liên hợp và hoàn toàn không có vectơ riêng. Dù vậy, nó đường chéo hết mức mà một toán tử có thể: nó nhân với số $x$ tại mỗi điểm $x$. Toán tử Laplace rời rạc trên $\ell^2(\mathbb{Z})$ cũng không có vectơ riêng, và một chuỗi Fourier biến nó thành một phép nhân (@fig:spbd-opening).
 
 ::: figure fig:spbd-opening {fig=n12-spbd-opening width=0.95}
-(a) Hàm $2 - 2 \cos \theta$ trên $[-\pi, \pi]$. (b) Biểu đồ tần số các giá trị của nó tại $20000$ điểm $\theta$ cách đều, so với mật độ arcsin $1 / (\pi \sqrt{\lambda (4 - \lambda)})$. Các giá trị dồn lại ở $0$ và $4$, nơi đồ thị phẳng.
+(a) Hàm $2 - 2 \cos \theta$ trên $[-\pi, \pi]$. (b) Biểu đồ tần suất các giá trị của nó tại $20000$ điểm $\theta$ cách đều, so với mật độ arcsin $1 / (\pi \sqrt{\lambda (4 - \lambda)})$. Các giá trị dồn lại ở $0$ và $4$, nơi đồ thị phẳng.
 :::
 
 Chương này chứng minh rằng mọi toán tử tự liên hợp bị chặn đều thuộc loại này. Nó mở rộng phép tính hàm liên tục của N7 cho các hàm Borel bị chặn, viết $A = \int \lambda \, dE(\lambda)$ với một độ đo $E$ có các giá trị là phép chiếu trực giao, và chỉ ra rằng $A$ tương đương unita với một toán tử nhân. Sau đó, độ đo phổ của các vectơ chia phổ thành một phần điểm thuần túy, một phần liên tục tuyệt đối và một phần kỳ dị liên tục. Các mục cuối xét các toán tử chuẩn tắc và unita, và tính các độ đo phổ bằng quá trình Lanczos.
