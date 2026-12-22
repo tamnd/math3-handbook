@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D5-coding-theory/12-expander-codes/solutions.md
-source_hash: "8e66f890"
+source_hash: "54afb0b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,9 +61,9 @@ Ta có $m = 3 \cdot 1200/6 = 600$, nên số chiều ít nhất là 600. Với $
 :::
 
 ::: solution exr:expc-no-unique
-Một vị trí đơn lẻ có một láng giềng duy nhất. Một cặp $\{i, j\}$ không có láng giềng duy nhất thì phải có hai cột bằng nhau, mà các cột đều khác nhau. Vậy kích thước ít nhất là 3. Tập $\{1, 2, 3\}$ không có láng giềng duy nhất: phép kiểm tra 1 đọc 1 và 3, còn phép kiểm tra 2 đọc 2 và 3. Còn có những tập khác, chẳng hạn $\{3, 5, 7\}$.
+Một vị trí đơn lẻ có một láng giềng duy nhất. Một cặp $\{i, j\}$ không có láng giềng duy nhất thì phải có hai cột bằng nhau, mà các cột đều khác nhau. Vậy kích thước ít nhất là 3. Tập $\{1, 2, 3\}$ không có láng giềng duy nhất: phép kiểm tra 1 đọc 1 và 3, còn phép kiểm tra 2 đọc 2 và 3. Còn có những tập khác, chẳng hạn $\{3, 5, 6\}$.
 
-Tập $\{3, 5, 6, 7\}$ có ba cạnh tới mỗi phép kiểm tra, nên nó không có láng giềng duy nhất. Nhưng 3 là số lẻ, nên từ tương ứng không phải là từ mã. Chứng minh chỉ dùng một chiều: một từ mã cho một tập không có láng giềng duy nhất.
+Tập $\{3, 5, 7\}$ có ba cạnh tới phép kiểm tra 1, và hai cạnh tới mỗi phép kiểm tra 2 và 3, nên nó không có láng giềng duy nhất. Nhưng 3 là số lẻ, nên từ tương ứng không phải là từ mã. Chứng minh chỉ dùng một chiều: một từ mã cho một tập không có láng giềng duy nhất.
 :::
 
 ::: solution exr:expc-flip-seven
