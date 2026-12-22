@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from T1 Elementary Number Theory and from N5 Complex Analysis, and two skills from N3. It has 15 questions. Do them with a pencil and no computer. Most people need about 60 minutes. The answers are at the back of the book, in @sec:t3-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2, 3, 6, 7, 8 and 9 are needed from Chapter 1 on, and Questions 13, 14 and 15 from Chapter 2 on. Questions 10, 11 and 12 are needed for Chapter 3, and Questions 4 and 5 for Chapter 4.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2, 3, 6, 7, 8 and 9 are needed from Chapter 1 on, and Questions 13, 14 and 15 from Chapter 2 on. Questions 10 and 12 are needed for Chapter 3, Questions 4 and 5 for Chapter 4, and Question 11 for Chapter 6.
 
 ## Number theory
 

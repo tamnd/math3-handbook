@@ -4,7 +4,7 @@ title: How to use this book
 
 There are 78 498 primes below one million. Divide each of them by 7 and sort them by the remainder. The prime 7 itself leaves 0. The other primes fall into six classes, and the counts are 13 063, 13 065, 13 105, 13 069, 13 105 and 13 090. No rule for prime numbers mentions the number 7. Still the six classes are equal to within 42 primes.
 
-Now divide by 997. There are 996 classes, and an equal share is about 79 primes. The class of 951 gets only 60, and the class of 979 gets 95. So the shares are still of the same size, but the errors are now a quarter of the share. For a larger divisor the picture gets worse, and no proof is known that a single large divisor $q$ behaves well when $q$ is, for example, near the cube root of the bound.
+Now divide by 997. There are 996 classes, and an equal share is about 79 primes. The class of 951 gets only 60, and the class of 979 gets 95. So the shares are still of the same size, but the largest errors are now about a quarter of the share. For a larger divisor the picture gets worse. No proof is known that every divisor $q$ near the cube root of the bound, for example, behaves well.
 
 This book proves that almost all of them do. Take all divisors $q$ up to nearly the square root of $x$, take for each $q$ the class prime to $q$ with the largest error, and add these errors. The sum is much smaller than the number of primes up to $x$. This is the theorem of Bombieri and Vinogradov, the milestone of this book. Many proofs about primes that seem to need the generalized Riemann hypothesis need only this theorem. @fig:t3-chapter-graph shows the twelve chapters of the book in four parts and how they depend on each other.
 
@@ -14,7 +14,7 @@ The twelve chapters of this book, with short titles, in frames for the four part
 
 ## Why read it
 
-The primes are defined by multiplication, and most questions about them are about size: how many are there up to $x$, how far apart are they, how are they shared among the classes modulo $q$? Algebra does not answer such questions. Dirichlet and Riemann found the way. Put the primes into a function of a complex variable, and read their number from the zeros and poles of this function.
+The primes are defined by multiplication, and most questions about them are about size: how many are there up to $x$, how far apart are they, how are they shared among the classes modulo $q$? Algebra does not answer such questions. Dirichlet put the primes into a function of a real variable. Riemann let the variable be complex, and he read the number of primes from the zeros and poles of the function.
 
 The method has a price. The zeros are hard to find, and for some of them we know only that they are not too near a certain line. This book shows how much follows from the little that is known. It also shows how a mean over many moduli can replace what is not known about one modulus.
 
@@ -30,7 +30,7 @@ When you finish the book, you can:
 - use the theorem of Siegel and Walfisz, and say why nobody can compute its constants;
 - bound exponential sums by the methods of Weyl, van der Corput and Vinogradov;
 - prove the large sieve and the theorem of Bombieri and Vinogradov, and use them;
-- say what is known about the Riemann hypothesis today.
+- say what is known about the Riemann hypothesis in 2026.
 
 ## Who this book is for
 
@@ -38,7 +38,7 @@ The book is for students in the first year of a graduate program who have finish
 
 You do not need the Lebesgue integral, Fourier analysis or number fields. Where the book needs a fact of Fourier analysis, it proves it. You need these parts of earlier books.
 
-- From T1: congruences and the Chinese remainder theorem in Chapter 1, primitive roots in Chapter 2, and the Legendre and Jacobi symbols in Chapters 3 and 4. Above all you need Chapter 5 on arithmetic functions and Chapter 10 on the bounds of Chebyshev.
+- From T1: congruences and the Chinese remainder theorem in Chapter 1, primitive roots in Chapter 2, and the Legendre and Jacobi symbols in Chapters 3 and 4. Above all you need Chapter 5 on arithmetic functions and Chapter 10 on the bounds of Chebyshev. Section 1.7 also uses the number of ways to write $n$ as a sum of two squares, from Chapter 6.
 - From N5: contour integrals and residues in Chapters 3 to 7, and the lemma of Schwarz in Section 9.5. You also need Jensen's formula and Hadamard's theorem in Chapter 11, and the gamma and zeta functions in Chapter 12.
 - From N3: uniform convergence in Chapter 7, the Riemann-Stieltjes integral in Chapter 12, and the density of trigonometric polynomials in Chapter 14.
 - From N2: Fubini's theorem on a box, and the derivative of an integral with a parameter.
@@ -55,7 +55,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. An estimate is first seen in numbers. Then come the definitions, the theorems with full proofs, and more examples. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Each chapter gives algorithms with programs in the language Go. Examples are a sieve that works in blocks, the zeta function with a bound for the error, the primes from the zeros, and the largest error for every modulus at once. The programs are in the folder `examples/T3` of the source of the book, with tests that check their numbers.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the functional equations of $\zeta(s)$ and $L(s, \chi)$, Dirichlet's theorem and the prime number theorem without an error term. It has no zero-free region, no large sieve and no theorem of Siegel and Walfisz, so most theorems of the later chapters still wait for a formal proof. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the functional equations of $\zeta(s)$ and $L(s, \chi)$, Dirichlet's theorem and the prime number theorem without an error term, also for a class modulo $q$. It has no zero-free region, no large sieve and no theorem of Siegel and Walfisz, so most theorems of the later chapters still wait for a formal proof. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

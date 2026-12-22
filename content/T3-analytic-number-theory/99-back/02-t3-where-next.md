@@ -14,7 +14,7 @@ The functional equation of $L(s, \chi)$ came from a theta function in Section 4.
 
 ## T18 The Riemann Zeta Function
 
-Chapters 2, 6, 7 and 12 are the first steps into the theory of $\zeta(s)$. T18 goes on to the region of Vinogradov and Korobov and to moments on the critical line. It proves the density theorems of Ingham, of Huxley, and of Guth and Maynard, and it studies the correlation of the zeros. It also needs P9 Random Matrices.
+Chapters 2, 6, 7 and 12 are the first steps into the theory of $\zeta(s)$. T18 goes on to moments on the critical line, and its milestone is Selberg's central limit theorem for $\log|\zeta(1/2 + it)|$. It proves the density theorems of Ingham, of Huxley, and of Guth and Maynard, and it studies the correlation of the zeros. It also needs P9 Random Matrices.
 
 ## T19 The Circle Method
 
@@ -22,7 +22,7 @@ The sum over primes in Section 9.7 is small when $\alpha$ is not near a fraction
 
 ## T2 Algebraic Number Theory
 
-T2 proves Dirichlet's theorem in another way. The value $L(1, \chi)$ of a real character is, up to simple factors, the number of ideal classes of a quadratic field, so it cannot be 0. Section 8.7 of this book quotes that formula and uses it. T2 needs T1, N5 and A7 Commutative Algebra. If you have read it already, go on to T5 Local Fields.
+T2 proves Dirichlet's theorem in another way. The zeta function of the field of the $q$-th roots of unity is a product of functions $L(s, \chi)$, one for each character modulo $q$ in its primitive form. It has a pole at 1, so no factor $L(1, \chi)$ with $\chi \ne \chi_0$ can be 0. For a real character, T2 also ties $L(1, \chi)$ to the number of ideal classes of a quadratic field. Section 8.7 of this book quotes that formula for negative discriminants and uses it. T2 needs T1, N5 and A7 Commutative Algebra. If you have read it already, go on to T5 Local Fields.
 
 ## T6 Class Field Theory
 
@@ -30,7 +30,7 @@ A class modulo $q$ is a symmetry of the field of the $q$-th roots of unity, and 
 
 ## N8 Fourier Analysis and N10 Dynamical Systems
 
-Section 2.2 proved Poisson's formula for a few functions only, and Section 9.7 proved Weyl's criterion for one sequence. N8 has both in full. N10 looks at the sequence $n\alpha$ as the path of a point that turns around a circle, and it proves theorems about means along such paths.
+Section 2.2 proved Poisson's formula under strong conditions on the function, and Section 9.7 used Weyl's criterion for the sequence $\alpha p$. N8 proves the formula under weaker conditions, and it applies the criterion to other sequences. N10 looks at the sequence $n\alpha$ as the path of a point that turns around a circle, and it proves theorems about means along such paths.
 
 ## Other books
 
