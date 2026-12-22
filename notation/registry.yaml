@@ -3385,6 +3385,8 @@ symbols:
         meaning: the center of a group G, the elements that commute with every element
       - scope: A4/01-rings-ideals
         meaning: the center of a ring R, the elements that commute with every element
+      - scope: D5/05-finite-fields-coding
+        meaning: the Zech logarithm of i
       - scope: D2/10-polya
         meaning: the cycle index of a permutation group G, the mean of p_1^{m_1(g)} ... p_n^{m_n(g)} over g in G
       - scope: G2/06-conics-quadrics
@@ -8840,18 +8842,20 @@ symbols:
     concept: ternary-golay-code
     volume: D5
   # D5 Coding Theory, Chapter 5
-  - latex: 'Z(i)'
-    meaning: the Zech logarithm of i for a generator g of a finite field, g^Z(i) = 1 + g^i
-    concept: zech-logarithm
-    volume: D5
   - latex: 'K_s'
     meaning: the cyclotomic coset of q modulo n that contains s
     concept: cyclotomic-coset
     volume: D5
+    local:
+      - scope: A8/06-mackey-theory
+        meaning: the intersection of K and sHs^{-1}
   - latex: 'V_j'
     meaning: the entry j of the Fourier transform V of a word v over a finite field, V_j = v(alpha^j)
     concept: finite-field-fourier-transform
     volume: D5
+    local:
+      - scope: C5/07-k-means
+        meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra

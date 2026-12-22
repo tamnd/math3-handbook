@@ -15,4 +15,4 @@ title: Summary
 | --- | --- | --- |
 | $Z(i)$ | the Zech logarithm of $i$ | @sec:ffc-primitive |
 | $K_s$ | the cyclotomic coset of $q$ modulo $n$ that contains $s$ | @sec:ffc-cyclotomic |
-| $V_j$ | the value of the transform of $v$ at the index $j$ | @sec:ffc-fourier |
+| $V_j$ | the entry $j$ of the Fourier transform $V$ of a word $v$ over a finite field, $V_j = v(\alpha^j)$ | @sec:ffc-fourier |
