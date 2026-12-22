@@ -20,7 +20,7 @@ What do the signs mean? The temperature in a steady state satisfies $-\Delta u +
 
 ## The plan
 
-N9 used means over spheres, and a general operator has no such means. We need comparison functions. @sec:emx-weak and @sec:emx-strong treat $c \ge 0$ and functions of class $C^2$, @sec:emx-negative treats $c < 0$, and @sec:emx-weak-solutions treats functions in $H^1(U)$. Then we apply the principle to functions built from $u$: to $|\nabla u|^2$ in @sec:emx-bernstein, and to the difference of $u$ and its mirror image in @sec:emx-moving-planes. In N9 Perron's method gave the existence of harmonic functions. @sec:emx-iteration gives it for nonlinear equations, and @sec:emx-computing on a computer.
+N9 used means over spheres, and a general operator has no such means. We need comparison functions. In N9 Perron's method gave the existence of harmonic functions. @sec:emx-iteration gives it for nonlinear equations, and @sec:emx-computing on a computer.
 
 ::: check chk:emx-opening
 1. Let $u$ be of class $C^2$ with a local minimum at $x_0 \in U$. What does @eq:emx-at-maximum become?

@@ -25,7 +25,7 @@ Give two solutions of $-\Delta u - u = 0$ with $u = 0$ on $\partial U$, first in
 :::
 
 ::: exercise exr:emx-two-domains {level=1}
-Let $V \subset U$ be bounded. Let $-\Delta u = 1$ in $U$ and $-\Delta v = 1$ in $V$, with $u = 0$ on $\partial U$ and $v = 0$ on $\partial V$. Show that $v \le u$ in $V$. Use this and two discs to bound $u(0)$ for the square $U = (-1, 1)^2$ from both sides.
+Let $U$ be bounded, and let $V \subset U$ be open. Let $-\Delta u = 1$ in $U$ and $-\Delta v = 1$ in $V$, with $u = 0$ on $\partial U$ and $v = 0$ on $\partial V$. Show that $v \le u$ in $V$. Use this and two discs to bound $u(0)$ for the square $U = (-1, 1)^2$ from both sides.
 :::
 
 ::: exercise exr:emx-narrow {level=2}
@@ -68,7 +68,7 @@ Let $U$ be bounded, symmetric in the plane $x_1 = 0$ and convex in the direction
 :::
 
 ::: exercise exr:emx-serrin {level=3}
-Let $U$ be bounded and connected with a boundary of class $C^2$. Let $u$ be of class $C^2$ on $\bar U$ with $-\Delta u = 1$ in $U$, $u = 0$ and $\partial_\nu u = -\kappa$ on $\partial U$, where $\kappa$ is a constant. Serrin proved that $U$ is a ball. Move the plane $x_1 = \lambda$ from the right. Let $\Sigma_\lambda'$ be the mirror image of the cap $\Sigma_\lambda = U \cap \{ x_1 > \lambda \}$. You may use this fact: it stays in $U$ until a first $\lambda^*$. There (a) $\bar \Sigma_{\lambda^*}'$ touches $\partial U$ at a point with $x_1 < \lambda^*$, or (b) the plane is orthogonal to $\partial U$ at some point.
+Let $n \ge 2$, and let $U$ be bounded and connected with a boundary of class $C^2$. Let $u$ be of class $C^2$ on $\bar U$ with $-\Delta u = 1$ in $U$, $u = 0$ and $\partial_\nu u = -\kappa$ on $\partial U$, where $\kappa$ is a constant. Serrin proved that $U$ is a ball. Move the plane $x_1 = \lambda$ from the right. Let $\Sigma_\lambda'$ be the mirror image of the cap $\Sigma_\lambda = U \cap \{ x_1 > \lambda \}$. You may use this fact: it stays in $U$ until a first $\lambda^*$. There (a) $\bar \Sigma_{\lambda^*}'$ touches $\partial U$ at a point with $x_1 < \lambda^*$, or (b) the plane is orthogonal to $\partial U$ at some point.
 
 1. Let $w(x) = u(x^{\lambda^*}) - u(x)$ in the cap. Show that $w$ is harmonic and $w \ge 0$. In each component of the cap $w > 0$ or $w = 0$.
 2. Show with Hopf's lemma that in case (a) $w = 0$ in some component.
@@ -115,4 +115,4 @@ Prove in Lean: if $u$ is of class $C^2$ on $(0, 1)$ with $-u'' < 0$ there, then 
 
 - Which proofs of this chapter look at one point, and which look at a set of positive measure? Which properties of $u$ does each kind need?
 - "The problem is symmetric, so the solution is symmetric." Give an example where this is false, and say what @thm:emx-moving-planes adds.
-- Project: fill a square with grid points, fix the values at the boundary, and replace each inner value by the mean of its four neighbors, again and again, by hand or in a spreadsheet. Start once from below and once from above. When do the two tables agree to two digits?
+- Project: fill a square with grid points and fix the values at the boundary. Replace each inner value by the mean of its four neighbors, again and again, by hand or in a spreadsheet. Start once from below and once from above. When do the two tables agree to two digits?

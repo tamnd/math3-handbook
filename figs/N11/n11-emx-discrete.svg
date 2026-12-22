@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.18pt" height="142.18pt" viewBox="0 0 355.18 142.18">
-<!-- figure n11-emx-discrete from figs/N11/n11-emx-discrete.py, function draw; fig:emx-discrete -->
-<metadata id="m3-figure">{"name": "n11-emx-discrete", "source": "figs/N11/n11-emx-discrete.py", "function": "draw", "labels": ["fig:emx-discrete"], "sha256": "4403262f2f8ee3c4501b828407591a16534d5a29ec0170832d4f4ea9c8b84189", "alt": "Two panels over the interval from 0.4 to 1, each with a thin curve that stays near 0 and rises to 1 close to the right end. (a) Points at the distance 0.1, joined by segments, swing above and below the axis with a growing size and reach -0.33 before the end. (b) Points at the distance 0.025 rise and stay close to the curve."}</metadata>
+<!-- figure n11-emx-discrete from figs/N11/n11-emx-discrete.py, function draw; no label -->
+<metadata id="m3-figure">{"name": "n11-emx-discrete", "source": "figs/N11/n11-emx-discrete.py", "function": "draw", "labels": [], "sha256": "1be3d72d5254fd64631ad98bc5b506edc6c33a29056dbd1c4351f9735d23e959", "alt": "Two panels over the interval from 0.4 to 1, each with a smooth curve that stays near 0 and rises to 1 close to the right end. (a) Points at the distance 0.1, joined by segments, swing above and below the axis with a growing size and reach -0.33 before the end. (b) Points at the distance 0.025 rise and stay close to the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

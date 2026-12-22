@@ -77,7 +77,7 @@ $$ \lVert \nabla u_- \rVert^2 \le -\int_U c \, u_-^2 \, dx \le \gamma \, \lVert 
 The factor on the right is smaller than $1$. So $\nabla u_- = 0$, and $u_- = 0$ by @lem:emx-volume.
 :::
 
-Let $u$ be of class $C^2$ on $U$ and continuous on $\bar U$, with bounded derivatives of the first order and a bounded $\Delta u$. Let $-\Delta u + cu \ge 0$ in $U$ and $u \ge 0$ on $\partial U$. Then the hypotheses hold: $u_- \in H_0^1(U)$ by @prop:esb-zero-boundary, and the weak inequality follows from @prop:ewk-classical. This is the case that we need in @sec:emx-moving-planes. Chapter 10 has the principle in small domains for general operators in nondivergence form.
+Let $u$ be of class $C^2$ on $U$ and continuous on $\bar U$, with bounded derivatives of the first order and a bounded $\Delta u$. Let $-\Delta u + cu \ge 0$ in $U$ and $u \ge 0$ on $\partial U$. Then the hypotheses hold: $u_- \in H_0^1(U)$ by @prop:esb-zero-boundary, and the weak inequality follows from @prop:ewk-classical. This is the case that we need in @sec:emx-moving-planes.
 
 ::: check chk:emx-negative
 1. In @prop:emx-supersolution we ask for $w > 0$ on $\bar U$. Show with $\mu = \pi^2$ in @ex:emx-threshold that $w > 0$ in $U$ is not enough.

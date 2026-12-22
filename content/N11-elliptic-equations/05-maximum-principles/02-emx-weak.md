@@ -6,7 +6,7 @@ title: The weak maximum principle
 
 For functions $a_{ij} = a_{ji}$, $b_i$, $c$ on $U$ the operator
 $$ Lu = -\sum_{i,j=1}^n a_{ij} \, \partial_{ij} u + b \cdot \nabla u + c u $$ {#eq:emx-operator}
-is in **nondivergence form**. It acts on functions of class $C^2$. We write $A = (a_{ij})$ and assume always that $L$ is uniformly elliptic, that is, @eq:ewk-elliptic holds at each point $x \in U$. The coefficients need not be continuous. If $A$ is of class $C^1$, an operator in [[divergence-form-operator|divergence form]] is also of the form @eq:emx-operator, with the drift $b_j - \sum_i \partial_i a_{ij}$.
+is in **nondivergence form**. It acts on functions of class $C^2$. We write $A = (a_{ij})$ and assume always that $L$ is uniformly elliptic, that is, @eq:ewk-elliptic holds at each point $x \in U$. The coefficients need not be continuous. If $A$ is of class $C^1$, an operator in [[divergence-form-operator|divergence form]] is also of the form @eq:emx-operator, with the matrix $\frac12 (A + A^T)$ and the drift $b_j - \sum_i \partial_i a_{ij}$.
 
 A function $u$ of class $C^2$ is a **subsolution** of $Lu = f$ if $Lu \le f$ in $U$, and a **supersolution** if $Lu \ge f$ in $U$. For $L = -\Delta$ and $f = 0$ the subsolutions are the subharmonic functions of N9.
 
@@ -61,7 +61,7 @@ Then $0 \le z \le C$ in $U$, and by @eq:emx-exponential $L_0 z \ge k ( k - \lVer
 Let $v = \max_{\partial U} u_+ + z \sup_U f_+$. Since $v \ge 0$ and $c \ge 0$, we get $Lv \ge L_0 v \ge \sup_U f_+ \ge Lu$, and $v \ge u$ on $\partial U$. So $u \le v$ by @cor:emx-comparison. For the last statement use the result for $u$ and for $-u$.
 :::
 
-The constant $C$ depends only on $d$, $a_0$ and $\lVert b \rVert_\infty$, and not on $c \ge 0$, on $a_1$ or on the shape of $U$.
+The constant $C$ depends only on $d$, $a_0$ and $\lVert b \rVert_\infty$, and not on $c \ge 0$, on $a_1$ or on the shape of $U$. Scaling to $d = 1$ gives the constant $\frac{d^2}{a_0} \big( e^{1 + d \lVert b \rVert_\infty / a_0} - 1 \big)$, which has the right size $d^2$ for thin domains.
 
 ::: example ex:emx-ball (The comparison function of the unit ball)
 In $U = B_1$ let $z = \frac{1}{2n} (1 - |x|^2)$. Then $-\Delta z = 1$ and $z = 0$ on $\partial B_1$. So $-\Delta u = f$ with $u = 0$ on $\partial B_1$ gives $|u| \le z \, \sup |f|$, with equality for $f = 1$. This is @prop:plp-bound.

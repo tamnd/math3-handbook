@@ -16,7 +16,7 @@ Suppose that $m_{ij} \le 0$ for $j \ne i$, that $\sum_j m_{ij} \ge 0$ for each $
 :::
 
 ::: proof
-*Part 1.* Let $M$ be the maximum of $W$ on $I \cup J$. If $M \le 0$, we are done. Otherwise let $W_i = M > 0$ for some $i \in I$. With $\sigma_i = \sum_j m_{ij} \ge 0$ we have
+*Part 1.* Let $M$ be the maximum of $W$ on $I \cup J$. If $M \le 0$, or if $W = M$ at a point of $J$, we are done. Otherwise $W_i = M > 0$ for some $i \in I$. With $\sigma_i = \sum_j m_{ij} \ge 0$ we have
 $$ 0 \ge (L_h W)_i = \sigma_i M + \sum_{j \ne i} |m_{ij}| \, (M - W_j) \ge 0 . $$ {#eq:emx-discrete-contact}
 So each term is $0$, and $W_j = M$ for every $j$ with $m_{ij} \ne 0$. So $W = M$ at all points of a chain from $i$, also at the last one, which is in $J$.
 
@@ -29,7 +29,7 @@ As in @prop:plp-five-point, a comparison function on the grid then gives an erro
 
 For $-u'' + bu' + cu$ with $c \ge 0$ take the centered difference $\frac{1}{2h} ( W_{i+1} - W_{i-1} )$ for $u'$. The coefficients beside the diagonal are
 $$ m_{i, i-1} = -\frac{1}{h^2} \Big( 1 + \frac{b h}{2} \Big) , \qquad m_{i, i+1} = -\frac{1}{h^2} \Big( 1 - \frac{b h}{2} \Big) . $$ {#eq:emx-scheme}
-Both are at most $0$ exactly for $|b| h \le 2$. For a larger step one of them is positive, and @prop:emx-discrete does not apply. A one-sided difference repairs this. For $b > 0$ take $\frac1h ( W_i - W_{i-1} )$, and for $b < 0$ take $\frac1h ( W_{i+1} - W_i )$. This is the *upwind* difference: it looks to the side from which the drift comes. The coefficients are then $-\frac{1}{h^2} (1 + b_+ h)$ and $-\frac{1}{h^2} (1 + b_- h)$, with the right sign for each $h$. The price is an error of the order $h$ in place of $h^2$.
+Both are at most $0$ exactly for $|b| h \le 2$. For $|b| h < 2$ both are negative, so there is a chain from each point. For a larger step one of them is positive, and @prop:emx-discrete does not apply. A one-sided difference repairs this. For $b > 0$ take $\frac1h ( W_i - W_{i-1} )$, and for $b < 0$ take $\frac1h ( W_{i+1} - W_i )$. This is the *upwind* difference: it looks to the side from which the drift comes. The coefficients are then $-\frac{1}{h^2} (1 + b_+ h)$ and $-\frac{1}{h^2} (1 + b_- h)$, with the right sign for each $h$. The price is an error of the order $h$ in place of $h^2$.
 
 ::: algorithm alg:emx-scheme (A scheme with the right signs)
 Input: the number $n$ of intervals, the functions $b$ and $c$, and a choice. Output: the three diagonals of the matrix for $-u'' + bu' + cu$ on $(0, 1)$ with $h = \frac1n$. The difference for $u'$ is centered where $|b| h \le 2$, and elsewhere it is upwind if this is wanted.
@@ -66,7 +66,7 @@ Let $-u'' + 40 u' = 0$ on $(0, 1)$ with $u(0) = 0$ and $u(1) = 1$. The solution 
 :::
 
 ::: figure fig:emx-discrete {fig=n11-emx-discrete width=0.95}
-The solution of $-u'' + 40u' = 0$ with $u(0) = 0$ and $u(1) = 1$, thin, and the grid function of centered differences, points, for $x \ge 0.4$. (a) $h = \frac1{10}$, so $|b| h = 4 > 2$: the signs change from point to point. (b) $h = \frac1{40}$, so $|b| h = 1 < 2$: the values increase.
+The solution of $-u'' + 40u' = 0$ with $u(0) = 0$ and $u(1) = 1$, a smooth gray curve, and the grid function of centered differences, points joined by segments, for $x \ge 0.4$. (a) $h = \frac1{10}$, so $|b| h = 4 > 2$: the signs change from point to point. (b) $h = \frac1{40}$, so $|b| h = 1 < 2$: the values increase.
 :::
 
 ## The iteration on a grid
@@ -106,7 +106,7 @@ For $-u'' = 20 u (1 - u)$, $K = 20$ and $h = \frac{1}{200}$ the program gives th
 | from $0.1 \sin \pi x$ | 0.1000 | 0.1279 | 0.1618 | 0.2464 | 0.4369 |
 | from $1$ | 1.0000 | 0.7886 | 0.7096 | 0.6367 | 0.5975 |
 
-The limit is between the two values of each column. So after $k$ steps we know an interval that contains the solution of the difference equation. From above, each step multiplies the error by about $0.67$, and an error of $10^{-6}$ needs $31$ steps. A larger $K$ is allowed, but it makes each step smaller: with $K = 80$ the number is $107$. With $K = 0$ the start $u_0 = 1$ gives $u_1 = 0$, and the positive solution is lost.
+The limit is between the two values of each column. So after $k$ steps we know an interval that contains the solution of the difference equation. From above, each step multiplies the error by about $0.67$, and an error of $10^{-6}$ needs $31$ steps. A larger $K$ is allowed, but it makes each step smaller: with $K = 80$ the number is $107$.
 :::
 
 For $-u'' - \mu u$ on $(0, 1)$ the smallest eigenvalue of the scheme for $-u''$ is $\frac{4}{h^2} \sin^2 \frac{\pi h}{2}$, with the eigenvector $\sin (\pi i h)$. The scheme turns positive data into positive grid functions exactly for $\mu$ below this number. For $h = \frac{1}{200}$ it is $9.8694$, and in @ex:emx-threshold it was $\pi^2 = 9.8696$.

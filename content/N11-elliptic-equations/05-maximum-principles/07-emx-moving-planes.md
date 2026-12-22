@@ -34,7 +34,7 @@ Choose a compact set $K \subset \Sigma_{\lambda^*}$ with $|\Sigma_{\lambda^*} \s
 If $|x| = |y|$ and $x \ne y$, the reflection in the plane through $0$ with the normal $x - y$ takes $x$ to $y$. So $u(x) = u(y)$, and $u$ is radial. With $\varphi(r) = u(r e_1)$ we have $\varphi'(r) = \partial_1 u(r e_1) < 0$ for $0 < r < R$.
 :::
 
-This is the **method of moving planes**. The sign of $c_\lambda$ is unknown. It plays no part, because we use the principle only on small sets. In step 3 the compact set $K$ may be large, because there $w_\lambda > 0$ is known already.
+This is the **method of moving planes**. The sign of $c_\lambda$ is unknown. It plays no part, because we use the principle only on small sets.
 
 ## What cannot be dropped
 
@@ -44,10 +44,10 @@ Let $B = B_{\sqrt 2}$. The function $u_0(x) = 1 - (|x|^2 - 1)_+^3$ is of class $
 A computation gives $-\Delta u = 24 \, t (1 + t) + 6n \, t^2$ with $t = (1 - u)^{1/3}$ where $u < 1$, and $-\Delta u = 24 n \, \sigma^2 - 96 \, \sigma (1 - \sigma)$ with $\sigma = (u - 1)^{1/3}$ where $u > 1$. So $-\Delta u = f(u)$ with a continuous $f$. But $f(s)$ is of the size $|s - 1|^{1/3}$ near $s = 1$, and $f$ is not Lipschitz there.
 :::
 
-The domain is important too, because the image of the cap must lie in it. This is true for a set that is symmetric in the plane $x_1 = 0$ and convex in the direction $x_1$ (@exr:emx-convex-direction). In an annulus $\{ \rho < |x| < R \}$ the image of a cap falls into the hole, and the conclusion is false. Coffman studied $-\Delta u + m^2 u = u^3$ in a plane annulus. The number of positive solutions that are different up to rotations tends to infinity for $m \to \infty$ [@coffman1984]. @fig:emx-annulus shows two solutions for $m = 0$ that we computed.
+The domain is important too, because the image of the cap must lie in it. This is true for a set that is symmetric in the plane $x_1 = 0$ and convex in the direction $x_1$ (@exr:emx-convex-direction). In an annulus $\{ \rho < |x| < R \}$ the image of a cap falls into the hole, and the conclusion is false. Coffman found many positive solutions in a thin plane annulus. The number of those that are different up to rotations tends to infinity when the ratio of the two radii tends to $1$ [@coffman1984]. @fig:emx-annulus shows two solutions for $m = 0$ that we computed.
 
 ::: figure fig:emx-annulus {fig=n11-emx-annulus width=0.95}
-Positive solutions of $-\Delta u = u^3$ in the annulus $1 < |x| < 2$ with $u = 0$ on both circles, computed on a polar grid with $60 \times 256$ points. Level lines at $20$, $40$, $60$ and $80$ percent of the maximum. (a) The radial solution. (b) A solution that has its maximum in one direction only.
+Positive solutions of $-\Delta u = u^3$ in the annulus $1 < |x| < 2$ with $u = 0$ on both circles, computed on a polar grid with $60$ intervals in $r$ and $256$ angles. Level lines at $20$, $40$, $60$ and $80$ percent of the maximum. (a) The radial solution. (b) A solution that has its maximum in one direction only.
 :::
 
 ::: check chk:emx-moving-planes

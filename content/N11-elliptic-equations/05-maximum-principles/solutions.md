@@ -33,7 +33,7 @@ title: Solutions
 ::: answer chk:emx-weak-solutions
 1. Yes. The function $u_+$ is in $H^1(U)$, continuous on $\bar U$ and $0$ on $\partial U$. So it is in $H_0^1(U)$ by @prop:esb-zero-boundary.
 2. In $c u v_k \ge 0$: where $v_k > 0$ we have $u > k \ge 0$.
-3. Yes. By @cor:emx-solvability the space $N$ of $L$ is $\{ 0 \}$. By @thm:ewk-fredholm the space $N^*$ has the same dimension, so $L^* v = 0$ has only the solution $0$. The theorem for $L^*$ gives the rest.
+3. Yes. By @cor:emx-solvability $L$ maps $H_0^1(U)$ one to one onto $H^{-1}(U)$, with a bounded inverse. The transpose of this map is $L^*$, because its form is $a^*(v, u) = a(u, v)$. So $L^*$ has the same property.
 4. With $\beta = -B$ the formula gives $u(0) = \frac{e^{-B} - 1 + B}{B^2} \approx \frac1B$. The drift to the center brings the cold of the boundary in.
 :::
 

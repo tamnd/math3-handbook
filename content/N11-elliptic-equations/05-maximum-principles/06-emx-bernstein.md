@@ -26,14 +26,14 @@ $$ \Delta (\zeta^2 P) = \zeta^2 \Delta P + 2 \nabla (\zeta^2) \cdot \nabla P + P
 *Comparison.* The function $z + \frac{\lambda M F}{n} |x|^2$ has a Laplacian that is not negative. By @thm:emx-weak its value at $0$ is at most its maximum on $\partial B$, where $\zeta = 0$. So $|\nabla u(0)|^2 \le z(0) \le \lambda M^2 + \frac{\lambda M F}{n} R^2$.
 :::
 
-For $f = 0$ the bound is $|\nabla u(y)| \le \sqrt{2n + 16} \, \frac MR$. The mean value property gave $\frac nR M$ in @prop:plp-gradient. For $n \ge 6$ the new constant is smaller, although the proof knows nothing about means.
+For $f = 0$ the bound is $|\nabla u(y)| \le \sqrt{2n + 16} \, \frac MR$. The constant in @prop:plp-gradient is smaller, but its proof needs the mean value property. The new proof does not, and it allows $f \ne 0$.
 
-This is **Bernstein's gradient method**. The choice $\zeta^2 P + \lambda u^2$ is typical: the second derivatives enter with a good sign, the cutoff costs a multiple of $P$, and $\lambda u^2$ repays it. The proof needs three derivatives of $u$, but they do not appear in the bound.
+This is **Bernstein's gradient method**. The proof needs three derivatives of $u$, but they do not appear in the bound.
 
 ::: example ex:emx-front (A bound on the whole space)
 Let $u$ be a solution of $-\Delta u = u - u^3$ on $\mathbb{R}^2$ of class $C^3$ with $|u| \le 1$. We use the proposition with $M = 1$. The maximum of $|s - s^3|$ on $[-1, 1]$ is $F = \frac{2}{3 \sqrt 3} = 0.3849$, and $G = 1$. In each ball
 $$ |\nabla u(y)|^2 \le \Big( 1 + \frac{20}{R^2} \Big) \Big( 1 + \frac{F}{2} R^2 \Big) . $$
-The right side is smallest for $R^2 = \sqrt{40 / F} = 10.19$, and there it is $8.77$. So $|\nabla u| \le 2.97$ on the whole plane, for every solution. The solution $u = \tanh (x_1 / \sqrt 2)$ has the largest gradient $\frac{1}{\sqrt 2} = 0.707$. The constant is not sharp, but the bound does not depend on the solution.
+The right side is smallest for $R^2 = \sqrt{40 / F} = 10.19$, and there it is $8.77$. So $|\nabla u| \le 2.97$ on the whole plane, for every solution. The solution $u = \tanh (x_1 / \sqrt 2)$ has the largest gradient $\frac{1}{\sqrt 2} = 0.707$.
 :::
 
 ::: check chk:emx-bernstein

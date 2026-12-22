@@ -31,10 +31,10 @@ $$ \frac{u(x_0) - u(x_0 - t\nu)}{t} \ge \varepsilon \, \frac{h(x_0 - t \nu)}{t} 
 :::
 
 ::: figure fig:emx-hopf {fig=n11-emx-hopf width=0.95}
-(a) A ball in $U$ that touches the boundary at $x_0$, and the ring $\frac R2 < |x| < R$, shaded. (b) The function $h$ on a radius for $R = 1$ and $k = 2, 4, 8$, divided by its value at $\frac R2$. It is $0$ for $|x| = R$ with a slope that is not $0$. For large $k$ it is convex along the radius in the whole ring, and this gives $L_+ h < 0$.
+(a) A ball in $U$ that touches the boundary at $x_0$, and the ring $\frac R2 < |x - y| < R$, shaded. (b) The function $h$ on a radius for $R = 1$ and $k = 2, 4, 8$, divided by its value at $\frac R2$. It is $0$ for $|x| = R$ with a slope that is not $0$. For large $k$ it is convex along the radius in the whole ring, and this gives $L_+ h < 0$.
 :::
 
-The lemma needs an *interior ball* at $x_0$: a ball in $U$ with $x_0$ on its boundary. For a boundary of class $C^2$ it exists at every point. At a corner it does not, and there the lemma is false (@exr:emx-corner). Remember the third case: if the value at the point of contact is $0$, the sign of $c$ plays no part.
+The lemma needs an *interior ball* at $x_0$: a ball in $U$ with $x_0$ on its boundary. For a boundary of class $C^2$ it exists at every point. At a corner with an angle below $\pi$ it does not, and there the lemma is false (@exr:emx-corner). Remember the third case: if the value at the point of contact is $0$, the sign of $c$ plays no part.
 
 ## No maximum inside
 

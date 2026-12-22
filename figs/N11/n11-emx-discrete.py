@@ -28,7 +28,7 @@ COARSE, FINE = grid(10), grid(40)
 assert abs(COARSE[9] + 0.3334) < 1e-4 and abs(FINE[39] - 0.3333) < 1e-4 and abs(exact(0.975) - 0.3679) < 1e-4
 assert all(a <= b for a, b in zip(FINE, FINE[1:])) and COARSE[8] > 0 > COARSE[9]
 
-ALT = ("Two panels over the interval from 0.4 to 1, each with a thin curve that stays near 0 and rises to 1 close to the "
+ALT = ("Two panels over the interval from 0.4 to 1, each with a smooth curve that stays near 0 and rises to 1 close to the "
        "right end. (a) Points at the distance 0.1, joined by segments, swing above and below the axis with a growing "
        "size and reach -0.33 before the end. (b) Points at the distance 0.025 rise and stay close to the curve.")
 
