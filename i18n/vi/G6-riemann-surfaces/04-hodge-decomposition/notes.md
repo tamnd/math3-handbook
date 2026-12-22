@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/notes.md
-source_hash: "a4f254fc"
+source_hash: "820a5b82"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ Trong Mathlib [@mathlib2026], bổ sung đầy đủ của một không gian đ�
 
 ## Sách khác
 
-Donaldson [@donaldson2011] chứng minh sự tồn tại của các dạng điều hòa trên một mặt compact bằng định lý biểu diễn Riesz và bổ đề Weyl, theo cách mà Mục 4.8 phác thảo. Forster [@forster1981] giải phương trình $\bar\partial f = \eta$ trên các đĩa và thay vào đó dùng đối đồng điều của các bó.
+Donaldson [@donaldson2011] giải phương trình $\Delta \varphi = \rho$ trên một mặt compact bằng định lý biểu diễn Riesz và bổ đề Weyl, theo cách mà Mục 4.8 phác thảo. Forster [@forster1981] giải phương trình $\bar\partial f = \eta$ trên các đĩa và thay vào đó dùng đối đồng điều của các bó.
