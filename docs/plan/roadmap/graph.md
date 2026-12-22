@@ -46,7 +46,7 @@ The topics below appear in more than one volume. Their homes are fixed now so th
 | Lie group | G4 | G12 recalls it |
 | Simplicial set | G10 | X1 recalls it |
 | Dedekind domain | A7 | T2 recalls it |
-| p-adic numbers | T2 | T5 recalls them and builds local fields |
+| p-adic numbers | N3 | T2 recalls them and adds the p-adic integers, expansions and Hensel's lemma; T5 builds local fields |
 | Group cohomology and Galois cohomology of a profinite group | A10 (chapter 6) | T6 adds the cohomology of local and global fields and Tate duality; A11 and G19 recall A10 |
 | Hodge decomposition | G6 (surfaces) | G15 (compact Kähler manifolds) with `generalizes` |
 | Brownian motion | P3 | P4 constructs it in general and proves the strong Markov property; P6 recalls it |
