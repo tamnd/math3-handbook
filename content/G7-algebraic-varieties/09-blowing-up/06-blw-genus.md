@@ -44,7 +44,7 @@ and $d(d - 3) + 2 = (d - 1)(d - 2)$ gives the formula.
 Characteristic $0$ is used for the derivatives and for the last step. A curve of genus $0$ is isomorphic to $\mathbb{P}^1$ (@prop:cdiv-low-genus). So $F$ is rational exactly when the sum in @eq:blw-genus is $(d - 1)(d - 2)/2$.
 
 ::: example ex:blw-genus (Three curves)
-Let $\operatorname{char} k = 0$.
+Let $\operatorname{char} k = 0$. The first two curves are irreducible, because $x^5$ and $x^5 - 1$ are not squares in $k(x)$.
 
 1. $y^2z^3 = x^5$. At $[0 : 0 : 1]$ the equation is $y^2 = x^5$, with the multiplicities $2, 2$ and then $1$. At $[0 : 1 : 0]$ it is $z^3 = x^5$. This is the triple point of @ex:blw-e8, with the multiplicities $3, 2$ and then $1$ (@fig:blw-near). So $g = 6 - (1 + 1 + 3 + 1) = 0$. Indeed $t \mapsto [t^2 : t^5 : 1]$ describes the curve.
 2. $y^2z^3 = x^5 - z^5$. The affine curve $y^2 = x^5 - 1$ is smooth. At $[0 : 1 : 0]$ we have $z^3 = x^5 - z^5$. The tangent line is $z = 0$, and $z = xz_1$ gives $z_1^3 = x^2 - x^2z_1^5$, a double point with the lowest part $-x^2$. The next step gives a smooth point. So $g = 6 - (3 + 1) = 2$.
@@ -105,7 +105,7 @@ The process stops by @thm:blw-resolution. The program works with rational number
 :::
 
 ::: check chk:blw-genus
-1. An irreducible quartic has a point of type $A_3$ and no other singular point. What is its geometric genus?
+1. In all three questions let $\operatorname{char} k = 0$. An irreducible quartic has a point of type $A_3$ and no other singular point. What is its geometric genus?
 2. Why can an irreducible quartic not have a triple point and a double point? Give two reasons.
 3. Find the geometric genus of $y^2z = x^3$ with @eq:blw-genus.
 :::

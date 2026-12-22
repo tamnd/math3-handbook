@@ -7477,7 +7477,7 @@
     vi: phép nổ tại một điểm
   forms:
     en: [blow-up, blow-ups, blow-up of the plane]
-    vi: [phép nổ, các phép nổ]
+    vi: [phép nổ, các phép nổ, phép nổ mặt phẳng]
   home: G7/09-blowing-up/02-blw-point
   prerequisites: [linear-projection-from-center, quasi-projective-variety]
   mathlib: none
@@ -7514,20 +7514,20 @@
 - id: tangent-cone-variety
   term:
     en: tangent cone to a variety
-    vi: nón tiếp tuyến của đa tạp
+    vi: nón tiếp xúc của đa tạp
   forms:
     en: [tangent cones to a variety]
-    vi: [các nón tiếp tuyến của đa tạp]
+    vi: [các nón tiếp xúc của đa tạp]
   home: G7/09-blowing-up/03-blw-strict
   prerequisites: [zariski-tangent-space, tangent-lines-at-singular-point]
   mathlib: none
 - id: resolution-of-curve
   term:
     en: resolution of singularities of a curve
-    vi: giải kì dị của đường cong
+    vi: giải kỳ dị của đường cong
   forms:
     en: [resolutions of singularities of curves]
-    vi: [phép giải kì dị của đường cong]
+    vi: [phép giải kỳ dị của đường cong]
   home: G7/09-blowing-up/04-blw-resolution
   prerequisites: [strict-transform, smooth-point-variety]
   mathlib: none
@@ -7554,10 +7554,10 @@
 - id: divisor-class-on-surface
   term:
     en: class on a blown-up plane
-    vi: lớp trên mặt phẳng nổ
+    vi: lớp trên mặt phẳng được nổ
   forms:
     en: [self-intersection number, self-intersection numbers]
-    vi: [số tự giao, các số tự giao]
+    vi: [lớp của đường cong trên mặt phẳng được nổ, số tự giao, các số tự giao]
   home: G7/09-blowing-up/08-blw-classes
   prerequisites: [exceptional-curve, strict-transform]
   mathlib: none

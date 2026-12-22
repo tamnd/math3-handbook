@@ -14,8 +14,8 @@ In Chapter 11 a smooth cubic surface is the plane blown up at six points. The cl
 
 In the language of schemes, the blow-up of an affine variety along the ideal $I$ of its coordinate ring $A$ is $\operatorname{Proj}$ of the graded ring $A \oplus I \oplus I^2 \oplus \cdots$. For the maximal ideal of a point this is the blow-up of @def:blw-variety. Volume G13 is about schemes. Volume G29 treats resolution in higher dimension. For curves in characteristic $0$ it also uses power series with fractional exponents.
 
-In Mathlib [@mathlib2026] `reesAlgebra` is the graded ring above. There is no blow-up of a variety and no resolution of a curve yet.
+In Mathlib [@mathlib2026] `reesAlgebra` is the graded ring above. There is no blow-up of a variety and no resolution of a curve yet. Mathlib has the normalization of one scheme in another.
 
 ## Other books
 
-Fulton resolves plane curves in Chapter 7 by blow-ups and by quadratic transformations [@fulton1969]. Harris has the blow-up in Lecture 7 and tangent cones in Lecture 20 [@harris1992]. Shafarevich treats blow-ups in Chapter II, Section 4, and intersection numbers on surfaces in Chapter IV [@shafarevich2013]. Kollár's book is about resolution only. Its first chapter gives many proofs for curves [@kollar2007].
+Fulton resolves plane curves in Chapter 7 by blow-ups and by quadratic transformations [@fulton1969]. Harris has the blow-up in Lecture 7 and tangent cones in Lecture 20 [@harris1992]. Shafarevich treats blow-ups in Chapter II, Section 4, and intersection numbers, with the birational maps of surfaces, in Chapter IV [@shafarevich2013]. Kollár's book is about resolution only. Its first chapter gives many proofs for curves [@kollar2007].

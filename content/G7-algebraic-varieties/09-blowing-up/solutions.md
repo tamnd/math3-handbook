@@ -74,7 +74,7 @@ With $x = t^2$ and $y = t^7$ the ring of the curve is $k[t^2, t^7]$, and its int
 :::
 
 ::: solution exr:blw-line-class
-The line has degree $1$ and multiplicity $1$ at $p_1$ and $p_2$. It does not contain $p_3$. So the strict transform has the class $(1; 1, 1, 0)$ with the self-intersection number $1 - 1 - 1 = -1$. The total transform has the class $(1; 0, 0, 0)$ by @eq:blw-total-class, with the number $1$. The total transform is the sum of the strict transform, $E_1$ and $E_2$.
+The line $L$ has degree $1$ and multiplicity $1$ at $p_1, p_2, p_3$. So its strict transform has the class $(1; 1, 1, 1, 0)$ with the self-intersection number $1 - 3 = -2$. The line $M$ contains $p_1$ and $p_4$, but not $p_2$ and $p_3$, because $L$ and $M$ have only $p_1$ in common. So its strict transform has the class $(1; 1, 0, 0, 1)$ with the number $1 - 2 = -1$. The product is $1 - 1 = 0$. By @thm:blw-classes the strict transforms are disjoint, although $L$ and $M$ meet in $p_1$.
 :::
 
 ::: solution exr:blw-ordinary
@@ -102,7 +102,7 @@ Now let $h$ be a regular function on $B$. On the first chart it is a polynomial 
 ::: solution exr:blw-a6
 1. By @prop:blw-double a point of type $A_6$ has $\delta = 3$. A quartic has $(d - 1)(d - 2)/2 = 3$. So @thm:blw-genus says $g = 3 - 3 - s$, where $s \ge 0$ is the sum of $\delta$ over the other singular points. Since $g \ge 0$, we get $s = 0$ and $g = 0$. Each singular point has $\delta \ge 1$, so there is no other one. By @prop:cdiv-low-genus the smooth model is isomorphic to $\mathbb{P}^1$. The function field of the quartic is then $k(t)$, and the quartic is rational.
 
-2. In the part $z = 1$ the equation is $f = (y - x^2)^2 - xy^3$. Its lowest part at the origin is $y^2$. For @lem:pcrv-square we need the series $a(x)$ with $f_y(x, a) = 2(a - x^2) - 3xa^2 = 0$. It is $a = x^2 + \frac{3}{2}x^5 + \cdots$. Then $(a - x^2)^2$ has order at least $10$, and $xa^3 = x^7 + \cdots$. So $g = f(x, a)$ has the order $7$, and the type is $A_6$.
+2. In the part $z = 1$ the equation is $(y - x^2)^2 = xy^3$, with the double tangent line $y = 0$. With $y = xy_1$ we get $(y_1 - x)^2 = x^2y_1^3$. This has the only point $y_1 = 0$ over the origin, with the lowest part $(y_1 - x)^2$. With $y_1 = x(1 + w)$ we get $w^2 = x^3(1 + w)^3$, which has a double point with the lowest part $w^2$. With $w = xw_1$ we get $w_1^2 = x(1 + xw_1)^3$, which is smooth at the origin. So the multiplicities are $2, 2, 2$ and then $1$, and $\delta = 3$.
 
 For the second claim put $x = c^2$, $y = c^4$ and $z = 1 + c^3$. Then
 $$ yz - x^2 = c^4(1 + c^3) - c^4 = c^7 , \qquad (yz - x^2)^2 = c^{14} = c^2 \cdot c^{12} = xy^3 . $$
@@ -205,7 +205,7 @@ Altogether $N(D) \le N(C) - m(m - 1)/2 < N(C)$.
 :::
 
 ::: solution exr:blw-double-points
-Let a surface have the equation $h = 0$. In each chart of a blow-up we substitute in $h$ and divide by the highest power of the coordinate of $E$, as in @eq:blw-strict. This gives the equation of the strict transform if the result has no component inside $E$, and here this is easy to see each time.
+Let a surface have the equation $h = 0$. In each chart of a blow-up we substitute in $h$ and divide by the highest power of the coordinate of $E$, as in @eq:blw-strict. The result is the equation of the strict transform. Every component of its zero set has dimension $2$. So a component over the centre would be the whole plane where the coordinate of $E$ is $0$. Then this coordinate would divide the result, but we divided by its highest power.
 
 1. Let $X_n$ be the surface $xy = z^{n + 1}$ for $n \ge 0$. The surface $X_0$ is isomorphic to a plane. For $n \ge 1$ the only singular point is $0$, because the derivatives $y$ and $x$ vanish only for $x = y = 0$, and then $z = 0$. Let $A$ be the line $x = z = 0$ and $B$ the line $y = z = 0$ on $X_n$. We prove two statements by induction for $n \ge 1$. The exceptional curves form a chain $C_1, \dots, C_n$ of curves isomorphic to $\mathbb{P}^1$, and curves that meet have one common point. The strict transforms of $A$ and $B$ are disjoint, that of $A$ meets only $C_1$, and that of $B$ meets only $C_n$.
 
@@ -225,7 +225,7 @@ At $z_1 = 0$ the lowest part is $q = x_1^2 + yz_1$. At $z_1 = -1$ we put $z_1 = 
 :::
 
 ::: solution exr:blw-compute
-The polynomial $x^b + 1$ has $b$ simple roots, so the affine curve is smooth. If $\lvert a - b \rvert \le 1$, the projective curve is smooth at infinity too. If $b \ge a + 2$, the only singular point is $[0 : 1 : 0]$ with the equation $z^{b - a} = x^b + z^b$. If $a \ge b + 2$, it is $[1 : 0 : 0]$ with the equation $y^a = z^{a - b} + z^a$. The program finds the following numbers. For $a = 1$ or $b = 1$ the genus is $0$.
+The polynomial $x^b + 1$ has $b$ simple roots. So $y^a - (x^b + 1)$ is irreducible by the criterion of Eisenstein in $k[x][y]$, and the affine curve is smooth. If $\lvert a - b \rvert \le 1$, the projective curve is smooth at infinity too. If $b \ge a + 2$, the only singular point is $[0 : 1 : 0]$ with the equation $z^{b - a} = x^b + z^b$. If $a \ge b + 2$, it is $[1 : 0 : 0]$ with the equation $y^a = z^{a - b} + z^a$. The program finds the following numbers. For $a = 1$ or $b = 1$ the genus is $0$.
 
 | $a$ | $b = 2$ | $b = 3$ | $b = 4$ | $b = 5$ | $b = 6$ | $b = 7$ |
 | --- | --- | --- | --- | --- | --- | --- |

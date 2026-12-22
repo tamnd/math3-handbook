@@ -17,7 +17,7 @@ How many blow-ups make the curve $y^2 = x^7$ smooth over the origin? Find $\delt
 :::
 
 ::: exercise exr:blw-line-class {level=1}
-Blow up three points $p_1, p_2, p_3$ of $\mathbb{P}^2$ that are not on a line. Find the classes of the strict transform and of the total transform of the line through $p_1$ and $p_2$, and the self-intersection numbers of these two classes.
+Let $p_1, p_2, p_3$ be three different points on a line $L \subseteq \mathbb{P}^2$, let $p_4$ be a point outside $L$, and let $M$ be the line through $p_1$ and $p_4$. Blow up the four points. Find the classes of the strict transforms of $L$ and $M$, their self-intersection numbers and their product. What does the product say about the two curves?
 :::
 
 ::: exercise exr:blw-ordinary {level=2}
@@ -37,11 +37,11 @@ Let $B$ be the blow-up of $\mathbb{A}^2$ at the origin. Prove that $B$ is not af
 
 ::: exercise exr:blw-a6 {level=2}
 1. Let $\operatorname{char} k = 0$. Prove that an irreducible quartic with a point of type $A_6$ is rational, and that it has no other singular point.
-2. Let $\operatorname{char} k \ne 2$. Show that $[0 : 0 : 1]$ is a point of type $A_6$ on $(yz - x^2)^2 = xy^3$, and that $[c^2 : c^4 : 1 + c^3]$ with $c \in k$ are points of this quartic. How do you find $c$ from the point?
+2. Let $\operatorname{char} k \ne 2$. By @exr:pcrv-parabola the quartic $(yz - x^2)^2 = xy^3$ has a point of type $A_6$ at $[0 : 0 : 1]$. Find the multiplicities of its infinitely near points on the curve by blowing up. Then show that $[c^2 : c^4 : 1 + c^3]$ with $c \in k$ are points of this quartic. How do you find $c$ from the point?
 :::
 
 ::: exercise exr:blw-conics {level=2}
-Let $\kappa$ be the quadratic Cremona transformation. Prove that $\kappa$ carries the irreducible conics through the three points $p_1, p_2, p_3$ of @prop:blw-cremona to the lines that contain none of these points. What are the images of the irreducible conics that contain $p_1$ and $p_2$, but not $p_3$?
+Let $\kappa$ be the quadratic Cremona transformation. Prove that $\kappa$ carries the irreducible conics through the three points $p_1, p_2, p_3$ of @prop:blw-cremona to the lines that contain none of these points. What are the images of the irreducible conics that contain $p_1$ and $p_2$, but not $p_3$? Compare with @exr:mrat-cremona-line.
 :::
 
 ::: exercise exr:blw-quadric {level=3}
@@ -57,7 +57,7 @@ Let $\operatorname{char} k = 0$, and let $f \in k[x]$ have degree $5$ or $6$ and
 :::
 
 ::: exercise exr:blw-dual-cubic {level=3}
-Let $\operatorname{char} k = 0$, let $C = V(F)$ be a smooth cubic, and let $C^*$ be its dual curve (@def:tspc-dual). Prove that $C \to C^*$, $p \mapsto T_pC$ is a resolution of $C^*$, that $C^*$ has degree $6$, and that its singular points are nine cusps. Check the genus formula. *Hint:* near a point $p$ the curve is $v = au^2 + bu^3 + \cdots$ in suitable affine coordinates.
+Let $\operatorname{char} k = 0$, let $C = V(F)$ be a smooth cubic, and let $C^*$ be its dual curve (@def:tspc-dual). Prove that $C \to C^*$, $p \mapsto T_pC$ is a resolution of $C^*$, and that the singular points of $C^*$ are nine cusps. By @exr:bzt-dual-degree the degree of $C^*$ is $6$. Prove this again with the resolution. Check the genus formula. *Hint:* near a point $p$ the curve is $v = au^2 + bu^3 + \cdots$ in suitable affine coordinates.
 :::
 
 ::: exercise exr:blw-total {level=3}

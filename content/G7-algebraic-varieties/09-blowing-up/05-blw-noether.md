@@ -35,7 +35,7 @@ Let $\operatorname{char} k \ne 2$. The cusps $y^2 = x^3$ and $y^2 = 2x^3$ have t
 :::
 
 ::: figure fig:blw-noether {fig=g7-blw-noether width=0.95}
-The two cusps of @ex:blw-two-cusps, their strict transforms after one blow-up, and after two. The numbers are the products of the multiplicities at the common points $p$, $q_1$ and $q_2$. In the last picture both axes are exceptional curves.
+The two cusps of @ex:blw-two-cusps, their strict transforms after one blow-up, and after two. The numbers are the products of the multiplicities at the common points $p$, $q_1$ and $q_2$. The thick lines are exceptional curves: one in the second picture, and both axes in the last.
 :::
 
 ::: check chk:blw-noether
