@@ -11,11 +11,11 @@ Let $\tau$ be a stopping time for $(\mathcal{F}_{t+})$ with $\tau < \infty$ almo
 :::
 
 ::: proof
-Take $\tau_n$ from @lem:ctm-dyadic, and let $W^n_t = B_{\tau_n + t} - B_{\tau_n}$. Let $A \in \mathcal{F}_{\tau+}$ with $A \subseteq \{\tau < \infty\}$, let $t_1, \ldots, t_m \ge 0$, and let $f$ be bounded and continuous on $(\mathbb{R}^d)^m$. For $r = k 2^{-n}$ the event $A \cap \{\tau_n = r\}$ is in $\mathcal{F}_r$, since $A \in \mathcal{F}_{\tau_n}$. On it, $W^n_t = B_{r + t} - B_r$. This process is a Brownian motion that is independent of $\mathcal{F}_r$: use P3, @thm:brown-invariance for each coordinate, and the independence of the coordinates. Sum over $k$:
+Take $\tau_n$ from @lem:ctm-dyadic, and let $W^n_t = B_{\tau_n + t} - B_{\tau_n}$. Let $A \in \mathcal{F}_{\tau+}$ with $A \subseteq \{\tau < \infty\}$, let $t_1, \ldots, t_m \ge 0$, and let $f$ be bounded and continuous on $(\mathbb{R}^d)^m$. For $r = k 2^{-n}$ the event $A \cap \{\tau_n = r\}$ is in $\mathcal{F}_r$, since $A \in \mathcal{F}_{\tau_n}$. On it, $W^n_t = B_{r + t} - B_r$. This process is a Brownian motion that is independent of $\mathcal{F}_r$: use @thm:brown-invariance for each coordinate, and the independence of the coordinates. Sum over $k$:
 $$ \mathbb{E}\big[f(W^n_{t_1}, \ldots, W^n_{t_m}) ; A\big] = \sum_{k \ge 1} \mathbb{P}(A \cap \{\tau_n = k 2^{-n}\}) \, \mathbb{E}\big[f(B_{t_1}, \ldots, B_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(B_{t_1}, \ldots, B_{t_m})\big] . $$ {#eq:ctm-strong-grid}
 As $n \to \infty$, $\tau_n$ decreases to $\tau$, and $W^n_{t_i} \to W_{t_i}$ by continuity. By dominated convergence @eq:ctm-strong-grid holds with $W$ in the place of $W^n$.
 
-The indicator of a closed set $F$ is the decreasing limit of the functions $\max(0, 1 - k \operatorname{dist}(\cdot, F))$, so it may take the place of $f$. For $A = \{\tau < \infty\}$ this says that $W$ has the finite-dimensional laws of $B$. Its paths are continuous, so it is a Brownian motion. For general $A$ it gives the independence, since the events $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ form a π-system (P3, @thm:indep-pi-system).
+The indicator of a closed set $F$ is the decreasing limit of the functions $\max(0, 1 - k \operatorname{dist}(\cdot, F))$, so it may take the place of $f$. For $A = \{\tau < \infty\}$ this says that $W$ has the finite-dimensional laws of $B$. Its paths are continuous, so it is a Brownian motion. For general $A$ it gives the independence, since the events $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ form a π-system (@thm:indep-pi-system).
 :::
 
 If only $\mathbb{P}(\tau < \infty) > 0$, the same proof works on $\{\tau < \infty\}$. For $A \in \mathcal{F}_{\tau+}$ with $A \subseteq \{\tau < \infty\}$ and each measurable set $C$ of paths, $\mathbb{P}(A, W \in C) = \mathbb{P}(A) \, \mathbb{P}(B \in C)$. We use the theorem in this form too. For the motion with the start $x$, the path after $\tau$ is a Brownian motion with the start $B_\tau$.
@@ -43,7 +43,7 @@ For rational $q \ge 0$ let $d_q = \inf\{t \ge q : B_t = 0\}$. This is a stopping
 
 Let $t \in \mathcal{Z}$ be different from all $d_q$. Then $t > 0$. For each rational $q < t$ we have $q \le d_q \le t$, so $q \le d_q < t$. As $q \uparrow t$, the zeros $d_q$ tend to $t$, and $t$ is not isolated.
 
-The set $\mathcal{Z}$ is closed and not empty, so it is a complete metric space. Without isolated points it is uncountable by N3, @prop:baire-perfect-uncountable.
+The set $\mathcal{Z}$ is closed and not empty, so it is a complete metric space. Without isolated points it is uncountable by @prop:baire-perfect-uncountable.
 :::
 
 Most zeros are not of the form $d_q$, since there are only countably many of these. Almost surely no zero of the form $d_q$ has a gap on its right, but it can have one on its left.

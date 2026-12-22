@@ -1,14 +1,14 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/G7-algebraic-varieties/00-front/02-g7-are-you-ready.md
-source_hash: "3c801ce8"
+source_hash: "ee629a6e"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ A7 Đại số giao hoán và G1 Tôpô, và từ A2, A4 và A5 trong bao đóng của chúng. Bài có 15 câu hỏi. Hãy làm với một cây bút chì và không dùng máy tính. Phần lớn mọi người cần khoảng 45 phút. Đáp án ở cuối sách, trong @sec:g7-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi bạn đến chương của cuốn sách này cần nó. Các câu 1, 2, 3, 6, 8, 10 và 13 cần từ Chương 1 trở đi, và các câu 4 và 14 từ Chương 2 trở đi. Câu 5 cần cho Chương 3, và các câu 7, 9 và 11 cho Chương 4. Câu 12 cần cho Chương 5, và câu 15 cho Chương 10.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi bạn đến chương của cuốn sách này cần nó. Các câu 1, 2, 3, 4, 6, 8, 10 và 13 cần từ Chương 1 trở đi, và câu 14 từ Chương 2 trở đi. Câu 5 cần cho Chương 3, và các câu 7, 9 và 11 cho Chương 4. Câu 12 cần cho Chương 5, và câu 15 cho Chương 10.
 
 Trong mọi câu hỏi, $k$ là một trường.
 

@@ -1,14 +1,14 @@
 ---
 title: Giới hạn martingale
 source: content/P4-stochastic-processes/08-branching-processes/04-brp-martingale.md
-source_hash: "71d7229a"
+source_hash: "92966a0e"
 translator: agent
 reviewed_by: ""
 ---
 
-Một dòng trên tới hạn sống sót thì tiến ra vô cùng. Kích thước của nó tại thời điểm $n$ có cỡ $m^n$ không? Cho $1 < m < \infty$. Theo P3, @prop:mconv-branching, các tỉ số $W_n = Z_n / m^n$ là một martingale không âm, nên chúng hội tụ hầu chắc chắn tới một giới hạn $W$ với $\mathbb{E}[W] \le 1$. Nếu giới hạn dương thì kích thước là $Z_n \approx W m^n$. Còn lại một thừa số ngẫu nhiên từ các thế hệ đầu, và mọi sự tăng trưởng về sau đều đều đặn.
+Một dòng trên tới hạn sống sót thì tiến ra vô cùng. Kích thước của nó tại thời điểm $n$ có cỡ $m^n$ không? Cho $1 < m < \infty$. Theo @prop:mconv-branching, các tỉ số $W_n = Z_n / m^n$ là một martingale không âm, nên chúng hội tụ hầu chắc chắn tới một giới hạn $W$ với $\mathbb{E}[W] \le 1$. Nếu giới hạn dương thì kích thước là $Z_n \approx W m^n$. Còn lại một thừa số ngẫu nhiên từ các thế hệ đầu, và mọi sự tăng trưởng về sau đều đều đặn.
 
-@fig:brp-martingale cho thấy điều này với phân phối Lotka. Nếu $\sigma^2 < \infty$ thì $\mathbb{E}[W] = 1$ và $\operatorname{Var}(W) = \sigma^2/(m(m - 1))$ (P3, @exr:mconv-branching-l2). Với phân phối Lotka, phương sai là $15.3$. Một dòng sống sót với xác suất $0.1203$, nên khi biết dòng sống sót, trung bình của $W$ là $1/0.1203 = 8.31$. Tính trung bình, một dòng họ sống sót lớn hơn $m^n$ tám lần.
+@fig:brp-martingale cho thấy điều này với phân phối Lotka. Nếu $\sigma^2 < \infty$ thì $\mathbb{E}[W] = 1$ và $\operatorname{Var}(W) = \sigma^2/(m(m - 1))$ (@exr:mconv-branching-l2). Với phân phối Lotka, phương sai là $15.3$. Một dòng sống sót với xác suất $0.1203$, nên khi biết dòng sống sót, trung bình của $W$ là $1/0.1203 = 8.31$. Tính trung bình, một dòng họ sống sót lớn hơn $m^n$ tám lần.
 
 ::: figure fig:brp-martingale {fig=p4-brp-martingale width=1.0}
 Các tỉ số $W_n = Z_n / m^n$ với 60 dòng mô phỏng theo phân phối Lotka. Các dòng còn sống sau 60 thế hệ được tô màu, các dòng khác màu xám. Lúc đầu các quỹ đạo có màu dao động mạnh. Sau thế hệ 40, mỗi quỹ đạo gần như nằm ngang, ở độ cao riêng của nó.
@@ -70,7 +70,7 @@ vì $\hat p_k / k = p_k / m$. Có $Z_n(t)$ cách chọn $v_n$, nên $\mathbb{Q}(
 
 *Sự hội tụ dưới $\mathbb{Q}$.* Theo phần thứ nhất, $W_n > 0$ hầu chắc chắn dưới $\mathbb{Q}$. Với $A \in \mathcal{F}_n$,
 $$ \mathbb{E}_{\mathbb{Q}}[1/W_{n+1} ; A] = \mathbb{P}(A \cap \{Z_{n+1} > 0\}) \le \mathbb{P}(A \cap \{Z_n > 0\}) = \mathbb{E}_{\mathbb{Q}}[1/W_n ; A] . $$
-Vậy $1/W_n$ là một martingale trên không âm dưới $\mathbb{Q}$, và nó hội tụ (P3, @prop:mconv-supermartingale). Do đó $W_n$ hội tụ trong $(0, \infty]$, và $\liminf_n W_n < \infty$ cũng là $\sup_n W_n < \infty$, sai khác một tập có độ đo không của $\mathbb{Q}$.
+Vậy $1/W_n$ là một martingale trên không âm dưới $\mathbb{Q}$, và nó hội tụ (@prop:mconv-supermartingale). Do đó $W_n$ hội tụ trong $(0, \infty]$, và $\liminf_n W_n < \infty$ cũng là $\sup_n W_n < \infty$, sai khác một tập có độ đo không của $\mathbb{Q}$.
 
 *Trung bình.* Cho $K > 0$ và $B_n = \{W_j \le K \text{ với } j \le n\} \in \mathcal{F}_n$. Khi đó $\mathbb{E}[W_n ; B_n] = \mathbb{Q}(B_n)$. Các biến $W_n \mathbf{1}_{B_n}$ bị chặn bởi $K$. Dưới $\mathbb{P}$ chúng hội tụ tới $W \mathbf{1}_{B}$ với $B = \{\sup_j W_j \le K\}$. Vậy $\mathbb{E}[W ; \sup_j W_j \le K] = \mathbb{Q}(\sup_j W_j \le K)$. Cho $K \to \infty$. Dưới $\mathbb{P}$ cận trên đúng hữu hạn hầu chắc chắn, và vế trái tiến tới $\mathbb{E}[W]$.
 :::
@@ -82,7 +82,7 @@ Vậy câu hỏi “$W = 0$ dưới $\mathbb{P}$ không?” trở thành câu h�
 ::: proof (Chứng minh @thm:brp-kesten-stigum)
 Gọi $X_j$ là số con của $v_{j-1}$. Dưới $\mathbb{Q}$, các $X_1, X_2, \ldots$ độc lập cùng phân phối với phân phối $\hat p$, và
 $$ \mathbb{E}_{\mathbb{Q}}[\log X_1] = \sum_{k \ge 1} \frac{k p_k}{m} \log k = \frac1m \, \mathbb{E}[\xi \log^+ \xi] . $$
-Với $c > 0$, công thức đuôi (P1, @prop:tail-formula), áp dụng cho phần nguyên của $(\log X_1)/c$, cho thấy $\sum_n \mathbb{Q}(\log X_n > cn)$ hữu hạn nếu trung bình này hữu hạn, và vô hạn nếu không. Theo hai bổ đề của Borel và Cantelli, khi đó hầu chắc chắn $\log X_n > cn$ chỉ xảy ra với hữu hạn $n$, hoặc với vô số giá trị, tương ứng.
+Với $c > 0$, công thức đuôi (@prop:tail-formula), áp dụng cho phần nguyên của $(\log X_1)/c$, cho thấy $\sum_n \mathbb{Q}(\log X_n > cn)$ hữu hạn nếu trung bình này hữu hạn, và vô hạn nếu không. Theo hai bổ đề của Borel và Cantelli, khi đó hầu chắc chắn $\log X_n > cn$ chỉ xảy ra với hữu hạn $n$, hoặc với vô số giá trị, tương ứng.
 
 *Phần 2.* Trung bình vô hạn. Thế hệ $n$ chứa mọi con của $v_{n-1}$, nên $W_n \ge X_n / m^n$. Với mỗi $c$ có vô hạn $n$ với $X_n > e^{cn}$, và với $c > \log m$ điều này cho $\sup_n W_n = \infty$ hầu chắc chắn dưới $\mathbb{Q}$. Bổ đề cho $\mathbb{E}[W] = 0$.
 

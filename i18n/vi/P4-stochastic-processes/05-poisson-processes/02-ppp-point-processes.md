@@ -1,7 +1,7 @@
 ---
 title: Quá trình điểm
 source: content/P4-stochastic-processes/05-poisson-processes/02-ppp-point-processes.md
-source_hash: "e0a6038a"
+source_hash: "0c6f5284"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Khi đó $\int f \, dN$ và $\int f \, dN'$ có cùng phân phối với mỗi h
 :::
 
 ::: proof
-*Từ 1 suy ra 3, và khẳng định cuối.* Nếu $f = \sum_j a_j \mathbf{1}_{A_j}$ là hàm đơn giản thì $\int f \, dN = \sum_j a_j N(A_j)$ là một hàm của hữu hạn số đếm, nên phân phối của nó cũng như vậy với $N'$. Với một hàm $f$ tổng quát, lấy các hàm đơn giản $f_n \uparrow f$ (N6, @thm:mfn-simple-approx). Với mỗi $\omega$, $\int f_n \, dN \uparrow \int f \, dN$ theo định lý hội tụ đơn điệu (N6, @thm:mct-monotone). Vậy với mỗi số thực $t$, các biến cố $\{\int f_n \, dN > t\}$ tăng lên $\{\int f \, dN > t\}$, và $\mathbb{P}(\int f \, dN > t)$ cũng như vậy với $N'$. Các phân phối của các tích phân trùng nhau, do đó các giá trị của $L_N$ và $L_{N'}$ cũng trùng nhau.
+*Từ 1 suy ra 3, và khẳng định cuối.* Nếu $f = \sum_j a_j \mathbf{1}_{A_j}$ là hàm đơn giản thì $\int f \, dN = \sum_j a_j N(A_j)$ là một hàm của hữu hạn số đếm, nên phân phối của nó cũng như vậy với $N'$. Với một hàm $f$ tổng quát, lấy các hàm đơn giản $f_n \uparrow f$ (@thm:mfn-simple-approx). Với mỗi $\omega$, $\int f_n \, dN \uparrow \int f \, dN$ theo định lý hội tụ đơn điệu (@thm:mct-monotone). Vậy với mỗi số thực $t$, các biến cố $\{\int f_n \, dN > t\}$ tăng lên $\{\int f \, dN > t\}$, và $\mathbb{P}(\int f \, dN > t)$ cũng như vậy với $N'$. Các phân phối của các tích phân trùng nhau, do đó các giá trị của $L_N$ và $L_{N'}$ cũng trùng nhau.
 
 *Từ 3 suy ra 2.* Cho $A_1, \ldots, A_k$ rời nhau, cho $s_1, \ldots, s_k \in (0, 1)$, và lấy $f = \sum_j (-\ln s_j) \mathbf{1}_{A_j}$. Khi đó
 $$ L_N(f) = \mathbb{E}\big[s_1^{N(A_1)} \cdots s_k^{N(A_k)}\big] = \sum_{n_1, \ldots, n_k} \mathbb{P}(N(A_1) = n_1, \ldots, N(A_k) = n_k) \, s_1^{n_1} \cdots s_k^{n_k} , $$

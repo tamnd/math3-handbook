@@ -60,7 +60,7 @@ If $X$ is adapted, all its paths are right-continuous and $\tau < \infty$, then 
 An adapted process $(M_t)_{t \ge 0}$ of integrable variables is a **martingale in continuous time** if $\mathbb{E}[M_t \mid \mathcal{F}_s] = M_s$ almost surely for all $s < t$. With $\ge$ in the place of $=$ it is a submartingale, and with $\le$ a supermartingale.
 :::
 
-For the natural filtration of $B$ the processes $B_t$, $B_t^2 - t$ and $e^{\theta B_t - \theta^2 t/2}$ are martingales by P3, @prop:brown-martingales. If $N_t$ counts the points of a Poisson process of rate $\lambda$ in $[0, t]$, then $N_t - \lambda t$ is a martingale for its natural filtration, since the increments are independent with the mean $0$. Its paths jump.
+For the natural filtration of $B$ the processes $B_t$, $B_t^2 - t$ and $e^{\theta B_t - \theta^2 t/2}$ are martingales by @prop:brown-martingales. If $N_t$ counts the points of a Poisson process of rate $\lambda$ in $[0, t]$, then $N_t - \lambda t$ is a martingale for its natural filtration, since the increments are independent with the mean $0$. Its paths jump.
 
 ::: definition def:ctm-cadlag (Càdlàg path)
 A function on $[0, \infty)$ is a **càdlàg path** if it is right-continuous at each $t \ge 0$ and has a finite limit from the left at each $t > 0$.

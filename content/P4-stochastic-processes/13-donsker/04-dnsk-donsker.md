@@ -19,7 +19,7 @@ $$ \mathbb{P}\big(\max_{k \le n} \lvert \xi_k \rvert > \varepsilon \sqrt n\big) 
 and the right side tends to $0$ by dominated convergence, since $\mathbb{E}[\xi_1^2] < \infty$.
 2. Let $0 = t_0 < t_1 < \cdots < t_m \le 1$. This is enough, since $\widetilde{W}_n(0) = 0$. The increments
 $$ D_i = \frac{S_{\lfloor n t_i \rfloor} - S_{\lfloor n t_{i-1} \rfloor}}{\sqrt n} , \qquad i = 1, \ldots, m , $$
-are functions of disjoint blocks of steps, so they are independent. The block $i$ has $k_i = \lfloor n t_i \rfloor - \lfloor n t_{i-1} \rfloor$ steps, and $k_i / n \to t_i - t_{i-1} > 0$. By the central limit theorem (P3, @thm:chf-clt) the sum of the block over $\sqrt{k_i}$ tends in law to $N(0, 1)$. Multiply by $\sqrt{k_i / n}$. By Slutsky's lemma (P3, @thm:wconv-slutsky) $D_i \Rightarrow N(0, t_i - t_{i-1})$. The characteristic function of $(D_1, \ldots, D_m)$ is the product of those of the $D_i$. It converges to that of a vector of independent normal variables with the variances $t_i - t_{i-1}$. So the vectors converge in law (P3, @thm:chf-cramer-wold). The sums $D_1 + \cdots + D_i$ are a continuous function of the vector, so
+are functions of disjoint blocks of steps, so they are independent. The block $i$ has $k_i = \lfloor n t_i \rfloor - \lfloor n t_{i-1} \rfloor$ steps, and $k_i / n \to t_i - t_{i-1} > 0$. By the central limit theorem (@thm:chf-clt) the sum of the block over $\sqrt{k_i}$ tends in law to $N(0, 1)$. Multiply by $\sqrt{k_i / n}$. By Slutsky's lemma (@thm:wconv-slutsky) $D_i \Rightarrow N(0, t_i - t_{i-1})$. The characteristic function of $(D_1, \ldots, D_m)$ is the product of those of the $D_i$. It converges to that of a vector of independent normal variables with the variances $t_i - t_{i-1}$. So the vectors converge in law (@thm:chf-cramer-wold). The sums $D_1 + \cdots + D_i$ are a continuous function of the vector, so
 $$ \frac{1}{\sqrt n} \big(S_{\lfloor n t_1 \rfloor}, \ldots, S_{\lfloor n t_m \rfloor}\big) \Rightarrow (B_{t_1}, \ldots, B_{t_m}) . $$
 The time $t_i$ lies in the interval $[\frac{k}{n}, \frac{k+1}{n}]$ with $k = \lfloor n t_i \rfloor$, and $\widetilde{W}_n$ is linear there. So $\lvert \widetilde{W}_n(t_i) - S_{\lfloor n t_i \rfloor} / \sqrt n \rvert \le \max_{k \le n} \lvert \xi_k \rvert / \sqrt n$, and for $t_i = 1$ the difference is $0$. By part 1 and @lem:dnsk-close the vectors $(\widetilde{W}_n(t_i))_i$ have the same limit.
 :::
@@ -30,7 +30,7 @@ The pair $(\widetilde{W}_n(\frac12), \widetilde{W}_n(1))$ in $500$ simulated wal
 
 ## The maximum of a block
 
-For tightness we need the maximum of $\lvert S_k \rvert$ in one block of steps. Kolmogorov's inequality (P3, @thm:slaw-maximal) gives $\mathbb{P}(\max_{k \le n} \lvert S_k \rvert \ge L \sigma \sqrt n) \le L^{-2}$. This is not enough. A block of the length $\delta$ needs $L$ of the order $\varepsilon / \sqrt\delta$, so its bound is of the order $\delta / \varepsilon^2$, and the sum over $\frac1\delta$ blocks does not tend to $0$. The next lemma is better, since it uses the central limit theorem at the end of the block.
+For tightness we need the maximum of $\lvert S_k \rvert$ in one block of steps. Kolmogorov's inequality (@thm:slaw-maximal) gives $\mathbb{P}(\max_{k \le n} \lvert S_k \rvert \ge L \sigma \sqrt n) \le L^{-2}$. This is not enough. A block of the length $\delta$ needs $L$ of the order $\varepsilon / \sqrt\delta$, so its bound is of the order $\delta / \varepsilon^2$, and the sum over $\frac1\delta$ blocks does not tend to $0$. The next lemma is better, since it uses the central limit theorem at the end of the block.
 
 ::: lemma lem:dnsk-maximal (The maximum of a block)
 Let the steps have the variance $1$.
@@ -69,14 +69,14 @@ $$ \limsup_{n \to \infty} \mathbb{P}\big(\omega_{\widetilde{W}_n}(\delta) \ge \v
 As $\delta \to 0$, $L \to \infty$, and the right side tends to $0$ by part 2 of @lem:dnsk-maximal.
 :::
 
-This proves P3, @prop:brown-donsker. @exr:bmc-chentsov1956 proved it under the stronger condition $\mathbb{E}[\xi_1^4] < \infty$, by the moments of the increments. The word "invariance" says that the limit stays the same if we change the law of the steps.
+This proves @prop:brown-donsker. @exr:bmc-chentsov1956 proved it under the stronger condition $\mathbb{E}[\xi_1^4] < \infty$, by the moments of the increments. The word "invariance" says that the limit stays the same if we change the law of the steps.
 
 ::: corollary cor:dnsk-functionals (Limits of functionals)
 Let $h : C[0, 1] \to \mathbb{R}$ be Borel and continuous at $B$ almost surely, that is, $\mathbb{P}(B \in D_h) = 0$. Then $h(\widetilde{W}_n) \Rightarrow h(B)$, for every law of the steps with the mean $0$ and a variance in $(0, \infty)$.
 :::
 
 ::: proof
-This is the mapping theorem (P3, @thm:wconv-mapping) with @thm:dnsk-donsker.
+This is the mapping theorem (@thm:wconv-mapping) with @thm:dnsk-donsker.
 :::
 
 ::: example ex:dnsk-integral (The area under a walk)

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-stochastic-processes/07-renewal-theory/solutions.md
-source_hash: "3c79296a"
+source_hash: "a7099724"
 translator: agent
 reviewed_by: ""
 ---
@@ -121,13 +121,13 @@ Xích đi từ $0$ tới mỗi trạng thái trong một bước và đi xuống
 1. Ta có $V(t) = \sum_{n \ge 0} \mathbb{P}(S'_0 + S_n \le t)$. Số hạng $n = 0$ là $G(t)$. Trong số hạng $n \ge 1$, ta lấy điều kiện theo $X_1 = x$. Nó là số hạng $n - 1$ tại $t - x$, nên tổng theo $n \ge 1$ là $\mathbb{E}[V(t - X) \mathbf{1}_{\{X \le t\}}]$. Ngoài ra $V(t) \le 1 + U(t)$, nên $V$ bị chặn địa phương.
 2. Theo @prop:renw-equation, chỉ cần chứng tỏ $t / \mu$ là một nghiệm. Ta có $G(t) = \frac1\mu \int_0^t \mathbb{P}(X > s) \, ds$ và $\mathbb{E}[(t - X)^+] = \int_0^t \mathbb{P}(X \le s) \, ds$. Vậy $G(t) + \frac1\mu \mathbb{E}[(t - X)^+] = \frac1\mu \int_0^t 1 \, ds = \frac t\mu$.
 3. Ta tách theo $S'_n \le t$ cuối cùng. Theo phần 2, số trung bình các $S'_n$ trong một tập Borel các thời điểm bằng độ dài của tập đó chia cho $\mu$. Vậy
-$$ \mathbb{P}(R'_t > r) = \mathbb{P}(S'_0 > t + r) + \frac1\mu \int_0^t \mathbb{P}(X > t + r - s) \, ds = \frac1\mu \int_{t + r}^\infty \mathbb{P}(X > v) \, dv + \frac1\mu \int_r^{t + r} \mathbb{P}(X > v) \, dv . $$
+$$ \begin{aligned} \mathbb{P}(R'_t > r) &= \mathbb{P}(S'_0 > t + r) + \frac1\mu \int_0^t \mathbb{P}(X > t + r - s) \, ds \\ &= \frac1\mu \int_{t + r}^\infty \mathbb{P}(X > v) \, dv + \frac1\mu \int_r^{t + r} \mathbb{P}(X > v) \, dv . \end{aligned} $$
 Tổng bằng $\frac1\mu \int_r^\infty \mathbb{P}(X > v) \, dv = \mathbb{P}(S'_0 > r)$.
 :::
 
 ::: solution exr:renw-blackwell-infinite
 1. Cho $p_k > 0$, và giả sử $\liminf_i u_{n_i - k} < \alpha$. Chuyển sang một dãy con với $u_{n_i - k} \to \beta < \alpha$. Với mỗi $\varepsilon > 0$, mọi $u_m$ với $m$ lớn đều không vượt quá $\alpha + \varepsilon$, và các số hạng $p_j u_{n - j}$ với $j$ lớn có tổng không vượt quá $\varepsilon$. Vậy $\alpha = \lim u_{n_i} \le p_k \beta + (1 - p_k)(\alpha + \varepsilon) + \varepsilon$. Với $\varepsilon$ nhỏ, vế phải nhỏ hơn $\alpha$, mâu thuẫn. Vì $\limsup u_{n_i - k} \le \alpha$ nên giới hạn là $\alpha$.
-2. Dãy dịch chuyển $n_i - k$ có cùng tính chất, nên có thể lặp lại phần 1. Vậy $u_{n_i - j} \to \alpha$ với mỗi $j$ là tổng của các số $k$ có $p_k > 0$. Các số $k$ này có ước chung lớn nhất bằng $1$, vì bước là $1$. Vậy mọi $j$ đủ lớn đều là những tổng như vậy (P1, @lem:markov-aperiodic-power).
+2. Dãy dịch chuyển $n_i - k$ có cùng tính chất, nên có thể lặp lại phần 1. Vậy $u_{n_i - j} \to \alpha$ với mỗi $j$ là tổng của các số $k$ có $p_k > 0$. Các số $k$ này có ước chung lớn nhất bằng $1$, vì bước là $1$. Vậy mọi $j$ đủ lớn đều là những tổng như vậy (@lem:markov-aperiodic-power).
 3. Các biến cố “$n - j$ là thời điểm đổi mới cuối cùng tới $n$”, với $j = 0, \ldots, n$, tạo thành một phân hoạch, và chúng có xác suất $u_{n-j} \, \mathbb{P}(X > j)$. Áp dụng điều này tại $n = n_i - j_0$. Với mỗi $M$, các số hạng với $j \le M$ cho $\sum_{j \le M} \mathbb{P}(X > j) \, u_{n_i - j_0 - j} \le 1$, và khi $i \to \infty$, ta được $\alpha \sum_{j \le M} \mathbb{P}(X > j) \le 1$. Tổng này tiến tới $\mu = \infty$ khi $M \to \infty$, nên $\alpha = 0$.
 :::
 

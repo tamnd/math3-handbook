@@ -2336,6 +2336,82 @@
   home: T2/10-dedekind-zeta/08-dzet-density
   prerequisites: [dirichlet-series, prime-number]
   mathlib: NumberField.Set.HasDirichletDensity
+# T3 Analytic Number Theory, Chapter 1
+- id: partial-summation
+  term:
+    en: partial summation
+    vi: phép lấy tổng từng phần
+  forms:
+    en: [summation by parts]
+    vi: [lấy tổng từng phần]
+  home: T3/01-dirichlet-series/02-ands-partial-summation
+  prerequisites: [series, riemann-integral]
+  mathlib: sum_mul_eq_sub_integral_mul
+- id: abscissa-of-convergence
+  term:
+    en: abscissa of convergence
+    vi: hoành độ hội tụ
+  forms:
+    en: [abscissas of convergence]
+    vi: [các hoành độ hội tụ]
+  home: T3/01-dirichlet-series/03-ands-convergence
+  prerequisites: [arithmetic-function, series]
+- id: abscissa-of-absolute-convergence
+  term:
+    en: abscissa of absolute convergence
+    vi: hoành độ hội tụ tuyệt đối
+  forms:
+    en: [abscissas of absolute convergence]
+    vi: [các hoành độ hội tụ tuyệt đối]
+  home: T3/01-dirichlet-series/03-ands-convergence
+  prerequisites: [abscissa-of-convergence, absolute-convergence]
+  mathlib: LSeries.abscissaOfAbsConv
+- id: landau-lemma-dirichlet
+  term:
+    en: Landau's lemma
+    vi: bổ đề Landau
+  forms:
+    en: [lemma of Landau]
+    vi: [bổ đề Landau về chuỗi Dirichlet]
+  home: T3/01-dirichlet-series/06-ands-landau
+  prerequisites: [abscissa-of-convergence, analytic-continuation]
+  mathlib: LSeries.positive_of_differentiable_of_eqOn
+- id: mean-value-arithmetic-function
+  term:
+    en: mean value of an arithmetic function
+    vi: giá trị trung bình của hàm số học
+  forms:
+    en: [mean values of arithmetic functions]
+    vi: [các giá trị trung bình của hàm số học]
+  home: T3/01-dirichlet-series/07-ands-mean-values
+  prerequisites: [arithmetic-function]
+- id: dirichlet-divisor-problem
+  term:
+    en: Dirichlet divisor problem
+    vi: bài toán ước số Dirichlet
+  forms:
+    en: [divisor problem of Dirichlet]
+    vi: [bài toán ước số của Dirichlet]
+  home: T3/01-dirichlet-series/07-ands-mean-values
+  prerequisites: [mean-value-arithmetic-function, partial-summation]
+- id: gauss-circle-problem
+  term:
+    en: Gauss circle problem
+    vi: bài toán đường tròn Gauss
+  forms:
+    en: [circle problem of Gauss]
+    vi: [bài toán đường tròn của Gauss]
+  home: T3/01-dirichlet-series/07-ands-mean-values
+  prerequisites: [mean-value-arithmetic-function, sum-of-two-squares]
+- id: mertens-theorems
+  term:
+    en: Mertens' theorems
+    vi: các định lý Mertens
+  forms:
+    en: [theorem of Mertens, theorems of Mertens]
+    vi: [định lý Mertens, các định lý của Mertens]
+  home: T3/01-dirichlet-series/08-ands-mertens
+  prerequisites: [partial-summation, prime-number, euler-constant, chebyshev-function]
 # T3 Analytic Number Theory, Chapter 2
 - id: critical-strip
   term:

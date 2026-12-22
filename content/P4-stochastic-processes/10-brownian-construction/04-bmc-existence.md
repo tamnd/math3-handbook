@@ -12,7 +12,7 @@ There is a probability space with a Brownian motion $(B_t)_{t \ge 0}$ such that 
 :::
 
 ::: proof
-The function $\min(s, t)$ is positive semidefinite on $[0, \infty)$ (P3, @eq:brown-min-psd). So by @cor:kext-existence there is a Gaussian process $X$ with the mean $0$ and the covariance $\min(s, t)$. Its increments satisfy $\operatorname{Var}(X_t - X_s) = t + s - 2 \min(s, t) = \lvert t - s \rvert$. By @eq:bmc-increment-moments with $m = 2$,
+The function $\min(s, t)$ is positive semidefinite on $[0, \infty)$ (@eq:brown-min-psd). So by @cor:kext-existence there is a Gaussian process $X$ with the mean $0$ and the covariance $\min(s, t)$. Its increments satisfy $\operatorname{Var}(X_t - X_s) = t + s - 2 \min(s, t) = \lvert t - s \rvert$. By @eq:bmc-increment-moments with $m = 2$,
 $$ \mathbb{E} \lvert X_t - X_s \rvert^4 = 3 \lvert t - s \rvert^2 . $$ {#eq:bmc-fourth}
 This is @eq:bmc-moment with $\alpha = 4$, $\beta = 1$ and $C_T = 3$. So @thm:bmc-kolmogorov-chentsov gives a modification $\tilde X$ with every path continuous. It has the same finite-dimensional laws as $X$, so it is a Brownian motion. In particular $\tilde X_0 = 0$ almost surely. Put $B_t = \tilde X_t - \tilde X_0$. This process is indistinguishable from $\tilde X$, it starts at $0$, and all its paths are continuous.
 :::
@@ -63,7 +63,7 @@ func LevyPath(rng *rand.Rand, n int) []float64 {
 ```
 :::
 
-The construction of this section gives no such recipe. In return it needs only the laws and a moment bound, so it works for every process of Section 10.8. The two processes have the same law on the space of continuous functions, since a law there is fixed by its finite-dimensional laws. This law is Wiener measure (P3, @def:brown-wiener-measure).
+The construction of this section gives no such recipe. In return it needs only the laws and a moment bound, so it works for every process of Section 10.8. The two processes have the same law on the space of continuous functions, since a law there is fixed by its finite-dimensional laws. This law is Wiener measure (@def:brown-wiener-measure).
 
 ::: check chk:bmc-existence
 1. Find $\mathbb{E} \lvert B_t - B_s \rvert^6$, and the Hölder orders that it gives.
