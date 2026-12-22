@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/09-spectral/exercises.md
-source_hash: "196e4182"
+source_hash: "3e56256b"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ Cho $T$ là một toán tử chuẩn tắc trên một không gian tích trong p
 1. Chứng minh rằng $p(T)$ chuẩn tắc với mỗi đa thức $p$ có hệ số phức.
 2. Chứng minh rằng $T^* = q(T)$ với một đa thức $q$ nào đó. Gợi ý: dùng @eq:spec-decomposition và một đa thức với $q(\lambda_j) = \overline{\lambda_j}$ với mỗi trị riêng.
 3. Kết luận rằng mỗi toán tử giao hoán với $T$ cũng giao hoán với $T^*$.
+:::
+
+::: lean exr:spec-normal-poly
 :::
 
 ::: exercise exr:spec-schur-inequality {level=3 lean=true}

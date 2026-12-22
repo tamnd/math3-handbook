@@ -1,7 +1,7 @@
 ---
 title: "Định lý của Liouville và Arnold"
 source: content/C8-classical-mechanics/10-liouville-arnold/05-larn-theorem.md
-source_hash: "0c415360"
+source_hash: "d1e56ff7"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Cả hai vế đều tuyến tính theo $u$, nên khẳng định đúng cho m�
 Nếu một quỹ đạo không gặp một tập mở $V \ne \varnothing$, lấy một hàm liên tục $u \ge 0$ bằng $0$ ngoài $V$ và dương ở một nơi nào đó trong tập này. Trung bình theo thời gian của nó là $0$ với mọi $T$, nhưng $\bar u > 0$. Đây là một mâu thuẫn.
 :::
 
-Với các dãy thay cho các dòng, những trung bình như vậy là chủ đề của định lý Weyl về sự phân bố đều [@weyl1916]. Nếu $\langle z, \nu\rangle = 0$ với $z \ne 0$, thì hàm $\langle z, \varphi\rangle$ modulo $2\pi$ không đổi trên mỗi quỹ đạo. Vậy không quỹ đạo nào trù mật, và phát biểu không đúng với $u = e^{i\langle z, \varphi\rangle}$. Chứng minh không cho tốc độ nào chung cho mọi $u$. Cận @eq:larn-weyl-rate rất kém khi một $\lvert\langle z, \nu\rangle\rvert$ nào đó nhỏ. Các mẫu số nhỏ này trở lại trong Chương 11.
+Với các dãy thay cho các dòng, những trung bình như vậy là chủ đề của định lý Weyl về sự phân bố đều [@weyl1916]. Nếu $\langle z, \nu\rangle = 0$ với $z \ne 0$, thì hàm $\langle z, \varphi\rangle$ modulo $2\pi$ không đổi trên mỗi quỹ đạo. Vậy không quỹ đạo nào trù mật, và phát biểu không đúng với $u = e^{i\langle z, \varphi\rangle}$. Chứng minh không cho tốc độ nào chung cho mọi $u$. Cận @eq:larn-weyl-rate rất kém khi một $\lvert\langle z, \nu\rangle\rvert$ nào đó nhỏ. Các mẫu số nhỏ này trở lại trong @sec:kam-small-divisors, ở đó @def:kam-diophantine chặn dưới chúng.
 
 ::: check chk:larn-theorem
 1. Một xuyến có số chiều 3 có $\nu = (1, \sqrt2, 1 + \sqrt2)$. $\nu$ có cộng hưởng không? Một quỹ đạo là khép kín hay trù mật?

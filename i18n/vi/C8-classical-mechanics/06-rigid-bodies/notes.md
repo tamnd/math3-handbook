@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C8-classical-mechanics/06-rigid-bodies/notes.md
-source_hash: "89ceb58f"
+source_hash: "5da10022"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,4 +16,4 @@ Các công cụ đến từ G4, Chương 1 và 12, từ A1, Chương 1 và 12, t
 
 ## Sách khác
 
-[@arnold1989, §§26-31] là nguồn gần nhất của chương này. [@landau1976, §§31-37] ngắn gọn và mạnh về ví dụ, với cùng các góc Euler. [@marsdenratiu1999, Chapter 15] xét vật tự do và con quay nặng như các hệ Hamilton có đối xứng, và [@josesaletan1998, Chapter 8] nói thêm về cả hai.
+[@arnold1989, §§26-31] là nguồn gần nhất của chương này. [@landau1976, Chapter VI] ngắn gọn và mạnh về ví dụ, với cùng các góc Euler. [@marsdenratiu1999, Chapter 15] xét vật tự do và con quay nặng như các hệ Hamilton có đối xứng, và [@josesaletan1998, Chapter 8] nói thêm về cả hai.

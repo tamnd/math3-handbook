@@ -1,7 +1,7 @@
 ---
 title: Phạm trù đóng gói
 source: content/F6-category-theory/13-mathlib/02-ctml-bundled.md
-source_hash: "1d43c665"
+source_hash: "7b222b6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Dấu ngoặc vuông quanh `str` làm cho cấu trúc nhóm thành một thể h
 
 ::: definition def:ctml-bundled (Phạm trù đóng gói)
 Cho một lớp các cấu trúc trên kiểu, chẳng hạn nhóm, vành hay không gian tôpô, cùng với các đồng cấu của lớp đó. Một **phạm trù đóng gói** cho lớp này có các vật là các cấu trúc gói một kiểu cùng một thể hiện của lớp, và có các cấu xạ là các cấu trúc bọc một đồng cấu của lớp.
+:::
+
+::: lean def:ctml-bundled
 :::
 
 Kiểu `GrpCat.{u}` sống trong `Type (u + 1)` và các cấu xạ của nó sống trong `Type u`, nên `GrpCat` là một phạm trù lớn, giống `Type u`. Mathlib cũng có một cấu trúc tổng quát `Bundled c`, với một kiểu `α` và một thể hiện `str : c α`, cho mọi lớp `c`. Các phạm trù của mục này lặp lại khuôn mẫu đó, mỗi phạm trù với một cấu trúc riêng. @fig:ctml-bundled vẽ một vật và một cấu xạ của `GrpCat`.

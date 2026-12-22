@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ đa tuyến tính
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/01-wedge-multilinear.md
-source_hash: "8d780d77"
+source_hash: "d19d02ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 11 đã biến các ánh xạ của hai vectơ thành các ánh xạ tu
 Cho $V_1, \dots, V_k$ và $W$ là các không gian vectơ trên một trường $F$. Một ánh xạ $f : V_1 \times \dots \times V_k \to W$ là một **ánh xạ đa tuyến tính**, hay một ánh xạ $k$-tuyến tính, nếu nó tuyến tính theo từng đối số khi các đối số khác được cố định: với mỗi $i$,
 $$ f(\dots, v_i + v_i', \dots) = f(\dots, v_i, \dots) + f(\dots, v_i', \dots), \qquad f(\dots, c\, v_i, \dots) = c\, f(\dots, v_i, \dots), $$
 trong đó các dấu chấm thay cho cùng các vectơ ở cả ba chỗ. Khi $W = F$, một ánh xạ đa tuyến tính là một dạng đa tuyến tính. Khi mọi $V_i$ là cùng một không gian $V$, ta viết $V^k$ cho $V \times \dots \times V$.
+:::
+
+::: lean def:wedge-multilinear
 :::
 
 Một ánh xạ song tuyến tính của @def:tp-bilinear là một ánh xạ 2-tuyến tính. Sau đây là thêm vài ví dụ, mỗi ví dụ trên một trường $F$.
@@ -32,6 +35,9 @@ Ví dụ cuối là ví dụ phổ dụng. Cách xây dựng của @sec:tp-const
 Một ánh xạ $k$-tuyến tính $f : V^k \to W$ là một **ánh xạ thay phiên** nếu $f(v_1, \dots, v_k) = 0$ mỗi khi $v_i = v_j$ với một cặp $i \ne j$ nào đó.
 :::
 
+::: lean def:wedge-alternating
+:::
+
 ::: proposition prop:wedge-alternating-rules (Các quy tắc cho ánh xạ thay phiên)
 Cho $f : V^k \to W$ là thay phiên.
 
@@ -45,6 +51,9 @@ Cho $f : V^k \to W$ là thay phiên.
 Với phần 1, chỉ viết các vị trí $i$ và $j$, và đặt $v_i + v_j$ vào cả hai vị trí đó. Ánh xạ là thay phiên, nên ta được 0, và tính tuyến tính ở từng vị trí trong hai vị trí cho
 $$ 0 = f(v_i + v_j, v_i + v_j) = f(v_i, v_i) + f(v_i, v_j) + f(v_j, v_i) + f(v_j, v_j) = f(v_i, v_j) + f(v_j, v_i) . $$
 Với phần 2, viết $\sigma$ thành một tích các chuyển vị. Mỗi chuyển vị đổi dấu theo phần 1, và số chuyển vị là chẵn đúng khi $\operatorname{sgn} \sigma = 1$ (@def:permutation-sign). Với phần 3, $f(\dots, v_i + c v_j, \dots, v_j, \dots) = f(\dots, v_i, \dots, v_j, \dots) + c f(\dots, v_j, \dots, v_j, \dots)$, và số hạng cuối bằng 0. Với phần 4, một trong các vectơ, chẳng hạn $v_i$, là một tổ hợp $\sum_{j \ne i} c_j v_j$ của các vectơ khác. Tính tuyến tính ở vị trí $i$ cho $f(v_1, \dots, v_k) = \sum_{j \ne i} c_j f(\dots, v_j, \dots)$, trong đó $v_j$ đứng ở vị trí $i$, và mỗi số hạng có $v_j$ ở hai vị trí, nên nó bằng 0.
+:::
+
+::: lean prop:wedge-alternating-rules
 :::
 
 @fig:wedge-dependent minh họa phần 4 cho thể tích trong không gian: khi cạnh thứ ba của một hộp rơi vào mặt phẳng của hai cạnh kia, hộp bị dẹt. Phần 4 cũng nói rằng một ánh xạ $k$-tuyến tính thay phiên trên một không gian có số chiều $n < k$ là ánh xạ không, vì $k$ vectơ trong một không gian như vậy luôn phụ thuộc.
@@ -71,6 +80,9 @@ $$ D(v_1, \dots, v_n) = \sum_{i_1, \dots, i_n} a_{i_1 1} a_{i_2 2} \cdots a_{i_n
 Một số hạng có hai chỉ số bằng nhau thì bằng 0, vì $D$ thay phiên. Trong các số hạng còn lại, $j \mapsto i_j$ là một hoán vị $\sigma$, và phần 2 của @prop:wedge-alternating-rules cho $D(e_{\sigma(1)}, \dots, e_{\sigma(n)}) = \operatorname{sgn} \sigma \, D(e_1, \dots, e_n)$. Vậy
 $$ D(v_1, \dots, v_n) = D(e_1, \dots, e_n) \sum_{\sigma} \operatorname{sgn} \sigma \; a_{\sigma(1) 1} \cdots a_{\sigma(n) n} , $$
 và theo @thm:det-formula và @prop:det-transpose, tổng này là định thức của ma trận $A = [a_{ij}]$.
+:::
+
+::: lean prop:wedge-top-forms
 :::
 
 Chứng minh đúng trên mọi trường, và nó cho thấy công thức với các hoán vị đến từ đâu: $n^n$ số hạng của khai triển rút lại còn $n!$ số hạng có các chỉ số phân biệt. Mục tiếp theo biến phép tính này thành một không gian.

@@ -93,6 +93,9 @@ example : double.obj 3 = 6 := rfl
 ```
 :::
 
+::: lean exr:ctml-lean
+:::
+
 ## Talk about it
 
 - Lean writes `f ≫ g` for the book's $g \circ f$. Which order reads better in a long diagram chase, and which in a formula with functors applied to arguments?

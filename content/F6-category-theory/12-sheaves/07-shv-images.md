@@ -12,6 +12,9 @@ $$ P(U) = \operatorname{colim}_{V \supseteq f(U)} G(V) , $$ {#eq:shv-inverse-ima
 with the colimit over the open sets $V$ of $Y$ that contain $f(U)$, ordered by reversed inclusion.
 :::
 
+::: lean def:shv-images
+:::
+
 The sets $f^{-1}(V)$ are open since $f$ is continuous (@def:tmap-continuous), and the preimages of a cover of $V$ cover $f^{-1}(V)$, so $f_\ast F$ is a sheaf. The colimit in @eq:shv-inverse-image is filtered, as for a stalk. For each open $V \ni f(x)$, the open set $f^{-1}(V)$ contains $x$ and $f(f^{-1}(V)) \subseteq V$. So the double colimit for the stalk of $P$ at $x$ is the colimit over the $V \ni f(x)$, and the stalks of $P$, and by @thm:shv-sheafification those of $f^{-1} G$, are
 $$ (f^{-1} G)_x \cong G_{f(x)} . $$ {#eq:shv-inverse-stalk}
 In terms of étalé spaces, $f^{-1} G$ is the sheaf of the continuous sections of the map from $\{ (x, g) : g \in G_{f(x)} \} \subseteq X \times \operatorname{Et}(G)$ to $X$.
@@ -22,6 +25,9 @@ For a continuous map $f \colon X \to Y$, the inverse image $f^{-1} \colon \maths
 
 ::: proof
 Let $G$ be a sheaf on $Y$ and $F$ a sheaf on $X$. By @def:shv-sheafification, morphisms $f^{-1} G \to F$ match morphisms of presheaves $P \to F$. By the universal property of the colimit, such a morphism is a family of maps $\alpha_{U, V} \colon G(V) \to F(U)$ for $f(U) \subseteq V$, compatible with the restrictions in $U$ and in $V$. A morphism $G \to f_\ast F$ is a family of maps $\beta_V \colon G(V) \to F(f^{-1}(V))$, natural in $V$. Now $f(U) \subseteq V$ holds exactly when $U \subseteq f^{-1}(V)$. So $\beta$ gives $\alpha_{U, V}(t) = \beta_V(t)|_U$, and $\alpha$ gives $\beta_V = \alpha_{f^{-1}(V), V}$. The two assignments are inverse, and natural in $F$ and $G$.
+:::
+
+::: lean thm:shv-image-adjunction
 :::
 
 @fig:shv-images draws the two functors and checks the adjunction in a small case.

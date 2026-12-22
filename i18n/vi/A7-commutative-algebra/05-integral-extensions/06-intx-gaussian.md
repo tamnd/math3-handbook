@@ -1,12 +1,12 @@
 ---
 title: "Số nguyên Gauss"
 source: content/A7-commutative-algebra/05-integral-extensions/06-intx-gaussian.md
-source_hash: "7dbe423a"
+source_hash: "ceb04362"
 translator: agent
 reviewed_by: ""
 ---
 
-Mở rộng $\mathbb{Z} \subseteq \mathbb{Z}[i]$ là mô hình cho các định lý của Mục 5.4 và Mục 5.5. Nó nguyên, vì $i$ là nghiệm của $x^2 + 1$, và $\mathbb{Z}[i]$ là bao đóng nguyên của $\mathbb{Z}$ trong $\mathbb{Q}(i)$ theo @prop:intx-quadratic với $d = -1$. A4 đã tìm ra các số nguyên tố Gauss (A4, @thm:ufd-gaussian-primes), và @sec:lclz-fibres đã tính các vành thớ $\mathbb{F}_p[x]/(x^2 + 1)$. Mục này đọc cùng các dữ liệu đó như tính nằm trên và tính không so sánh được, và đếm các iđêan nguyên tố nằm trên $p$ cùng với bội của chúng.
+Mở rộng $\mathbb{Z} \subseteq \mathbb{Z}[i]$ là mô hình cho các định lý của @sec:intx-going-up và @sec:intx-going-down. Nó nguyên, vì $i$ là nghiệm của $x^2 + 1$, và $\mathbb{Z}[i]$ là bao đóng nguyên của $\mathbb{Z}$ trong $\mathbb{Q}(i)$ theo @prop:intx-quadratic với $d = -1$. A4 đã tìm ra các số nguyên tố Gauss (A4, @thm:ufd-gaussian-primes), và @sec:lclz-fibres đã tính các vành thớ $\mathbb{F}_p[x]/(x^2 + 1)$. Mục này đọc cùng các dữ liệu đó như tính nằm trên và tính không so sánh được, và đếm các iđêan nguyên tố nằm trên $p$ cùng với bội của chúng.
 
 ## Thớ dưới dạng iđêan
 

@@ -1,7 +1,7 @@
 ---
 title: Mút và đối mút
 source: content/F6-category-theory/11-kan-extensions/06-kan-coends.md
-source_hash: "a9add4eb"
+source_hash: "8668d6e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $H \colon \mathcal{C}^{\mathrm{op}} \times \mathcal{C} \to \mathcal{E}$ là 
 Một *đối nêm* của $H$ là một vật $e$ cùng một họ cấu xạ $w_c \colon H(c, c) \to e$ sao cho
 $$ w_c \circ H(f, c) = w_{c'} \circ H(c', f) \quad \text{với mỗi } f \colon c \to c' . $$ {#eq:kan-cowedge}
 Một **đối mút** của $H$ là một đối nêm phổ dụng $(\int^{c} H(c, c), w)$: với mỗi đối nêm $(e, v)$ có đúng một $u \colon \int^{c} H(c, c) \to e$ với $u \circ w_c = v_c$ với mọi $c$. Một cách đối ngẫu, một *nêm* là một họ $w_c \colon e \to H(c, c)$ với $H(c, f) \circ w_c = H(f, c') \circ w_{c'}$, và một *mút* $\int_{c} H(c, c)$ là một nêm phổ dụng.
+:::
+
+::: lean def:kan-coend
 :::
 
 Với $\mathcal{C}$ nhỏ và $\mathcal{E} = \mathsf{Set}$, đối mút là tập
