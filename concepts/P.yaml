@@ -3436,7 +3436,7 @@
     vi: phân phối số con
   forms:
     en: [offspring distributions, offspring law, offspring laws]
-    vi: [luật số con]
+    vi: [phân phối của số con]
   home: P4/08-branching-processes/02-brp-criticality
   prerequisites: [branching-process, probability-generating-function]
 - id: subcritical-branching-process
@@ -3469,10 +3469,10 @@
 - id: size-biased-law
   term:
     en: size-biased law
-    vi: luật lệch theo kích thước
+    vi: phân phối thiên lệch theo kích thước
   forms:
     en: [size-biased laws, size-biased distribution]
-    vi: [phân phối lệch theo kích thước]
+    vi: [các phân phối thiên lệch theo kích thước]
   home: P4/08-branching-processes/04-brp-martingale
   prerequisites: [offspring-distribution]
 - id: kesten-stigum-theorem
