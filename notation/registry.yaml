@@ -301,6 +301,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: A9
+        meaning: the largest proper submodule of the Verma module M(lambda), as N(lambda)
       - meaning: the neighbourhood of a vertex v, the set of its neighbours
         scope: D1
       - meaning: the covering number, the least size of an ε-net of A with points of A
@@ -1470,6 +1472,8 @@ symbols:
     concept: partial-order
     volume: F1
     local:
+      - scope: A9
+        meaning: a chain of reflections, shifted by rho, leads from lambda down to mu, as mu \preceq lambda
       - meaning: is at most as large as, as in A \preceq B when there is an injection from A to B
         scope: F1/10-cardinality
       - meaning: the formula that says some v has v + x = y, as x \preceq y
@@ -1664,6 +1668,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: A9
+        meaning: the irreducible quotient L(lambda) of the Verma module of highest weight lambda
       - scope: N2/03-curves
         meaning: the arc length of a curve, the supremum of the lengths of its inscribed polygons
       - scope: D3
@@ -2225,6 +2231,8 @@ symbols:
     concept: integer-partition
     volume: D1
     local:
+      - scope: A9
+        meaning: the Kostant partition function, the number of ways to write gamma as a sum of positive roots, as p(gamma)
       - meaning: the p-value of a test as a function of the observed statistic, as p(t)
         scope: P2/06-hypothesis-tests
   # D1 Discrete Mathematics, Chapter 8
@@ -3944,6 +3952,8 @@ symbols:
     concept: mycielskian
     volume: D3
     local:
+      - scope: A9
+        meaning: the Verma module of highest weight lambda, as M(lambda)
       - scope: G2/03-space-isometries
         meaning: the mixed group M(K, H) of a group K of rotations and a subgroup H of index 2, the set H \cup (-(K \setminus H))
       - meaning: the moment generating function \mathbb{E}[e^{\theta X}]
@@ -8421,6 +8431,9 @@ symbols:
   - latex: 'v_{.}'
     meaning: the number of vertices of a graph H, as v_H
     volume: D4
+    local:
+      - scope: A9
+        meaning: the vector 1 \otimes 1 that generates the Verma module M(lambda), as v_lambda
   # D4 Probabilistic Method, Chapter 12
   - latex: 'p_c(.)'
     meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
@@ -9064,39 +9077,19 @@ symbols:
     concept: heavy-top
     volume: C8
   # A9 Lie Algebras, Chapter 11
-  - latex: 'M(\lambda)'
-    meaning: the Verma module of highest weight lambda
-    concept: verma-module
-    volume: A9
-  - latex: 'L(\lambda)'
-    meaning: the irreducible highest weight module of highest weight lambda
-    concept: highest-weight-module
-    volume: A9
-  - latex: 'p(\gamma)'
-    meaning: the number of ways to write gamma as a sum of positive roots with multiplicities (Kostant partition function)
-    concept: kostant-partition-function
-    volume: A9
   - latex: '\mathfrak{n}^+'
     meaning: the sum of the root spaces of the positive roots
-    concept: root-space
     volume: A9
   - latex: '\mathfrak{n}^-'
     meaning: the sum of the root spaces of the negative roots
-    concept: root-space
-    volume: A9
-  - latex: 'v_\lambda'
-    meaning: the vector 1 \otimes 1 that generates the Verma module M(\lambda)
-    concept: verma-module
     volume: A9
   - latex: 'Q^+'
     meaning: the set of the sums of simple roots with integer coefficients that are not negative
-    concept: lie-algebra-root
-    volume: A9
-  - latex: '\mu \preceq \lambda'
-    meaning: a chain of reflections, shifted by rho, leads from lambda down to mu
-    concept: verma-module
     volume: A9
   - latex: '\Lambda^+'
     meaning: the set of the dominant weights
     concept: dominant-weight
+    volume: A9
+  - latex: '\mu \leq \lambda'
+    meaning: lambda - mu is a sum of simple roots, the order on the weights
     volume: A9
