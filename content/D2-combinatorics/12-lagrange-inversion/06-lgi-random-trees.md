@@ -18,7 +18,7 @@ The total progeny $N = Z_0 + Z_1 + Z_2 + \dots$ is the number of nodes of the tr
 $$ \mathbb{E}\bigl[x^N ; N < \infty\bigr] = \sum_t \Bigl( \prod_v p_{c(v)} \Bigr) x^{\lvert t \rvert} . $$
 This is the series $S$ of the proof by trees in @sec:lgi-plane-trees with the weights $\phi_k = p_k$, so it is the solution $T$ of $T = x \, \phi(T)$.
 
-::: theorem thm:lgi-dwass (Dwass's formula)
+::: theorem thm:lgi-dwass (Dwass's formula) {lean="none: needs random walks; rests on Lagrange inversion"}
 Let $\xi_1, \xi_2, \dots$ be independent with the offspring law, and let $S_n = \xi_1 + \dots + \xi_n$. If the family starts with $k \ge 1$ members, then for $n \ge 1$
 $$ \mathbb{P}(N = n) = \frac{k}{n} \, \mathbb{P}(S_n = n - k) . $$ {#eq:lgi-dwass}
 :::

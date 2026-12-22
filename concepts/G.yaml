@@ -6591,3 +6591,383 @@
   home: G6/06-riemann-roch/06-rroc-weierstrass
   prerequisites: [weierstrass-gap]
   mathlib: none
+- id: canonical-homology-basis
+  term:
+    en: canonical homology basis
+    vi: cơ sở đồng điều chính tắc
+  forms:
+    en: [canonical homology bases]
+    vi: [các cơ sở đồng điều chính tắc]
+  home: G6/07-abel-jacobi/02-ajac-homology-basis
+  prerequisites: [intersection-form]
+  mathlib: none
+- id: riemann-bilinear-relations
+  term:
+    en: Riemann bilinear relations
+    vi: các hệ thức song tuyến Riemann
+  forms:
+    en: [Riemann's bilinear relations]
+    vi: []
+  home: G6/07-abel-jacobi/03-ajac-bilinear
+  prerequisites: [canonical-homology-basis]
+  mathlib: none
+- id: period-matrix
+  term:
+    en: period matrix
+    vi: ma trận chu kỳ
+  forms:
+    en: [period matrices]
+    vi: [các ma trận chu kỳ]
+  home: G6/07-abel-jacobi/03-ajac-bilinear
+  prerequisites: [riemann-bilinear-relations]
+  mathlib: none
+- id: jacobian-riemann-surface
+  term:
+    en: Jacobian of a compact Riemann surface
+    vi: Jacobi của một mặt Riemann compact
+  forms:
+    en: [Jacobian variety, Jacobians of compact Riemann surfaces]
+    vi: [đa tạp Jacobi]
+  home: G6/07-abel-jacobi/04-ajac-jacobian
+  prerequisites: [period-matrix]
+  mathlib: none
+- id: abel-jacobi-map-surface
+  term:
+    en: Abel-Jacobi map of a Riemann surface
+    vi: ánh xạ Abel-Jacobi của một mặt Riemann
+  forms:
+    en: [Abel-Jacobi maps of Riemann surfaces]
+    vi: []
+  home: G6/07-abel-jacobi/04-ajac-jacobian
+  prerequisites: [jacobian-riemann-surface]
+  mathlib: none
+- id: abel-theorem-surfaces
+  term:
+    en: Abel's theorem for compact Riemann surfaces
+    vi: định lý Abel cho mặt Riemann compact
+  forms:
+    en: []
+    vi: []
+  home: G6/07-abel-jacobi/05-ajac-abel
+  prerequisites: [abel-jacobi-map-surface]
+  mathlib: none
+- id: symmetric-power-surface
+  term:
+    en: symmetric power of a surface
+    vi: lũy thừa đối xứng của một mặt
+  forms:
+    en: [symmetric powers of a surface]
+    vi: []
+  home: G6/07-abel-jacobi/06-ajac-inversion
+  prerequisites: [riemann-surface]
+  mathlib: none
+- id: jacobi-inversion-theorem
+  term:
+    en: Jacobi inversion theorem
+    vi: định lý nghịch đảo Jacobi
+  forms:
+    en: []
+    vi: []
+  home: G6/07-abel-jacobi/06-ajac-inversion
+  prerequisites: [symmetric-power-surface, abel-theorem-surfaces]
+  mathlib: none
+- id: riemann-theta-function
+  term:
+    en: Riemann theta function
+    vi: hàm theta Riemann
+  forms:
+    en: [Riemann theta functions]
+    vi: [các hàm theta Riemann]
+  home: G6/07-abel-jacobi/07-ajac-theta
+  prerequisites: [period-matrix]
+  mathlib: none
+- id: function-field-surface
+  term:
+    en: function field of a Riemann surface
+    vi: trường hàm của một mặt Riemann
+  forms:
+    en: [function fields of Riemann surfaces, field of meromorphic functions]
+    vi: [trường các hàm phân hình]
+  home: G6/08-algebraic-curves/02-acrv-function-field
+  prerequisites: [meromorphic-function-surface]
+  mathlib: none
+- id: very-ample-divisor
+  term:
+    en: very ample divisor
+    vi: ước rất dồi dào
+  forms:
+    en: [very ample divisors]
+    vi: [các ước rất dồi dào]
+  home: G6/08-algebraic-curves/03-acrv-embedding
+  prerequisites: [linear-system-divisors, base-point-linear-system]
+  mathlib: none
+- id: projective-algebraic-curve
+  term:
+    en: smooth projective algebraic curve
+    vi: đường cong đại số xạ ảnh trơn
+  forms:
+    en: [smooth projective algebraic curves]
+    vi: [các đường cong đại số xạ ảnh trơn]
+  home: G6/08-algebraic-curves/04-acrv-algebraic
+  prerequisites: [complex-projective-space]
+  mathlib: none
+- id: canonical-map-surface
+  term:
+    en: canonical map of a Riemann surface
+    vi: ánh xạ chính tắc của một mặt Riemann
+  forms:
+    en: [canonical maps of Riemann surfaces, canonical curve, canonical curves]
+    vi: [đường cong chính tắc]
+  home: G6/08-algebraic-curves/06-acrv-canonical
+  prerequisites: [canonical-divisor, linear-system-divisors]
+  mathlib: none
+- id: plane-curve-genus-formula
+  term:
+    en: genus formula for plane curves
+    vi: công thức giống cho đường cong phẳng
+  forms:
+    en: [degree-genus formula]
+    vi: []
+  home: G6/08-algebraic-curves/06-acrv-canonical
+  prerequisites: [canonical-divisor, projective-algebraic-curve]
+  mathlib: none
+- id: subharmonic-function-surface
+  term:
+    en: subharmonic function on a Riemann surface
+    vi: hàm điều hòa dưới trên một mặt Riemann
+  forms:
+    en: [subharmonic functions on a Riemann surface]
+    vi: [các hàm điều hòa dưới trên một mặt Riemann]
+  home: G6/09-uniformization/02-unfm-subharmonic
+  prerequisites: [harmonic-function, poisson-integral]
+  mathlib: none
+- id: perron-method-surface
+  term:
+    en: Perron family on a Riemann surface
+    vi: họ Perron trên một mặt Riemann
+  forms:
+    en: [Perron families on a Riemann surface, Perron's method on a Riemann surface]
+    vi: [phương pháp Perron trên một mặt Riemann]
+  home: G6/09-uniformization/03-unfm-perron
+  prerequisites: [subharmonic-function-surface, harnack-inequality]
+  mathlib: none
+- id: green-function-surface
+  term:
+    en: Green's function of a Riemann surface
+    vi: hàm Green của một mặt Riemann
+  forms:
+    en: [Green's functions of Riemann surfaces]
+    vi: [các hàm Green của mặt Riemann]
+  home: G6/09-uniformization/04-unfm-green
+  prerequisites: [perron-method-surface]
+  mathlib: none
+- id: uniformization-theorem
+  term:
+    en: uniformization theorem
+    vi: định lý đơn trị hóa
+  forms:
+    en: [uniformization theorem for Riemann surfaces]
+    vi: [định lý đơn trị hóa cho mặt Riemann]
+  home: G6/09-uniformization/05-unfm-theorem
+  prerequisites: [green-function-surface, riemann-mapping-theorem, simply-connected-space]
+  mathlib: none
+- id: hyperbolic-riemann-surface
+  term:
+    en: hyperbolic Riemann surface
+    vi: mặt Riemann hyperbolic
+  forms:
+    en: [hyperbolic Riemann surfaces]
+    vi: [các mặt Riemann hyperbolic]
+  home: G6/09-uniformization/06-unfm-quotients
+  prerequisites: [uniformization-theorem, universal-cover]
+  mathlib: none
+- id: conformal-metric
+  term:
+    en: conformal metric
+    vi: mêtric bảo giác
+  forms:
+    en: [conformal metrics]
+    vi: [các mêtric bảo giác]
+  home: G6/09-uniformization/07-unfm-metrics
+  prerequisites: [conformal-map]
+  mathlib: none
+- id: affine-space-over-field
+  term:
+    en: affine n-space
+    vi: không gian afin n chiều
+  forms:
+    en: [affine $n$-space, affine n-spaces]
+    vi: [các không gian afin n chiều]
+  home: G7/01-affine-varieties/02-avar-topology
+  prerequisites: [multivariate-polynomial-ring, field]
+  mathlib: none
+- id: zariski-topology-variety
+  term:
+    en: Zariski topology of a variety
+    vi: tôpô Zariski của đa tạp
+  forms:
+    en: [Zariski topologies of varieties]
+    vi: [các tôpô Zariski của đa tạp]
+  home: G7/01-affine-varieties/02-avar-topology
+  prerequisites: [affine-variety, topological-space]
+  mathlib: none
+- id: irreducible-variety
+  term:
+    en: irreducible variety
+    vi: đa tạp bất khả quy
+  forms:
+    en: [irreducible varieties]
+    vi: [các đa tạp bất khả quy]
+  home: G7/01-affine-varieties/02-avar-topology
+  prerequisites: [zariski-topology-variety, irreducible-space]
+  mathlib: none
+- id: affine-hypersurface
+  term:
+    en: affine hypersurface
+    vi: siêu mặt afin
+  forms:
+    en: [affine hypersurfaces]
+    vi: [các siêu mặt afin]
+  home: G7/01-affine-varieties/04-avar-components
+  prerequisites: [affine-variety, unique-factorization-domain]
+  mathlib: none
+- id: polynomial-map-varieties
+  term:
+    en: polynomial map of varieties
+    vi: ánh xạ đa thức giữa các đa tạp
+  forms:
+    en: [polynomial maps of varieties, polynomial map, polynomial maps]
+    vi: [các ánh xạ đa thức giữa các đa tạp, ánh xạ đa thức]
+  home: G7/01-affine-varieties/05-avar-maps
+  prerequisites: [affine-variety]
+  mathlib: none
+- id: pullback-of-functions
+  term:
+    en: pullback of functions
+    vi: kéo lùi của hàm
+  forms:
+    en: [pullbacks of functions]
+    vi: [các kéo lùi của hàm]
+  home: G7/01-affine-varieties/05-avar-maps
+  prerequisites: [polynomial-map-varieties, coordinate-ring]
+  mathlib: none
+- id: product-of-varieties
+  term:
+    en: product of varieties
+    vi: tích của các đa tạp
+  forms:
+    en: [products of varieties]
+    vi: [các tích của các đa tạp]
+  home: G7/01-affine-varieties/06-avar-products
+  prerequisites: [affine-variety, tensor-product-algebras]
+  mathlib: none
+- id: principal-open-set
+  term:
+    en: principal open set
+    vi: tập mở chính
+  forms:
+    en: [principal open sets]
+    vi: [các tập mở chính]
+  home: G7/01-affine-varieties/07-avar-principal
+  prerequisites: [zariski-topology-variety, ring-of-fractions]
+  mathlib: none
+- id: projective-space-over-field
+  term:
+    en: projective n-space
+    vi: không gian xạ ảnh n chiều
+  forms:
+    en: [projective $n$-space, projective n-spaces]
+    vi: [các không gian xạ ảnh n chiều]
+  home: G7/02-projective-varieties/02-pvar-space
+  prerequisites: [subspace, dimension, equivalence-class]
+  mathlib: Projectivization
+- id: standard-affine-piece
+  term:
+    en: standard affine piece
+    vi: mảnh afin chuẩn
+  forms:
+    en: [standard affine pieces]
+    vi: [các mảnh afin chuẩn]
+  home: G7/02-projective-varieties/02-pvar-space
+  prerequisites: [projective-space-over-field]
+  mathlib: none
+- id: projective-variety
+  term:
+    en: projective variety
+    vi: đa tạp xạ ảnh
+  forms:
+    en: [projective varieties]
+    vi: [các đa tạp xạ ảnh]
+  home: G7/02-projective-varieties/03-pvar-varieties
+  prerequisites: [projective-space-over-field, affine-variety, multivariate-polynomial-ring]
+  mathlib: none
+- id: projective-hypersurface
+  term:
+    en: projective hypersurface
+    vi: siêu mặt xạ ảnh
+  forms:
+    en: [projective hypersurfaces]
+    vi: [các siêu mặt xạ ảnh]
+  home: G7/02-projective-varieties/03-pvar-varieties
+  prerequisites: [projective-variety]
+  mathlib: none
+- id: affine-cone
+  term:
+    en: affine cone over a projective variety
+    vi: nón afin trên một đa tạp xạ ảnh
+  forms:
+    en: [affine cones over projective varieties, affine cone, affine cones]
+    vi: [các nón afin trên đa tạp xạ ảnh, nón afin]
+  home: G7/02-projective-varieties/03-pvar-varieties
+  prerequisites: [projective-variety]
+  mathlib: none
+- id: projective-nullstellensatz
+  term:
+    en: projective Nullstellensatz
+    vi: định lý không điểm xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G7/02-projective-varieties/04-pvar-nullstellensatz
+  prerequisites: [projective-variety, hilbert-nullstellensatz, radical-of-ideal]
+  mathlib: none
+- id: homogenization
+  term:
+    en: homogenization
+    vi: thuần nhất hóa
+  forms:
+    en: [homogenizations, dehomogenization, dehomogenizations]
+    vi: [các thuần nhất hóa, khử thuần nhất hóa]
+  home: G7/02-projective-varieties/05-pvar-closure
+  prerequisites: [multivariate-polynomial-ring]
+  mathlib: none
+- id: projective-closure
+  term:
+    en: projective closure
+    vi: bao đóng xạ ảnh
+  forms:
+    en: [projective closures]
+    vi: [các bao đóng xạ ảnh]
+  home: G7/02-projective-varieties/05-pvar-closure
+  prerequisites: [homogenization, projective-variety, standard-affine-piece]
+  mathlib: none
+- id: twisted-cubic
+  term:
+    en: twisted cubic
+    vi: đường bậc ba xoắn
+  forms:
+    en: [twisted cubics]
+    vi: [các đường bậc ba xoắn]
+  home: G7/02-projective-varieties/07-pvar-twisted-cubic
+  prerequisites: [projective-variety, projective-closure]
+  mathlib: none
+- id: points-general-position-projective
+  term:
+    en: points in general linear position
+    vi: các điểm ở vị trí tổng quát tuyến tính
+  forms:
+    en: [general linear position]
+    vi: [vị trí tổng quát tuyến tính]
+  home: G7/02-projective-varieties/07-pvar-twisted-cubic
+  prerequisites: [projective-space-over-field, basis]
+  mathlib: none

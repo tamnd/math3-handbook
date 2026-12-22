@@ -23,7 +23,7 @@ A function $f$ from the integers $n \ge 0$ to the complex numbers is a **quasipo
 
 A periodic function, such as $(-1)^n$ or $\zeta^n$ for a root of unity $\zeta$, is a quasipolynomial of degree 0. So are its products with polynomials, as $n (-1)^n$, and the sums of such products. The next theorem says that these are all the examples that a rational function can give.
 
-::: theorem thm:tfm-quasipolynomial (Quasipolynomials and roots of unity)
+::: theorem thm:tfm-quasipolynomial (Quasipolynomials and roots of unity) {lean="none: partial fractions over roots of unity, long"}
 Let $A(x) = \sum_n a_n x^n = P(x)/Q(x)$, where $\deg P < \deg Q$ and each root of $Q$ is a root of unity. Then $a_n$ is a quasipolynomial. If $\zeta^N = 1$ for each root $\zeta$ of $Q$, then $N$ is a period. The degree is less than the largest multiplicity of a root of $Q$.
 :::
 
@@ -41,7 +41,7 @@ By @prop:gf-change, the number of ways to pay $n$ with coins of the values $v_1,
 $$ c(n) = [x^n] \frac{1}{(1 - x^{v_1}) (1 - x^{v_2}) \cdots (1 - x^{v_s})} . $$ {#eq:tfm-coins}
 Each factor $1 - x^{v}$ has the roots $\zeta$ with $\zeta^v = 1$. So the roots of the denominator are roots of unity, and $N = \operatorname{lcm}(v_1, \dots, v_s)$ is a period by @thm:tfm-quasipolynomial. The root 1 is a root of each factor, so it has the multiplicity $s$, and no other root has more.
 
-::: proposition prop:tfm-coin-problem (The coin problem)
+::: proposition prop:tfm-coin-problem (The coin problem) {lean="none: rests on the quasipolynomial theorem"}
 The number $c(n)$ of ways to pay $n$ with coins of the values $v_1, \dots, v_s$ is a quasipolynomial in $n$ of period $\operatorname{lcm}(v_1, \dots, v_s)$ and degree at most $s - 1$. If the greatest common divisor of the values is 1, then
 $$ c(n) = \frac{n^{s-1}}{(s - 1)! \, v_1 v_2 \cdots v_s} + (\text{a quasipolynomial of degree at most } s - 2) . $$ {#eq:tfm-coin-leading}
 :::

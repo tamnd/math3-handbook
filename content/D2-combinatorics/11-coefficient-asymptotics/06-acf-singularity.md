@@ -46,7 +46,7 @@ The Catalan function is an exact square root. The Motzkin function is not: $\sqr
 $$ A(z) = c_0 + c_1 (1 - z/\rho)^{1/2} + c_2 (1 - z/\rho) + c_3 (1 - z/\rho)^{3/2} + \cdots , $$
 and each term has its coefficients from @thm:acf-standard-scale. The integer powers are polynomials and add nothing for large $n$. The theorem that justifies this term by term reading is the **transfer theorem** of P. Flajolet and A. Odlyzko [@flajoletodlyzko1990]. It needs $A$ to be analytic on a region a little larger than the disc, a [Delta domain]{.idx}: a disc $\lvert z \rvert < R$ with $R > \rho$, without a thin wedge around the half line from $\rho$ outwards. In such a domain the square root has a single value.
 
-::: theorem thm:acf-transfer (Transfer for square roots)
+::: theorem thm:acf-transfer (Transfer for square roots) {lean="none: Delta domains and Hankel contours, long"}
 Let $A$ be analytic on a Delta domain at $\rho > 0$, and suppose that as $z \to \rho$ in this domain,
 $$ A(z) = c_0 + c_1 \sqrt{1 - z/\rho} + O(1 - z/\rho) . $$
 Then

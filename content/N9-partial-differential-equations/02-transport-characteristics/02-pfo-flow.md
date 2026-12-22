@@ -82,5 +82,5 @@ For $u_t + xu_x = 0$ the exact solution is $g(xe^{-t})$. With $g(x) = e^{-x^2}$,
 ::: check chk:pfo-flow
 1. Solve $u_t + u_x + 2yu_y = 0$ for $u(x, y, t)$ with $u(x, y, 0) = g(x, y)$.
 2. Find all $C^1$ solutions of $2u_x + 3u_y = 0$ on the plane.
-3. In @ex:pfo-shear, through what angle has the particle at $(1, 0)$ turned at $t = \pi$? Compute $u(1, 0, \pi)$ for $g(x) = x_1$.
+3. In @ex:pfo-shear, a particle is at $(1, 0)$ at $t = \pi$. Through what angle has it turned since $t = 0$? Compute $u(1, 0, \pi)$ for $g(x) = x_1$.
 :::

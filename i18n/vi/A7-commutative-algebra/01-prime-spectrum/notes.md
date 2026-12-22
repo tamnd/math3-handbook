@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A7-commutative-algebra/01-prime-spectrum/notes.md
-source_hash: "f19eee26"
+source_hash: "bfea44ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Bài báo năm 1921 của Noether về lý thuyết iđêan trong vành đã đ�
 
 ## Đi tiếp từ đây
 
-Chương 2 gắn một vành địa phương với mỗi điểm của phổ và tìm các iđêan nguyên tố của một vành các thương. Chương 6 chứng minh Nullstellensatz, định lý này xác định các điểm đóng của $\operatorname{Spec} k[x_1, \dots, x_n]$ với $k$ đóng đại số, và tính $\dim k[x_1, \dots, x_n] = n$. Chương 7 chứng minh định lý iđêan chính và cho thấy các iđêan nguyên tố của một vành Noether có độ cao hữu hạn.
+Chương 2 gắn một vành địa phương với mỗi điểm của phổ và tìm các iđêan nguyên tố của một vành các thương. Chương 6 chứng minh định lý không điểm Hilbert, kết quả xác định các điểm đóng của $\operatorname{Spec} k[x_1, \dots, x_n]$ với $k$ đóng đại số, và tính $\dim k[x_1, \dots, x_n] = n$. Chương 7 chứng minh định lý iđêan chính và cho thấy các iđêan nguyên tố của một vành Noether có độ cao hữu hạn.
 
-Trong Mathlib [@mathlib2026], phổ là `PrimeSpectrum`, với tôpô `PrimeSpectrum.zariskiTopology`. Các tập $V(I)$ và $D(f)$ là `PrimeSpectrum.zeroLocus` và `PrimeSpectrum.basicOpen`. Ánh xạ của @prop:prsp-functorial là `PrimeSpectrum.comap`, và @thm:prsp-nilradical là `nilradical_eq_sInf`. @thm:prsp-correspondence là `PrimeSpectrum.vanishingIdeal_zeroLocus_eq_radical` cùng với `PrimeSpectrum.zeroLocus_vanishingIdeal_eq_closure`. @thm:prsp-irreducible là `PrimeSpectrum.isIrreducible_iff_vanishingIdeal_isPrime`. Các iđêan nguyên tố tối tiểu là `Ideal.minimalPrimes`, chiều Krull là `ringKrullDim`, và độ cao là `Ideal.primeHeight`. @prop:prsp-dim-zx chưa có trong Mathlib dưới dạng này.
+Trong Mathlib [@mathlib2026], phổ là `PrimeSpectrum`, với tôpô `PrimeSpectrum.zariskiTopology`. Các tập $V(I)$ và $D(f)$ là `PrimeSpectrum.zeroLocus` và `PrimeSpectrum.basicOpen`. Ánh xạ của @prop:prsp-functorial là `PrimeSpectrum.comap`, và @thm:prsp-nilradical là `nilradical_eq_sInf`. @thm:prsp-correspondence là `PrimeSpectrum.vanishingIdeal_zeroLocus_eq_radical` cùng với `PrimeSpectrum.zeroLocus_vanishingIdeal_eq_closure`. @thm:prsp-irreducible là `PrimeSpectrum.isIrreducible_iff_vanishingIdeal_isPrime`. Các iđêan nguyên tố tối tiểu là `Ideal.minimalPrimes`, chiều Krull là `ringKrullDim`, và độ cao là `Ideal.height`, và với một iđêan nguyên tố `p : PrimeSpectrum R` nó là `Order.height p` theo `PrimeSpectrum.height_eq_orderHeight`. @prop:prsp-dim-zx chưa có trong Mathlib dưới dạng này.
 
 ## Sách khác
 
