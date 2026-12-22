@@ -77,9 +77,8 @@ assert all(u < x and u in chapter(u[0]) for c in SECTIONS for x in chapter(c) fo
 USES = {c: sorted({u for x in chapter(c) for u, _ in sec_uses(*x)} - {c}) for c in SECTIONS}
 # The list of docs/plan/60_a10.md, Section 4.
 assert USES == {1: [], 2: [1], 3: [1, 2], 4: [1, 2, 3], 5: [1, 2, 3, 4], 6: [1, 2, 3, 4, 5], 7: [1, 2, 3, 4, 5],
-                8: [1, 2], 9: [1, 2, 3, 4, 5, 8], 10: [1, 2, 3, 4, 5, 6, 8, 9], 11: [1, 2, 3, 4], 12: [1, 2, 3, 4, 5, 11],
-assert named(13, 8, 9, 10) == {3, 6}
-                13: [1, 2, 3, 4, 5, 8, 9, 10, 11, 12]}
+                8: [1, 2], 9: [1, 2, 3, 4, 5, 8], 10: [1, 2, 3, 4, 5, 6, 8, 9], 11: [1, 2, 3, 4],
+                12: [1, 2, 3, 4, 5, 11], 13: [1, 2, 3, 4, 5, 8, 9, 10, 11, 12]}
 
 
 def named(c, *old):
