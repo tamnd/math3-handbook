@@ -1,7 +1,7 @@
 ---
 title: "Các hàm Hermite"
 source: content/N8-fourier-analysis/06-plancherel/04-plch-hermite.md
-source_hash: "62ad2e96"
+source_hash: "013ce67d"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ \lVert h_n \rVert_2^2 = 2^{n - 1/2} \, n! , \qquad e_n = \frac{h_n}{\lVert h_
 Tính chất vectơ riêng đến từ một toán tử nâng chỉ số. Với $g \in \mathcal{S}(\mathbb{R})$ đặt $C g(x) = x g(x) - \frac{1}{2\pi} g'(x)$. Theo các quy tắc cho đạo hàm và mômen trong @prop:ftr-derivative, biến đổi của $g'$ là $2\pi i \xi \hat g$, và biến đổi của $x g$ là $\frac{i}{2\pi} \hat g'$. Do đó
 $$ \widehat{C g}(\xi) = \frac{i}{2\pi} \hat g'(\xi) - i \xi \hat g(\xi) = -i \, C \hat g(\xi) . $$ {#eq:plch-ladder}
 
-::: proposition prop:plch-hermite-transform (Biến đổi của các hàm Hermite)
+::: proposition prop:plch-hermite-transform (Biến đổi của các hàm Hermite) {lean="none: Mathlib has no Hermite functions"}
 Với mọi $n \ge 0$, $\hat h_n = (-i)^n h_n$.
 :::
 
@@ -55,7 +55,7 @@ $$ \hat h_{n+1} = \sqrt{2\pi} \, \widehat{C h_n} = -i \sqrt{2\pi} \, C \hat h_n 
 Các hàm Hermite chuẩn hóa $e_0, \dots, e_4$ trên $[-3, 3]$. Hàm $e_n$ có $n$ không điểm và cùng tính chẵn lẻ với $n$. Tại $0$ các hàm chẵn nhận các giá trị $1.1892$, $-0.8409$ và $0.7282$.
 :::
 
-::: theorem thm:plch-hermite-basis (Cơ sở Hermite)
+::: theorem thm:plch-hermite-basis (Cơ sở Hermite) {lean="none: Mathlib has no Hermite functions and no Hermite basis of L2 of the line"}
 Các hàm $e_0, e_1, e_2, \dots$ tạo thành một [[complete-orthonormal-system|hệ trực chuẩn đầy đủ]] của $L^2(\mathbb{R})$.
 :::
 
@@ -67,7 +67,7 @@ $$ \int |f(x)| e^{-\pi x^2 + 2\pi |x \xi|} \, dx \le \lVert f \rVert_2 \Big( \in
 Vậy sự hội tụ bị trội cho phép ta lấy tích phân chuỗi theo từng số hạng, và $\hat \varphi(\xi) = \sum_k \frac{(-2\pi i \xi)^k}{k!} \int x^k \varphi(x) \, dx = 0$. Hàm $\varphi$ khả tích, nên $\varphi = 0$ hầu khắp nơi theo @cor:ftr-injective. Do đó $f = 0$ hầu khắp nơi, và hệ đầy đủ theo @def:hilb-complete-system.
 :::
 
-::: corollary cor:plch-eigenvalues (Phép biến đổi là đường chéo)
+::: corollary cor:plch-eigenvalues (Phép biến đổi là đường chéo) {lean="none: Mathlib has no Hermite basis and no spectral decomposition of the transform"}
 Với $f \in L^2(\mathbb{R})$,
 $$ \mathcal{F} f = \sum_{n=0}^{\infty} (-i)^n \langle e_n, f \rangle \, e_n . $$
 Các trị riêng của $\mathcal{F}$ là $1, -i, -1, i$ (@fig:plch-eigenvalues). Không gian riêng của $(-i)^k$ là bao đóng của không gian sinh bởi các $e_n$ với $n \equiv k \pmod 4$, và $L^2(\mathbb{R})$ là tổng trực giao của bốn không gian riêng. Hơn nữa $\mathcal{F}^4 = I$, và $\mathcal{F}^2 f(x) = f(-x)$.

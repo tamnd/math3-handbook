@@ -26,7 +26,7 @@ Write
 $$ \operatorname{sinc}(u) = \frac{\sin \pi u}{\pi u}, \qquad \operatorname{sinc}(0) = 1 . $$
 It is $1$ at $0$ and $0$ at every other integer. By @ex:ftr-four and @thm:plch-plancherel, $\operatorname{sinc}$ has the transform $\mathbf{1}_{[-1/2, 1/2]}$ in $L^2(\mathbb{R})$.
 
-::: theorem thm:psum-sampling (Sampling theorem)
+::: theorem thm:psum-sampling (Sampling theorem) {lean="none: Mathlib has no band-limited functions and no sampling theorem"}
 Let $f \in L^2(\mathbb{R})$ be band-limited to $[-\frac W2, \frac W2]$ and continuous. Then
 $$ f(x) = \sum_{n \in \mathbb{Z}} f\Big( \frac nW \Big) \operatorname{sinc}(Wx - n) \qquad (x \in \mathbb{R}) . $$ {#eq:psum-sampling}
 The series converges absolutely at every $x$, and its partial sums over $|n| \le N$ converge to $f$ uniformly on $\mathbb{R}$ and in $L^2(\mathbb{R})$. Moreover
@@ -92,7 +92,7 @@ The largest error $|f(x) - f_N(x)|$ on a grid of step $0.05$ (dots) and the boun
 
 When $f$ is not band-limited, or $W$ is too small, the Poisson summation formula tells what the samples contain.
 
-::: corollary cor:psum-aliasing (Folding of frequencies)
+::: corollary cor:psum-aliasing (Folding of frequencies) {lean="none: Mathlib has Poisson summation for Schwartz functions but not under the decay hypotheses of the book"}
 Let $f$ satisfy the hypotheses of @thm:psum-poisson, and let $W > 0$. Then for every real $\xi$
 $$ \sum_{k \in \mathbb{Z}} \hat f(\xi + kW) = \frac1W \sum_{n \in \mathbb{Z}} f\Big( \frac nW \Big) e^{-2\pi i n\xi/W} . $$ {#eq:psum-folding}
 The sampling series $Sf(x) = \sum_n f(\frac nW) \operatorname{sinc}(Wx - n)$ satisfies

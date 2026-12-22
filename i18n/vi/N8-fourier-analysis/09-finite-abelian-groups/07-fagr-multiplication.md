@@ -1,7 +1,7 @@
 ---
 title: "Phép nhân nhanh"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/07-fagr-multiplication.md
-source_hash: "7080cb6d"
+source_hash: "420c5f89"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy thêm các số không vào hai danh sách cho tới độ dài $N$, và ch
 $$ A_k B_k = \sum_{i, j} a_i b_j \, \omega_N^{-(i + j)k} . $$
 Vậy các số $A_k B_k$ là các tổng không có thừa số của danh sách có các phần tử $\sum a_i b_j$ trên mọi $i, j$ với $i + j \equiv l \pmod N$. Đây là $N$ lần tích chập của Mục 9.3. Nó trùng với $c_l$ nếu không tổng $i + j$ nào vượt quá $N - 1$, tức là nếu $N \ge r + s - 1$. Nếu $N$ nhỏ hơn, các hệ số cuối được cộng vào các hệ số đầu.
 
-::: corollary cor:fagr-multiplication (Phép nhân bằng ba biến đổi)
+::: corollary cor:fagr-multiplication (Phép nhân bằng ba biến đổi) {lean="none: Mathlib has no fast Fourier transform and no fast multiplication"}
 Cho $N = 2^n \ge r + s - 1$. Khi đó các hệ số của $a(x) b(x)$ là
 $$ c_l = \frac1N \sum_{k=0}^{N-1} A_k B_k \, \omega_N^{lk} , \qquad 0 \le l \le r + s - 2 . $$ {#eq:fagr-product-coefficients}
 Ba biến đổi cơ số 2 và $N$ tích $A_k B_k$ tính chúng bằng $\frac{3N}{2} \log_2 N + N$ phép nhân phức, và $N$ phép chia cho $N$. Với hai đa thức bậc $d \ge 2$, đây là $O(d \log d)$ phép toán.

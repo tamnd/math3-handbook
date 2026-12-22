@@ -37,7 +37,7 @@ Part 2 is not automatic. The transform $\mathcal{F} f$ is a class of functions e
 
 For $f \in L^2$ the integral $\int f(x) e^{-2\pi i x \cdot \xi} \, dx$ may diverge, but its truncations converge in $L^2$.
 
-::: proposition prop:plch-limit (The transform as a limit of integrals)
+::: proposition prop:plch-limit (The transform as a limit of integrals) {lean="none: Mathlib defines the transform on L2 by density from Schwartz functions and has no truncated integrals converging to it"}
 Let $f \in L^2(\mathbb{R}^n)$, and for $R > 0$ let
 $$ F_R(\xi) = \int_{|x| \le R} f(x) \, e^{-2\pi i x \cdot \xi} \, dx . $$
 Then $F_R(\xi)$ is defined for every $\xi$, and $\lVert F_R - \mathcal{F} f \rVert_2 \to 0$ as $R \to \infty$.

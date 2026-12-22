@@ -1,7 +1,7 @@
 ---
 title: "Dao động tử điều hòa"
 source: content/N8-fourier-analysis/11-uncertainty/03-uncp-oscillator.md
-source_hash: "14949012"
+source_hash: "f12dac45"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Vì $(xf)' = f + x f'$,
 $$ C D f = x^2 f - \frac{1}{4\pi^2} f'' - \frac{1}{2\pi} f , \qquad D C f = x^2 f - \frac{1}{4\pi^2} f'' + \frac{1}{2\pi} f . $$ {#eq:uncp-commutator}
 Vậy $DC - CD = \frac1\pi I$ và $A = 4\pi^2 CD + 2\pi I = 4\pi^2 DC - 2\pi I$.
 
-::: proposition prop:uncp-oscillator (Dao động tử)
+::: proposition prop:uncp-oscillator (Dao động tử) {lean="none: Mathlib has no harmonic oscillator and no Hermite functions"}
 Cho $A$ là toán tử @eq:uncp-oscillator trên $\mathcal{S}(\mathbb{R})$.
 
 1. $A h_n = 2\pi (2n + 1) h_n$ với $n \ge 0$. Nếu $A f = \lambda f$ với $f \in \mathcal{S}(\mathbb{R})$ và $f \ne 0$, thì $\lambda = 2\pi(2n + 1)$ với một $n$ nào đó, và $f$ là một bội của $h_n$.

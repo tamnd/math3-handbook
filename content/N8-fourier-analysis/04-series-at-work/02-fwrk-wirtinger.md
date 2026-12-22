@@ -4,7 +4,7 @@ title: Wirtinger's inequality
 
 A function of mean $0$ must change sign, and a function that changes sign cannot be large unless its derivative is large somewhere. Fourier series make this exact. If $f$ has the coefficients $\hat f(n)$, then $f'$ has the coefficients $in \hat f(n)$, and the factor $n$ has absolute value at least $1$ for every $n \ne 0$.
 
-::: theorem thm:fwrk-wirtinger (Wirtinger's inequality)
+::: theorem thm:fwrk-wirtinger (Wirtinger's inequality) {lean="none: Mathlib has no Wirtinger inequality and no piecewise C1 functions on the circle"}
 Let $f$ be continuous on $\mathbb{T}$ and piecewise $C^1$, with mean $\hat f(0) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta) \, d\theta = 0$. Then
 $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} |f(\theta)|^2 \, d\theta \le \frac{1}{2\pi} \int_{-\pi}^{\pi} |f'(\theta)|^2 \, d\theta , $$ {#eq:fwrk-wirtinger}
 that is, $\lVert f \rVert_2 \le \lVert f' \rVert_2$. Equality holds exactly when $f(\theta) = a \cos\theta + b \sin\theta$ for some constants $a, b \in \mathbb{C}$.
@@ -32,7 +32,7 @@ Let $f$ have the period $\ell > 0$ and the mean $0$ over a period, and be contin
 $$ \int_0^\ell |f(x)|^2 \, dx \le \Big( \frac{\ell}{2\pi} \Big)^2 \int_0^\ell |f'(x)|^2 \, dx . $$ {#eq:fwrk-wirtinger-period}
 A function on an interval need not be periodic, but zero values at the ends serve as well as a zero mean.
 
-::: proposition prop:fwrk-wirtinger-interval (Wirtinger's inequality with zero ends)
+::: proposition prop:fwrk-wirtinger-interval (Wirtinger's inequality with zero ends) {lean="none: Mathlib has no Wirtinger inequality and no piecewise C1 functions"}
 Let $g$ be continuous on $[0, \pi]$ and piecewise $C^1$, with $g(0) = g(\pi) = 0$. Then
 $$ \int_0^\pi |g(x)|^2 \, dx \le \int_0^\pi |g'(x)|^2 \, dx , $$
 with equality exactly when $g(x) = c \sin x$ for a constant $c$. On $[0, \ell]$ the constant is $(\ell/\pi)^2$.

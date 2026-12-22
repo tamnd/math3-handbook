@@ -10,7 +10,7 @@ Fourier looked for solutions of the form $u = a(t) b(\theta)$. Then $a' b = a b'
 
 The next theorem proves that the guess is a solution, and the only one.
 
-::: theorem thm:fwrk-heat (The heat equation on the circle)
+::: theorem thm:fwrk-heat (The heat equation on the circle) {lean="none: Mathlib has no heat equation on the circle"}
 Let $f$ be continuous on $\mathbb{T}$ with $\sum_n |\hat f(n)| < \infty$. Define $u$ by @eq:fwrk-heat-series for $t > 0$, and put $u(\theta, 0) = f(\theta)$.
 
 1. The function $u$ has partial derivatives of all orders on $\mathbb{T} \times (0, \infty)$, obtained term by term, and $u_t = u_{\theta\theta}$ there.

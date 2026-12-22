@@ -14,7 +14,7 @@ $$ \varphi(-x) = \overline{\varphi(x)} , \qquad |\varphi(x)| \le \varphi(0) . $$
 Every character is positive definite, since the sum is $\big| \sum_j z_j \chi(x_j) \big|^2$. Sums and positive multiples of positive definite functions are positive definite, and so are pointwise limits. For $f \in C_c(G)$ the function $f * f^*$ is positive definite, because
 $$ \sum_{j, k} (f * f^*)(x_j - x_k) \, z_j \overline{z_k} = \int_G \Big| \sum_j z_j f(x_j + y) \Big|^2 dy . $$ {#eq:pont-square}
 
-::: proposition prop:pont-positive-measure (Transforms of positive measures)
+::: proposition prop:pont-positive-measure (Transforms of positive measures) {lean="none: Mathlib has no Fourier-Stieltjes transform of measures on a group"}
 Let $G$ be an LCA group and $\nu$ a finite positive Radon measure on $\hat G$. Then
 $$ \varphi(x) = \int_{\hat G} \chi(x) \, d\nu(\chi) $$ {#eq:pont-measure}
 is a continuous positive definite function on $G$ with $\varphi(0) = \nu(\hat G)$.
@@ -40,7 +40,7 @@ Top: the tent $\max(0, 1 - |x|)$ and its transform $\big( \frac{\sin \pi\xi}{\pi
 
 For $G = \mathbb{Z}$ the converse of @prop:pont-positive-measure is Herglotz's theorem (@thm:ltwo-herglotz). There $c_n = \int_{\mathbb{T}} e^{-in\theta} d\mu(\theta)$, so $\nu$ is the image of $\mu$ under $\theta \mapsto -\theta$. For $\mathbb{R}^n$ the converse is due to Bochner [@bochner1932].
 
-::: theorem thm:pont-bochner (Bochner's theorem)
+::: theorem thm:pont-bochner (Bochner's theorem) {lean="none: Mathlib has no Bochner theorem"}
 Let $\varphi$ be a continuous function on $\mathbb{R}^n$. Then $\varphi$ is positive definite if and only if there is a finite positive Borel measure $\nu$ on $\mathbb{R}^n$ with
 $$ \varphi(x) = \int_{\mathbb{R}^n} e^{2\pi i x \cdot \xi} \, d\nu(\xi) \qquad \text{for all } x \in \mathbb{R}^n . $$ {#eq:pont-bochner}
 The measure is unique, and $\nu(\mathbb{R}^n) = \varphi(0)$.
