@@ -5,7 +5,7 @@ steps, n = 4, 8, ..., 256, on two logarithmic scales, and the line of slope -4 t
 
 In the coordinates (phi, theta) the equation of transport is s1' = sin phi cos phi s2, s2' = -cot phi s1, with
 constant coefficients. The program solves it by the method of Runge and Kutta as examples/G8/connection does, from d_phi,
-and takes the angle to the exact value, which is the vector -d_phi. It checks the errors 9.879e-3 for n = 4 and
+and takes the length of the difference to the exact value, the vector -d_phi. It checks the errors 9.879e-3 for n = 4 and
 5.94e-10 for n = 256 of the Go program, and that each doubling of n divides the error by about 16.
 """
 
@@ -27,7 +27,7 @@ def error(n):
         k3 = M @ (s + h / 2 * k2)
         k4 = M @ (s + h * k3)
         s = s + h / 6 * (k1 + 2 * k2 + 2 * k3 + k4)
-    return abs(math.atan2(-s[1] * math.sin(PHI), -s[0]))
+    return math.hypot(s[0] + 1, s[1] * math.sin(PHI))
 
 
 NS = [4, 8, 16, 32, 64, 128, 256]
