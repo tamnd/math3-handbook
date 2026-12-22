@@ -18,7 +18,7 @@ and $H$ commutes with translations (@exr:hht-scaling). Let us look at a bound $\
 
 The block excludes $p = \infty$ and $p = 1$. In fact $Hf$ is never integrable for $f \in L^1$ with $\int f \ne 0$, by @exr:hht-mean-zero, with the extension of $H$ to $L^1$ from @sec:hht-weak. The reason is again the tail $\frac{1}{\pi x} \int f$.
 
-Until now $H$ is defined on $L^2(\mathbb{R})$. For $f \in L^p$ the integral $\frac1\pi \int \frac{f(y)}{x - y} \, dy$ does not converge absolutely at almost every $x$ with $f(x) \ne 0$, so it does not define $Hf$. We go on in three steps:
+Until now $H$ is defined on $L^2(\mathbb{R})$. Let $f \in L^p$. At almost every $x$ with $f(x) \ne 0$ the integral $\frac1\pi \int \frac{f(y)}{x - y} \, dy$ does not converge absolutely, so it does not define $Hf$. We go on in three steps:
 
 1. The bound $\lVert Hf \rVert_p \le C \lVert f \rVert_p$ on $L^2 \cap L^p$ extends $H$ to $L^p$ for $1 < p < \infty$ (@sec:hht-riesz).
 2. A weak bound on $L^1 \cap L^2$ extends $H$ to $L^1$, with limits in measure (@sec:hht-weak).
