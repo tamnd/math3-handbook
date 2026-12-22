@@ -1940,3 +1940,134 @@
     vi: [các lớp lưỡng nghĩa]
   home: T2/08-quadratic-fields/07-qfld-genus
   prerequisites: [narrow-class-group]
+# T2 Algebraic Number Theory, Chapter 9
+- id: cyclotomic-integer
+  term:
+    en: cyclotomic integer
+    vi: số nguyên chia đường tròn
+  forms:
+    en: [cyclotomic integers]
+    vi: [các số nguyên chia đường tròn]
+  home: T2/09-cyclotomic-fields/01-cyfd-opening
+  prerequisites: [cyclotomic-field, ring-of-integers]
+- id: cyclotomic-unit
+  term:
+    en: cyclotomic unit
+    vi: đơn vị chia đường tròn
+  forms:
+    en: [cyclotomic units]
+    vi: [các đơn vị chia đường tròn]
+  home: T2/09-cyclotomic-fields/04-cyfd-units
+  prerequisites: [cyclotomic-integer, cyclotomic-field]
+- id: kummer-unit-lemma
+  term:
+    en: Kummer's lemma on units
+    vi: bổ đề Kummer về đơn vị
+  home: T2/09-cyclotomic-fields/04-cyfd-units
+  prerequisites: [cyclotomic-integer, cyclotomic-field]
+- id: regular-prime
+  term:
+    en: regular prime
+    vi: số nguyên tố chính quy
+  forms:
+    en: [regular primes, irregular prime, irregular primes]
+    vi: [các số nguyên tố chính quy, số nguyên tố không chính quy]
+  home: T2/09-cyclotomic-fields/05-cyfd-regular
+  prerequisites: [ideal-class-group, cyclotomic-field]
+- id: first-case-flt
+  term:
+    en: first case of Fermat's last theorem
+    vi: trường hợp thứ nhất của định lý lớn Fermat
+  forms:
+    en: [second case of Fermat's last theorem]
+    vi: [trường hợp thứ hai của định lý lớn Fermat]
+  home: T2/09-cyclotomic-fields/06-cyfd-first-case
+  prerequisites: [fermat-last-theorem, regular-prime, kummer-unit-lemma]
+- id: kummer-criterion
+  term:
+    en: Kummer's criterion
+    vi: tiêu chuẩn Kummer
+  home: T2/09-cyclotomic-fields/08-cyfd-criterion
+  prerequisites: [regular-prime]
+- id: jacobi-sum
+  term:
+    en: Jacobi sum
+    vi: tổng Jacobi
+  forms:
+    en: [Jacobi sums]
+    vi: [các tổng Jacobi]
+  home: T2/09-cyclotomic-fields/09-cyfd-jacobi
+  prerequisites: [gauss-sum, cyclotomic-integer]
+- id: stickelberger-theorem
+  term:
+    en: Stickelberger's theorem
+    vi: định lý Stickelberger
+  home: T2/09-cyclotomic-fields/10-cyfd-after
+  prerequisites: [jacobi-sum, ideal-class-group]
+- id: absolute-value-on-field
+  term:
+    en: absolute value on a field
+    vi: giá trị tuyệt đối trên một trường
+  forms:
+    en: [absolute values on a field, nonarchimedean absolute value, nonarchimedean absolute values]
+    vi: [các giá trị tuyệt đối trên một trường, giá trị tuyệt đối phi Archimedes]
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [field, p-adic-absolute-value, ultrametric]
+- id: place-of-number-field
+  term:
+    en: place of a number field
+    vi: chỗ của một trường số
+  forms:
+    en: [places of a number field]
+    vi: [các chỗ của một trường số]
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [absolute-value-on-field, number-field]
+- id: ostrowski-theorem
+  term:
+    en: Ostrowski's theorem
+    vi: định lý Ostrowski
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [absolute-value-on-field, place-of-number-field]
+  mathlib: Rat.AbsoluteValue.equiv_real_or_padic
+- id: product-formula
+  term:
+    en: product formula
+    vi: công thức tích
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [place-of-number-field]
+  mathlib: NumberField.prod_abs_eq_one
+- id: p-adic-integers
+  term:
+    en: ring of p-adic integers
+    vi: vành các số nguyên p-adic
+  home: T2/11-p-adic-numbers/03-padl-field
+  prerequisites: [p-adic-number, discrete-valuation-ring]
+  mathlib: PadicInt
+- id: p-adic-expansion
+  term:
+    en: p-adic expansion
+    vi: khai triển p-adic
+  forms:
+    en: [p-adic expansions]
+    vi: [các khai triển p-adic]
+  home: T2/11-p-adic-numbers/03-padl-field
+  prerequisites: [p-adic-integers]
+- id: hensel-lemma-p-adic
+  term:
+    en: Hensel's lemma for p-adic integers
+    vi: bổ đề Hensel cho số nguyên p-adic
+  home: T2/11-p-adic-numbers/04-padl-hensel
+  prerequisites: [p-adic-integers, hensel-lifting]
+  mathlib: hensels_lemma
+- id: strassmann-theorem
+  term:
+    en: Strassmann's theorem
+    vi: định lý Strassmann
+  home: T2/11-p-adic-numbers/05-padl-series
+  prerequisites: [p-adic-integers, power-series]
+- id: hasse-minkowski-theorem
+  term:
+    en: Hasse-Minkowski theorem
+    vi: định lý Hasse-Minkowski
+  home: T2/11-p-adic-numbers/06-padl-local-global
+  prerequisites: [p-adic-number, quadratic-form]
