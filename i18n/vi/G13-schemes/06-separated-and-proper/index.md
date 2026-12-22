@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ tách và cấu xạ riêng, các tiêu chuẩn định giá"
 source: content/G13-schemes/06-separated-and-proper/index.md
-source_hash: "67bb10c9"
+source_hash: "a59fddf6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một điểm chuyển động trên một đường thẳng. Tại mỗi thời
 Cùng một điểm chuyển động trong ba lược đồ. Trái: trên đường thẳng có hai gốc, nó có hai giới hạn. Giữa: trên đường thẳng bỏ đi gốc tọa độ, nó không có giới hạn. Phải: trên đường thẳng xạ ảnh, được vẽ thành một đường tròn, nó có một giới hạn.
 :::
 
-Trong tôpô, bạn đã biết hai tính chất đứng sau điều này. Trong một [[hausdorff-space|không gian Hausdorff]], một dãy có nhiều nhất một giới hạn, và trong một [[top-compact-space|không gian compact]], một dãy con nào đó có giới hạn. Với các lược đồ, những từ này không giúp được gì. Tôpô Zariski của một đường thẳng không phải là Hausdorff, và mỗi lược đồ afin đều tựa compact. Vì vậy ta cần các định nghĩa khác. Một cấu xạ là *tách* nếu một đường chéo nào đó là đóng. Nó là *riêng* nếu nó tách, có kiểu hữu hạn, và biến các tập đóng thành các tập đóng sau mỗi phép đổi cơ sở.
+Trong tôpô, bạn đã biết hai tính chất đứng sau điều này. Trong một [[hausdorff-space|không gian Hausdorff]], một dãy có nhiều nhất một giới hạn, và trong một không gian mêtric [[top-compact-space|compact]], mỗi dãy có một dãy con có giới hạn. Với các lược đồ, những từ này không giúp được gì. Tôpô Zariski của một đường thẳng không phải là Hausdorff, và mỗi lược đồ afin đều tựa compact. Vì vậy ta cần các định nghĩa khác. Một cấu xạ là *tách* nếu một đường chéo nào đó là đóng. Nó là *riêng* nếu nó tách, có kiểu hữu hạn, và biến các tập đóng thành các tập đóng sau mỗi phép đổi cơ sở.
 
 Các định nghĩa này dễ dùng trong chứng minh và khó kiểm tra. Các kết quả chính của chương cho một phép thử bằng các điểm chuyển động. Một cấu xạ là tách khi mỗi điểm chuyển động có nhiều nhất một giới hạn, và là riêng khi mỗi điểm chuyển động có đúng một giới hạn. Vai trò của thời gian $t$ do các vành định giá của A7 đảm nhận. Bạn học cả hai tiêu chuẩn với chứng minh đầy đủ, và dùng chúng cho các đường cong, cho không gian xạ ảnh và cho các điểm với tọa độ hữu tỉ.
 
