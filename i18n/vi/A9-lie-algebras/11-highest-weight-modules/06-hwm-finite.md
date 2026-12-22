@@ -1,14 +1,14 @@
 ---
 title: "Các môđun hữu hạn chiều"
 source: content/A9-lie-algebras/11-highest-weight-modules/06-hwm-finite.md
-source_hash: "48dc7d7c"
+source_hash: "161295cb"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo @thm:hwm-classification mỗi $\lambda \in H^*$ cho một môđun bất khả quy $L(\lambda)$ với trọng cao nhất $\lambda$. Khi nào số chiều của nó hữu hạn? Với $1 \leq i \leq \ell$ cho $e_i, h_i, f_i$ là bộ ba của nghiệm đơn $\alpha_i$ từ @eq:rtsp-triple, và cho $S_i$ là không gian sinh bởi nó.
 
-::: lemma lem:hwm-generators (Các phần tử sinh từ các nghiệm đơn)
+::: lemma lem:hwm-generators (Các phần tử sinh từ các nghiệm đơn) {lean="none: needs the triangular decomposition, which Mathlib does not have"}
 Đại số Lie $\mathfrak{n}^+$ sinh bởi $e_1, \dots, e_\ell$, và $\mathfrak{n}^-$ sinh bởi $f_1, \dots, f_\ell$.
 :::
 
@@ -20,7 +20,7 @@ Vậy một vectơ trọng $v \neq 0$ là một vectơ trọng cao nhất ngay k
 
 ## Trọng cao nhất là trội
 
-::: proposition prop:hwm-finite-dominant (Điều kiện cần)
+::: proposition prop:hwm-finite-dominant (Điều kiện cần) {lean="none: needs the modules of sl2 of finite dimension, which Mathlib does not classify"}
 Cho $V$ là một $\mathfrak{g}$-môđun bất khả quy hữu hạn chiều. Khi đó $V \cong L(\lambda)$ với đúng một $\lambda \in H^*$, và $\lambda$ là một trọng trội.
 :::
 
@@ -32,7 +32,7 @@ Với mỗi $i$ vectơ $v$ là một [[primitive-vector|vectơ nguyên thủy]] 
 
 ## Mọi trọng trội đều xuất hiện
 
-::: theorem thm:hwm-dominant-finite (Số chiều hữu hạn)
+::: theorem thm:hwm-dominant-finite (Số chiều hữu hạn) {lean="none: needs Verma modules and the Weyl group action on weights, which Mathlib does not have"}
 Cho $\lambda \in H^*$. Môđun $L(\lambda)$ có số chiều hữu hạn khi và chỉ khi $\lambda$ là một trọng trội. Trong trường hợp đó $W$ hoán vị các trọng của $L(\lambda)$ và giữ nguyên các bội của chúng.
 :::
 
@@ -54,7 +54,7 @@ $$ (\lambda, \lambda) - (\mu, \mu) = (\lambda + \mu, \lambda - \mu) \geq 0 . $$ 
 Vậy $\mu$ nằm trong một hình cầu của $E$. Vì $\Lambda$ sinh bởi một cơ sở của $E$, hình cầu chỉ chứa hữu hạn điểm của nó. Nhóm $W$ hữu hạn (@prop:wgrp-finite), nên $V$ có hữu hạn trọng. Mỗi không gian trọng có số chiều hữu hạn, và $V$ cũng vậy.
 :::
 
-::: corollary cor:hwm-finite-classification (Định lý về trọng cao nhất)
+::: corollary cor:hwm-finite-classification (Định lý về trọng cao nhất) {lean="none: Mathlib has no theorem of the highest weight"}
 Ánh xạ $\lambda \mapsto L(\lambda)$ là một song ánh từ tập $\Lambda^+$ các trọng trội đến tập các lớp đẳng cấu của các $\mathfrak{g}$-môđun bất khả quy hữu hạn chiều. Mọi $\mathfrak{g}$-môđun hữu hạn chiều là một tổng trực tiếp của các môđun $L(\lambda)$ với $\lambda \in \Lambda^+$.
 :::
 
@@ -66,7 +66,7 @@ Kết hợp @prop:hwm-finite-dominant và @thm:hwm-dominant-finite. Câu thứ h
 
 Những trọng $\leq \lambda$ nào thuộc về $L(\lambda)$? Chỉ cần tìm các trọng trội là đủ.
 
-::: proposition prop:hwm-weight-set (Các trọng của một môđun hữu hạn chiều)
+::: proposition prop:hwm-weight-set (Các trọng của một môđun hữu hạn chiều) {lean="none: needs the theorem of the highest weight, which Mathlib does not have"}
 Cho $\lambda \in \Lambda^+$. Các trọng trội của $L(\lambda)$ là các $\mu \in \Lambda^+$ với $\mu \leq \lambda$. Tập mọi trọng là hợp của các quỹ đạo của chúng.
 :::
 

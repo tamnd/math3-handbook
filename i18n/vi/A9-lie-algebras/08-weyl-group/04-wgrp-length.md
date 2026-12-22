@@ -1,7 +1,7 @@
 ---
 title: "Độ dài"
 source: content/A9-lie-algebras/08-weyl-group/04-wgrp-length.md
-source_hash: "97f62cbe"
+source_hash: "6ccba9ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Trong trường hợp thứ nhất $\operatorname{Inv}(ws_i) = s_i\operatorname{
 
 ## Xóa các chữ cái
 
-::: lemma lem:wgrp-deletion (Điều kiện xóa)
+::: lemma lem:wgrp-deletion (Điều kiện xóa) {lean="none: Mathlib has Coxeter systems, but does not make the Weyl group of a root system one"}
 Cho $w = s_{i_1}s_{i_2}\cdots s_{i_k}$.
 
 1. Nếu $w\alpha_j \in \Phi^-$ với một nghiệm đơn $\alpha_j$, thì $ws_j$ là tích của từ $(i_1, \dots, i_k)$ sau khi bỏ đi một chữ cái.
@@ -65,7 +65,7 @@ Trong $A_2$ lấy từ $s_2s_1s_2s_1$. Theo dõi $n$ bằng @eq:wgrp-step. Ta c�
 
 ## Công thức độ dài
 
-::: proposition prop:wgrp-length-inversions (Độ dài và nghịch thế)
+::: proposition prop:wgrp-length-inversions (Độ dài và nghịch thế) {lean="none: needs the Weyl group as a Coxeter system with its length, which Mathlib does not give for root systems"}
 Cho $w \in W$.
 
 1. $\ell(w) = n(w)$: độ dài là số các nghiệm dương mà $w$ gửi đến các nghiệm âm.

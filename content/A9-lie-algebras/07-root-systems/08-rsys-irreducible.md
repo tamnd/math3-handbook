@@ -14,7 +14,7 @@ Two such subsets have no common element $\alpha$, since $(\alpha, \alpha) \neq 0
 
 In the other direction, let $\Phi_1$ and $\Phi_2$ be root systems in $E_1$ and $E_2$. Then $\Phi_1 \cup \Phi_2$ is a root system in the orthogonal sum $E_1 \oplus E_2$. A reflection in a root of one part fixes the other part, and the new pairings are $0$. This explains the name $A_1 \times A_1$.
 
-::: proposition prop:rsys-decomposition (Decomposition into irreducible parts)
+::: proposition prop:rsys-decomposition (Decomposition into irreducible parts) {lean="none: Mathlib has no decomposition of a root system into irreducible parts"}
 Every root system $\Phi$ is the orthogonal union of irreducible root systems $\Phi_1, \dots, \Phi_m$. These subsets of $\Phi$ are unique up to their order.
 :::
 
@@ -30,7 +30,7 @@ For $\alpha, \beta \in \Phi$ write $\alpha \sim \beta$ if there is a chain of ro
 
 To test a large root system it is enough to look at $\ell$ vectors.
 
-::: proposition prop:rsys-irreducible-base (Irreducibility from a base)
+::: proposition prop:rsys-irreducible-base (Irreducibility from a base) {lean="none: Mathlib does not state irreducibility of a root system in terms of a base"}
 Let $\Delta$ be a base of $\Phi$. Then $\Phi$ is reducible exactly when $\Delta$ is the union of two nonempty subsets that are orthogonal to each other.
 :::
 

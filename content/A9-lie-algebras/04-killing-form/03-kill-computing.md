@@ -6,7 +6,7 @@ In this section $k$ is any field, and we name its characteristic where it matter
 
 ## The general linear algebra
 
-::: lemma lem:kill-sandwich (The trace of a two-sided product)
+::: lemma lem:kill-sandwich (The trace of a two-sided product) {lean="none: a trace computation over the basis of matrix units; Mathlib does not state the trace of the maps z to azb and z to azᵀb"}
 Let $a$ and $b$ be $n \times n$ matrices over $k$. The linear map $z \mapsto azb$ on the $n \times n$ matrices has the trace $\operatorname{tr} a \operatorname{tr} b$. The map $z \mapsto az^{\mathsf T}b$ has the trace $\operatorname{tr}(ab^{\mathsf T})$.
 :::
 
@@ -14,7 +14,7 @@ Let $a$ and $b$ be $n \times n$ matrices over $k$. The linear map $z \mapsto azb
 The trace of a linear map is the sum, over a basis, of the coefficient of each basis vector in its own image. The basis is $E_{ij}$. The entry $(i, j)$ of $aE_{ij}b$ is $a_{ii}b_{jj}$, and the sum over $i$ and $j$ is $\operatorname{tr} a \operatorname{tr} b$. The entry $(i, j)$ of $aE_{ji}b$ is $a_{ij}b_{ij}$, and the sum is $\sum_{i,j} a_{ij}b_{ij} = \operatorname{tr}(ab^{\mathsf T})$.
 :::
 
-::: proposition prop:kill-sl-n (The Killing forms of $\mathfrak{gl}_n$ and $\mathfrak{sl}_n$)
+::: proposition prop:kill-sl-n (The Killing forms of $\mathfrak{gl}_n$ and $\mathfrak{sl}_n$) {lean="none: a computation of the Killing form in a basis; Mathlib does not state the Killing form of gl n or sl n"}
 Let $k$ be any field.
 
 1. On $\mathfrak{gl}_n$, $\kappa(x, y) = 2n\operatorname{tr}(xy) - 2\operatorname{tr} x \operatorname{tr} y$.
@@ -47,7 +47,7 @@ The $8 \times 8$ matrix of $\kappa$ on $\mathfrak{sl}_3$ in the basis $E_{12}$, 
 
 Write $\mathfrak{so}_n$ for the skew-symmetric $n \times n$ matrices, and $\mathfrak{sp}_{2n}$ for the $2n \times 2n$ matrices $x$ with $x^{\mathsf T}J + Jx = 0$. Here $J$ has the blocks $0$, $I_n$ in its upper rows and $-I_n$, $0$ in its lower rows. So $J^{\mathsf T} = -J = J^{-1}$.
 
-::: proposition prop:kill-classical (The Killing forms of $\mathfrak{so}_n$ and $\mathfrak{sp}_{2n}$)
+::: proposition prop:kill-classical (The Killing forms of $\mathfrak{so}_n$ and $\mathfrak{sp}_{2n}$) {lean="none: a computation of the Killing forms of so n and sp 2n in a basis; Mathlib does not state them"}
 Let the characteristic of $k$ be other than $2$.
 
 1. On $\mathfrak{so}_n$, $\kappa(x, y) = (n - 2)\operatorname{tr}(xy)$.

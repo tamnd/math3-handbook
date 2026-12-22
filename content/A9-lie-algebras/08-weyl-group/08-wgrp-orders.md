@@ -77,13 +77,13 @@ Does $h_W$ depend on our choices? The definition uses a base and an order of its
 - *The base.* By @thm:wgrp-regular every other base is $u\Delta$ with $u \in W$. Its reflections are $us_iu^{-1}$, and their product is $ucu^{-1}$ if we number the base in the same way. This has the same order as $c$.
 - *The order of the simple reflections.* Moving the first factor to the end gives $s_2\cdots s_\ell s_1 = s_1cs_1$, a conjugate of $c$. The opposite order gives $c^{-1}$. So these changes do not matter. For all other orders we use the next theorem.
 
-::: theorem thm:wgrp-coxeter-conjugate (Products of all simple reflections, without proof)
+::: theorem thm:wgrp-coxeter-conjugate (Products of all simple reflections, without proof) {lean="none: Mathlib has no Coxeter elements, and the book gives no proof"}
 Let $\Delta$ be a base of a root system $\Phi$. Any two products of all the simple reflections of $\Delta$, each used once and in any two orders, are conjugate in $W$. A proof is in [@humphreys1990, Proposition 3.16]; see also [@armstrong2009, Lemma 2.6.2].
 :::
 
 So $h_W$ depends only on $\Phi$. Our test computes the order for twenty random orders of the factors in each irreducible type of rank at most $8$, and it finds no other value.
 
-::: proposition prop:wgrp-coxeter-table (Coxeter numbers)
+::: proposition prop:wgrp-coxeter-table (Coxeter numbers) {lean="none: Mathlib has no Coxeter numbers for root systems"}
 The irreducible root systems of the following types have these Coxeter numbers.
 
 | Type | $A_n$ | $B_n$, $C_n$ | $D_n$, $n \geq 3$ | $G_2$ | $F_4$ | $E_6$ | $E_7$ | $E_8$ |
@@ -109,7 +109,7 @@ We use the bases of @prop:rsys-classical.
 
 Chapter 9 proves that this list of types is complete. So the equation holds for every irreducible root system. There is also a proof with the eigenvalues of $c$, without the list.
 
-::: theorem thm:wgrp-coxeter-roots (Roots and the Coxeter number, without proof)
+::: theorem thm:wgrp-coxeter-roots (Roots and the Coxeter number, without proof) {lean="none: Mathlib has no Coxeter numbers, and the book gives no proof"}
 Let $\Phi$ be an irreducible root system of rank $\ell$ with $N$ positive roots. Then $2N = \ell h_W$. Steinberg gave a proof that treats all types at once [@steinberg1959]. A short derivation from Coxeter's theorem on the eigenvalues of $c$ is in [@armstrong2009, Section 2.7], where Coxeter's theorem is stated without proof.
 :::
 

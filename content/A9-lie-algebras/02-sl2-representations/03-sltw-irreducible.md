@@ -4,7 +4,7 @@ title: The irreducible modules
 
 ## The modules V(m)
 
-::: definition def:sltw-irreducible-module (The module $V(m)$)
+::: definition def:sltw-irreducible-module (The module $V(m)$) {lean="none: Mathlib has no explicit module V(m) of sl2 with its standard basis"}
 For an integer $m \ge 0$, $V(m)$ is the module of homogeneous polynomials of degree $m$ in $x$ and $y$ over $\mathbb{C}$, with the operators @eq:sltw-operators. Its standard basis is
 $$ v_i = \frac{1}{i!} f^i x^m = \binom{m}{i} x^{m-i} y^i, \qquad i = 0, 1, \dots, m . $$ {#eq:sltw-standard-basis}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Đại số con Cartan"
 source: content/A9-lie-algebras/06-root-space-decomposition/04-rtsp-cartan.md
-source_hash: "f3f70b1f"
+source_hash: "7650f1ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Nó là một đại số con chứa $K$, và $K$ là một iđêan của nó.
 Cho $L$ là một đại số Lie hữu hạn chiều trên $\mathbb{C}$. Một **đại số con Cartan** của $L$ là một đại số con $K$ có $N_L(K) = K$ và là [[nilpotent-lie-algebra|đại số Lie lũy linh]].
 :::
 
-::: proposition prop:rtsp-toral-cartan (Các đại số con xuyến tối đại là các đại số con Cartan)
+::: proposition prop:rtsp-toral-cartan (Các đại số con xuyến tối đại là các đại số con Cartan) {lean="none: needs toral subalgebras, which Mathlib does not have"}
 Cho $H$ là một đại số con xuyến tối đại của đại số Lie nửa đơn $L$. Khi đó $H$ là một đại số con Cartan của $L$. Vậy mọi đại số Lie nửa đơn trên $\mathbb{C}$ có một đại số con Cartan khác không.
 :::
 
@@ -80,7 +80,7 @@ Ví dụ thứ ba cho thấy rằng nói chung một đại số con Cartan khô
 
 Hai đại số con xuyến tối đại của $L$ có thể khác nhau. Trong $\mathfrak{sl}_2$ cả hai đường thẳng $\mathbb{C}h$ và $\mathbb{C}(e + f)$ đều tối đại. Cách chọn có ảnh hưởng đến những gì tiếp theo không? Câu trả lời là một định lý của Chevalley. Ta phát biểu nó không có chứng minh. Các tích trong nó là các tự đẳng cấu của $L$: nếu $\operatorname{ad} x$ lũy linh, thì $\exp(\operatorname{ad} x)$ là một tự đẳng cấu của $L$. Thật vậy $D = \operatorname{ad} x$ là một phép suy dẫn, nên $\frac{D^n}{n!}[y, z] = \sum_{i + j = n} [\frac{D^i}{i!}y, \frac{D^j}{j!}z]$. Các tổng theo $n$ là hữu hạn vì $D$ lũy linh, và $\exp(-D)$ là nghịch đảo của $\exp D$.
 
-::: theorem thm:rtsp-conjugacy (Định lý liên hợp của Chevalley, không có chứng minh)
+::: theorem thm:rtsp-conjugacy (Định lý liên hợp của Chevalley, không có chứng minh) {lean="none: Mathlib has no conjugacy theorem for Cartan subalgebras"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$, và cho $K$ và $K'$ là các đại số con Cartan của $L$. Khi đó có các phần tử ad-lũy linh $x_1, \dots, x_r \in L$ sao cho tự đẳng cấu $g = \exp(\operatorname{ad} x_1) \cdots \exp(\operatorname{ad} x_r)$ thỏa mãn $g(K) = K'$.
 :::
 

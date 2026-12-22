@@ -11,7 +11,7 @@ $$ c = \sum_{i=1}^{\ell} h_ih'_i + \sum_{\alpha \in \Phi^+} (x_\alpha y_\alpha +
 
 The first sum acts on a vector of weight $\mu$ as $\sum_i \mu(h_i)\mu(h'_i)$. This number is $(\mu, \mu)$. For $\mu(h) = \kappa(t_\mu, h)$, and $t_\mu = \sum_i \kappa(t_\mu, h'_i)h_i$, so $\kappa(t_\mu, t_\mu) = \sum_i \kappa(t_\mu, h'_i)\kappa(h_i, t_\mu)$.
 
-::: proposition prop:wchf-casimir-value (Value on a highest weight module)
+::: proposition prop:wchf-casimir-value (Value on a highest weight module) {lean="none: Mathlib has no Casimir element of a semisimple Lie algebra"}
 Let $\lambda \in H^*$. The Casimir element $c$ of the Killing form acts on every highest weight module of highest weight $\lambda$ as the number
 $$ \chi_\lambda(c) = (\lambda, \lambda + 2\rho) = (\lambda + \rho, \lambda + \rho) - (\rho, \rho) . $$
 :::
@@ -34,7 +34,7 @@ On $L(1, 0)$, $L(1, 1)$ and $L(2, 0)$ this is $\tfrac83$, $6$ and $\tfrac{20}{3}
 
 ## The norm decreases
 
-::: lemma lem:wchf-norm (The highest weight is the farthest from the point $-\rho$)
+::: lemma lem:wchf-norm (The highest weight is the farthest from the point $-\rho$) {lean="none: needs the theorem of the highest weight and the Weyl group action on weights; Mathlib has neither"}
 Let $\lambda \in \Lambda^+$, and let $\mu \neq \lambda$ be a weight of $L(\lambda)$. Then $\lvert\mu + \rho\rvert < \lvert\lambda + \rho\rvert$.
 :::
 
@@ -44,7 +44,7 @@ Let $\mu'$ be the dominant weight in the orbit of $\mu$. It is a weight of $L(\l
 
 ## The formula
 
-::: theorem thm:wchf-freudenthal (Freudenthal's formula)
+::: theorem thm:wchf-freudenthal (Freudenthal's formula) {lean="none: needs the Casimir element and the theorem of the highest weight, which Mathlib does not have"}
 Let $\lambda \in \Lambda^+$ and $\mu \in \Lambda$, and write $m(\mu) = \dim L(\lambda)_\mu$. Then
 $$ \bigl(\lvert\lambda + \rho\rvert^2 - \lvert\mu + \rho\rvert^2\bigr)\, m(\mu) = 2\sum_{\alpha \in \Phi^+}\sum_{k \geq 1} (\mu + k\alpha, \alpha)\, m(\mu + k\alpha) . $$ {#eq:wchf-freudenthal}
 :::

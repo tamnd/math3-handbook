@@ -1,7 +1,7 @@
 ---
 title: "Tích tensor"
 source: content/A9-lie-algebras/02-sl2-representations/06-sltw-tensor.md
-source_hash: "dbadd116"
+source_hash: "4c6789e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các trọng của $V(3) \otimes V(2)$. Ô ở hàng $i$ và cột $j$ chứa tr
 
 Theo @prop:sltw-complete-reducibility, được chứng minh trong Mục 2.7 mà không dùng mục này, môđun là một tổng trực tiếp của các môđun bất khả quy. Từ hình và @eq:sltw-multiplicity ta đọc được $a_5 = 1$, $a_3 = 2 - 1 = 1$ và $a_1 = 3 - 2 = 1$. Vậy $V(3) \otimes V(2) = V(5) \oplus V(3) \oplus V(1)$, với các số chiều $12 = 6 + 4 + 2$. Ở đây ta viết $=$ cho một đẳng cấu môđun, như thông lệ trong các công thức loại này.
 
-::: theorem thm:sltw-clebsch-gordan (Công thức Clebsch-Gordan)
+::: theorem thm:sltw-clebsch-gordan (Công thức Clebsch-Gordan) {lean="none: needs tensor products of the modules V(m) and complete reducibility, which Mathlib does not have for sl2"}
 Cho $m \ge n \ge 0$ là các số nguyên. Như các môđun trên $\mathfrak{sl}_2(\mathbb{C})$,
 $$ V(m) \otimes V(n) \cong V(m + n) \oplus V(m + n - 2) \oplus \dots \oplus V(m - n) . $$ {#eq:sltw-clebsch-gordan}
 Có $n + 1$ hạng tử, một $V(k)$ cho mỗi $k = m + n - 2s$ với $0 \le s \le n$.
@@ -54,7 +54,7 @@ Cho $V$ là một môđun trên $\mathfrak{sl}_2$, và cho $k \ge 0$. Trên [[sy
 $$ z(u_1 u_2 \cdots u_k) = \sum_{i=1}^{k} u_1 \cdots (zu_i) \cdots u_k \qquad (z \in \mathfrak{sl}_2,\ u_i \in V) . $$ {#eq:sltw-symmetric-action}
 Vế phải tuyến tính theo mỗi $u_i$ và không đổi khi ta hoán vị các $u_i$, nên nó xác định một toán tử tuyến tính trên $S^kV$. Trong $z(z'(u_1 \cdots u_k))$ các số hạng mà $z$ và $z'$ tác động lên các nhân tử khác nhau đối xứng theo $z$ và $z'$, nên chúng triệt tiêu trong $zz' - z'z$. Các số hạng mà cả hai tác động lên $u_i$ cho $[z, z']u_i$. Vậy $S^kV$ là một môđun. Cùng quy tắc này với $u_1 \wedge \dots \wedge u_k$ cho $0$ khi hai nhân tử bằng nhau, vì $zu \wedge u + u \wedge zu = 0$, và nó biến [[exterior-power|lũy thừa ngoài]] $\Lambda^kV$ thành một môđun.
 
-::: proposition prop:sltw-symmetric-powers (Các lũy thừa đối xứng của $V(1)$)
+::: proposition prop:sltw-symmetric-powers (Các lũy thừa đối xứng của $V(1)$) {lean="none: needs symmetric powers as modules of sl2 and the classification of its modules; Mathlib has neither"}
 Với mọi $k \ge 0$, $S^kV(1) \cong V(k)$ như các môđun trên $\mathfrak{sl}_2(\mathbb{C})$.
 :::
 

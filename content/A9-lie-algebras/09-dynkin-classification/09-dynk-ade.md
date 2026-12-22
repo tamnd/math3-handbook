@@ -8,7 +8,7 @@ The diagrams with single edges only are $A_n$, $D_n$, $E_6$, $E_7$ and $E_8$. Th
 
 A quiver is a directed graph, and a representation of it puts a vector space at each vertex and a linear map on each arrow (@def:lmod-quiver-representation). Representations are modules over the path algebra (@prop:lmod-quiver-modules). So they have direct sums, and a nonzero representation is indecomposable if it is not a direct sum of two nonzero ones. We take spaces of finite dimension over an algebraically closed field $k$. The dimension vector $d$ of a representation has the dimension of the space at the vertex $i$ in place $i$.
 
-::: proposition prop:dynk-gabriel (Gabriel's theorem, without proof)
+::: proposition prop:dynk-gabriel (Gabriel's theorem, without proof) {lean="none: Mathlib has no quiver representations of finite type, and the book gives no proof"}
 Let $\Omega$ be a finite connected quiver. It has only finitely many indecomposable representations up to isomorphism if and only if its graph, without the directions, is one of $A_n$, $D_n$, $E_6$, $E_7$ and $E_8$. In this case, the dimension vector gives a bijection from the isomorphism classes of the indecomposable representations to the positive roots, written as vectors of coefficients in the simple roots.
 :::
 

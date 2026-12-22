@@ -1,7 +1,7 @@
 ---
 title: "Định lý Poincaré-Birkhoff-Witt"
 source: content/A9-lie-algebras/10-enveloping-pbw/04-pbw-theorem.md
-source_hash: "72f03e27"
+source_hash: "4b138f65"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $(x_i)_{i \in I}$ là một cơ sở của $L$, và chọn một thứ tự 
 $$ x_{i_1}x_{i_2} \cdots x_{i_p} \qquad \text{với } i_1 \le i_2 \le \dots \le i_p , \quad p \ge 0 , $$ {#eq:pbw-ordered}
 của các phần tử cơ sở trong $U(L)$, trong đó $x_i$ thay cho $\iota(x_i)$. Với $p = 0$ nó là $1$.
 
-::: theorem thm:pbw-theorem (Poincaré-Birkhoff-Witt)
+::: theorem thm:pbw-theorem (Poincaré-Birkhoff-Witt) {lean="none: Mathlib has no Poincaré Birkhoff Witt theorem in v4.36.0"}
 Cho $L$ là một đại số Lie trên một trường $k$, có số chiều bất kỳ.
 
 1. Đồng cấu $\varphi \colon S(L) \to \operatorname{gr} U(L)$ của @prop:pbw-surjection là một đẳng cấu.
@@ -25,7 +25,7 @@ Cho $L$ là một đại số Lie trên một trường $k$, có số chiều b�
 
 Cho $z_i$ là ảnh của $x_i$ trong $S = S(L)$. Khi đó $S$ là đại số đa thức theo các biến $z_i$, $i \in I$. (Với một cơ sở hữu hạn, đây là phần thứ hai của @thm:talg-polynomials, và cùng chứng minh ấy dùng được cho mọi $I$.) Với một dãy $M = (i_1, \dots, i_p)$ mà $i_1 \le \dots \le i_p$, cho $z_M = z_{i_1} \cdots z_{i_p}$ và $|M| = p$. Các $z_M$ lập thành một cơ sở của $S$. Ta viết $i \le M$ khi $i \le i_1$, và cả khi $M$ rỗng. Cho $S_p$ là không gian sinh bởi các $z_M$ với $|M| \le p$.
 
-::: lemma lem:pbw-module-on-s (Tác động lên các đa thức)
+::: lemma lem:pbw-module-on-s (Tác động lên các đa thức) {lean="none: a step in the proof of the PBW theorem, which Mathlib does not have"}
 Có một cấu trúc $L$-môđun trên $S$ với
 $$ x_i \cdot z_M = z_iz_M \quad \text{nếu } i \le M , \qquad x_i \cdot z_M - z_iz_M \in S_p \quad \text{với mọi } i \text{ và } |M| = p . $$ {#eq:pbw-action}
 :::
@@ -82,7 +82,7 @@ Một **cơ sở PBW** của $U(L)$ là cơ sở gồm các đơn thức có th�
 
 ## Các hệ quả đầu tiên
 
-::: corollary cor:pbw-injective ($L$ nằm trong $U(L)$)
+::: corollary cor:pbw-injective ($L$ nằm trong $U(L)$) {lean="none: Mathlib does not prove that a Lie algebra embeds in its enveloping algebra over a field"}
 1. Ánh xạ $\iota \colon L \to U(L)$ là đơn ánh. Vậy mọi đại số Lie trên một trường đẳng cấu với một đại số con của một đại số kết hợp với móc $ab - ba$.
 2. Nếu $M$ là một đại số con của $L$, thì $U(M) \to U(L)$ là đơn ánh, và $U(L)$ là một $U(M)$-môđun trái tự do.
 :::
@@ -95,7 +95,7 @@ Một **cơ sở PBW** của $U(L)$ là cơ sở gồm các đơn thức có th�
 Từ đây trở đi ta viết $x$ cho $\iota(x)$ và xem $L$ là một không gian con của $U(L)$. Với $\dim L = n$, cận của @ex:pbw-upper-bound là một đẳng thức:
 $$ \dim U_p(L) = \binom{n+p}{p} . $$ {#eq:pbw-dimension}
 
-::: corollary cor:pbw-domain (Không có ước của không)
+::: corollary cor:pbw-domain (Không có ước của không) {lean="none: needs the PBW theorem, which Mathlib does not have"}
 Đại số $U(L)$ không có ước của không, và bậc của một tích là tổng của các bậc.
 :::
 
