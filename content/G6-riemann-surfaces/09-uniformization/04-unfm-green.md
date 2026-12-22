@@ -96,7 +96,7 @@ $$ M \leq M_0 = \frac{\log(r'/r)}{1 - q} . $$
 *The least function.* Let $h$ be a positive harmonic function on $X \setminus \{ p \}$ with a logarithmic pole at $p$, let $v \in \mathcal{F}_p$ and $\eta > 0$. The function $v - (1 + \eta) h$ tends to $- \infty$ at $p$, and it is negative outside a compact set. By the comparison principle on $\Omega_n \setminus \{ p \}$ for a large $n$, it is at most $0$. With $\eta \to 0$ we get $v \leq h$. So $G \leq h$, and $G = G_p$.
 :::
 
-By @prop:unfm-compact-no-green a compact surface has no Green's function, and neither have $\mathbb{C}$ and $\mathbb{C} \setminus \{ 0, 1 \}$. Many books call $X$ hyperbolic when it has a Green's function, and parabolic when it is not compact and has none. We do not use these words here. In this volume *hyperbolic* means that $X$ is covered by the disc, and Section 9.6 shows that $\mathbb{C} \setminus \{ 0, 1 \}$ is hyperbolic in this sense.
+By @prop:unfm-compact-no-green a compact surface has no Green's function, and $\mathbb{C}$ and $\mathbb{C} \setminus \{ 0, 1 \}$ have none either. Many books call $X$ hyperbolic when it has a Green's function, and parabolic when it is not compact and has none. We do not use these words here. In this volume *hyperbolic* means that $X$ is covered by the disc, and Section 9.6 shows that $\mathbb{C} \setminus \{ 0, 1 \}$ is hyperbolic in this sense.
 
 ::: check chk:unfm-green
 1. Find Green's function of $H$ with the pole $i$.
