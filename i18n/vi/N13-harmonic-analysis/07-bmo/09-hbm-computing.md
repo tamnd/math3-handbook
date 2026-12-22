@@ -34,11 +34,11 @@ for size := 2; size <= n; size *= 2 {
 return best
 ```
 
-Chi phí là $O(n \log n)$. Kết quả là nửa chuẩn đúng $A_m$ của $f_m$ trên $\mathcal{D}([0, 1))$, không kể sai số làm tròn. Mỗi giá trị của $f_m$ là một trung bình của các giá trị của $f_{m+1}$, và việc lấy trung bình như vậy không làm dao động trung bình trên một khối lớn hơn. Vậy $A_m \le A_{m+1}$. Vì $f_m \to f$ trong $L^1(0, 1)$, giới hạn là số $A$ của $f$. Với $f = \log x$ và $n = 4096$ chương trình tìm được $\frac2e$ với sai số dưới $10^{-8}$.
+Chi phí là $O(n \log n)$. Kết quả là nửa chuẩn đúng $A_m$ của $f_m$ trên $\mathcal{D}([0, 1))$, không kể sai số làm tròn. Mỗi giá trị của $f_m$ là một trung bình của các giá trị của $f_{m+1}$, và việc lấy trung bình như vậy không làm dao độ trung bình trên một khối lớn hơn. Vậy $A_m \le A_{m+1}$. Vì $f_m \to f$ trong $L^1(0, 1)$, giới hạn là số $A$ của $f$. Với $f = \log x$ và $n = 4096$ chương trình tìm được $\frac2e$ với sai số dưới $10^{-8}$.
 
 Không bảng hữu hạn nào chứng tỏ được rằng $f$ thuộc BMO, và chương trình chỉ thấy các khoảng nhị phân. Với $\log |x|$ trên đường thẳng nó bỏ sót giá trị $0.9306$ của Mục 7.2.
 
-Phép kiểm thử @thm:hbm-john-nirenberg dùng các tổng ngẫu nhiên của các hàm Haar. Trong mỗi bước của $12$ bước, hai nửa của một khoảng dời đi $c$ và $-c$, với một số ngẫu nhiên $c \in [-1, 1]$. Với $50$ bảng như vậy chương trình tính $A_m$ và tỉ phần các ô có $|f_m - f_Q| > \alpha$, với $\alpha = 0.1, 0.2, \dots$ cho tới $40 A_m$. Mọi tỉ phần đều nhỏ hơn cận @eq:hbm-john-nirenberg.
+Phép thử cho @thm:hbm-john-nirenberg dùng các tổng ngẫu nhiên của các hàm Haar. Trong mỗi bước của $12$ bước, giá trị trên hai nửa của một khoảng lần lượt được cộng thêm $c$ và $-c$, với một số ngẫu nhiên $c \in [-1, 1]$. Với $50$ bảng như vậy chương trình tính $A_m$ và tỉ phần các ô có $|f_m - f_Q| > \alpha$, với $\alpha = 0.1, 0.2, \dots$ cho tới $40 A_m$. Mọi tỉ phần đều nhỏ hơn cận @eq:hbm-john-nirenberg.
 
 ## Ba phần của một tích
 
@@ -48,12 +48,12 @@ Với các hàm có chu kỳ $1$ ta dùng các mảnh của @alg:hlp-pieces. Có
 Đầu vào: các giá trị của $b$ và $f$ tại $n = 2^m$ điểm cách đều.
 
 1. Tính các trung bình và các mảnh của $b$ và $f$ bằng @alg:hlp-pieces.
-2. Tại mỗi điểm đi qua $j = 0, \dots, m - 1$ và lưu các tổng $\Delta_{<j-2} b$ và $\Delta_{<j-2} f$.
+2. Tại mỗi điểm, lần lượt với $j = 0, \dots, m - 1$, lưu các tổng $\Delta_{<j-2} b$ và $\Delta_{<j-2} f$.
 3. Cộng $\Delta_j b \cdot \Delta_{<j-2} f$ vào $\Pi_b f$, và $\Delta_j f \cdot \Delta_{<j-2} b$ vào $\Pi_f b$.
 4. Cộng $\Delta_j b \cdot \Delta_k f$ với $|j - k| \le 2$ vào $R(b, f)$. Cộng cả tích của hai trung bình vào $R(b, f)$.
 :::
 
-Mỗi tích của trung bình hay một mảnh của $b$ với trung bình hay một mảnh của $f$ nằm trong đúng một phần. Vậy tổng của ba phần là $bf$, và phép kiểm thử tìm được sai số không quá $10^{-12}$ với $n = 4096$.
+Mỗi tích của trung bình hay một mảnh của $b$ với trung bình hay một mảnh của $f$ nằm trong đúng một phần. Vậy tổng của ba phần là $bf$, và phép thử tìm được sai số không quá $10^{-12}$ với $n = 4096$.
 
 ::: example ex:hbm-three-parts (Phần nào lớn?)
 Cho $b(x) = -\log |2 \sin \pi x|$, một hàm có dáng điệu như $\log \frac{1}{|x|}$ gần $0$. Cho $f = (2h)^{-1/2}$ tại các điểm có khoảng cách tới các số nguyên nhỏ hơn $h$, và $f = 0$ ở nơi khác, nên $\lVert f \rVert_2 = 1$. Với $n = 2^{14}$ điểm các chuẩn trong $L^2(0, 1)$ là

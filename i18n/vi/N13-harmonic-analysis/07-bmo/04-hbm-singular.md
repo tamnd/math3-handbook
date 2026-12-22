@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cho $T$ là một toán tử Calderón-Zygmund với nhân $K$ và các hằng số $A$ và $\delta$ (@def:hcz-operator). Với $f \in L^\infty(\mathbb{R}^n)$ tích phân $\int K(x, y) f(y) \, dy$ có thể phân kỳ ở vô cực, như ta đã thấy với $\operatorname{sgn}$ trong @eq:hbm-sgn. Nhưng một hiệu $K(x, y) - K(z, y)$ giảm như $|y|^{-n-\delta}$, và hàm này khả tích ở vô cực. Vậy ta có thể định nghĩa $Tf$ sai khác một hằng số.
 
-Với một hình lập phương $Q$ có tâm $z$ cho $Q^* = 2 \sqrt n \, Q$, hình lập phương đóng có tâm $z$ và cạnh $2 \sqrt n \, \ell(Q)$. Với $f \in L^\infty(\mathbb{R}^n)$ và $x \in Q$ đặt
+Với một hình lập phương $Q$ có tâm $z$ đặt $Q^* = 2 \sqrt n \, Q$, là hình lập phương đóng có tâm $z$ và cạnh $2 \sqrt n \, \ell(Q)$. Với $f \in L^\infty(\mathbb{R}^n)$ và $x \in Q$ đặt
 $$ F_Q(x) = T(f 1_{Q^*})(x) + \int_{\mathbb{R}^n \setminus Q^*} \big( K(x, y) - K(z, y) \big) f(y) \, dy . $$ {#eq:hbm-local}
 Số hạng thứ nhất được xác định hầu khắp nơi, vì $f 1_{Q^*} \in L^2$. Nếu $x \in Q$ và $y \notin Q^*$, thì $|x - z| \le \frac12 \sqrt n \, \ell(Q) = \rho$ và $|y - z| > 2 \rho$. Vậy ta áp dụng được điều kiện 3 của @def:hcz-kernel, và như trong @eq:hcz-kernel-hormander
 $$ \int_{\mathbb{R}^n \setminus Q^*} |K(x, y) - K(z, y)| \, dy \le A \rho^\delta \int_{|y - z| > 2 \rho} \frac{dy}{|y - z|^{n + \delta}} = \frac{n \omega_n}{2^\delta \delta} \, A . $$ {#eq:hbm-far-part}

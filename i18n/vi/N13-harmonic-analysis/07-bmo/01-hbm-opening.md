@@ -14,7 +14,7 @@ $$ \frac1r \int_0^r \Big| \log x - (\log r - 1) \Big| \, dx = \frac2e . $$ {#eq:
 Một hàm bị chặn hoàn toàn không thể có giá trị lớn. Lôgarit có những giá trị lớn, nhưng ở mỗi tỉ lệ chúng đều hiếm, khi ta đo từ trung bình ở tỉ lệ đó.
 
 ::: example ex:hbm-log-levels (Các tập mức)
-Hàm $\log x$ có thường ở xa trung bình của nó trên $(0, 1)$ không? Với $t \ge 1$ bất đẳng thức $\log x + 1 > t$ không có nghiệm $x < 1$. Vậy $|\log x + 1| > t$ có nghĩa là $\log x < -1 - t$, và
+Hàm $\log x$ ở xa trung bình của nó trên $(0, 1)$ thường xuyên đến mức nào? Với $t \ge 1$ bất đẳng thức $\log x + 1 > t$ không có nghiệm $x < 1$. Vậy $|\log x + 1| > t$ có nghĩa là $\log x < -1 - t$, và
 $$ |\{ x \in (0, 1) : |\log x + 1| > t \}| = e^{-1-t} \qquad (t \ge 1) . $$ {#eq:hbm-log-levels}
 Mỗi bước có độ dài $1$ theo $t$ chia độ đo cho $e$. Theo @eq:hbm-log-scaling, với mỗi $r$, cùng một tỉ phần của $(0, r)$ ở xa trung bình trên $(0, r)$.
 :::

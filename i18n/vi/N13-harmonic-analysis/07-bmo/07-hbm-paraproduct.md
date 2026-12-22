@@ -13,7 +13,7 @@ $$ |\Delta_j b(x)| = \Big| \int \psi_{2^{-j}}(x - y) \, (b(y) - b_Q) \, dy \Big|
 Vậy mỗi mảnh bị chặn. Bổ đề sau là @thm:hbm-bmo-carleson cho các tỉ lệ $t = 2^{-j}$.
 
 ::: lemma lem:hbm-discrete-carleson (Các mảnh và độ đo Carleson) {lean="none: new; Mathlib has neither BMO nor Littlewood-Paley pieces"}
-Với $b \in \mathrm{BMO}(\mathbb{R}^n)$ cho $\mu_b$ là độ đo trên nửa không gian có mật độ $|\Delta_j b(x)|^2$ trên mỗi mặt phẳng $t = 2^{-j}$ và tập trung trên các mặt phẳng này. Vậy $\int F \, d\mu_b = \sum_{j \in \mathbb{Z}} \int F(x, 2^{-j}) \, |\Delta_j b(x)|^2 \, dx$ với $F \ge 0$. Khi đó $\mu_b$ là một độ đo Carleson với hằng số $C \lVert b \rVert_{\mathrm{BMO}}^2$, ở đó $C$ chỉ phụ thuộc vào $n$.
+Với $b \in \mathrm{BMO}(\mathbb{R}^n)$ gọi $\mu_b$ là độ đo trên nửa không gian có mật độ $|\Delta_j b(x)|^2$ trên mỗi mặt phẳng $t = 2^{-j}$ và tập trung trên các mặt phẳng này. Vậy $\int F \, d\mu_b = \sum_{j \in \mathbb{Z}} \int F(x, 2^{-j}) \, |\Delta_j b(x)|^2 \, dx$ với $F \ge 0$. Khi đó $\mu_b$ là một độ đo Carleson với hằng số $C \lVert b \rVert_{\mathrm{BMO}}^2$, ở đó $C$ chỉ phụ thuộc vào $n$.
 :::
 
 ::: proof

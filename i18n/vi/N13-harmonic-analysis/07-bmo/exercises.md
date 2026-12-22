@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:hbm-half-space {level=1}
-Cho $f$ là hàm chỉ thị của nửa không gian $\{x_1 > 0\}$ trong $\mathbb{R}^n$. Chứng minh rằng dao động trung bình trên $Q$ là $2 \theta (1 - \theta)$, ở đó $\theta$ là tỉ phần của $Q$ trong nửa không gian. Tìm $\lVert f \rVert_{\mathrm{BMO}}$.
+Cho $f$ là hàm chỉ thị của nửa không gian $\{x_1 > 0\}$ trong $\mathbb{R}^n$. Chứng minh rằng dao độ trung bình trên $Q$ là $2 \theta (1 - \theta)$, ở đó $\theta$ là tỉ phần của $Q$ trong nửa không gian. Tìm $\lVert f \rVert_{\mathrm{BMO}}$.
 :::
 
 ::: exercise exr:hbm-dilation {level=1}
@@ -15,7 +15,7 @@ Cho $f \in \mathrm{BMO}(\mathbb{R}^n)$, $r > 0$ và $g(x) = f(rx)$. Chứng minh
 :::
 
 ::: exercise exr:hbm-linear {level=1}
-Tính dao động trung bình của $f(x) = x$ trên mỗi khoảng. Có phải $f \in \mathrm{BMO}(\mathbb{R})$ không?
+Tính dao độ trung bình của $f(x) = x$ trên mỗi khoảng. Có phải $f \in \mathrm{BMO}(\mathbb{R})$ không?
 :::
 
 ::: exercise exr:hbm-bounded {level=1}
@@ -63,7 +63,7 @@ Vậy cận chỉ phụ thuộc vào bậc, và không phụ thuộc vào các h
 :::
 
 ::: exercise exr:hbm-commutator-converse {level=3}
-Chứng minh @prop:hbm-commutator-converse. Cho $I$ là một khoảng có tâm $0$ và độ dài $\ell$, và cho $Sf = b \, Hf - H(bf)$. Trước hết dùng @eq:hbm-commutator-x để chứng minh rằng với hầu hết mọi $x \in I$
+Chứng minh @prop:hbm-commutator-converse. Cho $I$ là một khoảng có tâm $0$ và độ dài $\ell$, và đặt $Sf = b \, Hf - H(bf)$. Trước hết dùng @eq:hbm-commutator-x để chứng minh rằng với hầu hết mọi $x \in I$
 $$ \frac{\ell}{\pi} \, (b(x) - b_I) = x \cdot S(1_I)(x) - S(y 1_I)(x) . $$ {#eq:hbm-converse}
 :::
 
@@ -72,11 +72,11 @@ Cho $f \in \mathrm{BMO}(\mathbb{R}^n)$, và cho $Mf(x_0) < \infty$ tại một �
 :::
 
 ::: exercise exr:hbm-compact-converse {level=4 source=uchiyama1978}
-Cho $b \in \mathrm{BMO}(\mathbb{R})$, và cho $[b, H]$ là một toán tử compact trên $L^2(\mathbb{R})$. Cho $I_k$ là các khoảng với $|I_k| \to 0$, hoặc với $|I_k| \to \infty$, hoặc với các độ dài trong một khoảng cố định $[a, a'] \subset (0, \infty)$ và các tâm dần tới $\infty$ hay tới $-\infty$. Chứng minh rằng dao động trung bình của $b$ trên $I_k$ dần tới $0$.
+Cho $b \in \mathrm{BMO}(\mathbb{R})$, và cho $[b, H]$ là một toán tử compact trên $L^2(\mathbb{R})$. Cho $I_k$ là các khoảng với $|I_k| \to 0$, hoặc với $|I_k| \to \infty$, hoặc với các độ dài trong một khoảng cố định $[a, a'] \subset (0, \infty)$ và các tâm dần tới $\infty$ hay tới $-\infty$. Chứng minh rằng dao độ trung bình của $b$ trên $I_k$ dần tới $0$.
 :::
 
 ::: exercise exr:hbm-small-cubes {level=4 source=sarason1975}
-Cho $f \in \mathrm{BMO}(\mathbb{R}^n)$, và cho $\eta(a)$ là cận trên đúng của dao động trung bình của $f$ trên mọi hình lập phương $Q$ với $\ell(Q) \le a$. Chứng minh rằng $\eta(a) \to 0$ khi $a \to 0$ khi và chỉ khi $f$ là giới hạn trong BMO của các hàm liên tục đều trong BMO. Hãy lấy tích chập của $f$ với một hàm làm trơn.
+Cho $f \in \mathrm{BMO}(\mathbb{R}^n)$, và cho $\eta(a)$ là cận trên đúng của dao độ trung bình của $f$ trên mọi hình lập phương $Q$ với $\ell(Q) \le a$. Chứng minh rằng $\eta(a) \to 0$ khi $a \to 0$ khi và chỉ khi $f$ là giới hạn trong BMO của các hàm liên tục đều trong BMO. Hãy lấy tích chập của $f$ với một hàm làm trơn.
 :::
 
 ::: exercise exr:hbm-compute-levels {level=2 compute=true}
@@ -91,4 +91,4 @@ Cho $\mu$ là một độ đo hữu hạn, $f$ là một hàm thực khả tích
 
 - Giải thích cho một người bạn vì sao lôgarit của một hàm có các giá trị từ $1$ đến $10^{100}$ có thể có nửa chuẩn nhỏ trong BMO. Điều này nói gì về các tập mức?
 - Thảo luận: những chứng minh nào của chương này chia một hàm thành một phần ở gần một hình lập phương và một phần ở xa nó? Trong mỗi chứng minh đó, điều gì làm hằng số triệt tiêu?
-- Dự án: lấy một ảnh xám làm một bảng số, và đánh dấu các hình vuông của $\mathcal{D}(Q)$ có dao động trung bình lớn nhất. Bạn thấy gì trong các hình vuông này?
+- Dự án: lấy một ảnh xám làm một bảng số, và đánh dấu các hình vuông của $\mathcal{D}(Q)$ có dao độ trung bình lớn nhất. Bạn thấy gì trong các hình vuông này?

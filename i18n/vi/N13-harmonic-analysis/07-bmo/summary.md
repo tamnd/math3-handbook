@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Một hàm có dao động trung bình bị chặn nếu các dao động trung bình của nó trên mọi hình lập phương có cùng một cận (@def:hbm-bmo). Một ví dụ là $\log |x|$.
+- Một hàm có dao độ trung bình bị chặn nếu các dao độ trung bình của nó trên mọi hình lập phương có cùng một cận (@def:hbm-bmo). Một ví dụ là $\log |x|$.
 - Thay cho trung bình, hằng số nào cũng dùng được, sai khác một thừa số $2$ (@prop:hbm-equivalent). Trung bình trên $2^j Q$ khác trung bình trên $Q$ không quá $2^n j \lVert f \rVert_{\mathrm{BMO}}$.
 - Phần của một hình lập phương mà trên đó $|f - f_Q| > \alpha$ giảm theo hàm mũ của $\alpha$ (@thm:hbm-john-nirenberg). Vậy mọi số mũ $p < \infty$ cho các nửa chuẩn tương đương (@cor:hbm-lp-norms).
 - Một toán tử Calderón-Zygmund ánh xạ $L^\infty$ vào BMO, khi ta định nghĩa $Tf$ sai khác một hằng số (@thm:hbm-singular).
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathrm{BMO}$ | không gian các hàm có dao động trung bình bị chặn | @sec:hbm-space |
-| $\lVert f \rVert_{\mathrm{BMO}}$ | dao động trung bình lớn nhất của $f$ trên các hình lập phương | @sec:hbm-space |
+| $\mathrm{BMO}$ | không gian các hàm có dao độ trung bình bị chặn | @sec:hbm-space |
+| $\lVert f \rVert_{\mathrm{BMO}}$ | dao độ trung bình lớn nhất của $f$ trên các hình lập phương | @sec:hbm-space |
 | $\lVert f \rVert_{\mathrm{BMO}_d}$ | cũng vậy, trên các hình lập phương nhị phân | @sec:hbm-space |
 | $\mathcal{D}(Q)$ | họ các hình lập phương nhị phân của một hình lập phương $Q$ | @sec:hbm-john-nirenberg |
 | $Q^*$ | hình lập phương $2 \sqrt n \, Q$ | @sec:hbm-singular |

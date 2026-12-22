@@ -14,13 +14,13 @@ Lôgarit không bị chặn, nhưng theo một nghĩa khác nó gần như khôn
 Hàm $\log x$ trên $(0, 1)$ (trái) và trên $(0, \frac18)$ (phải), với trung bình của nó trên khoảng là đường nét đứt. Diện tích phần xám giữa đồ thị và trung bình, chia cho độ dài của khoảng, là $0.7358$ trong cả hai hình.
 :::
 
-Các hàm mà khoảng cách trung bình tới trung bình có cùng một cận cho mọi hình lập phương tạo thành không gian BMO của John và Nirenberg. Chương này chứng minh rằng các tích phân kỳ dị ánh xạ các hàm bị chặn vào BMO, và rằng BMO có thể thay cho $L^\infty$ trong phép nội suy. Nó cũng chứng minh rằng một hàm của BMO không bao giờ xấu hơn một lôgarit nhiều.
+Các hàm mà khoảng cách trung bình tới trung bình của chúng có cùng một cận cho mọi hình lập phương tạo thành không gian BMO của John và Nirenberg. Chương này chứng minh rằng các tích phân kỳ dị ánh xạ các hàm bị chặn vào BMO, và rằng BMO có thể thay cho $L^\infty$ trong phép nội suy. Nó cũng chứng minh rằng một hàm của BMO không bao giờ xấu hơn một lôgarit nhiều.
 
 ## Mục tiêu
 
 Sau chương này bạn có thể:
 
-- tính dao động trung bình của một hàm, và quyết định hàm đó có thuộc BMO hay không;
+- tính dao độ trung bình của một hàm, và quyết định hàm đó có thuộc BMO hay không;
 - chứng minh bất đẳng thức của John và Nirenberg, và dùng nó cho các chuẩn của $L^p$ với $p < \infty$;
 - định nghĩa $Tf$ với một hàm bị chặn $f$ và một toán tử tích phân kỳ dị $T$, và chặn nó trong BMO;
 - chặn một hàm trong $L^p$ bởi hàm cực đại sharp của nó, và nội suy giữa $L^2$ và BMO;

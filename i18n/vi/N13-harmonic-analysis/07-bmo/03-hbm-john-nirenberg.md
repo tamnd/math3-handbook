@@ -67,10 +67,10 @@ Cận này gần với các tỉ phần thật đến mức nào? @fig:hbm-decay
 Tỉ phần của $[0, 1)$ mà trên đó $|f - f_Q| > \alpha$, theo thang lôgarit, với $Q = [0, 1)$ và ba hàm có $\lVert f \rVert_{\mathrm{BMO}_d} = 1$ trên $\mathcal{D}(Q)$. Hàm thứ nhất là một bội của $\log x$. Hàm thứ hai là một bội của biến đổi Hilbert tuần hoàn của một hàm có các giá trị ngẫu nhiên $1$ và $-1$ trên $64$ khoảng bằng nhau. Hàm thứ ba là một bội của một tổng ngẫu nhiên các hàm Haar. Đường thẳng là cận @eq:hbm-john-nirenberg.
 :::
 
-Với $f = \log x$ trên $(0, 1)$ ta có thể lấy $A = \frac2e$. Đây là dao động trung bình trên các khoảng $(0, 2^{-j})$. Trên mỗi khoảng khác của $\mathcal{D}(Q)$ hàm biến thiên không quá $\log 2$, nên dao động trung bình của nó không quá $\frac12 \log 2 < \frac2e$. Cận giảm với tốc độ $\frac{1}{2eA} = \frac14$, còn tốc độ thật là $1$.
+Với $f = \log x$ trên $(0, 1)$ ta có thể lấy $A = \frac2e$. Đây là dao độ trung bình trên các khoảng $(0, 2^{-j})$. Trên mỗi khoảng khác của $\mathcal{D}(Q)$ hàm biến thiên không quá $\log 2$, nên dao độ trung bình của nó không quá $\frac12 \log 2 < \frac2e$. Cận giảm với tốc độ $\frac{1}{2eA} = \frac14$, còn tốc độ thật là $1$.
 
 ::: check chk:hbm-john-nirenberg
 1. Cho $n = 1$ và $\lVert f \rVert_{\mathrm{BMO}} = 1$. Với những $\alpha$ nào thì @eq:hbm-john-nirenberg cho ta biết một điều gì đó?
-2. Chứng minh dùng cận của dao động trung bình trên các hình lập phương nhỏ ở đâu?
+2. Chứng minh dùng cận của dao độ trung bình trên các hình lập phương nhỏ ở đâu?
 3. Tính trung bình của $|\log x + 1|^2$ trên $(0, 1)$, và so sánh nó với $(\frac2e)^2$.
 :::

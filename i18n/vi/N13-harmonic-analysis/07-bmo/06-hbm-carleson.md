@@ -21,7 +21,7 @@ $$ \mu(\mathcal{T}(B)) \le A \, |B| \qquad \text{với mọi hình cầu } B \su
 Trái: một khoảng $B$ và lều trên nó. Một điểm $(y, t)$ của lều có bóng $(y - t, y + t)$ nằm trong $B$. Phải: chứng minh của @thm:hbm-carleson. Các lều nhỏ đứng trên các khoảng được chọn, và các lều trên những khoảng dài gấp bốn lần phủ tập mà trên đó $|F| > \alpha$.
 :::
 
-Với một hàm $F$ trên nửa không gian cho $NF(x) = \sup_{|y - x| < t} |F(y, t)|$, cận trên đúng trên hình nón có đỉnh $x$. Tập $\{NF > \alpha\}$ là hợp của các hình cầu $B_t(y)$ với $|F(y, t)| > \alpha$, nên nó mở.
+Với một hàm $F$ trên nửa không gian đặt $NF(x) = \sup_{|y - x| < t} |F(y, t)|$, là cận trên đúng trên hình nón có đỉnh $x$. Tập $\{NF > \alpha\}$ là hợp của các hình cầu $B_t(y)$ với $|F(y, t)| > \alpha$, nên nó mở.
 
 ::: theorem thm:hbm-carleson (Định lý nhúng Carleson) {lean="none: new; Mathlib has no Carleson measures"}
 Cho $\mu$ là một độ đo Borel trên nửa không gian.
@@ -47,11 +47,11 @@ Các hình cầu $B_k = B_{t_k}(y_k)$ rời nhau và nằm trong $O$. Vậy $\su
 
 ## Gradient của mở rộng Poisson
 
-Các hàm của BMO cho các độ đo Carleson. Cho $b \in \mathrm{BMO}(\mathbb{R}^n)$. Theo @eq:hbm-growth với $\delta = 1$ tích phân $u(x, t) = \int P_t(x - z) \, b(z) \, dz$ hội tụ. Với nhân Poisson
+Các hàm của BMO cho ta các độ đo Carleson. Cho $b \in \mathrm{BMO}(\mathbb{R}^n)$. Theo @eq:hbm-growth với $\delta = 1$ tích phân $u(x, t) = \int P_t(x - z) \, b(z) \, dz$ hội tụ. Với nhân Poisson
 $$ |\nabla P_t(w)| \le C \, (|w| + t)^{-n-1} , \qquad \nabla = (\partial_{w_1}, \dots, \partial_{w_n}, \partial_t) , $$ {#eq:hbm-poisson-gradient}
 vì mỗi đạo hàm của $t \, (t^2 + |w|^2)^{-(n+1)/2}$ không quá $(n + 2) (t^2 + |w|^2)^{-(n+1)/2}$. Vậy ta có thể lấy đạo hàm dưới dấu tích phân, và $\nabla u$ không thay đổi nếu ta cộng một hằng số vào $b$.
 
-Với $f \in L^2$ ta cần hàm bình phương với cả $n + 1$ đạo hàm. Trong @eq:hlp-g-l2 ta chỉ có $\partial_t$. Biến đổi của $\partial_{x_i} u(\cdot, t)$ là $2 \pi i \xi_i e^{-2\pi t|\xi|} \hat f(\xi)$. Vậy gộp lại, các đạo hàm theo $x$ có cùng chuẩn trong $L^2$ như $\partial_t u(\cdot, t)$, và
+Với $f \in L^2$ ta cần hàm bình phương với cả $n + 1$ đạo hàm. Trong @eq:hlp-g-l2 ta chỉ có $\partial_t$. Biến đổi của $\partial_{x_i} u(\cdot, t)$ là $2 \pi i \xi_i e^{-2\pi t|\xi|} \hat f(\xi)$. Vậy các đạo hàm theo $x$ gộp lại có cùng chuẩn trong $L^2$ như $\partial_t u(\cdot, t)$, và
 $$ \int_0^\infty \! \int_{\mathbb{R}^n} |\nabla u|^2 \, t \, dx \, dt = \int |\hat f(\xi)|^2 \int_0^\infty 8 \pi^2 |\xi|^2 e^{-4 \pi t |\xi|} \, t \, dt \, d\xi = \frac12 \lVert f \rVert_2^2 . $$ {#eq:hbm-full-gradient}
 
 ::: theorem thm:hbm-bmo-carleson (BMO và độ đo Carleson) {lean="none: new; Mathlib has neither BMO nor Carleson measures"}

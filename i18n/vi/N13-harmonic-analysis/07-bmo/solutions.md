@@ -33,13 +33,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hbm-sharp
-1. Với $r \ne 0$ đặt $Q_r = \{ry : y \in Q\}$. Các hình lập phương chứa $rx$ là các hình $Q_r$ với $x \in Q$, và dao động trung bình của $f$ trên $Q_r$ bằng dao động trung bình trên $Q$. Vậy $f^\#$ chỉ có một giá trị trên $\{x \ne 0\}$. Vì $\lVert f^\# \rVert_\infty = \lVert f \rVert_{\mathrm{BMO}}$, giá trị này là $\lVert f \rVert_{\mathrm{BMO}}$. Hàm $f$ không thuộc $L^{p_0}(\mathbb{R})$ nào, và vế phải của @eq:hbm-fefferman-stein bằng vô hạn.
+1. Với $r \ne 0$ đặt $Q_r = \{ry : y \in Q\}$. Các hình lập phương chứa $rx$ là các hình $Q_r$ với $x \in Q$, và dao độ trung bình của $f$ trên $Q_r$ bằng dao độ trung bình trên $Q$. Vậy $f^\#$ chỉ có một giá trị trên $\{x \ne 0\}$. Vì $\lVert f^\# \rVert_\infty = \lVert f \rVert_{\mathrm{BMO}}$, giá trị này là $\lVert f \rVert_{\mathrm{BMO}}$. Hàm $f$ không thuộc $L^{p_0}(\mathbb{R})$ nào, và vế phải của @eq:hbm-fefferman-stein bằng vô hạn.
 2. Trong $|f_{Q_j'}| \le \alpha$. Trung bình của $|f|$ trên chính $Q_j$ lớn hơn $\alpha$, và nó có thể gần bằng $2^n \alpha$. Khi đó một trung bình lớn hơn $2 \alpha$ trên $R$ không cho cận dưới nào của trung bình của $|f - f_{Q_j}|$.
 3. Theo @eq:hbm-bounded các giả thiết đúng với $A_2 = A_\infty = 1$. Cận là $\lVert f \rVert_p \le C \lVert f \rVert_p$, và nó không nói gì mới.
 :::
 
 ::: answer chk:hbm-carleson
-1. Không có $a$ nào. Nếu $a \le -1$, độ đo của mỗi lều bằng vô hạn. Nếu $a > -1$, phép thế $(y, t) \mapsto (ry, rt)$ cho thấy rằng lều trên $B_r$ có độ đo $c \, r^{n + a + 1}$. Số này không phải là không quá $C r^n$ với $r$ lớn.
+1. Không có $a$ nào. Nếu $a \le -1$, độ đo của mỗi lều bằng vô hạn. Nếu $a > -1$, phép thế $(y, t) \mapsto (ry, rt)$ cho thấy rằng lều trên $B_r$ có độ đo $c \, r^{n + a + 1}$. Số này vượt quá mọi bội cố định $C r^n$ khi $r$ lớn.
 2. Ở cận của $t$ trên $E$, để $R_1 < \infty$, và ở $t_k \to 0$, để mỗi điểm của $E$ bị bỏ ở một bước nào đó.
 3. Không. Cho $f(x) = |x|^{-n/4}$ với $|x| < 1$ và $f = 0$ ở nơi khác. Khi đó $f \in L^2$. Nếu độ đo này là một độ đo Carleson, thì $f$ thuộc BMO theo chiều đảo, và do đó thuộc $L^4$ của mỗi hình lập phương. Nhưng $\int_{|x| < 1} |x|^{-n} \, dx = \infty$.
 :::
@@ -53,11 +53,11 @@ reviewed_by: ""
 ::: answer chk:hbm-commutator
 1. Nó là $b f - b f = 0$. Toán tử đồng nhất là một toán tử Calderón-Zygmund với nhân $0$, và @eq:hbm-commutator-sharp nói rằng $0 \le \dots$, điều này đúng.
 2. Để dùng @thm:hbm-fefferman-stein ta cần $[b, T] f$ thuộc một $L^{p_0}$ nào đó với $p_0 \le p$. Với $b$ bị chặn ta biết điều này từ các cận của $T$.
-3. Với $b \in \mathrm{VMO}$ dao động trung bình trên $(0, r)$ dần tới $0$ khi $r \to 0$. Với $\log |x|$ nó là $\frac2e$ với mọi $r$ theo @eq:hbm-log-scaling.
+3. Với $b \in \mathrm{VMO}$ dao độ trung bình trên $(0, r)$ dần tới $0$ khi $r \to 0$. Với $\log |x|$ nó là $\frac2e$ với mọi $r$ theo @eq:hbm-log-scaling.
 :::
 
 ::: answer chk:hbm-computing
-1. Với $s = 2$ các khối có các dao động trung bình $0$ và $\frac12$. Với $s = 4$ trung bình là $\frac14$, và dao động trung bình là $\frac14 (3 \cdot \frac14 + \frac34) = \frac38$. Kết quả là $\frac12$.
+1. Với $s = 2$ các khối có các dao độ trung bình $0$ và $\frac12$. Với $s = 4$ trung bình là $\frac14$, và dao độ trung bình là $\frac14 (3 \cdot \frac14 + \frac34) = \frac38$. Kết quả là $\frac12$.
 2. Ta có $A_m \to \infty$. Hai ô đầu có các trung bình $2 \cdot 2^{m/2}$ và $2 (\sqrt2 - 1) 2^{m/2}$. Nửa hiệu của chúng là $(2 - \sqrt2) \, 2^{m/2}$. Vậy $A_m$ ít nhất bằng số này, và $f$ không thuộc $\mathrm{BMO}_d$.
 3. Trong $\Pi_f b$, vì $\Delta_{<j-2} b$ chứa nó, và trong $R(b, f)$, ở tích của hai trung bình. Nó không có trong $\Pi_b f$.
 :::
@@ -65,7 +65,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:hbm-half-space
-Ta có $f_Q = \theta$. Trên tỉ phần $\theta$ của $Q$ khoảng cách tới trung bình là $1 - \theta$, và trên tỉ phần $1 - \theta$ nó là $\theta$. Tổng là $2 \theta (1 - \theta) \le \frac12$, với đẳng thức khi $\theta = \frac12$. Các hình lập phương có tâm $0$ có $\theta = \frac12$. Vậy $\lVert f \rVert_{\mathrm{BMO}} = \frac12$.
+Ta có $f_Q = \theta$. Trên phần chiếm tỉ phần $\theta$ của $Q$ khoảng cách tới trung bình là $1 - \theta$, và trên phần chiếm tỉ phần $1 - \theta$ nó là $\theta$. Tổng là $2 \theta (1 - \theta) \le \frac12$, với đẳng thức khi $\theta = \frac12$. Các hình lập phương có tâm $0$ có $\theta = \frac12$. Vậy $\lVert f \rVert_{\mathrm{BMO}} = \frac12$.
 :::
 
 ::: solution exr:hbm-dilation
@@ -73,13 +73,13 @@ Ta có $f_Q = \theta$. Trên tỉ phần $\theta$ của $Q$ khoảng cách tới
 :::
 
 ::: solution exr:hbm-linear
-Trên một khoảng có độ dài $r$ trung bình là giá trị tại tâm, và dao động trung bình là $\frac2r \int_0^{r/2} s \, ds = \frac r4$. Số này không có cận nào, nên $f \notin \mathrm{BMO}(\mathbb{R})$.
+Trên một khoảng có độ dài $r$ trung bình là giá trị tại tâm, và dao độ trung bình là $\frac2r \int_0^{r/2} s \, ds = \frac r4$. Số này không có cận nào, nên $f \notin \mathrm{BMO}(\mathbb{R})$.
 :::
 
 ::: solution exr:hbm-bounded
 Đặt $c = \frac{a + b}{2}$. Trung bình $m = f_Q$ là hằng số mà với nó trung bình của $(f - m)^2$ trên $Q$ nhỏ nhất. Theo bất đẳng thức Cauchy-Schwarz
 $$ \Big( \frac{1}{|Q|} \int_Q |f - f_Q| \, dx \Big)^2 \le \frac{1}{|Q|} \int_Q (f - f_Q)^2 \, dx \le \frac{1}{|Q|} \int_Q (f - c)^2 \, dx \le \Big( \frac{b - a}{2} \Big)^2 . $$
-Với $b = -a = \lVert f \rVert_\infty$ ta được khẳng định thứ hai. Với $\operatorname{sgn}$ và $Q = [-1, 1]$ trung bình là $0$ và dao động trung bình là $1 = \lVert \operatorname{sgn} \rVert_\infty$.
+Với $b = -a = \lVert f \rVert_\infty$ ta được khẳng định thứ hai. Với $\operatorname{sgn}$ và $Q = [-1, 1]$ trung bình là $0$ và dao độ trung bình là $1 = \lVert \operatorname{sgn} \rVert_\infty$.
 :::
 
 ::: solution exr:hbm-absolute
@@ -101,7 +101,7 @@ Cho $Q_0$ là hình lập phương có tâm $0$ và cạnh $1$, và đặt $Q_N 
 $$ \frac{1}{|Q_N|} \int_{Q_N} |f_k - f_l| \, dx \le (1 + 2^n N) \, \lVert f_k - f_l \rVert_{\mathrm{BMO}} . $$
 Do đó $(f_k)$ hội tụ trong $L^1(Q_N)$ với mỗi $N$, theo @thm:lsp-riesz-fischer. Các giới hạn với các $N$ khác nhau bằng nhau hầu khắp nơi trên hình lập phương nhỏ hơn. Vậy có một hàm $f \in L^1_{\mathrm{loc}}$ với $f_k \to f$ trong $L^1(Q)$ với mỗi hình lập phương $Q$.
 
-Cho $\varepsilon > 0$, và cho $\lVert f_k - f_l \rVert_{\mathrm{BMO}} \le \varepsilon$ với $k, l \ge K$. Với một hình lập phương cố định, khi $l \to \infty$ dao động trung bình của $f_k - f_l$ dần tới dao động trung bình của $f_k - f$. Vậy $\lVert f_k - f \rVert_{\mathrm{BMO}} \le \varepsilon$ với $k \ge K$. Vì vậy $f = f_K - (f_K - f) \in \mathrm{BMO}$ và $f_k \to f$.
+Cho $\varepsilon > 0$, và cho $\lVert f_k - f_l \rVert_{\mathrm{BMO}} \le \varepsilon$ với $k, l \ge K$. Với một hình lập phương cố định, khi $l \to \infty$ dao độ trung bình của $f_k - f_l$ dần tới dao độ trung bình của $f_k - f$. Vậy $\lVert f_k - f \rVert_{\mathrm{BMO}} \le \varepsilon$ với $k \ge K$. Vì vậy $f = f_K - (f_K - f) \in \mathrm{BMO}$ và $f_k \to f$.
 :::
 
 ::: solution exr:hbm-growth
@@ -129,7 +129,7 @@ Garnett và Jones chứng minh một chiều đảo cho mỗi $f \in \mathrm{BMO
 :::
 
 ::: solution exr:hbm-dyadic
-*Phần 1.* Một khoảng nhị phân nằm trong $[0, \infty)$ hoặc trong $(-\infty, 0)$. Trong trường hợp thứ nhất $f = \log |x|$ trên đó, trong trường hợp thứ hai $f = 0$. Vậy dao động trung bình của nó không quá $\lVert \log |x| \, \rVert_{\mathrm{BMO}}$. Theo @eq:hbm-cut $f \notin \mathrm{BMO}$.
+*Phần 1.* Một khoảng nhị phân nằm trong $[0, \infty)$ hoặc trong $(-\infty, 0)$. Trong trường hợp thứ nhất $f = \log |x|$ trên đó, trong trường hợp thứ hai $f = 0$. Vậy dao độ trung bình của nó không quá $\lVert \log |x| \, \rVert_{\mathrm{BMO}}$. Theo @eq:hbm-cut $f \notin \mathrm{BMO}$.
 
 *Phần 2.* Cho $Q$ là một hình lập phương. Theo @lem:hmx-shifted-grids có $\tau$ và $Q' \in \mathcal{D}^\tau$ với $Q \subseteq Q'$ và $\ell(Q') \le 6 \ell(Q)$. Vậy
 $$ \frac{1}{|Q|} \int_Q |f - f_{Q'}| \, dx \le \frac{|Q'|}{|Q|} \cdot \frac{1}{|Q'|} \int_{Q'} |f - f_{Q'}| \, dx \le 6^n \lVert f \rVert_\tau . $$
@@ -143,7 +143,7 @@ $$ x \, S(1_I) - S(y 1_I) = b(x) \big( x \, H1_I - H(y 1_I) \big) - \big( x \, H
 
 Trên $I$ ta lấy tích phân các giá trị tuyệt đối. Theo bất đẳng thức Cauchy-Schwarz và cận của $S$
 $$ \frac\ell\pi \int_I |b - b_I| \, dx \le \lVert x 1_I \rVert_2 \, \lVert S(1_I) \rVert_2 + \ell^{1/2} \lVert S(y 1_I) \rVert_2 \le 2 B_0 \ell^{1/2} \Big( \frac{\ell^3}{12} \Big)^{1/2} = \frac{B_0 \ell^2}{\sqrt3} . $$
-Vậy dao động trung bình trên $I$ không quá $\frac{\pi}{\sqrt3} B_0$. Với một khoảng có tâm khác ta tịnh tiến $b$. Toán tử $H$ giao hoán với các phép tịnh tiến, nên hàm đã tịnh tiến thỏa mãn giả thiết với cùng $B_0$.
+Vậy dao độ trung bình trên $I$ không quá $\frac{\pi}{\sqrt3} B_0$. Với một khoảng có tâm khác ta tịnh tiến $b$. Toán tử $H$ giao hoán với các phép tịnh tiến, nên hàm đã tịnh tiến thỏa mãn giả thiết với cùng $B_0$.
 :::
 
 ::: solution exr:hbm-maximal
@@ -167,22 +167,22 @@ Gọi $S$ là thác triển của $[b, H]$ lên $L^2(\mathbb{R})$, gọi $z_k$ l
 $$ f_k = |I_k|^{-1/2} 1_{I_k} , \qquad g_k(y) = \frac{y - z_k}{|I_k|} \, f_k(y) . $$
 Khi đó $\lVert f_k \rVert_2 = 1$ và $\lVert g_k \rVert_2 = \frac{1}{\sqrt{12}}$. Sau một phép tịnh tiến @eq:hbm-converse đúng với $I_k$, với $x - z_k$ và $y - z_k$ thay cho $x$ và $y$. Ta chia nó cho $|I_k|$. Vậy trên $I_k$
 $$ |b - b_{I_k}| \le \pi |I_k|^{1/2} \big( \tfrac12 |S f_k| + |S g_k| \big) . $$
-Bất đẳng thức Cauchy-Schwarz cho dao động trung bình cận
+Bất đẳng thức Cauchy-Schwarz cho dao độ trung bình cận
 $$ \frac{1}{|I_k|} \int_{I_k} |b - b_{I_k}| \, dx \le \pi \big( \tfrac12 \lVert S f_k \rVert_2 + \lVert S g_k \rVert_2 \big) . $$
 
 Ta chứng minh rằng $f_k$ và $g_k$ hội tụ yếu tới $0$. Cho $\varphi \in L^2(\mathbb{R})$. Nếu $|I_k| \to 0$, hoặc nếu các khoảng có độ dài bị chặn chạy ra vô cực, thì $|\langle f_k, \varphi \rangle| \le \lVert \varphi 1_{I_k} \rVert_2 \to 0$. Trong trường hợp thứ nhất đây là tính liên tục tuyệt đối của tích phân của $|\varphi|^2$. Trong trường hợp thứ hai điều này đúng vì phần của tích phân đó ở ngoài $(-R, R)$ dần tới $0$ khi $R \to \infty$. Nếu $|I_k| \to \infty$, thì $|\langle f_k, \varphi \rangle| \le |I_k|^{-1/2} \lVert \varphi \rVert_1 \to 0$ với $\varphi \in L^1 \cap L^2$. Các hàm như vậy trù mật trong $L^2$ và $\lVert f_k \rVert_2 = 1$, nên giới hạn là $0$ với mọi $\varphi$. Vì $|g_k| \le f_k$, cùng chứng minh đó dùng được cho $g_k$.
 
-Một toán tử compact ánh xạ các dãy hội tụ yếu thành các dãy hội tụ (@prop:fred-weak-to-norm). Vậy $\lVert S f_k \rVert_2 \to 0$ và $\lVert S g_k \rVert_2 \to 0$, và cận cuối cùng của dao động trung bình cho khẳng định.
+Một toán tử compact ánh xạ các dãy hội tụ yếu thành các dãy hội tụ (@prop:fred-weak-to-norm). Vậy $\lVert S f_k \rVert_2 \to 0$ và $\lVert S g_k \rVert_2 \to 0$, và cận cuối cùng của dao độ trung bình cho khẳng định.
 :::
 
 ::: solution exr:hbm-small-cubes
-*Từ phép xấp xỉ đến các hình lập phương nhỏ.* Cho $g$ liên tục đều. Trên một hình lập phương có $\ell(Q) \le a$ dao động trung bình của nó không quá $\sup \{ |g(x) - g(y)| : |x - y| \le \sqrt n \, a \}$, và số này dần tới $0$ khi $a \to 0$. Vậy $\eta(a) \le \lVert f - g \rVert_{\mathrm{BMO}} + o(1)$. Chọn $g$ gần $f$.
+*Từ phép xấp xỉ đến các hình lập phương nhỏ.* Cho $g$ liên tục đều. Trên một hình lập phương có $\ell(Q) \le a$ dao độ trung bình của nó không quá $\sup \{ |g(x) - g(y)| : |x - y| \le \sqrt n \, a \}$, và số này dần tới $0$ khi $a \to 0$. Vậy $\eta(a) \le \lVert f - g \rVert_{\mathrm{BMO}} + o(1)$. Chọn $g$ gần $f$.
 
 *Từ các hình lập phương nhỏ đến phép xấp xỉ.* Cho $\varphi \ge 0$ thuộc $C_c^\infty$, bằng $0$ ở ngoài $[-\frac12, \frac12]^n$, với tích phân $1$. Đặt $\varphi_\varepsilon(x) = \varepsilon^{-n} \varphi(\frac x\varepsilon)$ và $f_\varepsilon = f * \varphi_\varepsilon$. Hàm này thuộc BMO, vì nó là một trung bình của các tịnh tiến của $f$, và nửa chuẩn của nó không quá $\lVert f \rVert_{\mathrm{BMO}}$. Cho $P$ là hình lập phương có tâm $x$ và cạnh $\varepsilon$. Vì $\int \nabla \varphi_\varepsilon = 0$,
 $$ |\nabla f_\varepsilon(x)| = \Big| \int_P \nabla \varphi_\varepsilon(x - y) \, (f(y) - f_P) \, dy \Big| \le \frac C\varepsilon \lVert f \rVert_{\mathrm{BMO}} . $$
 Vậy $f_\varepsilon$ liên tục đều. Ta chứng minh rằng $\lVert f - f_\varepsilon \rVert_{\mathrm{BMO}} \le C \eta(3 \varepsilon)$.
 
-Cho $\ell(Q) \le \varepsilon$. Dao động trung bình của $f_\varepsilon$ trên $Q$ không quá cận trên đúng của các dao động trung bình của $f$ trên các tịnh tiến của $Q$. Vậy dao động trung bình của $f - f_\varepsilon$ trên $Q$ không quá $2 \eta(\varepsilon)$.
+Cho $\ell(Q) \le \varepsilon$. Dao độ trung bình của $f_\varepsilon$ trên $Q$ không quá cận trên đúng của các dao độ trung bình của $f$ trên các tịnh tiến của $Q$. Vậy dao độ trung bình của $f - f_\varepsilon$ trên $Q$ không quá $2 \eta(\varepsilon)$.
 
 Cho $\ell(Q) > \varepsilon$. Phủ $Q$ bằng các hình lập phương $P_i$ cạnh $\varepsilon$, rời nhau sai khác các tập có độ đo không và có tổng độ đo không quá $2^n |Q|$. Với $x \in P_i$ các giá trị của $f$ trong $f_\varepsilon(x)$ lấy từ $3 P_i$, nên
 $$ |f_\varepsilon(x) - f_{3P_i}| \le \int \varphi_\varepsilon(x - y) \, |f(y) - f_{3P_i}| \, dy \le \frac{C}{|3P_i|} \int_{3 P_i} |f - f_{3P_i}| \, dy \le C \eta(3 \varepsilon) . $$

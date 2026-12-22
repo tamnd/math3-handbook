@@ -40,7 +40,7 @@ Theo @eq:hbm-drift $b_{2^{k+1} Q^*}$ và $\beta$ khác nhau không quá $2^n (k 
 :::
 
 ::: theorem thm:hbm-commutator (Giao hoán tử với các hàm của BMO) {lean="none: new; Mathlib has no singular integrals and no BMO"}
-Cho $T$ là một toán tử Calderón-Zygmund với các hằng số $A$ và $\delta$, cho $b \in \mathrm{BMO}(\mathbb{R}^n)$ và $1 < p < \infty$. Có $C$ chỉ phụ thuộc vào $n$, $\delta$ và $p$ với
+Cho $T$ là một toán tử Calderón-Zygmund với các hằng số $A$ và $\delta$, cho $b \in \mathrm{BMO}(\mathbb{R}^n)$ và $1 < p < \infty$. Có $C$ chỉ phụ thuộc vào $n$, $\delta$ và $p$ sao cho
 $$ \lVert [b, T] f \rVert_p \le C A \, \lVert b \rVert_{\mathrm{BMO}} \lVert f \rVert_p \qquad (f \in L^\infty_c) . $$ {#eq:hbm-commutator-bound}
 Vậy $[b, T]$ có đúng một thác triển bị chặn lên $L^p(\mathbb{R}^n)$, với cùng cận đó.
 :::
@@ -60,35 +60,35 @@ Vì $\frac ps > 1$, định lý cực đại cho $\lVert M_s g \rVert_p = \lVert
 Điều kiện $b \in \mathrm{BMO}$ cũng là cần. Với $H$ điều này suy ra từ @eq:hbm-commutator-x.
 
 ::: proposition prop:hbm-commutator-converse (Chiều đảo cho biến đổi Hilbert) {lean="none: new; Mathlib has no Hilbert transform"}
-Cho $b \in L^1_{\mathrm{loc}}(\mathbb{R})$ và $B_0 \ge 0$ với $\lVert b \, Hf - H(bf) \rVert_2 \le B_0 \lVert f \rVert_2$ với mọi $f \in L^\infty_c$. Khi đó $b \in \mathrm{BMO}(\mathbb{R})$ và $\lVert b \rVert_{\mathrm{BMO}} \le \frac{\pi}{\sqrt 3} B_0$.
+Cho $b \in L^1_{\mathrm{loc}}(\mathbb{R})$ và $B_0 \ge 0$ sao cho $\lVert b \, Hf - H(bf) \rVert_2 \le B_0 \lVert f \rVert_2$ với mọi $f \in L^\infty_c$. Khi đó $b \in \mathrm{BMO}(\mathbb{R})$ và $\lVert b \rVert_{\mathrm{BMO}} \le \frac{\pi}{\sqrt 3} B_0$.
 :::
 
-Ở đây $bf \in L^1$, và $H(bf)$ là hàm của Chương 3 được xác định hầu khắp nơi. Chứng minh là @exr:hbm-commutator-converse. Trong $\mathbb{R}^n$ điều tương tự đúng nếu các giao hoán tử của $b$ với mọi phép biến đổi Riesz đều bị chặn trên $L^2$ [@coifmanrochbergweiss1976].
+Ở đây $bf \in L^1$, và $H(bf)$ là hàm xác định hầu khắp nơi của Chương 3. Chứng minh là @exr:hbm-commutator-converse. Trong $\mathbb{R}^n$ điều tương tự đúng nếu các giao hoán tử của $b$ với mọi phép biến đổi Riesz đều bị chặn trên $L^2$ [@coifmanrochbergweiss1976].
 
 ## VMO và các giao hoán tử compact
 
 Với $b \in C_c^\infty$ giao hoán tử là compact, và điều này cũng đúng với bao đóng của các hàm này.
 
-::: definition def:hbm-vmo (Dao động trung bình triệt tiêu) {lean="none: Mathlib has no functions of bounded mean oscillation"}
-Không gian **VMO**, hay $\mathrm{VMO}(\mathbb{R}^n)$, là bao đóng của $C_c^\infty(\mathbb{R}^n)$ trong $\mathrm{BMO}(\mathbb{R}^n)$. Các phần tử của nó có **dao động trung bình triệt tiêu**.
+::: definition def:hbm-vmo (Dao độ trung bình triệt tiêu) {lean="none: Mathlib has no functions of bounded mean oscillation"}
+Không gian **VMO**, hay $\mathrm{VMO}(\mathbb{R}^n)$, là bao đóng của $C_c^\infty(\mathbb{R}^n)$ trong $\mathrm{BMO}(\mathbb{R}^n)$. Các phần tử của nó có **dao độ trung bình triệt tiêu**.
 :::
 
-Cho $g$ liên tục với giá compact, và cho $\varphi_\varepsilon$ là một hàm làm trơn. Khi đó $g * \varphi_\varepsilon \in C_c^\infty$, và nó dần tới $g$ một cách đều, vì $g$ liên tục đều. Vậy $g \in \mathrm{VMO}$. Với $b \in \mathrm{VMO}$ dao động trung bình trên $Q$ dần tới $0$ trong ba trường hợp: khi $\ell(Q) \to 0$, khi $\ell(Q) \to \infty$, và với các hình lập phương có cỡ cố định chạy ra vô cực. Mỗi giới hạn đều theo các dữ kiện khác của $Q$. Với $b \in C_c^\infty$ dao động trung bình không quá $\sqrt n \, \ell(Q) \sup |\nabla b|$ và không quá $2 \lVert b \rVert_1 / |Q|$, và nó bằng $0$ với các hình lập phương ở ngoài giá. Một phép xấp xỉ trong BMO cho khẳng định với mọi $b \in \mathrm{VMO}$. Ngược lại, một hàm của BMO có ba giới hạn này thuộc VMO [@uchiyama1978].
+Cho $g$ liên tục với giá compact, và cho $\varphi_\varepsilon$ là một hàm làm trơn. Khi đó $g * \varphi_\varepsilon \in C_c^\infty$, và nó dần tới $g$ một cách đều, vì $g$ liên tục đều. Vậy $g \in \mathrm{VMO}$. Với $b \in \mathrm{VMO}$ dao độ trung bình trên $Q$ dần tới $0$ trong ba trường hợp: khi $\ell(Q) \to 0$, khi $\ell(Q) \to \infty$, và với các hình lập phương có cỡ cố định chạy ra vô cực. Mỗi giới hạn này là đều đối với các dữ kiện khác của $Q$. Với $b \in C_c^\infty$ dao độ trung bình không quá $\sqrt n \, \ell(Q) \sup |\nabla b|$ và không quá $2 \lVert b \rVert_1 / |Q|$, và nó bằng $0$ với các hình lập phương ở ngoài giá. Một phép xấp xỉ trong BMO cho khẳng định với mọi $b \in \mathrm{VMO}$. Ngược lại, một hàm của BMO có ba giới hạn này thuộc VMO [@uchiyama1978].
 
 ::: pitfall
-Trong bài báo của Sarason, và trong các cuốn sách khác, tên VMO chỉ không gian lớn hơn, chỉ có giới hạn thứ nhất [@sarason1975]. Trên $\mathbb{R}^n$ hai không gian này khác nhau. Hàm $\sin x$ bị chặn và liên tục đều, nên dao động trung bình của nó trên các khoảng nhỏ là nhỏ. Nhưng cho $g \in C_c^\infty(\mathbb{R})$, và lấy một khoảng có độ dài $2\pi$ mà trên đó $g = 0$. Ở đó dao động trung bình của $\sin x - g$ là $\frac{1}{2\pi} \int_0^{2\pi} |\sin x| \, dx = \frac2\pi$. Vậy khoảng cách từ $\sin x$ tới $C_c^\infty$ trong BMO ít nhất là $\frac2\pi$.
+Trong bài báo của Sarason, và trong những cuốn sách khác, tên VMO dùng cho không gian lớn hơn, trong đó chỉ đòi hỏi giới hạn thứ nhất [@sarason1975]. Trên $\mathbb{R}^n$ hai không gian này khác nhau. Hàm $\sin x$ bị chặn và liên tục đều, nên dao độ trung bình của nó trên các khoảng nhỏ là nhỏ. Nhưng cho $g \in C_c^\infty(\mathbb{R})$, và lấy một khoảng có độ dài $2\pi$ mà trên đó $g = 0$. Ở đó dao độ trung bình của $\sin x - g$ là $\frac{1}{2\pi} \int_0^{2\pi} |\sin x| \, dx = \frac2\pi$. Vậy khoảng cách từ $\sin x$ tới $C_c^\infty$ trong BMO ít nhất là $\frac2\pi$.
 :::
 
 ::: example ex:hbm-vmo (Mỗi khoảng trống một hàm)
-*Bị chặn và không thuộc VMO.* Cho $f(x) = \sin(\log |x|)$. Với $r = e^{-2\pi k}$ ta có $f(rx) = f(x)$. Vậy dao động trung bình trên $(0, r)$ là cùng một số với mọi $k$, và số này khác $0$. Vì $r \to 0$, $f$ không thuộc VMO.
+*Bị chặn và không thuộc VMO.* Cho $f(x) = \sin(\log |x|)$. Với $r = e^{-2\pi k}$ ta có $f(rx) = f(x)$. Vậy dao độ trung bình trên $(0, r)$ là cùng một số với mọi $k$, và số này khác $0$. Vì $r \to 0$, $f$ không thuộc VMO.
 
-*Thuộc VMO và không bị chặn.* Cho $L(x) = \log \frac{1}{|x|}$, và cho $f = \log L$ với $|x| < \frac1e$ và $f = 0$ ở nơi khác. Với $N > 0$ đặt $f_N = \min(f, N)$. Hàm này liên tục với giá compact, nên $f_N \in \mathrm{VMO}$. Với $\Lambda = e^N$ ta có $f - f_N = \kappa(L)$, ở đó $\kappa(s) = \max(\log \frac s\Lambda, 0)$ với $s > 0$ và $\kappa(s) = 0$ với $s \le 0$. Hàm $\kappa$ có hệ số góc $\frac1s \le \frac1\Lambda$ với $s > \Lambda$ và $0$ với $s < \Lambda$. Vậy @eq:hbm-lipschitz cho $\lVert f - f_N \rVert_{\mathrm{BMO}} \le \frac2\Lambda \lVert \log |x| \rVert_{\mathrm{BMO}} \to 0$, và $f \in \mathrm{VMO}$.
+*Thuộc VMO và không bị chặn.* Cho $L(x) = \log \frac{1}{|x|}$, và cho $f = \log L$ với $|x| < \frac1e$ và $f = 0$ ở nơi khác. Với $N > 0$ đặt $f_N = \min(f, N)$. Hàm này liên tục với giá compact, nên $f_N \in \mathrm{VMO}$. Với $\Lambda = e^N$ ta có $f - f_N = \kappa(L)$, ở đó $\kappa(s) = \max(\log \frac s\Lambda, 0)$ với $s > 0$ và $\kappa(s) = 0$ với $s \le 0$. Hàm $\kappa$ có hệ số góc $\frac1s \le \frac1\Lambda$ với $s > \Lambda$ và bằng $0$ với $s < \Lambda$. Vậy @eq:hbm-lipschitz cho $\lVert f - f_N \rVert_{\mathrm{BMO}} \le \frac2\Lambda \lVert \log |x| \rVert_{\mathrm{BMO}} \to 0$, và $f \in \mathrm{VMO}$.
 :::
 
 @fig:hbm-spaces cho thấy hai hàm này và hai hàm nữa.
 
 ::: figure fig:hbm-spaces {fig=n13-hbm-spaces width=0.95}
-Các không gian gồm các hàm thu hẹp lên hình lập phương $(-1, 1)^n$, với một hàm trong mỗi khoảng trống. Các không gian $L^\infty$ và VMO nằm trong BMO, và không không gian nào trong hai không gian này chứa không gian kia. BMO nằm trong $L^p$ của hình lập phương với mỗi $p < \infty$. Hàm $\log \log \frac{1}{|x|}$ được thay bởi $0$ với $|x| \ge \frac1e$, như trong @ex:hbm-vmo.
+Các không gian gồm các hàm thu hẹp lên hình lập phương $(-1, 1)^n$, với một hàm trong mỗi khoảng trống. Các không gian $L^\infty$ và VMO nằm trong BMO, nhưng trong hai không gian đó không có không gian nào chứa không gian kia. BMO nằm trong $L^p$ của hình lập phương với mỗi $p < \infty$. Hàm $\log \log \frac{1}{|x|}$ được thay bởi $0$ với $|x| \ge \frac1e$, như trong @ex:hbm-vmo.
 :::
 
 ::: corollary cor:hbm-compact (Các giao hoán tử compact) {lean="none: new; Mathlib has no singular integrals and no VMO"}
@@ -96,13 +96,13 @@ Cho $T$ là một toán tử Calderón-Zygmund, cho $b \in \mathrm{VMO}(\mathbb{
 :::
 
 ::: proof
-*Thu gọn.* Cho $b_i \in C_c^\infty$ với $b_i \to b$ trong BMO. Theo @thm:hbm-commutator $[b_i, T] \to [b, T]$ theo chuẩn toán tử trên $L^p$. Theo @prop:fred-ideal một giới hạn của các toán tử compact là compact. Vậy cho $b \in C_c^\infty$, và đặt $G = \sup |\nabla b|$.
+*Đưa về trường hợp trơn.* Cho $b_i \in C_c^\infty$ với $b_i \to b$ trong BMO. Theo @thm:hbm-commutator $[b_i, T] \to [b, T]$ theo chuẩn toán tử trên $L^p$. Theo @prop:fred-ideal một giới hạn của các toán tử compact là compact. Vậy cho $b \in C_c^\infty$, và đặt $G = \sup |\nabla b|$.
 
 *Nhân.* Ta chứng minh rằng với $f \in L^\infty_c$ và hầu hết mọi $x$
 $$ [b, T] f(x) = \int k(x, y) f(y) \, dy , \qquad k(x, y) = (b(x) - b(y)) \, K(x, y) . $$ {#eq:hbm-commutator-kernel}
 Tích phân hội tụ tuyệt đối, vì $|k(x, y)| \le G A \, |x - y|^{1 - n}$. Gọi $Df$ là hiệu của hai vế. Chia $\mathbb{R}^n$ thành các hình lập phương $P$ cạnh $h$. Ta áp dụng @prop:hcz-kernel-formula cho $f 1_{\mathbb{R}^n \setminus 3P}$ và cho $b f 1_{\mathbb{R}^n \setminus 3P}$. Điều này cho $D(f 1_{\mathbb{R}^n \setminus 3P}) = 0$ hầu khắp nơi trên $P$. Vậy $Df = D(f 1_{3P})$ ở đó. Không vế nào của @eq:hbm-commutator-kernel thay đổi nếu ta trừ khỏi $b$ giá trị của nó tại tâm của $P$. Sau đó $|b| \le C G h$ trên $3P$. Vậy cận của $T$ trên $L^2$, và @prop:hip-schur cho $k$ trên $P \times 3P$, cho $\lVert Df \rVert_{L^2(P)} \le C G A h \, \lVert f 1_{3P} \rVert_2$. Cộng các bình phương trên mọi $P$. Mỗi điểm nằm trong nhiều nhất $3^n$ hình $3P$, sai khác các tập có độ đo không, nên $\lVert Df \rVert_2 \le C' G A h \, \lVert f \rVert_2$. Điều này đúng với mọi $h > 0$, nên $Df = 0$.
 
-*Ba phần của nhân.* Cho $0 < \varepsilon < 1 < R$, và viết $k = k_1 + k_2 + k_3$ cho các phần có $|x - y| \le \varepsilon$, có $|x - y| > R$, và có $\varepsilon < |x - y| \le R$. Tích phân của $|k_1|$ theo $x$ hoặc theo $y$ không quá $C G A \varepsilon$. Theo @prop:hip-schur toán tử với nhân $k_1$ có chuẩn trên $L^p$ không quá số này.
+*Ba phần của nhân.* Cho $0 < \varepsilon < 1 < R$, và viết $k = k_1 + k_2 + k_3$ ứng với các phần có $|x - y| \le \varepsilon$, có $|x - y| > R$, và có $\varepsilon < |x - y| \le R$. Tích phân của $|k_1|$ theo $x$ hoặc theo $y$ không quá $C G A \varepsilon$. Theo @prop:hip-schur toán tử với nhân $k_1$ có chuẩn trên $L^p$ không quá số này.
 
 Với $k_2$ ta dùng $|k_2| \le A |x - y|^{-n} (|b(x)| + |b(y)|)$. Chuẩn của $|w|^{-n}$ trong $L^m(|w| > R)$ là $C_m R^{-n/m'}$. Vậy theo các bất đẳng thức Hölder và Minkowski chuẩn của toán tử với nhân $k_2$ không quá $C A \, (R^{-n/p} \lVert b \rVert_p + R^{-n/p'} \lVert b \rVert_{p'})$.
 
