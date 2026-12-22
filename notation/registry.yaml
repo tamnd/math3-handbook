@@ -4057,6 +4057,8 @@ symbols:
         meaning: the integral over E of the squared distance of g to its mean, as J(g, E)
       - scope: N11/08-eigenvalue-problems
         meaning: the energy whose critical points are the solutions of the equation with the power p - 1, as J(w)
+      - scope: T5/03-hensels-lemma
+        meaning: the determinant of the matrix of derivatives of n polynomials at the point x, as J(x)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -6334,6 +6336,8 @@ symbols:
     local:
       - scope: T4/10-complex-multiplication
         meaning: an order in an imaginary quadratic field
+      - scope: T5/03-hensels-lemma
+        meaning: the valuation ring of K, short for O_K
       - scope: A7/05-integral-extensions
         meaning: the integral closure of Z in a quadratic field Q(sqrt d)
       - scope: G6/08-algebraic-curves

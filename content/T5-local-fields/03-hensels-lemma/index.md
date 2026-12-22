@@ -2,6 +2,12 @@
 title: Hensel's lemma
 ---
 
+Modulo $2$ the polynomial $P(x) = x^3 + x^2 - 2x + 8$ is equal to $x^2(x + 1)$. So it has the simple root $1$ and the double root $0$ there. In $\mathbb{Z}_2$ it has three different roots. @fig:lhen-opening follows them through the powers of $2$: two of them are equal modulo $2$ and part modulo $4$.
+
+::: figure fig:lhen-opening {fig=t5-lhen-opening width=0.95}
+The residue classes modulo $2, 4, 8, \dots, 256$ that contain a root of $P(x) = x^3 + x^2 - 2x + 8$ in $\mathbb{Z}_2$. The odd root has its own class from the start. The two even roots lie in the same class modulo $2$ and in different classes modulo $4$.
+:::
+
 A polynomial equation over $\mathbb{Z}_p$ has a finite shadow, the same equation modulo $p$. In many cases the shadow decides. If a polynomial has a simple root modulo $p$, then it has a root in $\mathbb{Z}_p$. The proof corrects one digit after the other, and each correction is a linear equation.
 
 This chapter carries the idea as far as it goes. We lift factorizations and not only roots, over every complete field with a nonarchimedean absolute value. We solve several equations in several unknowns. We measure what is lost when the reduction has a multiple root. At the end we ask which rings, complete or not, have the property that makes all this work.

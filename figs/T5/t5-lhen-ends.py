@@ -34,7 +34,7 @@ def plot(c):
             c.segment((x0 - 0.4, -v), (x0 + 4.4, -v), color="light", width=0.5)
             c.label((x0 - 0.5, -v), str(v), pos="left", size="scriptsize", color="muted")
         top = -min(vs[0], vs[4])
-        c.segment((x0 - 0.4, top), (x0 + 4.4, top), color="series2", width=0.9, dash="dashed")
+        c.segment((x0 - 0.4, top), (x0 + 4.4, top), color="ink", width=0.9, dash="dashed")
         for i, v in enumerate(vs):
             end = i in (0, 4)
             c.segment((x0 + i, -2.6), (x0 + i, -v), color="accent" if end else "muted", width=1.1)

@@ -69,6 +69,6 @@ def plot(c):
         c.polyline([(x0 + n, log2(d)) for n, d in enumerate(exact)], color="accent", width=0.9)
         for n in range(5):
             c.label((x0 + n, 0.5), str(n), pos="below", size="scriptsize", color="muted")
-            c.point((x0 + n, log2(promise[n])), hollow=True, color="series2", r=3.6)
+            c.point((x0 + n, log2(promise[n])), hollow=True, color="ink", r=3.6)
             c.point((x0 + n, log2(exact[n])), color="accent", r=1.8)
         c.label((x0 + 2.0, 7.2), rf"a = {a}", pos="center", size="footnotesize")

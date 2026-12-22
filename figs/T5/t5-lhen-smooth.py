@@ -39,5 +39,5 @@ def plot(c):
                 else:
                     c.point((x0 + i, j), color="muted", r=1.0)
         c.text((x0 + 2, 4.75), name, pos="center", size="footnotesize")
-    c.circle((0, 1), 0.36, color="series2", width=1.0)
-    c.segment((0.45, 1.1), (6.55, 2.0), color="series2", width=0.9, arrow="->")
+    c.circle((0, 1), 0.36, color="ink", width=1.0)
+    c.segment((0.45, 1.1), (6.55, 2.0), color="ink", width=0.9, arrow="->")
