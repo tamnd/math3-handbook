@@ -76,7 +76,7 @@ The function $y_2 = y_1 + \frac{1}{2}(c x_1 + e)$ removes the second term on the
 @fig:rroc-cubic shows the map. Chapter 7 proves more: every compact surface of genus $1$ is a torus $\mathbb{C}/\Lambda$. For a torus the proposition gives the equation of $\wp$ and $\wp'$ again, up to constant factors.
 
 ::: figure fig:rroc-cubic {fig=g6-rroc-cubic width=0.95}
-The map $\varphi$ of @prop:rroc-genus-one-cubic for the square torus, with $p = 0$. (a) The two closed curves on which $x$ and $y$ are real, in a fundamental square: the solid one through $p$, which is both the lower and the upper side, and the dashed one halfway up. (b) Their images in $y^2 = x^3 - x$. The solid curve is the unbounded branch, with $\varphi(p) = (0 : 1 : 0)$ at infinity, and the dashed one is the oval.
+The map $\varphi$ of @prop:rroc-genus-one-cubic for the square torus, with $p = 0$. (a) The two closed curves on which $x$ and $y$ are real, in a fundamental square. The solid one goes through $p$ and is both the lower and the upper side. The dashed one is halfway up. (b) Their images in $y^2 = x^3 - x$. The solid curve is the unbounded branch, with $\varphi(p) = (0 : 1 : 0)$ at infinity, and the dashed one is the oval.
 :::
 
 ## Plane curves

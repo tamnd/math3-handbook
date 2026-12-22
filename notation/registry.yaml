@@ -8178,7 +8178,6 @@ symbols:
   # G6 Riemann Surfaces, Chapter 6
   - latex: '\mathcal{M}(.)'
     meaning: the field of the meromorphic functions on a compact Riemann surface X
-    concept: meromorphic-function-surface
     volume: G6
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points

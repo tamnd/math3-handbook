@@ -56,7 +56,7 @@ In particular, each surface of genus $g \geq 2$ has a Weierstrass point.
 ::: proof
 For $g = 0$ both sides are $0$. Let $g \geq 1$, and let $\omega_1, \dots, \omega_g$ be a basis of $\Omega(X)$. In a chart $z$ let $\omega_j = h_j \, dz$, and let
 $$ W_z = \det \big( h_j^{(i - 1)} \big)_{1 \leq i, j \leq g} , $$ {#eq:rroc-wronskian}
-the [[wronskian]] of $h_1, \dots, h_g$, with derivatives with respect to $z$. It is a holomorphic function on the domain of the chart. Another basis multiplies it by a nonzero constant.
+the Wronskian determinant of $h_1, \dots, h_g$, with derivatives with respect to $z$. It is a holomorphic function on the domain of the chart. Another basis multiplies it by a nonzero constant.
 
 *Step 1. The order of $W_z$ at $p$ is $w(p)$.* Let $z$ be centred at $p$. By @prop:rroc-gaps we may choose the basis such that $h_j$ has the order $n_j - 1$ at $p$ and begins with $z^{n_j - 1}$. Then
 $$ h_j^{(i - 1)} = z^{n_j - i} \, e_{ij}(z) , \qquad e_{ij}(0) = (n_j - 1)(n_j - 2) \cdots (n_j - i + 1) , $$
