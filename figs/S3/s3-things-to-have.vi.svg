@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="180.6pt" viewBox="0 0 377.76 180.6">
 <!-- figure s3-things-to-have from figs/S3/s3-things-to-have.py, function things; fig:s3-things -->
-<metadata id="m3-figure">{"name": "s3-things-to-have", "source": "figs/S3/s3-things-to-have.py", "function": "things", "labels": ["fig:s3-things"], "sha256": "b6ebf57172c54857fd29591f937285f16c1072a609c9abb29e1013987ed9f760"}</metadata>
+<metadata id="m3-figure">{"name": "s3-things-to-have", "source": "figs/S3/s3-things-to-have.py", "function": "things", "labels": ["fig:s3-things"], "sha256": "9c65b851f50b87a8b0de4071f37b605688bb9f2731ebfa9ac67ecb070843b8cf", "alt": "Sáu đồ vật xếp thành hai hàng, dưới mỗi vật ghi tên. Hàng trên: vật để đếm, gồm 3 cái đĩa, mỗi đĩa 4 vật; giấy kẻ ô vuông có một khối 3 hàng, mỗi hàng 4 ô; xúc xắc ra 5. Hàng dưới: thẻ số 3, 7, 4 và 9; đồng xu 1, 2, 5 và 10; thước kẻ từ 0 đến 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.34pt" height="115.17pt" viewBox="0 0 248.34 115.17">
 <!-- figure s16-pyt-converse from figs/S16/s16-pyt-uses.py, function converse; fig:pyt-converse -->
-<metadata id="m3-figure">{"name": "s16-pyt-converse", "source": "figs/S16/s16-pyt-uses.py", "function": "converse", "labels": ["fig:pyt-converse"], "sha256": "3049557248572b21c631d8a92ae3b4d8d4c1ba30507de83d2e806263105aa355"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pyt-converse", "source": "figs/S16/s16-pyt-uses.py", "function": "converse", "labels": ["fig:pyt-converse"], "sha256": "c3e314c27c9e46687e2b8f115e9d02453470348368b2977621244ff797ade7c5", "alt": "(a) Triangle ABC, A at the top left, C at the bottom, B at the right; CB is a, CA b, AB c; no angle is marked. (b) Triangle DEF, D at the top, a right angle at F at the bottom left, E at the right; FE is a, FD b, DE c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

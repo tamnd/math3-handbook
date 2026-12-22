@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.8pt" height="73.38pt" viewBox="0 0 269.8 73.38">
 <!-- figure s16-smr-area from figs/S16/s16-smr-similar.py, function area; fig:smr-area -->
-<metadata id="m3-figure">{"name": "s16-smr-area", "source": "figs/S16/s16-smr-similar.py", "function": "area", "labels": ["fig:smr-area"], "sha256": "67dc2a586150a899229d37476cd7a1eb0273f92cf04790b9c531d1049a6c3f32"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-area", "source": "figs/S16/s16-smr-similar.py", "function": "area", "labels": ["fig:smr-area"], "sha256": "618cb93e637a478c309ffc948a9985871ddd812c60b489380e4029dbffe9c61a", "alt": "(a) four copies at half size: a triangle cut into 4 small triangles by segments joining the midpoints of its sides; the bottom left one is shaded. (b) matching heights: a small triangle and a larger one of the same shape, with dashed heights h and kh, each with a right-angle mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

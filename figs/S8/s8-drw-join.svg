@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.32pt" height="144.57pt" viewBox="0 0 353.32 144.57">
 <!-- figure s8-drw-join from figs/S8/s8-drw-reading.py, function join; fig:drw-join -->
-<metadata id="m3-figure">{"name": "s8-drw-join", "source": "figs/S8/s8-drw-reading.py", "function": "join", "labels": ["fig:drw-join"], "sha256": "c183082a95024c878fa87f722f5f43a8344a4868c8b2762fa76f9387a44f1d4a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-join", "source": "figs/S8/s8-drw-reading.py", "function": "join", "labels": ["fig:drw-join"], "sha256": "9a675a226d3ad352b122d514a2e98755f7505c0ffcf3eece0511a40874b57c82", "alt": "(a) A grid with squares 1 to 5 across and sticks up: five separate dots at 4, 7, 10, 13 and 16, not joined. (b) A grid with hours 0 to 10 across and cm 0 to 20 up: dots from 20 down to 0, 2 lower each hour, joined by a line. Beside it, two candles, 20 cm and 10 cm tall, labelled 0 h and 5 h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

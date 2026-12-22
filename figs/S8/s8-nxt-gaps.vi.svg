@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.8pt" height="72.38pt" viewBox="0 0 373.8 72.38">
 <!-- figure s8-nxt-gaps from figs/S8/s8-nxt-lists.py, function gaps; fig:nxt-gaps -->
-<metadata id="m3-figure">{"name": "s8-nxt-gaps", "source": "figs/S8/s8-nxt-lists.py", "function": "gaps", "labels": ["fig:nxt-gaps"], "sha256": "3ffff1aec1d6fea2119fe69eb5f3558af96f86777ffe6a47bb626fd93d03c7ea"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-gaps", "source": "figs/S8/s8-nxt-lists.py", "function": "gaps", "labels": ["fig:nxt-gaps"], "sha256": "c3d3449383d1bcc9dddee5159e5396e074324e879602f8e45cb376eed74dfa93", "alt": "Các số trên thẻ xếp thành hai hàng, có các đường cong nối từng cặp số liền nhau ở phía dưới. (a) Các khoảng cách bằng nhau: 12, 19, 26, 33, dưới các đường nối ghi +7, +7, +7. (b) Các khoảng cách lớn dần: 1, 3, 6, 10, 15, dưới các đường nối ghi +2, +3, +4, +5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

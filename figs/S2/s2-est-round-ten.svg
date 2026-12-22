@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.69pt" height="103.34pt" viewBox="0 0 305.69 103.34">
 <!-- figure s2-est-round-ten from figs/S2/s2-est-round-ten.py, function round_ten; fig:est-round-ten -->
-<metadata id="m3-figure">{"name": "s2-est-round-ten", "source": "figs/S2/s2-est-round-ten.py", "function": "round_ten", "labels": ["fig:est-round-ten"], "sha256": "0bb19298d524dc8a0400862e99515f6289f565f3252df8629642935b67d3c880"}</metadata>
+<metadata id="m3-figure">{"name": "s2-est-round-ten", "source": "figs/S2/s2-est-round-ten.py", "function": "round_ten", "labels": ["fig:est-round-ten"], "sha256": "c59518648097c5d26670092392f4e3c36820bf4d3b85d2f0680caa6d7ce82803", "alt": "A number line from 40 to 50 with a tick at each one and the numbers 40, 45 and 50; a dashed line goes up from 45. A dot at 43 has an arrow back to 40, and a dot at 47 has an arrow on to 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

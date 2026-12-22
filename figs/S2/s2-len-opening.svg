@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.52pt" height="53.82pt" viewBox="0 0 372.52 53.82">
 <!-- figure s2-len-opening from figs/S2/s2-len-opening.py, function opening; fig:len-opening -->
-<metadata id="m3-figure">{"name": "s2-len-opening", "source": "figs/S2/s2-len-opening.py", "function": "opening", "labels": ["fig:len-opening"], "sha256": "9a25d8b570fcc47dc3fde0dd5c24488fe4b7e154348714eac36a7ed764d6dc2d"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-opening", "source": "figs/S2/s2-len-opening.py", "function": "opening", "labels": ["fig:len-opening"], "sha256": "9fb7f85cae3c2f27504c4bbebf3a89e7c8bb367aab61b09f96d39fcc00bb17cb", "alt": "A long bar for the table top. Above it, Lan: 6 spans, 6 small equal hops from end to end; below it, Dad: 4 spans, 4 bigger equal hops from end to end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -45,10 +45,10 @@
 <path clip-rule="nonzero" d="M 64 18 L 161 18 L 161 53.64 L 64 53.64 Z M 64 18 "/>
 </clipPath>
 <clipPath id="clip-3">
-<path clip-rule="nonzero" d="M 137 18 L 234 18 L 234 53.64 L 137 53.64 Z M 137 18 "/>
+<path clip-rule="nonzero" d="M 138 18 L 234 18 L 234 53.64 L 138 53.64 Z M 138 18 "/>
 </clipPath>
 <clipPath id="clip-4">
-<path clip-rule="nonzero" d="M 210 18 L 307 18 L 307 53.64 L 210 53.64 Z M 210 18 "/>
+<path clip-rule="nonzero" d="M 211 18 L 307 18 L 307 53.64 L 211 53.64 Z M 211 18 "/>
 </clipPath>
 <clipPath id="clip-5">
 <path clip-rule="nonzero" d="M 284 18 L 371.66 18 L 371.66 53.64 L 284 53.64 Z M 284 18 "/>

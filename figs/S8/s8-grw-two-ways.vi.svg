@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.26pt" height="91.68pt" viewBox="0 0 377.26 91.68">
 <!-- figure s8-grw-two-ways from figs/S8/s8-grw-sticks.py, function two_ways; fig:grw-two-ways -->
-<metadata id="m3-figure">{"name": "s8-grw-two-ways", "source": "figs/S8/s8-grw-sticks.py", "function": "two_ways", "labels": ["fig:grw-two-ways"], "sha256": "f4c81f1987c7a13b163722ef9882425d79600f897bbb73407db23ff2104016bc"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-two-ways", "source": "figs/S8/s8-grw-sticks.py", "function": "two_ways", "labels": ["fig:grw-two-ways"], "sha256": "8c754a5a8d4488869dd93e080fcf03fd650afb643b055813f561222f93fc5e73", "alt": "Hai bản của một hàng 4 hình vuông bằng que diêm. (a) Cách của Lan: 4 que của hình vuông đầu tiên màu sẫm, các que còn lại chia thành nhóm 3 que, mỗi hình vuông còn lại một nhóm. Bên dưới: 4 + 3 nhân 3 = 13. (b) Cách của Ben: chỉ que bên trái màu sẫm, phần còn lại là 4 nhóm 3 que. Bên dưới: 1 + 3 nhân 4 = 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

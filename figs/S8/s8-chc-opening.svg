@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="103.14pt" viewBox="0 0 377.76 103.14">
 <!-- figure s8-chc-opening from figs/S8/s8-chc-chance.py, function opening; fig:chc-opening -->
-<metadata id="m3-figure">{"name": "s8-chc-opening", "source": "figs/S8/s8-chc-chance.py", "function": "opening", "labels": ["fig:chc-opening"], "sha256": "47c8bbf430a80eb79685098273ea520ec3579b35d3446b6f95fd7e5369b7a426"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-opening", "source": "figs/S8/s8-chc-chance.py", "function": "opening", "labels": ["fig:chc-opening"], "sha256": "cf9a6d8c99dae7b00718caa20987bef4c2d03b6e1152ee13799b9a9d83b06db6", "alt": "Six dice faces in a row, showing 1 to 6 spots. A brace over the first five faces says Ben wins, and a short brace over the last face, the 6, says Kim wins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

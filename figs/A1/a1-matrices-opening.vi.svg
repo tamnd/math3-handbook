@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="146.06pt" viewBox="0 0 378.1 146.06">
 <!-- figure a1-matrices-opening from figs/A1/a1-matrices-opening.py, function opening; fig:matrices-opening -->
-<metadata id="m3-figure">{"name": "a1-matrices-opening", "source": "figs/A1/a1-matrices-opening.py", "function": "opening", "labels": ["fig:matrices-opening"], "sha256": "8e92b8a4a460d4d1f02da4e3e07a6c90c267076304b3b527b1025b816d958e89"}</metadata>
+<metadata id="m3-figure">{"name": "a1-matrices-opening", "source": "figs/A1/a1-matrices-opening.py", "function": "opening", "labels": ["fig:matrices-opening"], "sha256": "d57d3fdebaf6243ad1bb7423190ef723c6952f475dc5394784849659c0025e1f", "alt": "(a) Lưới ô vuông và hình vuông đơn vị tô màu dựng trên các mũi tên e1 và e2. (b) Lưới xiên và hình bình hành tô màu dựng trên các mũi tên A e1, chếch lên bên phải, và A e2, chếch lên bên trái."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

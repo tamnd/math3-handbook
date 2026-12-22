@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.86pt" height="122.42pt" viewBox="0 0 367.86 122.42">
 <!-- figure s16-cgr-sss from figs/S16/s16-cgr-proofs.py, function sss; fig:cgr-sss -->
-<metadata id="m3-figure">{"name": "s16-cgr-sss", "source": "figs/S16/s16-cgr-proofs.py", "function": "sss", "labels": ["fig:cgr-sss"], "sha256": "70561c0e6057a5f401630d4f7db4e32c6a60c24b8f4176a3ee447293e7e4e5cc"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-sss", "source": "figs/S16/s16-cgr-proofs.py", "function": "sss", "labels": ["fig:cgr-sss"], "sha256": "13c88f5c16d98e34af28d8f09f160fb9a08ed8f76f24d9fc2ed60a964761c561", "alt": "Each panel: A and B on a horizontal line, shaded ABC above, mirror image ABG below; one tick on AC, AG, two on BC, BG; CG dashed, vertical. (b) C and G directly above and below A. (c) C and G left of A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

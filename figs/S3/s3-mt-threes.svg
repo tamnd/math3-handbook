@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.73pt" height="133.5pt" viewBox="0 0 309.73 133.5">
 <!-- figure s3-mt-threes from figs/S3/s3-mt-threes.py, function threes; fig:mt-threes -->
-<metadata id="m3-figure">{"name": "s3-mt-threes", "source": "figs/S3/s3-mt-threes.py", "function": "threes", "labels": ["fig:mt-threes"], "sha256": "5bf547977f1b64aefd7fa8574f9206d04ea05de148429abf8cc9102672ac4159"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-threes", "source": "figs/S3/s3-mt-threes.py", "function": "threes", "labels": ["fig:mt-threes"], "sha256": "995a63247941bc32281423470c13d49750b5d86e97afaf1f37c60e09cf476ff7", "alt": "(a) 5 rows of 3 counters: the first 2 columns are solid coloured and the third column is white rings with a dot. (b) 5 rows of 6 counters with a gap in the middle: 3 columns of solid counters on the left and 3 columns of rings on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -30,7 +30,7 @@
 <path clip-rule="nonzero" d="M 0.44 65 L 27 65 L 27 97 L 0.44 97 Z M 0.44 65 "/>
 </clipPath>
 <clipPath id="clip-4">
-<path clip-rule="nonzero" d="M 0.44 89 L 27 89 L 27 121 L 0.44 121 Z M 0.44 89 "/>
+<path clip-rule="nonzero" d="M 0.44 89 L 27 89 L 27 120 L 0.44 120 Z M 0.44 89 "/>
 </clipPath>
 <clipPath id="clip-5">
 <path clip-rule="nonzero" d="M 274 0 L 309.02 0 L 309.02 35 L 274 35 Z M 274 0 "/>
@@ -42,7 +42,7 @@
 <path clip-rule="nonzero" d="M 274 33 L 309.02 33 L 309.02 82 L 274 82 Z M 274 33 "/>
 </clipPath>
 <clipPath id="clip-8">
-<path clip-rule="nonzero" d="M 274 57 L 309.02 57 L 309.02 106 L 274 106 Z M 274 57 "/>
+<path clip-rule="nonzero" d="M 274 57 L 309.02 57 L 309.02 105 L 274 105 Z M 274 57 "/>
 </clipPath>
 <clipPath id="clip-9">
 <path clip-rule="nonzero" d="M 274 80 L 309.02 80 L 309.02 129 L 274 129 Z M 274 80 "/>

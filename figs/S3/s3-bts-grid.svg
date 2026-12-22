@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.94pt" height="94.94pt" viewBox="0 0 300.94 94.94">
 <!-- figure s3-bts-grid from figs/S3/s3-bts-grid.py, function grid; fig:bts-grid -->
-<metadata id="m3-figure">{"name": "s3-bts-grid", "source": "figs/S3/s3-bts-grid.py", "function": "grid", "labels": ["fig:bts-grid"], "sha256": "4cc7be51770abf0fc486a1614abcf4090630be3715a12d9215d6eeff4f5b3369"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-grid", "source": "figs/S3/s3-bts-grid.py", "function": "grid", "labels": ["fig:bts-grid"], "sha256": "759f684d7633b4a6276a2e5316751cbed421d5925c6f7e6ccbdc91d15fc44f76", "alt": "A rectangle with 4 at its left side, split into a wide coloured part with 20 over it and a narrow white part with 3 over it. 80 is written in the wide part and 12 in the narrow part. At the right: 80 plus 12 equals 92."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

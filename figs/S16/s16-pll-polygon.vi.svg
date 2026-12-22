@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.98pt" height="133.68pt" viewBox="0 0 304.98 133.68">
 <!-- figure s16-pll-polygon from figs/S16/s16-pll-sum.py, function polygon; fig:pll-polygon -->
-<metadata id="m3-figure">{"name": "s16-pll-polygon", "source": "figs/S16/s16-pll-sum.py", "function": "polygon", "labels": ["fig:pll-polygon"], "sha256": "944a0733e06e4ba725523c44d53448be3a98664cfee2a70025aa7bb631aab441"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-polygon", "source": "figs/S16/s16-pll-sum.py", "function": "polygon", "labels": ["fig:pll-polygon"], "sha256": "f04d6ae04dd4ce0e5e7ed456740ed87a3c4e55a320fa9dea06344e0e291725c5", "alt": "(a) 4 tam giác trong một lục giác: ba đường chéo xuất phát từ đỉnh dưới bên trái của một lục giác lồi, 4 tam giác được tô xen kẽ hai sắc màu. (b) các góc ngoài: một ngũ giác lồi, mỗi cạnh kéo dài thêm một chút qua một đầu, cùng một chiều đi vòng, và một cung tô màu tại mỗi đỉnh trong 5 đỉnh."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.54pt" height="118.23pt" viewBox="0 0 377.54 118.23">
 <!-- figure s8-mbx-guess from figs/S8/s8-mbx-solve.py, function guess; fig:mbx-guess -->
-<metadata id="m3-figure">{"name": "s8-mbx-guess", "source": "figs/S8/s8-mbx-solve.py", "function": "guess", "labels": ["fig:mbx-guess"], "sha256": "1d505442ec6c18ee9f0bf9890d242c220a55c982eb071c7b762a51186ab90e04"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-guess", "source": "figs/S8/s8-mbx-solve.py", "function": "guess", "labels": ["fig:mbx-guess"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "(a) Một bảng có các cột số đoán và kết quả: 5, 30, quá nhỏ; 10, 110, quá lớn; 8, 72, quá nhỏ; 9, 90, đúng, ở hàng được tô màu. (b) Một tia số từ 3 đến 11, các số đoán đánh số 1 đến 4 ở trên 5, 10, 8 và 9, có mũi tên đi từ số đoán này sang số đoán kế tiếp; 9 là một chấm tô kín."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

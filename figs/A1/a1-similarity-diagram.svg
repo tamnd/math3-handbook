@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200.49pt" height="105.58pt" viewBox="0 0 200.49 105.58">
 <!-- figure a1-similarity-diagram from figs/A1/a1-similarity-diagram.py, function similarity; fig:similarity-diagram -->
-<metadata id="m3-figure">{"name": "a1-similarity-diagram", "source": "figs/A1/a1-similarity-diagram.py", "function": "similarity", "labels": ["fig:similarity-diagram"], "sha256": "6ae69a3907e5311bdacefd739b856d8bfea7d39d52882f50e9d25de95ef4fede"}</metadata>
+<metadata id="m3-figure">{"name": "a1-similarity-diagram", "source": "figs/A1/a1-similarity-diagram.py", "function": "similarity", "labels": ["fig:similarity-diagram"], "sha256": "dac1d41d7a86280ced706cae8f5435737c1e7e0c6b4afeaecde13959bc1a7d33", "alt": "Four labels at the corners of a square. Top: [v] in B, an arrow A = [T] in B, then [T v] in B. Bottom: [v] in B prime, an arrow A prime = [T] in B prime, then [T v] in B prime. An arrow P goes up the left side, P inverse down the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

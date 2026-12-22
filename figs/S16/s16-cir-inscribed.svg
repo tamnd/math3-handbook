@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.14pt" height="136.83pt" viewBox="0 0 366.14 136.83">
 <!-- figure s16-cir-inscribed from figs/S16/s16-cir-figs.py, function inscribed; fig:cir-inscribed -->
-<metadata id="m3-figure">{"name": "s16-cir-inscribed", "source": "figs/S16/s16-cir-figs.py", "function": "inscribed", "labels": ["fig:cir-inscribed"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-inscribed", "source": "figs/S16/s16-cir-figs.py", "function": "inscribed", "labels": ["fig:cir-inscribed"], "sha256": "daa010fb641088867b0abba7d405004cc6e8e43eb875195849efc1960ae77b29", "alt": "(a) O on CB; CA, OA drawn; angles at A and C marked x, angle AOB 2x. (b) AB and radii OA, OB, OC; base angles of OAB, OAC, OBC marked z, y, x. (c) Radii OA, OB and dashed diameter CD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

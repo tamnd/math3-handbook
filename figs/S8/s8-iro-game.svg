@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="72.29pt" viewBox="0 0 377.62 72.29">
 <!-- figure s8-iro-game from figs/S8/s8-iro-rules.py, function game; fig:iro-game -->
-<metadata id="m3-figure">{"name": "s8-iro-game", "source": "figs/S8/s8-iro-rules.py", "function": "game", "labels": ["fig:iro-game"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-game", "source": "figs/S8/s8-iro-rules.py", "function": "game", "labels": ["fig:iro-game"], "sha256": "6b98f89a225e33091b00bfe40b6cbfc6d0de1d5d63b99fc2eae1ed85850cd86b", "alt": "Left: a face-down card labelled my rule, with a question mark. Right: a table with input 1, 2, 5 and 10, and output 4, 7 and 16 under the first three. Under 10 is an empty dashed box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

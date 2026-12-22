@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.77pt" height="101.81pt" viewBox="0 0 368.77 101.81">
 <!-- figure s16-cgr-exercises from figs/S16/s16-cgr-uses.py, function exercises; fig:cgr-exercises -->
-<metadata id="m3-figure">{"name": "s16-cgr-exercises", "source": "figs/S16/s16-cgr-uses.py", "function": "exercises", "labels": ["fig:cgr-exercises"], "sha256": "5c92cc92e4627e21343e8de8538f5d46157bcd4f31ad5a60d2bd501087c1eaca"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-exercises", "source": "figs/S16/s16-cgr-uses.py", "function": "exercises", "labels": ["fig:cgr-exercises"], "sha256": "f6da56bc62c7fd1001557937c1d07e767e53a5a58d7a26cc30465b10aadbd673", "alt": "(a) ABCD, đường chéo AC; AB và CD một vạch, BC và DA hai vạch. (b) Tam giác tô màu ABC, ABP bên trái, ACQ ở trên bên phải; BQ và CP cắt nhau. (c) Nhãn: tìm phép tương ứng. KLM: KL một vạch, LM hai vạch, cung tại L. XYZ: ZX một vạch, ZY hai vạch, cung tại Z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.71pt" height="137.3pt" viewBox="0 0 286.71 137.3">
 <!-- figure s16-pyt-garfield from figs/S16/s16-pyt-proofs.py, function garfield; fig:pyt-garfield -->
-<metadata id="m3-figure">{"name": "s16-pyt-garfield", "source": "figs/S16/s16-pyt-proofs.py", "function": "garfield", "labels": ["fig:pyt-garfield"], "sha256": "7a96869ec1693589d6ea5552f5aba2b104998934a1a069a0a7185a61d879c35e"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pyt-garfield", "source": "figs/S16/s16-pyt-proofs.py", "function": "garfield", "labels": ["fig:pyt-garfield"], "sha256": "35f48506f54d76cc2c77af718ff2274808ac8b696a3b53942bc6e9247f4ae4cf", "alt": "(a) Trapezoid PQVU, P and Q at the bottom, right angles at P and Q, Z on PQ. PU is a, PZ b, ZQ a, QV b; UZ and ZV are c, with a right angle at Z. (b) A square with sides split into a and b; four right triangles at its corners around a tilted square of side c, with a dashed diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

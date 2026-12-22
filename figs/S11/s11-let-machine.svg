@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.56pt" height="51.69pt" viewBox="0 0 226.56 51.69">
 <!-- figure s11-let-machine from figs/S11/s11-let-machine.py, function let_machine; fig:let-machine -->
-<metadata id="m3-figure">{"name": "s11-let-machine", "source": "figs/S11/s11-let-machine.py", "function": "let_machine", "labels": ["fig:let-machine"], "sha256": "fb33528991a47d927b33af263ec68561a657e7a393d9a4b18545e82380c7a9f7"}</metadata>
+<metadata id="m3-figure">{"name": "s11-let-machine", "source": "figs/S11/s11-let-machine.py", "function": "let_machine", "labels": ["fig:let-machine"], "sha256": "ce2686ed82cc0d620a0aadcf8ec42ab51259b7cc374e80c902440833587089f9", "alt": "Two machines in a row, joined by arrows. The first box says times 3, the second says + 2. Above the arrows: n goes in, 3n passes between, 3n + 2 comes out. Below them: 5, 15 and 17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

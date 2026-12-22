@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.47pt" height="165.14pt" viewBox="0 0 347.47 165.14">
 <!-- figure s8-grw-double from figs/S8/s8-grw-sticks.py, function double; fig:grw-double -->
-<metadata id="m3-figure">{"name": "s8-grw-double", "source": "figs/S8/s8-grw-sticks.py", "function": "double", "labels": ["fig:grw-double"], "sha256": "f4c81f1987c7a13b163722ef9882425d79600f897bbb73407db23ff2104016bc"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-double", "source": "figs/S8/s8-grw-sticks.py", "function": "double", "labels": ["fig:grw-double"], "sha256": "8c754a5a8d4488869dd93e080fcf03fd650afb643b055813f561222f93fc5e73", "alt": "Top: two rows of 5 matchstick squares with a plus sign between them, and 32 at the right. Bottom: one row of 10 squares, with 31 at the right. The stick in the middle of it is dark, and an arrow points to it with the words one stick for both rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

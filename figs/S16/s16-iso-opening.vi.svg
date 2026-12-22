@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.39pt" height="139.42pt" viewBox="0 0 276.39 139.42">
 <!-- figure s16-iso-opening from figs/S16/s16-iso-figs.py, function opening; fig:iso-opening -->
-<metadata id="m3-figure">{"name": "s16-iso-opening", "source": "figs/S16/s16-iso-figs.py", "function": "opening", "labels": ["fig:iso-opening"], "sha256": "5a836462d04dc1eb2ccfc41eb5cd55a4ec79ab2406c77e1c78d4d3579436006d"}</metadata>
+<metadata id="m3-figure">{"name": "s16-iso-opening", "source": "figs/S16/s16-iso-figs.py", "function": "opening", "labels": ["fig:iso-opening"], "sha256": "70b9f42d4eefd04f903fdde1999653606886749c9a1900d9d11ac4fb039acfdf", "alt": "Một đường thẳng nằm ngang r, ghi đường sắt, có điểm S trên đó. A ở phía trên bên trái, B ở phía trên bên phải và thấp hơn. SA và SB mỗi đoạn có một gạch. Một đường nét đứt cắt đường sắt tại S, đi lên giữa A và B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.66pt" height="151.41pt" viewBox="0 0 195.66 151.41">
 <!-- figure s3-bgr-books from figs/S3/s3-bgr-books.py, function books; fig:bgr-books -->
-<metadata id="m3-figure">{"name": "s3-bgr-books", "source": "figs/S3/s3-bgr-books.py", "function": "books", "labels": ["fig:bgr-books"], "sha256": "e3f5c439831239576fe83e125bd36637164ade66295270b26341ea7b191ebf44"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-books", "source": "figs/S3/s3-bgr-books.py", "function": "books", "labels": ["fig:bgr-books"], "sha256": "6ca588b3bd60b36be02f72a9ce0d346b82047ac8c8e001fbeda6368c7f40d159", "alt": "Một biểu đồ cột có tiêu đề Sách chúng mình đã đọc, các cột của Lan, Ben và Kim từ trái sang phải. Thang chia bên trái từ 0 đến 14, bước 2, mỗi vạch có một đường kẻ ngang. Cột của Lan cao tới 12, cột của Kim tới 10, còn cột của Ben dừng ở giữa đường 6 và đường 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

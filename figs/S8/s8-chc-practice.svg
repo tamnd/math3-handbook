@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.67pt" height="133.68pt" viewBox="0 0 313.67 133.68">
 <!-- figure s8-chc-practice from figs/S8/s8-chc-dice.py, function practice; fig:chc-practice -->
-<metadata id="m3-figure">{"name": "s8-chc-practice", "source": "figs/S8/s8-chc-dice.py", "function": "practice", "labels": ["fig:chc-practice"], "sha256": "cf462268d99c40a31439447dd391b6ed57288c10c4a37ca057b0fc08b95983a2"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-practice", "source": "figs/S8/s8-chc-dice.py", "function": "practice", "labels": ["fig:chc-practice"], "sha256": "f74bc3383064fd47570f982f1068802a743d6b5ec1e7dcf75978919f577b126d", "alt": "(a) A spinner of 8 equal slices, with an arrow pointing into the green slice. Going round from the top: blue, red, blue, orange, blue, red, blue, green. (b) A bag with two rows of counters: on top 4 red and 2 blue, below 4 blue and 2 green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

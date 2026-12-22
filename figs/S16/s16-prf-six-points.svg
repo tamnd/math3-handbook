@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.07pt" height="134.43pt" viewBox="0 0 254.07 134.43">
 <!-- figure s16-prf-six-points from figs/S16/s16-prf-regions.py, function six_points; fig:prf-six-points -->
-<metadata id="m3-figure">{"name": "s16-prf-six-points", "source": "figs/S16/s16-prf-regions.py", "function": "six_points", "labels": ["fig:prf-six-points"], "sha256": "e652a618507fa2ea6ec9449a549bcfab9131c418b576abb2197d6aeed3e7eed0"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-six-points", "source": "figs/S16/s16-prf-regions.py", "function": "six_points", "labels": ["fig:prf-six-points"], "sha256": "80ed64d75dfb991d4321a25e777e3bc02d185a1f66144cd8a8dbf7884cbf26fc", "alt": "Two circles, each with 6 dots joined in pairs by lines. (a) 31 regions: the dots are unevenly spaced. (b) 30 regions: the dots are evenly spaced, and the three longest lines pass through a coloured dot at the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

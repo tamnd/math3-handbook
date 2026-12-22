@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.19pt" height="100.98pt" viewBox="0 0 371.19 100.98">
 <!-- figure s8-iro-practice from figs/S8/s8-iro-rules.py, function practice; fig:iro-practice -->
-<metadata id="m3-figure">{"name": "s8-iro-practice", "source": "figs/S8/s8-iro-rules.py", "function": "practice", "labels": ["fig:iro-practice"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-practice", "source": "figs/S8/s8-iro-rules.py", "function": "practice", "labels": ["fig:iro-practice"], "sha256": "6b98f89a225e33091b00bfe40b6cbfc6d0de1d5d63b99fc2eae1ed85850cd86b", "alt": "(a) 4 goes into a +5 machine, then a times 2 machine, and a question mark comes out. (b) A table with input 1, 2, 3, 4, 10 and output 3, 7, 11, then two empty dashed boxes under 4 and 10. (c) 4 goes through three machines, times 2, +3 and times 10, and a question mark comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

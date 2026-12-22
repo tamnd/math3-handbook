@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.32pt" height="208.37pt" viewBox="0 0 242.32 208.37">
 <!-- figure s8-pog-between from figs/S8/s8-pog-shapes.py, function between; fig:pog-between -->
-<metadata id="m3-figure">{"name": "s8-pog-between", "source": "figs/S8/s8-pog-shapes.py", "function": "between", "labels": ["fig:pog-between"], "sha256": "5cca7606838404bc33962434355373f3e3268fb9e8be975ba30e7982f71c8d68"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-between", "source": "figs/S8/s8-pog-shapes.py", "function": "between", "labels": ["fig:pog-between"], "sha256": "ff956160fc9cac4ca5b1abf2c041569e5c3b93b40da00c3ffea14ea6406df32b", "alt": "A grid 0 to 6 across and 0 to 5 up. Dot A is between 2 and 3 across, at 1 up. B is at 1 across, between 3 and 4 up. C is between 4 and 5 across and between 2 and 3 up. Dashed lines lead from A, B and C to the axes. A dashed line joins black dots at (1, 4) and (5, 4), with M on it at (3, 4)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

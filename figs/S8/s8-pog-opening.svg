@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.53pt" height="239.48pt" viewBox="0 0 260.53 239.48">
 <!-- figure s8-pog-opening from figs/S8/s8-pog-grid.py, function opening; fig:pog-opening -->
-<metadata id="m3-figure">{"name": "s8-pog-opening", "source": "figs/S8/s8-pog-grid.py", "function": "opening", "labels": ["fig:pog-opening"], "sha256": "ab46d458f683bb6fafc8d1a5686d02e3dcb5269dc708cfbda3ef0269e3e5cfc1"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-opening", "source": "figs/S8/s8-pog-grid.py", "function": "opening", "labels": ["fig:pog-opening"], "sha256": "d227c91d0a3731ec38afdcb2aea12717d6cfb59d9d1fb94656cd5016b19a8520", "alt": "A grid 0 to 7 across and 0 to 6 up. The gate is at 0, and the fence runs along the bottom. A path goes 4 across along the fence, then 3 up, to the treasure box under an apple tree. A pond is at 1 across, 5 up, and a bench at 6 across, 2 up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

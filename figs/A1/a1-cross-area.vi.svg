@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="137.62pt" height="174.96pt" viewBox="0 0 137.62 174.96">
 <!-- figure a1-cross-area from figs/A1/a1-cross-area.py, function cross_area; fig:cross-area -->
-<metadata id="m3-figure">{"name": "a1-cross-area", "source": "figs/A1/a1-cross-area.py", "function": "cross_area", "labels": ["fig:cross-area"], "sha256": "c1a349f0ae1e3b3911cc0caaf33377b675d0e5a29ce9c9826b947bb32e823aa1"}</metadata>
+<metadata id="m3-figure">{"name": "a1-cross-area", "source": "figs/A1/a1-cross-area.py", "function": "cross_area", "labels": ["fig:cross-area"], "sha256": "afebf61065714b2e7f9d7e541b41de64ff808d40a025645168793ddad435dad9", "alt": "Các trục x, y, z. Mũi tên u dọc trục x và mũi tên v trên mặt sàn tạo thành một hình bình hành tô màu ghi diện tích 3. Mũi tên tích có hướng u x v = (0, 0, 3) đi lên dọc trục z, có dấu góc vuông ở chân."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

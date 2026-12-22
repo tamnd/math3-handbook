@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.93pt" height="79.18pt" viewBox="0 0 264.93 79.18">
 <!-- figure s2-break-count-up from figs/S2/s2-break-count-up.py, function count_up; fig:break-count-up -->
-<metadata id="m3-figure">{"name": "s2-break-count-up", "source": "figs/S2/s2-break-count-up.py", "function": "count_up", "labels": ["fig:break-count-up"], "sha256": "36e883c0e2980fe85b39a474229629025dec68dc7429e720941cc3c92b0f9309"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-count-up", "source": "figs/S2/s2-break-count-up.py", "function": "count_up", "labels": ["fig:break-count-up"], "sha256": "e891d912fcd73d7541cc97afe9491f86010b8c1768a35ea79eafaf879307fba7", "alt": "An empty number line with marks at 38, 40, 60 and 62. Three hops go to the right: a small hop +2 from 38 to 40, a big hop +20 from 40 to 60, and a small hop +2 from 60 to 62."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

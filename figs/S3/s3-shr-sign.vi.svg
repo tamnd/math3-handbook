@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170.07pt" height="101.17pt" viewBox="0 0 170.07 101.17">
 <!-- figure s3-shr-sign from figs/S3/s3-shr-sign.py, function sign; fig:shr-sign -->
-<metadata id="m3-figure">{"name": "s3-shr-sign", "source": "figs/S3/s3-shr-sign.py", "function": "sign", "labels": ["fig:shr-sign"], "sha256": "f914f21dee5a83e928a8ec447b17367d4c4f02df25284f392ebb3a464c910075"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-sign", "source": "figs/S3/s3-shr-sign.py", "function": "sign", "labels": ["fig:shr-sign"], "sha256": "92afe9a22d049fa836499af713ba8e4dd18d48090b12c000382cf55c73536b8e", "alt": "3 cái đĩa xếp thành hàng, mỗi đĩa 4 quả dâu tây, xếp 2 hàng, mỗi hàng 2. Bên dưới ghi 3 đĩa, mỗi đĩa 4, dưới nữa ghi 12 chia 3 bằng 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

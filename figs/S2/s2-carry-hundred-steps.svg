@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.17pt" height="154.63pt" viewBox="0 0 312.17 154.63">
 <!-- figure s2-carry-hundred-steps from figs/S2/s2-carry-hundred-steps.py, function steps; fig:carry-hundred-steps -->
-<metadata id="m3-figure">{"name": "s2-carry-hundred-steps", "source": "figs/S2/s2-carry-hundred-steps.py", "function": "steps", "labels": ["fig:carry-hundred-steps"], "sha256": "4bc3a7d98b7c603737acbef3810a4618e9e46562656688a138753ed349318e3b"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-hundred-steps", "source": "figs/S2/s2-carry-hundred-steps.py", "function": "steps", "labels": ["fig:carry-hundred-steps"], "sha256": "5535c2d0729fefa4bb962617af39f0a0cded858f9fa6448dc05456ab264284cc", "alt": "(a) 3 flats, 12 rods and 6 small cubes, with a dashed line round 10 of the rods. (b) 4 flats, the last one white, 2 rods and 6 small cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

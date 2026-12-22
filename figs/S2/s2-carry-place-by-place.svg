@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="104.69pt" viewBox="0 0 377.34 104.69">
 <!-- figure s2-carry-place-by-place from figs/S2/s2-carry-place-by-place.py, function place_by_place; fig:carry-place-by-place -->
-<metadata id="m3-figure">{"name": "s2-carry-place-by-place", "source": "figs/S2/s2-carry-place-by-place.py", "function": "place_by_place", "labels": ["fig:carry-place-by-place"], "sha256": "f6562577a19eac4ea9c79ea8a35cfa8656d85ed884bb91a48bb41d9c3c3eb852"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-place-by-place", "source": "figs/S2/s2-carry-place-by-place.py", "function": "place_by_place", "labels": ["fig:carry-place-by-place"], "sha256": "7455832bc3e38cf40f4f27bfb5d8d60e7df1f44abab56fb1d8df6ba4725d87ea", "alt": "Three groups of blocks side by side. (a) 34: 3 rods and 4 small cubes. (b) 25: 2 rods and 5 small cubes, all white. (c) Together, 59: 5 rods and 9 small cubes, with the blocks of 25 white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

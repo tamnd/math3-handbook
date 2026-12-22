@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.3pt" height="132.83pt" viewBox="0 0 175.3 132.83">
 <!-- figure s16-cop-section from figs/S16/s16-cop-figs.py, function section; fig:cop-section -->
-<metadata id="m3-figure">{"name": "s16-cop-section", "source": "figs/S16/s16-cop-figs.py", "function": "section", "labels": ["fig:cop-section"], "sha256": "47e9f2a9e43729e18e9b7ff5d0fb3a0607945c3365c477dff0dd52ab076b4038"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-section", "source": "figs/S16/s16-cop-figs.py", "function": "section", "labels": ["fig:cop-section"], "sha256": "fdeadbc882420dddd824c8a44523e3253b4435a651f0ed30b47be63fa69e56bb", "alt": "Axes x and y. A segment rises from A(x1, y1) to B(x2, y2) through P(x, y), AP marked m and PB marked n. Dashed verticals drop from A, P and B to x1, x and x2 on the x-axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

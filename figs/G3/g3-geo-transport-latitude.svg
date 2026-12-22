@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.36pt" height="183.39pt" viewBox="0 0 354.36 183.39">
 <!-- figure g3-geo-transport-latitude from figs/G3/g3-geo-transport-latitude.py, function transport_latitude; fig:geo-transport-latitude -->
-<metadata id="m3-figure">{"name": "g3-geo-transport-latitude", "source": "figs/G3/g3-geo-transport-latitude.py", "function": "transport_latitude", "labels": ["fig:geo-transport-latitude"], "sha256": "60dca2144c6588fcf7d643fba1db3ad3614b48df7909a69865ee3d29d29d6596", "alt": "Two panels. Left: a ball with a circle of latitude in its northern half and a cone resting on the ball along that circle. Short arrows tangent to the ball sit at twelve points of the circle; they turn slowly as one goes round, so the last arrow does not match the first. Right: the cone cut open and flattened into a fan shape; on its arc the same arrows all point the same way."}</metadata>
+<metadata id="m3-figure">{"name": "g3-geo-transport-latitude", "source": "figs/G3/g3-geo-transport-latitude.py", "function": "transport_latitude", "labels": ["fig:geo-transport-latitude"], "sha256": "0ac8f8384d1bb98a5553de444b21a5869962d3d09fa45ae00982cfcb4560c3cf", "alt": "(a) A sphere with a cone resting on it along a blue circle of latitude; orange tangent arrows stand on the circle. At a black dot one orange arrow points up and left, and a teal arrow points down, nearly the opposite way. (b) The flat cone, a sector over half a disk, its angle marked 2π sin v0; all its arrows point the same way, the teal one at the right end too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -39,7 +39,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 0.27 49 L 33 49 L 33 82 L 0.27 82 Z M 0.27 49 "/>
+<path clip-rule="nonzero" d="M 0.27 49 L 33 49 L 33 81 L 0.27 81 Z M 0.27 49 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 0.27 50 L 32 50 L 32 82 L 0.27 82 Z M 0.27 50 "/>
@@ -99,7 +99,7 @@
 <path clip-rule="nonzero" d="M 0.27 71 L 24 71 L 24 97 L 0.27 97 Z M 0.27 71 "/>
 </clipPath>
 <clipPath id="clip-20">
-<path clip-rule="nonzero" d="M 310 66 L 353.45 66 L 353.45 94 L 310 94 Z M 310 66 "/>
+<path clip-rule="nonzero" d="M 310 67 L 353.45 67 L 353.45 94 L 310 94 Z M 310 67 "/>
 </clipPath>
 <clipPath id="clip-21">
 <path clip-rule="nonzero" d="M 330 70 L 353.45 70 L 353.45 95 L 330 95 Z M 330 70 "/>
@@ -136,8 +136,8 @@
 <path fill="#dfe2e6" d="M 87.42 -123.74 L 79.43 -123.96 L 78.38 -113.98 L 87.42 -113.73 Z"/>
 <path fill="#eeeff2" d="M 77.16 -93.15 L 67.18 -93.97 L 66.87 -83.79 L 76.99 -82.94 Z"/>
 <path fill="#e7e9ed" d="M 107.66 -93.97 L 97.71 -93.15 L 97.85 -82.94 L 107.97 -83.79 Z"/>
-<path fill="#e1e4e8" d="M 79.43 -123.96 L 71.69 -124.61 L 69.62 -114.69 L 78.38 -113.98 Z"/>
 <path fill="#dbdfe4" d="M 103.18 -124.61 L 95.42 -123.96 L 96.47 -113.98 L 105.23 -114.69 Z"/>
+<path fill="#e1e4e8" d="M 79.43 -123.96 L 71.69 -124.61 L 69.62 -114.69 L 78.38 -113.98 Z"/>
 <path fill="#eeeff2" d="M 97.85 -82.94 L 87.42 -82.66 L 87.42 -73.02 L 97.71 -73.31 Z"/>
 <path fill="#edeff1" d="M 87.42 -82.66 L 76.99 -82.94 L 77.16 -73.31 L 87.42 -73.02 Z"/>
 <path fill="#ecedf0" d="M 68.12 -104.37 L 59.19 -105.68 L 57.83 -95.33 L 67.18 -93.97 Z"/>

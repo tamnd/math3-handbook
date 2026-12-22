@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.85pt" height="184.25pt" viewBox="0 0 349.85 184.25">
 <!-- figure a1-singular-collapse from figs/A1/a1-singular-collapse.py, function collapse; fig:singular-collapse -->
-<metadata id="m3-figure">{"name": "a1-singular-collapse", "source": "figs/A1/a1-singular-collapse.py", "function": "collapse", "labels": ["fig:singular-collapse"], "sha256": "1e6150376bc394b55e06268e359618acdb1cf8da15391fddb402e0cc794e7f9d"}</metadata>
+<metadata id="m3-figure">{"name": "a1-singular-collapse", "source": "figs/A1/a1-singular-collapse.py", "function": "collapse", "labels": ["fig:singular-collapse"], "sha256": "7d6d7a2ab087aadb407311e5711ef959597b578a6c38c83cf24b90d2aedbcba3", "alt": "(a) Một lưới với các chấm tại (âm 2, 2), (0, 1) và (2, 0) trên một đường nét đứt ghi x + 2y = 2. (b) Một đường thẳng qua gốc tọa độ, mũi tên a1 trên đó tới (1, 2), và một chấm lớn tại (2, 4)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

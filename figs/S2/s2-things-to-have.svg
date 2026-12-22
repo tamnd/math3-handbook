@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.72pt" height="181.4pt" viewBox="0 0 376.72 181.4">
 <!-- figure s2-things-to-have from figs/S2/s2-things-to-have.py, function things; fig:things-at-hand -->
-<metadata id="m3-figure">{"name": "s2-things-to-have", "source": "figs/S2/s2-things-to-have.py", "function": "things", "labels": ["fig:things-at-hand"], "sha256": "6ee5374d2402db8e266ae1028fe8cae198378f8d942b4f7ed90c9bd54995b515"}</metadata>
+<metadata id="m3-figure">{"name": "s2-things-to-have", "source": "figs/S2/s2-things-to-have.py", "function": "things", "labels": ["fig:things-at-hand"], "sha256": "92940bbd379ff2a5d8e21531a2f67a3681dd335830670ceb4adfb1cdfa18056b", "alt": "Six things in two rows, each with its name under it. Top row: blocks, 1 flat, 3 rods and 4 small cubes; sticks, 2 bundles of ten and 3 loose sticks; a clock showing 3 o'clock. Bottom row: a ruler from 0 to 6; coins 1, 2, 5 and 10; and squared paper with 34 plus 25 equals 59 written in columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

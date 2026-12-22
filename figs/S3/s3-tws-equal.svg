@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.56pt" height="82.11pt" viewBox="0 0 346.56 82.11">
 <!-- figure s3-tws-equal from figs/S3/s3-tws-equal.py, function equal; fig:tws-equal -->
-<metadata id="m3-figure">{"name": "s3-tws-equal", "source": "figs/S3/s3-tws-equal.py", "function": "equal", "labels": ["fig:tws-equal"], "sha256": "ef7aba24cab49ea36a0a1af20b866d1cd022328ecd4f3cccab08d366cf8f36c1"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tws-equal", "source": "figs/S3/s3-tws-equal.py", "function": "equal", "labels": ["fig:tws-equal"], "sha256": "f95f757ff14cb209b35ee04e8d3639167da9694a42979acb9d031c35a9cec0dc", "alt": "(a) A bar of 4 equal parts, each marked 6, with a brace and a question mark over it. (b) A bar of 5 equal parts, each with a question mark, and a brace over it with 30 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

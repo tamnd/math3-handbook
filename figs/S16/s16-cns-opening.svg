@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.51pt" height="133.81pt" viewBox="0 0 291.51 133.81">
 <!-- figure s16-cns-opening from figs/S16/s16-cns-figs.py, function opening; fig:cns-opening -->
-<metadata id="m3-figure">{"name": "s16-cns-opening", "source": "figs/S16/s16-cns-figs.py", "function": "opening", "labels": ["fig:cns-opening"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-opening", "source": "figs/S16/s16-cns-figs.py", "function": "opening", "labels": ["fig:cns-opening"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "(a) Angle at A; an arc about A cuts the arms at B and C, small arcs cross at D, dashed AD halves the angle, an arc on each half. Label: bisect: easy. (b) Angle at O marked 60 degrees; two dashed rays end in question marks. Label: trisect: question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

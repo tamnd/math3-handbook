@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="130.97pt" height="103.32pt" viewBox="0 0 130.97 103.32">
 <!-- figure s8-mile-pie from figs/S8/s8-mile.py, function pie; fig:s8-mile-pie -->
-<metadata id="m3-figure">{"name": "s8-mile-pie", "source": "figs/S8/s8-mile.py", "function": "pie", "labels": ["fig:s8-mile-pie"], "sha256": "5ae010decf53b4bff331c7ce2a9cc737e2e0f3c60e450be7d0198043aa08a73a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mile-pie", "source": "figs/S8/s8-mile.py", "function": "pie", "labels": ["fig:s8-mile-pie"], "sha256": "d2dc386e7c99e43276596b0a54d713b58c47549f9a338e7a796144234634b023", "alt": "Một biểu đồ hình quạt tròn có bốn hình quạt, không ghi số. Bóng đá chiếm nửa bên phải. Bơi là phần tư phía dưới bên trái. Quần vợt và chạy chia đôi phần tư phía trên bên trái, mỗi môn một phần tám."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

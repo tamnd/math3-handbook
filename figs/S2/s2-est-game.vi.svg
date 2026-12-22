@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.23pt" height="100.69pt" viewBox="0 0 371.23 100.69">
 <!-- figure s2-est-game from figs/S2/s2-est-game.py, function game; fig:est-game -->
-<metadata id="m3-figure">{"name": "s2-est-game", "source": "figs/S2/s2-est-game.py", "function": "game", "labels": ["fig:est-game"], "sha256": "690a9d9a57d27e763abf91c8a8d77dbe13d6ad26fdd08849b20421c181b3d02a"}</metadata>
+<metadata id="m3-figure">{"name": "s2-est-game", "source": "figs/S2/s2-est-game.py", "function": "game", "labels": ["fig:est-game"], "sha256": "5050197a608a863c6f02b072fb3add4932c536f55fd78ba1dc49e0e8cb7aa2ca", "alt": "(a) Bốn thẻ tạo ra 46 + 38: thẻ 4 và 6, một dấu cộng, rồi thẻ 3 và 8. (b) Một tia số từ 70 đến 100 có một vạch ở mỗi đơn vị: các chấm Lan: 80 và Ben: 90 ở trên tia số, và một chấm đậm ở 84, bên dưới ghi 84."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.03pt" height="125.44pt" viewBox="0 0 232.03 125.44">
 <!-- figure s3-bgr-opening from figs/S3/s3-bgr-opening.py, function opening; fig:bgr-opening -->
-<metadata id="m3-figure">{"name": "s3-bgr-opening", "source": "figs/S3/s3-bgr-opening.py", "function": "opening", "labels": ["fig:bgr-opening"], "sha256": "64adedfc6c4c2495dbc3356f26e541b83369a07a110d11d091a7fd0ed9ea2a96"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-opening", "source": "figs/S3/s3-bgr-opening.py", "function": "opening", "labels": ["fig:bgr-opening"], "sha256": "4c4f6729b0486cca226fdbb7b853c476033d6f2b07b512721c6725572aa1e4bd", "alt": "Một biểu đồ tranh có 4 hàng, bên trái mỗi hàng là tên một loại quả, tiếp theo là một hàng quả tròn vẽ giống nhau: táo 6, chuối 9, xoài 4 và cam 7. Các quả xoài được vẽ to hơn hẳn và cách xa nhau hơn các quả khác."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

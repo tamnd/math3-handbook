@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.06pt" height="91.08pt" viewBox="0 0 242.06 91.08">
 <!-- figure s16-cns-wrong-trisection from figs/S16/s16-cns-figs.py, function wrong_trisection; fig:cns-wrong-trisection -->
-<metadata id="m3-figure">{"name": "s16-cns-wrong-trisection", "source": "figs/S16/s16-cns-figs.py", "function": "wrong_trisection", "labels": ["fig:cns-wrong-trisection"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-wrong-trisection", "source": "figs/S16/s16-cns-figs.py", "function": "wrong_trisection", "labels": ["fig:cns-wrong-trisection"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "A wide triangle ABC, A at the top, BC at the bottom. D and E split BC into three parts with one tick each, and AD and AE are drawn. The angles at A are marked 30, 60 and 30 degrees, left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

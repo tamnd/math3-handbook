@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="190.55pt" viewBox="0 0 378.07 190.55">
 <!-- figure a1-composition from figs/A1/a1-composition.py, function composition; fig:composition -->
-<metadata id="m3-figure">{"name": "a1-composition", "source": "figs/A1/a1-composition.py", "function": "composition", "labels": ["fig:composition"], "sha256": "fbe6ba3d612c2da54cadd8eced51a9cd9d5700ff27b45116947695617d2ee7d8"}</metadata>
+<metadata id="m3-figure">{"name": "a1-composition", "source": "figs/A1/a1-composition.py", "function": "composition", "labels": ["fig:composition"], "sha256": "349eb2551c2ee5e14a5dd092c6f5a899a220e9a0b0d08814fb5c661a959aedd6", "alt": "Sáu lưới có trục, mỗi lưới có một ngôi nhà tô màu có cửa. (a) và (d) cho ngôi nhà đứng thẳng; ở các hình còn lại, hình của bước trước vẽ nét đứt. (b) Ngôi nhà nằm nghiêng, mái quay sang trái. (c) Hình đó bị trượt, phần trên bị đẩy sang phải. (e) Ngôi nhà đứng thẳng bị trượt sang phải. (f) Nó ngả lên phía trên bên trái."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

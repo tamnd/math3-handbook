@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.97pt" height="125.26pt" viewBox="0 0 372.97 125.26">
 <!-- figure s8-front-three from figs/S8/s8-front-three.py, function front_three; fig:s8-front-three -->
-<metadata id="m3-figure">{"name": "s8-front-three", "source": "figs/S8/s8-front-three.py", "function": "front_three", "labels": ["fig:s8-front-three"], "sha256": "68dcae2fafcd3b4bca3d2c482649b80d12c066af7842b16ee0882fd72fc71b70"}</metadata>
+<metadata id="m3-figure">{"name": "s8-front-three", "source": "figs/S8/s8-front-three.py", "function": "front_three", "labels": ["fig:s8-front-three"], "sha256": "118fffc1cf2109da6a145d3b0ba8bad627f502c9b892a2ec75d41ea81513dbd9", "alt": "(a) The pattern: step 1, step 2 and step 3, rows of 1, 2 and 3 squares of matchsticks. (b) The table: step 1, 2, 3, 4 above sticks 4, 7, 10, 13. (c) The points: a grid 0 to 5 across and 0 to 16 up, with dots at 4, 7, 10 and 13 above 1 to 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

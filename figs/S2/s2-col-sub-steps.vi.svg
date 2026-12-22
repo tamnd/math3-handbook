@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.71pt" height="122.53pt" viewBox="0 0 319.71 122.53">
 <!-- figure s2-col-sub-steps from figs/S2/s2-col-sub-steps.py, function steps; fig:col-sub-steps -->
-<metadata id="m3-figure">{"name": "s2-col-sub-steps", "source": "figs/S2/s2-col-sub-steps.py", "function": "steps", "labels": ["fig:col-sub-steps"], "sha256": "974f21d5dedfc874cec6d0672192f8734daacff1ed88a44297ba9ebc36cd1aaa"}</metadata>
+<metadata id="m3-figure">{"name": "s2-col-sub-steps", "source": "figs/S2/s2-col-sub-steps.py", "function": "steps", "labels": ["fig:col-sub-steps"], "sha256": "dd60eae6239b5438f6bab22f9f67e969a2856f93c0cf4f750f8d71b472419794", "alt": "724 trừ 358 theo cột, viết ba lần cạnh nhau, mỗi lần một cột được tô màu. (a) Tô cột đơn vị: số 2 bị gạch thành 1, số 4 bị gạch thành 14, kết quả mới có 6. (b) Tô cột chục: số 7 bị gạch thành 6, hàng chục bây giờ ghi 11, kết quả có 66. (c) Tô cột trăm: kết quả đầy đủ là 366."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,7 +87,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 277 8 L 318.95 8 L 318.95 56 L 277 56 Z M 277 8 "/>
+<path clip-rule="nonzero" d="M 278 8 L 318.95 8 L 318.95 56 L 278 56 Z M 278 8 "/>
 </clipPath>
 </defs>
 <path fill="#eddfef" d="M 63.79 102.01 L 86.52 102.01 L 86.52 3.82 L 63.79 3.82 Z M 63.79 102.01 "/>

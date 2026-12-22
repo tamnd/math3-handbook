@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.84pt" height="136pt" viewBox="0 0 197.84 136">
 <!-- figure s8-fsh-gaps from figs/S8/s8-fsh-level.py, function gaps; fig:fsh-gaps -->
-<metadata id="m3-figure">{"name": "s8-fsh-gaps", "source": "figs/S8/s8-fsh-level.py", "function": "gaps", "labels": ["fig:fsh-gaps"], "sha256": "e5ec21b0140413245455c7b25087c353bea4226e68078eff90864c190f0546ab"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-gaps", "source": "figs/S8/s8-fsh-level.py", "function": "gaps", "labels": ["fig:fsh-gaps"], "sha256": "c64066aa5219bf54a835437c98ae461992427f339e3f2911656349b284de0311", "alt": "Four towers of cubes, Kim 7, Ben 3, Mai 6 and Sam 4, with a dashed line labelled mean 5 across them. Above the line, Kim has 2 cubes marked +2 and Mai 1 cube marked +1. Below it, Ben has 2 dashed empty places marked minus 2 and Sam 1 marked minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="64.67pt" viewBox="0 0 377.67 64.67">
 <!-- figure s2-head-open-line from figs/S2/s2-head-open-line.py, function openline; fig:head-open-line -->
-<metadata id="m3-figure">{"name": "s2-head-open-line", "source": "figs/S2/s2-head-open-line.py", "function": "openline", "labels": ["fig:head-open-line"], "sha256": "bbddc9357fe131251ee4dad0b9565b0afb6f5c6545f686c17891705b7c324250"}</metadata>
+<metadata id="m3-figure">{"name": "s2-head-open-line", "source": "figs/S2/s2-head-open-line.py", "function": "openline", "labels": ["fig:head-open-line"], "sha256": "461ae17cf75d5256d5a8601c9015a86dfa901804bc3475dcbe3edc829ebbd1bc", "alt": "An empty number line with marks at 46, 66, 70 and 73. Three hops go to the right: a big hop +20 from 46 to 66, a hop +4 from 66 to 70, and a hop +3 from 70 to 73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

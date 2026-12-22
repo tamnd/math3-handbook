@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.63pt" height="96.94pt" viewBox="0 0 183.63 96.94">
 <!-- figure s16-cgr-ssa from figs/S16/s16-cgr-tests.py, function ssa; fig:cgr-ssa -->
-<metadata id="m3-figure">{"name": "s16-cgr-ssa", "source": "figs/S16/s16-cgr-tests.py", "function": "ssa", "labels": ["fig:cgr-ssa"], "sha256": "94c152ef3882b5e826dff85c964153910ad8e24ee3925f960540e1a399715d2f"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-ssa", "source": "figs/S16/s16-cgr-tests.py", "function": "ssa", "labels": ["fig:cgr-ssa"], "sha256": "88bf8b4adf787e4f48347dd424f4053592b74c20c35ca5364da76614228535bb", "alt": "The shaded triangle ABC, base AC horizontal, B at the top right, an arc at A. BC' runs to C' between A and C; BC' and BC have one tick each. A dashed arc about B passes through C' and C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

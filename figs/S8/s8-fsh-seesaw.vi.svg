@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="77.37pt" viewBox="0 0 377.76 77.37">
 <!-- figure s8-fsh-seesaw from figs/S8/s8-fsh-level.py, function board; fig:fsh-seesaw -->
-<metadata id="m3-figure">{"name": "s8-fsh-seesaw", "source": "figs/S8/s8-fsh-level.py", "function": "board", "labels": ["fig:fsh-seesaw"], "sha256": "e5ec21b0140413245455c7b25087c353bea4226e68078eff90864c190f0546ab"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-seesaw", "source": "figs/S8/s8-fsh-level.py", "function": "board", "labels": ["fig:fsh-seesaw"], "sha256": "c64066aa5219bf54a835437c98ae461992427f339e3f2911656349b284de0311", "alt": "Một cái thước dài có vạch từ 0 đến 10. Bốn quả cân hình vuông giống nhau đặt trên thước, ở trên các số 3, 4, 6 và 7. Dưới thước, một cái nêm hình tam giác đỡ thước ở số 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

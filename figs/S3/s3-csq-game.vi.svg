@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.14pt" height="168.94pt" viewBox="0 0 236.14 168.94">
 <!-- figure s3-csq-game from figs/S3/s3-csq-game.py, function game; fig:csq-game -->
-<metadata id="m3-figure">{"name": "s3-csq-game", "source": "figs/S3/s3-csq-game.py", "function": "game", "labels": ["fig:csq-game"], "sha256": "67f557b7146517484e0b9417607362e8f36992956caee55b37915aaef14bcc5f"}</metadata>
+<metadata id="m3-figure">{"name": "s3-csq-game", "source": "figs/S3/s3-csq-game.py", "function": "game", "labels": ["fig:csq-game"], "sha256": "aced61f875337754d212e3d0487d171549b76b62e0297a8e41ee1fd92dd1d34b", "alt": "Một lưới 10 nhân 10 ô vuông có bốn hình chữ nhật, diện tích mỗi hình ghi trên một nhãn trắng; chú thích bên phải: màu sẫm là Lan, màu nhạt là Ben. Màu sẫm: 3 hàng, mỗi hàng 4 ở góc trên bên trái, nhãn 12, và 2 hàng, mỗi hàng 5 ở phía dưới bên trái, nhãn 10. Màu nhạt: một cột 6 ô ở mép phải, nhãn 6, và một hình vuông 4 nhân 4 gần giữa, nhãn 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

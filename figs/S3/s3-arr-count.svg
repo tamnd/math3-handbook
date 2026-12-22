@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.52pt" height="133.73pt" viewBox="0 0 361.52 133.73">
 <!-- figure s3-arr-count from figs/S3/s3-arr-count.py, function count; fig:arr-count -->
-<metadata id="m3-figure">{"name": "s3-arr-count", "source": "figs/S3/s3-arr-count.py", "function": "count", "labels": ["fig:arr-count"], "sha256": "1267677d556c5938c75afb31956c35435d8218557e8a1a98b9b92d150b0fa207"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-count", "source": "figs/S3/s3-arr-count.py", "function": "count", "labels": ["fig:arr-count"], "sha256": "4d5e235f1d8cfa1aa4f7b05b409aeedd9674a4898c6ce02368910dbc1706b891", "alt": "The same array of 3 rows of 5 counters, drawn twice. (a) by rows: a ring round each row, with 5, 10 and 15 at the right of the rows. (b) by columns: a ring round each of the 5 columns, with 3, 6, 9, 12 and 15 under them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

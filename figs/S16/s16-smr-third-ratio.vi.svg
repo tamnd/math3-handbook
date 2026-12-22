@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="135.19pt" height="103.87pt" viewBox="0 0 135.19 103.87">
 <!-- figure s16-smr-third-ratio from figs/S16/s16-smr-intercept.py, function third_ratio; fig:smr-third-ratio -->
-<metadata id="m3-figure">{"name": "s16-smr-third-ratio", "source": "figs/S16/s16-smr-intercept.py", "function": "third_ratio", "labels": ["fig:smr-third-ratio"], "sha256": "8d7ed56c315517426bfa39d1ec884b28dbac10d652afd313f2c979ff638778b0"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-third-ratio", "source": "figs/S16/s16-smr-intercept.py", "function": "third_ratio", "labels": ["fig:smr-third-ratio"], "sha256": "5550696d111cf165e79f7198cefd97a691de77881bcfeac318aa3b873320fd17", "alt": "Tam giác ABC, A ở trên, B ở dưới bên trái, C ở dưới bên phải. D nằm trên AB, E trên AC và F trên BC. Các đoạn thẳng nối D với E, nằm ngang như BC, và E với F, nghiêng cùng hướng với AB."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

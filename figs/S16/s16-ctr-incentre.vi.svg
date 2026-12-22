@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.35pt" height="129.05pt" viewBox="0 0 184.35 129.05">
 <!-- figure s16-ctr-incentre from figs/S16/s16-ctr-figs.py, function incentre_fig; fig:ctr-incentre -->
-<metadata id="m3-figure">{"name": "s16-ctr-incentre", "source": "figs/S16/s16-ctr-figs.py", "function": "incentre_fig", "labels": ["fig:ctr-incentre"], "sha256": "a4401d1200c7f00ff2a3d3ced298990e00f14d4447df5d4b838368deaee7fc47"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-incentre", "source": "figs/S16/s16-ctr-figs.py", "function": "incentre_fig", "labels": ["fig:ctr-incentre"], "sha256": "6c549e8c61901fd831a32590749fa6ab8899282f13665753747699f89e959dfb", "alt": "Tam giác ABC; các tia phân giác nét đứt cùng đi qua I, có cung đánh dấu hai nửa bằng nhau tại B và C. Các đoạn từ I vuông góc với BC tại X, CA tại Y và AB tại Z; đường tròn tâm I đi qua ba điểm đó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

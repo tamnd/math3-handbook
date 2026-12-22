@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="104.17pt" height="104.17pt" viewBox="0 0 104.17 104.17">
 <!-- figure s16-prf-converse from figs/S16/s16-prf-logic.py, function converse; fig:prf-converse -->
-<metadata id="m3-figure">{"name": "s16-prf-converse", "source": "figs/S16/s16-prf-logic.py", "function": "converse", "labels": ["fig:prf-converse"], "sha256": "6563e660ebf99d5f7d38542729035e84ba535c296d46c53f9a52775bb371745a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-converse", "source": "figs/S16/s16-prf-logic.py", "function": "converse", "labels": ["fig:prf-converse"], "sha256": "b95d69b04bbb0e3697235dffa614363fca3417cfda6a0c953c912a9eb0327030", "alt": "Một hình tròn lớn được tô màu, ghi hình chữ nhật. Bên trong, lệch về bên phải, là một hình tròn nhỏ hơn ghi hình vuông, không tô màu. Một chấm R nằm trong hình tròn lớn, ở ngoài hình tròn nhỏ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

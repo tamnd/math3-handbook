@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="131.45pt" viewBox="0 0 377.74 131.45">
 <!-- figure s8-chc-spinners from figs/S8/s8-chc-chance.py, function spinners; fig:chc-spinners -->
-<metadata id="m3-figure">{"name": "s8-chc-spinners", "source": "figs/S8/s8-chc-chance.py", "function": "spinners", "labels": ["fig:chc-spinners"], "sha256": "47c8bbf430a80eb79685098273ea520ec3579b35d3446b6f95fd7e5369b7a426"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-spinners", "source": "figs/S8/s8-chc-chance.py", "function": "spinners", "labels": ["fig:chc-spinners"], "sha256": "cf9a6d8c99dae7b00718caa20987bef4c2d03b6e1152ee13799b9a9d83b06db6", "alt": "Three round spinners side by side, each with an arrow from the centre. (a) Cut in half: one half blue, the other red. (b) Cut into 4 quarters: 1 blue and 3 red. (c) Cut into 6 equal slices: 2 blue, 3 red and 1 orange."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

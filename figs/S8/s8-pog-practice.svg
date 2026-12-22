@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.7pt" height="208.41pt" viewBox="0 0 266.7 208.41">
 <!-- figure s8-pog-practice from figs/S8/s8-pog-shapes.py, function practice; fig:pog-practice -->
-<metadata id="m3-figure">{"name": "s8-pog-practice", "source": "figs/S8/s8-pog-shapes.py", "function": "practice", "labels": ["fig:pog-practice"], "sha256": "5cca7606838404bc33962434355373f3e3268fb9e8be975ba30e7982f71c8d68"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-practice", "source": "figs/S8/s8-pog-shapes.py", "function": "practice", "labels": ["fig:pog-practice"], "sha256": "ff956160fc9cac4ca5b1abf2c041569e5c3b93b40da00c3ffea14ea6406df32b", "alt": "A grid 0 to 8 across and 0 to 6 up with six lettered dots. A is at 2 across, 5 up. B is at 5 across, 2 up. C is on the up axis at 4. D is on the bottom axis at 6. E is halfway between 3 and 4 across, at 3 up. F is at 7 across, 6 up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

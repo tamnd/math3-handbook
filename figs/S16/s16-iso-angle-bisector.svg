@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.37pt" height="136.43pt" viewBox="0 0 182.37 136.43">
 <!-- figure s16-iso-angle-bisector from figs/S16/s16-iso-figs.py, function angle_bisector; fig:iso-angle-bisector -->
-<metadata id="m3-figure">{"name": "s16-iso-angle-bisector", "source": "figs/S16/s16-iso-figs.py", "function": "angle_bisector", "labels": ["fig:iso-angle-bisector"], "sha256": "5a836462d04dc1eb2ccfc41eb5cd55a4ec79ab2406c77e1c78d4d3579436006d"}</metadata>
+<metadata id="m3-figure">{"name": "s16-iso-angle-bisector", "source": "figs/S16/s16-iso-figs.py", "function": "angle_bisector", "labels": ["fig:iso-angle-bisector"], "sha256": "70b9f42d4eefd04f903fdde1999653606886749c9a1900d9d11ac4fb039acfdf", "alt": "An angle at O, bottom left, between ray OA to the right and ray OB up to the right. Ray OD runs between them, with matching arcs on its two sides at O. From P on OD, segments go to F on OA and G on OB, each with one tick and a right-angle mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

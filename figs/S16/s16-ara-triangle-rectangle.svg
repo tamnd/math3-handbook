@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.52pt" height="108.41pt" viewBox="0 0 291.52 108.41">
 <!-- figure s16-ara-triangle-rectangle from figs/S16/s16-ara-bolyai.py, function triangle_rectangle; fig:ara-triangle-rectangle -->
-<metadata id="m3-figure">{"name": "s16-ara-triangle-rectangle", "source": "figs/S16/s16-ara-bolyai.py", "function": "triangle_rectangle", "labels": ["fig:ara-triangle-rectangle"], "sha256": "97f3f26cc9b654c7b87eecb65862a33a3770eb1836433c7301e8737cddb91f6a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-triangle-rectangle", "source": "figs/S16/s16-ara-bolyai.py", "function": "triangle_rectangle", "labels": ["fig:ara-triangle-rectangle"], "sha256": "456ad939a2115ea80751d1aa2204b7d67dcc5ea3a2245b137a897a43643bb1d9", "alt": "(a) The triangle ABC, cut by MN and by CP, perpendicular to MN at P, into three shaded pieces. (b) The rectangle ABN'M', with M and N on its top side and right angles marked at M' and N'. A dotted outline shows the old top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

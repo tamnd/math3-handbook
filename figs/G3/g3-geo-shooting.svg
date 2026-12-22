@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.88pt" height="162.03pt" viewBox="0 0 360.88 162.03">
 <!-- figure g3-geo-shooting from figs/G3/g3-geo-shooting.py, function shooting; fig:geo-shooting -->
-<metadata id="m3-figure">{"name": "g3-geo-shooting", "source": "figs/G3/g3-geo-shooting.py", "function": "shooting", "labels": ["fig:geo-shooting"], "sha256": "3fb9409e9d7d4a1c1885a6be45c4058727a5b5722e50f5eae6e34fe8285b35d9", "alt": "Two panels. Left: a doughnut-shaped surface with two marked points and several grey curves that start at the first point and miss the second; one coloured curve runs from the first point to the second. Right: a graph of the miss against the step number, falling slowly at first and then very fast, from about 1 to below one part in a million million."}</metadata>
+<metadata id="m3-figure">{"name": "g3-geo-shooting", "source": "figs/G3/g3-geo-shooting.py", "function": "shooting", "labels": ["fig:geo-shooting"], "sha256": "c1e87e79b8d99ecc094fa3bc6d12a33eef431c038318462723dbeca98060f748", "alt": "(a) A torus with dots p and q; grey trial curves, some dashed, leave p, a few winding round the tube, and a bold one reaches q. (b) The miss on a log scale with ticks 1, 10 to the minus 4, minus 8 and minus 12, against step 0 to 7: near 1 for steps 0 to 3, with a bump at step 1, then falling ever faster to about 10 to the minus 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -2332,7 +2332,7 @@
 </g>
 </g>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 256.08 -18.46 L 270.49 -13.77 L 284.89 -20.58 L 299.29 -21.32 L 313.69 -28.18 L 328.09 -39.77 L 342.49 -62.79 L 356.86 -105.45 " transform="matrix(0.994, 0, 0, -0.994, -5.584, 2.229)"/>
+<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 256.08 -18.46 L 270.49 -13.77 L 284.89 -20.58 L 299.29 -21.32 L 313.69 -28.18 L 328.09 -39.77 L 342.49 -62.79 L 356.86 -106.13 " transform="matrix(0.994, 0, 0, -0.994, -5.584, 2.229)"/>
 </g>
 <g fill="#1d4ed8">
 <path d="M 250.36 20.57 C 250.36 19.81 249.74 19.19 248.98 19.19 C 248.21 19.19 247.59 19.81 247.59 20.57 C 247.59 21.34 248.21 21.96 248.98 21.96 C 249.74 21.96 250.36 21.34 250.36 20.57 Z"/>
@@ -2342,7 +2342,7 @@
 <path d="M 307.62 30.24 C 307.62 29.47 307 28.85 306.23 28.85 C 305.47 28.85 304.85 29.47 304.85 30.24 C 304.85 31 305.47 31.62 306.23 31.62 C 307 31.62 307.62 31 307.62 30.24 Z"/>
 <path d="M 321.94 41.76 C 321.94 41 321.32 40.38 320.55 40.38 C 319.79 40.38 319.16 41 319.16 41.76 C 319.16 42.53 319.79 43.15 320.55 43.15 C 321.32 43.15 321.94 42.53 321.94 41.76 Z"/>
 <path d="M 336.25 64.64 C 336.25 63.88 335.63 63.26 334.86 63.26 C 334.1 63.26 333.48 63.88 333.48 64.64 C 333.48 65.41 334.1 66.03 334.86 66.03 C 335.63 66.03 336.25 65.41 336.25 64.64 Z"/>
-<path d="M 350.54 107.05 C 350.54 106.29 349.91 105.66 349.15 105.66 C 348.38 105.66 347.76 106.29 347.76 107.05 C 347.76 107.82 348.38 108.44 349.15 108.44 C 349.91 108.44 350.54 107.82 350.54 107.05 Z"/>
+<path d="M 350.54 107.73 C 350.54 106.96 349.91 106.34 349.15 106.34 C 348.38 106.34 347.76 106.96 347.76 107.73 C 347.76 108.49 348.38 109.11 349.15 109.11 C 349.91 109.11 350.54 108.49 350.54 107.73 Z"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="247.135" y="127.009"/>

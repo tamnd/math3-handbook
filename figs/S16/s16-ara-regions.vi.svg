@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.68pt" height="97.83pt" viewBox="0 0 260.68 97.83">
 <!-- figure s16-ara-regions from figs/S16/s16-ara-basics.py, function regions; fig:ara-regions -->
-<metadata id="m3-figure">{"name": "s16-ara-regions", "source": "figs/S16/s16-ara-basics.py", "function": "regions", "labels": ["fig:ara-regions"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-regions", "source": "figs/S16/s16-ara-basics.py", "function": "regions", "labels": ["fig:ara-regions"], "sha256": "02b9227f5cbe555417e830e48a9b99dabfda2b5e5b31c6e2ea76bba63b89e1dd", "alt": "Một miền sáu cạnh có chỗ lõm ở trên, vẽ hai lần. (a) Các đường cắt từ góc dưới bên trái đến đỉnh nhọn và chỗ lõm, và từ chỗ lõm đến góc dưới bên phải và một điểm trên đáy. (b) Các đường cắt từ chỗ lõm đến góc trên bên trái, góc dưới bên trái và góc dưới bên phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

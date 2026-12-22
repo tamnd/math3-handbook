@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.05pt" height="122.52pt" viewBox="0 0 374.05 122.52">
 <!-- figure a1-linearity-in-a-row from figs/A1/a1-linearity-in-a-row.py, function linearity; fig:linearity-in-a-row -->
-<metadata id="m3-figure">{"name": "a1-linearity-in-a-row", "source": "figs/A1/a1-linearity-in-a-row.py", "function": "linearity", "labels": ["fig:linearity-in-a-row"], "sha256": "54310cce50ebcc57fd3d762c43bae8e5d1ac9665dfec0df6c40f8faf6f55e4f0"}</metadata>
+<metadata id="m3-figure">{"name": "a1-linearity-in-a-row", "source": "figs/A1/a1-linearity-in-a-row.py", "function": "linearity", "labels": ["fig:linearity-in-a-row"], "sha256": "8cd1f21c29fd7a540fa848e68fd00508e392b65ec52c6581b02ba947f416ed61", "alt": "(a) Arrow u on a base line, v from its start, w from the tip of v. A grey parallelogram on u, v is marked 3; a tinted one on u, w above it, 4.5. A side scale shows heights 1 and 1.5. (b) One parallelogram on u and v + w, marked 7.5, same scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

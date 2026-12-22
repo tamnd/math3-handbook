@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.91pt" height="108.38pt" viewBox="0 0 246.91 108.38">
 <!-- figure s16-cgr-base-angles from figs/S16/s16-cgr-proofs.py, function base_angles; fig:cgr-base-angles -->
-<metadata id="m3-figure">{"name": "s16-cgr-base-angles", "source": "figs/S16/s16-cgr-proofs.py", "function": "base_angles", "labels": ["fig:cgr-base-angles"], "sha256": "70561c0e6057a5f401630d4f7db4e32c6a60c24b8f4176a3ee447293e7e4e5cc"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-base-angles", "source": "figs/S16/s16-cgr-proofs.py", "function": "base_angles", "labels": ["fig:cgr-base-angles"], "sha256": "13c88f5c16d98e34af28d8f09f160fb9a08ed8f76f24d9fc2ed60a964761c561", "alt": "Cùng một tam giác vẽ hai lần, A ở trên, mỗi cạnh bên có một vạch và mỗi góc ở đáy có một cung. (a) B ở dưới bên trái, C ở dưới bên phải. (b) C bên trái, B bên phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

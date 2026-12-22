@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.46pt" height="162.62pt" viewBox="0 0 354.46 162.62">
 <!-- figure a1-not-linear from figs/A1/a1-not-linear.py, function not_linear; fig:not-linear -->
-<metadata id="m3-figure">{"name": "a1-not-linear", "source": "figs/A1/a1-not-linear.py", "function": "not_linear", "labels": ["fig:not-linear"], "sha256": "49b31dfcc56f0480259367468802531f9965ce491a246ec124232b808f3219ec"}</metadata>
+<metadata id="m3-figure">{"name": "a1-not-linear", "source": "figs/A1/a1-not-linear.py", "function": "not_linear", "labels": ["fig:not-linear"], "sha256": "5a81b2627dd7b077d2403ac083d8e11aaeb0a64840725ddb78fd206d46a0ee26", "alt": "A grey square grid lies behind both panels. (a) v to v + (1, 0.5): a square grid, shifted; an open circle at the origin, a dot at (1, 0.5). (b) (x, y) to (x, y + x squared over 4): the vertical lines stay, the horizontal lines become upward parabolas; a dot at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

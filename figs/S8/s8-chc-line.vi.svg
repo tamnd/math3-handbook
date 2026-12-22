@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.45pt" height="38.95pt" viewBox="0 0 374.45 38.95">
 <!-- figure s8-chc-line from figs/S8/s8-chc-chance.py, function chance_line; fig:chc-line -->
-<metadata id="m3-figure">{"name": "s8-chc-line", "source": "figs/S8/s8-chc-chance.py", "function": "chance_line", "labels": ["fig:chc-line"], "sha256": "47c8bbf430a80eb79685098273ea520ec3579b35d3446b6f95fd7e5369b7a426"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-line", "source": "figs/S8/s8-chc-chance.py", "function": "chance_line", "labels": ["fig:chc-line"], "sha256": "cf9a6d8c99dae7b00718caa20987bef4c2d03b6e1152ee13799b9a9d83b06db6", "alt": "Một đường thẳng từ không thể ở đầu bên trái đến chắc chắn ở đầu bên phải, ở giữa có các vạch ít khả năng, khả năng ngang bằng và nhiều khả năng. Năm chấm có ghi chữ ở trên: A ở không thể, B ở trước ít khả năng, C ở khả năng ngang bằng, D ngay sau nhiều khả năng và E ở chắc chắn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

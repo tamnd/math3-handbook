@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.3pt" height="189.4pt" viewBox="0 0 212.3 189.4">
 <!-- figure s8-pog-across from figs/S8/s8-pog-grid.py, function across; fig:pog-across -->
-<metadata id="m3-figure">{"name": "s8-pog-across", "source": "figs/S8/s8-pog-grid.py", "function": "across", "labels": ["fig:pog-across"], "sha256": "ab46d458f683bb6fafc8d1a5686d02e3dcb5269dc708cfbda3ef0269e3e5cfc1"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-across", "source": "figs/S8/s8-pog-grid.py", "function": "across", "labels": ["fig:pog-across"], "sha256": "d227c91d0a3731ec38afdcb2aea12717d6cfb59d9d1fb94656cd5016b19a8520", "alt": "Một lưới ô vuông, ngang từ 0 đến 5 và lên từ 0 đến 4, số 0 ở góc ghi gốc tọa độ. Một mũi tên ghi ngang 3 chạy dọc phía dưới từ 0 đến 3, rồi một mũi tên ghi lên 2 đi từ đó tới một chấm ghi (3, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

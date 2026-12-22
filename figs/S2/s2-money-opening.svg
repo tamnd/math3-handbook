@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="57.58pt" viewBox="0 0 377.76 57.58">
 <!-- figure s2-money-opening from figs/S2/s2-money-opening.py, function opening; fig:money-opening -->
-<metadata id="m3-figure">{"name": "s2-money-opening", "source": "figs/S2/s2-money-opening.py", "function": "opening", "labels": ["fig:money-opening"], "sha256": "5cb76e896765a8f686f06d353a5da2cd1a706c46cfa92728aa32dd390c9f00ce"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-opening", "source": "figs/S2/s2-money-opening.py", "function": "opening", "labels": ["fig:money-opening"], "sha256": "fd5522fdafdb2598e3dce3b8ab4abfb8d2ec4bbbb3aebd58cc7c5aa7602e0716", "alt": "On the left, Ben's coins in a row: 10, 10, 5, 5, 2, 2 and 1. On the right, the toy car with a price tag of 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

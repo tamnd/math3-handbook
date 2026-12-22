@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.8pt" height="103.17pt" viewBox="0 0 290.8 103.17">
 <!-- figure s2-ten-rods-flat from figs/S2/s2-ten-rods-flat.py, function ten_rods; fig:ten-rods-flat -->
-<metadata id="m3-figure">{"name": "s2-ten-rods-flat", "source": "figs/S2/s2-ten-rods-flat.py", "function": "ten_rods", "labels": ["fig:ten-rods-flat"], "sha256": "b819ef734d2c0328598d05023f0e3c09c2a2dd7d98e203b8a3f4da7533564774"}</metadata>
+<metadata id="m3-figure">{"name": "s2-ten-rods-flat", "source": "figs/S2/s2-ten-rods-flat.py", "function": "ten_rods", "labels": ["fig:ten-rods-flat"], "sha256": "314e7a30832fd3fb8c8176b0fa74604ce6a082a0c0ba2dd337436c001eb95fe8", "alt": "(a) Mười chục: 10 thanh đứng cạnh nhau, có khoảng trống ở giữa. (b) Một trăm: cũng 10 thanh đó đặt sát nhau, tạo thành một tấm vuông."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

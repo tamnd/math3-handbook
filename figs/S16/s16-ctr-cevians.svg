@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.81pt" height="104.02pt" viewBox="0 0 157.81 104.02">
 <!-- figure s16-ctr-cevians from figs/S16/s16-ctr-figs.py, function cevians; fig:ctr-cevians -->
-<metadata id="m3-figure">{"name": "s16-ctr-cevians", "source": "figs/S16/s16-ctr-figs.py", "function": "cevians", "labels": ["fig:ctr-cevians"], "sha256": "a4401d1200c7f00ff2a3d3ced298990e00f14d4447df5d4b838368deaee7fc47"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-cevians", "source": "figs/S16/s16-ctr-figs.py", "function": "cevians", "labels": ["fig:ctr-cevians"], "sha256": "6c549e8c61901fd831a32590749fa6ab8899282f13665753747699f89e959dfb", "alt": "The triangle ABC with A at the top, B at the bottom left and C at the bottom right. The point D is on AC and E is on AB. The segments BD and CE, drawn in two colours, cross at I inside the triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

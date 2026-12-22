@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.63pt" height="112.43pt" viewBox="0 0 300.63 112.43">
 <!-- figure s2-carry-practice from figs/S2/s2-carry-practice.py, function practice; fig:carry-practice -->
-<metadata id="m3-figure">{"name": "s2-carry-practice", "source": "figs/S2/s2-carry-practice.py", "function": "practice", "labels": ["fig:carry-practice"], "sha256": "86bd3c7eb7418f22857fc40339bece37f9783370ead7aac1153c2f473f3481e2"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-practice", "source": "figs/S2/s2-carry-practice.py", "function": "practice", "labels": ["fig:carry-practice"], "sha256": "670f20e37e6fa6dca3f919c51404a85dbd9743d85ac0072251d8e53a5de47cd3", "alt": "Three sums in columns, side by side. (a) 56 plus 37, with 813 under the line. (b) 148 plus 235, with 373 under the line. (c) 264 plus 158, with a small carried 1 over the hundreds and over the tens, and 422 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

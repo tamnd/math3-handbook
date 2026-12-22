@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.1pt" height="144.03pt" viewBox="0 0 305.1 144.03">
 <!-- figure s3-trn-practice from figs/S3/s3-trn-practice.py, function practice; fig:trn-practice -->
-<metadata id="m3-figure">{"name": "s3-trn-practice", "source": "figs/S3/s3-trn-practice.py", "function": "practice", "labels": ["fig:trn-practice"], "sha256": "75498db428cf8f39a5df4e63b0b4746a30f6a027ddd10339fe2299ce8460fd17"}</metadata>
+<metadata id="m3-figure">{"name": "s3-trn-practice", "source": "figs/S3/s3-trn-practice.py", "function": "practice", "labels": ["fig:trn-practice"], "sha256": "bb0b138d0107a37b903e2072aa1858b6d522958088a3dc19d809b0b91283b056", "alt": "Four arrays of counters in frames, in two rows of panels. (a) top left: 2 rows of 8. (b) top right: 4 rows of 5. (c) bottom left: 3 rows of 6. (d) bottom right: 1 row of 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

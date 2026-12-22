@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.12pt" height="208.37pt" viewBox="0 0 207.12 208.37">
 <!-- figure s8-pog-swap from figs/S8/s8-pog-grid.py, function swap; fig:pog-swap -->
-<metadata id="m3-figure">{"name": "s8-pog-swap", "source": "figs/S8/s8-pog-grid.py", "function": "swap", "labels": ["fig:pog-swap"], "sha256": "ab46d458f683bb6fafc8d1a5686d02e3dcb5269dc708cfbda3ef0269e3e5cfc1"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-swap", "source": "figs/S8/s8-pog-grid.py", "function": "swap", "labels": ["fig:pog-swap"], "sha256": "d227c91d0a3731ec38afdcb2aea12717d6cfb59d9d1fb94656cd5016b19a8520", "alt": "Một lưới ô vuông, ngang từ 0 đến 5 và lên từ 0 đến 5. Một đường đi màu tím đi ngang 1, rồi lên 4, tới điểm (1, 4). Một đường đi màu xám đi ngang 4, rồi lên 1, tới điểm (4, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

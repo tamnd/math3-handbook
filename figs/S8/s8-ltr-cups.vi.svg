@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.99pt" height="45.83pt" viewBox="0 0 371.99 45.83">
 <!-- figure s8-ltr-cups from figs/S8/s8-ltr-letter.py, function cups; fig:ltr-cups -->
-<metadata id="m3-figure">{"name": "s8-ltr-cups", "source": "figs/S8/s8-ltr-letter.py", "function": "cups", "labels": ["fig:ltr-cups"], "sha256": "f0c461aa5b92472e77f012f4bff959fdc86d018a33caae04d9626308babeb916"}</metadata>
+<metadata id="m3-figure">{"name": "s8-ltr-cups", "source": "figs/S8/s8-ltr-letter.py", "function": "cups", "labels": ["fig:ltr-cups"], "sha256": "798c5c870a099ecf10609b5e4804e2d8184612faf7528a8f0057050b9be5255e", "alt": "Ba phần, mỗi phần có 3 cái cốc và 1 thẻ đếm ở bên cạnh. (a) 3n + 1: mỗi cốc ghi n. (b) n = 2: 7, mỗi cốc có 2 thẻ đếm. (c) n = 5: 16, mỗi cốc có 5 thẻ đếm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

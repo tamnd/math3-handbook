@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.81pt" height="183.4pt" viewBox="0 0 371.81 183.4">
 <!-- figure g3-geo-clairaut from figs/G3/g3-geo-clairaut.py, function clairaut; fig:geo-clairaut -->
-<metadata id="m3-figure">{"name": "g3-geo-clairaut", "source": "figs/G3/g3-geo-clairaut.py", "function": "clairaut", "labels": ["fig:geo-clairaut"], "sha256": "d2a1be7d2746f0667b4364d1547d1d9d902f3edca67dcbd3d8d28d9d940736e1", "alt": "Two panels. Left: a vase-shaped surface, wide at the bottom, narrow in the middle and wide again near the top, with one curve climbing round it; at one point the angle between the curve and the level circle is marked. Right: three graphs against arc length: the radius goes down and up, the cosine of the angle goes up and down, and their product is a level line."}</metadata>
+<metadata id="m3-figure">{"name": "g3-geo-clairaut", "source": "figs/G3/g3-geo-clairaut.py", "function": "clairaut", "labels": ["fig:geo-clairaut"], "sha256": "5f963c931096f48df36523cdb7cb0c3a54ca26103f082b02762800107d2f0c51"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

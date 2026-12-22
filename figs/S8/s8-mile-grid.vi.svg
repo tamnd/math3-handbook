@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="131.71pt" height="114.77pt" viewBox="0 0 131.71 114.77">
 <!-- figure s8-mile-grid from figs/S8/s8-mile.py, function grid; fig:s8-mile-grid -->
-<metadata id="m3-figure">{"name": "s8-mile-grid", "source": "figs/S8/s8-mile.py", "function": "grid", "labels": ["fig:s8-mile-grid"], "sha256": "5ae010decf53b4bff331c7ce2a9cc737e2e0f3c60e450be7d0198043aa08a73a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mile-grid", "source": "figs/S8/s8-mile.py", "function": "grid", "labels": ["fig:s8-mile-grid"], "sha256": "d2dc386e7c99e43276596b0a54d713b58c47549f9a338e7a796144234634b023", "alt": "Một lưới ô vuông đánh số từ 0 đến 6 theo chiều ngang và từ 0 đến 5 theo chiều đứng, có ba chấm. A ở ngang 1, lên 1. B ở ngang 5, lên 1. C ở ngang 5, lên 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -36,7 +36,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 118 94 L 131.42 94 L 131.42 111 L 118 111 Z M 118 94 "/>
+<path clip-rule="nonzero" d="M 118 94 L 131.42 94 L 131.42 110 L 118 110 Z M 118 94 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 3 0.01 L 20 0.01 L 20 13 L 3 13 Z M 3 0.01 "/>

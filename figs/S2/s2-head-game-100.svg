@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.29pt" height="107.94pt" viewBox="0 0 362.29 107.94">
 <!-- figure s2-head-game-100 from figs/S2/s2-head-game-100.py, function game; fig:head-game-100 -->
-<metadata id="m3-figure">{"name": "s2-head-game-100", "source": "figs/S2/s2-head-game-100.py", "function": "game", "labels": ["fig:head-game-100"], "sha256": "0b22b325387f80c4f9c253acfa66e2d60bef3defc6c34b726959718896165d26"}</metadata>
+<metadata id="m3-figure">{"name": "s2-head-game-100", "source": "figs/S2/s2-head-game-100.py", "function": "game", "labels": ["fig:head-game-100"], "sha256": "d57fac42fc8708e67384b2d14984edf542187542efb4343085206c9229617b7c", "alt": "16 cards in 2 rows of 8. 14 cards lie face down; two are turned over, 35 in the top row and 65 in the bottom row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,7 +84,7 @@
 <path clip-rule="nonzero" d="M 132 51 L 184 51 L 184 107.8 L 132 107.8 Z M 132 51 "/>
 </clipPath>
 <clipPath id="clip-23">
-<path clip-rule="nonzero" d="M 170 44 L 237 44 L 237 107.8 L 170 107.8 Z M 170 44 "/>
+<path clip-rule="nonzero" d="M 171 44 L 237 44 L 237 107.8 L 171 107.8 Z M 171 44 "/>
 </clipPath>
 <clipPath id="clip-24">
 <path clip-rule="nonzero" d="M 219 46 L 280 46 L 280 107.8 L 219 107.8 Z M 219 46 "/>

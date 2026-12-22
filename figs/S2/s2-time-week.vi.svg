@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="102.58pt" viewBox="0 0 377.76 102.58">
 <!-- figure s2-time-week from figs/S2/s2-time-week.py, function two_weeks; fig:time-week -->
-<metadata id="m3-figure">{"name": "s2-time-week", "source": "figs/S2/s2-time-week.py", "function": "two_weeks", "labels": ["fig:time-week"], "sha256": "4c7495473fe64ced0746c66381cd1f7276af77f189b835ce05fc50ac37ed973b"}</metadata>
+<metadata id="m3-figure">{"name": "s2-time-week", "source": "figs/S2/s2-time-week.py", "function": "two_weeks", "labels": ["fig:time-week"], "sha256": "57f37e3eb0540a725fba942d057c900d1dca17efb665dfefc97095a268c6a32d", "alt": "Một dải 14 ô cho hai tuần, từ T2 đến CN hai lần. Ô T3 đầu tiên được tô màu và ghi hôm nay; một bước nhảy 7 ngày đi từ ô đó đến T3 tuần sau, rồi một bước nhảy 3 ngày đến T6, có ghi sinh nhật."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

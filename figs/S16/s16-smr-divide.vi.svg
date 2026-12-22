@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="159.97pt" height="98.76pt" viewBox="0 0 159.97 98.76">
 <!-- figure s16-smr-divide from figs/S16/s16-smr-intercept.py, function divide; fig:smr-divide -->
-<metadata id="m3-figure">{"name": "s16-smr-divide", "source": "figs/S16/s16-smr-intercept.py", "function": "divide", "labels": ["fig:smr-divide"], "sha256": "8d7ed56c315517426bfa39d1ec884b28dbac10d652afd313f2c979ff638778b0"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-divide", "source": "figs/S16/s16-smr-intercept.py", "function": "divide", "labels": ["fig:smr-divide"], "sha256": "5550696d111cf165e79f7198cefd97a691de77881bcfeac318aa3b873320fd17", "alt": "Một đoạn thẳng nằm ngang AB. Một tia đi lên từ A sang phải có năm điểm cách đều, từ P1 đến P5. Đoạn P5B vẽ liền; các đoạn nét đứt từ P1, P2, P3 và P4, cùng hướng, gặp AB tại bốn điểm; điểm thứ hai tính từ A là X."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

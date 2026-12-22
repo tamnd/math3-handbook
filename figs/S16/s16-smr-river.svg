@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="124.63pt" height="111.05pt" viewBox="0 0 124.63 111.05">
 <!-- figure s16-smr-river from figs/S16/s16-smr-similar.py, function river; fig:smr-river -->
-<metadata id="m3-figure">{"name": "s16-smr-river", "source": "figs/S16/s16-smr-similar.py", "function": "river", "labels": ["fig:smr-river"], "sha256": "67dc2a586150a899229d37476cd7a1eb0273f92cf04790b9c531d1049a6c3f32"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-river", "source": "figs/S16/s16-smr-similar.py", "function": "river", "labels": ["fig:smr-river"], "sha256": "618cb93e637a478c309ffc948a9985871ddd812c60b489380e4029dbffe9c61a", "alt": "A river crosses the picture as a shaded band. A is on the near bank, T straight across, beyond the far bank, with a right angle at A. B and C lie further right on the near bank. CD goes away from the river, with a right angle at C. A dashed line runs from T through B to D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

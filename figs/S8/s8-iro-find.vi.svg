@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.65pt" height="123.21pt" viewBox="0 0 364.65 123.21">
 <!-- figure s8-iro-find from figs/S8/s8-iro-rules.py, function find; fig:iro-find -->
-<metadata id="m3-figure">{"name": "s8-iro-find", "source": "figs/S8/s8-iro-rules.py", "function": "find", "labels": ["fig:iro-find"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-find", "source": "figs/S8/s8-iro-rules.py", "function": "find", "labels": ["fig:iro-find"], "sha256": "6b98f89a225e33091b00bfe40b6cbfc6d0de1d5d63b99fc2eae1ed85850cd86b", "alt": "Một bảng có đầu vào từ 1 đến 5 và đầu ra 5, 9, 13, 17 và 21. Các cung ghi +1 ở trên nối mỗi đầu vào với đầu vào kế tiếp, và các cung ghi +4 ở dưới nối mỗi đầu ra với đầu ra kế tiếp. Bên phải ghi: nhân 4, rồi +1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

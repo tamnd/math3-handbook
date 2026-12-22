@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="73.15pt" viewBox="0 0 377.76 73.15">
 <!-- figure s2-bar-two-steps from figs/S2/s2-bar-two-steps.py, function two_steps; fig:bar-two-steps -->
-<metadata id="m3-figure">{"name": "s2-bar-two-steps", "source": "figs/S2/s2-bar-two-steps.py", "function": "two_steps", "labels": ["fig:bar-two-steps"], "sha256": "b96af5483a02bd705de643717cccef6340126d03e25be007d888d7336d2e1981"}</metadata>
+<metadata id="m3-figure">{"name": "s2-bar-two-steps", "source": "figs/S2/s2-bar-two-steps.py", "function": "two_steps", "labels": ["fig:bar-two-steps"], "sha256": "ec6e9f901d37b8ff1fda82f3c01c40b71413be004ee9b1f35965d42133db2f4b", "alt": "One bar with 400 over a brace on top, cut into three parts: 125 with morning under it, 168 with afternoon under it, and a question mark with left under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.74pt" height="90.48pt" viewBox="0 0 373.74 90.48">
 <!-- figure s16-ara-shear from figs/S16/s16-ara-bolyai.py, function shear; fig:ara-shear -->
-<metadata id="m3-figure">{"name": "s16-ara-shear", "source": "figs/S16/s16-ara-bolyai.py", "function": "shear", "labels": ["fig:ara-shear"], "sha256": "97f3f26cc9b654c7b87eecb65862a33a3770eb1836433c7301e8737cddb91f6a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-shear", "source": "figs/S16/s16-ara-bolyai.py", "function": "shear", "labels": ["fig:ara-shear"], "sha256": "456ad939a2115ea80751d1aa2204b7d67dcc5ea3a2245b137a897a43643bb1d9", "alt": "(a) ABCD nét liền và ABEF nét đứt trên AB, các điểm D, F, C, E theo thứ tự đó trên cạnh trên. (b) Một hình chữ nhật tô màu trên AB, dưới đường thẳng m, một hình dài và hẹp ABCD có D và C ở xa bên phải trên m, và các hình bình hành nét đứt ở giữa."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="85.98pt" viewBox="0 0 374.15 85.98">
 <!-- figure s16-ara-given-side from figs/S16/s16-ara-bolyai.py, function given_side; fig:ara-given-side -->
-<metadata id="m3-figure">{"name": "s16-ara-given-side", "source": "figs/S16/s16-ara-bolyai.py", "function": "given_side", "labels": ["fig:ara-given-side"], "sha256": "97f3f26cc9b654c7b87eecb65862a33a3770eb1836433c7301e8737cddb91f6a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-given-side", "source": "figs/S16/s16-ara-bolyai.py", "function": "given_side", "labels": ["fig:ara-given-side"], "sha256": "456ad939a2115ea80751d1aa2204b7d67dcc5ea3a2245b137a897a43643bb1d9", "alt": "(a) Hai nửa hình chữ nhật tô màu, đặt chồng lên nhau, rồi đặt cạnh nhau. (b) Hình chữ nhật ABCD và hình bình hành nét đứt ABEF, F trên DC, E ở ngoài C, AF ghi c. (c) ABEF với AF ghi c, và một hình chữ nhật nằm nghiêng dựng trên AF, ở phía dưới, có dấu góc vuông tại A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

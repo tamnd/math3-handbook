@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.84pt" height="100.78pt" viewBox="0 0 371.84 100.78">
 <!-- figure s2-bar-practice from figs/S2/s2-bar-practice.py, function practice; fig:bar-practice -->
-<metadata id="m3-figure">{"name": "s2-bar-practice", "source": "figs/S2/s2-bar-practice.py", "function": "practice", "labels": ["fig:bar-practice"], "sha256": "66819da438236bb5acaa28af74968db7a0289254eea1999d54ac4a9ff9cf9a5f"}</metadata>
+<metadata id="m3-figure">{"name": "s2-bar-practice", "source": "figs/S2/s2-bar-practice.py", "function": "practice", "labels": ["fig:bar-practice"], "sha256": "65eb504463fae74b0f8719e0bc1b087f7f38e9413cfeb9e9450ed35f6b0ed81f", "alt": "Three bar models side by side. (a) A bar cut into 248 and 315, with a question mark over the brace on top. (b) A bar with 600 over the brace, cut into 275 and a question mark. (c) A bar of 410 over a shorter bar of 285, whose dashed end has a brace and a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

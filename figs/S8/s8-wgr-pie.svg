@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.58pt" height="172.61pt" viewBox="0 0 220.58 172.61">
 <!-- figure s8-wgr-pie from figs/S8/s8-wgr-pies.py, function reading; fig:wgr-pie -->
-<metadata id="m3-figure">{"name": "s8-wgr-pie", "source": "figs/S8/s8-wgr-pies.py", "function": "reading", "labels": ["fig:wgr-pie"], "sha256": "b7e66040f18b81797d3cd4999fe5cf81cc8b021edce42179580ff14209bb8beb"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-pie", "source": "figs/S8/s8-wgr-pies.py", "function": "reading", "labels": ["fig:wgr-pie"], "sha256": "cef09f13a1c7ba1282d2073ad967d3a22c2f9cc259d38762c36674861450f43e", "alt": "A pie chart with four slices. Walk: 12 is the right half, marked 1/2. Bus: 6 is the bottom left quarter, marked 1/4. Car: 4 is the next slice, marked 1/6. Bike: 2 is the smallest slice at the top, marked 1/12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,7 +72,7 @@
 <path clip-rule="nonzero" d="M 7 78 L 112 78 L 112 172.22 L 7 172.22 Z M 7 78 "/>
 </clipPath>
 <clipPath id="clip-2">
-<path clip-rule="nonzero" d="M 12 5 L 185 5 L 185 172.22 L 12 172.22 Z M 12 5 "/>
+<path clip-rule="nonzero" d="M 13 5 L 185 5 L 185 172.22 L 13 172.22 Z M 13 5 "/>
 </clipPath>
 </defs>
 <path fill="#99afed" d="M 98.72 91.11 L 98.72 12.42 L 102.82 12.54 L 106.95 12.85 L 111.02 13.38 L 115.07 14.15 L 119.09 15.11 L 123.02 16.27 L 126.92 17.65 L 130.71 19.24 L 134.44 20.99 L 138.06 22.97 L 141.57 25.12 L 144.96 27.44 L 148.24 29.96 L 151.36 32.64 L 154.35 35.47 L 157.18 38.47 L 159.87 41.58 L 162.36 44.86 L 164.7 48.26 L 166.86 51.76 L 168.83 55.38 L 170.59 59.12 L 172.17 62.91 L 173.56 66.78 L 174.71 70.74 L 175.68 74.76 L 176.41 78.8 L 176.95 82.88 L 177.29 86.98 L 177.4 91.11 L 177.29 95.23 L 176.95 99.34 L 176.41 103.41 L 175.68 107.45 L 174.71 111.47 L 173.56 115.43 L 172.17 119.3 L 170.59 123.12 L 168.83 126.82 L 166.86 130.45 L 164.7 133.95 L 162.36 137.35 L 159.87 140.63 L 157.18 143.77 L 154.35 146.74 L 151.36 149.57 L 148.24 152.25 L 144.96 154.77 L 141.57 157.09 L 138.06 159.24 L 134.44 161.22 L 130.71 162.97 L 126.92 164.55 L 123.02 165.94 L 119.09 167.1 L 115.07 168.06 L 111.02 168.83 L 106.95 169.36 L 102.82 169.68 L 98.72 169.79 Z M 98.72 91.11 "/>

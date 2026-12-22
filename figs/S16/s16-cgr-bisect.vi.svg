@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="129.64pt" height="103.92pt" viewBox="0 0 129.64 103.92">
 <!-- figure s16-cgr-bisect from figs/S16/s16-cgr-tests.py, function bisect; fig:cgr-bisect -->
-<metadata id="m3-figure">{"name": "s16-cgr-bisect", "source": "figs/S16/s16-cgr-tests.py", "function": "bisect", "labels": ["fig:cgr-bisect"], "sha256": "94c152ef3882b5e826dff85c964153910ad8e24ee3925f960540e1a399715d2f"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-bisect", "source": "figs/S16/s16-cgr-tests.py", "function": "bisect", "labels": ["fig:cgr-bisect"], "sha256": "88bf8b4adf787e4f48347dd424f4053592b74c20c35ca5364da76614228535bb", "alt": "Hai đoạn thẳng AB và CD cắt nhau tại M, A ở dưới bên trái, B ở trên bên phải, C ở trên, D ở dưới. Một vạch đánh dấu AM và MB, hai vạch đánh dấu CM và MD. Hai tam giác AMC và BMD được tô màu và chỉ chung nhau điểm M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

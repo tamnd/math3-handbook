@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.52pt" height="115.62pt" viewBox="0 0 291.52 115.62">
 <!-- figure s16-cop-circle from figs/S16/s16-cop-figs.py, function circle; fig:cop-circle -->
-<metadata id="m3-figure">{"name": "s16-cop-circle", "source": "figs/S16/s16-cop-figs.py", "function": "circle", "labels": ["fig:cop-circle"], "sha256": "47e9f2a9e43729e18e9b7ff5d0fb3a0607945c3365c477dff0dd52ab076b4038"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-circle", "source": "figs/S16/s16-cop-figs.py", "function": "circle", "labels": ["fig:cop-circle"], "sha256": "fdeadbc882420dddd824c8a44523e3253b4435a651f0ed30b47be63fa69e56bb", "alt": "(a) Circle about O; radius OP to P(p, q); tangent at P with a right-angle mark; dashed OQ to Q on the tangent. (b) Circle about O, A(minus r, 0), B(r, 0); P(x, y) above joined to A and B, right-angle mark at P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

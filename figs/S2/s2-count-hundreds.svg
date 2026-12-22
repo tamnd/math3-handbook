@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="110.45pt" viewBox="0 0 377.76 110.45">
 <!-- figure s2-count-hundreds from figs/S2/s2-count-hundreds.py, function count_hundreds; fig:count-hundreds -->
-<metadata id="m3-figure">{"name": "s2-count-hundreds", "source": "figs/S2/s2-count-hundreds.py", "function": "count_hundreds", "labels": ["fig:count-hundreds"], "sha256": "42660477f75c83f0e934037953f5399b6545bea4a6f637cd068dee24a07ffb81"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-hundreds", "source": "figs/S2/s2-count-hundreds.py", "function": "count_hundreds", "labels": ["fig:count-hundreds"], "sha256": "0794f7ad86d5f68d7f3355d7a06828a8339fb55b5a9efa8762a44779ad011d59", "alt": "Five piles of flats from left to right, with 1, 2, 3, 4 and 5 flats. Under the piles are the numbers 100, 200, 300, 400 and 500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

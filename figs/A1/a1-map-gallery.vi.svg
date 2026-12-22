@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.6pt" height="60.41pt" viewBox="0 0 378.6 60.41">
 <!-- figure a1-map-gallery from figs/A1/a1-map-gallery.py, function gallery; fig:map-gallery -->
-<metadata id="m3-figure">{"name": "a1-map-gallery", "source": "figs/A1/a1-map-gallery.py", "function": "gallery", "labels": ["fig:map-gallery"], "sha256": "f20dc76f2eef9af177f9865d1bdba5f35ef954536044a1a998c6c64199315c67"}</metadata>
+<metadata id="m3-figure">{"name": "a1-map-gallery", "source": "figs/A1/a1-map-gallery.py", "function": "gallery", "labels": ["fig:map-gallery"], "sha256": "04a38a2ef1d27edf391bd2c4ee006489bc2d3f3ff4e488847f939bfa3f716560", "alt": "Năm lưới nhỏ, mỗi lưới có ngôi nhà vẽ nét đứt và ảnh tô màu: (a) nằm nghiêng, mái quay sang trái; (b) nằm nghiêng, mái quay sang phải; (c) xiên sang phải; (d) rộng gấp đôi; (e) chỉ còn một đoạn ngắn trên trục x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

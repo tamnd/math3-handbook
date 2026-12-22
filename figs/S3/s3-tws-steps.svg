@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.57pt" height="158.48pt" viewBox="0 0 295.57 158.48">
 <!-- figure s3-tws-steps from figs/S3/s3-tws-steps.py, function steps; fig:tws-steps -->
-<metadata id="m3-figure">{"name": "s3-tws-steps", "source": "figs/S3/s3-tws-steps.py", "function": "steps", "labels": ["fig:tws-steps"], "sha256": "eac1ab997a111b82bbde6d19118614d11b4a13c4c52147f650ce589621514212"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tws-steps", "source": "figs/S3/s3-tws-steps.py", "function": "steps", "labels": ["fig:tws-steps"], "sha256": "12f7fbb78fd22d4ad41db4e4f4cf39f136b3e822186879a5593f39d3ee676ea4", "alt": "Two bars of the same length, one over the other. Step 1: 3 equal parts, each 6, with a brace and a question mark over the whole. Step 2: 18 over the whole; the bar is cut into a part of 7, labelled used, and a longer part with a question mark, labelled remain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

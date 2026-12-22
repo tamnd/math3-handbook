@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.98pt" height="123.21pt" viewBox="0 0 372.98 123.21">
 <!-- figure s8-iro-find from figs/S8/s8-iro-rules.py, function find; fig:iro-find -->
-<metadata id="m3-figure">{"name": "s8-iro-find", "source": "figs/S8/s8-iro-rules.py", "function": "find", "labels": ["fig:iro-find"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-find", "source": "figs/S8/s8-iro-rules.py", "function": "find", "labels": ["fig:iro-find"], "sha256": "6b98f89a225e33091b00bfe40b6cbfc6d0de1d5d63b99fc2eae1ed85850cd86b", "alt": "A table with input 1 to 5 and output 5, 9, 13, 17 and 21. Arcs marked +1 above join each input to the next, and arcs marked +4 below join each output to the next. On the right: times 4, then +1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

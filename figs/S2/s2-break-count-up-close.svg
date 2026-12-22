@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.07pt" height="60.73pt" viewBox="0 0 212.07 60.73">
 <!-- figure s2-break-count-up-close from figs/S2/s2-break-count-up-close.py, function close; fig:break-count-up-close -->
-<metadata id="m3-figure">{"name": "s2-break-count-up-close", "source": "figs/S2/s2-break-count-up-close.py", "function": "close", "labels": ["fig:break-count-up-close"], "sha256": "e244d0bd88fc98bea3f03d55364baf3c58fe66a99be1fec202c637d8c7ab0c46"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-count-up-close", "source": "figs/S2/s2-break-count-up-close.py", "function": "close", "labels": ["fig:break-count-up-close"], "sha256": "6df08de2f2014101a78a83be99e42c65116031c02855715a0ae80f486e163cd2", "alt": "A number line with marks at 497, 500 and 503. Two equal hops go from left to right, each labelled +3: from 497 to 500, then from 500 to 503."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

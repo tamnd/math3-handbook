@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.12pt" height="190.83pt" viewBox="0 0 288.12 190.83">
 <!-- figure s8-mbx-practice from figs/S8/s8-mbx-solve.py, function practice; fig:mbx-practice -->
-<metadata id="m3-figure">{"name": "s8-mbx-practice", "source": "figs/S8/s8-mbx-solve.py", "function": "practice", "labels": ["fig:mbx-practice"], "sha256": "1d505442ec6c18ee9f0bf9890d242c220a55c982eb071c7b762a51186ab90e04"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-practice", "source": "figs/S8/s8-mbx-solve.py", "function": "practice", "labels": ["fig:mbx-practice"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "Three level balances, (a) to (c), each bag with a question mark. (a) Left: 2 bags and 3 cubes; right: 11 cubes. (b) Left: 4 bags and 2 cubes; right: 1 bag and 17 cubes. (c) Left: 3 bags and 5 cubes; right: 2 bags and 11 cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -24,7 +24,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 134 169 L 187 169 L 187 190.45 L 134 190.45 Z M 134 169 "/>
+<path clip-rule="nonzero" d="M 134 170 L 187 170 L 187 190.45 L 134 190.45 Z M 134 170 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 226 138 L 287.24 138 L 287.24 176 L 226 176 Z M 226 138 "/>

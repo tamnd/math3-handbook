@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="102.79pt" viewBox="0 0 377.74 102.79">
 <!-- figure s2-zero-place from figs/S2/s2-zero-place.py, function zero; fig:zero-place -->
-<metadata id="m3-figure">{"name": "s2-zero-place", "source": "figs/S2/s2-zero-place.py", "function": "zero", "labels": ["fig:zero-place"], "sha256": "ff66364f161407904f9ac0259472e86fe657af151b19d608593a2bab02440572"}</metadata>
+<metadata id="m3-figure">{"name": "s2-zero-place", "source": "figs/S2/s2-zero-place.py", "function": "zero", "labels": ["fig:zero-place"], "sha256": "6d140e6ca9392ce20d5e03278fd962ecddcc6375c69165a6253ba3d154bb7293", "alt": "Ba bảng giá trị theo hàng có các cột trăm, chục và đơn vị. (a) 305: 3 tấm, cột chục để trống và 5 khối nhỏ, dưới các cột ghi 3, 0 và 5. (b) 350: 3 tấm, 5 thanh và cột đơn vị để trống, bên dưới ghi 3, 5 và 0. (c) 35: cột trăm để trống, 3 thanh và 5 khối nhỏ, bên dưới chỉ ghi 3 và 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

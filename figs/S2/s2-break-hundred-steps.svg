@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.49pt" height="158.09pt" viewBox="0 0 284.49 158.09">
 <!-- figure s2-break-hundred-steps from figs/S2/s2-break-hundred-steps.py, function steps; fig:break-hundred-steps -->
-<metadata id="m3-figure">{"name": "s2-break-hundred-steps", "source": "figs/S2/s2-break-hundred-steps.py", "function": "steps", "labels": ["fig:break-hundred-steps"], "sha256": "d76920de737148e5565478562107a086e37e385d4f6543a0f42bd12346592636"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-hundred-steps", "source": "figs/S2/s2-break-hundred-steps.py", "function": "steps", "labels": ["fig:break-hundred-steps"], "sha256": "140655f9f1ae0a32934a12a6ffa305855ac8cb4902ac1995276393fc4b8e5863", "alt": "(a) 325 as 3 flats, 2 rods and 5 small cubes. (b) 2 flats, 12 rods, of which 10 are white, and 5 small cubes; 1 flat, 7 rods and 2 small cubes are crossed out, and the label says break a hundred, then take away 172."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

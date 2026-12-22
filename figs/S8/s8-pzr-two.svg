@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="59.17pt" viewBox="0 0 377.57 59.17">
 <!-- figure s8-pzr-two from figs/S8/s8-pzr-rules.py, function two; fig:pzr-two -->
-<metadata id="m3-figure">{"name": "s8-pzr-two", "source": "figs/S8/s8-pzr-rules.py", "function": "two", "labels": ["fig:pzr-two"], "sha256": "55cc9f46aba0a7bb8ab1d006f50621b44c613a537539d83ac40096be6f959f33"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pzr-two", "source": "figs/S8/s8-pzr-rules.py", "function": "two", "labels": ["fig:pzr-two"], "sha256": "a8881cb31e3339020c1fc0047589b3ece17b5b55b030b147cfde5691c6048acf", "alt": "Four panels, each with three pegs A, B and C on a base. (a) Start: a small disc on a big disc on peg A. (b) Move 1: the big disc on A, the small disc on B. (c) Move 2: the small disc on B, the big disc on C. (d) Move 3: both discs on C, the small one on top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="130.03pt" height="111.22pt" viewBox="0 0 130.03 111.22">
 <!-- figure s16-smr-converse-fail from figs/S16/s16-smr-intercept.py, function converse_fail; fig:smr-converse-fail -->
-<metadata id="m3-figure">{"name": "s16-smr-converse-fail", "source": "figs/S16/s16-smr-intercept.py", "function": "converse_fail", "labels": ["fig:smr-converse-fail"], "sha256": "8d7ed56c315517426bfa39d1ec884b28dbac10d652afd313f2c979ff638778b0"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-converse-fail", "source": "figs/S16/s16-smr-intercept.py", "function": "converse_fail", "labels": ["fig:smr-converse-fail"], "sha256": "5550696d111cf165e79f7198cefd97a691de77881bcfeac318aa3b873320fd17", "alt": "Triangle ABC: A at the top right, B bottom left, C bottom right. D is on AB; E and E prime are on AC, E prime higher. Segment DE is level with BC; the dashed segment DE prime slopes up. DE and DE prime have one tick each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

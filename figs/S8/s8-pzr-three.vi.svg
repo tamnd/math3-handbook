@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.33pt" height="63.22pt" viewBox="0 0 379.33 63.22">
 <!-- figure s8-pzr-three from figs/S8/s8-pzr-rules.py, function three; fig:pzr-three -->
-<metadata id="m3-figure">{"name": "s8-pzr-three", "source": "figs/S8/s8-pzr-rules.py", "function": "three", "labels": ["fig:pzr-three"], "sha256": "55cc9f46aba0a7bb8ab1d006f50621b44c613a537539d83ac40096be6f959f33"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pzr-three", "source": "figs/S8/s8-pzr-rules.py", "function": "three", "labels": ["fig:pzr-three"], "sha256": "a8881cb31e3339020c1fc0047589b3ece17b5b55b030b147cfde5691c6048acf", "alt": "Bốn ô hình, mỗi ô có các cọc A, B, C và ba đĩa: nhỏ, vừa và lớn. (a) Lúc đầu: cả ba ở A, đĩa nhỏ nhất ở trên. (b) Sau 3 lần chuyển: đĩa lớn ở A, đĩa vừa và đĩa nhỏ ở B. (c) Sau 4 lần chuyển: đĩa vừa và đĩa nhỏ ở B, đĩa lớn ở C. (d) Sau 7 lần chuyển: cả ba ở C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

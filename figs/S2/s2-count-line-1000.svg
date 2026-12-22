@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.61pt" height="102.18pt" viewBox="0 0 376.61 102.18">
 <!-- figure s2-count-line-1000 from figs/S2/s2-count-line-1000.py, function zoom; fig:count-line-1000 -->
-<metadata id="m3-figure">{"name": "s2-count-line-1000", "source": "figs/S2/s2-count-line-1000.py", "function": "zoom", "labels": ["fig:count-line-1000"], "sha256": "3d9be41f8e6b83795d19a0de202bb18bb7a224e69d47f42eb6d85a5db3a504f5"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-line-1000", "source": "figs/S2/s2-count-line-1000.py", "function": "zoom", "labels": ["fig:count-line-1000"], "sha256": "e4904aa73e9d5ee3a5180761f496666042d474215c263abd282168cac071b38d", "alt": "Top: a number line from 0 to 1000 with a tick at each hundred and a dot at 430. Bottom: dashed lines open out the part from 400 to 500 into a long line with a tick at each ten, 400, 410, up to 500, and a dot at 430."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

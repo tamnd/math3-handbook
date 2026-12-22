@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.35pt" height="44.41pt" viewBox="0 0 375.35 44.41">
 <!-- figure s8-nxt-practice from figs/S8/s8-nxt-tiles.py, function practice; fig:nxt-practice -->
-<metadata id="m3-figure">{"name": "s8-nxt-practice", "source": "figs/S8/s8-nxt-tiles.py", "function": "practice", "labels": ["fig:nxt-practice"], "sha256": "10e7282d1abc3aef4b1a882ee6ab43795c97b80d0fe61c868fdc27789308c0f9"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-practice", "source": "figs/S8/s8-nxt-tiles.py", "function": "practice", "labels": ["fig:nxt-practice"], "sha256": "f9a3f61f45368a954d8bd49018b1572714183ef1b2d65e79850f0e15f35f671c", "alt": "(a) Shapes: triangle, circle, circle, square, triangle, circle, circle, square, then three dots. (b) Tiles under a card: dark, light, white, dark, light, then a grey card covering 3 tiles, then white, dark, light, white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

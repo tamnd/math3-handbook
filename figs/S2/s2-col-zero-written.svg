@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.32pt" height="127.45pt" viewBox="0 0 224.32 127.45">
 <!-- figure s2-col-zero-written from figs/S2/s2-col-zero-written.py, function zero_written; fig:col-zero-written -->
-<metadata id="m3-figure">{"name": "s2-col-zero-written", "source": "figs/S2/s2-col-zero-written.py", "function": "zero_written", "labels": ["fig:col-zero-written"], "sha256": "41223430a19e909e6db2469e6123396aafc68c2574edeec7c20ba3d05fdb0b0f"}</metadata>
+<metadata id="m3-figure">{"name": "s2-col-zero-written", "source": "figs/S2/s2-col-zero-written.py", "function": "zero_written", "labels": ["fig:col-zero-written"], "sha256": "b4083801b46e140e4a4db9c96c5f8f4de3e5204a846ef1488bb4a94f153f61e1", "alt": "Two copies of 403 minus 168 in columns. (a) Right: the 4 is crossed out to 3, the 0 to 9 and the 3 to 13, and 235 is under the line. (b) Kim: the 4 is crossed out to 3, the 0 to 10 and the 3 to 13, and 245 is under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

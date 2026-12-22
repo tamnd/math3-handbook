@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.21pt" height="97.81pt" viewBox="0 0 297.21 97.81">
 <!-- figure s2-money-change from figs/S2/s2-money-change.py, function change; fig:money-change -->
-<metadata id="m3-figure">{"name": "s2-money-change", "source": "figs/S2/s2-money-change.py", "function": "change", "labels": ["fig:money-change"], "sha256": "d5d693af8eb5413d350252ab85d8288ab46769583e311fca7749c63051a8758c"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-change", "source": "figs/S2/s2-money-change.py", "function": "change", "labels": ["fig:money-change"], "sha256": "4cddfa4a8b0dfd151cef6e164c5a59b50111b5028440f409741aea139b609ec4", "alt": "Một tia số từ 30 đến quá 50 một chút, có một vạch ở mỗi đơn vị và các số 30, 40, 50. Chấm ở 36 ghi giá 36, chấm ở 50 ghi đã trả 50; một bước nhảy 4 từ 36 đến 40, rồi một bước nhảy 10 từ 40 đến 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -66,7 +66,7 @@
 <path clip-rule="nonzero" d="M 282 48 L 296.42 48 L 296.42 67 L 282 67 Z M 282 48 "/>
 </clipPath>
 <clipPath id="clip-1">
-<path clip-rule="nonzero" d="M 117 0.04 L 259 0.04 L 259 68 L 117 68 Z M 117 0.04 "/>
+<path clip-rule="nonzero" d="M 118 0.04 L 259 0.04 L 259 68 L 118 68 Z M 118 0.04 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 13.92 -59.78 L 297.13 -59.78 " transform="matrix(0.997, 0, 0, -0.997, -4.859, -2.042)"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.7pt" height="116.74pt" viewBox="0 0 376.7 116.74">
 <!-- figure s8-grw-table from figs/S8/s8-grw-table.py, function tab; fig:grw-table -->
-<metadata id="m3-figure">{"name": "s8-grw-table", "source": "figs/S8/s8-grw-table.py", "function": "tab", "labels": ["fig:grw-table"], "sha256": "d1eea0f1b98a02fce9aa1c4c518bd6cb3b9af136d1d2e7f14a1f50b344bd7c8b"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-table", "source": "figs/S8/s8-grw-table.py", "function": "tab", "labels": ["fig:grw-table"], "sha256": "7ebe470762e1255e02fd6eb989d6de0dc20a7f4455ed8d0b11949f120dbf94e9", "alt": "A table with two rows, step and sticks. Steps 1 to 5 have 4, 7, 10, 13 and 16 sticks, with arcs marked +3 above, going from each step to the next. Then a column with three dots, and a tinted last column: step 10, 31 sticks, with 1 + 3 times 10 written under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

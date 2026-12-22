@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.54pt" height="151.64pt" viewBox="0 0 264.54 151.64">
 <!-- figure s3-bgr-practice from figs/S3/s3-bgr-practice.py, function practice; fig:bgr-practice -->
-<metadata id="m3-figure">{"name": "s3-bgr-practice", "source": "figs/S3/s3-bgr-practice.py", "function": "practice", "labels": ["fig:bgr-practice"], "sha256": "fbb222aab5e023f3e257551f5095ea7d9820a48214ecce04edc464ed57e15426"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-practice", "source": "figs/S3/s3-bgr-practice.py", "function": "practice", "labels": ["fig:bgr-practice"], "sha256": "caabbbe370f86ff8b64e99a3b763ef5acb0c45c779f51ccaa37fa2e2258e102d", "alt": "Một biểu đồ cột có tiêu đề Vật nuôi của chúng mình. Thang chia bên trái từ 0 đến 10, bước 2, mỗi vạch có một đường kẻ ngang. Cột chó cao tới 8, cột mèo tới 6; cột cá dừng ở giữa 2 và 4, còn cột chim dừng ở giữa 4 và 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.78pt" height="180.44pt" viewBox="0 0 160.78 180.44">
 <!-- figure s2-len-metre from figs/S2/s2-len-metre.py, function metre; fig:len-metre -->
-<metadata id="m3-figure">{"name": "s2-len-metre", "source": "figs/S2/s2-len-metre.py", "function": "metre", "labels": ["fig:len-metre"], "sha256": "8a1836c1f47c8de2d80562a234abe82953644144f7f4dc7ce9fa54b8b9eca2dd"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-metre", "source": "figs/S2/s2-len-metre.py", "function": "metre", "labels": ["fig:len-metre"], "sha256": "13e196b213bc3f93b17df0711877e601fbab483317be53aa2b63db2db582f71b", "alt": "Một cây thước mét dựng đứng cạnh Lan, bên dưới ghi 1 m. Cây thước có 10 phần tô xen kẽ hai màu, bên trái ghi 0 cm, 50 cm và 100 cm; đầu của Lan cao hơn đỉnh cây thước một chút."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.91pt" height="111.63pt" viewBox="0 0 302.91 111.63">
 <!-- figure s3-csq-cover from figs/S3/s3-csq-cover.py, function cover; fig:csq-cover -->
-<metadata id="m3-figure">{"name": "s3-csq-cover", "source": "figs/S3/s3-csq-cover.py", "function": "cover", "labels": ["fig:csq-cover"], "sha256": "8733a22fadec3c28c74ffd60fb3dfb5800219d10a5bf1cb8feae5bc9c69f41a3"}</metadata>
+<metadata id="m3-figure">{"name": "s3-csq-cover", "source": "figs/S3/s3-csq-cover.py", "function": "cover", "labels": ["fig:csq-cover"], "sha256": "f9e3b6d56954cec3b32ef687b1b1354eb20d98e61c922d6c3c503b0c63adb620", "alt": "Two shapes of equal square tiles. (a) A row of 5 tiles over a row of 4, lined up at the right, so one tile sticks out at the top left. (b) An L: 3 rows of 2 tiles standing on a row of 4, lined up at the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

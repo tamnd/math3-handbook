@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.54pt" height="118.23pt" viewBox="0 0 377.54 118.23">
 <!-- figure s8-mbx-guess from figs/S8/s8-mbx-solve.py, function guess; fig:mbx-guess -->
-<metadata id="m3-figure">{"name": "s8-mbx-guess", "source": "figs/S8/s8-mbx-solve.py", "function": "guess", "labels": ["fig:mbx-guess"], "sha256": "1d505442ec6c18ee9f0bf9890d242c220a55c982eb071c7b762a51186ab90e04"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-guess", "source": "figs/S8/s8-mbx-solve.py", "function": "guess", "labels": ["fig:mbx-guess"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "(a) A table with columns guess and result: 5, 30, too small; 10, 110, too big; 8, 72, too small; 9, 90, right, on a tinted row. (b) A number line from 3 to 11 with guesses numbered 1 to 4 above 5, 10, 8 and 9, and arrows from each guess to the next; 9 is a filled dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

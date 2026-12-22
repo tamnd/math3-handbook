@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.68pt" height="128.9pt" viewBox="0 0 290.68 128.9">
 <!-- figure s8-fsh-practice from figs/S8/s8-fsh-use.py, function practice; fig:fsh-practice -->
-<metadata id="m3-figure">{"name": "s8-fsh-practice", "source": "figs/S8/s8-fsh-use.py", "function": "practice", "labels": ["fig:fsh-practice"], "sha256": "181f71f7486c91773a4b7700f9d40891e590bd20c6fc5ce444a69aa9f3435552"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-practice", "source": "figs/S8/s8-fsh-use.py", "function": "practice", "labels": ["fig:fsh-practice"], "sha256": "07815963ec3d8de14dd96338d2ea2bc13fea4692b1a5a7af9cdd5e6d76253515", "alt": "Towers of cubes standing on a line, with the number of cubes over each. (a) Four towers: A 5, B 9, C 2 and D 8. (b) Five towers: P 3, Q 7, R 5, S 6 and T 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

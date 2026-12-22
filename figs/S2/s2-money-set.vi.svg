@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.01pt" height="64.35pt" viewBox="0 0 353.01 64.35">
 <!-- figure s2-money-set from figs/S2/s2-money-set.py, function money_set; fig:money-set -->
-<metadata id="m3-figure">{"name": "s2-money-set", "source": "figs/S2/s2-money-set.py", "function": "money_set", "labels": ["fig:money-set"], "sha256": "157d3e7b99fa9df36a101690aea6043b1422fd22c6a727b6b7541f6ec1448a27"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-set", "source": "figs/S2/s2-money-set.py", "function": "money_set", "labels": ["fig:money-set"], "sha256": "46405b0c57e2147b0e628e66b675fd1b27d7b85e58edbcd9ea4c44df04827dae", "alt": "(a) Đồng xu: bốn đồng xu tròn 1, 2, 5 và 10, đồng sau to hơn đồng trước một chút. (b) Tờ tiền: ba tờ tiền 20, 50 và 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

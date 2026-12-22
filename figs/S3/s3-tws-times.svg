@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.3pt" height="103.3pt" viewBox="0 0 258.3 103.3">
 <!-- figure s3-tws-times from figs/S3/s3-tws-times.py, function times; fig:tws-times -->
-<metadata id="m3-figure">{"name": "s3-tws-times", "source": "figs/S3/s3-tws-times.py", "function": "times", "labels": ["fig:tws-times"], "sha256": "32930168645f3ee84df62b0d190778bdfd933a241ba79d38b4cffa5034fa2361"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tws-times", "source": "figs/S3/s3-tws-times.py", "function": "times", "labels": ["fig:tws-times"], "sha256": "fe6fc768504c64335580991f1b5ed1a5d8cb9a2e94be4b6441d29768d5bc6ee4", "alt": "Two bars, with the names at the left. Ben: one part marked 5. Kim, under it: 3 parts marked 5, each as long as Ben's bar, with a brace and a question mark under the whole bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

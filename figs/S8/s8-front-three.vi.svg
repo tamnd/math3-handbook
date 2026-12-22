@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.77pt" height="125.3pt" viewBox="0 0 375.77 125.3">
 <!-- figure s8-front-three from figs/S8/s8-front-three.py, function front_three; fig:s8-front-three -->
-<metadata id="m3-figure">{"name": "s8-front-three", "source": "figs/S8/s8-front-three.py", "function": "front_three", "labels": ["fig:s8-front-three"], "sha256": "68dcae2fafcd3b4bca3d2c482649b80d12c066af7842b16ee0882fd72fc71b70"}</metadata>
+<metadata id="m3-figure">{"name": "s8-front-three", "source": "figs/S8/s8-front-three.py", "function": "front_three", "labels": ["fig:s8-front-three"], "sha256": "118fffc1cf2109da6a145d3b0ba8bad627f502c9b892a2ec75d41ea81513dbd9", "alt": "(a) Mẫu: bước 1, bước 2 và bước 3, là các hàng 1, 2 và 3 hình vuông bằng que diêm. (b) Bảng: bước 1, 2, 3, 4 ở trên, số que 4, 7, 10, 13 ở dưới. (c) Các điểm: một lưới từ 0 đến 5 theo chiều ngang và từ 0 đến 16 theo chiều đứng, có các chấm ở 4, 7, 10 và 13 phía trên 1 đến 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

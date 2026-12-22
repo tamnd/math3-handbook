@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.1pt" height="93.15pt" viewBox="0 0 366.1 93.15">
 <!-- figure s8-mbx-game from figs/S8/s8-mbx-solve.py, function game; fig:mbx-game -->
-<metadata id="m3-figure">{"name": "s8-mbx-game", "source": "figs/S8/s8-mbx-solve.py", "function": "game", "labels": ["fig:mbx-game"], "sha256": "1d505442ec6c18ee9f0bf9890d242c220a55c982eb071c7b762a51186ab90e04"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-game", "source": "figs/S8/s8-mbx-solve.py", "function": "game", "labels": ["fig:mbx-game"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "Hàng trên, từ trái sang phải: Tớ nghĩ một số, một tấm thẻ có dấu chấm hỏi; Tớ nhân đôi nó, nhân 2; Tớ cộng 5, +5; Tớ được 31, một tấm thẻ 31. Hàng dưới, Ben làm ngược, từ phải sang trái: 31, mũi tên trừ 5 tới 26, mũi tên chia 2 tới 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

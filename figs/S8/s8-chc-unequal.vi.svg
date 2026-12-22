@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="132.96pt" height="132.96pt" viewBox="0 0 132.96 132.96">
 <!-- figure s8-chc-unequal from figs/S8/s8-chc-chance.py, function unequal; fig:chc-unequal -->
-<metadata id="m3-figure">{"name": "s8-chc-unequal", "source": "figs/S8/s8-chc-chance.py", "function": "unequal", "labels": ["fig:chc-unequal"], "sha256": "47c8bbf430a80eb79685098273ea520ec3579b35d3446b6f95fd7e5369b7a426"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-unequal", "source": "figs/S8/s8-chc-chance.py", "function": "unequal", "labels": ["fig:chc-unequal"], "sha256": "cf9a6d8c99dae7b00718caa20987bef4c2d03b6e1152ee13799b9a9d83b06db6", "alt": "Một vòng quay có mũi tên từ tâm chỉ vào phần xanh lam. Nửa bên phải ghi xanh lam, phần tư phía trên bên trái ghi cam, và phần tư phía dưới bên trái ghi đỏ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

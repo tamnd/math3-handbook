@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.26pt" height="108.24pt" viewBox="0 0 276.26 108.24">
 <!-- figure s16-pgm-false from figs/S16/s16-pgm-quads.py, function false; fig:pgm-false -->
-<metadata id="m3-figure">{"name": "s16-pgm-false", "source": "figs/S16/s16-pgm-quads.py", "function": "false", "labels": ["fig:pgm-false"], "sha256": "7cf2b17c45ea954b1a9cadc7b64f1fac71d63bae5dcd9053ad606236194cb042"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-false", "source": "figs/S16/s16-pgm-quads.py", "function": "false", "labels": ["fig:pgm-false"], "sha256": "92835f75abec1f7bbd382e65e64bdf43668adcb47e3074bc9c32052da780038d", "alt": "(a) isosceles trapezoid ABCD: long side AB at the bottom, short side DC at the top, arrows on both; one tick on AD and BC; diagonals AC and BD. (b) kite KLMN: K left, L top, M far right, N bottom; one tick on KL and KN, two on LM and NM; diagonals KM and LN cross at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

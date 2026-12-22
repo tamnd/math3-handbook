@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.14pt" height="81.66pt" viewBox="0 0 377.14 81.66">
 <!-- figure s3-mt-eights from figs/S3/s3-mt-eights.py, function eights; fig:mt-eights -->
-<metadata id="m3-figure">{"name": "s3-mt-eights", "source": "figs/S3/s3-mt-eights.py", "function": "eights", "labels": ["fig:mt-eights"], "sha256": "2d179801f4f725b8f32e1b4bd2cd406dd3d8f0e3ab101b5a64abacd762733c8d"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-eights", "source": "figs/S3/s3-mt-eights.py", "function": "eights", "labels": ["fig:mt-eights"], "sha256": "4bd43bdd58383d355b613995cce04a37bdfdf35f94af993c16c47e9bd6158b3e", "alt": "Three rows of square strips, each with its multiplication at the left. Top: 3 times 2 equals 6, with 3 strips of 2 squares. Middle: 3 times 4 equals 12, with 3 strips of 4. Bottom: 3 times 8 equals 24, with 3 strips of 8. Each strip is twice as long as the one above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

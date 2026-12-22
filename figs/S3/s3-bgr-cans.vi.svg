@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="138.65pt" height="173.06pt" viewBox="0 0 138.65 173.06">
 <!-- figure s3-bgr-cans from figs/S3/s3-bgr-cans.py, function cans; fig:bgr-cans -->
-<metadata id="m3-figure">{"name": "s3-bgr-cans", "source": "figs/S3/s3-bgr-cans.py", "function": "cans", "labels": ["fig:bgr-cans"], "sha256": "ec88b6bc7c16351fb041e0f1ff8edc230316fbb21de6b3135b3e6610b044406e"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-cans", "source": "figs/S3/s3-bgr-cans.py", "function": "cans", "labels": ["fig:bgr-cans"], "sha256": "c9e2cacb546b17828f165148e68f27e0cfbbb8ee04868a7c65de03037e342c8c", "alt": "Một biểu đồ cột trên giấy kẻ ô vuông có tiêu đề Vỏ lon chúng mình thu gom. Thang chia bên trái từ 0 đến 50, bước 5, mỗi ô là 5. Các cột 3A, 3B, 3C và 3D cao tới 35, 50, 20 và 45, tức là cao 7, 10, 4 và 9 ô."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

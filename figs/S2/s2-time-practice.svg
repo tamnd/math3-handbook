@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.36pt" height="98.75pt" viewBox="0 0 378.36 98.75">
 <!-- figure s2-time-practice from figs/S2/s2-time-practice.py, function practice; fig:time-practice -->
-<metadata id="m3-figure">{"name": "s2-time-practice", "source": "figs/S2/s2-time-practice.py", "function": "practice", "labels": ["fig:time-practice"], "sha256": "59ecf96ab2e60e5f283605a8dc7ce9240c4db1813776da5cd0cc5723a48c2813"}</metadata>
+<metadata id="m3-figure">{"name": "s2-time-practice", "source": "figs/S2/s2-time-practice.py", "function": "practice", "labels": ["fig:time-practice"], "sha256": "2680a7debd903dd465258e4db0b46f7e19df7d816a04cde957ee5309d01c5c24", "alt": "Four clock faces in a row. (a) The long hand points to the 3 and the short hand is just past the 7. (b) The long hand points to the 9 and the short hand is near the 11. (c) The long hand points to the 7 and the short hand is between the 1 and the 2. (d) The long hand points to the 10 and the short hand is near the 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,7 +63,7 @@
 <path clip-rule="nonzero" d="M 0.16 43 L 11 43 L 11 53 L 0.16 53 Z M 0.16 43 "/>
 </clipPath>
 <clipPath id="clip-3">
-<path clip-rule="nonzero" d="M 0.16 39 L 11 39 L 11 49 L 0.16 49 Z M 0.16 39 "/>
+<path clip-rule="nonzero" d="M 0.16 40 L 11 40 L 11 49 L 0.16 49 Z M 0.16 40 "/>
 </clipPath>
 <clipPath id="clip-4">
 <path clip-rule="nonzero" d="M 0.16 32 L 11 32 L 11 42 L 0.16 42 Z M 0.16 32 "/>
@@ -96,7 +96,7 @@
 <path clip-rule="nonzero" d="M 367 32 L 377.56 32 L 377.56 42 L 367 42 Z M 367 32 "/>
 </clipPath>
 <clipPath id="clip-14">
-<path clip-rule="nonzero" d="M 367 39 L 377.56 39 L 377.56 49 L 367 49 Z M 367 39 "/>
+<path clip-rule="nonzero" d="M 367 40 L 377.56 40 L 377.56 49 L 367 49 Z M 367 40 "/>
 </clipPath>
 <clipPath id="clip-15">
 <path clip-rule="nonzero" d="M 366 43 L 377.56 43 L 377.56 53 L 366 53 Z M 366 43 "/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.91pt" height="124.94pt" viewBox="0 0 345.91 124.94">
 <!-- figure s8-wgr-opening from figs/S8/s8-wgr-pies.py, function opening; fig:wgr-opening -->
-<metadata id="m3-figure">{"name": "s8-wgr-opening", "source": "figs/S8/s8-wgr-pies.py", "function": "opening", "labels": ["fig:wgr-opening"], "sha256": "b7e66040f18b81797d3cd4999fe5cf81cc8b021edce42179580ff14209bb8beb"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-opening", "source": "figs/S8/s8-wgr-pies.py", "function": "opening", "labels": ["fig:wgr-opening"], "sha256": "cef09f13a1c7ba1282d2073ad967d3a22c2f9cc259d38762c36674861450f43e", "alt": "(a) Một biểu đồ cột về số bạn, thang đo từ 0 đến 12: đi bộ 12, xe buýt 6, ô tô 4, xe đạp 2. (b) Một biểu đồ hình quạt tròn của cùng số liệu: đi bộ chiếm nửa bên phải, xe buýt chiếm một phần tư phía dưới bên trái, ô tô là một hình quạt nhỏ hơn ở trên đó, và xe đạp là hình quạt nhỏ nhất ở trên cùng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

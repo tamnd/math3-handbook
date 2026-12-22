@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.56pt" height="83.7pt" viewBox="0 0 213.56 83.7">
 <!-- figure s8-mbx-tip from figs/S8/s8-mbx-boxes.py, function tip; fig:mbx-tip -->
-<metadata id="m3-figure">{"name": "s8-mbx-tip", "source": "figs/S8/s8-mbx-boxes.py", "function": "tip", "labels": ["fig:mbx-tip"], "sha256": "6d7b2afa402fc5a11a4672df9456d350f4c1f12e1447ab1f8440ef5475e25a18"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-tip", "source": "figs/S8/s8-mbx-boxes.py", "function": "tip", "labels": ["fig:mbx-tip"], "sha256": "770f62657ccf084fc716d1f8e637ff45cea4a179473d8125b17bfd556266f9a7", "alt": "A balance that tips: the right pan hangs lower. The left pan holds 3 bags with question marks and 2 dashed empty places where the cubes were. The right pan still holds 14 cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

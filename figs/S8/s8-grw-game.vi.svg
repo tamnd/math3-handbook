@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.06pt" height="82.24pt" viewBox="0 0 377.06 82.24">
 <!-- figure s8-grw-game from figs/S8/s8-grw-play.py, function game; fig:grw-game -->
-<metadata id="m3-figure">{"name": "s8-grw-game", "source": "figs/S8/s8-grw-play.py", "function": "game", "labels": ["fig:grw-game"], "sha256": "2d3b9d3311431a99c643cab440cfe3c45fe51d345344d0ba720443e1b5601911"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-game", "source": "figs/S8/s8-grw-play.py", "function": "game", "labels": ["fig:grw-game"], "sha256": "46c41e058db493f9edd7e324fc03d206cd2cbec6c03df696897cc032b97b1f63", "alt": "Bên trái: ba hình chữ L bằng gạch vuông, ghi bước 1, bước 2 và bước 3. Mỗi hình có một viên gạch góc màu sẫm, một nhánh màu nhạt đi lên và một nhánh màu nhạt sang phải, dài 1, 2 và 3 viên. Bên phải: một tấm thẻ ghi Bước 10: bao nhiêu viên gạch?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

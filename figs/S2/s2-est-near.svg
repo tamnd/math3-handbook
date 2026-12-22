@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.69pt" height="96.14pt" viewBox="0 0 316.69 96.14">
 <!-- figure s2-est-near from figs/S2/s2-est-near.py, function near; fig:est-near -->
-<metadata id="m3-figure">{"name": "s2-est-near", "source": "figs/S2/s2-est-near.py", "function": "near", "labels": ["fig:est-near"], "sha256": "551859a8771c27bef34b50a862e93e8b98d08088ae86941213e1a446d59e0814"}</metadata>
+<metadata id="m3-figure">{"name": "s2-est-near", "source": "figs/S2/s2-est-near.py", "function": "near", "labels": ["fig:est-near"], "sha256": "fc1fb87894a1829e2b8a95cc9184884fa1a04e8f1aa3de76b0430dd7ae5caec1", "alt": "A number line from 800 to beyond 900, with a tick at each ten and the numbers 800, 850 and 900. A dark dot at 825 has its number below the line; coloured dots at 830 and at 900 have their numbers above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

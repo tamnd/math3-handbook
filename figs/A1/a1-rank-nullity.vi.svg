@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.93pt" height="129.15pt" viewBox="0 0 277.93 129.15">
 <!-- figure a1-rank-nullity from figs/A1/a1-rank-nullity.py, function rank_nullity; fig:rank-nullity -->
-<metadata id="m3-figure">{"name": "a1-rank-nullity", "source": "figs/A1/a1-rank-nullity.py", "function": "rank_nullity", "labels": ["fig:rank-nullity"], "sha256": "2a7ea4f686679b04261f11e3302c09f3518ac1fea703788c054d66cd04816820"}</metadata>
+<metadata id="m3-figure">{"name": "a1-rank-nullity", "source": "figs/A1/a1-rank-nullity.py", "function": "rank_nullity", "labels": ["fig:rank-nullity"], "sha256": "b93e9aac9488d3854db91318b1e3ee0af6ddcbbf35168116d0d533e8fec57a45", "alt": "Năm thanh dài 4 trên thang từ 0 đến 4, ứng với D mũ 0 đến D mũ 4, mỗi thanh chia thành phần hạng tô màu và phần số khuyết màu xám: 4 và 0, ghi hạng 4; 3 và 1; 2 và 2; 1 và 3; 0 và 4, ghi số khuyết 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

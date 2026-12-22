@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="73.3pt" height="212.14pt" viewBox="0 0 73.3 212.14">
 <!-- figure s2-graph-game from figs/S2/s2-graph-game.py, function game; fig:pic-game -->
-<metadata id="m3-figure">{"name": "s2-graph-game", "source": "figs/S2/s2-graph-game.py", "function": "game", "labels": ["fig:pic-game"], "sha256": "e564f3aa43abc729d6bc7a777e00fef1990a4079213adba14b158958fba5f0c0"}</metadata>
+<metadata id="m3-figure">{"name": "s2-graph-game", "source": "figs/S2/s2-graph-game.py", "function": "game", "labels": ["fig:pic-game"], "sha256": "cf9f9e8a247218125261dab1d40361e4a817dff0f096a6c382532d2aa063193b", "alt": "Six rows, one for each face of a die from 1 to 6, with tally marks on the right. Face 1 has 3 marks, face 2 has 4, face 3 has 2, face 4 has 4 marks crossed by a fifth, face 5 has 3 and face 6 has 3."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0 0.58 L 40 0.58 L 40 40 L 0 40 Z M 0 0.58 "/>

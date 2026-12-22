@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.04pt" height="130.06pt" viewBox="0 0 377.04 130.06">
 <!-- figure s2-count-opening from figs/S2/s2-count-opening.py, function opening; fig:count-opening -->
-<metadata id="m3-figure">{"name": "s2-count-opening", "source": "figs/S2/s2-count-opening.py", "function": "opening", "labels": ["fig:count-opening"], "sha256": "bb355c5152c3ed499a301f76fa6ede47c28200d9e90a6b652580d82e71772086"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-opening", "source": "figs/S2/s2-count-opening.py", "function": "opening", "labels": ["fig:count-opening"], "sha256": "d5f397bfda18b33c0faa0314a64a45d5b1ba947e23aa1e337e1dd9d8ac915097", "alt": "(a) 735 caps: 7 bags marked 100, 3 cups marked 10 and 5 loose caps. (b) How far to 1000: a number line from 0 to 1000 with a tick at each hundred, a dot at 735 and a flag at 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
