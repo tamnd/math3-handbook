@@ -6,9 +6,11 @@ and that no earlier step gives the identity of the grid.
 """
 
 import numpy as np
-from mhb.figlib import FULL, figure, tint
+from mhb.figlib import FULL, figure
+from mhb.figlib.tikz import CM, FILL
 
 N = 124
+WIDTH, HEIGHT = FULL * 0.95, 3.6
 STEPS = (0, 1, 2, 5, 10, 15)
 ALT = ("Six square pictures. Step 0 is the face of a cat. Steps 1 and 2 are the face cut into slanted strips, steps 5 "
        "and 10 look like noise, and step 15 is the face of step 0 again.")
@@ -50,26 +52,39 @@ assert (pictures[15] == face).all()
 assert all(p.sum() == face.sum() for p in pictures)
 
 
-def outline(a, rows):
-    """One closed polygon with the area of the dark pixels in the rows: in each row up and down along the runs of dark pixels, back
-    along the lower side of the row, and up the left side of the picture to the next row."""
-    pts = []
-    for y in rows:
-        row = [0] + [int(v) for v in a[:, y]] + [0]
-        up = [x for x in range(N) if row[x + 1] > row[x]]
-        down = [x for x in range(1, N + 1) if row[x + 1] < row[x]]
-        assert len(up) == len(down) and sum(q - p for p, q in zip(up, down)) == a[:, y].sum()
-        pts.append((0, y))
-        for p, q in zip(up, down):
-            pts += [(p, y), (p, y + 1), (q, y + 1), (q, y)]
-        pts.append((0, y))
-    return pts + [(0, rows[-1] + 1)]
+def runs(a):
+    """The dark pixels as strokes: (p, q, k) for a run from p to q in the row or column k, and True for rows. The
+    direction with fewer runs keeps the file small."""
+    found = []
+    for lines in (a.T, a):
+        out = []
+        for k, line in enumerate(lines):
+            d = np.diff(np.concatenate(([0], line.astype(int), [0])))
+            out += [(p, q, k) for p, q in zip(np.flatnonzero(d == 1), np.flatnonzero(d == -1))]
+        assert sum(q - p for p, q, _ in out) == a.sum()
+        found.append(out)
+    return min(found, key=len), len(found[0]) <= len(found[1])
 
 
-@figure("n16-prc-opening", size=(FULL * 0.95, 3.6), panels=6, cols=3, alt=ALT)
+W, H = (WIDTH - 2 * 0.2) / 3, (HEIGHT - 0.12 - 0.24) / 2 - 0.24   # inches: the room that figlib gives to one panel
+
+
+def pixels(c, a):
+    """All strokes of a picture in a few paths, in the page coordinates of the panel. The frame and the label fix the scale."""
+    s = c.scale_for(W, H)[0]
+    x0, y0 = W * CM / 2 - N * s / 2, c.used(W, H, (s, s))[1] * CM - N * s
+    strokes, rows = runs(a)
+    for m in range(0, len(strokes), 400):
+        code = []
+        for p, q, k in strokes[m:m + 400]:
+            u, v = ((p, k + 0.5), (q, k + 0.5)) if rows else ((k + 0.5, p), (k + 0.5, q))
+            code.append(f"({x0 + u[0] * s:.4f},{y0 + u[1] * s:.4f})--({x0 + v[0] * s:.4f},{y0 + v[1] * s:.4f})")
+        c.raw(f"\\draw[accent,line width={s:.4f}cm]\n" + "\n".join(code) + ";", layer=FILL)
+
+
+@figure("n16-prc-opening", size=(WIDTH, HEIGHT), panels=6, cols=3, alt=ALT)
 def opening(*canvases):
     for c, t in zip(canvases, STEPS):
-        for y in range(0, N, 4):   # TeX cannot read a path of the whole picture in one line
-            c.path(outline(pictures[t], range(y, y + 4)), color=None, closed=True, fill=tint("accent", 0.0))
         c.path([(0, 0), (N, 0), (N, N), (0, N)], closed=True, color="ink", width=0.4)
         c.label((N / 2, 0), f"step {t}", pos="below", math=False, size="footnotesize", gap=3)
+        pixels(c, pictures[t])
