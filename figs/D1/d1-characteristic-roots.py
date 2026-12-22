@@ -46,7 +46,7 @@ def roots_fig(c):
         ox = k * GAP
         c.axes(ox - 1.3, ox + 2.5, -1.2, 1.2, xlabel="", ylabel="", xticks=[ox - 1, ox + 1, ox + 2],
                xticklabels=["-1", "1", "2"], yticks=[-1, 1], yticklabels=["-i", "i"] if k == 0 else ["", ""],
-               origin=(ox, 0), zero="", over=0.2)
+               origin=(ox, 0), zero="", over=0.2, halo=True)
         if k == 2:
             c.circle((ox, 0), 1.0, color="muted", width=style.CTRL, dash="dashed")
         for r in rs:

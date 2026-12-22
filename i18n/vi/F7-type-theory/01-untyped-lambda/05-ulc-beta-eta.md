@@ -1,7 +1,7 @@
 ---
 title: β và η
 source: content/F7-type-theory/01-untyped-lambda/05-ulc-beta-eta.md
-source_hash: "1afdb405"
+source_hash: "441f9784"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Hạng thức thứ nhất có ba bước: η ở gốc, β ở bên trong, và 
 Một hạng thức $M$ là **chuẩn hóa yếu** nếu nó có một dạng chuẩn tắc. Nó là **chuẩn hóa mạnh** nếu không có dãy vô hạn nào $M = M_0 \to_\beta M_1 \to_\beta M_2 \to_\beta \cdots$. WN và SN là các tập các hạng thức chuẩn hóa yếu và các hạng thức chuẩn hóa mạnh. Với $M \in \mathrm{SN}$, $\nu(M)$ là độ dài của phép rút gọn dài nhất của $M$.
 :::
 
-Một hạng thức chuẩn hóa mạnh là chuẩn hóa yếu: một phép rút gọn không thể tiếp diễn mãi mãi thì dừng lại, tại một dạng chuẩn tắc. Với $M \in \mathrm{SN}$ số $\nu(M)$ tồn tại, vì một hạng thức có hữu hạn redex, nên các phép rút gọn của $M$ tạo thành một cây phân nhánh hữu hạn không có đường đi vô hạn, và một cây như vậy là hữu hạn (@exr:ulc-nu). Một hạng thức chuẩn hóa mạnh vẫn có thể có một đồ thị lớn và các phép rút gọn dài: hạng thức $(\lambda f.\lambda x.f(f x))(\lambda f.\lambda x.f(f x))$, hạng thức tính $2^2$ trong cách mã hóa các số bằng các hạng thức mà mục Liên kết ở cuối chương này nhắc lại, có $12$ hạng thức trong đồ thị rút gọn của nó và $\nu = 6$. Hàm `Longest` của gói tính $\nu$ bằng một phép tìm kiếm trên đồ thị. Trong bảng, $S = \lambda x.\lambda y.\lambda z.x z(y z)$ và $K = \lambda x.\lambda y.x$, hai trong các tổ hợp tử của Curry, các hạng thức đóng mà ông lấy làm các hàm cơ bản [@curry1958].
+Một hạng thức chuẩn hóa mạnh là chuẩn hóa yếu: một phép rút gọn không thể tiếp diễn mãi mãi thì dừng lại, tại một dạng chuẩn tắc. Với $M \in \mathrm{SN}$ số $\nu(M)$ tồn tại, vì một hạng thức có hữu hạn redex, nên các phép rút gọn của $M$ tạo thành một cây phân nhánh hữu hạn không có đường đi vô hạn, và một cây như vậy là hữu hạn (@exr:ulc-nu). Một hạng thức chuẩn hóa mạnh vẫn có thể có một đồ thị lớn và các phép rút gọn dài. Hạng thức $(\lambda f.\lambda x.f(f x))(\lambda f.\lambda x.f(f x))$ tính $2^2$ trong cách mã hóa các số bằng các hạng thức mà mục Liên kết ở cuối chương này nhắc lại. Hạng thức này có $12$ hạng thức trong đồ thị rút gọn của nó và $\nu = 6$. Hàm `Longest` của gói tính $\nu$ bằng một phép tìm kiếm trên đồ thị. Trong bảng, $S = \lambda x.\lambda y.\lambda z.x z(y z)$ và $K = \lambda x.\lambda y.x$, hai trong các tổ hợp tử của Curry, các hạng thức đóng mà ông lấy làm các hàm cơ bản [@curry1958].
 
 ```text
 (λx.xx)((λy.y)z)               6 terms   ν = 3

@@ -1,0 +1,12 @@
+key: chandrasekarangoyalhaeupler2013
+type: article
+authors: [Karthekeyan Chandrasekaran, Navin Goyal, Bernhard Haeupler]
+title: Deterministic Algorithms for the Lovász Local Lemma
+journal: SIAM Journal on Computing
+volume: 42
+number: 6
+year: 2013
+pages: 2132-2155
+doi: 10.1137/100799642
+open: false
+note: Makes the algorithm of Moser and Tardos for the local lemma deterministic and polynomial, by the method of conditional expectations over the records of its repairs, under a condition a little stronger than that of the local lemma.

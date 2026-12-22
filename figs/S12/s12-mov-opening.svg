@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.97pt" height="98.64pt" viewBox="0 0 301.97 98.64">
 <!-- figure s12-mov-opening from figs/S12/s12-mov-opening.py, function mov_opening; fig:mov-opening -->
-<metadata id="m3-figure">{"name": "s12-mov-opening", "source": "figs/S12/s12-mov-opening.py", "function": "mov_opening", "labels": ["fig:mov-opening"], "sha256": "6a7b4322dfe6d61c16f75dbc7ab7512510b59e09ce0f023ea9238d63b1bd2e16", "alt": "A strip with four copies of a small flag on a pole, numbered 1 to 4. Copy 2 looks like copy 1. Copy 3 points the other way. Copy 4 hangs upside down and points the other way again."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-opening", "source": "figs/S12/s12-mov-opening.py", "function": "mov_opening", "labels": ["fig:mov-opening"], "sha256": "a08ddfe557e8af170d44fb72cfdd618e3279044c1cb1acda301da0f4fa561139", "alt": "A strip with four copies of a small flag on a pole, numbered 1 to 4. Copy 2 looks like copy 1. Copy 3 points the other way. Copy 4 hangs upside down and points the other way again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -18,11 +18,15 @@
 </g>
 </g>
 </defs>
+<path fill="#eddfef" d="M 17.96 73.32 L 22.48 73.32 L 22.48 37.05 L 54.22 24.94 L 22.48 12.85 L 17.96 12.85 Z M 17.96 73.32 "/>
+<path fill="#be8bc5" d="M 96.56 73.32 L 101.08 73.32 L 101.08 37.05 L 132.82 24.94 L 101.08 12.85 L 96.56 12.85 Z M 96.56 73.32 "/>
+<path fill="#be8bc5" d="M 205.38 73.32 L 200.86 73.32 L 200.86 37.05 L 169.12 24.94 L 200.86 12.85 L 205.38 12.85 Z M 205.38 73.32 "/>
+<path fill="#be8bc5" d="M 247.72 12.85 L 252.24 12.85 L 252.24 49.14 L 283.98 61.23 L 252.24 73.32 L 247.72 73.32 Z M 247.72 12.85 "/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 4.31 -94.06 L 301.69 -94.06 L 301.69 0 L 4.31 0 Z M 4.31 -94.06 " transform="matrix(0.996, 0, 0, -0.996, -1.476, 2.287)"/>
-<path fill="#eddfef" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 19.5 -71.29 L 24.04 -71.29 L 24.04 -34.89 L 55.9 -22.73 L 24.04 -10.6 L 19.5 -10.6 Z M 19.5 -71.29 " transform="matrix(0.996, 0, 0, -0.996, -1.476, 2.287)"/>
-<path fill="#be8bc5" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 98.39 -71.29 L 102.93 -71.29 L 102.93 -34.89 L 134.79 -22.73 L 102.93 -10.6 L 98.39 -10.6 Z M 98.39 -71.29 " transform="matrix(0.996, 0, 0, -0.996, -1.476, 2.287)"/>
-<path fill="#be8bc5" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 207.61 -71.29 L 203.08 -71.29 L 203.08 -34.89 L 171.22 -22.73 L 203.08 -10.6 L 207.61 -10.6 Z M 207.61 -71.29 " transform="matrix(0.996, 0, 0, -0.996, -1.476, 2.287)"/>
-<path fill="#be8bc5" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 250.1 -10.6 L 254.64 -10.6 L 254.64 -47.03 L 286.5 -59.16 L 254.64 -71.29 L 250.1 -71.29 Z M 250.1 -10.6 " transform="matrix(0.996, 0, 0, -0.996, -1.476, 2.287)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 19.5 -71.29 L 24.04 -71.29 L 24.04 -34.89 L 55.9 -22.73 L 24.04 -10.6 L 19.5 -10.6 Z M 19.5 -71.29 " transform="matrix(0.996, 0, 0, -0.996, -1.476, 2.287)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 98.39 -71.29 L 102.93 -71.29 L 102.93 -34.89 L 134.79 -22.73 L 102.93 -10.6 L 98.39 -10.6 Z M 98.39 -71.29 " transform="matrix(0.996, 0, 0, -0.996, -1.476, 2.287)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 207.61 -71.29 L 203.08 -71.29 L 203.08 -34.89 L 171.22 -22.73 L 203.08 -10.6 L 207.61 -10.6 Z M 207.61 -71.29 " transform="matrix(0.996, 0, 0, -0.996, -1.476, 2.287)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 250.1 -10.6 L 254.64 -10.6 L 254.64 -47.03 L 286.5 -59.16 L 254.64 -71.29 L 250.1 -71.29 Z M 250.1 -10.6 " transform="matrix(0.996, 0, 0, -0.996, -1.476, 2.287)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="34.011" y="89.64"/>
 </g>

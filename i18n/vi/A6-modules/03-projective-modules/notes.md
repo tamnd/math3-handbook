@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A6-modules/03-projective-modules/notes.md
-source_hash: "4be88caa"
+source_hash: "0bf6b9f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Môđun xạ ảnh đã xuất hiện trong lý thuyết số trước khi có tên gọi. Năm 1911, Steinitz nghiên cứu các môđun hữu hạn sinh trên vành các số nguyên của một trường số [@steinitz1911]. Ông chứng minh rằng mỗi môđun như vậy không có xoắn là một tổng trực tiếp của các iđêan, và $I \oplus J \cong R \oplus IJ$, tức là @thm:proj-steinitz. Vậy các lớp iđêan đo xem các môđun này còn cách môđun tự do bao xa.
 
-Giải thức tự do còn có từ sớm hơn nữa. Bài báo năm 1890 của Hilbert về lý thuyết các dạng đại số [@hilbert1890] đã chứng minh định lý cơ sở và định lý syzygy: các quan hệ giữa các phần tử sinh của một môđun trên một vành đa thức lại có những quan hệ riêng của chúng, và chuỗi này dừng sau nhiều nhất $n$ bước với $n$ biến.
+Giải thức tự do còn có từ sớm hơn nữa. Bài báo năm 1890 của Hilbert về lý thuyết các dạng đại số [@hilbert1890] đã chứng minh định lý cơ sở và định lý syzygy. Định lý thứ hai nói rằng các quan hệ giữa các phần tử sinh của một môđun trên một vành đa thức lại có những quan hệ riêng của chúng, và chuỗi này dừng sau nhiều nhất $n$ bước với $n$ biến.
 
 Cartan và Eilenberg đặt tên cho môđun xạ ảnh trong cuốn *Homological Algebra* [@cartaneilenberg1956], lấy tính chất nâng làm định nghĩa, và xây dựng các hàm tử dẫn xuất trên các giải thức xạ ảnh. Năm 1958, Kaplansky chứng minh rằng môđun xạ ảnh trên một vành địa phương là tự do, kể cả khi không có điều kiện hữu hạn sinh [@kaplansky1958]; @exr:proj-kaplansky là trường hợp hữu hạn sinh.
 

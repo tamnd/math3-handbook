@@ -13,7 +13,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
 from s12kit_dist import LIGHT, dist2, mid, plane  # noqa: E402
 
-from mhb.figlib import figure  # noqa: E402
+from mhb.figlib import FILL, figure  # noqa: E402
 
 A, B, D = np.array([-2, -1]), np.array([3, 0]), np.array([0, 3])
 M = mid(B, D)
@@ -25,7 +25,8 @@ assert dist2(A, B) == dist2(D, C) == 26 and dist2(B, C) == dist2(A, D) == 20
 @figure("s12-dist-parallelogram", size=(2.8, 2.2), alt="A coordinate plane from -3 to 6 across and -2 to 5 up. A parallelogram has the corners A at (-2, -1), B at (3, 0), C at (5, 4) and D at (0, 3). The two diagonals AC and BD cross at M at (1.5, 1.5).")
 def parallelogram(c):
     P = plane(c, -3, 6, -2, 5, unit=0.4, numbers=False)
-    c.polygon([P(A), P(B), P(C), P(D)], fill=LIGHT, color="accent", width=1.2)
+    c.polygon([P(A), P(B), P(C), P(D)], fill=LIGHT, color=None, layer=FILL)    # under the axes
+    c.polygon([P(A), P(B), P(C), P(D)], color="accent", width=1.2)
     c.segment(P(A), P(C), color="muted", width=0.8, dash="dashed")
     c.segment(P(B), P(D), color="muted", width=0.8, dash="dashed")
     c.point(P(M), "M", pos="below", r=1.8)

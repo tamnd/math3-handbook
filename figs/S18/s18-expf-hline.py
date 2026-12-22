@@ -14,7 +14,7 @@ assert abs(XS[0] + 1) < 1e-12 and abs(XS[1] - 1.585) < 1e-3 and abs(XS[2] - 2.58
 def halo_axes(c, *args, **kw):
     """Draw the axes and put a halo under each tick label, because the curves cross them."""
     n0 = len(c.items)
-    c.axes(*args, **kw)
+    c.axes(*args, **kw, halo=True)
     for it in c.items[n0:]:
         if it["kind"] == "label":
             it["halo"] = True

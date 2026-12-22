@@ -8,7 +8,7 @@ Gentzen introduced the sequent calculi LJ and LK in his thesis, published in two
 
 The calculi without structural rules come later. Ketonen found in 1944 that the rules of classical logic can be made invertible, and Kleene, in his book of 1952, gave calculi G3 in which weakening and contraction are built into the rules [@kleene1952]. Troelstra and Schwichtenberg named the forms used here G3ip and G3cp and proved height-preserving admissibility for them [@troelstra2000]. Craig proved his interpolation theorem for predicate logic in 1957 [@craig1957]. Maehara gave the proof from cut-free derivations by a split of the left side, and Schütte carried it over to intuitionistic logic.
 
-The search in LJ loops, and three people found the remedy of @sec:cutel-g4ip. Vorob'ev described a calculus of this kind in the 1950s, Dyckhoff gave G4ip, called LJT in his paper, with a proof that every search in it stops [@dyckhoff1992], and Hudelmaier used a calculus of the same kind for a decision procedure in space $O(n \log n)$ [@hudelmaier1993].
+The search in LJ loops, and three people found the remedy of @sec:cutel-g4ip. Vorob'ev described a calculus of this kind in the 1950s. Dyckhoff gave G4ip, called LJT in his paper, with a proof that every search in it stops [@dyckhoff1992]. Hudelmaier used a calculus of the same kind for a decision procedure in space $O(n \log n)$ [@hudelmaier1993].
 
 ## Where it goes
 

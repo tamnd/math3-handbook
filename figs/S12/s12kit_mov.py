@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import math
 
-from mhb.figlib import fmt, tint
+from mhb.figlib import FILL, fmt, tint
 
 LINE = 0.8
 START = tint("accent", 0.85)
@@ -72,7 +72,8 @@ def close(p, q) -> bool:
 
 
 def draw_shape(c, pts, image: bool = False, fill=None):
-    c.polygon(pts, fill=fill or (IMAGE if image else START), color="ink", width=LINE)
+    c.polygon(pts, fill=fill or (IMAGE if image else START), color=None, layer=FILL)    # under the axes
+    c.polygon(pts, color="ink", width=LINE)
 
 
 def mirror(c, p, q, label: str | None = None, pos="auto"):

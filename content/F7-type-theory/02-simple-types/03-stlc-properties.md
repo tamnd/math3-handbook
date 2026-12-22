@@ -2,7 +2,7 @@
 title: Basic properties
 ---
 
-This section proves the facts about typing that every later proof uses: a context can grow, a typing can be taken apart rule by rule, a typed term can be put for a variable of its type, and a β-step keeps the type. The last of these is **subject reduction**. Its converse fails, and the section ends with a term that shows it.
+This section proves the facts about typing that every later proof uses. A context can grow, a typing can be taken apart rule by rule, a typed term can be put for a variable of its type, and a β-step keeps the type. The last of these is **subject reduction**. Its converse fails, and the section ends with a term that shows it.
 
 The statements are given in the style of Curry, for pure λ-terms. The proofs work in the style of Church with no change, since the rules have the same shapes in both styles (@sec:stlc-rules), and each proof goes through the rules one at a time. Where the two styles differ, the statement says so.
 
@@ -34,7 +34,7 @@ Part 2 with $\Delta$ a reordering of $\Gamma$ shows that the order of a context 
 :::
 
 ::: proof
-Each form of term is the conclusion of one rule only, so the last rule of a derivation of $\Gamma \vdash M : A$ is var if $M$ is a variable, ${\to}\mathrm{E}$ if $M$ is an application and ${\to}\mathrm{I}$ if $M$ is an abstraction. Parts 1 and 2 are the premises of var and ${\to}\mathrm{E}$. For part 3 the last rule is ${\to}\mathrm{I}$, with the premise $\Gamma, x' : A \vdash M' : B$ for some $\lambda x'.M' =_\alpha \lambda x.M$; renaming $x'$ to $x$ in this derivation, as in the proof of @prop:stlc-weakening, gives $\Gamma, x : A \vdash M : B$. Part 4 follows from parts 2 and 3 by induction on the term: the parts of an application have types in $\Gamma$, and the body of an abstraction has a type in $\Gamma, x : A$.
+Each form of term is the conclusion of one rule only. So the last rule of a derivation of $\Gamma \vdash M : A$ is var if $M$ is a variable, ${\to}\mathrm{E}$ if $M$ is an application and ${\to}\mathrm{I}$ if $M$ is an abstraction. Parts 1 and 2 are the premises of var and ${\to}\mathrm{E}$. For part 3 the last rule is ${\to}\mathrm{I}$, with the premise $\Gamma, x' : A \vdash M' : B$ for some $\lambda x'.M' =_\alpha \lambda x.M$; renaming $x'$ to $x$ in this derivation, as in the proof of @prop:stlc-weakening, gives $\Gamma, x : A \vdash M : B$. Part 4 follows from parts 2 and 3 by induction on the term: the parts of an application have types in $\Gamma$, and the body of an abstraction has a type in $\Gamma, x : A$.
 :::
 
 The generation lemma is used in each proof below, to go from a judgement about a term to judgements about its parts. It is the reason that every proof by induction on derivations can also be read as a proof by induction on terms.
@@ -94,11 +94,11 @@ So β-steps keep types. This is the property of a typed language that its progra
 
 There are $10180$ closed terms of size at most $10$, and $6376$ of them are typable. They have $5417$ one-step reducts in all, and the test finds no failure. In $301$ of the pairs the reduct has strictly more types than the term. The first of them, in the order of the search, is
 $$ \lambda x.\lambda y.(\lambda z.y)(y x) \;:\; \alpha \to (\alpha \to \beta) \to \alpha \to \beta, \qquad \lambda x.\lambda y.y \;:\; \alpha \to \beta \to \beta. $$
-The term on the left applies $y$ to $x$, so the type of $y$ must take the type of $x$ as its argument; the step deletes $y x$, and the reduct no longer ties the two types.
+The term on the left applies $y$ to $x$, so the type of $y$ must take the type of $x$ as its argument. The step deletes $y x$, and the reduct no longer ties the two types.
 
 The converse of the theorem, subject expansion, fails: a term with a typable reduct need not be typable. `ExampleTypable_expansion` searches the closed terms by size, and the first term with no type and a typable reduct is
 $$ \lambda x.(\lambda y.x)(x x) \to_\beta \lambda x.x \;:\; \alpha \to \alpha. $$
-The left side has the subterm $x x$, so it has no type by @prop:stlc-no-omega, but the step deletes $x x$. The function $\lambda y.x$ ignores its argument, and the argument is the part that has no type. So the set of typable terms is closed under reduction but not under expansion, and the typed calculus has fewer equations than the untyped one: $(\lambda y.x)(x x) =_\beta x$ holds between untyped terms, but only one side is a typed term.
+The left side has the subterm $x x$, so it has no type by @prop:stlc-no-omega, but the step deletes $x x$. The function $\lambda y.x$ ignores its argument, and the argument is the part that has no type. So the set of typable terms is closed under reduction but not under expansion. The typed calculus also has fewer equations than the untyped one: $(\lambda y.x)(x x) =_\beta x$ holds between untyped terms, but only one side is a typed term.
 
 ::: check chk:stlc-properties
 1. Use @prop:stlc-generation to show that $\lambda x.\lambda y.x y(y x)$ has no type in the empty context.

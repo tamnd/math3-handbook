@@ -13,7 +13,7 @@ assert 2 ** 5 == 32 and 5 ** 2 == 25
 def halo_axes(c, *args, **kw):
     """Draw the axes and put a halo under each tick label, because the curves cross them."""
     n0 = len(c.items)
-    c.axes(*args, **kw)
+    c.axes(*args, **kw, halo=True)
     for it in c.items[n0:]:
         if it["kind"] == "label":
             it["halo"] = True
@@ -26,6 +26,6 @@ def opening(c):
     c.function(lambda x: 2 ** x, -2.6, 5.0, n=301, color="accent")
     c.point((X0, X0 ** 2), color="ink")
     c.point((2, 4), color="ink", label="(2, 4)", pos="above left")
-    c.point((4, 16), color="ink", label="(4, 16)", pos="left")
+    c.point((4, 16), color="ink", label="(4, 16)", pos="left", halo=True)
     c.label((5.0, 25), "y = x^2", pos="right", color="ink")
     c.label((5.0, 32), "y = 2^x", pos="right", color="accent")

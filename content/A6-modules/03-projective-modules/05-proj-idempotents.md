@@ -54,7 +54,7 @@ Input: a square matrix $e$ over $\mathbb{Z}$, $\mathbb{Q}$ or $\mathbb{Z}[\sqrt{
 3. Over $\mathbb{Z}$ or $\mathbb{Q}$, compute the rank over $\mathbb{Q}$ by Gaussian elimination. Over $\mathbb{Z}[\sqrt{-5}]$, replace each entry $a + b\sqrt{-5}$ by the $2 \times 2$ block $\begin{pmatrix} a & -5b \\ b & a \end{pmatrix}$, compute the rank of the result over $\mathbb{Q}$ and divide it by $2$.
 :::
 
-The block in step 3 is the matrix of multiplication by $a + b\sqrt{-5}$ on $K = \mathbb{Q}(\sqrt{-5})$ in the basis $1$, $\sqrt{-5}$. So the block matrix is the matrix of $e$ as a $\mathbb{Q}$-linear map of $K^n$, and since $K$ has dimension $2$ over $\mathbb{Q}$, its rank over $\mathbb{Q}$ is twice the rank of $e$ over $K$. The case $\mathbb{Z}[\sqrt{-5}]$ in `examples/A6/projective`:
+The block in step 3 is the matrix of multiplication by $a + b\sqrt{-5}$ on $K = \mathbb{Q}(\sqrt{-5})$ in the basis $1$, $\sqrt{-5}$. So the block matrix is the matrix of $e$ as a $\mathbb{Q}$-linear map of $K^n$. Since $K$ has dimension $2$ over $\mathbb{Q}$, its rank over $\mathbb{Q}$ is twice the rank of $e$ over $K$. The case $\mathbb{Z}[\sqrt{-5}]$ in `examples/A6/projective`:
 
 ```go file=examples/A6/projective/projective.go region=idempotent
 if !IsIdempotent[Z5](Sqrt5{}, e) {
@@ -64,7 +64,7 @@ tr := Trace[Z5](Sqrt5{}, e)
 rank := RankQ(RealForm(e)) / 2
 ```
 
-The tests check four idempotents over $\mathbb{Q}$, among them $\begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$ and one of rank $2$ in $M_3(\mathbb{Q})$, and reject the matrix of ones. Over $\mathbb{Z}[\sqrt{-5}]$ they check that the matrix $e$ of @eq:proj-ideal-idempotent is idempotent with trace $1$ and rank $1$, that $1 - e$ is idempotent of rank $1$, that the first row of $e$ is $-(2, 1 + \sqrt{-5})$, and that no element of small size has norm $2$.
+The tests check four idempotents over $\mathbb{Q}$, among them $\begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$ and one of rank $2$ in $M_3(\mathbb{Q})$, and reject the matrix of ones. Over $\mathbb{Z}[\sqrt{-5}]$ they check that the matrix $e$ of @eq:proj-ideal-idempotent is idempotent with trace $1$ and rank $1$, and that $1 - e$ is idempotent of rank $1$. They also check that the first row of $e$ is $-(2, 1 + \sqrt{-5})$, and that no element of small size has norm $2$.
 
 ::: check chk:proj-idempotents
 1. Show that $e = \begin{pmatrix} 2 & -2 \\ 1 & -1 \end{pmatrix}$ is idempotent over $\mathbb{Q}$, and find its trace, its image and its kernel.

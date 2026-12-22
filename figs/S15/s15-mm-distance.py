@@ -13,7 +13,7 @@ assert (4 * 1 + 2 * (-2)) == 0  # OP = (4, 2) is at right angles to the directio
 
 @figure("s15-mm-distance", size=(WIDE, 2.6), alt="A falling straight line. From the origin, three segments go to points of the line. The middle one, to the point (4, 2), is the shortest and meets the line at a right angle.")
 def distance(c):
-    c.axes(-0.8, 6.8, -1.2, 9.5, xticks=[2, 4, 6], yticks=[2, 4, 6, 8], grid=True, zero="")
+    c.axes(-0.8, 6.8, -1.2, 9.5, xticks=[2, 4, 6], yticks=[2, 4, 6, 8], grid=True, zero="", halo=True)
     c.function(line, 0.3, 5.6, color="ink")
     for x in (1, 6):
         c.segment((0, 0), (x, line(x)), color="muted", dash="dashed")

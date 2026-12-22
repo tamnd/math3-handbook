@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="182.8pt" viewBox="0 0 301.77 182.8">
 <!-- figure s12-mov-find-centre from figs/S12/s12-mov-find-centre.py, function mov_find_centre; fig:mov-find-centre -->
-<metadata id="m3-figure">{"name": "s12-mov-find-centre", "source": "figs/S12/s12-mov-find-centre.py", "function": "mov_find_centre", "labels": ["fig:mov-find-centre"], "sha256": "233b888ab5689d9aaf685365ae685de13644bc03c95d413f64fc2090122a3ac6", "alt": "A triangle ABC on the right and its turned image A prime B prime C prime on the left. Thin segments join A to A prime and B to B prime. A dashed line crosses each of them at its middle at a right angle, and the two dashed lines meet at the centre O."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-find-centre", "source": "figs/S12/s12-mov-find-centre.py", "function": "mov_find_centre", "labels": ["fig:mov-find-centre"], "sha256": "1764e3c8e50a0c58870e3b18e93f05d40b7250e785adc64d684ef020ae267579", "alt": "A triangle ABC on the right and its turned image A prime B prime C prime on the left. Thin segments join A to A prime and B to B prime. A dashed line crosses each of them at its middle at a right angle, and the two dashed lines meet at the centre O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -45,8 +45,10 @@
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 4.31 -59.47 L 301.69 -59.47 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 4.31 -29.74 L 301.69 -29.74 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 4.31 0 L 301.69 0 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>
-<path fill="#eddfef" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 271.96 -118.94 L 212.49 -29.74 L 271.96 -59.47 Z M 271.96 -118.94 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>
-<path fill="#be8bc5" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 123.25 -29.74 L 34.04 -89.21 L 63.78 -29.74 Z M 123.25 -29.74 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>
+<path fill="#eddfef" d="M 269.6 121.01 L 210.19 31.9 L 269.6 61.6 Z M 269.6 121.01 "/>
+<path fill="#be8bc5" d="M 121.05 31.9 L 31.94 91.3 L 61.64 31.9 Z M 121.05 31.9 "/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 271.96 -118.94 L 212.49 -29.74 L 271.96 -59.47 Z M 271.96 -118.94 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 123.25 -29.74 L 34.04 -89.21 L 63.78 -29.74 Z M 123.25 -29.74 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 271.96 -118.94 L 123.25 -29.74 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 202.31 -77.16 L 205.12 -72.46 L 200.41 -69.65 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 212.49 -29.74 L 34.04 -89.21 " transform="matrix(0.999, 0, 0, -0.999, -2.064, 2.193)"/>

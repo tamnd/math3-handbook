@@ -11,14 +11,14 @@ Every formula in a derivation in LJ is a subformula of a formula of its end sequ
 :::
 
 ::: proof
-For each rule of LJ, every formula of a premise is a subformula of a formula of the conclusion: the right rules and the left rules for $\wedge$ and $\vee$ replace a formula by its parts, and the premises of $\mathrm{L}{\to}$ have $A$ on the right and $B$ on the left, both parts of $A \to B$. Induction on the height gives the claim for the whole derivation.
+For each rule of LJ, every formula of a premise is a subformula of a formula of the conclusion. The right rules and the left rules for $\wedge$ and $\vee$ replace a formula by its parts. The premises of $\mathrm{L}{\to}$ have $A$ on the right and $B$ on the left, both parts of $A \to B$. Induction on the height gives the claim for the whole derivation.
 :::
 
 With @thm:cutel-hauptsatz, a sequent derivable in LJ + Cut has a derivation in which every formula is a subformula of the end sequent.
 
 ## Consistency and the disjunction property
 
-The sequent $\Rightarrow \bot$ is not derivable in LJ + Cut. By @thm:cutel-hauptsatz it would be derivable in LJ, and no rule of LJ ends in $\Rightarrow \bot$: an axiom and $\mathrm{L}{\bot}$ need a formula on the left, a left rule needs one to act on, and a right rule makes a compound formula on the right. So LJ + Cut is consistent, and by @thm:cutel-translation so is intuitionistic natural deduction.
+The sequent $\Rightarrow \bot$ is not derivable in LJ + Cut. By @thm:cutel-hauptsatz it would be derivable in LJ. But no rule of LJ ends in $\Rightarrow \bot$. An axiom and $\mathrm{L}{\bot}$ need a formula on the left, a left rule needs one to act on, and a right rule makes a compound formula on the right. So LJ + Cut is consistent, and by @thm:cutel-translation so is intuitionistic natural deduction.
 
 ::: proposition prop:cutel-disjunction (Disjunction property)
 If $\Rightarrow A \vee B$ is derivable in LJ + Cut, then $\Rightarrow A$ or $\Rightarrow B$ is derivable.
@@ -43,14 +43,14 @@ Fix a sequent $S$, let $\mathrm{Sub}$ be the set of subformulas of its formulas,
 
 The value $h^*(\Gamma \Rightarrow C)$ depends only on the set of formulas of $\Gamma$ and on $C$, and not on the number of copies. Indeed, if $\Gamma$ and $\Gamma'$ have the same formulas, contraction takes $\Gamma$ to the set of its formulas and weakening takes this set to $\Gamma'$, and both keep the height (@lem:cutel-weaken, @thm:cutel-admissible).
 
-Now build for each derivable sequent $T$ a derivation $e(T)$, by induction on $h^*(T)$: take a derivation of $T$ of least height, and replace the derivation of each premise $T'$ of its last rule by $e(T')$. Since $h^*(T') \leq h^*(T) - 1$, induction shows that $e(T)$ has height $h^*(T)$, and that along every branch of $e(T)$ the value of $h^*$ goes down strictly at each step. Two sequents on a branch therefore have different values of $h^*$, so they differ in the set of formulas on the left or in the formula on the right. There are at most $2^s$ sets and $s$ right sides, so a branch has at most $s \cdot 2^s$ sequents, and $h^*(S) \leq s \cdot 2^s$.
+Now build for each derivable sequent $T$ a derivation $e(T)$, by induction on $h^*(T)$. Take a derivation of $T$ of least height, and replace the derivation of each premise $T'$ of its last rule by $e(T')$. Since $h^*(T') \leq h^*(T) - 1$, induction shows that $e(T)$ has height $h^*(T)$, and that along every branch of $e(T)$ the value of $h^*$ goes down strictly at each step. Two sequents on a branch therefore have different values of $h^*$, so they differ in the set of formulas on the left or in the formula on the right. There are at most $2^s$ sets and $s$ right sides, so a branch has at most $s \cdot 2^s$ sequents, and $h^*(S) \leq s \cdot 2^s$.
 
 So $S$ is derivable if and only if it has a derivation of height at most $s \cdot 2^s$. Each sequent is the conclusion of finitely many instances of the rules, so there are finitely many such derivations, and a search through all of them decides the question.
 :::
 
 ## Interpolation
 
-If $A \to B$ is a tautology of classical logic and $A$ and $B$ share some atoms, then there is a formula $I$ in the shared atoms such that $A \to I$ and $I \to B$ are tautologies: take for $I$ the formula that says "some assignment to the atoms of $A$ outside $B$ makes $A$ true", written with $\vee$ over the finitely many choices. Craig proved the theorem for predicate logic with a cut-free calculus [@craig1957]. For intuitionistic logic the truth tables are not available, but the cut-free derivation gives the formula.
+If $A \to B$ is a tautology of classical logic and $A$ and $B$ share some atoms, then there is a formula $I$ in the shared atoms such that $A \to I$ and $I \to B$ are tautologies. Take for $I$ the formula that says "some assignment to the atoms of $A$ outside $B$ makes $A$ true", written with $\vee$ over the finitely many choices. Craig proved the theorem for predicate logic with a cut-free calculus [@craig1957]. For intuitionistic logic the truth tables are not available, but the cut-free derivation gives the formula.
 
 ::: theorem thm:cutel-interpolation (Craig interpolation)
 Let $\Gamma_1, \Gamma_2 \Rightarrow C$ be derivable in LJ. Then there is a formula $I$ such that $\Gamma_1 \Rightarrow I$ and $\Gamma_2, I \Rightarrow C$ are derivable in LJ, and every atom of $I$ occurs both in $\Gamma_1$ and in $\Gamma_2, C$. In particular, if $A \Rightarrow B$ is derivable, there is a formula $I$ with $A \Rightarrow I$ and $I \Rightarrow B$ derivable, whose atoms occur in both $A$ and $B$.
@@ -69,7 +69,7 @@ Induction on the height of a derivation $d$ in LJ of $\Gamma_1, \Gamma_2 \Righta
 
 *$\mathrm{L}{\to}$ on $A \to B$ in part 2.* The left premise $\Gamma, A \to B \Rightarrow A$, with the same split, gives $J$ with $\Gamma_1 \Rightarrow J$ and $\Gamma_2, J \Rightarrow A$. The right premise, with $B$ in part 2, gives $K$ with $\Gamma_1 \Rightarrow K$ and $\Gamma_2', B, K \Rightarrow C$, where $\Gamma_2 = \Gamma_2', A \to B$. Take $I = J \wedge K$. Then $\Gamma_1 \Rightarrow J \wedge K$, and $\Gamma_2, J \wedge K \Rightarrow C$ follows by $\mathrm{L}{\wedge}$ and $\mathrm{L}{\to}$ on $A \to B$ from the two sequents above, weakened.
 
-*$\mathrm{L}{\to}$ on $A \to B$ in part 1.* Here the left premise has $A$ on the right, and $A$ comes from part 1, so we split it the other way: with $\Gamma_2$ as the first part, it gives $J$ with $\Gamma_2 \Rightarrow J$ and $\Gamma_1, J \Rightarrow A$. The right premise, with $B$ in part 1, gives $K$ with $\Gamma_1', B \Rightarrow K$ and $\Gamma_2, K \Rightarrow C$, where $\Gamma_1 = \Gamma_1', A \to B$. Take $I = J \to K$. For $\Gamma_1 \Rightarrow J \to K$, apply $\mathrm{R}{\to}$ and then $\mathrm{L}{\to}$ on $A \to B$ to $\Gamma_1, J \Rightarrow A$ and to $\Gamma_1', J, B \Rightarrow K$. For $\Gamma_2, J \to K \Rightarrow C$, apply $\mathrm{L}{\to}$ on $J \to K$ to $\Gamma_2, J \to K \Rightarrow J$ (from $\Gamma_2 \Rightarrow J$ by weakening) and to $\Gamma_2, K \Rightarrow C$. The atoms of $J$ occur in $\Gamma_2$ and in $\Gamma_1, A$, so in $\Gamma_1$, and those of $K$ occur in $\Gamma_1$ and in $\Gamma_2, C$.
+*$\mathrm{L}{\to}$ on $A \to B$ in part 1.* Here the left premise has $A$ on the right, and $A$ comes from part 1, so we split it the other way. With $\Gamma_2$ as the first part, it gives $J$ with $\Gamma_2 \Rightarrow J$ and $\Gamma_1, J \Rightarrow A$. The right premise, with $B$ in part 1, gives $K$ with $\Gamma_1', B \Rightarrow K$ and $\Gamma_2, K \Rightarrow C$, where $\Gamma_1 = \Gamma_1', A \to B$. Take $I = J \to K$. For $\Gamma_1 \Rightarrow J \to K$, apply $\mathrm{R}{\to}$ and then $\mathrm{L}{\to}$ on $A \to B$ to $\Gamma_1, J \Rightarrow A$ and to $\Gamma_1', J, B \Rightarrow K$. For $\Gamma_2, J \to K \Rightarrow C$, apply $\mathrm{L}{\to}$ on $J \to K$ to $\Gamma_2, J \to K \Rightarrow J$ (from $\Gamma_2 \Rightarrow J$ by weakening) and to $\Gamma_2, K \Rightarrow C$. The atoms of $J$ occur in $\Gamma_2$ and in $\Gamma_1, A$, so in $\Gamma_1$, and those of $K$ occur in $\Gamma_1$ and in $\Gamma_2, C$.
 
 For the last claim, take $\Gamma_1 = A$ and $\Gamma_2$ empty.
 :::

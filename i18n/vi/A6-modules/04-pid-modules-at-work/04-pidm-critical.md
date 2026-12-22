@@ -1,7 +1,7 @@
 ---
 title: Nhóm tới hạn của một đồ thị
 source: content/A6-modules/04-pid-modules-at-work/04-pidm-critical.md
-source_hash: "91c96a31"
+source_hash: "0308f9a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Cho $G$ là một đồ thị liên thông với $n \geq 2$ đỉnh.
 
 Với hình vuông có một đường chéo của @ex:lap-square, có các cạnh $12$, $23$, $34$, $41$ và $13$, việc xóa đỉnh $4$ cho
 $$ L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}, \qquad \det L_4 = 8 , $$
-còn việc xóa đỉnh $2$ cho một ma trận khác, cũng có định thức $8$. Các phần tử $-1$ của $L_4$ là phần tử khả nghịch, nên $\Delta_1 = 1$, và $\Delta_2 = 1$ cũng vậy (định thức con trên các hàng $1, 2$ và các cột $2, 3$ là $1 + 2 = 3$, và định thức con trên các hàng $1, 2$ và các cột $1, 2$ là $5$). Vậy $K(G) \cong \mathbb{Z}/8$. @exr:pidm-square-diagonal tìm ra kết quả này bằng các phép biến đổi.
+còn việc xóa đỉnh $2$ cho một ma trận khác, cũng có định thức $8$. Các phần tử $-1$ của $L_4$ là phần tử khả nghịch, nên $\Delta_1 = 1$, và $\Delta_2 = 1$ cũng vậy. Thật vậy, định thức con trên các hàng $1, 2$ và các cột $2, 3$ là $1 + 2 = 3$, và định thức con trên các hàng $1, 2$ và các cột $1, 2$ là $5$. Vậy $K(G) \cong \mathbb{Z}/8$. @exr:pidm-square-diagonal tìm ra kết quả này bằng các phép biến đổi.
 
 ::: algorithm alg:pidm-critical (Nhóm tới hạn của một đồ thị)
 Đầu vào: một đồ thị liên thông $G$ trên các đỉnh $1, \dots, n$, cho bởi danh sách cạnh của nó. Đầu ra: các nhân tử bất biến $d_i > 1$ của $K(G)$ và cấp của nó.
@@ -111,13 +111,13 @@ Cấu hình ổn định mà một quá trình dừng lại không phụ thuộc
 Một cấu hình ổn định $c$ trên các đỉnh $v \neq q$ là *hồi quy* khi phép thử sau thành công: cộng vào mỗi $c_v$ số cạnh từ $v$ đến $q$, rồi ổn định hóa. Phép thử thành công khi mỗi đỉnh $v \neq q$ bắn đúng một lần.
 :::
 
-Đây là phép thử đốt cháy của Dhar. Tên gọi này đến từ một đám cháy bắt đầu tại $q$: một đỉnh bốc cháy khi số chip của nó ít nhất bằng số cạnh của nó mà ngọn lửa chưa lan tới, và $c$ là hồi quy khi ngọn lửa lan tới mọi đỉnh.
+Đây là phép thử đốt cháy của Dhar. Tên gọi này đến từ một đám cháy bắt đầu tại $q$. Một đỉnh bốc cháy khi số chip của nó ít nhất bằng số cạnh của nó mà ngọn lửa chưa lan tới. Cấu hình $c$ là hồi quy khi ngọn lửa lan tới mọi đỉnh.
 
 ::: theorem thm:pidm-recurrent-group (Các cấu hình hồi quy)
 Cho $G$ liên thông, với một đỉnh hút $q$. Mỗi lớp kề của $L_q\mathbb{Z}^{n-1}$ trong $\mathbb{Z}^{n-1}$ chứa đúng một cấu hình hồi quy. Vậy số cấu hình hồi quy là $|K(G)| = \det L_q$.
 :::
 
-Ta không chứng minh định lý này; xem [@biggs1999] và @exr:pidm-sandpile. Trên chu trình $C_4$ với đỉnh hút $4$, một cấu hình ổn định đặt $0$ hoặc $1$ chip lên mỗi đỉnh $1, 2, 3$, và các cấu hình hồi quy là bốn cấu hình có nhiều nhất một đỉnh trống (@exr:pidm-cycle-four), phù hợp với $K(C_4) \cong \mathbb{Z}/4$. Trên $C_5$ với các đỉnh $0, \dots, 4$ và đỉnh hút $4$, cấu hình $(3, 0, 1, 0)$ trên các đỉnh $0, 1, 2, 3$ không ổn định; một lần bắn đỉnh $0$ biến nó thành $(1, 1, 1, 0)$, một cấu hình ổn định. Các bài kiểm thử đếm các cấu hình hồi quy của $C_4$, $C_5$, $K_4$, bánh xe $W_4$ và hình vuông có một đường chéo, và nhận được $4$, $5$, $16$, $45$ và $8$, đúng bằng cấp của các nhóm tới hạn.
+Ta không chứng minh định lý này; xem [@biggs1999] và @exr:pidm-sandpile. Trên chu trình $C_4$ với đỉnh hút $4$, một cấu hình ổn định đặt $0$ hoặc $1$ chip lên mỗi đỉnh $1, 2, 3$. Các cấu hình hồi quy là bốn cấu hình có nhiều nhất một đỉnh trống (@exr:pidm-cycle-four), phù hợp với $K(C_4) \cong \mathbb{Z}/4$. Trên $C_5$ với các đỉnh $0, \dots, 4$ và đỉnh hút $4$, cấu hình $(3, 0, 1, 0)$ trên các đỉnh $0, 1, 2, 3$ không ổn định; một lần bắn đỉnh $0$ biến nó thành $(1, 1, 1, 0)$, một cấu hình ổn định.
 
 ::: check chk:pidm-critical
 1. Tìm ma trận Laplace rút gọn của đường đi có ba đỉnh, với $q$ là một đỉnh đầu mút, và tìm nhóm tới hạn của nó.

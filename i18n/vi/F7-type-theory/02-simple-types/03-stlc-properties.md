@@ -1,12 +1,12 @@
 ---
 title: Các tính chất cơ bản
 source: content/F7-type-theory/02-simple-types/03-stlc-properties.md
-source_hash: "5376a493"
+source_hash: "694cefe9"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này chứng minh các sự kiện về phép định kiểu mà mọi chứng minh về sau đều dùng: một ngữ cảnh có thể lớn thêm, một phép định kiểu có thể được tháo rời theo từng quy tắc, một hạng thức có kiểu có thể được đặt vào chỗ một biến cùng kiểu, và một bước β giữ nguyên kiểu. Sự kiện cuối là **tính bảo toàn kiểu qua rút gọn**. Chiều ngược lại của nó không đúng, và mục này kết thúc với một hạng thức cho thấy điều đó.
+Mục này chứng minh các sự kiện về phép định kiểu mà mọi chứng minh về sau đều dùng. Một ngữ cảnh có thể lớn thêm, một phép định kiểu có thể được tháo rời theo từng quy tắc, một hạng thức có kiểu có thể được đặt vào chỗ một biến cùng kiểu, và một bước β bảo toàn kiểu. Sự kiện cuối là **tính bảo toàn kiểu qua rút gọn**. Chiều ngược lại của nó không đúng, và mục này kết thúc với một hạng thức cho thấy điều đó.
 
 Các phát biểu được cho theo phong cách Curry, cho các λ-hạng thức thuần. Các chứng minh dùng được theo phong cách Church mà không cần thay đổi, vì các quy tắc có cùng hình dạng trong cả hai phong cách (@sec:stlc-rules), và mỗi chứng minh đi qua các quy tắc từng cái một. Ở chỗ hai phong cách khác nhau, phát biểu nói rõ điều đó.
 
@@ -38,7 +38,7 @@ Phần 2 với $\Delta$ là một cách sắp lại thứ tự của $\Gamma$ ch
 :::
 
 ::: proof
-Mỗi dạng hạng thức là kết luận của chỉ một quy tắc, nên quy tắc cuối của một phép suy dẫn của $\Gamma \vdash M : A$ là var nếu $M$ là một biến, ${\to}\mathrm{E}$ nếu $M$ là một phép áp dụng và ${\to}\mathrm{I}$ nếu $M$ là một phép trừu tượng hóa. Các phần 1 và 2 là các tiền đề của var và ${\to}\mathrm{E}$. Với phần 3 quy tắc cuối là ${\to}\mathrm{I}$, với tiền đề $\Gamma, x' : A \vdash M' : B$ cho một $\lambda x'.M' =_\alpha \lambda x.M$ nào đó; đổi tên $x'$ thành $x$ trong phép suy dẫn này, như trong chứng minh của @prop:stlc-weakening, cho $\Gamma, x : A \vdash M : B$. Phần 4 suy ra từ các phần 2 và 3 bằng quy nạp trên hạng thức: các phần của một phép áp dụng có kiểu trong $\Gamma$, và thân của một phép trừu tượng hóa có một kiểu trong $\Gamma, x : A$.
+Mỗi dạng hạng thức là kết luận của chỉ một quy tắc. Vậy quy tắc cuối của một phép suy dẫn của $\Gamma \vdash M : A$ là var nếu $M$ là một biến, ${\to}\mathrm{E}$ nếu $M$ là một phép áp dụng và ${\to}\mathrm{I}$ nếu $M$ là một phép trừu tượng hóa. Các phần 1 và 2 là các tiền đề của var và ${\to}\mathrm{E}$. Với phần 3 quy tắc cuối là ${\to}\mathrm{I}$, với tiền đề $\Gamma, x' : A \vdash M' : B$ cho một $\lambda x'.M' =_\alpha \lambda x.M$ nào đó; đổi tên $x'$ thành $x$ trong phép suy dẫn này, như trong chứng minh của @prop:stlc-weakening, cho $\Gamma, x : A \vdash M : B$. Phần 4 suy ra từ các phần 2 và 3 bằng quy nạp trên hạng thức: các phần của một phép áp dụng có kiểu trong $\Gamma$, và thân của một phép trừu tượng hóa có một kiểu trong $\Gamma, x : A$.
 :::
 
 Bổ đề sinh được dùng trong mỗi chứng minh dưới đây, để đi từ một phán đoán về một hạng thức tới các phán đoán về các phần của nó. Nó là lý do mọi chứng minh bằng quy nạp trên các phép suy dẫn cũng có thể được đọc như một chứng minh bằng quy nạp trên các hạng thức.
@@ -98,11 +98,11 @@ Vậy các bước β giữ nguyên kiểu. Đây là tính chất của một n
 
 Có $10180$ hạng thức đóng có kích thước tối đa $10$, và $6376$ trong số đó định kiểu được. Chúng có tổng cộng $5417$ kết quả rút gọn một bước, và phép kiểm tra không tìm thấy lỗi nào. Trong $301$ cặp, kết quả rút gọn có thực sự nhiều kiểu hơn hạng thức. Cặp đầu tiên trong số đó, theo thứ tự tìm kiếm, là
 $$ \lambda x.\lambda y.(\lambda z.y)(y x) \;:\; \alpha \to (\alpha \to \beta) \to \alpha \to \beta, \qquad \lambda x.\lambda y.y \;:\; \alpha \to \beta \to \beta. $$
-Hạng thức bên trái áp dụng $y$ cho $x$, nên kiểu của $y$ phải nhận kiểu của $x$ làm đối số; bước rút gọn xóa $y x$, và kết quả rút gọn không còn ràng buộc hai kiểu với nhau.
+Hạng thức bên trái áp dụng $y$ cho $x$, nên kiểu của $y$ phải nhận kiểu của $x$ làm đối số. Bước rút gọn xóa $y x$, và kết quả rút gọn không còn ràng buộc hai kiểu với nhau.
 
 Chiều ngược lại của định lý, tính bảo toàn kiểu qua khai triển, không đúng: một hạng thức có một kết quả rút gọn định kiểu được không nhất thiết định kiểu được. `ExampleTypable_expansion` tìm kiếm các hạng thức đóng theo kích thước, và hạng thức đầu tiên không có kiểu mà có một kết quả rút gọn định kiểu được là
 $$ \lambda x.(\lambda y.x)(x x) \to_\beta \lambda x.x \;:\; \alpha \to \alpha. $$
-Vế trái có hạng thức con $x x$, nên nó không có kiểu theo @prop:stlc-no-omega, nhưng bước rút gọn xóa $x x$. Hàm $\lambda y.x$ bỏ qua đối số của nó, và đối số là phần không có kiểu. Vậy tập các hạng thức định kiểu được đóng với phép rút gọn nhưng không đóng với phép khai triển, và phép tính có kiểu có ít đẳng thức hơn phép tính không định kiểu: $(\lambda y.x)(x x) =_\beta x$ đúng giữa các hạng thức không định kiểu, nhưng chỉ một vế là hạng thức có kiểu.
+Vế trái có hạng thức con $x x$, nên nó không có kiểu theo @prop:stlc-no-omega, nhưng bước rút gọn xóa $x x$. Hàm $\lambda y.x$ bỏ qua đối số của nó, và đối số là phần không có kiểu. Vậy tập các hạng thức định kiểu được đóng với phép rút gọn nhưng không đóng với phép khai triển. Phép tính có kiểu cũng có ít đẳng thức hơn phép tính không định kiểu: $(\lambda y.x)(x x) =_\beta x$ đúng giữa các hạng thức không định kiểu, nhưng chỉ một vế là hạng thức có kiểu.
 
 ::: check chk:stlc-properties
 1. Hãy dùng @prop:stlc-generation để chỉ ra rằng $\lambda x.\lambda y.x y(y x)$ không có kiểu trong ngữ cảnh rỗng.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.01pt" height="198.83pt" viewBox="0 0 208.01 198.83">
 <!-- figure d11-xtr-descent from figs/D11/d11-xtr-descent.py, function descent; fig:xtr-descent -->
-<metadata id="m3-figure">{"name": "d11-xtr-descent", "source": "figs/D11/d11-xtr-descent.py", "function": "descent", "labels": ["fig:xtr-descent"], "sha256": "7caeda8c618ec4edfe87d31627fff62ac9cfa3e4f3e0926b3264361f62317530", "alt": "Axes a and b from 0 to 32 with the diagonal a = b dashed. Two curves, the branches of the hyperbola a^2 + b^2 = 4ab + 4, leave the axes at (2, 0) and (0, 2) and rise on either side of the diagonal. A horizontal arrow goes from (30, 8) left to (2, 8), a dashed arrow reflects (2, 8) to (8, 2) across the diagonal, and a second horizontal arrow goes from (8, 2) to (0, 2)."}</metadata>
+<metadata id="m3-figure">{"name": "d11-xtr-descent", "source": "figs/D11/d11-xtr-descent.py", "function": "descent", "labels": ["fig:xtr-descent"], "sha256": "753bbac5236877a8b96828e74b982de1e6af10378b5962c515b855125e335219", "alt": "Axes a and b from 0 to 32 with the diagonal a = b dashed. Two curves, the branches of the hyperbola a^2 + b^2 = 4ab + 4, leave the axes at (2, 0) and (0, 2) and rise on either side of the diagonal. A horizontal arrow goes from (30, 8) left to (2, 8), a dashed arrow reflects (2, 8) to (8, 2) across the diagonal, and a second horizontal arrow goes from (8, 2) to (0, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,6 +79,7 @@
 <use xlink:href="#glyph-1-1" x="12.48" y="31.189"/>
 <use xlink:href="#glyph-1-2" x="15.708" y="31.189"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 203.38 139.97 L 185.08 139.97 C 184.53 139.97 184.09 140.41 184.09 140.96 L 184.09 148.31 C 184.09 148.86 184.53 149.3 185.08 149.3 L 203.38 149.3 C 203.93 149.3 204.37 148.86 204.37 148.31 L 204.37 140.96 C 204.37 140.41 203.93 139.97 203.38 139.97 Z M 203.38 139.97 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="185.572" y="146.525"/>
 <use xlink:href="#glyph-1-1" x="188.043" y="146.525"/>
@@ -89,6 +90,7 @@
 <use xlink:href="#glyph-1-0" x="197.177" y="146.525"/>
 <use xlink:href="#glyph-1-5" x="200.405" y="146.525"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 29.59 132.57 L 14.52 132.57 C 13.97 132.57 13.52 133.01 13.52 133.56 L 13.52 140.91 C 13.52 141.46 13.97 141.9 14.52 141.9 L 29.59 141.9 C 30.14 141.9 30.58 141.46 30.58 140.91 L 30.58 133.56 C 30.58 133.01 30.14 132.57 29.59 132.57 Z M 29.59 132.57 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="15.011" y="139.121"/>
 <use xlink:href="#glyph-1-6" x="17.482" y="139.121"/>
@@ -98,6 +100,7 @@
 <use xlink:href="#glyph-1-0" x="23.388" y="139.121"/>
 <use xlink:href="#glyph-1-5" x="26.616" y="139.121"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 18.05 171.48 L 2.98 171.48 C 2.43 171.48 1.98 171.93 1.98 172.48 L 1.98 179.82 C 1.98 180.37 2.43 180.82 2.98 180.82 L 18.05 180.82 C 18.6 180.82 19.04 180.37 19.04 179.82 L 19.04 172.48 C 19.04 171.93 18.6 171.48 18.05 171.48 Z M 18.05 171.48 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="3.472" y="178.038"/>
 <use xlink:href="#glyph-1-2" x="5.942" y="178.038"/>
