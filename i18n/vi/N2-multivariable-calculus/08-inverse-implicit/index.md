@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một ánh xạ tuyến tính từ $\mathbb{R}^n$ vào chính nó có ánh xạ ngược khi và chỉ khi định thức của nó khác không. Một ánh xạ khả vi trông giống một ánh xạ tuyến tính ở thang nhỏ: gần một điểm $\mathbf{a}$, ánh xạ $\mathbf{f}$ gần với ánh xạ affine $\mathbf{f}(\mathbf{a}) + D\mathbf{f}(\mathbf{a})(\mathbf{x} - \mathbf{a})$. Vậy ta chờ đợi rằng $\mathbf{f}$ có ánh xạ ngược gần $\mathbf{a}$ khi ma trận $D\mathbf{f}(\mathbf{a})$ khả nghịch. @fig:inv-ift-grid cho thấy điều này với ánh xạ bình phương một số phức: một lưới nhỏ gần $\mathbf{a}$ biến thành một lưới cong. Lưới cong này gần với ảnh của cùng lưới đó qua xấp xỉ tuyến tính.
+Một ánh xạ tuyến tính từ $\mathbb{R}^n$ vào chính nó có ánh xạ ngược khi và chỉ khi định thức của nó khác không. Một ánh xạ khả vi trông giống một ánh xạ tuyến tính ở thang nhỏ: gần một điểm $\mathbf{a}$, ánh xạ $\mathbf{f}$ gần với ánh xạ afin $\mathbf{f}(\mathbf{a}) + D\mathbf{f}(\mathbf{a})(\mathbf{x} - \mathbf{a})$. Vậy ta chờ đợi rằng $\mathbf{f}$ có ánh xạ ngược gần $\mathbf{a}$ khi ma trận $D\mathbf{f}(\mathbf{a})$ khả nghịch. @fig:inv-ift-grid cho thấy điều này với ánh xạ bình phương một số phức: một lưới nhỏ gần $\mathbf{a}$ biến thành một lưới cong. Lưới cong này gần với ảnh của cùng lưới đó qua xấp xỉ tuyến tính.
 
 ::: figure fig:inv-ift-grid {fig=n2-ift-grid width=0.95}
-Ánh xạ $\mathbf{f}(x, y) = (x^2 - y^2, 2xy)$ gần $\mathbf{a} = (1, 0.5)$. (a) Một lưới vuông quanh $\mathbf{a}$. (b) Ảnh của nó qua $\mathbf{f}$, một lưới cong quanh $\mathbf{f}(\mathbf{a}) = (0.75, 1)$, vẽ chồng lên ảnh của cùng lưới đó qua xấp xỉ affine $\mathbf{f}(\mathbf{a}) + D\mathbf{f}(\mathbf{a})(\mathbf{x} - \mathbf{a})$ (nét đứt). Gần $\mathbf{f}(\mathbf{a})$, hai lưới gần như trùng nhau.
+Ánh xạ $\mathbf{f}(x, y) = (x^2 - y^2, 2xy)$ gần $\mathbf{a} = (1, 0.5)$. (a) Một lưới vuông quanh $\mathbf{a}$. (b) Ảnh của nó qua $\mathbf{f}$, một lưới cong quanh $\mathbf{f}(\mathbf{a}) = (0.75, 1)$, vẽ chồng lên ảnh của cùng lưới đó qua xấp xỉ afin $\mathbf{f}(\mathbf{a}) + D\mathbf{f}(\mathbf{a})(\mathbf{x} - \mathbf{a})$ (nét đứt). Gần $\mathbf{f}(\mathbf{a})$, hai lưới gần như trùng nhau.
 :::
 
 Định lý hàm ngược làm cho sự chờ đợi này trở nên chính xác. Chứng minh của nó cần một công cụ để giải phương trình, và ta lấy nguyên lý ánh xạ co của N1 rồi chuyển nó sang $\mathbb{R}^n$. Chứng minh cũng cho một phương pháp: nó tìm nghiệm của $\mathbf{f}(\mathbf{x}) = \mathbf{y}$ như giới hạn của một dãy.

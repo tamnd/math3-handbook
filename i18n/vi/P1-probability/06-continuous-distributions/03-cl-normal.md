@@ -50,7 +50,7 @@ Ví dụ về các biến gần với phân phối chuẩn:
 
 Một phản ví dụ: thu nhập của một người chọn ngẫu nhiên. Mật độ có một đuôi dài về bên phải và không đối xứng. Phân phối lôga chuẩn trong @sec:cl-normal-functions mô tả thu nhập tốt hơn.
 
-## Kỳ vọng, phương sai và các ánh xạ affine
+## Kỳ vọng, phương sai và các ánh xạ afin
 
 ::: proposition prop:cl-standard-normal-moments (Kỳ vọng và phương sai của phân phối chuẩn tắc)
 Nếu $Z \sim \mathcal{N}(0, 1)$ thì $\mathbb{E}[Z] = 0$ và $\operatorname{Var}(Z) = 1$.
@@ -69,7 +69,7 @@ Khi $b \to \infty$, $b \varphi(b) \to 0$, vì $b e^{-b^2/2} \le b e^{-b} \to 0$ 
 
 Mọi phân phối chuẩn đều là phân phối chuẩn tắc đã được dịch chuyển và co giãn.
 
-::: theorem thm:normal-affine (Ánh xạ affine của các biến chuẩn)
+::: theorem thm:normal-affine (Ánh xạ afin của các biến chuẩn)
 Cho $X \sim \mathcal{N}(\mu, \sigma^2)$, và cho $a \neq 0$ và $b$ là các số thực. Khi đó
 $$ aX + b \sim \mathcal{N}(a\mu + b, \, a^2 \sigma^2) . $$
 Nói riêng, $Z = (X - \mu)/\sigma \sim \mathcal{N}(0, 1)$, và nếu $Z \sim \mathcal{N}(0, 1)$ thì $\mu + \sigma Z \sim \mathcal{N}(\mu, \sigma^2)$.

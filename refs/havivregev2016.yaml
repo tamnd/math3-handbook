@@ -1,0 +1,12 @@
+key: havivregev2016
+type: inproceedings
+authors: [Ishay Haviv, Oded Regev]
+title: "The restricted isometry property of subsampled Fourier matrices"
+venue: Proceedings of the Twenty-Seventh Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)
+publisher: Society for Industrial and Applied Mathematics
+year: 2016
+pages: 288-297
+doi: 10.1137/1.9781611974331.ch22
+open: true
+url: https://arxiv.org/abs/1507.01768
+note: "Proves the restricted isometry property of order k for a number of random rows of the Fourier matrix of the order k (log k)^2 log N."
