@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.32pt" height="151.15pt" viewBox="0 0 202.32 151.15">
 <!-- figure g8-hori-horn from figs/G8/g8-hori-horn.py, function picture; fig:hori-horn -->
-<metadata id="m3-figure">{"name": "g8-hori-horn", "source": "figs/G8/g8-hori-horn.py", "function": "picture", "labels": ["fig:hori-horn"], "sha256": "5addd811ab19fc12f4ddf23a29a9d9442e4cde5fb2cefc3b62eea385d288f252", "alt": "A horn that lies on its side and gets thinner to the right. Five circles go around it. They become smaller from left to right, and each one has its value of r below it."}</metadata>
+<metadata id="m3-figure">{"name": "g8-hori-horn", "source": "figs/G8/g8-hori-horn.py", "function": "picture", "labels": ["fig:hori-horn"], "sha256": "0ad039da8fe28a2e87464204f79d5a82e36c52ed89841e1ab0468870dab65dc1", "alt": "A horn that lies on its side and gets thinner to the right. Five circles go around it. They become smaller from left to right, and each one has its value of r below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -3898,9 +3898,9 @@
 <use xlink:href="#glyph-0-2" x="32.764" y="146.76"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="42.045" y="122.611"/>
-<use xlink:href="#glyph-0-3" x="45.73" y="122.611"/>
-<use xlink:href="#glyph-0-4" x="47.474" y="122.611"/>
+<use xlink:href="#glyph-0-2" x="52.486" y="122.836"/>
+<use xlink:href="#glyph-0-3" x="56.172" y="122.836"/>
+<use xlink:href="#glyph-0-4" x="57.915" y="122.836"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="72.356" y="109.536"/>
