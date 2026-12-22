@@ -51,9 +51,7 @@ We use the last step again: finitely many nonzero linear forms on a vector space
 ## The degree of the extension
 
 ::: theorem thm:acrv-finite-extension (The function field is a finite extension)
-Let $X$ be a compact Riemann surface, and let $f \in \mathcal{M}(X)$ have degree $n \geq 1$. Then
-$$ [\mathcal{M}(X) : \mathbb{C}(f)] = n . $$ {#eq:acrv-degree}
-If $w \in \mathcal{M}(X)$ has $n$ different finite values at the points of one fibre $f^{-1}(t_1)$ with $t_1 \in \mathbb{C}$, then $1, w, \dots, w^{n - 1}$ is a basis. Such a $w$ exists.
+Let $X$ be a compact Riemann surface, and let $f \in \mathcal{M}(X)$ have degree $n \geq 1$. Then $[\mathcal{M}(X) : \mathbb{C}(f)] = n$. If $w \in \mathcal{M}(X)$ has $n$ different finite values at the points of one fibre $f^{-1}(t_1)$ with $t_1 \in \mathbb{C}$, then $1, w, \dots, w^{n - 1}$ is a basis. Such a $w$ exists.
 :::
 
 ::: proof
@@ -68,7 +66,7 @@ $$ \sum_{k = 0}^{n - 1} T_{j + k} \, b_k = S_j , \qquad j = 0, \dots, n - 1 . $$
 The matrix is $V^T V$ with $V = (w(p_i)^k)$. So its determinant is the square of a Vandermonde determinant, $\prod_{i < j} (w(p_i) - w(p_j))^2$, which is not $0$ for $t$ near $t_1$. Hence @eq:acrv-cramer has one solution in $\mathbb{C}(t)$. Outside a finite set of $t$ let $r_i = \sum_k b_k(t) w(p_i)^k - h(p_i)$. Then @eq:acrv-cramer says $\sum_i r_i w(p_i)^j = 0$ for all $j < n$, that is, $V^T r = 0$. So $r = 0$, and $h = \sum_k b_k(f) w^k$ outside a finite set, hence on $X$.
 :::
 
-Here the degree is the dimension of @def:fld-extension-degree. The number of the sheets of $f$, a topological number, is the degree of an extension of fields.
+Here the degree is the dimension of @def:fld-extension-degree. So the number of the sheets of $f$ is a degree of fields.
 
 ::: theorem thm:acrv-primitive (Two functions and one equation)
 Let $f$, $n$ and $w$ be as in @thm:acrv-finite-extension. Then $\mathcal{M}(X) = \mathbb{C}(f, w)$. There is an irreducible polynomial $P \in \mathbb{C}[x, y]$, unique up to a constant factor, with $P(f, w) = 0$. It has degree $n$ in $y$. Every $R \in \mathbb{C}[x, y]$ with $R(f, w) = 0$ is a multiple of $P$, and $x \mapsto f$, $y \mapsto w$ gives an isomorphism
@@ -101,31 +99,9 @@ Output: the monomials $f^i w^j$ with $a i + b j \leq N$, and a basis of the line
 3. Let $A$ be the matrix with one column of $N + 1$ coefficients for each monomial. Output a basis of the kernel of $A$, by row reduction.
 :::
 
-*Correctness.* The series $z^{ai + bj} f^i w^j$ is known up to the term $z^N$, so the coefficients of step 2 are exact. A linear relation gives a vector in the kernel. Conversely, let $h$ be the combination of the monomials with the coefficients of a vector in the kernel. Its pole at $p$ has order at most $N$, and the coefficients up to the constant term are $0$. So $h$ is holomorphic on $X$ with $h(p) = 0$, and $h = 0$ by @thm:rsurf-compact-constant. The constant term is needed: without it $h$ could be a constant. The function `Relations` works with exact rational numbers.
+*Correctness.* The series $z^{ai + bj} f^i w^j$ is known up to the term $z^N$, so the coefficients of step 2 are exact. A linear relation gives a vector in the kernel. Conversely, let $h$ be the combination of the monomials with the coefficients of a vector in the kernel. Its pole at $p$ has order at most $N$, and the coefficients up to the constant term are $0$. So $h$ is holomorphic on $X$ with $h(p) = 0$, and $h = 0$ by @thm:rsurf-compact-constant. The function `Relations` works with exact rational numbers. A `Series` holds the pole order and the coefficients, and `Monomials` does step 1.
 
 ```go file=examples/G6/curves/curves.go region=relation
-// Series is z^-Pole (C[0] + C[1] z + C[2] z^2 + ...) with C[0] != 0.
-type Series struct {
-    Pole int
-    C    []*big.Rat
-}
-
-// Monomial is the function f^I g^J.
-type Monomial struct{ I, J int }
-
-// Monomials lists the f^i g^j with a i + b j <= n, by increasing pole order.
-func Monomials(a, b, n int) []Monomial {
-    var ms []Monomial
-    for m := 0; m <= n; m++ {
-        for j := 0; b*j <= m; j++ {
-            if (m-b*j)%a == 0 {
-                ms = append(ms, Monomial{(m - b*j) / a, j})
-            }
-        }
-    }
-    return ms
-}
-
 // Relations returns the monomials of pole order at most n and a basis of the
 // linear relations between them. Each series needs n + 1 coefficients.
 func Relations(f, g Series, n int) ([]Monomial, [][]*big.Rat, error) {

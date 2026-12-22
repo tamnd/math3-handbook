@@ -10,8 +10,6 @@ import (
 	"math/big"
 )
 
-// region relation
-
 // Series is z^-Pole (C[0] + C[1] z + C[2] z^2 + ...) with C[0] != 0.
 type Series struct {
 	Pole int
@@ -33,6 +31,8 @@ func Monomials(a, b, n int) []Monomial {
 	}
 	return ms
 }
+
+// region relation
 
 // Relations returns the monomials of pole order at most n and a basis of the
 // linear relations between them. Each series needs n + 1 coefficients.

@@ -108,7 +108,7 @@ Let $M$ be a linear form independent of $L_0, L_1$, and let $G$ be the polynomia
 
 ## Two general theorems
 
-@thm:acrv-algebraic is a case of two theorems about complex spaces of any dimension. We state them without proof, and no proof in this chapter uses them. Chow's theorem says that each closed subset of $\mathbb{P}^n$ that is locally the zero set of holomorphic functions is the zero set of homogeneous polynomials [@chow1949]. Serre's theorem, named GAGA after the title of the paper, compares the coherent sheaves on a projective variety with the coherent analytic sheaves on it. The two theories have the same objects, the same maps and the same cohomology [@serre1956]. @cor:acrv-rational-functions is a small part of this for functions on a curve.
+@thm:acrv-algebraic is a case of two theorems about complex spaces of any dimension. We state them without proof, and no proof in this chapter uses them. Chow's theorem says that each closed subset of $\mathbb{P}^n$ that is locally the zero set of holomorphic functions is the zero set of homogeneous polynomials [@chow1949]. Serre's theorem, named GAGA after the title of the paper, compares the coherent sheaves on a projective variety with the coherent analytic sheaves on it. The two theories agree [@serre1956].
 
 ::: check chk:acrv-algebraic
 1. For $X = \mathbb{P}^1$ and $\varphi = (1 : z : z^2)$, take $L_0 = X_0$, $L_1 = X_2$ and $M = X_1$. Find $d$ and the polynomial $G$.

@@ -40,7 +40,7 @@ On $X$: $y^2 = x^6 - 1$, of genus $2$, and $Y$: $v^2 = u^3 - 1$, of genus $1$, t
 *Part 3.* Take $f$, $w$ and $P$ as in @thm:acrv-primitive for $X$. A function that is not constant exists by @thm:hodg-functions-exist. Then $\mathcal{M}(X) \cong \mathbb{C}(x)[y]/(P) \cong \mathcal{M}(X_P)$. Use part 1.
 :::
 
-This is the algebraic form of the existence theorem that Section 2.6 left open: every compact Riemann surface is the surface of an algebraic function. The correspondence reverses the direction of the maps (@fig:acrv-dictionary). Every statement about compact Riemann surfaces and holomorphic maps has a translation into fields. For example, the $168$ automorphisms of the Klein quartic (@prop:brc-klein-automorphisms) are the $168$ automorphisms over $\mathbb{C}$ of its function field.
+This is the algebraic form of the existence theorem that Section 2.6 left open: every compact Riemann surface is the surface of an algebraic function. The correspondence reverses the direction of the maps (@fig:acrv-dictionary). For example, let $x, y$ be the affine coordinates on the Klein quartic with $z = 1$ and $\zeta = e^{2 \pi i/7}$. The automorphism $\alpha$ of @prop:brc-klein-automorphisms is the automorphism $x \mapsto \zeta^{-1} x$, $y \mapsto \zeta^2 y$ of the function field.
 
 ::: figure fig:acrv-dictionary {fig=g6-acrv-dictionary width=0.95}
 Surfaces on the left and their function fields on the right. A map $F$ of degree $n$ from $X$ to $Y$ corresponds to a homomorphism $F^*$ in the other direction, and $\mathcal{M}(X)$ is an extension of its image of degree $n$. A function of degree $n$ on $X$ is a map to $\mathbb{P}^1$, and it corresponds to the inclusion of the field $\mathbb{C}(f)$.
