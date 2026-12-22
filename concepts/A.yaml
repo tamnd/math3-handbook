@@ -6307,3 +6307,26 @@
   home: A9/04-killing-form/05-kill-semisimplicity
   prerequisites: [killing-form, semisimple-lie-algebra, nondegenerate-form]
   mathlib: LieAlgebra.hasTrivialRadical_iff_isKilling
+- id: primitive-vector
+  term:
+    en: primitive vector
+  forms:
+    en: [primitive vectors]
+  home: A9/02-sl2-representations/02-sltw-weights
+  prerequisites: [lie-module, eigenvector, special-linear-lie-algebra]
+  mathlib: IsSl2Triple.HasPrimitiveVectorWith
+- id: sl2-triple
+  term:
+    en: sl2-triple
+  forms:
+    en: [sl2-triples]
+  home: A9/02-sl2-representations/05-sltw-triples
+  prerequisites: [special-linear-lie-algebra, lie-algebra-homomorphism]
+  mathlib: IsSl2Triple
+- id: clebsch-gordan-formula
+  term:
+    en: Clebsch-Gordan formula
+  forms:
+    en: [Clebsch-Gordan rule]
+  home: A9/02-sl2-representations/06-sltw-tensor
+  prerequisites: [tensor-product, irreducible-lie-module, primitive-vector]

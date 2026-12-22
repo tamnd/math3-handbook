@@ -824,6 +824,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: D4/03-second-moment
         meaning: the sum of the probabilities of the events A_i, the mean of their count
+      - scope: C8/01-newton-two-body
+        meaning: the reduced mass m_1 m_2/(m_1 + m_2) of two bodies
       - scope: D4/09-janson
         meaning: the sum of the probabilities P(A_i) of the events B_i \subseteq R of Janson's setting, the mean of their count
 
@@ -1519,6 +1521,8 @@ symbols:
         meaning: the eccentricity of a conic, the ratio PF / dist(P, d) of the distances to the focus and to the directrix
       - scope: A8
         meaning: the averaging element (1/|G|) sum_g g of the group algebra k[G]
+      - scope: C8/01-newton-two-body
+        meaning: the eccentricity of a Kepler orbit
       - scope: A9
         meaning: the element E_12 of sl_2, with [h, e] = 2e
   - latex: '\limsup .'
@@ -1603,6 +1607,8 @@ symbols:
         meaning: the output function, the content of R_0 in the last configuration coded in s
       - scope: G4/12-lie-groups
         meaning: the unitary group of n \times n complex matrices, as U(2)
+      - scope: C8/01-newton-two-body
+        meaning: the potential energy, as U(r) for a central field
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2020,6 +2026,8 @@ symbols:
         meaning: the number of words in {0,1}^n at Hamming distance at most r from a fixed word, the volume of a Hamming ball, as V(n, r)
       - scope: A7/01-prime-spectrum
         meaning: the set of the prime ideals of a ring that contain an ideal I, a closed set of the spectrum, as V(I)
+      - scope: A9
+        meaning: the irreducible module of sl_2 of dimension m + 1
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -2752,6 +2760,9 @@ symbols:
     meaning: the angle field (-y, x)/(x^2 + y^2) on the plane without the origin
     concept: angle-field
     volume: N2
+    local:
+      - scope: C8/01-newton-two-body
+        meaning: the Runge-Lenz vector x' x M - k x/|x| of the Kepler problem
   - latex: 'w(., .)'
     meaning: the winding number of a closed curve around a point
     concept: winding-number
@@ -4164,6 +4175,8 @@ symbols:
     local:
       - scope: G5/09-cohomology
         meaning: the class in H^1(S^1) that gives the degree of each loop
+      - scope: C8/01-newton-two-body
+        meaning: the eccentric anomaly of an elliptic orbit; in Binet's equation, 1/r as a function of the angle
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -4224,6 +4237,8 @@ symbols:
     local:
       - scope: T4/04-mordell
         meaning: the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx
+      - scope: C8/01-newton-two-body
+        meaning: the kinetic energy of a system of points; also the period of a periodic motion
       - scope: P4/01-kolmogorov-extension
         meaning: the index set of a process
   - latex: 'c'
@@ -4233,6 +4248,8 @@ symbols:
     local:
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
+      - scope: A9/02-sl2-representations
+        meaning: the operator ef + fe + h^2/2 on a module of sl_2, which commutes with e, h and f
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -4505,6 +4522,8 @@ symbols:
         meaning: the Kreiss constant K(A), the supremum of (|z| - 1) ||(zI - A)^(-1)|| over |z| > 1
       - scope: F5/12-kolmogorov-complexity
         meaning: the prefix-free complexity K(x) of a binary string x
+      - scope: C8/01-newton-two-body
+        meaning: the complete elliptic integral of the first kind, as K(k)
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -6060,6 +6079,8 @@ symbols:
         meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
       - scope: A8
         meaning: the isotypic component of type W of a representation V, as V_W
+      - scope: A9
+        meaning: the eigenspace of h for the eigenvalue lambda in a module V of sl_2, the weight space of lambda
       - scope: C4/10-proximal-methods
         meaning: the energy V_k of the convergence proof of ADMM
   - latex: '\tilde{H}_{.}'
@@ -6111,6 +6132,9 @@ symbols:
     meaning: 'the preconditioner'
     concept: preconditioner
     volume: C3
+    local:
+      - scope: C8/01-newton-two-body
+        meaning: the length of the angular momentum vector
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -6585,6 +6609,8 @@ symbols:
         meaning: the one-hot encoding of a categorical variable
       - scope: C5/09-spectral-clustering
         meaning: the Laplacian of the weights between the groups, the perturbation of the block Laplacian
+      - scope: C8/01-newton-two-body
+        meaning: the total energy T + U of a motion
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7290,6 +7316,8 @@ symbols:
     local:
       - scope: G5/02-fundamental-group
         meaning: the map from the real line onto the circle, p(x) = (cos 2 pi x, sin 2 pi x)
+      - scope: C8/01-newton-two-body
+        meaning: the parameter M^2/(mk) of a Kepler orbit
       - meaning: 'the crossover or erasure probability of a channel'
         scope: D5/01-codes-channel
   # G5 Algebraic Topology, Chapter 3
@@ -7306,6 +7334,8 @@ symbols:
         scope: P3
       - scope: G5/07-exact-sequences-excision
         meaning: the map x -> (i_* x, -j_* x) of the Mayer-Vietoris sequence in homology
+      - scope: C8/01-newton-two-body
+        meaning: the angle from one nearest point of an orbit to the next
       - scope: D4/11-derandomization
         meaning: the potential of a position of a Maker-Breaker game, the sum of 2^{-f(A)} over the alive winning sets
   - latex: 'N_{.}'
@@ -7516,6 +7546,8 @@ symbols:
     local:
       - meaning: the mean number of children
         scope: P3/11-martingale-convergence
+      - scope: C8/01-newton-two-body
+        meaning: the mass of a point
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -7627,6 +7659,8 @@ symbols:
         meaning: the k by d matrix of independent standard normal numbers of a random projection
       - scope: C4/11-stochastic-gradient
         meaning: 'a bound on the root mean square of the stochastic gradients'
+      - scope: C8/01-newton-two-body
+        meaning: the gravitational constant
       - scope: D5/02-linear-codes
         meaning: a generator matrix of a linear code
   # G5 Algebraic Topology, Chapter 4
@@ -8173,6 +8207,27 @@ symbols:
     meaning: the support of a module M, the primes p with M_p nonzero
     concept: module-support
     volume: A7
+  # C8 Classical Mechanics, Chapter 1
+  - latex: '\mathbf{M}'
+    meaning: the angular momentum m x x x' of a point about the origin
+    concept: angular-momentum
+    volume: C8
+  - latex: 'U_{\mathrm{eff}}'
+    meaning: the effective potential U(r) + M^2/(2 m r^2) of a central field
+    concept: effective-potential
+    volume: C8
+  - latex: '\ell'
+    meaning: the mean anomaly n(t - t_0) of an elliptic orbit
+    concept: kepler-equation
+    volume: C8
+  - latex: 'k'
+    meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
+    concept: kepler-problem
+    volume: C8
+  - latex: 'n'
+    meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
+    concept: kepler-equation
+    volume: C8
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum

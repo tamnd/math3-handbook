@@ -23,7 +23,7 @@ To find $\Sigma(n)$ and $S(n)$ one runs every machine. The trouble is the machin
 ::: algorithm alg:turm-busy-beaver (Search the machines with $n$ states)
 1. input: $n \ge 1$ and a bound $N$ on the number of steps
 2. $\sigma \leftarrow 0$, $s \leftarrow 0$
-3. for each of the $\bigl(4(n + 1)\bigr)^{2n}$ tables: run the machine from $A$ on the blank tape for at most $N$ steps; if it enters $H$ after $t$ steps with $k$ ones on the tape, set $\sigma \leftarrow \max(\sigma, k)$ and $s \leftarrow \max(s, t)$
+3. for each of the $\bigl(4(n + 1)\bigr)^{2n}$ tables: run the machine from $A$ on the blank tape for at most $N$ steps. If it enters $H$ after $t$ steps with $k$ ones on the tape, set $\sigma \leftarrow \max(\sigma, k)$ and $s \leftarrow \max(s, t)$
 4. return $\sigma$ and $s$, with a machine for each
 :::
 
