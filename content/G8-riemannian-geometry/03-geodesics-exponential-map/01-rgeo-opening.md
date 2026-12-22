@@ -2,7 +2,7 @@
 title: Motion with no force
 ---
 
-Let $S$ be a surface in $\mathbb{R}^3$, and let a particle of mass $1$ move on $S$ with the position $\gamma(t)$. By Newton's law the acceleration $\gamma''(t)$ is the total force. If the only force is the one that holds the particle on $S$, then $\gamma''(t)$ is normal to $S$ at $\gamma(t)$. This says that the tangential part of $\gamma''$ is $0$.
+Let $S$ be a surface in $\mathbb{R}^3$, and let a particle of mass $1$ move on $S$ with the position $\gamma(t)$. By Newton's law the acceleration $\gamma''(t)$ is the total force. If there is no friction, and the only force is the one that holds the particle on $S$, then $\gamma''(t)$ is normal to $S$ at $\gamma(t)$. This says that the tangential part of $\gamma''$ is $0$.
 
 By @prop:lcc-submanifold the tangential part of $\gamma''$ is $D_t \gamma'$, for the Levi-Civita connection of the metric that $\mathbb{R}^3$ induces on $S$. So the condition is
 $$ D_t \gamma' = 0 . $$ {#eq:rgeo-no-force}

@@ -2,7 +2,7 @@
 title: Geodesics of submersions
 ---
 
-Let $\pi \colon M \to B$ be a Riemannian submersion. As in Section 1.4, a vector of $M$ is horizontal if it is orthogonal to the fibre. For horizontal $v$ we have $|d\pi v| = |v|$, for all $v$ we have $|d\pi v| \le |v|$, and so $d(\pi(p), \pi(q)) \le d(p, q)$.
+Let $\pi \colon M \to B$ be a Riemannian submersion (@def:rmet-submersion). A vector of $M$ is horizontal if it is orthogonal to the fibre. For horizontal $v$ we have $|d\pi v| = |v|$, for all $v$ we have $|d\pi v| \le |v|$, and so $d(\pi(p), \pi(q)) \le d(p, q)$.
 
 ::: proposition prop:rgeo-horizontal (Horizontal geodesics)
 Let $\gamma \colon I \to M$ be a geodesic with $\gamma'(t_0)$ horizontal for one $t_0 \in I$. Then $\gamma'(t)$ is horizontal for all $t \in I$, and $\pi \circ \gamma$ is a geodesic of $B$ with the same speed.
@@ -21,7 +21,7 @@ The set of all $t \in I$ for which $\gamma'(t)$ is horizontal is closed in $I$. 
 So the geodesics of $B$ come from the horizontal geodesics of $M$: start with a horizontal lift of the velocity and project. A geodesic of $M$ that is not horizontal can have an image that is not a geodesic. Under the Hopf map the great circles of $S^3$ go to points, to great circles and also to smaller circles. @fig:rgeo-horizontal shows a horizontal one.
 
 ::: example ex:rgeo-cpn (Geodesics of $\mathbb{CP}^n$)
-Let $\pi \colon S^{2n+1} \to \mathbb{CP}^n$ be the quotient by the unit complex numbers, $\pi(z) = [z]$, with the Fubini-Study metric of Section 1.4. The fibre through $z$ has the tangent vector $iz$. So a vector $w$ at $z$ is horizontal if the Hermitian product $\langle z, w \rangle_{\mathbb{C}}$ is $0$. By @prop:rgeo-horizontal the geodesics of unit speed are
+Let $\pi \colon S^{2n+1} \to \mathbb{CP}^n$ be the quotient by the unit complex numbers, $\pi(z) = [z]$, with the Fubini-Study metric (@def:rmet-fubini-study). The fibre through $z$ has the tangent vector $iz$. So a vector $w$ at $z$ is horizontal if the Hermitian product $\langle z, w \rangle_{\mathbb{C}}$ is $0$. By @prop:rgeo-horizontal the geodesics of unit speed are
 $$ \gamma(t) = [\cos t \, z + \sin t \, w] , \qquad |z| = |w| = 1 , \quad \langle z, w \rangle_{\mathbb{C}} = 0 . $$ {#eq:rgeo-cpn}
 We have $\gamma(t + \pi) = \gamma(t)$, since the point of the sphere only changes its sign. For $0 < t < \pi$ we have $\sin t \ne 0$, so $\gamma(t) \ne [z]$. So all geodesics of $\mathbb{CP}^n$ are closed, with the length $\pi$.
 
@@ -31,7 +31,7 @@ For $n = 1$, $\mathbb{CP}^1$ is the sphere of radius $\frac12$, and its great ci
 :::
 
 ::: figure fig:rgeo-horizontal {fig=g8-rgeo-horizontal width=1.0}
-A horizontal geodesic of $S^3$. (a) In $\mathbb{R}^3$ by stereographic projection: the horizontal great circle $\cos t \, z + \sin t \, w$ (thick, dashed where the torus hides it) and the visible parts of the fibres through eight of its points. It meets each fibre at a right angle, and each fibre twice. (b) Its image on the sphere of radius $\frac12$ is a great circle, which it covers twice.
+A horizontal geodesic of $S^3$. (a) In $\mathbb{R}^3$ by stereographic projection: the horizontal great circle $\cos t \, z + \sin t \, w$ (thick, dashed where the torus hides it) and the visible parts of eight fibres. It meets each of these fibres at a right angle, and twice. The dots are its visible points at $t = \frac{k\pi}{8}$. (b) Its image on the sphere of radius $\frac12$ is a great circle, which it covers twice.
 :::
 
 ::: check chk:rgeo-submersions

@@ -45,7 +45,7 @@ where $\chi$ is smooth, $\chi(a) = 1$, and $\chi = 0$ outside a short interval i
 :::
 
 ::: example ex:rgeo-nearest-line (The nearest point on a line)
-Which point of the line $x = 0$ of the half-plane is nearest to $p = (1, 1)$? The geodesics that meet the line at a right angle are the half circles with centre $0$. The one through $p$ meets the line at $q = (0, \sqrt2)$. By the distance formula of Section 1.6, the distance from $p$ to $(0, y)$ is
+Which point of the line $x = 0$ of the half-plane is nearest to $p = (1, 1)$? The geodesics that meet the line at a right angle are the half circles with centre $0$. The one through $p$ meets the line at $q = (0, \sqrt2)$. By @eq:rmet-half-space-distance, the distance from $p$ to $(0, y)$ is
 $$ \operatorname{arcosh}\Big(1 + \frac{1 + (1 - y)^2}{2y}\Big) = \operatorname{arcosh} \frac{2 + y^2}{2y} . $$
 The fraction has its minimum $\sqrt2$ at $y = \sqrt2$. So $q$ is the nearest point, at the distance $\operatorname{arcosh} \sqrt2 = 0.8814$.
 :::

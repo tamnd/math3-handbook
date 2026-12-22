@@ -8331,7 +8331,6 @@
   home: G8/03-geodesics-exponential-map/06-rgeo-convex
   prerequisites: [riemannian-geodesic, normal-coordinates, riemannian-distance]
   mathlib: none
-
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis
