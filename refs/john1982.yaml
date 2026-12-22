@@ -1,0 +1,11 @@
+key: john1982
+type: book
+authors: [Fritz John]
+title: Partial Differential Equations
+edition: 4
+publisher: Springer
+series: Applied Mathematical Sciences 1
+year: 1982
+doi: 10.1007/978-1-4684-9333-7
+open: false
+note: Chapter 1 treats a single equation of the first order, with the method of characteristics for quasilinear equations and the general nonlinear case.

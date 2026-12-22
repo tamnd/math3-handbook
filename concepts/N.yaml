@@ -8901,3 +8901,70 @@
   home: N8/08-tempered-distributions/07-tdis-sobolev
   prerequisites: [fourier-transform-distribution, lp-space, hilbert-space]
   mathlib: TemperedDistribution.MemSobolev
+- id: transport-equation
+  term:
+    en: transport equation
+    vi: phương trình vận tải
+  forms:
+    en: [transport equations]
+    vi: [các phương trình vận tải]
+  home: N9/02-transport-characteristics/01-pfo-opening
+  prerequisites: [directional-derivative, vector-field]
+  mathlib: none
+- id: characteristic-curve-pde
+  term:
+    en: characteristic curve
+    vi: đường cong đặc trưng
+  forms:
+    en: [characteristic curves]
+    vi: [các đường cong đặc trưng]
+  home: N9/02-transport-characteristics/02-pfo-flow
+  prerequisites: [transport-equation, vector-field]
+  mathlib: none
+- id: method-of-characteristics
+  term:
+    en: method of characteristics
+    vi: phương pháp đường đặc trưng
+  home: N9/02-transport-characteristics/02-pfo-flow
+  prerequisites: [characteristic-curve-pde, ode-flow]
+  mathlib: none
+- id: noncharacteristic-data
+  term:
+    en: noncharacteristic
+    vi: không đặc trưng
+  forms:
+    en: [noncharacteristic data]
+    vi: [dữ kiện không đặc trưng]
+  home: N9/02-transport-characteristics/03-pfo-quasilinear
+  prerequisites: [characteristic-curve-pde]
+  mathlib: none
+- id: gradient-catastrophe
+  term:
+    en: gradient catastrophe
+    vi: thảm họa gradient
+  forms:
+    en: [gradient catastrophes]
+    vi: [các thảm họa gradient]
+  home: N9/02-transport-characteristics/04-pfo-breaking
+  prerequisites: [method-of-characteristics]
+  mathlib: none
+- id: courant-number
+  term:
+    en: Courant number
+    vi: số Courant
+  forms:
+    en: [Courant numbers]
+    vi: [các số Courant]
+  home: N9/02-transport-characteristics/08-pfo-upwind
+  prerequisites: [transport-equation]
+  mathlib: none
+- id: upwind-scheme
+  term:
+    en: upwind scheme
+    vi: sơ đồ ngược dòng
+  forms:
+    en: [upwind schemes]
+    vi: [các sơ đồ ngược dòng]
+  home: N9/02-transport-characteristics/08-pfo-upwind
+  prerequisites: [transport-equation, courant-number]
+  mathlib: none

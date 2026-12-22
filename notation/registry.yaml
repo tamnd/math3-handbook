@@ -744,6 +744,8 @@ symbols:
       - scope: P4/02-countable-chains
         meaning: a countable state space
 
+      - scope: N9/02-transport-characteristics
+        meaning: the part of the newborn that reaches a given age, a function S(a)
   # S12 Geometry and Transformations
   # S12 Chapter 1
   - latex: '\angle .'
@@ -854,6 +856,8 @@ symbols:
       - scope: D4/09-janson
         meaning: the sum of the probabilities P(A_i) of the events B_i \subseteq R of Janson's setting, the mean of their count
 
+      - scope: N9/02-transport-characteristics
+        meaning: the death rate as a function of the age
   # S22 Chapter 5
   - latex: 'z'
     meaning: the z-score of a value
@@ -2557,6 +2561,8 @@ symbols:
         meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
       - scope: P4/03-harmonic-drift
         meaning: a hitting probability as a function of the start
+      - scope: N9/02-transport-characteristics
+        meaning: the step in space of a scheme on a grid
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4258,6 +4264,8 @@ symbols:
         meaning: the mean total cost, the minimal nonnegative solution of a linear system
       - scope: C8/01-newton-two-body
         meaning: the eccentric anomaly of an elliptic orbit; in Binet's equation, 1/r as a function of the angle
+      - scope: N9/02-transport-characteristics
+        meaning: the unknown function of a partial differential equation
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -4309,6 +4317,8 @@ symbols:
         meaning: the momentum coefficient beta of the heavy ball method and of Nesterov's method with constant momentum
       - scope: C8/02-lagrangian-mechanics
         meaning: the latitude of a place on the Earth
+      - scope: N9/02-transport-characteristics
+        meaning: the birth rate as a function of the age
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -4326,6 +4336,8 @@ symbols:
         meaning: the index set of a process
       - scope: C8/02-lagrangian-mechanics
         meaning: the kinetic energy of a mechanical system
+      - scope: N9/02-transport-characteristics
+        meaning: the breaking time of a C^1 solution of u_t + a(u) u_x = 0
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4382,6 +4394,8 @@ symbols:
         meaning: 'the size of a mini-batch'
       - scope: P4/02-countable-chains
         meaning: the probability of a step from wet to dry
+      - scope: N9/02-transport-characteristics
+        meaning: the velocity field of a transport equation
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -4407,6 +4421,8 @@ symbols:
         meaning: the factor of a geometric drift
       - scope: C8/02-lagrangian-mechanics
         meaning: the multipliers lambda_1, ..., lambda_k of the constraint force
+      - scope: N9/02-transport-characteristics
+        meaning: the Courant number b tau / h of an explicit scheme
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -7056,6 +7072,8 @@ symbols:
     local:
       - scope: P4/03-harmonic-drift
         meaning: a set of states, finite in the criteria, outside which a drift condition holds
+      - scope: N9/02-transport-characteristics
+        meaning: the speed a(g(x)) of the value that starts at x
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -7491,6 +7509,8 @@ symbols:
         meaning: the potential of a position of a Maker-Breaker game, the sum of 2^{-f(A)} over the alive winning sets
       - scope: A9
         meaning: the set of the roots of a semisimple Lie algebra with respect to H
+      - scope: N9/02-transport-characteristics
+        meaning: the map xi -> xi + t F(xi) from the start of a characteristic line to its point at the time t, written Phi_t
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -7677,6 +7697,8 @@ symbols:
         meaning: the load of a queue, the mean number of arrivals in one step
       - scope: G6/02-branched-coverings
         meaning: the monodromy representation of a branched covering, from pi_1 of the base minus the branch points to S_n
+      - scope: N9/02-transport-characteristics
+        meaning: the density of a substance that moves with a velocity field
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -7712,6 +7734,8 @@ symbols:
         meaning: the mass of a point
       - scope: C8/02-lagrangian-mechanics
         meaning: the mass of a point, or the diagonal matrix of the masses
+      - scope: N9/02-transport-characteristics
+        meaning: the infimum of the derivative of the speed F
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -7767,6 +7791,8 @@ symbols:
     local:
       - meaning: the exit time from an interval
         scope: P3/13-brownian-motion
+      - scope: N9/02-transport-characteristics
+        meaning: the step in time of a scheme on a grid
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -8496,6 +8522,9 @@ symbols:
   - latex: 'a'
     meaning: the probability of a step from dry to wet
     volume: P4
+    local:
+      - scope: N9/02-transport-characteristics
+        meaning: the coefficients of a quasilinear equation, or an age
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -8518,6 +8547,9 @@ symbols:
   - latex: 'g'
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
+    local:
+      - scope: N9/02-transport-characteristics
+        meaning: the initial value of a transport equation
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -8684,3 +8716,15 @@ symbols:
     meaning: the dimension of the part of degree m of the free Lie algebra on n letters
     concept: free-lie-algebra
     volume: A9
+  # N9 Partial Differential Equations, Chapter 2
+  - latex: 'J_t'
+    meaning: the Jacobian determinant det D phi_t of the flow of a vector field
+    concept: liouville-formula
+    volume: N9
+  - latex: 'U_j^k'
+    meaning: the value that a scheme computes at the grid point x = jh and the time k tau
+    concept: upwind-scheme
+    volume: N9
+  - latex: 'R_0'
+    meaning: the mean number of births to one newborn over its life
+    volume: N9
