@@ -1734,3 +1734,100 @@
     vi: [các số lý tưởng]
   home: T2/03-ideal-factorization/07-idfn-ideal-numbers
   prerequisites: [norm-of-ideal, ideal-class-group, extended-ideal]
+- id: quadratic-field
+  term:
+    en: quadratic field
+    vi: trường bậc hai
+  forms:
+    en: [quadratic fields, real quadratic field, real quadratic fields, imaginary quadratic field, imaginary quadratic fields]
+    vi: [các trường bậc hai, trường bậc hai thực, trường bậc hai ảo]
+  home: T2/08-quadratic-fields/02-qfld-character
+  prerequisites: [number-field, ring-of-integers]
+- id: fundamental-discriminant
+  term:
+    en: fundamental discriminant
+    vi: biệt thức cơ bản
+  forms:
+    en: [fundamental discriminants]
+    vi: [các biệt thức cơ bản]
+  home: T2/08-quadratic-fields/02-qfld-character
+  prerequisites: [quadratic-field, field-discriminant]
+  mathlib: Int.IsFundamentalDiscr
+- id: quadratic-field-character
+  term:
+    en: character of a quadratic field
+    vi: đặc trưng của trường bậc hai
+  forms:
+    en: [characters of quadratic fields, Kronecker symbol, Kronecker symbols]
+    vi: [các đặc trưng của trường bậc hai, ký hiệu Kronecker]
+  home: T2/08-quadratic-fields/02-qfld-character
+  prerequisites: [fundamental-discriminant, jacobi-symbol, quadratic-reciprocity]
+- id: norm-euclidean-field
+  term:
+    en: norm-Euclidean field
+    vi: trường Euclid theo chuẩn
+  forms:
+    en: [norm-Euclidean fields, norm-Euclidean]
+    vi: [các trường Euclid theo chuẩn, Euclid theo chuẩn]
+  home: T2/08-quadratic-fields/03-qfld-norm-euclidean
+  prerequisites: [quadratic-field, field-norm, euclidean-domain]
+- id: narrow-class-group
+  term:
+    en: narrow class group
+    vi: nhóm lớp hẹp
+  forms:
+    en: [narrow class groups, narrow class, narrow classes]
+    vi: [các nhóm lớp hẹp, lớp hẹp]
+  home: T2/08-quadratic-fields/04-qfld-forms
+  prerequisites: [ideal-class-group, quadratic-field, field-norm]
+- id: composition-of-forms
+  term:
+    en: composition of forms
+    vi: phép hợp thành các dạng
+  forms:
+    en: [composition of binary quadratic forms]
+    vi: [phép hợp thành các dạng toàn phương hai biến]
+  home: T2/08-quadratic-fields/05-qfld-composition
+  prerequisites: [narrow-class-group, norm-of-ideal]
+- id: form-class-group
+  term:
+    en: form class group
+    vi: nhóm lớp các dạng
+  forms:
+    en: [form class groups]
+    vi: [các nhóm lớp các dạng]
+  home: T2/08-quadratic-fields/05-qfld-composition
+  prerequisites: [composition-of-forms, narrow-class-group]
+- id: cycle-of-reduced-forms
+  term:
+    en: cycle of reduced forms
+    vi: chu trình các dạng thu gọn
+  forms:
+    en: [cycles of reduced forms]
+    vi: [các chu trình dạng thu gọn]
+  home: T2/08-quadratic-fields/06-qfld-real
+  prerequisites: [narrow-class-group, quadratic-field]
+- id: genus-of-forms
+  term:
+    en: genus of a form
+    vi: giống của một dạng
+  forms:
+    en: [genera of forms]
+    vi: [các giống của dạng]
+  home: T2/08-quadratic-fields/07-qfld-genus
+  prerequisites: [quadratic-field-character, narrow-class-group]
+- id: principal-genus
+  term:
+    en: principal genus
+    vi: giống chính
+  home: T2/08-quadratic-fields/07-qfld-genus
+  prerequisites: [genus-of-forms]
+- id: ambiguous-class
+  term:
+    en: ambiguous class
+    vi: lớp lưỡng nghĩa
+  forms:
+    en: [ambiguous classes]
+    vi: [các lớp lưỡng nghĩa]
+  home: T2/08-quadratic-fields/07-qfld-genus
+  prerequisites: [narrow-class-group]
