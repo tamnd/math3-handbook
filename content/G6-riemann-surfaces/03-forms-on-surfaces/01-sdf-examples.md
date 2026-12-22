@@ -6,7 +6,7 @@ The integral $\int f(z) \, dz$ along a path changes under a substitution. If $z 
 
 ## The rule
 
-In this section, a differential on a Riemann surface $X$ is a rule that gives in each chart $z$ of an atlas an expression $f(z) \, dz$ with $f$ meromorphic, where on the overlap of two charts $z$ and $w$
+In this section, a differential on a Riemann surface $X$ is a rule that gives in each chart $z$ of an atlas an expression $f(z) \, dz$ with $f$ meromorphic. The expressions must agree on the overlap of two charts $z$ and $w$, where
 $$ f(z) \, dz = g(w) \, dw \quad \text{means} \quad g(w) = f(z(w)) \, \frac{dz}{dw} . $$ {#eq:sdf-substitution}
 Section 3.3 makes this precise with the forms of G4. The factor $dz/dw$ is holomorphic and has no zero, since transition maps have a nonzero derivative. So $f$ and $g$ have the same order at each point, and it makes sense to speak of the zeros and the poles of a differential.
 
@@ -27,7 +27,7 @@ On the sphere the same expression behaves in another way.
 ::: proposition prop:sdf-sphere-dz (The differential $dz$ on the sphere)
 The differential $dz$ on $\mathbb{C}$ extends to a differential on $\mathbb{P}^1$. In the chart $w = 1/z$ at $\infty$ it is
 $$ dz = - \frac{dw}{w^2} , $$ {#eq:sdf-sphere-dz}
-so it has no zero, and its one pole is a double pole at $\infty$. The only differential on $\mathbb{P}^1$ without poles is $0$.
+so it has no zero, and its one pole is a double pole at $\infty$ (@fig:sdf-sphere-pole). The only differential on $\mathbb{P}^1$ without poles is $0$.
 :::
 
 ::: proof

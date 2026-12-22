@@ -89,7 +89,7 @@ The proof of @thm:sdf-degree uses the Riemann-Hurwitz formula only for maps to $
 ::: exercise exr:sdf-fermat-forms {level=3}
 Let $C$ be the Fermat curve $x^d + y^d = 1$ in $\mathbb{P}^2$ with $d \geq 3$, and let $\omega_{a,b} = x^a y^b \, dx/y^{d - 1}$ with $a, b \geq 0$ and $a + b \leq d - 3$.
 
-1. Show that $\omega_{a,b}$ has order $a$ at each of the $d$ points with $x = 0$, order $b$ at each of the $d$ points with $y = 0$, order $d - 3 - a - b$ at each of the $d$ points at infinity, and no other zeros.
+1. Show that $\omega_{a,b}$ has order $a$ at each of the $d$ points with $x = 0$ and order $b$ at each of the $d$ points with $y = 0$. Show that it has order $d - 3 - a - b$ at each of the $d$ points at infinity. Show that it has no other zeros.
 2. Check that the degree is $2g - 2$.
 3. Let $\zeta = e^{2 \pi i/d}$. Use the automorphisms $(x, y) \mapsto (\zeta x, y)$ and $(x, y) \mapsto (x, \zeta y)$ to show that the $\omega_{a,b}$ are orthogonal to each other.
 :::

@@ -6,7 +6,7 @@ On a Riemann surface lengths of tangent vectors have no meaning, but angles do, 
 
 ## The star operator on 1-forms
 
-On an oriented inner product space of dimension $n$ the [[hodge-star]] maps $\Lambda^k V$ to $\Lambda^{n - k} V$ (@def:wedge-hodge-star). For $n = 2$ and $k = 1$, let $e_1, e_2$ be a positive orthonormal basis. Then $\star e_1 = e_2$ and $\star e_2 = - e_1$: the star is the rotation by $+\pi/2$. A rotation by $\pi/2$ commutes with rotations and does not change when all lengths are multiplied by a constant. So it needs angles and an orientation, and no lengths.
+On an oriented inner product space of dimension $n$ the [[hodge-star]] maps $\Lambda^k V$ to $\Lambda^{n - k} V$ (@def:wedge-hodge-star). For $n = 2$ and $k = 1$, let $e_1, e_2$ be a positive orthonormal basis. Then $\star e_1 = e_2$ and $\star e_2 = - e_1$: the star is the rotation by $+\pi/2$. A rotation by $\pi/2$ commutes with rotations and does not change when all lengths are multiplied by a constant. So it needs angles and an orientation, and no lengths (@fig:sdf-star).
 
 ::: definition def:sdf-star (Star operator)
 Let $X$ be a Riemann surface. The *star operator* maps a $1$-form $\omega$ on $X$ to the $1$-form $\star \omega$ that is, in each chart $z = x + iy$,

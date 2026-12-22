@@ -1703,7 +1703,7 @@ symbols:
         meaning: the degree of an isogeny phi, the degree of the rational function x(phi(P)) of x(P)
       - scope: G6/02-branched-coverings
         meaning: the degree of a nonconstant holomorphic map f of compact Riemann surfaces, the sum of the multiplicities over a point
-      - scope: G6/03-differential-forms
+      - scope: G6/03-forms-on-surfaces
         meaning: the degree of a meromorphic differential on a compact surface, the sum of its orders; also the degree of a holomorphic map
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
@@ -7889,7 +7889,7 @@ symbols:
     concept: meromorphic-function-surface
     volume: G6
     local:
-      - scope: G6/03-differential-forms
+      - scope: G6/03-forms-on-surfaces
         meaning: the order of a meromorphic differential omega at a point p, as ord_p omega
   # G6 Riemann Surfaces, Chapter 3
   - latex: '\partial .'

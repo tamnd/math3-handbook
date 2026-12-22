@@ -42,7 +42,7 @@ A meromorphic differential on the compact surface $X$ has finitely many poles, s
 The proof of the residue theorem on a surface of genus $2$. Discs round the poles $p_1, p_2, p_3$ are removed. The boundary of the shaded rest $M$ runs clockwise round each pole, with $M$ on its left.
 :::
 
-This is the **residue theorem on a compact Riemann surface**. If $D \subseteq X$ is any compact region with smooth boundary, and $\omega$ is holomorphic on a neighbourhood of $D$ except at finitely many interior points of $D$, the same proof gives
+This is the **residue theorem on compact surfaces**. If $D \subseteq X$ is any compact region with smooth boundary, and $\omega$ is holomorphic on a neighbourhood of $D$ except at finitely many interior points of $D$, the same proof gives
 $$ \int_{\partial D} \omega = 2 \pi i \sum_{p \in D} \operatorname{Res}_p \omega . $$ {#eq:sdf-residue-region}
 
 ## Three cases

@@ -6238,7 +6238,7 @@
   forms:
     en: ["form of type (1, 0)", "form of type (0, 1)", "forms of type (1, 0)", "forms of type (0, 1)"]
     vi: ["dạng kiểu (1, 0)", "dạng kiểu (0, 1)"]
-  home: G6/03-differential-forms/02-sdf-forms
+  home: G6/03-forms-on-surfaces/02-sdf-forms
   prerequisites: [riemann-surface, differential-form-on-manifold, cotangent-space]
   mathlib: none
 - id: dolbeault-operator
@@ -6248,7 +6248,7 @@
   forms:
     en: [Dolbeault operators]
     vi: [các toán tử Dolbeault]
-  home: G6/03-differential-forms/02-sdf-forms
+  home: G6/03-forms-on-surfaces/02-sdf-forms
   prerequisites: [type-of-one-form, exterior-derivative-on-manifold, wirtinger-derivatives]
   mathlib: none
 - id: holomorphic-differential
@@ -6258,7 +6258,7 @@
   forms:
     en: [holomorphic differentials, holomorphic 1-form, holomorphic 1-forms]
     vi: [các vi phân chỉnh hình, 1-dạng chỉnh hình]
-  home: G6/03-differential-forms/03-sdf-holomorphic
+  home: G6/03-forms-on-surfaces/03-sdf-holomorphic
   prerequisites: [type-of-one-form, holomorphic-function]
   mathlib: none
 - id: meromorphic-differential
@@ -6268,7 +6268,7 @@
   forms:
     en: [meromorphic differentials]
     vi: [các vi phân phân hình]
-  home: G6/03-differential-forms/03-sdf-holomorphic
+  home: G6/03-forms-on-surfaces/03-sdf-holomorphic
   prerequisites: [holomorphic-differential, meromorphic-function-surface, order-of-pole]
   mathlib: none
 - id: period-of-closed-form
@@ -6278,7 +6278,7 @@
   forms:
     en: [periods of a closed 1-form]
     vi: [các chu kỳ của 1-dạng đóng]
-  home: G6/03-differential-forms/05-sdf-integration
+  home: G6/03-forms-on-surfaces/05-sdf-integration
   prerequisites: [riemann-surface, closed-form, singular-homology]
   mathlib: none
 - id: residue-of-differential
@@ -6288,16 +6288,16 @@
   forms:
     en: [residues of a meromorphic differential]
     vi: [các thặng dư của vi phân phân hình]
-  home: G6/03-differential-forms/06-sdf-residues
+  home: G6/03-forms-on-surfaces/06-sdf-residues
   prerequisites: [meromorphic-differential, residue]
   mathlib: none
 - id: residue-theorem-surface
   term:
-    en: residue theorem on a compact Riemann surface
+    en: residue theorem on compact surfaces
     vi: định lý thặng dư trên mặt Riemann compact
   forms:
     en: []
     vi: []
-  home: G6/03-differential-forms/06-sdf-residues
+  home: G6/03-forms-on-surfaces/06-sdf-residues
   prerequisites: [residue-of-differential, residue-theorem, stokes-theorem-manifolds]
   mathlib: none

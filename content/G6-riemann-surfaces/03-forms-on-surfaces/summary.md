@@ -15,11 +15,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\omega^{1,0}$, $\omega^{0,1}$ | the parts of a $1$-form $\omega$ of type $(1, 0)$ and $(0, 1)$ | @sec:sdf-forms |
-| $\partial$, $\bar{\partial}$ | the two parts of the exterior derivative; $\bar{\partial}$ is the Dolbeault operator | @sec:sdf-forms |
+| $\omega^{1,0}$ | the part of a $1$-form $\omega$ of type $(1, 0)$; the part of type $(0, 1)$ is $\omega^{0,1}$ | @sec:sdf-forms |
+| $\partial \omega$ | the part of type $(1, 0)$ of the exterior derivative, for functions and $1$-forms | @sec:sdf-forms |
+| $\bar{\partial} \omega$ | the Dolbeault operator, the part of type $(0, 1)$ of the exterior derivative | @sec:sdf-forms |
 | $\Omega(X)$ | the vector space of the holomorphic differentials on $X$ | @sec:sdf-holomorphic |
 | $\operatorname{ord}_p \omega$ | the order of a meromorphic differential $\omega$ at $p$ | @sec:sdf-holomorphic |
-| $\deg \omega$ | the sum of the orders of $\omega$ | @sec:sdf-degree |
+| $\deg(\omega)$ | the sum of the orders of $\omega$ | @sec:sdf-degree |
 | $\operatorname{per}_\omega$ | the period map $H_1(X, \mathbb{Z}) \to \mathbb{C}$ of a closed form $\omega$ | @sec:sdf-integration |
 | $\operatorname{Res}_p \omega$ | the residue of $\omega$ at $p$ | @sec:sdf-residues |
 | $\star \omega$ | the star operator on $1$-forms, $\star (P \, dx + Q \, dy) = - Q \, dx + P \, dy$ | @sec:sdf-star |

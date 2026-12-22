@@ -13,7 +13,7 @@ A **holomorphic differential** on a Riemann surface $X$ is a form $\omega$ of ty
 By @eq:sdf-chart-change, if $\omega = f \, dz = g \, dw$, then $f = g \, w'$ with $w'$ holomorphic. So it is enough to check the charts of one atlas. If $\omega$ is holomorphic and $h$ is a holomorphic function, then $h \omega$ is a holomorphic differential, and so is $dh$ by @prop:sdf-holomorphic-dbar.
 
 ::: definition def:sdf-meromorphic-differential (Meromorphic differential)
-A **meromorphic differential** on $X$ is a holomorphic differential $\omega$ on $X \setminus P$, where $P \subset X$ is a set without limit points in $X$, such that in a chart $z$ at each $p \in P$ the coefficient $f$ of $\omega = f \, dz$ has a pole at $p$. The points of $P$ are the poles of $\omega$.
+A **meromorphic differential** on $X$ is a holomorphic differential $\omega$ on $X \setminus P$, where $P \subset X$ is a set without limit points in $X$, with this property. In a chart $z$ at each $p \in P$ the coefficient $f$ of $\omega = f \, dz$ has a pole at $p$. The points of $P$ are the poles of $\omega$.
 :::
 
 ::: definition def:sdf-order (Order of a differential)
