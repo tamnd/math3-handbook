@@ -1,7 +1,7 @@
 ---
 title: "Định lý Thomassen"
 source: content/D3-graph-theory/07-list-coloring/04-lcol-thomassen.md
-source_hash: "eba7a435"
+source_hash: "bd887f06"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ D1 đã chứng minh rằng mọi đồ thị phẳng đều 5-tô màu được
 
 Ta dùng các đồ thị phẳng đã vẽ như trong D1 (@def:plane-graph, @def:face), và một số sự kiện mà Chương 12 giải thích đầy đủ. Mọi đồ thị phẳng đã vẽ đơn có ít nhất ba đỉnh là một đồ thị con bao trùm của một tam giác phân phẳng, tức là một đồ thị phẳng đã vẽ đơn trong đó mọi mặt được bao bởi một tam giác. Một chu trình của một đồ thị phẳng đã vẽ là một đa giác hay đường cong khép kín, và theo định lý đường cong Jordan (@thm:col-jordan) nó có một phần trong và một phần ngoài.
 
-::: definition def:lcol-near-triangulation (Gần tam giác phân)
+::: definition def:lcol-near-triangulation (Gần tam giác phân) {lean="none: needs the faces of plane graphs, which Mathlib does not have"}
 Một **gần tam giác phân** là một đồ thị phẳng đã vẽ có ít nhất ba đỉnh, trong đó mọi mặt khác mặt ngoài được bao bởi một tam giác. Mặt ngoài của nó phải được bao bởi một chu trình $C$, gọi là [chu trình ngoài]{.idx}. Các đỉnh không nằm trên $C$ là các đỉnh trong. Một [dây cung]{.idx} của $C$ là một cạnh nối hai đỉnh của $C$ và không phải là một cạnh của $C$.
 :::
 
@@ -30,7 +30,7 @@ Phép quy nạp dùng hai sự kiện suy ra từ định lý đường cong Jor
 
 ## Phát biểu mạnh hơn
 
-::: theorem thm:lcol-thomassen (Định lý Thomassen)
+::: theorem thm:lcol-thomassen (Định lý Thomassen) {lean="none: needs the faces of plane graphs, which Mathlib does not have"}
 Cho $G$ là một gần tam giác phân với chu trình ngoài $C = v_1 v_2 \dots v_k$. Cho $L$ là một phép gán danh sách có các tính chất sau:
 
 - $v_1$ và $v_2$ đã có hai màu khác nhau, $\alpha$ và $\beta$;
@@ -64,7 +64,7 @@ Trường hợp 2 của chứng minh. Trái: chu trình ngoài không có dây c
 
 Phép quy nạp chạy được vì phát biểu mạnh hơn kết quả ta muốn. Trong Trường hợp 2, các đỉnh $u_i$ chuyển lên chu trình ngoài với danh sách kích thước 3, và trong Trường hợp 1, phần thứ hai bắt đầu với hai đỉnh đã có màu. Một phát biểu với danh sách kích thước 5 ở mọi nơi sẽ không vượt qua được bước nào trong hai bước đó.
 
-::: theorem thm:lcol-five-choosable (Các đồ thị phẳng là 5-chọn được)
+::: theorem thm:lcol-five-choosable (Các đồ thị phẳng là 5-chọn được) {lean="none: rests on Thomassen's theorem on near-triangulations"}
 Mọi đồ thị phẳng đều 5-chọn được.
 :::
 

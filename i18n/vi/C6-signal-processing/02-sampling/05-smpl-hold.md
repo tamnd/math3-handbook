@@ -40,5 +40,5 @@ Có hai cách sửa. Một bộ lọc đặt sau bộ chuyển đổi loại b�
 
 ::: check chk:smpl-hold
 1. Thừa số của khâu giữ bằng $0$ tại những tần số nào? Khâu giữ làm gì với một tín hiệu hằng?
-2. Chặn cho sai số của phép nối bằng đoạn thẳng thay đổi thế nào khi tốc độ tăng gấp đôi?
+2. Cận cho sai số của phép nối bằng đoạn thẳng thay đổi thế nào khi tốc độ tăng gấp đôi?
 :::

@@ -10,7 +10,7 @@ Drawings of $K_5$ and $K_{3,3}$ with one crossing each, ringed. (a) $K_5$: a tri
 
 ## Planar graphs have few edges
 
-::: proposition prop:planar-edge-bound (Planar graphs have few edges)
+::: proposition prop:planar-edge-bound (Planar graphs have few edges) {lean="none: rests on Euler's formula and the handshake for faces"}
 Let $G$ be a connected planar graph with $v \ge 3$ vertices and $e$ edges. Then
 $$ e \le 3v - 6 . $$ {#eq:col-planar-edges}
 If $G$ has no triangle, then $e \le 2v - 4$.
@@ -24,7 +24,7 @@ If $G$ has no triangle, a face of length 3 would be bounded by a cycle of length
 
 The bound is attained by the planar graphs in which every face is a triangle, such as $K_4$ with $6 = 3 \cdot 4 - 6$ edges, and the octahedron and the icosahedron of @fig:platonic-graphs.
 
-::: corollary cor:col-k5-k33 ($K_5$ and $K_{3,3}$ are not planar)
+::: corollary cor:col-k5-k33 ($K_5$ and $K_{3,3}$ are not planar) {lean="none: rests on prop:planar-edge-bound"}
 The complete graph $K_5$ and the complete bipartite graph $K_{3,3}$ are not planar.
 :::
 
@@ -38,7 +38,7 @@ The graph $K_5$ is connected with $v = 5$ and $e = 10$. But $3v - 6 = 9 < 10$, s
 
 ## A vertex of small degree
 
-::: corollary cor:col-degree-five (A vertex of degree at most five)
+::: corollary cor:col-degree-five (A vertex of degree at most five) {lean="none: rests on prop:planar-edge-bound"}
 Every planar graph with at least one vertex has a vertex of degree at most 5.
 :::
 
@@ -50,7 +50,7 @@ Let $H$ be a connected component of the graph. If $H$ has at most 6 vertices, ea
 
 Every subgraph of a planar graph is planar, since a drawing of the graph contains a drawing of the subgraph. A subdivision of a graph $H$ replaces the edges of $H$ by paths whose inner vertices are new and distinct. A drawing of a subdivision gives a drawing of $H$: read each path as one arc. So a graph that contains $K_5$ or $K_{3,3}$, or a subdivision of one of them, is not planar. In 1930 K. Kuratowski proved that these are the only obstacles [@kuratowski1930].
 
-::: theorem thm:col-kuratowski (Kuratowski's theorem)
+::: theorem thm:col-kuratowski (Kuratowski's theorem) {lean="none: needs plane drawings and a long proof of both directions"}
 A graph is planar if and only if it has no subgraph that is a subdivision of $K_5$ or of $K_{3,3}$.
 :::
 

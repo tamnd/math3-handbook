@@ -61,7 +61,7 @@ Một bộ lọc ổn định nhân $\hat x$ với một hàm liên tục. Có t
 ::: proof
 (a) Nếu $\hat x \in L^2$ thì $m \hat x \in L^2$, nên $T_m x$ tồn tại theo @thm:ltwo-riesz-fischer. Ánh xạ này tuyến tính. Nó giao hoán với $S$, vì $m(\omega) e^{-i\omega} \hat x(\omega) = e^{-i\omega} m(\omega) \hat x(\omega)$. Theo @eq:ltis-inversion, $\lVert T_m x \rVert_2 = \lVert m \hat x \rVert_2 \le \lVert m \rVert_\infty \lVert x \rVert_2$.
 
-Chặn này không thể cải thiện. Cho $0 < \varepsilon < \lVert m \rVert_\infty$. Tập $E$ gồm các $\omega \in [-\pi, \pi]$ với $\lvert m(\omega) \rvert > \lVert m \rVert_\infty - \varepsilon$ có độ đo dương. Cho $x$ là tín hiệu có biến đổi bằng $1$ trên $E$ và bằng $0$ ở ngoài tập đó. Khi đó $x \ne 0$ và $\lVert T_m x \rVert_2 \ge (\lVert m \rVert_\infty - \varepsilon) \lVert x \rVert_2$.
+Cận này không thể cải thiện. Cho $0 < \varepsilon < \lVert m \rVert_\infty$. Tập $E$ gồm các $\omega \in [-\pi, \pi]$ với $\lvert m(\omega) \rvert > \lVert m \rVert_\infty - \varepsilon$ có độ đo dương. Cho $x$ là tín hiệu có biến đổi bằng $1$ trên $E$ và bằng $0$ ở ngoài tập đó. Khi đó $x \ne 0$ và $\lVert T_m x \rVert_2 \ge (\lVert m \rVert_\infty - \varepsilon) \lVert x \rVert_2$.
 
 (b) Đặt $h = T\delta \in \ell^2$ và $m = \hat h \in L^2$. Với $x$ hữu hạn ta có $Tx = \sum_k x[k]\, S^k h$. Vậy biến đổi của $Tx$ là $\sum_k x[k]\, e^{-ik\omega}\, m(\omega) = \hat x(\omega)\, m(\omega)$.
 
