@@ -33,7 +33,7 @@ def picture(a, b):
             disc(a, (i + 0.5, j + 0.5))
             a.point((i + 0.5, j + 0.5), r=1.5)
     a.arrow(X, AL, color="series2", width=1.2)
-    a.point(X, "x", pos="above")
+    a.point(X, "x", pos="above left")
     a.label(AL, r"\alpha", pos="left")
     a.label((1.5, 0.5 - E), r"U_\alpha", pos="below", color="series1", size="footnotesize")
     b.path([(0, 0), (1, 0), (1, 1), (0, 1)], closed=True, color="muted", width=0.8)

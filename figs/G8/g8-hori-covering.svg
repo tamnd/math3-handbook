@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.75pt" height="176.58pt" viewBox="0 0 356.75 176.58">
 <!-- figure g8-hori-covering from figs/G8/g8-hori-covering.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "g8-hori-covering", "source": "figs/G8/g8-hori-covering.py", "function": "picture", "labels": [], "sha256": "80f15f59207a45758cd0c131bca40c93a94e4fd970f9018240efc602051e45f1", "alt": "On the left four squares with a disc around the centre of each. In one disc an arrow leads from a point x to the centre alpha. On the right one square with one disc and the same arrow from the image of x to the centre q."}</metadata>
+<metadata id="m3-figure">{"name": "g8-hori-covering", "source": "figs/G8/g8-hori-covering.py", "function": "picture", "labels": [], "sha256": "d8d3b761f480bf11e3162858775c58061ebf6e971dcb23373e424f44d636b5fc", "alt": "On the left four squares with a disc around the centre of each. In one disc an arrow leads from a point x to the centre alpha. On the right one square with one disc and the same arrow from the image of x to the centre q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -66,7 +66,7 @@
 <path fill="#1f2328" d="M 115.24 44.95 C 115.24 44.12 114.57 43.46 113.75 43.46 C 112.93 43.46 112.26 44.12 112.26 44.95 C 112.26 45.77 112.93 46.44 113.75 46.44 C 114.57 46.44 115.24 45.77 115.24 44.95 Z M 115.24 44.95 "/>
 <path fill="#1f2328" d="M 127.8 103.97 C 127.8 103.04 127.04 102.28 126.11 102.28 C 125.18 102.28 124.42 103.04 124.42 103.97 C 124.42 104.9 125.18 105.66 126.11 105.66 C 127.04 105.66 127.8 104.9 127.8 103.97 Z M 127.8 103.97 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="131.08" y="105.886"/>
+<use xlink:href="#glyph-0-0" x="117.262" y="99.869"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="104.829" y="115.505"/>

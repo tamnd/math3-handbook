@@ -59,6 +59,7 @@ def picture(a, b):
     b.path([X1, Q2], color="muted", width=0.8, dash="dashed")
     b.point((0, 0), "p", pos="below")
     b.point(X, "x", pos="below")
-    b.point(X1, "x'", pos="below right", color="series2")
+    b.point(X1, color="series2")
+    b.label(X1 + np.array([0.09, 0.02]), "x'", pos="below right", color="series2")
     b.point(Q2, "q", pos="right")
     b.label((0.6, 0), r"\gamma", pos="above", color="series1")

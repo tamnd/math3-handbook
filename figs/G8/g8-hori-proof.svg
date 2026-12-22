@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.78pt" height="115.2pt" viewBox="0 0 363.78 115.2">
 <!-- figure g8-hori-proof from figs/G8/g8-hori-proof.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "g8-hori-proof", "source": "figs/G8/g8-hori-proof.py", "function": "picture", "labels": [], "sha256": "323d728c6b0497aa4e3ab01e2fa0f8f12f81540195a356aa8f09860c280e9eba", "alt": "On the left a point p with a small circle, a straight line from p through the point p prime of the circle to q, and a longer curve from p to q. On the right a line from p to x, a small circle around x, and a point x prime on the circle that does not lie on the line, so that the path turns at x."}</metadata>
+<metadata id="m3-figure">{"name": "g8-hori-proof", "source": "figs/G8/g8-hori-proof.py", "function": "picture", "labels": [], "sha256": "d48fdf48337b3779a5979749055747b48824c176f49348d65d38e5c3c8e793bd", "alt": "On the left a point p with a small circle, a straight line from p through the point p prime of the circle to q, and a longer curve from p to q. On the right a line from p to x, a small circle around x, and a point x prime on the circle that does not lie on the line, so that the path turns at x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -83,10 +83,10 @@
 <use xlink:href="#glyph-0-3" x="279.049" y="74.225"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-3" x="305.717" y="59.448"/>
+<use xlink:href="#glyph-0-3" x="308.813" y="57.815"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="310.534" y="56.108"/>
+<use xlink:href="#glyph-1-0" x="313.631" y="54.476"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="354.813" y="12.863"/>
