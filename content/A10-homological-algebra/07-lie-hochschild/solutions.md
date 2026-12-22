@@ -148,5 +148,20 @@ The numbers for $q$ and $4 - q$ agree. The sum with signs is $0$, as in @exr:lie
 :::
 
 ::: solution exr:lieh-lean
-LEANHERE
+An element of the submodule `maxTrivSubmodule` is an invariant element. For $x \in \mathfrak{g}$ we have $x f(m) = f(xm) = f(0) = 0$, and the proof says this in three steps.
+
+```lean
+import Mathlib
+
+variable {R L M N : Type*} [CommRing R] [LieRing L] [LieAlgebra R L]
+  [AddCommGroup M] [Module R M] [LieRingModule L M] [LieModule R L M]
+  [AddCommGroup N] [Module R N] [LieRingModule L N] [LieModule R L N]
+
+theorem map_invariants (f : M →ₗ⁅R,L⁆ N) {m : M}
+    (hm : m ∈ LieModule.maxTrivSubmodule R L M) :
+    f m ∈ LieModule.maxTrivSubmodule R L N := by
+  rw [LieModule.mem_maxTrivSubmodule] at hm ⊢
+  intro x
+  rw [← LieModuleHom.map_lie, hm x, map_zero]
+```
 :::
