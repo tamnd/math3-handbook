@@ -1,7 +1,7 @@
 ---
 title: "Từ một nghìn điểm ảnh xuống ít hơn"
 source: content/C5-data-analysis/10-random-projections/01-jll-opening.md
-source_hash: "cfabdf09"
+source_hash: "d1c20913"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ k-means ở Chương 7, các đồ thị tương tự của Chương 9 và phân
 
 ::: definition def:jll-random-projection (Phép chiếu ngẫu nhiên)
 Cho $k$ và $d$ là các số nguyên dương, và cho $G$ là một ma trận $k \times d$ có $kd$ phần tử là các biến ngẫu nhiên chuẩn tắc độc lập. Ánh xạ tuyến tính $f : \mathbb{R}^d \to \mathbb{R}^k$, $f(x) = Gx/\sqrt{k}$, là một **phép chiếu ngẫu nhiên** Gauss. Khi các phần tử của $G$ là các dấu độc lập, $+1$ hoặc $-1$ với xác suất $\frac12$ mỗi giá trị, $f$ là một phép chiếu dấu.
+:::
+
+::: lean def:jll-random-projection
 :::
 
 Tên gọi này đã cũ và không chính xác: $f$ không phải là một phép chiếu theo nghĩa của A1.

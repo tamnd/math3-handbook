@@ -12,6 +12,9 @@ $$ \operatorname{E} e^{tX} \le e^{\sigma^2 t^2 / 2} \quad \text{for every } t \i
 We write $X \in \operatorname{subG}(\sigma^2)$.
 :::
 
+::: lean def:jll-subgaussian
+:::
+
 The right side of @eq:jll-subgaussian is the moment generating function of a normal variable with the mean 0 and the variance $\sigma^2$ (@prop:mgf-normal). Three facts follow at once. If $X \in \operatorname{subG}(\sigma^2)$, then $cX \in \operatorname{subG}(c^2 \sigma^2)$ for each real $c$, and $X \in \operatorname{subG}(\tau^2)$ for each $\tau \ge \sigma$. The variance of $X$ is at most $\sigma^2$ (@exr:jll-variance-proxy).
 
 ::: proposition prop:jll-gaussian-bounded (Normal and bounded variables)
@@ -27,6 +30,9 @@ $$ \operatorname{E} e^{tX} \le e^{t^2 (b - a)^2 / 8} = e^{\sigma^2 t^2 / 2} \qua
 A random sign and the uniform variable have the mean 0 and lie in $[-1, 1]$, so $\sigma^2 = 2^2/4 = 1$.
 :::
 
+::: lean prop:jll-gaussian-bounded
+:::
+
 The proxy of part 2 is not always the least one: the uniform variable on $[-1, 1]$ lies in $\operatorname{subG}(\frac13)$ (@exr:jll-uniform-proxy).
 
 ## The tail bound
@@ -40,6 +46,9 @@ $$ P(X \ge s) \le e^{-s^2/(2\sigma^2)} , \qquad P(\lvert X \rvert \ge s) \le 2 e
 By the bound of Chernoff (@thm:chernoff-bound) and @eq:jll-subgaussian, for each $t \ge 0$,
 $$ P(X \ge s) \le e^{-ts} \operatorname{E} e^{tX} \le \exp\Big( -ts + \frac{\sigma^2 t^2}{2} \Big) . $$
 The exponent is least at $t = s/\sigma^2$, where it equals $-s^2/(2\sigma^2)$. This is the first bound. The variable $-X$ has the mean 0 and $\operatorname{E} e^{t(-X)} = \operatorname{E} e^{(-t)X} \le e^{\sigma^2 t^2/2}$, so $-X \in \operatorname{subG}(\sigma^2)$ and $P(X \le -s) \le e^{-s^2/(2\sigma^2)}$. The union bound (@thm:union-bound) adds the two tails.
+:::
+
+::: lean prop:jll-subgaussian-tail
 :::
 
 @fig:jll-subgaussian compares the bound with three exact tails.
@@ -60,6 +69,9 @@ $$ \sum_{i=1}^n a_i X_i \in \operatorname{subG}\Big( \sum_{i=1}^n a_i^2 \sigma_i
 ::: proof
 The sum has the mean 0 by the linearity of the expectation (@thm:linearity-expectation). For each $t$ the variables $e^{t a_i X_i}$ are independent, so the expectation of their product is the product of their expectations (@thm:expectation-product-independent). With @eq:jll-subgaussian at the point $t a_i$,
 $$ \operatorname{E} \exp\Big( t \sum_{i=1}^n a_i X_i \Big) = \prod_{i=1}^n \operatorname{E} e^{(t a_i) X_i} \le \prod_{i=1}^n e^{\sigma_i^2 a_i^2 t^2 / 2} = \exp\Big( \frac{t^2}{2} \sum_{i=1}^n a_i^2 \sigma_i^2 \Big) . $$
+:::
+
+::: lean thm:jll-subgaussian-sum
 :::
 
 The proof needs the independence. Without it, $X + X = 2X$ is in $\operatorname{subG}(4\sigma^2)$ and not in $\operatorname{subG}(2\sigma^2)$ in general (@exr:jll-independence).
