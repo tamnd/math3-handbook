@@ -70,7 +70,7 @@ W, H = (WIDTH - 2 * 0.2) / 3, (HEIGHT - 0.12 - 0.24) / 2 - 0.24   # inches: the 
 
 
 def pixels(c, a):
-    """All strokes of a picture in a few paths, in the page coordinates of the panel. The frame and the label fix the scale."""
+    """All strokes of a picture in a few paths, in page coordinates. The frame and the label fix the scale."""
     s = c.scale_for(W, H)[0]
     x0, y0 = W * CM / 2 - N * s / 2, c.used(W, H, (s, s))[1] * CM - N * s
     strokes, rows = runs(a)
