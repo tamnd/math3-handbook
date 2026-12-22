@@ -1398,7 +1398,7 @@ volumes:
     budget: 500
     prerequisites: [G7, F6]
     msc: ["14A"]
-    status: planned
+    status: writing
   - code: G14
     title: Cohomology of Schemes
     slug: cohomology-of-schemes

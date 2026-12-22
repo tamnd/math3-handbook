@@ -394,7 +394,7 @@ level: graduate
 prereqs: [G7, F6]
 pages: 500
 msc: [14A]
-status: planned
+status: writing
 ```
 
 **Why read it.** Schemes put number theory and geometry in one language: the ring of integers and a plane curve become spaces of the same kind. This volume teaches you that language, so that you can read modern algebraic geometry and arithmetic geometry.
