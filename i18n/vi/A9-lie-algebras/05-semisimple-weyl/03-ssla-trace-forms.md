@@ -1,7 +1,7 @@
 ---
 title: "Dạng vết của các môđun trung thành"
 source: content/A9-lie-algebras/05-semisimple-weyl/03-ssla-trace-forms.md
-source_hash: "903e6366"
+source_hash: "3cd13f87"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chương 4 dùng dạng vết của môđun phụ hợp. Các môđun khác cho 
 
 Với đại số Lie $L$, một môđun $V$ được gọi là trung thành khi chỉ $x = 0$ tác động bằng $0$ lên $V$. Khi đó $x \mapsto x_V$ là một đẳng cấu từ $L$ đến một đại số con của $\mathfrak{gl}(V)$. Nhắc lại rằng $\beta_V(x, y) = \operatorname{tr}(x_Vy_V)$ (@def:kill-trace-form).
 
-::: proposition prop:ssla-trace-nondegenerate (Dạng vết của các môđun trung thành)
+::: proposition prop:ssla-trace-nondegenerate (Dạng vết của các môđun trung thành) {lean="none: needs Cartan's criterion, which Mathlib has only in an auxiliary form"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$, và cho $V$ là một môđun trung thành hữu hạn chiều trên $L$. Khi đó dạng vết $\beta_V$ không suy biến.
 :::
 
@@ -64,7 +64,7 @@ Vậy các vectơ đối ngẫu của $H_1$ và $H_2$ là $\tfrac13(2H_1 + H_2) 
 
 Với một dạng bất biến, các ma trận của $\operatorname{ad} x$ trong hai cơ sở liên hệ chặt chẽ với nhau.
 
-::: lemma lem:ssla-dual-action (Ánh xạ phụ hợp trong các cơ sở đối ngẫu)
+::: lemma lem:ssla-dual-action (Ánh xạ phụ hợp trong các cơ sở đối ngẫu) {lean="none: a computation in dual bases for the Casimir element, which Mathlib does not have"}
 Cho $L$ là một đại số Lie trên một trường $k$ với một dạng song tuyến bất biến, đối xứng và không suy biến $\beta$. Cho $x_1, \dots, x_d$ là một cơ sở với cơ sở đối ngẫu $y_1, \dots, y_d$. Cho $x \in L$ và $[x, x_i] = \sum_j a_{ij}x_j$. Khi đó $[x, y_i] = -\sum_j a_{ji}y_j$.
 :::
 

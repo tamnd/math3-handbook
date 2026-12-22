@@ -117,14 +117,14 @@ level: graduate
 prereqs: [T1, N5]
 pages: 450
 msc: [11M, 11N]
-status: planned
+status: writing
 ```
 
 **Why read it.** How many primes are there below $x$, and how are they spread among residue classes? Complex analysis answers both through the zeros of the zeta function and of Dirichlet L-functions. This volume proves the prime number theorem, then goes to the large sieve and the Bombieri-Vinogradov theorem, the tools of modern work on primes.
 
 **Milestone.** The Bombieri-Vinogradov theorem: on average over moduli $q \le x^{1/2} (\log x)^{-B}$, the primes up to $x$ are equidistributed in the residue classes modulo $q$, as the generalized Riemann hypothesis predicts.
 
-**Chapters.** 1 Arithmetic functions and Dirichlet series; 2 The Riemann zeta function and its functional equation; 3 The prime number theorem; 4 Dirichlet characters and L-functions; 5 Primes in arithmetic progressions; 6 Zero-free regions; 7 The explicit formula; 8 Siegel's theorem and the Siegel-Walfisz theorem; 9 Exponential sums; 10 The large sieve; 11 The Bombieri-Vinogradov theorem; 12 The Riemann hypothesis: what is known.
+**Chapters.** 1 Arithmetic functions and Dirichlet series; 2 The Riemann zeta function in the critical strip; 3 The prime number theorem; 4 Dirichlet characters and L-functions; 5 Primes in arithmetic progressions; 6 Zero-free regions; 7 The explicit formula; 8 Siegel's theorem and the Siegel-Walfisz theorem; 9 Exponential sums; 10 The large sieve; 11 The Bombieri-Vinogradov theorem; 12 The Riemann hypothesis: what is known.
 
 **Recent research.** Bounded gaps between primes (Zhang, 2013; Maynard, 2015), which rest on a distribution of primes in progressions beyond the reach of Bombieri-Vinogradov (T9); the large value estimate for Dirichlet polynomials of Guth and Maynard (2024), the first improvement of Ingham's zero-density bound in 80 years (T18); the multiplicative functions in short intervals of Matomäki and Radziwiłł (2016); Helfgott's proof of the ternary Goldbach conjecture (2013) (T19). Dirichlet's theorem and a weak prime number theorem are in Mathlib.
 

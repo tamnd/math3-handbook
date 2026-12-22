@@ -1,7 +1,7 @@
 ---
 title: "Ví dụ và đối ngẫu"
 source: content/A9-lie-algebras/11-highest-weight-modules/07-hwm-examples.md
-source_hash: "3febc897"
+source_hash: "634bf068"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với $\mathfrak{sl}_3$ ta có $\omega_1 = \varepsilon_1$ và $\omega_2 = \varep
 
 Với $n$ lớn hơn các trọng cơ bản ứng với các lũy thừa ngoài (@def:wedge-exterior-power). Đại số $\mathfrak{sl}_n$ tác động lên $\Lambda^k\mathbb{C}^n$ bởi $x(v_1 \wedge \dots \wedge v_k) = \sum_i v_1 \wedge \dots \wedge xv_i \wedge \dots \wedge v_k$.
 
-::: proposition prop:hwm-sl-n-fundamental (Các môđun cơ bản của $\mathfrak{sl}_n$)
+::: proposition prop:hwm-sl-n-fundamental (Các môđun cơ bản của $\mathfrak{sl}_n$) {lean="none: needs exterior powers as modules of sl n and the theorem of the highest weight; Mathlib has neither"}
 Cho $n \geq 2$ và $1 \leq k \leq n - 1$. Khi đó $L(\omega_k) \cong \Lambda^k\mathbb{C}^n$ như các $\mathfrak{sl}_n$-môđun. Số chiều của nó là $\binom{n}{k}$, mọi bội là $1$, và $W = S_n$ hoán vị các trọng một cách bắc cầu.
 :::
 
@@ -63,7 +63,7 @@ Môđun tự nhiên $\mathbb{C}^5$ có trọng cao nhất $\varepsilon_1$. Các 
 
 Cho $w_0$ là [[longest-element|phần tử dài nhất]] của $W$, với $w_0(\Phi^+) = \Phi^-$.
 
-::: proposition prop:hwm-dual (Đối ngẫu)
+::: proposition prop:hwm-dual (Đối ngẫu) {lean="none: needs the theorem of the highest weight and the longest element, which Mathlib does not have"}
 Cho $\lambda \in \Lambda^+$. Khi đó $L(\lambda)^* \cong L(-w_0\lambda)$. Với $\mathfrak{sl}_3$ đây là $L(a, b)^* \cong L(b, a)$.
 :::
 

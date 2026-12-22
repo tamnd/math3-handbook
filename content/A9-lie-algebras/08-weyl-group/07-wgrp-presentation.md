@@ -25,7 +25,7 @@ The value $m_{ij} = 6$ occurs only when $\alpha_i$ and $\alpha_j$ are the base o
 
 ## The theorem
 
-::: theorem thm:wgrp-presentation (A presentation of the Weyl group)
+::: theorem thm:wgrp-presentation (A presentation of the Weyl group) {lean="none: Mathlib does not show that the Weyl group of a root system is a Coxeter group"}
 Let $s_1, \dots, s_\ell$ be the simple reflections of a base of $\Phi$. Then $W$ has the presentation
 $$ W \cong \langle x_1, \dots, x_\ell \mid (x_ix_j)^{m_{ij}} \text{ for } 1 \leq i \leq j \leq \ell \rangle , $$ {#eq:wgrp-presentation}
 and $x_i$ corresponds to $s_i$. The numbers are $m_{ii} = 1$, and for $i \neq j$ the number $m_{ij}$ is $2$, $3$, $4$ or $6$ when $\langle\alpha_i, \alpha_j\rangle\langle\alpha_j, \alpha_i\rangle$ is $0$, $1$, $2$ or $3$.

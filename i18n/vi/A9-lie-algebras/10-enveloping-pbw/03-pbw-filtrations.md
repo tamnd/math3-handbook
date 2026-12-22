@@ -1,7 +1,7 @@
 ---
 title: "Phép lọc và đại số phân bậc"
 source: content/A9-lie-algebras/10-enveloping-pbw/03-pbw-filtrations.md
-source_hash: "30f62807"
+source_hash: "a60d8297"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ U_p(L) = \text{không gian sinh bởi các tích } \iota(x_1) \cdots \iota(x_
 
 Số hạng đầu của một đa thức bậc $p$ là phần còn lại của nó khi ta bỏ qua các số hạng có bậc nhỏ hơn $p$. Định nghĩa tiếp theo làm điều này trong một đại số lọc.
 
-::: definition def:pbw-graded (Đại số phân bậc liên kết)
+::: definition def:pbw-graded (Đại số phân bậc liên kết) {lean="none: Mathlib has no associated graded algebra of a filtered algebra in the book form"}
 Cho $A$ là một đại số lọc. Khi đó **đại số phân bậc liên kết** của $A$ là
 $$ \operatorname{gr} A = \bigoplus_{p \ge 0} A_p/A_{p-1} \quad \text{với} \quad (a + A_{p-1})(b + A_{q-1}) = ab + A_{p+q-1} $$
 với $a \in A_p$ và $b \in A_q$. Ta viết $\operatorname{gr}_p A$ cho $A_p/A_{p-1}$.
@@ -38,7 +38,7 @@ Cho $k$ có đặc số $0$. Trong $A = A_1(k)$ các toán tử $x^i\partial^j$ 
 
 Điều tương tự xảy ra với $U(L)$, vì móc của hai phần tử có bậc nhỏ hơn tích của chúng.
 
-::: proposition prop:pbw-surjection (Từ các đa thức lên đại số phân bậc)
+::: proposition prop:pbw-surjection (Từ các đa thức lên đại số phân bậc) {lean="none: needs the associated graded algebra of the enveloping algebra, which Mathlib does not have"}
 Cho $L$ là một đại số Lie, và cho $\operatorname{gr} U(L)$ có được từ phép lọc @eq:pbw-filtration.
 
 1. Đại số $\operatorname{gr} U(L)$ giao hoán và sinh bởi các lớp của các phần tử $\iota(x)$ trong $\operatorname{gr}_1 U(L)$.
@@ -64,7 +64,7 @@ Bốn mảnh đầu tiên của phép lọc của $U(\mathfrak{sl}_2)$, mảnh n
 
 Các đại số phân bậc giúp chuyển các tính chất. Cho $A$ là một đại số lọc. Với $a \neq 0$ trong $A$, cho $p$ là chỉ số nhỏ nhất với $a \in A_p$. Lớp của $a$ trong $\operatorname{gr}_p A$ khác $0$. Ta gọi $p$ là bậc của $a$, và gọi lớp này là số hạng đầu $\operatorname{lt}(a)$.
 
-::: lemma lem:pbw-leading (Các số hạng đầu nhân với nhau)
+::: lemma lem:pbw-leading (Các số hạng đầu nhân với nhau) {lean="none: needs the associated graded algebra of the enveloping algebra, which Mathlib does not have"}
 Cho $A$ là một đại số lọc sao cho $\operatorname{gr} A$ không có ước của không. Khi đó $A$ không có ước của không. Với $a, b \neq 0$ trong $A$, $\deg(ab) = \deg a + \deg b$ và $\operatorname{lt}(ab) = \operatorname{lt}(a)\operatorname{lt}(b)$.
 :::
 

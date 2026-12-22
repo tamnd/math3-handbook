@@ -1,7 +1,7 @@
 ---
 title: "Tích tensor"
 source: content/A9-lie-algebras/12-weyl-character-formula/09-wchf-tensor.md
-source_hash: "c63009ed"
+source_hash: "b1abebbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $V$ là một môđun hữu hạn chiều, và cho $n_\tau$ là số các h�
 $$ A_\rho \cdot \operatorname{ch} V = \sum_{\tau \in \Lambda^+} n_\tau A_{\tau + \rho} . $$ {#eq:wchf-decompose}
 Mỗi $A_{\tau + \rho}$ chứa đúng một trọng trội ngặt, $\tau + \rho$. Vậy $n_\tau$ là hệ số của $e^{\tau + \rho}$ trong $A_\rho \cdot \operatorname{ch} V$. Với một tích tensor ta có thể nói nhiều hơn.
 
-::: lemma lem:wchf-tensor (Một đặc trưng nhân với một tổng đan dấu)
+::: lemma lem:wchf-tensor (Một đặc trưng nhân với một tổng đan dấu) {lean="none: needs the Weyl character formula and alternating sums, which Mathlib does not have"}
 Cho $V$ là một môđun hữu hạn chiều và $\mu \in \Lambda^+$. Khi đó
 $$ \operatorname{ch} V \cdot A_{\mu + \rho} = \sum_{\nu} (\dim V_\nu)\, A_{\mu + \rho + \nu} , $$
 trong đó tổng lấy trên các trọng $\nu$ của $V$.
@@ -37,7 +37,7 @@ Với $\mathfrak{sl}_2$ cho $m \geq n \geq 0$. Các trọng của $V(n)$ là $\n
 
 ## Các tích nhỏ của $\mathfrak{sl}_3$
 
-::: proposition prop:wchf-tensor-sl3 (Hai tích tensor)
+::: proposition prop:wchf-tensor-sl3 (Hai tích tensor) {lean="none: a computation of characters of modules of sl3; needs the Weyl character formula, which Mathlib does not have"}
 Với $\mathfrak{sl}_3$,
 $$ \mathbb{C}^3 \otimes \mathbb{C}^3 \cong L(2, 0) \oplus L(0, 1), \qquad \mathbb{C}^3 \otimes (\mathbb{C}^3)^* \cong L(1, 1) \oplus L(0, 0) . $$
 Các số chiều là $9 = 6 + 3$ và $9 = 8 + 1$.

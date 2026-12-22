@@ -8,7 +8,7 @@ Let $(x_i)_{i \in I}$ be a basis of $L$, and choose a total order on the index s
 $$ x_{i_1}x_{i_2} \cdots x_{i_p} \qquad \text{with } i_1 \le i_2 \le \dots \le i_p , \quad p \ge 0 , $$ {#eq:pbw-ordered}
 of basis elements in $U(L)$, where $x_i$ stands for $\iota(x_i)$. For $p = 0$ it is $1$.
 
-::: theorem thm:pbw-theorem (Poincaré-Birkhoff-Witt)
+::: theorem thm:pbw-theorem (Poincaré-Birkhoff-Witt) {lean="none: Mathlib has no Poincaré Birkhoff Witt theorem in v4.36.0"}
 Let $L$ be a Lie algebra over a field $k$, of any dimension.
 
 1. The homomorphism $\varphi \colon S(L) \to \operatorname{gr} U(L)$ of @prop:pbw-surjection is an isomorphism.
@@ -21,7 +21,7 @@ This is the **Poincaré-Birkhoff-Witt theorem**, or PBW theorem. We know from @p
 
 Let $z_i$ be the image of $x_i$ in $S = S(L)$. Then $S$ is the polynomial algebra in the variables $z_i$, $i \in I$. (For a finite basis this is the second part of @thm:talg-polynomials, and the same proof works for every $I$.) For a sequence $M = (i_1, \dots, i_p)$ with $i_1 \le \dots \le i_p$ let $z_M = z_{i_1} \cdots z_{i_p}$ and $|M| = p$. The $z_M$ form a basis of $S$. We write $i \le M$ when $i \le i_1$, and also when $M$ is empty. Let $S_p$ be the span of the $z_M$ with $|M| \le p$.
 
-::: lemma lem:pbw-module-on-s (The action on polynomials)
+::: lemma lem:pbw-module-on-s (The action on polynomials) {lean="none: a step in the proof of the PBW theorem, which Mathlib does not have"}
 There is an $L$-module structure on $S$ with
 $$ x_i \cdot z_M = z_iz_M \quad \text{if } i \le M , \qquad x_i \cdot z_M - z_iz_M \in S_p \quad \text{for all } i \text{ and } |M| = p . $$ {#eq:pbw-action}
 :::
@@ -78,7 +78,7 @@ A **PBW basis** of $U(L)$ is the basis of the ordered monomials @eq:pbw-ordered 
 
 ## First consequences
 
-::: corollary cor:pbw-injective ($L$ lies in $U(L)$)
+::: corollary cor:pbw-injective ($L$ lies in $U(L)$) {lean="none: Mathlib does not prove that a Lie algebra embeds in its enveloping algebra over a field"}
 1. The map $\iota \colon L \to U(L)$ is injective. So every Lie algebra over a field is isomorphic to a subalgebra of an associative algebra with the bracket $ab - ba$.
 2. If $M$ is a subalgebra of $L$, then $U(M) \to U(L)$ is injective, and $U(L)$ is a free left $U(M)$-module.
 :::
@@ -91,7 +91,7 @@ A **PBW basis** of $U(L)$ is the basis of the ordered monomials @eq:pbw-ordered 
 From now on we write $x$ for $\iota(x)$ and regard $L$ as a subspace of $U(L)$. For $\dim L = n$ the bound of @ex:pbw-upper-bound is an equality:
 $$ \dim U_p(L) = \binom{n+p}{p} . $$ {#eq:pbw-dimension}
 
-::: corollary cor:pbw-domain (No zero divisors)
+::: corollary cor:pbw-domain (No zero divisors) {lean="none: needs the PBW theorem, which Mathlib does not have"}
 The algebra $U(L)$ has no zero divisors, and the degree of a product is the sum of the degrees.
 :::
 

@@ -8,7 +8,7 @@ A vector field on $\mathbb{R}^n$ is differentiated one component at a time. On a
 
 Let $c(t) = (\sin\varphi \cos t, \sin\varphi \sin t, \cos\varphi)$ be the circle on the unit sphere at the angle $\varphi$ from the north pole. The unit field $X(t) = (-\sin t, \cos t, 0)$ points east along it. Its derivative in $\mathbb{R}^3$ is $X'(t) = (-\cos t, -\sin t, 0)$, which points straight at the axis. A tangent vector at $c(t)$ is orthogonal to $c(t)$, but $\langle X', c \rangle = -\sin\varphi$. The part of $X'$ along $c$ is $-\sin\varphi \, c$, so the tangent part is
 $$ X' + \sin\varphi \, c = \cos\varphi \, (-\cos\varphi \cos t, \, -\cos\varphi \sin t, \, \sin\varphi) . $$ {#eq:lcc-opening}
-The vector in brackets is the unit vector that points north. So the tangent part has length $\cos\varphi$. At $\varphi = 60^\circ$ this is $0.5$, as in @fig:lcc-opening. On the equator it is $0$. For surfaces in $\mathbb{R}^3$, G3 took this tangent part as the derivative (@def:geo-covariant-derivative).
+The vector in brackets is the unit vector that points north. So the tangent part has length $|\cos\varphi|$. At $\varphi = 60^\circ$ this is $0.5$, as in @fig:lcc-opening. On the equator it is $0$. For surfaces in $\mathbb{R}^3$, G3 took this tangent part as the derivative (@def:geo-covariant-derivative).
 
 ## The derivatives of the components are no vector
 

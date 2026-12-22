@@ -1,7 +1,7 @@
 ---
 title: "Tính chất phổ dụng"
 source: content/A9-lie-algebras/10-enveloping-pbw/02-pbw-universal.md
-source_hash: "1b8cf151"
+source_hash: "4c47a511"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Vậy lý thuyết môđun trên $L$ là một phần của lý thuyết môđun
 
 Tích $L \times M$ của hai đại số Lie có móc $[(x, y), (x', y')] = ([x, x'], [y, y'])$. Tích tensor của hai đại số $A \otimes B$ có tích $(a \otimes b)(a' \otimes b') = aa' \otimes bb'$ (@thm:tnsm-algebra).
 
-::: proposition prop:pbw-products (Tích và phản tự đẳng cấu)
+::: proposition prop:pbw-products (Tích và phản tự đẳng cấu) {lean="none: needs the antiautomorphism of the enveloping algebra, which Mathlib does not have"}
 1. Có một đẳng cấu đại số $U(L \times M) \cong U(L) \otimes U(M)$ với $\iota(x, y) \mapsto \iota(x) \otimes 1 + 1 \otimes \iota(y)$.
 2. Có đúng một song ánh tuyến tính $S \colon U(L) \to U(L)$ với $S(1) = 1$, $S(\iota(x)) = -\iota(x)$ và $S(uv) = S(v)S(u)$. Nó thỏa mãn $S \circ S = \mathrm{id}$.
 :::

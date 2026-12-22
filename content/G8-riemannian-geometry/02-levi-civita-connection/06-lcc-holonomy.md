@@ -15,7 +15,7 @@ A connection as a field of horizontal planes, for the line bundle $\mathbb{R}^2 
 ::: proposition prop:lcc-horizontal (Horizontal planes and curvature)
 Let $\nabla$ be a connection on $\pi \colon E \to M$ with $n = \dim M$.
 
-1. $H_e$ is a vector space of dimension $n$, and $T_eE = V_e \oplus H_e$. So each vector field $X$ on $M$ has one horizontal lift $X^h$, the field on $E$ with values in $H$ and $d\pi(X^h) = X$.
+1. $H_e$ is a vector space of dimension $n$, and $T_eE = V_e \oplus H_e$. So each vector field $X$ on $M$ has exactly one horizontal lift $X^h$, the field on $E$ with values in $H$ and $d\pi(X^h) = X$.
 2. A section along a curve is parallel exactly if its velocity is horizontal at each point.
 3. The vertical part of $[X^h, Y^h]$ at $e$ is $-R(X, Y) e$. So $H$ is involutive exactly if $\nabla$ is flat.
 :::
@@ -55,7 +55,7 @@ Transport needs a piecewise smooth curve. Each path is homotopic with fixed ends
 Let $M$ be connected and $p \in M$.
 
 1. $E_\rho$ is a vector bundle over $M$, and the trivial connection of $\tilde{M} \times \mathbb{R}^r$ gives a flat connection on it.
-2. Let $\nabla$ be a flat connection on $E$. Then $\rho([c]) = P_c^{-1}$ defines a homomorphism $\pi_1(M, p) \to \mathrm{GL}(E_p)$, and there is an isomorphism $E_\rho \to E$ that takes the connection of $E_\rho$ to $\nabla$.
+2. Let $\nabla$ be a flat connection on $E$. Then $\rho([c]) = P_c^{-1}$ defines a homomorphism $\pi_1(M, p) \to \mathrm{GL}(E_p)$. A basis of $E_p$ turns it into a homomorphism to $\mathrm{GL}(r)$, and there is an isomorphism $E_\rho \to E$ that takes the connection of $E_\rho$ to $\nabla$.
 3. $E_\rho$ and $E_\sigma$ are isomorphic as bundles with connections exactly if $\sigma = h \rho h^{-1}$ for some $h \in \mathrm{GL}(r)$.
 :::
 
@@ -95,7 +95,7 @@ For 1, take $d$ of @eq:lcc-structure. Then $d\Omega = d\omega \wedge \omega - \o
 For 2, $\operatorname{tr}(a^{-1} \Omega a) = \operatorname{tr} \Omega$. A $2$-form commutes with a $1$-form, so $\operatorname{tr}(\Omega \wedge \omega) = \Omega^i_j \wedge \omega^j_i = \omega^j_i \wedge \Omega^i_j = \operatorname{tr}(\omega \wedge \Omega)$, and $d \operatorname{tr} \Omega = 0$ by 1. For 3, two $1$-forms anticommute, so $\operatorname{tr}(\omega \wedge \omega) = -\operatorname{tr}(\omega \wedge \omega) = 0$. So $\operatorname{tr} \Omega = d \operatorname{tr} \omega$ in each frame. The matrix of $\nabla'$ is $\omega + A$. The form $\operatorname{tr} A$ is defined on all of $M$, since $A$ has values in $\operatorname{End} E$.
 :::
 
-By part 3 the class of $\operatorname{tr} \Omega$ in de Rham cohomology belongs to the bundle, and not to the connection. For a real bundle this class is $0$: a metric connection has a skew-symmetric matrix $\Omega$ in orthonormal frames, so $\operatorname{tr} \Omega = 0$. For a complex bundle it need not be $0$. On the tautological bundle the integral of $\Omega$ is $2\pi i$ for each connection, by @eq:lcc-tautological-integral and @thm:stk-stokes. So this bundle has no flat connection.
+By part 3 the class of $\operatorname{tr} \Omega$ in de Rham cohomology belongs to the bundle, and not to the connection. For a real bundle this class is $0$: a metric connection has a skew-symmetric matrix $\Omega$ in orthonormal frames, so $\operatorname{tr} \Omega = 0$. For a complex bundle it need not be $0$. On the tautological bundle the integral of $\Omega$ is $2\pi i$ for each connection, by @eq:lcc-tautological-integral, part 3 and @thm:stk-stokes. So this bundle has no flat connection.
 
 ::: check chk:lcc-holonomy
 1. What is the holonomy group of the trivial connection? What is it for the Möbius band in @fig:lcc-flat-bundle?

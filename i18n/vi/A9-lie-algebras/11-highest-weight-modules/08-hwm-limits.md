@@ -1,7 +1,7 @@
 ---
 title: "Bên ngoài số chiều hữu hạn"
 source: content/A9-lie-algebras/11-highest-weight-modules/08-hwm-limits.md
-source_hash: "5eccdc4d"
+source_hash: "a9e9049d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các môđun con của một môđun Verma của $\mathfrak{sl}_2$ lại là cá
 
 ## Các ánh xạ giữa các môđun Verma
 
-::: proposition prop:hwm-verma-injective (Các ánh xạ là đơn ánh)
+::: proposition prop:hwm-verma-injective (Các ánh xạ là đơn ánh) {lean="none: Mathlib has no Verma modules and no PBW theorem"}
 Cho $\lambda, \mu \in H^*$. Mọi đồng cấu khác không $M(\mu) \to M(\lambda)$ là đơn ánh. Nếu có một đồng cấu như vậy, thì $\mu \leq \lambda$.
 :::
 

@@ -42,7 +42,7 @@ By @prop:rsys-decomposition every Weyl group is a direct product of Weyl groups 
 
 We use the root systems of @prop:rsys-classical. A signed permutation of $\mathbb{R}^n$ is a linear map with $w\varepsilon_i = c_i\varepsilon_{\sigma(i)}$, where $\sigma$ is a permutation and each $c_i$ is $1$ or $-1$. We say that $w$ has a sign change at $i$ if $c_i = -1$.
 
-::: proposition prop:wgrp-classical (Weyl groups of the classical types)
+::: proposition prop:wgrp-classical (Weyl groups of the classical types) {lean="none: Mathlib does not compute the Weyl groups of the classical types"}
 
 1. $W(A_n)$ is isomorphic to $S_{n+1}$. It consists of the maps $\varepsilon_i \mapsto \varepsilon_{w(i)}$ with $w \in S_{n+1}$, restricted to the vectors with coordinate sum $0$. Its order is $(n + 1)!$.
 2. $W(B_n) = W(C_n)$ is the group of all signed permutations of $\mathbb{R}^n$. Its order is $2^nn!$.

@@ -1,7 +1,7 @@
 ---
 title: "Buồng Weyl"
 source: content/A9-lie-algebras/07-root-systems/06-rsys-chambers.md
-source_hash: "242f4920"
+source_hash: "88a8e293"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các vectơ chính quy khác nhau có thể cho cùng một cơ sở nghiệm. B
 
 Với $\alpha \in \Phi$ cho $P_\alpha = \{v \in E : (v, \alpha) = 0\}$ là gương của $s_\alpha$. Nó là một siêu phẳng của $E$, và $P_{-\alpha} = P_\alpha$. Một vectơ chính quy khi và chỉ khi nó không nằm trên $P_\alpha$ nào.
 
-::: definition def:rsys-chamber (Buồng Weyl)
+::: definition def:rsys-chamber (Buồng Weyl) {lean="none: Mathlib has no Weyl chambers for root systems"}
 Hai vectơ chính quy $\gamma, \gamma' \in E$ nằm cùng phía của mọi gương nếu $(\gamma, \alpha)$ và $(\gamma', \alpha)$ có cùng dấu với mọi $\alpha \in \Phi$. Đây là một quan hệ tương đương trên các vectơ chính quy, và các lớp của nó là các **buồng Weyl** của $\Phi$.
 :::
 
@@ -23,7 +23,7 @@ Các buồng là các phần liên thông của $E$ sau khi bỏ đi các siêu 
 Với một cơ sở nghiệm $\Delta$ đặt
 $$ C(\Delta) = \{v \in E : (v, \alpha) > 0 \text{ với mọi } \alpha \in \Delta\} . $$ {#eq:rsys-fundamental}
 
-::: proposition prop:rsys-chambers-bases (Các buồng và các cơ sở nghiệm)
+::: proposition prop:rsys-chambers-bases (Các buồng và các cơ sở nghiệm) {lean="none: needs Weyl chambers, which Mathlib does not have"}
 Cho $\Phi$ là một hệ nghiệm trong $E$.
 
 1. Nếu $\gamma$ và $\gamma'$ nằm trong cùng một buồng Weyl, thì $\Delta(\gamma) = \Delta(\gamma')$.
