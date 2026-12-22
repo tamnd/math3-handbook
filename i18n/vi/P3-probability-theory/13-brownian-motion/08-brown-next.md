@@ -18,7 +18,7 @@ Ta phát biểu kết quả này mà không chứng minh [@donsker1951; @billing
 
 ## Chương này được dùng ở đâu
 
-- P4 Quá trình ngẫu nhiên dựng chuyển động Brown theo nhiều cách hơn và chứng minh tính Markov mạnh, luật Blumenthal, luật logarit lặp và định lý Donsker. Cuốn này nghiên cứu các martingale thời gian liên tục, các quá trình Lévy và các quá trình khuếch tán.
+- P4 Quá trình ngẫu nhiên dựng chuyển động Brown theo nhiều cách hơn và chứng minh tính Markov mạnh, luật Blumenthal, luật lôgarit lặp và định lý Donsker. Cuốn này nghiên cứu các martingale thời gian liên tục, các quá trình Lévy và các quá trình khuếch tán.
 - Giải tích ngẫu nhiên bắt đầu từ @thm:brown-quadratic-variation. Tích phân Itô $\int_0^t H_s \, dB_s$ tồn tại như một giới hạn trong $L^2$ vì tổng bình phương các số gia bằng $t$, và công thức Itô có số hạng thêm $\frac12 f''(B_t) \, dt$ cũng vì lý do đó.
 - P7 Thống kê toán học dùng cầu Brown $B_t - tB_1$ của @sec:brown-simulation. Hàm phân phối thực nghiệm của $n$ mẫu, sau khi định tâm và nhân với $\sqrt{n}$, hội tụ tới một cầu Brown. Phép kiểm định Kolmogorov-Smirnov dùng phân phối của cực đại của nó.
 - P8 Xác suất nhiều chiều nghiên cứu supremum của các quá trình Gauss, như @prop:brown-gaussian-tail và cận trong chứng minh của @thm:brown-levy-construction đã làm cho một mức các hàm lều.

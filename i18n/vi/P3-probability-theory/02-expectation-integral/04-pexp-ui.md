@@ -89,7 +89,7 @@ Với một biến khả tích $Y$, ta có $Y \mathbf{1}\{Y > K\} \to 0$ hầu c
 $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\sup_j \mathbb{E}|X_j|^p}{K^{p - 1}} \to 0 . $$
 :::
 
-Các gai nhỏ hơn có $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$, nên phần 3 áp dụng được với $p = 2$, và chặn nhận được là $1/K$, đúng tốc độ trong @fig:pexp-ui. Các gai chỉ bị chặn trong $L^1$, và $p = 1$ là không đủ.
+Các gai nhỏ hơn có $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$, nên phần 3 áp dụng được với $p = 2$, và cận nhận được là $1/K$, đúng tốc độ trong @fig:pexp-ui. Các gai chỉ bị chặn trong $L^1$, và $p = 1$ là không đủ.
 
 ## Tiêu chuẩn de la Vallée Poussin
 

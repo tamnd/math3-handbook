@@ -97,7 +97,7 @@ Cho $0 < \lambda < 1$, cho $J \subseteq [0, 1]$ là một khoảng nhị phân, 
 
 1. Chứng minh rằng hầu chắc chắn $\frac1n \log_2 N_n \to 1 - \lambda^2$.
 2. Chứng minh rằng hầu chắc chắn có một tập trù mật các thời điểm $t \in [0, 1]$ với $\limsup_{h \downarrow 0} \lvert B_{t+h} - B_t \rvert / g(h) = 1$. *Gợi ý:* tìm một dãy khoảng lồng nhau.
-3. Luật logarit lặp địa phương nói gì tại những thời điểm này?
+3. Luật lôgarit lặp địa phương nói gì tại những thời điểm này?
 :::
 
 ::: exercise exr:bpth-compute {level=2 compute=true}

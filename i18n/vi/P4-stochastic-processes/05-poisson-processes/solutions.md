@@ -169,7 +169,7 @@ $$ n \, \frac{\Lambda(A)}{\Lambda(B)} \, e^{-\Lambda(B)} \frac{\Lambda(B)^n}{n!}
 :::
 
 ::: solution exr:ppp-lundberg
-1. Đặt $h(r) = \lambda(\mathbb{E}[e^{r\xi_1}] - 1) - cr$ trên khoảng các $r \ge 0$ mà tại đó nó hữu hạn. Vì $\xi_1 > 0$, hàm $r \mapsto e^{r\xi_1}$ lồi chặt, và $h$ cũng vậy. Ta có $h(0) = 0$. Các thương $(e^{r\xi_1} - 1)/r$ giảm về $\xi_1$ khi $r \downarrow 0$, nên theo định lý hội tụ bị trội, $h(r)/r \to \lambda\mu - c < 0$, và $h < 0$ ở gần $0$. Một hàm lồi chặt với $h(0) = 0$ có nhiều nhất một không điểm khác.
+1. Đặt $h(r) = \lambda(\mathbb{E}[e^{r\xi_1}] - 1) - cr$ trên khoảng các $r \ge 0$ mà tại đó nó hữu hạn. Vì $\xi_1 > 0$, hàm $r \mapsto e^{r\xi_1}$ lồi ngặt, và $h$ cũng vậy. Ta có $h(0) = 0$. Các thương $(e^{r\xi_1} - 1)/r$ giảm về $\xi_1$ khi $r \downarrow 0$, nên theo định lý hội tụ bị trội, $h(r)/r \to \lambda\mu - c < 0$, và $h < 0$ ở gần $0$. Một hàm lồi ngặt với $h(0) = 0$ có nhiều nhất một không điểm khác.
 2. Như trong @prop:ppp-ruin, đặt $S_n = \sum_{i \le n} (\xi_i - cG_i)$. Khi đó
 $$ \mathbb{E}\big[e^{R(\xi_1 - cG_1)}\big] = \mathbb{E}[e^{R\xi_1}] \, \frac{\lambda}{\lambda + cR} = 1 , $$
 theo phương trình xác định $R$. Vậy $e^{RS_n}$ là một martingale với trung bình $1$. Gọi $\tau$ là $n$ đầu tiên có $S_n > u$. Theo @prop:mart-stopped,

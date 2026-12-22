@@ -12,7 +12,7 @@ Những tính chất nào của một trò chơi công bằng kéo dài phụ th
 Các bước ngẫu nhiên với $n = 10$, $100$ và $10^4$ bước, vẽ trên khoảng thời gian $[0, 1]$ với độ cao chia cho $\sqrt n$. Trong mỗi hình nhỏ, một quỹ đạo có các bước $\pm 1$ và quỹ đạo kia có các bước $E - 1$, trong đó $E$ có phân phối mũ với trung bình $1$. Tất cả đều được mô phỏng, từ hạt giống numpy $13$. Với $n = 10$, các đoạn của quỹ đạo thứ nhất chỉ có hai độ dốc. Trong hình cuối, mỗi cột hẹp của hình vẽ chỉ cho thấy giá trị nhỏ nhất và giá trị lớn nhất trong cột đó.
 :::
 
-Ta chứng minh cột mốc này của cuốn sách theo hai cách. Chứng minh thứ nhất dùng tính compact trong không gian các quỹ đạo liên tục. Chứng minh thứ hai tìm thấy bước ngẫu nhiên bên trong một quỹ đạo Brown. Sau đó ta dùng định lý để tìm các phân phối giới hạn, và dùng phép nhúng để chứng minh luật logarit lặp.
+Ta chứng minh cột mốc này của cuốn sách theo hai cách. Chứng minh thứ nhất dùng tính compact trong không gian các quỹ đạo liên tục. Chứng minh thứ hai tìm thấy bước ngẫu nhiên bên trong một quỹ đạo Brown. Sau đó ta dùng định lý để tìm các phân phối giới hạn, và dùng phép nhúng để chứng minh luật lôgarit lặp.
 
 ## Mục tiêu
 
@@ -23,13 +23,13 @@ Sau chương này, bạn có thể:
 - đi từ giới hạn của các quỹ đạo đến phân phối giới hạn của một phiếm hàm, và kiểm tra rằng phiếm hàm đó liên tục tại hầu hết mọi quỹ đạo Brown;
 - tìm các phân phối giới hạn của cực đại, của thời gian ở trên số không và của không điểm cuối cùng của một bước ngẫu nhiên;
 - nhúng một phân phối có trung bình $0$ và phương sai hữu hạn vào một quỹ đạo Brown;
-- chứng minh luật logarit lặp cho các bước ngẫu nhiên từ luật logarit lặp cho chuyển động Brown;
+- chứng minh luật lôgarit lặp cho các bước ngẫu nhiên từ luật lôgarit lặp cho chuyển động Brown;
 - nói được phân phối giới hạn của thống kê Kolmogorov-Smirnov đến từ đâu.
 
 ## Kiến thức cần có
 
 Từ P3 bạn cần sự hội tụ yếu cùng với định lý ánh xạ liên tục, bổ đề Slutsky và định lý Prokhorov (Chương 5). Bạn cần định lý giới hạn trung tâm cùng với định lý Cramér-Wold (Chương 6). Bạn cũng cần định lý Lindeberg (Chương 7), luật mạnh số lớn với bất đẳng thức cực đại của nó (Chương 4), bất đẳng thức Doob (Chương 10) và [[brownian-motion|chuyển động Brown]] (Chương 13).
 
-Từ cuốn sách này bạn cần không gian các quỹ đạo liên tục và sự tồn tại của chuyển động Brown (Chương 10), các không điểm và luật logarit lặp của nó (Chương 11). Tính Markov mạnh và phân phối của cực đại đến từ Chương 12.
+Từ cuốn sách này bạn cần không gian các quỹ đạo liên tục và sự tồn tại của chuyển động Brown (Chương 10), các không điểm và luật lôgarit lặp của nó (Chương 11). Tính Markov mạnh và phân phối của cực đại đến từ Chương 12.
 
 Từ N3 bạn cần tính đầy đủ của $C[0, 1]$ (Chương 3), định lý Arzelà-Ascoli (Chương 10) và tính khả li của $C[0, 1]$ (Chương 14). Các chứng minh cũng dùng công thức Stirling (N1, Chương 12) và bổ đề Borel-Cantelli thứ nhất (P1, Chương 2). Chỉ mục cuối cần đến kiểm định Kolmogorov-Smirnov (P2, Chương 8), cầu Brown (Chương 9) và quá trình Poisson (Chương 5).

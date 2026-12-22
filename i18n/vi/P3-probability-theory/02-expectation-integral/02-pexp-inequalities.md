@@ -18,7 +18,7 @@ Bất đẳng thức Markov của P1 (@thm:markov-inequality) đúng với mỗi
 $$ \mathbb{P}(X \ge a) \le \frac{\mathbb{E}[X]}{a} . $$ {#eq:pexp-markov}
 Chứng minh chỉ có một dòng: $a \mathbf{1}\{X \ge a\} \le X$, và kỳ vọng bảo toàn thứ tự. Áp dụng nó cho $\varphi(|X|)$ với một hàm không giảm $\varphi \ge 0$ có $\varphi(a) > 0$. Khi đó $\mathbb{P}(|X| \ge a) \le \mathbb{E}[\varphi(|X|)] / \varphi(a)$. Với $\varphi(x) = x^2$ và $X - \mathbb{E}[X]$ thay cho $X$, đây là bất đẳng thức Chebyshev (@thm:chebyshev-inequality). Với $\varphi(x) = e^{\theta x}$, đây là cận Chernoff của P1, mà Chương 8 làm cho chặt.
 
-Bất đẳng thức Jensen của P1 (@thm:jensen) nói rằng $\varphi(\mathbb{E}[X]) \le \mathbb{E}[\varphi(X)]$ với một hàm lồi $\varphi$ và một biến khả tích $X$. N6 chứng minh nó cho mỗi độ đo xác suất ở @prop:lsp-jensen, nhờ một đường thẳng tựa của $\varphi$ tại điểm $\mathbb{E}[X]$. Nếu $\varphi$ lồi chặt thì đẳng thức chỉ xảy ra khi $X$ là hằng số hầu chắc chắn. Chẳng hạn $(\mathbb{E}[X])^2 \le \mathbb{E}[X^2]$, và hiệu giữa hai vế là phương sai.
+Bất đẳng thức Jensen của P1 (@thm:jensen) nói rằng $\varphi(\mathbb{E}[X]) \le \mathbb{E}[\varphi(X)]$ với một hàm lồi $\varphi$ và một biến khả tích $X$. N6 chứng minh nó cho mỗi độ đo xác suất ở @prop:lsp-jensen, nhờ một đường thẳng tựa của $\varphi$ tại điểm $\mathbb{E}[X]$. Nếu $\varphi$ lồi ngặt thì đẳng thức chỉ xảy ra khi $X$ là hằng số hầu chắc chắn. Chẳng hạn $(\mathbb{E}[X])^2 \le \mathbb{E}[X^2]$, và hiệu giữa hai vế là phương sai.
 
 ## Hölder và Lyapunov
 

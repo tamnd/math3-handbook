@@ -24,7 +24,7 @@ Khi một giá trị như vậy tồn tại với mọi mẫu có thể và đư
 ::: example ex:mle-bernoulli
 Cho $x_1, \dots, x_n$ là các quan sát Bernoulli với $s = \sum x_i$ lần thành công và $0 < s < n$. Khi đó $\ell_n(p) = s \ln p + (n - s)\ln(1 - p)$ trên $(0, 1)$, và
 $$ \ell_n'(p) = \frac{s}{p} - \frac{n - s}{1 - p} , \qquad \ell_n''(p) = -\frac{s}{p^2} - \frac{n - s}{(1-p)^2} < 0 . $$
-Đạo hàm triệt tiêu tại $\hat p = \frac sn$. Đạo hàm cấp hai âm ở mọi nơi, nên $\ell_n$ lõm chặt và $\hat p$ là cực đại duy nhất của nó. Khi $s = 0$, $L_n(p) = (1-p)^n$ lớn nhất tại $p = 0$, và khi $s = n$ nó lớn nhất tại $p = 1$. Trong mọi trường hợp $\hat p = \bar x$. Với các hạt giống, $\hat p = \frac{7}{20} = 0.35$.
+Đạo hàm triệt tiêu tại $\hat p = \frac sn$. Đạo hàm cấp hai âm ở mọi nơi, nên $\ell_n$ lõm ngặt và $\hat p$ là cực đại duy nhất của nó. Khi $s = 0$, $L_n(p) = (1-p)^n$ lớn nhất tại $p = 0$, và khi $s = n$ nó lớn nhất tại $p = 1$. Trong mọi trường hợp $\hat p = \bar x$. Với các hạt giống, $\hat p = \frac{7}{20} = 0.35$.
 :::
 
 Cùng các bước đó cho MLE trong các mô hình Poisson và mũ. Với các số đếm Poisson, $\ell_n(\lambda) = \sum x_i \ln \lambda - n\lambda + c$, với $c$ không chứa $\lambda$, và $\hat\lambda = \bar x$. Với các thời gian giữa các cuộc gọi của @ex:mle-exponential-likelihood, $\ell_5(\lambda) = 5 \ln \lambda - 6.5 \lambda$ có đạo hàm $\frac{5}{\lambda} - 6.5$, nên $\hat\lambda = \frac{5}{6.5} \approx 0.77$ cuộc gọi mỗi phút. Tổng quát, MLE của cường độ của một phân phối mũ là $\frac{1}{\bar t}$.
@@ -39,7 +39,7 @@ $$ \hat\mu = \bar x , \qquad \hat\sigma^2 = \frac Wn = \frac1n \sum_{i=1}^n (x_i
 Với dữ liệu của Sara, $\bar x = 11.1$, $W = 15.54$, $\hat\sigma^2 = 1.554$ và $\hat\sigma \approx 1.247$.
 :::
 
-@fig:mle-normal-surface vẽ hàm log hợp lý như một bản đồ đường mức. MLE của phương sai là ước lượng chệch $\hat\sigma_n^2$ của Chương 3, không phải phương sai mẫu $S^2 = \frac{W}{n-1}$. MLE không có nghĩa vụ phải không chệch. [[hessian-matrix|Ma trận Hesse]] tại cực đại là ma trận đường chéo với các phần tử $-\frac{n}{\hat\sigma^2}$ và $-\frac{2n}{\hat\sigma^2}$ trong tọa độ $(\mu, \sigma)$ (@exr:mle-normal-hessian), nên tiêu chuẩn đạo hàm cấp hai xác nhận một cực đại địa phương chặt (@thm:second-derivative-test-rn).
+@fig:mle-normal-surface vẽ hàm log hợp lý như một bản đồ đường mức. MLE của phương sai là ước lượng chệch $\hat\sigma_n^2$ của Chương 3, không phải phương sai mẫu $S^2 = \frac{W}{n-1}$. MLE không có nghĩa vụ phải không chệch. [[hessian-matrix|Ma trận Hesse]] tại cực đại là ma trận đường chéo với các phần tử $-\frac{n}{\hat\sigma^2}$ và $-\frac{2n}{\hat\sigma^2}$ trong tọa độ $(\mu, \sigma)$ (@exr:mle-normal-hessian), nên tiêu chuẩn đạo hàm cấp hai xác nhận một cực đại địa phương ngặt (@thm:second-derivative-test-rn).
 
 ::: figure fig:mle-normal-surface {fig=p2-mle-normal-surface width=1}
 Các đường mức của hàm log hợp lý chuẩn $\ell(\mu, \sigma)$ với mười khối lượng của Sara, ở các mức thấp hơn cực đại $0.5$, $2$ và $4.5$. Cực đại nằm tại $(\bar x, \hat\sigma) = (11.1, 1.247)$. Các đường mức rộng hơn ở phía trên so với phía dưới, vì một $\sigma$ lớn giải thích dữ liệu tốt hơn một $\sigma$ nhỏ.

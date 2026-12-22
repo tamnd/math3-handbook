@@ -14,7 +14,7 @@ Hai mươi đường đi của các tổng riêng của một chuỗi có các d
 
 Chương 3 đã chỉ ra rằng biến cố “chuỗi hội tụ” có xác suất $0$ hoặc $1$. Chương này quyết định giá trị nào là đúng, với mỗi chuỗi các số hạng độc lập. Câu trả lời là định lý ba chuỗi của Kolmogorov. Công cụ là bất đẳng thức cực đại của ông, bất đẳng thức chặn tổng riêng lớn nhất bởi phương sai của tổng riêng cuối cùng.
 
-Một chuỗi ngẫu nhiên hội tụ cũng cho luật mạnh số lớn. Nếu $\sum_k (X_k - \mu)/k$ hội tụ thì bổ đề Kronecker, một kết quả về các dãy số thực, cho $(X_1 + \cdots + X_n)/n \to \mu$. N6 đã chứng minh luật mạnh cho các biến độc lập cùng phân phối có kỳ vọng hữu hạn bằng phương pháp của Etemadi. Ở đây cùng luật đó suy ra từ chuỗi, cùng với luật mạnh Kolmogorov cho các biến có phân phối khác nhau, và cùng với chiều đảo: khi kỳ vọng không hữu hạn, các trung bình không hội tụ. Chương này kết thúc với các ứng dụng: số lần đổi mới, hàm phân phối thực nghiệm, entropy của một nguồn và luật logarit lặp. Một gói Go tính từng ví dụ với các hạt giống cố định. Các ví dụ Go ghi một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của Python và của numpy, nên các đường đi của chúng khác các đường đi của các ví dụ Go.
+Một chuỗi ngẫu nhiên hội tụ cũng cho luật mạnh số lớn. Nếu $\sum_k (X_k - \mu)/k$ hội tụ thì bổ đề Kronecker, một kết quả về các dãy số thực, cho $(X_1 + \cdots + X_n)/n \to \mu$. N6 đã chứng minh luật mạnh cho các biến độc lập cùng phân phối có kỳ vọng hữu hạn bằng phương pháp của Etemadi. Ở đây cùng luật đó suy ra từ chuỗi, cùng với luật mạnh Kolmogorov cho các biến có phân phối khác nhau, và cùng với chiều đảo: khi kỳ vọng không hữu hạn, các trung bình không hội tụ. Chương này kết thúc với các ứng dụng: số lần đổi mới, hàm phân phối thực nghiệm, entropy của một nguồn và luật lôgarit lặp. Một gói Go tính từng ví dụ với các hạt giống cố định. Các ví dụ Go ghi một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của Python và của numpy, nên các đường đi của chúng khác các đường đi của các ví dụ Go.
 
 ## Mục tiêu
 
@@ -26,7 +26,7 @@ Sau chương này, bạn có thể:
 - phát biểu và sử dụng định lý ba chuỗi, cả chiều đủ và chiều cần, cho các chuỗi có dấu và các chuỗi có đuôi nặng;
 - chứng minh bổ đề Kronecker, rồi suy ra luật mạnh Kolmogorov và, bằng phép cắt cụt, luật mạnh cho một dãy độc lập cùng phân phối có kỳ vọng hữu hạn;
 - chỉ ra rằng các trung bình của một dãy độc lập cùng phân phối không có kỳ vọng hữu hạn thì không hội tụ;
-- áp dụng luật mạnh cho số lần đổi mới, cho hàm phân phối thực nghiệm và cho entropy của một nguồn, và phát biểu luật logarit lặp.
+- áp dụng luật mạnh cho số lần đổi mới, cho hàm phân phối thực nghiệm và cho entropy của một nguồn, và phát biểu luật lôgarit lặp.
 
 ## Kiến thức cần có
 

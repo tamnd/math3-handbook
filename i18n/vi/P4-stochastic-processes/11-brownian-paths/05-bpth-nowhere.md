@@ -42,7 +42,7 @@ Trên một lưới, một thời điểm bên trong là cực đại địa ph�
 Các cực đại địa phương của một quỹ đạo mô phỏng trên hai lưới, từ hạt giống numpy $4$. Mỗi chấm đánh dấu một thời điểm lưới có giá trị lớn hơn giá trị tại hai thời điểm kề nó. (a) Lưới với bước lưới $2^{-5}$ có $8$ điểm như vậy. (b) Lưới với bước lưới $2^{-9}$ có $134$ điểm, khoảng một phần tư trong số $511$ thời điểm bên trong của nó.
 :::
 
-::: example ex:bpth-exceptional (Những thời điểm luật logarit lặp không đúng)
+::: example ex:bpth-exceptional (Những thời điểm luật lôgarit lặp không đúng)
 Cố định một thời điểm $s > 0$. Theo @cor:bpth-local-lil, giới hạn trên của $(B_{s+h} - B_s) / \sqrt{2 h \log \log(1/h)}$ bằng $1$ hầu chắc chắn. Vậy hầu chắc chắn $s$ không phải là cực đại địa phương. Nhưng hầu hết mọi quỹ đạo đều có cực đại địa phương, và tại mỗi cực đại đó thương không vượt quá $0$ khi $h$ nhỏ. Vậy có những thời điểm ngẫu nhiên mà tại đó luật không đúng, và chúng nằm trù mật. Biến cố không đáng kể của hệ quả phụ thuộc vào $s$, và hợp của các biến cố không đáng kể này trên mọi $s > 0$ chứa hầu hết mọi quỹ đạo.
 :::
 

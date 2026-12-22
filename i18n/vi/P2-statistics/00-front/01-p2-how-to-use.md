@@ -18,7 +18,7 @@ Mọi ngành khoa học có đo đạc đều dùng thống kê. Một thử ngh
 
 Khi học xong cuốn sách, bạn có thể:
 
-- mô tả một mẫu bằng các thống kê thứ tự, các phân vị, hàm phân phối thực nghiệm và ước lượng mật độ hạt nhân của nó, và chứng minh định lý Glivenko-Cantelli;
+- mô tả một mẫu bằng các thống kê thứ tự, các phân vị, hàm phân phối thực nghiệm và ước lượng mật độ hạch của nó, và chứng minh định lý Glivenko-Cantelli;
 - dẫn ra các phân phối khi bình phương, $t$ và $F$, và chứng minh rằng trung bình và phương sai của một mẫu chuẩn là độc lập;
 - dùng định lý Slutsky và phương pháp delta cho các thống kê của mẫu lớn;
 - đánh giá một ước lượng qua độ chệch, phương sai, sai số bình phương trung bình và tính vững của nó, và cải tiến nó bằng một thống kê đủ;

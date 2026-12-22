@@ -138,7 +138,7 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
   strong_law_ae_real X hint hindep hident
 ```
 
-Định lý `MeasureTheory.tendstoInMeasure_of_tendsto_ae` nói rằng hội tụ hầu khắp nơi kéo theo hội tụ theo độ đo, với một độ đo hữu hạn, nếu mỗi hàm đo được mạnh hầu khắp nơi. Đây là @prop:as-implies-probability, và nó biến luật mạnh thành luật yếu. Mathlib chỉ cần tính độc lập đôi một. Chứng minh của Etemadi cho dạng mạnh hơn này [@etemadi1981].
+Định lý `MeasureTheory.tendstoInMeasure_of_tendsto_ae` nói rằng hội tụ hầu khắp nơi kéo theo hội tụ theo độ đo, với một độ đo hữu hạn, nếu mỗi hàm đo được mạnh hầu khắp nơi. Đây là @prop:as-implies-probability, và nó biến luật mạnh thành luật yếu. Mathlib chỉ cần tính độc lập từng đôi. Chứng minh của Etemadi cho dạng mạnh hơn này [@etemadi1981].
 :::
 
 ::: hint exr:lln-strong-law-details

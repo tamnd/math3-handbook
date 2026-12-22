@@ -126,12 +126,12 @@ Các tỉ số nằm trong khoảng từ chừng $-1$ đến $1$. Một giá tr�
 Tỉ số $S_n / \sqrt{2 n \log \log n}$ cho mười đường đi có hạt giống của các dấu cân đối, theo $\log_{10} n$ với $n$ từ $10^2$ đến $10^6$, cùng các đường thẳng $\pm 1$ (nét đứt). Phần lớn thời gian các đường đi nằm trong dải. Một vài đường đi vượt qua $\pm 1$ trong một lúc, điều mà định lý cho phép tại các $n$ hữu hạn.
 :::
 
-::: proposition prop:slaw-lil (Luật logarit lặp)
+::: proposition prop:slaw-lil (Luật lôgarit lặp)
 Cho $X_1, X_2, \ldots$ độc lập cùng phân phối với kỳ vọng $0$ và phương sai $\sigma^2 \in (0, \infty)$. Khi đó, hầu chắc chắn,
 $$ \limsup_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = 1 , \qquad \liminf_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = -1 . $$
 :::
 
-Đây là **luật logarit lặp**. Khinchin chứng minh nó cho các dấu cân đối năm 1924, và Hartman và Wintner chứng minh nó cho mọi dãy độc lập cùng phân phối có phương sai hữu hạn năm 1941. Ta phát biểu nó mà không chứng minh. Chứng minh kết hợp bất đẳng thức cực đại của @sec:slaw-maximal với các cận chặt cho đuôi của $S_n$, và P4 chứng minh nó thông qua chuyển động Brown. Theo ngôn ngữ của luật mạnh, định lý nói rằng $S_n / n$ có độ lớn $\sqrt{2 \sigma^2 \log \log n / n}$ dọc theo những thời điểm tốt nhất, và không lớn hơn.
+Đây là **luật lôgarit lặp**. Khinchin chứng minh nó cho các dấu cân đối năm 1924, và Hartman và Wintner chứng minh nó cho mọi dãy độc lập cùng phân phối có phương sai hữu hạn năm 1941. Ta phát biểu nó mà không chứng minh. Chứng minh kết hợp bất đẳng thức cực đại của @sec:slaw-maximal với các cận chặt cho đuôi của $S_n$, và P4 chứng minh nó thông qua chuyển động Brown. Theo ngôn ngữ của luật mạnh, định lý nói rằng $S_n / n$ có độ lớn $\sqrt{2 \sigma^2 \log \log n / n}$ dọc theo những thời điểm tốt nhất, và không lớn hơn.
 
 Thừa số $\log \log n$ tăng chậm đến mức một mô phỏng không thể thấy được nó: với $n = 10^7$ ta có $\log \log n = 2.78$. Các tỉ số trong @ex:slaw-lil-ratios phù hợp với định lý nhưng không thể xác nhận nó. Định lý nói về mọi thang đo cùng một lúc, còn một máy tính chỉ thấy được vài thang đo.
 

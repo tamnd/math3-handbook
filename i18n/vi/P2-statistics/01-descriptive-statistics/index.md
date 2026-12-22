@@ -25,7 +25,7 @@ Sau chương này, bạn có thể:
 - tìm phân phối của một thống kê thứ tự, và tính các phân vị mẫu theo hai quy ước;
 - chứng minh rằng hàm phân phối thực nghiệm không chệch và hội tụ hầu chắc chắn tại mỗi điểm, và chứng minh định lý Glivenko-Cantelli;
 - vẽ một dải tin cậy cho $F$ từ bất đẳng thức của Dvoretzky, Kiefer và Wolfowitz;
-- dựng một biểu đồ tần số ghép nhóm và một ước lượng mật độ hạt nhân, và giải thích cách độ rộng khoảng chia hay độ rộng băng đánh đổi độ chệch lấy phương sai;
+- dựng một biểu đồ tần số ghép nhóm và một ước lượng mật độ hạch, và giải thích cách độ rộng khoảng chia hay độ rộng băng đánh đổi độ chệch lấy phương sai;
 - đọc một biểu đồ phân vị-phân vị chuẩn, và tính hiệp phương sai mẫu và hệ số tương quan mẫu của dữ liệu có hai biến.
 
 ## Kiến thức cần có

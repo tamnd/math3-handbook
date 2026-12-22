@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="124.32pt" viewBox="0 0 378.1 124.32">
-<!-- figure p4-bpth-map from figs/P4/p4-bpth-map.py, function plan; fig:bpth-map -->
-<metadata id="m3-figure">{"name": "p4-bpth-map", "source": "figs/P4/p4-bpth-map.py", "function": "plan", "labels": ["fig:bpth-map"], "sha256": "13235dc94cb2e0b62a69af3b99e8927c7fc7000d6fa1e1c0e5e68c1a21744cac", "alt": "A diagram of eight boxes. Arrows go from the box how rough is a path to Lévy's modulus, to the 0-1 law at time 0 and to variation and integrals. An arrow goes from Lévy's modulus to the iterated logarithm. The iterated logarithm and the 0-1 law both point to the zero set. The 0-1 law also points to monotone pieces and maxima, and from there an arrow goes to points of increase."}</metadata>
+<!-- figure p4-bpth-map from figs/P4/p4-bpth-map.py, function plan; no label -->
+<metadata id="m3-figure">{"name": "p4-bpth-map", "source": "figs/P4/p4-bpth-map.py", "function": "plan", "labels": [], "sha256": "13235dc94cb2e0b62a69af3b99e8927c7fc7000d6fa1e1c0e5e68c1a21744cac", "alt": "A diagram of eight boxes. Arrows go from the box how rough is a path to Lévy's modulus, to the 0-1 law at time 0 and to variation and integrals. An arrow goes from Lévy's modulus to the iterated logarithm. The iterated logarithm and the 0-1 law both point to the zero set. The 0-1 law also points to monotone pieces and maxima, and from there an arrow goes to points of increase."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -280,7 +280,7 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-18" x="221.766" y="16.806"/>
-<use xlink:href="#glyph-0-5" x="223.858" y="16.806"/>
+<use xlink:href="#glyph-0-12" x="223.858" y="16.806"/>
 <use xlink:href="#glyph-0-6" x="227.854" y="16.806"/>
 <use xlink:href="#glyph-0-19" x="231.817" y="16.806"/>
 <use xlink:href="#glyph-0-20" x="235.439" y="16.806"/>

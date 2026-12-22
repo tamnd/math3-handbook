@@ -14,7 +14,7 @@ Các Chương 12 và 13 đã có cái nhìn đầu tiên về các quá trình t
 
 ## D4 Phương pháp xác suất
 
-Để chứng tỏ có tồn tại một đồ thị với một tính chất nào đó, hãy chọn một đồ thị ngẫu nhiên và chứng minh rằng tính chất đó đúng với xác suất dương. D4 dạy phương pháp này. Nó dùng các mômen bậc nhất và bậc hai của Chương 2, các bổ đề của Borel và Cantelli của Chương 3, và các cận cho biến cố hiếm của Chương 8. Các martingale lộ diện và bất đẳng thức hiệu bị chặn của nó đến từ Mục 10.8. Cột mốc của nó là định lý của Park và Pham (2022) về ngưỡng của các tính chất đơn điệu. Nó cũng cần D3 Lý thuyết đồ thị.
+Để chứng tỏ có tồn tại một đồ thị với một tính chất nào đó, hãy chọn một đồ thị ngẫu nhiên và chứng minh rằng tính chất đó đúng với xác suất dương. D4 dạy phương pháp này. Nó dùng các mômen bậc nhất và bậc hai của Chương 2, các bổ đề của Borel và Cantelli của Chương 3, và các cận cho biến cố hiếm của Chương 8. Các martingale phơi bày và bất đẳng thức hiệu bị chặn của nó đến từ Mục 10.8. Cột mốc của nó là định lý của Park và Pham (2022) về ngưỡng của các tính chất đơn điệu. Nó cũng cần D3 Lý thuyết đồ thị.
 
 ## P7 Thống kê toán học và P8 Xác suất nhiều chiều
 

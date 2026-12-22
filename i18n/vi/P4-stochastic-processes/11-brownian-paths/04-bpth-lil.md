@@ -1,5 +1,5 @@
 ---
-title: Luật logarit lặp
+title: Luật lôgarit lặp
 source: content/P4-stochastic-processes/11-brownian-paths/04-bpth-lil.md
 source_hash: "d56e7bc2"
 translator: agent
@@ -21,7 +21,7 @@ $$ \mathbb{P}\Big( \sup_{s \le T} B_s \ge \lambda \Big) \le \mathbb{P}\Big( \sup
 và vế phải dần về $2 \, \mathbb{P}(B_T \ge \lambda)$ khi $\mu \uparrow \lambda$.
 :::
 
-::: theorem thm:bpth-lil (Luật logarit lặp cho chuyển động Brown)
+::: theorem thm:bpth-lil (Luật lôgarit lặp cho chuyển động Brown)
 Hầu chắc chắn
 $$ \limsup_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = 1 \qquad \text{và} \qquad \liminf_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = -1 . $$
 :::
@@ -38,7 +38,7 @@ $$ B_{q^n} = D_n + B_{q^{n-1}} \ge \Big( \sqrt{1 - \tfrac1q} - \tfrac{2}{\sqrt q
 Hầu chắc chắn điều này đúng với mọi số nguyên $q \ge 2$, và biểu thức trong ngoặc dần về $1$ khi $q \to \infty$. Vậy giới hạn trên không nhỏ hơn $1$. Khẳng định về giới hạn dưới chính là khẳng định về giới hạn trên cho $-B$.
 :::
 
-Các thời điểm $q^n$ cách nhau rất xa. Điều này làm cho các số gia $D_n$ gần lớn bằng các giá trị $B_{q^n}$, nên các giá trị này hành xử như những phép thử độc lập. Đến thời điểm $q^n$ đã có $n$ phép thử, và $\log n$ xấp xỉ $\log \log q^n$. Logarit kép đến từ đây.
+Các thời điểm $q^n$ cách nhau rất xa. Điều này làm cho các số gia $D_n$ gần lớn bằng các giá trị $B_{q^n}$, nên các giá trị này hành xử như những phép thử độc lập. Đến thời điểm $q^n$ đã có $n$ phép thử, và $\log n$ xấp xỉ $\log \log q^n$. Lôgarit kép đến từ đây.
 
 ::: corollary cor:bpth-local-lil (Luật tại thời điểm 0)
 Cho $s \ge 0$. Hầu chắc chắn
@@ -61,9 +61,9 @@ Biến cố không đáng kể trong hệ quả phụ thuộc vào $s$. Giờ đ
 
 ## Một giới hạn không mô phỏng nào cho thấy {#sec:bpth-lil-slow}
 
-Logarit kép tăng chậm đến mức một mô phỏng thông thường chỉ phủ một khoảng rất nhỏ của nó. Tại $t = 10^6$, cận là $\psi(t) = 2.29 \sqrt t$, và $B_t$ vượt quá nó với xác suất $0.011$. Tại $t = 10^{100}$ ta có $\psi(t) = 3.30 \sqrt t$. Để đi xa hơn, @alg:bpth-lil mô phỏng $B_t / \sqrt t$ tại các thời điểm $t = e^{kd}$. Các bước có đúng phân phối Gauss.
+Lôgarit kép tăng chậm đến mức một mô phỏng thông thường chỉ phủ một khoảng rất nhỏ của nó. Tại $t = 10^6$, cận là $\psi(t) = 2.29 \sqrt t$, và $B_t$ vượt quá nó với xác suất $0.011$. Tại $t = 10^{100}$ ta có $\psi(t) = 3.30 \sqrt t$. Để đi xa hơn, @alg:bpth-lil mô phỏng $B_t / \sqrt t$ tại các thời điểm $t = e^{kd}$. Các bước có đúng phân phối Gauss.
 
-::: algorithm alg:bpth-lil (Thương của luật logarit lặp trên một đồng hồ logarit)
+::: algorithm alg:bpth-lil (Thương của luật lôgarit lặp trên một đồng hồ lôgarit)
 ```go file=examples/P4/bmpaths/bmpaths.go region=lil
 // LogPath returns B(t)/sqrt(t) at the times t = e^(kd) for k = 0, ..., n.
 // From t to t' the value is multiplied by sqrt(t/t'), and the increment
@@ -100,7 +100,7 @@ $$ 0.833 , \quad 0.964 , \quad 0.855 , \quad 0.981 . $$
 Khối $j = 7$ của cùng quỹ đạo cho $1.183$. Các hạt giống khác cũng cho giá trị trên $1$ ở một số khối, và @fig:bpth-lil cho thấy một trong số đó. Khối cuối kết thúc tại $t = e^{131072}$, nơi $\log \log t$ chỉ bằng $11.8$. Các số này có cỡ đúng. Chúng không phải bằng chứng cho giới hạn $1$, và định lý không cần đến chúng.
 
 ::: figure fig:bpth-lil {fig=p4-bpth-lil width=1.0 panels=2}
-Hai quỹ đạo mô phỏng và các đường cong $\pm \psi(t)$, nét đứt. (a) Một quỹ đạo với $2^{20}$ bước độ dài $1$, từ hạt giống numpy $5$. (b) Thương $B_t / \psi(t)$ trên một đồng hồ logarit từ $\log t = 8$ đến $2^{17}$, từ hạt giống numpy $4$. Quỹ đạo cắt mức $1$ ở một số khối và nằm dưới mức đó ở các khối khác, và hình không thể cho thấy giới hạn trên.
+Hai quỹ đạo mô phỏng và các đường cong $\pm \psi(t)$, nét đứt. (a) Một quỹ đạo với $2^{20}$ bước độ dài $1$, từ hạt giống numpy $5$. (b) Thương $B_t / \psi(t)$ trên một đồng hồ lôgarit từ $\log t = 8$ đến $2^{17}$, từ hạt giống numpy $4$. Quỹ đạo cắt mức $1$ ở một số khối và nằm dưới mức đó ở các khối khác, và hình không thể cho thấy giới hạn trên.
 :::
 
 Chương 13 nhúng một tổng các biến i.i.d. vào một chuyển động Brown và chuyển @thm:bpth-lil sang các tổng đó, như P3 đã hứa.

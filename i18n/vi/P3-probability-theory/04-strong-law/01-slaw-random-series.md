@@ -41,7 +41,7 @@ Luật mạnh số lớn là một khẳng định về các trung bình, và c�
 $$ \frac{S_n}{n} - \mu = \frac1n \sum_{k \le n} (X_k - \mu) = \frac1n \sum_{k \le n} k \, Y_k . $$
 Bổ đề Kronecker (@lem:slaw-kronecker) nói rằng vế phải tiến tới $0$ mỗi khi $\sum_k Y_k$ hội tụ. Vậy luật mạnh suy ra từ sự hội tụ của chuỗi ngẫu nhiên $\sum_k (X_k - \mu)/k$. Nếu các $X_k$ có phương sai $\sigma^2$ thì chuỗi này có tổng các phương sai là $\sigma^2 \sum_k 1/k^2 < \infty$, như với chuỗi điều hòa có dấu.
 
-N6 đã chứng minh luật mạnh cho các biến độc lập đôi một có cùng một phân phối và kỳ vọng hữu hạn (@thm:fub-strong-law), dạng tổng quát của luật mạnh trong P1 (@thm:strong-law). Chứng minh của Etemadi dùng phép cắt cụt và các dãy con. Chương này trình bày chứng minh cũ hơn của Kolmogorov qua các chuỗi. Chứng minh này cần độc lập toàn phần, và bù lại nó áp dụng được cho các biến có phân phối khác nhau (@thm:slaw-kolmogorov) và quyết định sự hội tụ của mỗi chuỗi các số hạng độc lập (@thm:slaw-three-series).
+N6 đã chứng minh luật mạnh cho các biến độc lập từng đôi có cùng một phân phối và kỳ vọng hữu hạn (@thm:fub-strong-law), dạng tổng quát của luật mạnh trong P1 (@thm:strong-law). Chứng minh của Etemadi dùng phép cắt cụt và các dãy con. Chương này trình bày chứng minh cũ hơn của Kolmogorov qua các chuỗi. Chứng minh này cần độc lập toàn phần, và bù lại nó áp dụng được cho các biến có phân phối khác nhau (@thm:slaw-kolmogorov) và quyết định sự hội tụ của mỗi chuỗi các số hạng độc lập (@thm:slaw-three-series).
 
 ::: check chk:slaw-random-series
 1. Với những số thực $a$ nào thì $\sum_k \operatorname{Var}(\varepsilon_k / k^a)$ hữu hạn?

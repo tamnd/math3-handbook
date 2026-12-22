@@ -15,7 +15,7 @@ Hãy tung một đồng xu cân đối hết lần này đến lần khác, và 
 | $10^4$ | $0.5000$ | $51.0209$ | $0.5102$ |
 | $10^6$ | $0.5010$ | $-116.0984$ | $-0.1161$ |
 
-Tỉ lệ mặt ngửa ổn định gần $\frac12$, như luật mạnh khẳng định. Tỉ số $S_n / \sqrt{n}$ có phân phối $\mathcal{N}(0, 1)$ với mỗi $n$, và theo luật logarit lặp nó không ổn định (@prop:slaw-lil). @fig:kext-opening cho thấy các lần tung và năm bước ngẫu nhiên trên cùng một trục thời gian.
+Tỉ lệ mặt ngửa ổn định gần $\frac12$, như luật mạnh khẳng định. Tỉ số $S_n / \sqrt{n}$ có phân phối $\mathcal{N}(0, 1)$ với mỗi $n$, và theo luật lôgarit lặp nó không ổn định (@prop:slaw-lil). @fig:kext-opening cho thấy các lần tung và năm bước ngẫu nhiên trên cùng một trục thời gian.
 
 ::: figure fig:kext-opening {fig=p4-kext-opening width=1.0 panels=2}
 Các lần tung và các bước ngẫu nhiên mô phỏng tại các thời điểm từ $1$ đến $50$, từ hạt giống numpy $1$. (a) Các lần tung, vẽ thành các điểm ở độ cao $0$ và $1$, cùng với tỉ lệ mặt ngửa tích lũy. (b) Năm quỹ đạo của bước ngẫu nhiên Gauss, cùng với các đường cong $\pm 2 \sqrt{n}$.

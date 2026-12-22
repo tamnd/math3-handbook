@@ -95,7 +95,7 @@ Cho $X_n \ge 0$ với $X_n \to X$ hầu chắc chắn và $\mathbb{E}[X] < \inft
 :::
 
 ::: exercise exr:pexp-vallee-poussin-1915 {level=4 source=vallee1915}
-Trong bài báo năm 1915 về tích phân Lebesgue, Charles de la Vallée Poussin nghiên cứu khi nào giới hạn của các tích phân bằng tích phân của giới hạn. Hãy đọc phần của bài báo về việc chuyển qua giới hạn dưới dấu tích phân. Phát biểu điều kiện của ông bằng ngôn ngữ của chương này và so sánh nó với @thm:pexp-vallee-poussin. Sau đó chứng minh rằng một họ bị chặn theo nghĩa Orlicz, $\sup_i \mathbb{E}[|X_i| \log^+ |X_i|] < \infty$, thì khả tích đều, và cho một họ khả tích đều nhưng không thỏa chặn này.
+Trong bài báo năm 1915 về tích phân Lebesgue, Charles de la Vallée Poussin nghiên cứu khi nào giới hạn của các tích phân bằng tích phân của giới hạn. Hãy đọc phần của bài báo về việc chuyển qua giới hạn dưới dấu tích phân. Phát biểu điều kiện của ông bằng ngôn ngữ của chương này và so sánh nó với @thm:pexp-vallee-poussin. Sau đó chứng minh rằng một họ bị chặn theo nghĩa Orlicz, $\sup_i \mathbb{E}[|X_i| \log^+ |X_i|] < \infty$, thì khả tích đều, và cho một họ khả tích đều nhưng không thỏa cận này.
 :::
 
 ::: exercise exr:pexp-scheffe-1947 {level=4 source=scheffe1947}
