@@ -5,7 +5,7 @@ title: The Riemann zeta function in the critical strip
 Take a point $s = \sigma + it$ with $t = 1000$. On the line $\sigma = 2$ the size of $\zeta(s)$ is $0.96$, and on the line $\sigma = -1$ it is about $1927$. A series gives the first number, and the functional equation gives the second. Between the two lines neither tool gives the answer. How large is $\zeta(s)$ there, and where is it $0$ (@fig:anzf-opening)?
 
 ::: figure fig:anzf-opening {fig=t3-anzf-opening width=0.95}
-The height $\log|\zeta(\sigma + it)|$ over the strip $-1 \le \sigma \le 2$ for $0 \le t \le 40$, with $t$ on the horizontal axis. Dark parts are low. The two dashed lines are $\sigma = 0$ and $\sigma = 1$. The dark points on the line $\sigma = \frac12$ (dotted) are six zeros, and the light spot at the left is the pole at $1$.
+The height $\log|\zeta(\sigma + it)|$ over the strip $-1 \le \sigma \le 2$ for $0 \le t \le 40$, with $t$ on the horizontal axis. Dark parts are low. The dashed lines are $\sigma = 0$ and $\sigma = 1$. The dark points on the line $\sigma = \frac12$ (dotted) are six zeros, and the light spot at the left is the pole at $1$. The dark corner is near the zero at $-2$.
 :::
 
 Chapter 7 writes a count of the primes up to $x$ as a sum over the zeros in this strip. For such a sum we need three things: a bound for $\zeta(s)$, a formula that contains every zero, and a way to compute. This chapter supplies them.

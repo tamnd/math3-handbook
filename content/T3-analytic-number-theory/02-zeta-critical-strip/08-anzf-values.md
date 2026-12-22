@@ -51,7 +51,7 @@ So $\xi(\frac12 + 14i) > 0$, since $Z(14) < 0$. Also $\xi(\frac12) > 0$, since $
 
 *Step 3: zeros off the line.* Let $\rho = \beta + i\gamma_\rho$ be such a zero with $|\gamma_\rho| \le 14$. By @eq:anzf-negative it is not real. So by @prop:anzf-zeros there are four different zeros $\beta \pm i\gamma_\rho$ and $1 - \beta \pm i\gamma_\rho$. They add
 $$ \frac{2\beta}{\beta^2 + \gamma_\rho^2} + \frac{2 (1 - \beta)}{(1 - \beta)^2 + \gamma_\rho^2} \ge \frac{2\beta + 2 (1 - \beta)}{1 + \gamma_\rho^2} \ge \frac{2}{197} = 0.01015\ldots $$
-This is again more than $0.00966$, so there is no such zero.
+This is more than $0.00966$, so there is none.
 :::
 
 The first zero is at $14.1347\ldots$ The proof used no table of zeros, only eleven values of $\zeta$ with proved errors. Section 7.2 counts the zeros up to any height with the argument principle.

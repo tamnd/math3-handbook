@@ -66,7 +66,8 @@ def area(loop):
 
 ALT = ("A map of a long strip, with t from 0 to 40 to the right and sigma from -1 to 2 upwards. The lower edge is light "
        "for large t, and the upper part has a middle grey. Six dark spots lie on the dotted middle line sigma = 1/2, at "
-       "t = 14.1, 21.0, 25.0, 30.4, 32.9 and 37.6. At the left edge there is a light spot at sigma = 1.")
+       "t = 14.1, 21.0, 25.0, 30.4, 32.9 and 37.6. At the left edge there is a light spot at sigma = 1 and "
+       "a dark corner at sigma = -1.")
 
 
 def grey(k):
