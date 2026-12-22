@@ -13,6 +13,10 @@ It is the heat kernel at the time $\frac t2$. In analysis the equation is $u_t =
 The same holds in $\mathbb{R}^n$, where $B_t$ has $n$ independent coordinates, because the kernel is a product, $K_t(x) = \prod_i K_t(x_i)$ with the kernel in one dimension on the right side. The particle $x + \sqrt2 \, B_t$ has the density $y \mapsto K_t(x - y)$. So the solution @eq:pht-solution with bounded data is a mean over all paths,
 $$ u(x, t) = \mathbb{E} \, g\big( x + \sqrt2 \, B_t \big) . $$ {#eq:pht-mean}
 
+::: example ex:pht-brownian (Three facts, read twice)
+The rule $K_s * K_t = K_{s+t}$ says that the independent increments of the path over two time intervals add up to the increment over both. The mean of $|x|^2$ under $K_t$ is $2nt$, which is $\mathbb{E}\, |\sqrt2 \, B_t|^2$. The maximum principle for bounded data, $\inf g \le u \le \sup g$, says that a mean lies between the bounds of the values.
+:::
+
 Albert Einstein derived the heat equation for the density of particles in 1905, from the independence of the pushes [@einstein1905]. He showed how the mean square distance gives the number of molecules in a mole.
 
 ::: check chk:pht-p4-link

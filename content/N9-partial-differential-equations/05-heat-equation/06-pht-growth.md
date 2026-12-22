@@ -35,6 +35,10 @@ Step 2. For a general $T$ divide $[0, T]$ into intervals $[t_{j-1}, t_j]$ with t
 
 The theorem needs @eq:pht-growth-solution only from above. For uniqueness we apply it to $u$ and $-u$, so we need the bound for $|u|$. The constants $A$ and $a$ may be as large as we like, but they must be the same for all $t \in [0, T]$.
 
+::: example ex:pht-growth (What the bound excludes, and what it allows)
+Let $u$ solve the heat equation on $\mathbb{R} \times [0, T]$ with $u(x, 0) = 0$. If $|u| \le 10^6 e^{100 x^2}$ for all $x$ and $0 \le t \le T$, then $u = 0$. A bound of the form $e^{|x|^3}$ is not enough for the proof, since no $\Phi_S$ is larger. The next section shows that it is not enough for the result either.
+:::
+
 ## The Cauchy problem is well posed
 
 We must say for which data and in which class of solutions. Let $0 < T < T_a = \frac{1}{4a}$, with $T_a = \infty$ for $a = 0$.

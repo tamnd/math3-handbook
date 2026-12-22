@@ -2,7 +2,7 @@
 title: "The heat equation and the heat kernel"
 ---
 
-A small drop of ink falls into a long thin tube of still water. How far is it after a time $t$? If it needs an hour for the first centimeter, how long does it need for the second one? @fig:pht-opening shows the answer of this chapter: the width of the cloud grows like $\sqrt t$. So twice the distance takes four times the time.
+A small drop of ink falls into a long thin tube of still water, and the ink spreads to both sides. How far is it after a time $t$? If it needs an hour for the first centimeter, how long does it need for the second one? @fig:pht-opening shows the answer of this chapter: the width of the cloud grows like $\sqrt t$. So twice the distance takes four times the time.
 
 ::: figure fig:pht-opening {fig=n9-pht-opening width=0.8}
 The heat kernel $K_t(x) = (4\pi t)^{-1/2} e^{-x^2/(4t)}$ in one space dimension at the times $t = \frac{1}{16}, \frac14, 1, 4$. The area under each curve is $1$. From one curve to the next the time grows by the factor $4$, the width doubles, and the height is halved.

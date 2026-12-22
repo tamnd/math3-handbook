@@ -49,6 +49,14 @@ Let $w = u_1 - u_2$, so $w_t - \Delta w = f_1 - f_2$. The function $w - Ft$ sati
 
 The existence of a solution for a general $U$ needs other tools, and Chapter 7 gives them. By part 3 we can compare an unknown solution with one that we know.
 
+::: example ex:pht-rod (A rod between two cold ends)
+A rod $0 < x < 1$ has the start $g$ with $0 \le g \le M$ and $g(0) = g(1) = 0$, and its ends stay at $0$. How fast does it cool? The function
+$$ w(x, t) = \sqrt2 \, M e^{-\pi^2 t/4} \cos\Big( \frac\pi2 \Big( x - \frac12 \Big) \Big) $$
+solves $w_t = w_{xx}$. On $[0, 1]$ the angle is at most $\frac\pi4$, so the cosine is at least $\frac{1}{\sqrt2}$. So $w \ge M \ge g$ at $t = 0$, and $w \ge 0$ at the ends. By part 3, $0 \le u \le w \le \sqrt2 \, M e^{-\pi^2 t/4}$ for every solution $u$. For $M = 1$ the rod is colder than $0.01$ everywhere for $t \ge 2.01$, and we did not have to solve the equation.
+
+The true rate is better. The start $\sin \pi x$ gives $e^{-\pi^2 t} \sin \pi x$, with the exponent $\pi^2$ in place of $\frac{\pi^2}{4}$. A slower comparison function was the price for a positive value at the ends.
+:::
+
 ## The strong form
 
 The strong form says when a largest value on $\Gamma_T$ is also taken inside. We state it without proof. A proof is in [@evans2010, Section 2.3], with the mean value property of @exr:pht-mean-value.
