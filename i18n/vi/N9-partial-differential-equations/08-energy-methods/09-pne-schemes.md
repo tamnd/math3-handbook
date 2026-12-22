@@ -50,7 +50,7 @@ func CrankNicolson(u []float64, mu float64, steps int) []float64 {
 
 Cái được là cấp $\tau^2$. Với giá trị ban đầu $\sin \pi x$, với $\tau = \delta$ và tại $t = 0.2$, sai số lớn nhất là $2.14 \cdot 10^{-2}$, $5.08 \cdot 10^{-3}$, $1.25 \cdot 10^{-3}$, $3.13 \cdot 10^{-4}$ ứng với $N = 10, 20, 40, 80$. Mỗi lần $N$ tăng gấp đôi, sai số giảm khoảng $4$ lần. Với lược đồ ẩn, nó chỉ giảm khoảng $2$ lần.
 
-Chuẩn không phải là tất cả. Khi $\mu \le 1$, cả hai nửa bước đều thỏa mãn nguyên lý cực đại (@prop:pht-explicit, @prop:pht-implicit), nên lược đồ Crank-Nicolson cũng vậy. Khi $\mu$ lớn thì không, như @fig:pne-crank cho thấy. Lý do nằm ở các mode: hàng $\sin(m\pi j\delta)$ được nhân với thừa số $\frac{1 - 2\mu s}{1 + 2\mu s}$, trong đó $s = \sin^2 \frac{m\pi\delta}{2}$. Khi $s$ gần $1$ và $\mu$ lớn, thừa số này gần $-1$. Một phần gồ ghề của giá trị ban đầu đổi dấu sau mỗi bước và tắt dần chậm.
+Chuẩn không phải là tất cả. Khi $\mu \le 1$, cả hai nửa bước đều thỏa mãn nguyên lý cực đại (@prop:pht-explicit, @prop:pht-implicit), nên lược đồ Crank-Nicolson cũng vậy. Khi $\mu$ lớn thì không, như @fig:pne-crank cho thấy. Lý do nằm ở các dạng dao động: hàng $\sin(m\pi j\delta)$ được nhân với thừa số $\frac{1 - 2\mu s}{1 + 2\mu s}$, trong đó $s = \sin^2 \frac{m\pi\delta}{2}$. Khi $s$ gần $1$ và $\mu$ lớn, thừa số này gần $-1$. Một phần gồ ghề của giá trị ban đầu đổi dấu sau mỗi bước và tắt dần chậm.
 
 ::: figure fig:pne-crank {fig=n9-pne-crank width=0.95}
 Hai bước với $N = 20$ và $\mu = 10$, với giá trị ban đầu bằng $1$ tại ba điểm lưới $0.45$, $0.5$, $0.55$ và bằng $0$ ở những nơi khác. (a) Lược đồ hiện cho các giá trị từ $-280$ đến $281$. (b) Lược đồ Crank-Nicolson cho các giá trị từ $-0.12$ đến $0.42$. Chuẩn của nó giảm từ $0.387$ xuống $0.180$, nhưng xuất hiện các giá trị âm. Đường mảnh là nghiệm chính xác tại $t = 0.05$ với giá trị ban đầu bằng $1$ trên $0.425 < x < 0.575$ và bằng $0$ ở những nơi khác.
@@ -98,6 +98,6 @@ Với dây được gảy, $N = 100$, $\lambda = 0.9$ và giá trị ban đầu 
 
 ::: check chk:pne-schemes
 1. Hãy chứng tỏ rằng $\lVert D U^k \rVert$ cũng không tăng trong lược đồ Crank-Nicolson. Hãy nhân @eq:pne-crank với $U^{k+1} - U^k$.
-2. Với $\mu = 10$ và $N = 20$, hãy tính thừa số của mode $m = 19$.
+2. Với $\mu = 10$ và $N = 20$, hãy tính thừa số của dạng dao động $m = 19$.
 3. Với $N = 2$, lược đồ nhảy cóc có một ẩn $U_1^k$. Với những $\lambda$ nào thì năng lượng của nó dương với mọi hàng khác không?
 :::
