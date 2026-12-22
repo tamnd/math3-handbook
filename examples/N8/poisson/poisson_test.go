@@ -210,6 +210,7 @@ func TestFormula(t *testing.T) {
 // Section 7.4.
 func TestTheta(t *testing.T) {
 	want(t, "theta(1)", Theta(1), 1.0864348, 7)
+	want(t, "theta(1), ten decimals", Theta(1), 1.0864348112, 10)
 	want(t, "theta(1), closed form", math.Pow(pi, 0.25)/math.Gamma(0.75), 1.0864348, 7)
 	K := integral(0, pi/2, 200, func(p float64) float64 { return 1 / math.Sqrt(1-math.Sin(p)*math.Sin(p)/2) })
 	near(t, "theta(1)^2 = 2K/pi", Theta(1)*Theta(1), 2*K/pi, 1e-14)

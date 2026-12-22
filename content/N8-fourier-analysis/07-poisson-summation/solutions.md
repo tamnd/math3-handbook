@@ -138,7 +138,7 @@ The error of the first sum is $2 \sum_{n > N} e^{-\pi n^2 t}$, and that of the s
 | --- | --- | --- | --- |
 | 0.01 | 26 | 0 | 10.0000000000 |
 | 0.1 | 8 | 0 | 3.1622776602 |
-| 1 | 2 | 2 | 1.0864348113 |
+| 1 | 2 | 2 | 1.0864348112 |
 
 At $t = 0.01$ both sums give $\vartheta(t) = 10$ and $\sqrt t \, \vartheta(t) = 1$ to nine decimals, the first from $53$ terms and the second from one.
 :::

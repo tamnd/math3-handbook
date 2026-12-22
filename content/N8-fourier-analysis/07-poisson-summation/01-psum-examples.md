@@ -24,7 +24,7 @@ The term $k = 0$ on the right is $\hat f(0) = \int_{-\infty}^{\infty} f(x) \, dx
 
 A term with $k \ne 0$ is $\hat f(k) = \int f(x) e^{-2\pi i k x} \, dx$, the part of $f$ that oscillates with a whole number of periods between two integers. The points $n \in \mathbb{Z}$ cannot see this oscillation, since $e^{-2\pi i k n} = 1$ for every $n$. To them the wave of frequency $k$ looks like the constant $1$.
 
-Section 7.2 builds from $f$ the function $\sum_n f(x + n)$ of period $1$, and Section 7.3 evaluates its Fourier series at $x = 0$. Sections 7.4 and 7.5 apply the formula to Gaussians: the theta function, the zeta function and Gauss sums. Section 7.6 exchanges the roles of $f$ and $\hat f$ and proves the sampling theorem. It needs only Sections 7.2 and 7.3. Section 7.7 looks at the discrete form of the formula.
+Section 7.2 builds from $f$ the function $\sum_n f(x + n)$ of period $1$, and Section 7.3 evaluates its Fourier series at $x = 0$. Sections 7.4 and 7.5 apply the formula to Gaussians: the theta function, the zeta function and Gauss sums. Section 7.6 exchanges the roles of $f$ and $\hat f$ and proves the sampling theorem. Section 7.7 looks at the discrete form of the formula.
 
 ::: check chk:psum-examples
 1. Find $\hat f$ for $f(x) = e^{-2\pi|x|}$, and write down the two sums that should agree.

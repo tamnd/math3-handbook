@@ -2,7 +2,7 @@
 title: Interpolation and the discrete transform
 ---
 
-This section compares the chapter with the trigonometric interpolation of the volume C1. Nothing later depends on it.
+This section compares the chapter with the trigonometric interpolation of the volume C1.
 
 ## The same formula on finite groups {#sec:psum-c1-link link=C1}
 

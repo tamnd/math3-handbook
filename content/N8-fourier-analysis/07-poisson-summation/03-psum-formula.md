@@ -84,7 +84,7 @@ $$ \sum_{m \in \mathbb{Z}^n} f(x + Am) = \frac{1}{|\det A|} \sum_{k \in \mathbb{
 Here $k \cdot A^{-1}x = (A^{-\mathsf T} k) \cdot x$, and $w = A^{-\mathsf T} k$ runs through $L^*$.
 :::
 
-The term $w = 0$ on the right is $\int f$ divided by the volume of a cell. This is what a Riemann sum with one point of $L$ in each cell suggests for a wide $f$.
+The term $w = 0$ on the right is $\int f$ divided by the volume of a cell.
 
 ::: check chk:psum-formula
 1. Let $f(x) = e^{-\pi x^2}$ and $L = 2\mathbb{Z}$. Write both sides of @eq:psum-lattice at $x = 0$, and compute them to five decimals.

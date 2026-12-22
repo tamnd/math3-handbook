@@ -8,7 +8,7 @@ How large is $\sum_{n \in \mathbb{Z}} \frac{1}{1 + n^2}$? The terms fall slowly.
 Two series with the sum $\pi \coth \pi = 3.1533481$. (a) The terms $\frac{1}{1 + n^2}$ for $|n| \le 10$, which fall like $\frac{1}{n^2}$. (b) The terms $\pi e^{-2\pi |k|}$ for $|k| \le 3$: the middle one is $\pi$, the next two are $0.00587$ each, and the others cannot be seen.
 :::
 
-The terms on the right are the values at the integers of the Fourier transform of $\frac{1}{1 + x^2}$. For every function that decays well, together with its transform, the sum over the integers of the function equals the sum over the integers of the transform. The proof joins the two halves of this book. It wraps a function on the line around the circle, and reads the Fourier series of the result.
+The terms on the right are the values at the integers of the Fourier transform of $\frac{1}{1 + x^2}$. For every function that decays well, together with its transform, the sum over the integers of the function equals the sum over the integers of the transform. The proof joins the two halves of this book. It wraps a function on the line around the circle and expands the result in a Fourier series.
 
 The formula gives the heat kernel on the circle as a sum of Gaussians, the law of the theta function, the functional equation of the zeta function and the value of a sum of Gauss. It also explains why a sound can be stored as a list of numbers.
 
