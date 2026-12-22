@@ -49,7 +49,7 @@ The race of @sec:anpr-races looks at the counts after each prime. A naive progra
 1. set $C(a) = 0$ for each class of the list, and let there be no last leader
 2. for each prime $p \le x$ in increasing order, if its class $a$ is in the list
    | add 1 to $C(a)$, and find the greatest count
-   | if two classes have the greatest count, note a tie and go to the next prime
+   | if at least two classes have the greatest count, note a tie and go to the next prime
    | if one class $b$ has it, add 1 to the number of primes at which $b$ leads
    | if $b$ is not the last leader, write down $(p, b)$, and let $b$ be the last leader
 

@@ -19,7 +19,7 @@ $$ \log L(s, \chi) = \sum_p \sum_{k = 1}^\infty \frac{\chi(p)^k}{k \, p^{ks}} . 
 ::: proof
 The sum of the absolute values is at most $\sum_p \sum_k p^{-k\sigma} \le \sum_{n \ge 2} n^{-\sigma}$, because the numbers $p^k$ are different. This is finite. For one prime let $z = \chi(p) p^{-s}$. Then $|z| < 1$ and $e^{\sum_k z^k / k} = \frac{1}{1 - z}$. The exponential function is continuous, so $e^{\log L(s, \chi)}$ is the limit of the products of $(1 - \chi(p) p^{-s})^{-1}$ over the primes $p \le y$. By @prop:anch-l-basic this limit is $L(s, \chi)$.
 
-For part 2, the terms with $k \ge 2$ have the sum
+For part 2, the sum of the terms with $k \ge 2$ satisfies
 $$ |R(s, \chi)| \le \sum_p \sum_{k \ge 2} \frac{1}{2 p^k} = \frac12 \sum_p \frac{1}{p (p - 1)} \le \frac12 \sum_{n \ge 2} \frac{1}{n (n - 1)} = \frac12 . $$
 :::
 

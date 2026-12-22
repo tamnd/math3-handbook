@@ -10,6 +10,6 @@ Section 5.4 uses the numbers $r(n) = \sum_{d \mid n} \chi_D(d)$. For a fundament
 
 The class number formula of T2 says that $\zeta_K$ has a simple pole at $s = 1$, and its residue is a product of positive numbers. By the factorization the residue is $L(1, \chi_D)$. So $L(1, \chi_D) > 0$. For $D < 0$ the formula is $L(1, \chi_D) = \frac{2 \pi h}{w \sqrt{|D|}}$, with the class number $h$ and the number $w$ of roots of unity in $K$. For $D = -4$ we have $h = 1$ and $w = 4$, and the value is $\frac\pi4$. For $D = -163$ we have $h = 1$ and $w = 2$, and the value is $\frac{\pi}{\sqrt{163}} = 0.246069\ldots$
 
-Since $h \ge 1$, we get $L(1, \chi_D) \ge \frac{\pi}{\sqrt{|D|}}$ for $D < -4$. This is better than @thm:anpr-lower-bound by a factor $\log |D|$.
+Since $h \ge 1$, we get $L(1, \chi_D) \ge \frac{\pi}{\sqrt{|D|}}$ for $D < -4$. This is better than @thm:anpr-lower-bound by a factor of order $\log |D|$.
 
 T2 treats all characters modulo $q$ in one step (@thm:dzet-factorization, @cor:dzet-nonvanishing). The zeta function of the field $\mathbb{Q}(e^{2\pi i/q})$ is the product of the functions $L(s, \chi)$ for the primitive characters behind the characters modulo $q$. It has a simple pole at $s = 1$, and only $\zeta(s)$ can give it. So no other factor is 0. Dirichlet's theorem follows as in Section 5.2 (@thm:dzet-dirichlet).
