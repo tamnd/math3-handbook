@@ -4,7 +4,7 @@ title: Groups that are not abelian
 
 A reader of A8 knows a Fourier transform for every finite group.
 
-## Matrices of size one {#sec:fagr-link-a8 link=A8}
+## Matrices of size one {#sec:fagr-a8-link link=A8}
 
 Let $G$ be a finite group, not always abelian, written as a product. A character of $G$ with values of modulus $1$ sees only a part of such a group: $\chi(xy) = \chi(yx)$, so $\chi$ cannot tell $xy$ from $yx$. A8 replaces the numbers $\chi(x)$ by matrices. Its Fourier transform (@def:msk-fourier) is
 $$ \hat f(\rho) = \sum_{x \in G} f(x) \rho(x) $$

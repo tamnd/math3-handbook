@@ -8913,20 +8913,20 @@
   mathlib: AddChar
 - id: finite-dual-group
   term:
-    en: dual group of a finite abelian group
+    en: dual of a finite abelian group
     vi: nhóm đối ngẫu của nhóm abel hữu hạn
   forms:
-    en: [dual groups of finite abelian groups]
+    en: [duals of finite abelian groups, dual group of a finite abelian group, dual groups of finite abelian groups]
     vi: [các nhóm đối ngẫu của nhóm abel hữu hạn]
   home: N8/09-finite-abelian-groups/03-fagr-fourier
   prerequisites: [finite-abelian-character]
   mathlib: none
 - id: fourier-transform-finite-abelian
   term:
-    en: Fourier transform on a finite abelian group
+    en: Fourier transform on finite abelian groups
     vi: biến đổi Fourier trên nhóm abel hữu hạn
   forms:
-    en: [Fourier transforms on finite abelian groups]
+    en: [Fourier transform on a finite abelian group, Fourier transforms on finite abelian groups]
     vi: [các biến đổi Fourier trên nhóm abel hữu hạn]
   home: N8/09-finite-abelian-groups/03-fagr-fourier
   prerequisites: [finite-abelian-character, finite-dual-group]

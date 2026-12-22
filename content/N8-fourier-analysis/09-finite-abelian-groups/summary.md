@@ -14,7 +14,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\chi$ | a character of a finite abelian group G, or a Dirichlet character | @sec:fagr-characters |
+| $\chi(x)$ | the value of a character of a finite abelian group, or of a Dirichlet character | @sec:fagr-characters |
 | $\chi_k$ | the character e^{2 pi i jk/N} of Z/NZ; the trivial character is the one with index 0 | @sec:fagr-characters |
 | $\hat G$ | the dual group of G, the characters under multiplication | @sec:fagr-fourier |
 | $\hat f(\chi)$ | the Fourier transform of f on G, the mean of f times the conjugate of the character | @sec:fagr-fourier |

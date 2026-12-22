@@ -5,7 +5,7 @@ title: The Fourier transform on G
 The product $\chi\psi$ of two characters of $G$ is a character, and so is $\overline{\chi}$, with $\chi \overline{\chi} = \chi_0$. So the characters form an abelian group under multiplication, with $\chi_0$ in the place of zero.
 
 ::: definition def:fagr-dual-group (Dual group)
-The **dual group of a finite abelian group** $G$ is the set $\hat G$ of the characters of $G$, with the multiplication $(\chi\psi)(x) = \chi(x)\psi(x)$.
+The **dual of a finite abelian group** $G$, or its dual group, is the set $\hat G$ of the characters of $G$, with the multiplication $(\chi\psi)(x) = \chi(x)\psi(x)$.
 :::
 
 By @prop:fagr-cyclic-characters, $k \mapsto \chi_k$ is a bijective homomorphism from $\mathbb{Z}/N\mathbb{Z}$ to its [[finite-dual-group|dual group]]. Bijective homomorphisms are called isomorphisms, and $G \cong H$ means that there is one from $G$ to $H$. So the dual of $\mathbb{Z}/N\mathbb{Z}$ is a copy of $\mathbb{Z}/N\mathbb{Z}$. For a general group $G$ we first count the characters. The proof builds them, one element at a time.
@@ -31,7 +31,7 @@ The functions $G \to \mathbb{C}$ form a vector space of dimension $|G|$. By @thm
 ## The transform and its inverse
 
 ::: definition def:fagr-fourier (Fourier transform on $G$)
-The **Fourier transform on a finite abelian group** $G$ sends a function $f : G \to \mathbb{C}$ to the function $\hat f : \hat G \to \mathbb{C}$ with
+The **Fourier transform on finite abelian groups** is defined as follows. On $G$ it sends a function $f : G \to \mathbb{C}$ to the function $\hat f : \hat G \to \mathbb{C}$ with
 $$ \hat f(\chi) = \langle \chi, f \rangle = \frac{1}{|G|} \sum_{x \in G} f(x) \, \overline{\chi(x)} . $$ {#eq:fagr-transform}
 :::
 
