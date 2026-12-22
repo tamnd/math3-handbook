@@ -14,7 +14,7 @@ Năm 1948, Bennett nghiên cứu phổ của sai số do phép làm tròn gây r
 
 ## Đi tiếp từ đây
 
-Chương 3 cắt một tín hiệu còn hữu hạn mẫu, và khi đó phổ cũng trở thành một danh sách. Chương 4 thiết kế các bộ lọc mà chương này chỉ mới đòi hỏi. Chương 7 dựng các sóng con từ bộ lọc, giảm mẫu và tăng mẫu, với các quy tắc của @prop:smpl-resampling. Hai chương cuối thay băng tần bằng một loại đơn giản khác.
+Chương 3 cắt một tín hiệu còn hữu hạn mẫu, và khi đó phổ cũng trở thành một danh sách. Chương 4 thiết kế các bộ lọc mà chương này mới chỉ nêu yêu cầu. Chương 7 dựng các sóng con từ bộ lọc, giảm mẫu và tăng mẫu, với các quy tắc của @prop:smpl-resampling. Hai chương cuối thay băng tần bằng một kiểu đơn giản khác.
 
 ## Sách khác
 

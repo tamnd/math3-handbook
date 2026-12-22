@@ -102,5 +102,5 @@ Sai số của một bộ chuyển đổi sigma-delta không ngẫu nhiên. Vớ
 
 ::: check chk:smpl-sigma-delta
 1. Tính tám bit đầu tiên cho hằng số $\frac12$ với $u[0] = 0$. Trung bình của chúng là bao nhiêu?
-2. Vì sao bổ đề sai nếu $x[n] = 1.1$ với mọi $n$?
+2. Vì sao bổ đề không còn đúng nếu $x[n] = 1.1$ với mọi $n$?
 :::

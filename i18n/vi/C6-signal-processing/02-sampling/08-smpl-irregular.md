@@ -66,7 +66,7 @@ Vậy mọi khoảng cách giữa hai thời điểm liền nhau phải ngắn h
 :::
 
 ::: example ex:smpl-irregular (Chín mẫu không đều)
-Một hàm có chu kỳ $1$ có các tần số $|k| \le 3$, nên $W = 6$. Nó được cho tại chín thời điểm, với khoảng cách lớn nhất $\delta = 0.14$, nên $\delta W = 0.84$. @fig:smpl-irregular cho thấy hai xấp xỉ đầu tiên và các sai số. Sau $8$ bước, chặn là $0.84^8 = 0.25$ lần $\lVert f \rVert$, còn sai số là $0.0006$ lần.
+Một hàm có chu kỳ $1$ có các tần số $|k| \le 3$, nên $W = 6$. Nó được cho tại chín thời điểm, với khoảng cách lớn nhất $\delta = 0.14$, nên $\delta W = 0.84$. @fig:smpl-irregular cho thấy hai xấp xỉ đầu tiên và các sai số. Sau $8$ bước, chặn là $0.84^8 = 0.25$ lần $\lVert f \rVert$, còn sai số thật chỉ là $0.0006$ lần chuẩn đó.
 :::
 
 ::: figure fig:smpl-irregular {fig=c6-smpl-irregular width=0.95}

@@ -22,7 +22,7 @@ Các chương trình nằm trong `examples/C6/sampling/`.
 
 Sau chương này, bạn có thể:
 
-- tính tần số, dấu và chiều mà một âm đã lấy mẫu có vẻ như mang;
+- tính tần số, dấu và chiều mà ta nhận thấy ở một âm sau khi lấy mẫu;
 - mô tả phổ của các mẫu dưới dạng một tổng các bản sao;
 - giải thích bằng một phép chiếu trực giao vì sao bộ lọc phải đứng trước phép lấy mẫu;
 - chọn một nhân giảm nhanh ở một tốc độ cao hơn, và tính các mẫu bị mất từ một hệ tuyến tính;

@@ -32,12 +32,12 @@ Với phần 2, $f$ cũng có băng tần giới hạn trong $[-\frac F2, \frac 
 Vậy hãy lấy đồ thị của $\hat f$, dời các bản sao của nó đi mọi bội của $F$, rồi cộng chúng lại. @fig:smpl-copies cho thấy hai tốc độ với cùng một phổ.
 
 ::: figure fig:smpl-copies {fig=c6-smpl-copies width=0.95}
-Các bản sao của một phổ bằng $0$ khi $|\xi| \ge 1$. (a) Ở tốc độ $2.6$ các bản sao tách rời nhau, và dải giữa hai đường đứt nét tại $\pm\frac F2$ chỉ chứa bản sao được tô mà không chứa gì khác. (b) Ở tốc độ $1.5$ các bản sao chồng lên nhau. Các mẫu chỉ biết tổng, vẽ bằng nét đứt.
+Các bản sao của một phổ bằng $0$ khi $|\xi| \ge 1$. (a) Ở tốc độ $2.6$ các bản sao tách rời nhau, và dải giữa hai đường đứt nét tại $\pm\frac F2$ chỉ chứa bản sao được tô chứ không có gì khác. (b) Ở tốc độ $1.5$ các bản sao chồng lên nhau. Các mẫu chỉ biết tổng, vẽ bằng nét đứt.
 :::
 
 Khung (a) cho thấy ý tưởng nằm sau [[shannon-sampling-theorem|định lý lấy mẫu]]. Nếu $f$ [[band-limited-function|có băng tần giới hạn]] trong $[-\frac W2, \frac W2]$ và $F \ge W$ thì các bản sao không chồng lên nhau. Hãy cắt lấy bản sao ở giữa bằng hàm hộp bằng $\frac1F$ trên $[-\frac F2, \frac F2]$ và bằng $0$ ở ngoài. Hàm hộp này là biến đổi của $\operatorname{sinc}(Ft)$ với $\operatorname{sinc}(u) = \frac{\sin \pi u}{\pi u}$, và từ đó ta được chuỗi $f(t) = \sum_n x[n] \operatorname{sinc}(Ft - n)$ của @thm:psum-sampling. Số $W$ nhỏ nhất có thể là [[nyquist-rate|tốc độ Nyquist]] của $f$.
 
-Trong khung (b), hàm hộp cắt ra một phổ sai. Chuỗi cho một hàm khác có cùng các mẫu. Với $f$ như trong phần 1, @cor:psum-aliasing chặn khoảng cách từ hàm đó đến $f$ bởi $2 \int_{|\xi| > F/2} |\hat f(\xi)| \, d\xi$ tại mọi $t$.
+Trong khung (b), hàm hộp cắt ra một phổ sai. Chuỗi cho một hàm khác có cùng các mẫu. Với $f$ như trong phần 1, theo @cor:psum-aliasing, tại mọi $t$ hàm đó sai khác $f$ không quá $2 \int_{|\xi| > F/2} |\hat f(\xi)| \, d\xi$.
 
 ::: remark rem:smpl-l2
 Một hàm trong $L^2(\mathbb{R})$ chỉ được xác định sai khác một tập có độ đo không, nên các mẫu của nó không có nghĩa. Một hàm liên tục thì có mẫu, nhưng các mẫu có thể quá lớn. Hãy đặt một tam giác có chiều cao $1$ và bề rộng $2^{-|n|}$ tại mỗi số nguyên $n$. Tổng của chúng liên tục và thuộc $L^2(\mathbb{R})$, và mọi mẫu của nó ở tốc độ $1$ đều bằng $1$. Vậy chuỗi $\hat x$ không hội tụ tại $\omega$ nào. Phần 2 loại trừ những hàm như thế.
