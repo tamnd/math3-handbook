@@ -42,7 +42,7 @@ For $g \colon Y \to Z$, the equality $(g \circ f)^{-1}(W) = f^{-1}(g^{-1}(W))$ g
 
 This section links the chapter to N5, and the rest of the book does not depend on it. The holomorphic functions on the open sets of $\mathbb{C}$ form a sheaf $\mathcal{O}$, since being holomorphic is a local condition, as in @prop:shv-continuous. A germ at $z_0$ is a power series in $z - z_0$ with a positive radius of convergence. By the identity theorem, a section over a connected open set is determined by its germ at one point. So, unlike that of $C$, the étalé space of $\mathcal{O}$ is Hausdorff. Analytic continuation of a germ along paths traces out a connected component of $\operatorname{Et}(\mathcal{O})$. For the germ of a logarithm at $1$, this component is the Riemann surface of the logarithm, a space over $\mathbb{C} \setminus \{0\}$ like the helix of @fig:shv-covering. The complex exponential and the winding number of @prop:shv-exponential return in N5.
 
-G13 builds schemes from sheaves of rings, G7 uses sheaves of smooth functions on manifolds, and G5 studies covering spaces and locally constant sheaves.
+G13 builds schemes from sheaves of rings, and G7 studies the regular functions on varieties, which form a sheaf. G4 works with smooth functions on manifolds, which also form a sheaf, and G5 studies covering spaces and locally constant sheaves.
 
 ::: check chk:shv-images
 1. For $f \colon \{p, q\} \to \{\ast\}$ and the sheaf $F$ of the figure, what is $f^{-1} f_\ast F$?

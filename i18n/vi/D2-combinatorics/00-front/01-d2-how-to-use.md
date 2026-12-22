@@ -27,7 +27,7 @@ Học xong cuốn sách, bạn có thể:
 - chuyển một lớp đối tượng thành một phương trình cho hàm sinh của nó bằng phương pháp ký hiệu, cho các đối tượng không có nhãn và có nhãn, và dùng công thức mũ;
 - tính hàm Möbius của một thứ tự bộ phận, và dùng phép nghịch đảo Möbius trên các tập hợp, các ước số, các không gian con và các phân hoạch tập hợp;
 - đếm các đối tượng sai khác một phép đối xứng bằng bổ đề Burnside và định lý Pólya;
-- ước lượng các hệ số của một hàm sinh từ các cực của nó, bằng chặn điểm yên ngựa, và bằng các quy tắc đầu tiên của giải tích kỳ dị;
+- ước lượng các hệ số của một hàm sinh từ các cực của nó, bằng cận điểm yên ngựa, và bằng các quy tắc đầu tiên của giải tích kỳ dị;
 - nghịch đảo một chuỗi lũy thừa bằng công thức nghịch đảo Lagrange, và dùng nó để đếm cây phẳng, cây có nhãn và rừng, và cây với các bậc cho trước.
 
 ## Cuốn sách này dành cho ai
