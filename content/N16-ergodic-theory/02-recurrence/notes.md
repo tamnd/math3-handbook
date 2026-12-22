@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Poincaré proved the theorem in 1890 in his paper on the problem of three bodies [@poincare1890]. Zermelo used it against the mechanical theory of heat in 1896, and Boltzmann answered in the same year [@zermelo1896; @boltzmann1896]. Kac found the mean return time in 1947, for stationary sequences of random variables [@kac1947]. The induced transformation is from Kakutani's paper of 1943 [@kakutani1943]. Halmos and Rokhlin studied the "general" measure-preserving map in 1944 and 1948 [@halmos1944; @rokhlin1948], and the lemma on towers has the name of Rokhlin. Hopf's decomposition has its name from the author of the first book on ergodic theory in the style of today, of 1937 [@hopf1937].
+Poincaré proved the theorem in 1890 in his paper on the problem of three bodies [@poincare1890]. Zermelo used it against the mechanical theory of heat in 1896, and Boltzmann answered in the same year [@zermelo1896; @boltzmann1896]. Kac found the mean return time in 1947, for stationary sequences of random variables [@kac1947]. The induced transformation is from Kakutani's paper of 1943 [@kakutani1943]. Halmos and Rokhlin studied the "general" measure-preserving map in 1944 and 1948 [@halmos1944; @rokhlin1948], and the lemma on towers has the name of Rokhlin. Hopf's decomposition has the name of the author of an early book on ergodic theory, of 1937 [@hopf1937].
 
 Van der Waerden proved his theorem in 1927 by a double induction on finite colorings [@waerden1927]. The proof by recurrence is due to Furstenberg and Weiss, in a paper of 1978 that also treats several maps that commute [@furstenbergweiss1978].
 

@@ -2796,6 +2796,8 @@ symbols:
         meaning: 'the first time at which a path is at the level a or in the set A, as T_a and T_A'
       - scope: G7/10-grassmannians
         meaning: 'the line of the points [sa : ta] with a fixed vector a, a common transversal of three lines, as T_a'
+      - scope: N16/02-recurrence
+        meaning: the induced transformation of T on A, as T_A
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -2819,6 +2821,8 @@ symbols:
         meaning: the ring F_q[x]/(x^n - 1), whose elements are the words of length n, as R_n
       - scope: P4/12-continuous-martingales
         meaning: 'the end of the round trip number n between two levels, as R_n'
+      - scope: N16/02-recurrence
+        meaning: the set of the times at which a part of A of positive measure is back in A, as R_A
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -4769,6 +4773,8 @@ symbols:
         meaning: the group mu_K of the roots of unity in a number field K
       - scope: C6/04-filters
         meaning: 'the weights of Lagrange''s formula on the reference, one over the product of the differences'
+      - scope: N16/02-recurrence
+        meaning: the measure mu on A, divided by mu(A), as mu_A
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -6102,6 +6108,8 @@ symbols:
         meaning: 'the cross-correlation r_{xy} of two signals, and the autocorrelation r_x of a signal x'
       - scope: G13/01-locally-ringed-spaces
         meaning: 'the matrix r_{xy} of the restriction from the smallest open set of x to that of y in a finite space'
+      - scope: N16/02-recurrence
+        meaning: the return time to the set A, as r_A
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -12449,3 +12457,8 @@ symbols:
     meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
     concept: syzygy-module
     volume: A10
+  # N16 Ergodic Theory, Chapter 2
+  - latex: 'W(., .)'
+    meaning: 'the van der Waerden number for r colors and k terms, as W(r, k)'
+    concept: van-der-waerden-number
+    volume: N16
