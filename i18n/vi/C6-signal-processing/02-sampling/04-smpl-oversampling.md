@@ -48,7 +48,7 @@ Tại $\lambda = 2$, hằng số sai số không quá $\sqrt2$, so với $\infty
 
 ## Một mẫu bị mất
 
-Cho các mẫu $f(\frac nF)$ đã biết với mọi $n$ trừ các $n$ trong một tập hữu hạn $E$. Ở tốc độ Nyquist, các mẫu còn thiếu có thể là bất cứ số nào. Khi $\lambda > 1$ thì không.
+Cho các mẫu $f(\frac nF)$ đã biết với mọi $n$ nằm ngoài một tập hữu hạn $E$. Ở tốc độ Nyquist, các mẫu còn thiếu có thể là bất cứ số nào. Khi $\lambda > 1$ thì không.
 
 ::: theorem thm:smpl-missing (Các mẫu bị mất)
 Cho $f$ liên tục và có băng tần giới hạn trong $[-\frac W2, \frac W2]$, cho $F = \lambda W$ với $\lambda > 1$, và cho $E \subset \mathbb{Z}$ hữu hạn. Khi đó các số $f(\frac nF)$ với $n \notin E$ xác định tất cả các số còn lại. Các số $v_m = f(\frac mF)$, $m \in E$, là nghiệm duy nhất của hệ tuyến tính

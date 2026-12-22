@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-smpl-kernels.py in Vietnamese.
+# Alt: Hai đồ thị. Bên trái: nhân sinc, với các gợn sóng vẫn còn thấy được ở hai đầu của khoảng từ -7 đến 7, và nhân giảm nhanh, gần như phẳng ở đó. Bên phải: các biến đổi của chúng, một hàm hộp kết thúc tại -1/2 và 1/2, và một hàm hình thang bằng 1 cho đến 1/4 rồi giảm theo một đường thẳng về 0 tại 3/4.
+"(a)~the kernels": "(a)~hai nhân"
+"(b)~their transforms": "(b)~biến đổi của chúng"
