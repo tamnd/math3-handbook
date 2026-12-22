@@ -63,7 +63,7 @@ For our $\psi$ the program finds $\lVert F \rVert_\infty = 0.1081$. By @thm:hlp-
 The functions of period $1$ in @fig:hlp-slopes show the same slope for a cusp, and two other slopes for a corner and a jump.
 
 ::: figure fig:hlp-slopes {fig=n13-hlp-slopes width=0.8}
-The numbers $\log_2 \lVert \Delta_j f \rVert_\infty$ for the functions $|\sin \pi x|^{1/2}$, $|\sin \pi x|$ and $\operatorname{sgn} \sin 2\pi x$ of period $1$. The points lie near lines with the slopes $-\frac12$, $-1$ and $0$.
+The numbers $\log_2 \lVert \Delta_j f \rVert_\infty$ for the functions $|\sin \pi x|^{1/2}$, $|\sin \pi x|$ and $\operatorname{sgn} \sin 2\pi x$ of period $1$. From $j = 2$ on, the points lie near lines with the slopes $-\frac12$, $-1$ and $0$.
 :::
 
 Two embeddings follow from the same comparison of the sup and the $L^2$ norm.

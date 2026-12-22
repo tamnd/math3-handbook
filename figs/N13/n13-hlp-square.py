@@ -33,17 +33,17 @@ S = np.sqrt(S)
 RATIO = np.sqrt(np.sum(S ** 2) / np.sum(F ** 2))
 print("ratio", RATIO, "sup", S.max(), "at 0", S[n // 2])
 assert abs(RATIO - 0.978) < 5e-4 and np.sqrt(0.5) < RATIO < 1
-assert S.max() < 2.3 and abs(np.abs(F).max() - 3) < 1e-9
+assert S.max() < 1.8 and S[np.abs(X) < 0.98].min() > 0.35 and abs(np.abs(F).max() - 3) < 1e-9
 
 ALT = ("Two panels over [-1.5, 1.5] with heights up to 3. Left: many thin arches between -1 and 1, with the height 3 at -1, "
-       "0 and 1, and 0 outside. Right: a curve that waves gently between about 0.5 and 1.8 on [-1, 1] and has small "
-       "tails outside.")
+       "0 and 1, and 0 outside. Right: a curve with many thin waves between about 0.4 and 1.8 on [-1, 1] and "
+       "small tails outside.")
 
 
 @figure("n13-hlp-square", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def square(left, right):
     keep = np.nonzero(np.abs(X) <= 1.5)[0]
-    for c, v, step, cap in ((left, np.abs(F), 4, r"$\vert f \vert$"), (right, S, 6, "$Sf$")):
+    for c, v, step, cap in ((left, np.abs(F), 2, r"$\vert f \vert$"), (right, S, 2, "$Sf$")):
         c.axes(-1.5, 1.5, 0, 3, xlabel="x", ylabel="", xticks=[-1, 0, 1], yticks=[1, 2, 3], origin=(-1.5, 0), zero="", over=0.08)
         c.path([(float(X[i]), float(v[i])) for i in keep[::step]], color="accent", width=0.8)
         c.caption = cap

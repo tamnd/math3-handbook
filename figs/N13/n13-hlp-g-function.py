@@ -23,6 +23,7 @@ def ut(x, t):
 
 
 A, B = np.meshgrid(XS, TS, indexing="ij")
+assert np.allclose(ut(np.sqrt(1 + TS ** 2), TS), 0, atol=1e-12)             # the light curves are x^2 = 1 + t^2
 assert np.allclose((u(A, B + 1e-5) - u(A, B - 1e-5)) / 2e-5, ut(A, B), atol=1e-6)
 # the integral over x and s = log t; the integrand decays like a power at both ends of both axes
 s = np.linspace(-9, 9, 1201)
@@ -39,7 +40,7 @@ assert abs(total - 0.5) < 0.01
 
 ALT = ("Two gray pictures of the half-plane over [-3, 3]. Left: dark over the interval [-1, 1] near the bottom, and lighter "
        "with the height and to the sides. Right: dark only near the two points -1 and 1 at the bottom, on both sides of each, with "
-       "two light vertical lines over the points themselves.")
+       "two light curves that start at these points and bend outward.")
 
 
 def shade(c, V):
@@ -51,8 +52,9 @@ def shade(c, V):
             e = i
             while e + 1 < len(XS) and q[e + 1, k] == q[i, k]:
                 e += 1
-            a, b, t = -3 + i * H, -3 + (e + 1) * H, k * H
-            c.region([(a, t), (b, t), (b, t + H), (a, t + H)], color="ink", k=float(q[i, k]))
+            # each cell runs a little under the next ones, so that no white line shows between them
+            a, b, t, h = -3 + i * H, min(-3 + (e + 1) * H + 0.03, 3), k * H, min((k + 1) * H + 0.03, 2.4)
+            c.region([(a, t), (b, t), (b, h), (a, h)], color="ink", k=float(q[i, k]))
             i = e + 1
 
 

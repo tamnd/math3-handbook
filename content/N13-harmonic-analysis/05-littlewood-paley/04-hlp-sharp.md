@@ -34,7 +34,7 @@ $$ \lVert f_i \rVert_p \le C_{p'} \lVert Df_i \rVert_p \le C_{p'} \lVert Df \rVe
 because $Df_i \le Df + D(f_i - f)$. For $i \to \infty$ the claim follows.
 :::
 
-For $p = 1$ the upper bound fails, and a single piece $D_0 f$ can have an infinite norm (@exr:hlp-sharp-endpoint). In $\mathbb{R}^n$ with $n \ge 2$ the operator with the symbol $1_{\{1 \le |\xi| < 2\}}$ is bounded on $L^p$ only for $p = 2$. This follows from a theorem of Fefferman, which Chapter 10 proves.
+For $p = 1$ the upper bound fails, and a single piece $D_0 f$ can have an infinite norm (@exr:hlp-sharp-endpoint). In $\mathbb{R}^n$ with $n \ge 2$ the operator with the symbol $1_{\{1 \le |\xi| < 2\}}$ is bounded on $L^p$ only for $p = 2$. This follows from a theorem of Fefferman, which Chapter 12 proves.
 
 In @thm:hlp-sharp the intervals grow like powers of $2$. What happens for other intervals?
 

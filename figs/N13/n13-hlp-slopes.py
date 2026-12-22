@@ -41,8 +41,11 @@ for y, slope, _ in ROWS:
     assert abs(a - slope) < 0.02
     LINES.append(np.mean(np.array(y[3:]) - slope * J[3:]))
 
-ALT = ("Three rows of dots against j = 1, ..., 10, each close to a thin line. The top row is level near -1.3, the middle row "
-       "falls by 1/2 at each step to about -7, and the lowest row falls by 1 at each step to about -13.")
+ALT = ("Three rows of dots against j = 1, ..., 10, from j = 2 on each close to a thin line. The top row is level near -1.3, "
+       "the middle row falls by 1/2 at each step to about -7.4, and the lowest row falls by 1 at each step to about -12.2.")
+for (y, _, _), end in zip(ROWS, (-7.4, -12.2, -1.3)):
+    assert abs(y[-1] - end) < 0.06
+assert max(abs(v - b - slope * j) for (y, slope, _), b in zip(ROWS, LINES) for j, v in zip(J[1:], y[1:])) < 0.06
 
 
 @figure("n13-hlp-slopes", size=(FULL * 0.8, 2.9), aspect="auto", alt=ALT)

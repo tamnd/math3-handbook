@@ -20,7 +20,7 @@ def values(a):
 
 
 def measure(v, alpha):
-    return float(np.mean(v > alpha + 1e-12))
+    return float(np.mean(v > alpha + 1e-6))
 
 
 EQUAL, A = values(np.ones(N))
@@ -28,6 +28,7 @@ DECAY, B = values(1 / np.arange(1, N + 1))
 for v, a, m in ((EQUAL, A, 2.8333), (DECAY, B, 2.1163)):
     assert abs(np.mean(v ** 4) - (3 - 2 * np.sum(a ** 4))) < 1e-9 and abs(np.mean(v ** 4) - m) < 5e-5
     assert all(measure(v, t) <= 2 * np.exp(-t * t / 2) for t in np.linspace(0, 4, 401))
+assert abs(measure(EQUAL, 0) - 0.7744) < 5e-5 and measure(EQUAL, 0.58) == measure(EQUAL, 1.15) < 0.39
 START = float(np.sqrt(2 * np.log(2)))
 
 ALT = ("Two panels with alpha from 0 to 4 and the measure from 0 to 1. Left: a step curve that falls from about 0.77 to "

@@ -33,7 +33,7 @@ def lacunary(*panels):
     lo = float(np.exp(-5.2) / (2 * np.pi))
     xs = np.unique(np.concatenate([np.linspace(-0.5, 0.5, 401), np.linspace(-0.05, 0.05, 201)]))
     for c, N in zip(panels, ORDERS):
-        c.axes(-0.5, 0.5, -1, 5, xlabel="x", ylabel="", xticks=[-0.5, 0, 0.5], xticklabels=[r"-\frac12", "0", r"\frac12"],
+        c.axes(-0.5, 0.5, -1, 5.4, xlabel="x", ylabel="", xticks=[-0.5, 0, 0.5], xticklabels=[r"-\frac12", "0", r"\frac12"],
                yticks=[1, 3, 5], origin=(-0.5, -1), zero="", over=0.05)
         for sign in (-1, 1):
             c.path([(sign * t, float(f(t))) for t in np.geomspace(lo, 0.5, 120)], color="muted", width=0.9, dash="dashed")

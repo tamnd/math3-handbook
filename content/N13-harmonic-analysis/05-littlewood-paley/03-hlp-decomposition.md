@@ -2,7 +2,7 @@
 title: The smooth decomposition
 ---
 
-We now divide a function on $\mathbb{R}^n$ into pieces, one for each octave of frequencies. A sharp cut $1_{\{2^j \le |\xi| < 2^{j+1}\}}$ has a kernel that decays slowly, and in higher dimensions it is not even bounded on $L^p$ (Chapter 10). So we cut with smooth functions that overlap.
+We now divide a function on $\mathbb{R}^n$ into pieces, one for each octave of frequencies. A sharp cut $1_{\{2^j \le |\xi| < 2^{j+1}\}}$ has a kernel that decays slowly, and in higher dimensions it is not even bounded on $L^p$ for $p \ne 2$ (Chapter 12). So we cut with smooth functions that overlap.
 
 Let $\eta(s) = e^{-1/s}$ for $s > 0$ and $\eta(s) = 0$ for $s \le 0$. We fix the Schwartz function $\Phi$ on $\mathbb{R}^n$ with the transform
 $$ \hat\Phi(\xi) = \frac{\eta(2 - |\xi|)}{\eta(2 - |\xi|) + \eta(|\xi| - 1)} , \qquad \text{and} \quad \hat\psi(\xi) = \hat\Phi(\xi) - \hat\Phi(2\xi) . $$ {#eq:hlp-cutoff}
@@ -54,7 +54,7 @@ All pieces have the same shape and the same sup, which is $0.4149$ for our $\psi
 So the pieces show where $f$ is not smooth. @fig:hlp-pieces shows a function that has a corner too. There the pieces have the size $2^{-j}$.
 
 ::: figure fig:hlp-pieces {fig=n13-hlp-pieces width=0.95}
-A function of period $1$ with a corner at $x = \frac14$ and a jump at $x = \frac34$ (left), and its pieces for $j = 2, \dots, 6$ (right), each on its own line with the same scale. From one line to the next the piece at the jump becomes thinner but not lower.
+A function of period $1$ with a corner at $x = \frac14$ and a jump at $x = \frac34$ (left), and its pieces for $j = 2, \dots, 6$ (right), each on its own line with the same scale. From one line to the next the piece at the jump becomes thinner, but its height stays near $0.21$.
 :::
 
 ## The square function
