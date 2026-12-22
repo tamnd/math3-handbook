@@ -24,6 +24,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From this volume you need the [[signature-number-field|signature]] (Chapter 1) and the theorem of Kronecker on [[algebraic-integer|algebraic integers]] whose conjugates lie in the unit disc (Chapter 1). You also need the discriminant of a power basis (Chapter 2), the [[norm-of-ideal|norm of an ideal]] (Chapter 3), and [[euclidean-lattice|lattices]] with the box of given bounds (Chapter 5). The part on $S$-units uses that the class group is finite (Chapter 6). From A3 you need [[free-abelian-group|free abelian groups]] and their rank (Chapter 8). From T1 you need Pell's equation (Chapter 8), which is the first case of the theory.
+From this volume you need the [[signature-number-field|signature]] (Chapter 1) and the theorem of Kronecker on algebraic integers whose conjugates lie in the unit disc (Chapter 1). You also need the discriminant of a power basis (Chapter 2), the [[norm-of-ideal|norm of an ideal]] (Chapter 3), and [[euclidean-lattice|lattices]] with the box of given bounds (Chapter 5). The part on $S$-units uses that the class group is finite (Chapter 6). From A3 you need [[free-abelian-group|free abelian groups]] and their rank (Chapter 8). From T1 you need Pell's equation (Chapter 8), which is the first case of the theory.
 
 In this chapter $K$ is a number field of degree $n$ and signature $(r_1, r_2)$, and $r = r_1 + r_2 - 1$. A *unit of $K$* means a unit of $\mathcal{O}_K$.

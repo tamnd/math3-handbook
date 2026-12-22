@@ -6,7 +6,7 @@ In $\mathbb{Z}$ the only units are $1$ and $-1$. If we allow the prime $2$ in de
 
 ## The group of S-units
 
-Let $S$ be a finite set of nonzero primes of $\mathcal{O}_K$. Chapter 6 defines the ring $\mathcal{O}_{K,S}$ of the S-integers (@def:fcls-s-integers): the elements $\alpha \in K$ with $\alpha = 0$ or $v_{\mathfrak{p}}(\alpha) \geq 0$ for all primes $\mathfrak{p} \notin S$.
+Let $S$ be a finite set of nonzero primes of $\mathcal{O}_K$. Chapter 6 defines the ring $\mathcal{O}_{K,S}$ of the [[s-integers|S-integers]] (@def:fcls-s-integers): the elements $\alpha \in K$ with $\alpha = 0$ or $v_{\mathfrak{p}}(\alpha) \geq 0$ for all primes $\mathfrak{p} \notin S$.
 
 ::: definition def:unth-s-unit (S-unit)
 An **S-unit** of $K$ is a unit of the ring $\mathcal{O}_{K,S}$. That is an element $u \in K^{\times}$ with $v_{\mathfrak{p}}(u) = 0$ for every prime $\mathfrak{p} \notin S$. The group of the $S$-units is written $\mathcal{O}_{K,S}^{\times}$.
@@ -37,7 +37,7 @@ The proof shows how to find generators: fundamental units, and one $S$-unit for 
 For $K = \mathbb{Q}$ we can draw the group, as in @fig:unth-s-units. The vector $(\log\lvert u\rvert, v_2(u), v_3(u))$ is determined by its last two coordinates. So the positive $S$-units for $S = \{2, 3\}$ are the points of $\mathbb{Z}^2$.
 
 ::: figure fig:unth-s-units {fig=t2-unth-s-units width=0.72}
-The positive $S$-units $2^a3^b$ of $\mathbb{Q}$ for $S = \{2, 3\}$ as the points $(a, b)$ of a lattice of rank $2$. On the line $a\log2 + b\log3 = 0$ the number $2^a3^b$ would be $1$. No point but the origin lies on it. The marked points $(3, 0)$ and $(0, 2)$ are $8$ and $9$, on two neighboring parallels.
+The positive $S$-units $2^a3^b$ of $\mathbb{Q}$ for $S = \{2, 3\}$ as the points $(a, b)$ of a lattice of rank $2$. On the line $a\log2 + b\log3 = 0$ the number $2^a3^b$ would be $1$. No point but the origin lies on it. The marked points $(3, 0)$ and $(0, 2)$ are $8$ and $9$, on two parallels of the line that are close together.
 :::
 
 ## The equation $x + y = 1$
@@ -65,10 +65,10 @@ For larger fields and sets $S$ such elementary arguments do not suffice. But the
 Let $K$ be a number field and $S$ a finite set of nonzero primes of $\mathcal{O}_K$. The equation $x + y = 1$ has only finitely many solutions in $S$-units of $K$.
 :::
 
-Siegel's work of 1921 gives the case of the units of $K$ [@siegel1921a], and Mahler treated $K = \mathbb{Q}$ with any $S$ in 1933 [@mahler1933]. The introduction of [@evertsegyory2013] tells the history up to the general theorem. We do not use it. The early proofs do not give a bound for the size of the solutions, so they do not give a method to find them all. Later proofs do. The set $S$ must be fixed. Each rational number $x \neq 0, 1$ gives a solution $x + (1 - x) = 1$ for some finite set $S$.
+Siegel's work of 1921 gives the case of the units of $K$ [@siegel1921a], and Mahler treated $K = \mathbb{Q}$ with any $S$ in 1933 [@mahler1933]. The general case follows from a theorem of Parry of 1950 [@parry1950], as the introduction of [@evertsegyory2013] explains. We do not use it. The early proofs do not give a bound for the size of the solutions, so they do not give a method to find them all. Later proofs do. The set $S$ must be fixed. Each rational number $x \neq 0, 1$ gives a solution $x + (1 - x) = 1$ for some finite set $S$.
 
 ::: check chk:unth-s-units
 1. Find the rank of the group of $S$-units for $K = \mathbb{Q}(\sqrt[3]2)$ when $S$ consists of all primes over $2$ and $5$.
-2. Let $K = \mathbb{Q}(\sqrt{-5})$ and let $S$ contain the two primes over $3$. Find generators of the $S$-units.
+2. Let $K = \mathbb{Q}(\sqrt{-5})$ and let $S$ consist of the two primes over $3$. Find generators of the $S$-units.
 3. Which solutions of $x + y = 1$ for $S = \{2, 3\}$ come from $1 + 1 = 2$ and $1 + 2 = 3$?
 :::

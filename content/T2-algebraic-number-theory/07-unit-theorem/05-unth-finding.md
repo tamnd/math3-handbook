@@ -38,13 +38,13 @@ The step to $A_K^2$ needs $A_K \geq 1$, that is $\lvert d_K\rvert \geq 28$. So a
 ::: example ex:unth-pure-cubics (Three pure cubic fields)
 1. Let $K = \mathbb{Q}(\sqrt[3]2)$. Here $d_K = -108$ (@ex:nrmd-cube-root-10), so $A_K = 21^{1/3} = 2.758\ldots$ and $A_K^2 = 7.61\ldots$. The unit $1 + \sqrt[3]2 + \sqrt[3]4 = 3.847\ldots$ is smaller than $A_K^2$. So it is the fundamental unit, and $R_K = \log 3.847\ldots = 1.347\ldots$.
 2. Let $K = \mathbb{Q}(\sqrt[3]7)$. By @prop:nrmd-pure-cubic $d_K = -27 \cdot 49 = -1323$, because $7 \not\equiv \pm1 \pmod 9$. So $A_K = (1299/4)^{1/3} = 6.87\ldots$ and $A_K^2 = 47.24\ldots$. The unit $4 + 2\sqrt[3]7 + \sqrt[3]{49} = 11.485\ldots$ is the inverse of $2 - \sqrt[3]7$, and it is smaller than $A_K^2$. So it is the fundamental unit, and $R_K = 2.441\ldots$.
-3. Let $K = \mathbb{Q}(\sqrt[3]5)$, with $d_K = -675$ and $A_K = 5.45\ldots$. For $\varepsilon = 122.97\ldots$ of @ex:unth-cube-root-5 the bound leaves work: $A_K^2 < \varepsilon < A_K^3 = 162.75$. So $\varepsilon$ is the fundamental unit or its square. Modulo $11$ the number $\theta$ can be $3$, because $3^3 = 27 \equiv 5$. So there is a ring homomorphism $\mathbb{Z}[\theta] \to \mathbb{Z}/11\mathbb{Z}$ with $\theta \mapsto 3$. It sends $\varepsilon$ to $41 + 72 + 126 \equiv 8$. The squares modulo $11$ are $0, 1, 3, 4, 5, 9$, so $\varepsilon$ is not a square. Hence $\varepsilon$ is fundamental, and $R_K = 4.811\ldots$.
+3. Let $K = \mathbb{Q}(\sqrt[3]5)$, with $d_K = -675$ and $A_K = 5.45\ldots$. For $\varepsilon = 122.97\ldots$ of @ex:unth-cube-root-5 the bound leaves work: $A_K^2 < \varepsilon < A_K^3 = 162.75$. So $\varepsilon$ is $\varepsilon_1$ or $\varepsilon_1^2$ for the fundamental unit $\varepsilon_1$. Modulo $11$ the number $\theta$ can be $3$, because $3^3 = 27 \equiv 5$. So there is a ring homomorphism $\mathbb{Z}[\theta] \to \mathbb{Z}/11\mathbb{Z}$ with $\theta \mapsto 3$. It sends $\varepsilon$ to $41 + 72 + 126 \equiv 8$. The squares modulo $11$ are $0, 1, 3, 4, 5, 9$, so $\varepsilon$ is not a square. Hence $\varepsilon$ is fundamental, and $R_K = 4.811\ldots$.
 :::
 
 @fig:unth-cubic shows the units of the first field at both embeddings.
 
 ::: figure fig:unth-cubic {fig=t2-unth-cubic width=0.85}
-The powers $\varepsilon^k$ of the fundamental unit of $\mathbb{Q}(\sqrt[3]2)$. On the left $\log\varepsilon^k$ at the real embedding. On the right the points $\sigma_2(\varepsilon^k)$ in the complex plane for $k = -2, \dots, 2$. They turn around $0$ and move away from it when $\varepsilon^k$ gets smaller, since $\lvert\sigma_2(\varepsilon^k)\rvert^2 = \varepsilon^{-k}$.
+The powers $\varepsilon^k$ of the fundamental unit of $\mathbb{Q}(\sqrt[3]2)$. On the left $\log\varepsilon^k$ at the real embedding. On the right the points $\sigma_2(\varepsilon^k)$ in the complex plane for $k = -2, \dots, 2$. The point nearest to $0$ belongs to $k = 2$. They turn around $0$ and move away from it when $\varepsilon^k$ gets smaller, since $\lvert\sigma_2(\varepsilon^k)\rvert^2 = \varepsilon^{-k}$.
 :::
 
 The bound says nothing for $\lvert d_K\rvert \leq 24$. There is one such case that we use: the root $a = 1.324\ldots$ of $x^3 - x - 1$ is a unit in the field with $d_K = -23$. @exr:unth-minus-23 shows that $a$ is fundamental. So $R_K = \log a = 0.281\ldots$ there.
@@ -96,10 +96,10 @@ func Fundamental(m int64) Elem {
 ```
 :::
 
-The search ends, because units exist by @thm:unth-dirichlet. It can be slow, since the number of steps grows with $\varepsilon_1$ and not with its number of digits. For $m = 23$ it takes $267901370$ steps, and for $m = 29$ it would take about $10^{16}$ (@exr:unth-pure-table). Methods for large fields combine many relations between ideals, as in our example with $\sqrt[3]5$. They find the class group and the units together [@cohen1993].
+The search ends, because units exist by @thm:unth-dirichlet. It can be slow, since the number of steps grows with $\varepsilon_1$ and not with its number of digits. For $m = 23$ it would take $267901370$ steps, and for $m = 29$ about $10^{16}$ (@exr:unth-pure-table). Methods for large fields combine many relations between ideals, as in our example with $\sqrt[3]5$. They find the class group and the units together [@cohen1993].
 
 ::: check chk:unth-finding
 1. In $\mathbb{Z}[\sqrt{10}]$ compute the norms of $4 + \sqrt{10}$ and $2 + \sqrt{10}$. Can you make a unit from them?
 2. Show that $\sqrt[3]9 - 2$ gives the fundamental unit of $\mathbb{Q}(\sqrt[3]3)$. Here $d_K = -243$.
-3. Let $K$ be a cubic field with $d_K = -200$ and let $u = 30$, rounded, be a unit. Which powers $u = \varepsilon_1^k$ are possible after @lem:unth-artin?
+3. Let $K$ be a cubic field with $d_K = -200$ and let $u = 13.5$, rounded, be a unit. Which powers $u = \varepsilon_1^k$ are possible after @lem:unth-artin?
 :::
