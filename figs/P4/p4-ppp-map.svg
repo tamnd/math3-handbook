@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="102.23pt" viewBox="0 0 378.1 102.23">
 <!-- figure p4-ppp-map from figs/P4/p4-ppp-map.py, function plan; fig:ppp-map -->
-<metadata id="m3-figure">{"name": "p4-ppp-map", "source": "figs/P4/p4-ppp-map.py", "function": "plan", "labels": ["fig:ppp-map"], "sha256": "53f356126e6a0a6bc1e0bf1e5d2b1675d62927c2ae33244a23df2dbb46fb5635", "alt": "A diagram of seven boxes. A row of four boxes joined by arrows: point processes, Poisson processes, mapping and thinning, varying rates. From Poisson processes two arrows go down, to tests on data and to marks and sums. An arrow goes from marks and sums to compound Poisson processes and ruin."}</metadata>
+<metadata id="m3-figure">{"name": "p4-ppp-map", "source": "figs/P4/p4-ppp-map.py", "function": "plan", "labels": ["fig:ppp-map"], "sha256": "a4b825d53c1a5f4cba24a3dcaa08a6ebcbc335baeeb89a7ed1a493d0c80f1645", "alt": "A diagram of seven boxes. A row of four boxes joined by arrows: point processes, Poisson processes, mapping and thinning, varying rates. From Poisson processes two arrows go down, to tests on data and to marks and sums. From marks and sums one arrow goes to compound Poisson processes and ruin, and one up to mapping and thinning."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -165,6 +165,8 @@
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.702, 0.702, 0.702, -0.702, 169.141, 57.572)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 210.67 -75.03 L 242.19 -75.03 " transform="matrix(0.993, 0, 0, -0.993, -0.77, 2.537)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.993, 0, 0, -0.993, 237.968, 77.009)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 196.76 -58.51 L 233.66 -39.84 " transform="matrix(0.993, 0, 0, -0.993, -0.77, 2.537)"/>
+<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.886, -0.448, -0.448, -0.886, 229.68, 42.821)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="22.414" y="20.601"/>
 </g>

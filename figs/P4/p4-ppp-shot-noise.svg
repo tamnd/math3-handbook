@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.54pt" height="149.52pt" viewBox="0 0 374.54 149.52">
 <!-- figure p4-ppp-shot-noise from figs/P4/p4-ppp-shot-noise.py, function shot_noise; fig:ppp-shot-noise -->
-<metadata id="m3-figure">{"name": "p4-ppp-shot-noise", "source": "figs/P4/p4-ppp-shot-noise.py", "function": "shot_noise", "labels": ["fig:ppp-shot-noise"], "sha256": "c98dec952e0c83aa8aa2c656afffd7664ec6fcc5e1cbf4aa990d9bf965664e23", "alt": "A jagged path from 0 to 12 that jumps up by 1 at each of the 71 arrivals and falls smoothly between them. It moves around the dashed mean 5, mostly inside a shaded band of one standard deviation, 1.58, on each side. The arrivals are ticks below the path."}</metadata>
+<metadata id="m3-figure">{"name": "p4-ppp-shot-noise", "source": "figs/P4/p4-ppp-shot-noise.py", "function": "shot_noise", "labels": ["fig:ppp-shot-noise"], "sha256": "ccf7fb7d637259d750e27a5eb88d5aed49bdad0c01ef259aaed02550aaca1c50", "alt": "A jagged path from 0 to 12 that jumps up by 1 at each of the 71 arrivals and falls smoothly between them. It moves around the dashed mean 5. A shaded band shows one standard deviation, 1.58, on each side of the mean. The arrivals are ticks below the path."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -36,7 +36,7 @@
 </g>
 </g>
 </defs>
-<path fill="#f7f8f9" d="M 15.52 92.56 L 349.91 92.56 L 349.91 61.22 L 15.52 61.22 Z M 15.52 92.56 "/>
+<path fill="#e1e3e6" d="M 15.52 92.56 L 349.91 92.56 L 349.91 61.22 L 15.52 61.22 Z M 15.52 92.56 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 18.2 -135.81 L 365.05 -135.81 " transform="matrix(0.997, 0, 0, -0.997, -2.618, 1.007)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.997, 0, 0, -0.997, 359.714, 136.382)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 18.2 -135.81 L 18.2 -16.98 " transform="matrix(0.997, 0, 0, -0.997, -2.618, 1.007)"/>

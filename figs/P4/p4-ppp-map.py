@@ -15,7 +15,7 @@ BOXES = [
     ("marks and sums", 5, (7.6, 0.7), 3.3),
     ("compound Poisson, ruin", 7, (13.0, 0.7), 4.4),
 ]
-ARROWS = [(0, 1), (1, 2), (2, 3), (1, 4), (1, 5), (5, 6)]
+ARROWS = [(0, 1), (1, 2), (2, 3), (1, 4), (1, 5), (5, 6), (5, 2)]
 H = 1.5
 assert sorted(n for _, n, _, _ in BOXES) == list(range(2, 9))
 for row in (BOXES[:4], BOXES[4:]):
@@ -24,7 +24,8 @@ for row in (BOXES[:4], BOXES[4:]):
 
 ALT = ("A diagram of seven boxes. A row of four boxes joined by arrows: point processes, Poisson processes, mapping "
        "and thinning, varying rates. From Poisson processes two arrows go down, to tests on data and to marks and "
-       "sums. An arrow goes from marks and sums to compound Poisson processes and ruin.")
+       "sums. From marks and sums one arrow goes to compound Poisson processes and ruin, and one up to mapping and "
+       "thinning.")
 
 
 @figure("p4-ppp-map", size=(FULL, 1.5), alt=ALT)
@@ -39,5 +40,7 @@ def plan(c):
         (x0, y0), (x1, y1) = BOXES[i][2], BOXES[j][2]
         if y0 == y1:
             c.arrow((x0 + BOXES[i][3] / 2, y0), (x1 - BOXES[j][3] / 2, y1), width=0.6)
+        elif y0 < y1:
+            c.arrow((x0 + (x1 - x0) * 0.3, y0 + H / 2), (x1 - 0.6, y1 - H / 2), width=0.6)
         else:
             c.arrow((x0 + (x1 - x0) * 0.25, y0 - H / 2), (x1, y1 + H / 2), width=0.6)

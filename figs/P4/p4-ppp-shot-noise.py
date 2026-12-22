@@ -31,15 +31,15 @@ assert TOP < 11.5
 SD = math.sqrt(2.5)
 
 ALT = (f"A jagged path from 0 to 12 that jumps up by 1 at each of the {len(SEEN)} arrivals and falls smoothly between "
-       "them. It moves around the dashed mean 5, mostly inside a shaded band of one standard deviation, 1.58, on "
-       "each side. The arrivals are ticks below the path.")
+       "them. It moves around the dashed mean 5. A shaded band shows one standard deviation, 1.58, on each "
+       "side of the mean. The arrivals are ticks below the path.")
 
 
 @figure("p4-ppp-shot-noise", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def shot_noise(c):
     c.axes(0, 12.4, -1, TOP + 0.6, xlabel="t", ylabel="I(t)", xticks=[0, 4, 8, 12], yticks=[0, 5, 10] if TOP > 9.5
            else [0, 5], over=0.1, origin=(0, -1), zero="")
-    c.region([(0, 5 - SD), (END, 5 - SD), (END, 5 + SD), (0, 5 + SD)], color="light")
+    c.region([(0, 5 - SD), (END, 5 - SD), (END, 5 + SD), (0, 5 + SD)], color="muted", k=0.8)
     c.segment((0, 5), (END, 5), color="series2", width=0.7, dash="dashed")
     c.curve(PATH, color="series1", width=0.8)
     for x in SEEN:
