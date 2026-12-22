@@ -1,7 +1,7 @@
 ---
 title: "Mạch điện"
 source: content/C6-signal-processing/01-lti-systems/08-ltis-continuous.md
-source_hash: "3b33f326"
+source_hash: "aa353cd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $$ v((n+1)T) = a\, v(nT) + (1 - a)\, x[n] . $$ {#eq:ltis-rc-recursion}
 :::
 
 ::: proof
-Dùng @eq:ltis-rc-integrated với $t_0 = nT$ và $t = (n+1)T$. Tích phân bằng $x[n]\, (e^{(n+1)T/RC} - e^{nT/RC})$. Chia cho $e^{(n+1)T/RC}$.
+Dùng @eq:ltis-rc-integrated với $t_0 = nT$ và $t = (n+1)T$. Vế phải bằng $x[n]\, (e^{(n+1)T/RC} - e^{nT/RC})$. Chia cho $e^{(n+1)T/RC}$.
 :::
 
 Đây là hệ thức truy hồi của Mục 1.1 với thừa số $a$ thay cho $0.9$, chỉ khác là $x[n]$ tác động lên mẫu tiếp theo.

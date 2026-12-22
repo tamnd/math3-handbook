@@ -37,7 +37,7 @@ Let $1 \le p \le \infty$, $g, h \in \ell^1$ and $x \in \ell^p$.
 
 (b) Put $j = n - k$ in the sum. The other claims follow from the definition.
 
-(c) All three signals have the value $\sum_k h[k]\, x[n-1-k]$ at the time $n$. The last formula follows with $h = \delta$, applied $k$ times.
+(c) All three signals have the value $\sum_k h[k]\, x[n-1-k]$ at the time $n$. The last formula follows with $h = \delta$, applied $\lvert k \rvert$ times.
 
 (d) By (a) with $p = 1$, $g * h \in \ell^1$. For each $n$ both sides are the double sum $\sum_{j, k} g[j]\, h[k]\, x[n-j-k]$, added in two different orders. The sum of the sizes is at most $\lVert g \rVert_1 \lVert h \rVert_1 \lVert x \rVert_\infty$. So @thm:fub-fubini for the counting measure allows both orders.
 :::

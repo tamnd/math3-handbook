@@ -1,7 +1,7 @@
 ---
 title: "Tích chập của dãy"
 source: content/C6-signal-processing/01-lti-systems/03-ltis-convolution.md
-source_hash: "7cf32a7b"
+source_hash: "d390edef"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Cho $1 \le p \le \infty$, $g, h \in \ell^1$ và $x \in \ell^p$.
 
 (b) Đặt $j = n - k$ trong tổng. Các khẳng định còn lại suy ra từ định nghĩa.
 
-(c) Cả ba tín hiệu có giá trị $\sum_k h[k]\, x[n-1-k]$ tại thời điểm $n$. Công thức cuối suy ra khi lấy $h = \delta$ và áp dụng $k$ lần.
+(c) Cả ba tín hiệu có giá trị $\sum_k h[k]\, x[n-1-k]$ tại thời điểm $n$. Công thức cuối suy ra khi lấy $h = \delta$ và áp dụng $\lvert k \rvert$ lần.
 
 (d) Theo (a) với $p = 1$, $g * h \in \ell^1$. Với mỗi $n$, cả hai vế là tổng kép $\sum_{j, k} g[j]\, h[k]\, x[n-j-k]$, cộng theo hai thứ tự khác nhau. Tổng các giá trị tuyệt đối không quá $\lVert g \rVert_1 \lVert h \rVert_1 \lVert x \rVert_\infty$. Vậy @thm:fub-fubini cho độ đo đếm cho phép dùng cả hai thứ tự.
 :::

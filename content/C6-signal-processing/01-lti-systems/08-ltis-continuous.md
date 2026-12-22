@@ -43,7 +43,7 @@ $$ v((n+1)T) = a\, v(nT) + (1 - a)\, x[n] . $$ {#eq:ltis-rc-recursion}
 :::
 
 ::: proof
-Use @eq:ltis-rc-integrated with $t_0 = nT$ and $t = (n+1)T$. The integral is $x[n]\, (e^{(n+1)T/RC} - e^{nT/RC})$. Divide by $e^{(n+1)T/RC}$.
+Use @eq:ltis-rc-integrated with $t_0 = nT$ and $t = (n+1)T$. The right side is $x[n]\, (e^{(n+1)T/RC} - e^{nT/RC})$. Divide by $e^{(n+1)T/RC}$.
 :::
 
 This is the recursion of Section 1.1 with the factor $a$ in place of $0.9$, except that $x[n]$ acts on the next sample.
