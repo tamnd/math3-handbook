@@ -15,7 +15,7 @@ Mỗi đa tạp Riemann thuần nhất $M$ là đầy đủ.
 :::
 
 ::: proof
-Cho $p \in M$. Có một $\varepsilon > 0$ sao cho $\exp_p$ xác định trên $B_{2\varepsilon}(0) \subset T_pM$. Một phép đẳng cự $\varphi$ với $\varphi(p) = q$ biến đường trắc địa thành đường trắc địa. Vậy $\exp_q$ xác định trên $B_{2\varepsilon}(0) \subset T_qM$, với cùng một $\varepsilon$ cho mỗi $q$. Do đó một đường trắc địa có tốc độ đơn vị xác định tại một thời gian $t$ thì xác định đến thời gian $t + \varepsilon$ và lùi về đến $t - \varepsilon$. Vậy khoảng lớn nhất của nó không có đầu mút hữu hạn nào.
+Cho $p \in M$. Có một $\varepsilon > 0$ sao cho $\exp_p$ xác định trên $B_{2\varepsilon}(0) \subset T_pM$. Một phép đẳng cự $\varphi$ với $\varphi(p) = q$ biến đường trắc địa thành đường trắc địa. Vậy $\exp_q$ xác định trên $B_{2\varepsilon}(0) \subset T_qM$, với cùng một $\varepsilon$ cho mỗi $q$. Do đó một đường trắc địa có tốc độ đơn vị xác định tại một thời điểm $t$ thì xác định đến thời điểm $t + \varepsilon$ và lùi về đến $t - \varepsilon$. Vậy khoảng lớn nhất của nó không có đầu mút hữu hạn nào.
 :::
 
 Một mêtric bất biến trái làm cho một nhóm Lie trở thành thuần nhất, nên mêtric này đầy đủ.
@@ -30,7 +30,7 @@ Một thành phần của $N$ đóng trong $N$, nên nó đóng trong $M$. Do đ
 
 Vậy một mặt paraboloid trong $\mathbb{R}^3$ là đầy đủ. Mệnh đề đảo là sai (@exr:hori-closed-subset).
 
-Một đường cong $c \colon [0, \infty) \to M$ rời khỏi mọi tập compact nếu với mỗi tập compact $K \subseteq M$ có một thời gian $T$ với $c(t) \notin K$ khi $t \ge T$.
+Một đường cong $c \colon [0, \infty) \to M$ rời khỏi mọi tập compact nếu với mỗi tập compact $K \subseteq M$ có một thời điểm $T$ với $c(t) \notin K$ khi $t \ge T$.
 
 ::: proposition prop:hori-divergent (Đường cong rời khỏi mọi tập compact)
 Một đa tạp Riemann liên thông $M$ là đầy đủ khi và chỉ khi mỗi đường cong trơn từng khúc $c \colon [0, \infty) \to M$ rời khỏi mọi tập compact đều có độ dài vô hạn.
@@ -41,7 +41,7 @@ Một đường cong có độ dài hữu hạn nằm mãi trong một hình c�
 ## Nhóm Lie compact
 
 ::: corollary cor:hori-group-exp (Ánh xạ mũ của một nhóm compact)
-Cho $G$ là một nhóm Lie liên thông compact. Khi đó $\exp \colon T_eG \to G$ là toàn ánh: mỗi phần tử nằm trên một nhóm một tham số.
+Cho $G$ là một nhóm Lie liên thông compact. Khi đó $\exp \colon T_eG \to G$ là toàn ánh: mỗi phần tử nằm trên một nhóm con một tham số.
 :::
 
 ::: proof
@@ -53,7 +53,7 @@ Mỗi mêtric bất biến trái trên $SL(2, \mathbb{R})$ là đầy đủ theo
 $$ g = \begin{pmatrix} -2 & 0 \\ 0 & -\frac12 \end{pmatrix} , $$
 và giả sử $g = \exp(X)$. Khi đó $h = \exp(\frac12 X)$ là một ma trận thực với $h^2 = g$. Nó giao hoán với $g$, và $g$ là ma trận đường chéo với hai trị riêng khác nhau, nên $h$ là ma trận đường chéo. Phần tử đầu tiên $a$ của nó thỏa mãn $a^2 = -2$, và điều này là không thể.
 
-Vậy không có mêtric bất biến trái nào mà mọi đường trắc địa qua $1$ đều là nhóm một tham số. Nói riêng, nhóm này không có mêtric song bất biến, như trong @exr:rmet-sl2.
+Vậy không có mêtric bất biến trái nào mà mọi đường trắc địa qua $1$ đều là nhóm con một tham số. Nói riêng, nhóm này không có mêtric song bất biến, như trong @exr:rmet-sl2.
 :::
 
 ## Một nhân tử làm cho mêtric đầy đủ
@@ -87,7 +87,7 @@ Vậy hai điểm bất kỳ có khoảng cách nhỏ hơn $2$ đối với $f^2
 Đĩa đơn vị với hai mêtric. Trên tám tia từ tâm, mỗi chấm đánh dấu thêm một độ dài $1$. (a) Mêtric của mặt phẳng. Mỗi tia dừng lại ở độ dài $1$. Đường tròn có bán kính $\frac12$. (b) Mêtric $4|dx|^2/(1 - |x|^2)^2$, với các đường tròn ở các khoảng cách $1$, $2$, $3$ và $4$ đến tâm. Mỗi tia có độ dài vô hạn.
 :::
 
-::: example ex:hori-bounded (Một mêtric bị chặn trên mặt phẳng)
+::: example ex:hori-bounded (Một mêtric bị chặn của mặt phẳng)
 Trên $\mathbb{R}^2$, cho $g = |dx|^2/(1 + |x|^2)^2$. Một tia từ $0$ là một đường trắc địa, sai khác tham số, có độ dài $\int_0^\infty \frac{ds}{1 + s^2} = \frac{\pi}{2}$. Vậy hai điểm bất kỳ có khoảng cách nhỏ hơn $\pi$, và $g$ không đầy đủ. Theo @prop:tlie-round-metric, $4g$ là mêtric tròn của mặt cầu đơn vị trong bản đồ của phép chiếu nổi. Vậy $(\mathbb{R}^2, g)$ là mặt cầu bán kính $\frac12$ bỏ đi một điểm.
 :::
 

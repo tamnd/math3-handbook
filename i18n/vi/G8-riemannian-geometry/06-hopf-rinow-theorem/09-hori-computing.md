@@ -104,7 +104,7 @@ Cho $\mathbb{R}^2/\mathbb{Z}^2$ có mêtric $g = dx^2 + dy^2 + dh^2$ của đồ
 
 Với lớp $(1, 1)$, chương trình tìm được một vòng kín có độ dài $1.4679$ đi vòng quanh chỗ nhô lên (@fig:hori-shorten). Đường chéo $x = y$ đi qua đỉnh của chỗ nhô lên. Nó là một đường trắc địa đóng theo @prop:rgeo-fixed-set, vì phép phản xạ $(x, y) \mapsto (y, x)$ bảo toàn $g$. Độ dài của nó là $1.8394$. Các lượt quét xuất phát trên đường chéo thì ở lại trên đó, còn các lượt quét xuất phát gần đường chéo thì rời xa nó.
 
-Điều gì được chứng minh? Không kể sai số của phép tính, độ dài ngắn nhất nằm giữa $\sqrt2 = 1.4142$ và $1.4679$. Các con số không chứng minh rằng không có vòng kín nào ngắn hơn.
+Điều gì được chứng minh? Nếu bỏ qua sai số của phép tính, độ dài ngắn nhất nằm giữa $\sqrt2 = 1.4142$ và $1.4679$. Các con số không chứng minh rằng không có vòng kín nào ngắn hơn.
 :::
 
 ::: figure fig:hori-shorten {fig=g8-hori-shorten width=1.0}
@@ -114,5 +114,5 @@ Các vòng kín của lớp $(1, 1)$ trên mặt xuyến có một chỗ nhô l�
 ::: check chk:hori-computing
 1. Các điểm nằm trên một đường trắc địa đóng, nhưng khoảng cách giữa chúng không bằng nhau. Một lượt quét làm gì?
 2. Xuất phát với các điểm trên một vĩ tuyến của $S^2$ ở phía bắc xích đạo, với các điểm kề gần nhau. Độ dài của các vòng kín thay đổi thế nào?
-3. Cho một cận trên và một cận dưới của độ dài một vòng kín ngắn nhất của lớp $(1, 2)$ trên mặt xuyến có một chỗ nhô lên.
+3. Tìm một cận trên và một cận dưới cho độ dài của một vòng kín ngắn nhất của lớp $(1, 2)$ trên mặt xuyến có một chỗ nhô lên.
 :::

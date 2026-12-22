@@ -26,7 +26,7 @@ Khi đó $\varphi$ là một vi phôi trơn và là một phép đẳng cự c�
 Đây là **định lý Myers-Steenrod**.
 
 ::: proof
-Theo @eq:hori-keeps, $\varphi$ liên tục và đơn ánh. Nó toàn ánh, nên nó có một ánh xạ ngược, và $\varphi^{-1}$ cũng bảo toàn khoảng cách.
+Theo @eq:hori-keeps, $\varphi$ liên tục và đơn ánh. Nó là toàn ánh, nên nó có một ánh xạ ngược, và $\varphi^{-1}$ cũng bảo toàn khoảng cách.
 
 *Đường trắc địa.* Cố định $p \in M$, và đặt $p' = \varphi(p)$. Chọn $\varepsilon > 0$ sao cho $\exp_p$ và $\exp_{p'}$ là các vi phôi từ các hình cầu bán kính $\varepsilon$ lên các hình cầu chuẩn tắc. Cho $v \in T_pM$ với $|v| < \varepsilon$, và đặt $c(t) = \exp_p(tv)$ với $0 \le t \le 1$. Theo @cor:rgeo-shortest-is-geodesic, $d(c(s), c(t)) = |s - t||v|$ với $s$, $t$ gần nhau. Vậy $\varphi \circ c$ có cùng tính chất đó, và theo @lem:hori-metric-geodesic, nó là một đường trắc địa của $N$ có tốc độ $|v|$. Gọi $A(v) \in T_{p'}N$ là vận tốc của nó tại $0$. Khi đó $|A(v)| = |v|$ và
 $$ \varphi(\exp_p v) = \exp_{p'}(A(v)) \qquad (|v| < \varepsilon) . $$ {#eq:hori-conjugate}
@@ -34,12 +34,12 @@ $$ \varphi(\exp_p v) = \exp_{p'}(A(v)) \qquad (|v| < \varepsilon) . $$ {#eq:hori
 
 *Tích trong.* Cho $v, w \in T_pM$. Theo @eq:hori-conjugate và @eq:hori-keeps, khoảng cách giữa $\exp_p(tv)$ và $\exp_p(tw)$ bằng khoảng cách giữa $\exp_{p'}(tA(v))$ và $\exp_{p'}(tA(w))$, với $t > 0$ nhỏ. Chia cho $t$ và cho $t \to 0$. Bổ đề về hai đường trắc địa ngắn (@lem:hori-two-vectors) cho $|v - w| = |A(v) - A(w)|$. Vì $A$ bảo toàn chuẩn, đẳng thức $|v - w|^2 = |v|^2 - 2\langle v, w\rangle + |w|^2$ cho thấy rằng $\langle A(v), A(w) \rangle = \langle v, w \rangle$.
 
-*Ánh xạ $A$ tuyến tính.* Cho $a, b \in \mathbb{R}$ và $u = av + bw$. Số $|A(u) - aA(v) - bA(w)|^2$ là một tổ hợp của các tích trong của $A(u)$, $A(v)$, $A(w)$. Chúng bằng các tích trong của $u$, $v$, $w$, nên số này là $|u - av - bw|^2 = 0$. Vậy $A$ tuyến tính, và nó đơn ánh. Do đó $\dim M \le \dim N$. Cùng lập luận đó cho $\varphi^{-1}$ cho $\dim N \le \dim M$, nên $A$ là một đẳng cấu.
+*Ánh xạ $A$ tuyến tính.* Cho $a, b \in \mathbb{R}$ và $u = av + bw$. Số $|A(u) - aA(v) - bA(w)|^2$ là một tổ hợp của các tích trong của $A(u)$, $A(v)$, $A(w)$. Chúng bằng các tích trong của $u$, $v$, $w$, nên số này là $|u - av - bw|^2 = 0$. Vậy $A$ tuyến tính, và nó đơn ánh. Do đó $\dim M \le \dim N$. Cùng lập luận đó, áp dụng cho $\varphi^{-1}$, cho $\dim N \le \dim M$, nên $A$ là một đẳng cấu.
 
 *Ánh xạ $\varphi$ trơn.* Theo @eq:hori-conjugate, $\varphi = \exp_{p'} \circ A \circ \exp_p^{-1}$ trên hình cầu $B_\varepsilon(p)$. Đây là một hợp thành của các ánh xạ trơn. Đạo hàm của nó tại $p$ là $A$, một ánh xạ bảo toàn tích trong. Vì $p$ là điểm bất kỳ nên $\varphi$ là một phép đẳng cự địa phương. Nó song ánh, nên nó là một vi phôi.
 :::
 
-Chứng minh dùng hai lần việc $\varphi$ là toàn ánh: cho hai số chiều bằng nhau, và ở cuối cho ánh xạ ngược. Khi không có điều kiện này, ánh xạ $x \mapsto (x, 0)$ từ $\mathbb{R}$ đến $\mathbb{R}^2$ bảo toàn khoảng cách mà không phải là một phép đẳng cự.
+Chứng minh dùng hai lần việc $\varphi$ là toàn ánh: để hai số chiều bằng nhau, và ở cuối để có ánh xạ ngược. Khi không có điều kiện này, ánh xạ $x \mapsto (x, 0)$ từ $\mathbb{R}$ đến $\mathbb{R}^2$ bảo toàn khoảng cách mà không phải là một phép đẳng cự.
 
 ::: pitfall pit:hori-two-isometries (Hai nghĩa của từ “đẳng cự”)
 Một ánh xạ trơn $F$ với $|dF v| = |v|$ bảo toàn độ dài của các đường cong. Nó không nhất thiết bảo toàn khoảng cách. Chẳng hạn, hai điểm đối tâm của đường tròn đơn vị có khoảng cách $\pi$ trên đường tròn và $2$ trong mặt phẳng.
@@ -58,7 +58,7 @@ Nếu $M$ compact và liên thông, thì $\operatorname{Iso}(M)$ là một nhóm
 ::: proof
 Các phép đẳng cự bảo toàn $d$, nên $D(\alpha\varphi\beta, \alpha\psi\beta) = D(\varphi, \psi)$ với $\alpha, \beta \in \operatorname{Iso}(M)$. Vậy $D(\varphi\psi, \varphi_0\psi_0) \le D(\varphi, \varphi_0) + D(\psi, \psi_0)$ và $D(\varphi^{-1}, \psi^{-1}) = D(\psi, \varphi)$. Do đó phép nhân và phép lấy nghịch đảo đều liên tục.
 
-Cho $(\varphi_k)$ là một dãy trong $\operatorname{Iso}(M)$, và lấy $\iota \colon M \to \mathbb{R}^N$ và $\Lambda$ như trong chứng minh của @thm:hori-closed-geodesic. Các ánh xạ $\iota \circ \varphi_k$ bị chặn, và $|\iota(\varphi_k(x)) - \iota(\varphi_k(y))| \le \Lambda \, d(x, y)$. Vậy theo @thm:fsp-ascoli, một dãy con hội tụ đều. Như trong chứng minh đó, có một ánh xạ $\varphi \colon M \to M$ với $D(\varphi_k, \varphi) \to 0$ cho dãy con. Qua giới hạn, $d(\varphi(x), \varphi(y)) = d(x, y)$.
+Cho $(\varphi_k)$ là một dãy trong $\operatorname{Iso}(M)$, và lấy $\iota \colon M \to \mathbb{R}^N$ và $\Lambda$ như trong chứng minh của @thm:hori-closed-geodesic. Các ánh xạ $\iota \circ \varphi_k$ bị chặn, và $|\iota(\varphi_k(x)) - \iota(\varphi_k(y))| \le \Lambda \, d(x, y)$. Vậy theo @thm:fsp-ascoli, một dãy con hội tụ đều. Như trong chứng minh đó, có một ánh xạ $\varphi \colon M \to M$ với $D(\varphi_k, \varphi) \to 0$ đối với dãy con này. Qua giới hạn, $d(\varphi(x), \varphi(y)) = d(x, y)$.
 
 Ánh xạ $\varphi$ là toàn ánh. Cho $y \in M$ và $y = \varphi_k(x_k)$. Khi đó $d(y, \varphi(x_k)) \le D(\varphi_k, \varphi) \to 0$. Tập $\varphi(M)$ compact, nên $y \in \varphi(M)$. Theo @thm:hori-myers-steenrod, $\varphi$ là một phép đẳng cự. Vậy mỗi dãy trong $\operatorname{Iso}(M)$ có một dãy con có giới hạn trong $\operatorname{Iso}(M)$, và không gian mêtric này compact.
 :::
@@ -68,5 +68,5 @@ Chẳng hạn, $\operatorname{Iso}(S^n) = O(n + 1)$. Nhóm của $\mathbb{R}^n$ 
 ::: check chk:hori-myers-steenrod
 1. Cho $\varphi \colon \mathbb{R}^n \to \mathbb{R}^n$ bảo toàn khoảng cách Euclid và là toàn ánh. Định lý nói gì, và từ đó có công thức nào cho $\varphi$?
 2. Cho $M$ compact, và cho $\varphi \colon M \to M$ bảo toàn khoảng cách. Chứng minh rằng $\varphi$ là toàn ánh.
-3. Với $M = \mathbb{R}^n$, bước nào trong chứng minh tính compact bị hỏng?
+3. Với $M = \mathbb{R}^n$, bước nào trong chứng minh tính compact không còn đúng?
 :::

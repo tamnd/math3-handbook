@@ -26,7 +26,7 @@ Cho các đường cong $c_k \colon [a, b] \to X$ hội tụ đến đường co
 Với một phân hoạch, tổng trong @eq:hori-length ứng với $c$ là giới hạn của các tổng ứng với $c_k$, nên nó không quá $\liminf_k L(c_k)$. Lấy supremum theo mọi phân hoạch.
 :::
 
-Độ dài có thể tụt xuống khi qua giới hạn. Các đường răng cưa với $k$ răng có hệ số góc $\pm 1$ trên $[0, 1]$ có độ dài $\sqrt{2}$, và chúng hội tụ đến một đoạn thẳng có độ dài $1$.
+Độ dài có thể giảm khi qua giới hạn. Các đường răng cưa với $k$ răng có hệ số góc $\pm 1$ trên $[0, 1]$ có độ dài $\sqrt{2}$, và chúng hội tụ đến một đoạn thẳng có độ dài $1$.
 
 ::: theorem thm:hori-cohn-vossen (Cohn-Vossen)
 Cho $X$ là một không gian độ dài, đầy đủ với tư cách là không gian mêtric và compact địa phương.
@@ -36,7 +36,7 @@ Cho $X$ là một không gian độ dài, đầy đủ với tư cách là khôn
 :::
 
 ::: proof
-Ta dùng một bước nhiều lần. (*) Cho $d(p, x) > r > 0$ và $\eta > 0$. Khi đó có một $y$ với $d(p, y) = r$ và $d(y, x) < d(p, x) - r + \eta$. Để thấy điều này, lấy một đường cong từ $p$ đến $x$ có độ dài nhỏ hơn $d(p, x) + \eta$. Khoảng cách đến $p$ nhận giá trị $r$ trên đường cong này tại một điểm $y$ nào đó. Phần trước $y$ có độ dài ít nhất là $r$, nên phần còn lại ngắn hơn $d(p, x) - r + \eta$.
+Ta dùng nhiều lần bước sau đây. (*) Cho $d(p, x) > r > 0$ và $\eta > 0$. Khi đó có một $y$ với $d(p, y) = r$ và $d(y, x) < d(p, x) - r + \eta$. Để thấy điều này, lấy một đường cong từ $p$ đến $x$ có độ dài nhỏ hơn $d(p, x) + \eta$. Khoảng cách đến $p$ nhận giá trị $r$ trên đường cong này tại một điểm $y$ nào đó. Phần trước $y$ có độ dài ít nhất là $r$, nên phần còn lại ngắn hơn $d(p, x) - r + \eta$.
 
 *Phần 1.* Cố định $p \in X$. Chỉ cần chứng minh rằng mọi $\bar{B}_r(p)$ đều compact. Gọi $R$ là supremum của các $r > 0$ mà điều này đúng. Vì $X$ compact địa phương nên $R > 0$. Giả sử $R < \infty$.
 
@@ -64,7 +64,7 @@ Cho $M$ là một đa tạp Riemann liên thông, $I$ là một khoảng và $\s
 :::
 
 ::: proof
-Với $\sigma = 0$, ánh xạ $c$ là hằng. Cho $\sigma > 0$ và $t_0 \in I$, và lấy $W \ni c(t_0)$ và $\varepsilon$ từ @lem:rgeo-uniformly-normal. Cho $s < u$ gần $t_0$, với $c([s, u]) \subset W$. Gọi $\gamma \colon [s, u] \to M$ là đường trắc địa ngắn nhất từ $c(s)$ đến $c(u)$. Theo @thm:rgeo-locally-shortest, nó là đường cong ngắn nhất duy nhất giữa hai điểm này trong số các đường cong trơn từng khúc có tốc độ không đổi. Với $s < t < u$, nối các đường trắc địa ngắn nhất từ $c(s)$ đến $c(t)$ và từ $c(t)$ đến $c(u)$. Tổng độ dài là $\sigma(t - s) + \sigma(u - t) = d(c(s), c(u))$. Vậy đường cong này là $\gamma$, sai khác tham số, và $c(t)$ là điểm của $\gamma$ ở khoảng cách $\sigma(t - s)$ đến $c(s)$. Do đó $c(t) = \gamma(t)$. Điều này đúng với mọi $t \in [s, u]$, và $[s, u]$ có thể là một khoảng nhỏ bất kỳ quanh $t_0$ trong $I$.
+Với $\sigma = 0$, ánh xạ $c$ là hằng. Cho $\sigma > 0$ và $t_0 \in I$, và lấy $W \ni c(t_0)$ và $\varepsilon$ từ @lem:rgeo-uniformly-normal. Cho $s < u$ gần $t_0$, với $c([s, u]) \subset W$. Gọi $\gamma \colon [s, u] \to M$ là đường trắc địa ngắn nhất từ $c(s)$ đến $c(u)$. Theo @thm:rgeo-locally-shortest, nó là đường cong ngắn nhất duy nhất giữa hai điểm này trong số các đường cong trơn từng khúc có tốc độ không đổi. Với $s < t < u$, ghép các đường trắc địa ngắn nhất từ $c(s)$ đến $c(t)$ và từ $c(t)$ đến $c(u)$. Tổng độ dài là $\sigma(t - s) + \sigma(u - t) = d(c(s), c(u))$. Vậy đường cong này là $\gamma$, sai khác tham số, và $c(t)$ là điểm của $\gamma$ ở khoảng cách $\sigma(t - s)$ đến $c(s)$. Do đó $c(t) = \gamma(t)$. Điều này đúng với mọi $t \in [s, u]$, và $[s, u]$ có thể là một khoảng nhỏ bất kỳ quanh $t_0$ trong $I$.
 :::
 
 ::: check chk:hori-length-spaces

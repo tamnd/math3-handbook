@@ -36,10 +36,10 @@ Cho $M$ là một đa tạp Riemann liên thông với khoảng cách $d$.
    - (d) Đa tạp $M$ là đầy đủ trắc địa.
 :::
 
-Đây là **định lý Hopf-Rinow**. Nếu (a) đến (d) đúng, thì phần 1 đúng với mỗi điểm $p$. Vậy trên một đa tạp liên thông đầy đủ, một đường trắc địa ngắn nhất nối hai điểm bất kỳ.
+Đây là **định lý Hopf-Rinow**. Nếu (a) đến (d) đúng, thì phần 1 đúng với mỗi điểm $p$. Vậy trên một đa tạp liên thông đầy đủ, hai điểm bất kỳ luôn được nối bởi một đường trắc địa ngắn nhất.
 
 ::: proof
-*Ý tưởng cho phần 1: xuất phát theo hướng của $p'$, và chứng minh rằng tại mỗi thời gian $t$, khoảng cách đến $q$ đã giảm đi $t$.*
+*Ý tưởng cho phần 1: xuất phát theo hướng của $p'$, và chứng minh rằng tại mỗi thời điểm $t$, khoảng cách đến $q$ đã giảm đi $t$.*
 
 Cho $q \ne p$ và $r = d(p, q)$. Lấy $\delta < r$ và $p'$ từ @lem:hori-small-sphere. Khi đó $p' = \exp_p(\delta v)$ với $|v| = 1$. Theo giả thiết, đường trắc địa $\gamma(t) = \exp_p(tv)$ xác định với mọi $t \ge 0$. Đặt
 $$ A = \{ t \in [\delta, r] : d(\gamma(t), q) = r - t \} . $$ {#eq:hori-good-times}
@@ -55,12 +55,12 @@ Gọi $c$ là đường cong đi theo $\gamma$ từ $p$ đến $x$, rồi theo �
 
 *(b) suy ra (c).* Một dãy Cauchy bị chặn. Bao đóng của nó đóng và bị chặn, nên compact theo (b). Vậy dãy này có một dãy con hội tụ, và một dãy Cauchy có một dãy con như vậy thì hội tụ.
 
-*(c) suy ra (d).* Cho $\gamma$ là một đường trắc địa có tốc độ đơn vị trên khoảng lớn nhất của nó, và gọi $b$ là đầu mút phải. Giả sử $b < \infty$, và cho $t_k \to b$ với $t_k < b$. Khi đó $d(\gamma(t_k), \gamma(t_l)) \le |t_k - t_l|$, nên $(\gamma(t_k))$ là một dãy Cauchy. Theo (c), nó có một giới hạn $x$. Lấy $W \ni x$ và $\varepsilon$ từ @lem:rgeo-uniformly-normal. Với $k$ lớn, ta có $y = \gamma(t_k) \in W$ và $b - t_k < \varepsilon$. Vì $\exp_y$ xác định trên hình cầu bán kính $\varepsilon$ trong $T_yM$, đường trắc địa $\gamma$ chạy ít nhất đến thời gian $t_k + \varepsilon > b$. Điều này mâu thuẫn với cách chọn $b$. Với đầu mút trái, dùng $\gamma(-t)$. Một đường trắc địa có tốc độ khác chỉ khác ở phép đổi tham số, và các đường trắc địa hằng xác định với mọi thời gian.
+*(c) suy ra (d).* Cho $\gamma$ là một đường trắc địa có tốc độ đơn vị trên khoảng lớn nhất của nó, và gọi $b$ là đầu mút phải. Giả sử $b < \infty$, và cho $t_k \to b$ với $t_k < b$. Khi đó $d(\gamma(t_k), \gamma(t_l)) \le |t_k - t_l|$, nên $(\gamma(t_k))$ là một dãy Cauchy. Theo (c), nó có một giới hạn $x$. Lấy $W \ni x$ và $\varepsilon$ từ @lem:rgeo-uniformly-normal. Với $k$ lớn, ta có $y = \gamma(t_k) \in W$ và $b - t_k < \varepsilon$. Vì $\exp_y$ xác định trên hình cầu bán kính $\varepsilon$ trong $T_yM$, đường trắc địa $\gamma$ chạy ít nhất đến thời điểm $t_k + \varepsilon > b$. Điều này mâu thuẫn với cách chọn $b$. Với đầu mút trái, dùng $\gamma(-t)$. Một đường trắc địa có tốc độ khác chỉ khác ở phép đổi tham số, và các đường trắc địa hằng xác định với mọi thời gian.
 
 *(d) suy ra (a).* Điều này rõ ràng, vì $M$ khác rỗng.
 :::
 
-Chứng minh của phần 1 chỉ dùng các đường trắc địa từ $p$, và không dùng tính đầy đủ của $d$. Với các mặt, định lý này là @thm:ccs-hopf-rinow, mà G3 đã phát biểu không kèm chứng minh.
+Chứng minh của phần 1 chỉ dùng các đường trắc địa từ $p$, và không dùng tính đầy đủ của $d$. Với các mặt, định lý này là @thm:ccs-hopf-rinow, mà G3 đã phát biểu nhưng không chứng minh.
 
 ## Các hình cầu
 
@@ -73,11 +73,11 @@ Các hình cầu đóng quanh $p$ có bán kính $0.5$, $1$ và $1.5$. (a) Trong
 :::
 
 ::: pitfall pit:hori-converse (Điều mà định lý không nói)
-Một đường trắc địa ngắn nhất không nhất thiết là duy nhất: hai điểm đối tâm của $S^2$ có vô số đường như vậy. Một đường trắc địa xác định với mọi thời gian không nhất thiết là ngắn nhất trong một thời gian dài. Mệnh đề đảo của phần 1 sai với đĩa mở.
+Một đường trắc địa ngắn nhất không nhất thiết là duy nhất: hai điểm đối tâm của $S^2$ có vô số đường như vậy. Một đường trắc địa xác định với mọi thời gian không nhất thiết là ngắn nhất trên một đoạn dài. Mệnh đề đảo của phần 1 sai với đĩa mở.
 :::
 
 ::: check chk:hori-theorem
-1. Chứng minh của phần 1 dùng ở đâu việc $\gamma$ chạy đến thời gian $r$?
-2. Trong mặt phẳng bỏ đi gốc tọa độ, lấy $p = (-1, 0)$ và $q = (1, 0)$. Những thời gian $t \ge 0$ nào thỏa mãn $d(\gamma(t), q) = 2 - t$ với $\gamma(t) = (-1 + t, 0)$?
+1. Chứng minh của phần 1 dùng ở đâu việc $\gamma$ chạy đến thời điểm $r$?
+2. Trong mặt phẳng bỏ đi gốc tọa độ, lấy $p = (-1, 0)$ và $q = (1, 0)$. Những thời điểm $t \ge 0$ nào thỏa mãn $d(\gamma(t), q) = 2 - t$ với $\gamma(t) = (-1 + t, 0)$?
 3. Một đa tạp đầy đủ có hai thành phần có phải là một phản ví dụ cho phần 1 không?
 :::

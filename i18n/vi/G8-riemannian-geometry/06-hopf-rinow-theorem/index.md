@@ -20,7 +20,7 @@ Các Mục 6.1 và 6.2 đưa ra ví dụ và định nghĩa, và Mục 6.3 chứ
 
 Sau chương này, bạn có thể:
 
-- quyết định xem một đa tạp Riemann có đầy đủ hay không;
+- xác định xem một đa tạp Riemann có đầy đủ hay không;
 - chứng minh định lý của Hopf và Rinow từ bổ đề Gauss;
 - tìm một mêtric đầy đủ và một mêtric bị chặn trong mỗi lớp bảo giác;
 - chứng minh định lý cho các không gian độ dài bằng các trung điểm;

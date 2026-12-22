@@ -10,16 +10,16 @@ Cho $M = \mathbb{R}^2 \setminus \{0\}$ với mêtric của mặt phẳng, và ch
 
 Bạn có thể thấy lỗi này theo ba cách.
 
-1. *Đường trắc địa.* Đường trắc địa $\gamma(t) = (-1 + t, 0)$ đi từ $p$ về phía $q$. Nó dừng lại tại thời gian $1$.
+1. *Đường trắc địa.* Đường trắc địa $\gamma(t) = (-1 + t, 0)$ đi từ $p$ về phía $q$. Nó dừng lại tại thời điểm $1$.
 2. *Khoảng cách.* Các điểm $(-\frac1k, 0)$ tạo thành một dãy Cauchy đối với $d$. Dãy này không có giới hạn trong $M$.
 3. *Tập compact.* Tập $\{x \in M : |x| \le 1\}$ đóng trong $M$ và bị chặn. Nó không compact.
 
 Trong cả ba trường hợp, điểm bị thiếu gây ra lỗi. Nhưng một đa tạp tổng quát không có không gian lớn hơn nào bao quanh nó, nên ta cần các điều kiện trên chính $M$. Mục 6.3 chứng minh rằng ba điều kiện này tương đương với nhau.
 
-Các điều kiện này là đủ để có các đường đi ngắn nhất, nhưng chúng không cần thiết. Trong một đĩa mở của mặt phẳng, đoạn thẳng là đường cong ngắn nhất giữa hai điểm bất kỳ. Nhưng đĩa này có cùng ba lỗi đó.
+Các điều kiện này là đủ để có các đường đi ngắn nhất, nhưng chúng không phải là điều kiện cần. Trong một đĩa mở của mặt phẳng, đoạn thẳng là đường cong ngắn nhất giữa hai điểm bất kỳ. Nhưng đĩa này có cùng ba lỗi đó.
 
 ::: check chk:hori-opening
-1. Những cặp điểm nào của $M = \mathbb{R}^2 \setminus \{0\}$ không có đường cong ngắn nhất nào ở giữa?
+1. Giữa những cặp điểm nào của $M = \mathbb{R}^2 \setminus \{0\}$ không có đường cong ngắn nhất?
 2. Bỏ gốc tọa độ khỏi $\mathbb{R}^3$, và cho $p = -q \ne 0$. Có đường cong ngắn nhất không? Khoảng cách $d(p, q)$ bằng bao nhiêu?
 3. Bỏ đĩa đóng $|x| \le 1$ khỏi mặt phẳng. Có phải mỗi cặp điểm đều có một đường cong ngắn nhất không?
 :::

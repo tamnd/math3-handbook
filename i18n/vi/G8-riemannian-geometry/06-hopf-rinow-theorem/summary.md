@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Một đa tạp Riemann là đầy đủ nếu mỗi đường trắc địa xác định với mọi thời gian (@def:hori-complete). Mêtric $(dx^2 + dy^2)/y^{2a}$ trên nửa mặt phẳng đầy đủ khi và chỉ khi $a = 1$ (@ex:hori-powers).
-- Với $M$ liên thông, bốn điều sau tương đương với nhau. Các đường trắc địa từ một điểm xác định với mọi thời gian; các tập đóng và bị chặn là compact; khoảng cách là đầy đủ; $M$ là đầy đủ. Khi đó giữa hai điểm bất kỳ có một đường trắc địa ngắn nhất (@thm:hori-hopf-rinow).
+- Cho $M$ liên thông. Bốn điều sau tương đương: mọi đường trắc địa từ một điểm xác định với mọi thời gian; tập đóng, bị chặn thì compact; khoảng cách đầy đủ; $M$ đầy đủ. Khi đó giữa hai điểm bất kỳ có một đường trắc địa ngắn nhất (@thm:hori-hopf-rinow).
 - Các đa tạp thuần nhất là đầy đủ (@prop:hori-homogeneous). Các đa tạp con đóng (@prop:hori-submanifold) và các phủ (@cor:hori-covering-complete) của một đa tạp đầy đủ cũng đầy đủ. Một phép thử là @prop:hori-divergent.
 - Ánh xạ mũ của một nhóm Lie liên thông compact là toàn ánh (@cor:hori-group-exp).
 - Mỗi mêtric có một nhân tử làm cho nó đầy đủ, và một nhân tử làm cho nó bị chặn (@thm:hori-nomizu-ozeki).

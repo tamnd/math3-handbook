@@ -54,7 +54,7 @@ Cho $M$ là một đa tạp Riemann liên thông compact, và cho $\mathcal{C}$ 
 
 Lấy $\delta$ từ @lem:hori-near-loops, và gọi $\ell$ là infimum của độ dài các vòng kín của $\mathcal{C}$.
 
-*Đường trắc địa gãy khúc.* Cho $c \in \mathcal{C}$. Chọn một phân hoạch sao cho ảnh của mỗi phần $[t_{i-1}, t_i]$ có đường kính nhỏ hơn $\frac{\delta}{2}$. Thay mỗi phần bằng đường trắc địa ngắn nhất giữa hai đầu mút của nó. Vòng kín mới cách $c$ một khoảng nhỏ hơn $\delta$, nên nó nằm trong $\mathcal{C}$. Nó không dài hơn $c$. Vậy $\ell$ hữu hạn, và có các đường trắc địa gãy khúc $c_k \in \mathcal{C}$ có tốc độ không đổi $\ell_k \to \ell$. Theo @lem:hori-near-loops, $\ell \ge \delta > 0$. Ta có thể lấy $\ell_k \le \ell + 1$.
+*Đường trắc địa gấp khúc.* Cho $c \in \mathcal{C}$. Chọn một phân hoạch sao cho ảnh của mỗi phần $[t_{i-1}, t_i]$ có đường kính nhỏ hơn $\frac{\delta}{2}$. Thay mỗi phần bằng đường trắc địa ngắn nhất giữa hai đầu mút của nó. Vòng kín mới cách $c$ một khoảng nhỏ hơn $\delta$, nên nó nằm trong $\mathcal{C}$. Nó không dài hơn $c$. Vậy $\ell$ hữu hạn, và có các đường trắc địa gấp khúc $c_k \in \mathcal{C}$ có tốc độ không đổi $\ell_k \to \ell$. Theo @lem:hori-near-loops, $\ell \ge \delta > 0$. Ta có thể lấy $\ell_k \le \ell + 1$.
 
 *Một giới hạn.* Theo @prop:pou-compact-embedding, có một phép nhúng $\iota \colon M \to \mathbb{R}^N$. Hàm liên tục $|d\iota(v)|$ có một giá trị lớn nhất $\Lambda$ trên các vectơ đơn vị của $M$ compact. Vậy $|\iota(x) - \iota(y)| \le \Lambda \, d(x, y)$, như độ dài của các đường cong cho thấy. Do đó
 $$ |\iota(c_k(s)) - \iota(c_k(t))| \le \Lambda \, d(c_k(s), c_k(t)) \le \Lambda(\ell + 1) |s - t| . $$ {#eq:hori-equicontinuous}
@@ -65,7 +65,7 @@ Theo @lem:hori-near-loops, $c$ đồng luân tự do với $c_k$ khi $k$ lớn, 
 *Không có chỗ gãy.* Mở rộng $c$ ra $\mathbb{R}$ với chu kỳ $1$. Bất đẳng thức cuối cùng vẫn đúng. Cho $s < t$ với $\ell(t - s) < \frac{\delta}{2}$. Ta khẳng định rằng $d(c(s), c(t)) = \ell(t - s)$. Nếu không, thay $c$ trên $[s, t]$ bằng đường trắc địa ngắn nhất từ $c(s)$ đến $c(t)$, và gọi $c'$ là vòng kín mới, từ $s$ đến $s + 1$. Trên $[s, t]$, cả hai vòng kín đều cách $c(s)$ một khoảng nhỏ hơn $\frac{\delta}{2}$, nên $c'$ đồng luân tự do với $c$. Phần của $c$ trên $[t, s + 1]$ có độ dài không quá $\ell(1 - (t - s))$. Vậy $L(c') < \ell(t - s) + \ell(1 - (t - s)) = \ell$, và điều này mâu thuẫn với cách chọn $\ell$. Khẳng định được chứng minh, và theo @lem:hori-metric-geodesic, $c$ là một đường trắc địa trên $\mathbb{R}$. Nó có chu kỳ $1$ và tốc độ $\ell > 0$. Bước này chỉ dùng việc $c$ có tốc độ không đổi và độ dài $\ell$, nên nó đúng với mỗi vòng kín ngắn nhất của $\mathcal{C}$.
 :::
 
-Trong bước cuối, $s$ có thể là thời gian bất kỳ, nên giới hạn cũng không có chỗ gãy tại điểm gốc.
+Trong bước cuối, $s$ có thể là thời điểm bất kỳ, nên giới hạn cũng không có chỗ gãy tại điểm gốc.
 
 ::: example ex:hori-torus-classes (Các xuyến phẳng)
 Một vòng kín trong $\mathbb{R}^2/\mathbb{Z}^2$ nâng được thành một đường cong trong $\mathbb{R}^2$ từ $x$ đến $x + (a, b)$ với $(a, b) \in \mathbb{Z}^2$. Một đồng luân của các vòng kín cũng nâng được, nên $(a, b)$ không thay đổi, và nó xác định lớp. Đường cong có độ dài ít nhất là $\sqrt{a^2 + b^2}$, và dấu bằng xảy ra với đoạn thẳng. Vậy các vòng kín ngắn nhất của lớp $(1, 2)$ là các đoạn thẳng có hướng $(1, 2)$, và độ dài của chúng là $\sqrt5$. Trong @fig:hori-classes có sáu lớp. Qua mỗi điểm đều có một vòng kín như vậy, nên vòng kín ngắn nhất không duy nhất.
@@ -93,6 +93,6 @@ Phần $r \ge 0$ của mặt sừng là mặt tròn xoay trong $\mathbb{R}^3$ c�
 
 ::: check chk:hori-closed
 1. Mặt paraboloid $z = x^2 + y^2$ có một tia từ điểm thấp nhất của nó không?
-2. Với mặt sừng, bước nào trong chứng minh của @thm:hori-closed-geodesic bị hỏng?
+2. Với mặt sừng, bước nào trong chứng minh của @thm:hori-closed-geodesic không còn đúng?
 3. Lớp của các vòng kín hằng trên $S^2$ là lớp duy nhất. Định lý nói gì về các đường trắc địa đóng trên $S^2$?
 :::

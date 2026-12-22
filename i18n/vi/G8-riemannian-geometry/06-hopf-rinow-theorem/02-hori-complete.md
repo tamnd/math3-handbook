@@ -23,7 +23,7 @@ Trên $H = \{(x, y) \in \mathbb{R}^2 : y > 0\}$, lấy $g_a = (dx^2 + dy^2)/y^{2
 
 Với $a = 1$, đây là mặt phẳng hyperbolic, vốn đầy đủ. Cho $a \ne 1$. Phép phản xạ $x \mapsto 2x_0 - x$ là một phép đẳng cự, và nó cố định đường thẳng $x = x_0$. Theo @prop:rgeo-fixed-set, đường thẳng này là một đường trắc địa khi tham số của nó có tốc độ không đổi. Độ dài của nó từ độ cao $y_1$ đến $y_2 > y_1$ là
 $$ \int_{y_1}^{y_2} \frac{dy}{y^a} = \frac{y_2^{1 - a} - y_1^{1 - a}}{1 - a} . $$ {#eq:hori-power-length}
-Nếu $a < 1$, độ dài này có giới hạn hữu hạn khi $y_1 \to 0$. Đường trắc địa có tốc độ đơn vị đi xuống sẽ đến đầu $y = 0$ sau một thời gian hữu hạn và dừng lại ở đó. Nếu $a > 1$, có một giới hạn hữu hạn khi $y_2 \to \infty$, và đường trắc địa đi lên dừng lại sau một thời gian hữu hạn. Trong cả hai trường hợp, $g_a$ không đầy đủ.
+Nếu $a < 1$, độ dài này có giới hạn hữu hạn khi $y_1 \to 0$. Đường trắc địa có tốc độ đơn vị đi xuống sẽ đến biên $y = 0$ sau một thời gian hữu hạn và dừng lại ở đó. Nếu $a > 1$, có một giới hạn hữu hạn khi $y_2 \to \infty$, và đường trắc địa đi lên dừng lại sau một thời gian hữu hạn. Trong cả hai trường hợp, $g_a$ không đầy đủ.
 
 Với $a = 1$, độ dài là $\log(y_2/y_1)$, và cả hai giới hạn đều vô hạn.
 :::
@@ -40,7 +40,7 @@ Mặt phẳng bỏ đi một điểm là một tập con mở của mặt phẳn
 ::: proof
 Với phần 1, giả sử $M = U$ mở trong $N$ và $U \ne N$. Vì $N$ liên thông nên có một điểm $q \in N \setminus U$ nằm trong bao đóng của $U$. Theo @lem:rgeo-uniformly-normal, có một điểm $x \in U$ gần $q$ và một đường trắc địa $c \colon [0, 1] \to N$ từ $x$ đến $q$. Trong $M$, đường trắc địa với vận tốc $c'(0)$ xác định với mọi thời gian. Do tính duy nhất, nó trùng với $c$, nên $c(1) = q \in U$. Đây là một mâu thuẫn.
 
-Với phần 2, gọi $M$ là mặt nón, mở trong một đa tạp liên thông $N \ne M$. Như trước, có một đường trắc địa $c \colon [0, 1] \to N$ từ một điểm của $M$ đến một điểm ngoài $M$. Gọi $t_1$ là thời gian đầu tiên với $q = c(t_1) \notin M$. Trên $[0, t_1)$, đường cong có độ dài hữu hạn, và $|dr(c')| \le |c'|$. Vậy $r(c(t))$ có một giới hạn $r_1 \ge 0$ khi $t \to t_1$. Nếu $r_1 > 0$, thì $c(t)$ nằm mãi trong một tập compact $\{r_1/2 \le r \le 2r_1\}$ của $M$, nên $q \in M$, mâu thuẫn. Vậy $r_1 = 0$.
+Với phần 2, gọi $M$ là mặt nón, mở trong một đa tạp liên thông $N \ne M$. Như trước, có một đường trắc địa $c \colon [0, 1] \to N$ từ một điểm của $M$ đến một điểm ngoài $M$. Gọi $t_1$ là thời điểm đầu tiên với $q = c(t_1) \notin M$. Trên $[0, t_1)$, đường cong có độ dài hữu hạn, và $|dr(c')| \le |c'|$. Vậy $r(c(t))$ có một giới hạn $r_1 \ge 0$ khi $t \to t_1$. Nếu $r_1 > 0$, thì $c(t)$ nằm mãi trong một tập compact $\{r_1/2 \le r \le 2r_1\}$ của $M$, nên $q \in M$, mâu thuẫn. Vậy $r_1 = 0$.
 
 Đường tròn qua $c(t)$ quanh đỉnh có độ dài $2\pi a \, r(c(t)) \to 0$. Vậy khi $t \to t_1$, các vòng kín này nằm trong một bản đồ của $N$ quanh $q$, và độ dài của chúng tiến đến $0$. Phương trình của phép vận chuyển song song trong bản đồ này cho thấy phép vận chuyển quanh các vòng kín tiến đến ánh xạ đồng nhất. Nhưng trên mặt nón, phép vận chuyển quanh mỗi đường tròn là một phép quay góc $2\pi a$, như @fig:lcc-cone cho thấy với $a = \frac{1}{2}$. Phép quay này không phụ thuộc vào $r$, và nó không phải là ánh xạ đồng nhất khi $0 < a < 1$. Đây là một mâu thuẫn.
 :::

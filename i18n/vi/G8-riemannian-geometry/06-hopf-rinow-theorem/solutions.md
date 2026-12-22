@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hori-complete
-1. Với mêtric của mặt phẳng, nó không đầy đủ, vì các tia từ $0$ dừng lại tại thời gian $1$. Với mêtric của $\mathbb{H}^2$, nó đầy đủ, vì $\mathbb{H}^2$ đầy đủ.
+1. Với mêtric của mặt phẳng, nó không đầy đủ, vì các tia từ $0$ dừng lại tại thời điểm $1$. Với mêtric của $\mathbb{H}^2$, nó đầy đủ, vì $\mathbb{H}^2$ đầy đủ.
 2. Chỉ với $a = 1$, và khi đó ta được mặt phẳng bỏ đi gốc tọa độ. Với $a \ne 1$, góc của phép vận chuyển quanh các đường tròn là $2\pi a$. Với $a \notin \mathbb{Z}$, phép vận chuyển này không phải là ánh xạ đồng nhất, nhưng trong một tập con mở của mặt phẳng thì nó là ánh xạ đồng nhất. Với $a = 2, 3, \dots$, ánh xạ $(r, \theta) \mapsto (r, a\theta)$ trong tọa độ cực là một phép đẳng cự địa phương vào mặt phẳng. Theo @thm:rgeo-isometry-rigidity, mỗi phép đẳng cự địa phương khác chỉ khác nó một phép dời hình. Ánh xạ này không đơn ánh.
 3. Không, nếu $\dim M \ge 1$. Nếu phần còn lại đầy đủ, nó sẽ đẳng cự với một tập con mở thực sự của thành phần của $M$ đã chứa điểm đó. Điều này mâu thuẫn với @prop:hori-extension.
 :::
@@ -65,11 +65,11 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:hori-ball
-Không gian $B$ không đầy đủ. (b) Tập $B$ đóng trong $B$ và bị chặn, nhưng nó không compact. (c) Các điểm $(1 - \frac1k) e_1$ tạo thành một dãy Cauchy không có giới hạn trong $B$. (d) Đường trắc địa $t \mapsto te_1$ dừng lại tại thời gian $1$.
+Không gian $B$ không đầy đủ. (b) Tập $B$ đóng trong $B$ và bị chặn, nhưng nó không compact. (c) Các điểm $(1 - \frac1k) e_1$ tạo thành một dãy Cauchy không có giới hạn trong $B$. (d) Đường trắc địa $t \mapsto te_1$ dừng lại tại thời điểm $1$.
 :::
 
 ::: solution exr:hori-closed-subset
-Đồ thị $N$ là một đa tạp liên thông có số chiều $1$, với tham số $x > 0$. Với một đa tạp liên thông có số chiều $1$ không compact, các đường trắc địa có tốc độ đơn vị là các đường cong có độ dài cung làm tham số. Vậy $N$ đầy đủ khi và chỉ khi độ dài của nó vô hạn theo cả hai hướng. Khi $x \to \infty$, độ dài ít nhất là hiệu của các giá trị của $x$. Khi $x \to 0$, hàm $\sin(1/x)$ luân phiên nhận các giá trị $1$ và $-1$ vô số lần, và giữa hai điểm như vậy, độ dài ít nhất là $2$. Vậy $N$ đầy đủ, và đẳng cự với $\mathbb{R}$. Các điểm $(\frac{1}{k\pi}, 0)$ của $N$ hội tụ đến $(0, 0) \notin N$, nên $N$ không đóng.
+Đồ thị $N$ là một đa tạp liên thông có số chiều $1$, với tham số $x > 0$. Với một đa tạp liên thông không compact có số chiều $1$, các đường trắc địa có tốc độ đơn vị là các đường cong có độ dài cung làm tham số. Vậy $N$ đầy đủ khi và chỉ khi độ dài của nó vô hạn theo cả hai hướng. Khi $x \to \infty$, độ dài ít nhất là hiệu của các giá trị của $x$. Khi $x \to 0$, hàm $\sin(1/x)$ luân phiên nhận các giá trị $1$ và $-1$ vô số lần, và giữa hai điểm như vậy, độ dài ít nhất là $2$. Vậy $N$ đầy đủ, và đẳng cự với $\mathbb{R}$. Các điểm $(\frac{1}{k\pi}, 0)$ của $N$ hội tụ đến $(0, 0) \notin N$, nên $N$ không đóng.
 :::
 
 ::: solution exr:hori-lattice
@@ -77,7 +77,7 @@ Như trong @ex:hori-torus-classes, vòng kín ngắn nhất trong lớp của $w
 :::
 
 ::: solution exr:hori-two-planes
-Gọi $h$ là mêtric của $\mathbb{H}^2$ trên mô hình đĩa, vốn vi phôi với $\mathbb{R}^2$. Với $r > 0$, mêtric $r^2 h$ có cùng các đường trắc địa với $h$, sai khác một phép đổi tham số bằng một hằng số, nên nó đầy đủ. Độ cong của nó là $-\frac{1}{r^2}$. Một phép đẳng cự bảo toàn $K$. Vậy không có hai mêtric nào trong số này đẳng cự với nhau, và không mêtric nào đẳng cự với mêtric phẳng.
+Gọi $h$ là mêtric của $\mathbb{H}^2$ trên mô hình đĩa, vốn vi phôi với $\mathbb{R}^2$. Với $r > 0$, mêtric $r^2 h$ có cùng các đường trắc địa với $h$, sai khác một phép đổi tham số với hệ số hằng, nên nó đầy đủ. Độ cong của nó là $-\frac{1}{r^2}$. Một phép đẳng cự bảo toàn $K$. Vậy không có hai mêtric nào trong số này đẳng cự với nhau, và không mêtric nào đẳng cự với mêtric phẳng.
 :::
 
 ::: solution exr:hori-bounded-distance
@@ -85,9 +85,9 @@ Nếu $M$ compact, thì hàm liên tục $d$ trên $M \times M$ bị chặn. N�
 :::
 
 ::: solution exr:hori-divergent
-Cho $M$ đầy đủ. Giả sử $c \colon [0, \infty) \to M$ có độ dài hữu hạn $\ell$. Khi đó $d(c(0), c(t)) \le \ell$ với mọi $t$. Vậy $c$ nằm mãi trong $\bar{B}_\ell(c(0))$, vốn compact, và nó không rời khỏi mọi tập compact.
+Cho $M$ đầy đủ. Giả sử $c \colon [0, \infty) \to M$ có độ dài hữu hạn $\ell$. Khi đó $d(c(0), c(t)) \le \ell$ với mọi $t$. Vậy $c$ nằm mãi trong $\bar{B}_\ell(c(0))$, vốn compact, nên nó không có tính chất rời khỏi mọi tập compact.
 
-Cho $M$ không đầy đủ. Có một đường trắc địa $\gamma$ có tốc độ đơn vị mà khoảng lớn nhất của nó có một đầu mút phải $b < \infty$, và ta có thể giả sử $0$ nằm trong khoảng này. Ta khẳng định rằng $\gamma$ trên $[0, b)$ rời khỏi mọi tập compact. Nếu không, có một tập compact $K$ và các thời gian $t_k \to b$ với $\gamma(t_k) \in K$. Sau khi chuyển sang một dãy con, $\gamma(t_k) \to x \in K$. Như trong bước từ (c) đến (d) của chứng minh của @thm:hori-hopf-rinow, @lem:rgeo-uniformly-normal tại $x$ cho thấy rằng $\gamma$ xác định sau $b$, mâu thuẫn. Vậy $c(t) = \gamma(\frac{bt}{1 + t})$, $t \ge 0$, là một đường cong trơn rời khỏi mọi tập compact, và nó có độ dài $b$.
+Cho $M$ không đầy đủ. Có một đường trắc địa $\gamma$ có tốc độ đơn vị mà khoảng lớn nhất của nó có một đầu mút phải $b < \infty$, và ta có thể giả sử $0$ nằm trong khoảng này. Ta khẳng định rằng $\gamma$ trên $[0, b)$ rời khỏi mọi tập compact. Nếu không, có một tập compact $K$ và các thời điểm $t_k \to b$ với $\gamma(t_k) \in K$. Sau khi chuyển sang một dãy con, $\gamma(t_k) \to x \in K$. Như trong bước từ (c) đến (d) của chứng minh của @thm:hori-hopf-rinow, @lem:rgeo-uniformly-normal tại $x$ cho thấy rằng $\gamma$ xác định sau $b$, mâu thuẫn. Vậy $c(t) = \gamma(\frac{bt}{1 + t})$, $t \ge 0$, là một đường cong trơn rời khỏi mọi tập compact, và nó có độ dài $b$.
 :::
 
 ::: solution exr:hori-product
