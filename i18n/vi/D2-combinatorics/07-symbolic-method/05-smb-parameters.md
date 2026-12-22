@@ -1,7 +1,7 @@
 ---
 title: Tham số
 source: content/D2-combinatorics/07-symbolic-method/05-smb-parameters.md
-source_hash: "677632db"
+source_hash: "47b2f6f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Với $x$ cho các đỉnh và $u$ cho các lá, một cây phẳng là một l�
 $$ P(x, u) = xu + x \frac{P(x, u)}{1 - P(x, u)} , $$ {#eq:smb-narayana-bgf}
 và @exr:smb-narayana-bgf tính các hàng đầu tiên từ phương trình này. Bổ đề vòng của Chương 1 cho một dạng đóng.
 
-::: proposition prop:smb-narayana (Công thức Narayana)
+::: proposition prop:smb-narayana (Công thức Narayana) {lean="none: needs a bijection or Lagrange inversion"}
 Với $n \ge 1$ và $1 \le k \le n$,
 $$ N(n, k) = \frac{1}{n} \binom{n}{k} \binom{n}{k-1} . $$ {#eq:smb-narayana}
 :::
