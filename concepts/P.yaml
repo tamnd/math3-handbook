@@ -3163,3 +3163,99 @@
     vi: [bất đẳng thức Cheeger đối với xích]
   home: P4/04-mixing-first-look/07-mixt-conductance
   prerequisites: [chain-conductance, spectral-gap-chain, rayleigh-quotient]
+- id: renewal-process
+  term:
+    en: renewal process
+    vi: quá trình đổi mới
+  forms:
+    en: [renewal processes]
+    vi: [các quá trình đổi mới]
+  home: P4/07-renewal-theory/02-renw-process
+  prerequisites: [poisson-process, kolmogorov-strong-law]
+- id: renewal-function
+  term:
+    en: renewal function
+    vi: hàm đổi mới
+  forms:
+    en: [renewal functions]
+    vi: [các hàm đổi mới]
+  home: P4/07-renewal-theory/02-renw-process
+  prerequisites: [renewal-process]
+- id: elementary-renewal-theorem
+  term:
+    en: elementary renewal theorem
+    vi: định lí đổi mới sơ cấp
+  home: P4/07-renewal-theory/03-renw-elementary
+  prerequisites: [renewal-function, stopping-time]
+- id: renewal-equation
+  term:
+    en: renewal equation
+    vi: phương trình đổi mới
+  forms:
+    en: [renewal equations]
+    vi: [các phương trình đổi mới]
+  home: P4/07-renewal-theory/03-renw-elementary
+  prerequisites: [renewal-function]
+- id: blackwell-renewal-theorem
+  term:
+    en: Blackwell's renewal theorem
+    vi: định lí đổi mới Blackwell
+  forms:
+    en: [Blackwell renewal theorem]
+    vi: [định lí Blackwell về đổi mới]
+  home: P4/07-renewal-theory/04-renw-key
+  prerequisites: [renewal-function, positive-recurrent-state]
+- id: directly-riemann-integrable
+  term:
+    en: directly Riemann integrable
+    vi: khả tích Riemann trực tiếp
+  forms:
+    en: [direct Riemann integrability]
+    vi: [tính khả tích Riemann trực tiếp]
+  home: P4/07-renewal-theory/04-renw-key
+  prerequisites: [riemann-integral]
+- id: key-renewal-theorem
+  term:
+    en: key renewal theorem
+    vi: định lí đổi mới then chốt
+  home: P4/07-renewal-theory/04-renw-key
+  prerequisites: [renewal-equation, blackwell-renewal-theorem, directly-riemann-integrable]
+- id: renewal-reward-theorem
+  term:
+    en: renewal reward theorem
+    vi: định lí đổi mới có thưởng
+  home: P4/07-renewal-theory/06-renw-reward
+  prerequisites: [elementary-renewal-theorem]
+- id: regenerative-process
+  term:
+    en: regenerative process
+    vi: quá trình tái sinh
+  forms:
+    en: [regenerative processes]
+    vi: [các quá trình tái sinh]
+  home: P4/07-renewal-theory/06-renw-reward
+  prerequisites: [renewal-process]
+- id: littles-law
+  term:
+    en: Little's law
+    vi: định luật Little
+  forms:
+    en: [Little's formula]
+    vi: [công thức Little]
+  home: P4/07-renewal-theory/07-renw-queues
+  prerequisites: [renewal-reward-theorem]
+- id: mg1-queue
+  term:
+    en: M/G/1 queue
+    vi: hàng đợi M/G/1
+  forms:
+    en: [M/G/1 queues]
+    vi: [các hàng đợi M/G/1]
+  home: P4/07-renewal-theory/07-renw-queues
+  prerequisites: [poisson-process, stationary-distribution]
+- id: markov-chain-clt
+  term:
+    en: central limit theorem for Markov chains
+    vi: định lí giới hạn trung tâm cho xích Markov
+  home: P4/07-renewal-theory/08-renw-chain-clt
+  prerequisites: [positive-recurrent-state, standardized-sum]
