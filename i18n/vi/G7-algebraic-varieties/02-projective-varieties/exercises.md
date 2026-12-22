@@ -101,3 +101,10 @@ example {k : Type*} [Field k] (f g : k[X]) :
   sorry
 ```
 :::
+
+## Cùng trao đổi
+
+- Giải thích cho một người bạn hai đường thẳng song song gặp nhau như thế nào trong mặt phẳng xạ ảnh.
+- Thảo luận: một elip, một parabol và một hypebol là cùng một đường conic trong $\mathbb{P}^2$, sai khác các tọa độ. Ta mất gì, và ta được gì?
+- Dạy lại ý chính: vì sao ta cần các phương trình thuần nhất?
+- Dự án: vẽ một đường cong bậc ba trong ba mảnh afin của $\mathbb{P}^2$, và để một người đọc khác tìm các điểm thuộc về nhau.

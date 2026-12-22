@@ -34,7 +34,7 @@ Cho $\varphi : X \to Y$ là một cấu xạ trội của các đa tạp tựa x
 Ta gọi đó là **định lý về số chiều của thớ**. Phần 1 đếm các phương trình. Một điểm của một đa tạp có số chiều $s$ được cho bởi $s$ phương trình gần điểm này, và các kéo lùi của chúng là $s$ phương trình cho thớ. Trong phần 2, $X$ trở thành một tích với một không gian afin trên một tập mở, sai khác một cấu xạ hữu hạn.
 
 ::: proof
-Đồng cấu $\varphi^* : k(Y) \to k(X)$ là đơn ánh, nên $s \le r$ theo @thm:vdim-trdeg.
+Đồng cấu $\varphi^* : k(Y) \to k(X)$ là đơn ánh (@thm:mrat-function-fields), nên $s \le r$ theo @thm:vdim-trdeg.
 
 *Phần 1.* Thay $Y$ bằng một lân cận mở afin của $q$ và $X$ bằng nghịch ảnh của nó. Các số chiều không thay đổi. Theo chuẩn hóa Noether có một cấu xạ hữu hạn toàn ánh $(g_1, \dots, g_s) : Y \to \mathbb{A}^s$. Các không điểm chung trong $Y$ của các hàm $g_i - g_i(q)$ là hữu hạn điểm $q = q_1, q_2, \dots, q_t$. Vậy các không điểm chung trong $X$ của $s$ hàm $\varphi^*(g_i - g_i(q))$ lập thành hợp rời của các tập đóng $\varphi^{-1}(q_1), \dots, \varphi^{-1}(q_t)$. Do đó một thành phần của $\varphi^{-1}(q)$ là một thành phần của tập không điểm của $s$ hàm trên $X$. Theo @cor:vdim-many-equations số chiều của nó ít nhất là $r - s$.
 
@@ -73,7 +73,7 @@ Mỗi thành phần của tập đóng $\varphi^{-1}(Y' \setminus V)$ có ảnh 
 Cho $\varphi : X \to Y$ là một cấu xạ của các đa tạp tựa xạ ảnh. Với $p \in X$ cho $e(p)$ là số chiều lớn nhất của một thành phần của thớ $\varphi^{-1}(\varphi(p))$ chứa $p$. Cho $m \ge 0$.
 
 1. Tập $\{ p \in X : e(p) \ge m \}$ là đóng trong $X$.
-2. Nếu $\varphi$ chuyển các tập đóng thành các tập đóng, chẳng hạn nếu $X$ là xạ ảnh, thì tập $\{ q \in Y : \dim \varphi^{-1}(q) \ge m \}$ là đóng trong $Y$.
+2. Nếu $\varphi$ chuyển các tập đóng thành các tập đóng, chẳng hạn nếu $X$ là xạ ảnh (@cor:mrat-image), thì tập $\{ q \in Y : \dim \varphi^{-1}(q) \ge m \}$ là đóng trong $Y$.
 :::
 
 Chứng minh là @exr:vdim-semicontinuous. Với ánh xạ $(x, y) \mapsto (x, xy)$ ta có $e(p) = 1$ trên đường thẳng $x = 0$ và $e(p) = 0$ bên ngoài, nên có thể thấy phần 1 trong @fig:vdim-fibres. Phần 2 không đúng cho ánh xạ này với $m = 0$, vì ảnh của nó không đóng.
