@@ -14,7 +14,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\operatorname{Ham}(r, q)$ | the Hamming code of redundancy $r$ over $\mathbb{F}_q$ | @sec:hgol-hamming |
-| $\widehat{C}$, $\widehat{d}$ | the extended code of $C$ and its minimum distance | @sec:hgol-modify |
+| $\widehat{C}$ | the extended code of $C$ | @sec:hgol-modify |
 | $\mathcal{G}_{24}$, $\mathcal{G}_{23}$ | the extended and the binary Golay code | @sec:hgol-golay |
 | $B$ | the bordered circulant of $\mathcal{G}_{24}$ | @sec:hgol-golay |
 | $\mathcal{G}_{12}$, $\mathcal{G}_{11}$ | the extended and the ternary Golay code | @sec:hgol-ternary |
