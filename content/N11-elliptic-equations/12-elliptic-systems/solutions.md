@@ -177,7 +177,7 @@ The form $|w|_a^2 = a w \cdot w$ is the square of a norm. So $|\nabla v|_a \le \
 :::
 
 ::: solution exr:esy-harmonic-map
-*Part 1.* For small $|t|$ we have $|u + t\varphi|^2 = 1 + 2t \, u \cdot \varphi + t^2 |\varphi|^2 \ge \frac14$, and $u_t$ is a smooth function of $u$, $\varphi$ and $t$. So $\nabla u_t$ is a polynomial of degree $2$ in $t$ divided by powers of $|u + t\varphi|$, with coefficients that are at most $C (1 + |\nabla u|)$. We can take the derivative under the integral. At $t = 0$ the derivative of $u_t$ is $\psi = \varphi - (u \cdot \varphi) u$, so the derivative of $|\nabla u_t|^2$ is $2 \, \nabla u : \nabla \psi$. From $|u|^2 = 1$ we have $\sum_\alpha u^\alpha \nabla u^\alpha = 0$, and therefore
+*Part 1.* For small $|t|$ we have $|u + t\varphi|^2 = 1 + 2t \, u \cdot \varphi + t^2 |\varphi|^2 \ge \frac14$, and $u_t$ is a smooth function of $u$, $\varphi$ and $t$. So $\nabla u_t$ is a polynomial of degree $3$ in $t$ divided by powers of $|u + t\varphi|$, with coefficients that are at most $C (1 + |\nabla u|)$. We can take the derivative under the integral. At $t = 0$ the derivative of $u_t$ is $\psi = \varphi - (u \cdot \varphi) u$, so the derivative of $|\nabla u_t|^2$ is $2 \, \nabla u : \nabla \psi$. From $|u|^2 = 1$ we have $\sum_\alpha u^\alpha \nabla u^\alpha = 0$, and therefore
 $$ \nabla u : \nabla \big( (u \cdot \varphi) u \big) = (u \cdot \varphi) |\nabla u|^2 + \sum_\alpha u^\alpha \, \nabla u^\alpha \cdot \nabla (u \cdot \varphi) = |\nabla u|^2 \, u \cdot \varphi . $$
 So $\int \nabla u : \nabla \psi \, dx = 0$ is @eq:esy-harmonic-map.
 
@@ -189,7 +189,7 @@ So $\int \nabla u : \nabla \psi \, dx = 0$ is @eq:esy-harmonic-map.
 ::: solution exr:esy-degiorgi
 *Part 1.* As in @eq:esy-dg-gradient $B : \nabla u = c \, r^{-\gamma}$ with $c = p (n - \gamma) + q (1 - \gamma)$. The flux has $a = 1 + cp$ and $b = cq - \gamma$. By @eq:esy-dg-divergence the divergence is $0$ if and only if
 $$ \big( p (n - \gamma) + q (1 - \gamma) \big) \, \big( (n - 1 - \gamma) q - \gamma p \big) = \gamma (n - \gamma) . $$
-For $\gamma < \frac n2$ the energy is finite, and the point $0$ is passed as in the proof of @thm:esy-de-giorgi. For $\gamma = 1$ this is @eq:esy-gm-condition.
+For $\gamma < \frac n2$ the energy is finite, and the point $0$ is treated as in the proof of @thm:esy-de-giorgi. For $\gamma = 1$ this is @eq:esy-gm-condition.
 
 *Part 2.* For this $B$ both factors are $K (n - 1)(n - 2\gamma)$. So
 $$ K^2 = \frac{\gamma (n - \gamma)}{(n - 1)^2 (n - 2\gamma)^2} . $$
