@@ -1,7 +1,7 @@
 ---
 title: "Ngược thời gian"
 source: content/N9-partial-differential-equations/08-energy-methods/07-pne-backward.md
-source_hash: "32f11cde"
+source_hash: "4c44d80a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bạn tìm thấy một vật có nhiệt độ $0$ ở mọi nơi. Bề mặt c
 Một bài toán tiến hóa có **tính duy nhất ngược thời gian** nếu hai nghiệm bất kỳ của nó trên $[0, T]$ trùng nhau tại thời điểm $T$ thì trùng nhau tại mọi thời điểm $0 \le t \le T$.
 :::
 
-::: theorem thm:pne-backward (Tính duy nhất ngược thời gian cho nhiệt)
+::: theorem thm:pne-backward (Tính duy nhất ngược thời gian cho nhiệt) {lean="none: needs the log-convexity of the L2 norm along the heat flow on a bounded domain with the Green identity, which Mathlib does not have"}
 Cho $U$ bị chặn với biên trơn, cho $T > 0$, và cho $u_1$ và $u_2$ thuộc lớp $C^2$ trên $\bar U \times [0, T]$. Giả sử $\partial_t u_1 - \Delta u_1 = \partial_t u_2 - \Delta u_2$ trong $U \times [0, T]$ và $u_1 = u_2$ trên $\partial U \times [0, T]$. Nếu $u_1 = u_2$ tại $t = T$ thì $u_1 = u_2$ trên $\bar U \times [0, T]$.
 :::
 

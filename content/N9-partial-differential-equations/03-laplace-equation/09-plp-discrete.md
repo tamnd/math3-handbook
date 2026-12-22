@@ -20,7 +20,7 @@ The five-point equations for $-\Delta u = f$ on $Q$, $u = g$ on $\partial Q$, ar
 $$ -\Delta_h U = f \ \text{ at the interior points} , \qquad U = g \ \text{ at the boundary points} . $$ {#eq:plp-five-point}
 They are $(N - 1)^2$ linear equations for $(N - 1)^2$ unknowns. If $f = 0$ and $g = 0$, the lemma for $U$ and $-U$ gives $U = 0$. A square linear system whose homogeneous system has only the solution $0$ has exactly one solution for all data. On the grid, uniqueness gives existence at once.
 
-::: proposition prop:plp-five-point (The error of the five-point equations)
+::: proposition prop:plp-five-point (The error of the five-point equations) {lean="none: needs the discrete maximum principle with a comparison function and Taylor bounds for the five-point stencil, a long computation not done here"}
 Let $u$ be of class $C^4$ on an open set that contains $\bar Q$, let $-\Delta u = f$ on $Q$, and let $U$ be the solution of @eq:plp-five-point with $g = u$. Let $|u_{xxxx}| \le M$ and $|u_{yyyy}| \le M$ on $\bar Q$. Then at all interior and boundary points
 $$ |U - u| \le \frac{M h^2}{48} . $$ {#eq:plp-five-point-error}
 :::
@@ -79,7 +79,7 @@ func Sweep(u Grid, f func(x, y float64) float64, omega float64) float64 {
 }
 ```
 
-::: proposition prop:plp-relax (Relaxation converges)
+::: proposition prop:plp-relax (Relaxation converges) {lean="none: Mathlib has no convergence of the Jacobi or Gauss-Seidel relaxation for the discrete Laplacian"}
 For each $\omega$ with $0 < \omega < 2$ and each start, the values of @alg:plp-relax without the stopping rule converge to the solution of @eq:plp-five-point.
 :::
 

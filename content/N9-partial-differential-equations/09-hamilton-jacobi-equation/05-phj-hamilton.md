@@ -16,7 +16,7 @@ In the problem @eq:phj-cauchy, $H$ does not depend on $x$. So $p$ is constant al
 $$ x = X(\xi, t) = \xi + tDH(\nabla g(\xi)) , \qquad u = g(\xi) + t \big( p \cdot DH(p) - H(p) \big) . $$ {#eq:phj-lines}
 So the characteristics are straight lines. They carry the slope unchanged, and the value changes at a constant rate.
 
-::: proposition prop:phj-smooth (The smooth solution)
+::: proposition prop:phj-smooth (The smooth solution) {lean="none: needs the method of characteristics for the Hamilton-Jacobi equation, which Mathlib does not have"}
 Let $H, g \in C^2(\mathbb{R}^n)$, let $V = DH \circ \nabla g$, and suppose that $\lVert DV(\xi) \rVert \le M$ for all $\xi \in \mathbb{R}^n$, with $M > 0$. Then @eq:phj-cauchy has exactly one solution of class $C^2$ on $\mathbb{R}^n \times [0, \frac1M)$. It is given by @eq:phj-lines.
 :::
 

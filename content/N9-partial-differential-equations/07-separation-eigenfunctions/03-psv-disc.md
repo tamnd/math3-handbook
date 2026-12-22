@@ -16,7 +16,7 @@ For $\lambda > 0$ and $x = \sqrt\lambda \, r$ this is Bessel's equation of order
 The Bessel functions $J_0$, $J_1$ and $J_2$ on $[0, 12]$ with their zeros. The first zeros are $j_{0,1} = 2.40483$, $j_{1,1} = 3.83171$ and $j_{2,1} = 5.13562$.
 :::
 
-::: theorem thm:psv-disc (Eigenfunctions of the disc)
+::: theorem thm:psv-disc (Eigenfunctions of the disc) {lean="none: Mathlib has no Bessel functions and no zeros of them"}
 1. For each integer $m \ge 0$ the functions $R_{m,k}(r) = J_m(j_{m,k} r)$, $k \ge 1$, are orthogonal and complete in the space $H$ of the functions $f$ on $(0, 1)$ with $\int_0^1 f^2 \, r \, dr < \infty$ and the inner product $\int_0^1 f g \, r \, dr$. Moreover
 $$ \int_0^1 J_m(j_{m,k} r)^2 \, r \, dr = \tfrac12 J_{m+1}(j_{m,k})^2 . $$ {#eq:psv-bessel-norm}
 2. The functions $J_m(j_{m,k} r) \cos m\theta$ for $m \ge 0$ and $J_m(j_{m,k} r) \sin m\theta$ for $m \ge 1$, with $k \ge 1$, are orthogonal and complete in $L^2(B)$.
