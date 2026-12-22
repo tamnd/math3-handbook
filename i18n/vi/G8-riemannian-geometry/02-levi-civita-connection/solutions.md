@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:lcc-curves
 1. Ta có $D_t s = -(\sin t) u + (\cos t) v$, tức là đạo hàm thông thường trong $E_p$. Các lát cắt song song là các lát cắt hằng.
-2. Vectơ quay một góc $-2\pi\cos\varphi$ sau một vòng. Với $0 < \varphi < \pi$, góc này chỉ là một bội của $2\pi$ nếu $\varphi = 90^\circ$. Sau hai vòng, điều kiện là $2\cos\varphi \in \mathbb{Z}$, nên $\varphi = 60^\circ$, $90^\circ$ hoặc $120^\circ$.
+2. Vectơ quay một góc $-2\pi\cos\varphi$ sau một vòng. Với $0 < \varphi < \pi$, góc này là một bội của $2\pi$ chỉ khi $\varphi = 90^\circ$. Sau hai vòng, điều kiện là $2\cos\varphi \in \mathbb{Z}$, nên $\varphi = 60^\circ$, $90^\circ$ hoặc $120^\circ$.
 3. Phương trình $\dot{y} = -\alpha(c') y$ cho $P_c = e^{-\int_c \alpha}$.
 :::
 
@@ -119,12 +119,12 @@ Theo @prop:lcc-affine, $A(X, Y) = \nabla'_X Y - \nabla_X Y$ là một tensor. Ha
 
 ::: solution exr:lcc-parallel-sections
 1. Cố định $p$. Một lát cắt song song $s$ thỏa mãn $s(c(1)) = P_c \, s(p)$ với mỗi đường cong $c$ xuất phát từ $p$. Vậy $s \mapsto s(p)$ là một ánh xạ tuyến tính đơn ánh $\mathcal{P} \to E_p$.
-2. Nếu $\nabla$ phẳng, thì $E$ cùng với liên thông của nó là $M \times \mathbb{R}^r$ theo @thm:lcc-flat-bundles, vì nhóm cơ bản tầm thường. Các lát cắt hằng cho $\dim \mathcal{P} = r$. Ngược lại, cho $s_1, \dots, s_r$ là một cơ sở của $\mathcal{P}$. Theo phần 1, các giá trị của chúng độc lập tại mỗi điểm. Vậy chúng là một khung song song, và $\nabla$ phẳng theo @thm:lcc-flat.
+2. Nếu $\nabla$ phẳng, thì $E$ cùng với liên thông của nó là $M \times \mathbb{R}^r$ theo @thm:lcc-flat-bundles, vì nhóm cơ bản tầm thường. Các lát cắt hằng cho $\dim \mathcal{P} = r$. Ngược lại, cho $s_1, \dots, s_r$ là một cơ sở của $\mathcal{P}$. Theo phần 1, các giá trị của chúng độc lập tuyến tính tại mỗi điểm. Vậy chúng là một khung song song, và $\nabla$ phẳng theo @thm:lcc-flat.
 3. Dải Möbius với $\rho(1) = -1$. Một lát cắt song song sẽ phải có $s(p) = -s(p)$.
 :::
 
 ::: solution exr:lcc-line-bundle
-1. Theo @exr:lcc-parallel-sections, có một lát cắt song song khác $0$. Nó không có không điểm, vì $P_c$ là một đẳng cấu. Một lát cắt không triệt tiêu ở đâu là một khung của phân thớ đường.
+1. Theo @exr:lcc-parallel-sections, có một lát cắt song song khác $0$. Nó không triệt tiêu tại điểm nào, vì $P_c$ là một đẳng cấu. Một lát cắt như vậy là một khung của phân thớ đường.
 2. Độ cong $\Omega$ của một liên thông mêtric trên một phân thớ đường là thuần ảo. Vậy $\Omega = i \, d\beta$ với $1$-dạng thực $\beta = \operatorname{Im} \alpha$. Liên thông $\nabla' = \nabla - i\beta$ là liên thông mêtric, và theo @eq:lcc-structure, độ cong của nó là $\Omega - i \, d\beta = 0$. Áp dụng phần 1.
 :::
 
@@ -133,7 +133,7 @@ Dùng các tọa độ $(\sigma, \tau)$ trên mặt phẳng của hình vuông, 
 $$ \Omega(\partial_\sigma, \partial_\tau) = -\partial_\tau \big( \omega(\partial_\sigma) \big) , \qquad \omega(\partial_\sigma)(\sigma, \tau) = -\int_0^\tau \Omega(\partial_\sigma, \partial_\tau)(\sigma, \tau') \, d\tau' . $$
 Vậy trên cạnh $\tau = t$, ta có $\omega(\partial_\sigma) = -t \, \Omega_p(X, Y)$, sai khác các số hạng cấp hai. Trong khung này, phép vận chuyển dọc theo hai cạnh đầu và dọc theo cạnh cuối là ánh xạ đồng nhất. Trên cạnh thứ ba, đường cong có vận tốc $-\partial_\sigma$, nên $\dot{y} = \omega(\partial_\sigma) y$ trong thời gian $s$. Điều này cho $y \mapsto y - st \, \Omega_p(X, Y) y$, sai khác các số hạng cấp ba.
 
-Chiều ngược lại cho ánh xạ nghịch đảo, $1 + st \, R(X, Y)$ đến cấp ba. Với chiều thứ nhất, trên mặt cầu với $X = \partial_\varphi$ và $Y = \partial_\theta$, @eq:lcc-sphere-curvature cho $e_1 \mapsto e_1 + st \sin\varphi \, e_2$. Đó là phép quay của @fig:lcc-loop.
+Chiều ngược lại cho ánh xạ nghịch đảo, $1 + st \, R(X, Y)$, sai khác các số hạng cấp ba. Với chiều thứ nhất, trên mặt cầu với $X = \partial_\varphi$ và $Y = \partial_\theta$, @eq:lcc-sphere-curvature cho $e_1 \mapsto e_1 + st \sin\varphi \, e_2$. Đó là phép quay của @fig:lcc-loop.
 :::
 
 ::: solution exr:lcc-lie-group

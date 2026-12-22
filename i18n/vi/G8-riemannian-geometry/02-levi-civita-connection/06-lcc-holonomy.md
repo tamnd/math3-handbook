@@ -38,7 +38,7 @@ Gọi $\mathcal{C}_p$ là tập hợp các đường cong trơn từng khúc tro
 
 Đây là một nhóm, vì $P_{c_1} P_c$ ứng với đường đi theo $c$ rồi theo $c_1$, và $P_c^{-1}$ ứng với đường cong ngược. Một đường cong $c$ từ $p$ đến $q$ cho $\operatorname{Hol}_q(\nabla) = P_c \operatorname{Hol}_p(\nabla) P_c^{-1}$. Với một liên thông mêtric, nhóm này gồm các ánh xạ trực giao hoặc unita. Trên mặt cầu, @eq:lcc-latitude-angle nhận mọi giá trị giữa $0$ và $2\pi$, nên nhóm holonomy tại mỗi điểm là toàn bộ nhóm quay $\mathrm{SO}(2)$.
 
-Định lý của Ambrose và Singer [@ambrosesinger1953] tính nhóm này từ độ cong. Với $M$ đơn liên, đó là một nhóm Lie có đại số Lie sinh bởi các ánh xạ $P_c^{-1} R(u, v) P_c$, với mọi đường cong $c$ xuất phát từ $p$ (@exr:lcc-ambrose-singer).
+Định lý của Ambrose và Singer [@ambrosesinger1953] tính nhóm này từ độ cong. Với $M$ đơn liên, đó là một nhóm Lie có đại số Lie là không gian vectơ sinh bởi các ánh xạ $P_c^{-1} R(u, v) P_c$, với mọi đường cong $c$ xuất phát từ $p$ (@exr:lcc-ambrose-singer).
 
 ## Các phân thớ phẳng và nhóm cơ bản
 
@@ -59,7 +59,7 @@ Phép vận chuyển cần một đường cong trơn từng khúc. Mỗi đư�
 Cho $M$ là một đa tạp liên thông và $p \in M$.
 
 1. Thương $E_\rho$ là một phân thớ vectơ trên $M$, và liên thông tầm thường của $\tilde{M} \times \mathbb{R}^r$ cho một liên thông phẳng trên nó.
-2. Cho $\nabla$ là một liên thông phẳng trên $E$. Khi đó $\rho([c]) = P_c^{-1}$ xác định một đồng cấu $\pi_1(M, p) \to \mathrm{GL}(E_p)$. Một cơ sở của $E_p$ biến nó thành một đồng cấu đến $\mathrm{GL}(r)$, và có một đẳng cấu $E_\rho \to E$ biến liên thông của $E_\rho$ thành $\nabla$.
+2. Cho $\nabla$ là một liên thông phẳng trên $E$. Khi đó $\rho([c]) = P_c^{-1}$ xác định một đồng cấu $\pi_1(M, p) \to \mathrm{GL}(E_p)$. Một cơ sở của $E_p$ biến nó thành một đồng cấu vào $\mathrm{GL}(r)$, và có một đẳng cấu $E_\rho \to E$ biến liên thông của $E_\rho$ thành $\nabla$.
 3. Hai phân thớ $E_\rho$ và $E_\sigma$ đẳng cấu như các phân thớ có liên thông khi và chỉ khi $\sigma = h \rho h^{-1}$ với một $h \in \mathrm{GL}(r)$ nào đó.
 :::
 

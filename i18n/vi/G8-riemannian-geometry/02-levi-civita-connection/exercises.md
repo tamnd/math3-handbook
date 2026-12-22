@@ -37,7 +37,7 @@ Trong các tọa độ chiếu nổi, mêtric tròn là $4(dx^2 + dy^2)/(1 + x^2
 Cho $p$ là một điểm tới hạn của $f$.
 
 1. Chứng minh rằng $\operatorname{Hess} f$ tại $p$ là cùng một dạng song tuyến tính với mọi mêtric Riemann trên $M$.
-2. Cho một hàm trên $\mathbb{R}$ và hai mêtric mà các dạng Hesse tương ứng tại một điểm không tới hạn có dấu khác nhau.
+2. Cho ví dụ một hàm trên $\mathbb{R}$ và hai mêtric mà các dạng Hesse tương ứng tại một điểm không tới hạn có dấu khác nhau.
 :::
 
 ::: exercise exr:lcc-product {level=2}
@@ -94,7 +94,7 @@ Cho $G$ là một nhóm Lie với một mêtric song bất biến. Với một h
 ::: exercise exr:lcc-weyl {level=4 source=weyl1918}
 Các liên thông của Weyl [@weyl1918]. Cho $\varphi$ là một $1$-dạng trên $(M, g)$.
 
-1. Chứng minh rằng có đúng một liên thông $\nabla^\varphi$ không có độ xoắn và với $\nabla^\varphi_X g = -2\varphi(X) \, g$. Tính $\nabla^\varphi_X Y - \nabla_X Y$.
+1. Chứng minh rằng có đúng một liên thông $\nabla^\varphi$ không có độ xoắn và thỏa mãn $\nabla^\varphi_X g = -2\varphi(X) \, g$. Tính $\nabla^\varphi_X Y - \nabla_X Y$.
 2. Chứng minh rằng phép vận chuyển của $\nabla^\varphi$ bảo toàn góc. Dọc theo một đường cong $c$, độ dài thay đổi theo hệ số nào? Ngược lại, cho $\nabla'$ là một liên thông không có độ xoắn mà phép vận chuyển của nó dọc theo mỗi đường cong nhân $g$ với một hệ số. Chứng minh rằng $\nabla' = \nabla^\varphi$ với đúng một $\varphi$.
 3. Với cùng liên thông đó và mêtric $e^{2u} g$, $1$-dạng tương ứng là gì? Chứng minh rằng $d\varphi$ không đổi.
 4. Chứng minh rằng $d\varphi = 0$ khi và chỉ khi, gần mỗi điểm, $\nabla^\varphi$ là liên thông Levi-Civita của một mêtric $e^{2u} g$.

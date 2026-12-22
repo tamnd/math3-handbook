@@ -20,7 +20,7 @@ Khi không có không gian bên ngoài, bạn có thể thử lấy đạo hàm 
 
 Phép tính tổng quát cho thấy lý do. Gọi $x$ và $y$ là hai bản đồ, và gọi $X = X^i \partial_i$ là biểu thức của trường trong bản đồ $x$. Ở đây $\partial_i$ là cách viết gọn của $\partial/\partial x^i$. Một chỉ số lặp lại, một lần ở trên và một lần ở dưới, được lấy tổng, và quy ước này áp dụng cho phần còn lại của cuốn sách. Trong bản đồ $y$, các thành phần là $\tilde{X}^a = \frac{\partial y^a}{\partial x^i} X^i$. Các đạo hàm của chúng là
 $$ \frac{\partial \tilde{X}^a}{\partial x^j} = \frac{\partial y^a}{\partial x^i} \, \frac{\partial X^i}{\partial x^j} + \frac{\partial^2 y^a}{\partial x^j \, \partial x^i} \, X^i . $$ {#eq:lcc-second-derivatives}
-Số hạng thứ nhất là quy tắc cho một vectơ. Số hạng thứ hai có mặt ngay khi hai bản đồ không liên hệ với nhau bởi một ánh xạ afin. Một đạo hàm không phụ thuộc vào bản đồ cần một số hạng hiệu chỉnh.
+Số hạng thứ nhất là quy tắc cho một vectơ. Số hạng thứ hai có mặt ngay khi hai bản đồ không liên hệ với nhau bởi một ánh xạ afin. Muốn có một đạo hàm không phụ thuộc vào bản đồ, ta cần thêm một số hạng hiệu chỉnh.
 
 ## Một đạo hàm phải tuân theo những quy tắc nào?
 
@@ -31,7 +31,7 @@ Vì thế, với đạo hàm $\nabla_X Y$ của $Y$ dọc theo $X$, ta đòi h�
 1. tại $p$, nó chỉ phụ thuộc vào $X$ qua vectơ $X_p$, và tuyến tính theo vectơ đó;
 2. nó tuyến tính theo $Y$ trên $\mathbb{R}$, và $\nabla_X(fY) = (Xf) Y + f \, \nabla_X Y$.
 
-Phần tiếp xúc của đạo hàm trong $\mathbb{R}^3$ có cả hai tính chất. Nhiều toán tử khác cũng vậy, chẳng hạn đạo hàm thông thường trên $\mathbb{R}^2$ cộng với $\langle a, X \rangle Y$, trong đó $a$ là một vectơ hằng. Vậy các quy tắc này không chọn ra một đạo hàm duy nhất. Các mục tiếp theo nghiên cứu tất cả chúng cùng một lúc, và trong Mục 2.7 mêtric đưa ra sự lựa chọn.
+Phần tiếp xúc của đạo hàm trong $\mathbb{R}^3$ có cả hai tính chất. Nhiều toán tử khác cũng vậy, chẳng hạn đạo hàm thông thường trên $\mathbb{R}^2$ cộng với $\langle a, X \rangle Y$, trong đó $a$ là một vectơ hằng. Vậy các quy tắc này không chọn ra một đạo hàm duy nhất. Các mục tiếp theo nghiên cứu tất cả chúng cùng một lúc, và trong Mục 2.7 mêtric sẽ chọn ra một đạo hàm.
 
 ::: check chk:lcc-opening
 1. Với những vĩ tuyến $\varphi = \text{const}$ nào trên mặt cầu đơn vị thì phần tiếp xúc của $X'$ trong @eq:lcc-opening có độ dài $1/\sqrt{2}$?

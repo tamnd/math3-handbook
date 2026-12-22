@@ -23,7 +23,7 @@ Quy tắc 1 không cần chứng minh. Trong quy tắc 4, thay $s$ bằng $hs$ v
 
 Với quy tắc 3, lấy các khung $(s_j)$ và $(u_b)$. Định nghĩa $\nabla_X$ trên $s_j \otimes u_b$ bằng quy tắc đó, và trên các tổ hợp bằng quy tắc tích. Khi đó quy tắc đúng với mọi tích $s \otimes u$, vì hai vế thay đổi như nhau khi nhân $s$ hay $u$ với một hàm. Vậy định nghĩa không phụ thuộc vào các khung.
 
-Với quy tắc 5, một khung $(s_j)$ của $E$ trên $U$ cho khung $(s_j \circ f)$ của $f^*E$ trên $f^{-1}(U)$. Quy tắc buộc ma trận của liên thông phải là $f^*\omega$. Theo @eq:lcc-change-of-frame, các kéo lùi của các ma trận trong hai khung thuộc về cùng một liên thông, vì phép kéo lùi giao hoán với $d$ và với phép nhân.
+Với quy tắc 5, một khung $(s_j)$ của $E$ trên $U$ cho khung $(s_j \circ f)$ của $f^*E$ trên $f^{-1}(U)$. Quy tắc buộc ma trận của liên thông phải là $f^*\omega$. Theo @eq:lcc-change-of-frame, các ma trận kéo lùi ứng với hai khung thuộc về cùng một liên thông, vì phép kéo lùi giao hoán với $d$ và với phép nhân.
 :::
 
 Trong các khung với các ma trận $\omega_E$ và $\omega_F$, một lát cắt của $\operatorname{Hom}(E, F)$ là một ma trận $B$ gồm các hàm, và quy tắc 4 trở thành

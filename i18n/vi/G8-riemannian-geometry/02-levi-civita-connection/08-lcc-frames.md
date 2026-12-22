@@ -20,7 +20,7 @@ $$ d\theta^i = -\omega^i_j \wedge \theta^j , \qquad \omega^i_j = -\omega^j_i . $
 ::: proof
 Các ma trận $\omega$ gồm các $1$-dạng trên $U$ tương ứng với các liên thông trên $TU$ theo @eq:lcc-connection-forms. Một liên thông như vậy là liên thông mêtric khi và chỉ khi $\omega$ phản đối xứng, theo @prop:lcc-metric. Với độ xoắn, @eq:lcc-local-formula cho $\theta^i(\nabla_X Y) = X(\theta^i(Y)) + \omega^i_j(X) \, \theta^j(Y)$. Vậy
 $$ \theta^i(T(X, Y)) = X(\theta^i(Y)) - Y(\theta^i(X)) - \theta^i([X, Y]) + (\omega^i_j \wedge \theta^j)(X, Y) = (d\theta^i + \omega^i_j \wedge \theta^j)(X, Y) $$
-theo @eq:dfm-invariant-formula. Vậy @eq:lcc-cartan-first nói rằng liên thông là liên thông mêtric và không có độ xoắn. Theo @thm:lcc-levi-civita, có đúng một liên thông như vậy.
+theo @eq:dfm-invariant-formula. Vậy @eq:lcc-cartan-first nói rằng liên thông này vừa là liên thông mêtric vừa không có độ xoắn. Theo @thm:lcc-levi-civita, có đúng một liên thông như vậy.
 :::
 
 ::: example ex:lcc-warped-frame (Các mêtric tròn xoay với một khung)
@@ -34,7 +34,7 @@ Cho $G$ là một nhóm Lie với một mêtric song bất biến. Với các tr
 :::
 
 ::: proof
-Với $X$, $Y$, $Z$ bất biến trái, hàm $\langle Y, Z \rangle$ là hằng, nên ba số hạng đầu của @eq:lcc-koszul triệt tiêu. Phép liên hợp bởi $\exp(tZ)$ là một phép đẳng cự cố định phần tử đơn vị. Đạo hàm của nó $\operatorname{Ad}(\exp tZ)$ bảo toàn tích trong của đại số Lie. Đạo hàm tại $t = 0$ là $\langle [Z, X], Y \rangle + \langle X, [Z, Y] \rangle = 0$. Vậy $\langle [Z, X], Y \rangle = \langle [Y, Z], X \rangle$, và hai số hạng cuối của @eq:lcc-koszul triệt tiêu nhau.
+Với $X$, $Y$, $Z$ bất biến trái, hàm $\langle Y, Z \rangle$ là hằng, nên ba số hạng đầu của @eq:lcc-koszul triệt tiêu. Phép liên hợp bởi $\exp(tZ)$ là một phép đẳng cự cố định phần tử đơn vị. Đạo hàm của nó là $\operatorname{Ad}(\exp tZ)$, và ánh xạ này bảo toàn tích trong của đại số Lie. Lấy đạo hàm tại $t = 0$, ta được $\langle [Z, X], Y \rangle + \langle X, [Z, Y] \rangle = 0$. Vậy $\langle [Z, X], Y \rangle = \langle [Y, Z], X \rangle$, và hai số hạng cuối của @eq:lcc-koszul triệt tiêu nhau.
 :::
 
 Với các trường bất biến trái, @eq:lcc-curvature và đồng nhất thức Jacobi khi đó cho $R(X, Y) Z = -\frac{1}{4} [[X, Y], Z]$ (@exr:lcc-lie-group).
@@ -69,7 +69,7 @@ $$ \operatorname{tr} \nabla X = \frac{1}{\sqrt{G}} \, \partial_i \big( \sqrt{G} 
 ::: proof
 Với phần 1, @eq:lcc-nabla-chart cho $\operatorname{tr} \nabla X = \partial_i X^i + \Gamma^i_{ij} X^j$. Trong @eq:lcc-christoffel với $k = i$, hai số hạng triệt tiêu nhau, và $\Gamma^i_{ij} = \frac{1}{2} g^{il} \, \partial_j g_{il} = \frac{1}{2} \, \partial_j \log G$, theo công thức đạo hàm của định thức. Đó là @eq:lcc-divergence. Trong một bản đồ có định hướng, $dV_g = \sqrt{G} \, dx^1 \wedge \dots \wedge dx^n$. Theo @thm:dfm-cartan, $\mathcal{L}_X dV_g = d(i_X dV_g) = \partial_i(\sqrt{G} \, X^i) \, dx^1 \wedge \dots \wedge dx^n$, tức là cùng hàm đó nhân với $dV_g$.
 
-Với phần 2, phủ giá của $X$ bởi hữu hạn miền bản đồ, và lấy các hàm $\chi_\alpha$ của một phân hoạch đơn vị với $\sum_\alpha \chi_\alpha = 1$ trên giá đó (@thm:pou-partition-exists). Khi đó $\operatorname{div} X = \sum_\alpha \operatorname{div}(\chi_\alpha X)$, và mỗi trường $\chi_\alpha X$ có giá compact trong một bản đồ. Ở đó mật độ là $\sqrt{G} \, dx^1 \cdots dx^n$. Vậy tích phân của $\operatorname{div}(\chi_\alpha X)$ là tích phân của $\partial_i(\sqrt{G} \, \chi_\alpha X^i)$ trên $\mathbb{R}^n$. Nó bằng $0$, như bạn thấy nếu lấy tích phân số hạng thứ $i$ theo $x^i$ trước.
+Với phần 2, phủ giá của $X$ bởi hữu hạn miền bản đồ, và lấy các hàm $\chi_\alpha$ của một phân hoạch đơn vị với $\sum_\alpha \chi_\alpha = 1$ trên giá đó (@thm:pou-partition-exists). Khi đó $\operatorname{div} X = \sum_\alpha \operatorname{div}(\chi_\alpha X)$, và mỗi trường $\chi_\alpha X$ có giá compact trong một bản đồ. Ở đó mật độ là $\sqrt{G} \, dx^1 \cdots dx^n$. Vậy tích phân của $\operatorname{div}(\chi_\alpha X)$ là tích phân của $\partial_i(\sqrt{G} \, \chi_\alpha X^i)$ trên $\mathbb{R}^n$. Tích phân này bằng $0$: hãy lấy tích phân số hạng thứ $i$ theo $x^i$ trước.
 :::
 
 Vậy $\Delta f = \operatorname{div} \operatorname{grad} f$ là vết của dạng Hesse, và $\int_M \Delta f \, dV_g = 0$ trên mỗi $M$ compact.

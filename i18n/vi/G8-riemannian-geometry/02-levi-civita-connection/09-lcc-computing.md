@@ -56,7 +56,7 @@ func Christoffel(g Metric, x []float64) [][][]float64 {
 3. Trả về $v$ sau $n$ bước.
 :::
 
-Hàm `Transport` của gói này làm đúng như vậy. Sai số sau toàn bộ đường cong xấp xỉ một hằng số nhân với $h^4$. Vĩ tuyến ở góc $60^\circ$ là một phép thử, vì kết quả chính xác là $-v$. @fig:lcc-error cho thấy sai số với từ $4$ đến $256$ bước. Khi độ dài bước giảm một nửa, sai số giảm theo hệ số $16.0$.
+Hàm `Transport` của gói này làm đúng như vậy. Sai số sau toàn bộ đường cong xấp xỉ một hằng số nhân với $h^4$. Vĩ tuyến ở góc $60^\circ$ là một phép thử, vì kết quả chính xác là $-v$. @fig:lcc-error cho thấy sai số với từ $4$ đến $256$ bước. Khi độ dài bước giảm một nửa, sai số giảm $16.0$ lần.
 
 ::: figure fig:lcc-error {fig=g8-lcc-error width=0.8}
 Sai số của chương trình sau một vòng quanh vĩ tuyến ở góc $60^\circ$ trên mặt cầu, theo số bước $n$, trên hai thang lôgarit. Sai số là $9.9 \cdot 10^{-3}$ với $n = 4$ và $5.9 \cdot 10^{-10}$ với $n = 256$. Đường thẳng có hệ số góc $-4$.

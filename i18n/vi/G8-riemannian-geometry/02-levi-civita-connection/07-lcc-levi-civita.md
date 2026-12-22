@@ -91,7 +91,7 @@ $$ \nabla'_{\partial_x} \partial_x = \frac{1}{y} \partial_y , \qquad \nabla'_{\p
 :::
 
 ::: pitfall pit:lcc-torsion-frame
-Trong một khung không đến từ một bản đồ, không có độ xoắn không có nghĩa là các ký hiệu đối xứng. Với một khung trực chuẩn, $\nabla_{e_i} e_j - \nabla_{e_j} e_i = [e_i, e_j]$, và móc Lie này không nhất thiết triệt tiêu. Chỉ dùng @eq:lcc-christoffel cho các trường tọa độ.
+Trong một khung không đến từ một bản đồ, từ việc liên thông không có độ xoắn ta không suy ra được rằng các ký hiệu đối xứng. Với một khung trực chuẩn, $\nabla_{e_i} e_j - \nabla_{e_j} e_i = [e_i, e_j]$, và móc Lie này không nhất thiết triệt tiêu. Chỉ dùng @eq:lcc-christoffel cho các trường tọa độ.
 :::
 
 ::: check chk:lcc-levi-civita

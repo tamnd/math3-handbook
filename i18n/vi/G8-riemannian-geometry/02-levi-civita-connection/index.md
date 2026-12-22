@@ -14,7 +14,7 @@ Một trường tiếp xúc trên mặt cầu đơn vị và đạo hàm của n
 
 Một đa tạp không nằm trong $\mathbb{R}^N$ thì không có không gian bên ngoài nào để ta lấy đạo hàm rồi chiếu. Chương này tìm ra đạo hàm gắn với một mêtric Riemann.
 
-Hai quy tắc xác định thế nào là một liên thông trên một phân thớ vectơ bất kỳ, và một ma trận gồm các $1$-dạng mô tả nó (Mục 2.1 và 2.2). Liên thông mang các vectơ dọc theo các đường cong (Mục 2.3) và chuyển sang các phân thớ khác (Mục 2.4). Độ cong của nó triệt tiêu đúng khi gần mỗi điểm có các khung song song (Mục 2.5). Khi đó một đồng cấu từ nhóm cơ bản mô tả nó (Mục 2.6).
+Hai quy tắc xác định thế nào là một liên thông trên một phân thớ vectơ bất kỳ, và một ma trận gồm các $1$-dạng mô tả nó (Mục 2.1 và 2.2). Liên thông mang các vectơ dọc theo các đường cong (Mục 2.3) và chuyển sang các phân thớ khác (Mục 2.4). Độ cong của nó triệt tiêu khi và chỉ khi gần mỗi điểm có các khung song song (Mục 2.5). Khi đó một đồng cấu từ nhóm cơ bản mô tả nó (Mục 2.6).
 
 Trên phân thớ tiếp xúc của một đa tạp Riemann, có đúng một liên thông bảo toàn mêtric và không có độ xoắn (Mục 2.7). Các khung trực chuẩn tính được liên thông này, và nó cho dạng Hesse và độ phân kỳ (Mục 2.8). Một chương trình tính phép vận chuyển (Mục 2.9).
 
@@ -22,7 +22,7 @@ Trên phân thớ tiếp xúc của một đa tạp Riemann, có đúng một li
 
 Sau chương này, bạn có thể:
 
-- quyết định xem một toán tử trên các lát cắt có phải là một liên thông không, và tính ma trận các $1$-dạng của nó trong một khung;
+- kiểm tra xem một toán tử trên các lát cắt có phải là một liên thông không, và tính ma trận các $1$-dạng của nó trong một khung;
 - mang một vectơ dọc theo một đường cong bằng cách giải một phương trình vi phân tuyến tính;
 - tính độ cong bằng phương trình cấu trúc, và kiểm tra xem có các khung song song không;
 - mô tả các phân thớ phẳng bằng các đồng cấu của nhóm cơ bản;

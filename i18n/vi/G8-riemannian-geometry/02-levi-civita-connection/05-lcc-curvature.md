@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong $\mathbb{R}^n$, các đạo hàm theo hai hướng tọa độ giao hoán với nhau. Với một liên thông, mức độ không giao hoán là một tensor. Bạn có thể thấy nó khi mang một vectơ đi quanh một vòng nhỏ, như trong @fig:lcc-loop.
+Trong $\mathbb{R}^n$, các đạo hàm theo hai hướng tọa độ giao hoán với nhau. Với một liên thông, sự không giao hoán được đo bằng một tensor. Bạn có thể thấy nó khi mang một vectơ đi quanh một vòng nhỏ, như trong @fig:lcc-loop.
 
 ::: figure fig:lcc-loop {fig=g8-lcc-loop width=1.0}
 Phép vận chuyển quanh các hình vuông nhỏ trên mặt cầu đơn vị. (a) Hình vuông với các cạnh $s = t = 0.4$ trong các tọa độ $\varphi$ và $\theta$ gần $\varphi = 60^\circ$. Một vectơ đi dọc theo $\partial_\varphi$ trước rồi dọc theo $\partial_\theta$, và trở về sau khi đã quay. (b) Góc quay chia cho $st$, với các hình vuông ngày càng nhỏ. Thương này tiến đến $\sin 60^\circ = 0.866$, tức là diện tích của hình bình hành dựng trên $\partial_\varphi$ và $\partial_\theta$.
@@ -71,7 +71,7 @@ Cho $V$ và $W$ là các trường vectơ trong $H$. Theo @eq:dfm-invariant-form
 Theo @thm:frb-frobenius, qua mỗi điểm $(p, v)$ có một đa tạp tích phân của $H$ với số chiều $n$. Không gian tiếp xúc của nó tại $(p, v)$ chỉ cắt phương của thớ tại $0$, nên phép chiếu của nó lên $U$ là một vi phôi địa phương tại $(p, v)$. Gần điểm này, nó là đồ thị của một ánh xạ $y$ từ một lân cận của $p$ vào $\mathbb{R}^r$ với $y(p) = v$. Các dạng $\eta$ triệt tiêu trên đồ thị, nên $dy + \omega y = 0$, và $y$ là một lát cắt song song. Với một cơ sở $v_1, \dots, v_r$ của $\mathbb{R}^r$, điều này cho một khung song song gần $p$.
 :::
 
-Với các phân thớ phức, vẫn chứng minh ấy dùng được với các tọa độ thực trên các thớ.
+Với các phân thớ phức, chứng minh trên vẫn dùng được khi ta lấy các tọa độ thực trên các thớ.
 
 ::: pitfall pit:lcc-local-only
 Định lý này chỉ có tính địa phương. Lấy phân thớ đường phức tầm thường trên đường tròn với $\nabla = d + ia \, d\theta$, trong đó $a$ là số thực. Một $2$-dạng trên đường tròn bằng $0$, nên $\nabla$ phẳng. Nhưng các lát cắt song song của nó là các bội của $e^{-ia\theta}$, và một hàm như vậy chỉ khép lại quanh đường tròn nếu $a$ là số nguyên.

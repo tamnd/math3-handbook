@@ -61,7 +61,7 @@ Vậy các liên thông trên $E$ tạo thành một không gian afin không có
 
 Cho $s_1, \dots, s_r$ là một khung của $E$ trên một tập mở $U$. Mỗi $\nabla_X s_j$ là một tổ hợp của các $s_i$, với các hệ số tuyến tính trên các hàm theo $X$. Vậy có các $1$-dạng $\omega^i_j$ trên $U$ với
 $$ \nabla_X s_j = \omega^i_j(X) \, s_i . $$ {#eq:lcc-connection-forms}
-Các dạng $\omega^i_j$ là **các dạng liên thông** của $\nabla$ trong khung đó, và $\omega = (\omega^i_j)$ là ma trận của chúng. Chỉ số trên là hàng, nên cột $j$ chứa đạo hàm của $s_j$. Với một lát cắt $s = y^j s_j$, quy tắc tích cho
+Các dạng $\omega^i_j$ là các **dạng liên thông** của $\nabla$ trong khung đó, và $\omega = (\omega^i_j)$ là ma trận của chúng. Chỉ số trên là hàng, nên cột $j$ chứa đạo hàm của $s_j$. Với một lát cắt $s = y^j s_j$, quy tắc tích cho
 $$ \nabla_X s = \big( X y^i + \omega^i_j(X) \, y^j \big) s_i , \qquad \text{viết gọn là} \quad \nabla s = dy + \omega y $$ {#eq:lcc-local-formula}
 với $y$ là cột các thành phần. Trên phân thớ tiếp xúc với khung $\partial_1, \dots, \partial_n$ của một bản đồ, người ta viết
 $$ \nabla_{\partial_i} \partial_j = \Gamma^k_{ij} \, \partial_k , \qquad \omega^k_j = \Gamma^k_{ij} \, dx^i . $$ {#eq:lcc-gamma}
@@ -96,6 +96,6 @@ Các ký hiệu Christoffel không phải là các thành phần của một ten
 
 ::: check chk:lcc-connections
 1. Cho $\nabla$ là một liên thông trên $TM$ với $M$ là một đa tạp Riemann. Với một trường vectơ $Z$ cố định, $\nabla'_X Y = \nabla_X Y + \langle X, Y \rangle Z$ có phải là một liên thông không? Còn $\nabla'_X Y = 2 \nabla_X Y$ thì sao?
-2. Một phân thớ đường thực có một lát cắt $s$ không triệt tiêu ở đâu trên $U$, với $\nabla s = \omega s$. Dạng liên thông trong khung $e^h s$ là gì?
-3. Tính các ký hiệu Christoffel của liên thông tầm thường của mặt phẳng trong các tọa độ $(r, \theta)$ từ @ex:lcc-polar.
+2. Một phân thớ đường thực có một lát cắt $s$ không triệt tiêu tại điểm nào của $U$, với $\nabla s = \omega s$. Dạng liên thông trong khung $e^h s$ là gì?
+3. Tính các ký hiệu Christoffel của liên thông tầm thường của mặt phẳng trong tọa độ $(r, \theta)$ từ @ex:lcc-polar.
 :::

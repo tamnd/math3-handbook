@@ -47,14 +47,14 @@ Cho $\nabla$ là một liên thông trên $E$, cho $c \colon [a, b] \to M$ là m
 :::
 
 ::: proof
-Vì $[a, b]$ compact, nó là hợp của hữu hạn khoảng $[t_{m-1}, t_m]$ sao cho trên mỗi khoảng, $c$ trơn và nằm trong miền xác định của một khung. Ở đó, $D_t s = 0$ nói rằng
+Vì $[a, b]$ compact, nó là hợp của hữu hạn đoạn $[t_{m-1}, t_m]$ sao cho trên mỗi đoạn, $c$ trơn và nằm trong miền xác định của một khung. Ở đó, $D_t s = 0$ nói rằng
 $$ \dot{y}(t) = -\omega(c'(t)) \, y(t) . $$ {#eq:lcc-parallel-equation}
-Ma trận này liên tục trên một khoảng compact, nên vế phải là Lipschitz theo $y$. Theo @thm:cmap-picard-lindelof, với mỗi giá trị ban đầu có đúng một nghiệm trên toàn bộ $[t_{m-1}, t_m]$. Giá trị ở cuối mỗi khoảng là giá trị ban đầu cho khoảng tiếp theo.
+Ma trận này liên tục trên một đoạn compact, nên vế phải là Lipschitz theo $y$. Theo @thm:cmap-picard-lindelof, với mỗi giá trị ban đầu có đúng một nghiệm trên toàn bộ $[t_{m-1}, t_m]$. Giá trị ở cuối mỗi đoạn là giá trị ban đầu cho đoạn tiếp theo.
 
 Một tổ hợp tuyến tính của các nghiệm là một nghiệm, nên $P_c$ tuyến tính. Phép vận chuyển dọc theo đường cong ngược là nghịch đảo của $P_c$, vì $s(a + b - t)$ song song dọc theo đường cong đó.
 :::
 
-Ánh xạ $P_c$ là phép vận chuyển song song dọc theo $c$, như với các mặt trong G3 (@def:geo-parallel-transport). Một phép đổi tham số nhân cả hai vế của @eq:lcc-parallel-equation với cùng một thừa số, nên $P_c$ chỉ phụ thuộc vào đường đi và chiều của nó. Nếu đi tiếp theo $c_1$ sau $c$, thì phép vận chuyển dọc theo cả hai đường là $P_{c_1} P_c$. Nghiệm phụ thuộc trơn vào các tham số có trong các hệ số. Để thấy điều này, thêm $t$ và các tham số làm ẩn, với các đạo hàm $1$ và $0$. Khi đó @eq:lcc-parallel-equation trở thành một trường vectơ, và dòng của nó trơn trên một miền mở (@thm:vff-fundamental-flows). Phương trình là tuyến tính, nên mỗi nghiệm đi tới được cuối khoảng, và miền đó chứa tất cả các thời điểm này.
+Ánh xạ $P_c$ là phép vận chuyển song song dọc theo $c$, như với các mặt trong G3 (@def:geo-parallel-transport). Một phép đổi tham số nhân cả hai vế của @eq:lcc-parallel-equation với cùng một thừa số, nên $P_c$ chỉ phụ thuộc vào đường đi và chiều của nó. Nếu đi tiếp theo $c_1$ sau $c$, thì phép vận chuyển dọc theo cả hai đường là $P_{c_1} P_c$. Nghiệm phụ thuộc trơn vào các tham số có trong các hệ số. Để thấy điều này, thêm $t$ và các tham số làm ẩn, với các đạo hàm $1$ và $0$. Khi đó @eq:lcc-parallel-equation trở thành một trường vectơ, và dòng của nó trơn trên một miền mở (@thm:vff-fundamental-flows). Phương trình là tuyến tính, nên mỗi nghiệm đi tới được cuối đoạn, và miền đó chứa tất cả các thời điểm này.
 
 ::: proposition prop:lcc-from-transport (Liên thông suy ra từ phép vận chuyển)
 Cho $c$ là một đường cong trơn với $c(0) = p$ và $c'(0) = v$, và gọi $P_t$ là phép vận chuyển dọc theo $c$ từ $E_p$ đến $E_{c(t)}$. Với mỗi lát cắt $s$ của $E$ gần $p$,
