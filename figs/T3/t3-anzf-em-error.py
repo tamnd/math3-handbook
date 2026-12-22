@@ -1,7 +1,7 @@
 """T3, Chapter 2, fig:anzf-em-error. The error of the finite sum for zeta(1/2 + 100i) against N.
 
 For K = 1, 5 and 10 the sum of eq:anzf-zeta-em without the remainder is computed for N = 2, ..., 100 and compared with
-the value for N = 62 and K = 12 of the helper module. The program checks the errors of the table in ex:anzf-zeta-hundred. The vertical
+the value for N = 80 and K = 12. The program checks the errors of the table in ex:anzf-zeta-hundred. The vertical
 axis is the logarithm of the error to the base 10, cut at 10^4 and at 10^(-12), where rounding starts."""
 
 import math
