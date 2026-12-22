@@ -93,7 +93,7 @@ Let $u = 1 + t + t^2$ in $\mathbb{F}_2[[t]]$. In characteristic 2 the step is $w
 The number of correct digits of $\frac13$ in $\mathbb{Z}_5$ after each step, on a logarithmic scale. The points on the steep line belong to @alg:lcmp-inverse. Those on the lower curve belong to the method that finds one digit in each step.
 :::
 
-@fig:lcmp-inverse compares the two methods. For 1,000 digits the doubling needs 10 steps. The last step is a multiplication of numbers with 1,000 digits, and all steps before it together cost less than the last one. For $x = \pi^mu$ we store $m$ and the digits of $u$. Then $x^{-1} = \pi^{-m}u^{-1}$ has as many known digits as $x$.
+@fig:lcmp-inverse compares the two methods. For 1,000 digits the doubling needs 10 steps. The last step has two multiplications of elements with 1,000 digits, and all steps before it together cost less than the last one. For $x = \pi^mu$ we store $m$ and the digits of $u$. Then $x^{-1} = \pi^{-m}u^{-1}$ has as many known digits as $x$.
 
 ::: pitfall pit:lcmp-cancel (Digits are lost by subtraction)
 Let $x$ and $y$ be units that are known modulo $\pi^N$, with the same first $m$ digits. Then $x - y = \pi^mz$, and $z$ is known modulo $\pi^{N - m}$ only. In $\mathbb{Q}_5$ let $x = 1 + 5^3$ and $y = 1$ be known modulo $5^4$. The difference is $5^3z$, and of $z$ we know one digit. So $\frac{1}{x - y}$ has one known digit, although $x$ and $y$ have four.

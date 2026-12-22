@@ -46,7 +46,7 @@ On $\mathbb{Q}$ the absolute value is equivalent to a $p$-adic one, by @thm:padl
 By @cor:lcmp-discrete-extension $F$ has a discrete valuation and a finite residue field. By @prop:lcmp-invariants its completion has them too, and it is complete.
 :::
 
-@fig:lcmp-global puts the two smallest cases side by side. Every global field $F$ has local fields $F_v$ around it, one for each nonarchimedean place. A number field also has archimedean completions, and an extension of $\mathbb{F}_q(t)$ has none (@prop:labs-characteristic-p). Conversely each local field is a completion of a global field. Chapters 4 and 5 prove this.
+@fig:lcmp-global puts the two smallest cases side by side. Every global field $F$ has local fields $F_v$ around it, one for each nonarchimedean place. A number field also has archimedean completions, and an extension of $\mathbb{F}_q(t)$ has none (@prop:labs-characteristic-p). Conversely each local field is a completion of a global field. Chapter 4 shows this in characteristic $p$, and Chapter 5 in characteristic 0.
 
 ::: figure fig:lcmp-global {fig=t5-lcmp-global width=0.95}
 (a) $\mathbb{Q}$ and its completions, one for each prime and $\mathbb{R}$. (b) $\mathbb{F}_2(t)$ and its completions at the places of degree 1 and 2. The number under each field is the number $q$ of elements of the residue field. In (b) the place at infinity is of the same kind as the others.

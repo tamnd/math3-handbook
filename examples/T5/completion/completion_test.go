@@ -139,14 +139,26 @@ func TestThousandDigits(t *testing.T) {
 	for i := 0; i*i < 1000; i++ {
 		x[i*i] = 1
 	}
-	for _, r := range []Ring{{7, true}, {7, false}} {
-		w := inverse(t, r, x)
+	for _, c := range []struct {
+		r           Ring
+		first, last Elem
+		zeros       int
+	}{
+		{Ring{7, true}, Elem{1, 6, 0, 6, 6, 0, 5, 2, 4, 0}, Elem{6, 5, 6, 5, 5}, 135},
+		{Ring{7, false}, Elem{1, 6, 1, 6, 0, 1, 5, 3, 4, 1}, Elem{0, 3, 4, 0, 4}, 142},
+	} {
+		w := inverse(t, c.r, x)
+		if !slices.Equal(c.r.Mul(x, w), c.r.Int(1, 1000)) {
+			t.Errorf("%v: the product is not 1", c.r)
+		}
 		zeros := 0
 		for _, s := range w {
 			if s == 0 {
 				zeros++
 			}
 		}
-		t.Log(r, w[:10], w[995:], zeros)
+		if !slices.Equal(w[:10], c.first) || !slices.Equal(w[995:], c.last) || zeros != c.zeros {
+			t.Errorf("%v: got %v, %v and %d zeros", c.r, w[:10], w[995:], zeros)
+		}
 	}
 }

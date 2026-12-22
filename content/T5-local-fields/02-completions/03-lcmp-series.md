@@ -66,7 +66,7 @@ $$ \Bigl( \sum_i a_i \Bigr) \Bigl( \sum_j b_j \Bigr) = \sum_{n \geq 0} \; \sum_{
 Let $M$ be a common bound for all $\lvert a_i \rvert$ and $\lvert b_j \rvert$. If $\lvert a_ib_j \rvert > \varepsilon$, then $\lvert a_i \rvert > \frac{\varepsilon}{M}$ and $\lvert b_j \rvert > \frac{\varepsilon}{M}$ (for $M = 0$ there is nothing to prove). This holds for finitely many pairs. By the lemma the sum by rows, which is the left side, is the sum in any order. On the right side the pairs come in the order of $i + j$.
 :::
 
-For real series the last formula needs absolute convergence. Here convergence is enough. In @sec:lcmp-opening we used it without a word: the sums $c_n$ of @fig:lcmp-opening are the inner sums of @eq:lcmp-cauchy-product.
+For real series the convergence of the two factors is not enough for the last formula. Here it is enough. In @sec:lcmp-opening we used it without a word: the sums $c_n$ of @fig:lcmp-opening are the inner sums of @eq:lcmp-cauchy-product.
 
 ::: check chk:lcmp-series
 1. Find the sum of $1 + 5 + 25 + \cdots$ in $\mathbb{Q}_5$ and its first four digits.

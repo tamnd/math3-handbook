@@ -78,7 +78,7 @@ The rings $\mathcal{O}_K/\pi^n$ for $K = \mathbb{Q}_3$ and $n = 1, 2, 3$. Each c
 What does the limit say about a computation? To know $x$ modulo $\pi^n$ is to know $n$ digits. The projections are homomorphisms of rings. So the first $n$ digits of a sum or a product of elements of $\mathcal{O}_K$ depend only on the first $n$ digits of the two elements. @sec:lcmp-computing uses this.
 
 ::: check chk:lcmp-expansion
-1. Find the digits of $-1$ in $\mathbb{Q}_5$ for $S = \{0, 1, 2, 3, 4\}$ and for $S = \{-2, -1, 0, 1, 2\}$.
+1. Find the digits of $-2$ in $\mathbb{Q}_5$ for $S = \{0, 1, 2, 3, 4\}$ and for $S = \{-2, -1, 0, 1, 2\}$.
 2. Why must $S$ contain 0 in the theorem? Try $S = \{1, 2, 3, 4, 5\}$ in $\mathbb{Q}_5$ and the element 5.
 3. In @ex:lcmp-f9, find the digits of $t^3$.
 :::
