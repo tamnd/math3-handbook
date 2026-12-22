@@ -8,7 +8,7 @@ The right spaces for this chapter are the **Hölder spaces** $C^{m,\gamma}(\bar 
 
 The seminorm knows about scales. For $v(x) = u(rx)$
 $$ [v]_\gamma = r^\gamma \, [u]_\gamma , \qquad [D^2 v]_\gamma = r^{2+\gamma} \, [D^2 u]_\gamma , $$ {#eq:esc-seminorm-scaling}
-where the seminorms on the left belong to the smaller or larger domain. All estimates of this chapter are proved on the unit ball and moved to other balls by this rule.
+where the seminorms on the left belong to the smaller or larger domain. All estimates of this chapter are proved on the unit ball and moved to other balls by this rule. @fig:esc-spaces shows how the spaces lie in each other.
 
 ::: figure fig:esc-spaces {fig=n11-esc-spaces width=0.8}
 Spaces of functions on the unit ball, from the largest to the smallest. Next to each ring stands a function that lies in the larger space and not in the next smaller one.

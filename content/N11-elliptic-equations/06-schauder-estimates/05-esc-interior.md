@@ -6,7 +6,7 @@ title: The interior estimate
 
 Let $u$ solve $-\operatorname{div}(A \nabla u) = f - \operatorname{div} F$ with a variable matrix $A$. Fix a point $x_0$ and write $A_0 = A(x_0)$. Then $A \nabla u = A_0 \nabla u - (A_0 - A) \nabla u$, and so
 $$ -\operatorname{div}(A_0 \nabla u) = f - \operatorname{div} \big( F + (A_0 - A) \nabla u \big) . $$ {#eq:esc-frozen}
-This is **freezing the coefficients**. The equation has a constant matrix now, and the price is a new term on the right side. It contains $\nabla u$, which we do not know. But it has the factor $|A_0 - A| \le C R^\gamma$ on the ball $B_R(x_0)$, and this factor is as good as the data.
+This is **freezing the coefficients**. The equation has a constant matrix now, and the price is a new term on the right side. It contains $\nabla u$, which we do not know. But it has the factor $|A_0 - A| \le C R^\gamma$ on the ball $B_R(x_0)$, and this factor is as good as the data (@fig:esc-freezing).
 
 ::: figure fig:esc-freezing {fig=n11-esc-freezing width=0.95}
 Freezing on the interval $(-R, R)$ with $R = \frac12$. (a) The coefficient $a(x) = 1 + |x|^{1/2} \operatorname{sign}(x) \cdot 0.8$ and its frozen value $a(0) = 1$. (b) The solution of $(a u')' = 0$ with $u(\pm R) = \pm R$, and the straight line that solves the frozen equation.

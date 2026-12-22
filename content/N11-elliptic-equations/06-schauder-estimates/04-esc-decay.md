@@ -15,7 +15,7 @@ The constant $C$ depends only on $n$, $a_0$ and $a_1$.
 ::: proof
 The function $v(Rx)$ satisfies an equation with the same $A_0$, so let $R = 1$. For $r > \frac12$ the inequalities hold with $C = 2^{n+2}$, by the monotony of both sides. Let $r \le \frac12$.
 
-By @thm:edq-interior-smooth $v$ is smooth in $B_1$. Because $A_0$ is constant, all derivatives $\partial^\alpha v$ satisfy the same equation. Take the radii $1 > \rho_0 > \rho_1 > \dots > \rho_k = \frac12$ at equal distances, and use @prop:edq-caccioppoli for $v$, for its first derivatives, and so on. Each step bounds one more derivative in $L^2$ on a smaller ball. So $\lVert v \rVert_{H^k(B_{1/2})} \le C \lVert v \rVert_{L^2(B_1)}$ with a constant that depends only on $n$, $k$, $a_0$ and $a_1$. For $k > \frac n2 + 1$ the embedding theorem @thm:esm-embedding gives
+By @thm:edq-interior-smooth $v$ is smooth in $B_1$. Because $A_0$ is constant, all derivatives $\partial^\alpha v$ satisfy the same equation. Take the radii $1 > \rho_0 > \rho_1 > \dots > \rho_k = \frac12$ at equal distances, and use @prop:edq-caccioppoli for $v$, for its first derivatives, and so on. Each step bounds one more derivative in $L^2$ on a smaller ball. So $\lVert v \rVert_{H^k(B_{1/2})} \le C \lVert v \rVert_{L^2(B_1)}$ with a constant that depends only on $n$, $k$, $a_0$ and $a_1$. For $k > \frac n2 + 1$ part 3 of @thm:esm-embedding gives
 $$ \sup_{B_{1/2}} \big( |v| + |\nabla v| \big) \le C \lVert v \rVert_{L^2(B_1)} . $$ {#eq:esc-smooth-bound}
 The first inequality of @eq:esc-decay follows, since $\int_{B_r} v^2 \, dx \le \omega_n r^n \sup_{B_{1/2}} v^2$. For the second, apply @eq:esc-smooth-bound to $v - m$, where $m$ is the mean of $v$ over $B_1$. This is a solution too. By the first rule in @eq:esc-oscillation-rules
 $$ J(v, B_r) \le \int_{B_r} |v - v(0)|^2 \, dx \le \omega_n r^n \cdot r^2 \sup_{B_{1/2}} |\nabla v|^2 \le C r^{n+2} \int_{B_1} |v - m|^2 \, dx . $$
@@ -56,7 +56,7 @@ Then
 $$ \varphi(r) \le C \Big( \Big( \frac rR \Big)^b \varphi(R) + B r^b \Big) \qquad \text{for all } 0 < r \le R \le R_0 . $$ {#eq:esc-iteration}
 :::
 
-The gain is in the last term: $R^b$ has become $r^b$. The exponent of the first term is now $b$, which is a loss that we can afford.
+The gain is in the last term: $R^b$ has become $r^b$. The exponent of the first term is now $b$, which is a loss that we can afford. @fig:esc-iteration shows the values on a logarithmic scale.
 
 ::: figure fig:esc-iteration {fig=n11-esc-iteration width=0.85}
 The iteration for $a = 2$, $b = 1$, $A = 1$, $B = 1$, $\varepsilon = 0$ and $\theta = \frac14$, at the radii $\theta^k$, on logarithmic scales. The dots are the largest values that the recursion allows if $\varphi(1) = 4$. The dashed line has the slope $2$, the dotted line the slope $1$. In the end the dots follow the dotted line.

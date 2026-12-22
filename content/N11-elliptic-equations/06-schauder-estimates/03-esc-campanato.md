@@ -10,7 +10,7 @@ We call $J(g, E)$ the *oscillation integral*. Three rules make it easy to use:
 $$ J(g, E) = \min_m \int_E |g - m|^2 \, dx , \qquad J(g, E) \le J(g, E') \ \text{ for } E \subset E' , \qquad J(g + h, E) \le 2 J(g, E) + 2 J(h, E) . $$ {#eq:esc-oscillation-rules}
 The minimum runs over constants $m$. The first rule holds because $\int_E |g - m|^2 \, dx = J(g, E) + |E| \, |g_E - m|^2$. The second follows if we take $m = g_{E'}$ on the smaller set. The third is $|p + q|^2 \le 2|p|^2 + 2|q|^2$.
 
-If $g$ is Hölder continuous with the seminorm $M$, then $|g - g(x)| \le M r^\gamma$ on $B_r(x)$, and the first rule gives $J(g, B_r(x)) \le \omega_n M^2 r^{n + 2\gamma}$. The surprise is the converse.
+If $g$ is Hölder continuous with the seminorm $M$, then $|g - g(x)| \le M r^\gamma$ on $B_r(x)$, and the first rule gives $J(g, B_r(x)) \le \omega_n M^2 r^{n + 2\gamma}$. The surprise is the converse. @fig:esc-campanato shows $J$ for a function with two different exponents.
 
 ::: figure fig:esc-campanato {fig=n11-esc-campanato width=0.95}
 A function and its oscillation at two points. (a) The function $u(x) = |x|^{1/2} + \frac12 |x - 1|$ with its mean values over three intervals around $0$. (b) The root of $J(u, B_r(x)) / |B_r|$ against $r$, on logarithmic scales, for $x = 0$ with the slope $\frac12$ and for $x = 1$ with the slope $1$.

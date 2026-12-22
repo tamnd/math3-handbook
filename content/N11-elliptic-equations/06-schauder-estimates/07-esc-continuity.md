@@ -4,7 +4,7 @@ title: From estimates to solutions
 
 ## Walking from one operator to another
 
-@thm:esc-global speaks about a solution that somebody gives us. Such a bound is called an **a priori estimate**: it is proved before we know that a solution exists. We now show that the estimate itself produces the solution. The idea is to join the operator $L$ to an operator that we can solve, and to walk along the segment between them in steps of a fixed length. The estimate says that no step has to be shorter than the one before.
+@thm:esc-global speaks about a solution that somebody gives us. Such a bound is called an ***a priori* estimate**: it is proved before we know that a solution exists. We now show that the estimate itself produces the solution. The idea is to join the operator $L$ to an operator that we can solve, and to walk along the segment between them in steps of a fixed length. The estimate says that no step has to be shorter than the one before.
 
 ::: theorem thm:esc-continuity (Method of continuity)
 Let $X$ be a Banach space, $Y$ a normed space, and $L_0, L_1 \colon X \to Y$ bounded linear maps. For $t \in [0, 1]$ let $L_t = (1 - t) L_0 + t L_1$. Suppose that there is a constant $K$ with
@@ -18,7 +18,7 @@ $$ x - (t - s) \, T (L_0 - L_1) \, x = T y . $$ {#eq:esc-step}
 Let $\delta = \frac{1}{2K (\lVert L_0 \rVert + \lVert L_1 \rVert)}$. For $|t - s| \le \delta$ the operator $(t - s) \, T (L_0 - L_1)$ on $X$ has a norm of at most $\frac12$. By @prop:cmap-neumann there is a solution $x \in X$ for each $y$. So $L_t$ is onto too. The number $\delta$ does not depend on $s$. Starting at $s = 0$ we reach $t = 1$ after at most $\frac1\delta + 1$ steps.
 :::
 
-This is the **method of continuity**. The proof is also an algorithm, and @sec:esc-computing runs it.
+This is the **method of continuity**. The proof is also an algorithm, and @sec:esc-computing runs it. @fig:esc-continuity shows a family for which the walk arrives and one for which it does not.
 
 ::: figure fig:esc-continuity {fig=n11-esc-continuity width=0.9}
 The norm of $L_t^{-1}$ for two families on $(0, 1)$ with zero boundary values, in the maximum norm. (a) $L_t u = -(1 - t) u'' - t (1 + x) u''$: the norm stays bounded, and steps of one length lead from $0$ to $1$. (b) $L_t u = -u'' - 20 t u$: the norm goes to infinity at $t = \pi^2 / 20$, and the steps that the proof allows become shorter and shorter.

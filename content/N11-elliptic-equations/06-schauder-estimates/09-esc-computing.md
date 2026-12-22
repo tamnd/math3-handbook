@@ -67,10 +67,12 @@ $$ L_1 u = -\big( 1 + 2 \, |x - \tfrac12|^{1/2} \big) u'' + 3x \, u' + 5u , \qqu
 The coefficient of $u''$ is Hölder continuous with the exponent $\frac12$ and has no derivative at $\frac12$. On a grid with $n$ inner points central differences turn $L_0$ and $L_1$ into matrices. The inverse of $L_0$ is known: it consists of values of the Green's function.
 
 ::: algorithm alg:esc-continuation (Method of continuity)
-Input: $L_0$, $L_1$ and $L_0^{-1}$. Output: $L_1^{-1}$. Start with $t = 0$. While $t < 1$, let $E = (L_0 - L_1) L_t^{-1}$ and choose $d \le 1 - t$ as large as possible with $d \, \lVert E \rVert \le \frac12$. Then
-$$ L_{t+d}^{-1} = L_t^{-1} \sum_{i \ge 0} (dE)^i , $$ {#eq:esc-walk-series}
-and $t + d$ is the new $t$. The program adds the terms up to $i = 50$, so the relative error is at most $2^{-50}$.
+Input: $L_0$, $L_1$ and $L_0^{-1}$. Output: $L_1^{-1}$. Start with $t = 0$. While $t < 1$, let $E = (L_0 - L_1) L_t^{-1}$ and choose $d \le 1 - t$ as large as possible with $d \, \lVert E \rVert \le \frac12$. Compute $L_{t+d}^{-1}$ by @eq:esc-walk-series, and take $t + d$ as the new $t$.
 :::
+
+The inverse after a step is a series in the old one:
+$$ L_{t+d}^{-1} = L_t^{-1} \sum_{i \ge 0} (dE)^i . $$ {#eq:esc-walk-series}
+The program adds the terms up to $i = 50$, so the relative error is at most $2^{-50}$.
 
 ```go file=examples/N11/schauder/schauder.go region=continuation
 // Continue returns the inverse of l1 and the number of steps, from the inverse

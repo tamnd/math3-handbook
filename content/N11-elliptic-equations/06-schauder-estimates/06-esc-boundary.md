@@ -4,7 +4,7 @@ title: Up to the boundary
 
 ## Reflection
 
-Let $B_R^+(y) = \{ x \in B_R(y) : x_n > 0 \}$ for a point $y$ of the plane $\{ x_n = 0 \}$, and let $u = 0$ on the flat side of this half-ball. How smooth is $u$ up to the flat side? For harmonic functions the answer is a reflection: the odd extension of $u$ is harmonic in the whole ball. So the decay lemma holds in half-balls. We only have to see what the reflection does to the gradient.
+Let $B_R^+(y) = \{ x \in B_R(y) : x_n > 0 \}$ for a point $y$ of the plane $\{ x_n = 0 \}$, and let $u = 0$ on the flat side of this half-ball. How smooth is $u$ up to the flat side? For harmonic functions the answer is a reflection: the odd extension of $u$ is harmonic in the whole ball. So the decay lemma holds in half-balls. We only have to see what the reflection does to the gradient (@fig:esc-reflection).
 
 ::: figure fig:esc-reflection {fig=n11-esc-reflection width=0.9}
 Level lines of the harmonic function $v = x_2 (1 + x_1 + \frac12 x_1^2 - \frac16 x_2^2)$ in the upper half-disc and of its odd reflection in the lower half. (a) $v$; positive levels are solid and negative ones dashed. (b) $\partial_1 v$, which is odd again. (c) $\partial_2 v$, which is even, so it need not be small at the flat side.
@@ -66,6 +66,8 @@ Then $u \in C^{2,\gamma}(\bar U)$ and
 $$ \lVert u \rVert_{C^{2,\gamma}(\bar U)} \le C \big( \sup_U |u| + \lVert f \rVert_{C^{0,\gamma}(\bar U)} + \lVert G \rVert_{C^{2,\gamma}(\bar U)} \big) , $$ {#eq:esc-global}
 where $C$ depends only on $U$, $\gamma$, $a_0$ and $\Lambda$. If $c \ge 0$, the term $\sup_U |u|$ can be left out.
 :::
+
+The proof covers $\bar U$ by small sets of two kinds, as in @fig:esc-cover.
 
 ::: figure fig:esc-cover {fig=n11-esc-cover width=0.6}
 The cover in the proof. The images of half-balls cover a neighborhood of the boundary, and balls inside $U$ cover the rest. Each set is drawn at half size, in which the estimate holds; the thin curve around one of each kind shows the full size.
