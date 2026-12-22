@@ -33,7 +33,7 @@ $$ u(x, t) \approx e^{i(k_0 x - \omega_0 t)} \, A(x - \omega_0' t) . $$ {#eq:pfs
 The crests in the first factor move with the phase speed $\frac{\omega_0}{k_0}$. The envelope $|A|$ moves with the group velocity $\omega_0'$. This is an approximation, and we can bound its error. If $|\omega''| \le M$, Taylor's formula and $|e^{i\alpha} - 1| \le |\alpha|$ show that the two sides differ by at most $\frac{M|t|}{2} \int |a(k_0 + q)| \, q^2 \, dq$. So the formula is good for a long time if $a$ is concentrated near $k_0$. Later the envelope spreads (@ex:fpde-packet).
 
 ::: figure fig:pfs-packet {fig=n9-pfs-packet width=0.95}
-A packet of the Klein-Gordon equation with $\mu = 4$, $k_0 = 3$, $\omega_0 = 5$ and the envelope $e^{-x^2/8}$ at $t = 0$, that is $a(k) = \sqrt{2/\pi} \, e^{-2(k-3)^2}$. The curves are $\operatorname{Re} u$ at the times $0$, $5$ and $10$, computed from the integral. The dashed envelope is $|A(x - 0.6t)|$ of the approximation @eq:pfs-packet. The dot marks one crest, which moves with the phase speed $\frac53$ and runs through the packet. At $t = 10$ the exact $|u|$ has the maximum $0.976$ instead of $1$.
+A packet of the Klein-Gordon equation with $\mu = 4$, $k_0 = 3$, $\omega_0 = 5$ and the envelope $e^{-x^2/8}$ at $t = 0$, that is $a(k) = \sqrt{2/\pi} \, e^{-2(k-3)^2}$. The curves are $\operatorname{Re} u$ at the times $0$, $4$ and $8$, computed from the integral. The dashed envelope is $|A(x - 0.6t)|$ of the approximation @eq:pfs-packet. The dot marks one crest, which moves with the phase speed $\frac53$ and runs through the packet. At $t = 8$ the exact $|u|$ has the maximum $0.984$ instead of $1$.
 :::
 
 ## The Klein-Gordon equation
