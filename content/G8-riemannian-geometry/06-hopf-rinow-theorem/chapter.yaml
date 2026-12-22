@@ -1,0 +1,5 @@
+title: The Hopf-Rinow theorem
+budget: 28
+concepts: [geodesically-complete-manifold, hopf-rinow-theorem, length-space, geodesic-ray, geodesic-line, closed-geodesic, myers-steenrod-theorem, isometry-group-riemannian]
+figures: [g8-hori-opening, g8-hori-proof, g8-hori-balls, g8-hori-conformal, g8-hori-length-space, g8-hori-covering, g8-hori-horn, g8-hori-classes, g8-hori-shorten]
+sources: [hopfrinow1931, cohnvossen1936, myerssteenrod1939, kobayashinomizu1963, derham1952, ambrose1956, nomizuozeki1961, docarmo1992, bridsonhaefliger1999, bishop2013, petersen2016, lee2018, mathlib2026]

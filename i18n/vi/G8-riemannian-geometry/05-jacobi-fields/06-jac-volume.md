@@ -1,12 +1,12 @@
 ---
 title: "Thể tích"
 source: content/G8-riemannian-geometry/05-jacobi-fields/06-jac-volume.md
-source_hash: "6660fe61"
+source_hash: "500cab07"
 translator: agent
 reviewed_by: ""
 ---
 
-Cho $n \ge 2$, và cho $\gamma \colon [0, b] \to M$ là một đường trắc địa có tốc độ đơn vị từ $p$. Các trường Jacobi triệt tiêu tại $p$ và vuông góc với $\gamma'$ là các cột của ma trận $A$ trong @eq:jac-matrix, với
+Cho $n \ge 2$, và cho $\gamma \colon [0, b] \to M$ là một đường trắc địa có tốc độ đơn vị từ $p$. Các cột của ma trận $A$ trong @eq:jac-matrix là một cơ sở của không gian các trường Jacobi triệt tiêu tại $p$ và vuông góc với $\gamma'$, và
 $$ A'' + R_\gamma A = 0 , \qquad A(0) = 0 , \quad A'(0) = 1 , $$ {#eq:jac-matrix-equation}
 trong đó $R_\gamma$ cũng chỉ ma trận của nó trên $\gamma'^\perp$ trong khung $E_1, \dots, E_{n-1}$.
 

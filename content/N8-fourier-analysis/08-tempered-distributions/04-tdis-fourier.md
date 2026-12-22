@@ -89,7 +89,7 @@ Let $T = 1 + 2 \cos 2\pi x = 1 + e^{2\pi i x} + e^{-2\pi i x}$. By part 2, $\hat
 
 ## The sign function and the principal value
 
-::: proposition prop:tdis-principal-value (The sign and the principal value)
+::: proposition prop:tdis-principal-value (The sign and the principal value) {lean="none: Mathlib has no principal value distribution"}
 On $\mathbb{R}$,
 $$ \widehat{\operatorname{sgn}} = \frac{1}{\pi i} \operatorname{pv} \frac{1}{\xi} , \qquad \widehat{\operatorname{pv} \tfrac1x} = -\pi i \operatorname{sgn}(\xi) . $$ {#eq:tdis-sign}
 :::

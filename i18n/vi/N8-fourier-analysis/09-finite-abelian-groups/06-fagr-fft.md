@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier nhanh"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/06-fagr-fft.md
-source_hash: "b391ee64"
+source_hash: "1bfa937a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Viết $\omega_N = e^{2\pi i/N}$. Mục này tính các tổng không có thừa
 $$ A_k = \sum_{j=0}^{N-1} a_j \, \omega_N^{-jk} , \qquad k = 0, \dots, N - 1 , $$ {#eq:fagr-plain}
 nên $\hat a(k) = \frac1N A_k$ theo ký hiệu của Mục 9.3. Ý tưởng là một nửa các số mũ lặp lại. Nếu $N = 2m$, thì $\omega_N^2 = \omega_m$ và $\omega_N^m = -1$. Vậy các chỉ số chẵn $j$ chỉ thấy các sóng của $\mathbb{Z}/m\mathbb{Z}$, và các chỉ số lẻ cũng vậy sau khi đưa một thừa số $\omega_N^{-k}$ ra ngoài. A2 đã đặt bước này thành một bài tập, @exr:cip-fft, với chuẩn hóa unita.
 
-::: theorem thm:fagr-fft (Biến đổi cơ số 2)
+::: theorem thm:fagr-fft (Biến đổi cơ số 2) {lean="none: Mathlib has no fast Fourier transform"}
 Cho $N = 2m$, và cho $E_k$ và $O_k$ là các tổng không có thừa số độ dài $m$ của $(a_0, a_2, \dots, a_{N-2})$ và của $(a_1, a_3, \dots, a_{N-1})$. Khi đó với $0 \le k < m$
 $$ A_k = E_k + \omega_N^{-k} O_k , \qquad A_{k + m} = E_k - \omega_N^{-k} O_k . $$ {#eq:fagr-step}
 Với $N = 2^n$, việc dùng lặp lại bước này tính mọi $A_k$ bằng $\frac N2 \log_2 N$ phép nhân phức và $N \log_2 N$ phép cộng và phép trừ phức.

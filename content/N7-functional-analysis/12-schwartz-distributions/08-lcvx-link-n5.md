@@ -10,7 +10,7 @@ Let $U \subseteq \mathbb{C}$ be a nonempty open set, and let $H(U)$ be the space
 $$ p_n(f) = \sup_{z \in K_n} |f(z)| \qquad (f \in H(U)) . $$
 Each $p_n$ is a seminorm, and the family is separating. By @def:cif-locally-uniform, $p_n(f_k - f) \to 0$ for each $n$ exactly when $f_k \to f$ locally uniformly on $U$.
 
-::: proposition prop:lcvx-holomorphic-frechet (The holomorphic functions form a Fréchet space)
+::: proposition prop:lcvx-holomorphic-frechet (The holomorphic functions form a Fréchet space) {lean="none: Mathlib has no theorem of Montel for holomorphic functions and no metric on their space"}
 Let $U \subseteq \mathbb{C}$ be a nonempty open set, with $H(U)$ and $p_n$ as above.
 
 1. $H(U)$ with the seminorms $p_n$ is a Fréchet space. Its metric @eq:lcvx-metric is the metric @eq:rmt-metric of N5.

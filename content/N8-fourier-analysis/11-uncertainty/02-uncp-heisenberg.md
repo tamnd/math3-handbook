@@ -18,7 +18,7 @@ Let $f \in \mathcal{S}(\mathbb{R})$. The derivative of $|f|^2 = \overline f f$ i
 $$ \lVert f \rVert^2 = \int_{\mathbb{R}} |f(x)|^2 \, dx = -2 \operatorname{Re} \int_{\mathbb{R}} x \, \overline{f(x)} \, f'(x) \, dx \le 2 \, \lVert xf \rVert \, \lVert f' \rVert . $$ {#eq:uncp-parts}
 The transform of $f'$ is $2\pi i \xi \hat f$ (@prop:ftr-derivative), so $\lVert f' \rVert = 2\pi \lVert \xi \hat f \rVert$ by Plancherel's theorem. So $\lVert f \rVert^2 \le 4\pi \lVert xf \rVert \lVert \xi \hat f \rVert$. To extend this to $L^2(\mathbb{R})$, we need a derivative of $f$ under the only assumption $\xi \hat f \in L^2(\mathbb{R})$.
 
-::: lemma lem:uncp-derivative (The derivative in L²)
+::: lemma lem:uncp-derivative (The derivative in L²) {lean="none: Mathlib has no weak derivative in L2 by the transform"}
 Let $f \in L^2(\mathbb{R})$ with $\xi \hat f \in L^2(\mathbb{R})$. Let $g \in L^2(\mathbb{R})$ be the function with $\hat g = 2\pi i \xi \hat f$. After a change on a null set, $f$ is continuous, and $f(b) - f(a) = \int_a^b g(x) \, dx$ for all $a < b$.
 :::
 
@@ -30,7 +30,7 @@ by part 1 of @thm:plch-plancherel.
 
 So on each bounded interval $f$ is the integral of $g$, and its real and imaginary parts are absolutely continuous (@thm:ldiff-ftc).
 
-::: theorem thm:uncp-heisenberg (Heisenberg's inequality)
+::: theorem thm:uncp-heisenberg (Heisenberg's inequality) {lean="none: Mathlib has no Heisenberg uncertainty inequality"}
 Let $f \in L^2(\mathbb{R})$ with $f \ne 0$. Then
 $$ \lVert f \rVert^2 \le 4\pi \, \lVert xf \rVert \, \lVert \xi \hat f \rVert , $$ {#eq:uncp-heisenberg}
 where a factor on the right is $\infty$ if its function is not in $L^2(\mathbb{R})$. Moreover
@@ -50,7 +50,7 @@ For the second form we may assume that both spreads are finite. Let $h = \mu(f)$
 
 The inequality @eq:uncp-heisenberg-spread is the **Heisenberg uncertainty principle**. In quantum mechanics $|f|^2$ is the density of the position of a particle, and $|\hat f|^2$ gives that of its momentum $p = h\xi$, where $h$ is Planck's constant. There it says that the standard deviations of position and momentum have a product of at least $\frac{h}{4\pi}$.
 
-::: proposition prop:uncp-equality (The case of equality)
+::: proposition prop:uncp-equality (The case of equality) {lean="none: Mathlib has no Heisenberg inequality and no case of equality"}
 Let $f \in L^2(\mathbb{R})$ with $f \ne 0$.
 
 1. Equality holds in @eq:uncp-heisenberg if and only if $f(x) = c \, e^{-\pi a x^2}$ almost everywhere, with $a > 0$ and $c \ne 0$.

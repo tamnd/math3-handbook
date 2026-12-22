@@ -4,7 +4,7 @@ title: Hardy's uncertainty principle
 
 A Gaussian $e^{-\pi a x^2}$ has a transform with the decay $e^{-\pi \xi^2 / a}$. A function and its transform cannot both decay faster than this pair, and only the Gaussians are at the limit.
 
-::: theorem thm:uncp-hardy (Hardy's theorem)
+::: theorem thm:uncp-hardy (Hardy's theorem) {lean="none: Mathlib has no Hardy uncertainty theorem"}
 Let $a, b, K > 0$, and let $f : \mathbb{R} \to \mathbb{C}$ be a measurable function with
 $$ |f(x)| \le K e^{-\pi a x^2} \ \text{ for almost every } x , \qquad |\hat f(\xi)| \le K e^{-\pi b \xi^2} \ \text{ for every } \xi . $$ {#eq:uncp-hardy-bounds}
 
@@ -23,7 +23,7 @@ The bound $e^{-\pi x^2}$ for $f$ (solid) and the Gaussian $e^{-\pi x^2 / b}$, wh
 
 The proof extends $\hat f$ to the complex plane and uses bounds on the axes. The maximum modulus principle needs a bounded region. On an unbounded sector it can fail: $e^{-iz^2}$ has modulus $1$ on both sides of the first quadrant, and modulus $e^{r^2}$ at $z = r e^{i\pi/4}$. The next result says that it holds for functions of slower growth.
 
-::: proposition prop:uncp-phragmen-lindelof (Phragmén-Lindelöf principle for a sector)
+::: proposition prop:uncp-phragmen-lindelof (Phragmén-Lindelöf principle for a sector) {lean="none: Mathlib has the Phragmén-Lindelöf principle for strips and quadrants but not for a sector of any angle"}
 Let $0 < \theta \le \pi$ and $S = \{ r e^{i\varphi} : r > 0, \ 0 < \varphi < \theta \}$. Let $G$ be continuous on $\overline S$ and holomorphic on $S$, with $|G| \le M$ on the two boundary rays. Suppose that
 $$ |G(z)| \le K e^{B |z|^\rho} \qquad (z \in S) $$ {#eq:uncp-sector-growth}
 with constants $K, B \ge 0$ and $0 \le \rho < \frac{\pi}{\theta}$. Then $|G| \le M$ on $\overline S$.
