@@ -167,6 +167,8 @@ symbols:
         meaning: the integer 2(alpha_i, alpha_j)/(alpha_j, alpha_j) of two simple roots, as a_{ij}
       - scope: C6/07-wavelets
         meaning: the averages at the scale j, as a_j[k]
+      - scope: N11/03-weak-solutions
+        meaning: the lower and the upper bound of a uniformly elliptic matrix A, as a_0 and a_1
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -622,6 +624,8 @@ symbols:
         meaning: a linear differential operator
       - scope: N9/09-hamilton-jacobi-equation
         meaning: the Lagrangian of a Hamiltonian H, its convex conjugate
+      - scope: N11
+        meaning: an elliptic operator of the second order
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -886,6 +890,8 @@ symbols:
     local:
       - scope: P2
         meaning: the covariance matrix of a random vector
+      - scope: N11/03-weak-solutions
+        meaning: the set of the real numbers mu for which Lu = mu u has a weak solution other than 0
   - latex: '\lVert . \rVert_F'
     meaning: the Frobenius norm of a matrix, the square root of the sum of the squares of its entries
     concept: frobenius-norm
@@ -954,6 +960,8 @@ symbols:
         meaning: 'the shift of a signal by one step to the right, (Sx)[n] = x[n-1]'
       - scope: T2/06-class-group
         meaning: a finite set of nonzero primes of $K$
+      - scope: N13/02-interpolation-of-operators
+        meaning: the closed strip where Re z is between 0 and 1
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1724,6 +1732,9 @@ symbols:
     meaning: the equivalence class of an element
     concept: equivalence-class
     volume: F1
+    local:
+      - scope: G13/03-schemes-and-gluing
+        meaning: the morphism from Spec B to projective n-space of a unimodular vector a over a ring B
   - latex: 'A/{\sim}'
     meaning: the quotient set of a set by an equivalence relation
     concept: quotient-set
@@ -3947,6 +3958,8 @@ symbols:
         meaning: the energy of v with the source f, half of D(v) minus the integral of f v, as J(v)
       - scope: T2/09-cyclotomic-fields
         meaning: the Jacobi sum of two characters chi and psi of the group of units of F_p, as J(chi, psi)
+      - scope: N11/03-weak-solutions
+        meaning: the energy of v, whose minimum is the weak solution, as J(v)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -5234,6 +5247,8 @@ symbols:
         meaning: the constant of uniform convexity of the Hamiltonian H
       - scope: P4/12-continuous-martingales
         meaning: the parameter of the exponential martingale
+      - scope: G8/05-jacobi-fields
+        meaning: the volume density det A in geodesic polar coordinates
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -5540,6 +5555,8 @@ symbols:
         meaning: the decomposition group of a prime P in a Galois extension, as D(P)
       - scope: C6/04-filters
         meaning: 'the wanted amplitude of a filter at the frequency omega'
+      - scope: N11
+        meaning: the integral of the product of the gradients of u and v, as D(u, v)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -5573,6 +5590,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: G13
+        meaning: the function field of an integral scheme X, the stalk at its generic point, as K(X)
       - scope: A5
         meaning: the smallest subfield of L that contains K and S, or K and α
       - scope: C3/06-eigenvalue-perturbation
@@ -5645,6 +5664,8 @@ symbols:
         meaning: a regular component of a common level set of the integrals
       - scope: G13/01-locally-ringed-spaces
         meaning: the twisted form of the constant sheaf Z on a circle
+      - scope: N11/03-weak-solutions
+        meaning: a triangulation of a polygon
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -7352,6 +7373,8 @@ symbols:
         meaning: the sum of the absolute increments of a path over steps of 2^{-n} up to t, as V_n(t)
       - scope: C6/06-time-frequency
         meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
+      - scope: N11/03-weak-solutions
+        meaning: the continuous functions that are linear on each triangle of a triangulation and 0 on the boundary
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -8137,6 +8160,8 @@ symbols:
     local:
       - scope: N8/10-pontryagin-duality
         meaning: the function x -> the conjugate of f(-x) on an abelian group
+      - scope: N13/02-interpolation-of-operators
+        meaning: the decreasing rearrangement of f
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -8718,6 +8743,8 @@ symbols:
         meaning: the number of arrivals during one service
       - scope: C8/11-perturbation-kam
         meaning: the momentum of the slow angle at a resonance
+      - scope: G8/05-jacobi-fields
+        meaning: a Jacobi field along a geodesic
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -9358,6 +9385,9 @@ symbols:
     meaning: the number of orders of n cards with r rising sequences
     concept: riffle-shuffle
     volume: P4
+    local:
+      - scope: N11
+        meaning: the bilinear form of an elliptic operator, as a(u, v)
   - latex: '\langle ., . \rangle_\pi'
     meaning: the inner product of functions with the weights \pi
     volume: P4
@@ -10119,6 +10149,8 @@ symbols:
         meaning: the length of the squared exponential covariance
       - scope: D5/13-list-decoding
         meaning: 'the largest degree in y of a monomial of weighted degree at most D'
+      - scope: N11
+        meaning: a bounded linear functional, the right side of a weak equation
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -10896,6 +10928,9 @@ symbols:
     meaning: the partial derivative of a function with the multi-index alpha
     concept: multi-index
     volume: N9
+    local:
+      - scope: N11
+        meaning: the matrix of the second derivatives of u, as D^2 u
   - latex: 'n_+'
     meaning: the number of positive eigenvalues of the matrix of a principal symbol of order 2, with multiplicity
     concept: principal-symbol
@@ -11111,6 +11146,8 @@ symbols:
     meaning: the set of the points of a variety X with coordinates in the finite field F_q
     volume: G7
     local:
+      - scope: G13
+        meaning: the set of the points of a scheme X with values in a ring A, the morphisms from Spec A to X, as X(A); for a scheme Y over a field k, Y(k) is the set of the k-morphisms only
       - scope: G6/10-fuchsian-groups
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
@@ -11196,6 +11233,9 @@ symbols:
     meaning: the standard affine piece of projective n-space where the coordinate x_i is not 0
     concept: standard-affine-piece
     volume: G7
+    local:
+      - scope: G13
+        meaning: the affine open piece of projective n-space over a ring that is the spectrum of the polynomial ring in the quotients x_j/x_i
   - latex: 'H_\infty'
     meaning: the hyperplane at infinity x_0 = 0 of projective n-space
     concept: projective-space-over-field
@@ -11928,6 +11968,15 @@ symbols:
     meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
     concept: mean-curvature-vector
     volume: G8
+  # G8 Riemannian Geometry, Chapter 5
+  - latex: 'R_\gamma'
+    meaning: the symmetric map X -> R(X, \gamma')\gamma' along a geodesic \gamma
+    concept: jacobi-field
+    volume: G8
+  - latex: 'A''A^{-1}'
+    meaning: the matrix U of the radial curvature equation, from the matrix A of the Jacobi fields that vanish at a point
+    concept: radial-curvature-equation
+    volume: G8
   # G8 Riemannian Geometry, Chapter 6
   - latex: '\bar{B}_r(p)'
     meaning: the closed ball of radius r around the point p, the points with a distance of at most r from p
@@ -12004,3 +12053,25 @@ symbols:
     meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'
     concept: affine-scheme
     volume: G13
+
+  # G13 Schemes, Chapter 3
+  - latex: '\mathbb{A}^n_A'
+    meaning: affine n-space over a ring A, the spectrum of the polynomial ring in n variables over A
+    volume: G13
+  - latex: '\mathbb{P}^n_A'
+    meaning: projective n-space over a ring A, the scheme that is glued from n + 1 affine n-spaces over A
+    concept: projective-space-over-ring
+    volume: G13
+  - latex: 'Y_0'
+    meaning: the space of the closed points of a scheme Y of finite type over an algebraically closed field
+    volume: G13
+  # N13 Harmonic Analysis, Chapter 2
+  - latex: 'L^{p,q}(\mu)'
+    meaning: the Lorentz space
+    concept: lorentz-space
+    volume: N13
+  # N11 Elliptic Equations, Chapter 3
+  - latex: 'H^{-1}(.)'
+    meaning: the dual space of H_0^1(U), the bounded linear functionals on it
+    concept: negative-sobolev-space
+    volume: N11
