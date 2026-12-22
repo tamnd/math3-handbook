@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.69pt" height="211.04pt" viewBox="0 0 194.69 211.04">
 <!-- figure a9-rtsp-sp4 from figs/A9/a9-rtsp-sp4.py, function sp4; fig:rtsp-sp4 -->
-<metadata id="m3-figure">{"name": "a9-rtsp-sp4", "source": "figs/A9/a9-rtsp-sp4.py", "function": "sp4", "labels": ["fig:rtsp-sp4"], "sha256": "6463ef700d1e7c09251d0dcc7ffb648f6c629dd094c8535b523ad769e3a49c8f", "alt": "Eight arrows from one point. Four long arrows point along the axes to 2 eps_1, 2 eps_2 and their negatives. Four shorter arrows point along the diagonals to the vectors with coordinates 1 or -1. Under each root stands its root vector, a sum or a difference of matrix units, or one matrix unit."}</metadata>
+<metadata id="m3-figure">{"name": "a9-rtsp-sp4", "source": "figs/A9/a9-rtsp-sp4.py", "function": "sp4", "labels": ["fig:rtsp-sp4"], "sha256": "01699aefd3f4c105cc6adf115035591034ab295c10d2383101daf7c5f4b526b8", "alt": "Eight arrows from one point. Four long arrows point along the axes to 2 eps_1, 2 eps_2 and their negatives. Four shorter arrows point along the diagonals to the vectors with coordinates 1 or -1. Under each root stands its root vector, a sum or a difference of matrix units, or one matrix unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
