@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.02pt" height="154.83pt" viewBox="0 0 375.02 154.83">
-<!-- figure p4-drift-foster from figs/P4/p4-drift-foster.py, function foster; no label -->
-<metadata id="m3-figure">{"name": "p4-drift-foster", "source": "figs/P4/p4-drift-foster.py", "function": "foster", "labels": [], "sha256": "c483f5e97219204be627cfe9cdf77a09b3e249ee59502941d7bf08fcf2c4b08d", "alt": "Two panels with dots at the states 0 to 12. (a) The dot at 0 is at the height 0.8 in a shaded strip, and all other dots are at the height -0.2. (b) The dots fall along a line, from 1.44 at 0 to about -4 at 12; the states 0 to 4 are shaded, and from 5 on the dots are below the dashed level -1."}</metadata>
+<!-- figure p4-drift-foster from figs/P4/p4-drift-foster.py, function foster; fig:drift-foster -->
+<metadata id="m3-figure">{"name": "p4-drift-foster", "source": "figs/P4/p4-drift-foster.py", "function": "foster", "labels": ["fig:drift-foster"], "sha256": "e75c920829183ad2f8ff0ff78e61c6d8e93647bfe000ec6daf77a0d1bb86b657", "alt": "Two panels with dots at the states 0 to 12. (a) The dot at 0 is at the height 0.8 in a shaded strip, and all other dots are at the height -0.2. (b) The dot at 0 is at 1.44, and from 1 on the dots fall along a line, from 0.44 at 1 to about -4 at 12; the states 0 to 4 are shaded, and from 5 on the dots are below the dashed level -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

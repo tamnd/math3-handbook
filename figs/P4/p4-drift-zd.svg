@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="152.52pt" viewBox="0 0 373.66 152.52">
-<!-- figure p4-drift-zd from figs/P4/p4-drift-zd.py, function lattice; no label -->
-<metadata id="m3-figure">{"name": "p4-drift-zd", "source": "figs/P4/p4-drift-zd.py", "function": "lattice", "labels": [], "sha256": "4954042083ce2fabf7caadd87312662418ea34397422ef8953def93c282c3a34", "alt": "Three rising curves against n from 2 to 10000 on a log scale. The curve for d = 1 comes near 1, the curve for d = 2 rises slowly to about 0.7 and is still rising, and the curve for d = 3 is flat at the dashed level 0.34 from n = 1000 on."}</metadata>
+<!-- figure p4-drift-zd from figs/P4/p4-drift-zd.py, function lattice; fig:drift-zd -->
+<metadata id="m3-figure">{"name": "p4-drift-zd", "source": "figs/P4/p4-drift-zd.py", "function": "lattice", "labels": ["fig:drift-zd"], "sha256": "1e075976e4a169901e694ac074a98aa2a076272a615cf053934136e9b5d70e72", "alt": "Three rising curves against n from 2 to 10000 on a log scale. The curve for d = 1 comes near 1, the curve for d = 2 rises slowly to about 0.7 and is still rising, and the curve for d = 3 is flat at the dashed level 0.34 from n = 1000 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

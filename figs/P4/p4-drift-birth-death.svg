@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="152.52pt" viewBox="0 0 373.66 152.52">
-<!-- figure p4-drift-birth-death from figs/P4/p4-drift-birth-death.py, function birth_death; no label -->
-<metadata id="m3-figure">{"name": "p4-drift-birth-death", "source": "figs/P4/p4-drift-birth-death.py", "function": "birth_death", "labels": [], "sha256": "7eca048f518f7f6be612e2334035da383e6e9c35da8c09ad7ce1b4c52523d0e1", "alt": "Three rising curves against n from 2 to 10000 on a log scale. The curve for c = 0.1 is the highest and still rises at the right end, the curve for c = 0.25 rises more slowly, and the curve for c = 0.5 settles just below the dashed level 0.4."}</metadata>
+<!-- figure p4-drift-birth-death from figs/P4/p4-drift-birth-death.py, function birth_death; fig:drift-birth-death -->
+<metadata id="m3-figure">{"name": "p4-drift-birth-death", "source": "figs/P4/p4-drift-birth-death.py", "function": "birth_death", "labels": ["fig:drift-birth-death"], "sha256": "5fdac707b05ec60604629ae6ec4a4654b694193787011af56375b4a2557800b8", "alt": "Three rising curves against n from 2 to 10000 on a log scale. The curve for c = 0.1 is the highest and still rises at the right end, the curve for c = 0.25 rises more slowly, and the curve for c = 0.5 settles just below the dashed level 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

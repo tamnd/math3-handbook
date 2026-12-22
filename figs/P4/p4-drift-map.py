@@ -21,8 +21,9 @@ assert all(abs(y - z) > H for y, z in zip(YS, YS[1:]))
 
 ALT = ("Five rows, each with a box, an arrow and a second box. The minimal nonnegative solution of u = c + Pu "
        "off A gives hitting probabilities and mean hitting times. A bounded function that is superharmonic off F "
-       "and smaller outside F gives transience. Drift at most 0 off F with V to infinity gives recurrence. Drift at most minus epsilon off "
-       "F gives positive recurrence. Drift at most -g plus b on F bounds the stationary mean of g.")
+       "and smaller outside F gives transience. Drift at most 0 off F with V to infinity gives recurrence. "
+       "Drift at most minus epsilon off F gives positive recurrence. Drift at most -g plus b on F "
+       "bounds the stationary mean of g.")
 
 
 @figure("p4-drift-map", size=(FULL, 2.6), aspect="equal", alt=ALT)

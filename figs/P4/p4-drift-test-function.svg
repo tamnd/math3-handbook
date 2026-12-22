@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.77pt" height="155.13pt" viewBox="0 0 370.77 155.13">
-<!-- figure p4-drift-test-function from figs/P4/p4-drift-test-function.py, function slice_surface; no label -->
-<metadata id="m3-figure">{"name": "p4-drift-test-function", "source": "figs/P4/p4-drift-test-function.py", "function": "slice_surface", "labels": [], "sha256": "2c039048fa1ca036082450b190db537e143c684e02463b597f75f49e3b95ad5d", "alt": "Two panels. (a) A surface over a grid with a sharp peak of height 1 at the centre, which falls to about 0.34 at the corners, with dots at the centre and at three points two steps from it. (b) A grid of 13 by 13 signs: filled dots along the two axes and next to them, rings in four regions around the diagonals and at the centre."}</metadata>
+<!-- figure p4-drift-test-function from figs/P4/p4-drift-test-function.py, function slice_surface; fig:drift-test-function -->
+<metadata id="m3-figure">{"name": "p4-drift-test-function", "source": "figs/P4/p4-drift-test-function.py", "function": "slice_surface", "labels": ["fig:drift-test-function"], "sha256": "5df0b0588a015a3ea7b2e47100e08556b42d7ef28585429b58505c501b9f8b72", "alt": "Two panels. (a) A surface over a grid, flat at the height 1 over the centre and its four neighbours, which falls to about 0.34 at the corners, with dots at the centre and at three points two steps from it. (b) A grid of 13 by 13 signs: filled dots along the two axes and next to them, rings in four regions around the diagonals and at the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
