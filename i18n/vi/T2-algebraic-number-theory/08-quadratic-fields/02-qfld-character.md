@@ -39,7 +39,7 @@ Theo @prop:ramk-quadratic, một số nguyên tố $p$ phân nhánh trong $K$ kh
 
 ::: definition def:qfld-character (Đặc trưng của một trường bậc hai)
 Ta gọi **đặc trưng của trường bậc hai** có biệt thức $d$ là hàm $\chi_d$ trên các số nguyên dương với $\chi_d(1) = 1$ và $\chi_d(nn') = \chi_d(n)\chi_d(n')$, có tại các số nguyên tố $p$ các giá trị
-$$ \chi_d(p) = \begin{cases} 1 & \text{nếu } p \text{ phân rã trong } K, \\ -1 & \text{nếu } p \text{ quán tính}, \\ 0 & \text{nếu } p \text{ rẽ nhánh}. \end{cases} $$
+$$ \chi_d(p) = \begin{cases} 1 & \text{nếu } p \text{ phân rã trong } K, \\ -1 & \text{nếu } p \text{ trơ}, \\ 0 & \text{nếu } p \text{ phân nhánh}. \end{cases} $$
 Nó còn được gọi là **ký hiệu Kronecker** của $d$.
 :::
 
