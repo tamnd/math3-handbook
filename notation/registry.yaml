@@ -12024,3 +12024,6 @@ symbols:
     meaning: the angle of the Hardy function, the argument of pi^{-s/2} Gamma(s/2) at s = 1/2 + it
     concept: critical-line-zeta
     volume: T3
+    local:
+      - scope: N8/07-poisson-summation
+        meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
