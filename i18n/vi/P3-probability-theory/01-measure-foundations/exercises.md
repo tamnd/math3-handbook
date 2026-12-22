@@ -97,7 +97,7 @@ Cho $\Omega = \{0, 1\}^{\mathbb{N}}$. Với một tập hữu hạn $J \subseteq
 :::
 
 ::: exercise exr:pspace-borel-block {level=4 source=borel1909}
-Năm 1909, Borel chứng minh rằng hầu hết mọi số trong $[0, 1)$ đều chuẩn tắc trong cơ số $2$: mỗi khối $k$ chữ số xuất hiện với tần suất giới hạn $2^{-k}$. Hãy chứng minh trường hợp khối $1$, tức là luật mạnh cho các chữ số, bằng một chặn mômen bậc bốn và bổ đề thứ nhất của Borel và Cantelli như trong P1, Chương 10. Sau đó mở rộng chứng minh cho khối $11$, khi các biến chỉ thị của khối tại các vị trí $j$ và $j + 1$ không độc lập. Gợi ý: chia các vị trí thành các vị trí chẵn và các vị trí lẻ.
+Năm 1909, Borel chứng minh rằng hầu hết mọi số trong $[0, 1)$ đều chuẩn tắc trong cơ số $2$: mỗi khối $k$ chữ số xuất hiện với tần suất giới hạn $2^{-k}$. Hãy chứng minh trường hợp khối $1$, tức là luật mạnh cho các chữ số, bằng một cận mômen bậc bốn và bổ đề thứ nhất của Borel và Cantelli như trong P1, Chương 10. Sau đó mở rộng chứng minh cho khối $11$, khi các biến chỉ thị của khối tại các vị trí $j$ và $j + 1$ không độc lập. Gợi ý: chia các vị trí thành các vị trí chẵn và các vị trí lẻ.
 :::
 
 ::: exercise exr:pspace-cantor-compute {level=2 compute=true}
