@@ -51,7 +51,7 @@ Trừ đi cùng công thức đó với $X$ và $Y$ đổi chỗ, và trừ đi 
 Với một mặt trong $\mathbb{R}^3$, đây là các phương trình của G3 (@thm:egr-gauss-equation, @thm:egr-codazzi). Khi đó @eq:rcur-gauss-sectional nói rằng $K$ là định thức của dạng cơ bản thứ hai trong một cơ sở trực chuẩn của mặt phẳng tiếp xúc.
 
 ::: example ex:rcur-hypersurface (Các siêu mặt của $\mathbb{R}^{n+1}$)
-Cho $M$ có số chiều $n$ và một trường pháp tuyến đơn vị $\nu$, và cho $e_1, \dots, e_n$ là một cơ sở trực chuẩn gồm các vectơ riêng của $S_\nu$ với các giá trị riêng $\kappa_1, \dots, \kappa_n$. Khi đó $\mathrm{II}(e_i, e_j) = \kappa_i \delta_{ij} \nu$, và
+Cho $M$ có số chiều $n$ và một trường pháp tuyến đơn vị $\nu$, và cho $e_1, \dots, e_n$ là một cơ sở trực chuẩn gồm các vectơ riêng của $S_\nu$ với các trị riêng $\kappa_1, \dots, \kappa_n$. Khi đó $\mathrm{II}(e_i, e_j) = \kappa_i \delta_{ij} \nu$, và
 $$ K(e_i, e_j) = \kappa_i \kappa_j \quad (i \ne j) , \qquad \operatorname{scal} = \Big( \sum_i \kappa_i \Big)^2 - \sum_i \kappa_i^2 . $$ {#eq:rcur-hypersurface}
 Mặt cầu bán kính $r$ với $\nu = x/r$ có $\bar{\nabla}_X \nu = X/r$. Vậy $\mathrm{II}(X, Y) = -\frac{1}{r} \langle X, Y \rangle \nu$, mọi $\kappa_i = -\frac{1}{r}$, và ta lại được $K = \frac{1}{r^2}$. Vectơ độ cong trung bình của nó là $\vec{H} = -\frac{n}{r} \nu$, và vectơ này hướng về tâm.
 :::

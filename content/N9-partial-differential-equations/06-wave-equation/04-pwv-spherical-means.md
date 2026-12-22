@@ -12,7 +12,7 @@ For $r > 0$ this is @def:plp-spherical-mean for the function $u(\cdot, t)$. The 
 (a) The spheres $\partial B(x, r)$ around a fixed point $x$, here with $r = \frac12, 1, \frac32$. (b) The mean of $w(y) = \cos y_1$ in $\mathbb{R}^3$ over the sphere of radius $r$ around $x = 0$. It is $\frac{\sin r}{r}$, an even function of $r$ with the value $w(0) = 1$ at $r = 0$.
 :::
 
-::: proposition prop:pwv-epd (Equation of Euler, Poisson and Darboux)
+::: proposition prop:pwv-epd (Equation of Euler, Poisson and Darboux) {lean="none: Mathlib has no spherical means in R^n with their derivative in the radius"}
 Let $n \ge 2$ and $x \in \mathbb{R}^n$.
 
 1. Let $w \in C^k(\mathbb{R}^n)$ with $k \ge 2$. Then $M(x, r) = \frac{1}{n\omega_n} \int_{S^{n-1}} w(x + rz) \, d\sigma(z)$ is of class $C^k$ on $\mathbb{R}^n \times \mathbb{R}$. We have $M(x, 0) = w(x)$, $M_r(x, 0) = 0$ and $M_{rr}(x, 0) = \frac1n \Delta w(x)$. For $r \ne 0$
@@ -37,7 +37,7 @@ The integrand is continuous in $s$. We differentiate in $r$ and get $(r^{n-1} M_
 
 For $n = 3$ the equation @eq:pwv-epd becomes the equation of a string.
 
-::: corollary cor:pwv-string (The function $rM$ in three dimensions)
+::: corollary cor:pwv-string (The function $rM$ in three dimensions) {lean="none: needs the Euler-Poisson-Darboux equation for spherical means, which Mathlib does not have"}
 Let $n = 3$, and let $u$ and $M$ be as in part 2 of @prop:pwv-epd. Then $v(r, t) = rM(r, t)$ is of class $C^2$ on $\mathbb{R} \times [0, T]$ and odd in $r$. It satisfies
 $$ v_{tt} = v_{rr} , \qquad v(r, 0) = rM_g(x, r) , \quad v_t(r, 0) = rM_h(x, r) , \qquad v_r(0, t) = u(x, t) . $$ {#eq:pwv-radial-string}
 :::

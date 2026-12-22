@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:lcc-holonomy
 1. Đó là $\{ 1 \}$ với liên thông tầm thường. Với dải Möbius, đó là $\{ 1, -1 \}$.
 2. Nhóm này sinh bởi $e^{-2\pi ia}$. Nó hữu hạn khi và chỉ khi $a$ là số hữu tỉ.
-3. Theo @thm:lcc-flat-bundles, chúng tương ứng với các ma trận $B = \rho(\gamma)$ có $B^2 = 1$, sai khác phép liên hợp. Một ma trận như vậy chéo hóa được với các giá trị riêng $1$ và $-1$. Bội của $-1$ là $0, 1, \dots, r$, nên có $r + 1$ phân thớ.
+3. Theo @thm:lcc-flat-bundles, chúng tương ứng với các ma trận $B = \rho(\gamma)$ có $B^2 = 1$, sai khác phép liên hợp. Một ma trận như vậy chéo hóa được với các trị riêng $1$ và $-1$. Bội của $-1$ là $0, 1, \dots, r$, nên có $r + 1$ phân thớ.
 :::
 
 ::: answer chk:lcc-levi-civita

@@ -1,0 +1,11 @@
+key: schoenuhlenbeck1982
+type: article
+authors: [Richard Schoen, Karen Uhlenbeck]
+title: A regularity theory for harmonic maps
+journal: Journal of Differential Geometry
+volume: 17
+year: 1982
+pages: 307-335
+doi: 10.4310/jdg/1214436923
+open: true
+note: Proves that energy minimizing maps between manifolds are smooth outside a closed set of codimension at least 3.
