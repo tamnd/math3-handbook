@@ -26,7 +26,7 @@ Hai bản đồ $\varphi_1$ và $\varphi_2$ trên một mặt $X$, với các mi
 Một **tập bản đồ chỉnh hình** trên $X$ là một họ các bản đồ phức trên $X$ có miền xác định phủ $X$ và tương thích từng đôi một. Một tập bản đồ chỉnh hình là cực đại khi nó không nằm trong một tập bản đồ chỉnh hình lớn hơn. Một **cấu trúc phức** trên $X$ là một tập bản đồ chỉnh hình cực đại.
 :::
 
-Mỗi tập bản đồ chỉnh hình $\mathcal{A}$ nằm trong đúng một tập bản đồ cực đại. Tập này gồm mọi bản đồ phức tương thích với mỗi bản đồ của $\mathcal{A}$. Hai tập bản đồ cho cùng một cấu trúc phức khi và chỉ khi hợp của chúng là một tập bản đồ chỉnh hình. Đây là các khẳng định của @thm:smf-maximal-atlas, và chứng minh của nó vẫn đúng khi thay “trơn” bằng “chỉnh hình”. Điểm duy nhất cần kiểm tra là các bản đồ mới tương thích với nhau. Cho $\psi_1$ và $\psi_2$ tương thích với mọi bản đồ của $\mathcal{A}$, và cho $x$ nằm trong cả hai miền xác định. Lấy một bản đồ $\varphi$ của $\mathcal{A}$ tại $x$. Gần $\psi_1(x)$ ta có $\psi_2 \circ \psi_1^{-1} = (\psi_2 \circ \varphi^{-1}) \circ (\varphi \circ \psi_1^{-1})$, một hợp thành của các ánh xạ chỉnh hình. Tính chỉnh hình là một tính chất địa phương, nên $\psi_2 \circ \psi_1^{-1}$ chỉnh hình.
+Mỗi tập bản đồ chỉnh hình $\mathcal{A}$ nằm trong đúng một tập bản đồ tối đại. Tập này gồm mọi bản đồ phức tương thích với mỗi bản đồ của $\mathcal{A}$. Hai tập bản đồ cho cùng một cấu trúc phức khi và chỉ khi hợp của chúng là một tập bản đồ chỉnh hình. Đây là các khẳng định của @thm:smf-maximal-atlas, và chứng minh của nó vẫn đúng khi thay “trơn” bằng “chỉnh hình”. Điểm duy nhất cần kiểm tra là các bản đồ mới tương thích với nhau. Cho $\psi_1$ và $\psi_2$ tương thích với mọi bản đồ của $\mathcal{A}$, và cho $x$ nằm trong cả hai miền xác định. Lấy một bản đồ $\varphi$ của $\mathcal{A}$ tại $x$. Gần $\psi_1(x)$ ta có $\psi_2 \circ \psi_1^{-1} = (\psi_2 \circ \varphi^{-1}) \circ (\varphi \circ \psi_1^{-1})$, một hợp thành của các ánh xạ chỉnh hình. Tính chỉnh hình là một tính chất địa phương, nên $\psi_2 \circ \psi_1^{-1}$ chỉnh hình.
 
 Vì thế trong thực hành một cấu trúc phức được cho bởi một tập bản đồ, thường chỉ có hai hoặc ba bản đồ, và ta gọi tên cấu trúc theo tập bản đồ đó. Một bản đồ của cấu trúc là một tọa độ địa phương. Một bản đồ $\varphi$ với $\varphi(p) = 0$ được gọi là có tâm tại $p$, và ta thường viết $z$ cho $\varphi$ và cho các giá trị của nó.
 
@@ -59,5 +59,5 @@ Cơ sở đếm được trong @def:rsurf-riemann-surface cần cho các phân h
 ::: check chk:rsurf-charts
 1. Chứng tỏ rằng các bản đồ $z$ và $2z + 1$ trên $\mathbb{C}$ là tương thích, còn $z$ và $z|z|$ thì không.
 2. Cho $f = u + iv$ với $f(z) = z^2$. Tính định thức Jacobi của $(u, v)$ tại $z = 1 + i$, và so sánh với $|f'(z)|^2$.
-3. Vì sao một bản đồ tương thích với mỗi bản đồ của $\mathcal{A}$ thì tương thích với mỗi bản đồ của tập bản đồ cực đại của $\mathcal{A}$?
+3. Vì sao một bản đồ tương thích với mỗi bản đồ của $\mathcal{A}$ thì tương thích với mỗi bản đồ của tập bản đồ tối đại của $\mathcal{A}$?
 :::

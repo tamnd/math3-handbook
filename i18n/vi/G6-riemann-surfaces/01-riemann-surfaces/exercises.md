@@ -48,7 +48,7 @@ Cho $C = \{ x^2 + y^2 = 1 \} \subset \mathbb{C}^2$.
 ::: exercise exr:rsurf-fermat {level=2}
 Cho $C$ là đường cong Fermat $x^d + y^d = z^d$ với $d \ge 2$, và $\zeta = e^{2 \pi i/d}$.
 
-1. Tìm trực tiếp các điểm kỳ dị của nó, và $d$ điểm tại vô cùng của nó.
+1. Tìm trực tiếp các điểm kỳ dị của nó, và $d$ điểm ở vô cực của nó.
 2. Chứng tỏ rằng phía trên mỗi $x$ với $x^d \neq 1$, đường cong afin có $d$ điểm $(x, \zeta^k y)$.
 3. Thác triển $y$ dọc một đường đóng nhỏ quanh $x = 1$, và chứng tỏ rằng nó trở về thành $\zeta y$. Suy ra rằng $C$ liên thông.
 :::
@@ -72,7 +72,7 @@ Cho $F \colon X \to Y$ là một ánh xạ chỉnh hình, với $X$ compact.
 ::: exercise exr:rsurf-klein-points {level=2}
 Cho $C$ là đường bậc bốn Klein $x^3 y + y^3 z + z^3 x = 0$.
 
-1. Tìm các điểm của nó trên đường thẳng tại vô cùng $z = 0$ và trên các đường thẳng $x = 0$ và $y = 0$.
+1. Tìm các điểm của nó trên đường thẳng ở vô cực $z = 0$ và trên các đường thẳng $x = 0$ và $y = 0$.
 2. Đếm bằng tay các điểm của nó trên $\mathbb{F}_2$ và $\mathbb{F}_3$, và so sánh với @alg:rsurf-singular.
 3. Chứng tỏ rằng $(x : y : z) \mapsto (y : z : x)$ biến $C$ lên chính nó.
 :::
@@ -139,7 +139,7 @@ Dùng gói Go `continuation`, hoặc một chương trình của riêng bạn th
 
 1. Bắt đầu tại $x = 1/2$ với $y_0 = i \sqrt{31/32}$. Đi theo $y$ một vòng quanh đường tròn $|x - 1| = 1/2$, và cho biết nó trở về $y_0$ hay về $- y_0$.
 2. Bắt đầu tại $x = 2$ với $y_0 = \sqrt{31}$, và đi theo $y$ một vòng quanh đường tròn $|x| = 2$, đường tròn này bao quanh cả năm nghiệm.
-3. Giải thích cả hai câu trả lời bằng các điểm rẽ nhánh của Mục 1.6 và điểm tại vô cùng của Mục 1.7.
+3. Giải thích cả hai câu trả lời bằng các điểm rẽ nhánh của Mục 1.6 và điểm ở vô cực của Mục 1.7.
 :::
 
 ::: exercise exr:rsurf-lean {level=2 lean=true}

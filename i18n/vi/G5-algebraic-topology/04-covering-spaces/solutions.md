@@ -92,7 +92,7 @@ Nếu $k \cdot z = z$ và $z_j \ne 0$ thì $\zeta^{k r_j} = 1$, nên $m$ chia h�
 :::
 
 ::: solution exr:covr-torus-klein
-Theo công thức của @ex:covr-klein, $a^m b^{2 k} (x, y) = (x + m, y + 2 k)$. Các ánh xạ này tạo thành nhóm con $G_0 = \{ a^m b^n : n \text{ even} \}$, là hạt nhân của đồng cấu $G \to \mathbb{Z}/2$, $a^m b^n \mapsto n \bmod 2$. Vậy $G_0$ chuẩn tắc và có chỉ số $2$. Không gian quỹ đạo $\mathbb{R}^2 / G_0$ là thương của $\mathbb{R}^2$ theo lưới sinh bởi $(1, 0)$ và $(0, 2)$, một mặt xuyến. Nhóm $G / G_0 \cong \mathbb{Z}/2$ tác động lên mặt xuyến này bằng ánh xạ cảm sinh bởi $b$, $(x, y) \mapsto (-x, y + 1)$, và ánh xạ này không có điểm bất động, vì nó thay đổi $y$ một lượng $1 \bmod 2$. Theo @lem:covr-finite-free và @thm:covr-orbit, phép chiếu thương $T^2 \to T^2 / (\mathbb{Z}/2) = \mathbb{R}^2 / G$ là một ánh xạ phủ $2$ lá. Nhóm con của nó là $G_0 = \langle a, b^2 \rangle$ trong $\pi_1(K) \cong G$.
+Theo công thức của @ex:covr-klein, $a^m b^{2 k} (x, y) = (x + m, y + 2 k)$. Các ánh xạ này tạo thành nhóm con $G_0 = \{ a^m b^n : n \text{ even} \}$, là hạt nhân của đồng cấu $G \to \mathbb{Z}/2$, $a^m b^n \mapsto n \bmod 2$. Vậy $G_0$ chuẩn tắc và có chỉ số $2$. Không gian quỹ đạo $\mathbb{R}^2 / G_0$ là thương của $\mathbb{R}^2$ theo dàn sinh bởi $(1, 0)$ và $(0, 2)$, một mặt xuyến. Nhóm $G / G_0 \cong \mathbb{Z}/2$ tác động lên mặt xuyến này bằng ánh xạ cảm sinh bởi $b$, $(x, y) \mapsto (-x, y + 1)$, và ánh xạ này không có điểm bất động, vì nó thay đổi $y$ một lượng $1 \bmod 2$. Theo @lem:covr-finite-free và @thm:covr-orbit, phép chiếu thương $T^2 \to T^2 / (\mathbb{Z}/2) = \mathbb{R}^2 / G$ là một ánh xạ phủ $2$ lá. Nhóm con của nó là $G_0 = \langle a, b^2 \rangle$ trong $\pi_1(K) \cong G$.
 :::
 
 ::: solution exr:covr-sheets-divide

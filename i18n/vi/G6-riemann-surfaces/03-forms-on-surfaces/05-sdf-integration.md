@@ -57,7 +57,7 @@ Cho $\omega$ là một $1$-dạng đóng trên $X$ và $c \in H_1(X, \mathbb{Z})
 Hai dạng $\omega$ và $\omega + dF$ có cùng các chu kỳ. Theo @thm:drc-de-rham, các chu kỳ xác định lớp của $\omega$ trong đối đồng điều de Rham với hệ số phức, và mỗi đồng cấu $H_1(X, \mathbb{Z}) \to \mathbb{C}$ là ánh xạ chu kỳ của một dạng đóng. Trên một mặt compact, nếu mọi chu kỳ của $\omega \in \Omega(X)$ đều bằng $0$ thì $\omega = dF$ với $F$ chỉnh hình trên $X$, nên $F$ là hằng số (@thm:rsurf-compact-constant) và $\omega = 0$.
 
 ::: example ex:sdf-torus-periods (Các chu kỳ của $dz$ trên một xuyến)
-Cho $X = \mathbb{C}/\Lambda$. Một đường đi kín $\gamma$ tại $[0]$ nâng lên thành một đường đi $\tilde{\gamma}$ trong $\mathbb{C}$ từ $0$ đến một $\lambda \in \Lambda$ nào đó, và $\int_\gamma dz = \int_{\tilde{\gamma}} dz = \lambda$. Mỗi $\lambda$ đều xuất hiện. Vậy tập các chu kỳ của $dz$ là lưới $\Lambda$, và ta có thể khôi phục xuyến từ vi phân chỉnh hình của nó. Ánh xạ chu kỳ là một đẳng cấu $H_1(X, \mathbb{Z}) \to \Lambda$, nên hai vòng có cùng $\lambda$ thì đồng điều với nhau (@fig:sdf-cycles).
+Cho $X = \mathbb{C}/\Lambda$. Một đường đi kín $\gamma$ tại $[0]$ nâng lên thành một đường đi $\tilde{\gamma}$ trong $\mathbb{C}$ từ $0$ đến một $\lambda \in \Lambda$ nào đó, và $\int_\gamma dz = \int_{\tilde{\gamma}} dz = \lambda$. Mỗi $\lambda$ đều xuất hiện. Vậy tập các chu kỳ của $dz$ là dàn $\Lambda$, và ta có thể khôi phục xuyến từ vi phân chỉnh hình của nó. Ánh xạ chu kỳ là một đẳng cấu $H_1(X, \mathbb{Z}) \to \Lambda$, nên hai vòng có cùng $\lambda$ thì đồng điều với nhau (@fig:sdf-cycles).
 :::
 
 ::: figure fig:sdf-cycles {fig=g6-sdf-cycles width=0.9}

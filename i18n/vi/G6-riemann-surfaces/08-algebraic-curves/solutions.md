@@ -94,7 +94,7 @@ Hàm $f^i w^j$ nằm trong $L((i + j) D)$, và $i + j \leq 4d - 2$. Vậy cả $
 
 ::: solution exr:acrv-two-branches
 1. Hàm $a$ là một bản đồ tại cả hai điểm. Một chuỗi lũy thừa $H$ cho các mầm $h_1 = H(a, \beta_1(a))$ và $h_2 = H(a, \beta_2(a))$. Hiệu $h_2 - h_1$ chia hết cho $\beta_2 - \beta_1$, do đó chia hết cho $a^m$. Ngược lại, giả sử $h_2 - h_1 = a^m u$. Vì $\beta_2 - \beta_1 = a^m e$ với $e(0) \neq 0$, chuỗi $H = h_1(a) + (b - \beta_1(a)) \, u(a)/e(a)$ cho cặp $(h_1, h_2)$. Vậy $\mathcal{O}$ được cho bởi $m$ điều kiện độc lập: $m$ hệ số đầu tiên của $h_1$ và $h_2$ trùng nhau. Do đó $\delta_q = m$.
-2. Với $a = x/y$ và $b = 1/y$, đường cong là $b^2 = a^4 - b^4$. Tại hai điểm ở vô cùng, $x$ có một cực điểm đơn và $y$ có một cực điểm kép, nên $a$ là một bản đồ, và $b/a^2 = y/x^2$ nhận các giá trị $1$ và $-1$. Vậy $\beta_1 - \beta_2 = 2a^2 + \cdots$, và $\delta = 2$. Đường cong không có điểm kỳ dị nào khác. Công thức cho $3 - 2 = 1$, và @prop:brc-hyperelliptic-genus cho $\lceil 4/2 \rceil - 1 = 1$.
+2. Với $a = x/y$ và $b = 1/y$, đường cong là $b^2 = a^4 - b^4$. Tại hai điểm ở vô cực, $x$ có một cực điểm đơn và $y$ có một cực điểm kép, nên $a$ là một bản đồ, và $b/a^2 = y/x^2$ nhận các giá trị $1$ và $-1$. Vậy $\beta_1 - \beta_2 = 2a^2 + \cdots$, và $\delta = 2$. Đường cong không có điểm kỳ dị nào khác. Công thức cho $3 - 2 = 1$, và @prop:brc-hyperelliptic-genus cho $\lceil 4/2 \rceil - 1 = 1$.
 :::
 
 ::: solution exr:acrv-origin

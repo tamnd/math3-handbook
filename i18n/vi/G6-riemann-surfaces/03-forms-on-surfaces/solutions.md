@@ -147,7 +147,7 @@ Tích của chúng là $c^2 (x - e_1)(x - e_3)/(x - e_2)^3 = c^2 h(x)/(x - e_2)^
 1. Trên $\gamma$ ta có $y = (1 - x^d)^{1/d}$. Với $t = x^d$, $x^{r - 1} \, dx = \frac{1}{d} t^{r/d - 1} \, dt$ và $y^{s - d} = (1 - t)^{s/d - 1}$. Vậy tích phân bằng $\frac{1}{d} \int_0^1 t^{r/d - 1} (1 - t)^{s/d - 1} \, dt$.
 2. Đường $\gamma$ chạy từ $(0, 1)$ đến $(1, 0)$, $A \gamma$ từ $(0, 1)$ đến $(\zeta, 0)$, $B \gamma$ từ $(0, \zeta)$ đến $(1, 0)$, và $A B \gamma$ từ $(0, \zeta)$ đến $(\zeta, 0)$. Trong $\partial \kappa$, điểm $(0, 1)$ có hệ số $-1 + 1$, $(1, 0)$ có hệ số $1 - 1$, $(\zeta, 0)$ có hệ số $-1 + 1$ và $(0, \zeta)$ có hệ số $1 - 1$.
 3. Ta có $A^* \omega_{r,s} = \zeta^r \omega_{r,s}$ và $B^* \omega_{r,s} = \zeta^{s - d} \omega_{r,s} = \zeta^s \omega_{r,s}$. Vậy tích phân dọc $\kappa$ bằng $1 - \zeta^r - \zeta^s + \zeta^{r + s} = (1 - \zeta^r)(1 - \zeta^s)$ nhân với tích phân dọc $\gamma$. Dọc $A^j B^k \kappa$ có thêm thừa số $\zeta^{jr + ks}$.
-4. Với $d = 3$, dạng duy nhất là $\omega_{1,1} = dx/y^2$. Các thừa số $\zeta^{j + k}$ là $1, \zeta, \zeta^2$, sinh ra nhóm $\mathbb{Z}[\zeta] = \mathbb{Z} + \mathbb{Z} \zeta$. Vì $(1 - \zeta)^2 = - 3 \zeta$, lưới là $\frac{1}{3} (1 - \zeta)^2 B(\frac{1}{3}, \frac{1}{3}) \cdot \mathbb{Z}[\zeta] = B(\frac{1}{3}, \frac{1}{3}) \cdot \mathbb{Z}[\zeta]$.
+4. Với $d = 3$, dạng duy nhất là $\omega_{1,1} = dx/y^2$. Các thừa số $\zeta^{j + k}$ là $1, \zeta, \zeta^2$, sinh ra nhóm $\mathbb{Z}[\zeta] = \mathbb{Z} + \mathbb{Z} \zeta$. Vì $(1 - \zeta)^2 = - 3 \zeta$, dàn là $\frac{1}{3} (1 - \zeta)^2 B(\frac{1}{3}, \frac{1}{3}) \cdot \mathbb{Z}[\zeta] = B(\frac{1}{3}, \frac{1}{3}) \cdot \mathbb{Z}[\zeta]$.
 :::
 
 ::: solution exr:sdf-compute

@@ -20,7 +20,7 @@ Cho $X$ là mặt Riemann compact của $y^2 = x^5 - 1$ trong Mục 1.7. Đó l�
 
 ## Hàm Weierstrass
 
-Cho $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ là một lưới (@def:ell-lattice), và cho $\wp$ là hàm Weierstrass của nó (@def:ell-wp). Hàm này eliptic, nên nó cho một hàm trên hình xuyến $\mathbb{C}/\Lambda$ (@def:ell-torus). Các cực điểm duy nhất của nó là các điểm của $\Lambda$, nơi nó có phần chính $1/z^2$. Vậy nó là một ánh xạ chỉnh hình $\wp \colon \mathbb{C}/\Lambda \to \mathbb{P}^1$, với $\wp(0) = \infty$.
+Cho $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ là một dàn (@def:ell-lattice), và cho $\wp$ là hàm Weierstrass của nó (@def:ell-wp). Hàm này eliptic, nên nó cho một hàm trên hình xuyến $\mathbb{C}/\Lambda$ (@def:ell-torus). Các cực điểm duy nhất của nó là các điểm của $\Lambda$, nơi nó có phần chính $1/z^2$. Vậy nó là một ánh xạ chỉnh hình $\wp \colon \mathbb{C}/\Lambda \to \mathbb{P}^1$, với $\wp(0) = \infty$.
 
 ::: proposition prop:brc-wp-degree (Hàm $\wp$ trên hình xuyến)
 Mỗi giá trị $c \in \mathbb{P}^1$ được $\wp$ nhận tại hai điểm của $\mathbb{C}/\Lambda$, tính cả bội. Các nghịch ảnh của $\wp(z)$ là $z$ và $-z$. Chúng trùng nhau đúng tại bốn điểm có $2z \in \Lambda$, đó là

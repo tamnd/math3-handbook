@@ -40,7 +40,7 @@ $$ h \colon S^3 \to \mathbb{C}P^1 , \qquad h(z_1, z_2) = [z_1 : z_2] . $$ {#eq:c
 Thớ của $h$ trên một điểm là đường tròn $\{ (\lambda z_1, \lambda z_2) : |\lambda| = 1 \}$. Hai thớ bất kỳ là hai đường tròn móc vào nhau trong $S^3$, như @fig:cup-hopf-linking cho thấy sau một phép chiếu nổi xuống $\mathbb{R}^3$.
 
 ::: figure fig:cup-hopf-linking {fig=g5-cup-hopf-linking width=0.85}
-Các thớ của $h \colon S^3 \to S^2$, vẽ trong $\mathbb{R}^3$ bằng phép chiếu nổi từ một điểm của $S^3$. Mỗi thớ là một đường tròn, thớ đi qua điểm ở vô cùng là trục thẳng đứng, và hai thớ bất kỳ móc vào nhau một lần.
+Các thớ của $h \colon S^3 \to S^2$, vẽ trong $\mathbb{R}^3$ bằng phép chiếu nổi từ một điểm của $S^3$. Mỗi thớ là một đường tròn, thớ đi qua điểm ở vô cực là trục thẳng đứng, và hai thớ bất kỳ móc vào nhau một lần.
 :::
 
 ::: theorem thm:cup-hopf-map (Ánh xạ Hopf)

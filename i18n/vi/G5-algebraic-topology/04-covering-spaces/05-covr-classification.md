@@ -97,7 +97,7 @@ Sự phân loại cho đường tròn. (a) Một số nhóm con của $\pi_1(S^1
 :::
 
 ::: example ex:covr-classification-examples (Các không gian phủ của những không gian quen thuộc)
-Các nhóm con của $\pi_1(S^1) = \mathbb{Z}$ là $0$ và $n \mathbb{Z}$ với $n \ge 1$. Vậy mỗi không gian phủ liên thông đường của đường tròn đẳng cấu với $\mathbb{R} \to S^1$ hoặc với $z \mapsto z^n$. Với $n \ge 2$, nhóm $\pi_1(\mathbb{R}P^n) = \mathbb{Z}/2$ có hai nhóm con, nên $\mathbb{R}P^n$ có hai không gian phủ liên thông đường: chính nó và $S^n$. Các nhóm con chỉ số $k$ trong $\pi_1(T^2) = \mathbb{Z}^2$ là các lưới con chỉ số $k$, và mỗi lưới con cho một mặt xuyến với một ánh xạ phủ $k$ lá tới $T^2$. Chẳng hạn dàn sinh bởi $(2, 0)$ và $(0, 3)$ cho ánh xạ $(x, y) \mapsto (2 x, 3 y)$ của mặt phẳng, đọc trên $\mathbb{R}^2 / \mathbb{Z}^2$, với $6$ lá (@exr:covr-torus-six).
+Các nhóm con của $\pi_1(S^1) = \mathbb{Z}$ là $0$ và $n \mathbb{Z}$ với $n \ge 1$. Vậy mỗi không gian phủ liên thông đường của đường tròn đẳng cấu với $\mathbb{R} \to S^1$ hoặc với $z \mapsto z^n$. Với $n \ge 2$, nhóm $\pi_1(\mathbb{R}P^n) = \mathbb{Z}/2$ có hai nhóm con, nên $\mathbb{R}P^n$ có hai không gian phủ liên thông đường: chính nó và $S^n$. Các nhóm con chỉ số $k$ trong $\pi_1(T^2) = \mathbb{Z}^2$ là các dàn con chỉ số $k$, và mỗi dàn con cho một mặt xuyến với một ánh xạ phủ $k$ lá tới $T^2$. Chẳng hạn dàn sinh bởi $(2, 0)$ và $(0, 3)$ cho ánh xạ $(x, y) \mapsto (2 x, 3 y)$ của mặt phẳng, đọc trên $\mathbb{R}^2 / \mathbb{Z}^2$, với $6$ lá (@exr:covr-torus-six).
 :::
 
 ::: check chk:covr-classification

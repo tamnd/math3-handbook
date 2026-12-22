@@ -67,7 +67,7 @@ Trên xuyến, $l(D) = \deg D$ khi bậc dương, ít hơn một so với trên 
 Cho $h$ là một đa thức bậc $2g + 1$ có các nghiệm phân biệt, với $g \geq 1$, và cho $X$ là mặt compact $y^2 = h(x)$ giống $g$. Mặt này có một điểm $\infty$ duy nhất nằm trên $x = \infty$. Trong các bản đồ @eq:sdf-hyperelliptic-charts, hàm $v$ là một bản đồ tại đó, $u = 1/x$ có cấp $2$ và $y = v/u^{g + 1}$ có cấp $1 - 2(g + 1)$. Vậy
 $$ \operatorname{ord}_\infty x = -2 , \qquad \operatorname{ord}_\infty y = -(2g + 1) . $$ {#eq:divl-hyperelliptic-orders}
 
-::: proposition prop:divl-hyperelliptic-basis (Các hàm chỉ có cực điểm tại vô cùng)
+::: proposition prop:divl-hyperelliptic-basis (Các hàm chỉ có cực điểm ở vô cực)
 Cho $X$ là mặt $y^2 = h(x)$ với $\deg h = 2g + 1$. Các hàm phân hình trên $X$ không có cực điểm ngoài $\infty$ là các hàm $a(x) + b(x) \, y$ với $a$ và $b$ là đa thức. Với $n \geq 0$, các hàm
 $$ x^i y^j , \qquad i \geq 0 , \quad j \in \{ 0, 1 \} , \quad 2i + (2g + 1) j \leq n , $$ {#eq:divl-hyperelliptic-basis}
 lập thành một cơ sở của $L(n \infty)$.

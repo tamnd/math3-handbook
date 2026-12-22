@@ -25,11 +25,11 @@ Cho $n \ge 1$, và viết đường tròn dưới dạng các số phức có m�
 :::
 
 ::: example ex:covr-plane-torus (Mặt phẳng phía trên mặt xuyến)
-Cho $q \colon \mathbb{R}^2 \to T^2 = S^1 \times S^1$ là $q(x, y) = (p(x), p(y))$. Hai điểm có cùng ảnh đúng khi chúng sai khác nhau một vectơ của lưới $\mathbb{Z}^2$. Cho $U$ là ảnh của một hình vuông mở cạnh $1$, chẳng hạn $(x_1 - \frac12, x_1 + \frac12) \times (y_1 - \frac12, y_1 + \frac12)$. Nghịch ảnh của nó là hợp của các ảnh tịnh tiến của hình vuông bởi $\mathbb{Z}^2$, các ảnh này rời nhau, và $q$ ánh xạ mỗi ảnh tịnh tiến đồng phôi lên $U$. Một vòng tại $q(0, 0)$ nâng thành một đường từ $(0, 0)$ tới một điểm lưới $(m, n)$, và theo @cor:fgrp-torus lớp của nó trong $\pi_1(T^2) \cong \mathbb{Z}^2$ là $(m, n)$ (@fig:covr-torus-plane).
+Cho $q \colon \mathbb{R}^2 \to T^2 = S^1 \times S^1$ là $q(x, y) = (p(x), p(y))$. Hai điểm có cùng ảnh đúng khi chúng sai khác nhau một vectơ của dàn $\mathbb{Z}^2$. Cho $U$ là ảnh của một hình vuông mở cạnh $1$, chẳng hạn $(x_1 - \frac12, x_1 + \frac12) \times (y_1 - \frac12, y_1 + \frac12)$. Nghịch ảnh của nó là hợp của các ảnh tịnh tiến của hình vuông bởi $\mathbb{Z}^2$, các ảnh này rời nhau, và $q$ ánh xạ mỗi ảnh tịnh tiến đồng phôi lên $U$. Một vòng tại $q(0, 0)$ nâng thành một đường từ $(0, 0)$ tới một điểm dàn $(m, n)$, và theo @cor:fgrp-torus lớp của nó trong $\pi_1(T^2) \cong \mathbb{Z}^2$ là $(m, n)$ (@fig:covr-torus-plane).
 :::
 
 ::: figure fig:covr-torus-plane {fig=g5-covr-torus-plane width=0.9}
-Mặt phẳng phía trên mặt xuyến. (a) Mặt phẳng với lưới $\mathbb{Z}^2$ và các hình vuông cạnh $1$. Đường đậm là phép nâng từ $(0, 0)$ của một vòng trong mặt xuyến, và nó kết thúc tại điểm lưới $(2, 1)$. (b) Cùng vòng đó trên mặt xuyến, vẽ trên hình vuông của @fig:fgrp-torus-loops. Nó bắt đầu và kết thúc tại góc, và trên đường đi nó cắt cạnh thẳng đứng một lần, nên hình vuông cắt nó thành hai mảnh.
+Mặt phẳng phía trên mặt xuyến. (a) Mặt phẳng với dàn $\mathbb{Z}^2$ và các hình vuông cạnh $1$. Đường đậm là phép nâng từ $(0, 0)$ của một vòng trong mặt xuyến, và nó kết thúc tại điểm dàn $(2, 1)$. (b) Cùng vòng đó trên mặt xuyến, vẽ trên hình vuông của @fig:fgrp-torus-loops. Nó bắt đầu và kết thúc tại góc, và trên đường đi nó cắt cạnh thẳng đứng một lần, nên hình vuông cắt nó thành hai mảnh.
 :::
 
 ::: example ex:covr-sphere-projective (Mặt cầu phía trên mặt phẳng xạ ảnh)

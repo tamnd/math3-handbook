@@ -75,17 +75,17 @@ Theo @thm:ajac-abel, $A$ được định nghĩa tốt và đơn ánh trên $\op
 ## Giống 1
 
 ::: theorem thm:ajac-genus-one (Các mặt giống 1 là xuyến)
-Cho $X$ là một mặt Riemann compact giống $1$ với một $\omega \in \Omega(X)$ khác không và lưới chu kỳ $\Lambda$ của nó. Ánh xạ Abel-Jacobi $A \colon X \to \mathbb{C}/\Lambda$ là song chỉnh hình.
+Cho $X$ là một mặt Riemann compact giống $1$ với một $\omega \in \Omega(X)$ khác không và dàn chu kỳ $\Lambda$ của nó. Ánh xạ Abel-Jacobi $A \colon X \to \mathbb{C}/\Lambda$ là song chỉnh hình.
 :::
 
 ::: proof
 Ánh xạ $A$ chỉnh hình và đơn ánh theo @thm:ajac-embedding. Nó không phải là hằng, nên nó là toàn ánh theo @prop:rsurf-onto. Đạo hàm của nó khác $0$ tại mọi điểm, nên ánh xạ ngược là chỉnh hình.
 :::
 
-Theo @eq:ajac-change, các số $\tau$ của mọi cơ sở chính tắc của $X$ lập thành một quỹ đạo của $\operatorname{SL}_2(\mathbb{Z})$. Một ánh xạ song chỉnh hình chuyển cơ sở chính tắc thành cơ sở chính tắc, nên quỹ đạo này như nhau đối với các mặt song chỉnh hình. Vì $X \cong \mathbb{C}/(\mathbb{Z} + \tau\mathbb{Z})$, hai mặt giống $1$ song chỉnh hình với nhau khi và chỉ khi chúng có cùng quỹ đạo. Định lý cũng cho một lưới ứng với mỗi đường bậc ba.
+Theo @eq:ajac-change, các số $\tau$ của mọi cơ sở chính tắc của $X$ lập thành một quỹ đạo của $\operatorname{SL}_2(\mathbb{Z})$. Một ánh xạ song chỉnh hình chuyển cơ sở chính tắc thành cơ sở chính tắc, nên quỹ đạo này như nhau đối với các mặt song chỉnh hình. Vì $X \cong \mathbb{C}/(\mathbb{Z} + \tau\mathbb{Z})$, hai mặt giống $1$ song chỉnh hình với nhau khi và chỉ khi chúng có cùng quỹ đạo. Định lý cũng cho một dàn ứng với mỗi đường bậc ba.
 
-::: example ex:ajac-cubic (Lưới của một đường bậc ba)
-Cho $a, b \in \mathbb{C}$ sao cho $4x^3 - ax - b$ có các nghiệm phân biệt, cho $X$ là mặt compact $y^2 = 4x^3 - ax - b$, và lấy $\omega = dx/y$ và $p_0 = \infty$. Cho $\Lambda$ là lưới các chu kỳ của $\omega$ và $z$ là tọa độ của $\mathbb{C}/\Lambda$. Theo @thm:ajac-genus-one, $x$ và $y$ là các hàm của $z$ trên $\mathbb{C}/\Lambda$, và $A^* dz = \omega$ cho $x'(z) = y$. Vậy $x'^2 = 4x^3 - ax - b$. Hàm $x$ có một cực điểm, cấp $2$, tại $z = 0$. Nó là hàm chẵn, vì $\sigma(x, y) = (x, -y)$ thỏa $\sigma^* \omega = - \omega$ và giữ cố định $\infty$. Thay $x = c z^{-2} + k + O(z^2)$ với $c \neq 0$ vào phương trình. Các số hạng chứa $z^{-6}$ cho $4c^2 = 4c^3$, nên $c = 1$. Các số hạng chứa $z^{-4}$ cho $0 = 12 k$. Vậy $x - \wp$ không có cực điểm và nhận giá trị $0$ tại $z = 0$. Nó bằng $0$, và theo @thm:ell-differential-equation, $x = \wp(z)$, $y = \wp'(z)$, $a = g_2(\Lambda)$ và $b = g_3(\Lambda)$. Nghịch đảo của phép tham số hóa là tích phân eliptic $z = \int_\infty^{(x, y)} dx/y$, sai khác các chu kỳ.
+::: example ex:ajac-cubic (Dàn của một đường bậc ba)
+Cho $a, b \in \mathbb{C}$ sao cho $4x^3 - ax - b$ có các nghiệm phân biệt, cho $X$ là mặt compact $y^2 = 4x^3 - ax - b$, và lấy $\omega = dx/y$ và $p_0 = \infty$. Cho $\Lambda$ là dàn các chu kỳ của $\omega$ và $z$ là tọa độ của $\mathbb{C}/\Lambda$. Theo @thm:ajac-genus-one, $x$ và $y$ là các hàm của $z$ trên $\mathbb{C}/\Lambda$, và $A^* dz = \omega$ cho $x'(z) = y$. Vậy $x'^2 = 4x^3 - ax - b$. Hàm $x$ có một cực điểm, cấp $2$, tại $z = 0$. Nó là hàm chẵn, vì $\sigma(x, y) = (x, -y)$ thỏa $\sigma^* \omega = - \omega$ và giữ cố định $\infty$. Thay $x = c z^{-2} + k + O(z^2)$ với $c \neq 0$ vào phương trình. Các số hạng chứa $z^{-6}$ cho $4c^2 = 4c^3$, nên $c = 1$. Các số hạng chứa $z^{-4}$ cho $0 = 12 k$. Vậy $x - \wp$ không có cực điểm và nhận giá trị $0$ tại $z = 0$. Nó bằng $0$, và theo @thm:ell-differential-equation, $x = \wp(z)$, $y = \wp'(z)$, $a = g_2(\Lambda)$ và $b = g_3(\Lambda)$. Nghịch đảo của phép tham số hóa là tích phân eliptic $z = \int_\infty^{(x, y)} dx/y$, sai khác các chu kỳ.
 :::
 
 ::: check chk:ajac-inversion

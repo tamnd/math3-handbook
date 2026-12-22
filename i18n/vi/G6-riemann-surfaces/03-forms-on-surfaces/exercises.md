@@ -128,7 +128,7 @@ Cho $C$ là đường cong Fermat $x^d + y^d = 1$ với $d \geq 3$, và $\zeta =
 1. Cho $\gamma$ là đường đi gồm các điểm thực với $x$ từ $0$ đến $1$ và $y \geq 0$. Chứng minh rằng $\int_\gamma \omega_{r,s} = \frac{1}{d} B(\frac{r}{d}, \frac{s}{d})$, với [[beta-function|hàm beta]] $B$ của @def:gz-beta.
 2. Cho $A(x, y) = (\zeta x, y)$ và $B(x, y) = (x, \zeta y)$ trên $C$. Chứng minh rằng xích $\kappa = \gamma - A \gamma - B \gamma + A B \gamma$ là một chu trình.
 3. Chứng minh rằng $\int_\kappa \omega_{r,s} = \frac{1}{d} (1 - \zeta^r)(1 - \zeta^s) B(\frac{r}{d}, \frac{s}{d})$, và tìm các tích phân dọc $A^j B^k \kappa$.
-4. Rohrlich chứng minh rằng các chu trình $A^j B^k \kappa$ sinh ra $H_1(C, \mathbb{Z})$. Suy ra lưới các chu kỳ với $d = 3$.
+4. Rohrlich chứng minh rằng các chu trình $A^j B^k \kappa$ sinh ra $H_1(C, \mathbb{Z})$. Suy ra dàn các chu kỳ với $d = 3$.
 :::
 
 ::: exercise exr:sdf-compute {level=2 compute=true}

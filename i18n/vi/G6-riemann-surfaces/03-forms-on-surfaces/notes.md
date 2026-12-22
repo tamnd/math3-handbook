@@ -16,7 +16,7 @@ Toán tử $\bar{\partial}$ mang tên Dolbeault, người vào năm 1953 đã x�
 
 ## Đi tiếp từ đây
 
-Chương 4 làm đầy đủ tích trong của Mục 3.7 thành một không gian Hilbert, và tìm một dạng điều hòa trong mỗi lớp đối đồng điều. Điều này cho các hàm và các vi phân có cực điểm cho trước trên mọi mặt compact, nên giả thiết của @thm:sdf-degree không còn cần nữa. Chương 4 chứng minh $\dim \Omega(X) = g$. Chương 7 gom các chu kỳ của một cơ sở của $\Omega(X)$ thành một lưới trong $\mathbb{C}^g$, giống như $\Lambda$ đến từ $dz$ trên một xuyến.
+Chương 4 làm đầy đủ tích trong của Mục 3.7 thành một không gian Hilbert, và tìm một dạng điều hòa trong mỗi lớp đối đồng điều. Điều này cho các hàm và các vi phân có cực điểm cho trước trên mọi mặt compact, nên giả thiết của @thm:sdf-degree không còn cần nữa. Chương 4 chứng minh $\dim \Omega(X) = g$. Chương 7 gom các chu kỳ của một cơ sở của $\Omega(X)$ thành một dàn trong $\mathbb{C}^g$, giống như $\Lambda$ đến từ $dz$ trên một xuyến.
 
 Trong Mathlib [@mathlib2026], tích phân của một hàm dọc một đường tròn là `circleIntegral`, với ký hiệu `∮ z in C(c, R), f z`. Chu kỳ của $dz/z$ trong @exr:sdf-lean là `circleIntegral.integral_sub_inv_of_mem_ball`. Các dạng vi phân trên một không gian định chuẩn có đạo hàm ngoài `extDeriv`. Chúng tôi không tìm thấy dạng vi phân trên đa tạp trong Mathlib.
 

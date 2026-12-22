@@ -32,7 +32,7 @@ Mặt cầu Riemann với hai bản đồ của nó. (a) Bản đồ $z$ phủ m
 
 ## Hình xuyến
 
-Cho $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ là một lưới (@def:ell-lattice), và cho $\pi \colon \mathbb{C} \to \mathbb{C}/\Lambda$ là ánh xạ thương lên [[complex-torus|xuyến phức]] của @def:ell-torus. Cho $2 \varepsilon$ là độ dài của một vectơ khác không ngắn nhất của $\Lambda$.
+Cho $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ là một dàn (@def:ell-lattice), và cho $\pi \colon \mathbb{C} \to \mathbb{C}/\Lambda$ là ánh xạ thương lên [[complex-torus|xuyến phức]] của @def:ell-torus. Cho $2 \varepsilon$ là độ dài của một vectơ khác không ngắn nhất của $\Lambda$.
 
 ::: example ex:rsurf-torus (Xuyến phức)
 Với $a \in \mathbb{C}$, không có hai điểm nào của đĩa $D(a, \varepsilon)$ sai khác nhau một vectơ của $\Lambda$, vì khoảng cách giữa chúng nhỏ hơn $2 \varepsilon$. Vậy $\pi$ đơn ánh trên $D(a, \varepsilon)$. Ánh xạ này liên tục, và nó mở: nếu $D(z, r) \subseteq V$ và $d([w], [z]) < r$ thì $w - \omega \in D(z, r)$ với một $\omega \in \Lambda$ nào đó, nên $[w] \in \pi(V)$. Vậy $\pi$ biến $D(a, \varepsilon)$ đồng phôi lên một tập mở $U_a$, và ánh xạ ngược $\varphi_a \colon U_a \to D(a, \varepsilon)$ của nó là một bản đồ phức.
@@ -43,7 +43,7 @@ Cho $z \in \varphi_a(U_a \cap U_b)$. Khi đó $\varphi_b \circ \varphi_a^{-1}(z)
 Cùng các đĩa đó cho thấy $\pi$ là một ánh xạ phủ (@def:covr-covering). Tập $\pi^{-1}(U_a)$ là hợp của các đĩa $D(a + \omega, \varepsilon)$ với $\omega \in \Lambda$. Các đĩa này rời nhau, vì tâm của chúng cách nhau ít nhất $2 \varepsilon$, và $\pi$ biến mỗi đĩa đồng phôi lên $U_a$. Trong các bản đồ $\varphi_a$, ánh xạ $\pi$ là ánh xạ đồng nhất của $D(a, \varepsilon)$. @fig:rsurf-torus vẽ hình bình hành và hình xuyến.
 
 ::: figure fig:rsurf-torus {fig=g6-rsurf-torus width=0.9}
-(a) Lưới của $\omega_1 = 1$ và $\omega_2 = 0.3 + 0.9 i$, với một hình bình hành cơ bản và một đĩa bản đồ $D(a, \varepsilon)$ có bán kính bằng nửa vectơ lưới ngắn nhất. (b) Hình xuyến, trong đó các cạnh của hình bình hành được dán từng cặp. Hai cạnh đánh dấu một vạch trở thành một đường tròn, và hai cạnh đánh dấu hai vạch trở thành một đường tròn khác.
+(a) Dàn của $\omega_1 = 1$ và $\omega_2 = 0.3 + 0.9 i$, với một hình bình hành cơ bản và một đĩa bản đồ $D(a, \varepsilon)$ có bán kính bằng nửa vectơ dàn ngắn nhất. (b) Hình xuyến, trong đó các cạnh của hình bình hành được dán từng cặp. Hai cạnh đánh dấu một vạch trở thành một đường tròn, và hai cạnh đánh dấu hai vạch trở thành một đường tròn khác.
 :::
 
 Cùng cách dựng đó với nhóm $\mathbb{Z}$ các phép tịnh tiến $z \mapsto z + n$ cho hình trụ $\mathbb{C}/\mathbb{Z}$, với các bản đồ cho bởi các đĩa bán kính $\frac{1}{2}$.

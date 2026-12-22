@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một hàm có thể được tính giá trị tại các điểm của một mặt, còn một vi phân $f(z) \, dz$ có thể được lấy tích phân dọc các đường đi trên mặt. Trên một mặt Riemann compact, các hàm chỉnh hình chỉ là các hằng số, nhưng có thể có những vi phân chỉnh hình khác $0$. @fig:sdf-opening cho thấy vi phân đầu tiên như vậy, $dz$ trên một xuyến. Các tích phân của nó dọc các vòng của xuyến cho lại lưới. Chương này nghiên cứu các vi phân thông qua không điểm, cực điểm, thặng dư và tích phân của chúng. Định lý Riemann-Roch và định lý Abel-Jacobi được xây dựng trên các vi phân này.
+Một hàm có thể được tính giá trị tại các điểm của một mặt, còn một vi phân $f(z) \, dz$ có thể được lấy tích phân dọc các đường đi trên mặt. Trên một mặt Riemann compact, các hàm chỉnh hình chỉ là các hằng số, nhưng có thể có những vi phân chỉnh hình khác $0$. @fig:sdf-opening cho thấy vi phân đầu tiên như vậy, $dz$ trên một xuyến. Các tích phân của nó dọc các vòng của xuyến cho lại dàn. Chương này nghiên cứu các vi phân thông qua không điểm, cực điểm, thặng dư và tích phân của chúng. Định lý Riemann-Roch và định lý Abel-Jacobi được xây dựng trên các vi phân này.
 
 ::: figure fig:sdf-opening {fig=g6-sdf-opening width=0.9}
-Vi phân $dz$ trên một xuyến. Mỗi mũi tên là vectơ tiếp xúc $v$ với $dz(v) = 1$, sai khác một tỉ lệ chung. (a) Trong một hình bình hành của lưới, mọi mũi tên đều bằng nhau, nên chúng khớp nhau dọc các cạnh được dán. (b) Trên xuyến, chúng tạo thành một trường vectơ tiếp xúc không có không điểm. Xuyến trong không gian làm thay đổi độ dài, nên ở đó các mũi tên trông không bằng nhau.
+Vi phân $dz$ trên một xuyến. Mỗi mũi tên là vectơ tiếp xúc $v$ với $dz(v) = 1$, sai khác một tỉ lệ chung. (a) Trong một hình bình hành của dàn, mọi mũi tên đều bằng nhau, nên chúng khớp nhau dọc các cạnh được dán. (b) Trên xuyến, chúng tạo thành một trường vectơ tiếp xúc không có không điểm. Xuyến trong không gian làm thay đổi độ dài, nên ở đó các mũi tên trông không bằng nhau.
 :::
 
 Mục 3.1 tính cụ thể bốn vi phân trong các bản đồ, và các Mục 3.2 và 3.3 đưa ra các định nghĩa tổng quát cùng thêm ví dụ. Các Mục 3.4 đến 3.6 đếm không điểm và cực điểm, lấy tích phân dọc các vòng, và chứng minh định lý thặng dư. Mục 3.7 định nghĩa toán tử sao và tích trong của các $1$-dạng, những thứ Chương 4 cần đến.
