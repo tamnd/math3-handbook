@@ -18,7 +18,7 @@ Factor $B$ and $A$ as polynomials in $\frac1z$: $H(z) = b_K z^{-K} \prod_i (1 - 
 Walk along the unit circle from $1$ (frequency $0$) to $-1$ (frequency $\pi$). Near a pole the gain is high, near a zero it is low, and a zero on the circle removes its frequency (@fig:ztrf-surface, @fig:ztrf-distances).
 
 ::: figure fig:ztrf-surface {fig=c6-ztrf-surface width=1}
-(a) Level lines of $20 \log_{10} |H(z)|$ in steps of 6 dB, relative to the value 1, for $H(z) = \frac{1 - 1/z^2}{1 - 1.8 \cos(\pi/4)/z + 0.81/z^2}$. Crosses: the poles $0.9\, e^{\pm i\pi/4}$. Circles: the zeros $\pm 1$. The unit circle is thick. (b) The height along the unit circle is the gain, in decibels relative to 1.
+(a) Level lines of $20 \log_{10} |H(z)|$ in steps of 6 dB, relative to the value 1, for $H(z) = \frac{1 - 1/z^2}{1 - 1.8 \cos(\pi/4)/z + 0.81/z^2}$. Crosses: the poles $0.9\, e^{\pm i\pi/4}$. Circles: the zeros $\pm 1$. The unit circle is thick, and the line of 0 dB is black. (b) The height along the unit circle is the gain, in decibels relative to 1.
 :::
 
 A **digital resonator** is the recursion with one pair of poles close to the circle,
