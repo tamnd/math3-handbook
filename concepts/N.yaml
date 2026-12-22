@@ -10713,6 +10713,259 @@
   home: N11/08-eigenvalue-problems/08-eei-stable
   prerequisites: [allen-cahn-equation]
   mathlib: none
+# N11 Elliptic Equations, Chapter 9
+- id: de-giorgi-iteration
+  term:
+    en: De Giorgi iteration
+    vi: phép lặp De Giorgi
+  forms:
+    en: ["De Giorgi's iteration"]
+    vi: [phép lặp của De Giorgi]
+  home: N11/09-de-giorgi-nash-moser/02-edg-bounded
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality, elliptic-subsolution]
+  mathlib: none
+- id: de-giorgi-nash-moser-theorem
+  term:
+    en: De Giorgi-Nash-Moser theorem
+    vi: định lý De Giorgi-Nash-Moser
+  forms:
+    en: [theorem of De Giorgi, Nash and Moser]
+    vi: ["định lý De Giorgi, Nash và Moser"]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration, uniformly-elliptic-operator, holder-continuous]
+  mathlib: none
+- id: oscillation-decay
+  term:
+    en: decay of oscillation
+    vi: sự giảm dao động
+  forms:
+    en: [oscillation decay]
+    vi: [dao động giảm]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration]
+  mathlib: none
+- id: moser-iteration
+  term:
+    en: Moser iteration
+    vi: phép lặp Moser
+  forms:
+    en: ["Moser's iteration"]
+    vi: [phép lặp của Moser]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality]
+  mathlib: none
+- id: weak-harnack-inequality
+  term:
+    en: weak Harnack inequality
+    vi: bất đẳng thức Harnack yếu
+  forms:
+    en: [weak Harnack inequalities]
+    vi: [các bất đẳng thức Harnack yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [moser-iteration, elliptic-subsolution]
+  mathlib: none
+- id: harnack-inequality-weak
+  term:
+    en: "Harnack's inequality for weak solutions"
+    vi: bất đẳng thức Harnack cho nghiệm yếu
+  forms:
+    en: [Harnack inequality for weak solutions]
+    vi: [bất đẳng thức Harnack của nghiệm yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [weak-harnack-inequality, harnack-inequality]
+  mathlib: none
+- id: periodic-homogenization
+  term:
+    en: periodic homogenization
+    vi: đồng nhất hóa tuần hoàn
+  forms:
+    en: [homogenization of periodic coefficients]
+    vi: [đồng nhất hóa hệ số tuần hoàn]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [weak-solution-elliptic, weak-convergence-normed]
+  mathlib: none
+- id: homogenized-coefficient
+  term:
+    en: homogenized coefficient
+    vi: hệ số đồng nhất hóa
+  forms:
+    en: [homogenized coefficients, homogenized matrix]
+    vi: [các hệ số đồng nhất hóa, ma trận đồng nhất hóa]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [periodic-homogenization]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 10
+- id: upper-contact-set
+  term:
+    en: upper contact set
+    vi: tập tiếp xúc trên
+  forms:
+    en: [upper contact sets]
+    vi: [các tập tiếp xúc trên]
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [concave-function]
+  mathlib: none
+- id: alexandrov-maximum-principle
+  term:
+    en: Alexandrov maximum principle
+    vi: nguyên lý cực đại Alexandrov
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [upper-contact-set, maximum-principle-elliptic, nondivergence-form-operator]
+  mathlib: none
+- id: measure-estimate-elliptic
+  term:
+    en: measure estimate
+    vi: ước lượng độ đo
+  forms:
+    en: [measure estimates]
+    vi: [các ước lượng độ đo]
+  home: N11/10-krylov-safonov/04-eks-measure
+  prerequisites: [alexandrov-maximum-principle, elliptic-supersolution]
+  mathlib: none
+- id: krylov-safonov-theorem
+  term:
+    en: Krylov-Safonov theorem
+    vi: định lý Krylov-Safonov
+  home: N11/10-krylov-safonov/06-eks-harnack
+  prerequisites: [measure-estimate-elliptic, stopping-cubes, strong-solution-elliptic, oscillation]
+  mathlib: none
+- id: fully-nonlinear-elliptic-equation
+  term:
+    en: fully nonlinear elliptic equation
+    vi: phương trình elliptic phi tuyến hoàn toàn
+  forms:
+    en: [fully nonlinear elliptic equations]
+    vi: [các phương trình elliptic phi tuyến hoàn toàn]
+  home: N11/10-krylov-safonov/07-eks-nonlinear
+  prerequisites: [nondivergence-form-operator, uniformly-elliptic-operator]
+  mathlib: none
+- id: monotone-difference-scheme
+  term:
+    en: monotone scheme
+    vi: lược đồ đơn điệu
+  forms:
+    en: [monotone schemes]
+    vi: [các lược đồ đơn điệu]
+  home: N11/10-krylov-safonov/08-eks-computing
+  prerequisites: [nondivergence-form-operator, maximum-principle-elliptic]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 11
+- id: quasilinear-elliptic-equation
+  term:
+    en: quasilinear elliptic equation
+    vi: phương trình eliptic tựa tuyến tính
+  forms:
+    en: [quasilinear elliptic equations]
+    vi: [các phương trình eliptic tựa tuyến tính]
+  home: N11/11-quasilinear-equations/02-eql-comparison
+  prerequisites: [quasilinear-pde, elliptic-pde]
+  mathlib: none
+- id: leray-schauder-theorem
+  term:
+    en: Leray-Schauder theorem
+    vi: định lý Leray-Schauder
+  forms:
+    en: ["theorem of Leray and Schauder"]
+    vi: [định lý của Leray và Schauder]
+  home: N11/11-quasilinear-equations/03-eql-leray-schauder
+  prerequisites: [schauder-fixed-point-theorem, a-priori-estimate]
+  mathlib: none
+- id: bounded-slope-condition
+  term:
+    en: bounded slope condition
+    vi: điều kiện độ dốc bị chặn
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [gradient]
+  mathlib: none
+- id: boundary-gradient-estimate
+  term:
+    en: boundary gradient estimate
+    vi: ước lượng gradient tại biên
+  forms:
+    en: [boundary gradient estimates]
+    vi: [các ước lượng gradient tại biên]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [bounded-slope-condition, quasilinear-elliptic-equation]
+  mathlib: none
+- id: uniformly-convex-domain
+  term:
+    en: uniformly convex domain
+    vi: miền lồi đều
+  forms:
+    en: [uniformly convex domains]
+    vi: [các miền lồi đều]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [convex-set]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 12
+- id: elliptic-system
+  term:
+    en: elliptic system
+    vi: hệ elliptic
+  forms:
+    en: [elliptic systems]
+    vi: [các hệ elliptic]
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
+  mathlib: none
+- id: linear-elasticity-system
+  term:
+    en: linear elasticity
+    vi: đàn hồi tuyến tính
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-condition
+  term:
+    en: Legendre condition
+    vi: điều kiện Legendre
+  forms:
+    en: [condition of Legendre]
+    vi: [các điều kiện Legendre]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-hadamard-condition
+  term:
+    en: Legendre-Hadamard condition
+    vi: điều kiện Legendre-Hadamard
+  forms:
+    en: [condition of Legendre and Hadamard]
+    vi: [các điều kiện Legendre-Hadamard]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-condition]
+  mathlib: none
+- id: garding-inequality
+  term:
+    en: Gårding's inequality
+    vi: bất đẳng thức Gårding
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-hadamard-condition, coercive-bilinear-form]
+  mathlib: none
+- id: korn-inequality
+  term:
+    en: Korn's inequality
+    vi: bất đẳng thức Korn
+  home: N11/12-elliptic-systems/03-esy-elasticity
+  prerequisites: [linear-elasticity-system]
+  mathlib: none
+- id: partial-regularity
+  term:
+    en: partial regularity
+    vi: tính chính quy từng phần
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [elliptic-system, reverse-holder-inequality, hausdorff-measure]
+  mathlib: none
+- id: singular-set-elliptic
+  term:
+    en: singular set
+    vi: tập kỳ dị
+  forms:
+    en: [singular sets]
+    vi: [các tập kỳ dị]
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [partial-regularity]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube
