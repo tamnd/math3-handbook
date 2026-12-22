@@ -34,10 +34,6 @@ In @ex:ltis-polynomial a finite filter became a polynomial, and the convolution 
 $$ \frac{1}{1 + a z^{-D}} = \sum_{k \ge 0} (-a)^k z^{-kD} , \qquad \frac{1}{1 + a z^{-D}} = \frac{a^{-1} z^D}{1 + a^{-1} z^D} = \sum_{k \ge 1} (-1)^{k-1} a^{-k} z^{kD} . $$ {#eq:ztrf-two-expansions}
 The first series has the taps of @eq:ztrf-echo-inverse, and the second those of @eq:ztrf-echo-future. The first series converges for $|z|^D > |a|$, the second for $|z|^D < |a|$. So the formula fixes a filter only together with the place where the series converges. The filter is stable if this place contains the unit circle $|z| = 1$, because $\sum_n |g[n]|$ is the sum of the absolute values of the terms there.
 
-::: example ex:ztrf-short-inverse (An echo removed with a few taps)
-A finite filter can do almost the same. Stop the first series after $k = K$. Multiplied by $1 + a z^{-D}$ it gives $1 - (-a)^{K+1} z^{-(K+1)D}$. The result is the voice and one late echo of the size $|a|^{K+1}$. For $a = 0.6$ and $K = 9$ this size is $0.6^{10} = 0.0060$, a gain of $-44$ dB, and the echo comes $10D$ samples late.
-:::
-
 ::: check chk:ztrf-opening
 1. A record has $y = (4, 0, 3, 0, \dots)$, with $y[n] = 0$ for $n \ge 3$, and the echo has $a = -\frac12$ and $D = 1$. Find $x[0], \dots, x[4]$ with @eq:ztrf-echo-inverse.
 2. The two walls of a street give $y[n] = x[n] + a\, x[n-D] + b\, x[n-E]$ with $0 < D < E$. Write the recursion that removes both echoes. Show that it is stable if $|a| + |b| < 1$.

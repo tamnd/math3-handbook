@@ -66,7 +66,7 @@ So an error $e$ in one $c_k$ moves the root by about $-e\, p^{N-k}$ divided by t
 For the filter of order 8 the pole $0.9656 + 0.0304i$ has seven neighbors at small distances, and $1/\prod_j |p - p_j| = 6.4 \cdot 10^6$. Four decimals allow an error of $5 \cdot 10^{-5}$ in each coefficient. Then the first-order term can be larger than $300$, so the estimate says nothing, and the pole can go far. The program finds a stable direct form from nine decimals on. In its section the same pole has one neighbor, its conjugate, at the distance $2 \cdot 0.0304 = 0.0608$. The factor is $16.4$, and the pole moves by less than $0.002$.
 :::
 
-The map from the coefficients to the roots has a large [[condition-number|condition number]] when the roots lie close together. So design in factors, store in factors, and run in factors. Do not multiply them out.
+The map from the coefficients to the roots has a large [[condition-number|condition number]] when the roots lie close together. So design in factors, store in factors, and run in factors.
 
 ::: check chk:ztrf-realization
 1. The section $y[n] = 1.8\, y[n-1] - 0.8181\, y[n-2] + x[n]$ has the poles $0.9 \pm 0.09i$. By how much does an error of $0.001$ in $a_2$ move the pole $0.9 + 0.09i$, to first order?

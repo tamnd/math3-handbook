@@ -16,7 +16,7 @@ Let all $|p_i| < 1$. By @thm:ztrf-rational[(a)], $h[n]$ is a finite sum of terms
 Now let $h \in \ell^1$, and put $w = \frac1z$. Then $\sum_{n \ge 0} h[n] w^n$ converges absolutely for $|w| \le 1$, and there its modulus is at most $\lVert h \rVert_1$. For $|w| < 1$ and $A \ne 0$ it equals $B/A$. If $p$ is a pole with $|p| \ge 1$, then at $w_0 = \frac1p$ in the closed unit disc $A = 0$ and $B \ne 0$. So $B/A$ is unbounded as $w \to w_0$ from inside the disc, a contradiction.
 :::
 
-The past must be zero: the formula $\frac{1}{1 - 2/z}$ also belongs to a stable signal, $-2^n$ for $n < 0$, but no recursion with a zero past computes it. The poles are counted in the plane of $z$, so stable means inside the circle. A pole at $0$ does no harm. And the words "lowest terms" hide a danger.
+The past must be zero: the formula $\frac{1}{1 - 2/z}$ also belongs to a stable signal, $-2^n$ for $n < 0$, but no recursion with a zero past computes it. The poles are counted in the plane of $z$, so stable means inside the circle. A pole at $0$ does no harm.
 
 ::: pitfall pit:ztrf-cancelled (A cancelled pole)
 The recursion $y[n] = 2y[n-1] + x[n] - 2x[n-1]$ has $H(z) = \frac{1 - 2/z}{1 - 2/z} = 1$. As a system it returns its input and is stable. But suppose that rounding puts an error of $10^{-10}$ into $y[0]$. The error follows $e[n] = 2e[n-1]$, and after 40 steps it is $2^{40} \cdot 10^{-10} = 110$. So test the denominator $A$ of the program as it stands, before you cancel.
@@ -86,9 +86,9 @@ for n := len(c) - 1; n > 0; n-- {
 return test, true
 ```
 
-The test needs about $\frac{N^2}{2}$ multiplications. On 10 000 random polynomials of degree up to 8 the program gives the same answer as the computed roots.
+The test needs about $\frac{N^2}{2}$ multiplications and as many divisions. On 10 000 random polynomials of degree up to 8 the program gives the same answer as the computed roots.
 
-For $N = 2$ and real coefficients the stable recursions form the triangle $|a_2| < 1$, $|a_1| < 1 - a_2$ (@exr:ztrf-triangle).
+For $N = 2$ and real coefficients the stable recursions form the triangle $|a_2| < 1$, $|a_1| < 1 - a_2$ of @fig:ztrf-triangle (@exr:ztrf-triangle).
 
 ::: figure fig:ztrf-triangle {fig=c6-ztrf-triangle width=0.7}
 The stable recursions $y[n] = a_1 y[n-1] + a_2 y[n-2] + x[n]$ (gray triangle, without its sides). Below the dashed parabola $a_1^2 + 4 a_2 = 0$ the poles are a pair $re^{\pm i\theta}$ with $r^2 = -a_2$, and above it they are real. Dots: sample points with a stable recursion. Crosses: sample points with an unstable one.

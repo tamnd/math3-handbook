@@ -23,7 +23,7 @@ Walk along the unit circle from $1$ (frequency $0$) to $-1$ (frequency $\pi$). N
 
 A **digital resonator** is the recursion with one pair of poles close to the circle,
 $$ y[n] = b_0\, x[n] + 2r \cos \omega_0\; y[n-1] - r^2\, y[n-2] , \qquad 0 < r < 1 . $$ {#eq:ztrf-resonator}
-Its poles are $re^{\pm i\omega_0}$, and its impulse response is $b_0\, r^n\, \frac{\sin (n+1)\omega_0}{\sin \omega_0}$, a tone that dies out. Take $r = 0.95$, $\omega_0 = \frac{\pi}{4}$ and $b_0 = 1$. At $\omega_0$ the distances are $1 - r = 0.05$ and $|1 - re^{-2i\omega_0}| = \sqrt{1 + r^2} = 1.3793$. The gain is $\frac{1}{0.05 \cdot 1.3793} = 14.50$. At the frequency $0$ it is $1.789$, and at $\pi$ it is $0.308$. A sharp peak needs $r$ close to $1$, and then the tone dies out slowly.
+Its poles are $re^{\pm i\omega_0}$, and its impulse response is $b_0\, r^n\, \frac{\sin (n+1)\omega_0}{\sin \omega_0}$, a tone that dies out. Take $r = 0.95$, $\omega_0 = \frac{\pi}{4}$ and $b_0 = 1$. At $\omega_0$ the distances are $1 - r = 0.05$ and $|1 - re^{-2i\omega_0}| = \sqrt{1 + r^2} = 1.3793$. The gain is $\frac{1}{0.05 \cdot 1.3793} = 14.50$. A sharp peak needs $r$ close to $1$, and then the tone dies out slowly.
 
 ::: figure fig:ztrf-distances {fig=c6-ztrf-distances width=0.95}
 The gain of $H(z) = \frac{1 - 1/z^2}{1 - 1.8 \cos(\pi/4)/z + 0.81/z^2}$ as distances. (a) The point $e^{i\omega}$ at $\omega = 1$ with its distances to the two zeros (dashed) and to the two poles (solid). (b) The product of the dashed lengths divided by the product of the solid lengths is the gain at $\omega = 1$ (dot).
@@ -43,7 +43,7 @@ Its first tap is $1$, so the gain far from $\omega_0$ is near $1$ but not equal 
 ::: example ex:ztrf-notch (The notch at 50 Hz)
 At 8000 samples per second the hum has $\omega_0 = 2\pi \cdot \frac{50}{8000} = 0.03927$. Take $r = 0.99$. How strong is the gain at 60 Hz? The point $e^{i\omega}$ lies about $d = 2\pi \cdot \frac{10}{8000} = 0.00785$ from the zero. The pole lies $0.01$ inside the circle, so its distance is about $\sqrt{d^2 + 0.01^2} = 0.01272$. The other zero and the other pole almost cancel. So the gain is about $\frac{0.00785}{0.01272} = 0.618$, and the program gives $0.6178$.
 
-With $r = 0.9$ the gain at 60 Hz is only $0.0523$, and at 200 Hz it is $0.7291$. The filter removes low tones of the voice as well. The price of the narrow notch is time. After the hum starts, the output contains a part that dies out like $r^n$. It takes 459 samples (57 ms) for $r^n$ to fall to $1$ percent with $r = 0.99$, and 44 samples with $r = 0.9$.
+With $r = 0.9$ the gain at 60 Hz is only $0.0523$, and at 200 Hz it is $0.7291$. The filter removes low tones of the voice as well. The price of the narrow notch is time. After the hum starts, the output contains a part that dies out like $r^n$ (@fig:ztrf-notch). It takes 459 samples (57 ms) for $r^n$ to fall to $1$ percent with $r = 0.99$, and 44 samples with $r = 0.9$.
 :::
 
 ::: figure fig:ztrf-notch {fig=c6-ztrf-notch width=1}

@@ -12,9 +12,9 @@ $$ X(z) = \sum_{n \in \mathbb{Z}} x[n]\, z^{-n} , $$ {#eq:ztrf-transform}
 defined at each $z \in \mathbb{C} \setminus \{0\}$ at which the sum converges absolutely. The **region of convergence** of $x$ is the largest open subset of $\mathbb{C} \setminus \{0\}$ on which it converges absolutely.
 :::
 
-For the finite signal $x = (3, 0, 1)$ at the times $-1, 0, 1$ the transform is $X(z) = 3z + \frac1z$, and the region is $\mathbb{C} \setminus \{0\}$. Every finite signal has this region.
+The signal $x = (3, 0, 1)$ at the times $-1, 0, 1$ has $X(z) = 3z + \frac1z$. The region of every finite signal is $\mathbb{C} \setminus \{0\}$.
 
-On the unit circle, $X(e^{i\omega}) = \sum_n x[n] e^{-in\omega} = \hat x(\omega)$. So the transform $\hat x$ of @def:ltis-frequency-response is the z-transform on the unit circle. And $X(\rho e^{i\omega})$ is the transform $\hat x$ of the signal $x[n] \rho^{-n}$. The factor $\rho^{-n}$ damps the future for $\rho > 1$ and the past for $\rho < 1$.
+On the unit circle, $X(e^{i\omega}) = \sum_n x[n] e^{-in\omega} = \hat x(\omega)$. So the transform $\hat x$ of @def:ltis-frequency-response is the z-transform on the unit circle. And $X(\rho e^{i\omega})$ is the transform $\hat x$ of the signal $x[n] \rho^{-n}$.
 
 Absolute convergence at $z$ depends only on $|z|$, so the region is a union of circles around $0$. Two numbers $r, R \in [0, \infty]$ describe it:
 $$ r = \limsup_{n \to \infty} |x[n]|^{1/n} , \qquad \frac1R = \limsup_{n \to \infty} |x[-n]|^{1/n} , $$ {#eq:ztrf-radii}
@@ -82,9 +82,9 @@ $$ \sum_n \sum_k |x[k]\, y[n-k]|\, |z|^{-n} = \Big( \sum_k |x[k]| |z|^{-k} \Big)
 So the inner sum is finite for each $n$, and the same change of order without the bars gives $X(z) Y(z)$.
 :::
 
-A delay by one step is the multiplication by $z^{-1}$. Part (e) turns a convolution into a product, as @eq:ltis-transform does on the circle, but it also works for signals that grow.
+Part (e) turns a convolution into a product, as @eq:ltis-transform does on the circle, but it also works for signals that grow.
 
-The regions in (d) and (e) can be larger than the intersection. Let $x[n] = 2^n$ for $n \ge 0$, with the region $|z| > 2$, and let $y = \delta - 2S\delta$. Then $X(z) Y(z) = \frac{1}{1 - 2/z} \cdot \big( 1 - \frac2z \big) = 1$, so $x * y = \delta$, and its region is all of $\mathbb{C} \setminus \{0\}$. The zero of $Y$ has removed the pole of $X$. In the same way $x - x = 0$ has a larger region than $x$.
+The regions in (d) and (e) can be larger than the intersection. Let $x[n] = 2^n$ for $n \ge 0$, with the region $|z| > 2$, and let $y = \delta - 2S\delta$. Then $X(z) Y(z) = \frac{1}{1 - 2/z} \cdot \big( 1 - \frac2z \big) = 1$, so $x * y = \delta$, and its region is all of $\mathbb{C} \setminus \{0\}$. The zero of $Y$ has removed the pole of $X$.
 
 ## Back to the signal
 

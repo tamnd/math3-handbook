@@ -8,7 +8,7 @@ You record a voice in a courtyard. A wall sends the sound back, so the microphon
 An echo and its inverse filter. (a) A short sound $x$ (dashed) and the record $y[n] = x[n] + 0.6\, x[n-40]$ (solid). (b) The nonzero taps of the inverse filter, $(-0.6)^k$ at the times $40k$. (c) The first terms of the inverse applied to $y$. With the taps at $0$ and $40$ a second echo of the size $0.36$ remains (dashed). With all the taps the sound $x$ comes back (solid).
 :::
 
-It can, and the program has one line. The question behind it is when a filter can be undone, and whether the inverse is stable. The frequency response of Chapter 1 sees a filter only on the unit circle. This chapter lets the variable $z$ leave the circle. The response becomes a function on a part of the complex plane, and for a recursion it is a quotient of two polynomials. Its zeros and poles tell you whether the recursion is stable, which frequencies it removes, how late it answers, and how far you may round its coefficients.
+It can, and the program has one line. The frequency response of Chapter 1 sees a filter only on the unit circle. This chapter lets the variable $z$ leave the circle. The response becomes a function on a part of the complex plane, and for a recursion it is a quotient of two polynomials. Its zeros and poles tell you whether the recursion is stable, which frequencies it removes, how late it answers, and how far you may round its coefficients.
 
 The programs are in `examples/C6/ztransform/`.
 

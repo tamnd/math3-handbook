@@ -37,7 +37,7 @@ Let $\beta(z) = \dfrac{z - 1}{z + 1}$ for $z \ne -1$.
 (c) Let $G = P/Q$ be a rational function with $\deg P \le \deg Q = N$ and all poles in $\operatorname{Re} s < 0$. Then $H(z) = G(\beta(z))$ is the transfer function of a stable recursion with at most $N + 1$ taps and at most $N$ old outputs, and $\hat h(\omega) = G(i\tan\frac\omega2)$ for $|\omega| < \pi$.
 :::
 
-The proof is @exr:ztrf-bilinear. It starts from $\operatorname{Re}\beta(z) = \frac{|z|^2 - 1}{|z + 1|^2}$. So stability is kept, and the order does not grow. The whole axis $-\infty < \Omega < \infty$ goes to $-\pi < \omega < \pi$, each point once, but it is bent by $\Omega = \tan\frac\omega2$. The point $\Omega = \infty$ goes to $\omega = \pi$. So for the edge $\omega_c$ design $G$ with $\Omega_c = \tan\frac{\omega_c}{2}$.
+The proof is @exr:ztrf-bilinear. It starts from $\operatorname{Re}\beta(z) = \frac{|z|^2 - 1}{|z + 1|^2}$. So stability is kept, and the order does not grow. The whole axis $-\infty < \Omega < \infty$ goes to $-\pi < \omega < \pi$, each point once, but it is bent by $\Omega = \tan\frac\omega2$ (@fig:ztrf-bilinear). The point $\Omega = \infty$ goes to $\omega = \pi$. So for the edge $\omega_c$ design $G$ with $\Omega_c = \tan\frac{\omega_c}{2}$.
 
 ::: figure fig:ztrf-bilinear {fig=c6-ztrf-bilinear width=1}
 The bilinear transform. (a) The half-plane $\operatorname{Re} s < 0$ with the lines $\operatorname{Re} s = -0.25, -0.5, -1$ (dashed) and $\operatorname{Im} s = \pm 0.5, \pm 1$ (solid), and the two poles of the Butterworth filter of order 2 with $\Omega_c = 1$ (crosses). (b) The images in the unit disc. (c) The frequency $\Omega = \tan\frac\omega2$ (solid) and its tangent $\frac\omega2$ at $0$ (dashed).
@@ -57,7 +57,7 @@ $$ \frac{q}{s^2 + ps + q} = \frac{q}{d} \cdot \frac{(1 + z^{-1})^2}{1 - \frac{2(
 ::: example ex:ztrf-butterworth (Orders 2 and 4)
 Let $N = 2$ and $\omega_c = \frac\pi2$. Then $\Omega_c = \tan\frac\pi4 = 1$, $p = 2\sin\frac\pi4 = \sqrt2$, $q = 1$ and $d = 2 + \sqrt2$. The taps are $\frac{1}{2+\sqrt2} = 0.292893$, $0.585786$ and $0.292893$. The denominator is $1 + 0 \cdot z^{-1} + 0.171573\, z^{-2}$, with $0.171573 = \frac{2 - \sqrt2}{2 + \sqrt2} = 3 - 2\sqrt2$.
 
-Now let the edge be 1000 Hz at 8000 samples per second, so $\omega_c = \frac\pi4$ and $\Omega_c = \tan\frac\pi8 = \sqrt2 - 1$. How strong is a tone of 2000 Hz after a filter of order 4? There $\Omega = \tan\frac\pi4 = 1$, and $\Omega/\Omega_c = \sqrt2 + 1$. The squared gain is $\frac{1}{1 + (\sqrt2+1)^8} = \frac{1}{1155}$, which is $-30.6$ dB relative to the gain at $0$. Without the bending, with $\Omega_c = \frac{\omega_c}{2}$, the edge would come out at 953 Hz.
+Now let the edge be 1000 Hz at 8000 samples per second, so $\omega_c = \frac\pi4$ and $\Omega_c = \tan\frac\pi8 = \sqrt2 - 1$. How strong is a tone of 2000 Hz after a filter of order 4? There $\Omega = \tan\frac\pi4 = 1$, and $\Omega/\Omega_c = \sqrt2 + 1$. The squared gain is $\frac{1}{1 + (\sqrt2+1)^8} = \frac{1}{1155}$, which is $-30.6$ dB relative to the gain at $0$.
 :::
 
 ::: check chk:ztrf-bilinear

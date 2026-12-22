@@ -34,7 +34,7 @@ and $H(z) = c \prod_i (1 - \zeta_i/z)$ is the factor of (a) and (b).
 (c) For real $r_k$ the set of the $\zeta_i$ with their orders does not change under conjugation. So the product has real coefficients.
 :::
 
-From each pair off the circle we can take either point. If the $2M$ zeros are different and off the circle, there are $2^M$ factors, up to constants of modulus $1$.
+From each pair off the circle we can take either point. If the $2M$ zeros are different and off the circle, there are $2^M$ factors, up to constants of modulus $1$ (@fig:ztrf-factor).
 
 ::: figure fig:ztrf-factor {fig=c6-ztrf-factor width=1}
 The factor of $R(\omega) = |H(e^{i\omega})|^2$ for $H(z) = (1 - 0.5/z)(1 - 0.8/z + 0.64/z^2)$. (a) The six zeros of $G$. Lines join each zero to its mirror image, and the factor takes the zeros inside (filled). (b) $R(\omega)$. (c) The energy in the first taps of the four real filters with this gain. Solid: all zeros inside. The three other curves lie below it.
@@ -60,7 +60,7 @@ Step 4 uses that the mean of $R$ over a period is $r_0$, and that of $|H(e^{i\om
 A finite filter $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ with $h_0 \ne 0$ has **minimum phase** if all its zeros lie in the closed unit disc $|z| \le 1$.
 :::
 
-By the theorem each gain of a finite filter belongs to exactly one filter of minimum phase, up to a constant of modulus $1$. If no zero lies on the circle, the poles of $\frac1H$ are inside, so $H$ has a causal and stable inverse. The echo $1 + az^{-D}$ has minimum phase for $|a| \le 1$. Some books ask for zeros in the open disc, to have the inverse in every case.
+By the theorem each gain of a finite filter belongs to exactly one filter of minimum phase, up to a constant of modulus $1$. If no zero lies on the circle, the poles of $\frac1H$ are inside, so $H$ has a causal and stable inverse. The echo $1 + az^{-D}$ has minimum phase for $|a| \le 1$.
 
 ::: proposition prop:ztrf-energy-delay (The earliest energy)
 Let $H$ have minimum phase and the taps $h_0, \dots, h_M$. Let $g_0, \dots, g_M$ be the taps of a filter with the same gain, $|\hat g(\omega)| = |\hat h(\omega)|$ for all $\omega$. Then
@@ -76,7 +76,7 @@ where $f_n$ are the taps of $F$. The other zeros may lie anywhere.
 Now let $G$ be a filter with the same gain. Write $G(z) = z^{-l} G_1(z)$, where $G_1$ has a first tap that is not $0$. The factor $z^{-l}$ only lowers the partial sums, so we may take $G = G_1$. By the uniqueness part of @thm:ztrf-fejer-riesz the zeros of $G$ are those of $H$, with some zeros inside the disc replaced by their mirror images. The constant $c$ has the same modulus. So $G$ comes from $H$ by finitely many steps @eq:ztrf-energy-step.
 :::
 
-For $5 + 4\cos\omega$ the partial sums are $4, 5$ for $(2, 1)$ and $1, 5$ for $(1, 2)$. In @fig:ztrf-factor the taps $(1, -1.3, 1.04, -0.32)$ hold $69$ percent of the energy in the first two. When all zeros are mirrored, the taps come in the opposite order, and the first two hold $31$ percent. The delay grows with each mirrored zero, because of the all-pass factor of @prop:ztrf-all-pass[(c)], and this explains the name.
+For $5 + 4\cos\omega$ the partial sums are $4, 5$ for $(2, 1)$ and $1, 5$ for $(1, 2)$. In the figure the taps $(1, -1.3, 1.04, -0.32)$ hold $69$ percent of the energy in the first two. When all zeros are mirrored, the taps come in the opposite order, and the first two hold $31$ percent. The delay grows with each mirrored zero, because of the all-pass factor of @prop:ztrf-all-pass[(c)], and this explains the name.
 
 Chapter 7 needs filters with a prescribed squared gain and several zeros at $-1$, and @thm:ztrf-fejer-riesz provides them, with real taps.
 

@@ -12,7 +12,7 @@ Butterworth's paper of 1930 has six pages [@butterworth1930]. He factors $1 + x^
 
 ## Where it goes
 
-Chapter 7 uses @thm:ztrf-fejer-riesz to build wavelets. The numbers $\gamma_n$ of @thm:ztrf-schur-cohn return in the prediction of stationary signals, where each of them is a correlation.
+Chapter 7 uses @thm:ztrf-fejer-riesz to build wavelets.
 
 ## Other books
 
