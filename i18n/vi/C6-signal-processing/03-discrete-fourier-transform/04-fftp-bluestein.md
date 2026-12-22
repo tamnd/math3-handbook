@@ -80,7 +80,7 @@ Với $N = 10^6$, số $\frac{\pi n^2}{N}$ tăng đến khoảng $3 \cdot 10^6$.
 Có một cách thứ hai cho các độ dài nguyên tố, do Rader tìm ra hai năm trước đó. Cách này xếp các ngăn theo các lũy thừa của một căn nguyên thủy, tức một số mà các lũy thừa của nó cho mọi lớp modulo $N$ trừ lớp $0$. Nó cũng dẫn đến một tích chập (@exr:fftp-rader).
 
 ::: check chk:fftp-bluestein
-1. Thuật toán lấy $L$ nào với $N = 500$, và lấy $L$ nào với $N = 520$?
+1. Thuật toán lấy $L$ bằng bao nhiêu với $N = 500$, và bằng bao nhiêu với $N = 520$?
 2. Viết chirp với $N = 3$. Có đúng là $c[3] = c[0]$ không?
 3. Vì sao bạn vẫn đệm một bản ghi đến độ dài $2^t$ khi bạn được tự do làm vậy?
 :::
