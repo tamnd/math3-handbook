@@ -30,7 +30,7 @@ assert max(abs(p - q) for p, q in zip(x, A)) < 1e-11
 assert sum(len(p) for _, p in STAGES) == 12
 
 ALT = ("Eight horizontal wires. They carry a_0, a_4, a_2, a_6, a_1, a_5, a_3 and a_7 from top to bottom at the left end "
-       "and A_0 to A_7 in order at the right end. Three stages of crossings join pairs of wires: neighbours in the first "
+       "and A_0 to A_7 in order at the right end. Three stages of crossings join pairs of wires: neighbors in the first "
        "stage, wires two apart in the second, wires four apart in the third. The lower wire of each crossing has a factor, "
        "a power of a root of unity of order 2, 4 or 8. The crossing of the wires 1 and 5 in the last stage is heavier.")
 

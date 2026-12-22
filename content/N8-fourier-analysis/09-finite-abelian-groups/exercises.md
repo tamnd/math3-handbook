@@ -44,7 +44,9 @@ A walker on $(\mathbb{Z}/2\mathbb{Z})^n$ starts at $0$. In each step it stays wi
 ::: exercise exr:fagr-poisson {level=3}
 Let $H$ be a subgroup of $G$. Prove the Poisson summation formula
 $$ \frac{1}{|H|} \sum_{x \in H} f(x) = \sum_{\chi = 1 \text{ on } H} \hat f(\chi) , $$
-and apply it to $f(x) = |g(x)|^2$ with $G = \mathbb{Z}/N\mathbb{Z}$ and $H = \{0\}$. Which formula of Section 9.3 is the case $H = G$?
+and deduce for $G = \mathbb{Z}/N\mathbb{Z}$ with $N = mn$ that
+$$ \frac1n \sum_{j=0}^{n-1} f(mj) = \sum_{l=0}^{m-1} \hat f(ln) . $$
+Which formula of Section 9.3 is the case $H = G$?
 :::
 
 ::: exercise exr:fagr-orthogonality-again {level=3}
@@ -80,7 +82,7 @@ Follow Dirichlet's proof for $q = 4$. Let $\chi$ be the character modulo $4$ wit
 :::
 
 ::: exercise exr:fagr-compute {level=2 compute=true}
-Write the direct transform and the radix-2 transform in place. For $N = 2^4, 2^6, \dots, 2^{16}$ and random real numbers $a_j$ in $[-1, 1]$, print the two numbers of multiplications, the two times, and the largest difference between the two results. By which factor does each time grow when $N$ becomes four times as large?
+Write the direct transform and the radix-2 transform in place. For $N = 2^4, 2^6, \dots, 2^{16}$ and random real numbers $a_j$ in $[-1, 1]$, print the two numbers of multiplications, the two times, and the largest difference between the two results. The direct sum at $2^{16}$ takes $4.3 \cdot 10^9$ multiplications, which can be several minutes, so start with smaller $N$. By which factor does each time grow when $N$ becomes four times as large?
 :::
 
 ::: exercise exr:fagr-lean {level=2 lean=true}

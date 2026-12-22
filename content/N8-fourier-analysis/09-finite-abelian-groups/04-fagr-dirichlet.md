@@ -4,7 +4,7 @@ title: Dirichlet characters
 
 Do infinitely many primes end in the digit $7$? Dirichlet needed a way to select the primes in one residue class from a sum over all primes.
 
-Let $q \ge 1$. The classes $a$ modulo $q$ with $\gcd(a, q) = 1$ form the group $(\mathbb{Z}/q\mathbb{Z})^\times$ under multiplication. It has $\varphi(q)$ elements (@def:euler-phi).
+Let $q \ge 1$. The classes $a$ modulo $q$ with $\gcd(a, q) = 1$ form the group $(\mathbb{Z}/q\mathbb{Z})^\times$ under multiplication. It has $\varphi(q)$ elements (@def:euler-phi). For $q = 1$ it is the group with one element.
 
 ::: definition def:fagr-dirichlet-character (Dirichlet character)
 Let $\chi$ be a character of $(\mathbb{Z}/q\mathbb{Z})^\times$. The function on $\mathbb{Z}$, again written $\chi$, with
@@ -28,7 +28,7 @@ The character $\chi_2$ has the value $1$ at the squares $1$ and $4$, and $-1$ at
 :::
 
 ::: figure fig:fagr-dirichlet {fig=n8-fagr-dirichlet width=0.9}
-The four Dirichlet characters modulo $5$ at $n = 0, \dots, 9$, with the generator $2$ of $(\mathbb{Z}/5\mathbb{Z})^\times$. Equal letters have equal colors, and the values at the multiples of $5$ are $0$. The pattern repeats after five columns.
+The four Dirichlet characters modulo $5$ at $n = 0, \dots, 9$, built from the generator $2$ of $(\mathbb{Z}/5\mathbb{Z})^\times$, whose powers are all the units. Equal values have equal colors, and the values at the multiples of $5$ are $0$. The pattern repeats after five columns.
 :::
 
 ::: proposition prop:fagr-progression (A residue class as a sum of characters)
@@ -53,7 +53,7 @@ For $\chi \ne \chi_0$ Dirichlet compared the inner sum with the logarithm of
 $$ L(s, \chi) = \sum_{n=1}^\infty \frac{\chi(n)}{n^s} . $$ {#eq:fagr-l-series}
 By orthogonality the values of $\chi$ over one period add up to $0$. So the partial sums of $\chi(n)$ are bounded, and by partial summation the series converges for all $s > 0$ to a continuous function. The sum over primes in @eq:fagr-prime-sum differs from a logarithm of $L(s, \chi)$ by a bounded amount. So it stays bounded as $s \to 1$ provided that
 $$ L(1, \chi) \ne 0 \quad \text{for every } \chi \ne \chi_0 . $$ {#eq:fagr-nonvanishing}
-This is the hard step. For the character $\chi_2$ modulo $5$ the value is $1 - \frac12 - \frac13 + \frac14 + \cdots = 0.4304\ldots$ The volume T1 on elementary number theory proves the case $a = 1$ of the theorem without characters, and the volume T2 on analytic number theory is the place for the proof of @eq:fagr-nonvanishing.
+This is the hard step. For the character $\chi_2$ modulo $5$ the value is $1 - \frac12 - \frac13 + \frac14 + \cdots = 0.4304\ldots$. The volume T1 on elementary number theory proves the case $a = 1$ of the theorem without characters, and the volume T3 on analytic number theory is the place for the proof of @eq:fagr-nonvanishing.
 
 The $168$ primes up to $1000$ are $5$ itself and $40$, $47$, $42$, $38$ primes in the classes $1, 2, 3, 4$ modulo $5$. Up to $10^6$ the four numbers are $19617$, $19622$, $19665$ and $19593$, so the classes get nearly equal shares. For the last digit $7$ use $q = 10$ and $a = 7$.
 

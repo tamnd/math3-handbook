@@ -1,7 +1,7 @@
-"""N8, Chapter 9, fig:fagr-product. The characters of Z/2Z x Z/4Z as a table of colours.
+"""N8, Chapter 9, fig:fagr-product. The characters of Z/2Z x Z/4Z as a table of colors.
 
 The character with the pair (k, l) takes the value (-1)^(kx) i^(ly) at the element (x, y). The rows of the table are
-the eight characters, the columns the eight elements, and each cell has the colour and the letter of its value: 1, i,
+the eight characters, the columns the eight elements, and each cell has the color and the letter of its value: 1, i,
 -1 or -i. The program checks that every row is a homomorphism, that the rows are distinct, and that every row but the
 first has the sum 0 and every two rows are orthogonal.
 """
@@ -25,7 +25,7 @@ TEXT = ["1", "i", "-1", "-i"]
 FILL = [("white", None), ("series1", 0.6), ("series2", 0.35), ("series3", 0.65)]
 
 ALT = ("A table with eight rows and eight columns. The rows are the characters with the pairs (0,0) to (1,3), the "
-       "columns the elements (0,0) to (1,3). Each cell has one of the values 1, i, -1 and -i, with one colour for "
+       "columns the elements (0,0) to (1,3). Each cell has one of the values 1, i, -1 and -i, with one color for "
        "each. The first row is 1 everywhere. The left half and the right half of a row agree when the first number of "
        "the pair is 0 and are opposite when it is 1.")
 

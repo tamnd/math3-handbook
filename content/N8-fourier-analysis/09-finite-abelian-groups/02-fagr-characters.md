@@ -6,7 +6,7 @@ An abelian group is a set $G$ with an addition that is associative and commutati
 
 - $\mathbb{Z}/N\mathbb{Z}$, the residue classes modulo $N$ under addition (@def:residue-class);
 - the product $G \times H$ of two groups, where the pairs $(x, y)$ are added in each place;
-- $(\mathbb{Z}/q\mathbb{Z})^\times$, the classes modulo $q$ that have an inverse (@prop:inverse-mod-n), under multiplication. Here the operation is written as a product, the zero of the group is the class of $1$, and the negative of $a$ is $a^{-1}$.
+- $(\mathbb{Z}/q\mathbb{Z})^\times$, the classes modulo $q$ that have an inverse, under multiplication. For $q \ge 2$ they are the classes $a$ with $\gcd(a, q) = 1$ (@prop:inverse-mod-n). Here the operation is written as a product, the zero of the group is the class of $1$, and the negative of $a$ is $a^{-1}$.
 
 A homomorphism is a map between groups that respects the two operations.
 
@@ -77,7 +77,7 @@ and $(1 - \chi(a)) S = 0$ gives $S = 0$.
 For two characters $\chi$ and $\psi$ the function $\overline{\chi} \psi$ is a character, and $\langle \chi, \psi \rangle$ is its mean. It is trivial exactly when $\psi(x) = \overline{\chi(x)}^{-1} = \chi(x)$ for all $x$.
 :::
 
-For $G = \mathbb{Z}/N\mathbb{Z}$ and $\chi = \chi_m$ the sum rule @eq:fagr-sum-rule reads $\sum_j \omega^{jm} = N$ if $N$ divides $m$, and $0$ otherwise, with $\omega = e^{2\pi i/N}$. This is the sum of powers of S23 (@prop:uni-power-sums), and the case $m = 1$ says that the roots of unity add up to zero (@thm:uni-sum-zero). S23 Chapter 10 said that this rule is the base of the discrete transform. The next section shows why.
+For $G = \mathbb{Z}/N\mathbb{Z}$ and $\chi = \chi_m$ the sum rule @eq:fagr-sum-rule reads $\sum_j \omega^{jm} = N$ if $N$ divides $m$, and $0$ otherwise, with $\omega = e^{2\pi i/N}$. This is the sum of powers of S23 (@prop:uni-power-sums), and the case $m = 1$ says, for $N \ge 2$, that the $N$-th roots of unity add up to zero (@thm:uni-sum-zero). S23 Chapter 10 said that this rule is the base of the discrete transform. The next section shows why.
 
 ::: check chk:fagr-characters
 1. Why is $\chi(-x) = \overline{\chi(x)}$ for a character $\chi$?

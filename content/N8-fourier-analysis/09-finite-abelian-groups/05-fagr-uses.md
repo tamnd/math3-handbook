@@ -73,7 +73,7 @@ One step is $p_{n+1}(x) = \sum_y \mu(x - y) p_n(y)$ with $\mu(0) = \frac12$ and 
 $$ \lambda_k = \frac12 + \frac14 \Big( e^{2\pi i k/N} + e^{-2\pi i k/N} \Big) = \frac{1 + \cos(2\pi k/N)}{2} = \cos^2 \frac{\pi k}{N} . $$ {#eq:fagr-walk-eigenvalue}
 Since $\hat p_0(k) = \frac1N$, inversion gives
 $$ p_n(x) = \frac1N \sum_{k=0}^{N-1} \Big( \cos \frac{\pi k}{N} \Big)^{2n} e^{2\pi i kx/N} . $$ {#eq:fagr-walk}
-The term with $k = 0$ is $\frac1N$, and all others tend to $0$. The distance from the equal distribution is measured by $d_n = \frac12 \sum_x \big| p_n(x) - \frac1N \big|$, which is the largest difference of the probabilities of any set of places.
+The term with $k = 0$ is $\frac1N$, and all others tend to $0$. The distance from the equal distribution is measured by $d_n = \frac12 \sum_x \big| p_n(x) - \frac1N \big|$, which is the largest value of $\big| p_n(S) - \frac{|S|}{N} \big|$ over all sets $S$ of places. Here $p_n(S)$ is the probability that the walker is in $S$ after $n$ steps.
 
 ::: figure fig:fagr-random-walk {fig=n8-fagr-random-walk width=1.0}
 The walk on $\mathbb{Z}/12\mathbb{Z}$ that stays with probability $\frac12$: the distribution $p_n$ after $1$, $5$ and $25$ steps. The dashed line has the height $\frac{1}{12}$. The distances $d_n$ are $0.7500$, $0.4740$ and $0.1100$.

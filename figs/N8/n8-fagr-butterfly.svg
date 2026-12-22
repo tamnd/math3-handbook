@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.77pt" height="200.25pt" viewBox="0 0 359.77 200.25">
-<!-- figure n8-fagr-butterfly from figs/N8/n8-fagr-butterfly.py, function butterfly; no label -->
-<metadata id="m3-figure">{"name": "n8-fagr-butterfly", "source": "figs/N8/n8-fagr-butterfly.py", "function": "butterfly", "labels": [], "sha256": "e6861f73b3382ed6afa72b6608509d16862b9bb94d7d335e6f8a866d2fac2598", "alt": "Eight horizontal wires. They carry a_0, a_4, a_2, a_6, a_1, a_5, a_3 and a_7 from top to bottom at the left end and A_0 to A_7 in order at the right end. Three stages of crossings join pairs of wires: neighbours in the first stage, wires two apart in the second, wires four apart in the third. The lower wire of each crossing has a factor, a power of a root of unity of order 2, 4 or 8. The crossing of the wires 1 and 5 in the last stage is heavier."}</metadata>
+<!-- figure n8-fagr-butterfly from figs/N8/n8-fagr-butterfly.py, function butterfly; fig:fagr-butterfly -->
+<metadata id="m3-figure">{"name": "n8-fagr-butterfly", "source": "figs/N8/n8-fagr-butterfly.py", "function": "butterfly", "labels": ["fig:fagr-butterfly"], "sha256": "2dae519cf8d45fd6bc38547a31d2430d8d5a66585defae8346de84f21266fb26", "alt": "Eight horizontal wires. They carry a_0, a_4, a_2, a_6, a_1, a_5, a_3 and a_7 from top to bottom at the left end and A_0 to A_7 in order at the right end. Three stages of crossings join pairs of wires: neighbors in the first stage, wires two apart in the second, wires four apart in the third. The lower wire of each crossing has a factor, a power of a root of unity of order 2, 4 or 8. The crossing of the wires 1 and 5 in the last stage is heavier."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

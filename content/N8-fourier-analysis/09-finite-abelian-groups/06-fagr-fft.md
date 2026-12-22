@@ -36,7 +36,7 @@ By recursion:
 
 In place:
 
-1. input: an array $a$ of length $N = 2^n$. Exchange $a_j$ and $a_{r(j)}$ for all $j$, where $r(j)$ has the $n$ binary digits of $j$ in the opposite order.
+1. input: an array $a$ of length $N = 2^n$. Exchange $a_j$ and $a_{r(j)}$ for all $j$ with $j < r(j)$, where $r(j)$ has the $n$ binary digits of $j$ in the opposite order.
 2. For $m = 1, 2, 4, \dots, \frac N2$ cut $a$ into blocks of length $2m$. In each block, for $0 \le k < m$, let $u$ and $v$ be the entries at the places $k$ and $k + m$, let $t = \omega_{2m}^{-k} v$, and replace $u, v$ by $u + t, u - t$.
 3. output: the array $a$, which now holds $A_0, \dots, A_{N-1}$.
 :::

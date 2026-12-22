@@ -93,7 +93,7 @@ For $t = 2$ this is $\frac18 \big( 1 + \frac43 + \frac13 \big) = \frac13$. The p
 :::
 
 ::: hint exr:fagr-poisson
-Insert @eq:fagr-inversion on the left. The restriction of $\chi$ to $H$ is a character of $H$, so its mean over $H$ is $1$ or $0$. For $H = \{0\}$ every $\chi$ counts, and the formula is inversion at $0$. For $H = G$ it is the definition of $\hat f(\chi_0)$.
+Insert @eq:fagr-inversion on the left. The restriction of $\chi$ to $H$ is a character of $H$, so its mean over $H$ is $1$ or $0$. In $\mathbb{Z}/N\mathbb{Z}$ let $H$ be the $n$ multiples of $m$. Then $\chi_k(mj) = e^{2\pi i jk/n}$, and this is $1$ for all $j$ exactly when $n$ divides $k$. For $H = \{0\}$ the formula is inversion at $0$. For $H = G$ it is the definition of $\hat f(\chi_0)$.
 :::
 
 ::: hint exr:fagr-orthogonality-again
