@@ -38,7 +38,7 @@ The first equation describes a $\mathbb{P}^3$, so this is a cubic surface. It is
 Let $\rho \in k$ with $\rho^2 + \rho = 1$. The $27$ lines of the Clebsch diagonal surface are
 
 - the $15$ lines $x_i + x_j = x_k + x_l = x_m = 0$, where $i, j, k, l, m$ are the five indices in some order;
-- the $12$ lines with $x_{i - 1} + x_{i + 1} = \rho x_i$ for all $i$ (indices modulo $5$), and those that come from them by a permutation of the coordinates.
+- the $12$ lines that come from the line with $x_{i - 1} + x_{i + 1} = \rho x_i$ for all $i$ (indices modulo $5$) by a permutation of the coordinates.
 
 Over $\mathbb{R}$ all $27$ lines are real.
 :::

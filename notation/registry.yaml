@@ -212,6 +212,8 @@ symbols:
         meaning: the action variable I_j, the integral of p dq over gamma_j, divided by 2 pi
       - scope: A7/13-groebner-bases
         meaning: the l-th elimination ideal of I, its elements without x_1, ..., x_l
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Riesz potential of order 1 of f
   - latex: 'I'
     meaning: the identity matrix, when its size is clear
     concept: identity-matrix
@@ -431,6 +433,9 @@ symbols:
     meaning: the coordinate vector of a vector in a basis, as [\mathbf{x}]_{\mathcal{B}}
     concept: coordinate-vector
     volume: A1
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Hölder seminorm of u with the exponent gamma
   - latex: '\det .'
     meaning: the determinant of a square matrix
     concept: determinant
@@ -2459,6 +2464,9 @@ symbols:
     meaning: the complete bipartite graph with sides of p and q vertices, as K_{p,q}
     concept: complete-bipartite-graph
     volume: D1
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the constant in the Sobolev inequality of this chapter, as K_{n,p}
   - latex: 'K_{.}'
     meaning: the complete graph on n vertices, as K_n
     concept: complete-graph
@@ -3744,6 +3752,8 @@ symbols:
         meaning: the renewal times
       - scope: P4/08-branching-processes
         meaning: the number of children of the first n individuals, a sum of i.i.d. variables
+      - scope: N11/02-sobolev-embeddings
+        meaning: the best constant in the Sobolev inequality for p = 2
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -5141,6 +5151,8 @@ symbols:
         meaning: 'the end of a time interval [0, T], or the first time at a level'
       - scope: T2/06-class-group
         meaning: the largest multiple that is needed in Hurwitz's division lemma
+      - scope: N11/01-sobolev-spaces
+        meaning: the trace operator, which gives the boundary values of a Sobolev function
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -7554,6 +7566,8 @@ symbols:
         meaning: the first cohomology H^1(D) of a divisor D on a compact Riemann surface, the Laurent tail divisors for D modulo those of the meromorphic functions; for the pair H^1(X; C), the cohomology of X
       - scope: A10
         meaning: 'the cohomology of degree i: of a cochain complex as H^i(C), of a space with values in a sheaf, and of a group with values in a module'
+      - scope: N11
+        meaning: the Sobolev space W^{k,2}(U) of an open set U
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -8126,6 +8140,9 @@ symbols:
     meaning: the optimal value of a problem, the infimum of the objective function over the feasible set
     concept: optimal-value
     volume: C4
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Sobolev exponent np/(n - p) of p < n
   - latex: 'T_C(.)'
     meaning: the tangent cone of a set C at a point x
     concept: tangent-cone
@@ -8260,6 +8277,8 @@ symbols:
         meaning: the Poisson modification of a subharmonic function u in a closed coordinate disc B, as u_B
       - scope: P4/13-donsker
         meaning: 'the probability that the simple walk is at 0 at the time 2k, as u_{2k}'
+      - scope: N11
+        meaning: the mean of u over the set E, as u_E
   # C4 Optimization, Chapter 11
   - latex: '\sigma^2(.)'
     meaning: the variance sigma^2(x) of the stochastic gradient at x
@@ -11485,10 +11504,16 @@ symbols:
     meaning: the limit of u from the left at a jump
     concept: rankine-hugoniot-condition
     volume: N9
+    local:
+      - scope: N11
+        meaning: the negative part max(-u, 0) of a function u
   - latex: 'u_+'
     meaning: the limit of u from the right at a jump
     concept: rankine-hugoniot-condition
     volume: N9
+    local:
+      - scope: N11
+        meaning: the positive part max(u, 0) of a function u
   - latex: '[q]'
     meaning: the jump of q across a curve, the right limit minus the left limit
     concept: rankine-hugoniot-condition
@@ -11760,6 +11785,27 @@ symbols:
   - latex: 'F^pH^n'
     meaning: 'the step p of the decreasing filtration on the limit H^n of a spectral sequence'
     volume: A10
+  # N11 Elliptic Equations, Chapter 1
+  - latex: '. \Subset .'
+    meaning: the closure of V is compact and lies in U
+    volume: N11
+  - latex: 'W^{.}(.)'
+    meaning: the Sobolev space of the functions in L^p(U) with weak derivatives up to the order k in L^p(U)
+    concept: sobolev-space-domain
+    volume: N11
+  - latex: 'W_0^{.}(.)'
+    meaning: the closure of the test functions on U in the Sobolev space W^{k,p}(U)
+    concept: sobolev-space-zero-boundary
+    volume: N11
+  - latex: 'H_0^{.}(.)'
+    meaning: the closure of the test functions on U in the Sobolev space H^k(U)
+    concept: sobolev-space-zero-boundary
+    volume: N11
+  # N11 Elliptic Equations, Chapter 2
+  - latex: 'C^{.,.}(.)'
+    meaning: the functions with m derivatives, those of order m Hölder continuous
+    concept: holder-continuous
+    volume: N11
   # A10 Homological Algebra, Chapter 2
   - latex: '\operatorname{cyl}(.)'
     meaning: 'the cylinder of a morphism f from A to B of complexes, with A^i + A^(i+1) + B^i in degree i'
