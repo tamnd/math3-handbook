@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Phép lọc là một tích ma trận, $y = Tx$, trong đó phần tử của $T$ ở hàng $j$ và cột $k$ là $h[j - k]$. Nếu biết $y$ và cần tìm $x$, ta phải giải một hệ. Những hệ như vậy xuất hiện khi ta hoàn tác một bộ lọc và khi ta dự đoán một tín hiệu từ quá khứ của nó (Chương 6). Phép khử tốn số phép toán cỡ $N^3$ với $N$ ẩn. Ma trận chỉ có $2N - 1$ phần tử khác nhau, và ta có thể làm tốt hơn.
+Phép lọc là một tích ma trận, $y = Tx$, trong đó phần tử của $T$ ở hàng $j$ và cột $k$ là $h[j - k]$. Nếu biết $y$ và cần tìm $x$, ta phải giải một hệ. Những hệ như vậy xuất hiện khi ta hoàn tác một bộ lọc và khi ta dự đoán một tín hiệu từ quá khứ của nó (Chương 6). Phép khử tốn một số phép toán cỡ $N^3$ với $N$ ẩn. Ma trận chỉ có $2N - 1$ phần tử khác nhau, và ta có thể làm tốt hơn.
 
 ::: definition def:fftp-toeplitz (Ma trận Toeplitz và ma trận luân hoàn)
 Các hàng và các cột của một ma trận $N \times N$ được đánh số từ $0$ đến $N - 1$. Một **ma trận Toeplitz** có các phần tử $T_{jk} = t[j - k]$ chỉ phụ thuộc vào $j - k$. Một **ma trận luân hoàn** có các phần tử $C_{jk} = c[(j - k) \bmod N]$ với một tín hiệu $c$ độ dài $N$, chính là cột đầu tiên của nó.
@@ -21,7 +21,7 @@ $$ T = \begin{pmatrix} t[0] & t[-1] & t[-2] \\ t[1] & t[0] & t[-1] \\ t[2] & t[1
 (b) Cho $T$ là một ma trận Toeplitz có các phần tử $t[j - k]$, và cho $L \ge 2N - 1$. Đặt $c[n] = t[n]$ và $c[L - n] = t[-n]$ ở các chỗ $0 \le n < N$ và $1 \le n < N$, và $0$ ở các chỗ khác. Khi đó $T$ là khối $N \times N$ phía trên bên trái của ma trận luân hoàn của $c$, và $Tx$ gồm $N$ phần tử đầu tiên của $c \circledast (x, 0)$.
 :::
 
-Chứng minh là @exr:fftp-toeplitz-product, và (a) cũng là một trường hợp của @prop:fagr-circulant. Vậy tích $Cx$ tốn hai phép biến đổi nếu các trị riêng được lưu sẵn, và nghiệm của $Cz = r$ cũng vậy: chia cho các trị riêng thay vì nhân. Với $Tx$, ta lấy một lũy thừa của 2 có $L \ge 2N - 1$. Một tích tốn số phép toán cỡ $N \log N$, và ta không bao giờ phải lưu ma trận.
+Chứng minh là @exr:fftp-toeplitz-product, và (a) cũng là một trường hợp của @prop:fagr-circulant. Vậy tích $Cx$ tốn hai phép biến đổi nếu các trị riêng được lưu sẵn, và nghiệm của $Cz = r$ cũng vậy: chia cho các trị riêng thay vì nhân. Với $Tx$, ta lấy một lũy thừa của 2 có $L \ge 2N - 1$. Một tích tốn một số phép toán cỡ $N \log N$, và ta không bao giờ phải lưu ma trận.
 
 ## Một tiền điều kiện luân hoàn
 
@@ -58,7 +58,7 @@ Có một $K$ như vậy vì $m > 0$ và chuỗi hội tụ.
 
 *$E$ nhỏ.* Trong một hàng $j$, các phần tử có $d > \frac N2$ đều nằm bên trái đường chéo hoặc đều nằm bên phải, vì $j > \frac N2$ và $N - 1 - j > \frac N2$ không thể cùng đúng. Vậy tổng độ lớn của các phần tử của $E$ trong một hàng không quá
 $$ \sum_{N/2 < d < N - K} \big( \lvert t[d] \rvert + \lvert t[N - d] \rvert \big) \le \sum_{k > K} \lvert t[k] \rvert \le \frac{\varepsilon m}{2} , $$
-vì các số $d$ và $N - d$ là các số nguyên khác nhau lớn hơn $K$. Một trị riêng của một ma trận đối xứng có độ lớn không quá tổng các độ lớn trong một hàng, lấy ở hàng có tổng ấy lớn nhất: hãy xét hàng mà ở đó vectơ riêng có phần tử lớn nhất. Vậy $\lVert E \rVert_2 \le \frac{\varepsilon m}{2}$.
+vì các số $d$ và $N - d$ là các số nguyên khác nhau lớn hơn $K$. Hãy cộng các độ lớn trong từng hàng của một ma trận đối xứng. Độ lớn của mỗi trị riêng không vượt quá tổng lớn nhất trong các tổng đó: hãy xét hàng mà ở đó vectơ riêng có phần tử lớn nhất. Vậy $\lVert E \rVert_2 \le \frac{\varepsilon m}{2}$.
 
 *Phép đếm.* Cho $R = C_N^{-1/2}$, căn bậc hai dương của ma trận nghịch đảo, với $\lVert R \rVert_2 \le (\frac m2)^{-1/2}$. Ma trận $C_N^{-1} T_N = R (R T_N R) R^{-1}$ có các trị riêng của ma trận đối xứng $S = R T_N R = I + E' + F'$, trong đó $E' = RER$ và $F' = RFR$. Khi đó $\lVert E' \rVert_2 \le \frac2m \cdot \frac{\varepsilon m}{2} = \varepsilon$, và $F'$ có hạng không quá $2K$.
 
@@ -71,14 +71,14 @@ Bây giờ lập luận của @prop:cgm-cluster chặn số bước. Cho $\lambd
 $$ q(\lambda) = (1 - \lambda)^s \prod_{i=1}^{r} \Big( 1 - \frac{\lambda}{\lambda'_i} \Big) , \qquad q(0) = 1 . $$
 Nó bằng $0$ tại các trị riêng nằm ngoài. Tại các trị riêng còn lại, $\lvert 1 - \lambda \rvert \le \varepsilon$ và $\lvert 1 - \lambda/\lambda'_i \rvert \le \frac{4M}{m}$ theo (b). Vậy theo @eq:cgm-minmax và @prop:pcd-pcg, sai số sau $2K + s$ bước không quá
 $$ \Big( \frac{4M}{m} \Big)^{2K} \varepsilon^s $$ {#eq:fftp-steps}
-nhân với sai số đầu tiên, theo chuẩn $\lVert e \rVert_{T_N}$. Với một độ chính xác cố định, số bước không phụ thuộc vào $N$. Khi đó toàn bộ việc giải hệ tốn số phép toán cỡ $N \log N$.
+nhân với sai số đầu tiên, theo chuẩn $\lVert e \rVert_{T_N}$. Với một độ chính xác cố định, số bước không phụ thuộc vào $N$. Khi đó toàn bộ việc giải hệ tốn một số phép toán cỡ $N \log N$.
 
 ::: example ex:fftp-toeplitz-system (Các phần tử $0.9^{\lvert j-k \rvert}$)
 Cho $t[k] = \rho^{\lvert k \rvert}$ với $\rho = 0.9$. Hai chuỗi hình học cho $\hat t(\omega) = \frac{1 - \rho^2}{1 - 2\rho \cos \omega + \rho^2}$, với giá trị nhỏ nhất $m = \frac{1 - \rho}{1 + \rho} = \frac{1}{19}$ và giá trị lớn nhất $M = 19$. Vậy số điều kiện nhỏ hơn $361$ với mọi $N$. Với $N = 1024$, nó là $360.7$.
 
 Với ma trận của Strang và $\varepsilon = 0.01$, đúng 2 trị riêng nằm ngoài $[0.99, 1.01]$, khi $N = 256$ cũng như khi $N = 1024$. Chúng gần $\frac{10}{19} = 0.5263$ và gần $10$. Ở đây chứng minh cho một cận khá rộng: @eq:fftp-tail cần $K = 100$, nên định lý cho phép tới 200.
 
-Ta giải $T_N x = b$ với $b = (1, \dots, 1)$ cho đến khi phần dư bằng $10^{-10}$ của $b$. Nghiệm là $\frac{10}{19}$ ở hai đầu và $\frac{1}{19}$ ở giữa.
+Ta giải $T_N x = b$ với $b = (1, \dots, 1)$ cho đến khi phần dư chỉ còn bằng $10^{-10}$ lần $b$. Nghiệm là $\frac{10}{19}$ ở hai đầu và $\frac{1}{19}$ ở giữa.
 
 | $N$ | 64 | 256 | 1024 |
 | --- | --- | --- | --- |

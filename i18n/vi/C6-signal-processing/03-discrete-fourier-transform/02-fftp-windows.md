@@ -62,7 +62,7 @@ Bạn chứng minh điều này trong @exr:fftp-hann, trước hết cho cửa s
 Các cửa sổ chữ nhật, Hann, Blackman và Kaiser ($\beta = 8.6$) độ dài 64 (các hình nhỏ) và độ lớn của biến đổi của chúng theo đêxiben so với đỉnh $\hat w(0)$. Trục ngang là khoảng cách đến đỉnh tính theo ngăn. Các đường nét đứt đánh dấu các búp phụ cao nhất.
 :::
 
-Bảng dưới đây có bốn số đo cho cả năm cửa sổ với $N = 64$. Độ rộng là khoảng cách giữa hai không điểm, hoặc hai điểm thấp nhất, ở hai bên đỉnh. Búp phụ là giá trị lớn nhất bên ngoài búp chính. Một âm nằm chính giữa hai ngăn hiện ra quá thấp, và cột "độ hụt" cho biết thấp đi bao nhiêu. Cột cuối là $N \sum_n w[n]^2 / \big(\sum_n w[n]\big)^2$, tức [băng thông nhiễu]{.idx}: thừa số mà cửa sổ làm yếu đi một âm nằm trên một ngăn so với nhiễu trắng (@exr:fftp-noise-bandwidth).
+Bảng dưới đây có bốn số đo cho cả năm cửa sổ với $N = 64$. Độ rộng là khoảng cách giữa hai không điểm, hoặc hai điểm thấp nhất, ở hai bên đỉnh. Búp phụ là giá trị lớn nhất bên ngoài búp chính. Một âm nằm chính giữa hai ngăn hiện ra quá thấp, và cột "độ hụt" cho biết thấp đi bao nhiêu. Cột cuối là $N \sum_n w[n]^2 / \big(\sum_n w[n]\big)^2$, tức [băng thông nhiễu]{.idx}: đó là thừa số mà theo đó cửa sổ làm yếu một âm nằm trên một ngăn so với nhiễu trắng (@exr:fftp-noise-bandwidth).
 
 | Cửa sổ | Độ rộng theo ngăn | Búp phụ | Độ hụt | Băng thông nhiễu |
 | --- | --- | --- | --- | --- |
