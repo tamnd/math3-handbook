@@ -61,7 +61,7 @@ So $1/W_n$ is a nonnegative supermartingale under $\mathbb{Q}$, and it converges
 
 So the question "is $W = 0$ under $\mathbb{P}$?" becomes "is $W_n$ unbounded under $\mathbb{Q}$?". Under $\mathbb{Q}$ we can see the answer: the large families along the spine decide.
 
-::: proof of=thm:brp-kesten-stigum
+::: proof (Proof of @thm:brp-kesten-stigum)
 Let $X_j$ be the number of children of $v_{j-1}$. Under $\mathbb{Q}$ the $X_1, X_2, \ldots$ are i.i.d. with the law $\hat p$, and
 $$ \mathbb{E}_{\mathbb{Q}}[\log X_1] = \sum_{k \ge 1} \frac{k p_k}{m} \log k = \frac1m \, \mathbb{E}[\xi \log^+ \xi] . $$
 For $c > 0$ the tail formula (P1, @prop:tail-formula) shows that $\sum_n \mathbb{Q}(\log X_n > cn)$ is finite if this mean is finite, and infinite if not. By the two lemmas of Borel and Cantelli, $\log X_n > cn$ then happens for finitely many $n$ only, or for infinitely many, almost surely.
@@ -84,5 +84,5 @@ The size is then smaller than $m^n$, but not by an exponential factor: on surviv
 ::: check chk:brp-martingale
 1. Let $p_0 = \frac14$ and $p_2 = \frac34$. Find $\hat p$, and describe the tree under $\mathbb{Q}$.
 2. In the proof of part 1, where do we use $m > 1$?
-3. What does @lem:brp-spine say for $m = 1$? Compare with @thm:brp-criticality.
+3. @lem:brp-spine and its proof hold for each $m \in (0, \infty)$. What does it say for $m = 1$? Compare with @thm:brp-criticality.
 :::
