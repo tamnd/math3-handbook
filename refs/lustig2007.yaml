@@ -1,0 +1,12 @@
+key: lustig2007
+type: article
+authors: [Michael Lustig, David Donoho, John M. Pauly]
+title: "Sparse MRI: the application of compressed sensing for rapid MR imaging"
+journal: "Magnetic Resonance in Medicine"
+volume: 58
+number: 6
+year: 2007
+pages: 1182-1195
+doi: 10.1002/mrm.21391
+open: false
+note: "Reconstructs magnetic resonance images from few Fourier data with wavelets and total variation."

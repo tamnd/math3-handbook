@@ -1,7 +1,7 @@
 ---
 title: "Đường đi và tô màu"
 source: content/D3-graph-theory/09-directed-graphs/05-dig-gallai-roy.md
-source_hash: "1aa25ebf"
+source_hash: "f021834b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Định lý Gallai-Roy
 
-::: theorem thm:dig-gallai-roy (Định lý Gallai-Roy)
+::: theorem thm:dig-gallai-roy (Định lý Gallai-Roy) {lean="none: the Digraph library of Mathlib has no directed paths; the proof is long"}
 Với mọi đồ thị $G$,
 $$ \chi(G) = 1 + \min_{D} \ell(D) , $$
 trong đó $D$ chạy qua mọi định hướng của $G$. Vậy mọi định hướng của $G$ có một đường đi có hướng với $\chi(G)$ đỉnh, và có một định hướng không có đường đi nào dài hơn.
@@ -26,7 +26,7 @@ Trong $D_A$ mọi hành trình có hướng đều là đường đi, vì một 
 
 B. Roy năm 1967 và T. Gallai năm 1968 đã tìm ra định lý một cách độc lập [@roy1967; @gallai1968]. @fig:dig-gallai-roy cho nửa dễ trên một bánh xe. Với $K_n$, định lý lại cho định lý Rédei.
 
-::: corollary cor:dig-redei-again (Lại định lý Rédei)
+::: corollary cor:dig-redei-again (Lại định lý Rédei) {lean="none: rests on the Gallai-Roy theorem"}
 Mọi giải đấu trên $n$ đỉnh đều có một đường đi Hamilton.
 :::
 
@@ -44,7 +44,7 @@ Bánh xe $W_5$: một tâm nối với một chu trình 5 đỉnh. Nó có $\chi
 
 Định hướng sinh ra từ một cách tô màu trong chứng minh là không chu trình. Ngược lại, một định hướng không chu trình $D$ cho cách tô màu $c$ của chứng minh với $A$ là tập mọi cung. Chương 5 đã phát biểu định lý Stanley (@thm:vcol-stanley): số $a(G)$ các định hướng không chu trình của một đồ thị $G$ trên $n$ đỉnh là $(-1)^n P(G, -1)$. Bây giờ ta có thể chứng minh nó. Nhắc lại rằng $G/e$ gộp hai đầu mút của $e$, và giữ lại một cạnh tại chỗ hai cạnh trở thành song song.
 
-::: proposition prop:dig-acyclic-recursion (Định hướng không chu trình bằng xóa và co)
+::: proposition prop:dig-acyclic-recursion (Định hướng không chu trình bằng xóa và co) {lean="none: needs acyclic orientations and edge contraction, which Mathlib does not have"}
 Với mọi cạnh $e$ của một đồ thị $G$, $a(G) = a(G - e) + a(G / e)$.
 :::
 

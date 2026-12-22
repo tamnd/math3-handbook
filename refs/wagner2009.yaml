@@ -1,0 +1,12 @@
+key: wagner2009
+type: article
+authors: [Peter Wagner]
+title: A new constructive proof of the Malgrange-Ehrenpreis theorem
+journal: The American Mathematical Monthly
+volume: 116
+number: 5
+year: 2009
+pages: 457-462
+doi: 10.1080/00029890.2009.11920961
+open: false
+note: Gives an explicit fundamental solution for each differential operator with constant coefficients, as a finite sum of exponentials times inverse Fourier transforms of functions of modulus 1.

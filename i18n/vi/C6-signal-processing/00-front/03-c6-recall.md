@@ -140,4 +140,4 @@ Bốn tín hiệu nhỏ và một bộ lọc đi suốt cuốn sách.
 - **Bộ lọc đệ quy** $y[n] = 0.9\, y[n-1] + 0.1\, x[n]$. Nó giữ nguyên một hằng số, làm trễ các tín hiệu chậm 9 mẫu, và độ lợi của nó tại $\omega = \pi$ là $1/19$, tức $-25.575$ đêxiben. Chương 1 làm trơn một bản ghi có nhiễu bằng bộ lọc này.
 - **Tín hiệu khối** $(3, 5, 4, 8, 13, 11, 7, 5)$. Trung bình của nó là 7, và năng lượng của nó, tức tổng bình phương, là 478. Các trung bình của hai số cạnh nhau là $(4, 6, 12, 6)$, và các nửa hiệu là $(-1, -2, 1, 1)$. Chương 7 mô tả nó bằng sóng con.
 - **Bản ghi có nhiễu.** Tín hiệu có hiệp phương sai $0.9^{|k|}$ giữa hai mẫu cách nhau $k$ bước, và nhiễu trắng có phương sai 1 được cộng vào nó. Chương 4 tìm bộ lọc tốt nhất cho nó.
-- **Vectơ thưa** có độ dài 256 với 8 phần tử khác không. Có $\binom{256}{8} = 409663695276000$ cách chọn vị trí cho chúng. Chương 10 khôi phục nó từ 64 phép đo ngẫu nhiên.
+- **Vectơ thưa** có độ dài 256 với 8 thành phần khác không. Có $\binom{256}{8} = 409663695276000$ cách chọn vị trí cho chúng. Chương 10 khôi phục nó từ 64 phép đo ngẫu nhiên.

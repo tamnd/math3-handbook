@@ -1,0 +1,12 @@
+key: duhamelhollmann1984
+type: article
+authors: [P. Duhamel, H. Hollmann]
+title: "'Split radix' FFT algorithm"
+journal: Electronics Letters
+volume: 20
+number: 1
+year: 1984
+pages: 14-16
+doi: 10.1049/el:19840012
+open: false
+note: Splits a transform of length N into one of length N/2 and two of length N/4.

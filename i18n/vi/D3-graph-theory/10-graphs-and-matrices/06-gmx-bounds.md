@@ -1,7 +1,7 @@
 ---
 title: Tô màu và tính độc lập từ phổ
 source: content/D3-graph-theory/10-graphs-and-matrices/06-gmx-bounds.md
-source_hash: "f7f2cd31"
+source_hash: "a0efd451"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Sắc số và số độc lập khó tính, nhưng các trị riêng thì dễ 
 
 Thuật toán tham lam tô màu mọi đồ thị bằng $\Delta + 1$ màu. H. S. Wilf đã thay $\Delta$ bởi $\lambda_1$, số không bao giờ lớn hơn [@wilf1967].
 
-::: theorem thm:gmx-wilf (Cận Wilf)
+::: theorem thm:gmx-wilf (Cận Wilf) {lean="none: needs the Rayleigh quotient for the largest eigenvalue and critical subgraphs; the proof is long"}
 Mọi đồ thị $G$ thỏa $\chi(G) \le 1 + \lambda_1(G)$.
 :::
 
@@ -26,7 +26,7 @@ Với $K_n$ và với các chu trình lẻ cận này đúng bằng: $\lambda_1 
 
 Một cách tô bằng $k$ màu chia $V$ thành $k$ tập độc lập. A. J. Hoffman đã chỉ ra rằng các trị riêng giới hạn mức hiệu quả của việc chia này [@hoffman1970].
 
-::: theorem thm:gmx-hoffman (Cận Hoffman)
+::: theorem thm:gmx-hoffman (Cận Hoffman) {lean="none: rests on the interlacing of eigenvalues, which is not in Mathlib"}
 Mọi đồ thị $G$ có ít nhất một cạnh thỏa
 $$ \chi(G) \ge 1 - \frac{\lambda_1}{\lambda_n} . $$
 :::
@@ -43,7 +43,7 @@ Với một đồ thị hai phía $\lambda_n = -\lambda_1$, và cận này bằn
 
 Với một đồ thị chính quy, một lập luận ngắn chặn số độc lập. Đây là **cận tỉ số**, cũng của Hoffman.
 
-::: theorem thm:gmx-ratio-bound (Cận tỉ số)
+::: theorem thm:gmx-ratio-bound (Cận tỉ số) {lean="none: needs the Rayleigh quotient on the sorted eigenvalues of a graph; the proof is long"}
 Cho $G$ là đồ thị $k$-chính quy trên $n$ đỉnh, có ít nhất một cạnh. Khi đó
 $$ \alpha(G) \le \frac{n\,(-\lambda_n)}{k - \lambda_n} . $$ {#eq:gmx-ratio-bound}
 :::

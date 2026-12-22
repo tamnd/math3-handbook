@@ -1,7 +1,7 @@
 ---
 title: Cặp ghép ổn định
 source: content/D1-discrete-mathematics/12-matchings/05-stable-matchings.md
-source_hash: "4d2d67c6"
+source_hash: "f10b9880"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Thuật toán của Gale và Shapley trong ba vòng. Một mũi tên tô màu l�
 
 Kết quả $\{A2, B1, C3\}$ là ổn định. $B$ có lựa chọn đầu tiên của mình, nên không nằm trong cặp chặn nào. $A$ thích $1$ hơn $2$, nhưng $1$ thích bạn ghép $B$ của mình hơn $A$. $C$ thích $2$ hơn $3$, nhưng $2$ thích bạn ghép $A$ của mình hơn $C$.
 
-::: theorem thm:gale-shapley (Định lý Gale-Shapley)
+::: theorem thm:gale-shapley (Định lý Gale-Shapley) {lean="none: needs the bound on the number of proposals and the stability of the output of `matchGaleShapley`; the proof is long"}
 Với mọi danh sách ưu tiên, @alg:gale-shapley dừng sau nhiều nhất $n^2$ đề nghị, và nó trả về một cặp ghép ổn định. Vậy cặp ghép ổn định luôn tồn tại.
 :::
 

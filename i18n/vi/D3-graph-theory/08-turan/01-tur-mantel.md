@@ -1,7 +1,7 @@
 ---
 title: "Định lý Mantel"
 source: content/D3-graph-theory/08-turan/01-tur-mantel.md
-source_hash: "71b5a6a8"
+source_hash: "f90e15ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Trong một đồ thị không có tam giác, mỗi số hạng ở vế trái c
 
 ## Số tam giác khi vượt quá cận
 
-::: proposition prop:tur-triangle-count (Nhiều cạnh cho nhiều tam giác)
+::: proposition prop:tur-triangle-count (Nhiều cạnh cho nhiều tam giác) {lean="none: a long counting argument over the edges"}
 Một đồ thị $G$ với $n$ đỉnh và $m$ cạnh có ít nhất $\dfrac{m (4m - n^2)}{3n}$ tam giác.
 :::
 

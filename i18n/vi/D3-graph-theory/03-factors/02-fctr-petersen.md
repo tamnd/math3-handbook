@@ -1,7 +1,7 @@
 ---
 title: Nhìn lại định lý Petersen
 source: content/D3-graph-theory/03-factors/02-fctr-petersen.md
-source_hash: "10f3acc0"
+source_hash: "73e31698"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1 đã chứng minh định lý Petersen: một đồ thị bậc ba không có
 
 Như trong Chương 1, với một tập đỉnh $X$, $[X, \overline{X}]$ là tập các cạnh có đúng một đầu mút trong $X$.
 
-::: theorem thm:fctr-regular-edge-connected (Plesník)
+::: theorem thm:fctr-regular-edge-connected (Plesník) {lean="none: needs Tutte's theorem with a count of the edges from odd components; the proof is long"}
 Cho $r \ge 2$, và cho $G$ là một đồ thị $r$-chính quy, $(r - 1)$-liên thông cạnh, có số đỉnh chẵn. Khi đó với mọi tập $F$ gồm nhiều nhất $r - 1$ cạnh, đồ thị $G - F$ có một cặp ghép hoàn hảo.
 :::
 
@@ -32,7 +32,7 @@ Cả hai điều kiện đều cần thiết. Tập $F$ gồm $r$ cạnh tại m
 
 Với $r = 3$, định lý nói rằng một đồ thị bậc ba không có cầu vẫn giữ được một cặp ghép hoàn hảo sau khi bỏ đi hai cạnh bất kỳ. Kết quả này thuộc về Schönberger.
 
-::: theorem thm:fctr-schonberger (Schönberger)
+::: theorem thm:fctr-schonberger (Schönberger) {lean="none: a long proof on cubic graphs without bridges"}
 Cho $G$ là một đồ thị bậc ba không có cầu, và cho $e$ và $f$ là hai cạnh của $G$. Khi đó $G$ có một cặp ghép hoàn hảo không chứa $e$ cũng không chứa $f$.
 :::
 
@@ -42,7 +42,7 @@ Một đồ thị bậc ba có $3n = 2m$, nên $n$ chẵn, và điều này cũn
 
 Hai cạnh là nhiều nhất mà ta có thể đòi hỏi: một cặp ghép hoàn hảo của $K_4$ gặp mỗi tam giác (@exr:fctr-small). Định lý cũng đặt được một cặp ghép hoàn hảo đi qua một cạnh cho trước bất kỳ. Điều này trả lời @exr:gmat-edge-through.
 
-::: theorem thm:fctr-every-edge (Mọi cạnh nằm trong một cặp ghép hoàn hảo)
+::: theorem thm:fctr-every-edge (Mọi cạnh nằm trong một cặp ghép hoàn hảo) {lean="none: rests on thm:fctr-schonberger"}
 Trong một đồ thị bậc ba không có cầu, mọi cạnh đều nằm trong một cặp ghép hoàn hảo nào đó.
 :::
 
@@ -62,7 +62,7 @@ Nếu $M$ là một cặp ghép hoàn hảo của một đồ thị bậc ba $G$
 
 Một cầu cho kết quả ngược lại: nó buộc chính nó nằm trong mọi cặp ghép hoàn hảo.
 
-::: proposition prop:fctr-bridge-no-matching (Cầu trong đồ thị bậc ba)
+::: proposition prop:fctr-bridge-no-matching (Cầu trong đồ thị bậc ba) {lean="none: needs the parity of the two sides of a bridge in a cubic graph; the proof is long"}
 Cho $G$ là một đồ thị bậc ba có một cầu $e$. Khi đó mọi cặp ghép hoàn hảo của $G$ đều chứa $e$. Vậy $G$ không có phân tích 1-nhân tử.
 :::
 
