@@ -82,7 +82,7 @@ Section 8.9 gives $\cosh c = \cosh a \cosh b - \sinh a \sinh b \cos \gamma$ for 
 :::
 
 ::: check chk:chad-convexity
-1. Why does 2 of @prop:chad-convex need the convexity on the set where the distance is $0$?
+1. Why does the proof of 2 of @prop:chad-convex need an extra argument for two geodesics that meet?
 2. Give a complete manifold with $K = 0$ and a point $p$ for which $\frac{1}{2}d(p, \cdot)^2$ is not smooth.
 3. In $\mathbb{H}^2$, can a triangle have the angles $90°$, $60°$ and $30°$?
 :::

@@ -8,7 +8,7 @@ For surfaces the geometry behind the theorem is older than Hadamard. His paper s
 
 The survey [@bridson1999] reports that Cartan found the fixed point of a compact group, and that he used another centre than the one of the smallest ball. Bruhat and Tits used the smallest ball later. Preissmann [@preissmann1943] studied the groups of closed manifolds with $K < 0$ and proved @thm:chad-preissmann. The extension to solvable groups in @exr:chad-byers is due to Byers [@byers1970], and the exponential growth in @exr:chad-milnor to Milnor [@milnor1968].
 
-For $K \le 0$ the group of a compact manifold can contain $\mathbb{Z}^k$. Gromoll and Wolf [@gromollwolf1971] and Lawson and Yau [@lawsonyau1972] showed that the manifold then contains a flat torus of dimension $k$, as a totally geodesic image. In dimension $2$ this comes from flat strips that fill a plane.
+For $K \le 0$ the group of a compact manifold can contain $\mathbb{Z}^k$. Gromoll and Wolf [@gromollwolf1971] and Lawson and Yau [@lawsonyau1972] showed that the manifold then contains a flat torus of dimension $k$, as a totally geodesic image.
 
 ## Where it goes
 
