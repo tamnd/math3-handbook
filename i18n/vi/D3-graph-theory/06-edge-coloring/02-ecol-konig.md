@@ -1,7 +1,7 @@
 ---
 title: Định lý tô màu cạnh của Kőnig
 source: content/D3-graph-theory/06-edge-coloring/02-ecol-konig.md
-source_hash: "f863f23b"
+source_hash: "3400f676"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $\alpha$ và $\beta$ là hai màu. Các cạnh có hai màu này tạo thàn
 
 ## Định lý
 
-::: theorem thm:ecol-konig (Định lý tô màu cạnh của Kőnig)
+::: theorem thm:ecol-konig (Định lý tô màu cạnh của Kőnig) {lean="none: Mathlib has no chromatic index; the swap along alternating paths is long"}
 Mọi đồ thị hai phía $G$ đều có $\chi'(G) = \Delta(G)$.
 :::
 
@@ -62,7 +62,7 @@ Giả sử có một đỉnh của $X$ có bậc nhỏ hơn $\Delta$. Khi đó t
 
 Chứng minh thứ hai dùng định lý Hall, thông qua @thm:fctr-regular-bipartite. Chứng minh thứ nhất cho một thuật toán và không cần định lý nào về cặp ghép. Mỗi chứng minh cho thêm một sự kiện về cặp ghép.
 
-::: corollary cor:ecol-regular-bipartite (Một cặp ghép đi qua các đỉnh có bậc lớn nhất)
+::: corollary cor:ecol-regular-bipartite (Một cặp ghép đi qua các đỉnh có bậc lớn nhất) {lean="none: rests on Kőnig's line coloring theorem"}
 Mọi đồ thị hai phía $G$ có ít nhất một cạnh đều có một cặp ghép phủ mọi đỉnh có bậc $\Delta(G)$. Các cạnh của nó chia thành $\Delta(G)$ cặp ghép như vậy.
 :::
 

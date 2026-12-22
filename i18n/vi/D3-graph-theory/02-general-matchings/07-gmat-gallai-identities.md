@@ -1,7 +1,7 @@
 ---
 title: Phủ cạnh và các đẳng thức Gallai
 source: content/D3-graph-theory/02-general-matchings/07-gmat-gallai-identities.md
-source_hash: "9f4f0be4"
+source_hash: "3ac9d80b"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $G$ là một đồ thị không có đỉnh cô lập. Một **phủ cạnh
 
 Một đồ thị có đỉnh cô lập thì không có phủ cạnh, nên định nghĩa loại trừ nó. Một cạnh phủ hai đỉnh, nên $\beta'(G) \ge n/2$, với dấu bằng đúng khi $G$ có cặp ghép hoàn hảo. Bốn số $\alpha$, $\beta$, $\nu$ và $\beta'$ đi thành hai cặp, một cặp cho đỉnh và một cặp cho cạnh.
 
-::: theorem thm:gmat-gallai-identities (Các đẳng thức Gallai)
+::: theorem thm:gmat-gallai-identities (Các đẳng thức Gallai) {lean="none: Mathlib has the first identity as `isIndepSet_compl_iff_isVertexCover`, but has no matching number or edge cover number for the second"}
 Với mọi đồ thị $G$ có $n$ đỉnh,
 $$ \alpha(G) + \beta(G) = n . $$
 Nếu $G$ không có đỉnh cô lập thì ta còn có
@@ -40,7 +40,7 @@ Một cặp ghép cực đại $\{05, 26, 34\}$ chỉ bỏ sót đỉnh 1. Cạn
 
 Trong một đồ thị hai phía, định lý Kőnig nối hai cặp lại với nhau.
 
-::: proposition prop:gmat-konig-edge-cover (Định lý Kőnig cho phủ cạnh)
+::: proposition prop:gmat-konig-edge-cover (Định lý Kőnig cho phủ cạnh) {lean="none: rests on the Gallai identities and Kőnig's theorem for matchings"}
 Nếu $G$ là đồ thị hai phía và không có đỉnh cô lập thì $\alpha(G) = \beta'(G)$.
 :::
 

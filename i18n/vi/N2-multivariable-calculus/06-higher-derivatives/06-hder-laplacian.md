@@ -23,7 +23,7 @@ Một hàm $u$ thuộc lớp $C^2$ trên một tập mở $U \subseteq \mathbb{R
 Phương trình $\Delta u = 0$ là phương trình Laplace. Nó mô tả nhiệt độ trong một vật đã đạt trạng thái cân bằng, thế của điện trường trong một miền không có điện tích, và thế hấp dẫn bên ngoài các khối lượng sinh ra nó.
 
 ::: example ex:hder-harmonic-examples (Các hàm điều hòa)
-1. Mỗi hàm affine $a + \mathbf{b} \cdot \mathbf{x}$ là điều hòa, vì mọi đạo hàm cấp hai của nó bằng 0.
+1. Mỗi hàm afin $a + \mathbf{b} \cdot \mathbf{x}$ là điều hòa, vì mọi đạo hàm cấp hai của nó bằng 0.
 2. Các hàm $x^2 - y^2$ và $xy$ là điều hòa trên $\mathbb{R}^2$: với hàm thứ nhất, $2 + (-2) = 0$. Hàm $x^2 + y^2$ thì không, vì toán tử Laplace của nó bằng 4.
 3. Hàm $e^x \cos y$ là điều hòa trên $\mathbb{R}^2$, vì $u_{xx} = e^x \cos y$ và $u_{yy} = -e^x \cos y$.
 4. Trong $\mathbb{R}^3 \setminus \{\mathbf{0}\}$ cho $u = 1/r$ với $r = \lVert \mathbf{x} \rVert$. Từ $\partial_i r = x_i / r$ ta được $\partial_i u = -x_i / r^3$ và $\partial_i \partial_i u = -1/r^3 + 3x_i^2 / r^5$. Tổng theo $i = 1, 2, 3$ là $-3/r^3 + 3r^2/r^5 = 0$. Đây là thế của một điện tích điểm, hoặc của một khối lượng điểm.

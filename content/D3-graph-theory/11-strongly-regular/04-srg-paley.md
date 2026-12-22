@@ -47,7 +47,7 @@ The map is one to one, since $t$ has an inverse. For $x \ne y$, $tx - ty = t(x -
 ::: lean prop:srg-paley-self-complementary
 :::
 
-::: theorem thm:srg-paley (Paley graphs are strongly regular)
+::: theorem thm:srg-paley (Paley graphs are strongly regular) {lean="none: needs quadratic character sums over ZMod p; the proof is long"}
 Let $p$ be a prime with $p \equiv 1 \pmod 4$. The Paley graph $P(p)$ is a conference graph, with the parameters
 $$ \Big(p, \ \frac{p - 1}{2}, \ \frac{p - 5}{4}, \ \frac{p - 1}{4}\Big) . $$
 :::

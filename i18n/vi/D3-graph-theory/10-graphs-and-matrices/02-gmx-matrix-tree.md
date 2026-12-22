@@ -1,7 +1,7 @@
 ---
 title: Định lý ma trận-cây
 source: content/D3-graph-theory/10-graphs-and-matrices/02-gmx-matrix-tree.md
-source_hash: "322822d2"
+source_hash: "1619538f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1 đã phát biểu không chứng minh rằng số cây khung của một đ�
 
 Cho $M$ là một ma trận $k \times m$ và $N$ là một ma trận $m \times k$. Khi đó $MN$ là ma trận vuông cỡ $k$. Với một tập $S \subseteq \{1, \dots, m\}$ có $|S| = k$, đặt $M_S$ là ma trận vuông gồm các cột của $M$ thuộc $S$, và $N^S$ là ma trận vuông gồm các hàng của $N$ thuộc $S$, mỗi ma trận theo thứ tự tăng dần. **Công thức Cauchy-Binet** viết $\det(MN)$ qua các định thức con này.
 
-::: theorem thm:gmx-cauchy-binet (Công thức Cauchy-Binet)
+::: theorem thm:gmx-cauchy-binet (Công thức Cauchy-Binet) {lean="none: the Cauchy-Binet formula is not in Mathlib; the proof is long"}
 Cho $M$ là một ma trận $k \times m$ và $N$ là một ma trận $m \times k$. Khi đó
 $$ \det(MN) = \sum_{S} \det(M_S) \det(N^S) , $$ {#eq:gmx-cauchy-binet}
 trong đó tổng lấy trên các tập $S \subseteq \{1, \dots, m\}$ có cỡ $k$. Nếu $k > m$, tổng là rỗng và $\det(MN) = 0$.
@@ -30,7 +30,7 @@ Với $k = m$ công thức chính là quy tắc tích $\det(MN) = \det M \det N$
 
 Trong mục này và mục sau, một đồ thị có thể có cạnh bội, nhưng không có khuyên. Khi đó $a_{ij}$ là số cạnh nối $i$ và $j$, và chứng minh $L = B^{\mathsf T}B$ trong A1 vẫn đúng không cần sửa. Cố định một hướng trên mỗi cạnh, và đặt $B$ là ma trận liên thuộc. Với một đỉnh $v$, đặt $B_v$ là $B$ sau khi xóa cột của $v$. Với một tập $F$ gồm $n - 1$ cạnh, đặt $B_v[F]$ là ma trận vuông gồm các hàng của $B_v$ thuộc $F$.
 
-::: proposition prop:gmx-incidence-minors (Các định thức con của ma trận liên thuộc)
+::: proposition prop:gmx-incidence-minors (Các định thức con của ma trận liên thuộc) {lean="none: needs the minors of the incidence matrix and spanning trees; the proof is long"}
 Cho $F$ là một tập gồm $n - 1$ cạnh của $G$. Nếu $F$ là tập cạnh của một cây khung, thì $\det B_v[F] = \pm 1$. Nếu không, $\det B_v[F] = 0$.
 :::
 
@@ -44,7 +44,7 @@ Giả sử $F$ là một cây khung $T$. Ta quy nạp theo $n$; với $n = 1$ ma
 
 Ta viết $\tau(G)$ cho **số cây khung** của $G$, như D1 đã làm. Đặt $L_v$ là ma trận Laplace $L$ sau khi xóa hàng và cột của $v$. **Định lý ma trận-cây** của Kirchhoff [@kirchhoff1847] nói rằng $\det L_v = \tau(G)$.
 
-::: theorem thm:gmx-matrix-tree (Định lý ma trận-cây)
+::: theorem thm:gmx-matrix-tree (Định lý ma trận-cây) {lean="none: the matrix-tree theorem is not in Mathlib, and it rests on the Cauchy-Binet formula"}
 Cho $G$ là một đồ thị, có thể có cạnh bội, và cho $L$ là ma trận Laplace của nó.
 
 1. $\tau(G) = \det L_v$ với mỗi đỉnh $v$.
@@ -66,7 +66,7 @@ Mười tập ba cạnh của $K_4$ bớt cạnh $34$, các số hạng của t�
 
 Các trị riêng của $L$ cho cùng số đó.
 
-::: theorem thm:gmx-laplacian-eigenvalues-trees (Số cây từ phổ Laplace)
+::: theorem thm:gmx-laplacian-eigenvalues-trees (Số cây từ phổ Laplace) {lean="none: rests on the matrix-tree theorem"}
 Cho $G$ có các trị riêng Laplace $0 = \mu_1 \le \mu_2 \le \dots \le \mu_n$. Khi đó
 $$ \tau(G) = \frac{1}{n}\, \mu_2 \mu_3 \cdots \mu_n . $$
 :::
@@ -75,7 +75,7 @@ $$ \tau(G) = \frac{1}{n}\, \mu_2 \mu_3 \cdots \mu_n . $$
 Theo @prop:eig-charpoly-coefficients hệ số của $x$ trong $\det(xI - L)$ là $(-1)^{n-1} s_{n-1}$, trong đó $s_{n-1}$ là tổng các định thức con chính cỡ $n - 1$. Đây là $n$ số $\det L_v$, nên $s_{n-1} = n\,\tau(G)$. Mặt khác $\det(xI - L) = x(x - \mu_2) \cdots (x - \mu_n)$, và hệ số của $x$ là $(-1)^{n-1} \mu_2 \cdots \mu_n$.
 :::
 
-::: corollary cor:gmx-cayley-third (Lại là công thức Cayley)
+::: corollary cor:gmx-cayley-third (Lại là công thức Cayley) {lean="none: rests on the matrix-tree theorem"}
 $\tau(K_n) = n^{n-2}$.
 :::
 

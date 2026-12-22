@@ -1,0 +1,12 @@
+key: baraniuk2008
+type: article
+authors: [Richard Baraniuk, Mark Davenport, Ronald DeVore, Michael Wakin]
+title: "A simple proof of the restricted isometry property for random matrices"
+journal: "Constructive Approximation"
+volume: 28
+number: 3
+year: 2008
+pages: 253-263
+doi: 10.1007/s00365-007-9003-x
+open: false
+note: "Proves the restricted isometry property of random matrices from a tail bound for one vector, a net and the union bound."

@@ -22,4 +22,4 @@ James Norris (1997) trình bày các xích thời gian liên tục trong Chươn
 
 ## Lean
 
-Mathlib có hàm mũ của một ma trận dưới tên `NormedSpace.exp`, và `Matrix.exp_add_of_commute` cho các ma trận giao hoán, mà @exr:ctq-lean-semigroup sử dụng. Theo chúng tôi biết, Mathlib chưa có ma trận Q, xích tối tiểu hay hàng đợi [@mathlib2026].
+Mathlib có hàm mũ của một ma trận dưới tên `NormedSpace.exp`, và `Matrix.exp_add_of_commute` cho các ma trận giao hoán, mà @exr:ctq-lean-semigroup sử dụng. Theo như ta biết, Mathlib chưa có ma trận Q, xích tối tiểu hay hàng đợi [@mathlib2026].

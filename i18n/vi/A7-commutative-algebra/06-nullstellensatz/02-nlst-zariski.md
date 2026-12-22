@@ -6,16 +6,16 @@ translator: agent
 reviewed_by: ""
 ---
 
-::: definition def:nlst-affine-algebra (Đại số affine)
-Cho $k$ là một trường. Một **đại số affine** trên $k$ là một $k$-đại số giao hoán $A$ được sinh như một vành bởi $k$ và hữu hạn phần tử $a_1, \dots, a_n$. Ta viết $A = k[a_1, \dots, a_n]$. Một miền affine là một đại số affine đồng thời là một miền nguyên.
+::: definition def:nlst-affine-algebra (Đại số afin)
+Cho $k$ là một trường. Một **đại số afin** trên $k$ là một $k$-đại số giao hoán $A$ được sinh như một vành bởi $k$ và hữu hạn phần tử $a_1, \dots, a_n$. Ta viết $A = k[a_1, \dots, a_n]$. Một miền afin là một đại số afin đồng thời là một miền nguyên.
 :::
 
 Một tên gọi khác là $k$-đại số hữu hạn sinh. Phép tính giá trị $x_i \mapsto a_i$ là một đồng cấu từ $k[x_1, \dots, x_n]$ lên $A$, nên
 $$ A \cong k[x_1, \dots, x_n]/I , $$
-trong đó $I$ là iđêan gồm các đa thức $f$ với $f(a_1, \dots, a_n) = 0$. Ngược lại, mọi thương như vậy đều là một đại số affine. Theo định lý cơ sở Hilbert, các đại số affine là vành Noether (A4, @cor:noeth-polynomials và @prop:noeth-quotient). Nếu $A$ là affine và $f \in A$ thì địa phương hóa $A[1/f] = A_f \cong A[x]/(fx - 1)$ cũng là affine, theo @prop:lclz-away-quotient.
+trong đó $I$ là iđêan gồm các đa thức $f$ với $f(a_1, \dots, a_n) = 0$. Ngược lại, mọi thương như vậy đều là một đại số afin. Theo định lý cơ sở Hilbert, các đại số afin là vành Noether (A4, @cor:noeth-polynomials và @prop:noeth-quotient). Nếu $A$ là afin và $f \in A$ thì địa phương hóa $A[1/f] = A_f \cong A[x]/(fx - 1)$ cũng là afin, theo @prop:lclz-away-quotient.
 
 ::: pitfall
-Một đại số hữu hạn trên $k$ là hữu hạn sinh như một môđun, tức là như một không gian vectơ. Một đại số affine là hữu hạn sinh như một vành. Vành $k[x]$ là affine, nhưng không phải là một đại số hữu hạn, vì các lũy thừa của $x$ độc lập tuyến tính.
+Một đại số hữu hạn trên $k$ là hữu hạn sinh như một môđun, tức là như một không gian vectơ. Một đại số afin là hữu hạn sinh như một vành. Vành $k[x]$ là afin, nhưng không phải là một đại số hữu hạn, vì các lũy thừa của $x$ độc lập tuyến tính.
 :::
 
 ## Định lý
@@ -23,7 +23,7 @@ Một đại số hữu hạn trên $k$ là hữu hạn sinh như một môđun,
 Với các trường, hai khái niệm trong lời cảnh báo trên trùng nhau. Đó là **bổ đề Zariski**.
 
 ::: theorem thm:nlst-zariski (Bổ đề Zariski)
-Cho $k$ là một trường, và cho $K$ là một trường chứa $k$ đồng thời là một đại số affine trên $k$. Khi đó $K$ là một mở rộng hữu hạn của $k$.
+Cho $k$ là một trường, và cho $K$ là một trường chứa $k$ đồng thời là một đại số afin trên $k$. Khi đó $K$ là một mở rộng hữu hạn của $k$.
 :::
 
 ::: proof
@@ -40,14 +40,14 @@ Do đó $r = 0$, và mỗi $a_i$ là đại số trên $k$. Trên một trườn
 
 Chứng minh dựa trên một sự kiện duy nhất. Vành đa thức $P$ không trở thành một trường khi ta nghịch đảo một phần tử $f$, vì $1 + a_1 f$ không khả nghịch và không có nhân tử chung với $f$. @exr:nlst-zariski cho một chứng minh thứ hai.
 
-Vậy trong các trường mở rộng của $k$, các đại số affine chính là các mở rộng hữu hạn. Chẳng hạn, $k(x)$ không hữu hạn sinh như một $k$-đại số, dù như một trường nó được sinh bởi một phần tử.
+Vậy trong các trường mở rộng của $k$, các đại số afin chính là các mở rộng hữu hạn. Chẳng hạn, $k(x)$ không hữu hạn sinh như một $k$-đại số, dù như một trường nó được sinh bởi một phần tử.
 
 ## Trường thặng dư
 
 Cho $\mathfrak{m}$ là một iđêan tối đại của một vành $A$. Trường thặng dư của nó là $A/\mathfrak{m}$.
 
-::: proposition prop:nlst-residue-fields (Các iđêan tối đại của đại số affine)
-Cho $B$ là một đại số affine trên một trường $k$.
+::: proposition prop:nlst-residue-fields (Các iđêan tối đại của đại số afin)
+Cho $B$ là một đại số afin trên một trường $k$.
 
 1. Với mọi iđêan tối đại $\mathfrak{n}$ của $B$, trường thặng dư $B/\mathfrak{n}$ là một mở rộng hữu hạn của $k$. Nếu $k$ đóng đại số thì ánh xạ $k \to B/\mathfrak{n}$ là một đẳng cấu.
 2. Cho $\varphi : A \to B$ là một đồng cấu $k$-đại số. Nếu $\mathfrak{n}$ là một iđêan tối đại của $B$ thì $\varphi^{-1}(\mathfrak{n})$ là một iđêan tối đại của $A$.
@@ -66,6 +66,6 @@ Trong $\mathbb{Q}[x, y]$ cho $\mathfrak{m} = (x^2 - 2, y^2 - 3)$. Các đơn th�
 
 ::: check chk:nlst-zariski
 1. Tìm trường thặng dư của $\mathbb{Q}[x, y]$ tại $(x^2 + 1, y - x)$, và bậc của nó trên $\mathbb{Q}$.
-2. Chứng minh rằng vành địa phương $k[x]_{(x)}$ không phải là một đại số affine trên $k$. Điều gì xảy ra khi ta nghịch đảo $x$?
+2. Chứng minh rằng vành địa phương $k[x]_{(x)}$ không phải là một đại số afin trên $k$. Điều gì xảy ra khi ta nghịch đảo $x$?
 3. Chứng minh của @thm:nlst-zariski dùng giả thiết $K$ là một trường ở đâu?
 :::

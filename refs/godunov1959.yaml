@@ -1,0 +1,12 @@
+key: godunov1959
+type: article
+authors: [Sergei K. Godunov]
+title: A difference method for numerical calculation of discontinuous solutions of the equations of hydrodynamics
+journal: Matematicheskii Sbornik (N.S.)
+volume: 47(89)
+number: 3
+year: 1959
+pages: 271-306
+url: https://www.mathnet.ru/eng/sm4873
+open: true
+note: In Russian. A scheme for gas dynamics that takes the flux between two cells from the exact solution of a problem with two constant states.

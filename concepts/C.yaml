@@ -5364,6 +5364,220 @@
     vi: [thuật toán LMS]
   home: C6/04-filters/08-fltr-lms
   prerequisites: [wiener-filter, stochastic-gradient-descent]
+# C6 Chapter 3 The discrete Fourier transform and the FFT
+- id: frequency-bin
+  term:
+    en: frequency bin
+    vi: ngăn tần số
+  forms:
+    en: [frequency bins]
+    vi: [các ngăn tần số]
+  home: C6/03-discrete-fourier-transform/01-fftp-opening
+  prerequisites: [discrete-fourier-transform]
+- id: spectral-window
+  term:
+    en: window function
+    vi: hàm cửa sổ
+  forms:
+    en: [window functions, Hann window, Hann windows, Hamming window, Hamming windows]
+    vi: [cửa sổ Hann, cửa sổ Hamming]
+  home: C6/03-discrete-fourier-transform/02-fftp-windows
+  prerequisites: [frequency-bin]
+- id: kaiser-window
+  term:
+    en: Kaiser window
+    vi: cửa sổ Kaiser
+  forms:
+    en: [Kaiser windows]
+    vi: [các cửa sổ Kaiser]
+  home: C6/03-discrete-fourier-transform/02-fftp-windows
+  prerequisites: [spectral-window]
+- id: spectral-leakage
+  term:
+    en: spectral leakage
+    vi: rò rỉ phổ
+  home: C6/03-discrete-fourier-transform/02-fftp-windows
+  prerequisites: [spectral-window, dirichlet-kernel]
+- id: mixed-radix-transform
+  term:
+    en: mixed-radix fast Fourier transform
+    vi: biến đổi Fourier nhanh cơ số hỗn hợp
+  forms:
+    en: [mixed-radix transform, mixed-radix transforms]
+    vi: [biến đổi cơ số hỗn hợp]
+  home: C6/03-discrete-fourier-transform/03-fftp-factoring
+  prerequisites: [discrete-fourier-transform]
+- id: bluestein-algorithm
+  term:
+    en: Bluestein's algorithm
+    vi: thuật toán Bluestein
+  home: C6/03-discrete-fourier-transform/04-fftp-bluestein
+  prerequisites: [discrete-fourier-transform, circular-convolution]
+- id: overlap-add-method
+  term:
+    en: overlap-add method
+    vi: phương pháp chồng và cộng
+  home: C6/03-discrete-fourier-transform/05-fftp-overlap
+  prerequisites: [circular-convolution, zero-padding]
+- id: toeplitz-matrix
+  term:
+    en: Toeplitz matrix
+    vi: ma trận Toeplitz
+  forms:
+    en: [Toeplitz matrices]
+    vi: [các ma trận Toeplitz]
+  home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
+  prerequisites: [matrix]
+- id: circulant-matrix
+  term:
+    en: circulant matrix
+    vi: ma trận tuần hoàn
+  forms:
+    en: [circulant matrices]
+    vi: [các ma trận tuần hoàn]
+  home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
+  prerequisites: [toeplitz-matrix, circular-convolution]
+- id: circulant-preconditioner
+  term:
+    en: circulant preconditioner
+    vi: tiền điều kiện tuần hoàn
+  forms:
+    en: [circulant preconditioners]
+    vi: [các tiền điều kiện tuần hoàn]
+  home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
+  prerequisites: [circulant-matrix, preconditioner, conjugate-gradient]
+- id: periodogram
+  term:
+    en: periodogram
+    vi: chu kỳ đồ
+  forms:
+    en: [periodograms]
+    vi: [các chu kỳ đồ]
+  home: C6/03-discrete-fourier-transform/08-fftp-periodogram
+  prerequisites: [discrete-fourier-transform, exponential-distribution]
+- id: welch-method
+  term:
+    en: Welch's method
+    vi: phương pháp Welch
+  home: C6/03-discrete-fourier-transform/08-fftp-periodogram
+  prerequisites: [periodogram, spectral-window]
+# C6 Signal Processing, Chapter 8: Image processing.
+- id: digital-image
+  term:
+    en: digital image
+    vi: ảnh số
+  forms:
+    en: [digital images]
+  home: C6/08-image-processing/01-imgp-opening
+- id: pixel
+  term:
+    en: pixel
+    vi: điểm ảnh
+  forms:
+    en: [pixels]
+  home: C6/08-image-processing/01-imgp-opening
+  prerequisites: [digital-image]
+- id: separable-filter
+  term:
+    en: separable filter
+    vi: bộ lọc tách biến
+  forms:
+    en: [separable filters]
+  home: C6/08-image-processing/01-imgp-opening
+  prerequisites: [digital-image, rank-of-matrix]
+- id: gaussian-filter
+  term:
+    en: Gaussian filter
+    vi: bộ lọc Gauss
+  forms:
+    en: [Gaussian filters]
+  home: C6/08-image-processing/02-imgp-gaussian
+  prerequisites: [separable-filter]
+- id: scale-space
+  term:
+    en: scale space
+    vi: không gian tỉ lệ
+  forms:
+    en: [scale spaces]
+  home: C6/08-image-processing/02-imgp-gaussian
+  prerequisites: [gaussian-filter, heat-equation]
+- id: edge-detection
+  term:
+    en: edge detection
+    vi: phát hiện cạnh
+  forms:
+    en: [edge detector, edge detectors]
+  home: C6/08-image-processing/03-imgp-edges
+  prerequisites: [gaussian-filter, gradient]
+- id: histogram-equalization
+  term:
+    en: histogram equalization
+    vi: cân bằng biểu đồ tần số
+  home: C6/08-image-processing/04-imgp-nonlinear
+  prerequisites: [digital-image, distribution-function]
+- id: median-filter
+  term:
+    en: median filter
+    vi: bộ lọc trung vị
+  forms:
+    en: [median filters]
+  home: C6/08-image-processing/04-imgp-nonlinear
+  prerequisites: [median, digital-image]
+- id: deconvolution
+  term:
+    en: deconvolution
+    vi: giải chập
+  home: C6/08-image-processing/05-imgp-deblurring
+  prerequisites: [convolution, discrete-fourier-transform]
+- id: discrete-total-variation
+  term:
+    en: discrete total variation
+    vi: biến phân toàn phần rời rạc
+  home: C6/08-image-processing/06-imgp-total-variation
+  prerequisites: [total-variation, digital-image]
+- id: total-variation-denoising
+  term:
+    en: total variation denoising
+    vi: khử nhiễu bằng biến phân toàn phần
+  home: C6/08-image-processing/06-imgp-total-variation
+  prerequisites: [discrete-total-variation]
+- id: transform-coding
+  term:
+    en: transform coding
+    vi: mã hóa bằng biến đổi
+  home: C6/08-image-processing/07-imgp-jpeg
+  prerequisites: [orthonormal-basis]
+- id: dct-type-two
+  term:
+    en: discrete cosine transform of type II
+    vi: biến đổi côsin rời rạc loại II
+  forms:
+    en: [DCT-II]
+  home: C6/08-image-processing/07-imgp-jpeg
+  prerequisites: [orthonormal-basis, discrete-cosine-transform]
+- id: karhunen-loeve-transform
+  term:
+    en: Karhunen-Loève transform
+    vi: biến đổi Karhunen-Loève
+  forms:
+    en: [Karhunen-Loève transforms]
+  home: C6/08-image-processing/07-imgp-jpeg
+  prerequisites: [covariance-matrix, orthonormal-basis]
+- id: radon-transform
+  term:
+    en: Radon transform
+    vi: biến đổi Radon
+  forms:
+    en: [Radon transforms]
+  home: C6/08-image-processing/08-imgp-radon
+  prerequisites: [fourier-transform]
+- id: filtered-back-projection
+  term:
+    en: filtered back-projection
+    vi: chiếu ngược có lọc
+  home: C6/08-image-processing/08-imgp-radon
+  prerequisites: [radon-transform]
+
 # C6 Signal Processing, Chapter 9: Sparse representations.
 - id: sparse-vector
   term:
@@ -5410,7 +5624,7 @@
 - id: welch-bound
   term:
     en: Welch bound
-    vi: chặn Welch
+    vi: cận Welch
   home: C6/09-sparse-representations/04-sprs-dictionary
   prerequisites: [mutual-coherence, trace]
 - id: orthogonal-matching-pursuit
@@ -5439,3 +5653,66 @@
     vi: học từ điển
   home: C6/09-sparse-representations/09-sprs-learning
   prerequisites: [orthogonal-matching-pursuit, normal-equations]
+
+# C6 Signal Processing, Chapter 10
+- id: compressed-sensing
+  term:
+    en: compressed sensing
+    vi: lấy mẫu nén
+  forms:
+    en: [compressive sensing]
+  home: C6/10-compressed-sensing/01-cpsr-opening
+  prerequisites: [sparse-vector, basis-pursuit]
+  mathlib: none
+- id: measurement-matrix
+  term:
+    en: measurement matrix
+    vi: ma trận đo
+  forms:
+    en: [measurement matrices]
+  home: C6/10-compressed-sensing/01-cpsr-opening
+  mathlib: none
+- id: null-space-property
+  term:
+    en: null space property
+    vi: tính chất không gian null
+  home: C6/10-compressed-sensing/02-cpsr-null-space
+  prerequisites: [sparse-vector, basis-pursuit]
+  mathlib: none
+- id: restricted-isometry-constant
+  term:
+    en: restricted isometry constant
+    vi: hằng số đẳng cự hạn chế
+  forms:
+    en: [restricted isometry constants]
+  home: C6/10-compressed-sensing/03-cpsr-isometry
+  prerequisites: [sparse-vector]
+  mathlib: none
+- id: restricted-isometry-property
+  term:
+    en: restricted isometry property
+    vi: tính chất đẳng cự hạn chế
+  home: C6/10-compressed-sensing/03-cpsr-isometry
+  prerequisites: [restricted-isometry-constant]
+  mathlib: none
+- id: prony-method
+  term:
+    en: Prony's method
+    vi: phương pháp Prony
+  home: C6/10-compressed-sensing/07-cpsr-lower
+  prerequisites: [sparse-vector, vandermonde-matrix]
+  mathlib: none
+- id: iterative-hard-thresholding
+  term:
+    en: iterative hard thresholding
+    vi: lấy ngưỡng cứng lặp
+  home: C6/10-compressed-sensing/08-cpsr-algorithms
+  prerequisites: [sparse-vector, restricted-isometry-constant]
+  mathlib: none
+- id: phase-transition-recovery
+  term:
+    en: phase transition of sparse recovery
+    vi: chuyển pha của khôi phục thưa
+  home: C6/10-compressed-sensing/08-cpsr-algorithms
+  prerequisites: [basis-pursuit]
+  mathlib: none

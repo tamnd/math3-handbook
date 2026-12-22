@@ -56,8 +56,8 @@ Theo @cor:prsp-radical-primes, $\operatorname{rad}(J)$ là giao của mọi iđ�
 
 ## Iđêan và đa tạp
 
-::: proposition prop:nlst-varieties (Iđêan căn và đa tạp affine)
-Cho $k$ là một trường đóng đại số và $P = k[x_1, \dots, x_n]$. Các ánh xạ $X \mapsto I(X)$ và $J \mapsto V(J)$ là các song ánh ngược nhau giữa các đa tạp affine $X \subseteq k^n$ và các iđêan căn $J$ của $P$. Chúng đảo ngược quan hệ bao hàm. Qua các song ánh này:
+::: proposition prop:nlst-varieties (Iđêan căn và đa tạp afin)
+Cho $k$ là một trường đóng đại số và $P = k[x_1, \dots, x_n]$. Các ánh xạ $X \mapsto I(X)$ và $J \mapsto V(J)$ là các song ánh ngược nhau giữa các đa tạp afin $X \subseteq k^n$ và các iđêan căn $J$ của $P$. Chúng đảo ngược quan hệ bao hàm. Qua các song ánh này:
 
 1. các đa tạp bất khả quy tương ứng với các iđêan nguyên tố;
 2. các điểm tương ứng với các iđêan tối đại.
@@ -81,13 +81,13 @@ A4 đã viết mỗi đa tạp thành một hợp hữu hạn các đa tạp b�
 ## Vành tọa độ
 
 ::: definition def:nlst-coordinate-ring (Vành tọa độ)
-Cho $k$ là một trường và $X \subseteq k^n$ là một đa tạp affine. **Vành tọa độ** của $X$ là
+Cho $k$ là một trường và $X \subseteq k^n$ là một đa tạp afin. **Vành tọa độ** của $X$ là
 $$ k[X] = k[x_1, \dots, x_n]/I(X) . $$
 :::
 
-Hai đa thức có cùng lớp trong $k[X]$ đúng khi chúng nhận cùng giá trị trên $X$. Vậy $k[X]$ là vành các hàm $X \to k$ cho bởi đa thức. Các lớp của $x_1, \dots, x_n$ là các hàm tọa độ, và chúng sinh ra vành này. Vành $k[X]$ là một đại số affine rút gọn, và nó là một miền nguyên đúng khi $X$ bất khả quy.
+Hai đa thức có cùng lớp trong $k[X]$ đúng khi chúng nhận cùng giá trị trên $X$. Vậy $k[X]$ là vành các hàm $X \to k$ cho bởi đa thức. Các lớp của $x_1, \dots, x_n$ là các hàm tọa độ, và chúng sinh ra vành này. Vành $k[X]$ là một đại số afin rút gọn, và nó là một miền nguyên đúng khi $X$ bất khả quy.
 
-Bây giờ cho $k$ đóng đại số. Mọi đại số affine rút gọn $A$ đều là một vành tọa độ. Thật vậy, $A \cong P/J$ với $J$ là iđêan căn, và $J = I(V(J))$, nên $A \cong k[V(J)]$. Các iđêan tối đại của $k[X]$ là ảnh của các iđêan tối đại $\mathfrak{m}_a \supseteq I(X)$, tức là của những iđêan với $a \in X$. Vậy các điểm của $X$ chính là các iđêan tối đại của $k[X]$.
+Bây giờ cho $k$ đóng đại số. Mọi đại số afin rút gọn $A$ đều là một vành tọa độ. Thật vậy, $A \cong P/J$ với $J$ là iđêan căn, và $J = I(V(J))$, nên $A \cong k[V(J)]$. Các iđêan tối đại của $k[X]$ là ảnh của các iđêan tối đại $\mathfrak{m}_a \supseteq I(X)$, tức là của những iđêan với $a \in X$. Vậy các điểm của $X$ chính là các iđêan tối đại của $k[X]$.
 
 ::: example ex:nlst-coordinate-rings
 Cho $k$ đóng đại số.

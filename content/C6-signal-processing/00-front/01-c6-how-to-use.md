@@ -55,7 +55,7 @@ Each chapter has the same parts.
 6. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 7. Notes: the history of the ideas, where they go in later mathematics, and other books.
 8. A summary.
-9. Eighteen exercises on a ladder of four steps, and twenty in Chapter 10. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from research papers. One exercise asks you to compute with the program of the chapter, and one asks you to write a proof in Lean. Every exercise has a solution or a hint.
+9. Eighteen exercises on a ladder of four steps, and twenty-one in Chapter 10. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from research papers. One exercise asks you to compute with the program of the chapter, and one asks you to write a proof in Lean. Every exercise has a solution or a hint.
 
 A few theorems are stated without proof, because their proofs need more than this book can hold. Landau's theorem on the density of samples in Chapter 2, Hudson's theorem on the Wigner distribution in Chapter 6 and the result on random rows of the Fourier matrix in Chapter 10 are among them. The text marks each of these theorems and says where to find its proof.
 

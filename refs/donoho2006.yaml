@@ -1,0 +1,12 @@
+key: donoho2006
+type: article
+authors: [David L. Donoho]
+title: "Compressed sensing"
+journal: "IEEE Transactions on Information Theory"
+volume: 52
+number: 4
+year: 2006
+pages: 1289-1306
+doi: 10.1109/TIT.2006.871582
+open: false
+note: "Names the subject, and bounds the number of measurements that a class of compressible objects needs."
