@@ -40,7 +40,7 @@ For example let $N$ act on $A$ as the identity. Then $Q$ acts on $H^1(N, A) = \o
 
 ## Inflation and restriction
 
-Let $f$ be a cochain of $Q$ with values in $A^N$. We compose it with $G \to Q$ and get a cochain of $G$ with values in $A$. This defines the **inflation** $\operatorname{inf}\colon H^n(Q, A^N) \to H^n(G, A)$.
+Let $f$ be a cochain of $Q$ with values in $A^N$. We compose it with $G \to Q$ and get a cochain of $G$ with values in $A$. This defines the *inflation* $\operatorname{inf}\colon H^n(Q, A^N) \to H^n(G, A)$.
 
 ::: corollary cor:grss-inflation-restriction (Inflation-restriction sequence)
 Let $n \geq 1$, and let $H^q(N, A) = 0$ for $0 < q < n$. Then
@@ -54,7 +54,7 @@ Between the rows $0$ and $n$ all places are $0$. So the first differential that 
 *The edges.* By @prop:grss-edges the second map sends the class of a cocycle of $I^G$ to its class in $H^n(I^N)$, and this is restriction. For the first map let $B$ be a $Q$-module, seen as a $G$-module. An injective resolution $B \to J$ of $Q$-modules and an injective resolution $B \to I$ of $G$-modules have a morphism $\varphi\colon J \to I$ of complexes of $G$-modules over $B$. By @prop:grss-edges the edge morphism is $H^n(Q, B) = H^n(J^Q) \to H^n(I^G) = H^n(G, B)$. It commutes with the connecting morphisms, and it is the identity in degree $0$. The same is true for inflation. The delta functor $H^\ast(Q, -)$ is universal, so both are equal. For $B = A^N$ we compose with $H^n(G, A^N) \to H^n(G, A)$ and use naturality.
 :::
 
-This is the **inflation-restriction sequence** (@fig:grss-inflation). In degree $1$ it is easy to see without the theorem: a crossed homomorphism on $G$ that is $0$ on $N$ is a function on $Q$. The map $d_{n+1}$ from the left edge to the lower edge has a name for every first quadrant spectral sequence. The **transgression** is the differential $d_{n+1}\colon E_{n+1}^{0,n} \to E_{n+1}^{n+1,0}$. Its source is a subobject of $E_2^{0,n}$ and its target is a quotient of $E_2^{n+1,0}$.
+This is the **inflation-restriction sequence** (@fig:grss-inflation). In degree $1$ it needs no theorem: a crossed homomorphism on $G$ that is $0$ on $N$ is a function on $Q$. The map $d_{n+1}$ from the left edge to the lower edge has a name for every first quadrant spectral sequence. The **transgression** is the differential $d_{n+1}\colon E_{n+1}^{0,n} \to E_{n+1}^{n+1,0}$. Its source is a subobject of $E_2^{0,n}$ and its target is a quotient of $E_2^{n+1,0}$.
 
 ::: figure fig:grss-inflation {fig=a10-grss-inflation width=0.95}
 Inflation and restriction as edges, for $n = 2$ and $H^1(N, A) = 0$. The row $q = 1$ is empty, so $d_3$ is the first differential that leaves $(0, 2)$. It is the transgression.

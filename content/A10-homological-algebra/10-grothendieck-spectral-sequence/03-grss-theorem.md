@@ -15,7 +15,7 @@ Let $A \to I$ be an injective resolution. We apply @thm:grss-hyperderived to the
 
 *The first spectral sequence.* Here ${}^{I}E_2^{p,q} = H^p(R^qG(F(I)))$. Each $F(I^p)$ is $G$-acyclic, so this is $0$ for $q > 0$. For $q = 0$ it is $H^p(GF(I)) = R^p(GF)(A)$. Only one row is left, so $R^nG(F(I)) \cong R^n(GF)(A)$.
 
-*The second spectral sequence.* Here ${}^{II}E_2^{p,q} = (R^pG)(H^q(F(I))) = (R^pG)(R^qF(A))$. Its limit is $R^{p+q}G(F(I))$, which we have just found.
+*The second spectral sequence.* Here ${}^{II}E_2^{p,q} = (R^pG)(H^q(F(I))) = (R^pG)(R^qF(A))$. Its limit is $R^{p+q}G(F(I))$, which is $R^{p+q}(GF)(A)$ by the first step.
 
 A morphism $A \to A'$ lifts to a morphism $I \to I'$, which is unique up to homotopy. So $F(I) \to F(I')$ is unique up to homotopy, and the naturality follows from that in @thm:grss-hyperderived.
 :::

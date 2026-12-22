@@ -21,7 +21,7 @@ Let $\mathcal{F} \to \mathcal{I}$ be an injective resolution. The cohomology she
 In the **Leray spectral sequence** the stalk of $R^qf_\ast\mathcal{F}$ at $y$ is the direct limit of the groups $H^q(f^{-1}(V), \mathcal{F})$ over the neighborhoods $V$ of $y$. So it says how the cohomology near the fiber changes with $y$ (@fig:grss-fibers).
 
 ::: figure fig:grss-fibers {fig=a10-grss-fibers width=0.95}
-The height function from a sphere to an interval. Over an inner point the fiber is a circle, and over an end it is one point. Below: the stalks of $f_\ast\mathbb{Z}$ and of $R^1f_\ast\mathbb{Z}$.
+The height function from a sphere to an interval, with the height drawn from left to right. Over an inner point the fiber is a circle, and over an end it is one point. Below: the stalks of $f_\ast\mathbb{Z}$ and of $R^1f_\ast\mathbb{Z}$.
 :::
 
 ::: example ex:grss-maps (A sphere and a double cover)

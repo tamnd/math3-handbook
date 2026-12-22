@@ -33,7 +33,7 @@ $$ \operatorname{Hom}_Q(N, A) \to H^2(Q, A) , \qquad \varphi \mapsto \varphi_\as
 @exr:grss-transgression leads to the proof. A homomorphism $\varphi$ with $\varphi_\ast c \neq 0$ does not survive. This means that $\varphi$ is not the restriction of a crossed homomorphism on $G$ (@fig:grss-transgression).
 
 ::: figure fig:grss-transgression {fig=a10-grss-transgression width=0.95}
-The transgression for $C_2$ in a group of order $4$, with $A = \mathbb{F}_2$. Each place is $\mathbb{F}_2$. Left: for $C_4$ the class $c$ is not $0$, and $d_2$ is an isomorphism where an arrow is drawn. The filled places survive. Right: for $C_2 \times C_2$ all differentials are $0$.
+The transgression for $C_2$ in a group of order $4$, with $A = \mathbb{F}_2$. Each place is $\mathbb{F}_2$. Left: for $C_4$ the class $c$ is not $0$, and each arrow is an isomorphism $d_2$. The filled places survive. Right: for $C_2 \times C_2$ all differentials are $0$.
 :::
 
 ::: example ex:grss-order-four (Two groups of order four)

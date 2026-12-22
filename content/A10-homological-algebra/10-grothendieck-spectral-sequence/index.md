@@ -5,10 +5,10 @@ title: The Grothendieck spectral sequence
 Many problems are solved in two steps. To find the elements that a group fixes, one may first take the elements that a normal subgroup fixes, and then let the quotient group act on them (@fig:grss-opening). To find the global sections of a sheaf on $X$, one may first push it forward along a map $X \to Y$, and then take global sections on $Y$. In each case a left exact functor is the composite of two others. What do the derived functors of the two steps say about the derived functors of the composite?
 
 ::: figure fig:grss-opening {fig=a10-grss-opening width=0.95}
-Functions on six points that $S_3$ permutes simply transitively. Left: any function has six values. Middle: the subgroup $C_3$ turns each triangle, so an invariant function has one value on each triangle. Right: the quotient $C_2$ exchanges the two triangles, and an invariant function is constant.
+Functions on six points on which $S_3$ acts freely and transitively. Left: any function has six values. Middle: the subgroup $C_3$ turns each triangle, so an invariant function has one value on each triangle. Right: the quotient $C_2$ exchanges the two triangles, and an invariant function is constant.
 :::
 
-The answer is a spectral sequence. Its second page has the derived functors of the second step, applied to those of the first step, and its limit has the derived functors of the composite. Grothendieck found it in 1957, and it is the main tool of this volume for a computation with derived functors. Under different names it was known before for groups and for maps of spaces. This chapter proves the theorem once, and then reads off group cohomology from a normal subgroup, Hopf's formula for the second homology of a group, the spectral sequence of Leray for a continuous map, and the comparison of Čech cohomology with sheaf cohomology.
+The answer is a spectral sequence. Its second page has the derived functors of the second step, applied to those of the first step, and its limit has the derived functors of the composite. Grothendieck found it in 1957, and it is the main tool of this volume for a computation with derived functors. Under different names it was known before for groups and for maps of spaces. This chapter proves the theorem once, and then reads off its cases. They are group cohomology from a normal subgroup, Hopf's formula for the second homology of a group, the spectral sequence of Leray for a continuous map, and the comparison of Čech cohomology with sheaf cohomology.
 
 ## Goals
 

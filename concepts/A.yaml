@@ -7951,3 +7951,92 @@
     vi: [các dãy phổ nhân tính]
   home: A10/08-spectral-sequences/06-spsq-extension
   prerequisites: [spectral-sequence, graded-ring]
+- id: cartan-eilenberg-resolution
+  term:
+    en: Cartan-Eilenberg resolution
+    vi: giải thức Cartan-Eilenberg
+  forms:
+    en: [Cartan-Eilenberg resolutions]
+    vi: [các giải thức Cartan-Eilenberg]
+  home: A10/10-grothendieck-spectral-sequence/02-grss-cartan-eilenberg
+  prerequisites: [cochain-complex, injective-object]
+- id: hyperderived-functor
+  term:
+    en: hyperderived functor
+    vi: hàm tử siêu dẫn xuất
+  forms:
+    en: [hyperderived functors]
+    vi: [các hàm tử siêu dẫn xuất]
+  home: A10/10-grothendieck-spectral-sequence/02-grss-cartan-eilenberg
+  prerequisites: [derived-functor, quasi-isomorphism]
+- id: grothendieck-spectral-sequence
+  term:
+    en: Grothendieck spectral sequence
+    vi: dãy phổ Grothendieck
+  forms:
+    en: [Grothendieck spectral sequences]
+    vi: [các dãy phổ Grothendieck]
+  home: A10/10-grothendieck-spectral-sequence/03-grss-theorem
+  prerequisites: [hyperderived-functor, cartan-eilenberg-resolution, convergence-spectral-sequence]
+- id: lyndon-hochschild-serre-sequence
+  term:
+    en: Lyndon-Hochschild-Serre spectral sequence
+    vi: dãy phổ Lyndon-Hochschild-Serre
+  forms:
+    en: [Hochschild-Serre spectral sequence]
+    vi: [dãy phổ Hochschild-Serre]
+  home: A10/10-grothendieck-spectral-sequence/04-grss-normal-subgroup
+  prerequisites: [grothendieck-spectral-sequence, group-cohomology, normal-subgroup]
+- id: inflation-restriction-sequence
+  term:
+    en: inflation-restriction sequence
+    vi: dãy nâng và hạn chế
+  forms:
+    en: [inflation-restriction sequences]
+    vi: [các dãy nâng và hạn chế]
+  home: A10/10-grothendieck-spectral-sequence/04-grss-normal-subgroup
+  prerequisites: [lyndon-hochschild-serre-sequence, five-term-exact-sequence]
+  mathlib: groupCohomology.H1InfRes
+- id: transgression-map
+  term:
+    en: transgression
+    vi: ánh xạ vượt
+  forms:
+    en: [transgressions]
+    vi: [các ánh xạ vượt]
+  home: A10/10-grothendieck-spectral-sequence/04-grss-normal-subgroup
+  prerequisites: [page-spectral-sequence, edge-morphism]
+- id: hopf-formula
+  term:
+    en: "Hopf's formula"
+    vi: công thức Hopf
+  forms:
+    en: [Hopf formula]
+    vi: [công thức của Hopf]
+  home: A10/10-grothendieck-spectral-sequence/06-grss-hopf
+  prerequisites: [lyndon-hochschild-serre-sequence]
+- id: leray-spectral-sequence
+  term:
+    en: Leray spectral sequence
+    vi: dãy phổ Leray
+  forms:
+    en: [Leray spectral sequences]
+    vi: [các dãy phổ Leray]
+  home: A10/10-grothendieck-spectral-sequence/07-grss-leray
+  prerequisites: [grothendieck-spectral-sequence, sheaf-cohomology, direct-image-sheaf]
+- id: cech-complex-cover
+  term:
+    en: Čech complex of an open cover
+    vi: phức Čech của một phủ mở
+  forms:
+    en: [Čech complex, Čech complexes]
+    vi: [phức Čech, các phức Čech]
+  home: A10/10-grothendieck-spectral-sequence/07-grss-leray
+  prerequisites: [cochain-complex, open-cover, sheaf]
+  mathlib: CategoryTheory.cechComplexFunctor
+- id: cech-to-derived-spectral-sequence
+  term:
+    en: Čech-to-derived spectral sequence
+    vi: dãy phổ từ Čech đến hàm tử dẫn xuất
+  home: A10/10-grothendieck-spectral-sequence/07-grss-leray
+  prerequisites: [cech-complex-cover, sheaf-cohomology]
