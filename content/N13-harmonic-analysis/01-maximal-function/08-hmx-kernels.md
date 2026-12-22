@@ -4,7 +4,7 @@ title: Kernels and boundary values
 
 A ball mean of $f$ is a convolution with $\frac{1}{\omega_n r^n} 1_{B_r(0)}$. We show that $Mf$ also controls the convolutions with other kernels at all scales $t$, if the kernel lies below a decreasing function of $|x|$.
 
-For a function $k$ on $\mathbb{R}^n$ and $t > 0$ let $k_t(x) = t^{-n} k(x/t)$. This keeps the integral. A function $\psi$ is a **radial majorant** of $k$ if $|k(x)| \le \psi(x)$ for all $x$ and $\psi(x) = \psi_0(|x|)$ with a decreasing function $\psi_0 : (0, \infty) \to [0, \infty)$.
+For a function $k$ on $\mathbb{R}^n$ and $t > 0$ let $k_t(x) = t^{-n} k(x/t)$. This keeps the integral. A function $\psi$ is a **radial majorant** of $k$ if $|k(x)| \le \psi(x)$ and $\psi(x) = \psi_0(|x|)$ for all $x \ne 0$, with a decreasing function $\psi_0 : (0, \infty) \to [0, \infty)$.
 
 ::: theorem thm:hmx-majorant (Convolutions and the maximal function)
 Let $k$ be a measurable function on $\mathbb{R}^n$ with a radial majorant $\psi \in L^1(\mathbb{R}^n)$. For each $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ and each $x$

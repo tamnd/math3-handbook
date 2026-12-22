@@ -57,7 +57,7 @@ The sets $E_N$ grow with $N$, and their union is $\{M_d^\mu f > \alpha\}$. This 
 
 *Part 2.* For $p = \infty$ each mean of $|f|$ is at most $\lVert f \rVert_\infty$, and $p' = 1$. Let $1 < p < \infty$ and write $g = M_d^\mu f$. Suppose first that $f \in L^1(\mu) \cap L^p(\mu)$. For $A > 0$ let $g_A = \min(g, A)$. Then $\{g_A > \alpha\}$ is $\{g > \alpha\}$ for $\alpha < A$, and it is empty for $\alpha \ge A$. By @eq:hmx-layer-cake, part 1 and Tonelli's theorem,
 $$ \begin{aligned} \int g_A^p \, d\mu &= p \int_0^A \alpha^{p-1} \mu\{g > \alpha\} \, d\alpha \le p \int_0^A \alpha^{p-2} \int_{\{g > \alpha\}} |f| \, d\mu \, d\alpha \\ &= p \int |f| \int_0^{g_A} \alpha^{p-2} \, d\alpha \, d\mu = p' \int |f| \, g_A^{p-1} \, d\mu . \end{aligned} $$
-By Hölder's inequality the last integral is at most $\lVert f \rVert_p \lVert g_A \rVert_p^{p-1}$. The norm $\lVert g_A \rVert_p$ is finite, because the weak bound gives $\int g_A^p \, d\mu \le p \int_0^A \alpha^{p-2} \lVert f \rVert_1 \, d\alpha < \infty$. So we may divide by $\lVert g_A \rVert_p^{p-1}$. Hence $\lVert g_A \rVert_p \le p' \lVert f \rVert_p$, and $A \to \infty$ gives the claim by monotone convergence.
+By Hölder's inequality the last integral is at most $\lVert f \rVert_p \lVert g_A \rVert_p^{p-1}$. The norm $\lVert g_A \rVert_p$ is finite, because the weak bound gives $\int g_A^p \, d\mu \le p \int_0^A \alpha^{p-2} \lVert f \rVert_1 \, d\alpha < \infty$. If it is $0$, there is nothing to prove. Otherwise we may divide by $\lVert g_A \rVert_p^{p-1}$. Hence $\lVert g_A \rVert_p \le p' \lVert f \rVert_p$, and $A \to \infty$ gives the claim by monotone convergence.
 
 For a general $f \in L^p(\mu)$ let $f_i = |f| \, 1_{B_i(0)}$. Since $\mu(B_i(0)) < \infty$, Hölder's inequality shows that $f_i \in L^1(\mu)$. The $f_i$ grow to $|f|$. So their means over each cube grow to the mean of $|f|$, and $M_d^\mu f_i$ grows to $M_d^\mu f$. Monotone convergence carries the bound over.
 :::
@@ -68,15 +68,13 @@ The constant $1$ in part 1 is best possible, as $f = 1_{[0, 1)}$ shows for $\alp
 
 The maximal cubes have one more property for Lebesgue measure. Let $f \in L^1(\mathbb{R}^n)$. The mean of $|f|$ over a cube $Q$ is at most $\lVert f \rVert_1 / |Q|$, so the cubes with a mean above $\alpha$ have bounded sides, and the maximal ones exist. We call them the stopping cubes of $f$ at the height $\alpha$: going down from large cubes to their children, we stop when the mean gets above $\alpha$ for the first time. The parent $Q'$ of a stopping cube $Q$ has a mean of at most $\alpha$, and $|Q'| = 2^n |Q|$. So
 $$ \alpha < \frac{1}{|Q|} \int_Q |f| \, dx \le 2^n \alpha . $$ {#eq:hmx-stopping}
-Outside the stopping cubes each dyadic cube has a mean of at most $\alpha$. The cubes that hold $x$ shrink nicely to $x$ (@prop:ldiff-nicely), so there
+A dyadic cube that holds a point outside the stopping cubes has a mean of at most $\alpha$. The cubes that hold $x$ shrink nicely to $x$ (@prop:ldiff-nicely), so there
 $$ |f(x)| \le \alpha \qquad \text{for almost every } x \text{ outside the stopping cubes.} $$ {#eq:hmx-stopping-outside}
 In @fig:hmx-dyadic the cubes of the larger height lie in those of the smaller height.
 
 ::: figure fig:hmx-dyadic {fig=n13-hmx-dyadic width=0.95}
-A function on $[0, 1)^2$ that is constant on $1024$ small squares (left, darker where it is larger), and its stopping cubes. There are $15$ at the height $1$ and $22$ at the height $2$. The mean over each is above $\alpha$ and at most $4\alpha$.
+A function on $[0, 1)^2$ that is constant on $1024$ small squares (left, darker where it is larger), and its stopping cubes. There are $15$ at the height $1$ and $22$ at the height $2$. The mean over each is above $\alpha$ and at most $4\alpha$. The dashed squares on the right are those of the height $1$.
 :::
-
-Chapter 4 cuts a function along these cubes into a good part and a bad part.
 
 ::: check chk:hmx-dyadic
 1. Which dyadic intervals hold the point $\frac13$ and have a side of at least $\frac14$ and at most $2$?

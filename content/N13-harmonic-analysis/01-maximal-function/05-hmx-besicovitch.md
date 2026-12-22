@@ -4,7 +4,7 @@ title: Any measure
 
 Let $\mu$ be a Radon measure on $\mathbb{R}^n$, and let $f \in L^1_{\mathrm{loc}}(\mu)$. The centred maximal function for $\mu$ is
 $$ M_\mu f(x) = \sup_{r} \frac{1}{\mu(B_r(x))} \int_{B_r(x)} |f| \, d\mu , $$ {#eq:hmx-measure-maximal}
-where $r$ runs through the radii with $\mu(B_r(x)) > 0$. If $\mu \ne 0$, there are such radii for every $x$. Vitali's lemma replaces a ball $B$ by $3B$, and $\mu(3B)$ can be far larger than $\mu(B)$. We need a covering by the balls themselves. The theorem of Besicovitch gives one, if each point to be covered is the center of its own ball.
+where $r$ runs through the radii with $\mu(B_r(x)) > 0$ (and $0$ if there is no such ball). Vitali's lemma replaces a ball $B$ by $3B$, and $\mu(3B)$ can be far larger than $\mu(B)$. We need a covering by the balls themselves. The theorem of Besicovitch gives one, if each point to be covered is the center of its own ball.
 
 ## An example first
 
@@ -12,7 +12,7 @@ The condition on the centers is necessary. Let $\mu$ be the measure on the plane
 
 *Uncentred discs.* The closed disc with the diameter from $0$ to $x_j$ holds no other of the masses. A slightly larger open disc with the same center holds $0$ and $x_j$ and still no other mass. The mean of $f$ over it is $\frac12$. So the uncentred maximal function is at least $\frac12$ at all $N + 1$ points, and a weak bound with the constant $C$ gives $N + 1 \le \frac{C}{\alpha}$ for each $\alpha < \frac12$. Hence $C \ge \frac{N + 1}{2}$, and no constant works for all $N$.
 
-*Centred discs.* A disc with center $x_j$ that holds $0$ has a radius above $1$. So it holds each $x_i$ at an angle of at most $60°$ from $x_j$, and these are $1 + 2q$ points with $q = \lfloor N/6 \rfloor$, for $N \ge 2$. With the mass at $0$ we get $M_\mu f(x_j) = \frac{1}{2 + 2q}$. As $N + 1 \le 6q + 6$, we have $\alpha \, \mu\{M_\mu f > \alpha\} \le \frac{N + 1}{2 + 2q} \le 3$ for $\alpha < M_\mu f(x_j)$. This bound does not depend on $N$.
+*Centred discs.* A disc with center $x_j$ that holds $0$ has a radius above $1$. So it holds each $x_i$ at an angle of at most $60°$ from $x_j$, and these are $1 + 2q$ points with $q = \lfloor N/6 \rfloor$. With the mass at $0$ we get $M_\mu f(x_j) = \frac{1}{2 + 2q}$. As $N + 1 \le 6q + 6$, we have $\alpha \, \mu\{M_\mu f > \alpha\} \le \frac{N + 1}{2 + 2q} \le 3$ for $\alpha < M_\mu f(x_j)$. For larger $\alpha$ at most the point $0$ is in the set, and the product is below $1$. This bound does not depend on $N$.
 
 ## The covering theorem
 
@@ -79,7 +79,7 @@ Let $\mu$ be a Radon measure on $\mathbb{R}^n$.
 
 1. If $f \in L^1_{\mathrm{loc}}(\mu)$, then for $\mu$-almost every $x$
 $$ \lim_{r \to 0} \frac{1}{\mu(B_r(x))} \int_{B_r(x)} |f - f(x)| \, d\mu = 0 . $$ {#eq:hmx-measure-lebesgue}
-2. Let $\nu$ be a Radon measure with the Lebesgue decomposition $\nu = f\mu + \nu_s$, $\nu_s \perp \mu$. Then for $\mu$-almost every $x$
+2. Let $\nu$ be a Radon measure with the Lebesgue decomposition $\nu = f\mu + \nu_s$, $\nu_s \perp \mu$ (@thm:radn-lebesgue-decomposition), where $f$ is the density of the absolutely continuous part (@thm:radn-radon-nikodym). Then for $\mu$-almost every $x$
 $$ \lim_{r \to 0} \frac{\nu(B_r(x))}{\mu(B_r(x))} = f(x) . $$ {#eq:hmx-measure-derivative}
 :::
 

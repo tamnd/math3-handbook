@@ -10,7 +10,7 @@ A long thin rectangle around $x$ is in no ball of comparable measure around $x$,
 
 ## One coordinate at a time
 
-We take the mean first in $y_1$, then in $y_2$, and so on, and use the maximal theorem on the line in each step. For a measurable $g : \mathbb{R}^n \to [0, \infty]$ let
+We take the mean first in $y_1$, then in $y_2$, and so on, and use the maximal theorem on the line in each step. For a Borel function $g : \mathbb{R}^n \to [0, \infty]$ let
 $$ M^{(i)} g(x) = \sup_{a < x_i < b} \frac{1}{b - a} \int_a^b g(x_1, \dots, x_{i-1}, t, x_{i+1}, \dots, x_n) \, dt . $$ {#eq:hmx-coordinate}
 This is the uncentred maximal function on each line parallel to the $i$-th axis.
 
@@ -20,11 +20,11 @@ $$ \lVert M_s f \rVert_p \le C_p^n \, \lVert f \rVert_p , \qquad C_p = 2 (2p')^{
 :::
 
 ::: proof
-*One coordinate.* The function $M^{(i)} g$ is measurable. In fact, an interval $(a, b)$ around $x_i$ is the union of growing intervals with rational end points, so we may take rational $a < b$ only. For fixed $a < b$ the integral in @eq:hmx-coordinate is a measurable function of the other coordinates by Tonelli's theorem, and the condition $a < x_i < b$ describes a measurable set. A supremum of countably many measurable functions is measurable.
+*One coordinate.* The function $M^{(i)} g$ is Borel. In fact, an interval $(a, b)$ around $x_i$ is the union of growing intervals with rational end points, so we may take rational $a < b$ only. For fixed $a < b$ the integral in @eq:hmx-coordinate is a Borel function of the other coordinates by Tonelli's theorem, and the condition $a < x_i < b$ describes a Borel set. A supremum of countably many Borel functions is Borel.
 
-On the line the uncentred maximal function satisfies the weak bound with the constant $2$ by @eq:hmx-uncentred-line. So the cut at the height $\frac\alpha2$, as in part 3 of @thm:hmx-radon with $2$ in place of $N_n$, gives $\lVert \widetilde{M} h \rVert_p \le C_p \lVert h \rVert_p$ for $h \in L^p(\mathbb{R})$. For $h \notin L^p(\mathbb{R})$ the right side is infinite. Apply this on each line parallel to the $i$-th axis, take the $p$-th power and integrate over the other coordinates. Tonelli's theorem gives $\lVert M^{(i)} g \rVert_p \le C_p \lVert g \rVert_p$ for each measurable $g \ge 0$.
+On the line the uncentred maximal function satisfies the weak bound with the constant $2$ by @eq:hmx-uncentred-line. So the cut at the height $\frac\alpha2$, as in part 3 of @thm:hmx-radon with $2$ in place of $N_n$, gives $\lVert \widetilde{M} h \rVert_p \le C_p \lVert h \rVert_p$ for $h \in L^p(\mathbb{R})$. For $h \notin L^p(\mathbb{R})$ the right side is infinite. Apply this on each line parallel to the $i$-th axis, take the $p$-th power and integrate over the other coordinates. Tonelli's theorem gives $\lVert M^{(i)} g \rVert_p \le C_p \lVert g \rVert_p$ for each Borel function $g \ge 0$.
 
-*All coordinates.* Let $x \in R = I_1 \times \dots \times I_n$. For all $y_2, \dots, y_n$, the mean of $|f(y_1, y_2, \dots, y_n)|$ over $y_1 \in I_1$ is at most $M^{(1)}|f|(x_1, y_2, \dots, y_n)$. The mean of this bound over $y_2 \in I_2$ is at most $M^{(2)} M^{(1)} |f| (x_1, x_2, y_3, \dots, y_n)$. After $n$ steps the mean of $|f|$ over $R$ is at most $M^{(n)} \cdots M^{(1)} |f|(x)$. So
+*All coordinates.* A change of $f$ on a null set changes no mean over a rectangle, so we may take $f$ Borel. Let $x \in R = I_1 \times \dots \times I_n$. For all $y_2, \dots, y_n$, the mean of $|f(y_1, y_2, \dots, y_n)|$ over $y_1 \in I_1$ is at most $M^{(1)}|f|(x_1, y_2, \dots, y_n)$. The mean of this bound over $y_2 \in I_2$ is at most $M^{(2)} M^{(1)} |f| (x_1, x_2, y_3, \dots, y_n)$. After $n$ steps the mean of $|f|$ over $R$ is at most $M^{(n)} \cdots M^{(1)} |f|(x)$. So
 $$ M_s f \le M^{(n)} \cdots M^{(1)} |f| , $$ {#eq:hmx-iterate}
 and $n$ bounds with the constant $C_p$ give the theorem. The function $M_s f$ is Borel, because $\{M_s f > \alpha\}$ is a union of open rectangles.
 :::
@@ -44,7 +44,7 @@ $$ |\{M_s f > \alpha\}| = \frac2\alpha \Big( 1 + 2 \int_1^{1/\alpha} \frac{dt}{t
 So $\alpha \, |\{M_s f > \alpha\}|$ grows like $4 \log \frac1\alpha$ for $\alpha \to 0$, while $\lVert f \rVert_1 = 1$. There is no weak bound of type $(1, 1)$. @fig:hmx-strong shows three of the sets. Far along an axis they become thin, but they reach as far as $\frac1\alpha$.
 
 ::: figure fig:hmx-strong {fig=n13-hmx-strong width=0.95}
-The unit square and the sets where $M_s 1_{[0,1]^2}$ is above $\frac12$, $\frac14$ and $\frac18$. Their areas are $6.55$, $23.18$ and $67.54$. In each quadrant outside the square the boundary is a part of a hyperbola.
+The unit square and the sets where $M_s 1_{[0,1]^2}$ is above $\frac12$, $\frac14$ and $\frac18$. Their areas are $6.55$, $23.18$ and $67.54$. The boundary of each set consists of four arcs of hyperbolas and four segments of length $1$.
 :::
 
 Jessen, Marcinkiewicz and Zygmund proved that the means over rectangles converge almost everywhere if $|f| (\log^+ |f|)^{n-1}$ is integrable over bounded sets [@jessen1935]. By @thm:hmx-llogl, each logarithm pays for one more step of the iteration. We do not prove the theorem.

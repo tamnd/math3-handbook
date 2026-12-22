@@ -2,7 +2,7 @@
 title: From cubes to balls
 ---
 
-We have the best weak bound for $M_d$. To carry it over to centred means we compare sets, since we cannot compare the functions at each point. For a cube $Q$ let $2Q$ be the cube with the same center and twice the side. Let $M_c f(x)$ be the supremum of the means of $|f|$ over the cubes with center $x$ and sides parallel to the axes.
+We have the best weak bound for $M_d$. To carry it over to centred means we compare sets, since we cannot compare the functions at each point. For a cube $Q$ let $2Q$ be the cube with the same center and twice the side. Let $M_c f(x)$ be the supremum of the means of $|f|$ over the cubes with center $x$ and sides parallel to the axes. The set $\{M_c f > \alpha\}$ is open, as for balls.
 
 ::: proposition prop:hmx-compare (Centred cubes and dyadic cubes)
 Let $1 \le p < \infty$, $f \in L^p(\mathbb{R}^n)$ and $\alpha > 0$. Let $Q_1, Q_2, \dots$ be the maximal dyadic cubes on which the mean of $|f|$ is above $\alpha$. Then
@@ -14,7 +14,7 @@ By Hölder's inequality the mean of $|f|$ over a cube $Q$ is at most $|Q|^{-1/p}
 
 Let $x \notin \bigcup_j 2Q_j$, and let $Q$ be a cube with center $x$ and side $\ell$. Choose the integer $k$ with $2^{k-1} \le \ell < 2^k$. In each coordinate $Q$ has a length below $2^k$, so it meets at most two dyadic intervals of length $2^k$. Hence $Q$ meets at most $2^n$ dyadic cubes $R$ of side $2^k$.
 
-None of these $R$ lies in a cube $Q_j$. Suppose that $R \subseteq Q_j$. Then the side of $Q_j$ is at least $2^k > \ell$. The cube $Q$ meets $Q_j$, so each coordinate of $x$ has at most the distance $\frac{\ell}{2}$ from the matching side of $Q_j$. Since $\frac\ell2 < \frac12 \ell(Q_j)$, the point $x$ lies in $2Q_j$, against our choice of $x$.
+None of these $R$ lies in a cube $Q_j$. Suppose that $R \subseteq Q_j$. Then the side of $Q_j$ is at least $2^k > \ell$. The cube $Q$ meets $Q_j$, so each coordinate of $x$ has at most the distance $\frac{\ell}{2}$ from the projection of $Q_j$ to this axis. Since $\frac\ell2 < \frac12 \ell(Q_j)$, the point $x$ lies in $2Q_j$, against our choice of $x$.
 
 So no $R$ has a mean above $\alpha$, for else $R$ would lie in a maximal cube. We conclude
 $$ \frac{1}{|Q|} \int_Q |f| \, dy \le \frac{1}{\ell^n} \sum_R \int_R |f| \, dy \le \frac{2^n \cdot 2^{kn} \alpha}{\ell^n} \le 4^n \alpha , $$

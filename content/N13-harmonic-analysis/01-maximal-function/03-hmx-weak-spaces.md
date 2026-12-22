@@ -46,13 +46,13 @@ $$ \int_E |f|^q \, d\mu \le \frac{p}{p - q} \, \mu(E)^{1 - q/p} \, \lVert f \rVe
 
 The proof is @exr:hmx-kolmogorov. It uses two bounds for the measure of $E \cap \{|f| > \alpha\}$ in @eq:hmx-power, namely $\mu(E)$ and $\lVert f \rVert_{p,\infty}^p \alpha^{-p}$, and changes from one to the other where they are equal. The constant is best possible: for $f = |x|^{-n/p}$ and $E = B_1(0)$ both sides are $\frac{p}{p - q} \omega_n$.
 
-For $f \in L^1(\mathbb{R}^n)$ and $0 < q < 1$ it follows that $\int_E (Mf)^q \, dx \le \frac{1}{1 - q} |E|^{1-q} (3^n \lVert f \rVert_1)^q$. So $Mf$ is not integrable in general, but each power $(Mf)^q$ with $q < 1$ is integrable over each bounded set. Chapter 9 makes weights from these powers.
+For $f \in L^1(\mathbb{R}^n)$ and $0 < q < 1$ it follows that $\int_E (Mf)^q \, dx \le \frac{1}{1 - q} |E|^{1-q} (3^n \lVert f \rVert_1)^q$. So $Mf$ is not integrable in general, but by this bound each power $(Mf)^q$ with $q < 1$ is integrable over each bounded set. Chapter 9 makes weights from these powers.
 
 ## Operators
 
 Let $T$ be an operator that maps the functions of $L^p(\mu)$ to measurable functions on a measure space with the measure $\nu$. It has **strong type** $(p, q)$ if there is a constant $C$ with $\lVert Tf \rVert_{L^q(\nu)} \le C \lVert f \rVert_{L^p(\mu)}$ for all $f \in L^p(\mu)$, and weak type $(p, q)$ if this holds with $\lVert Tf \rVert_{q,\infty}$ on the left. Strong type $(p, q)$ implies weak type $(p, q)$ with the same constant. In these words, $M$ and each $M_d^\mu$ have strong type $(p, p)$ for $1 < p \le \infty$ and weak type $(1, 1)$, and $M$ does not have strong type $(1, 1)$.
 
-The proof of part 2 of @thm:hmx-dyadic turned a weak bound at $p = 1$ and a trivial bound at $p = \infty$ into the bounds between them. Chapter 2 does this for any two exponents.
+Part 2 of @thm:hmx-dyadic came from the sharp form of the weak bound, with the integral over $\{M_d^\mu f > \alpha\}$. N6 used only the weak bound at $p = 1$ and the trivial bound at $p = \infty$, and cut $f$ at a height. Chapter 2 does this for any two exponents.
 
 ::: check chk:hmx-weak-spaces
 1. Find $d_f$ for $f(x) = e^{-x}$ on $(0, \infty)$, and check @eq:hmx-power for $p = 1$.

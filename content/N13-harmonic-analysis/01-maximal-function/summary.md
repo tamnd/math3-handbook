@@ -9,7 +9,7 @@ title: Summary
 - By the theorem of Besicovitch (@thm:hmx-besicovitch) the centred maximal function of each Radon measure has the usual bounds (@thm:hmx-radon), and we can differentiate one Radon measure by another (@cor:hmx-differentiation).
 - For $f = 0$ outside a ball $B$, $Mf$ is integrable on $B$ exactly if $|f| \log^+ |f|$ is integrable (@thm:hmx-llogl).
 - With $w$ on the left and $Mw$ on the right, $M$ is bounded for each weight $w$ (@thm:hmx-weighted).
-- Means over rectangles parallel to the axes are bounded on $L^p$ for $p > 1$ (@thm:hmx-strong), with no weak bound at $p = 1$. For rectangles in all directions there is no bound for $p \le 2$ (@prop:hmx-all-directions).
+- Means over rectangles parallel to the axes are bounded on $L^p$ for $p > 1$ (@thm:hmx-strong), with no weak bound at $p = 1$. For rectangles in all directions in the plane there is no bound for $p \le 2$ (@prop:hmx-all-directions).
 - A convolution with $k_t$ is at most $\lVert \psi \rVert_1 Mf$ for a radial majorant $\psi$ of $k$ (@thm:hmx-majorant). The Poisson extension of $f \in L^p$ has the nontangential limit $f(x)$ at each Lebesgue point (@thm:hmx-fatou).
 
 ## Symbols

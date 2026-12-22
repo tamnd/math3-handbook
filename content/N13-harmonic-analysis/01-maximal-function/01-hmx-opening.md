@@ -25,9 +25,9 @@ The integral of $Mf$ over the line is infinite here. By @prop:ldiff-maximal-not-
 
 Three questions lead through the chapter.
 
-1. *Which means?* Balls, cubes and dyadic cubes give comparable bounds, and so do averages with a decreasing kernel. Rectangles of all shapes do not.
-2. *Which measure?* The proof of N6 and @eq:hmx-two-means use that $|B_{2r}| = 2^n |B_r|$. A general measure has no such property. Dyadic cubes and centred balls do not need it, but for uncentred balls the weak bound can fail.
-3. *What is left at $p = 1$?* The weak bound remains. We also find the functions whose maximal function is integrable on a ball.
+1. *Which means?* Can cubes, dyadic cubes, rectangles or a decreasing kernel take the place of balls?
+2. *Which measure?* The proof of N6 and @eq:hmx-two-means use that $|B_{2r}| = 2^n |B_r|$, and a general measure has no such property.
+3. *What is left at $p = 1$?* The weak bound remains, but for which $f$ is $Mf$ integrable on a ball?
 
 ::: check chk:hmx-opening
 1. Find $Mf(x)$ and $\widetilde{M}f(x)$ at $x = 5$ for $f = 1_{[0, 1]}$.

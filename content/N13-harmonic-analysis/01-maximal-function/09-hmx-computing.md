@@ -6,7 +6,7 @@ A table $a_0, \dots, a_{N-1}$ of numbers $a_j \ge 0$ stands for the step functio
 
 ## The dyadic maximal function
 
-Let $N = 2^m$. The dyadic intervals in $[0, N)$ of length at least $1$ form a binary tree with $2N - 1$ nodes: the root is $[0, N)$, and the leaves are the $N$ steps. The definition asks at each leaf for the maximum of the means over the $m + 1$ nodes above it. Two leaves share most of their nodes. So we go up the tree once for the means and down once for the maxima.
+Let $N = 2^m$. The dyadic intervals in $[0, N)$ of length at least $1$ form a binary tree with $2N - 1$ nodes: the root is $[0, N)$, and the leaves are the $N$ steps. The definition asks at each leaf for the maximum of the means over the leaf and the $m$ nodes above it. Two leaves share most of their nodes. So we go up the tree once for the means and down once for the maxima.
 
 ::: algorithm alg:hmx-dyadic (Dyadic maximal function of a table)
 1. input: numbers $a_0, \dots, a_{N-1} \ge 0$ with $N = 2^m$
@@ -16,7 +16,7 @@ Let $N = 2^m$. The dyadic intervals in $[0, N)$ of length at least $1$ form a bi
 5. return $t_N, \dots, t_{2N-1}$, the values of $M_d f$ on the steps
 :::
 
-The node $i$ has the children $2i$ and $2i + 1$ and the parent $\lfloor i/2 \rfloor$. After step 3, $t_i$ is the mean over the node $i$. After step 4 it is the largest mean over this node and all nodes above it, because the parent comes before its children. Intervals larger than $[0, N)$ have a smaller mean, and intervals shorter than $1$ have the mean of their step, so they change nothing.
+The node $i$ has the children $2i$ and $2i + 1$ and the parent $\lfloor i/2 \rfloor$. After step 3, $t_i$ is the mean over the node $i$. After step 4 it is the largest mean over this node and all nodes above it, because the parent comes before its children. Intervals larger than $[0, N)$ have no larger mean, and intervals shorter than $1$ have the mean of their step, so they change nothing.
 
 ```go file=examples/N13/maximal/maximal.go region=dyadic
 n := len(a)
@@ -40,7 +40,7 @@ For $\{M_+ f > \alpha\}$ we use the function $F(x) = \int_0^x f \, dy - \alpha x
 ::: algorithm alg:hmx-rising-sun (The set $\{M_+ f > \alpha\}$ of a table)
 1. input: numbers $a_0, \dots, a_{N-1} \ge 0$ and $\alpha > 0$
 2. let $F_0 = 0$ and $F_{j+1} = F_j + a_j - \alpha$ for $j = 0, \dots, N - 1$, and let $T = F_N$
-3. for $j = N - 1, \dots, 0$: let $s = 0$ if $a_j > \alpha$ or $F_j < T$, and else $s = \min\big( 1, \frac{F_j - T}{\alpha - a_j} \big)$. The part of the set in this step is $(j + s, j + 1)$. Then replace $T$ by $\max(T, F_j)$
+3. for $j = N - 1, \dots, 0$: let $s = 0$ if $a_j > \alpha$ or $F_j < T$, and else $s = \min\big( 1, \frac{F_j - T}{\alpha - a_j} \big)$. The part of the set in this step is $(j + s, j + 1)$, up to the point $j$. Then replace $T$ by $\max(T, F_j)$
 4. the part of the set to the left of $0$ is $(-\frac{T}{\alpha}, 0)$
 :::
 

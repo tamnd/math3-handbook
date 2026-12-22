@@ -2,7 +2,7 @@
 title: "The Hardy-Littlewood maximal function"
 ---
 
-Take the block $f = 1_{[0, 1]}$ and a point $x$ of the line. Which interval around $x$ has the largest mean of $f$? For $x = 2$ the interval must reach back to the block, and the best one with center $2$ is $(0, 4)$. Its mean is $\frac14$. If $x$ may lie anywhere in the interval, then $(0, 2)$ is better, and the mean is $\frac12$. @fig:hmx-opening shows both largest means for each $x$.
+Take the block $f = 1_{[0, 1]}$ and a point $x$ of the line. Which interval around $x$ has the largest mean of $f$? For $x = 2$ the interval must reach back to the block, and the best one with center $2$ is $(0, 4)$. Its mean is $\frac14$. If $x$ may lie anywhere in the interval, then $(0, 2 + \varepsilon)$ with a small $\varepsilon > 0$ is better, and its mean comes as near to $\frac12$ as we like. @fig:hmx-opening shows both largest means for each $x$.
 
 ::: figure fig:hmx-opening {fig=n13-hmx-opening width=0.95}
 The block $f = 1_{[0, 1]}$, shaded, and its largest means. Left: over intervals with center $x$. The set where the largest mean is above $\alpha = \frac14$ is $(-1, 2)$, of length $3$. Right: over all intervals that hold $x$. The set is $(-3, 4)$, of length $7$.
