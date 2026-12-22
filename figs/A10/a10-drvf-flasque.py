@@ -15,7 +15,7 @@ ALT = ("Three pictures of two overlapping disks V and W. Left: g is written in V
        "is shaded. Middle: the whole disk W is shaded and has the name e. Right: both disks are shaded, with g in V "
        "and g prime plus e in W.")
 
-R, D = 0.8, 1.1                                      # the radius, and the distance of the centers
+R, D = 0.8, 0.95                                     # the radius, and the distance of the centers
 A = acos(D / 2 / R)
 assert D < 2 * R and abs(R * sin(A) - sqrt(R * R - D * D / 4)) < 1e-12
 
