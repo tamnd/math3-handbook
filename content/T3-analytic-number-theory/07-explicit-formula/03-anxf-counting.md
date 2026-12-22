@@ -24,7 +24,7 @@ $$ S(T) = \frac1\pi \arg \zeta\big( \tfrac12 + iT \big) . $$ {#eq:anxf-argument}
 If $T$ is the height of a zero, then $S(T)$ is the limit of $S(T')$ for $T' \to T$ from the right.
 :::
 
-The path is part of the definition. It has no zero: on $\sigma = 2$ we have $|\zeta(s) - 1| \le \zeta(2) - 1 < 0.65$, so also $\operatorname{Re} \zeta(s) > 0$ there. The pole at $1$ is not on it, since $T > 0$. We also need Riemann's function $\vartheta(T)$ of @eq:gz-hardy-z. In terms of the branch of $\log\Gamma$ in @thm:anzf-stirling it is $\vartheta(T) = \operatorname{Im} \log \Gamma(\frac14 + \frac{iT}{2}) - \frac T2 \log \pi$.
+The path is part of the definition. It has no zero: on $\sigma = 2$ we have $|\zeta(s) - 1| \le \zeta(2) - 1 < 0.65$, so also $\operatorname{Re} \zeta(s) > 0$ there. The pole at $1$ is not on it, since $T > 0$. For the **Riemann-von Mangoldt formula** we also need Riemann's function $\vartheta(T)$ of @eq:gz-hardy-z. In terms of the branch of $\log\Gamma$ in @thm:anzf-stirling it is $\vartheta(T) = \operatorname{Im} \log \Gamma(\frac14 + \frac{iT}{2}) - \frac T2 \log \pi$.
 
 ::: theorem thm:anxf-riemann-von-mangoldt (Riemann-von Mangoldt formula)
 1. For every $T > 0$ we have $N(T) = 1 + \frac{\vartheta(T)}{\pi} + S(T)$.
