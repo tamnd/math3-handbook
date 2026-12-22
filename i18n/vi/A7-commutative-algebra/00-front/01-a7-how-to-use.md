@@ -30,7 +30,7 @@ Khi học xong cuốn sách, bạn có thể:
 - dựng đầy đủ hóa $I$-adic, chứng minh bổ đề Artin-Rees và định lý giao Krull, và tính toán trong $\mathbb{Z}_p$ và $k[[x]]$;
 - tính hàm Hilbert của một vành phân bậc và hàm Hilbert-Samuel của một vành địa phương, và chứng minh định lý số chiều;
 - chứng minh rằng một miền nguyên Noether địa phương có số chiều 1 là một vành định giá rời rạc đúng khi nó đóng nguyên, phân tích các iđêan trong một miền Dedekind, và tính nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$;
-- quyết định một vành địa phương có chính quy hay không bằng số chiều nhúng của nó và bằng tiêu chuẩn Jacobi;
+- quyết định một vành địa phương có chính quy hay không bằng chiều nhúng của nó và bằng tiêu chuẩn Jacobi;
 - kiểm tra tính phẳng bằng các iđêan và bằng các quan hệ, và dùng tính phẳng trung thành và định lý đi xuống cho các ánh xạ phẳng;
 - chia cho nhiều đa thức, chạy thuật toán Buchberger, và dùng cơ sở Gröbner để kiểm tra một phần tử có thuộc một iđêan không, khử biến và tính hàm Hilbert.
 
@@ -85,7 +85,7 @@ Mọi vành đều giao hoán và có đơn vị 1, và $A$, $B$ và $R$ là cá
 
 $S^{-1}A$ là địa phương hóa tại một tập nhân $S$, $A_\mathfrak{p}$ là địa phương hóa tại $\mathfrak{p}$, và $A_f$ là địa phương hóa tại các lũy thừa của $f$. $k(\mathfrak{p}) = A_\mathfrak{p}/\mathfrak{p}A_\mathfrak{p}$ là trường thặng dư của $\mathfrak{p}$. Với một môđun $M$, $\operatorname{Supp} M$ là giá của nó, $\operatorname{Ann} M$ là linh hóa tử của nó và $\operatorname{Ass} M$ là tập các iđêan nguyên tố liên kết của nó. $\dim A$ là chiều Krull, và $\operatorname{ht} \mathfrak{p}$ là độ cao của $\mathfrak{p}$. $(A, \mathfrak{m}, k)$ là một vành địa phương với iđêan tối đại $\mathfrak{m}$ và trường thặng dư $k$.
 
-$\hat{A}$ là đầy đủ hóa $I$-adic, và $\operatorname{gr}_I(A)$ là vành phân bậc liên kết. $H_M(n)$ là hàm Hilbert của một môđun phân bậc. Hàm Hilbert-Samuel của một iđêan $\mathfrak{m}$-nguyên sơ $\mathfrak{q}$ là $n \mapsto \operatorname{length}(A/\mathfrak{q}^n)$. $d(A)$ là bậc của đa thức Hilbert-Samuel, và $\delta(A)$ là số phần tử sinh ít nhất của một iđêan định nghĩa. $v$ là một định giá, và $\operatorname{Cl}(A)$ là nhóm lớp iđêan. $\operatorname{edim} A = \dim_k \mathfrak{m}/\mathfrak{m}^2$ là số chiều nhúng. Trong Chương 13, $<$ là một thứ tự đơn thức, $\operatorname{LT}(f)$ là hạng tử dẫn đầu và $\operatorname{LM}(f)$ là đơn thức dẫn đầu của $f$, $\operatorname{in}(I)$ là iđêan khởi đầu, và $S(f, g)$ là S-đa thức.
+$\hat{A}$ là đầy đủ hóa $I$-adic, và $\operatorname{gr}_I(A)$ là vành phân bậc liên kết. $H_M(n)$ là hàm Hilbert của một môđun phân bậc. Hàm Hilbert-Samuel của một iđêan $\mathfrak{m}$-nguyên sơ $\mathfrak{q}$ là $n \mapsto \operatorname{length}(A/\mathfrak{q}^n)$. $d(A)$ là bậc của đa thức Hilbert-Samuel, và $\delta(A)$ là số phần tử sinh ít nhất của một iđêan định nghĩa. $v$ là một định giá, và $\operatorname{Cl}(A)$ là nhóm lớp iđêan. $\operatorname{edim} A = \dim_k \mathfrak{m}/\mathfrak{m}^2$ là chiều nhúng. Trong Chương 13, $<$ là một thứ tự đơn thức, $\operatorname{LT}(f)$ là hạng tử cao nhất và $\operatorname{LM}(f)$ là đơn thức cao nhất của $f$, $\operatorname{in}(I)$ là iđêan khởi đầu, và $S(f, g)$ là S-đa thức.
 
 Chữ $V$ chỉ một tập các iđêan nguyên tố, hoặc trong Chương 6 một tập các điểm, chứ không phải một không gian vectơ. Chữ $v$ là một định giá, chứ không phải một vectơ. Một tham chiếu như “A4, Định lý 11.4” trỏ tới một kết quả của A4.
 
