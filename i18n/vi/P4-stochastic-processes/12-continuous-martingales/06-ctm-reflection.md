@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong mục này $d = 1$. Cho $\tau$ là một thời điểm dừng. Ta đi theo quỹ đạo cho đến $\tau$, rồi phản xạ phần còn lại qua mức $B_\tau$ (@fig:ctm-reflection). Chuyển động sau $\tau$ có tính đối xứng và không phụ thuộc vào quá khứ, nên quỹ đạo mới có cùng phân phối. D1 làm điều này cho các quỹ đạo của một bước đi (@thm:reflection-principle), còn P3 làm cho bước ngẫu nhiên (@thm:brown-walk-reflection).
+Trong mục này $d = 1$. Cho $\tau$ là một thời điểm dừng. Ta đi theo quỹ đạo cho đến $\tau$, rồi phản xạ phần còn lại qua mức $B_\tau$ (@fig:ctm-reflection). Chuyển động sau $\tau$ có tính đối xứng và không phụ thuộc vào quá khứ, nên quỹ đạo mới có cùng phân phối. D1 làm điều này cho các quỹ đạo của một bước đi (@thm:reflection-principle), còn P3 làm điều đó cho một bước ngẫu nhiên (@thm:brown-walk-reflection).
 
 ::: theorem thm:ctm-reflection (Nguyên lý phản xạ cho chuyển động Brown)
 Cho $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$. Khi đó quá trình phản xạ
@@ -23,7 +23,7 @@ Với $\tau$ tổng quát, lấy $T > 0$ và áp dụng kết quả này cho $\t
 :::
 
 ::: figure fig:ctm-reflection {fig=p4-ctm-reflection width=1.0}
-Một quỹ đạo mô phỏng từ hạt giống numpy $32$ và quỹ đạo phản xạ của nó sau thời điểm đầu tiên $T_a$ ở mức $a = 1$. Quỹ đạo kết thúc tại $x = B_t$ ở dưới $a$, và quỹ đạo phản xạ kết thúc tại $2a - x$ ở trên $a$.
+Một quỹ đạo mô phỏng từ hạt giống numpy $32$ và quỹ đạo phản xạ của nó sau thời điểm $T_a$ chạm mức $a = 1$ lần đầu tiên. Quỹ đạo kết thúc tại $x = B_t$ ở dưới $a$, và quỹ đạo phản xạ kết thúc tại $2a - x$ ở trên $a$.
 :::
 
 ## Cực đại
@@ -42,10 +42,10 @@ $$ h(m, x) = \frac{2 (2m - x)}{\sqrt{2 \pi t^3}} \, e^{-(2m - x)^2 / (2t)} . $$ 
 ::: proof
 1. Cho $\widetilde{B}$ là quá trình phản xạ tại $\tau = T_a$. Nếu $T_a \le t$ thì $\widetilde{B}_t = 2a - B_t$. Nếu $T_a > t$ thì $\widetilde{B}_t = B_t < a \le 2a - x$. Vậy biến cố ở vế trái là $\{\widetilde{B}_t \ge 2a - x\}$, và @thm:ctm-reflection cho xác suất của nó.
 2. Nếu $B_t > a$ thì $M_t \ge a$. Vậy $\mathbb{P}(M_t \ge a) = \mathbb{P}(M_t \ge a, B_t \le a) + \mathbb{P}(B_t > a)$, và phần 1 với $x = a$ cho $2 \, \mathbb{P}(B_t \ge a)$.
-3. Gọi $\phi_t$ là hàm mật độ của $B_t$. Khi đó $h(m, x) = -2 \phi_t'(2m - x)$. Lấy tích phân trên $m \ge a$ rồi trên $x' \le x$. Với $x \le a$, kết quả là $\int_{-\infty}^x \phi_t(2a - x') \, dx' = \mathbb{P}(B_t \ge 2a - x)$. Vậy phân phối của $(M_t, B_t)$ và độ đo có mật độ $h$ trùng nhau trên các tập $[a, \infty) \times (-\infty, x]$ với $0 \le a$ và $x \le a$. Các tập này tạo thành một π-hệ sinh ra các tập Borel của $\{m > 0, \, x < m\}$, và đếm được tập trong số đó phủ tập này. Tích phân của $h$ trên tập này là $\int_0^\infty 2 \phi_t(m) \, dm = 1$, nên phần còn lại của mặt phẳng không có khối lượng nào.
+3. Gọi $\phi_t$ là hàm mật độ của $B_t$. Khi đó $h(m, x) = -2 \phi_t'(2m - x)$. Lấy tích phân trên $m \ge a$ rồi trên $x' \le x$. Với $x \le a$, kết quả là $\int_{-\infty}^x \phi_t(2a - x') \, dx' = \mathbb{P}(B_t \ge 2a - x)$. Vậy phân phối của $(M_t, B_t)$ và độ đo có mật độ $h$ trùng nhau trên các tập $[a, \infty) \times (-\infty, x]$ với $0 \le a$ và $x \le a$. Các tập này tạo thành một π-hệ sinh ra các tập Borel của $\{m > 0, \, x < m\}$, và một họ đếm được các tập như thế phủ tập này. Tích phân của $h$ trên tập này là $\int_0^\infty 2 \phi_t(m) \, dm = 1$, nên phần còn lại của mặt phẳng không có khối lượng nào.
 :::
 
-Phần 2 là @prop:brown-maximum, mà P3 phát biểu không chứng minh. Đặc biệt, $\mathbb{P}(M_1 > 1) = 2 (1 - \Phi(1)) = 0.3173$, trong đó $\Phi$ là hàm phân phối của $N(0, 1)$. @fig:ctm-maximum so sánh phần 2 với một mô phỏng.
+Phần 2 là @prop:brown-maximum, mà P3 phát biểu không chứng minh. Nói riêng, $\mathbb{P}(M_1 > 1) = 2 (1 - \Phi(1)) = 0.3173$, trong đó $\Phi$ là hàm phân phối của $N(0, 1)$. @fig:ctm-maximum so sánh phần 2 với một mô phỏng.
 
 ::: figure fig:ctm-maximum {fig=p4-ctm-maximum width=1.0 panels=2}
 Cực đại $M_1$ trong $20000$ quỹ đạo mô phỏng với $100$ bước, từ hạt giống numpy $5$, so với mật độ của $\lvert B_1 \rvert$. (a) Cực đại trên các thời điểm lưới. Có quá nhiều giá trị nhỏ. (b) Trong mỗi bước, cực đại giữa hai thời điểm lưới được rút từ phân phối chính xác của nó, theo @ex:ctm-bridge.
@@ -148,7 +148,7 @@ func LastZero(rng *rand.Rand, n int) (last int) {
 :::
 
 ::: check chk:ctm-reflection
-1. Tính $\mathbb{P}(M_1 \ge 1, B_1 \le 0)$.
+1. Hãy tính $\mathbb{P}(M_1 \ge 1, B_1 \le 0)$.
 2. Với $t$ cố định, $M_t$ và $\lvert B_t \rvert$ có cùng phân phối. Hai quá trình $(M_t)$ và $(\lvert B_t \rvert)$ có cùng phân phối không?
-3. Tính $\mathbb{P}(g \le \frac14)$ và $\mathbb{P}(\frac14 < g \le \frac34)$.
+3. Hãy tính $\mathbb{P}(g \le \frac14)$ và $\mathbb{P}(\frac14 < g \le \frac34)$.
 :::

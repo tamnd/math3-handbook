@@ -64,7 +64,7 @@ Nếu $X$ thích nghi, mọi quỹ đạo của nó liên tục phải và $\tau
 Một quá trình thích nghi $(M_t)_{t \ge 0}$ gồm các biến khả tích là một **martingale thời gian liên tục** nếu $\mathbb{E}[M_t \mid \mathcal{F}_s] = M_s$ hầu chắc chắn với mọi $s < t$. Với $\ge$ thay cho $=$, nó là một martingale dưới, và với $\le$, nó là một martingale trên.
 :::
 
-Đối với bộ lọc tự nhiên của $B$, các quá trình $B_t$, $B_t^2 - t$ và $e^{\theta B_t - \theta^2 t/2}$ là các martingale theo P3, @prop:brown-martingales. Gọi $N_t$ là số điểm của một quá trình Poisson cường độ $\lambda$ trong $[0, t]$. Khi đó $N_t - \lambda t$ là một martingale đối với bộ lọc tự nhiên của nó, vì các số gia độc lập và có kỳ vọng $0$. Các quỹ đạo của nó có bước nhảy.
+Đối với bộ lọc tự nhiên của $B$, các quá trình $B_t$, $B_t^2 - t$ và $e^{\theta B_t - \theta^2 t/2}$ là các martingale theo P3, @prop:brown-martingales. Gọi $N_t$ là số điểm của một quá trình Poisson cường độ $\lambda$ trong $[0, t]$. Khi đó $N_t - \lambda t$ là một martingale đối với bộ lọc tự nhiên của nó, vì các số gia độc lập và có trung bình $0$. Các quỹ đạo của nó có bước nhảy.
 
 ::: definition def:ctm-cadlag (Quỹ đạo càdlàg)
 Một hàm trên $[0, \infty)$ là một **quỹ đạo càdlàg** nếu nó liên tục phải tại mỗi $t \ge 0$ và có giới hạn bên trái hữu hạn tại mỗi $t > 0$.

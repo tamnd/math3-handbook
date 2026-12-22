@@ -25,17 +25,17 @@ Cho $M$ là một martingale, cho mọi quỹ đạo của nó liên tục phả
 :::
 
 ::: proof
-Dùng định lý cho $0 \le \tau \wedge t \le t$. Khi $t \to \infty$, hầu chắc chắn $M_{\tau \wedge t} \to M_\tau$, vì hai biến này bằng nhau với $t \ge \tau$. Theo N6, @thm:mct-vitali, các kỳ vọng hội tụ.
+Dùng định lý cho $0 \le \tau \wedge t \le t$. Khi $t \to \infty$, hầu chắc chắn $M_{\tau \wedge t} \to M_\tau$, vì hai biến này bằng nhau với $t \ge \tau$. Theo N6, @thm:mct-vitali, các trung bình hội tụ.
 :::
 
-## Sự thoát khi có độ trôi
+## Thoát khỏi khoảng khi có độ trôi
 
 Với $\mu = 0$, martingale $B_t$ cho xác suất thoát, và $B_t^2 - t$ cho thời gian trung bình (P3, @prop:brown-exit). Khi có độ trôi, martingale mũ đảm nhận việc thứ nhất, và $B_t$ đảm nhận việc thứ hai.
 
-::: proposition prop:ctm-wald (Sự thoát của chuyển động Brown có độ trôi)
+::: proposition prop:ctm-wald (Chuyển động Brown có độ trôi thoát khỏi khoảng)
 Cho $a, b > 0$ và $\mu \ne 0$, và cho $X$ và $\tau$ như trong @eq:ctm-opening. Khi đó $\mathbb{E}[\tau] < \infty$, và
 $$ \mathbb{P}(X_\tau = a) = \frac{e^{2 \mu b} - 1}{e^{2 \mu b} - e^{-2 \mu a}} , \qquad \mathbb{E}[\tau] = \frac{(a + b) \, \mathbb{P}(X_\tau = a) - b}{\mu} . $$ {#eq:ctm-drift-exit}
-Khi $\mu \to 0$, hai giá trị này dần tới $\frac{b}{a+b}$ và $ab$.
+Khi $\mu \to 0$, hai giá trị này tiến tới $\frac{b}{a+b}$ và $ab$.
 :::
 
 ::: proof
@@ -44,7 +44,7 @@ Khi $\mu \to 0$, hai giá trị này dần tới $\frac{b}{a+b}$ và $ab$.
 *Xác suất.* Quá trình $M_t = e^{-2 \mu X_t} = e^{-2 \mu B_t - 2 \mu^2 t}$ là martingale mũ với $\theta = -2\mu$. Với $t \le \tau$ ta có $-b \le X_t \le a$, nên $M_{\tau \wedge t}$ bị chặn. Theo @cor:ctm-unbounded, $\mathbb{E}[M_\tau] = 1$. Vì $X_\tau \in \{-b, a\}$, số $q = \mathbb{P}(X_\tau = a)$ là nghiệm của phương trình
 $$ q \, e^{-2 \mu a} + (1 - q) \, e^{2 \mu b} = 1 . $$
 
-*Giá trị trung bình.* Từ $\mathbb{E}[B_{\tau \wedge t}] = 0$ ta được $\mathbb{E}[X_{\tau \wedge t}] = \mu \, \mathbb{E}[\tau \wedge t]$. Khi $t \to \infty$, vế trái dần tới $\mathbb{E}[X_\tau] = qa - (1 - q) b$ theo định lý hội tụ bị chặn, và vế phải dần tới $\mu \, \mathbb{E}[\tau]$ theo định lý hội tụ đơn điệu.
+*Giá trị trung bình.* Từ $\mathbb{E}[B_{\tau \wedge t}] = 0$ ta được $\mathbb{E}[X_{\tau \wedge t}] = \mu \, \mathbb{E}[\tau \wedge t]$. Khi $t \to \infty$, vế trái tiến tới $\mathbb{E}[X_\tau] = qa - (1 - q) b$ theo định lý hội tụ bị chặn, và vế phải tiến tới $\mu \, \mathbb{E}[\tau]$ theo định lý hội tụ đơn điệu.
 
 *Độ trôi nhỏ.* Khai triển $e^x = 1 + x + \frac{x^2}{2} + O(x^3)$ cho $q = \frac{b}{a+b} \big(1 + \mu a + O(\mu^2)\big)$, nên $(a + b) q - b = \mu a b + O(\mu^2)$.
 :::

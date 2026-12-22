@@ -57,7 +57,7 @@ Theo @cor:ctm-maximum, hai xác suất đầu là $2(1 - \Phi(1)) = 0.3173$ và 
 :::
 
 ::: solution exr:ctm-exit-numbers
-Ở đây $\mu = 1$, $a = 2$ và $b = 1$. Vậy $q = \frac{e^2 - 1}{e^2 - e^{-4}} = 0.8668$ và $\mathbb{E}[\tau] = 3q - 1 = 1.6004$. Không có độ trôi, nó bằng $ab = 2$.
+Ở đây $\mu = 1$, $a = 2$ và $b = 1$. Vậy $q = \frac{e^2 - 1}{e^2 - e^{-4}} = 0.8668$ và $\mathbb{E}[\tau] = 3q - 1 = 1.6004$. Khi không có độ trôi, nó bằng $ab = 2$.
 :::
 
 ::: solution exr:ctm-one-martingale
@@ -88,8 +88,8 @@ $$ \int_0^\infty \frac{e^{-y^2/(2t)}}{\sqrt{2 \pi t}} \cdot \frac{a \, e^{-a^2/(
 :::
 
 ::: solution exr:ctm-next-zero
-1. Quá trình $t^{-1/2} B_{tu}$, $u \ge 0$, là một chuyển động Brown. Quỹ đạo $B$ không có không điểm nào trong $[s, t]$ khi và chỉ khi không điểm cuối cùng của quá trình này trước $1$ nhỏ hơn $\frac st$. Dùng @prop:ctm-arcsine-last-zero.
-2. Với $t > 1$, $\{d_1 > t\}$ nói rằng không có không điểm nào trong $[1, t]$. Vậy $\mathbb{P}(1/d_1 < s) = \frac2\pi \arcsin \sqrt s$ với $s = \frac1t$, và $1/d_1$ có phân phối arcsin. Vì $\arcsin x \ge x$, $\mathbb{E}[d_1] \ge \int_1^\infty \frac2\pi t^{-1/2} \, dt = \infty$. Nó là một thời điểm dừng, theo chứng minh của @prop:ctm-hitting-times trên $[1, t]$.
+1. Quá trình $t^{-1/2} B_{tu}$, $u \ge 0$, là một chuyển động Brown. Quỹ đạo $B$ không triệt tiêu trong $[s, t]$ khi và chỉ khi không điểm cuối cùng của quá trình này trước $1$ nhỏ hơn $\frac st$. Dùng @prop:ctm-arcsine-last-zero.
+2. Với $t > 1$, $\{d_1 > t\}$ nói rằng quỹ đạo không triệt tiêu trong $[1, t]$. Vậy $\mathbb{P}(1/d_1 < s) = \frac2\pi \arcsin \sqrt s$ với $s = \frac1t$, và $1/d_1$ tuân theo luật arcsin. Vì $\arcsin x \ge x$, $\mathbb{E}[d_1] \ge \int_1^\infty \frac2\pi t^{-1/2} \, dt = \infty$. Nó là một thời điểm dừng, theo chứng minh của @prop:ctm-hitting-times trên $[1, t]$.
 :::
 
 ::: solution exr:ctm-optional-ui
@@ -112,8 +112,8 @@ Cho $n \to \infty$, rồi cộng $\mathbb{E}[M_\infty ; A \cap \{\tau = \infty\}
 :::
 
 ::: solution exr:ctm-closest
-1. Hầu chắc chắn $\lvert B_t \rvert \to \infty$, nên infimum đạt được. Với $0 < r < \lvert x \rvert$, nó không vượt quá $r$ khi và chỉ khi $S_r < \infty$, và biến cố này có xác suất $r / \lvert x \rvert$.
-2. Đặt $\tau = S_r \wedge S_R$ và $q = \mathbb{P}_x(S_r < S_R)$. Áp dụng công thức Dynkin cho $\lvert y \rvert^2$, được làm triệt tiêu dần ở ngoài đĩa bán kính $R$. Ta được $2 \, \mathbb{E}_x[\tau] = \mathbb{E}_x \lvert B_\tau \rvert^2 - \lvert x \rvert^2 \ge (1 - q) R^2 - \lvert x \rvert^2$. Vì $1 - q = \frac{\ln \lvert x \rvert - \ln r}{\ln R - \ln r}$, cận này tiến tới $\infty$ cùng với $R$, và $S_r \ge \tau$.
+1. Hầu chắc chắn $\lvert B_t \rvert \to \infty$, nên infimum được đạt tới. Với $0 < r < \lvert x \rvert$, nó không vượt quá $r$ khi và chỉ khi $S_r < \infty$, và biến cố này có xác suất $r / \lvert x \rvert$.
+2. Đặt $\tau = S_r \wedge S_R$ và $q = \mathbb{P}_x(S_r < S_R)$. Áp dụng công thức Dynkin cho $\lvert y \rvert^2$, được làm triệt tiêu dần ở ngoài hình tròn bán kính $R$. Ta được $2 \, \mathbb{E}_x[\tau] = \mathbb{E}_x \lvert B_\tau \rvert^2 - \lvert x \rvert^2 \ge (1 - q) R^2 - \lvert x \rvert^2$. Vì $1 - q = \frac{\ln \lvert x \rvert - \ln r}{\ln R - \ln r}$, cận này tiến tới $\infty$ cùng với $R$, và $S_r \ge \tau$.
 3. Dùng phần 2 của @prop:ctm-recurrence cho các tập mở $\{\lvert y \rvert < \frac1n\}$ và $\{\lvert y \rvert > n\}$.
 :::
 
@@ -124,8 +124,8 @@ Cho $n \to \infty$, rồi cộng $\mathbb{E}[M_\infty ; A \cap \{\tau = \infty\}
 :::
 
 ::: solution exr:ctm-kakutani
-1. Gọi $\sigma$ là thời điểm thoát khỏi một đĩa đóng trong $U$ có tâm $z$. Quỹ đạo sau $\sigma$ là một chuyển động Brown xuất phát từ $B_\sigma$, và nó rời $U$ tại cùng một điểm. Vậy $\omega(z) = \mathbb{E}_z[\omega(B_\sigma)]$ theo tính Markov mạnh và định lý Fubini. Theo @prop:bmc-rotation, $B_\sigma$ có phân phối đều trên đường tròn. Lấy trung bình theo các bán kính, ta thấy $\omega(z)$ là trung bình của $\omega$ trên đĩa. Các đĩa cùng bán kính có tâm $z$ và $z'$ khác nhau một tập có diện tích tiến tới $0$ khi $z' \to z$, và $0 \le \omega \le 1$. Vậy $\omega$ liên tục.
-2. Nếu $\omega(z) = 0$, thì trung bình của hàm liên tục $\omega \ge 0$ trên một đĩa quanh $z$ bằng $0$, nên $\omega = 0$ trên đĩa này. Do đó $\{\omega = 0\}$ là tập mở. Do tính liên tục, nó đóng trong $U$. Vì $U$ liên thông, nó là tập rỗng hoặc là $U$.
+1. Gọi $\sigma$ là thời điểm thoát khỏi một hình tròn đóng trong $U$ có tâm $z$. Quỹ đạo sau $\sigma$ là một chuyển động Brown xuất phát từ $B_\sigma$, và nó rời $U$ tại cùng điểm với quỹ đạo ban đầu. Vậy $\omega(z) = \mathbb{E}_z[\omega(B_\sigma)]$ theo tính Markov mạnh và định lý Fubini. Theo @prop:bmc-rotation, $B_\sigma$ có phân phối đều trên đường tròn. Lấy trung bình theo các bán kính, ta thấy $\omega(z)$ là trung bình của $\omega$ trên hình tròn. Các hình tròn cùng bán kính có tâm $z$ và $z'$ khác nhau một tập có diện tích tiến tới $0$ khi $z' \to z$, và $0 \le \omega \le 1$. Vậy $\omega$ liên tục.
+2. Nếu $\omega(z) = 0$, thì trung bình của hàm liên tục $\omega \ge 0$ trên một hình tròn quanh $z$ bằng $0$, nên $\omega = 0$ trên hình tròn này. Do đó $\{\omega = 0\}$ là tập mở. Do tính liên tục, nó đóng trong $U$. Vì $U$ liên thông, nó là tập rỗng hoặc là $U$.
 3. Theo @prop:ctm-recurrence, $\omega(z) = \frac{\ln R - \ln \lvert z \rvert}{\ln R - \ln r}$. Khi $r \to 0$, nó tiến tới $0$: quỹ đạo không nhìn thấy một điểm đơn lẻ.
 4. Đây là một bài tập đọc tài liệu. Ta giả thiết $U$ bị chặn để có $\mathbb{E}_z[\tau] < \infty$ theo @ex:ctm-ball.
 :::
@@ -142,7 +142,7 @@ Khi chỉ đếm các lần đổi dấu, lớp đầu tiên nhận $0.2511$ và
 :::
 
 ::: solution exr:ctm-lean
-Bổ đề `IsBrownianReal.neg` của Mathlib chính là phát biểu này. Chứng minh của nó dùng hai điều. Các phân phối hữu hạn chiều là phân phối Gauss với cùng các hiệp phương sai, và quá trình $-B$ có quỹ đạo liên tục nếu $B$ cũng vậy.
+Bổ đề `IsBrownianReal.neg` của Mathlib chính là phát biểu này. Chứng minh của nó dùng hai điều. Thứ nhất, các phân phối hữu hạn chiều là phân phối Gauss với cùng các hiệp phương sai. Thứ hai, $-B$ có quỹ đạo liên tục nếu $B$ cũng vậy.
 
 ```lean
 import Mathlib.Probability.BrownianMotion.Basic
@@ -158,7 +158,7 @@ example (B : ℝ≥0 → Ω → ℝ) (hB : IsBrownianReal B P) :
 :::
 
 ::: solution exr:ctm-enlarge
-Cho $s < s_n < t$ với $s_n \downarrow s$, và cho $A \in \mathcal{F}_{s+}$. Khi đó $A \in \mathcal{F}_{s_n}$, nên $\mathbb{E}[M_t ; A] = \mathbb{E}[M_{s_n} ; A]$. Các biến $M_{s_n} = \mathbb{E}[M_t \mid \mathcal{F}_{s_n}]$ khả tích đều (P3, @prop:mconv-cexp-ui) và tiến tới $M_s$, nên chúng hội tụ trong $L^1$. Do đó $\mathbb{E}[M_t ; A] = \mathbb{E}[M_s ; A]$, và $M_s$ là $\mathcal{F}_{s+}$-đo được. Một tập của $\bar{\mathcal{F}}_s$ khác với một $A$ như vậy bởi một tập có độ đo không, và tập này không làm thay đổi trung bình nào trong hai trung bình đó.
+Cho $s < s_n < t$ với $s_n \downarrow s$, và cho $A \in \mathcal{F}_{s+}$. Khi đó $A \in \mathcal{F}_{s_n}$, nên $\mathbb{E}[M_t ; A] = \mathbb{E}[M_{s_n} ; A]$. Các biến $M_{s_n} = \mathbb{E}[M_t \mid \mathcal{F}_{s_n}]$ khả tích đều (P3, @prop:mconv-cexp-ui) và tiến tới $M_s$, nên chúng hội tụ trong $L^1$. Do đó $\mathbb{E}[M_t ; A] = \mathbb{E}[M_s ; A]$, và $M_s$ là $\mathcal{F}_{s+}$-đo được. Một tập của $\bar{\mathcal{F}}_s$ sai khác một $A$ như vậy một tập có độ đo không, và tập này không làm thay đổi trung bình nào trong hai trung bình đó.
 :::
 
 ::: solution exr:ctm-second-moment

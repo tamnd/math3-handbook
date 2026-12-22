@@ -53,7 +53,7 @@ Cho $\mu > 0$, $X_t = B_t + \mu t$ và $T = \inf\{t : X_t = a\}$ với $a > 0$.
 Mọi quá trình ở đây đều có quỹ đạo liên tục phải.
 
 1. Cho $M$ là một martingale khả tích đều với giới hạn $M_\infty$, và cho $\sigma \le \tau$ là các thời điểm dừng đối với $(\mathcal{F}_{t+})$ nhận giá trị trong $[0, \infty]$. Hãy chứng minh rằng $\mathbb{E}[M_\tau \mid \mathcal{F}_{\sigma+}] = M_\sigma$ hầu chắc chắn.
-2. Cho $X$ thích nghi và khả tích, và cho $\mathbb{E}[X_\tau] = \mathbb{E}[X_0]$ với mỗi thời điểm dừng $\tau$ đối với $(\mathcal{F}_t)$ có nhiều nhất hai giá trị. Hãy chứng minh rằng $X$ là một martingale.
+2. Cho $X$ thích nghi và khả tích, và giả sử $\mathbb{E}[X_\tau] = \mathbb{E}[X_0]$ với mỗi thời điểm dừng $\tau$ đối với $(\mathcal{F}_t)$ có nhiều nhất hai giá trị. Hãy chứng minh rằng $X$ là một martingale.
 :::
 
 ::: exercise exr:ctm-not-strong {level=3}
@@ -61,7 +61,7 @@ Cho $\xi$ có phân phối mũ với cường độ $1$, và cho $X_t = \max(t -
 
 1. Hãy chứng minh rằng với $s < t$, phân phối có điều kiện của $X_t$ theo $\mathcal{F}_s$ chỉ phụ thuộc vào $X_s$, và tìm phân phối đó.
 2. Hãy chứng minh rằng $\xi$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$, và tại thời điểm $\xi$, $X$ không bắt đầu lại từ đầu từ trạng thái $X_\xi$.
-3. Bước nào của chứng minh của @thm:ctm-strong-markov không đúng với $X$?
+3. Bước nào trong chứng minh của @thm:ctm-strong-markov không đúng với $X$?
 :::
 
 ::: exercise exr:ctm-two-levels {level=3}

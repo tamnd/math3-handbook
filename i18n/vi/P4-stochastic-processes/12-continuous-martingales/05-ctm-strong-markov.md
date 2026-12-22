@@ -38,14 +38,14 @@ Cho $g = \sup\{t \le 1 : B_t = 0\}$ với $d = 1$. Khi đó $g < 1$ hầu chắc
 
 Chương 11 chứng minh điều sau với $d = 1$. Hầu chắc chắn tập không điểm $\mathcal{Z} = \{t \ge 0 : B_t = 0\}$ đóng và không bị chặn, nó có độ đo Lebesgue $0$, và $0$ không cô lập trong nó. Chương đó để ngỏ câu hỏi liệu một không điểm khác, tại một thời điểm ngẫu nhiên, có thể cô lập hay không.
 
-::: corollary cor:ctm-zero-set-perfect (Không có không điểm cô lập)
+::: corollary cor:ctm-zero-set-perfect (Các không điểm không cô lập)
 Cho $d = 1$. Hầu chắc chắn mọi điểm của $\mathcal{Z}$ đều không cô lập trong $\mathcal{Z}$. Vậy hầu chắc chắn $\mathcal{Z}$ không đếm được.
 :::
 
 ::: proof
 Với $q \ge 0$ hữu tỉ, đặt $d_q = \inf\{t \ge q : B_t = 0\}$. Đây là một thời điểm dừng theo chứng minh của @prop:ctm-hitting-times, với các thời điểm hữu tỉ trong $[q, t]$. Nếu $d_q < \infty$, thì $B_{d_q} = 0$ và $W_t = B_{d_q + t}$. Theo tính Markov mạnh và luật Blumenthal, hầu chắc chắn trên $\{d_q < \infty\}$ có các không điểm trong $(d_q, d_q + \varepsilon)$ với mỗi $\varepsilon > 0$. Vậy ở ngoài một biến cố không đáng kể chung, không $d_q$ nào cô lập từ bên phải.
 
-Cho $t \in \mathcal{Z}$ khác mọi $d_q$. Khi đó $t > 0$. Với mỗi số hữu tỉ $q < t$ ta có $q \le d_q \le t$, nên $q \le d_q < t$. Khi $q \uparrow t$, các không điểm $d_q$ dần tới $t$, và $t$ không cô lập.
+Cho $t \in \mathcal{Z}$ khác mọi $d_q$. Khi đó $t > 0$. Với mỗi số hữu tỉ $q < t$ ta có $q \le d_q \le t$, nên $q \le d_q < t$. Khi $q \uparrow t$, các không điểm $d_q$ tiến tới $t$, và $t$ không cô lập.
 
 Tập $\mathcal{Z}$ đóng và khác rỗng, nên nó là một không gian mêtric đầy đủ. Vì không có điểm cô lập, nó không đếm được theo N3, @prop:baire-perfect-uncountable.
 :::

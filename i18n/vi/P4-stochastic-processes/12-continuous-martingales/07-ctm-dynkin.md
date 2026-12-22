@@ -16,7 +16,7 @@ $$ \mathbb{E}_x[f(B_\tau)] = f(x) + \mathbb{E}_x \int_0^\tau \tfrac12 \Delta f(B
 :::
 
 ::: proof
-*Các thời điểm cố định.* Với điểm xuất phát $x$, mật độ của $B_t$ là $p_t(y - x)$ với $p_t(z) = (2 \pi t)^{-d/2} e^{-\lvert z \rvert^2/(2t)}$. Với $t > 0$, nó thỏa phương trình truyền nhiệt:
+*Các thời điểm cố định.* Với điểm xuất phát $x$, mật độ của $B_t$ là $p_t(y - x)$ với $p_t(z) = (2 \pi t)^{-d/2} e^{-\lvert z \rvert^2/(2t)}$. Với $t > 0$, nó thỏa mãn phương trình truyền nhiệt:
 $$ \partial_t p_t(z) = \Big(\frac{\lvert z \rvert^2}{2 t^2} - \frac{d}{2t}\Big) p_t(z) = \tfrac12 \Delta p_t(z) . $$
 Trên $[\varepsilon, T]$ với $\varepsilon > 0$, đạo hàm này bị chặn, và $f$ có giá compact. Vậy ta có thể lấy đạo hàm dưới dấu tích phân (N6, @thm:mct-parameter-derivative). Sau đó ta lấy tích phân từng phần hai lần theo mỗi tọa độ, không có số hạng biên nào:
 $$ \frac{d}{dt} \mathbb{E}_x[f(B_t)] = \int \tfrac12 \Delta p_t(y - x) \, f(y) \, dy = \int p_t(y - x) \, \tfrac12 \Delta f(y) \, dy = \mathbb{E}_x\big[\tfrac12 \Delta f(B_t)\big] . $$
@@ -57,7 +57,7 @@ Trong mặt phẳng, việc quay lại mất nhiều thời gian (@fig:ctm-annul
 Cho $\lvert x \rvert < R$. Lấy $f(y) = \lvert y \rvert^2$ khi $\lvert y \rvert \le R$, và làm hàm này triệt tiêu dần ở bên ngoài. Trong hình cầu, $\frac12 \Delta f = d$. Vậy $R^2 = \lvert x \rvert^2 + d \, \mathbb{E}_x[S_R]$, và $\mathbb{E}_x[S_R] = \frac{R^2 - \lvert x \rvert^2}{d}$. Với $d = 1$ và $a = b = R$, đây lại là $ab$ nếu điểm xuất phát là $0$.
 :::
 
-Với số chiều $3$, có một lần cuối cùng quỹ đạo đến một hình cầu, nên nó ở đó trong một khoảng thời gian hữu hạn. Trung bình của khoảng thời gian này có một dạng ngắn gọn.
+Trong không gian $3$ chiều, sẽ có lúc quỹ đạo đến một hình cầu lần cuối cùng, nên nó chỉ ở đó trong một khoảng thời gian hữu hạn. Trung bình của khoảng thời gian này có một dạng ngắn gọn.
 
 ::: example ex:ctm-occupation (Thời gian ở trong hình cầu đơn vị)
 Cho $d = 3$. Với $z \ne 0$, phép đổi biến $u = \lvert z \rvert / \sqrt t$ cho
@@ -68,7 +68,7 @@ Lần thoát đầu tiên khỏi hình cầu đến sau thời gian trung bình 
 :::
 
 ::: check chk:ctm-dynkin
-1. Vì sao chứng minh phần 1 của @prop:ctm-recurrence cần bán kính dưới $r > 0$?
+1. Vì sao chứng minh của phần 1 trong @prop:ctm-recurrence cần bán kính dưới $r > 0$?
 2. Với $d = 3$ và $\lvert x \rvert = 2$, xác suất để quỹ đạo có lúc đến hình cầu đơn vị là bao nhiêu?
-3. Đẳng thức @eq:ctm-dynkin có đúng với $d = 1$, điểm xuất phát $0$, $\tau = T_1$ và $f(y) = y$ không? Những điều kiện nào của định lý không thỏa?
+3. Đẳng thức @eq:ctm-dynkin có đúng với $d = 1$, điểm xuất phát $0$, $\tau = T_1$ và $f(y) = y$ không? Những điều kiện nào của định lý không được thỏa mãn?
 :::

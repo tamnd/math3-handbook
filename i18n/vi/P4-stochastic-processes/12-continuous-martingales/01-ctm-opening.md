@@ -20,7 +20,7 @@ Sáu quỹ đạo mô phỏng của $X_t = B_t - \frac12 t$ cho đến khi thoá
 
 Một bước ngẫu nhiên cho ta một dự đoán. Cho $\frac a\delta$ và $\frac b\delta$ là các số nguyên, và xét một bước ngẫu nhiên đi một bước $\pm \delta$ sau mỗi khoảng thời gian $\delta^2$, đi lên với xác suất $\frac12 (1 + \mu \delta)$. Các bước của nó có trung bình $\mu \delta^2$, nên nó có độ trôi $\mu$ trên mỗi đơn vị thời gian, và phương sai trên mỗi đơn vị thời gian của nó gần bằng $1$. Theo P1, @prop:gamblers-ruin với $\rho = \frac{1 - \mu \delta}{1 + \mu \delta}$, nó đến $a$ trước $-b$ với xác suất
 $$ \frac{1 - \rho^{b/\delta}}{1 - \rho^{(a+b)/\delta}} \longrightarrow \frac{1 - e^{-2 \mu b}}{1 - e^{-2 \mu (a + b)}} \qquad (\delta \to 0) , $$ {#eq:ctm-walk-guess}
-vì $\rho^{1/\delta} \to e^{-2\mu}$. Với công ty này, giá trị đó là $\frac{1 - e^2}{1 - e^3} = 0.3348$. Các khoản lỗ làm xác suất bán giảm đi một nửa. Dự đoán này không phải là một chứng minh, vì ta chưa chỉ ra rằng bước ngẫu nhiên và thời điểm thoát của nó dần tới $X$ và $\tau$.
+vì $\rho^{1/\delta} \to e^{-2\mu}$. Với công ty này, giá trị đó là $\frac{1 - e^2}{1 - e^3} = 0.3348$. Các khoản lỗ làm xác suất bán giảm đi một nửa. Dự đoán này không phải là một chứng minh, vì ta chưa chỉ ra rằng bước ngẫu nhiên và thời điểm thoát của nó tiến tới $X$ và $\tau$.
 
 Một chương trình có thể kiểm tra dự đoán này. Nó đi từ $x$ đến $y$ trong một bước thời gian $h$. Nó không được chỉ nhìn vào hai giá trị này, vì ở giữa bước, quỹ đạo có thể rời khoảng rồi quay lại.
 

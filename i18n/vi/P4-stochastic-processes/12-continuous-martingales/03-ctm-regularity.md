@@ -24,7 +24,7 @@ $$ \big\lVert \sup_{t \le T} \lvert M_t \rvert \big\rVert_p \le \frac{p}{p - 1} 
 :::
 
 ::: example ex:ctm-exponential-bound (Một cận mũ)
-Cho $a, t, \theta > 0$. Quá trình $e^{\theta B_s - \theta^2 s/2}$ là một martingale, nên $e^{\theta B_s}$ là một martingale dưới với kỳ vọng $e^{\theta^2 s/2}$. Theo phần 1 với $\lambda = e^{\theta a}$, $\mathbb{P}(\max_{s \le t} B_s \ge a) \le e^{-\theta a + \theta^2 t/2}$. Lựa chọn tốt nhất là $\theta = \frac at$:
+Cho $a, t, \theta > 0$. Quá trình $e^{\theta B_s - \theta^2 s/2}$ là một martingale, nên $e^{\theta B_s}$ là một martingale dưới với trung bình $e^{\theta^2 s/2}$. Theo phần 1 với $\lambda = e^{\theta a}$, $\mathbb{P}(\max_{s \le t} B_s \ge a) \le e^{-\theta a + \theta^2 t/2}$. Lựa chọn tốt nhất là $\theta = \frac at$:
 $$ \mathbb{P}\Big(\max_{s \le t} B_s \ge a\Big) \le e^{-a^2/(2t)} . $$
 Với $a = 2$ và $t = 1$, cận này là $0.1353$. @cor:ctm-maximum cho giá trị chính xác $0.0455$. Cận này có số mũ đúng, và chứng minh của nó không cần tính đối xứng. Vì vậy nó cũng dùng được cho các quá trình khác có một martingale mũ.
 :::
@@ -34,7 +34,7 @@ Cho $X$ là một martingale dưới, cho mọi quỹ đạo của nó liên t�
 :::
 
 ::: proof
-Cho $a < b$ hữu tỉ. Gọi $U_n$ là số lần vượt lên khoảng $[a, b]$ của $X$ tại các thời điểm $k 2^{-n} \le n$. Theo P3, @thm:mconv-upcrossing, $(b - a) \mathbb{E}[U_n] \le \sup_t \mathbb{E}[X_t^+] + \lvert a \rvert$. Các $U_n$ tăng, nên $U = \lim_n U_n$ có kỳ vọng hữu hạn và hữu hạn hầu chắc chắn. Giả sử $\liminf_t X_t < a < b < \limsup_t X_t$. Khi đó, do tính liên tục phải, tại các thời điểm nhị phân quỹ đạo lần lượt ở dưới $a$ rồi ở trên $b$ vô hạn lần, nên $U = \infty$. Hợp theo các cặp $a < b$ là một biến cố không đáng kể, và ở ngoài nó $X_t$ có một giới hạn trong $[-\infty, \infty]$. Theo bổ đề Fatou, $\mathbb{E} \lvert X_\infty \rvert \le \sup_t \mathbb{E} \lvert X_t \rvert \le 2 \sup_t \mathbb{E}[X_t^+] - \mathbb{E}[X_0] < \infty$.
+Cho $a < b$ hữu tỉ. Gọi $U_n$ là số lần vượt lên khoảng $[a, b]$ của $X$ tại các thời điểm $k 2^{-n} \le n$. Theo P3, @thm:mconv-upcrossing, $(b - a) \mathbb{E}[U_n] \le \sup_t \mathbb{E}[X_t^+] + \lvert a \rvert$. Các $U_n$ tăng, nên $U = \lim_n U_n$ có trung bình hữu hạn và hữu hạn hầu chắc chắn. Giả sử $\liminf_t X_t < a < b < \limsup_t X_t$. Khi đó, do tính liên tục phải, tại các thời điểm nhị phân quỹ đạo lần lượt ở dưới $a$ rồi ở trên $b$ vô hạn lần, nên $U = \infty$. Hợp theo các cặp $a < b$ là một biến cố không đáng kể, và ở ngoài nó $X_t$ có một giới hạn trong $[-\infty, \infty]$. Theo bổ đề Fatou, $\mathbb{E} \lvert X_\infty \rvert \le \sup_t \mathbb{E} \lvert X_t \rvert \le 2 \sup_t \mathbb{E}[X_t^+] - \mathbb{E}[X_0] < \infty$.
 
 Đối với $M$, theo P3, @thm:mconv-ui, ta có $M_n \to M_\infty$ trong $L^1$ dọc theo các số nguyên. Với $n \ge t$ ta có $M_t = \mathbb{E}[M_n \mid \mathcal{F}_t]$, và $n \to \infty$ cho $M_t = \mathbb{E}[M_\infty \mid \mathcal{F}_t]$. Vậy với $t \ge n$ ta có $\mathbb{E} \lvert M_t - M_n \rvert = \mathbb{E} \big\lvert \mathbb{E}[M_\infty - M_n \mid \mathcal{F}_t] \big\rvert \le \mathbb{E} \lvert M_\infty - M_n \rvert$, và $M_t \to M_\infty$ trong $L^1$.
 :::
