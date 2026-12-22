@@ -7,7 +7,7 @@ title: Computing conjugate points
 In a chart the equation of geodesics, the parallel fields $E_1, \dots, E_{n-1}$ and the matrix $A$ of @eq:jac-matrix form one system of first order. We solve it with steps of order $4$, as in @alg:rgeo-flow.
 
 ::: algorithm alg:jac-integrate (Jacobi fields in a parallel frame)
-Input: a metric $g$, a point $x$, a unit vector $v$, a time $t$ and a number of steps.
+Input: a metric $g$, a point $x$, a unit vector $v$, a time $t$ and the number $N$ of steps.
 
 1. Choose vectors $E_1, \dots, E_{n-1}$ at $x$ that form an orthonormal basis of $v^\perp$. Put $A = 0$ and $B = 1$.
 2. Compute the tensor $R$ at the present point with @alg:rcur-riemann, and the symmetric matrix $r_{ab} = R(E_b, v, v, E_a)$.
@@ -96,7 +96,7 @@ func Conjugate(g Metric, x, v []float64, end float64, n int) (float64, bool) {
 ```
 
 ::: pitfall pit:jac-even (Even multiplicity)
-By @eq:jac-order the determinant changes its sign at $t_0$ only if the multiplicity is odd. On $S^3$ we have $\det A = \sin^2 t$. The algorithm passes the conjugate point at $\pi$ and reports nothing, although $\det A(\pi) = -1.3 \cdot 10^{-19}$ in the program. So "no change of sign" is not a proof that there is no conjugate point. In dimension $2$ the multiplicity is always $1$, and the test is safe if the steps are short.
+By @eq:jac-order the determinant changes its sign at $t_0$ only if the multiplicity is odd. On $S^3$ we have $\det A = \sin^2 t$. The algorithm passes the conjugate point at $\pi$ and reports nothing, although the program finds $|\det A(\pi)| < 10^{-18}$. So "no change of sign" is not a proof that there is no conjugate point. In dimension $2$ the multiplicity is always $1$, and the test is safe if the steps are short.
 :::
 
 ## Tests
@@ -105,8 +105,8 @@ In constant curvature the matrix $A$ agrees with $\mathrm{sn}_k(t) \cdot 1$ up t
 
 ## The conjugate locus of a point of an ellipsoid
 
-In coordinates $\varphi, \theta$ a geodesic through a pole causes trouble. So for the ellipsoid $\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1$ the program follows the geodesic in $\mathbb{R}^3$. With $m = (\frac{x}{a^2}, \frac{y}{b^2}, \frac{z}{c^2})$ the acceleration is the multiple of $m$ that keeps the curve on the surface, and @eq:jac-surface needs the curvature:
-$$ x'' = -\frac{\frac{x'^2}{a^2} + \frac{y'^2}{b^2} + \frac{z'^2}{c^2}}{|m|^2} \, m \quad (\text{for the vector } x) , \qquad K = \frac{1}{a^2 b^2 c^2 |m|^4} , \qquad f'' + Kf = 0 . $$ {#eq:jac-ellipsoid}
+The coordinates $\varphi, \theta$ fail at the poles. So for the ellipsoid $\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1$ the program follows the geodesic $\gamma = (x, y, z)$ in $\mathbb{R}^3$. The acceleration is the multiple of $m = (\frac{x}{a^2}, \frac{y}{b^2}, \frac{z}{c^2})$ that keeps the curve on the surface:
+$$ \gamma'' = -\frac{\frac{x'^2}{a^2} + \frac{y'^2}{b^2} + \frac{z'^2}{c^2}}{|m|^2} \, m , \qquad K = \frac{1}{a^2 b^2 c^2 |m|^4} , \qquad f'' + Kf = 0 . $$ {#eq:jac-ellipsoid}
 Since $K$ has a positive minimum, $f$ has a zero on each geodesic. The first zero $\rho(\alpha)$ in the direction $\alpha$ gives the point $c(\alpha)$ of the conjugate locus. By @eq:jac-envelope the cusps are the changes of sign of $\rho'$.
 
 ```go file=examples/G8/jacobi/ellipsoid.go region=locus

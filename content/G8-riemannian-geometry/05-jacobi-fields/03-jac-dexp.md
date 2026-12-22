@@ -2,7 +2,7 @@
 title: The derivative of the exponential map
 ---
 
-All geodesics of a family can start at one point. Then $J$ vanishes there, and the end points of the geodesics are values of $\exp_p$.
+If all geodesics of a family start at $p$, then $J$ vanishes there, and the other end points are values of $\exp_p$ (@fig:jac-dexp).
 
 ::: proposition prop:jac-dexp (Derivative of the exponential map)
 Let $v \in \mathcal{E}_p$, $w \in T_pM$ and $\gamma(t) = \exp_p(tv)$ for $0 \le t \le 1$. The Jacobi field along $\gamma$ with $J(0) = 0$ and $J'(0) = w$ is
@@ -35,13 +35,13 @@ Let $M$ have the constant curvature $k$, and let $\gamma$ be a geodesic of unit 
 2. Let $\Phi(r, \xi) = \exp_p(r\xi)$. Then $d\Phi(\partial_r) = \gamma'(r)$ for the geodesic $\gamma$ with $\gamma'(0) = \xi$. A vector $w$ tangent to the unit sphere at $\xi$ is orthogonal to $\xi$, and $d\Phi(w) = d(\exp_p)_{r\xi}(rw) = J(r) = \mathrm{sn}_k(r) E(r)$. So $\langle d\Phi(w), \gamma' \rangle = 0$, and $\langle d\Phi(w), d\Phi(w') \rangle = \mathrm{sn}_k(r)^2 \langle w, w' \rangle$, because transport is an isometry.
 :::
 
-So near each point a metric of constant curvature $k$ is the model metric of Section 1.3, and the dimension and $k$ determine it.
+So near each point a metric of constant curvature $k$ is the model metric of Section 1.3.
 
-For any metric the same computation gives the length of $d\Phi(w)$ as $|J(r)|$ for the Jacobi field with $J(0) = 0$ and $J'(0) = w$. So the metric in polar coordinates is
+For any metric let $J_w$ be the Jacobi field with $J_w(0) = 0$ and $J_w'(0) = w$. The same computation gives the metric in polar coordinates,
 $$ \langle d\Phi(w), d\Phi(w') \rangle = \langle J_w(r), J_{w'}(r) \rangle , \qquad |d\Phi(\partial_r)| = 1 , \quad d\Phi(\partial_r) \perp d\Phi(w) . $$ {#eq:jac-polar}
 For $n = 2$ and a unit vector $w$ we have $J_w = fE$, where $E$ is a parallel unit field and $f'' + Kf = 0$. This is @thm:geo-jacobi-polar.
 
-::: example ex:jac-ellipse (A small circle after a long way)
+::: example ex:jac-ellipse (A disc that becomes a segment)
 Let $M = S^2 \times \mathbb{R}$, and let $\gamma$ be a great circle in the factor $S^2$. The parallel field $E_1$ tangent to $S^2$ and orthogonal to $\gamma'$ has $R_\gamma E_1 = E_1$, and $E_2 = \partial_z$ has $R_\gamma E_2 = 0$. The field with $J'(0) = aE_1 + bE_2$ is $a \sin t \, E_1 + b t \, E_2$. So $d(\exp_p)$ maps a small disc orthogonal to the ray at the distance $t$ to an ellipse, with its axes multiplied by $\frac{\sin t}{t}$ and $1$. At $t = \pi$ the ellipse is a segment.
 :::
 

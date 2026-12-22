@@ -48,7 +48,7 @@ The curves in $t$ are geodesics, so $D_t \partial_t f = 0$. At $s = 0$ the equat
 $$ (J^i)'' + r_{ij}(t) J^j = 0 , \qquad r_{ij} = \langle R_\gamma E_j, E_i \rangle , $$ {#eq:jac-system}
 with smooth coefficients on $[a, b]$. As a system of first order for $(J^i, (J^i)')$ it is linear, so it is Lipschitz with one constant on all of $[a, b]$. By @thm:cmap-picard-lindelof there is one solution on $[a, b]$ for each pair of initial values. Sums and multiples of solutions are solutions. So $J \mapsto (J(a), J'(a))$ is a linear isomorphism onto $T_{\gamma(a)}M \times T_{\gamma(a)}M$.
 
-3. Let $J$ be a Jacobi field, and let $\sigma(s)$ be a smooth curve with $\sigma(0) = \gamma(a)$ and $\sigma'(0) = J(a)$. Let $W(s) \in T_{\sigma(s)}M$ be the parallel transport of $\gamma'(a) + s J'(a)$ along $\sigma$ from $0$ to $s$. This is smooth in $s$, with $W(0) = \gamma'(a)$ and $D_s W(0) = J'(a)$. Define
+3. Let $J$ be a Jacobi field, and let $\sigma(s)$ be a smooth curve with $\sigma(0) = \gamma(a)$ and $\sigma'(0) = J(a)$. Let $W(s) \in T_{\sigma(s)}M$ be the parallel transport of $\gamma'(a) + s J'(a)$ along $\sigma$ from $0$ to $s$. It is smooth in $s$, with $W(0) = \gamma'(a)$ and $D_s W(0) = J'(a)$. As in @fig:jac-variation, define
 $$ f(s, t) = \gamma_{W(s)}(t - a) . $$ {#eq:jac-family}
 By part 2 of @thm:rgeo-geodesic-flow the pairs $(t, v)$ for which $\gamma_v(t)$ exists form an open set, on which $\gamma_v(t)$ is smooth. The set contains the compact set of all $(t - a, W(0))$ with $a \le t \le b$. So it contains $(t - a, W(s))$ for all $t \in [a, b]$ if $|s|$ is small, and $f$ is defined and smooth there.
 
@@ -56,20 +56,20 @@ By part 1, $\partial_s f(0, \cdot)$ is a Jacobi field. Its value at $a$ is $\sig
 :::
 
 ::: figure fig:jac-variation {fig=g8-jac-variation width=1.0}
-A family of geodesics on the surface $z = \frac{1}{4}(x^2 - y^2)$ that starts on a curve $\sigma$, as in @eq:jac-family. The thick curve is $\gamma$. The arrows are the Jacobi field $J$, the velocity in the direction of $s$, multiplied by $0.4$.
+A family of geodesics on the surface $z = \frac{1}{4}(x^2 - y^2)$ that starts on a curve $\sigma$, as in @eq:jac-family. The thick curve is $\gamma$. The arrows are $J = \partial_s f$, multiplied by $0.4$.
 :::
 
 ## The tangential part
 
 For a Jacobi field $\langle J, \gamma' \rangle'' = \langle J'', \gamma' \rangle = -\langle R_\gamma J, \gamma' \rangle = -\langle J, R_\gamma \gamma' \rangle = 0$. So
 $$ \langle J, \gamma' \rangle = \alpha + \beta t , \qquad \alpha, \beta \in \mathbb{R} . $$ {#eq:jac-tangential}
-For $|\gamma'| = 1$ the field $(\alpha + \beta t)\gamma'$ is itself a Jacobi field, since its second derivative and $R_\gamma \gamma'$ vanish. The rest $J - (\alpha + \beta t) \gamma'$ is a Jacobi field orthogonal to $\gamma'$. The tangential part comes from a shift and a change of the speed, $f(s, t) = \gamma(t + s(\alpha + \beta t))$. Only the orthogonal part sees curvature.
+For $|\gamma'| = 1$ the field $(\alpha + \beta t)\gamma'$ is itself a Jacobi field, since its second derivative and $R_\gamma \gamma'$ vanish. The rest $J - (\alpha + \beta t) \gamma'$ is a Jacobi field orthogonal to $\gamma'$. The tangential part comes from the family $\gamma(t + s(\alpha + \beta t))$, a shift and a change of the speed. Only the orthogonal part sees curvature.
 
 ::: lemma lem:jac-wronskian (A constant for two Jacobi fields)
 If $J$ and $V$ are Jacobi fields along the same geodesic, then $\langle J', V \rangle - \langle J, V' \rangle$ is constant.
 :::
 
-The derivative of this function is $\langle J'', V \rangle - \langle J, V'' \rangle$, and it vanishes because $R_\gamma$ is symmetric. @exr:jac-wronskian asks for the details. For $n = 2$ and fields $J = xE$, $V = yE$ with a parallel unit field $E \perp \gamma'$ it is the Wronski determinant $x'y - xy'$.
+The derivative is $\langle J'', V \rangle - \langle J, V'' \rangle$, and it vanishes because $R_\gamma$ is symmetric (@exr:jac-wronskian). For $n = 2$ and fields $J = xE$, $V = yE$ with a parallel unit field $E \perp \gamma'$ it is the Wronski determinant $x'y - xy'$.
 
 ::: check chk:jac-equation
 1. On the unit sphere let $E$ be parallel along a unit speed geodesic, with $|E| = 1$ and $E \perp \gamma'$. Find the Jacobi field with $J(0) = E(0)$ and $J'(0) = 0$. From which family of great circles does it come?

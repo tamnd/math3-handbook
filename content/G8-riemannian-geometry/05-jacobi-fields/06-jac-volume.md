@@ -2,7 +2,7 @@
 title: Volumes
 ---
 
-Let $n \ge 2$, and let $\gamma \colon [0, b] \to M$ be a geodesic of unit speed from $p$. We take all Jacobi fields that vanish at $p$ at once. They are the columns of the matrix $A$ of @eq:jac-matrix, with
+Let $n \ge 2$, and let $\gamma \colon [0, b] \to M$ be a geodesic of unit speed from $p$. The Jacobi fields that vanish at $p$ and are orthogonal to $\gamma'$ are the columns of the matrix $A$ of @eq:jac-matrix, with
 $$ A'' + R_\gamma A = 0 , \qquad A(0) = 0 , \quad A'(0) = 1 , $$ {#eq:jac-matrix-equation}
 where $R_\gamma$ also stands for its matrix on $\gamma'^\perp$ in the frame $E_1, \dots, E_{n-1}$.
 
@@ -34,7 +34,7 @@ $$ U' = A'' A^{-1} - A' A^{-1} A' A^{-1} = -R_\gamma - U^2 . $$
 As in @prop:jac-taylor, $A = t - \frac{t^3}{6} R_\gamma(0) + O(t^4)$ and $A' = 1 - \frac{t^2}{2} R_\gamma(0) + O(t^3)$. So $U = \frac{1}{t} \big( 1 - \frac{t^2}{2} R_\gamma(0) \big) \big( 1 + \frac{t^2}{6} R_\gamma(0) \big) + O(t^2)$.
 :::
 
-We call @eq:jac-radial the **radial curvature equation**. It is of first order, and it is not linear. The matrix $U$ is the shape of the spheres around $p$. Let $X = \partial_r$ be the unit field along the rays of a normal ball. A vector $J(t)$ tangent to the sphere of radius $t$ comes from a family $f(s, t)$ of rays, and $\nabla_J X = D_s \partial_t f = J' = UJ$. So $U = -S_X$ in the notation of @def:rcur-second-form. In $\mathbb{R}^n$ it is $\frac{1}{t}$, the curvature of the sphere of radius $t$.
+We call @eq:jac-radial the **radial curvature equation**. The matrix $U$ is the shape of the spheres around $p$. Let $X = \partial_r$ be the unit field along the rays of a normal ball. A vector $J(t)$ tangent to the sphere of radius $t$ comes from a family $f(s, t)$ of rays, and $\nabla_J X = D_s \partial_t f = J' = UJ$. So $U = -S_X$ in the notation of @def:rcur-second-form. In $\mathbb{R}^n$ it is $\frac{1}{t}$, the curvature of the sphere of radius $t$.
 
 ## An inequality with the Ricci curvature
 
@@ -53,7 +53,7 @@ with equality exactly if all $\mu_a$ are equal. Let $\varphi = \theta^{1/(n-1)}$
 $$ \varphi'' = \frac{\varphi}{n-1} \Big( h' + \frac{h^2}{n-1} \Big) \le \frac{\varphi}{n-1} \big( h' + \operatorname{tr} U^2 \big) = -\frac{\operatorname{Ric}(\gamma', \gamma')}{n-1} \, \varphi . $$
 :::
 
-In spaces of constant curvature $\varphi = \mathrm{sn}_k$ and there is equality. If $\operatorname{Ric} \ge 0$, then $\varphi$ is concave up to the first conjugate point. For $\mathbb{H}^n$ this fails, since $\sinh$ is convex. After the first conjugate point the statement can lose its meaning, because $\theta$ can be negative.
+In spaces of constant curvature $\varphi = \mathrm{sn}_k$ and there is equality. If $\operatorname{Ric} \ge 0$, then $\varphi$ is concave up to the first conjugate point. For $\mathbb{H}^n$ this fails, since $\sinh$ is convex. After the first conjugate point $\theta$ can be negative.
 
 ::: example ex:jac-product-density (Rays in $S^2 \times \mathbb{R}$)
 Let $\gamma' = s \, e + c \, \partial_z$ with a unit vector $e$ tangent to $S^2$, $s > 0$ and $s^2 + c^2 = 1$. Let $E_1 \perp e$ be tangent to $S^2$, and $E_2 = c \, e - s \, \partial_z$. By @eq:rcur-product $R_\gamma E_1 = s^2 E_1$ and $R_\gamma E_2 = 0$. So the Jacobi fields are $\frac{\sin st}{s} E_1$ and $t E_2$, and

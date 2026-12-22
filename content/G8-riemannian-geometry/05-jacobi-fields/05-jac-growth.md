@@ -15,7 +15,7 @@ $$ |J(t)|^2 = t^2 - \tfrac{2}{6} \, t^4 \langle R_\gamma w, w \rangle + O(t^5) .
 Here $\langle R_\gamma w, w \rangle = \langle R(w, v)v, w \rangle = K$. The second formula is the square root.
 :::
 
-So $K(v, w)$ is the first term by which two geodesics in the plane of $v, w$ spread differently from lines. Integrated over a circle this is @eq:rcur-circle again.
+So $K(v, w)$ is the first term by which two geodesics in the plane of $v, w$ spread differently from lines. @fig:jac-growth compares this with the exact functions. Integrated over a circle this is @eq:rcur-circle again.
 
 ::: figure fig:jac-growth {fig=g8-jac-growth width=1.0}
 (a) The length $|J| = \mathrm{sn}_k(t)$ for the constant curvatures $k = -1, -\frac{1}{2}, 0, \frac{1}{2}, 1$, from the highest curve to the lowest. (b) The number $6(t - |J|)/t^3$ for the same curves. For $t \to 0$ it has the limit $k$, as @eq:jac-taylor says.
@@ -38,13 +38,13 @@ $$ |J|'' = \frac{|J'|^2 - \langle R_\gamma J, J \rangle}{|J|} - \frac{\langle J,
 by the inequality of Cauchy and Schwarz. So $|J|$ is convex. A convex function lies above its tangent at $0$. Since $|J|(0) = 0$ and $|J|/t \to |w|$ for $t \to 0$, this is @eq:jac-growth.
 :::
 
-In words: if $K \le 0$, then $\exp_p$ never shortens a vector. With $v \in \mathcal{E}_p$ and $J(1) = d(\exp_p)_v(w)$ the inequality is
+So if $K \le 0$, then $\exp_p$ never shortens a vector. With $v \in \mathcal{E}_p$ and $J(1) = d(\exp_p)_v(w)$ the inequality is
 $$ | d(\exp_p)_v(w) | \ge |w| . $$ {#eq:jac-expanding}
-A later chapter builds on this: on a complete manifold with $K \le 0$ the map $\exp_p$ is a covering.
+Chapter 8 deduces from this that $\exp_p$ is a covering if $M$ is complete with $K \le 0$.
 
 *The hypothesis is sharp.* In $\mathbb{R}^n$ there is equality for all $t$. On a sphere of any large radius $a$ the curvature $\frac{1}{a^2}$ is as small as you like, but $|J| = a \sin\frac{t}{a} < t$, and at $a\pi$ there is a conjugate point. If there is equality in @eq:jac-growth at $t = b$, then the convex function $|J|$ is $t|w|$ on $[0, b]$. By @eq:jac-convex $\langle R_\gamma J, J \rangle = 0$ there. But the curvature may be negative as near to $\gamma$ as you like (@exr:jac-linear-growth).
 
-The proposition compares $M$ with the flat space. With another constant $k$ in the place of $0$ there are similar bounds by $\mathrm{sn}_k$, from above and from below. They are the subject of the chapter on comparison.
+With another constant $k$ in the place of $0$ there are similar bounds by $\mathrm{sn}_k$, from above and from below (Chapter 9).
 
 ::: check chk:jac-growth
 1. Estimate the distance at $t = \frac{1}{2}$ of two unit speed geodesics with the angle $0.01$ if $K = 4$ at the start.

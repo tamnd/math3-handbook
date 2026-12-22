@@ -2,7 +2,7 @@
 title: When curvature determines the metric
 ---
 
-Minding's theorem says that two surfaces with the same constant curvature are locally isometric (@thm:ccs-minding). What is the right statement for a curvature that is not constant, and in dimension $n$? The Jacobi fields along the rays from $p$ give the metric near $p$ by @eq:jac-polar. The equation of these fields contains only $R$. So we expect that $R$ determines the metric, if we know $R$ in parallel frames along the rays.
+Minding's theorem says that two surfaces with the same constant curvature are locally isometric (@thm:ccs-minding). What is the right statement for a curvature that is not constant, and in dimension $n$? The Jacobi fields along the rays from $p$ give the metric near $p$ by @eq:jac-polar. Their equation contains only $R$. So $R$ in parallel frames along the rays should determine the metric. **Cartan's theorem on local isometries** makes this precise.
 
 Let $M$ and $\bar{M}$ be Riemannian manifolds of the same dimension with the curvature tensors $R$ and $\bar{R}$. Let $p \in M$ and $\bar{p} \in \bar{M}$, and let $L \colon T_pM \to T_{\bar{p}}\bar{M}$ be a linear isometry. Choose $\rho > 0$ so small that $\exp_p$ and $\exp_{\bar{p}}$ map the balls of radius $\rho$ around $0$ diffeomorphically onto the normal balls $B_\rho(p)$ and $B_\rho(\bar{p})$. Then
 $$ \varphi = \exp_{\bar{p}} \circ \, L \circ (\exp_p)^{-1} \colon B_\rho(p) \to B_\rho(\bar{p}) $$ {#eq:jac-cartan-map}
@@ -40,14 +40,14 @@ Let $M$ and $\bar{M}$ have the same dimension and the same constant curvature $k
 By @eq:rcur-constant $R(X, Y)Z = k(\langle Y, Z \rangle X - \langle X, Z \rangle Y)$, and the same formula holds for $\bar{R}$. A linear isometry $I_q$ keeps inner products, so @eq:jac-cartan holds. By @thm:jac-cartan the map @eq:jac-cartan-map is an isometry with $d\varphi_p = L$. It is the only one by @thm:rgeo-isometry-rigidity, since a ball is connected.
 :::
 
-So a manifold of constant curvature $1$, $0$ or $-1$ is locally isometric to $S^n$, $\mathbb{R}^n$ or $\mathbb{H}^n$. For $k = 0$ this is @thm:rcur-flat, and for $n = 2$ it is @thm:ccs-minding. With $M = \bar{M}$ it says that near two points $M$ has the same geometry in all directions. A later chapter finds all complete manifolds of this kind.
+So a manifold of constant curvature $1$, $0$ or $-1$ is locally isometric to $S^n$, $\mathbb{R}^n$ or $\mathbb{H}^n$. For $k = 0$ this is @thm:rcur-flat, and for $n = 2$ it is @thm:ccs-minding. Chapter 10 finds all complete manifolds of this kind.
 
 ::: example ex:jac-cartan-product (Which $L$ are allowed?)
 Let $M = \bar{M} = S^2 \times \mathbb{R}$ and $p = \bar{p}$. The covariant derivative of $R$ is $0$, since the tensor is a sum of the tensors of the factors, and both have constant curvature. So parallel transport carries $R$ at $p$ to $R$ at $q$, and @eq:jac-cartan holds for all $q$ as soon as it holds at $p$. The vectors $X \in T_pM$ with $R(X, \cdot) = 0$ are the multiples of $\partial_z$. So a linear isometry $L$ with @eq:jac-cartan at $p$ satisfies $L\partial_z = \pm\partial_z$, and each such $L$ is allowed. Each other $L$, for example a rotation that moves $\partial_z$, gives a map $\varphi$ that is not an isometry.
 :::
 
 ::: pitfall pit:jac-cartan (Equal numbers are not enough)
-A diffeomorphism $\varphi \colon M \to \bar{M}$ with $K(\varphi(q)) = \bar{K}$ at corresponding points need not be an isometry. In the plane each diffeomorphism has this property. The theorem speaks about one special map, the map of @eq:jac-cartan-map.
+A diffeomorphism $\varphi$ of surfaces with $\bar{K}(\varphi(q)) = K(q)$ for all $q$ need not be an isometry. In the plane each diffeomorphism has this property. The theorem speaks about one special map, the map of @eq:jac-cartan-map.
 :::
 
 ::: check chk:jac-cartan

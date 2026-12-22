@@ -165,7 +165,10 @@ func TestCusps(t *testing.T) {
 	for _, c := range []struct {
 		e    Ellipsoid
 		p, q float64
-	}{{Ellipsoid{1, 1.2, 1.5}, 1.1, 0.5}, {Ellipsoid{1, 1.2, 1.5}, 0.4, 2}, {Ellipsoid{2, 1.5, 1}, 1.2, 0.2}, {Ellipsoid{1, 1.1, 3}, 0.9, 0.7}} {
+	}{{Ellipsoid{1, 1.2, 1.5}, 1.1, 0.5}, {Ellipsoid{1, 1.2, 1.5}, 0.4, 2}, {Ellipsoid{2, 1.5, 1}, 1.2, 0.2}, {Ellipsoid{1, 1.1, 3}, 0.9, 0.7},
+		// the ends of the three axes, and two points near the umbilic point below, which has p = 0.6351 and q = 0
+		{Ellipsoid{1, 1.2, 1.5}, math.Pi / 2, 0}, {Ellipsoid{1, 1.2, 1.5}, math.Pi / 2, math.Pi / 2}, {Ellipsoid{1, 1.2, 1.5}, 0, 0},
+		{Ellipsoid{1, 1.2, 1.5}, 0.7, 0}, {Ellipsoid{1, 1.2, 1.5}, 0.64, 0.01}} {
 		x := c.e.Point(c.p, c.q)
 		rho := c.e.Lengths(x, 180, 0.02)
 		lo, hi := bounds(rho)

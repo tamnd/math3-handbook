@@ -3,7 +3,7 @@ title: Conjugate points
 ---
 
 ::: definition def:jac-conjugate (Conjugate point)
-Let $\gamma \colon [0, b] \to M$ be a geodesic that is not constant, and let $p = \gamma(0)$ and $0 < t_0 \le b$. The point $\gamma(t_0)$ is a **conjugate point along a geodesic** $\gamma$, conjugate to $p$, if there is a Jacobi field $J \ne 0$ along $\gamma$ with $J(0) = 0$ and $J(t_0) = 0$. The dimension of the space of these fields is its multiplicity. The **conjugate locus** of $p$ is the set of the first conjugate points on all geodesics from $p$.
+Let $\gamma \colon [0, b] \to M$ be a geodesic that is not constant, and let $p = \gamma(0)$ and $0 < t_0 \le b$. The point $\gamma(t_0)$ is a **conjugate point along a geodesic**, conjugate to $p$ along $\gamma$, if there is a Jacobi field $J \ne 0$ along $\gamma$ with $J(0) = 0$ and $J(t_0) = 0$. The dimension of the space of these fields is its multiplicity. The **conjugate locus** of $p$ is the set of the first conjugate points on all geodesics from $p$.
 :::
 
 *The multiplicity is at most $n - 1$.* The Jacobi fields with $J(0) = 0$ form a space of dimension $n$, by the choice of $J'(0)$. The field $t\gamma'(t)$ belongs to it and vanishes only at $0$. So the fields that also vanish at $t_0$ form a proper subspace. By @exr:jac-two-zeros they are orthogonal to $\gamma'$.
@@ -36,18 +36,18 @@ $$ \det A(t) = (t - t_0)^m h(t) , \qquad \lim_{t \to t_0} h(t) \ne 0 , $$ {#eq:j
 and $\det A$ has no other zero near $t_0$. Near $0$ we have $A(t) = t(1 + O(t))$, so there is no zero for small $t > 0$. The zeros of $\det A$ in the compact interval $[0, b]$ have no limit point, so there are finitely many.
 :::
 
-The identity @eq:jac-lagrange is needed. A curve of matrices $A(t)$ with a given kernel can be singular for all $t$, but the symmetry of $R$ excludes this.
+So the symmetry of $R$ is needed: in general a smooth curve of matrices can be singular for all $t$.
 
 ## Conjugate points and shortest curves
 
-Chapter 3 showed that short geodesics are shortest, and a later chapter of this volume proves that a geodesic is not shortest after its first conjugate point. The converse is false: a geodesic can stop being shortest where no conjugate point is.
+Chapter 3 showed that short geodesics are shortest. Chapter 7 will prove that a geodesic is not shortest after its first conjugate point. But a geodesic can also stop being shortest where no conjugate point is.
 
 ::: example ex:jac-cylinder (The cylinder)
-The cylinder $S^1 \times \mathbb{R}$ is flat, so its Jacobi fields are $(a + bt)E$ and $(\alpha + \beta t)\gamma'$ with parallel $E$. There are no conjugate points. Let $\gamma$ go around the cylinder with the angle $\alpha$ to the circles, where $|\alpha| < \frac{\pi}{2}$. After half a turn, at the length $\pi/\cos\alpha$, it meets the geodesic with the angle $\alpha$ that goes around the other way (@fig:jac-cylinder). Both have the same length. After this point $\gamma$ is not shortest: follow the other geodesic to the meeting point and then $\gamma$. This path has a corner, so by @cor:rgeo-perpendicular a shorter one exists.
+The cylinder $S^1 \times \mathbb{R}$ is flat. So its Jacobi fields are linear in a parallel frame, and there are no conjugate points. Let $\gamma$ go around the cylinder with the angle $\alpha$ to the circles, where $|\alpha| < \frac{\pi}{2}$. After half a turn, at the length $\pi/\cos\alpha$, it meets the geodesic with the angle $\alpha$ that goes around the other way (@fig:jac-cylinder). Both have the same length. After this point $\gamma$ is not shortest: follow the other geodesic to the meeting point and then $\gamma$. This path has a corner, so by part 2 of @cor:rgeo-shortest-is-geodesic a shorter one exists.
 :::
 
 ::: figure fig:jac-cylinder {fig=g8-jac-cylinder width=0.8}
-Two shortest curves from $p$ to $q$ on the cylinder of radius $1$. The point $q$ is on the opposite line, $1.6$ higher. Each curve has the length $\sqrt{\pi^2 + 1.6^2} = 3.526$. A third geodesic with a slightly different start does not come back to them, so $q$ is not conjugate to $p$.
+Two shortest curves from $p$ to $q$ on the cylinder of radius $1$. The point $q$ is on the opposite line, $1.6$ higher. Each curve has the length $\sqrt{\pi^2 + 1.6^2} = 3.526$. The geodesics close to one of them do not come together at $q$, so $q$ is not conjugate to $p$.
 :::
 
 ::: example ex:jac-spheroid (The equator of a spheroid)
@@ -64,7 +64,7 @@ So the conjugate locus touches each geodesic $\gamma_\alpha$: it is the envelope
 Geodesics from a point of the ellipsoid with the half axes $1$, $1.2$ and $1.5$, seen from the opposite side. (a) Each geodesic is drawn up to its first conjugate point. The thick curve is the conjugate locus, with four cusps. (b) The length $\rho(\alpha)$ up to the conjugate point. It has two maxima and two minima.
 :::
 
-On an ellipsoid with three different axes the conjugate locus of each point that is not umbilic has exactly four cusps. Itoh and Kiyohara proved this in [@itohkiyohara2004], and call it Jacobi's last geometric statement [@itohkiyohara2021]. @exr:jac-four-cusps tests it.
+On an ellipsoid with three different axes the conjugate locus of each point that is not umbilic has exactly four cusps, as in @fig:jac-conjugate. Itoh and Kiyohara proved this [@itohkiyohara2004]. @exr:jac-four-cusps tests it.
 
 ::: check chk:jac-conjugate
 1. Find the conjugate points of $p$ along a great circle of $S^n$ of length $5\pi$, with multiplicities.

@@ -5230,6 +5230,8 @@ symbols:
         meaning: the constant of uniform convexity of the Hamiltonian H
       - scope: P4/12-continuous-martingales
         meaning: the parameter of the exponential martingale
+      - scope: G8/05-jacobi-fields
+        meaning: the volume density det A in geodesic polar coordinates
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -8707,6 +8709,8 @@ symbols:
         meaning: the number of arrivals during one service
       - scope: C8/11-perturbation-kam
         meaning: the momentum of the slow angle at a resonance
+      - scope: G8/05-jacobi-fields
+        meaning: a Jacobi field along a geodesic
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -11916,6 +11920,15 @@ symbols:
   - latex: '\vec{H}'
     meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
     concept: mean-curvature-vector
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 5
+  - latex: 'R_\gamma'
+    meaning: the symmetric map X -> R(X, \gamma')\gamma' along a geodesic \gamma
+    concept: jacobi-field
+    volume: G8
+  - latex: 'A''A^{-1}'
+    meaning: the matrix U of the radial curvature equation, from the matrix A of the Jacobi fields that vanish at a point
+    concept: radial-curvature-equation
     volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'

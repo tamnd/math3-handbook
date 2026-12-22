@@ -12,7 +12,7 @@ Let $X$ be a Killing field on $M$ and $\gamma \colon I \to M$ a geodesic. Then $
 Let $[a, b] \subseteq I$, and let $\psi_s$ be the flow of $X$. Its domain is open (@thm:vff-fundamental-flows) and contains the compact set $\{0\} \times \gamma([a, b])$. So $f(s, t) = \psi_s(\gamma(t))$ is defined and smooth for $t \in [a, b]$ and small $|s|$. The maps $\psi_s$ are local isometries, since $\mathcal{L}_X g = 0$. So each curve $t \mapsto f(s, t)$ is a geodesic. By @thm:jac-equation $\partial_s f(0, t) = X_{\gamma(t)}$ is a Jacobi field on $[a, b]$. Its derivative is $\nabla_{\gamma'} X$ by @thm:lcc-along-curve.
 :::
 
-So symmetry solves the differential equation. If you know enough isometries, then you find all Jacobi fields without any curvature.
+So with enough isometries you find all Jacobi fields without any curvature.
 
 ::: example ex:jac-cpn (Conjugate points in $\mathbb{C}P^n$)
 Take the metric of @def:rmet-fubini-study, with $K$ from $1$ to $4$. Let $\pi \colon S^{2n+1} \to \mathbb{C}P^n$ be the projection and
@@ -27,7 +27,7 @@ The last bracket is a unit vector. So this Jacobi field has the length $|\sin t 
 
 *These are all.* Both kinds vanish at $t = 0$. Their derivatives there are $iw$ and $u$. The horizontal space at $z$ has the real dimension $2n$, and the vectors orthogonal to $w$ in it are spanned by $iw$ and the $u$. So we have a basis of the $2n - 1$ dimensional space of all Jacobi fields with $J(0) = 0$ and $J \perp \gamma'$. For $J'(0) = a \, iw + b \, u$ with $|u| = 1$
 $$ |J(t)|^2 = \tfrac{1}{4} a^2 \sin^2 2t + b^2 \sin^2 t , \qquad \theta(t) = \tfrac{1}{2} \sin 2t \, \sin^{2n-2} t = \sin^{2n-1} t \cos t . $$ {#eq:jac-cpn}
-A field with $b \ne 0$ vanishes only at multiples of $\pi$. So the conjugate points for $0 < t \le \pi$ are $\gamma(\frac{\pi}{2}) = [w]$ with multiplicity $1$ and $\gamma(\pi) = [z]$ with multiplicity $2n - 1$. For $\mathbb{C}P^2$ there is one direction with $\frac{1}{2} \sin 2t$ and there are two with $\sin t$.
+These are the two factors of @fig:jac-cpn. A field with $b \ne 0$ vanishes only at multiples of $\pi$. So the conjugate points for $0 < t \le \pi$ are $\gamma(\frac{\pi}{2}) = [w]$ with multiplicity $1$ and $\gamma(\pi) = [z]$ with multiplicity $2n - 1$. In $\mathbb{C}P^2$ one direction has $\frac{1}{2} \sin 2t$ and two have $\sin t$.
 
 This agrees with @cor:rcur-cpn: $K = 4$ for the plane of $w, iw$, and $\mathrm{sn}_4(t) = \frac{1}{2} \sin 2t$, while $K = 1$ for the planes of $w, u$. For $n = 1$ there is no $u$, and both conjugate points have multiplicity $1$. This is the sphere of radius $\frac{1}{2}$.
 :::
@@ -36,7 +36,7 @@ This agrees with @cor:rcur-cpn: $K = 4$ for the plane of $w, iw$, and $\mathrm{s
 Spheres of radius $r$ in $\mathbb{C}P^2$. (a) The factors by which the map $\xi \mapsto \exp_p(r\xi)$ stretches the direction $iw$ of the phase, $\frac{1}{2} |\sin 2r|$, and the directions $u$, $\sin r$. (b) The image of a small circle in the plane of $u$ (across) and $iw$ (up), for $r = \frac{\pi}{8}, \frac{\pi}{4}, \frac{3\pi}{8}, \frac{\pi}{2}$. At $\frac{\pi}{2}$ it is a segment.
 :::
 
-At $r = \frac{\pi}{2}$ the sphere has shrunk along the circles of the phase to the set of all $[w]$ with $w \perp z$, a $\mathbb{C}P^{n-1}$. This is the conjugate locus of $[z]$. It has dimension $2n - 2$, not $2n - 1$ as an envelope of hypersurfaces would suggest.
+At $r = \frac{\pi}{2}$ the sphere has shrunk along the circles of the phase to the set of all $[w]$ with $w \perp z$, a $\mathbb{C}P^{n-1}$. This is the conjugate locus of $[z]$.
 
 ## Focal points
 
@@ -74,7 +74,7 @@ For the circle of radius $r$ in the plane and the inner normal $\nu = -x/r$ we h
 The normals of the ellipse with the half axes $2$ and $1.4$, drawn on the inner side up to the focal point. The focal points form the thick curve, the evolute of the ellipse. It has four cusps, which belong to the four vertices.
 :::
 
-For a plane curve the focal points form its evolute (@prop:scv-evolute-centres), which is the envelope of the normals. The formula @eq:jac-envelope has an analogue here: with $\rho = \frac{1}{\kappa}$ the evolute has the velocity $\rho' \nu$ and cusps where $\rho'$ changes its sign.
+For a plane curve the focal points form its evolute (@prop:scv-evolute-centres), the envelope of the normals (@fig:jac-focal). As in @eq:jac-envelope, with $\rho = \frac{1}{\kappa}$ the evolute has the velocity $\rho' \nu$, and cusps where $\rho'$ changes its sign.
 
 ::: check chk:jac-killing
 1. Which Jacobi field along the equator of $S^2$ comes from the rotation about the axis through the poles? Which one comes from a rotation about a point of the equator?
