@@ -1,7 +1,7 @@
 ---
 title: "Máy vectơ hỗ trợ"
 source: content/C5-data-analysis/11-kernel-methods/05-krn-svm.md
-source_hash: "8caeebd7"
+source_hash: "17913e06"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một bộ phân loại $g = f + \beta$ dự đoán nhãn của $x$ bằng dấu
 
 ::: definition def:krn-hinge (Hàm mất mát bản lề)
 **Hàm mất mát bản lề** của một lề $m \in \mathbb{R}$ là $\max(0, 1 - m)$.
+:::
+
+::: lean def:krn-hinge
 :::
 
 Hàm mất mát bản lề nằm trên hàm mất mát 0-1, hàm bằng 1 khi $m \le 0$ và bằng 0 khi $m > 0$, nên tổng các hàm mất mát bản lề chặn trên số lỗi huấn luyện. @fig:krn-hinge so sánh nó với hai hàm mất mát lồi khác được dùng thay cho hàm mất mát 0-1.
@@ -32,6 +35,9 @@ Trong RKHS của hạch tuyến tính, chuẩn của $\langle w, \cdot \rangle$ 
 Cho $k$ là một hạch xác định dương trên $\mathcal{X}$ với RKHS $\mathcal{H}$, cho $(x_i, y_i)$, $i = 1, \dots, n$, là các điểm có nhãn với $y_i \in \{-1, +1\}$, và cho $C > 0$. **Máy vectơ hỗ trợ lề mềm** cực tiểu hóa
 $$ \frac12 \lVert f \rVert_{\mathcal{H}}^2 + C \sum_{i = 1}^n \max\big(0, \, 1 - y_i (f(x_i) + \beta)\big) $$ {#eq:krn-soft-svm}
 trên $f \in \mathcal{H}$ và $\beta \in \mathbb{R}$, và nó phân loại $x$ theo dấu của $f(x) + \beta$.
+:::
+
+::: lean def:krn-soft-svm
 :::
 
 ::: theorem thm:krn-svm-dual (Bài toán đối ngẫu hạch)
@@ -54,6 +60,9 @@ $$ f^*(x) + \beta^* = \sum_{i = 1}^n \lambda^*_i y_i \, k(x, x_i) + \beta^* . $$
 *Đối ngẫu.* Cùng điểm đó thỏa các bất đẳng thức chặt $y_i (\langle w, a_i \rangle + \beta) = 0 > 1 - \xi_i = -1$ và $\xi_i > 0$, nên nó thỏa điều kiện Slater. Theo @thm:ldual-strong-duality, bài toán đối ngẫu có một điểm cực đại và có cùng giá trị. Bài toán đối ngẫu của bài toán lề mềm là @eq:ldual-svm-dual với hộp, và $\lVert \sum_i \lambda_i y_i a_i \rVert^2 = \sum_{i, l} \lambda_i \lambda_l y_i y_l K_{il}$ biến nó thành @eq:krn-svm-dual. Với một điểm cực đại $\lambda^*$, điểm cực tiểu $(w^*, \beta^*, \xi^*)$ cực tiểu hóa hàm Lagrange tại $\lambda^*$ (@thm:kkt-convex-slater). Hàm Lagrange bằng $\frac12 \lVert w \rVert^2 - \sum_i \lambda^*_i y_i \langle w, a_i \rangle$ cộng các số hạng không chứa $w$, nên $w^* = \sum_i \lambda^*_i y_i a_i$. Khi đó $f^*(x) = \sum_i \lambda^*_i y_i k(x, x_i)$, đó chính là khẳng định.
 :::
 
+::: lean thm:krn-svm-dual
+:::
+
 Hàm quyết định cần $k(x, x_i)$ cho các điểm có $\lambda^*_i > 0$, tức là [[support-vector|các vectơ hỗ trợ]]. Điều kiện bù của C4 cho biết đó là những điểm nào.
 
 ::: proposition prop:krn-support-vectors (Các vectơ hỗ trợ và điều kiện KKT)
@@ -64,6 +73,9 @@ Vậy một điểm có $m_i > 1$ thì có $\lambda^*_i = 0$, một điểm có 
 
 ::: proof
 Cho $\eta_i \ge 0$ là nhân tử của $\xi_i \ge 0$. Như trong C4, điều kiện dừng theo $\xi_i$ cho $\lambda^*_i + \eta^*_i = C$, và theo @thm:kkt-convex-slater, điều kiện bù cho $\lambda^*_i (1 - \xi^*_i - m_i) = 0$ và $\eta^*_i \xi^*_i = 0$. Nếu $\lambda^*_i < C$ thì $\eta^*_i > 0$, nên $\xi^*_i = 0$ và tính chấp nhận được cho $m_i \ge 1$. Nếu $\lambda^*_i > 0$ thì $m_i = 1 - \xi^*_i \le 1$. Cả hai đều đúng khi $0 < \lambda^*_i < C$, nên $m_i = 1$, và khi đó $f^*(x_i) + \beta^* = y_i$ vì $y_i^2 = 1$.
+:::
+
+::: lean prop:krn-support-vectors
 :::
 
 ## Tối ưu cực tiểu tuần tự

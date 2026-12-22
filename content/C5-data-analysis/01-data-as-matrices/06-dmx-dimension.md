@@ -14,6 +14,9 @@ $$ V_d = \frac{\pi^{d/2}}{\Gamma(d/2 + 1)} , $$
 with the [[gamma-function|gamma function]] $\Gamma$. The fraction $V_d / 2^d$ of the cube $[-1, 1]^d$ inside the ball decreases to 0 as $d \to \infty$, and $V_d \to 0$ as well.
 :::
 
+::: lean prop:dmx-ball-volume
+:::
+
 @exr:dmx-ball-volume proves the formula by induction on $d$ and the limits by Stirling's formula. The fractions are 0.785 in the plane, 0.524 in space, 0.164 for $d = 5$, 0.0025 for $d = 10$ and $2.5 \times 10^{-8}$ for $d = 20$. A point drawn uniformly from the cube in $\mathbb{R}^{20}$ almost never lands in the ball. It lies near the boundary and toward a corner, and a corner is at distance $\sqrt{d}$ from the centre while the faces are at distance 1.
 
 ## Distances concentrate

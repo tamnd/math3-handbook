@@ -1,0 +1,12 @@
+key: varshamov1957
+type: article
+authors: [R. R. Varshamov]
+title: Estimate of the number of signals in error correcting codes
+journal: Doklady Akademii Nauk SSSR
+volume: 117
+number: 5
+year: 1957
+pages: 739-741
+url: https://www.mathnet.ru/eng/dan22571
+open: false
+note: In Russian. The source of the bound for linear codes that chooses the columns of a check matrix one after the other, the Varshamov part of the Gilbert-Varshamov bound.

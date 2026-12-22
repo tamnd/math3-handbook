@@ -15,10 +15,16 @@ Let $(x_1, y_1), \dots, (x_n, y_n)$ be the training data, and let $\hat f$ be th
 $$ \overline{\operatorname{err}} = \frac{1}{n} \sum_{i=1}^n \big(y_i - \hat f(x_i)\big)^2 . $$
 :::
 
+::: lean def:msel-training-error
+:::
+
 ::: definition def:msel-test-error (Test error)
 Let the pairs $(x_i, y_i)$ be independent draws of a random pair $(X, Y)$, and let $(X^0, Y^0)$ be a new draw, independent of them. The **test error** of the fitted function is
 $$ \operatorname{Err}_{\mathcal T} = E\big[(Y^0 - \hat f(X^0))^2 \mid \mathcal T\big] , $$ {#eq:msel-test-error}
 where $\mathcal T$ is the training data. Its mean over the training sets is the expected test error $\operatorname{Err} = E\,\operatorname{Err}_{\mathcal T}$. The test error is also called the generalization error.
+:::
+
+::: lean def:msel-test-error
 :::
 
 A test set of $m$ new pairs estimates $\operatorname{Err}_{\mathcal T}$ by the mean squared error $\frac{1}{m}\sum_k (y^0_k - \hat f(x^0_k))^2$. For a classifier the loss is $0$ for a right label and $1$ for a wrong one. Then the test error is the misclassification rate on new data, and the count of errors on a test set of $m$ pairs estimates $m$ times it. Chapter 5 calls that count the test errors (@sec:clf-opening).

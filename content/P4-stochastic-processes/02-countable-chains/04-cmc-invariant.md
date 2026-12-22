@@ -34,7 +34,7 @@ Let $\lambda$ be an invariant measure, and first let $\lambda(x) = 1$. Split the
 $$ \lambda(y) = \sum_{k=1}^{n} \mathbb{P}_x(X_k = y, \ k \le \tau) + \sum_{z_1, \ldots, z_n \ne x} \lambda(z_n) P(z_n, z_{n-1}) \cdots P(z_1, y) \ge \sum_{k=1}^{n} \mathbb{P}_x(X_k = y, \ k \le \tau) , $$
 since the $k$-th term of the first sum is the sum of $P(x, z_{k-1}) P(z_{k-1}, z_{k-2}) \cdots P(z_1, y)$ over $z_1, \ldots, z_{k-1} \ne x$. Let $n \to \infty$. By the first part of the proof the right side tends to $\mu_x(y)$, so $\lambda \ge \mu_x$. Now $\nu = \lambda - \mu_x$ takes values in $[0, \infty)$, satisfies $\nu P = \nu$, and $\nu(x) = 0$. For each $z$ choose $m$ with $P^m(z, x) > 0$. Then $0 = \nu(x) = (\nu P^m)(x) \ge \nu(z) P^m(z, x)$, so $\nu(z) = 0$. So $\lambda = \mu_x$.
 
-The same argument with $\nu = \lambda$ shows that $\lambda(x) = 0$ forces $\lambda = 0$, which is not a measure. So $\lambda(x) > 0$, and the case $\lambda(x) = 1$ applied to $\lambda / \lambda(x)$ gives $\lambda = \lambda(x) \mu_x$.
+The same argument with $\nu = \lambda$ shows that $\lambda(x) = 0$ forces $\lambda = 0$, which is not an invariant measure. So $\lambda(x) > 0$, and the case $\lambda(x) = 1$ applied to $\lambda / \lambda(x)$ gives $\lambda = \lambda(x) \mu_x$.
 :::
 
 So an irreducible recurrent chain has one invariant measure up to a positive factor. The choice of $x$ changes only the factor: $\mu_y = \mu_x / \mu_x(y)$. The listing estimates $\mu_x$ by running excursions and counting the visits.
