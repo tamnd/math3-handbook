@@ -10661,7 +10661,7 @@
 - id: courant-nodal-theorem
   term:
     en: Courant's nodal domain theorem
-    vi: định lý miền nút Courant
+    vi: định lý Courant về miền nút
   home: N11/08-eigenvalue-problems/05-eei-nodal
   prerequisites: [nodal-domain, dirichlet-eigenvalue]
   mathlib: none
@@ -10737,7 +10737,7 @@
 - id: oscillation-decay
   term:
     en: decay of oscillation
-    vi: sự giảm dao động
+    vi: sự giảm dao độ
   forms:
     en: [oscillation decay]
     vi: [dao động giảm]
@@ -10777,20 +10777,20 @@
 - id: periodic-homogenization
   term:
     en: periodic homogenization
-    vi: đồng nhất hóa tuần hoàn
+    vi: thuần nhất hóa tuần hoàn
   forms:
     en: [homogenization of periodic coefficients]
-    vi: [đồng nhất hóa hệ số tuần hoàn]
+    vi: [thuần nhất hóa hệ số tuần hoàn]
   home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
   prerequisites: [weak-solution-elliptic, weak-convergence-normed]
   mathlib: none
 - id: homogenized-coefficient
   term:
     en: homogenized coefficient
-    vi: hệ số đồng nhất hóa
+    vi: hệ số thuần nhất hóa
   forms:
     en: [homogenized coefficients, homogenized matrix]
-    vi: [các hệ số đồng nhất hóa, ma trận đồng nhất hóa]
+    vi: [các hệ số thuần nhất hóa, ma trận thuần nhất hóa]
   home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
   prerequisites: [periodic-homogenization]
   mathlib: none
@@ -10832,10 +10832,10 @@
 - id: fully-nonlinear-elliptic-equation
   term:
     en: fully nonlinear elliptic equation
-    vi: phương trình elliptic phi tuyến hoàn toàn
+    vi: phương trình eliptic phi tuyến hoàn toàn
   forms:
     en: [fully nonlinear elliptic equations]
-    vi: [các phương trình elliptic phi tuyến hoàn toàn]
+    vi: [các phương trình eliptic phi tuyến hoàn toàn]
   home: N11/10-krylov-safonov/07-eks-nonlinear
   prerequisites: [nondivergence-form-operator, uniformly-elliptic-operator]
   mathlib: none
@@ -10901,10 +10901,10 @@
 - id: elliptic-system
   term:
     en: elliptic system
-    vi: hệ elliptic
+    vi: hệ eliptic
   forms:
     en: [elliptic systems]
-    vi: [các hệ elliptic]
+    vi: [các hệ eliptic]
   home: N11/12-elliptic-systems/01-esy-opening
   prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
   mathlib: none
