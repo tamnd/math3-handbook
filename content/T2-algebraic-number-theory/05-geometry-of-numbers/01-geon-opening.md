@@ -31,5 +31,5 @@ The result is @thm:geon-small-element, a bound like @eq:geon-opening-bound for e
 ::: check chk:geon-opening
 1. The ideal $(3, 1 + \sqrt{-5})$ of $\mathbb{Z}[\sqrt{-5}]$ has norm $3$. Find an element of smallest norm in it that is not $0$.
 2. In $\mathbb{Z}[i]$ the cells of an ideal $\mathfrak{a}$ have the area $\operatorname{N}\mathfrak{a}$. What does the argument with the discs say about $\mathfrak{a}$?
-3. Why does the argument need that $\mathfrak{a}$ is a group? Give a set of points in the plane, one for each unit square, in which no two points are at a distance less than $\frac12$ and no difference of two points is in the set.
+3. Why does the argument need that $\mathfrak{a}$ is a group? Give a set of points in the plane, one for each unit square, that contains no difference of two of its points.
 :::

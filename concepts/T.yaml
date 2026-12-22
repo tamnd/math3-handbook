@@ -1843,3 +1843,75 @@
     vi: [các phần tử Frobenius]
   home: T2/04-ramification/08-ramk-frobenius
   prerequisites: [decomposition-group, inertia-group-prime, frobenius-automorphism]
+- id: euclidean-lattice
+  term:
+    en: Euclidean lattice
+    vi: lưới Euclid
+  forms:
+    en: [Euclidean lattices]
+    vi: [các lưới Euclid]
+  home: T2/05-geometry-of-numbers/02-geon-lattices
+  prerequisites: [basis, linear-independence]
+- id: lattice-covolume
+  term:
+    en: covolume of a lattice
+    vi: đối thể tích của lưới
+  forms:
+    en: [covolume, covolumes]
+    vi: [đối thể tích]
+  home: T2/05-geometry-of-numbers/02-geon-lattices
+  prerequisites: [euclidean-lattice, determinant]
+- id: blichfeldt-lemma
+  term:
+    en: Blichfeldt's lemma
+    vi: bổ đề Blichfeldt
+  forms:
+    en: [Blichfeldt's principle]
+    vi: [nguyên lý Blichfeldt]
+  home: T2/05-geometry-of-numbers/03-geon-minkowski
+  prerequisites: [lattice-covolume]
+- id: minkowski-convex-body-theorem
+  term:
+    en: Minkowski's convex body theorem
+    vi: định lý Minkowski về vật lồi
+  forms:
+    en: [Minkowski's lattice point theorem]
+    vi: [định lý điểm lưới của Minkowski]
+  home: T2/05-geometry-of-numbers/03-geon-minkowski
+  prerequisites: [blichfeldt-lemma, convex-set]
+- id: linear-forms-theorem
+  term:
+    en: Minkowski's theorem on linear forms
+    vi: định lý Minkowski về các dạng tuyến tính
+  forms:
+    en: [Minkowski's linear forms theorem]
+    vi: [định lý dạng tuyến tính của Minkowski]
+  home: T2/05-geometry-of-numbers/04-geon-first-uses
+  prerequisites: [minkowski-convex-body-theorem]
+- id: canonical-embedding-number-field
+  term:
+    en: canonical embedding of a number field
+    vi: phép nhúng chính tắc của một trường số
+  forms:
+    en: [canonical embeddings of number fields]
+    vi: [các phép nhúng chính tắc của trường số]
+  home: T2/05-geometry-of-numbers/05-geon-embedding
+  prerequisites: [euclidean-lattice, number-field, field-discriminant]
+- id: minkowski-bound
+  term:
+    en: Minkowski bound
+    vi: chặn Minkowski
+  forms:
+    en: [Minkowski bounds, Minkowski's bound]
+    vi: [các chặn Minkowski]
+  home: T2/05-geometry-of-numbers/07-geon-bound
+  prerequisites: [minkowski-convex-body-theorem, canonical-embedding-number-field, norm-of-ideal]
+- id: hermite-theorem-discriminant
+  term:
+    en: Hermite's theorem on discriminants
+    vi: định lý Hermite về biệt thức
+  forms:
+    en: [Hermite finiteness theorem]
+    vi: [định lý hữu hạn của Hermite]
+  home: T2/05-geometry-of-numbers/08-geon-hermite
+  prerequisites: [minkowski-convex-body-theorem, canonical-embedding-number-field]

@@ -449,6 +449,8 @@ symbols:
         meaning: 'a component of the angular momentum, as M_1, and the momentum function of a one-parameter group, as M_xi'
       - scope: P4/10-brownian-construction
         meaning: the largest step of a path on the dyadic grid D_n, as M_n
+      - scope: T2/05-geometry-of-numbers
+        meaning: the Minkowski bound of $K$, as M_K
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -618,6 +620,8 @@ symbols:
         meaning: the weight lattice of a root system
       - scope: G6/07-abel-jacobi
         meaning: the lattice of the vectors \Pi(c) in \mathbb{C}^g
+      - scope: T2/05-geometry-of-numbers
+        meaning: a lattice in $\mathbb{R}^n$
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -702,6 +706,8 @@ symbols:
         meaning: the transition matrix of a chain on a countable space
       - scope: C8/08-canonical-transformations
         meaning: 'a linear map of R^(2n) or its matrix, tested by P^T J P = J'
+      - scope: T2/05-geometry-of-numbers
+        meaning: the cell of a basis of a lattice
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -5246,6 +5252,8 @@ symbols:
     local:
       - scope: G1/12-function-spaces
         meaning: the set of the maps g with sup over K of d(f, g) less than ε, a basic set of the topology of compact convergence, as B_K(f, ε)
+      - scope: T2/05-geometry-of-numbers
+        meaning: the body in $\mathbb{R}^n$ where the sum of the absolute values of all embeddings is at most $t$, as B_(r_1,r_2)(t)
   # C1 Numerical Analysis, Chapter 12
   - latex: '\mathcal{S}'
     meaning: the region of absolute stability of a method, the set of z in C for which its solutions of y' = lambda y with h lambda = z stay bounded
@@ -10644,4 +10652,20 @@ symbols:
     volume: T2
   - latex: 'q^*'
     meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 5
+  - latex: '\operatorname{covol}(.)'
+    meaning: the covolume of a lattice $\Lambda$, the volume of a cell
+    concept: lattice-covolume
+    volume: T2
+  - latex: 'j_K'
+    meaning: the canonical embedding of $K$ in $\mathbb{R}^n$
+    concept: canonical-embedding-number-field
+    volume: T2
+  - latex: 'B_{r_1,r_2}(t)'
+    meaning: the body where the sum of the absolute values of all embeddings is at most $t$
+    volume: T2
+  - latex: 'M_K'
+    meaning: the Minkowski bound of $K$
+    concept: minkowski-bound
     volume: T2

@@ -28,7 +28,7 @@ Its volume is $\lvert\det B\rvert$ (N2, @thm:linear-change-volume). A vector $x 
 $$ \mathbb{R}^n \text{ is the disjoint union of the sets } \lambda + P, \quad \lambda \in \Lambda . $$ {#eq:geon-tiling}
 So the covolume is the volume of space for each lattice point. In @fig:geon-bases one lattice has two different cells of the same area.
 
-::: figure fig:geon-bases {fig=t2-geon-bases width=0.85}
+::: figure fig:geon-bases {fig=t2-geon-bases width=0.8}
 The lattice with the basis $(2, 1)$, $(-1, 2)$, and its cell of area $5$. The long vectors $(3, 4)$ and $(4, 7)$ are another basis, because the matrix of the change has the rows $2, 3$ and $1, 2$ and the determinant $1$. The thin cell has the same area $3 \cdot 7 - 4 \cdot 4 = 5$.
 :::
 

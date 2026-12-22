@@ -49,6 +49,8 @@ Let $x_1, \dots, x_m$ be real numbers and $N \geq 1$ an integer. There are integ
 Take the $m + 1$ forms $L_1 = q$ and $L_{i+1} = qx_i - p_i$ in the variables $q, p_1, \dots, p_m$. Their matrix is triangular with the diagonal $1, -1, \dots, -1$, so $\lvert D \rvert = 1$. Let $c_1 = N^m$ and $c_2 = \dots = c_{m+1} = \frac1N$. The product is $1$, and @prop:geon-linear-forms gives integers, not all $0$, with $\lvert q \rvert \leq N^m$ and $\lvert qx_i - p_i \rvert < \frac1N$. If $q = 0$, then $\lvert p_i \rvert < \frac1N \leq 1$, so all $p_i = 0$, a contradiction. If $q < 0$, change all signs.
 :::
 
+For $x_1 = \sqrt2$, $x_2 = \sqrt3$ and $N = 10$ the corollary gives some $q \leq 100$ with both errors less than $0.1$. The smallest such $q$ is $41$. Here $41\sqrt2 = 57.98\ldots$ and $41\sqrt3 = 71.01\ldots$, so the fractions $\frac{58}{41}$ and $\frac{71}{41}$ are near $\sqrt2$ and $\sqrt3$ with one common denominator.
+
 ::: check chk:geon-first-uses
 1. Write $13$ as a sum of two squares with the lattice $y \equiv 5x \pmod{13}$.
 2. Why does the proof of part 1 of @prop:geon-squares fail for $p \equiv 3 \pmod 4$?
