@@ -1,0 +1,11 @@
+key: schmudgen2012
+type: book
+authors: [Konrad Schmüdgen]
+title: Unbounded Self-adjoint Operators on Hilbert Space
+publisher: Springer
+series: Graduate Texts in Mathematics 265
+year: 2012
+isbn: 978-94-007-4752-4
+doi: 10.1007/978-94-007-4753-1
+open: false
+note: A graduate text. Chapters 1 and 2 treat closed and closable operators, adjoints and the spectrum; later chapters treat the spectral theorem, self-adjoint extensions, quadratic forms and perturbations.

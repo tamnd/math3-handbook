@@ -115,8 +115,8 @@ Part IV, Chapters 11 to 13, is about derived categories. Chapter 11 gives the ax
 
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use. The program of @fig:a10-chapter-graph checks this section by section.
 
-- The milestone: Chapters 1 to 4, Sections 5.1 to 5.4 and 6.1 to 6.6, Chapter 8, Sections 9.1 to 9.4, and Sections 10.1 to 10.6.
-- The path to algebraic geometry and G14: Chapters 1 to 5, 8 and 9, Sections 10.1 to 10.3 and 10.7, and Chapters 11 to 13.
+- The milestone: Chapters 1 to 4, Sections 5.1 to 5.4 and 6.1 to 6.7, Chapter 8, Sections 9.1 to 9.4, and Sections 10.1 to 10.6.
+- The path to algebraic geometry and G14: Chapters 1 to 5, 8 and 9, Sections 10.2, 10.3 and 10.7, and Chapters 11 to 13.
 - The path to T6 Class Field Theory: Chapters 1 to 6 and 8 to 10.
 - The path to A19 Quiver Representations: Chapters 1 to 5 and 11 to 13, without Sections 13.3 and 13.6.
 - The path to A16 Cohen-Macaulay Rings: Chapters 1 to 5, 8 and 9.
