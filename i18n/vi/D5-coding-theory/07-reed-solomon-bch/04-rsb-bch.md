@@ -1,7 +1,7 @@
 ---
 title: "Mã BCH"
 source: content/D5-coding-theory/07-reed-solomon-bch/04-rsb-bch.md
-source_hash: "737a848d"
+source_hash: "0bf93560"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Tập xác định của các mã BCH nhị phân độ dài 15 với $\delta = 
 :::
 
 ::: example ex:rsb-fifteen (Ba mã độ dài 15)
-Với $\delta = 5$, ta cần các số mũ từ 1 đến 4. Chúng nằm trong $K_1 \cup K_3$, nên số chiều là $15 - 8 = 7$. Chương trình tìm được
+Với $\delta = 3$, ta cần các số mũ 1 và 2. Chúng nằm trong $K_1$, nên số chiều là $15 - 4 = 11$, và mệnh đề tiếp theo cho thấy đây là một mã Hamming. Với $\delta = 5$, ta cần các số mũ từ 1 đến 4. Chúng nằm trong $K_1 \cup K_3$, nên số chiều là $15 - 8 = 7$. Chương trình tìm được
 $$ g = 1 + x^4 + x^6 + x^7 + x^8 . $$
 Cận cho $d \ge 5$, và $g$ là một từ mã trọng số 5. Vậy đây là một mã $[15, 7, 5]$. Với $\delta = 7$, ta thêm $K_5$. Số chiều là 5, và $g = 1 + x + x^2 + x^4 + x^5 + x^8 + x^{10}$ có trọng số 7. Vậy đây là một mã $[15, 5, 7]$. Với độ dài 15 và $d = 5$, cận Hamming cho phép nhiều nhất 270 từ, còn mã thứ nhất có 128 từ.
 :::
