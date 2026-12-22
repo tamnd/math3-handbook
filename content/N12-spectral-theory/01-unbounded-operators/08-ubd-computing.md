@@ -41,10 +41,10 @@ for k := 0; k < n; k++ {
 }
 ```
 
-The tests check the formula against the matrix: $(D_0 - N)^N e_1 = 0$ exactly and $(D_0 - N)^{N-1} e_1 \ne 0$ for $N = 8, 16, 32$, and $\lVert D_\alpha v - \lambda_k v \rVert$ is at rounding level for several $\alpha$. For $N = 64$ and $N = 512$ and $k = 1, 2, 3$, the distance from $\lambda_k$ to $-2 \pi i k$ lies between $0.99$ and $1.01$ times $2 \pi^2 k^2 / N$; for $N = 512$ and $k = 1$ both are $0.03855$. @fig:ubd-truncation shows both spectra for $N = 8, 16, 32$.
+The tests check that $D_0 - N$ is nilpotent, and the eigenvectors of $D_\alpha$ to rounding level. For $N = 64, 512$ and $k = 1, 2, 3$ the distance from $\lambda_k$ to $-2 \pi i k$ is within $1\%$ of $2 \pi^2 k^2 / N$. @fig:ubd-truncation shows both spectra for $N = 8, 16, 32$.
 
 ::: figure fig:ubd-truncation {fig=n12-ubd-truncation width=0.9}
-The eigenvalues of $D_1$ (dots) and of $D_0$ (squares) for $N = 8, 16, 32$ in the complex plane. Those of $D_1$ lie on the circle of radius $N$ about $N$, and near $0$ they approach the points $2 \pi i k$ (crosses). The single eigenvalue $N$ of $D_0$ sits at the center of each circle and moves to the right as $N$ grows.
+The eigenvalues of $D_1$ (dots) and of $D_0$ (squares) for $N = 8, 16, 32$. Those of $D_1$ lie on the circle of radius $N$ about $N$ and near $0$ approach the points $2 \pi i k$ (crosses). The eigenvalue $N$ of $D_0$ sits at the center.
 :::
 
 ## The resolvent of the matrix
@@ -70,10 +70,10 @@ for it := 0; it < iters; it++ {
 }
 ```
 
-At $z = 0$ the norm is known exactly: it is $1 / (2 N \sin \frac{\pi}{4N + 2})$, which is $0.677372$ for $N = 8$, $0.646630$ for $N = 32$ and $0.636931$ for $N = 1024$. The algorithm returns it to $10^{-9}$. The limit is $2/\pi = 0.636620$, the norm of the Volterra operator, and the error is close to $1/(N \pi)$, which is $3.11 \cdot 10^{-4}$ for $N = 1024$. For $z$ on the real line and $N = 4096$ the output matches the norm of the continuous resolvent of @fig:ubd-resolvent to $0.5\%$ for $\operatorname{Re} z$ from $-1$ to $3$. The same holds at $z = 2 + 5i$, as the invariance along vertical lines predicts.
+At $z = 0$ the norm is $1 / (2 N \sin \frac{\pi}{4N + 2})$, which is $0.677372$ for $N = 8$ and $0.636931$ for $N = 1024$, and the algorithm returns it to $10^{-9}$. The limit is $2/\pi = 0.636620$, the norm of the Volterra operator. For $z$ on the real line and $N = 4096$ the output matches the norm of the continuous resolvent of @fig:ubd-resolvent to $0.5\%$ for $\operatorname{Re} z$ from $-1$ to $3$. The same holds at $z = 2 + 5i$, as the invariance along vertical lines predicts.
 
 ::: pitfall
-Eigenvalues of non-normal matrices are unstable, and truncations of operators like $A_0$ are as far from normal as matrices get. Change the corner entry of $D_0$ from $0$ to $-N \alpha$ with $\alpha = 10^{-16}$, below the rounding error of a double. By @eq:ubd-difference-eigenvalues the eigenvalue $N$ splits into $N$ eigenvalues on the circle of radius $N |\alpha|^{1/N}$ about $N$. For $N = 32$ that radius is $32 \cdot 10^{-1/2} \approx 10.1$, and for $N = 64$ it is about $36$. Rounding errors in a numerical eigenvalue routine are of this size, so it may return points like these for $D_0$. The resolvent is stable: a change $E$ of the matrix changes $R(z)$ by at most about $\lVert R(z) \rVert^2 \lVert E \rVert$, which is tiny wherever $\lVert R(z) \rVert$ is moderate, as at $z = 0$. Trust the resolvent, not the eigenvalues.
+Eigenvalues of non-normal matrices are unstable, and truncations of operators like $A_0$ are as far from normal as matrices get. Change the corner entry of $D_0$ from $0$ to $-N \alpha$ with $\alpha = 10^{-16}$, below the rounding error of a double. By @eq:ubd-difference-eigenvalues the eigenvalue $N$ splits into $N$ eigenvalues on the circle of radius $N |\alpha|^{1/N}$ about $N$. For $N = 32$ that radius is $32 \cdot 10^{-1/2} \approx 10.1$. Rounding errors in a numerical eigenvalue routine are of this size, so it may return points like these for $D_0$. The resolvent is stable: a change $E$ of the matrix changes $R(z)$ by at most about $\lVert R(z) \rVert^2 \lVert E \rVert$, which is tiny wherever $\lVert R(z) \rVert$ is moderate, as at $z = 0$. Trust the resolvent, not the eigenvalues.
 :::
 
 ::: check chk:ubd-computing

@@ -4,7 +4,7 @@ title: An operator that cannot be bounded
 
 A particle on a line has a wave function $f \in L^2(\mathbb{R})$ with $\lVert f \rVert_2 = 1$. Its position is the operator $Q$ and its momentum the operator $P$, given by
 $$ (Q f)(x) = x f(x) , \qquad (P f)(x) = -i f'(x) . $$ {#eq:ubd-position-momentum}
-Neither formula makes sense for every $f \in L^2(\mathbb{R})$. The function $x f(x)$ need not be square integrable, and $f$ need not have a derivative. Both make sense on the Schwartz space $\mathcal{S}(\mathbb{R})$ (@def:ftr-schwartz), and they map it into itself. By @prop:ftr-schwartz-dense this space is dense in $L^2(\mathbb{R})$.
+Neither formula makes sense for every $f \in L^2(\mathbb{R})$. Both make sense on the Schwartz space $\mathcal{S}(\mathbb{R})$ (@def:ftr-schwartz), and they map it into itself. By @prop:ftr-schwartz-dense this space is dense in $L^2(\mathbb{R})$.
 
 For $f \in \mathcal{S}(\mathbb{R})$ the product rule gives $P Q f = -i (x f)' = -i f - i x f'$ and $Q P f = -i x f'$. So
 $$ (PQ - QP) f = -i f \qquad \text{for every } f \in \mathcal{S}(\mathbb{R}) . $$ {#eq:ubd-ccr}
@@ -43,7 +43,7 @@ Divide by $\lVert Q^{n-1} \rVert > 0$. Then $n |c| \le 2 \lVert P \rVert \lVert 
 Otherwise let $m \ge 1$ be the least integer with $Q^m = 0$. Since $X \ne \{0\}$, $Q^0 = I \ne 0$. By @eq:ubd-wielandt-step, $m c \, Q^{m-1} = P Q^m - Q^m P = 0$, so $Q^{m-1} = 0$, against the choice of $m$.
 :::
 
-The inequality in the proof is what @fig:ubd-opening shows for the matrices of @ex:ubd-truncation. Their commutator is $-iI$ except in one corner, yet the quotient $\lVert P_m Q_m^n - Q_m^n P_m \rVert / \lVert Q_m^{n-1} \rVert$ does not grow like $n$. It stays below $2 \lVert P_m \rVert \lVert Q_m \rVert$ for every $n$, as the proof says it must. The corner is not small: its entry $i(m - 1)$ by itself gives $\lVert P_m Q_m - Q_m P_m \rVert = m - 1$, the first dot.
+@fig:ubd-opening shows the inequality of the proof for the matrices of @ex:ubd-truncation. The quotient $\lVert P_m Q_m^n - Q_m^n P_m \rVert / \lVert Q_m^{n-1} \rVert$ stays below $2 \lVert P_m \rVert \lVert Q_m \rVert$ and does not grow like $n$. The corner is not small: its entry gives the first dot, $m - 1$.
 
 ## Why the operators of physics have domains
 
@@ -56,8 +56,6 @@ Suppose that both are bounded on $D$. A bounded linear map on a dense subspace h
 :::
 
 Observables in quantum mechanics are symmetric: $\langle P f, g \rangle = \langle f, P g \rangle$. For $P$ and $Q$ on $\mathcal{S}(\mathbb{R})$ this follows from an integration by parts. So @cor:ubd-no-bounded-ccr says that at least one of them is unbounded, and that they cannot be extended to symmetric operators on all of $L^2(\mathbb{R})$. In fact both are unbounded. For $f \in \mathcal{S}(\mathbb{R})$ and $s > 0$ let $f_s(x) = \sqrt{s} f(s x)$. Then $\lVert f_s \rVert_2 = \lVert f \rVert_2$, while $\lVert P f_s \rVert_2 = s \lVert P f \rVert_2$ and $\lVert Q f_s \rVert_2 = s^{-1} \lVert Q f \rVert_2$.
-
-So an operator of physics comes with a subspace on which it acts. The subspace is part of the operator, and the rest of this chapter is about the consequences.
 
 ::: check chk:ubd-opening
 1. Check @eq:ubd-ccr for $f(x) = e^{-x^2/2}$.

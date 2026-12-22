@@ -2,7 +2,7 @@
 title: Operators with a domain
 ---
 
-The derivative $u \mapsto u'$ is not defined on all of $L^2(0, 1)$, and there are many reasonable subspaces on which to define it. On smooth functions with compact support in $(0, 1)$ it is one operator; on functions with $u(0) = 0$ it is another; on functions with $u(0) = u(1)$ it is a third. Section 1.5 shows that these operators have different spectra: one has no spectrum at all, one has the spectrum $2\pi i \mathbb{Z}$, and one has the whole plane. So the subspace must be part of the definition.
+The derivative $u \mapsto u'$ is not defined on all of $L^2(0, 1)$, and there are many reasonable subspaces on which to define it. On smooth functions with compact support in $(0, 1)$ it is one operator; on functions with $u(0) = 0$ it is another; on functions with $u(0) = u(1)$ it is a third. Section 1.5 shows that their spectra are empty, $2\pi i \mathbb{Z}$ and the whole plane. So the subspace must be part of the definition.
 
 ::: definition def:ubd-operator (Operator with a domain)
 An **unbounded operator** $A$ in $\mathcal{H}$ is a subspace $D(A)$ of $\mathcal{H}$, its domain, together with a linear map $A \colon D(A) \to \mathcal{H}$. Two operators are equal when they have the same domain and agree on it. The operator is a **densely defined operator** if $D(A)$ is dense in $\mathcal{H}$.
@@ -12,7 +12,7 @@ $$ \Gamma(A) = \{ (x, A x) : x \in D(A) \} \subseteq \mathcal{H} \oplus \mathcal
 An operator $B$ extends $A$, written $A \subset B$, if $D(A) \subseteq D(B)$ and $B x = A x$ for $x \in D(A)$.
 :::
 
-The word "unbounded" means "not necessarily bounded": a bounded operator on all of $\mathcal{H}$ is an unbounded operator in this sense, with $D(A) = \mathcal{H}$. From now on "operator" means an operator with a domain, and a bounded operator on all of $\mathcal{H}$ is written $T$, as in N7. The graph is that of @def:omap-closed-operator, written $\Gamma(A)$ instead of $\Gamma_A$. The space $\mathcal{H} \oplus \mathcal{H}$ is a Hilbert space with $\langle (x, y), (x', y') \rangle = \langle x, x' \rangle + \langle y, y' \rangle$. Its norm is equivalent to the norm $\lVert x \rVert + \lVert y \rVert$ of N7, so both give the same closed sets. A subspace $\Gamma \subseteq \mathcal{H} \oplus \mathcal{H}$ is the graph of an operator exactly when $(0, y) \in \Gamma$ forces $y = 0$.
+The word "unbounded" means "not necessarily bounded": a bounded operator on all of $\mathcal{H}$ is an unbounded operator in this sense, with $D(A) = \mathcal{H}$. From now on "operator" means an operator with a domain, and a bounded operator on all of $\mathcal{H}$ is written $T$, as in N7. The graph is that of @def:omap-closed-operator, written $\Gamma(A)$ instead of $\Gamma_A$. The space $\mathcal{H} \oplus \mathcal{H}$ is a Hilbert space with $\langle (x, y), (x', y') \rangle = \langle x, x' \rangle + \langle y, y' \rangle$, whose norm gives the same closed sets as that of N7.
 
 ## Sums, products and inverses
 
@@ -20,9 +20,7 @@ Operators combine on the largest subspace where the formula makes sense:
 $$ D(A + B) = D(A) \cap D(B) , \qquad D(AB) = \{ x \in D(B) : B x \in D(A) \} , $$ {#eq:ubd-sum-product}
 with $(A + B) x = A x + B x$ and $(AB) x = A(B x)$. For $z \in \mathbb{C}$, $z - A$ has the domain $D(A)$. If $A$ is injective, its inverse $A^{-1}$ has the domain $\operatorname{ran} A$, and $\Gamma(A^{-1})$ is $\Gamma(A)$ with the two coordinates exchanged.
 
-The usual rules hold up to the domains. Sums are associative and commutative, and $(A + B) C = AC + BC$. But only $A(B + C) \supset AB + AC$ holds in general. For example, let $D(A) \ne \mathcal{H}$, and let $B = I$ and $C = -I$. Then $A(B + C) = A 0$ is the zero operator on all of $\mathcal{H}$, while $AB + AC$ is the zero operator on $D(A)$.
-
-The domain of a product can be much smaller than either domain. @exr:ubd-square-domain builds a densely defined $A$ with $D(A^2) = \{0\}$. So a product of densely defined operators need not be densely defined, and Section 1.7 returns to products.
+The usual rules hold only up to the domains. For example, if $D(A) \ne \mathcal{H}$, then $A(I - I)$ is the zero operator on $\mathcal{H}$, while $A - A$ is the zero operator on $D(A)$. The domain of a product can be much smaller than either domain, even $\{ 0 \}$ (@exr:ubd-square-domain). Section 1.7 collects the rules that survive.
 
 ## Multiplication operators
 
@@ -66,14 +64,13 @@ The four domains of the derivative in $L^2(0, 1)$. $H^1(0, 1)$ contains the two 
 :::
 
 ::: example ex:ubd-dense-domains
-All four operators are densely defined. It is enough to show that $C_c^\infty(0, 1)$ is dense in $L^2(0, 1)$. Let $f \in L^2(0, 1)$ and $\varepsilon > 0$. By dominated convergence there is $\delta > 0$ with $\lVert f - f \mathbf{1}_{[\delta, 1 - \delta]} \rVert_2 < \varepsilon$. Let $\tilde f = f \mathbf{1}_{[\delta, 1 - \delta]}$, extended by $0$ to $\mathbb{R}$. By @prop:ftr-schwartz-dense there is $\varphi \in C_c^\infty(\mathbb{R})$ with $\lVert \varphi - \tilde f \rVert_2 < \varepsilon$. Let $\chi \in C_c^\infty(0, 1)$ satisfy $0 \le \chi \le 1$ and $\chi = 1$ on $[\delta, 1 - \delta]$. Then $\chi \varphi \in C_c^\infty(0, 1)$ and $\chi \tilde f = \tilde f$, so
-$$ \lVert \chi \varphi - f \rVert_2 \le \lVert \chi (\varphi - \tilde f) \rVert_2 + \lVert \tilde f - f \rVert_2 < 2 \varepsilon . $$
+All four operators are densely defined, since $C_c^\infty(0, 1)$ is dense in $L^2(0, 1)$. Given $f \in L^2(0, 1)$, by dominated convergence $\tilde f = f \mathbf{1}_{[\delta, 1 - \delta]}$ is close to $f$ for small $\delta$. By @prop:ftr-schwartz-dense some $\varphi \in C_c^\infty(\mathbb{R})$ is close to $\tilde f$. Take $\chi \in C_c^\infty(0, 1)$ with $0 \le \chi \le 1$ and $\chi = 1$ on $[\delta, 1 - \delta]$. Then $\chi \tilde f = \tilde f$, so $\chi \varphi \in C_c^\infty(0, 1)$ is as close to $\tilde f$ as $\varphi$ is.
 :::
 
 The four operators have the same formula and different properties. $A_{max}$ has a large kernel, the constants, and so does $A_{per}$; $A_0$ and $A_c$ are injective, because a function with $u' = 0$ and $u(0) = 0$ vanishes. The range of $A_0$ is all of $L^2(0, 1)$: given $f$, the function $u(x) = \int_0^x f$ lies in $D(A_0)$ and $u' = f$. The range of $A_c$ is not: by @eq:ubd-ftc every $u' \in \operatorname{ran} A_c$ has $\int_0^1 u' = u(1) - u(0) = 0$.
 
 ::: pitfall
-"The operator $d/dx$" is not an operator until the domain is given. A statement such as "$d/dx$ is injective" is true for $A_0$ and false for $A_{max}$. Each example in this book names its domain.
+"The operator $d/dx$" is not an operator until the domain is given. A statement such as "$d/dx$ is injective" is true for $A_0$ and false for $A_{max}$.
 :::
 
 ::: check chk:ubd-domains

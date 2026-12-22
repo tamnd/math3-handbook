@@ -2,7 +2,7 @@
 title: Multiplication operators
 ---
 
-For bounded $g$, N7 found the spectrum of the multiplication on $L^2[0, 1]$ (@prop:sptr-multiplication): for continuous $g$ it is the range of $g$. For measurable $g$ the range is the wrong set, since the values of $g$ on a null set do not change $M_g$. The right set ignores null sets. In this section $(X, \mu)$ is a $\sigma$-finite measure space and $g \colon X \to \mathbb{C}$ is measurable.
+For continuous bounded $g$, N7 found that the spectrum of the multiplication on $L^2[0, 1]$ is the range of $g$ (@prop:sptr-multiplication). For measurable $g$ the right set ignores null sets, since they do not change $M_g$. In this section $(X, \mu)$ is a $\sigma$-finite measure space and $g \colon X \to \mathbb{C}$ is measurable.
 
 ## The essential range
 
@@ -12,10 +12,10 @@ $$ \mu \{ x \in X : |g(x) - z| < \varepsilon \} > 0 \qquad \text{for every } \va
 We write it $\operatorname{ess\,ran} g$.
 :::
 
-If $g = h$ almost everywhere, the two have the same essential range (@fig:ubd-essential-range). For $\mu$ the Lebesgue measure and $g$ continuous on an interval, it is the closure of the range, since a continuous $g$ stays near $g(x_0)$ on a whole interval about $x_0$. In general it is a closed set: if $z$ is not in it, some disc $|w - z| < \varepsilon$ has a preimage of measure $0$. Then no $w$ in the disc of radius $\varepsilon / 2$ about $z$ is in it either. For real $g$ it lies in $\mathbb{R}$, and when $|g| \le C$ almost everywhere for some $C$, the essential supremum of $|g|$ is the largest $|z|$ with $z$ in it.
+If $g = h$ almost everywhere, the two have the same essential range (@fig:ubd-essential-range). For $\mu$ the Lebesgue measure and $g$ continuous on an interval, it is the closure of the range. In general it is a closed set: if $z$ is not in it, some disc $|w - z| < \varepsilon$ has a preimage of measure $0$. Then no $w$ in the disc of radius $\varepsilon / 2$ about $z$ is in it either. For real $g$ it lies in $\mathbb{R}$, and when $|g| \le C$ almost everywhere for some $C$, the essential supremum of $|g|$ is the largest $|z|$ with $z$ in it.
 
 ::: figure fig:ubd-essential-range {fig=n12-ubd-essential-range width=0.8}
-The function $g(x) = x^2$ on $[0, 1]$, changed to the value $\frac32$ at the points $x = \frac1k$, a set of measure zero (hollow dots). The range of $g$ is $[0, 1] \cup \{ \frac32 \}$. The essential range, drawn on the vertical axis, is $[0, 1]$: the value $\frac32$ is taken only on a null set.
+The function $g(x) = x^2$ on $[0, 1]$, changed to $\frac32$ at the null set of points $x = \frac1k$ (hollow dots). The range is $[0, 1] \cup \{ \frac32 \}$, and the essential range, on the vertical axis, is $[0, 1]$.
 :::
 
 The values of $g$ lie in its essential range almost everywhere. Every $z$ outside it has a disc with a rational center and a rational radius that contains $z$ and has a preimage of measure $0$. There are countably many such discs, and their union is the complement of $\operatorname{ess\,ran} g$. So $\mu \{ x : g(x) \notin \operatorname{ess\,ran} g \} = 0$. In particular the essential range is not empty when $\mu(X) > 0$.
@@ -41,15 +41,15 @@ For the eigenvalues, $(z - M_g) f = 0$ means that $f = 0$ almost everywhere outs
 The second half of the proof shows that each point of the spectrum is an approximate eigenvalue, as in @def:sptr-approximate. Unlike the spectrum of $A_0$, the spectrum of $M_g$ is never empty when $L^2(X, \mu) \ne 0$, and for real $g$ it is real. Chapter 4 shows that every self-adjoint operator is unitarily equivalent to a multiplication by a real function, so the theorem describes the spectrum of every self-adjoint operator.
 
 ::: example ex:ubd-position-spectrum
-The position operator $M_x$ on $L^2(\mathbb{R})$ has $\sigma(M_x) = \mathbb{R}$, since each interval has positive length. Each set $\{ x = z \}$ is one point, of measure $0$, so $M_x$ has no eigenvalues. The approximate eigenvectors $f_n$ of the proof are normalized indicators of short intervals about $z$, which in physics are states of a particle localized near the point $z$.
+The position operator $M_x$ on $L^2(\mathbb{R})$ has $\sigma(M_x) = \mathbb{R}$, since each interval has positive length. Each set $\{ x = z \}$ is one point, of measure $0$, so $M_x$ has no eigenvalues.
 :::
 
 ::: example ex:ubd-step-multiplication
-Let $g(x) = x$ on $[0, 1]$ and $g(x) = 2$ on $(1, 2]$, and let $M_g$ act on $L^2(0, 2)$. Here $g$ is bounded, so $M_g$ is bounded. Its spectrum is $\operatorname{ess\,ran} g = [0, 1] \cup \{ 2 \}$ (@fig:ubd-multiplication). The value $2$ is taken on $(1, 2]$, of length $1$, so it is an eigenvalue, and its eigenspace $L^2(1, 2)$ has infinite dimension. The points of $[0, 1]$ are approximate eigenvalues and not eigenvalues. So $2$ is an isolated point of the spectrum, an eigenvalue of infinite multiplicity, which no compact operator can have.
+Let $g(x) = x$ on $[0, 1]$ and $g(x) = 2$ on $(1, 2]$, and let $M_g$ act on $L^2(0, 2)$. Its spectrum is $\operatorname{ess\,ran} g = [0, 1] \cup \{ 2 \}$ (@fig:ubd-multiplication). The value $2$ is taken on $(1, 2]$, of length $1$, so it is an eigenvalue, and its eigenspace $L^2(1, 2)$ has infinite dimension. So $2$ is an isolated eigenvalue of infinite multiplicity, which no compact operator can have.
 :::
 
 ::: figure fig:ubd-multiplication {fig=n12-ubd-multiplication width=0.8}
-The function $g$ that is $x$ on $[0, 1]$ and $2$ on $(1, 2]$. On the vertical axis is the spectrum of $M_g$: the interval $[0, 1]$ of approximate eigenvalues and the isolated eigenvalue $2$, taken on the whole interval $(1, 2]$.
+The function $g$ that is $x$ on $[0, 1]$ and $2$ on $(1, 2]$. On the vertical axis is $\sigma(M_g)$: the interval $[0, 1]$ of approximate eigenvalues and the isolated eigenvalue $2$.
 :::
 
 ::: example ex:ubd-inverse-multiplication
@@ -57,7 +57,7 @@ Let $g(x) = 1/x$ on $(0, 1)$. Then $D(M_g) = \{ f : f(x)/x \in L^2(0, 1) \}$, wh
 :::
 
 ::: pitfall
-The spectrum of $M_g$ is not the range of $g$, even for bounded $g$. Changing $g$ on a null set changes the range and leaves $M_g$, so also $\sigma(M_g)$, as it was. Conversely the range may miss points of the spectrum: for $g(x) = x$ on $(0, 1)$ the range is the open interval, and the spectrum is $[0, 1]$.
+The spectrum of $M_g$ is not the range of $g$, even for bounded $g$. Changing $g$ on a null set changes the range but not $M_g$. And the range may miss points of the spectrum: for $g(x) = x$ on $(0, 1)$ the range is the open interval, and the spectrum is $[0, 1]$.
 :::
 
 ::: check chk:ubd-multiplication

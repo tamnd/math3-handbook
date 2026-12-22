@@ -4,11 +4,9 @@ title: Closed operators and the graph norm
 
 An unbounded operator is not continuous, so a sequence $x_n \to x$ in its domain need not give a convergent sequence $A x_n$. The best one can ask is that the limit is right when it exists. This is the closed operator of N7 (@def:omap-closed-operator): $A$ is closed if $\Gamma(A)$ is closed in $\mathcal{H} \oplus \mathcal{H}$. In terms of sequences, $A$ is closed when
 $$ x_n \in D(A) , \quad x_n \to x , \quad A x_n \to y \qquad \Longrightarrow \qquad x \in D(A) \text{ and } A x = y . $$ {#eq:ubd-closed-sequences}
-A bounded operator on all of $\mathcal{H}$ is closed. By the closed graph theorem (@thm:omap-closed-graph), a closed operator with $D(A) = \mathcal{H}$ is bounded. So a closed operator that is not bounded has a domain smaller than $\mathcal{H}$, and the domain is not a closed subspace.
+A bounded operator on all of $\mathcal{H}$ is closed. By the closed graph theorem (@thm:omap-closed-graph), a closed operator with $D(A) = \mathcal{H}$ is bounded.
 
 ## The graph norm
-
-The convergence in @eq:ubd-closed-sequences is that of $x_n$ and of $A x_n$ together. A norm on $D(A)$ measures both.
 
 ::: definition def:ubd-graph-norm (Graph norm)
 Let $A$ be an operator in $\mathcal{H}$. The **graph norm** of $A$ is the norm on $D(A)$ given by
@@ -23,13 +21,13 @@ An operator $A$ is closed if and only if $D(A)$ is complete in the graph norm. T
 :::
 
 ::: proof
-The space $\mathcal{H} \oplus \mathcal{H}$ is complete, so a subspace of it is complete if and only if it is closed. The isometry $x \mapsto (x, A x)$ carries $(D(A), \lVert \cdot \rVert_A)$ onto $\Gamma(A)$, and an isometry carries Cauchy sequences to Cauchy sequences and convergent sequences to convergent sequences, in both directions. So $D(A)$ is complete in the graph norm if and only if $\Gamma(A)$ is complete, that is, closed. The graph norm comes from the inner product $\langle \cdot, \cdot \rangle_A$, so a complete $D(A)$ is a Hilbert space.
+The isometry $x \mapsto (x, A x)$ of $(D(A), \lVert \cdot \rVert_A)$ onto $\Gamma(A)$ shows that $D(A)$ is complete if and only if $\Gamma(A)$ is complete, that is, closed in the complete space $\mathcal{H} \oplus \mathcal{H}$. The graph norm comes from $\langle \cdot, \cdot \rangle_A$.
 :::
 
 @fig:ubd-graph draws the graph of a diagonal operator one coordinate at a time.
 
 ::: figure fig:ubd-graph {fig=n12-ubd-graph width=0.7}
-The graph of the operator $A e_k = k e_k$ on $\ell^2$, seen in the plane of the $k$-th coordinates of $x$ and of $A x$: there it is the line $y = k x$, drawn for $k = 1, 2, 4, 8$. The lines turn toward the vertical axis $\{0\} \oplus \mathcal{H}$ as $k$ grows, so $A$ is not bounded, but each line meets that axis only in $0$.
+The graph of $A e_k = k e_k$ on $\ell^2$ in the plane of the $k$-th coordinates of $x$ and $A x$: the line $y = k x$, for $k = 1, 2, 4, 8$. The lines turn toward the vertical axis $\{0\} \oplus \mathcal{H}$, so $A$ is not bounded, but each meets it only in $0$.
 :::
 
 ## Closed operators
@@ -55,10 +53,10 @@ $$ u_n' - u' = (\chi_n - 1) u' + \chi_n' u . $$
 The first term tends to $0$ by dominated convergence. The second vanishes outside $[\frac1n, \frac2n] \cup [1 - \frac2n, 1 - \frac1n]$, where $|\chi_n'| \le n \max |\chi'|$ and $|u| \le \frac2n$. So $\lVert \chi_n' u \rVert_2^2 \le \frac2n \cdot (2 \max |\chi'|)^2 \to 0$. Hence $A_c u_n \to u'$, while $u \notin D(A_c)$.
 :::
 
-The example shows that the closure of $\Gamma(A_c)$ contains the graph of the derivative on $u(x) = x(1 - x)$. @exr:ubd-closure-cc shows that the closure is the graph of $A_c$ extended to all $u \in H^1(0, 1)$ with $u(0) = u(1) = 0$.
+By @exr:ubd-closure-cc the closure of $\Gamma(A_c)$ is the graph of the derivative on all $u \in H^1(0, 1)$ with $u(0) = u(1) = 0$.
 
 ::: pitfall
-"Closed" refers to the graph, not to the domain. The domain of a closed operator that is not bounded is never a closed subspace of $\mathcal{H}$, by the closed graph theorem applied to $A$ on the Hilbert space $\overline{D(A)}$. And a closed operator need not be bounded: $M_x$ on $L^2(\mathbb{R})$ is closed and unbounded.
+"Closed" refers to the graph, not to the domain. The domain of a closed unbounded operator is never closed, by the closed graph theorem on the Hilbert space $\overline{D(A)}$. And $M_x$ on $L^2(\mathbb{R})$ is closed and unbounded.
 :::
 
 ::: check chk:ubd-closed

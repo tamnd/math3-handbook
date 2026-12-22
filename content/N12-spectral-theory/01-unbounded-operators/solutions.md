@@ -59,11 +59,11 @@ $\int_0^1 x^{2s - 2} \, dx$ is finite exactly when $2s - 2 > -1$, that is, $s > 
 :::
 
 ::: solution exr:ubd-c1-not-closed
-Since $\sqrt{t^2 + \varepsilon^2} - |t| \le \varepsilon$, $u_n \to u = |x - \frac12|$ uniformly. The derivatives $u_n'(x) = (x - \frac12) / \sqrt{(x - \frac12)^2 + n^{-2}}$ have absolute value at most $1$ and tend to $\operatorname{sgn}(x - \frac12)$ for $x \ne \frac12$, so they converge in $L^2$ by dominated convergence. The limit $u$ is not in $C^1[0, 1]$, so $B$ is not closed. It is closable, since $B \subset A_{max}$ and $A_{max}$ is closed. In fact $\overline{B} = A_{max}$: for $u \in H^1(0, 1)$ choose continuous $v_n \to u'$ in $L^2$ and let $u_n(x) = u(0) + \int_0^x v_n$. Then $u_n \in C^1[0, 1]$, $u_n' = v_n \to u'$, and $|u_n - u| \le \lVert v_n - u' \rVert_1 \to 0$ uniformly.
+Since $\sqrt{t^2 + \varepsilon^2} - |t| \le \varepsilon$, $u_n \to u = |x - \frac12|$ uniformly. The derivatives $u_n'(x) = (x - \frac12) / \sqrt{(x - \frac12)^2 + n^{-2}}$ have absolute value at most $1$ and tend to $\operatorname{sgn}(x - \frac12)$ for $x \ne \frac12$, so they converge in $L^2$ by dominated convergence. The limit $u$ is not in $C^1[0, 1]$, so $B$ is not closed. It is closable, since $B \subset A_{max}$ and $A_{max}$ is closed. In fact $\overline{B} = A_{max}$: approximate $u'$ by continuous $v_n$ and integrate.
 :::
 
 ::: solution exr:ubd-graph-norm-h2
-By Plancherel's theorem, with $t = \xi^2$, $\lVert u \rVert_A^2 = \int (1 + 16 \pi^4 t^2) |\hat u|^2 \, d\xi$ and $\lVert u \rVert_{H^2}^2 = \int (1 + t)^2 |\hat u|^2 \, d\xi$. Let $r(t) = (1 + 16 \pi^4 t^2)/(1 + t)^2$. Its derivative has the sign of $16 \pi^4 t - 1$, so $r$ decreases on $[0, t_0]$ and increases on $[t_0, \infty)$, with $t_0 = 1/(16 \pi^4)$. The minimum is $r(t_0) = 1/(1 + t_0) = 16\pi^4/(1 + 16\pi^4)$, and the supremum is $\lim_{t \to \infty} r(t) = 16 \pi^4$, larger than $r(0) = 1$. This gives the inequalities. They are sharp: if $\hat u$ is concentrated near $|\xi| = \sqrt{t_0}$, the quotient $\lVert u \rVert_A^2 / \lVert u \rVert_{H^2}^2$ is close to $r(t_0)$, and if $\hat u$ is concentrated near a large $|\xi|$, it is close to $16 \pi^4$.
+By Plancherel's theorem, with $t = \xi^2$, $\lVert u \rVert_A^2 = \int (1 + 16 \pi^4 t^2) |\hat u|^2 \, d\xi$ and $\lVert u \rVert_{H^2}^2 = \int (1 + t)^2 |\hat u|^2 \, d\xi$. Let $r(t) = (1 + 16 \pi^4 t^2)/(1 + t)^2$. Its derivative has the sign of $16 \pi^4 t - 1$, so the minimum is $r(t_0) = 16\pi^4/(1 + 16\pi^4)$ at $t_0 = 1/(16 \pi^4)$, and the supremum is $\lim_{t \to \infty} r(t) = 16 \pi^4 > r(0)$. Both are sharp: take $\hat u$ concentrated near $|\xi| = \sqrt{t_0}$, or near a large $|\xi|$.
 :::
 
 ::: solution exr:ubd-rationals-range
@@ -71,11 +71,11 @@ $\mathbf{1}_{\mathbb{Q}} = 0$ almost everywhere, so its essential range is that 
 :::
 
 ::: solution exr:ubd-closed-inverse
-$\Gamma(A^{-1})$ is the image of $\Gamma(A)$ under the swap $(x, y) \mapsto (y, x)$, an isometry of $\mathcal{H} \oplus \mathcal{H}$, so it is closed. If $\operatorname{ran} A = \mathcal{H}$, then $A^{-1}$ is closed and defined on all of $\mathcal{H}$, so it is bounded by @thm:omap-closed-graph. If $\operatorname{ran} A$ is closed, it is a Hilbert space, and the same theorem applies to $A^{-1}$ from $\operatorname{ran} A$ to $\mathcal{H}$. Example: on $\ell^2$ let $A e_k = k e_{k+1}$, with $D(A) = \{ x : \sum k^2 |x_k|^2 < \infty \}$. It is closed, since $A = S M$ with $M$ the closed diagonal operator $M e_k = k e_k$ and $S$ the isometric right shift. Its range is $\{ y : y_1 = 0 \}$, and $A^{-1} y = \sum_k y_{k+1} e_k / k$ has norm $1$.
+$\Gamma(A^{-1})$ is the image of $\Gamma(A)$ under the swap $(x, y) \mapsto (y, x)$, an isometry of $\mathcal{H} \oplus \mathcal{H}$, so it is closed. If $\operatorname{ran} A = \mathcal{H}$, then $A^{-1}$ is closed and defined on all of $\mathcal{H}$, so it is bounded by @thm:omap-closed-graph. If $\operatorname{ran} A$ is closed, the same theorem applies on the Hilbert space $\operatorname{ran} A$. Example: on $\ell^2$ let $A e_k = k e_{k+1}$, with $D(A) = \{ x : \sum k^2 |x_k|^2 < \infty \}$. It is closed, since $A = S M$ with $M$ the closed diagonal operator $M e_k = k e_k$ and $S$ the isometric right shift. Its range is $\{ y : y_1 = 0 \}$, and $A^{-1} y = \sum_k y_{k+1} e_k / k$ has norm $1$.
 :::
 
 ::: solution exr:ubd-closed-sum
-$\lVert \Phi(x, y) \rVert \le (1 + \lVert T \rVert) \lVert (x, y) \rVert$, and $\Phi^{-1}(x, y) = (x, y - T x)$ is bounded in the same way. By definition $\Phi(\Gamma(A)) = \{ (x, A x + T x) : x \in D(A) \} = \Gamma(A + T)$. A bounded map with a bounded inverse carries closed sets to closed sets and closures to closures. So if $\Gamma(A)$ is closed, so is $\Gamma(A + T)$. If $A$ is closable, $\overline{\Gamma(A + T)} = \Phi(\overline{\Gamma(A)}) = \Phi(\Gamma(\overline{A})) = \Gamma(\overline{A} + T)$, a graph, so $A + T$ is closable with the closure $\overline{A} + T$. For the norms, $\lVert x \rVert_{A + T}^2 \le \lVert x \rVert^2 + 2 \lVert A x \rVert^2 + 2 \lVert T \rVert^2 \lVert x \rVert^2 \le (2 + 2 \lVert T \rVert^2) \lVert x \rVert_A^2$, and the reverse bound follows from $A = (A + T) + (-T)$.
+$\lVert \Phi(x, y) \rVert \le (1 + \lVert T \rVert) \lVert (x, y) \rVert$, and $\Phi^{-1}(x, y) = (x, y - T x)$ is bounded in the same way. By definition $\Phi(\Gamma(A)) = \{ (x, A x + T x) : x \in D(A) \} = \Gamma(A + T)$. A homeomorphism carries closed sets and closures to closed sets and closures. If $A$ is closable, $\overline{\Gamma(A + T)} = \Phi(\overline{\Gamma(A)}) = \Phi(\Gamma(\overline{A})) = \Gamma(\overline{A} + T)$, a graph, so $A + T$ is closable with the closure $\overline{A} + T$. For the norms, $\lVert x \rVert_{A + T}^2 \le \lVert x \rVert^2 + 2 \lVert A x \rVert^2 + 2 \lVert T \rVert^2 \lVert x \rVert^2 \le (2 + 2 \lVert T \rVert^2) \lVert x \rVert_A^2$, and the reverse bound follows from $A = (A + T) + (-T)$.
 :::
 
 ::: solution exr:ubd-closure-cc
@@ -85,7 +85,7 @@ $A_{00}$ is closed as in @ex:ubd-derivative-closed: point values converge in the
 ::: solution exr:ubd-boundary-spectrum
 $A_\alpha$ is closed as in @ex:ubd-derivative-closed, since point values converge. If $(z - A_\alpha) u = 0$, then $u = c e^{z x}$, and the condition gives $c e^z = \alpha c$. So $z$ is an eigenvalue exactly when $e^z = \alpha$. Let $e^z \ne \alpha$ and let $R_0$ be the resolvent of $A_0$ from @eq:ubd-volterra-resolvent. The solutions of $(z - A_{max}) u = f$ are $u = R_0 f + c e^{z x}$, with $u(0) = c$ and $u(1) = (R_0 f)(1) + c e^z$. The condition $u(1) = \alpha u(0)$ holds for exactly one $c$:
 $$ R(z) f = R_0 f + \frac{(R_0 f)(1)}{\alpha - e^z} \, e^{z x} . $$
-So $z - A_\alpha$ is a bijection and $z \in \rho(A_\alpha)$. As $\alpha \to 0$, the real part $\log |\alpha|$ of the spectrum tends to $-\infty$. The limit condition $u(1) = 0$ gives an operator with an empty spectrum, by the argument of @prop:ubd-spectrum-examples part 1. In the same way, as $|\alpha| \to \infty$ the spectrum moves to $+\infty$, and the condition tends to $u(0) = 0$, which is $A_0$.
+So $z - A_\alpha$ is a bijection and $z \in \rho(A_\alpha)$. As $\alpha \to 0$ the real part $\log |\alpha|$ of the spectrum tends to $-\infty$, and the limit condition $u(1) = 0$ gives an empty spectrum, as in @prop:ubd-spectrum-examples part 1. As $|\alpha| \to \infty$ the spectrum moves to $+\infty$, and the limit is $A_0$.
 :::
 
 ::: solution exr:ubd-square-domain
@@ -131,9 +131,9 @@ For $K = \varnothing$ take $A_0$. Otherwise let $z_1, z_2, \dots$ be a sequence 
 :::
 
 ::: solution exr:ubd-difference-compute
-1. The distances for $N = 8, 16, 32, 64, 128, 256, 512$ are $2.42541$, $1.22842$, $0.61619$, $0.30834$, $0.15420$, $0.07710$, $0.03855$, and $2\pi^2/N$ is $2.46740$, $1.23370$, $0.61685$, $0.30843$, $0.15421$, $0.07711$, $0.03855$. The ratio tends to $1$, as @eq:ubd-periodic-error predicts.
+1. For $N = 8, 64, 512$ the distances are $2.42541$, $0.30834$, $0.03855$, and $2\pi^2/N$ is $2.46740$, $0.30843$, $0.03855$. The ratio tends to $1$, as @eq:ubd-periodic-error predicts.
 2. With $\alpha = 0$ the root $r$ is $0$ and every $\lambda_k$ is $N$. With $\alpha = 10^{-16}$ and $N = 32$, all $32$ eigenvalues lie at the distance $32 \cdot 10^{-1/2} = 10.119$ from $32$.
-3. The norms are $0.677372$, $0.656762$, $0.646630$, $0.641609$, $0.639111$, $0.637864$, $0.637242$. Their distances to $2/\pi = 0.636620$ are $4.08$, $2.01$, $1.00$, $0.499$, $0.249$, $0.124$, $0.0622$ times $10^{-2}$, and $1/(N\pi)$ is $3.98$, $1.99$, $0.995$, $0.497$, $0.249$, $0.124$, $0.0622$ times $10^{-2}$. The discrete norm approaches $2/\pi$ from above at the rate $1/(N \pi)$.
+3. For $N = 8, 64, 512$ the norms are $0.677372$, $0.641609$, $0.637242$. Their distances to $2/\pi = 0.636620$ are $4.08$, $0.499$, $0.0622$ times $10^{-2}$, and $1/(N\pi)$ is $3.98$, $0.497$, $0.0622$ times $10^{-2}$. The norm approaches $2/\pi$ from above at the rate $1/(N \pi)$.
 :::
 
 ::: solution exr:ubd-lean-closable
