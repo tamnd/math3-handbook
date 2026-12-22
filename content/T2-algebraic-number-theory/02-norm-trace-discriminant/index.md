@@ -8,7 +8,7 @@ The numbers $1$, $\theta$ and $\theta^2$ with $\theta = \sqrt[3]{10}$ are intege
 The field $\mathbb{Q}(\theta)$ with $\theta = \sqrt[3]{10}$, drawn in space by its real and its complex embedding. The large box has the edges $1$, $\theta$ and $\theta^2$. The shaded box has the edges $1$, $\theta$ and $b = (1 + \theta + \theta^2)/3$. It has the same base and a third of the height, so its volume is a third.
 :::
 
-The answer of this chapter is one integer, the discriminant. Up to a constant factor it is the square of a volume, and it can be computed from the traces of products, with integers only. If a list of integers misses a part of the ring $\mathcal{O}_K$, then a square divides the discriminant of the list. So the discriminant says where to search, and the search is finite. At the end we have a basis of $\mathcal{O}_K$ and a number $d_K$ that belongs to the field and not to the basis.
+The answer of this chapter is one integer, the discriminant. Up to a constant factor it is the square of a volume, and it can be computed from the traces of products, with integers only. If a list of integers misses a part of the ring $\mathcal{O}_K$, then a square larger than $1$ divides the discriminant of the list. So the discriminant says where to search, and the search is finite. At the end we have a basis of $\mathcal{O}_K$ and a number $d_K$ that belongs to the field and not to the basis.
 
 ## Goals
 
@@ -24,6 +24,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need [[number-field|number fields]] and their [[ring-of-integers|rings of integers]], the $n$ embeddings of a field of degree $n$ into $\mathbb{C}$, and the numbers $r_1$ and $r_2$. You also need the theorem that $\mathcal{O}_K$ has an [[integral-basis|integral basis]] with $n$ elements (@thm:nfld-integral-basis). From A5 you need the [[field-norm|norm]] and the [[field-trace|trace]] of a field extension (A5, @def:fext-norm-trace), and the [[polynomial-discriminant|discriminant of a polynomial]] (A5, @def:cgal-discriminant). @sec:nrmd-stickelberger and one exercise use [[galois-extension|Galois extensions]].
+From Chapter 1 you need [[number-field|number fields]] and their [[ring-of-integers|rings of integers]], the $n$ embeddings of a field of degree $n$ into $\mathbb{C}$, and the numbers $r_1$ and $r_2$. You also need the theorem that $\mathcal{O}_K$ has an [[integral-basis|integral basis]] with $n$ elements (@thm:nfld-integral-basis). From A5 you need the [[field-norm|norm]] and the [[field-trace|trace]] of a field extension (A5, @def:fext-norm-trace), and the [[polynomial-discriminant|discriminant of a polynomial]] (A5, @def:cgal-discriminant). @sec:nrmd-stickelberger, @sec:nrmd-composite and one exercise use [[galois-extension|Galois extensions]].
 
 From A7 only Chapter 5 is used: [[integral-element|integral elements]], the trace form, and the rings of integers of the quadratic fields (A7, @prop:intx-quadratic). From A4 you need [[eisenstein-criterion|Eisenstein polynomials]] (A4, @thm:irrt-eisenstein) and stacked bases of a subgroup of $\mathbb{Z}^n$ (A4, @prop:snf-stacked). The volume of a box as the absolute value of a [[determinant|determinant]] comes from A1.

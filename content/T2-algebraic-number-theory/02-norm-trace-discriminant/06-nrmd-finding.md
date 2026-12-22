@@ -41,7 +41,7 @@ return w, d
 ```
 :::
 
-The program stops, because the integer $\lvert d\rvert$ becomes smaller at each replacement. At the end no prime of the list divides the index. A prime outside the list does not divide it either, since it did not divide the first index, and each later index divides the first one. So the index is $1$. The order of the primes has no influence on the lattice, because the result is always $\mathcal{O}_K$. To test if $z$ is an integer, the program computes the characteristic polynomial of $z$ from the traces of $z, z^2, \dots, z^n$ and looks at its coefficients.
+The program stops, because the integer $\lvert d\rvert$ becomes smaller at each replacement. When the loop leaves a prime $p$, this prime does not divide the index, by @prop:nrmd-test. Each later index divides this one. So at the end no prime of the list divides the index. A prime outside the list does not divide it either, since it did not divide the first index. So the index is $1$. The order of the primes has no influence on the lattice, because the result is always $\mathcal{O}_K$. To test if $z$ is an integer, the program computes the characteristic polynomial of $z$ from the traces of $z, z^2, \dots, z^n$ and looks at its coefficients.
 
 ::: example ex:nrmd-dedekind (Dedekind's cubic field)
 Let $a$ be a root of $f(x) = x^3 - x^2 - 2x - 8$. The divisors of $8$ are not roots, so $f(x)$ is irreducible. The formula for a cubic gives
