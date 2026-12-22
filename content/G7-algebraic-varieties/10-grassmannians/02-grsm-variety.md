@@ -23,7 +23,7 @@ is injective, and its image is closed in $\mathbb{P}^N$. For $r = 2$ the image i
 :::
 
 ::: proof
-Let $V = k^n$. The numbers $p_I$ are the coordinates of the vector $w_1 \wedge \dots \wedge w_r$ of $\Lambda^r V$ in the basis of the wedges $e_I$, where $w_1, \dots, w_r$ is a basis of $W$ (@eq:wedge-coords). The map is injective by @prop:wedge-subspace. The image consists of the points $[\omega]$ with a [[decomposable-k-vector|decomposable]] $\omega \ne 0$. The last statement is @thm:wedge-decomposable. For $n = 3$ there are no such forms, and every point of $\mathbb{P}^2$ is in the image.
+Let $V = k^n$. The numbers $p_I$ are the coordinates of the vector $w_1 \wedge \dots \wedge w_r$ of $\Lambda^r V$ in the basis of the wedges $e_I$, where $w_1, \dots, w_r$ is a basis of $W$ (@eq:wedge-coords). The map is injective by @prop:wedge-subspace. The image consists of the points $[\omega]$ with a [[decomposable-k-vector|decomposable]] $\omega \ne 0$. The last statement is @thm:wedge-decomposable. For $r = 2$ and $n = 3$ there are no such forms, and every point of $\mathbb{P}^2$ is in the image.
 
 To show that the image is closed, we find out when $\omega$ is decomposable. Let $\omega \in \Lambda^r V$ with $\omega \ne 0$, and consider the linear map
 $$ \mu_\omega : V \to \Lambda^{r + 1}V , \qquad v \mapsto v \wedge \omega . $$
