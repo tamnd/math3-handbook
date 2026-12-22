@@ -4,7 +4,7 @@ title: "Link: finite groups"
 
 This section connects the chapter with A8, Representation Theory of Finite Groups. Nothing later in this volume depends on it. A representation of a group $G$ on $V$ is a homomorphism from $G$ to $\operatorname{GL}(V)$.
 
-## Averaging over a finite group {#sec:ssla-link-a8 link=A8}
+## Averaging over a finite group {#sec:ssla-link-a8-finite link=A8}
 
 Maschke's theorem in A8 has the same form as @thm:ssla-weyl. Let $G$ be a finite group and let $V$ be a representation of $G$ of finite dimension over $\mathbb{C}$. Then every invariant subspace $W$ has an invariant complement. The proof starts with any linear projection $\pi$ of $V$ onto $W$, and it takes the average
 $$ \bar\pi = \frac{1}{\lvert G \rvert} \sum_{g \in G} g\pi g^{-1} . $$ {#eq:ssla-average}
@@ -35,7 +35,7 @@ This passage from $\mathfrak{sl}_2(\mathbb{C})$ to a compact group is Weyl's uni
 | what must not be $0$ | $\lvert G \rvert$ in the field | $\dim L$ in the field |
 | where it can fail | characteristic $p$ dividing $\lvert G \rvert$ | characteristic $p$ |
 
-The averaging proof needs integration, and it gives more, such as an invariant inner product. The algebraic proof needs only traces and linear equations, so a computer can follow each step. In @exr:ssla-weyl-su2 you carry out the averaging for $\mathfrak{sl}_2$.
+The algebraic proof needs only traces and linear equations. In @exr:ssla-weyl-su2 you carry out the averaging for $\mathfrak{sl}_2$.
 
 ::: check chk:ssla-link-a8
 1. Let the group of two elements act on $\mathbb{C}^2$ by exchanging $e_1$ and $e_2$. Average the projection onto $W = \mathbb{C}(e_1 + e_2)$ with kernel $\mathbb{C}e_2$.

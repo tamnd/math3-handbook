@@ -16,7 +16,7 @@ The action of $e$ on $\mathbb{C}^2$, drawn in the real plane. The operator $e$ s
 
 In fact the converse of Weyl's theorem holds. If $L \neq 0$ and every module of finite dimension over $\mathbb{C}$ is a sum of irreducible modules, then $L$ is semisimple (@exr:ssla-converse).
 
-What goes wrong in the proof? For $\mathbb{C}e$ on $\mathbb{C}^2$ the trace form is $0$, since $e^2 = 0$. So there is no dual basis and no Casimir element.
+For $\mathbb{C}e$ on $\mathbb{C}^2$ the trace form is $0$, since $e^2 = 0$. So there is no dual basis and no Casimir element.
 
 ## Characteristic $p$
 
@@ -40,7 +40,7 @@ with $w_{-1} = 0$. These are the rules @eq:ssla-vm for $m = 0$, without an end. 
 Since $ew_1 = 0$, the span $W$ of $w_1, w_2, \dots$ is a submodule. A complement would have dimension $1$, so it would be a trivial module. But $f$ is injective on $V$, and it acts as $0$ on no line. So $W$ has no complement.
 :::
 
-This is a module of the kind that Chapter 11 studies for every semisimple algebra. The two values of the Casimir element are the same here: $ef + \tfrac12h^2 + fe$ is $0$ on $w_0$ and on $w_1$, so on all of $V$. The trace of $c$ is not defined, and the proof has no other way to separate $W$ from the quotient.
+Chapter 11 studies modules of this kind for every semisimple algebra. Here $ef + \tfrac12h^2 + fe$ is $0$ on all of $V$, so it cannot separate $W$ from the quotient.
 
 ## Levi's theorem and Ado's theorem
 
@@ -61,7 +61,7 @@ $$ \omega(x, y) = xg(y) - yg(x) - g([x, y]) . $$ {#eq:ssla-whitehead-two}
 
 With this $g$, put $\sigma' = \sigma - g$. Then $[\sigma'(x), \sigma'(y)] = [\sigma(x), \sigma(y)] - xg(y) + yg(x)$, and by @eq:ssla-whitehead-two this is $\sigma'([x, y])$. So $\sigma'(S_0)$ is a subalgebra, and @eq:ssla-levi holds. An induction on $\dim L$ then gives the case where $R$ is not abelian. The proof of the second lemma also uses a Casimir element. [@jacobson1962, Chapter III] proves both lemmas of Whitehead and Levi's theorem.
 
-Ado's theorem says that every Lie algebra $L$ of finite dimension over a field of characteristic $0$ has a faithful module of finite dimension. So $L$ is isomorphic to a subalgebra of some $\mathfrak{gl}_n$. When the center of $L$ is $0$, the adjoint module is faithful, and there is nothing more to prove. So the theorem holds for every semisimple algebra. The difficulty is an algebra with a center. The Heisenberg algebra needs the module of the $3 \times 3$ matrices, since its adjoint module is not faithful. A proof is in [@jacobson1962, Chapter VI].
+Ado's theorem says that every Lie algebra $L$ of finite dimension over a field of characteristic $0$ has a faithful module of finite dimension. So $L$ is isomorphic to a subalgebra of some $\mathfrak{gl}_n$. When the center of $L$ is $0$, as for semisimple $L$, the adjoint module is faithful. The difficulty is an algebra with a center. A proof is in [@jacobson1962, Chapter VI].
 
 ::: check chk:ssla-limits
 1. Let $L = \mathbb{C}h$ act on a module by a diagonalizable operator. Does every submodule have a complement?

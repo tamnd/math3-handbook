@@ -2,7 +2,7 @@
 title: Consequences
 ---
 
-Weyl's theorem applies to every module, and some useful modules are not the ones that we start with. In this section we apply it to $\mathfrak{gl}(V)$ and to a module built from a derivation.
+We apply Weyl's theorem to $\mathfrak{gl}(V)$ and to a module built from a derivation.
 
 ## The parts of a matrix lie in $L$
 
@@ -92,7 +92,7 @@ The summand $V(2)$ is the corner itself, and $V(0)$ is spanned by $\operatorname
 :::
 
 ::: figure fig:ssla-isotypic {fig=a9-ssla-isotypic width=0.9}
-The module $\mathfrak{sl}_3$ of the corner $\mathfrak{sl}_2$. The columns are the eigenvalues of $h$, and each dot is one basis vector. The three shaded bands are the isotypic components for $V(2)$, $V(1)$ and $V(0)$, with the dimensions $3$, $4$ and $1$.
+The module $\mathfrak{sl}_3$ of the corner $\mathfrak{sl}_2$. The columns are the eigenvalues of $h$, and each dot is one basis vector, with $z = \operatorname{diag}(1, 1, -2)$. The three shaded bands are the isotypic components for $V(2)$, $V(1)$ and $V(0)$, with the dimensions $3$, $4$ and $1$.
 :::
 
 ::: example ex:ssla-isotypic-sl3 (Two modules of $\mathfrak{sl}_3$)

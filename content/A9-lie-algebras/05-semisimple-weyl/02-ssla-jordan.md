@@ -56,7 +56,7 @@ So $x$ is semisimple exactly when $x_n = 0$. It is [[ad-nilpotent-element|ad-nil
 
 ## The parts of a matrix
 
-When $L$ consists of matrices, $x$ also has parts as a matrix. Are they the same? First we compare them in $\mathfrak{gl}(V)$.
+When $L$ consists of matrices, $x$ also has parts as a matrix. We compare the two pairs.
 
 Let $V$ be a space of finite dimension over $\mathbb{C}$, and let $x = s + n$ be the Jordan-Chevalley decomposition of $x \in \mathfrak{gl}(V)$. Choose a basis of $V$ with $s = \operatorname{diag}(a_1, \dots, a_m)$. Then $[s, E_{ij}] = (a_i - a_j)E_{ij}$, so $\operatorname{ad} s$ is diagonalizable on $\mathfrak{gl}(V)$. The map $\operatorname{ad} n$ is nilpotent by @lem:nsol-ad-of-nilpotent. The two commute, since $[\operatorname{ad} s, \operatorname{ad} n] = \operatorname{ad}[s, n] = 0$. So on $\mathfrak{gl}(V)$
 $$ (\operatorname{ad} x)_s = \operatorname{ad} s, \qquad (\operatorname{ad} x)_n = \operatorname{ad} n . $$ {#eq:ssla-ad-parts}

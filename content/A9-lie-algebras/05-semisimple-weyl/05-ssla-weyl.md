@@ -42,7 +42,7 @@ As operators, $x\varphi = x_W\varphi - \varphi x_V$. This is a module, since
 $$ x(y\varphi) = x_Wy_W\varphi - x_W\varphi y_V - y_W\varphi x_V + \varphi y_Vx_V . $$
 The two middle terms together do not change when we exchange $x$ and $y$. So $x(y\varphi) - y(x\varphi) = [x, y]_W\varphi - \varphi[x, y]_V = [x, y]\varphi$.
 
-By @eq:ssla-hom-action, $x\varphi = 0$ for all $x \in L$ exactly when $\varphi$ is a homomorphism of $L$-modules.
+By @eq:ssla-hom-action, $x\varphi = 0$ for all $x \in L$ exactly when $\varphi$ is a homomorphism of $L$-modules. The proof finds such a $\varphi$ with the lemma, in the space on the left of @fig:ssla-hom-trick.
 
 ::: theorem thm:ssla-weyl (Weyl's theorem)
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$, and let $V$ be an $L$-module of finite dimension. Then every submodule $W$ of $V$ has a complement. So $V$ is a direct sum of irreducible submodules.
@@ -64,7 +64,7 @@ The second claim follows by induction on $\dim V$. If $V$ is $0$ or irreducible,
 On the left, the module $\mathcal{V}$ of the maps $\varphi : V \to W$ that are a number $a$ on $W$. The maps with $a = 0$ form $\mathcal{W}$. The lemma gives the invariant line $\mathbb{C}\psi$, which meets the level $a = 1$ in the point $\psi$. On the right, this $\psi$ is a projection of $V$ onto $W$, and its kernel is the complement.
 :::
 
-In @fig:ssla-hom-trick the lemma works in the space on the left, and the theorem is about the space on the right. The proof did not use the results of Section 5.2.
+The proof did not use the results of Section 5.2.
 
 The theorem is the statement of A6 about modules over a ring. Let $R \subseteq \operatorname{End}(V)$ be the algebra of all sums of products of operators $x_V$, together with $\operatorname{id}$. The $R$-submodules of $V$ are the $L$-submodules. So $V$ is a [[semisimple-module|semisimple module]] over $R$ in the sense of A6 (@def:ssm-semisimple-module, @thm:ssm-equivalent), and the results of A6 about such modules hold for $V$.
 
@@ -90,37 +90,20 @@ Input: the matrices $X_1, \dots, X_d$ of a Lie algebra on $\mathbb{Q}^n$, and an
 
 The matrix $MP$ is then an invariant projection onto the submodule. Conversely, a complement gives such a projection, so step 3 gives the right answer. The algorithm does not need $L$ to be semisimple. In our tests it finds the complement $V(2)$ in $V(1) \otimes V(1)$, and it answers that $\mathbb{C}e_1 \subseteq \mathbb{C}^2$ has no complement under $\mathbb{C}e$. For large modules it is cheaper to work first on the eigenspaces of the Casimir element, since each of them is a submodule.
 
+The equations $PX_i = A_iP$ for one matrix $X_i$ are written by this loop, where `equation` adds a new row of zeros to the system.
+
 ```go file=examples/A9/casimir/casimir.go region=complement
 for a := range r {
-    for k := range r { // entry (a, k) of p W = 1
+    for j := range n { // entry (a, j) of p x - act p = 0
         row := equation()
-        for j := range n {
-            row[a*n+j].Set(incl[j][k])
+        for b := range n {
+            row[a*n+b].Add(row[a*n+b], x[b][j])
         }
-        rhs = append(rhs, algebras.Identity(r)[a][k])
-    }
-}
-for _, x := range m {
-    act, err := restrict(x, incl) // x W = W act
-    if err != nil {
-        return nil, err // the span of the w_k is not a submodule
-    }
-    for a := range r {
-        for j := range n { // entry (a, j) of p x - act p = 0
-            row := equation()
-            for b := range n {
-                row[a*n+b].Add(row[a*n+b], x[b][j])
-            }
-            for b := range r {
-                row[b*n+j].Sub(row[b*n+j], act[a][b])
-            }
-            rhs = append(rhs, new(big.Rat))
+        for b := range r {
+            row[b*n+j].Sub(row[b*n+j], act[a][b])
         }
+        rhs = append(rhs, new(big.Rat))
     }
-}
-p, err := Solve(rows, rhs, r*n)
-if err != nil {
-    return nil, err // no complement exists
 }
 ```
 

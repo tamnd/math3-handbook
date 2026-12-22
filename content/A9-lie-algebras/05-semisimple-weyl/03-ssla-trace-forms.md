@@ -42,17 +42,6 @@ Input: the matrix $G$ with the entries $\beta(x_i, x_j)$ of a symmetric form ove
 
 The $k$-th entry of $Gq$ is $\beta(x_k, \sum_j q_jx_j)$, so step 1 is @eq:ssla-dual. The matrix $Q$ is $G^{-1}$, which is symmetric.
 
-```go file=examples/A9/casimir/casimir.go region=dual
-for i := range d {
-    row, err := Solve(g, id[i], d) // form(x_k, y_i) = 1 for k = i and 0 for k != i
-    if err != nil {
-        return nil, err // the form is degenerate
-    }
-    q[i] = row
-}
-return q, nil
-```
-
 ::: example ex:ssla-dual-sl2 (Dual bases in $\mathfrak{sl}_2$)
 Under $\operatorname{tr}(xy)$ on $\mathbb{C}^2$, the nonzero values on the basis are $\operatorname{tr}(ef) = 1$ and $\operatorname{tr}(h^2) = 2$. So the dual basis of $e, h, f$ is $f, \tfrac12h, e$ (@fig:ssla-dual-bases). Under $\kappa = 4\operatorname{tr}(xy)$ the dual basis is $\tfrac14f, \tfrac18h, \tfrac14e$: when the form grows by a factor, the dual basis shrinks by it.
 :::

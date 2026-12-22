@@ -94,7 +94,7 @@ On the adjoint module, the Casimir element of $\kappa$ is $1$ by @prop:ssla-casi
 Let $V = \mathbb{C}^3$ with the standard basis $e_1, e_2, e_3$, and keep the form $\operatorname{tr}(xy)$. The matrix of $c$ on $V \otimes V$ has the eigenvalue $\tfrac{20}{3}$ six times and $\tfrac83$ three times. The eigenspaces are submodules. They are the symmetric and the skew tensors. On $V \otimes V^*$ the eigenvalues are $6$, eight times, and $0$ once. The eigenspaces are the submodules $\mathfrak{sl}_3$ and $\mathbb{C}\operatorname{id}$ of $\mathfrak{gl}(V) \cong V \otimes V^*$. The package `examples/A9/casimir` computes these numbers.
 :::
 
-In both products of @ex:ssla-casimir-tensor, the Casimir element cuts the module into submodules. When two irreducible submodules have different values, $c$ separates them. This is the main tool of the next section.
+So the Casimir element separates irreducible submodules on which it has different values. The next section uses this.
 
 ::: check chk:ssla-casimir
 1. For which $V(m)$ is the Casimir element of the Killing form of $\mathfrak{sl}_2$ equal to $3$?

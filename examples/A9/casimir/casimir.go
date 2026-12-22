@@ -111,7 +111,6 @@ func Complement(m Module, w [][]*big.Rat) ([][]*big.Rat, error) {
 		rows = append(rows, row)
 		return row
 	}
-	// region complement
 	for a := range r {
 		for k := range r { // entry (a, k) of p W = 1
 			row := equation()
@@ -126,6 +125,7 @@ func Complement(m Module, w [][]*big.Rat) ([][]*big.Rat, error) {
 		if err != nil {
 			return nil, err // the span of the w_k is not a submodule
 		}
+		// region complement
 		for a := range r {
 			for j := range n { // entry (a, j) of p x - act p = 0
 				row := equation()
@@ -138,12 +138,12 @@ func Complement(m Module, w [][]*big.Rat) ([][]*big.Rat, error) {
 				rhs = append(rhs, new(big.Rat))
 			}
 		}
+		// endregion
 	}
 	p, err := Solve(rows, rhs, r*n)
 	if err != nil {
 		return nil, err // no complement exists
 	}
-	// endregion
 	pm := make([][]*big.Rat, r)
 	for a := range r {
 		pm[a] = p[a*n : (a+1)*n]
