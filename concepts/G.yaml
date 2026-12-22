@@ -6804,10 +6804,10 @@
 - id: elliptic-point-fuchsian
   term:
     en: elliptic point of the Fuchsian group
-    vi: điểm elliptic của nhóm Fuchs
+    vi: điểm eliptic của nhóm Fuchs
   forms:
     en: [elliptic points of Fuchsian groups, elliptic point of a Fuchsian group]
-    vi: [các điểm elliptic của nhóm Fuchs]
+    vi: [các điểm eliptic của nhóm Fuchs]
   home: G6/10-fuchsian-groups/02-fuch-groups
   prerequisites: [fuchsian-group, stabilizer]
   mathlib: none

@@ -10321,6 +10321,9 @@ symbols:
   - latex: 'X(\mathbb{F}_q)'
     meaning: the set of the points of a variety X with coordinates in the finite field F_q
     volume: G7
+    local:
+      - scope: G6/10-fuchsian-groups
+        meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
   - latex: '\varphi^*'
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
@@ -10389,10 +10392,6 @@ symbols:
   - latex: 'D_p'
     meaning: the Dirichlet domain with the centre p
     concept: dirichlet-domain
-    volume: G6
-  - latex: 'X(\Gamma)'
-    meaning: the modular curves of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
-    concept: modular-curve
     volume: G6
   - latex: 'X_0(N)'
     meaning: the modular curve of the group Gamma_0(N)
