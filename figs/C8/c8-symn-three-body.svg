@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.86pt" height="234.07pt" viewBox="0 0 310.86 234.07">
 <!-- figure c8-symn-three-body from figs/C8/c8-symn-three-body.py, function three; fig:symn-three-body -->
-<metadata id="m3-figure">{"name": "c8-symn-three-body", "source": "figs/C8/c8-symn-three-body.py", "function": "three", "labels": ["fig:symn-three-body"], "sha256": "3709da1a6b4c80b3ad786be457c4bebee5637244ee67b2441f46da5fcff0139e", "alt": "Three curves in the plane that wind around each other and drift to the upper left. A dashed straight line runs through them, with short ticks at equal distances: the path of the center of mass. A dot marks the start of each curve."}</metadata>
+<metadata id="m3-figure">{"name": "c8-symn-three-body", "source": "figs/C8/c8-symn-three-body.py", "function": "three", "labels": ["fig:symn-three-body"], "sha256": "aa538ee53b50aac03294c8f6c440a3c2ca789a7c2555a990133f3c0db98185b4", "alt": "Three curves in the plane that wind around each other and drift to the upper left. A dashed straight line runs through them, with short ticks at equal distances: the path of the center of mass. A dot marks the start of each curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

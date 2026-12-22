@@ -11,13 +11,13 @@ Let $h \colon Q \to Q$ be a smooth map. Its **tangent lift** is the map
 $$ Th \colon TQ \to TQ , \qquad Th(p, v) = \bigl( h(p), dh_p(v) \bigr) . $$ {#eq:symn-tangent-lift}
 :::
 
-In a chart, $Th(q, v) = (h(q), Dh(q)v)$ with the Jacobian matrix $Dh$. The definition has a meaning for motions. If $\gamma$ is a curve in $Q$, then by the chain rule (@thm:tgt-chain-rule) the curve $h \circ \gamma$ has the velocity $dh_{\gamma(t)}(\gamma'(t))$. So the lift of $h \circ \gamma$ is $Th$ applied to the lift of $\gamma$. The chain rule also gives $T(h \circ k) = Th \circ Tk$.
+In a chart, $Th(q, v) = (h(q), Dh(q)v)$ with the Jacobian matrix $Dh$. The definition has a meaning for motions. If $\gamma$ is a curve in $Q$, then by the chain rule (@thm:tgt-chain-rule) the curve $h \circ \gamma$ has the velocity $dh_{\gamma(t)}(\gamma'(t))$. So the lift of $h \circ \gamma$ is $Th$ applied to the lift of $\gamma$. The chain rule also gives $T(h \circ k) = Th \circ Tk$. In @fig:symn-tangent-lift the map bends the grid, and it carries the velocity along with the curve.
 
 ::: figure fig:symn-tangent-lift {fig=c8-symn-tangent-lift width=0.95}
 A map $h$ of the plane and its tangent lift. (a) A curve with its velocity $v$ at the point $p$, on a square grid. (b) The image of the curve and of the grid under $h$. The velocity of the new curve at $h(p)$ is $dh_p(v)$.
 :::
 
-In @fig:symn-tangent-lift the map bends the grid, and it carries the velocity along with the curve. For a shift $h(\mathbf{x}) = \mathbf{x} + \mathbf{b}$ the lift is $(\mathbf{x} + \mathbf{b}, \mathbf{v})$. For a rotation $h(\mathbf{x}) = R\mathbf{x}$ it is $(R\mathbf{x}, R\mathbf{v})$.
+For a shift $h(\mathbf{x}) = \mathbf{x} + \mathbf{b}$ the lift is $(\mathbf{x} + \mathbf{b}, \mathbf{v})$. For a rotation $h(\mathbf{x}) = R\mathbf{x}$ it is $(R\mathbf{x}, R\mathbf{v})$.
 
 ## Symmetries
 

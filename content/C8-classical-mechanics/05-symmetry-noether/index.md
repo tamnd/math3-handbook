@@ -8,7 +8,7 @@ A point moves in a field of force that does not change when you shift the whole 
 (a) A field whose potential energy depends only on $x$, drawn by its level lines. It does not change under shifts along $z$, and $mz'$ is the same at each point of the motion. (b) A field that does not change under rotations about the origin. Here the angular momentum $M$ is constant. The dots are the starts.
 :::
 
-Chapter 1 proved such laws one at a time, each with its own calculation. This chapter has one theorem for all of them. Emmy Noether published it in 1918: if a one-parameter group of maps of the configuration space keeps the Lagrangian, then a certain function on $TQ$ is constant along every motion, and the theorem gives a formula for it. For a larger group, the constants fit together into one map, the momentum map.
+Chapter 1 proved such laws one at a time, each with its own calculation. This chapter has one theorem for all of them. Emmy Noether published it in 1918. If a one-parameter group of maps of the configuration space keeps the Lagrangian, then a certain function on $TQ$ is constant along every motion. The theorem gives a formula for it. For a larger group, the constants fit together into one map, the momentum map.
 
 A constant of motion is more than a check of a computation. It removes a degree of freedom. The spherical pendulum has two coordinates, and after we use its symmetry it is a problem on a line. The chapter also shows the limits of the method. Some symmetries of the equations give scaling laws in place of constants. And no symmetry of the space gives the Runge-Lenz vector.
 

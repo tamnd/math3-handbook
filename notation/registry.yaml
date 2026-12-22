@@ -8590,6 +8590,16 @@ symbols:
     concept: constraint-force
     volume: C8
   # C8 Classical Mechanics, Chapter 5
+  - latex: 'Th'
+    meaning: the tangent lift of a map h of the configuration space, the map (p, v) to (h(p), dh_p(v)) of TQ
+    concept: tangent-lift
+    volume: C8
+  - latex: 'X'
+    meaning: a vector field on the configuration space, the generator of a one-parameter group
+    volume: C8
+  - latex: 'h_s'
+    meaning: a one-parameter group of maps of the configuration space, with the parameter s
+    volume: C8
   - latex: 'I_X'
     meaning: the function <dL/dv, X> on TQ that a vector field X on the configuration space gives, the Noether integral if X keeps L
     concept: noether-theorem
@@ -8600,7 +8610,7 @@ symbols:
     volume: C8
   - latex: '\hat{L}'
     meaning: the Lagrangian L(q, w/u, t) u on the product of the configuration space and the time axis
-    concept: lagrangian-system
+    concept: noether-theorem
     volume: C8
   - latex: '\langle . \rangle_\tau'
     meaning: the average of a function of the time from 0 to tau

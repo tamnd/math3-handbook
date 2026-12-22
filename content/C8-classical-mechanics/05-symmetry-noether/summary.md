@@ -20,7 +20,7 @@ title: Summary
 | $Th$ | the tangent lift of $h$ | @sec:symn-actions |
 | $h_s$, $X$ | a one-parameter group and its generator | @sec:symn-actions |
 | $I_X$ | the function $\langle\partial L/\partial v, X\rangle$ on $TQ$ | @sec:symn-noether |
-| $\xi_Q$, $J$ | the generator of $\xi \in \mathfrak{g}$, and the momentum map | @sec:symn-momentum-map |
+| $\xi_Q$, $J$ | the vector field of $\xi \in \mathfrak{g}$, and the momentum map | @sec:symn-momentum-map |
 | $\mathbf{P}$, $\mathbf{M}$, $\mathbf{K}$ | the momentum, the angular momentum and $m\mathbf{X} - t\mathbf{P}$ | @sec:symn-momentum-map |
 | $\hat{L}$, $(w, u)$ | the Lagrangian on $Q \times \mathbb{R}$ and its velocities | @sec:symn-time |
 | $c$, $\psi$, $R$ | the fixed momentum, the solved velocity and Routh's function | @sec:symn-routh |
