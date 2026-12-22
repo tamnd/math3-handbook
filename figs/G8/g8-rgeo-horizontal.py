@@ -48,9 +48,9 @@ for t in np.linspace(0, 6, 13):
     assert abs(d1 @ d2) / np.linalg.norm(d1) / np.linalg.norm(d2) < 1e-8
     assert np.linalg.norm(st(math.pi, t) - st(0, t + math.pi)) < 1e-12
     assert np.linalg.norm(base(t) - base(t + math.pi)) < 1e-12
-ALT = ("On the left a pale torus in space with a thick circle and eight thin circles on it, each of which meets the "
-       "thick circle at two points at a right angle. On the right a sphere with a thick great circle and eight points "
-       "on it.")
+ALT = ("On the left a pale torus in space with a thick circle on it, dashed where the torus hides it, and thin curves "
+       "that cross the thick circle at right angles. On the right a sphere with a thick great circle, dashed on the far "
+       "side, and points on its near half.")
 
 
 def thick(ax, cam, pts, inside):
