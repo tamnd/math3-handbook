@@ -2,7 +2,7 @@
 title: "Poincaré recurrence"
 ---
 
-Take a picture of $124 \times 124$ pixels, and move the pixel $(i, j)$ to $(2i + j, \, i + j)$, with both numbers taken modulo $124$. After two steps the picture is torn into strips, and after five steps it looks like noise. Go on, and after $15$ steps the picture is back, pixel for pixel. Why must the picture come back, and what is left of this when the pixels become points?
+Take a picture of $124 \times 124$ pixels, and move the pixel $(i, j)$ to $(2i + j, \, i + j)$, with both numbers taken modulo $124$. After two steps the picture is torn into strips (@fig:prc-opening), and after five steps it looks like noise. Go on, and after $15$ steps the picture is back, pixel for pixel. Why must the picture come back, and what is left of this when the pixels become points?
 
 ::: figure fig:prc-opening {fig=n16-prc-opening width=0.95}
 A picture of $124 \times 124$ pixels under the cat map, at the steps $0$, $1$, $2$, $5$, $10$ and $15$.

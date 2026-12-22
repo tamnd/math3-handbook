@@ -6,7 +6,7 @@ title: The picture that comes back
 
 The cat map is the map $T(x, y) = (2x + y, \, x + y)$ of the torus $\mathbb{T}^2$ (@def:sst-cat-map). Its matrix $A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ has the determinant $1$, so the inverse has integer entries too. Hence $T$ permutes the points $(i/N, j/N)$, our pixels.
 
-Some power of a permutation of a finite set is the identity. So each picture comes back after the least $t \ge 1$ with $A^t \equiv I$ modulo $N$. This is the period of the cat map on the grid, and N10 computes it (@alg:sst-cat-period). For $N = 124$ it is $15$, for $N = 128$ it is $96$, and for $N = 150$ it is $300$. In @fig:prc-periods no period is above $3N$, and it is $3N$ only for $N = 10$, $50$ and $250$.
+Some power of a permutation of a finite set is the identity. So each picture comes back, at the latest after the least $t \ge 1$ with $A^t \equiv I$ modulo $N$. This is the period of the cat map on the grid, and N10 computes it (@alg:sst-cat-period). For $N = 124$ it is $15$, for $N = 128$ it is $96$, and for $N = 150$ it is $300$. In @fig:prc-periods no period is above $3N$, and it is $3N$ only for $N = 10$, $50$ and $250$.
 
 ::: figure fig:prc-periods {fig=n16-prc-periods width=0.95}
 The period of the cat map on the grid of $N \times N$ pixels for $N \le 300$. The dashed line is $3N$.

@@ -43,8 +43,8 @@ def hopf(a, b):
     for n in range(4):
         a.helper((n, 0.3 + n), (n + 1, 1.3 + n))
     a.caption = "$x \\mapsto x + 1$"
-    b.region([(0, -1), (55, -1), (55, 1), (0, 1)], color="accent", k=0.75)
-    b.axes(0, 55, -6, 6, "n", "x", xticks=(10, 20, 30, 40, 50), yticks=(-4, -2, 2, 4, 6), over=1.2, zero="")
+    b.region([(0, -1), (58, -1), (58, 1), (0, 1)], color="accent", k=0.75)
+    b.axes(0, 58, -6, 6, "n", "x", xticks=(10, 20, 30, 40, 50), yticks=(-4, -2, 2, 4, 6), over=1.2, zero="")
     b.path([(n, v) for n, v in enumerate(ORBIT)], color="light", width=0.6)
     for n, v in enumerate(ORBIT):
         b.point((n, v), color="accent" if abs(v) <= 1 else "ink", r=1.4)

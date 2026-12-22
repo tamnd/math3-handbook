@@ -30,7 +30,7 @@ This is the **Hopf decomposition** of $T$ into the conservative part $C$ and the
 *Part 2.* Let $A' = A \cap C$ and $B = A' \setminus \bigcup_{n \ge 1} T^{-n}A'$. This is a wandering subset of $C$, so $\mu(B) = 0$. A point of $A'$ that returns to $A'$ only finitely often is in $\bigcup_{n \ge 0} T^{-n}B$, a null set.
 :::
 
-For $x \mapsto x + 1$ we can take $W = [0, 1)$, and $C = \emptyset$. But a map that keeps an infinite measure can be conservative.
+For $x \mapsto x + 1$ we can take $W = [0, 1)$, and $C = \emptyset$ (@fig:prc-hopf). But a map that keeps an infinite measure can be conservative.
 
 ::: example ex:prc-boole (Boole's map)
 Let $Tx = x - \frac1x$ for $x \ne 0$, and $T0 = 0$. The two solutions of $x - \frac1x = y$ are the roots of $x^2 - yx - 1 = 0$. One is negative, one is positive, both grow with $y$, and their sum is $y$. So the preimage of $[a, b]$ consists of two intervals with the total length $b - a$, up to the point $0$. Hence $T$ keeps the Lebesgue measure $m$, first of intervals and then of all Borel sets (@prop:salg-sigma-finite-uniqueness).
