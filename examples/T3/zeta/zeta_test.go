@@ -164,6 +164,9 @@ func TestNoLowZero(t *testing.T) {
 
 // The numbers in the tables of the chapter; run with -v to see them.
 func TestTables(t *testing.T) {
+	if !testing.Verbose() {
+		t.Skip("prints the tables only")
+	}
 	for _, u := range []float64{10, 100, 1000} {
 		t.Logf("t = %g: |ζ| at 2: %.4f, at 1/2: %.4f, at -1: %.4f; (t/2π)^{3/2} = %.4f", u, cmplx.Abs(Zeta(complex(2, u))),
 			cmplx.Abs(Zeta(complex(0.5, u))), cmplx.Abs(Zeta(complex(-1, u))), math.Pow(u/2/math.Pi, 1.5))
