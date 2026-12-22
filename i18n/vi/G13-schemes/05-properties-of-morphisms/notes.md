@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G13-schemes/05-properties-of-morphisms/notes.md
-source_hash: "7f4d780f"
+source_hash: "7b53b119"
 translator: agent
 reviewed_by: ""
 ---
