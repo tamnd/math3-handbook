@@ -89,7 +89,7 @@ So $g(\chi) = 0$ exactly when $r$ is not squarefree or has a common factor with 
 2. By @eq:anch-orthogonality-chi the number of solutions is
 $$ \sum_{x \bmod p} \frac{1}{p - 1} \sum_\chi \chi(x^k) \overline{\chi(a)} = \sum_\chi \overline{\chi(a)} \cdot \frac{1}{p - 1} \sum_x \chi^k(x) = \sum_{\chi^k = \chi_0} \overline{\chi(a)} . $$
 The set of these $\chi$ is closed under conjugation, so the bar can be left out. If $\psi(a) \neq 1$ for one of these characters, then replacing $\chi$ by $\psi\chi$ shows that the sum is $0$. Otherwise it is $d$. So the values are $0$ and $d$.
-3. Here $d = 4$, so there are $\frac{12}{4} = 3$ classes $a \not\equiv 0$: they are $1$, $2^4 \equiv 3$ and $3^4 \equiv 3^2 = 9$. Also $a \equiv 0$ has the solution $x \equiv 0$.
+3. Here $d = 4$, so there are $\frac{12}{4} = 3$ classes $a \not\equiv 0$: they are $1$, $2^4 \equiv 3$ and $4^4 \equiv 3^2 = 9$. Also $a \equiv 0$ has the solution $x \equiv 0$.
 :::
 
 ::: solution exr:anch-jacobi-sum

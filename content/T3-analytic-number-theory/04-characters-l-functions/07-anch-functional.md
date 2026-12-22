@@ -38,8 +38,7 @@ $$ \xi(s, \chi) = W(\chi) \, \xi(1 - s, \bar\chi) . $$ {#eq:anch-functional-equa
 ::: proof
 *Step 1: an integral for $\sigma > 1$.* The substitution $v = \frac{\pi n^2 t}{q}$ gives, for $n \ge 1$,
 $$ \int_0^\infty e^{-\pi n^2 t/q} \, t^{\frac{s + a}{2} - 1} \, dt = \Big( \frac q\pi \Big)^{\frac{s + a}{2}} \Gamma\Big( \frac{s + a}{2} \Big) \, n^{-s - a} . $$
-Multiply by $n^a \chi(n)$ and add over $n \ge 1$. The same computation with absolute values gives a finite result, so the sum and the integral can be exchanged. In $\theta(t, \chi)$ the terms for $n$ and $-n$ are equal, and the term for $n = 0$ is $0$. So
-$$ \xi(s, \chi) = \frac12 \int_0^\infty \theta(t, \chi) \, t^{\frac{s + a}{2} - 1} \, dt . $$
+Multiply by $n^a \chi(n)$ and add over $n \ge 1$. The same computation with absolute values gives a finite result, so the sum and the integral can be exchanged. In $\theta(t, \chi)$ the terms for $n$ and $-n$ are equal, and the term for $n = 0$ is $0$. So $\xi(s, \chi) = \frac12 \int_0^\infty \theta(t, \chi) \, t^{\frac{s + a}{2} - 1} \, dt$.
 
 *Step 2: the part near 0.* In the integral over $[0, 1]$ put $t = \frac1u$ and use @eq:anch-theta-rule at $\frac1u$, that is $\theta(\frac1u, \chi) = W(\chi) u^{\frac12 + a} \theta(u, \bar\chi)$. The exponent of $u$ becomes $\frac12 + a - \frac{s + a}{2} - 1 = \frac{1 - s + a}{2} - 1$. Hence
 $$ 2 \xi(s, \chi) = \int_1^\infty \Big( \theta(u, \chi) \, u^{\frac{s + a}{2} - 1} + W(\chi) \, \theta(u, \bar\chi) \, u^{\frac{1 - s + a}{2} - 1} \Big) du . $$ {#eq:anch-xi-integral}

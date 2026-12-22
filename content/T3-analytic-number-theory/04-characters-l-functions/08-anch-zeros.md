@@ -2,7 +2,7 @@
 title: Zeros of L-functions
 ---
 
-In this section $\chi$ is a primitive character modulo $q > 1$ with the parity $a$, unless we say something else.
+In this section $\chi$ is a primitive character modulo $q > 1$ with the parity $a$.
 
 ## Trivial and nontrivial zeros
 
