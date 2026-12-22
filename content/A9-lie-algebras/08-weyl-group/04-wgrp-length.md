@@ -38,7 +38,7 @@ In the first case $\operatorname{Inv}(ws_i) = s_i\operatorname{Inv}(w) \cup \{\a
 
 ## Deleting letters
 
-::: lemma lem:wgrp-deletion (The deletion condition)
+::: lemma lem:wgrp-deletion (The deletion condition) {lean="none: Mathlib has Coxeter systems, but does not make the Weyl group of a root system one"}
 Let $w = s_{i_1}s_{i_2}\cdots s_{i_k}$.
 
 1. If $w\alpha_j \in \Phi^-$ for a simple root $\alpha_j$, then $ws_j$ is the product of the word $(i_1, \dots, i_k)$ with one letter omitted.
@@ -61,7 +61,7 @@ In $A_2$ take the word $s_2s_1s_2s_1$. Follow $n$ with @eq:wgrp-step. We have $s
 
 ## The length formula
 
-::: proposition prop:wgrp-length-inversions (Length and inversions)
+::: proposition prop:wgrp-length-inversions (Length and inversions) {lean="none: needs the Weyl group as a Coxeter system with its length, which Mathlib does not give for root systems"}
 Let $w \in W$.
 
 1. $\ell(w) = n(w)$: the length is the number of positive roots that $w$ sends to negative roots.

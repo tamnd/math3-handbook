@@ -1,7 +1,7 @@
 ---
 title: "Hạng 2"
 source: content/A9-lie-algebras/07-root-systems/04-rsys-rank-two.md
-source_hash: "69b5e09f"
+source_hash: "1e39ca3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bây giờ ta chứng minh rằng bốn hình này là mọi hình có hạng $2
 
 Ta viết $A_1 \times A_1$, $A_2$, $B_2$ và $G_2$ cho các hệ nghiệm $R_2$, $R_3$, $R_4$ và $R_6$ của @ex:rsys-four, và cho mọi hệ nghiệm đẳng cấu với chúng.
 
-::: theorem thm:rsys-rank-two (Các hệ nghiệm hạng 2)
+::: theorem thm:rsys-rank-two (Các hệ nghiệm hạng 2) {lean="none: a classification of the root systems of rank 2; Mathlib does not state it"}
 Mọi hệ nghiệm hạng $2$ đẳng cấu với đúng một trong các hệ $A_1 \times A_1$, $A_2$, $B_2$ và $G_2$. Chúng có $4$, $6$, $8$ và $12$ nghiệm.
 :::
 

@@ -205,7 +205,7 @@ Altogether $N(D) \le N(C) - m(m - 1)/2 < N(C)$.
 :::
 
 ::: solution exr:blw-double-points
-Let a surface have the equation $h = 0$. In each chart of a blow-up we substitute in $h$ and divide by the highest power of the coordinate of $E$, as in @eq:blw-strict. The result is the equation of the strict transform. Every component of its zero set has dimension $2$. So a component over the centre would be the whole plane where the coordinate of $E$ is $0$. Then this coordinate would divide the result, but we divided by its highest power.
+Let a surface have the equation $h = 0$. In each chart of a blow-up we substitute in $h$ and divide by the highest power of the coordinate of $E$, as in @eq:blw-strict. The result is the equation of the strict transform. Indeed, every component of its zero set has dimension $2$. So a component over the centre would be the whole plane where the coordinate of $E$ is $0$. Then this coordinate would divide the result, but we divided by its highest power.
 
 1. Let $X_n$ be the surface $xy = z^{n + 1}$ for $n \ge 0$. The surface $X_0$ is isomorphic to a plane. For $n \ge 1$ the only singular point is $0$, because the derivatives $y$ and $x$ vanish only for $x = y = 0$, and then $z = 0$. Let $A$ be the line $x = z = 0$ and $B$ the line $y = z = 0$ on $X_n$. We prove two statements by induction for $n \ge 1$. The exceptional curves form a chain $C_1, \dots, C_n$ of curves isomorphic to $\mathbb{P}^1$, and curves that meet have one common point. The strict transforms of $A$ and $B$ are disjoint, that of $A$ meets only $C_1$, and that of $B$ meets only $C_n$.
 

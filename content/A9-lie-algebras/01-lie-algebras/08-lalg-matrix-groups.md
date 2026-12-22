@@ -12,7 +12,7 @@ The matrix exponential of @def:matrix-exponential gives curves in these groups. 
 
 If $X \in \mathfrak{so}_n$, then $X^{\mathsf T} = -X$, and $(e^{tX})^{\mathsf T} = e^{-tX} = (e^{tX})^{-1}$. So $e^{tX} \in O_n$. If $X \in \mathfrak{sp}_{2n}$, then $X^{\mathsf T} J_n = J_n(-X)$. Induction gives $(X^{\mathsf T})^k J_n = J_n (-X)^k$, and summing the series gives $e^{tX^{\mathsf T}} J_n = J_n e^{-tX}$. So $(e^{tX})^{\mathsf T} J_n e^{tX} = J_n e^{-tX} e^{tX} = J_n$, and $e^{tX} \in Sp_{2n}(\mathbb{R})$.
 
-::: proposition prop:lalg-det-exp (The determinant of an exponential)
+::: proposition prop:lalg-det-exp (The determinant of an exponential) {lean="none: the proof triangularizes the matrix over ℂ and takes the exponential of a triangular matrix; the proof is long"}
 For every real or complex $n \times n$ matrix $X$, $\det e^{X} = e^{\operatorname{tr} X}$.
 :::
 
@@ -42,7 +42,7 @@ The symmetric matrices of $SL_2(\mathbb{R})$ with rows $(1 + a, b)$ and $(b, 1 +
 
 ## The group commutator
 
-::: proposition prop:lalg-group-commutator (The group commutator)
+::: proposition prop:lalg-group-commutator (The group commutator) {lean="none: an expansion of exponentials to second order; the analysis of the error terms is long"}
 Let $X$ and $Y$ be real $n \times n$ matrices, and put $C(t) = e^{tX} e^{tY} e^{-tX} e^{-tY}$. Then
 $$ C(t) = I + t^2 [X, Y] + t^3 R(t) , $$ {#eq:lalg-group-commutator}
 where each entry of $R(t)$ is a power series in $t$ that converges for all $t$. In particular $R(t)$ is bounded for $|t| \le 1$.

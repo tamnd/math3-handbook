@@ -15,7 +15,7 @@ The product is defined, because the inner sum is finite. Suppose that $\mu \leq 
 
 Let $V$ be a highest weight module of highest weight $\lambda \in H^*$. Its weight spaces have finite dimension, and its weights are $\leq \lambda$ (@thm:hwm-structure). So $\operatorname{ch} V = \sum_\mu (\dim V_\mu)e^\mu$ is in $\mathcal{E}$, and we define $\operatorname{ch}$ in the same way for the submodules and the quotients of $V$. The rule $\operatorname{ch} V = \operatorname{ch} U + \operatorname{ch}(V/U)$ for a submodule $U$ holds with the proof of @prop:wchf-character-ring.
 
-::: lemma lem:wchf-verma-character (The character of a Verma module)
+::: lemma lem:wchf-verma-character (The character of a Verma module) {lean="none: Mathlib has no Verma modules and no formal characters of modules of infinite dimension"}
 In $\mathcal{E}$ the Weyl denominator is invertible, and for every $\lambda \in H^*$
 $$ \operatorname{ch} M(\lambda) = e^\lambda\prod_{\alpha \in \Phi^+} (1 - e^{-\alpha})^{-1}, \qquad D \cdot \operatorname{ch} M(\lambda) = e^{\lambda + \rho} . $$
 :::
@@ -32,7 +32,7 @@ Let $\lambda \in \Lambda^+$. Which characters $\operatorname{ch} M(\mu)$ can occ
 $$ S = \{\mu \in H^* : \mu \leq \lambda \text{ and } \lvert\mu + \rho\rvert = \lvert\lambda + \rho\rvert\} . $$
 These $\mu$ are in $\lambda - Q^+ \subseteq \Lambda \subseteq E$, and $\mu + \rho$ is on a sphere of $E$. A lattice has finitely many points on a sphere, so $S$ is finite. By @prop:wchf-casimir-value the Casimir element $c$ acts on a highest weight module as one and the same number when the highest weight is in $S$.
 
-::: lemma lem:wchf-verma-expansion (Expansion in Verma characters)
+::: lemma lem:wchf-verma-expansion (Expansion in Verma characters) {lean="none: needs Verma modules and composition series, which Mathlib does not have for Lie modules"}
 Let $\lambda \in \Lambda^+$, with the finite set $S$ above. There are integers $a_\mu$ for $\mu \in S$, with $a_\lambda = 1$, such that
 $$ \operatorname{ch} L(\lambda) = \sum_{\mu \in S} a_\mu \operatorname{ch} M(\mu) . $$
 :::
@@ -51,7 +51,7 @@ with integers $b_{\mu\nu} \geq 0$. Number the elements of $S$ so that smaller we
 
 ## The formula
 
-::: theorem thm:wchf-character-formula (Weyl character formula)
+::: theorem thm:wchf-character-formula (Weyl character formula) {lean="none: Mathlib has no Weyl character formula in v4.36.0"}
 Let $\lambda \in \Lambda^+$. Then
 $$ \operatorname{ch} L(\lambda) = \frac{\displaystyle\sum_{w \in W} \varepsilon(w)\, e^{w(\lambda + \rho)}}{\displaystyle\sum_{w \in W} \varepsilon(w)\, e^{w\rho}} . $$ {#eq:wchf-character-formula}
 :::

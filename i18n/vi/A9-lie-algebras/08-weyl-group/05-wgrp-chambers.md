@@ -1,7 +1,7 @@
 ---
 title: "Nhóm và các buồng"
 source: content/A9-lie-algebras/08-weyl-group/05-wgrp-chambers.md
-source_hash: "c3d3ed7a"
+source_hash: "47e28570"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Theo Mục 7.6 mỗi phép phản xạ $s_\alpha$ đưa buồng lên buồng và
 $$ C(w\Delta) = wC(\Delta) . $$ {#eq:wgrp-equivariant}
 Vậy tương ứng một-một của @prop:rsys-chambers-bases tương thích với $W$.
 
-::: theorem thm:wgrp-regular (Tác động trên các buồng và các cơ sở nghiệm)
+::: theorem thm:wgrp-regular (Tác động trên các buồng và các cơ sở nghiệm) {lean="none: needs Weyl chambers, which Mathlib does not have"}
 $W$ tác động tự do và bắc cầu trên tập các buồng Weyl của $\Phi$, và cả trên tập các cơ sở nghiệm. Nói cách khác, với hai buồng $C'$ và $C''$ có đúng một $w \in W$ với $wC' = C''$, và điều tương tự đúng cho các cơ sở nghiệm. Vậy $\lvert W\rvert$ là số buồng.
 :::
 
@@ -65,7 +65,7 @@ Hai hành lang từ $C$ đến $s_1s_2C$ trong $A_2$. (a) Từ ngắn nhất $s_
 Bây giờ ta cho $W$ tác động lên toàn bộ $E$. Buồng cơ bản đóng là tập
 $$ \overline{C} = \{v \in E : (v, \alpha_i) \geq 0 \text{ với } 1 \leq i \leq \ell\} . $$ {#eq:wgrp-closed-chamber}
 
-::: proposition prop:wgrp-fundamental-domain (Buồng đóng và các quỹ đạo)
+::: proposition prop:wgrp-fundamental-domain (Buồng đóng và các quỹ đạo) {lean="none: needs Weyl chambers, which Mathlib does not have"}
 Mọi quỹ đạo của $W$ trong $E$ gặp $\overline{C}$ tại đúng một điểm.
 :::
 
@@ -77,7 +77,7 @@ $$ 0 \leq (v, \alpha_i) = (wv, w\alpha_i) = (v', w\alpha_i) \leq 0 . $$ {#eq:wgr
 Vậy $(v, \alpha_i) = 0$ và $s_iv = v$. Do đó $(ws_i)v = v'$, và $ws_i$ ngắn hơn $w$. Theo giả thiết quy nạp $v = v'$, và $ws_i$ là một tích của các phép phản xạ đơn cố định $v$. Vậy $w = (ws_i)s_i$ cũng là một tích như thế.
 :::
 
-::: proposition prop:wgrp-stabilizer (Các nhóm con ổn định)
+::: proposition prop:wgrp-stabilizer (Các nhóm con ổn định) {lean="none: needs Weyl chambers and the generation by simple reflections; Mathlib has neither"}
 Cho $v \in \overline{C}$. [[stabilizer|Nhóm con ổn định]] của $v$ trong $W$ được sinh bởi các phép phản xạ đơn $s_i$ với $(v, \alpha_i) = 0$.
 :::
 

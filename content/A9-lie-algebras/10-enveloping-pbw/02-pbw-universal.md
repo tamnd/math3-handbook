@@ -54,7 +54,7 @@ So the theory of modules over $L$ is a part of the theory of modules over rings.
 
 The product $L \times M$ of two Lie algebras has the bracket $[(x, y), (x', y')] = ([x, x'], [y, y'])$. The tensor product of two algebras $A \otimes B$ has the product $(a \otimes b)(a' \otimes b') = aa' \otimes bb'$ (@thm:tnsm-algebra).
 
-::: proposition prop:pbw-products (Products and the antiautomorphism)
+::: proposition prop:pbw-products (Products and the antiautomorphism) {lean="none: needs the antiautomorphism of the enveloping algebra, which Mathlib does not have"}
 1. There is an isomorphism of algebras $U(L \times M) \cong U(L) \otimes U(M)$ with $\iota(x, y) \mapsto \iota(x) \otimes 1 + 1 \otimes \iota(y)$.
 2. There is exactly one linear bijection $S \colon U(L) \to U(L)$ with $S(1) = 1$, $S(\iota(x)) = -\iota(x)$ and $S(uv) = S(v)S(u)$. It satisfies $S \circ S = \mathrm{id}$.
 :::

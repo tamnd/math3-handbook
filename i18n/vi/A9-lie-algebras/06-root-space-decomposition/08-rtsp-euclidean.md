@@ -1,7 +1,7 @@
 ---
 title: "Không gian euclid của các nghiệm"
 source: content/A9-lie-algebras/06-root-space-decomposition/08-rtsp-euclidean.md
-source_hash: "b60604a8"
+source_hash: "e3c483a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ (\lambda, \mu) = \sum_{\gamma \in \Phi} \gamma(t_\lambda)\gamma(t_\mu) = \sum
 
 Trên $\mathbb{C}$ một dạng không có dấu: $(\lambda, \lambda)$ có thể là một số phức bất kỳ. Bước đưa các số thực vào là tính nguyên của @eq:rtsp-cartan-integer.
 
-::: lemma lem:rtsp-rational (Các giá trị hữu tỉ)
+::: lemma lem:rtsp-rational (Các giá trị hữu tỉ) {lean="none: needs the rational form of the Killing form on the roots, which Mathlib does not state"}
 Với $\alpha, \beta \in \Phi$ số $(\alpha, \beta)$ là hữu tỉ, và
 $$ \frac{1}{(\alpha, \alpha)} = \frac14\sum_{\gamma \in \Phi} \langle \gamma, \alpha \rangle^2 > 0 . $$ {#eq:rtsp-length}
 :::
@@ -30,7 +30,7 @@ Vì $h_\alpha = 2t_\alpha/(\alpha, \alpha)$, ta có $\kappa(h_\alpha, h_\alpha) 
 
 ## Không gian sinh thực
 
-::: theorem thm:rtsp-euclidean (Không gian euclid của các nghiệm)
+::: theorem thm:rtsp-euclidean (Không gian euclid của các nghiệm) {lean="none: Mathlib gives a root system of the roots but not the Euclidean space over ℝ in the book form"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$ với một đại số con xuyến tối đại $H$ và tập các nghiệm $\Phi$. Cho $E \subseteq H^*$ là tập mọi tổ hợp của các nghiệm với hệ số thực.
 
 1. $E$ là một không gian vectơ thực với $\dim_{\mathbb{R}} E = \dim_{\mathbb{C}} H$. Mọi nghiệm là một tổ hợp với hệ số hữu tỉ của các nghiệm trong một cơ sở của $H^*$ chọn từ $\Phi$.

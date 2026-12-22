@@ -15,7 +15,7 @@ $$ (\lambda, \mu) = \sum_{\gamma \in \Phi} \gamma(t_\lambda)\gamma(t_\mu) = \sum
 
 Over $\mathbb{C}$ a form has no sign: $(\lambda, \lambda)$ can be any complex number. The step that brings in real numbers is the integrality of @eq:rtsp-cartan-integer.
 
-::: lemma lem:rtsp-rational (Rational values)
+::: lemma lem:rtsp-rational (Rational values) {lean="none: needs the rational form of the Killing form on the roots, which Mathlib does not state"}
 For $\alpha, \beta \in \Phi$ the number $(\alpha, \beta)$ is rational, and
 $$ \frac{1}{(\alpha, \alpha)} = \frac14\sum_{\gamma \in \Phi} \langle \gamma, \alpha \rangle^2 > 0 . $$ {#eq:rtsp-length}
 :::
@@ -26,7 +26,7 @@ Since $h_\alpha = 2t_\alpha/(\alpha, \alpha)$, we have $\kappa(h_\alpha, h_\alph
 
 ## The real span
 
-::: theorem thm:rtsp-euclidean (The Euclidean space of the roots)
+::: theorem thm:rtsp-euclidean (The Euclidean space of the roots) {lean="none: Mathlib gives a root system of the roots but not the Euclidean space over ℝ in the book form"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$ with a maximal toral subalgebra $H$ and the set of roots $\Phi$. Let $E \subseteq H^*$ be the set of all combinations of roots with real coefficients.
 
 1. $E$ is a real vector space with $\dim_{\mathbb{R}} E = \dim_{\mathbb{C}} H$. Every root is a combination with rational coefficients of the roots in a basis of $H^*$ chosen from $\Phi$.

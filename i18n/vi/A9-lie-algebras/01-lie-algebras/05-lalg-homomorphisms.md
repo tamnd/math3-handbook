@@ -1,7 +1,7 @@
 ---
 title: "Đồng cấu"
 source: content/A9-lie-algebras/01-lie-algebras/05-lalg-homomorphisms.md
-source_hash: "1a321052"
+source_hash: "50fe728d"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Với $a \ne b$ đặt $M_{ab} = E_{ba} - E_{ab} = -M_{ba}$. Với $a$, $b$, $c$
 $$ [M_{ab}, M_{bc}] = M_{ca} \quad (a, b, c \text{ khác nhau}), \qquad [M_{ab}, M_{cd}] = 0 \quad (\{a, b\} \cap \{c, d\} = \emptyset) . $$ {#eq:lalg-so-rule}
 Các $M_{ab}$ với $a < b$ tạo thành một cơ sở của $\mathfrak{so}_n$ ngoài đặc số $2$.
 
-::: proposition prop:lalg-so4 ($\mathfrak{so}_3$ và $\mathfrak{so}_4$ trên các số phức)
+::: proposition prop:lalg-so4 ($\mathfrak{so}_3$ và $\mathfrak{so}_4$ trên các số phức) {lean="none: isomorphisms of matrix Lie algebras over ℂ that Mathlib does not have; the proof is a long computation"}
 Trên $\mathbb{C}$, $\mathfrak{so}_3 \cong \mathfrak{sl}_2$ và $\mathfrak{so}_4 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2$.
 :::
 

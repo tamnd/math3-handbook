@@ -1672,6 +1672,8 @@ symbols:
         meaning: the radius Delta_k of the trust region at step k
       - scope: G7/03-morphisms-rational-maps
         meaning: the diagonal of a quasi-projective variety Y in the product of Y with itself
+      - scope: G7/12-spaces-with-functions
+        meaning: 'the diagonal of a prevariety X in the product of X with itself'
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -5609,6 +5611,9 @@ symbols:
     meaning: the orbit space of a group G acting on X
     concept: orbit-space
     volume: G1
+    local:
+      - scope: G7/12-spaces-with-functions
+        meaning: 'the quotient of a variety X by a finite group G, the space of the orbits'
   - latex: '\mathbb{R}P^n'
     meaning: the real projective space of dimension n
     concept: orbit-space
@@ -6372,6 +6377,9 @@ symbols:
     meaning: the sigma-algebra of the Lebesgue measurable sets of the line
     concept: lebesgue-measurable-set
     volume: N6
+    local:
+      - scope: G7/12-spaces-with-functions
+        meaning: 'a line bundle on a variety'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -9208,9 +9216,9 @@ symbols:
         meaning: the step in time of a scheme on a grid
       - scope: C8/11-perturbation-kam
         meaning: the exponent of the Diophantine condition
-  # P4 Stochastic Processes, Chapter 1
       - scope: A10
         meaning: 'a truncation of a complex, as tau^{<= n} C or tau^{>= n} C, that keeps the cohomology on one side of a degree'
+  # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
     volume: P4
@@ -9310,9 +9318,9 @@ symbols:
         meaning: a generator matrix of a linear code
       - scope: C8/05-symmetry-noether
         meaning: "a Lie group that acts on the configuration space; also the sum of m_i x_i . x_i'"
-  # G5 Algebraic Topology, Chapter 4
       - scope: A10
         meaning: 'an additive functor; in the chapters on the cohomology of groups, a group'
+  # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
     concept: covering-space
@@ -10101,9 +10109,9 @@ symbols:
         meaning: the amplitude of the motion of a pivot
       - scope: D5/12-expander-codes
         meaning: the degree of the checks in a Tanner graph, or a bound for it, and the degree of a regular graph
-  # P4 Stochastic Processes, Chapter 3, symbol tables
       - scope: A10
         meaning: 'the differential of a complex'
+  # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
     volume: P4
@@ -10603,10 +10611,10 @@ symbols:
     meaning: a reduction, an adversary that runs another adversary
     concept: security-reduction
     volume: C9
-  # A9 Lie Algebras, Chapter 7
     local:
       - scope: A10
         meaning: 'an abelian category'
+  # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
     concept: dual-root-system
@@ -11610,6 +11618,22 @@ symbols:
     meaning: the class of a curve on the plane blown up at r points
     concept: divisor-class-on-surface
     volume: G7
+  # G7 Algebraic Varieties, Chapter 12
+  - latex: 'A^G'
+    meaning: the ring of the invariants of a group G in a ring A
+    concept: quotient-variety
+    volume: G7
+    local:
+      - scope: A10
+        meaning: 'the invariants of a G-module A, the elements that G fixes'
+  - latex: '\mathcal{O}(.)'
+    meaning: the line bundle O(d) on projective space whose sections are the forms of degree d, and the line bundle O(D) of a divisor D on a curve
+    concept: algebraic-line-bundle
+    volume: G7
+  - latex: '\operatorname{Pic}(.)'
+    meaning: the Picard group of a variety, the classes of its line bundles
+    concept: picard-group-variety
+    volume: G7
   - latex: '\mathcal{G}'
     meaning: 'a sheaf of abelian groups on a space'
     volume: A10
@@ -11697,13 +11721,6 @@ symbols:
   - latex: 'R^if_\ast'
     meaning: 'the higher direct image functor of degree i of a continuous map f'
     volume: A10
-  - latex: 'A^G'
-    meaning: the ring of the invariants of a group G in a ring A
-    concept: quotient-variety
-    volume: G7
-    local:
-      - scope: A10
-        meaning: 'the invariants of a G-module A, the elements that G fixes'
   - latex: 'A_G'
     meaning: 'the coinvariants of a G-module A, its largest quotient on which G fixes every element'
     volume: A10

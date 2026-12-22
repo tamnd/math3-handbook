@@ -1,7 +1,7 @@
 ---
 title: "Đại số con và iđêan"
 source: content/A9-lie-algebras/01-lie-algebras/04-lalg-ideals.md
-source_hash: "80f2e0ed"
+source_hash: "5c5c5427"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Cả hai đều là iđêan, vì $[x, z] = 0 \in Z(L)$ và mọi móc nằm tron
 
 Trong đại số với $[x, y] = y$, đại số dẫn xuất là $ky$. Trong $\mathfrak{sl}_2$ các móc $2e$, $-2f$ và $h$ cho thấy đại số dẫn xuất là $\mathfrak{sl}_2$ ngoài đặc số $2$.
 
-::: proposition prop:lalg-derived-gl (Đại số dẫn xuất và tâm của $\mathfrak{gl}_n$)
+::: proposition prop:lalg-derived-gl (Đại số dẫn xuất và tâm của $\mathfrak{gl}_n$) {lean="none: a computation with matrix units; Mathlib does not state the derived algebra or the center of gl n"}
 Với $n \ge 1$ và mọi trường $k$, $[\mathfrak{gl}_n, \mathfrak{gl}_n] = \mathfrak{sl}_n$, và $Z(\mathfrak{gl}_n)$ là đường thẳng $kI$ gồm các ma trận vô hướng.
 :::
 
@@ -62,7 +62,7 @@ Một đại số Lie $L$ là một **đại số Lie đơn** nếu nó không a
 
 Một đại số đơn có $Z(L) = 0$ và $[L, L] = L$, vì cả hai đều là iđêan và khả năng kia sẽ làm cho $L$ abel. Điều kiện “không abel” loại bỏ đại số có số chiều $1$.
 
-::: theorem thm:lalg-sl2-simple ($\mathfrak{sl}_2$ là đơn)
+::: theorem thm:lalg-sl2-simple ($\mathfrak{sl}_2$ là đơn) {lean="none: Mathlib does not prove that sl2 over a field is simple; the proof is a computation in the standard basis"}
 Nếu đặc số của $k$ khác $2$, thì $\mathfrak{sl}_2$ là một đại số Lie đơn. Trong đặc số $2$, đường thẳng $kh$ là một iđêan của $\mathfrak{sl}_2$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Phần tử sinh và hệ thức"
 source: content/A9-lie-algebras/10-enveloping-pbw/07-pbw-relations.md
-source_hash: "cb9dda41"
+source_hash: "050ca3e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ trong đó $I$ là iđêan nhỏ nhất của $\mathcal{L}(X)$ chứa $R$. Ta c�
 
 Theo @prop:pbw-free-universal, một đồng cấu $\langle X \mid R \rangle \to M$ cũng chính là một ánh xạ $g \colon X \to M$ sao cho các phần tử $g(x)$ thỏa mãn các hệ thức trong $M$. Mọi đại số Lie có một phép trình bày: lấy một cơ sở $(x_i)$ làm các phần tử sinh và mọi phương trình $[x_i, x_j] = \sum_l c_{ij}^l x_l$ làm các hệ thức. Với $\mathfrak{sl}_2$ điều này nói như sau.
 
-::: proposition prop:pbw-sl2-presentation (Một phép trình bày của $\mathfrak{sl}_2$)
+::: proposition prop:pbw-sl2-presentation (Một phép trình bày của $\mathfrak{sl}_2$) {lean="none: an isomorphism from a presented Lie algebra onto sl2; Mathlib does not have it"}
 Trên mọi trường $k$, đại số Lie
 $$ P = \langle e, h, f \mid [h, e] = 2e, \ [h, f] = -2f, \ [e, f] = h \rangle $$
 đẳng cấu với $\mathfrak{sl}_2(k)$.
@@ -38,7 +38,7 @@ Cho $P = \langle p, q \mid [p, [p, q]] = 0, \ [q, [p, q]] = 0 \rangle$, và cho 
 
 Phát biểu tiếp theo biến một câu hỏi về một đại số Lie được trình bày thành một câu hỏi về một đại số kết hợp. Nó dùng phép nhúng $\mathcal{L}(X) \subseteq k\langle X \rangle$ của @thm:pbw-free-envelope.
 
-::: proposition prop:pbw-relations-envelope (Đại số bao của một phép trình bày)
+::: proposition prop:pbw-relations-envelope (Đại số bao của một phép trình bày) {lean="none: needs the enveloping algebra of a quotient Lie algebra, which Mathlib does not describe"}
 Cho $(R)$ là iđêan hai phía của $k\langle X \rangle$ sinh bởi $R$. Khi đó $U(\langle X \mid R \rangle) \cong k\langle X \rangle/(R)$.
 :::
 

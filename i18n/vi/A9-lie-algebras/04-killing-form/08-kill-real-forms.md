@@ -1,7 +1,7 @@
 ---
 title: "Các dạng thực"
 source: content/A9-lie-algebras/04-killing-form/08-kill-real-forms.md
-source_hash: "cb303bab"
+source_hash: "34cae5fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Các mặt $\kappa(x, x) = -1$. Trái (a): trong $\mathfrak{so}_3$ với các t�
 
 [[complexification|Phức hóa]] của một đại số Lie thực $L$ là không gian vectơ phức $L_{\mathbb{C}}$ của A2 (@def:tp-complexification), với mở rộng song tuyến tính phức của móc.
 
-::: corollary cor:kill-real-forms (Hai đại số thực với cùng một phức hóa)
+::: corollary cor:kill-real-forms (Hai đại số thực với cùng một phức hóa) {lean="none: needs real forms and complexification of Lie algebras, which Mathlib does not have"}
 Các đại số Lie thực $\mathfrak{sl}_2(\mathbb{R})$ và $\mathfrak{so}_3$ không đẳng cấu, nhưng các phức hóa của chúng đều đẳng cấu với $\mathfrak{sl}_2(\mathbb{C})$.
 :::
 

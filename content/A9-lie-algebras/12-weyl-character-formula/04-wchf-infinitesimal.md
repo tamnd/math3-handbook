@@ -10,7 +10,7 @@ Let $Z(\mathfrak{g})$ be the center of the ring $U(\mathfrak{g})$, the set of th
 
 Since $\mathfrak{g}$ generates $U(\mathfrak{g})$, an element that commutes with all $x \in \mathfrak{g}$ is in $Z(\mathfrak{g})$. The proof of @prop:ssla-casimir-commutes holds in $U(\mathfrak{g})$ with the products $x_iy_i$ of $U(\mathfrak{g})$. So the Casimir element of a nondegenerate symmetric invariant form is an element of $Z(\mathfrak{g})$.
 
-::: proposition prop:wchf-center-scalar (The center on a highest weight module)
+::: proposition prop:wchf-center-scalar (The center on a highest weight module) {lean="none: needs the center of the enveloping algebra acting on highest weight modules; Mathlib does not have it"}
 Let $\lambda \in H^*$. There is exactly one homomorphism of algebras $\chi_\lambda : Z(\mathfrak{g}) \to \mathbb{C}$ such that each $z \in Z(\mathfrak{g})$ acts on every highest weight module of highest weight $\lambda$ as the number $\chi_\lambda(z)$.
 :::
 
@@ -18,7 +18,7 @@ Let $\lambda \in H^*$. There is exactly one homomorphism of algebras $\chi_\lamb
 Let $z \in Z(\mathfrak{g})$, and let $v_\lambda$ be the generator of $M(\lambda)$. For $h \in H$ we have $hzv_\lambda = zhv_\lambda = \lambda(h)zv_\lambda$. So $zv_\lambda \in M(\lambda)_\lambda = \mathbb{C}v_\lambda$ (@thm:hwm-structure), and $zv_\lambda = \chi_\lambda(z)v_\lambda$ for a number $\chi_\lambda(z)$. For $u \in U(\mathfrak{g})$, $zuv_\lambda = uzv_\lambda = \chi_\lambda(z)uv_\lambda$. So $z$ acts on $M(\lambda)$ as $\chi_\lambda(z)$. A highest weight module of highest weight $\lambda$ is isomorphic to a quotient of $M(\lambda)$ (@prop:hwm-verma-universal), so $z$ acts on it as the same number. The product $zz'$ acts as $\chi_\lambda(z)\chi_\lambda(z')$, and sums and multiples behave in the same way. So $\chi_\lambda$ is a homomorphism. It is unique, because $M(\lambda) \neq 0$.
 :::
 
-::: definition def:wchf-infinitesimal (Infinitesimal character)
+::: definition def:wchf-infinitesimal (Infinitesimal character) {lean="none: needs highest weight modules and the center of the enveloping algebra, which Mathlib does not have"}
 The homomorphism $\chi_\lambda : Z(\mathfrak{g}) \to \mathbb{C}$ of @prop:wchf-center-scalar is the **infinitesimal character** of $M(\lambda)$, of $L(\lambda)$, and of every other highest weight module of highest weight $\lambda$.
 :::
 
@@ -40,7 +40,7 @@ The element $c$ is the Casimir element of the form $\operatorname{tr}(xy)$ of $\
 
 ## The theorem of Harish-Chandra
 
-::: theorem thm:wchf-harish-chandra (Harish-Chandra's theorem, without proof)
+::: theorem thm:wchf-harish-chandra (Harish-Chandra's theorem, without proof) {lean="none: Mathlib has no theorem of Harish Chandra, and the book gives no proof"}
 Let $\mathfrak{g}$ be a semisimple Lie algebra of finite dimension over $\mathbb{C}$, and let $\lambda, \mu \in H^*$. Then $\chi_\lambda = \chi_\mu$ if and only if
 $$ \mu + \rho = w(\lambda + \rho) \quad \text{for some } w \in W . $$
 :::
