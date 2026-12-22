@@ -67,6 +67,6 @@ def plot(a, b, c):
                              (b, corr, r"\operatorname{Re} u", "series2"),
                              (c, dipole, r"\operatorname{Re} v", "series3")):
         ax.axes(-0.5, 0.5, -4.6, 4.6, xlabel="x", ylabel="", xticks=[-0.5, 0.5], xticklabels=[r"-\frac12", r"\frac12"],
-                yticks=[4], over=0.13)
+                yticks=[4], over=0.2, bare=("0", "x-0.5"))
         ax.curve(list(zip(XS, f(Z))), color=col, width=1.1)
         ax.label((-0.29, 3.2), name, pos="center", size="footnotesize", color=col)
