@@ -58,7 +58,7 @@ So every gap must be shorter than $\frac1W$, the step of the Nyquist rate. The p
 1. input: times $t_j$ in one period, the values $y_j = f(t_j)$, a number $K$ such that $f$ has only the frequencies $|k| \le K$, and how many steps to take. The largest gap, also across the end of the period, is less than $\frac{1}{2K}$.
 2. Start with the guess $0$.
 3. In each step subtract the guess at $t_j$ from $y_j$. Hold these rests from midpoint to midpoint, and add the Fourier coefficients for $|k| \le K$ of this step function to the guess.
-4. output: the guess, with an error that falls by the factor $2K\delta$ or more in each step.
+4. output: the guess, with an error that each step multiplies by at most $2K\delta$.
 :::
 
 ::: example ex:smpl-irregular (Nine uneven samples)

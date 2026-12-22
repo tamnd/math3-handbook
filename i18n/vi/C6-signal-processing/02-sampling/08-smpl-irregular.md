@@ -1,7 +1,7 @@
 ---
 title: "Dải tần và thời điểm không đều"
 source: content/C6-signal-processing/02-sampling/08-smpl-irregular.md
-source_hash: "614f5579"
+source_hash: "565672be"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Vậy mọi khoảng cách giữa hai thời điểm liền nhau phải ngắn h
 1. đầu vào: các thời điểm $t_j$ trong một chu kỳ, các giá trị $y_j = f(t_j)$, một số $K$ sao cho $f$ chỉ có các tần số $|k| \le K$, và số bước cần thực hiện. Khoảng cách lớn nhất giữa hai thời điểm liền nhau, kể cả khoảng vắt qua cuối chu kỳ, nhỏ hơn $\frac{1}{2K}$.
 2. Bắt đầu với xấp xỉ bằng $0$.
 3. Trong mỗi bước, lấy $y_j$ trừ đi giá trị của xấp xỉ tại $t_j$. Giữ các phần dư này từ trung điểm đến trung điểm, rồi cộng các hệ số Fourier với $|k| \le K$ của hàm bậc thang này vào xấp xỉ.
-4. đầu ra: xấp xỉ, có sai số giảm trong mỗi bước theo thừa số $2K\delta$ hoặc hơn thế.
+4. đầu ra: xấp xỉ, có sai số được nhân với nhiều nhất $2K\delta$ sau mỗi bước.
 :::
 
 ::: example ex:smpl-irregular (Chín mẫu không đều)

@@ -31,7 +31,7 @@ The mean square of a sine with the amplitude $A$ is $\frac{A^2}{2}$, here $\frac
 The ratio in @eq:smpl-snr is the signal-to-noise ratio. One more bit halves the step and adds $6.02$ dB. With $16$ bits the ratio is $98.09$ dB. With $8$ bits it is $49.93$ dB, and our program measured $50.02$ dB.
 
 ::: example ex:smpl-quiet-tone (A quiet tone)
-Let $\Delta = 1$, and let the input be $0.4 \sin(2\pi \nu t)$. Every rounded value is $0$. The tone is gone, and the error is the tone itself with a minus sign, which is far from random. A louder tone, $0.75 \sin(2\pi \nu t)$, becomes a list of the values $-1$, $0$ and $1$. Its spectrum has new tones at $3\nu$, $5\nu$ and at many folded frequencies (@fig:smpl-dither). The strongest is only about $12$ dB below the tone.
+Let $\Delta = 1$, and let the input be $0.4 \sin(2\pi \nu t)$. Every rounded value is $0$. The tone is gone, and the error is the tone itself with a minus sign, which is far from random. A louder tone, $0.75 \sin(2\pi \nu t)$, becomes a list of the values $-1$, $0$ and $1$. Its spectrum has new tones at $3\nu$, $5\nu$ and at many folded frequencies (@fig:smpl-dither). The strongest is only about $12$ dB below the rounded tone.
 :::
 
 ## Noise that helps

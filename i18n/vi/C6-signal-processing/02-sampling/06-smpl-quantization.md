@@ -1,7 +1,7 @@
 ---
 title: "Làm tròn các mẫu"
 source: content/C6-signal-processing/02-sampling/06-smpl-quantization.md
-source_hash: "6bb0ab8b"
+source_hash: "ea556509"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Trung bình bình phương của một sin có biên độ $A$ là $\frac{A^2}{2
 Tỉ số trong @eq:smpl-snr là tỉ số tín hiệu trên nhiễu. Thêm một bit thì bước giảm một nửa và tỉ số tăng $6.02$ dB. Với $16$ bit, tỉ số là $98.09$ dB. Với $8$ bit, nó là $49.93$ dB, còn chương trình của chúng tôi đo được $50.02$ dB.
 
 ::: example ex:smpl-quiet-tone (Một âm nhỏ)
-Cho $\Delta = 1$, và cho đầu vào là $0.4 \sin(2\pi \nu t)$. Mọi giá trị sau khi làm tròn đều bằng $0$. Âm đã biến mất, và sai số chính là âm đó với dấu trừ, tức là chẳng ngẫu nhiên chút nào. Một âm to hơn, $0.75 \sin(2\pi \nu t)$, trở thành một danh sách gồm các giá trị $-1$, $0$ và $1$. Phổ của nó có những âm mới tại $3\nu$, $5\nu$ và tại nhiều tần số đã gập (@fig:smpl-dither). Âm mới mạnh nhất chỉ thấp hơn âm ban đầu khoảng $12$ dB.
+Cho $\Delta = 1$, và cho đầu vào là $0.4 \sin(2\pi \nu t)$. Mọi giá trị sau khi làm tròn đều bằng $0$. Âm đã biến mất, và sai số chính là âm đó với dấu trừ, tức là chẳng ngẫu nhiên chút nào. Một âm to hơn, $0.75 \sin(2\pi \nu t)$, trở thành một danh sách gồm các giá trị $-1$, $0$ và $1$. Phổ của nó có những âm mới tại $3\nu$, $5\nu$ và tại nhiều tần số đã gập (@fig:smpl-dither). Âm mới mạnh nhất chỉ thấp hơn âm đã làm tròn khoảng $12$ dB.
 :::
 
 ## Nhiễu có ích
