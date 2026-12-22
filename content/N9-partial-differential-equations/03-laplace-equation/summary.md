@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - A function of class $C^2$ is harmonic if and only if its value at each point is its mean over each sphere around the point whose closed ball lies in the set (@thm:plp-mean-value). A continuous function with this property is harmonic, and it has derivatives of all orders (@thm:plp-converse).
-- The radial harmonic functions are $A \log r + B$ for $n = 2$ and $A r^{2-n} + B$ for $n \ge 3$ (@prop:plp-radial). Rigid motions keep harmonic functions harmonic (@prop:plp-rotation).
+- The radial harmonic functions are $A \log r + B$ for $n = 2$ and $A r^{2-n} + B$ for $n \ge 3$ (@prop:plp-radial). Rigid motions and scaling keep harmonic functions harmonic (@prop:plp-rotation).
 - On a connected open set a harmonic function with a maximum inside is constant. On each bounded open set the maximum over the closure lies on the boundary (@thm:plp-strong-maximum).
 - The Dirichlet problem on a bounded set has at most one solution, and an error in the boundary values does not grow (@cor:plp-uniqueness). Quadratic functions bound the solutions of $-\Delta u = f$ (@prop:plp-bound).
 - Let $u$ be harmonic, and let a boundary point have an interior ball in which $u$ is smaller than at the point. Then the outward derivative there is positive, if it exists (@thm:plp-hopf). So the solution of the Neumann problem is unique up to a constant on a connected set (@cor:plp-neumann).
