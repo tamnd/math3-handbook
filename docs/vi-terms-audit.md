@@ -2921,3 +2921,14 @@ N9 Chapter 3 chose these words. The registry gives trung bình cầu, nguyên l�
 | discrete maximum principle; steady state | nguyên lý cực đại rời rạc; trạng thái dừng |
 | homogeneous of degree k; point charge | thuần nhất bậc k; điện tích điểm |
 | mollified copy; curves of equal value | bản làm trơn; các đường mức |
+
+N9 Chapter 4 chose these words. The registry gives thế vị Newton, phương trình Poisson, hàm Green của toán tử Laplace, phương pháp ảnh, nhân Poisson của hình cầu, biến đổi Kelvin, phương pháp Perron and điểm biên chính quy. An electric potential is thế điện, as elsewhere in the audit.
+
+| English | Vietnamese |
+|---|---|
+| Green's identities; representation formula | các đồng nhất thức Green; công thức biểu diễn |
+| image charge; image point; (grounded) conductor | điện tích ảnh; điểm ảnh; vật dẫn (nối đất) |
+| exterior ball; exterior cone; punctured ball | hình cầu ngoài; nón ngoài; hình cầu thủng |
+| Perron solution; Lebesgue's spine; Wiener's criterion | nghiệm Perron; gai Lebesgue; tiêu chuẩn Wiener |
+| capacity (of a set); exit point; generator (of a diffusion) | điện dung; điểm thoát; toán tử sinh |
+| method of fundamental solutions; alternating method | phương pháp nghiệm cơ bản; phương pháp luân phiên |
