@@ -764,6 +764,8 @@ symbols:
     concept: singular-value
     volume: A1
     local:
+      - scope: T2/01-number-fields
+        meaning: the i-th embedding of a number field into C, as sigma_i
       - scope: F6/10-monoidal-closed
         meaning: 'the braiding of a braided monoidal category, from $A \otimes B$ to $B \otimes A$'
       - scope: S22
@@ -4242,6 +4244,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: T2/01-number-fields
+        meaning: the group mu_K of the roots of unity in a number field K
       - scope: T4/09-isogenies
         meaning: the group mu_n of n-th roots of 1 in an algebraic closure
       - scope: D4/08-correlation-inequalities
@@ -10075,3 +10079,20 @@ symbols:
     meaning: the class of a nonzero fractional ideal I in the ideal class group
     concept: ideal-class-group
     volume: A7
+  # T2 Algebraic Number Theory, Chapter 1
+  - latex: 'r_1'
+    meaning: the number of real embeddings of a number field
+    concept: signature-number-field
+    volume: T2
+  - latex: 'r_2'
+    meaning: the number of pairs of conjugate embeddings of a number field that are not real
+    concept: signature-number-field
+    volume: T2
+  - latex: '\operatorname{house}(.)'
+    meaning: the largest absolute value of a conjugate of an algebraic integer
+    concept: house-of-integer
+    volume: T2
+  - latex: 'w_K'
+    meaning: the number of roots of unity in a number field K
+    concept: number-field
+    volume: T2
