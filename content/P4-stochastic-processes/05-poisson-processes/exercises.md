@@ -96,7 +96,7 @@ Kingman's book treats Poisson processes on general spaces. Let $(S, \mathcal{S})
 :::
 
 ::: exercise exr:ppp-horse-kicks {level=4 source=bortkiewicz1898}
-Bortkiewicz gives the deaths by horse kicks in the Prussian army, by corps and year. In $200$ corps-years, the numbers with $0, 1, 2, 3, 4$ deaths are $109, 65, 22, 3, 1$.
+Bortkiewicz gives the deaths by horse kicks in the Prussian army, by corps and year. For ten corps over $20$ years, which are $200$ corps-years, the numbers with $0, 1, 2, 3, 4$ deaths are $109, 65, 22, 3, 1$.
 
 1. Compare with the Poisson law of the same mean.
 2. Suppose that the corps $j$ has its own rate $r_j$ a year, and that a corps-year is drawn at random. Show that the variance of its count is the mean plus the variance of the rates.

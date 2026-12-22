@@ -53,7 +53,7 @@ Let $X_1, \ldots, X_n$ be independent with the law $\mu$, and let $\kappa = n$. 
 $$ \mathbb{P}(N(A_1) = n_1, \ldots, N(A_k) = n_k) = \frac{n!}{n_1! \cdots n_k!} \, \mu(A_1)^{n_1} \cdots \mu(A_k)^{n_k} , \qquad n_1 + \cdots + n_k = n . $$ {#eq:ppp-multinomial}
 :::
 
-The intensity does not fix the law. Take $n = 2$ and compare the points $X_1, X_2$ with the points $X_1, X_1$. Both processes have $\Lambda = 2\mu$. In the first, $N(A)$ can be $1$. In the second, $N(A)$ is always $0$ or $2$.
+The intensity does not fix the law. Take $n = 2$ and a law $\mu$ that is not a point mass, and compare the points $X_1, X_2$ with the points $X_1, X_1$. Both processes have $\Lambda = 2\mu$. In the first, $N(A) = 1$ has positive probability when $0 < \mu(A) < 1$. In the second, $N(A)$ is always $0$ or $2$.
 
 ::: check chk:ppp-point-processes
 1. Let $N$ be a point process. Show that $\mathbb{P}(N(A) = 0) = \lim_{t \to \infty} L_N(t \mathbf{1}_A)$ for each Borel set $A$.

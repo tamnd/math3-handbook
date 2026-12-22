@@ -3196,9 +3196,6 @@
   term:
     en: mapping theorem for Poisson processes
     vi: định lý ánh xạ cho quá trình Poisson
-  forms:
-    en: [mapping theorem]
-    vi: [định lý ánh xạ]
   home: P4/05-poisson-processes/04-ppp-mapping
   prerequisites: [poisson-point-process, image-measure]
 - id: marking-theorem

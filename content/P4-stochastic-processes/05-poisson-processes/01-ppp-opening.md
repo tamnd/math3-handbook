@@ -23,7 +23,7 @@ The number of quiet months in the model is binomial with the standard deviation 
 The bombs are points in the plane and the earthquakes are points in time. An earthquake also has a place on the sphere and a magnitude, so it is a point of a larger space. A single definition should cover all these cases. @fig:ppp-map shows the plan of the chapter.
 
 ::: figure fig:ppp-map {fig=p4-ppp-map width=1.0}
-The sections of the chapter. An arrow points from a result to a result that uses it.
+The sections of the chapter. An arrow shows a main use of one section in another, and not every use.
 :::
 
 ::: check chk:ppp-opening

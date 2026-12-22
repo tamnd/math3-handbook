@@ -12,7 +12,7 @@ Chapter 6 lets a Markov chain wait for exponential times between its jumps, and 
 
 ## Further reading
 
-Günter Last and Mathew Penrose (2017) give the theory on measurable spaces [@lastpenrose2017, Chapters 2, 3, 5 and 7]. David Applebaum (2009) treats Lévy processes [@applebaum2009].
+Günter Last and Mathew Penrose (2017) give the theory on measurable spaces [@lastpenrose2017, Chapters 2, 3, 5 and 6]. David Applebaum (2009) treats Lévy processes [@applebaum2009].
 
 ## Lean
 

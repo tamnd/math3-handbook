@@ -16,7 +16,7 @@ Let $m(\infty) = \lim_{t \to \infty} m(t) \in [0, \infty]$.
 :::
 
 ::: proof
-@exr:ppp-time-change proves part 1. For part 2, note that $m$ is continuous and increasing, with $m(0) = 0$. For $0 \le y < m(\infty)$ let $t$ be the largest number with $m(t) = y$. Then $\{s : m(s) \le y\} = [0, t]$, and its mass is $m(t) = y$. The sets $[0, y]$ form a π-system, so the image of $\lambda(s) \, ds$ under $m$ is Lebesgue measure on $[0, m(\infty))$ by N6, @prop:salg-sigma-finite-uniqueness. Now @thm:ppp-mapping gives the claim. The function $m$ keeps the order of the points, and the images are distinct almost surely.
+@exr:ppp-time-change proves part 1. For part 2, note that $m$ is continuous and increasing, with $m(0) = 0$. For $0 \le y < m(\infty)$ let $t$ be the largest number with $m(t) = y$. Then $\{s : m(s) \le y\} = [0, t]$, and its mass is $m(t) = y$. The sets $[0, y]$ form a π-system, so the image of $\lambda(s) \, ds$ under $m$ is Lebesgue measure on $[0, m(\infty))$ by N6, @prop:salg-sigma-finite-uniqueness. If $m(\infty) < \infty$, the set where $m(s) = m(\infty)$ has mass $0$, so almost surely it holds no point, and we leave it out. Now @thm:ppp-mapping gives the claim. The function $m$ keeps the order of the points, and the images are distinct almost surely.
 :::
 
 Part 1 gives a second sampler besides @alg:ppp-thin. Part 2 gives a check of a model: with a correct $m$, the gaps between the values $m(T_i)$ are independent with the law $\operatorname{Exp}(1)$ when $m(\infty) = \infty$.
