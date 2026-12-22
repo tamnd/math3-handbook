@@ -8,7 +8,7 @@ Take a Brownian path and magnify it. By the scaling $c^{-1/2} B_{ct}$ the pictur
 One simulated path with $2^{20}$ steps, from numpy seed $4$, on three windows of the lengths (a) $1$, (b) $2^{-6}$ and (c) $2^{-12}$. Each window lies inside the one before, at the grey band. The number $u$ is the part of the window that has passed, and the heights are in units of the square root of the window length. Window (c) starts at the time with the largest increment over $2^{-12}$, which is $4.55$ units. All panels have the same axes.
 :::
 
-How large is the largest increment? How far does the path go in a long time? Where are its zeros and its maxima? Chapter 10 says that the paths have each Hölder order below $\frac12$ and not the order $\frac12$. This chapter gives exact answers at this border.
+How large is the largest increment? How far does the path go in a long time? Where are its zeros and its maxima? By @cor:bmc-holder the paths have each Hölder order below $\frac12$, and by @prop:bmc-half they do not have the order $\frac12$ on any interval. This chapter gives exact answers at this border.
 
 Most proofs use the same three tools. The increments over disjoint intervals are independent, which gives lower bounds through the second Borel-Cantelli lemma. The Gaussian tail gives upper bounds through the first one. And an event that depends only on the first instant of the path has the probability $0$ or $1$.
 
@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From P1 you need the two Borel-Cantelli lemmas (Chapter 2). From P3 you need independence of σ-algebras (Chapter 3), Lévy's inequality for sums (Chapter 4), and Brownian motion with its invariances and its quadratic variation (Chapter 13). From N6 you need Tonelli's theorem, and from N3 the Riemann-Stieltjes integral. Chapter 10 has the Hölder orders of the paths.
+From P1 you need the two Borel-Cantelli lemmas (Chapter 2). From P3 you need independence of σ-algebras (Chapter 3), Lévy's inequality for sums (Chapter 4), and Brownian motion with its invariances and its quadratic variation (Chapter 13). From N6 you need Tonelli's theorem, and from N3 the Riemann-Stieltjes integral. Chapter 10 has the Hölder orders of the paths (@sec:bmc-chentsov).

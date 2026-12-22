@@ -32,11 +32,11 @@ Take a path with this property, and suppose that $t$ is a local maximum that is 
 *Countable.* For a strict local maximum $t$ choose rational $a < t < b$ such that $B_u < B_t$ for all $u \ne t$ in $[a, b]$. The pair $(a, b)$ determines $t$, and there are countably many pairs. The process $-B$ gives the claims for the minima.
 :::
 
+On a grid, an inner time is a local maximum if the step before it is positive and the step after it negative. This has the probability $\frac14$, so a grid of $n$ steps has $(n - 1)/4$ local maxima on average. @fig:bpth-local-maxima shows two grids.
+
 ::: figure fig:bpth-local-maxima {fig=p4-bpth-local-maxima width=1.0 panels=2}
 The local maxima of a simulated path on two grids, from numpy seed $4$. A dot marks a grid time whose value is larger than those of its two neighbours. (a) The grid of mesh $2^{-5}$ has $8$ of them. (b) The grid of mesh $2^{-9}$ has $134$, about a quarter of its $511$ inner times.
 :::
-
-On a grid, an inner time is a local maximum if the step before it is positive and the step after it negative. This has the probability $\frac14$, so a grid of $n$ steps has $(n - 1)/4$ local maxima on average. @fig:bpth-local-maxima shows two grids.
 
 ::: example ex:bpth-exceptional (Times where the iterated logarithm fails)
 Fix a time $s > 0$. By @cor:bpth-local-lil the upper limit of $(B_{s+h} - B_s) / \sqrt{2 h \log \log(1/h)}$ is $1$ almost surely. So $s$ is almost surely no local maximum. But almost every path has local maxima, and at each of them the quotient is at most $0$ for small $h$. So there are random times at which the law fails, and they lie dense. The null event of the corollary depends on $s$, and the union of these null events over all $s > 0$ contains almost every path.

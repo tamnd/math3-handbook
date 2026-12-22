@@ -441,6 +441,8 @@ symbols:
         meaning: 'a component of the angular momentum, as M_1, and the momentum function of a one-parameter group, as M_xi'
       - scope: P4/10-brownian-construction
         meaning: the largest step of a path on the dyadic grid D_n, as M_n
+      - scope: P4/11-brownian-paths
+        meaning: 'the maximum of a path on the interval [a, b], as M_{a,b}'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -3686,6 +3688,8 @@ symbols:
         meaning: the service time of a customer
       - scope: P4/10-brownian-construction
         meaning: a Brownian motion, with the value B_t at the time t
+      - scope: P4/11-brownian-paths
+        meaning: a Brownian motion, with the value B_t at the time t
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -3855,6 +3859,8 @@ symbols:
         meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
       - scope: D4/09-janson
         meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
+      - scope: P4/11-brownian-paths
+        meaning: the largest increment of a path over a time of at most h in [0, 1], as \omega(h)
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -3897,6 +3903,8 @@ symbols:
         scope: D3
       - meaning: the genus of a compact Riemann surface X
         scope: G6
+      - scope: P4/11-brownian-paths
+        meaning: the function \sqrt{2 h \log(1/h)}, as g(h)
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -3953,6 +3961,8 @@ symbols:
         meaning: a character of a group G, as \psi(g)
       - scope: P4/05-poisson-processes
         meaning: the exponent of a Lévy process
+      - scope: P4/11-brownian-paths
+        meaning: the function \sqrt{2 t \log \log t}, as \psi(t)
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -4276,6 +4286,8 @@ symbols:
         scope: P3/02-expectation-integral
       - scope: A9
         meaning: the Verma module of highest weight lambda, as M(lambda)
+      - scope: P4/11-brownian-paths
+        meaning: the largest increment of a path over a time h in [0, 1], as M(h)
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -6840,6 +6852,8 @@ symbols:
         meaning: the weight space of mu in a module V, for a toral subalgebra H
       - scope: N8/11-uncertainty
         meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
+      - scope: P4/11-brownian-paths
+        meaning: the sum of the absolute increments of a path over steps of 2^{-n} up to t, as V_n(t)
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -8632,6 +8646,8 @@ symbols:
         scope: P3/13-brownian-motion
       - meaning: the property of a tournament that every k players are beaten by one other player
         scope: D4/01-first-moment
+      - scope: P4/11-brownian-paths
+        meaning: the position of a random walk after k steps
   - latex: '\widetilde{W}_n'
     meaning: the polygon of the rescaled simple random walk on [0, 1]
     volume: P3
@@ -8641,6 +8657,13 @@ symbols:
   - latex: '\mathcal{F}_{0+}'
     meaning: the germ σ-algebra at 0
     volume: P3
+  - latex: '\mathcal{F}_{t+}'
+    meaning: the right limit of the filtration of a process at t
+    volume: P4
+  - latex: '\mathcal{Z}'
+    meaning: the zero set of a Brownian motion
+    concept: brownian-zero-set
+    volume: P4
   - latex: '\tau'
     meaning: a stopping time
     volume: P3

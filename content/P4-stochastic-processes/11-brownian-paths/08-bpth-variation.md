@@ -19,11 +19,11 @@ Almost surely the limit holds for all dyadic $t$ at once. For any $t \ge 0$ and 
 An interval contains dyadic times $r < r'$. The sums over the steps from $r$ to $r'$ are $V_n(r') - V_n(r)$, which grows like $2^{n/2} \sqrt{2/\pi} \, (r' - r)$ and is unbounded.
 :::
 
+The standard deviation of $V_n(1)$ is $\sqrt{1 - 2/\pi} \approx 0.60$ for every $n$, while the mean grows like $2^{n/2}$. This is why the five curves in @fig:bpth-variation come together.
+
 ::: figure fig:bpth-variation {fig=p4-bpth-variation width=1.0 panels=2}
 The sums of the absolute increments on $[0, 1]$ for five simulated paths with $2^{20}$ steps, from the numpy seeds $1$ to $5$. (a) $V_n(1)$ on a logarithmic scale against $n$, with the line $\sqrt{2/\pi} \, 2^{n/2}$ dashed. (b) The quotient $2^{-n/2} V_n(1)$. For $n \ge 14$ all values lie between $0.791$ and $0.805$, and the limit is $0.7979$.
 :::
-
-The standard deviation of $V_n(1)$ is $\sqrt{1 - 2/\pi} \approx 0.60$ for every $n$, while the mean grows like $2^{n/2}$. This is why the five curves in @fig:bpth-variation come together.
 
 What does this mean for integrals? For $f$ continuous and $\alpha$ of bounded variation, the Riemann-Stieltjes integral $\int f \, d\alpha$ of N3 exists (N3, @def:bv-rs-integral). It is the limit of the sums $\sum_k f(x_k) (\alpha(t_k) - \alpha(t_{k-1}))$ for every choice of the points $x_k \in [t_{k-1}, t_k]$. The path of $B$ has infinite variation, and the simplest integral already fails.
 
