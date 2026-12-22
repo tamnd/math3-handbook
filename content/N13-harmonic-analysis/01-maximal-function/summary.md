@@ -4,9 +4,9 @@ title: Summary
 
 - The largest dyadic cubes with a mean above $\alpha$ are disjoint. This gives the weak bound with the constant $1$ and the $L^p$ bound with the constant $p'$, for each Radon measure (@thm:hmx-dyadic).
 - The distribution function gives the integral of each power of $|f|$ (@eq:hmx-power). Weak $L^p$ is defined by $d_f(\alpha) \le C \alpha^{-p}$ (@def:hmx-weak-lp), and on sets of finite measure it lies in $L^q$ for $q < p$ (@prop:hmx-kolmogorov).
-- The set where the means over centred cubes are above $4^n \alpha$ lies in the doubles of the stopping cubes (@prop:hmx-compare). With $2^n$ shifted grids there is a comparison at each point (@lem:hmx-shifted-grids).
+- The set where the means over centred cubes are above $4^n \alpha$ lies in the doubles of the stopping cubes (@prop:hmx-compare). With $2^n$ shifted grids there is a bound at each point (@lem:hmx-shifted-grids).
 - On the line the weak bound for one-sided means is an equality (@lem:hmx-rising-sun). So the constant $2$ is enough for all intervals.
-- By the theorem of Besicovitch (@thm:hmx-besicovitch) the centred maximal function of each Radon measure has the usual bounds (@thm:hmx-radon), and Radon measures can be differentiated by each other (@cor:hmx-differentiation). Uncentred balls do not work for each measure.
+- By the theorem of Besicovitch (@thm:hmx-besicovitch) the centred maximal function of each Radon measure has the usual bounds (@thm:hmx-radon), and we can differentiate one Radon measure by another (@cor:hmx-differentiation).
 - For $f = 0$ outside a ball $B$, $Mf$ is integrable on $B$ exactly if $|f| \log^+ |f|$ is integrable (@thm:hmx-llogl).
 - With $w$ on the left and $Mw$ on the right, $M$ is bounded for each weight $w$ (@thm:hmx-weighted).
 - Means over rectangles parallel to the axes are bounded on $L^p$ for $p > 1$ (@thm:hmx-strong), with no weak bound at $p = 1$. For rectangles in all directions there is no bound for $p \le 2$ (@prop:hmx-all-directions).

@@ -8,7 +8,7 @@ Take the block $f = 1_{[0, 1]}$ and a point $x$ of the line. Which interval arou
 The block $f = 1_{[0, 1]}$, shaded, and its largest means. Left: over intervals with center $x$. The set where the largest mean is above $\alpha = \frac14$ is $(-1, 2)$, of length $3$. Right: over all intervals that hold $x$. The set is $(-3, 4)$, of length $7$.
 :::
 
-N6 proved two facts about the largest mean over balls. It is above $\alpha$ only on a set of measure at most $3^n \lVert f \rVert_1 / \alpha$, and for $1 < p \le \infty$ its $L^p$ norm is at most a constant times the norm of $f$. In this book these bounds are the first step of most proofs, and those proofs need more: cubes in the place of balls, other measures, rectangles, weights, and the exact loss at $p = 1$.
+N6 proved two facts about the largest mean over balls. It is above $\alpha$ only on a set of measure at most $3^n \lVert f \rVert_1 / \alpha$, and for $1 < p \le \infty$ its $L^p$ norm is at most a constant times the norm of $f$. The proofs of this book need more: cubes in the place of balls, other measures, rectangles, weights, and the exact loss at $p = 1$.
 
 ## Goals
 

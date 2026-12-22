@@ -50,9 +50,7 @@ By part 1, @thm:hmx-dyadic holds for each grid $\mathcal{D}^\tau$, with its maxi
 
 ## One side of a point
 
-On the line we can also look only to the right. Let
-$$ M_+ f(x) = \sup_{h > 0} \frac1h \int_x^{x+h} |f(y)| \, dy , $$ {#eq:hmx-one-sided}
-and let $M_- f$ be the same with the intervals $(x - h, x)$. F. Riesz found that the weak bound for $M_+$ is an equality. Let $F(x) = \int_0^x |f| \, dy - \alpha x$. The mean over $(x, x + h)$ is above $\alpha$ exactly if $F(x + h) > F(x)$. Think of the graph of $F$ as a mountain range, with the sun at the far right. A point $x$ is in the shadow if a later point is higher. So $\{M_+ f > \alpha\}$ is the set in the shadow.
+On the line we can also look only to the right. Let $M_+ f(x)$ be the supremum of the means of $|f|$ over the intervals $(x, x + h)$ with $h > 0$, and let $M_- f$ be the same with the intervals $(x - h, x)$. F. Riesz found that the weak bound for $M_+$ is an equality. Let $F(x) = \int_0^x |f| \, dy - \alpha x$. The mean over $(x, x + h)$ is above $\alpha$ exactly if $F(x + h) > F(x)$. Think of the graph of $F$ as a mountain range, with the sun at the far right. A point $x$ is in the shadow if a later point is higher. So $\{M_+ f > \alpha\}$ is the set in the shadow.
 
 ::: lemma lem:hmx-rising-sun (Rising sun lemma)
 Let $f \in L^1(\mathbb{R})$ and $\alpha > 0$. The set $E = \{M_+ f > \alpha\}$ is open, and it is a countable union of disjoint bounded open intervals $(a_j, b_j)$ with

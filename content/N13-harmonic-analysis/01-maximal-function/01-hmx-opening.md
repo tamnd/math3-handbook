@@ -13,12 +13,9 @@ $$ Mf(x) \le \widetilde{M}f(x) \le 2^n Mf(x) . $$ {#eq:hmx-two-means}
 
 Let $n = 1$ and $f = 1_{[0, 1]}$. Let $x > 1$. The interval $(x - r, x + r)$ meets the block for $r > x - 1$. For $x - 1 < r \le x$ the mean is $\frac12 - \frac{x - 1}{2r}$, and this grows with $r$. For $r \ge x$ it is $\frac{1}{2r}$, and this falls. So $r = x$ is the best radius, and $Mf(x) = \frac{1}{2x}$. For $0 < x < 1$ a short interval lies in the block, so $Mf(x) = 1$. By symmetry $Mf(x) = Mf(1 - x)$.
 
-Let $\alpha < \frac12$. For $x > 1$ we have $Mf(x) > \alpha$ exactly if $x < \frac{1}{2\alpha}$. With the symmetric part, the set $\{Mf > \alpha\}$ is the interval from $1 - \frac{1}{2\alpha}$ to $\frac{1}{2\alpha}$, and
-$$ |\{Mf > \alpha\}| = \frac1\alpha - 1 \qquad \Big( 0 < \alpha < \frac12 \Big) . $$ {#eq:hmx-block-centred}
+Let $\alpha < \frac12$. For $x > 1$ we have $Mf(x) > \alpha$ exactly if $x < \frac{1}{2\alpha}$. With the symmetric part, the set $\{Mf > \alpha\}$ is the interval from $1 - \frac{1}{2\alpha}$ to $\frac{1}{2\alpha}$, of length $\frac1\alpha - 1$.
 
-For the uncentred function and $x > 1$, an interval that holds $x$ and has a part $s \le 1$ of its length in the block is longer than $x - 1 + s$. The quotient $\frac{s}{x - 1 + s}$ grows with $s$, so the supremum is $\frac1x$. The intervals $(0, x + \varepsilon)$ come near to it. So $\widetilde{M}f(x) = \frac1x$ for $x > 1$, and
-$$ |\{\widetilde{M}f > \alpha\}| = \frac2\alpha - 1 \qquad (0 < \alpha < 1) . $$ {#eq:hmx-block-uncentred}
-At $\alpha = \frac14$ the two lengths are $3$ and $7$, as in @fig:hmx-opening.
+For the uncentred function and $x > 1$, an interval that holds $x$ and has a part $s \le 1$ of its length in the block is longer than $x - 1 + s$. The quotient $\frac{s}{x - 1 + s}$ grows with $s$, so the supremum is $\frac1x$. The intervals $(0, x + \varepsilon)$ come near to it. So $\widetilde{M}f(x) = \frac1x$ for $x > 1$, and $|\{\widetilde{M}f > \alpha\}| = \frac2\alpha - 1$ for $0 < \alpha < 1$. At $\alpha = \frac14$ the two lengths are $3$ and $7$, as in @fig:hmx-opening.
 
 ## What the block shows
 

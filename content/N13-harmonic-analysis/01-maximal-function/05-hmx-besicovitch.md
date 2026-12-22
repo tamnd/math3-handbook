@@ -17,8 +17,7 @@ The condition on the centers is necessary. Let $\mu$ be the measure on the plane
 ## The covering theorem
 
 ::: theorem thm:hmx-besicovitch (Besicovitch covering theorem)
-Let $N_n = 50^n$. Let $A \subseteq \mathbb{R}^n$ be bounded, and for each $x \in A$ let $\bar{B}(x)$ be a closed ball with center $x$ and radius $r(x) > 0$. Then there are $N_n$ countable subfamilies $\mathcal{G}_1, \dots, \mathcal{G}_{N_n}$ of these balls such that the balls of each $\mathcal{G}_i$ are disjoint, and
-$$ A \subseteq \bigcup_{i=1}^{N_n} \, \bigcup_{\bar{B} \in \mathcal{G}_i} \bar{B} . $$ {#eq:hmx-besicovitch}
+Let $N_n = 50^n$. Let $A \subseteq \mathbb{R}^n$ be bounded, and for each $x \in A$ let $\bar{B}(x)$ be a closed ball with center $x$ and radius $r(x) > 0$. Then there are $N_n$ countable subfamilies $\mathcal{G}_1, \dots, \mathcal{G}_{N_n}$ of these balls such that the balls of each $\mathcal{G}_i$ are disjoint, and the balls of all $\mathcal{G}_i$ together cover $A$.
 :::
 
 This is the **Besicovitch covering theorem**. We choose balls one after the other, each time a nearly largest one whose center is not yet covered. The chosen balls cover $A$. Each of them meets fewer than $N_n$ of the balls chosen before it, so we can color the balls with $N_n$ colors such that balls of one color are disjoint. For this count, a ball of about the same size as the later ball is treated by volume, and a much larger one by angles.
@@ -26,9 +25,7 @@ This is the **Besicovitch covering theorem**. We choose balls one after the othe
 ::: proof
 We may assume $A \ne \emptyset$. Let $R = \sup_A r(x)$. If $R = \infty$, some ball $\bar B(x)$ has a radius above the diameter of $A$ and covers $A$. So let $R < \infty$.
 
-*The choice.* Put $A_1 = A$. If $A_k \ne \emptyset$, choose $x_k \in A_k$ with $r(x_k) > \frac34 \sup_{A_k} r$. Write $r_k = r(x_k)$ and $B_k = \bar{B}(x_k)$, and let $A_{k+1} = A_k \setminus B_k$. If $A_{k+1}$ is empty, stop. For $i < k$ the point $x_k$ lies in $A_{i+1} \subseteq A_i$, so
-$$ |x_i - x_k| > r_i , \qquad r_k < \tfrac43 r_i \qquad (i < k) . $$
-The balls with centers $x_k$ and radii $\frac13 r_k$ are disjoint, because $|x_i - x_k| > r_i = \frac13 r_i + \frac23 r_i > \frac13 r_i + \frac12 r_k$ for $i < k$.
+*The choice.* Put $A_1 = A$. If $A_k \ne \emptyset$, choose $x_k \in A_k$ with $r(x_k) > \frac34 \sup_{A_k} r$. Write $r_k = r(x_k)$ and $B_k = \bar{B}(x_k)$, and let $A_{k+1} = A_k \setminus B_k$. If $A_{k+1}$ is empty, stop. For $i < k$ the point $x_k$ lies in $A_{i+1} \subseteq A_i$, so $|x_i - x_k| > r_i$ and $r_k < \frac43 r_i$. The balls with centers $x_k$ and radii $\frac13 r_k$ are disjoint, because $|x_i - x_k| > r_i = \frac13 r_i + \frac23 r_i > \frac13 r_i + \frac12 r_k$ for $i < k$.
 
 *The balls cover $A$.* This is clear if the choice stops. Otherwise the disjoint balls with radii $\frac13 r_k$ lie in one bounded set, so the sum of $r_k^n$ is finite, and $r_k \to 0$. If a point $x \in A$ were in no $B_k$, then $x \in A_k$ for each $k$, and $r(x) < \frac43 r_k \to 0$. This is impossible.
 

@@ -49,8 +49,6 @@ For $1 \le p \le \infty$ and $f \in L^p(\mathbb{R}^n)$ the Poisson extension of 
 *Part 3.* $P_t = (P_1)_t$, and $P_1$ is its own radial majorant with the integral $1$. Use @thm:hmx-majorant.
 :::
 
-There is also a bound from below. For $|x| < t$ we have $P_t(x) \ge c_n 2^{-(n+1)/2} t^{-n}$, so the mean of $|f|$ over $B_t(x)$ is at most a constant times $P_t * |f|(x)$. Hence for $f \ge 0$ the functions $Mf$ and $\sup_t P_t * f$ are comparable at each point. Chapter 8 builds the Hardy space on this link.
-
 ## Nontangential limits
 
 Does $u$ go back to $f$ at the boundary? For almost every $x$ we want the limit $f(x)$ along each path to $(x, 0)$ that does not come too close to the boundary. For $\beta > 0$ the set $\{(y, t) : |y - x| < \beta t\}$ is a cone with its tip at $(x, 0)$. A function $u$ on the half-space has the **nontangential limit** $L$ at $x$ if, for each $\beta > 0$, $u(y, t) \to L$ when $(y, t) \to (x, 0)$ inside this cone.

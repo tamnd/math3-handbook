@@ -10,7 +10,7 @@ Jessen, Marcinkiewicz and Zygmund treated rectangles in 1935 and found the class
 
 ## Where it goes
 
-Chapter 2 turns the step from weak to strong bounds into the theorem of Marcinkiewicz. Chapter 4 bounds singular integrals with the stopping cubes. Chapter 9 finds all weights $w$ for which $M$ is bounded on $L^p$ of the measure $w \, dx$. Chapter 10 has the maximal function on spheres, and Chapter 12 returns to rectangles in all directions.
+Chapter 2 turns weak bounds into strong ones, and Chapter 4 bounds singular integrals with the stopping cubes. Chapter 9 treats weights, Chapter 10 means over spheres, and Chapter 12 rectangles in all directions.
 
 ## Other books
 

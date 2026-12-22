@@ -24,9 +24,7 @@ $$ \lVert M_s f \rVert_p \le C_p^n \, \lVert f \rVert_p , \qquad C_p = 2 (2p')^{
 
 On the line the uncentred maximal function satisfies the weak bound with the constant $2$ by @eq:hmx-uncentred-line. So the cut at the height $\frac\alpha2$, as in part 3 of @thm:hmx-radon with $2$ in place of $N_n$, gives $\lVert \widetilde{M} h \rVert_p \le C_p \lVert h \rVert_p$ for $h \in L^p(\mathbb{R})$. For $h \notin L^p(\mathbb{R})$ the right side is infinite. Apply this on each line parallel to the $i$-th axis, take the $p$-th power and integrate over the other coordinates. Tonelli's theorem gives $\lVert M^{(i)} g \rVert_p \le C_p \lVert g \rVert_p$ for each measurable $g \ge 0$.
 
-*All coordinates.* Let $x \in R = I_1 \times \dots \times I_n$. For all $y_2, \dots, y_n$,
-$$ \frac{1}{|I_1|} \int_{I_1} |f(y_1, y_2, \dots, y_n)| \, dy_1 \le M^{(1)}|f|(x_1, y_2, \dots, y_n) . $$
-Take the mean over $y_2 \in I_2$. The mean of the right side is at most $M^{(2)} M^{(1)} |f| (x_1, x_2, y_3, \dots, y_n)$. After $n$ steps the mean of $|f|$ over $R$ is at most $M^{(n)} \cdots M^{(1)} |f|(x)$. So
+*All coordinates.* Let $x \in R = I_1 \times \dots \times I_n$. For all $y_2, \dots, y_n$, the mean of $|f(y_1, y_2, \dots, y_n)|$ over $y_1 \in I_1$ is at most $M^{(1)}|f|(x_1, y_2, \dots, y_n)$. The mean of this bound over $y_2 \in I_2$ is at most $M^{(2)} M^{(1)} |f| (x_1, x_2, y_3, \dots, y_n)$. After $n$ steps the mean of $|f|$ over $R$ is at most $M^{(n)} \cdots M^{(1)} |f|(x)$. So
 $$ M_s f \le M^{(n)} \cdots M^{(1)} |f| , $$ {#eq:hmx-iterate}
 and $n$ bounds with the constant $C_p$ give the theorem. The function $M_s f$ is Borel, because $\{M_s f > \alpha\}$ is a union of open rectangles.
 :::
