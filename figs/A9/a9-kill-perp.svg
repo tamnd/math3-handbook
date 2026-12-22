@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.99pt" height="137.08pt" viewBox="0 0 173.99 137.08">
 <!-- figure a9-kill-perp from figs/A9/a9-kill-perp.py, function perp; fig:kill-perp -->
-<metadata id="m3-figure">{"name": "a9-kill-perp", "source": "figs/A9/a9-kill-perp.py", "function": "perp", "labels": ["fig:kill-perp"], "sha256": "cd4222d22e9193a88e3b6134c50cf86bd12909d0bdb357ff0b36db2c9834729a", "alt": "A plane with the axes a and b. A thick line a = b through the origin is named RI and holds the marked point I at (1, 1). A line a + b = 0 at a right angle to it is named sl_2, diagonal part, and holds the marked point h at (1, -1)."}</metadata>
+<metadata id="m3-figure">{"name": "a9-kill-perp", "source": "figs/A9/a9-kill-perp.py", "function": "perp", "labels": ["fig:kill-perp"], "sha256": "3e017f66606ed60c4385844307e57544429dbc65a30e9f6776d7f149f1574e96", "alt": "A plane with the axes a and b. A thick line a = b through the origin is named RI and holds the marked point I at (1, 1). A line a + b = 0 at a right angle to it is named the orthogonal space of RI, and holds the marked point h at (1, -1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

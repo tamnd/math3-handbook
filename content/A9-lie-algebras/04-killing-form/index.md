@@ -2,7 +2,7 @@
 title: The Killing form and Cartan's criteria
 ---
 
-Each element $x$ of a Lie algebra $L$ acts on $L$ by the linear map $\operatorname{ad} x$. For two elements, the number $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$ is a symmetric bilinear form on $L$. We can compute it from a table of brackets (@fig:kill-opening).
+Each element $x$ of a Lie algebra $L$ acts on $L$ by the linear map $\operatorname{ad} x$. For two elements, the number $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$ defines a symmetric bilinear form on $L$. We can compute it from a table of brackets (@fig:kill-opening).
 
 ::: figure fig:kill-opening {fig=a9-kill-opening width=0.55}
 The matrix of the form $\kappa(x, y) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$ on $\mathfrak{sl}_2$ in the basis $e$, $h$, $f$. Its three nonzero entries are shaded. The determinant is $-128$.
@@ -24,7 +24,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need ideals, the center $Z(L)$, the derived algebra $[L, L]$, simple Lie algebras, modules and derivations. You also need the algebras $\mathfrak{gl}_n$, $\mathfrak{sl}_n$, $\mathfrak{so}_n$ and $\mathfrak{sp}_{2n}$. From Chapter 3 you need [[solvable-lie-algebra|solvable Lie algebras]], [[engel-theorem|Engel's theorem]], [[lie-theorem-solvable|Lie's theorem]] and [[semisimple-lie-algebra|semisimple Lie algebras]]. From A2 you need [[bilinear-form|bilinear forms]], [[nondegenerate-form|nondegenerate forms]] and the [[signature|signature]] (Chapter 10), and the Jordan-Chevalley decomposition (Chapter 5).
+From Chapter 1 you need ideals, the center $Z(L)$, the derived algebra $[L, L]$, simple Lie algebras, modules and derivations. You also need the algebras $\mathfrak{gl}_n$, $\mathfrak{sl}_n$, $\mathfrak{so}_n$ and $\mathfrak{sp}_{2n}$. From Chapter 3 you need [[solvable-lie-algebra|solvable Lie algebras]], [[engel-theorem|Engel's theorem]], [[lie-theorem-solvable|Lie's theorem]] and [[semisimple-lie-algebra|semisimple Lie algebras]]. From A2 you need [[bilinear-form|bilinear forms]], [[nondegenerate-form|nondegenerate forms]] and the [[signature|signature]] (Chapter 10), complexifications (Chapter 11), and the Jordan-Chevalley decomposition (Chapter 5).
 
 ## Conventions
 

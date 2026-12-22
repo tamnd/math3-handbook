@@ -41,7 +41,7 @@ Let $V$ be a vector space of finite dimension over $k \subseteq \mathbb{C}$, and
 This theorem is **Cartan's criterion for solvability**.
 
 ::: proof
-We show that every $x \in [L, L]$ is nilpotent. Then $[L, L]$ is a nilpotent Lie algebra by @cor:nsol-strict-triangular, so it is solvable by @prop:nsol-nilpotent-solvable. Since $L/[L, L]$ is abelian, $L$ is solvable by @prop:nsol-solvable-closed.
+We may take $V \neq 0$. We show that every $x \in [L, L]$ is nilpotent. Then $[L, L]$ is a nilpotent Lie algebra by @cor:nsol-strict-triangular, so it is solvable by @prop:nsol-nilpotent-solvable. Since $L/[L, L]$ is abelian, $L$ is solvable by @prop:nsol-solvable-closed.
 
 First let $k = \mathbb{C}$. Use @lem:kill-trace-lemma with $A = [L, L]$ and $B = L$. Then $M = \{z : [z, L] \subseteq [L, L]\}$ contains $L$, and so it contains $x$. We have to show $\operatorname{tr}(xz) = 0$ for every $z \in M$. Here $M$ can be larger than $L$. But $x$ is a sum of brackets $[u, v]$ with $u, v \in L$, and the trace form on $\mathfrak{gl}(V)$ is invariant: $\operatorname{tr}([u, v]z) = \operatorname{tr}(u[v, z])$. Here $[v, z] = -[z, v] \in [L, L]$ and $u \in L$, so the hypothesis says that this is $0$. By the lemma $x$ is nilpotent.
 
@@ -75,7 +75,7 @@ We may take $V \neq 0$. The image of $L$ in $\mathfrak{gl}(V)$ is solvable by @p
 On $\mathfrak{b}_2$ the form $\kappa$ vanishes on $[L, L] \times L$, as it must, but not on $L \times L$. So a solvable algebra can have $\kappa \neq 0$. Every nilpotent algebra has $\kappa = 0$ (@exr:kill-heisenberg).
 
 ::: pitfall
-The trace lemma fails in characteristic $p > 0$. Take $V = K^p$, $A = 0$ and $B = \mathfrak{gl}(V)$. Then $M$ is the line of the scalar matrices, and $\operatorname{tr}(I \cdot cI) = pc = 0$ for all $c$. But $I$ is not nilpotent.
+The trace lemma fails in characteristic $p > 0$. Let $K$ be a field of characteristic $p$. Take $V = K^p$, $A = 0$ and $B = \mathfrak{gl}(V)$. Then $M$ is the line of the scalar matrices, and $\operatorname{tr}(I \cdot cI) = pc = 0$ for all $c$. But $I$ is not nilpotent.
 :::
 
 ::: check chk:kill-solvability

@@ -24,8 +24,8 @@ assert form(I, H) == 0
 assert all((form(I, (a, b)) == 0) == (a + b == 0) for a in range(-3, 4) for b in range(-3, 4))
 
 ALT = ("A plane with the axes a and b. A thick line a = b through the origin is named RI and holds the marked point I at "
-       "(1, 1). A line a + b = 0 at a right angle to it is named sl_2, diagonal part, and holds the marked point h at "
-       "(1, -1).")
+       "(1, 1). A line a + b = 0 at a right angle to it is named the orthogonal space of RI, and holds the marked point "
+       "h at (1, -1).")
 U = 0.5
 
 

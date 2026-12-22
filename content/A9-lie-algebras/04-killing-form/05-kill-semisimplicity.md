@@ -2,7 +2,7 @@
 title: Cartan's criterion for semisimplicity
 ---
 
-Chapter 3 calls $L$ semisimple when $L \neq 0$ and $\operatorname{Rad} L = 0$. To test this from the definition we would have to know all solvable ideals. The next theorem replaces the search by one determinant.
+Chapter 3 calls $L$ semisimple when $L \neq 0$ and $\operatorname{Rad} L = 0$.
 
 ## Abelian ideals and the radical of the form
 

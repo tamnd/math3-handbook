@@ -27,7 +27,7 @@ $$ \operatorname{ad} x \operatorname{ad} y \, z = x(yz - zy) - (yz - zy)x = xyz 
 By @lem:kill-sandwich the four terms have the traces $n\operatorname{tr}(xy)$, $\operatorname{tr} x \operatorname{tr} y$, $\operatorname{tr} y \operatorname{tr} x$ and $n\operatorname{tr}(yx)$. With the signs this is part 1. Now $\mathfrak{sl}_n$ is an ideal of $\mathfrak{gl}_n$, so by @prop:kill-ideal-restriction its Killing form is the restriction of the form of part 1, where the traces of $x$ and $y$ are $0$.
 :::
 
-For $n = 2$ part 2 gives the form $4\operatorname{tr}(xy)$ of Section 4.1. Part 1 shows that the identity lies in the radical on $\mathfrak{gl}_n$: $\kappa(I, y) = 2n\operatorname{tr} y - 2n\operatorname{tr} y = 0$. On $\mathfrak{gl}_2$, outside characteristic $2$, the form has rank $3$, and its radical is the line of $I$ (@fig:kill-gl2).
+Part 1 shows that the identity lies in the radical on $\mathfrak{gl}_n$: $\kappa(I, y) = 2n\operatorname{tr} y - 2n\operatorname{tr} y = 0$. On $\mathfrak{gl}_2$, outside characteristic $2$, the form has rank $3$, and its radical is the line of $I$ (@fig:kill-gl2).
 
 ::: figure fig:kill-gl2 {fig=a9-kill-gl2 width=0.85}
 The Killing form of $\mathfrak{gl}_2$ over $\mathbb{R}$. Left: its matrix in the basis $E_{11}$, $E_{12}$, $E_{21}$, $E_{22}$, with the six nonzero entries shaded. Right: the plane of the diagonal matrices $\operatorname{diag}(a, d)$, where $\kappa(x, x) = 2(a - d)^2$. The thick line is the radical, the line of the identity. On each of the two thin lines $a - d = 1$ and $a - d = -1$, $\kappa(x, x) = 2$.

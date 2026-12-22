@@ -2,7 +2,7 @@
 title: Simple ideals
 ---
 
-A Lie algebra is simple when it is not abelian and has no ideals other than $0$ and itself (Chapter 1). Each simple algebra is semisimple (@ex:nsol-semisimple-examples). We keep $k \subseteq \mathbb{C}$.
+A Lie algebra is simple when it is not abelian and has no ideals other than $0$ and itself (@def:lalg-simple). Each simple algebra is semisimple (@ex:nsol-semisimple-examples). We keep $k \subseteq \mathbb{C}$.
 
 ## Splitting off an ideal
 
@@ -43,7 +43,7 @@ Let $L = L_1 \oplus \dots \oplus L_m$ be semisimple, with the simple ideals $L_i
 :::
 
 ::: proof
-For part 1, an ideal $I$ is $0$ or semisimple by @lem:kill-split. If it is semisimple, it is the direct sum of its simple ideals by @thm:kill-simple-ideals. These are ideals of $L$ by @lem:kill-split, so each is one of the $L_i$. So $I$ is the sum of the $L_i$ that it contains. Different subsets of $\{1, \dots, m\}$ give different sums, since the sum of the $L_i$ is direct.
+For part 1, an ideal $I$ is $0$ or semisimple by @lem:kill-split. If it is semisimple, it is the direct sum of its simple ideals by @thm:kill-simple-ideals. These are ideals of $L$ by @lem:kill-split, so each is one of the $L_i$. So $I$ is the sum of the $L_i$ that it contains. Every such sum is an ideal. Different subsets of $\{1, \dots, m\}$ give different sums, since the sum of the $L_i$ is direct.
 
 For part 2, $[L_i, L_i]$ is a nonzero ideal of the simple algebra $L_i$, so $[L_i, L_i] = L_i$. So $[L, L]$ contains every $L_i$.
 
@@ -57,7 +57,7 @@ Let $k = \mathbb{C}$. For $a \neq b$ put $M_{ab} = E_{ba} - E_{ab}$ in $\mathfra
 $$ P_1 = M_{23}, \quad P_2 = M_{31}, \quad P_3 = M_{12}, \qquad Q_1 = M_{14}, \quad Q_2 = M_{24}, \quad Q_3 = M_{34} . $$
 For $(i, j, l)$ equal to $(1, 2, 3)$, $(2, 3, 1)$ or $(3, 1, 2)$, multiplication of the matrices gives
 $$ [P_i, P_j] = P_l, \qquad [P_i, Q_j] = [Q_i, P_j] = Q_l, \qquad [Q_i, Q_j] = P_l, \qquad [P_i, Q_i] = 0 . $$
-Put $X_i = \tfrac12(P_i + Q_i)$. Then $[P_i, X_j] = \tfrac12(P_l + Q_l) = X_l$ and $[Q_i, X_j] = \tfrac12(Q_l + P_l) = X_l$. In the same way $[P_j, X_i] = [Q_j, X_i] = -X_l$. So the span $I$ of $X_1, X_2, X_3$ is an ideal, with $[X_1, X_2] = X_3$, $[X_2, X_3] = X_1$ and $[X_3, X_1] = X_2$. This is the table of $\mathfrak{so}_3$, and over $\mathbb{C}$ it is $\mathfrak{sl}_2$ (Chapter 1, and again in @ex:kill-same-complexification).
+Put $X_i = \tfrac12(P_i + Q_i)$. Then $[P_i, X_j] = \tfrac12(P_l + Q_l) = X_l$ and $[Q_i, X_j] = \tfrac12(Q_l + P_l) = X_l$. In the same way $[P_j, X_i] = [Q_j, X_i] = -X_l$. Also $[P_i, X_i] = [Q_i, X_i] = 0$. So the span $I$ of $X_1, X_2, X_3$ is an ideal, with $[X_1, X_2] = X_3$, $[X_2, X_3] = X_1$ and $[X_3, X_1] = X_2$. This is the table of $\mathfrak{so}_3$, and over $\mathbb{C}$ it is $\mathfrak{sl}_2$ (@prop:lalg-so4, and again in @ex:kill-same-complexification).
 
 The orthogonal space gives the other ideal without a guess. By @prop:kill-classical, $\kappa = 2\operatorname{tr}(xy)$, and the six matrices $P_i$, $Q_i$ are orthogonal to each other with $\kappa = -4$ on each. For $x = \sum_i (p_iP_i + q_iQ_i)$ we get $\kappa(x, X_i) = -2(p_i + q_i)$. So $x \in I^{\perp}$ exactly when $q_i = -p_i$ for all $i$, and $I^{\perp}$ is the span of the $Y_i = \tfrac12(P_i - Q_i)$ (@fig:kill-simple-ideals). The brackets above give $[Y_1, Y_2] = \tfrac14(P_3 - Q_3 - Q_3 + P_3) = Y_3$, and the cyclic rules in the same way. So $I^{\perp}$ is a second copy of $\mathfrak{sl}_2$, and
 $$ \mathfrak{so}_4 = I \oplus I^{\perp} \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2 . $$

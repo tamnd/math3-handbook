@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Killing studied the characteristic equation of $\operatorname{ad} x$ and the invariants that its coefficients give [@killing1888]. The second coefficient is $\kappa(x, x)$ up to a factor, as in @exr:kill-char-poly. Cartan's thesis of 1894 gave complete proofs for Killing's classification of the simple algebras. It used this quadratic form for the two criteria of this chapter [@cartan1894]. Later Cartan also classified the real forms [@hawkins2000].
+Killing studied the characteristic equation of $\operatorname{ad} x$ and the invariants that its coefficients give [@killing1888]. When $L = [L, L]$, the second coefficient is $-\tfrac12\kappa(x, x)$ (@exr:kill-char-poly). Cartan's thesis of 1894 gave complete proofs for Killing's classification of the simple algebras. It used this quadratic form for the two criteria of this chapter [@cartan1894]. Later Cartan also classified the real forms [@hawkins2000].
 
 ## Where it goes
 

@@ -10,7 +10,7 @@ Put $\kappa(x, y) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$.
 $$ \operatorname{ad} e \operatorname{ad} f = \begin{bmatrix} 2 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 0 \end{bmatrix}, \qquad (\operatorname{ad} h)^2 = \begin{bmatrix} 4 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 4 \end{bmatrix} . $$
 So $\kappa(e, f) = 4$ and $\kappa(h, h) = 8$. The products $(\operatorname{ad} e)^2$, $(\operatorname{ad} f)^2$, $\operatorname{ad} e \operatorname{ad} h$ and $\operatorname{ad} h \operatorname{ad} f$ have zero diagonal, so the other values are $0$. The matrix of $\kappa$ is the one of @fig:kill-opening, with determinant $-4 \cdot 8 \cdot 4 = -128$.
 
-The $2 \times 2$ matrices themselves give a second form, $\operatorname{tr}(xy)$. It has $\operatorname{tr}(ef) = 1$ and $\operatorname{tr}(h^2) = 2$, and its other values on the basis are $0$. So $\kappa(x, y) = 4\operatorname{tr}(xy)$ on all of $\mathfrak{sl}_2$. The two traces come from two different modules, of dimensions $3$ and $2$, and still they agree up to the factor $4$.
+The $2 \times 2$ matrices themselves give a second form, $\operatorname{tr}(xy)$. It has $\operatorname{tr}(ef) = 1$ and $\operatorname{tr}(h^2) = 2$, and its other values on the basis are $0$. So $\kappa(x, y) = 4\operatorname{tr}(xy)$ on all of $\mathfrak{sl}_2$.
 
 ## The same form on solvable algebras
 
@@ -19,7 +19,7 @@ Let $\mathfrak{b}_2$ have the basis $E_{11}$, $E_{22}$, $E_{12}$ over a field $k
 $$ [x, E_{11}] = -x_{12}E_{12}, \qquad [x, E_{22}] = x_{12}E_{12}, \qquad [x, E_{12}] = (x_{11} - x_{22})E_{12} . $$
 So the image of $\operatorname{ad} x$ lies in the line of $E_{12}$, and $\operatorname{ad} x \operatorname{ad} y$ multiplies $E_{12}$ by $(x_{11} - x_{22})(y_{11} - y_{22})$. This number is the trace:
 $$ \kappa(x, y) = (x_{11} - x_{22})(y_{11} - y_{22}) . $$
-The matrix of $\kappa$ has rank $1$. Its radical is the plane $x_{11} = x_{22}$, spanned by $I$ and $E_{12}$ (@fig:kill-b2).
+The matrix of $\kappa$ has rank $1$. Its radical (@def:form-nondegenerate) is the plane $x_{11} = x_{22}$, spanned by $I$ and $E_{12}$ (@fig:kill-b2).
 :::
 
 ::: figure fig:kill-b2 {fig=a9-kill-b2 width=0.8}

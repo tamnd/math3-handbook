@@ -22,6 +22,8 @@ We write the signature as the pair (number of positive squares, number of negati
 The surfaces $\kappa(x, x) = -1$. Left (a): in $\mathfrak{so}_3$ with coordinates $u_1, u_2, u_3$ it is $2(u_1^2 + u_2^2 + u_3^2) = 1$, a sphere of radius $1/\sqrt2$. Right (b): in $\mathfrak{sl}_2(\mathbb{R})$, for $x = ph + q(e + f) + r(e - f)$, it is $8(r^2 - p^2 - q^2) = 1$, a hyperboloid with two sheets around the $r$ axis.
 :::
 
+The [[complexification|complexification]] of a real Lie algebra $L$ is the complex vector space $L_{\mathbb{C}}$ of A2 (@def:tp-complexification), with the complex bilinear extension of the bracket.
+
 ::: corollary cor:kill-real-forms (Two real algebras with one complexification)
 The real Lie algebras $\mathfrak{sl}_2(\mathbb{R})$ and $\mathfrak{so}_3$ are not isomorphic, but their complexifications are both isomorphic to $\mathfrak{sl}_2(\mathbb{C})$.
 :::
@@ -84,7 +86,7 @@ The Go package gives the table below. The last row takes the complex algebra $\m
 
 ## Negative definite Killing forms
 
-For $n \ge 3$, the form $\kappa(x, x) = (n - 2)\operatorname{tr}(x^2) = -(n - 2)\sum_{i,j} x_{ij}^2$ on $\mathfrak{so}_n$ over $\mathbb{R}$ is negative definite. Let $L$ be any real Lie algebra whose Killing form is negative definite. Then $L$ is semisimple, or $0$, and $-\kappa$ is an inner product on $L$. By @eq:kill-skew each $\operatorname{ad} x$ is a skew-symmetric matrix in an orthonormal basis for $-\kappa$. So $\operatorname{ad} x$ is diagonalizable over $\mathbb{C}$ with imaginary eigenvalues. For $x \neq 0$ it is not nilpotent, since $\operatorname{tr}((\operatorname{ad} x)^2) = \kappa(x, x) < 0$. In $\mathfrak{sl}_2(\mathbb{R})$ the map $\operatorname{ad} e$ is nilpotent.
+For $n \ge 3$, the form $\kappa(x, x) = (n - 2)\operatorname{tr}(x^2) = -(n - 2)\sum_{i,j} x_{ij}^2$ on $\mathfrak{so}_n$ over $\mathbb{R}$ is negative definite. Let $L$ be any real Lie algebra whose Killing form is negative definite. Then $L$ is semisimple, or $0$, and $-\kappa$ is an inner product on $L$. By @eq:kill-skew each $\operatorname{ad} x$ is a skew-symmetric matrix in an orthonormal basis for $-\kappa$. So $\operatorname{ad} x$ is diagonalizable over $\mathbb{C}$ with imaginary eigenvalues (@cor:spec-real-normal-form). For $x \neq 0$ it is not nilpotent, since $\operatorname{tr}((\operatorname{ad} x)^2) = \kappa(x, x) < 0$. In $\mathfrak{sl}_2(\mathbb{R})$ the map $\operatorname{ad} e$ is nilpotent.
 
 A real Lie algebra $L$ is called a real form of a complex Lie algebra $M$ when $L_{\mathbb{C}} \cong M$. So $\mathfrak{sl}_2(\mathbb{C})$ has the real forms $\mathfrak{sl}_2(\mathbb{R})$ and $\mathfrak{so}_3$. Cartan classified the real forms of all simple complex Lie algebras. This book does not use his classification. From Chapter 5 on we work over $\mathbb{C}$.
 

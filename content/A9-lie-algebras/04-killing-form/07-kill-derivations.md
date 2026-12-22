@@ -2,7 +2,7 @@
 title: Derivations
 ---
 
-A derivation of $L$ is a linear map $D \colon L \to L$ with $D[x, y] = [Dx, y] + [x, Dy]$, and the derivations form the Lie algebra $\operatorname{Der} L \subseteq \mathfrak{gl}(L)$ (Chapter 1). Each $\operatorname{ad} x$ is a derivation by the Jacobi identity, and these are the inner ones. We keep $k \subseteq \mathbb{C}$.
+A derivation of $L$ is a linear map $D \colon L \to L$ with $D[x, y] = [Dx, y] + [x, Dy]$, and the derivations form the Lie algebra $\operatorname{Der} L \subseteq \mathfrak{gl}(L)$ (@prop:lalg-der-subalgebra). Each $\operatorname{ad} x$ is a derivation by the Jacobi identity, and these are the inner ones. We keep $k \subseteq \mathbb{C}$.
 
 ## Inner derivations form an ideal
 
@@ -21,7 +21,7 @@ Write $D = \operatorname{Der} L$ and $A = \operatorname{ad} L$. The algebra $A$ 
 
 Let $A^{\perp}$ be the orthogonal space of $A$ in $D$ for $\kappa_D$. It is the kernel of the linear map from $D$ to the dual space $A^{*}$ that sends $\delta$ to the functional $\kappa_D(\delta, \cdot)$ on $A$. So $\dim A^{\perp} \ge \dim D - \dim A$. An element of $A \cap A^{\perp}$ is in the radical of $\kappa_A$, so $A \cap A^{\perp} = 0$. Together, $D = A \oplus A^{\perp}$.
 
-Both $A$ and $A^{\perp}$ are ideals of $D$, the second by @prop:kill-perp-ideal. So $[A^{\perp}, A] \subseteq A \cap A^{\perp} = 0$. Let $\delta \in A^{\perp}$. By @eq:kill-der-ad, $\operatorname{ad}(\delta x) = [\delta, \operatorname{ad} x] = 0$ for every $x \in L$. Since $\operatorname{ad}$ is injective, $\delta x = 0$ for every $x$, and $\delta = 0$. So $A^{\perp} = 0$ and $D = A$. The element $x$ with $\delta = \operatorname{ad} x$ is unique, again since $\operatorname{ad}$ is injective.
+Both $A$ and $A^{\perp}$ are ideals of $D$, the second by @prop:kill-perp-ideal. So $[A^{\perp}, A] \subseteq A \cap A^{\perp} = 0$. Let $\delta \in A^{\perp}$. By @eq:kill-der-ad, $\operatorname{ad}(\delta x) = [\delta, \operatorname{ad} x] = 0$ for every $x \in L$. Since $\operatorname{ad}$ is injective, $\delta x = 0$ for every $x$, and $\delta = 0$. So $A^{\perp} = 0$ and $D = A$. So each derivation is $\operatorname{ad} x$ for some $x$, and $x$ is unique, since $\operatorname{ad}$ is injective.
 :::
 
 @fig:kill-derivations shows the two ideals of the proof, and @exr:kill-derivations-inner gives a second proof.
@@ -33,12 +33,12 @@ The proof of @thm:kill-derivations-inner. The large box is $\operatorname{Der} L
 ## Examples
 
 ::: example ex:kill-der-sl3 (Two algebras of dimension 8 and 3)
-For $\mathfrak{sl}_3$ the theorem gives $\dim \operatorname{Der} \mathfrak{sl}_3 = \dim \mathfrak{sl}_3 = 8$. Chapter 1 found the same number by solving a linear system for the $64$ entries of $D$.
+For $\mathfrak{sl}_3$ the theorem gives $\dim \operatorname{Der} \mathfrak{sl}_3 = \dim \mathfrak{sl}_3 = 8$. @alg:lalg-derivations finds the same number by solving a linear system for the $64$ entries of $D$.
 
-For the Heisenberg algebra with $[x, y] = z$, the center is the line of $z$. So the inner derivations have dimension $3 - 1 = 2$. A derivation $D$ sends the center to itself, so $Dz = cz$. Write $Dx = a_{11}x + a_{21}y + b_1z$ and $Dy = a_{12}x + a_{22}y + b_2z$. The one condition is $Dz = [Dx, y] + [x, Dy] = (a_{11} + a_{22})z$. The pairs $(x, z)$ and $(y, z)$ give $0 = 0$. So the six numbers $a_{ij}$, $b_i$ are free, and $\dim \operatorname{Der} \mathfrak{n}_3 = 6$. The inner derivations are those with $a_{ij} = 0$ for all $i$ and $j$. So four dimensions of derivations are not inner, and the theorem needs its hypothesis.
+For the Heisenberg algebra with $[x, y] = z$, the center is the line of $z$. So the inner derivations have dimension $3 - 1 = 2$. A derivation $D$ sends the center to itself, so $Dz = cz$. Write $Dx = a_{11}x + a_{21}y + b_1z$ and $Dy = a_{12}x + a_{22}y + b_2z$. The one condition is $Dz = [Dx, y] + [x, Dy] = (a_{11} + a_{22})z$. The pairs $(x, z)$ and $(y, z)$ give $0 = 0$. So the six numbers $a_{ij}$, $b_i$ are free, and $\dim \operatorname{Der} \mathfrak{n}_3 = 6$. The inner derivations are those with $a_{ij} = 0$ for all $i$ and $j$. So $\operatorname{Der} \mathfrak{n}_3$ is larger than $\operatorname{ad} \mathfrak{n}_3$, and the theorem needs its hypothesis.
 :::
 
-The converse of the theorem is false. The algebra with $[x, y] = y$ is solvable, and Chapter 1 shows that all its derivations are inner.
+The converse of the theorem is false. The algebra with $[x, y] = y$ is solvable, and all its derivations are inner (@exr:lalg-der-two).
 
 ::: check chk:kill-derivations
 1. Show that $D = \operatorname{ad} h$ on $\mathfrak{sl}_2$ is diagonalizable, and find every derivation of $\mathfrak{sl}_2$ that is diagonal in the basis $e$, $h$, $f$.

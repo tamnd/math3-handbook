@@ -12,7 +12,7 @@ Write the matrices of $\operatorname{ad} E_{11}$, $\operatorname{ad} E_{22}$ and
 :::
 
 ::: exercise exr:kill-so3 {level=1}
-Let $L = k^3$ with the cross product as bracket. This is $\mathfrak{so}_3$. Use $u \times (v \times w) = v(u \cdot w) - w(u \cdot v)$ to show that $\kappa(u, v) = -2\, u \cdot v$. Find the determinant in the basis $e_1, e_2, e_3$.
+Let $L = k^3$ with the cross product as bracket. This is $\mathfrak{so}_3$ when the characteristic of $k$ is not $2$. Use $u \times (v \times w) = v(u \cdot w) - w(u \cdot v)$ to show that $\kappa(u, v) = -2\, u \cdot v$. Find the determinant in the basis $e_1, e_2, e_3$.
 :::
 
 ::: exercise exr:kill-invariant {level=2}

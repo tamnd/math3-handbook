@@ -19,8 +19,6 @@ $$ \kappa(x, y) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) \qq
 We write $\kappa_L$ when more than one Lie algebra is in play.
 :::
 
-So Section 4.1 computed $\kappa$ on $\mathfrak{sl}_2$, $\mathfrak{b}_2$ and $\mathfrak{n}_3$.
-
 ## Invariance
 
 ::: definition def:kill-invariant (Invariant bilinear form)
