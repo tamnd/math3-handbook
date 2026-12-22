@@ -2,7 +2,7 @@
 title: The milestone
 ---
 
-In Chapter 5 the transform maps $L^1(\mathbb{R}^n)$ into the continuous functions, and its inverse needs an extra hypothesis. In Chapter 6 it is a unitary operator, but only on $L^2(\mathbb{R}^n)$. On $\mathcal{S}'(\mathbb{R}^n)$ neither limit remains. The next theorem is the milestone of this volume. For $T \in \mathcal{S}'(\mathbb{R}^n)$ let $\check T$ be the functional $\check T(\varphi) = T(\check \varphi)$. Since $\check \varphi(x) = \hat \varphi(-x)$, it is tempered by @eq:tdis-hat-bound. For a function in $L^1(\mathbb{R}^n)$ it is the inverse transform of @def:ftr-inverse, by the multiplication formula.
+In Chapter 5 the transform maps $L^1(\mathbb{R}^n)$ into the continuous functions, and its inverse needs an extra hypothesis. In Chapter 6 it is a unitary operator, but only on $L^2(\mathbb{R}^n)$. On $\mathcal{S}'(\mathbb{R}^n)$ neither restriction remains. The next theorem is the milestone of this volume. For $T \in \mathcal{S}'(\mathbb{R}^n)$ let $\check T$ be the functional $\check T(\varphi) = T(\check \varphi)$. Since $\check \varphi(x) = \hat \varphi(-x)$, it is tempered by @eq:tdis-hat-bound. For a function in $L^1(\mathbb{R}^n)$ it is the inverse transform of @def:ftr-inverse, by the multiplication formula.
 
 ::: theorem thm:tdis-isomorphism (The Fourier transform on $\mathcal{S}'$)
 1. The map $T \mapsto \hat T$ is a linear bijection of $\mathcal{S}'(\mathbb{R}^n)$ onto itself, with the inverse $T \mapsto \check T$.
@@ -33,7 +33,7 @@ So each map undoes the other, and both are bijections. This proves part 1.
 @fig:tdis-milestone shows the four spaces. The transform keeps three of them, and moves $L^1(\mathbb{R}^n)$ into $C_0$.
 
 ::: figure fig:tdis-milestone {fig=n8-tdis-milestone width=0.9}
-The transform on the four spaces. The rows are the inclusions $\mathcal{S} \subset L^1$, $L^2 \subset \mathcal{S}'$ and $C_0 \subset \mathcal{S}'$, where $C_0$ is the space of continuous functions with limit $0$ at infinity. The arrow at $L^1$ is one to one but not onto $C_0$. The other three arrows are bijections.
+The transform on the four spaces. A grey line joins a space to a larger space above it. Here $C_0$ is the space of continuous functions with limit $0$ at infinity. The arrow at $L^1$ is one to one but not onto $C_0$. The other three arrows are bijections.
 :::
 
 ## Reading the theorem
