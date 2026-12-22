@@ -19,14 +19,13 @@ One number, the mean, predicts six classes to within six squares (@fig:ppp-openi
 
 After this chapter you can:
 
-- describe a random set of points by its counts, and find its intensity measure;
-- construct a Poisson point process with a given σ-finite intensity, and simulate it;
+- construct and simulate a Poisson point process with a given σ-finite intensity;
 - restrict, merge, map, thin and mark Poisson processes, and find the new intensities;
-- compute the mean, the variance and the characteristic function of a sum over the points with Campbell's theorem;
+- compute the mean, the variance and the characteristic function of a sum over the points;
 - fit a rate that changes with time to dates of events;
 - describe compound Poisson processes as Lévy processes, and compute a ruin probability;
 - test Poisson counts on data, and say what the test leaves open.
 
 ## Prerequisites
 
-From P1 you need the Poisson, exponential and gamma laws (Chapters 5 and 6). From N6 you need σ-finite measures and the π-λ theorem (Chapter 2), image measures (Chapter 4), the convergence theorems (Chapter 6) and Tonelli's theorem (Chapter 7). From P3 you need independence (Chapter 3) and the strong law (Chapter 4), and also characteristic functions (Chapter 6) and probability kernels (Chapter 9). Chapter 10 of P3 gives stopped martingales, and its Chapter 12 the Poisson process on the line. From Chapter 1 of this volume you need the finite-dimensional distributions of a process and the existence of independent families.
+From P1 you need the Poisson, exponential and gamma laws (Chapters 5 and 6), and from N6 σ-finite measures, image measures, the convergence theorems and Tonelli's theorem (Chapters 2, 4, 6 and 7). From P3 you need independence, the strong law, characteristic functions, kernels, stopped martingales and the Poisson process on the line (Chapters 3, 4, 6, 9, 10 and 12). Chapter 1 of this volume gives the finite-dimensional distributions of a process and independent families.

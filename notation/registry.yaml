@@ -527,6 +527,8 @@ symbols:
         meaning: a positive linear functional on C_c(X), or a bounded linear functional on C_0(X)
       - scope: G2/04-wallpaper-groups
         meaning: the lattice of the translation vectors of a group
+      - scope: P4/05-poisson-processes
+        meaning: the intensity measure of a point process
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -621,6 +623,8 @@ symbols:
         meaning: the sample correlation matrix D_s^(-1) S D_s^(-1) of a data matrix
       - meaning: 'the rate (log_q M)/n of a code'
         scope: D5/01-codes-channel
+      - scope: P4/05-poisson-processes
+        meaning: the adjustment coefficient of the ruin probability, and the distance to the nearest point
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -2080,6 +2084,8 @@ symbols:
         scope: G2/11-disc-half-plane
       - scope: T4/04-mordell
         meaning: the 2-isogeny back from y^2 = x^3 - 2ax^2 + (a^2 - 4b)x to y^2 = x^3 + ax^2 + bx
+      - scope: P4/05-poisson-processes
+        meaning: 'the exponent of a Lévy process, E[exp(iuX_t)] = exp(t psi(u))'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -2488,6 +2494,8 @@ symbols:
         meaning: the Hurewicz homomorphism from pi_1(X, x_0) to H_1(X)
       - scope: A9
         meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
+      - scope: P4/05-poisson-processes
+        meaning: the pulse of one electron in shot noise
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4893,6 +4901,8 @@ symbols:
         meaning: the constant of the restricted eigenvalue condition of the lasso
       - scope: A9
         meaning: the Killing form of a Lie algebra, tr(ad x ad y)
+      - scope: P4/05-poisson-processes
+        meaning: the number of points of a point process
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -6120,6 +6130,8 @@ symbols:
     local:
       - scope: C8/01-newton-two-body
         meaning: the length of the angular momentum vector
+      - scope: P4/05-poisson-processes
+        meaning: the space of the marks, and M_t a Poisson process of rate 1
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -6574,6 +6586,8 @@ symbols:
         meaning: a covariance function, with K_J its matrix on J
       - scope: C5/11-kernel-methods
         meaning: the Gram matrix (k(x_i, x_j)) of a kernel at the data points
+      - scope: P4/05-poisson-processes
+        meaning: the kernel of the laws of the marks of a Poisson process
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -7056,6 +7070,9 @@ symbols:
     meaning: the conductor of an elliptic curve over Q
     concept: curve-conductor
     volume: T4
+    local:
+      - scope: P4/05-poisson-processes
+        meaning: a point process, a random counting measure; N(A) is its count in A
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -7500,6 +7517,8 @@ symbols:
         meaning: 'the factor of SVRG for one epoch'
       - scope: G6/02-branched-coverings
         meaning: the monodromy representation of a branched covering, from pi_1 of the base minus the branch points to S_n
+      - scope: P4/05-poisson-processes
+        meaning: the jump law of a compound Poisson process
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -8330,3 +8349,33 @@ symbols:
     meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
     concept: linear-code
     volume: D5
+  # P4 Stochastic Processes, Chapter 5
+  - latex: 'L_N(f)'
+    meaning: 'the Laplace functional E[exp(-int f dN)] of a point process N'
+    volume: P4
+  - latex: '\hat N'
+    meaning: the point process of the points with their marks
+    concept: marking-theorem
+    volume: P4
+  - latex: '\hat\Lambda'
+    meaning: the intensity measure of a marked Poisson process
+    concept: marking-theorem
+    volume: P4
+  - latex: 'I(t)'
+    meaning: the current of shot noise at the time t
+    volume: P4
+  - latex: '\lambda(t)'
+    meaning: the rate function of a nonhomogeneous Poisson process
+    concept: nonhomogeneous-poisson-process
+    volume: P4
+  - latex: 'm(t)'
+    meaning: the integral of a rate function from 0 to t
+    concept: nonhomogeneous-poisson-process
+    volume: P4
+  - latex: '\nu'
+    meaning: the Lévy measure of a Lévy process, and a law of marks
+    concept: levy-process
+    volume: P4
+  - latex: 'U_t'
+    meaning: the surplus of an insurer at the time t
+    volume: P4

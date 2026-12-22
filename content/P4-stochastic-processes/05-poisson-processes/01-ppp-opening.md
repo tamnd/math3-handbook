@@ -17,10 +17,14 @@ The $457$ earthquakes of magnitude $7$ or more in the years from $1990$ to $2019
 ::: example ex:ppp-quiet-months (Months without a large earthquake)
 Model the times as a Poisson process of rate $15.23$ a year (@def:mkv-poisson-process). A month is a twelfth of a year, so the number of earthquakes in it has the mean $457/360 \approx 1.269$. The probability of a quiet month is $e^{-1.269} = 0.2810$. Among the $360$ months we expect $360 \cdot 0.2810 = 101.2$ quiet ones, and the catalogue has $108$.
 
-The number of quiet months in the model is binomial with the standard deviation $\sqrt{360 \cdot 0.281 \cdot 0.719} = 8.5$. The difference $6.8$ is less than one standard deviation. The rate came from the same data, so this agreement is weak evidence. The last section of this chapter gives a formal test, and one feature of the catalogue that the model does not have.
+The number of quiet months in the model is binomial with the standard deviation $\sqrt{360 \cdot 0.281 \cdot 0.719} = 8.5$, more than the difference $6.8$. The rate came from the same data, so this agreement is weak evidence. The last section gives a formal test.
 :::
 
-The bombs are points in the plane and the earthquakes are points in time. An earthquake also has a place on the sphere and a magnitude, so it is a point of a larger space. A single definition should cover all these cases. The next section gives it.
+The bombs are points in the plane and the earthquakes are points in time. An earthquake also has a place on the sphere and a magnitude, so it is a point of a larger space. A single definition should cover all these cases. @fig:ppp-map shows the plan of the chapter.
+
+::: figure fig:ppp-map {fig=p4-ppp-map width=1.0}
+The sections of the chapter. An arrow points from a result to a result that uses it.
+:::
 
 ::: check chk:ppp-opening
 1. For $n$ independent uniform points, let $N(A)$ and $N(B)$ be the counts in two disjoint regions with the shares $p$ and $q$. Show that $\operatorname{Cov}(N(A), N(B)) = -npq$.

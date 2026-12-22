@@ -32,7 +32,7 @@ Points in time with marks as heights. (a) A simulated Poisson process of rate $2
 
 ## Sums over the points
 
-A marked process is often used through a sum: the total of the claims, or the light of all the stars at one place. **Campbell's theorem** gives the law of such a sum.
+**Campbell's theorem** gives the law of a sum over the points, such as the total of all claims.
 
 ::: theorem thm:ppp-campbell (Campbell's theorem)
 Let $N$ be a point process on $S$ with the intensity $\Lambda$ and the points $X_i$, and let $f \colon S \to \mathbb{R}$ be measurable.
@@ -50,13 +50,11 @@ If the integral is infinite, then $\sum_i \lvert f(X_i) \rvert = \infty$ almost 
 :::
 
 ::: proof
-Part 4 is @prop:ppp-laplace, and it is in the statement to have the formulas in one place.
+Part 4 is @prop:ppp-laplace.
 
 *Part 1.* For $f = \mathbf{1}_A$ this is the definition of $\Lambda$. It extends to simple $f \ge 0$ by linearity, and to all $f \ge 0$ by monotone convergence, inside and outside the expectation. If $\int \lvert f \rvert \, d\Lambda < \infty$, then $\sum_i \lvert f(X_i) \rvert$ has a finite mean, so it is finite almost surely. Subtract the formulas for $f^+$ and $f^-$.
 
-*Part 2.* Let first $f = \sum_j a_j \mathbf{1}_{A_j} \ge 0$ be simple with disjoint $A_j$ of finite mass. The counts $N(A_j)$ are independent with the variances $\Lambda(A_j)$, so the variance of $\sum_j a_j N(A_j)$ is $\sum_j a_j^2 \Lambda(A_j) = \int f^2 \, d\Lambda$. With part 1,
-$$ \mathbb{E}\Big[\Big(\int f \, dN\Big)^2\Big] = \int f^2 \, d\Lambda + \Big(\int f \, d\Lambda\Big)^2 . $$
-For a general $f \ge 0$ take simple $f_n \uparrow f$. Each positive value of $f_n$ is taken on a set of finite mass, since $f$ is integrable. Both sides converge by monotone convergence, which proves the formula for $f$. For a real $f$, the sets $\{f > 0\}$ and $\{f < 0\}$ are disjoint. So $\int f^+ \, dN$ and $\int f^- \, dN$ are independent by @prop:ppp-restriction, and the variance of their difference is $\int (f^+)^2 \, d\Lambda + \int (f^-)^2 \, d\Lambda = \int f^2 \, d\Lambda$. The covariance follows from $\operatorname{Cov}(U, V) = \frac14 (\operatorname{Var}(U + V) - \operatorname{Var}(U - V))$.
+*Part 2.* Let first $f = \sum_j a_j \mathbf{1}_{A_j} \ge 0$ be simple with disjoint $A_j$ of finite mass. The counts $N(A_j)$ are independent with the variances $\Lambda(A_j)$, so the variance of $\sum_j a_j N(A_j)$ is $\sum_j a_j^2 \Lambda(A_j) = \int f^2 \, d\Lambda$. With part 1, $\mathbb{E}\big[\big(\int f \, dN\big)^2\big] = \int f^2 \, d\Lambda + \big(\int f \, d\Lambda\big)^2$. For a general $f \ge 0$ take simple $f_n \uparrow f$. Each positive value of $f_n$ is taken on a set of finite mass, since $f$ is integrable. Both sides converge by monotone convergence, which proves the formula for $f$. For a real $f$, the sets $\{f > 0\}$ and $\{f < 0\}$ are disjoint. So $\int f^+ \, dN$ and $\int f^- \, dN$ are independent by @prop:ppp-restriction, and the variance of their difference is $\int (f^+)^2 \, d\Lambda + \int (f^-)^2 \, d\Lambda = \int f^2 \, d\Lambda$. The covariance follows from $\operatorname{Cov}(U, V) = \frac14 (\operatorname{Var}(U + V) - \operatorname{Var}(U - V))$.
 
 *Part 3, convergence.* Let $W = \sum_i \lvert f(X_i) \rvert \in [0, \infty]$. As $\theta \downarrow 0$ we have $e^{-\theta W} \to \mathbf{1}\{W < \infty\}$, so by @eq:ppp-laplace and dominated convergence
 $$ \mathbb{P}(W < \infty) = \lim_{\theta \downarrow 0} \exp\Big(-\int (1 - e^{-\theta \lvert f \rvert}) \, d\Lambda\Big) . $$
@@ -66,9 +64,7 @@ For $0 < \theta \le 1$ and $a \ge 0$ we have $1 - e^{-\theta a} \le \min(a, 1)$.
 :::
 
 ::: example ex:ppp-shot-noise (Shot noise)
-Electrons arrive at an electrode at the points $X_i$ of a homogeneous Poisson process of rate $\lambda$ on $\mathbb{R}$. An electron that arrives at the time $x$ adds the current $h(t - x)$ at the time $t$, with $h(s) = 0$ for $s < 0$. The total current is
-$$ I(t) = \sum_i h(t - X_i) . $$
-If $h$ is integrable and square integrable, @thm:ppp-campbell with $f(x) = h(t - x)$ gives
+Electrons arrive at an electrode at the points $X_i$ of a homogeneous Poisson process of rate $\lambda$ on $\mathbb{R}$. An electron that arrives at the time $x$ adds the current $h(t - x)$ at the time $t$, with $h(s) = 0$ for $s < 0$. The total current is $I(t) = \sum_i h(t - X_i)$. If $h$ is integrable and square integrable, @thm:ppp-campbell with $f(x) = h(t - x)$ gives
 $$ \mathbb{E}[I(t)] = \lambda \int_0^\infty h(s) \, ds , \quad \operatorname{Var}(I(t)) = \lambda \int_0^\infty h(s)^2 \, ds , \quad \operatorname{Cov}(I(t), I(t + u)) = \lambda \int_0^\infty h(s) h(s + u) \, ds $$
 for $u \ge 0$. For $h(s) = e^{-s}$, $s \ge 0$, and $\lambda = 5$ these are $5$, $2.5$ and $2.5 e^{-u}$. The Go function `ShotNoise` simulates $(I(0), I(1))$ in $10^4$ runs with seed $3$, with the electrons from the time $-20$ on. The mean is $5.034$, the variance $2.480$ and the covariance $0.913$, against $5$, $2.5$ and $0.920$. @fig:ppp-shot-noise shows a path.
 :::
@@ -76,8 +72,6 @@ for $u \ge 0$. For $h(s) = e^{-s}$, $s \ge 0$, and $\lambda = 5$ these are $5$, 
 ::: figure fig:ppp-shot-noise {fig=p4-ppp-shot-noise width=1.0}
 Simulated shot noise with $h(s) = e^{-s}$ and the rate $5$, from numpy seed $6$. The ticks are the arrivals. The current jumps by $1$ at each arrival and decays between them. The dashed line is the mean $5$, and the band is one standard deviation $\sqrt{2.5}$ on each side.
 :::
-
-The fluctuations of $I$ relative to its mean are of the order $1/\sqrt{\lambda}$. With $h$ known, the mean and the variance of a measured current give the rate and the size of one jump: for jumps of the size $q$ the mean is $q \lambda \int h$ and the variance is $q^2 \lambda \int h^2$, so their ratio gives $q$.
 
 ::: check chk:ppp-campbell
 1. In @ex:ppp-shot-noise let the $i$th electron add $Y_i h(t - X_i)$, with independent marks $Y_i$ of the law $\nu$. Find the mean and the variance of the current.

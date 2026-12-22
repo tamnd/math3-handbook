@@ -316,3 +316,54 @@ func TestRuin(t *testing.T) {
 		near(t, "ruin and its formula", float64(c)/100000, 0.8*math.Exp(-0.2*u), 0.0025)
 	}
 }
+
+// The numbers of the exercises.
+func TestExercises(t *testing.T) {
+	p := PoissonCells(537.0/576, []int{0, 1, 2, 3})[3]
+	near(t, "squares with 3 hits", 576*p, 30.62, 0.005)
+	near(t, "deviation", math.Sqrt(576*p*(1-p)), 5.38, 0.005)
+	near(t, "quiet month", math.Exp(-15.2/12), 0.282, 5e-4)
+	near(t, "quiet 90 days", math.Exp(-15.2*90/365.25), 0.0236, 5e-5)
+	near(t, "mean gap", 365.25/15.2, 24.0, 0.05)
+	near(t, "size bias", (211+4*93+9*35+16*7+49)/537.0, 1.972, 5e-4)
+	near(t, "median claim", math.Log(12/math.Ln2), 2.85, 0.005)
+	near(t, "claim above 5", 1-math.Exp(-12*math.Exp(-5)), 0.078, 5e-4)
+	near(t, "mean distance in space", math.Gamma(4.0/3)*math.Cbrt(3/(4*math.Pi)), 0.554, 5e-4)
+	a, b := 0.1, 1.0 // exp(R) - 1 = 1.25 R
+	for range 60 {
+		if c := (a + b) / 2; math.Exp(c)-1 < 1.25*c {
+			a = c
+		} else {
+			b = c
+		}
+	}
+	near(t, "adjustment coefficient", a, 0.4308, 5e-5)
+	near(t, "Lundberg bound", math.Exp(-5*a), 0.116, 5e-4)
+	// Years without an earthquake of magnitude 8 or more.
+	day, mag, _, _ := quakes(t)
+	start := time.Date(1990, 1, 1, 0, 0, 0, 0, time.UTC)
+	great := map[int]bool{}
+	for i, m := range mag {
+		if m >= 8 {
+			great[start.Add(time.Duration(day[i]*24*float64(time.Hour))).Year()] = true
+		}
+	}
+	if len(great) != 21 {
+		t.Errorf("years with a great earthquake = %d", len(great))
+	}
+	// The change years with a gain within 2 of the best.
+	x, err := data.Coal(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	var years []int
+	for y := 1852; y < 1963; y++ {
+		k, _ := slices.BinarySearch(x, float64(y))
+		if level(k, float64(y)-1851)+level(191-k, 1963-float64(y))-level(191, 112) > 34.994-2 {
+			years = append(years, y)
+		}
+	}
+	if !slices.Equal(years, []int{1887, 1888, 1889, 1890, 1891, 1892, 1893, 1894}) {
+		t.Errorf("years %v", years)
+	}
+}

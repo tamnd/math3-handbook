@@ -16,14 +16,10 @@ Let $m(\infty) = \lim_{t \to \infty} m(t) \in [0, \infty]$.
 :::
 
 ::: proof
-The function $m$ is continuous and increasing, with $m(0) = 0$.
-
-1. Let $Y_1 < Y_2 < \cdots$ be the arrival times of $(M_t)$. By @ex:ppp-line and @prop:ppp-restriction, those in $(0, m(\infty))$ form a Poisson point process with Lebesgue measure as the intensity. For $0 < y < m(\infty)$ let $g(y) = \min\{t : m(t) \ge y\}$. The minimum exists since $m$ is continuous. Then $g(y) \le t$ if and only if $y \le m(t)$. So the image of Lebesgue measure on $(0, m(\infty))$ under $g$ gives $[0, t]$ the mass $m(t)$. The sets $[0, t]$ form a π-system, so the image is $\lambda(s) \, ds$ by N6, @prop:salg-sigma-finite-uniqueness. By @thm:ppp-mapping the points $g(Y_i)$ form a Poisson point process with the intensity $\lambda(s) \, ds$. The number of $i$ with $g(Y_i) \le t$ is the number with $Y_i \le m(t)$, which is $M_{m(t)}$. The null event that some $Y_i$ is equal to $m(\infty)$ is left out.
-
-2. For $0 \le y < m(\infty)$ let $t$ be the largest number with $m(t) = y$. Then $\{s : m(s) \le y\} = [0, t]$, and its mass is $m(t) = y$. So the image of $\lambda(s) \, ds$ under $m$ is Lebesgue measure on $[0, m(\infty))$, and @thm:ppp-mapping gives the claim. The function $m$ keeps the order of the points, and the images are distinct almost surely.
+@exr:ppp-time-change proves part 1. For part 2, note that $m$ is continuous and increasing, with $m(0) = 0$. For $0 \le y < m(\infty)$ let $t$ be the largest number with $m(t) = y$. Then $\{s : m(s) \le y\} = [0, t]$, and its mass is $m(t) = y$. The sets $[0, y]$ form a π-system, so the image of $\lambda(s) \, ds$ under $m$ is Lebesgue measure on $[0, m(\infty))$ by N6, @prop:salg-sigma-finite-uniqueness. Now @thm:ppp-mapping gives the claim. The function $m$ keeps the order of the points, and the images are distinct almost surely.
 :::
 
-So a nonhomogeneous process is a homogeneous one seen on a clock that runs at the speed $\lambda(t)$. Part 1 gives a second sampler besides @alg:ppp-thin, and part 2 gives a check of a model: after the time change with a correct $m$, the gaps are independent with the law $\operatorname{Exp}(1)$.
+Part 1 gives a second sampler besides @alg:ppp-thin. Part 2 gives a check of a model: with a correct $m$, the gaps between the values $m(T_i)$ are independent with the law $\operatorname{Exp}(1)$ when $m(\infty) = \infty$.
 
 ## The likelihood
 
@@ -52,12 +48,9 @@ func level(n int, s float64) float64 {
     return float64(n) * math.Log(float64(n)/s)
 }
 
-// FitTwoLevel maximizes the likelihood of a two-level rate on [a, b] over
-// both rates and the change time, for sorted points x inside (a, b). With k
-// points before C the profile is convex in C, so only the ends of the gaps
-// between points can be best. At C = x[i] the point x[i] counts after the
-// change or, for C right after x[i], before it. The gain is convex in k too, so
-// a split of two points at one time is never the only best one.
+// FitTwoLevel maximizes the likelihood of a two-level rate on [a, b] for
+// sorted points x inside (a, b). It tries each x[i] as the change time, with
+// x[i] counted after the change or before it.
 func FitTwoLevel(x []float64, a, b float64) TwoLevel {
     n := len(x)
     best := TwoLevel{Gain: math.Inf(-1)}
@@ -71,7 +64,6 @@ func FitTwoLevel(x []float64, a, b float64) TwoLevel {
     }
     return best
 }
-
 ```
 :::
 
@@ -85,7 +77,7 @@ The two-level family contains the constant rates, so its best likelihood is neve
 The number of coal mining disasters up to each date from $1851$ to $1962$, and the mean $m(t)$ of the fitted two-level rate, with the slopes $3.190$ and $0.906$ a year. The dashed line is the constant rate $1.705$.
 :::
 
-The two-level rate is a simple description, and not a mechanism. The true rate may have changed over several years, and the data show neither the number of miners nor the number of mines.
+The true rate may have changed over several years, and the data show neither the number of miners nor the number of mines.
 
 ::: check chk:ppp-nonhomogeneous
 1. Customers arrive at the rate $\lambda(t) = 6t$ per hour during the first hour. Find the probability that nobody comes in the first half hour, and the law of the arrival time of a customer given that exactly one came in the hour.

@@ -17,14 +17,12 @@ Let $\varphi(u) = \mathbb{E}[e^{iu\xi_1}]$. For a compound Poisson process $(X_t
 :::
 
 ::: proof
-By @ex:ppp-line and @thm:ppp-marking the pairs $(T_i, \xi_i)$ form a Poisson point process $\hat N$ on $[0, \infty) \times \mathbb{R}$ with the intensity $\lambda \, dx \otimes \rho$. For $s < t$,
-$$ X_t - X_s = \sum_i f(T_i, \xi_i) , \qquad f(x, y) = y \, \mathbf{1}_{(s, t]}(x) . $$
-Here $\int \min(\lvert f \rvert, 1) \, d\hat\Lambda \le \lambda (t - s) < \infty$. So part 3 of @thm:ppp-campbell gives
+By @ex:ppp-line and @thm:ppp-marking the pairs $(T_i, \xi_i)$ form a Poisson point process $\hat N$ on $[0, \infty) \times \mathbb{R}$ with the intensity $\lambda \, dx \otimes \rho$. For $s < t$ we have $X_t - X_s = \sum_i f(T_i, \xi_i)$ with $f(x, y) = y \, \mathbf{1}_{(s, t]}(x)$. Here $\int \min(\lvert f \rvert, 1) \, d\hat\Lambda \le \lambda (t - s) < \infty$. So part 3 of @thm:ppp-campbell gives
 $$ \mathbb{E}\big[e^{iu(X_t - X_s)}\big] = \exp\Big(\int_s^t \int (e^{iuy} - 1) \, \rho(dy) \, \lambda \, dx\Big) = \exp\big((t - s) \lambda (\varphi(u) - 1)\big) . $$
 This is part 2 for $s = 0$, since $T_1 > 0$ almost surely. It depends on $t - s$ only, so $X_t - X_s$ and $X_{t-s}$ have the same law. Increments over disjoint intervals are functions of the restrictions of $\hat N$ to disjoint strips, and these are independent by @prop:ppp-restriction. For part 3, $\int \lvert f \rvert \, d\hat\Lambda = \lambda(t - s) \mathbb{E}\lvert \xi_1 \rvert$ and $\int f^2 \, d\hat\Lambda = \lambda (t - s) \mathbb{E}[\xi_1^2]$ are finite, so parts 1 and 2 of @thm:ppp-campbell apply.
 :::
 
-The variance has $\mathbb{E}[\xi_1^2]$ and not $\operatorname{Var}(\xi_1)$, because the number of claims is random too. For the rate $2$, $t = 10$ and exponential claims of mean $1$, the mean is $20$ and the variance $2 \cdot 10 \cdot 2 = 40$. The Go function `Compound` gives $19.991$ and $39.762$ in $10^5$ runs with seed $4$.
+For the rate $2$, $t = 10$ and exponential claims of mean $1$, the mean is $20$ and the variance $2 \cdot 10 \cdot 2 = 40$. The Go function `Compound` gives $19.991$ and $39.762$ in $10^5$ runs with seed $4$.
 
 ## A first look at Lévy processes
 
@@ -37,14 +35,12 @@ A real process $(X_t)_{t \ge 0}$ is a **Lévy process** if
 4. for almost every $\omega$, the path $t \mapsto X_t(\omega)$ is continuous from the right and has limits from the left.
 :::
 
-A Lévy process is a random walk in continuous time. The line $X_t = bt$, Brownian motion (@def:brown-brownian) and each compound Poisson process are Lévy processes, and so is a sum of independent ones. A Lévy process can also have infinitely many jumps in each time interval, as the next example shows.
+The line $X_t = bt$, Brownian motion (@def:brown-brownian) and each compound Poisson process are Lévy processes, and so is a sum of independent ones.
 
 ::: example ex:ppp-gamma (Infinitely many small jumps)
 Let $\hat N$ be a Poisson point process on $[0, \infty) \times (0, \infty)$ with the intensity $dx \otimes y^{-1} e^{-y} \, dy$, and let its points be $(T_i, Y_i)$. Put $X_t = \sum_{i : T_i \le t} Y_i$. The integral $\int_0^\infty \min(y, 1) \, y^{-1} e^{-y} \, dy$ is at most $1$, so $X_t < \infty$ for all $t$ almost surely, by @thm:ppp-campbell. The path is increasing, and it is continuous from the right by dominated convergence for the sum. The increments are independent and stationary by the argument of @prop:ppp-compound. So $(X_t)$ is a Lévy process.
 
-The number of jumps of size at most $1$ in $(s, t]$ has the law $\operatorname{Poisson}\big((t - s) \int_0^1 y^{-1} e^{-y} \, dy\big) = \operatorname{Poisson}(\infty)$. So there are infinitely many jumps in each interval. By @eq:ppp-campbell-chf the characteristic function of $X_1$ is $e^{\psi(u)}$ with
-$$ \psi(u) = \int_0^\infty (e^{iuy} - 1) \frac{e^{-y}}{y} \, dy , \qquad \psi'(u) = \int_0^\infty i e^{iuy} e^{-y} \, dy = \frac{i}{1 - iu} . $$
-The derivative under the integral is allowed, since $\lvert i e^{iuy} e^{-y} \rvert \le e^{-y}$. Let $\chi(u) = (1 - iu) e^{\psi(u)}$. Then $\chi'(u) = (-i + (1 - iu) \psi'(u)) e^{\psi(u)} = 0$ and $\chi(0) = 1$, so $e^{\psi(u)} = 1/(1 - iu)$. By @prop:chf-table and @thm:chf-uniqueness, $X_1 \sim \operatorname{Exp}(1)$. So an exponential variable is a sum of infinitely many Poisson jumps. For an integer $n$, $X_n$ is a sum of $n$ independent copies of $X_1$ and has the law $\operatorname{Gamma}(n, 1)$. The process is the gamma process.
+The number of jumps of size at most $1$ in $(s, t]$ has the law $\operatorname{Poisson}\big((t - s) \int_0^1 y^{-1} e^{-y} \, dy\big) = \operatorname{Poisson}(\infty)$. So there are infinitely many jumps in each interval. The process is the gamma process: $X_t$ has the law $\operatorname{Gamma}(t, 1)$, and $X_1 \sim \operatorname{Exp}(1)$ (@exr:ppp-gamma). So an exponential variable is a sum of infinitely many Poisson jumps.
 :::
 
 A drift, a Brownian part and jumps are all that a Lévy process can have. The jumps are the points of a Poisson process, with a correction when the small jumps have no finite sum.
@@ -55,7 +51,7 @@ $$ \psi(u) = ibu - \frac{\sigma^2 u^2}{2} + \int \big(e^{iuy} - 1 - iuy \, \math
 Conversely, each such triple $(b, \sigma^2, \nu)$ belongs to a Lévy process.
 :::
 
-We do not prove this. Applebaum gives a proof [@applebaum2009, Chapters 1 and 2]. The measure $\nu$ is the Lévy measure: $\nu(A)$ is the mean number of jumps with a size in $A$ in a unit of time. Brownian motion has the triple $(0, 1, 0)$. A compound Poisson process has $\sigma^2 = 0$ and $\nu = \lambda \rho$ without the mass at $0$, and $b = \int_{\lvert y \rvert \le 1} y \, \nu(dy)$, so the terms with $b$ and with the indicator cancel. The process of @ex:ppp-gamma has $\nu(dy) = y^{-1} e^{-y} \, dy$ on $(0, \infty)$, with $\nu((0, 1)) = \infty$.
+We do not prove this. Applebaum gives a proof [@applebaum2009, Chapters 1 and 2]. The measure $\nu$ is the Lévy measure: $\nu(A)$ is the mean number of jumps with a size in $A$ in a unit of time. Brownian motion has the triple $(0, 1, 0)$. A compound Poisson process has $\sigma^2 = 0$ and $\nu = \lambda \rho$ without the mass at $0$, and $b = \int_{\lvert y \rvert \le 1} y \, \nu(dy)$, so the terms with $b$ and with the indicator cancel.
 
 ## The ruin of an insurer
 

@@ -16,23 +16,21 @@ The probability of a larger value under $\chi^2(4)$ is $e^{-x/2}(1 + x/2)$ at $x
 Two details need care. The last class has the expected count $1.57$, which is small for the limit law. With the last two classes joined, "$4$ or more" has the counts $8$ and $8.71$. Then $X^2 = 1.018$ with $5 - 1 - 1 = 3$ degrees of freedom, and the p-value is $0.797$. Also, @prop:hyt-pearson-df asks for the estimate from the grouped counts. Here it is $0.929$, close to the mean $0.932$ of the raw counts.
 :::
 
-For the earthquakes there is a test with no estimated parameter. If the times form a homogeneous Poisson process, then by @prop:ppp-conditional the $457$ points are independent and uniform given their number. So the counts of the $30$ years are multinomial with the equal probabilities $\frac{1}{30}$, up to the small difference between leap years and other years. The rate has dropped out.
+For the earthquakes there is a test with no estimated parameter. If the times form a homogeneous Poisson process, then by @prop:ppp-conditional the $457$ points are independent and uniform given their number. So the counts of the $30$ years are multinomial with the equal probabilities $\frac{1}{30}$, up to the small difference between leap years and other years.
 
 ::: example ex:ppp-quake-test (Earthquakes by year)
-All expected counts are $457/30 = 15.23$, so
-$$ X^2 = \sum_{j=1}^{30} \frac{(O_j - 15.23)^2}{15.23} = \frac{29 \, s^2}{15.23} = 24.51 , $$
-where $s^2 = 12.87$ is the sample variance of the $30$ counts. With $29$ degrees of freedom the p-value is $0.703$. The statistic compares the variance with the mean, which are equal for a Poisson law.
+All expected counts are $457/30 = 15.23$, so $X^2 = 29 \, s^2 / 15.23 = 24.51$, where $s^2 = 12.87$ is the sample variance of the $30$ counts. With $29$ degrees of freedom the p-value is $0.703$. The statistic compares the variance with the mean, which are equal for a Poisson law.
 
 The magnitudes can be tested as marks (@ex:ppp-quake-marks). Split the record at the start of $2005$. The first $15$ years have $11$ earthquakes of magnitude $8$ or more and $217$ smaller ones, the last $15$ years $19$ and $210$. If the marks are independent of the times with one law, this is a table of two independent factors. @prop:hyt-independence-test gives $X^2 = 2.246$ with one degree of freedom, and the p-value $0.134$.
 :::
 
 None of these tests rejects the Poisson model. A large p-value is not a proof of the model, for two reasons.
 
-The first reason is the power. Suppose that the rate were $15.23 - d$ in every other year and $15.23 + d$ in the years between. The Go test simulates $10^4$ records of $30$ years for each $d$, with seed $7$, and tests at the level $5$ percent. The yearly test rejects in a fraction $0.257$ of the runs for $d = 2$, $0.620$ for $d = 3$ and $0.918$ for $d = 4$. So a rate that swings by $13$ percent about its mean would pass in most cases.
+The first reason is the power. Suppose that the rate were $15.23 - d$ in every other year and $15.23 + d$ in the years between. The Go test simulates $10^4$ records of $30$ years for each $d$, with seed $7$, and tests at the level $5$ percent. The yearly test rejects in a fraction $0.257$ of the runs for $d = 2$, $0.620$ for $d = 3$ and $0.918$ for $d = 4$.
 
-The second reason is that a test looks at one feature. The counts of whole years cannot see what happens within days. In the catalogue, $36$ of the $456$ gaps between neighbouring earthquakes are shorter than one day. The Go test puts $457$ independent uniform points on the $10\,957$ days, $20\,000$ times with seed $8$. The mean number of such gaps is $18.62$ and the standard deviation is $4.10$. Only one run has $36$ or more. So large earthquakes come in close pairs more often than a homogeneous Poisson process allows. One explanation is that a large earthquake makes others more likely for a short time, as aftershocks. Then the counts of disjoint intervals are not independent. The Poisson model describes the years, and it fails for the hours.
+The second reason is that the counts of whole years cannot see what happens within days. In the catalogue, $36$ of the $456$ gaps between neighbouring earthquakes are shorter than one day. The Go test puts $457$ independent uniform points on the $10\,957$ days, $20\,000$ times with seed $8$. The mean number of such gaps is $18.62$ and the standard deviation is $4.10$. Only one run has $36$ or more. So large earthquakes come in close pairs more often than a homogeneous Poisson process allows. One explanation is that a large earthquake makes others more likely for a short time, as aftershocks. Then the counts of disjoint intervals are not independent. The Poisson model describes the years, and it fails for the hours.
 
-We chose the gap of one day after a look at the data, so the exact fraction $1/20\,000$ should not be read as a p-value. The excess over $18.62$ is still more than four standard deviations.
+We chose the gap of one day after a look at the data, so the exact fraction $1/20\,000$ should not be read as a p-value.
 
 ::: check chk:ppp-link-p2
 1. Suppose that Clarke had announced the rate $0.93$ before the count. How many degrees of freedom would the test with $6$ classes have?

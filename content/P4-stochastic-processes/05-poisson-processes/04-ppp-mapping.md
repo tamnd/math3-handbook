@@ -29,12 +29,10 @@ Let $N$ be a Poisson point process on $S$ with the points $X_i$ and the intensit
 The count is $N'(A) = \sum_{i \le \kappa} \mathbf{1}_A(f(X_i)) = N(f^{-1}(A))$, with the law $\operatorname{Poisson}(\Lambda(f^{-1}(A))) = \operatorname{Poisson}(\Lambda'(A))$. If $A_1, \ldots, A_k$ are disjoint, so are $f^{-1}(A_1), \ldots, f^{-1}(A_k)$, and the counts are independent. Since $\Lambda'$ is σ-finite, there are $S_n' \uparrow S'$ with $\Lambda'(S_n') < \infty$, so $N'(S_n') < \infty$ almost surely. This proves the first claim, and the second is part 3 of @thm:ppp-existence.
 :::
 
-This is the **mapping theorem**. Both conditions matter. The projection $(x, y) \mapsto x$ sends the homogeneous process on the plane to a set with infinitely many points in each interval, and $\Lambda'$ is infinite on each interval. If $f$ is constant on a set of positive mass, $\Lambda'$ has an atom, and several points can land at one place. The counts with multiplicity are still Poisson. The set of the places, with each place counted once, is then not a Poisson process, because its count at the atom is at most $1$.
+This is the **mapping theorem**. Both conditions matter. The projection $(x, y) \mapsto x$ sends the homogeneous process on the plane to a set with infinitely many points in each interval, and $\Lambda'$ is infinite on each interval. If $f$ is constant on a set of positive mass, $\Lambda'$ has an atom, and several points can land at one place. The counts with multiplicity are still Poisson.
 
 ::: example ex:ppp-distances (Distances from the origin)
-Let $N$ be homogeneous of rate $\lambda$ on $\mathbb{R}^2$, and let $f(x) = \lvert x \rvert$. Then $\Lambda'([0, r])$ is $\lambda$ times the area of a disc, so
-$$ \Lambda'([0, r]) = \lambda \pi r^2 = \int_0^r 2 \pi \lambda s \, ds . $$
-The distances form a Poisson process on $[0, \infty)$ whose density $2 \pi \lambda r$ grows with $r$ (@fig:ppp-mapping). Map once more by $r \mapsto \lambda \pi r^2$. The new intensity gives $[0, t]$ the mass $t$, so it is Lebesgue measure. So the areas $\lambda \pi R_1^2 < \lambda \pi R_2^2 < \cdots$ for the ordered distances $R_k$ are the arrival times of a Poisson process of rate $1$. In particular $\lambda \pi R_1^2 \sim \operatorname{Exp}(1)$, as in @ex:ppp-nearest, and $\lambda \pi R_k^2$ has the law $\operatorname{Gamma}(k, 1)$.
+Let $N$ be homogeneous of rate $\lambda$ on $\mathbb{R}^2$, and let $f(x) = \lvert x \rvert$. Then $\Lambda'([0, r])$ is $\lambda$ times the area of a disc, so $\Lambda'([0, r]) = \lambda \pi r^2 = \int_0^r 2 \pi \lambda s \, ds$. The distances form a Poisson process on $[0, \infty)$ whose density $2 \pi \lambda r$ grows with $r$ (@fig:ppp-mapping). Map once more by $r \mapsto \lambda \pi r^2$. The new intensity gives $[0, t]$ the mass $t$, so it is Lebesgue measure. So the areas $\lambda \pi R_1^2 < \lambda \pi R_2^2 < \cdots$ for the ordered distances $R_k$ are the arrival times of a Poisson process of rate $1$. In particular $\lambda \pi R_1^2 \sim \operatorname{Exp}(1)$, as in @ex:ppp-nearest, and $\lambda \pi R_k^2$ has the law $\operatorname{Gamma}(k, 1)$.
 :::
 
 ::: figure fig:ppp-mapping {fig=p4-ppp-mapping width=1.0 panels=2}
@@ -43,7 +41,7 @@ The map $x \mapsto \lvert x \rvert$ on one simulated process of rate $40$ in the
 
 ## Thinning
 
-Keep each point with a probability that depends on its place. A telescope, for example, sees a star with a probability that falls towards the edge of the field.
+Keep each point with a probability that depends on its place.
 
 ::: proposition prop:ppp-thinning (Thinning by place)
 Let $N$ be a Poisson point process with the points $X_i$ and the intensity $\Lambda$, and let $p \colon S \to [0, 1]$ be measurable. Given the points, toss independent coins, and keep $X_i$ with the probability $p(X_i)$. The kept points and the other points form two independent Poisson point processes, with the intensities
@@ -51,18 +49,14 @@ $$ \Lambda_1(A) = \int_A p \, d\Lambda , \qquad \Lambda_0(A) = \int_A (1 - p) \,
 :::
 
 ::: proof
-Let $\varepsilon_i \in \{0, 1\}$ be the coin of $X_i$. Consider the point process $\hat{N}$ on $S \times \{0, 1\}$ with the points $(X_i, \varepsilon_i)$, and let $g \colon S \times \{0, 1\} \to [0, \infty)$ be measurable. Given the points $X_1, \ldots, X_\kappa$, the coins are independent, so
-$$ \mathbb{E}\Big[\exp\Big(-\int g \, d\hat{N}\Big) \Bigm| \kappa, X_1, X_2, \ldots\Big] = \prod_{i=1}^{\kappa} \big(p(X_i) e^{-g(X_i, 1)} + (1 - p(X_i)) e^{-g(X_i, 0)}\big) = \exp\Big(-\int F \, dN\Big) , $$
-with $e^{-F(x)} = p(x) e^{-g(x, 1)} + (1 - p(x)) e^{-g(x, 0)}$. If $\kappa = \infty$, this is the limit of the finite products, by dominated convergence. Take expectations and use @eq:ppp-laplace:
-$$ L_{\hat{N}}(g) = \exp\Big(-\int (1 - e^{-F}) \, d\Lambda\Big) = \exp\Big(-\int (1 - e^{-g(x, 1)}) \, p(x) \, \Lambda(dx) - \int (1 - e^{-g(x, 0)}) (1 - p(x)) \, \Lambda(dx)\Big) . $$
-A function $g$ with values in $[0, \infty]$ is the limit of $\min(g, n)$, and both sides converge. The right side is @eq:ppp-laplace for the measure on $S \times \{0, 1\}$ that is $\Lambda_1$ on $S \times \{1\}$ and $\Lambda_0$ on $S \times \{0\}$. So $\hat{N}$ is a Poisson point process with this intensity, by @prop:ppp-laplace. The two parts of $S \times \{0, 1\}$ are disjoint, and part 1 of @prop:ppp-restriction gives the claim.
+Let $\varepsilon_i \in \{0, 1\}$ be the coin of $X_i$. This is the case of the marks $\varepsilon_i$ in @thm:ppp-marking of the next section, whose proof does not use this proposition. By that theorem the pairs $(X_i, \varepsilon_i)$ form a Poisson point process on $S \times \{0, 1\}$. Its intensity is $\Lambda_1$ on $S \times \{1\}$ and $\Lambda_0$ on $S \times \{0\}$. These two parts are disjoint, and part 1 of @prop:ppp-restriction gives the claim.
 :::
 
-For a constant $p$ on the line, this is @thm:mkv-thinning. The independence is a surprise when we think of a fixed number of points: if more are kept, fewer are thrown away. A Poisson total removes this effect.
+For a constant $p$ on the line, this is @thm:mkv-thinning. @exr:ppp-thinning proves the proposition from the counts.
 
-Thinning also gives a sampler for a rate that is not constant. If $\lambda(x) \le c$ on $[a, b]$, sample a process of rate $c$ and keep $x$ with the probability $\lambda(x)/c$.
+Thinning also gives a sampler for a rate that is not constant. If $\lambda(x) \le c$ on $[a, b]$, sample a process of rate $c$ and keep $x$ with the probability $\lambda(x)/c$, as the function `SampleRate` does.
 
-::: algorithm alg:ppp-thin (Thinning, and sampling with a varying rate)
+::: algorithm alg:ppp-thin (Thinning)
 ```go file=examples/P4/pointproc/pointproc.go region=thin
 // Thin splits a list of points by independent coins: the point x goes to
 // kept with the probability p(x), and to rest otherwise.
@@ -76,22 +70,10 @@ func Thin[P any](rng *rand.Rand, pts []P, p func(P) float64) (kept, rest []P) {
     }
     return kept, rest
 }
-
-// SampleRate returns the points in [a, b] of a Poisson process with the rate
-// function rate, which must be at most top: thin a process of rate top.
-func SampleRate(rng *rand.Rand, a, b, top float64, rate func(float64) float64) []float64 {
-    all := Sample(rng, top*(b-a), func(r *rand.Rand) float64 {
-        return a + (b-a)*r.Float64()
-    })
-    t, _ := Thin(rng, all, func(x float64) float64 { return rate(x) / top })
-    slices.Sort(t)
-    return t
-}
-
 ```
 :::
 
-The Go test thins the process of rate $50$ on the unit square with $p(x, y) = x$, in $10^5$ runs with seed $2$. Both intensities have the total mass $50 \int_0^1 x \, dx = 25$. The kept points have the mean count $25.004$ and the variance $24.93$, the others $25.011$ and $24.85$. The covariance of the two counts is $-0.110$. In a run of this size its standard error is $25 / \sqrt{10^5} \approx 0.08$. @fig:ppp-thinning shows one run.
+The Go test thins the process of rate $50$ on the unit square with $p(x, y) = x$, in $10^5$ runs with seed $2$. Both intensities have the total mass $50 \int_0^1 x \, dx = 25$. The kept points have the mean count $25.004$ and the variance $24.93$, the others $25.011$ and $24.85$. The covariance of the two counts is $-0.110$, with a standard error of about $25 / \sqrt{10^5} \approx 0.08$. @fig:ppp-thinning shows one run.
 
 ::: figure fig:ppp-thinning {fig=p4-ppp-thinning width=1.0 panels=2}
 Thinning a simulated Poisson process of rate $200$ on the unit square with $p(x, y) = x$, from numpy seed $3$. (a) The kept points as filled dots and the others as open circles. (b) The number of kept points in ten vertical strips, with the means $20x$ at the middle $x$ of each strip.

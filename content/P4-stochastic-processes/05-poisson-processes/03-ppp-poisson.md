@@ -44,32 +44,13 @@ By @lem:ppp-poisson-sum, $N(A) = \sum_j N_{B_j}(A)$ has the law $\operatorname{P
 
 *Step 3: uniqueness.* The definition gives the joint law of the counts of disjoint sets. So part 2 follows from @prop:ppp-law.
 
-*Step 4: distinct points.* Let $\Lambda(C) < \infty$ and $\varepsilon > 0$. For each $x$, the balls $D(x, r)$ satisfy $\Lambda(C \cap D(x, r)) \to \Lambda(C \cap \{x\}) = 0$ as $r \to 0$. So each $x$ has a ball of mass less than $\varepsilon$ in $C$. The space is separable, so countably many of these balls cover $S$. Cut them into disjoint Borel sets $D_1, D_2, \ldots$, and let $m_j = \Lambda(C \cap D_j) < \varepsilon$. If two points of $N$ in $C$ coincide, some $C \cap D_j$ holds at least two points. For $Z \sim \operatorname{Poisson}(m)$, $\mathbb{P}(Z \ge 2) = 1 - e^{-m}(1 + m) \le 1 - (1 - m)(1 + m) = m^2$. Hence the probability of a coincidence in $C$ is at most
-$$ \sum_j m_j^2 \le \varepsilon \sum_j m_j = \varepsilon \, \Lambda(C) . $$
-Let $\varepsilon \to 0$, and then let $C$ run through $B_1 \cup \cdots \cup B_n$ for $n = 1, 2, \ldots$.
+*Step 4: distinct points.* Let $\Lambda(C) < \infty$ and $\varepsilon > 0$. For each $x$, the balls $D(x, r)$ satisfy $\Lambda(C \cap D(x, r)) \to \Lambda(C \cap \{x\}) = 0$ as $r \to 0$. So each $x$ has a ball of mass less than $\varepsilon$ in $C$. The space is separable, so countably many of these balls cover $S$. Cut them into disjoint Borel sets $D_1, D_2, \ldots$, and let $m_j = \Lambda(C \cap D_j) < \varepsilon$. If two points of $N$ in $C$ coincide, some $C \cap D_j$ holds at least two points. For $Z \sim \operatorname{Poisson}(m)$, $\mathbb{P}(Z \ge 2) = 1 - e^{-m}(1 + m) \le 1 - (1 - m)(1 + m) = m^2$. Hence the probability of a coincidence in $C$ is at most $\sum_j m_j^2 \le \varepsilon \sum_j m_j = \varepsilon \, \Lambda(C)$. Let $\varepsilon \to 0$, and then let $C$ run through $B_1 \cup \cdots \cup B_n$ for $n = 1, 2, \ldots$.
 :::
 
-The proof is also an algorithm. For a piece of finite mass, draw the number of points from the Poisson law and then the points from the normalized intensity.
+Step 1 is also an algorithm. The function `PoissonNumber` draws from the Poisson law by inversion.
 
 ::: algorithm alg:ppp-sample (Sampling a Poisson point process of finite mass)
 ```go file=examples/P4/pointproc/pointproc.go region=sample
-// PoissonNumber draws from the Poisson law of mean m. It inverts the
-// distribution function for means up to 500 and adds independent draws for
-// larger means, by superposition.
-func PoissonNumber(rng *rand.Rand, m float64) int {
-    n := 0
-    for ; m > 500; m -= 500 {
-        n += PoissonNumber(rng, 500)
-    }
-    u := rng.Float64()
-    k, p := 0, math.Exp(-m)
-    for cdf := p; u > cdf && p > 0; cdf += p {
-        k++
-        p *= m / float64(k)
-    }
-    return n + k
-}
-
 // Sample returns the points of a Poisson point process with an intensity
 // measure of finite total mass m: a Poisson number of independent points,
 // each drawn from the normalized intensity.
@@ -80,7 +61,6 @@ func Sample[P any](rng *rand.Rand, m float64, draw func(*rand.Rand) P) []P {
     }
     return pts
 }
-
 ```
 :::
 
@@ -89,9 +69,7 @@ One simulated Poisson process on the unit square with the rate $50$, from numpy 
 :::
 
 ::: example ex:ppp-nearest (The nearest hit)
-Model the hits on London as a homogeneous Poisson process in the plane with the rate $\lambda = 537/144 = 3.729$ for each square kilometre. Fix a house, and let $R$ be the distance from it to the nearest hit. The event $R > r$ says that a disc of area $\pi r^2$ holds no point, so
-$$ \mathbb{P}(R > r) = e^{-\lambda \pi r^2} . $$
-For $r = 0.5$ km this is $e^{-2.929} = 0.0535$. The mean distance is $\int_0^\infty e^{-\lambda \pi r^2} \, dr = 1/(2 \sqrt{\lambda}) = 0.259$ km. No list of squares is needed here, since the model gives the count in every region.
+Model the hits on London as a homogeneous Poisson process in the plane with the rate $\lambda = 537/144 = 3.729$ for each square kilometre. Fix a house, and let $R$ be the distance from it to the nearest hit. The event $R > r$ says that a disc of area $\pi r^2$ holds no point, so $\mathbb{P}(R > r) = e^{-\lambda \pi r^2}$. For $r = 0.5$ km this is $e^{-2.929} = 0.0535$. The mean distance is $\int_0^\infty e^{-\lambda \pi r^2} \, dr = 1/(2 \sqrt{\lambda}) = 0.259$ km.
 :::
 
 ## Given the number of points
@@ -101,17 +79,15 @@ Let $N$ be a Poisson point process with the intensity $\Lambda$, let $0 < \Lambd
 :::
 
 ::: proof
-Let $A_1, \ldots, A_k$ be disjoint sets with the union $B$, and let $n_1 + \cdots + n_k = n$. The counts are independent and Poisson, and $\{N(A_j) = n_j \text{ for all } j\} \subseteq \{N(B) = n\}$. So
-$$ \mathbb{P}(N(A_1) = n_1, \ldots, N(A_k) = n_k \mid N(B) = n) = \frac{\prod_j e^{-\Lambda(A_j)} \Lambda(A_j)^{n_j} / n_j!}{e^{-\Lambda(B)} \Lambda(B)^n / n!} = \frac{n!}{n_1! \cdots n_k!} \prod_{j=1}^{k} \Big(\frac{\Lambda(A_j)}{\Lambda(B)}\Big)^{n_j} . $$
-These are the probabilities @eq:ppp-multinomial for $\mu = \Lambda(\cdot \cap B)/\Lambda(B)$. Any disjoint sets become such a list when we intersect them with $B$ and add the rest of $B$. So the claim follows from @prop:ppp-law, used under the probability $\mathbb{P}(\cdot \mid N(B) = n)$.
+Let $A_1, \ldots, A_k$ be disjoint sets with the union $B$, and let $n_1 + \cdots + n_k = n$. The right side of @eq:ppp-split is $\mathbb{P}(N(A_1) = n_1, \ldots, N(A_k) = n_k)$, since the counts are independent and Poisson. This event is a part of $\{N(B) = n\}$. So its conditional probability is the right side divided by $e^{-\Lambda(B)} \Lambda(B)^n / n!$. By @eq:ppp-split again, the quotient is the multinomial probability @eq:ppp-multinomial for $\mu = \Lambda(\cdot \cap B) / \Lambda(B)$. Any disjoint sets become such a list when we intersect them with $B$ and add the rest of $B$. So the claim follows from @prop:ppp-law, used under the probability $\mathbb{P}(\cdot \mid N(B) = n)$.
 :::
 
-So the only thing that a Poisson process adds to independent points is the random total. On $S = [0, \infty)$ with $B = [0, t]$ and $\Lambda = \lambda \, dx$, this is @prop:mkv-order-statistics.
+On $S = [0, \infty)$ with $B = [0, t]$ and $\Lambda = \lambda \, dx$, this is @prop:mkv-order-statistics.
 
 ::: example ex:ppp-line (The Poisson process on the line)
 Let $N$ be a homogeneous Poisson process of rate $\lambda$ on $[0, \infty)$, and let $N_t = N([0, t])$. The path $t \mapsto N_t$ is increasing, continuous from the right and finite, with $N_0 = 0$ almost surely. Its jumps have size $1$ almost surely, by part 3 of @thm:ppp-existence. The increments $N_t - N_s = N((s, t])$ are independent for disjoint intervals, with the laws $\operatorname{Poisson}(\lambda(t - s))$. So $(N_t)$ is a Poisson process in the sense of @def:mkv-poisson-process, after a change on a null set.
 
-Conversely, let $(N_t)$ be a Poisson process of rate $\lambda$ as in P3, and let $T_1 < T_2 < \cdots$ be its jump times. Since $\{T_n \le t\} = \{N_t \ge n\}$, the law of $(N_t)$ fixes the law of $(T_n)$, and hence the law of the point process with the points $T_n$. The laws of $(N_t)$ are the same as in the first part. So the jump times form a homogeneous Poisson process, and $\#\{n : T_n \in A\} \sim \operatorname{Poisson}(\lambda \cdot \text{length of } A)$ for each Borel set $A$, and not only for intervals.
+Conversely, let $(N_t)$ be a Poisson process of rate $\lambda$ as in P3, with the jump times $T_1 < T_2 < \cdots$. Since $\{T_n \le t\} = \{N_t \ge n\}$, the law of $(N_t)$ fixes the law of $(T_n)$, and hence the law of the point process with the points $T_n$. So the jump times form a homogeneous Poisson process, and $\#\{n : T_n \in A\}$ is Poisson for each Borel set $A$, and not only for intervals.
 :::
 
 ## The Laplace functional

@@ -2,7 +2,7 @@
 title: Point processes
 ---
 
-A set of points can be given by a list, but the order of the list has no meaning: nobody asks which bomb is "the first point". The counts $N(A)$ of the points in the sets $A$ keep what matters. They also handle two points at the same place.
+A list of points has an order, which has no meaning here. The counts $N(A)$ of the points in the sets $A$ keep what matters. They also handle two points at the same place.
 
 ::: definition def:ppp-point-process (Point process)
 Let $S$ be a nonempty Polish space with the Borel sets $\mathcal{B}(S)$. Let $\kappa$ be a random variable with values in $\{0, 1, 2, \ldots\} \cup \{\infty\}$, and let $X_1, X_2, \ldots$ be random elements of $S$ on the same probability space. Put
@@ -53,7 +53,7 @@ Let $X_1, \ldots, X_n$ be independent with the law $\mu$, and let $\kappa = n$. 
 $$ \mathbb{P}(N(A_1) = n_1, \ldots, N(A_k) = n_k) = \frac{n!}{n_1! \cdots n_k!} \, \mu(A_1)^{n_1} \cdots \mu(A_k)^{n_k} , \qquad n_1 + \cdots + n_k = n . $$ {#eq:ppp-multinomial}
 :::
 
-The intensity does not fix the law. Take $n = 2$ and compare the points $X_1, X_2$ with the points $X_1, X_1$. Both processes have $\Lambda = 2\mu$. In the first, $N(A)$ can be $1$. In the second, $N(A)$ is always $0$ or $2$. The intensity can also be infinite although the process is finite. A process with $\kappa$ points at one place has $\Lambda(S) = \mathbb{E}[\kappa]$, which can be $\infty$ while $\kappa < \infty$.
+The intensity does not fix the law. Take $n = 2$ and compare the points $X_1, X_2$ with the points $X_1, X_1$. Both processes have $\Lambda = 2\mu$. In the first, $N(A)$ can be $1$. In the second, $N(A)$ is always $0$ or $2$.
 
 ::: check chk:ppp-point-processes
 1. Let $N$ be a point process. Show that $\mathbb{P}(N(A) = 0) = \lim_{t \to \infty} L_N(t \mathbf{1}_A)$ for each Borel set $A$.

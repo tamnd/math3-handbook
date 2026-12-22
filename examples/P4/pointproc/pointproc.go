@@ -12,10 +12,8 @@ import (
 // Rng returns the generator of the book for a seed.
 func Rng(seed uint64) *rand.Rand { return rand.New(rand.NewPCG(seed, 2026)) }
 
-// region sample
-// PoissonNumber draws from the Poisson law of mean m. It inverts the
-// distribution function for means up to 500 and adds independent draws for
-// larger means, by superposition.
+// PoissonNumber draws from the Poisson law of mean m by inversion, and splits
+// a mean above 500 into independent parts.
 func PoissonNumber(rng *rand.Rand, m float64) int {
 	n := 0
 	for ; m > 500; m -= 500 {
@@ -30,6 +28,7 @@ func PoissonNumber(rng *rand.Rand, m float64) int {
 	return n + k
 }
 
+// region sample
 // Sample returns the points of a Poisson point process with an intensity
 // measure of finite total mass m: a Poisson number of independent points,
 // each drawn from the normalized intensity.
@@ -63,6 +62,8 @@ func Thin[P any](rng *rand.Rand, pts []P, p func(P) float64) (kept, rest []P) {
 	return kept, rest
 }
 
+// endregion
+
 // SampleRate returns the points in [a, b] of a Poisson process with the rate
 // function rate, which must be at most top: thin a process of rate top.
 func SampleRate(rng *rand.Rand, a, b, top float64, rate func(float64) float64) []float64 {
@@ -73,8 +74,6 @@ func SampleRate(rng *rand.Rand, a, b, top float64, rate func(float64) float64) [
 	slices.Sort(t)
 	return t
 }
-
-// endregion
 
 // region changepoint
 // TwoLevel is a fitted rate with the value R1 on [a, C) and R2 on [C, b].
@@ -92,12 +91,9 @@ func level(n int, s float64) float64 {
 	return float64(n) * math.Log(float64(n)/s)
 }
 
-// FitTwoLevel maximizes the likelihood of a two-level rate on [a, b] over
-// both rates and the change time, for sorted points x inside (a, b). With k
-// points before C the profile is convex in C, so only the ends of the gaps
-// between points can be best. At C = x[i] the point x[i] counts after the
-// change or, for C right after x[i], before it. The gain is convex in k too, so
-// a split of two points at one time is never the only best one.
+// FitTwoLevel maximizes the likelihood of a two-level rate on [a, b] for
+// sorted points x inside (a, b). It tries each x[i] as the change time, with
+// x[i] counted after the change or before it.
 func FitTwoLevel(x []float64, a, b float64) TwoLevel {
 	n := len(x)
 	best := TwoLevel{Gain: math.Inf(-1)}
