@@ -1,14 +1,14 @@
 ---
 title: Số Ramsey bằng phép xóa
 source: content/D4-probabilistic-method/02-alterations/01-altr-opening.md
-source_hash: "ab5edc92"
+source_hash: "47b056e1"
 translator: agent
 reviewed_by: ""
 ---
 
 Tô mỗi cạnh của $K_n$ màu đỏ hoặc màu xanh, mỗi màu với xác suất $1/2$, độc lập với các cạnh khác. Chứng minh của Erdős cho $R(k, k) > 2^{k/2}$ với $k \ge 3$ (@thm:erdos-lower-bound) đòi hỏi số bản sao [[monochromatic|đơn sắc]] trung bình của $K_k$ nhỏ hơn 1. Bây giờ ta cho phép trung bình lớn hơn và sửa cách tô.
 
-::: theorem thm:altr-ramsey-deletion (Số Ramsey bằng phép xóa)
+::: theorem thm:altr-ramsey-deletion (Số Ramsey bằng phép xóa) {lean="none: Ramsey numbers are not in Mathlib; the deletion proof needs a mean over colorings and a deletion step"}
 Với mọi số nguyên $n \ge 1$ và $k \ge 2$,
 $$ R(k, k) > n - \binom{n}{k} 2^{1 - \binom{k}{2}} . $$ {#eq:altr-ramsey-deletion}
 :::
@@ -37,7 +37,7 @@ Với $k = 10$, số $K_{10}$ đơn sắc trung bình là $\binom{n}{10} 2^{-44}
 
 Với $k$ lớn, $n$ tốt nhất cho một cận lớn hơn cận của phương pháp mômen bậc nhất một thừa số $\sqrt{2}$.
 
-::: corollary cor:altr-ramsey-asymptotic (Bậc của cận)
+::: corollary cor:altr-ramsey-asymptotic (Bậc của cận) {lean="none: an asymptotic bound that rests on thm:altr-ramsey-deletion"}
 Khi $k \to \infty$,
 $$ R(k, k) > (1 + o(1)) \frac{k \, 2^{k/2}}{e} . $$
 :::

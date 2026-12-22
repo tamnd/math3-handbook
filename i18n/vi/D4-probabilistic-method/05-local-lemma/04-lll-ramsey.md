@@ -1,7 +1,7 @@
 ---
 title: Số Ramsey và cấp số cộng
 source: content/D4-probabilistic-method/05-local-lemma/04-lll-ramsey.md
-source_hash: "085515b0"
+source_hash: "68c1d802"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một cách tô ngẫu nhiên các cạnh của $K_n$ cho một biến cố ứn
 
 ## Các số Ramsey đường chéo
 
-::: theorem thm:lll-ramsey (Cận của Spencer cho $R(k, k)$)
+::: theorem thm:lll-ramsey (Cận của Spencer cho $R(k, k)$) {lean="none: rests on the local lemma, and Ramsey numbers are not in Mathlib"}
 Cho $k \ge 3$ và $n \ge k$. Nếu
 $$ e \Big( \binom{k}{2} \binom{n}{k - 2} + 1 \Big) 2^{1 - \binom{k}{2}} \le 1 , $$ {#eq:lll-ramsey}
 thì $R(k, k) > n$. Do đó $R(k, k) \ge \big( \sqrt{2}/e + o(1) \big) \, k \, 2^{k/2}$ khi $k \to \infty$.
@@ -40,7 +40,7 @@ Ba cận dưới $n < R(k, k)$ với $4 \le k \le 100$, chia cho $k \, 2^{k/2}$:
 
 Với $R(3, k)$, hai loại biến cố xấu có cỡ khác nhau: một tam giác có 3 cạnh, còn một tập $k$ đỉnh có $\binom{k}{2}$ cạnh. Bổ đề tổng quát cho chúng các trọng số khác nhau. Chương 2 đã chứng minh $R(3, k) > \frac{1}{300} (k/\ln k)^{3/2}$ bằng phép xóa (@prop:altr-r3k). Bổ đề địa phương nâng số mũ lên 2.
 
-::: proposition prop:lll-r3k (Bổ đề địa phương cho $R(3, k)$)
+::: proposition prop:lll-r3k (Bổ đề địa phương cho $R(3, k)$) {lean="none: rests on the local lemma"}
 Với mọi số nguyên $n \ge 3$, $R(3, \lceil 20 \sqrt{n} \ln n \rceil) > n$. Do đó $R(3, k) > k^2/(1700 \ln^2 k)$ với mọi $k \ge 2$ có $k^2/(1700 \ln^2 k) \ge 3$.
 :::
 
@@ -70,7 +70,7 @@ Hằng số 1700 còn xa mức tốt nhất, và bậc thật sự của $R(3, k
 
 Viết $W(k)$ cho số $n$ nhỏ nhất sao cho mọi cách tô $[n] = \{1, \dots, n\}$ bằng hai màu đều có một cấp số cộng $k$ số hạng đơn sắc. Số này tồn tại theo @thm:van-der-waerden.
 
-::: proposition prop:lll-van-der-waerden (Một cận dưới cho $W(k)$)
+::: proposition prop:lll-van-der-waerden (Một cận dưới cho $W(k)$) {lean="none: rests on the local lemma"}
 Với mọi $k \ge 2$,
 $$ W(k) > \Big\lfloor \frac{2^{k - 1} (k - 1)}{e k^2} \Big\rfloor . $$
 :::

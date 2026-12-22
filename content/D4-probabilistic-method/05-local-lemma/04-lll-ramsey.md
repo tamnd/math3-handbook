@@ -6,7 +6,7 @@ A random coloring of the edges of $K_n$ gives one event for each $k$-set of vert
 
 ## The diagonal Ramsey numbers
 
-::: theorem thm:lll-ramsey (Spencer's bound for $R(k, k)$)
+::: theorem thm:lll-ramsey (Spencer's bound for $R(k, k)$) {lean="none: rests on the local lemma, and Ramsey numbers are not in Mathlib"}
 Let $k \ge 3$ and $n \ge k$. If
 $$ e \Big( \binom{k}{2} \binom{n}{k - 2} + 1 \Big) 2^{1 - \binom{k}{2}} \le 1 , $$ {#eq:lll-ramsey}
 then $R(k, k) > n$. As a consequence, $R(k, k) \ge \big( \sqrt{2}/e + o(1) \big) \, k \, 2^{k/2}$ as $k \to \infty$.
@@ -36,7 +36,7 @@ Three lower bounds $n < R(k, k)$ for $4 \le k \le 100$, divided by $k \, 2^{k/2}
 
 For $R(3, k)$ the two kinds of bad events have different sizes: a triangle has 3 edges and a $k$-set has $\binom{k}{2}$. The general lemma gives them different weights. Chapter 2 proved $R(3, k) > \frac{1}{300} (k/\ln k)^{3/2}$ by deletion (@prop:altr-r3k). The local lemma raises the exponent to 2.
 
-::: proposition prop:lll-r3k (The local lemma for $R(3, k)$)
+::: proposition prop:lll-r3k (The local lemma for $R(3, k)$) {lean="none: rests on the local lemma"}
 For every integer $n \ge 3$, $R(3, \lceil 20 \sqrt{n} \ln n \rceil) > n$. As a consequence, $R(3, k) > k^2/(1700 \ln^2 k)$ for every $k \ge 2$ with $k^2/(1700 \ln^2 k) \ge 3$.
 :::
 
@@ -66,7 +66,7 @@ The constant 1700 is far from the best, and the true order of $R(3, k)$ is $k^2/
 
 Write $W(k)$ for the least $n$ such that every coloring of $[n] = \{1, \dots, n\}$ in two colors has a monochromatic $k$-term arithmetic progression. It exists by @thm:van-der-waerden.
 
-::: proposition prop:lll-van-der-waerden (A lower bound for $W(k)$)
+::: proposition prop:lll-van-der-waerden (A lower bound for $W(k)$) {lean="none: rests on the local lemma"}
 For every $k \ge 2$,
 $$ W(k) > \Big\lfloor \frac{2^{k - 1} (k - 1)}{e k^2} \Big\rfloor . $$
 :::

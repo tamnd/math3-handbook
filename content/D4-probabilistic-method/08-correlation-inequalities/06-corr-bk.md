@@ -20,7 +20,7 @@ Let $n = 4$ and let $\mathcal{A}$ be the up-set of the sets with at least $2$ el
 
 ## The inequality of van den Berg and Kesten
 
-::: theorem thm:corr-bk (The inequality of van den Berg and Kesten)
+::: theorem thm:corr-bk (The inequality of van den Berg and Kesten) {lean="none: the van den Berg-Kesten inequality is not in Mathlib; the proof is long"}
 Let $n \ge 0$, let $p = (p_1, \dots, p_n)$ with each $p_i$ in $[0, 1]$, and let $\mathcal{A}, \mathcal{B}$ be up-sets of subsets of $[n]$. Then
 $$ \mu_p(\mathcal{A} \square \mathcal{B}) \le \mu_p(\mathcal{A}) \, \mu_p(\mathcal{B}) . $$ {#eq:corr-bk}
 :::

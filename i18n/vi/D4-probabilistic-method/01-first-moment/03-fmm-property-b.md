@@ -1,7 +1,7 @@
 ---
 title: Siêu đồ thị và tính chất B
 source: content/D4-probabilistic-method/01-first-moment/03-fmm-property-b.md
-source_hash: "d715cfb1"
+source_hash: "dc6796af"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Phép thử của gói lấy một họ 5-đều gồm 15 cạnh ngẫu nhiên t
 
 ## Một siêu đồ thị ngẫu nhiên
 
-::: theorem thm:fmm-property-b-upper (Erdős)
+::: theorem thm:fmm-property-b-upper (Erdős) {lean="none: a random choice of edges and an optimization in `n`, with an asymptotic constant; the proof is long"}
 Với mọi $k \ge 2$, $m(k) < k^2 2^k$. Hơn nữa $m(k) \le (1 + o(1)) \frac{\sqrt e \ln 2}{2} k^2 2^k$ khi $k \to \infty$.
 :::
 
@@ -114,7 +114,7 @@ Với $k = 3$ có một ví dụ nhỏ và nổi tiếng. Trên các thặng dư
 Mặt phẳng với 7 điểm và 7 đường thẳng, xem như một siêu đồ thị 3-đều không có tính chất B. (a) Các đường thẳng $\{i, i + 1, i + 3\}$ modulo 7: ba cạnh, ba đường trung tuyến và đường tròn. (b) Một cách tô với một đường thẳng đơn sắc, là đường thẳng màu xanh $\{0, 1, 3\}$. Trong cả 128 cách tô, không cách nào có ít hơn một đường thẳng đơn sắc.
 :::
 
-::: proposition prop:fmm-m3 (Giá trị của $m(3)$)
+::: proposition prop:fmm-m3 (Giá trị của $m(3)$) {lean="none: `m(3) ≤ 7` is a finite check, but `m(3) ≥ 7` ranges over all vertex sets"}
 Bảy đường thẳng của @fig:fmm-fano tạo thành một siêu đồ thị 3-đều không có tính chất B, và $m(3) = 7$.
 :::
 

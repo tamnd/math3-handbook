@@ -18,7 +18,7 @@ For example, $\{3, 5, 6, 7\}$ has distinct subset sums, and $\{1, 2, 3\}$ does n
 
 The first bound comes from counting. All $2^k$ sums of a set in $[n]$ lie in $\{0, 1, \dots, kn\}$, and they are different, so $2^k \le kn + 1$. Thus $n \ge (2^k - 1)/k$, and taking logarithms gives $k \le \log_2 n + \log_2 \log_2 n + O(1)$. But most sums lie near the middle. A random subset has a sum with mean $\frac12 \sum x_i$ and a standard deviation of the order $n \sqrt{k}$, not $nk$. Chebyshev's inequality makes this precise.
 
-::: theorem thm:smm-subset-sums (Erdős and Moser)
+::: theorem thm:smm-subset-sums (Erdős and Moser) {lean="none: a second moment bound with real estimates; the proof is long"}
 If $\{x_1, \dots, x_k\} \subseteq [n]$ has distinct subset sums, then
 $$ n \ge \frac{2^{k + 1} - 3}{3 \sqrt{3k}} . $$ {#eq:smm-subset-bound}
 So $k \le \log_2 n + \frac12 \log_2 \log_2 n + O(1)$.

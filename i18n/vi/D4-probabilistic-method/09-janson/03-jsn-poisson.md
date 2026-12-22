@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý Poisson
 source: content/D4-probabilistic-method/09-janson/03-jsn-poisson.md
-source_hash: "daa4f056"
+source_hash: "d8f14dc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $A_1, \dots, A_m$ là các biến cố trong một không gian xác suất, 
 $$ S_r = \sum_{I \subseteq [m], \; \lvert I \rvert = r} \mathbb{P}\Big( \bigcap_{i \in I} A_i \Big) , $$ {#eq:jsn-sieve-sums}
 và đặt $S_0 = 1$. Số các tập gồm $r$ biến cố cùng xảy ra là $\binom{X}{r}$, nên $S_r = \mathbb{E} \binom{X}{r}$.
 
-::: theorem thm:jsn-brun (Sàng Brun)
+::: theorem thm:jsn-brun (Sàng Brun) {lean="none: Bonferroni bounds and the Poisson limit; the proof is long"}
 1. Với các ký hiệu trên, với mỗi số nguyên $t \ge 0$,
 $$ \sum_{j=0}^{2t+1} (-1)^j S_j \le \mathbb{P}(X = 0) \le \sum_{j=0}^{2t} (-1)^j S_j . $$ {#eq:jsn-bonferroni}
 2. Cho $\lambda \ge 0$. Với mỗi $n$, gọi $X_n$ là số biến cố xảy ra trong một họ hữu hạn, với các tổng $S_r(n)$. Nếu $S_r(n) \to \lambda^r / r!$ với mọi $r \ge 1$ thì $\mathbb{P}(X_n = k) \to e^{-\lambda} \lambda^k / k!$ với mọi $k \ge 0$.
@@ -31,7 +31,7 @@ Phần 1 là @thm:bonferroni phát biểu cho xác suất, và với $t = 0$ c�
 
 Cho $H$ là một đồ thị có $v$ đỉnh, $e \ge 1$ cạnh và $a_H$ tự đẳng cấu. Như trong Chương 4, $K_n$ chứa $N_H = n^{\underline{v}} / a_H$ bản sao của $H$, và $X_H$ là số bản sao trong $G(n, p)$.
 
-::: theorem thm:jsn-balanced-poisson (Các bản sao tại ngưỡng)
+::: theorem thm:jsn-balanced-poisson (Các bản sao tại ngưỡng) {lean="none: rests on thm:jsn-brun"}
 Cho $H$ là đồ thị cân bằng chặt (@def:gnp-balanced), $c > 0$ là một hằng số, $p = c \, n^{-v/e}$, và $\lambda = c^e / a_H$. Khi đó $X_H$ hội tụ theo phân phối tới phân phối Poisson với trung bình $\lambda$.
 :::
 
@@ -57,7 +57,7 @@ Số tam giác trong $1000$ mẫu của $G(200, 3/200)$ (hạt giống 7), vẽ 
 
 ## Lại là các đỉnh cô lập
 
-::: proposition prop:jsn-isolated (Các đỉnh cô lập bằng phương pháp sàng)
+::: proposition prop:jsn-isolated (Các đỉnh cô lập bằng phương pháp sàng) {lean="none: rests on thm:jsn-brun"}
 Cho $c$ là một hằng số thực, $p = (\ln n + c)/n$, và gọi $X$ là số đỉnh cô lập của $G(n, p)$. Khi đó $S_r \to e^{-cr} / r!$ với mọi $r \ge 1$, và $X$ hội tụ theo phân phối tới phân phối Poisson với trung bình $e^{-c}$.
 :::
 

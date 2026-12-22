@@ -1147,6 +1147,15 @@ P4 Chapter 10 (the construction of Brownian motion) chose these words. The regis
 | section (of the sheet); slab; fast sine transform | lát cắt; lớp; biến đổi sin nhanh |
 | step function; string with fixed ends; pre-Brownian motion | hàm bậc thang; sợi dây có hai đầu cố định; chuyển động tiền Brown |
 
+P4 Chapter 11 (path properties of Brownian motion) chose these words. The registry gives định lý môđun liên tục Lévy, luật 0-1 Blumenthal, điểm tăng and tập không điểm của chuyển động Brown. Strict is ngặt, as in Chapter 9; a null event is biến cố không đáng kể and fair signs are dấu cân đối, as elsewhere in the audit.
+
+| English | Vietnamese |
+|---|---|
+| strict local maximum; point of decrease; sign change; nowhere monotone | cực đại địa phương ngặt; điểm giảm; lần đổi dấu; không đâu đơn điệu |
+| logarithmic clock; double logarithm; local law of the iterated logarithm | đồng hồ logarit; logarit kép; luật logarit lặp địa phương |
+| germ σ-algebra; right limit of the filtration; exceptional times | σ-đại số mầm; giới hạn phải của bộ lọc; thời điểm ngoại lệ |
+| grid times; mesh (of a grid); seed; Go test | thời điểm lưới; bước lưới; hạt giống; phép thử Go |
+
 P4 Chapter 12 (martingales in continuous time) chose these words. The registry gives martingale thời gian liên tục, bộ lọc liên tục phải, các điều kiện thông thường, quỹ đạo càdlàg, nguyên lý phản xạ cho chuyển động Brown, luật arcsin and công thức Dynkin. A mean exit time is thời gian thoát trung bình, since a mean is a length of time, as in Chapter 3. "Has no zero in" is không triệt tiêu trong, which avoids "không có không điểm".
 
 | English | Vietnamese |
@@ -3256,6 +3265,20 @@ D5 Chapter 12 (expander codes) chose these words. The chapter gives đồ thị 
 | all-ones vector; orthonormal eigenvectors; loops and double edges | vectơ toàn số 1; vectơ riêng trực chuẩn; khuyên và cạnh bội |
 | soft decisions; belief propagation; spatially coupled code | quyết định mềm; lan truyền niềm tin; mã ghép nối không gian |
 | memoryless symmetric channel; receiver; digital television | kênh nhị phân đối xứng không nhớ; máy thu; truyền hình số |
+
+D5 Chapter 13 (list decoding) chose these words. The registry gives bán kính giải mã, giải mã danh sách, cận Johnson, dung lượng giải mã danh sách, bậc có trọng số, thuật toán Sudan, đạo hàm Hasse, bội tại một điểm and thuật toán Guruswami-Sudan. Named bounds say cận (cận Johnson, cận Elias-Bassalygo, cận Singleton). Bounded distance decoding stays giải mã khoảng cách giới hạn, as in Chapter 8, and a Hamming distance is not bold here. A radius is bán kính whether it counts errors or a fraction of errors, as the English does.
+
+| English | Vietnamese |
+|---|---|
+| agreement; number of agreements; list size; Johnson radius | sự trùng khớp; số vị trí trùng khớp; kích thước danh sách; bán kính Johnson |
+| unique decoding; unique decoding radius; exact radius; estimate | giải mã duy nhất; bán kính giải mã duy nhất; bán kính đúng; ước lượng |
+| interpolation with multiplicity; double zero; zeros of high multiplicity | nội suy có bội; không điểm kép; các không điểm có bội cao |
+| folding; folded code; folded Reed-Solomon code | phép gấp; mã gấp; mã Reed-Solomon gấp |
+| root multiplicity; total degree; constant term; rank-nullity theorem | bội nghiệm; bậc toàn phần; hệ số tự do; định lý hạng và số khuyết |
+| root finding; search for factors; node, leaf, branch (of the search tree) | tìm nghiệm; việc tìm các nhân tử; nút, lá, nhánh |
+| soft information; list recovery; extractor; inner decoder | thông tin mềm; khôi phục danh sách; bộ trích xuất; bộ giải mã trong |
+| algebraic geometry codes; checksum; constant word; logarithmic scale | mã hình học đại số; tổng kiểm tra; từ hằng; thang logarit |
+| survey; preprint; milestone | bài tổng quan; bản thảo; cột mốc |
 
 ### 5.17 Partial differential equations (N9)
 

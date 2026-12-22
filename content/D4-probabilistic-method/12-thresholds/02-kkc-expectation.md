@@ -108,7 +108,7 @@ The two thresholds of the perfect matchings of $K_n$, times $n$, against $n$. Th
 
 The next example shows that the ratio $p_c / q$ can grow like $\ln \ell$. So the logarithmic factor in the theorem of @sec:kkc-park-pham cannot be removed.
 
-::: proposition prop:kkc-log-gap (The rows of a grid)
+::: proposition prop:kkc-log-gap (The rows of a grid) {lean="none: real estimates of `q` and `p_c` for the grid; the proof is long"}
 Let $n \ge 2$, let $X = [n] \times [n]$, and let $\mathcal{F}_n$ be the up-set of the subsets of $X$ that meet each row $\{i\} \times [n]$. Then $\ell(\mathcal{F}_n) = n$,
 $$ \frac{1}{2n} \le q(\mathcal{F}_n) < \frac{1}{n} , \qquad \frac{L}{n + L} \le p_c(\mathcal{F}_n) \le \frac{\ln (2n / \ln 2)}{n} , \qquad L = \ln \frac{n}{\ln 2} . $$
 In particular $p_c(\mathcal{F}_n) / q(\mathcal{F}_n) > n L / (n + L)$, which grows like $\ln n$.

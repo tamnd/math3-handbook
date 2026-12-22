@@ -8,7 +8,7 @@ This section states the method in general and applies it to formulas and to colo
 
 Let $\Omega = \Omega_1 \times \dots \times \Omega_n$ be a product of finite probability spaces, with $n \ge 1$ and the product probability, so the coordinates $\omega_1, \dots, \omega_n$ are independent. For values $a_1, \dots, a_j$ let $A(a_1, \dots, a_j)$ be the event $\{\omega_1 = a_1, \dots, \omega_j = a_j\}$, with $A() = \Omega$.
 
-::: definition def:drnd-conditional-method (Method of conditional expectations)
+::: definition def:drnd-conditional-method (Method of conditional expectations) {lean="none: an algorithm on probability spaces; algorithms are not modeled"}
 Let $X \colon \Omega \to \mathbb{R}$ be a random variable on a product $\Omega = \Omega_1 \times \dots \times \Omega_n$ of finite probability spaces. The **method of conditional expectations** chooses $a_1 \in \Omega_1, \dots, a_n \in \Omega_n$ in turn. At step $j$ it takes, among the values $a$ with $\mathbb{P}(\omega_j = a) > 0$, one that maximizes
 $$ \mathbb{E}[X \mid A(a_1, \dots, a_{j-1}, a)] , $$
 and it returns the point $(a_1, \dots, a_n)$. To make $X$ small, it takes a value that minimizes this mean.
@@ -28,7 +28,7 @@ The method computes at most $\sum_j \lvert \Omega_j \rvert$ conditional means. I
 
 ## Large cuts
 
-::: theorem thm:drnd-max-cut (Large cuts in linear time)
+::: theorem thm:drnd-max-cut (Large cuts in linear time) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
 Let $G$ be a graph with $n$ vertices and $m$ edges. @alg:drnd-max-cut finds a cut of $G$ with at least $m/2$ edges in time $O(n + m)$.
 :::
 
@@ -65,7 +65,7 @@ The test runs it on 1000 random graphs with fewer than 30 vertices and checks th
 
 As in Chapter 5, a formula of $k$-SAT has Boolean variables $x_1, \dots, x_n$ and clauses, each an "or" of $k$ literals on $k$ different variables; a literal is $x_i$ or $\neg x_i$. A uniform random assignment violates a clause with probability $2^{-k}$, so it satisfies $(1 - 2^{-k}) m$ clauses in the mean.
 
-::: theorem thm:drnd-max-sat (Most clauses of a formula)
+::: theorem thm:drnd-max-sat (Most clauses of a formula) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
 Let $k \ge 1$, and let $\varphi$ be a formula of $k$-SAT with $n$ variables and $m$ clauses. @alg:drnd-max-sat finds an assignment that satisfies at least $(1 - 2^{-k}) m$ clauses of $\varphi$, in time $O(k n m)$.
 :::
 
@@ -94,7 +94,7 @@ In @fig:drnd-maxsat the fraction falls toward $7/8$ as $m/n$ grows, but it stays
 
 Chapter 1 computed the mean number of monochromatic $K_k$ in a random coloring of $K_n$ (@eq:fmm-ramsey-mean). The method reaches it.
 
-::: proposition prop:drnd-ramsey-coloring (Colorings of $K_n$ by conditional expectations)
+::: proposition prop:drnd-ramsey-coloring (Colorings of $K_n$ by conditional expectations) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
 Let $2 \le k \le n$. An algorithm colors the edges of $K_n$ red and blue with at most $\binom{n}{k} 2^{1 - \binom{k}{2}}$ monochromatic copies of $K_k$, in time $O\big( k^3 \binom{n}{k} \big)$. For a fixed $k$ this time is $O(n^k)$.
 :::
 
