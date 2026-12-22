@@ -57,9 +57,9 @@ $m = 3 \cdot 1200/6 = 600$, so the dimension is at least 600. For $(4, 8)$ again
 :::
 
 ::: solution exr:expc-no-unique
-A single position has a unique neighbour. A pair $\{i, j\}$ without a unique neighbour would have equal columns, and the columns are different. So the size is at least 3. The set $\{1, 2, 3\}$ has no unique neighbour: check 1 reads 1 and 3, and check 2 reads 2 and 3. There are others, such as $\{3, 5, 7\}$.
+A single position has a unique neighbour. A pair $\{i, j\}$ without a unique neighbour would have equal columns, and the columns are different. So the size is at least 3. The set $\{1, 2, 3\}$ has no unique neighbour: check 1 reads 1 and 3, and check 2 reads 2 and 3. There are others, such as $\{3, 5, 6\}$.
 
-The set $\{3, 5, 6, 7\}$ has three edges to each check, so it has no unique neighbour. But 3 is odd, so the word is not a codeword. The proof uses only one direction: a codeword gives a set without unique neighbours.
+The set $\{3, 5, 7\}$ has three edges to check 1, and two edges to each of the checks 2 and 3, so it has no unique neighbour. But 3 is odd, so the word is not a codeword. The proof uses only one direction: a codeword gives a set without unique neighbours.
 :::
 
 ::: solution exr:expc-flip-seven
@@ -104,7 +104,7 @@ example {V : Type*} [Fintype V] (G : SimpleGraph V)
   funext v
   simp [h v]
 ```
-Row $v$ of the matrix has a 1 for each neighbour of $v$. So its product with the all-ones vector is the degree of $v$. An empty graph has no eigenvector, so the first statement needs `Nonempty V`.
+Row $v$ of the matrix has a 1 for each neighbour of $v$. So its product with the all-ones vector is the degree of $v$. A graph with no vertices has no eigenvector, so the first statement needs `Nonempty V`.
 :::
 
 ::: solution exr:expc-compute

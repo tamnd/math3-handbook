@@ -1,7 +1,7 @@
 ---
 title: Dạng Newton và tỉ sai phân
 source: content/C1-numerical-analysis/03-interpolation/03-itp-newton.md
-source_hash: "0435a8c7"
+source_hash: "d7679f49"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ với một số $c$. Dạng Newton xây dựng $p_n$ từ các hiệu chỉnh n
 Cho $x_0, \dots, x_k$ phân biệt và $f$ là một hàm xác định tại các điểm đó. **Tỉ sai phân** $f[x_0, \dots, x_k]$ là hệ số của $x^{k}$ trong đa thức $p \in \mathcal{P}_k$ nội suy $f$ tại $x_0, \dots, x_k$.
 :::
 
+::: lean def:itp-divided-difference
+:::
+
 Vậy $f[x_0] = f(x_0)$, và $f[x_0, x_1] = (f(x_1) - f(x_0))/(x_1 - x_0)$ là hệ số góc của dây cung. Đa thức nội suy không phụ thuộc vào thứ tự của các nút, nên $f[x_0, \dots, x_k]$ cũng vậy.
 
 ::: proposition prop:itp-divided-symmetric (Tính đối xứng và hệ thức truy hồi)
@@ -27,6 +30,9 @@ $$ f[x_0, \dots, x_k] = \frac{f[x_1, \dots, x_k] - f[x_0, \dots, x_{k - 1}]}{x_k
 Tính đối xứng đã được nêu ở trên. Cho $q_0$ nội suy $f$ tại $x_0, \dots, x_{k - 1}$ và $q_1$ nội suy $f$ tại $x_1, \dots, x_k$, cả hai thuộc $\mathcal{P}_{k - 1}$. Đa thức
 $$ q(x) = \frac{(x - x_0) q_1(x) - (x - x_k) q_0(x)}{x_k - x_0} $$
 thuộc $\mathcal{P}_k$. Nó nhận giá trị $f(x_0)$ tại $x_0$ và $f(x_k)$ tại $x_k$, và tại $x_i$ với $0 < i < k$ nó cho $\bigl( (x_i - x_0) - (x_i - x_k) \bigr) f(x_i)/(x_k - x_0) = f(x_i)$. Vậy $q$ là đa thức nội suy tại $x_0, \dots, x_k$, và hệ số của $x^k$ trong nó là vế phải của @eq:itp-divided-rec.
+:::
+
+::: lean prop:itp-divided-symmetric
 :::
 
 ## Dạng Newton

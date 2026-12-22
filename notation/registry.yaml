@@ -1009,6 +1009,8 @@ symbols:
         meaning: the death rate as a function of the age
       - scope: P4/09-gaussian-processes
         meaning: the spectral measure of a stationary process
+      - scope: C6/09-sparse-representations
+        meaning: the mutual coherence of the dictionary A
 
   # S22 Chapter 5
   - latex: 'z'
@@ -2163,6 +2165,8 @@ symbols:
         meaning: a norm or seminorm of a function named by its subscript, the L^2 norm with 2, the Sobolev norm with H^s and the Schwartz seminorm with alpha, beta
       - scope: N8/11-uncertainty
         meaning: the L^p norm of a function on R^n named by its subscript, as \lVert f \rVert_1 and \lVert f \rVert_2
+      - scope: C6
+        meaning: the p-norm of a vector or a signal with p, the max norm with \infty, and the number of nonzero entries with 0
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -3901,6 +3905,9 @@ symbols:
     meaning: the sum of the k-th powers of the positive divisors of n
     concept: divisor-sum-function
     volume: T1
+    local:
+      - scope: C6/09-sparse-representations
+        meaning: the error of the best approximation of x by a vector with at most k nonzero entries
   - latex: '\mu(.)'
     meaning: the Möbius function, 0 when a square greater than 1 divides n and (-1)^k when n is a product of k distinct primes
     concept: mobius-function
@@ -3918,6 +3925,8 @@ symbols:
         meaning: the coherence of a subspace
       - scope: N8/11-uncertainty
         meaning: the mean of the density |f|^2/||f||^2 of a function f in L^2(R), as \mu(f)
+      - scope: C6
+        meaning: the mutual coherence of a dictionary, the largest size of an inner product of two different columns
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -9845,6 +9854,9 @@ symbols:
     meaning: the product of the variables x_i with i in the set S
     concept: reed-muller-code
     volume: D5
+    local:
+      - scope: C6/09-sparse-representations
+        meaning: the entries of the vector x with the indices in the set S
   - latex: 'Q_S(b)'
     meaning: the subcube of F_2^m through b in which the coordinates in S are free
     concept: majority-logic-decoding
@@ -10792,6 +10804,18 @@ symbols:
     meaning: the order of the narrow class group of the quadratic field with discriminant d
     concept: narrow-class-group
     volume: T2
+  # C6 Signal Processing, Chapter 9
+  - latex: '\operatorname{spark}(.)'
+    meaning: the smallest number of linearly dependent columns of a matrix
+    concept: spark-of-matrix
+    volume: C6
+  - latex: 'A_S'
+    meaning: the matrix of the columns of A with the indices in the set S
+    volume: C6
+  - latex: '\operatorname{supp} x'
+    meaning: the set of the indices where a vector x is not 0
+    concept: sparse-vector
+    volume: C6
   # T2 Algebraic Number Theory, Chapter 9
   - latex: '\zeta_{.}'
     meaning: the root of unity e^{2 pi i/n}, as \zeta_n

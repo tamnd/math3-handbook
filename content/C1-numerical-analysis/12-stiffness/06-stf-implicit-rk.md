@@ -12,6 +12,9 @@ $$ u(t_0) = y_0 , \qquad u'(t_0 + c_i h) = f\big( t_0 + c_i h, \, u(t_0 + c_i h)
 and sets $y_1 = u(t_0 + h)$.
 :::
 
+::: lean def:stf-collocation
+:::
+
 The polynomial satisfies the differential equation at the $s$ nodes of the step. A collocation method is a Runge-Kutta method. Let $\ell_1, \dots, \ell_s$ be the Lagrange basis of the nodes, of degree $s - 1$. Since $u'$ has degree at most $s - 1$, it is its own interpolant: $u'(t_0 + \tau h) = \sum_j k_j \ell_j(\tau)$ with $k_j = u'(t_0 + c_j h)$. Integrate from 0 to $c_i$ and from 0 to 1:
 $$ u(t_0 + c_i h) = y_0 + h \sum_{j = 1}^{s} a_{ij} k_j , \qquad y_1 = y_0 + h \sum_{j = 1}^{s} b_j k_j , \qquad a_{ij} = \int_0^{c_i} \ell_j(\tau) \, d\tau , \quad b_j = \int_0^{1} \ell_j(\tau) \, d\tau . $$ {#eq:stf-collocation-tableau}
 Then the conditions @eq:stf-collocation are the stage equations of @eq:osm-runge-kutta with this tableau. The $b_j$ are the weights of the interpolatory quadrature rule with the nodes $c_j$ on $[0, 1]$. With $s = 1$ and $c_1 = 1$ we get implicit Euler. With $c_1 = \frac{1}{2}$ we get the implicit midpoint rule $y_1 = y_0 + h f(t_0 + \frac{1}{2} h, \frac{1}{2} (y_0 + y_1))$. With $s = 2$ and the nodes 0 and 1 we get the trapezoidal method.

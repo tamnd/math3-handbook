@@ -1,7 +1,7 @@
 ---
 title: "Vì sao phương pháp của Tait thất bại"
 source: content/F7-type-theory/06-girard-normalization/01-girsn-failure.md
-source_hash: "661bd8f9"
+source_hash: "d776fd90"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $M$ là một hạng thức của Hệ F theo phong cách Church. Nếu $|M|
 
 ::: proof
 Cho $\Lambda(M)$ là số ký hiệu $\Lambda$ trong $M$. Một bước $\beta\forall$ $(\Lambda X.P)\,[B] \to_\beta P[X := B]$ bỏ đi một $\Lambda$ và không thêm $\Lambda$ nào, vì phép thế một kiểu cho $X$ không đặt hạng thức nào vào đâu cả. Vậy nó giảm $\Lambda(M)$ đi $1$, và nó không thay đổi bản xóa kiểu. Một bước $\beta$ của $M$ cho một bước $\beta$ của $|M|$ (@sec:sysf-rules). Giả sử $M$ có một phép rút gọn vô hạn. Giữa hai bước $\beta$ chỉ có hữu hạn bước $\beta\forall$, vì mỗi bước như vậy giảm $\Lambda$, nên phép rút gọn có vô hạn bước $\beta$. Các bản xóa kiểu của chúng tạo thành một phép rút gọn vô hạn của $|M|$, điều này không thể xảy ra.
+:::
+
+::: lean lem:girsn-erasure
 :::
 
 Vậy chỉ cần chứng minh rằng mọi hạng thức định kiểu được theo phong cách Curry đều thuộc SN. Trong phần còn lại của chương, “hạng thức” có nghĩa là một λ-hạng thức thuần túy.

@@ -17,6 +17,9 @@ For $n \ge 0$ the Chebyshev polynomial $T_n$ is the function on $[-1, 1]$ with
 $$ T_n(\cos \theta) = \cos n\theta \qquad (0 \le \theta \le \pi) . $$ {#eq:bap-chebyshev-t}
 :::
 
+::: lean def:bap-chebyshev-t
+:::
+
 So $T_0 = 1$ and $T_1 = x$. The identity $\cos (n + 1)\theta + \cos (n - 1)\theta = 2 \cos \theta \cos n\theta$ gives the recurrence
 $$ T_{n + 1}(x) = 2x \, T_n(x) - T_{n - 1}(x) \qquad (n \ge 1) . $$ {#eq:bap-chebyshev-rec}
 By induction $T_n$ is a polynomial of degree $n$ with leading coefficient $2^{n - 1}$ for $n \ge 1$, and $T_n$ is even or odd with $n$. The first ones are

@@ -1,7 +1,7 @@
 ---
 title: "Các khai báo quy nạp"
 source: content/F7-type-theory/09-inductive-constructions/03-cic-inductives.md
-source_hash: "83b771de"
+source_hash: "26c7be33"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ cùng các hàm tạo $c_j : (\vec{p} : \vec{P}) \to (a_1 : A_1) \to \cdots \to 
 5. nếu $\ell > 0$, thì mỗi $A_i$ có một kiểu $\mathrm{Sort}\,u_i$ với $u_i \le \ell$.
 
 Khi đó hàm đệ quy nguyên thủy $T.\mathrm{rec}$ của @def:indt-recursor nhận mọi đối số một cách tường minh, theo thứ tự tham số, động cơ, các tiền đề phụ, các chỉ số, tiền đề chính. Động cơ của nó kết thúc ở $\mathrm{Sort}\,u$ với mỗi mức $u$ nếu $\ell > 0$, và ở `Prop` nếu $\ell = 0$.
+:::
+
+::: lean def:cic-inductive
 :::
 
 Điều kiện 5 là ràng buộc vũ trụ, và nó không áp dụng cho các tham số: `List (α : Type) : Type` là chấp nhận được. Một hàm tạo `Big.mk : Type → Big` của `Big : Type` phá vỡ ràng buộc này, vì `Type` có loại `Type 1`. Lean 4.36.0 từ chối `Big`: tham số của `Big.mk` có kiểu `Type` ở mức vũ trụ 2, không nhỏ hơn hoặc bằng mức 1, mức của `Big`. Với `Big`, kiểu `Type` sẽ nằm vừa bên trong `Type`, và nghịch lý của Chương 10 sẽ theo sau. Trong `Prop` thì không cần ràng buộc này, vì một loại phi vị từ có thể chứa bất cứ thứ gì. Thay vào đó, động cơ bị hạn chế: một kiểu trong `Prop` chỉ khử vào `Prop` trong nhân của chương. Lean cho phép một số mệnh đề, như `Eq` và `Acc`, khử vào mọi loại, và Chương 10 nói đó là những mệnh đề nào.
@@ -57,6 +60,9 @@ Cho $T_1, \dots, T_n$ là các kiểu quy nạp tương hỗ với các tham s�
 Kiểu của các hàm tạo là đúng theo định nghĩa của $U$. Lấy các động cơ $M_j : T_j \to \mathrm{Sort}\,u$ với $j = 1, \dots, n$. Định nghĩa động cơ $M$ của $U$ bằng cách xét trường hợp trên chỉ số với $K.\mathrm{rec}$, hàm khử vào mọi loại, sao cho $M\,k_j\,t \to_\iota M_j\,t$ sai khác β. Khi đó tiền đề phụ của $U.\mathrm{rec}$ cho $c'$ với động cơ $M$ chuyển đổi được với tiền đề phụ của hàm đệ quy nguyên thủy tương hỗ cho $c$ với các động cơ $M_1, \dots, M_n$. Đặt $T_j.\mathrm{rec}$ là $\lambda \vec{f}\,t.\,U.\mathrm{rec}\,M\,\vec{f}\,k_j\,t$. Một bước ι của $U.\mathrm{rec}$ trên $c'\,\vec{a}$ cho trường hợp của $c$ áp dụng vào $\vec{a}$ và vào các giả thiết $U.\mathrm{rec}\,M\,\vec{f}\,k_m\,a_l$ cho các đối số đệ quy $a_l : U\,k_m$. Sai khác β, đây là $T_m.\mathrm{rec}\,\vec{f}\,a_l$, và điều đó cho quy tắc ι của hàm đệ quy nguyên thủy tương hỗ.
 :::
 
+::: lean prop:cic-mutual
+:::
+
 Với hai kiểu, chỉ số có thể là `Bool`. Nhân của chương khai báo cây và rừng theo cách này, với `TF Bool.true` cho cây và `TF Bool.false` cho rừng, tức các danh sách cây:
 
 ```text
@@ -67,6 +73,9 @@ và in ra hàm đệ quy nguyên thủy với một động cơ $\Pi(a : \mathrm
 
 ::: definition def:cic-nested (Kiểu quy nạp lồng)
 Cho $F$ là một kiểu quy nạp được khai báo trước $T$. Một khai báo của $T$ là một **kiểu quy nạp lồng** khi một đối số của một hàm tạo của $T$ có kiểu chứa $F\,\vec{q}$, và $T$ xuất hiện trong một tham số thuộc $\vec{q}$. Khai báo là chấp nhận được khi việc thay $F\,\vec{q}$ bằng một kiểu mới như dưới đây cho các khai báo tương hỗ chấp nhận được.
+:::
+
+::: lean def:cic-nested
 :::
 
 Cây hoa hồng (rose tree) là ví dụ đầu tiên: `inductive Rose | node : List Rose → Rose`, trong đó một cây có một danh sách các cây con. Lần xuất hiện của `Rose` bên trong `List Rose` không dương ngặt theo nghĩa của @def:indt-positive, vốn chỉ cho phép $T$ ở vị trí đầu. Nó vô hại, vì `List` chỉ dùng tham số của nó ở những chỗ dương ngặt. Lean thay `List Rose` bằng một kiểu mới `RoseList` với các hàm tạo của `List`, và kiểm tra cặp tương hỗ. Với `#check @Rose.rec`, Lean 4.36.0 in ra
@@ -92,6 +101,9 @@ Cho $F$ là một kiểu quy nạp với một tham số $\alpha$ và không có
 Định nghĩa $\varphi$ bằng hàm đệ quy nguyên thủy của cặp tương hỗ, với động cơ $T'$ tại $T'$ và $F\,T'$ tại $F'$. Mỗi trường hợp gửi một phần tử của $T'$ tới chính nó, và một hàm tạo $d'$ của $F'$ tới hàm tạo $d$ của $F$, với các đối số đệ quy kiểu $F'$ được thay bằng ảnh của chúng. Định nghĩa $\psi$ bằng hàm đệ quy nguyên thủy của $F$ tại tham số $T'$, theo chiều ngược lại: $d$ đi tới $d'$, và mỗi đối số đệ quy đi tới ảnh của nó. Cả hai đều định kiểu tốt, vì mỗi đối số của một hàm tạo của $F'$ có kiểu của đối số tương ứng của $F$, với $T'$ thay cho $\alpha$ và $F'$ thay cho $F\,\alpha$.
 
 Để có $\psi\,(\varphi\,x) = x$, ta dùng hàm đệ quy nguyên thủy của cặp tương hỗ vào `Prop`, với động cơ $\lambda x.\,\psi\,(\varphi\,x) = x$ tại $F'$ và động cơ luôn đúng tại $T'$. Trong trường hợp $d'\,\vec{a}$, hai bước ι cho $\psi\,(\varphi\,(d'\,\vec{a})) \equiv d'\,\vec{b}$, trong đó $b_i = \psi\,(\varphi\,a_i)$ khi $a_i$ là một đối số đệ quy và $b_i = a_i$ trong trường hợp còn lại. Các giả thiết quy nạp cho $b_i = a_i$, và tính tương đẳng cho đẳng thức cần tìm. Chứng minh của $\varphi\,(\psi\,y) = y$ cũng vậy, bằng quy nạp trên $y$ với hàm đệ quy nguyên thủy của $F$ vào `Prop`.
+:::
+
+::: lean thm:cic-nested-reduction
 :::
 
 Nhân của Lean kiểm tra `Rose` như cặp tương hỗ, với `List Rose` thay cho $F'$, và dịch ngược kiểu của hàm đệ quy nguyên thủy cùng các quy tắc ι của nó. Các ánh xạ $\varphi$ và $\psi$ cho thấy phép dịch không làm mất gì.
