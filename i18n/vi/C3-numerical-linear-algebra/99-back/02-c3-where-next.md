@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/C3-numerical-linear-algebra/99-back/02-c3-where-next.md
-source_hash: "914e4068"
+source_hash: "21b8c25f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một bảng dữ liệu là một ma trận, và các phương pháp của C5 l
 
 ## C6 Xử lý tín hiệu
 
-Một bộ lọc là một ma trận có cấu trúc: một ma trận Toeplitz, hoặc một ma trận tuần hoàn mà biến đổi Fourier nhanh chéo hóa được. C6 dùng các cấu trúc này để áp dụng một bộ lọc trong $O(n \log n)$ phép tính, và nó dùng bình phương tối thiểu và SVD của các Chương 4 và 5 để thiết kế bộ lọc và khử nhiễu. Cột mốc của nó, việc khôi phục chính xác một vectơ thưa bằng phép cực tiểu hóa $\ell_1$, cần các giá trị kỳ dị của một ma trận có số cột nhiều hơn số hàng rất nhiều, và các cận của Chương 5. C6 là một cuốn sách của năm thứ tư, và nó cần N8 Giải tích Fourier cùng với cuốn sách này.
+Một bộ lọc là một ma trận có cấu trúc: một ma trận Toeplitz, hoặc một ma trận tuần hoàn mà biến đổi Fourier nhanh chéo hóa được. C6 dùng các cấu trúc này để áp dụng một bộ lọc trong $O(n \log n)$ phép tính, và nó dùng bình phương tối thiểu và SVD của các Chương 4 và 5 để thiết kế bộ lọc và khử nhiễu. Cột mốc của nó, việc khôi phục chính xác một vectơ thưa bằng phép cực tiểu hóa $\ell_1$, cần các giá trị kỳ dị của một ma trận có số cột nhiều hơn số hàng rất nhiều, và các cận của Chương 5. C6 là một cuốn sách của năm thứ tư, và nó cần N8 Giải tích Fourier, P1 Xác suất và C4 Tối ưu hóa cùng với cuốn sách này.
 
 ## C26 Đại số tuyến tính số ngẫu nhiên
 

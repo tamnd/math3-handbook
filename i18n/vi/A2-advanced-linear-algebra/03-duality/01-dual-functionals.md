@@ -1,7 +1,7 @@
 ---
 title: Phiếm hàm tuyến tính
 source: content/A2-advanced-linear-algebra/03-duality/01-dual-functionals.md
-source_hash: "8398b3b8"
+source_hash: "84a8c697"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Một **phiếm hàm tuyến tính** trên $V$ là một ánh xạ tuyến tính
 
 ::: definition def:dual-space (Không gian đối ngẫu)
 **Không gian đối ngẫu** của $V$ là không gian $V^{*} = \operatorname{Hom}(V, F)$ gồm các phiếm hàm tuyến tính trên $V$.
+:::
+
+::: lean def:dual-space
 :::
 
 Theo @def:fld-hom-space, $V^{*}$ là một không gian vectơ: $(\varphi + \psi)(v) = \varphi(v) + \psi(v)$ và $(c\varphi)(v) = c\,\varphi(v)$. Phần tử không của nó là phiếm hàm gửi mọi vectơ tới 0. Một phiếm hàm còn được gọi là một đối vectơ hay một dạng tuyến tính.

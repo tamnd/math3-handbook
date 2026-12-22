@@ -1,0 +1,12 @@
+key: hardy1933
+type: article
+authors: [Godfrey Harold Hardy]
+title: A theorem concerning Fourier transforms
+journal: Journal of the London Mathematical Society
+volume: 8
+number: 3
+year: 1933
+pages: 227-231
+doi: 10.1112/jlms/s1-8.3.227
+open: false
+note: Shows that a function and its transform with Gaussian bounds at the limit rate, up to a polynomial factor, are a polynomial times the Gaussian.

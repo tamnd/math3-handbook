@@ -1,7 +1,7 @@
 ---
 title: Toán tử liên hợp
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/04-cip-adjoint.md
-source_hash: "af83c38a"
+source_hash: "5063e423"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,8 +24,14 @@ $$ \langle T^*(w_1 + cw_2), v \rangle = \langle w_1 + cw_2, Tv \rangle = \langle
 Hai phép liên hợp từ vị trí thứ nhất triệt tiêu nhau. Vậy $T^*(w_1 + cw_2) = T^*w_1 + cT^*w_2$.
 :::
 
+::: lean thm:cip-adjoint-exists
+:::
+
 ::: definition def:cip-adjoint (Toán tử liên hợp)
 Ánh xạ $T^*$ của @thm:cip-adjoint-exists là **toán tử liên hợp** của $T$.
+:::
+
+::: lean def:cip-adjoint
 :::
 
 Liên hợp của @eq:cip-adjoint cho cùng quy tắc với các vị trí đổi chỗ: $\langle v, T^*w \rangle = \langle Tv, w \rangle$.

@@ -10,6 +10,9 @@ The [[orthogonal-matrix|orthogonal matrices]] of A1 keep lengths and angles. Ove
 Let $V$ be a finite-dimensional complex inner product space. An operator $U$ on $V$ is a **unitary operator** when $\langle Uu, Uv \rangle = \langle u, v \rangle$ for all $u$ and $v$ in $V$. A square complex matrix $U$ is a **unitary matrix** when $U^*U = I$.
 :::
 
+::: lean def:cip-unitary
+:::
+
 By the next theorem, an operator is unitary if and only if its matrix in an orthonormal basis is unitary.
 
 ::: theorem thm:cip-unitary-equivalent (Tests for a unitary operator)
@@ -37,6 +40,9 @@ by @eq:cip-adjoint with $w = Uu$. So $\langle (U^*U - I)u, v \rangle = 0$ for ev
 (5) implies (6): fix an orthonormal basis $e_1, \dots, e_n$. Column $k$ of the matrix of $U$ holds the coordinates of $Ue_k$. By @eq:cip-parseval the inner product of two columns equals the inner product of the two vectors $Ue_j$ and $Ue_k$, which is 1 or 0.
 
 (6) implies (3): let $M$ be the matrix of $U$ in an orthonormal basis, with orthonormal columns. The entry $(j, k)$ of $M^*M$ is the inner product of columns $j$ and $k$, so $M^*M = I$. By @sec:cip-adjoint the matrix of $U^*$ in the same basis is $M^*$, so the matrix of $U^*U$ is $M^*M = I$, and $U^*U = I$.
+:::
+
+::: lean thm:cip-unitary-equivalent
 :::
 
 Test 6 is the one to use for a matrix. Test 2 says that $U$ keeps distances, and test 4 makes the inverse cost nothing.
