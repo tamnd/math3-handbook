@@ -1,7 +1,7 @@
 ---
 title: Cây ngẫu nhiên
 source: content/D2-combinatorics/12-lagrange-inversion/06-lgi-random-trees.md
-source_hash: "1402af21"
+source_hash: "10df499d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Tổng số con cháu $N = Z_0 + Z_1 + Z_2 + \dots$ là số nút của cây, c�
 $$ \mathbb{E}\bigl[x^N ; N < \infty\bigr] = \sum_t \Bigl( \prod_v p_{c(v)} \Bigr) x^{\lvert t \rvert} . $$
 Đây là chuỗi $S$ trong chứng minh bằng cây ở @sec:lgi-plane-trees với các trọng số $\phi_k = p_k$, nên nó là nghiệm $T$ của $T = x \, \phi(T)$.
 
-::: theorem thm:lgi-dwass (Công thức Dwass)
+::: theorem thm:lgi-dwass (Công thức Dwass) {lean="none: needs random walks; rests on Lagrange inversion"}
 Cho $\xi_1, \xi_2, \dots$ là các biến độc lập có phân phối số con, và cho $S_n = \xi_1 + \dots + \xi_n$. Nếu gia đình bắt đầu với $k \ge 1$ thành viên thì với $n \ge 1$
 $$ \mathbb{P}(N = n) = \frac{k}{n} \, \mathbb{P}(S_n = n - k) . $$ {#eq:lgi-dwass}
 :::

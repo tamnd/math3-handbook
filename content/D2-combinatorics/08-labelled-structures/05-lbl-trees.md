@@ -12,7 +12,7 @@ Let $\mathcal{T}$ be the class of the [[rooted-tree|rooted trees]] whose vertex 
 A rooted tree on $[9]$ with the root 6 at the top. Its three subtrees, on the label sets $\{1, 4, 8\}$, $\{2, 9\}$ and $\{3, 5, 7\}$, are each in their own colour. The tree is the labelled product of the root and the set of the three subtrees.
 :::
 
-::: theorem thm:lbl-tree-equation (The tree equation)
+::: theorem thm:lbl-tree-equation (The tree equation) {lean="none: needs labelled rooted trees and Lagrange inversion"}
 Let $t_n$ be the number of rooted trees on $[n]$, and let $T(x) = \sum_{n \ge 1} t_n x^n/n!$. Then
 $$ \mathcal{T} \cong \mathcal{Z} \star \operatorname{SET}(\mathcal{T}) , \qquad T(x) = x \exp T(x) , $$ {#eq:lbl-tree-equation}
 and $T(x)$ is the only series with the constant term 0 that satisfies this equation. Moreover $t_n = n^{n-1}$.

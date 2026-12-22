@@ -1,0 +1,9 @@
+key: hartshorne1967
+type: book
+authors: [Robin Hartshorne]
+title: Foundations of Projective Geometry
+publisher: W. A. Benjamin
+address: New York
+year: 1967
+open: false
+note: Lecture notes that build projective planes from axioms. They introduce coordinates in a division ring by Desargues's axiom, and show that Pappus's axiom holds exactly when the division ring is commutative.

@@ -1,7 +1,7 @@
 ---
 title: Số Euler của hoán vị
 source: content/D2-combinatorics/03-permutation-statistics/04-pst-eulerian.md
-source_hash: "24fe027f"
+source_hash: "a5ecc2f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Với $1 \le k \le n$, **số Euler của hoán vị** $A(n, k)$ là số hoán 
 
 Vậy $A_n(x) = \sum_{w \in S_n} x^{\operatorname{des}(w) + 1}$, tức đa thức sinh của $\operatorname{des} + 1$. Việc dịch đi một làm các đẳng thức bên dưới gọn hơn. Ta theo Knuth [@knuth1998, Section 5.1.3]; các sách khác đếm theo $\operatorname{des}(w) = k$ và dịch chỉ số. Với $n = 3$, hoán vị $123$ không có điểm giảm nào, $132$, $213$, $231$ và $312$ có một, và $321$ có hai. Vậy $A(3, 1) = 1$, $A(3, 2) = 4$, $A(3, 3) = 1$.
 
-::: proposition prop:pst-eulerian-recurrence (Hệ thức truy hồi của số Euler)
+::: proposition prop:pst-eulerian-recurrence (Hệ thức truy hồi của số Euler) {lean="none: insertion bijection on descents, long"}
 $A(1, 1) = 1$, và với $n \ge 2$ và $1 \le k \le n$,
 $$ A(n, k) = k \, A(n - 1, k) + (n - k + 1) \, A(n - 1, k - 1) , $$ {#eq:pst-eulerian-rec}
 với $A(n - 1, 0) = A(n - 1, n) = 0$. Hơn nữa $A(n, k) = A(n, n + 1 - k)$.
@@ -39,7 +39,7 @@ Trái: tam giác Pascal, $\binom{n-1}{k-1}$ ở hàng $n$. Phải: tam giác Eul
 
 ## Đẳng thức Worpitzky
 
-::: theorem thm:pst-worpitzky (Đẳng thức Worpitzky)
+::: theorem thm:pst-worpitzky (Đẳng thức Worpitzky) {lean="none: rests on the Eulerian recurrence or barred permutations"}
 Với mỗi $n \ge 1$, như các đa thức theo $x$,
 $$ x^n = \sum_{k=1}^{n} A(n, k) \binom{x + k - 1}{n} . $$ {#eq:pst-worpitzky}
 :::
@@ -64,7 +64,7 @@ Các từ $f \colon [n] \to [x]$ vẽ thành các điểm, tô màu theo số đ
 
 ## Chuỗi Euler
 
-::: theorem thm:pst-eulerian-gf (Chuỗi các lũy thừa)
+::: theorem thm:pst-eulerian-gf (Chuỗi các lũy thừa) {lean="none: rests on Worpitzky"}
 Với mỗi $n \ge 1$, như các chuỗi lũy thừa hình thức,
 $$ \sum_{m \ge 0} m^n x^m = \frac{A_n(x)}{(1 - x)^{n+1}} . $$ {#eq:pst-eulerian-gf}
 :::

@@ -27,7 +27,7 @@ The second fact is the surprise. The Taylor series of $1/(1 + x^2)$ at 0 has rad
 
 For a series with nonnegative coefficients, the real axis is enough to locate one nearest singularity.
 
-::: theorem thm:acf-pringsheim (Vivanti and Pringsheim)
+::: theorem thm:acf-pringsheim (Vivanti and Pringsheim) {lean="none: not in Mathlib; needs the Taylor expansion of the sum at an inner point"}
 Let $a_n \ge 0$ for all $n$, and let $\sum a_n z^n$ have the radius $R$ with $0 < R < \infty$. Then the function $A(z)$ cannot be extended to an analytic function on any disc around the point $z = R$.
 :::
 

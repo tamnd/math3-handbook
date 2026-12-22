@@ -1,7 +1,7 @@
 ---
 title: Phép dựng gán nhãn
 source: content/D2-combinatorics/08-labelled-structures/02-lbl-constructions.md
-source_hash: "6a073f11"
+source_hash: "35138e03"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Cho $\mathcal{A}$ là một lớp gán nhãn với $a_0 = 0$, và cho $k \ge 0$.
 
 Các phần của một đối tượng gán nhãn có các tập nhãn không giao nhau, và mỗi phần khác rỗng vì $a_0 = 0$. Vậy các phần là $k$ đối tượng khác nhau. Đây là điều đứng sau định lý tiếp theo, và nó không đúng với các đối tượng không gán nhãn, nơi hai phần có thể bằng nhau.
 
-::: theorem thm:lbl-set-cycle (Tập hợp và chu trình)
+::: theorem thm:lbl-set-cycle (Tập hợp và chu trình) {lean="none: needs `exp` and `log` of power series under `subst` (no `log` in Mathlib)"}
 Cho $\mathcal{A}$ là một lớp gán nhãn với $a_0 = 0$. Khi đó
 $$ \operatorname{SET}_k(\mathcal{A})(x) = \frac{A(x)^k}{k!} , \qquad \operatorname{CYC}_k(\mathcal{A})(x) = \frac{A(x)^k}{k} , $$
 và do đó
