@@ -5769,6 +5769,8 @@ symbols:
         meaning: the uniform quantizer, the nearest multiple of the step Δ to x
       - scope: N9/10-conservation-laws
         meaning: the flux of the entropy of Kruzkov with the constant k
+      - scope: N12/06-quadratic-forms
+        meaning: the form domain of a sesquilinear form q, as Q(q)
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -8756,6 +8758,8 @@ symbols:
         meaning: 'the rate of jumps from x to y, and the rate of leaving x, as q(x)'
       - scope: A9/09-dynkin-classification
         meaning: the quadratic form q(d) of a quiver
+      - scope: N12/06-quadratic-forms
+        meaning: a sesquilinear form q(u, v) on a Hilbert space, and its value q(u) = q(u, u) on the diagonal
   - latex: 'd^*'
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
@@ -10665,6 +10669,9 @@ symbols:
     meaning: the sum of the Schwartz seminorms with |alpha| and |beta| at most N
     concept: tempered-distribution
     volume: N8
+    local:
+      - scope: N12/06-quadratic-forms
+        meaning: the Neumann form of the integral of the square of u' on H^1(0, 1)
   # A7 Commutative Algebra, Chapter 1
   - latex: '\operatorname{Spec} .'
     meaning: the prime spectrum of a commutative ring A, the set of its prime ideals with the Zariski topology
@@ -12307,6 +12314,9 @@ symbols:
   - latex: 'A_K'
     meaning: Artin's lower bound for a unit $u > 1$ of a cubic field with negative discriminant
     volume: T2
+    local:
+      - scope: N12/06-quadratic-forms
+        meaning: the Krein extension, the smallest nonnegative self-adjoint extension of a positive symmetric operator
   - latex: 'K^+'
     meaning: the real subfield of a CM field $K$
     concept: cm-field
@@ -13534,3 +13544,26 @@ symbols:
     meaning: the p-adic complex numbers, the completion of an algebraic closure of Q_p
     concept: p-adic-complex-numbers
     volume: T5
+  # N12 Spectral Theory, Chapter 6
+  - latex: 'q_S'
+    meaning: the form of a semibounded operator S, the inner product of u and S v on D(S)
+    concept: semibounded-operator
+    volume: N12
+  - latex: '\bar q'
+    meaning: the closure of a closable form q
+    concept: closed-sesquilinear-form
+    volume: N12
+  - latex: 'A_F'
+    meaning: the Friedrichs extension of a semibounded symmetric operator
+    concept: friedrichs-extension
+    volume: N12
+  - latex: 'q_U'
+    meaning: the closed form of the Dirichlet Laplacian of an open set U
+    concept: dirichlet-laplacian
+    volume: N12
+  - latex: 'q_D'
+    meaning: the Dirichlet form of the integral of the square of u' on H_0^1(0, 1)
+    volume: N12
+  - latex: 'q_h'
+    meaning: the Robin form with the parameter h on H^1(0, 1)
+    volume: N12
