@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.32pt" height="202.93pt" viewBox="0 0 299.32 202.93">
 <!-- figure n11-eql-catenary from figs/N11/n11-eql-catenary.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eql-catenary", "source": "figs/N11/n11-eql-catenary.py", "function": "draw", "labels": [], "sha256": "72083cac636e9b7a607b2bfca07be095e07f0fb07cf8c7873849f28852da7554", "alt": "Five curves start at the point (2, 0) and rise to the left. The parts for r from 1 to 2 are thick. The thin parts go on to a leftmost point and then turn back to the right and up. A dashed curve rises from the origin and touches the thin curves from above."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eql-catenary", "source": "figs/N11/n11-eql-catenary.py", "function": "draw", "labels": [], "sha256": "a3fcf9880caa80f79c1955c2f7618bc231ffba6f75eb2598dffeb42caf66ecc3", "alt": "Five curves start at the point (2, 0) and rise to the left. The parts for r from 1 to 2 are thick. The thin parts go on to a leftmost point and then turn back to the right and up. A dashed curve rises from the origin and touches the thin curves from above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,9 +119,9 @@
 <use xlink:href="#glyph-1-1" x="3.479" y="65.799"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="39.631" y="160.794"/>
-<use xlink:href="#glyph-1-3" x="43.329" y="160.794"/>
-<use xlink:href="#glyph-1-1" x="45.078" y="160.794"/>
+<use xlink:href="#glyph-1-2" x="44.467" y="154.517"/>
+<use xlink:href="#glyph-1-3" x="48.165" y="154.517"/>
+<use xlink:href="#glyph-1-1" x="49.914" y="154.517"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="64.011" y="140.628"/>
@@ -129,9 +129,9 @@
 <use xlink:href="#glyph-1-4" x="69.458" y="140.628"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="88.362" y="127.513"/>
-<use xlink:href="#glyph-1-3" x="92.059" y="127.513"/>
-<use xlink:href="#glyph-1-5" x="93.809" y="127.513"/>
+<use xlink:href="#glyph-1-2" x="70.746" y="121.229"/>
+<use xlink:href="#glyph-1-3" x="74.444" y="121.229"/>
+<use xlink:href="#glyph-1-5" x="76.193" y="121.229"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="112.741" y="119.303"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.88pt" height="178.62pt" viewBox="0 0 337.88 178.62">
 <!-- figure n11-eql-iteration from figs/N11/n11-eql-iteration.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eql-iteration", "source": "figs/N11/n11-eql-iteration.py", "function": "draw", "labels": [], "sha256": "ad311358e07d93832ba5645f11bbe9226700dddc3dc6e4ede9baec16a019960a", "alt": "The number of steps from 0 to 24 against the error on a logarithmic axis. The points of Newton's method fall faster and faster, to the bottom after five steps. The points of the other method lie close to a falling straight line. A dashed line above them falls a little more slowly."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eql-iteration", "source": "figs/N11/n11-eql-iteration.py", "function": "draw", "labels": [], "sha256": "541fbf8f5e562f80255c3530be4a512e2c4b2e20d50d951afa7e4dc5ce43ece8", "alt": "The number of steps from 0 to 24 against the error on a logarithmic axis. The points of Newton's method fall faster and faster, to the bottom after four steps. The points of the other method lie close to a falling straight line. A dashed line above them falls a little more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
