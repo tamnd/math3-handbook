@@ -12,7 +12,7 @@ How large is the largest increment? How far does the path go in a long time? Whe
 
 Most proofs use the same three tools. The increments over disjoint intervals are independent, which gives lower bounds through the second Borel-Cantelli lemma. The Gaussian tail gives upper bounds through the first one. And an event that depends only on the first instant of the path has the probability $0$ or $1$.
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go, and the figure programs use the generator of numpy. The logarithm $\log$ is the natural one.
+The logarithm $\log$ is the natural one.
 
 ## Goals
 

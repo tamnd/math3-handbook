@@ -1,7 +1,7 @@
 ---
 title: "Một đồng nhất thức"
 source: content/N9-partial-differential-equations/08-energy-methods/01-pne-opening.md
-source_hash: "08faa946"
+source_hash: "d339602f"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Trong **phương pháp năng lượng**, ta nhân một phương trình vi phân
 
 Năng lượng thấy ít hơn nguyên lý cực đại: nó chặn một tích phân của $w$, chứ không chặn các giá trị. Nhưng nó không cần hàm so sánh nào, nó xử lý đạo hàm theo pháp tuyến dễ dàng như các giá trị, và nó dùng được cho sóng, vốn không có nguyên lý cực đại.
 
-::: example ex:pne-first (Một hình dạng, ba năng lượng)
+::: example ex:pne-first (Một hình dạng, hai năng lượng)
 Cho $U = (0, 1)$. Hàm $e^{-\pi^2 t} \sin \pi x$ giải phương trình truyền nhiệt, và $\frac12 \int_0^1 u^2 \, dx = \frac14 e^{-2\pi^2 t}$. Đạo hàm của số này là $-\frac{\pi^2}{2} e^{-2\pi^2 t}$, và đây chính là $-\int_0^1 u_x^2 \, dx$, đúng như @eq:pne-heat-energy nói. Hàm $\cos \pi t \, \sin \pi x$ giải phương trình sóng. Năng lượng của nó bằng $\frac{\pi^2}{4} ( \sin^2 \pi t + \cos^2 \pi t ) = \frac{\pi^2}{4}$ tại mọi thời điểm.
 :::
 

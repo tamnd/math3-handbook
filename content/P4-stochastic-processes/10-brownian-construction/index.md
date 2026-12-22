@@ -12,8 +12,6 @@ A picture on a grid is no proof. The laws of the values at finitely many times d
 
 This chapter closes the gap. The main tool is a theorem of Kolmogorov and Chentsov: if the increments of a process are small enough on average, the process can be changed on null sets so that its paths are continuous. With Chapter 1 it gives Brownian motion, and it says how rough the paths can be. A random series of sines gives Brownian motion once more. The same method works in several dimensions, for random surfaces and for other Gaussian processes.
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy.
-
 ## Goals
 
 After this chapter you can:
