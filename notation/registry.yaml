@@ -4009,6 +4009,8 @@ symbols:
         meaning: the power sum x_1^k + ... + x_n^k
       - scope: N7/04-hahn-banach
         meaning: the Minkowski functional of a set C, p_C(x) = inf of the t > 0 with x in tC
+      - scope: P4/08-branching-processes
+        meaning: the probability that an individual has k children
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -4633,6 +4635,8 @@ symbols:
         meaning: the least within-cluster sum of squares over the partitions into at most k clusters
       - scope: N8/09-finite-abelian-groups
         meaning: the Walsh-Hadamard matrix of order 2^n with the entries (-1)^{a.x}, as W_n
+      - scope: P4/08-branching-processes
+        meaning: the ratio Z_n/m^n of the size of generation n to its mean, a martingale
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -5246,6 +5250,8 @@ symbols:
         meaning: the weight space of alpha in the adjoint module, the root space when alpha is a root
       - scope: C8/08-canonical-transformations
         meaning: 'the drift of a splitting method, the flow of the kinetic energy, as L_a'
+      - scope: P4/08-branching-processes
+        meaning: the number of open individuals on the list after j steps
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -9562,25 +9568,13 @@ symbols:
     concept: regenerative-process
     volume: P4
   # P4 Stochastic Processes, Chapter 8
-  - latex: 'p_k'
-    meaning: the probability that an individual has k children
-    concept: offspring-distribution
-    volume: P4
   - latex: 'f_n'
     meaning: the n-th iterate of the generating function f of the offspring distribution
     concept: offspring-distribution
     volume: P4
-  - latex: 'W_n'
-    meaning: the ratio Z_n/m^n of the size of generation n to its mean, a martingale
-    concept: branching-process
-    volume: P4
   - latex: '\hat p_k'
     meaning: the size-biased law k p_k / m of the offspring distribution
     concept: size-biased-law
-    volume: P4
-  - latex: 'L_j'
-    meaning: the number of open individuals on the list after j steps
-    concept: total-progeny
     volume: P4
   - latex: 'R_0'
     meaning: the basic reproduction number of an epidemic
