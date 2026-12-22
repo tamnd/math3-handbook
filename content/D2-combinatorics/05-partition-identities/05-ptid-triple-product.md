@@ -8,7 +8,7 @@ The pentagonal number theorem has a parent with a second variable. C. G. J. Jaco
 
 The products in this section have the factors $1 + x q^j$ and $1 + x^{-1} q^j$. We work with formal power series in $q$ whose coefficients are Laurent polynomials in $x$, that is, finite sums $\sum_k c_k x^k$ with $k \in \mathbb{Z}$. Such series can be added and multiplied as usual, since each coefficient of a product is a finite sum.
 
-::: theorem thm:ptid-triple-product (Jacobi triple product)
+::: theorem thm:ptid-triple-product (Jacobi triple product) {lean="none: rests on Wright's bijection"}
 As formal power series in $q$ with coefficients that are Laurent polynomials in $x$,
 $$ \prod_{n \ge 1} (1 - q^n)(1 + x q^n)(1 + x^{-1} q^{n-1}) = \sum_{k = -\infty}^{\infty} x^k q^{k(k+1)/2} , $$ {#eq:ptid-triple-wright}
 and equivalently
@@ -38,7 +38,7 @@ Wright's map on the pair $A = \{7, 5, 4, 1\}$, $B = \{3, 0\}$, with $k = 4 - 2 =
 The staircases have $a(a + 1)/2$ and $b(b - 1)/2$ cells. So $\Sigma A + \Sigma B = |\alpha| + |\beta| + a(a + 1)/2 + b(b - 1)/2$, while $|\lambda| = ab + |\alpha| + |\beta|$. The difference is
 $$ \frac{a(a + 1)}{2} + \frac{b(b - 1)}{2} - ab = \frac{(a - b)^2 + (a - b)}{2} = \frac{k(k + 1)}{2} . $$ {#eq:ptid-wright-weight}
 
-::: lemma lem:ptid-wright (Wright's bijection)
+::: lemma lem:ptid-wright (Wright's bijection) {lean="none: a long bijection"}
 For each integer $k$, the map $(A, B) \mapsto \lambda$ is a bijection from the pairs with $|A| - |B| = k$ to all partitions, and $\Sigma A + \Sigma B = |\lambda| + k(k + 1)/2$.
 :::
 
@@ -68,7 +68,7 @@ Replace $q$ by $q^3$ and $x$ by $-q^{-1}$ in @eq:ptid-triple-wright. The factors
 
 Two more identities come from $x = \pm 1$. They were known to C. F. Gauss.
 
-::: corollary cor:ptid-gauss-identities (Gauss's identities)
+::: corollary cor:ptid-gauss-identities (Gauss's identities) {lean="none: rests on the triple product"}
 As formal power series in $q$,
 $$ \sum_{k = -\infty}^{\infty} (-1)^k q^{k^2} = \frac{(q; q)_\infty}{(-q; q)_\infty} \qquad \text{and} \qquad \sum_{k \ge 0} q^{k(k+1)/2} = \frac{(q^2; q^2)_\infty}{(q; q^2)_\infty} . $$ {#eq:ptid-gauss}
 :::

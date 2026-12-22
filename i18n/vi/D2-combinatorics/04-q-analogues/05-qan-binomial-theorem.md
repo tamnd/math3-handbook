@@ -1,7 +1,7 @@
 ---
 title: Định lý q-nhị thức
 source: content/D2-combinatorics/04-q-analogues/05-qan-binomial-theorem.md
-source_hash: "75819d10"
+source_hash: "d7345dbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Chứng minh thứ hai là một mệnh đề về phân hoạch thành các ph�
 
 Tích @eq:qan-q-binomial có một dạng hữu hạn thứ hai, cho nghịch đảo của các thừa số.
 
-::: proposition prop:qan-negative-q-binomial (Tích nghịch đảo)
+::: proposition prop:qan-negative-q-binomial (Tích nghịch đảo) {lean="none: infinite power series identity in two variables, long"}
 Với mỗi $n \ge 1$, như các chuỗi lũy thừa hình thức theo $x$ với hệ số là đa thức theo $q$,
 $$ \prod_{i=0}^{n-1} \frac{1}{1 - q^i x} = \sum_{k \ge 0} \binom{n + k - 1}{k}_q x^k . $$ {#eq:qan-inverse-product}
 :::
@@ -57,7 +57,7 @@ Cho $n$ tăng trong @eq:qan-q-binomial và @eq:qan-inverse-product. Ta làm vi�
 $$ (q)_k = (1 - q)(1 - q^2) \cdots (1 - q^k) , $$
 với $(q)_0 = 1$, cho mẫu số của @eq:qan-box-limit.
 
-::: theorem thm:qan-euler-infinite (Hai tích của Euler)
+::: theorem thm:qan-euler-infinite (Hai tích của Euler) {lean="none: infinite products in two variables, long"}
 Như các chuỗi lũy thừa hình thức theo $x$ và $q$,
 $$ \prod_{i \ge 0} (1 + q^i x) = \sum_{k \ge 0} \frac{q^{\binom{k}{2}}}{(q)_k} \, x^k , $$ {#eq:qan-euler-distinct}
 $$ \prod_{i \ge 0} \frac{1}{1 - q^i x} = \sum_{k \ge 0} \frac{1}{(q)_k} \, x^k . $$ {#eq:qan-euler-all}

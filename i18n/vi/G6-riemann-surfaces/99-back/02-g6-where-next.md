@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/G6-riemann-surfaces/99-back/02-g6-where-next.md
-source_hash: "bfd4fd86"
+source_hash: "5e5fb1a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,4 +26,4 @@ Sáu cuốn sách ngoài bao đóng đã gặp cuốn này trong các mục Liê
 
 ## Sách khác
 
-Cuốn Lectures on Riemann Surfaces (1981) của Forster trình bày cùng nội dung bằng các bó và đối đồng điều của chúng. Cuốn Algebraic Curves and Riemann Surfaces (1995) của Miranda tính nhiều ví dụ, và các đuôi Laurent của nó là dạng của $H^1(D)$ trong Chương 6. Cuốn Riemann Surfaces (2011) của Donaldson chứng minh các định lý tồn tại bằng giải tích của Chương 4, và chứng minh định lý đều hóa như Chương 9 làm. Cuốn Riemann Surfaces (1992) của Farkas và Kra dành nhiều chỗ hơn cho các điểm Weierstrass, các hàm theta và phép đều hóa. Cuốn Principles of Algebraic Geometry (1978) của Griffiths và Harris đi tiếp đến các đa tạp phức của G15. Cuốn Fuchsian Groups (1992) của Katok trình bày các nhóm của Chương 10 với nhiều hình vẽ các miền cơ bản.
+Cuốn Lectures on Riemann Surfaces (1981) của Forster trình bày cùng nội dung bằng các bó và đối đồng điều của chúng. Cuốn Algebraic Curves and Riemann Surfaces (1995) của Miranda tính nhiều ví dụ, và các đuôi Laurent của nó là dạng của $H^1(D)$ trong Chương 6. Cuốn Riemann Surfaces (2011) của Donaldson chứng minh các định lý tồn tại bằng giải tích của Chương 4. Cuốn này suy ra định lý đều hóa từ cùng giải tích đó, không dùng phương pháp Perron. Cuốn Riemann Surfaces (1992) của Farkas và Kra dành nhiều chỗ hơn cho các điểm Weierstrass, các hàm theta và phép đều hóa. Cuốn Principles of Algebraic Geometry (1978) của Griffiths và Harris đi tiếp đến các đa tạp phức của G15. Cuốn Fuchsian Groups (1992) của Katok trình bày các nhóm của Chương 10 với nhiều hình vẽ các miền cơ bản.
