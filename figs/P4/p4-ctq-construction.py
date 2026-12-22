@@ -18,8 +18,8 @@ if __name__ == "__main__":
     print("jump times", J)
 
 ALT = ("A step path with five horizontal pieces at the heights Y_0 = 1, Y_1 = 3, Y_2 = 2, Y_3 = 4 and Y_4 = 2. Each "
-       "piece has a filled dot at its left end and an open dot at its right end. Below the time axis double arrows "
-       "mark the lengths S_1 to S_4 between the jump times J_1 to J_4.")
+       "piece has a filled dot at its left end, and each piece but the last has an open dot at its right end. Below "
+       "the time axis double arrows mark the lengths S_1 to S_4 between the jump times J_1 to J_4.")
 
 
 @figure("p4-ctq-construction", size=(FULL, 2.3), aspect="auto", alt=ALT)

@@ -10,7 +10,7 @@ David Kendall studied queues through embedded Markov chains in 1953 [@kendall195
 
 ## Where it goes
 
-The next chapter, on renewal theory, allows gaps between events that are not exponential. It gives a second way to the convergence of $P_t(x, y)$, through the return times to one state. The chapter on branching processes takes up the growth of the Yule process with general numbers of children.
+The next chapter, on renewal theory, allows gaps between events that are not exponential. It gives a second way to the convergence of $P_t(x, y)$, through the return times to one state. The chapter on branching processes proves a limit like that of @prop:ctq-yule for populations that grow in generations, with general numbers of children.
 
 ## Further reading
 

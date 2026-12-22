@@ -83,7 +83,7 @@ $$ P_{t+h}(x, y) - P_t(x, y) = \big(P_h(x, x) - 1\big) P_t(x, y) + \sum_{z \ne x
 The first term lies in $[-(1 - P_h(x, x)), 0]$ and the second in $[0, 1 - P_h(x, x)]$.
 :::
 
-So for each pair $x, y$ the function $t \mapsto P_t(x, y)$ is continuous, and $P_t(x, x) > 0$ for all $t$. We also need a restart at random times. Let $H$ be a jump time $J_N$, where $N$ is a [[stopping-time|stopping time]] of the sequence of the pairs $(Y_n, S_n)$. These pairs form a Markov chain in discrete time. By the [[strong-markov-property|strong Markov property]] in discrete time (P3, @thm:mkv-strong-markov), on $\{H < \infty\}$ the process after $H$ is a minimal chain from $X_H$, independent of the past up to $H$.
+So for each pair $x, y$ the function $t \mapsto P_t(x, y)$ is continuous, and $P_t(x, x) > 0$ for all $t$. We also need a restart at random times. Let $H$ be a jump time $J_N$, where $N$ is a [[stopping-time|stopping time]] of the sequence of the pairs $(Y_n, S_n)$. These pairs form a Markov chain in discrete time. By the [[strong-markov-property|strong Markov property]] in discrete time (P3, @thm:mkv-strong-markov), on $\{H < \infty\}$ the process after $H$ is, given $X_H$, a minimal chain from $X_H$ that is independent of the past up to $H$.
 
 ::: example ex:ctq-first-rates (Two chains to keep in mind)
 A pure birth chain on $\{1, 2, 3, \ldots\}$ jumps only from $n$ to $n + 1$, with the rate $b_n > 0$. For $b_n = n$ it is the **Yule process** of rate $1$, written $(N_t)$: each of $n$ individuals splits in two at the rate $1$, independently of the others. The second chain has $b_n = n^2$. In both cases $Y_n = Y_0 + n$, and all the randomness is in the clocks.

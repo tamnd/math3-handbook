@@ -18,7 +18,7 @@ if __name__ == "__main__":
 
 ALT = ("Three bar charts of the probabilities of 0 to 15 customers. (a) The bars fall fast, and the dark bars from 3 on "
        "have the total 0.24. (b) The bars for 1 and 2 are the highest, and the dark bars have the total 0.44. (c) The "
-       "bars are low and fall slowly, and the dark bars have the total 0.82.")
+       "bars are low. They rise up to 2 and then fall slowly, and the dark bars have the total 0.82.")
 
 
 @figure("p4-ctq-mmc", size=(FULL, 1.9), panels=3, share=True, aspect="auto", alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.75pt" height="134.5pt" viewBox="0 0 373.75 134.5">
 <!-- figure p4-ctq-mmc from figs/P4/p4-ctq-mmc.py, function mmc; fig:ctq-mmc -->
-<metadata id="m3-figure">{"name": "p4-ctq-mmc", "source": "figs/P4/p4-ctq-mmc.py", "function": "mmc", "labels": ["fig:ctq-mmc"], "sha256": "b461a30049f6388ada8c50919df856406ee6abe41e23dfbe6451d4c114d0e167", "alt": "Three bar charts of the probabilities of 0 to 15 customers. (a) The bars fall fast, and the dark bars from 3 on have the total 0.24. (b) The bars for 1 and 2 are the highest, and the dark bars have the total 0.44. (c) The bars are low and fall slowly, and the dark bars have the total 0.82."}</metadata>
+<metadata id="m3-figure">{"name": "p4-ctq-mmc", "source": "figs/P4/p4-ctq-mmc.py", "function": "mmc", "labels": ["fig:ctq-mmc"], "sha256": "7951a16447532a7b67dae5273c6433784d208d8ec53e9a9d1ad254a3382fe1c4", "alt": "Three bar charts of the probabilities of 0 to 15 customers. (a) The bars fall fast, and the dark bars from 3 on have the total 0.24. (b) The bars for 1 and 2 are the highest, and the dark bars have the total 0.44. (c) The bars are low. They rise up to 2 and then fall slowly, and the dark bars have the total 0.82."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

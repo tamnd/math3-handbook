@@ -96,7 +96,7 @@ The processes are not independent. Each departure from station $1$ is an arrival
 ::: solution exr:ctq-explosion-drift
 1. If $q(x) > 0$, then @eq:ctq-drift-condition divided by $q(x)$ says $\sum_y \Pi(x, y) V(y) \le \big(1 + \frac{c}{q(x)}\big) V(x) = \frac{q(x) + c}{q(x)} V(x)$. So the conditional mean of $V(Y_{n+1}) \frac{q(Y_n)}{q(Y_n) + c}$ given the past is at most $V(Y_n)$. If $q(Y_n) = 0$, the factor is $0$ and so is $M_{n+1}$. Multiply by the product up to $n - 1$, which is known at the time $n$.
 2. By $1 + u \le e^u$, $\prod_k \big(1 + \frac{c}{q(Y_k)}\big)^{-1} \ge e^{-cR} > 0$. The supermartingale $M_n \ge 0$ converges almost surely to a finite limit (P3, @prop:mconv-supermartingale), so it is bounded along almost every path. So $V(Y_n) \le e^{cR} M_n$ is bounded as well.
-3. On $\{R < \infty\}$ almost every path of the jump chain stays in a set $\{V \le M\}$, which is finite. There $q$ is bounded, so $R = \infty$. This contradiction shows that $R = \infty$ almost surely. By @thm:ctq-explosion the chain does not explode.
+3. On $\{R < \infty\}$ almost every path of the jump chain stays in a set $\{V \le K\}$, which is finite. There $q$ is bounded, so $R = \infty$. This contradiction shows that $R = \infty$ almost surely. By @thm:ctq-explosion the chain does not explode.
 4. Take $V(k) = k + 1$. Then $\sum_y q(k, y) V(y) = \lambda_k - \mu_k \le c V(k)$, where $\mu_0 = 0$.
 :::
 

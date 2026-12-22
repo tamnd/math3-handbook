@@ -56,7 +56,7 @@ Customers arrive as a Poisson process of rate $\lambda$ at a station with $c_1$ 
 :::
 
 ::: exercise exr:ctq-explosion-drift {level=3}
-Let $V \ge 0$ satisfy @eq:ctq-drift-condition with $c > 0$, and let $\{V \le M\}$ be finite for each $M$.
+Let $V \ge 0$ satisfy @eq:ctq-drift-condition with $c > 0$, and let $\{V \le K\}$ be finite for each $K$.
 
 1. Show that $M_n = V(Y_n) \prod_{k=0}^{n-1} \frac{q(Y_k)}{q(Y_k) + c}$ is a nonnegative supermartingale for the jump chain from $x$.
 2. Let $R = \sum_k 1/q(Y_k) < \infty$. Show that the products in $M_n$ stay above a positive number, and that $V(Y_n)$ is bounded along almost every such path.

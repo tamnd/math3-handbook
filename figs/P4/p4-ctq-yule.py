@@ -39,7 +39,7 @@ if __name__ == "__main__":
 
 ALT = ("Two panels over the times 0 to 8. (a) Six step curves on a log scale from 1 to about 10000. After the time 3 "
        "they are nearly parallel to the dashed line e^t. (b) The ratios of the same six paths to e^t. They move a lot "
-       "up to the time 3 and then settle at different levels.")
+       "at first and settle at different levels by about the time 6.")
 COLS = ["series1", "series2", "series3", "series4", "series5", "muted"]
 
 

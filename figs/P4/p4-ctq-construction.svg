@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.97pt" height="158.28pt" viewBox="0 0 374.97 158.28">
 <!-- figure p4-ctq-construction from figs/P4/p4-ctq-construction.py, function construction; fig:ctq-construction -->
-<metadata id="m3-figure">{"name": "p4-ctq-construction", "source": "figs/P4/p4-ctq-construction.py", "function": "construction", "labels": ["fig:ctq-construction"], "sha256": "8aea3c70b7fec4a4f0b9d6ef305f5e50647e4591a6968bdc64210ec55ef4060e", "alt": "A step path with five horizontal pieces at the heights Y_0 = 1, Y_1 = 3, Y_2 = 2, Y_3 = 4 and Y_4 = 2. Each piece has a filled dot at its left end and an open dot at its right end. Below the time axis double arrows mark the lengths S_1 to S_4 between the jump times J_1 to J_4."}</metadata>
+<metadata id="m3-figure">{"name": "p4-ctq-construction", "source": "figs/P4/p4-ctq-construction.py", "function": "construction", "labels": ["fig:ctq-construction"], "sha256": "df24ce00ab18177ca1a321d35d88e49f8e2a12c8cc1f06b7f5016ff2ff326a50", "alt": "A step path with five horizontal pieces at the heights Y_0 = 1, Y_1 = 3, Y_2 = 2, Y_3 = 4 and Y_4 = 2. Each piece has a filled dot at its left end, and each piece but the last has an open dot at its right end. Below the time axis double arrows mark the lengths S_1 to S_4 between the jump times J_1 to J_4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
