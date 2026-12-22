@@ -1,7 +1,8 @@
 """G8, Chapter 3, fig:rgeo-clairaut.
 
-Geodesics of unit speed on the torus of revolution f(r) = 2 + cos r, from the point r = 0, theta = 0, in both directions,
-with c = f(r)^2 theta' equal to 0, 0.8, 1.5 and 2.5. (a) On the torus. (b) In the coordinates theta and r.
+Geodesics of unit speed on the torus of revolution f(r) = 2 + cos r, from the point r = 0, theta = 0, in both
+directions, with c = f(r)^2 theta' equal to 0, 0.8, 1.5 and 2.5. (a) On the torus. (b) In the coordinates theta and
+r.
 
 The program solves r'' = f f' theta'^2 and theta' = c/f^2 with the method of Runge and Kutta. It checks that the
 speed stays 1 and that the largest |r| is 2 pi/3 for c = 1.5 and pi/3 for c = 2.5.

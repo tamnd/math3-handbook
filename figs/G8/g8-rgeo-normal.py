@@ -1,12 +1,12 @@
 """G8, Chapter 3, fig:rgeo-normal.
 
 Normal coordinates of the unit sphere: exp_p(x) = cos|x| p + (sin|x|/|x|)(x^1 e_1 + x^2 e_2). (a) The grid lines
-x^1, x^2 = -1.2, -0.8, ..., 1.2 on the sphere. (b) The same grid in the plane, with the unit vectors of the metric at the
-nine points with x^1, x^2 in {-1.2, 0, 1.2}, at the scale 0.25.
+x^1, x^2 = -1.2, -0.8, ..., 1.2 on the sphere. (b) The same grid in the plane, with the unit vectors of the metric
+at the nine points with x^1, x^2 in {-1.2, 0, 1.2}, at the scale 0.25.
 
 At the distance r the metric is dr^2 + sin(r)^2 dtheta^2. The Euclidean unit vector orthogonal to the radius has the
-length sin(r)/r. So the unit vectors form an ellipse with the half axes 1 (along the radius) and r/sin r. For r = 1.2 this
-is 1.2875. The program checks this with a difference quotient of exp_p.
+length sin(r)/r. So the unit vectors form an ellipse with the half axes 1 (along the radius) and r/sin r. For r =
+1.2 this is 1.2875. The program checks this with a difference quotient of exp_p.
 """
 
 import math

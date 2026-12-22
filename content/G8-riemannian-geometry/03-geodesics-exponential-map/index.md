@@ -30,4 +30,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 2 of this book: the Levi-Civita connection, the derivative $D_t$ along a curve, and Killing fields. Chapter 1: the model spaces, quotients and Riemannian submersions. From G4: the [[flow-vector-field|flow]] of a vector field, the [[tangent-bundle|tangent bundle]] as a manifold, and the inverse function theorem. From G3, as the case of surfaces: geodesics, the relation of Clairaut and the first variation.
+Chapter 2 of this book: the Levi-Civita connection, the derivative $D_t$ along a curve, and Killing fields. Chapter 1: the model spaces, quotients and Riemannian submersions. From G4: the [[flow-of-vector-field|flow]] of a vector field, the [[tangent-bundle|tangent bundle]] as a manifold, and the inverse function theorem. From G3, as the case of surfaces: geodesics, the relation of Clairaut and the first variation.

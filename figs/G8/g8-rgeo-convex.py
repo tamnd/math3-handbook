@@ -1,11 +1,11 @@
 """G8, Chapter 3, fig:rgeo-convex.
 
-Two balls on the unit sphere with the centre p. (a) The radius is 60 degrees. The two points are at 45 degrees from p, with
-the angle 130 degrees at p. (b) The radius is 120 degrees, seen from the side opposite to p. The two points are at 105 degrees
-from p, with the angle 150 degrees at p. The dashed curve has the distance 105 degrees from p.
+Two balls on the unit sphere with the centre p. (a) The radius is 60 degrees. The two points are at 45 degrees from
+p, with the angle 130 degrees at p. (b) The radius is 120 degrees, seen from the side opposite to p. The two points
+are at 105 degrees from p, with the angle 150 degrees at p. The dashed curve has the distance 105 degrees from p.
 
-The program checks: in (a) the distance from p is less than 60 degrees on the shortest geodesic. In (b) it is
-135.98 degrees at its middle point. The geodesic has the length 2.407 and the dashed curve 2.529.
+The program checks: in (a) the distance from p is less than 60 degrees on the shortest geodesic. In (b) it is 135.98
+degrees at its middle point. The geodesic has the length 2.407 and the dashed curve 2.529.
 """
 
 import math
@@ -34,8 +34,8 @@ B = [at(I[2], I[0], I[1], R(105), t) for t in (0, R(150))]
 assert min(q[2] for q in shortest(*A)) > math.cos(R(60))
 assert round(math.degrees(math.acos(shortest(*B)[30][2])), 1) == 136.0
 assert round(math.acos(B[0] @ B[1]), 3) == 2.407 and round(math.sin(R(105)) * R(150), 3) == 2.529
-ALT = ("Two spheres. On the left a cap around p is coloured, and the arc between two of its points stays in the cap. On "
-       "the right the coloured region is a ring around a white cap. The arc between two points of the ring passes "
+ALT = ("Two spheres. On the left a cap around p is coloured, and the arc between two of its points stays in the cap. "
+       "On the right the coloured region is a ring around a white cap. The arc between two points of the ring passes "
        "through the white cap, and a dashed curve joins them in the ring.")
 
 

@@ -1,10 +1,10 @@
 """G8, Chapter 3, fig:rgeo-horizontal.
 
-The great circle t -> cos t z + sin t w of S^3 with z = (1, 0), w = (0, 1), orthogonal to the fibres e^{is}(cos t, sin t) of
-the Hopf map. In the unitary coordinates a = (z_1 + i z_2)/sqrt 2, b = (z_1 - i z_2)/sqrt 2 the fibre points are
-(e^{i(s + t)}, e^{i(s - t)})/sqrt 2. The projection from (0, i) gives (cos(s+t), sin(s+t), cos(s-t))/(sqrt 2 - sin(s-t)).
-These points lie on the torus of revolution with the radii sqrt 2 and 1. (a) The circle s = 0 and the fibres
-t = 0, pi/8, ..., 7 pi/8. (b) The image (e^{2it}/2, 0) on the sphere of radius 1/2.
+The great circle t -> cos t z + sin t w of S^3 with z = (1, 0), w = (0, 1), orthogonal to the fibres e^{is}(cos t,
+sin t) of the Hopf map. In the unitary coordinates a = (z_1 + i z_2)/sqrt 2, b = (z_1 - i z_2)/sqrt 2 the fibre
+points are (e^{i(s + t)}, e^{i(s - t)})/sqrt 2. The projection from (0, i) gives (cos(s+t), sin(s+t),
+cos(s-t))/(sqrt 2 - sin(s-t)). These points lie on the torus of revolution with the radii sqrt 2 and 1. (a) The
+circle s = 0 and the fibres t = 0, pi/8, ..., 7 pi/8. (b) The image (e^{2it}/2, 0) on the sphere of radius 1/2.
 
 The program checks the torus, the right angles and that t and t + pi lie on one fibre.
 """

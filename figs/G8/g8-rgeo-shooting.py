@@ -1,11 +1,11 @@
 """G8, Chapter 3, fig:rgeo-shooting.
 
-The method of shooting on the ellipsoid (2 sin(phi) cos(theta), 1.5 sin(phi) sin(theta), cos(phi)), from p = (1.2, 0.2) to
-q = (1.9, 1.7). The first vector is q - p in the coordinates. (a) The geodesics of the steps 0, 1, 2 and of the last
-step. (b) The same curves in the coordinates.
+The method of shooting on the ellipsoid (2 sin(phi) cos(theta), 1.5 sin(phi) sin(theta), cos(phi)), from p = (1.2,
+0.2) to q = (1.9, 1.7). The first vector is q - p in the coordinates. (a) The geodesics of the steps 0, 1, 2 and of
+the last step. (b) The same curves in the coordinates.
 
-The program solves the equation of geodesics in space (g8rgeokit), so it is a check of examples/G8/geodesics. The misses are
-4.38e-1, 1.10e-1, 1.54e-2, 2.45e-4, 5.2e-8, and the last vector is (-0.200229, 1.898799).
+The program solves the equation of geodesics in space (g8rgeokit), so it is a check of examples/G8/geodesics. The
+misses are 4.38e-1, 1.10e-1, 1.54e-2, 2.45e-4, 5.2e-8, and the last vector is (-0.200229, 1.898799).
 """
 
 import math

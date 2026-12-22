@@ -1,9 +1,9 @@
 """G8, Chapter 3, fig:rgeo-gauss.
 
-Geodesic circles and radial geodesics. (a) The ellipsoid with the half axes 2, 1.5 and 1: the radii 0.3, 0.6, ..., 1.5 and
-24 radial geodesics. (b) The half-plane: around (0, 1) the radii 0.4, 0.8 and 1.2. The circle of radius r is the Euclidean
-circle with the centre (0, cosh r) and the radius sinh r. The radial geodesics are the images of the line t -> i e^t under
-the rotations z -> (cos(a) z + sin(a))/(-sin(a) z + cos(a)).
+Geodesic circles and radial geodesics. (a) The ellipsoid with the half axes 2, 1.5 and 1: the radii 0.3, 0.6, ...,
+1.5 and 24 radial geodesics. (b) The half-plane: around (0, 1) the radii 0.4, 0.8 and 1.2. The circle of radius r is
+the Euclidean circle with the centre (0, cosh r) and the radius sinh r. The radial geodesics are the images of the
+line t -> i e^t under the rotations z -> (cos(a) z + sin(a))/(-sin(a) z + cos(a)).
 
 The program checks the right angles in both pictures.
 """

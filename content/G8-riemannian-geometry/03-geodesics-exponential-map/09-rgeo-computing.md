@@ -105,7 +105,7 @@ Shooting on the ellipsoid with the half axes $2$, $1.5$ and $1$, from $p = (1.2,
 The half-plane is a test, because Section 1.6 has a formula for the distance. From $(0, 1)$ to $(1, 1)$ the program finds the length $0.9624236501$. The exact value $\operatorname{arcosh} \frac32$ has the same ten digits.
 
 ::: pitfall pit:rgeo-shooting
-Shooting finds a geodesic from $p$ to $q$, not always a shortest one. The first vector decides which. On the ellipsoid of @fig:rgeo-shooting, the start with the other side of the surface gives a geodesic of length $OTHER$ to the same point. If the points are closer than $\operatorname{inj}(p)$, then the vector with $|v| < \operatorname{inj}(p)$ gives the shortest curve (@thm:rgeo-locally-shortest). At a vector where the derivative of $\exp_p$ is not invertible, step 3 has no solution. Chapter 7 studies these vectors.
+Shooting finds a geodesic from $p$ to $q$, not always a shortest one. The first vector decides which. On the ellipsoid of @fig:rgeo-shooting, the program also looks for a geodesic to the coordinates $(1.9, 1.7 - 2\pi)$ of the same point. The one that it finds goes around the other side of the surface and has the length $7.3499$. If the points are closer than $\operatorname{inj}(p)$, then the vector with $|v| < \operatorname{inj}(p)$ gives the shortest curve (@thm:rgeo-locally-shortest). At a vector where the derivative of $\exp_p$ is not invertible, step 3 has no solution. Chapter 7 studies these vectors.
 :::
 
 ::: check chk:rgeo-computing
