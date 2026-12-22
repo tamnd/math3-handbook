@@ -12,7 +12,7 @@ Khi $\delta \to 0$ vế phải tăng tới $\frac{1}{2 \pi x |\log x|}$, một h
 
 ::: lemma lem:hht-away (Các giá trị ở xa giá) {lean="none: Mathlib has no Hilbert transform"}
 Cho $1 < p < \infty$, cho $f \in L^p(\mathbb{R})$, và cho $f = 0$ hầu khắp nơi trên một tập mở $J$. Khi đó
-$$ Hf(x) = \frac1\pi \int_{\mathbb{R}} \frac{f(y)}{x - y} \, dy \qquad \text{với hầu hết mọi } x \in J . $$ {#eq:hht-away}
+$$ Hf(x) = \frac1\pi \int_{\mathbb{R}} \frac{f(y)}{x - y} \, dy \qquad \text{với hầu khắp } x \in J . $$ {#eq:hht-away}
 Tích phân này hội tụ tuyệt đối với mọi $x \in J$.
 :::
 
@@ -44,7 +44,7 @@ Khi đó $|g| \le \alpha$ và $\lVert g \rVert_1 \le \lVert f \rVert_1$. Ta cũn
 *Bước 2: phần tốt.* Theo bất đẳng thức Markov
 $$ |\{ |Hg| > \tfrac\alpha2 \}| \le \frac{4}{\alpha^2} \lVert Hg \rVert_2^2 = \frac{4}{\alpha^2} \lVert g \rVert_2^2 \le \frac{4}{\alpha^2} \, \alpha \lVert g \rVert_1 \le \frac4\alpha \lVert f \rVert_1 . $$
 
-*Bước 3: phần xấu.* Gọi $c_j$ là tâm của $I_j$, $2 r_j$ là độ dài của nó, và $2 I_j$ là khoảng có tâm $c_j$ và độ dài $4 r_j$. Hợp của các $2 I_j$ có độ đo không quá $2 |E| \le \frac2\alpha \lVert f \rVert_1$. Với hầu hết mọi $x \notin 2 I_j$ ta có, theo @lem:hht-away và $\int b_j = 0$,
+*Bước 3: phần xấu.* Gọi $c_j$ là tâm của $I_j$, $2 r_j$ là độ dài của nó, và $2 I_j$ là khoảng có tâm $c_j$ và độ dài $4 r_j$. Hợp của các $2 I_j$ có độ đo không quá $2 |E| \le \frac2\alpha \lVert f \rVert_1$. Với hầu khắp $x \notin 2 I_j$ ta có, theo @lem:hht-away và $\int b_j = 0$,
 $$ |H b_j(x)| = \Big| \frac1\pi \int_{I_j} b_j(y) \Big( \frac{1}{x - y} - \frac{1}{x - c_j} \Big) dy \Big| \le \frac1\pi \int_{I_j} |b_j(y)| \frac{|y - c_j|}{|x - y| \, |x - c_j|} \, dy \le \frac{2 r_j}{\pi |x - c_j|^2} \lVert b_j \rVert_1 , $$ {#eq:hht-cancel}
 vì $|y - c_j| < r_j$ và $|x - y| \ge \frac12 |x - c_j|$. Tích phân của $2 r_j |x - c_j|^{-2}$ trên $|x - c_j| > 2 r_j$ là $2$. Vậy
 $$ \int_{\mathbb{R} \setminus 2 I_j} |H b_j| \, dx \le \frac2\pi \lVert b_j \rVert_1 \le \frac4\pi \int_{I_j} |f| \, dx . $$

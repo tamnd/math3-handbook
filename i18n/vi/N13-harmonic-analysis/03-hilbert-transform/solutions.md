@@ -83,7 +83,7 @@ Theo @eq:hht-transpose đẳng thức đúng với $f, g \in S(\mathbb{R})$. Cho
 :::
 
 ::: solution exr:hht-mean-zero
-Giả sử $I = \int f \ne 0$. Chọn $R$ đủ lớn để $f_1 = f 1_{[-R, R]}$ và $f_2 = f - f_1$ thỏa mãn $\lVert f_2 \rVert_1 \le \eta |I|$ với $\eta = \frac{1}{400}$. Khi đó $|\int f_1| \ge \frac{399}{400} |I|$. Với $T > 2R$ và hầu hết mọi $x$ mà $T < |x| < 2T$, @lem:hht-away cho
+Giả sử $I = \int f \ne 0$. Chọn $R$ đủ lớn để $f_1 = f 1_{[-R, R]}$ và $f_2 = f - f_1$ thỏa mãn $\lVert f_2 \rVert_1 \le \eta |I|$ với $\eta = \frac{1}{400}$. Khi đó $|\int f_1| \ge \frac{399}{400} |I|$. Với $T > 2R$ và hầu khắp $x$ mà $T < |x| < 2T$, @lem:hht-away cho
 $$ \Big| H f_1(x) - \frac{1}{\pi x} \int f_1 \Big| \le \frac1\pi \int_{-R}^R |f(y)| \frac{|y|}{|x - y| |x|} \, dy \le \frac{2R}{\pi T^2} \lVert f \rVert_1 . $$
 Vậy ở đó $|H f_1(x)| \ge \frac{|I|}{4 \pi T}$ khi $T$ lớn, vì $\frac{399}{800} > \frac14$. Theo @eq:hht-weak tập mà trên đó $|H f_2| > \frac{|I|}{8 \pi T}$ có độ đo không quá $72 \pi \eta T < T$. Tập $T < |x| < 2T$ có độ đo $2T$. Vậy $|Hf| \ge \frac{|I|}{8 \pi T}$ trên một phần có độ đo ít nhất $T$, và tích phân của $|Hf|$ trên $T < |x| < 2T$ ít nhất là $\frac{|I|}{8 \pi}$. Ta cộng theo $T = 2^k$ với mọi $k$ đủ lớn và được $\int |Hf| = \infty$, một mâu thuẫn.
 :::
@@ -109,9 +109,9 @@ Toán tử $S_N$ bị chặn trên $L^1(\mathbb{T})$ với một chuẩn $\lambd
 $$ \langle T(f * g), h \rangle = \int f(y) \langle T \tau_y g, h \rangle \, dy = \int f(y) \langle \tau_y (Tg), h \rangle \, dy = \langle f * Tg, h \rangle . $$
 Vậy $T(f * g) = f * Tg$, với biến đổi $\hat f \, \widehat{Tg} = m \hat f \hat g$, trong đó $\hat g(\xi) = e^{-\pi \xi^2} > 0$. Cận của $T$ cho $\int (|m|^2 - \lVert T \rVert^2) |\varphi|^2 \hat g^2 \, d\xi \le 0$ với mọi $\varphi = \hat f \in \mathcal{S}(\mathbb{R})$. Ta cho $\varphi$ dần tới hàm chỉ thị của một khoảng bị chặn. Vậy tích phân của $(|m|^2 - \lVert T \rVert^2) \hat g^2$ trên mỗi khoảng bị chặn không quá $0$, và $|m| \le \lVert T \rVert$ hầu khắp nơi. Các hàm $f * g$ trù mật trong $L^2$: nếu $\int \hat f \hat g \overline{\hat h} = 0$ với mọi $f$, thì $\hat g \hat h = 0$. Vậy $\widehat{Tf} = m \hat f$ với mọi $f \in L^2$.
 
-*Các phép co giãn.* Biến đổi của $T(f(r \, \cdot))$ và của $(Tf)(r \, \cdot)$ là $m(\xi) \frac1r \hat f(\frac\xi r)$ và $\frac1r m(\frac\xi r) \hat f(\frac\xi r)$. Vậy với mỗi $r > 0$ ta có $m(\xi) = m(\frac\xi r)$ với hầu hết mọi $\xi$. Theo định lý Fubini có $\xi_0 > 0$ sao cho $m(\xi_0) = m(\frac{\xi_0}{r})$ với hầu hết mọi $r > 0$. Vậy $m$ là một hằng số $c_+$ hầu khắp nơi trên $(0, \infty)$, và tương tự là một hằng số $c_-$ trên $(-\infty, 0)$. Với $a = \frac12 (c_+ + c_-)$ và $b = \frac i2 (c_+ - c_-)$ ta được $m = a - i b \operatorname{sgn} \xi$. Đây là phần 1.
+*Các phép co giãn.* Biến đổi của $T(f(r \, \cdot))$ và của $(Tf)(r \, \cdot)$ là $m(\xi) \frac1r \hat f(\frac\xi r)$ và $\frac1r m(\frac\xi r) \hat f(\frac\xi r)$. Vậy với mỗi $r > 0$ ta có $m(\xi) = m(\frac\xi r)$ với hầu khắp $\xi$. Theo định lý Fubini có $\xi_0 > 0$ sao cho $m(\xi_0) = m(\frac{\xi_0}{r})$ với hầu khắp $r > 0$. Vậy $m$ là một hằng số $c_+$ hầu khắp nơi trên $(0, \infty)$, và tương tự là một hằng số $c_-$ trên $(-\infty, 0)$. Với $a = \frac12 (c_+ + c_-)$ và $b = \frac i2 (c_+ - c_-)$ ta được $m = a - i b \operatorname{sgn} \xi$. Đây là phần 1.
 
-*Phép phản xạ.* Toán tử $T$ và phép phản xạ phản giao hoán, nên $m(-\xi) = -m(\xi)$. Vậy $c_- = -c_+$ và $a = 0$.
+*Phép phản xạ.* Toán tử $T$ phản giao hoán với phép phản xạ, nên $m(-\xi) = -m(\xi)$. Vậy $c_- = -c_+$ và $a = 0$.
 :::
 
 ::: solution exr:hht-growth
@@ -137,9 +137,9 @@ Với $f$ tổng quát ta có $\sum |k| |c_k(f)| \le \big( \sum_{k \ne 0} k^{-2}
 :::
 
 ::: solution exr:hht-rademacher
-Các $r_j$ trực chuẩn trên $(0, 1)$: với $i < j$ hàm $r_i$ là hằng trên các khoảng mà trên đó $r_j$ có tích phân $0$. Vậy $\sum a_j r_j$ hội tụ trong $L^2(0, 1)$ về một $f$ nào đó. Cho $I$ là một khoảng nhị phân có độ dài $2^{-n}$. Với $j \le n$ hàm $r_j$ là hằng trên phần trong của $I$. Với $j > n$ chu kỳ $2^{1-j}$ của $r_j$ chia hết $2^{-n}$, nên $\int_I r_j = 0$. Do đó với $x$ trong phần trong của $I$
+Các $r_j$ trực chuẩn trên $(0, 1)$: với $i < j$ hàm $r_i$ là hằng trên các khoảng mà trên đó $r_j$ có tích phân $0$. Vậy $\sum a_j r_j$ hội tụ trong $L^2(0, 1)$ về một $f$ nào đó. Cho $I$ là một khoảng nhị phân có độ dài $2^{-n}$. Với $j \le n$ hàm $r_j$ là hằng trên phần trong của $I$. Với $j > n$, độ dài $2^{-n}$ là một bội nguyên của chu kỳ $2^{1-j}$ của $r_j$, nên $\int_I r_j = 0$. Do đó với $x$ trong phần trong của $I$
 $$ \sum_{j \le n} a_j r_j(x) = \frac{1}{|I|} \int_I f \, dy . $$
-Với hầu hết mọi $x$ vế phải tiến tới $f(x)$ khi $n \to \infty$. Thật vậy, nó khác $f(x)$ không quá $\frac{1}{|I|} \int_{x - |I|}^{x + |I|} |f - f(x)| \, dy$, và số này tiến tới $0$ tại mỗi điểm Lebesgue (@thm:ldiff-lebesgue-differentiation). @thm:hht-rademacher-menshov cần $\sum |a_j|^2 (1 + \log_2 j)^2 < \infty$. Với hệ này lôgarit là không cần thiết.
+Với hầu khắp $x$ vế phải tiến tới $f(x)$ khi $n \to \infty$. Thật vậy, nó khác $f(x)$ không quá $\frac{1}{|I|} \int_{x - |I|}^{x + |I|} |f - f(x)| \, dy$, và số này tiến tới $0$ tại mỗi điểm Lebesgue (@thm:ldiff-lebesgue-differentiation). @thm:hht-rademacher-menshov cần $\sum |a_j|^2 (1 + \log_2 j)^2 < \infty$. Với hệ này lôgarit là không cần thiết.
 :::
 
 ::: solution exr:hht-best-constants

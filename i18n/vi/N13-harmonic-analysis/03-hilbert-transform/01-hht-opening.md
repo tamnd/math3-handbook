@@ -22,11 +22,11 @@ và $H$ giao hoán với các phép tịnh tiến (@exr:hht-scaling). Ta hãy x�
 
 Khối loại trừ $p = \infty$ và $p = 1$. Thật ra $Hf$ không bao giờ khả tích khi $f \in L^1$ và $\int f \ne 0$, theo @exr:hht-mean-zero, với mở rộng của $H$ lên $L^1$ trong @sec:hht-weak. Lý do vẫn là phần đuôi $\frac{1}{\pi x} \int f$.
 
-Cho tới lúc này $H$ được định nghĩa trên $L^2(\mathbb{R})$. Cho $f \in L^p$. Tại hầu hết mọi $x$ mà $f(x) \ne 0$, tích phân $\frac1\pi \int \frac{f(y)}{x - y} \, dy$ không hội tụ tuyệt đối, nên nó không xác định $Hf$. Ta đi tiếp theo ba bước:
+Cho tới lúc này $H$ được định nghĩa trên $L^2(\mathbb{R})$. Cho $f \in L^p$. Tại hầu khắp $x$ mà $f(x) \ne 0$, tích phân $\frac1\pi \int \frac{f(y)}{x - y} \, dy$ không hội tụ tuyệt đối, nên nó không xác định $Hf$. Ta đi tiếp theo ba bước:
 
 1. Cận $\lVert Hf \rVert_p \le C \lVert f \rVert_p$ trên $L^2 \cap L^p$ mở rộng $H$ lên $L^p$ với $1 < p < \infty$ (@sec:hht-riesz).
 2. Một cận yếu trên $L^1 \cap L^2$ mở rộng $H$ lên $L^1$, bằng các giới hạn theo độ đo (@sec:hht-weak).
-3. Với $1 \le p < \infty$ các tích phân bị cắt hội tụ về $Hf(x)$ với hầu hết mọi $x$ (@sec:hht-truncations).
+3. Với $1 \le p < \infty$ các tích phân bị cắt hội tụ về $Hf(x)$ với hầu khắp $x$ (@sec:hht-truncations).
 
 ::: check chk:hht-opening
 1. Với những $x$ nào thì $H 1_{[0,1]}(x) = 0$?

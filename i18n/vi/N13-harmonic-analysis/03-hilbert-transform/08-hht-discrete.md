@@ -32,7 +32,7 @@ Ma trận con góc cỡ $N$ là $H_d$ trên các dãy triệt tiêu ở ngoài $
 :::
 
 ::: example ex:hht-sections (Các ma trận con góc)
-Với $N = 2$ ma trận là $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, có chuẩn $1$. Với $N = 4, 10, 40$ các chuẩn là $1.803$, $2.484$ và $2.939$. Giới hạn là $3.1416$, và @fig:hht-discrete cho thấy các chuẩn đến gần nó một cách chậm chạp. Ma trận $\frac{1}{i + j - 1}$, $i, j \ge 1$, của @thm:bop-hilbert-inequality có cùng cận $\pi$. Các phần tử của nó dương, và cận suy ra từ độ lớn của chúng. Ở đây các dấu là cần thiết. Ma trận $\frac{1}{|i - j|}$, $i \ne j$, không bị chặn: với $a_i = N^{-1/2}$, $1 \le i \le N$, dạng $\sum a_i a_j / |i - j|$ của nó là $2 \sum_{k=1}^{N-1} \frac{N - k}{N k}$, và dạng này tiến tới $\infty$ như $2 \log N$.
+Với $N = 2$ ma trận là $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, có chuẩn $1$. Với $N = 4, 10, 40$ các chuẩn là $1.803$, $2.484$ và $2.939$. Giới hạn là $3.1416$, và @fig:hht-discrete cho thấy các chuẩn tiến tới nó rất chậm. Ma trận $\frac{1}{i + j - 1}$, $i, j \ge 1$, của @thm:bop-hilbert-inequality có cùng cận $\pi$. Các phần tử của nó dương, và cận suy ra từ độ lớn của chúng. Ở đây các dấu là cần thiết. Ma trận $\frac{1}{|i - j|}$, $i \ne j$, không bị chặn: với $a_i = N^{-1/2}$, $1 \le i \le N$, dạng $\sum a_i a_j / |i - j|$ của nó là $2 \sum_{k=1}^{N-1} \frac{N - k}{N k}$, và dạng này tiến tới $\infty$ như $2 \log N$.
 :::
 
 ::: figure fig:hht-discrete {fig=n13-hht-discrete width=0.75}

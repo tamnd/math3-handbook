@@ -23,7 +23,7 @@ Sau chương này bạn có thể:
 - chứng minh cận của $H$ trên $L^p$ bằng một đẳng thức đại số, và cho các hằng số với $p = 2, 4, 8, \dots$;
 - chứng minh cận yếu tại $p = 1$ bằng cách chia $f$ thành một phần tốt và một phần xấu;
 - tìm độ đo của tập mà trên đó $|H 1_E| > \alpha$, với mỗi tập $E$ có độ đo hữu hạn;
-- kiểm soát mọi phép cắt của nhân cùng một lúc, và tìm $Hf(x)$ như một giới hạn với hầu hết mọi $x$;
+- kiểm soát mọi phép cắt của nhân cùng một lúc, và tìm $Hf(x)$ như một giới hạn với hầu khắp $x$;
 - suy ra rằng các chuỗi Fourier và các tích phân Fourier hội tụ trong $L^p$ với $1 < p < \infty$;
 - chứng minh định lý của Rademacher và Menshov, và nói định lý Carleson thêm được điều gì;
 - chuyển các cận sang cho dãy;
@@ -33,4 +33,4 @@ Sau chương này bạn có thể:
 
 Từ N8 bạn cần biến đổi Hilbert trên $L^2(\mathbb{R})$ (@def:plch-hilbert, @thm:plch-hilbert-unitary, @prop:plch-principal-value) và chuỗi Fourier (@def:fser-partial-sum, @thm:fejr-fejer). Từ Chương 1 bạn cần không gian $L^p$ yếu (@def:hmx-weak-lp), bổ đề mặt trời mọc (@lem:hmx-rising-sun) và @thm:hmx-majorant. Từ Chương 2 bạn cần định lý của Riesz và Thorin (@thm:hip-riesz-thorin) và kiểu yếu hạn chế (@thm:hip-restricted). Từ N6 bạn cần hàm cực đại (@thm:ldiff-maximal-inequality, @prop:ldiff-maximal-lp) và sự hội tụ theo độ đo (@prop:lsp-modes).
 
-Mọi hàm đều nhận giá trị phức trừ khi có nói là thực, và $\log$ là lôgarit tự nhiên. Với $f \in L^2(\mathbb{R})$ ta viết $\hat f$ cho biến đổi $\mathcal{F} f$ của N8. Ký hiệu $S(\mathbb{R})$ là không gian các hàm đơn giản triệt tiêu ở ngoài một tập có độ đo hữu hạn.
+Mọi hàm đều nhận giá trị phức trừ khi có nói rõ là thực, và $\log$ là lôgarit tự nhiên. Với $f \in L^2(\mathbb{R})$ ta viết $\hat f$ cho biến đổi $\mathcal{F} f$ của N8. Ký hiệu $S(\mathbb{R})$ là không gian các hàm đơn giản triệt tiêu ở ngoài một tập có độ đo hữu hạn.

@@ -10,7 +10,7 @@ reviewed_by: ""
 - Với $f \in L^2 \cap L^\infty$ ta có $(Hf)^2 = f^2 + 2 H(f \, Hf)$ (@lem:hht-square). Vậy $H$ bị chặn trên $L^p(\mathbb{R})$ với $1 < p < \infty$, với hằng số $\cot \frac{\pi}{2p}$ cho $p = 2, 4, 8, \dots$ (@thm:hht-riesz).
 - Với $f \in L^1(\mathbb{R})$ ta có $\alpha \, |\{ |Hf| > \alpha \}| \le 9 \lVert f \rVert_1$ (@thm:hht-kolmogorov). Chứng minh chia $f$ thành một phần bị chặn và các mảnh có tích phân $0$.
 - Với mỗi tập $E$ có độ đo hữu hạn và $\alpha > 0$ ta có $|\{ |H 1_E| > \alpha \}| = \frac{2|E|}{\sinh \pi \alpha}$ (@thm:hht-stein-weiss).
-- Với $f \in L^p(\mathbb{R})$, $1 \le p < \infty$, các hàm cực đại của $Hf$ và $f$ kiểm soát $H^* f$ (@thm:hht-cotlar), và $H_\varepsilon f(x) \to Hf(x)$ với hầu hết mọi $x$ (@cor:hht-pointwise).
+- Với $f \in L^p(\mathbb{R})$, $1 \le p < \infty$, các hàm cực đại của $Hf$ và $f$ kiểm soát $H^* f$ (@thm:hht-cotlar), và $H_\varepsilon f(x) \to Hf(x)$ với hầu khắp $x$ (@cor:hht-pointwise).
 - Các toán tử $S_R$ và $S_N$ được làm từ các bản sao được điều biến của $H$. Vậy các tổng riêng hội tụ trong $L^p$ với $1 < p < \infty$, và điều này sai với $p = 1$ (@thm:hht-partial-sums).
 - Một chuỗi trực giao với $\sum |a_k|^2 (1 + \log_2 k)^2 < \infty$ hội tụ hầu khắp nơi (@thm:hht-rademacher-menshov). Định lý Carleson bỏ được lôgarit cho chuỗi Fourier (@rem:hht-carleson).
 - Một toán tử bị chặn trên $L^2(\mathbb{R})$ giao hoán với các phép tịnh tiến và các phép co giãn, và phản giao hoán với phép phản xạ, là một bội của $H$ (@prop:hht-characterization).

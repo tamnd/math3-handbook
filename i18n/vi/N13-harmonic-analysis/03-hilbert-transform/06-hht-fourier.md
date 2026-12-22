@@ -52,12 +52,12 @@ Cho $1 < p < \infty$.
 $$ S_R = \frac{i}{2} \big( M_{-R} H M_R - M_R H M_{-R} \big) $$ {#eq:hht-modulation}
 trên $L^1 \cap L^2$. Các thừa số $M_a$ không thay đổi chuẩn, nên $\lVert S_R f \rVert_p \le N_p \lVert f \rVert_p$ với $f \in L^1 \cap L^2 \cap L^p$. Với $f \in L^p$ lấy các $f_n$ như vậy với $f_n \to f$ trong $L^p$. Khi đó $S_R f_n(x) \to S_R f(x)$ với mọi $x$ theo bất đẳng thức Hölder, và bổ đề Fatou cho cận cần tìm.
 
-Với sự hội tụ, đặt $F_\lambda(x) = \lambda \big( \frac{\sin \pi \lambda x}{\pi \lambda x} \big)^2$, nhân Fejér của đường thẳng. Biến đổi của nó là $\max(0, 1 - \frac{|\xi|}{\lambda})$. Với $g \in L^1 \cap L^2 \cap L^p$ hàm $g_\lambda = g * F_\lambda$ không có tần số nào ngoài $[-\lambda, \lambda]$, nên $S_R g_\lambda = g_\lambda$ với $R > \lambda$. Vì $\int F_1 = 1$ và $F_\lambda(x) = \lambda F_1(\lambda x)$, @prop:lsp-translation và sự hội tụ bị trội cho $\lVert g_\lambda - g \rVert_p \le \int F_1(y) \lVert g(\cdot - \tfrac{y}{\lambda}) - g \rVert_p \, dy \to 0$ khi $\lambda \to \infty$. Vậy các hàm $h$ thỏa mãn $S_R h = h$ với mọi $R$ đủ lớn là trù mật, và với $h$ như vậy
+Để chứng minh sự hội tụ, đặt $F_\lambda(x) = \lambda \big( \frac{\sin \pi \lambda x}{\pi \lambda x} \big)^2$, tức nhân Fejér của đường thẳng. Biến đổi của nó là $\max(0, 1 - \frac{|\xi|}{\lambda})$. Với $g \in L^1 \cap L^2 \cap L^p$ hàm $g_\lambda = g * F_\lambda$ không có tần số nào ngoài $[-\lambda, \lambda]$, nên $S_R g_\lambda = g_\lambda$ với $R > \lambda$. Vì $\int F_1 = 1$ và $F_\lambda(x) = \lambda F_1(\lambda x)$, @prop:lsp-translation và sự hội tụ bị trội cho $\lVert g_\lambda - g \rVert_p \le \int F_1(y) \lVert g(\cdot - \tfrac{y}{\lambda}) - g \rVert_p \, dy \to 0$ khi $\lambda \to \infty$. Vậy các hàm $h$ thỏa mãn $S_R h = h$ với mọi $R$ đủ lớn là trù mật, và với $h$ như vậy
 $$ \limsup_{R \to \infty} \lVert S_R f - f \rVert_p \le \limsup_{R \to \infty} \lVert S_R (f - h) \rVert_p + \lVert h - f \rVert_p \le (N_p + 1) \lVert f - h \rVert_p . $$
 
 *Phần 2.* Với $N = 0$ ta có $S_0 f = c_0(f)$. Với $f \in L^2(\mathbb{T})$ và $N \ge 1$, so sánh các hệ số cho
 $$ S_N f = \frac{i}{2} \big( e_{-N} \, (e_N f)^{\sim} - e_N \, (e_{-N} f)^{\sim} \big) + \frac12 \big( c_{-N}(f) e_{-N} + c_N(f) e_N \big) . $$ {#eq:hht-modulation-circle}
-Phần thứ nhất giữ lại các tần số $\pm N$ với thừa số $\frac12$, và phần thứ hai sửa lại điều này. Vì $|c_k(f)| \le \lVert f \rVert_p$, cận đúng với $f \in L^2 \cap L^p$ và do đó với mọi $f \in L^p$. Các đa thức lượng giác trù mật theo @thm:fejr-fejer, và với chúng $S_N h = h$ khi $N$ lớn.
+Phần thứ nhất giữ lại các tần số $\pm N$ với thừa số $\frac12$, và phần thứ hai sửa lại điều này. Vì $|c_k(f)| \le \lVert f \rVert_p$, cận đúng với $f \in L^2 \cap L^p$, rồi đúng với mọi $f \in L^p$. Các đa thức lượng giác trù mật theo @thm:fejr-fejer, và với chúng $S_N h = h$ khi $N$ lớn.
 
 *Phần 3.* Với $f \in L^1(\mathbb{R})$ hàm $S_R f$ thuộc $L^2$, vì nhân thuộc $L^2$, và biến đổi của nó là $1_{(-R, R)} \hat f$. Nếu $S_R f$ thuộc $L^1$, thì biến đổi của nó bằng một hàm liên tục hầu khắp nơi. Nhưng biến đổi đó có một bước nhảy tại $R$. Trường hợp đường tròn là @exr:hht-l1-divergence.
 :::
@@ -111,7 +111,7 @@ $$ \lVert P_m \rVert_2 \le \frac{A_m}{m + 1} , \qquad \lVert Q_m \rVert_2 \le (m
 Theo bất đẳng thức Cauchy-Schwarz $\sum_m \lVert P_m \rVert_2 \le \big( \sum_m \frac{1}{(m+1)^2} \big)^{1/2} A = \frac{\pi}{\sqrt6} A$. Vậy $\sum_m |P_m|$ thuộc $L^2$, và nó hữu hạn hầu khắp nơi. Do đó các tổng riêng tới $k = 2^m - 1$ hội tụ hầu khắp nơi. Ta cũng có $\int \sum_m Q_m^2 \, d\mu \le A^2$, nên $Q_m \to 0$ hầu khắp nơi. Giữa $2^m$ và $2^{m+1}$ các tổng riêng thay đổi không quá $Q_m$, nên cả dãy hội tụ. Cuối cùng $\sup_n | \cdot | \le \sum_m |P_m| + \big( \sum_m Q_m^2 \big)^{1/2}$, và $\frac{\pi}{\sqrt6} + 1 < 3$.
 :::
 
-Menshov đã chứng minh rằng với các hệ trực chuẩn tổng quát, không thể thay thừa số $\log^2 k$ bởi một thừa số nhỏ hơn [@menshov1923]. Với các hàm mũ, định lý này còn xa sự thật.
+Menshov đã chứng minh rằng với các hệ trực chuẩn tổng quát, không thể thay thừa số $\log^2 k$ bởi một thừa số nhỏ hơn [@menshov1923]. Với các hàm mũ, định lý này còn kém xa điều thực sự đúng.
 
 ## Định lý Carleson
 

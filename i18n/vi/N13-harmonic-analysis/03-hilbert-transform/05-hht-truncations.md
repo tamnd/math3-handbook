@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho tới lúc này $Hf$ là một giới hạn theo chuẩn hoặc theo độ đo. Với hầu hết mọi $x$, $Hf(x)$ có phải cũng là giới hạn của các tích phân không? Ta bỏ đi phần của tích phân với $|x - y| \le \varepsilon$. Với khối $f = 1_{[0,1]}$, phần này bằng $0$ do tính đối xứng nếu khoảng cách từ $x$ tới $0$ và $1$ lớn hơn $\varepsilon$, và ta được đúng $Hf(x)$. Với $|x| < \varepsilon < \frac12$ ta được $\frac1\pi \log \frac{\varepsilon}{1 - x}$, nên cực điểm tại $0$ trở thành một đoạn gần như phẳng (@fig:hht-truncation).
+Cho tới lúc này $Hf$ là một giới hạn theo chuẩn hoặc theo độ đo. Với hầu khắp $x$, $Hf(x)$ có phải cũng là giới hạn của các tích phân không? Ta bỏ đi phần của tích phân với $|x - y| \le \varepsilon$. Với khối $f = 1_{[0,1]}$, phần này bằng $0$ do tính đối xứng nếu khoảng cách từ $x$ tới $0$ và $1$ lớn hơn $\varepsilon$, và ta được đúng $Hf(x)$. Với $|x| < \varepsilon < \frac12$ ta được $\frac1\pi \log \frac{\varepsilon}{1 - x}$, nên cực điểm tại $0$ trở thành một đoạn gần như phẳng (@fig:hht-truncation).
 
 ::: definition def:hht-truncation (Tích phân kỳ dị bị cắt)
 Cho $K$ là một hàm đo được trên $\mathbb{R}^n \setminus \{0\}$ với $|K(x)| \le A |x|^{-n}$, cho $\varepsilon > 0$, và cho $f \in L^p(\mathbb{R}^n)$ với $1 \le p < \infty$. **Tích phân kỳ dị bị cắt** của $f$ với nhân $K$ là
@@ -36,12 +36,12 @@ Ta so sánh $H_\varepsilon f(x)$ với biến đổi của phần xa của $f$ t
 Cố định $x$ và $\varepsilon$, và giả sử $Mf(x) < \infty$. Cho $f_1 = f$ trên $[x - \varepsilon, x + \varepsilon]$ và $f_1 = 0$ ở những chỗ khác, và đặt $f_2 = f - f_1$. Khi đó $f_1 \in L^1 \cap L^p$ với $\lVert f_1 \rVert_1 \le 2 \varepsilon Mf(x)$, và
 $$ H_\varepsilon f(x) = \frac1\pi \int \frac{f_2(y)}{x - y} \, dy . $$
 
-*Phần xa.* Đặt $J = (x - \frac\varepsilon2, x + \frac\varepsilon2)$. Với hầu hết mọi $z \in J$ giá trị $H f_2(z)$ là tích phân này với $z$ thay cho $x$, theo @lem:hht-away và phần 2 của @thm:hht-kolmogorov. Với $|x - y| > \varepsilon$ ta có $|z - y| \ge \frac12 |x - y|$, nên
+*Phần xa.* Đặt $J = (x - \frac\varepsilon2, x + \frac\varepsilon2)$. Với hầu khắp $z \in J$ giá trị $H f_2(z)$ là tích phân này với $z$ thay cho $x$, theo @lem:hht-away và phần 2 của @thm:hht-kolmogorov. Với $|x - y| > \varepsilon$ ta có $|z - y| \ge \frac12 |x - y|$, nên
 $$ \Big| \frac{1}{x - y} - \frac{1}{z - y} \Big| = \frac{|z - x|}{|x - y| \, |z - y|} \le \frac{\varepsilon}{|x - y|^2} . $$
 Hàm $\psi(y) = \min(\frac1\varepsilon, \frac{\varepsilon}{y^2})$ giảm theo $|y|$, và $\int \psi = 4$. Vậy @thm:hmx-majorant cho
 $$ |H_\varepsilon f(x) - H f_2(z)| \le \frac1\pi \int \psi(x - y) |f(y)| \, dy \le \frac4\pi Mf(x) . $$
 
-*Trung bình trên $J$.* Vì $H f_2 = Hf - H f_1$, với hầu hết mọi $z \in J$
+*Trung bình trên $J$.* Vì $H f_2 = Hf - H f_1$, với hầu khắp $z \in J$
 $$ |H_\varepsilon f(x)|^{1/2} \le |Hf(z)|^{1/2} + |H f_1(z)|^{1/2} + \big( \tfrac4\pi Mf(x) \big)^{1/2} . $$
 Ta lấy trung bình theo $z \in J$. Số hạng thứ nhất cho nhiều nhất là $M(|Hf|^{1/2})(x)$. Với số hạng thứ hai ta dùng @prop:hmx-kolmogorov với các số mũ $1$ và $\frac12$ trên tập $J$ có độ đo $\varepsilon$, và @eq:hht-weak:
 $$ \frac1\varepsilon \int_J |H f_1|^{1/2} \, dz \le \frac1\varepsilon \cdot 2 \varepsilon^{1/2} \big( 9 \lVert f_1 \rVert_1 \big)^{1/2} \le 2 \big( 18 \, Mf(x) \big)^{1/2} . $$
@@ -51,7 +51,7 @@ Bây giờ $(a + b + c)^2 \le 3 (a^2 + b^2 + c^2)$ cho @eq:hht-cotlar, vì $3 \b
 ::: corollary cor:hht-pointwise (Các cận cực đại và giá trị tại một điểm) {lean="none: Mathlib has no Hilbert transform"}
 1. Với $1 < p < \infty$ có $C_p$ sao cho $\lVert H^* f \rVert_p \le C_p \lVert f \rVert_p$ với mọi $f \in L^p(\mathbb{R})$. Có $C_1$ sao cho $|\{ H^* f > \alpha \}| \le \frac{C_1}{\alpha} \lVert f \rVert_1$ với mọi $f \in L^1(\mathbb{R})$ và mọi $\alpha > 0$.
 2. Với $f \in L^p(\mathbb{R})$ và $1 \le p < \infty$
-$$ Hf(x) = \lim_{\varepsilon \to 0} \frac1\pi \int_{|x - y| > \varepsilon} \frac{f(y)}{x - y} \, dy \qquad \text{với hầu hết mọi } x . $$ {#eq:hht-pointwise}
+$$ Hf(x) = \lim_{\varepsilon \to 0} \frac1\pi \int_{|x - y| > \varepsilon} \frac{f(y)}{x - y} \, dy \qquad \text{với hầu khắp } x . $$ {#eq:hht-pointwise}
 Với $p > 1$ ta còn có $\lVert H_\varepsilon f - Hf \rVert_p \to 0$.
 :::
 
@@ -60,13 +60,13 @@ Với $p > 1$ ta còn có $\lVert H_\varepsilon f - Hf \rVert_p \to 0$.
 $$ \int h_\beta \, dx = \tfrac\beta2 \, |\{ h > \tfrac\beta2 \}| + \int_{\beta/2}^\infty |\{ h > t \}| \, dt \le \frac{4G}{\beta} . $$
 Vì $h \le \frac\beta2 + h_\beta$, điều kiện $Mh > \beta$ kéo theo $M h_\beta > \frac\beta2$. Theo @thm:ldiff-maximal-inequality, $|\{ Mh > \beta \}| \le \frac{6}{\beta} \cdot \frac{4G}{\beta}$. Vậy $(Mh)^2$ thỏa mãn một cận yếu với hằng số $24 G$, và $Mf$ thỏa mãn một cận yếu với $3 \lVert f \rVert_1$. Theo @eq:hht-cotlar, $H^* f$ cũng thỏa mãn một cận yếu.
 
-*Phần 2.* Cho $s$ khả vi liên tục với giá compact. Khi đó $H_\varepsilon s(x) \to Hs(x)$ với hầu hết mọi $x$, theo @prop:plch-principal-value, vì với $\varepsilon$ nhỏ nhát cắt thứ hai không có tác dụng gì tại $x$. Các hàm như vậy trù mật trong $L^p$ theo @prop:lsp-mollify và @thm:lsp-dense. Với $f \in L^p$ đặt $\Lambda f(x) = \limsup_{\varepsilon \to 0} |H_\varepsilon f(x) - Hf(x)|$. Khi đó
+*Phần 2.* Cho $s$ khả vi liên tục với giá compact. Khi đó $H_\varepsilon s(x) \to Hs(x)$ với hầu khắp $x$, theo @prop:plch-principal-value, vì với $\varepsilon$ nhỏ phép cắt thứ hai không có tác dụng gì tại $x$. Các hàm như vậy trù mật trong $L^p$ theo @prop:lsp-mollify và @thm:lsp-dense. Với $f \in L^p$ đặt $\Lambda f(x) = \limsup_{\varepsilon \to 0} |H_\varepsilon f(x) - Hf(x)|$. Khi đó
 $$ \Lambda f = \Lambda (f - s) \le H^*(f - s) + |H(f - s)| \qquad \text{hầu khắp nơi.} $$
 Theo phần 1 và bất đẳng thức Markov, hoặc theo @eq:hht-weak, tập mà trên đó vế phải lớn hơn $\alpha$ có độ đo không quá $C \alpha^{-p} \lVert f - s \rVert_p^p$. Ta có thể làm cho số này nhỏ tùy ý. Vậy $\Lambda f = 0$ hầu khắp nơi. Với $p > 1$ các hàm $|H_\varepsilon f - Hf|$ có hàm trội $H^* f + |Hf|$ trong $L^p$, và sự hội tụ bị trội cho khẳng định cuối.
 :::
 
 ::: pitfall
-Ký hiệu $H^*$ ở đây không phải là toán tử liên hợp của $H$. Theo @eq:hht-transpose toán tử liên hợp là $-H$.
+Ở đây ký hiệu $H^*$ không chỉ toán tử liên hợp của $H$. Theo @eq:hht-transpose toán tử liên hợp là $-H$.
 :::
 
 ::: check chk:hht-truncations
