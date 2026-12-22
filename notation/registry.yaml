@@ -743,7 +743,6 @@ symbols:
         meaning: the smoother matrix of a linear fit, with y-hat = S y
       - scope: P4/02-countable-chains
         meaning: a countable state space
-
       - scope: N9/02-transport-characteristics
         meaning: the part of the newborn that reaches a given age, a function S(a)
   # S12 Geometry and Transformations
@@ -855,7 +854,6 @@ symbols:
         meaning: the reduced mass m_1 m_2/(m_1 + m_2) of two bodies
       - scope: D4/09-janson
         meaning: the sum of the probabilities P(A_i) of the events B_i \subseteq R of Janson's setting, the mean of their count
-
       - scope: N9/02-transport-characteristics
         meaning: the death rate as a function of the age
   # S22 Chapter 5
