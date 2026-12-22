@@ -1,7 +1,7 @@
 ---
 title: "Toán tử Hilbert-Schmidt"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/05-cst-hilbert-schmidt.md
-source_hash: "fb9d09e5"
+source_hash: "5f0c4aaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Ngược lại, một toán tử compact $T$ với $\sum_n s_n^2 < \infty$ là m
 
 ## Toán tử tích phân với nhân bình phương khả tích
 
-::: theorem thm:cst-hilbert-schmidt-kernel (Toán tử Hilbert-Schmidt và nhân)
+::: theorem thm:cst-hilbert-schmidt-kernel (Toán tử Hilbert-Schmidt và nhân) {lean="none: Mathlib has no integral operators with a kernel in L2 and no complete system of products in L2 of the square"}
 1. Cho $k \in L^2([0, 1]^2)$. Khi đó toán tử tích phân $T_k$ trên $L^2[0, 1]$ là một toán tử Hilbert-Schmidt, và $\lVert T_k \rVert_{\mathrm{HS}} = \lVert k \rVert_{L^2}$.
 2. Mỗi toán tử Hilbert-Schmidt $T$ trên $L^2[0, 1]$ là $T_k$ với đúng một $k \in L^2([0, 1]^2)$.
 :::

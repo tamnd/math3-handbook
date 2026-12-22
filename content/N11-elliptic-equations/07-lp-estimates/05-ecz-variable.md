@@ -79,7 +79,7 @@ Let $f = Lu$. As for @thm:esc-global we need the half-ball, the flat map and a c
 *The cover.* By compactness finitely many sets $\Phi(Q_{r/2}^+)$ cover the part of $U$ at a distance of less than some $d > 0$ from $\partial U$. On each of them $u$ is bounded in $W^{2,p}$ by the right side of @eq:ecz-global. The rest of $U$ is a set $V$ as in @thm:ecz-interior.
 :::
 
-Both theorems are *a priori* estimates. They say nothing about the existence of $u$. As in Chapter 6 the term $\lVert u \rVert_p$ is needed if the homogeneous problem has a solution. If it has none, the term can be left out.
+Both theorems are *a priori* estimates. They say nothing about the existence of $u$. As in Chapter 6 the term $\lVert u \rVert_p$ is needed if the homogeneous problem has a nonzero solution. If it has none, the term can be left out.
 
 ::: corollary cor:ecz-uniqueness (No term with $u$)
 In @thm:ecz-global let $u = 0$ be the only function in $W^{2,p}(U) \cap W_0^{1,p}(U)$ with $Lu = 0$. Then there is a constant $C$ with

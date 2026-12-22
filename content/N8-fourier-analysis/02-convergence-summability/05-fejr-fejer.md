@@ -19,7 +19,7 @@ For $N \ge 0$ the **Fejér kernel** is
 $$ F_N(t) = \frac{D_0(t) + D_1(t) + \dots + D_N(t)}{N + 1} . $$
 :::
 
-::: proposition prop:fejr-fejer-formula (The Fejér kernel)
+::: proposition prop:fejr-fejer-formula (The Fejér kernel) {lean="none: Mathlib has no Fejér kernel"}
 Let $N \ge 0$.
 
 1. $\sigma_N f = F_N * f$ for every integrable $f$ on the circle.
@@ -48,7 +48,7 @@ The Dirichlet kernel $D_N$ (thin) and the Fejér kernel $F_N$ (thick) for (a) $N
 
 ## The theorem
 
-::: theorem thm:fejr-fejer (Fejér's theorem)
+::: theorem thm:fejr-fejer (Fejér's theorem) {lean="none: Mathlib has no Fejér kernel and no Cesàro means of Fourier series"}
 Let $f$ be integrable on the circle.
 
 1. If $f$ is continuous, then $\sigma_N f \to f$ uniformly on the circle.
@@ -80,7 +80,7 @@ N7 Section 5.2 proved part 1 by the Banach-Steinhaus theorem. The maps $\sigma_N
 
 By part 4 of @prop:fejr-fejer-formula, $F_N$ is at most $N + 1$ and decays like $t^{-2}$, the shape of the kernels in N6. Extend $f$ from $[-\pi, \pi)$ to a periodic function on $\mathbb{R}$, which is locally integrable; a point $\theta$ is a Lebesgue point of $f$ if it is one of this extension in the sense of @def:ldiff-lebesgue-point.
 
-::: corollary cor:fejr-lebesgue-points (Convergence at Lebesgue points)
+::: corollary cor:fejr-lebesgue-points (Convergence at Lebesgue points) {lean="none: Mathlib has Lebesgue points but no Fejér means of Fourier series"}
 Let $f \in L^1(\mathbb{T})$. At every Lebesgue point $\theta$ of $f$, $\sigma_N f(\theta) \to f(\theta)$. So $\sigma_N f \to f$ almost everywhere.
 :::
 

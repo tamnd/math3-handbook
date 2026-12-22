@@ -67,7 +67,7 @@ Take @lem:eks-covering in dimension $1$, with $[0, 1]$ in the place of $Q_1$, an
 ::: exercise exr:eks-liouville {level=2}
 Let $u \in W^{2,n}_{\mathrm{loc}}(\mathbb{R}^n)$ satisfy $A : D^2 u = 0$ almost everywhere in $\mathbb{R}^n$. Let $\gamma$ be the exponent of @thm:eks-holder.
 
-1. Show: if $|u(x)| \le K (1 + |x|)^\beta$ for a $\beta < \gamma$, then $u$ is constant.
+1. Show: if $|u(x)| \le K (1 + |x|)^\beta$ for a $\beta$ with $0 \le \beta < \gamma$, then $u$ is constant.
 2. Show: if $u$ is bounded from below, then $u$ is constant.
 :::
 

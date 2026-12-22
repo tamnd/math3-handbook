@@ -6,7 +6,7 @@ title: The weak bound
 
 Fix $i$ and $j$. Let $T$ be the map that takes $f$ to $\partial_{ij} u$, where $-\Delta u = f$. The Fourier transform makes this precise. By @prop:fpde-laplacian-multiplier the equation is $4\pi^2 |\xi|^2 \hat u = \hat f$, and $\partial_{ij} u$ has the transform $-4\pi^2 \xi_i \xi_j \hat u$. So let $T$ be the operator on $L^2(\mathbb{R}^n)$ with the [[fourier-multiplier|multiplier]]
 $$ m(\xi) = -\frac{\xi_i \xi_j}{|\xi|^2} , \qquad \widehat{Tf} = m \hat f . $$ {#eq:ecz-multiplier}
-In space the same operator is an integral with the kernel $K = \partial_{ij} \Phi$. For $x \ne 0$
+In space, at points away from the support of $f$, the same operator is an integral with the kernel $K = \partial_{ij} \Phi$. For $x \ne 0$
 $$ K(x) = \frac{1}{n \omega_n} \Big( \frac{n x_i x_j}{|x|^{n+2}} - \frac{\delta_{ij}}{|x|^n} \Big) , \qquad |\nabla K(x)| \le \frac{C}{|x|^{n+1}} , $$ {#eq:ecz-kernel}
 where $\omega_n = |B_1|$. The kernel has the size $|x|^{-n}$ and is not integrable, neither at $0$ nor at infinity. Its signs balance on each sphere, as @fig:ecz-kernel shows.
 
@@ -17,7 +17,7 @@ The kernel $\partial_{12} \Phi = \frac{xy}{\pi r^4}$ in the plane, positive in t
 ::: proposition prop:ecz-operator (The operator on $L^2$)
 1. $\lVert Tf \rVert_2 \le \lVert f \rVert_2$ and $\int (Tf) g \, dx = \int f \, (Tg) \, dx$ for real $f, g \in L^2(\mathbb{R}^n)$, and $Tf$ is real.
 2. $\partial_{ij} u = -T(\Delta u)$ for $u \in C_c^\infty(\mathbb{R}^n)$. If $f$ is of class $C^1$ with compact support and $u$ is its Newtonian potential, then $Tf = \partial_{ij} u$.
-3. Let $f \in L^2(\mathbb{R}^n)$ be $0$ on an open set $V$. Then for almost every $x \in V$
+3. Let $f \in L^2(\mathbb{R}^n)$ be $0$ on an open set $W$. Then for almost every $x \in W$
 $$ Tf(x) = \int_{\mathbb{R}^n} K(x - y) \, f(y) \, dy . $$ {#eq:ecz-off-support}
 :::
 
@@ -28,12 +28,12 @@ $$ Tf(x) = \int_{\mathbb{R}^n} K(x - y) \, f(y) \, dy . $$ {#eq:ecz-off-support}
 $$ \int V \, \Delta \varphi \, dx = \int \Delta u \, \partial_{ij} \varphi \, dx = -\int f \, \partial_{ij} \varphi \, dx = \int (Tf) \, \Delta \varphi \, dx . $$
 The last step is Plancherel's theorem: $m \hat f$ times $-4\pi^2|\xi|^2 \, \overline{\hat\varphi}$ is $\hat f$ times $4\pi^2 \xi_i \xi_j \, \overline{\hat\varphi}$. So $h = V - Tf$ is in $L^2$ and is harmonic by Weyl's lemma (@thm:plp-weyl). By the mean value property and Hölder's inequality $|h(x)| \le |B_r|^{-1/2} \lVert h \rVert_2$ for every $r$. Hence $h = 0$.
 
-*Part 3.* It is enough to treat a ball $B_\rho(x_0)$ with $B_{3\rho}(x_0) \subset V$. Let $f_k$ be of class $C^1$ with compact support, $f_k = 0$ on $B_{2\rho}(x_0)$ and $f_k \to f$ in $L^2$. For $f_k$ the formula holds by Part 2, with the derivatives under the integral. Since $K$ is in $L^2$ outside $B_\rho$, the integrals converge uniformly on $B_\rho(x_0)$. The left sides converge in $L^2$.
+*Part 3.* It is enough to treat a ball $B_\rho(x_0)$ with $B_{3\rho}(x_0) \subset W$. Let $f_k$ be of class $C^1$ with compact support, $f_k = 0$ on $B_{2\rho}(x_0)$ and $f_k \to f$ in $L^2$. For $f_k$ the formula holds by Part 2, with the derivatives under the integral. Since $K$ is in $L^2$ outside $B_\rho$, the integrals converge uniformly on $B_\rho(x_0)$. The left sides converge in $L^2$.
 :::
 
 ## A function with mean zero
 
-Let $b$ be a function on a cube $Q$ with the center $y_Q$ and the side $s$, and let $\int_Q b \, dx = 0$. Far from $Q$ the integral $Tb(x)$ sums $b$ against $K(x - y)$, which is nearly constant for $y \in Q$. A constant gives nothing. So only the change of $K$ counts, and it is smaller than $K$ by the factor $\frac{s}{|x|}$ (@fig:ecz-cancellation). This is enough to make $Tb$ integrable at infinity.
+Let $b$ be a function on a cube $Q$ with the center $y_Q$ and the side $s$, and let $\int_Q b \, dx = 0$. Far from $Q$ the integral $Tb(x)$ sums $b$ against $K(x - y)$, which is nearly constant for $y \in Q$. A constant gives nothing. So only the change of $K$ counts, and it is smaller than $K$ by the factor $\frac{s}{|x - y_Q|}$ (@fig:ecz-cancellation). This is enough to make $Tb$ integrable at infinity.
 
 ::: lemma lem:ecz-cancellation (Decay by cancellation)
 Let $b \in L^2(\mathbb{R}^n)$ be $0$ outside the cube $Q$ with center $y_Q$ and side $s$, and let $\int b \, dx = 0$. Let $B$ be the ball around $y_Q$ with the radius $s\sqrt n$. Then

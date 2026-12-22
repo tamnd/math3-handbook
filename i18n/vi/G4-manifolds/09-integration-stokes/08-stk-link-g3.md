@@ -1,7 +1,7 @@
 ---
 title: Gauss-Bonnet qua Stokes
 source: content/G4-manifolds/09-integration-stokes/08-stk-link-g3.md
-source_hash: "4ba9d9a2"
+source_hash: "d1688a3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,4 +28,4 @@ Dạng $\theta$ phụ thuộc vào khung, nhưng $d\theta = -K \, dA$ thì khôn
 $$ \int_S K \, dA = 2\pi \chi(S) . $$
 Nếu $S$ có một trường vectơ $X$ không có không điểm, thì khung $\mathbf{e}_1 = X / |X|$ xác định trên toàn bộ $S$, và $\theta$ cũng vậy. Khi đó $K \, dA = -d\theta$ là khớp, và @prop:stk-exact-zero cho $\chi(S) = 0$. Với mặt cầu, $\chi(S^2) = 2$, nên mọi trường vectơ trên $S^2$ đều có một không điểm, và $K \, dA$ là dạng diện tích, dạng này không khớp. Với xuyến, $\chi = 0$, và trường $\partial_u$ của bản đồ góc không có không điểm.
 
-Hai phép nhúng của $S$ vào $\mathbb{R}^3$, hoặc hai mêtric trên $S$, cho hai dạng $K \, dA$ có cùng tích phân $2\pi\chi(S)$. Chương 10 chứng tỏ rằng trên một mặt compact liên thông đã định hướng, hai $2$-dạng đóng có cùng tích phân sai khác nhau một dạng khớp. Vậy lớp của $K \, dA$ modulo các dạng khớp chỉ phụ thuộc vào tôpô của $S$, một trường hợp đầu tiên của đối đồng điều de Rham của Chương 10. Định lý của Gauss, Bonnet và Chern trong G8 mở rộng điều này cho các số chiều chẵn.
+Hai phép nhúng của $S$ vào $\mathbb{R}^3$, hoặc hai mêtric trên $S$, cho hai dạng $K \, dA$ có cùng tích phân $2\pi\chi(S)$. Chương 10 chứng tỏ rằng trên một mặt compact liên thông đã định hướng, hai $2$-dạng đóng có cùng tích phân sai khác nhau một dạng khớp. Vậy lớp của $K \, dA$ modulo các dạng khớp chỉ phụ thuộc vào tôpô của $S$, một trường hợp đầu tiên của đối đồng điều de Rham của Chương 10. G8 chứng minh định lý toàn cục cho mỗi mêtric trên một mặt compact, không cần phép nhúng vào $\mathbb{R}^3$. Định lý của Gauss, Bonnet và Chern, trong G11, mở rộng nó cho các số chiều chẵn.

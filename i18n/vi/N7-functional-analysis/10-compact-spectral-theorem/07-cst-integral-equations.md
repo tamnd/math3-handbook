@@ -1,7 +1,7 @@
 ---
 title: "Phương trình tích phân và định luật Weyl"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/07-cst-integral-equations.md
-source_hash: "7622ad06"
+source_hash: "1d2c8325"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chương 9 đã giải $f - \lambda T f = g$ với $T$ compact bằng định l�
 
 ## Định lý Hilbert-Schmidt
 
-::: theorem thm:cst-hilbert-schmidt-solution (Định lý Hilbert-Schmidt)
+::: theorem thm:cst-hilbert-schmidt-solution (Định lý Hilbert-Schmidt) {lean="none: Mathlib has no integral operators with a kernel on L2 and no uniform expansion of their values in eigenfunctions"}
 Cho $k$ liên tục trên $[a, b]^2$ với $k(y, x) = \overline{k(x, y)}$, cho $T = T_k$ trên $L^2[a, b]$, và cho $\mu_n$ và $e_n$ như trong @thm:cst-spectral, với $e_n$ liên tục.
 
 1. Với mỗi $f \in L^2[a, b]$, chuỗi $T f = \sum_n \mu_n \langle e_n, f \rangle e_n$ hội tụ tuyệt đối và đều trên $[a, b]$.

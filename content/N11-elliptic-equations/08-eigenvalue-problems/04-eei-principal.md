@@ -9,7 +9,7 @@ A drop of ink sits in a channel, and the water flows to the right with the speed
 ::: example ex:eei-drift (Drift on an interval)
 Let $Lu = -u'' + bu'$ on $(0, 1)$ with a constant $b$. Put $u = e^{bx/2} v$. Then $Lu = e^{bx/2} \big( -v'' + \frac{b^2}{4} v \big)$. So $Lu = \lambda u$ with $u(0) = u(1) = 0$ means $-v'' = \big( \lambda - \frac{b^2}4 \big) v$, and
 $$ \lambda_k = k^2 \pi^2 + \frac{b^2}{4} , \qquad u_k = e^{bx/2} \sin k \pi x . $$ {#eq:eei-drift}
-For $b = 4$ the first one is $\pi^2 + 4 = 13.8696$ with $u_1 = e^{2x} \sin \pi x > 0$. The drift pushes the ink against a wall, so it disappears faster.
+For $b = 4$ the first one is $\pi^2 + 4 = 13.8696$ with $u_1 = e^{2x} \sin \pi x > 0$. The drift pushes the ink against a wall, so it disappears faster (@fig:eei-principal).
 :::
 
 ::: figure fig:eei-principal {fig=n11-eei-principal width=0.8}
@@ -21,7 +21,7 @@ In one dimension a change of the unknown function removes the drift. In the plan
 ::: example ex:eei-rotation (Stirring)
 Let $U$ be the unit disc and $Lu = -\Delta u + \beta \, \partial_\theta u$, where $\partial_\theta = x \partial_y - y \partial_x$ is the derivative along circles. The functions $u = J_m(j_{m,k} r) \, e^{\pm i m \theta}$ of @thm:psv-disc satisfy $-\Delta u = j_{m,k}^2 u$ and $\partial_\theta u = \pm i m u$. So the eigenvalues are
 $$ \lambda = j_{m,k}^2 \pm i \beta m , \qquad m \ge 0 , \ k \ge 1 . $$ {#eq:eei-rotation}
-For $\beta \ne 0$ only those with $m = 0$ are real. The smallest real part belongs to $j_{0,1}^2 = 5.783$. This number is real, its eigenfunction $J_0(j_{0,1} r)$ is positive, and it does not depend on $\beta$.
+For $\beta \ne 0$ only those with $m = 0$ are real. The smallest real part belongs to $j_{0,1}^2 = 5.783$. This number is real, its eigenfunction $J_0(j_{0,1} r)$ is positive, and it does not depend on $\beta$ (@fig:eei-complex).
 :::
 
 ::: figure fig:eei-complex {fig=n11-eei-complex width=0.95}
@@ -60,7 +60,7 @@ Let $U$ and $L$ be as above.
 The number $\lambda_1 = \lambda_1(L)$ is the **principal eigenvalue** of $L$, and $\varphi_1$ is a *principal eigenfunction*. The plan of the proof: the inverse of $L$, after a shift, maps positive functions to strictly positive ones. We look for a fixed point of the inverse in the set of positive functions, and Schauder's theorem gives it. The other parts compare functions with $\varphi_1$.
 
 ::: proof
-*Part 1.* Let $K \ge 0$ with $c + K \ge 0$. The functions $\varphi$ do not change if $L$ is replaced by $L + K$, and $\lambda$ becomes $\lambda + K$. So let $c \ge 0$.
+*Part 1.* Let $K \ge 0$ with $c + K \ge 0$. The eigenfunctions do not change if $L$ is replaced by $L + K$, and $\lambda$ becomes $\lambda + K$. So let $c \ge 0$.
 
 Let $X$ be the space of the functions of class $C^1$ on $\bar U$ that are $0$ on $\partial U$, with the norm of $C^1(\bar U)$. A bounded set of $X$ is bounded in $C^{0,\gamma}(\bar U)$. For $f \in X$ let $Gf \in C^{2,\gamma}(\bar U)$ be the solution of $L(Gf) = f$ in $U$, $Gf = 0$ on $\partial U$ (@thm:esc-solvability). By @eq:esc-solvability $G$ maps bounded sets of $X$ to bounded sets of $C^{2,\gamma}(\bar U)$. By @prop:esc-compact these have compact closure in $X$. So $G \colon X \to X$ is linear and compact. If $f \ge 0$ and $f \ne 0$, then $Gf$ is strictly positive: it is $\ge 0$ by @prop:emx-bound for $-Gf$, and it is not $0$. So $f \le g$ gives $Gf \le Gg$.
 
@@ -74,7 +74,7 @@ maps $P_R$ into itself. It is continuous, and its range has compact closure, bec
 
 *The limit.* Let $v_R = u_R / R$ and $\mu_R = 2M t_R$. Then $\lVert v_R \rVert = 1$, $v_R \ge 0$ and
 $$ v_R = \mu_R \, G\Big( v_R + \frac wR \Big) , \qquad 0 < \mu_R < 2M . $$ {#eq:eei-fixed}
-Let $R \to \infty$. For a sequence of values $R$ the numbers $\mu_R$ converge to some $\mu_0$, and the functions $G(v_R + \frac wR)$ converge in $X$, because $G$ is compact. So $v_R$ converges in $X$ to a function $v \ge 0$ with $\lVert v \rVert = 1$ and $v = \mu_0 Gv$. Since $v \ne 0$, we have $\mu_0 > 0$. So $Lv = \mu_0 v$, and $v$ is strictly positive. Take $\varphi_1 = v$ and $\lambda_1 = \mu_0$, which is $\mu_0 - K$ for the operator before the shift.
+Let $R \to \infty$. For a sequence of values $R$ the numbers $\mu_R$ converge to some $\mu_0$, and the functions $G(v_R + \frac wR)$ converge in $X$, because $G$ is compact. So $v_R$ converges in $X$ to a function $v \ge 0$ with $\lVert v \rVert = 1$ and $v = \mu_0 Gv$. Since $v \ne 0$, we have $\mu_0 > 0$. So $Lv = \mu_0 v$, and $v$ is strictly positive. Take $\varphi_1 = v$ and $\lambda_1 = \mu_0$. For the operator before the shift the eigenvalue is $\mu_0 - K$.
 
 *Part 2.* Let $u$ be a real eigenfunction for $\lambda_1$. After a change of sign $u > 0$ at some point. Let $t$ be the smallest number with $t \varphi_1 \ge u$. It exists by @lem:eei-order, and $t > 0$. The function $z = t \varphi_1 - u \ge 0$ satisfies $(L - \lambda_1) z = 0$. If $z \ne 0$, it is strictly positive, so $z \ge \delta \varphi_1$ for some $\delta > 0$ by the lemma, and $t$ could be smaller. So $u = t \varphi_1$. For complex $u$ take the real and the imaginary part.
 
@@ -148,7 +148,7 @@ The true value is $5.783$. The function was not a guess: $-\Delta w$ is $16$ tim
 ::: check chk:eei-principal
 1. In @ex:eei-drift find $\lambda_1$ for $b = -4$. Why is it the same as for $b = 4$?
 2. Where does the proof of part 1 use that $M$ is finite?
-3. Let $c$ be a constant that we add to $L$. How do $\lambda_1$ and $\varphi_1$ change?
+3. We add a constant $\beta$ to $L$. How do $\lambda_1$ and $\varphi_1$ change?
 4. Let $\lambda_1(L) > 0$. Show that $Lu = f$ with $u = 0$ on $\partial U$ has exactly one solution for each $f \in C^{0,\gamma}(\bar U)$, and that $f \ge 0$ gives $u \ge 0$.
 5. Does @cor:eei-min-max stay true if $w$ may change its sign and the infimum runs over the points with $w \ne 0$?
 :::

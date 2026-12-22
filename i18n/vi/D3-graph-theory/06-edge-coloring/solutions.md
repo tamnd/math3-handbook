@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D3-graph-theory/06-edge-coloring/solutions.md
-source_hash: "d697ba46"
+source_hash: "000546d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Cho $M$ là một lớp màu. Các đỉnh của $C$ được phủ bởi các c
 :::
 
 ::: solution exr:ecol-petersen-line
-$L(P)$ có 15 đỉnh. Mỗi cạnh $uv$ có $d(u) + d(v) - 2 = 4$ đỉnh kề, nên $L(P)$ là 4-chính quy với 30 cạnh. Đồ thị Petersen không có tam giác, nên theo @exr:ecol-line-k4 các clique của nó trong $L(P)$ nằm tại một đỉnh, và $\omega(L(P)) = 3$. Theo @thm:ecol-line-chromatic và @thm:ecol-petersen-class-two, $\chi(L(P)) = 4$. Chương trình cho cùng kết quả: `LineGraph` cho 15 đỉnh và 30 cạnh, và `Colorable` trên $P$ cho false với ba màu và true với bốn màu.
+$L(P)$ có 15 đỉnh. Mỗi cạnh $uv$ có $d(u) + d(v) - 2 = 4$ đỉnh kề, nên $L(P)$ là 4-chính quy với 30 cạnh. Đồ thị Petersen không có tam giác, nên theo @exr:ecol-line-k4 các clique của nó trong $L(P)$ nằm tại một đỉnh, và $\omega(L(P)) = 3$. Theo @thm:ecol-line-chromatic và @thm:ecol-petersen-class-two, $\chi(L(P)) = 4$. Chương trình cho cùng kết quả: `LineGraph` cho 15 đỉnh và 30 cạnh. Hàm `Colorable` tìm một phép tô màu cạnh, và trên $P$ nó cho false với ba màu và true với bốn màu.
 :::
 
 ::: solution exr:ecol-hamiltonian-tait

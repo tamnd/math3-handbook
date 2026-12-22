@@ -33,12 +33,12 @@ $$ h_{j+1} = u(z_{j+1}) > \nu h_j , \qquad |z_{j+1} - z_j|_\infty \le 2 \sqrt n 
 The numbers $r_j$ are at most a geometric sequence, whose factor $\nu^{-\varepsilon/n}$ is universal. So if $M_0$ is large enough, $2 \sqrt n \sum_j r_j \le \frac18$. Then all $z_j$ are in $Q_{3/4}$, and $u(z_j) \to \infty$. But $u$ is continuous on the compact set $Q_{3/4}$. So there is no such $z_0$, and the claim is proved.
 
 *A cube of any size.* Let $Q_{4 \sqrt n \, r}(x) \subset U$ and $u \ge 0$ there. For $N = \min_{Q_{3r}(x)} u + r \lVert f \rVert_{L^n(Q_{4 \sqrt n \, r}(x))} > 0$ the claim for $\frac{1}{N'} u(x + ry)$ with $N' = (1 + \frac{1}{\varepsilon_0}) N$ gives
-$$ \max_{Q_{r/2}(x)} u \le C_4 \, \Big( \min_{Q_{3r}(x)} u + r \, \lVert f \rVert_{L^n(Q_{4 \sqrt n \, r}(x))} \Big) . $$ {#eq:eks-harnack-cube}
+$$ \max_{Q_{r/2}(x)} u \le C_H \, \Big( \min_{Q_{3r}(x)} u + r \, \lVert f \rVert_{L^n(Q_{4 \sqrt n \, r}(x))} \Big) . $$ {#eq:eks-harnack-cube}
 For $N = 0$ use small numbers $N > 0$, as in the last proof.
 
-*From cubes to balls.* Let $r = \frac{R}{4n}$ and $x \in B_R(x_0)$. The points of $Q_{4 \sqrt n \, r}(x)$ have a distance of at most $2 \sqrt n \, r \cdot \sqrt n = \frac R2$ from $x$, so this cube is in $B_{2R}(x_0)$. For $y \in B_R(x_0)$ cut the segment from $x$ to $y$ by points $x = z_0, z_1, \dots, z_{8n} = y$ into $8n$ equal parts. Each has a length of at most $\frac{2R}{8n} = r$, so $z_{i+1} \in Q_{3r}(z_i)$, and by @eq:eks-harnack-cube $u(z_i) \le C_4 (u(z_{i+1}) + r F)$ with $F = \lVert f \rVert_{L^n(B_{2R}(x_0))}$. After $8n$ steps
-$$ u(x) \le C_4^{8n} \, u(y) + 8n \, C_4^{8n} \, r F , $$
-where we took $C_4 \ge 1$. This is @eq:eks-harnack.
+*From cubes to balls.* Let $r = \frac{R}{4n}$ and $x \in B_R(x_0)$. The points of $Q_{4 \sqrt n \, r}(x)$ have a distance of at most $2 \sqrt n \, r \cdot \sqrt n = \frac R2$ from $x$, so this cube is in $B_{2R}(x_0)$. For $y \in B_R(x_0)$ cut the segment from $x$ to $y$ by points $x = z_0, z_1, \dots, z_{8n} = y$ into $8n$ equal parts. Each has a length of at most $\frac{2R}{8n} = r$, so $z_{i+1} \in Q_{3r}(z_i)$, and by @eq:eks-harnack-cube $u(z_i) \le C_H (u(z_{i+1}) + r F)$ with $F = \lVert f \rVert_{L^n(B_{2R}(x_0))}$. After $8n$ steps
+$$ u(x) \le C_H^{8n} \, u(y) + 8n \, C_H^{8n} \, r F , $$
+where we took $C_H \ge 1$. This is @eq:eks-harnack.
 :::
 
 The step from $h$ to $\nu h$ is a duel between two estimates. The set where $u$ is large is small, because $u$ is somewhere at most $1$. The set where $u$ is not large is small, because $u$ is $h$ at $z$ and at most $\nu h$ around it. A cube is not the union of two sets that are each at most a third of it.

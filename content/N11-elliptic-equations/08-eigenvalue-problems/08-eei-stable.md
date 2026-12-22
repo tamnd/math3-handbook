@@ -36,7 +36,7 @@ For $n \ge 3$ the function $v = |x|^{-(n-2)/2}$ satisfies $-\Delta v = \frac{(n-
 $$ \int |\nabla \xi|^2 \, dx \ge \frac{(n-2)^2}{4} \int \frac{\xi^2}{|x|^2} \, dx \qquad \text{for all } \xi \in C_c^\infty(\mathbb{R}^n \setminus \{0\}) . $$ {#eq:eei-hardy}
 This is Hardy's inequality. The constant is the best one: for $\xi = |x|^{-(n-2)/2} \, \psi(\log |x|)$ the quotient of the two integrals is $\frac{(n-2)^2}{4} + \int \psi'^2 / \int \psi^2$, and the last fraction is as small as we like.
 
-Now let $u = -2 \log |x|$. It satisfies $-\Delta u = \frac{2(n-2)}{|x|^2} = f(u)$ with $f(s) = 2(n-2) e^s$, and $f'(u) = f(u)$. So $u$ is stable exactly if $2(n-2) \le \frac{(n-2)^2}{4}$, which means $n \ge 10$. An unbounded function can be stable, but only in high dimensions.
+Now let $u = -2 \log |x|$. It satisfies $-\Delta u = \frac{2(n-2)}{|x|^2} = f(u)$ with $f(s) = 2(n-2) e^s$, and $f'(u) = f(u)$. So $u$ is stable exactly if $2(n-2) \le \frac{(n-2)^2}{4}$, which means $n \ge 10$. This unbounded solution is stable, but only in high dimensions.
 :::
 
 This example is a limit for what can be true. Let $U$ be bounded with a smooth boundary, and let $f \ge 0$ be increasing and convex with $f(s)/s \to \infty$. Cabré, Figalli, Ros-Oton and Serra proved in 2020 that stable solutions of class $C^2$ on $\bar U$ with $u = 0$ on $\partial U$ have a bound that depends only on $U$ and $f$, if $n \le 9$ [@cabre2020]. We do not prove this.
@@ -62,6 +62,8 @@ Let $\eta$ be a Lipschitz function with $\eta = 1$ on $B_R$, $\eta = 0$ outside 
 $$ I = \int \eta^2 \varphi^2 |\nabla \sigma|^2 \, dx = -2 \int \eta \, \varphi^2 \sigma \, \nabla \eta \cdot \nabla \sigma \, dx \le 2 \Big( \int_{B_{2R} \setminus B_R} \eta^2 \varphi^2 |\nabla \sigma|^2 \, dx \Big)^{1/2} \Big( \int \varphi^2 \sigma^2 |\nabla \eta|^2 \, dx \Big)^{1/2} . $$
 By @eq:eei-growth the last factor is at most $2 \sqrt C$. The other factor is at most $I^{1/2}$, so $I \le 16 C$ for all $R$. Hence $\int_{\mathbb{R}^n} \varphi^2 |\nabla \sigma|^2 \, dx$ is finite. Then its part over $B_{2R} \setminus B_R$ goes to $0$ for $R \to \infty$, and the inequality gives $I \to 0$. So $\nabla \sigma = 0$.
 :::
+
+In the plane this decides the whole question. All bounded solutions that increase in one direction have the profile of @fig:eei-profile.
 
 ::: theorem thm:eei-de-giorgi-plane (De Giorgi's conjecture in the plane)
 Let $u$ be a bounded solution of $-\Delta u = u - u^3$ in $\mathbb{R}^2$ of class $C^2$ with $\partial_y u > 0$. Then there are a unit vector $e$ with $e_2 > 0$ and a number $s_0$ with

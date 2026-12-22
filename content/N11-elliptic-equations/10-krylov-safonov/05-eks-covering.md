@@ -13,7 +13,7 @@ Let $E \subset G \subset Q_1$ be measurable, $0 < \delta < 1$ and $|E| \le \delt
 :::
 
 ::: proof
-Take the stopping cubes of @lem:ecz-stopping-cubes for the function $\mathbf{1}_E$ on $Q_1$ and the height $\delta \ge |E|$. These are dyadic cubes $Q_1', Q_2', \dots$ without common interior points. In each of them $|E \cap Q_k'| > \delta \, |Q_k'|$, and $\mathbf{1}_E \le \delta < 1$ almost everywhere outside of them. So almost all points of $E$ are in one of these cubes. None of them is $Q_1$, because $|E| \le \delta$. So each has a predecessor $P_k$. By hypothesis $P_k \subset G$. The cube $P_k$ was cut, so the mean of $\mathbf{1}_E$ on it was not above $\delta$: $|E \cap P_k| \le \delta \, |P_k|$.
+Take the stopping cubes of @lem:ecz-stopping-cubes for the function $\mathbf{1}_E$ on $Q_1$ and the height $\delta \ge |E|$. By the construction in its proof these are dyadic cubes $Q_1', Q_2', \dots$ without common interior points, and each was cut from a cube with a mean of at most $\delta$. In each of them $|E \cap Q_k'| > \delta \, |Q_k'|$, and $\mathbf{1}_E \le \delta < 1$ almost everywhere outside of them. So almost all points of $E$ are in one of these cubes. None of them is $Q_1$, because $|E| \le \delta$. So each has a predecessor $P_k$. By hypothesis $P_k \subset G$. The cube $P_k$ was cut, so the mean of $\mathbf{1}_E$ on it was not above $\delta$: $|E \cap P_k| \le \delta \, |P_k|$.
 
 Two of the $P_k$ can be equal, or one can lie in another. Keep only those that lie in no larger one, each of them once. They have no common interior points, and they still cover almost all of $E$. So
 $$ |E| \le \sum_P |E \cap P| \le \delta \sum_P |P| \le \delta \, |G| . $$
@@ -62,7 +62,7 @@ The name comes from the following form. Harnack's inequality bounds $\sup u$ by 
 $$ \frac{1}{|Q_R|} \int_{Q_R(x_0)} u^q \, dx \le N^q + C \int_N^\infty q \, t^{q-1} \Big( \frac Nt \Big)^{2q} dt = (1 + C) \, N^q . $$ {#eq:eks-mean}
 
 ::: example ex:eks-tiny (The size of the constants)
-Let $n = 2$ and $a_0 = a_1 = 1$. Then $\alpha = 2$, $K = 20.57$ and $M = 985$. At $0$ we have $-\Delta \varphi = 63195$, and this is $C_\varphi$. With $C_3 = \frac{4 \sqrt2}{2 \sqrt\pi} = 1.596$ the proof gives $\mu = (2 \cdot 1.596 \cdot 63195)^{-2} = 2.46 \cdot 10^{-11}$ and $\varepsilon = 3.6 \cdot 10^{-12}$. For $-\Delta$ and $f = 0$ a chain of mean values gives $\varepsilon = 1$. So the proof shows that $\varepsilon$ is positive, and nothing more.
+Let $n = 2$ and $a_0 = a_1 = 1$. Then $\alpha = 2$, $K = 20.57$ and $M = 985$. At $0$ we have $-\Delta \varphi = 63195$, and this is $C_\varphi$. With $C_* = \frac{4 \sqrt2}{2 \sqrt\pi} = 1.596$ the proof gives $\mu = (2 \cdot 1.596 \cdot 63195)^{-2} = 2.46 \cdot 10^{-11}$ and $\varepsilon = 3.6 \cdot 10^{-12}$. For $-\Delta$ and $f = 0$ a chain of mean values gives $\varepsilon = 1$. So the proof shows that $\varepsilon$ is positive, and nothing more.
 :::
 
 ::: example ex:eks-decay (The exponent must be small)

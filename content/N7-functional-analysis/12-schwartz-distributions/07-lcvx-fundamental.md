@@ -18,7 +18,7 @@ Let $\Delta = \partial_1^2 + \dots + \partial_n^2$. For a radial function $e(r)$
 Left: level curves of $E_2(x) = \frac{1}{2 \pi} \log |x|$ in the plane, circles about $0$. Right: $E_2$ and $E_3(x) = -\frac{1}{4 \pi |x|}$ along a line through $0$, for $|x| \le 2$. Both tend to $-\infty$ at $0$, $E_3$ faster.
 :::
 
-::: theorem thm:lcvx-fundamental-laplace (Fundamental solutions of the Laplacian)
+::: theorem thm:lcvx-fundamental-laplace (Fundamental solutions of the Laplacian) {lean="none: Mathlib has no Green formula for the region outside a ball"}
 1. On $\mathbb{R}^2$, $E_2(x) = \frac{1}{2 \pi} \log |x|$ satisfies $\Delta E_2 = \delta$.
 2. On $\mathbb{R}^3$, $E_3(x) = - \frac{1}{4 \pi |x|}$ satisfies $\Delta E_3 = \delta$.
 :::
@@ -45,7 +45,7 @@ For $u \in \mathcal{D}'(\mathbb{R}^n)$ and $f \in C_c^\infty(\mathbb{R}^n)$, the
 $$ (u * f)(x) = \langle u , f(x - \cdot) \rangle , $$
 where $f(x - \cdot)$ is the test function $y \mapsto f(x - y)$. For $u = u_g$ it is the convolution $g * f$ of N6, and $\delta * f = f$.
 
-::: proposition prop:lcvx-solve (Solving Lu = f)
+::: proposition prop:lcvx-solve (Solving Lu = f) {lean="none: Mathlib has no convolution of a distribution and a test function"}
 Let $u \in \mathcal{D}'(\mathbb{R}^n)$ and $f \in C_c^\infty(\mathbb{R}^n)$.
 
 1. The function $u * f$ is smooth, and $\partial^\alpha (u * f) = u * \partial^\alpha f = (\partial^\alpha u) * f$.
@@ -64,7 +64,7 @@ solves $\Delta u = f$. Each other solution differs from it by a harmonic functio
 
 Do all operators with constant coefficients have a fundamental solution? Malgrange and Ehrenpreis answered yes, independently [@malgrange1956; @ehrenpreis1954].
 
-::: theorem thm:lcvx-malgrange-ehrenpreis (Malgrange-Ehrenpreis)
+::: theorem thm:lcvx-malgrange-ehrenpreis (Malgrange-Ehrenpreis) {lean="none: Mathlib has no theorem on fundamental solutions of operators with constant coefficients"}
 Each differential operator $L \ne 0$ with constant coefficients on $\mathbb{R}^n$ has a fundamental solution.
 :::
 

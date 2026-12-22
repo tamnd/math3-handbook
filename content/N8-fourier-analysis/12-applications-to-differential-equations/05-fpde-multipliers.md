@@ -34,7 +34,7 @@ Part 2 is the rule for derivatives (@prop:tdis-rules), and part 1 is the case $\
 
 To solve $u - \Delta u = f$ we divide by $1 + 4\pi^2 |\xi|^2$, which has no zero. An operator like $1 - \Delta$, whose multiplier is in absolute value at least a constant times $|\xi|^2$ for large $|\xi|$, is called *elliptic*. The next theorem gives $u$ two derivatives more than $f$.
 
-::: theorem thm:fpde-elliptic (Two derivatives gained)
+::: theorem thm:fpde-elliptic (Two derivatives gained) {lean="none: Mathlib has Bessel potentials and Sobolev spaces for the operator 1 minus (2 pi) to the power -2 times the Laplacian, but not the solution of u minus the Laplacian of u equal to f with these bounds"}
 Let $f \in \mathcal{S}'(\mathbb{R}^n)$. There is exactly one $u \in \mathcal{S}'(\mathbb{R}^n)$ with $u - \Delta u = f$. It is given by $\hat u = \frac{\hat f}{1 + 4\pi^2 |\xi|^2}$. If $f \in H^s(\mathbb{R}^n)$ for some $s \in \mathbb{R}$, then $u \in H^{s + 2}(\mathbb{R}^n)$ and
 $$ \lVert u \rVert_{H^{s + 2}} \le \lVert f \rVert_{H^s} \le 4\pi^2 \lVert u \rVert_{H^{s + 2}} . $$ {#eq:fpde-elliptic}
 If $f \in \mathcal{S}(\mathbb{R}^n)$, then $u \in \mathcal{S}(\mathbb{R}^n)$.

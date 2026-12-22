@@ -79,7 +79,7 @@ The function $u \in H_0^1(U)$ is a weak solution of $-\operatorname{div}(A \nabl
 
 The trick is to put $\lambda \rho u$ on the left side. The theorems of Chapter 4 do not ask for the sign of the last coefficient. If $A$ jumps, then $\nabla u$ can jump too, and Chapter 9 shows what remains: eigenfunctions are Hölder continuous for all bounded $A$.
 
-Is $\lambda_1$ simple? For $-\Delta$ in a connected set it is, by @prop:psv-first. The same is true for every operator of this section (@exr:eei-simple).
+Is $\lambda_1$ simple? For $-\Delta$ in a connected set it is, by @prop:psv-first. In a connected set the same is true for every operator of this section (@exr:eei-simple).
 
 ::: check chk:eei-symmetric
 1. Where does the proof of @thm:eei-spectrum use that $A$ is symmetric?
