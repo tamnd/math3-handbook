@@ -37,7 +37,7 @@ For 2, use the coordinates $(x, y)$ of $TM$ from the proof of @thm:rgeo-geodesic
 A set $U = \exp_p(B_r(0))$ is a normal ball of radius $r$ around $p$ if $\exp_p$ is a diffeomorphism from the open ball $B_r(0) \subset T_pM$ onto $U$, and $U$ is open. Part 1 gives a normal ball around each point. We need more: one radius that works for all points near $p$.
 
 ::: lemma lem:rgeo-uniformly-normal (Uniformly normal neighbourhoods)
-Each neighbourhood of $p \in M$ contains an open set $W$ with $p \in W$ for which some $\varepsilon > 0$ has this property: for each $q \in W$, the set $\exp_q(B_\varepsilon(0))$ is a normal ball of radius $\varepsilon$ around $q$, and it contains $W$.
+Each neighbourhood of $p \in M$ contains an open set $W$ with $p \in W$ that has the following property for some $\varepsilon > 0$. For each $q \in W$, the set $\exp_q(B_\varepsilon(0))$ is a normal ball of radius $\varepsilon$ around $q$, and it contains $W$.
 :::
 
 ::: proof
@@ -93,7 +93,7 @@ Let $p$ be a fixed point, $V = \{v \in T_pM : d\varphi_p v = v\}$, and let $U = 
 Hence the set of fixed points is, near each of its points $p$, an embedded submanifold with the tangent space $V$ at $p$. Its components are open in it, and the dimension is constant on each component. So each component $F$ is an embedded submanifold. It is closed in the set of all fixed points, which is closed in $M$. If $v \in T_pF = V$, then $\varphi \circ \gamma_v$ and $\gamma_v$ have the same start and are equal. So $\gamma_v$ consists of fixed points, and it stays in the component $F$ for all times in $I_v$.
 :::
 
-For example, a linear subspace of $\mathbb{R}^{n+1}$ of dimension $k + 1$ cuts $S^n$ in a totally geodesic $S^k$: it is the set of fixed points of the reflection that is $1$ on the subspace and $-1$ on its complement. The proof of @prop:rgeo-model-geodesics used the case $k = 1$. The curve @eq:rgeo-models is a component of such a set in $\mathbb{H}^n$ too.
+For example, a linear subspace of $\mathbb{R}^{n+1}$ of dimension $k + 1$ cuts $S^n$ in a totally geodesic $S^k$. This is the set of fixed points of the reflection that is $1$ on the subspace and $-1$ on its complement. The proof of @prop:rgeo-model-geodesics used the case $k = 1$. The curve @eq:rgeo-models is a component of such a set in $\mathbb{H}^n$ too.
 
 ::: check chk:rgeo-exp
 1. Where is the derivative of $\exp_p$ on $S^2$ not invertible, for $|v| \le \pi$?

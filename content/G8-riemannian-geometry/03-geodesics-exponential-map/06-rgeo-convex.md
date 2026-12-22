@@ -5,7 +5,7 @@ title: Convex balls
 A set in $\mathbb{R}^n$ is convex if it contains the segment between each two of its points. On a manifold there can be several geodesics between two points, so the definition has to say which one is meant.
 
 ::: definition def:rgeo-convex (Strongly convex set)
-A subset $U \subseteq M$ is a **strongly convex set in a Riemannian manifold** $M$ if for each two points $p, q \in U$ there is exactly one shortest geodesic $\gamma \colon [0, 1] \to M$ of $M$ from $p$ to $q$, and $\gamma$ lies in $U$. Shortest means that $L(\gamma) = d(p, q)$.
+A subset $U$ of a Riemannian manifold $M$ is a **strongly convex set** if the following holds for each two points $p, q \in U$. There is exactly one geodesic $\gamma \colon [0, 1] \to M$ from $p$ to $q$ with $L(\gamma) = d(p, q)$, and $\gamma$ lies in $U$.
 :::
 
 The geodesic must be the only one in all of $M$, not only in $U$. So the intersection of strongly convex sets is strongly convex or empty: the one geodesic lies in each of the sets.

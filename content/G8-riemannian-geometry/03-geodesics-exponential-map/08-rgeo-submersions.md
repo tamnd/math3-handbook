@@ -18,7 +18,7 @@ Hence $\bar{\alpha}$ is a shortest curve there. It has constant speed, so it is 
 The set of all $t \in I$ for which $\gamma'(t)$ is horizontal is closed in $I$. By the first part it is also open, and it contains $t_0$. So it is all of $I$. By the first part again, $\pi \circ \gamma$ is a geodesic near each $t \in I$.
 :::
 
-So the geodesics of $B$ come from the horizontal geodesics of $M$: start with a horizontal lift of the velocity and project. A geodesic of $M$ that is not horizontal can have an image that is not a geodesic. Under the Hopf map the great circles of $S^3$ go to points, to great circles and also to smaller circles.
+So the geodesics of $B$ come from the horizontal geodesics of $M$: start with a horizontal lift of the velocity and project. A geodesic of $M$ that is not horizontal can have an image that is not a geodesic. Under the Hopf map the great circles of $S^3$ go to points, to great circles and also to smaller circles. @fig:rgeo-horizontal shows a horizontal one.
 
 ::: example ex:rgeo-cpn (Geodesics of $\mathbb{CP}^n$)
 Let $\pi \colon S^{2n+1} \to \mathbb{CP}^n$ be the quotient by the unit complex numbers, $\pi(z) = [z]$, with the Fubini-Study metric of Section 1.4. The fibre through $z$ has the tangent vector $iz$. So a vector $w$ at $z$ is horizontal if the Hermitian product $\langle z, w \rangle_{\mathbb{C}}$ is $0$. By @prop:rgeo-horizontal the geodesics of unit speed are
@@ -27,7 +27,7 @@ We have $\gamma(t + \pi) = \gamma(t)$, since the point of the sphere only change
 
 For $n = 1$, $\mathbb{CP}^1$ is the sphere of radius $\frac12$, and its great circles have the length $2\pi \cdot \frac12 = \pi$.
 
-*The injectivity radius is $\frac{\pi}{2}$.* Suppose that $w$ and $w'$ are orthogonal to $z$, and $|w|, |w'| < \frac{\pi}{2}$, and that $\exp_{[z]}$ maps both to the same point $[\zeta]$. The number $\langle z, \zeta \rangle_{\mathbb{C}}$ is not $0$. So exactly one unit vector $\zeta$ on the line has $\langle z, \zeta \rangle_{\mathbb{C}} > 0$. It gives back $|w| = \arccos \langle z, \zeta \rangle_{\mathbb{C}}$ and the direction of $w$, which is the direction of $\zeta - \cos|w| \, z$. So $w = w'$. The inverse map is smooth, because $\zeta$ depends smoothly on the point and $\zeta \mapsto w$ is an inverse of $\exp_z$ on the sphere. For $|w| = \frac{\pi}{2}$, the vectors $w$ and $-w$ give the same point $[w]$.
+*The injectivity radius is $\frac{\pi}{2}$.* Suppose that $w$ and $w'$ are horizontal at $z$ with $|w|, |w'| < \frac{\pi}{2}$, and that $\exp_{[z]}$ maps both to the same point $[\zeta]$. The number $\langle z, \zeta \rangle_{\mathbb{C}}$ is not $0$. So exactly one unit vector $\zeta$ on the line has $\langle z, \zeta \rangle_{\mathbb{C}} > 0$. It gives back $|w| = \arccos \langle z, \zeta \rangle_{\mathbb{C}}$ and the direction of $w$, which is the direction of $\zeta - \cos|w| \, z$. So $w = w'$. The inverse map is smooth, because $\zeta$ depends smoothly on the point and $\zeta \mapsto w$ is an inverse of $\exp_z$ on the sphere. For $|w| = \frac{\pi}{2}$, the vectors $w$ and $-w$ give the same point $[w]$.
 :::
 
 ::: figure fig:rgeo-horizontal {fig=g8-rgeo-horizontal width=1.0}

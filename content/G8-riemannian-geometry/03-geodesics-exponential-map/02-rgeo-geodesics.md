@@ -38,7 +38,7 @@ Let $M$ be a Riemannian manifold.
 ::: proof
 A chart $U$ of $M$ gives the coordinates $(x, y)$ on $TU$, for the vector $y^k \partial_k$ at $x$. Define on $TU$
 $$ Z = y^k \frac{\partial}{\partial x^k} - \Gamma^k_{ij}(x) \, y^i y^j \frac{\partial}{\partial y^k} . $$ {#eq:rgeo-geodesic-field}
-A curve $(x(t), y(t))$ is an integral curve of $Z$ exactly if $\dot{x} = y$ and $\dot{y}^k = -\Gamma^k_{ij} y^i y^j$. So the integral curves of $Z$ are exactly the curves $\gamma'$ for the geodesics $\gamma$ in $U$. This description uses no chart. If two charts give the fields $Z$ and $\tilde{Z}$, then through each $v$ there is a geodesic $\gamma$ with $\gamma'(0) = v$, and both fields are equal to the velocity of the curve $\gamma'$ in $TM$ at $v$. So the fields agree, and $Z$ is a smooth field on all of $TM$.
+A curve $(x(t), y(t))$ is an integral curve of $Z$ exactly if $\dot{x} = y$ and $\dot{y}^k = -\Gamma^k_{ij} y^i y^j$. So the integral curves of $Z$ are exactly the curves $\gamma'$ for the geodesics $\gamma$ in $U$. This description uses no chart. Let two charts give the fields $Z$ and $\tilde{Z}$, and let $\gamma$ be a geodesic with $\gamma'(0) = v$. Both fields at $v$ are the velocity of the curve $\gamma'$ in $TM$. So the fields agree, and $Z$ is a smooth field on all of $TM$.
 
 By @thm:vff-fundamental-flows the field $Z$ has a flow on an open set of $\mathbb{R} \times TM$, and it is smooth there. The integral curve that starts at $v$ is defined on a largest open interval $I_v$. Its projection to $M$ is $\gamma_v$. This proves 1 and 2.
 
