@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.95pt" height="132.5pt" viewBox="0 0 289.95 132.5">
 <!-- figure a10-tdrf-dual from figs/A10/a10-tdrf-dual.py, function dual_complex; fig:tdrf-dual -->
-<metadata id="m3-figure">{"name": "a10-tdrf-dual", "source": "figs/A10/a10-tdrf-dual.py", "function": "dual_complex", "labels": ["fig:tdrf-dual"], "sha256": "ab9267317a27dba53268aa47e7f7c7e14aeb481ac18e35c1a073e2660682fea7", "alt": "Three columns for the degrees -1, 0 and 1, with a dashed vertical mirror line at 0. In the upper row the complex P has the terms Z in the degrees -1 and 0 and the map n. In the lower row the dual complex has the terms Z in the degrees 0 and 1 and the map -n. Thin gray lines join each term to its mirror image. The term Z in degree 0 above and the term Z in degree 1 below have a frame and the label Z/n."}</metadata>
+<metadata id="m3-figure">{"name": "a10-tdrf-dual", "source": "figs/A10/a10-tdrf-dual.py", "function": "dual_complex", "labels": ["fig:tdrf-dual"], "sha256": "28c065a78a20b96c97c5d054360c324f839cc16320f6fc00f48aaec5000fec91", "alt": "Three columns for the degrees -1, 0 and 1, with a dashed vertical mirror line at 0. In the upper row the complex P has the terms Z in the degrees -1 and 0 and the map n. In the lower row the dual complex has the terms Z in the degrees 0 and 1 and the map -n. Thin gray lines join each term to its mirror image. The term Z in degree 0 above and the term Z in degree 1 below have a frame and the label Z/n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -32,7 +32,9 @@
 </defs>
 <path fill="#efdfe5" stroke-width="0.797" stroke="#962c54" stroke-miterlimit="10" d="M 160.1 -57.37 L 182.44 -57.37 L 182.44 -35.04 L 160.1 -35.04 Z M 160.1 -57.37 " transform="matrix(0.996, 0, 0, -0.996, -16.963, -1.639)"/>
 <path fill="#efdfe5" stroke-width="0.797" stroke="#962c54" stroke-miterlimit="10" d="M 260.54 -115.03 L 282.87 -115.03 L 282.87 -92.69 L 260.54 -92.69 Z M 260.54 -115.03 " transform="matrix(0.996, 0, 0, -0.996, -16.963, -1.639)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 171.27 -131.76 L 171.27 -16.44 " transform="matrix(0.996, 0, 0, -0.996, -16.963, -1.639)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 171.27 -131.76 L 171.27 -113.16 " transform="matrix(0.996, 0, 0, -0.996, -16.963, -1.639)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 171.27 -94.56 L 171.27 -57.37 " transform="matrix(0.996, 0, 0, -0.996, -16.963, -1.639)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 171.27 -35.04 L 171.27 -16.44 " transform="matrix(0.996, 0, 0, -0.996, -16.963, -1.639)"/>
 <path fill="none" stroke-width="0.797" stroke="#c9ced6" stroke-miterlimit="10" d="M 80.14 -52.53 L 261.67 -97.54 " transform="matrix(0.996, 0, 0, -0.996, -16.963, -1.639)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 82.01 -46.2 L 153.32 -46.2 " transform="matrix(0.996, 0, 0, -0.996, -16.963, -1.639)"/>
 <path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.88 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(0.996, 0, 0, -0.996, 133.777, 44.392)"/>
@@ -65,7 +67,6 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="7.355" y="47.304"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 157.42 97.41 L 149.91 97.41 C 149.36 97.41 148.91 97.85 148.91 98.4 L 148.91 105.27 C 148.91 105.82 149.36 106.26 149.91 106.26 L 157.42 106.26 C 157.97 106.26 158.41 105.82 158.41 105.27 L 158.41 98.4 C 158.41 97.85 157.97 97.41 157.42 97.41 Z M 157.42 97.41 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="150.405" y="104.772"/>
 </g>
