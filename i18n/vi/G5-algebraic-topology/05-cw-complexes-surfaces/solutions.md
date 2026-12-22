@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/solutions.md
-source_hash: "b842bb58"
+source_hash: "0bf5fbf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Nó là toàn ánh, vì ánh xạ thương và phép đồng phôi đều là to
 ::: solution exr:cw-s-infinity
 1. Ảnh của một vòng $\gamma \colon I \to S^\infty$ là compact. Theo @thm:cw-compact-finite, nó chỉ gặp hữu hạn ô mở, nên nó nằm trong một khung hữu hạn, tức một $S^n$ nào đó. Khi đó $\gamma$ cũng nằm trong $S^{n+1}$, và nó đồng luân không ở đó theo @prop:fgrp-sphere. Phép đồng luân này cũng là một phép đồng luân trong $S^\infty$. Hai điểm bất kỳ nằm trong một $S^n$ chung với $n \ge 1$, nên $S^\infty$ cũng liên thông đường.
 2. Cho $x_k$ là tọa độ khác không đầu tiên của $x$. Tọa độ thứ $k$ của $O(x)$ bằng $0$ với $k$ lẻ, và bằng $x_{k/2} = 0$ với $k$ chẵn, vì $k/2 < k$. Vậy tọa độ thứ $k$ của $(1 - t) x + t O(x)$ là $(1 - t) x_k$, khác không với $t < 1$. Với $t = 1$, vectơ đó là $O(x)$, một vectơ đơn vị. Tọa độ thứ nhất của $O(x)$ bằng $0$, nên $O(x)$ trực giao với $e_1$. Do đó $|\cos(\pi t / 2) O(x) + \sin(\pi t / 2) e_1|^2 = \cos^2(\pi t / 2) + \sin^2(\pi t / 2) = 1$.
-3. Cho $F'(x, t)$ là vectơ thứ nhất của phần 2 chia cho độ dài của nó, và đặt $G'(x, t) = \cos(\pi t / 2) O(x) + \sin(\pi t / 2) e_1$. Khi đó $F'$ là một phép đồng luân từ ánh xạ đồng nhất đến $O$, và $G'$ là một phép đồng luân từ $O$ đến ánh xạ hằng tại $e_1$. Trên $S^n \times I$ cả hai công thức là các ánh xạ liên tục vào $S^{2n+1}$, vì $O$ chuyển tọa độ thứ $n + 1$ đến vị trí $2n + 2$, tiếp theo là phép bao hàm $S^{2n+1}$ vào $S^\infty$. Theo điều kiện 3 của @def:cw-complex và @lem:htpy-quotient-product, chúng liên tục trên $S^\infty \times I$, như trong chứng minh của @prop:cw-s-infinity. Nối lại, chúng co rút $S^\infty$.
+3. Cho $F'(x, t)$ là vectơ thứ nhất của phần 2 chia cho độ dài của nó, và đặt $G'(x, t) = \cos(\pi t / 2) O(x) + \sin(\pi t / 2) e_1$. Khi đó $F'$ là một phép đồng luân từ ánh xạ đồng nhất đến $O$, và $G'$ là một phép đồng luân từ $O$ đến ánh xạ hằng tại $e_1$. Trên $S^n \times I$ cả hai công thức là các ánh xạ liên tục vào $S^{2n+1}$, tiếp theo là phép bao hàm $S^{2n+1}$ vào $S^\infty$. Mặt cầu ở đây là $S^{2n+1}$ vì $O$ chuyển tọa độ thứ $n + 1$ đến vị trí $2n + 2$. Theo điều kiện 3 của @def:cw-complex và @lem:htpy-quotient-product, chúng liên tục trên $S^\infty \times I$, như trong chứng minh của @prop:cw-s-infinity. Nối lại, chúng co rút $S^\infty$.
 :::
 
 ::: solution exr:cw-name-words
