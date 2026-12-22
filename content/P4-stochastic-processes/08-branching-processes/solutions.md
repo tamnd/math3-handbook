@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:brp-criticality
 1. $f(0) = 0$, so $q = 0$. The sizes never decrease, and $Z_n \to \infty$ almost surely.
-2. It is $q^{10} = 0.277$.
+2. It is $q^{10} = 0.8797^{10} = 0.278$.
 3. For $p_0 = 0$ the chain must be able to leave $k$, and this needs $p_1 < 1$. For $p_0 > 0$ it holds anyway.
 :::
 
@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:brp-multitype
 1. No: $M$ has rows $(0, 1)$ and $(1, 0)$, and its powers alternate. Every second generation is a critical process with 0 or 2 children, so the line dies out.
-2. $q_1 < q_2$. An individual of type 1 has more children of each type on average.
+2. $q_1 < q_2$. The numbers are Poisson, and type 1 has the larger mean for each type of child. So $f_1(s) < f_2(s)$ for $s \ne (1, 1)$, and at $s = q$ this is $q_1 < q_2$.
 3. In the conclusion $q_i \le 1 - \varepsilon u_i < 1$, which is needed for each $i$.
 :::
 
@@ -93,7 +93,7 @@ The largest eigenvalue of $cM$ is $1.1 c$, so the line dies out exactly for $c \
 :::
 
 ::: solution exr:brp-infinite-variance
-In the proof of @lem:brp-iterates, $f''(\theta) \to \infty$ as $s \uparrow 1$, and $\frac{1 - s}{1 - f(s)} \ge 1$ because $f(s) \ge s$ for $m = 1$. So $g(s) \to \infty$. As $g \ge 0$ and $f_j(0) \to 1$, the means $\frac1n \sum_{j < n} g(f_j(0))$ tend to $\infty$. This is $\frac{1}{n \mathbb{P}(Z_n > 0)} - \frac1n \to \infty$. The mean size given survival is $1/\mathbb{P}(Z_n > 0)$.
+Let $0 < s < t < 1$, and let $g$ be the function in the proof of @lem:brp-iterates. Taylor's theorem at the point $t$, with $f''$ increasing, gives $f(s) \ge f(t) + f'(t)(s - t) + \frac12 f''(s) (t - s)^2$. Let $t \uparrow 1$: $f(s) - s \ge \frac12 f''(s) (1 - s)^2$. Since $f(s) \ge s$, also $\frac{1 - s}{1 - f(s)} \ge 1$, so $g(s) \ge \frac12 f''(s)$. This tends to $\infty$ as $s \uparrow 1$, because $\mathbb{E}[\xi(\xi - 1)] = \infty$. As $g \ge 0$ and $f_j(0) \to 1$, the means $\frac1n \sum_{j < n} g(f_j(0))$ tend to $\infty$. This is $\frac{1}{n \mathbb{P}(Z_n > 0)} - \frac1n \to \infty$. The mean size given survival is $1/\mathbb{P}(Z_n > 0)$.
 :::
 
 ::: solution exr:brp-kolmogorov-rate
@@ -116,7 +116,7 @@ $p_k = \int_0^\infty e^{-x} e^{-R_0 x} \frac{(R_0 x)^k}{k!} \, dx = \frac{1}{1 +
 :::
 
 ::: solution exr:brp-watson
-1. Let $x = 1 - q > 0$ and $c = \mathbb{E}[\xi(\xi - 1)]$. By Taylor's theorem $q = f(1 - x) = 1 - m x + \frac12 f''(\theta) x^2 \le 1 - mx + \frac12 c x^2$. So $(m - 1) x \le \frac12 c x^2$, and we divide by $x$.
+1. Let $x = 1 - q > 0$ and $c = \mathbb{E}[\xi(\xi - 1)]$. Continue $f$ beyond 1 by $1 + m(s - 1) + \frac12 c (s - 1)^2$, as in the proof of @lem:brp-iterates. If $q > 0$, Taylor's theorem gives $q = f(1 - x) = 1 - m x + \frac12 f''(\theta) x^2 \le 1 - mx + \frac12 c x^2$. So $(m - 1) x \le \frac12 c x^2$, and we divide by $x$. For $q = 0$ use the point $s > 0$ in the place of $q$ and let $s \downarrow 0$: $f(0) = 0 \le 1 - m + \frac12 c$.
 2. Here $f''(s) = m^2 e^{-m(1 - s)} \ge m^2 e^{-m(1 - q)} = m^2 q$ for $s \ge q$. The same formula gives $\varepsilon x \ge \frac12 m^2 q x^2$, so
 $$ \frac{2}{m^2} \le \frac{1 - q}{\varepsilon} \le \frac{2}{m^2 q} . $$
 For $s < 1$ the value $e^{-m(1 - s)}$ is smaller for a larger $m$, so $q$ decreases in $m$. Hence for $1 < m \le 2$ the number $q$ is at least its value $0.2032$ at $m = 2$. The right inequality now gives $1 - q \to 0$ as $\varepsilon \downarrow 0$. So both bounds tend to 2.

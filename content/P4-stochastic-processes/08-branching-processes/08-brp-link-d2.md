@@ -6,7 +6,7 @@ This section compares results of this chapter with two chapters of other volumes
 
 ## Galton-Watson trees and Lagrange inversion {#sec:brp-trees-link link=D2}
 
-D2 Chapter 12 looks at the same lines as random plane trees, the [[galton-watson-tree|Galton-Watson trees]]. A finite plane tree $t$ has the probability $\prod_v p_{c(v)}$, where $c(v)$ is the number of children of the node $v$ (@eq:lgi-gw-probability). This is the product in the proof of @lem:brp-spine, for a complete tree.
+D2 Chapter 12 looks at the same lines as random plane trees, the [[galton-watson-tree|Galton-Watson trees]]. A finite plane tree $t$ has the probability $\prod_v p_{c(v)}$, where $c(v)$ is the number of children of the node $v$ (@eq:lgi-gw-probability). This is the product in the proof of @lem:brp-spine, for a whole finite tree.
 
 Let $G(x) = \sum_n \mathbb{P}(N = n) x^n$. The founder counts 1, and each child has its own independent total, so
 $$ G(x) = x f(G(x)) . $$ {#eq:brp-progeny-gf}
@@ -20,4 +20,4 @@ N4 Chapter 9 describes an epidemic by differential equations for the fractions $
 
 The first integral of @ex:lzn-sir gives $S_\infty - \rho \ln S_\infty = 1 - \rho \ln S_0$ for the final fraction $S_\infty$. For a start with nearly no infected people, $S_0 \to 1$, this becomes $S_\infty = e^{-(1 - S_\infty)/\rho}$. With $z = 1 - S_\infty$ it is @eq:brp-final-size. For $\rho = \frac13$ and $S_0 = 0.99$ N4 finds $S_\infty = 0.0588$, and the extinction probability for $R_0 = 3$ is $0.0595$.
 
-So the two models agree on a large outbreak. They differ at the start. The differential equations let the infected fraction grow from any positive value if $R_0 > 1$. They describe averages over many infected people. While there are only a few, chance decides, and with probability $q$ the epidemic ends before the equations become a good description.
+So the two models agree on a large outbreak. They differ at the start. The differential equations let the infected fraction grow from any small positive value if $R_0 > 1$ and nearly everybody else is susceptible. They describe averages over many infected people. While there are only a few, chance decides, and with probability $q$ the epidemic ends before the equations become a good description.

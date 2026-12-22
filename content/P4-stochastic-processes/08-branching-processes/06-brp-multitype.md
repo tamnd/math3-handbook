@@ -49,7 +49,7 @@ For example, a person of type 1 infects a Poisson number of people with the mean
 The last sentence uses the other half of the theory. If $\rho > 1$, $M$ is primitive and $v > 0$ is the row vector with $vM = \rho v$ and $v \cdot u = 1$, then $Z_n / \rho^n \to W v$ almost surely with one random number $W \ge 0$. Kesten and Stigum proved that $\mathbb{P}(W > 0) > 0$ if and only if $\mathbb{E}[\xi^{(i)}_j \log^+ \xi^{(i)}_j] < \infty$ for all $i, j$ [@kestenstigum1966]. We do not prove this.
 
 ::: pitfall pit:brp-primitive (A mean matrix that is not primitive)
-Let the numbers of children be independent Poisson variables with the means $M = \begin{pmatrix} 1.2 & 0.3 \\ 0 & 0.5 \end{pmatrix}$. The largest eigenvalue is $1.2 > 1$, but an individual of type 2 has only children of type 2, with the mean $0.5$. So $q_2 = 1$, while $q_1 < 1$. No power of $M$ has a positive entry in the lower left corner. If $M$ is not primitive, one number $\rho$ does not decide for all types.
+Let the numbers of children be independent Poisson variables with the means $M = \begin{pmatrix} 1.2 & 0.3 \\ 0 & 0.5 \end{pmatrix}$. The largest eigenvalue is $1.2 > 1$, but an individual of type 2 has only children of type 2, with the mean $0.5$. So $q_2 = 1$, while $q_1 < 1$. No power of $M$ has a positive entry in the lower left corner. If $M$ is not primitive, one number $\rho$ need not decide for all types.
 :::
 
 ::: check chk:brp-multitype

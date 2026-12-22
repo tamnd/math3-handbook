@@ -7,7 +7,7 @@ title: Summary
 - A critical line with $0 < \sigma^2 < \infty$ is alive at time $n$ with probability about $\frac{2}{\sigma^2 n}$. Then its size is about $n$ times an exponential variable with the mean $\frac{\sigma^2}{2}$ (@thm:brp-kolmogorov-critical, @prop:brp-yaglom).
 - For $1 < m < \infty$ the ratio $Z_n/m^n$ converges to a limit $W$. If $\mathbb{E}[\xi \log^+ \xi] < \infty$, then $W > 0$ on survival, and otherwise $W = 0$ (@thm:brp-kesten-stigum). The proof uses a tree with a spine, whose members have children by the size-biased law (@lem:brp-spine).
 - The total progeny $N$ is the first time at which the walk $S_j - j$ is at $-1$, and $\mathbb{P}(N = n) = \frac1n \mathbb{P}(S_n = n - 1)$ (@prop:brp-dwass). For Poisson offspring this is the Borel law (@cor:brp-borel).
-- With several types and a primitive mean matrix the largest eigenvalue $\rho$ takes the place of $m$ (@prop:brp-multitype).
+- With several types, let the mean matrix be primitive and the process not singular. Then the largest eigenvalue $\rho$ takes the place of $m$ (@prop:brp-multitype).
 - The start of a Reed-Frost epidemic is close to a branching process with the mean $R_0$, with an error of at most $(R_0 + R_0^2) k^2/n$ for the first $k$ cases (@thm:brp-epidemic). So a large outbreak needs $R_0 > 1$, and even then it fails with probability about $q$.
 
 ## Symbols

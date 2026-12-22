@@ -79,7 +79,7 @@ Watson reduced Galton's question to the equation $f(s) = s$, and he took the roo
 :::
 
 ::: exercise exr:brp-dying-lines {level=4 source=kendall1966}
-Kendall's history of the subject [@kendall1966] begins with Galton, who asked about names that had disappeared. So look only at the lines that die out. Let $m > 1$, $p_0 > 0$, and let $q$ be the extinction probability.
+Kendall wrote a history of the subject since 1873 [@kendall1966]. Galton's question was about names that disappear. So look only at the lines that die out. Let $m > 1$, $p_0 > 0$, and let $q$ be the extinction probability.
 
 1. Show that a line, given that it dies out, is a branching process with the offspring generating function $\hat f(s) = f(qs)/q$.
 2. Show that this process is subcritical, and find its mean for Lotka's law.

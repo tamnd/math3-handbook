@@ -78,7 +78,7 @@ So the question "is $W = 0$ under $\mathbb{P}$?" becomes "is $W_n$ unbounded und
 ::: proof (Proof of @thm:brp-kesten-stigum)
 Let $X_j$ be the number of children of $v_{j-1}$. Under $\mathbb{Q}$ the $X_1, X_2, \ldots$ are i.i.d. with the law $\hat p$, and
 $$ \mathbb{E}_{\mathbb{Q}}[\log X_1] = \sum_{k \ge 1} \frac{k p_k}{m} \log k = \frac1m \, \mathbb{E}[\xi \log^+ \xi] . $$
-For $c > 0$ the tail formula (P1, @prop:tail-formula) shows that $\sum_n \mathbb{Q}(\log X_n > cn)$ is finite if this mean is finite, and infinite if not. By the two lemmas of Borel and Cantelli, $\log X_n > cn$ then happens for finitely many $n$ only, or for infinitely many, almost surely.
+For $c > 0$ the tail formula (P1, @prop:tail-formula), applied to the integer part of $(\log X_1)/c$, shows that $\sum_n \mathbb{Q}(\log X_n > cn)$ is finite if this mean is finite, and infinite if not. By the two lemmas of Borel and Cantelli, $\log X_n > cn$ then happens for finitely many $n$ only, or for infinitely many, almost surely.
 
 *Part 2.* The mean is infinite. Generation $n$ contains all children of $v_{n-1}$, so $W_n \ge X_n / m^n$. For each $c$ there are infinitely many $n$ with $X_n > e^{cn}$, and with $c > \log m$ this gives $\sup_n W_n = \infty$ almost surely under $\mathbb{Q}$. The lemma gives $\mathbb{E}[W] = 0$.
 

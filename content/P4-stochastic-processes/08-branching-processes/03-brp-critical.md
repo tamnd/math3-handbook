@@ -20,7 +20,7 @@ $$ \frac1n \Big( \frac{1}{1 - f_n(s)} - \frac{1}{1 - s} \Big) \to \frac{\sigma^2
 ::: proof
 *One step.* For $s < 1$ put
 $$ g(s) = \frac{1}{1 - f(s)} - \frac{1}{1 - s} = \frac{f(s) - s}{(1 - s)(1 - f(s))} . $$
-As $s \uparrow 1$, $f'(s) \uparrow \mathbb{E}[\xi] = 1$ and $f''(s) \uparrow \mathbb{E}[\xi(\xi - 1)] = \sigma^2$, by monotone convergence. So $f$ has two continuous derivatives on $[0, 1]$, and Taylor's theorem at the point 1 (N1, @thm:taylor-lagrange) gives $f(s) = s + \frac12 f''(\theta) (1 - s)^2$ with $s < \theta < 1$. Then
+As $s \uparrow 1$, $f'(s) \uparrow \mathbb{E}[\xi] = 1$ and $f''(s) \uparrow \mathbb{E}[\xi(\xi - 1)] = \sigma^2$, by monotone convergence. Put $f(s) = s + \frac{\sigma^2}{2} (1 - s)^2$ for $s > 1$. Then $f$ has two continuous derivatives on $(0, \infty)$, and Taylor's theorem at the point 1 (N1, @thm:taylor-lagrange) gives, for $0 < s < 1$, $f(s) = s + \frac12 f''(\theta) (1 - s)^2$ with $s < \theta < 1$. Then
 $$ g(s) = \tfrac12 f''(\theta) \, \frac{1 - s}{1 - f(s)} \to \tfrac12 \sigma^2 \qquad (s \uparrow 1) , $$
 because $\frac{1 - f(s)}{1 - s} \to f'(1) = 1$. The function $g$ is continuous on $[0, 1)$ and has a finite limit at 1, so it is bounded.
 

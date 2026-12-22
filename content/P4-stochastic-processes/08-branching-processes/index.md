@@ -7,7 +7,7 @@ A man has sons, the sons have sons, and one day nobody carries the name any more
 One number decides most of it, the mean number $m$ of children. For $m < 1$ a line dies fast, for $m = 1$ it dies slowly, and for $m > 1$ it can live forever (@fig:brp-map). The proofs use three tools: iterates of a generating function, a martingale and a random walk. In the last part the individuals have several types, or they are the infected people of an epidemic.
 
 ::: figure fig:brp-map {fig=p4-brp-map width=1.0}
-The chapter in one diagram. The top row has the three cases of the mean $m$ and the size of the line in each case. The bottom row has the three parts of the chapter that treat all cases together.
+The chapter in one diagram. The top row has the three cases of the mean $m$, each with a formula for the survival or for the size. The bottom row has the three parts of the chapter that treat all cases together.
 :::
 
 The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy.
@@ -25,4 +25,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From P1 you need [[probability-generating-function|generating functions]] and the [[extinction-probability|extinction probability]] (Chapter 9), Poisson laws, the [[total-variation-distance|total variation distance]] and [[coupling|couplings]] (Chapter 13). From P3 you need the convergence of nonnegative [[supermartingale|supermartingales]] (Chapter 11) and the lemmas of Borel and Cantelli. From Chapter 2 of this volume you need transient states and the Markov property.
+From P1 you need [[probability-generating-function|generating functions]] and the [[extinction-probability|extinction probability]] (Chapter 9), Poisson laws (Chapter 5), the [[total-variation-distance|total variation distance]] and [[coupling|couplings]] (Chapter 12). From P3 you need the convergence of nonnegative [[supermartingale|supermartingales]] (Chapter 11) and the lemmas of Borel and Cantelli. From Chapter 2 of this volume you need transient states and the Markov property.
