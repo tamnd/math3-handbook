@@ -461,6 +461,8 @@ symbols:
         meaning: 'the value at the time t of a martingale, or the maximum of a Brownian motion on [0, t], as M_t'
       - scope: T2/05-geometry-of-numbers
         meaning: the Minkowski bound of $K$, as M_K
+      - scope: T2/06-class-group
+        meaning: the Minkowski bound of $K$, as M_K
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -642,6 +644,8 @@ symbols:
         meaning: a null event outside of which the limits of a path exist
       - scope: T2/05-geometry-of-numbers
         meaning: a lattice in $\mathbb{R}^n$
+      - scope: T2/06-class-group
+        meaning: the group of all relations among generators of a class group
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -815,6 +819,8 @@ symbols:
         meaning: the Hurst index of fractional Brownian motion
       - scope: N9/09-hamilton-jacobi-equation
         meaning: the Hamiltonian, a function of the slope p
+      - scope: T2/07-unit-theorem
+        meaning: the hyperplane of the vectors whose coordinates have the sum 0
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -915,6 +921,8 @@ symbols:
         meaning: the map z -> -1/z of the upper half-plane
       - scope: C6/01-lti-systems
         meaning: 'the shift of a signal by one step to the right, (Sx)[n] = x[n-1]'
+      - scope: T2/06-class-group
+        meaning: a finite set of nonzero primes of $K$
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1915,6 +1923,8 @@ symbols:
         meaning: the irreducible quotient L(lambda) of the Verma module of highest weight lambda
       - scope: A9/09-dynkin-classification
         meaning: the Lie algebra L(C) with the generators e_i, f_i, h_i and the Serre relations of a Cartan matrix C
+      - scope: T2/10-dedekind-zeta
+        meaning: the Dirichlet L-function of a character chi, as L(s, \chi)
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2801,6 +2811,8 @@ symbols:
         meaning: the neighbourhood filter of a point x
       - meaning: the kernel of the AR(1) chain
         scope: P3/12-markov-processes
+      - scope: T2/10-dedekind-zeta
+        meaning: the product of the absolute values of the coordinates of a point of R^n, with a complex coordinate squared, so that it extends the norm of K
   - latex: '\Phi(.)'
     meaning: the distribution function of the standard normal distribution
     concept: standard-normal-distribution
@@ -5047,6 +5059,8 @@ symbols:
         meaning: the map z -> z + 1 of the upper half-plane
       - scope: P4/12-continuous-martingales
         meaning: 'the end of a time interval [0, T], or the first time at a level'
+      - scope: T2/06-class-group
+        meaning: the largest multiple that is needed in Hurwitz's division lemma
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -5315,6 +5329,8 @@ symbols:
         scope: T4
       - meaning: the inertia group I_G(theta) of a character theta of a normal subgroup
         scope: A8/06-mackey-theory
+      - scope: T2/10-dedekind-zeta
+        meaning: the number of the ideals of norm at most X, in the ring of integers of K as I_K(X), or in an ideal class C as I_C(X)
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -8150,6 +8166,8 @@ symbols:
         meaning: the speed a(g(x)) of the value that starts at x
       - scope: C6/02-sampling
         meaning: the sampling rate, the number of samples per unit of time
+      - scope: T2/10-dedekind-zeta
+        meaning: the cone in R^n that contains a generator of each principal ideal, up to roots of unity
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -9681,6 +9699,9 @@ symbols:
     meaning: the signed column sum of a tableau t, the sum of sign(q) q over the column group of t, as kappa_t
     concept: polytabloid
     volume: A8
+    local:
+      - scope: T2/10-dedekind-zeta
+        meaning: the density of the ideals of one class of a number field K, as \kappa_K
   - latex: '\operatorname{ht}(.)'
     meaning: the height of a border strip gamma, its number of rows minus one
     concept: border-strip
@@ -9788,6 +9809,8 @@ symbols:
         meaning: the determinant of the matrix of the second derivatives of a form F, as h_F
       - scope: C6/04-filters
         meaning: 'the taps of the learning filter at the time n'
+      - scope: T2/06-class-group
+        meaning: the class number of a number field $K$, the order of $\operatorname{Cl}(K)$, as h_K
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -11287,3 +11310,55 @@ symbols:
     meaning: the wave operator with speed 1, the second derivative in t minus the Laplacian in x
     concept: wave-equation
     volume: N9
+  # T2 Algebraic Number Theory, Chapter 6
+  - latex: 'h_K'
+    meaning: the class number of a number field $K$, the order of $\operatorname{Cl}(K)$
+    concept: class-number-field
+    volume: T2
+  - latex: '\mathcal{O}_{K,S}'
+    meaning: the ring of S-integers of $K$ for a finite set $S$ of primes
+    concept: s-integers
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 7
+  - latex: '\operatorname{Log}_K'
+    meaning: the logarithmic embedding of the nonzero elements of $K$, with the factor 2 at complex embeddings
+    concept: logarithmic-embedding
+    volume: T2
+  - latex: '\Lambda_K'
+    meaning: the unit lattice of $K$, the image of the units under the logarithmic embedding
+    concept: unit-lattice
+    volume: T2
+  - latex: 'R_K'
+    meaning: the regulator of $K$
+    concept: regulator-number-field
+    volume: T2
+  - latex: 'A_K'
+    meaning: Artin's lower bound for a unit $u > 1$ of a cubic field with negative discriminant
+    volume: T2
+  - latex: 'K^+'
+    meaning: the real subfield of a CM field $K$
+    concept: cm-field
+    volume: T2
+  - latex: '\mathcal{O}_{K,S}^{\times}'
+    meaning: the group of the S-units of $K$
+    concept: s-unit
+    volume: T2
+  - latex: 'E_1'
+    meaning: the group of the units of norm 1 of a number field
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 10
+  - latex: '\zeta_{.}(.)'
+    meaning: the Dedekind zeta function of a number field K, as \zeta_K(s)
+    concept: dedekind-zeta-function
+    volume: T2
+  - latex: '\chi^*'
+    meaning: the primitive character that belongs to a Dirichlet character chi
+    concept: dirichlet-character
+    volume: T2
+  - latex: 'G_d(.)'
+    meaning: the Gauss sum of the character \chi_d at an integer k
+    volume: T2
+  - latex: '\Lambda_K(.)'
+    meaning: the completed Dedekind zeta function of a number field K
+    concept: dedekind-zeta-function
+    volume: T2
