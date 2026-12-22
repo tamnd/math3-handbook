@@ -6,7 +6,7 @@ For a finite group the character of a representation is a function on the group,
 
 ## Traces of diagonal matrices {#sec:wchf-link-a8-torus link=A8}
 
-In A8 the [[character-of-group|character]] of a representation $V$ of a finite group $G$ is the function $\chi_V(g) = \operatorname{tr}(g_V)$. It is a [[class-function|class function]]: it has the same value on conjugate elements. The characters of the irreducible representations form an orthonormal basis of the space of the class functions.
+In A8 the character of a representation $V$ of a finite group $G$ is the function $\chi_V(g) = \operatorname{tr}(g_V)$. It is a [[class-function|class function]]: it has the same value on conjugate elements. The characters of the irreducible representations form an orthonormal basis of the space of the class functions.
 
 Replace $G$ by the group $SU(3)$ of the unitary $3 \times 3$ matrices of determinant $1$. A matrix $x \in \mathfrak{sl}_3$ acts on $L(\lambda)$ as an operator $x_{L(\lambda)}$. We first see that $SU(3)$ acts on this space too. The module $L(a, b)$ is a submodule of a tensor product of $a$ copies of $\mathbb{C}^3$ and $b$ copies of $(\mathbb{C}^3)^*$. For it contains the highest weight vector $e_1 \otimes \dots \otimes e_1 \otimes e_3^* \otimes \dots \otimes e_3^*$ of weight $(a, b)$. The group acts on this tensor product. Each $g \in SU(3)$ is $\exp(x)$ for a skew-Hermitian $x \in \mathfrak{sl}_3$, because $g$ has an orthonormal basis of eigenvectors. Then $g$ acts as the exponential of the action of $x$, so it maps $L(a, b)$ to itself.
 
@@ -28,7 +28,7 @@ For finite groups one takes the mean over all group elements. On a compact group
 
 Let $K$ be a compact connected Lie group with a maximal torus $T$, a maximal connected commutative closed subgroup. Let $W$ be the Weyl group of $(K, T)$, and let $f$ be a continuous class function on $K$. Then, with the invariant probability measures on both sides [@etingof2022, Proposition 44.21],
 $$ \int_K f(k)\,dk = \frac1{\lvert W\rvert}\int_T f(t)\prod_{\alpha \in \Phi} (1 - e^\alpha(t))\,dt . $$ {#eq:wchf-integration}
-Here $\Phi$ is the set of the roots, the nonzero weights of $T$ on the complex Lie algebra of $K$, and $e^\alpha(t)$ is the number by which $t$ acts for the weight $\alpha$.
+Here $\Phi$ is the set of the roots, the nonzero weights of $T$ on the complex Lie algebra of $K$. The number $e^\alpha(t)$ is the one by which $t$ acts for the weight $\alpha$.
 
 For $K = SU(3)$ the group $T$ is the one above, and $\lvert W\rvert = 6$. The product over $\Phi$ is $\lvert D(t)\rvert^2$, because the factors for $\alpha$ and $-\alpha$ are complex conjugates. Let $\lambda, \mu \in \Lambda^+$. By the character formula $\chi_{L(\lambda)}(t)D(t) = A_{\lambda + \rho}(t)$. So
 $$ \int_K \chi_{L(\lambda)}\overline{\chi_{L(\mu)}}\,dk = \frac16\int_T A_{\lambda + \rho}(t)\,\overline{A_{\mu + \rho}(t)}\,dt . $$

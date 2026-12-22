@@ -39,7 +39,7 @@ $$ \dim L(a, b) = \tfrac16AB(A + B)(2A + B) . $$
 - $G_2$: $d_1 = 1$ and $d_2 = 3$. The roots $\alpha_1$, $\alpha_2$, $\alpha_1 + \alpha_2$, $2\alpha_1 + \alpha_2$, $3\alpha_1 + \alpha_2$ and $3\alpha_1 + 2\alpha_2$ give
 $$ \dim L(a, b) = \tfrac1{120}AB(A + B)(A + 2B)(A + 3B)(2A + 3B) . $$ {#eq:wchf-g2-dimension}
 
-For $B_2$ this gives $\dim L(1, 0) = 5$, $\dim L(0, 1) = 4$ and $\dim L(0, 2) = 10$. These are the vector module, the spin module and the adjoint module of $\mathfrak{so}_5$. For $G_2$ we get $7$, $14$, $27$ and $64$ at $(1, 0)$, $(0, 1)$, $(2, 0)$ and $(1, 1)$.
+For $B_2$ this gives $\dim L(1, 0) = 5$, $\dim L(0, 1) = 4$ and $\dim L(0, 2) = 10$. These are the vector module, the spin module and the adjoint module of $\mathfrak{so}_5$. For $G_2$ we get $7$, $14$, $27$ and $64$ at $(1, 0)$, $(0, 1)$, $(2, 0)$ and $(1, 1)$. @fig:wchf-g2-27 shows the weights of the module of dimension $27$.
 :::
 
 ::: figure fig:wchf-g2-27 {fig=a9-wchf-g2-27 width=0.8}
