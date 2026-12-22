@@ -1631,6 +1631,8 @@ symbols:
         meaning: the potential energy, as U(r) for a central field
       - scope: C8/02-lagrangian-mechanics
         meaning: the potential energy U(q) of a mechanical system
+      - scope: A9
+        meaning: the universal enveloping algebra of a Lie algebra L
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -3666,6 +3668,8 @@ symbols:
         scope: G4
       - scope: C4/10-proximal-methods
         meaning: the augmented Lagrangian L_rho(x, z, y) of the ADMM problem, and L_0 its Lagrange function
+      - scope: A9
+        meaning: the part of degree m of the free Lie algebra on a set X, as L_m(X)
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -6905,6 +6909,9 @@ symbols:
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
     volume: C4
+    local:
+      - scope: A9
+        meaning: the free Lie algebra on a set X; with an index m, its part of degree m
   # N6 Measure, Chapter 10
   - latex: 'L^1_{\mathrm{loc}}(\mathbb{R}^n)'
     meaning: the space of locally integrable functions on \mathbb{R}^n
@@ -8572,3 +8579,20 @@ symbols:
     meaning: the constraint force m x'' - F along a motion
     concept: constraint-force
     volume: C8
+  # A9 Lie Algebras, Chapter 10
+  - latex: '\iota'
+    meaning: the map from a Lie algebra to its universal enveloping algebra
+    concept: universal-enveloping-algebra
+    volume: A9
+  - latex: 'U_p(.)'
+    meaning: the span in U(L) of the products of at most p elements of L
+    concept: filtered-algebra
+    volume: A9
+  - latex: '\operatorname{gr} .'
+    meaning: the associated graded algebra of a filtered algebra A
+    concept: associated-graded-algebra
+    volume: A9
+  - latex: '\ell_m'
+    meaning: the dimension of the part of degree m of the free Lie algebra on n letters
+    concept: free-lie-algebra
+    volume: A9

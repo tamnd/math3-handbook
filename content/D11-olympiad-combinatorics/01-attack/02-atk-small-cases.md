@@ -7,7 +7,7 @@ When a problem has a parameter $n$, the cheapest thing to do is to solve it for 
 ## The Josephus circle
 
 ::: example ex:atk-josephus (The Josephus circle)
-People numbered $1, 2, \dots, n$ stand in a circle in this order. Going round the circle, we skip person 1, remove person 2, skip person 3, remove person 4, and so on: every second person still standing leaves, and the count goes on round the circle until one person remains. Call the number of that person $J(n)$, the survivor. Find $J(n)$.
+People numbered $1, 2, \dots, n$ stand in a circle in this order. Going round the circle, we skip person 1, remove person 2, skip person 3, remove person 4, and so on. Every second person still standing leaves, and the count goes on round the circle until one person remains. Call the number of that person $J(n)$, the survivor. Find $J(n)$.
 :::
 
 The story behind the problem goes back to the historian Flavius Josephus, in the first century; the notes tell it. Read the problem first. The given: $n$ people and a fixed rule. The asked: one number for each $n$, so the answer is a formula or a rule that computes $J(n)$ from $n$, faster than playing the game.

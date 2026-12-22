@@ -1,0 +1,10 @@
+key: katzlindell2020
+type: book
+authors: [Jonathan Katz, Yehuda Lindell]
+title: Introduction to Modern Cryptography
+edition: 3
+publisher: Chapman and Hall/CRC
+year: 2020
+doi: 10.1201/9781351133036
+open: false
+note: Definitions of security by games, proofs by reduction, one-way functions, pseudorandom functions, block ciphers, authentication codes, hash functions, public-key encryption, signatures and the random oracle model.

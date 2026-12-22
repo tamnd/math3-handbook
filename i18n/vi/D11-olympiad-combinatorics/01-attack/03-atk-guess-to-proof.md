@@ -1,7 +1,7 @@
 ---
 title: "Từ dự đoán tới chứng minh"
 source: content/D11-olympiad-combinatorics/01-attack/03-atk-guess-to-proof.md
-source_hash: "62c07d7f"
+source_hash: "fc98a006"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Cho $2^k$ là quả cân nặng nhất trên cân. Các quả cân khác trên c
 
 Vậy quy tắc của bài toán là: tại mọi thời điểm, quả cân nặng nhất đã được đặt nằm ở bên trái.
 
-**Thêm quả cân nào?** Quả cân nặng nhất là một lựa chọn tồi: một khi đã đặt xuống, nó là quả cân nặng nhất trên cân trong suốt phần còn lại của quá trình, nên nó thay đổi quy tắc cho mọi quả cân sau nó. Quả cân nhẹ nhất, 1, thì ngược lại. Nó không bao giờ là quả cân nặng nhất trên cân, trừ khi nó được đặt đầu tiên, nên nó không thay đổi gì cho các quả cân khác. Đây là quả cân cần thêm.
+**Thêm quả cân nào?** Quả cân nặng nhất là một lựa chọn tồi. Một khi đã đặt xuống, nó là quả cân nặng nhất trên cân trong suốt phần còn lại của quá trình, nên nó thay đổi quy tắc cho mọi quả cân sau nó. Quả cân nhẹ nhất, 1, thì ngược lại. Nó không bao giờ là quả cân nặng nhất trên cân, trừ khi nó được đặt đầu tiên, nên nó không thay đổi gì cho các quả cân khác. Đây là quả cân cần thêm.
 
 ::: proposition prop:atk-balance (Bài toán cái cân)
 Số cách đặt các quả cân $1, 2, 4, \dots, 2^{n-1}$ là
@@ -115,7 +115,7 @@ $$ f(n) = 1 \cdot 3 \cdot 5 \cdots (2n - 1) . $$
 ::: proof
 Trước hết ta so sánh hai bài toán. Đặt các quả cân $2, 4, \dots, 2^{n-1}$ cũng giống như đặt $1, 2, \dots, 2^{n-2}$: chia đôi mọi quả cân, và các phép so sánh không thay đổi. Vậy có $f(n - 1)$ cách đặt $n - 1$ quả cân nặng hơn.
 
-Lấy một cách đặt hợp lệ của cả $n$ quả cân và xóa bước đặt quả cân 1. Phần còn lại là một cách đặt các quả cân $2, 4, \dots, 2^{n-1}$, và nó hợp lệ: tại mỗi thời điểm, quả cân nặng nhất trên cân, khác quả cân 1, vẫn như trước, và theo @lem:atk-heaviest nó nằm bên trái. (Tại thời điểm quả cân 1 là quả cân duy nhất trên cân, cách đặt ngắn hơn không có gì trên cân, và không có gì để kiểm tra.)
+Lấy một cách đặt hợp lệ của cả $n$ quả cân và xóa bước đặt quả cân 1. Phần còn lại là một cách đặt các quả cân $2, 4, \dots, 2^{n-1}$. Nó hợp lệ: tại mỗi thời điểm, quả cân nặng nhất trên cân, khác quả cân 1, vẫn như trước, và theo @lem:atk-heaviest nó nằm bên trái. (Tại thời điểm quả cân 1 là quả cân duy nhất trên cân, cách đặt ngắn hơn không có gì trên cân, và không có gì để kiểm tra.)
 
 Ngược lại, lấy một cách đặt hợp lệ của $n - 1$ quả cân nặng hơn. Các bước của nó là một danh sách $n - 1$ lần đặt, và ta có thể chèn quả cân 1 vào $n$ vị trí: trước bước đầu tiên, giữa hai bước, hay sau bước cuối cùng. Nếu ta chèn nó đầu tiên, nó là quả cân nặng nhất trên cân, nên theo @lem:atk-heaviest nó phải đặt bên trái: 1 cách. Nếu ta chèn nó vào một trong $n - 1$ vị trí còn lại, một quả cân nặng hơn đã nằm trên cân. Khi đó quả cân nặng nhất vẫn như khi không có quả cân 1, và quả cân 1 có thể đặt lên đĩa nào cũng được: 2 cách. Các bước khác vẫn hợp lệ, vì quả cân 1 không bao giờ là quả cân nặng nhất sau khi một quả nặng hơn đã được đặt xuống.
 

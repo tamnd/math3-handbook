@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Farkas và các định lý luân phiên
 source: content/C4-optimization/01-convex-sets/06-cvxs-farkas.md
-source_hash: "ef675c78"
+source_hash: "8e19a44c"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Ví dụ: cho các cột của $A$ là $(1, 0)$, $(1, 1)$ và $(0, 1)$, sinh ra 
 
 Chứng minh tìm bằng chứng bằng cách chiếu $b$ lên nón của các cột. Phép chiếu là một bài toán bình phương tối thiểu với điều kiện $x \ge 0$:
 $$ \text{cực tiểu hóa } \lVert Ax - b \rVert \quad \text{với điều kiện } x \ge 0 . $$ {#eq:cvxs-nnls}
-Theo @lem:cvxs-cone-projection, với $z = Aw$ cho $w \ge 0$, một điểm $x \ge 0$ là nghiệm của @eq:cvxs-nnls khi và chỉ khi phần dư $r = b - Ax$ thỏa mãn $A^{\mathsf T} r \le 0$ và $x^{\mathsf T} A^{\mathsf T} r = 0$. Mỗi số hạng $x_j (A^{\mathsf T} r)_j$ của tổng cuối là $\le 0$, nên mỗi số hạng bằng 0: một cột với $x_j > 0$ có $(A^{\mathsf T} r)_j = 0$. Phương pháp của C. Lawson và R. Hanson giữ một tập $P$ các cột đang dùng. Nó thêm cột $j$ có $(A^{\mathsf T} r)_j > 0$ lớn nhất, hướng mà $\lVert Ax - b \rVert$ giảm nhanh nhất [@lawson1974], giải một bài toán bình phương tối thiểu trên các cột của $P$, và lùi về biên của $x \ge 0$ khi một trọng số sắp trở thành âm.
+Theo @lem:cvxs-cone-projection, với $z = Aw$ cho $w \ge 0$, một điểm $x \ge 0$ là nghiệm của @eq:cvxs-nnls khi và chỉ khi phần dư $r = b - Ax$ thỏa mãn $A^{\mathsf T} r \le 0$ và $x^{\mathsf T} A^{\mathsf T} r = 0$. Mỗi số hạng $x_j (A^{\mathsf T} r)_j$ của tổng cuối là $\le 0$, nên mỗi số hạng bằng 0: một cột với $x_j > 0$ có $(A^{\mathsf T} r)_j = 0$. Phương pháp của C. Lawson và R. Hanson giữ một tập $P$ các cột đang dùng. Nó thêm cột $j$ có $(A^{\mathsf T} r)_j > 0$ lớn nhất, hướng mà $\lVert Ax - b \rVert$ giảm nhanh nhất [@lawson1974]. Sau đó nó giải một bài toán bình phương tối thiểu trên các cột của $P$, và lùi về biên của $x \ge 0$ khi một trọng số sắp trở thành âm.
 
 ::: algorithm alg:cvxs-nnls-cone (Phép chiếu lên một nón hữu hạn sinh bằng bình phương tối thiểu không âm)
 1. $x \leftarrow 0$, $P \leftarrow \emptyset$
@@ -89,7 +89,7 @@ Cho $A$ là một ma trận $m \times n$. Đúng một trong hai hệ sau có ng
 Hệ thứ nhất có nghiệm khi và chỉ khi $Ax \le -\mathbf{1}$ có nghiệm. Theo @cor:cvxs-farkas-inequalities với $b = -\mathbf{1}$, điều này không xảy ra khi và chỉ khi có $y \ge 0$ với $A^{\mathsf T} y = 0$ và $-\mathbf{1}^{\mathsf T} y < 0$. Với $y \ge 0$ điều kiện cuối nói rằng $y \ne 0$.
 :::
 
-P. Gordan chứng minh điều này năm 1873, trước Farkas [@gordan1873]. Ở Chương 3 nó cho điều kiện Fritz John: tại một cực tiểu địa phương với các ràng buộc bất đẳng thức, có một tổ hợp không âm của các gradient của hàm mục tiêu và của các ràng buộc tích cực, với các trọng số không đồng thời bằng 0, bằng không. T. Motzkin gộp các bất đẳng thức chặt và không chặt vào một định lý cùng loại [@motzkin1936].
+P. Gordan chứng minh điều này năm 1873, trước Farkas [@gordan1873]. Ở Chương 3 nó cho điều kiện Fritz John. Tại một cực tiểu địa phương với các ràng buộc bất đẳng thức, có một tổ hợp không âm của các gradient của hàm mục tiêu và của các ràng buộc tích cực, với các trọng số không đồng thời bằng 0, bằng không. T. Motzkin gộp các bất đẳng thức chặt và không chặt vào một định lý cùng loại [@motzkin1936].
 
 ::: check chk:cvxs-farkas
 1. Chứng minh rằng $x_1 + 2x_2 = -1$, $x \ge 0$ vô nghiệm, và cho một bằng chứng $y$.

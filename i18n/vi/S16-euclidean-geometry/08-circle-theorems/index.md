@@ -1,7 +1,7 @@
 ---
 title: "Đường tròn: dây cung, tiếp tuyến và góc nội tiếp"
 source: content/S16-euclidean-geometry/08-circle-theorems/index.md
-source_hash: "63fbf761"
+source_hash: "14e57466"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,5 +32,5 @@ Sau chương này, bạn có thể:
 Từ Chương 1, bạn cần các tiên đề về thước thẳng, về hai phía của một đường thẳng và về thước đo góc, và sự kiện một tia xuất phát từ một đường thẳng nằm về một phía (@lem:prf-ray-one-side). Từ Chương 2, bạn cần c.g.c và các góc ở đáy của tam giác cân (@thm:cgr-base-angles). Từ Chương 3, bạn cần bất đẳng thức góc ngoài (@thm:pll-exterior-inequality), tổng các góc (@thm:pll-angle-sum) và định lý góc ngoài (@cor:pll-exterior-angle). Từ Chương 4, bạn cần định lý về cạnh lớn hơn (@thm:iso-larger-side), đoạn thẳng ngắn nhất (@thm:iso-shortest), trường hợp cạnh huyền-cạnh góc vuông (@thm:iso-rhs) và đường trung trực (@thm:iso-perp-bisector). Từ Chương 5, bạn cần các đường chéo của một tứ giác lồi (@lem:pgm-diagonals) và của một hình chữ nhật (@thm:pgm-rectangle-rhombus). @sec:cir-power dùng trường hợp g.g (@thm:smr-aa) của Chương 6, và một số ví dụ dùng định lý Pythagore của Chương 7. Từ S7, Chương 8, bạn cần các từ tâm, bán kính, đường kính và nửa đường tròn.
 
 ::: note {for=teachers}
-Chương này đi theo Quyển III của bộ *Cơ sở* của Euclid [@heath1908, Volume 2], với các sự kiện về vị trí được chứng minh ở những chỗ Euclid lấy chúng từ hình vẽ. Kết quả chính là định lý góc nội tiếp (@thm:cir-inscribed). Chứng minh của nó có ba trường hợp, tùy theo vị trí của tâm, và cả lớp nên xem cả ba: một chứng minh chỉ xét trường hợp tâm nằm trong góc là chưa đầy đủ, như @pit:cir-one-case giải thích. Một cách vào bài ngắn gọn là thí nghiệm ở đầu chương, với một đường tròn lớn trên bảng và một thước đo góc. @lem:cir-inside, về các điểm của một dây cung, gánh phần lớn các sự kiện về vị trí. Cả lớp có thể chấp nhận nó và đọc chứng minh sau. Mục 1 và Mục 2 vừa trong hai tiết, Mục 3 hai tiết, Mục 4 một tiết và Mục 5 một hay hai tiết. @exr:cir-all-isosceles hoàn tất việc vạch ra chứng minh sai ở @pit:cgr-all-isosceles của Chương 2.
+Chương này đi theo Quyển III của bộ *Cơ sở* của Euclid [@heath1908, Volume 2], với các sự kiện về vị trí được chứng minh ở những chỗ Euclid lấy chúng từ hình vẽ. Kết quả chính là định lý góc nội tiếp (@thm:cir-inscribed). Chứng minh của nó có ba trường hợp, tùy theo vị trí của tâm, và cả lớp nên xem cả ba. Một chứng minh chỉ xét trường hợp tâm nằm trong góc là chưa đầy đủ, như @pit:cir-one-case giải thích. Một cách vào bài ngắn gọn là thí nghiệm ở đầu chương, với một đường tròn lớn trên bảng và một thước đo góc. @lem:cir-inside, về các điểm của một dây cung, gánh phần lớn các sự kiện về vị trí. Cả lớp có thể chấp nhận nó và đọc chứng minh sau. Mục 1 và Mục 2 vừa trong hai tiết, Mục 3 hai tiết, Mục 4 một tiết và Mục 5 một hay hai tiết. @exr:cir-all-isosceles hoàn tất việc vạch ra chứng minh sai ở @pit:cgr-all-isosceles của Chương 2.
 :::

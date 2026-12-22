@@ -2405,6 +2405,14 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | eccentric anomaly; mean anomaly; mean motion | dị thường tâm sai; dị thường trung bình; chuyển động trung bình |
 | orbit elements; escape speed; impact parameter | các yếu tố quỹ đạo; tốc độ thoát; tham số va chạm |
 | law of areas; Binet's equation | định luật diện tích; phương trình Binet |
+| pendulum bob; rod; bead; hoop (Chapter 2) | quả nặng; thanh; hạt cườm; vòng |
+| ideal constraint; constraint force; tension | ràng buộc lý tưởng; lực ràng buộc; lực căng |
+| turning frame; rate (of a turn) | hệ quy chiếu quay; tốc độ quay |
+| Coriolis force; centrifugal force | lực Coriolis; lực ly tâm |
+| lift (of a curve to $TQ$); second-order field | đường nâng; trường vectơ cấp hai |
+| energy function; residual; drift | hàm năng lượng; phần dư; sự trôi |
+| electric / magnetic field; charge; electric potential | điện trường / từ trường; điện tích; thế điện |
+| pulley; cart; cheek (of a pendulum clock) | ròng rọc; xe; má |
 
 ### 5.15 Fourier analysis (N8)
 
