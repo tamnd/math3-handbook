@@ -8,7 +8,7 @@ Let $k$ be a field. The algebra $k[x]/(x^2)$ has the basis $1, x$ and the one ru
 
 Try the same with the algebra $M_2(k)$ of $2 \times 2$ matrices. A new product near the old one has the form
 $$ a \ast b = ab + t\,m_1(a, b) + t^2m_2(a, b) + \cdots , $$ {#eq:lieh-opening}
-with bilinear maps $m_i$. The map $m_1$ has $4^3 = 64$ coefficients. But we shall see that every associative product of this form is the old one, written in other coordinates.
+with bilinear maps $m_i$. The map $m_1$ has $64$ coefficients. But every associative product of this form is the old one, written in other coordinates.
 
 Work modulo $t^2$, so only $m_1$ matters. Compare the coefficients of $t$ in $(a \ast b) \ast c$ and $a \ast (b \ast c)$. They agree exactly when
 $$ a\,m_1(b, c) - m_1(ab, c) + m_1(a, bc) - m_1(a, b)\,c = 0 \qquad \text{for all } a, b, c . $$ {#eq:lieh-opening-cocycle}

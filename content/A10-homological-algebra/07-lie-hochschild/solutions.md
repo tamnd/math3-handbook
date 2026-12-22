@@ -126,13 +126,15 @@ Let $B = M_r(A)$. To an $A$-bimodule $M$ we give the $B$-bimodule $M_r(M)$ of ma
 :::
 
 ::: solution exr:lieh-poisson
-A map $\{a, b\}$ that is a derivation in each variable is $\sum_{i,j} \{x_i, x_j\}\,\partial_ia\,\partial_jb$. This is a sum of maps $D(a)E(b)$, so it is a cocycle by the solution of @exr:lieh-obstructed. If all $c_{ij} = \{x_i, x_j\}$ are constant, let $\mu$ be the product of $S$, and $P = \sum c_{ij}\,\partial_i \otimes \partial_j$ on $S \otimes S$. Put $a \ast b = \mu\exp(\tfrac{t}{2}P)(a \otimes b)$. The operators $\partial_i$ commute and are derivations, so both $(a \ast b) \ast c$ and $a \ast (b \ast c)$ are the product of the three factors of $\exp(\tfrac{t}{2}(P_{12} + P_{13} + P_{23}))(a \otimes b \otimes c)$, where $P_{ij}$ acts on the factors $i$ and $j$. For a general bracket the theorem says that $m_2, m_3, \dots$ can be chosen such that every obstruction class is $0$. By the solution of @exr:lieh-obstructed, the Jacobi identity is necessary for the first step.
+A map $\{a, b\}$ that is a derivation in each variable is $\sum_{i,j} \{x_i, x_j\}\,\partial_ia\,\partial_jb$. This is a sum of maps $D(a)E(b)$, so it is a cocycle by the solution of @exr:lieh-obstructed. If all $c_{ij} = \{x_i, x_j\}$ are constant, let $\mu$ be the product of $S$, and $P = \sum c_{ij}\,\partial_i \otimes \partial_j$ on $S \otimes S$. Put $a \ast b = \mu\exp(\tfrac{t}{2}P)(a \otimes b)$. The operators $\partial_i$ commute and are derivations, so both $(a \ast b) \ast c$ and $a \ast (b \ast c)$ are the product of the three factors of $\exp(\tfrac{t}{2}(P_{12} + P_{13} + P_{23}))(a \otimes b \otimes c)$, where $P_{rs}$ acts on the factors $r$ and $s$. For a general bracket the theorem says that $m_2, m_3, \dots$ can be chosen such that every obstruction class is $0$. By the solution of @exr:lieh-obstructed, the Jacobi identity is necessary for the first step.
 :::
 
 ::: solution exr:lieh-happel
 The relations bring each word to a multiple of $1$, $x$, $y$ or $yx$. These are independent, as one sees from the matrices of the left multiplications on a space with this basis. Let $J$ be the ideal $(x, y)$. It is nilpotent, and $A/J = k$. Suppose that $k$ has a finite projective resolution. The projective modules of finite dimension over $A$ are free, and we can take the resolution minimal, with $d(P_n) \subseteq JP_{n-1}$. Let $P_n \neq 0$ be the last term. Since $k$ is not projective, $n \geq 1$. For $s = yx$ we have $sJ = 0$, so $d(se) = sd(e) = 0$ for a basis element $e$ of $P_n$. This contradicts the injectivity of $d$. So the global dimension is infinite.
 
 The elements $1$ and $yx$ are central. For $m = \alpha x + \beta y$ we get $my - ym = -\alpha(q + 1)yx$ and $xm - mx = -\beta(q + 1)yx$. As $q \neq -1$, this is $0$ only for $\alpha = \beta = 0$. So $\dim HH^0(A) = 2$.
+
+The example of the paper is this algebra $A$. The authors prove that $HH^n(A)$ has the dimension $2$, $2$ and $1$ for $n = 0, 1, 2$, and that it is $0$ for $n \geq 3$. So the cohomology ends, but $A$ has infinite global dimension.
 :::
 
 ::: solution exr:lieh-nilpotent

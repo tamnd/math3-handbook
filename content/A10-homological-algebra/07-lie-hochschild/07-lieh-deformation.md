@@ -37,7 +37,7 @@ The map that takes $\ast$ to the class of $m_1$ is a bijection from the equivale
 ::: proof
 By @eq:lieh-opening-cocycle the product is associative exactly when $bm_1 = 0$. An equivalence has the form $\varphi(a) = a + t\varphi_1(a)$ with a linear map $\varphi_1\colon A \to A$. Let $\varphi$ carry the product with $m_1'$ to the one with $m_1$. The coefficient of $t$ in $\varphi(a \ast' b) = \varphi(a) \ast \varphi(b)$ gives
 $$ m_1'(a, b) + \varphi_1(ab) = m_1(a, b) + a\varphi_1(b) + \varphi_1(a)b , $$ {#eq:lieh-equivalence}
-that is, $m_1' = m_1 + b\varphi_1$.
+that is, $m_1' = m_1 + b\varphi_1$ with the differential $b$.
 :::
 
 ::: example ex:lieh-opening-answer (The opening question)
@@ -45,7 +45,7 @@ For $A = k[x]/(x^2)$ let $\ast$ be the product with $x \ast x = t$. The opening 
 :::
 
 ::: figure fig:lieh-table {fig=a10-lieh-table width=0.95}
-The multiplication tables of $k[x]/(x^2)$, of its deformation with $x^2 = t$, and of $k \times k$ in the basis $1$ and $x = (1, -1)$.
+The multiplication tables of $k[x]/(x^2)$, of its deformation with $x^2 = t$, and of $k \times k$ in the basis $1$ and $x = (1, -1)$, for $2 \neq 0$ in $k$.
 :::
 
 ## Obstructions
@@ -72,7 +72,7 @@ If $HH^2(A) = 0$, then every formal deformation of $A$ is equivalent to the prod
 :::
 
 ::: proof
-The second claim follows from @thm:lieh-obstruction, one power of $t$ after the other. For the first one let $m_1 = \dots = m_{n-1} = 0$. The coefficient of $t^n$ in the associative law gives $bm_n = 0$, so $m_n = b\psi$ for a linear map $\psi$. As in @eq:lieh-equivalence, the bijection $a \mapsto a - t^n\psi(a)$ carries the product to one with $m_1 = \dots = m_n = 0$. In the composite of these bijections for $n = 1, 2, \dots$ only finitely many matter for each coefficient, so the composite exists.
+The second claim follows from @thm:lieh-obstruction, one power of $t$ after the other. For the first one let $m_1 = \dots = m_{n-1} = 0$. The coefficient of $t^n$ in the associative law gives $bm_n = 0$, so $m_n = b\psi$ for a linear map $\psi$. As in @eq:lieh-equivalence, the bijection $a \mapsto a + t^n\psi(a)$ carries the product to one with $m_1 = \dots = m_n = 0$. In the composite of these bijections for $n = 1, 2, \dots$ only finitely many matter for each coefficient, so the composite exists.
 :::
 
 So $M_2(k)$ does not move, and no separable algebra does.
@@ -82,7 +82,7 @@ So $M_2(k)$ does not move, and no separable algebra does.
 Let $A$ have finite dimension over $k$, with the Jacobson radical $J = \operatorname{rad} A$. Then $J$ is nilpotent (@thm:jrad-artinian-nilpotent), and $A/J$ is semisimple.
 
 ::: theorem thm:lieh-wedderburn (Wedderburn's principal theorem)
-Let $A$ be an algebra of finite dimension with $A/J$ separable. Then $A$ has a subalgebra $S$ with $A = S \oplus J$ as vector spaces. Then $S \cong A/J$.
+Let $A$ be an algebra of finite dimension with $A/J$ separable. Then $A$ has a subalgebra $S$ with $A = S \oplus J$ as vector spaces. So $S \cong A/J$.
 :::
 
 ::: proof

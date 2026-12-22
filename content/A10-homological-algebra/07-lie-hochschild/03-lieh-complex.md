@@ -14,7 +14,7 @@ The **Lie algebra cohomology** of $\mathfrak{g}$ with values in $M$ is $H^q(\mat
 
 To compute it we need a projective resolution of $k$ over $U = U(\mathfrak{g})$. If $\mathfrak{g}$ is abelian with the basis $x_1, \dots, x_n$, then $U = k[x_1, \dots, x_n]$, and the Koszul complex $U \otimes \Lambda^\bullet(\mathfrak{g})$ is a free resolution (@thm:exto-koszul-regular). For a general $\mathfrak{g}$ one correction is enough. Put $V_q = U \otimes_k \Lambda^q(\mathfrak{g})$ and
 $$ \begin{aligned} d(u \otimes x_1 \wedge \dots \wedge x_q) = {} & \sum_{i} (-1)^{i+1} ux_i \otimes x_1 \wedge \dots \widehat{x_i} \dots \wedge x_q \\ & + \sum_{i<j} (-1)^{i+j} u \otimes [x_i, x_j] \wedge x_1 \wedge \dots \widehat{x_i} \dots \widehat{x_j} \dots \wedge x_q . \end{aligned} $$ {#eq:lieh-ce-d}
-The hat means that the factor is left out. If two neighbours $x_i$ and $x_{i+1}$ are equal, then the terms on the right are $0$ or cancel in pairs, so $d$ is well defined on $\Lambda^q(\mathfrak{g})$. It is a homomorphism of left $U$-modules. @fig:lieh-complex shows the terms for $n = 3$.
+The hat means that the factor is left out. If two neighbors $x_i$ and $x_{i+1}$ are equal, then the terms on the right are $0$ or cancel in pairs, so $d$ is well defined on $\Lambda^q(\mathfrak{g})$. It is a homomorphism of left $U$-modules. @fig:lieh-complex shows the terms for $n = 3$.
 
 ::: figure fig:lieh-complex {fig=a10-lieh-complex width=0.95}
 The complex for a Lie algebra with the basis $x, y, z$. Each arrow takes one factor out of the exterior product and puts it into $U$. The dashed arrow is the correction by the bracket $[x, y] = z$. The other brackets are $0$.
@@ -66,7 +66,7 @@ Take $\mathfrak{b}$ with $[x, y] = y$, and let $k_\lambda$ be the module of dime
 Input: the numbers $c_{ij}^l$ with $[e_i, e_j] = \sum_l c_{ij}^le_l$, the matrices of $e_1, \dots, e_n$ on $M$, and the field $\mathbb{Q}$ or $\mathbb{F}_p$. Output: $\dim H^q(\mathfrak{g}, M)$ for all $q$.
 
 1. For each $q$ number the subsets $S \subseteq \{1, \dots, n\}$ with $q$ elements. A cochain $f$ is the list of its values $f(e_S) \in M$.
-2. For each $T$ with $q + 1$ elements write $(df)(e_T)$ by @eq:lieh-ce. In the second sum write $[e_i, e_j]$ in the basis and sort each exterior product. The sign is $(-1)^r$ if $r$ elements of the rest are smaller than the new index.
+2. For each $T$ with $q + 1$ elements write $(df)(e_T)$ by @eq:lieh-ce. In the second sum write $[e_i, e_j]$ in the basis and sort each exterior product. The sign is $(-1)^r$ if $r$ elements of the rest are smaller than the new index. The term is $0$ if the rest contains that index.
 3. Let $r_q$ be the rank of the matrix of $d$ on $C^q$, with $r_{-1} = 0$. Return $\binom{n}{q}\dim M - r_q - r_{q-1}$.
 :::
 
@@ -75,5 +75,5 @@ The function `Cochains` of the package `examples/A10/lieh` does steps 1 and 2, a
 ::: check chk:lieh-complex
 1. Check $d^2(1 \otimes x \wedge y) = 0$ in $V_0$.
 2. Show that $df = 0$ for all $f \in C^2(\mathfrak{sl}_2, k)$.
-3. Find $\dim H^n(\mathfrak{g}, k)$ for an abelian $\mathfrak{g}$ of dimension $n$?
+3. Find $\dim H^n(\mathfrak{g}, k)$ for an abelian $\mathfrak{g}$ of dimension $n$.
 :::

@@ -15,7 +15,7 @@ Compute $HH^0(M_n(k))$ from the definition.
 :::
 
 ::: exercise exr:lieh-kxk {level=1}
-Let $A = k \times k$ with the basis $1$ and $e = (1, 0)$. A first order deformation has the identity $1$ and $e \ast e = e + t(\alpha + \beta e)$. Find $e' = e + t(\gamma + \delta e)$ with $e' \ast e' = e'$. Conclude that the deformation is trivial.
+Let $A = k \times k$ with the basis $1$ and $e = (1, 0)$. Let a first order deformation have the identity $1$. Then it is given by $e \ast e = e + t(\alpha + \beta e)$. Find $e' = e + t(\gamma + \delta e)$ with $e' \ast e' = e'$. Conclude that the deformation is trivial.
 :::
 
 ::: exercise exr:lieh-commutator {level=2}

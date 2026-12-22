@@ -23,4 +23,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need the long exact sequence (@thm:lexh-long-exact), the comparison of resolutions (@thm:resl-comparison), $\operatorname{Ext}$ and $\operatorname{Tor}$ (@def:exto-ext, @def:exto-tor), and the [[koszul-complex|Koszul complex]] of a regular sequence (@thm:exto-koszul-regular). From A2 we use the tensor and exterior algebras (@def:talg-tensor-algebra, @thm:talg-exterior-basis), and from A6 semisimple rings and the radical (@cor:artw-closed, @thm:jrad-artinian-nilpotent). The last section is for readers of A9.
+You need the long exact sequence (@thm:lexh-long-exact), the comparison of resolutions (@thm:resl-comparison), $\operatorname{Ext}$ and $\operatorname{Tor}$ (@def:exto-ext, @def:exto-tor), and the [[koszul-complex|Koszul complex]] of a regular sequence (@thm:exto-koszul-regular). From A6 we use the tensor and exterior algebras (@def:talg-tensor-algebra, @thm:talg-exterior-basis), semisimple rings and the radical (@cor:artw-closed, @thm:jrad-artinian-nilpotent). The last section is for readers of A9.
