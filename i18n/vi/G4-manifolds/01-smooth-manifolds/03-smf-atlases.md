@@ -145,7 +145,7 @@ Khi đó $M$ có đúng một tôpô trong đó mỗi $U_\alpha$ là mở và m�
 ::: proof
 Cho $\mathcal{B}$ là họ các tập $\varphi_\alpha^{-1}(V)$ với $V$ mở trong $\mathbb{R}^n$. Ta chứng minh rằng $\mathcal{B}$ là một cơ sở của một tôpô. Các tập của nó phủ $M$, vì các tập $U_\alpha = \varphi_\alpha^{-1}(\varphi_\alpha(U_\alpha))$ cũng phủ. Với hai tập của nó,
 $$ \varphi_\alpha^{-1}(V) \cap \varphi_\beta^{-1}(W) = \varphi_\alpha^{-1}\Big( V \cap (\varphi_\beta \circ \varphi_\alpha^{-1})^{-1}(W) \Big) , $$
-trong đó $\varphi_\beta \circ \varphi_\alpha^{-1}$ là ánh xạ trên $\varphi_\alpha(U_\alpha \cap U_\beta)$ của điều kiện 3. Ánh xạ này liên tục trên một tập mở, theo các điều kiện 2 và 3, nên tạo ảnh của $W$ mở trong $\mathbb{R}^n$. Vậy giao nằm trong $\mathcal{B}$, và $\mathcal{B}$ là một cơ sở.
+trong đó $\varphi_\beta \circ \varphi_\alpha^{-1}$ là ánh xạ trên $\varphi_\alpha(U_\alpha \cap U_\beta)$ của điều kiện 3. Ánh xạ này liên tục trên một tập mở, theo các điều kiện 2 và 3, nên nghịch ảnh của $W$ mở trong $\mathbb{R}^n$. Vậy giao nằm trong $\mathcal{B}$, và $\mathcal{B}$ là một cơ sở.
 
 Trong tôpô này, mỗi $U_\alpha$ là mở. Ánh xạ $\varphi_\alpha$ liên tục trên $U_\alpha$, vì $\varphi_\alpha^{-1}(V)$ là một tập cơ sở. Nó là ánh xạ mở, vì công thức trên với $V = \varphi_\alpha(U_\alpha)$ cho thấy $\varphi_\alpha$ đưa $U_\alpha \cap \varphi_\beta^{-1}(W)$ lên một tập mở. Vậy $\varphi_\alpha$ là một phép đồng phôi lên ảnh mở của nó. Trong một tôpô bất kỳ có hai tính chất này, mỗi tập của $\mathcal{B}$ là mở, và mỗi tập mở $O$ là hợp của các tập $O \cap U_\alpha = \varphi_\alpha^{-1}(\varphi_\alpha(O \cap U_\alpha))$, vốn nằm trong $\mathcal{B}$. Vậy tôpô là duy nhất.
 

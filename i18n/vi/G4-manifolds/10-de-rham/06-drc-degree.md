@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ánh xạ $z \mapsto z^2$ của đường tròn đơn vị quấn nó hai lần quanh chính nó. Nó kéo lùi dạng góc thành hai lần chính dạng đó: $F^*d\theta = 2 \, d\theta$. Vậy $\int_{S^1} F^*d\theta = 2 \int_{S^1} d\theta$. Một giá trị chính quy có hai tạo ảnh, và tại cả hai, ánh xạ bảo toàn chiều quay. @fig:drc-degree minh họa cả hai phép đếm. Mục này định nghĩa bậc của một ánh xạ qua tích phân, và chứng minh rằng nó là số đếm có dấu các tạo ảnh.
+Ánh xạ $z \mapsto z^2$ của đường tròn đơn vị quấn nó hai lần quanh chính nó. Nó kéo lùi dạng góc thành hai lần chính dạng đó: $F^*d\theta = 2 \, d\theta$. Vậy $\int_{S^1} F^*d\theta = 2 \int_{S^1} d\theta$. Một giá trị chính quy có hai nghịch ảnh, và tại cả hai, ánh xạ bảo toàn chiều quay. @fig:drc-degree minh họa cả hai phép đếm. Mục này định nghĩa bậc của một ánh xạ qua tích phân, và chứng minh rằng nó là số đếm có dấu các nghịch ảnh.
 
 ::: figure fig:drc-degree {fig=g4-drc-degree width=1.0}
-Một ánh xạ của đường tròn có bậc $2$. (a) Đồ thị của một phép nâng $\theta \mapsto f(\theta)$ của một ánh xạ $F \colon S^1 \to S^1$ với $f(2\pi) = f(0) + 4\pi$. Các đường nằm ngang ở các mức $q$ và $q + 2\pi$ của một giá trị chính quy cắt đồ thị bốn lần, ba lần đi lên ($+1$) và một lần đi xuống ($-1$). (b) Cùng ánh xạ đó vẽ trên đường tròn, với bốn tạo ảnh của $q$ và dấu của chúng, có tổng bằng $2$.
+Một ánh xạ của đường tròn có bậc $2$. (a) Đồ thị của một phép nâng $\theta \mapsto f(\theta)$ của một ánh xạ $F \colon S^1 \to S^1$ với $f(2\pi) = f(0) + 4\pi$. Các đường nằm ngang ở các mức $q$ và $q + 2\pi$ của một giá trị chính quy cắt đồ thị bốn lần, ba lần đi lên ($+1$) và một lần đi xuống ($-1$). (b) Cùng ánh xạ đó vẽ trên đường tròn, với bốn nghịch ảnh của $q$ và dấu của chúng, có tổng bằng $2$.
 :::
 
 ## Bậc qua tích phân
@@ -32,23 +32,23 @@ trong đó dấu là $+1$ nếu $dF_p$ biến các cơ sở dương thành các 
 :::
 
 ::: proof
-Tại mỗi $p \in F^{-1}(q)$, ánh xạ $dF_p$ là một đẳng cấu, nên $F$ là một vi phôi gần $p$ theo định lý hàm ngược. Vậy tạo ảnh là rời rạc, và nó hữu hạn vì nó đóng trong $M$ compact. Cho $F^{-1}(q) = \{p_1, \dots, p_m\}$. Như trong @lem:pou-stack, có một tập mở liên thông $V \ni q$ với $F^{-1}(V) = U_1 \sqcup \dots \sqcup U_m$, trong đó $F$ ánh xạ mỗi $U_i$ một cách vi phôi lên $V$. Thu nhỏ $V$ sao cho mỗi $F|_{U_i}$ bảo toàn hoặc đảo ngược định hướng, với dấu $\epsilon_i$ của $\det dF_{p_i}$. Lấy một $n$-dạng $\omega$ có giá trong $V$ và $\int_N \omega = 1$, chẳng hạn một hàm bướu nhân với một dạng dương của một bản đồ. Khi đó $F^*\omega$ có giá trong $F^{-1}(V)$, và theo @thm:stk-integral-well-defined
+Tại mỗi $p \in F^{-1}(q)$, ánh xạ $dF_p$ là một đẳng cấu, nên $F$ là một vi phôi gần $p$ theo định lý hàm ngược. Vậy nghịch ảnh là rời rạc, và nó hữu hạn vì nó đóng trong $M$ compact. Cho $F^{-1}(q) = \{p_1, \dots, p_m\}$. Như trong @lem:pou-stack, có một tập mở liên thông $V \ni q$ với $F^{-1}(V) = U_1 \sqcup \dots \sqcup U_m$, trong đó $F$ ánh xạ mỗi $U_i$ một cách vi phôi lên $V$. Thu nhỏ $V$ sao cho mỗi $F|_{U_i}$ bảo toàn hoặc đảo ngược định hướng, với dấu $\epsilon_i$ của $\det dF_{p_i}$. Lấy một $n$-dạng $\omega$ có giá trong $V$ và $\int_N \omega = 1$, chẳng hạn một hàm bướu nhân với một dạng dương của một bản đồ. Khi đó $F^*\omega$ có giá trong $F^{-1}(V)$, và theo @thm:stk-integral-well-defined
 $$ \int_M F^*\omega = \sum_{i=1}^m \int_{U_i} (F|_{U_i})^*\omega = \sum_{i=1}^m \epsilon_i \int_V \omega = \sum_{i=1}^m \epsilon_i . $$
-Nếu $F$ không toàn ánh, một điểm nằm ngoài ảnh là một giá trị chính quy không có tạo ảnh nào.
+Nếu $F$ không toàn ánh, một điểm nằm ngoài ảnh là một giá trị chính quy không có nghịch ảnh nào.
 :::
 
 Theo định lý Sard (@thm:pou-sard), giá trị chính quy tồn tại. Vậy mỗi ánh xạ trơn có bậc nguyên, và tổng @eq:drc-degree-count không phụ thuộc vào giá trị chính quy. Phép đếm modulo $2$ là bậc modulo $2$ của Chương 4 (@def:pou-mod2-degree): $\deg_2 F \equiv \deg F \pmod 2$. Bậc giữ lại các dấu mà phép đếm modulo $2$ bỏ qua.
 
-Với một ánh xạ $F$ từ $S^1$ vào chính nó có một phép nâng $f \colon \mathbb{R} \to \mathbb{R}$, ta có $F^*d\theta = f'(\theta) \, d\theta$, và $\deg F = \frac{1}{2\pi}(f(2\pi) - f(0))$. Đây là bậc của ánh xạ đường tròn trong N10. Trên $S^2$, ta dùng bản đồ chiếu nổi từ cực bắc để viết một ánh xạ như một hàm của một biến phức. Ánh xạ $z \mapsto z^n$, với $\infty \mapsto \infty$, có $n$ tạo ảnh của mỗi giá trị $w \ne 0$. Đạo hàm thực của nó là phép nhân với $n z^{n-1}$, có định thức $|n z^{n-1}|^2 > 0$. Vậy bậc của nó là $n$. Ánh xạ $z \mapsto \bar{z}^n$ có bậc $-n$.
+Với một ánh xạ $F$ từ $S^1$ vào chính nó có một phép nâng $f \colon \mathbb{R} \to \mathbb{R}$, ta có $F^*d\theta = f'(\theta) \, d\theta$, và $\deg F = \frac{1}{2\pi}(f(2\pi) - f(0))$. Đây là bậc của ánh xạ đường tròn trong N10. Trên $S^2$, ta dùng bản đồ chiếu nổi từ cực bắc để viết một ánh xạ như một hàm của một biến phức. Ánh xạ $z \mapsto z^n$, với $\infty \mapsto \infty$, có $n$ nghịch ảnh của mỗi giá trị $w \ne 0$. Đạo hàm thực của nó là phép nhân với $n z^{n-1}$, có định thức $|n z^{n-1}|^2 > 0$. Vậy bậc của nó là $n$. Ánh xạ $z \mapsto \bar{z}^n$ có bậc $-n$.
 
-::: algorithm alg:drc-degree (Bậc của một ánh xạ của $S^2$ bằng cách đếm tạo ảnh)
-Đầu vào: một ánh xạ trơn $F$ từ $S^2$ vào chính nó, cho như một hàm của $z$ trong bản đồ chiếu nổi; một giá trị chính quy $w$ không có tạo ảnh tại cực bắc.
+::: algorithm alg:drc-degree (Bậc của một ánh xạ của $S^2$ bằng cách đếm nghịch ảnh)
+Đầu vào: một ánh xạ trơn $F$ từ $S^2$ vào chính nó, cho như một hàm của $z$ trong bản đồ chiếu nổi; một giá trị chính quy $w$ không có nghịch ảnh tại cực bắc.
 
 1. Chạy phương pháp Newton cho $F(z) = w$ trong $\mathbb{R}^2$ từ một lưới các điểm xuất phát trên các đường tròn có bán kính từ $0.03$ đến $40$.
 2. Giữ các nghiệm hội tụ, và coi hai nghiệm là một khi chúng trùng nhau đến $10^{-7}$.
 3. Tại mỗi nghiệm, tính $\det dF$ bằng sai phân trung tâm, và cộng dấu của nó.
 
-Đầu ra: tổng các dấu, bằng $\deg F$ theo @eq:drc-degree-count, và danh sách các tạo ảnh.
+Đầu ra: tổng các dấu, bằng $\deg F$ theo @eq:drc-degree-count, và danh sách các nghịch ảnh.
 :::
 
 ```go file=examples/G4/cohomology/cohomology.go region=degree
@@ -87,7 +87,7 @@ Cùng một bản đồ được dùng ở cả hai phía của $F$, nên dấu 
 :::
 
 ::: proof
-Phép phản xạ $r_i$ đổi dấu tọa độ $x^i$ là một vi phôi của $S^n$ đảo ngược định hướng. Lấy giá trị chính quy $q$ với $q^i > 0$ và tạo ảnh duy nhất của nó là $r_i(q)$. Vậy $\deg r_i = -1$. Vì $a = r_1 \circ \dots \circ r_{n+1}$, quy tắc tích cho $\deg a = (-1)^{n+1}$.
+Phép phản xạ $r_i$ đổi dấu tọa độ $x^i$ là một vi phôi của $S^n$ đảo ngược định hướng. Lấy giá trị chính quy $q$ với $q^i > 0$ và nghịch ảnh duy nhất của nó là $r_i(q)$. Vậy $\deg r_i = -1$. Vì $a = r_1 \circ \dots \circ r_{n+1}$, quy tắc tích cho $\deg a = (-1)^{n+1}$.
 :::
 
 ::: proposition prop:drc-hairy-ball (Định lý quả cầu lông)

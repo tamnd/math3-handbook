@@ -75,7 +75,7 @@ Cho $f \colon M \to N$ là một ánh xạ giữa các đa tạp đóng liên th
 :::
 
 ::: exercise exr:pdual-hc-mv {level=3}
-Hãy tính $H^k_c(S^1 \times \mathbb{R}; \mathbb{Z})$ từ @def:pdual-compact-supports, dùng họ đồng cuối $S^1 \times [-r, r]$. Hãy so sánh kết quả với @exr:pdual-noncompact. Sau đó hãy chứng tỏ rằng $H^k_c$ không bất biến qua tương đương đồng luân, và một ánh xạ riêng, tức một ánh xạ mà tạo ảnh của các tập compact là compact, cảm sinh các ánh xạ trên $H^k_c$.
+Hãy tính $H^k_c(S^1 \times \mathbb{R}; \mathbb{Z})$ từ @def:pdual-compact-supports, dùng họ đồng cuối $S^1 \times [-r, r]$. Hãy so sánh kết quả với @exr:pdual-noncompact. Sau đó hãy chứng tỏ rằng $H^k_c$ không bất biến qua tương đương đồng luân, và một ánh xạ riêng, tức một ánh xạ mà nghịch ảnh của các tập compact là compact, cảm sinh các ánh xạ trên $H^k_c$.
 :::
 
 ::: exercise exr:pdual-poincare1899b {level=4 source=poincare1899b}

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Tích phân của các hàm đại số có trước các mặt. Trong một tiểu luận trình lên Viện Hàn lâm Paris năm 1826 và được in năm 1841 [@abel1841], Abel nghiên cứu các tổng tích phân $\int f(x, y) \, dx$, trong đó $x$ và $y$ thỏa mãn một phương trình đa thức. Ông chứng minh rằng một tổng gồm bao nhiêu tích phân như vậy với cùng $f$ cũng rút gọn được về một tổng gồm một số cố định các tích phân đó, cộng với các số hạng đại số và logarit. Jacobi đặt tên các tích phân này theo Abel [@jacobi1832], và đặt vấn đề tìm hàm ngược của các tổng của chúng.
+Tích phân của các hàm đại số có trước các mặt. Trong một tiểu luận trình lên Viện Hàn lâm Paris năm 1826 và được in năm 1841 [@abel1841], Abel nghiên cứu các tổng tích phân $\int f(x, y) \, dx$, trong đó $x$ và $y$ thỏa mãn một phương trình đa thức. Ông chứng minh rằng một tổng gồm bao nhiêu tích phân như vậy với cùng $f$ cũng rút gọn được về một tổng gồm một số cố định các tích phân đó, cộng với các số hạng đại số và lôgarit. Jacobi đặt tên các tích phân này theo Abel [@jacobi1832], và đặt vấn đề tìm hàm ngược của các tổng của chúng.
 
 Riemann đặt các tích phân lên một mặt vào năm 1857 [@riemann1857]. Ba loại trong @exr:sdf-three-kinds là các loại tích phân trong lý thuyết này. Gauss đã tìm ra hệ thức @eq:sdf-agm-period giữa trung bình cộng-nhân và một tích phân eliptic vào năm 1799. Cox kể lại lịch sử này [@cox1984].
 

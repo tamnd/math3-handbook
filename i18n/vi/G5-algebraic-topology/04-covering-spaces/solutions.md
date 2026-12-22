@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:covr-lifting
-1. Có. Cho $U \subseteq X$ được phủ đều với các lá $V_\alpha$. Khi đó $U \cap A$ mở trong $A$, và tạo ảnh của nó trong $p^{-1}(A)$ là hợp của các tập rời nhau $V_\alpha \cap p^{-1}(A)$, vốn mở trong $p^{-1}(A)$. Ánh xạ $p$ biến mỗi tập đó một cách đồng phôi lên $U \cap A$.
+1. Có. Cho $U \subseteq X$ được phủ đều với các lá $V_\alpha$. Khi đó $U \cap A$ mở trong $A$, và nghịch ảnh của nó trong $p^{-1}(A)$ là hợp của các tập rời nhau $V_\alpha \cap p^{-1}(A)$, vốn mở trong $p^{-1}(A)$. Ánh xạ $p$ biến mỗi tập đó một cách đồng phôi lên $U \cap A$.
 2. Thớ trên $1$ là $\{ 1, \zeta, \zeta^2 \}$ với $\zeta = e^{2 \pi i / 3}$. Phép nâng của $\omega_n$ từ $1$ là $s \mapsto e^{2 \pi i n s / 3}$, nên $1 \cdot [\omega_1] = \zeta$, $1 \cdot [\omega_2] = \zeta^2$ và $1 \cdot [\omega_3] = 1$.
 3. Nhóm $\pi_1(X, x_0)$ tầm thường, nên $H$ là toàn bộ nhóm, có chỉ số $1$. Vậy mỗi thớ có một điểm. Khi đó $p$ là một song ánh, và nó mở và liên tục, nên nó là một phép đồng phôi.
 :::
@@ -52,7 +52,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:covr-square-map
-Tạo ảnh của $U = S^1 \setminus \{ -w \}$ là $S^1$ bỏ đi hai căn bậc hai $\pm i v$ của $-w$, trong đó $v^2 = w$. Nó là hợp của hai nửa đường tròn mở $V_1$ quanh $v$ và $V_2$ quanh $-v$. Viết $w = e^{i \alpha}$ với $v = e^{i \alpha / 2}$. Mỗi điểm của $U$ là $e^{i (\alpha + \theta)}$ với đúng một $\theta \in (-\pi, \pi)$. Nghịch đảo của $p_2$ trên $V_1$ là $e^{i (\alpha + \theta)} \mapsto e^{i (\alpha + \theta) / 2}$, và trên $V_2$ nó là số đối của ánh xạ này. Cả hai đều liên tục, nên $U$ được phủ đều. Phép nâng của $\omega_1$ từ $1$ là $s \mapsto e^{\pi i s}$, kết thúc tại $-1$, nên nó không phải là một vòng. Phép nâng của $\omega_2$ là $s \mapsto e^{2 \pi i s}$, một vòng.
+Nghịch ảnh của $U = S^1 \setminus \{ -w \}$ là $S^1$ bỏ đi hai căn bậc hai $\pm i v$ của $-w$, trong đó $v^2 = w$. Nó là hợp của hai nửa đường tròn mở $V_1$ quanh $v$ và $V_2$ quanh $-v$. Viết $w = e^{i \alpha}$ với $v = e^{i \alpha / 2}$. Mỗi điểm của $U$ là $e^{i (\alpha + \theta)}$ với đúng một $\theta \in (-\pi, \pi)$. Nghịch đảo của $p_2$ trên $V_1$ là $e^{i (\alpha + \theta)} \mapsto e^{i (\alpha + \theta) / 2}$, và trên $V_2$ nó là số đối của ánh xạ này. Cả hai đều liên tục, nên $U$ được phủ đều. Phép nâng của $\omega_1$ từ $1$ là $s \mapsto e^{\pi i s}$, kết thúc tại $-1$, nên nó không phải là một vòng. Phép nâng của $\omega_2$ là $s \mapsto e^{2 \pi i s}$, một vòng.
 :::
 
 ::: solution exr:covr-deck-line
@@ -60,7 +60,7 @@ Vì $p \circ \varphi = p$ nên ta có $p(\varphi(x)) = p(x)$, do đó $\varphi(x
 :::
 
 ::: solution exr:covr-torus-six
-Nếu $(x, y)$ và $(x', y')$ sai khác nhau $(m, n) \in \mathbb{Z}^2$ thì $(2 x, 3 y)$ và $(2 x', 3 y')$ sai khác nhau $(2 m, 3 n)$, nên $f$ được định nghĩa tốt. Thớ trên lớp của $(0, 0)$ là tập các lớp của $(i / 2, j / 3)$ với $i \in \{ 0, 1 \}$ và $j \in \{ 0, 1, 2 \}$, gồm sáu điểm. Cho $q \colon \mathbb{R}^2 \to T^2$ là ánh xạ thương và $g(x, y) = (2 x, 3 y)$. Cho $Q = (a, a + \frac12) \times (b, b + \frac13)$. Khi đó $g(Q)$ là một hình vuông đơn vị mở, trên đó $q$ là đơn ánh, nên $U = q(g(Q))$ mở và $f$ biến $q(Q)$ một cách đồng phôi lên $U$. Tạo ảnh của $U$ là hợp của sáu tập $q(Q + (i / 2, j / 3))$, vốn rời nhau, và $f$ biến mỗi tập đó một cách đồng phôi lên $U$. Các tập $U$ như vậy phủ $T^2$. Vậy $f$ là một ánh xạ phủ có $6$ lá. Vòng $s \mapsto q(s, 0)$ đi tới $s \mapsto q(2 s, 0)$, nên $f_*(1, 0) = (2, 0)$, và tương tự $f_*(0, 1) = (0, 3)$. Ảnh $2 \mathbb{Z} \times 3 \mathbb{Z}$ có chỉ số $6$ trong $\mathbb{Z}^2$, đúng như @prop:covr-sheets đòi hỏi.
+Nếu $(x, y)$ và $(x', y')$ sai khác nhau $(m, n) \in \mathbb{Z}^2$ thì $(2 x, 3 y)$ và $(2 x', 3 y')$ sai khác nhau $(2 m, 3 n)$, nên $f$ được định nghĩa tốt. Thớ trên lớp của $(0, 0)$ là tập các lớp của $(i / 2, j / 3)$ với $i \in \{ 0, 1 \}$ và $j \in \{ 0, 1, 2 \}$, gồm sáu điểm. Cho $q \colon \mathbb{R}^2 \to T^2$ là ánh xạ thương và $g(x, y) = (2 x, 3 y)$. Cho $Q = (a, a + \frac12) \times (b, b + \frac13)$. Khi đó $g(Q)$ là một hình vuông đơn vị mở, trên đó $q$ là đơn ánh, nên $U = q(g(Q))$ mở và $f$ biến $q(Q)$ một cách đồng phôi lên $U$. Nghịch ảnh của $U$ là hợp của sáu tập $q(Q + (i / 2, j / 3))$, vốn rời nhau, và $f$ biến mỗi tập đó một cách đồng phôi lên $U$. Các tập $U$ như vậy phủ $T^2$. Vậy $f$ là một ánh xạ phủ có $6$ lá. Vòng $s \mapsto q(s, 0)$ đi tới $s \mapsto q(2 s, 0)$, nên $f_*(1, 0) = (2, 0)$, và tương tự $f_*(0, 1) = (0, 3)$. Ảnh $2 \mathbb{Z} \times 3 \mathbb{Z}$ có chỉ số $6$ trong $\mathbb{Z}^2$, đúng như @prop:covr-sheets đòi hỏi.
 :::
 
 ::: solution exr:covr-lean-line
@@ -114,7 +114,7 @@ Bó đường tròn là một đồ thị, và mỗi điểm của một đồ t
 :::
 
 ::: solution exr:covr-rank-covers
-Với mỗi cạnh $e$ của $X$ cùng ánh xạ $\chi_e \colon I \to X$, và mỗi điểm trong $n$ điểm $\tilde{v}$ nằm trên điểm đầu của $e$, đường $\chi_e$ có đúng một phép nâng từ $\tilde{v}$ (@cor:covr-path-lifting). $n E$ phép nâng này đơn ánh trên khoảng mở, rời nhau ở đó, và phần trong của chúng phủ $p^{-1}$ của các cạnh mở, theo tính duy nhất của phép nâng. Các đỉnh của $\tilde{X}$ là $n V$ điểm nằm trên các đỉnh của $X$. Một tập là mở trong $\tilde{X}$ khi tạo ảnh của nó trong mỗi cạnh được nâng là mở, vì $p$ là một phép đồng phôi địa phương và $X$ có tính chất này. Vậy $\tilde{X}$ là một đồ thị với $n V$ đỉnh và $n E$ cạnh, và theo @cor:svk-graph-rank nhóm của nó có hạng $n E - n V + 1 = n (E - V) + 1$. Một nhóm tự do hạng $r$ là $\pi_1$ của một đồ thị với $E - V = r - 1$, nên một nhóm con chỉ số $n$ có hạng $n (r - 1) + 1$ theo @thm:covr-classification. Với $F_3$, hạng là $2 n + 1$ với $n \ge 1$, nên các hạng có thể có là các số lẻ $s \ge 3$.
+Với mỗi cạnh $e$ của $X$ cùng ánh xạ $\chi_e \colon I \to X$, và mỗi điểm trong $n$ điểm $\tilde{v}$ nằm trên điểm đầu của $e$, đường $\chi_e$ có đúng một phép nâng từ $\tilde{v}$ (@cor:covr-path-lifting). $n E$ phép nâng này đơn ánh trên khoảng mở, rời nhau ở đó, và phần trong của chúng phủ $p^{-1}$ của các cạnh mở, theo tính duy nhất của phép nâng. Các đỉnh của $\tilde{X}$ là $n V$ điểm nằm trên các đỉnh của $X$. Một tập là mở trong $\tilde{X}$ khi nghịch ảnh của nó trong mỗi cạnh được nâng là mở, vì $p$ là một phép đồng phôi địa phương và $X$ có tính chất này. Vậy $\tilde{X}$ là một đồ thị với $n V$ đỉnh và $n E$ cạnh, và theo @cor:svk-graph-rank nhóm của nó có hạng $n E - n V + 1 = n (E - V) + 1$. Một nhóm tự do hạng $r$ là $\pi_1$ của một đồ thị với $E - V = r - 1$, nên một nhóm con chỉ số $n$ có hạng $n (r - 1) + 1$ theo @thm:covr-classification. Với $F_3$, hạng là $2 n + 1$ với $n \ge 1$, nên các hạng có thể có là các số lẻ $s \ge 3$.
 :::
 
 ::: solution exr:covr-hall-general

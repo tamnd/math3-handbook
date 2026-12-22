@@ -36,7 +36,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách: định lý Stok
 
 13. Cho $\eta = z \, dx \wedge dy$ trên $\mathbb{R}^3$. Tìm $\int_{S^2} \eta$, với định hướng hướng ra ngoài, từ hai bán cầu xem như các đồ thị, và tính lại bằng định lý Stokes trên quả cầu đơn vị đóng. Sau đó cho $T$ là mặt xuyến $\psi(u, v) = ((2 + \cos v)\cos u, (2 + \cos v)\sin u, \sin v)$ với định hướng hướng ra ngoài. Tìm $\int_T \eta$ từ $\psi$, và tính lại bằng định lý Stokes trên xuyến đặc. Thu hẹp của $\eta$ lên $T$ có khớp không?
 14. Cho $U$ và $V$ là mặt xuyến $T^2$ bỏ đi đường tròn $\varphi = 0$ và bỏ đi đường tròn $\varphi = \pi$, theo các góc $(\theta, \varphi)$. Tìm các nhóm de Rham của $U$, $V$ và $U \cap V$. Dùng dãy Mayer-Vietoris của phủ này, cùng với hạng của mỗi ánh xạ, để tính $H^0(T^2)$, $H^1(T^2)$ và $H^2(T^2)$. Kết luận rằng $T^2$ và $S^2$ không vi phôi, và thậm chí không tương đương đồng luân.
-15. Cho $F \colon S^2 \to S^2$ là ánh xạ $F(z) = z^3 - 3z$ trong bản đồ chiếu nổi, với $F(\infty) = \infty$. Tìm các điểm tới hạn của $F$, kể cả điểm $\infty$, và các giá trị tới hạn. Tính $\deg F$ từ các tạo ảnh của $0$, và kiểm tra lại bằng các tạo ảnh của $1$. Ánh xạ $F$ có đồng luân trơn với ánh xạ đồng nhất, với ánh xạ xuyên tâm đối hay với một ánh xạ hằng không?
+15. Cho $F \colon S^2 \to S^2$ là ánh xạ $F(z) = z^3 - 3z$ trong bản đồ chiếu nổi, với $F(\infty) = \infty$. Tìm các điểm tới hạn của $F$, kể cả điểm $\infty$, và các giá trị tới hạn. Tính $\deg F$ từ các nghịch ảnh của $0$, và kiểm tra lại bằng các nghịch ảnh của $1$. Ánh xạ $F$ có đồng luân trơn với ánh xạ đồng nhất, với ánh xạ xuyên tâm đối hay với một ánh xạ hằng không?
 
 ## Bắt đầu từ đâu
 

@@ -51,7 +51,7 @@ Không gian $C_h$ là $\mathbb{C}P^2$, và $H(h) = \pm 1$. Vậy $h$ không đ�
 Theo phần 2 của @prop:cw-projective, $\mathbb{C}P^2$ là $\mathbb{C}P^1$ với một ô $4$ chiều được dán bằng ánh xạ thương $S^3 \to \mathbb{C}P^1$, chính là $h$. Ánh xạ đặc trưng của nó gửi $w \in D^4 \subseteq \mathbb{C}^2$ tới $[w_1 : w_2 : \sqrt{1 - |w|^2}]$. Vậy $C_h = \mathbb{C}P^2$. Theo @thm:cup-projective, $\alpha \smile \alpha$ sinh ra $H^4(\mathbb{C}P^2)$ với phần tử sinh $\alpha$ của $H^2$. Vậy $H(h) = \pm 1$, và $h$ không đồng luân không theo @prop:cup-hopf-basic.
 :::
 
-Mỗi ánh xạ $S^3 \to S^2$ cảm sinh $0$ trên mọi nhóm $\tilde{H}_k$, nên đồng điều không thể phát hiện ra $h$. Bất biến ban đầu của Hopf là số móc nối của các tạo ảnh của hai điểm, và số này bằng $1$ với $h$ (@exr:cup-hopf1931).
+Mỗi ánh xạ $S^3 \to S^2$ cảm sinh $0$ trên mọi nhóm $\tilde{H}_k$, nên đồng điều không thể phát hiện ra $h$. Bất biến ban đầu của Hopf là số móc nối của các nghịch ảnh của hai điểm, và số này bằng $1$ với $h$ (@exr:cup-hopf1931).
 
 ## Định lý Adams
 

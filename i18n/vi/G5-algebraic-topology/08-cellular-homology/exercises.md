@@ -147,7 +147,7 @@ Bài báo năm 1927 của Hopf mở rộng tổng chỉ số cho các trường 
 
 1. Cho $e$ là một vectơ đơn vị của $\mathbb{R}^n$. Hãy chứng tỏ rằng trường $v = (d \sigma)^{-1} e$ trên $S^n \setminus \{ N \}$ mở rộng liên tục lên $S^n$ bằng $v(N) = 0$, và rằng $N$ là không điểm duy nhất của nó.
 2. Gần $N$, hãy dùng bản đồ $w = x / |x|^2$, trong đó $x = \sigma(p)$. Hãy chứng tỏ rằng ở đó trường hướng theo phương của $e - 2 (u \cdot e) u$ tại điểm $w = t u$, với $u \in S^{n-1}$ và $t > 0$ nhỏ.
-3. Đặt $g(u) = e - 2 (u \cdot e) u$ trên $S^{n-1}$. Hãy chứng tỏ rằng $g(u) = g(-u)$, rằng $-e$ có đúng hai tạo ảnh $\pm e$, và rằng $g$ có bậc $\pm (1 + (-1)^n)$. Hãy dùng @eq:cell-symmetric và @prop:cell-antipodal.
+3. Đặt $g(u) = e - 2 (u \cdot e) u$ trên $S^{n-1}$. Hãy chứng tỏ rằng $g(u) = g(-u)$, rằng $-e$ có đúng hai nghịch ảnh $\pm e$, và rằng $g$ có bậc $\pm (1 + (-1)^n)$. Hãy dùng @eq:cell-symmetric và @prop:cell-antipodal.
 4. Hãy kết luận rằng không điểm của $v$ có chỉ số $\pm \chi(S^n)$, phù hợp với định lý của Hopf, và so sánh với @fig:cell-hairy-ball khi $n = 2$.
 :::
 

@@ -108,7 +108,7 @@ func (m Mesh) Area() float64 {
 @fig:rsf-mesh cho thấy một lưới như vậy trên mặt cầu. Với $2n \times n$ ô theo kinh độ và vĩ độ, sai số của diện tích mặt cầu $4\pi$ là $4.13 \cdot 10^{-2}$, $1.03 \cdot 10^{-2}$, $2.58 \cdot 10^{-3}$ và $6.46 \cdot 10^{-4}$ với $n = 25, 50, 100, 200$. Mỗi lần nhân đôi chia nó cho $4$, nên sai số có bậc $1/n^2$. Mặt xuyến với $A = 2$, $R = 0.8$ trên một lưới $200 \times 100$ cho $63.1486$, so với giá trị đúng $4\pi^2AR = 63.1655$.
 
 ::: figure fig:rsf-mesh {fig=g3-rsf-mesh width=1.0}
-Bên trái: một lưới của mặt cầu với $16 \times 8$ ô được cắt thành các tam giác. Bên phải: sai số của diện tích lưới theo $n$, trên các trục logarit, với một đường nét đứt có hệ số góc $-2$.
+Bên trái: một lưới của mặt cầu với $16 \times 8$ ô được cắt thành các tam giác. Bên phải: sai số của diện tích lưới theo $n$, trên các trục lôgarit, với một đường nét đứt có hệ số góc $-2$.
 :::
 
 Lưới phải luôn là một lưới tốt. Đèn lồng Schwarz của N2 (@prop:schwarz-lantern) đặt các đỉnh của nó trên một mặt trụ. Khi các đường tròn xích lại gần nhau nhanh hơn nhiều so với các điểm trên mỗi đường tròn, như với $L(m, m^3)$, các tam giác bị gấp lại và diện tích dần tới vô cùng. Trong @alg:rsf-mesh, mỗi tam giác có hai cạnh dọc theo các đường tọa độ, có độ dài bậc $1/n$, và góc giữa chúng dần tới góc giữa $\mathbf{x}_u$ và $\mathbf{x}_v$. Điều này giữ cho các tam giác gần với các mặt phẳng tiếp xúc.

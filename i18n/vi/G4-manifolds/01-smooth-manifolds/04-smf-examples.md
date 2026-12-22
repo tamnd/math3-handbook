@@ -27,7 +27,7 @@ Một không gian vectơ thực $V$ có số chiều $n$ không có tọa độ 
 ::: example ex:smf-gl (Các ma trận khả nghịch)
 Các ma trận khả nghịch cỡ $n \times n$ tạo thành tập
 $$ \mathrm{GL}_n(\mathbb{R}) = \{ A \in M(n \times n, \mathbb{R}) : \det A \ne 0 \} . $$
-Định thức là một đa thức theo $n^2$ phần tử, nên nó liên tục, và $\mathrm{GL}_n(\mathbb{R})$ là tạo ảnh của tập mở $\mathbb{R} \setminus \{ 0 \}$. Vậy nó mở trong $\mathbb{R}^{n^2}$, và @prop:smf-open-subset biến nó thành một đa tạp trơn có số chiều $n^2$. Với $n = 1$, nó là $\mathbb{R} \setminus \{ 0 \}$, hai nửa đường thẳng mở. Với mỗi $n$, các tập $\det A > 0$ và $\det A < 0$ rời nhau, mở và khác rỗng, và chúng phủ $\mathrm{GL}_n(\mathbb{R})$. Vậy nó không liên thông.
+Định thức là một đa thức theo $n^2$ phần tử, nên nó liên tục, và $\mathrm{GL}_n(\mathbb{R})$ là nghịch ảnh của tập mở $\mathbb{R} \setminus \{ 0 \}$. Vậy nó mở trong $\mathbb{R}^{n^2}$, và @prop:smf-open-subset biến nó thành một đa tạp trơn có số chiều $n^2$. Với $n = 1$, nó là $\mathbb{R} \setminus \{ 0 \}$, hai nửa đường thẳng mở. Với mỗi $n$, các tập $\det A > 0$ và $\det A < 0$ rời nhau, mở và khác rỗng, và chúng phủ $\mathrm{GL}_n(\mathbb{R})$. Vậy nó không liên thông.
 :::
 
 Nhóm $SO(3)$ nằm trong $\mathrm{GL}_3(\mathbb{R})$, nhưng nó không mở trong đó: thay đổi một chút một phần tử của một phép quay sẽ cho một ma trận không trực giao. Vậy @prop:smf-open-subset không áp dụng được cho nó. @sec:smf-rotations cho nó các bản đồ theo một cách khác.

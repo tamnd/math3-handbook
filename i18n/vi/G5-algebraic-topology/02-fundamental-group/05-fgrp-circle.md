@@ -23,7 +23,7 @@ Cho $Z$ là một không gian liên thông và cho $u, v \colon Z \to \mathbb{R}
 :::
 
 ::: proof
-Với mỗi $z$, $p(u(z)) = p(v(z))$, nên $u(z) - v(z)$ là một số nguyên. Cho $n$ là giá trị của nó tại một điểm $z_0$. Tập mà trên đó $u - v = n$ là tạo ảnh của khoảng mở $(n - \frac12, n + \frac12)$ qua ánh xạ liên tục $u - v$, nên nó mở. Nó cũng là tạo ảnh của đoạn đóng $[n - \frac12, n + \frac12]$, nên nó đóng. Nó khác rỗng, nên theo @prop:tcon-clopen nó là $Z$.
+Với mỗi $z$, $p(u(z)) = p(v(z))$, nên $u(z) - v(z)$ là một số nguyên. Cho $n$ là giá trị của nó tại một điểm $z_0$. Tập mà trên đó $u - v = n$ là nghịch ảnh của khoảng mở $(n - \frac12, n + \frac12)$ qua ánh xạ liên tục $u - v$, nên nó mở. Nó cũng là nghịch ảnh của đoạn đóng $[n - \frac12, n + \frac12]$, nên nó đóng. Nó khác rỗng, nên theo @prop:tcon-clopen nó là $Z$.
 :::
 
 Ta nâng các ánh xạ của hình vuông trước, trên một lưới các hình vuông nhỏ. Các đường đi khi đó là một trường hợp riêng.
@@ -33,7 +33,7 @@ Cho $F \colon I \times I \to S^1$ là một ánh xạ và cho $\tilde{x}_0 \in \
 :::
 
 ::: proof
-Tính duy nhất suy ra từ @lem:fgrp-unique-lift, vì $I \times I$ liên thông. Về sự tồn tại, hai cung mở $U_+ = S^1 \setminus \{ (-1, 0) \}$ và $U_- = S^1 \setminus \{ (1, 0) \}$ phủ đường tròn. Tạo ảnh $p^{-1}(U_+)$ là hợp của các khoảng mở rời nhau $(k - \frac12, k + \frac12)$, $k \in \mathbb{Z}$. Trên mỗi khoảng đó $p$ là một song ánh lên $U_+$, với nghịch đảo liên tục $(x, y) \mapsto k + \operatorname{atan2}(y, x) / 2\pi$. Điều tương tự đúng với $U_-$, với các khoảng $(k, k + 1)$ và nghịch đảo $(x, y) \mapsto k + \frac12 + \operatorname{atan2}(-y, -x) / 2\pi$.
+Tính duy nhất suy ra từ @lem:fgrp-unique-lift, vì $I \times I$ liên thông. Về sự tồn tại, hai cung mở $U_+ = S^1 \setminus \{ (-1, 0) \}$ và $U_- = S^1 \setminus \{ (1, 0) \}$ phủ đường tròn. Nghịch ảnh $p^{-1}(U_+)$ là hợp của các khoảng mở rời nhau $(k - \frac12, k + \frac12)$, $k \in \mathbb{Z}$. Trên mỗi khoảng đó $p$ là một song ánh lên $U_+$, với nghịch đảo liên tục $(x, y) \mapsto k + \operatorname{atan2}(y, x) / 2\pi$. Điều tương tự đúng với $U_-$, với các khoảng $(k, k + 1)$ và nghịch đảo $(x, y) \mapsto k + \frac12 + \operatorname{atan2}(-y, -x) / 2\pi$.
 
 Các tập $F^{-1}(U_+)$ và $F^{-1}(U_-)$ tạo thành một phủ mở của hình vuông compact. Theo @thm:cpt-lebesgue-number có một $N$ sao cho $F$ ánh xạ mỗi hình vuông nhỏ $S_{ij} = [\frac{i}{N}, \frac{i+1}{N}] \times [\frac{j}{N}, \frac{j+1}{N}]$ vào $U_+$ hoặc vào $U_-$. Ta nâng các hình vuông nhỏ từng cái một, theo từng hàng: trước hết $j = 0$ với $i = 0, 1, \dots, N - 1$, rồi $j = 1$, và cứ thế (@fig:fgrp-lifting-square).
 

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:fsp-pointwise
 1. Có, về ánh xạ $0$: với mỗi $x$, các số $x/n$ dần về $0$. Theo @prop:fsp-pointwise-product, dãy hội tụ về $0$ trong $\mathbb{R}^{\mathbb{R}}$.
 2. Có, về $0$. Tại $x = 0$ mọi giá trị đều bằng $0$. Tại $x > 0$ ta có $1/n < x$ với $n$ đủ lớn, và khi đó $f_n(x) = 0$. Các giá trị $n$ tăng lên, nhưng mỗi điểm chỉ gặp một trong số chúng.
-3. Có. Ánh xạ $f \mapsto f(1) - f(0)$ liên tục, vì mỗi phép chiếu liên tục, và tập đã cho là tạo ảnh của tập đóng $[0, \infty)$.
+3. Có. Ánh xạ $f \mapsto f(1) - f(0)$ liên tục, vì mỗi phép chiếu liên tục, và tập đã cho là nghịch ảnh của tập đóng $[0, \infty)$.
 :::
 
 ::: answer chk:fsp-uniform
@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:fsp-compact-open
 1. Đó là tập các hàm liên tục có $f(x) > 0$ với mọi $x$. Tập này mở theo mêtric đều: $f$ có giá trị nhỏ nhất $m > 0$ trên $[0, 1]$, và hình cầu bán kính $\min(m, 1)$ quanh $f$ nằm trong tập.
 2. Một ánh xạ gửi $K \cup K'$ vào $U$ khi và chỉ khi nó gửi $K$ vào $U$ và gửi $K'$ vào $U$.
-3. Có. Ánh xạ $f \mapsto f(0)$ liên tục, vì $V(\{ 0 \}, U)$ là mở, và tập đã cho là tạo ảnh của tập đóng $\{ 0 \}$.
+3. Có. Ánh xạ $f \mapsto f(0)$ liên tục, vì $V(\{ 0 \}, U)$ là mở, và tập đã cho là nghịch ảnh của tập đóng $\{ 0 \}$.
 :::
 
 ::: answer chk:fsp-evaluation
@@ -64,7 +64,7 @@ Ngược lại, cho $f_i(x) \to f(x)$ với mỗi $x$, và cho $W$ là một lâ
 :::
 
 ::: solution exr:fsp-discrete
-Mỗi tập con của $X$ là mở, nên mỗi tạo ảnh là mở, và mỗi ánh xạ là liên tục. Mỗi điểm của $X$ là một tập mở, nên hữu hạn điểm phủ một tập compact của $X$, và tập đó hữu hạn. Với $K = \{ x_1, \dots, x_k \}$,
+Mỗi tập con của $X$ là mở, nên mỗi nghịch ảnh là mở, và mỗi ánh xạ là liên tục. Mỗi điểm của $X$ là một tập mở, nên hữu hạn điểm phủ một tập compact của $X$, và tập đó hữu hạn. Với $K = \{ x_1, \dots, x_k \}$,
 $$ V(K, U) = \{ f : f(x_1) \in U \} \cap \dots \cap \{ f : f(x_k) \in U \} , $$
 là một giao hữu hạn các tập tiền cơ sở của tôpô tích. Ngược lại, mỗi tập tiền cơ sở $\{ f : f(x) \in U \}$ của tôpô tích là $V(\{ x \}, U)$. Vậy mỗi tiền cơ sở nằm trong tôpô kia, và hai tôpô bằng nhau.
 :::
@@ -74,7 +74,7 @@ Cho $f, g \colon X \to C$ liên tục, và đặt $H(x, t) = (1 - t) f(x) + t g(
 :::
 
 ::: solution exr:fsp-lean
-Mathlib cho $C(X, Y)$ tôpô compact-mở. Phép định giá là `continuous_eval`, và hai nửa của luật mũ là `ContinuousMap.curry` và `ContinuousMap.uncurry`.
+Mathlib cho $C(X, Y)$ tôpô compact-mở. Phép lấy giá trị là `continuous_eval`, và hai nửa của luật mũ là `ContinuousMap.curry` và `ContinuousMap.uncurry`.
 
 ```lean
 import Mathlib

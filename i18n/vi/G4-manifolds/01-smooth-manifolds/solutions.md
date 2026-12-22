@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:smf-charts
 1. Ở đây $1 - z = 0.2$ và $1 + z = 1.8$. Vậy $\varphi_N(0, 0.6, 0.8) = (0, 3)$ và $\varphi_S(0, 0.6, 0.8) = (0, 1/3)$. Điểm thứ nhất có bình phương độ dài là $9$, và $(0, 3)/9 = (0, 1/3)$.
 2. Theo @eq:smf-stereo-inverse với $\lVert \mathbf{u} \rVert^2 = 1$, $\varphi_N^{-1}(1, 0) = (2, 0, 0)/2 = (1, 0, 0)$, một điểm của xích đạo. Với $\mathbf{u} = \mathbf{0}$, $\varphi_N^{-1}(0, 0) = (0, 0, -1)$, cực nam.
-3. Không. Giả sử một lân cận của gốc tọa độ đồng phôi với một tập mở của $\mathbb{R}$. Tạo ảnh của khoảng quanh ảnh của gốc là một lân cận $U$ đồng phôi với một khoảng mở. Vậy $U$ bỏ đi gốc có đúng hai thành phần liên thông. Nhưng $U$ chứa một đoạn ngắn của mỗi nửa trục trong bốn nửa trục, nên $U$ bỏ đi gốc tách thành ít nhất bốn mảnh mở rời nhau.
+3. Không. Giả sử một lân cận của gốc tọa độ đồng phôi với một tập mở của $\mathbb{R}$. Nghịch ảnh của khoảng quanh ảnh của gốc là một lân cận $U$ đồng phôi với một khoảng mở. Vậy $U$ bỏ đi gốc có đúng hai thành phần liên thông. Nhưng $U$ chứa một đoạn ngắn của mỗi nửa trục trong bốn nửa trục, nên $U$ bỏ đi gốc tách thành ít nhất bốn mảnh mở rời nhau.
 :::
 
 ::: answer chk:smf-atlases

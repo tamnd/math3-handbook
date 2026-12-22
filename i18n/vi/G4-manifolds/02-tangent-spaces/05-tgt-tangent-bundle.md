@@ -32,7 +32,7 @@ Ta kiểm tra các điều kiện của bổ đề bản đồ @thm:smf-chart-le
 3. Cho $\tau = \psi \circ \varphi^{-1}$ là ánh xạ chuyển của hai bản đồ $(x^i)$ và $(\tilde{x}^j)$. Theo @eq:tgt-change-components, các thành phần thay đổi theo ma trận Jacobi của $\tau$, nên
 $$ \tilde{\psi} \circ \tilde{\varphi}^{-1}(\mathbf{x}, \mathbf{v}) = \big( \tau(\mathbf{x}), \, D\tau(\mathbf{x}) \mathbf{v} \big) . $$ {#eq:tgt-bundle-transition}
 Các phần tử của $D\tau(\mathbf{x})$ trơn theo $\mathbf{x}$, nên ánh xạ này trơn.
-4. $M$ được phủ bởi một họ đếm được các miền bản đồ, vì nó đếm được thứ hai, và các tạo ảnh của chúng phủ $TM$.
+4. $M$ được phủ bởi một họ đếm được các miền bản đồ, vì nó đếm được thứ hai, và các nghịch ảnh của chúng phủ $TM$.
 5. Cho $\xi \ne \eta$ trong $TM$. Nếu $\pi(\xi) = \pi(\eta)$ thì có một miền bản đồ chứa cả hai. Nếu không, vì $M$ Hausdorff nên $\pi(\xi)$ và $\pi(\eta)$ nằm trong hai miền bản đồ rời nhau $U$ và $V$, và khi đó $\pi^{-1}(U)$ và $\pi^{-1}(V)$ rời nhau.
 
 Vậy $TM$ là một đa tạp tôpô $2n$ chiều, và các bản đồ tự nhiên tạo thành một tập bản đồ trơn. Trong bản đồ tự nhiên và $\varphi$, biểu diễn địa phương của $\pi$ là $(\mathbf{x}, \mathbf{v}) \mapsto \mathbf{x}$, một ánh xạ trơn.

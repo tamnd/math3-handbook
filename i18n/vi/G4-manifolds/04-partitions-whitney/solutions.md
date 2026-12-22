@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pou-degree-mod-2
-1. Ánh xạ xuyên tâm đối là một vi phôi, nên mỗi giá trị là chính quy với một tạo ảnh, và $\deg_2 = 1$.
+1. Ánh xạ xuyên tâm đối là một vi phôi, nên mỗi giá trị là chính quy với một nghịch ảnh, và $\deg_2 = 1$.
 2. Các nghiệm của $2\theta \equiv \pi \pmod{2\pi}$ là $\theta = \pi/2$ và $\theta = 3\pi/2$. Có hai nghiệm, một số chẵn, phù hợp với $\deg_2 = 0$.
 3. Cả hai đều giữ cố định $\mathbf{0}$. Một phép quay với góc không phải là bội của $2\pi$ không giữ cố định điểm nào khác.
 :::
@@ -71,7 +71,7 @@ Hàm $\psi_k$ bằng $1$ khi $S(x - k + 1/2) = 1$ và $S(x - k - 1/2) = 0$, tứ
 :::
 
 ::: solution exr:pou-cube-map
-Theo góc, $F$ là $\theta \mapsto 3\theta$. Các tạo ảnh của $w = e^{i\phi}$ là $e^{i(\phi + 2\pi j)/3}$ với $j = 0, 1, 2$. Đạo hàm bằng $3 \ne 0$, nên mỗi điểm là chính quy. Vậy $\deg_2 F = 1$, và số đếm có dấu là $3$. Ánh xạ $G$ là $\theta \mapsto -3\theta$. Các tạo ảnh của $w$ là $e^{-i(\phi + 2\pi j)/3}$, cũng là ba điểm chính quy, nhưng mỗi điểm mang dấu $-1$. Vậy $\deg_2 G = 1$, và số đếm có dấu là $-3$.
+Theo góc, $F$ là $\theta \mapsto 3\theta$. Các nghịch ảnh của $w = e^{i\phi}$ là $e^{i(\phi + 2\pi j)/3}$ với $j = 0, 1, 2$. Đạo hàm bằng $3 \ne 0$, nên mỗi điểm là chính quy. Vậy $\deg_2 F = 1$, và số đếm có dấu là $3$. Ánh xạ $G$ là $\theta \mapsto -3\theta$. Các nghịch ảnh của $w$ là $e^{-i(\phi + 2\pi j)/3}$, cũng là ba điểm chính quy, nhưng mỗi điểm mang dấu $-1$. Vậy $\deg_2 G = 1$, và số đếm có dấu là $-3$.
 :::
 
 ::: solution exr:pou-height-squared

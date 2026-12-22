@@ -17,7 +17,7 @@ Cho $p \colon \tilde{X} \to X$ là một ánh xạ. Một tập mở $U \subsete
 @fig:covr-evenly-covered cho thấy một tập được phủ đều. Một tập con mở của một tập được phủ đều cũng được phủ đều. Ta không đòi hỏi $p$ là toàn ánh, và thớ trên một điểm có thể rỗng. Một ánh xạ phủ là một phép đồng phôi địa phương: mỗi điểm $\tilde{x}$ nằm trong một lá $V$, và $p$ ánh xạ $V$ đồng phôi lên một tập mở. Vậy $p$ là một ánh xạ mở, và các thớ là các không gian con rời rạc của $\tilde{X}$.
 
 ::: figure fig:covr-evenly-covered {fig=g5-covr-evenly-covered width=0.8}
-Một tập được phủ đều. Không gian đáy $X$ nằm ở dưới cùng, với một tập mở $U$. Phía trên nó, $p^{-1}(U)$ là hợp của ba tập mở rời nhau $V_1$, $V_2$ và $V_3$, và các mũi tên cho thấy $p$ ánh xạ mỗi tập đó lên $U$. Điểm $x$ của $U$ có một tạo ảnh trong mỗi lá.
+Một tập được phủ đều. Không gian đáy $X$ nằm ở dưới cùng, với một tập mở $U$. Phía trên nó, $p^{-1}(U)$ là hợp của ba tập mở rời nhau $V_1$, $V_2$ và $V_3$, và các mũi tên cho thấy $p$ ánh xạ mỗi tập đó lên $U$. Điểm $x$ của $U$ có một nghịch ảnh trong mỗi lá.
 :::
 
 ::: lemma lem:covr-sheets-constant (Số lá)

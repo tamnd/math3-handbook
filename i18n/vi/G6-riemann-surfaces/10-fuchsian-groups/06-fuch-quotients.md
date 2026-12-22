@@ -42,7 +42,7 @@ N5 chứng minh rằng $j$ chỉnh hình và bất biến, và tìm các giá tr
 $$ \big( 2n (2n - 1) - 12 \big) a_n = 6 \sum_{k = 1}^{n - 2} a_k a_{n - 1 - k} . $$
 Vậy $g_2$ và $g_3$ xác định mọi $a_n$. Hai hàm $\wp$ trùng nhau gần $0$, do đó trùng nhau khắp nơi, và chúng có cùng các cực điểm. Vậy $\Lambda = \Lambda'$ sau phép co dãn. Theo @prop:ell-similar-lattices, các điểm nằm trên cùng một quỹ đạo.
 
-*Điểm nhọn.* Trong bản đồ tại $\infty$, hàm $j$ đơn ánh trên một đĩa thủng $D^*$. Ở đó nó bỏ qua các giá trị mà nó nhận trên một tập mở của $H/\operatorname{PSL}(2, \mathbb{Z})$ nằm xa $D^*$. Theo @thm:laur-casorati-weierstrass, điểm bất thường không phải là cốt yếu. Vậy $j$ là một ánh xạ chỉnh hình $X(1) \to \mathbb{P}^1$. Mỗi giá trị khác $j(\infty)$ được nhận nhiều nhất một lần, và một giá trị như vậy mà không là điểm rẽ nhánh có số tạo ảnh bằng bậc. Vậy bậc là $1$ (@thm:brc-degree), và $j$ là song chỉnh hình. Nó hữu hạn trên $H$ và nhận giá trị $\infty$, nên $j(\infty) = \infty$.
+*Điểm nhọn.* Trong bản đồ tại $\infty$, hàm $j$ đơn ánh trên một đĩa thủng $D^*$. Ở đó nó bỏ qua các giá trị mà nó nhận trên một tập mở của $H/\operatorname{PSL}(2, \mathbb{Z})$ nằm xa $D^*$. Theo @thm:laur-casorati-weierstrass, điểm kỳ dị không phải là cốt yếu. Vậy $j$ là một ánh xạ chỉnh hình $X(1) \to \mathbb{P}^1$. Mỗi giá trị khác $j(\infty)$ được nhận nhiều nhất một lần, và một giá trị như vậy mà không là điểm rẽ nhánh có số nghịch ảnh bằng bậc. Vậy bậc là $1$ (@thm:brc-degree), và $j$ là song chỉnh hình. Nó hữu hạn trên $H$ và nhận giá trị $\infty$, nên $j(\infty) = \infty$.
 :::
 
 Điều này cũng chứng minh điều mà @thm:ell-uniformization phát biểu không chứng minh, rằng $j$ ánh xạ $H$ lên $\mathbb{C}$ và tách các quỹ đạo.

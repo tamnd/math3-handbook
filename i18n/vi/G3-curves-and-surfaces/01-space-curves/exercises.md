@@ -39,7 +39,7 @@ Tìm độ cong và độ xoắn của đường đinh ốc nón $(t\cos t, \, t
 :::
 
 ::: exercise exr:scv-log-spiral {level=2}
-Tìm đường cong phẳng tốc độ đơn vị với $\kappa(s) = 1/s$ với $s > 0$, điểm $\boldsymbol{\beta}(1) = \tfrac{1}{2}(1, -1)$ và $\mathbf{T}(1) = (1, 0)$. Chứng tỏ rằng nó là một đường xoắn ốc logarit $r = a e^{\varphi}$ trong tọa độ cực.
+Tìm đường cong phẳng tốc độ đơn vị với $\kappa(s) = 1/s$ với $s > 0$, điểm $\boldsymbol{\beta}(1) = \tfrac{1}{2}(1, -1)$ và $\mathbf{T}(1) = (1, 0)$. Chứng tỏ rằng nó là một đường xoắn ốc lôgarit $r = a e^{\varphi}$ trong tọa độ cực.
 :::
 
 ::: exercise exr:scv-sphere-curvature {level=2}

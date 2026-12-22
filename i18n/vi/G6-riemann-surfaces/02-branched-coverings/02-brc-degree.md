@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bốn ánh xạ của Mục 2.1 nhận hầu hết các giá trị cùng một số lần. Mục này chứng tỏ rằng điều đó đúng với mọi ánh xạ chỉnh hình khác hằng giữa các mặt compact, một khi các tạo ảnh được đếm cả bội.
+Bốn ánh xạ của Mục 2.1 nhận hầu hết các giá trị cùng một số lần. Mục này chứng tỏ rằng điều đó đúng với mọi ánh xạ chỉnh hình khác hằng giữa các mặt compact, một khi các nghịch ảnh được đếm cả bội.
 
 ## Bội
 

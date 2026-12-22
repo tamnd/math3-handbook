@@ -72,7 +72,7 @@ $$ \int_{e_1}^\infty \frac{dx}{\sqrt{(x - e_1)(x - e_2)(x - e_3)}} = \int_0^\inf
 Với $y^2 = x^3 - x$, các nghiệm là $1, 0, -1$, và tích phân bằng $\pi/M(\sqrt{2}, 1)$. Ba bước từ $(a_0, b_0) = (\sqrt{2}, 1)$ cho $a_3 = 1.1981402348$ và $b_3 = 1.1981402347$. Vậy $M(\sqrt{2}, 1) = 1.19814023 \ldots$, tích phân bằng $2.62205755 \ldots$, và chu kỳ thực là $\varpi_1 = 5.24411510 \ldots$ (@fig:sdf-agm).
 
 ::: figure fig:sdf-agm {fig=g6-sdf-agm width=0.95}
-(a) Các điểm thực của $y^2 = x^3 - x$. Nhánh nằm trên $x \geq 1$ khép lại tại $\infty$, và tích phân của $dx/y$ dọc nhánh này là chu kỳ thực. (b) Các trung bình $a_n$ và $b_n$ xuất phát từ $a_0 = \sqrt{2}$ và $b_0 = 1$. (c) Khoảng cách $a_n - b_n$ trên thang logarit. Số chữ số đúng tăng khoảng gấp đôi sau mỗi bước.
+(a) Các điểm thực của $y^2 = x^3 - x$. Nhánh nằm trên $x \geq 1$ khép lại tại $\infty$, và tích phân của $dx/y$ dọc nhánh này là chu kỳ thực. (b) Các trung bình $a_n$ và $b_n$ xuất phát từ $a_0 = \sqrt{2}$ và $b_0 = 1$. (c) Khoảng cách $a_n - b_n$ trên thang lôgarit. Số chữ số đúng tăng khoảng gấp đôi sau mỗi bước.
 :::
 
 ::: algorithm alg:sdf-agm (Chu kỳ của một đa thức bậc ba có ba nghiệm thực)
