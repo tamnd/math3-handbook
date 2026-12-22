@@ -21,7 +21,7 @@ For nonzero fractional ideals $I$ and $J$ of $R$, $I \oplus J \cong R \oplus IJ$
 :::
 
 ::: proof
-Multiplying $J$ by an element of $R$ changes both sides only by isomorphisms, so let $J \subseteq R$. By @prop:dede-crt there is a nonzero $\lambda \in I^{-1}$ with $v_{\mathfrak{p}}(\lambda) = v_{\mathfrak{p}}(I^{-1})$ for every prime $\mathfrak{p}$ that divides $J$. Then $I' = \lambda I$ is an ideal of $R$, and no prime divides both $I'$ and $J$. So $I' + J = R$. The map
+Multiplying $J$ by a nonzero element of $R$ changes both sides only by isomorphisms, so let $J \subseteq R$. By @prop:dede-crt there is a nonzero $\lambda \in I^{-1}$ with $v_{\mathfrak{p}}(\lambda) = v_{\mathfrak{p}}(I^{-1})$ for every prime $\mathfrak{p}$ that divides $J$. Then $I' = \lambda I$ is an ideal of $R$, and no prime divides both $I'$ and $J$. So $I' + J = R$. The map
 $$ I' \oplus J \to R, \qquad (a, b) \mapsto a + b $$
 is surjective, and its kernel is $\{(c, -c) : c \in I' \cap J\} \cong I' \cap J$. This is $I'J$, since the ideals are coprime. As $R$ is free, the sequence splits, and $I \oplus J \cong I' \oplus J \cong R \oplus I'J \cong R \oplus IJ$.
 :::

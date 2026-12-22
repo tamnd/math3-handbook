@@ -1,0 +1,3 @@
+# The labels of figs/C6/c6-ltis-impulse.py in Vietnamese.
+# Alt: Hai cột đồ thị với các mẫu vẽ thành chấm trên các thanh đứng. Bên trái, đầu vào 1, 2, -1 ở trên cùng, và bên dưới là ba xung: chiều cao 1 tại thời điểm 0, chiều cao 2 tại thời điểm 1 và chiều cao -1 tại thời điểm 2. Bên phải, mỗi xung có một đáp ứng bắt đầu tại thời điểm của xung với chiều cao của xung và giảm dần theo thừa số 0.7. Đầu ra ở trên cùng là tổng: 1, 2.7, 0.89, rồi giảm chậm.
+# All labels of this figure are formulas, so the map is empty.
