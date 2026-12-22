@@ -45,8 +45,8 @@ ALT = ("Two panels. On the left three curves start at 1. The curve for hyperboli
 def balls(a, b):
     tx = [(0.5, "0.5"), (1, "1")]
     p = Plot(a, (0, 1.25), (0.65, 1.38), xlabel="r", xticks=tx, yticks=[(0.8, "0.8"), (1, "1"), (1.2, "1.2")])
-    p.path([(0, 1), (1.2, 1)], color="ink", width=1.0)
-    for k, c in ((-1, "accent"), (1, "series2")):
+    p.path([(0, 1), (1.2, 1)], color="muted", width=0.9)
+    for k, c in ((-1, "accent"), (1, "ink")):
         p.f(lambda r: 1 - k * r * r / 5, 0, 1.2, color="muted", width=0.9, dash="dashed")
         p.f(lambda r: ratio(r, k), 0, 1.2, color=c, width=1.2)
     p.label((1.2, ratio(1.2, -1)), r"\mathbb{H}^3")
@@ -55,7 +55,7 @@ def balls(a, b):
     q = Plot(b, (0, 1.25), (0, 0.025), xlabel="r", xticks=tx, yticks=[(0.01, "0.01"), (0.02, "0.02")])
     q.path([(0, 2 / 105), (1.2, 2 / 105)], color="muted", width=0.7, dash="dashed")
     q.f(lambda r: rest(r, -1), 0.001, 1.2, color="accent", width=1.2)
-    q.f(lambda r: rest(r, 1), 0.001, 1.2, color="series2", width=1.2)
+    q.f(lambda r: rest(r, 1), 0.001, 1.2, color="ink", width=1.2)
     q.label((1.2, rest(1.2, -1)), r"\mathbb{H}^3")
     q.label((1.2, rest(1.2, 1)), "S^3")
     q.label((0.35, 2 / 105), r"\frac{2}{105}", pos="below", gap=5)
