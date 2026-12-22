@@ -2,7 +2,7 @@
 title: Time and energy
 ---
 
-Chapter 2 proved that the energy is constant when $L$ does not depend on $t$. This is a symmetry under shifts of time. But such a shift is not a map of $Q$. We add the time to the configuration space [@josesaletan1998, Chapter 3; @landau1976, §6].
+Chapter 2 proved that the energy is constant when $L$ does not depend on $t$. This is a symmetry under shifts of time. But such a shift is not a map of $Q$. We add the time to the configuration space [@arnold1989, §20].
 
 ## Time as a coordinate
 
@@ -64,6 +64,6 @@ The proof is @exr:symn-boost. The formula for $\mathbf{K}$ contains $t$. So $\ma
 
 ::: check chk:symn-time
 1. Compute $\hat{L}$ for $L = \frac12mv^2 - U(q)$, and check that $\partial\hat{L}/\partial u = -E$.
-2. A bead moves on a hoop that a motor turns at a constant rate. Is the energy function constant? Is it $T + U$?
+2. A bead moves on a hoop that a motor turns about its vertical diameter at a constant rate. Is the energy function constant? Is it $T + U$?
 3. For a free point on a line, write $K = mx - tp$ along $x = x_0 + v_0t$. What is its value?
 :::

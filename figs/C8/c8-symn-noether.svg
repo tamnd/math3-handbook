@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.41pt" height="176.43pt" viewBox="0 0 370.41 176.43">
 <!-- figure c8-symn-noether from figs/C8/c8-symn-noether.py, function noether; fig:symn-noether -->
-<metadata id="m3-figure">{"name": "c8-symn-noether", "source": "figs/C8/c8-symn-noether.py", "function": "noether", "labels": ["fig:symn-noether"], "sha256": "d2787f9e6d79a8cd441923358f9be80c09d6634b332afbc10f053f2c654e510c", "alt": "Two panels. The first has the angle to the right and the height upward, with gray parallel lines of slope one half. A curve starts near the origin and rises to the right, and it waves across the lines. The second shows two waves against the time that are mirror images of each other, and a level line for their sum at 1.4."}</metadata>
+<metadata id="m3-figure">{"name": "c8-symn-noether", "source": "figs/C8/c8-symn-noether.py", "function": "noether", "labels": ["fig:symn-noether"], "sha256": "ea10ed54f59312ed126e9276f243e03eb6540951e367d2b540379ca631c03d08", "alt": "Two panels. The first has the angle to the right and the height upward, with gray parallel lines of slope one half. A curve starts near the origin and rises to the right, and it waves across the lines. The second shows two waves against the time that are mirror images of each other, and a level line for their sum at 1.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

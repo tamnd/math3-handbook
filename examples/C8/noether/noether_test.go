@@ -48,9 +48,8 @@ func TestThreeBodies(t *testing.T) {
 	for i := 0; i < 2; i++ {
 		a, b := l3[i]/l3[i+1], e3[i]/e3[i+1]
 		t.Log("factors", a, b)
-		if a < 12 || a > 20 || b < 12 || b > 20 {
-			t.Errorf("halving the step divides the errors by %g and %g", a, b)
-		}
+		near(t, "printed factor of M", a, []float64{18.2, 16.9}[i], 0.05)
+		near(t, "printed factor of E", b, []float64{14.6, 15.3}[i], 0.05)
 	}
 }
 
@@ -124,6 +123,9 @@ func TestSimilar(t *testing.T) {
 		b := Radial(c, 1.2/math.Sqrt(c), 2000)
 		t.Log(c, a, b, b/a)
 		near(t, "ratio of periods", b/a, math.Pow(c, 1.5), 1e-9)
+		if c == 2.25 {
+			near(t, "printed period", b, 50.60246, 5e-6)
+		}
 	}
 }
 

@@ -16,7 +16,7 @@ $$ \mathbf{A} \cdot \mathbf{w} = m\bigl( \lvert\mathbf{v}\rvert^2(\mathbf{x} \cd
 Put $\mathbf{x} = \mathbf{w}$ and let $\mathbf{v} = s\mathbf{n}$ with a unit vector $\mathbf{n}$ orthogonal to $\mathbf{w}$. The right side is $ms^2\lvert\mathbf{w}\rvert^2 - k\lvert\mathbf{w}\rvert$, which has degree $2$ in $s$. So the two functions are different.
 :::
 
-The function $f$ in the statement also covers fields that keep $L$ up to a time derivative, as in @prop:symn-up-to-derivative. The proposition speaks only of fields on $Q$. The symmetry of $\mathbf{A}$ mixes positions and velocities, and Chapter 7 builds the tools for it. Chapter 8 shows that $\mathbf{M}$ and $\mathbf{A}$ close under the Poisson bracket, as the generators of a larger group do.
+The function $f$ in the statement also covers fields that keep $L$ up to a time derivative, as in @prop:symn-up-to-derivative. There $X$ and $f$ may also depend on $t$, and the same proof holds at each fixed time. The proposition speaks only of fields on $Q$. The symmetry of $\mathbf{A}$ mixes positions and velocities, and Chapter 7 builds the tools for it. Chapter 8 shows that $\mathbf{M}$ and $\mathbf{A}$ close under the Poisson bracket, as the generators of a larger group do.
 
 ## Orbits of one energy
 

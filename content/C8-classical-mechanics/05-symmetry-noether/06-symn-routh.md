@@ -56,7 +56,7 @@ $$ R = \tfrac12m\ell^2\theta'^2 - U_{\mathrm{eff}}(\theta) , \qquad U_{\mathrm{e
 So the pendulum in space is a point on the interval $0 < \theta < \pi$. For $c \ne 0$ the potential grows to $+\infty$ at both ends. A motion with the energy $E$ stays where $U_{\mathrm{eff}} \le E$, so it never reaches the poles, where the chart fails.
 
 ::: pitfall pit:symn-poles (Zero vertical angular momentum)
-For $c = 0$ the wall at $\theta = 0$ is absent. The bob swings in a vertical plane and passes through the lowest point, where $\varphi$ jumps by $\pi$. The reduction holds only between two passages. For the whole motion use the angle of the plane pendulum, which may be negative.
+For $c = 0$ both walls are absent. The bob stays in a vertical plane. When it passes through the lowest or the highest point, $\varphi$ jumps by $\pi$. The reduction holds only between two passages. For the whole motion use the angle of the plane pendulum, which may be negative.
 :::
 
 ::: example ex:symn-spherical (A pendulum thrown sideways)

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Noether published her two theorems in 1918 [@noether1918] (@exr:symn-noether1918). They hold for integrals over any number of variables, and mechanics is the case of one variable. She joined the calculus of variations with Lie's theory of groups of transformations [@lie1888]. Jacobi gave the integral of the turning frame in 1836, in a note on a special case of the problem of three bodies [@jacobi1836] (@exr:symn-jacobi).
+Noether published her two theorems in 1918 [@noether1918] (@exr:symn-noether1918). They hold for integrals over any number of variables, and mechanics is the case of one variable. She joined the calculus of variations with Lie's theory of groups of transformations [@lie1888]. Jacobi gave the integral of the turning frame in 1836, in a letter to the Paris Academy on a special case of the problem of three bodies [@jacobi1836] (@exr:symn-jacobi).
 
 ## Where it goes
 

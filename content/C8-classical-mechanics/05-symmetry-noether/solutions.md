@@ -61,7 +61,7 @@ $p_y = my' + eBx$ is constant. Call it $eBx_0$, so $my' = -eB(x - x_0)$. Lagrang
 ::: solution exr:symn-lifts
 All four maps keep $U = x^2y^2$. By @prop:symn-natural a symmetry must also be an isometry. The first three are linear and orthogonal, so they are symmetries. The fourth changes the length of $(1, 0)$, so it is not. The potential is not constant on any line or circle of the plane except on the axes, so no one-parameter group of isometries of the plane keeps it. Noether's theorem gives no integral from maps of $Q$. (The energy is still constant.)
 
-In detail, a one-parameter group of isometries of the plane is trivial, or consists of shifts, or consists of rotations about a point. The orbits of the shifts are all lines of one direction, and those of the rotations are all circles about one point. On such a line that is not an axis, or on such a circle, $x^2y^2$ is not constant.
+In detail, a one-parameter group of isometries of the plane is trivial, or consists of shifts, or consists of rotations about a point. The orbits of the shifts are all lines of one direction, and those of the rotations are all circles about one point. On a line that is not an axis, $x^2y^2$ is a polynomial of degree $2$ or $4$ in the parameter, so it is not constant. It is not constant on a circle either, since no circle lies in the two axes or in a hyperbola $xy = c$.
 :::
 
 ::: solution exr:symn-screw-chart
@@ -89,7 +89,7 @@ A start along a parallel has $\cos\alpha = 1$ and $r = r_0$ (or $\cos\alpha = -1
 ::: solution exr:symn-so2
 A rotation keeps $\lvert\mathbf{v}\rvert$ and the determinant $x_1v_2 - x_2v_1$, so it keeps $L$. With $\partial L/\partial\mathbf{v} = m\mathbf{v} + \frac12eB(-x_2, x_1)$ and $\xi_Q = \xi(-x_2, x_1)$,
 $$ J = m(x_1v_2 - x_2v_1) + \tfrac12eB\lvert\mathbf{x}\rvert^2 . $$
-$J$ is constant by @thm:symn-momentum-map. So the angular momentum $m(x_1v_2 - x_2v_1)$ changes when $\lvert\mathbf{x}\rvert$ changes. It is constant only on circles about the origin and for the point at rest.
+$J$ is constant by @thm:symn-momentum-map. So the angular momentum $m(x_1v_2 - x_2v_1)$ changes when $\lvert\mathbf{x}\rvert$ changes. For $eB \ne 0$ it is constant only on circles about the origin and for the point at rest.
 :::
 
 ::: solution exr:symn-oscillator

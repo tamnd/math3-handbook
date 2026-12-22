@@ -24,7 +24,6 @@ TS = np.linspace(0, T1, 1201)
 assert np.max(np.abs(S[:, 2] + S[:, 3] / 2 - 1.4)) < 1e-12
 EN = (S[:, 2] ** 2 + S[:, 3] ** 2) / 2 + np.cos(S[:, 0] - 2 * S[:, 1])
 assert np.max(np.abs(EN - EN[0])) < 1e-9
-      "phi'", S[:, 2].min(), S[:, 2].max(), "z'/2", S[:, 3].min() / 2, S[:, 3].max() / 2)
 PM, ZM = float(S[:, 0].max()) + 0.6, float(S[:, 1].max()) + 0.4
 
 ALT = ("Two panels. The first has the angle to the right and the height upward, with gray parallel lines of slope one "

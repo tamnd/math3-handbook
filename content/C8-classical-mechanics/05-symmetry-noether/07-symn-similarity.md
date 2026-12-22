@@ -11,8 +11,8 @@ $$ U(c\mathbf{x}) = c^kU(\mathbf{x}) , \qquad c > 0 , \ \mathbf{x} \in Q . $$ {#
 Gravity has $k = -1$, springs have $k = 2$, and the weight $U = mgz$ has $k = 1$.
 
 ::: proposition prop:symn-similarity (Similar motions)
-Let $U$ be smooth on $Q$ and homogeneous of degree $k$. Let $\mathbf{x}(t)$, $t \in J$, be a solution of $m_i\mathbf{x}_i'' = -\partial U/\partial\mathbf{x}_i$. For $c > 0$ let $\lambda = c^{1 - k/2}$. Then
-$$ \mathbf{y}(t) = c\,\mathbf{x}(t/\lambda) , \qquad t \in \lambda J , $$ {#eq:symn-similar}
+Let $U$ be smooth on $Q$ and homogeneous of degree $k$. Let $\mathbf{x}(t)$, $t \in (a, b)$, be a solution of $m_i\mathbf{x}_i'' = -\partial U/\partial\mathbf{x}_i$. For $c > 0$ let $\lambda = c^{1 - k/2}$. Then
+$$ \mathbf{y}(t) = c\,\mathbf{x}(t/\lambda) , \qquad t \in (\lambda a, \lambda b) , $$ {#eq:symn-similar}
 is a solution too. Its velocities are $c^{k/2}$ times the old ones, its energy is $c^k$ times and its angular momentum $c^{1 + k/2}$ times the old one.
 :::
 
@@ -38,7 +38,7 @@ Take the running orbit of @ex:nwtn-running-elements and the factor $c = 2.25$. T
 The running Kepler orbit and the similar orbit with $c = 2.25$, with the sun at the common focus. The dots divide each period into $12$ equal times. Dots of the same phase lie on one ray from the sun.
 :::
 
-The maps of @prop:symn-similarity take motions to motions, but they are not symmetries of $L$. Along the new motion, $L$ has $c^k$ times its old value. So Noether's theorem does not apply, and we get a scaling law and no integral.
+The maps of @prop:symn-similarity take motions to motions, but they are not symmetries of $L$. Along the new motion, $L$ has $c^k$ times its old value. The action gets the factor $c^{1 + k/2}$. So for $k \ne -2$ Noether's theorem does not apply, and we get a scaling law and no integral. For $k = -2$ the maps of positions and times keep $\hat{L}$ of @eq:symn-extended, and $\sum_i m_i\mathbf{x}_i \cdot \mathbf{x}_i' - 2Et$ is constant.
 
 ## The virial theorem
 
