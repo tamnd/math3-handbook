@@ -11,7 +11,7 @@ is also Lipschitz with $v(x, 0) = 0$. For $|x| > \frac t2$ it is $0$. For $0 < |
 :::
 
 ::: figure fig:phj-two-solutions {fig=n9-phj-two-solutions width=0.95}
-Two Lipschitz solutions of $u_t + \frac12 (u_x)^2 = 0$ almost everywhere with the data $0$. (a) In the $(x, t)$ plane, $v = \min(0, |x| - \frac t2)$ is negative in the shaded wedge $|x| < \frac t2$. The numbers are the slopes $v_x$. (b) The graphs at the time $t = 2$. The Hopf-Lax solution is $0$. The graph of $v$ has a corner at $x = 0$ that points down.
+Two Lipschitz solutions of $u_t + \frac12 (u_x)^2 = 0$ almost everywhere with the data $0$. (a) In the $(x, t)$ plane, $v = \min(0, |x| - \frac t2)$ is negative in the shaded wedge $|x| < \frac t2$. The thin lines are characteristics, and the numbers are the slopes $v_x$. (b) The graphs at the time $t = 2$. The Hopf-Lax solution is $0$. The graph of $v$ has a corner at $x = 0$ that points down.
 :::
 
 Compare the corners. The solution $-|x| - \frac t2$ has a corner that points up, and the characteristics run into it from both sides. The corner of $v$ points down. Characteristics leave it, and nothing in the data prescribes what they carry. The next condition forbids such corners.
@@ -74,7 +74,7 @@ Step 3: an integral over a cone. Let $\phi \in C^1(\mathbb{R})$ with $\phi \ge 0
 $$ e'(t) = \int W(\psi_t + b_\varepsilon \cdot \nabla\psi) \, dx + \int \psi W \operatorname{div} b_\varepsilon \, dx + \int \psi (b_\varepsilon - b) \cdot \nabla W \, dx . $$
 The first integral is at most $\int W(\psi_t + R|\nabla\psi|) = 0$, since $W \ge 0$. The second is at most $C_1(1 + \frac1t)e(t)$ by @eq:phj-divergence, since $\psi W \ge 0$.
 
-Step 4: the limit $\varepsilon \to 0$. For almost every $t$ the third integral tends to $0$ as $\varepsilon \to 0$, by dominated convergence: the integrand tends to $0$ for almost every $x$, and it is at most $2R \, \psi|\nabla W|$, a bounded function with bounded support. The other terms no longer contain $\varepsilon$. So
+Step 4: the limit $\varepsilon \to 0$. For almost every $t$ the third integral tends to $0$ as $\varepsilon \to 0$, by dominated convergence. The integrand tends to $0$ for almost every $x$, and its absolute value is at most $2R \, \psi|\nabla W|$, a bounded function with bounded support. The other terms no longer contain $\varepsilon$. So
 $$ e'(t) \le C_1 \big( 1 + \tfrac1t \big) e(t) \qquad \text{for almost every } t \in (0, t_0) . $$ {#eq:phj-gronwall}
 
 Step 5: $w = 0$. The factor $\frac1t$ is not integrable at $0$, so we need $e = 0$ for small $t$. Since $w(x, 0) = 0$ and $w$ has the Lipschitz constant $2K$, $|w(x, t)| \le 2Kt$. Let $0 < \sigma < t_0$ and take $\phi(w) = \max(0, |w| - 2K\sigma)^2$. Then $W = 0$ for $t \le \sigma$, and $e(\sigma) = 0$. For $\sigma \le t \le t_0$ let $c = C_1(1 + \frac1\sigma)$. By @eq:phj-gronwall the Lipschitz function $e^{-ct}e(t)$ has a derivative at most $0$ almost everywhere, so it does not grow, and $e(t) \le 0$. Therefore $W = 0$ in the cone, that is $|w| \le 2K\sigma$ there. This holds for every small $\sigma$, so $w = 0$ in the cone. The point $(x_0, t_0)$ was arbitrary, and the cones cover $\mathbb{R}^n \times (0, \infty)$.

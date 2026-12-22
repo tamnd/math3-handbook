@@ -10,13 +10,13 @@ How large is the error? Let $y$ be a minimum point for $u(x_i, t)$, and let $x_j
 $$ 0 \le U_i - u(x_i, t) \le \frac{|x_i - y|}{t} \cdot \frac h2 + \frac{h^2}{8t} + \frac{Kh}{2} \le Kh + \frac{h^2}{8t} , $$ {#eq:phj-grid-error}
 provided that $[x_i - Kt, x_i + Kt]$ lies in the interval of the grid.
 
-The direct computation needs $N^2$ steps. The next method needs a number of steps proportional to $N$. Each $j$ gives a parabola $\frac{(x - x_j)^2}{2t} + g(x_j)$, and $u$ is the lower envelope of the parabolas. All of them have the same leading coefficient, so two of them meet exactly once. With $x = \xi h$ and $a = \frac{h^2}{2t}$ the parabolas $i < j$ meet at
+The direct computation needs $N^2$ steps. In the next method the number of steps is proportional to $N$. Each $j$ gives a parabola $\frac{(x - x_j)^2}{2t} + g(x_j)$, and $u$ is the lower envelope of the parabolas. All of them have the same leading coefficient, so two of them meet exactly once. With $x = \xi h$ and $a = \frac{h^2}{2t}$ the parabolas $i < j$ meet at
 $$ \xi = \frac{i + j}{2} + \frac{g(x_j) - g(x_i)}{2a(j - i)} , $$ {#eq:phj-crossing}
 and to the right of this point the parabola $j$ is lower. So we keep a list of the parabolas on the envelope, with the places where they begin.
 
 ::: algorithm alg:phj-hopf-lax (Hopf-Lax formula on a grid)
 1. input: the values $g_0, \dots, g_{N-1}$, the step $h$ and the time $t$
-2. for $j = 0, 1, \dots, N - 1$: compute the crossing @eq:phj-crossing of the parabola $j$ with the last parabola $i$ of the list; while it is not to the right of the place where $i$ begins, delete $i$ and try the parabola before it; then add $j$ to the list with this crossing as the place where it begins
+2. for $j = 0, 1, \dots, N - 1$: compute the crossing @eq:phj-crossing of the parabola $j$ with the last parabola $i$ of the list. While it is not to the right of the place where $i$ begins, delete $i$ and try the parabola before it. Then add $j$ to the list with this crossing as the place where it begins
 3. go through the grid points from left to right, together with the list, and evaluate at each point the parabola that is lowest there
 4. return the values $U_0, \dots, U_{N-1}$
 :::

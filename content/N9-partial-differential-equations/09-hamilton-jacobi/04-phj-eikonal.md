@@ -56,7 +56,7 @@ $$ \frac{\sin \theta_1}{c_1} = \frac{\sin \theta_2}{c_2} . $$ {#eq:phj-snell}
 This is Snell's law of refraction. The solution above the line is $u = \frac{1}{c_2}(x_1 \sin \theta_2 + x_2 \cos \theta_2)$. The front has a corner at the line, as @fig:phj-snell shows.
 
 ::: figure fig:phj-snell {fig=n9-phj-snell width=0.75}
-A plane front crosses the line between two media with the speeds $c_1 = 1$ below and $c_2 = \frac23$ above. Here $\sin \theta_1 = \frac35$ and $\sin \theta_2 = \frac25$, so $\theta_1 = 36.9^\circ$ and $\theta_2 = 23.6^\circ$. The thin lines are fronts at equal steps of time, and the arrows are characteristics.
+A plane front crosses the line between two media with the speeds $c_1 = 1$ below and $c_2 = \frac23$ above. Here $\sin \theta_1 = \frac35$ and $\sin \theta_2 = \frac25$, so $\theta_1 = 36.9^\circ$ and $\theta_2 = 23.6^\circ$. The thin lines are fronts at the steps $0.36$ of time, and the arrows are characteristics.
 :::
 
 ::: check chk:phj-eikonal

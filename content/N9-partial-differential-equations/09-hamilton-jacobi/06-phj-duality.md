@@ -30,7 +30,7 @@ Let $H \colon \mathbb{R}^n \to \mathbb{R}$ be convex and superlinear.
 :::
 
 ::: proof
-First, a convex function on $\mathbb{R}^n$ is Lipschitz on each ball $|p| \le R$, so $H$ is continuous. On a cube that contains the ball $|p| \le R + 1$, $H$ is at most its largest value $M$ at the corners. By convexity $H(p) \ge 2H(0) - H(-p) \ge 2H(0) - M$ there. So $|H| \le M'$ there. For $|p|, |r| \le R$ with $p \ne r$, extend the segment from $p$ through $r$ by the length $1$. Along this line the difference quotients of $H$ grow, so $\frac{H(r) - H(p)}{|r - p|} \le 2M'$.
+First, a convex function on $\mathbb{R}^n$ is Lipschitz on each ball $|p| \le R$, so $H$ is continuous. The cube $[-R - 1, R + 1]^n$ contains the ball $|p| \le R + 1$, and on it $H$ is at most its largest value $M$ at the corners. By convexity $H(p) \ge 2H(0) - H(-p) \ge 2H(0) - M$ there. So $|H| \le M'$ there. For $|p|, |r| \le R$ with $p \ne r$, extend the segment from $p$ through $r$ by the length $1$. Along this line the difference quotients of $H$ grow, so $\frac{H(r) - H(p)}{|r - p|} \le 2M'$.
 
 Part 1. For fixed $q$, $p \cdot q - H(p) \le |p| \big( |q| - \frac{H(p)}{|p|} \big) \to -\infty$ as $|p| \to \infty$. So the values outside a large ball are smaller than the value at $0$, and the continuous function has a maximum. For $q = (1 - \lambda)q_1 + \lambda q_2$ with $0 \le \lambda \le 1$ and each $p$,
 $$ p \cdot q - H(p) = (1 - \lambda)(p \cdot q_1 - H(p)) + \lambda(p \cdot q_2 - H(p)) \le (1 - \lambda)L(q_1) + \lambda L(q_2) , $$

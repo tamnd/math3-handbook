@@ -20,7 +20,7 @@ $$ u(x, t) = \min_{y \in \mathbb{R}^n} \Big\{ (t - s)L\Big( \frac{x - y}{t - s} 
 Part 2 is the property of the steps in time: we may stop at the time $s$, take $u(\cdot, s)$ as new data, and go on. By part 1 the value at $(x, t)$ depends only on the data in the base of a cone, as in @fig:phj-cone.
 
 ::: figure fig:phj-cone {fig=n9-phj-cone width=0.7}
-The Hopf-Lax formula for $n = 1$, $H(p) = \frac12 p^2$ and $K = 1$, so that $R = 2$. The value at $(x, t)$ is a minimum over the straight paths from the points $y$ of the base $|x - y| \le Rt$. The thick path is the best one. Where it crosses the time $s$, it is also the best path from the data $u(\cdot, s)$.
+The Hopf-Lax formula for $n = 1$, $H(p) = \frac12 p^2$ and $K = 1$, so that $R = 2$. Here $g(y) = |y - 1|$, $x = 0$, $t = 1$, $s = \frac25$, and the best point is $y = 1$. The value at $(x, t)$ is a minimum over the straight paths from the points $y$ of the base $|x - y| \le Rt$. The thick path is the best one. Where it crosses the time $s$, it is also the best path from the data $u(\cdot, s)$.
 :::
 
 ::: proof
