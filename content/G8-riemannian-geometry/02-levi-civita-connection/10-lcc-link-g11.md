@@ -4,7 +4,7 @@ title: Closed forms from curvature
 
 This section looks ahead to characteristic classes. No later section of the book uses it.
 
-## Polynomials in the curvature {#sec:lcc-g11-link link=G11}
+## Polynomials in the curvature {#sec:lcc-g11-link}
 
 By @prop:lcc-bianchi the form $\frac{i}{2\pi} \operatorname{tr} \Omega$ is closed for each complex bundle $E$, and its class does not depend on the connection. On the tautological bundle over $\mathbb{C}P^1$ its integral is $-1$, by @eq:lcc-tautological-integral. For each complex bundle over a closed oriented surface the integral is an integer, which G11 proves. The class is the first Chern class of $E$.
 

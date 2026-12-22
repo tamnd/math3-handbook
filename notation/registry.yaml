@@ -685,6 +685,8 @@ symbols:
         meaning: the Rayleigh quotient g^T L g / g^T D g of a graph Laplacian with the degree matrix
       - scope: A8
         meaning: the ring of the virtual characters of a finite group G, as R(G)
+      - scope: G8/02-levi-civita-connection
+        meaning: the curvature R(X, Y) = nabla_X nabla_Y - nabla_Y nabla_X - nabla_[X, Y] of a connection
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -11576,3 +11578,28 @@ symbols:
     meaning: the class of a curve on the plane blown up at r points
     concept: divisor-class-on-surface
     volume: G7
+  # G8 Riemannian Geometry, Chapter 2
+  - latex: '\nabla_X s'
+    meaning: the covariant derivative of a section s along a vector field X
+    concept: connection-vector-bundle
+    volume: G8
+  - latex: '\omega^i_j'
+    meaning: the connection forms of a connection in a frame, with nabla_X s_j = omega^i_j(X) s_i
+    concept: connection-form
+    volume: G8
+  - latex: '\Gamma^k_{ij}'
+    meaning: the Christoffel symbols of a connection on the tangent bundle in a chart
+    concept: christoffel-symbols
+    volume: G3
+  - latex: '\Omega^i_j'
+    meaning: the curvature forms of a connection in a frame
+    concept: curvature-of-connection
+    volume: G8
+  - latex: '\operatorname{Hol}_p(\nabla)'
+    meaning: the holonomy group of a connection at the point p
+    concept: holonomy-group
+    volume: G8
+  - latex: '\operatorname{Hess} f'
+    meaning: the Hessian of a function f on a Riemannian manifold
+    concept: riemannian-hessian
+    volume: G8

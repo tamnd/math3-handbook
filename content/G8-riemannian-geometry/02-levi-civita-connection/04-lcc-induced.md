@@ -24,9 +24,9 @@ For rule 5, a frame $(s_j)$ of $E$ over $U$ gives the frame $(s_j \circ f)$ of $
 
 In frames with the matrices $\omega_E$ and $\omega_F$, a section of $\operatorname{Hom}(E, F)$ is a matrix $B$ of functions, and rule 4 reads
 $$ \nabla B = dB + \omega_F B - B \, \omega_E . $$ {#eq:lcc-hom-matrix}
-The matrix on $E^*$ is $-\omega_E^{\mathsf{T}}$. For a curve $c \colon I \to M$ and the field $d/dt$ on $I$, rule 5 gives a connection on $c^*E$, and it is the map $D_t$ of @thm:lcc-along-curve. So sections along a curve, and later along a surface $f \colon N \to M$, need no new theory.
+The matrix on $E^*$ is $-\omega_E^{\mathsf{T}}$. For a curve $c \colon I \to M$ and the field $d/dt$ on $I$, rule 5 gives a connection on $c^*E$, and it is the map $D_t$ of @thm:lcc-along-curve.
 
-A tensor field has a derivative by rules 2 and 3. For a bilinear form $h$ on $E$, that is, a section of $E^* \otimes E^*$,
+For a bilinear form $h$ on $E$, a section of $E^* \otimes E^*$, rules 2 and 3 give
 $$ (\nabla_X h)(s, u) = X\big( h(s, u) \big) - h(\nabla_X s, u) - h(s, \nabla_X u) . $$ {#eq:lcc-bilinear}
 
 ## Connections that keep a metric
@@ -49,18 +49,17 @@ For a connection $\nabla$ on a bundle $E$ with a metric the following are equiva
 3. In each orthonormal frame, $\omega^i_j = -\overline{\omega^j_i}$. For a real bundle this says that $\omega$ is skew-symmetric.
 :::
 
-For 1 implies 2, differentiate $\langle s, u \rangle$ for two parallel sections along $c$. For the converse use @prop:lcc-from-transport. For 3, put the sections of an orthonormal frame into @eq:lcc-metric. @exr:lcc-prove-metric asks for the details.
+For 1 implies 2, differentiate $\langle s, u \rangle$ for two parallel sections along $c$. For 3, put the sections of an orthonormal frame into @eq:lcc-metric. @exr:lcc-prove-metric asks for the details.
 
 Each bundle with a metric has a metric connection. Over the domain of an orthonormal frame, the trivial connection is one. A sum $\sum_\alpha \chi_\alpha \nabla^\alpha$ as in the proof of @prop:lcc-affine keeps @eq:lcc-metric, since the equation is linear in $\nabla$ and $\sum_\alpha \chi_\alpha = 1$.
 
 ::: example ex:lcc-subbundle (Subbundles)
-Let $E \subseteq M \times \mathbb{R}^N$ be a subbundle, with the inner product of $\mathbb{R}^N$ on its fibres. The connection by projection is metric: $X \langle s, u \rangle = \langle Xs, u \rangle + \langle s, Xu \rangle$, and $u$ is in the fibre, so only the projection of $Xs$ counts. The same holds in $M \times \mathbb{C}^N$. The matrix in @eq:lcc-sphere-forms is skew-symmetric for this reason.
+Let $E \subseteq M \times \mathbb{R}^N$ be a subbundle, with the inner product of $\mathbb{R}^N$ on its fibres. The connection by projection is metric: $X \langle s, u \rangle = \langle Xs, u \rangle + \langle s, Xu \rangle$, and $u$ is in the fibre, so only the projection of $Xs$ counts. The same holds in $M \times \mathbb{C}^N$.
 :::
 
 ::: example ex:lcc-tautological (The tautological line bundle)
 A point of $\mathbb{C}P^1$ is a line in $\mathbb{C}^2$ through $0$. The tautological bundle $L \subseteq \mathbb{C}P^1 \times \mathbb{C}^2$ has this line as its fibre, as in the real case (@def:vbd-tautological). Take the connection by projection. Over the lines $[1 : z]$ with $z \in \mathbb{C}$, the section $s = (1, z)$ is a frame. Its derivative is $ds = (0, dz)$. The projection of $(0, dz)$ to the line of $s$ is $\frac{\langle (0, dz), s \rangle}{\langle s, s \rangle} s$, so
 $$ \omega = \frac{\bar{z} \, dz}{1 + |z|^2} . $$ {#eq:lcc-tautological-form}
-The frame $s$ does not have constant length, so $\omega$ is not purely imaginary. The frame $s/|s|$ has the imaginary form $\omega - \tfrac{1}{2} d\log(1 + |z|^2)$, by @eq:lcc-change-of-frame.
 :::
 
 ::: check chk:lcc-induced

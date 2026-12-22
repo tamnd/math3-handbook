@@ -97,14 +97,14 @@ Weyl's connections [@weyl1918]. Let $\varphi$ be a $1$-form on $(M, g)$.
 :::
 
 ::: exercise exr:lcc-ellipsoid {level=2 compute=true}
-Take the ellipsoid with the half axes $2$, $1.5$, $1$ and the closed curves $(p + 0.4 \cos t, \, 0.5 + 0.4 \sin t)$ in the coordinates $(\varphi, \theta)$, for $p = 0.6, 0.8, \dots, 2.4$. The package has `Ellipsoid`, `Circle`, `Transport`, `Angle` and `EllipsoidCurvature`.
+On the ellipsoid of @fig:lcc-transport take the closed curves $(p + 0.4 \cos t, \, 0.5 + 0.4 \sin t)$ for $p = 0.6, 0.8, \dots, 2.4$. The package has `Ellipsoid`, `Circle`, `Transport`, `Angle` and `EllipsoidCurvature`.
 
 1. Compute the angle by which a vector turns around each curve, and compare it with the integral of $K$ over the disc.
 2. For which of the ten curves is the angle largest? Explain the place.
 :::
 
 ::: exercise exr:lcc-lean {level=2 lean=true}
-The difference $A$ of two metric connections with no torsion gives the trilinear form $S(X, Y, Z) = \langle A(X, Y), Z \rangle$. It is symmetric in $X, Y$ and skew in $Y, Z$. Prove in Lean that such a form is $0$. This is a second proof of the uniqueness in @thm:lcc-levi-civita.
+The difference $A$ of two metric connections with no torsion gives the trilinear form $S(X, Y, Z) = \langle A(X, Y), Z \rangle$. It is symmetric in $X, Y$ and skew in $Y, Z$. Prove in Lean that such a form is $0$.
 
 ```lean
 example {V : Type*} [AddCommGroup V] [Module ℝ V] (S : V →ₗ[ℝ] V →ₗ[ℝ] V →ₗ[ℝ] ℝ)

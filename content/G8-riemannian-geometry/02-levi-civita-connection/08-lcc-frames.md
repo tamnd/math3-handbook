@@ -2,7 +2,7 @@
 title: Frames, groups and operators
 ---
 
-Christoffel symbols use a chart. On many manifolds an orthonormal frame is better, because its connection matrix is skew-symmetric and has fewer entries. This section also writes the Hessian, the divergence and the equation of Killing fields with $\nabla$.
+In an orthonormal frame the connection matrix is skew-symmetric, so it has fewer entries than there are Christoffel symbols. This section also writes the Hessian, the divergence and the equation of Killing fields with $\nabla$.
 
 ## The first equation of Cartan
 
@@ -19,32 +19,27 @@ $$ \theta^i(T(X, Y)) = X(\theta^i(Y)) - Y(\theta^i(X)) - \theta^i([X, Y]) + (\om
 by @eq:dfm-invariant-formula. So @eq:lcc-cartan-first says that the connection is metric and has no torsion. By @thm:lcc-levi-civita there is exactly one such connection.
 :::
 
-In practice you compute $d\theta^i$ and guess skew forms that satisfy the equation. The theorem says that a correct guess is the answer.
+So you can compute $d\theta^i$ and guess skew forms that satisfy the equation.
 
 ::: example ex:lcc-warped-frame (Rotational metrics with a frame)
-For $g = dr^2 + f(r)^2 d\theta^2$ take $\theta^1 = dr$ and $\theta^2 = f \, d\theta$. Then $d\theta^1 = 0$ and $d\theta^2 = f' \, dr \wedge d\theta$. The guess $\omega^2_1 = f' \, d\theta = -\omega^1_2$ works: $-\omega^2_1 \wedge \theta^1 = -f' \, d\theta \wedge dr = d\theta^2$, and $-\omega^1_2 \wedge \theta^2 = f' f \, d\theta \wedge d\theta = 0$. One form replaces the three symbols of @eq:lcc-warped-gamma. The curvature is
-$$ \Omega^2_1 = d\omega^2_1 = f'' \, dr \wedge d\theta = \frac{f''}{f} \, \theta^1 \wedge \theta^2 . $$
-For $f = \sin r$ the factor is $-1$, as in @eq:lcc-sphere-curvature. For $f = \sinh r$ it is $+1$, and for $f = r$ it is $0$.
+For $g = dr^2 + f(r)^2 d\theta^2$ take $\theta^1 = dr$ and $\theta^2 = f \, d\theta$. Then $d\theta^1 = 0$ and $d\theta^2 = f' \, dr \wedge d\theta$. The guess $\omega^2_1 = f' \, d\theta = -\omega^1_2$ works: $-\omega^2_1 \wedge \theta^1 = -f' \, d\theta \wedge dr = d\theta^2$, and $-\omega^1_2 \wedge \theta^2 = f' f \, d\theta \wedge d\theta = 0$. The curvature is $\Omega^2_1 = d\omega^2_1 = f'' \, dr \wedge d\theta = \frac{f''}{f} \, \theta^1 \wedge \theta^2$. For $f = \sin r$ the factor is $-1$, as in @eq:lcc-sphere-curvature. For $f = \sinh r$ it is $+1$, and for $f = r$ it is $0$.
 :::
 
 ## Lie groups
 
 ::: proposition prop:lcc-biinvariant (Bi-invariant metrics)
-Let $G$ be a Lie group with a bi-invariant metric. For left-invariant fields
-$$ \nabla_X Y = \tfrac{1}{2} [X, Y] . $$ {#eq:lcc-biinvariant}
+Let $G$ be a Lie group with a bi-invariant metric. For left-invariant fields $\nabla_X Y = \frac{1}{2} [X, Y]$.
 :::
 
 ::: proof
-For left-invariant $X$, $Y$, $Z$ the function $\langle Y, Z \rangle$ is constant, so the first three terms of @eq:lcc-koszul vanish. Conjugation by $\exp(tZ)$ is an isometry that fixes the identity. Its derivative $\operatorname{Ad}(\exp tZ)$ keeps the inner product of the Lie algebra. The derivative of $\langle \operatorname{Ad}(\exp tZ) X, \operatorname{Ad}(\exp tZ) Y \rangle$ at $t = 0$ is
-$$ \langle [Z, X], Y \rangle + \langle X, [Z, Y] \rangle = 0 . $$
-So $\langle [Z, X], Y \rangle = \langle [Y, Z], X \rangle$, and the last two terms of @eq:lcc-koszul cancel.
+For left-invariant $X$, $Y$, $Z$ the function $\langle Y, Z \rangle$ is constant, so the first three terms of @eq:lcc-koszul vanish. Conjugation by $\exp(tZ)$ is an isometry that fixes the identity. Its derivative $\operatorname{Ad}(\exp tZ)$ keeps the inner product of the Lie algebra. The derivative at $t = 0$ is $\langle [Z, X], Y \rangle + \langle X, [Z, Y] \rangle = 0$. So $\langle [Z, X], Y \rangle = \langle [Y, Z], X \rangle$, and the last two terms of @eq:lcc-koszul cancel.
 :::
 
 For left-invariant fields @eq:lcc-curvature and Jacobi's identity then give $R(X, Y) Z = -\frac{1}{4} [[X, Y], Z]$ (@exr:lcc-lie-group).
 
 ## The Hessian
 
-Let $f$ be a smooth function on a Riemannian manifold. The gradient has $\langle \operatorname{grad} f, Y \rangle = Yf$ (@def:tlie-gradient). In $\mathbb{R}^n$ the matrix of second derivatives is the derivative of the gradient. This works on $M$ too.
+Let $f$ be a smooth function on a Riemannian manifold. The gradient has $\langle \operatorname{grad} f, Y \rangle = Yf$ (@def:tlie-gradient). In $\mathbb{R}^n$ the matrix of second derivatives is the derivative of the gradient.
 
 ::: definition def:lcc-hessian (Hessian)
 The **Hessian on a Riemannian manifold** of a function $f$ is the bilinear form
@@ -66,7 +61,7 @@ Let $X$ be a vector field on a Riemannian manifold $M$.
 
 1. If $M$ is oriented, then $\operatorname{div} X$ of @def:stk-divergence is the trace of the linear map $v \mapsto \nabla_v X$. In each chart, with $G = \det(g_{ij})$,
 $$ \operatorname{tr} \nabla X = \frac{1}{\sqrt{G}} \, \partial_i \big( \sqrt{G} \, X^i \big) . $$ {#eq:lcc-divergence}
-2. Take $\operatorname{div} X = \operatorname{tr} \nabla X$ as the definition on every $M$. If $X$ has compact support, then $\int_M \operatorname{div} X \, dV_g = 0$ for the density $dV_g$ of Section 1.8, whether $M$ is orientable or not.
+2. Take $\operatorname{div} X = \operatorname{tr} \nabla X$ as the definition on every $M$. If $X$ has compact support, then $\int_M \operatorname{div} X \, dV_g = 0$ for the density $dV_g$ of Section 1.8, also if $M$ is not orientable.
 :::
 
 ::: proof
@@ -92,7 +87,7 @@ $$ (\mathcal{L}_X g)(Y, Z) = X \langle Y, Z \rangle - \langle [X, Y], Z \rangle 
 There is no torsion, so this is the left side of @eq:lcc-killing. A Killing field is a field with $\mathcal{L}_X g = 0$ (@def:tlie-killing).
 :::
 
-A Killing field has the divergence $0$, since the trace of a skew map is $0$. In $\mathbb{R}^n$ the fields $X(\mathbf{x}) = A\mathbf{x} + \mathbf{b}$ of @prop:tlie-killing-plane have $\nabla X = A$, a skew-symmetric matrix.
+A Killing field has the divergence $0$, since the trace of a skew map is $0$.
 
 ::: check chk:lcc-frames
 1. Find $\omega^2_1$ for the half-plane with $\theta^1 = dx/y$ and $\theta^2 = dy/y$.
