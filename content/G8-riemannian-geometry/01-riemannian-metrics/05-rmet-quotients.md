@@ -23,7 +23,7 @@ The charts of $M/\Gamma$ must be $x \circ (q|_V)^{-1}$, where $V$ is the domain 
 
 ## Projective spaces and lens spaces
 
-The group $\{ 1, -1 \}$ acts on $S^n$ by isometries and without fixed points, so the action is a covering space action (@lem:covr-finite-free). So $\mathbb{R}P^n$ has a metric that is locally the metric of $S^n$. The distance of $[x]$ and $[y]$ is $\arccos |x \cdot y|$, the smaller of the distances of $x$ to $y$ and to $-y$. The reason is that a curve in $\mathbb{R}P^n$ lifts to a curve of the same length from $x$ to $y$ or to $-y$.
+The group $\{ 1, -1 \}$ acts on $S^n$ freely and by isometries, so the action is a covering space action (@lem:covr-finite-free). So $\mathbb{R}P^n$ has a metric that is locally the metric of $S^n$. The distance of $[x]$ and $[y]$ is $\arccos |x \cdot y|$, the smaller of the distances of $x$ to $y$ and to $-y$. The reason is that a curve in $\mathbb{R}P^n$ lifts to a curve of the same length from $x$ to $y$ or to $-y$.
 
 Let $\zeta = e^{2\pi i/p}$ and let $q$ be prime to $p$. The isometry $(z_1, z_2) \mapsto (\zeta z_1, \zeta^q z_2)$ of $S^3$ generates a group of order $p$ whose action is a covering space action (@prop:covr-lens). So the lens space $L(p, q)$ has a metric that is locally the metric of $S^3$.
 
