@@ -2,7 +2,6 @@ package regions
 
 import (
 	"math"
-	"math/cmplx"
 	"testing"
 	"time"
 
@@ -79,12 +78,8 @@ func TestExplore(t *testing.T) {
 		}
 		t.Log("X", X, "n", n, "first", first, "most", most, md, "total", total, "low", low, ld, "bad", bad, time.Since(st))
 	}
-	for _, x := range []float64{1e10, 1e20, 1e50, 1e100, 1e1000} {
-		_ = x
-	}
 	for _, l := range []float64{10, 20, 50, 100, 1000, 10000} {
 		L := l * math.Ln10
 		t.Logf("x=10^%g: exp(-sqrt(cL)) %.4g, exp(-c sqrtL) %.4g", l, math.Exp(-math.Sqrt(Kadiri*L)), math.Exp(-Kadiri*math.Sqrt(L)))
 	}
-	_ = cmplx.Abs
 }
