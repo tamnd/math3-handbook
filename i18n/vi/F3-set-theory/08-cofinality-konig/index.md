@@ -28,4 +28,4 @@ Sau chương này bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần số thứ tự, số thứ tự kế tiếp và số thứ tự giới hạn từ Chương 3 (@def:wo-ordinal, @def:wo-successor, @def:wo-limit), và dạng chuẩn của Chương 5 (@thm:oar-cantor-normal-form). Bạn cần các aleph, tổng, tích và lũy thừa của bản số, và chặn của hợp từ Chương 6 (@def:crd-aleph, @def:crd-family-sum, @def:crd-power, @thm:crd-union-bound, @thm:crd-hessenberg). Từ Mục 8.2 trở đi, ta dùng tiên đề chọn, như trong Chương 7 (@cor:cho-cardinal).
+Bạn cần số thứ tự, số thứ tự kế tiếp và số thứ tự giới hạn từ Chương 3 (@def:wo-ordinal, @def:wo-successor, @def:wo-limit), và dạng chuẩn của Chương 5 (@thm:oar-cantor-normal-form). Bạn cần các aleph, tổng, tích và lũy thừa của bản số, và cận của hợp từ Chương 6 (@def:crd-aleph, @def:crd-family-sum, @def:crd-power, @thm:crd-union-bound, @thm:crd-hessenberg). Từ Mục 8.2 trở đi, ta dùng tiên đề chọn, như trong Chương 7 (@cor:cho-cardinal).

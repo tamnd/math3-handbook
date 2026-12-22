@@ -22,7 +22,7 @@ theorem cof_aleph_omega : (ℵ_ ω).ord.cof = ℵ₀ := by
   rw [ord_aleph, cof_omega isSuccLimit_omega0, cof_omega0]
 ```
 
-Trong Mathlib, `Ordinal.cof α` là một bản số, không phải một số thứ tự: nó là lực lượng nhỏ nhất của một tập con đồng cuối của `α`. Điều đó giống với @def:cof-cofinality, theo @prop:cof-cof-cof. Bốn ví dụ cho độ đồng cuối của $0$, của một số thứ tự kế tiếp và của $\omega$, và chặn $\operatorname{cf} \alpha \le |\alpha|$. Trong định lý, `ord_aleph` biến `(ℵ_ ω).ord` thành số thứ tự đầu $\omega_\omega$, và `cof_omega` nói rằng $\operatorname{cf} \omega_\alpha = \operatorname{cf} \alpha$ với $\alpha$ giới hạn. Đây là @prop:cof-aleph-omega.
+Trong Mathlib, `Ordinal.cof α` là một bản số, không phải một số thứ tự: nó là lực lượng nhỏ nhất của một tập con đồng cuối của `α`. Điều đó giống với @def:cof-cofinality, theo @prop:cof-cof-cof. Bốn ví dụ cho độ đồng cuối của $0$, của một số thứ tự kế tiếp và của $\omega$, và cận $\operatorname{cf} \alpha \le |\alpha|$. Trong định lý, `ord_aleph` biến `(ℵ_ ω).ord` thành số thứ tự đầu $\omega_\omega$, và `cof_omega` nói rằng $\operatorname{cf} \omega_\alpha = \operatorname{cf} \alpha$ với $\alpha$ giới hạn. Đây là @prop:cof-aleph-omega.
 
 ## Bản số chính quy
 

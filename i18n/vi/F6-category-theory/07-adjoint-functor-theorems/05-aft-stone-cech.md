@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương 6 đã dựng compact hóa Stone-Čech $\beta X$ như bao đóng của $X$ trong một khối lập phương $[0, 1]^J$ (@prop:adj-stone-cech). Mục này chứng minh sự tồn tại của nó bằng @thm:aft-general, không cần khối lập phương. Đầu vào là định lý Tychonoff và một chặn về cỡ của một không gian Hausdorff có một tập con trù mật với cỡ cho trước.
+Chương 6 đã dựng compact hóa Stone-Čech $\beta X$ như bao đóng của $X$ trong một khối lập phương $[0, 1]^J$ (@prop:adj-stone-cech). Mục này chứng minh sự tồn tại của nó bằng @thm:aft-general, không cần khối lập phương. Đầu vào là định lý Tychonoff và một cận về cỡ của một không gian Hausdorff có một tập con trù mật với cỡ cho trước.
 
 ## Các không gian Hausdorff compact lập thành một phạm trù đầy đủ
 
@@ -27,14 +27,14 @@ Theo @thm:lim-products-equalizers, $\mathsf{CHaus}$ đầy đủ, với mỗi gi
 ::: lean prop:aft-compact-complete
 :::
 
-Điều kiện Hausdorff được dùng hai lần: cho đường chéo đóng, và sau đó cho chặn về cỡ. Các không gian compact không Hausdorff có cùng các tích, theo định lý Tychonoff, nhưng một bộ cân bằng của hai ánh xạ vào một không gian không Hausdorff không nhất thiết đóng.
+Điều kiện Hausdorff được dùng hai lần: cho đường chéo đóng, và sau đó cho cận về cỡ. Các không gian compact không Hausdorff có cùng các tích, theo định lý Tychonoff, nhưng một bộ cân bằng của hai ánh xạ vào một không gian không Hausdorff không nhất thiết đóng.
 
-## Một chặn về cỡ
+## Một cận về cỡ
 
 @fig:aft-stone-cech cho thấy hai sự kiện tạo ra tập nghiệm. Một ánh xạ vào một không gian Hausdorff compact phân tích qua bao đóng của ảnh của nó. Một không gian Hausdorff có một tập trù mật $D$ không lớn hơn $D$ quá nhiều.
 
 ::: figure fig:aft-stone-cech {fig=f6-aft-stone-cech width=0.95}
-Một không gian có ảnh trù mật trong một không gian Hausdorff compact, và chặn về cỡ của nó. Bên trái: một ánh xạ liên tục $f \colon X \to K$ vào một không gian Hausdorff compact phân tích qua bao đóng $K'$ của $f(X)$, một không gian compact và Hausdorff, trong đó $f(X)$ trù mật. Bên phải: vì sao $K'$ không quá lớn. Hai điểm $y$ và $z$ của một không gian Hausdorff có một tập trù mật $D$ có các lân cận mở rời nhau $U$ và $V$, và các vết $U \cap D$ và $V \cap D$ phân biệt chúng. Vậy $y \mapsto \{U \cap D : U \text{ là một tập mở chứa } y\}$ là đơn ánh, và không gian có nhiều nhất $2^{2^{|D|}}$ điểm. Chương trình xét mỗi tôpô trên nhiều nhất $4$ điểm và mỗi tập trù mật $D$. Nó kiểm tra rằng ánh xạ là đơn ánh khi không gian là Hausdorff, và nó tìm ra không gian Sierpiński và không gian thô có $2$ điểm trong số các không gian mà ánh xạ không đơn ánh.
+Một không gian có ảnh trù mật trong một không gian Hausdorff compact, và cận về cỡ của nó. Bên trái: một ánh xạ liên tục $f \colon X \to K$ vào một không gian Hausdorff compact phân tích qua bao đóng $K'$ của $f(X)$, một không gian compact và Hausdorff, trong đó $f(X)$ trù mật. Bên phải: vì sao $K'$ không quá lớn. Hai điểm $y$ và $z$ của một không gian Hausdorff có một tập trù mật $D$ có các lân cận mở rời nhau $U$ và $V$, và các vết $U \cap D$ và $V \cap D$ phân biệt chúng. Vậy $y \mapsto \{U \cap D : U \text{ là một tập mở chứa } y\}$ là đơn ánh, và không gian có nhiều nhất $2^{2^{|D|}}$ điểm. Chương trình xét mỗi tôpô trên nhiều nhất $4$ điểm và mỗi tập trù mật $D$. Nó kiểm tra rằng ánh xạ là đơn ánh khi không gian là Hausdorff, và nó tìm ra không gian Sierpiński và không gian thô có $2$ điểm trong số các không gian mà ánh xạ không đơn ánh.
 :::
 
 ::: lemma lem:aft-dense-bound (Cỡ của một không gian Hausdorff)
@@ -74,6 +74,6 @@ Ba trường hợp cho thấy đơn vị $\eta_X \colon X \to \beta X$ làm gì.
 
 ::: check chk:aft-stone-cech
 1. Cho một không gian compact không Hausdorff, và hai ánh xạ liên tục vào nó có bộ cân bằng không đóng.
-2. Cho $X = \mathbb{N}$ với tôpô rời rạc. @lem:aft-dense-bound cho chặn nào đối với $|\beta \mathbb{N}|$?
+2. Cho $X = \mathbb{N}$ với tôpô rời rạc. @lem:aft-dense-bound cho cận nào đối với $|\beta \mathbb{N}|$?
 3. Cho $X$ là không gian Sierpiński. Hãy mô tả $\beta X$.
 :::

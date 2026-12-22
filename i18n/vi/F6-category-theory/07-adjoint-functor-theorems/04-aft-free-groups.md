@@ -6,9 +6,9 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hàm tử quên $U \colon \mathsf{Grp} \to \mathsf{Set}$ có một liên hợp trái, nhóm tự do. A3 đã dựng nó từ các từ rút gọn (A3, Chương 11). Mục này dựng nó bằng @thm:aft-general, hoàn toàn không dùng từ. Đầu vào duy nhất là một chặn về cỡ của một nhóm sinh bởi một tập.
+Hàm tử quên $U \colon \mathsf{Grp} \to \mathsf{Set}$ có một liên hợp trái, nhóm tự do. A3 đã dựng nó từ các từ rút gọn (A3, Chương 11). Mục này dựng nó bằng @thm:aft-general, hoàn toàn không dùng từ. Đầu vào duy nhất là một cận về cỡ của một nhóm sinh bởi một tập.
 
-## Một chặn về cỡ
+## Một cận về cỡ
 
 ::: proposition prop:aft-size-bound (Cỡ của một nhóm con sinh bởi một tập)
 Cho $H$ là một nhóm, cho $T \subseteq H$, và đặt $\kappa = \max(|T|, \aleph_0)$. Khi đó nhóm con $\langle T \rangle$ có nhiều nhất $\kappa$ phần tử.
@@ -18,7 +18,7 @@ Cho $H$ là một nhóm, cho $T \subseteq H$, và đặt $\kappa = \max(|T|, \al
 Theo @prop:cos-words, mỗi phần tử của $\langle T \rangle$ là một tích $t_1^{\epsilon_1} \cdots t_n^{\epsilon_n}$ với $n \ge 0$, $t_i \in T$ và $\epsilon_i = \pm 1$. Cho $A_n$ là tập các tích như vậy có độ dài $n$. Nó là ảnh của $(T \times \{1, -1\})^n$. Theo @thm:crd-hessenberg, $|T \times \{1, -1\}| \le \kappa \cdot \kappa = \kappa$, và theo quy nạp theo $n$, $|A_n| \le \kappa^n = \kappa$ với $n \ge 1$. Ngoài ra $|A_0| = 1$. Theo @thm:crd-union-bound, $|\langle T \rangle| = |\bigcup_n A_n| \le \aleph_0 \cdot \kappa = \kappa$.
 :::
 
-Chặn này là tốt nhất theo cả hai nghĩa. Nhóm tự do trên một tập hữu hạn khác rỗng là vô hạn đếm được, nên cần có $\aleph_0$. Một tập $T$ gồm $\kappa$ phần tử phân biệt cho ít nhất $\kappa$ phần tử, nên cần có $|T|$.
+Cận này là tốt nhất theo cả hai nghĩa. Nhóm tự do trên một tập hữu hạn khác rỗng là vô hạn đếm được, nên cần có $\aleph_0$. Một tập $T$ gồm $\kappa$ phần tử phân biệt cho ít nhất $\kappa$ phần tử, nên cần có $|T|$.
 
 ## Nhóm tự do theo định lý tổng quát
 
@@ -68,7 +68,7 @@ Cho $G$ là một nhóm. Một đồng cấu $f \colon G \to A$ vào một nhóm
 
 Theo @thm:adj-unique, liên hợp trái này là $G \mapsto G^{\mathrm{ab}}$ của @prop:adj-abelianization. Cùng lập luận đó cho [[free-abelian-group|nhóm abel tự do]], và [[free-module|môđun tự do]] trên một vành $R$: một môđun con sinh bởi một tập $T$ có nhiều nhất $\max(|T|, |R|, \aleph_0)$ phần tử. Nó cũng cho vành tự do và vị nhóm tự do, mà không cần mô tả các phần tử của chúng. Trong mỗi trường hợp, @thm:aft-general chứng minh sự tồn tại, và một lập luận riêng tìm ra dạng chuẩn.
 
-Các đại số của @sec:aft-question là ngoại lệ. Các đại số Boole đầy đủ có các phép toán vô hạn ngôi, và đại số con đầy đủ sinh bởi một tập đếm được không có chặn nào về cỡ, theo @thm:aft-gaifman-hales. Vậy không tồn tại tập nghiệm nào, và không tồn tại đại số Boole đầy đủ tự do trên $\mathbb{N}$.
+Các đại số của @sec:aft-question là ngoại lệ. Các đại số Boole đầy đủ có các phép toán vô hạn ngôi, và đại số con đầy đủ sinh bởi một tập đếm được không có cận nào về cỡ, theo @thm:aft-gaifman-hales. Vậy không tồn tại tập nghiệm nào, và không tồn tại đại số Boole đầy đủ tự do trên $\mathbb{N}$.
 
 ## Tập nghiệm trong các nhóm hữu hạn
 

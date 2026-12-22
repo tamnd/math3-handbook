@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:cof-regular
 1. $\aleph_{17}$ và $\aleph_{\omega + 5}$ là các bản số kế tiếp, nên chúng chính quy. $\operatorname{cf} \aleph_{\omega^2} = \operatorname{cf} \omega^2 = \omega$, nên $\aleph_{\omega^2}$ kỳ dị.
 2. $\operatorname{cf} \aleph_{\omega_1 + \omega} = \operatorname{cf} (\omega_1 + \omega) = \omega$.
-3. Trong chặn của hợp, nơi ta chọn một đơn ánh từ mỗi $\gamma \in X$ vào $\kappa$.
+3. Trong cận của hợp, nơi ta chọn một đơn ánh từ mỗi $\gamma \in X$ vào $\kappa$.
 :::
 
 ::: answer chk:cof-konig

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Điều kiện tập nghiệm phụ thuộc vào hàm tử $G$, và mỗi hàm tử mới cần một chặn mới về cỡ. Định lý hàm tử liên hợp đặc biệt thay điều kiện đó bằng hai điều kiện chỉ trên phạm trù $\mathcal{D}$. Điều kiện thứ nhất chặn các vật con của mỗi vật, và điều kiện thứ hai đòi một tập các vật phân biệt được các cấu xạ.
+Điều kiện tập nghiệm phụ thuộc vào hàm tử $G$, và mỗi hàm tử mới cần một cận mới về cỡ. Định lý hàm tử liên hợp đặc biệt thay điều kiện đó bằng hai điều kiện chỉ trên phạm trù $\mathcal{D}$. Điều kiện thứ nhất chặn các vật con của mỗi vật, và điều kiện thứ hai đòi một tập các vật phân biệt được các cấu xạ.
 
 ## Vật con
 

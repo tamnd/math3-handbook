@@ -24,7 +24,7 @@ Máy $B$ chính là nghịch lý: nó in ra một xâu có độ phức tạp tr
 Bên trái: chương trình tìm xâu $x$ đầu tiên có $g(x) > L$, gồm mã của $B$ và số $L$ viết ở hệ nhị phân. Bên phải: đường thẳng $L$ và đường cong $\log_2(L + 1) + c_B$ với một giá trị của $c_B$. Vượt qua giao điểm $L_B$ của chúng, xâu tìm được sẽ có $C(x) > L$ và một mô tả ngắn hơn $L$.
 :::
 
-Vậy không chương trình nào tính được một chặn dưới của $C$ mà tăng lên vô hạn. Chặn trên thì khác. Hãy chạy $U$ trên mọi chương trình ngắn cùng lúc; mỗi khi một chương trình dừng với đầu ra $x$, độ dài của nó là một chặn trên của $C(x)$.
+Vậy không chương trình nào tính được một cận dưới của $C$ mà tăng lên vô hạn. Cận trên thì khác. Hãy chạy $U$ trên mọi chương trình ngắn cùng lúc; mỗi khi một chương trình dừng với đầu ra $x$, độ dài của nó là một cận trên của $C(x)$.
 
 ::: proposition prop:kolm-from-above ($C$ tính được từ trên)
 Cho $c$ là hằng số của @prop:kolm-upper, và cho $C_s(x)$ là $|p|$ nhỏ nhất trong các $p$ với $|p| \le |x| + c$ mà trên đó $U$ dừng với đầu ra $x$ trong vòng $s$ bước, hoặc là $|x| + c$ nếu không có chương trình nào như vậy. Khi đó $C_s(x)$ tính được theo $s$ và $x$, nó không tăng theo $s$, và $C(x) = \lim_{s \to \infty} C_s(x)$. Do đó:

@@ -195,7 +195,7 @@ def F4.e : Fin 2 × Fin 3 ≃ Fin 6 where
 (1, 1)
 ```
 
-Mỗi `by omega` chứng minh một chặn, chẳng hạn `3 * a + b < 6` từ `a < 2` và `b < 3`. Mathlib có cùng tương đương đó cho mọi kích thước dưới tên `finProdFinEquiv`.
+Mỗi `by omega` chứng minh một cận, chẳng hạn `3 * a + b < 6` từ `a < 2` và `b < 3`. Mathlib có cùng tương đương đó cho mọi kích thước dưới tên `finProdFinEquiv`.
 
 ::: check chk:sfq-functions
 1. Với `hf : Function.Injective f` và `h : f 2 = f 5`, `hf h` chứng minh điều gì?

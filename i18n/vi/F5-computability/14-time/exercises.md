@@ -23,7 +23,7 @@ Hãy viết bảng của một máy hai băng hoạt động như Pal2 của @se
 :::
 
 ::: exercise exr:pnp-simulation {level=2}
-Hãy tính giá trị của chặn @eq:turm-square-bound cho Pal2 trên $0^{64}$, với $t = 3n + 4$ và $k = 2$, và so sánh nó với $26\,467$ bước của phép mô phỏng.
+Hãy tính giá trị của cận @eq:turm-square-bound cho Pal2 trên $0^{64}$, với $t = 3n + 4$ và $k = 2$, và so sánh nó với $26\,467$ bước của phép mô phỏng.
 :::
 
 ::: exercise exr:pnp-np-sigma {level=2}
@@ -78,5 +78,5 @@ Hãy dùng gói Go `examples/F5/time`.
 :::
 
 ::: exercise exr:pnp-lean {level=2 lean=true}
-Trong Mathlib, hãy chứng minh rằng hàm đồng nhất trên `Bool` tính được trong thời gian đa thức bằng `Turing.idComputableInPolyTime`, và rằng chặn thời gian của nó là đa thức hằng $1$.
+Trong Mathlib, hãy chứng minh rằng hàm đồng nhất trên `Bool` tính được trong thời gian đa thức bằng `Turing.idComputableInPolyTime`, và rằng cận thời gian của nó là đa thức hằng $1$.
 :::

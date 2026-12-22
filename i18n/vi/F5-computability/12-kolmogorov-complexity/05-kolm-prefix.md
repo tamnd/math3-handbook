@@ -46,7 +46,7 @@ Với một máy không tiền tố $M$, đặt $\Omega_M = \sum_{p \in \mathrm{
 
 Hãy cho $M$ một chương trình từng bit một, lấy từ các lần tung một đồng xu cân đối, và để nó chỉ xin một bit mới khi cần. Vì miền xác định là không tiền tố, các lần chạy dừng là những biến cố rời nhau, và $\Omega_M$ là xác suất để $M$ dừng. Vậy $\Omega_M$ là *xác suất dừng* của $M$, và $0 \le \Omega_M \le 1$ theo @prop:kolm-kraft.
 
-Gọi $\Omega_{M, s}$ là tổng của $2^{-|p|}$ trên các $p$ với $|p| < s$ mà trên đó $M$ dừng trong vòng $s$ bước. Các số hữu tỉ này tính được từ $s$, chúng không giảm, và giới hạn của chúng là $\Omega_M$. Vậy $\Omega_M$ được xấp xỉ từ dưới, giống như $C$ được xấp xỉ từ trên trong @prop:kolm-from-above. Với $H$, thuật toán dưới đây sắp xếp các giai đoạn theo một cách khác, với cùng các tính chất. Một số thực $\alpha$ là *tính được* nếu có một chương trình tính từ $n$ một số hữu tỉ $q_n$ với $|\alpha - q_n| \le 2^{-n}$. Với $\Omega$, các xấp xỉ từ dưới không bao giờ đi kèm một chặn như vậy.
+Gọi $\Omega_{M, s}$ là tổng của $2^{-|p|}$ trên các $p$ với $|p| < s$ mà trên đó $M$ dừng trong vòng $s$ bước. Các số hữu tỉ này tính được từ $s$, chúng không giảm, và giới hạn của chúng là $\Omega_M$. Vậy $\Omega_M$ được xấp xỉ từ dưới, giống như $C$ được xấp xỉ từ trên trong @prop:kolm-from-above. Với $H$, thuật toán dưới đây sắp xếp các giai đoạn theo một cách khác, với cùng các tính chất. Một số thực $\alpha$ là *tính được* nếu có một chương trình tính từ $n$ một số hữu tỉ $q_n$ với $|\alpha - q_n| \le 2^{-n}$. Với $\Omega$, các xấp xỉ từ dưới không bao giờ đi kèm một cận như vậy.
 
 ::: theorem thm:kolm-omega-halting ($\Omega$ quyết định bài toán dừng)
 Cho $M$ là một máy không tiền tố có miền xác định không quyết định được.
@@ -75,7 +75,7 @@ Bản thân $\Omega$ nằm ngoài tầm với, nhưng một máy không tiền t
 2. Với $s = 0, \dots, S$, đặt $\Omega_{H, s}$ là tổng chính xác của $2^{-(2 |\mathrm{str}(e)| + 1)}$ trên các $e$ đã được thêm vào tới giai đoạn $s$.
 :::
 
-Chương trình rỗng $P_0$ dừng ngay lập tức, nên $\Omega_{H, 1} = 1/2$. Sau đó $\Omega_{H, 4} = 25/32$, $\Omega_{H, 64} = 8017/8192$ và $\Omega_{H, 1024} = 2078365/2097152 \approx 0.991042$. Ở giai đoạn $1024$, có $153$ chương trình $e < 1024$ chưa dừng trong vòng $1024$ bước. @fig:kolm-omega cho thấy các giai đoạn. Mỗi $\Omega_{H, s}$ là một chặn dưới, nhưng không giai đoạn nào cho biết tổng còn phải tăng thêm bao nhiêu.
+Chương trình rỗng $P_0$ dừng ngay lập tức, nên $\Omega_{H, 1} = 1/2$. Sau đó $\Omega_{H, 4} = 25/32$, $\Omega_{H, 64} = 8017/8192$ và $\Omega_{H, 1024} = 2078365/2097152 \approx 0.991042$. Ở giai đoạn $1024$, có $153$ chương trình $e < 1024$ chưa dừng trong vòng $1024$ bước. @fig:kolm-omega cho thấy các giai đoạn. Mỗi $\Omega_{H, s}$ là một cận dưới, nhưng không giai đoạn nào cho biết tổng còn phải tăng thêm bao nhiêu.
 
 ::: figure fig:kolm-omega {fig=f5-kolm-omega width=1.0}
 Các xấp xỉ dưới $\Omega_{H, s}$ từ `OmegaStages`, với $s = 1, \dots, 1024$ trên thang logarit. Chúng tăng theo các bước nhảy $2^{-(2 |\mathrm{str}(e)| + 1)}$ khi các chương trình $P_e$ dừng, và $\Omega_{H, 1024} \approx 0.991042$.

@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:pnp-feasible
 1. Một bộ đếm nhị phân đếm các chữ số $1$. Theo chiều ngược lại, máy ghi $t \ge 2^{k - 1}$ ký hiệu cho một biểu diễn có độ dài $k$.
 2. Để tìm một mã $u$ của $N$ với $p(|u|) < 2^{|u|}$.
-3. Không phải như đã viết, vì nó dùng chặn thời gian của $D$. Khi bỏ các đồng hồ, nó trở thành chứng minh của @thm:halt-halting.
+3. Không phải như đã viết, vì nó dùng cận thời gian của $D$. Khi bỏ các đồng hồ, nó trở thành chứng minh của @thm:halt-halting.
 :::
 
 ::: answer chk:pnp-cook-levin
@@ -56,7 +56,7 @@ Một hàng $p, (a, b) \mapsto (a', b'), D_1 D_2, p'$ tác động lên cả hai
 :::
 
 ::: solution exr:pnp-simulation
-$197 \cdot (128 + 392 + 4 + 5) + 131 = 104\,344$, khoảng bốn lần $26\,467$. Chặn này cho phép các dấu đánh dấu đi ra xa ở mọi vòng, điều mà thực tế chúng không làm.
+$197 \cdot (128 + 392 + 4 + 5) + 131 = 104\,344$, khoảng bốn lần $26\,467$. Cận này cho phép các dấu đánh dấu đi ra xa ở mọi vòng, điều mà thực tế chúng không làm.
 :::
 
 ::: solution exr:pnp-np-sigma
@@ -76,11 +76,11 @@ Với một bộ đếm nhị phân, $t < 2^m$ bước được mô phỏng, m�
 :::
 
 ::: solution exr:pnp-multitape-general
-Với $n \le t$ và $t + 1 \le 2t$, ta có $(t + 1)(4t + 2k + 5) \le 8t^2 + (4k + 10)t \le (4k + 18) t^2$ và $2t + 3 \le 5t^2$. Nếu $t < n$, chặn không vượt quá $(t + 1)(4n + 2k + 5) + 2n + 3 = O(n (t + 1))$, nên thời gian là $O((n + t)^2)$ trong mọi trường hợp.
+Với $n \le t$ và $t + 1 \le 2t$, ta có $(t + 1)(4t + 2k + 5) \le 8t^2 + (4k + 10)t \le (4k + 18) t^2$ và $2t + 3 \le 5t^2$. Nếu $t < n$, cận không vượt quá $(t + 1)(4n + 2k + 5) + 2n + 3 = O(n (t + 1))$, nên thời gian là $O((n + t)^2)$ trong mọi trường hợp.
 :::
 
 ::: solution exr:pnp-register-div
-Phép chia đặt tính so sánh và trừ $R_k$ đã dịch một lần cho mỗi chữ số trong $b$ chữ số của $R_j$, mỗi lần $O(\lambda)$ bước. Vậy nó tốn $O(\lambda^2)$, như $\mathrm{mul}$, và chặn $c(n + C)^2$ vẫn giữ nguyên.
+Phép chia đặt tính so sánh và trừ $R_k$ đã dịch một lần cho mỗi chữ số trong $b$ chữ số của $R_j$, mỗi lần $O(\lambda)$ bước. Vậy nó tốn $O(\lambda^2)$, như $\mathrm{mul}$, và cận $c(n + C)^2$ vẫn giữ nguyên.
 :::
 
 ::: solution exr:pnp-two-way-tableau

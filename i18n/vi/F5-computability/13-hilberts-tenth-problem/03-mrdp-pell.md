@@ -93,7 +93,7 @@ Bổ đề bước xuống với $a = 2$ và $n = 3$, với $x_3 = 26$. Hàng tr
 Đầu vào: $a \ge 2$ và một cận $N$.
 
 1. Đặt $x_0 = 1$, $x_1 = a$, $y_0 = 0$, $y_1 = 1$, và tính $x_k, y_k$ với $k \le N$ theo các hệ thức truy hồi, bằng số nguyên lớn.
-2. Kiểm tra $x_k^2 - d y_k^2 = 1$, các công thức cộng, các chặn của $y_k$, và các phần 1, 3 và 4 của @prop:mrdp-congruences với mọi chỉ số đến $N$. Kiểm tra phần 5 và @prop:mrdp-step-down theo môđun $x_m$ với mỗi $m$ có $4m \le N$.
+2. Kiểm tra $x_k^2 - d y_k^2 = 1$, các công thức cộng, các cận của $y_k$, và các phần 1, 3 và 4 của @prop:mrdp-congruences với mọi chỉ số đến $N$. Kiểm tra phần 5 và @prop:mrdp-step-down theo môđun $x_m$ với mỗi $m$ có $4m \le N$.
 :::
 
 `CheckPell` chạy các phép kiểm tra với mọi $a \le 20$ với $N = 50$ và không gặp lỗi nào, và `TestShift` kiểm tra phần 2.

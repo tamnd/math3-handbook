@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:mrdp-bounded
 1. Mọi số nguyên tố $p \le Q$ đều chia hết $Q! = t$, và không số nguyên tố nào chia hết cả $t$ lẫn $1 + kt$.
 2. $288 = 15 \cdot 19 + 3$.
-3. Chứng minh cần một $Q$ duy nhất lớn hơn $u$ và chặn $|P|$ tại mọi nhân chứng, để các số dư modulo mỗi $p > Q$ là các nhân chứng $x_i \le u$. Không có $u$ thì không có $Q$ như vậy. Sau đó @cor:mrdp-bounded bỏ chặn này bằng cách biến $u$ thành một ẩn.
+3. Chứng minh cần một $Q$ duy nhất lớn hơn $u$ và chặn $|P|$ tại mọi nhân chứng, để các số dư modulo mỗi $p > Q$ là các nhân chứng $x_i \le u$. Không có $u$ thì không có $Q$ như vậy. Sau đó @cor:mrdp-bounded bỏ cận này bằng cách biến $u$ thành một ẩn.
 :::
 
 ::: answer chk:mrdp-theorem
@@ -113,7 +113,7 @@ Nếu $p = rs$ với $1 < r < p$ thì $r \mid (p - 1)!$. Nếu $p$ là số nguy
 :::
 
 ::: solution exr:mrdp-compute
-1. `CheckPell` không tìm thấy lỗi nào. Nó kiểm tra phương trình, các chặn, các công thức cộng và các phần 1, 3 và 4 của @prop:mrdp-congruences cho mọi chỉ số tới $50$, và phần 5 cùng @prop:mrdp-step-down modulo $x_m$ với $m \le 12$.
+1. `CheckPell` không tìm thấy lỗi nào. Nó kiểm tra phương trình, các cận, các công thức cộng và các phần 1, 3 và 4 của @prop:mrdp-congruences cho mọi chỉ số tới $50$, và phần 5 cùng @prop:mrdp-step-down modulo $x_m$ với $m \le 12$.
 2. `Check` đạt với mọi đầu vào chẵn, và $s = 3x/2 + 1$: mỗi hai lần giảm tốn ba bước, và lần kiểm tra cuối ở dòng 1 tốn một bước.
 3. Điều kiện (9) cho $R_1$ không thỏa, vì các chữ số không còn đi theo lần chạy.
 :::

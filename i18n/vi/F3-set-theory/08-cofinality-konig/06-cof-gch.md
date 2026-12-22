@@ -28,7 +28,7 @@ Giả sử $\mathsf{GCH}$. Cho $\kappa$ và $\lambda$ là các bản số vô h�
 ::: proof
 1. $2^\lambda \le \kappa^\lambda \le (2^\kappa)^\lambda = 2^{\kappa \cdot \lambda} = 2^\lambda$, và $2^\lambda = \lambda^+$.
 2. Theo @thm:cof-power-cof và phần 1, $\kappa < \kappa^{\operatorname{cf} \kappa} \le \kappa^\lambda \le \kappa^\kappa = \kappa^+$.
-3. Ở đây $\lambda < \kappa$. Mỗi hàm $f : \lambda \to \kappa$ có tập giá trị với lực lượng nhiều nhất là $\lambda < \operatorname{cf} \kappa$. Theo @lem:cof-bounded, tập giá trị nằm trong một $\alpha < \kappa$ nào đó. Vậy tập các hàm từ $\lambda$ vào $\kappa$ là hợp, theo $\alpha < \kappa$, của các tập hàm từ $\lambda$ vào $\alpha$. Với $\alpha < \kappa$, đặt $\mu = \max(|\alpha|, \lambda)$, một bản số vô hạn nhỏ hơn $\kappa$. Khi đó $|\alpha|^\lambda \le \mu^\mu = 2^\mu = \mu^+ \le \kappa$. Chặn của hợp cho $\kappa^\lambda \le \kappa \cdot \kappa = \kappa$, và $\kappa \le \kappa^\lambda$.
+3. Ở đây $\lambda < \kappa$. Mỗi hàm $f : \lambda \to \kappa$ có tập giá trị với lực lượng nhiều nhất là $\lambda < \operatorname{cf} \kappa$. Theo @lem:cof-bounded, tập giá trị nằm trong một $\alpha < \kappa$ nào đó. Vậy tập các hàm từ $\lambda$ vào $\kappa$ là hợp, theo $\alpha < \kappa$, của các tập hàm từ $\lambda$ vào $\alpha$. Với $\alpha < \kappa$, đặt $\mu = \max(|\alpha|, \lambda)$, một bản số vô hạn nhỏ hơn $\kappa$. Khi đó $|\alpha|^\lambda \le \mu^\mu = 2^\mu = \mu^+ \le \kappa$. Cận của hợp cho $\kappa^\lambda \le \kappa \cdot \kappa = \kappa$, và $\kappa \le \kappa^\lambda$.
 :::
 
 ::: lean prop:cof-gch-powers
@@ -52,7 +52,7 @@ Vế phải nhiều nhất bằng vế trái, vì cả hai thừa số đều nh
 
 Nếu $\beta \ge \alpha + 1$ thì $2 \le \aleph_\alpha < \aleph_{\alpha + 1} \le 2^{\aleph_\beta}$. Vậy $\aleph_{\alpha + 1}^{\aleph_\beta} \le (2^{\aleph_\beta})^{\aleph_\beta} = 2^{\aleph_\beta} \le \aleph_\alpha^{\aleph_\beta}$.
 
-Nếu $\beta \le \alpha$ thì $\aleph_\beta < \aleph_{\alpha + 1} = \operatorname{cf} \aleph_{\alpha + 1}$, theo @thm:cof-successor-regular. Như trong phần 3 của @prop:cof-gch-powers, mỗi hàm từ $\omega_\beta$ vào $\omega_{\alpha + 1}$ có tập giá trị nằm trong một $\gamma < \omega_{\alpha + 1}$ nào đó, và $|\gamma| \le \aleph_\alpha$. Chặn của hợp cho $\aleph_{\alpha + 1}^{\aleph_\beta} \le \aleph_{\alpha + 1} \cdot \aleph_\alpha^{\aleph_\beta}$.
+Nếu $\beta \le \alpha$ thì $\aleph_\beta < \aleph_{\alpha + 1} = \operatorname{cf} \aleph_{\alpha + 1}$, theo @thm:cof-successor-regular. Như trong phần 3 của @prop:cof-gch-powers, mỗi hàm từ $\omega_\beta$ vào $\omega_{\alpha + 1}$ có tập giá trị nằm trong một $\gamma < \omega_{\alpha + 1}$ nào đó, và $|\gamma| \le \aleph_\alpha$. Cận của hợp cho $\aleph_{\alpha + 1}^{\aleph_\beta} \le \aleph_{\alpha + 1} \cdot \aleph_\alpha^{\aleph_\beta}$.
 :::
 
 ::: lean thm:cof-hausdorff
