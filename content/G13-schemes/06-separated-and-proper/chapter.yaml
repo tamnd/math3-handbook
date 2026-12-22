@@ -1,0 +1,5 @@
+title: Separated and proper morphisms, the valuative criteria
+budget: 33
+concepts: [diagonal-morphism, separated-morphism, specialization-of-points, valuative-criterion-separated, universally-closed-morphism, proper-morphism, valuative-criterion-proper, nagata-compactification]
+figures: [g13-vlc-opening, g13-vlc-diagonal, g13-vlc-graph, g13-vlc-specialization, g13-vlc-domination, g13-vlc-square, g13-vlc-not-closed, g13-vlc-extend, g13-vlc-reduction]
+sources: [zariski1944, weil1946, grothendieck1960, grothendieck1961a, nagata1962b, grothendieck1966, hartshorne1977, gortzwedhorn2010, vakil2025, stacksproject2026, mathlib2026]
