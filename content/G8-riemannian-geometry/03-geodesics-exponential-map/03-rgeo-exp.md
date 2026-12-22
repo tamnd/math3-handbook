@@ -93,7 +93,7 @@ Let $p$ be a fixed point, $V = \{v \in T_pM : d\varphi_p v = v\}$, and let $U = 
 Hence the set of fixed points is, near each of its points $p$, an embedded submanifold with the tangent space $V$ at $p$. Its components are open in it, and the dimension is constant on each component. So each component $F$ is an embedded submanifold. It is closed in the set of all fixed points, which is closed in $M$. If $v \in T_pF = V$, then $\varphi \circ \gamma_v$ and $\gamma_v$ have the same start and are equal. So $\gamma_v$ consists of fixed points, and it stays in the component $F$ for all times in $I_v$.
 :::
 
-For example, a linear subspace of $\mathbb{R}^{n+1}$ of dimension $k + 1$ cuts $S^n$ in a totally geodesic $S^k$. This is the set of fixed points of the reflection that is $1$ on the subspace and $-1$ on its complement. The proof of @prop:rgeo-model-geodesics used the case $k = 1$. The curve @eq:rgeo-models is a component of such a set in $\mathbb{H}^n$ too.
+For example, a linear subspace of $\mathbb{R}^{n+1}$ of dimension $k + 1$ cuts $S^n$ in a totally geodesic $S^k$. This is the set of fixed points of the reflection that is $1$ on the subspace and $-1$ on its complement.
 
 ::: check chk:rgeo-exp
 1. Where is the derivative of $\exp_p$ on $S^2$ not invertible, for $|v| \le \pi$?

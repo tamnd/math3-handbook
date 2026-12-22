@@ -52,7 +52,7 @@ Take $W$ and $\varepsilon$ from @lem:rgeo-uniformly-normal for the point $\gamma
 For 2, let $c$ be the curve and take $W$ for the point $c(t_0)$. For $t_1 \le t_0 \le t_2$ close to $t_0$ both $c(t_1)$ and $c(t_2)$ lie in $W$. The part of $c$ between them is shortest, since otherwise a shorter part would give a shorter curve in total. The point $c(t_2)$ lies in a normal ball around $c(t_1)$, so by the theorem this part is $\exp(\tau v)$ with $\tau$ not decreasing. The speed is constant, so $\tau$ is linear, and $c$ is a geodesic near $t_0$. If $t_0$ is an end of the interval, take $t_1 = t_0$ or $t_2 = t_0$.
 :::
 
-The corollary does not say that a shortest curve exists. In $\mathbb{R}^2 \setminus \{0\}$ no shortest curve goes from $(-1, 0)$ to $(1, 0)$. Chapter 6 gives a condition for the existence. It does say that each point $q$ of a normal ball around $p$ has a shortest curve from $p$.
+The corollary does not say that a shortest curve exists. In $\mathbb{R}^2 \setminus \{0\}$ no shortest curve goes from $(-1, 0)$ to $(1, 0)$. Chapter 6 gives a condition for the existence.
 
 ## The injectivity radius
 

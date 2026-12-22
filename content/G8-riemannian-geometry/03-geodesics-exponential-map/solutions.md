@@ -195,6 +195,12 @@ The coordinates $\theta$ and $\theta - 2\pi$ belong to one point. Newton's metho
 The derivative of $|v|^2$ is $2 \langle v, a \rangle = 0$, so $|v|^2$ is constant. Then compare the roots.
 
 ```lean
-LEAN
+example {n : ℕ} (v a : ℝ → EuclideanSpace ℝ (Fin n)) (hv : ∀ t, HasDerivAt v (a t) t)
+    (h : ∀ t, inner ℝ (v t) (a t) = 0) (t : ℝ) : ‖v t‖ = ‖v 0‖ := by
+  have hd : ∀ s, HasDerivAt (fun s => ‖v s‖ ^ 2) 0 s := fun s => by
+    simpa [h s] using (hv s).norm_sq
+  have e : ‖v t‖ ^ 2 = ‖v 0‖ ^ 2 :=
+    is_const_of_deriv_eq_zero (fun s => (hd s).differentiableAt) (fun s => (hd s).deriv) t 0
+  exact (sq_eq_sq₀ (norm_nonneg _) (norm_nonneg _)).mp e
 ```
 :::
