@@ -41,7 +41,7 @@ The plane partition $\pi$ as a lozenge tiling of the hexagon $H(2, 3, 2)$, with 
 
 The paths come from a lemma on two lattice paths side by side. For a lattice path, the heights of its steps E are the $y$-coordinates of these steps, in order.
 
-::: lemma lem:lgv-side-by-side (Paths side by side)
+::: lemma lem:lgv-side-by-side (Paths side by side) {lean="none: needs planar lattice-path geometry"}
 Let $L$ be a lattice path from $(x_0, y_0)$ whose steps E lie at the heights $h_1 \le \dots \le h_r$. Let $L'$ be a lattice path from $(x_0 + 1, y'_0)$ with $y'_0 \le y_0$, whose steps E lie at the heights $h'_1 \le \dots \le h'_{r'}$ with $r' \ge r$. Then $L$ and $L'$ do not meet if and only if $h'_t < h_t$ for $t = 1, \dots, r$. In this case, at each height that both paths reach, all points of $L'$ lie to the right of all points of $L$.
 :::
 
@@ -53,7 +53,7 @@ Suppose $h'_t < h_t$ for all $t \le r$. Each $t$ with $h_t \le h$ has $h'_t < h$
 Suppose instead that $h'_t \ge h_t$ for some $t \le r$, and take the least such $t$. Put $h = h_t$. Both paths reach the height $h$, since $y'_0 \le y_0 \le h \le h'_t$. For $s < t$ we have $h'_s < h_s \le h$, and $h'_s \ge h'_t \ge h$ for $s \ge t$. So the least $x$ of $L'$ at the height $h$ is $x_0 + 1 + (t - 1) = x_0 + t$. The steps E of $L$ at the heights $h_1, \dots, h_t$ are all at most $h$, so the largest $x$ of $L$ there is at least $x_0 + t$, and its least $x$ is at most $x_0 + t - 1$. So the point $(x_0 + t, h)$ lies on both paths.
 :::
 
-::: proposition prop:lgv-plane-partition-tiling (Three pictures of a plane partition)
+::: proposition prop:lgv-plane-partition-tiling (Three pictures of a plane partition) {lean="none: three bijections, long"}
 For $i = 1, \dots, a$ let $A_i = (i, -i)$ and $B_i = (i + b, c - i)$. There are bijections between the plane partitions in the $a \times b \times c$ box, the lozenge tilings of $H(a, b, c)$, and the lists of lattice paths $L_i$ from $A_i$ to $B_i$, $i = 1, \dots, a$, that do not meet.
 :::
 
@@ -75,7 +75,7 @@ The tiling of @fig:lgv-lozenges with its two chains of lozenges, coloured. Each 
 
 ## MacMahon's formula
 
-::: theorem thm:lgv-macmahon-box (MacMahon's box formula)
+::: theorem thm:lgv-macmahon-box (MacMahon's box formula) {lean="none: rests on LGV and a determinant evaluation"}
 For $a, b, c \ge 1$,
 $$ \operatorname{PP}(a, b, c) = \det \left( \binom{b + c}{b - i + j} \right)_{i,j=1}^{a} = \prod_{i=1}^{a} \prod_{j=1}^{b} \prod_{k=1}^{c} \frac{i + j + k - 1}{i + j + k - 2} . $$ {#eq:lgv-macmahon}
 :::
@@ -101,7 +101,7 @@ for i := 1; i <= a; i++ {
 }
 ```
 
-::: corollary cor:lgv-tilings-of-hexagon (Tilings of a hexagon)
+::: corollary cor:lgv-tilings-of-hexagon (Tilings of a hexagon) {lean="none: rests on MacMahon"}
 The number of lozenge tilings of $H(a, b, c)$ is the product in @eq:lgv-macmahon. In particular $H(1, 1, 1)$ has 2 tilings, $H(2, 2, 2)$ has 20 and $H(3, 3, 3)$ has 980.
 :::
 

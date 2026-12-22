@@ -1,7 +1,7 @@
 ---
 title: Giải tích kỳ dị
 source: content/D2-combinatorics/11-coefficient-asymptotics/06-acf-singularity.md
-source_hash: "8aeebbe0"
+source_hash: "de708828"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Hàm Catalan là một căn bậc hai chính xác. Hàm Motzkin thì không: $\s
 $$ A(z) = c_0 + c_1 (1 - z/\rho)^{1/2} + c_2 (1 - z/\rho) + c_3 (1 - z/\rho)^{3/2} + \cdots , $$
 và các hệ số của mỗi số hạng có được từ @thm:acf-standard-scale. Các lũy thừa nguyên là đa thức và không đóng góp gì khi $n$ lớn. Định lý biện minh cho cách đọc từng số hạng này là **định lý chuyển** của P. Flajolet và A. Odlyzko [@flajoletodlyzko1990]. Định lý cần $A$ giải tích trên một miền lớn hơn đĩa một chút, một [miền Delta]{.idx}: một đĩa $\lvert z \rvert < R$ với $R > \rho$, bỏ đi một hình nêm mỏng quanh nửa đường thẳng từ $\rho$ đi ra ngoài. Trong một miền như vậy, căn bậc hai có một giá trị duy nhất.
 
-::: theorem thm:acf-transfer (Định lý chuyển cho căn bậc hai)
+::: theorem thm:acf-transfer (Định lý chuyển cho căn bậc hai) {lean="none: Delta domains and Hankel contours, long"}
 Cho $A$ giải tích trên một miền Delta tại $\rho > 0$, và giả sử khi $z \to \rho$ trong miền này,
 $$ A(z) = c_0 + c_1 \sqrt{1 - z/\rho} + O(1 - z/\rho) . $$
 Khi đó

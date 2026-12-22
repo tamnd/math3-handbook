@@ -1,7 +1,7 @@
 ---
 title: Định thức như các tổng có dấu
 source: content/D2-combinatorics/01-involutions/04-invol-determinants.md
-source_hash: "7a04d293"
+source_hash: "27345114"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ tổng lấy trên mọi giải đấu trên $[n]$. Với $n = 3$ tích có $2^3
 
 Một giải đấu là [bắc cầu]{.idx} nếu các người chơi của nó có thể được xếp hạng sao cho mỗi người chơi thắng mọi người chơi đứng dưới mình trong bảng xếp hạng. Khi đó các điểm số là $0, 1, \dots, n - 1$ theo một thứ tự nào đó. Điều ngược lại cũng đúng.
 
-::: lemma lem:invol-distinct-scores (Các điểm số phân biệt)
+::: lemma lem:invol-distinct-scores (Các điểm số phân biệt) {lean="none: tournaments are not defined in D2 or Mathlib; the transitivity proof is long"}
 Một giải đấu trên $[n]$ có các điểm số đôi một khác nhau là bắc cầu.
 :::
 

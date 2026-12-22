@@ -56,7 +56,7 @@ For the Catalan numbers $4 - 6/(n + 2) = 4 (1 - \frac{3}{2n} + \dots)$, so the r
 
 Chapter 6 found the growth of a sequence with a rational generating function from the root of the denominator with the smallest absolute value (@eq:tfm-dominant). The next proposition is the general form of this rule for the growth rate.
 
-::: proposition prop:acf-rational-growth (The growth rate of a rational function)
+::: proposition prop:acf-rational-growth (The growth rate of a rational function) {lean="none: needs partial fractions over `ℂ`"}
 Let $A(x) = P(x)/Q(x)$, where the polynomials $P$ and $Q$ have no common root, $Q(0) \ne 0$, and $Q$ has a root. Let $\rho$ be the smallest absolute value of a complex root of $Q$. Then the coefficients $a_n$ of $A$ have the exponential growth rate $1/\rho$.
 :::
 

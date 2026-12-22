@@ -1,7 +1,7 @@
 ---
 title: Hệ số nhị thức Gauss
 source: content/D2-combinatorics/04-q-analogues/02-qan-gaussian-binomial.md
-source_hash: "1ece0e32"
+source_hash: "a123cf5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -131,7 +131,7 @@ Các hệ số của $\binom{8}{4}_q$, từ $q^0$ đến $q^{16}$. Tổng của 
 
 Một dãy $a_0, a_1, \dots, a_m$ là [đơn đỉnh]{.idx} khi nó tăng đến một giá trị lớn nhất rồi giảm: có một $j$ với $a_0 \le a_1 \le \dots \le a_j \ge a_{j+1} \ge \dots \ge a_m$. Các hàng hệ số nhị thức là đơn đỉnh, nhờ tỉ số $\binom{n}{k+1} / \binom{n}{k} = (n - k)/(k + 1)$. Không có tỉ số nào như vậy cho các hệ số của một nhị thức Gauss, và các chứng minh đã biết về tính đơn đỉnh của chúng đều dài.
 
-::: theorem thm:qan-unimodal (Định lý Sylvester)
+::: theorem thm:qan-unimodal (Định lý Sylvester) {lean="none: Sylvester's theorem needs sl2 representations or O'Hara's proof, long"}
 Với $0 \le k \le n$, các hệ số của $\binom{n}{k}_q$ tạo thành một dãy đơn đỉnh.
 :::
 
