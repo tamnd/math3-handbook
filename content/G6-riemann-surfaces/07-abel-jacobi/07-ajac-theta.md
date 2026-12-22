@@ -83,7 +83,7 @@ Let $X$ have genus $g \geq 1$, a canonical homology basis with the normalized ba
 *Riemann's vanishing theorem.* There is a $\kappa \in \mathbb{C}^g$, which depends on the homology basis and on $p_0$, with this property. For each $e \in \mathbb{C}^g$ either $\theta(A(p) - e, Z) = 0$ for all $p \in X$, or $\theta(A(p) - e, Z)$ has exactly $g$ zeros $p_1, \dots, p_g$, counted with multiplicity, and
 $$ A(p_1) + \dots + A(p_g) = e + \kappa \bmod \Lambda . $$ {#eq:ajac-riemann-vanishing}
 
-So the zeros of one function solve the inversion problem @eq:ajac-inversion for $x = e + \kappa$, except for the values $e$ of the first kind. In genus $1$ we have proved this. There $X = \mathbb{C}/\Lambda$ and $A(p) = p - p_0$, the first case does not occur, and by @prop:ajac-theta-zero the one zero has $A(p) = e + \frac{1}{2}(1 + \tau)$, so $\kappa = \frac{1}{2}(1 + \tau)$. @exr:ajac-riemann-zeros proves the count of the $g$ zeros for a surface that is cut open along smooth curves.
+So the zeros of one function solve the inversion problem @eq:ajac-inversion for $x = e + \kappa$, except for the values $e$ of the first kind. In genus $1$ we have proved this. There $X = \mathbb{C}/\Lambda$ and $A(p) = p - p_0$, the first case does not occur, and by @prop:ajac-theta-zero the one zero has $A(p) = e + \frac{1}{2}(1 + \tau)$, so $\kappa = \frac{1}{2}(1 + \tau)$. @exr:ajac-riemann-zeros derives the count and @eq:ajac-riemann-vanishing for a surface that is cut open along smooth curves, if no zero lies on these curves.
 
 ::: check chk:ajac-theta
 1. Compute the factor by which $\theta(z, \tau)$ changes when $z$ is replaced by $z + 1 + 2\tau$.

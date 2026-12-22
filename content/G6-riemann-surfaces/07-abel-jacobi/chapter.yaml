@@ -1,0 +1,5 @@
+title: The Abel-Jacobi theorem
+budget: 36
+concepts: [canonical-homology-basis, period-matrix, riemann-bilinear-relations, jacobian-riemann-surface, abel-jacobi-map-surface, abel-theorem-surfaces, jacobi-inversion-theorem, symmetric-power-surface, riemann-theta-function]
+figures: [g6-ajac-opening, g6-ajac-polygon, g6-ajac-cycles, g6-ajac-hyperelliptic-basis, g6-ajac-cut-open, g6-ajac-lattice, g6-ajac-trace, g6-ajac-symmetric-square, g6-ajac-theta]
+sources: [abel1827b, abel1841, jacobi1829, jacobi1832, jacobi1835, riemann1857, mumford1983, farkaskra1992, forster1981, miranda1995, mckeanmoll1997, mathlib2026]
