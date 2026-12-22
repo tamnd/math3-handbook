@@ -51,7 +51,7 @@ def draw(one, two):
     one.path([(i / 40, first(i / 40)) for i in range(41)], color="accent", width=1.3)
     for i in range(7):
         one.point((i / 6, 0), color="ink", r=1.7)
-    two.axes(0, 1, 0, 2, xlabel="t", ylabel=r"\lVert L_t^{-1} \rVert", xticks=[0, 1], yticks=[1, 2], over=0.05)
+    two.axes(0, 1, 0, 2.2, xlabel="t", ylabel=r"\lVert L_t^{-1} \rVert", xticks=[0, 1], yticks=[1, 2], over=0.05)
     two.segment((POLE, 0), (POLE, 2), color="muted", width=0.7, dash="dotted")
     for side in (0, 1):
         ts = [POLE * i / 150 if side == 0 else POLE + (1 - POLE) * i / 150 for i in range(151)]

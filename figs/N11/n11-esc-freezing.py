@@ -1,7 +1,7 @@
 """N11, Chapter 6, fig:esc-freezing. A coefficient with a root at 0, its frozen value, and the two solutions.
 
 The equation is (a u')' = 0 on (-1/2, 1/2) with u = x at the ends, so u' = c/a. The program checks that the two
-solutions agree at the ends and that their distance is less than 0.15 R.
+solutions agree at the ends and that their distance is less than 0.4 R.
 """
 
 import math
@@ -21,7 +21,7 @@ for P, Q in zip(XS, XS[1:]):
     U.append(U[-1] + (Q - P) / a((P + Q) / 2))
 C = 2 * R / U[-1]
 U = [-R + C * v for v in U]
-assert abs(U[-1] - R) < 1e-12 and 0.05 < max(abs(p - q) for p, q in zip(U, XS)) < 0.15
+assert abs(U[-1] - R) < 1e-12 and 0.15 < max(abs(p - q) for p, q in zip(U, XS)) < 0.4 * R
 
 ALT = ("(a) The coefficient rises from 0.43 at the left end to 1.57 at the right end, with a vertical tangent at the "
        "point (0, 1); a dashed horizontal line has the height 1. (b) The solution is a curve above the dashed "

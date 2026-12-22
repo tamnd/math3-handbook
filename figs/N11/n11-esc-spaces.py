@@ -27,8 +27,8 @@ ALT = ("Six nested frames with names of spaces. From the outside to the inside: 
 def draw(c):
     c.view(-0.1, 10.1, -0.1, 7.1)
     for k, (space, example) in enumerate(RINGS):
-        x0, x1, y0, y1 = 0.35 * k, 10 - 0.35 * k, 0.14 * k, 7 - 1.13 * k
+        x0, x1, y0, y1 = 0.35 * k, 10 - 0.35 * k, 0.14 * k, 7 - 1.07 * k
         c.path([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color="ink" if k in (0, 5) else "muted", width=0.8, closed=True)
-        c.label((x0 + 1.25, y1 - 0.6), space, pos="center", size="footnotesize")
+        c.label((x0 + 1.25, y1 - 0.5), space, pos="center", size="footnotesize")
         if example:
-            c.label((x1 - 1.35, y1 - 0.6), example, pos="center", size="footnotesize", color="accent")
+            c.label((x1 - 1.35, y1 - 0.5), example, pos="center", size="footnotesize", color="accent")

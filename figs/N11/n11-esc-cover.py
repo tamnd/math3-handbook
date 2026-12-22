@@ -87,6 +87,6 @@ def draw(c):
         c.path(h, color="accent", width=0.8, closed=True)
     for p, r in BALLS:
         c.circle(p, r / 2, color="muted", width=0.8)
-    c.path(BOUNDARY, color="ink", width=1.4, closed=True)
     c.path(patch(TS[3], RHO), color="accent", width=0.7, dash="dashed", closed=True)
+    c.path(BOUNDARY, color="ink", width=1.4, closed=True)
     c.circle(BALLS[8][0], BALLS[8][1], color="ink", width=0.7, dash="dashed")

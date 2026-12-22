@@ -70,7 +70,7 @@ where $C$ depends only on $U$, $\gamma$, $a_0$ and $\Lambda$. If $c \ge 0$, the 
 The proof covers $\bar U$ by small sets of two kinds, as in @fig:esc-cover.
 
 ::: figure fig:esc-cover {fig=n11-esc-cover width=0.6}
-The cover in the proof. The images of half-balls cover a neighborhood of the boundary, and balls inside $U$ cover the rest. Each set is drawn at half size, in which the estimate holds; the thin curve around one of each kind shows the full size.
+The cover in the proof. The images of half-balls cover a neighborhood of the boundary, and balls inside $U$ cover the rest. Each set is drawn at half size, in which the estimate holds; the dashed curve around one of each kind shows the full size.
 :::
 
 ::: proof
