@@ -14,6 +14,9 @@ $$ \rho_\tau(u) = u \bigl( \tau - \mathbf{1}[u < 0] \bigr) = \begin{cases} \tau 
 It is also called the pinball loss.
 :::
 
+::: lean def:linm-check-loss
+:::
+
 For $\tau = 1/2$ it is $\lvert u \rvert / 2$. With $u^+ = \max(u, 0)$ and $u^- = \max(-u, 0)$, $\rho_\tau(u) = \tau u^+ + (1 - \tau) u^-$: a point above the fit costs $\tau$ per unit and a point below costs $1 - \tau$.
 
 ::: theorem thm:linm-quantile-minimizer (Quantiles minimize the check loss)
@@ -27,6 +30,9 @@ Let $y_1, \ldots, y_n$ be real, with the order statistics $y_{(1)} \le \cdots \l
 $$ f'_+(q) = (1 - \tau)\, \#\{y_i \le q\} - \tau\, \#\{y_i > q\} = \#\{y_i \le q\} - n\tau , $$
 and in the same way $f'_-(q) = \#\{y_i < q\} - n\tau$. A convex function of one variable has a minimum at $q$ if and only if $f'_-(q) \le 0 \le f'_+(q)$, which is the condition of item 1. In the words of C4 Chapter 2, $0$ is a [[subgradient]] of $f$ at $q$.
 2. Let $k = \lceil n\tau \rceil$ and $q = y_{(k)}$. At most $k - 1 < n\tau$ values are below $q$, and at least $k \ge n\tau$ values are at most $q$, so item 1 holds. If two points $q < q'$ minimize, then $f$ is constant on $[q, q']$, so $f'_+(r) = 0$ for some $r$ between them, and $n\tau = \#\{y_i \le r\}$ is an integer. If $n\tau = k$, item 1 holds exactly for the $q$ with at most $k$ values below and at least $k$ values at most $q$, which is $[y_{(k)}, y_{(k+1)}]$.
+:::
+
+::: lean thm:linm-quantile-minimizer
 :::
 
 For the 392 cars, the sample quantiles of the fuel economy at the levels 0.1, 0.5 and 0.9 are 14.0, 22.5 and 34.2 miles per gallon. For $\tau = 1/2$, $n\tau = 196$, so every $q$ from $y_{(196)} = 22.5$ to $y_{(197)} = 23.0$ minimizes.
@@ -50,6 +56,9 @@ with $\beta$ free. A vector $\beta$ minimizes $F_\tau$ if and only if $(\beta, r
 2. A minimizer exists: with $m = \min(\tau, 1 - \tau)$, $F_\tau(\beta) \ge m (\lVert X\beta \rVert_1 - \lVert y \rVert_1)$, which tends to $\infty$ with $\lVert \beta \rVert$ since $X$ has rank $p$.
 
 Let $\beta$ be a minimizer, $r = y - X\beta$ and $Z = \{i : r_i = 0\}$. Suppose the rows $x_i$ with $i \in Z$ do not span $\mathbb{R}^p$. Take $\delta \ne 0$ orthogonal to all of them. Since $X\delta \ne 0$, some $i \notin Z$ has $x_i^{\mathsf T} \delta \ne 0$. Along $\beta + t\delta$ the residuals are $r_i - t\, x_i^{\mathsf T} \delta$. Those in $Z$ stay 0, and the others keep their signs until one reaches 0, at the $t^*$ of least size. Between a small negative multiple of $t^*$ and $t^*$, $F_\tau(\beta + t\delta)$ is affine in $t$ with a minimum at the interior point 0, so it is constant. So $\beta + t^*\delta$ is a minimizer with one more zero residual, at a row outside the span of the old ones. After at most $p$ such steps the rows in $Z$ span $\mathbb{R}^p$.
+:::
+
+::: lean thm:linm-quantile-lp
 :::
 
 For a line, one of the $\binom{n}{2}$ lines through two points is optimal, a slow but exact check. In the standard form of @def:lpsx-standard-form the basic feasible solutions are, up to degeneracy, these fits, and @thm:lpsx-fundamental says that one of them is optimal.

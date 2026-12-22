@@ -1,0 +1,11 @@
+key: zyablov1971
+type: article
+authors: [V. V. Zyablov]
+title: An estimate of the complexity of constructing binary linear cascade codes
+journal: Problems of Information Transmission
+volume: 7
+number: 1
+year: 1971
+pages: 3-10
+open: false
+note: "English translation of Problemy Peredachi Informatsii 7(1), 5-13. Gives the trade-off between rate and distance of concatenated codes that is now called the Zyablov bound."

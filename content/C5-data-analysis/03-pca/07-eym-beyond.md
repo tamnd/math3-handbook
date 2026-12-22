@@ -32,6 +32,9 @@ $$ x = \mu + W y + \varepsilon , $$ {#eq:eym-ppca}
 with $\mu \in \mathbb{R}^p$, $W \in \mathbb{R}^{p \times q}$, $y \sim N(0, I_q)$ and $\varepsilon \sim N(0, \sigma^2 I_p)$ independent, and $\sigma^2 > 0$.
 :::
 
+::: lean def:eym-ppca
+:::
+
 The name is often shortened to probabilistic PCA. Under the model $x$ has the [[multivariate-normal-distribution|multivariate normal distribution]] $N(\mu, C)$ with $C = W W^{\mathsf T} + \sigma^2 I_p$. Here $C$ is the covariance matrix of the law of the rows, as in P2. The vector $y$ holds $q$ hidden factors, and the noise $\varepsilon$ has the same variance in every direction. Replacing $W$ by $W R$ for an orthogonal $R$ does not change $C$, so only the column space of $W$ can be estimated.
 
 ::: theorem thm:eym-ppca (Tipping and Bishop)

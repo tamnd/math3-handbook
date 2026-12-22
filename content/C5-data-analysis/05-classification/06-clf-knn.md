@@ -10,6 +10,9 @@ The third way to estimate the Bayes classifier uses no model at all. Points near
 Let $x_1, \dots, x_n$ be training points with classes $y_1, \dots, y_n$, and let $1 \le k \le n$. For a new point $x$, order the training points by their Euclidean distance to $x$, with ties broken by the index, and let $N_k(x)$ be the first $k$. The **k-nearest neighbour classifier** (**k-NN**) assigns to $x$ the class that occurs most often in $N_k(x)$. A tie in this vote goes to the tied class with the nearest point in $N_k(x)$.
 :::
 
+::: lean def:clf-knn
+:::
+
 For two classes, the fraction $\hat p(x)$ of class 1 in $N_k(x)$ estimates $p(x)$, and the rule calls class 1 when $\hat p(x) > 1/2$, up to ties. With $k = 1$ the rule copies the class of the nearest training point.
 
 ::: algorithm alg:clf-knn (The k-nearest neighbour classifier)

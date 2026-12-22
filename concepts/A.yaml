@@ -6138,6 +6138,144 @@
   home: A7/04-primary-decomposition/06-pdec-modules
   prerequisites: [ideal, noetherian-module]
   mathlib: InfIrred
+- id: integral-element
+  term:
+    en: integral element
+    vi: phần tử nguyên
+  forms:
+    en: [integral over, integral elements]
+    vi: [nguyên trên, các phần tử nguyên]
+  home: A7/05-integral-extensions/02-intx-integral
+  prerequisites: [subring, monic-polynomial]
+  mathlib: IsIntegral
+- id: integral-extension
+  term:
+    en: integral extension
+    vi: mở rộng nguyên
+  forms:
+    en: [integral extensions]
+    vi: [các mở rộng nguyên]
+  home: A7/05-integral-extensions/02-intx-integral
+  prerequisites: [integral-element]
+  mathlib: Algebra.IsIntegral
+- id: finite-algebra
+  term:
+    en: finite algebra
+    vi: đại số hữu hạn
+  forms:
+    en: [module-finite algebra, finite algebras]
+    vi: [đại số hữu hạn như môđun, các đại số hữu hạn]
+  home: A7/05-integral-extensions/02-intx-integral
+  prerequisites: [algebra-over-ring, module]
+  mathlib: Module.Finite
+- id: integral-closure
+  term:
+    en: integral closure
+    vi: bao đóng nguyên
+  forms:
+    en: [integral closures]
+    vi: [các bao đóng nguyên]
+  home: A7/05-integral-extensions/03-intx-closure
+  prerequisites: [integral-element, subring]
+  mathlib: integralClosure
+- id: integrally-closed-domain
+  term:
+    en: integrally closed domain
+    vi: miền đóng nguyên
+  forms:
+    en: [normal domain, integrally closed domains]
+    vi: [miền chuẩn tắc, các miền đóng nguyên]
+  home: A7/05-integral-extensions/03-intx-closure
+  prerequisites: [integral-closure, field-of-fractions]
+  mathlib: IsIntegrallyClosed
+- id: lying-over
+  term:
+    en: lying over
+    vi: tính nằm trên
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [integral-extension, prime-ideal]
+  mathlib: Ideal.LiesOver
+- id: going-up
+  term:
+    en: going up
+    vi: tính đi lên
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [lying-over]
+  mathlib: Algebra.HasGoingUp
+- id: going-down
+  term:
+    en: going down
+    vi: tính đi xuống
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [lying-over]
+  mathlib: Algebra.HasGoingDown
+- id: incomparability
+  term:
+    en: incomparability
+    vi: tính không so sánh được
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [lying-over]
+
+# A7 Commutative Algebra, Chapter 6: Hilbert's Nullstellensatz.
+- id: affine-algebra
+  term:
+    en: affine algebra
+    vi: đại số affine
+  forms:
+    en: [affine algebras, affine domain, affine domains]
+    vi: [miền affine]
+  home: A7/06-nullstellensatz/02-nlst-zariski
+  prerequisites: [multivariate-polynomial-ring, finite-algebra]
+  mathlib: Algebra.FiniteType
+- id: zariski-lemma
+  term:
+    en: Zariski's lemma
+    vi: bổ đề Zariski
+  home: A7/06-nullstellensatz/02-nlst-zariski
+  prerequisites: [affine-algebra, integral-extension]
+  mathlib: finite_of_finite_type_of_isJacobsonRing
+- id: hilbert-nullstellensatz
+  term:
+    en: Hilbert's Nullstellensatz
+    vi: định lý không điểm Hilbert
+  forms:
+    en: [Nullstellensatz, weak Nullstellensatz, strong Nullstellensatz]
+    vi: [định lý không điểm, định lý không điểm yếu, định lý không điểm mạnh]
+  home: A7/06-nullstellensatz/03-nlst-weak
+  prerequisites: [zariski-lemma, affine-variety, algebraically-closed-field]
+  mathlib: MvPolynomial.vanishingIdeal_zeroLocus_eq_radical
+- id: rabinowitsch-trick
+  term:
+    en: Rabinowitsch trick
+    vi: thủ thuật Rabinowitsch
+  home: A7/06-nullstellensatz/04-nlst-strong
+  prerequisites: [hilbert-nullstellensatz]
+- id: coordinate-ring
+  term:
+    en: coordinate ring
+    vi: vành tọa độ
+  forms:
+    en: [coordinate rings]
+    vi: [các vành tọa độ]
+  home: A7/06-nullstellensatz/04-nlst-strong
+  prerequisites: [affine-variety, quotient-ring]
+- id: noether-normalization
+  term:
+    en: Noether normalization
+    vi: chuẩn hóa Noether
+  home: A7/06-nullstellensatz/05-nlst-normalization
+  prerequisites: [affine-algebra, finite-algebra, algebraically-independent]
+  mathlib: exists_finite_inj_algHom_of_fg
+- id: jacobson-ring
+  term:
+    en: Jacobson ring
+    vi: vành Jacobson
+  forms:
+    en: [Jacobson rings, Hilbert ring, Hilbert rings]
+    vi: [các vành Jacobson]
+  home: A7/06-nullstellensatz/07-nlst-jacobson
+  prerequisites: [prime-ideal, maximal-ideal]
+  mathlib: IsJacobsonRing
 
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
