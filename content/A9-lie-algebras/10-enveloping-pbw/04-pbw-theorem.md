@@ -4,7 +4,7 @@ title: The Poincaré-Birkhoff-Witt theorem
 
 ## The statement
 
-Let $(x_i)_{i \in I}$ be a basis of $L$, and choose a total order on the index set $I$. Every vector space has a basis, and every set has a total order, so this is possible for each Lie algebra, also in infinite dimension. An **ordered monomial** is a product
+Let $(x_i)_{i \in I}$ be a basis of $L$, and choose a total order on the index set $I$. Every vector space has a basis, and every set has a total order, so this is possible for each Lie algebra, also in infinite dimension. An ordered monomial is a product
 $$ x_{i_1}x_{i_2} \cdots x_{i_p} \qquad \text{with } i_1 \le i_2 \le \dots \le i_p , \quad p \ge 0 , $$ {#eq:pbw-ordered}
 of basis elements in $U(L)$, where $x_i$ stands for $\iota(x_i)$. For $p = 0$ it is $1$.
 
@@ -101,11 +101,13 @@ By the theorem $\operatorname{gr} U(L) \cong S(L)$ is a polynomial algebra over 
 
 The proof used the field $k$ only to choose a basis of $L$. So the theorem holds for a Lie algebra over a commutative ring $R$ if $L$ is a free $R$-module.
 
+@fig:pbw-staircase shows the basis for $\mathfrak{sl}_2$ as points of a lattice.
+
 ::: figure fig:pbw-staircase {fig=a9-pbw-staircase width=0.95}
 The PBW basis of $U(\mathfrak{sl}_2)$ up to degree $3$. The monomial $f^ah^be^c$ is the point $(a, b, c)$, drawn in the layers $b = 0, 1, 2, 3$. The layers have $10$, $6$, $3$ and $1$ points, so there are $20 = \binom{6}{3}$.
 :::
 
-@fig:pbw-staircase shows the basis for $\mathfrak{sl}_2$ as points of a lattice. The number $N(d, p)$ of ordered monomials in $d$ letters of length at most $p$ satisfies $N(d, p) = N(d - 1, p) + N(d, p - 1)$: either the last letter is not used, or it is used and we take it away once.
+The number $N(d, p)$ of ordered monomials in $d$ letters of length at most $p$ satisfies $N(d, p) = N(d - 1, p) + N(d, p - 1)$: either the last letter is not used, or it is used and we take it away once.
 
 ::: algorithm alg:pbw-count (Counting ordered monomials)
 Input: $d = \dim L$ and a bound $m$. Output: $\dim U_p(L)$ for $p = 0, \dots, m$.

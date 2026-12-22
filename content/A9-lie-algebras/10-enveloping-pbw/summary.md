@@ -7,7 +7,7 @@ title: Summary
 - So $L$ lies in $U(L)$ (@cor:pbw-injective), $U(L)$ has no zero divisors (@cor:pbw-domain), and $\dim U_p(L) = \binom{n+p}{p}$ for $\dim L = n$.
 - $U(\mathfrak{sl}_2)$ has the basis $f^ah^be^c$. Over $\mathbb{C}$ its center is $\mathbb{C}[c]$ with $c = ef + fe + \tfrac12h^2$ (@prop:pbw-center-sl2). In characteristic $p$ also $e^p$, $f^p$ and $h^p - h$ are central (@prop:pbw-char-p).
 - The enveloping algebra of $\mathcal{L}(X)$ is the free algebra $k\langle X \rangle$ (@thm:pbw-free-envelope). For $n$ letters $\ell_m = \frac1m\sum_{d \mid m} \mu(d)n^{m/d}$ (@prop:pbw-witt).
-- A Lie algebra $\langle X \mid R \rangle$ is a quotient of $\mathcal{L}(X)$, and $\mathfrak{sl}_2$ is presented by its bracket table (@prop:pbw-sl2-presentation).
+- A Lie algebra $\langle X \mid R \rangle$ is a quotient of $\mathcal{L}(X)$, and the bracket table presents $\mathfrak{sl}_2$ (@prop:pbw-sl2-presentation).
 
 ## Symbols
 

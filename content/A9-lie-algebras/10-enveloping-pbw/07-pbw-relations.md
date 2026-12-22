@@ -44,7 +44,7 @@ Let $P = \langle X \mid R \rangle$ and $Q = k\langle X \rangle/(R)$. The images 
 
 For $\mathfrak{sl}_2$ we get $U(\mathfrak{sl}_2) = k\langle e, h, f \rangle$ with the relations $he - eh = 2e$, $hf - fh = -2f$ and $ef - fe = h$. These are the rules @eq:pbw-sl2-rules. For the Heisenberg algebra we get the algebra with two generators $p$, $q$, in which $pq - qp$ commutes with $p$ and $q$. If we also ask for $pq - qp = 1$, we get the Weyl algebra (@exr:pbw-weyl-quotient).
 
-Every semisimple Lie algebra over $\mathbb{C}$ has a short presentation of this kind: Chapter 9 writes down the Serre relations, which use only the entries of the Cartan matrix, and says what is proved about them.
+Every semisimple Lie algebra over $\mathbb{C}$ has a short presentation of this kind. Chapter 9 writes down the Serre relations, which use only the entries of the Cartan matrix. It also says what is proved about them.
 
 ::: check chk:pbw-relations
 1. Which Lie algebra is $\langle x, y \mid [x, y] = y \rangle$? Give its dimension.

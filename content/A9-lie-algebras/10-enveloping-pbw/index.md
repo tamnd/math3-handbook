@@ -24,7 +24,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need [[lie-subalgebra|subalgebras]], [[lie-ideal|ideals]] and [[quotient-lie-algebra|quotients]], [[lie-algebra-homomorphism|homomorphisms]], [[lie-module|modules]] and the map $\operatorname{ad} x$. From Chapter 2 you need the modules $V(m)$ of $\mathfrak{sl}_2$ and the operator $c$. From A6 you need [[left-module|left modules]] and the [[weyl-algebra|Weyl algebra]] (Chapter 1), the tensor product of two algebras (Chapter 5), and the [[tensor-algebra|tensor algebra]], the [[free-algebra|free algebra]] and the [[symmetric-algebra|symmetric algebra]] (Chapter 8). Section 10.7 copies the [[group-presentation|presentations]] of groups in A3, Chapter 11.
+From Chapter 1 you need [[lie-subalgebra|subalgebras]], [[lie-ideal|ideals]] and [[quotient-lie-algebra|quotients]], [[lie-algebra-homomorphism|homomorphisms]], [[lie-module|modules]] and the map $\operatorname{ad} x$. From Chapter 2 you need the modules $V(m)$ of $\mathfrak{sl}_2$ and the operator $c$. From A6 you need [[left-module|left modules]] and the [[weyl-algebra|Weyl algebra]] (Chapter 1) and the tensor product of two algebras (Chapter 5). From Chapter 8 of A6 you need the [[tensor-algebra|tensor algebra]], the [[free-algebra|free algebra]] and the [[symmetric-algebra|symmetric algebra]]. Section 10.7 copies the [[group-presentation|presentations]] of groups in A3, Chapter 11.
 
 ## Conventions
 
