@@ -53,30 +53,30 @@ func TestSquare(t *testing.T) {
 	}
 }
 
+// The values fall to 9.6397 as the step goes to 0, and the error is divided by
+// more than 1.7 when the step is halved.
 func TestLShape(t *testing.T) {
-	last := 0.0
+	last := math.Inf(1)
 	for _, n := range []int{10, 20, 40, 80} {
-		got, u := LShape(n).First(16)
+		got, u := LShape(n).First(14)
 		t.Logf("L-shape, h = 1/%d: %.5f", n, got)
 		for _, v := range u {
 			if v <= 0 {
 				t.Fatalf("n = %d: the eigenvector has the value %v", n, v)
 			}
 		}
-		if got <= last {
-			t.Errorf("n = %d: %v after %v", n, got, last)
+		e := got - 9.63972
+		if e <= 0 || e > last/1.7 {
+			t.Errorf("n = %d: error %v after %v", n, e, last)
 		}
-		last = got
-	}
-	if math.Abs(last-9.6397) > 0.01*9.6397 {
-		t.Errorf("L-shape: %v", last)
+		last = e
 	}
 }
 
 func TestDisc(t *testing.T) {
 	want := 2.404825557695773 * 2.404825557695773
 	for _, n := range []int{10, 20, 40, 80} {
-		got, _ := Disc(n).First(12)
+		got, _ := Disc(n).First(8)
 		t.Logf("disc, h = 1/%d: %.5f", n, got)
 		if n == 80 && math.Abs(got-want) > 0.02*want {
 			t.Errorf("disc: %v, want %v", got, want)

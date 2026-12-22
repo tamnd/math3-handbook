@@ -81,6 +81,27 @@ Input: an integer $m \ge 0$ and a bound $x_{\max}$. Output: all zeros of $J_m$ i
 A step of length $1$ contains at most one zero. For $m \ge 1$ the zeros are at least $\pi$ apart (@sec:frob-bessel-zeros). For $m = 0$ and $x > 2$ the coefficient in @eq:frob-bessel-normal is at most $1 + \frac{1}{16}$, so by the same comparison the zeros are more than $3$ apart.
 
 ```go file=examples/N9/eigen/eigen.go region=zeros
+// Zeros returns the zeros of the Bessel function J_m in (0, max].
+func Zeros(m int, max float64) []float64 {
+    var zeros []float64
+    for a := 0.0; a < max; a++ {
+        l, r := a, math.Min(a+1, max)
+        positive := math.Jn(m, l) >= 0
+        if (math.Jn(m, r) >= 0) == positive {
+            continue
+        }
+        for r-l > 1e-13*r {
+            c := (l + r) / 2
+            if (math.Jn(m, c) >= 0) == positive {
+                l = c
+            } else {
+                r = c
+            }
+        }
+        zeros = append(zeros, (l+r)/2)
+    }
+    return zeros
+}
 ```
 
 ::: check chk:psv-disc

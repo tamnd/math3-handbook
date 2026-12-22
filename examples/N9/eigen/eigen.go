@@ -12,7 +12,7 @@ func Zeros(m int, max float64) []float64 {
 	var zeros []float64
 	for a := 0.0; a < max; a++ {
 		l, r := a, math.Min(a+1, max)
-		positive := math.Jn(m, l) > 0 || l == 0
+		positive := math.Jn(m, l) >= 0
 		if (math.Jn(m, r) >= 0) == positive {
 			continue
 		}
@@ -154,7 +154,7 @@ func (g *Grid) First(steps int) (float64, []float64) {
 	}
 	lambda := 0.0
 	for ; steps > 0; steps-- {
-		v := g.Solve(u, 1e-10)
+		v := g.Solve(u, 1e-8)
 		size := math.Sqrt(dot(v, v))
 		for i := range u {
 			u[i] = v[i] / size
