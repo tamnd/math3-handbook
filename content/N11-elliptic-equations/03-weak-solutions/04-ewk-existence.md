@@ -54,6 +54,6 @@ The inequality $\lVert u \rVert_{H^1(U)} \le C \lVert \ell \rVert_{H^{-1}(U)}$ f
 
 ::: check chk:ewk-existence
 1. Let $U = (0, 1)$ and $Lu = -u'' + 3u'$. Find $\beta$. Is the shift of @thm:ewk-existence needed for this operator? Compute $a(u, u)$ first.
-2. Let $A$, $b$, $c$ be constant on $\mathbb{R}^n$. Why does part 2 of @thm:ewk-existence fail for $U = \mathbb{R}^n$ and $c = 0$?
+2. Let $U = \mathbb{R}^n$ and $L = -\Delta$. Show that no constant $C$ satisfies $\lVert u \rVert_{H^1} \le C \lVert Lu \rVert_{H^{-1}}$ for all $u \in C_c^\infty(\mathbb{R}^n)$. So part 2 of @thm:ewk-existence needs a condition on $U$.
 3. Let $u_1, u_2$ solve $Lu_i = f_i$ in $H_0^1(U)$ with $b = 0$, $c \ge 0$. Estimate $\lVert \nabla (u_1 - u_2) \rVert$ by $\lVert f_1 - f_2 \rVert$.
 :::

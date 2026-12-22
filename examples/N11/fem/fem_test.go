@@ -97,3 +97,26 @@ func TestGalerkin(t *testing.T) {
 		t.Errorf("energy %v on the coarse mesh, %v on the fine mesh", a, b)
 	}
 }
+
+func TestCorner(t *testing.T) {
+	// Exercise exr:ewk-fem-order: the quotients of the increments of the energy
+	// rise to 4 in the square and fall to 2^(4/3) = 2.52 in the domain with a corner.
+	one := func(x, y float64) float64 { return 1 }
+	quotients := func(mesh func(int) Mesh) (q []float64) {
+		var e []float64
+		for _, n := range []int{4, 8, 16, 32, 64} {
+			m := mesh(n)
+			e = append(e, m.Energy(m.Solve(one)))
+		}
+		for i := 2; i < len(e); i++ {
+			q = append(q, (e[i-1]-e[i-2])/(e[i]-e[i-1]))
+		}
+		return q
+	}
+	for i, q := range quotients(Square) {
+		near(t, "square", q, []float64{3.606, 3.875, 3.962}[i], 1e-3)
+	}
+	for i, q := range quotients(Corner) {
+		near(t, "corner", q, []float64{3.392, 3.348, 3.210}[i], 1e-3)
+	}
+}

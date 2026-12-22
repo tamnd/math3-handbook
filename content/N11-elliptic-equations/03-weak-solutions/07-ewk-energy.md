@@ -68,6 +68,6 @@ Solutions of @eq:ewk-thin-layers for $f = 1$ and the layers of @ex:ewk-means, wi
 
 ::: check chk:ewk-energy
 1. Let $A$ be symmetric, $g = 0$, $b = 0$ and $c \ge 0$, and let $u$ be the weak solution. Express $J(u)$ by $a(u, u)$. Which sign has it?
-2. In @prop:ewk-stability let $A_k = A + \delta_k I$ with $\delta_k \to 0$. Estimate $\lVert \nabla(u_k - u) \rVert$ by $|\delta_k| \lVert \nabla u \rVert$.
+2. In @prop:ewk-stability let $A_k = A + \delta_k I$ with $\delta_k > 0$ and $\delta_k \to 0$. Estimate $\lVert \nabla(u_k - u) \rVert$ by $|\delta_k| \lVert \nabla u \rVert$.
 3. Show that $A_h$ is at most the arithmetic mean. When are they equal?
 :::

@@ -168,3 +168,32 @@ func (m Mesh) EnergyError(u []float64, grad func(x, y float64) (float64, float64
 	}
 	return math.Sqrt(sum)
 }
+
+// Corner returns a mesh with n steps on each side of the three unit squares
+// that form the L-shaped domain: the square (-1, 1)^2 without [0, 1) x (-1, 0].
+func Corner(n int) Mesh {
+	var m Mesh
+	h, w := 1/float64(n), 2*n+1
+	id := make([]int, w*w)
+	for j := 0; j < w; j++ {
+		for i := 0; i < w; i++ {
+			if i > n && j < n {
+				continue // outside the domain
+			}
+			id[j*w+i] = len(m.P)
+			m.P = append(m.P, [2]float64{float64(i)*h - 1, float64(j)*h - 1})
+			m.Fixed = append(m.Fixed, i == 0 || j == 0 || i == 2*n || j == 2*n || (i >= n && j <= n))
+		}
+	}
+	for j := 0; j < 2*n; j++ {
+		for i := 0; i < 2*n; i++ {
+			if i >= n && j < n {
+				continue
+			}
+			a := j*w + i
+			b, c, d := a+1, a+w, a+w+1
+			m.T = append(m.T, [3]int{id[a], id[b], id[d]}, [3]int{id[a], id[d], id[c]})
+		}
+	}
+	return m
+}
