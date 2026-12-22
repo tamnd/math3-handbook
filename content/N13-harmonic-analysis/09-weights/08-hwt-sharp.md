@@ -28,7 +28,7 @@ The root of order $p$ is $\lVert M^\tau f \rVert_{L^p(w)} \le p' \, p^{1/(p-1)} 
 For the dyadic maximal function on $L^2(w)$ the constant is $4 [w]_{A_2}$. This second proof that $M$ is bounded on $L^p(w)$ does not use Section 9.4. The exponent $\frac{1}{p-1}$ cannot be smaller (@exr:hwt-sharp-exponent). @fig:hwt-growth shows the growth for power weights.
 
 ::: figure fig:hwt-growth {fig=n13-hwt-growth width=0.8}
-The norm of $M_d$ on $L^2(w)$ for the weights $w = |x|^a$ on the line, restricted to functions that are constant on the intervals $[2^{-j-1}, 2^{-j})$, against the dyadic characteristic. Both axes have a logarithmic scale. The full points belong to $a > 0$, and they follow a line of slope $1$. The hollow points belong to $a < 0$. The dashed line is the bound $4 [w]$.
+The norm of $M_d$ on $L^2(w)$ for the weights $w = |x|^a$ on the line, restricted to functions that are constant on the intervals $[2^{-j-1}, 2^{-j})$, against the dyadic characteristic. Both axes have a logarithmic scale. The full points belong to $a > 0$, and for large characteristics they follow a line of slope $1$. The hollow points belong to $a < 0$. The dashed line is the bound $4 [w]$.
 :::
 
 ## Sparse operators
