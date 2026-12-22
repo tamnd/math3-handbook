@@ -178,7 +178,7 @@ At the equator $x = 0$ and $K = 1$. At the pole $x = 1$ we have $h = 0$ and $h' 
 :::
 
 ::: solution exr:rgeo-twenty-pairs
-1. The program finds these lengths.
+1. The program finds these lengths. The normal run of `TestTwentyPairs` checks the pairs $1$ and $6$, and with `GEODESICS_ALL=1` it checks all twenty.
 
 | Pairs | 1st | 2nd | 3rd | 4th | 5th |
 | --- | --- | --- | --- | --- | --- |

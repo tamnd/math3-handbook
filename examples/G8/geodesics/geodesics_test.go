@@ -58,7 +58,7 @@ func TestSpeed(t *testing.T) {
 	x, v := []float64{1.2, 0.4}, []float64{0.2, 0.5}
 	s0 := Speed(g, x, v)
 	for range 20 {
-		x, v = Flow(g, x, v, 0.5, 100)
+		x, v = Flow(g, x, v, 0.5, 160)
 		near(t, "speed on the ellipsoid", Speed(g, x, v), s0, 1e-9)
 	}
 	t.Logf("ellipsoid: speed %.12f at the time 0 and %.12f at the time 10", s0, Speed(g, x, v))
@@ -113,7 +113,7 @@ func TestShootingOnEllipsoid(t *testing.T) {
 	near(t, "miss", misses[len(misses)-1], 0, 1e-9)
 	// the same point with theta - 2 pi: a second geodesic, around the other side
 	o := []float64{q[0], q[1] - 2*math.Pi}
-	w, l := Shortest(g, p, [][]float64{o}, 12, 200)
+	w, l := Shortest(g, p, [][]float64{o}, 12, 100)
 	t.Logf("other side: v = (%.6f, %.6f), length %.8f", w[0], w[1], l)
 	if !(l > Speed(g, p, v)+0.1) || math.IsInf(l, 1) {
 		t.Errorf("the other side is not longer, or not found: %g", l)
