@@ -7,7 +7,7 @@ title: A gallery
 @fig:aff-gallery draws eight spectra, and the table gives their points. In it $R$ is a [[discrete-valuation-ring|discrete valuation ring]] with field of fractions $K$ and residue field $k_R$, for example $\mathbb{Z}_{(p)}$, and $k$ is a field.
 
 ::: figure fig:aff-gallery {fig=g13-aff-gallery width=0.95}
-Eight spectra. A filled dot is a closed point, and a hollow dot is a point that is not closed. A wide bar at a point means that its stalk has nilpotent elements. In the last picture the lines go from a point to its specializations: the generic point of the plane, three of the infinitely many curves through the origin, and the origin.
+Eight spectra. A filled dot is a closed point, and a hollow dot is a point that is not closed. A wide bar at a point means that its stalk has nonzero nilpotent elements. In the last picture the lines go from a point to its specializations: the generic point of the plane, three of the infinitely many curves through the origin, and the origin.
 :::
 
 | ring | points | residue fields | nilpotent functions |
@@ -59,7 +59,7 @@ The ring of functions of $U$ is the ring of the whole plane, and $\operatorname{
 On an affine scheme, functions without a common zero generate the unit ideal. On $U$ the functions $x$ and $y$ have no common zero, but $1 = cx + dy$ has no solution with $c, d \in k[x, y]$. G14 measures this failure by cohomology groups.
 
 ::: check chk:aff-gallery
-1. Find the points and the open sets of $\operatorname{Spec}\mathbb{Z}/30$ and of $\operatorname{Spec} k[x]/(x^2(x - 1))$. Where are the nilpotent functions?
+1. Find the points and the open sets of $\operatorname{Spec}\mathbb{Z}/30$ and of $\operatorname{Spec} k[x]/(x^2(x - 1))$. Where are the nonzero nilpotent functions?
 2. Show that $\operatorname{Spec} k[x, y]$ without the closed set $V(xy)$ is affine, and find its ring.
 3. Which ring do you get if you repeat part 1 of @prop:aff-punctured for the line, that is, for $D(x) \subseteq \operatorname{Spec} k[x]$?
 4. Is the union of $D(2)$ and $D(3)$ in $\operatorname{Spec}\mathbb{Z}[x]$ an affine scheme?

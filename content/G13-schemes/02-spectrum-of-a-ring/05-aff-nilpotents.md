@@ -58,7 +58,7 @@ A prime that contains $x^2$ contains $x$, so each of the three closed sets is th
 2. $k[x, y]/(x^2)$ has the basis $y^j, xy^j$ with $j \ge 0$. A function $F$ restricts to $F(0, y) + F_x(0, y) \, x$. This is a line with a direction at each point.
 3. $A = k[x, y]/(x^2, xy)$ has the basis $x, 1, y, y^2, \dots$. A function restricts to $F(0, y) + F_x(0, 0) \, x$. So the direction is seen only at the origin.
 
-In $A$ the function $x$ is not $0$, but $xy = 0$. On $D(y)$ the element $y$ is a unit, so $x$ is $0$ in $A_y$. Hence $x$ is $0$ on the line without the origin. The support of $x$ (@prop:lrs-support) is the origin, and $\operatorname{Spec} A$ is the line with one thickened point on it. Away from this point the ring has no nilpotent functions: $A_y = k[y]_y$.
+In $A$ the function $x$ is not $0$, but $xy = 0$. On $D(y)$ the element $y$ is a unit, so $x$ is $0$ in $A_y$. Hence $x$ is $0$ on the line without the origin. The support of $x$ (@prop:lrs-support) is the origin, and $\operatorname{Spec} A$ is the line with one thickened point on it. Away from this point the ring has no nonzero nilpotent functions: $A_y = k[y]_y$.
 :::
 
 ::: figure fig:aff-embedded {fig=g13-aff-embedded width=0.95}
