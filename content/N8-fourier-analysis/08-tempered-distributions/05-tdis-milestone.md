@@ -2,7 +2,7 @@
 title: The milestone
 ---
 
-In Chapter 5 the transform maps $L^1(\mathbb{R}^n)$ into the continuous functions, and its inverse needs an extra hypothesis. In Chapter 6 it is a unitary operator, but only on $L^2(\mathbb{R}^n)$. On $\mathcal{S}'(\mathbb{R}^n)$ there is no such limit. The next theorem is the milestone of this volume. For $T \in \mathcal{S}'(\mathbb{R}^n)$ let $\check T$ be the functional $\check T(\varphi) = T(\check \varphi)$. Since $\check \varphi(x) = \hat \varphi(-x)$, it is tempered by @eq:tdis-hat-bound. For a function in $L^1(\mathbb{R}^n)$ it is the inverse transform of @def:ftr-inverse, by the multiplication formula.
+In Chapter 5 the transform maps $L^1(\mathbb{R}^n)$ into the continuous functions, and its inverse needs an extra hypothesis. In Chapter 6 it is a unitary operator, but only on $L^2(\mathbb{R}^n)$. On $\mathcal{S}'(\mathbb{R}^n)$ neither limit remains. The next theorem is the milestone of this volume. For $T \in \mathcal{S}'(\mathbb{R}^n)$ let $\check T$ be the functional $\check T(\varphi) = T(\check \varphi)$. Since $\check \varphi(x) = \hat \varphi(-x)$, it is tempered by @eq:tdis-hat-bound. For a function in $L^1(\mathbb{R}^n)$ it is the inverse transform of @def:ftr-inverse, by the multiplication formula.
 
 ::: theorem thm:tdis-isomorphism (The Fourier transform on $\mathcal{S}'$)
 1. The map $T \mapsto \hat T$ is a linear bijection of $\mathcal{S}'(\mathbb{R}^n)$ onto itself, with the inverse $T \mapsto \check T$.
@@ -30,7 +30,7 @@ So each map undoes the other, and both are bijections. This proves part 1.
 **Step 5: the restriction to $L^2$.** By part 2 of @prop:tdis-agreement, $\hat T = \mathcal{F} T$ for $T \in L^2(\mathbb{R}^n)$. By Plancherel's theorem, @thm:plch-plancherel, $\mathcal{F}$ is a unitary operator of $L^2(\mathbb{R}^n)$ onto itself. So $\hat T \in L^2$ and the inner products agree. Conversely, let $\hat T \in L^2(\mathbb{R}^n)$. Since $\mathcal{F}$ is onto, $\hat T = \mathcal{F} f = \hat f$ for some $f \in L^2(\mathbb{R}^n)$. By part 1 the transform is one to one on $\mathcal{S}'(\mathbb{R}^n)$, so $T = f$.
 :::
 
-@fig:tdis-milestone shows the four spaces. The Schwartz space and its dual are kept by the transform, and so is $L^2(\mathbb{R}^n)$ between them. The space $L^1(\mathbb{R}^n)$ is not: its image consists of continuous functions that tend to $0$ at infinity.
+@fig:tdis-milestone shows the four spaces. The transform keeps three of them, and moves $L^1(\mathbb{R}^n)$ into $C_0$.
 
 ::: figure fig:tdis-milestone {fig=n8-tdis-milestone width=0.9}
 The transform on the four spaces. The rows are the inclusions $\mathcal{S} \subset L^1$, $L^2 \subset \mathcal{S}'$ and $C_0 \subset \mathcal{S}'$, where $C_0$ is the space of continuous functions with limit $0$ at infinity. The arrow at $L^1$ is one to one but not onto $C_0$. The other three arrows are bijections.
@@ -38,13 +38,11 @@ The transform on the four spaces. The rows are the inclusions $\mathcal{S} \subs
 
 ## Reading the theorem
 
-The proof is short because the work was done on $\mathcal{S}(\mathbb{R}^n)$. Every statement on $\mathcal{S}'(\mathbb{R}^n)$ is a statement on test functions, read through $T(\hat \varphi)$.
+The proof is short because the work was done on $\mathcal{S}(\mathbb{R}^n)$. Continuity in step 4 is a statement on open sets, so it holds for nets and not only for sequences. For sequences it says that $T_k \to T$ in $\mathcal{S}'(\mathbb{R}^n)$ if and only if $\hat T_k \to \hat T$. We used this in the proof of @prop:tdis-principal-value.
 
-Continuity in step 4 is a statement on open sets, so it holds for nets and not only for sequences. For sequences it says that $T_k \to T$ in $\mathcal{S}'(\mathbb{R}^n)$ if and only if $\hat T_k \to \hat T$. We used this in the proof of @prop:tdis-principal-value. It gives the opening figure again: $e^{-\pi \delta |x|^2} \to 1$, so the transforms tend to $\hat 1 = \delta$.
+The inverse has the opposite sign in the exponent, so $\hat{\hat T}$ is the reflection of $T$, the functional $\varphi \mapsto T(\tilde \varphi)$. The transform applied four times is the identity, as on $L^2$. An even $T$ with $\hat T = U$ has $\hat U = T$.
 
-The inverse has the opposite sign in the exponent, so $\hat{\hat T}$ is the reflection of $T$, the functional $\varphi \mapsto T(\tilde \varphi)$. The transform applied four times is the identity, as on $L^2$. An even $T$ with $\hat T = U$ has $\hat U = T$. From $\hat \delta = 1$ we get $\hat 1 = \delta$ at once.
-
-Uniqueness is as useful as existence. If two tempered distributions have the same transform, they are equal. So an equation for $T$ may be solved for $\hat T$ and then transformed back, and Sections 8.6 and 8.8 do this. The hypothesis that $T$ is tempered cannot be dropped there. On $\mathbb{R}$, the function $e^x$ solves $T' = T$, while a tempered solution has $(2\pi i \xi - 1) \hat T = 0$, hence $\hat T = 0$ and $T = 0$.
+If two tempered distributions have the same transform, they are equal. So an equation for $T$ may be solved for $\hat T$ and then transformed back, and Sections 8.6 and 8.8 do this. The hypothesis that $T$ is tempered cannot be dropped there. On $\mathbb{R}$, the function $e^x$ solves $T' = T$, while a tempered solution has $(2\pi i \xi - 1) \hat T = 0$, hence $\hat T = 0$ and $T = 0$.
 
 ::: check chk:tdis-milestone
 1. Let $T \in \mathcal{S}'(\mathbb{R}^n)$ be odd, that is $T(\tilde \varphi) = -T(\varphi)$. Show that $\hat{\hat T} = -T$.

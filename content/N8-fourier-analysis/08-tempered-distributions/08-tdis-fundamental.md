@@ -4,7 +4,7 @@ title: Fundamental solutions
 
 Let $L = \sum_{|\alpha| \le m} a_\alpha \partial^\alpha$ be a differential operator with constant coefficients on $\mathbb{R}^n$, and $P(\xi) = \sum_\alpha a_\alpha (2\pi i \xi)^\alpha$. In N7 a fundamental solution of $L$ is a distribution $E$ with $LE = \delta$, and $u = E * f$ then solves $Lu = f$ for $f \in C_c^\infty(\mathbb{R}^n)$. For a tempered $E$, @prop:tdis-rules and $\hat \delta = 1$ turn the equation into
 $$ P(\xi) \, \hat E = 1 . $$ {#eq:tdis-division}
-So we have to divide by a polynomial. If $1/P$ is locally integrable and $(1 + |\xi|^2)^{-m} / P$ is integrable for some $m$, then $1/P$ is a tempered distribution, and $\hat E = 1/P$ is a solution. If $P$ has zeros where $1/P$ is not integrable, the quotient has no meaning as a function, and more work is needed.
+So we have to divide by a polynomial. If $1/P$ is locally integrable and $(1 + |\xi|^2)^{-m} / P$ is integrable for some $m$, then $1/P$ is a tempered distribution, and $\hat E = 1/P$ is a solution. If $1/P$ is not integrable near a zero of $P$, more work is needed.
 
 ## The operator $1 - \Delta$
 
@@ -47,7 +47,7 @@ All our examples come from functions by differentiation. The delta on $\mathbb{R
 A distribution $T$ on $\mathbb{R}^n$ is tempered if and only if $T = \partial^\alpha g$ for some multi-index $\alpha$ and some continuous function $g$ on $\mathbb{R}^n$ with $|g(x)| \le C(1 + |x|^2)^m$ for some $C$ and $m$.
 :::
 
-One direction is @prop:tdis-examples with @prop:tdis-operations. The other is a theorem of Schwartz, proved in [@schwartz1950, Chapter VII]; @exr:tdis-schwartz-structure leads to a proof on the line. So a tempered distribution is never more singular than a derivative of a continuous function of polynomial growth.
+One direction is @prop:tdis-examples with @prop:tdis-operations. The other is a theorem of Schwartz, proved in [@schwartz1950, Chapter VII]; @exr:tdis-schwartz-structure leads to a proof on the line.
 
 ::: check chk:tdis-fundamental
 1. Use @prop:tdis-helmholtz to compute $\int_{\mathbb{R}^3} \frac{e^{-|x|}}{4\pi|x|} \, dx$ without integration.

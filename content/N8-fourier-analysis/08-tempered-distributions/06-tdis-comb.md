@@ -12,7 +12,7 @@ $$ \delta_L = \sum_{v \in L} \delta_v , \qquad \delta_L(\varphi) = \sum_{v \in L
 For $L = \mathbb{Z}$ it is the comb of the integers.
 :::
 
-The sum has the bound that makes it tempered. By @eq:tdis-weight, $|\varphi(v)| \le C_n (1 + |v|^2)^{-n} q_{2n}(\varphi)$. The sum of $(1 + |v|^2)^{-n}$ over $L$ is finite, because $L = B\mathbb{Z}^n$ with $B$ invertible, and $|Bk| \ge c|k|$ for some $c > 0$. The partial sums over the $v$ with $|v| \le R$ tend to $\delta_L$ in $\mathcal{S}'(\mathbb{R}^n)$.
+The comb is tempered. By @eq:tdis-weight, $|\varphi(v)| \le C_n (1 + |v|^2)^{-n} q_{2n}(\varphi)$. The sum of $(1 + |v|^2)^{-n}$ over $L$ is finite, because $L = B\mathbb{Z}^n$ with $B$ invertible, and $|Bk| \ge c|k|$ for some $c > 0$. The partial sums over the $v$ with $|v| \le R$ tend to $\delta_L$ in $\mathcal{S}'(\mathbb{R}^n)$.
 
 ::: theorem thm:tdis-comb (The transform of the comb)
 Let $L$ be a lattice in $\mathbb{R}^n$ with the dual lattice $L^*$ (@def:psum-lattice-dual). Then
@@ -28,7 +28,7 @@ since $-L^* = L^*$. The lattice $\mathbb{Z}$ has volume $1$ and is its own dual.
 :::
 
 ::: figure fig:tdis-comb {fig=n8-tdis-comb width=0.95}
-Left: the comb of the lattice $2\mathbb{Z}$, with a unit mass at each even integer. Right: its transform, the comb of $\frac12 \mathbb{Z}$ with the mass $\frac12$ at each point. Points twice as far apart have transforms twice as close.
+Left: the comb of the lattice $2\mathbb{Z}$, with a unit mass at each even integer. Right: its transform, the comb of $\frac12 \mathbb{Z}$ with the mass $\frac12$ at each point.
 :::
 
 @fig:tdis-comb shows a case with $\operatorname{vol}(L) = 2$. N7 stated the series @eq:tdis-comb-series without proof, for the period $2\pi$. The substitution $x \mapsto \frac{x}{2\pi}$, part 4 of @prop:tdis-operations, turns $\delta_k$ into $2\pi \delta_{2\pi k}$. So @eq:tdis-comb-series becomes
@@ -39,7 +39,7 @@ which is that statement, with convergence even in $\mathcal{S}'(\mathbb{R})$. Th
 The partial sums $\sum_{|k| \le N} e^{2\pi i k x}$ of the comb for $N = 2$ (dashed) and $N = 8$ (solid) on $[-1.5, 1.5]$. The peaks at the integers have the heights $2N + 1 = 5$ and $17$. Between them the sums oscillate and do not tend to $0$, but their integrals against a test function do.
 :::
 
-The formula @eq:tdis-comb-transform can be tested with numbers. For $L = a\mathbb{Z}$ it says that $\sum_k \hat \varphi(ak) = \frac1a \sum_k \varphi(\frac ka)$.
+For $L = a\mathbb{Z}$, @eq:tdis-comb-transform says that $\sum_k \hat \varphi(ak) = \frac1a \sum_k \varphi(\frac ka)$.
 
 ::: algorithm alg:tdis-comb (Both sides of the comb formula)
 1. input: $\varphi$ and $\hat \varphi$, a spacing $a > 0$ and a number $n$
@@ -64,7 +64,7 @@ For $\varphi(x) = e^{-\pi x^2}$ and $a = 1$ both sides are $\vartheta(1) = 1.086
 A **periodic distribution** on $\mathbb{R}$ is a distribution $T \in \mathcal{D}'(\mathbb{R})$ with $T(\varphi(\cdot + 1)) = T(\varphi)$ for every $\varphi \in C_c^\infty(\mathbb{R})$.
 :::
 
-Every function with period $1$ that is integrable on $[0, 1]$ is an example, and so is $\delta_{\mathbb{Z}}$. We want Fourier coefficients. For a function $F$ they are $\int_0^1 F(x) e^{-2\pi i n x} \, dx$. The indicator of $[0, 1]$ is not a test function, so we cut smoothly. Take $\psi \in C_c^\infty(\mathbb{R})$ with $\psi \ge 0$, and $\psi > 0$ on $[0, 1]$. Then $\Psi(x) = \sum_k \psi(x + k)$ is smooth, positive and has period $1$. So
+Every function with period $1$ that is integrable on $[0, 1]$ is an example, and so is $\delta_{\mathbb{Z}}$. The Fourier coefficients of a function are integrals over $[0, 1]$. The indicator of $[0, 1]$ is not a test function, so we cut smoothly. Take $\psi \in C_c^\infty(\mathbb{R})$ with $\psi \ge 0$, and $\psi > 0$ on $[0, 1]$. Then $\Psi(x) = \sum_k \psi(x + k)$ is smooth, positive and has period $1$. So
 $$ \eta = \psi / \Psi \in C_c^\infty(\mathbb{R}) , \qquad \sum_{k \in \mathbb{Z}} \eta(x + k) = 1 \quad \text{for every } x . $$ {#eq:tdis-eta}
 We define the coefficients of $T$ by
 $$ c_n(T) = T\big( \eta(x) \, e^{-2\pi i n x} \big) , \qquad n \in \mathbb{Z} . $$ {#eq:tdis-coefficients}
@@ -88,7 +88,7 @@ This is the first series in @eq:tdis-periodic-series. The second is its transfor
 **Part 2.** By the decay of $\varphi$, $U(\varphi) = \sum_n c_n \varphi(n)$ is a tempered distribution, the limit of its partial sums. By @thm:tdis-isomorphism the partial sums of $\sum_n c_n e^{2\pi i n x}$ converge to $T = \check U$, and each is periodic. So $T$ is periodic. Pairing with $\eta e^{-2\pi i n x}$ gives $c_n(T) = \sum_k c_k \int_0^1 e^{2\pi i (k - n) x} \, dx = c_n$.
 :::
 
-The proposition ends the question of convergence for Fourier series in one direction. In Chapters 2 and 3 the coefficients had to be small. Here any sequence of polynomial growth has a sum, and term by term differentiation is always allowed, with $c_n(T') = 2\pi i n \, c_n(T)$.
+In Chapters 2 and 3 the coefficients had to be small. Here any sequence of polynomial growth has a sum, and term by term differentiation is always allowed, with $c_n(T') = 2\pi i n \, c_n(T)$.
 
 ::: example ex:tdis-sawtooth (The derivative of a sawtooth)
 Let $F$ have period $1$ with $F(x) = \frac12 - x$ for $0 < x < 1$. It jumps by $1$ at each integer, so $F' = \delta_{\mathbb{Z}} - 1$. By @eq:tdis-comb-series the coefficients of $F'$ are $c_n = 1$ for $n \ne 0$ and $c_0 = 0$. So $c_n(F) = \frac{1}{2\pi i n}$ for $n \ne 0$. The integral of $F$ over $[0, 1]$ is $0$, so $c_0(F) = 0$, and we have the Fourier series of $F$ with no integration by parts.

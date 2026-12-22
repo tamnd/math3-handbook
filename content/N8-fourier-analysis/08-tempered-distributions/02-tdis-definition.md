@@ -21,7 +21,7 @@ The bound is the same as continuity: a linear functional $T$ on $\mathcal{S}(\ma
 
 ## Tempered distributions are distributions
 
-A distribution on $\mathbb{R}^n$, in the sense of N7 Chapter 12, is a linear functional $u$ on $C_c^\infty(\mathbb{R}^n)$ with a bound on each compact set $K$. For the $\varphi$ with support in $K$, $|u(\varphi)|$ is at most a constant times a norm $p_m(\varphi) = \max_{|\beta| \le m} \sup |\partial^\beta \varphi|$. Here the constant and $m$ may depend on $K$. For a tempered distribution they may not, and the polynomial weights limit the growth.
+A distribution on $\mathbb{R}^n$, in the sense of N7 Chapter 12, is a linear functional $u$ on $C_c^\infty(\mathbb{R}^n)$ with a bound on each compact set $K$. For the $\varphi$ with support in $K$, $|u(\varphi)|$ is at most a constant times a norm $p_m(\varphi) = \max_{|\beta| \le m} \sup |\partial^\beta \varphi|$. Here the constant and $m$ may depend on $K$.
 
 ::: lemma lem:tdis-dense (Test functions are dense)
 Let $\chi \in C_c^\infty(\mathbb{R}^n)$ with $\chi = 1$ on the unit ball, and let $\varphi \in \mathcal{S}(\mathbb{R}^n)$. Then $\varphi_R(x) = \chi(x/R) \, \varphi(x)$ tends to $\varphi$ in $\mathcal{S}(\mathbb{R}^n)$ as $R \to \infty$.
@@ -58,7 +58,7 @@ Let $T_{g_1} = T_{g_2}$ and $g = g_1 - g_2$. Then $g$ is integrable on each ball
 **Part 3.** The two integrals over $x \ge \varepsilon$ and $x \le -\varepsilon$ add up to $\int_\varepsilon^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$. By the mean value theorem, applied to the real and imaginary parts, the integrand is at most $4 \sup |\varphi'|$ in absolute value. For $x \ge 1$ it is at most $\frac{2}{x^2} \sup |y \varphi(y)|$. So the limit exists, and its absolute value is at most $4 \sup |\varphi'| + 2 \sup |y \varphi(y)| \le 4 q_1(\varphi)$.
 :::
 
-By part 1 we may write $g$ for $T_g$, and we do so from now on. The function $\frac1x$ itself is not integrable near $0$, so it does not define a functional by @eq:tdis-function. The principal value takes its place.
+By part 1 we may write $g$ for $T_g$, and we do so from now on. The function $\frac1x$ is not integrable near $0$, so the principal value takes its place.
 
 ::: definition def:tdis-temperate-growth (Temperate growth)
 A **function of temperate growth** on $\mathbb{R}^n$ is a function $g : \mathbb{R}^n \to \mathbb{C}$ with derivatives of all orders such that for each multi-index $\beta$ there are $C$ and $m$ with
@@ -69,14 +69,14 @@ The numbers $C$ and $m$ may depend on $\beta$. Polynomials are of temperate grow
 
 ## A distribution that is not tempered
 
-The function $e^x$ is integrable on bounded intervals, so $u(\varphi) = \int e^x \varphi(x) \, dx$ is a distribution on $\mathbb{R}$. We show that no tempered distribution agrees with $u$ on $C_c^\infty(\mathbb{R})$. It is not enough that $\int e^x \varphi$ diverges for some $\varphi \in \mathcal{S}(\mathbb{R})$: a tempered extension of $u$ need not be given by that integral. We need test functions in $C_c^\infty(\mathbb{R})$ that break every bound @eq:tdis-bound.
+The function $e^x$ is integrable on bounded intervals, so $u(\varphi) = \int e^x \varphi(x) \, dx$ is a distribution on $\mathbb{R}$. We show that no tempered distribution agrees with $u$ on $C_c^\infty(\mathbb{R})$. A tempered extension of $u$ need not be given by the integral. So we need test functions in $C_c^\infty(\mathbb{R})$ that break every bound @eq:tdis-bound.
 
 Let $\psi \in C_c^\infty(\mathbb{R})$ with $\psi \ge 0$, $\psi \ne 0$ and support in $[0, 1]$, and let $\varphi_k(x) = e^{-k/2} \psi(x - k)$ for $k = 1, 2, \dots$. On the support $|x| \le k + 1$, so $q_N(\varphi_k) \le C_N e^{-k/2} (k + 1)^N \to 0$ for each $N$. So $\varphi_k \to 0$ in $\mathcal{S}(\mathbb{R})$. But
 $$ u(\varphi_k) = e^{-k/2} \int e^x \psi(x - k) \, dx = e^{k/2} \int_0^1 e^x \psi(x) \, dx \to \infty . $$ {#eq:tdis-not-tempered}
 A tempered $T$ with $T = u$ on $C_c^\infty(\mathbb{R})$ would have $T(\varphi_k) \to 0$. @fig:tdis-not-tempered shows the case $\psi(x) = e^{4 - 1/(x(1 - x))}$ on $(0, 1)$, with $\int_0^1 e^x \psi = 0.6389$. The values $u(\varphi_k)$ for $k = 2, 4, 6, 8$ are $1.7367$, $4.7207$, $12.8323$ and $34.8818$.
 
 ::: figure fig:tdis-not-tempered {fig=n8-tdis-not-tempered width=0.95}
-Left: the test functions $\varphi_k(x) = e^{-k/2} \psi(x - k)$ for $k = 0, \dots, 4$, with heights $e^{-k/2}$. Right: the products $e^x \varphi_k(x)$, whose areas $u(\varphi_k)$ grow like $e^{k/2}$. The test functions tend to $0$ in $\mathcal{S}(\mathbb{R})$, and the values of $e^x$ on them do not.
+Left: the test functions $\varphi_k(x) = e^{-k/2} \psi(x - k)$ for $k = 0, \dots, 4$, with heights $e^{-k/2}$. Right: the products $e^x \varphi_k(x)$, whose areas $u(\varphi_k)$ grow like $e^{k/2}$.
 :::
 
 Large values are not the only reason to fail, and size can be hidden by oscillation. @exr:tdis-not-tempered shows that $e^x \cos(e^x)$ is tempered, although it is as large as $e^x$ at many points.

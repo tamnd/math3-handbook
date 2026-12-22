@@ -24,7 +24,7 @@ Let $a \in \mathbb{R}$ and $f(x) = e^{2\pi i a x}$. Inversion again gives $\int 
 
 Let $f(x) = \frac{\sin x}{x}$. This function is not integrable, but it lies in $L^2(\mathbb{R})$, so Chapter 6 gives it a transform. Let $s(x) = \frac{\sin \pi x}{\pi x}$, so that $\mathcal{F} s = \mathbf{1}_{[-1/2, 1/2]}$ by Section 6.3. Since $f(x) = s(x/\pi)$, scaling gives
 $$ \mathcal{F} f(\xi) = \pi \, \mathcal{F} s(\pi \xi) = \pi \, \mathbf{1}_{[-1/(2\pi), \, 1/(2\pi)]}(\xi) . $$
-Here the transform is a function. Does it satisfy the same formula? Plancherel's theorem (@thm:plch-plancherel) gives $\int (\mathcal{F} f) \varphi = \int f \hat \varphi$ for all $f \in L^2(\mathbb{R})$ and $\varphi \in \mathcal{S}(\mathbb{R})$. We prove this in Section 8.4. So the one formula covers $L^1$, $L^2$ and the examples that have no transform there.
+This transform satisfies the same formula. Plancherel's theorem (@thm:plch-plancherel) gives $\int (\mathcal{F} f) \varphi = \int f \hat \varphi$ for all $f \in L^2(\mathbb{R})$ and $\varphi \in \mathcal{S}(\mathbb{R})$. We prove this in Section 8.4. So the one formula covers $L^1$, $L^2$ and the examples that have no transform there.
 
 ## The plan
 
@@ -35,8 +35,6 @@ The examples suggest three steps.
 3. Transfer the theorems of Chapters 5 and 6 from the test functions to the functionals.
 
 Step 2 is the reason for the Schwartz space. The transform of a test function with compact support never has compact support, unless the function is $0$. So the functionals on $C_c^\infty(\mathbb{R}^n)$, the distributions of N7, are too many for step 2. We must take those that extend to $\mathcal{S}(\mathbb{R}^n)$.
-
-Sections 8.2 and 8.3 set up the functionals and their operations. Section 8.4 defines the transform and computes examples, and Section 8.5 proves the milestone. The last three sections use it: for periodic distributions and the comb in 8.6, for smoothness in 8.7, and for differential equations in 8.8.
 
 ::: check chk:tdis-examples
 1. What number does the formula $\int \hat f \, \varphi = \int f \, \hat \varphi$ assign to $f = 1$ and $\varphi(x) = e^{-\pi (x - 1)^2}$?

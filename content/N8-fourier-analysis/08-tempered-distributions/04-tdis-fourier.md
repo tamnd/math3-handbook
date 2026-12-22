@@ -57,7 +57,7 @@ For part 1, $\hat \delta_a(\varphi) = \hat \varphi(a) = \int e^{-2\pi i a \cdot 
 
 We check the sign in part 3 on the Gaussian $\varphi(x) = e^{-\pi x^2}$, where $\hat \varphi = \varphi$ and $\varphi''(0) = -2\pi$. The left side gives $\int x^2 e^{-\pi x^2} \, dx = \frac{1}{2\pi} = 0.159155$. The right side gives $-\frac{1}{4\pi^2} \varphi''(0) = \frac{1}{2\pi}$.
 
-Such checks can be made by a program, since both sides of $\hat T(\varphi) = T(\hat \varphi)$ are numbers.
+A program can make such checks, since both sides are numbers.
 
 ::: algorithm alg:tdis-pairing (Pairing with a test function)
 1. input: a function $g$ or nothing, points $a_i$ with coefficients $c_i$, a test function $\varphi$, a half-width $A$ and a step count $M$

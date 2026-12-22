@@ -1,5 +1,5 @@
 ---
-title: Sobolev spaces on ℝⁿ
+title: Sobolev spaces on $\mathbb{R}^n$
 ---
 
 By @prop:tdis-rules a derivative of $T$ multiplies $\hat T$ by a power of $\xi$. So $T$ has $m$ derivatives in $L^2$ when $|\xi|^m \hat T$ is square integrable. This has a meaning for every real $m$.
@@ -14,7 +14,7 @@ By @thm:tdis-l2-restriction, $H^0(\mathbb{R}^n) = L^2(\mathbb{R}^n)$ with the sa
 The multiplier $(1 + |\xi|^2)^{s/2}$ is of temperate growth. So $J_s T$, the inverse transform of $(1 + |\xi|^2)^{s/2} \hat T$, is defined for each $T \in \mathcal{S}'(\mathbb{R}^n)$, and $J_s$ is a bijection of $\mathcal{S}'(\mathbb{R}^n)$ with the inverse $J_{-s}$. The operators $J_{-s}$ with $s > 0$ are the Bessel potentials. By definition $J_s$ maps $H^s(\mathbb{R}^n)$ onto $L^2(\mathbb{R}^n)$ and keeps the norm. So $H^s(\mathbb{R}^n)$ is a Hilbert space.
 
 ::: figure fig:tdis-sobolev {fig=n8-tdis-sobolev width=0.85}
-The weights $(1 + \xi^2)^s$ on $[-2, 2]$ for $s = -1, 0, 1, 2$. At $\xi = 1$ they are $\frac12, 1, 2, 4$. A larger $s$ asks for more decay of $\hat T$, and $s = -1$ allows some growth.
+The weights $(1 + \xi^2)^s$ on $[-2, 2]$ for $s = -1, 0, 1, 2$. At $\xi = 1$ they are $\frac12, 1, 2, 4$.
 :::
 
 ::: proposition prop:tdis-sobolev-integer (Integer order)
@@ -35,8 +35,6 @@ $|\hat \delta_a| = |e^{-2\pi i a \cdot \xi}| = 1$. In polar coordinates (@thm:cv
 
 The box $\mathbf{1}_{[-1/2, 1/2]}$ on $\mathbb{R}$ has $|\hat f(\xi)|^2 = \big( \frac{\sin \pi \xi}{\pi \xi} \big)^2$, so it lies in $H^s(\mathbb{R})$ exactly for $s < \frac12$. This is the threshold of the square wave in Section 3.4. Its derivative $\delta_{-1/2} - \delta_{1/2}$ lies in $H^{s-1}$, one order lower.
 
-The same integral, now with $-s$, decides when elements of $H^s$ are continuous.
-
 ::: theorem thm:tdis-sobolev-embedding (Sobolev embedding)
 Let $s > \frac n2 + k$ with an integer $k \ge 0$, and let $T \in H^s(\mathbb{R}^n)$. Then $T$ is a function $f$ that is $k$ times continuously differentiable. For $|\beta| \le k$, $\partial^\beta f(x) \to 0$ as $|x| \to \infty$, and
 $$ \sup_x |\partial^\beta f(x)| \le C \lVert f \rVert_{H^s} , \qquad C^2 = (2\pi)^{2|\beta|} \int_{\mathbb{R}^n} (1 + |\xi|^2)^{|\beta| - s} \, d\xi < \infty . $$ {#eq:tdis-embedding}
@@ -50,7 +48,7 @@ $$ f(x) = \int \hat T(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi . $$
 It is continuous and tends to $0$ at infinity, by the Riemann-Lebesgue lemma (@thm:ftr-riemann-lebesgue). Since $(2\pi \xi)^\beta \hat T$ is integrable for $|\beta| \le k$, we may differentiate under the integral sign (@thm:mct-parameter-derivative). So $\partial^\beta f$ is the inverse transform of $(2\pi i \xi)^\beta \hat T$, which gives the bound and the limit $0$.
 :::
 
-The proof is that of @thm:ltwo-sobolev-embedding, with an integral in place of the series. The condition $s > \frac n2$ cannot be dropped: @exr:tdis-sobolev-embedding treats the limit case. On $\mathbb{R}$, one derivative in $L^2$ gives a continuous function. On $\mathbb{R}^2$ it does not.
+The proof is that of @thm:ltwo-sobolev-embedding, with an integral in place of the series. The condition $s > \frac n2$ cannot be dropped: @exr:tdis-sobolev-embedding treats the limit case.
 
 ## Computing the norm
 
@@ -77,7 +75,7 @@ return math.Sqrt(total)
 
 For $f(x) = e^{-\pi x^2}$ the exact value is $\lVert f \rVert_{H^1}^2 = \int (1 + \xi^2) e^{-2\pi \xi^2} \, d\xi = \frac{1}{\sqrt2} \big( 1 + \frac{1}{4\pi} \big)$. With $A = 8$ and $N = 256$ the algorithm returns the root $0.873714$. For $n = s = 1$ and $\beta = 0$ the constant in @eq:tdis-embedding is $C = \sqrt\pi$, so the embedding gives $\sup |f| \le 1.5486$. The true value is $1$.
 
-For the box with $A = 4$, the output at $s = 1$ grows from $1.38$ to $2.16$ when $N$ grows from $256$ to $1024$. At $s = \frac14$ it changes only from $1.03$ to $1.05$. The numbers show, but do not prove, that the box lies in $H^{1/4}$ and not in $H^1$.
+For the box with $A = 4$, the output at $s = 1$ grows from $1.38$ to $2.16$ when $N$ grows from $256$ to $1024$. At $s = \frac14$ it changes only from $1.03$ to $1.05$. This fits the box lying in $H^{1/4}$ and not in $H^1$.
 
 ::: check chk:tdis-sobolev
 1. For which $s$ does $e^{-|x|}$ lie in $H^s(\mathbb{R})$?

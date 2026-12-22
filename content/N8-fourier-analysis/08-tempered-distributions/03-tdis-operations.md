@@ -64,9 +64,7 @@ The last step holds because $\psi \, (T * \varphi)$ lies in $\mathcal{S}(\mathbb
 
 ## Weak-star convergence
 
-In N7 Chapter 7 the weak-star topology of a dual space is defined by finitely many test vectors (@def:wtop-weak-star). We use the same definition here.
-
-The weak-star topology of $\mathcal{S}'(\mathbb{R}^n)$ is the topology whose open sets are the unions of the sets
+As for the dual of a normed space (@def:wtop-weak-star), the weak-star topology of $\mathcal{S}'(\mathbb{R}^n)$ is the topology whose open sets are the unions of the sets
 $$ V(T; \varphi_1, \dots, \varphi_r; \varepsilon) = \{ S \in \mathcal{S}'(\mathbb{R}^n) : |S(\varphi_i) - T(\varphi_i)| < \varepsilon \text{ for } i = 1, \dots, r \} , $$ {#eq:tdis-weak-star}
 with $T \in \mathcal{S}'(\mathbb{R}^n)$, $\varphi_1, \dots, \varphi_r \in \mathcal{S}(\mathbb{R}^n)$ and $\varepsilon > 0$. A sequence or a net $T_k$ converges to $T$ in this topology exactly when $T_k(\varphi) \to T(\varphi)$ for every $\varphi \in \mathcal{S}(\mathbb{R}^n)$. We write $T_k \to T$ in $\mathcal{S}'(\mathbb{R}^n)$.
 
