@@ -99,5 +99,5 @@ Mathlib has the inequality of Borel and Carathéodory as `Complex.borelCaratheod
 ## Talk about it
 
 - Explain to a friend why a region without zeros that gets thinner is still enough for an error term.
-- Teach the step from $3 + 4\cos\theta + \cos 2\theta \ge 0$ to a repulsion between the pole and a zero.
+- Teach why the pole of $\zeta(s)$ and a zero repel each other.
 - Project: find other cosine sums that are never negative, with a computer. How good a constant do you get in @thm:anzr-zeta?

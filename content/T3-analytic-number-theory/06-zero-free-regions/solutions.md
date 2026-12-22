@@ -159,7 +159,7 @@ In Davenport's form the argument is that of @exr:anzr-product. It needs that $(s
 1. Let $\beta_1$ be the zero. By @thm:anzr-page and @prop:anzr-effective
 $$ \frac{c_1}{\sqrt{q_1} \, \log^3 q_1} \le 1 - \beta_1 < \frac{c}{2 \log Q} , \qquad \text{so} \qquad \sqrt{q_1} \, \log^3 q_1 > \frac{2 c_1}{c} \log Q . $$
 If $q_1 \ge \log^2 Q = \log x$, the claim holds. Otherwise $\log q_1 < 2 \log\log Q$, and $q_1 \ge \big( \frac{c_1}{4c} \big)^2 \frac{\log^2 Q}{(\log\log Q)^6}$. Here $\log^2 Q = \log x$ and $\log\log Q = \frac12 \log\log x$.
-2. In the form of Davenport's Chapter 20 and of Section 8.2: for all $q \le e^{c' \sqrt{\log x}}$ and $\gcd(a, q) = 1$, the primes in the class $a$ are counted by $\frac{x}{\varphi(q)}$ with an error $O(x e^{-c'' \sqrt{\log x}})$, except that the multiples of $q_1$ get the second term of @eq:anzr-two-terms. All constants are effective. In a sum over $q \le Q$ one leaves out the multiples of $q_1$ or bounds them apart. By part 1 there are few of them, at most $\frac{Q}{q_1}$.
+2. In the form of Davenport's Chapter 20 and of Section 8.2: for all $q \le e^{c' \sqrt{\log x}}$ and $\gcd(a, q) = 1$, $\psi(x; q, a)$ is $\frac{x}{\varphi(q)}$ with an error $O(x e^{-c'' \sqrt{\log x}})$. Only the multiples of $q_1$ get the second term of @eq:anzr-two-terms. All constants are effective. In a sum over $q \le Q$ one leaves out the multiples of $q_1$ or bounds them apart. By part 1 there are few of them, at most $\frac{Q}{q_1}$.
 :::
 
 ::: solution exr:anzr-compute

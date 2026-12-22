@@ -2,7 +2,7 @@
 title: Computing regions
 ---
 
-The proofs give a thin strip for all heights. A computer can clear a much larger set of bounded height. We do two such computations, and we say what they prove.
+The proofs give a thin strip for all heights. A computer can clear a much larger set of bounded height.
 
 ## No zero in a rectangle
 
@@ -36,7 +36,7 @@ return r > 1e-9 && walk(a, m) && walk(m, b)
 
 The listing is the function `walk(a, b)` for the piece from $a$ to $b$. The algorithm stops if no zero lies on the boundary. For the rectangle $0.51 \le \sigma \le 1$, $1 \le t \le 50$ it uses $2323$ pieces and finds $0$ turns (@fig:anzr-argument). For $0.4 \le \sigma \le 1$ it uses $2005$ pieces and finds $10$ turns. These are the ten zeros of Section 2.9. By the symmetry about $\sigma = \frac12$, the rectangle $0 \le \sigma \le 0.49$ is free of zeros too.
 
-What is proved here? The bound for $\zeta'$ and the bound for the truncation error are proved. The rounding errors of the machine are not: the program allows $10^{-10}$ for one value, and we did not prove that this is enough. A computation with intervals would close this gap.
+The bounds for $\zeta'$ and for the truncation error are proved. The rounding errors are not: the program allows $10^{-10}$ for one value, without a proof. A computation with intervals would close this gap.
 
 ::: figure fig:anzr-argument {fig=t3-anzr-argument width=0.7}
 The image of the boundary of the rectangle $0.51 \le \sigma \le 1$, $1 \le t \le 20$ under $\zeta$. The left side of the rectangle is solid, the right side is dashed, and the two short sides are dotted. The curve passes near the cross at $0$ but does not go around it.
@@ -48,7 +48,7 @@ For a real character $\chi$ modulo $q$ let $S(x) = \sum_{n \le x} \chi(n)$. By p
 $$ L(\sigma, \chi) = \sigma \int_1^\infty S(x) \, x^{-\sigma - 1} \, dx . $$ {#eq:anzr-l-integral}
 If no $S(x)$ is negative, then $L(\sigma, \chi) > 0$ for all $\sigma > 0$. The sums of $\chi_{-7}$ are $1, 2, 1, 2, 1, 0$. For $\chi_5$ they are $1, 0, -1, 0$, and the test fails.
 
-Then we go from $\frac12$ to $1$ in steps. Differentiate @eq:anzr-l-integral and use $|1 - \sigma \log x| \le 1 + \sigma \log x$. This gives
+If it fails, we go from $\frac12$ to $1$ in steps. Differentiate @eq:anzr-l-integral and use $|1 - \sigma \log x| \le 1 + \sigma \log x$. This gives
 $$ |L'(\sigma, \chi)| \le \int_1^\infty |S(x)| \, (1 + \sigma \log x) \, x^{-\sigma - 1} \, dx . $$ {#eq:anzr-slope}
 The integrand falls when $\sigma$ grows. So a bound at $\sigma$ holds for all larger values.
 

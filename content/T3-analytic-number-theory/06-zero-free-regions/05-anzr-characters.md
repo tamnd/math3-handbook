@@ -78,11 +78,11 @@ $$ \beta_1 \ge 1 - \frac{c}{\log 2q} $$ {#eq:anzr-exceptional}
 is an **exceptional zero**. Then $\chi$ is called an exceptional character and $q$ an exceptional modulus.
 :::
 
+For each $q$ there is at most one exceptional zero (@fig:anzr-exceptional), and at most one exceptional character. The zero is less than $1$, because $L(1, \chi) \neq 0$ (@thm:anpr-nonvanishing). Exceptional zeros are also called *Siegel zeros*. What counts as exceptional depends on $c$: with a smaller $c$ a zero can stop being exceptional. Chapters 7 and 8 use the same $c$. No exceptional zero is known, and it is an open problem to prove that there is none.
+
 ::: figure fig:anzr-exceptional {fig=t3-anzr-exceptional width=0.7}
 The region of @thm:anzr-characters for a fixed $q$ (shaded). It has no zeros, except perhaps one simple zero on the thick segment of the real axis. The scale is not the true one.
 :::
-
-For each $q$ there is at most one exceptional zero, and at most one exceptional character. The zero is less than $1$, because $L(1, \chi) \neq 0$ (@thm:anpr-nonvanishing). Exceptional zeros are also called *Siegel zeros*. The word depends on $c$: with a smaller $c$ a zero can stop being exceptional. Chapters 7 and 8 use the same $c$. No exceptional zero is known, and it is an open problem to prove that there is none.
 
 ::: example ex:anzr-minus-163 (A character that looks dangerous)
 The function $L(\frac12 + it, \chi_{-163})$ has its first zero at $t = 0.2029$, much lower than the first zero of $\zeta$. On the real axis the values are small:
@@ -124,7 +124,7 @@ The principal character is left out because of its pole. For $\chi_0$ the same p
 The **generalized Riemann hypothesis** says: for every $q \ge 1$ and every character $\chi$ modulo $q$, each zero of $L(s, \chi)$ with $0 < \sigma < 1$ has $\sigma = \frac12$.
 :::
 
-The case $q = 1$ is the [[riemann-hypothesis|Riemann hypothesis]]. The condition $0 < \sigma < 1$ leaves out the trivial zeros and the zeros on $\sigma = 0$ of characters that are not primitive. In the open strip $L(s, \chi)$ and $L(s, \chi^*)$ have the same zeros. So it is enough to ask for primitive characters. The hypothesis says that there are no exceptional zeros. A theorem that uses it says so at its beginning.
+The case $q = 1$ is the [[riemann-hypothesis|Riemann hypothesis]]. The condition $0 < \sigma < 1$ leaves out the trivial zeros and the zeros on $\sigma = 0$ of characters that are not primitive. In the open strip $L(s, \chi)$ and $L(s, \chi^*)$ have the same zeros. So it is enough to ask for primitive characters. Under the hypothesis there are no exceptional zeros. A theorem that uses it says so.
 
 ::: check chk:anzr-characters
 1. Which of the five steps in the proof of @thm:anzr-characters is not needed for $q = 5$?

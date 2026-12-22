@@ -24,13 +24,13 @@ $$ |f(z)| \le 2A \sum_{n \ge 1} x^n = \frac{2A x}{1 - x} , \qquad |f'(z)| \le \f
 which are the two bounds. For part 2 use part 1 for $f - f(0)$, whose real part is at most $A + |f(0)|$ (@exr:anzr-borel-shift).
 :::
 
-Cauchy's estimate @eq:cif-estimates needs $|f|$ on the circle. Here an upper bound for the real part is enough, because its mean value is $0$. The Schwarz lemma gives a second proof (@exr:anzr-borel-equality).
+Cauchy's estimate @eq:cif-estimates needs $|f|$ on the circle. Here an upper bound for the real part is enough, because its mean value is $0$. The Schwarz lemma gives a second proof (@exr:anzr-borel-equality). A function that reaches the bound is shown in @fig:anzr-borel.
 
 ::: figure fig:anzr-borel {fig=t3-anzr-borel width=0.95}
 The function $f(z) = \frac{2z}{1 + z}$. Left: the circles of radius $\frac14$, $\frac12$ and $0.7$ in the unit disc. Right: their images in the half-plane $\operatorname{Re} w < 1$. The dots are $z = -\frac12$ and $f(-\frac12) = -2$, where the bound $\frac{2r}{1 - r}$ is reached.
 :::
 
-The main theorems of this chapter use only the bound for $f'$ in part 1. Part 2 is used in @exr:anzr-entire.
+The main theorems use only the bound for $f'$, and @exr:anzr-entire uses part 2.
 
 ## The near zeros
 
@@ -78,9 +78,9 @@ The three circles of @lem:anzr-local about $s_0 = \frac{17}{16} + it$ with $R = 
 
 Let $s = \sigma + it$ lie to the right of all zeros $\rho = \beta + i\gamma$ in the sum. Then each term has a positive real part:
 $$ \operatorname{Re} \frac{1}{s - \rho} = \frac{\sigma - \beta}{(\sigma - \beta)^2 + (t - \gamma)^2} > 0 . $$ {#eq:anzr-positive}
-So in an upper bound for $-\operatorname{Re} \frac{f'}{f}(s)$ we may drop every zero that we do not want:
+So we may drop every zero that we do not want:
 $$ - \operatorname{Re} \frac{f'}{f}(s) \le \frac{16M}{R} - \sum_{\rho \in S} \operatorname{Re} \frac{1}{s - \rho} $$ {#eq:anzr-one-sided}
-for every set $S$ of the zeros $\rho$. The other zeros can only help, and we need not know how many there are.
+for every set $S$ of the zeros $\rho$. We need not know how many zeros there are.
 
 ::: check chk:anzr-lemmas
 1. Let $f(0) = 0$ and $\operatorname{Re} f \le 1$ on $|z| = 1$. How large can $|f|$ be for $|z| \le \frac13$?

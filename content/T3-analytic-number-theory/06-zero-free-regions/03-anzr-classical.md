@@ -8,9 +8,10 @@ In Section 3.3 the line $\sigma = 1$ was cleared with
 $$ 3 + 4 \cos\theta + \cos 2\theta = 2 (1 + \cos\theta)^2 \ge 0 . $$ {#eq:anzr-angle}
 For $\sigma > 1$ we have $-\operatorname{Re} \frac{\zeta'}{\zeta}(\sigma + it) = \sum_n \Lambda(n) n^{-\sigma} \cos(t \log n)$. So @eq:anzr-angle with $\theta = t \log n$ gives, for all real $t$,
 $$ -3 \, \frac{\zeta'}{\zeta}(\sigma) - 4 \operatorname{Re} \frac{\zeta'}{\zeta}(\sigma + it) - \operatorname{Re} \frac{\zeta'}{\zeta}(\sigma + 2it) \ge 0 . $$ {#eq:anzr-three-four-one}
+The case of equality matters (@fig:anzr-trigonometric): a zero of $\zeta$ needs $\cos(\gamma \log p)$ near $-1$ for most primes, and then $\cos(2\gamma \log p)$ is near $1$.
 
 ::: figure fig:anzr-trigonometric {fig=t3-anzr-trigonometric width=0.8}
-The sum $3 + 4\cos\theta + \cos 2\theta$ (solid) and its parts $3$ (dotted), $4\cos\theta$ (dashed) and $\cos 2\theta$ (dash-dotted). The sum is $0$ only at $\theta = \pi$. A zero of $\zeta$ needs $\cos(\gamma \log p)$ near $-1$ for most primes, and then $\cos(2\gamma \log p)$ is near $1$.
+The sum $3 + 4\cos\theta + \cos 2\theta$ (solid) and its parts $3$ (dotted), $4\cos\theta$ (dashed) and $\cos 2\theta$ (dash-dotted). The sum is $0$ only at $\theta = \pi$.
 :::
 
 Let $\sigma = 1 + \delta$, and let $\beta + i\gamma$ be a zero. The pole at $1$ gives about $\frac3\delta$ in the first term. The zero gives about $-\frac{4}{\delta + 1 - \beta}$ in the second one. If $1 - \beta$ is much smaller than $\delta$, the sum is about $-\frac1\delta$, and the rest of the formula must pay for it. The rest is of size $\log|\gamma|$. So $1 - \beta$ cannot be smaller than a constant over $\log|\gamma|$.
@@ -66,7 +67,7 @@ d := math.Sqrt(a1) - math.Sqrt(a0)
 return d * d, math.Sqrt(a0) * d
 ```
 
-The sum of the other coefficients multiplies the error. Which polynomial is best is an old question, and @exr:anzr-polynomials compares two of them. The condition $a_1 > a_0$ is needed (@exr:anzr-coefficients).
+The other coefficients multiply the error, and @exr:anzr-polynomials compares two sums. The condition $a_1 > a_0$ is needed (@exr:anzr-coefficients).
 
 ## Better constants
 

@@ -35,7 +35,7 @@ Small moduli show a weak form of this. The table counts the primes $p \le x$ by 
 | $\chi_{-163}(p) = -1$ | $17$ | $96$ | $631$ | $4804$ | $39199$ |
 | $\chi_{-163}(p) = 1$ | $8$ | $71$ | $597$ | $4787$ | $39298$ |
 
-All primes below $41$ have the sign $-1$, so the products $\prod_p (1 - \chi(p) p^{-1})^{-1}$ begin with small factors, and $L(1, \chi_{-163}) = 0.2461$ is small. But the effect ends early. For a zero close enough to $1$, almost all primes in a long range would have the sign $-1$. @exr:anzr-small-l-one looks at this from the other side.
+All primes below $41$ have the sign $-1$, so the products $\prod_p (1 - \chi(p) p^{-1})^{-1}$ begin with small factors, and $L(1, \chi_{-163}) = 0.2461$ is small. But the effect ends early (see also @exr:anzr-small-l-one).
 
 ::: check chk:anzr-siegel-zero
 1. Let $q = 10^6$. Compare the bound of @prop:anzr-effective with $\frac{1}{\log q}$.

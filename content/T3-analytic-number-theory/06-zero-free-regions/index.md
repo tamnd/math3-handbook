@@ -23,6 +23,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From N5 you need the maximum modulus principle, the argument principle and logarithms of holomorphic functions. From this book you need the [[euler-product|Euler product]] and the series of $\frac{\zeta'}{\zeta}$ (Chapter 1), the Euler-Maclaurin formula (Section 2.3), the lowest zeros of $\zeta(s)$ (Section 2.8), and [[real-dirichlet-character|real]] and [[primitive-dirichlet-character|primitive characters]] with the first bounds for $L(s, \chi)$ (Chapter 4). Section 6.7 uses the lower bound for $L(1, \chi)$ of Section 5.4.
+From N5 you need the maximum modulus principle, the argument principle and logarithms of holomorphic functions. From this book you need the [[euler-product|Euler product]] and the series of $\frac{\zeta'}{\zeta}$ (Chapter 1), the Euler-Maclaurin formula (Section 2.3) and the lowest zeros of $\zeta(s)$ (Section 2.8). From Chapter 4 you need [[real-dirichlet-character|real]] and [[primitive-dirichlet-character|primitive characters]] and the first bounds for $L(s, \chi)$. Section 6.7 uses the lower bound for $L(1, \chi)$ of Section 5.4.
 
 As before, $s = \sigma + it$, and $\log$ is the natural logarithm. We write a zero as $\rho = \beta + i\gamma$, and a sum or a product over zeros repeats each zero as often as its multiplicity says. The letter $q \ge 1$ is the modulus of a character, and $\mathcal{L} = \log(q (|t| + 2))$. All constants are absolute if the text names no parameter. They are also effective: one could compute each of them from the proof.

@@ -4,7 +4,7 @@ title: How near can a zero come?
 
 ## What one zero costs
 
-Suppose that $\zeta(s)$ had a zero $\rho = \beta + i\gamma$. By Section 3.3 a zero on the line $\sigma = 1$ would make a wave in $\psi(x)$ of the same order as $x$. A zero with $\beta < 1$ makes a wave of size $\frac{x^\beta}{|\rho|}$, and Chapter 7 proves this. Compared with the main term $x$, its size is $\frac{x^{\beta - 1}}{|\rho|}$. The table has the factor $x^{\beta - 1}$.
+Let $\rho = \beta + i\gamma$ be a zero of $\zeta(s)$. By Section 3.3 a zero on the line $\sigma = 1$ would make a wave in $\psi(x)$ of the same order as $x$. A zero with $\beta < 1$ makes a wave of size $\frac{x^\beta}{|\rho|}$, and Chapter 7 proves this. Compared with the main term $x$, its size is $\frac{x^{\beta - 1}}{|\rho|}$. The table has the factor $x^{\beta - 1}$.
 
 | $\beta$ | $x = 10^6$ | $x = 10^{12}$ | $x = 10^{24}$ |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Suppose that $\zeta(s)$ had a zero $\rho = \beta + i\gamma$. By Section 3.3 a ze
 | $0.99$ | $0.8710$ | $0.7586$ | $0.5754$ |
 | $1$ | $1$ | $1$ | $1$ |
 
-Each single wave with $\beta < 1$ dies out in the end. But there are infinitely many zeros. If their real parts came arbitrarily near to $1$ with no control, there would be no moment after which all waves are small. So the theorem on the line $\sigma = 1$ gives an asymptotic formula and no error term.
+Each single wave with $\beta < 1$ dies out in the end. But there are infinitely many zeros. If their real parts come near to $1$ with no control, there is no moment after which all waves are small. So the theorem on the line $\sigma = 1$ gives an asymptotic formula and no error term.
 
 ## A region is enough
 
@@ -21,7 +21,7 @@ The factor $\frac{1}{|\rho|}$ helps. A zero at a large height makes a small wave
 
 Let $c > 0$, and suppose that every zero has $\beta \le 1 - \frac{c}{\log|\gamma|}$. For the zeros with $|\gamma| \le T$ the factor $x^{\beta - 1}$ is at most $x^{-c/\log T} = e^{-c \log x/\log T}$. For the zeros above $T$ we have $\frac{1}{|\rho|} < \frac1T$. The two bounds are equal for $\log T = \sqrt{c \log x}$. Then both are
 $$ e^{-\sqrt{c \log x}} . $$ {#eq:anzr-error-shape}
-This is a rough count, since it treats the sum over the zeros like one zero. Chapter 7 does it with care, and the shape stays. The next table has the values for $c = \frac{1}{5.69693}$, a constant from Section 6.3.
+This count treats the sum over the zeros like one zero. Chapter 7 does it with care, and the shape stays. The next table has the values for $c = \frac{1}{5.69693}$, a constant from Section 6.3.
 
 | $x$ | $10^{10}$ | $10^{20}$ | $10^{50}$ | $10^{100}$ | $10^{1000}$ |
 |---|---|---|---|---|---|
