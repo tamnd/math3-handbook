@@ -6946,6 +6946,36 @@
   home: A9/07-root-systems/08-rsys-irreducible
   prerequisites: [root-system]
   mathlib: RootPairing.IsIrreducible
+- id: weyl-group
+  term:
+    en: Weyl group
+  forms:
+    en: [Weyl groups]
+  home: A9/08-weyl-group/02-wgrp-definition
+  prerequisites: [root-system]
+  mathlib: RootPairing.weylGroup
+- id: simple-reflection
+  term:
+    en: simple reflection
+  forms:
+    en: [simple reflections]
+  home: A9/08-weyl-group/03-wgrp-simple
+  prerequisites: [weyl-group, root-system-base]
+- id: weyl-group-length
+  term:
+    en: length in the Weyl group
+  home: A9/08-weyl-group/04-wgrp-length
+  prerequisites: [simple-reflection]
+- id: longest-element
+  term:
+    en: longest element of the Weyl group
+  home: A9/08-weyl-group/06-wgrp-longest
+  prerequisites: [weyl-group-length]
+- id: root-system-coxeter-number
+  term:
+    en: Coxeter number of a root system
+  home: A9/08-weyl-group/08-wgrp-orders
+  prerequisites: [simple-reflection, irreducible-root-system]
 # A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
 - id: universal-enveloping-algebra
   term:
