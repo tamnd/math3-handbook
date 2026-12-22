@@ -49,7 +49,7 @@ Can a better method avoid this? Mayr and Meyer are credited with the answer no [
 @fig:grob-map shows how the parts of the chapter depend on each other.
 
 ::: figure fig:grob-map {fig=a7-grob-map width=0.85}
-The map of the chapter. Each arrow says that one part is used in the next. Orders and division lead to Gröbner bases, Buchberger's algorithm computes them, and the bottom row lists what they decide.
+The map of the chapter. Each arrow says that one part is used in the next. Orders and division lead to Gröbner bases, and Buchberger's algorithm computes them. The two lower rows list what they decide.
 :::
 
 ::: check chk:grob-decide

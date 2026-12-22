@@ -22,7 +22,7 @@ Each rule reads only $\alpha - \beta$ and the sign of one number, which changes 
 In lex, $x > y^{100}$. A graded order compares degrees first, so there $y^{100} > x$. In two variables grlex and grevlex are equal: for equal degrees the entries of $\alpha - \beta$ are $a, -a$, and both rules ask whether $a > 0$. From three variables on they differ. In grlex $xz > y^2$, since $xz$ has the larger power of $x$. In grevlex $y^2 > xz$, since $y^2$ has the smaller power of $z$. @fig:grob-orders shows this.
 
 ::: figure fig:grob-orders {fig=a7-grob-orders width=0.95}
-The monomial $x^ay^b$ is drawn at $(a, b)$ in the first two panels, and the numbers count from the smallest monomial up. First, lex on the ten monomials of degree at most $3$ in $x$ and $y$. Second, grlex on the same monomials, which equals grevlex there. Third and fourth, the six monomials of degree $2$ in $x, y, z$, in grlex and in grevlex. The accent marks $xz$ and $y^2$, which change places.
+The monomial $x^ay^b$ is drawn at $(a, b)$ in (a) and (b), and the numbers count from the smallest monomial up. (a) Lex on the ten monomials of degree at most $3$ in $x$ and $y$. (b) Grlex on the same monomials, which equals grevlex there. (c) and (d) The six monomials of degree $2$ in $x, y, z$, in grlex and in grevlex. The accent marks $xz$ and $y^2$, which change places.
 :::
 
 ::: proposition prop:grob-well-ordered (A monomial order is a well-order)

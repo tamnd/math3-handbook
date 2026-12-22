@@ -49,7 +49,7 @@ $$ t^2 - y, \qquad ty - z, \qquad tz - y^2, \qquad y^3 - z^2 , $$
 and $I_1 = (y^3 - z^2)$. Every polynomial that vanishes on the points $(t^2, t^3)$ identically in $t$ is a multiple of $y^3 - z^2$. @fig:grob-elimination shows the geometry: to forget $t$ is to project the space curve $(t, t^2, t^3)$ to the plane.
 
 ::: figure fig:grob-elimination {fig=a7-grob-elimination width=0.65}
-The curve $(t, t^2, t^3)$ in space with coordinates $t, y, z$, for $-1 \le t \le 1$. Its shadow in the $(y, z)$-plane is the cusp $y^3 = z^2$. The dashed lines run in the direction of $t$ and join three points to their shadows.
+The curve $(t, t^2, t^3)$ in space with coordinates $t, y, z$, for $-1 \le t \le 1$. Its shadow on a wall parallel to the $(y, z)$-plane is the cusp $y^3 = z^2$. The dashed lines run in the direction of $t$ and join three points to their shadows.
 :::
 
 ## Solving equations

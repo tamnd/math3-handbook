@@ -16,7 +16,7 @@ $$ S(f, g) = y^2(x^3 - y^2) - x^2(xy^2 - x) = x^3 - y^4 , $$
 as in @fig:grob-s-polynomial.
 
 ::: figure fig:grob-s-polynomial {fig=a7-grob-s-polynomial width=0.7}
-The S-polynomial of $f = x^3 - y^2$ and $g = xy^2 - x$, with $x^ay^b$ at $(a, b)$. Multiplication by $y^2$ moves the two terms of $f$ up, and multiplication by $x^2$ moves the two terms of $g$ to the right. The leading terms meet at $L = x^3y^2$ and cancel. The hollow points $y^4$ and $x^3$ remain.
+The S-polynomial of $f = x^3 - y^2$ and $g = xy^2 - x$, with $x^ay^b$ at $(a, b)$. Multiplication by $y^2$ moves the two terms of $f$ up, and multiplication by $x^2$ moves the two terms of $g$ to the right. The leading terms meet at $L = x^3y^2$ and cancel. The points with a ring, $y^4$ and $x^3$, remain. The point $x^3$ is also a term of $f$.
 :::
 
 ::: lemma lem:grob-cancellation (Cancellation)
