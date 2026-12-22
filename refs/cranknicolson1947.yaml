@@ -1,0 +1,12 @@
+key: cranknicolson1947
+type: article
+authors: [John Crank, Phyllis Nicolson]
+title: A practical method for numerical evaluation of solutions of partial differential equations of the heat-conduction type
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 43
+number: 1
+year: 1947
+pages: 50-67
+doi: 10.1017/S0305004100023197
+open: false
+note: Introduces the scheme that takes the mean of the second differences at the old and at the new time.

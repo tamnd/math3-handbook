@@ -9581,6 +9581,79 @@
   prerequisites: [perron-method]
   mathlib: none
 
+# N9 Partial Differential Equations, Chapter 8: Energy methods and uniqueness.
+- id: energy-method
+  term:
+    en: energy method
+    vi: phương pháp năng lượng
+  forms:
+    en: [energy methods]
+    vi: [các phương pháp năng lượng]
+  home: N9/08-energy-methods/01-pne-opening
+  prerequisites: [divergence-theorem]
+  mathlib: none
+- id: dirichlet-integral
+  term:
+    en: Dirichlet integral
+    vi: tích phân Dirichlet
+  forms:
+    en: [Dirichlet integrals]
+    vi: [các tích phân Dirichlet]
+  home: N9/08-energy-methods/02-pne-laplace
+  prerequisites: [gradient]
+  mathlib: none
+- id: dirichlet-principle-laplacian
+  term:
+    en: "Dirichlet's principle for the Laplace equation"
+    vi: nguyên lý Dirichlet cho phương trình Laplace
+  home: N9/08-energy-methods/02-pne-laplace
+  prerequisites: [dirichlet-integral, harmonic-function]
+  mathlib: none
+- id: wave-energy
+  term:
+    en: energy of a wave
+    vi: năng lượng của sóng
+  forms:
+    en: [energy of the wave]
+    vi: [năng lượng của một sóng]
+  home: N9/08-energy-methods/04-pne-waves
+  prerequisites: [wave-equation]
+  mathlib: none
+- id: finite-propagation-speed
+  term:
+    en: finite speed of propagation
+    vi: tốc độ lan truyền hữu hạn
+  forms:
+    en: [finite propagation speed]
+    vi: [vận tốc lan truyền hữu hạn]
+  home: N9/08-energy-methods/05-pne-cone
+  prerequisites: [wave-energy]
+  mathlib: none
+- id: backward-uniqueness
+  term:
+    en: backward uniqueness
+    vi: tính duy nhất ngược thời gian
+  home: N9/08-energy-methods/07-pne-backward
+  prerequisites: [heat-equation]
+  mathlib: none
+- id: equipartition-of-energy
+  term:
+    en: equipartition of energy
+    vi: sự chia đều năng lượng
+  home: N9/08-energy-methods/08-pne-damping
+  prerequisites: [wave-energy]
+  mathlib: none
+- id: crank-nicolson-scheme
+  term:
+    en: Crank-Nicolson scheme
+    vi: lược đồ Crank-Nicolson
+  forms:
+    en: [Crank-Nicolson schemes]
+    vi: [các lược đồ Crank-Nicolson]
+  home: N9/08-energy-methods/09-pne-schemes
+  prerequisites: [heat-equation]
+  mathlib: none
+
 # N8 Fourier Analysis, Chapter 12: First applications to differential equations.
 - id: heat-kernel
   term:
