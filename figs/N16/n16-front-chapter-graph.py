@@ -115,7 +115,7 @@ for name, path in PATHS.items():
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. Parts I, II and III are columns of
 # three boxes. Part IV is above Part V in the last column.
-W, H = 5.05, 1.0
+W, H = 5.2, 1.0
 XS = [2.75, 8.9, 15.05, 21.2]
 YS = [0.8, 3.0, 5.2]
 AT = {1: (XS[0], YS[2]), 2: (XS[0], YS[1]), 3: (XS[0], YS[0]), 4: (XS[1], YS[1]), 5: (XS[1], YS[0]),
@@ -192,7 +192,7 @@ def chapter_graph(c):
         core = n in MILESTONE
         c.rounded_rect(x0, y0, x1, y1, 0.15, color="accent" if core else "ink", width=0.6,
                        fill=tint("accent", 0.88) if core else "white")
-        c.text(AT[n], f"{n} {TITLES[n]}")
+        c.text(AT[n], f"{n} {TITLES[n]}", size="footnotesize")
     for a, b in ARROWS:
         pts = ROUTE[a, b]
         if len(pts) == 2:
