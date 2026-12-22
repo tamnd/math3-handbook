@@ -89,7 +89,9 @@ For $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ and $q : \mathrm{Id}_A(y, z)$:
 
 1. $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$;
 2. there is a path $\mathrm{transport}^P(\mathrm{trans}(p, q), u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u))$;
-3. there are paths $\mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) = u$ and $\mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) = v$ for $v : P\,y$, so $\mathrm{transport}^P(p, {-})$ has an inverse up to paths.
+3. there are paths
+   $$ \begin{aligned} \mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) &= v \end{aligned} $$
+   for $v : P\,y$, so $\mathrm{transport}^P(p, {-})$ has an inverse up to paths.
 :::
 
 ::: proof

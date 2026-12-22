@@ -1,7 +1,7 @@
 ---
 title: "Một chương trình cho mọi kiểu"
 source: content/F7-type-theory/05-system-f/01-sysf-why.md
-source_hash: "49106e84"
+source_hash: "b279e8f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \mathrm{id} = \Lambda X.\lambda x{:}X.x \quad\text{of the type}\quad \forall 
 và $\mathrm{id}\,[A]$ là hàm đồng nhất $\lambda x{:}A.x$ của mỗi kiểu $A$. Kiểu $\forall X.X \to X$ nói rằng: với mọi kiểu $X$, một hàm từ $X$ tới $X$.
 
 Phép hợp cũng là một hạng thức duy nhất loại này:
-$$ \mathrm{comp} = \Lambda X.\Lambda Y.\Lambda Z.\lambda g{:}Y \to Z.\lambda f{:}X \to Y.\lambda x{:}X.g\,(f\,x) \ :\ \forall X.\forall Y.\forall Z.(Y \to Z) \to (X \to Y) \to X \to Z. $$
+$$ \begin{aligned} \mathrm{comp} &= \Lambda X.\Lambda Y.\Lambda Z.\lambda g{:}Y \to Z.\lambda f{:}X \to Y.\lambda x{:}X.g\,(f\,x) \\ &:\ \forall X.\forall Y.\forall Z.(Y \to Z) \to (X \to Y) \to X \to Z. \end{aligned} $$
 Kiểu của một hạng thức của Hệ F cho biết nhiều điều về việc hạng thức làm, vì hạng thức phải hoạt động theo cùng một cách ở mọi kiểu. @sec:sysf-parametricity làm cho điều này chính xác.
 
 Girard tìm ra phép tính này năm 1972 như hệ các hạng thức chứng minh của logic bậc hai, và đặt tên nó là Hệ F [@girard1972]. Reynolds tìm ra nó năm 1974 như phép tính λ đa hình, một ngôn ngữ trong đó một chương trình phục vụ nhiều kiểu [@reynolds1974]. Đây là hai mặt của tương ứng Curry-Howard của Chương 3, và chương này dùng cả hai.

@@ -1,7 +1,7 @@
 ---
 title: "Kiểm tra kiểu với kiểu phụ thuộc"
 source: content/F7-type-theory/07-dependent-types/06-dept-checking.md
-source_hash: "c68daf33"
+source_hash: "dfd2d603"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Trong mục này ta lấy làm giả thiết rằng mọi hạng thức có ki�
 Phần 3 của @thm:dept-decidable cần miền của mỗi λ. **Kiểm tra kiểu hai chiều** có hai phán đoán: trong chế độ suy ra, $\Gamma \vdash t \Rightarrow A$, kiểu được rút ra từ hạng thức, còn trong chế độ kiểm tra, $\Gamma \vdash t \Leftarrow A$, kiểu được cho trước. Một λ và một cặp được kiểm tra, nên chúng không cần miền. Các hạng thức kiểm tra được $c$ và các hạng thức suy ra được $e$ là
 $$ c ::= \lambda x.\,c \mid (c, c) \mid e, \qquad e ::= x \mid e\,c \mid \mathrm{fst}\,e \mid \mathrm{snd}\,e \mid (c : e) \mid \mathrm{Type} \mid \Pi x{:}e.\,e \mid \Sigma x{:}e.\,e. $$
 Hạng thức $(c : A)$ là một chú thích kiểu. Các quy tắc là
-$$ \dfrac{x : A \in \Gamma}{\Gamma \vdash x \Rightarrow A} \qquad \dfrac{\Gamma \vdash A \Rightarrow s \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash (c : A) \Rightarrow A} \qquad \dfrac{\Gamma \vdash e \Rightarrow \Pi x{:}A.B \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash e\,c \Rightarrow B[x := c]} \qquad \dfrac{\Gamma \vdash e \Rightarrow \Sigma x{:}A.B}{\Gamma \vdash \mathrm{snd}\,e \Rightarrow B[x := \mathrm{fst}\,e]} $$ {#eq:dept-infer}
+$$ \begin{gathered} \dfrac{x : A \in \Gamma}{\Gamma \vdash x \Rightarrow A} \qquad \dfrac{\Gamma \vdash A \Rightarrow s \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash (c : A) \Rightarrow A} \\[8pt] \dfrac{\Gamma \vdash e \Rightarrow \Pi x{:}A.B \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash e\,c \Rightarrow B[x := c]} \qquad \dfrac{\Gamma \vdash e \Rightarrow \Sigma x{:}A.B}{\Gamma \vdash \mathrm{snd}\,e \Rightarrow B[x := \mathrm{fst}\,e]} \end{gathered} $$ {#eq:dept-infer}
 cho chế độ suy ra, với quy tắc cho $\mathrm{fst}$ tương tự quy tắc cuối, các quy tắc cho $\mathrm{Type}$ và Π như trong @def:dept-pts và cho Σ như trong @def:dept-sigma, và
 $$ \dfrac{\Gamma, x : A \vdash c \Leftarrow B}{\Gamma \vdash \lambda x.\,c \Leftarrow \Pi x{:}A.B} \qquad \dfrac{\Gamma \vdash c_1 \Leftarrow A \quad \Gamma \vdash c_2 \Leftarrow B[x := c_1]}{\Gamma \vdash (c_1, c_2) \Leftarrow \Sigma x{:}A.B} \qquad \dfrac{\Gamma \vdash e \Rightarrow A' \quad A' \equiv A}{\Gamma \vdash e \Leftarrow A} $$ {#eq:dept-check}
 cho chế độ kiểm tra. Các kiểu được giữ ở dạng chuẩn tắc, nên tiền đề $e \Rightarrow \Pi x{:}A.B$ có nghĩa là kiểu tìm được cho $e$ chuẩn hóa về một kiểu Π. @fig:dept-modes vẽ các quy tắc này.

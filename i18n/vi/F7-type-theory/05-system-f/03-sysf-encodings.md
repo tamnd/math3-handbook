@@ -1,7 +1,7 @@
 ---
 title: "Dữ liệu trong Hệ F"
 source: content/F7-type-theory/05-system-f/03-sysf-encodings.md
-source_hash: "3f698078"
+source_hash: "53ac3832"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Hệ F không có kiểu cơ sở, vậy mà nó định nghĩa được giá tr
 ::: definition def:sysf-encoding (Các phép mã hóa dữ liệu)
 Các kiểu của giá trị chân lý, số tự nhiên, tích, tổng, danh sách và kiểu rỗng là
 $$ \mathrm{Bool} = \forall X.X \to X \to X, \qquad \mathrm{Nat} = \forall X.(X \to X) \to X \to X, \qquad \bot = \forall X.X, $$
-$$ A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \qquad \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, $$
+$$ \begin{gathered} A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \\ \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, \end{gathered} $$
 trong đó $X$ không tự do trong $A$ hay $B$. Các hàm tạo là các hạng thức $\mathrm{true}$, $\mathrm{false}$, các số $\overline{n} = \Lambda X.\lambda f{:}X \to X.\lambda x{:}X.f^n x$, $\mathrm{succ}$, $\mathrm{pair}$, $\mathrm{inl}$, $\mathrm{inr}$, $\mathrm{nil}$ và $\mathrm{cons}$ của thư viện dưới đây. Đây là các **mã hóa phi vị từ** của các kiểu dữ liệu.
 :::
 

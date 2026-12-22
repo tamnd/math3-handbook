@@ -38,7 +38,7 @@ title: Solutions
 
 ::: solution exr:ffm-ellipsoid
 We have $\mathbf{x}_u = (-a\cos v\sin u, \ b\cos v\cos u, \ 0)$ and $\mathbf{x}_v = (-a\sin v\cos u, \ -b\sin v\sin u, \ c\cos v)$. So
-$$ E = \cos^2 v\,(a^2\sin^2 u + b^2\cos^2 u) , \qquad F = (a^2 - b^2)\sin u\cos u\sin v\cos v , \qquad G = \sin^2 v\,(a^2\cos^2 u + b^2\sin^2 u) + c^2\cos^2 v . $$
+$$ \begin{gathered} E = \cos^2 v\,(a^2\sin^2 u + b^2\cos^2 u) , \qquad F = (a^2 - b^2)\sin u\cos u\sin v\cos v , \\ G = \sin^2 v\,(a^2\cos^2 u + b^2\sin^2 u) + c^2\cos^2 v . \end{gathered} $$
 The factor $\sin u\cos u\sin v\cos v$ is not $0$ on an open part of the chart, so $F = 0$ everywhere exactly when $a = b$, that is, when the ellipsoid is a surface of revolution about the $z$-axis.
 :::
 

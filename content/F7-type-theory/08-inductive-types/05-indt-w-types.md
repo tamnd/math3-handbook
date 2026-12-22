@@ -14,7 +14,7 @@ A value $\mathrm{sup}\,a\,f$ is a node with the label $a$ and a subtree $f\,b$ f
 :::
 
 Here $(a : A) \to \dots$ is the Π-type $\Pi a{:}A.\dots$ of @def:dept-pi in the notation of Lean. The argument of $\mathrm{sup}$ of type $B\,a \to \mathrm{W}$ is strictly positive, with $\mathrm{W}$ as its result, so the recipe of @def:indt-recursor applies. With $\mathrm{W}$ for $\mathrm{W}_{a : A}\,B\,a$, the recursor and its ι-rule are
-$$ \mathrm{W.rec} : \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \to (t : \mathrm{W}) \to \mathrm{motive}\,t, $$
+$$ \begin{aligned} \mathrm{W.rec} : {} & \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \\ &\to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \\ &\to (t : \mathrm{W}) \to \mathrm{motive}\,t, \end{aligned} $$
 $$ \mathrm{W.rec}\,s\,(\mathrm{sup}\,a\,f) \to s\,a\,f\,(\lambda b.\,\mathrm{W.rec}\,s\,(f\,b)). $$
 This is the elimination rule of Martin-Löf. In Lean the type is `WType β` for `β : α → Type`, with the constructor `WType.mk` for $\mathrm{sup}$.
 
@@ -28,7 +28,7 @@ Two W-trees. On the left, the number 2 as $\mathrm{sup}\,\mathrm{succ}\,(\lambda
 
 ::: proposition prop:indt-nat-w (ℕ as a W-type)
 Let $N = \mathrm{W}_{a : \mathrm{Nat}\alpha}\,\mathrm{Nat}\beta\,a$, and define $\mathit{to} : \mathbb{N} \to N$ and $\mathit{from} : N \to \mathbb{N}$ by
-$$ \mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e, \quad \mathit{to}\,(n + 1) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,n), \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{zero}\,f) = 0, \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f) = \mathit{from}\,(f\,()) + 1, $$
+$$ \begin{gathered} \mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e, \quad \mathit{to}\,(n + 1) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,n), \\ \mathit{from}\,(\mathrm{sup}\,\mathrm{zero}\,f) = 0, \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f) = \mathit{from}\,(f\,()) + 1, \end{gathered} $$
 with $e : \mathrm{Empty} \to N$ the function out of the empty type. Then $\mathit{from}\,(\mathit{to}\,n) = n$ for every $n$, and with function extensionality $\mathit{to}\,(\mathit{from}\,w) = w$ for every $w$.
 :::
 

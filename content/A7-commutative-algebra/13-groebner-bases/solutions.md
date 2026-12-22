@@ -150,7 +150,7 @@ The sequence matters. A pair may be skipped only because of pairs that are alrea
 1. If $\mathrm{LM}(g)$ contains only $x_{l + 1}, \dots, x_n$, then so do all smaller monomials, by the elimination property. This is the only place where the proof of @thm:grob-elimination uses lex. The rest holds word for word, with the given order restricted to the monomials in $x_{l + 1}, \dots, x_n$.
 2. Two different monomials are compared by grevlex at the latest, so the order is total. It is transitive, because it compares pairs, a degree and a monomial, lexicographically. Multiplication by a monomial adds the same number to both degrees and keeps the grevlex comparison, which gives property 1. The degree in $x_1, \dots, x_l$ is at least $0$, and $1$ is least in grevlex, which gives property 2. A monomial that contains one of $x_1, \dots, x_l$ has a positive degree in them. So it is larger than a monomial without them.
 3. Let $h_1 = x^2 - y$, $h_2 = xy - z$ and $h_3 = y^2 - xz$. By part 2 of @exr:grob-reduced, $I = (h_1, h_2)$. In grevlex the leading monomials are $x^2$, $xy$, $y^2$. We have
-$$ S(h_1, h_2) = xz - y^2 = -h_3 , \qquad S(h_2, h_3) = x^2z - yz = z h_1 , \qquad S(h_1, h_3) = x^3z - y^3 = xz h_1 - y h_3 . $$
+$$ \begin{gathered} S(h_1, h_2) = xz - y^2 = -h_3 , \qquad S(h_2, h_3) = x^2z - yz = z h_1 , \\ S(h_1, h_3) = x^3z - y^3 = xz h_1 - y h_3 . \end{gathered} $$
 So $h_3 \in I$, and all three are standard representations. In the last one the products have the leading monomials $x^3z$ and $y^3$, and $x^3z$ has degree $4$. The basis is reduced. None of its elements lies in $k[y, z]$. But $I_1 = (y^3 - z^2)$ is not $0$. So @thm:grob-elimination fails for grevlex.
 :::
 

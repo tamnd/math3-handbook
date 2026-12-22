@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/12-matchings/exercises.md
-source_hash: "2be1afd9"
+source_hash: "5cf25534"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Hãy xét xem các tập sau có hệ đại diện phân biệt hay không. Cho
 ::: exercise exr:match-gs-run {level=1}
 1. Chạy @alg:gale-shapley trên các danh sách của @fig:stable-blocking với những người nhận đóng vai người đề nghị. Chứng minh rằng kết quả là cặp ghép của @fig:gale-shapley-rounds.
 2. Bốn người đề nghị $a$, $b$, $c$, $d$ và bốn người nhận $1$, $2$, $3$, $4$ có các danh sách
-$$ a\colon 1, 2, 3, 4 \quad b\colon 1, 4, 3, 2 \quad c\colon 2, 1, 3, 4 \quad d\colon 4, 2, 3, 1 \qquad 1\colon d, c, b, a \quad 2\colon a, c, d, b \quad 3\colon b, a, d, c \quad 4\colon c, b, a, d . $$
+$$ \begin{gathered} a\colon 1, 2, 3, 4 \quad b\colon 1, 4, 3, 2 \quad c\colon 2, 1, 3, 4 \quad d\colon 4, 2, 3, 1 \\ 1\colon d, c, b, a \quad 2\colon a, c, d, b \quad 3\colon b, a, d, c \quad 4\colon c, b, a, d . \end{gathered} $$
 Chạy thuật toán với $a$, $b$, $c$, $d$ là người đề nghị, và đếm số đề nghị. Sau đó chạy nó với $1$, $2$, $3$, $4$ là người đề nghị. Hai kết quả có giống nhau không?
 :::
 

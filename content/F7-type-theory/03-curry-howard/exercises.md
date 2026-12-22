@@ -31,7 +31,7 @@ The second term has redexes. Find the detours in its derivation that they make, 
 
 ::: exercise exr:cuho-remove-detour {level=2}
 Let $M$ be the term
-$$ (\lambda f{:}(p \to p) \vee q \to q \vee (p \to p).f(\operatorname{inl}_q(\lambda y{:}p.y)))(\lambda s{:}(p \to p) \vee q.\operatorname{case} s \operatorname{of} \operatorname{inl} u \Rightarrow \operatorname{inr}_q u \mid \operatorname{inr} v \Rightarrow \operatorname{inl}_{p \to p} v). $$
+$$ \begin{aligned} &(\lambda f{:}(p \to p) \vee q \to q \vee (p \to p).f(\operatorname{inl}_q(\lambda y{:}p.y))) \\ &\quad (\lambda s{:}(p \to p) \vee q.\operatorname{case} s \operatorname{of} \operatorname{inl} u \Rightarrow \operatorname{inr}_q u \mid \operatorname{inr} v \Rightarrow \operatorname{inl}_{p \to p} v). \end{aligned} $$
 
 1. Give the type of $M$, and draw its derivation.
 2. Normalize $M$ with @alg:cuho-normalize. Give the kind of each detour and the derivation after each step.

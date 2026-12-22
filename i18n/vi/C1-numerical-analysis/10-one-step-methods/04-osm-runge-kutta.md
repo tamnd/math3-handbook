@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Runge-Kutta
 source: content/C1-numerical-analysis/10-one-step-methods/04-osm-runge-kutta.md
-source_hash: "cf356cc1"
+source_hash: "5ea04c8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Phương pháp Runge-Kutta cổ điển @eq:osm-rk4 có bậc 4.
 
 ::: proof
 Ở đây $c = (0, \frac{1}{2}, \frac{1}{2}, 1)$ và $b = (\frac{1}{6}, \frac{1}{3}, \frac{1}{3}, \frac{1}{6})$. Vectơ $A c$ có các phần tử $(A c)_i = \sum_j a_{ij} c_j$, tức là $(0, 0, \frac{1}{4}, \frac{1}{2})$. Tương tự, $A c^{2} = (0, 0, \frac{1}{8}, \frac{1}{4})$ và $A A c = (0, 0, 0, \frac{1}{4})$. Bây giờ kiểm tra @eq:osm-order-conditions:
-$$ \begin{gathered} \textstyle \sum b_i = 1, \quad \sum b_i c_i = \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{1}{2}, \quad \sum b_i c_i^{2} = \frac{1}{12} + \frac{1}{12} + \frac{1}{6} = \frac{1}{3}, \quad b^{\mathsf T} A c = \frac{1}{12} + \frac{1}{12} = \frac{1}{6}, \\ \textstyle \sum b_i c_i^{3} = \frac{1}{24} + \frac{1}{24} + \frac{1}{6} = \frac{1}{4}, \quad \sum b_i c_i (A c)_i = \frac{1}{24} + \frac{1}{12} = \frac{1}{8}, \quad b^{\mathsf T} A c^{2} = \frac{1}{24} + \frac{1}{24} = \frac{1}{12}, \quad b^{\mathsf T} A A c = \frac{1}{24} . \end{gathered} $$
+$$ \begin{gathered} \textstyle \sum b_i = 1, \quad \sum b_i c_i = \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{1}{2}, \quad \sum b_i c_i^{2} = \frac{1}{12} + \frac{1}{12} + \frac{1}{6} = \frac{1}{3}, \\ \textstyle b^{\mathsf T} A c = \frac{1}{12} + \frac{1}{12} = \frac{1}{6}, \quad \sum b_i c_i^{3} = \frac{1}{24} + \frac{1}{24} + \frac{1}{6} = \frac{1}{4}, \quad \sum b_i c_i (A c)_i = \frac{1}{24} + \frac{1}{12} = \frac{1}{8}, \\ \textstyle b^{\mathsf T} A c^{2} = \frac{1}{24} + \frac{1}{24} = \frac{1}{12}, \quad b^{\mathsf T} A A c = \frac{1}{24} . \end{gathered} $$
 Cả tám điều kiện được thỏa, nên theo @thm:osm-order-conditions bậc ít nhất là 4. Trên $y' = y$, bước đi nhân với $1 + h + \frac{1}{2} h^{2} + \frac{1}{6} h^{3} + \frac{1}{24} h^{4}$, biểu thức này khác $e^{h}$ ở số hạng $h^{5}$, nên bậc đúng bằng 4.
 :::
 

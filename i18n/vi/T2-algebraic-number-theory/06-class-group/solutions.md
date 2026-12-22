@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T2-algebraic-number-theory/06-class-group/solutions.md
-source_hash: "18a0dc81"
+source_hash: "aaf2ed6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -176,11 +176,11 @@ Vậy chuẩn là $-69/-3 = 23$.
 Chương trình là `Group` trong @alg:fcls-class-group, được gọi với một cỡ tìm kiếm tăng gấp đôi cho đến khi nhóm hữu hạn và có cấp mà `Classes` cho. Có $243$ trường, $122$ trường ảo (kể cả $d = -1$) và $121$ trường thực. Mọi nhóm là nhóm cyclic, trừ $37$ trường hợp sau.
 
 | Nhóm | $d$ |
-| --- | --- |
-| $\mathbb{Z}/2 \times \mathbb{Z}/2$ | $-195, -190, -177, -133, -130, -102, -93, -85, -78, -70, -57, -42, -33, -30, -21, 130, 170, 195$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/4$ | $-154, -145, -141, -138, -114, -77, -69, -66, -65$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/6$ | $-186, -182, -174, -170, -129, -110$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/8$ | $-185, -161$ |
+| --- | --------- |
+| $\mathbb{Z}/2 \times \mathbb{Z}/2$ | $-195$, $-190$, $-177$, $-133$, $-130$, $-102$, $-93$, $-85$, $-78$, $-70$, $-57$, $-42$, $-33$, $-30$, $-21$, $130$, $170$, $195$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/4$ | $-154$, $-145$, $-141$, $-138$, $-114$, $-77$, $-69$, $-66$, $-65$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/6$ | $-186$, $-182$, $-174$, $-170$, $-129$, $-110$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/8$ | $-185$, $-161$ |
 | $\mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/2$ | $-165, -105$ |
 
 Các cấp được kiểm tra bằng các dạng rút gọn của Chương 8, trong hàm `ClassNumber` của gói `quadratic`. Hai chương trình không có đoạn mã chung nào, và chúng khớp nhau với cả $243$ trường. Phép thử `TestTable` của gói `classgroup` lặp lại điều này.

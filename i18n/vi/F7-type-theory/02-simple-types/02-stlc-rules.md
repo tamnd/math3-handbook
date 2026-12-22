@@ -1,7 +1,7 @@
 ---
 title: Phép tính λ có kiểu đơn giản
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "00fd549e"
+source_hash: "29d8ae10"
 translator: agent
 reviewed_by: ""
 ---
@@ -142,9 +142,9 @@ Hai dạng kiểu nữa, $A \times B$ và $A + B$, thêm các cặp và sự l�
 $$ M ::= \dots \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2, $$
 trong đó ở dạng cuối $x$ bị ràng buộc trong $N_1$ và $y$ trong $N_2$. Các quy tắc là
 $$ \dfrac{\Gamma \vdash M : A \quad \Gamma \vdash N : B}{\Gamma \vdash \langle M, N \rangle : A \times B}\ {\times}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \times B}{\Gamma \vdash \operatorname{fst} M : A}\ {\times}\mathrm{E}_1 \qquad \dfrac{\Gamma \vdash M : A \times B}{\Gamma \vdash \operatorname{snd} M : B}\ {\times}\mathrm{E}_2 $$
-$$ \dfrac{\Gamma \vdash M : A}{\Gamma \vdash \operatorname{inl}_B M : A + B}\ {+}\mathrm{I}_1 \qquad \dfrac{\Gamma \vdash M : B}{\Gamma \vdash \operatorname{inr}_A M : A + B}\ {+}\mathrm{I}_2 \qquad \dfrac{\Gamma \vdash M : A + B \quad \Gamma, x : A \vdash N_1 : C \quad \Gamma, y : B \vdash N_2 : C}{\Gamma \vdash \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 : C}\ {+}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash M : A}{\Gamma \vdash \operatorname{inl}_B M : A + B}\ {+}\mathrm{I}_1 \qquad \dfrac{\Gamma \vdash M : B}{\Gamma \vdash \operatorname{inr}_A M : A + B}\ {+}\mathrm{I}_2 \\[8pt] \dfrac{\Gamma \vdash M : A + B \quad \Gamma, x : A \vdash N_1 : C \quad \Gamma, y : B \vdash N_2 : C}{\Gamma \vdash \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 : C}\ {+}\mathrm{E} \end{gathered} $$
 và có thêm bốn bước rút gọn, mỗi bước cho một cách tháo rời cái mà phép đưa vào đã dựng:
-$$ \operatorname{fst} \langle M, N \rangle \to M, \qquad \operatorname{snd} \langle M, N \rangle \to N, \qquad \operatorname{case} (\operatorname{inl}_B M) \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \to N_1[x := M], $$
+$$ \begin{gathered} \operatorname{fst} \langle M, N \rangle \to M, \qquad \operatorname{snd} \langle M, N \rangle \to N, \\ \operatorname{case} (\operatorname{inl}_B M) \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \to N_1[x := M], \end{gathered} $$
 và tương tự với $\operatorname{inr}_A M$ và $N_2[y := M]$. Kiểu $B$ trên $\operatorname{inl}_B M$ là nửa kia của tổng, mà hạng thức $M$ không cho thấy; với nó, mỗi hạng thức phong cách Church lại có nhiều nhất một kiểu. Tích kết hợp chặt hơn tổng, và cả hai kết hợp chặt hơn mũi tên, nên $o \times o \to o + o$ là $(o \times o) \to (o + o)$.
 
 Bộ phân tích cú pháp của gói đọc các dạng này, với `inl[B] M` cho $\operatorname{inl}_B M$, và `Check` có một trường hợp cho mỗi quy tắc. `ExampleParse` kiểm tra hàm đổi chỗ hai nửa của một cặp và hàm đổi chỗ hai vế của một tổng:

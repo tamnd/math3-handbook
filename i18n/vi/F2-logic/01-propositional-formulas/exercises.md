@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F2-logic/01-propositional-formulas/exercises.md
-source_hash: "6aaf0066"
+source_hash: "091b02b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ Cho $\varphi$ là một công thức trong đó chỉ có các biến, $\neg$ v�
 
 ::: exercise exr:plf-post {level=4 source=post1921}
 Emil Post đã nghiên cứu phần mệnh đề của *Principia Mathematica*. Các công thức của nó dùng $\neg$ và $\vee$, với $\varphi \to \psi$ là viết tắt của $\neg \varphi \vee \psi$. Các định lý là các công thức được suy dẫn từ năm tiên đề bằng hai quy tắc. Các tiên đề là
-$$ (p \vee p) \to p, \quad q \to (p \vee q), \quad (p \vee q) \to (q \vee p), \quad (p \vee (q \vee r)) \to (q \vee (p \vee r)), \quad (q \to r) \to ((p \vee q) \to (p \vee r)) . $$
+$$ \begin{gathered} (p \vee p) \to p, \quad q \to (p \vee q), \quad (p \vee q) \to (q \vee p), \\ (p \vee (q \vee r)) \to (q \vee (p \vee r)), \quad (q \to r) \to ((p \vee q) \to (p \vee r)) . \end{gathered} $$
 Các quy tắc là phép thế (từ $\varphi$ suy dẫn ra $\varphi[\psi/p]$) và modus ponens (từ $\varphi$ và $\varphi \to \psi$ suy dẫn ra $\psi$).
 
 1. Hãy chứng minh rằng mỗi tiên đề là một hằng đúng.

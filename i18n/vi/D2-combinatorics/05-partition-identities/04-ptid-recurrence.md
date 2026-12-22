@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi của Euler cho p(n)
 source: content/D2-combinatorics/05-partition-identities/04-ptid-recurrence.md
-source_hash: "a6efac83"
+source_hash: "666d6f05"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ for m := 1; m <= n; m++ {
 ```
 
 Các phép kiểm thử so sánh `Numbers` với tích các chuỗi $1/(1 - q^j)$ với $n \le 1000$, và với số phân hoạch được liệt kê từng cái một với $n \le 30$. Chúng cũng kiểm tra các giá trị
-$$ p(100) = 190569292 , \quad p(200) = 3972999029388 , \quad p(1000) = 24061467864032622473692149727991 . $$
+$$ \begin{gathered} p(100) = 190569292 , \quad p(200) = 3972999029388 , \\ p(1000) = 24061467864032622473692149727991 . \end{gathered} $$
 D1 tính $p(n)$ trong `examples/D1/partitions` bằng tích. Chương trình đó và chương trình này cho kết quả giống nhau, và định lý của mục trước giải thích vì sao.
 
 ## Bảng của MacMahon

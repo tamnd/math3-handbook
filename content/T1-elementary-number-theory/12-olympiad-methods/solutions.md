@@ -77,7 +77,7 @@ For fixed $y$, $x$ is a root of $t^2 - 3yt + y^2 + 1 = 0$. The other root is $x'
 :::
 
 ::: solution exr:oly-vieta-k4
-The pairs are $(2, 0), (8, 2), (30, 8), (112, 30), (418, 112), (1560, 418)$. A jump sends $(x, y)$ with $x > y > 0$ to $(y, 4y - x)$, and the proof of @prop:oly-imo1988 shows that $4y - x < y$, so every pair descends to one with entry 0, which must be $(2, 0)$. The next pair after $(x, y)$ is $(4x - y, x)$.
+The pairs are $(2, 0)$, $(8, 2)$, $(30, 8)$, $(112, 30)$, $(418, 112)$, $(1560, 418)$. A jump sends $(x, y)$ with $x > y > 0$ to $(y, 4y - x)$, and the proof of @prop:oly-imo1988 shows that $4y - x < y$, so every pair descends to one with entry 0, which must be $(2, 0)$. The next pair after $(x, y)$ is $(4x - y, x)$.
 :::
 
 ::: solution exr:oly-markov-primes

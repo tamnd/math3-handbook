@@ -1,7 +1,7 @@
 ---
 title: Khối đa diện và lưới tam giác
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/07-ggb-discrete.md
-source_hash: "1f8aef88"
+source_hash: "d444a2c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -172,7 +172,7 @@ func Slab(g int) Mesh {
 Các bài kiểm thử của gói kiểm tra rằng mỗi lưới là đóng, rằng mỗi cạnh được hai tam giác của nó chạy qua một lần theo mỗi hướng, rằng $\chi = 2 - 2g$, và rằng các khuyết góc cộng lại bằng $2\pi\chi$. Kết quả:
 
 | $g$ | $V$ | $E$ | $F$ | $\chi$ | $\sum_i D_i$ | $2\pi\chi$ |
-|---:|---:|---:|---:|---:|---:|---:|
+|---:|---:|---:|---:|---:|-------:|-------:|
 | 0 | 16 | 42 | 28 | 2 | 12.566370614359 | 12.566370614359 |
 | 1 | 32 | 96 | 64 | 0 | 0.000000000000 | 0 |
 | 2 | 48 | 150 | 100 | -2 | -12.566370614359 | -12.566370614359 |

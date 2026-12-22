@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C5-data-analysis/09-spectral-clustering/summary.md
-source_hash: "98d69eb0"
+source_hash: "ff7d714d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 ## Ký hiệu
 
 | Ký hiệu | Ý nghĩa | Mục |
-| --- | --- | --- |
+| ------ | ------ | --- |
 | $W$ | ma trận các trọng số $w_{ij}$ của một đồ thị tương tự | @sec:spc-graphs |
 | $d_i$ | bậc của đỉnh i, tổng các trọng số tại i | @sec:spc-graphs |
 | $D$ | ma trận đường chéo của các bậc | @sec:spc-graphs |

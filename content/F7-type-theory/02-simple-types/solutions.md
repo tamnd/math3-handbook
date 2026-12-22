@@ -79,7 +79,7 @@ for every type $B'$. For $A = B' = o$, the command `go run ./F7/stlc/cmd/stlc '(
 
 ::: solution exr:stlc-skk
 The variables of $x$, $y$ and $z$ in $S$ are $t_1$, $t_2$ and $t_3$, and its three applications get $t_4$, $t_5$ and $t_6$. The first $K$ has $t_7$ and $t_8$, the application $S K$ gets $t_9$, the second $K$ has $t_{10}$ and $t_{11}$, and the whole term gets $t_{12}$. The equations are
-$$ t_1 = t_3 \to t_4, \quad t_2 = t_3 \to t_5, \quad t_4 = t_5 \to t_6, \quad t_1 \to t_2 \to t_3 \to t_6 = (t_7 \to t_8 \to t_7) \to t_9, \quad t_9 = (t_{10} \to t_{11} \to t_{10}) \to t_{12}. $$
+$$ \begin{gathered} t_1 = t_3 \to t_4, \quad t_2 = t_3 \to t_5, \quad t_4 = t_5 \to t_6, \\ t_1 \to t_2 \to t_3 \to t_6 = (t_7 \to t_8 \to t_7) \to t_9, \quad t_9 = (t_{10} \to t_{11} \to t_{10}) \to t_{12}. \end{gathered} $$
 The command `go run ./F7/stlc/cmd/stlc -infer '(λx.λy.λz.xz(yz))(λx.λy.x)(λx.λy.x)'` prints them and the $15$ steps of unification, and ends with `type α → α`. On the way it puts $(t_7 \to t_8) \to t_7 \to t_7$ for $t_9$, the type of $S K$, then $t_{10}$ for $t_7$, $t_{11} \to t_{10}$ for $t_8$ and $t_{10} \to t_{10}$ for $t_{12}$. The type of the whole term is $\tau(M) = t_{12}$, so it is $t_{10} \to t_{10}$, which the command prints as `α → α`. So the first $K$ is used at the type $t_{10} \to (t_{11} \to t_{10}) \to t_{10}$ and the second at $t_{10} \to t_{11} \to t_{10}$, as in @exr:stlc-church-s with $A = t_{10}$ and $B' = t_{11}$.
 :::
 

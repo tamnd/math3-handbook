@@ -1,7 +1,7 @@
 ---
 title: "Làm trơn một bản ghi có nhiễu"
 source: content/C6-signal-processing/01-lti-systems/01-ltis-opening.md
-source_hash: "ccb9cc74"
+source_hash: "bf07b29f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một tổng lấy theo mọi $n \in \mathbb{Z}$, nếu không nói gì thêm, t
 ## Một âm đi vào, chính âm đó đi ra
 
 Đây là ba bộ làm trơn đặt cạnh nhau:
-$$ y[n] = \frac{x[n-1] + x[n] + x[n+1]}{3}, \qquad y[n] = \frac{x[n-1] + 2 x[n] + x[n+1]}{4}, \qquad y[n] = 0.9\, y[n-1] + 0.1\, x[n] . $$ {#eq:ltis-three}
+$$ \begin{gathered} y[n] = \frac{x[n-1] + x[n] + x[n+1]}{3}, \qquad y[n] = \frac{x[n-1] + 2 x[n] + x[n+1]}{4}, \\[4pt] y[n] = 0.9\, y[n-1] + 0.1\, x[n] . \end{gathered} $$ {#eq:ltis-three}
 Công thức thứ ba chỉ cho $y[n]$ khi đã biết $y[n-1]$. Với một bản ghi bắt đầu từ thời điểm $0$, ta xuất phát từ trạng thái nghỉ, tức $y[n] = 0$ khi $n < 0$, rồi lần lượt tính $y[0], y[1], \dots$.
 
 Đưa âm $x[n] = e^{i\omega n}$ vào bộ làm trơn thứ hai. Ở đây $\omega$ là tần số tính theo radian trên mẫu. Vì $x[n-1] = e^{-i\omega} x[n]$ và $x[n+1] = e^{i\omega} x[n]$ nên

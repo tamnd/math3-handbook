@@ -1,7 +1,7 @@
 ---
 title: "Khai triển theo hàm riêng"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/06-strm-expansion.md
-source_hash: "7e859b1e"
+source_hash: "da108ce1"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Khi đó:
 Phần thứ nhất là công thức nghiệm với $g = w f$. Nếu $K f = 0$ thì $w f = L(K f) = 0$, và $f = 0$ vì $w > 0$. Phần thứ hai suy ra từ định lý Fubini và $G(t, s) = G(s, t)$: cả hai vế đều bằng $\int\!\!\int G(t, s) f(s) g(t) w(s) w(t) \, ds \, dt$.
 
 Với phần thứ ba, áp dụng @thm:cip-cauchy-schwarz cho tích trong có trọng của $G(t, \cdot)$ và $f$:
-$$ |K f(t)| \le \Big( \int_a^b G(t, s)^2 \, w(s) \, ds \Big)^{1/2} \| f \|_w , \qquad |K f(t) - K f(t')| \le \Big( \int_a^b \big( G(t, s) - G(t', s) \big)^2 w(s) \, ds \Big)^{1/2} \| f \|_w . $$
+$$ \begin{gathered} |K f(t)| \le \Big( \int_a^b G(t, s)^2 \, w(s) \, ds \Big)^{1/2} \| f \|_w , \\[6pt] |K f(t) - K f(t')| \le \Big( \int_a^b \big( G(t, s) - G(t', s) \big)^2 w(s) \, ds \Big)^{1/2} \| f \|_w . \end{gathered} $$
 Chặn thứ nhất cho $M$. Vì $G$ liên tục đều trên hình vuông, tích phân thứ hai nhỏ khi $|t - t'|$ nhỏ, đều theo $s$. Vậy các hàm $K f_n$ bị chặn và đồng liên tục, và @thm:asc-arzela-ascoli cho dãy con cần tìm.
 :::
 

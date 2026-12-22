@@ -1,7 +1,7 @@
 ---
 title: Logic cổ điển và điều khiển
 source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
-source_hash: "ea626f95"
+source_hash: "107afb71"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Theo lối cổ điển $\neg\neg A$ và $A$ là tương đương, nhưng theo l
 
 ::: definition def:cuho-negative (Phép dịch âm)
 **Phép dịch âm** $A^{\mathrm{N}}$ của một công thức $A$ được định nghĩa bằng quy nạp theo $A$:
-$$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \qquad (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). $$
+$$ \begin{gathered} p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \\ (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). \end{gathered} $$
 Với một tập $\Gamma$ các công thức, $\Gamma^{\mathrm{N}}$ là tập các bản dịch của các công thức của nó.
 :::
 
@@ -42,7 +42,7 @@ func Negative(a *Prop) *Prop {
 ```
 
 Bản dịch của luật bài trung $p \vee \neg p$ là $\neg(\neg\neg\neg p \wedge \neg\neg\neg\neg p)$, và cuộc tìm kiếm của @sec:cuho-inhabitation tìm ra hạng thức
-$$ \lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). $$
+$$ \begin{aligned} &\lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 \\ &\quad (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). \end{aligned} $$
 Bản dịch của $\neg\neg p \to p$ là $\neg\neg\neg\neg p \to \neg\neg p$, với hạng thức $\lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))$.
 
 Bước làm cho phép dịch hoạt động là một bổ đề về phủ định kép. Một công thức $B$ là *ổn định* nếu $\vdash_{\mathrm{i}} \neg\neg B \to B$.

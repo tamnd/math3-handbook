@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/solutions.md
-source_hash: "c1ea73c1"
+source_hash: "d391d190"
 translator: agent
 reviewed_by: ""
 ---
@@ -239,7 +239,7 @@ func Counts(p int) map[int]int {
    Với $p = 13$ có $156$ đường bậc ba trơn.
 
    | $n$ | $7$ | $8$ | $9$ | $10$ | $11$ | $12$ | $13$ | $14$ | $15$ | $16$ | $17$ | $18$ | $19$ | $20$ | $21$ |
-   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+   | ------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
    | đường bậc ba | $2$ | $9$ | $8$ | $15$ | $6$ | $20$ | $12$ | $12$ | $12$ | $20$ | $6$ | $15$ | $8$ | $9$ | $2$ |
 
    Mọi $n$ thỏa mãn $\lvert n - 14 \rvert \le 7 < 2\sqrt{13}$.

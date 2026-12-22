@@ -1,7 +1,7 @@
 ---
 title: "Các kiểu W"
 source: content/F7-type-theory/08-inductive-types/05-indt-w-types.md
-source_hash: "9081f4ed"
+source_hash: "f5878339"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một giá trị $\mathrm{sup}\,a\,f$ là một nút có nhãn $a$ và một câ
 :::
 
 Ở đây $(a : A) \to \dots$ là kiểu Π $\Pi a{:}A.\dots$ của @def:dept-pi, viết theo ký hiệu của Lean. Đối số của $\mathrm{sup}$ có kiểu $B\,a \to \mathrm{W}$ là dương ngặt, với kết quả là $\mathrm{W}$, nên công thức của @def:indt-recursor áp dụng được. Viết $\mathrm{W}$ thay cho $\mathrm{W}_{a : A}\,B\,a$, hàm đệ quy nguyên thủy và quy tắc ι của nó là
-$$ \mathrm{W.rec} : \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \to (t : \mathrm{W}) \to \mathrm{motive}\,t, $$
+$$ \begin{aligned} \mathrm{W.rec} : {} & \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \\ &\to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \\ &\to (t : \mathrm{W}) \to \mathrm{motive}\,t, \end{aligned} $$
 $$ \mathrm{W.rec}\,s\,(\mathrm{sup}\,a\,f) \to s\,a\,f\,(\lambda b.\,\mathrm{W.rec}\,s\,(f\,b)). $$
 Đây là quy tắc khử của Martin-Löf. Trong Lean kiểu này là `WType β` với `β : α → Type`, với hàm tạo `WType.mk` thay cho $\mathrm{sup}$.
 
@@ -32,7 +32,7 @@ Hai cây W. Bên trái là số 2 dưới dạng $\mathrm{sup}\,\mathrm{succ}\,(
 
 ::: proposition prop:indt-nat-w (ℕ như một kiểu W)
 Cho $N = \mathrm{W}_{a : \mathrm{Nat}\alpha}\,\mathrm{Nat}\beta\,a$, và định nghĩa $\mathit{to} : \mathbb{N} \to N$ và $\mathit{from} : N \to \mathbb{N}$ bởi
-$$ \mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e, \quad \mathit{to}\,(n + 1) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,n), \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{zero}\,f) = 0, \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f) = \mathit{from}\,(f\,()) + 1, $$
+$$ \begin{gathered} \mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e, \quad \mathit{to}\,(n + 1) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,n), \\ \mathit{from}\,(\mathrm{sup}\,\mathrm{zero}\,f) = 0, \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f) = \mathit{from}\,(f\,()) + 1, \end{gathered} $$
 với $e : \mathrm{Empty} \to N$ là hàm đi ra từ kiểu rỗng. Khi đó $\mathit{from}\,(\mathit{to}\,n) = n$ với mọi $n$, và với tính ngoại diên của hàm, $\mathit{to}\,(\mathit{from}\,w) = w$ với mọi $w$.
 :::
 

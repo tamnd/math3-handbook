@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-type-theory/08-inductive-types/solutions.md
-source_hash: "b4ac4676"
+source_hash: "e87317f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Bỏ giả thiết đi: `casesOn n z s = Nat.rec (motive := motive) z (fun k _ =
 
 ::: solution exr:indt-add-mul
 Lấy
-$$ \mathit{add} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,m\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.S\,r)\,n, \qquad \mathit{mul} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.\mathit{add}\,r\,m)\,n. $$
+$$ \begin{gathered} \mathit{add} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,m\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.S\,r)\,n, \\ \mathit{mul} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.\mathit{add}\,r\,m)\,n. \end{gathered} $$
 Với $\mathit{add}\,\underline{m}\,\underline{n}$, bộ đánh giá đi hai bước β tới $R\,\underline{m}\,g\,\underline{n}$. Mỗi $S$ của $\underline{n}$ cho một bước ι và hai bước β cho $g\,k\,r$, và số $0$ cuối cùng cho một bước ι: $2n + 2$ bước β và $n + 1$ bước ι.
 
 Với $\mathit{mul}\,\underline{m}\,\underline{n}$, sau hai bước β đầu tiên, mỗi $S$ của $\underline{n}$ cho một bước ι, hai bước β cho trường hợp, rồi $\mathit{add}\,r\,\underline{m}$ với $r$ là một hạng thức hàm đệ quy nguyên thủy. Phép cộng đó tốn hai bước β, $m$ bước ι mỗi bước kèm hai bước β, và một bước ι tại $0$ trả về $r$. Số $0$ cuối cùng của $\underline{n}$ cho một bước ι. Vậy có $2 + n(2m + 4)$ bước β và $n(m + 2) + 1$ bước ι. `ExampleNormalize_counts` in ra
