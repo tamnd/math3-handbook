@@ -9,7 +9,7 @@ RADIUS = [sqrt(max(0.0, 1 - h * h)) for h in HEIGHTS]
 ZERO = [r > 0 for r in RADIUS]
 assert ZERO == [False, True, True, True, False]
 
-ALT = ("At the top a sphere, drawn as a circle, with three vertical ellipses as fibers and two dots at its left and right ends. "
+ALT = ("At the top a sphere, drawn as a circle, and three vertical ellipses as fibers and dots at its left and right ends. "
        "Dashed lines lead down to a horizontal line segment with five points, from minus 1 to 1. Below the points are two "
        "rows. The row of the direct image of Z has the group Z at all five points. The row of its first derived sheaf has "
        "0 at the two end points and Z at the three inner points.")
