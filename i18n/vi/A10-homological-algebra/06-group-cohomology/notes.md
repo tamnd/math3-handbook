@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A10-homological-algebra/06-group-cohomology/notes.md
-source_hash: "1c7da7c7"
+source_hash: "e2dccbe9"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A10-homological-algebra/12-derived-categories/notes.md
-source_hash: "6d0cb3fe"
+source_hash: "1c4263a2"
 translator: agent
 reviewed_by: ""
 ---

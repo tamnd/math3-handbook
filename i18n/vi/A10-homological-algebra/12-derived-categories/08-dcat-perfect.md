@@ -1,7 +1,7 @@
 ---
 title: "Phức hoàn hảo"
 source: content/A10-homological-algebra/12-derived-categories/08-dcat-perfect.md
-source_hash: "2d4a47fa"
+source_hash: "6a7bd246"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ liên tục và phủ mở"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/07-grss-leray.md
-source_hash: "ffb82fd1"
+source_hash: "6f726c64"
 translator: agent
 reviewed_by: ""
 ---

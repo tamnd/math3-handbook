@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/notes.md
-source_hash: "ab0ea267"
+source_hash: "8e715b2b"
 translator: agent
 reviewed_by: ""
 ---

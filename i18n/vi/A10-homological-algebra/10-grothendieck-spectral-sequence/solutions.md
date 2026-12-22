@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/solutions.md
-source_hash: "535381e5"
+source_hash: "e21461d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -146,7 +146,7 @@ Bước cuối là công thức của Phần 1 với $g = u(xy)$. Hàm $f$ là h
 
 ::: solution exr:grss-totaro
 1. Phép nhúng $Q \subseteq G$ là một lát cắt của $G \to Q$. Vì $A^N = A$, hợp thành $H^n(Q, A) \to H^n(G, A) \to H^n(Q, A)$ của ánh xạ nâng và ánh xạ hạn chế là ánh xạ đồng nhất. Vậy ánh xạ nâng là đơn ánh. Nó là cấu xạ cạnh của hàng $q = 0$, và hạt nhân của nó gồm các ảnh của các vi phân đi đến đó.
-2. Giữa các hàng $0$, $1$ và $2$ có ba loại vi phân. $d_2$ đi từ hàng $1$ đến hàng $0$ và từ hàng $2$ đến hàng $1$, và $d_3$ đi từ hàng $2$ đến hàng $0$. Theo Phần 1, chỉ loại đến hàng $1$, $d_2\colon E_2^{p,2} \to E_2^{p+2,1}$, có thể khác không.
+2. Giữa các hàng $0$, $1$ và $2$ có ba loại vi phân. $d_2$ đi từ hàng $1$ đến hàng $0$ và từ hàng $2$ đến hàng $1$, và $d_3$ đi từ hàng $2$ đến hàng $0$. Theo Phần 1, chỉ loại thứ hai, $d_2\colon E_2^{p,2} \to E_2^{p+2,1}$, có thể khác không.
 3. Phần này là một dự án. Với một tích bện, $Q$ hoán vị các nhân tử của $N = H^m$. Phương pháp của @exr:grss-dihedral-eight cho thấy ý tưởng: các lớp bất biến là hạn chế của các phép chuyển và của các tích các liên hợp.
 :::
 
