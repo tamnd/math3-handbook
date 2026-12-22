@@ -584,6 +584,8 @@ symbols:
     local:
       - scope: A9
         meaning: the orthogonal space of a subspace U of a Lie algebra under a symmetric invariant form
+      - meaning: the dual code of a linear code, the words orthogonal to all codewords
+        scope: D5/02-linear-codes
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -634,6 +636,8 @@ symbols:
         meaning: the subgroup p_* pi_1 of a covering space, the image of its fundamental group
       - meaning: the upper half-plane Im z > 0
         scope: G6
+      - meaning: a parity check matrix of a linear code
+        scope: D5/02-linear-codes
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -3050,6 +3054,8 @@ symbols:
         meaning: the group of K-automorphisms of a field extension L/K, as Aut(L/K)
       - meaning: the group of the automorphisms of a Riemann surface X, as Aut(X)
         scope: G6
+      - meaning: the permutations of the positions that map a binary code C onto itself
+        scope: D5/02-linear-codes
   - latex: 'c_g'
     meaning: conjugation by g, the map x to g x g^(-1)
     concept: conjugate-element
@@ -3162,6 +3168,8 @@ symbols:
     local:
       - scope: C5/07-k-means
         meaning: the silhouette of the point x_i in a partition
+      - meaning: the syndrome of a word, as s(y) = H y^T
+        scope: D5/02-linear-codes
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -3822,6 +3830,9 @@ symbols:
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
+    local:
+      - meaning: the chosen leader of the coset with the syndrome s, as e(s)
+        scope: D5/02-linear-codes
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -7585,6 +7596,8 @@ symbols:
         meaning: the k by d matrix of independent standard normal numbers of a random projection
       - scope: C4/11-stochastic-gradient
         meaning: 'a bound on the root mean square of the stochastic gradients'
+      - scope: D5/02-linear-codes
+        meaning: a generator matrix of a linear code
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -8221,4 +8234,9 @@ symbols:
   - latex: 'h_q(.)'
     meaning: the q-ary entropy function h_q(x) = x log_q (q - 1) - x log_q x - (1 - x) log_q (1 - x)
     concept: q-ary-entropy-function
+    volume: D5
+  # D5 Coding Theory, Chapter 2
+  - latex: '[n, k, d]_q'
+    meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
+    concept: linear-code
     volume: D5
