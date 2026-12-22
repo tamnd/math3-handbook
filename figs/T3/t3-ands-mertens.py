@@ -20,10 +20,12 @@ for i, p in enumerate(PS):
         if p <= x and (i + 1 == len(PS) or PS[i + 1] > x):
             seen[x] = S - math.log(math.log(x))
     low = min(low, S - math.log(math.log(end)))
-    if p < 2000 or i % 60 == 0:
-        if i and p < 2000:
+    if p < 150:
+        if i:
             PTS.append((math.log10(p), before))
         PTS.append((math.log10(p), after))
+    elif math.log10(p) > PTS[-1][0] + 0.02:  # a jump is thinner than the line here: draw its middle
+        PTS.append((math.log10(p), (before + after) / 2))
         if p < 60:
             for k in range(1, 8):
                 x = p + (end - p) * k / 8
