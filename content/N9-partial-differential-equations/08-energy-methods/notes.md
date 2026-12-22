@@ -16,6 +16,6 @@ Chapter 9 leaves linear equations, and there the difference of two solutions sol
 
 ## Other books
 
-[@evans2010, Sections 2.2.5, 2.3.4 and 2.4.3] has the energy proofs for the three equations, the backward uniqueness and the cone. [@john1982, Chapter 5] treats energy for hyperbolic equations of higher order. [@strauss2008, Sections 2.2 and 7.1] has the energy of a string and Dirichlet's principle, with many exercises.
+[@evans2010, Sections 2.2.5, 2.3.4 and 2.4.3] has the energy proofs for the three equations, the backward uniqueness and the cone. [@john1982, Chapter 5] treats hyperbolic equations in higher dimensions. [@strauss2008, Sections 2.2 and 7.1] has the energy of a string and Dirichlet's principle, with many exercises.
 
 Mathlib has the Riesz-Fréchet theorem as `InnerProductSpace.toDual` and the theorem of Lax and Milgram as `IsCoercive.continuousLinearEquivOfBilin` [@mathlib2026]. The energy method for the heat and the wave equation is not in Mathlib.

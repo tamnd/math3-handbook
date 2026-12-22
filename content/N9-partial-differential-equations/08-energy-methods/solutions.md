@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:pne-backward
 1. $y = \frac12 e^{-2\pi^2 t}$, $y' = -\pi^2 e^{-2\pi^2 t}$ and $y'' = 2\pi^4 e^{-2\pi^2 t}$. So $(y')^2 = \pi^4 e^{-4\pi^2 t} = y \, y''$, with equality.
-2. Yes. Then $\partial_\nu w = 0$ and $\partial_\nu w_t = 0$ on $\partial U$, and all boundary integrals are $0$ again.
+2. Yes. Then $\partial_\nu w = 0$ on $\partial U$, and all boundary integrals are $0$ again.
 3. The bound is $\delta^{t}$. For $t = \frac12$ it is $10^{-3}$, and for $t = \frac{1}{10}$ it is $10^{-0.6} = 0.25$.
 :::
 
@@ -153,11 +153,11 @@ since $A \ge \frac\pi4$. If $J(v) = 0$, then $v' = 0$ for $x \ne 0$, and by cont
 
 *Part 3.* The mean $\frac12 (v_j + v_k)$ is in $\mathcal{A}$, so its Dirichlet integral is at least $d$. By the parallelogram law for the form $\int \nabla v \cdot \nabla w \, dx$
 $$ D(v_j - v_k) = 2D(v_j) + 2D(v_k) - 4D\big( \tfrac12 (v_j + v_k) \big) \le 2D(v_j) + 2D(v_k) - 4d \to 0 . $$
-So the gradients form a Cauchy sequence in the mean. The class $\mathcal{A}$ is not complete, and one has to find the limit elsewhere. Hilbert found it with integrals over rectangles. The space $V(U)$ contains it by its definition.
+So the gradients form a Cauchy sequence in the mean. The class $\mathcal{A}$ is not complete, and one has to find the limit elsewhere. Hilbert found it with integrals over rectangles. The limit of the differences $v_j - v_1$ is in the space $V(U)$ by its definition.
 :::
 
 ::: solution exr:pne-friedrichs-lewy
-*Part 1.* We have $2u_t (u_{tt} - u_{xx}) = (u_t^2 + u_x^2)_t - (2u_t u_x)_x$. The region $G$ lies between the graph of $\varphi$ and that of $t_1 - |x - x_1|$, and by $|\varphi'| < 1$ each line through $P$ meets the graph only once. By the divergence theorem, with the outward normal $(\nu_x, \nu_t)$,
+*Part 1.* We have $2u_t (u_{tt} - u_{xx}) = (u_t^2 + u_x^2)_t - (2u_t u_x)_x$. The region $G$ lies between the graph of $\varphi$ and that of $t_1 - |x - x_1|$, and by $|\varphi'| < 1$ each line through $P$ meets the graph only once. By Green's theorem (@thm:green-general), with the outward normal $(\nu_x, \nu_t)$,
 $$ 0 = \int_{\partial G} \big( (u_t^2 + u_x^2) \, \nu_t - 2u_t u_x \, \nu_x \big) \, dS . $$
 On the graph $u = 0$, so the derivative of $u$ along the graph is $u_x + \varphi' u_t = 0$. With $u_t = 0$ we get $u_x = 0$, and this part of the integral is $0$. On the left line the normal is $\frac{1}{\sqrt2} (-1, 1)$ and the integrand is $\frac{1}{\sqrt2} (u_t + u_x)^2$. On the right line it is $\frac{1}{\sqrt2} (u_t - u_x)^2$. So $u_t + u_x = 0$ on the left line. This is the derivative of $u$ in the direction $(1, 1)$ of the line. So $u$ is constant on it, and $u(P) = 0$.
 
@@ -167,7 +167,7 @@ Since $e(0) = 0$, it follows that $e = 0$, and $u = 0$ in the triangle.
 :::
 
 ::: solution exr:pne-leapfrog-energy
-Compute with `Energies` in `examples/N9/energy`. For $\lambda = 0.9$ the energy is $2.637867$, and for $\lambda = 1$ it is $2.631111$. In $10^5$ steps both change by less than $10^{-12}$. For $\lambda = 1.05$ it is $2.627467$ and constant to $10^{-7}$ for $20$ steps. After $40$ steps the computed energy is about $-330$, and soon the numbers are too large for the machine. The energy of the exact rows is constant. But it is a difference of large numbers here, since the rows grow, and rounding errors in these numbers are larger than the energy. A constant energy controls the rows only if it is positive.
+Compute with `Energies` in `examples/N9/energy`. For $\lambda = 0.9$ the energy is $2.637867$, and for $\lambda = 1$ it is $2.631111$. In $10^5$ steps both change by less than $10^{-12}$. For $\lambda = 1.05$ it is $2.627467$ and constant to $10^{-7}$ for $20$ steps. After $40$ steps the program gives an energy of about $-330$. This value is rounding error, so another order of the operations gives another value. Soon the numbers are too large for the machine. The energy of the exact rows is constant. But it is a difference of large numbers here, since the rows grow, and rounding errors in these numbers are larger than the energy. A constant energy controls the rows only if it is positive.
 :::
 
 ::: solution exr:pne-lean-energy

@@ -29,7 +29,7 @@ $$ \log y(t) \ge \log y(t_1) + \frac{y'(t_1)}{y(t_1)} (t - t_1) , \qquad t_1 \le
 As $t \to t_2$ the right side has a finite limit. But $y(t) \to y(t_2) = 0$, so the left side tends to $-\infty$. This is a contradiction. So $y = 0$ on $[0, T]$, and $w = 0$.
 :::
 
-The proof uses $\nabla w$ and $\nabla w_t$ on the boundary, and this is why we ask for class $C^2$ up to $\partial U$ and up to $t = 0$. If the class is only given for $t > 0$, with continuity at $t = 0$, apply the theorem on $[\varepsilon, T]$.
+The proof uses $\partial_\nu w$ on the boundary and $\nabla w_t$ in $U$, and this is why we ask for class $C^2$ up to $\partial U$ and up to $t = 0$. If the class is only given for $t > 0$, with continuity at $t = 0$, apply the theorem on $[\varepsilon, T]$.
 
 The tangent @eq:pne-tangent says more than uniqueness. By @eq:pne-first-derivative its slope at $t_1 = 0$ is $-2Q$, where $Q = D(w) / \lVert w \rVert^2$ is the Rayleigh quotient of the start. So a heat flow does not die faster than $e^{-Qt}$:
 $$ e^{-Qt} \, \lVert w(\cdot, 0) \rVert \le \lVert w(\cdot, t) \rVert \le e^{-\lambda_1 t} \, \lVert w(\cdot, 0) \rVert . $$ {#eq:pne-two-sided}

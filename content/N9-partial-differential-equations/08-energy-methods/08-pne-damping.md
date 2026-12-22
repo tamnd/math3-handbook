@@ -22,7 +22,7 @@ is allowed, because $\beta^* (a - \beta^*) = \lambda_1$. So all rates below $2\b
 So $a = 2\sqrt{\lambda_1}$ is best. With more friction the string creeps back to rest.
 
 ::: example ex:pne-damped-string (The best damping of a string)
-Let $U = (0, 1)$, so $\lambda_1 = \pi^2$. The best damping is $a = 2\pi$, the *critical damping* of the first mode. Then the factor of the energy for one unit of time is about $e^{-2\pi} = 0.0019$. With $a = 1$ the rate is $1$. With $a = 20$ it is $20 - \sqrt{400 - 4\pi^2} = 1.013$, hardly more. @fig:pne-damped shows the rate for all $a$.
+Let $U = (0, 1)$, so $\lambda_1 = \pi^2$. The best damping is $a = 2\pi$, the *critical damping* of the first mode. Then for large $t$ the energy falls in each unit of time by a factor close to $e^{-2\pi} = 0.0019$. When the first mode starts from rest, the first unit of time gives only the factor $0.050$, because of the term $\frac a2 t$. With $a = 1$ the rate is $1$. With $a = 20$ it is $20 - \sqrt{400 - 4\pi^2} = 1.013$, hardly more. @fig:pne-damped shows the rate for all $a$.
 :::
 
 ::: figure fig:pne-damped {fig=n9-pne-damped width=0.75}

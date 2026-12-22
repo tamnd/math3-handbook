@@ -4,7 +4,7 @@ title: Schemes that keep an energy
 
 A difference scheme that has an energy of its own cannot let errors grow without control. We look at one scheme for heat and one for waves, both on $(0, 1)$ with the value $0$ at the ends. Let $\delta = \frac1N$ be the step in space, $\tau$ the step in time, and $U_j^k$ the computed value at $x = j\delta$, $t = k\tau$, with $U_0^k = U_N^k = 0$. For rows $V$ and $W$ with $V_0 = V_N = W_0 = W_N = 0$ put
 $$ \langle V, W \rangle = \delta \sum_{j=1}^{N-1} V_j W_j , \qquad (AV)_j = V_{j+1} - 2V_j + V_{j-1} , \qquad (DV)_j = V_{j+1} - V_j . $$
-Summation by parts gives, with $\lVert DV \rVert^2 = \delta \sum_{j=0}^{N-1} (DV)_j^2$ and the same sum for the product,
+Let $\lVert V \rVert = \langle V, V \rangle^{1/2}$. Summation by parts gives, with $\lVert DV \rVert^2 = \delta \sum_{j=0}^{N-1} (DV)_j^2$ and the same sum for the product,
 $$ \langle AV, W \rangle = -\langle DV, DW \rangle . $$ {#eq:pne-sum-parts}
 
 ## The Crank-Nicolson scheme
