@@ -1,7 +1,7 @@
 ---
 title: Đồng luân
 source: content/N5-complex-analysis/03-cauchy-theorem/07-cint-homotopy.md
-source_hash: "54f25338"
+source_hash: "7a1b0072"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Ta lấy mọi đường cong đóng trên $[0, 1]$, sau một phép đổi bi�
 Cho $U \subseteq \mathbb{C}$ mở, và cho $\gamma_0, \gamma_1 \colon [0, 1] \to U$ là các đường cong đóng liên tục. Một **đồng luân của các đường cong đóng** từ $\gamma_0$ tới $\gamma_1$ trong $U$ là một ánh xạ liên tục $H \colon [0, 1] \times [0, 1] \to U$ với
 $$ H(s, 0) = \gamma_0(s) , \qquad H(s, 1) = \gamma_1(s) , \qquad H(0, t) = H(1, t) $$
 với mọi $s, t \in [0, 1]$. Nếu một ánh xạ như vậy tồn tại, $\gamma_0$ và $\gamma_1$ đồng luân trong $U$. Một đường cong đóng là đồng luân không trong $U$ nếu nó đồng luân trong $U$ với một đường cong hằng.
+:::
+
+::: lean def:cint-homotopy
 :::
 
 Với mỗi $t$ đường cong $\gamma_t(s) = H(s, t)$ đóng. Khi $t$ chạy từ $0$ tới $1$, các đường cong này di chuyển từ $\gamma_0$ tới $\gamma_1$ bên trong $U$. Chúng chỉ cần liên tục, nên chứng minh dưới đây thay chúng bằng các đường gấp khúc.
@@ -64,6 +67,9 @@ Còn phải so sánh $\gamma_0$ với $P_0$. Cho $\gamma_0^j$ là phần của $
 Một miền $U$ là một **miền đơn liên** nếu mọi đường cong đóng trong $U$ đều đồng luân không trong $U$.
 :::
 
+::: lean def:cint-simply-connected
+:::
+
 Mọi miền hình sao đều đơn liên. Nếu $U$ có hình sao đối với $c$ và $\gamma$ là một đường cong đóng trong $U$, thì $H(s, t) = (1 - t) \gamma(s) + t c$ nằm trên đoạn thẳng từ $\gamma(s)$ tới $c$, nên nó nằm trong $U$. Điều này bao gồm đĩa, nửa mặt phẳng, miền lồi và mặt phẳng có vết cắt $\mathbb{C} \setminus (-\infty, 0]$. Ảnh của một miền đơn liên qua một ánh xạ liên tục có ánh xạ ngược liên tục lại là đơn liên: hợp đồng luân với ánh xạ đó.
 
 ::: theorem thm:cint-simply-connected (Định lý Cauchy cho miền đơn liên)
@@ -88,6 +94,9 @@ Cho $U$ là một miền đơn liên và $f$ chỉnh hình trên $U$ không có 
 Chương 4 chứng minh rằng đạo hàm của một hàm chỉnh hình là chỉnh hình (@thm:cif-derivative-formula), và chứng minh đó không dùng hệ quả này. Vậy $f'/f$ chỉnh hình trên $U$, và theo @thm:cint-simply-connected nó có một nguyên hàm $G$. Khi đó
 $$ \big( f e^{-G} \big)' = f' e^{-G} - f G' e^{-G} = \big( f' - f \cdot \tfrac{f'}{f} \big) e^{-G} = 0 . $$
 Một hàm có đạo hàm $0$ trên một miền là hằng (@thm:hol-zero-derivative), nên $f e^{-G} = c$ với $c \ne 0$. Hàm mũ nhận mọi giá trị trừ $0$ (Chương 2), nên $c = e^b$ với một $b$ nào đó. Khi đó $g = G + b$ có $e^g = f$. Đặt $h = e^{g/m}$. Khi đó $h^m = e^{g} = f$.
+:::
+
+::: lean cor:cint-log-simply-connected
 :::
 
 Một lôgarit $g$ của $f$ là duy nhất sai khác một hằng số cộng thêm $2\pi i k$, vì $e^{g_1 - g_2} = 1$ trên một miền buộc $g_1 - g_2$ là một hàm liên tục nhận giá trị trong $2\pi i \mathbb{Z}$ (@prop:mcon-constant). Trên $\mathbb{C} \setminus \{0\}$ hàm $z$ không có lôgarit (@prop:cps-no-global-log), đó là thêm một chứng minh rằng $\mathbb{C} \setminus \{0\}$ không đơn liên.

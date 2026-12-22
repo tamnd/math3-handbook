@@ -1,7 +1,7 @@
 ---
 title: "Vua và điểm số"
 source: content/D3-graph-theory/09-directed-graphs/04-dig-kings-scores.md
-source_hash: "80e2c9b6"
+source_hash: "b0def948"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một giải đấu xếp hạng các đấu thủ, nhưng thường không có 
 
 ::: definition def:dig-king (Vua)
 Một **vua** của một giải đấu $T$ là một đỉnh $v$ tới được mọi đỉnh khác theo một đường đi có hướng độ dài nhiều nhất 2. Vậy với mỗi $w \ne v$, hoặc $v \to w$, hoặc $v \to x \to w$ với một đỉnh $x$ nào đó.
+:::
+
+::: lean def:dig-king
 :::
 
 Năm 1953, H. G. Landau nghiên cứu trật tự mổ nhau trong đàn gà mái [@landau1953]. Ông nhận thấy con gà thắng nhiều nhất luôn là một vua.
@@ -34,6 +37,9 @@ Một giải đấu trên sáu đỉnh. Vua $v$ có điểm lớn nhất, bằng
 
 ::: definition def:dig-score-sequence (Dãy điểm)
 **Dãy điểm** của một giải đấu trên $n$ đỉnh là danh sách các điểm của nó theo thứ tự tăng dần, $s_1 \le s_2 \le \dots \le s_n$.
+:::
+
+::: lean def:dig-score-sequence
 :::
 
 Các điểm thỏa mãn một điều kiện cần đơn giản. Bất kỳ $k$ đỉnh nào cũng đấu $\binom{k}{2}$ trận với nhau, và mỗi trận này cho một điểm cho một trong $k$ đỉnh đó. Vậy tổng $k$ điểm nhỏ nhất ít nhất là $\binom{k}{2}$. Landau đã chứng minh rằng điều kiện này là đủ.

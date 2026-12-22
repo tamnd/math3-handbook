@@ -1,7 +1,7 @@
 ---
 title: Khi chỉ còn lại hoán vị đồng nhất
 source: content/D2-combinatorics/02-lgv/03-lgv-noncrossing.md
-source_hash: "e17e16b0"
+source_hash: "fe86d358"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ là số cặp đường đi trên lưới không gặp nhau, từ $(0, 1)$ tớ
 Đặt $A_1 = (0, 1)$, $A_2 = (1, 0)$, $B_1 = (k, n - k + 1)$ và $B_2 = (k + 1, n - k)$. Cả hai danh sách đều ở thứ tự đông nam. Mỗi đường đi từ một điểm $A$ tới một điểm $B$ có $n$ bước, và theo @eq:lgv-lattice-count
 $$ m(A_1, B_1) = m(A_2, B_2) = \binom{n}{k} , \quad m(A_1, B_2) = \binom{n}{k+1} , \quad m(A_2, B_1) = \binom{n}{k-1} . $$
 Vậy @prop:lgv-two-paths cho số đếm. Một cặp không gặp nhau là $N^{n-k} E^k$ từ $A_1$ cùng với $E^k N^{n-k}$ từ $A_2$. Đường đi thứ nhất có $x \le k$ và $y \ge 1$. Đường đi thứ hai chạy dọc $y = 0$ rồi dọc $x = k + 1$. Vậy chúng không có điểm chung, và số đếm ít nhất là 1.
+:::
+
+::: lean prop:lgv-log-concave-binomial
 :::
 
 @fig:lgv-two-paths cho thấy hai loại cặp. Chứng minh cho nhiều hơn bất đẳng thức: nó đếm hiệu số. Một chứng minh đại số viết $\binom{n}{k-1}\binom{n}{k+1} / \binom{n}{k}^2 = \frac{k (n - k)}{(k + 1)(n - k + 1)} < 1$ trong một dòng, nhưng nó không nói hiệu số đếm cái gì. Các đường đi cho một chứng minh bằng phép đếm, và cùng phương pháp đó cho thấy nhiều dãy khác là lõm lôgarit (@exr:lgv-log-concave).

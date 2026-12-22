@@ -9,6 +9,9 @@ The **complex exponential function** is the function $\exp \colon \mathbb{C} \to
 $$ \exp z = e^z = \sum_{n=0}^{\infty} \frac{z^n}{n!} = 1 + z + \frac{z^2}{2} + \frac{z^3}{6} + \cdots . $$ {#eq:cps-exp-series}
 :::
 
+::: lean def:cps-exp
+:::
+
 On the real line the complex exponential agrees with the real one. By @thm:cps-holomorphic it is holomorphic on $\mathbb{C}$, and its derived series is the series itself:
 $$ \frac{d}{dz} e^z = \sum_{n=1}^{\infty} \frac{n z^{n-1}}{n!} = \sum_{m=0}^{\infty} \frac{z^m}{m!} = e^z . $$
 The coefficients are real, so the conjugate of a partial sum at $z$ is the partial sum at $\bar z$, and $\overline{e^z} = e^{\bar z}$.
@@ -23,6 +26,9 @@ For all complex $z$ and $w$, $e^{z + w} = e^z e^w$. In particular $e^z \ne 0$, a
 Both series converge absolutely, so their Cauchy product converges to $e^z e^w$ (@thm:cauchy-product). Its term of degree $n$ is, by the binomial formula,
 $$ \sum_{k=0}^{n} \frac{z^k}{k!} \cdot \frac{w^{n-k}}{(n - k)!} = \frac{1}{n!} \sum_{k=0}^{n} \binom{n}{k} z^k w^{n-k} = \frac{(z + w)^n}{n!} . $$
 So the Cauchy product is the series of $e^{z+w}$. For $w = -z$ we get $e^z e^{-z} = e^0 = 1$, so $e^z \ne 0$ and $e^{-z} = 1/e^z$.
+:::
+
+::: lean thm:cps-exp-add
 :::
 
 @exr:cps-exp-unique gives a second proof with derivatives.
@@ -43,6 +49,9 @@ $$ e^{iy} = \sum_{k=0}^{\infty} \frac{(-1)^k y^{2k}}{(2k)!} + i \sum_{k=0}^{\inf
 Then @eq:cps-euler follows from @thm:cps-exp-add. Since $\cos^2 y + \sin^2 y = 1$ (@prop:sin-sq-add-cos-sq), we get $|e^{iy}| = 1$ and $|e^{x+iy}| = e^x$.
 :::
 
+::: lean prop:cps-euler-formula
+:::
+
 So each $w \ne 0$ is $w = |w| e^{i\theta}$ for an argument $\theta$ of $w$, and $e^{i\pi} = -1$.
 
 @fig:cps-exp-grid shows what $e^z$ does to lines. A horizontal line $y = b$ goes to the ray from $0$ at the angle $b$. A vertical line $x = a$ goes to the circle of radius $e^a$.
@@ -61,12 +70,18 @@ For all $z$, $e^{z + 2\pi i} = e^z$. Moreover $e^z = 1$ exactly when $z = 2\pi i
 By @eq:cps-euler, $e^{2\pi i} = \cos 2\pi + i \sin 2\pi = 1$, and the addition rule gives $e^{z + 2\pi i} = e^z$. Let $e^{x + iy} = 1$. Then $e^x = 1$, so $x = 0$, and $\cos y = 1$, $\sin y = 0$. The zeros of the sine are the numbers $k\pi$ (@prop:elem-periodic), and $\cos k\pi = (-1)^k$, so $y = k\pi$ with $k$ even. The last claim follows, since $e^z = e^w$ means $e^{z - w} = 1$.
 :::
 
+::: lean thm:cps-exp-periodic
+:::
+
 ::: proposition prop:cps-exp-strip (The fundamental strip)
 Let $S = \{ z : -\pi < \operatorname{Im} z \le \pi \}$. The exponential maps $S$ one to one onto $\mathbb{C} \setminus \{0\}$. It maps the open strip $-\pi < \operatorname{Im} z < \pi$ onto the plane without the ray $(-\infty, 0]$.
 :::
 
 ::: proof
 The value $0$ is never taken, by @thm:cps-exp-add. Let $w \ne 0$, and let $\theta \in (-\pi, \pi]$ be the [[principal-value-argument]] of $w$ (@def:hol-argument). Then $z = \ln |w| + i\theta$ lies in $S$, and $e^z = |w| e^{i\theta} = w$. If $z, z' \in S$ have $e^z = e^{z'}$, then $z - z' = 2\pi i k$ by @thm:cps-exp-periodic. The imaginary parts of $z$ and $z'$ differ by less than $2\pi$, so $k = 0$. The image of the line $\operatorname{Im} z = \pi$ is the open ray $(-\infty, 0)$, which gives the second claim.
+:::
+
+::: lean prop:cps-exp-strip
 :::
 
 @fig:cps-exp-strip shows the strip and its image. A rectangle $a < \operatorname{Re} z < b$ in the strip goes to the ring $e^a < |w| < e^b$.

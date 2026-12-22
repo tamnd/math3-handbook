@@ -12,6 +12,9 @@ $$ \prod_{n=1}^{\infty} p_n = \lim_{N \to \infty} P_N , \qquad P_N = \prod_{n=1}
 which is $p_1 \cdots p_{n_0 - 1} Q$. Otherwise the product diverges.
 :::
 
+::: lean def:ent-infinite-product
+:::
+
 The value of a convergent product is $0$ exactly when one of its factors is $0$. The definition does not depend on the choice of $n_0$. If the product converges, then $p_n = P_n/P_{n-1} \to Q/Q = 1$ for large $n$. So we write the factors as $p_n = 1 + a_n$ with $a_n \to 0$.
 
 The two simplest cases telescope. The product $\prod_{n \ge 1} (1 + \frac{1}{n})$ has $P_N = \frac{2}{1} \cdot \frac{3}{2} \cdots \frac{N + 1}{N} = N + 1$, so it diverges. The product $\prod_{n \ge 2} (1 - \frac{1}{n^2})$ has the factors $\frac{(n - 1)(n + 1)}{n \cdot n}$, and

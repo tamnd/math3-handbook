@@ -12,6 +12,9 @@ $$ \Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2 = \{ m \omega_1 + n \omeg
 The pair $(\omega_1, \omega_2)$ is a basis of $\Lambda$.
 :::
 
+::: lean def:ell-lattice
+:::
+
 A lattice is a subgroup of the additive group $\mathbb{C}$. The condition on $\omega_2 / \omega_1$ excludes sets like $\mathbb{Z} + \mathbb{Z} \sqrt2$, whose points lie on the real line and come arbitrarily close to $0$. We write
 $$ A = |\operatorname{Im}(\bar\omega_1 \omega_2)| , \qquad h = \frac{A}{\max(|\omega_1|, |\omega_2|)} . $$ {#eq:ell-height}
 The number $A$ is the area of the parallelogram with sides $\omega_1$ and $\omega_2$, and $A > 0$ by the independence.
@@ -36,6 +39,9 @@ Lattices are the only sets of periods in two directions. Let $f$ be a nonconstan
 Let $\Lambda$ be a lattice. An **elliptic function** for $\Lambda$ is a meromorphic function $f$ on $\mathbb{C}$ with $f(z + \omega) = f(z)$ for all $z \in \mathbb{C}$ and all $\omega \in \Lambda$.
 :::
 
+::: lean def:ell-elliptic-function
+:::
+
 It is enough to check the two periods $\omega_1$ and $\omega_2$ of a basis, since every lattice point is a sum of these and their negatives. Sums, products and quotients of elliptic functions for $\Lambda$ are elliptic for $\Lambda$, as long as the denominator is not the zero function. So the elliptic functions for $\Lambda$ form a field, which contains the constants. The derivative of an elliptic function is elliptic: differentiate $f(z + \omega) = f(z)$. The name elliptic function is also used for a [doubly periodic function]{.idx} in the same sense.
 
 A change of scale moves elliptic functions from one lattice to another. If $f$ is elliptic for $\Lambda$ and $c \ne 0$, then $g(z) = f(z / c)$ is elliptic for the lattice $c \Lambda$, since $g(z + c \omega) = f(z/c + \omega) = g(z)$.
@@ -49,6 +55,9 @@ Let $(\omega_1, \omega_2)$ be a basis of $\Lambda$ and $a \in \mathbb{C}$. The *
 $$ P_a = \{ a + s \omega_1 + t \omega_2 : 0 \le s < 1 , \ 0 \le t < 1 \} . $$ {#eq:ell-parallelogram}
 :::
 
+::: lean def:ell-fundamental-parallelogram
+:::
+
 @fig:ell-opening shows $P_0$ for a lattice with a slanted basis. Each point $z$ of the plane can be written as $z = a + s \omega_1 + t \omega_2$ with real $s, t$, since $\omega_1$ and $\omega_2$ form a basis of $\mathbb{C}$ over $\mathbb{R}$. With $m = \lfloor s \rfloor$ and $n = \lfloor t \rfloor$ the point $z - m \omega_1 - n \omega_2$ lies in $P_a$. It is the only point of $P_a$ that differs from $z$ by a lattice point, since two points of $P_a$ differ by $s \omega_1 + t \omega_2$ with $|s|, |t| < 1$. So the translates $P_a + \omega$, $\omega \in \Lambda$, cover the plane without overlaps.
 
 So an elliptic function is fixed by its values on one fundamental parallelogram. Its values on the closure $\bar P_a$ are the values on $P_a$, since a point of the boundary of $\bar P_a$ that is not in $P_a$ differs from a point of $P_a$ by a period.
@@ -59,6 +68,9 @@ Two points $z, w \in \mathbb{C}$ are congruent modulo $\Lambda$, written $z \equ
 
 ::: definition def:ell-torus (Complex torus)
 The **complex torus** of the lattice $\Lambda$ is the set $\mathbb{C} / \Lambda$ of congruence classes $[z] = z + \Lambda$. We give it the metric $d([z], [w]) = \min_{\omega \in \Lambda} |z - w - \omega|$.
+:::
+
+::: lean def:ell-torus
 :::
 
 The minimum exists, since only finitely many $\omega$ come near $z - w$ by @lem:ell-lattice-bound. Each class meets $P_a$ in exactly one point, so the torus is the closed parallelogram $\bar P_a$ with opposite sides identified. The bottom side is glued to the top side by the translation by $\omega_2$, and the left side to the right side by the translation by $\omega_1$. @fig:ell-torus shows the gluing and the surface it gives.

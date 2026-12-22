@@ -16,6 +16,9 @@ A functor $F \colon \mathcal{C} \to \mathcal{D}$ is
 3. a **fully faithful functor** when each of these maps is bijective.
 :::
 
+::: lean def:fnt-full-faithful
+:::
+
 The conditions are on the maps of hom-sets, one pair of objects at a time. A faithful functor can send two different objects to one object, and a full functor can miss objects. So a faithful functor need not be injective on all the morphisms of $\mathcal{C}$.
 
 ::: example ex:fnt-full-faithful (Faithful and full)
@@ -31,6 +34,9 @@ The first part of the example has a name, because many categories come with such
 A **concrete category** is a category $\mathcal{C}$ together with a faithful functor $U \colon \mathcal{C} \to \mathsf{Set}$.
 :::
 
+::: lean def:fnt-concrete
+:::
+
 In a concrete category the morphisms from $X$ to $Y$ are, through $U$, some of the maps from $U(X)$ to $U(Y)$. This makes precise the phrase "sets with structure" of Chapter 1 (@ex:cat-concrete). Every small category is concrete, by the construction of part 2 of @exr:cat-freyd-outline. Freyd proved that the homotopy category of pointed spaces is not concrete [@freyd1970].
 
 ## Matrices and vector spaces
@@ -43,6 +49,9 @@ The rule that sends $n$ to $K^n$ and an $m \times n$ matrix $A$ to the linear ma
 
 ::: proof
 The identity matrix gives the identity map, and $(BA)x = B(Ax)$, so the rule is a functor. A linear map $T \colon K^n \to K^m$ is $x \mapsto Ax$ for exactly one matrix $A$: the matrix whose columns are $T(e_1), \dots, T(e_n)$ (A1, @thm:matrix-of-map, whose proof works over any field $K$). So each map of hom-sets is a bijection.
+:::
+
+::: lean prop:fnt-mat-vect
 :::
 
 The functor is not an isomorphism of categories. A space of dimension $n$ that is not $K^n$, such as the polynomials of degree less than $n$, is not an image of any object. But each space of finite dimension is isomorphic to an image, and Chapter 3 shows that this is enough to make $\mathrm{Mat}_K$ and the spaces of finite dimension equivalent.

@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị Moore"
 source: content/D3-graph-theory/11-strongly-regular/05-srg-moore.md
-source_hash: "d1676b2e"
+source_hash: "c20e8ecf"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Dấu bằng xảy ra tại $v$ đúng khi $v$ và các đỉnh kề của nó c
 
 ::: definition def:srg-moore-graph (Đồ thị Moore)
 Một đồ thị có đường kính 2 và chu vi vòng 5 là một **đồ thị Moore**.
+:::
+
+::: lean def:srg-moore-graph
 :::
 
 ::: theorem thm:srg-moore-srg (Đồ thị Moore là chính quy mạnh)

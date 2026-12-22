@@ -1,7 +1,7 @@
 ---
 title: Đỉnh cắt và khối
 source: content/D3-graph-theory/01-graph-connectivity/02-kcon-blocks.md
-source_hash: "2c7c0224"
+source_hash: "9d544b8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Các đỉnh mà bỏ đi thì đồ thị mất liên thông cắt đồ thị 
 Một đỉnh $v$ của một đồ thị $G$ là một **đỉnh cắt** khi $G - v$ có nhiều thành phần liên thông hơn $G$.
 :::
 
+::: lean def:kcon-cut-vertex
+:::
+
 Đỉnh cắt là dạng đỉnh của một [[bridge|cầu]] (@def:bridge). Nếu $uv$ là một cầu và $\deg u \ge 2$, thì $u$ là một đỉnh cắt, nhưng hai tam giác chung một đỉnh thì có một đỉnh cắt mà không có cầu.
 
 ::: definition def:kcon-block (Khối)
 Một **khối** của một đồ thị $G$ là một đồ thị con liên thông tối đại $B$ của $G$ mà bản thân nó không có đỉnh cắt. Tối đại nghĩa là không có đồ thị con liên thông nào lớn hơn của $G$ không có đỉnh cắt chứa $B$.
+:::
+
+::: lean def:kcon-block
 :::
 
 Một khối có ít nhất ba đỉnh là 2-liên thông, một khối có hai đỉnh là một cầu, và một khối có một đỉnh là một đỉnh cô lập. @fig:kcon-blocks cho thấy một đồ thị có năm khối.
@@ -46,6 +52,9 @@ Với chiều ngược lại, cho $v$ là một đỉnh cắt, và cho $x$ và $
 
 ::: definition def:kcon-block-graph (Cây khối - đỉnh cắt)
 **Cây khối - đỉnh cắt** của một đồ thị $G$ là đồ thị hai phía trên các khối và các đỉnh cắt của $G$, có một cạnh giữa một khối $B$ và một đỉnh cắt $c$ khi $c \in B$.
+:::
+
+::: lean def:kcon-block-graph
 :::
 
 ::: theorem thm:kcon-block-tree (Các khối tạo thành một cây)

@@ -1,7 +1,7 @@
 ---
 title: Tô màu cạnh và đồ thị đường
 source: content/D3-graph-theory/06-edge-coloring/01-ecol-line-graphs.md
-source_hash: "8540637a"
+source_hash: "a01a3858"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một cách tô màu cạnh của $G$ là một cách tô màu đỉnh của m�
 
 ::: definition def:ecol-line-graph (Đồ thị đường)
 Cho $G$ là một đồ thị có ít nhất một cạnh. **Đồ thị đường** $L(G)$ là đồ thị có các đỉnh là các cạnh của $G$, trong đó hai đỉnh kề nhau khi hai cạnh tương ứng có chung một đầu.
+:::
+
+::: lean def:ecol-line-graph
 :::
 
 @fig:ecol-line-graph cho đồ thị con bò và đồ thị đường của nó. Đồ thị con bò có một tam giác, và đồ thị đường của nó cũng có một tam giác. Mỗi đỉnh $v$ của $G$ cho một clique trong $L(G)$, tạo bởi $d(v)$ cạnh tại $v$. Một cạnh $uv$ của $G$ có $d(u) + d(v) - 2$ đỉnh kề trong $L(G)$, vì mỗi cạnh khác tại $u$ hoặc tại $v$ có chung một đầu với nó, và không cạnh nào có chung cả hai đầu với nó.
@@ -30,6 +33,9 @@ Cho $G$ là một đồ thị có ít nhất một cạnh. Một hàm trên tậ
 Cả hai điều kiện đều nói rằng hai cạnh có chung một đầu nhận hai màu khác nhau.
 :::
 
+::: lean thm:ecol-line-chromatic
+:::
+
 Vậy các kết quả của D1 và Chương 5 về tô màu đỉnh áp dụng được cho các đồ thị đường. Kết quả đầu tiên là cận tham lam.
 
 ::: proposition prop:ecol-greedy-bound (Cận tham lam cho cạnh)
@@ -38,6 +44,9 @@ Mọi đồ thị $G$ có ít nhất một cạnh đều có $\Delta(G) \le \chi
 
 ::: proof
 $\Delta(G)$ cạnh tại một đỉnh có bậc lớn nhất tạo thành một clique trong $L(G)$, nên chúng cần các màu khác nhau. Với cận trên, mỗi đỉnh $uv$ của $L(G)$ có bậc $d(u) + d(v) - 2 \le 2\Delta(G) - 2$. Theo @thm:greedy-bound, tô màu tham lam $L(G)$ dùng nhiều nhất $\Delta(L(G)) + 1 \le 2\Delta(G) - 1$ màu.
+:::
+
+::: lean prop:ecol-greedy-bound
 :::
 
 Cận trên này còn xa sự thật. Một clique của $L(G)$ là một tập cạnh đôi một có chung một đầu. Một tập như vậy nằm tại một đỉnh hoặc tạo thành một tam giác, như bạn chỉ ra trong @exr:ecol-line-k4. Vậy $\omega(L(G)) = \Delta(G)$ khi $\Delta(G) \ge 3$. Khi đó định lý Vizing nói rằng một đồ thị đường $H$ có $\chi(H) \le \omega(H) + 1$. Với đồ thị tổng quát, Chương 5 đã chỉ ra rằng $\chi$ có thể lớn hơn $\omega$ rất nhiều.

@@ -1,7 +1,7 @@
 ---
 title: Phép co cạnh và đồ thị 3-liên thông
 source: content/D3-graph-theory/01-graph-connectivity/04-kcon-three-connected.md
-source_hash: "9d53d7c7"
+source_hash: "ba9ce16e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phân tích tai dựng một đồ thị 2-liên thông từ một chu trình. V
 
 ::: definition def:kcon-contraction (Phép co một cạnh)
 Cho $e = xy$ là một cạnh của một đồ thị $G$. **Phép co cạnh** $e$ cho đồ thị $G/e$. Nó bỏ đi $x$ và $y$, thêm một đỉnh mới $v_e$, và nối $v_e$ với mỗi đỉnh khác kề với $x$ hoặc với $y$ trong $G$.
+:::
+
+::: lean def:kcon-contraction
 :::
 
 Vậy $G/e$ có $n - 1$ đỉnh và $m - 1 - t$ cạnh, trong đó $t$ là số tam giác của $G$ chứa $e$. Một phép co không nối hai thành phần liên thông, nên $G/e$ liên thông khi $G$ liên thông. Một tập $S$ các đỉnh của $G/e$ không chứa $v_e$ cũng là một tập đỉnh của $G$, và $(G - S)/e = G/e - S$.
@@ -64,6 +67,9 @@ Với chiều ngược lại, cho $G_i$ là 3-liên thông và $H = G_{i+1}$, v�
 
 ::: definition def:kcon-wheel (Bánh xe)
 Với $n \ge 3$, **bánh xe** $W_n$ là chu trình $C_n$, gọi là [vành]{.idx}, cùng với một đỉnh nữa, gọi là [tâm]{.idx}, kề với mọi đỉnh của vành. Các cạnh tại tâm là các [nan hoa]{.idx}.
+:::
+
+::: lean def:kcon-wheel
 :::
 
 Bánh xe $W_3$ là $K_4$, và đồ thị ở giữa của @fig:kcon-contraction là $W_4$. Mọi bánh xe đều 3-liên thông: không có tâm thì còn lại một chu trình, và tâm nối mọi đỉnh khác. Phép co một cạnh vành của $W_n$, với $n \ge 4$, cho $W_{n-1}$. Phép co một nan hoa thì không 3-liên thông.

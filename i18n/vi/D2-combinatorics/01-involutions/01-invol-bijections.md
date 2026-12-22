@@ -1,7 +1,7 @@
 ---
 title: Nhìn lại các chứng minh song ánh
 source: content/D2-combinatorics/01-involutions/01-invol-bijections.md
-source_hash: "ee1455cb"
+source_hash: "261c846b"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Một hàm sinh ghi lại cả một dãy số đếm cùng một lúc. Để ch
 ::: definition def:invol-weighted-set (Tập có trọng)
 Một **tập có trọng** là một tập $A$ cùng một hàm $w: A \to \{0, 1, 2, \dots\}$, gọi là [trọng số]{.idx}, sao cho với mỗi $m$ chỉ có hữu hạn $a \in A$ có $w(a) = m$. [Hàm sinh]{.idx} của nó là
 $$ A(x) = \sum_{a \in A} x^{w(a)} = \sum_{m \ge 0} a_m x^m , \qquad a_m = \lvert \{ a \in A : w(a) = m \} \rvert . $$ {#eq:invol-weighted-gf}
+:::
+
+::: lean def:invol-weighted-set
 :::
 
 Điều kiện này làm cho mỗi hệ số $a_m$ hữu hạn, nên $A(x)$ là một [[formal-power-series|chuỗi lũy thừa hình thức]] theo nghĩa của D1. Sau đây là ba tập có trọng mà bạn đã biết.

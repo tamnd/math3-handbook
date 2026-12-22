@@ -25,10 +25,16 @@ with all $j_i \ge 1$, and the right side involves only $t_1, \dots, t_{n-1}$. So
 2. Put $\phi(w) = w/F(w) = 1/(f_1 + f_2 w + f_3 w^2 + \dots)$. This is a formal power series, since $f_1 \ne 0$, and $F(w) = w/\phi(w)$. For a series $G$ with $G(0) = 0$, the equation $F(G) = x$ reads $G/\phi(G) = x$, that is, $G = x \, \phi(G)$. By part 1 it has exactly one solution. Its coefficient $g_1 = \phi_0 = 1/f_1$ is not 0, so $G$ has a series $H$ with $G(H(x)) = x$ in the same way. Composition is associative, as for polynomials. So $F = F(G(H)) = (F \circ G)(H) = H$, and $G(F(x)) = G(H(x)) = x$.
 :::
 
+::: lean thm:lgi-unique-solution
+:::
+
 The first terms are $t_1 = \phi_0$, $t_2 = \phi_0 \phi_1$ and $t_3 = \phi_0 \phi_1^2 + \phi_0^2 \phi_2$. Each product of coefficients is a tree: $\phi_0 \phi_1^2$ is the path with three nodes, whose nodes have 1, 1 and 0 children, and $\phi_0^2 \phi_2$ is the root with two leaves. In @sec:lgi-plane-trees this reading becomes the second proof of Lagrange's formula. If $\phi_0 = 0$, then the only solution is $T = 0$, since a tree needs a leaf.
 
 ::: definition def:lgi-compositional-inverse (Compositional inverse)
 Let $F$ be a formal power series with $F(0) = 0$. A formal power series $G$ with $G(0) = 0$ and $F(G(x)) = x$ is a **compositional inverse** of $F$.
+:::
+
+::: lean def:lgi-compositional-inverse
 :::
 
 By @thm:lgi-unique-solution, a series $F$ with $F(0) = 0$ has a compositional inverse exactly when $f_1 \ne 0$, and the inverse is unique. When $f_1 = 0$, the series $F(G)$ has no term in $x$, so no $G$ works. The proof of part 2 shows that finding the inverse of $F(w) = w/\phi(w)$ and solving $T = x \, \phi(T)$ are the same task. We write $\psi(w) = w/\phi(w)$ from now on, so that $T$ is the compositional inverse of $\psi$.

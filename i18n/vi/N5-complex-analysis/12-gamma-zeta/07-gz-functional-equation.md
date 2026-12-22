@@ -1,7 +1,7 @@
 ---
 title: Phương trình hàm
 source: content/N5-complex-analysis/12-gamma-zeta/07-gz-functional-equation.md
-source_hash: "2a02d451"
+source_hash: "851aeff3"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,11 +15,17 @@ Với $t > 0$, **hàm theta** là
 $$ \theta(t) = \sum_{n = -\infty}^{\infty} e^{-\pi n^2 t} = 1 + 2 \sum_{n = 1}^{\infty} e^{-\pi n^2 t} . $$ {#eq:gz-theta}
 :::
 
+::: lean def:gz-theta
+:::
+
 Chuỗi hội tụ nhanh, và cùng chuỗi đó xác định một hàm chỉnh hình của $t$ trên nửa mặt phẳng $\operatorname{Re} t > 0$. Jacobi viết nó theo biến $\tau = it$, dưới dạng $\sum e^{\pi i n^2 \tau}$ với $\operatorname{Im} \tau > 0$. Khi $t \to \infty$, $\theta(t) \to 1$. Khi $t \to 0^+$ nó tăng, và kết quả tiếp theo cho biết tăng như thế nào.
 
 ::: proposition prop:gz-theta (Phép biến đổi của theta)
 Với mọi $t > 0$,
 $$ \theta\Big( \frac1t \Big) = \sqrt t \, \theta(t) . $$ {#eq:gz-theta-transform}
+:::
+
+::: lean prop:gz-theta
 :::
 
 Chứng minh dùng công thức tổng Poisson của giải tích Fourier, được chứng minh trong N8, và sự kiện rằng hàm Gauss $e^{-\pi x^2}$ là biến đổi Fourier của chính nó. Sự kiện thứ hai là một tích phân chu tuyến, và @exr:gz-theta-proof đưa ra các chi tiết. @fig:gz-theta minh họa đồng nhất thức này.
@@ -53,6 +59,9 @@ Tiếp theo, $1/\Gamma$ là hàm nguyên theo @cor:gz-gamma-no-zeros, nên $\zet
 Với @eq:gz-asymmetric, viết @eq:gz-functional-equation thành $\zeta(1 - s) = \pi^{1/2 - s} \, \Gamma(\frac s2) \, \zeta(s) / \Gamma(\frac{1 - s}{2})$. Công thức phản xạ @eq:gz-reflection tại $z = \frac{1 - s}{2}$ cho $1/\Gamma(\frac{1 - s}{2}) = \Gamma(\frac{1 + s}{2}) \cos(\frac{\pi s}{2}) / \pi$. Sau đó @thm:gz-duplication tại $z = \frac s2$ cho $\Gamma(\frac s2) \Gamma(\frac{s + 1}{2}) = 2^{1 - s} \sqrt\pi \, \Gamma(s)$, và các thừa số kết hợp thành @eq:gz-asymmetric.
 :::
 
+::: lean thm:gz-functional-equation
+:::
+
 ## Các giá trị tại các số nguyên
 
 Tại $s = 0$, $\Lambda(s) \sim -\frac1s$ và $\Gamma(\frac s2) \sim \frac2s$, nên $\zeta(0) = -\frac12$. Tại $s = -2k$ với $k \ge 1$, hàm $1/\Gamma(\frac s2)$ có một không điểm đơn, và $\Lambda(-2k) = \Lambda(1 + 2k)$ hữu hạn và khác không. Vậy $\zeta$ có các không điểm đơn tại $-2, -4, -6$ và tại mọi số nguyên chẵn âm. Đây là các không điểm tầm thường. @fig:gz-zeta-real cho thấy chúng.
@@ -74,6 +83,9 @@ $$ \zeta(-n) = (-1)^n \, \frac{B_{n + 1}}{n + 1} . $$
 
 ::: proof
 Với $n = 0$ cả hai vế bằng $-\frac12$. Với $n \ge 2$ chẵn, cả hai vế bằng $0$, vì $B_{n + 1} = 0$ theo @prop:laur-bernoulli. Với $n = 2k - 1$ lẻ, đặt $s = 2k$ trong @eq:gz-asymmetric. Vì $\cos \pi k = (-1)^k$ và $\Gamma(2k) = (2k - 1)!$, @eq:gz-zeta-even cho $\zeta(1 - 2k) = -\frac{B_{2k}}{2k}$.
+:::
+
+::: lean prop:gz-zeta-bernoulli
 :::
 
 ## Các không điểm khác nằm ở đâu

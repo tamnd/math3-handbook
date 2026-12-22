@@ -1,7 +1,7 @@
 ---
 title: Đa thức sắc độ
 source: content/D3-graph-theory/05-vertex-coloring/06-vcol-chromatic-polynomial.md
-source_hash: "24fc733a"
+source_hash: "9e8a363c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Năm 1912 G. D. Birkhoff đếm các cách tô màu đúng của một bản đ�
 
 ::: definition def:vcol-chromatic-polynomial (Đa thức sắc độ)
 Cho $G$ là một đồ thị và $k \ge 0$ là một số nguyên. Khi đó $P(G, k)$ là số cách tô màu đúng của $G$ bằng các màu lấy từ tập $\{1, \dots, k\}$. Không cần dùng hết $k$ màu.
+:::
+
+::: lean def:vcol-chromatic-polynomial
 :::
 
 Vậy $\chi(G)$ là số $k$ nhỏ nhất với $P(G, k) > 0$. Đồ thị $\overline{K_n}$ không có cạnh nào có $P(\overline{K_n}, k) = k^n$. Với $K_n$ các đỉnh lần lượt nhận các màu khác nhau, nên

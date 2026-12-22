@@ -14,6 +14,9 @@ $$ H(s, 0) = \gamma_0(s) , \qquad H(s, 1) = \gamma_1(s) , \qquad H(0, t) = H(1, 
 for all $s, t \in [0, 1]$. If such a map exists, $\gamma_0$ and $\gamma_1$ are homotopic in $U$. A closed curve is null-homotopic in $U$ if it is homotopic in $U$ to a constant curve.
 :::
 
+::: lean def:cint-homotopy
+:::
+
 For each $t$ the curve $\gamma_t(s) = H(s, t)$ is closed. As $t$ runs from $0$ to $1$, these curves move from $\gamma_0$ to $\gamma_1$ inside $U$. They need only be continuous, so the proof below replaces them by polygons.
 
 Homotopy is an equivalence relation on the closed curves in $U$. The map $H(s, t) = \gamma_0(s)$ gives reflexivity, and $H(s, 1 - t)$ goes back from $\gamma_1$ to $\gamma_0$. For a homotopy $K$ from $\gamma_1$ to $\gamma_2$, run $H(s, 2t)$ for $t \le \frac12$ and $K(s, 2t - 1)$ for $t \ge \frac12$.
@@ -60,6 +63,9 @@ The homotopy theorem finishes @ex:cint-estimate. Two circles $C(0, R_1)$ and $C(
 A region $U$ is a **simply connected region** if every closed curve in $U$ is null-homotopic in $U$.
 :::
 
+::: lean def:cint-simply-connected
+:::
+
 Every star-shaped region is simply connected. If $U$ is star-shaped about $c$ and $\gamma$ is a closed curve in $U$, then $H(s, t) = (1 - t) \gamma(s) + t c$ lies on the segment from $\gamma(s)$ to $c$, so it lies in $U$. This covers discs, half planes, convex regions and the slit plane $\mathbb{C} \setminus (-\infty, 0]$. The image of a simply connected region under a continuous map with a continuous inverse is again simply connected: compose the homotopy with the map.
 
 ::: theorem thm:cint-simply-connected (Cauchy's theorem for simply connected regions)
@@ -84,6 +90,9 @@ Let $U$ be a simply connected region and $f$ holomorphic on $U$ with no zeros. T
 Chapter 4 proves that the derivative of a holomorphic function is holomorphic (@thm:cif-derivative-formula), and that proof does not use this corollary. So $f'/f$ is holomorphic on $U$, and by @thm:cint-simply-connected it has a primitive $G$. Then
 $$ \big( f e^{-G} \big)' = f' e^{-G} - f G' e^{-G} = \big( f' - f \cdot \tfrac{f'}{f} \big) e^{-G} = 0 . $$
 A function with the derivative $0$ on a region is constant (@thm:hol-zero-derivative), so $f e^{-G} = c$ with $c \ne 0$. The exponential function takes every value except $0$ (Chapter 2), so $c = e^b$ for some $b$. Then $g = G + b$ has $e^g = f$. Put $h = e^{g/m}$. Then $h^m = e^{g} = f$.
+:::
+
+::: lean cor:cint-log-simply-connected
 :::
 
 A logarithm $g$ of $f$ is unique up to an added constant $2\pi i k$, since $e^{g_1 - g_2} = 1$ on a region forces $g_1 - g_2$ to be a continuous function with values in $2\pi i \mathbb{Z}$ (@prop:mcon-constant). On $\mathbb{C} \setminus \{0\}$ the function $z$ has no logarithm (@prop:cps-no-global-log), which is one more proof that $\mathbb{C} \setminus \{0\}$ is not simply connected.

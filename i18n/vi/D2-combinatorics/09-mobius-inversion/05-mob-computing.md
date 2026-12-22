@@ -1,7 +1,7 @@
 ---
 title: Tính các hàm Möbius
 source: content/D2-combinatorics/09-mobius-inversion/05-mob-computing.md
-source_hash: "65b0bc76"
+source_hash: "5760feff"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ trong đó tích chạy trên các số nguyên tố chia hết $n$.
 Phân loại các số $k \in [n]$ theo $d = n/\gcd(k, n)$, một ước của $n$. Viết $k = (n/d) j$. Khi đó $\gcd(k, n) = n/d$ khi và chỉ khi $1 \le j \le d$ và $\gcd(j, d) = 1$. Vậy có $\varphi(d)$ số $k$ có giá trị $d$ này, và tổng các $\varphi(d)$ trên $d \mid n$ bằng $n$.
 
 Theo @eq:mob-classical với $f = \varphi$ và $g(n) = n$, $\varphi(n) = \sum_{d \mid n} \mu(n/d) \, d$, chính là công thức thứ nhất sau phép đổi $d \mapsto n/d$. Chỉ các $d$ không có ước chính phương được tính, và $\mu(d)/d$ là tích của các số $-1/p$ trên các số nguyên tố $p \mid d$. Vậy tổng các $\mu(d)/d$ trên các ước không có ước chính phương là khai triển của tích $\prod_{p \mid n} (1 - 1/p)$.
+:::
+
+::: lean prop:mob-totient-sum
 :::
 
 ## Không gian con

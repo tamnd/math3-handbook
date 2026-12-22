@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch phẳng và cách lát hình thoi
 source: content/D2-combinatorics/02-lgv/04-lgv-plane-partitions.md
-source_hash: "74a922b8"
+source_hash: "dae34108"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một phân hoạch của D1 là một dãy số giảm không ngặt. Một ph�
 
 ::: definition def:lgv-plane-partition (Phân hoạch phẳng)
 Cho $a, b, c \ge 1$. Một **phân hoạch phẳng** trong hộp $a \times b \times c$ là một bảng $a \times b$ $\pi = (\pi_{ij})$ gồm các số nguyên với $0 \le \pi_{ij} \le c$, giảm không ngặt dọc theo mỗi hàng và xuống theo mỗi cột: $\pi_{ij} \ge \pi_{i,j+1}$ và $\pi_{ij} \ge \pi_{i+1,j}$. Ta viết $\operatorname{PP}(a, b, c)$ cho số các phân hoạch như vậy.
+:::
+
+::: lean def:lgv-plane-partition
 :::
 
 Mỗi hàng của $\pi$ là một phân hoạch có nhiều nhất $b$ phần, mỗi phần nhiều nhất là $c$, như trong @def:integer-partition, nếu ta bỏ đi các số không. Vậy với $a = 1$, số đếm là số các phân hoạch như vậy, $\operatorname{PP}(1, b, c) = \binom{b + c}{b}$ (@exr:lgv-one-row). Bảng

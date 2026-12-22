@@ -1,7 +1,7 @@
 ---
 title: Phương pháp điểm yên ngựa
 source: content/D2-combinatorics/11-coefficient-asymptotics/05-acf-saddle-point.md
-source_hash: "d458bf33"
+source_hash: "1e977540"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $n! \sim \sqrt{2\pi n} \, (n/e)^n$.
 Với $A(z) = e^z$, $a(r) = b(r) = r$ và $r_n = n$, và @eq:acf-cauchy trở thành
 $$ \frac{1}{n!} = \frac{e^n}{n^n} \cdot \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{n g(\theta)} \, d\theta , \qquad g(\theta) = e^{i\theta} - 1 - i\theta . $$
 Theo công thức Taylor, $g(\theta) = -\theta^2/2 + E(\theta)$ với $\lvert E(\theta) \rvert \le \lvert \theta \rvert^3 / 6$, và phần thực của $g$ là $\cos\theta - 1 \le -2\theta^2/\pi^2$ với $\lvert \theta \rvert \le \pi$. Tách tích phân tại $\lvert \theta \rvert = \delta = n^{-2/5}$. Với $\lvert \theta \rvert \le \delta$, $n \lvert E(\theta) \rvert \le n^{-1/5}/6$, nên hàm dưới dấu tích phân là $e^{-n\theta^2/2} \bigl(1 + O(n^{-1/5})\bigr)$. Tích phân của $e^{-n\theta^2/2}$ trên $\lvert \theta \rvert \le \delta$ khác $\sqrt{2\pi/n}$ ít hơn $2\sqrt{2\pi/n} \, e^{-n^{1/5}/2}$, theo chặn $e^{-x^2/2}$ cho khối lượng của một phân phối chuẩn tắc vượt quá $x$, ở đây với $x = \delta \sqrt n = n^{1/10}$. Với $\delta \le \lvert \theta \rvert \le \pi$, hàm dưới dấu tích phân nhiều nhất là $e^{-2 n^{1/5}/\pi^2}$, tức là $o(1/\sqrt n)$. Vậy tích phân bằng $\sqrt{2\pi/n} \, (1 + o(1))$, và $1/n! \sim e^n / \bigl(n^n \sqrt{2\pi n}\bigr)$.
+:::
+
+::: lean cor:acf-stirling
 :::
 
 N1 chứng minh cùng công thức này bằng tích Wallis (@thm:stirling). Ở đây nó là trường hợp đơn giản nhất của một phương pháp tổng quát. @fig:acf-gaussian cho thấy hàm dưới dấu tích phân và hàm Gauss của nó. Chặn điểm yên ngựa $n! \ge (n/e)^n$ là công thức khi thiếu thừa số $\sqrt{2\pi n}$, và tỉ số $n!/\bigl(\sqrt{2\pi n}(n/e)^n\bigr)$ bằng $1.0168$ khi $n = 5$ và $1.0084$ khi $n = 10$.

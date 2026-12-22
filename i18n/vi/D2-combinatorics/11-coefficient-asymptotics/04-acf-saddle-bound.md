@@ -1,7 +1,7 @@
 ---
 title: Chặn điểm yên ngựa
 source: content/D2-combinatorics/11-coefficient-asymptotics/04-acf-saddle-bound.md
-source_hash: "31f90b3c"
+source_hash: "ccb9333f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ a_n \le \frac{A(r)}{r^n} . $$ {#eq:acf-saddle-bound}
 
 ::: proof
 Mọi số hạng của $A(r)$ đều không âm, nên mỗi số hạng không vượt quá tổng: $a_n r^n \le A(r)$.
+:::
+
+::: lean thm:acf-saddle-bound
 :::
 
 Chặn đúng với mọi $r$, và chặn tốt nhất làm cực tiểu $A(r)/r^n$, hay logarit của nó $\log A(r) - n \log r$. Tại điểm cực tiểu đạo hàm bằng 0, và điều này cho phương trình

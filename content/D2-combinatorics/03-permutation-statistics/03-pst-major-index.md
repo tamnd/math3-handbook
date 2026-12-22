@@ -10,9 +10,15 @@ A descent is a place where the permutation goes down. The number of descents has
 A **descent** of $w \in S_n$ is a place $i \in [n - 1]$ with $w_i > w_{i+1}$. The [descent set]{.idx} $\operatorname{Des}(w)$ is the set of the descents, and $\operatorname{des}(w) = |\operatorname{Des}(w)|$. A place $i \in [n - 1]$ with $w_i < w_{i+1}$ is an [ascent]{.idx}.
 :::
 
+::: lean def:pst-descent
+:::
+
 ::: definition def:pst-major-index (Major index)
 The **major index** of $w$ is the sum of its descents,
 $$ \operatorname{maj}(w) = \sum_{i \in \operatorname{Des}(w)} i . $$
+:::
+
+::: lean def:pst-major-index
 :::
 
 Draw $w$ as a path through the points $(i, w_i)$, as in @fig:pst-major-index. The descents are the falling steps, and the major index adds their places. For $w = 25317846$ the descent set is $\{2, 3, 6\}$, so $\operatorname{des}(w) = 3$ and $\operatorname{maj}(w) = 11$. Here $\operatorname{inv}(w) = 9$, so the two statistics differ on $w$.
@@ -47,6 +53,9 @@ For $n = 3$ and $v = 21$, with $d = 1$, the gaps give $213$ (rise 0), $321$ (ris
 
 ::: definition def:pst-mahonian (Mahonian statistic)
 A permutation statistic is **Mahonian** if it is equidistributed with $\operatorname{inv}$ on $S_n$ for every $n$.
+:::
+
+::: lean def:pst-mahonian
 :::
 
 ::: corollary cor:pst-mahonian (Mahonian numbers)

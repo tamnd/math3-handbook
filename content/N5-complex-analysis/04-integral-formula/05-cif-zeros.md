@@ -12,12 +12,18 @@ Let $f$ be holomorphic near $a$ with $f(a) = 0$. By @thm:cif-analytic, $f(z) = \
 Let $f$ be holomorphic on an open set $U$, let $a \in U$, and suppose that $f$ is not identically $0$ on any disc about $a$. The **order of a zero** of $f$ at $a$ is the least $m \ge 0$ with $f^{(m)}(a) \neq 0$. A zero of order $1$ is a simple zero. We say that $f$ has a zero of order $m$ at $a$ when $m \ge 1$.
 :::
 
+::: lean def:cif-order-of-zero
+:::
+
 ::: proposition prop:cif-factor (Factoring out a zero)
 Let $f$ be holomorphic on $U$ with a zero of order $m$ at $a$. Then $f(z) = (z - a)^m g(z)$ with $g$ holomorphic on $U$ and $g(a) \neq 0$. There is a disc $D(a, r)$ on which $f$ has no zero except $a$.
 :::
 
 ::: proof
 Near $a$, $f(z) = \sum_{n \ge m} a_n (z - a)^n = (z - a)^m \sum_{k \ge 0} a_{m + k} (z - a)^k$ with $a_m \neq 0$. Put $g(z) = f(z)/(z - a)^m$ for $z \neq a$ and $g(a) = a_m$. Then $g$ is holomorphic on $U \setminus \{a\}$, and near $a$ it is the power series $\sum_k a_{m + k} (z - a)^k$, so it is holomorphic at $a$ as well. Since $g$ is continuous with $g(a) \neq 0$, it has no zero on some disc $D(a, r)$, and there $f(z) = 0$ only at $z = a$.
+:::
+
+::: lean prop:cif-factor
 :::
 
 For example, $\sin z$ has a simple zero at $0$, since $\sin' 0 = 1$, and $1 - \cos z = z^2/2 - z^4/24 + \dots$ has a zero of order $2$. The function $z^3 \sin z$ has a zero of order $4$ at $0$, since orders add under products.
@@ -36,6 +42,9 @@ Let $A$ be the set of points $a \in U$ with $f^{(n)}(a) = 0$ for all $n \ge 0$. 
 If $c \in U$ were a limit point of zeros, then $f(c) = 0$ by continuity, and $c$ would be a zero of finite order. By @prop:cif-factor, it has a disc about it with no other zero, a contradiction.
 :::
 
+::: lean prop:cif-zeros-isolated
+:::
+
 So in each compact set $K \subseteq U$ a nonzero holomorphic function on a region has only finitely many zeros: infinitely many would have a limit point in $K$ by @thm:cpt-sequential-equivalence. The set of all zeros is countable, since $U$ is a countable union of compact sets.
 
 ## The identity theorem
@@ -46,6 +55,9 @@ Let $U$ be a region, and let $f$ and $g$ be holomorphic on $U$. If $f = g$ on a 
 
 ::: proof
 The zeros of $f - g$ include $E$, so they have a limit point in $U$. By @prop:cif-zeros-isolated, $f - g$ is identically $0$.
+:::
+
+::: lean thm:cif-identity
 :::
 
 This is the **identity theorem**. A holomorphic function on a region is fixed by its values on a segment, on a small disc, or on a convergent sequence of distinct points with its limit in the region. In particular each function on $\mathbb{R}$ has at most one holomorphic extension to a region that contains $\mathbb{R}$, so $e^z$, $\sin z$ and $\cos z$ of Chapter 2 are the only possible extensions of the real functions.

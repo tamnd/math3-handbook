@@ -1,7 +1,7 @@
 ---
 title: Các ước lượng Cauchy và định lý Liouville
 source: content/N5-complex-analysis/04-integral-formula/03-cif-liouville.md
-source_hash: "f85363da"
+source_hash: "b5df766c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ |f^{(n)}(a)| \le \frac{n! \, M_r}{r^n} , \qquad |a_n| \le \frac{M_r}{r^n} . $
 
 ::: proof
 Trên đường tròn, $|f(\zeta)/(\zeta - a)^{n + 1}| \le M_r / r^{n + 1}$, và đường tròn có độ dài $2\pi r$. Ước lượng theo độ dài @eq:cint-estimate áp dụng cho @eq:cif-coefficients cho $|a_n| \le \frac{1}{2\pi} \cdot 2\pi r \cdot M_r / r^{n + 1} = M_r / r^n$. Nhân với $n!$.
+:::
+
+::: lean thm:cif-estimates
 :::
 
 Các cận này là **các ước lượng Cauchy**. Chúng nói rằng các hệ số Taylor của một hàm bị chặn bởi $M$ trên một đĩa bán kính $r$ giảm ít nhất nhanh bằng $M r^{-n}$. Một hàm thực có thể nhỏ trên một khoảng mà vẫn có đạo hàm khổng lồ: $\varepsilon \sin(x/\varepsilon^2)$ có độ lớn không quá $\varepsilon$, nhưng đạo hàm của nó tại $0$ là $1/\varepsilon$. Với hàm chỉnh hình, điều này không thể xảy ra.
@@ -39,6 +42,9 @@ Một hàm nguyên bị chặn là hằng.
 
 ::: proof
 Cho $|f(z)| \le M$ với mọi $z$. Với mỗi $a$ và mỗi $R > 0$, @eq:cif-estimates với $n = 1$ cho $|f'(a)| \le M/R$. Cho $R \to \infty$: khi đó $f'(a) = 0$. Vậy $f' = 0$ trên $\mathbb{C}$, và $f$ là hằng theo @thm:hol-zero-derivative.
+:::
+
+::: lean thm:cif-liouville
 :::
 
 Đây là **định lý Liouville**. Nó sai với hàm thực: $\sin x$ và $1/(1 + x^2)$ bị chặn trên $\mathbb{R}$ và có đạo hàm mọi cấp. Trong mặt phẳng phức, $|\sin(iy)| = \sinh |y|$ không bị chặn, và $1/(1 + z^2)$ không phải hàm nguyên. Một hàm bị chặn khác hằng trên $\mathbb{R}$ không thể có một mở rộng chỉnh hình lên toàn $\mathbb{C}$.
@@ -67,6 +73,9 @@ $$ |p(z)| \ge |c_n| |z|^n - \big( |c_{n-1}| + \dots + |c_0| \big) |z|^{n-1} = |z
 với $S = |c_{n-1}| + \dots + |c_0|$. Vậy $|p(z)| \ge |c_n| |z|^n / 2$ khi $|z| \ge R = \max(1, 2S/|c_n|)$, và ở đó $|f(z)| \le 2/|c_n|$. Trên đĩa compact $\bar D(0, R)$, hàm liên tục $f$ cũng bị chặn (@thm:mcont-extreme-value). Vậy $f$ là một hàm nguyên bị chặn, và nó là hằng theo @thm:cif-liouville. Khi đó $p$ là hằng, mâu thuẫn với $n \ge 1$ và $c_n \neq 0$.
 
 Để có phân tích nhân tử, cho $z_1$ là một nghiệm. Chia cho $z - z_1$ cho $p(z) = (z - z_1) q(z)$ với $q$ bậc $n - 1$ và cùng hệ số cao nhất. Quy nạp theo $n$ hoàn tất chứng minh.
+:::
+
+::: lean thm:cif-fta
 :::
 
 Chứng minh cho thấy độ lớn của $p$ ở vô cùng và không nói gì về vị trí của các nghiệm. Chương 7 đếm các nghiệm bên trong một đường cong bằng nguyên lý acgumen và tìm chúng bằng định lý Rouché.

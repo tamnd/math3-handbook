@@ -1,0 +1,9 @@
+title: "Mã, khoảng cách và kênh có nhiễu"
+budget: 22
+concepts: [block-code, codeword, hamming-weight, hamming-ball, minimum-distance, code-rate, relative-distance, nearest-codeword-decoding, binary-symmetric-channel, binary-erasure-channel, binary-entropy-function, q-ary-entropy-function]
+figures: [d5-chan-opening, d5-chan-cube, d5-chan-balls, d5-chan-channels, d5-chan-repetition, d5-chan-entropy, d5-chan-ball-volume, d5-chan-shannon]
+sources: [shannon1948, hamming1950, golay1949, macwilliams1977, roth2006, vanlint1999]
+source: content/D5-coding-theory/01-codes-channel/chapter.yaml
+source_hash: "637c1927"
+translator: agent
+reviewed_by: ""

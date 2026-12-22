@@ -1,7 +1,7 @@
 ---
 title: Sin, côsin và các hàm liên quan
 source: content/N5-complex-analysis/02-complex-power-series/05-cps-trigonometric.md
-source_hash: "3a5cac2a"
+source_hash: "dfa23dbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các chuỗi của sin và côsin trong N1 có bán kính vô hạn, nên chúng
 **Sin phức** và **côsin phức** là các hàm trên $\mathbb{C}$ với
 $$ \sin z = \sum_{k=0}^{\infty} \frac{(-1)^k z^{2k+1}}{(2k + 1)!} , \qquad \cos z = \sum_{k=0}^{\infty} \frac{(-1)^k z^{2k}}{(2k)!} . $$ {#eq:cps-sin-cos}
 Sin và côsin hyperbolic phức là $\sinh z = (e^z - e^{-z})/2$ và $\cosh z = (e^z + e^{-z})/2$.
+:::
+
+::: lean def:cps-sin-cos
 :::
 
 Các chuỗi trong @eq:cps-sin-cos là các phần bậc lẻ và bậc chẵn của chuỗi của $e^{iz}$, như trong chứng minh của @prop:cps-euler-formula, nhưng giờ với $z$ phức. Vậy
@@ -48,6 +51,9 @@ Các không điểm của $\sin z$ trong $\mathbb{C}$ là các số $k\pi$, và 
 
 ::: proof
 Theo @eq:cps-sin-modulus, $\sin(x + iy) = 0$ nghĩa là $\sin^2 x + \sinh^2 y = 0$. Cả hai số hạng đều $\ge 0$, nên $\sinh y = 0$ và $\sin x = 0$. Đẳng thức đầu cho $y = 0$, và đẳng thức sau cho $x = k\pi$ theo @prop:elem-periodic. Hàm côsin có $\cos z = \sin(\pi/2 - z)$ theo @eq:cps-addition, nên các không điểm của nó là các số $\pi/2 - k\pi$.
+:::
+
+::: lean prop:cps-trig-zeros
 :::
 
 ## Hàm tang và các hàm hyperbolic

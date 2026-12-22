@@ -1,7 +1,7 @@
 ---
 title: Đẳng cấu và grupoit
 source: content/F6-category-theory/01-categories/04-cat-isomorphisms.md
-source_hash: "b7bcc609"
+source_hash: "c24b22d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mỗi cuốn sách trước có khái niệm “giống nhau” riêng của nó
 
 ::: definition def:cat-isomorphism (Đẳng cấu)
 Cho $\mathcal{C}$ là một phạm trù. Một cấu xạ $f \colon X \to Y$ là một *đẳng cấu* khi có một cấu xạ $g \colon Y \to X$ với $g \circ f = 1_X$ và $f \circ g = 1_Y$. Một $g$ như vậy là một *nghịch đảo* của $f$. Hai vật $X$ và $Y$ có một đẳng cấu $X \to Y$ được gọi là hai vật **đẳng cấu trong một phạm trù**, và ta viết $X \cong Y$.
+:::
+
+::: lean def:cat-isomorphism
 :::
 
 Hai đẳng thức nói rằng một cặp tam giác giao hoán, một tam giác tại $X$ và một tam giác tại $Y$. Cả hai đều cần thiết. Trong $\mathsf{Set}$, phép nhúng $f \colon \{0\} \to \{0, 1\}$ và ánh xạ hằng $g \colon \{0, 1\} \to \{0\}$ thỏa mãn $g \circ f = 1_{\{0\}}$, nhưng $f \circ g$ không phải là ánh xạ đồng nhất.
@@ -25,6 +28,9 @@ Cho $g$ và $g'$ là các nghịch đảo của $f$. Khi đó
 $$ g = g \circ 1_Y = g \circ (f \circ g') = (g \circ f) \circ g' = 1_X \circ g' = g' . $$
 :::
 
+::: lean prop:cat-inverse-unique
+:::
+
 Chứng minh chỉ dùng các tiên đề, nên nó đúng trong mọi phạm trù. Chứng minh trong A3 rằng mỗi phần tử của một nhóm có duy nhất một nghịch đảo chính là trường hợp của $\mathsf{B}G$. Cùng kiểu tính toán đó cho các quy tắc về cấu xạ hợp thành.
 
 ::: proposition prop:cat-iso-compose (Hợp thành của các đẳng cấu)
@@ -35,6 +41,9 @@ Cho $f \colon X \to Y$ và $g \colon Y \to Z$ là các đẳng cấu. Khi đó $
 Cấu xạ đồng nhất là nghịch đảo của chính nó, vì $1_X \circ 1_X = 1_X$. Các đẳng thức cho $f^{-1}$ là các đẳng thức cho $f$ đọc theo chiều ngược lại. Với cấu xạ hợp thành,
 $$ (f^{-1} \circ g^{-1}) \circ (g \circ f) = f^{-1} \circ (g^{-1} \circ g) \circ f = f^{-1} \circ f = 1_X , $$
 và tương tự $(g \circ f) \circ (f^{-1} \circ g^{-1}) = 1_Z$.
+:::
+
+::: lean prop:cat-iso-compose
 :::
 
 ## Đẳng cấu trong các phạm trù của các cuốn sách trước
@@ -63,12 +72,18 @@ Trong phạm trù của một tiền thứ tự, $x \cong y$ khi và chỉ khi $
 Nếu $x \le y$ và $y \le x$ thì các hợp thành của hai mũi tên là các mũi tên $x \to x$ và $y \to y$. Trong một phạm trù mỏng, đó là các cấu xạ đồng nhất, nên hai mũi tên là nghịch đảo của nhau. Ngược lại, một đẳng cấu $x \to y$ và nghịch đảo của nó cho $x \le y$ và $y \le x$. Trong một thứ tự bộ phận, hai quan hệ này cho $x = y$ theo tính phản đối xứng, và mũi tên duy nhất $x \to x$ là $1_x$.
 :::
 
+::: lean prop:cat-poset-iso
+:::
+
 Vậy trong các ước của $12$, các đẳng cấu duy nhất là $6$ cấu xạ đồng nhất. Phép thử `TestDivisorsOf12` kiểm tra điều này bằng hàm `Inverse` của `fincat`; hàm này tìm trong tập hom theo chiều ngược lại một cấu xạ thỏa mãn cả hai đẳng thức của @def:cat-isomorphism. Trong tiền thứ tự chia hết trên $\mathbb{Z}$, các vật $n$ và $-n$ đẳng cấu với nhau nhưng không bằng nhau.
 
 ## Grupoit
 
 ::: definition def:cat-groupoid (Grupoit)
 Một **grupoit** là một phạm trù trong đó mọi cấu xạ đều là đẳng cấu.
+:::
+
+::: lean def:cat-groupoid
 :::
 
 ::: example ex:cat-groupoids (Các grupoit)

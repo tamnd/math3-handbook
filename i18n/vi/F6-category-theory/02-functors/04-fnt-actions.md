@@ -1,7 +1,7 @@
 ---
 title: Tác động nhóm như các hàm tử
 source: content/F6-category-theory/02-functors/04-fnt-actions.md
-source_hash: "3ebbeb10"
+source_hash: "6ba79b4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $G$ là một nhóm. Một hàm tử $F \colon \mathsf{B}G \to \mathsf{Set}$
 
 ::: proof
 Các luật của một hàm tử là $F(1) = 1_X$ và $F(gh) = F(g) \circ F(h)$. Áp dụng vào $x$, chúng trở thành $1 \cdot x = x$ và $(gh) \cdot x = g \cdot (h \cdot x)$, hai tiên đề của một tác động. Mỗi $F(g)$ là một song ánh, với nghịch đảo $F(g^{-1})$, theo @prop:fnt-preserves-iso.
+:::
+
+::: lean prop:fnt-actions
 :::
 
 @fig:fnt-action vẽ tác động của $S_3$ lên $\{1, 2, 3\}$ theo cách này. Hàm tử gửi vật duy nhất đến tập ba điểm, và gửi mỗi phần tử đến chính nó, xem như một hoán vị.

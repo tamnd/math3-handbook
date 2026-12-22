@@ -13,6 +13,9 @@ For $\operatorname{Re} s > 1$ the **Riemann zeta function** is
 $$ \zeta(s) = \sum_{n = 1}^{\infty} \frac{1}{n^s} . $$ {#eq:gz-zeta}
 :::
 
+::: lean def:gz-zeta
+:::
+
 On each half plane $\sigma \ge \sigma_0 > 1$ the terms are bounded by $n^{-\sigma_0}$, and $\sum n^{-\sigma_0}$ converges. By the M-test (@prop:nsp-m-test) the series converges uniformly there, so $\zeta$ is holomorphic on $\operatorname{Re} s > 1$ by @thm:cif-weierstrass. For real $s = \sigma$ it is the sum of N1, and $\zeta(\sigma) \to \infty$ as $\sigma \to 1^+$, since the [[harmonic-series]] diverges. Chapter 6 computed $\zeta(2) = \frac{\pi^2}{6}$ (@prop:res-basel). The values at the even integers come in @sec:gz-functional-equation.
 
 ## The Euler product
@@ -29,6 +32,9 @@ $$ \prod_{p \le N} \frac{1}{1 - p^{-s}} = \sum_{n \in S_N} \frac{1}{n^s} , $$
 where $S_N$ is the set of the integers $n \ge 1$ with all prime factors at most $N$. Every $n \le N$ lies in $S_N$, so the difference from $\zeta(s)$ is at most $\sum_{n > N} n^{-\sigma}$, which tends to $0$.
 
 For the second claim, $|1 - p^{-s}| \le 1 + p^{-\sigma}$, and $\prod_{p \le N} (1 + p^{-\sigma}) \le \sum_{n \le M} n^{-\sigma} \le \zeta(\sigma)$ for a large $M$, by the same expansion. So each partial product in @eq:gz-euler-product has modulus at least $\frac{1}{\zeta(\sigma)}$, and so has the limit.
+:::
+
+::: lean thm:gz-euler-product
 :::
 
 The formula @eq:gz-euler-product is the **Euler product** of $\zeta$. It is a form of unique factorization, written as an identity of functions. @fig:gz-euler-product shows the partial products at $s = 2$.
@@ -53,6 +59,9 @@ $$ \zeta(s) - \frac{1}{s - 1} = \sum_{n = 1}^{\infty} \int_n^{n + 1} \big( n^{-s
 Each term is entire, by @prop:cif-integral-holomorphic. For $n \le x \le n + 1$,
 $$ |n^{-s} - x^{-s}| = \Big| s \int_n^x u^{-s - 1} \, du \Big| \le \frac{|s|}{n^{\sigma + 1}} . $$
 So on the set $\sigma \ge \sigma_0 > 0$, $|s| \le R$, the $n$-th term is at most $R n^{-\sigma_0 - 1}$. By the M-test the series converges uniformly there, and its sum is holomorphic on $\operatorname{Re} s > 0$. It gives the continuation. The function $\frac{1}{s - 1}$ has a simple pole at $1$ with the residue $1$.
+:::
+
+::: lean thm:gz-zeta-continuation
 :::
 
 A second formula for the continuation uses the alternating series. For $\operatorname{Re} s > 1$,

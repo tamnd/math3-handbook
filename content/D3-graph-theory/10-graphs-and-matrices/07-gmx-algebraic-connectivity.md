@@ -10,6 +10,9 @@ The Laplacian eigenvalue $\mu_1$ is always 0, and $\mu_2 > 0$ exactly when $G$ i
 The **algebraic connectivity** of a graph $G$ is its second smallest Laplacian eigenvalue $\mu_2$. A **Fiedler vector** of $G$ is an eigenvector of $L$ for $\mu_2$.
 :::
 
+::: lean def:gmx-algebraic-connectivity
+:::
+
 By @thm:laplacian-components, the multiplicity of the eigenvalue 0 of $L$ is the number of components of $G$. So $\mu_2 > 0$ if and only if $G$ is connected. The vector $\mathbf{1}$ is an eigenvector for $\mu_1 = 0$, so we may take $\mathbf{1}/\sqrt n$ as the first vector of an orthonormal basis of eigenvectors of $L$. The others span the space of the vectors orthogonal to $\mathbf{1}$. As in @eq:gmx-rayleigh-sum, with the order of the eigenvalues reversed, we get
 $$ \mu_2 = \min \left\{ \frac{\sum_{ij \in E} (x_i - x_j)^2}{\sum_i x_i^2} : \mathbf{x} \ne \mathbf{0}, \ \sum_i x_i = 0 \right\} , $$ {#eq:gmx-fiedler-min}
 and the minimum is reached exactly at the Fiedler vectors. A vector $\mathbf{x}$ orthogonal to $\mathbf{1}$ places the vertices on a line, and the quotient is small when the edges are short compared with the spread of the vertices.

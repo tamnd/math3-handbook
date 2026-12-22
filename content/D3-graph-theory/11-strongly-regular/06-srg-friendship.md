@@ -8,6 +8,9 @@ We now return to the party of the introduction. A graph with at least two vertic
 For $m \ge 1$, the **windmill graph** with $m$ blades consists of $m$ triangles with one common vertex, its centre, and no other common vertices. It has $2m + 1$ vertices.
 :::
 
+::: lean def:srg-windmill
+:::
+
 Every windmill is a friendship graph (@fig:srg-windmill). Two vertices of one blade have the third vertex of the blade as their common neighbour. Two vertices of different blades have the centre. The centre and another vertex $x$ have the other vertex of the blade of $x$.
 
 ::: figure fig:srg-windmill {fig=d3-srg-windmill width=0.8}

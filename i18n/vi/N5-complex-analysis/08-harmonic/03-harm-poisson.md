@@ -1,7 +1,7 @@
 ---
 title: Nhân Poisson
 source: content/N5-complex-analysis/08-harmonic/03-harm-poisson.md
-source_hash: "fed9410d"
+source_hash: "62ab3468"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Thay các tích phân của $c_n$ vào tổng này, và lấy tổng dưới d�
 ::: definition def:harm-poisson-kernel (Nhân Poisson)
 Với $0 \le r < 1$ và $t \in \mathbb{R}$, **nhân Poisson** là
 $$ P_r(t) = \sum_{n \in \mathbb{Z}} r^{|n|} e^{int} = \frac{1 - r^2}{1 - 2r\cos t + r^2} . $$ {#eq:harm-kernel}
+:::
+
+::: lean def:harm-poisson-kernel
 :::
 
 Chuỗi hội tụ tuyệt đối, vì $|r^{|n|} e^{int}| = r^{|n|}$. Với $w = re^{it}$ nó bằng $1 + 2 \operatorname{Re} \sum_{n \ge 1} w^n = \operatorname{Re} \frac{1 + w}{1 - w}$. Nhân tử số và mẫu số với $1 - \bar w$:
@@ -38,6 +41,9 @@ Cho $0 \le r < 1$.
 2. Chuỗi hội tụ đều theo $t$, nên ta có thể lấy tích phân từng số hạng. Chỉ số hạng $n = 0$ có tích phân khác $0$.
 
 3. Với $\delta \le |t| \le \pi$ ta có $1 - 2r\cos t + r^2 = (1 - r)^2 + 2r(1 - \cos t) \ge 2r(1 - \cos \delta)$. Vậy $P_r(t) \le (1 - r^2)/(2r(1 - \cos \delta))$, và đại lượng này tiến tới $0$.
+:::
+
+::: lean prop:harm-kernel-properties
 :::
 
 @fig:harm-poisson-kernel cho thấy nhân. Khi $r \to 1$ nó giữ trung bình $1$ và dồn khối lượng của nó về gần $t = 0$. Khi đó tích phân với $P_r$ chọn ra giá trị tại $t = 0$, và đây là nội dung của mục tiếp theo.
@@ -63,6 +69,9 @@ $$ u(re^{i\theta}) = \sum_{n \in \mathbb{Z}} \frac{1}{2\pi} \int_0^{2\pi} r^{|n|
 Chuỗi của $P_r(\theta - t)$ hội tụ đều theo $t$, và $u$ bị chặn trên đường tròn, nên có thể đổi thứ tự tổng và tích phân.
 :::
 
+::: lean thm:harm-poisson-formula
+:::
+
 Tại $r = 0$ nhân bằng $1$, và công thức chính là tính chất giá trị trung bình. Với $r > 0$ công thức đặt trọng số lớn hơn cho các giá trị gần $e^{i\theta}$ và nhỏ hơn cho các giá trị ở xa.
 
 Vế phải của @eq:harm-poisson có nghĩa với mọi hàm liên tục trên đường tròn. Ta viết một hàm liên tục trên đường tròn đơn vị dưới dạng một hàm liên tục $g$ trên $\mathbb{R}$ với chu kỳ $2\pi$, sao cho $g(t)$ là giá trị tại $e^{it}$.
@@ -70,6 +79,9 @@ Vế phải của @eq:harm-poisson có nghĩa với mọi hàm liên tục trên
 ::: definition def:harm-poisson-integral (Tích phân Poisson)
 Cho $g$ liên tục trên $\mathbb{R}$ với chu kỳ $2\pi$. **Tích phân Poisson** của nó là hàm trên $\mathbb{D}$
 $$ P[g](re^{i\theta}) = \frac{1}{2\pi} \int_0^{2\pi} P_r(\theta - t) \, g(t) \, dt . $$
+:::
+
+::: lean def:harm-poisson-integral
 :::
 
 Vậy @thm:harm-poisson-formula nói rằng $u = P[g]$ với $g(t) = u(e^{it})$. Theo @eq:harm-kernel-complex tích phân Poisson là một phần thực:

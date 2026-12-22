@@ -12,10 +12,16 @@ $$ z = |z| (\cos\theta + i \sin\theta) $$ {#eq:hol-polar}
 is an **argument of a complex number** $z$. We write $\arg z$ for the set of all arguments of $z$. The form @eq:hol-polar is the polar form of $z$.
 :::
 
+::: lean def:hol-argument
+:::
+
 By @prop:elem-circle the point $z/|z|$ of the unit circle is $\cos\theta + i \sin\theta$ for exactly one $\theta \in [0, 2\pi)$. Since the sine and the cosine have the period $2\pi$ and no smaller one, the set $\arg z$ is $\theta + 2\pi\mathbb{Z}$. So the argument is a set of angles, not one angle. The number $0$ has no argument. In the [[polar-coordinates]] of N2, $|z|$ is the radius $r$ and each argument is an angle $\theta$ with $z = (r\cos\theta, r\sin\theta)$.
 
 ::: definition def:hol-principal-arg (Principal argument)
 The **principal argument** $\operatorname{Arg} z$ of $z \neq 0$ is the argument of $z$ in the interval $(-\pi, \pi]$.
+:::
+
+::: lean def:hol-principal-arg
 :::
 
 For example $\operatorname{Arg} i = \pi/2$, $\operatorname{Arg}(-1) = \pi$ and $\operatorname{Arg}(1 - i) = -\pi/4$, and $\arg(1 - i) = -\pi/4 + 2\pi\mathbb{Z}$.
@@ -30,6 +36,9 @@ So $\theta + \varphi$ is an argument of $zw$, and $\arg(zw) = \arg z + \arg w$ a
 
 ::: proof
 Multiply out with @eq:hol-product. The real part of $(\cos\theta + i\sin\theta)(\cos\varphi + i\sin\varphi)$ is $\cos\theta\cos\varphi - \sin\theta\sin\varphi = \cos(\theta + \varphi)$, and the imaginary part is $\sin\theta\cos\varphi + \cos\theta\sin\varphi = \sin(\theta + \varphi)$, by the addition formulas (@prop:elem-addition).
+:::
+
+::: lean prop:hol-polar-product
 :::
 
 Multiplication by a fixed $w \neq 0$ is a map of the plane. By @prop:hol-polar-product it turns each point about $0$ by an argument of $w$ and scales its distance from $0$ by $|w|$. @fig:hol-multiplication shows the map for $w = 1 + i$. In the language of A1, multiplication by $w = c + di$ is the linear map of $\mathbb{R}^2$ with the matrix
@@ -55,6 +64,9 @@ $$ z_k = |w|^{1/n} \Big( \cos\frac{\varphi + 2\pi k}{n} + i \sin\frac{\varphi + 
 Each $z_k$ solves the equation by @eq:hol-de-moivre. The arguments $(\varphi + 2\pi k)/n$ for $k = 0, \dots, n - 1$ differ by less than $2\pi$, so the $z_k$ are distinct. Conversely, let $z^n = w$ and write $z = |z|(\cos\theta + i\sin\theta)$. Then $|z|^n = |w|$, and $n\theta$ is an argument of $w$, so $n\theta = \varphi + 2\pi m$ for an integer $m$. Write $m = qn + k$ with $0 \le k < n$. Then $\theta$ and $(\varphi + 2\pi k)/n$ differ by $2\pi q$, and $z = z_k$.
 :::
 
+::: lean prop:hol-roots
+:::
+
 The roots lie on the circle of radius $|w|^{1/n}$ about $0$, at the corners of a regular polygon with $n$ sides. @fig:hol-roots shows the fifth roots of $1 + i$. For $w = 1$ the roots $e_k = \cos(2\pi k/n) + i\sin(2\pi k/n)$ are the $n$-th roots of unity, and the roots of any $w$ are $z_0 e_k$.
 
 ::: figure fig:hol-roots {fig=n5-hol-roots width=0.4}
@@ -77,6 +89,9 @@ The function $\operatorname{Arg}$ is continuous on $\mathbb{C} \setminus (-\inft
 On the right half plane $\operatorname{Re} z > 0$ we have $\operatorname{Arg} z = \arctan(\operatorname{Im} z / \operatorname{Re} z)$, a continuous function. On the upper half plane $\operatorname{Im} z > 0$ we have $\operatorname{Arg} z = \arccos(\operatorname{Re} z / |z|)$, since this number lies in $(0, \pi)$ and has the right cosine and a positive sine. On the lower half plane $\operatorname{Arg} z = -\arccos(\operatorname{Re} z / |z|)$. These three open sets cover $\mathbb{C} \setminus (-\infty, 0]$, so $\operatorname{Arg}$ is continuous there. At $x < 0$, the points $x + i/n$ have $\operatorname{Arg} \to \pi$ and the points $x - i/n$ have $\operatorname{Arg} \to -\pi$.
 
 Suppose that $\theta$ is continuous on $\mathbb{C} \setminus \{0\}$ with $\theta(z) \in \arg z$. The function $g(t) = (\theta(\cos t + i \sin t) - t)/2\pi$ on $[0, 2\pi]$ is continuous and takes integer values, so it is constant by the intermediate value theorem. But $\cos t + i\sin t$ is the same point for $t = 0$ and $t = 2\pi$, so $g(2\pi) = g(0) - 1$, which is a contradiction.
+:::
+
+::: lean prop:hol-arg-continuous
 :::
 
 The second part of the proof is the winding number of N2 in a new form: an angle that follows a point once around $0$ grows by $2\pi$ (@def:winding-number). Chapter 2 meets the same obstacle for the logarithm, and Chapter 3 turns it into an integral.

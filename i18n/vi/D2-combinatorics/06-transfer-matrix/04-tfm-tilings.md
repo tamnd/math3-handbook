@@ -1,7 +1,7 @@
 ---
 title: Lát domino
 source: content/D2-combinatorics/06-transfer-matrix/04-tfm-tilings.md
-source_hash: "b6a34fcf"
+source_hash: "2f570566"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phần mở đầu chương đã hỏi về các phép lát một dải bằng c
 
 ::: definition def:tfm-domino-tiling (Phép lát domino)
 Một quân domino là một hình chữ nhật gồm $1 \times 2$ hoặc $2 \times 1$ ô vuông đơn vị. Một **phép lát domino** của một bảng gồm $m$ hàng và $n$ cột ô vuông đơn vị là một tập các quân domino phủ mỗi ô của bảng đúng một lần. Mỗi quân domino nằm trên hai ô của bảng có chung một cạnh.
+:::
+
+::: lean def:tfm-domino-tiling
 :::
 
 Một phép lát là một [[perfect-matching|cặp ghép hoàn hảo]] của đồ thị lưới có các đỉnh là các ô, như trong các bài tập của D1 về cặp ghép. Một bảng có $mn$ lẻ không có phép lát nào, vì mỗi quân domino phủ hai ô.
@@ -26,6 +29,9 @@ Số phép lát domino của một dải $2 \times n$ là số Fibonacci $F_{n+1
 
 ::: proof
 Từ trạng thái 0, một cột là một quân domino dựng đứng, quay về trạng thái 0, hoặc hai quân domino nằm ngang, đến trạng thái 3. Từ trạng thái 3 cột đã đầy, và trạng thái tiếp theo là 0. Các trạng thái 1 và 2 không thể đạt tới từ 0. Vậy ma trận chuyển trên các trạng thái 0 và 3 là ma trận Fibonacci của @sec:tfm-walks, và phần tử $(0, 0)$ của lũy thừa bậc $n$ của nó là $F_{n+1}$, theo nghịch đảo ta đã tìm ở đó.
+:::
+
+::: lean prop:tfm-domino-2n
 :::
 
 Đây là số đếm $d_n$ của @exr:rec-domino-strip, giờ được tìm ra dưới dạng các hành trình.
