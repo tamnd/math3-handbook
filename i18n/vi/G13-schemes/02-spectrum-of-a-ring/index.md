@@ -1,7 +1,7 @@
 ---
 title: "Phổ của một vành"
 source: content/G13-schemes/02-spectrum-of-a-ring/index.md
-source_hash: "2c013c96"
+source_hash: "819ec849"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,4 +29,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần Chương 1 của cuốn sách này. Từ A7 bạn cần các Chương 1 và 2: phổ cùng với tôpô của nó, và [[ring-localization|địa phương hóa]]. Từ A6 bạn cần [[tensor-product-algebras|tích tensor]] của các đại số, và từ F6 bạn cần [[equivalence-of-categories|tương đương phạm trù]]. Trong @sec:g13-recall có danh sách các sự kiện này cùng với nhãn của chúng. Mục 2.7 dùng việc một đại số hữu hạn chiều trên một trường là một tích của các [[local-ring|vành địa phương]].
+Bạn cần Chương 1 của cuốn sách này. Từ A7 bạn cần các Chương 1 và 2: phổ cùng với tôpô của nó, và [[ring-localization|địa phương hóa]]. Từ A6 bạn cần [[tensor-product-algebras|tích tensor]] của các đại số, và từ F6 bạn cần [[equivalence-of-categories|tương đương phạm trù]]. Trong @sec:g13-recall có danh sách các sự kiện này cùng với nhãn của chúng. @sec:aff-fibres dùng việc một đại số hữu hạn chiều trên một trường là một tích của các [[local-ring|vành địa phương]].

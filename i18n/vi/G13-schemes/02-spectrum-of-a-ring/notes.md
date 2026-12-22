@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G13-schemes/02-spectrum-of-a-ring/notes.md
-source_hash: "56a84501"
+source_hash: "aa3042d2"
 translator: agent
 reviewed_by: ""
 ---

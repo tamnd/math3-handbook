@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G13-schemes/02-spectrum-of-a-ring/solutions.md
-source_hash: "f054a5b5"
+source_hash: "4a87b1d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -157,7 +157,7 @@ Theo @exr:aff-product phổ là hợp rời của hai mảnh. Mảnh thứ nhấ
 1. Trong một không gian Hausdorff mỗi điểm là đóng, và các điểm đóng của $\operatorname{Spec} A$ là các iđêan tối đại. Vậy mỗi iđêan nguyên tố là tối đại. Ngược lại, cho mỗi iđêan nguyên tố là tối đại. Căn lũy linh $\mathfrak{n}$ nằm trong mọi iđêan nguyên tố, nên $\operatorname{Spec} A/\mathfrak{n} \to \operatorname{Spec} A$ là một phép đồng phôi (@prop:prsp-functorial), và ta có thể giả sử $A$ là rút gọn. Cho $\mathfrak{p} \ne \mathfrak{q}$ là các iđêan nguyên tố. Vì $\mathfrak{p}$ là tối đại, nó không nằm trong $\mathfrak{q}$, và có $f \in \mathfrak{p}$ với $f \notin \mathfrak{q}$. Theo @exr:prsp-reduced-dim-zero tập mở $D(f)$ cũng là đóng. Vậy $D(f)$ và phần bù của nó là hai tập mở rời nhau, lần lượt chứa $\mathfrak{q}$ và $\mathfrak{p}$.
 2. Cho $\mathfrak{p}$ là một iđêan nguyên tố. Các iđêan nguyên tố của $A_{\mathfrak{p}}$ là các iđêan nguyên tố của $A$ nằm trong $\mathfrak{p}$, nên $\mathfrak{p}A_{\mathfrak{p}}$ là iđêan nguyên tố duy nhất. Theo @thm:prsp-nilradical mọi phần tử của nó đều lũy linh. Nhưng một địa phương hóa của một vành rút gọn là rút gọn. Thật vậy, nếu $(a/s)^n = 0$ thì $ta^n = 0$ với một $t \notin \mathfrak{p}$ nào đó, nên $(ta)^n = 0$, $ta = 0$ và $a/s = 0$. Vậy $\mathfrak{p}A_{\mathfrak{p}} = 0$, và $A_{\mathfrak{p}}$ là một trường.
 
-   Vành $A$ không nhất thiết là một tích của các trường. Lấy vành $A$ gồm các dãy trong $\mathbb{F}_2$ là hằng kể từ một vị trí nào đó. Nó là rút gọn. Mọi phần tử thỏa mãn $a^2 = a$, nên mỗi thương $A/\mathfrak{p}$ là một miền nguyên với $a(a - 1) = 0$ với mọi $a$. Đó là $\mathbb{F}_2$, và mọi iđêan nguyên tố là tối đại. Nếu $A$ là một tích của các trường thì tích đó là vô hạn, vì một tích hữu hạn của các trường có hữu hạn phần tử lũy đẳng. Một tích vô hạn của các trường là không đếm được, nhưng $A$ là đếm được.
+   Vành $A$ không nhất thiết là một tích của các trường. Lấy vành $A$ gồm các dãy trong $\mathbb{F}_2$ là hằng kể từ một vị trí nào đó. Nó là rút gọn. Mọi phần tử thỏa mãn $a^2 = a$, nên mỗi thương $A/\mathfrak{p}$ là một miền nguyên với $a(a - 1) = 0$ với mọi $a$. Đó là $\mathbb{F}_2$, và mọi iđêan nguyên tố là tối đại. Nếu $A$ là một tích của các trường thì tích đó là vô hạn, vì một tích hữu hạn của các trường có hữu hạn phần tử lũy đẳng, còn $A$ có vô hạn. Một tích vô hạn của các trường là không đếm được, nhưng $A$ là đếm được.
 :::
 
 ::: solution exr:aff-finite-space
