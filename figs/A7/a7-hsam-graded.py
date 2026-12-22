@@ -29,4 +29,4 @@ def graded(c):
             c.point((a * S, b * S), color=COL if n == 2 else "ink")
         c.label((n * S, 0), "S_%d" % n, pos="below", size="footnotesize", gap=5)
     for (a, b), name in (((2, 0), "x^2"), ((1, 1), "xy"), ((0, 2), "y^2")):
-        c.label((a * S, b * S), name, pos="above right" if (a, b) != (0, 2) else "right", size="footnotesize", gap=2)
+        c.label((a * S, b * S), name, pos="above right", size="footnotesize", gap=2)

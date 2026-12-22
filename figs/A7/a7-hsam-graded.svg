@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.07pt" height="164.43pt" viewBox="0 0 152.07 164.43">
 <!-- figure a7-hsam-graded from figs/A7/a7-hsam-graded.py, function graded; fig:hsam-graded -->
-<metadata id="m3-figure">{"name": "a7-hsam-graded", "source": "figs/A7/a7-hsam-graded.py", "function": "graded", "labels": ["fig:hsam-graded"], "sha256": "58fbbe63a4d79a083b39c2a4521a6a6147e481114e8611b3757b4b7ad1292dbe", "alt": "A triangular grid of dots with the exponent of x across and the exponent of y up. Five parallel diagonals join the dots of degree 0, 1, 2, 3 and 4, with 1, 2, 3, 4 and 5 dots. The dots of degree 2 are labelled x^2, xy and y^2."}</metadata>
+<metadata id="m3-figure">{"name": "a7-hsam-graded", "source": "figs/A7/a7-hsam-graded.py", "function": "graded", "labels": ["fig:hsam-graded"], "sha256": "1c64bb69a5efd610f1cdaf3a318f609e6493c01196713c21c6b74dff413a4758", "alt": "A triangular grid of dots with the exponent of x across and the exponent of y up. Five parallel diagonals join the dots of degree 0, 1, 2, 3 and 4, with 1, 2, 3, 4 and 5 dots. The dots of degree 2 are labelled x^2, xy and y^2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,21 +96,21 @@
 <use xlink:href="#glyph-1-4" x="115.768" y="160.124"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="66.437" y="141.349"/>
+<use xlink:href="#glyph-0-3" x="64.324" y="143.462"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="70.722" y="138.378"/>
+<use xlink:href="#glyph-1-2" x="68.609" y="140.491"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="39.192" y="112.358"/>
+<use xlink:href="#glyph-0-3" x="37.107" y="114.443"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="43.47" y="112.358"/>
+<use xlink:href="#glyph-0-4" x="41.385" y="114.443"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="13.412" y="94.515"/>
+<use xlink:href="#glyph-0-4" x="9.862" y="87.226"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="17.69" y="91.544"/>
+<use xlink:href="#glyph-1-2" x="14.14" y="84.256"/>
 </g>
 </svg>

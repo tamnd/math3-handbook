@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.54pt" height="166.75pt" viewBox="0 0 181.54 166.75">
 <!-- figure a7-hsam-parameters from figs/A7/a7-hsam-parameters.py, function parameters; fig:hsam-parameters -->
-<metadata id="m3-figure">{"name": "a7-hsam-parameters", "source": "figs/A7/a7-hsam-parameters.py", "function": "parameters", "labels": ["fig:hsam-parameters"], "sha256": "2e61f72b8846b32d24927a1798179a027f5c6a72a455d4cabec3926a2249f457", "alt": "A double cone with a vertical axis. Two rulings are thick: one, marked x = 0, runs from the lower right to the upper left, and the other, marked z = 0, runs from the lower left to the upper right. They cross at the vertex, and a ring around the vertex marks the fat point."}</metadata>
+<metadata id="m3-figure">{"name": "a7-hsam-parameters", "source": "figs/A7/a7-hsam-parameters.py", "function": "parameters", "labels": ["fig:hsam-parameters"], "sha256": "b00114591dab0be16f87c5748655e6a4ea42c517f224679e78c5f588fbde7ba9", "alt": "A double cone with a vertical axis. Two rulings are thick: one, marked x = 0, runs from the lower right to the upper left, and the other, marked z = 0, runs from the lower left to the upper right. They cross at the vertex, and a circle around the vertex marks the fat point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

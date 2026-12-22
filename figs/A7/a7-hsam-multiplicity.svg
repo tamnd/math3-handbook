@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.79pt" height="175.84pt" viewBox="0 0 183.79 175.84">
 <!-- figure a7-hsam-multiplicity from figs/A7/a7-hsam-multiplicity.py, function multiplicity; fig:hsam-multiplicity -->
-<metadata id="m3-figure">{"name": "a7-hsam-multiplicity", "source": "figs/A7/a7-hsam-multiplicity.py", "function": "multiplicity", "labels": ["fig:hsam-multiplicity"], "sha256": "12a64a1ace80aed2a532f55cf3a6f6a5cc38b7115f719f5236ac38b3db9eb734", "alt": "A curve with a loop to the left of the origin that crosses itself there. A straight line of slope 1/2 passes through the crossing point, marked 2, and meets the loop in one more point at the lower left, marked 1."}</metadata>
+<metadata id="m3-figure">{"name": "a7-hsam-multiplicity", "source": "figs/A7/a7-hsam-multiplicity.py", "function": "multiplicity", "labels": ["fig:hsam-multiplicity"], "sha256": "ce359d483702198f077aa368e2e2463d27e2c37d3f81c8ee680da73aab28a829", "alt": "A curve with a loop to the left of the origin that crosses itself there. A straight line of slope 1/2 passes through the crossing point, marked 2, and meets the loop in one more point at the lower left, marked 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -17,7 +17,7 @@
 <path d="M 0.47 -1.47 C 0.38 -1.38 0.38 -1.17 0.47 -1.08 L 4.69 -1.08 C 4.8 -1.17 4.8 -1.38 4.69 -1.47 Z M 0.47 -3.06 C 0.38 -2.97 0.38 -2.77 0.47 -2.67 L 4.69 -2.67 C 4.8 -2.77 4.8 -2.97 4.69 -3.06 Z M 0.47 -3.06 "/>
 </g>
 <g id="glyph-0-4">
-<path d="M 1.16 0.08 C 1.73 0.08 2.25 -0.33 2.64 -0.88 C 2.61 -0.95 2.53 -1 2.47 -1 C 2.16 -0.66 1.83 -0.39 1.41 -0.39 C 1.28 -0.39 1.12 -0.42 1.02 -0.58 C 0.89 -0.72 0.81 -0.89 0.81 -1.36 C 0.81 -2.55 1.38 -3.25 1.98 -3.25 C 2.09 -3.25 2.31 -3.22 2.31 -2.95 C 2.31 -2.91 2.3 -2.84 2.28 -2.8 C 2.25 -2.77 2.23 -2.67 2.23 -2.62 C 2.23 -2.5 2.31 -2.38 2.45 -2.38 C 2.67 -2.38 2.88 -2.53 2.88 -2.73 C 2.88 -3.05 2.84 -3.5 1.97 -3.5 C 1.66 -3.5 1.14 -3.3 0.81 -2.94 C 0.42 -2.52 0.16 -1.91 0.16 -1.19 C 0.16 -0.92 0.22 -0.56 0.39 -0.3 C 0.56 -0.08 0.84 0.08 1.16 0.08 Z M 1.16 0.08 "/>
+<path d="M 2.81 -3.45 C 2.59 -3.47 2.48 -3.5 2.17 -3.5 C 1.31 -3.5 0.16 -2.25 0.16 -1 C 0.16 -0.55 0.27 0.08 0.94 0.08 C 1.36 0.08 1.8 -0.36 2.28 -1.06 L 2.3 -1.05 L 2.19 -0.72 C 2.14 -0.53 2.11 -0.38 2.11 -0.28 C 2.11 -0.12 2.17 0.08 2.44 0.08 C 2.94 0.08 3.25 -0.23 3.45 -0.69 C 3.42 -0.77 3.38 -0.83 3.28 -0.83 C 3.06 -0.53 2.91 -0.39 2.83 -0.39 C 2.81 -0.39 2.73 -0.42 2.73 -0.52 C 2.73 -0.58 2.78 -0.81 2.81 -0.95 L 3.36 -3.44 C 3.31 -3.44 3.27 -3.44 3.2 -3.44 C 3.06 -3.42 2.92 -3.42 2.81 -3.45 Z M 2.41 -1.75 C 2.02 -1.03 1.41 -0.36 1.14 -0.36 C 0.88 -0.36 0.8 -0.67 0.8 -1.12 C 0.8 -1.97 1.45 -3.25 2.19 -3.25 C 2.36 -3.25 2.53 -3.2 2.69 -3.09 C 2.69 -3.09 2.61 -2.25 2.41 -1.75 Z M 2.41 -1.75 "/>
 </g>
 <g id="glyph-0-5">
 <path d="M 1.59 -2.47 L 1.88 -1.69 L 1.12 -0.58 C 1.05 -0.47 0.97 -0.44 0.91 -0.44 C 0.84 -0.44 0.75 -0.45 0.69 -0.48 C 0.62 -0.52 0.55 -0.53 0.47 -0.53 C 0.28 -0.53 0.16 -0.39 0.16 -0.22 C 0.16 -0.02 0.44 0.08 0.62 0.08 C 0.89 0.08 1.08 -0.05 1.44 -0.55 L 1.98 -1.34 L 2.3 -0.36 C 2.41 -0.05 2.48 0.08 2.75 0.08 C 3.03 0.08 3.38 -0.08 3.62 -0.48 C 3.59 -0.56 3.52 -0.62 3.44 -0.64 C 3.23 -0.38 3.12 -0.31 3.03 -0.31 C 2.97 -0.31 2.91 -0.42 2.84 -0.61 L 2.42 -1.89 L 3.02 -2.78 C 3.14 -2.97 3.34 -3 3.39 -3 C 3.45 -3 3.56 -2.97 3.64 -2.92 C 3.69 -2.88 3.81 -2.84 3.89 -2.84 C 4.02 -2.84 4.16 -3 4.16 -3.17 C 4.16 -3.38 3.94 -3.5 3.75 -3.5 C 3.36 -3.5 3.09 -3.36 2.7 -2.8 L 2.3 -2.22 L 2.08 -2.92 C 1.94 -3.34 1.86 -3.5 1.66 -3.5 C 1.47 -3.5 0.89 -3.17 0.61 -2.97 C 0.61 -2.88 0.64 -2.78 0.7 -2.72 C 0.81 -2.77 1.06 -2.89 1.23 -2.89 C 1.34 -2.89 1.42 -2.88 1.45 -2.8 C 1.48 -2.73 1.55 -2.61 1.59 -2.47 Z M 1.59 -2.47 "/>
@@ -58,7 +58,7 @@
 <use xlink:href="#glyph-0-4" x="164.512" y="52.094"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="167.537" y="52.094"/>
+<use xlink:href="#glyph-0-5" x="168.126" y="52.094"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="139.084" y="170.316"/>
