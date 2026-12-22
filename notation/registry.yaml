@@ -476,6 +476,8 @@ symbols:
         meaning: the root system of rank n of sp(2n)
       - scope: N8/12-applications-to-differential-equations
         meaning: the function cos(2 pi t|xi|) of xi, the factor of the position in the wave equation, as C_t
+      - scope: T2/09-cyclotomic-fields
+        meaning: the part of the ideal classes of order p on which \sigma_a is multiplication by a^i, as C_i
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -813,6 +815,8 @@ symbols:
       - scope: T2/02-norm-trace-discriminant
         meaning: the i-th embedding of a number field into C, as sigma_i
       - scope: T2/04-ramification
+        meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
+      - scope: T2/09-cyclotomic-fields
         meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
@@ -1245,6 +1249,8 @@ symbols:
         meaning: the canonical symplectic form -d lambda of a cotangent bundle, or the symplectic form of a phase space
       - scope: N9/03-laplace-equation
         meaning: the factor of relaxation
+      - scope: T2/09-cyclotomic-fields
+        meaning: the root of unity e^{2 pi i/3}, zeta_3
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -1992,6 +1998,8 @@ symbols:
         meaning: the Hilbert-Samuel polynomial of M for the ideal of definition q
       - scope: T2/08-quadratic-fields
         meaning: the character of the quadratic field with discriminant d, as \chi_d; it tells how the primes split
+      - scope: T2/09-cyclotomic-fields
+        meaning: the trivial character of the group of units of F_p, as \chi_0
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -3727,6 +3735,8 @@ symbols:
         meaning: the Jacobian matrix of the polynomials f_1, ..., f_m at a point a, as J(a)
       - scope: N9/08-energy-methods
         meaning: the energy of v with the source f, half of D(v) minus the integral of f v, as J(v)
+      - scope: T2/09-cyclotomic-fields
+        meaning: the Jacobi sum of two characters chi and psi of the group of units of F_p, as J(chi, psi)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -3964,6 +3974,8 @@ symbols:
         scope: D3
       - meaning: the genus of a compact Riemann surface X
         scope: G6
+      - scope: T2/09-cyclotomic-fields
+        meaning: the Gauss sum of a character chi of the group of units of F_p, as g(chi)
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -5025,6 +5037,8 @@ symbols:
         meaning: the rate of an Ornstein-Uhlenbeck process
       - scope: N9/06-wave-equation
         meaning: the Courant number c tau / delta of the leapfrog scheme
+      - scope: T2/09-cyclotomic-fields
+        meaning: the prime element 1 - zeta over p, where zeta is a primitive p-th root of unity
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -10153,6 +10167,9 @@ symbols:
     meaning: the explosion time
     concept: explosion-time
     volume: P4
+    local:
+      - scope: T2/09-cyclotomic-fields
+        meaning: the root of unity zeta_p = e^{2 pi i/p} for the odd prime p of the text
   - latex: '\partial'
     meaning: the point outside S where the minimal chain is after \zeta
     concept: minimal-chain
@@ -10774,6 +10791,11 @@ symbols:
   - latex: 'h^+(.)'
     meaning: the order of the narrow class group of the quadratic field with discriminant d
     concept: narrow-class-group
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 9
+  - latex: '\zeta_{.}'
+    meaning: the root of unity e^{2 pi i/n}, as \zeta_n
+    concept: cyclotomic-integer
     volume: T2
   # T2 Algebraic Number Theory, Chapter 11
   - latex: '|x|_\infty'
