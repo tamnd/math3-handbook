@@ -12,7 +12,7 @@ Hurwitz made the counting precise in 1891 [@hurwitz1891a]. He described a surfac
 
 Chapter 3 puts differential forms on a surface, and uses the Riemann-Hurwitz formula to show that the zeros minus the poles of a meromorphic differential number $2g - 2$. Chapter 8 proves that each compact Riemann surface is the surface of an algebraic function, which completes the existence theorem of Section 2.6. Chapter 10 tiles the Klein quartic by heptagons, and its group of $168$ automorphisms appears again as a quotient of the $(2, 3, 7)$ triangle group.
 
-In Mathlib [@mathlib2026], a covering map is `IsCoveringMap`. The exponential $\mathbb{C} \to \mathbb{C} \setminus \{ 0 \}$ is a covering map by `Complex.isCoveringMap_exp`, and so is $\mathbb{R} \to \mathbb{R} / \mathbb{Z}$ by `AddCircle.isCoveringMap_coe`. Path lifting is `IsCoveringMap.liftPath`, and the action of path classes on a fibre, the monodromy of @def:brc-monodromy, is `IsCoveringMap.monodromy`. Branched coverings, their degree and the Riemann-Hurwitz formula are not yet in Mathlib.
+In Mathlib [@mathlib2026], a covering map is `IsCoveringMap`. The exponential $\mathbb{C} \to \mathbb{C} \setminus \{ 0 \}$ is a covering map by `Complex.isCoveringMap_exp`. Path lifting is `IsCoveringMap.liftPath`, and the action of path classes on a fibre, the monodromy of @def:brc-monodromy, is `IsCoveringMap.monodromy`. Branched coverings, their degree and the Riemann-Hurwitz formula are not yet in Mathlib.
 
 ## Other books
 

@@ -10,9 +10,9 @@ Let $n \ge 1$ and let $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ be $f(z) = z^n$, 
 
 ## The hyperelliptic surface of genus two
 
-Let $X$ be the compact Riemann surface of $y^2 = x^5 - 1$ of Section 1.7. It is the affine curve of Section 1.6 with one more point $\infty_X$, the point $u = v = 0$ of the chart $v^2 = u - u^6$, where $u = 1/x$ and $v = y/x^3$. The function $x$ is a holomorphic map $X \to \mathbb{P}^1$, with $x(\infty_X) = \infty$.
+Let $X$ be the compact Riemann surface of $y^2 = x^5 - 1$ of Section 1.7. It is the affine curve of @prop:rsurf-hyperelliptic-chart with one more point $\infty_X$, the point $u = v = 0$ of the chart $v^2 = u - u^6$ of @eq:rsurf-second-chart, where $u = 1/x$ and $v = y/x^3$. The function $x$ is a holomorphic map $X \to \mathbb{P}^1$, with $x(\infty_X) = \infty$.
 
-Let $\zeta = e^{2 \pi i / 5}$. A value $x_0 \in \mathbb{C}$ with $x_0^5 \ne 1$ has the two preimages $(x_0, \pm y_0)$, where $y_0^2 = x_0^5 - 1$ and $y_0 \ne 0$. Each of the five values $\zeta^k$ has one preimage $(\zeta^k, 0)$, and $\infty$ has the one preimage $\infty_X$. Near $(\zeta^k, 0)$ the function $y$ is a chart, since $\partial (y^2 - x^5 + 1) / \partial x = -5 \zeta^{4k} \ne 0$. In it $x - \zeta^k$ vanishes to order $2$, since $y^2 = (x - \zeta^k) \prod_{j \ne k} (x - \zeta^j)$ and the product is not $0$ at $\zeta^k$. Near $\infty_X$ the function $v$ is a chart, and $u = v^2 + O(v^{12})$ there. So $x = 1/u$ has a pole of order $2$ at $\infty_X$. At each of the six points where the two preimages meet, the map $x$ looks like $z \mapsto z^2$.
+Let $\zeta = e^{2 \pi i / 5}$. A value $x_0 \in \mathbb{C}$ with $x_0^5 \ne 1$ has the two preimages $(x_0, \pm y_0)$, where $y_0^2 = x_0^5 - 1$ and $y_0 \ne 0$. Each of the five values $\zeta^k$ has one preimage $(\zeta^k, 0)$, and $\infty$ has the one preimage $\infty_X$. By @prop:rsurf-hyperelliptic-chart, $x$ has multiplicity $2$ at $(\zeta^k, 0)$. The same proposition for $v^2 = u - u^6$ gives multiplicity $2$ to $u$ at $\infty_X$, so $x = 1/u$ has a pole of order $2$ there. At each of the six points where the two preimages meet, the map $x$ looks like $z \mapsto z^2$.
 
 ## The Weierstrass function
 
@@ -36,7 +36,7 @@ On the left, a fundamental parallelogram with the four points $2z \in \Lambda$ m
 
 ## The Fermat curves
 
-Let $d \ge 2$ and let $C_d \subset \mathbb{P}^2$ be the Fermat curve $x^d + y^d = z^d$, which is smooth by Section 1.7. Let $f \colon C_d \to \mathbb{P}^1$ be $f(x : y : z) = (x : z)$. It is defined at each point of $C_d$, since $x = z = 0$ forces $y^d = 0$. It is holomorphic: where $z \ne 0$ it is the function $x/z$, and where $x \ne 0$ it is $z/x$ in the chart at $\infty$.
+Let $d \ge 2$ and let $C_d \subset \mathbb{P}^2$ be the Fermat curve $x^d + y^d = z^d$, which is smooth by @prop:rsurf-fermat-klein-smooth and connected by @exr:rsurf-fermat. Let $f \colon C_d \to \mathbb{P}^1$ be $f(x : y : z) = (x : z)$. It is defined at each point of $C_d$, since $x = z = 0$ forces $y^d = 0$. It is holomorphic: where $z \ne 0$ it is the function $x/z$, and where $x \ne 0$ it is $z/x$ in the chart at $\infty$.
 
 The fibre over $(a : 1)$ consists of the points $(a : b : 1)$ with $b^d = 1 - a^d$. There are $d$ of them if $a^d \ne 1$, and one, $(a : 0 : 1)$, if $a^d = 1$. The fibre over $(1 : 0)$ consists of the points $(1 : \eta : 0)$ with $\eta^d = -1$, and there are $d$ of them. Near $(a : 0 : 1)$ with $a^d = 1$, the affine coordinate $y$ is a chart, since $\partial (x^d + y^d - 1) / \partial x = d a^{d-1} \ne 0$. From $x^d - 1 = -y^d$ we get $x - a = -y^d / g(x)$, where $g(x) = (x^d - 1)/(x - a)$ has $g(a) = d a^{d - 1} \ne 0$. So $x - a$ vanishes to order $d$ at this point. The map $f$ takes $d$ values once and all others $d$ times.
 

@@ -6,13 +6,13 @@ The four maps of Section 2.1 take almost every value the same number of times. T
 
 ## Multiplicity
 
-In this section $X$ and $Y$ are Riemann surfaces and $f \colon X \to Y$ is a nonconstant holomorphic map. By the local normal form of Section 1.5, each point $p \in X$ has a chart $z$ with $z(p) = 0$, and $f(p)$ has a chart $w$ with $w(f(p)) = 0$, such that $w \circ f = z^k$ near $p$ for some integer $k \ge 1$.
+In this section $X$ and $Y$ are Riemann surfaces and $f \colon X \to Y$ is a nonconstant holomorphic map. By @thm:rsurf-local-normal-form, each point $p \in X$ has a chart $z$ with $z(p) = 0$, and $f(p)$ has a chart $w$ with $w(f(p)) = 0$, such that $w \circ f = z^k$ near $p$ for some integer $k \ge 1$.
 
 ::: definition def:brc-multiplicity (Multiplicity)
 Let $p \in X$, and let $z$ and $w$ be charts at $p$ and $f(p)$ that vanish there. The order $k \ge 1$ of the zero of $w \circ f$ at $p$, written in the chart $z$, is the multiplicity of $f$ at $p$. It is written $e_p$, or $e_p(f)$, and it is also called the **ramification index** of $f$ at $p$.
 :::
 
-The order does not depend on the charts. Another chart at $p$ is $\varphi(z)$ with $\varphi(0) = 0$ and $\varphi'(0) \ne 0$, and another chart at $f(p)$ is $\psi(w)$ with $\psi(0) = 0$ and $\psi'(0) \ne 0$. Neither change alters the order of a zero. Let $f$ be a meromorphic function on $X$, seen as a map to $\mathbb{P}^1$ as in Section 1.5. Then $e_p$ is the order of the zero of $f - f(p)$ at $p$ when $f(p) \ne \infty$, and the order of the pole when $f(p) = \infty$. If $g \colon Y \to Z$ is another nonconstant holomorphic map, the orders of zeros multiply under composition, so
+The order does not depend on the charts. Another chart at $p$ is $\varphi(z)$ with $\varphi(0) = 0$ and $\varphi'(0) \ne 0$, and another chart at $f(p)$ is $\psi(w)$ with $\psi(0) = 0$ and $\psi'(0) \ne 0$. Neither change alters the order of a zero. Let $f$ be a meromorphic function on $X$, seen as a map to $\mathbb{P}^1$ as in @prop:rsurf-meromorphic-maps. Then $e_p$ is the order of the zero of $f - f(p)$ at $p$ when $f(p) \ne \infty$, and the order of the pole when $f(p) = \infty$. If $g \colon Y \to Z$ is another nonconstant holomorphic map, the orders of zeros multiply under composition, so
 $$ e_p(g \circ f) = e_{f(p)}(g) \, e_p(f) . $$ {#eq:brc-multiplicity-chain}
 
 ::: definition def:brc-branch-point (Ramification points and branch points)
@@ -67,7 +67,7 @@ So a compact surface of genus $g \ge 1$ has no meromorphic function with one sim
 
 ## Rational functions
 
-By Chapter 1, the meromorphic functions on $\mathbb{P}^1$ are the rational functions (@thm:laur-rational). We write $f = p/q$ with polynomials $p$ and $q$ without a common root, $q \ne 0$.
+By @prop:rsurf-sphere-functions, the meromorphic functions on $\mathbb{P}^1$ are the rational functions. We write $f = p/q$ with polynomials $p$ and $q$ without a common root, $q \ne 0$.
 
 ::: proposition prop:brc-rational-degree (Degree of a rational function)
 Let $f = p/q$ be a nonconstant rational function in lowest terms. Then $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ has degree $\max(\deg p, \deg q)$.
@@ -79,7 +79,7 @@ $$ f(1/u) = u^{\deg q - \deg p} \, \frac{a_0 + a_1 u + \dots}{b_0 + b_1 u + \dot
 where $a_0$ and $b_0$ are the leading coefficients of $p$ and $q$. So $f$ has a zero of order $\deg q - \deg p$ at $\infty$ if $\deg q > \deg p$, and $f(\infty) \ne 0$ otherwise. The sum is $\deg p + \max(0, \deg q - \deg p) = \max(\deg p, \deg q)$.
 :::
 
-The Möbius maps are the rational functions of degree $1$, so they are the automorphisms of $\mathbb{P}^1$, as in Section 1.5.
+The Möbius maps are the rational functions of degree $1$, so they are the automorphisms of $\mathbb{P}^1$, as in @thm:rsurf-automorphisms.
 
 ::: check chk:brc-degree
 1. Find the ramification points of $f(z) = z^2 + 1/z^2$ on $\mathbb{P}^1$ and their multiplicities, and check that the fibre over $\infty$ gives $\deg f = 4$.

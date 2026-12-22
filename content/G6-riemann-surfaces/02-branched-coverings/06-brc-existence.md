@@ -13,13 +13,6 @@ Let $\rho \colon \pi_1(\mathbb{P}^1 \setminus B, y_0) \to S_n$ be a homomorphism
 :::
 
 ::: proof
-The proof has four steps.
-
-1. Build a covering of $\mathbb{P}^1 \setminus B$ with monodromy $\rho$, by the classification of coverings.
-2. Give it charts from $\mathbb{P}^1$.
-3. Fill each puncture with one point, as in Section 2.5.
-4. Prove uniqueness by the classification again.
-
 *The covering.* The space $Y_0 = \mathbb{P}^1 \setminus B$ is a connected open surface, so it is path-connected, locally path-connected and semilocally simply connected. Let $\pi = \pi_1(Y_0, y_0)$ act on $\{ 1, \dots, n \}$ on the right through $\rho$, and let $H$ be the stabilizer of $1$. The action is transitive, so $H$ has index $n$. By part 1 of @thm:covr-classification there is a path-connected covering $p \colon (X_0, x_0) \to (Y_0, y_0)$ with $p_* \pi_1(X_0, x_0) = H$, and it has $n$ sheets. By @prop:covr-sheets the map $H [\gamma] \mapsto x_0 \cdot [\gamma]$ is a bijection from the right cosets of $H$ to $p^{-1}(y_0)$, and it carries right multiplication to the action on the fibre. The map $H [\gamma] \mapsto 1^{\rho [\gamma]}$ is a bijection from the right cosets to $\{ 1, \dots, n \}$ with the same property. Number $p^{-1}(y_0)$ by the composite, so that the monodromy of $p$ is $\rho$.
 
 *Charts.* Let $V \subset Y_0$ be an evenly covered disc in a chart $w$ of $\mathbb{P}^1$. On each sheet over $V$ use $w \circ p$ as a chart. Two such charts differ by a transition map of $\mathbb{P}^1$, so they form a holomorphic atlas on $X_0$, and $p$ is holomorphic. The space $X_0$ is Hausdorff, since points in different fibres have disjoint preimages of disjoint discs and points in one fibre lie in disjoint sheets. It has a countable base, since it is covered by $n$ sheets over each of countably many discs.

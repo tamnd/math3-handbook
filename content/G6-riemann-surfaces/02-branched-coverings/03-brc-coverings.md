@@ -68,7 +68,7 @@ For $x$ on the surface of $y^2 = x^5 - 1$, the fibre over $y_0 = 0$ is $\{ (0, i
 For the Fermat curve $C_d$, the fibre over $x = 0$ is $\{ (0 : \omega^j : 1) \}$ with $\omega = e^{2 \pi i / d}$. Near $x = \zeta$ with $\zeta^d = 1$, the function $1 - x^d$ has a simple zero. So along $\gamma_k$ round $\zeta^k$ the value $y = (1 - x^d)^{1/d}$ is multiplied by $\omega$. Each $\sigma_k$ is the shift $j \mapsto j + 1$ modulo $d$, a $d$-cycle, and the product of the $d$ shifts is $1$.
 :::
 
-The Go package `monodromy` computes these permutations by following the roots $y$ of $F(x, y) = 0$ along the loops $\gamma_i$, with the continuation of Chapter 1.
+The Go package `monodromy` computes these permutations by following the roots $y$ of $F(x, y) = 0$ along the loops $\gamma_i$, with the continuation of @alg:rsurf-continue.
 
 ::: algorithm alg:brc-monodromy (Monodromy by continuation)
 Input: a polynomial $F(x, y)$ of degree $n$ in $y$, a basepoint $x_0$, and a polygonal loop $\gamma$ at $x_0$ that avoids the branch values.

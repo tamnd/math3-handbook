@@ -12,7 +12,7 @@ be irreducible in $\mathbb{C}[x, y]$, with $n \ge 1$ and $a_0 \ne 0$. Then $F$ i
 $$ A F + B F_y = D(x) $$ {#eq:brc-discriminant}
 for some $A, B \in \mathbb{C}[x, y]$ and a nonzero $D \in \mathbb{C}[x]$, which plays the part of the discriminant. Let $S$ be the set of the zeros of $a_0$ and of the points $x_0$ where $F(x_0, y)$ and $F_y(x_0, y)$ have a common root. By @eq:brc-discriminant, such an $x_0$ is a zero of $D$, so $S$ is finite. For $x_0 \notin S$, the polynomial $F(x_0, y)$ has degree $n$ and $n$ simple roots.
 
-Let $X_0$ be the set of the points $(x, y) \in \mathbb{C}^2$ with $F(x, y) = 0$ and $x \notin S$. Since $F_y \ne 0$ on $X_0$, it is a Riemann surface with the chart $x$ near each point, as in Section 1.6. Near each root $y_j$ of $F(x_0, y)$, the implicit function theorem gives a holomorphic function $y_j(x)$ on a disc $\Delta$ round $x_0$, with $y_j(x_0) = y_j$. For $\Delta$ small, the $n$ values $y_j(x)$ are distinct roots of $F(x, y)$ for each $x \in \Delta$, so they are all its roots. Thus $x^{-1}(\Delta)$ is the disjoint union of the $n$ graphs of the $y_j$, and $x \colon X_0 \to \mathbb{C} \setminus S$ is a covering map with $n$ sheets.
+Let $X_0$ be the set of the points $(x, y) \in \mathbb{C}^2$ with $F(x, y) = 0$ and $x \notin S$. Since $F_y \ne 0$ on $X_0$, it is a Riemann surface with the chart $x$ near each point, as in @thm:rsurf-affine-curve. Near each root $y_j$ of $F(x_0, y)$, the implicit function theorem gives a holomorphic function $y_j(x)$ on a disc $\Delta$ round $x_0$, with $y_j(x_0) = y_j$. For $\Delta$ small, the $n$ values $y_j(x)$ are distinct roots of $F(x, y)$ for each $x \in \Delta$, so they are all its roots. Thus $x^{-1}(\Delta)$ is the disjoint union of the $n$ graphs of the $y_j$, and $x \colon X_0 \to \mathbb{C} \setminus S$ is a covering map with $n$ sheets.
 
 Each pair $(y_j, \Delta)$ is a function element (@def:gz-function-element). A path in $X_0$ lies over a path in $\mathbb{C} \setminus S$, and the elements along it form an analytic continuation along that path (@def:gz-continuation-path). So the lifts of paths of @cor:covr-path-lifting are the continuations of the root $y$, and the monodromy theorem (@thm:gz-monodromy) is the statement that homotopic paths have the same lift.
 
@@ -40,7 +40,7 @@ Let $F$ be as in @eq:brc-algebraic, irreducible. There is a compact Riemann surf
 The surface $X$ of @thm:brc-algebraic-function, with the functions $x$ and $y$, is the **Riemann surface of an algebraic function** $y$ of $x$ defined by $F(x, y) = 0$.
 :::
 
-It is unique up to a biholomorphic map that preserves $x$ and $y$. Over $\mathbb{C} \setminus S$ any such surface is the curve $X_0$, and the points over $S \cup \{ \infty \}$ are the ends of the components over the punctured discs. This keeps the promise of N5, Chapter 12. The surface of $y^2 = x^5 - 1$ is the surface of Section 2.1, with $S$ the five fifth roots of unity and one point over $\infty$.
+It is unique up to a biholomorphic map that preserves $x$ and $y$. This keeps the promise of N5, Chapter 12. The surface of $y^2 = x^5 - 1$ is the surface of Section 2.1, with $S$ the five fifth roots of unity and one point over $\infty$.
 
 ## Puiseux series
 
@@ -65,7 +65,7 @@ A smooth plane curve $C \subset \mathbb{P}^2$ of degree $d \ge 1$ is connected, 
 ::: proof
 Let $F$ be the homogeneous polynomial of $C$. A linear change of coordinates is an automorphism of $\mathbb{P}^2$, and it maps $C$ biholomorphically onto a smooth plane curve of the same degree. So we may take a point $O \notin C$ to be $(0 : 1 : 0)$, and then the coefficient $F(0, 1, 0)$ of $y^d$ is not $0$. The map $\pi(x : y : z) = (x : z)$ is defined on $C$, since $O \notin C$, and it is holomorphic as in Section 2.1.
 
-*Connectedness.* By an exercise of Chapter 1, $F$ is irreducible. Since $F(0, 1, 0) \ne 0$, $z$ does not divide $F$, so $f(x, y) = F(x, y, 1)$ is irreducible, of degree $d$ in $y$ with a constant leading coefficient. By the connectedness step of the proof of @thm:brc-algebraic-function, the points of $C$ over $\mathbb{C} \setminus S$ form a connected set $X_0$. The rest of $C$ is finitely many finite fibres of $\pi$, and $C$ has no isolated points. So $X_0$ is dense, and $C$ is connected.
+*Connectedness.* By @exr:rsurf-irreducible, $F$ is irreducible. Since $F(0, 1, 0) \ne 0$, $z$ does not divide $F$, so $f(x, y) = F(x, y, 1)$ is irreducible, of degree $d$ in $y$ with a constant leading coefficient. By the connectedness step of the proof of @thm:brc-algebraic-function, the points of $C$ over $\mathbb{C} \setminus S$ form a connected set $X_0$. The rest of $C$ is finitely many finite fibres of $\pi$, and $C$ has no isolated points. So $X_0$ is dense, and $C$ is connected.
 
 *Local form.* In the chart $z = 1$, let $p = (x_0, y_0)$ lie on $C$. Where $f_y(p) \ne 0$, $x$ is a chart and $e_p = 1$. Where $f_y(p) = 0$, smoothness gives $f_x(p) \ne 0$, so $y$ is a chart, and $x = x_0 + \varphi(y)$ with $e_p = \operatorname{ord}_{y_0} \varphi$. Differentiating $f(x_0 + \varphi(y), y) = 0$ gives
 $$ f_y = -f_x \, \varphi'(y) \quad \text{on } C \text{ near } p . $$ {#eq:brc-polar}
@@ -74,7 +74,7 @@ So in both cases $f_y$, as a function on $C$, has a zero of order $e_p - 1$ at $
 *Counting.* Since $\pi$ has finitely many branch points, we may change the coordinates $x, z$ so that $(1 : 0)$ is not a branch point. Then $F(1, t, 0)$, a polynomial of degree $d$ in $t$, has $d$ simple roots, so the fibre over $(1 : 0)$ has $d$ points and $\deg \pi = d$. At each of them $F_y \ne 0$, and $z$ is a chart with a simple zero. The function $G = F_y(x, y, z) / z^{d - 1}$ is meromorphic on $C$. It equals $f_y$ where $z \ne 0$, and it has a pole of order $d - 1$ at each of the $d$ points over $(1 : 0)$. So $G$ has $d(d - 1)$ poles. For $d \ge 2$ it is nonconstant, so it has as many zeros by Section 2.2; for $d = 1$ it is a nonzero constant, with no zeros or poles. Since all ramification points lie where $z \ne 0$, they give $\sum_p (e_p - 1) = d(d - 1)$. Now @eq:brc-riemann-hurwitz gives $2g - 2 = -2d + d(d - 1)$. @exr:brc-plane-curve asks for the details.
 :::
 
-For the Fermat curve $C_d$, Section 2.1 found $n = d$ and $d$ ramification points with $e = d$, so $2g - 2 = d(-2) + d(d - 1)$, as the proposition says. The cubic has genus $1$ and the quartic genus $3$, and so has the Klein quartic $x^3 y + y^3 z + z^3 x = 0$ of Section 1.7. Since no plane degree gives genus $2$, the surface of $y^2 = x^5 - 1$ is not a smooth plane curve.
+For the Fermat curve $C_d$, Section 2.1 found $n = d$ and $d$ ramification points with $e = d$, so $2g - 2 = d(-2) + d(d - 1)$, as the proposition says. The cubic has genus $1$ and the quartic genus $3$, and so has the Klein quartic $x^3 y + y^3 z + z^3 x = 0$ of @prop:rsurf-fermat-klein-smooth. Since no plane degree gives genus $2$, the surface of $y^2 = x^5 - 1$ is not a smooth plane curve.
 
 ::: check chk:brc-algebraic-functions
 1. Find $S$ for $F = y^2 - x(x - 1)$, and the points of the surface over $\infty$.
