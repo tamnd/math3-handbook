@@ -2,7 +2,7 @@
 title: Envelopes
 ---
 
-Sometimes a family of solutions is known, and none of them fits the data. For a linear equation we would add them. For a nonlinear equation sums are of no use, but there is another way to combine solutions. The equation @eq:phj-general contains only the value and the slope of $u$ at a point. So a function that has at each point the same value and the same slope as some member of the family is a solution too.
+For a linear equation we add known solutions to build new ones. For a nonlinear equation sums are of no use, but there is another way. The equation @eq:phj-general contains only the value and the slope of $u$ at a point. So a function that has at each point the same value and the same slope as some member of the family is a solution too.
 
 ::: proposition prop:phj-envelope (An envelope of solutions is a solution)
 Let $N \subseteq \mathbb{R}^n$ and $A \subseteq \mathbb{R}^m$ be open, and let $u(x; a)$ be of class $C^1$ on $N \times A$. For each $a \in A$ let $u(\cdot; a)$ solve $F(\nabla u, u, x) = 0$ on $N$. Let $\phi \colon N \to A$ be of class $C^1$ with
@@ -16,11 +16,7 @@ By the chain rule $v_{x_i}(x) = u_{x_i}(x; \phi(x)) + \sum_k u_{a_k}(x; \phi(x))
 
 The function $v$ is an **envelope of solutions**. If $u(\cdot; \cdot)$ is of class $C^2$ and the matrix of the second derivatives in $a$ is invertible at one point where @eq:phj-envelope holds, then the implicit function theorem gives $\phi$ near that point.
 
-::: example ex:phj-planes (Circles from planes)
-The functions $u(x; \theta) = x_1 \cos \theta + x_2 \sin \theta$ solve $|\nabla u| = 1$ in the plane. Their fronts are straight lines. The condition @eq:phj-envelope is $-x_1 \sin \theta + x_2 \cos \theta = 0$, so $(\cos \theta, \sin \theta) = \pm \frac{x}{|x|}$. The two envelopes are $v(x) = \pm |x|$ on the plane without the origin, and their fronts are circles.
-:::
-
-In this example $|x|$ is the maximum of the family over $\theta$. This is typical. Where a smooth family has a maximum or a minimum over the parameter $a$ at a point inside $A$, its derivative in $a$ is $0$. So a minimum over a family of solutions tends to be a solution. The formula of @sec:phj-hopf-lax is such a minimum.
+Where a smooth family has a maximum or a minimum over $a$ at a point inside $A$, its derivative in $a$ is $0$. For example, the plane fronts $x_1 \cos \theta + x_2 \sin \theta$ solve $|\nabla u| = 1$, and so does their maximum $|x|$ over $\theta$ for $x \ne 0$. So a minimum over a family of solutions tends to be a solution. The formula of @sec:phj-hopf-lax is such a minimum.
 
 ## Clairaut's equation
 
@@ -36,15 +32,9 @@ Let $f(a) = -\frac{a^2}{4}$. The lines are $u = ax - \frac{a^2}{4}$, and the con
 The lines $u = ax - \frac{a^2}{4}$ for $a = -3, -\frac52, \dots, 3$, all solutions of $u = xu' - \frac14 u'^2$, and their envelope $u = x^2$. Each line has the same value and the same slope as the envelope at the point $x = \frac a2$.
 :::
 
-At a point of the parabola two solutions meet with the same value and the same slope: the line and the envelope. A solution may also follow the parabola for a while and then leave it along a tangent. This function is of class $C^1$, and it satisfies the equation everywhere. So the initial value problem has infinitely many $C^1$ solutions there. This does not contradict the theory. Solving @eq:phj-clairaut for $u'$ near a solution needs $F_p = x + f'(p) \ne 0$ by the implicit function theorem, and $x + f'(a) = 0$ is exactly the condition for the envelope. In the language of @thm:phj-local, the points of the envelope are characteristic.
+A solution may also follow the parabola for a while and then leave it along a tangent. This function is of class $C^1$, and it satisfies the equation everywhere. So the value at a point of the parabola does not determine a $C^1$ solution. We cannot solve @eq:phj-clairaut for $u'$ there, because $F_p = x + f'(p)$ is $0$ exactly on the envelope.
 
-::: proposition prop:phj-clairaut (All solutions of Clairaut's equation)
-Let $f \in C^2(\mathbb{R})$, and let $u$ be a $C^2$ solution of @eq:phj-clairaut on an interval $I$. Then at each point of $I$ we have $u'' = 0$ or $x + f'(u') = 0$. On each interval where $x + f'(u') \ne 0$, $u$ is one of the lines.
-:::
-
-::: proof
-Differentiate @eq:phj-clairaut: $u' = u' + xu'' + f'(u')u''$, so $(x + f'(u'))u'' = 0$. Where the first factor is not $0$, $u' = a$ is constant on the interval, and the equation gives $u = ax + f(a)$.
-:::
+There are no other $C^2$ solutions than lines and envelopes. The derivative of @eq:phj-clairaut is $(x + f'(u'))u'' = 0$. Where the first factor is not $0$, $u'$ is constant and $u$ is a line.
 
 In more variables the family $u(x; a) = a \cdot x + f(a)$ of planes solves $u = x \cdot \nabla u + f(\nabla u)$, and envelopes of it give curved solutions (@exr:phj-clairaut-plane).
 
