@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.09pt" height="155.05pt" viewBox="0 0 297.09 155.05">
 <!-- figure c1-dls-laplacian-fill from figs/C1/c1-dls-laplacian-fill.py, function fill; fig:dls-laplacian-fill -->
-<metadata id="m3-figure">{"name": "c1-dls-laplacian-fill", "source": "figs/C1/c1-dls-laplacian-fill.py", "function": "fill", "labels": ["fig:dls-laplacian-fill"], "sha256": "b7d3102ada7f323ad0641ca78df05bfcb44ec6ae4c3dde49ba0cc994627c2035", "alt": "Two square pictures of the lower triangle of a 144 by 144 Cholesky factor, as small squares. In (a), the natural order, the dots fill a band of width 12 below the diagonal: 1739 entries, most of them accent dots of fill-in. In (b), the minimum degree order, there are 1026 entries in a scattered pattern that is denser near the bottom right."}</metadata>
+<metadata id="m3-figure">{"name": "c1-dls-laplacian-fill", "source": "figs/C1/c1-dls-laplacian-fill.py", "function": "fill", "labels": ["fig:dls-laplacian-fill"], "sha256": "eb72afb5feaabc39d788c2afe62eebfcff95e374b0cf5f277d0e4f396a6d19bb", "alt": "Two square pictures of the lower triangle of a 144 by 144 Cholesky factor, as small squares. In (a), the natural order, the squares fill a band of width 12 below the diagonal: 1739 entries, most of them accent squares of fill-in. In (b), the minimum degree order, there are 1026 entries in a scattered pattern that is denser near the bottom right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

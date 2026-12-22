@@ -4,8 +4,8 @@ The coefficients of (x - 2)^9 = x^9 - 18 x^8 + ... - 512 are integers, stored ex
 [1.92, 2.08] the program evaluates the polynomial by Horner's method in double precision with the running error bound
 of the chapter, and compares with (x - 2)^9, which is exact to a few u because x - 2 is exact. It checks that every
 computed value lies within its running bound of the true value, and that the noise is larger than the true value for
-|x - 2| < 0.03. The plot shows the computed values (dots), the true curve (accent) and the true value plus and minus the
-running bound (thin lines), in units of 10^-10.
+|x - 2| < 0.03. The plot shows the computed values at every sixth point (dots, to keep the file small), the true
+curve (accent) and the true value plus and minus the running bound (thin lines), in units of 10^-10.
 """
 
 import math
@@ -45,12 +45,8 @@ def horner_fig(c):
            yticks=[-1, -0.5, 0, 0.5, 1], yticklabels=["-10^{-10}", "", "0", "", "10^{-10}"], origin=(1.92, -1.45), zero="",
            grid=True, over=0.004, halo=True)
     c.segment((1.92, 0), (2.08, 0), color="muted", width=style.CONSTR)
-    seen = set()
-    for x, (p, _) in zip(XS, VAL):
-        k = (round(x / 1e-4), round(p * S / 5e-3))  # one dot in each cell about a quarter of a point wide
-        if k not in seen:
-            seen.add(k)
-            c.point((x, p * S), r=0.35, color="ink")
+    for x, (p, _) in zip(XS[::6], VAL[::6]):
+        c.point((x, p * S), r=0.35, color="ink")
     c.polyline([(x, (t + b) * S) for x, t, (_, b) in zip(XS[::20], TRUE[::20], VAL[::20])], color="muted",
                width=style.CONSTR)
     c.polyline([(x, (t - b) * S) for x, t, (_, b) in zip(XS[::20], TRUE[::20], VAL[::20])], color="muted",
