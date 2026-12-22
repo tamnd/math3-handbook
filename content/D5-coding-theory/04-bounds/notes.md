@@ -18,4 +18,4 @@ Chapter 6 constructs Reed-Solomon codes, which are MDS, and Section 7.6 construc
 
 ## Other books
 
-[@macwilliams1977, Chapter 17] is about bounds, and an appendix has tables of the best codes known. [@roth2006, Chapter 4] treats the same bounds, and [@vanlint1999, Chapter 5] too. [@huffmanpless2003, Chapter 2] is a longer chapter on bounds for small and large lengths.
+[@macwilliams1977, Chapter 17] is about bounds, and an appendix has tables of the best codes known. [@roth2006, Chapter 4] treats the bounds of Singleton, Hamming and Gilbert-Varshamov together with Shannon's theorem. [@vanlint1999, Chapter 5] starts with the Gilbert bound and then treats the upper bounds. [@huffmanpless2003, Chapter 2] is a long chapter on bounds, with the asymptotic ones at the end.

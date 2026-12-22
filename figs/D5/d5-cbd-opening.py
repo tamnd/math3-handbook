@@ -1,6 +1,6 @@
 """D5, Chapter 4, fig:cbd-opening. The largest binary codes, A_2(n, d) for n <= 9 and d = 3, 4, 5.
 
-The values are those of the table of macwilliams1977. The program proves again all of them except A_2(8, 3) and
+The upper bound A_2(8, 3) = A_2(9, 4) <= 20 is from best1978. The program proves again all of them except A_2(8, 3) and
 A_2(9, 3): a greedy code (or, for A_2(9, 5) = 6, a listed code) gives each value as a lower bound, and the bounds of
 Chapter 4 give the same number as an upper bound: the Hamming bound, the Plotkin bound for even d in the form
 2 floor(d/(2d - n)) of exr:cbd-plotkin-even, and the rule A_2(n, d) = A_2(n + 1, d + 1) for odd d. For n = 8 and 9 with d = 3 it checks only listed codes with 20 and 40 words.

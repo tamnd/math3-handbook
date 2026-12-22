@@ -5,7 +5,7 @@ title: "Bounds: Singleton, Hamming, Plotkin and Gilbert-Varshamov"
 How many binary words of length 8 can we choose so that any two differ in at least 3 places? The answer is 20, and for length 9 it is 40 (@fig:cbd-opening). For longer words the exact number is mostly unknown. This chapter proves bounds from both sides. A counting argument shows that a code cannot be too large, and a greedy or a random choice shows that large codes exist.
 
 ::: figure fig:cbd-opening {fig=d5-cbd-opening width=1}
-The largest number of binary words of length $n$ with all distances at least $d$. The three framed values are taken from the table of MacWilliams and Sloane. The bounds of this chapter and short searches prove the others.
+The largest number of binary words of length $n$ with all distances at least $d$. The bounds of this chapter and short searches prove all values except the three framed ones. For these we take $A_2(8, 3) \le 20$ from the literature.
 :::
 
 For long codes the bounds become curves in the plane of the relative distance $\delta$ and the rate $R$. The curves leave a gap, and for binary codes nobody has closed it.

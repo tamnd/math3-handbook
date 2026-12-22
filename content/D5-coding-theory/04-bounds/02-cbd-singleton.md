@@ -18,7 +18,7 @@ Let $C$ be a code of length $n$ in which any two words have distance at least $d
 The nine words of the tetracode, a $[4, 2, 3]_3$ code, as columns. After we delete $d - 1 = 2$ coordinates, the words are still distinct. Here every pair over $\mathbb{F}_3$ appears once, so the code meets the bound.
 :::
 
-The Hamming code of A1 has $k + d = 4 + 3 = 7$, and the bound allows 8. For binary codes the bound is weak. It gives $A_2(10, 5) \le 64$, and the true value is 12 [@macwilliams1977].
+The Hamming code of A1 has $k + d = 4 + 3 = 7$, and the bound allows 8. For binary codes the bound is weak. It gives $A_2(10, 5) \le 64$, and the true value is 12 [@best1978].
 
 ## Codes that meet the bound
 

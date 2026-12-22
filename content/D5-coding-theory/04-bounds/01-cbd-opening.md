@@ -15,7 +15,7 @@ Two cases are easy. For $d = 1$ all words are allowed, and $A_q(n, 1) = q^n$. Fo
 ::: example ex:cbd-search (Distance 3)
 A computer search gives $A_2(n, 3) = 2, 2, 4, 8, 16$ for $n = 3, 4, 5, 6, 7$. We may add a fixed word to all codewords, so we can assume that $0$ is in the code. The other codewords have weight at least 3, and any two of them have distance at least 3. Join two words of weight at least 3 by an edge when their distance is at least 3. A code is now a set of vertices joined pairwise, together with $0$. For $n = 7$ the graph has 99 vertices, and `LargestCode` in `examples/D5/bounds` finds the largest such set.
 
-For $n = 7$ the code with 16 words is the Hamming code of A1. For $n = 8$ the graph has 219 vertices. We did not finish this search, and the value 20 in @fig:cbd-opening comes from [@macwilliams1977].
+For $n = 7$ the code with 16 words is the Hamming code of A1. For $n = 8$ the graph has 219 vertices. We did not finish this search, and the upper bound 20 in @fig:cbd-opening comes from the proof of $A_2(9, 4) \le 20$ in [@best1978]. Our program checks a code with 20 words.
 :::
 
 A search over subsets of $2^n$ words is hopeless for large $n$. Even the table for $q = 2$ has gaps soon. So we look for bounds. Three simple changes of length are useful.
