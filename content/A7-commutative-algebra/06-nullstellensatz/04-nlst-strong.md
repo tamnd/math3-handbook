@@ -72,7 +72,7 @@ Part of this holds over every field. There $X \mapsto I(X)$ is injective, and $X
 Four radical ideals of $k[x, y]$ and their varieties, for $k$ algebraically closed. On the left the ideals grow from bottom to top. On the right the varieties shrink from the plane to the empty set. The first three ideals are prime and their varieties are irreducible. The third is maximal, and its variety is a point.
 :::
 
-A4 wrote each variety as a finite union of irreducible varieties, uniquely when none contains another (A4, @prop:noeth-components). For $X = V(J)$ the proposition turns these components into prime ideals. They are the primes that are minimal over $J$, and $\operatorname{rad}(J)$ is their intersection. This matches @cor:prsp-minimal-components, where the same primes give the components of the closed set of $\operatorname{Spec} P$ that belongs to $J$.
+A4 wrote each variety as a finite union of irreducible varieties, uniquely when none contains another (A4, @prop:noeth-components). For $X = V(J)$ the proposition turns these components into prime ideals. They are the primes that are minimal over $J$, the isolated primes of @prop:pdec-isolated-minimal, and $\operatorname{rad}(J)$ is their intersection. An embedded prime of $J$ (@def:pdec-embedded-prime) gives no component, so $V(J)$ does not show it. This matches @cor:prsp-minimal-components, where the same primes give the components of the closed set of $\operatorname{Spec} P$ that belongs to $J$.
 
 ## The coordinate ring
 
