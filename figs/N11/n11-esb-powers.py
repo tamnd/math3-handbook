@@ -30,7 +30,7 @@ ALT = ("A quarter plane with a horizontal a axis from 0 to 2 and a vertical p ax
 
 @figure("n11-esb-powers", size=(FULL * 0.7, 2.5), aspect="auto", alt=ALT)
 def draw(c):
-    c.axes(0, AM, 1, PM, xlabel="a", ylabel="p", xticks=[0.5, 1, 2], yticks=[1, 2, 3], over=0.12)
+    c.axes(0, AM, 1, PM, xlabel="a", ylabel="p", xticks=[0.5, 1, 2], yticks=[1, 2, 3], over=0.12, origin=(0, 1))
     low = [(2 * i / 100, N / (2 * i / 100 + 1)) for i in range(101)]
     c.polygon(low + [(0, 1)], fill="accent!15", color="accent!15", width=0.2)
     c.path(low, color="accent", width=1.4)

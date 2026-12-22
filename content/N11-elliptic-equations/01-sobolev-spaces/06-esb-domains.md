@@ -21,7 +21,7 @@ Three sets are not. The slit disc of @pit:esb-boundary-smooth lies on both sides
 :::
 
 ::: figure fig:esb-lipschitz {fig=n11-esb-lipschitz width=0.95}
-(a) A boundary with a corner as a graph over a turned axis, with one ball $B$. (b) A cusp, $0 < y < x^5$: near the tip each vertical and each turned line leaves the set at once. (c) A slit: the set lies on both sides of its boundary.
+(a) A boundary with a corner as a graph over a turned axis, with one ball $B$. (b) A cusp, drawn as $0 < y < x^2$ to make it visible: near the tip each vertical and each turned line leaves the set at once. (c) A slit: the set lies on both sides of its boundary.
 :::
 
 A localization reduces each statement to one chart. Let $B_1, \dots, B_N$ be balls of charts that cover $\partial U$. As in the proof of @thm:esb-meyers-serrin there are $\zeta_0 \in C_c^\infty(U)$ and $\zeta_i \in C_c^\infty(B_i)$ for $i \ge 1$ with values in $[0, 1]$ and
