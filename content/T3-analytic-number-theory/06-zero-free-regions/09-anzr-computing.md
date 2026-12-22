@@ -91,7 +91,7 @@ return values, least, true
 In the first two rows $D = -163$ needs the most values and has the least one. In the last row these are $D = 7213$ and $D = -2787$. No case fails (@fig:anzr-real-zeros). So there is no real zero of $L(s, \chi_D)$ on $[\frac12, 1]$ for $|D| \le 10^4$, and hence, by @prop:anch-zeros, none on $(0, 1)$. The remark about rounding holds here too.
 
 ::: figure fig:anzr-real-zeros {fig=t3-anzr-real-zeros width=0.85}
-$L(\sigma, \chi_D)$ on $[\frac12, 1]$ for the $122$ fundamental discriminants with $1 < |D| \le 200$. The thick curve is $D = -163$. No curve reaches $0$.
+$L(\sigma, \chi_D)$ on $[\frac12, 1]$ for the $122$ fundamental discriminants with $1 < |D| \le 200$. The thick curve is $D = -163$. No curve reaches $0$. The picture is cut at the height $3$.
 :::
 
 ::: check chk:anzr-computing

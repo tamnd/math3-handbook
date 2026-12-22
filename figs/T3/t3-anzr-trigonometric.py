@@ -19,8 +19,9 @@ ALT = ("Four graphs over one period from 0 to 2 pi. The solid one is the sum. It
 @figure("t3-anzr-trigonometric", size=(FULL * 0.8, 2.5), aspect="auto", alt=ALT)
 def trigonometric(c):
     c.axes(0, 2 * pi, -4, 8, xlabel=r"\theta", ylabel="", xticks=[pi / 2, pi, 3 * pi / 2, 2 * pi],
-           xticklabels=[r"\frac{\pi}{2}", r"\pi", r"\frac{3\pi}{2}", r"2\pi"], yticks=[-4, 4, 8], over=0.25, zero="0",
-           halo=True)
+           xticklabels=["", r"\pi", "", r"2\pi"], yticks=[-4, 4, 8], over=0.6, zero="0")
+    c.label((pi / 2, 0), r"\frac{\pi}{2}", pos="above right", size="footnotesize", gap=3)
+    c.label((3 * pi / 2, 0), r"\frac{3\pi}{2}", pos="above left", size="footnotesize", gap=3)
     c.curve([(0, 3), (2 * pi, 3)], color="series3", dash="dotted", width=1.2)
     c.curve([(x, 4 * cos(x)) for x in X], color="series2", dash="dashed", width=1.0)
     c.curve([(x, cos(2 * x)) for x in X], color="series4", dash="dash dot", width=1.0)

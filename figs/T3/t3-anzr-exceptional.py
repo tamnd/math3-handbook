@@ -24,7 +24,7 @@ ALT = ("The plane with sigma across and t upward. A shaded region covers everyth
 
 @figure("t3-anzr-exceptional", size=(FULL * 0.7, 2.5), aspect="auto", alt=ALT)
 def exceptional(c):
-    c.region(EDGE + [(END, T), (END, -T)], k=0.85)
+    c.region(EDGE + [(1.24, T), (1.24, -T)], k=0.85)
     c.curve(EDGE, color="accent", width=1.2)
     c.segment((1, -T), (1, T), color="muted", width=0.7, dash="dashed")
     c.axes(0.4, END, -T, T, xlabel=r"\sigma", ylabel="t", xticks=(), yticks=(), origin=(0.4, 0), over=0.03, zero="")

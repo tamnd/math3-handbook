@@ -37,7 +37,11 @@ ALT = ("Two panels. Left: the unit disc with three circles about 0, of the radii
 @figure("t3-anzr-borel", size=(FULL, 2.4), panels=2, share=False, aspect="equal", ratios=(1, 1.25), alt=ALT)
 def borel(a, b):
     a.circle((0, 0), 1, fill="accent!15", color=None)
-    a.axes(-1.12, 1.12, -1.12, 1.12, xlabel="", ylabel="", xticks=[-1, 1], yticks=[-1, 1], over=0.08, zero="")
+    a.axes(-1.12, 1.12, -1.12, 1.12, xlabel="", ylabel="", xticks=[-1, 1], yticks=[-1, 1], over=0.08, zero="",
+           bare=("x-1", "x1", "y-1", "y1"))
+    for p, text, pos in (((1, 0), "1", "below right"), ((-1, 0), "-1", "below left"), ((0, 1), "1", "above right"),
+                         ((0, -1), "-1", "below right")):
+        a.label(p, text, pos=pos, size="footnotesize")
     a.circle((0, 0), 1, color="muted", width=0.7)
     b.region([(-5.2, -3.1), (1, -3.1), (1, 3.1), (-5.2, 3.1)], k=0.85)
     b.segment((1, -3.1), (1, 3.1), color="muted", width=0.7)
