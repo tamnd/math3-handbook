@@ -32,17 +32,16 @@ func value(s complex128) (v complex128, eps float64) {
 // number of zeros of ζ inside and the number of pieces of the boundary that it used. On each piece the image lies in a
 // disc without the point 0. The result ok is false if a piece would get shorter than 10^{-9}.
 func Certificate(lo, hi complex128) (zeros, pieces int, ok bool) {
-	// region certificate
 	corner := []complex128{lo, complex(real(hi), imag(lo)), hi, complex(real(lo), imag(hi)), lo}
 	angle := 0.0
 	var walk func(a, b complex128) bool
 	walk = func(a, b complex128) bool {
+		// region certificate
 		m, r := (a+b)/2, cmplx.Abs(b-a)/2
 		v, eps := value(m)
-		t := math.Min(imag(a), imag(b))
 		size := cmplx.Abs(m) + r
-		D := DerivativeBound(math.Min(real(a), real(b)), size, t, int(size)+10)
-		if cmplx.Abs(v) > D*r+3*eps { // the image of [a, b] lies in the disc about v with the radius D*r
+		D := DerivativeBound(math.Min(real(a), real(b)), size, math.Min(imag(a), imag(b)), int(size)+10)
+		if cmplx.Abs(v) > D*r+3*eps {
 			va, _ := value(a)
 			vb, _ := value(b)
 			angle += cmplx.Phase(v/va) + cmplx.Phase(vb/v)
@@ -50,6 +49,7 @@ func Certificate(lo, hi complex128) (zeros, pieces int, ok bool) {
 			return true
 		}
 		return r > 1e-9 && walk(a, m) && walk(m, b)
+		// endregion
 	}
 	for i := 0; i < 4; i++ {
 		if !walk(corner[i], corner[i+1]) {
@@ -57,5 +57,4 @@ func Certificate(lo, hi complex128) (zeros, pieces int, ok bool) {
 		}
 	}
 	return int(math.Round(angle / (2 * math.Pi))), pieces, true
-	// endregion
 }

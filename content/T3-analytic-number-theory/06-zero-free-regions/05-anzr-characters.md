@@ -8,7 +8,7 @@ Let $\chi$ be a character modulo $q$ with $\chi \neq \chi_0$, and let $\sigma > 
 $$ -\operatorname{Re} \Big( 3 \, \frac{L'}{L}(\sigma, \chi_0) + 4 \, \frac{L'}{L}(\sigma + it, \chi) + \frac{L'}{L}(\sigma + 2it, \chi^2) \Big) \ge 0 . $$ {#eq:anzr-three-characters}
 The third term belongs to the character $\chi^2$. If $\chi$ is real, then $\chi^2 = \chi_0$, and $L(s, \chi_0)$ has a pole at $1$. For $t = 0$ the third term is about $\frac1\delta$ at $\sigma = 1 + \delta$. A real zero $\beta$ then gives the inequality $\frac{4}{\delta + 1 - \beta} \le \frac3\delta + \frac1\delta + \dots$, and this is true for every $\beta < 1$. The proof says nothing. The inequality $1 + \chi(n) \ge 0$ does no better: it gives $\frac{1}{\delta + 1 - \beta} \le \frac1\delta + \dots$
 
-So a real zero of a real character can stay near $1$ as far as this method knows. Two such zeros cannot, since $\frac2\delta$ is larger than $\frac1\delta$. The rest of the section makes this exact.
+So this method cannot exclude a real zero of a real character near $1$. It can exclude two, since $\frac2\delta$ is larger than $\frac1\delta$.
 
 ## The local formula for characters
 
@@ -53,13 +53,9 @@ If there is one, it is real and simple, and it is a zero of $L(s, \chi)$ for a r
 :::
 
 ::: proof
-*The plan.* We choose $\delta = \frac{a}{\mathcal{L}}$ with a small $a$. Suppose that a zero $\beta + i\gamma$ has $1 - \beta \le \frac{\delta}{20}$. We show that this is impossible for a complex character, for a real character unless $\gamma = 0$, and for two real zeros at the same time. Let
-$$ a = \frac{1}{24 C_1} , \qquad c = \frac{a}{20} = \frac{1}{480 C_1} . $$
-Since $C_1 \ge 12$, $c < \frac{1}{4100}$. So by @thm:anzr-zeta the function $L(s, \chi_0)$ has no zero in the region. Let $\rho = \beta + i\gamma$ be a zero of $L(s, \chi)$ in the region with $\chi \neq \chi_0$, and put $\mathcal{L} = \log(q (|\gamma| + 2))$ and $\sigma = 1 + \delta$. Then $1 - \beta \le \frac{\delta}{20}$, and $\beta \le 1$ by the Euler product. So $\rho$ is near enough to be used in @eq:anzr-one-sided-l, and $\operatorname{Re} \frac{1}{\sigma + i\gamma - \rho} = \frac{1}{\sigma - \beta} \ge \frac{1}{1.05 \, \delta}$. We also note $C_1 \mathcal{L} = \frac{1}{24 \delta}$. At the height $2\gamma$ the logarithm is at most $2 \mathcal{L}$.
+*The choice.* Let $a = \frac{1}{24 C_1}$ and $c = \frac{a}{20} = \frac{1}{480 C_1}$. Since $C_1 \ge 12$, $c < \frac{1}{4100}$. So by @thm:anzr-zeta the function $L(s, \chi_0)$ has no zero in the region. Let $\rho = \beta + i\gamma$ be a zero of $L(s, \chi)$ in the region with $\chi \neq \chi_0$, and put $\mathcal{L} = \log(q (|\gamma| + 2))$, $\delta = \frac{a}{\mathcal{L}}$ and $\sigma = 1 + \delta$. Then $1 - \beta \le \frac{\delta}{20}$, and $\beta \le 1$ by the Euler product. So $\rho$ is near enough to be used in @eq:anzr-one-sided-l, and $\operatorname{Re} \frac{1}{\sigma + i\gamma - \rho} = \frac{1}{\sigma - \beta} \ge \frac{1}{1.05 \, \delta}$. We also note $C_1 \mathcal{L} = \frac{1}{24 \delta}$. At the height $2\gamma$ the logarithm is at most $2 \mathcal{L}$.
 
-*Complex characters.* Let $\chi^2 \neq \chi_0$. Then @eq:anzr-three-characters at $t = \gamma$ gives
-$$ \frac{4}{1.05 \, \delta} \le \frac{4}{\sigma - \beta} < \frac3\delta + 4 C_1 \mathcal{L} + 2 C_1 \mathcal{L} = \frac{3.25}{\delta} . $$
-This is false, because $\frac{4}{1.05} > 3.8$.
+*Complex characters.* Let $\chi^2 \neq \chi_0$. Then @eq:anzr-three-characters at $t = \gamma$ gives $\frac{4}{1.05 \, \delta} < \frac3\delta + 4 C_1 \mathcal{L} + 2 C_1 \mathcal{L} = \frac{3.25}{\delta}$. This is false, because $\frac{4}{1.05} > 3.8$.
 
 *Real characters, large $|\gamma|$.* Let $\chi^2 = \chi_0$ and $|\gamma| \ge \frac\delta2$. The third term has the additional part $\operatorname{Re} \frac{1}{\delta + 2i\gamma} = \frac{\delta}{\delta^2 + 4\gamma^2} \le \frac{1}{2\delta}$. So the right side becomes $\frac{3.75}{\delta}$, and this is still less than $\frac{3.8}{\delta}$.
 
@@ -69,12 +65,12 @@ a contradiction. So all zeros in the region are real.
 
 *Two real zeros of one character.* Let $\delta = \frac{a}{\log 2q}$. If $L(s, \chi)$ has two real zeros in the region, or a double one, the same inequality has $\frac{2}{1.05 \, \delta} > \frac{1.9}{\delta}$ in place of $\frac{1.55}{\delta}$. This is impossible.
 
-*Two real characters.* Let $\chi_1 \neq \chi_2$ be real characters modulo $q$, not principal, with the zeros $\beta_1$ and $\beta_2$ in the region. Then $\chi_1 \chi_2$ is a character modulo $q$ and is not principal. Then @lem:anzr-two-characters, @eq:anzr-pole and @eq:anzr-one-sided-l at the real point $\sigma$ give
+*Two real characters.* Let $\chi_1 \neq \chi_2$ be real characters modulo $q$, not principal, with the zeros $\beta_1$ and $\beta_2$ in the region. Then $\chi_1 \chi_2$ is a character modulo $q$ and is not principal. So @lem:anzr-two-characters, @eq:anzr-pole and @eq:anzr-one-sided-l at the real point $\sigma$ give
 $$ 0 \le \frac1\delta - \frac{1}{\sigma - \beta_1} - \frac{1}{\sigma - \beta_2} + 3 C_1 \log 2q < \frac{1 - 1.9 + 0.125}{\delta} < 0 . $$ {#eq:anzr-two-zeros}
 So at most one character has a zero in the region.
 :::
 
-The proof treats characters that are not primitive like all others. Their additional zeros, from the factors $1 - \chi^*(p) p^{-s}$, lie on $\sigma = 0$ and do not matter here.
+The proof does not ask for primitive characters. The additional zeros of the others, from the factors $1 - \chi^*(p) p^{-s}$, lie on $\sigma = 0$.
 
 ::: definition def:anzr-exceptional (Exceptional zero)
 From now on in this book, $c$ is the constant $\frac{1}{480 C_1}$ of the last proof. Let $\chi \neq \chi_0$ be a real character modulo $q$. A real zero $\beta_1$ of $L(s, \chi)$ with
@@ -89,7 +85,7 @@ The region of @thm:anzr-characters for a fixed $q$ (shaded). It has no zeros, ex
 For each $q$ there is at most one exceptional zero, and at most one exceptional character. The zero is less than $1$, because $L(1, \chi) \neq 0$ (@thm:anpr-nonvanishing). Exceptional zeros are also called *Siegel zeros*. The word depends on $c$: with a smaller $c$ a zero can stop being exceptional. Chapters 7 and 8 use the same $c$. No exceptional zero is known, and it is an open problem to prove that there is none.
 
 ::: example ex:anzr-minus-163 (A character that looks dangerous)
-The function $L(\frac12 + it, \chi_{-163})$ has its first zero at $t = 0.2029$, much nearer to the real axis than the first zero $14.13$ of $\zeta$. On the real axis the values are small:
+The function $L(\frac12 + it, \chi_{-163})$ has its first zero at $t = 0.2029$, much lower than the first zero of $\zeta$. On the real axis the values are small:
 
 | $\sigma$ | $0.5$ | $0.55$ | $0.6$ | $0.7$ | $0.8$ | $0.9$ | $1$ |
 |---|---|---|---|---|---|---|---|

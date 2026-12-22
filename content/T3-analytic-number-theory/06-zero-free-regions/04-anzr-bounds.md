@@ -35,7 +35,7 @@ $$ \log \frac{1}{|\zeta(s)|} = \log \frac{1}{|\zeta(s')|} + \int_\sigma^{1 + \et
 The last term is $O(1)$, and $\frac{1}{|\zeta(s)|} = O(\ell)$. Finally $\ell \le 2 \log|t|$ for $|t| \ge 2$.
 :::
 
-The pole at $1$ is the reason for the condition $|t| \ge 2$. For $|t| \le 2$ the functions $\frac{\zeta'}{\zeta}(s) + \frac{1}{s - 1}$ and $\frac{1}{\zeta(s)}$ are bounded in the same region: they are continuous on the compact part with $\sigma \le 3$, and the bounds to the right of it are easy. In the same way one bounds $\log \zeta(s)$, and there the order is $\log\log|t|$ (@exr:anzr-log-zeta).
+The pole at $1$ is the reason for the condition $|t| \ge 2$. For $|t| \le 2$ the functions $\frac{\zeta'}{\zeta}(s) + \frac{1}{s - 1}$ and $\frac{1}{\zeta(s)}$ are bounded in the same region: they are continuous on the compact part with $\sigma \le 3$, and to the right of it the Dirichlet series give bounds. In the same way $\log \zeta(s) = O(\log\log(|t| + 2))$ (@exr:anzr-log-zeta).
 
 ::: check chk:anzr-bounds
 1. Where does the proof fail if we go to the edge $\sigma = 1 - \eta$ of the region?
