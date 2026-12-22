@@ -2974,6 +2974,19 @@ D5 Chapter 11 (the Assmus-Mattson theorem) chose these words. The registry gives
 | divisibility conditions; shortened dual | các điều kiện chia hết; mã đối ngẫu rút ngắn |
 | treatment (of an experiment); Mathieu group | nghiệm thức; nhóm Mathieu |
 
+D5 Chapter 12 (expander codes) chose these words. The chapter gives đồ thị Tanner, mã kiểm tra chẵn lẻ mật độ thấp, đồ thị giãn nở hai phía, láng giềng duy nhất, mã giãn nở and thuật toán lật bit. A check vertex is phép kiểm tra, and it is thỏa or không thỏa.
+
+| English | Vietnamese |
+|---|---|
+| ready (position); queue; count; round; alternating rounds | sẵn sàng; hàng đợi; số đếm; vòng; các vòng luân phiên |
+| parallel decoder; sequential algorithm; error pattern | bộ giải mã song song; thuật toán tuần tự; mẫu lỗi |
+| expansion; loss (of a set); lossless expanders | độ giãn nở; độ hao hụt; đồ thị giãn nở không hao hụt |
+| neighbours; greedy search; (c, d)-regular; density | láng giềng; tìm kiếm tham lam; (c, d)-chính quy; mật độ |
+| Tanner code; code on the edges; Ramanujan graph | mã Tanner; mã trên các cạnh; đồ thị Ramanujan |
+| all-ones vector; orthonormal eigenvectors; loops and double edges | vectơ toàn số 1; vectơ riêng trực chuẩn; khuyên và cạnh bội |
+| soft decisions; belief propagation; spatially coupled code | quyết định mềm; lan truyền niềm tin; mã ghép nối không gian |
+| memoryless symmetric channel; receiver; digital television | kênh nhị phân đối xứng không nhớ; máy thu; truyền hình số |
+
 ### 5.17 Partial differential equations (N9)
 
 The N9 front matter chose these words. The registry has no N9 concepts yet; it gives phương trình truyền nhiệt, toán tử Laplace, hàm Green, tính chất giá trị trung bình, phân bố ôn hòa, hàm làm trơn and định lý divergence, and the front matter follows it. When the N9 chapters make some of the words below registry concepts, the registry term rules.
