@@ -21,7 +21,7 @@ title: Solutions
 1. For the numbers $n$ whose prime factors are exactly $2$ and $3$, that is, $n = \pm 2^i3^j$ with $i, j \ge 1$. Since $144 = 8 \cdot 18$, we have $5/18 = 40/144 = 40/12^2$.
 2. $\mathcal{O}_X(D(2)) = (\mathbb{Z}/12)_2 = \mathbb{Z}/3$, because $2$ is a unit modulo $3$ and nilpotent modulo $4$. In the same way $\mathcal{O}_X(D(3)) = \mathbb{Z}/4$. By @thm:rcrt-crt we have $\mathbb{Z}/12 \cong \mathbb{Z}/4 \times \mathbb{Z}/3$. This is the sheaf condition for the cover by $D(2)$ and $D(3)$, whose overlap is empty.
 3. If $b$ is the common value, then $a_1 = 4b$ and $a_2 = 9b$. From $1 = 9 - 2 \cdot 4$ we get $b = a_2 - 2a_1$.
-4. The relation @eq:aff-relation fails, since $1$ is not a multiple of $2^N$. The gluing is false: $1/2 \in \mathbb{Z}[1/2]$ agrees with itself on the only overlap, and it is not an integer. The map $\mathbb{Z} \to \mathbb{Z}[1/2]$ is still injective, but only because $\mathbb{Z}$ is a domain.
+4. The relation @eq:aff-relation fails, since $1$ is not a multiple of $2^N$ for $N \ge 1$. The gluing is false: $1/2 \in \mathbb{Z}[1/2]$ agrees with itself on the only overlap, and it is not an integer. The map $\mathbb{Z} \to \mathbb{Z}[1/2]$ is still injective, but only because $\mathbb{Z}$ is a domain.
 :::
 
 ::: answer chk:aff-duality
@@ -68,7 +68,7 @@ title: Solutions
 
 ::: solution exr:aff-real-points
 1. Over $\mathbb{R}$ we have $f = (x - 1)(x + 1)(x^2 + 1)$. The zeros are $(x - 1)$ and $(x + 1)$ with the residue field $\mathbb{R}$, and $(x^2 + 1)$ with $\mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$. Over $\mathbb{C}$ there are four zeros, the points $(x - a)$ with $a = 1, -1, i, -i$, all with the residue field $\mathbb{C}$.
-2. At this point $x^2 = -x - 1$, so $x^3 = -x^2 - x = 1$. The value is $1$, although $x$ has not the value $1$. The class of $x$ is a third root of $1$ in $\mathbb{C}$.
+2. At this point $x^2 = -x - 1$, so $x^3 = -x^2 - x = 1$. The value is $1$, although $x$ does not have the value $1$. The class of $x$ is a third root of $1$ in $\mathbb{C}$.
 3. Write $f = c \prod_i g_i^{m_i}$ with different monic irreducible $g_i$. The closed points with $\operatorname{ord}_x(f) \ne 0$ are the $(g_i)$, with $\operatorname{ord} = m_i$ and $[\kappa : \mathbb{R}] = \deg g_i$. The sum is $\sum_i m_i\deg g_i = \deg f$.
 :::
 
@@ -146,7 +146,7 @@ By @exr:aff-product the spectrum is the disjoint union of two pieces. The first 
 1. The unit $u_X$ belongs to the identity of $\Gamma(X, \mathcal{O}_X)$. By @eq:aff-point-map it sends $x$ to the prime ideal of all global functions $s$ with $s(x) = 0$. The counit is a morphism from $\Gamma(\operatorname{Spec} A, \mathcal{O})$ to $A$ in the opposite category, that is, a homomorphism $A \to \Gamma(\operatorname{Spec} A, \mathcal{O})$. It belongs to the identity of $\operatorname{Spec} A$, so it is the identification of @thm:aff-structure-sheaf, an isomorphism.
 
    For the first identity, the composite $\Gamma(X) \to \Gamma(\operatorname{Spec}\Gamma(X)) \to \Gamma(X)$ of the counit with $u_X^\flat$ is the identity by the definition of $u_X$. For the second, the composite of $u_{\operatorname{Spec} A} : \operatorname{Spec} A \to \operatorname{Spec}\Gamma(\operatorname{Spec} A)$ with the morphism of spectra of the counit $A \to \Gamma(\operatorname{Spec} A)$ is a morphism $\operatorname{Spec} A \to \operatorname{Spec} A$. On global functions it is the identity of $A$. By @cor:aff-duality it is the identity.
-2. Here $\Gamma(X, \mathcal{O}_X)$ is the ring $A$ of all functions $\mathbb{N} \to \mathbb{F}_2$, and $u_X$ sends $n$ to the kernel of the evaluation at $n$. By @exr:aff-ultrafilters this is a point for which $\{ n \}$ is in the ultrafilter, so it is the open set $D(1_{\{ n \}})$. Hence $u_X$ sends every subset of $X$ to an open set, and it is an open map. It is injective and not surjective. It is an isomorphism onto the open set $U$ of @exr:aff-quasi-compact.
+2. Here $\Gamma(X, \mathcal{O}_X)$ is the ring $A$ of all functions $\mathbb{N} \to \mathbb{F}_2$, and $u_X$ sends $n$ to the kernel of the evaluation at $n$. By @exr:aff-ultrafilters this is the only point for which $\{ n \}$ is in the ultrafilter, so it is the open set $D(1_{\{ n \}})$. Hence $u_X$ sends every subset of $X$ to an open set, and it is an open map. It is injective and not surjective. It is an isomorphism onto the open set $U$ of @exr:aff-quasi-compact.
 :::
 
 ::: solution exr:aff-hausdorff

@@ -114,7 +114,7 @@ The same proof works for a module. With $M(U)$ in place of $\mathcal{O}(U)$ it g
 The sheaf $\mathcal{O}_X$ of @thm:aff-structure-sheaf is the **structure sheaf of a spectrum** $X = \operatorname{Spec} A$. From now on $\operatorname{Spec} A$ means the locally ringed space $(\operatorname{Spec} A, \mathcal{O}_{\operatorname{Spec} A})$. An **affine scheme** is a locally ringed space that is isomorphic to $\operatorname{Spec} A$ for some ring $A$. A *morphism of affine schemes* is a morphism of locally ringed spaces.
 :::
 
-The zero ring gives the empty space with the zero ring as its only ring of functions. So the empty scheme is an affine scheme, $\operatorname{Spec} 0 = \varnothing$. A field $k$ gives one point with the ring $k$. Isomorphic fields give isomorphic schemes, but $\operatorname{Spec}\mathbb{Q}$ and $\operatorname{Spec}\mathbb{R}$ are different, although each is one point.
+The zero ring gives the empty space with the zero ring as its only ring of functions. So the empty space with this ring is an affine scheme, $\operatorname{Spec} 0 = \varnothing$. A field $k$ gives one point with the ring $k$. Isomorphic fields give isomorphic schemes, but $\operatorname{Spec}\mathbb{Q}$ and $\operatorname{Spec}\mathbb{R}$ are different, although each is one point.
 
 ::: proposition prop:aff-basic-affine (Basic open sets are affine)
 Let $X = \operatorname{Spec} A$ and $f \in A$. The open subspace $(D(f), \mathcal{O}_X|_{D(f)})$ is isomorphic to $\operatorname{Spec} A_f$.
