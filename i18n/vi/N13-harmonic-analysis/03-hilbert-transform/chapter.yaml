@@ -1,0 +1,9 @@
+title: "Biến đổi Hilbert"
+budget: 31
+concepts: [m-riesz-theorem, truncated-singular-integral, maximal-hilbert-transform, periodic-conjugate-function, rademacher-menshov-theorem, carleson-operator, carleson-theorem, discrete-hilbert-transform]
+figures: [n13-hht-opening, n13-hht-square, n13-hht-constants, n13-hht-pieces, n13-hht-stein-weiss, n13-hht-truncation, n13-hht-partial-sums, n13-hht-dyadic-sums, n13-hht-discrete]
+sources: [hilbert1906, schur1911, riesz1928, kolmogorov1925, kolmogorov1923, titchmarsh1937, cotlar1955, steinweiss1959, rademacher1922, menshov1923, carleson1966, hunt1968, fefferman1973, laceythiele2000, pichorides1972, banueloskwasnicki2019, duoandikoetxea2001, grafakos2014, katznelson2004, mathlib2026]
+source: content/N13-harmonic-analysis/03-hilbert-transform/chapter.yaml
+source_hash: "58bfdd49"
+translator: agent
+reviewed_by: ""
