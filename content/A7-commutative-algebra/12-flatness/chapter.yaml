@@ -1,0 +1,5 @@
+title: Flatness
+budget: 28
+concepts: [flat-ring-homomorphism, trivial-relation, equational-criterion, locally-free-module, faithfully-flat-module]
+figures: [a7-flt-opening, a7-flt-map, a7-flt-ideal-criterion, a7-flt-equational, a7-flt-local, a7-flt-faithful, a7-flt-going-down, a7-flt-dimension, a7-flt-torsion]
+sources: [serre1956, grothendieck1961, grothendieck1965, hartshorne1977, lazard1969, matsumura1980, matsumura1986, mumford1999, eisenbud1995, mathlib2026]

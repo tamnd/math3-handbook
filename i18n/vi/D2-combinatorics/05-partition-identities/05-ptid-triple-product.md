@@ -1,7 +1,7 @@
 ---
 title: Tích ba Jacobi
 source: content/D2-combinatorics/05-partition-identities/05-ptid-triple-product.md
-source_hash: "5fda5bc3"
+source_hash: "bc807ed4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Các tích trong mục này có các thừa số $1 + x q^j$ và $1 + x^{-1} q^j$. Ta làm việc với các chuỗi lũy thừa hình thức theo $q$ có hệ số là các đa thức Laurent theo $x$, tức là các tổng hữu hạn $\sum_k c_k x^k$ với $k \in \mathbb{Z}$. Các chuỗi như vậy có thể cộng và nhân như thường lệ, vì mỗi hệ số của một tích là một tổng hữu hạn.
 
-::: theorem thm:ptid-triple-product (Tích ba Jacobi)
+::: theorem thm:ptid-triple-product (Tích ba Jacobi) {lean="none: rests on Wright's bijection"}
 Dưới dạng chuỗi lũy thừa hình thức theo $q$ có hệ số là các đa thức Laurent theo $x$,
 $$ \prod_{n \ge 1} (1 - q^n)(1 + x q^n)(1 + x^{-1} q^{n-1}) = \sum_{k = -\infty}^{\infty} x^k q^{k(k+1)/2} , $$ {#eq:ptid-triple-wright}
 và một cách tương đương
@@ -42,7 +42,7 @@ Vì các $A_i$ giảm ít nhất 1 ở mỗi bước, $\alpha_1 \ge \dots \ge \a
 Các bậc thang có $a(a + 1)/2$ và $b(b - 1)/2$ ô. Vậy $\Sigma A + \Sigma B = |\alpha| + |\beta| + a(a + 1)/2 + b(b - 1)/2$, trong khi $|\lambda| = ab + |\alpha| + |\beta|$. Hiệu là
 $$ \frac{a(a + 1)}{2} + \frac{b(b - 1)}{2} - ab = \frac{(a - b)^2 + (a - b)}{2} = \frac{k(k + 1)}{2} . $$ {#eq:ptid-wright-weight}
 
-::: lemma lem:ptid-wright (Song ánh của Wright)
+::: lemma lem:ptid-wright (Song ánh của Wright) {lean="none: a long bijection"}
 Với mỗi số nguyên $k$, ánh xạ $(A, B) \mapsto \lambda$ là một song ánh từ các cặp với $|A| - |B| = k$ đến mọi phân hoạch, và $\Sigma A + \Sigma B = |\lambda| + k(k + 1)/2$.
 :::
 
@@ -72,7 +72,7 @@ Thay $q$ bằng $q^3$ và $x$ bằng $-q^{-1}$ trong @eq:ptid-triple-wright. Cá
 
 Hai đẳng thức nữa đến từ $x = \pm 1$. C. F. Gauss đã biết chúng.
 
-::: corollary cor:ptid-gauss-identities (Các đẳng thức của Gauss)
+::: corollary cor:ptid-gauss-identities (Các đẳng thức của Gauss) {lean="none: rests on the triple product"}
 Dưới dạng chuỗi lũy thừa hình thức theo $q$,
 $$ \sum_{k = -\infty}^{\infty} (-1)^k q^{k^2} = \frac{(q; q)_\infty}{(-q; q)_\infty} \qquad \text{và} \qquad \sum_{k \ge 0} q^{k(k+1)/2} = \frac{(q^2; q^2)_\infty}{(q; q^2)_\infty} . $$ {#eq:ptid-gauss}
 :::

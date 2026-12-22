@@ -1,0 +1,9 @@
+key: ren2023
+type: preprint
+authors: [Yuqing Ren, Hassan Harb, Yifei Shen, Alexios Balatsoukas-Stimming, Andreas Burg]
+title: "A generalized adjusted min-sum decoder for 5G LDPC codes: algorithm and implementation"
+year: 2023
+arxiv: "2310.15801"
+url: https://arxiv.org/abs/2310.15801
+open: true
+note: A decoder in hardware for the low-density parity-check codes of 5G. The introduction names the standards that use such codes, and the text describes the irregular graphs of 5G.

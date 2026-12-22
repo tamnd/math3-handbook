@@ -1,7 +1,7 @@
 ---
 title: Dạng Bürmann và các ứng dụng
 source: content/D2-combinatorics/12-lagrange-inversion/05-lgi-burmann.md
-source_hash: "c33f6dbc"
+source_hash: "60e023ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các số đếm của mục trước là các hệ số của $T$ và của cá
 
 ## Công thức Lagrange-Bürmann
 
-::: theorem thm:lgi-burmann (Công thức Lagrange-Bürmann)
+::: theorem thm:lgi-burmann (Công thức Lagrange-Bürmann) {lean="none: rests on Lagrange inversion"}
 Cho $\phi$ là một chuỗi lũy thừa hình thức với $\phi(0) \ne 0$, cho $T = x \, \phi(T)$ với $T(0) = 0$, và cho $H$ là một chuỗi lũy thừa hình thức.
 
 1. Với $n \ge 1$,
@@ -41,7 +41,7 @@ Với $m = 3$ và $k = 2$, số cặp cây tam phân có tổng cộng $n = 1, 2
 
 ## Ánh xạ và đẳng thức Abel
 
-::: corollary cor:lgi-mappings (Ánh xạ)
+::: corollary cor:lgi-mappings (Ánh xạ) {lean="none: rests on Lagrange-Bürmann"}
 Cho $T = x \, e^T$. Khi đó
 $$ \frac{1}{1 - T} = \sum_{n \ge 0} n^n \frac{x^n}{n!} , \qquad e^{bT} = \sum_{n \ge 0} b \, (b + n)^{n-1} \frac{x^n}{n!} , \qquad \frac{e^{bT}}{1 - T} = \sum_{n \ge 0} (b + n)^n \frac{x^n}{n!} $$
 với mỗi số $b$, trong đó số hạng $n = 0$ của tổng thứ hai bằng 1.
@@ -59,7 +59,7 @@ $$ n! \, [x^n] \, C = (n - 1)! \, [w^{n-1}] \, \frac{e^{nw}}{1 - w} = (n - 1)! \
 Với $n = 1, 2, 3, 4$, giá trị này là $1, 3, 17, 142$.
 :::
 
-::: theorem thm:lgi-abel (Đẳng thức Abel)
+::: theorem thm:lgi-abel (Đẳng thức Abel) {lean="none: rests on Lagrange-Bürmann"}
 Với mọi số $a, b$ và $n \ge 0$,
 $$ \sum_{k=0}^{n} \binom{n}{k} \, a \, (a + k)^{k-1} \, (b + n - k)^{n-k} = (a + b + n)^n , $$ {#eq:lgi-abel}
 trong đó số hạng $k = 0$ là $(b + n)^n$.
@@ -75,7 +75,7 @@ Với $n = 2$, vế trái là $(b + 2)^2 + 2a \, (b + 1) + a \, (a + 2)$, tức 
 
 Chuỗi $T$ của các cây có gốc được gán nhãn là nghịch đảo hợp của $w \, e^{-w}$. Nghịch đảo của $w \, e^{w}$ là cùng chuỗi đó với hai dấu được đổi.
 
-::: proposition prop:lgi-lambert (Hàm W Lambert)
+::: proposition prop:lgi-lambert (Hàm W Lambert) {lean="none: rests on Lagrange inversion"}
 Chuỗi
 $$ W(x) = -T(-x) = \sum_{n \ge 1} (-n)^{n-1} \frac{x^n}{n!} = x - x^2 + \frac{3}{2} x^3 - \frac{8}{3} x^4 + \dots $$ {#eq:lgi-lambert}
 là nghịch đảo hợp của $w \, e^w$: nó thỏa mãn $W(x) \, e^{W(x)} = x$.

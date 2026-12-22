@@ -29,7 +29,7 @@ title: Solutions
 
 ::: answer chk:kam-theorem
 1. The first matrix is $\operatorname{diag}(1, 0)$ with the determinant $0$, so no. The second is $\operatorname{diag}(1, -1)$ with the determinant $-1$, so yes.
-2. Those in $K$ whose frequency vectors satisfy @eq:kam-diophantine with the fixed $\gamma$ and $\tau$. The other tori survive here only because there is no perturbation.
+2. Those in $D_0$ whose frequency vectors satisfy @eq:kam-diophantine with the fixed $\gamma$ and $\tau$. The other tori survive here only because there is no perturbation.
 3. Let $H_0'(I_*) \ne 0$. By the implicit function theorem and the compactness of the circle, the level $H = H_0(I_*)$ near $I_*$ is a closed curve $I = I(\varphi)$ for small $\varepsilon$. On it $\varphi' \ne 0$, so the orbit runs around the whole curve.
 :::
 
