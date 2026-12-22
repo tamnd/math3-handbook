@@ -12,7 +12,7 @@ This chapter answers the question for all smooth projective curves over an algeb
 $$ l(D) - l(K - D) = \deg D + 1 - g . $$
 The number $g$ is the genus of the curve, and $K$ is a divisor that belongs to the curve, up to the divisor of a function. The line has genus $0$ and a smooth cubic has genus $1$.
 
-The proof uses the field of functions of the curve and linear algebra. No integral and no surface with handles occurs. The space $L(K - D)$ appears as the dual of a second space, the space that measures how many prescriptions of poles no function satisfies. After the proof the theorem works for us. It embeds curves in projective spaces, it describes all curves of genus $0$ and $1$, and it gives the genus of a plane curve and of a covering. The last section compares this proof with the proof by analysis over $\mathbb{C}$.
+The proof uses the field of functions of the curve and linear algebra. No integral and no surface with handles occurs. Then we use the theorem to embed curves in projective spaces, to describe all curves of genus $0$ and $1$, and to find the genus of a plane curve and of a covering. The last section compares this proof with the proof by analysis over $\mathbb{C}$.
 
 ## Goals
 

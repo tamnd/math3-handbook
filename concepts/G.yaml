@@ -7313,11 +7313,11 @@
   mathlib: none
 - id: order-at-point-curve
   term:
-    en: order of a function at a point
-    vi: bậc của hàm tại một điểm
+    en: order at a point
+    vi: bậc tại một điểm
   forms:
-    en: [orders of functions at points]
-    vi: [bậc của các hàm tại một điểm]
+    en: [orders at points]
+    vi: [các bậc tại một điểm]
   home: G7/08-divisors-riemann-roch/02-cdiv-curves
   prerequisites: [smooth-projective-curve, discrete-valuation, uniformizer]
   mathlib: IsDiscreteValuationRing.addVal

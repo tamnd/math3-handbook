@@ -6,7 +6,7 @@ title: Riemann's theorem
 
 By @prop:cdiv-bound $l(D)$ is at most $\deg D + 1$ if $\deg D \ge -1$. How much smaller can it be? We put
 $$ s(D) = \deg D + 1 - l(D) . $$ {#eq:cdiv-defect}
-On $y^2 = h(x)$ with $\deg h = 2m + 1$ and $\operatorname{char} k \ne 2$, @eq:cdiv-hyperelliptic-count gives $s(nO) = m$ for all large $n$. For $m = 1$ and $n = 0, 1, 2, 3$ the values are $0, 1, 1, 1$. The defect grows for a while and then stays the same. Riemann's theorem says that this happens on every curve, and for all divisors at once.
+On $y^2 = h(x)$ with $\deg h = 2m + 1$ and $\operatorname{char} k \ne 2$, @eq:cdiv-hyperelliptic-count gives $s(nO) = m$ for all large $n$. For $m = 1$ and $n = 0, 1, 2, 3$ the values are $0, 1, 1, 1$. Riemann's theorem says that on every curve the defect is bounded, for all divisors at once.
 
 ::: lemma lem:cdiv-defect (Three rules)
 1. $s(0) = 0$.
@@ -54,15 +54,13 @@ To find $g$ it is enough to know $l(D_n)$ for one sequence of divisors $D_n$ who
 2. Let $\operatorname{char} k \ne 2$, and let $C$ be the smooth model of $y^2 = h(x)$, where $h$ has degree $2m + 1$ and only simple roots. By @eq:cdiv-hyperelliptic-count it has genus $m$. So the cubic $y^2 = x^3 - x$ has genus $1$. The curve $y^2 = x^5 - 1$ has genus $2$ if $\operatorname{char} k \ne 2, 5$. Every number $m \ge 0$ is the genus of a curve.
 :::
 
+In @fig:cdiv-ell we compare the numbers $l(nO)$ with the two bounds.
+
 ::: figure fig:cdiv-ell {fig=g7-cdiv-ell width=0.95}
 The numbers $l(nO)$ for the line and for $y^2 = h(x)$ of genus $1$, $2$ and $3$. The upper dashed line is $n + 1$, and the lower one is $n + 1 - g$. From $n = 2g - 1$ on the points lie on the lower line.
 :::
 
-@fig:cdiv-ell shows the two bounds together. If $n < g$, then the lower bound $n + 1 - g$ is not positive, and it says nothing. Between $n = 0$ and $n = 2g - 2$ the theorem of Riemann gives only an inequality, and the number $N$ in part 2 is not explicit. The missing term is the subject of the next two sections. We shall see that $N = 2g - 1$ is always enough.
-
-::: remark
-The number $c$ in the proof is an upper bound for the genus, often a bad one. For $y^2 = h(x)$ with $\deg h = 2m + 1$ take the basis $1, y$ of $k(C)$ over $k(x)$. Here $P = 2O$ and $n = 2$, and $y \in L(m_0P)$ needs $2m_0 \ge 2m + 1$, so $m_0 = m + 1$. The bound is $c = 2m + 1$.
-:::
+If $n < g$, then the lower bound $n + 1 - g$ is not positive, and it says nothing. The number $N$ in part 2 of the theorem is not explicit. In Section 8.7 we shall see that $N = 2g - 1$ is always enough.
 
 ::: check chk:cdiv-riemann
 1. Let $D$ be a divisor of degree $5$ on a curve of genus $2$. Which values of $l(D)$ do @thm:cdiv-riemann and @prop:cdiv-bound allow?

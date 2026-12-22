@@ -4,7 +4,7 @@ title: Differentials
 
 ## Differentials of the function field
 
-The canonical class came from linear forms on repartitions. We want to find it on a given curve. On $\mathbb{P}^1$ the form of @ex:cdiv-line-form reads a coefficient of an expansion at $\infty$. This is the residue of a differential.
+We want to find the canonical class on a given curve. On $\mathbb{P}^1$ the form of @ex:cdiv-line-form reads a coefficient of an expansion at $\infty$. This is the residue of a differential.
 
 A *derivation* of $k(C)$ is a $k$-linear map $\delta : k(C) \to k(C)$ with $\delta(fg) = f\delta(g) + g\delta(f)$. An example on the line is $d/dt$. The derivations form a vector space over $k(C)$.
 
@@ -123,11 +123,13 @@ Since $\deg mH = dm$, part 2 of Riemann's theorem for large $m$ gives the genus.
 *Step 3. The canonical class.* The degree of $(d - 3)H$ is $d(d - 3) = (d - 1)(d - 2) - 2 = 2g - 2$. If $d \ge 3$, then $l((d - 3)H) = \dim S_{d - 3} = (d - 2)(d - 1)/2 = g$ by step 1. If $d \le 2$, then $g = 0$. In both cases $l((d - 3)H) \ge g$, and @lem:cdiv-canonical-test applies.
 :::
 
+The number $g$ is the count of the monomials in @fig:cdiv-genus-table. By @prop:cdiv-plane-differentials below, the products of these monomials with one differential are a basis of the differentials without poles.
+
 ::: figure fig:cdiv-genus-table {fig=g7-cdiv-genus-table width=0.95}
 The genus of a smooth plane curve of degree $d$ is the number of the monomials $x^iy^j$ with $i + j \le d - 3$. For $d = 1, \dots, 7$ it is $0, 0, 1, 3, 6, 10, 15$. The numbers $2, 4, 5, 7, 8, 9$ do not occur.
 :::
 
-The proof counts forms. The first count in @fig:cdiv-genus-table is not an accident: the monomials of degree at most $d - 3$ give the differentials without poles, as we show now. The curve $y^2 = x^5 - 1$ with $\operatorname{char} k \ne 2, 5$ has genus $2$. So it is not isomorphic to a smooth plane curve.
+The curve $y^2 = x^5 - 1$ with $\operatorname{char} k \ne 2, 5$ has genus $2$. So it is not isomorphic to a smooth plane curve.
 
 ::: proposition prop:cdiv-plane-differentials (Differentials on a plane curve)
 Let $C = V(F)$ be as in @thm:cdiv-plane-genus, and suppose that $z$ does not divide $F$. Let $f(x, y) = F(x, y, 1)$ and $H_\infty = \operatorname{div} z$. Then $f_x \, dx = -f_y \, dy$ on $C$, and the differential
@@ -148,7 +150,7 @@ A differential $h\omega$ has no pole if and only if $h \in L((d - 3)H_\infty)$. 
 ::: example ex:cdiv-fermat-quartic (The Fermat quartic)
 Let $F = x^4 + y^4 + z^4$ and $\operatorname{char} k \ne 2, 3$. The partial derivatives $4x^3, 4y^3, 4z^3$ have no common zero, so $F$ is a smooth form. The genus is $3$, and $K = H$: the canonical divisors $\ge 0$ are the line sections. So $\varphi_K$ is the inclusion $C \subseteq \mathbb{P}^2$, up to a change of coordinates (@fig:cdiv-canonical). This holds for every smooth plane quartic.
 
-The points of $C$ with $xyz = 0$ are special. There are $4$ with $x = 0$, and $12$ in all. Let $p = [0 : b : c]$ with $b^4 = -c^4$. The tangent line at $p$ is $b^3y + c^3z = 0$, that is, $cy = bz$. On this line $y^4 + z^4 = 0$, so the restriction of $F$ is $x^4$. The tangent meets $C$ only at $p$, and $4p$ is a canonical divisor. Such a point is a flex of a special kind, since the multiplicity is $4$ and not $3$. The determinant of the second derivatives of $F$ is $12^3x^2y^2z^2$, and its divisor on $C$ is
+The points of $C$ with $xyz = 0$ are special. There are $4$ with $x = 0$, and $12$ in all. Let $p = [0 : b : c]$ with $b^4 = -c^4$. The tangent line at $p$ is $b^3y + c^3z = 0$, that is, $cy = bz$. On this line $y^4 + z^4 = 0$, so the restriction of $F$ is $x^4$. The tangent meets $C$ only at $p$, and $4p$ is a canonical divisor. The determinant of the second derivatives of $F$ is $12^3x^2y^2z^2$, and its divisor on $C$ is
 $$ \operatorname{div}(x^2y^2z^2) = 2 \sum_{xyz(p) = 0}p , \qquad \deg = 6 \cdot 4 = 24 = 2 \cdot 12 . $$ {#eq:cdiv-fermat-flexes}
 So each of the $12$ flexes counts twice in $24$.
 :::

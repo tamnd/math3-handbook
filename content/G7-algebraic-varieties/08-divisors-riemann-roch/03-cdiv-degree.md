@@ -19,7 +19,7 @@ If $\operatorname{div} f \ge 0$, then $f$ is regular everywhere, so $f$ is const
 ::: example ex:cdiv-cubic-divisors (Divisors on the cubic)
 On $y^2 = x^3 - x$ with $\operatorname{char} k \ne 2$, @ex:cdiv-cubic-orders gives
 $$ \operatorname{div} x = 2 \, (0, 0) - 2 \, O , \qquad \operatorname{div} y = (0, 0) + (1, 0) + (-1, 0) - 3 \, O . $$ {#eq:cdiv-cubic-divisors}
-There are no other zeros, since $x = 0$ only at $(0, 0)$ and $y = 0$ only at three points. Both divisors have degree $0$.
+There are no other zeros, since $x = 0$ only at $(0, 0)$ and $y = 0$ only at three points.
 :::
 
 ## The degree of a morphism
@@ -55,7 +55,7 @@ $$ uB_q = \mathfrak{m}_1^{e_1} \cdots \mathfrak{m}_s^{e_s} \quad \text{with } e_
 (A7, @thm:dede-factorization). By the Chinese remainder theorem (A4, @thm:rcrt-crt) $B_q/uB_q$ is the product of the rings $B_q/\mathfrak{m}_i^{e_i}$. Each of them is $\mathcal{O}_{C,p_i}/(t_i^{e_i})$ with a uniformizer $t_i$ at $p_i$. It has the basis $1, t_i, \dots, t_i^{e_i - 1}$ over $k$. So $\dim_k B_q/uB_q = e_1 + \dots + e_s$, and @eq:cdiv-fibre-dimension gives the claim.
 :::
 
-The proof did not ask whether $k(C)$ is separable over $k(C')$. Here is a case where it is not.
+In the theorem $k(C)$ need not be separable over $k(C')$.
 
 ::: example ex:cdiv-frobenius (The Frobenius map)
 Let $\operatorname{char} k = p > 0$, and let $\varphi : \mathbb{P}^1 \to \mathbb{P}^1$ be $t \mapsto t^p$. Then $\varphi^*k(t) = k(t^p)$, and $\deg\varphi = p$. An element of $k$ has exactly one $p$-th root, so $\varphi$ is bijective. Since $t^p - a^p = (t - a)^p$, each ramification index is $p$. So every fibre is one point that counts $p$ times. The map $\varphi$ is a bijective morphism that is no isomorphism.
@@ -83,13 +83,13 @@ This answers the opening question at every point of the cubic. For $\operatornam
 
 Let $C \subseteq \mathbb{P}^n$, and let $G$ be a form of degree $e$ that does not vanish on all of $C$. At $p \in C$ we choose a linear form $L$ with $L(p) \ne 0$ and put $\operatorname{ord}_p G = \operatorname{ord}_p(G/L^e)$. This does not depend on $L$. The *divisor of a form* is $\operatorname{div} G = \sum_p (\operatorname{ord}_p G) \, p$. It is effective. If $G$ and $G'$ have the same degree, then
 $$ \operatorname{div} G - \operatorname{div} G' = \operatorname{div}(G/G') . $$ {#eq:cdiv-form-quotient}
-So the degree of $\operatorname{div} G$ depends only on $e$. We write $H$ for the divisor of a linear form and call it a *hyperplane section*, or a line section if $n = 2$. Then $\deg \operatorname{div} G = e \cdot \deg H$. For a smooth plane curve $C = V(F)$ of degree $d$ the order of $G$ at $p$ is the intersection number $i_p(F, G)$. The theorem of Bézout (@thm:bzt-bezout) gives $\deg \operatorname{div} G = de$. In particular a line section of a smooth plane curve has degree $d$.
+So the degree of $\operatorname{div} G$ depends only on $e$. We write $H$ for the divisor of a linear form and call it a *hyperplane section*, or a line section if $n = 2$. Then $\deg \operatorname{div} G = e \cdot \deg H$. For a smooth plane curve $C = V(F)$ of degree $d$ the order of $G$ at $p$ is the intersection number $i_p(F, G)$. The theorem of Bézout (@thm:bzt-bezout) gives $\deg \operatorname{div} G = de$. In particular a line section of a smooth plane curve has degree $d$. In @fig:cdiv-divisor-line this gives the divisors of two functions.
 
 ::: figure fig:cdiv-divisor-line {fig=g7-cdiv-divisor-line width=0.95}
 Three lines on the cubic $y^2 = x^3 - x$. The line $L$ meets it in $p$, $q$ and $r$. The line $T$ is the tangent at $p$, and it meets the curve again in $s$. The vertical line $M$ goes through $r$, $r'$ and the point $O$ at infinity. So $\operatorname{div}(L/M) = p + q - r' - O$ and $\operatorname{div}(T/L) = p + s - q - r$.
 :::
 
-On a cubic each line gives three points with their multiplicities, as in @fig:cdiv-divisor-line. The line at infinity gives $3O$. So the affine equation $l(x, y) = 0$ of a line through $p$, $q$ and $r$ is a function with
+On this cubic the line at infinity gives $3O$. So the affine equation $l(x, y) = 0$ of a line through $p$, $q$ and $r$ is a function with
 $$ \operatorname{div} l = p + q + r - 3 \, O . $$ {#eq:cdiv-three-points}
 
 ## Classes of divisors
@@ -108,7 +108,7 @@ For a smooth projective curve $C$ we have $\operatorname{Cl}^0(C) = 0$ if and on
 By Section 8.1 every divisor of degree $0$ on $\mathbb{P}^1$ is principal. Conversely, let $\operatorname{Cl}^0(C) = 0$, and let $p \ne q$ be points of $C$. Then $q - p = \operatorname{div} f$ for some $f$. This function has one pole, of order $1$, and we apply @cor:cdiv-one-pole.
 :::
 
-So the group $\operatorname{Cl}^0(C)$ measures how far $C$ is from the line. On a smooth cubic it is as large as the curve: its elements correspond to the points (@exr:cdiv-cubic-classes).
+On a smooth cubic the elements of $\operatorname{Cl}^0(C)$ correspond to the points (@exr:cdiv-cubic-classes).
 
 A nonconstant morphism $\varphi : C \to C'$ also moves divisors. For a point $q \in C'$ let $\varphi^*q = \sum_{p \in \varphi^{-1}(q)} e_p \, p$, and extend this to all divisors by linearity. By @thm:cdiv-degree and @eq:cdiv-order-pullback
 $$ \deg \varphi^*D = \deg\varphi \cdot \deg D , \qquad \varphi^*\operatorname{div} f = \operatorname{div} \varphi^*f . $$ {#eq:cdiv-pullback}
@@ -130,21 +130,6 @@ Input: $h$, and a nonzero function $f = A(x) + B(x)y$ with coefficients in $\mat
 :::
 
 ```go file=examples/G7/divisors/divisors.go region=divisor
-// Order returns the order of f, not 0, at a point with coordinates in F_p.
-func (c Curve) Order(f Func, q Point) int {
-    m, a := c.split(f.A, q.X)
-    n, b := c.split(f.B, q.X)
-    if q.Y == 0 { // x - q.X has order 2, and y has order 1
-        return min(2*m, 2*n+1)
-    }
-    r := min(m, n) // the common power of x - q.X
-    if m != n || (c.Eval(a, q.X)+c.Eval(b, q.X)*q.Y)%c.P != 0 {
-        return r
-    }
-    n, _ = c.split(c.Norm(f), q.X)
-    return n - r
-}
-
 // Div returns the divisor of f, not 0.
 func (c Curve) Div(f Func) Divisor {
     d := Divisor{Orders: map[Point]int{}, AtO: 2 - 2*len(f.A)} // the degree of A is len(f.A)-1
@@ -170,7 +155,7 @@ func (c Curve) Div(f Func) Divisor {
 }
 ```
 
-Step 1 is @eq:cdiv-hyperelliptic-orders: the two pole orders are different, one even and one odd. In step 2 the function $y$ is a uniformizer, and $x - a$ has order $2$. So the two terms again have orders of different parity. In step 3 the function $x - a$ is a uniformizer. If $f_1 = A_1 + B_1y$ is $0$ at $(a, b)$, then $A_1 - B_1y$ is not $0$ there. Otherwise $A_1(a) = 0$ and $2bB_1(a) = 0$, and $A_1$ and $B_1$ would have a common root. So $f_1$ has the same order as its norm. The divisor of a quotient $f/g$ is a difference. The tests check that every divisor has degree $0$, that products give sums, and that lines give @eq:cdiv-three-points.
+Step 1 is @eq:cdiv-hyperelliptic-orders: the two pole orders are different, one even and one odd. In step 2 the function $y$ is a uniformizer, and $x - a$ has order $2$. So the two terms again have orders of different parity. In step 3 the function $x - a$ is a uniformizer. If $f_1 = A_1 + B_1y$ is $0$ at $(a, b)$, then $A_1 - B_1y$ is not $0$ there. Otherwise $A_1(a) = 0$ and $2bB_1(a) = 0$, and $A_1$ and $B_1$ would have a common root. So $f_1$ has the same order as its norm. The tests check that every divisor has degree $0$, that products give sums, and that lines give @eq:cdiv-three-points.
 
 For $y - x$ on $y^2 = x^3 - x$ over $\mathbb{F}_7$ the program finds order $1$ at $(0, 0)$, order $-3$ at $O$, and the sum $2$ at other points. By hand: $N = x^2 - (x^3 - x) = -x(x^2 - x - 1)$, and $x^2 - x - 1$ has no root in $\mathbb{F}_7$, since its discriminant $5$ is not a square. Its two roots in $\overline{\mathbb{F}}_7$ give the other two points on the line $y = x$.
 

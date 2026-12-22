@@ -4,7 +4,7 @@ title: Coverings
 
 ## Pulling back a differential
 
-Let $\varphi : C \to C'$ be a nonconstant morphism of curves. How are the two genera related? Both are given by the degree of a differential. So we take a differential on $C'$, pull it back to $C$, and count its zeros and poles.
+Let $\varphi : C \to C'$ be a nonconstant morphism of curves. To compare the two genera we take a differential on $C'$, pull it back to $C$, and count its zeros and poles.
 
 In this section $\operatorname{char} k = 0$. Let $\omega = f \, ds$ be a rational differential on $C'$. We put $\varphi^*\omega = \varphi^*f \cdot d(\varphi^*s)$. This does not depend on $f$ and $s$. To see this, regard $k(C')$ as a subfield of $k(C)$. If $s \in k(C')$ is not constant and $g \in k(C')$, then $g$ is algebraic over $k(s)$. The minimal polynomial of $g$ gives $dg = h \, ds$ with $h \in k(C')$, and this is the same calculation on $C'$ and on $C$.
 
@@ -28,7 +28,7 @@ $$ \operatorname{div}(\varphi^*\omega) = \varphi^*(\operatorname{div}\omega) + \
 The two divisors of differentials have finitely many terms, so the last sum is finite too. We take degrees. By @prop:cdiv-canonical and @cor:cdiv-canonical-degree the left side has degree $2g(C) - 2$, and $\operatorname{div}\omega$ has degree $2g(C') - 2$. The pullback multiplies the degree by $n$ (@eq:cdiv-pullback).
 :::
 
-So the genus of $C$ can be read from the genus of $C'$, the degree, and the ramification. Since $2g(C) - 2$ and $2g(C') - 2$ are even, the sum of the $e_p - 1$ is always even.
+Since $2g(C) - 2$ and $2g(C') - 2$ are even, the sum of the $e_p - 1$ is always even.
 
 ## Double coverings of the line
 

@@ -10,10 +10,10 @@ A **smooth projective curve** is a [[projective-variety|projective variety]] tha
 
 In this chapter the word *curve* and the letter $C$ mean a smooth projective curve, unless we say otherwise. The line $\mathbb{P}^1$ is a curve. By @cor:bzt-smooth-irreducible the zero set $V(F) \subseteq \mathbb{P}^2$ of a smooth form $F$ of degree $d \ge 1$ is a curve, and we call it a *smooth plane curve* of degree $d$. We use two facts again and again. A closed subset of $C$ that is not $C$ is finite, by the definition of the dimension. And two nonempty open subsets of $C$ meet, since $C$ is irreducible.
 
-Let $p \in C$. The local ring $\mathcal{O}_{C,p}$ consists of the functions in $k(C)$ that are regular at $p$. Its field of fractions is $k(C)$, and its Krull dimension is $1$. Since $p$ is a smooth point, $\mathcal{O}_{C,p}$ is a [[regular-local-ring|regular local ring]] (@thm:tspc-cotangent). A regular local ring of dimension $1$ is a [[discrete-valuation-ring|discrete valuation ring]] (A7, @prop:rlr-dimension-one). So there is a function $t \in \mathcal{O}_{C,p}$ that generates the maximal ideal $\mathfrak{m}_p$, and each nonzero $f \in k(C)$ is $f = t^n u$ with exactly one integer $n$ and one unit $u$ of $\mathcal{O}_{C,p}$ (A7, @lem:dede-powers for $f \in \mathcal{O}_{C,p}$, and quotients in general).
+Let $p \in C$. The local ring $\mathcal{O}_{C,p}$ consists of the functions in $k(C)$ that are regular at $p$. Its field of fractions is $k(C)$, and its Krull dimension is $1$. Since $p$ is a smooth point, $\mathcal{O}_{C,p}$ is a [[regular-local-ring|regular local ring]] (@thm:tspc-cotangent). A regular local ring of dimension $1$ is a [[discrete-valuation-ring|discrete valuation ring]] (A7, @prop:rlr-dimension-one). So there is a function $t \in \mathcal{O}_{C,p}$ that generates the maximal ideal $\mathfrak{m}_p$. Each nonzero $f \in k(C)$ is $f = t^n u$ with exactly one integer $n$ and one unit $u$ of $\mathcal{O}_{C,p}$. For $f \in \mathcal{O}_{C,p}$ this is A7, @lem:dede-powers, and in general $f$ is a quotient of two such functions.
 
 ::: definition def:cdiv-order (Order at a point)
-The **order of a function at a point** $p \in C$ is this number $n$ for a nonzero $f \in k(C)$, written $\operatorname{ord}_p f$. We put $\operatorname{ord}_p 0 = \infty$. A function $t$ with $\operatorname{ord}_p t = 1$ is a [[uniformizer|uniformizer]] at $p$. If $n > 0$, then $p$ is a *zero* of $f$ of order $n$. If $n < 0$, then $p$ is a *pole* of $f$ of order $-n$.
+The **order at a point** $p \in C$ of a nonzero function $f \in k(C)$ is this number $n$, written $\operatorname{ord}_p f$. We put $\operatorname{ord}_p 0 = \infty$. A function $t$ with $\operatorname{ord}_p t = 1$ is a [[uniformizer|uniformizer]] at $p$. If $n > 0$, then $p$ is a *zero* of $f$ of order $n$. If $n < 0$, then $p$ is a *pole* of $f$ of order $-n$.
 :::
 
 The order is a [[discrete-valuation|discrete valuation]], so
@@ -70,8 +70,6 @@ So a birational map of smooth projective curves is an isomorphism. For surfaces 
 
 ## Points are valuation rings
 
-The function field knows the points of $C$ too.
-
 ::: proposition prop:cdiv-points (Points and discrete valuation rings)
 The map $p \mapsto \mathcal{O}_{C,p}$ is a bijection from the points of $C$ to the discrete valuation rings $V$ with $k \subseteq V$ and field of fractions $k(C)$.
 :::
@@ -84,11 +82,11 @@ The map $p \mapsto \mathcal{O}_{C,p}$ is a bijection from the points of $C$ to t
 Suppose that $V$ contains an element $f \notin \mathcal{O}_{C,p}$. Then $f = t^{-n}u$ with a uniformizer $t$ at $p$, a unit $u$ and $n \ge 1$. So $t^{-1} = t^{n - 1}u^{-1}f \in V$, and $V$ contains all $t^{m}u'$ with $m \in \mathbb{Z}$ and units $u'$ of $\mathcal{O}_{C,p}$. Then $V = k(C)$, but a discrete valuation ring is not a field. Hence $V = \mathcal{O}_{C,p}$.
 :::
 
-For $k(t)$ this says that its discrete valuation rings over $k$ are the rings of the points $a \in k$, and one more, the ring of $\infty$. The proof uses that $k$ is algebraically closed: the ideal of a point has the residue field $k$.
+For $k(t)$ this says that its discrete valuation rings over $k$ are the rings of the points $a \in k$, and one more, the ring of $\infty$.
 
 ## Every field has a curve
 
-Let $M$ be a finitely generated extension field of $k$ of transcendence degree $1$. We look for a curve with this function field. By @thm:vdim-hypersurface-model there is a plane curve, but it may have singular points. The integral closure removes them. It works on one affine piece at a time, and the problem is to join two pieces in one projective space.
+Let $M$ be a finitely generated extension field of $k$ of transcendence degree $1$. We look for a curve with this function field. By @thm:vdim-hypersurface-model there is a plane curve, but it may have singular points. The integral closure removes them.
 
 ::: theorem thm:cdiv-model (The smooth projective model)
 Let $M$ be a finitely generated extension field of $k$ with $\operatorname{trdeg}_k M = 1$. There is a smooth projective curve $C$ with $k(C) \cong M$ as $k$-algebras, and any two such curves are isomorphic. The points of $C$ correspond to the discrete valuation rings $V$ with $k \subseteq V$ and field of fractions $M$.
@@ -122,7 +120,7 @@ It has one or two points over $x = \infty$, those with $u = 0$ and $c^2 = \tilde
 $$ \operatorname{ord}_O x = -2 , \qquad \operatorname{ord}_O y = \operatorname{ord}_O (c \, u^{-m - 1}) = -(2m + 1) . $$ {#eq:cdiv-hyperelliptic-orders}
 :::
 
-Here $N = m + 1$ is enough: the equation $y^2 - h(x) = 0$ has the coefficient $a_2 = -h$ of degree at most $2N$, and step 4 needs only $\deg a_l \le Nl$. For $m = 1$ and $\deg h = 3$ the list is $1, x, x^2, y$, and $C$ lies in $\mathbb{P}^3$, while the plane cubic $y^2z = h(x, z)$ is already smooth. For $m \ge 2$ the projective closure of $y^2 = h(x)$ in $\mathbb{P}^2$ is *not* the smooth model. If $\deg h = 2m + 1 \ge 5$, its equation is $y^2z^{2m - 1} = \dots$, and in the piece $y = 1$ every term has degree at least $2$ in $x$ and $z$. So $[0 : 1 : 0]$ is a singular point. The same holds for $\deg h = 2m + 2 \ge 4$. The smooth model needs more room than the plane, and Section 8.8 shows that no other smooth plane curve can help if $m = 2$.
+Here $N = m + 1$ is enough: the equation $y^2 - h(x) = 0$ has the coefficient $a_2 = -h$ of degree at most $2N$, and step 4 needs only $\deg a_l \le Nl$. For $m \ge 2$ the projective closure of $y^2 = h(x)$ in $\mathbb{P}^2$ is *not* the smooth model. If $\deg h = 2m + 1 \ge 5$, its equation is $y^2z^{2m - 1} = \dots$, and in the piece $y = 1$ every term has degree at least $2$ in $x$ and $z$. So $[0 : 1 : 0]$ is a singular point. The same holds for $\deg h = 2m + 2 \ge 4$. Section 8.8 shows that for $m = 2$ the smooth model is not isomorphic to any smooth plane curve.
 
 ::: check chk:cdiv-curves
 1. Find $\operatorname{ord}_p(y - x)$ for $p = (0, 0)$, $p = (1, 0)$ and $p = O$ on $y^2 = x^3 - x$, $\operatorname{char} k \ne 2$.

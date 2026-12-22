@@ -139,6 +139,6 @@ example {R M : Type*} [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
 ## Talk about it
 
 - Explain to a friend why a function on $y^2 = x^3 - x$ cannot have one simple pole and no other pole, although a function on the line can.
-- Discuss with your group: the genus was defined here as a defect, as a number of conditions on polar parts, and as a dimension of a space of differentials. Which of the three would you take to compute the genus of a given curve?
+- Discuss with your group: the genus was defined here as a defect, as a count of the conditions on polar parts, and as a dimension of a space of differentials. Which of the three would you take to compute the genus of a given curve?
 - Teach the main idea in your own words: why does a second space of functions, $L(K - D)$, appear in a formula for the dimension of $L(D)$?
 - Project: take the curves $y^2 = x^5 + ax + b$ over $\mathbb{F}_p$ for some small primes and count their points as in @exr:cdiv-count-points, with the point $O$. How does the distance from $p + 1$ compare with the cubics?

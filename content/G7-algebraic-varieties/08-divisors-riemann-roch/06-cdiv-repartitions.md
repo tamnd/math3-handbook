@@ -12,22 +12,22 @@ On the line the answer is always yes. Choose the polar parts $\sum_{j \ge 1} c_{
 Polar parts at the four points $0$, $1$, $3$ and $4$ of the line, and one function that has all of them. It is the sum $\frac{1}{t} - \frac{1}{t - 1} + \frac{1}{(t - 3)^2} - \frac{1}{t - 4}$. On a curve of positive genus such a function need not exist.
 :::
 
-On the cubic the answer can be no. No function has the polar part $1/w$ at $O$ and no other pole, where $w = x/y$ is the uniformizer. We now measure how many choices of polar parts are impossible.
+On the cubic the answer can be no. No function has the polar part $1/w$ at $O$ and no other pole, where $w = x/y$ is the uniformizer.
 
 ::: definition def:cdiv-repartition (Repartition)
 A **repartition** on $C$ is a family $r = (r_p)_{p \in C}$ of functions $r_p \in k(C)$ such that $r_p \in \mathcal{O}_{C,p}$ for all but finitely many $p$. The set of the repartitions is $\mathcal{R}$. For a divisor $D$ let
 $$ \mathcal{R}(D) = \{ r \in \mathcal{R} : \operatorname{ord}_p r_p \ge -n_p(D) \ \text{for all } p \in C \} . $$ {#eq:cdiv-repartition-space}
 :::
 
-So a repartition chooses one function for each point, and only its behaviour at that point will matter. We add repartitions and multiply them point by point. A function $f \in k(C)$ has only finitely many poles, so the constant family $r_p = f$ is a repartition. In this way $k(C) \subseteq \mathcal{R}$, and $\mathcal{R}$ is a vector space over $k(C)$. We have $\mathcal{R}(D) \cap k(C) = L(D)$.
+We add repartitions and multiply them point by point. A function $f \in k(C)$ has only finitely many poles, so the constant family $r_p = f$ is a repartition. In this way $k(C) \subseteq \mathcal{R}$, and $\mathcal{R}$ is a vector space over $k(C)$. We have $\mathcal{R}(D) \cap k(C) = L(D)$.
 
-Take $D = 0$. Two repartitions have the same polar parts if they differ by an element of $\mathcal{R}(0)$. So the polar parts of $r$ belong to a function if and only if $r \in \mathcal{R}(0) + k(C)$. The quotient $\mathcal{R}/(\mathcal{R}(0) + k(C))$ measures how far the answer to our question is from yes. We treat all divisors at once.
+Take $D = 0$. Two repartitions have the same polar parts if they differ by an element of $\mathcal{R}(0)$. So the polar parts of $r$ belong to a function if and only if $r \in \mathcal{R}(0) + k(C)$. The quotient $\mathcal{R}/(\mathcal{R}(0) + k(C))$ measures how far the answer to our question is from yes.
 
 ::: definition def:cdiv-index (Index of speciality)
 Let $C$ have genus $g$. The **index of speciality** of a divisor $D$ is $i(D) = l(D) - \deg D - 1 + g$.
 :::
 
-By Riemann's theorem $i(D) \ge 0$ for all $D$, and $i(D) = 0$ if $\deg D$ is large. A divisor with $i(D) > 0$ is called *special*. The definition is only a name for the missing term. The next result gives it a meaning.
+By Riemann's theorem $i(D) \ge 0$ for all $D$, and $i(D) = 0$ if $\deg D$ is large. A divisor with $i(D) > 0$ is called *special*.
 
 ::: lemma lem:cdiv-index-step (Two divisors)
 If $D \le E$, then
@@ -81,8 +81,6 @@ is injective. Hence $2 \, l(nq) \le i(D - nq)$. On the left we use Riemann's the
 $$ 2(n + 1 - g) \le n - \deg D - 1 + g . $$ {#eq:cdiv-dual-count}
 This is false if $n$ is large.
 :::
-
-The proof compares two growth rates: $2n$ on the left and $n$ on the right. Each new independent form would add another $n$ on the left.
 
 ## The canonical class
 

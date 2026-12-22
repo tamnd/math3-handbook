@@ -28,15 +28,17 @@ have poles of order $2$ and $3$ at $O$.
 
 *All functions with poles only at $O$.* A function that is regular on $U$ lies in the coordinate ring $k[U] = k[x, y]/(y^2 - x^3 + x)$ (@thm:mrat-affine-regular). There we can replace $y^2$ by $x^3 - x$. So each such function is $P(x) + yQ(x)$ with polynomials $P$ and $Q$. If $P$ has degree $a$, then $P(x)$ has a pole of the even order $2a$ at $O$. If $Q$ has degree $b$, then $yQ(x)$ has a pole of the odd order $2b + 3$. The two orders are different, so the terms cannot cancel. The function has a pole of the larger one of the two orders. It is never $1$.
 
-So no function on $C$ has a pole of order $1$ at $O$ and no other pole. The orders of the zeros and poles would balance, for example a zero at one point and a pole at another, and still there is no such function. In Section 8.3 the same follows for every other point of $C$.
+So no function on $C$ has a pole of order $1$ at $O$ and no other pole. In Section 8.3 the same follows for every other point of $C$.
 
 ## What decides?
+
+We compare three curves in @fig:cdiv-gaps.
 
 ::: figure fig:cdiv-gaps {fig=g7-cdiv-gaps width=0.95}
 The orders of the poles at the point at infinity that functions without other poles have. On the line $n = 0, 1, 2, \dots$ all occur. On $y^2 = x^3 - x$ the order $1$ is missing. On $y^2 = x^5 - 1$ the orders $1$ and $3$ are missing, if $\operatorname{char} k \ne 2, 5$.
 :::
 
-@fig:cdiv-gaps compares three curves. On $y^2 = x^5 - 1$ the functions $x$ and $y$ have poles of order $2$ and $5$ at the one point at infinity, and the argument above gives the missing orders $1$ and $3$. We shall see that the *number* of missing orders does not depend on the point. It is a number that belongs to the curve, and we call it the genus. It is $0$ for the line, $1$ for the cubic, and $2$ for the third curve. The points of $C$ and the functions on $C$ are objects over any field $k$, and no picture of a surface with handles is needed.
+On $y^2 = x^5 - 1$ the functions $x$ and $y$ have poles of order $2$ and $5$ at the one point at infinity, and the argument above gives the missing orders $1$ and $3$. We shall see that the *number* of missing orders does not depend on the point. It is a number that belongs to the curve, and we call it the genus. It is $0$ for the line, $1$ for the cubic, and $2$ for the third curve.
 
 A word about pictures. The real points of $y^2 = x^3 - x$ form an oval and a branch. This picture shows tangents and secants well. But it shows only a few of the points over $\mathbb{C}$, and nothing at all over $\overline{\mathbb{F}}_p$. When we count zeros of a function, we count points with coordinates in $k$.
 

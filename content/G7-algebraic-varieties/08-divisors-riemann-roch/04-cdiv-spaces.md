@@ -22,8 +22,6 @@ For every divisor $D$ and every point $p$ we have $L(D) \subseteq L(D + p)$ and 
 Let $n = n_p(D)$, and let $t$ be a uniformizer at $p$. For $f \in L(D + p)$ the function $t^{n + 1}f$ is regular at $p$. The map $f \mapsto (t^{n + 1}f)(p)$ from $L(D + p)$ to $k$ is linear. Its kernel consists of the $f$ with $\operatorname{ord}_p f \ge -n$, so it is $L(D)$.
 :::
 
-At this stage $l(D)$ could still be infinite. The next result excludes this.
-
 ::: proposition prop:cdiv-bound (An upper bound)
 If $\deg D \ge -1$, then $l(D) \le \deg D + 1$. In particular $l(D)$ is finite for every divisor $D$.
 :::
@@ -94,13 +92,12 @@ which is a morphism by @prop:cdiv-extend. Another basis changes it by a projecti
 
 Suppose that $|D|$ has no base point. Let $p \in C$, $n = n_p(D)$, and let $t$ be a uniformizer at $p$. The functions $g_i = t^nf_i$ are regular at $p$, and they are not all $0$ at $p$. So $\varphi_D = [g_0 : \dots : g_r]$ near $p$. For a linear form $\sum a_iX_i \ne 0$ and $f = \sum a_if_i$ we have $\operatorname{ord}_p \sum a_ig_i = \operatorname{ord}_p f + n$. Hence
 $$ \text{the hyperplane } \sum a_iX_i = 0 \text{ cuts out the divisor } \operatorname{div} f + D \text{ of } |D| . $$ {#eq:cdiv-hyperplanes}
-In this way the divisors of $|D|$ are the hyperplane sections, counted with multiplicity.
 
 ::: example ex:cdiv-maps (Three maps)
 For $D = d[\infty]$ on $\mathbb{P}^1$ and $d \ge 1$ the map is $t \mapsto [1 : t : \dots : t^d]$, and the image is the rational normal curve of degree $d$. On $y^2 = x^3 - x$ the divisor $2O$ gives $[1 : x]$, a map of degree $2$ to $\mathbb{P}^1$. The divisor $3O$ gives $[1 : x : y]$. This is the plane cubic itself, and the divisors of $|3O|$ are its line sections.
 :::
 
-When is $\varphi_D$ an isomorphism onto its image? Two things can go wrong. Two points can have the same image, and the map can have derivative $0$ at a point, as $t \mapsto (t^2, t^3)$ at $0$. If neither happens, then $\varphi_D$ is an isomorphism onto its image.
+When is $\varphi_D$ an isomorphism onto its image? Two things can go wrong. Two points can have the same image, and the map can have derivative $0$ at a point, as $t \mapsto (t^2, t^3)$ at $0$.
 
 ::: lemma lem:cdiv-closed-embedding (Test for an embedding)
 Let $\varphi : C \to \mathbb{P}^r$ be an injective morphism. Suppose that for each $p \in C$ there is a rational function $g$ on $\mathbb{P}^r$ that is regular at $\varphi(p)$ and has $\operatorname{ord}_p(\varphi^*g) = 1$. Then $C' = \varphi(C)$ is a smooth projective curve, and $\varphi : C \to C'$ is an isomorphism.

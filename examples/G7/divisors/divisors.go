@@ -123,8 +123,6 @@ func (c Curve) Over(x int) []Point {
 	return r
 }
 
-// region divisor
-
 // Order returns the order of f, not 0, at a point with coordinates in F_p.
 func (c Curve) Order(f Func, q Point) int {
 	m, a := c.split(f.A, q.X)
@@ -139,6 +137,8 @@ func (c Curve) Order(f Func, q Point) int {
 	n, _ = c.split(c.Norm(f), q.X)
 	return n - r
 }
+
+// region divisor
 
 // Div returns the divisor of f, not 0.
 func (c Curve) Div(f Func) Divisor {

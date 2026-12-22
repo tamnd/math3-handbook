@@ -180,7 +180,7 @@ $$ 2g - 2 = n(2g' - 2) + \sum_p(e_p - 1) \ge 2g' - 2 . $$
 We say that a linear map has *finite rank* if its image has finite dimension. The trace is linear on the maps $A \to A$ of finite rank. If $X : U \to U'$ and $Y : U' \to U$ are linear and one of them has finite rank, then $\operatorname{Tr}(XY) = \operatorname{Tr}(YX)$. It is enough to see this for a map of rank $1$, and there both sides are the same value of a linear form.
 
 1. The kernel of $1 - \pi$ is $A$. So the image of the map $(1 - \pi)g : A \to V$ is isomorphic to $(gA + A)/A$, and the map has finite rank for all $g \in k(C)$. For $a \in A$ we have $T_fT_g(a) = \pi f\pi g a = \pi fga - \pi f(1 - \pi)ga$. Since $fg = gf$,
-$$ [T_f, T_g] = \pi g(1 - \pi)f - \pi f(1 - \pi)g \qquad \text{on } A , $$ {#eq:cdiv-tate-commutator}
+$$ [T_f, T_g] = \pi g(1 - \pi)f - \pi f(1 - \pi)g \qquad \text{on } A , $$
    and both terms have finite rank.
 
    *Independence of $\pi$.* Let $\pi'$ be another projection and $T'_f = T_f + X_f$, so $X_f = (\pi' - \pi)f$ on $A$. The map $\pi' - \pi$ is $0$ on $A$, and $(fA + A)/A$ has finite dimension. So $X_f$ has finite rank. Then $[T'_f, T'_g] - [T_f, T_g] = [X_f, T_g] + [T_f, X_g] + [X_f, X_g]$, and each commutator with a map of finite rank has trace $0$.
@@ -188,8 +188,8 @@ $$ [T_f, T_g] = \pi g(1 - \pi)f - \pi f(1 - \pi)g \qquad \text{on } A , $$ {#eq:
    *Finite change.* Let $\pi' : V \to A'$ and $\rho : A' \to A$ be projections, and take $\pi = \rho\pi'$ for $A$. Let $T'_f$ belong to $A'$. The map $T_f\rho$ on $A'$ differs from $T'_f$ by a map of finite rank: on $A$ the difference is $(1 - \rho)\pi'f$, and $1 - \rho$ has finite rank on $A'$. The kernel of $\rho$ has finite dimension. As before, $\operatorname{Tr}[T'_f, T'_g] = \operatorname{Tr}[T_f\rho, T_g\rho]$. Since $\rho$ is the identity on $A$, $[T_f\rho, T_g\rho] = [T_f, T_g]\rho$, and its trace is $R_A(f, g)$.
 
 2. Choose complements: $V = V_1 \oplus V_2 \oplus V_3 \oplus V_4$ with $A \cap B = V_1$, $A = V_1 \oplus V_2$ and $B = V_1 \oplus V_3$. Then $A + B = V_1 \oplus V_2 \oplus V_3$. Let $e_i$ be the projection to $V_i$. For a set $I$ of indices let $V_I$ be the sum of the $V_i$ with $i \in I$. It is stable if and only if $e_jfe_i$ has finite rank for all $f$ and all $i \in I$, $j \notin I$. For $A$ these are the pairs $(i, j) = (1, 3), (1, 4), (2, 3), (2, 4)$, and for $B$ the pairs $(1, 2), (1, 4), (3, 2), (3, 4)$. The pairs for $A \cap B$ are $(1, 2), (1, 3), (1, 4)$, and those for $A + B$ are $(1, 4), (2, 4), (3, 4)$. All of them occur in the first two lists. So $A \cap B$ and $A + B$ are stable. For each pair in the lists put
-$$ c_{ij} = \operatorname{Tr}(e_ige_jfe_i) - \operatorname{Tr}(e_ife_jge_i) . $$ {#eq:cdiv-tate-blocks}
-   By @eq:cdiv-tate-commutator $R_{V_I}(f, g)$ is the sum of the $c_{ij}$ with $i \in I$ and $j \notin I$. So
+$$ c_{ij} = \operatorname{Tr}(e_ige_jfe_i) - \operatorname{Tr}(e_ife_jge_i) . $$
+   By the formula for $[T_f, T_g]$ in part 1, $R_{V_I}(f, g)$ is the sum of the $c_{ij}$ with $i \in I$ and $j \notin I$. So
 $$ R_A + R_B - R_{A \cap B} - R_{A + B} = c_{23} + c_{32} . $$
    For the pairs $(2, 3)$ and $(3, 2)$ all four blocks have finite rank. We have $\operatorname{Tr}(e_2ge_3 \cdot e_3fe_2) = \operatorname{Tr}(e_3fe_2 \cdot e_2ge_3)$, and the same with $f$ and $g$ exchanged. So $c_{23} + c_{32} = 0$.
 
@@ -204,9 +204,9 @@ $$ R_A + R_B - R_{A \cap B} - R_{A + B} = c_{23} + c_{32} . $$
 4. Let $\omega = h \, dt = h_1 \, ds$ with two uniformizers $t$ and $s$. Then $h_1 = h \, dt/ds$. We apply part 3 to $f = h$ and $g = t$, once with the uniformizer $t$ and once with $s$. The number $R_{\mathcal{O}}(h, t)$ is the coefficient of $t^{-1}$ in $h$, and it is the coefficient of $s^{-1}$ in $h \, dt/ds = h_1$. So the two residues agree. The same argument shows $\operatorname{Res}_p(f \, dg) = R_{\mathcal{O}}(f, g)$ for all $f, g \in k(C)$.
 
 5. *The local parts.* The space $A = \mathcal{R}(0)$ is stable, since $f\mathcal{R}(0) = \mathcal{R}(-\operatorname{div} f)$ and $\dim_k \mathcal{R}(E)/\mathcal{R}(D)$ is finite for $D \le E$. We use a projection $\pi_p : k(C) \to \mathcal{O}_{C,p}$ at every point, and these form a projection $\pi : \mathcal{R} \to \mathcal{R}(0)$. Then $T_f$ and $T_g$ act at each point separately. If $f$ and $g$ are regular at $p$, then their parts at $p$ commute. This holds for all but finitely many $p$. So
-$$ R_{\mathcal{R}(0)}(f, g) = \sum_{p \in C} R_{\mathcal{O}_{C,p}}(f, g) = \sum_{p \in C}\operatorname{Res}_p(f \, dg) . $$ {#eq:cdiv-tate-sum}
+$$ R_{\mathcal{R}(0)}(f, g) = \sum_{p \in C} R_{\mathcal{O}_{C,p}}(f, g) = \sum_{p \in C}\operatorname{Res}_p(f \, dg) . $$
 
-   *The global part.* On $B = k(C)$ and on $V = \mathcal{R}$ the maps $T_f$ are multiplications. So $R_B = R_V = 0$. The space $A \cap B = L(0) = k$ has finite dimension, and by the finite change from the space $0$ we get $R_{A \cap B} = 0$. The space $A + B = \mathcal{R}(0) + k(C)$ has the codimension $i(0) = g$ in $\mathcal{R}$ by @prop:cdiv-index, so $R_{A + B} = R_V = 0$. By part 2, $R_A = 0$. With @eq:cdiv-tate-sum the sum of the residues of $f \, dg$ is $0$. Every rational differential is $f \, dx$ with a fixed $x$ with $dx \ne 0$.
+   *The global part.* On $B = k(C)$ and on $V = \mathcal{R}$ the maps $T_f$ are multiplications. So $R_B = R_V = 0$. The space $A \cap B = L(0) = k$ has finite dimension, and by the finite change from the space $0$ we get $R_{A \cap B} = 0$. The space $A + B = \mathcal{R}(0) + k(C)$ has the codimension $i(0) = g$ in $\mathcal{R}$ by @prop:cdiv-index, so $R_{A + B} = R_V = 0$. By part 2, $R_A = 0$. By the formula for the local parts the sum of the residues of $f \, dg$ is $0$. Every rational differential is $f \, dx$ with a fixed $x$ with $dx \ne 0$.
 :::
 
 ::: solution exr:cdiv-count-points
