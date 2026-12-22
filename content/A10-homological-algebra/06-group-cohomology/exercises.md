@@ -7,7 +7,7 @@ Find $H^n(C_5, \mathbb{Z})$, $H_n(C_5, \mathbb{Z})$ and $H^n(C_5, \mathbb{Q})$ f
 :::
 
 ::: exercise exr:grco-degree-one {level=1}
-Let $G$ act trivially on $\mathbb{Z}$. Show that $H^1(G, \mathbb{Z}) = 0$ for a finite group $G$. Find an infinite group with $H^1(G, \mathbb{Z}) = 0$.
+Let $\mathbb{Z}$ be the trivial $G$-module. Show that $H^1(G, \mathbb{Z}) = 0$ for a finite group $G$. Find an infinite group with $H^1(G, \mathbb{Z}) = 0$.
 :::
 
 ::: exercise exr:grco-permutation {level=1}
@@ -22,7 +22,7 @@ Let $f\colon C_n \to A$ be a crossed homomorphism, and let $s$ be a generator wi
 :::
 
 ::: exercise exr:grco-four-group {level=2}
-Let $V = C_2 \times C_2$ act trivially on $\mathbb{F}_2$. For a normalized cocycle $f$ let $q(v) = f(v, v)$.
+Let $V = C_2 \times C_2$, and let $\mathbb{F}_2$ be the trivial $V$-module. For a normalized cocycle $f$ let $q(v) = f(v, v)$.
 
 1. Show that $q$ depends only on the class of $f$, and that $q(v)$ is the square of each lift of $v$ in the extension of $f$.
 2. Show that a class with $q = 0$ is $0$, and that $q$ can be each function on $V$ with $q(0) = 0$. So $H^2(V, \mathbb{F}_2)$ has eight elements.

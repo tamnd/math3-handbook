@@ -12,7 +12,7 @@ The **restriction** $\operatorname{res}\colon H^n(G, A) \to H^n(H, A)$ is the ma
 
 Now let $B$ be an $H$-module. The **coinduced module** is the $G$-module
 $$ \operatorname{Coind}_H^G B = \operatorname{Hom}_H(\mathbb{Z}[G], B) = \{ \varphi\colon G \to B : \varphi(hx) = h\varphi(x) \text{ for } h \in H \} , \qquad (g\varphi)(x) = \varphi(xg) . $$ {#eq:grco-coinduced}
-Such a $\varphi$ is given by its values on representatives of the cosets $Hx$, so $\operatorname{Coind}_H^GB$ is a product of copies of $B$, one for each coset. The group $G$ moves the copies (@fig:grco-shapiro). For $H = 1$ it is the module of all functions $G \to B$.
+Such a $\varphi$ is given by its values on representatives of the cosets $Hx$, so $\operatorname{Coind}_H^GB$ is a product of copies of $B$, one for each coset. The group $G$ moves the copies (@fig:grco-shapiro). For $H = 1$ it is the module of all functions $G \to B$. The next theorem is known as **Shapiro's lemma**.
 
 ::: figure fig:grco-shapiro {fig=a10-grco-shapiro width=0.95}
 The coinduced module for $G = C_6$ and $H = \{1, s^3\}$, with a trivial $H$-module $B$. A function in it is constant on each coset of $H$, so it consists of three values. The generator $s$ moves the values in a circle. A function that $G$ fixes has one value, and this value is an element of $B$.

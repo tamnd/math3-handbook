@@ -6,7 +6,7 @@ title: Invariants and their derived functors
 
 Let $G$ be a group. A *$G$-module* is an abelian group $A$ on which $G$ acts by automorphisms. This is the same as a left module over the group ring $\mathbb{Z}[G]$, whose elements are the finite sums $\sum n_g g$. We write $\operatorname{Hom}_G$ and $\otimes_G$ for $\operatorname{Hom}_{\mathbb{Z}[G]}$ and $\otimes_{\mathbb{Z}[G]}$. The group $\mathbb{Z}$ with $gn = n$ is the *trivial module*. The homomorphism $\varepsilon\colon \mathbb{Z}[G] \to \mathbb{Z}$ with $\varepsilon(g) = 1$ is the augmentation. Its kernel $I_G$ is the augmentation ideal, and the elements $g - 1$ with $g \neq 1$ are a basis of $I_G$ as an abelian group.
 
-A $G$-module $A$ has a largest submodule and a largest quotient on which $G$ acts trivially. They are the *invariants* and the **coinvariants**
+A $G$-module $A$ has a largest submodule and a largest quotient on which every $g \in G$ acts as the identity. They are the *invariants* and the **coinvariants**
 $$ A^G = \{ a \in A : ga = a \text{ for all } g \in G \} , \qquad A_G = A/I_GA . $$
 A homomorphism $\mathbb{Z} \to A$ of $G$-modules is the choice of an invariant, so $A^G = \operatorname{Hom}_G(\mathbb{Z}, A)$. In the same way $A_G = \mathbb{Z} \otimes_G A$. So $A \mapsto A^G$ is left exact, and $A \mapsto A_G$ is right exact.
 
@@ -84,7 +84,7 @@ $$ (da)(g) = ga - a , \qquad (df)(g, h) = gf(h) - f(gh) + f(g) , $$
 $$ (df)(g, h, k) = gf(h, k) - f(gh, k) + f(g, hk) - f(g, h) . $$ {#eq:grco-low}
 A cocycle of degree $1$ is a function $f\colon G \to A$ with
 $$ f(gh) = f(g) + gf(h) . $$ {#eq:grco-crossed}
-It is called a **crossed homomorphism**. The coboundaries $g \mapsto ga - a$ are the *principal* crossed homomorphisms. If $G$ acts trivially on $A$, then a crossed homomorphism is a homomorphism, the principal ones are $0$, and $H^1(G, A) = \operatorname{Hom}(G, A)$.
+It is called a **crossed homomorphism**. The coboundaries $g \mapsto ga - a$ are the *principal* crossed homomorphisms. If the action of $G$ on $A$ is trivial, then a crossed homomorphism is a homomorphism, the principal ones are $0$, and $H^1(G, A) = \operatorname{Hom}(G, A)$.
 
 ::: lemma lem:grco-crossed (Crossed homomorphisms and the augmentation ideal)
 The formula $f(g) = \varphi(g - 1)$ gives a bijection between the homomorphisms $\varphi\colon I_G \to A$ of $G$-modules and the crossed homomorphisms $f\colon G \to A$.

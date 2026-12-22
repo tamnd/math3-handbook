@@ -4,10 +4,10 @@ title: Products and limits
 
 ## The cup product
 
-Let $A$ and $B$ be $G$-modules. In this section $A \otimes B$ is the tensor product over $\mathbb{Z}$, with the action $g(a \otimes b) = ga \otimes gb$. The product of an invariant of $A$ and an invariant of $B$ is an invariant of $A \otimes B$. We extend this product to all degrees.
+Let $A$ and $B$ be $G$-modules. In this section $A \otimes B$ is the tensor product over $\mathbb{Z}$, with the action $g(a \otimes b) = ga \otimes gb$. The product of an invariant of $A$ and an invariant of $B$ is an invariant of $A \otimes B$. The **cup product in group cohomology** extends this product to all degrees.
 
 ::: definition def:grco-cup (Cup product)
-Let $x \in C^p(G, A)$ and $y \in C^q(G, B)$. Their **cup product** $x \cup y \in C^{p+q}(G, A \otimes B)$ is
+Let $x \in C^p(G, A)$ and $y \in C^q(G, B)$. Their *cup product* $x \cup y \in C^{p+q}(G, A \otimes B)$ is
 $$ (x \cup y)(g_1, \dots, g_{p+q}) = x(g_1, \dots, g_p) \otimes g_1 \cdots g_p \, y(g_{p+1}, \dots, g_{p+q}) . $$ {#eq:grco-cup}
 :::
 
@@ -52,7 +52,7 @@ are isomorphisms for $i \geq 1$, and they are onto for $i = 0$. Let $t = \delta\
 
 ## Profinite groups
 
-A *profinite group* is a limit $G = \varprojlim G_i$ of finite groups. It has the topology in which the kernels of the maps $G \to G_i$ and their finite intersections are a base of neighborhoods of $1$. So the open normal subgroups $U$ form such a base, each $G/U$ is finite, and $G = \varprojlim G/U$. The group is compact, since it is a closed subset of a product of finite sets. Two examples are $\widehat{\mathbb{Z}} = \varprojlim \mathbb{Z}/n$ and the Galois group of an infinite Galois extension.
+A *profinite group* is a limit $G = \varprojlim G_i$ of finite groups. It has the topology in which the kernels of the maps $G \to G_i$ and their finite intersections are a base of neighborhoods of $1$. So the open normal subgroups $U$ form such a base, each $G/U$ is finite, and $G = \varprojlim G/U$. The group is compact, since it is a closed subset of a product of finite sets. Two examples are $\widehat{\mathbb{Z}} = \varprojlim \mathbb{Z}/n$ (@fig:grco-profinite) and the Galois group of an infinite Galois extension.
 
 ::: definition def:grco-discrete (Discrete module)
 Let $G$ be a profinite group. A **discrete $G$-module** is a $G$-module $A$ in which the stabilizer of each element is open. Let $C^n_c(G, A)$ be the group of the *continuous* functions $G^n \to A$, where $A$ has the discrete topology. The cohomology of the complex $C^\bullet_c(G, A)$ with the differential @eq:grco-cochain is $H^n(G, A)$.

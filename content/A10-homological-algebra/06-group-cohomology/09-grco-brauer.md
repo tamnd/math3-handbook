@@ -13,7 +13,7 @@ Let $f\colon G \times G \to L^\times$ be a normalized cocycle, written with mult
 $$ (xu_\sigma)(yu_\tau) = x \, \sigma(y) \, f(\sigma, \tau) \, u_{\sigma\tau} , \qquad x, y \in L . $$ {#eq:grco-crossed-product}
 :::
 
-So $u_\sigma x = \sigma(x)u_\sigma$ and $u_\sigma u_\tau = f(\sigma, \tau)u_{\sigma\tau}$. As in the proof of @thm:grco-extensions, the product is associative because $f$ is a cocycle, and $u_1 = 1$ because $f$ is normalized. Each $u_\sigma$ is a unit. The dimension of $A_f$ over $k$ is $n^2$.
+So $u_\sigma x = \sigma(x)u_\sigma$ and $u_\sigma u_\tau = f(\sigma, \tau)u_{\sigma\tau}$. As in the proof of @thm:grco-extensions, the product is associative because $f$ is a cocycle, and $u_1 = 1$ because $f$ is normalized. Each $u_\sigma$ is a unit. The dimension of $A_f$ over $k$ is $n^2$. For $f = 1$ and $n = 3$, @fig:grco-brauer shows $A_f$ as an algebra of matrices.
 
 ::: proposition prop:grco-crossed-product (Crossed products are central simple)
 $A_f$ is a central simple $k$-algebra of degree $n$, and $L$ splits it.
@@ -74,13 +74,13 @@ This is the crossed product for the cocycle $c_b$ of @prop:grco-cyclic-extension
 
 ## All splitting fields at once
 
-Let $k$ be a perfect field with the algebraic closure $\bar k$. Every central simple algebra $A$ over $k$ is split by a finite Galois extension: $A \otimes_k \bar k$ is a matrix algebra, and its $n^2$ matrix units lie in $A \otimes_k L$ for some finite extension $L$ of $k$, which we may enlarge to a Galois extension. So $\operatorname{Br}(k)$ is the union of the groups $\operatorname{Br}(L/k)$.
+Let $k$ be a perfect field with the algebraic closure $\bar k$. Every central simple algebra $A$ over $k$ is split by a finite Galois extension. Indeed, $A \otimes_k \bar k$ is a matrix algebra, and its matrix units lie in $A \otimes_k L$ for some finite extension $L$ of $k$. We may enlarge $L$ to a Galois extension. So $\operatorname{Br}(k)$ is the union of the groups $\operatorname{Br}(L/k)$.
 
 Let $L \subseteq M$ be two finite Galois extensions of $k$, let $f$ be a cocycle for $L$, and let $f_M(\sigma, \tau) = f(\sigma|_L, \tau|_L)$ for $\sigma, \tau \in \operatorname{Gal}(M/k)$. Then $[A_{f_M}] = [A_f]$. To see this, let $A_{f_M}$ act on $V = M \otimes_L A_f$ by $(xw_\sigma)(y \otimes a) = x\sigma(y) \otimes u_{\sigma|_L}a$. The argument for products works again: with $n = [L : k]$ and $m = [M : L]$ we have $\dim_kV = mn^2$, and the centralizer of $A_{f_M}$ has the dimension $(mn^2)^2/(mn)^2 = n^2$. So it is $A_f^{\mathrm{op}}$. By @thm:grco-profinite we get
 $$ \operatorname{Br}(k) \cong H^2(G_k, \bar k^\times) . $$ {#eq:grco-brauer-full}
 In particular every element of $\operatorname{Br}(k)$ has finite order, because $[L : k]$ kills $H^2(\operatorname{Gal}(L/k), L^\times)$. This is hard to see from the algebras. By part 2 of the last example, $\operatorname{Br}(\mathbb{F}_q) = 0$. This is Wedderburn's theorem that every finite division ring is a field, by a second road (@thm:csa-little-wedderburn).
 
-The isomorphism holds for every field, with $k_s$ in place of $\bar k$. Then one needs that each algebra has a separable splitting field, which we state without proof. We also state two deep results of arithmetic. For the field $\mathbb{Q}_p$ of $p$-adic numbers $\operatorname{Br}(\mathbb{Q}_p) \cong \mathbb{Q}/\mathbb{Z}$. For the rational numbers there is an exact sequence
+The isomorphism holds for every field, with $k_s$ in place of $\bar k$. Then one needs that each algebra has a separable splitting field, which we state without proof. We also state two results of arithmetic without proof. For the field $\mathbb{Q}_p$ of $p$-adic numbers $\operatorname{Br}(\mathbb{Q}_p) \cong \mathbb{Q}/\mathbb{Z}$. For the rational numbers there is an exact sequence
 $$ 0 \to \operatorname{Br}(\mathbb{Q}) \to \operatorname{Br}(\mathbb{R}) \oplus \bigoplus_p \operatorname{Br}(\mathbb{Q}_p) \to \mathbb{Q}/\mathbb{Z} \to 0 . $$ {#eq:grco-brauer-q}
 So an algebra over $\mathbb{Q}$ is a matrix algebra as soon as it is one over $\mathbb{R}$ and over each $\mathbb{Q}_p$. This is due to Brauer, Hasse and Noether [@brauerhassenoether1932]. A planned volume on number theory proves both.
 

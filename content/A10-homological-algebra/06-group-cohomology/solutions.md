@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:grco-h2
 1. By @prop:grco-cyclic-extensions it is $A^G/NA = \mathbb{F}_2/0$. The two extensions are $C_2 \times C_2$ and $C_4$.
-2. The classes of the integers $a$ that are coprime to $n$. If $E = \mathbb{Z}$ with the kernel $n\mathbb{Z}$ and $s$ is the image of $k$, then an element $u$ over $s$ is $k$ modulo $n$, and $u^n$ is $nk$, which is $\pm k$ times the generator of the kernel. Here $k$ can be each integer coprime to $n$.
+2. The classes of the integers $a$ that are coprime to $n$. Let $E = \mathbb{Z}$ with the kernel $n\mathbb{Z}$, and let $s$ be the image of $k$. Then an element $u$ over $s$ is $k$ modulo $n$. So $u^n$ is $nk$, which is $\pm k$ times the generator of the kernel. Here $k$ can be each integer coprime to $n$.
 3. The only automorphism of $\mathbb{Z}/2$ is $1$, and the orders are coprime. So $E \cong \mathbb{Z}/2 \times C_3 \cong C_6$.
 :::
 
@@ -139,7 +139,7 @@ If $N$ is not solvable, then $\lvert N \rvert$ is even by the theorem of Feit an
 ::: solution exr:grco-dimension-one
 1. Shift degrees in the first variable with $0 \to I_G \to \mathbb{Z}[G] \to \mathbb{Z} \to 0$: $H^{n+1}(G, A) = \operatorname{Ext}^{n+1}(\mathbb{Z}, A) \cong \operatorname{Ext}^n(I_G, A)$ for $n \geq 1$. So the condition says that $\operatorname{Ext}^n(I_G, A) = 0$ for all $n \geq 1$ and all $A$, that is, that $I_G$ is projective.
 2. For a subgroup $H$ use @thm:grco-shapiro. A finite cyclic subgroup $C_n$ with $n > 1$ has $H^2(C_n, \mathbb{Z}) \neq 0$.
-3. The main step of Stallings is a theorem on ends: a finitely generated group without elements of finite order that has more than one end is infinite cyclic or a free product of two groups $\neq 1$. Your report should say how the cohomology with values in $\mathbb{F}_2[G]$ counts the ends, and why the condition on the dimension gives more than one. The number of generators drops in both factors, and this ends an induction.
+3. The main step of Stallings is a theorem on ends. Let a finitely generated group have more than one end and no element of finite order except $1$. Then it is infinite cyclic or a free product of two groups $\neq 1$. Your report should say how the cohomology with values in $\mathbb{F}_2[G]$ counts the ends, and why the condition on the dimension gives more than one. The number of generators drops in both factors, and this ends an induction.
 :::
 
 ::: solution exr:grco-quillen

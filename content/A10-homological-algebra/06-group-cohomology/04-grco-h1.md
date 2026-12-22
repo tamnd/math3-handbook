@@ -45,7 +45,7 @@ $$ x = \frac{1}{\lvert G \rvert} \sum_{h \in G} h \ast 0 = \frac{1}{\lvert G \rv
 of the orbit of $0$ is fixed, because affine maps respect centers of mass. So $H^1(G, A) = 0$. This mean value over the group will work in every positive degree, and it only needs that $\lvert G \rvert$ is invertible on $A$ (@lem:grco-average).
 
 ::: check chk:grco-h1
-1. How many complements does $A$ have in $A \times G$, where $G$ acts trivially? When are two of them conjugate?
+1. How many complements does $A$ have in $A \times G$, where the action of $G$ on $A$ is trivial? When are two of them conjugate?
 2. The group $C_2$ exchanges the two coordinates of $A = (\mathbb{Z}/3)^2$. How many complements does $A$ have in $A \rtimes C_2$, and how many classes are there?
 3. The group $\mathbb{Z}$ acts on $\mathbb{R}$ by $n \ast x = x + n$. Which class in $H^1(\mathbb{Z}, \mathbb{R})$ is this, and why is it not $0$?
 :::

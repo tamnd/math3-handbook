@@ -2,7 +2,7 @@
 title: Group cohomology and Galois cohomology
 ---
 
-Four groups of order $8$ have a normal cyclic subgroup of order $4$ with a quotient of order $2$: $C_8$, $C_4 \times C_2$, the dihedral group $D_4$ and the quaternion group $Q_8$. @fig:grco-opening shows them. In the first two groups the quotient acts on the subgroup trivially, and in the last two it acts by inversion. So the action splits the list into two pairs. Is the list complete? And what separates the two groups of a pair, which have the same subgroup, the same quotient and the same action?
+Four groups of order $8$ have a normal cyclic subgroup of order $4$ with a quotient of order $2$: $C_8$, $C_4 \times C_2$, the dihedral group $D_4$ and the quaternion group $Q_8$. @fig:grco-opening shows them. In the first two groups the subgroup is central, so the action of the quotient on it is trivial. In the last two the quotient acts by inversion. So the action splits the list into two pairs. Is the list complete? And what separates the two groups of a pair, which have the same subgroup, the same quotient and the same action?
 
 ::: figure fig:grco-opening {fig=a10-grco-opening width=0.95}
 Four groups over one kernel. In each group the ring on the left is the subgroup $\langle x \rangle$ of order $4$, and the ring on the right is its other coset. The arrow leads from an element $u$ of the coset to its square $u^2$. The square lies in the subgroup, and it separates the two groups in each row.
