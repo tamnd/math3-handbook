@@ -9950,6 +9950,9 @@ symbols:
     meaning: the mean of u over the sphere of radius r with center x
     concept: spherical-mean
     volume: N9
+    local:
+      - scope: N9/06-wave-equation
+        meaning: the mean of u at the time t over the sphere of radius r with center x, also for r at most 0
   - latex: '\partial_\nu u'
     meaning: the derivative in the direction of the outward unit normal
     concept: neumann-problem-laplace
@@ -10020,9 +10023,4 @@ symbols:
   - latex: '\mathcal{E}_T'
     meaning: the class of solutions on R^n x [0, T] with a bound |u(x, t)| <= B exp(b |x|^2)
     concept: well-posed-problem
-    volume: N9
-  # N9 Partial Differential Equations, Chapter 6
-  - latex: 'M_u(x, r, t)'
-    meaning: the mean of u at the time t over the sphere of radius r with center x, also for r at most 0
-    concept: spherical-mean
     volume: N9
