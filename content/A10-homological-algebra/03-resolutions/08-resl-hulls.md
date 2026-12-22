@@ -24,7 +24,7 @@ If $E$ is an essential extension of $M$ and $E'$ is one of $E$, then $E'$ is one
 *1 implies 2.* Apply 1 to $X = Re$. *2 implies 3.* If $e \in \ker g$ is not $0$, take $r$ from 2. Then $re \in M$ is not $0$ and $g(re) = 0$. *3 implies 1.* Let $X \cap M = 0$. Then $E \to E/X$ is one to one on $M$, so it is one to one and $X = 0$. The last statement follows from 1: for $X \neq 0$ in $E'$ first $X \cap E \neq 0$, and then $X \cap E \cap M \neq 0$.
 :::
 
-For example, $\mathbb{Q}$ is an essential extension of $\mathbb{Z}$, since $b \cdot \tfrac{a}{b} = a$. The group $\mathbb{Q} \oplus \mathbb{Q}/\mathbb{Z}$ is not one of $\mathbb{Z} \oplus 0$, because the second summand does not meet it. No injective module $M$ has an essential extension $E \neq M$: we have $E = M \oplus X$ by @prop:injf-injective-forms, and $X \cap M = 0$.
+For example, $\mathbb{Q}$ is an essential extension of $\mathbb{Z}$, since $b \cdot \tfrac{a}{b} = a$. No injective module $M$ has an essential extension $E \neq M$: we have $E = M \oplus X$ by @prop:injf-injective-forms, and $X \cap M = 0$.
 
 ## The hull
 

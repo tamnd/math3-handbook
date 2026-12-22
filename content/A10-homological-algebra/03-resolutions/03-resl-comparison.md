@@ -4,7 +4,7 @@ title: The comparison theorem
 
 ## Lifting a morphism
 
-On the resolution @eq:resl-over-z4 the identity of $\mathbb{Z}/2$ lifts to the identities in every degree, and also to the multiplications by $3$. The two lifts differ by multiplication by $2$, which is a differential. In general lifts exist, and two of them differ by a homotopy. Each step uses the same lemma.
+On the resolution @eq:resl-over-z4 the identity of $\mathbb{Z}/2$ lifts to the identities in every degree, and also to the multiplications by $3$. The two lifts differ by multiplication by $2$, which is a differential. This holds in general, and each step uses the same lemma.
 
 ::: lemma lem:resl-lift (Lifting through an exact sequence)
 Let $A \xrightarrow{f} B \xrightarrow{g} C$ be exact at $B$ in an abelian category, and let $P$ be projective. For each $x\colon P \to B$ with $gx = 0$ there is a $y\colon P \to A$ with $fy = x$.

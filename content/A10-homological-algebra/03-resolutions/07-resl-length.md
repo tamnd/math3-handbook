@@ -26,7 +26,7 @@ The rows $0 \to \Omega_{n+1}(P) \to P_n \to \Omega_n(P) \to 0$ are exact for all
 The **projective dimension** $\operatorname{pd} M$ is the least $n \geq 0$ such that $M$ has a projective resolution of length at most $n$. The **injective dimension** $\operatorname{id} M$ is the least $n \geq 0$ such that $M$ has an injective resolution of length at most $n$. If there is no such $n$, the dimension is $\infty$.
 :::
 
-So $\operatorname{pd} M = 0$ exactly when $M$ is projective, and $\operatorname{pd} 0 = 0$. A short resolution gives an upper bound at once. For a lower bound we must exclude all shorter resolutions. The next theorem says that one resolution decides.
+So $\operatorname{pd} M = 0$ exactly when $M$ is projective, and $\operatorname{pd} 0 = 0$. A short resolution gives an upper bound. The next theorem says that one resolution decides.
 
 ::: theorem thm:resl-syzygy (One resolution decides)
 Let $\mathcal{A}$ be an abelian category with enough projectives, $M$ an object and $n \geq 0$. The following are equivalent.
@@ -60,7 +60,7 @@ Over $\mathbb{Z}$ we have $\operatorname{id} \mathbb{Z} = 1$ and $\operatorname{
 
 ## Minimal free resolutions
 
-Over a local ring there is a shortest way to resolve. We take a local ring $R$ that is a finite dimensional algebra over a field $k$, with $R/\mathfrak{m} = k$ for the maximal ideal $\mathfrak{m} = J(R)$. A free resolution $P$ with terms of finite rank is *minimal* when $d_n(P_n) \subseteq \mathfrak{m}P_{n-1}$ for all $n \geq 1$.
+Take a local ring $R$ that is a finite dimensional algebra over a field $k$, with $R/\mathfrak{m} = k$ for the maximal ideal $\mathfrak{m} = J(R)$. A free resolution $P$ with terms of finite rank is *minimal* when $d_n(P_n) \subseteq \mathfrak{m}P_{n-1}$ for all $n \geq 1$.
 
 ::: proposition prop:resl-minimal-free (Minimal free resolutions)
 Let $R$ be such an algebra and $M$ a finitely generated module.

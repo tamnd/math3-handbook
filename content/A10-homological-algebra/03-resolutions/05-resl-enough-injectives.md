@@ -18,7 +18,7 @@ Let $X$ be a topological space. Every sheaf of abelian groups on $X$ has a mono 
 Let $\mathcal{F}$ be a sheaf. For each $x$ choose a mono $j_x\colon \mathcal{F}_x \to E_x$ into a divisible group (@thm:injf-enough-injectives, for $R = \mathbb{Z}$, and @thm:injf-pid-divisible). The sheaf $x_\ast E_x$ is injective by @prop:resl-adjoint. Limits of sheaves are taken on sections, so the product $\mathcal{I} = \prod_x x_\ast E_x$ is the sheaf with $\mathcal{I}(U) = \prod_{x \in U} E_x$, and it is injective as a product of injective objects (@exr:resl-product). By @eq:resl-skyscraper-adjoint the $j_x$ give a morphism $\mathcal{F} \to \mathcal{I}$. It sends a section $s \in \mathcal{F}(U)$ to the family of the $j_x(s_x)$ with $x \in U$. If all $j_x(s_x)$ are $0$, all germs of $s$ are $0$, and $s = 0$ (@prop:shv-germs-equal). So the morphism is one to one on sections, and it is mono.
 :::
 
-A section of $\mathcal{I}$ is any choice of one element for each point, as in @fig:resl-skyscrapers. For computations we look for smaller resolutions. In this chapter we write $\mathbb{Z}$ for the constant sheaf $\underline{\mathbb{Z}}$ (@def:shv-constant).
+A section of $\mathcal{I}$ is any choice of one element for each point, as in @fig:resl-skyscrapers. In this chapter we write $\mathbb{Z}$ for the constant sheaf $\underline{\mathbb{Z}}$ (@def:shv-constant).
 
 ::: figure fig:resl-skyscrapers {fig=a10-resl-skyscrapers width=0.95}
 The constant sheaf $\mathbb{Z}$ on a line inside the product of the skyscraper sheaves $x_\ast\mathbb{Q}$. Left: a section of $\mathbb{Z}$ on an open interval has the same value at all points. Right: a section of the product has any rational value at each point.
@@ -65,8 +65,6 @@ For modules over a ring $R$, the module $R$ is a generator. For sheaves on $X$, 
 ::: theorem thm:resl-grothendieck (Grothendieck, stated)
 Every Grothendieck category has enough injectives [@grothendieck1957].
 :::
-
-We do not use this theorem.
 
 ::: check chk:resl-enough-injectives
 1. Let $X$ have one point. What do @thm:resl-sheaves and its proof say?
