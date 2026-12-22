@@ -8617,6 +8617,87 @@
   home: G8/06-hopf-rinow-theorem/08-hori-myers-steenrod
   prerequisites: [myers-steenrod-theorem]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 7: The second variation and the Bonnet-Myers theorem.
+- id: second-variation-energy
+  term:
+    en: second variation of energy
+    vi: biến phân bậc hai của năng lượng
+  forms:
+    en: [second variation of the energy]
+    vi: [biến phân bậc hai của năng lượng của một đường trắc địa]
+  home: G8/07-second-variation/02-svar-second
+  prerequisites: [first-variation-energy, riemann-curvature-tensor]
+  mathlib: none
+- id: index-form
+  term:
+    en: index form of a geodesic
+    vi: dạng chỉ số của một đường trắc địa
+  forms:
+    en: [index forms of geodesics]
+    vi: [các dạng chỉ số của các đường trắc địa]
+  home: G8/07-second-variation/02-svar-second
+  prerequisites: [second-variation-energy, bilinear-form]
+  mathlib: none
+- id: geodesic-index
+  term:
+    en: index of a geodesic
+    vi: chỉ số của một đường trắc địa
+  forms:
+    en: [indices of geodesics]
+    vi: [các chỉ số của các đường trắc địa]
+  home: G8/07-second-variation/04-svar-index
+  prerequisites: [index-form, conjugate-point-geodesic]
+  mathlib: none
+- id: cut-point-geodesic
+  term:
+    en: cut point along a geodesic
+    vi: điểm cắt dọc theo một đường trắc địa
+  forms:
+    en: [cut points along geodesics]
+    vi: [các điểm cắt dọc theo các đường trắc địa]
+  home: G8/07-second-variation/05-svar-cut
+  prerequisites: [riemannian-geodesic, riemannian-distance]
+  mathlib: none
+- id: cut-locus
+  term:
+    en: cut locus
+    vi: quỹ tích cắt
+  forms:
+    en: [cut loci]
+    vi: [các quỹ tích cắt]
+  home: G8/07-second-variation/05-svar-cut
+  prerequisites: [cut-point-geodesic]
+  mathlib: none
+- id: bonnet-myers-theorem
+  term:
+    en: Bonnet-Myers theorem
+    vi: định lý Bonnet-Myers
+  forms:
+    en: [theorem of Bonnet and Myers]
+    vi: [định lý của Bonnet và Myers]
+  home: G8/07-second-variation/06-svar-bonnet-myers
+  prerequisites: [second-variation-energy, ricci-curvature, hopf-rinow-theorem]
+  mathlib: none
+- id: synge-theorem
+  term:
+    en: Synge's theorem
+    vi: định lý Synge
+  forms:
+    en: [theorem of Synge]
+    vi: [định lý của Synge]
+  home: G8/07-second-variation/08-svar-synge
+  prerequisites: [second-variation-energy, closed-geodesic, orientable-manifold]
+  mathlib: none
+- id: frankel-theorem
+  term:
+    en: Frankel's theorem
+    vi: định lý Frankel
+  forms:
+    en: [theorem of Frankel]
+    vi: [định lý của Frankel]
+  home: G8/07-second-variation/08-svar-synge
+  prerequisites: [second-variation-energy, totally-geodesic-submanifold]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis
