@@ -1631,6 +1631,8 @@ symbols:
         meaning: the parabolic boundary of the cylinder U_T, as Gamma_T
       - scope: G7/03-morphisms-rational-maps
         meaning: the graph of a morphism of varieties
+      - scope: G13/06-separated-and-proper
+        meaning: 'the graph of a morphism u of S-schemes, as a morphism X to X x_S Y'
   - latex: '. \circ .'
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
@@ -12345,6 +12347,10 @@ symbols:
     volume: G13
   - latex: 'f_V'
     meaning: the restriction of f to the preimages of an open set V of the base
+    volume: G13
+  # G13 Schemes, Chapter 6
+  - latex: 'X_R'
+    meaning: the base change of a scheme X over S to the spectrum of a valuation ring R
     volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
