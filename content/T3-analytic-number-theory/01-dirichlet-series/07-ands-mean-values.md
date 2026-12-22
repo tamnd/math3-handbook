@@ -53,8 +53,6 @@ The sum over all $d$ is $\frac{6}{\pi^2}$, by @prop:ands-first-series. The missi
 | $10^4$ | 6 083 | 6 079.27 | 3.73 |
 | $10^6$ | 607 926 | 607 927.10 | $-1.10$ |
 
-The errors are much smaller than $\sqrt x$.
-
 ## The divisor problem
 
 For $\tau = \mathbf{1} * \mathbf{1}$ the theorem does not apply, since $\sum \frac1n$ diverges. The mean of $\tau$ has no limit. If we use only the sum $\sum_{a \le x} \lfloor \frac xa \rfloor$, we make an error $O(1)$ for each $a$, which is $O(x)$ in all. With the cut at $\sqrt x$ there are only $2 \sqrt x$ such errors.

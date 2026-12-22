@@ -142,11 +142,58 @@ func TestMertensConstant(t *testing.T) {
 	if z := ZetaRest(2, 100000, nil); math.Abs(z-math.Pi*math.Pi/6) > 1e-13 {
 		t.Errorf("zeta(2) = %.15f", z)
 	}
-	const want = 0.2614972128
+	const want = 0.26149721284764278
+	if b := MertensConstant(10, 10, 100000); math.Abs(b-want) > 5e-12 {
+		t.Errorf("y = 10, K = 10: B = %.15f", b)
+	}
 	for _, y := range []int{1, 10, 100} {
 		kmax := map[int]int{1: 40, 10: 15, 100: 8}[y]
 		if b := MertensConstant(y, kmax, 100000); math.Abs(b-want) > 1e-10 {
 			t.Errorf("y = %d: B = %.13f", y, b)
+		}
+	}
+}
+
+// The table of the three sums over primes, and the claim that the error of the
+// sum of 1/p lies between 0 and 0.53/log x for 2 <= x <= 10^7. Between two
+// primes the error times log x decreases, so the test looks at each prime and
+// at the end of the interval after it.
+func TestMertensTable(t *testing.T) {
+	const b, gamma, limit = 0.26149721284764278, 0.57721566490153286, 10_000_000
+	table := map[int][4]float64{
+		100:       {-1.23570, 1.80282, 0.27564, 0.98686},
+		1000:      {-1.29824, 2.19808, 0.26544, 0.99613},
+		10_000:    {-1.31948, 2.48306, 0.26273, 0.99877},
+		1_000_000: {-1.33193, 2.88733, 0.26154, 0.99996},
+	}
+	primes := Primes(limit)
+	var logs, sum, product float64
+	for i, p := range primes {
+		x := float64(p)
+		logs += math.Log(x) / x
+		sum += 1 / x
+		product += math.Log1p(-1 / x)
+		next := limit
+		if i+1 < len(primes) {
+			next = primes[i+1]
+		}
+		if e := (sum - math.Log(math.Log(x)) - b) * math.Log(x); e >= 0.53 {
+			t.Errorf("x = %d: the error times log x is %f", p, e)
+		}
+		if e := sum - math.Log(math.Log(float64(next))) - b; e <= 0 {
+			t.Errorf("before x = %d the error is %g", next, e)
+		}
+		for n, row := range table {
+			if p > n || next <= n {
+				continue
+			}
+			l := math.Log(float64(n))
+			got := [4]float64{logs - l, sum, sum - math.Log(l), math.Exp(gamma+product) * l}
+			for j := range row {
+				if math.Abs(got[j]-row[j]) > 5.001e-6 {
+					t.Errorf("x = %d, column %d: %.7f, want %.5f", n, j+1, got[j], row[j])
+				}
+			}
 		}
 	}
 }

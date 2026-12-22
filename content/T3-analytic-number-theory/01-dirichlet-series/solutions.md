@@ -188,7 +188,7 @@ The right side does not depend on $t$, and it tends to 0 for $\sigma \to \infty$
 :::
 
 ::: solution exr:ands-dirichlet-paper
-1. This part is reading. The points to look for are these. Which quantity does the source count in two ways? Where does it cut the sum, and what does it do with the pairs that are counted twice? How does it treat the sum of $\frac1a$, and where does Euler's constant enter? For $\varphi$, see whether the source uses the function $\mu$ or an equation between the sums of $\varphi$.
+1. This part is reading. The points to look for are these. Which quantity does the source count in two ways? Where does it cut the sum, and what does it do with the pairs that are counted twice? How does it treat the sum of $\frac1a$, and where does Euler's constant enter? For $\varphi$, see whether the source uses the function $\mu$ or an equation between the sums of $\varphi$. For $\tau$ the source takes the least integer $m \ge \sqrt n$ and $k = \lfloor \frac nm \rfloor$, and it puts together the terms with the same $\lfloor \frac nd \rfloor$. This gives our lemma with $y = m$ and $z = \frac nm$, and the product $mk$ is subtracted once.
 
 2. Write $n = qd + r$ with $0 \le r < d$. The number $\lfloor \frac{2n}{d} \rfloor - 2 \lfloor \frac nd \rfloor$ is 1 if $r \ge \frac d2$ and 0 if $r < \frac d2$. So the number of $d \le n$ with $r \ge \frac d2$ is
 $$ \sum_{d \le n} \Big\lfloor \frac{2n}{d} \Big\rfloor - 2 \sum_{d \le n} \Big\lfloor \frac nd \Big\rfloor = \big( D(2n) - n \big) - 2 D(n) . $$

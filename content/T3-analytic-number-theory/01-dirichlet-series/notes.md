@@ -8,7 +8,7 @@ Euler found the product for $\zeta(s)$ and the divergence of $\sum \frac1p$ in 1
 
 ## Where it goes
 
-Chapter 2 continues $\zeta(s)$ into the critical strip. Chapter 3 reverses @prop:ands-integral-formula: a contour integral of $F(s)$ gives back $A(x)$, and this proves the prime number theorem. Chapter 7 uses Landau's lemma for integrals, and Chapter 9 comes back to the divisor problem.
+Chapter 2 continues $\zeta(s)$ into the critical strip. Chapter 3 reverses @prop:ands-integral-formula: a contour integral gives the main term of $A(x)$, and this proves the prime number theorem. Chapter 7 uses Landau's lemma for integrals, and Chapter 9 comes back to the divisor problem.
 
 ## Other books
 

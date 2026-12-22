@@ -7,7 +7,7 @@ The product $\frac12 \cdot \frac23 \cdot \frac45 \cdot \frac67 = 0.2286$ is the 
 | $x$ | $\sum_{p \le x} \frac{\log p}{p} - \log x$ | $\sum_{p \le x} \frac1p$ | $\sum_{p \le x} \frac1p - \log \log x$ | $e^\gamma \log x \prod_{p \le x} (1 - \frac1p)$ |
 | --- | --- | --- | --- | --- |
 | $10^2$ | $-1.23570$ | 1.80282 | 0.27564 | 0.98686 |
-| $10^3$ | $-1.29825$ | 2.19808 | 0.26544 | 0.99613 |
+| $10^3$ | $-1.29824$ | 2.19808 | 0.26544 | 0.99613 |
 | $10^4$ | $-1.31948$ | 2.48306 | 0.26273 | 0.99877 |
 | $10^6$ | $-1.33193$ | 2.88733 | 0.26154 | 0.99996 |
 
@@ -39,6 +39,7 @@ The first integral is $\log \log x - \log \log 2$. The second converges for $x \
 :::
 
 ::: lemma lem:ands-mertens-constant (The constant)
+The constant $B$ of @eq:ands-mertens-second is
 $$ B = \gamma + \sum_p \Big( \log \Big( 1 - \frac1p \Big) + \frac1p \Big) . $$ {#eq:ands-mertens-constant}
 :::
 

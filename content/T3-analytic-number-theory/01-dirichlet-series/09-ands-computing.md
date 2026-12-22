@@ -62,7 +62,7 @@ With this program we have $M(10^6) = 212$, where $M(x) = \sum_{n \le x} \mu(n)$.
 
 ## The constant of Mertens
 
-The formula @eq:ands-mertens-constant is exact, but its series is slow. The primes up to $10^6$ leave an error of about $4 \cdot 10^{-8}$. We can do much better with values of $\zeta$ at integers.
+The formula @eq:ands-mertens-constant is exact, but its series is slow. The primes up to $10^6$ leave an error of about $3.4 \cdot 10^{-8}$. We can do much better with values of $\zeta$ at integers.
 
 ::: proposition prop:ands-mertens-series (A fast series for B)
 $$ B = \gamma + \sum_{k = 2}^\infty \frac{\mu(k)}{k} \log \zeta(k) . $$ {#eq:ands-mertens-series}

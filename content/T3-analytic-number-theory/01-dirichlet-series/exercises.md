@@ -72,7 +72,7 @@ By T1 (@exr:cheb-lcm) $\log \operatorname{lcm}(1, 2, \dots, n) = \psi(n)$. Use o
 Read how the source finds the mean value of $\tau(n)$ and of $\varphi(n)$. Write a report with these parts.
 
 1. Compare its proof for $\tau$ with ours. Where does each step of @lem:ands-hyperbola appear?
-2. Divide $n$ by $1, 2, \dots, n$. For which part of the divisors $d$ is the remainder smaller than $\frac d2$? Show with $D(2n)$ and $D(n)$ that it tends to $2 - 2 \log 2 = 0.6137$, and give an error term.
+2. Divide $n$ by $1, 2, \dots, n$. For which part of these $d$ is the remainder smaller than $\frac d2$? Show with $D(2n)$ and $D(n)$ that it tends to $2 - 2 \log 2 = 0.6137$, and give an error term.
 :::
 
 ::: exercise exr:ands-mertens-paper {level=4 source=mertens1874}
@@ -94,6 +94,6 @@ Prove in Lean that $\sum_{d \mid n} \Lambda(d) = \log n$ for $n \ge 1$ (look for
 
 ## Talk about it
 
-- Explain to a friend why the average of $\tau(n)$ grows, although every second number is odd and has few divisors.
+- Explain to a friend why the average of $\tau(n)$ grows, although infinitely many $n$ have only two divisors.
 - You teach partial summation to a class that knows integration by parts. Which picture do you draw, and which sum do you compute first?
 - Project: choose an arithmetic function that is not in our table, for example the number of ways to write $n$ as a product of three factors. Find its series, guess its average, and test the guess with a program.

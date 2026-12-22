@@ -11,7 +11,7 @@ $$ \sum_{n = 1}^{\infty} \frac{(-1)^{n + 1}}{n^s} = 1 - \frac{1}{2^s} + \frac{1}
 For real $s > 0$ the terms decrease to 0 with alternating signs, so the series converges. For $\sigma \le 0$ the terms do not tend to 0, and it diverges. But the series of the absolute values is $\zeta(\sigma)$, which needs $\sigma > 1$. In the strip $0 < \sigma \le 1$ the series lives only by the signs. At $s = \frac12$ the partial sums $S_{1000} = 0.5891$ and $S_{1001} = 0.6207$ lie on the two sides of the limit $0.6049$. At $s = -\frac15$ they are $-1.5371$ and $2.4448$. @fig:ands-half-planes shows the same at three complex points.
 
 ::: figure fig:ands-half-planes {fig=t3-ands-half-planes width=1}
-(a) The alternating series converges for $\sigma > 0$ (light), and converges absolutely for $\sigma > 1$ (dark). The three marked points have $t = 5$. (b) to (d) Its partial sums $S_1, \dots, S_{40}$ in the complex plane at these points, joined in their order.
+(a) The alternating series converges for $\sigma > 0$ (light), and converges absolutely for $\sigma > 1$ (dark). The three marked points have $t = 5$. (b) to (d) Its partial sums $S_1, \dots, S_{40}$ in the complex plane at these points, joined in their order. The open circle in (b) and (c) is the limit.
 :::
 
 ## The half-plane and the angle

@@ -2375,7 +2375,7 @@
     vi: [bổ đề Landau về chuỗi Dirichlet]
   home: T3/01-dirichlet-series/06-ands-landau
   prerequisites: [abscissa-of-convergence, analytic-continuation]
-  mathlib: LSeries_positive_of_differentiable_of_eqOn
+  mathlib: LSeries.positive_of_differentiable_of_eqOn
 - id: mean-value-arithmetic-function
   term:
     en: mean value of an arithmetic function

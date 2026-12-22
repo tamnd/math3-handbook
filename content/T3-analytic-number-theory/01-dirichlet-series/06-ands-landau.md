@@ -54,7 +54,7 @@ $$ \int_{x_0}^v \frac{A(x)}{x^{c + 1}}\, dx = \sum_{k = 0}^\infty \frac{(b - c)^
 where the first equation is the exponential series for $x^{b - c}$ on a bounded interval, and the inequality holds because $A(x) (\log x)^k \ge 0$. So the integral over $[x_0, v]$ is bounded for $v \to \infty$, and it increases with $v$. It converges at $c < \beta$, a contradiction.
 :::
 
-Chapter 7 uses the corollary for $A(x) = \psi(x) - x \pm c \sqrt x$. If $A(x)$ had one sign for large $x$, then $\zeta(s)$ could have no zero with $\sigma > \frac12$. So a bound from one side for a real function removes complex zeros.
+Chapter 7 uses the corollary for $A(x) = \psi(x) - x \pm c \sqrt x$. If $A(x)$ had one sign for large $x$, then $\zeta(s)$ could have no zero with $\sigma > \frac12$.
 
 ::: check chk:ands-landau
 1. The function $\frac{\zeta(2s)}{\zeta(s)}$ of $\lambda(n)$ is holomorphic at $s = 1$. Does Landau's lemma tell you anything about this series?
