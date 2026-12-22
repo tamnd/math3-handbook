@@ -221,6 +221,8 @@ symbols:
         meaning: the number of lattice points inside a lattice polygon
       - scope: C8/08-canonical-transformations
         meaning: 'the second coordinate (q^2 + p^2)/2 of the oscillator, with the angle phi; the identity block inside J keeps the general meaning'
+      - scope: D5/07-reed-solomon-bch
+        meaning: 'the depth of interleaving'
   - latex: 'A^{-1}'
     meaning: the inverse of a square matrix A
     concept: inverse-matrix
@@ -303,6 +305,8 @@ symbols:
         meaning: the fundamental chamber of a base Delta, the vectors with a positive inner product with each simple root
       - scope: P4/06-chains-queues
         meaning: 'Erlang''s probability of waiting, as C(c, a)'
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the connection polynomial of a register'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -549,6 +553,8 @@ symbols:
         meaning: a Lagrangian on TQ
       - scope: P4/07-renewal-theory
         meaning: the mean number in a system
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the length of a register'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -573,6 +579,8 @@ symbols:
         meaning: 'the Delaunay momentum sqrt(m k a) of a Kepler ellipse'
       - scope: P4/05-poisson-processes
         meaning: the intensity measure of a point process
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the error locator polynomial'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -631,6 +639,8 @@ symbols:
         meaning: the pairing <u, phi> of a distribution u with a test function phi
       - scope: A9/07-root-systems
         meaning: the number 2(v, alpha)/(alpha, alpha) for a vector v and a root alpha, linear in v
+      - scope: G6/06-riemann-roch
+        meaning: the residue pairing of a family r of germs and a meromorphic differential omega, the sum of the residues of r_p omega
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -672,6 +682,8 @@ symbols:
         meaning: the configuration space of a system
       - scope: A9
         meaning: the root lattice of a root system, the integral combinations of the roots
+      - scope: D5/06-cyclic-codes
+        meaning: the set of the nonzero squares modulo a prime p
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -962,6 +974,8 @@ symbols:
         scope: P3/09-conditional-expectations
       - scope: P4/03-harmonic-drift
         meaning: the ratio (1 - p)/p of a walk
+      - scope: G6/06-riemann-roch
+        meaning: a family r = (r_p) of germs of meromorphic functions, one at each point
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1025,6 +1039,8 @@ symbols:
         meaning: the share of the 1-norm in the penalty of the elastic net
       - scope: P4/03-harmonic-drift
         meaning: the exponent of a test function
+      - scope: D5/07-reed-solomon-bch
+        meaning: 'an element of order n'
 
   # S22 Chapter 11
 
@@ -1192,6 +1208,8 @@ symbols:
         meaning: a region of states in a phase space
       - scope: C8/08-canonical-transformations
         meaning: 'the derivative matrix of a map, as D Phi'
+      - scope: G6/06-riemann-roch
+        meaning: a divisor on a compact Riemann surface
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1503,6 +1521,8 @@ symbols:
         meaning: the sets B_i and B_j of Janson's setting meet and i \ne j, as i \sim j
       - scope: G6/05-divisors-line-bundles
         meaning: two divisors are linearly equivalent, D - E is the divisor of a function
+      - scope: G6/06-riemann-roch
+        meaning: two divisors are linearly equivalent
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -1737,6 +1757,8 @@ symbols:
         meaning: the Lefschetz number of a map f of X to itself, the alternating sum of the traces of f_* on rational homology
       - scope: G6/05-divisors-line-bundles
         meaning: the Riemann-Roch space L(D) of a divisor D, the meromorphic functions f with div f + D >= 0, and 0
+      - scope: G6/06-riemann-roch
+        meaning: the Riemann-Roch space L(D) of a divisor D, the meromorphic functions f with div f + D >= 0, and 0
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -1779,6 +1801,8 @@ symbols:
         scope: P3/06-characteristic-functions
       - scope: G6/05-divisors-line-bundles
         meaning: the sum S(D) of the points of a divisor D on a torus C/Lambda, with their coefficients, an element of C/Lambda
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the polynomial of the syndromes'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -1864,6 +1888,8 @@ symbols:
         meaning: the degree of a meromorphic differential on a compact surface, the sum of its orders; also the degree of a holomorphic map
       - scope: G6/05-divisors-line-bundles
         meaning: the degree of a divisor, the sum of its coefficients, or of a line bundle
+      - scope: G6/06-riemann-roch
+        meaning: the degree of a divisor, the sum of its coefficients, or of a holomorphic map or a polynomial
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -1954,6 +1980,8 @@ symbols:
         meaning: the n-th Hermite polynomial of the physicists, (-1)^n e^{x^2} (d/dx)^n e^{-x^2}, as H_n
       - scope: C9/01-security-definitions
         meaning: the hybrids H_0, ..., H_k of a hybrid argument
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the Hankel matrix of the syndromes S_1, ..., S_{2 nu - 1}'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -1968,6 +1996,8 @@ symbols:
         meaning: the limit shape of a random Young diagram under the Plancherel measure, as Omega(u)
       - scope: G6
         meaning: the complex vector space of the holomorphic differentials on a Riemann surface X, as Omega(X)
+      - scope: G6/06-riemann-roch
+        meaning: the meromorphic differentials with divisor at least D, and 0, for a divisor D, as Omega(D); Omega(X) is the space of the holomorphic differentials
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -2025,6 +2055,8 @@ symbols:
         meaning: the rate of a turning field
       - scope: C8/07-hamiltonian-mechanics
         meaning: the form omega + dH wedge dt on the product of the time line and a phase space
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the error evaluator polynomial'
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -2395,6 +2427,8 @@ symbols:
         meaning: the row group R_t of a tableau t, the permutations that keep each row of t as a set
       - scope: N7/10-compact-spectral-theorem
         meaning: the Rayleigh quotient R_T(x) = <x, T x> / ||x||^2 of a self-adjoint operator T
+      - scope: D5/06-cyclic-codes
+        meaning: the ring F_q[x]/(x^n - 1), whose elements are the words of length n, as R_n
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -2719,6 +2753,8 @@ symbols:
         meaning: the Brauer character of a k[G]-module V, as \varphi_V
       - scope: G6/05-divisors-line-bundles
         meaning: the map to a projective space given by a basis of L(D), as \varphi_D
+      - scope: G6/06-riemann-roch
+        meaning: the functional r -> <r, omega> of a meromorphic differential omega, as \varphi_\omega
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -2746,6 +2782,10 @@ symbols:
         meaning: 'the longitude of the ascending node'
       - scope: P4/05-poisson-processes
         meaning: the pulse of one electron in shot noise
+      - scope: G6/06-riemann-roch
+        meaning: the polynomial h of a hyperelliptic surface y^2 = h(x)
+      - scope: D5/06-cyclic-codes
+        meaning: the check polynomial (x^n - 1)/g of a cyclic code
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3042,6 +3082,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: T4/12-bsd-modularity
         meaning: the root number w(E) of E, the sign of its functional equation
+      - scope: G6/06-riemann-roch
+        meaning: the weight w(p) of a point p of a compact Riemann surface, the sum of its gaps minus g(g + 1)/2
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -3051,6 +3093,9 @@ symbols:
     meaning: the restriction of an operator to an invariant subspace
     concept: restriction-operator
     volume: A2
+    local:
+      - scope: D5/07-reed-solomon-bch
+        meaning: 'the subfield subcode of C, the codewords with all letters in F_q'
   - latex: 'T/U'
     meaning: the operator that T gives on the quotient space V/U
     concept: quotient-operator
@@ -4033,6 +4078,8 @@ symbols:
         meaning: the van der Waerden number W(2, k), the least n such that every 2-coloring of {1, ..., n} has a monochromatic k-term arithmetic progression, as W(k)
       - scope: N8/10-pontryagin-duality
         meaning: the characters chi with |chi - 1| < epsilon on a compact set K, as W(K, \varepsilon)
+      - scope: G6/06-riemann-roch
+        meaning: for an effective divisor D, the meromorphic differentials with residue 0 and a pole of order at most D(p) + 1 at each p
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4124,6 +4171,8 @@ symbols:
         meaning: a measure on the subsets of [n], as the product measure mu_p with the probabilities p_i
       - scope: N7/10-compact-spectral-theorem
         meaning: the nonzero eigenvalues mu_n of a compact self-adjoint operator, ordered by decreasing modulus
+      - scope: D5/06-cyclic-codes
+        meaning: the permutation i -> ui of the positions of a cyclic code, for u prime to the length n
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -4566,6 +4615,8 @@ symbols:
         meaning: the kinetic energy of a rigid body
       - scope: C8/07-hamiltonian-mechanics
         meaning: the kinetic energy
+      - scope: D5/06-cyclic-codes
+        meaning: the defining set of a cyclic code
       - scope: P4/08-branching-processes
         meaning: the final size of an epidemic
   - latex: 'c'
@@ -4635,6 +4686,8 @@ symbols:
         meaning: the least within-cluster sum of squares over the partitions into at most k clusters
       - scope: N8/09-finite-abelian-groups
         meaning: the Walsh-Hadamard matrix of order 2^n with the entries (-1)^{a.x}, as W_n
+      - scope: G6/06-riemann-roch
+        meaning: the Wronskian of a basis of the holomorphic differentials in a chart z, as W_z
       - scope: P4/08-branching-processes
         meaning: the ratio Z_n/m^n of the size of generation n to its mean, a martingale
   - latex: 'b'
@@ -4646,6 +4699,8 @@ symbols:
         meaning: 'the size of a mini-batch'
       - scope: P4/02-countable-chains
         meaning: the probability of a step from wet to dry
+      - scope: D5/07-reed-solomon-bch
+        meaning: 'the first exponent of a BCH code'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -5135,6 +5190,8 @@ symbols:
         meaning: the spectral radius of a bounded operator T, the largest |z| over the z in its spectrum, as r(T)
       - scope: D4/06-dependent-random-choice
         meaning: the Ramsey number of a graph H, the least N such that every 2-coloring of the edges of K_N has a monochromatic copy of H, as r(H)
+      - scope: G6/06-riemann-roch
+        meaning: the rank r(D) of the periods of the differentials of W(D), for an effective divisor D
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -5424,6 +5481,8 @@ symbols:
     local:
       - scope: P4/06-chains-queues
         meaning: 'the outside rate of a station in a network'
+      - scope: D5/07-reed-solomon-bch
+        meaning: 'the points of a Reed-Solomon code'
   - latex: '\operatorname{SST}'
     meaning: the total sum of squares about the grand mean
     concept: between-group-sum-of-squares
@@ -5566,6 +5625,8 @@ symbols:
         meaning: the delta at 0, the functional phi -> phi(0)
       - scope: N7/12-schwartz-distributions
         meaning: the Dirac delta distribution at 0, phi -> phi(0)
+      - scope: D5/07-reed-solomon-bch
+        meaning: 'the designed distance of a BCH code'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -6770,6 +6831,8 @@ symbols:
         meaning: the Sobolev space H^s(T) of order s on the circle, the f in L^2 with the sum of (1 + n^2)^s |\hat f(n)|^2 finite
       - scope: N8/08-tempered-distributions
         meaning: the Sobolev space H^s(R^n) of order s, the tempered distributions T with (1 + |xi|^2)^{s/2} \hat T in L^2
+      - scope: G6/06-riemann-roch
+        meaning: the first cohomology H^1(D) of a divisor D on a compact Riemann surface, the Laurent tail divisors for D modulo those of the meromorphic functions; for the pair H^1(X; C), the cohomology of X
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -7080,6 +7143,8 @@ symbols:
         meaning: the kernel of the laws of the marks of a Poisson process
       - scope: P4/06-chains-queues
         meaning: 'the matrix I + Q/\theta'
+      - scope: G6/06-riemann-roch
+        meaning: a canonical divisor, the divisor of a nonzero meromorphic differential
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -7116,6 +7181,8 @@ symbols:
         meaning: the energy function of a Lagrangian, or a value of the energy
       - scope: A9/07-root-systems
         meaning: the Euclidean space that a root system spans
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the unknown polynomials of the Berlekamp-Welch algorithm'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7414,6 +7481,8 @@ symbols:
         meaning: the discrete action S_h with the step h, or the reduced action S_0 of a curve
       - scope: C8/08-canonical-transformations
         meaning: 'one step of the Störmer-Verlet method with the step h, as S_h'
+      - scope: D5/08-berlekamp-welch
+        meaning: 'a syndrome'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -7565,6 +7634,8 @@ symbols:
         meaning: the Euler angle of the precession, the last turn about the vertical axis
       - scope: C8/10-liouville-arnold
         meaning: the angle variables (phi_1, ..., phi_n), modulo 2 pi
+      - scope: G6/06-riemann-roch
+        meaning: a linear functional on H^1(D); or the map of a surface of genus 1 to the projective plane
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -7620,6 +7691,10 @@ symbols:
     local:
       - scope: P4/05-poisson-processes
         meaning: a point process, a random counting measure; N(A) is its count in A
+      - scope: D5/06-cyclic-codes
+        meaning: the set of the non-squares modulo a prime p
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the unknown polynomials of the Berlekamp-Welch algorithm'
       - scope: P4/08-branching-processes
         meaning: the total progeny of a branching process
   - latex: 'r_{\mathrm{an}}'
@@ -9083,6 +9158,10 @@ symbols:
         meaning: the Legendre transform of a convex function f
       - scope: C8/09-hamilton-jacobi
         meaning: 'the angle in the plane of the orbit from the ascending node to the nearest point'
+      - scope: D5/06-cyclic-codes
+        meaning: the generator polynomial of a cyclic code
+      - scope: D5/07-reed-solomon-bch
+        meaning: 'the generator polynomial'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -9226,6 +9305,15 @@ symbols:
     local:
       - scope: C5/07-k-means
         meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
+  # D5 Coding Theory, Chapter 7
+  - latex: '\operatorname{RS}_q[n, k]'
+    meaning: the Reed-Solomon code with n points and dimension k over F_q
+    concept: reed-solomon-code
+    volume: D5
+  - latex: '\operatorname{Tr}(D)'
+    meaning: the words (Tr(y_1), ..., Tr(y_n)) with y in the code D
+    concept: field-trace
+    volume: D5
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra
@@ -9277,10 +9365,12 @@ symbols:
     concept: filtered-algebra
     volume: A9
   - latex: '\operatorname{gr} .'
+    macro: '\operatorname{gr}'
     meaning: the associated graded algebra of a filtered algebra A
     concept: associated-graded-algebra
     volume: A9
   - latex: '\ell_m'
+    macro: '\ell_m'
     meaning: the dimension of the part of degree m of the free Lie algebra on n letters
     concept: free-lie-algebra
     volume: A9
@@ -9567,6 +9657,43 @@ symbols:
     meaning: a regenerative process, or the number in a system at the time t
     concept: regenerative-process
     volume: P4
+  # G6 Riemann Surfaces, Chapter 6
+  - latex: '\mathcal{M}(.)'
+    meaning: the field of the meromorphic functions on a compact Riemann surface X
+    volume: G6
+  - latex: '\mathcal{R}'
+    meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
+    concept: laurent-tail-divisor
+    volume: G6
+  - latex: '\mathcal{R}(.)'
+    meaning: the families (r_p) in R of order at least -D(p) at each point p, for a divisor D
+    concept: laurent-tail-divisor
+    volume: G6
+  - latex: '\mathcal{T}(.)'
+    meaning: the space T(D) of the Laurent tail divisors for a divisor D on a compact Riemann surface
+    concept: laurent-tail-divisor
+    volume: G6
+  - latex: 'h^{.}(.)'
+    meaning: the dimension h^1(D) of the first cohomology H^1(D) of a divisor D
+    concept: first-cohomology-divisor
+    volume: G6
+  # D5 Coding Theory, Chapter 8
+  - latex: 't'
+    meaning: the unique decoding radius
+    concept: bounded-distance-decoding
+    volume: D5
+  - latex: 'w'
+    meaning: the number of errors
+    concept: bounded-distance-decoding
+    volume: D5
+  - latex: 'X_l'
+    meaning: the location of an error
+    concept: error-locator-polynomial
+    volume: D5
+  - latex: 'Y_l'
+    meaning: the value of an error
+    concept: error-evaluator-polynomial
+    volume: D5
   # P4 Stochastic Processes, Chapter 8
   - latex: 'f_n'
     meaning: the n-th iterate of the generating function f of the offspring distribution
