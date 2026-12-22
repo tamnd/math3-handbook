@@ -585,6 +585,8 @@ symbols:
         meaning: the inner product of two class functions of G, the mean of f(g) times the conjugate of h(g), linear in the first slot
       - scope: G6
         meaning: the inner product of two smooth 1-forms with compact support, the integral of omega wedge star of the conjugate of eta, linear in the first slot
+      - scope: G6/06-riemann-roch
+        meaning: the residue pairing of a family r of germs and a meromorphic differential omega, the sum of the residues of r_p omega
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -871,6 +873,8 @@ symbols:
         scope: P3/09-conditional-expectations
       - scope: P4/03-harmonic-drift
         meaning: the ratio (1 - p)/p of a walk
+      - scope: G6/06-riemann-roch
+        meaning: a family r = (r_p) of germs of meromorphic functions, one at each point; r(D) is the rank of the periods of W(D)
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1087,6 +1091,8 @@ symbols:
         meaning: the diagonal matrix of the degrees of a weighted graph
       - scope: A8/11-modular-representations
         meaning: the decomposition matrix of G at p
+      - scope: G6/06-riemann-roch
+        meaning: a divisor on a compact Riemann surface
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1396,6 +1402,8 @@ symbols:
         meaning: the indices i and j may give dependent events A_i and A_j, as i \sim j
       - scope: D4/09-janson
         meaning: the sets B_i and B_j of Janson's setting meet and i \ne j, as i \sim j
+      - scope: G6/06-riemann-roch
+        meaning: two divisors are linearly equivalent
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -1618,6 +1626,8 @@ symbols:
         meaning: the L-function L(E, s) of an elliptic curve E over Q
       - scope: G5/12-lefschetz
         meaning: the Lefschetz number of a map f of X to itself, the alternating sum of the traces of f_* on rational homology
+      - scope: G6/06-riemann-roch
+        meaning: the Riemann-Roch space L(D) of a divisor D, the meromorphic functions f with div f + D >= 0, and 0
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -1731,6 +1741,8 @@ symbols:
         meaning: the degree of a nonconstant holomorphic map f of compact Riemann surfaces, the sum of the multiplicities over a point
       - scope: G6/03-forms-on-surfaces
         meaning: the degree of a meromorphic differential on a compact surface, the sum of its orders; also the degree of a holomorphic map
+      - scope: G6/06-riemann-roch
+        meaning: the degree of a divisor, the sum of its coefficients, or of a holomorphic map or a polynomial
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -1827,6 +1839,8 @@ symbols:
         meaning: the limit shape of a random Young diagram under the Plancherel measure, as Omega(u)
       - scope: G6
         meaning: the complex vector space of the holomorphic differentials on a Riemann surface X, as Omega(X)
+      - scope: G6/06-riemann-roch
+        meaning: the meromorphic differentials with divisor at least D, and 0, for a divisor D, as Omega(D); Omega(X) is the space of the holomorphic differentials
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -2524,6 +2538,8 @@ symbols:
         scope: N7/06-lp-duals-reflexivity
       - scope: A8/11-modular-representations
         meaning: the Brauer character of a k[G]-module V, as \varphi_V
+      - scope: G6/06-riemann-roch
+        meaning: the functional r -> <r, omega> of a meromorphic differential omega, as \varphi_\omega
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -2539,6 +2555,8 @@ symbols:
         meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
       - scope: P4/03-harmonic-drift
         meaning: a hitting probability as a function of the start
+      - scope: G6/06-riemann-roch
+        meaning: the polynomial h of a hyperelliptic surface y^2 = h(x)
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3783,6 +3801,8 @@ symbols:
         meaning: the principal series character induced from B
       - scope: D4/05-local-lemma
         meaning: the van der Waerden number W(2, k), the least n such that every 2-coloring of {1, ..., n} has a monochromatic k-term arithmetic progression, as W(k)
+      - scope: G6/06-riemann-roch
+        meaning: for an effective divisor D, the meromorphic differentials with residue 0 and a pole of order at most D(p) + 1 at each p
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4347,6 +4367,8 @@ symbols:
         meaning: the domain of phi_e, the set of inputs on which P_e halts, as W_e
       - scope: C5/07-k-means
         meaning: the least within-cluster sum of squares over the partitions into at most k clusters
+      - scope: G6/06-riemann-roch
+        meaning: the Wronskian of a basis of the holomorphic differentials in a chart z, as W_z
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -4631,6 +4653,8 @@ symbols:
         meaning: the tetrahedral group, the rotation group of a regular tetrahedron with centre 0
       - meaning: the tail σ-algebra of a sequence
         scope: P3/03-independence-zero-one
+      - scope: G6/06-riemann-roch
+        meaning: the space T(D) of the Laurent tail divisors for a divisor D, as \mathcal{T}(D)
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -6384,6 +6408,8 @@ symbols:
         meaning: the n-th cohomology H^n(C; G) of a cochain complex, the singular cohomology H^n(X; G) of a space and H^n(X, A; G) of a pair
       - scope: N8/03-l2-theory
         meaning: the Sobolev space H^s(T) of order s on the circle, the f in L^2 with the sum of (1 + n^2)^s |\hat f(n)|^2 finite
+      - scope: G6/06-riemann-roch
+        meaning: the first cohomology H^1(D) of a divisor D on a compact Riemann surface, the Laurent tail divisors for D modulo those of the meromorphic functions; for the pair H^1(X; C), the cohomology of X
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -6673,6 +6699,8 @@ symbols:
         meaning: a covariance function, with K_J its matrix on J
       - scope: C5/11-kernel-methods
         meaning: the Gram matrix (k(x_i, x_j)) of a kernel at the data points
+      - scope: G6/06-riemann-roch
+        meaning: a canonical divisor, the divisor of a nonzero meromorphic differential
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -7120,6 +7148,8 @@ symbols:
         scope: C5/11-kernel-methods
       - scope: P4/03-harmonic-drift
         meaning: the cost of the arrival in a set
+      - scope: G6/06-riemann-roch
+        meaning: a linear functional on H^1(D); or the map of a surface of genus 1 to the projective plane
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -8045,6 +8075,23 @@ symbols:
   - latex: 'E^\star'
     meaning: the closure of the forms star df with f of compact support, in the square integrable 1-forms; E is the closure of the forms df
     concept: square-integrable-form
+    volume: G6
+  # G6 Riemann Surfaces, Chapter 6
+  - latex: '\mathcal{M}(.)'
+    meaning: the field of the meromorphic functions on a compact Riemann surface X
+    concept: meromorphic-function-surface
+    volume: G6
+  - latex: '\mathcal{R}'
+    meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points; R(D) is the subspace of those of order at least -D(p) at each p
+    concept: laurent-tail-divisor
+    volume: G6
+  - latex: 'h^{.}(.)'
+    meaning: the dimension h^1(D) of the first cohomology H^1(D) of a divisor D
+    concept: first-cohomology-divisor
+    volume: G6
+  - latex: 'w(.)'
+    meaning: the weight w(p) of a point p of a compact Riemann surface, the sum of its gaps minus g(g + 1)/2
+    concept: weierstrass-point
     volume: G6
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
