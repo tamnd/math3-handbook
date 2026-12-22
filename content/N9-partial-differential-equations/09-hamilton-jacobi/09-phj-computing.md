@@ -81,6 +81,6 @@ Each value depends only on neighbors with smaller values, so the information run
 For one source at the center of the unit square, one round of four sweeps gives the final values. The largest errors for $h = \frac{1}{40}, \frac{1}{80}, \frac{1}{160}, \frac{1}{320}$ are $0.0256$, $0.0155$, $0.0092$ and $0.0053$. The ratio of the error to $h|\log h|$ is between $0.27$ and $0.30$. The logarithm comes from the source, where the second derivatives of the distance are of order $\frac1r$.
 
 ::: check chk:phj-computing
-1. Find $U$ from @eq:phj-update for $h = 1$ and $a = b = 0$. What is the distance to the corner of a quarter plane, and which problem does this value approximate?
+1. Find $U$ from @eq:phj-update for $h = 1$ and $a = b = 0$. To which line is this the distance?
 2. Why is the parabola with $j = 0$ never deleted in @alg:phj-hopf-lax?
 :::
