@@ -50,6 +50,8 @@ The maximum $M_1$ in $20000$ simulated paths with $100$ steps, from numpy seed $
 ::: example ex:ctm-bridge (The maximum between two grid times)
 Divide $h(m, x)$ by the density of $B_t$ at $x$, and integrate over $m \ge a$. For $a \ge \max(0, x)$,
 $$ \mathbb{P}(M_t \ge a \mid B_t = x) = e^{-((2a - x)^2 - x^2)/(2t)} = e^{-2a(a - x)/t} . $$ {#eq:ctm-bridge}
+For $t = 1$ the conditional law of the path is that of $(X_s + sx)_{0 \le s \le 1}$ with a [[brownian-bridge|Brownian bridge]] $X$ (@prop:gpr-bridge). The probability that this path reaches $a$ increases with $x$, so the formula holds for each $x < a$. For $x = 0$ the maximum of the bridge is at least $a$ with the probability $e^{-2a^2}$.
+
 A path that goes from $x$ to $y$ in the time $h$, both below $a$, so reaches $a$ with the probability $e^{-2(a - x)(a - y)/h}$. A drift changes nothing: $X_s = B_s + \mu s$ has $X_s - \frac sh X_h = B_s - \frac sh B_h$ for $s \le h$, and this process is independent of $B_h$. So given the end value $X_h = y$ the law of the path does not contain $\mu$. The values between the grid times are independent from step to step, if the values at the grid times are given. So a program that adds this step finds the event $\{T_a \le kh\}$ with its exact probability, for every $h$.
 :::
 

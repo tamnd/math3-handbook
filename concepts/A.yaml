@@ -6570,6 +6570,61 @@
   home: A7/09-hilbert-samuel/08-hsam-multiplicity
   prerequisites: [hilbert-samuel-polynomial, dimension-theorem-local]
 
+# A7 Commutative Algebra, Chapter 11: Regular local rings.
+- id: zariski-cotangent-space
+  term:
+    en: Zariski cotangent space
+    vi: không gian đối tiếp xúc Zariski
+  forms:
+    en: [Zariski cotangent spaces]
+    vi: [các không gian đối tiếp xúc Zariski]
+  home: A7/11-regular-local-rings/02-rlr-cotangent
+  prerequisites: [local-ring, maximal-ideal]
+  mathlib: IsLocalRing.CotangentSpace
+- id: embedding-dimension
+  term:
+    en: embedding dimension
+    vi: chiều nhúng
+  forms:
+    en: [embedding dimensions]
+  home: A7/11-regular-local-rings/02-rlr-cotangent
+  prerequisites: [zariski-cotangent-space, noetherian-ring]
+- id: regular-local-ring
+  term:
+    en: regular local ring
+    vi: vành địa phương chính quy
+  forms:
+    en: [regular local rings]
+    vi: [các vành địa phương chính quy]
+  home: A7/11-regular-local-rings/03-rlr-regular
+  prerequisites: [embedding-dimension, krull-dimension]
+  mathlib: IsRegularLocalRing
+- id: regular-system-of-parameters
+  term:
+    en: regular system of parameters
+    vi: hệ tham số chính quy
+  forms:
+    en: [regular systems of parameters]
+    vi: [các hệ tham số chính quy]
+  home: A7/11-regular-local-rings/06-rlr-parameters
+  prerequisites: [regular-local-ring]
+- id: jacobian-criterion
+  term:
+    en: Jacobian criterion
+    vi: tiêu chuẩn Jacobi
+  home: A7/11-regular-local-rings/07-rlr-jacobian
+  prerequisites: [regular-local-ring, rank-of-matrix, formal-derivative]
+- id: regular-ring
+  term:
+    en: regular ring
+    vi: vành chính quy
+  forms:
+    en: [regular rings]
+    vi: [các vành chính quy]
+  home: A7/11-regular-local-rings/08-rlr-regular-rings
+  prerequisites: [regular-local-ring, ring-localization]
+  mathlib: IsRegularRing
+
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
   term:
