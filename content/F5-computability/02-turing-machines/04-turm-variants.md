@@ -51,10 +51,10 @@ Three tapes as one tape. Above, a machine with three tapes, its heads on the cel
 
 ::: algorithm alg:turm-multitape (Simulate $k$ tapes on one tape)
 1. input: a machine $M$ with $k$ tapes and a word $w$ of length $n$
-2. write $\triangleright$ left of $w$; sweep right, turning each symbol $a$ of $w$ into the column with $a$ on track $1$, blanks on the other tracks, and all head marks in the first column; write $\triangleleft$ after the last column, at least one column from $\triangleright$; walk back to $\triangleright$
+2. write $\triangleright$ left of $w$. Sweep right, turning each symbol $a$ of $w$ into the column with $a$ on track $1$, blanks on the other tracks, and all head marks in the first column. Write $\triangleleft$ after the last column, at least one column from $\triangleright$, and walk back to $\triangleright$
 3. sweep right to $\triangleleft$, keeping in the state the symbol under each head mark; let $a_1, \dots, a_k$ be the symbols read
 4. if $\delta(q, a_1, \dots, a_k)$ is undefined, halt; otherwise let it be $(b_1, \dots, b_k, D_1, \dots, D_k, p)$
-5. sweep left to $\triangleright$; at the mark of head $i$, write $b_i$ on track $i$ and move the mark one column by $D_i$; if the mark moves onto $\triangleleft$ or $\triangleright$, first move that marker one cell outwards, which adds a blank column
+5. sweep left to $\triangleright$; at the mark of head $i$, write $b_i$ on track $i$ and move the mark one column by $D_i$. If the mark moves onto $\triangleleft$ or $\triangleright$, first move that marker one cell outwards, which adds a blank column
 6. set $q \leftarrow p$ and go to step 3
 :::
 

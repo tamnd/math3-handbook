@@ -1,7 +1,7 @@
 ---
 title: "Các hàm đệ quy đều tính được"
 source: content/F5-computability/04-partial-recursive/03-murec-to-machines.md
-source_hash: "708d15e1"
+source_hash: "0f7539e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,7 +111,7 @@ Phép đệ quy: cho $x = (x_1, \dots, x_{k - 1})$ và $y = x_k$. Nếu $f(x)$ k
 Phép cực tiểu hóa: trước lượt $i$ của vòng lặp gồm các dòng 1 tới 4, $R_y = i$. Dòng 1 chạy mãi nếu $f(x, i)$ không xác định, và trong trường hợp ngược lại đặt $R_v = f(x, i)$. Dòng 2 nhảy tới dòng 5 khi $f(x, i) = 0$, và trong trường hợp ngược lại các dòng 3 và 4 tiếp tục với $i + 1$. Vậy chương trình dừng khi và chỉ khi có một $y$ với $f(x, y) = 0$ và $f(x, i)$ xác định và khác không với $i < y$, và khi đó với số $y$ nhỏ nhất như vậy trong $R_0$. Đây là @def:murec-minimization.
 :::
 
-@fig:murec-compile cho thấy chương trình cho phép nhân, $\operatorname{mult} = \operatorname{Rec}(\operatorname{zero}, \operatorname{add} \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3))$, từng khối một. Các chương trình được dịch ra đều dài. Mỗi lời gọi xóa một khối thanh ghi và sao chép các đối số của nó, và các lời gọi lồng nhau sâu như hạng thức. Bảng liệt kê, với năm hạng thức, số dòng của chương trình macro, số lệnh và số thanh ghi của phần khai triển, số bước của lần chạy của nó trên các đối số đã cho, và số lời gọi của @alg:murec-eval trên cùng các đối số.
+@fig:murec-compile cho thấy chương trình cho phép nhân, $\operatorname{mult} = \operatorname{Rec}(\operatorname{zero}, \operatorname{add} \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3))$, từng khối một. Các chương trình được dịch ra đều dài. Mỗi lời gọi xóa một khối thanh ghi và sao chép các đối số của nó, và các lời gọi lồng nhau sâu như hạng thức. Bảng liệt kê, với năm hạng thức, số dòng của chương trình macro cùng số lệnh và số thanh ghi của phần khai triển. Nó cũng liệt kê số bước của lần chạy của nó trên các đối số đã cho, và số lời gọi của @alg:murec-eval trên cùng các đối số.
 
 ::: figure fig:murec-compile {fig=f5-murec-compile width=1.0}
 Chương trình thanh ghi được dịch từ hạng thức cho $x \cdot y$. Chương trình macro có bảy dòng; mỗi dòng khai triển thành một khối các lệnh thường. Dòng 1, $R_4 \leftarrow \operatorname{zero}(R_1)$, là các lệnh $1$ tới $23$. Dòng 3, lời gọi $R_4 \leftarrow G(R_1, R_3, R_4)$ của bước $G = \operatorname{add}(\operatorname{proj}^3_1, \operatorname{proj}^3_3)$, là các lệnh $25$ tới $571$. Phép thử $\mathrm{dec}(2, 6)$ là lệnh $24$, bộ đếm là $572$, bước nhảy quay lại là $573$, phép sao chép cuối là $574$ tới $582$, và $\mathrm{halt}$ là $583$.
