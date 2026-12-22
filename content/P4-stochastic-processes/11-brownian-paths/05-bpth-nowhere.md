@@ -33,7 +33,7 @@ Take a path with this property, and suppose that $t$ is a local maximum that is 
 :::
 
 ::: figure fig:bpth-local-maxima {fig=p4-bpth-local-maxima width=1.0 panels=2}
-The local maxima of a simulated path on two grids, from numpy seed $SEEDM$. A dot marks a grid time whose value is larger than those of its two neighbours. (a) The grid of mesh $2^{-5}$ has $MAXA$ of them. (b) The grid of mesh $2^{-9}$ has $MAXB$, about a quarter of its $511$ inner times.
+The local maxima of a simulated path on two grids, from numpy seed $4$. A dot marks a grid time whose value is larger than those of its two neighbours. (a) The grid of mesh $2^{-5}$ has $8$ of them. (b) The grid of mesh $2^{-9}$ has $134$, about a quarter of its $511$ inner times.
 :::
 
 On a grid, an inner time is a local maximum if the step before it is positive and the step after it negative. This has the probability $\frac14$, so a grid of $n$ steps has $(n - 1)/4$ local maxima on average. @fig:bpth-local-maxima shows two grids.

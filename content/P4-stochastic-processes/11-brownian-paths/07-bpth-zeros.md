@@ -56,7 +56,7 @@ For $n = 2^{12}$ the sum is $40.06$, and $\frac2\pi \sqrt n = 40.74$. The Go tes
 The count grows like $\sqrt n$, while the lengths of the intervals are $\frac1n$. So on average the intervals with a sign change have a total length of about $\frac2\pi n^{-1/2}$, which tends to $0$. @fig:bpth-zeros shows them for one path. They come in groups with long gaps between them, since a zero has more zeros close to it.
 
 ::: figure fig:bpth-zeros {fig=p4-bpth-zeros width=1.0}
-A simulated path with $2^{16}$ steps on $[0, 1]$, from numpy seed $4$, and below it the intervals with a sign change on the grids of mesh $2^{-4}$, $2^{-8}$, $2^{-12}$ and $2^{-16}$. There are $ZA$, $ZB$, $ZC$ and $ZD$ of them. Finer grids show the same groups in more detail.
+A simulated path with $2^{20}$ steps on $[0, 1]$, from numpy seed $4$, and below it the intervals with a sign change on the grids of mesh $2^{-4}$, $2^{-8}$, $2^{-12}$ and $2^{-16}$. There are $4$, $18$, $84$ and $334$ of them. A finer grid shows more groups, and more detail in each of them.
 :::
 
 ::: check chk:bpth-zeros

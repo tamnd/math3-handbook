@@ -1,5 +1,6 @@
 // Package bmpaths measures simulated Brownian paths: their largest
-// increments, their size at large times, and their sign changes.
+// increments, their size at large times, their sign changes and their points
+// of increase.
 package bmpaths
 
 import (
@@ -95,6 +96,26 @@ func SignChanges(b []float64) []int {
 		out = append(out, count)
 	}
 	return out
+}
+
+// endregion
+
+// region increase
+
+// PointsOfIncrease returns the times k with b[i] <= b[k] for i <= k and
+// b[k] <= b[j] for j >= k.
+func PointsOfIncrease(b []float64) []int {
+	var keep []int
+	top := math.Inf(-1)
+	for k, x := range b {
+		for len(keep) > 0 && b[keep[len(keep)-1]] > x {
+			keep = keep[:len(keep)-1]
+		}
+		if x >= top {
+			keep, top = append(keep, k), x
+		}
+	}
+	return keep
 }
 
 // endregion

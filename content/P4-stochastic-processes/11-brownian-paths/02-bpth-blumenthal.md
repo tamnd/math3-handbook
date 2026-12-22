@@ -57,7 +57,7 @@ Let $A_n$ be the event that $B_q > 0$ for some rational $q \in (0, \frac1n)$. Th
 @fig:bpth-blumenthal shows this for simulated paths. On a logarithmic time axis the quotient $B_t / \sqrt t$ looks the same everywhere, by scaling, and it goes through $0$ again and again on the way to $t = 0$.
 
 ::: figure fig:bpth-blumenthal {fig=p4-bpth-blumenthal width=1.0 panels=2}
-Three simulated paths, from the numpy seeds $1$ to $3$, sampled at the times $2^{-k/16}$ for $k = 0, \ldots, 960$. (a) The paths on $[0, 1]$. (b) The quotient $B_t / \sqrt t$ against $\log_2 t$. The marks at the bottom show the sign changes between neighbouring sample times. Between $t = 2^{-60}$ and $t = 1$ the three paths have $CNT1$, $CNT2$ and $CNT3$ of them.
+Three simulated paths, from the numpy seeds $1$ to $3$, sampled at the times $2^{-k/16}$ for $k = 0, \ldots, 960$. (a) The paths on $[0, 1]$. (b) The quotient $B_t / \sqrt t$ against $\log_2 t$. The marks at the bottom show the sign changes between neighbouring sample times. Between $t = 2^{-60}$ and $t = 1$ the three paths have $46$, $98$ and $46$ of them.
 :::
 
 ::: example ex:bpth-sqrt (The quotient by the square root is unbounded)

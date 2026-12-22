@@ -85,6 +85,49 @@ func TestSignChanges(t *testing.T) {
 	}
 }
 
+// Points of increase: one on average, in ever fewer walks.
+func TestPointsOfIncrease(t *testing.T) {
+	const paths = 10000
+	r := rng(6)
+	last := 1.0
+	for n := 4; n <= 12; n += 4 {
+		walks, points := 0, 0
+		for i := range paths {
+			b := Path(r, n)
+			got := PointsOfIncrease(b)
+			if i < 100 && n <= 8 {
+				slow := 0
+				for k := range b {
+					good := true
+					for i, x := range b {
+						good = good && !(i < k && x > b[k]) && !(i > k && x < b[k])
+					}
+					if good {
+						if slow >= len(got) || got[slow] != k {
+							t.Fatalf("n=%d: time %d is missing in %v", n, k, got)
+						}
+						slow++
+					}
+				}
+				if slow != len(got) {
+					t.Fatalf("n=%d: %d times, want %d", n, len(got), slow)
+				}
+			}
+			points += len(got)
+			if len(got) > 0 {
+				walks++
+			}
+		}
+		share, mean := float64(walks)/paths, float64(points)/paths
+		t.Logf("2^%d steps: share %.4f, mean %.4f, mean of the walks with one %.3f", n, share, mean, mean/share)
+		near(t, "mean number of points", mean, 1, 0.05)
+		if share > last-0.03 {
+			t.Errorf("share %.4f does not fall below %.4f", share, last)
+		}
+		last = share
+	}
+}
+
 // The sums of absolute increments grow like sqrt(2/pi) 2^(j/2).
 func TestVariations(t *testing.T) {
 	v := Variations(Path(rng(1), 20))

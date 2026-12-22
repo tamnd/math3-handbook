@@ -94,7 +94,7 @@ $$ 0.833 , \quad 0.964 , \quad 0.855 , \quad 0.981 . $$
 Other seeds give values above $1$ in some blocks. The last block ends at $t = e^{131072}$, where $\log \log t$ is only $11.8$. These numbers have the right size. They are no evidence for the limit $1$, and the theorem does not need them.
 
 ::: figure fig:bpth-lil {fig=p4-bpth-lil width=1.0 panels=2}
-Two simulated paths and the curves $\pm \psi(t)$. (a) A path with $2^{20}$ steps of length $1$, from numpy seed $SEEDA$. (b) The quotient $B_t / \psi(t)$ on a logarithmic clock from $\log t = 8$ to $2^{17}$, from numpy seed $SEEDB$. The path crosses the level $1$ in some blocks and stays below it in others, and the figure cannot show the upper limit.
+Two simulated paths and the curves $\pm \psi(t)$, dashed. (a) A path with $2^{20}$ steps of length $1$, from numpy seed $5$. (b) The quotient $B_t / \psi(t)$ on a logarithmic clock from $\log t = 8$ to $2^{17}$, from numpy seed $4$. The path crosses the level $1$ in some blocks and stays below it in others, and the figure cannot show the upper limit.
 :::
 
 Chapter 13 embeds a sum of i.i.d. variables into a Brownian motion and carries @thm:bpth-lil over to the sums, as P3 promised.

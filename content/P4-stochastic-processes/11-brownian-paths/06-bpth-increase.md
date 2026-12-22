@@ -35,11 +35,45 @@ So a count on average proves nothing. The second idea is that points of increase
 
 The third idea carries this over to $B$. Between two grid times a point of increase of the path need not give one of the grid values. For this reason the proof looks at $B$ at the successive times at which it has moved by a small $r > 0$. These values form a simple random walk, and a point of increase of $B$ gives a point of increase of the walk. As $r \downarrow 0$ the number of steps tends to infinity and the bound $C / \log n$ to $0$.
 
-::: figure fig:bpth-increase {fig=p4-bpth-increase width=1.0 panels=2}
-A simulated path from numpy seed $SEEDI$ on $[0, 1]$. (a) On the grid of mesh $2^{-5}$ the marked time $TINC$ is a point of increase of the $33$ values: no earlier one is higher, and no later one is lower. (b) On the grid of mesh $2^{-12}$ it is none. The path is above the dashed level before the marked time and below it afterwards, in the shaded parts. This finer grid has no point of increase at all.
+@alg:bpth-increase finds the points of increase of a walk in one pass. It keeps the times that no earlier value forbids, and it removes such a time when a lower value follows. The values at the kept times never decrease, so the lower value removes times only from the end of the list.
+
+::: algorithm alg:bpth-increase (The points of increase of a walk)
+```go file=examples/P4/bmpaths/bmpaths.go region=increase
+// PointsOfIncrease returns the times k with b[i] <= b[k] for i <= k and
+// b[k] <= b[j] for j >= k.
+func PointsOfIncrease(b []float64) []int {
+    var keep []int
+    top := math.Inf(-1)
+    for k, x := range b {
+        for len(keep) > 0 && b[keep[len(keep)-1]] > x {
+            keep = keep[:len(keep)-1]
+        }
+        if x >= top {
+            keep, top = append(keep, k), x
+        }
+    }
+    return keep
+}
+```
 :::
 
-@fig:bpth-increase shows a point of increase on a coarse grid that is lost on a finer one. The bound $C / \log n$ is small only for huge $n$, so such pictures are common in simulations.
+::: example ex:bpth-increase-count (How rare are walks with a point of increase?)
+The Go test simulates $10\,000$ walks with normal steps for each of three lengths $n$. The table shows the share of the walks with at least one point of increase, the mean number of points over all walks, and the mean over the walks that have one.
+
+| $n$ | share with a point | mean, all walks | mean, walks with a point |
+| --- | --- | --- | --- |
+| $2^4$ | $0.339$ | $0.989$ | $2.91$ |
+| $2^8$ | $0.239$ | $0.988$ | $4.13$ |
+| $2^{12}$ | $0.179$ | $0.995$ | $5.56$ |
+
+The third column agrees with @lem:bpth-one-on-average. The last column grows with $\log n$, as the second idea says, and the share falls. The fall is slow: $\log n$ triples from the first row to the last, and the share falls to about a half. So a simulation on one grid cannot show that $B$ has no point of increase.
+:::
+
+::: figure fig:bpth-increase {fig=p4-bpth-increase width=1.0 panels=2}
+A simulated path from numpy seed $1617$ on $[0, 1]$. (a) On the grid of mesh $2^{-5}$ the marked time $0.5625$ is a point of increase of the $33$ values: no earlier one is higher, and no later one is lower. (b) On the grid of mesh $2^{-12}$ it is none. The path is above the dashed level before the marked time and below it afterwards, in the thick parts. This finer grid has no point of increase at all.
+:::
+
+@fig:bpth-increase shows a point of increase on a coarse grid that is lost on a finer one. By the table in @ex:bpth-increase-count, about one third of the walks with $2^4$ steps have such a point.
 
 ::: check chk:bpth-increase
 1. Is a strict local minimum of $f$ a point of increase? Is $t = 1$ one for $f(t) = (t - 1)^3$?

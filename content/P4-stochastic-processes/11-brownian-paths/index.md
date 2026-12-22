@@ -5,7 +5,7 @@ title: Path properties of Brownian motion
 Take a Brownian path and magnify it. By the scaling $c^{-1/2} B_{ct}$ the picture has the same law at every magnification. @fig:bpth-opening zooms into a simulated path at the place where it moves fastest, and there the path climbs much more than a typical piece of the same length.
 
 ::: figure fig:bpth-opening {fig=p4-bpth-opening width=1.0 panels=3}
-One simulated path with $2^{20}$ steps, from numpy seed $4$, on three windows of the lengths (a) $1$, (b) $2^{-6}$ and (c) $2^{-12}$. Each window lies inside the one before, at the grey band. The heights are in units of the square root of the window length. Window (c) starts at the time with the largest increment over $2^{-12}$, which is $4.55$ units.
+One simulated path with $2^{20}$ steps, from numpy seed $4$, on three windows of the lengths (a) $1$, (b) $2^{-6}$ and (c) $2^{-12}$. Each window lies inside the one before, at the grey band. The number $u$ is the part of the window that has passed, and the heights are in units of the square root of the window length. Window (c) starts at the time with the largest increment over $2^{-12}$, which is $4.55$ units. All panels have the same axes.
 :::
 
 How large is the largest increment? How far does the path go in a long time? Where are its zeros and its maxima? Chapter 10 says that the paths have each Hölder order below $\frac12$ and not the order $\frac12$. This chapter gives exact answers at this border.

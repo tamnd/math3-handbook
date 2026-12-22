@@ -60,7 +60,7 @@ The upper bound is uniform: one random $h_0$ serves all pairs $s, t$. A bound at
 @fig:bpth-modulus compares the theorem with five simulated paths. The quotient does not tend to $1$ fast.
 
 ::: figure fig:bpth-modulus {fig=p4-bpth-modulus width=1.0 panels=2}
-The largest increment $M(h)$ over the grid times for five simulated paths with $2^{20}$ steps, from the numpy seeds $1$ to $5$, at $h = 2^{-j}$. (a) $M(h) / \sqrt h$ against $j$, with the prediction $\sqrt{2 \log(1/h)}$ as a dashed curve. (b) The quotient $M(h) / g(h)$. For $10 \le j \le 18$ all values lie between $LOW$ and $HIGH$.
+The largest increment $M(h)$ over the grid times for five simulated paths with $2^{20}$ steps, from the numpy seeds $1$ to $5$, at $h = 2^{-j}$ for $j = 2, \ldots, 20$. (a) $M(h) / \sqrt h$ against $j$, with the prediction $\sqrt{2 \log(1/h)}$ as a dashed curve. (b) The quotient $M(h) / g(h)$. For $10 \le j \le 18$ all values lie between $0.93$ and $1.23$.
 :::
 
 ::: example ex:bpth-disjoint (How slow is the limit?)

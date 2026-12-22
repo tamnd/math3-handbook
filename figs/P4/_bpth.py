@@ -43,11 +43,14 @@ def changes(b, j):
 
 
 def thin(t, y, cols=420):
-    """The points (t, y) of a long path, with the least and the largest value kept in each of cols columns."""
-    if len(t) <= 2 * cols:
-        return [(round(float(a), 5), round(float(b), 5)) for a, b in zip(t, y)]
+    """The points (t, y) of a long path, t increasing, with the least and the largest y kept in each of cols columns."""
+    t, y = np.asarray(t, dtype=float), np.asarray(y, dtype=float)
     keep = {0, len(t) - 1}
-    for part in np.array_split(np.arange(len(t)), cols):
-        keep.add(int(part[np.argmin(y[part])]))
-        keep.add(int(part[np.argmax(y[part])]))
+    if len(t) <= 2 * cols:
+        keep = set(range(len(t)))
+    else:
+        cut = np.searchsorted(t, np.linspace(t[0], t[-1], cols + 1)[1:-1])
+        for part in np.split(np.arange(len(t)), cut):
+            if len(part):
+                keep |= {int(part[np.argmin(y[part])]), int(part[np.argmax(y[part])])}
     return [(round(float(t[i]), 5), round(float(y[i]), 5)) for i in sorted(keep)]

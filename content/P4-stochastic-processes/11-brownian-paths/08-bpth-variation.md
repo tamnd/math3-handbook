@@ -20,7 +20,7 @@ An interval contains dyadic times $r < r'$. The sums over the steps from $r$ to 
 :::
 
 ::: figure fig:bpth-variation {fig=p4-bpth-variation width=1.0 panels=2}
-The sums of the absolute increments on $[0, 1]$ for five simulated paths with $2^{20}$ steps, from the numpy seeds $1$ to $5$. (a) $V_n(1)$ on a logarithmic scale against $n$, with the line $\sqrt{2/\pi} \, 2^{n/2}$ dashed. (b) The quotient $2^{-n/2} V_n(1)$. For $n \ge 14$ all values lie between $VLOW$ and $VHIGH$, and the limit is $0.7979$.
+The sums of the absolute increments on $[0, 1]$ for five simulated paths with $2^{20}$ steps, from the numpy seeds $1$ to $5$. (a) $V_n(1)$ on a logarithmic scale against $n$, with the line $\sqrt{2/\pi} \, 2^{n/2}$ dashed. (b) The quotient $2^{-n/2} V_n(1)$. For $n \ge 14$ all values lie between $0.791$ and $0.805$, and the limit is $0.7979$.
 :::
 
 The standard deviation of $V_n(1)$ is $\sqrt{1 - 2/\pi} \approx 0.60$ for every $n$, while the mean grows like $2^{n/2}$. This is why the five curves in @fig:bpth-variation come together.
