@@ -10273,206 +10273,6 @@
 - id: negative-sobolev-space
   term:
     en: negative Sobolev space
-    vi: không gian Sobolev âm
-  forms:
-    en: [negative Sobolev spaces]
-    vi: [các không gian Sobolev âm]
-  home: N11/03-weak-solutions/03-ewk-dual
-  prerequisites: [sobolev-space-zero-boundary, dual-space]
-  mathlib: none
-- id: natural-boundary-condition
-  term:
-    en: natural boundary condition
-    vi: điều kiện biên tự nhiên
-  forms:
-    en: [natural boundary conditions]
-    vi: [các điều kiện biên tự nhiên]
-  home: N11/03-weak-solutions/06-ewk-conditions
-  prerequisites: [weak-solution-elliptic, boundary-trace]
-  mathlib: none
-- id: biharmonic-equation
-  term:
-    en: biharmonic equation
-    vi: phương trình song điều hòa
-  forms:
-    en: [biharmonic equations]
-    vi: [các phương trình song điều hòa]
-  home: N11/03-weak-solutions/08-ewk-plate
-  prerequisites: [laplacian, weak-solution-elliptic]
-  mathlib: none
-- id: finite-element-method
-  term:
-    en: finite element method
-    vi: phương pháp phần tử hữu hạn
-  forms:
-    en: [finite element methods, finite elements]
-    vi: [các phương pháp phần tử hữu hạn, phần tử hữu hạn]
-  home: N11/03-weak-solutions/09-ewk-fem
-  prerequisites: [weak-solution-elliptic, lax-milgram-theorem]
-  mathlib: none
-# N11 Elliptic Equations, Chapter 4
-- id: difference-quotient-sobolev
-  term:
-    en: difference quotient method
-    vi: phương pháp tỉ sai phân
-  forms:
-    en: [difference quotient methods]
-    vi: [các phương pháp tỉ sai phân]
-  home: N11/04-l2-regularity/02-edq-quotients
-  prerequisites: [difference-quotient, weak-derivative]
-  mathlib: none
-- id: caccioppoli-inequality
-  term:
-    en: "Caccioppoli's inequality"
-    vi: bất đẳng thức Caccioppoli
-  forms:
-    en: [Caccioppoli inequality]
-    vi: [các bất đẳng thức Caccioppoli]
-  home: N11/04-l2-regularity/03-edq-caccioppoli
-  prerequisites: [weak-solution-elliptic]
-  mathlib: none
-- id: interior-regularity
-  term:
-    en: interior regularity
-    vi: tính chính quy bên trong
-  home: N11/04-l2-regularity/04-edq-interior
-  prerequisites: [difference-quotient-sobolev, caccioppoli-inequality]
-  mathlib: none
-- id: boundary-regularity
-  term:
-    en: boundary regularity
-    vi: tính chính quy tới biên
-  home: N11/04-l2-regularity/05-edq-boundary
-  prerequisites: [interior-regularity, boundary-trace]
-  mathlib: none
-- id: corner-singularity
-  term:
-    en: corner singularity
-    vi: kỳ dị tại góc
-  forms:
-    en: [corner singularities]
-    vi: [các kỳ dị tại góc]
-  home: N11/04-l2-regularity/07-edq-corners
-  prerequisites: [laplacian, boundary-regularity]
-  mathlib: none
-- id: aubin-nitsche-method
-  term:
-    en: Aubin-Nitsche duality
-    vi: đối ngẫu Aubin-Nitsche
-  home: N11/04-l2-regularity/08-edq-fem
-  prerequisites: [finite-element-method, interior-regularity]
-  mathlib: none
-# N11 Elliptic Equations, Chapter 6
-- id: holder-space
-  term:
-    en: Hölder space
-    vi: không gian Hölder
-  forms:
-    en: [Hölder spaces]
-    vi: [các không gian Hölder]
-  home: N11/06-schauder-estimates/02-esc-spaces
-  prerequisites: [holder-continuous, banach-space]
-  mathlib: MemHolder
-- id: campanato-characterization
-  term:
-    en: "Campanato's characterization"
-    vi: cách đặc trưng Campanato
-  home: N11/06-schauder-estimates/03-esc-campanato
-  prerequisites: [holder-space, lp-space]
-  mathlib: none
-- id: freezing-coefficients
-  term:
-    en: freezing the coefficients
-    vi: đóng băng hệ số
-  home: N11/06-schauder-estimates/05-esc-interior
-  prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
-  mathlib: none
-- id: schauder-estimate
-  term:
-    en: Schauder estimate
-    vi: ước lượng Schauder
-  forms:
-    en: [Schauder estimates]
-    vi: [các ước lượng Schauder]
-  home: N11/06-schauder-estimates/05-esc-interior
-  prerequisites: [holder-space, campanato-characterization, freezing-coefficients]
-  mathlib: none
-- id: a-priori-estimate
-  term:
-    en: a priori estimate
-    vi: ước lượng tiên nghiệm
-  forms:
-    en: [a priori estimates]
-    vi: [các ước lượng tiên nghiệm]
-  home: N11/06-schauder-estimates/07-esc-continuity
-  prerequisites: [schauder-estimate]
-  mathlib: none
-- id: method-of-continuity
-  term:
-    en: method of continuity
-    vi: phương pháp liên tục
-  home: N11/06-schauder-estimates/07-esc-continuity
-  prerequisites: [a-priori-estimate, neumann-series, banach-space]
-  mathlib: none
-- id: elliptic-bootstrapping
-  term:
-    en: Rellich-Kondrachov theorem
-    vi: định lý Rellich-Kondrachov
-  home: N11/02-sobolev-embeddings/05-esm-compactness
-  prerequisites: [gagliardo-nirenberg-sobolev-inequality, morrey-inequality, compact-operator]
-  mathlib: none
-- id: poincare-wirtinger-inequality
-  term:
-    en: Poincaré-Wirtinger inequality
-    vi: bất đẳng thức Poincaré-Wirtinger
-  home: N11/02-sobolev-embeddings/06-esm-poincare
-  prerequisites: [rellich-kondrachov-theorem]
-  mathlib: none
-- id: trudinger-inequality
-  term:
-    en: Trudinger's inequality
-    vi: bất đẳng thức Trudinger
-  home: N11/02-sobolev-embeddings/07-esm-limit
-  prerequisites: [riesz-potential]
-  mathlib: none
-# N11 Elliptic Equations, Chapter 3
-- id: divergence-form-operator
-  term:
-    en: divergence form
-    vi: dạng divergence
-  home: N11/03-weak-solutions/02-ewk-definition
-  prerequisites: [elliptic-pde, divergence]
-  mathlib: none
-- id: uniformly-elliptic-operator
-  term:
-    en: uniformly elliptic
-    vi: eliptic đều
-  home: N11/03-weak-solutions/02-ewk-definition
-  prerequisites: [divergence-form-operator, quadratic-form]
-  mathlib: none
-- id: weak-solution-elliptic
-  term:
-    en: weak solution
-    vi: nghiệm yếu
-  forms:
-    en: [weak solutions]
-    vi: [các nghiệm yếu]
-  home: N11/03-weak-solutions/02-ewk-definition
-  prerequisites: [divergence-form-operator, sobolev-space-zero-boundary]
-  mathlib: none
-- id: transmission-condition
-  term:
-    en: transmission condition
-    vi: điều kiện truyền qua
-  forms:
-    en: [transmission conditions]
-    vi: [các điều kiện truyền qua]
-  home: N11/03-weak-solutions/02-ewk-definition
-  prerequisites: [weak-solution-elliptic, lipschitz-domain]
-  mathlib: none
-- id: negative-sobolev-space
-  term:
-    en: negative Sobolev space
     vi: không gian Sobolev cấp âm
   forms:
     en: [negative Sobolev spaces]
@@ -10560,6 +10360,141 @@
     vi: đối ngẫu Aubin-Nitsche
   home: N11/04-l2-regularity/08-edq-fem
   prerequisites: [finite-element-method, interior-regularity]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 5
+- id: nondivergence-form-operator
+  term:
+    en: nondivergence form
+    vi: dạng không divergence
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [divergence-form-operator]
+  mathlib: none
+- id: elliptic-subsolution
+  term:
+    en: subsolution
+    vi: nghiệm dưới
+  forms:
+    en: [subsolutions]
+    vi: [các nghiệm dưới]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [nondivergence-form-operator]
+  mathlib: none
+- id: elliptic-supersolution
+  term:
+    en: supersolution
+    vi: nghiệm trên
+  forms:
+    en: [supersolutions]
+    vi: [các nghiệm trên]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [nondivergence-form-operator]
+  mathlib: none
+- id: maximum-principle-elliptic
+  term:
+    en: maximum principle for elliptic operators
+    vi: nguyên lý cực đại cho toán tử eliptic
+  forms:
+    en: [maximum principles for elliptic operators]
+    vi: [các nguyên lý cực đại cho toán tử eliptic]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [elliptic-subsolution, strong-maximum-principle-harmonic]
+  mathlib: none
+- id: comparison-principle-elliptic
+  term:
+    en: comparison principle
+    vi: nguyên lý so sánh
+  forms:
+    en: [comparison principles]
+    vi: [các nguyên lý so sánh]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [maximum-principle-elliptic, elliptic-supersolution]
+  mathlib: none
+- id: bernstein-gradient-method
+  term:
+    en: "Bernstein's gradient method"
+    vi: phương pháp gradient Bernstein
+  home: N11/05-maximum-principles/06-emx-bernstein
+  prerequisites: [maximum-principle-elliptic]
+  mathlib: none
+- id: moving-planes-method
+  term:
+    en: method of moving planes
+    vi: phương pháp mặt phẳng di động
+  forms:
+    en: [moving planes]
+    vi: [mặt phẳng di động]
+  home: N11/05-maximum-principles/07-emx-moving-planes
+  prerequisites: [maximum-principle-elliptic, hopf-boundary-lemma]
+  mathlib: none
+- id: monotone-iteration
+  term:
+    en: monotone iteration
+    vi: phép lặp đơn điệu
+  forms:
+    en: [monotone iterations]
+    vi: [các phép lặp đơn điệu]
+  home: N11/05-maximum-principles/08-emx-iteration
+  prerequisites: [comparison-principle-elliptic, interior-regularity]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 6
+- id: holder-space
+  term:
+    en: Hölder space
+    vi: không gian Hölder
+  forms:
+    en: [Hölder spaces]
+    vi: [các không gian Hölder]
+  home: N11/06-schauder-estimates/02-esc-spaces
+  prerequisites: [holder-continuous, banach-space]
+  mathlib: MemHolder
+- id: campanato-characterization
+  term:
+    en: "Campanato's characterization"
+    vi: cách đặc trưng Campanato
+  home: N11/06-schauder-estimates/03-esc-campanato
+  prerequisites: [holder-space, lp-space]
+  mathlib: none
+- id: freezing-coefficients
+  term:
+    en: freezing the coefficients
+    vi: đóng băng hệ số
+  home: N11/06-schauder-estimates/05-esc-interior
+  prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
+  mathlib: none
+- id: schauder-estimate
+  term:
+    en: Schauder estimate
+    vi: ước lượng Schauder
+  forms:
+    en: [Schauder estimates]
+    vi: [các ước lượng Schauder]
+  home: N11/06-schauder-estimates/05-esc-interior
+  prerequisites: [holder-space, campanato-characterization, freezing-coefficients]
+  mathlib: none
+- id: a-priori-estimate
+  term:
+    en: a priori estimate
+    vi: ước lượng tiên nghiệm
+  forms:
+    en: [a priori estimates]
+    vi: [các ước lượng tiên nghiệm]
+  home: N11/06-schauder-estimates/07-esc-continuity
+  prerequisites: [schauder-estimate]
+  mathlib: none
+- id: method-of-continuity
+  term:
+    en: method of continuity
+    vi: phương pháp liên tục
+  home: N11/06-schauder-estimates/07-esc-continuity
+  prerequisites: [a-priori-estimate, neumann-series, banach-space]
+  mathlib: none
+- id: elliptic-bootstrapping
+  term:
+    en: bootstrapping
+    vi: lập luận bootstrap
+  home: N11/06-schauder-estimates/08-esc-bootstrap
+  prerequisites: [schauder-estimate]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube
@@ -10755,84 +10690,4 @@
     vi: [định lý nội suy của Stein]
   home: N13/02-interpolation-of-operators/08-hip-stein
   prerequisites: [analytic-family-of-operators, riesz-thorin-theorem]
-  mathlib: none
-
-# N11 Elliptic Equations, Chapter 5
-- id: nondivergence-form-operator
-  term:
-    en: nondivergence form
-    vi: dạng không divergence
-  home: N11/05-maximum-principles/02-emx-weak
-  prerequisites: [divergence-form-operator]
-  mathlib: none
-- id: elliptic-subsolution
-  term:
-    en: subsolution
-    vi: nghiệm dưới
-  forms:
-    en: [subsolutions]
-    vi: [các nghiệm dưới]
-  home: N11/05-maximum-principles/02-emx-weak
-  prerequisites: [nondivergence-form-operator]
-  mathlib: none
-- id: elliptic-supersolution
-  term:
-    en: supersolution
-    vi: nghiệm trên
-  forms:
-    en: [supersolutions]
-    vi: [các nghiệm trên]
-  home: N11/05-maximum-principles/02-emx-weak
-  prerequisites: [nondivergence-form-operator]
-  mathlib: none
-- id: maximum-principle-elliptic
-  term:
-    en: maximum principle for elliptic operators
-    vi: nguyên lý cực đại cho toán tử eliptic
-  forms:
-    en: [maximum principles for elliptic operators]
-    vi: [các nguyên lý cực đại cho toán tử eliptic]
-  home: N11/05-maximum-principles/02-emx-weak
-  prerequisites: [elliptic-subsolution, strong-maximum-principle-harmonic]
-  mathlib: none
-- id: comparison-principle-elliptic
-  term:
-    en: comparison principle
-    vi: nguyên lý so sánh
-  forms:
-    en: [comparison principles]
-    vi: [các nguyên lý so sánh]
-  home: N11/05-maximum-principles/02-emx-weak
-  prerequisites: [maximum-principle-elliptic, elliptic-supersolution]
-  mathlib: none
-- id: bernstein-gradient-method
-  term:
-    en: "Bernstein's gradient method"
-    vi: phương pháp gradient Bernstein
-  home: N11/05-maximum-principles/06-emx-bernstein
-  prerequisites: [maximum-principle-elliptic]
-  mathlib: none
-- id: moving-planes-method
-  term:
-    en: method of moving planes
-    vi: phương pháp mặt phẳng di động
-  forms:
-    en: [moving planes]
-    vi: [mặt phẳng di động]
-  home: N11/05-maximum-principles/07-emx-moving-planes
-  prerequisites: [maximum-principle-elliptic, hopf-boundary-lemma]
-  mathlib: none
-- id: monotone-iteration
-  term:
-    en: monotone iteration
-    vi: phép lặp đơn điệu
-  forms:
-    en: [monotone iterations]
-    vi: [các phép lặp đơn điệu]
-  home: N11/05-maximum-principles/08-emx-iteration
-  prerequisites: [comparison-principle-elliptic, interior-regularity]
-    en: bootstrapping
-    vi: lập luận bootstrap
-  home: N11/06-schauder-estimates/08-esc-bootstrap
-  prerequisites: [schauder-estimate]
   mathlib: none
