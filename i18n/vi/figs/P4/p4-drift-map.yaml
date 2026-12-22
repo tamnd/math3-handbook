@@ -1,0 +1,13 @@
+# The labels of figs/P4/p4-drift-map.py in Vietnamese.
+'$\text{minimal } u \ge 0, \, u = c + Pu \text{ off } A$': '$\text{nghiệm } u \ge 0 \text{ nhỏ nhất}, \, u = c + Pu \text{ ngoài } A$'
+'$\text{iterate the system}$': '$\text{lặp hệ phương trình}$'
+'$\text{bounded, superharmonic off } F$': '$\text{bị chặn, siêu điều hòa ngoài } F$'
+'$\text{transient}$': '$\text{tạm thời}$'
+'$\text{smaller outside } F$': '$\text{nhỏ hơn bên ngoài } F$'
+'$\text{drift} \le 0 \text{ off } F$': '$\text{độ trôi} \le 0 \text{ ngoài } F$'
+'$\text{recurrent}$': '$\text{hồi quy}$'
+'$\text{drift} \le -\varepsilon \text{ off } F$': '$\text{độ trôi} \le -\varepsilon \text{ ngoài } F$'
+'$\text{positive recurrent}$': '$\text{hồi quy dương}$'
+'$PV < \infty \text{ on } F$': '$PV < \infty \text{ trên } F$'
+'$\text{drift} \le -g + b \mathbf{1}_F$': '$\text{độ trôi} \le -g + b \mathbf{1}_F$'
+'$\text{sum over time}$': '$\text{lấy tổng theo thời gian}$'

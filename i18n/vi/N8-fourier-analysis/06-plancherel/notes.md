@@ -14,7 +14,7 @@ Nhân $\frac{1}{\pi x}$ và dạng của nó trên đường tròn xuất hiện
 
 ## Đi tiếp từ đây
 
-Chương 7 áp dụng biến đổi của hàm Gauss cho các hàm theta. Chương 8 mở rộng phép biến đổi cho các phân bố tăng chậm, bao gồm $L^p$ với $p > 2$, và tính biến đổi của giá trị chính của $\frac1x$, điều này cho hàm nhân của biến đổi Hilbert. Chương 10 chứng minh định lý Plancherel trên các nhóm abel compact địa phương, và Chương 11 chứng minh nguyên lý bất định cùng các kết quả họ hàng của nó. Tập N13 chứng minh bất đẳng thức Hausdorff-Young bằng phép nội suy, và định lý của Riesz bằng các tích phân kỳ dị của Calderón và Zygmund.
+Chương 7 áp dụng biến đổi của hàm Gauss cho các hàm theta. Chương 8 mở rộng phép biến đổi cho các phân bố ôn hòa, bao gồm $L^p$ với $p > 2$, và tính biến đổi của giá trị chính của $\frac1x$, điều này cho hàm nhân của biến đổi Hilbert. Chương 10 chứng minh định lý Plancherel trên các nhóm abel compact địa phương, và Chương 11 chứng minh nguyên lý bất định cùng các kết quả họ hàng của nó. Tập N13 chứng minh bất đẳng thức Hausdorff-Young bằng phép nội suy, và định lý của Riesz bằng các tích phân kỳ dị của Calderón và Zygmund.
 
 ## Sách khác
 
