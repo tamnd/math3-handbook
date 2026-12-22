@@ -3699,3 +3699,69 @@ These concepts have two words in older pages, and those pages do not change. A n
 | tolerance | dung sai; also ngưỡng sai số |
 | outlier | giá trị ngoại lai, and điểm ngoại lai for a point of a data set |
 | lattice point | điểm dàn for a point of a dàn, as $\mathbb{Z}[i]$; điểm lưới for a point of $\mathbb{Z}^2$ in T1 and of a grid |
+
+### 5.22 Elliptic equations (N11)
+
+N11 fixed these words from its plan, before its chapters. The words of N7, N8 and N9 stay: đạo hàm yếu, nghiệm yếu, bất đẳng thức Caccioppoli, lược đồ đơn điệu, hàm thử, bản làm trơn. When a chapter makes a word a registry concept, the registry term rules. Extension of a function or of a class outside its set is thác triển, as in N7 and N9 (thác triển bằng $0$); mở rộng is an extension of fields, groups or modules.
+
+| English | Vietnamese |
+|---|---|
+| extension operator; trace operator; boundary trace | toán tử thác triển; toán tử vết; vết trên biên |
+| Lipschitz domain; bi-Lipschitz map; uniformly convex domain | miền Lipschitz; ánh xạ song Lipschitz; miền lồi đều |
+| Sobolev exponent; embedding; Riesz potential | số mũ Sobolev; phép nhúng; thế vị Riesz |
+| X inequality (Morrey, Poincaré-Wirtinger, Korn, Gårding, ...) | bất đẳng thức X, with no của |
+| uniformly elliptic; elliptic system | eliptic đều; hệ eliptic |
+| divergence form; nondivergence form | dạng phân kỳ; dạng không phân kỳ |
+| negative Sobolev space; dual space | không gian Sobolev cấp âm; không gian đối ngẫu |
+| transmission condition; natural boundary condition | điều kiện truyền qua; điều kiện biên tự nhiên |
+| finite element method; biharmonic equation | phương pháp phần tử hữu hạn; phương trình song điều hòa |
+| strong solution; classical solution; stable solution; ground state solution | nghiệm mạnh; nghiệm cổ điển; nghiệm ổn định; nghiệm trạng thái cơ bản |
+| subsolution; supersolution; comparison principle | nghiệm dưới; nghiệm trên; nguyên lý so sánh |
+| maximum principle for elliptic operators | nguyên lý cực đại cho toán tử eliptic |
+| regularity; interior regularity; boundary regularity; partial regularity | tính chính quy; tính chính quy bên trong; tính chính quy tới biên; tính chính quy từng phần |
+| difference quotient method; Aubin-Nitsche duality | phương pháp tỉ sai phân; đối ngẫu Aubin-Nitsche |
+| singular set; corner singularity | tập kỳ dị; kỳ dị tại góc |
+| method of moving planes; Bernstein's gradient method; monotone iteration | phương pháp mặt phẳng di động; phương pháp gradient Bernstein; phép lặp đơn điệu |
+| Hölder space; Campanato's characterization | không gian Hölder; cách đặc trưng Campanato |
+| a priori estimate; Schauder estimate | ước lượng tiên nghiệm; ước lượng Schauder |
+| freezing the coefficients; method of continuity; bootstrapping | đóng băng hệ số; phương pháp liên tục; lập luận bootstrap |
+| stopping cubes; dyadic cube | các hình lập phương dừng; hình lập phương nhị phân |
+| reverse Hölder inequality; weak Harnack inequality | bất đẳng thức Hölder ngược; bất đẳng thức Harnack yếu |
+| principal eigenvalue; Neumann eigenvalue; nodal domain | trị riêng chính; trị riêng Neumann; miền nút, as tập nút in N9 |
+| Hadamard's variation formula; Pohozaev identity | công thức biến phân Hadamard; đồng nhất thức Pohozaev |
+| De Giorgi iteration; Moser iteration; decay of oscillation | phép lặp De Giorgi; phép lặp Moser; sự giảm dao độ |
+| homogenized coefficient; periodic homogenization | hệ số thuần nhất hóa; thuần nhất hóa tuần hoàn |
+| upper contact set; measure estimate | tập tiếp xúc trên; ước lượng độ đo |
+| quasilinear, fully nonlinear elliptic equation | phương trình eliptic tựa tuyến tính, phi tuyến hoàn toàn |
+| bounded slope condition; boundary gradient estimate | điều kiện độ dốc bị chặn; ước lượng gradient tại biên |
+| linear elasticity; strain; stress | đàn hồi tuyến tính; biến dạng; ứng suất |
+
+### 5.23 Analytic number theory (T3)
+
+T3 fixed these words from its plan, before its chapters. The words of T1, T2 and N5 stay: hàm số học, tổng Gauss, chuỗi Dirichlet, phép lấy tổng từng phần, mật độ Dirichlet, không điểm of a function (nghiệm of an equation), acgumen. When a chapter makes a word a registry concept, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| partial summation | phép lấy tổng từng phần |
+| abscissa of (absolute) convergence | hoành độ hội tụ (tuyệt đối) |
+| mean value of an arithmetic function | giá trị trung bình của hàm số học |
+| Dirichlet divisor problem; Gauss circle problem; Titchmarsh divisor problem | bài toán ước số Dirichlet; bài toán đường tròn Gauss; bài toán ước số Titchmarsh |
+| critical strip; critical line | dải tới hạn; đường tới hạn |
+| trivial zero; nontrivial zero; exceptional zero | không điểm tầm thường; không điểm không tầm thường; không điểm ngoại lệ |
+| zero-free region; zero density estimate; density hypothesis | miền không chứa không điểm; ước lượng mật độ không điểm; giả thuyết mật độ |
+| convexity bound; subconvexity bound | cận theo tính lồi; cận tốt hơn cận theo tính lồi |
+| generalized Riemann hypothesis; Lindelöf hypothesis | giả thuyết Riemann tổng quát, as in T1; giả thuyết Lindelöf |
+| Riemann's xi function; argument function S(T) | hàm xi Riemann; hàm acgumen S(T) |
+| logarithmic integral; periodic Bernoulli function | tích phân lôgarit; hàm Bernoulli tuần hoàn |
+| Newman's Tauberian theorem; Selberg's symmetry formula | định lý Tauber của Newman; công thức đối xứng Selberg |
+| principal character; real character; primitive character | đặc trưng chính; đặc trưng thực; đặc trưng nguyên thủy |
+| induced character modulo q | đặc trưng cảm sinh modulo q |
+| conductor of a character; root number of a character | dẫn tử của đặc trưng, as in T2 (the conductor of an elliptic curve is độ dẫn); số gốc của đặc trưng |
+| prime number theorem for arithmetic progressions; prime number race | định lý số nguyên tố cho cấp số cộng; cuộc đua số nguyên tố |
+| explicit formula; Perron's formula; Mellin inversion | công thức tường minh; công thức Perron; phép nghịch đảo Mellin |
+| effective, ineffective constant | hằng số tính được, hằng số không tính được |
+| exponential sum; type I sum; type II sum | tổng mũ, as in N8 and N10; tổng loại I; tổng loại II |
+| Weyl differencing; Vaughan's identity | phép lấy hiệu Weyl; đồng nhất thức Vaughan |
+| large sieve inequality; large sieve for characters | bất đẳng thức sàng lớn; sàng lớn cho đặc trưng |
+| well-spaced points; Dirichlet polynomial | các điểm tách nhau; đa thức Dirichlet |
+| level of distribution; modulus, moduli | mức phân bố; môđun |
