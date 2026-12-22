@@ -29,7 +29,7 @@ The integral of $p \alpha^{p-1} |\{Nf > \beta \alpha\}|$ is $\beta^{-p} \lVert N
 So $H^1$ takes the place of $L^1$ for singular integrals, as BMO takes the place of $L^\infty$ in @thm:hbm-interpolation. @fig:hhs-chart shows the scale.
 
 ::: figure fig:hhs-chart {fig=n13-hhs-chart width=0.95}
-The spaces on an axis with $\frac1p$. For $0 < \frac1p < 1$ they are the spaces $L^p$. At $\frac1p = 1$ the space $H^1$ takes the place of $L^1$, and at $\frac1p = 0$ the space BMO takes the place of $L^\infty$. To the right of $1$ are the spaces $H^p$ with $p < 1$. The numbers there count the moments that must be $0$ for their atoms if $n = 1$.
+The spaces on an axis with $\frac1p$: BMO at $0$, $L^p$ for $0 < \frac1p < 1$, $H^1$ at $1$, and $H^p$ with $p < 1$ to the right. The numbers there count the moments that must be $0$ for their atoms if $n = 1$.
 :::
 
 ## Exponents below 1

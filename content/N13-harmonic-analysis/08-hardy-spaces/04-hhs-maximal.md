@@ -117,7 +117,7 @@ So the series of all $A_{k,j}$ converges in $L^1$. Its sum is $f$, and $\lVert f
 :::
 
 ::: figure fig:hhs-levels {fig=n13-hhs-levels width=0.95}
-A function $f$ on the plane, and the sets where a maximal function of $f$ is above $2^k$ and above $2^{k+1}$, with their Whitney cubes. A finite set of smooth kernels replaces all $\varphi$ in @eq:hhs-grand.
+A function $f$ on the plane, and the sets where a maximal function of $f$ is above $2^k$ and above $2^{k+1}$ for $k = -3$. A finite set of smooth kernels replaces all $\varphi_t$ in @eq:hhs-grand. The squares are the maximal dyadic squares with $\operatorname{dist}(Q, E) \ge \operatorname{diam} Q$, where $E$ is the complement, and with sides of at least $\frac{1}{16}$. With the factor $4$ of the proof they would be too small to see.
 :::
 
 ::: check chk:hhs-maximal

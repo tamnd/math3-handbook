@@ -10,8 +10,8 @@ import math
 from mhb.figlib import FULL, figure
 
 R, N = 0.4, 720
-ALT = ("Two panels with curves over the angle from 0 to 2 pi. Left, around the zero, both curves are almost constant and their means "
-       "are above the value 0 at the center. Right both curves dip near the angle pi, and their means are a little above the values "
+ALT = ("Two panels with curves over the angle from 0 to 2 pi. Left, around the zero, both curves vary little and their means "
+       "are above the value 0 at the center. Right both curves dip near the angle pi, and their means are above the values "
        "at the center.")
 
 
@@ -40,6 +40,6 @@ def subharmonic(left, right):
             c.point((0, at), color=color, r=1.9)
         c.caption = "$a = 0$" if a == 0 else "$a = 0.3$"
     right.label((1.0, DATA[0.3][0][115]), "|G|", pos="above right", size="scriptsize", gap=2)
-    right.label((math.pi, DATA[0.3][1][360]), "|G|^{1/2}", pos="below", size="scriptsize", gap=3)
+    right.label((math.pi, DATA[0.3][1][360]), "|G|^{1/2}", pos="above", size="scriptsize", gap=3)
     left.label((2.0, DATA[0][0][229]), "|G|", pos="below", size="scriptsize", gap=4)
     left.label((2.0, DATA[0][1][229]), "|G|^{1/2}", pos="above", size="scriptsize", gap=4)

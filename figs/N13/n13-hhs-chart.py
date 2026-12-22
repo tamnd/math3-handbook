@@ -19,9 +19,9 @@ ALT = ("An axis for 1/p from 0 to 4. A dot at 0 has the label BMO, the segment f
        "and the rest the label H^p. Below the segments from 1 to 2, 2 to 3 and 3 to 4 stand the numbers 1, 2 and 3.")
 
 
-@figure("n13-hhs-chart", size=(FULL * 0.95, 1.35), aspect="auto", alt=ALT)
+@figure("n13-hhs-chart", size=(FULL * 0.95, 1.1), aspect="auto", alt=ALT)
 def chart(c):
-    c.view(-0.35, 4.45, -1.25, 1.0)
+    c.view(-0.35, 4.45, -1.15, 0.6)
     c.arrow((0, 0), (4.3, 0), color="ink", width=0.7)
     c.label((4.3, 0), r"\tfrac1p", pos="above", size="scriptsize", gap=4)
     c.segment((0, 0), (1, 0), color="accent", width=2.0)

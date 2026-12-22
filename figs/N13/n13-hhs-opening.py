@@ -33,7 +33,7 @@ def pieces(f, breaks):
 
 @figure("n13-hhs-opening", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", ratios=(1.15, 1), alt=ALT)
 def opening(left, right):
-    left.axes(-3, 7, -TOP, TOP, xlabel="x", ylabel="", xticks=[1, 3, 4], yticks=[-1, 1], origin=(0, 0), zero="", over=0.3)
+    left.axes(-3, 7.6, -TOP, TOP, xlabel="x", ylabel="", xticks=[1, 3, 4], yticks=[-1, 1], origin=(0, 0), zero="", over=0.3)
     for pts in pieces(one, [-3, 0, 1, 7]):
         left.path(pts, color="ink", width=1.0, dash="dashed")
     for pts in pieces(two, [-3, 0, 1, 3, 4, 7]):

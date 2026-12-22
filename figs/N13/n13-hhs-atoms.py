@@ -19,10 +19,12 @@ ALT = ("Three graphs over disjoint intervals of the lengths 1, 2 and 4, each in 
 
 @figure("n13-hhs-atoms", size=(FULL * 0.95, 1.9), aspect="auto", alt=ALT)
 def atoms(c):
-    c.axes(-0.4, 9.6, -1.1, 1.1, xlabel="x", ylabel="", xticks=[1, 2, 4, 5, 9], yticks=[-1, 1], origin=(0, 0), zero="", over=0.2)
+    c.axes(-0.4, 9.6, -1.25, 1.1, xlabel="x", ylabel="", xticks=[], yticks=[-1, 1], origin=(0, 0), zero="", over=0.2)
     for a, b, f in ATOMS:
         h = 1 / (b - a)
         c.path([(a, -h), (b, -h), (b, h), (a, h), (a, -h)], color="muted", width=0.8, dash="dashed")
+        for e in (a, b):
+            c.label((e, -h), str(e), pos="below right" if e == 0 else "below", size="scriptsize", gap=3)
     c.path([(0, 0), (0, 1), (0.5, 1), (0.5, -1), (1, -1), (1, 0)], color="accent", width=1.4)
     c.path([(2, 0), (2, -0.5), (4, 0.5), (4, 0)], color="accent", width=1.4)
     c.path([(5 + i / 25, ATOMS[2][2](5 + i / 25)) for i in range(101)], color="accent", width=1.4)

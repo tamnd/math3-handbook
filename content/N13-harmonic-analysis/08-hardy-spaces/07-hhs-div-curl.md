@@ -63,7 +63,7 @@ The determinant is positive in the unit disc and negative outside (@fig:hhs-div-
 :::
 
 ::: figure fig:hhs-div-curl {fig=n13-hhs-div-curl width=0.95}
-The fields of @ex:hhs-determinant. Left: lines of the field $E$, which are the level lines of $u$, and level lines of $v$ (dashed). Right: the sign of $E \cdot B$. On the unit circle the two families of lines are tangent to each other.
+The fields of @ex:hhs-determinant. Left: lines of the field $E$, which are the level lines of $u$, and level lines of $v$ (dashed). Right: the directions of $E$ (thick arrows) and $B$ at $12$ points. In the unit disc $E \cdot B < 0$, outside $E \cdot B > 0$. On the unit circle the two families of lines are tangent to each other.
 :::
 
 If $\det Du \ge 0$ on a ball, then $\det Du \cdot \log^+ \det Du$ is integrable on each smaller concentric ball by @exr:hhs-positive.

@@ -35,7 +35,8 @@ def steps(v):
 def telescoping(*panels):
     names = [r"$1_{[0, 1)} - \frac18 1_{[0, 8)}$", "$h_0 - h_1$", "$h_1 - h_2$", "$h_2 - h_3$"]
     for c, v, name in zip(panels, [F] + A, names):
-        c.axes(0, 8.3, -0.6, 1.0, xlabel="", ylabel="", xticks=[1, 2, 4, 8], yticks=[-0.5, 0.5], yticklabels=[r"-\tfrac12", r"\tfrac12"],
-               origin=(0, 0), zero="", over=0.1)
+        c.axes(0, 8.3, -0.7, 1.0, xlabel="", ylabel="", xticks=[1, 2, 4, 8], yticks=[-0.5, 0, 0.5],
+               yticklabels=[r"-\tfrac12", "0", r"\tfrac12"], origin=(0, -0.7), zero="", over=0.1)
+        c.segment((0, 0), (8.3, 0), color="muted", width=0.6)
         c.path(steps(v), color="accent", width=1.4)
         c.caption = name

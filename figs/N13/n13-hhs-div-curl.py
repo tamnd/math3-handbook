@@ -14,7 +14,7 @@ def fields(x, y):
     return (-x * y * w, -(1 - x * x) * w), (-x * y * w, (1 - y * y) * w)
 
 
-AT = [(r * math.cos(t), r * math.sin(t)) for r, t0 in ((0.6, 45), (1.55, 22.5)) for t in
+AT = [(r * math.cos(t), r * math.sin(t)) for r, t0 in ((0.82, 45), (1.6, 22.5)) for t in
       (math.radians(t0 + k * (90 if r < 1 else 45)) for k in range(4 if r < 1 else 8))]
 for x, y in AT:
     e, b = fields(x, y)
@@ -66,9 +66,9 @@ def divcurl(left, right):
     right.region(circle, color="ink", k=0.86)
     right.polygon(circle, color="ink", width=0.7)
     for x, y in AT:
-        for v, color in zip(fields(x, y), ("accent", "ink")):
+        for v, color, width in zip(fields(x, y), ("accent", "ink"), (1.6, 0.8)):
             n = math.hypot(*v)
-            right.arrow((x, y), (x + 0.42 * v[0] / n, y + 0.42 * v[1] / n), color=color, width=1.0)
+            right.arrow((x, y), (x + 0.5 * v[0] / n, y + 0.5 * v[1] / n), color=color, width=width)
     right.label((0, 0), r"E \cdot B < 0", pos="center", size="scriptsize")
     right.label((0, 2.1), r"E \cdot B > 0", pos="center", size="scriptsize")
     left.caption = "level lines of $u$ and $v$"
