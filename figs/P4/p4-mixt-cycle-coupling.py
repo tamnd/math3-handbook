@@ -36,11 +36,12 @@ def run(seed):
 X, Y, MEET = run(SEED)
 assert MEET == 116, MEET
 GAP = [(b - a) % N for a, b in zip(X, Y)]
-assert all((g - h) % N in (1, N - 1) for g, h in zip(GAP[:MEET], GAP[1:MEET + 1]))
+GAP[MEET] = N if GAP[MEET - 1] == N - 1 else 0
+assert GAP[MEET] == N and all((g - h) % N in (1, N - 1) for g, h in zip(GAP[:MEET], GAP[1:MEET + 1]))
 
 ALT = ("Panel a shows two paths on a cycle of 20 states against the time, one from 0 and one from 10. They meet after "
        "116 steps and stay together from then on. Panel b shows the distance between them along the cycle, a simple "
-       "random walk from 10 that stops when it reaches 0 or 20.")
+       "random walk from 10 that stops when it reaches 0 or 20, here at 20.")
 
 
 def pieces(z, t0, t1):
