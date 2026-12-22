@@ -2,9 +2,9 @@
 title: What the low corner says
 ---
 
-In many problems the differentials are not known, but most of the places are $0$. Then the form of the page gives exact sequences. This section has three of them. In each case one joins the exact sequences
+In many problems the differentials are not known, but most of the places are $0$. Then the form of the page gives exact sequences. This section has three of them. Two of them come from the exact sequences
 $$ 0 \to E_\infty^{p,q} \to E_r^{p,q} \xrightarrow{\ d_r\ } E_r^{p+r,\,q-r+1} \to E_\infty^{p+r,\,q-r+1} \to 0 $$ {#eq:spsq-one-differential}
-of a differential $d_r$ that is the only one at both of its ends with the sequences of the layers of $H$.
+of a differential $d_r$, if from page $r$ on no other differential at its two ends can be nonzero. One joins them with the sequences of the layers of $H$.
 
 ## Five terms
 

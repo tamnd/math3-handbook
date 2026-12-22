@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:spsq-pages
 1. $d_2$ from $(2, 1)$, $d_3$ from $(1, 2)$ and $d_4$ from $(0, 3)$.
-2. Only $d_2\colon E_2^{0,1} \to E_2^{2,0}$ can be nonzero. If it is $0$, the limit is $E_2$. Otherwise it is an isomorphism, and the limit is $0$.
+2. Only $d_2\colon E_2^{0,1} \to E_2^{2,0}$ can be nonzero. If it is $0$, then $E_\infty = E_2$. Otherwise it is an isomorphism, and $E_\infty = 0$.
 3. $\dim E_{r+1}^{p,q} \leq \dim \ker d_r \leq \dim E_r^{p,q}$. Equality means $\ker d_r = E_r^{p,q}$.
 :::
 
@@ -69,7 +69,7 @@ All differentials that arrive at $(0, n)$ come from a negative column. So $B_\in
 ::: solution exr:spsq-two-columns
 For $r \geq 2$ the differential $d_r$ changes the column by $r$, so its source or its target is $0$. So $E_\infty = E_2$. The layers of $H^n$ are $0$ except for $p = 0$ and $p = 1$. So $F^0H^n = H^n$ and $F^2H^n = 0$, and $0 \to F^1H^n \to H^n \to H^n/F^1H^n \to 0$ is the sequence @eq:spsq-two-columns.
 
-With the columns $0$ and $2$ the differential $d_2\colon E_2^{0,q} \to E_2^{2,q-1}$ can be nonzero. Then the ends of the sequence are its cokernel and its kernel.
+With the columns $0$ and $2$ the differential $d_2\colon E_2^{0,q} \to E_2^{2,q-1}$ can be nonzero. Then $H^n$ is an extension of $\ker(d_2\colon E_2^{0,n} \to E_2^{2,n-1})$ by $\operatorname{coker}(d_2\colon E_2^{0,n-1} \to E_2^{2,n-2})$.
 :::
 
 ::: solution exr:spsq-euler

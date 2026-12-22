@@ -22,4 +22,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need complexes and the five lemma from Chapter 1, and the long exact sequence with its connecting morphism from Chapter 2. The derived limit of Chapter 4 occurs in one exercise. Most examples are vector spaces over a field, which we call $K$ in this chapter, since $k$ is the name of a map.
+You need complexes and the snake lemma from Chapter 1, and the long exact sequence with its connecting morphism from Chapter 2. The derived limit of Chapter 4 occurs in one exercise. Most examples are vector spaces over a field, which we call $K$ in this chapter, since $k$ is the name of a map.

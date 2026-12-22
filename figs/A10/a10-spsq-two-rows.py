@@ -6,8 +6,8 @@ rows = (0, 2)
 live = {r for r in range(2, 9) for q in rows if q - r + 1 in rows}
 assert live == {3} and 1 + 2 == 3 + 0 and (1 + 3, 2 - 2) == (4, 0)
 
-ALT = ("A page with p from 0 to 5. The rows q equal to 0 and q equal to 2 have dots, and the row between them has crosses "
-       "for 0. Three parallel arrows d 3 go from the upper row to the lower row, three places to the right. The one from "
+ALT = ("A page with p from 0 to 5. The rows q equal to 0 and q equal to 2 have dots, and the row between them has the "
+       "number 0 at each place. Three parallel arrows d 3 go from the upper row to the lower row, three places to the right. The one from "
        "(1, 2) to (4, 0) is colored. A dashed colored arrow goes from (3, 0) up to (1, 2), and H 3 is written in its "
        "middle.")
 S = 1.7
