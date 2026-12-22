@@ -1,0 +1,10 @@
+key: thorin1939
+type: article
+authors: [G. Olof Thorin]
+title: An extension of a convexity theorem due to M. Riesz
+journal: Kungliga Fysiografiska Sällskapets i Lund Förhandlingar
+volume: 8
+year: 1939
+pages: 166-170
+open: false
+note: Proves that the logarithm of the maximum of an analytic function of n complex variables is convex in the exponents, all at least 0. This contains the convexity theorem of M. Riesz for bilinear forms. zbMATH 3034022. Also Meddelanden från Lunds Universitets Matematiska Seminarium 4 (1939).
