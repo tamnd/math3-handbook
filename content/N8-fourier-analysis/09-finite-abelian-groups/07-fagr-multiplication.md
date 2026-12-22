@@ -10,7 +10,7 @@ Fill the two lists up with zeros to a length $N$, and let $A_k$ and $B_k$ be the
 $$ A_k B_k = \sum_{i, j} a_i b_j \, \omega_N^{-(i + j)k} . $$
 So the numbers $A_k B_k$ are the plain sums of the list with the entries $\sum a_i b_j$ over all $i, j$ with $i + j \equiv l \pmod N$. This is $N$ times the convolution of Section 9.3. It agrees with $c_l$ if no sum $i + j$ passes $N - 1$, that is, if $N \ge r + s - 1$. If $N$ is smaller, the last coefficients are added to the first ones.
 
-::: corollary cor:fagr-multiplication (Multiplication by three transforms)
+::: corollary cor:fagr-multiplication (Multiplication by three transforms) {lean="none: Mathlib has no fast Fourier transform and no fast multiplication"}
 Let $N = 2^n \ge r + s - 1$. Then the coefficients of $a(x) b(x)$ are
 $$ c_l = \frac1N \sum_{k=0}^{N-1} A_k B_k \, \omega_N^{lk} , \qquad 0 \le l \le r + s - 2 . $$ {#eq:fagr-product-coefficients}
 Three radix-2 transforms and the $N$ products $A_k B_k$ compute them with $\frac{3N}{2} \log_2 N + N$ complex multiplications, and $N$ divisions by $N$. For two polynomials of degree $d \ge 2$ these are $O(d \log d)$ operations.

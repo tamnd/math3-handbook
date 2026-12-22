@@ -4,7 +4,7 @@ title: A clamped plate
 
 ## An equation of the fourth order
 
-The method does not depend on the order of the equation. A thin horizontal plate over a domain $U \subset \mathbb{R}^2$ bends under a load $f$. For small deflections $u$ the bending energy is, up to a factor, $\frac12 \int_U |\Delta u|^2 \, dx - \int_U fu \, dx$. The equation for its minimum is the **biharmonic equation**
+The method does not depend on the order of the equation. A thin horizontal plate over a domain $U \subset \mathbb{R}^2$ bends under a load $f$. For small deflections $u$ the total energy is, up to a factor, $\frac12 \int_U |\Delta u|^2 \, dx - \int_U fu \, dx$. The equation for its minimum is the **biharmonic equation**
 $$ \Delta^2 u = \Delta(\Delta u) = f . $$ {#eq:ewk-biharmonic}
 If the edge is clamped, then $u = 0$ and $\frac{\partial u}{\partial \nu} = 0$ on $\partial U$. The space for these conditions is $H_0^2(U)$, the closure of $C_c^\infty(U)$ in $H^2(U)$.
 

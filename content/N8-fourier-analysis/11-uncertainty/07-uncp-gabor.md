@@ -11,7 +11,7 @@ $$ V_g f(x, \xi) = \int_{\mathbb{R}} f(t) \, \overline{g(t - x)} \, e^{-2\pi i t
 
 The integrand is a product of two functions in $L^2(\mathbb{R})$, so the integral converges. With $g_{x, \xi}(t) = e^{2\pi i \xi t} g(t - x)$ we have $V_g f(x, \xi) = \langle g_{x, \xi}, f \rangle$. The function $g_{x, \xi}$ is a *time-frequency atom*. If $g$ has the means $\mu(g) = \mu(\hat g) = 0$, then $g_{x, \xi}$ has the mean $x$ and its transform has the mean $\xi$, with the spreads of $g$. The function $|V_g f|^2$ is the *spectrogram* of $f$. In this section $g(t) = 2^{1/4} e^{-\pi t^2}$ unless we say otherwise. It has norm $1$, and by @prop:uncp-equality it has the best product of spreads.
 
-::: proposition prop:uncp-stft-inversion (Energy and inversion)
+::: proposition prop:uncp-stft-inversion (Energy and inversion) {lean="none: Mathlib has no short-time Fourier transform and no inversion for it"}
 1. Let $f, g \in L^2(\mathbb{R})$. Then $\iint |V_g f(x, \xi)|^2 \, d\xi \, dx = \lVert f \rVert^2 \lVert g \rVert^2$.
 2. Let $f, g \in \mathcal{S}(\mathbb{R})$ with $\lVert g \rVert = 1$. Then for every $t \in \mathbb{R}$
 $$ f(t) = \int_{\mathbb{R}} \Big( \int_{\mathbb{R}} V_g f(x, \xi) \, g(t - x) \, e^{2\pi i t \xi} \, d\xi \Big) \, dx . $$ {#eq:uncp-stft-inversion}
