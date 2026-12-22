@@ -39,7 +39,7 @@ func Angles(f func(float64) float64, a, b, c float64) [3]float64 {
 }
 ```
 
-For $a = b = 1$ and $\gamma = 60°$ the program gives $c = 1.11633$. A test takes $1000$ random triangles and ten chords in each, and checks that no angle and no chord is larger than in the comparison triangle.
+For $a = b = 1$ and $\gamma = 60°$ the program gives $c = 1.11633$. A test takes $1000$ random triples of points, leaves out $16$ that lie almost on a geodesic, and takes ten chords in each other triangle. It checks that no angle and no chord is larger than in the comparison triangle.
 
 ## The centre of a finite set
 
@@ -89,7 +89,7 @@ func Walk(A []Point, c Point, n int) []Point {
 }
 ```
 
-The rule needs only distances and geodesics, so it works in each Hadamard manifold for which these are known. For the error $\varepsilon$ it takes $(R/\varepsilon)^2$ steps. In @fig:chad-centre (b) the true error is far below the bound, but it still falls slowly. In $\mathbb{H}^2$ there is also a finite method.
+The rule needs only distances and geodesics, so it works in each Hadamard manifold for which these are known. For the error $\varepsilon$ it takes about $(R/\varepsilon)^2$ steps. `Walk` gets the number of steps as input. In @fig:chad-centre (b) the true error is far below the bound, but it still falls slowly. In $\mathbb{H}^2$ there is also a finite method.
 
 ::: proposition prop:chad-support (Points that fix the ball)
 Let $A \subset \mathbb{H}^2$ be finite with at least two points. Then two or three points of $A$ have the same smallest ball as $A$.

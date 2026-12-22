@@ -8,7 +8,7 @@ Let $M$ be a complete manifold in which all sectional curvatures are at most $0$
 
 Let $w, v \in T_pM$, and let $J$ be the Jacobi field along $\gamma(t) = \exp_p(tv)$ with $J(0) = 0$ and $J'(0) = w$. By @prop:jac-nonpositive the function $|J|$ is convex and $|J(t)| \ge t|w|$. There are no conjugate points, and by @eq:jac-expanding
 $$ |d(\exp_p)_v(w)| \ge |w| \qquad \text{for all } v, w \in T_pM . $$ {#eq:chad-expand}
-In the plane there is equality. So neighbouring geodesics from $p$ separate at least as fast as in the plane, and two geodesics that are close together at the start do not meet.
+In the plane there is equality. So neighbouring geodesics from $p$ separate at least as fast as in the plane. The curvature never brings them together again.
 
 ## Why geodesics can still meet
 

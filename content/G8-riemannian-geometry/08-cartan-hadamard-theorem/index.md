@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 5 of this book: Jacobi fields for $K \le 0$ and the derivative of $\exp_p$. Chapter 6: the theorem of Hopf and Rinow, local isometries as coverings, [[geodesic-ray|rays]], and shortest closed geodesics. Chapter 3: the first variation. Chapter 1: the models of $\mathbb{H}^n$. From G5: coverings, deck transformations, and the homology of spheres and of closed manifolds.
+Chapter 5 of this book: Jacobi fields for $K \le 0$, the derivative of $\exp_p$ and the volume density. Chapter 6: the theorem of Hopf and Rinow, local isometries as coverings, [[geodesic-ray|rays]], and shortest closed geodesics. Chapters 2 and 4: the connection and the curvature of a product. Chapter 3: the first variation. Chapter 1: the models of $\mathbb{H}^n$. From G3: the area of a hyperbolic triangle. From G5: coverings, deck transformations, and the homology of spheres and of closed manifolds.

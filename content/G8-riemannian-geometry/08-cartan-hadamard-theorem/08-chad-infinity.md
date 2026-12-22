@@ -41,7 +41,7 @@ An isometry $\varphi$ takes asymptotic rays to asymptotic rays. With the base po
 In @fig:chad-infinity rays of one class have the same end.
 
 ::: figure fig:chad-infinity {fig=g8-chad-infinity width=1.0}
-(a) Rays of $\mathbb{H}^2$ from five points in one class, with the points at the times $0, 1, 2, 3$. The dashed ray has the same start as one of them and lies in another class. The distances of the first two rays at the times $0$ to $4$ are $2.28$, $0.99$, $0.38$, $0.14$ and $0.06$. (b) Asymptotic rays in the plane are parallel, with constant distance.
+(a) Rays of $\mathbb{H}^2$ from five points in one class, with the points at the times $0, 1, 2, 3$. They tend to $\xi$. The dashed ray from $p$ tends to $\eta$. The ray from $p$ to $\xi$ and the ray that starts above it have at the times $0$ to $4$ the distances $2.28$, $0.99$, $0.38$, $0.14$ and $0.055$. (b) Asymptotic rays in the plane are parallel, with constant distance.
 :::
 
 ::: proposition prop:chad-ball-model (Hyperbolic space)
@@ -54,7 +54,7 @@ $$ 2|\sigma(t) - c(t)|^2 = (\cosh d(\sigma(t), c(t)) - 1)(1 - |\sigma(t)|^2)(1 -
 So $c(t) \to u$. Two rays are asymptotic exactly if they have the same $\sigma$, that is, the same $u$. For the base point $0$ the map $c(\infty) \mapsto u$ is the identity of $S^{n-1}$, up to the factor by which the metric at $0$ differs from the one of $\mathbb{R}^n$. So it is a homeomorphism.
 :::
 
-The action at infinity separates the isometries of @ex:chad-plane-isometries. In the half plane the points at infinity are $\mathbb{R} \cup \{\infty\}$. The map $z \mapsto 4z$ fixes two of them, $0$ and $\infty$, and $z \mapsto z + 1$ fixes only $\infty$. The map $z \mapsto -1/z$ fixes none. If the curvature is at most $-1$, two different points at infinity are the ends of one geodesic (@exr:chad-join). In the plane this holds only for opposite directions.
+The action at infinity separates the isometries of @ex:chad-plane-isometries. In the half plane the points at infinity are $\mathbb{R} \cup \{\infty\}$. The map $z \mapsto 4z$ fixes two of them, $0$ and $\infty$, and $z \mapsto z + 1$ fixes only $\infty$. The map $z \mapsto -1/z$ fixes none. If the curvature is at most $-1$, two different points at infinity are the ends of one geodesic (@exr:chad-join). In the plane only opposite directions are the ends of a geodesic, and then of infinitely many.
 
 ::: check chk:chad-infinity
 1. How do translations of $\mathbb{R}^n$ act on $\mathbb{R}^n(\infty)$?

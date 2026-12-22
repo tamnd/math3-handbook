@@ -38,7 +38,7 @@ $S^1 \times S^2$ has the infinite group $\mathbb{Z}$, but its universal cover is
 :::
 
 ::: example ex:chad-flat-manifolds (Manifolds with such a metric)
-The flat torus $\mathbb{R}^n/\mathbb{Z}^n$ has $K = 0$, and $\exp_0$ is the projection $\mathbb{R}^n \to \mathbb{R}^n/\mathbb{Z}^n$. The maps $\alpha(x, y) = (x + \frac{1}{2}, -y)$ and $\beta(x, y) = (x, y + 1)$ of $\mathbb{R}^2$ generate a group of isometries that acts without fixed points, and the quotient is a Klein bottle with a flat metric. Each closed oriented surface of genus $g \ge 2$ has a metric with $K = -1$, which Chapter 10 builds from polygons. @fig:chad-cover shows the covering for $g = 2$.
+The flat torus $\mathbb{R}^n/\mathbb{Z}^n$ has $K = 0$, and $\exp_0$ is the projection $\mathbb{R}^n \to \mathbb{R}^n/\mathbb{Z}^n$. The maps $\alpha(x, y) = (x + \frac{1}{2}, -y)$ and $\beta(x, y) = (x, y + 1)$ of $\mathbb{R}^2$ generate a group of isometries that acts properly discontinuously and without fixed points, and the quotient is a Klein bottle with a flat metric. Each closed oriented surface of genus $g \ge 2$ has a metric with $K = -1$, which Chapter 10 builds from polygons. @fig:chad-cover shows the covering for $g = 2$.
 :::
 
 ::: figure fig:chad-cover {fig=g8-chad-cover width=1.0}

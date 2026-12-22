@@ -69,7 +69,7 @@ So $D_s J$ is parallel along $F(s, \cdot)$. At $t = 0$ it is $D_s c_0' = 0$, so 
 @fig:chad-strip shows a strip that comes from a cylinder.
 
 ::: figure fig:chad-strip {fig=g8-chad-strip width=1.0}
-(a) A surface of revolution with $K \le 0$. The two thick circles are closed geodesics, and the part between them is a flat cylinder. (b) The strip between two lifts $c_0$ and $c_1$ of the circles in the universal cover. Both are axes of the same deck transformation. Outside the strip $K < 0$.
+(a) A surface of revolution with $K \le 0$. The two thick circles are closed geodesics, and the part between them is a flat cylinder. (b) The strip between two lifts $c_0$ and $c_1$ of the circles in the universal cover. Both are axes of the same deck transformation. Outside the strip $K < 0$. The thin lines there have constant distance from the strip. They are not geodesics.
 :::
 
 ::: corollary cor:chad-one-axis (Two axes)

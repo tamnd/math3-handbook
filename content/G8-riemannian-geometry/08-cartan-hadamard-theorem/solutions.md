@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:chad-fixed
 1. The middle $m$ of the geodesic from $x$ to $y$, with $r = \frac{1}{2}d(x, y)$. For each $z$ one of the distances to $x$ and $y$ is at least $r$, and $m$ takes this value. The centre is unique.
 2. No orbit is bounded. The orbit of $x$ under the translations by integers is $x + \mathbb{Z}$.
-3. No. For a ball that is removed instead of the point the homotopy type is the same, and it is the one of $\mathbb{R}P^2$. So the group is $\mathbb{Z}/2$, against @cor:chad-torsion-free.
+3. No. $\mathbb{R}P^3$ without a point has the homotopy type of $\mathbb{R}P^2$. So the group is $\mathbb{Z}/2$, against @cor:chad-torsion-free.
 :::
 
 ::: answer chk:chad-axes
@@ -54,7 +54,7 @@ title: Solutions
 
 ::: answer chk:chad-computing
 1. The factor $\sinh(s - c)$ tends to $0$, so $\tan \frac{\gamma}{2} \to \infty$ and $\gamma \to \pi$. In the limit the three points lie on one geodesic.
-2. It stops at $i = 10\,000$.
+2. It stops at $i = 10\,000$, after $9999$ steps.
 3. Yes, $c_2$ is the middle of the two points. No, for $c_3$ the rule goes a third of the way to one of the points, so $c_3$ is not the centre. The rule does not notice that it was there.
 :::
 
@@ -65,7 +65,7 @@ $S^3$ and $\mathbb{R}P^3$ are compact with a finite group, so they have no metri
 :::
 
 ::: solution exr:chad-hinge
-By @eq:chad-half $\sinh^2 \frac{c}{2} = \frac{1}{2} \sinh^2 2 = 6.5770$, since $\sin^2 45° = \frac{1}{2}$. So $\frac{c}{2} = \operatorname{arsinh} 2.5646 = 1.6710$ and $c = 3.342$. In the plane the third side is $2\sqrt{2} = 2.828$.
+By @eq:chad-half $\sinh^2 \frac{c}{2} = \frac{1}{2} \sinh^2 2 = 6.5771$, since $\sin^2 45° = \frac{1}{2}$. So $\frac{c}{2} = \operatorname{arsinh} 2.5646 = 1.6710$ and $c = 3.342$. In the plane the third side is $2\sqrt{2} = 2.828$.
 :::
 
 ::: solution exr:chad-mobius
@@ -86,7 +86,7 @@ The number $r \cot r$ is positive for $r < \frac{\pi}{2}$, zero at $\frac{\pi}{2
 :::
 
 ::: solution exr:chad-product
-Let $H = H_1 \times H_2$. It is connected, and it is simply connected by @prop:fgrp-product. It is complete by @exr:hori-product. For $X = X_1 + X_2$ and $Y = Y_1 + Y_2$ the curvature of the product is a sum (@eq:rcur-product):
+Let $H = H_1 \times H_2$. It is connected, and it is simply connected by @prop:fgrp-product. It is complete by @exr:hori-product. For $X = X_1 + X_2$ and $Y = Y_1 + Y_2$ the curvature of the product is a sum (@exr:lcc-product):
 $$ \langle R(X, Y)Y, X \rangle = \langle R_1(X_1, Y_1)Y_1, X_1 \rangle + \langle R_2(X_2, Y_2)Y_2, X_2 \rangle . $$
 Each term is at most $0$, so $K \le 0$. For a product of any two manifolds of positive dimension take unit vectors $X$ tangent to the first factor and $Y$ tangent to the second. Both terms are $0$, so this plane has $K = 0$.
 :::
@@ -94,7 +94,7 @@ Each term is at most $0$, so $K \le 0$. For a product of any two manifolds of po
 ::: solution exr:chad-ideal
 In @eq:chad-tangent let $a = b = c$. Then $s = \frac{3a}{2}$ and $s - a = \frac{a}{2}$, so
 $$ \tan^2 \tfrac{\alpha}{2} = \frac{\sinh \frac{a}{2}}{\sinh \frac{3a}{2}} = \frac{1}{1 + 2 \cosh a} , $$
-since $\sinh 3u = \sinh u \, (1 + 2 \cosh 2u)$. For $a \to 0$ the value is $\frac{1}{3}$, so $\alpha \to \frac{\pi}{3}$, and the sum tends to $\pi$ as in the plane. For $a \to \infty$ we get $\alpha \to 0$, and the sum tends to $0$. By the theorem of Gauss and Bonnet for a geodesic triangle (@thm:lgb-gauss-bonnet) with $K = -1$ the area is $\pi - 3\alpha$, so it tends to $\pi$.
+since $\sinh 3u = \sinh u \, (1 + 2 \cosh 2u)$. For $a \to 0$ the value is $\frac{1}{3}$, so $\alpha \to \frac{\pi}{3}$, and the sum tends to $\pi$ as in the plane. For $a \to \infty$ we get $\alpha \to 0$, and the sum tends to $0$. By @prop:ccs-hyperbolic-area the area is $\pi - 3\alpha$, so it tends to $\pi$.
 :::
 
 ::: solution exr:chad-no-closed

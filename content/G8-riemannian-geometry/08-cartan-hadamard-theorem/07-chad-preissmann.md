@@ -32,7 +32,7 @@ These manifolds have no metric with $K < 0$:
 :::
 
 ::: proof
-For 1, $\pi_1(T^n) \cong \mathbb{Z}^n$ (@cor:fgrp-torus) is abelian and not cyclic.
+For 1, $\pi_1(T^n) \cong \mathbb{Z}^n$ (@cor:fgrp-torus, @prop:fgrp-product) is abelian and not cyclic.
 
 For 2, suppose that $A \times B$ has a metric with $K < 0$. Its universal cover $\tilde{A} \times \tilde{B}$ is diffeomorphic to $\mathbb{R}^m$, so it is contractible. We show that $\pi_1(A)$ is not trivial. Otherwise $\tilde{A} = A$ is a compact manifold of dimension $k \ge 1$. For $q \in \tilde{B}$ the composition $A \to A \times \tilde{B} \to A$ of $x \mapsto (x, q)$ and the projection is the identity. So the identity of $H_k(A; \mathbb{Z}/2)$ factors through $H_k(\mathbb{R}^m; \mathbb{Z}/2) = 0$. But $H_k(A; \mathbb{Z}/2) \cong \mathbb{Z}/2$ by @thm:pdual-top-homology, a contradiction. In the same way $\pi_1(B)$ is not trivial.
 

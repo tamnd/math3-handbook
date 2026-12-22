@@ -46,7 +46,8 @@ i0, i1 = (min(range(141), key=lambda k: abs(RS[k] - s * A)) for s in (-1, 1))
 assert abs(RS[i0] + A) < 1e-9 and abs(RS[i1] - A) < 1e-9
 flat = [i0 <= k < i1 for k in KS[:-1]]
 ALT = ("On the left a surface of revolution that is a cylinder in the middle and opens at both ends. Two circles bound the "
-       "cylinder. On the right two parallel horizontal lines with a shaded strip between them and equal vertical segments.")
+       "cylinder. On the right two parallel horizontal lines with a shaded strip between them and equal vertical "
+       "segments, and a thin line on each side of the strip.")
 
 
 @figure("g8-chad-strip", size=(FULL, 2.2), panels=2, ratios=(1.25, 1.0), share=False, view=(-60, 18), alt=ALT)
