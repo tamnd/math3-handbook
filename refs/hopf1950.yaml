@@ -1,0 +1,12 @@
+key: hopf1950
+type: article
+authors: [Eberhard Hopf]
+title: The partial differential equation u_t + uu_x = μu_xx
+journal: Communications on Pure and Applied Mathematics
+volume: 3
+number: 3
+year: 1950
+pages: 201-230
+doi: 10.1002/cpa.3160030302
+open: false
+note: Turns the equation with a small viscosity μ into the heat equation, and studies the limit of its solutions as μ goes to 0. The limit is given by a minimum.

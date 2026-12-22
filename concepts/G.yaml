@@ -6791,6 +6791,116 @@
   home: G6/09-uniformization/07-unfm-metrics
   prerequisites: [conformal-map]
   mathlib: none
+- id: fuchsian-group
+  term:
+    en: Fuchsian group
+    vi: nhóm Fuchs
+  forms:
+    en: [Fuchsian groups]
+    vi: [các nhóm Fuchs]
+  home: G6/10-fuchsian-groups/02-fuch-groups
+  prerequisites: [discrete-isometry-group, mobius-transformation, hyperbolic-riemann-surface]
+  mathlib: none
+- id: elliptic-point-fuchsian
+  term:
+    en: elliptic point of the Fuchsian group
+    vi: điểm eliptic của nhóm Fuchs
+  forms:
+    en: [elliptic points of Fuchsian groups, elliptic point of a Fuchsian group]
+    vi: [các điểm eliptic của nhóm Fuchs]
+  home: G6/10-fuchsian-groups/02-fuch-groups
+  prerequisites: [fuchsian-group, stabilizer]
+  mathlib: none
+- id: dirichlet-domain
+  term:
+    en: Dirichlet domain
+    vi: miền Dirichlet
+  forms:
+    en: [Dirichlet domains]
+    vi: [các miền Dirichlet]
+  home: G6/10-fuchsian-groups/03-fuch-dirichlet
+  prerequisites: [fuchsian-group, fundamental-domain]
+  mathlib: none
+- id: side-pairing
+  term:
+    en: side pairing
+    vi: phép ghép cạnh
+  forms:
+    en: [side pairings]
+    vi: [các phép ghép cạnh]
+  home: G6/10-fuchsian-groups/03-fuch-dirichlet
+  prerequisites: [dirichlet-domain]
+  mathlib: none
+- id: poincare-polygon-theorem
+  term:
+    en: Poincaré's polygon theorem
+    vi: định lý đa giác Poincaré
+  forms:
+    en: [polygon theorem of Poincaré]
+    vi: [định lý Poincaré về đa giác]
+  home: G6/10-fuchsian-groups/04-fuch-polygon
+  prerequisites: [side-pairing, group-presentation, covering-space]
+  mathlib: none
+- id: triangle-group
+  term:
+    en: triangle group
+    vi: nhóm tam giác
+  forms:
+    en: [triangle groups]
+    vi: [các nhóm tam giác]
+  home: G6/10-fuchsian-groups/04-fuch-polygon
+  prerequisites: [poincare-polygon-theorem]
+  mathlib: none
+- id: cusp-fuchsian-group
+  term:
+    en: cusp of a Fuchsian group
+    vi: điểm nhọn của nhóm Fuchs
+  forms:
+    en: [cusps of Fuchsian groups]
+    vi: [các điểm nhọn của nhóm Fuchs]
+  home: G6/10-fuchsian-groups/05-fuch-area
+  prerequisites: [fuchsian-group]
+  mathlib: none
+- id: signature-fuchsian-group
+  term:
+    en: signature of the Fuchsian group
+    vi: ký hiệu của nhóm Fuchs
+  forms:
+    en: [signature of a Fuchsian group, signatures of Fuchsian groups]
+    vi: [các ký hiệu của nhóm Fuchs]
+  home: G6/10-fuchsian-groups/05-fuch-area
+  prerequisites: [cusp-fuchsian-group, elliptic-point-fuchsian]
+  mathlib: none
+- id: modular-curve
+  term:
+    en: modular curve
+    vi: đường cong modula
+  forms:
+    en: [modular curves]
+    vi: [các đường cong modula]
+  home: G6/10-fuchsian-groups/06-fuch-quotients
+  prerequisites: [fuchsian-group, cusp-fuchsian-group, modular-group]
+  mathlib: none
+- id: moduli-space-surfaces
+  term:
+    en: moduli space of Riemann surfaces
+    vi: không gian moduli các mặt Riemann
+  forms:
+    en: [moduli spaces of Riemann surfaces]
+    vi: [các không gian moduli của mặt Riemann]
+  home: G6/10-fuchsian-groups/07-fuch-moduli
+  prerequisites: [riemann-surface]
+  mathlib: none
+- id: teichmuller-space
+  term:
+    en: Teichmüller space
+    vi: không gian Teichmüller
+  forms:
+    en: [Teichmüller spaces]
+    vi: [các không gian Teichmüller]
+  home: G6/10-fuchsian-groups/07-fuch-moduli
+  prerequisites: [moduli-space-surfaces, homotopy]
+  mathlib: none
 - id: affine-space-over-field
   term:
     en: affine n-space
@@ -6970,4 +7080,224 @@
     vi: [vị trí tổng quát tuyến tính]
   home: G7/02-projective-varieties/07-pvar-twisted-cubic
   prerequisites: [projective-space-over-field, basis]
+  mathlib: none
+- id: quasi-projective-variety
+  term:
+    en: quasi-projective variety
+    vi: đa tạp tựa xạ ảnh
+  forms:
+    en: [quasi-projective varieties]
+    vi: [các đa tạp tựa xạ ảnh]
+  home: G7/03-morphisms-rational-maps/02-mrat-regular
+  prerequisites: [projective-variety]
+  mathlib: none
+- id: regular-function-variety
+  term:
+    en: regular function on a variety
+    vi: hàm chính quy trên đa tạp
+  forms:
+    en: [regular functions on a variety, regular function, regular functions]
+    vi: [các hàm chính quy trên đa tạp, hàm chính quy]
+  home: G7/03-morphisms-rational-maps/02-mrat-regular
+  prerequisites: [quasi-projective-variety, coordinate-ring]
+  mathlib: none
+- id: morphism-of-varieties
+  term:
+    en: morphism of varieties
+    vi: cấu xạ giữa các đa tạp
+  forms:
+    en: [morphisms of varieties]
+    vi: [các cấu xạ giữa các đa tạp, cấu xạ đa tạp]
+  home: G7/03-morphisms-rational-maps/03-mrat-morphisms
+  prerequisites: [regular-function-variety]
+  mathlib: none
+- id: segre-embedding
+  term:
+    en: Segre embedding
+    vi: phép nhúng Segre
+  forms:
+    en: [Segre embeddings, Segre map]
+    vi: [các phép nhúng Segre, ánh xạ Segre]
+  home: G7/03-morphisms-rational-maps/04-mrat-products
+  prerequisites: [morphism-of-varieties]
+  mathlib: none
+- id: complete-variety
+  term:
+    en: complete variety
+    vi: đa tạp đầy đủ
+  forms:
+    en: [complete varieties]
+    vi: [các đa tạp đầy đủ]
+  home: G7/03-morphisms-rational-maps/05-mrat-complete
+  prerequisites: [segre-embedding]
+  mathlib: AlgebraicGeometry.IsProper
+- id: veronese-embedding
+  term:
+    en: Veronese embedding
+    vi: phép nhúng Veronese
+  forms:
+    en: [Veronese embeddings, Veronese map]
+    vi: [các phép nhúng Veronese, ánh xạ Veronese]
+  home: G7/03-morphisms-rational-maps/06-mrat-veronese
+  prerequisites: [morphism-of-varieties]
+  mathlib: none
+- id: rational-normal-curve
+  term:
+    en: rational normal curve
+    vi: đường cong hữu tỉ chuẩn tắc
+  forms:
+    en: [rational normal curves]
+    vi: [các đường cong hữu tỉ chuẩn tắc]
+  home: G7/03-morphisms-rational-maps/06-mrat-veronese
+  prerequisites: [veronese-embedding]
+  mathlib: none
+- id: rational-map
+  term:
+    en: rational map
+    vi: ánh xạ hữu tỉ
+  forms:
+    en: [rational maps]
+    vi: [các ánh xạ hữu tỉ]
+  home: G7/03-morphisms-rational-maps/07-mrat-rational
+  prerequisites: [morphism-of-varieties, equivalence-class]
+  mathlib: AlgebraicGeometry.Scheme.RationalMap
+- id: domain-of-definition-rational-map
+  term:
+    en: domain of definition of a rational map
+    vi: miền xác định của ánh xạ hữu tỉ
+  forms:
+    en: [domain of definition, domains of definition of rational maps]
+    vi: [miền xác định của một ánh xạ hữu tỉ]
+  home: G7/03-morphisms-rational-maps/07-mrat-rational
+  prerequisites: [rational-map]
+  mathlib: AlgebraicGeometry.Scheme.RationalMap.domain
+- id: function-field-variety
+  term:
+    en: function field of a variety
+    vi: trường hàm của đa tạp
+  forms:
+    en: [function fields of varieties]
+    vi: [trường hàm của một đa tạp, các trường hàm của đa tạp]
+  home: G7/03-morphisms-rational-maps/07-mrat-rational
+  prerequisites: [rational-map, field-of-fractions]
+  mathlib: AlgebraicGeometry.Scheme.functionField
+- id: dominant-rational-map
+  term:
+    en: dominant rational map
+    vi: ánh xạ hữu tỉ trội
+  forms:
+    en: [dominant rational maps, dominant map]
+    vi: [các ánh xạ hữu tỉ trội, ánh xạ trội]
+  home: G7/03-morphisms-rational-maps/07-mrat-rational
+  prerequisites: [rational-map]
+  mathlib: none
+- id: birational-equivalence
+  term:
+    en: birational equivalence
+    vi: tương đương song hữu tỉ
+  forms:
+    en: [birational equivalences, birational map, birational maps, birational]
+    vi: [các tương đương song hữu tỉ, ánh xạ song hữu tỉ, song hữu tỉ]
+  home: G7/03-morphisms-rational-maps/07-mrat-rational
+  prerequisites: [dominant-rational-map]
+  mathlib: none
+- id: rational-variety
+  term:
+    en: rational variety
+    vi: đa tạp hữu tỉ
+  forms:
+    en: [rational varieties]
+    vi: [các đa tạp hữu tỉ]
+  home: G7/03-morphisms-rational-maps/08-mrat-rational-varieties
+  prerequisites: [birational-equivalence, purely-transcendental-extension]
+  mathlib: none
+- id: cremona-transformation
+  term:
+    en: quadratic Cremona transformation
+    vi: phép biến đổi Cremona bậc hai
+  forms:
+    en: [quadratic Cremona transformations, Cremona transformation]
+    vi: [các phép biến đổi Cremona bậc hai, phép biến đổi Cremona]
+  home: G7/03-morphisms-rational-maps/08-mrat-rational-varieties
+  prerequisites: [birational-equivalence]
+  mathlib: none
+- id: dimension-of-variety
+  term:
+    en: dimension of a variety
+    vi: số chiều của đa tạp
+  forms:
+    en: [dimensions of varieties]
+    vi: [số chiều của một đa tạp]
+  home: G7/04-dimension-of-varieties/02-vdim-definition
+  prerequisites: [irreducible-variety, krull-dimension, transcendence-degree]
+  mathlib: none
+- id: pure-dimension
+  term:
+    en: pure dimension
+    vi: số chiều thuần
+  forms:
+    en: [pure dimensions]
+    vi: [các số chiều thuần]
+  home: G7/04-dimension-of-varieties/02-vdim-definition
+  prerequisites: [dimension-of-variety, irreducible-component]
+  mathlib: none
+- id: finite-morphism
+  term:
+    en: finite morphism
+    vi: cấu xạ hữu hạn
+  forms:
+    en: [finite morphisms]
+    vi: [các cấu xạ hữu hạn]
+  home: G7/04-dimension-of-varieties/03-vdim-finite
+  prerequisites: [finite-algebra, coordinate-ring, affine-variety]
+  mathlib: none
+- id: linear-projection-from-center
+  term:
+    en: projection from a point
+    vi: phép chiếu từ một điểm
+  forms:
+    en: [projections from a point]
+    vi: [các phép chiếu từ một điểm]
+  home: G7/04-dimension-of-varieties/03-vdim-finite
+  prerequisites: [finite-morphism]
+  mathlib: none
+- id: fibre-dimension-theorem
+  term:
+    en: theorem on the dimension of fibres
+    vi: định lý về số chiều của thớ
+  forms:
+    en: [theorems on the dimension of fibres]
+    vi: [các định lý về số chiều của thớ]
+  home: G7/04-dimension-of-varieties/05-vdim-fibres
+  prerequisites: [dimension-of-variety, finite-morphism, noether-normalization]
+  mathlib: none
+- id: constructible-set
+  term:
+    en: constructible set
+    vi: tập xây dựng được
+  forms:
+    en: [constructible sets]
+    vi: [các tập xây dựng được]
+  home: G7/04-dimension-of-varieties/05-vdim-fibres
+  prerequisites: [zariski-topology-variety]
+  mathlib: Topology.IsConstructible
+- id: determinantal-variety
+  term:
+    en: determinantal variety
+    vi: đa tạp định thức
+  forms:
+    en: [determinantal varieties]
+    vi: [các đa tạp định thức]
+  home: G7/04-dimension-of-varieties/06-vdim-irreducible
+  prerequisites: [dimension-of-variety, minor, rank-of-matrix]
+  mathlib: none
+- id: complete-intersection
+  term:
+    en: complete intersection
+    vi: giao đầy đủ
+  forms:
+    en: [complete intersections, set-theoretic complete intersection, set-theoretic complete intersections]
+    vi: [các giao đầy đủ]
+  home: G7/04-dimension-of-varieties/08-vdim-computing
+  prerequisites: [dimension-of-variety, homogeneous-ideal]
   mathlib: none
