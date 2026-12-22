@@ -1622,3 +1622,49 @@
   home: T2/01-number-fields/06-nfld-house
   prerequisites: [house-of-integer, root-of-unity]
   mathlib: NumberField.Embeddings.pow_eq_one_of_norm_le_one
+- id: prime-of-number-field
+  term:
+    en: prime of a number field
+    vi: nguyên tố của trường số
+  forms:
+    en: [primes of a number field, primes of number fields]
+    vi: [các nguyên tố của trường số]
+  home: T2/03-ideal-factorization/02-idfn-dedekind
+  prerequisites: [ring-of-integers, prime-ideal, dedekind-domain]
+- id: norm-of-ideal
+  term:
+    en: norm of an ideal
+    vi: chuẩn của iđêan
+  forms:
+    en: [norms of ideals, ideal norm]
+    vi: [chuẩn của các iđêan]
+  home: T2/03-ideal-factorization/03-idfn-norm
+  prerequisites: [ring-of-integers, quotient-ring, integral-basis]
+  mathlib: Ideal.absNorm
+- id: hermite-normal-form-ideal
+  term:
+    en: Hermite normal form of an ideal
+    vi: dạng chuẩn Hermite của iđêan
+  forms:
+    en: [Hermite normal forms of ideals]
+    vi: [dạng chuẩn Hermite của các iđêan]
+  home: T2/03-ideal-factorization/04-idfn-computing
+  prerequisites: [hermite-normal-form, integral-basis, norm-of-ideal]
+- id: half-factorial-domain
+  term:
+    en: half-factorial domain
+    vi: miền nửa giai thừa
+  forms:
+    en: [half-factorial domains, half-factorial]
+    vi: [các miền nửa giai thừa, nửa giai thừa]
+  home: T2/03-ideal-factorization/06-idfn-elements
+  prerequisites: [irreducible-element, unique-factorization-domain]
+- id: ideal-number
+  term:
+    en: ideal number
+    vi: số lý tưởng
+  forms:
+    en: [ideal numbers]
+    vi: [các số lý tưởng]
+  home: T2/03-ideal-factorization/07-idfn-ideal-numbers
+  prerequisites: [norm-of-ideal, ideal-class-group, extended-ideal]
