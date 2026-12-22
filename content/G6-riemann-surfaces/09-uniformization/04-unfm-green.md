@@ -31,7 +31,7 @@ Level curves of Green's functions, for the values $0.1$, $0.25$, $0.5$, $1$ and 
 
 ## Small cutoffs
 
-How can one see from $X$ whether $G_p$ exists? Try to switch a function off slowly. For a smooth real function $\chi$ with compact support, $\| d\chi \|^2 = \int_X d\chi \wedge \star d\chi$ is its Dirichlet integral (@def:sdf-inner-product). We say that $X$ *has small cutoffs* if for each compact set $K \subset X$ and each $\varepsilon > 0$ there is a smooth $\chi \colon X \to [0, 1]$ with compact support, $\chi = 1$ on $K$ and $\| d\chi \| < \varepsilon$. A compact surface has small cutoffs, since $\chi = 1$ is allowed.
+To see whether $G_p$ exists, we try to switch a function off at a low cost. For a smooth real function $\chi$ with compact support, $\| d\chi \|^2 = \int_X d\chi \wedge \star d\chi$ is its Dirichlet integral (@def:sdf-inner-product). We say that $X$ *has small cutoffs* if for each compact set $K \subset X$ and each $\varepsilon > 0$ there is a smooth $\chi \colon X \to [0, 1]$ with compact support, $\chi = 1$ on $K$ and $\| d\chi \| < \varepsilon$. A compact surface has small cutoffs, since $\chi = 1$ is allowed.
 
 Fix a smooth increasing function $\beta \colon \mathbb{R} \to [0, 1]$ with $\beta(t) = 0$ for $t \leq \frac{1}{8}$ and $\beta(t) = 1$ for $t \geq \frac{1}{2}$ (@lem:pou-step), and let $c$ be the maximum of $\beta'$.
 

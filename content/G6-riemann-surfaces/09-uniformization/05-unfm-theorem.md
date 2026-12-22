@@ -12,7 +12,7 @@ We call @thm:unfm-uniformization the **uniformization theorem**. The proof fills
 
 Let $X$ be simply connected with Green's functions $G_p$, for all $p \in X$. The proof has three steps.
 
-**Step 1. A map from the potential.** We look for a holomorphic function $f_p \colon X \to \mathbb{D}$ with
+*Step 1: A map from the potential.* We look for a holomorphic function $f_p \colon X \to \mathbb{D}$ with
 $$ |f_p| = e^{- G_p} \ \text{ on } X \setminus \{ p \} , \qquad f_p(p) = 0 . $$ {#eq:unfm-green-map}
 The natural formula is $e^{- (G_p + i G_p^*)}$ with a conjugate harmonic function $G_p^*$. But $X \setminus \{ p \}$ is not simply connected, and $G_p^*$ exists only up to multiples of $2 \pi$. So we solve the problem in small discs and then join the solutions.
 
@@ -26,7 +26,7 @@ Let $E$ be the set of all pairs $(x, [F])$, where $x \in X$ and $[F]$ is the ger
 The map $f_p = e^{- (G_p + i G_p^*)}$. (a) A simply connected region with the pole $p = 0$. The solid closed curves are level curves of $G_p$, the dashed curves are level curves of $G_p^*$. (b) Their images in $\mathbb{D}$ are circles round $0$ and radii.
 :::
 
-**Step 2. The map is injective.** Let $q \neq p$ and $a = f_p(q)$. Then $a \neq 0$. Put
+*Step 2: The map is injective.* Let $q \neq p$ and $a = f_p(q)$. Then $a \neq 0$. Put
 $$ \varphi(w) = \frac{w - a}{1 - \bar{a} w} , \qquad F = \varphi \circ f_p \colon X \to \mathbb{D} , \qquad h = - \log |F| . $$
 Let $Z$ be the set of zeros of $F$. It contains $q$, its points are isolated, and $h$ is positive and harmonic on $X \setminus Z$. We must show that $Z = \{ q \}$. We do not know this yet, nor that the zero at $q$ is simple.
 
@@ -38,7 +38,7 @@ Here $p$ and $q$ were any two points. Exchange them: $G_p(q) \leq G_q(p)$. So th
 
 That is, $f_p(x) = f_p(q)$ only for $x = q$. This holds for each $q \neq p$, and $f_p(x) = 0$ only for $x = p$. So $f_p$ is injective.
 
-**Step 3. The image.** The map $f_p$ is open (@thm:rsurf-open-mapping) and injective. By @thm:rsurf-local-normal-form its inverse is holomorphic, so $X$ is biholomorphic to the region $f_p(X) \subseteq \mathbb{D}$. This region is simply connected and not $\mathbb{C}$. By @thm:rmt-riemann-mapping it is biholomorphic to $\mathbb{D}$.
+*Step 3: The image.* The map $f_p$ is open (@thm:rsurf-open-mapping) and injective. By @thm:rsurf-local-normal-form its inverse is holomorphic, so $X$ is biholomorphic to the region $f_p(X) \subseteq \mathbb{D}$. This region is simply connected and not $\mathbb{C}$. By @thm:rmt-riemann-mapping it is biholomorphic to $\mathbb{D}$.
 
 ## Surfaces without a Green's function
 
@@ -59,13 +59,13 @@ By part 1 the last norm is finite. Let $\varepsilon \to 0$. The integral of $\ga
 
 A bounded energy and small cutoffs replace the boundary at which $f_p$ could be large. Let $X$ now be simply connected with small cutoffs.
 
-**Step 4. The dipole function is injective.** Let $p \neq q$ be points of $X$, and take functions $f_p$ and $f_q$ as in @prop:unfm-dipole. Put $a = f_p(q)$ and $b = f_q(p)$, and
+*Step 4: The dipole function is injective.* Let $p \neq q$ be points of $X$, and take functions $f_p$ and $f_q$ as in @prop:unfm-dipole. Put $a = f_p(q)$ and $b = f_q(p)$, and
 $$ P = (f_p - a)(f_q - b) . $$ {#eq:unfm-dipole-product}
 At $p$ the first factor has a simple pole and the second a zero. At $q$ it is the other way round. So $P$ is holomorphic on $X$. Outside a neighbourhood of $\{ p, q \}$ both factors are bounded, and on a compact neighbourhood of $\{ p, q \}$ the continuous function $P$ is bounded. So $P$ is a bounded holomorphic function, and it is a constant $C$ by @lem:unfm-liouville. Neither factor is identically $0$, so $C \neq 0$. For $x \neq p, q$ the number $f_q(x) - b$ is finite, so $f_p(x) - a$ is not $0$. Also $f_p(p) = \infty$. So $f_p$ takes the value $f_p(q)$ only at $q$. This holds for each $q \neq p$, so $f_p \colon X \to \mathbb{P}^1$ is injective.
 
-**Step 5. The image.** As in Step 3, $X$ is biholomorphic to the open connected set $U = f_p(X) \subseteq \mathbb{P}^1$, which is simply connected. Suppose that $\mathbb{P}^1 \setminus U$ has at least two points. An automorphism of $\mathbb{P}^1$ moves one of them to $\infty$, and then $U$ is a simply connected region in $\mathbb{C}$ and not $\mathbb{C}$. By @thm:rmt-riemann-mapping there is a biholomorphic map $U \to \mathbb{D}$. This gives a bounded holomorphic function on $X$ that is not constant, against @lem:unfm-liouville. So $\mathbb{P}^1 \setminus U$ has at most one point. If it is empty, $X \cong \mathbb{P}^1$. If it has one point, move it to $\infty$, and $X \cong \mathbb{C}$.
+*Step 5: The image.* As in Step 3, $X$ is biholomorphic to the open connected set $U = f_p(X) \subseteq \mathbb{P}^1$, which is simply connected. Suppose that $\mathbb{P}^1 \setminus U$ has at least two points. An automorphism of $\mathbb{P}^1$ moves one of them to $\infty$, and then $U$ is a simply connected region in $\mathbb{C}$ and not $\mathbb{C}$. By @thm:rmt-riemann-mapping there is a biholomorphic map $U \to \mathbb{D}$. This gives a bounded holomorphic function on $X$ that is not constant, against @lem:unfm-liouville. So $\mathbb{P}^1 \setminus U$ has at most one point. If it is empty, $X \cong \mathbb{P}^1$. If it has one point, move it to $\infty$, and $X \cong \mathbb{C}$.
 
-**Step 6. Exactly one model.** By @prop:unfm-models no two models are biholomorphic, and only $\mathbb{P}^1$ is compact. The disc has a Green's function by @prop:unfm-green-disc, and $\mathbb{P}^1$ and $\mathbb{C}$ have none by @prop:unfm-compact-no-green. This proves @thm:unfm-uniformization.
+*Step 6: Exactly one model.* By @prop:unfm-models no two models are biholomorphic, and only $\mathbb{P}^1$ is compact. The disc has a Green's function by @prop:unfm-green-disc, and $\mathbb{P}^1$ and $\mathbb{C}$ have none by @prop:unfm-compact-no-green. This proves @thm:unfm-uniformization.
 
 ::: example ex:unfm-dipole-plane (The dipoles of the plane)
 On $\mathbb{C}$ let $f_p(x) = \frac{1}{x - p}$. Then $a = \frac{1}{q - p}$ and $b = \frac{1}{p - q}$, and
@@ -73,7 +73,7 @@ $$ f_p(x) - a = \frac{q - x}{(x - p)(q - p)} , \qquad f_q(x) - b = \frac{p - x}{
 So @eq:unfm-dipole-product is constant, as Step 4 says.
 :::
 
-Where did we use that $X$ is simply connected? In Step 1 and in @prop:unfm-dipole, to join local solutions. A torus has small cutoffs, but no function with one simple pole. There $\sigma$ has periods that are not $0$. For a compact $X$ the theorem says that a surface homeomorphic to the sphere is biholomorphic to $\mathbb{P}^1$. The Riemann-Roch theorem gives a second proof of this case (@thm:rroc-genus-zero).
+The proof uses that $X$ is simply connected in Step 1 and in @prop:unfm-dipole, to join local solutions. A torus has small cutoffs, but no function with one simple pole. There $\sigma$ has periods that are not $0$. For a compact $X$ the theorem says that a surface homeomorphic to the sphere is biholomorphic to $\mathbb{P}^1$. The Riemann-Roch theorem gives a second proof of this case (@thm:rroc-genus-zero).
 
 ::: check chk:unfm-theorem
 1. Why does the proof of Step 2 not assume that $F$ has a simple zero at $q$?
