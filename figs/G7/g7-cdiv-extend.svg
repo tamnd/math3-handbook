@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.47pt" height="176.47pt" viewBox="0 0 216.47 176.47">
 <!-- figure g7-cdiv-extend from figs/G7/g7-cdiv-extend.py, function extend; fig:cdiv-extend -->
-<metadata id="m3-figure">{"name": "g7-cdiv-extend", "source": "figs/G7/g7-cdiv-extend.py", "function": "extend", "labels": ["fig:cdiv-extend"], "sha256": "94f20ad958c641e6a3af96ea246c8d7f40b49956e858e95fc2789fa5500d0df4", "alt": "The oval and the branch of a real cubic. Grey lines join the point p at the right end of the oval to points q on the oval. As q comes closer to p the lines become steeper. The vertical tangent line at p is heavier."}</metadata>
+<metadata id="m3-figure">{"name": "g7-cdiv-extend", "source": "figs/G7/g7-cdiv-extend.py", "function": "extend", "labels": ["fig:cdiv-extend"], "sha256": "6c1cda63b0bac125a513ff1ac0990234e26ff3f69349ed16b77b293e0957ffc4", "alt": "The oval and the branch of a real cubic. Grey lines join the point p at the right end of the oval to points q on the oval. As q comes closer to p the lines become steeper. The vertical tangent line at p is heavier."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -64,10 +64,10 @@
 <path fill="#1f2328" d="M 100.93 75.24 C 100.93 74.41 100.26 73.75 99.44 73.75 C 98.61 73.75 97.95 74.41 97.95 75.24 C 97.95 76.06 98.61 76.73 99.44 76.73 C 100.26 76.73 100.93 76.06 100.93 75.24 Z M 100.93 75.24 "/>
 <path fill="#6e962c" d="M 103.98 87.96 C 103.98 87.02 103.22 86.27 102.29 86.27 C 101.36 86.27 100.6 87.02 100.6 87.96 C 100.6 88.89 101.36 89.64 102.29 89.64 C 103.22 89.64 103.98 88.89 103.98 87.96 Z M 103.98 87.96 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="46.368" y="54.616"/>
+<use xlink:href="#glyph-0-0" x="51.01" y="52.893"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="107.937" y="88.961"/>
+<use xlink:href="#glyph-0-1" x="107.23" y="82.115"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="79.06" y="167.241"/>
