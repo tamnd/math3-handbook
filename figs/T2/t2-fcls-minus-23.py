@@ -35,12 +35,13 @@ assert SHORT[0] == 1 and SHORT[1] == SHORT[2] and math.isclose(SHORT[1], math.sq
 ALT = ("Three panels of dots, each with one shaded cell of the same area. Left, the cell of O is narrow and high, and "
        "the rows are far apart. In the middle, the cell of p2 is wider and lower and leans to the right. On the right, "
        "the cell of p2' leans to the left, and the picture is the mirror image of the middle one.")
-XM, YM = 2.5, 2.75
+XM, YM = 2.0, 2.5
 
 
 @figure("t2-fcls-minus-23", size=(FULL * 0.9, 2.3), panels=3, alt=ALT)
 def plot(*cs):
     for c, (name, n, member, u, v) in zip(cs, IDEALS):
+        c.view(-2.4, 2.4, -2.7, 2.7)
         s = 1 / math.sqrt(n)
         a, b = [tuple(s * t for t in z(*w)) for w in (u, v)]
         c.region([(0, 0), a, (a[0] + b[0], a[1] + b[1]), b], color="accent", edge="accent", width=0.8)

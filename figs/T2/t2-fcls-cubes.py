@@ -18,7 +18,7 @@ def solutions(d):
 
 
 assert solutions(13) == [(70, 17)] and solutions(74) == [(985, 99)]
-DATA = ((13, 70, 17, 20, 90, (5, 10, 15), (-50, 50)), (74, 985, 99, 116, 1250, (25, 50, 75, 100), (-500, 500)))
+DATA = ((13, 70, 17, 20, 90, (10, 15), (-50, 50)), (74, 985, 99, 116, 1250, (50, 75, 100), (-500, 500)))
 
 ALT = ("Two panels. Each shows a curve that opens to the right and is symmetric to the horizontal axis. Left, d = 13: the "
        "points (17, 70) and (17, -70) are marked. Right, d = 74: the points (99, 985) and (99, -985) are marked.")

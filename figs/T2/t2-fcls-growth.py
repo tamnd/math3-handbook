@@ -51,4 +51,3 @@ def plot(c):
         if v % 3 == 0:
             c.point((math.sqrt(n), v), color="ink", r=1.5)
     c.label((math.sqrt(959), 36), "-959", pos="left", size="footnotesize", gap=4)
-    c.label((math.sqrt(163), 1), "-163", pos="above", size="footnotesize", gap=2, halo=True)

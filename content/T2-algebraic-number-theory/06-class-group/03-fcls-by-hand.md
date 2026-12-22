@@ -58,7 +58,7 @@ Here $\mathcal{O}_K = \mathbb{Z}[\sqrt{-14}]$, $d_K = -56$ and $M_K = 4.764\ldot
 The fourth power of $\mathfrak{p}_3$ has the generator $5 + 2\sqrt{-14}$ of norm $81$ (@exr:idfn-minus-14). In @fig:fcls-minus-14 the powers of $\mathfrak{p}_3$ go around a cycle.
 
 ::: figure fig:fcls-minus-14 {fig=t2-fcls-minus-14 width=0.65}
-The class group of $\mathbb{Q}(\sqrt{-14})$ as a cycle of length $4$. Each arrow is a multiplication by $c = [\mathfrak{p}_3]$. Beside each class stand the powers of $\mathfrak{p}_3$ and the small primes that lie in it.
+The class group of $\mathbb{Q}(\sqrt{-14})$ as a cycle of length $4$. Each arrow is a multiplication by $c = [\mathfrak{p}_3]$. Beside each class stand the powers of $\mathfrak{p}_3$ and the small primes that lie in it, with $\mathfrak{p}_5 = (5, 1 + \sqrt{-14})$.
 :::
 
 ::: example ex:fcls-minus-30 (The class group of $\mathbb{Q}(\sqrt{-30})$ is $\mathbb{Z}/2 \times \mathbb{Z}/2$)
