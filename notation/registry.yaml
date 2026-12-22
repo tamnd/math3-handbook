@@ -1314,6 +1314,9 @@ symbols:
     meaning: the graph of a function
     concept: graph-of-function
     volume: F1
+    local:
+      - scope: N9/05-heat-equation
+        meaning: the parabolic boundary of the cylinder U_T, as Gamma_T
   - latex: '. \circ .'
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
@@ -2127,6 +2130,8 @@ symbols:
         meaning: the Kostka number K_{lambda mu}, the number of semistandard tableaux of shape lambda and content mu
       - scope: G6/05-divisors-line-bundles
         meaning: the canonical bundle K_X of a Riemann surface X, with the holomorphic differentials as its sections
+      - scope: N9
+        meaning: the heat kernel on R^n at the time t, as K_t
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -2291,6 +2296,8 @@ symbols:
         meaning: the de la Vallee Poussin kernel T_N = 2F_{2N+1} - F_N
       - scope: N7/10-compact-spectral-theorem
         meaning: the Green operator T_G f(t) = integral of G(t, s) f(s) w(s) ds of a Sturm-Liouville problem
+      - scope: N9/05-heat-equation
+        meaning: the time 1/(4a) up to which data with the growth constant a have a solution, as T_a
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -4538,6 +4545,8 @@ symbols:
         meaning: the multiplier of an integral constraint
       - scope: N9/02-transport-characteristics
         meaning: the Courant number b tau / h of an explicit scheme
+      - scope: N9/05-heat-equation
+        meaning: the ratio tau / h^2 of a scheme for the heat equation; also the factor of a change of scale
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -7340,6 +7349,8 @@ symbols:
         meaning: the cost of the arrival in a set
       - scope: C8/06-rigid-bodies
         meaning: the Euler angle of the precession, the last turn about the vertical axis
+      - scope: N9/05-heat-equation
+        meaning: the flat function exp(-1/t^2) for t > 0 and 0 for t <= 0
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -8412,6 +8423,9 @@ symbols:
     meaning: the weighted character table, with the entry chi(g_C) sqrt(|C|/|G|) in row chi and column C
     concept: column-orthogonality
     volume: A8
+    local:
+      - scope: N9/05-heat-equation
+        meaning: the space-time cylinder U x (0, T] over an open set U, as U_T
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -9127,4 +9141,16 @@ symbols:
     volume: N9
   - latex: '\Delta_h'
     meaning: the five-point Laplacian on a grid with the step h
+    volume: N9
+  # N9 Partial Differential Equations, Chapter 5
+  - latex: '\operatorname{erf}'
+    meaning: the error function, 2/sqrt(pi) times the integral of exp(-s^2) from 0 to z
+    volume: N9
+  - latex: '\Phi_S'
+    meaning: the comparison function (S - t)^{-n/2} exp(|x|^2 / (4(S - t))) for the heat equation, which becomes infinite at the time S
+    concept: heat-equation
+    volume: N9
+  - latex: '\mathcal{E}_T'
+    meaning: the class of solutions on R^n x [0, T] with a bound |u(x, t)| <= B exp(b |x|^2)
+    concept: well-posed-problem
     volume: N9

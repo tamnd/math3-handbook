@@ -9261,3 +9261,68 @@
     vi: [các nghiệm cơ bản của toán tử vi phân]
   home: N7/12-schwartz-distributions/07-lcvx-fundamental
   prerequisites: [distributional-derivative, dirac-delta-distribution]
+# N9 Partial Differential Equations, Chapter 5
+- id: similarity-solution
+  term:
+    en: similarity solution
+    vi: nghiệm tự đồng dạng
+  forms:
+    en: [similarity solutions]
+    vi: [các nghiệm tự đồng dạng]
+  home: N9/05-heat-equation/01-pht-opening
+  prerequisites: [heat-equation]
+  mathlib: none
+- id: infinite-propagation-speed
+  term:
+    en: infinite speed of propagation
+    vi: tốc độ lan truyền vô hạn
+  forms:
+    en: [infinite speed]
+    vi: [tốc độ vô hạn]
+  home: N9/05-heat-equation/02-pht-cauchy
+  prerequisites: [heat-equation, cauchy-problem]
+  mathlib: none
+- id: duhamel-principle
+  term:
+    en: Duhamel's principle
+    vi: nguyên lý Duhamel
+  home: N9/05-heat-equation/03-pht-duhamel
+  prerequisites: [heat-equation, cauchy-problem]
+  mathlib: none
+- id: space-time-cylinder
+  term:
+    en: space-time cylinder
+    vi: hình trụ không-thời gian
+  forms:
+    en: [space-time cylinders]
+    vi: [các hình trụ không-thời gian]
+  home: N9/05-heat-equation/05-pht-maximum
+  prerequisites: [heat-equation]
+  mathlib: none
+- id: parabolic-boundary
+  term:
+    en: parabolic boundary
+    vi: biên parabolic
+  forms:
+    en: [parabolic boundaries]
+    vi: [các biên parabolic]
+  home: N9/05-heat-equation/05-pht-maximum
+  prerequisites: [space-time-cylinder]
+  mathlib: none
+- id: tychonoff-heat-example
+  term:
+    en: Tychonoff's example
+    vi: ví dụ của Tychonoff
+  home: N9/05-heat-equation/07-pht-tychonoff
+  prerequisites: [heat-equation, cauchy-problem]
+  mathlib: none
+- id: smoothing-effect
+  term:
+    en: smoothing effect
+    vi: hiệu ứng làm trơn
+  forms:
+    en: [smoothing effects]
+    vi: [các hiệu ứng làm trơn]
+  home: N9/05-heat-equation/08-pht-smoothing
+  prerequisites: [heat-equation]
+  mathlib: none
