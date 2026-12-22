@@ -28,7 +28,7 @@ $$ \delta(g) \in H^1(X, 2\pi i\mathbb{Z}) \quad \text{is } 0 \text{ exactly when
 So $\delta(g)$ is the obstruction to a continuous logarithm of $g$, and it is an element of a group that knows nothing about $g$. For $g = z$ there is no logarithm. If $z^k = \exp(f(z))$ on $X$, then $f(e^{it}) - ikt$ is continuous in $t \in [0, 2\pi]$ with values in $2\pi i\mathbb{Z}$. So it is constant. Its values at $0$ and $2\pi$ are $f(1)$ and $f(1) - 2\pi i k$, so $k = 0$. Now $\delta$ is a homomorphism, and $\delta(z^k) = k\,\delta(z)$. So $\delta(z)$ has infinite order, and $H^1(X, 2\pi i\mathbb{Z})$ contains a copy of $\mathbb{Z}$. @fig:drvf-logarithm shows where the local logarithms fail to fit.
 
 ::: figure fig:drvf-logarithm {fig=a10-drvf-logarithm width=0.95}
-The imaginary part of a logarithm of $z$ on the unit circle. We start at $z = 1$ with the value $0$ and follow the circle once. Each short arc has a continuous logarithm, but at the end the value is $2\pi$. The jump $2\pi i$ is what the class $\delta(z)$ records.
+Left: the unit circle, cut into four arcs. Right: the imaginary part of a logarithm of $z = e^{it}$. We start at $z = 1$ with the value $0$ and follow the circle once. Each arc has a continuous logarithm, but at the end the value is $2\pi$. The jump $2\pi i$ is what the class $\delta(z)$ records.
 :::
 
 ## Pullback

@@ -35,7 +35,7 @@ Let $A$ be an abelian group. Then $H^0(S^1, A) \cong A$, $H^1(S^1, A) \cong A$, 
 :::
 
 ::: proof
-The circle is the union of two closed arcs $Z_1$ and $Z_2$ that meet in two points $p$ and $q$. Each arc is homeomorphic to $[0, 1]$, so $H^i(Z_k, A) = 0$ for $i > 0$ by @thm:drvf-interval. The space $\{p, q\}$ is discrete, so $H^0(\{p, q\}, A) = A \oplus A$ and the higher groups are $0$. By @prop:drvf-mayer-vietoris-closed the sequence
+The circle is the union of two closed arcs $Z_1$ and $Z_2$ that meet in two points $p$ and $q$, as in @fig:drvf-circle. Each arc is homeomorphic to $[0, 1]$, so $H^i(Z_k, A) = 0$ for $i > 0$ by @thm:drvf-interval. The space $\{p, q\}$ is discrete, so $H^0(\{p, q\}, A) = A \oplus A$ and the higher groups are $0$. By @prop:drvf-mayer-vietoris-closed the sequence
 $$ 0 \to H^0(S^1, A) \to A \oplus A \xrightarrow{(x, y) \mapsto (x - y,\, x - y)} A \oplus A \xrightarrow{\ \delta\ } H^1(S^1, A) \to 0 $$
 is exact, and $H^i(S^1, A) = 0$ for $i \geq 2$. The kernel of the middle map is the diagonal, a copy of $A$. Its image is the diagonal too, and $(u, v) \mapsto v - u$ induces an isomorphism from the cokernel to $A$.
 :::

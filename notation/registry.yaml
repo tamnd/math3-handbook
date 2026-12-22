@@ -2054,6 +2054,8 @@ symbols:
       - scope: G6/10-fuchsian-groups
         meaning: the congruence groups Gamma(N) of level N, the matrices of determinant 1 congruent to 1 mod N, up to sign
   # D1 Discrete Mathematics, Chapter 1
+      - scope: A10
+        meaning: 'the group of the global sections of a sheaf on a space X'
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
     volume: D1
@@ -11755,4 +11757,15 @@ symbols:
     volume: A10
   - latex: 'F^pH^n'
     meaning: 'the step p of the decreasing filtration on the limit H^n of a spectral sequence'
+    volume: A10
+  - latex: 'R^1\lim .'
+    meaning: 'the first derived functor of the limit of a tower of modules'
+    concept: derived-limit
+    volume: A10
+  - latex: '\mathcal{F}|_Y'
+    meaning: 'the inverse image of a sheaf on a space X along the inclusion of a subspace Y'
+    concept: sheaf-cohomology
+    volume: A10
+  - latex: 'j_!(.)'
+    meaning: 'the sheaf on X with the stalks of a sheaf on an open set U at the points of U, and 0 elsewhere'
     volume: A10
