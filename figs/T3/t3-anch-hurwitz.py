@@ -34,7 +34,7 @@ def pieces(a):
 
 @figure("t3-anch-hurwitz", size=(FULL * 0.92, 2.7), aspect="auto", alt=ALT)
 def hurwitz_figure(c):
-    c.axes(-3, 4, LOW, TOP, xlabel=r"\sigma", ylabel="", xticks=[-3, -2, -1, 1, 2, 3, 4], yticks=[-5, 5, 10], over=0.25,
+    c.axes(-3, 4, LOW, TOP, xlabel=r"\sigma", ylabel="", xticks=[-3, -2, -1, 1, 2, 3, 4], yticks=[-5, 5, 10], over=0.4,
            zero="")
     c.construction((1, LOW), (1, TOP), dash="dotted")
     for a, color, dash in CURVES:

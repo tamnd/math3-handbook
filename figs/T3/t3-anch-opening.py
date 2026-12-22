@@ -31,7 +31,7 @@ def opening(a, b):
            zero="0")
     a.curve(A, color="series1", width=1.1)
     a.curve(B, color="series2", width=1.0, dash="dashed")
-    a.label((185, 17.5), "4k + 1", pos="center", size="footnotesize", color="series1")
+    a.label((168, 13.2), "4k + 1", pos="center", size="footnotesize", color="series1")
     a.label((140, 22.3), "4k + 3", pos="center", size="footnotesize", color="series2")
     b.axes(0, N, 0, 20, xlabel="x", ylabel="", xticks=[2500, 5000, 7500, 10000], yticks=[5, 10, 15, 20], over=1.0,
            zero="0")

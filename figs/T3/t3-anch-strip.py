@@ -12,7 +12,7 @@ G = zeros(0, 30, MOD4)
 WANT = [6.020949, 10.243770, 12.988098, 16.342607, 18.291993, 21.450611, 23.278377, 25.728756, 28.359634, 29.656384]
 assert len(G) == 10 and np.abs(G - WANT).max() < 6e-7
 TRIVIAL = (-1, -3, -5, -7)
-assert np.abs(lvalue(TRIVIAL, MOD4)).max() < 1e-6 and abs(lvalue([-2], MOD4)[0] + 0.5) < 1e-6
+assert np.abs(lvalue(TRIVIAL, MOD4, N=0)).max() < 1e-9 and abs(lvalue([-2], MOD4, N=0)[0] + 0.5) < 1e-9
 ALT = ("A plane with t from -30 to 30 to the right and sigma from -8 to 2 upwards. The strip from sigma = 0 to 1 is "
        "shaded. Twenty dots lie on its dashed middle line, symmetric about t = 0, the nearest at t = 6.0 and -6.0. Four "
        "circles lie on the axis t = 0 below the strip, at sigma = -1, -3, -5 and -7.")

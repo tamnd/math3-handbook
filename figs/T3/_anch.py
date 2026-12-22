@@ -37,10 +37,10 @@ MOD4, MOD3, MOD5, MOD163 = [0, 1, 0, -1], legendre(3), legendre(5), legendre(163
 REAL = {-4: MOD4, -3: MOD3, 5: MOD5, -163: MOD163}
 
 
-def hurwitz(s, a):
-    """zeta(s, a) for an array of numbers s."""
+def hurwitz(s, a, N=None):
+    """zeta(s, a) for an array of numbers s. For s = 0, -1, ..., -24 the sum is exact for every N."""
     s = np.atleast_1d(np.asarray(s, complex))
-    N = 20 + int(np.abs(s.imag).max() / 2)
+    N = 20 + int(np.abs(s.imag).max() / 2) if N is None else N
     out = np.exp(-np.outer(s, np.log(np.arange(N) + a))).sum(axis=1)
     x = N + a
     p = np.exp(-s * math.log(x))
@@ -53,11 +53,11 @@ def hurwitz(s, a):
     return out
 
 
-def lvalue(s, v):
+def lvalue(s, v, N=None):
     """L(s, chi) for an array of numbers s that are not 1."""
     s = np.atleast_1d(np.asarray(s, complex))
     q = len(v)
-    return np.exp(-s * math.log(q)) * sum(v[a % q] * hurwitz(s, a / q) for a in range(1, q + 1) if v[a % q])
+    return np.exp(-s * math.log(q)) * sum(v[a % q] * hurwitz(s, a / q, N) for a in range(1, q + 1) if v[a % q])
 
 
 def hardy(t, v):

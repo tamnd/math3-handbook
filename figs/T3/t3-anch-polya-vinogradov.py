@@ -24,7 +24,7 @@ ALT = ("Two panels with the same jagged curve for x from 0 to 1009. Left, with h
 @figure("t3-anch-polya-vinogradov", size=(FULL, 2.1), panels=2, aspect="auto", share=False, alt=ALT)
 def polya(a, b):
     for c, top, y, dash, name in ((a, 40, ROOT, "dashed", r"\sqrt q"), (b, 240, BOUND, "dotted", r"\sqrt q \log q")):
-        c.axes(0, Q, -top, top, xlabel="x", ylabel="", xticks=[250, 500, 750, 1000], yticks=[-top // 2, top // 2],
+        c.axes(0, 1090, -top, top, xlabel="x", ylabel="", xticks=[250, 500, 750, 1000], yticks=[-top // 2, top // 2],
                over=top / 20, zero="", bare=("x250", "x500", "x750", "x1000"))
         for x in (250, 500, 750, 1000):
             c.label((x, -top), str(x), pos="below", size="footnotesize")

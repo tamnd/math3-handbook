@@ -30,7 +30,7 @@ because the sum over $a$ is $q$ for $m = n$ and $0$ for $m \neq n$. So $|g(\chi)
 For $q = 13$ the theorem says where a path with twelve steps ends (@fig:anch-gauss-sum).
 
 ::: figure fig:anch-gauss-sum {fig=t3-anch-gauss-sum width=0.6}
-The Gauss sum of the character modulo $13$ with $\chi(2) = e(\frac1{12})$. The twelve terms $\chi(n) e(\frac{n}{13})$ of length $1$ are placed end to end, for $n = 1, \dots, 12$. The path ends on the circle with the radius $\sqrt{13}$ (dashed).
+The Gauss sum of the character modulo $13$ with $\chi(2) = i$. The twelve terms $\chi(n) e(\frac{n}{13})$ of length $1$ are placed end to end, for $n = 1, \dots, 12$. The path ends on the circle with the center $0$ and the radius $\sqrt{13}$ (dashed).
 :::
 
 For a character that is not primitive the theorem can fail. The character modulo $8$ induced from $\chi_{-4}$ has the Gauss sum $0$ (see @exr:anch-gauss-induced).
