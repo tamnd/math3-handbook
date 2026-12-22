@@ -22,16 +22,14 @@ Let $A$, $F$ and $c$ be as in @thm:anpt-wiener-ikehara, and let $G(s) = F(s) - \
 
 If $G$ extends to a holomorphic function on an open set that contains the closed half-plane, then it is $C^1$ up to the line.
 
-The proof has the following plan. We look at $B(u) = A(e^u)\, e^{-u}$ and take a weighted mean of $B$ near a point $y$. The weight is a narrow peak whose Fourier integral uses only the values $\lvert t \rvert \le 2\lambda$. Then the behavior of $G$ on a bounded piece of the line gives the limit of the mean. At the end $A$ does not decrease, so $B$ cannot differ much from its means.
+The proof takes a weighted mean of $B(u) = A(e^u)\, e^{-u}$ near a point $y$. The weight is a narrow peak whose Fourier integral uses only the values $\lvert t \rvert \le 2\lambda$. So a bounded piece of the line gives the limit of the mean. At the end $A$ does not decrease, so $B$ cannot differ much from its means.
 
 ::: proof
 *The peak.* For $\lambda > 0$ and real $y$ let
 $$ K_\lambda(y) = \frac12 \int_{-2\lambda}^{2\lambda} \Big( 1 - \frac{\lvert t \rvert}{2\lambda} \Big)\, e^{ity}\, dt = \frac{\sin^2(\lambda y)}{\lambda y^2} , \qquad K_\lambda(0) = \lambda . $$ {#eq:anpt-peak}
 The second form follows by one integration by parts, and it shows that $K_\lambda(y) \ge 0$. With $w(v) = \frac{\sin^2 v}{v^2}$ the substitution $v = \lambda y$ gives $\int_{-\infty}^\infty K_\lambda(y)\, dy = \int_{-\infty}^\infty w(v)\, dv = I$, where $0 < I < \infty$. The value of $I$ will not matter.
 
-*Step 1. A formula for $\delta > 0$.* First we need a weak bound for $A$. For $\eta > 0$ and $x \ge 1$
-$$ F(1 + \eta) \ge (1 + \eta) \int_x^\infty A(v)\, v^{-2 - \eta}\, dv \ge A(x)\, x^{-1 - \eta} , $$
-because $A(v) \ge A(x)$ for $v \ge x$. So $A(x) = O_\eta(x^{1 + \eta})$, and $B(u) = O_\eta(e^{\eta u})$ for $u \ge 0$. Let $\delta > 0$, let $t$ be real, and let $s = 1 + \delta + it$. The substitution $x = e^u$ gives
+*Step 1. A formula for $\delta > 0$.* Let $B(u) = A(e^u)\, e^{-u}$. First we need a weak bound for $A$. For $\eta > 0$ and $x \ge 1$ we have $F(1 + \eta) \ge (1 + \eta) \int_x^\infty A(v)\, v^{-2 - \eta}\, dv \ge A(x)\, x^{-1 - \eta}$, because $A(v) \ge A(x)$ for $v \ge x$. So $A(x) = O_\eta(x^{1 + \eta})$, and $B(u) = O_\eta(e^{\eta u})$ for $u \ge 0$. Let $\delta > 0$, let $t$ be real, and let $s = 1 + \delta + it$. The substitution $x = e^u$ gives
 $$ g_\delta(t) = \int_0^\infty (B(u) - c)\, e^{-\delta u - itu}\, du = \frac{F(s)}{s} - \frac{c}{s - 1} = \frac{G(s) - c}{s} . $$ {#eq:anpt-g-delta}
 Fix a real $y$. Multiply by $\frac12 \big( 1 - \frac{\lvert t \rvert}{2\lambda} \big)\, e^{ity}$ and integrate over $\lvert t \rvert \le 2\lambda$. For the part of the integral with $u \le U$ we may change the order of the two integrals (@thm:fubini-box). The part with $u > U$ is $O_\delta(e^{-\delta U/2})$ for all $t$, by the weak bound with $\eta = \frac\delta2$. So we can let $U \to \infty$, and
 $$ \int_0^\infty (B(u) - c)\, e^{-\delta u}\, K_\lambda(y - u)\, du = \frac12 \int_{-2\lambda}^{2\lambda} \Big( 1 - \frac{\lvert t \rvert}{2\lambda} \Big)\, e^{ity}\, g_\delta(t)\, dt . $$ {#eq:anpt-smooth-delta}
@@ -46,17 +44,11 @@ $$ \int_{-\infty}^{\lambda y} B\Big( y - \frac v\lambda \Big)\, w(v)\, dv \to cI
 
 *Step 4. From the mean to $B$, upper bound.* Let $V > 0$ and $\lvert v \rvert \le V$, and let $y$ be large. Since $A$ does not decrease,
 $$ B\Big( y - \frac v\lambda \Big) \ge A(e^{y - V/\lambda})\, e^{-y - V/\lambda} = B\Big( y - \frac V\lambda \Big)\, e^{-2V/\lambda} . $$
-We leave out the part $\lvert v \rvert > V$ in @eq:anpt-mean-limit, which is $\ge 0$. This gives
-$$ \limsup_{y \to \infty} B(y) \cdot e^{-2V/\lambda} \int_{-V}^V w(v)\, dv \le cI . $$
-Let $\lambda \to \infty$ and then $V \to \infty$. The result is $\limsup B(y) \le c$. In particular there is a number $b$ with $B(u) \le b$ for all $u \ge 0$.
+We leave out the part $\lvert v \rvert > V$ in @eq:anpt-mean-limit, which is $\ge 0$. This gives $\limsup B(y) \cdot e^{-2V/\lambda} \int_{-V}^V w(v)\, dv \le cI$. Let $\lambda \to \infty$ and then $V \to \infty$. The result is $\limsup B(y) \le c$. In particular there is a number $b$ with $B(u) \le b$ for all $u \ge 0$.
 
 *Step 5. Lower bound.* In the same way $B(y - \frac v\lambda) \le B(y + \frac V\lambda)\, e^{2V/\lambda}$ for $\lvert v \rvert \le V$. For $\lvert v \rvert > V$ we use $B \le b$. So
 $$ cI \le \liminf_{y \to \infty} B(y) \cdot e^{2V/\lambda} \int_{-V}^V w(v)\, dv + b \int_{\lvert v \rvert > V} w(v)\, dv . $$
 Let $\lambda \to \infty$ and then $V \to \infty$. The last term tends to 0, and $\liminf B(y) \ge c$. So $B(y) \to c$, and this is the claim.
-:::
-
-::: remark rem:anpt-continuous-case
-Only Step 3 uses the derivative. If $G$ is only continuous up to the line, then $k$ is a continuous function on $[-2\lambda, 2\lambda]$ with the value 0 at the ends. For $\varepsilon > 0$ there is a continuous function $k_1$ whose graph has finitely many straight pieces, with the value 0 at the ends and $\lvert k - k_1 \rvert \le \varepsilon$. Step 3 holds for $k_1$, and the integral of $(k - k_1)\, e^{ity}$ is at most $4\lambda\varepsilon$ in absolute value. So the integral of $k(t)\, e^{ity}$ tends to 0 as well, and the other steps give @thm:anpt-wiener-ikehara in full.
 :::
 
 ::: corollary cor:anpt-ikehara-power (Other exponents)

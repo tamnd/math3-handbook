@@ -28,7 +28,7 @@ The function $\frac{\zeta'(s)}{\zeta(s)}$ has its poles at the crosses. For $\si
 
 ## A zero would make a swing
 
-The lemma uses that $\zeta(1 + it) \ne 0$. Is this an accident of the proof? No: the prime number theorem itself forbids a zero on the line.
+The lemma uses that $\zeta(1 + it) \ne 0$. The prime number theorem itself forbids a zero on the line.
 
 ::: proposition prop:anpt-converse (The converse)
 Suppose that $\psi(x) \sim x$. Then $\zeta(1 + it) \ne 0$ for every real $t \ne 0$.
@@ -44,18 +44,12 @@ Keep $t$ fixed and let $\sigma \to 1$. The upper limit of the left side is at mo
 Now let $t \ne 0$, and let $m \ge 0$ be the multiplicity of $1 + it$ as a zero of $\zeta$. We take $m = 0$ if it is not a zero. Near $1 + it$ the function $\frac{\zeta'(s)}{\zeta(s)}$ is $\frac{m}{s - 1 - it}$ plus a holomorphic function, and $\frac{s}{s - 1}$ is bounded. So $(\sigma - 1)\, \Phi(\sigma + it) \to -m$. The two limits are equal, and $m = 0$.
 :::
 
-So the prime number theorem and the line without zeros are equivalent, once we prove the other direction in the next section.
-
 What would the primes look like if $1 + i\tau$ were a zero? The number $1 - i\tau$ would be a zero too, because $\zeta(\bar s) = \overline{\zeta(s)}$. For simple zeros the function $-\frac{\zeta'(s)}{\zeta(s)}$ would have the poles $\frac{1}{s - 1}$, $\frac{-1}{s - 1 - i\tau}$ and $\frac{-1}{s - 1 + i\tau}$. The formula $s \int_1^\infty \frac{x^{1 + i\tau}}{1 + i\tau}\, x^{-s - 1}\, dx = \frac{s}{(1 + i\tau)(s - 1 - i\tau)}$ shows which function of $x$ has such a pole with the residue 1. So we would expect
 $$ \frac{\psi(x)}{x} \approx 1 - \frac{x^{i\tau}}{1 + i\tau} - \frac{x^{-i\tau}}{1 - i\tau} = 1 - 2 \operatorname{Re} \frac{x^{i\tau}}{1 + i\tau} . $$ {#eq:anpt-swing}
 The right side has the period $\frac{2\pi}{\tau}$ in the variable $\log x$, and it never settles.
 
 ::: figure fig:anpt-swing {fig=t3-anpt-swing width=0.95}
 The function of @eq:anpt-swing for $\tau = 5$ (thick) and the true $\frac{\psi(x)}{x}$ (thin), for $1 \le x \le 10^4$. The wave has the amplitude $\frac{2}{\sqrt{26}} = 0.392$ for all $x$. The horizontal axis is logarithmic.
-:::
-
-::: remark rem:anpt-why-no-zero
-The derivative of $x - \frac{x^{1 + i\tau}}{1 + i\tau} - \frac{x^{1 - i\tau}}{1 - i\tau}$ is $1 - 2\cos(\tau \log x)$. This would be the density of the weights $\Lambda(n)$ near $x$. It is $-1$ at the points with $\tau \log x = 2\pi k$, but the weights are $\ge 0$. This is not a proof, because a sum is not a density, but it shows why the sign matters.
 :::
 
 ::: check chk:anpt-line

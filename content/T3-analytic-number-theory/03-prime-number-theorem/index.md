@@ -18,10 +18,10 @@ After this chapter you can:
 
 - pass between the statements on $\pi(x)$, $\theta(x)$, $\psi(x)$ and the $n$th prime, also with an error term;
 - expand $\operatorname{li}(x)$ in powers of $\frac{1}{\log x}$ and say where to stop;
-- explain why a zero of $\zeta(s)$ on the line $\sigma = 1$ and the prime number theorem exclude each other;
 - prove Newman's theorem and deduce the prime number theorem from it;
-- use the theorem of Wiener and Ikehara, and give an example that shows why it needs $a_n \ge 0$;
-- prove that the sum of $\mu(n)$ up to $x$ is $o(x)$, and find $\sum \frac{\mu(n)}{n}$;
+- explain why a zero of $\zeta(s)$ on the line $\sigma = 1$ contradicts the prime number theorem;
+- use the theorem of Wiener and Ikehara, and say why it needs $a_n \ge 0$;
+- show that the sum of $\mu(n)$ up to $x$ is $o(x)$, and find $\sum \frac{\mu(n)}{n}$;
 - prove Selberg's formula, and say how the elementary proof uses it;
 - compute $\pi(x)$ in about $x^{3/4}$ steps.
 

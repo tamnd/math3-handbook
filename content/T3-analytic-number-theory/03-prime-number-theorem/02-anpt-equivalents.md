@@ -33,7 +33,7 @@ Suppose (d). For $x \ge 2$ let $n = \pi(x)$, so that $p_n \le x < p_{n + 1}$. Bo
 :::
 
 ::: example ex:anpt-nth-prime (The 10 000th prime)
-The main term for $n = 10^4$ is $10^4 \log 10^4 = 92\,103$. The 10 000th prime is $104\,729$, which is $1.1371$ times as large. For $n = 10, 100, 1000$ the quotients are $1.2595$, $1.1748$ and $1.1464$. They come down slowly, since the proof replaced $\log p_n$ by $\log n$ and the difference is about $\log \log n$. With this term, $n(\log n + \log \log n - 1)$ is $104\,307$, and the error is $0.4$ percent.
+The main term for $n = 10^4$ is $10^4 \log 10^4 = 92\,103$. The 10 000th prime is $104\,729$, which is $1.1371$ times as large. For $n = 10, 100, 1000$ the quotients are $1.2595$, $1.1748$ and $1.1464$. They come down slowly, since the proof replaced $\log p_n$ by $\log n$, and the difference is about $\log \log n$.
 :::
 
 ## An error term moves too
@@ -47,9 +47,7 @@ The constant depends only on the constant of the hypothesis.
 :::
 
 ::: proof
-Let $R(x) = \theta(x) - x$. Partial summation with the terms $\log p$ and the function $\frac{1}{\log t}$ gives
-$$ \pi(x) = \frac{\theta(x)}{\log x} + \int_2^x \frac{\theta(t)}{t \log^2 t}\, dt . $$
-Integration by parts gives $\operatorname{li}(x) = \frac{x}{\log x} - \frac{2}{\log 2} + \int_2^x \frac{t}{t \log^2 t}\, dt$. The difference is exact:
+Let $R(x) = \theta(x) - x$. Partial summation with the terms $\log p$ and the function $\frac{1}{\log t}$ gives $\pi(x) = \frac{\theta(x)}{\log x} + \int_2^x \frac{\theta(t)}{t \log^2 t}\, dt$. Integration by parts gives $\operatorname{li}(x) = \frac{x}{\log x} - \frac{2}{\log 2} + \int_2^x \frac{t}{t \log^2 t}\, dt$. The difference is exact:
 $$ \pi(x) - \operatorname{li}(x) = \frac{R(x)}{\log x} + \frac{2}{\log 2} + \int_2^x \frac{R(t)}{t \log^2 t}\, dt . $$ {#eq:anpt-transfer-exact}
 By @eq:anpt-psi-theta, $R(t) = O(E(t) + \sqrt t)$. The part $\sqrt t$ gives the integral $\int_2^x \frac{dt}{\sqrt t \log^2 t}$. We cut it at $\sqrt x$. The first part is at most $\frac{2 x^{1/4}}{\log^2 2}$, and the second at most $\frac{2 \sqrt x}{\log^2 \sqrt x} = \frac{8 \sqrt x}{\log^2 x}$. Both are $O\big( \frac{\sqrt x}{\log x} \big)$, and so is the constant $\frac{2}{\log 2}$.
 :::

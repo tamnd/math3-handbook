@@ -30,9 +30,7 @@ $$ \Big( 1 + \frac{z^2}{R^2} \Big) \frac1z = \frac{\bar z + z}{R^2} = \frac{2x}{
 $$ \lvert g(z) - g_T(z) \rvert = \Big\lvert \int_T^\infty f(t)\, e^{-zt}\, dt \Big\rvert \le B \int_T^\infty e^{-xt}\, dt = \frac{B e^{-xT}}{x} . $$
 We have $\lvert e^{zT} \rvert = e^{xT}$. With @eq:anpt-newman-factor the integrand is at most $\frac{B e^{-xT}}{x} \cdot e^{xT} \cdot \frac{2x}{R^2} = \frac{2B}{R^2}$ in absolute value. By continuity this holds at the two ends, where $x = 0$. The length of $C_+$ is $\pi R$. So the contribution to @eq:anpt-newman-contour is at most $\frac{1}{2\pi} \cdot \frac{2B}{R^2} \cdot \pi R = \frac BR$.
 
-*The integral of the part with $g_T$ over $C_-$.* The function $g_T$ is holomorphic on $\mathbb{C}$. So we may replace $C_-$ by the half circle $C_-'$ with $\lvert z \rvert = R$, $x \le 0$, because the point 0 does not lie between the two curves. For $x < 0$
-$$ \lvert g_T(z) \rvert \le B \int_0^T e^{-xt}\, dt \le \frac{B e^{-xT}}{\lvert x \rvert} . $$
-As before the integrand is at most $\frac{2B}{R^2}$, and the contribution is at most $\frac BR$.
+*The integral of the part with $g_T$ over $C_-$.* The function $g_T$ is holomorphic on $\mathbb{C}$. So we may replace $C_-$ by the half circle $C_-'$ with $\lvert z \rvert = R$, $x \le 0$, because the point 0 does not lie between the two curves. For $x < 0$ we have $\lvert g_T(z) \rvert \le B \int_0^T e^{-xt}\, dt \le \frac{B e^{-xT}}{\lvert x \rvert}$. As before the integrand is at most $\frac{2B}{R^2}$, and the contribution is at most $\frac BR$.
 
 *The integral of the part with $g$ over $C_-$.* Here nothing depends on $T$ but the factor $e^{zT}$. Let $M$ be the maximum of $\big\lvert g(z) \big( 1 + \frac{z^2}{R^2} \big) \frac1z \big\rvert$ on the compact curve $C_-$, which does not contain 0. $M$ depends on $R$ and $\delta$. On the segment $\lvert e^{zT} \rvert = e^{-\delta T}$, and its length is at most $2R$. On each of the two arcs $\lvert x \rvert \le \delta \le \frac R2$. With $z = R e^{i\varphi}$ we have $\lvert \sin \varphi \rvert = \sqrt{1 - \frac{x^2}{R^2}} \ge \frac12$, so a small step on the arc has the length $\lvert dz \rvert = \frac{\lvert dx \rvert}{\lvert \sin \varphi \rvert} \le 2 \lvert dx \rvert$. So the contribution is at most
 $$ \frac{M}{2\pi} \Big( 2R\, e^{-\delta T} + 2 \int_{-\delta}^0 e^{xT} \cdot 2\, dx \Big) \le \frac{M}{2\pi} \Big( 2R\, e^{-\delta T} + \frac4T \Big) . $$
@@ -71,12 +69,8 @@ $$ \int_{\mu x}^x \frac{A(t) - ct}{t^2}\, dt \le \int_\mu^1 \frac{c' - cv}{v^2}\
 since $cv > c\mu = c'$ for $v > \mu$. Again the bound does not depend on $x$, and $\mu x$ can be arbitrarily large, a contradiction. So both limits are $c$.
 :::
 
-Part (b) uses one idea twice. If $A(x)$ is too large at one point, then it stays too large for a while, since it cannot come down. The interval from $x$ to $\mu x$ is long enough to give the integral a fixed push.
-
 ::: theorem thm:anpt-prime-number (Prime number theorem)
-For $x \to \infty$ we have $\psi(x) \sim x$, $\theta(x) \sim x$ and
-$$ \pi(x) \sim \frac{x}{\log x} , \qquad \pi(x) \sim \operatorname{li}(x) . $$
-The $n$th prime is $p_n \sim n \log n$ for $n \to \infty$.
+For $x \to \infty$ we have $\psi(x) \sim x$, $\theta(x) \sim x$, $\pi(x) \sim \frac{x}{\log x}$ and $\pi(x) \sim \operatorname{li}(x)$. The $n$th prime is $p_n \sim n \log n$ for $n \to \infty$.
 :::
 
 ::: proof

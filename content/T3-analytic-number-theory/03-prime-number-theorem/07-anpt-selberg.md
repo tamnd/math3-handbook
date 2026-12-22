@@ -6,7 +6,7 @@ The statement $\psi(x) \sim x$ has no complex number in it. For fifty years ever
 
 ## A sum that is calm
 
-Give each prime $p$ the weight $\log^2 p$, and give each product $pq$ of two primes the weight $\log p \log q$ for each order of the factors. So $6 = 2 \cdot 3 = 3 \cdot 2$ has the weight $2 \log 2 \log 3$, and $4 = 2 \cdot 2$ has the weight $\log^2 2$. Up to $x = 10$ the primes give $\log^2 2 + \log^2 3 + \log^2 5 + \log^2 7 = 8.064$. The pairs with $pq \le 10$ are $(2, 2)$, $(2, 3)$, $(3, 2)$, $(2, 5)$, $(5, 2)$ and $(3, 3)$, and they give $5.442$. For larger $x$ a program finds the following.
+Give each prime $p$ the weight $\log^2 p$, and give each product $pq$ of two primes the weight $\log p \log q$ for each order of the factors. So $6 = 2 \cdot 3 = 3 \cdot 2$ has the weight $2 \log 2 \log 3$, and $4 = 2 \cdot 2$ has the weight $\log^2 2$. A program finds the following.
 
 | $x$ | $\sum_{p \le x} \log^2 p$ | $\sum_{pq \le x} \log p \log q$ | sum | $2x \log x$ | $\frac1x \cdot$ difference |
 | --- | --- | --- | --- | --- | --- |
@@ -62,17 +62,9 @@ For primes alone the formula has the following form. By partial summation $\sum_
 $$ \theta(x) \log x + \sum_{p \le x} \log p\; \theta\Big( \frac xp \Big) = 2x \log x + O(x) . $$ {#eq:anpt-selberg-theta}
 If $\theta(x)$ is too large, then the values $\theta(\frac xp)$ must be too small in the mean, and the other way round. This is the symmetry.
 
-::: proposition prop:anpt-selberg-limits (The two limits)
-Let $\alpha = \liminf \frac{\theta(x)}{x}$ and $\beta = \limsup \frac{\theta(x)}{x}$ for $x \to \infty$. Then $\alpha + \beta = 2$.
-:::
+Let $\alpha$ and $\beta$ be the lower and the upper limit of $\frac{\theta(x)}{x}$. Divide by $x \log x$ and use $\sum_{p \le x} \frac{\log p}{p} = \log x + O(1)$ (@thm:ands-mertens). A sequence with $\frac{\theta(x)}{x} \to \beta$ gives $\beta + \alpha \le 2$, and one with $\frac{\theta(x)}{x} \to \alpha$ gives $\alpha + \beta \ge 2$. So $\alpha + \beta = 2$.
 
-::: proof
-Let $\varepsilon > 0$ and choose $X$ with $\theta(y) \ge (\alpha - \varepsilon) y$ for $y \ge X$. By @thm:ands-mertens $\sum_{p \le x/X} \frac{\log p}{p} = \log x + O_\varepsilon(1)$. So the sum in @eq:anpt-selberg-theta is at least $(\alpha - \varepsilon)\, x \log x + O_\varepsilon(x)$. Divide the formula by $x \log x$, and let $x$ run through a sequence with $\frac{\theta(x)}{x} \to \beta$. We get $\beta + \alpha - \varepsilon \le 2$.
-
-For the other direction let $\theta(y) \le (\beta + \varepsilon) y$ for $y \ge X$. The primes with $\frac xX < p \le x$ add at most $4x \sum \frac{\log p}{p} = O_\varepsilon(x)$. With a sequence for which $\frac{\theta(x)}{x} \to \alpha$ we get $\alpha + \beta + \varepsilon \ge 2$.
-:::
-
-If the limit exists, it is 1, as we know. But the proposition does not say that $\alpha = \beta$. This last step is the hard one, and it needs more than the symmetry. In the introduction of his paper Selberg tells how it was found. Erdős proved with the formula that for each $\delta > 0$ and large $x$ there are more than $K(\delta) \frac{x}{\log x}$ primes between $x$ and $x + \delta x$. With this result Selberg deduced $\alpha = \beta$. So the first proof used the work of both. The paper then gives a second way, which does not use the result of Erdős.
+If the limit exists, it is 1. To show $\alpha = \beta$ is the hard step, and it needs more than the symmetry. In the introduction of his paper Selberg tells how it was found. Erdős proved with the formula that for each $\delta > 0$ and large $x$ there are more than $K(\delta) \frac{x}{\log x}$ primes between $x$ and $x + \delta x$. With this result Selberg deduced $\alpha = \beta$. So the first proof used the work of both. The paper then gives a second way, which does not use the result of Erdős.
 
 The second way works with $R(x) = \theta(x) - x$. The formula bounds $\frac{\lvert R(x) \rvert}{x}$ by a mean of the values $\big\lvert \frac nx R(\frac xn) \big\rvert$ with the weights $\frac{1}{n \log x}$, up to a small error. The function $\frac{R(x)}{x}$ changes slowly, and its integrals with $\frac{dx}{x}$ are bounded. So it cannot stay away from 0 with one sign, and the mean is smaller than the largest value. If $\limsup \frac{\lvert R(x) \rvert}{x}$ were positive, then it would be smaller than itself. In @exr:anpt-elementary you do this in full, for $\psi$ in place of $\theta$.
 

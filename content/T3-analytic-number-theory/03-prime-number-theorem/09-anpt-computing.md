@@ -64,13 +64,7 @@ func PrimeCount(x int) (count, steps int) {
 }
 ```
 
-::: proposition prop:anpt-count-cost (The cost of the count)
-The algorithm does $O(x^{3/4})$ subtractions, and it keeps $O(\sqrt x)$ numbers.
-:::
-
-::: proof
-The set $V$ has at most $2 \sqrt x$ elements. So the primes $p \le x^{1/4}$ give at most $2 x^{3/4}$ steps together. For $p > x^{1/4}$ a value $v = \lfloor \frac xk \rfloor \ge p^2$ has $k \le \frac{x}{p^2}$, so there are at most $\frac{x}{p^2}$ steps. The sum of $\frac{1}{n^2}$ over $n > y$ is at most $\frac{1}{\lfloor y \rfloor} \le \frac2y$. So these primes give at most $2x^{3/4}$ steps.
-:::
+How many subtractions are there? The set $V$ has at most $2 \sqrt x$ elements, so the primes $p \le x^{1/4}$ give at most $2 x^{3/4}$ steps together. For $p > x^{1/4}$ a value $\lfloor \frac xk \rfloor \ge p^2$ has $k \le \frac{x}{p^2}$, so there are at most $\frac{x}{p^2}$ steps. The sum of $\frac{1}{n^2}$ over $n > y$ is at most $\frac{1}{\lfloor y \rfloor} \le \frac2y$, so these primes give at most $2x^{3/4}$ steps too. The total is $O(x^{3/4})$.
 
 ## The logarithmic integral by a series
 
@@ -101,9 +95,9 @@ The terms after $k = K$ are small, because $\frac uk \le \frac13$ there. For $x 
 | $10^{10}$ | 455 052 511 | 3 102.5 | 15 697 618 | 31 622 777 |
 | $10^{12}$ | 37 607 912 018 | 38 261.8 | 413 540 485 | 1 000 000 000 |
 
-For $x = 10^{12}$ the number $\operatorname{li}(x)$ has the first six digits of $\pi(x)$ right. The difference is always positive in the table. With our $\operatorname{li}$, the program finds $\pi(x) < \operatorname{li}(x)$ for all $x$ with $8 \le x \le 10^6$. For the proof of this finite statement it is enough to look at the primes, since $\operatorname{li}$ increases between them.
+For $x = 10^{12}$ the number $\operatorname{li}(x)$ has the first six digits of $\pi(x)$ right. The difference is always positive in the table. With our $\operatorname{li}$, the program finds $\pi(x) < \operatorname{li}(x)$ for all $x$ with $8 \le x \le 10^6$.
 
-Is $\pi(x) < \operatorname{li}(x)$ for all $x \ge 8$? Every count in the table says so. But in 1914 Littlewood proved that the difference $\pi(x) - \operatorname{li}(x)$ changes its sign infinitely often [@littlewood1914]. So a table that looks clear up to $10^{12}$ gives the wrong picture. Chapter 7 explains the bias in the table and proves the theorem of Littlewood.
+Is $\pi(x) < \operatorname{li}(x)$ for all $x \ge 8$? In 1914 Littlewood proved that the difference $\pi(x) - \operatorname{li}(x)$ changes its sign infinitely often [@littlewood1914]. So a table that looks clear up to $10^{12}$ gives the wrong picture. Chapter 7 explains the bias in the table and proves the theorem of Littlewood.
 
 ::: check chk:anpt-computing
 1. Compute $\pi(30)$ by @eq:anpt-legendre.

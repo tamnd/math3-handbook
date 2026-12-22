@@ -17,7 +17,7 @@ The **Mertens function** is $M(x) = \sum_{n \le x} \mu(n)$ for real $x \ge 1$.
 | $10^5$ | $-48$ | 132 | $-0.000487$ | $-1.153884$ |
 | $10^6$ | $212$ | 368 | $0.000201$ | $-1.154834$ |
 
-The fourth column seems to tend to 0, and the last one to a number near $-1.1544$. Which number is it? Recall that $2\gamma = 1.154431\ldots$
+The fourth column seems to tend to 0, and the last one to a number near $-1.1544$. Compare it with $2\gamma = 1.154431\ldots$
 
 ::: theorem thm:anpt-mobius (Three sums of the size zero)
 (a) $M(x) = o(x)$ for $x \to \infty$.
@@ -30,9 +30,7 @@ The fourth column seems to tend to 0, and the last one to a number near $-1.1544
 ::: proof
 (a) The numbers $a_n = 1 + \mu(n)$ are 0, 1 or 2, so $a_n \ge 0$ and $A(x) = \lfloor x \rfloor + M(x) = O(x)$. The series is $F(s) = \zeta(s) + \frac{1}{\zeta(s)}$ by @prop:ands-first-series. In the proof of @lem:anpt-log-derivative we saw that $g(s) = (s - 1)\, \zeta(s)$ has no zero on an open set $U$ that contains all $s$ with $\sigma \ge 1$. So $\frac{1}{\zeta(s)} = \frac{s - 1}{g(s)}$ is holomorphic on $U$, and so is $F(s) - \frac{1}{s - 1}$. By @thm:anpt-tauberian $\lfloor x \rfloor + M(x) \sim x$. So $\frac{M(x)}{x} \to 0$.
 
-(b) First we show that the series converges. Partial summation with the terms $\mu(n)$ and the function $\frac1t$ gives
-$$ \sum_{n \le x} \frac{\mu(n)}{n} = \frac{M(x)}{x} + \int_1^x \frac{M(t)}{t^2}\, dt . $$
-The first term tends to 0 by (a). The integral converges by part (a) of @thm:anpt-tauberian with $a_n = \mu(n)$ and $c = 0$: this part needs no sign, and $\frac{1}{\zeta(s)}$ is holomorphic on $U$.
+(b) First we show that the series converges. Partial summation with the terms $\mu(n)$ and the function $\frac1t$ gives $\sum_{n \le x} \frac{\mu(n)}{n} = \frac{M(x)}{x} + \int_1^x \frac{M(t)}{t^2}\, dt$. The first term tends to 0 by (a). The integral converges by part (a) of @thm:anpt-tauberian with $a_n = \mu(n)$ and $c = 0$: this part needs no sign, and $\frac{1}{\zeta(s)}$ is holomorphic on $U$.
 
 Now the value. We know that the series $\sum \mu(n) n^{-s}$ converges at $s = 1$. By @thm:ands-convergence it converges uniformly for real $s$ in $[1, 2]$, so its sum is continuous there. For $s > 1$ the sum is $\frac{1}{\zeta(s)}$. So $\sum \frac{\mu(n)}{n} = \lim_{s \to 1} \frac{1}{\zeta(s)} = 0$.
 
@@ -47,9 +45,7 @@ In (b) and (c) the order is important. The limit $\frac{1}{\zeta(s)} \to 0$ for 
 
 Each part of the theorem gives the prime number theorem back, so all of these statements have the same strength.
 
-Suppose (c), and let $L(x) = \sum_{n \le x} \frac{\Lambda(n) - 1}{n}$ with the limit $\ell$. Partial summation with the function $t$ gives
-$$ \psi(x) - \lfloor x \rfloor = x L(x) - \int_1^x L(t)\, dt . $$ {#eq:anpt-back}
-Both terms on the right are $\ell x + o(x)$. So $\psi(x) \sim x$. The value of $\ell$ plays no role. In the same way $M(x) = x\, m(x) - \int_1^x m(t)\, dt$ with $m(x) = \sum_{n \le x} \frac{\mu(n)}{n}$, so (b) gives (a).
+Suppose (c), and let $L(x) = \sum_{n \le x} \frac{\Lambda(n) - 1}{n}$ with the limit $\ell$. Partial summation with the function $t$ gives $\psi(x) - \lfloor x \rfloor = x L(x) - \int_1^x L(t)\, dt$. Both terms on the right are $\ell x + o(x)$. So $\psi(x) \sim x$. The value of $\ell$ plays no role. In the same way $M(x) = x\, m(x) - \int_1^x m(t)\, dt$ with $m(x) = \sum_{n \le x} \frac{\mu(n)}{n}$, so (b) gives (a).
 
 The step from (a) to $\psi(x) \sim x$ is longer, since $\mu$ and $\Lambda$ are different functions. The bridge is the identity
 $$ \Lambda(n) - 1 = \sum_{ab = n} \mu(a)\, f(b) - 2\gamma\, \varepsilon(n) , \qquad f = \log - \tau + 2\gamma , $$ {#eq:anpt-mobius-bridge}

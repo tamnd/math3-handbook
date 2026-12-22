@@ -6,17 +6,10 @@ An asymptotic formula for $\pi(x)$ answers questions that the bounds of Chebyshe
 
 ## Primes in short intervals
 
-Bertrand's postulate gives a prime between $n$ and $2n$. The count between $x$ and $1.1x$ is as follows.
-
-| $x$ | $10^2$ | $10^3$ | $10^4$ | $10^5$ | $10^6$ |
-| --- | --- | --- | --- | --- | --- |
-| primes in $(x, 1.1x]$ | 4 | 16 | 106 | 861 | 7 216 |
-| $\frac{0.1x}{\log x}$ | 2.2 | 14.5 | 108.6 | 868.6 | 7 238.2 |
+Bertrand's postulate gives a prime between $n$ and $2n$. The count in $(x, 1.1x]$ is 106 for $x = 10^4$ and 7216 for $x = 10^6$. The prime number theorem explains these numbers.
 
 ::: corollary cor:anpt-short-intervals (Primes between x and (1 + ε)x)
-Let $\varepsilon > 0$. For $x \to \infty$
-$$ \pi((1 + \varepsilon)x) - \pi(x) \sim \frac{\varepsilon x}{\log x} . $$
-So there is a number $x_0(\varepsilon)$ such that for every $x \ge x_0(\varepsilon)$ there is a prime $p$ with $x < p \le (1 + \varepsilon)x$.
+Let $\varepsilon > 0$. Then $\pi((1 + \varepsilon)x) - \pi(x) \sim \frac{\varepsilon x}{\log x}$ for $x \to \infty$. So there is a number $x_0(\varepsilon)$ such that for every $x \ge x_0(\varepsilon)$ there is a prime $p$ with $x < p \le (1 + \varepsilon)x$.
 :::
 
 ::: proof
@@ -31,15 +24,11 @@ In the corollary $\varepsilon$ is fixed while $x \to \infty$. The theorem says n
 
 ## The least common multiple
 
-By T1 (@exr:cheb-lcm) $\psi(n) = \log \operatorname{lcm}(1, 2, \dots, n)$. So $\psi(n) \sim n$ says that
-$$ \operatorname{lcm}(1, 2, \dots, n) = e^{n + o(n)} , \qquad \sqrt[n]{\operatorname{lcm}(1, 2, \dots, n)} \to e . $$ {#eq:anpt-lcm}
-For $n = 100$ the multiple has 41 digits, and its 100th root is $e^{0.940453} = 2.561$. For $n = 10^6$ the root is $e^{0.99958660} = 2.7172$. The prime number theorem is equivalent to this limit, by @prop:anpt-equivalents.
+By T1 (@exr:cheb-lcm) $\psi(n) = \log \operatorname{lcm}(1, 2, \dots, n)$. So $\psi(n) \sim n$ says that $\operatorname{lcm}(1, 2, \dots, n) = e^{n + o(n)}$, and the $n$th root of this number tends to $e$. For $n = 100$ the multiple has 41 digits, and its 100th root is $e^{0.940453} = 2.561$. For $n = 10^6$ the root is $e^{0.99958660} = 2.7172$. The prime number theorem is equivalent to this limit, by @prop:anpt-equivalents.
 
 ## Gaps between primes
 
-How far is it from one prime to the next? The mean of the first $N$ gaps is
-$$ \frac1N \sum_{n = 1}^N (p_{n + 1} - p_n) = \frac{p_{N + 1} - 2}{N} \sim \log N , $$ {#eq:anpt-gaps}
-since $p_{N + 1} \sim N \log N$. For $N = 78\,498$ the prime $p_{N + 1}$ is $1\,000\,003$, and the mean gap is $12.739$. Single gaps are far from the mean. Between $492\,113$ and the next prime there is a gap of 114, the largest one for the primes below $10^6$. And the gap 2 still occurs near $10^6$, as with $999\,959$ and $999\,961$.
+How far is it from one prime to the next? The mean of the first $N$ gaps is $\frac{p_{N + 1} - 2}{N} \sim \log N$, since $p_{N + 1} \sim N \log N$. For $N = 78\,498$ the prime $p_{N + 1}$ is $1\,000\,003$, and the mean gap is $12.739$. Single gaps are far from the mean. Between $492\,113$ and the next prime there is a gap of 114, the largest one for the primes below $10^6$. And the gap 2 still occurs near $10^6$, as with $999\,959$ and $999\,961$.
 
 ## Products of two primes
 
@@ -51,13 +40,9 @@ $$ \pi_2(x) \sim \frac{x \log \log x}{\log x} . $$ {#eq:anpt-two-primes}
 :::
 
 ::: proof
-The smaller prime satisfies $p \le \sqrt x$, and for each such $p$ the prime $q$ runs from $p$ to $\frac xp$. So
-$$ \pi_2(x) = \sum_{p \le \sqrt x} \Big( \pi\Big( \frac xp \Big) - \pi(p) + 1 \Big) . $$
-The part $\sum_{p \le \sqrt x} (\pi(p) - 1)$ is at most $\pi(\sqrt x)^2 = O\big( \frac{x}{\log^2 x} \big)$. This also bounds the number of squares.
+The smaller prime satisfies $p \le \sqrt x$, and for each such $p$ the prime $q$ runs from $p$ to $\frac xp$. So $\pi_2(x) = \sum_{p \le \sqrt x} \big( \pi(\frac xp) - \pi(p) + 1 \big)$. The part $\sum_{p \le \sqrt x} (\pi(p) - 1)$ is at most $\pi(\sqrt x)^2 = O\big( \frac{x}{\log^2 x} \big)$. This also bounds the number of squares.
 
-Let $\varepsilon > 0$. For $p \le \sqrt x$ we have $\frac xp \ge \sqrt x$. So for large $x$ all these numbers lie in the range where $\pi(y)$ differs from $\frac{y}{\log y}$ by at most $\varepsilon \frac{y}{\log y}$. We need the sum $S(x) = \sum_{p \le \sqrt x} \frac{1}{p \log(x/p)}$. With $u = \frac{\log p}{\log x} \le \frac12$ we have
-$$ \frac{1}{\log(x/p)} = \frac{1}{\log x} \cdot \frac{1}{1 - u} , \qquad 1 \le \frac{1}{1 - u} \le 1 + 2u . $$
-By @thm:ands-mertens $\sum_{p \le \sqrt x} \frac1p = \log \log \sqrt x + O(1) = \log \log x + O(1)$ and $\sum_{p \le \sqrt x} \frac{\log p}{p} = O(\log x)$. So
+Let $\varepsilon > 0$. For $p \le \sqrt x$ we have $\frac xp \ge \sqrt x$. So for large $x$ all these numbers lie in the range where $\pi(y)$ differs from $\frac{y}{\log y}$ by at most $\varepsilon \frac{y}{\log y}$. We need the sum $S(x) = \sum_{p \le \sqrt x} \frac{1}{p \log(x/p)}$. With $u = \frac{\log p}{\log x} \le \frac12$ we have $\log \frac xp = (1 - u) \log x$ and $1 \le \frac{1}{1 - u} \le 1 + 2u$. By @thm:ands-mertens $\sum_{p \le \sqrt x} \frac1p = \log \log \sqrt x + O(1) = \log \log x + O(1)$ and $\sum_{p \le \sqrt x} \frac{\log p}{p} = O(\log x)$. So
 $$ S(x) = \frac{1}{\log x} \Big( \log \log x + O(1) + \frac{2}{\log x}\, O(\log x) \Big) = \frac{\log \log x}{\log x} + O\Big( \frac{1}{\log x} \Big) . $$
 So $\pi_2(x)$ lies between $(1 - \varepsilon)\, x S(x)$ and $(1 + \varepsilon)\, x S(x)$, up to $O\big( \frac{x}{\log^2 x} \big)$. This holds for each $\varepsilon > 0$ and large $x$, and the claim follows.
 :::

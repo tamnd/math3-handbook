@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.49pt" height="179.57pt" viewBox="0 0 338.49 179.57">
-<!-- figure t3-anpt-opening from figs/T3/t3-anpt-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "t3-anpt-opening", "source": "figs/T3/t3-anpt-opening.py", "function": "opening", "labels": [], "sha256": "5d664d0224c6f3adf8f01ff7b0a6b7b58b13c2e6dd4a66a313eedc4fb610003d", "alt": "A staircase that rises by one at each prime, from 0 to 46 at x = 200. A smooth dashed curve, the logarithmic integral, runs a little above the steps and ends at 49. A dotted curve, x over log x, runs below them and ends at 38."}</metadata>
+<!-- figure t3-anpt-opening from figs/T3/t3-anpt-opening.py, function opening; fig:anpt-opening -->
+<metadata id="m3-figure">{"name": "t3-anpt-opening", "source": "figs/T3/t3-anpt-opening.py", "function": "opening", "labels": ["fig:anpt-opening"], "sha256": "4348b18c9743b53acd57c70827fe8eab0d0b6e08625eb181fa71dfa18573e984", "alt": "A staircase that rises by one at each prime, from 0 to 46 at x = 200. A smooth dashed curve, the logarithmic integral, runs a little above the steps and ends at 49. A dotted curve, x over log x, runs below them and ends at 38."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,29 +124,29 @@
 <use xlink:href="#glyph-1-8" x="251.619" y="38.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="276.069" y="76.662"/>
+<use xlink:href="#glyph-1-7" x="245.782" y="86.107"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="280.362" y="76.662"/>
+<use xlink:href="#glyph-1-9" x="250.075" y="86.107"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="285.87" y="76.662"/>
-<use xlink:href="#glyph-2-2" x="287.969" y="76.662"/>
-<use xlink:href="#glyph-2-3" x="291.976" y="76.662"/>
+<use xlink:href="#glyph-2-0" x="255.583" y="86.107"/>
+<use xlink:href="#glyph-2-2" x="257.682" y="86.107"/>
+<use xlink:href="#glyph-2-3" x="261.689" y="86.107"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="297.277" y="76.662"/>
+<use xlink:href="#glyph-1-7" x="266.99" y="86.107"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="190.864" y="91.573"/>
+<use xlink:href="#glyph-1-10" x="280.65" y="53.975"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="195.555" y="91.573"/>
+<use xlink:href="#glyph-1-6" x="285.341" y="53.975"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="198.393" y="91.573"/>
+<use xlink:href="#glyph-1-7" x="288.18" y="53.975"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="202.695" y="91.573"/>
+<use xlink:href="#glyph-1-8" x="292.482" y="53.975"/>
 </g>
 </svg>

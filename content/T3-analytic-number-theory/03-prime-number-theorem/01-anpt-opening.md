@@ -24,7 +24,7 @@ Some books and many programs start the integral at 0. The integrand is not bound
 | $10^5$ | 9 592 | 8 685.9 | 9 628.8 | 906.1 | $-36.8$ |
 | $10^6$ | 78 498 | 72 382.4 | 78 626.5 | 6 115.6 | $-128.5$ |
 
-The simple value $\frac{x}{\log x}$ is wrong by 6116 at $10^6$, and the integral by 129. The reason is easy to see. In $\frac{x}{\log x}$ every $t \le x$ gets the density $\frac{1}{\log x}$ of the right end, but smaller $t$ have a larger density.
+At $10^6$ the value $\frac{x}{\log x}$ is wrong by 6116, and the integral by 129. The reason: in $\frac{x}{\log x}$ every $t \le x$ gets the density $\frac{1}{\log x}$ of the right end, but smaller $t$ have a larger density.
 
 The first error grows from line to line, and it is about 8 percent of $\pi(x)$ at $10^6$. Is it still true that $\pi(x) \sim \frac{x}{\log x}$? Look at the quotients in @fig:anpt-ratio.
 
@@ -38,7 +38,7 @@ The first quotient has its maximum $1.2551$ at $x = 113$ and is still $1.0845$ a
 
 The bounds of Chebyshev give the order of size. By @thm:cheb-bounds there are constants $0 < c < C$ with $c \le \frac{\pi(x) \log x}{x} \le C$ for $x \ge 2$. Chebyshev had constants near 1: for large $x$, $0.92129 < \frac{\psi(x)}{x} < 1.10555$ (@rem:cheb-chebyshev-constants). But bounds of this kind, however good, do not say that there is a limit. The function $A(x) = x + \frac{x}{10} \sin(\log x)$ increases, and $\frac{A(x)}{x}$ lies between $0.9$ and $1.1$. But the quotient swings for ever.
 
-So we must show that $\frac{\psi(x)}{x}$ does not swing. (If it has a limit, the limit is 1. This follows from @prop:anpt-selberg-limits.) A swing of the form $\frac{x}{10} \sin(\log x)$ would come from a term $x^{1 + i}$. In @sec:anpt-line we see that such a term belongs to a zero of $\zeta(s)$ on the line $\sigma = 1$, and there is no such zero.
+So we must show that $\frac{\psi(x)}{x}$ does not swing. A swing of the form $\frac{x}{10} \sin(\log x)$ would come from a term $x^{1 + i}$. In @sec:anpt-line we see that such a term belongs to a zero of $\zeta(s)$ on the line $\sigma = 1$, and there is no such zero.
 
 ::: check chk:anpt-opening
 1. Use the density $\frac{1}{\log t}$ to guess the number of primes between $10^8$ and $10^8 + 1000$.
