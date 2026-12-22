@@ -11,7 +11,7 @@ Some $U_{ij}$ may be empty. For two pieces the condition holds by itself: in eac
 ::: theorem thm:schm-glue (Gluing of schemes)
 Let gluing data $(X_i, U_{ij}, \varphi_{ij})$ for schemes be given.
 
-1. There are a scheme $X$ and morphisms $\psi_i : X_i \to X$ such that $\psi_i$ is an isomorphism from $X_i$ to an open subscheme of $X$, the sets $\psi_i(X_i)$ cover $X$, $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$, and $\psi_i = \psi_j \circ \varphi_{ij}$ on $U_{ij}$. The scheme $X$ with the $\psi_i$ is unique up to a unique isomorphism that respects the $\psi_i$.
+1. There are a scheme $X$ and morphisms $\psi_i : X_i \to X$ with the following properties. Each $\psi_i$ is an isomorphism from $X_i$ to an open subscheme of $X$, and the sets $\psi_i(X_i)$ cover $X$. For all $i, j$ we have $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$, and $\psi_i = \psi_j \circ \varphi_{ij}$ on $U_{ij}$. The scheme $X$ with the $\psi_i$ is unique up to a unique isomorphism that respects the $\psi_i$.
 2. For every scheme $Y$ the map $f \mapsto (f \circ \psi_i)_i$ is a bijection from the morphisms $X \to Y$ to the families of morphisms $f_i : X_i \to Y$ with $f_i = f_j \circ \varphi_{ij}$ on $U_{ij}$ for all $i, j$.
 3. The map $a \mapsto (\psi_i^\flat(a))_i$ is an isomorphism from $\Gamma(X, \mathcal{O}_X)$ to the ring of the families $a_i \in \Gamma(X_i, \mathcal{O}_{X_i})$ with $a_i|_{U_{ij}} = \varphi_{ij}^\flat(a_j|_{U_{ji}})$ for all $i, j$.
 4. Let $A$ be a ring and let each $X_i$ have a morphism $\pi_i$ to $\operatorname{Spec} A$. If $\pi_i = \pi_j \circ \varphi_{ij}$ on $U_{ij}$ for all $i, j$, then there is exactly one morphism $\pi : X \to \operatorname{Spec} A$ with $\pi \circ \psi_i = \pi_i$ for all $i$.
@@ -58,7 +58,7 @@ The *cocycle condition* holds for this reason. The set $U_{ij} \cap U_{il}$ is t
 The projective plane from three affine planes. Left: the points of $\mathbb{P}^2(\mathbb{F}_2)$, with the four points of $U_0$ and the three points outside it. Right: the rings of the pieces, of the overlaps and of the triple overlap, all as subrings of $L$.
 :::
 
-If $A = k$ is a field, then the points of $\mathbb{P}^n_k$ with values in $k$ are the points of G7. If $A = 0$, then all $U_i$ are empty, and $\mathbb{P}^n_0 = \varnothing$. For $n = 0$ there is one piece $\operatorname{Spec} A$. A homomorphism $A \to B$ gives a morphism $\mathbb{P}^n_B \to \mathbb{P}^n_A$, glued from the morphisms $\operatorname{Spec} B_i \to \operatorname{Spec} A_i$.
+If $A = k$ is a field, then the set $\mathbb{P}^n_k(k)$ of the $k$-morphisms $\operatorname{Spec} k \to \mathbb{P}^n_k$ is the projective space of G7. If $A = 0$, then all $U_i$ are empty, and $\mathbb{P}^n_0 = \varnothing$. For $n = 0$ there is one piece $\operatorname{Spec} A$. A homomorphism $A \to B$ gives a morphism $\mathbb{P}^n_B \to \mathbb{P}^n_A$, glued from the morphisms $\operatorname{Spec} B_i \to \operatorname{Spec} A_i$.
 
 ::: proposition prop:schm-projective-functions (Functions on projective space)
 Let $A$ be a ring and $n \ge 0$. Then $\Gamma(\mathbb{P}^n_A, \mathcal{O}) = A$. If $n \ge 1$ and $A \ne 0$, then $\mathbb{P}^n_A$ is not affine.
@@ -70,7 +70,7 @@ By part 3 of @thm:schm-glue a global function is a family of $a_i \in A_i$ with 
 Let $n \ge 1$, let $\mathfrak{m}$ be a maximal ideal of $A$, and suppose that $\mathbb{P}^n_A$ is affine. Then $\mathbb{P}^n_A \to \operatorname{Spec} A$ is an isomorphism (@cor:aff-canonical-map). But $U_0 = \operatorname{Spec} A[t_1, \dots, t_n]$ has the two different points $(\mathfrak{m}, t_1, t_2, \dots, t_n)$ and $(\mathfrak{m}, t_1 - 1, t_2, \dots, t_n)$ over $\mathfrak{m}$.
 :::
 
-G7 proved for a field that a regular function on a projective variety is constant (@cor:mrat-constant). Here we compared monomials, and the ring of coefficients played no part. Chapter 7 constructs $\mathbb{P}^n_A$ in one step from the graded ring $A[x_0, \dots, x_n]$.
+G7 proved over an algebraically closed field that a regular function on an irreducible projective variety is constant (@cor:mrat-constant). Here we compared monomials, and the ring of coefficients played no part. Chapter 7 constructs $\mathbb{P}^n_A$ in one step from the graded ring $A[x_0, \dots, x_n]$.
 
 ::: check chk:schm-gluing
 1. Glue two copies of $\operatorname{Spec} k[t]$ along $U_{12} = U_{21} = \varnothing$. What do you get? Is it affine?

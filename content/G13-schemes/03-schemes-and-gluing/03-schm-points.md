@@ -22,7 +22,7 @@ Let $X$ be a scheme and $x \in X$. Let $U = \operatorname{Spec} A$ be an affine 
 3. Let $h : \operatorname{Spec} K \to X$ be a morphism, let $x$ be its image, and take $U = \operatorname{Spec} A$ as above. Then $h$ is a morphism to $U$, so it is given by a homomorphism $A \to K$. Its kernel is $\mathfrak{p}$. It extends to the fractions with denominators outside $\mathfrak{p}$, and it factors in one way through $A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}} = \kappa(x)$. Conversely, each $\sigma$ gives such a homomorphism.
 :::
 
-A point $y$ with $x \in \overline{\{y\}}$ is called a *generization* of $x$, and $x$ is a *specialization* of $y$. For a closed point of a curve, $\operatorname{Spec}\mathcal{O}_{X,x}$ has two points: $x$ and the generic point of the curve. If this local ring is a discrete valuation ring, then its spectrum is called a *trait*. It is the smallest piece of a curve on which a point can move (@fig:schm-point-maps).
+A point $y$ with $x \in \overline{\{y\}}$ is called a *generization* of $x$, and $x$ is a *specialization* of $y$. For a closed point of an irreducible curve, $\operatorname{Spec}\mathcal{O}_{X,x}$ has two points: $x$ and the generic point of the curve. If this local ring is a discrete valuation ring, then its spectrum is called a *trait*. It is the smallest piece of a curve on which a point can move (@fig:schm-point-maps).
 
 ::: figure fig:schm-point-maps {fig=g13-schm-point-maps width=0.95}
 Three test schemes with maps to a surface $X$. The point $\operatorname{Spec}\kappa(x)$ goes to $x$. The local scheme $\operatorname{Spec}\mathcal{O}_{X,x}$ covers $x$ and the generic points of all curves through $x$, and the generic point of $X$. A trait $\operatorname{Spec} R$ has one closed point $s$ and one generic point $\eta$.
@@ -53,6 +53,8 @@ An equation such as $x^2 + y^2 = 1$ has solutions in every ring. The next defini
 ::: definition def:schm-valued-point (Points with values in a ring)
 Let $X$ be a scheme and $A$ a ring. An **A-valued point** of $X$ is a morphism $\operatorname{Spec} A \to X$. We write $X(A)$ for the set of all of them. More generally, $X(T)$ is the set of the morphisms $T \to X$ for a scheme $T$.
 :::
+
+Let $k$ be a field. A *$k$-scheme* is a scheme $Y$ with a morphism $Y \to \operatorname{Spec} k$, and a *$k$-morphism* is a morphism that respects these morphisms to $\operatorname{Spec} k$. For a $k$-scheme $Y$ we write $Y(k)$ for the $k$-morphisms $\operatorname{Spec} k \to Y$ only.
 
 A homomorphism $A \to B$ gives a map $X(A) \to X(B)$ by composition with $\operatorname{Spec} B \to \operatorname{Spec} A$. A morphism $X \to Y$ gives a map $X(A) \to Y(A)$.
 

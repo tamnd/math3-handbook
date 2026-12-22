@@ -4,9 +4,9 @@ title: Varieties are schemes
 
 ## Schemes over a field
 
-In this section $k$ is an algebraically closed field, as in G7. A *$k$-scheme* is a scheme $Y$ with a homomorphism $k \to \Gamma(Y, \mathcal{O}_Y)$, or equivalently with a morphism $Y \to \operatorname{Spec} k$. All rings $\mathcal{O}_Y(U)$ are then $k$-algebras. A *$k$-morphism* is a morphism for which the pullback of functions is $k$-linear. We say that $Y$ is *of finite type over* $k$ if it is a finite union of affine open sets whose rings are finitely generated $k$-algebras. Then every affine open set has such a ring, by @lem:schm-communication and part 3 of @lem:schm-examples. Chapter 4 treats bases other than $k$, and Chapter 6 treats finite type in general.
+In this section $k$ is an algebraically closed field, as in G7. The structure of a $k$-scheme $Y \to \operatorname{Spec} k$ is the same as a homomorphism $k \to \Gamma(Y, \mathcal{O}_Y)$ (@thm:aff-adjunction). All rings $\mathcal{O}_Y(U)$ are then $k$-algebras. A morphism is a $k$-morphism exactly when the pullback of functions is $k$-linear. We say that $Y$ is *of finite type over* $k$ if it is a finite union of affine open sets whose rings are finitely generated $k$-algebras. Then every affine open set has such a ring, by @lem:schm-communication and part 3 of @lem:schm-examples. Chapter 4 treats bases other than $k$, and Chapter 6 treats finite type in general.
 
-A prevariety of G7 is a space with functions that is a union of finitely many affine open subsets (@def:vspc-prevariety). It may be reducible, and it need not be separated: the line with two origins is one. An affine variety of G7 is its set of points in $k^n$, and it may be reducible too. Its scheme has more points, one for each irreducible closed subset (@fig:schm-variety).
+A prevariety of G7 is a space with functions that is a union of finitely many affine open subsets (@def:vspc-prevariety). It may be reducible, and it need not be separated: the line with two origins is one. An affine variety of G7 is its set of points in $k^n$, and it may be reducible too. Its scheme has one point for each irreducible closed subset (@fig:schm-variety).
 
 ::: figure fig:schm-variety {fig=g13-schm-variety width=0.95}
 The curve $y^2 = x^3 + x^2$ of G7 and its scheme. Left: the points with coordinates in $k$. Right: the scheme has the same points as closed points, and one more point $\eta$, whose closure is the whole curve.
@@ -35,7 +35,7 @@ Let $k$ be an algebraically closed field.
 
 1. For every reduced $k$-scheme $Y$ of finite type over $k$, the space $Y_0$ with the functions $f_0$ is a prevariety, and $\mathcal{O}_Y(U) \to \mathcal{O}_{Y_0}(U_0)$ is an isomorphism for each open set $U$. If $Y = \operatorname{Spec} A$, then $Y_0$ is the affine variety with the ring $A$.
 2. The functor $Y \mapsto Y_0$ is an [[equivalence-of-categories|equivalence]] from the category of the reduced $k$-schemes of finite type over $k$, with the $k$-morphisms, to the category of the prevarieties over $k$.
-3. $Y$ is integral exactly when $Y_0$ is irreducible.
+3. For $Y$ as in part 1, $Y$ is integral exactly when $Y_0$ is irreducible.
 :::
 
 ::: proof
@@ -59,7 +59,7 @@ Let $U = \operatorname{Spec} A$ be affine and open in $Y$. Then $A$ is a reduced
 So we lose nothing when we replace a prevariety by its scheme. The scheme has room for two things that G7 excludes: nilpotent functions, and fields that are not algebraically closed. Intersections show the first one. In G7 the parabola $y = x^2$ and the line $y = 0$ meet in one point. As schemes they meet in $\operatorname{Spec} k[x]/(x^2)$, which remembers that they are tangent. Chapter 4 constructs such intersections as fibre products.
 
 ::: pitfall pit:schm-k-structure (The field must act)
-The theorem speaks about $k$-morphisms. Complex conjugation gives an isomorphism of schemes $\operatorname{Spec}\mathbb{C} \to \operatorname{Spec}\mathbb{C}$ that is not a $\mathbb{C}$-morphism, and it is no morphism of varieties (@rem:lrs-linear). Two varieties can have isomorphic schemes and still not be isomorphic over $k$.
+The theorem speaks about $k$-morphisms. Complex conjugation gives an isomorphism of schemes $\operatorname{Spec}\mathbb{C} \to \operatorname{Spec}\mathbb{C}$ that is not a $\mathbb{C}$-morphism, and it is no morphism of varieties (@rem:lrs-linear). Two varieties can have isomorphic schemes and still not be isomorphic over $k$; we do not prove this.
 :::
 
 ::: check chk:schm-varieties

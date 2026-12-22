@@ -95,7 +95,7 @@ For $B = \mathbb{Z}[x]/(6x)$ a prime contains $2$, $3$ or $x$. The quotients are
 ::: solution exr:schm-sections-meet
 1. The vectors are $(1, 1)$ and $(1, 7)$ with the determinant $6$. They meet over $2$ and over $3$, at the point $1$ in both fibres.
 2. By @ex:schm-integer-points a section is $(a : b)$ with coprime integers. Over $2$ it passes one of the three points of $\mathbb{P}^1$ over $\mathbb{F}_2$. These are $0$, $1$ and $\infty$. So it meets one of the three sections over $2$, or it is equal to it.
-3. Let $t = b/a$ with coprime integers. The determinants of $(a, b)$ with $(1, 0)$, $(1, 1)$ and $(0, 1)$ are $-b$, $a - b$ and $a$. If one of them is $0$, then $t$ is one of the three sections. So $a$, $b$ and $a - b$ must be powers of $2$ up to sign. If $a$ and $b$ are both odd, they are $\pm 1$ with $a \ne b$, so $t = -1$. If $a$ is odd and $b$ is even, then $a$ and $a - b$ are odd, so both are $\pm 1$, and $b \ne 0$ gives $a - b = -a$ and $t = 2$. If $b$ is odd and $a$ is even, then in the same way $t = 1/2$. The three numbers $-1$, $2$ and $1/2$ have the property.
+3. Let $t = b/a$ with coprime integers. The determinants of $(a, b)$ with $(1, 0)$, $(1, 1)$ and $(0, 1)$ are $-b$, $a - b$ and $a$. If one of them is $0$, then $t$ is one of the three sections, and it meets itself over every prime. So $a$, $b$ and $a - b$ must be powers of $2$ up to sign. If $a$ and $b$ are both odd, they are $\pm 1$ with $a \ne b$, so $t = -1$. If $a$ is odd and $b$ is even, then $a$ and $a - b$ are odd, so both are $\pm 1$, and $b \ne 0$ gives $a - b = -a$ and $t = 2$. If $b$ is odd and $a$ is even, then in the same way $t = 1/2$. The three numbers $-1$, $2$ and $1/2$ have the property.
 :::
 
 ::: solution exr:schm-open-noetherian

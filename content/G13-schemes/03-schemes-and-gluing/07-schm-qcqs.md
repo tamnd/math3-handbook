@@ -46,7 +46,7 @@ Let $X = U_1 \cup \dots \cup U_r$ with affine open sets $U_i$. The set $U_i \cap
 In @eq:schm-qcqs the injectivity is part 1: if $a|_{X_f}f^{-n} = 0$, then $f^ra = 0$ for some $r$, and $a/f^n = 0$. The surjectivity is part 2.
 :::
 
-Both finiteness conditions are needed. In @exr:schm-no-qc you find counterexamples on infinite disjoint unions.
+Quasi-compactness cannot be dropped (@exr:schm-no-qc).
 
 ## When is a scheme affine?
 

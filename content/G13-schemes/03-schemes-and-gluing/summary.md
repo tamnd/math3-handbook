@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $X(A)$ | the morphisms $\operatorname{Spec} A \to X$ | @sec:schm-points |
+| $X(A)$ | the morphisms $\operatorname{Spec} A \to X$; for a $k$-scheme $Y$, $Y(k)$ has only the $k$-morphisms | @sec:schm-points |
 | $\mathbb{A}^n_A$ | $\operatorname{Spec} A[x_1, \dots, x_n]$ | @sec:schm-points |
 | $\mathbb{P}^n_A$, $U_i$ | projective space over $A$ and its pieces | @sec:schm-gluing |
 | $[a]$ | the morphism of a unimodular vector $a$ | @sec:schm-projective-points |

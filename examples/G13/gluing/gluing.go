@@ -20,22 +20,35 @@ func Points(n, m int) [][]int {
 		total *= m
 	}
 	// region points
+	units := unitsOf(m)
 	seen := make([]bool, total)
 	var points [][]int
 	for code := range total {
+		if seen[code] {
+			continue
+		}
 		v, g := digits(code, n+1, m)
-		if g != 1 || seen[code] {
+		if g != 1 {
 			continue
 		}
 		points = append(points, v)
-		for u := range m {
-			if GCD(u, m) == 1 {
-				seen[multiple(u, v, m)] = true
-			}
+		for _, u := range units {
+			seen[multiple(u, v, m)] = true
 		}
 	}
 	return points
 	// endregion
+}
+
+// unitsOf lists the units of Z/m.
+func unitsOf(m int) []int {
+	var units []int
+	for u := range m {
+		if GCD(u, m) == 1 {
+			units = append(units, u)
+		}
+	}
+	return units
 }
 
 // digits writes code in base m with the given number of digits. The second

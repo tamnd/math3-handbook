@@ -10,25 +10,27 @@ By @thm:schm-local-points and the Chinese remainder theorem, the points of $\mat
 *Input:* $n \ge 0$ and $m \ge 1$. *Output:* one vector for each point of $\mathbb{P}^n_{\mathbb{Z}}(\mathbb{Z}/m)$.
 
 1. Visit all vectors $v \in (\mathbb{Z}/m)^{n+1}$ in lexicographic order.
-2. If $\gcd(v_0, \dots, v_n, m) \ne 1$ or $v$ is marked, go to the next vector.
+2. If $v$ is marked or $\gcd(v_0, \dots, v_n, m) \ne 1$, go to the next vector.
 3. If not, write $v$ to the output, and mark $uv$ for all units $u$ of $\mathbb{Z}/m$.
 :::
 
-Each class of vectors is written once, at its first vector. A unit $u$ with $uv = v$ is $1$, since $v$ is unimodular. So the marks need one step for each unimodular vector, and the running time is $O(m^{n+1})$ visits, apart from the greatest common divisors. In the program the number `code` is the vector $v$ read in base $m$.
+Each class of vectors is written once, at its first vector. A unit $u$ with $uv = v$ is $1$, since $v$ is unimodular. So the marks need one step for each unimodular vector, and the running time is $O(m^{n+1})$ visits, apart from the greatest common divisors. In the program the number `code` is the vector $v$ read in base $m$, and `unitsOf` lists the units.
 
 ```go file=examples/G13/gluing/gluing.go region=points
+units := unitsOf(m)
 seen := make([]bool, total)
 var points [][]int
 for code := range total {
+    if seen[code] {
+        continue
+    }
     v, g := digits(code, n+1, m)
-    if g != 1 || seen[code] {
+    if g != 1 {
         continue
     }
     points = append(points, v)
-    for u := range m {
-        if GCD(u, m) == 1 {
-            seen[multiple(u, v, m)] = true
-        }
+    for _, u := range units {
+        seen[multiple(u, v, m)] = true
     }
 }
 return points

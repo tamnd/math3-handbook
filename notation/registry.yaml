@@ -11085,7 +11085,7 @@ symbols:
     volume: G7
     local:
       - scope: G13
-        meaning: the set of the points of a scheme X with values in a ring A, the morphisms from Spec A to X, as X(A)
+        meaning: the set of the points of a scheme X with values in a ring A, the morphisms from Spec A to X, as X(A); for a scheme Y over a field k, Y(k) is the set of the k-morphisms only
       - scope: G6/10-fuchsian-groups
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
