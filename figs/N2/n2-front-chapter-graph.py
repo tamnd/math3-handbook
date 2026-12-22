@@ -6,8 +6,7 @@ of the second part uses a chapter of the first. The program checks the arrows ag
 prerequisites below: it draws an arrow for every use between two parts above Part I, checks that every part uses
 Part I, and checks that the arrows form no cycle.
 
-The list comes from the Prerequisites sections of the chapter indexes, with one exception. The index of Chapter 16
-has no Prerequisites section, so its list holds the chapters of this book that the files of Chapter 16 refer to.
+The list comes from the Prerequisites sections of the chapter indexes.
 Part III uses Part II because Chapter 11 uses the Jacobian matrix of Chapter 4 and the chain rule of Chapter 5, and its
 proof of the change of variables theorem uses the inverse function theorem of Chapter 8. Part III uses Part I because Chapter 10 uses the compact sets of Chapter 2.
 """
@@ -28,7 +27,7 @@ PARTS = {
 }
 PART_OF = {n: p for p, (_, chs) in PARTS.items() for n in (int(c.split()[0]) for c in chs)}
 assert sorted(PART_OF) == list(range(1, 17))
-# The chapters that each chapter uses (the "Prerequisites" of its index; for Chapter 16, the references of its files).
+# The chapters that each chapter uses (the "Prerequisites" of its index).
 USES = {2: [1], 3: [1, 2], 4: [1, 2], 5: [1, 2, 4], 6: [4, 5], 7: [2, 4, 6], 8: [1, 2, 4, 5], 9: [2, 4, 5, 7, 8],
         10: [2], 11: [4, 5, 8, 10], 12: [2, 3, 4, 5, 6], 13: [4, 10, 12], 14: [3, 4, 5, 10, 11, 12],
         15: [4, 5, 6, 10, 12, 13, 14], 16: [4, 5, 6, 10, 11, 12, 13, 14, 15]}

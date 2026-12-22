@@ -1,7 +1,7 @@
 ---
 title: Phân phối có điều kiện và kỳ vọng có điều kiện
 source: content/P1-probability/08-conditional-expectation/index.md
-source_hash: "84521588"
+source_hash: "c257e83c"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,4 +34,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 2, bạn cần xác suất có điều kiện, công thức xác suất toàn phần và công thức Bayes (@def:conditional-probability, @thm:total-probability, @thm:bayes). Từ Chương 3 và 4, bạn cần hàm khối xác suất, mật độ, kỳ vọng, luật của nhà thống kê vô thức và phương sai (@def:pmf, @def:density, @def:expectation-discrete, @def:expectation-density, @thm:lotus, @def:variance). Từ Chương 7, bạn cần hàm khối xác suất đồng thời và mật độ đồng thời, phân phối biên, tính độc lập của các biến ngẫu nhiên, hiệp phương sai và phân phối chuẩn hai chiều (@def:joint-density, @def:marginal, @def:independent-random-variables, @def:covariance, @def:bivariate-normal). Mục 5 dùng tích trong và phép chiếu trực giao từ A1, Chương 10 (@def:inner-product-space, @def:orthogonal-projection, @thm:best-approximation), nhưng nó giải thích những gì nó cần.
+Từ Chương 2, bạn cần xác suất có điều kiện, công thức xác suất toàn phần và công thức Bayes (@def:conditional-probability, @thm:total-probability, @thm:bayes). Từ Chương 3 và 4, bạn cần hàm khối xác suất, mật độ, kỳ vọng, luật của nhà thống kê vô thức và phương sai (@def:pmf, @def:density, @def:expectation-discrete, @def:expectation-density, @thm:lotus, @def:variance). Các ví dụ dùng phân phối Poisson của Chương 5 và các phân phối mũ và chuẩn của Chương 6 (@def:poisson, @def:exponential-law, @def:normal-law). Từ Chương 7, bạn cần hàm khối xác suất đồng thời và mật độ đồng thời, phân phối biên, tính độc lập của các biến ngẫu nhiên, hiệp phương sai và phân phối chuẩn hai chiều (@def:joint-density, @def:marginal, @def:independent-random-variables, @def:covariance, @def:bivariate-normal). Mục 5 dùng tích trong và phép chiếu trực giao từ A1, Chương 10 (@def:inner-product-space, @def:orthogonal-projection, @thm:best-approximation), nhưng nó giải thích những gì nó cần.

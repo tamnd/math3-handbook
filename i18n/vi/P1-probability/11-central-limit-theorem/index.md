@@ -1,7 +1,7 @@
 ---
 title: Định lý giới hạn trung tâm
 source: content/P1-probability/11-central-limit-theorem/index.md
-source_hash: "22b2191b"
+source_hash: "b8a787d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,4 +31,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 10, bạn cần hội tụ theo phân phối (@def:convergence-in-distribution), luật yếu (@thm:weak-law) và tích phân Monte Carlo (@alg:monte-carlo). Từ Chương 6, bạn cần phân phối chuẩn và hàm phân phối $\Phi$ của nó (@def:normal-law, @def:standard-normal-cdf). Từ Chương 7, bạn cần tính độc lập của các biến ngẫu nhiên (@def:independent-random-variables) và quy tắc phương sai của các biến độc lập cộng lại được (@thm:variance-of-sum). Từ Chương 9, bạn cần hàm sinh mômen, các đạo hàm của nó tại 0 và quy tắc cho tổng (@def:mgf, @thm:mgf-moments, @thm:mgf-sum-independent), và hàm sinh mômen của phân phối chuẩn (@prop:mgf-normal). Từ giáo trình giải tích, bạn cần công thức Stirling (@thm:stirling), định lý Taylor (@thm:taylor-peano) và giới hạn $(1 + \frac{x}{n})^n \to e^x$ (@prop:elem-exp-limit).
+Từ Chương 4, bạn cần công thức phương sai và các bất đẳng thức Chebyshev và Jensen (@prop:variance-formula, @thm:chebyshev-inequality, @thm:jensen). Từ Chương 5, bạn cần các phân phối nhị thức, hình học và Poisson và định lý giới hạn Poisson (@def:binomial, @def:geometric, @def:poisson, @thm:poisson-limit). Từ Chương 10, bạn cần hội tụ theo phân phối (@def:convergence-in-distribution), luật yếu (@thm:weak-law) và tích phân Monte Carlo (@alg:monte-carlo). Từ Chương 6, bạn cần phân phối chuẩn và hàm phân phối $\Phi$ của nó (@def:normal-law, @def:standard-normal-cdf). Từ Chương 7, bạn cần tính độc lập của các biến ngẫu nhiên (@def:independent-random-variables) và quy tắc phương sai của các biến độc lập cộng lại được (@thm:variance-of-sum). Từ Chương 9, bạn cần hàm sinh mômen, các đạo hàm của nó tại 0 và quy tắc cho tổng (@def:mgf, @thm:mgf-moments, @thm:mgf-sum-independent), và hàm sinh mômen của phân phối chuẩn (@prop:mgf-normal). Từ giáo trình giải tích, bạn cần công thức Stirling (@thm:stirling), định lý Taylor (@thm:taylor-peano) và giới hạn $(1 + \frac{x}{n})^n \to e^x$ (@prop:elem-exp-limit).
