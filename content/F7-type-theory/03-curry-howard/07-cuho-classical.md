@@ -14,6 +14,9 @@ $$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedg
 For a set $\Gamma$ of formulas, $\Gamma^{\mathrm{N}}$ is the set of the translations of its formulas.
 :::
 
+::: lean def:cuho-negative
+:::
+
 The translation keeps $\wedge$ and $\to$ and has no $\vee$ in its result. A disjunction becomes the statement that the two sides cannot both be refuted, which is the classical meaning of $\vee$ with no claim about which side holds. Since $\neg A$ is $A \to \bot$, $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Gödel and Gentzen found the translation independently in 1933 [@sorensen2006]. The package computes it:
 
 ```go file=examples/F7/cuho/kripke.go region=cuho-negative
@@ -50,6 +53,9 @@ By induction on $A$. We use three facts with short terms: $\vdash_{\mathrm{i}} \
 For a variable, $p^{\mathrm{N}} = \neg\neg p$ is a negation, and every negation $\neg C$ is stable by the first fact, with $\neg\neg\neg\neg p \to \neg\neg p$ as the case $C = \neg p$. The translation of a disjunction is a negation too, so it is stable. For $\bot$, the term $\lambda k{:}\neg\neg\bot.k(\lambda x{:}\bot.x)$ has the type $\neg\neg\bot \to \bot$. For $A \wedge B$, from $\neg\neg(A^{\mathrm{N}} \wedge B^{\mathrm{N}})$ the second fact gives $\neg\neg A^{\mathrm{N}}$ and $\neg\neg B^{\mathrm{N}}$, and the induction hypothesis gives $A^{\mathrm{N}}$ and $B^{\mathrm{N}}$. For $A \to B$, from $\neg\neg(A^{\mathrm{N}} \to B^{\mathrm{N}})$ and $A^{\mathrm{N}}$ the third fact gives $\neg\neg B^{\mathrm{N}}$, and the induction hypothesis gives $B^{\mathrm{N}}$; then ${\to}\mathrm{I}$ gives the implication.
 :::
 
+::: lean lem:cuho-stable
+:::
+
 ::: proposition prop:cuho-double-negation (Double negation translation)
 $\Gamma \vdash A$ in classical logic if and only if $\Gamma^{\mathrm{N}} \vdash_{\mathrm{i}} A^{\mathrm{N}}$.
 :::
@@ -64,6 +70,9 @@ ${\vee}\mathrm{I}$: from $A^{\mathrm{N}}$, the term $\lambda k.\operatorname{fst
 ${\vee}\mathrm{E}$: we have $\neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}})$, and $C^{\mathrm{N}}$ from $\Gamma^{\mathrm{N}}$ with $A^{\mathrm{N}}$ and with $B^{\mathrm{N}}$. By @lem:cuho-stable it is enough to derive $\neg\neg C^{\mathrm{N}}$. Assume $\neg C^{\mathrm{N}}$. Then $\neg A^{\mathrm{N}}$, since from $A^{\mathrm{N}}$ we get $C^{\mathrm{N}}$ and so $\bot$; in the same way $\neg B^{\mathrm{N}}$; and the pair of the two contradicts the first premise. So ${\to}\mathrm{I}$ gives $\neg\neg C^{\mathrm{N}}$.
 
 RAA: we have $\bot$ from $\Gamma$ with $\neg A$, so by the induction hypothesis $\bot$ from $\Gamma^{\mathrm{N}}$ with $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Then ${\to}\mathrm{I}$ gives $\neg\neg A^{\mathrm{N}}$, and @lem:cuho-stable gives $A^{\mathrm{N}}$.
+:::
+
+::: lean prop:cuho-double-negation
 :::
 
 The proposition embeds classical logic into intuitionistic logic: a classical theorem $A$ becomes the intuitionistic theorem $A^{\mathrm{N}}$, and nothing is lost. One consequence: if classical logic proved $\bot$, then intuitionistic logic would prove $\bot^{\mathrm{N}} = \bot$, which @prop:cuho-consistency rules out. So the normalization theorem proves classical logic consistent too.

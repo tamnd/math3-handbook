@@ -68,6 +68,9 @@ Run the strategy of @alg:stlc-normalize with the command `stlc -weak` on the ter
 In Lean, define `Num (α : Type) := (α → α) → α → α`, the numerals `two` and `four` with an implicit type, and a function `num : Nat → Num α` that gives the numeral of each natural number. Prove `two (α := Nat → Nat) two = (four : Num Nat)` by `rfl`. Define `pow (m : Num (α → α)) (n : Num α) : Num α := m n`, and check two values of it with `rfl`. Then try `two (α := Nat) two`, and explain the error with @sec:stlc-weak.
 :::
 
+::: lean exr:stlc-lean-numerals
+:::
+
 ::: exercise exr:stlc-strengthening {level=3}
 Prove part 3 of @prop:stlc-weakening: if $\Gamma \vdash M : A$ and $\Gamma'$ is the part of $\Gamma$ with the variables in $\operatorname{FV}(M)$, then $\Gamma' \vdash M : A$.
 :::

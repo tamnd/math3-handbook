@@ -14,6 +14,9 @@ with distinct nodes $x_j \in [a, b]$ and real weights $w_j$. Its error is $E(f) 
 A rule $Q_n$ is exact for $f$ if $Q_n(f) = I(f)$. The **degree of exactness** of $Q_n$ is the largest $d$ such that $Q_n$ is exact for every polynomial of degree at most $d$.
 :::
 
+::: lean def:qdr-degree-exactness
+:::
+
 By linearity, the degree is at least $d$ if and only if $Q_n$ is exact for $1, x, \dots, x^{d}$. The trapezoidal rule $\frac{b - a}{2}(f(a) + f(b))$ is exact for $1$ and $x$ but not for $x^{2}$, so its degree is 1. Simpson's rule has the degree 3, as N1 showed (@eq:num-simpson-panel). A non-example: the rule $f(0) + f(1)$ on $[0, 1]$ gives $2$ for $f = 1$, so it has no degree of exactness.
 
 Given the nodes, the weights that make the degree as large as possible come from interpolation. Let $\ell_j$ be the Lagrange basis polynomials of the nodes, with $\ell_j(x_i) = \delta_{ij}$, and let $p = \sum_j f(x_j) \ell_j$ be the interpolant of degree at most $n - 1$. Then
@@ -28,6 +31,9 @@ A rule with $n$ distinct nodes has degree of exactness at least $n - 1$ if and o
 If the degree is at least $n - 1$, apply the rule to $\ell_j$, which has degree $n - 1$: $\int_a^b \ell_j = Q_n(\ell_j) = \sum_i w_i \ell_j(x_i) = w_j$. Conversely, let $w_j = \int \ell_j$ and let $q$ have degree at most $n - 1$. Then $q = \sum_j q(x_j) \ell_j$, since both sides interpolate $q$ at the $n$ nodes, so $Q_n(q) = \sum_j q(x_j) \int \ell_j = \int q$.
 :::
 
+::: lean prop:qdr-interpolatory
+:::
+
 The error of an interpolatory rule follows from the error of interpolation, @thm:itp-error: if $f \in C^{n}[a, b]$ and $\lvert f^{(n)} \rvert \le M_n$, then
 $$ \lvert E(f) \rvert = \Bigl\lvert \int_a^b (f - p) \Bigr\rvert \le \frac{M_n}{n!} \int_a^b \lvert \ell(x) \rvert \, dx , $$ {#eq:qdr-interpolatory-error}
 with the node polynomial $\ell(x) = \prod_j (x - x_j)$ of @def:itp-node-polynomial. @sec:qdr-peano gives sharper constants.
@@ -36,6 +42,9 @@ with the node polynomial $\ell(x) = \prod_j (x - x_j)$ of @def:itp-node-polynomi
 
 ::: definition def:qdr-newton-cotes (Newton-Cotes formulas)
 Let $n \ge 1$ and $h = (b - a)/n$. The closed **Newton-Cotes formula** with $n + 1$ nodes is the interpolatory rule with the equally spaced nodes $a + jh$, $j = 0, \dots, n$. The open Newton-Cotes formula with $n - 1$ nodes is the interpolatory rule with the inner nodes $a + jh$, $j = 1, \dots, n - 1$.
+:::
+
+::: lean def:qdr-newton-cotes
 :::
 
 The substitution $x = a + th$ shows that the closed weights are $h \alpha_j$ with numbers $\alpha_j$ that depend only on $n$. They solve the moment equations $\sum_{j = 0}^{n} \alpha_j \, j^{k} = n^{k + 1}/(k + 1)$ for $k = 0, \dots, n$. The Go function sets up these equations in exact rational arithmetic with `math/big` and solves them by elimination, so the weights come out as fractions:

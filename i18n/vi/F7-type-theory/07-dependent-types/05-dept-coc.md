@@ -1,7 +1,7 @@
 ---
 title: "Phép tính các cấu trúc"
 source: content/F7-type-theory/07-dependent-types/05-dept-coc.md
-source_hash: "ab576e57"
+source_hash: "da182540"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:dept-coc (Phép tính các cấu trúc)
 **Phép tính các cấu trúc** $\lambda C$ là hệ kiểu thuần với các loại $*$ và $\square$, tiên đề $* : \square$, và bốn quy tắc $(*, *)$, $(\square, *)$, $(*, \square)$ và $(\square, \square)$.
+:::
+
+::: lean def:dept-coc
 :::
 
 Trong $\lambda C$ loại $*$ đóng vai trò của `Prop`, và các kiểu dữ liệu như $\mathrm{Nat}$ cũng nằm trong $*$. Quy tắc $(\square, *)$ làm cho $*$ phi vị từ (@sec:sysf-impredicative): $\Pi P{:}*.\,P \to P$ lượng hóa trên mọi mệnh đề, kể cả chính nó, và lại là một mệnh đề. `Prop` của Lean phi vị từ nhờ quy tắc $(s, \mathrm{Prop}, \mathrm{Prop})$ của @fig:dept-pts, còn các vũ trụ `Type u` của nó là vị từ. Các loại `LeanSorts` của `examples/F7/dept` cho thấy sự khác biệt:

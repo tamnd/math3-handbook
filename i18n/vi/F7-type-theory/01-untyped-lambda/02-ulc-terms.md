@@ -1,7 +1,7 @@
 ---
 title: Các λ-hạng thức thuần
 source: content/F7-type-theory/01-untyped-lambda/02-ulc-terms.md
-source_hash: "77d6cf46"
+source_hash: "8a0a0f0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cố định một tập vô hạn các biến $x, y, z, x', y', \dots$. Các **
 3. nếu $x$ là một biến và $M$ là một λ-hạng thức thuần, thì phép trừu tượng hóa $(\lambda x.M)$ là một λ-hạng thức thuần.
 
 Không có λ-hạng thức thuần nào khác. Trong chương này “hạng thức” nghĩa là λ-hạng thức thuần.
+:::
+
+::: lean def:ulc-term
 :::
 
 Các dấu ngoặc được bỏ đi theo ba quy ước. Các dấu ngoặc ngoài cùng được bỏ. Phép áp dụng kết hợp về bên trái, nên $M N P$ là $((M N) P)$. Thân của một $\lambda$ kéo dài sang phải xa nhất có thể, nên $\lambda x.M N$ là $\lambda x.(M N)$ chứ không phải $(\lambda x.M) N$. Ta cũng viết $\lambda x y.M$ thay cho $\lambda x.\lambda y.M$. Ví dụ, $\lambda x.x(\lambda y.yx)z$ là $(\lambda x.((x (\lambda y.(y x))) z))$.
@@ -38,6 +41,9 @@ $$ \operatorname{FV}(x) = \{ x \}, \qquad \operatorname{FV}(M N) = \operatorname
 Một hạng thức $M$ là đóng khi $\operatorname{FV}(M) = \varnothing$.
 :::
 
+::: lean def:ulc-free-variables
+:::
+
 Với hạng thức của @fig:ulc-tree, $\operatorname{FV}(\lambda y.yx) = \{ x \}$ và $\operatorname{FV}(\lambda x.x(\lambda y.yx)z) = \{ z \}$. Một biến có thể vừa xuất hiện tự do vừa xuất hiện ràng buộc trong cùng một hạng thức: trong $x(\lambda x.x)$, biến $x$ thứ nhất là tự do và biến thứ hai là ràng buộc.
 
 ## Đổi tên biến ràng buộc
@@ -52,6 +58,9 @@ Quan hệ $M =_\alpha N$ được định nghĩa bằng đệ quy theo kích th�
 3. $\lambda x.M =_\alpha \lambda y.N$ khi $M\{z/x\} =_\alpha N\{z/y\}$ với một biến $z$ không xuất hiện trong $M$ lẫn trong $N$.
 
 Hai hạng thức với $M =_\alpha N$ là tương đương α.
+:::
+
+::: lean def:ulc-alpha
 :::
 
 Điều kiện 3 so sánh các thân sau khi cả hai biến ràng buộc được đổi tên thành cùng một biến mới $z$; các thân đã đổi tên nhỏ hơn các phép trừu tượng hóa, nên phép đệ quy kết thúc. Vậy $\lambda x.x =_\alpha \lambda y.y$, và $\lambda x.\lambda y.x y =_\alpha \lambda y.\lambda x.y x$: đổi tên thành $z$ rồi thành $w$, và cả hai vế trở thành $z w$. Nhưng $\lambda x.x y \neq_\alpha \lambda y.y y$, vì các thân đã đổi tên $z y$ và $z z$ khác nhau. Trong điều kiện 3, cách chọn $z$ không quan trọng: nếu các thân khớp nhau với một biến mới, thì chúng khớp nhau với mọi biến không xuất hiện trong cả hai hạng thức, bằng quy nạp theo kích thước.

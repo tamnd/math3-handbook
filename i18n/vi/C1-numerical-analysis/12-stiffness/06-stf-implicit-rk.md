@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp Runge-Kutta ẩn"
 source: content/C1-numerical-analysis/12-stiffness/06-stf-implicit-rk.md
-source_hash: "adcfab0c"
+source_hash: "93af6d2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Rào cản thứ hai đúng với các phương pháp đa bước tuyến tính.
 Cho $c_1, \dots, c_s$ là các số phân biệt trong $[0, 1]$. **Phương pháp collocation** với các nút này lấy đa thức $u$ bậc không quá $s$ với
 $$ u(t_0) = y_0 , \qquad u'(t_0 + c_i h) = f\big( t_0 + c_i h, \, u(t_0 + c_i h) \big) \quad (i = 1, \dots, s) , $$ {#eq:stf-collocation}
 và đặt $y_1 = u(t_0 + h)$.
+:::
+
+::: lean def:stf-collocation
 :::
 
 Đa thức thỏa phương trình vi phân tại $s$ nút của bước. Một phương pháp collocation là một phương pháp Runge-Kutta. Cho $\ell_1, \dots, \ell_s$ là cơ sở Lagrange của các nút, bậc $s - 1$. Vì $u'$ có bậc không quá $s - 1$, nó là đa thức nội suy của chính nó: $u'(t_0 + \tau h) = \sum_j k_j \ell_j(\tau)$ với $k_j = u'(t_0 + c_j h)$. Lấy tích phân từ 0 đến $c_i$ và từ 0 đến 1:

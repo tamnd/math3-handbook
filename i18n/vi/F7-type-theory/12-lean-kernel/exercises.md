@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/12-lean-kernel/exercises.md
-source_hash: "31d60d22"
+source_hash: "5d6f7dcc"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Hãy viết một tệp Lean có ba định lý: một định lý chứng minh 
 
 ::: exercise exr:lkern-diaconescu-lean {level=2 lean=true}
 Hãy viết chứng minh của @thm:lkern-diaconescu trong Lean bằng `Classical.choose` và `Classical.choose_spec`, không dùng `Classical.em`, và kiểm tra bằng `#print axioms` rằng nó phụ thuộc vào `propext`, `Classical.choice` và `Quot.sound`.
+:::
+
+::: lean exr:lkern-diaconescu-lean
 :::
 
 ::: exercise exr:lkern-diaconescu-bool {level=3}

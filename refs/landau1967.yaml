@@ -1,0 +1,11 @@
+key: landau1967
+type: article
+authors: [H. J. Landau]
+title: Necessary density conditions for sampling and interpolation of certain entire functions
+journal: Acta Mathematica
+volume: 117
+year: 1967
+pages: 37-52
+doi: 10.1007/BF02395039
+open: true
+note: Lower bounds for the density of points whose samples determine, with stability, every function with a spectrum in a given set.
