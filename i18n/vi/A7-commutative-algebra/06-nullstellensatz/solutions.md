@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:nlst-zariski
 1. Đặt $y = x$, ta được $\mathbb{Q}[x]/(x^2 + 1) \cong \mathbb{Q}(i)$, có bậc $2$ trên $\mathbb{Q}$.
-2. Nghịch đảo $x$ trong $k[x]_{(x)}$ cho trường $k(x)$. Nếu $k[x]_{(x)}$ là một đại số affine thì $k(x) = k[x]_{(x)}[1/x]$ cũng vậy. Theo bổ đề Zariski, nó sẽ là một mở rộng hữu hạn của $k$, nhưng $x$ không đại số trên $k$.
+2. Nghịch đảo $x$ trong $k[x]_{(x)}$ cho trường $k(x)$. Nếu $k[x]_{(x)}$ là một đại số afin thì $k(x) = k[x]_{(x)}[1/x]$ cũng vậy. Theo bổ đề Zariski, nó sẽ là một mở rộng hữu hạn của $k$, nhưng $x$ không đại số trên $k$.
 3. Nó được dùng để chứng tỏ $P[1/f]$ là một trường. Với một mở rộng nguyên của các miền nguyên, @prop:intx-field chuyển trường $K$ ở trên thành một trường ở dưới.
 :::
 
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:nlst-dimension
 1. Đa thức $xz - y^2$ bất khả quy, nên theo @cor:nlst-polynomial-dimension số chiều là $2$. Các lớp của $(xz - y^2) \subsetneq (x, y) \subsetneq (x, y, z)$ tạo thành một xích có độ dài $2$, và xích này là tối đại.
-2. Đó là một điểm. Một miền nguyên có số chiều $0$ là một trường, và một đại số affine trên $\mathbb{C}$ mà là một trường thì bằng $\mathbb{C}$. Vậy $I(X)$ là một iđêan tối đại.
+2. Đó là một điểm. Một miền nguyên có số chiều $0$ là một trường, và một đại số afin trên $\mathbb{C}$ mà là một trường thì bằng $\mathbb{C}$. Vậy $I(X)$ là một iđêan tối đại.
 3. Theo @eq:nlst-height-dim, $\dim A/\mathfrak{p} = 5 - 2 = 3$, và mọi xích tối đại của $A/\mathfrak{p}$ đều có độ dài $3$.
 :::
 
@@ -75,7 +75,7 @@ Với $k = \mathbb{F}_2$, bước đi từ $r(a) = 0$ với mọi $a$ tới $r =
 :::
 
 ::: solution exr:nlst-residue-fields
-1. Nếu $B = k[b_1, \dots, b_m]$ thì các lớp của các $b_i$ sinh ra $B/\mathfrak{n}$ trên $k$. Vậy nó là một đại số affine và là một trường, và bổ đề Zariski nói rằng nó là một mở rộng hữu hạn của $k$. Nếu $k$ đóng đại số thì mở rộng này có bậc $1$.
+1. Nếu $B = k[b_1, \dots, b_m]$ thì các lớp của các $b_i$ sinh ra $B/\mathfrak{n}$ trên $k$. Vậy nó là một đại số afin và là một trường, và bổ đề Zariski nói rằng nó là một mở rộng hữu hạn của $k$. Nếu $k$ đóng đại số thì mở rộng này có bậc $1$.
 2. Ánh xạ $A/\varphi^{-1}(\mathfrak{n}) \to B/\mathfrak{n}$ là đơn ánh và tuyến tính trên $k$. Vậy $D = A/\varphi^{-1}(\mathfrak{n})$ là một miền nguyên hữu hạn chiều trên $k$. Cho $c \in D$ khác không. Phép nhân với $c$ là một ánh xạ tuyến tính $D \to D$, và nó là đơn ánh vì $D$ là một miền nguyên. Vậy nó là toàn ánh, và $cb = 1$ với một $b \in D$ nào đó. Do đó $D$ là một trường, và $\varphi^{-1}(\mathfrak{n})$ là tối đại.
 3. Tạo ảnh chứa $x^2 + 1$, phần tử này sinh ra một iđêan tối đại của $\mathbb{R}[x]$. Vậy tạo ảnh là $(x^2 + 1)$. Cả hai trường thặng dư đều đẳng cấu với $\mathbb{C}$.
 :::

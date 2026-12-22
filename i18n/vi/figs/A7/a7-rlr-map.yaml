@@ -1,0 +1,9 @@
+# The labels of figs/A7/a7-rlr-map.py in Vietnamese.
+'integral domain': 'miền nguyên'
+'$A/(x_1, \dots, x_i) \text{ regular}$': '$A/(x_1, \dots, x_i) \text{ chính quy}$'
+'$\hat A \text{ regular}$': '$\hat A \text{ chính quy}$'
+'$A_{\mathfrak{p}} \text{ regular}$': '$A_{\mathfrak{p}} \text{ chính quy}$'
+'Serre': 'Serre'
+'$\text{DVR, if } d = 1$': '$\text{định giá rời rạc, } d = 1$'
+'$\text{unique factorization}$': '$\text{phân tích duy nhất}$'
+'Auslander, Buchsbaum': 'Auslander, Buchsbaum'

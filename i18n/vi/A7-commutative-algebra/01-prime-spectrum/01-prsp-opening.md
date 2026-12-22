@@ -60,7 +60,7 @@ Với $p$ nhỏ, một phép tìm kiếm trên các đa thức monic phân tích
 Đầu vào: một đa thức $g \in \mathbb{Z}[x]$ và một số nguyên tố $p$. Đầu ra: các điểm đóng $(p, f)$ chứa $g$, mỗi điểm kèm bội của $\bar{f}$ trong $\bar{g}$, hoặc câu trả lời rằng $p$ chia hết mọi hệ số của $g$.
 
 1. Rút gọn các hệ số của $g$ theo môđun $p$ để được $h$. Nếu $h = 0$, báo rằng mọi điểm của thớ đều chứa $g$, và dừng.
-2. Nhân $h$ với nghịch đảo của hệ số dẫn đầu của nó, để $h$ là monic.
+2. Nhân $h$ với nghịch đảo của hệ số cao nhất của nó, để $h$ là monic.
 3. Với $d = 1, 2, \dots$ chừng nào $2d \le \deg h$, và với mỗi $f$ monic bậc $d$ trên $\mathbb{F}_p$: chia $h$ cho $f$ chừng nào phần dư còn bằng $0$, và ghi lại $f$ cùng số lần đó nếu nó dương.
 4. Nếu cuối cùng $\deg h > 0$, ghi lại $h$ với bội $1$.
 :::

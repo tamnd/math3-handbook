@@ -457,6 +457,8 @@ symbols:
         meaning: 'the maximum of a path on the interval [a, b], as M_{a,b}'
       - scope: P4/12-continuous-martingales
         meaning: 'the value at the time t of a martingale, or the maximum of a Brownian motion on [0, t], as M_t'
+      - scope: T2/05-geometry-of-numbers
+        meaning: the Minkowski bound of $K$, as M_K
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -634,6 +636,8 @@ symbols:
         meaning: the lattice of the vectors \Pi(c) in \mathbb{C}^g
       - scope: P4/12-continuous-martingales
         meaning: a null event outside of which the limits of a path exist
+      - scope: T2/05-geometry-of-numbers
+        meaning: a lattice in $\mathbb{R}^n$
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -718,6 +722,8 @@ symbols:
         meaning: the transition matrix of a chain on a countable space
       - scope: C8/08-canonical-transformations
         meaning: 'a linear map of R^(2n) or its matrix, tested by P^T J P = J'
+      - scope: T2/05-geometry-of-numbers
+        meaning: the cell of a basis of a lattice
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -739,6 +745,8 @@ symbols:
         meaning: the set of the nonzero squares modulo a prime p
       - scope: N9/01-examples-classification
         meaning: the quadratic form a p^2 + 2b pq + c q^2 of the terms of order 2; also a closed box in the balance law
+      - scope: D5/13-list-decoding
+        meaning: 'the interpolation polynomial Q(x, y) of a list decoder'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -1061,6 +1069,8 @@ symbols:
         meaning: the ratio (1 - p)/p of a walk
       - scope: G6/06-riemann-roch
         meaning: a family r = (r_p) of germs of meromorphic functions, one at each point
+      - scope: D5/13-list-decoding
+        meaning: 'the multiplicity of the interpolation polynomial at the received points'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1315,6 +1325,8 @@ symbols:
         meaning: the Weyl denominator, the product of e^(alpha/2) - e^(-alpha/2) over the positive roots
       - scope: N8/11-uncertainty
         meaning: the annihilation operator x + (1/(2 pi)) d/dx of the harmonic oscillator
+      - scope: D5/13-list-decoding
+        meaning: 'the bound for the weighted degree of the interpolation polynomial'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1597,6 +1609,8 @@ symbols:
         meaning: the k-means cost of centres M, the sum of the squared distances of the points to their nearest centres
       - scope: C5/09-spectral-clustering
         meaning: the conductance of a vertex set S, w(S, complement of S) / min(vol S, vol of the complement), and of a graph, the least conductance of a set
+      - scope: D5/13-list-decoding
+        meaning: 'the vector in R^{qn} of a word of length n over q letters, as phi(x)'
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -3735,6 +3749,8 @@ symbols:
         meaning: the number of arrivals in the step n of a queue
       - scope: A9
         meaning: the root system of rank n of sl(n + 1), the vectors e_i - e_j with i not equal to j
+      - scope: G7/06-plane-curves
+        meaning: the type of a double point of a plane curve that is formally equivalent to the origin on y^2 = x^(n+1)
   # A3 Groups, Chapter 7
   - latex: '. \rtimes .'
     meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
@@ -3920,6 +3936,9 @@ symbols:
     meaning: the order of a unit modulo n, the least k with a^k = 1
     concept: multiplicative-order
     volume: T1
+    local:
+      - scope: G7/06-plane-curves
+        meaning: the order of a function or a form G at a smooth point p of a curve, as ord_p(G)
   - latex: '\operatorname{ind}_{.}(.)'
     meaning: the index of a unit to the base of a primitive root, its discrete logarithm
     concept: discrete-logarithm
@@ -4523,6 +4542,8 @@ symbols:
         meaning: the number of crossings of Hill's drawings of K_n, (1/4) floor(n/2) floor((n-1)/2) floor((n-2)/2) floor((n-3)/2), as H(n)
       - scope: G5/10-cup-products
         meaning: the Hopf invariant of a map f from S^(2n-1) to S^n, as H(f)
+      - scope: G7/06-plane-curves
+        meaning: the matrix of the second derivatives of a form F, as H(F)
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -5374,6 +5395,8 @@ symbols:
     local:
       - scope: G1/12-function-spaces
         meaning: the set of the maps g with sup over K of d(f, g) less than ε, a basic set of the topology of compact convergence, as B_K(f, ε)
+      - scope: T2/05-geometry-of-numbers
+        meaning: the body in $\mathbb{R}^n$ where the sum of the absolute values of all embeddings is at most $t$, as B_(r_1,r_2)(t)
   # C1 Numerical Analysis, Chapter 12
   - latex: '\mathcal{S}'
     meaning: the region of absolute stability of a method, the set of z in C for which its solutions of y' = lambda y with h lambda = z stay bounded
@@ -7982,6 +8005,8 @@ symbols:
         meaning: the function sin(2 pi t|xi|)/(2 pi|xi|) of xi, the factor of the velocity in the wave equation, as S_t
       - scope: P4/12-continuous-martingales
         meaning: 'the first time at the distance rho from 0, as S_rho'
+      - scope: G7/06-plane-curves
+        meaning: the space of the forms of degree d in x, y, z, with 0, as S_d
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -8806,6 +8831,8 @@ symbols:
         meaning: the metric of C[0, \infty)
       - scope: P4/12-continuous-martingales
         meaning: the distance from 0
+      - scope: D5/13-list-decoding
+        meaning: 'a fraction of errors, the relative radius of a ball'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -9359,6 +9386,8 @@ symbols:
         meaning: the Schur index of an irreducible character chi over a field F, as m_F(chi)
       - scope: A9
         meaning: the multiplicity of the weight mu in the irreducible module L(lambda), as m_lambda(mu)
+      - scope: G7/06-plane-curves
+        meaning: the multiplicity of the point p on the curve F, as m_p(F)
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
@@ -9575,6 +9604,9 @@ symbols:
   - latex: 'N_k(.)'
     meaning: the k design points nearest to a point x_0, as N_k(x_0)
     volume: C5
+    local:
+      - scope: D5/13-list-decoding
+        meaning: 'the number of monomials of (1, k - 1)-weighted degree at most D, as N_k(D)'
   - latex: '\operatorname{Err}_{\text{in}}'
     meaning: the in-sample error, the mean loss of a fit on new responses at the training inputs
     concept: optimism-of-training-error
@@ -9627,6 +9659,8 @@ symbols:
         meaning: the Coxeter number of an irreducible root system, the order of the product of all simple reflections
       - scope: N8/12-applications-to-differential-equations
         meaning: the multiplier e^(-4 pi^2 i t|xi|^2) of the free Schrödinger equation, as h_t
+      - scope: G7/06-plane-curves
+        meaning: the determinant of the matrix of the second derivatives of a form F, as h_F
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -9706,6 +9740,8 @@ symbols:
         meaning: 'the mean anomaly, the angle that belongs to the Delaunay momentum Lambda'
       - scope: P4/09-gaussian-processes
         meaning: the length of the squared exponential covariance
+      - scope: D5/13-list-decoding
+        meaning: 'the largest degree in y of a monomial of weighted degree at most D'
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -10362,6 +10398,9 @@ symbols:
     meaning: the unique decoding radius
     concept: bounded-distance-decoding
     volume: D5
+    local:
+      - scope: D5/13-list-decoding
+        meaning: 'the number of agreements that a list decoder needs, n minus its radius'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -11004,6 +11043,31 @@ symbols:
     meaning: the absolute value of a number field that belongs to a prime p of K, the norm of p to the power -v_p(x)
     concept: place-of-number-field
     volume: T2
+  # T2 Algebraic Number Theory, Chapter 5
+  - latex: '\operatorname{covol}(.)'
+    meaning: the covolume of a lattice $\Lambda$, the volume of a cell
+    concept: lattice-covolume
+    volume: T2
+  - latex: 'j_K'
+    meaning: the canonical embedding of $K$ in $\mathbb{R}^n$
+    concept: canonical-embedding-number-field
+    volume: T2
+  - latex: 'B_{r_1,r_2}(t)'
+    meaning: the body where the sum of the absolute values of all embeddings is at most $t$
+    volume: T2
+  - latex: 'M_K'
+    meaning: the Minkowski bound of $K$
+    concept: minkowski-bound
+    volume: T2
+  # D5 Coding Theory, Chapter 13
+  - latex: 'J_q(.)'
+    meaning: the relative radius of the Johnson bound for q letters, theta (1 - sqrt(1 - delta/theta)) with theta = 1 - 1/q
+    concept: johnson-bound
+    volume: D5
+  - latex: 'Q^{[.,.]}'
+    meaning: the Hasse derivative of a polynomial Q(x, y), as Q^{[u,v]}
+    concept: hasse-derivative
+    volume: D5
   # C6 Signal Processing, Chapter 3
   - latex: '\hat r'
     meaning: the transform of the rectangular window of length N, the sum of e^{-in omega} over 0 <= n < N

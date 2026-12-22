@@ -1,0 +1,12 @@
+key: odlyzko1990
+type: article
+authors: [Andrew M. Odlyzko]
+title: "Bounds for discriminants and related estimates for class numbers, regulators and zeros of zeta functions: a survey of recent results"
+journal: Journal de théorie des nombres de Bordeaux
+volume: 2
+number: 1
+year: 1990
+pages: 119-141
+doi: 10.5802/jtnb.22
+open: true
+note: A survey of lower bounds for discriminants, from Minkowski's theorem to the analytic method. Table 1 lists the smallest absolute values of discriminants for small degrees and each signature.

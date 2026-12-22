@@ -24,7 +24,7 @@ $$ -\tfrac12 \langle y - m_n, A^{-1} (y - m_n) \rangle - \tfrac12 \ln \det A - \
 ::: proof
 Nếu $\sigma^2 > 0$ thì $\langle a, Aa \rangle \ge \sigma^2 |a|^2 > 0$ với $a \ne 0$, theo @eq:gpr-psd. Vậy $A$ khả nghịch.
 
-1. Đặt $R_s = X_s - \hat m_Y(s)$. Hữu hạn biến $R_s$ cùng với $Y$ là ảnh affine của một vectơ có các tọa độ $X_{s_i}$, $X_{t_j}$, $\varepsilon_j$. Vectơ đó là vectơ Gauss, vì $X$ và nhiễu độc lập. Vậy các $R_s$ và $Y$ có phân phối Gauss đồng thời, và $\mathbb{E}[R_s] = 0$. Ma trận hiệp phương sai của $Y$ là $A$, và $\operatorname{Cov}(X_s, Y_j) = K(s, t_j)$. Do đó hàng các hiệp phương sai của $R_s$ với $Y$ là $k(s)^{\mathsf T} - k(s)^{\mathsf T} A^{-1} A = 0$. Theo @prop:lind-uncorrelated-independent và @thm:indep-pi-system, $R$ độc lập với $Y$. Vì $\hat m_Y(t)$ là một hàm affine của $Y$,
+1. Đặt $R_s = X_s - \hat m_Y(s)$. Hữu hạn biến $R_s$ cùng với $Y$ là ảnh afin của một vectơ có các tọa độ $X_{s_i}$, $X_{t_j}$, $\varepsilon_j$. Vectơ đó là vectơ Gauss, vì $X$ và nhiễu độc lập. Vậy các $R_s$ và $Y$ có phân phối Gauss đồng thời, và $\mathbb{E}[R_s] = 0$. Ma trận hiệp phương sai của $Y$ là $A$, và $\operatorname{Cov}(X_s, Y_j) = K(s, t_j)$. Do đó hàng các hiệp phương sai của $R_s$ với $Y$ là $k(s)^{\mathsf T} - k(s)^{\mathsf T} A^{-1} A = 0$. Theo @prop:lind-uncorrelated-independent và @thm:indep-pi-system, $R$ độc lập với $Y$. Vì $\hat m_Y(t)$ là một hàm afin của $Y$,
 $$ \operatorname{Cov}(R_s, R_t) = \operatorname{Cov}(R_s, X_t) = K(s, t) - \langle k(s), A^{-1} k(t) \rangle . $$
 
 2. Ánh xạ $(x, y) \mapsto \hat m_y + x$ từ $\mathbb{R}^T \times \mathbb{R}^n$ vào $\mathbb{R}^T$ là đo được. Khẳng định suy ra từ phần 1 theo định lý Fubini, như trong chứng minh của @prop:gpr-bridge.

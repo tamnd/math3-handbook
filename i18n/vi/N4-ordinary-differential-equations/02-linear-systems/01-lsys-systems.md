@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một hệ phương trình vi phân cấp một có nhiều hàm ẩn $x_1, \dots, x_n$ của một biến $t$, và cho đạo hàm của mỗi hàm như một hàm của $t$ và mọi hàm ẩn. Ta gom các hàm ẩn thành một vectơ $\mathbf{x}(t) \in \mathbb{R}^n$ và viết hệ thành $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$. Đạo hàm của một hàm vectơ được lấy theo từng thành phần. Chương này xét các hệ trong đó $\mathbf{f}$ là hàm affine theo $\mathbf{x}$ với một ma trận hằng.
+Một hệ phương trình vi phân cấp một có nhiều hàm ẩn $x_1, \dots, x_n$ của một biến $t$, và cho đạo hàm của mỗi hàm như một hàm của $t$ và mọi hàm ẩn. Ta gom các hàm ẩn thành một vectơ $\mathbf{x}(t) \in \mathbb{R}^n$ và viết hệ thành $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$. Đạo hàm của một hàm vectơ được lấy theo từng thành phần. Chương này xét các hệ trong đó $\mathbf{f}$ là hàm afin theo $\mathbf{x}$ với một ma trận hằng.
 
 ::: definition def:lsys-linear-system (Hệ tuyến tính hệ số hằng)
 Cho $A$ là một ma trận thực cỡ $n \times n$ và $\mathbf{b}$ là một hàm liên tục từ một khoảng $J$ vào $\mathbb{R}^n$. Hệ
