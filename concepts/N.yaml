@@ -10431,3 +10431,83 @@
   home: N13/02-interpolation-of-operators/08-hip-stein
   prerequisites: [analytic-family-of-operators, riesz-thorin-theorem]
   mathlib: none
+- id: calderon-zygmund-decomposition
+  term:
+    en: Calderón-Zygmund decomposition
+    vi: phân tích Calderón-Zygmund
+  forms:
+    en: [Calderón-Zygmund decompositions]
+    vi: [các phân tích Calderón-Zygmund]
+  home: N13/04-singular-integrals/02-hcz-decomposition
+  prerequisites: [lp-norm, lebesgue-integral]
+  mathlib: none
+- id: hormander-condition
+  term:
+    en: Hörmander's condition
+    vi: điều kiện Hörmander
+  forms:
+    en: [Hörmander condition]
+    vi: [điều kiện của Hörmander]
+  home: N13/04-singular-integrals/03-hcz-weak
+  prerequisites: [lebesgue-integral]
+  mathlib: none
+- id: calderon-zygmund-kernel
+  term:
+    en: Calderón-Zygmund kernel
+    vi: nhân Calderón-Zygmund
+  forms:
+    en: [Calderón-Zygmund kernels]
+    vi: [các nhân Calderón-Zygmund]
+  home: N13/04-singular-integrals/03-hcz-weak
+  prerequisites: [hormander-condition]
+  mathlib: none
+- id: calderon-zygmund-operator
+  term:
+    en: Calderón-Zygmund operator
+    vi: toán tử Calderón-Zygmund
+  forms:
+    en: [Calderón-Zygmund operators]
+    vi: [các toán tử Calderón-Zygmund]
+  home: N13/04-singular-integrals/03-hcz-weak
+  prerequisites: [calderon-zygmund-kernel, bounded-operator]
+  mathlib: none
+- id: calderon-zygmund-theorem
+  term:
+    en: Calderón-Zygmund theorem
+    vi: định lý Calderón-Zygmund
+  forms:
+    en: [theorem of Calderón and Zygmund]
+    vi: [định lý của Calderón và Zygmund]
+  home: N13/04-singular-integrals/04-hcz-main
+  prerequisites: [calderon-zygmund-decomposition, hormander-condition, weak-type-inequality]
+  mathlib: none
+- id: method-of-rotations
+  term:
+    en: method of rotations
+    vi: phương pháp quay
+  forms:
+    en: [Calderón-Zygmund method of rotations]
+    vi: [phương pháp các phép quay]
+  home: N13/04-singular-integrals/05-hcz-homogeneous
+  prerequisites: [hilbert-transform, polar-coordinates]
+  mathlib: none
+- id: riesz-transform
+  term:
+    en: Riesz transform
+    vi: phép biến đổi Riesz
+  forms:
+    en: [Riesz transforms]
+    vi: [các phép biến đổi Riesz]
+  home: N13/04-singular-integrals/06-hcz-riesz
+  prerequisites: [fourier-multiplier, calderon-zygmund-theorem]
+  mathlib: none
+- id: t1-theorem
+  term:
+    en: T1 theorem
+    vi: định lý T1
+  forms:
+    en: [theorem of David and Journé]
+    vi: [định lý của David và Journé]
+  home: N13/04-singular-integrals/08-hcz-vector
+  prerequisites: [calderon-zygmund-operator]
+  mathlib: none
