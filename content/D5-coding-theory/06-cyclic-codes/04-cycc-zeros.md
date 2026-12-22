@@ -55,7 +55,7 @@ The binary cyclic code of length 23 with the generator polynomial of @eq:cycc-go
 :::
 
 ::: proof
-Number the positions of $\mathcal{G}_{23}$ from 1 to 23. For $i = 0, 1, \dots, 22$ move the letter of $x^i$ to the position number $i + 1$ in the list
+Number the positions of $\mathcal{G}_{23}$ from 1 to 23. For $i = 0, 1, \dots, 22$ move the letter of $x^i$ to the position that is entry $i + 1$ of the list
 $$ \begin{gathered} 1, 2, 3, 4, 5, 12, 17, 21, 19, 18, 14, 10, \\ 16, 22, 20, 9, 7, 15, 8, 6, 13, 11, 23 . \end{gathered} $$
 The words $g, xg, \dots, x^{11} g$ form a basis of the cyclic code. The test `TestGolay` in `examples/D5/cyclic` checks that the permutation sends all twelve into $\mathcal{G}_{23}$. So it sends the cyclic code into $\mathcal{G}_{23}$. Both codes have dimension 12, so they are equivalent.
 :::
