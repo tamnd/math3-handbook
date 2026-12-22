@@ -1,0 +1,5 @@
+title: Differential forms on a surface
+budget: 30
+concepts: [type-of-one-form, dolbeault-operator, holomorphic-differential, meromorphic-differential, period-of-closed-form, residue-of-differential, residue-theorem-surface]
+figures: [g6-sdf-opening, g6-sdf-sphere-pole, g6-sdf-type, g6-sdf-zeros-poles, g6-sdf-cycles, g6-sdf-hyperelliptic-cycles, g6-sdf-agm, g6-sdf-residues, g6-sdf-star]
+sources: [abel1841, jacobi1832, riemann1857, cox1984, dolbeault1953, rohrlich1978, springer1957, forster1981, miranda1995, donaldson2011, mathlib2026]
