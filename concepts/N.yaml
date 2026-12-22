@@ -10556,3 +10556,79 @@
   home: N13/02-interpolation-of-operators/08-hip-stein
   prerequisites: [analytic-family-of-operators, riesz-thorin-theorem]
   mathlib: none
+
+# N11 Elliptic Equations, Chapter 5
+- id: nondivergence-form-operator
+  term:
+    en: nondivergence form
+    vi: dạng không divergence
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [divergence-form-operator]
+  mathlib: none
+- id: elliptic-subsolution
+  term:
+    en: subsolution
+    vi: nghiệm dưới
+  forms:
+    en: [subsolutions]
+    vi: [các nghiệm dưới]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [nondivergence-form-operator]
+  mathlib: none
+- id: elliptic-supersolution
+  term:
+    en: supersolution
+    vi: nghiệm trên
+  forms:
+    en: [supersolutions]
+    vi: [các nghiệm trên]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [nondivergence-form-operator]
+  mathlib: none
+- id: maximum-principle-elliptic
+  term:
+    en: maximum principle for elliptic operators
+    vi: nguyên lý cực đại cho toán tử eliptic
+  forms:
+    en: [maximum principles for elliptic operators]
+    vi: [các nguyên lý cực đại cho toán tử eliptic]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [elliptic-subsolution, strong-maximum-principle-harmonic]
+  mathlib: none
+- id: comparison-principle-elliptic
+  term:
+    en: comparison principle
+    vi: nguyên lý so sánh
+  forms:
+    en: [comparison principles]
+    vi: [các nguyên lý so sánh]
+  home: N11/05-maximum-principles/02-emx-weak
+  prerequisites: [maximum-principle-elliptic, elliptic-supersolution]
+  mathlib: none
+- id: bernstein-gradient-method
+  term:
+    en: "Bernstein's gradient method"
+    vi: phương pháp gradient Bernstein
+  home: N11/05-maximum-principles/06-emx-bernstein
+  prerequisites: [maximum-principle-elliptic]
+  mathlib: none
+- id: moving-planes-method
+  term:
+    en: method of moving planes
+    vi: phương pháp mặt phẳng di động
+  forms:
+    en: [moving planes]
+    vi: [mặt phẳng di động]
+  home: N11/05-maximum-principles/07-emx-moving-planes
+  prerequisites: [maximum-principle-elliptic, hopf-boundary-lemma]
+  mathlib: none
+- id: monotone-iteration
+  term:
+    en: monotone iteration
+    vi: phép lặp đơn điệu
+  forms:
+    en: [monotone iterations]
+    vi: [các phép lặp đơn điệu]
+  home: N11/05-maximum-principles/08-emx-iteration
+  prerequisites: [comparison-principle-elliptic, interior-regularity]
+  mathlib: none

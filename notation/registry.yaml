@@ -505,6 +505,8 @@ symbols:
         meaning: the part of the ideal classes of order p on which \sigma_a is multiplication by a^i, as C_i
       - scope: G7/10-grassmannians
         meaning: 'the Schubert cell of a set I of pivot columns, as C_I'
+      - scope: N11/05-maximum-principles
+        meaning: "the constant of Poincaré's inequality with the volume, as C_n"
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -11985,4 +11987,33 @@ symbols:
   - latex: 'D_{.}^{.} .'
     meaning: the difference quotient of a function in the direction k with the step h, as D_k^h u
     concept: difference-quotient-sobolev
+    volume: N11
+  # N11 Elliptic Equations, Chapter 5
+  - latex: 'L_0'
+    meaning: the operator L without its last term cu, as L_0
+    concept: nondivergence-form-operator
+    volume: N11
+  - latex: '\Sigma_\lambda'
+    meaning: the cap of a ball or a domain where x_1 is larger than lambda, as Sigma_lambda
+    concept: moving-planes-method
+    volume: N11
+  - latex: 'x^\lambda'
+    meaning: the mirror image of x in the plane x_1 = lambda, as x^lambda
+    concept: moving-planes-method
+    volume: N11
+  - latex: 'w_\lambda'
+    meaning: the function u(x^lambda) - u(x) on the cap, as w_lambda
+    concept: moving-planes-method
+    volume: N11
+  - latex: '\underline u'
+    meaning: a subsolution, below the solution that we look for
+    concept: elliptic-subsolution
+    volume: N11
+  - latex: '\bar u'
+    meaning: a supersolution, above the solution that we look for
+    concept: elliptic-supersolution
+    volume: N11
+  - latex: 'L_h'
+    meaning: the matrix of a difference scheme with the step h, as L_h
+    concept: nondivergence-form-operator
     volume: N11
