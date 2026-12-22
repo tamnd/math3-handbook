@@ -18,7 +18,7 @@ S24 hỏi một đường cong dốc đến mức nào tại một điểm. Vớ
 
 ## D1 Toán rời rạc
 
-D1 đếm bằng những công cụ mạnh hơn. Một hàm sinh gói cả một dãy số đếm, chẳng hạn một hàng của tam giác Pascal, vào một đa thức hoặc một chuỗi lũy thừa, và định lý nhị thức của Chương 5 là ví dụ đầu tiên của nó. D1 cũng đếm số cách chia một tập hợp thành các khối, chứng minh nguyên lý chuồng bồ câu, và giải các hệ thức truy hồi như hệ thức cho các hoán vị không điểm cố định của Chương 6. Sau đó D1 chuyển sang đồ thị, nơi nhiều câu hỏi đếm hỏi một mạng lưới có bao nhiêu đường đi hay bao nhiêu cách tô màu.
+D1 đếm bằng những công cụ mạnh hơn. Một hàm sinh gói cả một dãy số đếm, chẳng hạn một hàng của tam giác Pascal, vào một đa thức hoặc một chuỗi lũy thừa, và định lý nhị thức của Chương 5 là ví dụ đầu tiên của nó. D1 cũng đếm số cách chia một tập hợp thành các khối, chứng minh nguyên lý chuồng bồ câu, và giải các hệ thức truy hồi như hệ thức cho các hoán vị không điểm bất động của Chương 6. Sau đó D1 chuyển sang đồ thị, nơi nhiều câu hỏi đếm hỏi một mạng lưới có bao nhiêu đường đi hay bao nhiêu cách tô màu.
 
 ## P1 Xác suất
 

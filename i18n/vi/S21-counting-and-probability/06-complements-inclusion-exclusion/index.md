@@ -15,7 +15,7 @@ Một lần rút thẻ của trò Ông già Noel bí mật. Một mũi tên đi 
 Đếm trực tiếp thì khó. Ta muốn các lần rút mà Ana không có thẻ Ana, và Ben không có thẻ Ben, và cứ thế cho cả năm người. Mỗi chữ “không” loại đi một số lần rút, nhưng các lần rút bị loại chồng lên nhau. Một lần rút có thể thất bại vì Ana và vì Ben cùng một lúc. Chương này đưa ra hai công cụ cho những phép đếm như vậy. Công cụ thứ nhất đếm các trường hợp mà ta không muốn và trừ chúng khỏi tất cả các trường hợp. Công cụ thứ hai, nguyên lý bao hàm và loại trừ, đếm một hợp của các tập chồng lên nhau, mà không có trường hợp nào bị đếm hai lần. Ở cuối chương, hai công cụ cùng nhau cho đáp số: 44 trong 120 lần rút không thất bại.
 
 ::: note {for=teachers}
-@sec:inx-complement đếm phần bù của một tập và lấy toàn bộ trừ đi nó. Mục này cũng chỉ ra lỗi thường gặp là đếm hai lần, với các bộ bài trên tay, và hai cách chữa lỗi đó. @sec:inx-two vẽ các biểu đồ Venn và chứng minh quy tắc cho hợp của hai tập. @sec:inx-three chứng minh quy tắc cho ba tập bằng cách đếm số lần mỗi phần tử được đếm, rồi phát biểu và chứng minh nguyên lý bao hàm và loại trừ cho một số tập bất kỳ. @sec:inx-derange dùng nguyên lý này để đếm các hoán vị không điểm cố định, tức là các lần rút thẻ Ông già Noel bí mật không thất bại. Lỗi thường gặp của chương là đếm một trường hợp hai lần. Hãy yêu cầu học sinh chỉ ra một đối tượng mà phương pháp của các em tạo ra theo hai cách. Nếu các em tìm được một đối tượng như vậy, phương pháp đó đếm thừa.
+@sec:inx-complement đếm phần bù của một tập và lấy toàn bộ trừ đi nó. Mục này cũng chỉ ra lỗi thường gặp là đếm hai lần, với các bộ bài trên tay, và hai cách chữa lỗi đó. @sec:inx-two vẽ các biểu đồ Venn và chứng minh quy tắc cho hợp của hai tập. @sec:inx-three chứng minh quy tắc cho ba tập bằng cách đếm số lần mỗi phần tử được đếm, rồi phát biểu và chứng minh nguyên lý bao hàm và loại trừ cho một số tập bất kỳ. @sec:inx-derange dùng nguyên lý này để đếm các hoán vị không điểm bất động, tức là các lần rút thẻ Ông già Noel bí mật không thất bại. Lỗi thường gặp của chương là đếm một trường hợp hai lần. Hãy yêu cầu học sinh chỉ ra một đối tượng mà phương pháp của các em tạo ra theo hai cách. Nếu các em tìm được một đối tượng như vậy, phương pháp đó đếm thừa.
 :::
 
 ## Mục tiêu
@@ -26,7 +26,7 @@ Sau chương này, bạn có thể:
 2. tìm một đối tượng mà một phương pháp đếm hai lần, và sửa phương pháp đó;
 3. vẽ một biểu đồ Venn của hai hoặc ba tập và điền số phần tử của mỗi miền;
 4. đếm một hợp của hai hoặc ba tập bằng nguyên lý bao hàm và loại trừ;
-5. đếm các hoán vị không điểm cố định của $n$ đối tượng, và các hoán vị có một số cho trước các đối tượng ở đúng chỗ của chúng.
+5. đếm các hoán vị không điểm bất động của $n$ đối tượng, và các hoán vị có một số cho trước các đối tượng ở đúng chỗ của chúng.
 
 ## Những gì bạn cần
 

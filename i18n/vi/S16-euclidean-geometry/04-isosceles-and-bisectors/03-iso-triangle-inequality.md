@@ -35,7 +35,7 @@ Trên tia đối của tia $BA$, chọn điểm $D$ với $BD = BC$ (Tiên đề
 Tên của các đỉnh có thể đặt tùy ý, nên cùng chứng minh này đúng cho mỗi cạnh.
 :::
 
-Bất đẳng thức là chặt vì $A$, $B$ và $C$ không thẳng hàng. Với ba điểm thẳng hàng, $AB + BC = AC$ khi $B$ nằm giữa $A$ và $C$, như trong Chương 1. Gộp lại, với ba điểm bất kỳ,
+Bất đẳng thức là ngặt vì $A$, $B$ và $C$ không thẳng hàng. Với ba điểm thẳng hàng, $AB + BC = AC$ khi $B$ nằm giữa $A$ và $C$, như trong Chương 1. Gộp lại, với ba điểm bất kỳ,
 $$ AB + BC \ge AC, $$
 và dấu bằng xảy ra khi và chỉ khi $B$ nằm trên đoạn thẳng $AC$. Đường ngắn nhất từ $A$ đến $C$ đi qua một điểm $B$ là đường mà $B$ nằm trên đoạn thẳng nối hai điểm đó.
 
