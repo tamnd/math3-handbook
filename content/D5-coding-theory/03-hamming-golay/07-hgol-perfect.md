@@ -39,7 +39,7 @@ sets of five, which are all of them. So the word is always there, and there is e
 
 ## In use
 
-The two Voyager probes used the code $\mathcal{G}_{24}$ at Jupiter and Saturn, in the years 1979 to 1981. It protected the data of the instruments other than the cameras, together with a second, inner code. The Golay code adds one check bit for each data bit. For Uranus and Neptune a Reed-Solomon code took its place, which adds about one for every five data bits. Reed-Solomon codes are the subject of Chapter 7.
+The two Voyager probes used the code $\mathcal{G}_{24}$ at Jupiter and Saturn, in the years 1979 to 1981. It protected the data of the instruments other than the cameras, together with a second, inner code. The Golay code adds one check bit for each data bit. For Uranus and Neptune a Reed-Solomon code took its place, which adds about one for every seven data bits. Reed-Solomon codes are the subject of Chapter 7.
 
 ## What this chapter did not cover
 

@@ -1038,6 +1038,31 @@ P4 Chapter 1 (the Kolmogorov extension theorem) chose these words. Separable sta
 | red ball, black ball; draw; run (of a simulation) | bi đỏ, bi đen; lần rút; lần chạy |
 | Go test | phép thử Go |
 
+P4 Chapter 2 (Markov chains on a countable set) chose these words. The registry gives thời điểm chạm, thời điểm quay lại đầu tiên, chuyến đi của xích, độ đo bất biến của xích, trạng thái hồi quy không, công thức Kac and định lý ergodic cho xích Markov. Aperiodic is không tuần hoàn, and a class of a periodic chain is a lớp tuần hoàn.
+
+| English | Vietnamese |
+| --- | --- |
+| irreducible, transient, recurrent | tối giản, tạm thời, hồi quy |
+| positive recurrent, null recurrent | hồi quy dương, hồi quy không |
+| aperiodic, period, cyclic class | không tuần hoàn, chu kỳ, lớp tuần hoàn |
+| closed class, communicating class | lớp đóng, lớp liên thông |
+| reflected walk, birth-death chain, Ehrenfest chain | bước ngẫu nhiên phản xạ, xích sinh tử, xích Ehrenfest |
+| coupling, total variation distance, detailed balance | ghép cặp, khoảng cách biến phân toàn phần, cân bằng chi tiết |
+| strong Markov property, Birkhoff average | tính Markov mạnh, trung bình Birkhoff |
+| wet day, dry day, weather station | ngày mưa, ngày khô, trạm |
+
+P4 Chapter 3 (harmonic functions, martingales and Foster-Lyapunov criteria) chose these words. The registry gives hàm điều hòa của xích, nghiệm không âm nhỏ nhất, hàm siêu điều hòa của xích, tính chất Liouville của xích, độ trôi của hàm and tiêu chuẩn Foster-Lyapunov. The queue words follow the P3 table: hàng chờ, cường độ tải. A hitting time stays thời điểm chạm, but a mean hitting time is thời gian chạm trung bình, since a mean is a length of time.
+
+| English | Vietnamese |
+| --- | --- |
+| hitting probability, mean hitting time | xác suất chạm, thời gian chạm trung bình |
+| drift condition, geometric drift, geometric rate | điều kiện độ trôi, độ trôi hình học, tốc độ hình học |
+| Foster's criterion, comparison theorem, stationary mean | tiêu chuẩn Foster, định lý so sánh, trung bình dừng |
+| exponential tail, harmonic power, critical value | đuôi mũ, lũy thừa điều hòa, giá trị tới hạn |
+| Doob's convergence theorem, deterministic chain | định lý hội tụ Doob, xích tất định |
+| homogeneous of degree, unit sphere, concave | thuần nhất bậc, mặt cầu đơn vị, lõm |
+| test function, Lyapunov function | hàm thử, hàm Lyapunov |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
@@ -1781,7 +1806,7 @@ The vi text of the N7 front and back matter chose these words, with the N6 and A
 | Neumann series, Rayleigh quotient | chuỗi Neumann, thương Rayleigh |
 | min-max principle, Weyl's law | nguyên lý min-max, luật Weyl |
 | unitary (map, group) | unita |
-| tempered distributions, Fréchet space, Sobolev space | các phân bố tăng chậm, không gian Fréchet, không gian Sobolev |
+| tempered distributions, Fréchet space, Sobolev space | các phân bố ôn hòa, không gian Fréchet, không gian Sobolev |
 | Banach limit, ergodic theorem (mean, pointwise) | giới hạn Banach, định lý ergodic (trung bình, từng điểm) |
 | currents (geometric measure theory) | các dòng |
 | convex conjugate, subdifferential | liên hợp lồi, dưới vi phân |
@@ -2320,6 +2345,20 @@ A7 Chapter 3 (Noetherian and Artinian rings) chose these words. Chains are xích
 | filtration; subquotient | dãy lọc; thương của môđun con |
 | Euclidean algorithm; the tests (of a program) | thuật toán Euclid; các bài kiểm thử |
 
+A7 Chapter 4 (primary decomposition) chose these words. The registry gives phân tích nguyên sơ tối tiểu, iđêan nguyên tố liên kết, iđêan nguyên tố nhúng, thành phần nguyên sơ cô lập, lũy thừa ký hiệu, môđun con nguyên sơ and iđêan bất khả quy.
+
+| English | Vietnamese |
+|---|---|
+| ideal quotient; primary, $\mathfrak{p}$-primary | thương iđêan; nguyên sơ, $\mathfrak{p}$-nguyên sơ |
+| doubled line; staircase | đường thẳng kép; cầu thang |
+| splitting tree; leaf; node | cây tách; lá; nút |
+| minimal generators; least common multiple | phần tử sinh tối tiểu; bội chung nhỏ nhất |
+| prime avoidance; unmixed | tránh nguyên tố; không trộn lẫn |
+| modular systems (Macaulay); tract | hệ môđula; chuyên khảo |
+| isolated set (of radicals); redundant decomposition | tập cô lập; phân tích thừa |
+| primes belonging to $I$ | các iđêan nguyên tố thuộc về $I$ |
+| factorial ring; derivative across the line | miền phân tích duy nhất; đạo hàm ngang |
+
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 
 | English | Vietnamese |
@@ -2521,7 +2560,7 @@ N8 Chapter 5 chose these words. "Trapezoid rule" is công thức hình thang, as
 | half-width; step count | nửa độ rộng; số bước |
 | envelope; truncated integral | đường bao; tích phân bị cắt |
 | improper integral; Dirichlet integral | tích phân suy rộng; tích phân Dirichlet |
-| Schwartz seminorm; tempered distribution | nửa chuẩn Schwartz; phân bố tăng chậm |
+| Schwartz seminorm; tempered distribution | nửa chuẩn Schwartz; phân bố ôn hòa |
 | compact support; mollifier; smoothing kernel | giá compact; hàm làm trơn; nhân làm trơn |
 | Gaussian means; round trip | trung bình Gauss; cả lượt đi và về |
 | uncertainty principle; characteristic function | nguyên lý bất định; hàm đặc trưng |
@@ -2556,6 +2595,19 @@ N8 Chapter 7 chose these words. The theta law is "quy luật biến đổi của
 | cardinal function (Whittaker) | hàm chính yếu |
 | Dirac comb | lược Dirac |
 
+N8 Chapter 8 chose these words. A tempered distribution is "phân bố ôn hòa", the registry form, and the front and back pages of N8 and N7 and the notes of N8 now use it too. A distribution is always "phân bố", never "phân phối", which stays for probability.
+
+| English | Vietnamese |
+|---|---|
+| function of temperate growth; polynomial growth | hàm tăng ôn hòa; độ tăng đa thức |
+| pairing (of a distribution with a test function) | phép ghép cặp |
+| move an operation to the test function | chuyển phép toán sang hàm thử |
+| damped function | hàm tắt dần |
+| comb; delta; unit mass | lược; delta; khối lượng đơn vị |
+| fundamental solution; Bessel potential | nghiệm cơ bản; thế vị Bessel |
+| support away from 0 | giá tránh 0 |
+| structure theorem | định lý cấu trúc |
+
 ### 5.16 Coding theory (D5)
 
 Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concepts/D.yaml`.
@@ -2579,3 +2631,21 @@ Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concep
 | information set decoding; guess | giải mã theo tập thông tin; lần đoán |
 | three-dimensional matching | bài toán ghép bộ ba |
 | NP-hard; NP-complete | NP-khó; NP-đầy đủ |
+
+D5 Chapter 3 chose these words.
+
+| English | Vietnamese |
+|---|---|
+| trivial perfect code | mã hoàn hảo tầm thường |
+| redundancy | độ dư |
+| proportional vectors | vectơ tỉ lệ với nhau |
+| class (of vectors) | lớp |
+| unit word; check letter | từ đơn vị; chữ cái kiểm tra |
+| bordered circulant; matrix of signs | ma trận tuần hoàn có viền; ma trận dấu |
+| weight distribution; equidistant | phân bố trọng số; cách đều |
+| regular simplex; regular tetrahedron | đơn hình đều; tứ diện đều |
+| complete decoder; inner code | bộ giải mã đầy đủ; mã trong |
+| probe; football pool | tàu thăm dò; trò cá cược bóng đá |
+| discriminant; Lloyd's theorem | biệt thức; định lý Lloyd |
+| squares modulo $p$ | các bình phương modulo $p$ |
+| design; Steiner system | thiết kế; hệ Steiner |

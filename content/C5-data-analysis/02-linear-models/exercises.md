@@ -70,6 +70,9 @@ Compute the RSS and mapped condition number columns of the table of @sec:linm-ba
 In Lean with Mathlib, let `K` be a subspace of a real inner product space `E` with an orthogonal projection. State and prove that for every `y` the residual `y - K.starProjection y` lies in `Kᗮ` and is orthogonal to every `w ∈ K`, the fact of @sec:linm-opening. Find the lemma of Mathlib that gives it.
 :::
 
+::: lean exr:linm-lean
+:::
+
 ::: exercise exr:linm-log-log {level=2 compute=true}
 Fit $\log y$ by least squares on $\log w$ and $\log \text{hp}$, with $w$ the weight in pounds, and on $\log w$ only. Report the coefficients and $R^2$. By what percentage does the fuel economy change when the weight rises by 1 percent?
 :::

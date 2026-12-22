@@ -1,7 +1,7 @@
 ---
 title: Các thành phần chính qua SVD
 source: content/C5-data-analysis/03-pca/02-eym-svd.md
-source_hash: "cdf3208a"
+source_hash: "80c05a90"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ và các trị riêng $\lambda_{r+1}, \dots, \lambda_p$ bằng 0. Đây là @thm
 Cho $X_c = U \Sigma V^{\mathsf T}$ là SVD rút gọn của dữ liệu đã quy tâm. Cột $v_j$ của $V$ là **vectơ tải** của thành phần $j$, và phần tử $v_{lj}$ của nó là hệ số tải của biến $l$ trên thành phần $j$. Điểm của hàng $i$ trên thành phần $j$ là $z_{ij} = (x_i - \bar x)^{\mathsf T} v_j$. Các điểm trên $k$ thành phần đầu tiên tạo thành ma trận $n \times k$
 $$ X_c V_k = U_k \Sigma_k . $$ {#eq:eym-scores}
 Bản dựng lại của hàng $i$ từ $k$ thành phần là $\hat x_i = \bar x + V_k V_k^{\mathsf T} (x_i - \bar x)$.
+:::
+
+::: lean def:eym-scores
 :::
 
 Các vectơ tải chính là các hướng chính của A1. Chữ “tải” nhấn mạnh rằng $v_{lj}$ cho biết biến $l$ nặng bao nhiêu trong thành phần $j$. Một số sách co giãn các vectơ tải theo $\sqrt{\lambda_j}$, và @sec:eym-beyond gặp cách co giãn đó trong biểu đồ kép. Mỗi $v_j$ chỉ được xác định sai khác dấu khi các $\sigma_j$ phân biệt. Một chương trình cố định dấu, chẳng hạn bằng cách làm cho phần tử có trị tuyệt đối lớn nhất là dương, rồi đổi dấu $u_j$ theo nó.
@@ -33,6 +36,9 @@ $$ \sum_{i=1}^{n} \lVert x_i - \hat x_i \rVert^2 = \lVert X_c - A_k \rVert_F^2 =
 
 ::: proof
 Vì $V^{\mathsf T} V_k$ là ma trận $r \times k$ có ma trận đơn vị ở trên và các số 0 ở dưới, nên $X_c V_k = U \Sigma V^{\mathsf T} V_k = U_k \Sigma_k$. Vậy $X_c V_k V_k^{\mathsf T} = U_k \Sigma_k V_k^{\mathsf T} = A_k$. Hàng $i$ của $X_c - X_c V_k V_k^{\mathsf T}$ là $\bigl( (x_i - \bar x) - V_k V_k^{\mathsf T} (x_i - \bar x) \bigr)^{\mathsf T} = (x_i - \hat x_i)^{\mathsf T}$. Vậy tổng ở vế trái là $\lVert X_c - A_k \rVert_F^2$. Bây giờ $X_c - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ là một SVD với các giá trị kỳ dị $\sigma_{k+1}, \dots, \sigma_r$, và @thm:norm-sigma cho $\sum_{j > k} \sigma_j^2$. Dạng cuối cùng là @eq:eym-s-from-svd.
+:::
+
+::: lean prop:eym-reconstruction-error
 :::
 
 Đây lại là @thm:best-subspace, với phép dựng lại thay cho phép chiếu. Sai số tương đối của toàn bộ dữ liệu là $\lVert X_c - A_k \rVert_F / \lVert X_c \rVert_F$. Bình phương của nó là phần phương sai mà $k$ thành phần đầu tiên không mang.
@@ -99,6 +105,9 @@ Một nghiên cứu biểu hiện gen có thể có $n = 100$ mẫu và $p = 200
 Cho $G = X_c X_c^{\mathsf T} \in \mathbb{R}^{n \times n}$. Khi đó $G = U \Sigma^2 U^{\mathsf T}$, nên các trị riêng khác không của $G$ là $\sigma_1^2, \dots, \sigma_r^2$, với các vectơ riêng $u_1, \dots, u_r$. Với $j \le r$, các vectơ tải và các điểm là
 $$ v_j = \frac{1}{\sigma_j} X_c^{\mathsf T} u_j , \qquad X_c v_j = \sigma_j u_j . $$ {#eq:eym-gram-trick}
 Việc lập $G$ và tìm các trị riêng của nó tốn $O(n^2 p + n^3)$ phép toán, so với $O(n p^2 + p^3)$ cho $S$.
+:::
+
+::: lean prop:eym-gram-trick
 :::
 
 Chứng minh khai triển SVD rút gọn ra (@exr:eym-gram-trick). Với các gen, bài toán trị riêng có cấp 100 thay vì 20000. Mệnh đề này quan trọng hơn chi phí của nó gợi ý. Các điểm chỉ phụ thuộc vào dữ liệu qua các tích trong của các hàng đã quy tâm. @sec:eym-mds dùng điều này để đặt các điểm khi chỉ biết khoảng cách giữa chúng.
