@@ -38,7 +38,7 @@ Let $Y$ be a process on $(\Omega, \mathcal{F}, \mathbb{P})$ with the state space
 :::
 
 ::: proof
-The processes $Y$ and $X$ have the same finite-dimensional distributions, so $\mu_Y = \mu_X = \mu$ by @prop:kext-fdd-determine. Part 2 is the change of variables formula @thm:pexp-change-variables for the random element $Y$ of $S^T$..
+The processes $Y$ and $X$ have the same finite-dimensional distributions, so $\mu_Y = \mu_X = \mu$ by @prop:kext-fdd-determine. Part 2 is the change of variables formula @thm:pexp-change-variables for the random element $Y$ of $S^T$.
 :::
 
 The uniqueness in @thm:kext-extension holds for each measurable space $E$ in place of $S$, by the same proof. Mathlib has this form as `MeasureTheory.IsProjectiveLimit.unique`, for finite measures on a product of measurable spaces. @exr:kext-lean-unique uses it.
