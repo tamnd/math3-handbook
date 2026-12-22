@@ -26,6 +26,9 @@ Now apply this to a matrix. Let $A$ be an $m \times n$ matrix over a field $F$, 
 For each matrix $A$ over a field, the row space and the column space have the same dimension.
 :::
 
+::: lean cor:dual-row-rank
+:::
+
 The proof uses no echelon form and no pivots. It uses that a subspace and its annihilator have complementary dimensions, and that $T'$ kills exactly the functionals that vanish on the image of $T$. The rest is rank-nullity.
 
 ## Rows are functionals

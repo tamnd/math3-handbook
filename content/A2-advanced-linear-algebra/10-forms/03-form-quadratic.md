@@ -27,6 +27,9 @@ are inverse bijections between the symmetric bilinear forms and the quadratic fo
 If $Q(v) = B(v, v)$ with $B$ symmetric, then $Q(u + v) - Q(u) - Q(v) = B(u, v) + B(v, u) = 2B(u, v)$, so @eq:form-polarization gives $B$ back. Conversely, let $Q$ be a quadratic form and $B = \frac12B_Q$. Then $B$ is bilinear and symmetric, and $B(v, v) = \frac12(Q(2v) - 2Q(v)) = \frac12(4Q(v) - 2Q(v)) = Q(v)$.
 :::
 
+::: lean thm:form-polarization
+:::
+
 In matrices the polynomial $\sum_{i \le j} c_{ij}x_ix_j$ goes to the symmetric matrix with the diagonal entries $c_{ii}$ and the entries $c_{ij}/2$ off the diagonal. So $x_1^2 + 6x_1x_2 + 5x_2^2$ has the matrix $\begin{pmatrix} 1 & 3 \\ 3 & 5 \end{pmatrix}$. Two quadratic forms are equivalent exactly when their matrices are congruent, and @thm:form-orthogonal-basis says that every quadratic form is equivalent to a [diagonal form]{.idx} $d_1x_1^2 + \dots + d_nx_n^2$. The real case was the method of Lagrange: complete the square, one variable at a time.
 
 In characteristic 2 polarization fails. Over $\mathbb{F}_2$ the form $Q(x) = x_1x_2$ is not $B(x, x)$ for any symmetric $B$, because $B(x, x) = a_{11}x_1^2 + a_{22}x_2^2$ when $1 + 1 = 0$. So in characteristic 2 a quadratic form carries more information than its bilinear form $B_Q$, and the theory there is different. From now on we assume $1 + 1 \neq 0$.

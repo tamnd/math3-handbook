@@ -9250,6 +9250,57 @@
   prerequisites: [discrete-fourier-transform]
   mathlib: none
 
+# N8 Fourier Analysis, Chapter 11: Uncertainty principles.
+- id: heisenberg-uncertainty-principle
+  term:
+    en: Heisenberg uncertainty principle
+    vi: nguyên lý bất định Heisenberg
+  forms:
+    en: ["Heisenberg's inequality", "Heisenberg's uncertainty principle"]
+    vi: [bất đẳng thức Heisenberg]
+  home: N8/11-uncertainty/02-uncp-heisenberg
+  prerequisites: [fourier-transform, plancherel-theorem, schwartz-space]
+  mathlib: none
+- id: hardy-uncertainty-principle
+  term:
+    en: "Hardy's uncertainty principle"
+    vi: nguyên lý bất định Hardy
+  forms:
+    en: ["Hardy's theorem on Gaussian bounds"]
+    vi: []
+  home: N8/11-uncertainty/04-uncp-hardy
+  prerequisites: [fourier-transform, entire-function]
+  mathlib: none
+- id: exponential-type
+  term:
+    en: entire function of exponential type
+    vi: hàm nguyên kiểu mũ
+  forms:
+    en: [entire functions of exponential type, exponential type, exponential types]
+    vi: [các hàm nguyên kiểu mũ, kiểu mũ]
+  home: N8/11-uncertainty/05-uncp-paley-wiener
+  prerequisites: [entire-function]
+  mathlib: none
+- id: paley-wiener-theorem
+  term:
+    en: Paley-Wiener theorem
+    vi: định lý Paley-Wiener
+  forms:
+    en: []
+    vi: []
+  home: N8/11-uncertainty/05-uncp-paley-wiener
+  prerequisites: [exponential-type, plancherel-theorem]
+  mathlib: none
+- id: short-time-fourier-transform
+  term:
+    en: short-time Fourier transform
+    vi: biến đổi Fourier thời gian ngắn
+  forms:
+    en: [short-time Fourier transforms]
+    vi: [các biến đổi Fourier thời gian ngắn]
+  home: N8/11-uncertainty/07-uncp-gabor
+  prerequisites: [fourier-transform, plancherel-theorem]
+  mathlib: none
 - id: seminorm
   term:
     en: seminorm

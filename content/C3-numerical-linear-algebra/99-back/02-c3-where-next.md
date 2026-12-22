@@ -14,7 +14,7 @@ A table of data is a matrix, and the methods of C5 are the factorizations of thi
 
 ## C6 Signal Processing
 
-A filter is a matrix with a structure: a Toeplitz matrix, or a circulant matrix that the fast Fourier transform diagonalizes. C6 uses these structures to apply a filter in $O(n \log n)$ operations, and it uses the least squares and the SVD of Chapters 4 and 5 to design filters and to remove noise. Its milestone, the exact recovery of a sparse vector by $\ell_1$ minimization, needs the singular values of a matrix with many more columns than rows, and the bounds of Chapter 5. C6 is a book of the fourth year, and it needs N8 Fourier Analysis as well as this book.
+A filter is a matrix with a structure: a Toeplitz matrix, or a circulant matrix that the fast Fourier transform diagonalizes. C6 uses these structures to apply a filter in $O(n \log n)$ operations, and it uses the least squares and the SVD of Chapters 4 and 5 to design filters and to remove noise. Its milestone, the exact recovery of a sparse vector by $\ell_1$ minimization, needs the singular values of a matrix with many more columns than rows, and the bounds of Chapter 5. C6 is a book of the fourth year, and it needs N8 Fourier Analysis, P1 Probability and C4 Optimization as well as this book.
 
 ## C26 Randomized Numerical Linear Algebra
 
