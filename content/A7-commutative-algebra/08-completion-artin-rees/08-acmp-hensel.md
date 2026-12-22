@@ -37,7 +37,7 @@ for e := 1; e < n; { // a is a root modulo p^e
     e = min(2*e, n)
     q := new(big.Int).Exp(p, big.NewInt(int64(e)), nil)
     y, d := Eval(f, a, q)
-    d.ModInverse(d, q)            // f'(a) is a unit modulo p, so modulo q as well
+    d.ModInverse(d, q)              // f'(a) is a unit modulo p, so modulo q as well
     a.Sub(a, y.Mul(y, d)).Mod(a, q) // the Newton step a - f(a)/f'(a)
 }
 ```

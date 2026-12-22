@@ -6216,6 +6216,67 @@
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [lying-over]
 
+# A7 Commutative Algebra, Chapter 8: completion and the Artin-Rees lemma.
+- id: adic-topology
+  term:
+    en: $I$-adic topology
+    vi: tôpô $I$-adic
+  forms:
+    en: [I-adic topology, adic topology]
+  home: A7/08-completion-artin-rees/02-acmp-topology
+  prerequisites: [ideal]
+  mathlib: Ideal.adicTopology
+- id: stable-filtration
+  term:
+    en: stable $I$-filtration
+    vi: bộ lọc $I$-ổn định
+  forms:
+    en: [stable $I$-filtrations, stable I-filtration, stable I-filtrations, stable filtration, stable filtrations]
+  home: A7/08-completion-artin-rees/02-acmp-topology
+  prerequisites: [adic-topology]
+  mathlib: Ideal.Filtration.Stable
+- id: adic-completion
+  term:
+    en: $I$-adic completion
+    vi: đầy đủ hóa $I$-adic
+  forms:
+    en: [$I$-adic completions, I-adic completion, I-adic completions, adic completion, adic completions]
+  home: A7/08-completion-artin-rees/03-acmp-completion
+  prerequisites: [adic-topology, inverse-limit]
+  mathlib: AdicCompletion
+- id: complete-local-ring
+  term:
+    en: complete local ring
+    vi: vành địa phương đầy đủ
+  forms:
+    en: [complete local rings]
+  home: A7/08-completion-artin-rees/03-acmp-completion
+  prerequisites: [adic-completion, local-ring]
+  mathlib: IsAdicComplete
+- id: rees-algebra
+  term:
+    en: Rees algebra
+    vi: đại số Rees
+  forms:
+    en: [Rees algebras]
+  home: A7/08-completion-artin-rees/04-acmp-artin-rees
+  prerequisites: [noetherian-ring, stable-filtration]
+  mathlib: reesAlgebra
+- id: artin-rees-lemma
+  term:
+    en: Artin-Rees lemma
+    vi: bổ đề Artin-Rees
+  home: A7/08-completion-artin-rees/04-acmp-artin-rees
+  prerequisites: [rees-algebra, noetherian-module]
+  mathlib: Ideal.exists_pow_inf_eq_pow_smul
+- id: krull-intersection-theorem
+  term:
+    en: Krull intersection theorem
+    vi: định lý giao Krull
+  home: A7/08-completion-artin-rees/07-acmp-krull-intersection
+  prerequisites: [artin-rees-lemma, nakayama-lemma]
+  mathlib: Ideal.iInf_pow_smul_eq_bot_of_le_jacobson
+
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
   term:

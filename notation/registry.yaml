@@ -1467,6 +1467,8 @@ symbols:
     local:
       - meaning: the ring of the p-adic integers, the closed unit ball of Q_p
         scope: N3
+      - scope: A7/08-completion-artin-rees
+        meaning: the ring of the p-adic integers, the completion of Z at (p)
   - latex: '. \preceq .'
     meaning: a is below b in a partial order
     concept: partial-order
@@ -6424,6 +6426,9 @@ symbols:
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
     volume: C3
+    local:
+      - scope: A7/08-completion-artin-rees
+        meaning: the I-adic completion of a ring A
   - latex: 'Z_{.}'
     meaning: 'the preconditioned vectors $z_1, \dots, z_k$ of flexible GMRES'
     concept: flexible-gmres
@@ -7008,6 +7013,8 @@ symbols:
         meaning: the Fourier transform of a function or of a tempered distribution T, the functional phi -> T(\hat phi)
       - scope: N8/09-finite-abelian-groups
         meaning: the dual group of a finite abelian group G, its characters under multiplication, as \hat G
+      - scope: A7/08-completion-artin-rees
+        meaning: the I-adic completion of a module M, as \hat{M}
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -9119,3 +9126,24 @@ symbols:
     meaning: the effective potential energy M^2/(2 m r^2) + U(r) of a central field for the angular momentum M
     concept: hamiltonian-function
     volume: C8
+  # A7 Commutative Algebra, Chapter 8
+  - latex: 'k[[x]]'
+    meaning: the ring of power series in x over k, the completion of k[x] at (x)
+    concept: adic-completion
+    volume: A7
+  - latex: 'A[[x_1, \dots, x_n]]'
+    meaning: the ring of power series in x_1, ..., x_n over a ring A
+    concept: adic-completion
+    volume: A7
+  - latex: 'A[It]'
+    meaning: the Rees algebra of an ideal I, the polynomials in t whose coefficient of t^n lies in I^n
+    concept: rees-algebra
+    volume: A7
+  - latex: '\operatorname{gr}_{.}(.)'
+    meaning: the associated graded ring of A for an ideal I, the sum of the I^n/I^{n+1}
+    concept: adic-topology
+    volume: A7
+  - latex: '\operatorname{in}(.)'
+    meaning: the initial form of an element a in the associated graded ring, its class in I^d/I^{d+1} for the largest d with a in I^d
+    concept: adic-topology
+    volume: A7

@@ -43,11 +43,13 @@ Part 3 lets us decide in $\hat{A}$ whether an element of $A$ lies in an ideal, w
 Let $B$ be the ring of the polynomials over $k$ in $x, x^{1/2}, x^{1/4}, x^{1/8}, \dots$. It is the union of the polynomial rings $k[x^{1/2^j}]$, so it is a domain. Let $\mathfrak{n}$ be the ideal of the elements with constant term $0$, a maximal ideal, and $A = B_{\mathfrak{n}}$. Every generator $x^{1/2^j}$ is the square of $x^{1/2^{j+1}}$, so $\mathfrak{n}^2 = \mathfrak{n}$, and the maximal ideal $\mathfrak{m} = \mathfrak{n}A$ of $A$ satisfies $\mathfrak{m}^2 = \mathfrak{m}$. So $\bigcap \mathfrak{m}^n = \mathfrak{m} \neq 0$ in a local domain, and $\hat{A} = A/\mathfrak{m} = k$. By the theorem $A$ is not Noetherian. The chain $(x) \subsetneq (x^{1/2}) \subsetneq (x^{1/4}) \subsetneq \cdots$ shows this directly. The Artin-Rees lemma fails too. For $N = (x)$ we have $N \cap \mathfrak{m}^n = N$ for all $n$. A stable filtration would give $\mathfrak{m}N = N$, so $x = bx$ with $b \in \mathfrak{m}$, which is impossible in a domain.
 :::
 
+@fig:acmp-krull compares this ring with $\mathbb{Z}$.
+
 ::: figure fig:acmp-krull {fig=a7-acmp-krull width=0.85}
 Left: the powers of $(2)$ in $\mathbb{Z}$, drawn as shrinking bars with only $0$ in all of them. Right: the powers of $\mathfrak{m}$ in the ring of @ex:acmp-roots-of-x. All the bars are equal, and $x$ lies in every power.
 :::
 
-The theorem holds for some rings that are not Noetherian and fails for others (@fig:acmp-krull). In the ring of germs at $0$ of smooth real functions on the line, the maximal ideal is $(x)$, a principal ideal. The function $e^{-1/x^2}$, with the value $0$ at $0$, has all derivatives $0$ at $0$. So it lies in $(x^n)$ for every $n$, and the intersection is not zero. Its Taylor series is $0$, and the map to the completion loses it.
+The conclusion holds for some rings that are not Noetherian and fails for others. In the ring of germs at $0$ of smooth real functions on the line, the maximal ideal is $(x)$, a principal ideal. The function $e^{-1/x^2}$, with the value $0$ at $0$, has all derivatives $0$ at $0$. So it lies in $(x^n)$ for every $n$, and the intersection is not zero. Its Taylor series is $0$, and the map to the completion loses it.
 
 ::: pitfall
 Part 3 of the theorem needs no local ring, but part 2 does need the Jacobson radical. The $\mathbb{Z}$-module $M = \mathbb{Z}/3$ with $I = (2)$ has $I^nM = M$ for all $n$, although $\mathbb{Z}$ is a Noetherian domain and $I \neq \mathbb{Z}$. Here $(1 - r)M = 0$ with $r = 4$.
