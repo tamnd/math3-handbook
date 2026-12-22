@@ -8336,3 +8336,20 @@ symbols:
     meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
     concept: linear-code
     volume: D5
+  # A9 Lie Algebras, Chapter 5
+  - latex: 'x_s'
+    meaning: the semisimple part of an element x of a semisimple Lie algebra
+    concept: abstract-jordan-decomposition
+    volume: A9
+  - latex: 'x_n'
+    meaning: the nilpotent part of an element x of a semisimple Lie algebra
+    concept: abstract-jordan-decomposition
+    volume: A9
+  - latex: 'c_\beta'
+    meaning: the Casimir element of a nondegenerate symmetric invariant form beta on a Lie algebra, the sum of x_i y_i over dual bases
+    concept: casimir-element
+    volume: A9
+  - latex: 'c_V'
+    meaning: the Casimir element of the trace form of a faithful module V
+    concept: casimir-element
+    volume: A9
