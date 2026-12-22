@@ -1,7 +1,7 @@
 ---
 title: "Gần một vị trí cân bằng"
 source: content/C8-classical-mechanics/04-small-oscillations/01-sosc-opening.md
-source_hash: "00000000"
+source_hash: "82728c7a"
 translator: agent
 reviewed_by: ""
 ---

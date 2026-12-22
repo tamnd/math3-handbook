@@ -1,7 +1,7 @@
 ---
 title: "Các dao động chuẩn"
 source: content/C8-classical-mechanics/04-small-oscillations/03-sosc-normal-modes.md
-source_hash: "00000000"
+source_hash: "6463d545"
 translator: agent
 reviewed_by: ""
 ---

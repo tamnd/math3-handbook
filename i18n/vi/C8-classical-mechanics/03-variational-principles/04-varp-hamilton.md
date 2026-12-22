@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý Hamilton"
 source: content/C8-classical-mechanics/03-variational-principles/04-varp-hamilton.md
-source_hash: "00000000"
+source_hash: "e332652b"
 translator: agent
 reviewed_by: ""
 ---

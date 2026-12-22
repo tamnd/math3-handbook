@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C8-classical-mechanics/04-small-oscillations/notes.md
-source_hash: "00000000"
+source_hash: "f5fe640e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C8-classical-mechanics/03-variational-principles/notes.md
-source_hash: "00000000"
+source_hash: "596cfe65"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C8-classical-mechanics/03-variational-principles/summary.md
-source_hash: "00000000"
+source_hash: "506b7ee2"
 translator: agent
 reviewed_by: ""
 ---

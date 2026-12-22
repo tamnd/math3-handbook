@@ -1,7 +1,7 @@
 ---
 title: "Tuyến tính hóa"
 source: content/C8-classical-mechanics/04-small-oscillations/02-sosc-linearization.md
-source_hash: "00000000"
+source_hash: "e290fec4"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Các nguyên lý Maupertuis và Fermat"
 source: content/C8-classical-mechanics/03-variational-principles/07-varp-maupertuis.md
-source_hash: "00000000"
+source_hash: "9cda1790"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C8-classical-mechanics/05-symmetry-noether/summary.md
-source_hash: "00000000"
+source_hash: "bd58a18b"
 translator: agent
 reviewed_by: ""
 ---

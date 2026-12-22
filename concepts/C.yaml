@@ -4553,7 +4553,7 @@
 - id: inertia-tensor
   term:
     en: inertia tensor
-    vi: tenxơ quán tính
+    vi: tensor quán tính
   forms:
     en: [inertia tensors]
   home: C8/06-rigid-bodies/03-rigb-inertia

@@ -1,7 +1,7 @@
 ---
 title: "Biến phân"
 source: content/C8-classical-mechanics/03-variational-principles/02-varp-first-variation.md
-source_hash: "00000000"
+source_hash: "2b112cfe"
 translator: agent
 reviewed_by: ""
 ---
