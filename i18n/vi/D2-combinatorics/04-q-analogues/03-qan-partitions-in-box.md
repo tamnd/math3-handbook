@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch trong một hộp
 source: content/D2-combinatorics/04-q-analogues/03-qan-partitions-in-box.md
-source_hash: "5da3a1b6"
+source_hash: "bb29a838"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \#\{\text{ô phía trên đường của } u\} = \operatorname{inv}(u) . $$ {
 
 Ngược lại, một phân hoạch $\lambda$ nằm vừa hộp $(n - k) \times k$ có duy nhất một đường đi dọc theo mép dưới bên phải của biểu đồ của nó, từ $(0, 0)$ đến $(k, n - k)$. Vậy các từ, các đường đi và các phân hoạch trong hộp là ba cách nhìn của cùng một họ.
 
-::: theorem thm:qan-partitions-in-box (Phân hoạch trong một hộp)
+::: theorem thm:qan-partitions-in-box (Phân hoạch trong một hộp) {lean="none: needs the bijection of partitions in a box with words; long"}
 Với các số nguyên $a, b \ge 0$,
 $$ \sum_{\lambda \text{ nằm vừa hộp } a \times b} q^{|\lambda|} = \binom{a + b}{a}_q , $$ {#eq:qan-box}
 trong đó $|\lambda|$ là tổng các phần của $\lambda$. Vậy hệ số của $q^m$ trong $\binom{a + b}{a}_q$ là số phân hoạch của $m$ thành không quá $a$ phần, mỗi phần không quá $b$.
@@ -42,7 +42,7 @@ Chứng minh của @thm:qan-pascal phân loại các từ theo chữ cuối. Tro
 
 Cho chiều rộng $b$ của hộp tăng lên. Một phân hoạch của $m$ có không quá $a$ phần nằm vừa hộp $a \times b$ một khi $b \ge m$. Vậy với mỗi $m$ hệ số của $q^m$ trong $\binom{a + b}{a}_q$ là số phân hoạch của $m$ thành không quá $a$ phần, một khi $b \ge m$. Qua phép liên hợp, đây cũng là số phân hoạch của $m$ có các phần không quá $a$, và D1 đã đếm chúng bằng tích @eq:gf-partitions-at-most. Điều này chứng minh hệ quả sau.
 
-::: corollary cor:qan-box-limit (Hộp không có cạnh phải)
+::: corollary cor:qan-box-limit (Hộp không có cạnh phải) {lean="none: rests on thm:qan-partitions-in-box"}
 Với mỗi $a \ge 0$, như các chuỗi lũy thừa hình thức theo $q$,
 $$ \lim_{b \to \infty} \binom{a + b}{a}_q = \sum_{\lambda \text{ có không quá } a \text{ phần}} q^{|\lambda|} = \frac{1}{(1 - q)(1 - q^2) \cdots (1 - q^a)} . $$ {#eq:qan-box-limit}
 Giới hạn có nghĩa là với mỗi $m$ hệ số của $q^m$ như nhau với mọi $b \ge m$.

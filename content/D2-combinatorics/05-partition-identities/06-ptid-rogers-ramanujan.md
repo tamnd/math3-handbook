@@ -6,7 +6,7 @@ The identities of this chapter so far have proofs of a few lines once the right 
 
 ## Two forms of the identities
 
-::: theorem thm:ptid-rogers-ramanujan (The Rogers-Ramanujan identities)
+::: theorem thm:ptid-rogers-ramanujan (The Rogers-Ramanujan identities) {lean="none: a long proof"}
 As formal power series in $q$,
 $$ \sum_{k \ge 0} \frac{q^{k^2}}{(q)_k} = \prod_{n \ge 0} \frac{1}{(1 - q^{5n+1})(1 - q^{5n+4})} , $$ {#eq:ptid-rr-first}
 $$ \sum_{k \ge 0} \frac{q^{k^2 + k}}{(q)_k} = \prod_{n \ge 0} \frac{1}{(1 - q^{5n+2})(1 - q^{5n+3})} . $$ {#eq:ptid-rr-second}
@@ -16,7 +16,7 @@ These are the **Rogers-Ramanujan identities**. In the notation of @def:ptid-q-po
 
 The right side of @eq:ptid-rr-first counts the partitions into parts congruent to 1 or 4 modulo 5, as in @sec:ptid-generating-functions. The left side counts partitions too. A partition into $k$ parts $\lambda_1 > \lambda_2 > \dots > \lambda_k$ with $\lambda_i - \lambda_{i+1} \ge 2$ contains the staircase $2k - 1, 2k - 3, \dots, 3, 1$, which has $k^2$ cells. Remove it: the numbers $\lambda_i - (2k - 2i + 1)$ are a partition with at most $k$ parts, padded with zeros. This is a bijection, so by @prop:ptid-at-most-k-parts the term $q^{k^2}/(q)_k$ counts the partitions into $k$ parts that differ by at least 2. For the second identity the staircase is $2k, 2k - 2, \dots, 2$, with $k^2 + k$ cells, and the smallest part is at least 2.
 
-::: corollary cor:ptid-rr-partitions (The identities as statements on partitions)
+::: corollary cor:ptid-rr-partitions (The identities as statements on partitions) {lean="none: rests on Rogers-Ramanujan"}
 For each $n \ge 0$:
 
 1. the partitions of $n$ whose parts differ by at least 2 are as many as the partitions of $n$ into parts congruent to $\pm 1$ modulo 5;
