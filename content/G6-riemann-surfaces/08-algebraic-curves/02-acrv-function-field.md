@@ -5,7 +5,7 @@ title: The function field
 ## A field of functions
 
 ::: definition def:acrv-function-field (Function field)
-Let $X$ be a compact Riemann surface. The **function field of a compact Riemann surface** $X$ is the set $\mathcal{M}(X)$ of the meromorphic functions on $X$ with the sum and the product of functions.
+Let $X$ be a compact Riemann surface. The **function field of a Riemann surface** $X$ is the set $\mathcal{M}(X)$ of the meromorphic functions on $X$ with the sum and the product of functions.
 :::
 
 It is a field. If $f \neq 0$, then the zeros of $f$ are isolated by @prop:rsurf-identity, so $1/f$ is a meromorphic function. The constants form a subfield $\mathbb{C}$ of $\mathcal{M}(X)$. By @prop:rsurf-sphere-functions, $\mathcal{M}(\mathbb{P}^1) = \mathbb{C}(z)$, the field of fractions of $\mathbb{C}[z]$ (@def:idom-field-of-fractions).
@@ -90,7 +90,7 @@ The function $w$ must separate a fibre. On $y^2 = x^5 - 1$ the functions $f = x$
 If $f$ and $w$ have their poles at one point, the equation can be found by linear algebra, as in the first two examples of Section 8.1.
 
 ::: algorithm alg:acrv-relation (The relations of two functions with one pole)
-Input: functions $f$ and $w$ on a compact Riemann surface with poles of the orders $a, b \geq 1$ at $p$ and no other poles, an integer $N \geq 0$, and the first $N + 1$ coefficients of the Laurent series of $f$ and $w$ in a chart centred at $p$, from the terms $z^{-a}$ and $z^{-b}$ on.
+Input: an integer $N \geq 0$, and functions $f$ and $w$ on a compact Riemann surface with poles of the orders $a, b \geq 1$ at $p$ and no other poles. They are given by the first $N + 1$ coefficients of their Laurent series in a chart centred at $p$, from $z^{-a}$ and $z^{-b}$ on.
 
 Output: the monomials $f^i w^j$ with $a i + b j \leq N$, and a basis of the linear relations between them.
 

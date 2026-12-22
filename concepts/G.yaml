@@ -6513,10 +6513,10 @@
   mathlib: none
 - id: function-field-surface
   term:
-    en: function field of a compact Riemann surface
-    vi: trường hàm của một mặt Riemann compact
+    en: function field of a Riemann surface
+    vi: trường hàm của một mặt Riemann
   forms:
-    en: [function fields of compact Riemann surfaces, field of meromorphic functions]
+    en: [function fields of Riemann surfaces, field of meromorphic functions]
     vi: [trường các hàm phân hình]
   home: G6/08-algebraic-curves/02-acrv-function-field
   prerequisites: [meromorphic-function-surface]

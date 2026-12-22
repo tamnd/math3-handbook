@@ -128,8 +128,6 @@ func kernel(rows [][]*big.Rat, n int) [][]*big.Rat {
 	return basis
 }
 
-// region genus
-
 // Genus returns (d - 1)(d - 2)/2 minus the sum of the numbers delta.
 func Genus(d int, deltas ...int) (int, error) {
 	if d < 1 {
@@ -147,8 +145,6 @@ func Genus(d int, deltas ...int) (int, error) {
 	}
 	return g, nil
 }
-
-// endregion
 
 // Gaps returns the positive integers that are not of the form a i + b j with
 // i, j >= 0, for coprime a, b >= 1. Their number is delta for a point with one

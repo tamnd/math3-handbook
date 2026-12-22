@@ -50,7 +50,7 @@ By @thm:acrv-canonical, $\varphi_K \colon X \to \mathbb{P}^2$ is an embedding. L
 
 ## Smooth plane curves
 
-Chapter 2 found the genus of a smooth plane curve by counting branch points. The canonical divisor gives a second view. Let $C$ be a smooth projective plane curve $F = 0$ of degree $d$ with homogeneous coordinates $(x : y : z)$. The divisor $H$ of a line $L = 0$ on $C$, with $L$ not $0$ on all of $C$, is the sum of the orders of the zeros of $L/L'$ at the points of $C$, where $L'$ is a linear form that is not $0$ at the point in question.
+Chapter 2 found the genus of a smooth plane curve by counting branch points. The canonical divisor gives a second view. Let $C$ be a smooth projective plane curve $F = 0$ of degree $d$ with homogeneous coordinates $(x : y : z)$. Let $L = 0$ be a line, with $L$ not $0$ on all of $C$. Its divisor $H$ on $C$ has at each point the order of the zero of $L/L'$, where $L'$ is a linear form that is not $0$ there.
 
 ::: proposition prop:acrv-plane-genus (The canonical divisor of a plane curve)
 Let $C$ be a smooth projective plane curve of degree $d$, and let $H$ be the divisor of a line. Then $\deg H = d$, and $(d - 3) H$ is a canonical divisor. So the genus $g$ of $C$ satisfies $2g - 2 = d(d - 3)$, that is,

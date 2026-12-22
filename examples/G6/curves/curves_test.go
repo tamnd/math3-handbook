@@ -68,6 +68,34 @@ func TestWeierstrass(t *testing.T) {
 	}
 }
 
+// The second derivative q = z^-4 (6 + 6 G4 z^4 + ...) of p has q = 6 p^2 - 30 G4.
+func TestSecondDerivative(t *testing.T) {
+	p := series(2, 4, map[int]*big.Rat{0: big.NewRat(1, 1), 4: big.NewRat(3, 15)})
+	q := series(4, 4, map[int]*big.Rat{0: big.NewRat(6, 1), 4: big.NewRat(6, 15)})
+	ms, rel, err := Relations(p, q, 4)
+	if err != nil || len(ms) != 4 || len(rel) != 1 {
+		t.Fatalf("monomials %v, relations %v, %v", ms, rel, err)
+	}
+	check(t, ms, rel[0], map[Monomial]*big.Rat{
+		{0, 1}: big.NewRat(1, 1), {2, 0}: big.NewRat(-6, 1), {0, 0}: big.NewRat(2, 1),
+	})
+}
+
+// The bound 12 gives the relation of TestGenusTwo and its product with x.
+func TestTwoRelations(t *testing.T) {
+	x := series(2, 12, map[int]*big.Rat{0: big.NewRat(1, 1)})
+	y := series(5, 12, map[int]*big.Rat{0: big.NewRat(1, 1), 10: big.NewRat(-1, 2)})
+	ms, rel, err := Relations(x, y, 12)
+	if err != nil || len(ms) != 13 || len(rel) != 2 {
+		t.Fatalf("monomials %v, relations %v, %v", ms, rel, err)
+	}
+	for i := range rel {
+		check(t, ms, rel[i], map[Monomial]*big.Rat{
+			{i, 2}: big.NewRat(1, 1), {5 + i, 0}: big.NewRat(-1, 1), {i, 0}: big.NewRat(1, 1),
+		})
+	}
+}
+
 // At oo the coordinate s has x = s^-2 and y = s^-5 (1 - s^10)^(1/2).
 func TestGenusTwo(t *testing.T) {
 	x := series(2, 10, map[int]*big.Rat{0: big.NewRat(1, 1)})
@@ -108,6 +136,7 @@ func TestGenus(t *testing.T) {
 		{5, []int{4}, 2},    // y^2 z^3 = x^5 - z^5
 		{5, []int{4, 2}, 0}, // y^2 z^3 = x^5
 		{3, []int{1}, 0},    // a cubic with a node
+		{4, []int{1, 1}, 1},
 		{4, []int{1, 1, 1}, 0},
 	} {
 		if g, err := Genus(c.d, c.deltas...); err != nil || g != c.g {
@@ -121,6 +150,9 @@ func TestGenus(t *testing.T) {
 	}
 	if _, err := Genus(3, 2); err == nil {
 		t.Error("no error for a cubic with delta 2")
+	}
+	if _, err := Genus(4, 3, 1); err == nil {
+		t.Error("no error for a quartic with delta 3 and 1")
 	}
 	if _, err := Genus(0); err == nil {
 		t.Error("no error for degree 0")

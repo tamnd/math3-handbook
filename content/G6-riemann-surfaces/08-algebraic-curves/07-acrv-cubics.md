@@ -36,7 +36,7 @@ Choose a flex $O$, and carry the addition of $\mathbb{C}/\Lambda$ to $C$ by $A$.
 - $-P$ is the third point on the line through $O$ and $P$;
 - $P + Q = -R$, where $R$ is the third point on the line through $P$ and $Q$.
 
-For $P = O$ or $P = Q$ the line is the tangent. This is the chord and tangent rule (@fig:acrv-chord). The rule is associative, since addition in $\mathbb{C}/\Lambda$ is. The choice of a flex matters: with another origin the three points on a line have the constant sum $s$, and the rule changes (@exr:acrv-origin). On $Y^2 Z = 4 X^3 - g_2 X Z^2 - g_3 Z^3$ the point $(0 : 1 : 0)$ is a flex, since $Z = 0$ gives $X^3 = 0$, and we get the rule of @prop:divl-torus-cubic. In coordinates it is the addition theorem @thm:ell-addition.
+For $P = O$ or $P = Q$ the line is the tangent. This is the chord and tangent rule (@fig:acrv-chord). The rule is associative, since addition in $\mathbb{C}/\Lambda$ is. The choice of a flex matters: with another origin the three points on a line have the constant sum $s$, and the rule changes (@exr:acrv-origin). On $Y^2 Z = 4 X^3 - g_2 X Z^2 - g_3 Z^3$ the point $(0 : 1 : 0)$ is a flex, since $Z = 0$ gives $X^3 = 0$, and we get the rule of @prop:divl-torus-cubic. In coordinates this is @thm:ell-addition.
 
 ::: figure fig:acrv-chord {fig=g6-acrv-chord width=0.95}
 Addition on a cubic and on a torus. (a) The real points of $y^2 = x^3 + 1$ with the line through $P$, $Q$ and $R$. The dashed vertical line passes through $O$ at infinity and takes $R$ to $P + Q$. (b) The torus as a parallelogram with its sides glued, with the points $0, u, \dots, 5u$ for an element $u$ of order $6$. The three filled points belong to $P$, $Q$ and $R$, and their sum is $0$. The open point belongs to $P + Q$.

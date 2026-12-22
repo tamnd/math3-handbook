@@ -2600,6 +2600,8 @@ symbols:
         meaning: the Brauer character of a k[G]-module V, as \varphi_V
       - scope: G6/05-divisors-line-bundles
         meaning: the map to a projective space given by a basis of L(D), as \varphi_D
+      - scope: G6/08-algebraic-curves
+        meaning: the map to a projective space given by a basis of L(D), as \varphi_D, and the canonical map \varphi_K, given by a basis of \Omega(X)
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -5169,6 +5171,8 @@ symbols:
         meaning: the function on a group with the value 1 at x and 0 elsewhere, as \delta_x
       - scope: N8/08-tempered-distributions
         meaning: the delta at a point a, the functional phi -> phi(a), and the Dirac comb of a lattice L, the sum of the deltas at its points, as \delta_L
+      - scope: G6/08-algebraic-curves
+        meaning: the number that measures how singular a plane curve is at a point q, as \delta_q
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -6534,6 +6538,9 @@ symbols:
     meaning: the map induced on cohomology by a smooth map F
     concept: induced-map-cohomology
     volume: G4
+    local:
+      - scope: G6/08-algebraic-curves
+        meaning: the homomorphism h -> h o F of function fields given by a holomorphic map F
   # G4 Manifolds, Chapter 11
   - latex: '\mathcal{D}'
     meaning: a distribution on a manifold, with the plane \mathcal{D}_p at the point p
