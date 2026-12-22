@@ -46,7 +46,7 @@ Let $1 < p < \infty$, and for $f \in L^p(\mathbb{T}^n)$ let $S_N f$ be the sum o
 The indicator function of the cube $(-N - \frac12, N + \frac12)^n$ has a norm at most $N_p^n$ by part 2 of @prop:hml-polygon. It is continuous at the integers, so @thm:hml-transference gives the bound for polynomials. Both sides are continuous on $L^p(\mathbb{T}^n)$, so it holds for all $f$. If $P$ is a polynomial, then $S_N P = P$ for large $N$. Hence $\limsup \lVert S_N f - f \rVert_p \le (N_p^n + 1) \lVert f - P \rVert_p$, and $P$ can be chosen close to $f$.
 :::
 
-The proof works for every shape for which the cuts have bounded norms, such as the dilates of a polygon. For the discs $|k| \le N$ it would need the norm of the indicator function of a disc in $\mathcal{M}_p(\mathbb{R}^2)$. @fig:hml-square-disc shows the two sets of frequencies for $N = 8$.
+The proof works for all shapes for which the cuts have bounded norms, such as the dilates of a polygon (@exr:hml-boxes). For the discs $|k| \le N$ it would need the norm of the indicator function of a disc in $\mathcal{M}_p(\mathbb{R}^2)$. @fig:hml-square-disc shows the two sets of frequencies for $N = 8$.
 
 ::: figure fig:hml-square-disc {fig=n13-hml-square-disc width=0.8}
 The frequencies of the partial sums over a square and over a disc in $\mathbb{Z}^2$ for $N = 8$. The square has $289$ points, and the disc has $197$.

@@ -8,7 +8,7 @@ $$ \lVert T_m f \rVert_p \le C \lVert f \rVert_p \qquad (f \in L^2(\mathbb{R}^n)
 The least $C$ is the norm $\lVert m \rVert_{\mathcal{M}_p}$, and $\mathcal{M}_p = \mathcal{M}_p(\mathbb{R}^n)$ is the space of these $m$. Functions that are equal almost everywhere are the same element of $\mathcal{M}_p$.
 :::
 
-For $p < \infty$ the space $L^2 \cap L^p$ is dense in $L^p$. So $T_m$ has exactly one extension to a bounded operator on $L^p$, with the same norm (@thm:cmpl-extension). We call it $T_m$ again. It is enough to test Schwartz functions: for each $f \in L^2 \cap L^p$ there are $f_k \in \mathcal{S}$ that tend to $f$ in both norms, and the bound passes to the limit by Fatou's lemma on a subsequence.
+For $p < \infty$ the space $L^2 \cap L^p$ is dense in $L^p$. So $T_m$ has exactly one extension to a bounded operator on $L^p$, with the same norm (@thm:cmpl-extension). We call it $T_m$ again. It is enough to test Schwartz functions: for each $f \in L^2 \cap L^p$ there are $f_k \in \mathcal{S}$ that tend to $f$ in both norms. For $p = \infty$ we take $f_k \to f$ in $L^2$ with $\lVert f_k \rVert_\infty \le \lVert f \rVert_\infty$. The bound passes to the limit by Fatou's lemma on a subsequence.
 
 ::: proposition prop:hml-rules (Rules for multipliers) {lean="none: new; Mathlib has the product rule on Schwartz functions but no norm on Lp"}
 Let $1 \le p \le \infty$.

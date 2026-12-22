@@ -39,14 +39,14 @@ We take $n = 2$, $p = 4$, and the sums over the square $|k_i| \le N$ and over th
 | $4$ | $1.3198$ | $1.3062$ | $1.3409$ | $1.3336$ |
 | $8$ | $1.4041$ | $1.3889$ | $1.4883$ | $1.4790$ |
 
-The columns for the grid have the last quotient of step 3. For the square all results are below $N_4^2 = \cot^2 \frac\pi8 = 5.8284$ by @cor:hml-square-sums. For the disc let $m$ be the indicator function of $|\xi|^2 < N^2 + \frac12$, which is continuous at the integers. By rule 4 the norm of this $m$ in $\mathcal{M}_4(\mathbb{R}^2)$ does not depend on $N$. So all results for the disc are lower bounds of one and the same number, the norm for the unit disc. @fig:hml-lower-bound shows that they still grow at $N = 32$. The program proves only that this number is at least $1.479$. Fefferman proved that it is infinite [@fefferman1971], and Chapter 12 contains his proof.
+The columns for the grid have the last quotient of step 3. For the square all results are below $N_4^2 = \cot^2 \frac\pi8 = 5.8284$ by @cor:hml-square-sums. For the disc let $m$ be the indicator function of $|\xi|^2 < N^2 + \frac12$, which is continuous at the integers. By rule 4 the norm of this $m$ in $\mathcal{M}_4(\mathbb{R}^2)$ does not depend on $N$. So all results for the disc are lower bounds of one and the same number, the norm for the unit disc. @fig:hml-lower-bound shows that they still grow at $N = 32$. Up to rounding errors, the table shows only that this number is at least $1.479$. Fefferman proved that it is infinite [@fefferman1971], and Chapter 12 contains his proof.
 
 ::: figure fig:hml-lower-bound {fig=n13-hml-lower-bound width=0.7}
 The results of @alg:hml-lower-bound for $p = 4$ in the plane, for the partial sums over the disc and over the square, against $N$ on a logarithmic scale. The values for the disc rise by about the same amount each time $N$ is doubled.
 :::
 
 ::: pitfall
-A lower bound that grows is not a proof that a norm is infinite. The method can also stop at a value far below the norm, since a symbol with complex kernel has many local maxima. For upper bounds we need theorems.
+A lower bound that grows is not a proof that a norm is infinite. The method can also stop at a value far below the norm, since the quotient can have many local maxima. For upper bounds we need theorems.
 :::
 
 ::: check chk:hml-computing
