@@ -8577,6 +8577,10 @@ symbols:
     concept: constraint-force
     volume: C8
   # C8 Classical Mechanics, Chapter 6
+  - latex: 'l'
+    meaning: the distance of the center of mass of a top from its fixed point
+    concept: heavy-top
+    volume: C8
   - latex: '\mathbb{I}'
     meaning: the inertia tensor of a rigid body about the fixed point, in the body frame
     concept: inertia-tensor

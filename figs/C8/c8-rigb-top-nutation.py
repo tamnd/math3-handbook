@@ -59,7 +59,7 @@ def axis(phi, theta):
 def nutation(*cs):
     for c, (z, _, lo, hi) in zip(cs, RUNS):
         s = Scene(c)
-        s.surface(grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 48, 24), color="ink", edge=None, width=0,
+        s.surface(grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 40, 20), color="ink", edge=None, width=0,
                   k=(0.82, 0.98))
         s.draw()
         eye = c.camera.eye
