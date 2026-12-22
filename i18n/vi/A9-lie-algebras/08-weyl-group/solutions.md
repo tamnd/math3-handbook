@@ -56,7 +56,7 @@ reviewed_by: ""
 3. $c$ là phép quay góc $90^\circ$ với $c\varepsilon_1 = \varepsilon_2$ và $c\varepsilon_2 = -\varepsilon_1$. Các lũy thừa của nó là $c$, $c^2 = -1$, $c^3 = c^{-1} = s_2s_1$ và $c^4 = e$. Vậy $w_0 = c^2$.
 :::
 
-## Lời giải
+## Bài tập
 
 ::: solution exr:wgrp-a2-elements
 
