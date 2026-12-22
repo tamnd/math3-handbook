@@ -3531,3 +3531,28 @@ T2 Chapters 1 to 5, 8, 9 and 11 chose these words.
 | root of unity; character | căn của đơn vị; đặc trưng |
 | valuation; place; completion | định giá; chỗ của một trường số; bổ sung đầy đủ |
 | local-global principle | nguyên lý địa phương-toàn cục |
+
+### 5.20 Signal processing (C6)
+
+C6 Chapters 6 to 10 chose these words. "Bound" is cận, "bounded" is bị chặn, and noise is always nhiễu. The registry gives the terms with an entry of their own.
+
+| English | Vietnamese |
+|---|---|
+| gain; decibel; delay; impulse response; frequency response | độ lợi; đêxiben; độ trễ; đáp ứng xung; đáp ứng tần số |
+| tone; click; whistle; beats; envelope | âm thuần; tiếng tách; tiếng huýt sáo; phách; đường bao |
+| window; hop; overlap-add; Hann window; sine window | cửa sổ; bước dịch; cộng chồng; cửa sổ Hann; cửa sổ sin |
+| ridge (of a chirp); cross term; marginals | đường gờ; số hạng chéo; phân phối biên |
+| frame; bounds of a frame; frame operator; analysis map | khung; các cận của khung; toán tử khung; ánh xạ phân tích |
+| phase retrieval; sound coder | bài toán khôi phục pha; bộ mã hóa âm thanh |
+| scaling function; details; lifting step; cascade algorithm | hàm tỉ lệ; chi tiết; bước nâng; thuật toán tầng |
+| low-pass filter; high-pass filter; perfect reconstruction | bộ lọc thông thấp; bộ lọc thông cao; tái tạo hoàn hảo |
+| tap (of a filter); vanishing moments | hệ số của bộ lọc; mômen triệt tiêu |
+| pixel; picture; image; mask; edge detection | điểm ảnh; bức ảnh; ảnh; mặt nạ; phát hiện cạnh |
+| blur; deconvolution; matched filter | làm nhòe; giải chập; bộ lọc phối hợp |
+| nonzero entry of a vector; nonzero entry of a matrix; support | thành phần khác không; phần tử khác không; giá |
+| sparse; k-sparse; dictionary; atom; coherence; spark | thưa; k-thưa; từ điển; nguyên tử; độ kết hợp; spark |
+| soft thresholding; hard thresholding; greedy method | ngưỡng mềm; ngưỡng cứng; phương pháp tham lam |
+| basis pursuit; orthogonal matching pursuit; recovery | theo đuổi cơ sở; theo đuổi khớp trực giao; khôi phục |
+| oracle; risk; residual; union bound | nhà tiên tri (oracle); rủi ro; phần dư; cận hợp |
+| compressed sensing; measurement matrix; dual certificate | lấy mẫu nén; ma trận đo; chứng chỉ đối ngẫu |
+| null space property; restricted isometry constant | tính chất không gian null; hằng số đẳng cự hạn chế |

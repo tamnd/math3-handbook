@@ -5683,6 +5683,119 @@
   prerequisites: [fourier-transform]
   mathlib: none
 
+# C6 Signal Processing, Chapter 7
+- id: haar-wavelet
+  term:
+    en: Haar wavelet
+    vi: sóng con Haar
+  forms:
+    en: [Haar wavelets]
+  home: C6/07-wavelets/01-wvlt-opening
+  prerequisites: [complete-orthonormal-system]
+  mathlib: none
+- id: multiresolution-analysis
+  term:
+    en: multiresolution analysis
+    vi: giải tích đa phân giải
+  forms:
+    en: [multiresolution analyses]
+  home: C6/07-wavelets/02-wvlt-mra
+  prerequisites: [complete-orthonormal-system, haar-wavelet]
+  mathlib: none
+- id: scaling-function
+  term:
+    en: scaling function
+    vi: hàm tỉ lệ
+  forms:
+    en: [scaling functions]
+  home: C6/07-wavelets/02-wvlt-mra
+  prerequisites: [multiresolution-analysis]
+  mathlib: none
+- id: refinement-equation
+  term:
+    en: refinement equation
+    vi: phương trình tinh chỉnh
+  forms:
+    en: [refinement equations]
+  home: C6/07-wavelets/02-wvlt-mra
+  prerequisites: [scaling-function]
+  mathlib: none
+- id: conjugate-mirror-filter
+  term:
+    en: conjugate mirror filter
+    vi: bộ lọc gương liên hợp
+  forms:
+    en: [conjugate mirror filters]
+  home: C6/07-wavelets/02-wvlt-mra
+  prerequisites: [refinement-equation]
+  mathlib: none
+- id: wavelet
+  term:
+    en: wavelet
+    vi: sóng con
+  forms:
+    en: [wavelets, wavelet basis]
+  home: C6/07-wavelets/03-wvlt-basis
+  prerequisites: [multiresolution-analysis]
+  mathlib: none
+- id: fast-wavelet-transform
+  term:
+    en: fast wavelet transform
+    vi: biến đổi sóng con nhanh
+  home: C6/07-wavelets/04-wvlt-fast
+  prerequisites: [wavelet, conjugate-mirror-filter]
+  mathlib: none
+- id: filter-bank
+  term:
+    en: filter bank
+    vi: dàn bộ lọc
+  forms:
+    en: [filter banks]
+  home: C6/07-wavelets/04-wvlt-fast
+  prerequisites: [fast-wavelet-transform]
+  mathlib: none
+- id: cascade-algorithm
+  term:
+    en: cascade algorithm
+    vi: thuật toán tầng
+  home: C6/07-wavelets/05-wvlt-cascade
+  prerequisites: [refinement-equation]
+  mathlib: none
+- id: vanishing-moments
+  term:
+    en: vanishing moments
+    vi: mômen triệt tiêu
+  forms:
+    en: [vanishing moment]
+  home: C6/07-wavelets/06-wvlt-moments
+  prerequisites: [wavelet]
+  mathlib: none
+- id: daubechies-wavelet
+  term:
+    en: Daubechies wavelets
+    vi: sóng con Daubechies
+  forms:
+    en: [Daubechies wavelet]
+  home: C6/07-wavelets/07-wvlt-daubechies
+  prerequisites: [vanishing-moments, conjugate-mirror-filter]
+  mathlib: none
+- id: biorthogonal-wavelet
+  term:
+    en: biorthogonal wavelets
+    vi: sóng con song trực giao
+  forms:
+    en: [biorthogonal wavelet]
+  home: C6/07-wavelets/08-wvlt-lifting
+  prerequisites: [filter-bank]
+  mathlib: none
+- id: lifting-scheme
+  term:
+    en: lifting scheme
+    vi: sơ đồ nâng
+  home: C6/07-wavelets/08-wvlt-lifting
+  prerequisites: [filter-bank]
+  mathlib: none
+
 # C6 Signal Processing, Chapter 8: Image processing.
 - id: digital-image
   term:

@@ -2549,8 +2549,6 @@ symbols:
         meaning: the spread of a function f in L^2(R), the standard deviation of the density |f|^2/||f||^2, as \Delta(f)
       - scope: G6/10-fuchsian-groups
         meaning: the triangle group Delta(p, q, r) with the angles pi/p, pi/q, pi/r
-      - scope: C6/06-time-frequency
-        meaning: the spread of a function g in L^2(R), the standard deviation of the density |g|^2/||g||^2, as \Delta(g)
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -5194,8 +5192,6 @@ symbols:
         meaning: 'the motion after a stopping time at the time t, as W_t'
       - scope: N9/11-fourier-fundamental
         meaning: the wave kernel at the time t, a positive measure on R^n, as W_t
-      - scope: C6/06-time-frequency
-        meaning: the Wigner distribution of f, as W_f(x, \xi)
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -7246,8 +7242,6 @@ symbols:
         meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
       - scope: P4/11-brownian-paths
         meaning: the sum of the absolute increments of a path over steps of 2^{-n} up to t, as V_n(t)
-      - scope: C6/06-time-frequency
-        meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -8778,8 +8772,6 @@ symbols:
         meaning: the fundamental solution 1/(4 pi|x|) of -Delta on R^3
       - scope: P4/13-donsker
         meaning: 'the distribution function of the standard normal law'
-      - scope: C6/06-time-frequency
-        meaning: the analysis map of a frame, from a vector f to its coefficients <phi_n, f>
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -10552,9 +10544,6 @@ symbols:
     meaning: the set of the positive roots of a root system Phi for a base
     concept: positive-root
     volume: A9
-    local:
-      - scope: C6/06-time-frequency
-        meaning: the pseudoinverse of the analysis map of the short-time transform of records
   - latex: '\Phi^-'
     meaning: the set of the negative roots of a root system Phi for a base
     concept: positive-root
@@ -11488,24 +11477,3 @@ symbols:
     meaning: the coefficient n_p(D) of a point p in a divisor D on a curve
     concept: divisor-on-curve
     volume: G7
-  # C6 Signal Processing, Chapter 6
-  - latex: 'g_{x, \xi}'
-    meaning: the window g moved to the time x and the frequency xi
-    concept: short-time-fourier-transform
-    volume: C6
-  - latex: 'g_\sigma'
-    meaning: the Gaussian window with the spread sigma and the norm 1
-    concept: short-time-fourier-transform
-    volume: C6
-  - latex: '\tilde\varphi_{.}'
-    meaning: the vectors of the dual frame
-    concept: dual-frame
-    volume: C6
-  - latex: 'f_+'
-    meaning: the analytic signal f + iHf of a real function f
-    concept: analytic-signal
-    volume: C6
-  - latex: '\nu_f(.)'
-    meaning: the instantaneous frequency of f, as \nu_f(t)
-    concept: instantaneous-frequency
-    volume: C6
