@@ -29,7 +29,7 @@ $$ \sup_{B_{1/2}} |\nabla u| + \sup_{x \ne y \in B_{1/2}} \frac{|\nabla u(x) - \
 with universal constants $\gamma \in (0, 1)$ and $C$.
 :::
 
-The exponent is the one of @thm:eks-holder. The proof applies this theorem to the difference quotients $\frac1h (u(x + he) - u(x))$, which solve @eq:eks-difference. Then $h \to 0$ gives a bound of the Hölder norm of $\nabla u$ by its supremum on a larger ball. Interpolation and @lem:esc-absorb remove the supremum. The steps are @exr:eks-c1-proof. The left side does not see the size of $D^2 u$, although we assumed that $D^2 u$ is continuous.
+The exponent is the one of @thm:eks-holder. The proof applies this theorem to the difference quotients $\frac1h (u(x + he) - u(x))$, which solve @eq:eks-difference. Then $h \to 0$ gives a bound of the Hölder norm of $\nabla u$ by the supremum of $|\nabla u|$ on a larger ball. Interpolation and @lem:esc-absorb remove the supremum. The steps are @exr:eks-c1-proof. The left side does not see the size of $D^2 u$, although we assumed that $D^2 u$ is continuous.
 
 ## The second derivatives
 

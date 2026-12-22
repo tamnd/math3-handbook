@@ -7,7 +7,7 @@ title: "The Green's function of a rough operator"
 Hölder continuity compares two values of a solution. Here is a result of the same kind for a point source. The matrix $A$ is symmetric in this section, and $n \ge 3$. We state the results and do not prove them. No later chapter uses them.
 
 ::: example ex:edg-green-constant (A constant matrix)
-Let $A$ be a constant, symmetric and positive matrix. The substitution $x = A^{1/2} y$ turns $\operatorname{div}(A \nabla u)$ into the Laplacian in $y$. So the fundamental solution of $-\operatorname{div}(A \nabla)$ on $\mathbb{R}^n$ is
+Let $A$ be a constant, symmetric and positive definite matrix. The substitution $x = A^{1/2} y$ turns $\operatorname{div}(A \nabla u)$ into the Laplacian in $y$. So the fundamental solution of $-\operatorname{div}(A \nabla)$ on $\mathbb{R}^n$ is
 $$ \Phi_A(x) = \frac{1}{n (n - 2) \, \omega_n \sqrt{\det A}} \, \big( A^{-1} x \cdot x \big)^{\frac{2 - n}{2}} . $$ {#eq:edg-constant-green}
 Its level surfaces are ellipsoids. If $a_0 |\xi|^2 \le A \xi \cdot \xi \le a_1 |\xi|^2$, then $\frac{|x|^2}{a_1} \le A^{-1} x \cdot x \le \frac{|x|^2}{a_0}$. So $\Phi_A$ lies between two multiples of $|x|^{2-n}$, and the factors depend only on $n$, $a_0$ and $a_1$.
 :::
@@ -16,11 +16,11 @@ For a matrix that changes from point to point there is no formula. But the two b
 
 ::: remark rem:edg-green (Bounds for the Green's function)
 Let $U$ be bounded and connected. There is one function $G_A(x, y) > 0$ for $x \ne y$ in $U$ such that for each bounded $f$ the weak solution $u \in H_0^1(U)$ of $-\operatorname{div}(A \nabla u) = f$ is $u(x) = \int_U G_A(x, y) f(y) \, dy$. It is symmetric, and for $x \ne y$ in $U$
-$$ c \, |x - y|^{2 - n} \le G_A(x, y) \le C \, |x - y|^{2 - n} , \qquad \text{the left side if } |x - y| \le \tfrac12 \operatorname{dist}(y, \partial U) . $$ {#eq:edg-green}
+$$ c \, |x - y|^{2 - n} \le G_A(x, y) \le C \, |x - y|^{2 - n} , \qquad \text{the left inequality if } |x - y| \le \tfrac12 \operatorname{dist}(y, \partial U) . $$ {#eq:edg-green}
 The constants $c, C > 0$ depend only on $n$, $a_0$ and $a_1$. Littman, Stampacchia and Weinberger proved bounds of this kind in 1963 [@littman1963]. In the form @eq:edg-green they are in the paper of Grüter and Widman [@gruterwidman1982].
 :::
 
-The Hölder exponent of $u$ depends on $A$, and it can be tiny. The exponent $2 - n$ of the singularity does not depend on $A$ at all. Here is the reason. The flux of a unit charge through each small sphere around $y$ is $1$, and Harnack's inequality makes $G_A(\cdot, y)$ almost constant on each sphere $\{ |x - y| = r \}$. If its size there is $s(r)$, then the energy between the radii $r$ and $2r$ is about $r^{n-2} s(r)^2$. The same energy is the drop of $G_A$ times the flux, so it is about $s(r)$. The two agree if $s(r)$ is about $r^{2-n}$.
+The Hölder exponent of $u$ depends on $A$, and it can be tiny. The exponent $2 - n$ of the singularity does not depend on $A$ at all. Here is the reason. The flux of a unit charge through each small sphere around $y$ is $1$, and Harnack's inequality makes $G_A(\cdot, y)$ constant up to a bounded factor on each sphere $\{ |x - y| = r \}$. If its size there is $s(r)$, then the energy between the radii $r$ and $2r$ is about $r^{n-2} s(r)^2$. The same energy is the drop of $G_A$ times the flux, so it is about $s(r)$. The two agree if $s(r)$ is about $r^{2-n}$.
 
 ## The same regular points
 

@@ -68,7 +68,7 @@ The grains in @fig:edg-opening are not periodic. Each grain gets its material by
 
 ::: check chk:edg-homogenization
 1. Compute $\chi_e$ and $\bar A$ from @eq:edg-cell for $n = 1$.
-2. Which two sequences in @eq:edg-tartar converge only weakly, and why do they not appear in a product in the limit?
+2. Which two sequences in each equation of @eq:edg-tartar converge only weakly, and why does their product not appear in the limit?
 3. A checkerboard has the conductivities $1$ and $100$. Compare $\bar A$ with the bounds in @eq:edg-means.
 4. Does $\nabla u_\varepsilon \to \nabla u$ hold in the norm of $L^2(U)$?
 :::

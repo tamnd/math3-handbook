@@ -27,7 +27,7 @@ For $r > 0$ this field is smooth, and its divergence is $(a_1 \alpha^2 - a_0) \,
 :::
 
 ::: example ex:edg-four (Contrast 4 and contrast 9)
-For $a_0 = 1$ and $a_1 = 4$ the exponent is $\frac12$ (@fig:edg-sharp). The function $r^{1/2} \cos \theta$ is continuous, but its gradient is unbounded. For $a_1 = 9$ the exponent is $\frac13$. Heat flows easily along the rays and badly around the center. A ray on the warm side therefore stays warm far inside, and the whole difference is made up near the center.
+For $a_0 = 1$ and $a_1 = 4$ the exponent is $\frac12$ (@fig:edg-sharp). The function $r^{1/2} \cos \theta$ is continuous, but its gradient is unbounded. For $a_1 = 9$ the exponent is $\frac13$. Heat flows easily along the rays and badly around the center. A ray on the warm side therefore stays warm far inside, and a large part of the difference is made up near the center.
 :::
 
 ::: figure fig:edg-sharp {fig=n11-edg-sharp width=0.9}

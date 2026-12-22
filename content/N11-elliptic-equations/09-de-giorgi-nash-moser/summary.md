@@ -3,8 +3,8 @@ title: Summary
 ---
 
 - For a matrix $A$ that is only bounded, measurable and elliptic, a solution can be as rough as $r^\alpha \cos \theta$ with $\alpha = \sqrt{a_0 / a_1}$ (@prop:edg-sharp-exponent). No exponent can be true for all $A$ together.
-- Caccioppoli's inequality holds for $(u - k)_+$ at every height $k$ (@lem:edg-caccioppoli). With Sobolev's inequality it gives a recursion $y_{j+1} \le K b^j y_j^{1+\beta}$, and $y_j \to 0$ if $y_0$ is small (@lem:edg-fast-convergence). So a subsolution is bounded by its mean square (@thm:edg-bounded).
-- A function with finite energy pays for each step from one level to another (@lem:edg-isoperimetric). So if $w \le 1$, and $w \le 0$ on a part of definite size, then $w \le 1 - \eta$ in the smaller ball (@lem:edg-oscillation).
+- Caccioppoli's inequality holds for $(u - k)_+$ at every height $k$ (@lem:edg-caccioppoli). With Sobolev's inequality it gives a recursion $y_{j+1} \le K b^j y_j^{1+\beta}$, and $y_j \to 0$ if $y_0$ is small (@lem:edg-fast-convergence). So a subsolution is bounded by a multiple of its mean of order $2$ (@thm:edg-bounded).
+- A function with finite energy pays for each step from one level to another (@lem:edg-isoperimetric). So if a subsolution $w$ has $w \le 1$, and $w \le 0$ on a part of definite size, then $w \le 1 - \eta$ in the smaller ball (@lem:edg-oscillation).
 - Every weak solution is Hölder continuous, and the exponent depends only on $n$, $q$, $a_0$ and $a_1$ (@thm:edg-holder). The oscillation loses a fixed part from ball to ball.
 - A supersolution $u \ge 0$ satisfies $m_p(u, B_{R/2}) \le C \inf_{B_{R/2}} u$ for $0 < p < \frac{n}{n-2}$ (@thm:edg-weak-harnack), and a solution $u \ge 0$ satisfies $\max_K u \le C \min_K u$ (@thm:edg-harnack). A solution on $\mathbb{R}^n$ that is bounded from below is constant (@cor:edg-liouville).
 - If the complement of $U$ fills a fixed part of each small ball around each boundary point, then solutions with Hölder continuous boundary values are Hölder continuous on $\bar U$ (@thm:edg-boundary). Eigenfunctions are bounded in every bounded domain (@prop:edg-eigenfunctions).

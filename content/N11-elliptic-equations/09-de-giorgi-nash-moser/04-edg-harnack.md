@@ -92,7 +92,7 @@ $$ \sup_{B_r(x)} u \le C \, m_p(u, B_{2r}(x)) \le C \inf_{B_{2r}(x)} u . $$ {#eq
 Let $|x - y| \le r$ and $B_{4r}(y) \subset U$. Then $B_r(y) \subset B_{2r}(x)$, and so $\inf_{B_{2r}(x)} u \le \sup_{B_r(y)} u \le C \inf_{B_{2r}(y)} u$. A connected compact set in $U$ that contains $K$ is covered by finitely many balls $B_r$ of one radius $r$ with $B_{4r} \subset U$. So any two points of $K$ are joined by a chain with a bounded number of steps $\le r$. For $U = B_R$ and $K = \bar B_{R/2}$ take $r = \frac R8$ and chains on segments, with at most $8$ steps.
 :::
 
-This is **Harnack's inequality for weak solutions**. It gives the decay in @thm:edg-holder again, without right side. Let $\omega(R)$ be the oscillation of $u$ in $B_R$. Both $\sup_{B_R} u - u$ and $u - \inf_{B_R} u$ are solutions $\ge 0$ in $B_R$. We apply @eq:edg-harnack-local to both and add the two inequalities. The result is
+This is **Harnack's inequality for weak solutions**. It gives the decay in @thm:edg-holder again, without right side. Let $\omega(R)$ be the oscillation of $u$ in $B_R$. Both $\sup_{B_R} u - u$ and $u - \inf_{B_R} u$ are solutions $\ge 0$ in $B_R$. We apply @eq:edg-harnack with $K = \bar B_{R/2}$ to both and add the two inequalities. The result is
 $$ \omega(R) + \omega(\tfrac R2) \le C \big( \omega(R) - \omega(\tfrac R2) \big) , \qquad \text{so} \quad \omega(\tfrac R2) \le \frac{C - 1}{C + 1} \, \omega(R) . $$ {#eq:edg-harnack-decay}
 
 ::: corollary cor:edg-liouville (Liouville's theorem)

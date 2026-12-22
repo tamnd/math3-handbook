@@ -38,7 +38,7 @@ $$ \varphi(x) = K \big( g(|x|^2) - (4n)^{-\alpha/2} \big) , \qquad K = \frac{2}{
 :::
 
 ::: figure fig:eks-barrier {fig=n11-eks-barrier width=0.85}
-The barrier @eq:eks-barrier in the plane as a function of $|x|$, on a logarithmic scale, for $\frac{a_1}{a_0} = 1$ (lower curve at $0$) and $\frac{a_1}{a_0} = 2$ (upper curve). It is a power for $|x| \ge \frac14$. It is $2$ at the corners of $Q_3$, where $|x| = \frac{3}{\sqrt2}$, and $0$ for $|x| = 2 \sqrt2$. The heights at $0$ are $985$ and about $91000$.
+The barrier @eq:eks-barrier in the plane as a function of $|x|$, on a logarithmic scale, for $\frac{a_1}{a_0} = 1$ (lower curve at $0$) and $\frac{a_1}{a_0} = 2$ (upper curve). It is a power minus a constant for $|x| \ge \frac14$. It is $2$ at the corners of $Q_3$, where $|x| = \frac{3}{\sqrt2}$, and $0$ for $|x| = 2 \sqrt2$. The heights at $0$ are $985$ and about $91000$.
 :::
 
 ## The measure estimate
