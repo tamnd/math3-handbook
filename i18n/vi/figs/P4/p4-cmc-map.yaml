@@ -1,0 +1,9 @@
+# The labels of figs/P4/p4-cmc-map.py in Vietnamese.
+'$\text{irreducible}$': '$\text{tối giản}$'
+'$\text{transient}$': '$\text{tạm thời}$'
+'$\text{recurrent}$': '$\text{hồi quy}$'
+'$\text{null recurrent}$': '$\text{hồi quy không}$'
+'$\text{positive recurrent}$': '$\text{hồi quy dương}$'
+'$\text{ergodic theorem}$': '$\text{định lý ergodic}$'
+'$\text{by excursions}$': '$\text{qua các chuyến đi}$'
+'$\text{if aperiodic, by coupling}$': '$\text{nếu không tuần hoàn, qua ghép cặp}$'

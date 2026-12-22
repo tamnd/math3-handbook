@@ -1,0 +1,12 @@
+key: lawlersokal1988
+type: article
+authors: [Gregory F. Lawler, Alan D. Sokal]
+title: "Bounds on the L^2 spectrum for Markov chains and Markov processes: a generalization of Cheeger's inequality"
+journal: Transactions of the American Mathematical Society
+volume: 309
+number: 2
+pages: 557-580
+year: 1988
+doi: 10.1090/S0002-9947-1988-0930082-9
+open: true
+note: A version of Cheeger's inequality for reversible and nonreversible Markov chains on general state spaces.
