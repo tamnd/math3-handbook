@@ -482,7 +482,7 @@ G4 Chapter 5 chose these words. The registry gives trường vectơ trên đa t�
 | isolated zero | không điểm cô lập |
 | Hartman-Grobman theorem | định lý Hartman-Grobman |
 
-G4 Chapter 6 chose these words. The registry gives phân thớ vectơ, tầm thường hóa địa phương, hàm chuyển, điều kiện đối chu trình, đồng cấu phân thớ, lát cắt của phân thớ, khung địa phương, phân thớ tầm thường, khả song, tổng Whitney, phân thớ kéo lùi, phân thớ pháp, lân cận ống, phân thớ chính tắc and hàm dán. The registry "phân thớ pháp" also replaces "phân thớ pháp tuyến" in the G4 front matter; "pháp tuyến" stays only for normal vectors and normal lines.
+G4 Chapter 6 chose these words. The registry gives phân thớ vectơ, tầm thường hóa địa phương, hàm chuyển, điều kiện đối chu trình, đồng cấu phân thớ, lát cắt của phân thớ, khung địa phương, phân thớ tầm thường, khả song, tổng Whitney, phân thớ kéo lùi, phân thớ pháp, lân cận ống, phân thớ tự nhiên (tautological bundle; it was phân thớ chính tắc until G6 Chapter 5, which needs that name for the canonical bundle) and hàm dán. The registry "phân thớ pháp" also replaces "phân thớ pháp tuyến" in the G4 front matter; "pháp tuyến" stays only for normal vectors and normal lines.
 
 | English | Vietnamese |
 |---|---|
@@ -2314,7 +2314,7 @@ A7 Chapter 2 (localization) and the G6 front and back matter chose these words. 
 
 | English | Vietnamese |
 |---|---|
-| split; inert; ramified | phân rã; trơ; rẽ nhánh |
+| split; inert; ramified | phân rã; trơ; phân nhánh (rẽ nhánh until A7 Chapter 5) |
 | Stellenring | “vành của một vị trí” |
 | fibre ring; canonical map | vành thớ; ánh xạ chính tắc |
 | locally free; presentation matrix | tự do địa phương; ma trận biểu diễn |
@@ -2359,6 +2359,20 @@ A7 Chapter 4 (primary decomposition) chose these words. The registry gives phân
 | primes belonging to $I$ | các iđêan nguyên tố thuộc về $I$ |
 | factorial ring; derivative across the line | miền phân tích duy nhất; đạo hàm ngang |
 
+A7 Chapter 5 (integral extensions) chose these words. The registry gives phần tử nguyên, mở rộng nguyên, đại số hữu hạn, bao đóng nguyên, miền đóng nguyên, tính nằm trên, tính đi lên, tính đi xuống and tính không so sánh được. A ramified prime is phân nhánh, as in chỉ số phân nhánh of the registry; A7 Chapters 1 and 2 said rẽ nhánh until this chapter, and rẽ nhánh stays for the branch point of G6.
+
+| English | Vietnamese |
+|---|---|
+| equation of integral dependence; module-finite | phương trình phụ thuộc nguyên; hữu hạn như môđun |
+| algebra of finite type; determinant trick | đại số kiểu hữu hạn; mẹo định thức |
+| lies over; residue degree; ramified | nằm trên; bậc thặng dư; phân nhánh |
+| discriminant; dual lattice; trace form | biệt thức; lưới đối ngẫu; dạng vết |
+| double cover; diagonalizable; clearing denominators | phủ hai lá; chéo hóa được; khử mẫu số |
+| normal domain; valuation ring | miền chuẩn tắc; vành định giá |
+| Noether normalization; Zariski's lemma | phép chuẩn hóa Noether; bổ đề Zariski |
+| $\mathbb{Z}$-span; strict step (Mathlib) | bao tuyến tính trên $\mathbb{Z}$; bước ngặt |
+| squarefree; Nullstellensatz | không có nhân tử bình phương; Nullstellensatz |
+
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 
 | English | Vietnamese |
@@ -2392,6 +2406,41 @@ G6 Chapter 2 (branched coverings and the Riemann-Hurwitz formula) chose these wo
 | quotient sphere; fundamental region; right cosets | mặt cầu thương; miền cơ bản; các lớp ghép phải |
 | centralizer; abelianization; commutator subgroup | tâm hóa tử; abel hóa; nhóm con hoán tử |
 | semilocally simply connected; $n$-cycle | nửa địa phương đơn liên; chu trình độ dài $n$ |
+
+G6 Chapter 3 (differential forms on surfaces) chose these words. The registry gives vi phân chỉnh hình, vi phân phân hình, thặng dư của vi phân phân hình, định lý thặng dư trên mặt Riemann compact, chu kỳ của 1-dạng đóng, dạng kiểu (1, 0), dạng kiểu (0, 1) and toán tử Dolbeault.
+
+| English | Vietnamese |
+|---|---|
+| star operator; pullback; local primitive | toán tử sao; kéo lùi; nguyên hàm địa phương |
+| period map; elliptic integral; Abelian integral | ánh xạ chu kỳ; tích phân eliptic; tích phân Abel |
+| arithmetic-geometric mean | trung bình cộng-nhân |
+
+G6 Chapter 4 (harmonic differentials and the Hodge decomposition) chose these words. The registry gives vi phân điều hòa, 1-dạng bình phương khả tích, bổ đề Weyl, phân tích Hodge trên mặt compact, vi phân loại hai, vi phân loại ba and nguyên lý Dirichlet. Completion is bổ sung đầy đủ throughout, as in the concept completion, and a lattice is lưới. The curl in the exercise after Weyl (1940) is rot, as in N2.
+
+| English | Vietnamese |
+|---|---|
+| Dirichlet energy; projection theorem; parallelogram law | năng lượng Dirichlet; định lý hình chiếu; luật hình bình hành |
+| pairing; bump form, bump function; radial weight | phép ghép cặp; dạng bướu, hàm bướu; trọng số xuyên tâm |
+| logarithmic potential; difference quotient; dipole | thế vị lôgarit; tỉ sai phân; lưỡng cực |
+| stream line; source and sink; steady flow | đường dòng; nguồn và hố; dòng chảy dừng |
+| minimizing sequence; weak form; weak solution | dãy cực tiểu hóa; dạng yếu; nghiệm yếu |
+| discrete model; tolerance; sweep | mô hình rời rạc; dung sai; lượt quét |
+| dense; foot of the perpendicular; cutoff function | trù mật; chân đường vuông góc; hàm cắt |
+| admissible function; regularity theorem | hàm chấp nhận được; định lý về tính chính quy |
+
+G6 Chapter 5 (divisors and line bundles) chose these words. A line bundle is phân thớ đường, as in the registry entries phân thớ đường chỉnh hình, phân thớ đường của ước and bậc của phân thớ đường; the front and back matter of G6 now say phân thớ đường too, in place of phân thớ đường thẳng, which G4 keeps. The tautological bundle is phân thớ tự nhiên in every volume, and phân thớ chính tắc is kept for the canonical bundle. The registry entry tautological-bundle and the vi text of G4 Chapter 6 changed from phân thớ chính tắc to phân thớ tự nhiên with this chapter (the canonical line bundle of Milnor and Stasheff, which is the same bundle, is phân thớ đường thẳng tự nhiên there).
+
+| English | Vietnamese |
+|---|---|
+| local equation; tautological bundle; hermitian metric | phương trình địa phương; phân thớ tự nhiên; mêtric Hermite |
+| Fubini-Study metric; curvature; common refinement | mêtric Fubini-Study; độ cong; phủ chung mịn hơn |
+| frame; covector; base point free | khung; đối vectơ; không có điểm cơ sở |
+| rational normal curve; twisted cubic; smooth plane cubic | đường cong chuẩn tắc hữu tỉ; đường bậc ba xoắn; đường bậc ba phẳng trơn |
+| chord construction; immersion; embedding | phép dựng bằng dây cung; phép dìm; phép nhúng |
+| two to one; affine part; quadric | hai đối một; phần afin; mặt bậc hai |
+| discrete valuation; field of functions; gaps | định giá rời rạc; trường các hàm; các khoảng trống |
+| skyscraper sheaf; subsheaf; sheaf cohomology | bó chọc trời; bó con; đối đồng điều bó |
+| stereographic projection; partial fractions | phép chiếu nổi; phân thức đơn giản |
 
 ### 5.13 Lie algebras (A9)
 
