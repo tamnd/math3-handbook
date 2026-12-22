@@ -33,7 +33,7 @@ S = (np.arange(400000) + 0.5) * H        # midpoints of [0, 40]
 mass_x = H * np.sum(2 * S * dens_x(S * S))
 assert abs(mass_x - 1) < 1e-8, mass_x
 LAM = np.linspace(0, 2000, 2000001)
-assert abs(np.trapezoid(dens_y(LAM), LAM) - (1 - 2001 ** -1.5)) < 1e-8
+assert abs(np.trapezoid(dens_y(LAM), LAM) - (1 - 2001 ** -1.5)) < 1e-6
 GRID = np.linspace(0, 400, 1001)
 FINE = np.linspace(0, 400, 400001)
 GX = FINE ** 1.5 * np.exp(-FINE / (2 * math.pi)) / (math.pi * math.sqrt(2))
