@@ -84,4 +84,4 @@ def colombian(left, right):
     for p, k in zip(PTS_R, COL_R):
         dot(right, p, k)
     right.label(A, "A", pos="below left")
-    right.label(B, "B", pos="above")
+    right.label(B, "B", pos="above", halo=True)

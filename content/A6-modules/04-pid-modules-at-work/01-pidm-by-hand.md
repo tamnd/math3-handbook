@@ -4,11 +4,11 @@ title: The Smith normal form by hand
 
 ## The tools
 
-Let $R$ be a principal ideal domain. By @thm:snf-smith every $n \times k$ matrix $A$ over $R$ is equivalent to a matrix $D = PAQ$ in Smith normal form, with $P$ and $Q$ invertible, and @alg:snf-smith finds $D$, $P$ and $Q$ when $R$ is $\mathbb{Z}$ or $F[x]$. The diagonal entries $d_1 \mid d_2 \mid \dots$ of $D$ give the module that $A$ presents:
+Let $R$ be a principal ideal domain. By @thm:snf-smith every $n \times k$ matrix $A$ over $R$ is equivalent to a matrix $D = PAQ$ in Smith normal form, with $P$ and $Q$ invertible. By hand or by program, @alg:snf-smith finds $D$, $P$ and $Q$ when $R$ is $\mathbb{Z}$ or $F[x]$. The diagonal entries $d_1 \mid d_2 \mid \dots$ of $D$ give the module that $A$ presents:
 $$ R^n / AR^k \cong R/(d_1) \oplus \dots \oplus R/(d_r) \oplus R^{n - r} , $$ {#eq:pidm-presented}
 where $r$ is the rank of $D$. A summand $R/(d_i)$ with $d_i$ a unit is $0$.
 
-This section runs the algorithm by hand on five matrices. We use the elementary operations of A4, which give a matrix equivalent to the first in the sense of @def:snf-equivalent: swap two rows or two columns, add a multiple of one row (or column) to another, and multiply a row or a column by a unit. We write $R_i$ for row $i$ and $C_j$ for column $j$, so that $R_2 - 4R_1$ means "subtract $4$ times row $1$ from row $2$". The product of the row moves, applied to $I_n$ in the same order, is $P$, and the product of the column moves, applied to $I_k$, is $Q$.
+This section runs the algorithm by hand on five matrices. We use the elementary operations of A4, which give a matrix equivalent to the first in the sense of @def:snf-equivalent. They swap two rows or two columns, add a multiple of one row (or column) to another, or multiply a row or a column by a unit. We write $R_i$ for row $i$ and $C_j$ for column $j$, so that $R_2 - 4R_1$ means "subtract $4$ times row $1$ from row $2$". The product of the row moves, applied to $I_n$ in the same order, is $P$, and the product of the column moves, applied to $I_k$, is $Q$.
 
 To check a result, use @prop:snf-minors. Let $\Delta_j(A)$ be a gcd of the $j \times j$ minors of $A$. Then $d_1 d_2 \cdots d_j \sim \Delta_j(A)$, so $d_1 \sim \Delta_1$ and $d_j \sim \Delta_j / \Delta_{j-1}$ while $\Delta_{j-1} \neq 0$. @fig:pidm-opening shows the first run, on the matrix of @ex:pidm-diag-246.
 

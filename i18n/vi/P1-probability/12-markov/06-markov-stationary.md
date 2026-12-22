@@ -1,7 +1,7 @@
 ---
 title: Phân phối dừng
 source: content/P1-probability/12-markov/06-markov-stationary.md
-source_hash: "82da6bd3"
+source_hash: "24333ab4"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,10 +92,10 @@ Với xích thời tiết và $\delta = 10^{-12}$, phương thức dừng sau 35
 
 ## Không gian trạng thái vô hạn
 
-Trên một tập vô hạn $S$, một xích tối giản không nhất thiết có phân phối dừng. Bước ngẫu nhiên đơn giản trên $\mathbb{Z}$ không có phân phối dừng nào. Phương trình @eq:markov-stationary cho nó là $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$, nên $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$: các hiệu là hằng, và $\pi(j) = a + bj$. Một phân phối không âm với mọi $j$, nên $b = 0$, và khi đó $\sum_j \pi(j)$ bằng 0 hoặc $\infty$, không bao giờ bằng 1. Câu trả lời tổng quát là: một xích tối giản trên một tập đếm được có phân phối dừng khi và chỉ khi các trạng thái của nó hồi quy dương, và khi đó phân phối là duy nhất và được cho bởi @eq:markov-kac [@norris1997]. Bước ngẫu nhiên trên $\mathbb{Z}$ là hồi quy không (@ex:markov-walk-null), và đó là lý do nó không có phân phối dừng.
+Trên một tập vô hạn $S$, một xích tối giản không nhất thiết có phân phối dừng. Bước ngẫu nhiên đơn giản trên $\mathbb{Z}$ không có phân phối dừng nào. Phương trình @eq:markov-stationary cho nó là $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$, nên $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$: các hiệu là hằng, và $\pi(j) = a + bj$. Một phân phối không âm với mọi $j$, nên $b = 0$, và khi đó $\sum_j \pi(j)$ bằng 0 hoặc $\infty$, không bao giờ bằng 1. Câu trả lời tổng quát như sau. Một xích tối giản trên một tập đếm được có phân phối dừng khi và chỉ khi các trạng thái của nó hồi quy dương, và khi đó phân phối là duy nhất và được cho bởi @eq:markov-kac [@norris1997]. Bước ngẫu nhiên trên $\mathbb{Z}$ là hồi quy không (@ex:markov-walk-null), và đó là lý do nó không có phân phối dừng.
 
 ::: pitfall pit:markov-stationary-not-limit
-Một phân phối dừng không nhất thiết là một giới hạn. Xích Ehrenfest có phân phối dừng $\frac18(1, 3, 3, 1)$ với $M = 3$, nhưng từ trạng thái 0 phân phối của $X_n$ không hội tụ: tại các thời điểm chẵn xích ở trong $\{0, 2\}$, và tại các thời điểm lẻ ở trong $\{1, 3\}$. Ngoài ra, một xích không tối giản có thể có nhiều phân phối dừng. Trong xích của @ex:markov-classes, khối lượng điểm tại 5 là dừng, và phân phối đều trên $\{3, 4\}$ cũng vậy.
+Một phân phối dừng không nhất thiết là một giới hạn. Xích Ehrenfest có phân phối dừng $\frac18(1, 3, 3, 1)$ với $M = 3$. Nhưng từ trạng thái 0, phân phối của $X_n$ không hội tụ: tại các thời điểm chẵn xích ở trong $\{0, 2\}$, và tại các thời điểm lẻ ở trong $\{1, 3\}$. Ngoài ra, một xích không tối giản có thể có nhiều phân phối dừng. Trong xích của @ex:markov-classes, khối lượng điểm tại 5 là dừng, và phân phối đều trên $\{3, 4\}$ cũng vậy.
 :::
 
 ::: check chk:markov-stationary

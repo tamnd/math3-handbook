@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N4-ordinary-differential-equations/11-phase-plane/exercises.md
-source_hash: "a960abd5"
+source_hash: "4202ad2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Vẽ chân dung pha của một hệ phẳng do bạn chọn, cùng với các �
 :::
 
 ::: exercise exr:phpl-lean {level=2 lean=true}
-Chứng minh trong Lean, bằng `HasDerivAt` và `ring`, rằng năng lượng $H(x, y) = \frac12 y^2 - \cos x$ của con lắc có đạo hàm $0$ dọc theo mỗi nghiệm của $x' = y$, $y' = -\sin x$, và suy ra rằng nó không đổi dọc theo mỗi nghiệm xác định trên $\mathbb{R}$.
+Chứng minh trong Lean, bằng `HasDerivAt` và `ring`, rằng năng lượng $H(x, y) = \frac12 y^2 - \cos x$ của con lắc có đạo hàm $0$ dọc theo mỗi nghiệm của $x' = y$, $y' = -\sin x$. Suy ra rằng nó không đổi dọc theo mỗi nghiệm xác định trên $\mathbb{R}$.
 :::
 
 ::: lean exr:phpl-lean
@@ -137,7 +137,7 @@ Bài tập này chứng minh @lem:phpl-hopf bằng phương pháp của Hopf [@h
 $$ F(s, t) = \frac{\gamma(t) - \gamma(s)}{\lVert \gamma(t) - \gamma(s) \rVert} \ \text{với} \ s < t , \ (s, t) \ne (0, 1) , \qquad F(s, s) = \frac{\gamma'(s)}{\lVert \gamma'(s) \rVert} , \qquad F(0, 1) = -\frac{\gamma'(0)}{\lVert \gamma'(0) \rVert} . $$
 
 1. Chứng tỏ rằng $F \colon T \to S^1$ liên tục.
-2. Chứng tỏ rằng số vòng quấn của $\gamma'$ bằng độ thay đổi của một góc liên tục của $F$ dọc theo đường chéo từ $(0, 0)$ tới $(1, 1)$, chia cho $2\pi$, và nó bằng độ thay đổi dọc theo hai cạnh từ $(0, 0)$ tới $(0, 1)$ và từ $(0, 1)$ tới $(1, 1)$.
+2. Chứng tỏ rằng số vòng quấn của $\gamma'$ bằng độ thay đổi của một góc liên tục của $F$ dọc theo đường chéo từ $(0, 0)$ tới $(1, 1)$, chia cho $2\pi$. Chứng tỏ rằng nó bằng độ thay đổi dọc theo hai cạnh từ $(0, 0)$ tới $(0, 1)$ và từ $(0, 1)$ tới $(1, 1)$.
 3. Chứng tỏ rằng trên cạnh thứ nhất $F$ nằm trong nửa mặt phẳng trên đóng và chạy từ $(1, 0)$ tới $(-1, 0)$, còn trên cạnh thứ hai nó nằm trong nửa mặt phẳng dưới đóng và chạy từ $(-1, 0)$ tới $(1, 0)$. Kết luận rằng số vòng quấn bằng $1$.
 4. Trường hợp theo chiều kim đồng hồ suy ra như thế nào?
 :::

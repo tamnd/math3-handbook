@@ -1,7 +1,7 @@
 ---
 title: Phép tính λ có kiểu đơn giản
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "2923b857"
+source_hash: "cd98390b"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Phán đoán $\Gamma \vdash M : A$ dùng ký hiệu $\vdash$ của F2, nơi $\Ga
 
 Điều kiện $x \notin \operatorname{dom}(\Gamma)$ ở ${\to}\mathrm{I}$ không tốn gì, vì các hạng thức được xét sai khác tương đương α: biến ràng buộc của $\lambda x{:}A.M$ có thể được đổi tên thành một biến ngoài $\operatorname{dom}(\Gamma)$ trước khi quy tắc được áp dụng. Vậy $x : o \vdash \lambda x{:}o \to o.x : (o \to o) \to o \to o$ được suy dẫn như phán đoán cho $\lambda x'{:}o \to o.x'$.
 
-@fig:stlc-rules trình bày ba quy tắc. Mỗi quy tắc có một dạng hạng thức ở dưới vạch, nên quy tắc cuối của một phép suy dẫn của $\Gamma \vdash M : A$ được xác định bởi dạng của $M$. Các quy tắc là hướng cú pháp. Đây là điều làm cho bộ kiểm tra của F4 là một thuật toán: để tìm kiểu của $M$, hãy áp dụng quy tắc duy nhất khớp với $M$, và tìm kiểu của các phần của $M$ theo cùng cách đó.
+@fig:stlc-rules trình bày ba quy tắc. Mỗi quy tắc có một dạng hạng thức ở dưới vạch, nên quy tắc cuối của một phép suy dẫn của $\Gamma \vdash M : A$ được xác định bởi dạng của $M$. Các quy tắc là hướng cú pháp. Đây là điều làm cho bộ kiểm tra của F4 là một thuật toán. Để tìm kiểu của $M$, hãy áp dụng quy tắc duy nhất khớp với $M$, và tìm kiểu của các phần của $M$ theo cùng cách đó.
 
 ::: figure fig:stlc-rules {fig=f7-stlc-rules width=1.0}
 Ba quy tắc của phép tính λ có kiểu đơn giản. Mỗi hộp có các tiền đề ở trên vạch và kết luận ở dưới vạch. Dạng của hạng thức trong kết luận, một biến, một $\lambda$ hay một phép áp dụng, chọn quy tắc; kiểu của kết luận được dựng từ các kiểu của các tiền đề.
@@ -51,7 +51,7 @@ Ba quy tắc của phép tính λ có kiểu đơn giản. Mỗi hộp có các 
 
 Đây là phép suy dẫn của $\vdash \lambda f{:}o \to o.\lambda x{:}o.f(f x) : (o \to o) \to o \to o$, với $\Gamma$ là ngữ cảnh $f : o \to o, x : o$:
 $$ \dfrac{\dfrac{\dfrac{\dfrac{}{\Gamma \vdash f : o \to o}\ \mathrm{var} \qquad \dfrac{\dfrac{}{\Gamma \vdash f : o \to o}\ \mathrm{var} \quad \dfrac{}{\Gamma \vdash x : o}\ \mathrm{var}}{\Gamma \vdash f x : o}\ {\to}\mathrm{E}}{\Gamma \vdash f(f x) : o}\ {\to}\mathrm{E}}{f : o \to o \vdash \lambda x{:}o.f(f x) : o \to o}\ {\to}\mathrm{I}}{\vdash \lambda f{:}o \to o.\lambda x{:}o.f(f x) : (o \to o) \to o \to o}\ {\to}\mathrm{I} $$
-Đọc từ dưới lên, mỗi bước lấy quy tắc duy nhất khớp với hạng thức: ${\to}\mathrm{I}$ hai lần cho hai $\lambda$, việc này chuyển $f$ và $x$ vào ngữ cảnh, rồi ${\to}\mathrm{E}$ cho mỗi phép áp dụng và var cho mỗi biến. Phép suy dẫn có hình dạng của cây của hạng thức, như @fig:stlc-opening cho thấy.
+Đọc từ dưới lên, mỗi bước lấy quy tắc duy nhất khớp với hạng thức. Quy tắc ${\to}\mathrm{I}$ được dùng hai lần cho hai $\lambda$, việc này chuyển $f$ và $x$ vào ngữ cảnh, rồi ${\to}\mathrm{E}$ cho mỗi phép áp dụng và var cho mỗi biến. Phép suy dẫn có hình dạng của cây của hạng thức, như @fig:stlc-opening cho thấy.
 
 ::: algorithm alg:stlc-check (Kiểm tra kiểu theo phong cách Church)
 Đầu vào: một ngữ cảnh $\Gamma$ và một hạng thức $M$ theo phong cách Church. Đầu ra: một phép suy dẫn của $\Gamma \vdash M : A$ với một $A$ nào đó, hoặc quy tắc thất bại.
@@ -124,7 +124,7 @@ Theo phong cách Church một hạng thức mang các kiểu của các biến r
 @fig:stlc-church-curry cho thấy một hạng thức theo cả hai phong cách. Hạng thức phong cách Curry có kiểu $\alpha \to \beta \to \alpha$, với các biến kiểu, và mọi kiểu mà nó có đều có dạng $A \to B \to A$. Lean làm việc theo phong cách Church: trong `fun (x : Nat) => x` kiểu của biến ràng buộc là một phần của hạng thức. Nhưng Lean cũng cho người dùng bỏ kiểu đi, như trong `fun x => x + 1`, và khi đó bộ tinh chế tìm ra kiểu, như @sec:stlc-inference làm cho các hạng thức phong cách Curry. Chương 5 thêm các kiểu $\forall \alpha.\,A$ cho phép một hạng thức phong cách Church đại diện cho mọi kiểu $A \to A$ của hàm đồng nhất cùng một lúc.
 
 ::: figure fig:stlc-church-curry {fig=f7-stlc-church-curry width=1.0}
-Một hạng thức theo hai phong cách. Trái: theo phong cách Church, $\lambda x{:}o.\lambda y{:}o \to o.x$ có đúng một kiểu, $o \to (o \to o) \to o$. Phải: bản xóa kiểu $\lambda x.\lambda y.x$ của nó theo phong cách Curry có kiểu tổng quát nhất $\alpha \to \beta \to \alpha$, kiểu chính của nó theo nghĩa của @sec:stlc-inference, và mỗi kiểu của nó nhận được bằng cách đặt các kiểu vào chỗ $\alpha$ và $\beta$; kiểu Church ở bên trái là trường hợp $\alpha := o$, $\beta := o \to o$.
+Một hạng thức theo hai phong cách. Trái: theo phong cách Church, $\lambda x{:}o.\lambda y{:}o \to o.x$ có đúng một kiểu, $o \to (o \to o) \to o$. Phải: bản xóa kiểu $\lambda x.\lambda y.x$ của nó theo phong cách Curry có kiểu tổng quát nhất $\alpha \to \beta \to \alpha$, kiểu chính của nó theo nghĩa của @sec:stlc-inference. Mỗi kiểu của nó nhận được bằng cách đặt các kiểu vào chỗ $\alpha$ và $\beta$. Kiểu Church ở bên trái là trường hợp $\alpha := o$, $\beta := o \to o$.
 :::
 
 ## Tích và tổng

@@ -123,7 +123,7 @@ An integer solution is a solution modulo every $N$. Conversely, let $D = PAQ$ be
 
 ::: solution exr:pidm-critical-tree
 1. Row $u$ of $L_q$ has $1$ in place $u$ and, if $w \neq q$, $-1$ in place $w$. If $w = q$, row and column $u$ are already $(1)$ and zeros. If $w \neq q$, add column $u$ to column $w$, and then row $u$ to row $w$. Row and column $u$ become $(1)$ and zeros, and the entry $(w, w)$ becomes $\deg w - 1$, the degree of $w$ in $T - u$. The rest is $L_q(T - u)$.
-2. By induction on the number of vertices, $L_q(T)$ has Smith form $I$: for the tree with one edge, $L_q = (1)$. So $K(T) = 0$ and, by @thm:pidm-recurrent-group, $T$ has one recurrent configuration. The configuration $m$ with $m_v = \deg v - 1$ is recurrent: after adding $\beta$, the vertices fire in order of their distance to $q$, starting with the neighbours of $q$, since each vertex receives one chip from its neighbour nearer to $q$ and then has $\deg v$ chips; each vertex fires once.
+2. By induction on the number of vertices, $L_q(T)$ has Smith form $I$: for the tree with one edge, $L_q = (1)$. So $K(T) = 0$ and, by @thm:pidm-recurrent-group, $T$ has one recurrent configuration. The configuration $m$ with $m_v = \deg v - 1$ is recurrent. After adding $\beta$, the vertices fire in order of their distance to $q$, starting with the neighbours of $q$. Indeed each vertex receives one chip from its neighbour nearer to $q$ and then has $\deg v$ chips. Each vertex fires once.
 :::
 
 ::: solution exr:pidm-recurrence-module

@@ -6,7 +6,7 @@ title: Notes
 
 Projective modules appeared in number theory before they had a name. Steinitz studied the finitely generated modules over the ring of integers of a number field in 1911 [@steinitz1911]. He showed that each such module without torsion is a direct sum of ideals, and that $I \oplus J \cong R \oplus IJ$, which is @thm:proj-steinitz. So the ideal classes measure how far these modules are from free.
 
-Free resolutions are older still. Hilbert's paper of 1890 on the theory of algebraic forms [@hilbert1890] proved the basis theorem and the syzygy theorem: the relations among the generators of a module over a polynomial ring have relations of their own, and the chain stops after at most $n$ steps for $n$ variables.
+Free resolutions are older still. Hilbert's paper of 1890 on the theory of algebraic forms [@hilbert1890] proved the basis theorem and the syzygy theorem. The latter says that the relations among the generators of a module over a polynomial ring have relations of their own, and the chain stops after at most $n$ steps for $n$ variables.
 
 Cartan and Eilenberg named projective modules in *Homological Algebra* [@cartaneilenberg1956], with the lifting property as the definition, and built derived functors on projective resolutions. Kaplansky proved in 1958 that projective modules over a local ring are free, also without the condition of finite generation [@kaplansky1958]; @exr:proj-kaplansky is the finitely generated case.
 

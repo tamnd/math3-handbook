@@ -85,7 +85,7 @@ Let $M = \lambda x{:}o \to o.3_o(2_o\,x)$, with $3_o$ as in @exr:stlc-tower-coun
 
 1. Find the redexes of $M$ and their degrees, and the pair $(d, n)$.
 2. Contract the leftmost redex of degree $d$, and show that the new term has the pair $(d, n + 1)$.
-3. Prove that the proof of @thm:stlc-weak-normalization works for every strategy that contracts a redex of the largest degree with no redex of that degree inside it, and that the redex of the largest degree that starts furthest to the right is one.
+3. Prove that the proof of @thm:stlc-weak-normalization works for every strategy that contracts a redex of the largest degree with no redex of that degree inside it. Then prove that the redex of the largest degree that starts furthest to the right is such a redex.
 :::
 
 ::: exercise exr:stlc-products {level=3}

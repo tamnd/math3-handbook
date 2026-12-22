@@ -1,7 +1,7 @@
 ---
 title: Công thức là kiểu
 source: content/F7-type-theory/03-curry-howard/02-cuho-correspondence.md
-source_hash: "a739442d"
+source_hash: "b4ca741e"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Ngữ cảnh $\Gamma$ là một danh sách các biến khác nhau với các cô
 4. Với các quy tắc khác, dùng cách dựng hạng thức mà bảng trong @sec:cuho-connectives cho, theo cùng cách.
 5. Nếu $D$ dùng RAA, thất bại: phép suy dẫn không phải là trực giác.
 
-Ánh xạ ngược lại, từ một hạng thức chứng minh $M$ với $\Delta \vdash M : A$ tới một phép suy dẫn, gán cho các biến của $\Delta$ các nhãn $1, 2, \dots$ theo thứ tự và cho mỗi $\lambda$ nhãn tự do kế tiếp, từ ngoài vào trong, và đảo ngược các bước 1 tới 4.
+Ánh xạ ngược lại đi từ một hạng thức chứng minh $M$ với $\Delta \vdash M : A$ tới một phép suy dẫn. Nó gán cho các biến của $\Delta$ các nhãn $1, 2, \dots$ theo thứ tự và cho mỗi $\lambda$ nhãn tự do kế tiếp, từ ngoài vào trong, và đảo ngược các bước 1 tới 4.
 :::
 
 Hàm `Extract` của gói là ánh xạ thứ nhất.
@@ -161,9 +161,9 @@ Hạng thức nói chứng minh trong một dòng: cho $x_3 : p \to q$, $x_2 : \
 :::
 
 ::: proof
-Phần 1 chứng minh bằng quy nạp theo $D$, và ta cho các trường hợp của phép kéo theo. Nếu $D$ là một giả thiết của $B$, thì $M$ là một biến mà $\Delta$ gán kiểu $B$, và quy tắc var suy dẫn ra $\Delta \vdash M : B$. Nếu $D$ kết thúc bằng ${\to}\mathrm{I}^{n}$ với kết luận $B \to C$, thì phép suy dẫn tiền đề $D_1$ của $C$ có hạng thức $M_1$ với $\Delta_1 \vdash M_1 : C$ theo giả thiết quy nạp, trong đó $\Delta_1$ liệt kê các giả thiết mở của $D_1$. Các giả thiết mở có nhãn $n$ của nó có công thức $B$ theo điều kiện phụ của ${\to}\mathrm{I}$, nên $\Delta_1$ là $\Delta$ với $x_n : B$ được thêm vào (hoặc chính $\Delta$, nếu $D_1$ không có giả thiết như thế, và khi đó phép làm yếu, @prop:stlc-weakening, thêm nó vào). Quy tắc ${\to}\mathrm{I}$ cho $\Delta \vdash \lambda x_n{:}B.M_1 : B \to C$. Nếu $D$ kết thúc bằng ${\to}\mathrm{E}$, hai phép suy dẫn tiền đề cho $\Delta_1 \vdash M_1 : B \to C$ và $\Delta_2 \vdash M_2 : B$, cả hai ngữ cảnh là các phần của $\Delta$, và phép làm yếu cùng ${\to}\mathrm{E}$ cho $\Delta \vdash M_1 M_2 : C$. Bước gán cho hai giả thiết mở có công thức khác nhau các biến khác nhau giữ cho $\Delta$ là một ngữ cảnh.
+Phần 1 chứng minh bằng quy nạp theo $D$, và ta cho các trường hợp của phép kéo theo. Nếu $D$ là một giả thiết của $B$, thì $M$ là một biến mà $\Delta$ gán kiểu $B$, và quy tắc var suy dẫn ra $\Delta \vdash M : B$. Nếu $D$ kết thúc bằng ${\to}\mathrm{I}^{n}$ với kết luận $B \to C$, thì phép suy dẫn tiền đề $D_1$ của $C$ có hạng thức $M_1$ với $\Delta_1 \vdash M_1 : C$ theo giả thiết quy nạp, trong đó $\Delta_1$ liệt kê các giả thiết mở của $D_1$. Các giả thiết mở có nhãn $n$ của nó có công thức $B$ theo điều kiện phụ của ${\to}\mathrm{I}$. Do đó $\Delta_1$ là $\Delta$ với $x_n : B$ được thêm vào (hoặc chính $\Delta$, nếu $D_1$ không có giả thiết như thế, và khi đó phép làm yếu, @prop:stlc-weakening, thêm nó vào). Quy tắc ${\to}\mathrm{I}$ cho $\Delta \vdash \lambda x_n{:}B.M_1 : B \to C$. Nếu $D$ kết thúc bằng ${\to}\mathrm{E}$, hai phép suy dẫn tiền đề cho $\Delta_1 \vdash M_1 : B \to C$ và $\Delta_2 \vdash M_2 : B$, cả hai ngữ cảnh là các phần của $\Delta$, và phép làm yếu cùng ${\to}\mathrm{E}$ cho $\Delta \vdash M_1 M_2 : C$. Bước gán cho hai giả thiết mở có công thức khác nhau các biến khác nhau giữ cho $\Delta$ là một ngữ cảnh.
 
-Phần 2 chứng minh bằng quy nạp theo phép suy dẫn của $\Delta \vdash M : A$, và mỗi quy tắc định kiểu trở thành quy tắc logic cùng tên: var thành một lá với nhãn của biến, ${\to}\mathrm{I}$ cho $\lambda x{:}B.M_1$ thành quy tắc ${\to}\mathrm{I}$ với nhãn của $x$, quy tắc này rút bỏ các lá của $x$ và không lá nào khác, vì nhãn của các biến khác nhau thì khác nhau, và ${\to}\mathrm{E}$ thành quy tắc ${\to}\mathrm{E}$. Phần 3 đúng vì mỗi bước của một ánh xạ hoàn tác một bước của ánh xạ kia.
+Phần 2 chứng minh bằng quy nạp theo phép suy dẫn của $\Delta \vdash M : A$, và mỗi quy tắc định kiểu trở thành quy tắc logic cùng tên. Quy tắc var trở thành một lá với nhãn của biến, và ${\to}\mathrm{E}$ trở thành quy tắc ${\to}\mathrm{E}$. Quy tắc ${\to}\mathrm{I}$ cho $\lambda x{:}B.M_1$ trở thành quy tắc ${\to}\mathrm{I}$ với nhãn của $x$, quy tắc này rút bỏ các lá của $x$ và không lá nào khác, vì nhãn của các biến khác nhau thì khác nhau. Phần 3 đúng vì mỗi bước của một ánh xạ hoàn tác một bước của ánh xạ kia.
 :::
 
 ::: theorem thm:cuho-curry-howard (Tương ứng Curry-Howard)

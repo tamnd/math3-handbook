@@ -2,7 +2,7 @@
 40 m and the bottom of the lake at 15 m. Measured from the lake surface instead, the same places are at 50, 0 and
 -25 m. The step from one place to another is the same on both scales."""
 
-from mhb.figlib import FULL, figure, tint
+from mhb.figlib import FILL, FULL, figure, tint
 from s10kit_bz import vline
 
 TOP, LAKE, BOTTOM = 90, 40, 15
@@ -30,7 +30,7 @@ def reference(c):
     x = 7.1
     c.path([(x, Yr(-40) - 0.0), (x, Yr(60) + 0.15)], color="ink", width=0.7, arrow="<->")
     c.polygon([(x - 0.09, Yr(-40)), (x + 0.09, Yr(-40)), (x + 0.09, Yr(0)), (x - 0.09, Yr(0))],
-              fill=tint("accent", 0.9), color=tint("accent", 0.9), width=0.1)
+              fill=tint("accent", 0.9), color=tint("accent", 0.9), width=0.1, layer=FILL)
     for v in range(-40, 61, 10):
         c.path([(x - 0.08, Yr(v)), (x + 0.08, Yr(v))], color="ink", width=0.9 if v == 0 else 0.6)
     for v, lab in ((TOP - LAKE, "50"), (0, "0"), (BOTTOM - LAKE, "-25")):

@@ -44,7 +44,7 @@ Let $G$ be a connected graph with $n \geq 2$ vertices.
 
 For the square with a diagonal of @ex:lap-square, with the edges $12$, $23$, $34$, $41$ and $13$, deleting the vertex $4$ gives
 $$ L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}, \qquad \det L_4 = 8 , $$
-and deleting the vertex $2$ gives a different matrix with determinant $8$ as well. The entries $-1$ of $L_4$ are units, so $\Delta_1 = 1$, and $\Delta_2 = 1$ too (the minor of the rows $1, 2$ and the columns $2, 3$ is $1 + 2 = 3$, and the minor of the rows $1, 2$ and the columns $1, 2$ is $5$). So $K(G) \cong \mathbb{Z}/8$. @exr:pidm-square-diagonal finds this by moves.
+and deleting the vertex $2$ gives a different matrix with determinant $8$ as well. The entries $-1$ of $L_4$ are units, so $\Delta_1 = 1$, and $\Delta_2 = 1$ too. Indeed the minor of the rows $1, 2$ and the columns $2, 3$ is $1 + 2 = 3$, and the minor of the rows $1, 2$ and the columns $1, 2$ is $5$. So $K(G) \cong \mathbb{Z}/8$. @exr:pidm-square-diagonal finds this by moves.
 
 ::: algorithm alg:pidm-critical (The critical group of a graph)
 Input: a connected graph $G$ on the vertices $1, \dots, n$, by its list of edges. Output: the invariant factors $d_i > 1$ of $K(G)$ and its order.
@@ -107,13 +107,13 @@ The stable configuration that a run ends at does not depend on the order of the 
 A stable configuration $c$ on the vertices $v \neq q$ is *recurrent* when the following test succeeds: add to each $c_v$ the number of edges from $v$ to $q$, and stabilize. The test succeeds when every vertex $v \neq q$ fires exactly once.
 :::
 
-This is the burning test of Dhar. The name comes from a fire that starts at $q$: a vertex burns when it has at least as many chips as it has edges that the fire has not yet reached, and $c$ is recurrent when the fire reaches every vertex.
+This is the burning test of Dhar. The name comes from a fire that starts at $q$. A vertex burns when it has at least as many chips as it has edges that the fire has not yet reached. The configuration $c$ is recurrent when the fire reaches every vertex.
 
 ::: theorem thm:pidm-recurrent-group (The recurrent configurations)
 Let $G$ be connected, with a sink $q$. Each coset of $L_q\mathbb{Z}^{n-1}$ in $\mathbb{Z}^{n-1}$ contains exactly one recurrent configuration. So the number of recurrent configurations is $|K(G)| = \det L_q$.
 :::
 
-We do not prove the theorem; see [@biggs1999] and @exr:pidm-sandpile. On the cycle $C_4$ with the sink $4$, a stable configuration puts $0$ or $1$ chip on each of the vertices $1, 2, 3$, and the recurrent ones are the four with at most one empty vertex (@exr:pidm-cycle-four), in agreement with $K(C_4) \cong \mathbb{Z}/4$. On $C_5$ with the vertices $0, \dots, 4$ and the sink $4$, the configuration $(3, 0, 1, 0)$ on the vertices $0, 1, 2, 3$ is not stable; one firing of the vertex $0$ makes it $(1, 1, 1, 0)$, which is stable.
+We do not prove the theorem; see [@biggs1999] and @exr:pidm-sandpile. On the cycle $C_4$ with the sink $4$, a stable configuration puts $0$ or $1$ chip on each of the vertices $1, 2, 3$. The recurrent ones are the four with at most one empty vertex (@exr:pidm-cycle-four), in agreement with $K(C_4) \cong \mathbb{Z}/4$. On $C_5$ with the vertices $0, \dots, 4$ and the sink $4$, the configuration $(3, 0, 1, 0)$ on the vertices $0, 1, 2, 3$ is not stable; one firing of the vertex $0$ makes it $(1, 1, 1, 0)$, which is stable.
 
 ::: check chk:pidm-critical
 1. Find the reduced Laplacian of the path with three vertices, with $q$ an end vertex, and its critical group.

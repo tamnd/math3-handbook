@@ -6024,6 +6024,123 @@
     vi: [các số Nielsen]
   home: G5/12-lefschetz/05-lef-tori
   prerequisites: [lefschetz-fixed-point-theorem, homotopy]
+- id: complex-chart
+  term:
+    en: complex chart
+    vi: bản đồ phức
+  forms:
+    en: [complex charts]
+    vi: [các bản đồ phức]
+  home: G6/01-riemann-surfaces/02-rsurf-charts
+  prerequisites: [holomorphic-function, transition-map, smooth-atlas]
+- id: holomorphic-atlas
+  term:
+    en: holomorphic atlas
+    vi: tập bản đồ chỉnh hình
+  forms:
+    en: [holomorphic atlases]
+    vi: [các tập bản đồ chỉnh hình]
+  home: G6/01-riemann-surfaces/02-rsurf-charts
+  prerequisites: [complex-chart, maximal-atlas]
+- id: complex-structure
+  term:
+    en: complex structure
+    vi: cấu trúc phức
+  forms:
+    en: [complex structures]
+    vi: [các cấu trúc phức]
+  home: G6/01-riemann-surfaces/02-rsurf-charts
+  prerequisites: [holomorphic-atlas]
+- id: riemann-surface
+  term:
+    en: Riemann surface
+    vi: mặt Riemann
+  forms:
+    en: [Riemann surfaces]
+    vi: [các mặt Riemann]
+  home: G6/01-riemann-surfaces/02-rsurf-charts
+  prerequisites: [complex-structure, hausdorff-space, second-countable, top-connected-space]
+- id: meromorphic-function-surface
+  term:
+    en: meromorphic function on a Riemann surface
+    vi: hàm phân hình trên mặt Riemann
+  forms:
+    en: [meromorphic functions on a Riemann surface]
+    vi: [các hàm phân hình trên mặt Riemann]
+  home: G6/01-riemann-surfaces/04-rsurf-functions
+  prerequisites: [riemann-surface, meromorphic-function, order-of-pole]
+- id: holomorphic-map
+  term:
+    en: holomorphic map
+    vi: ánh xạ chỉnh hình
+  forms:
+    en: [holomorphic maps]
+    vi: [các ánh xạ chỉnh hình]
+  home: G6/01-riemann-surfaces/05-rsurf-maps
+  prerequisites: [riemann-surface, holomorphic-function]
+- id: biholomorphic-map
+  term:
+    en: biholomorphic map
+    vi: ánh xạ song chỉnh hình
+  forms:
+    en: [biholomorphic maps]
+    vi: [các ánh xạ song chỉnh hình]
+  home: G6/01-riemann-surfaces/05-rsurf-maps
+  prerequisites: [holomorphic-map]
+- id: local-normal-form
+  term:
+    en: local normal form
+    vi: dạng chuẩn tắc địa phương
+  forms:
+    en: []
+    vi: []
+  home: G6/01-riemann-surfaces/05-rsurf-maps
+  prerequisites: [holomorphic-map, order-of-zero]
+- id: smooth-affine-plane-curve
+  term:
+    en: smooth affine plane curve
+    vi: đường cong phẳng afin trơn
+  forms:
+    en: [smooth affine plane curves]
+    vi: [các đường cong phẳng afin trơn]
+  home: G6/01-riemann-surfaces/06-rsurf-affine-curves
+  prerequisites: [riemann-surface, implicit-function]
+- id: smooth-projective-plane-curve
+  term:
+    en: smooth projective plane curve
+    vi: đường cong phẳng xạ ảnh trơn
+  forms:
+    en: [smooth projective plane curves]
+    vi: [các đường cong phẳng xạ ảnh trơn]
+  home: G6/01-riemann-surfaces/07-rsurf-projective-curves
+  prerequisites: [smooth-affine-plane-curve, complex-projective-space, homogeneous-coordinates]
+- id: fermat-curve
+  term:
+    en: Fermat curve
+    vi: đường cong Fermat
+  forms:
+    en: [Fermat curves]
+    vi: [các đường cong Fermat]
+  home: G6/01-riemann-surfaces/07-rsurf-projective-curves
+  prerequisites: [smooth-projective-plane-curve]
+- id: klein-quartic
+  term:
+    en: Klein quartic
+    vi: đường bậc bốn Klein
+  forms:
+    en: []
+    vi: []
+  home: G6/01-riemann-surfaces/07-rsurf-projective-curves
+  prerequisites: [smooth-projective-plane-curve]
+- id: genus-riemann-surface
+  term:
+    en: genus of a compact Riemann surface
+    vi: giống của mặt Riemann compact
+  forms:
+    en: []
+    vi: []
+  home: G6/01-riemann-surfaces/08-rsurf-genus
+  prerequisites: [riemann-surface, surface-classification-theorem, euler-characteristic-cw]
 - id: ramification-index
   term:
     en: ramification index

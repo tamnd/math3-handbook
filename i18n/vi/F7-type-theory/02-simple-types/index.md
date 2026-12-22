@@ -1,7 +1,7 @@
 ---
 title: "Kiểu đơn giản và chứng minh chuẩn hóa của Tait"
 source: content/F7-type-theory/02-simple-types/index.md
-source_hash: "d63be450"
+source_hash: "8bb1cadc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chương 1 kết thúc với một vấn đề. Trong phép tính không định
 Hạng thức $\lambda f{:}o \to o.\lambda x{:}o.f(f x)$ và kiểu của nó. Trái: phép suy dẫn định kiểu; mỗi dòng là một phán đoán định kiểu, và mỗi vạch ngang là một quy tắc, với tên của quy tắc ở bên phải. Phải: cây của hạng thức, với kiểu của mỗi nút. Hai hình có cùng hình dạng: mỗi nút của cây là kết luận của một quy tắc.
 :::
 
-Chương này định nghĩa phép tính λ có kiểu đơn giản, trong đó các kiểu được dựng từ các kiểu cơ sở bằng mũi tên, và phán đoán định kiểu $\Gamma \vdash M : A$, phán đoán nói rằng hạng thức $M$ có kiểu $A$ khi các biến tự do của nó có các kiểu mà $\Gamma$ liệt kê. Các kiểu được giữ nguyên qua phép rút gọn β, và một hạng thức không định kiểu đóng có một kiểu thì có một kiểu chính, mà mọi kiểu của nó đều là trường hợp riêng của kiểu đó; phép hợp nhất của Robinson tính ra nó. Các định lý chính nói về tính chuẩn hóa. Mọi hạng thức có kiểu đều có một dạng chuẩn tắc, theo một chứng minh mà Turing đã viết ra, chứng minh chọn các redex theo kích thước của các kiểu của chúng. Mọi phép rút gọn của một hạng thức có kiểu đều dừng, theo phương pháp của Tait, với một vị từ trên các hạng thức cho mỗi kiểu. Mục cuối hỏi các hạng thức có kiểu tính được gì: trên các số Church, chỉ các đa thức mở rộng, một lớp hàm nhỏ. Gói Go `examples/F7/stlc` kiểm tra các hạng thức và in ra các phép suy dẫn của chúng, suy ra các kiểu chính với một nhật ký của phép hợp nhất, và chuẩn hóa các hạng thức với bậc của mỗi redex, để mọi kiểu và mọi phép rút gọn trong văn bản đều có thể được kiểm tra trên máy tính.
+Chương này định nghĩa phép tính λ có kiểu đơn giản, trong đó các kiểu được dựng từ các kiểu cơ sở bằng mũi tên. Chương cũng định nghĩa phán đoán định kiểu $\Gamma \vdash M : A$, phán đoán nói rằng hạng thức $M$ có kiểu $A$ khi các biến tự do của nó có các kiểu mà $\Gamma$ liệt kê. Các kiểu được bảo toàn qua phép rút gọn β, và một hạng thức không định kiểu đóng có một kiểu thì có một kiểu chính, mà mọi kiểu của nó đều là trường hợp riêng của kiểu đó; phép hợp nhất của Robinson tính ra nó. Các định lý chính nói về tính chuẩn hóa. Mọi hạng thức có kiểu đều có một dạng chuẩn tắc, theo một chứng minh mà Turing đã viết ra, chứng minh chọn các redex theo kích thước của các kiểu của chúng. Mọi phép rút gọn của một hạng thức có kiểu đều dừng, theo phương pháp của Tait, với một vị từ trên các hạng thức cho mỗi kiểu. Mục cuối hỏi các hạng thức có kiểu tính được gì: trên các số Church, chỉ các đa thức mở rộng, một lớp hàm nhỏ. Gói Go `examples/F7/stlc` kiểm tra các hạng thức và in ra các phép suy dẫn của chúng, suy ra các kiểu chính với một nhật ký của phép hợp nhất, và chuẩn hóa các hạng thức với bậc của mỗi redex. Nhờ gói này, mọi kiểu và mọi phép rút gọn trong văn bản đều có thể được kiểm tra trên máy tính.
 
 ## Mục tiêu
 

@@ -24,7 +24,7 @@ assert h(0) == -1 and h(2) == 7
 
 @figure("s17-eo-reciprocal", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt="Left: the two branches of y = 1 over x, one in the first quadrant and one in the third. Right: the cubic y = x cubed plus 1 through (0, 1), and a dashed copy through (0, -1), its half turn about the origin.")
 def reciprocal(a, b):
-    a.axes(-3.5, 3.5, -3.5, 3.5, xticks=[-1, 1, 3], yticks=[-3, -1, 1, 3], yticklabels=["", "-1", "1", "3"])
+    a.axes(-3.5, 3.5, -3.5, 3.5, xticks=[-1, 1, 3], yticks=[-3, -1, 1, 3], yticklabels=["", "-1", "1", "3"], halo=True)
     a.label((0, -3), "-3", pos="right", size="footnotesize", gap=2.6)
     a.function(lambda x: 1 / x, -3.5, -0.29, color="ink")
     a.function(lambda x: 1 / x, 0.29, 3.5, color="ink")
@@ -35,7 +35,7 @@ def reciprocal(a, b):
     # the two graphs cross the x-axis at -1 and 1 and are flat at (0, 1) and (0, -1): the labels -1 and 1 of x
     # go above the axis, on the side away from the graphs, and the y-axis keeps only -3 and 3
     b.axes(-2.2, 2.2, -3.5, 3.5, xticks=[-2, -1, 1, 2], yticks=[-3, -1, 1, 3], xticklabels=["-2", "", "", "2"],
-           yticklabels=["-3", "", "", "3"])
+           yticklabels=["-3", "", "", "3"], halo=True)
     b.label((-1, 0), "-1", pos="above left", size="footnotesize", gap=2.6)
     b.label((1, 0), "1", pos="above left", size="footnotesize", gap=2.6)
     b.function(g, -2, 2, color="ink", ymax=3.5)

@@ -64,7 +64,7 @@ def point_value(c1, c2):
     for c in (c1, c2):
         c.view(-2.6, 2.9, -3.6, 3.6)
         c.axes(-2.3, 2.3, -3.2, 3.2, xlabel="x", ylabel="", xticks=XS, yticks=[-3, -2, -1, 1, 2, 3],
-               zero="", grid=False)
+               zero="", grid=False, halo=True)
     curve(c1, A, "ink")
     curve(c1, B, "accent", "dashed")
     for x, a, b in zip(XS, VA, VB):

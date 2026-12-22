@@ -1,0 +1,12 @@
+key: cohen1950
+type: article
+authors: [I. S. Cohen]
+title: Commutative rings with restricted minimum condition
+journal: Duke Mathematical Journal
+volume: 17
+number: 1
+year: 1950
+pages: 27-42
+doi: 10.1215/S0012-7094-50-01704-2
+open: false
+note: Proves that a commutative ring is Noetherian when its prime ideals are finitely generated, and studies the rings in which every proper quotient by a nonzero ideal is Artinian.

@@ -47,7 +47,7 @@ On the states $1, 2, 3, 4, 5$ let the chain go from 1 to 2 or 3 with probability
 The chain of @ex:markov-classes. The boxes are its three communicating classes. The closed classes $\{3, 4\}$ and $\{5\}$ are shaded: once the chain is in one of them, it stays there. The class $\{1, 2\}$ is not closed, and the chain leaves it for good.
 :::
 
-The classes and the arrows between them form a directed graph with no directed cycle. If an arrow went from class $C$ to class $D$ and a walk came back from $D$ to $C$, then the states of $C$ and $D$ would communicate, and $C$ and $D$ would be one class. So a finite chain always has a closed class: start in a class and follow arrows out of classes; no class repeats, so after finitely many moves the walk stops in a class with no arrow out.
+The classes and the arrows between them form a directed graph with no directed cycle. Suppose that an arrow went from class $C$ to class $D$ and a walk came back from $D$ to $C$. Then the states of $C$ and $D$ would communicate, and $C$ and $D$ would be one class. So a finite chain always has a closed class. Start in a class and follow arrows out of classes; no class repeats, so after finitely many moves the walk stops in a class with no arrow out.
 
 ## The period of a state
 

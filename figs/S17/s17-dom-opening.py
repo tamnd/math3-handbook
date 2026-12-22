@@ -26,10 +26,10 @@ def opening(a, b):
     a.text((1.5, 5.4), "input", size="footnotesize", color="muted")
     a.text((8.5, 5.4), "output", size="footnotesize", color="muted")
     a.caption = "the machine"
-    b.axes(-3, 6, -2, 14, xticks=[2, 4], yticks=[4, 8, 12], grid=True)
+    b.axes(-3, 6, -2, 14, xticks=[2, 4], yticks=[4, 8, 12], grid=True, halo=True)
     b.function(f, -2.5, 5.5, color="ink")
     for p in PAIRS:
         b.point(p, color="accent")
-    b.label((5, 13), "(5, 13)", pos="left", size="footnotesize")
+    b.label((5, 13), "(5, 13)", pos="left", size="footnotesize", halo=True)
     b.label((-2, -1), "(-2, -1)", pos="below right", size="footnotesize")
     b.caption = "the points (input, output)"

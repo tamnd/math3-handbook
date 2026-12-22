@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D4-probabilistic-method/06-dependent-random-choice/solutions.md
-source_hash: "3a86e163"
+source_hash: "416760cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ Với phần 1, `cliqueFree_of_card_lt` cho khẳng định thứ nhất, và kh
 import Mathlib.Combinatorics.SimpleGraph.Clique
 import Mathlib.Combinatorics.SimpleGraph.DegreeSum
 import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open SimpleGraph Finset
 

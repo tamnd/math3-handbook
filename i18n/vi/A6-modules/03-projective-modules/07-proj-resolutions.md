@@ -1,7 +1,7 @@
 ---
 title: Giải thức
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "4cff30f2"
+source_hash: "353a0145"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ là khớp. Vậy nó là một giải thức tự do của $k$ có độ dài $
 Phức Koszul $0 \to R \to R^2 \to R \to k \to 0$ trên $R = k[x, y]$, với các ánh xạ $(-y, x)^{\mathsf{T}}$ và $(x\ y)$. Các ảnh $xR$ và $yR$ phủ mọi đơn thức trừ $1$, điều này cho đối hạt nhân $k$. Chúng chồng lên nhau ở $xyR$, đẳng cấu với $\ker (x\ y) = R(-y, x)$, và đó là ảnh của ánh xạ thứ nhất.
 :::
 
-Giải thức @eq:proj-koszul là trường hợp $n = 2$ của một phép dựng tổng quát. Với các phần tử $x_1, \dots, x_n$ của một vành giao hoán $R$, **phức Koszul** có lũy thừa ngoài $\Lambda^p R^n$ ở bậc $p$, được định nghĩa như trong A2 cho không gian vectơ (chứng minh của @thm:wedge-basis cho cơ sở $e_S$ của $\Lambda^p R^n$ nguyên văn như vậy), và vi phân của nó là
+Giải thức @eq:proj-koszul là trường hợp $n = 2$ của một phép dựng tổng quát. Với các phần tử $x_1, \dots, x_n$ của một vành giao hoán $R$, **phức Koszul** có lũy thừa ngoài $\Lambda^p R^n$ ở bậc $p$, được định nghĩa như trong A2 cho không gian vectơ. Chứng minh của @thm:wedge-basis cho cơ sở $e_S$ của $\Lambda^p R^n$ nguyên văn như vậy. Vi phân của phức là
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 trong đó dấu mũ đánh dấu nhân tử bị bỏ đi. Với $n = 2$, nó biến $e_1 \wedge e_2$ thành $x_1e_2 - x_2e_1$ và $e_i$ thành $x_i$, đó chính là @eq:proj-koszul. Với $R = k[x_1, \dots, x_n]$, phức Koszul của $x_1, \dots, x_n$ là một giải thức tự do của $k$ có độ dài $n$. Hilbert đã chứng minh rằng không môđun nào cần nhiều hơn thế [@hilbert1890].
 

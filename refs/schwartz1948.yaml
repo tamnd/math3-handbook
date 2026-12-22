@@ -1,0 +1,11 @@
+key: schwartz1948
+type: article
+authors: [Laurent Schwartz]
+title: "Théorie des distributions et transformation de Fourier"
+journal: Annales de l'université de Grenoble, Section sciences mathématiques et physiques, nouvelle série
+volume: 23
+year: 1948
+pages: 7-24
+url: http://www.numdam.org/item/AUG_1947-1948__23__7_0/
+open: true
+note: In French. The volume is dated 1947-1948. Section 3 defines the space (S) of functions that are indefinitely differentiable and decrease rapidly with all their derivatives, and Section 4 shows that the Fourier transform maps it onto itself and extends to the tempered distributions. Free on Numdam.

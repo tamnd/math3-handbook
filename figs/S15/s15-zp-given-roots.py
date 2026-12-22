@@ -13,7 +13,7 @@ for a, *_ in A:
 
 @figure("s15-zp-given-roots", size=(HALF, 2.6), aspect="auto", alt="Three parabolas through the same two points of the x-axis, 1 and 4. Two open upwards, one narrower than the other, and one opens downwards.")
 def given_roots(c):
-    c.axes(-0.5, 5.5, -4, 5, xticks=[1, 2, 3, 4, 5], yticks=[-2, 2, 4], grid=True)
+    c.axes(-0.5, 5.5, -4, 5, xticks=[1, 2, 3, 4, 5], yticks=[-2, 2, 4], grid=True, halo=True)
     for a, col, dash, name in A:
         c.function(lambda x, a=a: a * (x - 1) * (x - 4), -0.3, 5.3, ymax=4.8, color=col, dash=dash)
     c.label((5.15, 4.4), "a = 1", pos="right", size="footnotesize")

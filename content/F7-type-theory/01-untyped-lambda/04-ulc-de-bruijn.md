@@ -128,7 +128,9 @@ To print a term with indices, each $\lambda$ needs a name again. The package kee
 1. input: a named term $M$ as a string
 2. parse $M$ into its tree, with the conventions on brackets of @sec:ulc-terms
 3. translate the tree to indices by @def:ulc-de-bruijn, keeping the list $\Gamma$ of the names of the $\lambda$ nodes above the current place
-4. to print a term with indices, walk its tree with a list of the names given to the $\lambda$ nodes above; at a $\lambda$ take its hint, and add a prime while the hint is the name of a variable that occurs in the body and is bound outside this $\lambda$ or free; at an index $i$ print the name number $i$ from the end of the list
+4. to print a term with indices, walk its tree with a list of the names given to the $\lambda$ nodes above
+5. at a $\lambda$ take its hint, and add a prime while the hint is the name of a variable that occurs in the body and is bound outside this $\lambda$ or free
+6. at an index $i$ print the name number $i$ from the end of the list
 :::
 
 ```go file=examples/F7/ulc/term.go region=toindex

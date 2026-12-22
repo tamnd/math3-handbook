@@ -14,7 +14,7 @@ assert 2 ** 3 < 10 < 2 ** 4
 def halo_axes(c, *args, **kw):
     """Draw the axes and put a halo under each tick label, because the curves cross them."""
     n0 = len(c.items)
-    c.axes(*args, **kw)
+    c.axes(*args, **kw, halo=True)
     for it in c.items[n0:]:
         if it["kind"] == "label":
             it["halo"] = True
@@ -29,5 +29,5 @@ def fig(c):
     c.label((1.6, 2 ** 1.6), "y = 2^x", pos="above left", color="accent")
     c.segment((X, 0), (X, 10), color="muted", dash="dotted")
     c.point((X, 10), color="ink")
-    c.points([(3, 8), (4, 16)], labels=["(3, 8)", "(4, 16)"], pos=["above left", "right"], size="footnotesize")
+    c.points([(3, 8), (4, 16)], labels=["(3, 8)", "(4, 16)"], pos=["above left", "right"], size="footnotesize", halo=True)
     c.label((X, 4.5), r"\log_2 10 \approx 3.32", pos="left", size="footnotesize")
