@@ -2400,6 +2400,18 @@ A7 Chapter 5 (integral extensions) chose these words. The registry gives phần 
 | $\mathbb{Z}$-span; strict step (Mathlib) | bao tuyến tính trên $\mathbb{Z}$; bước ngặt |
 | squarefree; Nullstellensatz | không có nhân tử bình phương; Nullstellensatz |
 
+A7 Chapter 6 (Hilbert's Nullstellensatz) chose these words. The registry gives đại số affine, bổ đề Zariski, định lý không điểm Hilbert (định lý không điểm yếu, mạnh), thủ thuật Rabinowitsch, vành tọa độ, chuẩn hóa Noether and vành Jacobson. The home chapter follows the registry, so the rule of A7 Chapter 2 that Nullstellensatz stays in German ends here: the index gives the German name once, and the running text of A7 Chapters 1 and 2, the front matter and the back matter now say định lý không điểm too. An English book title keeps its word.
+
+| English | Vietnamese |
+|---|---|
+| certificate; radical membership | chứng chỉ; tiêu chuẩn thuộc căn |
+| vanishing ideal; zero locus; closed point | iđêan triệt tiêu; tập không điểm; điểm đóng |
+| coordinate functions; linear form; total degree | hàm tọa độ; dạng tuyến tính; bậc toàn phần |
+| change of variables; substitution; finite projection | phép đổi biến; phép thế; phép chiếu hữu hạn |
+| height; maximal chain; catenary | độ cao; xích tối đại; vành *catenary* |
+| Hilbert ring; structure map | vành Hilbert; ánh xạ cấu trúc |
+| double contact; doubly exponential; Gaussian elimination | tiếp xúc kép; hàm mũ kép; phép khử Gauss |
+
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 
 | English | Vietnamese |
