@@ -51,7 +51,7 @@ def bound(n, r2, d):
 
 FIELDS = [(r"\mathbb{Q}(\sqrt{-5})", [5, 0, 1], 1, -20), (r"\mathbb{Q}(\sqrt{-23})", [6, -1, 1], 1, -23),
           (r"\mathbb{Q}(\sqrt{10})", [-10, 0, 1], 0, 40), (r"\mathbb{Q}(\sqrt{-14})", [14, 0, 1], 1, -56),
-          (r"\mathbb{Q}(\sqrt{-30})", [30, 0, 1], 1, -120), (r"\mathbb{Q}(\sqrt[3]{7})", [-7, 0, 0, 1], 1, -1323),
+          (r"\mathbb{Q}(\sqrt{-30})", [30, 0, 1], 1, -120), (r"\mathbb{Q}(\sqrt[3\mkern2mu]{7})", [-7, 0, 0, 1], 1, -1323),
           (r"\mathbb{Q}(\zeta_7)", [1] * 7, 3, -7 ** 5)]
 ROWS = []
 for name, f, r2, d in FIELDS:
