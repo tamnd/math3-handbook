@@ -37,7 +37,7 @@ $G$ is linear, and with $u = G f$, $\lVert G f \rVert_q^2 = \langle G f, f \rang
 
 So closed forms bounded below and self-adjoint operators bounded below correspond one to one. We call $A$ the operator of $q$, and $q$ the closed form of $A$. Its domain $Q(q) = D((A - m)^{1/2})$ is the form domain of $A$, written $Q(A)$. The domain of the operator is usually hard to describe and the form domain easy, as on the L-shape.
 
-When $q$ is bounded on its form domain, which is then a Hilbert space $V$, the map $G$ of the proof is the solution operator of the theorem of Lax and Milgram (@thm:hilb-lax-milgram): $v = G f$ is the solution of $q(u, v) = \langle u, f \rangle$ for all $u \in V$.
+When $q$ is bounded on its form domain, which is then a Hilbert space $V$, the map $G$ of the proof is the solution operator of the theorem of Lax and Milgram (@thm:hilb-lax-milgram). There $v = G f$ is the solution of $q(u, v) = \langle u, f \rangle$ for all $u \in V$.
 
 ## The form as a limit
 
