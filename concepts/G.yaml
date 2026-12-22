@@ -8819,3 +8819,134 @@
   home: G13/04-fibre-products/08-fpr-geometric
   prerequisites: [base-change-of-scheme, irreducible-space]
   mathlib: AlgebraicGeometry.GeometricallyIrreducible
+- id: quasi-compact-morphism
+  term:
+    en: quasi-compact morphism
+    vi: cấu xạ tựa compact
+  forms:
+    en: [quasi-compact morphisms]
+    vi: [các cấu xạ tựa compact]
+  home: G13/05-properties-of-morphisms/02-mph-permanence
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.QuasiCompact
+- id: affine-morphism
+  term:
+    en: affine morphism
+    vi: cấu xạ afin
+  forms:
+    en: [affine morphisms]
+    vi: [các cấu xạ afin]
+  home: G13/05-properties-of-morphisms/02-mph-permanence
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.IsAffineHom
+- id: finite-type-morphism
+  term:
+    en: morphism of finite type
+    vi: cấu xạ kiểu hữu hạn
+  forms:
+    en: [morphisms of finite type]
+    vi: [các cấu xạ kiểu hữu hạn]
+  home: G13/05-properties-of-morphisms/03-mph-finite-type
+  prerequisites: [quasi-compact-morphism, affine-algebra]
+  mathlib: AlgebraicGeometry.LocallyOfFiniteType
+- id: finite-presentation-morphism
+  term:
+    en: morphism of finite presentation
+    vi: cấu xạ trình bày hữu hạn
+  forms:
+    en: [morphisms of finite presentation]
+    vi: [các cấu xạ trình bày hữu hạn]
+  home: G13/05-properties-of-morphisms/03-mph-finite-type
+  prerequisites: [finite-type-morphism, quasi-separated-scheme]
+  mathlib: AlgebraicGeometry.LocallyOfFinitePresentation
+- id: chevalley-theorem-images
+  term:
+    en: "Chevalley's theorem on images"
+    vi: định lý Chevalley về ảnh
+  home: G13/05-properties-of-morphisms/03-mph-finite-type
+  prerequisites: [finite-type-morphism, constructible-set, noetherian-induction]
+  mathlib: AlgebraicGeometry.Scheme.Hom.isConstructible_image
+- id: finite-morphism-schemes
+  term:
+    en: finite morphism of schemes
+    vi: cấu xạ hữu hạn các lược đồ
+  forms:
+    en: [finite morphisms of schemes]
+    vi: [các cấu xạ hữu hạn các lược đồ]
+  home: G13/05-properties-of-morphisms/04-mph-finite
+  prerequisites: [affine-morphism, finite-algebra]
+  mathlib: AlgebraicGeometry.IsFinite
+- id: integral-morphism
+  term:
+    en: integral morphism
+    vi: cấu xạ nguyên
+  forms:
+    en: [integral morphisms]
+    vi: [các cấu xạ nguyên]
+  home: G13/05-properties-of-morphisms/04-mph-finite
+  prerequisites: [affine-morphism, integral-extension]
+  mathlib: AlgebraicGeometry.IsIntegralHom
+- id: quasi-finite-morphism
+  term:
+    en: quasi-finite morphism
+    vi: cấu xạ tựa hữu hạn
+  forms:
+    en: [quasi-finite morphisms]
+    vi: [các cấu xạ tựa hữu hạn]
+  home: G13/05-properties-of-morphisms/04-mph-finite
+  prerequisites: [finite-type-morphism, fibre-of-morphism]
+  mathlib: AlgebraicGeometry.LocallyQuasiFinite
+- id: dimension-of-scheme
+  term:
+    en: dimension of a scheme
+    vi: số chiều của một lược đồ
+  forms:
+    en: [dimensions of schemes]
+    vi: [các số chiều của lược đồ]
+  home: G13/05-properties-of-morphisms/06-mph-dimension
+  prerequisites: [scheme, krull-dimension]
+  mathlib: topologicalKrullDim
+- id: codimension-in-scheme
+  term:
+    en: codimension of a closed subset
+    vi: đối chiều của một tập con đóng
+  forms:
+    en: [codimensions of closed subsets]
+    vi: [các đối chiều của tập con đóng]
+  home: G13/05-properties-of-morphisms/06-mph-dimension
+  prerequisites: [dimension-of-scheme]
+  mathlib: none
+- id: spreading-out
+  term:
+    en: spreading out
+    vi: phép trải rộng
+  home: G13/05-properties-of-morphisms/07-mph-spreading
+  prerequisites: [finite-type-morphism, generic-point]
+  mathlib: none
+- id: normal-scheme
+  term:
+    en: normal scheme
+    vi: lược đồ chuẩn tắc
+  forms:
+    en: [normal schemes]
+    vi: [các lược đồ chuẩn tắc]
+  home: G13/05-properties-of-morphisms/08-mph-normal
+  prerequisites: [scheme, integrally-closed-domain]
+  mathlib: none
+- id: normalization-of-scheme
+  term:
+    en: normalization of an integral scheme
+    vi: phép chuẩn hóa của một lược đồ nguyên
+  forms:
+    en: [normalizations of integral schemes]
+    vi: [các phép chuẩn hóa của lược đồ nguyên]
+  home: G13/05-properties-of-morphisms/08-mph-normal
+  prerequisites: [normal-scheme, integral-closure, integral-morphism]
+  mathlib: AlgebraicGeometry.Scheme.Hom.normalization
+- id: zariski-main-theorem
+  term:
+    en: "Zariski's main theorem"
+    vi: định lý chính Zariski
+  home: G13/05-properties-of-morphisms/09-mph-computing
+  prerequisites: [quasi-finite-morphism, finite-morphism-schemes, open-immersion-schemes]
+  mathlib: AlgebraicGeometry.Scheme.Hom.exists_isIso_morphismRestrict_toNormalization
