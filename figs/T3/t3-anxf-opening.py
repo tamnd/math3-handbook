@@ -13,16 +13,16 @@ assert abs(from_zeros(np.array([100.5]), G)[0] - 94.9050) < 5e-5
 STEP = jumps(2, 100, lambda psi, x: psi - x)
 assert abs(STEP[-1][1] + 5.955) < 0.01
 X = np.linspace(2, 100, 1400)
-ALT = ("A thin line with jumps for x from 2 to 100, between 1.0 and minus 6. A dashed curve waves around it and follows the larger "
+ALT = ("A thin line with jumps for x from 2 to 100, between 2.2 and minus 7.6. A dashed curve waves around it and follows the larger "
        "steps. A solid curve follows nearly every jump.")
 
 
-@figure("t3-anxf-opening", size=(FULL, 2.7), aspect="auto", alt=ALT)
+@figure("t3-anxf-opening", size=(FULL, 2.8), aspect="auto", alt=ALT)
 def opening(c):
-    c.axes(0, 100, -6.5, 2.5, xlabel="x", ylabel="", xticks=[20, 40, 60, 80, 100], yticks=[-6, -4, -2, 2], over=1.5, zero="",
+    c.axes(0, 100, -8, 2.6, xlabel="x", ylabel="", xticks=[20, 40, 60, 80, 100], yticks=[-8, -6, -4, -2, 2], over=1.5, zero="",
            origin=(0, 0), bare=("x20", "x40", "x60", "x80", "x100"))
     for x in (20, 40, 60, 80, 100):
-        c.label((x, -6.5), str(x), pos="below", size="footnotesize")
+        c.label((x, -8), str(x), pos="below", size="footnotesize")
     c.curve(list(zip(X, from_zeros(X, G) - X)), color="series1", width=1.0)
     c.curve(list(zip(X, from_zeros(X, G[:10]) - X)), color="series2", dash="dashed", width=1.0)
     c.curve(STEP, color="ink", width=0.6)
