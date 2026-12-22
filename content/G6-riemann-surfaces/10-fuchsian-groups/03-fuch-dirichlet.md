@@ -100,6 +100,22 @@ Output: a point $w \in F$ and a matrix $M \in \operatorname{SL}_2(\mathbb{Z})$ w
 The algorithm stops. In step 3 the imaginary part of $w$ is divided by $|w|^2 < 1$, so it grows. All its values are $\operatorname{Im} z / |cz + d|^2$ with integers $c$, $d$. Only finitely many pairs $(c, d)$ satisfy $|cz + d| \leq 1$.
 
 ```go file=examples/G6/fuchsian/fuchsian.go region=reduce
+// Reduce moves z into the modular domain F. It returns the image w and the
+// matrix [a, b, c, d] with w = (az + b)/(cz + d). The tolerance is for
+// rounding errors on the boundary arc of F.
+func Reduce(z complex128) (complex128, [4]int) {
+    w, m := z, [4]int{1, 0, 0, 1}
+    for {
+        n := int(math.Round(real(w)))
+        w -= complex(float64(n), 0)
+        m[0], m[1] = m[0]-n*m[2], m[1]-n*m[3]
+        if cmplx.Abs(w) >= 1-1e-12 {
+            return w, m
+        }
+        w = -1 / w
+        m = [4]int{-m[2], -m[3], m[0], m[1]}
+    }
+}
 ```
 
 For $z = 0.3 + 0.1i$ step 2 does nothing, and $|z|^2 = 0.1$. Then $S(z) = - \bar{z}/|z|^2 = - 3 + i$, and $T^3$ moves this to $i$ (@fig:fuch-reduction). So $z$ is an elliptic point of order $2$.
