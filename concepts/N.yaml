@@ -10235,6 +10235,80 @@
   home: N11/02-sobolev-embeddings/07-esm-limit
   prerequisites: [riesz-potential]
   mathlib: none
+# N11 Elliptic Equations, Chapter 3
+- id: divergence-form-operator
+  term:
+    en: divergence form
+    vi: dạng divergence
+  home: N11/03-weak-solutions/02-ewk-definition
+  prerequisites: [elliptic-pde, divergence]
+  mathlib: none
+- id: uniformly-elliptic-operator
+  term:
+    en: uniformly elliptic
+    vi: eliptic đều
+  home: N11/03-weak-solutions/02-ewk-definition
+  prerequisites: [divergence-form-operator, quadratic-form]
+  mathlib: none
+- id: weak-solution-elliptic
+  term:
+    en: weak solution
+    vi: nghiệm yếu
+  forms:
+    en: [weak solutions]
+    vi: [các nghiệm yếu]
+  home: N11/03-weak-solutions/02-ewk-definition
+  prerequisites: [divergence-form-operator, sobolev-space-zero-boundary]
+  mathlib: none
+- id: transmission-condition
+  term:
+    en: transmission condition
+    vi: điều kiện truyền qua
+  forms:
+    en: [transmission conditions]
+    vi: [các điều kiện truyền qua]
+  home: N11/03-weak-solutions/02-ewk-definition
+  prerequisites: [weak-solution-elliptic, lipschitz-domain]
+  mathlib: none
+- id: negative-sobolev-space
+  term:
+    en: negative Sobolev space
+    vi: không gian Sobolev cấp âm
+  forms:
+    en: [negative Sobolev spaces]
+    vi: [các không gian Sobolev cấp âm]
+  home: N11/03-weak-solutions/03-ewk-dual
+  prerequisites: [sobolev-space-zero-boundary, dual-space]
+  mathlib: none
+- id: natural-boundary-condition
+  term:
+    en: natural boundary condition
+    vi: điều kiện biên tự nhiên
+  forms:
+    en: [natural boundary conditions]
+    vi: [các điều kiện biên tự nhiên]
+  home: N11/03-weak-solutions/06-ewk-conditions
+  prerequisites: [weak-solution-elliptic, boundary-trace]
+  mathlib: none
+- id: biharmonic-equation
+  term:
+    en: biharmonic equation
+    vi: phương trình song điều hòa
+  forms:
+    en: [biharmonic equations]
+    vi: [các phương trình song điều hòa]
+  home: N11/03-weak-solutions/08-ewk-plate
+  prerequisites: [laplacian, weak-solution-elliptic]
+  mathlib: none
+- id: finite-element-method
+  term:
+    en: finite element method
+    vi: phương pháp phần tử hữu hạn
+  forms:
+    en: [finite element methods, finite elements]
+    vi: [các phương pháp phần tử hữu hạn, phần tử hữu hạn]
+  home: N11/03-weak-solutions/09-ewk-fem
+  prerequisites: [weak-solution-elliptic, lax-milgram-theorem]
 - id: dyadic-cube
   term:
     en: dyadic cube
@@ -10322,4 +10396,112 @@
     vi: [các giới hạn không tiếp tuyến]
   home: N13/01-maximal-function/08-hmx-kernels
   prerequisites: [lebesgue-point, poisson-kernel-half-plane]
+  mathlib: none
+# N13 Harmonic Analysis, Chapter 2: Interpolation.
+- id: three-lines-theorem
+  term:
+    en: three lines theorem
+    vi: định lý ba đường thẳng
+  forms:
+    en: [Hadamard three lines theorem]
+    vi: [định lý ba đường thẳng Hadamard]
+  home: N13/02-interpolation-of-operators/02-hip-three-lines
+  prerequisites: [holomorphic-function]
+  mathlib: Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip
+- id: riesz-thorin-theorem
+  term:
+    en: Riesz-Thorin theorem
+    vi: định lý nội suy Riesz-Thorin
+  forms:
+    en: [theorem of Riesz and Thorin, Riesz-Thorin interpolation theorem]
+    vi: [định lý Riesz-Thorin]
+  home: N13/02-interpolation-of-operators/03-hip-riesz-thorin
+  prerequisites: [lp-space, three-lines-theorem]
+  mathlib: none
+- id: schur-test
+  term:
+    en: Schur test
+    vi: tiêu chuẩn Schur
+  home: N13/02-interpolation-of-operators/04-hip-kernels
+  prerequisites: [lp-space]
+  mathlib: none
+- id: sublinear-operator
+  term:
+    en: sublinear operator
+    vi: toán tử dưới tuyến tính
+  forms:
+    en: [sublinear operators, sublinear]
+    vi: [các toán tử dưới tuyến tính, dưới tuyến tính]
+  home: N13/02-interpolation-of-operators/05-hip-marcinkiewicz
+  prerequisites: [lp-space]
+  mathlib: none
+- id: marcinkiewicz-interpolation-theorem
+  term:
+    en: Marcinkiewicz interpolation theorem
+    vi: định lý nội suy Marcinkiewicz
+  forms:
+    en: [theorem of Marcinkiewicz, Marcinkiewicz theorem]
+    vi: [định lý Marcinkiewicz]
+  home: N13/02-interpolation-of-operators/05-hip-marcinkiewicz
+  prerequisites: [sublinear-operator, weak-type-inequality]
+  mathlib: none
+- id: decreasing-rearrangement
+  term:
+    en: decreasing rearrangement
+    vi: bản sắp xếp lại giảm
+  forms:
+    en: [decreasing rearrangements]
+    vi: [các bản sắp xếp lại giảm]
+  home: N13/02-interpolation-of-operators/06-hip-lorentz
+  prerequisites: [lp-norm]
+  mathlib: none
+- id: lorentz-space
+  term:
+    en: Lorentz space
+    vi: không gian Lorentz
+  forms:
+    en: [Lorentz spaces]
+    vi: [các không gian Lorentz]
+  home: N13/02-interpolation-of-operators/06-hip-lorentz
+  prerequisites: [decreasing-rearrangement, lp-space]
+  mathlib: none
+- id: restricted-weak-type
+  term:
+    en: restricted weak type
+    vi: kiểu yếu hạn chế
+  forms:
+    en: [restricted weak types]
+    vi: [các kiểu yếu hạn chế]
+  home: N13/02-interpolation-of-operators/06-hip-lorentz
+  prerequisites: [weak-type-inequality]
+  mathlib: none
+- id: hardy-littlewood-sobolev-inequality
+  term:
+    en: Hardy-Littlewood-Sobolev inequality
+    vi: bất đẳng thức Hardy-Littlewood-Sobolev
+  forms:
+    en: ["inequality of Hardy, Littlewood and Sobolev"]
+    vi: [bất đẳng thức HLS]
+  home: N13/02-interpolation-of-operators/07-hip-fractional
+  prerequisites: [hardy-littlewood-maximal-function, lp-norm]
+  mathlib: none
+- id: analytic-family-of-operators
+  term:
+    en: analytic family of operators
+    vi: họ giải tích các toán tử
+  forms:
+    en: [analytic families of operators, analytic family]
+    vi: [các họ giải tích các toán tử, họ giải tích]
+  home: N13/02-interpolation-of-operators/08-hip-stein
+  prerequisites: [holomorphic-function, three-lines-theorem]
+  mathlib: none
+- id: stein-interpolation-theorem
+  term:
+    en: Stein interpolation theorem
+    vi: định lý nội suy Stein
+  forms:
+    en: [theorem of Stein on interpolation]
+    vi: [định lý nội suy của Stein]
+  home: N13/02-interpolation-of-operators/08-hip-stein
+  prerequisites: [analytic-family-of-operators, riesz-thorin-theorem]
   mathlib: none
