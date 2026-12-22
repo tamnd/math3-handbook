@@ -4656,6 +4656,8 @@ symbols:
         meaning: the rise of a screw map for each unit of the angle
       - scope: N9/02-transport-characteristics
         meaning: the birth rate as a function of the age
+      - scope: D5/10-macwilliams
+        meaning: the polynomial of a certificate for a linear programming bound
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -7721,6 +7723,8 @@ symbols:
         meaning: the angle variables (phi_1, ..., phi_n), modulo 2 pi
       - scope: G6/06-riemann-roch
         meaning: a linear functional on H^1(D); or the map of a surface of genus 1 to the projective plane
+      - scope: D5/10-macwilliams
+        meaning: the weight enumerator x^8 + 14x^4y^4 + y^8 of the extended Hamming code of length 8
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -9660,6 +9664,9 @@ symbols:
     meaning: 'the elliptic coordinate xi > 0 of a point in the plane, with x = c cosh(xi) cos(eta)'
     concept: elliptic-coordinates
     volume: C8
+    local:
+      - scope: D5/10-macwilliams
+        meaning: the polynomial x^4y^4(x^4 - y^4)^4 of the theorem of Gleason
   # C8 Classical Mechanics, Chapter 10
   - latex: 'g^\tau'
     meaning: the action of tau in R^n by the flows of n commuting fields, one after the other
@@ -9781,6 +9788,9 @@ symbols:
   - latex: 'L_t'
     meaning: the length of the gap that covers t
     volume: P4
+    local:
+      - scope: D5/10-macwilliams
+        meaning: the sum K_0 + ... + K_t of Krawtchouk polynomials
   - latex: 'u_n'
     meaning: the probability that n is a renewal time
     volume: P4
@@ -9970,3 +9980,28 @@ symbols:
   - latex: 'I_*'
     meaning: the action of a torus
     volume: C8
+  # D5 Coding Theory, Chapter 10
+  - latex: 'A_i'
+    meaning: the number of codewords of weight i
+    concept: weight-distribution
+    volume: D5
+  - latex: 'A''_i'
+    meaning: the number of words of weight i in the dual code
+    concept: weight-distribution
+    volume: D5
+  - latex: 'W_C(., .)'
+    meaning: the weight enumerator of a code C in two variables
+    concept: weight-enumerator
+    volume: D5
+  - latex: 'P_{\mathrm{ud}}(., .)'
+    meaning: the probability of an undetected error, as P_ud(C, p) for a code and a crossover probability
+    concept: weight-distribution
+    volume: D5
+  - latex: '\chi_a'
+    meaning: the additive character of the field with q elements that sends x to omega^{Tr(ax)}
+    concept: additive-character
+    volume: D5
+  - latex: 'K_k(.)'
+    meaning: the Krawtchouk polynomial of degree k for a length n and an alphabet of q letters
+    concept: krawtchouk-polynomial
+    volume: D5
