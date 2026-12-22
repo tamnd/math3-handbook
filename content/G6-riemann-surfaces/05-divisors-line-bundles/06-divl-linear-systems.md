@@ -9,7 +9,7 @@ Two functions $f$ and $1$ give a map $(f : 1)$ to $\mathbb{P}^1$. In the same wa
 ::: definition def:divl-linear-system (Complete linear system)
 Let $D$ be a divisor on the compact Riemann surface $X$. The **complete linear system** of $D$ is the set
 $$ |D| = \{ E \in \operatorname{Div}(X) : E \geq 0 , \ E \sim D \} . $$ {#eq:divl-linear-system}
-A point $p \in X$ is a **base point** of $|D|$ if $E \geq p$ for every $E \in |D|$. The system is base point free if it is not empty and has no base point.
+A point $p \in X$ is a **base point of the linear system** $|D|$ if $E \geq p$ for every $E \in |D|$. The system is base point free if it is not empty and has no base point.
 :::
 
 If $f \in L(D)$ is not $0$, then $\operatorname{div} f + D$ is effective and equivalent to $D$, and each element of $|D|$ has this form. By @thm:divl-principal-degree two functions give the same divisor exactly when they differ by a constant factor. So

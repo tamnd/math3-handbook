@@ -1079,6 +1079,8 @@ symbols:
         meaning: the diagonal matrix of the degrees of a weighted graph
       - scope: A8/11-modular-representations
         meaning: the decomposition matrix of G at p
+      - scope: G6/05-divisors-line-bundles
+        meaning: a divisor on a Riemann surface
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1388,6 +1390,8 @@ symbols:
         meaning: the indices i and j may give dependent events A_i and A_j, as i \sim j
       - scope: D4/09-janson
         meaning: the sets B_i and B_j of Janson's setting meet and i \ne j, as i \sim j
+      - scope: G6/05-divisors-line-bundles
+        meaning: two divisors are linearly equivalent, D - E is the divisor of a function
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -1608,6 +1612,8 @@ symbols:
         meaning: the L-function L(E, s) of an elliptic curve E over Q
       - scope: G5/12-lefschetz
         meaning: the Lefschetz number of a map f of X to itself, the alternating sum of the traces of f_* on rational homology
+      - scope: G6/05-divisors-line-bundles
+        meaning: the Riemann-Roch space L(D) of a divisor D, the meromorphic functions f with div f + D >= 0, and 0
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -1717,6 +1723,8 @@ symbols:
         meaning: the degree of a nonconstant holomorphic map f of compact Riemann surfaces, the sum of the multiplicities over a point
       - scope: G6/03-forms-on-surfaces
         meaning: the degree of a meromorphic differential on a compact surface, the sum of its orders; also the degree of a holomorphic map
+      - scope: G6/05-divisors-line-bundles
+        meaning: the degree of a divisor, the sum of its coefficients, or of a line bundle
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -2023,6 +2031,8 @@ symbols:
         meaning: the intersection K_s = K n sHs^-1 in the Mackey formula
       - scope: A8/09-young-tableaux
         meaning: the Kostka number K_{lambda mu}, the number of semistandard tableaux of shape lambda and content mu
+      - scope: G6/05-divisors-line-bundles
+        meaning: the canonical bundle K_X of a Riemann surface X, with the holomorphic differentials as its sections
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -2214,6 +2224,8 @@ symbols:
         meaning: the orthogonal group of n \times n matrices, as O(2)
       - scope: G4/12-lie-groups
         meaning: the orthogonal group of n \times n matrices, as O(3)
+      - scope: G6/05-divisors-line-bundles
+        meaning: the holomorphic line bundle O(D) of a divisor D; on the sphere, O(n) = O(n infinity)
   # P1 Probability, Chapter 3
   - latex: '\mu_X'
     meaning: the distribution of the random variable X, the probability B ↦ P(X ∈ B) on the Borel sets
@@ -2504,6 +2516,8 @@ symbols:
         scope: N7/06-lp-duals-reflexivity
       - scope: A8/11-modular-representations
         meaning: the Brauer character of a k[G]-module V, as \varphi_V
+      - scope: G6/05-divisors-line-bundles
+        meaning: the map to a projective space given by a basis of L(D), as \varphi_D
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -2519,6 +2533,8 @@ symbols:
         meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
       - scope: P4/03-harmonic-drift
         meaning: a hitting probability as a function of the start
+      - scope: G6/05-divisors-line-bundles
+        meaning: the functions h_i of a hermitian metric on a line bundle, |s|^2 = h_i |s_i|^2; or the polynomial h of a surface y^2 = h(x)
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -6593,6 +6609,8 @@ symbols:
         meaning: the isomorphism [X, S^1] -> H^1(X; Z), [f] -> f^* u
       - meaning: the random bias whose law is \beta_{r,b}
         scope: P3/11-martingale-convergence
+      - scope: G6/05-divisors-line-bundles
+        meaning: the curvature of a hermitian metric on a line bundle, the 2-form dbar d log h_i
   - latex: '\mathsf{S}'
     meaning: the combinator λx y z. x z (y z)
     concept: combinator
@@ -6632,6 +6650,8 @@ symbols:
         meaning: a covariance function, with K_J its matrix on J
       - scope: C5/11-kernel-methods
         meaning: the Gram matrix (k(x_i, x_j)) of a kernel at the data points
+      - scope: G6/05-divisors-line-bundles
+        meaning: a canonical divisor, the divisor of a nonzero meromorphic differential
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -7970,6 +7990,27 @@ symbols:
   - latex: '\operatorname{per}_{.}'
     meaning: the period map of a closed 1-form omega, from H_1(X, Z) to C, as per_omega
     concept: period-of-closed-form
+    volume: G6
+  # G6 Riemann Surfaces, Chapter 5
+  - latex: '\operatorname{Div}(.)'
+    meaning: the group of the divisors on a compact Riemann surface X
+    concept: divisor-on-riemann-surface
+    volume: G6
+  - latex: '\operatorname{div} .'
+    meaning: the divisor of a nonzero meromorphic function, differential or section of a line bundle, the sum of its orders times the points
+    concept: principal-divisor
+    volume: G6
+  - latex: '\operatorname{Cl}(.)'
+    meaning: the divisor class group of a compact Riemann surface X, the divisors modulo the principal divisors; Cl^0(X) is the part of degree 0
+    concept: divisor-class-group
+    volume: G6
+  - latex: 'l(.)'
+    meaning: the dimension l(D) of the Riemann-Roch space L(D)
+    concept: riemann-roch-space
+    volume: G6
+  - latex: '|D|'
+    meaning: the complete linear system of a divisor D, the effective divisors that are linearly equivalent to D
+    concept: linear-system-divisors
     volume: G6
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
