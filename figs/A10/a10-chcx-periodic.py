@@ -2,7 +2,7 @@
 
 Top row: four copies of the elements 0, 1, 2, 3 of Z/4, with a segment from each n to 2n mod 4 in the next copy. The
 elements 0 and 2 are the kernel and the image. Bottom row: four copies of Z/2, where multiplication by 2 is 0. The
-coloured dots are the cocycles that are not coboundaries. The program computes kernels and images.
+colored dots are the cocycles that are not coboundaries. The program computes kernels and images.
 """
 
 from mhb.figlib import FULL, figure
@@ -19,7 +19,7 @@ assert data(2) == ({0, 1}, {0})
 
 ALT = ("Two rows of four columns of dots. In the upper row each column has the elements 0, 1, 2 and 3 of Z/4, and "
        "lines go from 1 and 3 to 2 and from 0 and 2 to 0 in the next column. In the lower row each column has the "
-       "elements 0 and 1 of Z/2, and all lines go to 0. The dots of 1 in the lower row are coloured.")
+       "elements 0 and 1 of Z/2, and all lines go to 0. The dots of 1 in the lower row are colored.")
 
 DX, DY = 1.5, 0.3
 

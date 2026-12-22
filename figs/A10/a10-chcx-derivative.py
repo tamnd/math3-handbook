@@ -1,7 +1,7 @@
 """A10, Chapter 1, fig:chcx-derivative. The derivative on the monomials, over Q and over F_3.
 
 Left panel: the monomials x^n for n from 0 to 9 on the left, the forms x^m dx for m from 0 to 8 on the right, and a
-segment from x^n to x^{n-1} dx when n is not 0 in the field. Right panel: the same over F_3. The coloured dots are the
+segment from x^n to x^{n-1} dx when n is not 0 in the field. Right panel: the same over F_3. The colored dots are the
 monomials that go to 0 (a basis of H^0) and the forms that are not reached (a basis of H^1). The program computes both
 sets from the matrix of the derivative and compares them with the text.
 """
@@ -24,8 +24,8 @@ assert parts(3)[1:] == ([0, 3, 6, 9], [2, 5, 8])
 
 ALT = ("Two panels with two columns of dots each. Left column: the monomials from 1 to x to the 9. Right column: the "
        "forms from dx to x to the 8 dx. Over the rational numbers each monomial except 1 is joined to the form with "
-       "exponent one less, and only the dot of 1 is coloured. Over the field with three elements the monomials with "
-       "exponent 0, 3, 6 and 9 have no line and are coloured, and so are the forms with exponent 2, 5 and 8.")
+       "exponent one less, and only the dot of 1 is colored. Over the field with three elements the monomials with "
+       "exponent 0, 3, 6 and 9 have no line and are colored, and so are the forms with exponent 2, 5 and 8.")
 
 DY = 0.3
 

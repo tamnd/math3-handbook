@@ -1,7 +1,7 @@
 """A10, Chapter 1, fig:chcx-homotopy. A homotopy as diagonal arrows between two complexes.
 
 Rows: A^{i-1} -> A^i -> A^{i+1} and B^{i-1} -> B^i -> B^{i+1}. The vertical arrow in the middle is f^i - g^i. The
-diagonals s^i: A^i -> B^{i-1} and s^{i+1}: A^{i+1} -> B^i are coloured, and so are the two paths whose sum is
+diagonals s^i: A^i -> B^{i-1} and s^{i+1}: A^{i+1} -> B^i are colored, and so are the two paths whose sum is
 f^i - g^i. The program checks the identity 1 - g = ds + sd for the triangle, the example of the text.
 """
 
@@ -29,7 +29,7 @@ for b in ("v0", "v1", "v2", "e01", "e02", "e12", "f"):
     assert left == add(lin(d, s.get(b, {})), lin(s, d.get(b, {})))
 
 ALT = ("Two rows of three terms joined by horizontal arrows d, the upper row for A and the lower row for B, in the "
-       "degrees i minus 1, i and i plus 1. A vertical arrow in the middle is the difference of f and g. Two coloured "
+       "degrees i minus 1, i and i plus 1. A vertical arrow in the middle is the difference of f and g. Two colored "
        "diagonal arrows go down to the left: from A in degree i to B in degree i minus 1, and from A in degree i plus "
        "1 to B in degree i.")
 

@@ -66,7 +66,7 @@ The terms of all three are $C^0, C^1, C^2$ in this order. In $C[1]$ they have th
 :::
 
 ::: solution exr:chcx-vector-square
-$\operatorname{Tot}(C)$ is $k \to k^2 \to k$ in the degrees $0, 1, 2$, with $1 \mapsto (\alpha, \beta)$ and $(u, v) \mapsto -\beta u + \alpha v$, where $u$ belongs to $C^{1,0}$. If $(\alpha, \beta) \neq (0, 0)$, the first map has rank $1$ and the second is onto. The kernel of the second has dimension $1$, so it is the image of the first, and the complex is acyclic. If $\alpha = \beta = 0$, all maps are $0$ and nothing is acyclic.
+$\operatorname{Tot}(C)$ is $k \to k^2 \to k$ in the degrees $0, 1, 2$, with $1 \mapsto (\alpha, \beta)$ and $(u, v) \mapsto -\beta u + \alpha v$, where $u$ belongs to $C^{1,0}$. If $(\alpha, \beta) \neq (0, 0)$, the first map has rank $1$ and the second is onto. The kernel of the second has dimension $1$, so it is the image of the first, and the complex is acyclic. If $\alpha = \beta = 0$, all maps are $0$, the cohomology is $k$, $k^2$, $k$, and the complex is not acyclic.
 :::
 
 ::: solution exr:chcx-homotopy-cohomology
@@ -118,7 +118,7 @@ Since $m$ is mono and $p$ is epi, $\delta = \delta'$.
 ::: solution exr:chcx-two-totals
 1. The nonzero terms form a staircase from $C^{0,1}$ up and to the left: $C^{-1,1}$, $C^{-1,2}$, $C^{-2,2}$, and so on. The row $q$ is $C^{-q,q} \to C^{-q+1,q}$ for $q \geq 1$, and the map is the identity of $k$. So all rows are exact.
 2. The total complexes have only the degrees $0$ and $1$. Write $x_i$ for the component in $C^{-i,i}$ and $y_i$ for the component in $C^{-i,i+1}$. Then $D$ is $y_0 = x_1$ and $y_i = x_{i+1} + (-1)^i x_i$ for $i \geq 1$. For every sequence $y$ these equations determine $x_1, x_2, \dots$ one after another. So $D$ is bijective on products.
-3. On sums $D$ is one to one, as a restriction of the map in part 2. For a finite $y$ the solution $x$ has $x_{i+1} = \pm x_i$ for all large $i$. So it is finite exactly when one $x_i$ with large $i$ is $0$. For large $i$ the map $y \mapsto x_i$ is linear and it is not $0$, since $y = (1, 0, 0, \dots)$ gives $x_i = \pm 1$. Its kernel does not depend on the large $i$, so the cokernel of $D$ is $k$. In the proof of @thm:chcx-acyclic-rows the staircase that starts at $C^{0,1}$ never ends, because there is no $p_0$.
+3. On sums $D$ is one to one, as a restriction of the map in part 2. If $y_i = 0$ for all $i > N$, then $x_{i+1} = -(-1)^i x_i$ for $i > N$. So there are signs $\varepsilon_i$, which do not depend on $y$, such that $\varepsilon_i x_i$ is the same element $\lambda(y)$ for all large $i$. The map $\lambda$ is linear, and it is not $0$, since $y = (1, 0, 0, \dots)$ gives $x_i = \pm 1$ for all $i$. The solution $x$ is finite exactly when $\lambda(y) = 0$. So the image of $D$ is $\ker \lambda$, and the cokernel of $D$ is $k$. In the proof of @thm:chcx-acyclic-rows the staircase that starts at $C^{0,1}$ never ends, because there is no $p_0$.
 :::
 
 ::: solution exr:chcx-keeps-qis
@@ -127,7 +127,7 @@ Let $0 \to M' \to M \to M'' \to 0$ be exact, and read it as a complex $C$. It is
 
 ::: solution exr:chcx-total-rank
 1. The rank of a tensor product is the product of the ranks, so it is $2^d$. Let $K_{(j)} = K_1 \otimes_R \cdots \otimes_R K_j$ and $R_j = R/(x_1, \dots, x_j)$. We show by induction that the quotient map $K_{(j)} \to R_j[-j]$ is a quasi-isomorphism. For $j = 0$ this is $R = R$. The terms of $K_{j+1}$ are $R$, so the map $K_{(j)} \otimes_R K_{j+1} \to R_j[-j] \otimes_R K_{j+1}$ is a quasi-isomorphism on rows. By @cor:chcx-rows-qis it is a quasi-isomorphism. The target is $R_j \xrightarrow{\pm x_{j+1}} R_j$ in the degrees $j$ and $j + 1$. This map is one to one, since $R_j$ is a polynomial ring in $x_{j+1}, \dots, x_d$, and its cokernel is $R_{j+1}$. For $j = d$ the cohomology is $R_d = k$ in degree $d$.
-2. Multiplication by $x_1$ on the finite dimensional space $H^i(C)$ satisfies a polynomial equation, so a nonzero element of $R$ kills $H^i(C)$. Let $Q$ be the field of fractions. Localization is exact, so $H^i(C \otimes_R Q) = H^i(C) \otimes_R Q = 0$ (@prop:chcx-exact-functors). By @prop:chcx-euler the alternating sum of the ranks of the $C^i$ is $0$, so their sum is even. It is not $0$, since $H(C) \neq 0$.
+2. Multiplication by $x_1$ on the finite dimensional space $H^i(C)$ satisfies a polynomial equation, so a nonzero element of $R$ kills $H^i(C)$. Let $Q$ be the field of fractions. Localization is exact (@prop:injf-localization-exact), so $H^i(C \otimes_R Q) = H^i(C) \otimes_R Q = 0$ (@prop:chcx-exact-functors). By @prop:chcx-euler the alternating sum of the ranks of the $C^i$ is $0$, so their sum is even. It is not $0$, since $H(C) \neq 0$.
 3. The project has no single answer. Take a nonzero module of finite length and finite projective dimension over a local ring of dimension $d$. The summary of @walker2017 says that the sum of its Betti numbers is at least $2^d$ in a large number of cases. The summary of @iyengarwalker2018 says that there are finite free complexes whose total rank, or whose total length of homology, is smaller than several conjectures predict. Your report must give the rings, the characteristics and the values of $d$ in both.
 :::
 
@@ -135,7 +135,7 @@ Let $0 \to M' \to M \to M'' \to 0$ be exact, and read it as a complex $C$. It is
 This is a sketch of what to expect.
 
 1. The cohomology is $\mathbb{Z}$ in degree $0$ and a free group of rank $\binom{n}{k+1}$ in degree $-k$, for $1 \leq k < n$. Compare the output with this. The matrices have $\binom{n+1}{j}$ rows and only $j + 1$ nonzero entries in a column.
-2. The rank modulo $p$ is at most the rank over $\mathbb{Q}$, with equality exactly when $p$ divides no diagonal entry of the Smith normal form. So the largest rank that you find is a lower bound for the true rank. The rank modulo $p$ tells how many diagonal entries $p$ divides, but not which power of $p$. It says nothing about the primes that you did not try.
+2. The rank modulo $p$ is at most the rank over $\mathbb{Q}$, with equality exactly when $p$ divides no diagonal entry of the Smith normal form. So the largest rank that you find is a lower bound for the true rank. The rank over $\mathbb{Q}$ minus the rank modulo $p$ is the number of nonzero diagonal entries that $p$ divides. It does not tell which power of $p$ divides them. It says nothing about the primes that you did not try.
 3. Compare the methods for matrices with few nonzero entries, and the way in which the paper finds the primes that can occur.
 :::
 

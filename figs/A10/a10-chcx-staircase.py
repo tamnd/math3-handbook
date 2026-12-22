@@ -56,7 +56,7 @@ assert steps == [(2, 0), (1, 1), (0, 2)][:len(steps)] and steps
 
 ALT = ("A staircase of points in a grid with p to the right and q upwards. The components of x stand on the diagonal "
        "from p equal to 0 at the top left to p equal to 3 at the bottom right. Coloured points y stand one step to "
-       "the left of each of the last three components. From each y a coloured arrow goes to the right to a component "
+       "the left of each of the last three components. From each y a colored arrow goes to the right to a component "
        "of x and an arrow goes up to the component before it. The numbers 1, 2 and 3 give the order of the steps.")
 
 DX, DY = 1.45, 0.75

@@ -1,7 +1,7 @@
 """A10, Chapter 1, fig:chcx-total. A double complex in the first quadrant, its diagonals and the signs.
 
 The dots are the pairs (p, q) with 0 <= p, q <= 3. Horizontal arrows are d_I and vertical arrows are d_II. The vertical
-arrows in the columns with odd p are coloured, since the total differential takes them with a minus sign. The
+arrows in the columns with odd p are colored, since the total differential takes them with a minus sign. The
 diagonals p + q = 1, 2, 3 are dashed. The program checks that with these signs the two paths around each square
 cancel.
 """
@@ -16,7 +16,7 @@ for p in range(M):
         assert first_right + first_up == 0
 
 ALT = ("A grid of four by four dots, with p to the right and q upwards. Arrows go from each dot to the right and "
-       "upwards. The upward arrows in the columns p equal to 1 and 3 are coloured and carry a minus sign. Dashed "
+       "upwards. The upward arrows in the columns p equal to 1 and 3 are colored and carry a minus sign. Dashed "
        "diagonals join the dots with p plus q equal to 1, 2 and 3, and they are labelled Tot with these degrees.")
 
 DX, DY = 1.05, 0.72

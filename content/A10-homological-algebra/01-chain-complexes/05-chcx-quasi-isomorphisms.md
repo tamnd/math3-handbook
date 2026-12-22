@@ -42,7 +42,7 @@ An exact functor keeps kernels, cokernels and images. So it sends $Z^i(C)$, $B^i
 
 The converse holds as well (@exr:chcx-keeps-qis). So a functor such as $- \otimes \mathbb{Z}/2$ or $\operatorname{Hom}(\mathbb{Z}/2, -)$ must destroy some quasi-isomorphisms.
 
-On two classes of complexes the difference disappears. An acyclic complex of vector spaces is contractible (@exr:chcx-vector-spaces), and so is a bounded above acyclic complex of projective modules (@exr:chcx-bounded-projective). The complex of @prop:chcx-not-contractible has free terms over $\mathbb{Z}/4$, and it is not bounded above. Chapter 3 proves that a quasi-isomorphism between bounded above complexes of projective objects is a homotopy equivalence. Chapter 11 makes all quasi-isomorphisms invertible, in the derived category.
+On two classes of complexes the difference disappears. An acyclic complex of vector spaces is contractible (@exr:chcx-vector-spaces), and so is a bounded above acyclic complex of projective modules (@exr:chcx-bounded-projective). The complex of @prop:chcx-not-contractible has free terms over $\mathbb{Z}/4$, and it is not bounded above. Chapter 3 proves that a quasi-isomorphism between bounded above complexes of projective objects is a homotopy equivalence. Chapter 12 makes all quasi-isomorphisms invertible, in the derived category.
 
 ::: check chk:chcx-quasi-isomorphisms
 1. Let $f\colon A \to B$ and $g\colon B \to C$ be morphisms of complexes such that $gf$ and $g$ are quasi-isomorphisms. Why is $f$ one?

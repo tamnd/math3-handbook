@@ -13,7 +13,7 @@ Suppose that for each $n$ only finitely many $C^{p,q}$ with $p + q = n$ are nonz
 $$ \operatorname{Tot}(C)^n = \bigoplus_{p+q=n} C^{p,q}, \qquad D = d_I + (-1)^p d_{II} \ \text{ on } C^{p,q} . $$ {#eq:chcx-total}
 :::
 
-The first index is horizontal and the squares commute. The sign turns them into squares that anticommute, so $D^2 = 0$: the two paths from $C^{p,q}$ to $C^{p+1,q+1}$ give $(-1)^{p+1} d_{II}d_I + (-1)^p d_I d_{II} = 0$. For infinitely many terms on a diagonal there are two total complexes, $\operatorname{Tot}^{\oplus}$ with direct sums and $\operatorname{Tot}^{\Pi}$ with products. They can have different cohomology (@exr:chcx-two-totals). The tensor product $A \otimes_R B$ is $\operatorname{Tot}^{\oplus}$ of the double complex $A^p \otimes_R B^q$. @fig:chcx-total shows the diagonals.
+The first index is horizontal and the squares commute. The sign turns them into squares that anticommute, so $D^2 = 0$: the two paths from $C^{p,q}$ to $C^{p+1,q+1}$ give $(-1)^{p+1} d_{II}d_I + (-1)^p d_I d_{II} = 0$. For infinitely many terms on a diagonal there are two total complexes, $\operatorname{Tot}^{\oplus}$ with direct sums and $\operatorname{Tot}^{\Pi}$ with products, if the category has these countable sums and products. They can have different cohomology (@exr:chcx-two-totals). The tensor product $A \otimes_R B$ is $\operatorname{Tot}^{\oplus}$ of the double complex $A^p \otimes_R B^q$. @fig:chcx-total shows the diagonals.
 
 ::: figure fig:chcx-total {fig=a10-chcx-total width=0.95}
 A double complex and its total complex. The terms on one diagonal $p + q = n$ form $\operatorname{Tot}^n$. The vertical arrows in the columns with odd $p$ get a minus sign in the total differential.
@@ -103,14 +103,14 @@ This table collects the conventions of this chapter. They hold in the whole book
 | Degrees | $d^i\colon C^i \to C^{i+1}$, and $C^i = C_{-i}$ for a chain complex |
 | Shift | $C[1]^i = C^{i+1}$ and $d_{C[1]} = -d_C$; a morphism is shifted without a sign |
 | Homotopy | $f - g = ds + sd$ with $s^i\colon A^i \to B^{i-1}$ |
-| Hom complex | $d(f) = d_B f - (-1)^n f d_A$ for $f$ of degree $n$ |
+| Hom complex | $d(f) = d_B f - (-1)^n f d_A$ for $f$ of degree $n$, and $H^n = \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(A, B[n])$ |
 | Tensor product | $d(a \otimes b) = da \otimes b + (-1)^i a \otimes db$ for $a \in A^i$ |
-| Shifts in both | signs only for the first place of Hom and the second place of the tensor product (@prop:chcx-shift-signs) |
-| Adjunction | no sign for $f(a \otimes b)$; the sign $(-1)^{\lvert m \rvert \lvert n \rvert}$ in the form of A6 |
+| Shifts in both | no sign for $\operatorname{Hom}^\bullet(A, B[1])$ and $A[1] \otimes B$; the sign $(-1)^n$ in degree $n$ for $\operatorname{Hom}^\bullet(A[1], B)$, and $(-1)^i$ on $A^i$ for $A \otimes B[1]$ (@prop:chcx-shift-signs) |
+| Adjunction | no sign for $f(a \otimes b)$; the sign $(-1)^{\lvert m \rvert \lvert y \rvert}$ in the form of A6 |
 | Double complex | the squares commute, and $D = d_I + (-1)^p d_{II}$ |
 | Connecting morphism | $\delta x p = \pi w$ in @eq:chcx-snake-rule, without a sign |
 
-Other books differ, so compare before you copy a formula. A6 and G5 write chain complexes with lower indices, and $H_i = H^{-i}$ translates them. Mathlib has the same shift, homotopies, Hom complex and total complex as this table. Weibel [@weibel1994] asks for squares that anticommute in a double complex, and his shift goes the other way: $C[p]^n = C^{n-p}$ for a cochain complex. For chain complexes his rule is $C[p]_n = C_{n+p}$. So $C[1]$ of this book is his $C[-1]$.
+Other books differ, so compare before you copy a formula. A6 and G5 write chain complexes with lower indices, and $H_i = H^{-i}$ translates them. Mathlib has the same shift, homotopies, Hom complex and total complex as this table. Weibel [@weibel1994] asks for squares that anticommute in a double complex, and his shift goes the other way. For chain complexes his rule is $C[p]_n = C_{n+p}$, which @eq:chcx-index turns into $C[p]^n = C^{n-p}$. So $C[1]$ of this book is his $C[-1]$.
 
 ::: check chk:chcx-double
 1. In @ex:chcx-square, which of the two maps out of $C^{1,0}$ and $C^{0,1}$ gets the sign?

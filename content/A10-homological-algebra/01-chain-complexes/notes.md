@@ -10,10 +10,10 @@ Buchsbaum [@buchsbaum1955] and Grothendieck [@grothendieck1957] then found axiom
 
 ## Where it goes
 
-Chapter 2 joins the cohomology of three complexes into one long exact sequence with @thm:chcx-snake. Chapter 3 replaces an object by a complex of projective or injective objects, and Chapter 4 applies functors to it. @cor:chcx-rows-qis is the tool that compares two such replacements, and it makes Tor and Ext symmetric in Chapter 5. Chapter 10 refines @thm:chcx-acyclic-rows to spectral sequences. Chapters 11 and 12 build the derived category from $\mathsf{K}(\mathcal{A})$.
+Chapter 2 joins the cohomology of three complexes into one long exact sequence with @thm:chcx-snake. Chapter 3 replaces an object by a complex of projective or injective objects, and Chapter 4 applies functors to it. @cor:chcx-rows-qis is the tool that compares two such replacements, and it makes Tor and Ext symmetric in Chapter 5. Chapter 9 refines @thm:chcx-acyclic-rows to spectral sequences. Chapters 11 and 12 build the derived category from $\mathsf{K}(\mathcal{A})$.
 
 Mathlib [@mathlib2026] defines `CochainComplex`, `Homotopy`, `HomotopyCategory` and `QuasiIso` as here, for complexes in any suitable category. @prop:chcx-covers is `CategoryTheory.epi_iff_surjective_up_to_refinements`, and @prop:chcx-exact-covers is `CategoryTheory.ShortComplex.exact_iff_exact_up_to_refinements`. The file credits the method to unpublished notes of George Bergman. The differential of `CochainComplex.HomComplex` has the sign of @eq:chcx-hom-complex.
 
 ## Other books
 
-Chapter 1 of [@weibel1994] covers the same subjects with chain complexes. [@gelfandmanin2003, Chapter III] goes from complexes straight to the derived category. [@kashiwaraschapira2006, Chapter 11] treats complexes in additive categories, with shifts and double complexes. [@maclane1963] has a chase in abelian categories with members in place of covers.
+Chapter 1 of [@weibel1994] covers the same subjects with chain complexes. [@gelfandmanin2003, Chapter III] goes from complexes straight to the derived category. [@kashiwaraschapira2006, Chapter 11] treats complexes in additive categories, with shifts and double complexes. [@maclane1963, Chapter XII] chases subobjects and quotient objects in place of elements.

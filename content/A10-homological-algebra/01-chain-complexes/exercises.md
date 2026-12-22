@@ -68,7 +68,7 @@ Let $F\colon \mathcal{A} \to \mathcal{B}$ be an additive functor between abelian
 ::: exercise exr:chcx-total-rank {level=4 source=walker2017}
 Let $k$ be a field and $R = k[x_1, \dots, x_d]$. Let $C$ be a bounded complex of free $R$-modules of finite rank whose cohomology is nonzero and has finite dimension over $k$. The total rank of $C$ is the sum of the ranks of its terms.
 
-1. Let $K_j$ be $R \xrightarrow{x_j} R$. Show that $K_1 \otimes_R \cdots \otimes_R K_d$ has the total rank $2^d$ and the cohomology $k$ in one degree. (Hint: use @cor:chcx-rows-qis.)
+1. Let $K_j$ be $R \xrightarrow{x_j} R$ in the degrees $0$ and $1$. Show that $K_1 \otimes_R \cdots \otimes_R K_d$ has the total rank $2^d$ and the cohomology $k$ in one degree. (Hint: use @cor:chcx-rows-qis.)
 2. Show that the total rank of every such $C$ is even when $d \geq 1$. (Hint: tensor with the field of fractions.) So it is at least $2$, and this settles the case $d = 1$.
 3. Project. Must the total rank be at least $2^d$? Read what @walker2017 proves for resolutions of modules and what @iyengarwalker2018 constructs for complexes, and state both results with all hypotheses.
 :::

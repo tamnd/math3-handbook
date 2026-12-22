@@ -1,6 +1,6 @@
 """A10, Chapter 1, fig:chcx-truncation. A complex with terms in the degrees 0 to 3 and its truncations at 1.
 
-Rows: tau^{<=1} C, C and tau^{>=1} C, over the same degrees. A coloured dot under a term marks a degree in which the
+Rows: tau^{<=1} C, C and tau^{>=1} C, over the same degrees. A colored dot under a term marks a degree in which the
 cohomology may be nonzero. The program computes the cohomology of the truncations of a complex of vector spaces from
 dimensions and checks which degrees keep it.
 """

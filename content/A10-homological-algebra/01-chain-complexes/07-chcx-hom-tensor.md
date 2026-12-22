@@ -40,7 +40,7 @@ Let $R$ be a ring, $A$ a complex of right $R$-modules and $B$ a complex of left 
 $$ (A \otimes_R B)^n = \bigoplus_{i + j = n} A^i \otimes_R B^j, \qquad d(a \otimes b) = da \otimes b + (-1)^i a \otimes db \ \text{ for } a \in A^i . $$ {#eq:chcx-tensor}
 :::
 
-The differential passes $a$ to reach $b$, so the sign is $(-1)^i$. If $A$ or $B$ consists of bimodules, then so does $A \otimes_R B$ on the free side. For commutative $R$ the two orders agree up to a sign: $a \otimes b \mapsto (-1)^{ij} b \otimes a$ is an isomorphism $A \otimes_R B \cong B \otimes_R A$ (@exr:chcx-swap).
+The differential passes $a$ to reach $b$, so the sign is $(-1)^i$. If $A$ is a complex of $(S, R)$-bimodules, then $A \otimes_R B$ is a complex of left $S$-modules. The same holds on the right for $B$. For commutative $R$ the two orders agree up to a sign: $a \otimes b \mapsto (-1)^{ij} b \otimes a$ is an isomorphism $A \otimes_R B \cong B \otimes_R A$ (@exr:chcx-swap).
 
 ::: theorem thm:chcx-adjunction (Tensor-Hom adjunction for complexes)
 Let $R$ and $S$ be rings.
@@ -49,18 +49,18 @@ Let $R$ and $S$ be rings.
 $$ \Psi\colon \operatorname{Hom}^\bullet_S(A \otimes_R B, C) \to \operatorname{Hom}^\bullet_R(A, \operatorname{Hom}^\bullet_S(B, C)), \qquad \Psi(f)(a)(b) = f(a \otimes b), $$
 is an isomorphism of complexes.
 2. Let $M$ be a complex of $(S, R)$-bimodules, $N$ a complex of left $R$-modules and $P$ a complex of left $S$-modules. Then
-$$ \Phi\colon \operatorname{Hom}^\bullet_S(M \otimes_R N, P) \to \operatorname{Hom}^\bullet_R(N, \operatorname{Hom}^\bullet_S(M, P)), \qquad \Phi(f)(n)(m) = (-1)^{|m||n|} f(m \otimes n), $$
-is an isomorphism of complexes. Here $|m|$ and $|n|$ are the degrees.
+$$ \Phi\colon \operatorname{Hom}^\bullet_S(M \otimes_R N, P) \to \operatorname{Hom}^\bullet_R(N, \operatorname{Hom}^\bullet_S(M, P)), \qquad \Phi(f)(y)(m) = (-1)^{|m||y|} f(m \otimes y), $$
+is an isomorphism of complexes. Here $|m|$ and $|y|$ are the degrees of $m$ in $M$ and $y$ in $N$.
 :::
 
 ::: proof
 For part 1, fix the degree $n$ of $f$. The left group is the product of the $\operatorname{Hom}_S(A^i \otimes_R B^j, C^{i+j+n})$ over all $i$ and $j$. The right group is the product of the $\operatorname{Hom}_R(A^i, \operatorname{Hom}_S(B^j, C^{i+j+n}))$. In each factor $\Psi$ is the adjunction of modules, so it is an isomorphism of groups. For the differentials let $a \in A^i$. Then $\Psi(f)(a)$ has degree $n + i$, and
 $$ \begin{aligned} (d\Psi(f))(a)(b) &= \bigl(d(\Psi(f)(a))\bigr)(b) - (-1)^n \Psi(f)(da)(b) \\ &= d f(a \otimes b) - (-1)^{n+i} f(a \otimes db) - (-1)^n f(da \otimes b) \\ &= d f(a \otimes b) - (-1)^n f(d(a \otimes b)) = \Psi(df)(a)(b) . \end{aligned} $$
 
-For part 2 read left modules as right modules over the opposite rings. The map $n \otimes m \mapsto (-1)^{|m||n|} m \otimes n$ is an isomorphism of complexes from $N \otimes_{R^{\mathrm{op}}} M$ to $M \otimes_R N$, by the computation of @exr:chcx-swap. Compose $f$ with it and apply part 1 to $N$, $M$ and $P$.
+For part 2 read left modules as right modules over the opposite rings. The map $y \otimes m \mapsto (-1)^{|m||y|} m \otimes y$ is an isomorphism of complexes from $N \otimes_{R^{\mathrm{op}}} M$ to $M \otimes_R N$, by the computation of @exr:chcx-swap. Compose $f$ with it and apply part 1 to $N$, $M$ and $P$.
 :::
 
-Part 1 has no sign, since the order of $f$, $a$ and $b$ is the same on both sides. In part 2, which is the form of A6 (@thm:hadj-adjunction), $m$ and $n$ change places. By @thm:chcx-hom-cohomology in degree $0$, both parts are also adjunctions of functors on the homotopy categories.
+Part 1 has no sign, since the order of $f$, $a$ and $b$ is the same on both sides. In part 2, which is the form of A6 (@thm:hadj-adjunction), $m$ and $y$ change places. By @thm:chcx-hom-cohomology in degree $0$, both parts are also adjunctions of functors on the homotopy categories.
 
 ## Shifts in both constructions
 
