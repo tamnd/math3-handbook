@@ -114,7 +114,7 @@ $$ \max |u_k - v| \le 2 \, C_n \, |B_{1/k}|^{1/n} = 2 \, C_n \, \omega_n^{1/n} \
 :::
 
 ::: solution exr:eks-line
-1. $|E| = \frac38 \le \frac12$. The interval $[0, \frac12]$ contains the part $\frac12$ of $E$, $[\frac12, 1]$ the part $\frac14$, and $[\frac12, \frac34]$ the part $\frac12$. None of them is more than one half full. The largest full ones are $[0, \frac14]$ and $[\frac12, \frac58]$, with the predecessors $[0, \frac12]$ and $[\frac12, \frac34]$. Smaller dyadic intervals in $E$ have predecessors in these sets. So $G = [0, \frac34]$, and $|E| = \frac38 = \frac12 |G|$. There is equality.
+1. $|E| = \frac38 \le \frac12$. $E$ fills the part $\frac12$ of the interval $[0, \frac12]$, the part $\frac14$ of $[\frac12, 1]$, and the part $\frac12$ of $[\frac12, \frac34]$. None of them is more than one half full. The largest full ones are $[0, \frac14]$ and $[\frac12, \frac58]$, with the predecessors $[0, \frac12]$ and $[\frac12, \frac34]$. Smaller dyadic intervals in $E$ have predecessors in these sets. So $G = [0, \frac34]$, and $|E| = \frac38 = \frac12 |G|$. There is equality.
 2. Let $E = G = [0, 1]$. The condition on the predecessors holds, because $G$ is everything, but $|E| = 1 > \frac12 |G|$.
 :::
 
@@ -150,7 +150,7 @@ $$ \int_{B_{M/d}} g(p) \, dp \le \int_E g(\nabla u) \, \Big( \frac{-A : D^2 u}{n
 In polar coordinates with $R = \frac Md$ the left side is
 $$ n \omega_n \int_0^R \frac{r^{n-1}}{r^n + \mu^n} \, dr = \omega_n \log \Big( 1 + \frac{R^n}{\mu^n} \Big) . $$
 Solve for $M$. If $f_+ \ne 0$, take $\mu = \lVert f_+ \rVert_{L^n(U)}$. If $f_+ = 0$, let $\mu \to 0$.
-3. Take $\delta$, $K$, $V$ and $u_\varepsilon$ from the proof of @thm:eks-abp. On the set $E_\varepsilon$
+3. Take $\delta$, $V$ and $u_\varepsilon$ from the proof of @thm:eks-abp. On the set $E_\varepsilon$
 $$ -A : D^2 u_\varepsilon + b \cdot \nabla u_\varepsilon \le f_+ + h_\varepsilon , \qquad h_\varepsilon = \sqrt n \, a_1 \, |D^2 u - D^2 u_\varepsilon| + |b| \, |\nabla u - \nabla u_\varepsilon| . $$
 Parts 1 and 2 hold for $u_\varepsilon$ in $V$ with $f_+ + h_\varepsilon$ in the place of $f_+$. So
 $$ M - 3 \delta \le C d \, \big( \lVert f_+ \rVert_{L^n(U)} + \lVert h_\varepsilon \rVert_{L^n(V)} \big) , $$

@@ -30,7 +30,7 @@ The two sets cover $Q_r(z)$, whose measure is $r^n$. This is a contradiction, an
 
 *Repeat.* Suppose that $u(z_0) = h_0 > M_0$ for some $z_0 \in Q_{1/2}$. As long as $z_j \in Q_{3/4}$, @eq:eks-growth gives a point $z_{j+1}$ with
 $$ h_{j+1} = u(z_{j+1}) > \nu h_j , \qquad |z_{j+1} - z_j|_\infty \le 2 \sqrt n \, r_j , \qquad r_j^n \le 6 \, \Big( \frac{\nu^j M_0}{2} \Big)^{-\varepsilon} . $$
-The numbers $r_j$ are at most a geometric sequence, whose factor $\nu^{-\varepsilon/n}$ is universal. So if $M_0$ is large enough, $2 \sqrt n \sum_j r_j \le \frac18$. Then all $z_j$ are in $Q_{3/4}$, and $u(z_j) \to \infty$. But $u$ is continuous on the compact set $Q_{3/4}$. So there is no such $z_0$, and the claim is proved.
+The numbers $r_j$ are at most the terms of a geometric sequence, whose factor $\nu^{-\varepsilon/n}$ is universal. So if $M_0$ is large enough, $2 \sqrt n \sum_j r_j \le \frac18$. Then all $z_j$ are in $Q_{3/4}$, and $u(z_j) \to \infty$. But $u$ is continuous on the compact set $Q_{3/4}$. So there is no such $z_0$, and the claim is proved.
 
 *A cube of any size.* Let $Q_{4 \sqrt n \, r}(x) \subset U$ and $u \ge 0$ there. For $N = \min_{Q_{3r}(x)} u + r \lVert f \rVert_{L^n(Q_{4 \sqrt n \, r}(x))} > 0$ the claim for $\frac{1}{N'} u(x + ry)$ with $N' = (1 + \frac{1}{\varepsilon_0}) N$ gives
 $$ \max_{Q_{r/2}(x)} u \le C_H \, \Big( \min_{Q_{3r}(x)} u + r \, \lVert f \rVert_{L^n(Q_{4 \sqrt n \, r}(x))} \Big) . $$ {#eq:eks-harnack-cube}

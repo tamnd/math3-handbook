@@ -11,7 +11,7 @@ title: Summary
 - A covering lemma (@lem:eks-covering) carries this to all scales. So $|\{ u > t \} \cap Q_1|$ decays like $t^{-\varepsilon}$ (@thm:eks-weak-harnack). The exponent must be small if $\frac{a_1}{a_0}$ is large (@ex:eks-decay).
 - Solutions satisfy Harnack's inequality (@thm:eks-harnack) and are Hölder continuous (@thm:eks-holder), with constants that depend only on $n$, $a_0$ and $a_1$.
 - Differences of solutions of $F(D^2 u) = 0$ solve linear equations with bounded coefficients. So solutions of class $C^2$ have an estimate in $C^{1,\gamma}$ without convexity of $F$ (@prop:eks-c1-estimate).
-- Nine points of a grid are enough for a monotone scheme exactly if $a_{11}, a_{22} \ge |a_{12}|$. This holds for all turned axes if and only if the ratio of the eigenvalues is at most $3 + 2 \sqrt2$ (@prop:eks-nine-points). For smooth solutions the error is of order $h^2$ (@prop:eks-convergence). The weights are the probabilities of a random walk (@eq:eks-walk).
+- Nine points of a grid are enough for a monotone scheme exactly if $a_{11}, a_{22} \ge |a_{12}|$. This holds for all turned axes if and only if the ratio of the eigenvalues is at most $3 + 2 \sqrt2$ (@prop:eks-nine-points). For smooth solutions the error is of order $h^2$ (@prop:eks-convergence). The weights give the probabilities of a random walk (@eq:eks-walk).
 
 ## Symbols
 

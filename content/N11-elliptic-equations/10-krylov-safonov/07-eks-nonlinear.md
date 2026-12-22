@@ -14,7 +14,7 @@ $$ a_0 |\xi|^2 \le \sum_{i,j} F_{ij}(N) \, \xi_i \xi_j \le a_1 |\xi|^2 \qquad \t
 ::: example ex:eks-operators (Three operators)
 1. *Control.* A player chooses at each point one of the symmetric matrices $A_1, \dots, A_m$ with eigenvalues between $a_0$ and $a_1$ to make the result large. This leads to the Bellman operator $F(N) = \max_k A_k : N$. It is convex, as a maximum of linear functions.
 2. *The extreme case.* Pucci's operator is the maximum of $A : N$ over all symmetric matrices with eigenvalues between $a_0$ and $a_1$. It is $a_1$ times the sum of the positive eigenvalues of $N$ plus $a_0$ times the sum of the negative ones.
-3. *Curvature.* The Monge-Ampère equation $\det D^2 u = f$ with $f > 0$ prescribes the curvature of a graph. Here $F_{ij}$ is the cofactor of $N_{ij}$. It is a positive matrix only for $N > 0$, so the equation is elliptic only for convex functions, and @eq:eks-f-elliptic fails without a bound of $D^2 u$.
+3. *Curvature.* The Monge-Ampère equation $\det D^2 u = f$ with $f > 0$ prescribes the curvature of a graph. Here $F_{ij}$ is the cofactor of $N_{ij}$. Among the $N$ with $\det N > 0$ it is a positive matrix only for $N > 0$, so the equation is elliptic only for convex functions, and @eq:eks-f-elliptic fails without a bound of $D^2 u$.
 
 The first two are not of class $C^1$, because two matrices can give the same maximum. The estimate below holds for them too. For symmetric $H$ with the parts $H_+, H_- \ge 0$, $H = H_+ - H_-$ and $H_+ H_- = 0$, the number $F(N + H) - F(N)$ lies between $a_0 \operatorname{tr} H_+ - a_1 \operatorname{tr} H_-$ and $a_1 \operatorname{tr} H_+ - a_0 \operatorname{tr} H_-$. So it is $A : H$ for a matrix $A$ with the bounds $a_0$ and $a_1$, and this is all that we use.
 :::
@@ -29,7 +29,7 @@ $$ \sup_{B_{1/2}} |\nabla u| + \sup_{x \ne y \in B_{1/2}} \frac{|\nabla u(x) - \
 with universal constants $\gamma \in (0, 1)$ and $C$.
 :::
 
-The exponent is the one of @thm:eks-holder. The proof applies this theorem to the difference quotients $\frac1h (u(x + he) - u(x))$, which solve @eq:eks-difference. Then $h \to 0$ gives a bound of the Hölder norm of $\nabla u$ by the supremum of $|\nabla u|$ on a larger ball. Interpolation and @lem:esc-absorb remove the supremum. The steps are @exr:eks-c1-proof. The left side does not see the size of $D^2 u$, although we assumed that $D^2 u$ is continuous.
+The exponent is the one of @thm:eks-holder. The proof applies this theorem to the difference quotients $\frac1h (u(x + he) - u(x))$, which solve @eq:eks-difference. Then $h \to 0$ gives a bound of the Hölder norm of $\nabla u$ by the supremum of $|\nabla u|$ on a larger ball. Interpolation and @lem:esc-absorb remove the supremum. The steps are @exr:eks-c1-proof. The bound does not contain the size of $D^2 u$, although we assumed that $D^2 u$ is continuous.
 
 ## The second derivatives
 

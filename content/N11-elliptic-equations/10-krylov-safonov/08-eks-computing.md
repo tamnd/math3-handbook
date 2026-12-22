@@ -8,7 +8,7 @@ Let $n = 2$ and $h = \frac1N$. We want to solve $-A : D^2 u = f$ on a grid with 
 $$ \delta_e^2 u(x) = u(x + he) - 2u(x) + u(x - he) . $$
 For a smooth $u$ it is close to $h^2 \, D^2 u(x) e \cdot e$. So if $A = \sum_e w_e \, e \otimes e$, then
 $$ L_h u(x) = - \frac{1}{h^2} \sum_e w_e(x) \, \delta_e^2 u(x) $$ {#eq:eks-scheme}
-is close to $-A : D^2 u$. In the matrix of $L_h$ the entries beside the diagonal are $-\frac{w_e}{h^2}$. By @prop:emx-discrete the discrete maximum principle holds if all $w_e \ge 0$. A scheme @eq:eks-scheme with $w_e \ge 0$ is a **monotone scheme**: the value at $x$ is an increasing function of the values at its neighbors.
+is close to $-A : D^2 u$. In the matrix of $L_h$ the entries off the diagonal are $-\frac{w_e}{h^2}$. By @prop:emx-discrete the discrete maximum principle holds if all $w_e \ge 0$. A scheme @eq:eks-scheme with $w_e \ge 0$ is a **monotone scheme**: the value at $x$ is an increasing function of the values at its neighbors.
 
 For a matrix that is not diagonal, the directions $e_1$ and $e_2$ are not enough. The next choice uses the eight nearest points, with the four directions
 $$ (1, 0) , \quad (0, 1) , \quad (1, 1) , \quad (1, -1) . $$
@@ -114,7 +114,7 @@ For $u = \sin(2x_1 + x_2) \, e^{x_2}$ and a matrix with the eigenvalues $1$ and 
 
 ## Contact sets by computer
 
-The second program finds the contact set of a function in the plane, in the sense of @def:eks-contact. In dimension $1$ the smallest concave function above the points of a graph is a convex hull, and one pass from left to right finds it. In dimension $2$ we use slopes: for each $p$ of a list let $\beta(p) = \max_x (u(x) - p \cdot x)$. The plane $\beta(p) + p \cdot x$ touches the graph from above. The minimum over all $p$ of the list is a concave function above $u$, and where it is equal to $u$, up to the step of the list, there are contact points.
+The second program finds the contact set of a function in the plane, in the sense of @def:eks-contact. In dimension $1$ the smallest concave function above the points of a graph is the upper edge of a convex hull, and one pass from left to right finds it. In dimension $2$ we use slopes: for each $p$ of a list let $\beta(p) = \max_x (u(x) - p \cdot x)$. The plane $\beta(p) + p \cdot x$ touches the graph from above. The minimum over all $p$ of the list is a concave function above $u$, and where it is equal to $u$, up to the step of the list, there are contact points.
 
 ::: algorithm alg:eks-contact (Upper contact set and slopes)
 Input: the values of $u$ on a grid and at points of the boundary, and two lists of numbers $p_1$ and $p_2$. Output: the function $E(x) = \min_p (\beta(p) + p \cdot x)$, and the number of slopes $p$ for which the maximum $\beta(p)$ is larger inside than on the boundary. For each $p_1$ compute first $\max_{x_1} (u(x) - p_1 x_1)$ for each $x_2$. Then for each $p_2$ the maximum over $x_2$ needs only one pass through a column.
@@ -187,7 +187,7 @@ This gives a test of @sec:eks-abp in numbers. For $u = 1 - |x|^2$ on the unit di
 
 This optional section links the chapter to P4 Stochastic Processes. The rest of the book does not depend on it.
 
-The weights are probabilities. Let a point walk on the grid. From $x$ it steps to $x + he$ or to $x - he$, each with the probability
+The weights give probabilities. Let a point walk on the grid. From $x$ it steps to $x + he$ or to $x - he$, each with the probability
 $$ P(x, x \pm he) = \frac{w_e(x)}{2 S(x)} , \qquad S(x) = \sum_e w_e(x) . $$ {#eq:eks-walk}
 It stops at the first time $\tau$ at which it is on the boundary. For $A = I$ this is the simple random walk. The equation $L_h u = f$ is the same as
 $$ u(x) = \sum_y P(x, y) \, u(y) + \frac{h^2 f(x)}{2 S(x)} . $$
