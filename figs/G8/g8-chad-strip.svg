@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.6pt" height="154.61pt" viewBox="0 0 368.6 154.61">
 <!-- figure g8-chad-strip from figs/G8/g8-chad-strip.py, function picture; fig:chad-strip -->
-<metadata id="m3-figure">{"name": "g8-chad-strip", "source": "figs/G8/g8-chad-strip.py", "function": "picture", "labels": ["fig:chad-strip"], "sha256": "5fe06c0e08268b824d974df7cb16fae36f72509d7bc7df1dc7ab7a36694ae61a", "alt": "On the left a surface of revolution that is a cylinder in the middle and opens at both ends. Two circles bound the cylinder. On the right two parallel horizontal lines with a shaded strip between them and equal vertical segments."}</metadata>
+<metadata id="m3-figure">{"name": "g8-chad-strip", "source": "figs/G8/g8-chad-strip.py", "function": "picture", "labels": ["fig:chad-strip"], "sha256": "0b9f070d31fa5778ca0b4316aada469b1d69cf90b6afaa965a9e622492a266a8", "alt": "On the left a surface of revolution that is a cylinder in the middle and opens at both ends. Two circles bound the cylinder. On the right two parallel horizontal lines with a shaded strip between them and equal vertical segments, and a thin line on each side of the strip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
