@@ -8,11 +8,11 @@ The group $H_1(X, \mathbb{Z}) \cong \mathbb{Z}^{2g}$ does not say which cycles c
 
 Let $X$ be a compact Riemann surface of genus $g$ with the orientation of its complex structure, and let $[X] \in H_2(X, \mathbb{Z})$ be the fundamental class (@def:pdual-fundamental-class). For closed real $1$-forms $\theta$ and $\eta$ on $X$,
 $$ \int_X \theta \wedge \eta = \langle [\theta] \smile [\eta] , [X] \rangle . $$ {#eq:ajac-wedge-cup}
-Indeed, the sum of the positively oriented triangles of a smooth triangulation of $X$ represents $[X]$, so the pairing of the class of a $2$-form with $[X]$ is its integral over $X$, and de Rham's theorem (@thm:drc-de-rham) turns the wedge product into the cup product.
+It is a standard fact that the positively oriented triangles of a smooth triangulation of $X$ have a sum that represents $[X]$. So the pairing of the class of a $2$-form with $[X]$ is its integral over $X$, and de Rham's theorem (@thm:drc-de-rham) turns the wedge product into the cup product.
 
 By Poincaré duality (@thm:pdual-closed) each class $c \in H_1(X, \mathbb{Z})$ is $\xi_c \frown [X]$ for exactly one $\xi_c \in H^1(X; \mathbb{Z})$. We define the *intersection number* of two classes $a, b \in H_1(X, \mathbb{Z})$ by the intersection form of @def:pdual-intersection-form,
 $$ a \cdot b = \langle \xi_a \smile \xi_b , [X] \rangle \in \mathbb{Z} . $$ {#eq:ajac-intersection-number}
-Let $\eta_c$ be a closed real form in the class of $\xi_c$ in $H^1(X; \mathbb{R})$. For each closed form $\theta$, the rule $\langle \theta, \xi_c \frown [X] \rangle = \langle \xi_c \smile \theta, [X] \rangle$ and @eq:ajac-wedge-cup give
+Let $\eta_c$ be a closed real form in the class of $\xi_c$ in $H^1(X; \mathbb{R})$. For each closed form $\theta$, the rule $\langle \theta, \xi_c \frown [X] \rangle = \langle \xi_c \smile \theta, [X] \rangle$ (@prop:pdual-cap-cup) and @eq:ajac-wedge-cup give
 $$ \int_c \theta = \int_X \eta_c \wedge \theta , \qquad \text{so} \qquad a \cdot b = \int_X \eta_a \wedge \eta_b = \int_a \eta_b . $$ {#eq:ajac-dual-form}
 The first formula fixes $\eta_c$ up to an exact form, by @prop:drc-poincare-duality. It also holds for complex closed $\theta$, by linearity.
 
@@ -59,7 +59,7 @@ Let $c'$ be a closed path on $X$. If $c'$ does not meet $c$, then $c' \cdot c = 
 ::: proof
 Let $\rho$ be a smooth function on $N$ that depends only on $|w|$, with $\rho = 1$ for $|w| \leq 1 - \varepsilon$ and $\rho = 0$ for $|w| \geq 1 + \varepsilon$. The form $- d\rho$, extended by $0$, is a closed form $\eta$ on $X$. For a closed form $\theta$, Stokes's theorem on the ring between $|w| = 1 - \varepsilon$ and $|w| = 1 + \varepsilon$ gives
 $$ \int_X \eta \wedge \theta = - \int_N d(\rho \theta) = \int_{|w| = 1 - \varepsilon} \theta = \int_c \theta . $$
-The inner circle has a minus sign in the boundary of the ring, and the two minus signs cancel. The last step is @lem:sdf-homotopy. So $\eta$ is a form $\eta_c$ of @eq:ajac-dual-form, and $c' \cdot c = \int_{c'} \eta$. If $c'$ does not meet $c$, choose $\varepsilon$ so small that $c'$ does not meet the ring. The integral is $0$. In the other case, a short piece of $c'$ around the crossing stays in $N$, and the rest of $c'$ has a positive distance from $c$. For small $\varepsilon$ only the short piece meets the ring. On it $\rho$ goes from $1$ to $0$, so $\int_{c'} \eta = -(0 - 1) = 1$.
+The inner circle has a minus sign in the boundary of the ring, and the two minus signs cancel. The last step is Stokes's theorem @eq:sdf-stokes on the ring $1 - \varepsilon \leq |w| \leq 1$, where $d\theta = 0$. So $\eta$ is a form $\eta_c$ of @eq:ajac-dual-form, and $c' \cdot c = \int_{c'} \eta$. If $c'$ does not meet $c$, choose $\varepsilon$ so small that $c'$ does not meet the ring. The integral is $0$. In the other case, a short piece of $c'$ around the crossing stays in $N$, and the rest of $c'$ has a positive distance from $c$. For small $\varepsilon$ only the short piece meets the ring. On it $\rho$ goes from $1$ to $0$, so $\int_{c'} \eta = -(0 - 1) = 1$.
 :::
 
 On the torus $\mathbb{C}/(\mathbb{Z} + i \mathbb{Z})$ let $a$ be the path $t \mapsto [t]$ and $b$ the path $t \mapsto [it]$. The path $a$ goes from the left side of $b$ to the right side, so $a \cdot b = 1$. In general $a \cdot b = 1$ for one crossing if the directions of $a$ and $b$ there, in this order, form a positive frame.

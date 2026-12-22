@@ -22,7 +22,7 @@ Let $X$ be a compact Riemann surface of genus $g$, and let $\omega_1, \dots, \om
 2. A divisor of degree $0$ should be principal exactly when the corresponding sum of vectors is in this lattice. This is Abel's theorem in Section 7.5.
 3. Each vector in $\mathbb{C}^g$, modulo the lattice, should be the vector of a divisor of degree $0$. This is Jacobi's inversion problem, and Section 7.6 solves it.
 
-For $g = 0$ there is no differential, $\mathbb{C}^0$ is a point, and all conditions are empty. On $\mathbb{P}^1$ each divisor of degree $0$ is principal (@prop:divl-sphere-classes), as the second question predicts.
+For $g = 0$ there is no nonzero holomorphic differential, $\mathbb{C}^0$ is a point, and all conditions are empty. On $\mathbb{P}^1$ each divisor of degree $0$ is principal (@prop:divl-sphere-classes), as the second question predicts.
 
 ::: example ex:ajac-half-periods (Half periods on $y^2 = x^5 - 1$)
 Let $X$ be the surface $y^2 = x^5 - 1$ of genus $2$, with $\omega_1 = dx/y$ and $\omega_2 = x \, dx/y$. Let $\zeta = e^{2 \pi i/5}$ and let $p = (1, 0)$ and $q = (\zeta, 0)$ be two ramification points. Lift the segment from $1$ to $\zeta$ to a path $\gamma$ on $X$ from $p$ to $q$. The other lift of the segment is $\sigma \circ \gamma$ with $\sigma(x, y) = (x, -y)$. Since $\sigma^* \omega_j = - \omega_j$, we have $\int_{\sigma \circ \gamma} \omega_j = - \int_\gamma \omega_j$. So the closed path that follows $\gamma$ and returns along $\sigma \circ \gamma$ has the integral $2 \int_\gamma \omega_j$, for both $j$ at once. This fits the second question, since $2q - 2p$ is the divisor of $(x - \zeta)/(x - 1)$. The divisor $q - p$ is not principal, since a function with one simple pole exists only on $\mathbb{P}^1$ (@cor:brc-simple-pole).

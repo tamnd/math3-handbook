@@ -76,7 +76,7 @@ The lattice enters in Step 1: the path $\gamma_0$ changes $\psi$ without a chang
 
 ::: example ex:ajac-abel-torus (Two cases)
 1. On $\mathbb{P}^1$ the Jacobian is a point, and each divisor of degree $0$ is principal. On $\mathbb{C}/\Lambda$ the theorem is @prop:divl-torus-classes.
-2. On $y^2 = x^5 - 1$ with $w_k = (\zeta^k, 0)$ the function $y$ gives $A(w_0) + \dots + A(w_4) = 0$. No sum over a nonempty proper subset $S$ of the five points is $0$. For if $\sum_{k \in S} A(w_k) = 0$ and $m = |S|$, then a function $f$ has the divisor $\sum_{k \in S} w_k - m \infty$. For $m \leq 2$ it lies in $L(2\infty)$. The differential $dx/y$ has the divisor $2\infty$, so $l(2\infty) = l(K) = 2$, and $1, x$ is a basis. So $f$ is a multiple of $x - c$ for some $c$. Its zeros are one ramification point twice or two points that are not ramification points, so they are not $S$. For $m = 3, 4$ use the complement of $S$, since the sum over all five points is $0$.
+2. On $y^2 = x^5 - 1$ with $w_k = (\zeta^k, 0)$ the function $y$ with the divisor $w_0 + \dots + w_4 - 5\infty$ gives $A(w_0) + \dots + A(w_4) = 0$. No sum over a nonempty proper subset $S$ of the five points is $0$. For if $\sum_{k \in S} A(w_k) = 0$ and $m = |S|$, then a function $f$ has the divisor $\sum_{k \in S} w_k - m \infty$. For $m \leq 2$ it lies in $L(2\infty)$. The differential $dx/y$ has the divisor $2\infty$, so $l(2\infty) = l(K) = 2$, and $1, x$ is a basis. So $f$ is a multiple of $x - c$ for some $c$. Its zeros are one ramification point twice or two points that are not ramification points, so they are not $S$. For $m = 3, 4$ use the complement of $S$, since the sum over all five points is $0$.
 :::
 
 ## The embedding

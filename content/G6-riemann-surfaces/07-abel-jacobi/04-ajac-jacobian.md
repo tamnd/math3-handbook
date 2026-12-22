@@ -52,11 +52,11 @@ Write $z = s + t \tau$ with $s, t \in \mathbb{R}$. The forms $ds$ and $dt$ are c
 @fig:ajac-lattice shows the lattice in genus $1$, and in $\mathbb{C}^2$ the lattice of a product of two tori. We do not study here which lattices in $\mathbb{C}^g$ are period lattices of surfaces.
 
 ::: figure fig:ajac-lattice {fig=g6-ajac-lattice width=0.95}
-Period lattices. (a) The lattice $\mathbb{Z} + \tau\mathbb{Z}$ of a torus in $\mathbb{C}$. (b) For the diagonal matrix $Z$ with the entries $\tau_1, \tau_2$ a point of the lattice $\mathbb{Z}^2 + Z\mathbb{Z}^2$ in $\mathbb{C}^2$ is a pair of points, one from $\mathbb{Z} + \tau_1\mathbb{Z}$ and one from $\mathbb{Z} + \tau_2\mathbb{Z}$.
+Period lattices. (a) The lattice $\mathbb{Z} + \tau\mathbb{Z}$ of a torus in $\mathbb{C}$. (b) For the diagonal matrix $Z$ with the entries $\tau_1, \tau_2$ a point of the lattice $\mathbb{Z}^2 + Z\mathbb{Z}^2$ in $\mathbb{C}^2$ is a pair of points (circled), one from $\mathbb{Z} + \tau_1\mathbb{Z}$ and one from $\mathbb{Z} + \tau_2\mathbb{Z}$.
 :::
 
 ::: example ex:ajac-two-torsion (Points of order 2)
-Let $X$ be the surface $y^2 = x^5 - 1$, with the base point $p_0 = \infty$, and let $\sigma(x, y) = (x, -y)$. Since $\sigma^* \omega_j = - \omega_j$ and $\sigma(\infty) = \infty$, we have $A(\sigma(p)) = - A(p)$. A ramification point $w_k = (\zeta^k, 0)$ is fixed by $\sigma$, so $2 A(w_k) = 0$ in $\operatorname{Jac} X$. By @ex:ajac-half-periods, $A(w_1) - A(w_0)$ is the class of half a vector $\Pi(\pm c_1)$ of the lattice. Since $c_1$ is an element of a basis of $H_1(X, \mathbb{Z})$, half its vector is not in $\Lambda$, and $A(w_1) \neq A(w_0)$. The function $y$ has the divisor $w_0 + \dots + w_4 - 5\infty$. By Abel's theorem in the next section, the sum $A(w_0) + \dots + A(w_4)$ is $0$.
+Let $X$ be the surface $y^2 = x^5 - 1$, with the base point $p_0 = \infty$, and let $\sigma(x, y) = (x, -y)$. Since $\sigma^* \omega_j = - \omega_j$ and $\sigma(\infty) = \infty$, we have $A(\sigma(p)) = - A(p)$. A ramification point $w_k = (\zeta^k, 0)$ is fixed by $\sigma$, so $2 A(w_k) = 0$ in $\operatorname{Jac} X$. By @ex:ajac-half-periods, $A(w_1) - A(w_0)$ is the class of half a vector $\Pi(\pm c_1)$ of the lattice. Since $c_1$ is an element of a basis of $H_1(X, \mathbb{Z})$, half its vector is not in $\Lambda$, and $A(w_1) \neq A(w_0)$.
 :::
 
 ::: check chk:ajac-jacobian

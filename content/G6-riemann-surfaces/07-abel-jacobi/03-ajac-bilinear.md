@@ -32,9 +32,9 @@ Parts 2 and 3 are the **Riemann bilinear relations**. On the torus $\mathbb{C}/(
 
 Riemann found the formula by cutting the surface open. Suppose that the cycles $a_i, b_i$ are piecewise smooth curves on $X$ that cut it into a polygon $P$ with $4g$ sides, as in @fig:ajac-cut-open. It is simply connected, so $\theta = dF$ on $P$, and $\int_X \theta \wedge \eta = \int_{\partial P} F \eta$ by Stokes's theorem.
 
-Let $x$ be a point of the side $a_i$ and $x'$ the point of the side $a_i^{-1}$ that is glued to $x$. Go from $x$ to $x'$ along the boundary. The parts on $a_i$ and $a_i^{-1}$ cancel, and the side $b_i$ remains. So $F(x') - F(x) = B_i(\theta)$, and the two sides together give $- B_i(\theta) A_i(\eta)$. For points $y$ of $b_i$ and $y'$ of $b_i^{-1}$ the side $a_i^{-1}$ remains. So $F(y') - F(y) = - A_i(\theta)$, and the two sides give $A_i(\theta) B_i(\eta)$. The sum over $i$ is @eq:ajac-bilinear.
+The values of $F$ at glued points of $a_i$ and $a_i^{-1}$ differ by $B_i(\theta)$, and at glued points of $b_i$ and $b_i^{-1}$ by $- A_i(\theta)$. So these four sides give $A_i(\theta) B_i(\eta) - B_i(\theta) A_i(\eta)$, and the sum over $i$ is @eq:ajac-bilinear. @exr:ajac-cut-open works out the details.
 
-This argument needs smooth curves, and the homeomorphism of $X$ with the polygon is only continuous. Our proof uses only the classes of the cycles. @exr:ajac-cut-open works out the picture.
+This argument needs smooth curves, and the homeomorphism of $X$ with the polygon is only continuous. Our proof uses only the classes of the cycles.
 
 ::: figure fig:ajac-cut-open {fig=g6-ajac-cut-open width=0.62}
 A part of the boundary of the cut surface $P$, with the sides $a_i$, $b_i$, $a_i^{-1}$, $b_i^{-1}$. The points $x$ and $x'$ are the same point of $X$, and so are $y$ and $y'$. The function $F$ with $dF = \theta$ grows by $B_i(\theta)$ from $x$ to $x'$ and by $- A_i(\theta)$ from $y$ to $y'$.
@@ -80,7 +80,7 @@ This is the action of $\operatorname{SL}_2(\mathbb{Z})$ on the upper half-plane.
 ::: example ex:ajac-fifth-periods (The period matrix of $y^2 = x^5 - 1$)
 Let $\zeta = e^{2\pi i/5}$, and take $\omega'_1 = dx/y$, $\omega'_2 = x \, dx/y$ and the curves $c_1, \dots, c_4$ of @fig:ajac-hyperelliptic-basis. The automorphism $\rho(x, y) = (\zeta x, y)$ has $\rho^* \omega'_j = \zeta^j \omega'_j$. It takes $c_k$ to a curve over the next segment, so to $\pm c_{k+1}$. It preserves intersection numbers. Let $\varepsilon = c_1 \cdot \rho(c_1) = \pm 1$. Then $c_{k+1} = \varepsilon \rho(c_k)$ for $k = 1, 2, 3$ is a choice with $c_k \cdot c_{k+1} = 1$. With $P_j = \int_{c_1} \omega'_j$ and $t_j = \varepsilon \zeta^j$ we get $\int_{c_k} \omega'_j = t_j^{k-1} P_j$, so for $a_1 = c_1$, $b_1 = c_2$, $a_2 = c_1 + c_3$ and $b_2 = c_4$
 $$ \mathcal{A} = \begin{pmatrix} P_1 & P_2 \\ (1 + t_1^2) P_1 & (1 + t_2^2) P_2 \end{pmatrix} , \qquad \mathcal{B} = \begin{pmatrix} t_1 P_1 & t_2 P_2 \\ t_1^3 P_1 & t_2^3 P_2 \end{pmatrix} . $$ {#eq:ajac-fifth-ab}
-The positivity @eq:ajac-positivity for $\omega'_1$ is $|P_1|^2 \operatorname{Im}(2 t_1 + t_1^3) > 0$, and $\operatorname{Im}(2\zeta + \zeta^3) = 2 \sin 72^\circ - \sin 36^\circ > 0$. So $P_1 \neq 0$ and $\varepsilon = 1$. In $Z = \mathcal{B} \mathcal{A}^{-1}$ the numbers $P_j$ cancel, and
+The positivity @eq:ajac-positivity for $\omega'_1$ is $|P_1|^2 \operatorname{Im}(2 t_1 + t_1^3) > 0$, and $\operatorname{Im}(2\zeta + \zeta^3) = 2 \sin 72^\circ - \sin 36^\circ > 0$. So $P_1 \neq 0$ and $\varepsilon = 1$. Also $P_2 \neq 0$, since $\mathcal{A}$ is invertible by @prop:ajac-normalized. In $Z = \mathcal{B} \mathcal{A}^{-1}$ the numbers $P_j$ cancel, and
 $$ Z = \begin{pmatrix} 2i \sin 36^\circ & \dfrac{1}{\zeta + \zeta^2} \\[2ex] \dfrac{1}{\zeta + \zeta^2} & - \zeta^4 \end{pmatrix} \approx \begin{pmatrix} 1.17557 \, i & -0.19098 - 0.58779 \, i \\ -0.19098 - 0.58779 \, i & -0.30902 + 0.95106 \, i \end{pmatrix} . $$ {#eq:ajac-fifth-matrix}
 It is symmetric. The imaginary part has the positive trace $2.12663$ and the determinant $0.77254$, so it is positive definite.
 :::
