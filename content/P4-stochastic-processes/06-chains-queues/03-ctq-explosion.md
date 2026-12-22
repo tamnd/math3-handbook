@@ -36,7 +36,7 @@ For the Yule process from $1$ we have $R = \sum_n 1/n = \infty$, so it does not 
 :::
 
 ::: figure fig:ctq-explosion {fig=p4-ctq-explosion width=1.0}
-Eight simulated paths of the pure birth chain with the rates $n^2$ from $1$, from numpy seed $@@seed-explosion@@$, on a log scale. Each path goes to infinity at its own explosion time, marked by a dotted line. @@explosion-count@@ of the eight paths explode before the time $2$.
+Eight simulated paths of the pure birth chain with the rates $n^2$ from $1$, from numpy seed $5$, on a log scale. Each path goes to infinity at its own explosion time, marked by a dotted line. Six of the eight paths explode before the time $2$, which the grey line marks.
 :::
 
 The two chains differ in size at a fixed time as well. The number $N_t$ in the Yule process from $1$ has a geometric law with the mean $e^t$ (@exr:ctq-yule-geometric). Its paths grow like $e^t$ with a random factor.
@@ -48,7 +48,7 @@ Let $N$ be the Yule process of rate $1$ from $1$. Then $e^{-t} N_t \to W$ almost
 The proof is @exr:ctq-yule-limit. It uses that $e^{-t} N_t$ is a nonnegative martingale. The random factor $W$ is decided by the first few births. After that the many individuals average out the randomness, and @fig:ctq-yule shows curves that run in parallel.
 
 ::: figure fig:ctq-yule {fig=p4-ctq-yule width=1.0 panels=2}
-Six simulated Yule paths from $1$, from numpy seed $@@seed-yule@@$. (a) The number $N_t$ on a log scale, with the mean $e^t$ dashed. (b) The ratio $e^{-t} N_t$ for the same paths, which settles at a random limit.
+Six simulated Yule paths from $1$, from numpy seed $2$. (a) The number $N_t$ on a log scale, with the mean $e^t$ dashed. (b) The ratio $e^{-t} N_t$ for the same paths, which settles at a random limit.
 :::
 
 A test function decides non-explosion when the jump chain is hard to follow. Suppose that $V \ge 0$ takes values below each bound on finitely many states only, and that

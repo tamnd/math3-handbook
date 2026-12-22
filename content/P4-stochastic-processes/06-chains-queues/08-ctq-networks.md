@@ -31,7 +31,7 @@ By definition $\pi(y_k) \hat q(y_k, y_{k-1}) = \pi(y_{k-1}) q(y_{k-1}, y_k)$. We
 A birth and death chain with a stationary law satisfies detailed balance (P3, @eq:mkv-detailed-balance). So a stationary M/M/c queue looks the same in both directions of time. @fig:ctq-reversal shows this for one server. The arrivals of one picture are the departures of the other.
 
 ::: figure fig:ctq-reversal {fig=p4-ctq-reversal width=1.0 panels=2}
-(a) A path of the stationary M/M/1 queue with $\lambda = 2$ and $\mu = 3$ on $[0, 10]$, from numpy seed $@@seed-reversal@@$, with its departures marked on the axis. (b) The same path in reversed time. The marks are now the arrivals. By the detailed balance of the queue, (b) is a path of the same chain.
+(a) A path of the stationary M/M/1 queue with $\lambda = 2$ and $\mu = 3$ on $[0, 10]$, from numpy seed $5$, with its departures marked on the axis. (b) The same path in reversed time. The marks are now the arrivals. By the detailed balance of the queue, (b) is a path of the same chain.
 :::
 
 ## Burke's theorem {#sec:ctq-burke}

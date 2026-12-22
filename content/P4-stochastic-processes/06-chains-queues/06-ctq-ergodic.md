@@ -29,7 +29,7 @@ since $\frac12 \sum_y \big| \sum_x (\mu P_1^n(x) - \pi(x)) P_s(x, y) \big| \le \
 In discrete time, convergence needs [[aperiodic-chain|aperiodicity]]. Here no such condition appears. The holding times are random, so $P_h(x, x) \ge e^{-q(x) h} > 0$ for each $h > 0$, and no period survives. The jump chain can still have a period. For a birth and death chain it alternates between even and odd states, so the law of $Y_n$ does not converge from a fixed start, but the law of $X_t$ does if $X$ is positive recurrent.
 
 ::: figure fig:ctq-ergodic {fig=p4-ctq-ergodic width=1.0}
-The fractions of time that one simulated path of the help desk spends with $0$, $1$, $3$ and $4$ callers up to the time $T$ in minutes, from numpy seed $@@seed-ergodic@@$. The dashed lines are the stationary probabilities $\frac19$, $\frac29$, $\frac{4}{27}$ and $\frac{8}{81}$.
+The fractions of time that one simulated path of the help desk spends with $0$, $1$, $3$ and $4$ callers up to the time $T$ in minutes, from numpy seed $1$. The dashed lines are the stationary probabilities $\frac19$, $\frac29$, $\frac{4}{27}$ and $\frac{8}{81}$.
 :::
 
 In Go, a path of the help desk of length $10^6$ minutes, from seed $5$, spent the fraction $0.1111$ of the time with no caller, and $0.2216$ with one caller. The stationary values are $\frac19 \approx 0.1111$ and $\frac29 \approx 0.2222$.
