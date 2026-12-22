@@ -1,0 +1,12 @@
+key: stone1932b
+type: article
+authors: [Marshall H. Stone]
+title: On One-Parameter Unitary Groups in Hilbert Space
+journal: Annals of Mathematics
+volume: 33
+number: 3
+year: 1932
+pages: 643-648
+doi: 10.2307/1968538
+open: false
+note: The proof of the theorem that Stone had announced in 1930, that every strongly continuous one-parameter group of unitary operators is e^{itA} for a unique self-adjoint operator A.

@@ -1,0 +1,12 @@
+key: enss1978
+type: article
+authors: [Volker Enss]
+title: "Asymptotic completeness for quantum mechanical potential scattering. I. Short range potentials"
+journal: Communications in Mathematical Physics
+volume: 61
+number: 3
+year: 1978
+pages: 285-291
+doi: 10.1007/BF01940771
+open: false
+note: Proves asymptotic completeness for short-range potentials by a time-dependent geometric method that starts from the RAGE theorem.
