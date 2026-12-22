@@ -83,7 +83,7 @@ return P
 For white noise the division by $U$ gives the mean $\sigma^2$ again (@exr:fftp-noise-bandwidth). With $S = N$ and the rectangular window this is @prop:fftp-averaging. With $S < N$ the segments share samples, their ordinates are dependent, and the proposition does not apply. For the Hann window and $S = \frac N2$ the dependence is weak. In our simulation with 15 such segments the variance is about $1.05 \cdot \frac{\sigma^4}{15}$, away from the ends of the spectrum. The same record has only 8 separate segments. So the overlap almost halves the variance.
 
 ::: figure fig:fftp-periodogram {fig=c6-fftp-periodogram width=1}
-White noise with $\sigma = 1$. Left: the periodogram of 256 samples. Middle: of 4096 samples, with more ordinates but no less scatter. Right: the mean of the periodograms of 16 separate segments with 256 samples each, taken from the same 4096 samples. The dashed line is the mean $\sigma^2 = 1$ of all ordinates.
+White noise with $\sigma = 1$. Left: the periodogram of 256 samples. Middle: of 4096 samples, with more ordinates but no less scatter. Right: the mean of the periodograms of 16 separate segments with 256 samples each, taken from the same 4096 samples. The horizontal axis is the frequency as a part of the sampling rate. The dashed line is the mean $\sigma^2 = 1$ of all ordinates.
 :::
 
 ## Is there a tone?

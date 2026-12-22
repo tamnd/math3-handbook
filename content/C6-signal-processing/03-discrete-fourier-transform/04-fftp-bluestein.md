@@ -58,7 +58,7 @@ return X
 This is **Bluestein's algorithm**. For $N = 1009$ it works with $L = 2048$. If the transform $B$ is stored, there are two transforms with $\frac L2 \log_2 L = 11264$ products each, then $2048$ products for $AB$ and $2018$ for the chirp. The sum is $26594$, against $1018081$ for the definition.
 
 ::: figure fig:fftp-costs {fig=c6-fftp-costs width=1}
-Complex products for the lengths $N = 2, \dots, 200$, on a logarithmic vertical axis. Dots: the mixed-radix transform, @eq:fftp-cost. Dashed line: the definition, $N^2$, which the dots reach at the prime lengths. Solid line: Bluestein's algorithm with $B$ stored, which jumps where $L$ doubles. For the prime 199 it takes 5518 products instead of 39601.
+Complex products for the lengths $N = 2, \dots, 200$, on a logarithmic vertical axis. Dots: the mixed-radix transform, @eq:fftp-cost. Dashed line: the definition, $N^2$, which the dots reach at the prime lengths and at 6 and 8. Solid line: Bluestein's algorithm with $B$ stored, which jumps where $L$ doubles. For the prime 199 it takes 5518 products instead of 39601.
 :::
 
 ::: example ex:fftp-length-five (Length 5)
