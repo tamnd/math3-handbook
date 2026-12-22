@@ -112,7 +112,7 @@ At $\Omega = 10$ the upright position is unstable: one solution grows by the fac
 The trace for the inverted pendulum with $d/\ell = 0.1$ and $g/\ell = 1$ against the rate $\Omega$ of the pivot. The shaded part has $\operatorname{tr}M < 2$. Dots mark $\Omega = 10$, $14$, $15$ and $20$. The dashed line is $\sqrt{2g\ell}/d = 14.142$, near the place where the trace passes $2$.
 :::
 
-The proposition is proved only for the linear equation and in the limit of small $d/\ell$. The numbers for $d/\ell = 0.1$ are computed. Neither proves that the nonlinear pendulum is stable, for the same reason as in @prop:lzn-center-fails. Why the pivot holds the pendulum up is left to Chapter 11, which averages the fast motion, also for large angles.
+The proposition is proved only for the linear equation and in the limit of small $d/\ell$. The numbers for $d/\ell = 0.1$ are computed. Neither proves that the nonlinear pendulum is stable, for the same reason as in @prop:lzn-center-fails. Why the pivot holds the pendulum up is explained by @prop:kam-kapitza, which averages the fast motion, also for large angles.
 
 ::: check chk:sosc-parametric
 1. Compute $M$ for $c(t) = \nu^2$ constant and any $\tau > 0$, and check $\det M = 1$.

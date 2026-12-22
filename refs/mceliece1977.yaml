@@ -9,4 +9,4 @@ year: 1977
 pages: 157-166
 doi: 10.1109/tit.1977.1055688
 open: false
-note: Uses the linear programming inequalities of Delsarte and MacWilliams to get the best known asymptotic upper bounds on the rate of a binary code.
+note: Uses the linear programming inequalities of Delsarte and MacWilliams to get the best asymptotic upper bounds on the rate of a binary code that were known in 1977.

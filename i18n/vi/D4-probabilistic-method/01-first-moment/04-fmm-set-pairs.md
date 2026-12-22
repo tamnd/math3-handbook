@@ -52,7 +52,7 @@ Cận của Caro và Wei (@thm:tur-caro-wei) nói rằng một đồ thị $G$ c
 $$
 \sum_{v \in V(G)} \frac{1}{\deg v + 1}
 $$
-đỉnh, gọi là [[caro-wei-bound|chặn Caro-Wei]]. Nó có một chứng minh bằng một thứ tự ngẫu nhiên của các đỉnh.
+đỉnh, gọi là [[caro-wei-bound|cận Caro-Wei]]. Nó có một chứng minh bằng một thứ tự ngẫu nhiên của các đỉnh.
 
 Chọn một thứ tự ngẫu nhiên đều của $V(G)$, và cho $I$ là tập các đỉnh đứng trước mọi láng giềng của chúng. Với hai đỉnh kề nhau, không thể đỉnh nào cũng đứng trước đỉnh kia, nên $I$ là độc lập. Một đỉnh $v$ thuộc $I$ khi nó đứng đầu trong số $\deg v + 1$ đỉnh của lân cận đóng của nó. Thứ tự trên các đỉnh này là đều, nên $\mathbb{P}(v \in I) = 1/(\deg v + 1)$. Theo @eq:fmm-mean-count,
 $$
@@ -63,5 +63,5 @@ và theo @prop:dp-first-moment, có một thứ tự cho một tập độc lậ
 ::: check chk:fmm-set-pairs
 1. Trong một thứ tự ngẫu nhiên của $\{1, \dots, 6\}$, xác suất để $1$ và $2$ cùng đứng trước $3$, $4$ và $5$ là bao nhiêu?
 2. Kiểm tra điều kiện của @thm:fmm-set-pairs cho ba cặp của @fig:fmm-set-pairs.
-3. Chặn Caro-Wei cho chu trình $C_5$ là bao nhiêu, và $\alpha(C_5)$ bằng bao nhiêu?
+3. Cận Caro-Wei cho chu trình $C_5$ là bao nhiêu, và $\alpha(C_5)$ bằng bao nhiêu?
 :::

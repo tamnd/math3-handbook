@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa ngoài
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/02-wedge-powers.md
-source_hash: "8cfcbe65"
+source_hash: "fe7c373e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ trong đó $S$ chạy trên các tập con $k$ phần tử của $\{1, \dots, n\
 Cho $V$ là một không gian vectơ trên $F$ và $k \ge 1$. Một **lũy thừa ngoài** $\Lambda^k V$ là một không gian vectơ cùng với một ánh xạ $k$-tuyến tính thay phiên $V^k \to \Lambda^k V$, viết là $(v_1, \dots, v_k) \mapsto v_1 \wedge \dots \wedge v_k$. Nó có tính chất phổ dụng sau: với mọi không gian vectơ $W$ và mọi ánh xạ $k$-tuyến tính thay phiên $f : V^k \to W$, có đúng một ánh xạ tuyến tính $L : \Lambda^k V \to W$ với
 $$ L(v_1 \wedge \dots \wedge v_k) = f(v_1, \dots, v_k) \quad \text{với mọi } v_1, \dots, v_k \in V . $$
 Ta đặt $\Lambda^0 V = F$ và $\Lambda^1 V = V$. Các phần tử của $\Lambda^k V$ được gọi là các $k$-vectơ, và các phần tử $v_1 \wedge \dots \wedge v_k$ là các tích ngoài của $k$ vectơ.
+:::
+
+::: lean def:wedge-exterior-power
 :::
 
 Như trong @thm:tp-universal, hai lũy thừa ngoài đẳng cấu với nhau qua đúng một đẳng cấu biến tích ngoài thành tích ngoài, nên ta có thể nói về lũy thừa ngoài.

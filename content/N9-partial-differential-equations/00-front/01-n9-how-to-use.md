@@ -106,6 +106,6 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The milestone: Chapter 1, Section 2.1, Sections 3.1 to 3.3, and Sections 4.1, 4.2 and 4.4. After these come Sections 5.1, 5.2, 5.5 and 5.6, Sections 6.1, 6.2, 6.4 and 6.5, and Sections 8.1, 8.4 and 8.5.
 - The path to N11 Elliptic Equations: Chapters 1, 3 and 4, Sections 5.1, 5.2 and 5.5, Chapter 7, and Sections 8.1 to 8.3.
 - The path to N22 Evolution Equations: Chapters 1, 2 and 3, Section 4.1, Chapters 5 and 6, Sections 7.1, 7.5 and 7.6, and Chapters 8 to 11.
-- The path to the Hamilton-Jacobi equation in N17 Calculus of Variations and to the shocks in C18 Continuum Mechanics and Fields: Sections 1.1 to 1.5, Chapter 2, Sections 5.1, 5.2, 5.5 and 5.6, and Chapters 9 and 10.
+- The path to the Hamilton-Jacobi equation in N17 Calculus of Variations and to the shocks in C18 Continuum Mechanics and Fields: Sections 1.1 to 1.5 and Chapter 2. After these come Sections 5.1, 5.2, 5.5 and 5.6, and Chapters 9 and 10.
 - The path to C15 General Relativity and C23 Mathematical Biology: Chapters 1 to 7. For C15 add Sections 8.1, 8.4 and 8.5.
-- A course of one semester: Chapters 1 to 3, Sections 4.1 to 4.4, 5.1 to 5.6, 6.1 to 6.6, 7.1 to 7.5 and 8.1 to 8.6. Chapter 9 can serve as a project.
+- A course of one semester: Chapters 1 to 3 and Sections 4.1 to 4.4, 5.1 to 5.6 and 6.1 to 6.6. After these come Sections 7.1 to 7.5 and 8.1 to 8.6. Chapter 9 can serve as a project.

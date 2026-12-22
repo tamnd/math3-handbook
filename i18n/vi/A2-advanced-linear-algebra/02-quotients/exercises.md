@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/02-quotients/exercises.md
-source_hash: "bafb61ff"
+source_hash: "e7829af2"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,4 +110,7 @@ Trong Lean với Mathlib, `f.quotKerEquivRange` là đẳng cấu của @thm:quo
 1. `V ⧸ LinearMap.ker f` đẳng cấu với `LinearMap.range f`.
 2. Đẳng cấu biến lớp của `v` thành `f v`.
 3. Nếu `V` hữu hạn chiều và `U` là một không gian con, thì `finrank K (V ⧸ U) + finrank K U = finrank K V`.
+:::
+
+::: lean exr:quo-lean-first-iso
 :::

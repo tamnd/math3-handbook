@@ -1,0 +1,11 @@
+key: kerckhoffs1883
+type: article
+authors: [Auguste Kerckhoffs]
+title: La cryptographie militaire
+journal: Journal des sciences militaires
+volume: 9
+year: 1883
+pages: 5-38 and 161-191
+url: https://www.petitcolas.net/kerckhoffs/index.html
+open: true
+note: Two articles, of January and February 1883, in French, with scans on the site. They ask that a cipher stay safe when the enemy knows the system.
