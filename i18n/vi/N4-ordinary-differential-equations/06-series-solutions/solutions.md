@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:frob-method
-1. Sau khi chia cho $2$, phương trình có $p = \frac12$ và $q = -\frac12 - \frac{t}{2}$. Vậy $F(r) = r^2 - \frac r2 - \frac12 = (r - 1)(r + \frac12)$, và @eq:frob-frobenius-recurrence là $a_k = \frac{a_{k-1}}{2F(r + k)}$ với $2F(r) = (r - 1)(2r + 1)$. Với $r = 1$, $2F(1 + k) = k(2k + 3)$, và $y_1 = t \big( 1 + \frac{t}{5} + \frac{t^2}{70} + \cdots \big)$. Với $r = -\frac12$, $2F(k - \frac12) = k(2k - 3)$, và $y_2 = t^{-1/2} \big( 1 - t - \frac{t^2}{2} - \cdots \big)$. Hiệu $\frac32$ của hai nghiệm không phải số nguyên, nên không có logarit.
+1. Sau khi chia cho $2$, phương trình có $p = \frac12$ và $q = -\frac12 - \frac{t}{2}$. Vậy $F(r) = r^2 - \frac r2 - \frac12 = (r - 1)(r + \frac12)$, và @eq:frob-frobenius-recurrence là $a_k = \frac{a_{k-1}}{2F(r + k)}$ với $2F(r) = (r - 1)(2r + 1)$. Với $r = 1$, $2F(1 + k) = k(2k + 3)$, và $y_1 = t \big( 1 + \frac{t}{5} + \frac{t^2}{70} + \cdots \big)$. Với $r = -\frac12$, $2F(k - \frac12) = k(2k - 3)$, và $y_2 = t^{-1/2} \big( 1 - t - \frac{t^2}{2} - \cdots \big)$. Hiệu $\frac32$ của hai nghiệm không phải số nguyên, nên không có lôgarit.
 2. $F(r) = r^2 - 1$, với các nghiệm $1$ và $-1$. Vậy $N = 2$, trường hợp thứ hai.
 3. Chứng minh cần $|F(r_2 + k)| \ge \delta k^2$ với $\delta > 0$ với mọi $k \ge 1$. Với $d = r_1 - r_2 = N$, thừa số $F(r_2 + k) = k(k - N)$ bằng $0$ tại $k = N$, nên không có $\delta$ như vậy, và nói chung hệ thức truy hồi không giải được để tìm $a_N$.
 :::

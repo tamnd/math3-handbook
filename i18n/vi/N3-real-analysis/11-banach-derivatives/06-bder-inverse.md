@@ -66,7 +66,7 @@ Các bán kính của chứng minh cho $f(z) = z^2$ trên $\mathbb{C} = \mathbb{
 Định lý cho một nghịch đảo địa phương, không phải một nghịch đảo toàn cục, ngay cả khi $Df(x)$ khả nghịch với mọi $x$.
 
 ::: pitfall
-Hàm mũ $f(z) = e^z$ trên $\mathbb{C} = \mathbb{R}^2$ có đạo hàm $h \mapsto e^z h$, khả nghịch tại mỗi $z$. Vậy $f$ có một nghịch đảo địa phương tại mỗi điểm, một nhánh của logarit. Nhưng $f$ không là đơn ánh, vì $e^{z + 2\pi i} = e^z$. Một nghịch đảo toàn cục cần nhiều hơn. Chẳng hạn, nếu $f$ thuộc lớp $C^1$ trên toàn bộ $X$ và $\lVert Df(x) - A \rVert \le 1/(2 \lVert A^{-1} \rVert)$ với mọi $x$ và một $A$ khả nghịch, thì $f$ là một song ánh từ $X$ lên $Y$ (@exr:bder-global-inverse).
+Hàm mũ $f(z) = e^z$ trên $\mathbb{C} = \mathbb{R}^2$ có đạo hàm $h \mapsto e^z h$, khả nghịch tại mỗi $z$. Vậy $f$ có một nghịch đảo địa phương tại mỗi điểm, một nhánh của lôgarit. Nhưng $f$ không là đơn ánh, vì $e^{z + 2\pi i} = e^z$. Một nghịch đảo toàn cục cần nhiều hơn. Chẳng hạn, nếu $f$ thuộc lớp $C^1$ trên toàn bộ $X$ và $\lVert Df(x) - A \rVert \le 1/(2 \lVert A^{-1} \rVert)$ với mọi $x$ và một $A$ khả nghịch, thì $f$ là một song ánh từ $X$ lên $Y$ (@exr:bder-global-inverse).
 :::
 
 ## Một phương trình vi phân

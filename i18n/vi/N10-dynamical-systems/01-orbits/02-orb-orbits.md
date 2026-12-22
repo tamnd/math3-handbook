@@ -14,7 +14,7 @@ Quỹ đạo của một điểm là danh sách các trạng thái của nó, m�
 Cho $f \colon X \to X$ là một ánh xạ và $x \in X$. **Quỹ đạo thuận** của $x$ là tập $O^+(x) = \{ f^n(x) : n \ge 0 \}$. Nếu $f$ là một phép đồng phôi, **quỹ đạo ngược** của $x$ là $O^-(x) = \{ f^{-n}(x) : n \ge 0 \}$, và quỹ đạo của $x$ là $O(x) = O^+(x) \cup O^-(x)$.
 :::
 
-Ta cũng gọi dãy $x_n = f^n(x)$ là quỹ đạo của $x$ dưới $f$, và ta vẽ nó như một chuỗi thời gian, tức là các điểm $(n, x_n)$, như trong @fig:orb-opening. Tập thì quên thứ tự, còn dãy thì giữ nó. Khi $f$ không đơn ánh, một điểm có thể có nhiều tạo ảnh, hoặc không có tạo ảnh nào, và không có quỹ đạo ngược. Khi đó hai quỹ đạo thuận có thể nhập vào nhau: với ánh xạ lều, $T(\frac14) = T(\frac34) = \frac12$.
+Ta cũng gọi dãy $x_n = f^n(x)$ là quỹ đạo của $x$ dưới $f$, và ta vẽ nó như một chuỗi thời gian, tức là các điểm $(n, x_n)$, như trong @fig:orb-opening. Tập thì quên thứ tự, còn dãy thì giữ nó. Khi $f$ không đơn ánh, một điểm có thể có nhiều nghịch ảnh, hoặc không có nghịch ảnh nào, và không có quỹ đạo ngược. Khi đó hai quỹ đạo thuận có thể nhập vào nhau: với ánh xạ lều, $T(\frac14) = T(\frac34) = \frac12$.
 
 Các quỹ đạo của một phép đồng phôi hành xử giống các quỹ đạo của một dòng (@def:exu-orbit). Nếu hai quỹ đạo gặp nhau thì chúng bằng nhau, vì $f^m(x) = f^n(y)$ cho $y = f^{m - n}(x)$. Vậy các quỹ đạo cắt $X$ thành các mảnh rời nhau.
 

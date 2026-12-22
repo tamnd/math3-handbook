@@ -187,7 +187,7 @@ Chương trình `examples/N9/conservation/conservation.go` chứa lược đồ 
 | $1/160$ | $0.01130$ | $0.82$ | $0.01175$ | $0.83$ |
 | $1/320$ | $0.00631$ | $0.84$ | $0.00655$ | $0.84$ |
 
-Bậc là logarit cơ số $2$ của thương hai sai số. Nó nhỏ hơn $1$ và tăng chậm. Tại $t = 1$, thương của sai số và $h\log\frac1h$ giảm từ $0.40$ xuống $0.35$. Vậy sai số diễn biến gần như $h\log\frac1h$. Một nghiệm có sóng xung kích và không có quạt sẽ cho sai số tỉ lệ với $h$, vì lược đồ giữ sóng xung kích trong phạm vi vài ô. Thừa số logarit đến từ điểm bắt đầu của quạt tại bước nhảy của dữ kiện, nơi độ dốc $\frac1t$ của quạt lớn. Dữ kiện liên tục tăng từ $0$ lên $1$ trên một khoảng cho sai số tỉ lệ với $h$, mặc dù nghiệm có cùng hai góc.
+Bậc là lôgarit cơ số $2$ của thương hai sai số. Nó nhỏ hơn $1$ và tăng chậm. Tại $t = 1$, thương của sai số và $h\log\frac1h$ giảm từ $0.40$ xuống $0.35$. Vậy sai số diễn biến gần như $h\log\frac1h$. Một nghiệm có sóng xung kích và không có quạt sẽ cho sai số tỉ lệ với $h$, vì lược đồ giữ sóng xung kích trong phạm vi vài ô. Thừa số lôgarit đến từ điểm bắt đầu của quạt tại bước nhảy của dữ kiện, nơi độ dốc $\frac1t$ của quạt lớn. Dữ kiện liên tục tăng từ $0$ lên $1$ trên một khoảng cho sai số tỉ lệ với $h$, mặc dù nghiệm có cùng hai góc.
 :::
 
 ::: solution exr:pcs-lean

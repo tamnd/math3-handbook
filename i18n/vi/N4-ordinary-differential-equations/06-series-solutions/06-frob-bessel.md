@@ -45,7 +45,7 @@ Một hàm bị chặn và một hàm không bị chặn không phải là bội
 $$ J_{-n}(x) = \sum_{l \ge 0} \frac{(-1)^{n + l}}{(n + l)! \, l!} \Big( \frac{x}{2} \Big)^{2l + n} = (-1)^n J_n(x) . $$
 :::
 
-Với $\nu$ không nguyên mà các số mũ $\pm\nu$ sai khác một số nguyên, tức là với $\nu = \frac12, \frac32, \dots$, định lý cho hai nghiệm độc lập không chứa logarit. Đây là trường hợp $c = 0$ của @prop:frob-log-case: các hệ số lẻ triệt tiêu, và bước $k = 2\nu$, là một số lẻ, có $0$ ở cả hai vế.
+Với $\nu$ không nguyên mà các số mũ $\pm\nu$ sai khác một số nguyên, tức là với $\nu = \frac12, \frac32, \dots$, định lý cho hai nghiệm độc lập không chứa lôgarit. Đây là trường hợp $c = 0$ của @prop:frob-log-case: các hệ số lẻ triệt tiêu, và bước $k = 2\nu$, là một số lẻ, có $0$ ở cả hai vế.
 
 Trường hợp $\nu = \frac12$ là sơ cấp. @exr:lvar-normal-form đã tìm ra các nghiệm $x^{-1/2} \sin x$ và $x^{-1/2} \cos x$, và chuỗi cho các thừa số.
 

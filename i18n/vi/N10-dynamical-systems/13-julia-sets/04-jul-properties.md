@@ -29,10 +29,10 @@ Các tập $K_c$, $\operatorname{int} K_c$, $J_c$ và $A(\infty)$ là bất bi�
 :::
 
 ::: proof
-Quỹ đạo của $z$ bị chặn khi và chỉ khi quỹ đạo của $f(z)$ bị chặn, nên $f^{-1}(K_c) = K_c$, và phần bù $A(\infty)$ cũng bất biến hoàn toàn. Tập $f^{-1}(\operatorname{int} K_c)$ là mở, vì $f$ liên tục, và nằm trong $f^{-1}(K_c) = K_c$. Vậy nó nằm trong $\operatorname{int} K_c$. Ngược lại, $f(\operatorname{int} K_c)$ là mở theo @lem:jul-open và nằm trong $f(K_c) = K_c$, nên nó nằm trong $\operatorname{int} K_c$, nghĩa là $\operatorname{int} K_c \subseteq f^{-1}(\operatorname{int} K_c)$. Cuối cùng $J_c = K_c \setminus \operatorname{int} K_c$, và tạo ảnh tôn trọng hiệu của các tập.
+Quỹ đạo của $z$ bị chặn khi và chỉ khi quỹ đạo của $f(z)$ bị chặn, nên $f^{-1}(K_c) = K_c$, và phần bù $A(\infty)$ cũng bất biến hoàn toàn. Tập $f^{-1}(\operatorname{int} K_c)$ là mở, vì $f$ liên tục, và nằm trong $f^{-1}(K_c) = K_c$. Vậy nó nằm trong $\operatorname{int} K_c$. Ngược lại, $f(\operatorname{int} K_c)$ là mở theo @lem:jul-open và nằm trong $f(K_c) = K_c$, nên nó nằm trong $\operatorname{int} K_c$, nghĩa là $\operatorname{int} K_c \subseteq f^{-1}(\operatorname{int} K_c)$. Cuối cùng $J_c = K_c \setminus \operatorname{int} K_c$, và nghịch ảnh tôn trọng hiệu của các tập.
 :::
 
-Vậy $f$ ánh xạ $J_c$ lên chính nó, và mỗi điểm của $J_c$ có các tạo ảnh nằm trong $J_c$. Bổ đề tiếp theo là công cụ giải tích duy nhất của chương trước mục cuối cùng. Nó chặn một đạo hàm bằng các giá trị trên một đường tròn.
+Vậy $f$ ánh xạ $J_c$ lên chính nó, và mỗi điểm của $J_c$ có các nghịch ảnh nằm trong $J_c$. Bổ đề tiếp theo là công cụ giải tích duy nhất của chương trước mục cuối cùng. Nó chặn một đạo hàm bằng các giá trị trên một đường tròn.
 
 ::: lemma lem:jul-coefficient (Cận cho hệ số)
 Cho $P$ là một đa thức, và giả sử $|P(z)| \le M$ trên đường tròn $|z - z_0| = r$. Khi đó $|P'(z_0)| \le M/r$.
@@ -58,7 +58,7 @@ Mệnh đề đặt các điểm bất động $(1 \mp \sqrt5)/2$ của basilica
 
 Thứ nhất, $J_c$ không có phần trong, vì một đĩa mở trong $J_c$ sẽ nằm trong $K_c$ và do đó trong $\operatorname{int} K_c$. Thứ hai, $K_c$ không có lỗ: miền hút $A(\infty)$ liên thông. Nếu $W$ là một thành phần bị chặn của $A(\infty)$ thì $\partial W \subseteq K_c$, nên $|f^n| \le R$ trên $\partial W$ với mọi $n$. Trên bao đóng của một tập mở bị chặn, một đa thức đạt môđun lớn nhất tại biên (@exr:jul-full), nên $|f^n| \le R$ trên $W$, và $W \subseteq K_c$, điều này sai. Với $c = 0$, có thể thấy cả hai sự kiện cùng lúc: $J_0$ là một đường tròn không có phần trong, và phần ngoài của đĩa đơn vị đóng là liên thông. Một hình vành khăn không bao giờ có thể là một tập Julia đặc, vì lỗ của nó sẽ là một phần bị chặn của $A(\infty)$.
 
-$J_c$ là một tập vô hạn. Giả sử một tập hữu hạn $E$ có $|E|$ điểm là bất biến hoàn toàn. Mỗi $w \ne c$ có hai tạo ảnh, còn $c$ chỉ có $0$, nên $f^{-1}(E)$ có $2|E| - 1$ điểm nếu $c \in E$ và $2|E|$ điểm trong trường hợp ngược lại. Vì $f^{-1}(E) = E$, điều này buộc $|E| = 1$ và $E = \{c\}$ với $f^{-1}(c) = \{c\}$, nên $c = 0$ và $E = \{0\}$. Nhưng $J_0$ là đường tròn đơn vị. Do đó $J_c$, khác rỗng, bất biến hoàn toàn và khác $\{0\}$, là vô hạn.
+$J_c$ là một tập vô hạn. Giả sử một tập hữu hạn $E$ có $|E|$ điểm là bất biến hoàn toàn. Mỗi $w \ne c$ có hai nghịch ảnh, còn $c$ chỉ có $0$, nên $f^{-1}(E)$ có $2|E| - 1$ điểm nếu $c \in E$ và $2|E|$ điểm trong trường hợp ngược lại. Vì $f^{-1}(E) = E$, điều này buộc $|E| = 1$ và $E = \{c\}$ với $f^{-1}(c) = \{c\}$, nên $c = 0$ và $E = \{0\}$. Nhưng $J_0$ là đường tròn đơn vị. Do đó $J_c$, khác rỗng, bất biến hoàn toàn và khác $\{0\}$, là vô hạn.
 
 Còn nhiều điều hơn thế là đúng. Julia và Fatou đã chứng minh ba sự kiện sau với mọi $c$ [@milnor2006]. Mục cuối cùng của chương chứng minh hai sự kiện đầu.
 

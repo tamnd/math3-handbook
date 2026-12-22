@@ -49,7 +49,7 @@ Mỗi ngưỡng có thể đọc được từ tốc độ giảm của các h�
 Sóng tam giác có $|\hat f(n)| = \frac{2}{\pi n^2}$ với $n$ lẻ, với các số hạng có cỡ $n^{2s - 4}$. Nó thuộc $H^s(\mathbb{T})$ đúng khi $s < \frac32$. Nó thuộc $H^1(\mathbb{T})$ vì đạo hàm của nó, sóng vuông, nằm trong $L^2$, và nó không thuộc $H^2(\mathbb{T})$ vì đạo hàm đó có bước nhảy. Nhân Poisson $P_{1/2}$ có $\hat P_{1/2}(n) = 2^{-|n|}$ (phần 1 của @prop:fejr-poisson-good), nên nó thuộc mọi $H^s(\mathbb{T})$. @fig:ltwo-sobolev cho thấy ba hàm này.
 
 ::: figure fig:ltwo-sobolev {fig=n8-ltwo-sobolev width=0.95}
-(a) Sóng vuông, sóng tam giác và nhân Poisson $P_{1/2}$ trên $[-\pi, \pi]$. (b) Các hệ số $|\hat f(n)|$ của chúng với $n = 1, \dots, 41$, trên thang logarit. Các hệ số góc $-1$ và $-2$ cho các ngưỡng $s < \frac12$ và $s < \frac32$. Các hệ số $2^{-n}$ của $P_{1/2}$ giảm nhanh hơn mọi lũy thừa, và $P_{1/2}$ thuộc mọi $H^s(\mathbb{T})$.
+(a) Sóng vuông, sóng tam giác và nhân Poisson $P_{1/2}$ trên $[-\pi, \pi]$. (b) Các hệ số $|\hat f(n)|$ của chúng với $n = 1, \dots, 41$, trên thang lôgarit. Các hệ số góc $-1$ và $-2$ cho các ngưỡng $s < \frac12$ và $s < \frac32$. Các hệ số $2^{-n}$ của $P_{1/2}$ giảm nhanh hơn mọi lũy thừa, và $P_{1/2}$ thuộc mọi $H^s(\mathbb{T})$.
 :::
 
 Chuẩn có thể tính từ các hệ số, cắt tại $|n| \le N$.

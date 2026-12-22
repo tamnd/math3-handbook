@@ -9,7 +9,7 @@ reviewed_by: ""
 P1 đã phát biểu luật mạnh số lớn (@thm:strong-law) và chỉ chứng minh nó khi mômen bậc bốn bị chặn. Bây giờ ta có đủ công cụ cho chứng minh đầy đủ. @fig:fub-strong-law cho thấy luật này nói gì về các chữ số của @thm:fub-binary-digits: với hầu hết mọi $x$, tỉ lệ các chữ số một trong $n$ chữ số đầu dần tới $\frac12$.
 
 ::: figure fig:fub-strong-law {fig=n6-fub-strong-law width=0.95}
-Các trung bình chạy $(d_1 + \cdots + d_n)/n$ của các chữ số nhị phân của ba số ngẫu nhiên $x$, với $n$ từ $1$ tới $4000$ trên thang logarit. Chúng ổn định tại $\frac12$. Các đường nét đứt là $\frac12 \pm \frac{1}{\sqrt n}$, hai lần độ lệch chuẩn của trung bình.
+Các trung bình chạy $(d_1 + \cdots + d_n)/n$ của các chữ số nhị phân của ba số ngẫu nhiên $x$, với $n$ từ $1$ tới $4000$ trên thang lôgarit. Chúng ổn định tại $\frac12$. Các đường nét đứt là $\frac12 \pm \frac{1}{\sqrt n}$, hai lần độ lệch chuẩn của trung bình.
 :::
 
 ## Chứng minh của Etemadi {#sec:fub-strong-law-proof link=P1}

@@ -23,7 +23,7 @@ Phép dịch trên một dãy và trên tập Cantor. (a) Dãy $s = 10110010\ldo
 
 ::: theorem thm:symb-shift (Phép dịch)
 1. Với mọi $s, t \in \Sigma_N$, $d(\sigma(s), \sigma(t)) \le 2\, d(s, t)$. Nói riêng, $\sigma$ liên tục.
-2. Phép dịch biến $\Sigma_N$ lên chính nó, và mọi điểm có đúng $N$ tạo ảnh. Nó biến mỗi tập trụ $[w_0 w_1 \ldots w_{n-1}]$ với $n \ge 2$ lên $[w_1 \ldots w_{n-1}]$, và mỗi tập trụ $[w_0]$ lên $\Sigma_N$.
+2. Phép dịch biến $\Sigma_N$ lên chính nó, và mọi điểm có đúng $N$ nghịch ảnh. Nó biến mỗi tập trụ $[w_0 w_1 \ldots w_{n-1}]$ với $n \ge 2$ lên $[w_1 \ldots w_{n-1}]$, và mỗi tập trụ $[w_0]$ lên $\Sigma_N$.
 3. Với mỗi $n \ge 1$ có đúng $N^n$ điểm $s$ với $\sigma^n(s) = s$.
 4. Các điểm tuần hoàn của $\sigma$ trù mật trong $\Sigma_N$.
 5. Nếu $s \ne t$, thì $d(\sigma^n(s), \sigma^n(t)) \ge 1$ với một $n \ge 0$ nào đó.
@@ -73,6 +73,6 @@ Phép dịch một phía không phải là đơn ánh, nên nó không liên h�
 
 ::: check chk:symb-shift
 1. Liệt kê các điểm $s \in \Sigma_2$ với $\sigma^3(s) = s$, và nhóm chúng thành các quỹ đạo.
-2. Tìm ba tạo ảnh của $s = \overline{0}$ dưới phép dịch của $\Sigma_3$.
+2. Tìm ba nghịch ảnh của $s = \overline{0}$ dưới phép dịch của $\Sigma_3$.
 3. Tại vị trí $k$ nào thì $\sigma^k(s^*)$ lần đầu đi vào tập trụ $[11]$, với dãy $s^*$ của @prop:symb-dense-orbit khi $N = 2$?
 :::

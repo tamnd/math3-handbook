@@ -85,7 +85,7 @@ Tại thời điểm $0.3$, bản thân tổng vẫn nhỏ. Sự tăng trưởng
 :::
 
 ::: figure fig:pht-tychonoff {fig=n9-pht-tychonoff width=0.85}
-Các tổng riêng của @eq:pht-tychonoff tại $t = 0.3$ theo $x$, với các số hạng đến $k = 5$, $10$, $20$ và $40$ (nét mảnh), và tổng của chuỗi (nét đậm). Thang dọc tuyến tính từ $-1$ đến $1$ và là thang logarit ở ngoài khoảng đó, theo cả hai chiều. Chỗ một đường mảnh tách khỏi đường đậm dịch sang phải khi thêm số hạng.
+Các tổng riêng của @eq:pht-tychonoff tại $t = 0.3$ theo $x$, với các số hạng đến $k = 5$, $10$, $20$ và $40$ (nét mảnh), và tổng của chuỗi (nét đậm). Thang dọc tuyến tính từ $-1$ đến $1$ và là thang lôgarit ở ngoài khoảng đó, theo cả hai chiều. Chỗ một đường mảnh tách khỏi đường đậm dịch sang phải khi thêm số hạng.
 :::
 
 Nhiệt đến từ đâu? Khi $t$ nhỏ, nghiệm dao động dữ dội ở xa, với các chỗ nóng và lạnh nằm sát nhau, và khi $t \to 0$ chúng chạy ra vô cực. Có thể nói rằng nhiệt đến từ vô cực. Một thanh thực tế thì hữu hạn, nên nghiệm này không có ý nghĩa đối với nó.

@@ -96,13 +96,13 @@ Với mỗi chữ số $d \in \{1, \dots, 9\}$, tỉ lệ các $n \le N$ mà $2^
 :::
 
 ::: proof
-Số $2^n$ bắt đầu bằng $d$ đúng khi $d \cdot 10^m \le 2^n < (d + 1) 10^m$ với một số nguyên $m \ge 0$ nào đó. Lấy logarit, điều này nói rằng $\log_{10} d \le n \log_{10} 2 - m < \log_{10}(d + 1)$. Cả hai đầu mút nằm trong $[0, 1]$, nên $n \log_{10} 2 - m \in [0, 1)$, và điều này buộc $m = \lfloor n \log_{10} 2 \rfloor$. Vậy điều kiện là phần lẻ của $n \log_{10} 2$ nằm trong $[\log_{10} d, \log_{10}(d + 1))$. Số $\log_{10} 2$ là vô tỉ. Thật vậy, $\log_{10} 2 = p/q$ với các số nguyên $p, q \ge 1$ sẽ cho $2^q = 10^p$, nhưng $5$ chia hết $10^p$ và không chia hết $2^q$. Theo @thm:fwrk-equidistribution, tỉ lệ tiến về $\log_{10}(d + 1) - \log_{10} d$.
+Số $2^n$ bắt đầu bằng $d$ đúng khi $d \cdot 10^m \le 2^n < (d + 1) 10^m$ với một số nguyên $m \ge 0$ nào đó. Lấy lôgarit, điều này nói rằng $\log_{10} d \le n \log_{10} 2 - m < \log_{10}(d + 1)$. Cả hai đầu mút nằm trong $[0, 1]$, nên $n \log_{10} 2 - m \in [0, 1)$, và điều này buộc $m = \lfloor n \log_{10} 2 \rfloor$. Vậy điều kiện là phần lẻ của $n \log_{10} 2$ nằm trong $[\log_{10} d, \log_{10}(d + 1))$. Số $\log_{10} 2$ là vô tỉ. Thật vậy, $\log_{10} 2 = p/q$ với các số nguyên $p, q \ge 1$ sẽ cho $2^q = 10^p$, nhưng $5$ chia hết $10^p$ và không chia hết $2^q$. Theo @thm:fwrk-equidistribution, tỉ lệ tiến về $\log_{10}(d + 1) - \log_{10} d$.
 :::
 
 Với $d = 1$ giới hạn là $\log_{10} 2 = 0.30103$, và với $d = 9$ nó là $0.04576$. Benford tìm thấy các tỉ lệ này trong hai mươi bảng dữ liệu, từ diện tích các lưu vực sông đến số nhà trên phố [@benford1938]. N10 gọi đây là luật Benford và chứng minh cùng kết quả này. @fig:fwrk-digits cho thấy cơ chế. Các phần lẻ của $n \log_{10} 2$ trải đều trên $[0, 1)$, và chữ số $d$ sở hữu một khoảng có độ dài $\log_{10}(1 + \frac1d)$.
 
 ::: figure fig:fwrk-digits {fig=n8-fwrk-digits panels=2 width=1.0}
-(a)~Các phần lẻ của $n \log_{10} 2$ với $n = 1, \dots, 60$ trên $[0, 1)$, được cắt tại các điểm $\log_{10} d$ thành các khoảng của các chữ số từ $1$ đến $9$. (b)~Tỉ lệ các $n \le N$ mà $2^n$ bắt đầu bằng $1$, với $10 \le N \le 1000$ trên thang logarit, so với giới hạn $0.30103$. Tỉ lệ này bằng $0.3$ tại $N = 10$ và $N = 100$, và bằng $0.301$ tại $N = 1000$.
+(a)~Các phần lẻ của $n \log_{10} 2$ với $n = 1, \dots, 60$ trên $[0, 1)$, được cắt tại các điểm $\log_{10} d$ thành các khoảng của các chữ số từ $1$ đến $9$. (b)~Tỉ lệ các $n \le N$ mà $2^n$ bắt đầu bằng $1$, với $10 \le N \le 1000$ trên thang lôgarit, so với giới hạn $0.30103$. Tỉ lệ này bằng $0.3$ tại $N = 10$ và $N = 100$, và bằng $0.301$ tại $N = 1000$.
 :::
 
 ::: check chk:fwrk-weyl

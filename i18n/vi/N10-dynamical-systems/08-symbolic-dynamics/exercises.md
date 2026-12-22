@@ -95,7 +95,7 @@ Trong Lean, hãy định nghĩa ma trận của phép dịch tỉ lệ vàng là
 ::: exercise exr:symb-shift-proof {level=3}
 Chứng minh phần 2 và phần 5 của @thm:symb-shift.
 
-1. Chứng minh rằng $\sigma$ biến $[w_0 w_1 \ldots w_{n-1}]$ lên $[w_1 \ldots w_{n-1}]$ với $n \ge 2$ và $[w_0]$ lên $\Sigma_N$, và mọi $s$ có đúng $N$ tạo ảnh $j s$, $0 \le j < N$.
+1. Chứng minh rằng $\sigma$ biến $[w_0 w_1 \ldots w_{n-1}]$ lên $[w_1 \ldots w_{n-1}]$ với $n \ge 2$ và $[w_0]$ lên $\Sigma_N$, và mọi $s$ có đúng $N$ nghịch ảnh $j s$, $0 \le j < N$.
 2. Suy ra rằng $\sigma$ biến tập mở thành tập mở.
 3. Cho $s \ne t$, khác nhau lần đầu tại vị trí $n$. Chứng minh rằng $d(\sigma^n(s), \sigma^n(t)) \ge 1$.
 4. Chứng minh rằng phép dịch hai phía có cùng tính chất với $\sigma^n$ với một $n \in \mathbb{Z}$ nào đó, và rằng với phép dịch một phía không thể thay hằng số $1$ bằng một số lớn hơn nào.

@@ -50,7 +50,7 @@ Cho $C$ là tập Cantor.
 
 ::: proof
 1. Vì $f(M)$ không cắt $S$, điểm $f^{k+1}(p)$ chỉ có thể nằm trong $S$ nếu $f^k(p)$ nằm trong $V_0 \cup V_1$. Khi quỹ đạo còn ở trong $V_0 \cup V_1$, tọa độ thứ nhất của $f^k(p)$ là $T^k(x)$. Vậy $f^k(p) \in S$ với $k \le n$ đúng khi $x \in K_n = C_n$, và quỹ đạo ở lại trong $S$ mãi mãi đúng khi $x \in \bigcap_n C_n = C$.
-2. Một điểm của $S$ có một tạo ảnh trong $S$ đúng khi nó nằm trong $f(S) \cap S = H_0 \cup H_1$, và khi đó tạo ảnh là duy nhất, cho bởi @eq:hors-inverse, với tọa độ thứ hai $T(y)$. Điểm nằm trong $H_0 \cup H_1$ đúng khi $y \in [0, \frac13] \cup [\frac23, 1]$. Lập luận của phần 1, với $y$ và $f^{-1}$, cho khẳng định.
+2. Một điểm của $S$ có một nghịch ảnh trong $S$ đúng khi nó nằm trong $f(S) \cap S = H_0 \cup H_1$, và khi đó nghịch ảnh là duy nhất, cho bởi @eq:hors-inverse, với tọa độ thứ hai $T(y)$. Điểm nằm trong $H_0 \cup H_1$ đúng khi $y \in [0, \frac13] \cup [\frac23, 1]$. Lập luận của phần 1, với $y$ và $f^{-1}$, cho khẳng định.
 3. Theo phần 1 và 2, $\Lambda = C \times C$, là tập compact vì $C$ compact (@thm:cpt-cantor-set). Nếu $(p_k)$ là một dãy cho $p$ trong @def:hors-horseshoe, thì $(p_{k+1})$ là một dãy cho $f(p)$ và $(p_{k-1})$ là một dãy cho $p_{-1}$, với $f(p_{-1}) = p$. Vậy $f(\Lambda) = \Lambda$. Cuối cùng $C$ đồng phôi với $\Sigma_2$ theo @prop:symb-cantor, và $\Sigma_2 \times \Sigma_2$ đồng phôi với $\Sigma_2$ qua ánh xạ xen kẽ hai dãy, $(s, t) \mapsto s_0 t_0 s_1 t_1 \ldots$. Vậy $\Lambda$ đồng phôi với $C$.
 :::
 
@@ -63,7 +63,7 @@ Tập bất biến $\Lambda = C \times C$ của móng ngựa, vẽ bằng $256$ 
 Hầu hết các điểm của $S$ đều rời đi. Các điểm ở lại trong $n$ bước tới tạo thành $C_n \times [0, 1]$, có diện tích $(\frac23)^n$. Vậy tập các điểm có quỹ đạo thuận ở lại trong $S$ có diện tích $0$, và $\Lambda$ cũng vậy. Móng ngựa không hút gì cả. Nó là một tập kiểu yên ngựa, mà các quỹ đạo đi qua gần nó trong một thời gian dài rồi mới rời đi.
 
 ::: check chk:hors-horseshoe
-1. Tính $f(\frac14, \frac12)$ và $f(\frac56, \frac13)$. Điểm $(\frac14, \frac12)$ có tạo ảnh trong $S$ không?
+1. Tính $f(\frac14, \frac12)$ và $f(\frac56, \frac13)$. Điểm $(\frac14, \frac12)$ có nghịch ảnh trong $S$ không?
 2. Chứng minh rằng $\frac14 \in C$, bằng cách lặp $T$. Điểm nào trong các điểm $(\frac14, \frac14)$, $(\frac14, \frac12)$ và $(\frac12, \frac14)$ nằm trong $\Lambda$?
 3. Diện tích của tập các điểm của $S$ ở lại trong $S$ trong hai bước tới và một bước lùi là bao nhiêu?
 :::

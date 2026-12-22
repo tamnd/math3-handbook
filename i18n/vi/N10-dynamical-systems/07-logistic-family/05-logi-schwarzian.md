@@ -40,7 +40,7 @@ Ngoài ra $\frac12 N_h^2 = \frac12 (N_g \circ f)^2 f'^2 + (N_g \circ f) N_f f' +
 @fig:logi-schwarzian cho thấy $S f_\mu$ và $S(f_\mu^2)$. Hàm thứ hai có ba đáy, tại ba điểm tới hạn của $f_\mu^2$: điểm $\frac12$, và hai điểm mà $f_\mu$ ánh xạ tới $\frac12$.
 
 ::: figure fig:logi-schwarzian {fig=n10-logi-schwarzian panels=2 width=1.0}
-Đạo hàm Schwarz trên thang logarit, từ $-1$ xuống tới $-10^4$. (a) $S f_\mu(x) = -6/(1 - 2x)^2$, như nhau với mọi $\mu$: nó bằng $-6$ tại hai đầu và dần tới $-\infty$ tại $\frac12$. (b) $S(f_\mu^2)$ với $\mu = 3.2$, được tính theo @eq:logi-composition. Nó âm ở mọi nơi nó được xác định, và nó dần tới $-\infty$ tại ba điểm tới hạn của $f_\mu^2$.
+Đạo hàm Schwarz trên thang lôgarit, từ $-1$ xuống tới $-10^4$. (a) $S f_\mu(x) = -6/(1 - 2x)^2$, như nhau với mọi $\mu$: nó bằng $-6$ tại hai đầu và dần tới $-\infty$ tại $\frac12$. (b) $S(f_\mu^2)$ với $\mu = 3.2$, được tính theo @eq:logi-composition. Nó âm ở mọi nơi nó được xác định, và nó dần tới $-\infty$ tại ba điểm tới hạn của $f_\mu^2$.
 :::
 
 ## Nguyên lý cực tiểu
@@ -57,7 +57,7 @@ Giả sử $f' > 0$ trên $J$; nếu không thì thay $f$ bằng $-f$, hàm này
 
 ## Định lý Singer
 
-Cho $\{ q_0, \ldots, q_{m-1} \}$ là một chu trình hút của một ánh xạ liên tục $f$ của $[0, 1]$, sao cho mỗi $q_j$ là một điểm bất động hút của $f^m$ (@def:orb-attracting-point). *Miền hút* của $q_j$ là tập các điểm $x$ với $f^{mn}(x) \to q_j$ khi $n \to \infty$. Nó mở, vì nó là hợp các tạo ảnh qua $f^{mn}$ của một lân cận $U$ của $q_j$ như trong @def:orb-attracting-point. *Miền hút trực tiếp* của chu trình là hợp các thành phần của các miền hút này chứa các điểm $q_j$.
+Cho $\{ q_0, \ldots, q_{m-1} \}$ là một chu trình hút của một ánh xạ liên tục $f$ của $[0, 1]$, sao cho mỗi $q_j$ là một điểm bất động hút của $f^m$ (@def:orb-attracting-point). *Miền hút* của $q_j$ là tập các điểm $x$ với $f^{mn}(x) \to q_j$ khi $n \to \infty$. Nó mở, vì nó là hợp các nghịch ảnh qua $f^{mn}$ của một lân cận $U$ của $q_j$ như trong @def:orb-attracting-point. *Miền hút trực tiếp* của chu trình là hợp các thành phần của các miền hút này chứa các điểm $q_j$.
 
 ::: theorem thm:logi-singer (Định lý Singer)
 Cho $f \colon [0, 1] \to [0, 1]$ là $C^3$ với hữu hạn điểm tới hạn và $S f < 0$ tại mọi điểm khác. Khi đó miền hút trực tiếp của mọi chu trình hút của $f$ chứa một điểm tới hạn của $f$, hoặc điểm $0$, hoặc điểm $1$.

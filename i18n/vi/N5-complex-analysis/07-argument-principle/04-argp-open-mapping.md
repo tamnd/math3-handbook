@@ -14,22 +14,22 @@ Một hàm thực khác hằng như $x^2$ có thể ánh xạ một khoảng m�
 Cho $f$ chỉnh hình gần $a$, và cho $f - f(a)$ có một không điểm cấp $m \ge 1$ tại $a$.
 
 1. Có một đĩa $D(a, \rho)$ và một hàm $\varphi$ chỉnh hình trên đó với $\varphi(a) = 0$, $\varphi'(a) \ne 0$ và $f(z) = f(a) + \varphi(z)^m$.
-2. Có $\varepsilon > 0$ và $\delta > 0$ sao cho mỗi $w$ với $0 < |w - f(a)| < \delta$ có đúng $m$ tạo ảnh trong $D(a, \varepsilon)$, và $f' \ne 0$ tại mỗi tạo ảnh đó.
+2. Có $\varepsilon > 0$ và $\delta > 0$ sao cho mỗi $w$ với $0 < |w - f(a)| < \delta$ có đúng $m$ nghịch ảnh trong $D(a, \varepsilon)$, và $f' \ne 0$ tại mỗi nghịch ảnh đó.
 :::
 
 ::: proof
 Phần 1. Theo @prop:cif-factor, $f(z) - f(a) = (z - a)^m g(z)$ với $g$ chỉnh hình và $g(a) \ne 0$. Chọn $\rho$ sao cho $g$ không có không điểm trên $D(a, \rho)$ và $D(a, \rho)$ nằm trong miền xác định. Một đĩa là đơn liên, nên theo @cor:cint-log-simply-connected có một hàm $h$ chỉnh hình trên $D(a, \rho)$ với $h^m = g$, và $h(a) \ne 0$. Hàm $\varphi(z) = (z - a) h(z)$ có $\varphi^m = (z - a)^m g$, $\varphi(a) = 0$ và $\varphi'(a) = h(a) \ne 0$.
 
-Phần 2. Các không điểm của $f - f(a)$ và, khi $m \ge 2$, của $f'$ là cô lập (@prop:cif-zeros-isolated); khi $m = 1$, $f'(a) \ne 0$. Vậy có $\varepsilon > 0$ sao cho $\bar D(a, \varepsilon)$ nằm trong miền xác định, $f(z) \ne f(a)$ với $0 < |z - a| \le \varepsilon$, và $f'(z) \ne 0$ với $0 < |z - a| \le \varepsilon$. Đặt $\delta = \min_{|z - a| = \varepsilon} |f(z) - f(a)| > 0$. Với $|w - f(a)| < \delta$, so sánh $F = f - f(a)$ và $G = f - w$ trên $C(a, \varepsilon)$: $|F - G| = |w - f(a)| < \delta \le |F|$. Theo @thm:argp-rouche, $f - w$ có $m$ không điểm trong $D(a, \varepsilon)$, đếm theo cấp của chúng. Với $w \ne f(a)$ không có không điểm nào trong số đó là $a$, nên $f' \ne 0$ tại mỗi không điểm, và mỗi không điểm là đơn. Vậy có $m$ tạo ảnh phân biệt.
+Phần 2. Các không điểm của $f - f(a)$ và, khi $m \ge 2$, của $f'$ là cô lập (@prop:cif-zeros-isolated); khi $m = 1$, $f'(a) \ne 0$. Vậy có $\varepsilon > 0$ sao cho $\bar D(a, \varepsilon)$ nằm trong miền xác định, $f(z) \ne f(a)$ với $0 < |z - a| \le \varepsilon$, và $f'(z) \ne 0$ với $0 < |z - a| \le \varepsilon$. Đặt $\delta = \min_{|z - a| = \varepsilon} |f(z) - f(a)| > 0$. Với $|w - f(a)| < \delta$, so sánh $F = f - f(a)$ và $G = f - w$ trên $C(a, \varepsilon)$: $|F - G| = |w - f(a)| < \delta \le |F|$. Theo @thm:argp-rouche, $f - w$ có $m$ không điểm trong $D(a, \varepsilon)$, đếm theo cấp của chúng. Với $w \ne f(a)$ không có không điểm nào trong số đó là $a$, nên $f' \ne 0$ tại mỗi không điểm, và mỗi không điểm là đơn. Vậy có $m$ nghịch ảnh phân biệt.
 :::
 
 ::: lean thm:argp-local-form
 :::
 
-Vậy trong tọa độ $\zeta = \varphi(z)$ ánh xạ là $\zeta \mapsto f(a) + \zeta^m$. @fig:argp-local-form cho thấy $w = z^3$: mỗi hình quạt trong ba hình quạt góc $2\pi/3$ tại $0$ được ánh xạ lên đĩa bỏ đi một bán kính, và mỗi $w_0 \ne 0$ có một tạo ảnh trong mỗi hình quạt.
+Vậy trong tọa độ $\zeta = \varphi(z)$ ánh xạ là $\zeta \mapsto f(a) + \zeta^m$. @fig:argp-local-form cho thấy $w = z^3$: mỗi hình quạt trong ba hình quạt góc $2\pi/3$ tại $0$ được ánh xạ lên đĩa bỏ đi một bán kính, và mỗi $w_0 \ne 0$ có một nghịch ảnh trong mỗi hình quạt.
 
 ::: figure fig:argp-local-form {fig=n5-argp-local-form width=1}
-(a) Đĩa đơn vị được cắt thành ba hình quạt góc $2\pi/3$, và ba căn bậc ba $z_1$, $z_2$, $z_3$ của $w_0 = \frac12 e^{0.6 i}$. (b) Đĩa của $w = z^3$. Mỗi hình quạt được ánh xạ lên đĩa bỏ đi bán kính nét đứt, nên mỗi $w_0 \ne 0$ có ba tạo ảnh.
+(a) Đĩa đơn vị được cắt thành ba hình quạt góc $2\pi/3$, và ba căn bậc ba $z_1$, $z_2$, $z_3$ của $w_0 = \frac12 e^{0.6 i}$. (b) Đĩa của $w = z^3$. Mỗi hình quạt được ánh xạ lên đĩa bỏ đi bán kính nét đứt, nên mỗi $w_0 \ne 0$ có ba nghịch ảnh.
 :::
 
 ## Định lý ánh xạ mở
@@ -39,7 +39,7 @@ Cho $U$ là một miền và $f$ chỉnh hình và khác hằng trên $U$. Khi �
 :::
 
 ::: proof
-Cho $a \in V$. Nếu $f - f(a)$ bằng $0$ trên một đĩa quanh $a$, thì $f$ sẽ là hằng trên $U$ theo @thm:cif-identity. Vậy $f - f(a)$ có một không điểm với cấp hữu hạn $m \ge 1$ nào đó tại $a$. Lấy $\varepsilon$ và $\delta$ từ @thm:argp-local-form, với $\varepsilon$ đủ nhỏ để $D(a, \varepsilon) \subseteq V$. Mỗi $w$ trong $D(f(a), \delta)$ có một tạo ảnh trong $D(a, \varepsilon)$, nên $D(f(a), \delta) \subseteq f(V)$.
+Cho $a \in V$. Nếu $f - f(a)$ bằng $0$ trên một đĩa quanh $a$, thì $f$ sẽ là hằng trên $U$ theo @thm:cif-identity. Vậy $f - f(a)$ có một không điểm với cấp hữu hạn $m \ge 1$ nào đó tại $a$. Lấy $\varepsilon$ và $\delta$ từ @thm:argp-local-form, với $\varepsilon$ đủ nhỏ để $D(a, \varepsilon) \subseteq V$. Mỗi $w$ trong $D(f(a), \delta)$ có một nghịch ảnh trong $D(a, \varepsilon)$, nên $D(f(a), \delta) \subseteq f(V)$.
 :::
 
 ::: lean thm:argp-open-mapping

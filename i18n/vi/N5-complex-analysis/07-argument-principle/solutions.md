@@ -79,8 +79,8 @@ Cho $f(z) = 3z^n$ và $g(z) = 3z^n - e^z$. Trên $|z| = 1$, $|f - g| = |e^z| = e
 :::
 
 ::: solution exr:argp-injective-entire
-1. Một hàm đơn ánh thì không là hằng. Theo @thm:argp-open-mapping, $f(\mathbb{D})$ mở. Giả sử $g(z) = f(1/z)$ có một điểm bất thường cốt yếu tại $0$. Theo @thm:laur-casorati-weierstrass, $g(\{ 0 < |z| < 1 \}) = f(\{ |z| > 1 \})$ trù mật trong $\mathbb{C}$, nên nó giao với tập mở $f(\mathbb{D})$. Khi đó $f(z) = f(w)$ với $|z| > 1 > |w|$, trái với tính đơn ánh.
-2. Vậy $g$ có một điểm bất thường bỏ được hoặc một cực điểm tại $0$. Nếu nó bỏ được, $f$ bị chặn ngoài $\mathbb{D}$ và trên $\bar{\mathbb{D}}$, nên $f$ là hằng theo @thm:cif-liouville, điều không thể xảy ra. Vậy $f$ có một cực điểm tại $\infty$, và nó là một đa thức theo @thm:laur-entire-polynomial. Nếu bậc $d$ của nó ít nhất là $2$, thì $f - f(0)$ có $d$ không điểm đếm theo cấp. Tính đơn ánh chỉ để lại không điểm $0$, với cấp $d \ge 2$, nên $f'(0) = 0$, trái với @prop:argp-univalent-derivative. Vậy $d = 1$.
+1. Một hàm đơn ánh thì không là hằng. Theo @thm:argp-open-mapping, $f(\mathbb{D})$ mở. Giả sử $g(z) = f(1/z)$ có một điểm kỳ dị cốt yếu tại $0$. Theo @thm:laur-casorati-weierstrass, $g(\{ 0 < |z| < 1 \}) = f(\{ |z| > 1 \})$ trù mật trong $\mathbb{C}$, nên nó giao với tập mở $f(\mathbb{D})$. Khi đó $f(z) = f(w)$ với $|z| > 1 > |w|$, trái với tính đơn ánh.
+2. Vậy $g$ có một điểm kỳ dị bỏ được hoặc một cực điểm tại $0$. Nếu nó bỏ được, $f$ bị chặn ngoài $\mathbb{D}$ và trên $\bar{\mathbb{D}}$, nên $f$ là hằng theo @thm:cif-liouville, điều không thể xảy ra. Vậy $f$ có một cực điểm tại $\infty$, và nó là một đa thức theo @thm:laur-entire-polynomial. Nếu bậc $d$ của nó ít nhất là $2$, thì $f - f(0)$ có $d$ không điểm đếm theo cấp. Tính đơn ánh chỉ để lại không điểm $0$, với cấp $d \ge 2$, nên $f'(0) = 0$, trái với @prop:argp-univalent-derivative. Vậy $d = 1$.
 :::
 
 ::: solution exr:argp-open-z2
@@ -102,7 +102,7 @@ Nhân với $e^{z}$: các nghiệm là các không điểm của $g(z) = e^{\lam
 :::
 
 ::: solution exr:argp-principle-direct
-Cho $f$ phân hình gần $\bar D(c, r)$ không có không điểm hay cực điểm trên $C(c, r)$. Các không điểm và các cực điểm là cô lập, nên chỉ hữu hạn trong số đó nằm trong $\bar D(c, r)$, và có $r' > r$ sao cho không có điểm nào nằm trong $r \le |z - c| < r'$. Cho $a_j$ là các không điểm và $b_k$ là các cực điểm trong $D(c, r)$, lặp lại theo cấp của chúng. Khi đó $g = f \prod_k (z - b_k) / \prod_j (z - a_j)$ có các điểm bất thường bỏ được tại các điểm này, và sau khi bỏ chúng đi, $g$ chỉnh hình và không có không điểm trên $D(c, r')$. Theo @eq:argp-log-rules,
+Cho $f$ phân hình gần $\bar D(c, r)$ không có không điểm hay cực điểm trên $C(c, r)$. Các không điểm và các cực điểm là cô lập, nên chỉ hữu hạn trong số đó nằm trong $\bar D(c, r)$, và có $r' > r$ sao cho không có điểm nào nằm trong $r \le |z - c| < r'$. Cho $a_j$ là các không điểm và $b_k$ là các cực điểm trong $D(c, r)$, lặp lại theo cấp của chúng. Khi đó $g = f \prod_k (z - b_k) / \prod_j (z - a_j)$ có các điểm kỳ dị bỏ được tại các điểm này, và sau khi bỏ chúng đi, $g$ chỉnh hình và không có không điểm trên $D(c, r')$. Theo @eq:argp-log-rules,
 $$ \frac{f'}{f} = \frac{g'}{g} + \sum_j \frac{1}{z - a_j} - \sum_k \frac{1}{z - b_k} . $$
 Hàm $g'/g$ chỉnh hình trên $D(c, r')$, nên tích phân của nó trên $C(c, r)$ bằng $0$ theo @thm:cint-cauchy-disc. Với $|a - c| < r$, $\oint_{C(c, r)} dz/(z - a) = 2\pi i$, vì $C(c, r)$ có chỉ số $1$ đối với $a$. Vậy tích phân của $f'/f$ bằng $2\pi i$ nhân với số không điểm trừ số cực điểm.
 :::

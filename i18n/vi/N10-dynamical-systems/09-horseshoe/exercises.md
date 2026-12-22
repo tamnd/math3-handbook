@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: exercise exr:hors-itinerary {level=1}
 Cho $p = (0.1, 0.8)$ và cho $f$ là ánh xạ móng ngựa của @def:hors-horseshoe.
 
-1. Tính $f(p)$, $f^2(p)$, $f^3(p)$ và $f^{-1}(p)$, và chứng minh rằng $f^{-1}(p)$ không có tạo ảnh trong $S$.
+1. Tính $f(p)$, $f^2(p)$, $f^3(p)$ và $f^{-1}(p)$, và chứng minh rằng $f^{-1}(p)$ không có nghịch ảnh trong $S$.
 2. Ô nào trong bốn ô của @fig:hors-opening chứa $p$? Cho các ký hiệu $s_{-1}$, $s_0$, $s_1$, $s_2$ và $s_3$ của các dải mà $f^k(p)$ đi qua.
 3. Chứng minh rằng quỹ đạo thuận của $p$ ở lại trong $S$ mãi mãi, và rằng $f^k(p)$ tiến tới quỹ đạo có chu kỳ $2$ qua $(\frac{3}{10}, \frac{9}{10})$.
 :::

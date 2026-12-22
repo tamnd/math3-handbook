@@ -17,7 +17,7 @@ Cho $f$ phân hình trên một tập mở $U$ (@def:laur-meromorphic), và khô
 ::: lean def:argp-log-derivative
 :::
 
-Thương $f'/f$ chỉnh hình tại mỗi điểm nơi $f$ chỉnh hình và khác $0$. Các điểm bất thường khác của nó nằm trong số các không điểm và các cực điểm của $f$. Các điểm này tạo thành một tập không có điểm giới hạn trong $U$, theo @prop:cif-zeros-isolated trên mỗi thành phần và theo định nghĩa của hàm phân hình.
+Thương $f'/f$ chỉnh hình tại mỗi điểm nơi $f$ chỉnh hình và khác $0$. Các điểm kỳ dị khác của nó nằm trong số các không điểm và các cực điểm của $f$. Các điểm này tạo thành một tập không có điểm giới hạn trong $U$, theo @prop:cif-zeros-isolated trên mỗi thành phần và theo định nghĩa của hàm phân hình.
 
 Các quy tắc suy ra từ các quy tắc của đạo hàm. Với $f$ và $g$ phân hình và khác $0$,
 $$ \frac{(fg)'}{fg} = \frac{f'}{f} + \frac{g'}{g} , \qquad \frac{(f/g)'}{f/g} = \frac{f'}{f} - \frac{g'}{g} , \qquad \frac{(f^n)'}{f^n} = n \, \frac{f'}{f} \quad (n \in \mathbb{Z}) . $$ {#eq:argp-log-rules}

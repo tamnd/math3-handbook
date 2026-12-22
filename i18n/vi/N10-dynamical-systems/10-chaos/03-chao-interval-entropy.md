@@ -26,7 +26,7 @@ Ta chứng minh rằng $h(f)$ không vượt quá giới hạn; bất đẳng th
 $$ \sum_{k=1}^{m-1} \bigl| f^i(x_{k+1}) - f^i(x_k) \bigr| \le 1 . $$
 Lấy tổng theo $i < n$ ta được nhiều nhất là $n$. Với mỗi $k$ có một số hạng với $i < n$ ít nhất bằng $\varepsilon$, vì $E$ là tập tách. Vậy $(m - 1) \varepsilon \le n$, và
 $$ s(n, \varepsilon) \le \ell(f^n) \Bigl( \frac{n}{\varepsilon} + 1 \Bigr) . $$
-Lấy logarit, chia cho $n$ và cho $n \to \infty$: thừa số $n/\varepsilon + 1$ không đóng góp gì.
+Lấy lôgarit, chia cho $n$ và cho $n \to \infty$: thừa số $n/\varepsilon + 1$ không đóng góp gì.
 :::
 
 Ánh xạ lều có $\ell(T^n) = 2^n$, nên $h(T) = \log 2$, và do đó $h(L) = \log 2$ theo @thm:chao-entropy-conjugacy. Với họ logistic, các số khúc được tính bằng cách theo dõi ảnh của mỗi khúc, như ở trên. Các ảnh là những khoảng có hai đầu nằm trên quỹ đạo của $c$ và trên quỹ đạo của các đầu mút của $[0, 1]$. Vậy chỉ có ít khoảng khác nhau xuất hiện, và mỗi khoảng được lưu một lần cùng với số khúc mà nó mang.

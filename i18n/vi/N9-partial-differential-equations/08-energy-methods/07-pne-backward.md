@@ -40,7 +40,7 @@ $$ e^{-Qt} \, \lVert w(\cdot, 0) \rVert \le \lVert w(\cdot, t) \rVert \le e^{-\l
 Vì $L' = -2 D(w)/\lVert w \rVert^2$ tăng, thương Rayleigh giảm theo thời gian (@fig:pne-log-convex).
 
 ::: figure fig:pne-log-convex {fig=n9-pne-log-convex width=0.8}
-Logarit của $\lVert u(\cdot, t) \rVert$ với ba nghiệm của phương trình truyền nhiệt trên $(0, 1)$ có giá trị $0$ tại hai đầu. Mỗi giá trị ban đầu có chuẩn $1$: $\sqrt2 \sin \pi x$, $\sqrt2 \sin 3\pi x$, và hỗn hợp $\sqrt2 \, (0.1 \sin \pi x + \sqrt{0.99} \sin 3\pi x)$. Hệ số góc của các đường thẳng là $-\pi^2$ và $-9\pi^2$.
+Lôgarit của $\lVert u(\cdot, t) \rVert$ với ba nghiệm của phương trình truyền nhiệt trên $(0, 1)$ có giá trị $0$ tại hai đầu. Mỗi giá trị ban đầu có chuẩn $1$: $\sqrt2 \sin \pi x$, $\sqrt2 \sin 3\pi x$, và hỗn hợp $\sqrt2 \, (0.1 \sin \pi x + \sqrt{0.99} \sin 3\pi x)$. Hệ số góc của các đường thẳng là $-\pi^2$ và $-9\pi^2$.
 :::
 
 Tính lồi cũng đặt $L$ nằm dưới dây cung của nó từ $t = 0$ đến $t = T$, tức là

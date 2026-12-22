@@ -64,7 +64,7 @@ Các giá trị của $f(x, y) = x y^2 / (x^2 + y^4)$ tại các điểm $(t, mt
 
 Các hàm liên tục cho một cách nhanh để chứng minh một tập là mở hoặc đóng.
 
-::: proposition prop:top-preimages (Tạo ảnh của tập mở và tập đóng)
+::: proposition prop:top-preimages (Nghịch ảnh của tập mở và tập đóng)
 Cho $\mathbf{f} \colon \mathbb{R}^n \to \mathbb{R}^m$ liên tục. Nếu $U \subseteq \mathbb{R}^m$ là mở, thì $\mathbf{f}^{-1}(U) = \{\mathbf{x} : \mathbf{f}(\mathbf{x}) \in U\}$ là mở. Nếu $F \subseteq \mathbb{R}^m$ là đóng, thì $\mathbf{f}^{-1}(F)$ là đóng.
 :::
 

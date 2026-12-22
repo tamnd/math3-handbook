@@ -61,7 +61,7 @@ Với $\operatorname{diag}(3, \frac13)$, $W^u(0)$ là trục $x$ và $W^s(0)$ l�
 ::: solution exr:stm-conjugate-sets
 1. Nếu $f^k(x) \to p$ thì $g^k(h(x)) = h(f^k(x)) \to h(p)$ theo tính liên tục của $h$. Chiều ngược lại dùng $h^{-1}$, ánh xạ này liên hợp $g$ với $f$. Kết quả cho các tập không ổn định suy ra từ $h \circ f^{-1} = g^{-1} \circ h$.
 2. $h(f(x, y)) = (2x, \, \frac12 y + x^2 - 4c x^2)$ và $A h(x, y) = (2x, \, \frac12 y - \frac c2 x^2)$. Chúng bằng nhau khi $1 - 4c = -\frac c2$, tức là $c = \frac27$.
-3. Với $A$, $W^s(0)$ là trục $y$ và $W^u(0)$ là trục $x$. Các tạo ảnh của chúng dưới $h$ là $W^s(0) = \{ x = 0 \}$ và $W^u(0) = \{ y = \frac27 x^2 \}$.
+3. Với $A$, $W^s(0)$ là trục $y$ và $W^u(0)$ là trục $x$. Các nghịch ảnh của chúng dưới $h$ là $W^s(0) = \{ x = 0 \}$ và $W^u(0) = \{ y = \frac27 x^2 \}$.
 :::
 
 ::: solution exr:stm-henon-tangents

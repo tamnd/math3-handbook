@@ -15,7 +15,7 @@ $$ \Phi_S(x, t) = \frac{1}{(S - t)^{n/2}} \exp\Big( \frac{|x|^2}{4(S - t)} \Big)
 Sai khác một thừa số hằng, đây là nhân với $t - S$ thay cho $t$, nên cùng phép tính đó cho thấy $\Phi_S$ giải phương trình truyền nhiệt. Hàm này trở thành vô hạn tại $t = S$. @fig:pht-growth so sánh nó với một cận của $u$.
 
 ::: figure fig:pht-growth {fig=n9-pht-growth width=0.8}
-Cận $A e^{ax^2}$ với $A = 1$ và $a = \frac14$ (nét đứt), và hàm so sánh $\mu \Phi_S(x, 0)$ với $n = 1$, $S = \frac12$ và $\mu = 0.1$, $0.01$, $0.001$ (nét liền). Thang dọc là thang logarit. Mỗi đường nét liền cắt đường nét đứt, và từ đó trở đi nó lớn hơn, tại mọi thời điểm $t \ge 0$. Khi $\mu$ giảm, giao điểm dịch ra xa.
+Cận $A e^{ax^2}$ với $A = 1$ và $a = \frac14$ (nét đứt), và hàm so sánh $\mu \Phi_S(x, 0)$ với $n = 1$, $S = \frac12$ và $\mu = 0.1$, $0.01$, $0.001$ (nét liền). Thang dọc là thang lôgarit. Mỗi đường nét liền cắt đường nét đứt, và từ đó trở đi nó lớn hơn, tại mọi thời điểm $t \ge 0$. Khi $\mu$ giảm, giao điểm dịch ra xa.
 :::
 
 ::: theorem thm:pht-growth (Nguyên lý cực đại với một cận tăng trưởng)

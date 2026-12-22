@@ -20,7 +20,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 - tính toán với số phức, chuỗi lũy thừa, hàm mũ, lôgarit và lũy thừa phức, và chọn một nhánh của lôgarit trên một miền;
 - tích phân dọc các đường cong, và chứng minh định lý Cauchy và công thức tích phân Cauchy cùng các hệ quả của chúng: định lý Liouville, định lý đồng nhất và nguyên lý môđun cực đại;
-- khai triển một hàm thành chuỗi Laurent, phân loại các điểm bất thường cô lập của nó, và tính thặng dư;
+- khai triển một hàm thành chuỗi Laurent, phân loại các điểm kỳ dị cô lập của nó, và tính thặng dư;
 - tính các tích phân thực và tổng của các chuỗi bằng định lý thặng dư, và đếm không điểm bằng nguyên lý acgumen và định lý Rouché;
 - giải bài toán Dirichlet trong đĩa bằng tích phân Poisson, và chuyển nó sang các miền khác bằng ánh xạ bảo giác;
 - làm việc với các phép biến đổi Möbius và bổ đề Schwarz, và chứng minh định lý ánh xạ Riemann, cột mốc của cuốn sách;
@@ -61,7 +61,7 @@ Một số phức là $z = x + iy$ với $x$ và $y$ thực, và $\bar z = x - i
 
 ## Bốn phần
 
-Phần I, Chương 1 đến 4, đặt nền móng. Phần này xây dựng số phức, định nghĩa đạo hàm phức, và chứng tỏ rằng chuỗi lũy thừa là chỉnh hình. Sau đó nó tích phân dọc các đường cong và chứng minh định lý Cauchy và công thức tích phân Cauchy. Mọi chương sau đều dùng Phần I. Phần II, Chương 5 đến 7, nghiên cứu các điểm bất thường cô lập. Phần này khai triển các hàm thành chuỗi Laurent, chứng minh định lý thặng dư, và dùng nó để tính các tích phân thực, tính tổng các chuỗi và đếm không điểm. Phần III, Chương 8 đến 10, nghiên cứu hình học của các ánh xạ chỉnh hình. Phần này giải bài toán Dirichlet trong đĩa, nghiên cứu các phép biến đổi Möbius và các ánh xạ bảo giác khác, và chứng minh định lý ánh xạ Riemann bằng các họ chuẩn tắc. Phần IV, Chương 11 đến 13, nghiên cứu các hàm trên toàn mặt phẳng: hàm nguyên dưới dạng tích vô hạn, thác triển giải tích, hàm gamma và hàm zeta, và các hàm eliptic.
+Phần I, Chương 1 đến 4, đặt nền móng. Phần này xây dựng số phức, định nghĩa đạo hàm phức, và chứng tỏ rằng chuỗi lũy thừa là chỉnh hình. Sau đó nó tích phân dọc các đường cong và chứng minh định lý Cauchy và công thức tích phân Cauchy. Mọi chương sau đều dùng Phần I. Phần II, Chương 5 đến 7, nghiên cứu các điểm kỳ dị cô lập. Phần này khai triển các hàm thành chuỗi Laurent, chứng minh định lý thặng dư, và dùng nó để tính các tích phân thực, tính tổng các chuỗi và đếm không điểm. Phần III, Chương 8 đến 10, nghiên cứu hình học của các ánh xạ chỉnh hình. Phần này giải bài toán Dirichlet trong đĩa, nghiên cứu các phép biến đổi Möbius và các ánh xạ bảo giác khác, và chứng minh định lý ánh xạ Riemann bằng các họ chuẩn tắc. Phần IV, Chương 11 đến 13, nghiên cứu các hàm trên toàn mặt phẳng: hàm nguyên dưới dạng tích vô hạn, thác triển giải tích, hàm gamma và hàm zeta, và các hàm eliptic.
 
 ## Các lộ trình đọc
 

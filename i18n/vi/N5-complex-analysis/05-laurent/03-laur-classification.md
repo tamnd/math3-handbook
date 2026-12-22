@@ -1,5 +1,5 @@
 ---
-title: Điểm bất thường cô lập
+title: Điểm kỳ dị cô lập
 source: content/N5-complex-analysis/05-laurent/03-laur-classification.md
 source_hash: "40b090fd"
 translator: agent
@@ -10,8 +10,8 @@ Một hàm như $\sin z / z$, $1/z^2$ hay $e^{1/z}$ chỉnh hình gần $0$ như
 
 ## Ba loại
 
-::: definition def:laur-isolated (Điểm bất thường cô lập)
-Cho $f$ chỉnh hình trên một đĩa thủng $D'(a, r) = \{ 0 < |z - a| < r \}$ với $r > 0$. Khi đó $a$ là một **điểm bất thường cô lập** của $f$. Hàm có thể xác định tại $a$ hoặc không, và giá trị của nó tại đó không quan trọng.
+::: definition def:laur-isolated (Điểm kỳ dị cô lập)
+Cho $f$ chỉnh hình trên một đĩa thủng $D'(a, r) = \{ 0 < |z - a| < r \}$ với $r > 0$. Khi đó $a$ là một **điểm kỳ dị cô lập** của $f$. Hàm có thể xác định tại $a$ hoặc không, và giá trị của nó tại đó không quan trọng.
 :::
 
 ::: lean def:laur-isolated
@@ -21,7 +21,7 @@ Theo @thm:laur-laurent với hình vành khăn $A(a; 0, r)$, hàm có một chu�
 $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (0 < |z - a| < r) . $$ {#eq:laur-punctured}
 
 ::: definition def:laur-principal-part (Phần chính)
-**Phần chính** của $f$ tại điểm bất thường cô lập $a$ là phần âm $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ của chuỗi @eq:laur-punctured.
+**Phần chính** của $f$ tại điểm kỳ dị cô lập $a$ là phần âm $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ của chuỗi @eq:laur-punctured.
 :::
 
 ::: lean def:laur-principal-part
@@ -29,33 +29,33 @@ $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (0 < |z - a| < r) . $$
 
 Phần âm của @eq:laur-punctured hội tụ khi $|z - a| > 0$, theo phần thảo luận sau @def:laur-laurent-series với $r = 0$. Vậy phần chính $P(z)$ chỉnh hình trên $\mathbb{C} \setminus \{a\}$, và $f - P$ là tổng của một chuỗi lũy thừa trên $D'(a, r)$. Với giá trị $c_0$ tại $a$, hàm $f - P$ chỉnh hình trên toàn bộ đĩa $D(a, r)$. Phần chính mang toàn bộ hành vi xấu của $f$ tại $a$, và ba loại dưới đây chỉ khác nhau ở phần này.
 
-::: definition def:laur-removable (Điểm bất thường bỏ được)
-Điểm bất thường cô lập $a$ của $f$ là một **điểm bất thường bỏ được** khi có một hàm $g$, chỉnh hình trên $D(a, r)$, với $g = f$ trên $D'(a, r)$.
+::: definition def:laur-removable (Điểm kỳ dị bỏ được)
+Điểm kỳ dị cô lập $a$ của $f$ là một **điểm kỳ dị bỏ được** khi có một hàm $g$, chỉnh hình trên $D(a, r)$, với $g = f$ trên $D'(a, r)$.
 :::
 
 ::: lean def:laur-removable
 :::
 
 ::: definition def:laur-pole (Cực điểm)
-Điểm bất thường cô lập $a$ của $f$ là một **cực điểm** khi phần chính của $f$ tại $a$ có ít nhất một và chỉ hữu hạn số hạng khác không.
+Điểm kỳ dị cô lập $a$ của $f$ là một **cực điểm** khi phần chính của $f$ tại $a$ có ít nhất một và chỉ hữu hạn số hạng khác không.
 :::
 
 ::: lean def:laur-pole
 :::
 
-::: definition def:laur-essential (Điểm bất thường cốt yếu)
-Điểm bất thường cô lập $a$ của $f$ là một **điểm bất thường cốt yếu** khi phần chính của $f$ tại $a$ có vô hạn số hạng khác không.
+::: definition def:laur-essential (Điểm kỳ dị cốt yếu)
+Điểm kỳ dị cô lập $a$ của $f$ là một **điểm kỳ dị cốt yếu** khi phần chính của $f$ tại $a$ có vô hạn số hạng khác không.
 :::
 
 ::: lean def:laur-essential
 :::
 
-Một điểm bất thường là bỏ được khi và chỉ khi phần chính của nó bằng $0$. Nếu phần chính bằng $0$, thì $g = f - P$ với $g(a) = c_0$ là hàm mở rộng. Nếu có một hàm mở rộng $g$, chuỗi Taylor của nó quanh $a$ hội tụ tới $f$ trên $D'(a, r)$, nên theo @prop:laur-uniqueness nó là chuỗi Laurent, và nó không có lũy thừa âm. Vậy mỗi điểm bất thường cô lập thuộc đúng một trong ba loại.
+Một điểm kỳ dị là bỏ được khi và chỉ khi phần chính của nó bằng $0$. Nếu phần chính bằng $0$, thì $g = f - P$ với $g(a) = c_0$ là hàm mở rộng. Nếu có một hàm mở rộng $g$, chuỗi Taylor của nó quanh $a$ hội tụ tới $f$ trên $D'(a, r)$, nên theo @prop:laur-uniqueness nó là chuỗi Laurent, và nó không có lũy thừa âm. Vậy mỗi điểm kỳ dị cô lập thuộc đúng một trong ba loại.
 
 ::: example ex:laur-types (Ba loại tại $0$)
-1. Với $z \neq 0$, chuỗi của sin cho $\frac{\sin z}{z} = 1 - \frac{z^2}{3!} + \frac{z^4}{5!} - \cdots$. Phần chính bằng $0$, nên $0$ là một điểm bất thường bỏ được. Hàm mở rộng có giá trị $1$ tại $0$.
+1. Với $z \neq 0$, chuỗi của sin cho $\frac{\sin z}{z} = 1 - \frac{z^2}{3!} + \frac{z^4}{5!} - \cdots$. Phần chính bằng $0$, nên $0$ là một điểm kỳ dị bỏ được. Hàm mở rộng có giá trị $1$ tại $0$.
 2. Hàm $\frac{1 + z}{z^2} = z^{-2} + z^{-1}$ có phần chính $z^{-2} + z^{-1}$ tại $0$, nên $0$ là một cực điểm.
-3. Hàm $e^{1/z}$ có phần chính $\sum_{n \ge 1} z^{-n}/n!$ tại $0$, với vô hạn số hạng. Vậy $0$ là một điểm bất thường cốt yếu.
+3. Hàm $e^{1/z}$ có phần chính $\sum_{n \ge 1} z^{-n}/n!$ tại $0$, với vô hạn số hạng. Vậy $0$ là một điểm kỳ dị cốt yếu.
 :::
 
 @fig:laur-removable cho thấy hàm thứ nhất trên trục thực. Đồ thị của nó có một lỗ tại $0$, và hàm mở rộng lấp lỗ đó.
@@ -66,10 +66,10 @@ Một điểm bất thường là bỏ được khi và chỉ khi phần chính 
 
 ## Định lý Riemann
 
-Làm sao thấy được một điểm bất thường là bỏ được mà không cần tính chuỗi Laurent? Chỉ cần $f$ bị chặn gần điểm đó.
+Làm sao thấy được một điểm kỳ dị là bỏ được mà không cần tính chuỗi Laurent? Chỉ cần $f$ bị chặn gần điểm đó.
 
-::: theorem thm:laur-riemann-removable (Định lý Riemann về điểm bất thường bỏ được)
-Cho $a$ là một điểm bất thường cô lập của $f$. Giả sử $|f(z)| \le M$ với $0 < |z - a| < s$, với một $s > 0$ nào đó. Khi đó $a$ là một điểm bất thường bỏ được của $f$. Tổng quát hơn, kết luận vẫn đúng khi $(z - a) f(z) \to 0$ khi $z \to a$.
+::: theorem thm:laur-riemann-removable (Định lý Riemann về điểm kỳ dị bỏ được)
+Cho $a$ là một điểm kỳ dị cô lập của $f$. Giả sử $|f(z)| \le M$ với $0 < |z - a| < s$, với một $s > 0$ nào đó. Khi đó $a$ là một điểm kỳ dị bỏ được của $f$. Tổng quát hơn, kết luận vẫn đúng khi $(z - a) f(z) \to 0$ khi $z \to a$.
 :::
 
 ::: proof
@@ -88,11 +88,11 @@ Cho $f(z) = (e^z - 1 - z)/z^2$ với $z \neq 0$. Gần $0$, chuỗi cho $|e^z - 
 :::
 
 ::: pitfall pit:laur-real-bounded (Bị chặn trên trục thực là chưa đủ)
-Hàm $f(z) = e^{-1/z^2}$ thỏa $0 < f(x) \le 1$ với $x \ne 0$ thực, và $f(x) \to 0$ khi $x \to 0$. Nhưng $0$ là một điểm bất thường cốt yếu, vì $e^{-1/z^2} = \sum_n (-1)^n z^{-2n}/n!$. Trên trục ảo $f(iy) = e^{1/y^2} \to \infty$. Định lý Riemann cần một cận trên cả một đĩa thủng.
+Hàm $f(z) = e^{-1/z^2}$ thỏa $0 < f(x) \le 1$ với $x \ne 0$ thực, và $f(x) \to 0$ khi $x \to 0$. Nhưng $0$ là một điểm kỳ dị cốt yếu, vì $e^{-1/z^2} = \sum_n (-1)^n z^{-2n}/n!$. Trên trục ảo $f(iy) = e^{1/y^2} \to \infty$. Định lý Riemann cần một cận trên cả một đĩa thủng.
 :::
 
 ::: check chk:laur-classification
-1. Phân loại điểm bất thường tại $0$ của $\frac{1 - \cos z}{z^2}$, của $\frac{\cos z}{z^3}$ và của $z \sin \frac1z$.
+1. Phân loại điểm kỳ dị tại $0$ của $\frac{1 - \cos z}{z^2}$, của $\frac{\cos z}{z^3}$ và của $z \sin \frac1z$.
 2. Tìm phần chính của $\frac{e^z}{z^2}$ tại $0$.
 3. Cho $f$ chỉnh hình trên $D'(0, 1)$ với $|f(z)| \le |z|^{-1/2}$. Chứng tỏ rằng $0$ là bỏ được, nên thực ra $f$ bị chặn gần $0$.
 :::
