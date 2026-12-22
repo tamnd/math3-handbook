@@ -1,7 +1,7 @@
 ---
 title: "Nửa không gian"
 source: content/N9-partial-differential-equations/04-green-poisson/03-pgn-half-space.md
-source_hash: "f712007b"
+source_hash: "35970db0"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Tổng khối lượng của nhân bằng $1$. Để thấy điều này, đặt
 $$ \int_{\mathbb{R}^{n-1}} P(x, y) \, dy = \frac{2}{n\omega_n} \int_{\mathbb{R}^{n-1}} \frac{dw}{(1 + |w|^2)^{n/2}} = \frac{2 (n - 1) \omega_{n-1}}{n \omega_n} \int_0^{\pi/2} \sin^{n-2}\theta \, d\theta . $$ {#eq:pgn-half-space-mass}
 Đặt $W_m = \int_0^{\pi/2} \sin^m \theta \, d\theta$. Cắt hình cầu đơn vị thành các lát cho $\omega_n = 2\omega_{n-1} W_n$, và tích phân từng phần cho $n W_n = (n - 1) W_{n-2}$. Vậy $n \omega_n = 2 (n - 1) \omega_{n-1} W_{n-2}$, và khối lượng bằng $1$.
 
-::: proposition prop:pgn-half-space (Công thức Poisson cho nửa không gian)
+::: proposition prop:pgn-half-space (Công thức Poisson cho nửa không gian) {lean="none: Mathlib has no Poisson kernel of the half-space and no boundary limits of its integral"}
 Cho $g$ bị chặn và liên tục trên $\mathbb{R}^{n-1}$, và đặt
 $$ u(x) = \int_{\mathbb{R}^{n-1}} P(x, y) \, g(y) \, dy = \frac{2 x_n}{n\omega_n} \int_{\mathbb{R}^{n-1}} \frac{g(y)}{|x - y|^n} \, dy , \qquad x_n > 0 . $$ {#eq:pgn-half-space-formula}
 Khi đó $u$ điều hòa trên $\mathbb{R}^n_+$, $|u| \le \sup |g|$, và $u(x) \to g(y_0)$ khi $x \to (y_0, 0)$, với mỗi $y_0 \in \mathbb{R}^{n-1}$. Trong các hàm bị chặn, đây là hàm điều hòa duy nhất trên $\mathbb{R}^n_+$ có các giá trị biên này.

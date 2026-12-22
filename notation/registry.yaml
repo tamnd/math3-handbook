@@ -302,6 +302,9 @@ symbols:
     meaning: the vector space of the functions from a set S to the real numbers
     concept: vector-space
     volume: A1
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the twist of a sheaf of modules on a closed subscheme of projective space, its tensor product with the twisting sheaf, as \mathcal{F}(m)'
   - latex: 'C(.)'
     meaning: the column space of a matrix, the span of its columns
     concept: column-space
@@ -1438,6 +1441,8 @@ symbols:
         meaning: 'the wanted amplitude of a filter'
       - scope: G7/08-divisors-riemann-roch
         meaning: a divisor on a smooth projective curve
+      - scope: T3/04-characters-l-functions
+        meaning: a fundamental discriminant, the modulus of chi_D with a sign
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1454,6 +1459,8 @@ symbols:
     volume: S18
     local:
       - scope: T3/02-zeta-critical-strip
+        meaning: the natural logarithm; for a complex z outside the negative axis its principal value
+      - scope: T3/04-characters-l-functions
         meaning: the natural logarithm; for a complex z outside the negative axis its principal value
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
@@ -2050,6 +2057,8 @@ symbols:
         meaning: the length of a piecewise smooth curve c in the Riemannian metric, as L(c)
       - scope: G8/06-hopf-rinow-theorem
         meaning: the length of a curve c in a metric space, the supremum over partitions, as L(c)
+      - scope: T3/04-characters-l-functions
+        meaning: the L-function of a character chi modulo q, as L(s, \chi)
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2195,6 +2204,8 @@ symbols:
         meaning: the trivial character of the group of units of F_p, as \chi_0
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the periodic correction of the linear function e . y in a cell of a mixture, as \chi_e
+      - scope: T3/04-characters-l-functions
+        meaning: \chi_0 is the principal character modulo q, and \chi_D is the real primitive character of the fundamental discriminant D
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2276,6 +2287,8 @@ symbols:
         meaning: the value of a character of a finite abelian group, or of a Dirichlet character
       - scope: N8/10-pontryagin-duality
         meaning: the value of a character of a locally compact abelian group at a point
+      - scope: T3/04-characters-l-functions
+        meaning: a character modulo q, as chi(n)
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -3277,6 +3290,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: C6/05-z-transform
         meaning: 'the numerator of the transfer function H, as B(z)'
+      - scope: T3/04-characters-l-functions
+        meaning: the constant in the product of \xi(s, \chi) over its zeros, as B(\chi)
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -3691,6 +3706,9 @@ symbols:
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
     volume: A2
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the tensor product of two modules over a ring, or of two sheaves of modules over the structure sheaf'
   - latex: '\operatorname{vec} .'
     meaning: the column obtained from a matrix by stacking its columns, the first on top
     concept: kronecker-product
@@ -4147,6 +4165,8 @@ symbols:
         meaning: the center of the enveloping algebra of g, as Z(g)
       - scope: T3/02-zeta-critical-strip
         meaning: the Hardy function, a real function of t with the absolute value of zeta(1/2 + it)
+      - scope: T3/04-characters-l-functions
+        meaning: the Hardy function of a character, a real function with the absolute value of L(1/2 + it, \chi), as Z(t, \chi)
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -4343,6 +4363,8 @@ symbols:
         meaning: 'the last zero of a path x on [0, 1], as g(x)'
       - scope: N13/05-littlewood-paley
         meaning: the function of Littlewood and Paley from the t-derivative of the Poisson extension of f, as g(f)
+      - scope: T3/04-characters-l-functions
+        meaning: the Gauss sum of a character chi modulo q, the sum of chi(n) e(n/q), as g(\chi)
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -4392,6 +4414,8 @@ symbols:
         meaning: 'the phase of a filter, the angle of its frequency response at omega'
       - scope: T3/02-zeta-critical-strip
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
+      - scope: T3/04-characters-l-functions
+        meaning: the theta function of an even or an odd character, as \theta(t, \chi)
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -4650,6 +4674,8 @@ symbols:
     local:
       - scope: F5/04-partial-recursive
         meaning: the code of the integer n, 2n for n >= 0 and -2n - 1 for n < 0
+      - scope: T3/04-characters-l-functions
+        meaning: the Hurwitz zeta function, the sum of (n + a)^{-s} over n >= 0, as zeta(s, a)
   - latex: '\Pi_{.}'
     meaning: the lattice of the set partitions of [n], ordered by refinement, as Pi_n
     concept: partition-lattice
@@ -4709,6 +4735,8 @@ symbols:
         meaning: the Weyl group of the root system Phi, as W(Phi)
       - scope: C6/04-filters
         meaning: 'the weight of an error in the design of a filter, at a frequency omega or at a point x'
+      - scope: T3/04-characters-l-functions
+        meaning: the root number of a primitive character, g(\chi)/(i^a sqrt(q)), as W(\chi)
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4752,6 +4780,8 @@ symbols:
         meaning: the graded module M with the degrees moved by a, as M(-a)
       - scope: T3
         meaning: the sum of the Möbius function mu(n) over n at most x
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the graded module M with the degrees moved by e, as M(e)'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -4890,6 +4920,8 @@ symbols:
         meaning: 'the class of a complex X whose cohomology is in two degrees, as e(X)'
       - scope: N11/12-elliptic-systems
         meaning: the strain, the symmetric part of the gradient of a displacement u, as e(u)
+      - scope: T3/04-characters-l-functions
+        meaning: the exponential e^{2 pi i x}, as e(x)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -5127,6 +5159,9 @@ symbols:
     meaning: the annihilator of an element or a module, the scalars r with r m = 0
     concept: torsion-element
     volume: A4
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the annihilator of a sheaf of modules, a sheaf of ideals'
   - latex: '._{\mathrm{tors}}'
     meaning: the torsion submodule of a module M over a domain, the set of its torsion elements
     concept: torsion-element
@@ -6635,6 +6670,8 @@ symbols:
     local:
       - scope: G7/12-spaces-with-functions
         meaning: 'a line bundle on a variety'
+      - scope: T3/04-characters-l-functions
+        meaning: the logarithm of q(|t| + 2)
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -7369,10 +7406,16 @@ symbols:
     meaning: the direct image of subsets under a map f
     concept: set-image
     volume: F6
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the direct image of a sheaf of modules under a morphism f'
   - latex: 'f^\ast'
     meaning: the inverse image of subsets under a map f
     concept: preimage
     volume: F6
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the pullback of a sheaf of modules under a morphism f'
   # F6 Category Theory, Chapter 7
   - latex: '(X \downarrow G)'
     meaning: the comma category of the morphisms from X to the values of a functor G
@@ -7790,6 +7833,9 @@ symbols:
     meaning: the orientation double cover of a manifold M
     concept: orientation-double-cover
     volume: G4
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the sheaf associated with a module M on the spectrum of a ring, or with a graded module M on projective space'
   - latex: 'dV_g'
     meaning: the Riemannian volume form of an oriented Riemannian manifold
     concept: riemannian-volume-form
@@ -8046,6 +8092,8 @@ symbols:
     local:
       - scope: T3/02-zeta-critical-strip
         meaning: the correction term with index k in the Euler-Maclaurin formula for zeta(s) with the cut N, as T_k(s, N)
+      - scope: T3/04-characters-l-functions
+        meaning: the correction term with index k in the Euler-Maclaurin formula for the Hurwitz zeta function, as T_k(s, x)
   # F5 Computability, Chapter 5
   - latex: '. \to_\beta .'
     meaning: one step of β-reduction
@@ -9417,6 +9465,8 @@ symbols:
         meaning: a nontrivial zero of the zeta function
       - scope: N11/08-eigenvalue-problems
         meaning: the density of a membrane, a function between two positive bounds
+      - scope: T3/04-characters-l-functions
+        meaning: a zero of L(s, \chi) in the critical strip
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -10342,6 +10392,9 @@ symbols:
     meaning: the support of a module M, the primes p with M_p nonzero
     concept: module-support
     volume: A7
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the support of a sheaf of modules, the points with a nonzero stalk'
   # C8 Classical Mechanics, Chapter 1
   - latex: '\mathbf{M}'
     meaning: the angular momentum m x x x' of a point about the origin
@@ -10428,6 +10481,8 @@ symbols:
         meaning: 'the offered load \lambda/\mu'
       - scope: N9/02-transport-characteristics
         meaning: the coefficients of a quasilinear equation, or an age
+      - scope: T3/04-characters-l-functions
+        meaning: 0 for an even character and 1 for an odd one
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -12006,6 +12061,9 @@ symbols:
     meaning: the line bundle O(d) on projective space whose sections are the forms of degree d, and the line bundle O(D) of a divisor D on a curve
     concept: algebraic-line-bundle
     volume: G7
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the twisting sheaf on projective space over any ring'
   - latex: '\operatorname{Pic}(.)'
     meaning: the Picard group of a variety, the classes of its line bundles
     concept: picard-group-variety
@@ -12352,6 +12410,29 @@ symbols:
   - latex: 'X_R'
     meaning: the base change of a scheme X over S to the spectrum of a valuation ring R
     volume: G13
+  # G13 Schemes, Chapter 8
+  - latex: '\mathcal{H}om(., .)'
+    meaning: the sheaf of homomorphisms of two sheaves of modules
+    concept: sheaf-hom
+    volume: G13
+  - latex: '\mathcal{I}_Z'
+    meaning: the sheaf of ideals of a closed subscheme Z
+    concept: sheaf-of-ideals
+    volume: G13
+  - latex: '\operatorname{Spec}_X \mathcal{A}'
+    meaning: the relative spectrum of a quasi-coherent sheaf of algebras on X
+    concept: relative-spectrum
+    volume: G13
+  - latex: '\operatorname{rk}_x \mathcal{F}'
+    meaning: the rank of a sheaf of modules at x, the dimension of its fibre over the residue field
+    concept: fibre-of-sheaf
+    volume: G13
+  - latex: 'M_{(x_i)}'
+    meaning: the part of degree 0 of the localization of a graded module at x_i
+    volume: G13
+  - latex: '\Gamma_\ast(\mathcal{F})'
+    meaning: the direct sum of the global sections of all twists of a sheaf on projective space
+    volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
     meaning: the Lorentz space
@@ -12385,6 +12466,9 @@ symbols:
     meaning: Riemann's xi function, an entire function whose zeros are the nontrivial zeros of zeta
     concept: riemann-xi-function
     volume: T3
+    local:
+      - scope: T3/04-characters-l-functions
+        meaning: the completed L-function of a primitive character, as \xi(s, \chi)
   - latex: '\vartheta(.)'
     meaning: the angle of the Hardy function, the argument of pi^{-s/2} Gamma(s/2) at s = 1/2 + it
     concept: critical-line-zeta
@@ -12704,3 +12788,12 @@ symbols:
     meaning: the two affine functions that enclose the boundary values at a boundary point
     concept: bounded-slope-condition
     volume: N11
+  # T3 Analytic Number Theory, Chapter 4
+  - latex: '\bar\chi'
+    meaning: the conjugate of a character chi, with the values \overline{\chi(n)}
+    concept: dirichlet-character
+    volume: T3
+  - latex: '\varphi^*(.)'
+    meaning: the number of the primitive characters modulo q
+    concept: primitive-dirichlet-character
+    volume: T3
