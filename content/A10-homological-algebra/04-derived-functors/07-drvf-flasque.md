@@ -114,7 +114,27 @@ Input: a finite partial order, and a sheaf of finite dimensional vector spaces o
 3. Return $\dim C^n - r_n - r_{n-1}$ for each $n$.
 :::
 
-GOLISTING
+The program puts the sign of the removed point into each block.
+
+```go file=examples/A10/drvf/drvf.go region=differential
+for k, c := range dst {
+    sign, end := int64(1), len(c)-1
+    for j := range c {
+        face := slices.Delete(slices.Clone(c), j, j+1)
+        block := chcx.Identity(f.Dim[c[end]])
+        if j == end { // the last point goes, so restrict to it
+            block = f.Res[[2]int{c[end-1], c[end]}]
+        }
+        l := slices.IndexFunc(src, func(s []int) bool { return slices.Equal(s, face) })
+        for r, row := range block {
+            for s, v := range row {
+                d[to[k]+r][from[l]+s] += sign * v
+            }
+        }
+        sign = -sign
+    }
+}
+```
 
 For the circle with four points there are four chains with one point and four chains with two. The rank of $d$ is $3$, so $H^0$ and $H^1$ have dimension $1$, as in @ex:drvf-finite-circle.
 
