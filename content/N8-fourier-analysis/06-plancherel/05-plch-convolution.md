@@ -4,7 +4,7 @@ title: Products, convolution and autocorrelation
 
 For integrable functions the transform turns convolution into a product. On $L^2$ the roles turn around: the product of two functions of $L^2$ is integrable, and its transform is the convolution of the two transforms.
 
-The rules of Chapter 5 for translation, modulation and conjugation hold on $L^2(\mathbb{R}^n)$. For $f \in L^2$ and $h, \eta \in \mathbb{R}^n$,
+The rules of @prop:ftr-rules for translation, modulation and conjugation hold on $L^2(\mathbb{R}^n)$. For $f \in L^2$ and $h, \eta \in \mathbb{R}^n$,
 $$ \mathcal{F}\big(f(\cdot - h)\big)(\xi) = e^{-2\pi i h \cdot \xi} \mathcal{F} f(\xi) , \quad \mathcal{F}\big(e^{2\pi i x \cdot \eta} f\big)(\xi) = \mathcal{F} f(\xi - \eta) , \quad \mathcal{F} \overline{f}(\xi) = \overline{\mathcal{F} f(-\xi)} , $$ {#eq:plch-rules}
 almost everywhere. Indeed, by part 2 of @thm:plch-plancherel they hold on $L^1 \cap L^2$, which contains the dense set $\mathcal{S}(\mathbb{R}^n)$. Each side is a continuous function of $f$ with values in $L^2$, by part 1. So each rule extends to $L^2$.
 
@@ -33,7 +33,7 @@ If moreover $A_f \in L^1(\mathbb{R}^n)$, then $\hat A_f = |\mathcal{F} f|^2$ alm
 :::
 
 ::: proof
-The first claim is part 1 of @thm:plch-plancherel. By @eq:plch-rules with $h = -x$, the transform of $f(\cdot + x)$ is $e^{2\pi i x \cdot \xi} \mathcal{F} f$. So Plancherel's theorem gives $A_f(x) = \langle \mathcal{F} f, e^{2\pi i x \cdot \xi} \mathcal{F} f \rangle$, which is @eq:plch-autocorrelation-transform. Let $\Phi = |\mathcal{F} f|^2$. Then @eq:plch-autocorrelation-transform says $\hat \Phi(x) = A_f(-x)$. If $A_f$ is integrable, Fourier inversion for integrable functions of Chapter 5 gives $\Phi(\xi) = \int A_f(-x) e^{2\pi i x \cdot \xi} \, dx = \hat A_f(\xi)$ almost everywhere.
+The first claim is part 1 of @thm:plch-plancherel. By @eq:plch-rules with $h = -x$, the transform of $f(\cdot + x)$ is $e^{2\pi i x \cdot \xi} \mathcal{F} f$. So Plancherel's theorem gives $A_f(x) = \langle \mathcal{F} f, e^{2\pi i x \cdot \xi} \mathcal{F} f \rangle$, which is @eq:plch-autocorrelation-transform. Let $\Phi = |\mathcal{F} f|^2$. Then @eq:plch-autocorrelation-transform says $\hat \Phi(x) = A_f(-x)$. If $A_f$ is integrable, part 2 of Fourier inversion (@thm:ftr-inversion) gives $\Phi(\xi) = \int A_f(-x) e^{2\pi i x \cdot \xi} \, dx = \hat A_f(\xi)$ almost everywhere.
 :::
 
 At $x = 0$, @eq:plch-autocorrelation-transform is again $\lVert f \rVert_2^2 = \lVert \mathcal{F} f \rVert_2^2$. The quantity $|\mathcal{F} f(\xi)|^2$ is the energy of $f$ at the frequency $\xi$. The proposition says that the autocorrelation is the inverse transform of the energy spectrum.
@@ -46,7 +46,7 @@ Left: $f(x) = e^{-x}$ for $x \ge 0$. Middle: its autocorrelation $A_f(x) = \frac
 
 ## The integral of $(\sin x / x)^4$
 
-The box $\chi$ is real and even, so $A_\chi(x) = \int \chi(y) \chi(y + x) \, dy$ is the length of $[-\frac12, \frac12] \cap [-\frac12 - x, \frac12 - x]$. That is the triangle $\Lambda(x) = \max(1 - |x|, 0)$, which is integrable. By @prop:plch-autocorrelation, $\hat \Lambda(\xi) = \big( \frac{\sin \pi \xi}{\pi \xi} \big)^2$, as Chapter 5 found by the convolution theorem. Plancherel's theorem for $\Lambda$ and the substitution $x = \pi \xi$ give
+The box $\chi$ is real and even, so $A_\chi(x) = \int \chi(y) \chi(y + x) \, dy$ is the length of $[-\frac12, \frac12] \cap [-\frac12 - x, \frac12 - x]$. That is the triangle $\Lambda(x) = \max(1 - |x|, 0)$, which is integrable. By @prop:plch-autocorrelation, $\hat \Lambda(\xi) = \big( \frac{\sin \pi \xi}{\pi \xi} \big)^2$, as @sec:ftr-table found by the convolution theorem (@thm:ftr-convolution). Plancherel's theorem for $\Lambda$ and the substitution $x = \pi \xi$ give
 $$ \int_{-\infty}^{\infty} \Big( \frac{\sin x}{x} \Big)^4 dx = \pi \int_{-\infty}^{\infty} \hat \Lambda(\xi)^2 \, d\xi = \pi \lVert \Lambda \rVert_2^2 = 2\pi \int_0^1 (1 - x)^2 \, dx = \frac{2\pi}{3} . $$ {#eq:plch-sinc-fourth}
 
 The algorithm below checks such identities by the trapezoid rule.

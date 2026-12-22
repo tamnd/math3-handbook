@@ -2,9 +2,9 @@
 title: Two integrals
 ---
 
-Chapter 5 computed the transforms of the box $\chi = \mathbf{1}_{[-1/2, 1/2]}$ and of $e^{-|x|}$.
+Chapter 5 computed the transforms of the box $\chi = \mathbf{1}_{[-1/2, 1/2]}$ and of $e^{-|x|}$ (@ex:ftr-four).
 
-The box has $\hat \chi(\xi) = \frac{\sin \pi \xi}{\pi \xi}$. Chapter 5 wrote the triangle $\max(1 - |x|, 0)$ as $\chi * \chi$ and applied Fourier inversion at $x = 0$. The result was
+The box has $\hat \chi(\xi) = \frac{\sin \pi \xi}{\pi \xi}$. @sec:ftr-table wrote the triangle $\max(1 - |x|, 0)$ as $\chi * \chi$ and applied Fourier inversion at $x = 0$. The result was @eq:ftr-sinc-square, or
 $$ \int_{-\infty}^{\infty} \Big( \frac{\sin \pi \xi}{\pi \xi} \Big)^2 d\xi = 1 = \int_{-\infty}^{\infty} \chi(x)^2 \, dx . $$ {#eq:plch-box}
 
 The function $e^{-|x|}$ has the transform $\frac{2}{1 + 4\pi^2 \xi^2}$, and $\int e^{-2|x|} \, dx = 1$. The substitution $t = 2\pi \xi$, then $t = \tan u$, gives
@@ -17,7 +17,7 @@ Let $s(x) = \frac{\sin \pi x}{\pi x}$, with $s(0) = 1$. Since $s(x)^2 \le \min(1
 $$ \int_0^N |s(x)| \, dx \ge \frac{2}{\pi^2} \sum_{k=1}^{N-1} \frac{1}{k + 1} , $$
 and the harmonic series diverges. Numerically, $\int_{-R}^{R} |s| = 2.1057$, $3.0389$ and $3.9721$ for $R = 10$, $100$ and $1000$. Each factor $10$ in $R$ adds about $\frac{4}{\pi^2} \ln 10 = 0.9332$.
 
-So the integral $\int s(x) e^{-2\pi i x \xi} \, dx$ does not converge absolutely for any $\xi$, and the transform of Chapter 5 is not defined for $s$. Still, Chapter 5 inverted the box: the integrals of $s(x) e^{2\pi i x \xi}$ over $[-R, R]$ tend to $\chi(\xi)$ for $|\xi| \ne \frac12$. Since $s$ is even, the same holds for $e^{-2\pi i x \xi}$. The transform of $s$ ought to be $\chi$.
+So the integral $\int s(x) e^{-2\pi i x \xi} \, dx$ does not converge absolutely for any $\xi$, and @def:ftr-fourier-transform does not define the transform of $s$. Still, @prop:ftr-dirichlet-integral inverted the box: the integrals of $s(x) e^{2\pi i x \xi}$ over $[-R, R]$ tend to $\chi(\xi)$ for $|\xi| \ne \frac12$. Since $s$ is even, the same holds for $e^{-2\pi i x \xi}$. The transform of $s$ ought to be $\chi$.
 
 Let $s_R = s \, \mathbf{1}_{[-R, R]}$, which is integrable. The odd part of $s(x) e^{-2\pi i x \xi}$ integrates to $0$, and $\sin \pi x \cos 2\pi x \xi = \frac12 \big( \sin \pi (1 + 2\xi) x + \sin \pi (1 - 2\xi) x \big)$. With $\int_{-R}^{R} \frac{\sin \pi a x}{\pi x} \, dx = \frac{2}{\pi} \operatorname{Si}(\pi a R)$ for real $a$, where $\operatorname{Si}(y) = \int_0^y \frac{\sin t}{t} \, dt$ is odd, we get
 $$ \hat s_R(\xi) = \frac{1}{\pi} \Big( \operatorname{Si}\big(\pi R (1 + 2\xi)\big) + \operatorname{Si}\big(\pi R (1 - 2\xi)\big) \Big) . $$ {#eq:plch-truncated}

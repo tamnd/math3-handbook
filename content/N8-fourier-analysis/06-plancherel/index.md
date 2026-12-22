@@ -2,13 +2,13 @@
 title: "Plancherel's theorem"
 ---
 
-The box $\chi = \mathbf{1}_{[-1/2, 1/2]}$ has the transform $\hat \chi(\xi) = \frac{\sin \pi \xi}{\pi \xi}$. Chapter 5 found that the square of this transform has the integral $1$ over the line. The square of the box has the integral $1$ too (@fig:plch-opening). This chapter proves that a function and its transform always have the same integral of the square, and uses this to give a transform to every square integrable function.
+The box $\chi = \mathbf{1}_{[-1/2, 1/2]}$ has the transform $\hat \chi(\xi) = \frac{\sin \pi \xi}{\pi \xi}$. Chapter 5 found that the square of this transform has the integral $1$ over the line (@eq:ftr-sinc-square). The square of the box has the integral $1$ too (@fig:plch-opening). This chapter proves that a function and its transform always have the same integral of the square, and uses this to give a transform to every square integrable function.
 
 ::: figure fig:plch-opening {fig=n8-plch-opening width=0.95}
 Left: $\chi^2$, the square of the box, with area $1$. Right: $\big(\frac{\sin \pi \xi}{\pi \xi}\big)^2$ on $[-4, 4]$. The shaded area over $[-4, 4]$ is $0.9747$, and over the whole line it is $1$.
 :::
 
-The function $\frac{\sin \pi x}{\pi x}$ is square integrable, but it is not integrable, so the integral of Chapter 5 does not define its transform. Its transform should be the box. Plancherel's theorem makes this precise: the transform extends to a map of $L^2(\mathbb{R}^n)$ onto itself that keeps lengths and angles.
+The function $\frac{\sin \pi x}{\pi x}$ is square integrable, but it is not integrable, so the integral of @def:ftr-fourier-transform does not define its transform. Its transform should be the box. Plancherel's theorem makes this precise: the transform extends to a map of $L^2(\mathbb{R}^n)$ onto itself that keeps lengths and angles.
 
 ## Goals
 
@@ -23,6 +23,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 5 you need the transform on $L^1$ with its rules, the Gaussian, the Schwartz space $\mathcal{S}(\mathbb{R}^n)$, the density of $C_c^\infty(\mathbb{R}^n)$ in $L^p(\mathbb{R}^n)$, the multiplication formula and Fourier inversion. From N6 you need Hölder's inequality (@thm:lsp-holder) and the completeness of $L^p$ (@thm:lsp-riesz-fischer). You also need dominated convergence (@thm:mct-dominated), Fubini's theorem (@thm:fub-fubini) and Riesz's subsequence theorem (@prop:lsp-riesz-subsequence). From N7 you need complete orthonormal systems (@def:hilb-complete-system) and Parseval's identity (@thm:hilb-parseval). Section 6.3 uses the extension of uniformly continuous maps from N3 (@thm:cmpl-extension), and Section 6.6 uses the Dirichlet integral (@prop:res-dirichlet-integral) and principal values (@def:res-principal-value) from N5.
+From Chapter 5 you need the transform on $L^1$ (@def:ftr-fourier-transform) with its rules (@prop:ftr-rules), the Gaussian (@thm:ftr-gaussian), the Schwartz space $\mathcal{S}(\mathbb{R}^n)$ (@def:ftr-schwartz) and its density (@prop:ftr-schwartz-dense), the multiplication formula (@thm:ftr-multiplication) and Fourier inversion (@thm:ftr-inversion). From N6 you need Hölder's inequality (@thm:lsp-holder) and the completeness of $L^p$ (@thm:lsp-riesz-fischer). You also need dominated convergence (@thm:mct-dominated), Fubini's theorem (@thm:fub-fubini) and Riesz's subsequence theorem (@prop:lsp-riesz-subsequence). From N7 you need complete orthonormal systems (@def:hilb-complete-system) and Parseval's identity (@thm:hilb-parseval). Section 6.3 uses the extension of uniformly continuous maps from N3 (@thm:cmpl-extension), and Section 6.6 uses the Dirichlet integral (@prop:res-dirichlet-integral) and principal values (@def:res-principal-value) from N5.
 
-As in Chapter 5, $\hat f(\xi) = \int f(x) e^{-2\pi i x \cdot \xi} \, dx$ for $f \in L^1(\mathbb{R}^n)$. On $L^2(\mathbb{R}^n)$ the inner product is $\langle f, g \rangle = \int \overline{f} g$, conjugate linear in $f$ as in N7, and $\lVert f \rVert_2^2 = \langle f, f \rangle$.
+As in @def:ftr-fourier-transform, $\hat f(\xi) = \int f(x) e^{-2\pi i x \cdot \xi} \, dx$ for $f \in L^1(\mathbb{R}^n)$. On $L^2(\mathbb{R}^n)$ the inner product is $\langle f, g \rangle = \int \overline{f} g$, conjugate linear in $f$ as in N7, and $\lVert f \rVert_2^2 = \langle f, f \rangle$.

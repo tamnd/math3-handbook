@@ -33,7 +33,7 @@ For $m < n$ the $n$th derivative of $H_m$ is $0$. For $m = n$ it is the constant
 $$ \lVert h_n \rVert_2^2 = 2^{n - 1/2} \, n! , \qquad e_n = \frac{h_n}{\lVert h_n \rVert_2} . $$ {#eq:plch-hermite-norm}
 @fig:plch-hermite shows $e_0$ to $e_4$.
 
-The eigenvector property comes from an operator that raises the index. For $g \in \mathcal{S}(\mathbb{R})$ let $C g(x) = x g(x) - \frac{1}{2\pi} g'(x)$. By the rules for derivatives and moments in Chapter 5, the transform of $g'$ is $2\pi i \xi \hat g$, and the transform of $x g$ is $\frac{i}{2\pi} \hat g'$. Hence
+The eigenvector property comes from an operator that raises the index. For $g \in \mathcal{S}(\mathbb{R})$ let $C g(x) = x g(x) - \frac{1}{2\pi} g'(x)$. By the rules for derivatives and moments in @prop:ftr-derivative, the transform of $g'$ is $2\pi i \xi \hat g$, and the transform of $x g$ is $\frac{i}{2\pi} \hat g'$. Hence
 $$ \widehat{C g}(\xi) = \frac{i}{2\pi} \hat g'(\xi) - i \xi \hat g(\xi) = -i \, C \hat g(\xi) . $$ {#eq:plch-ladder}
 
 ::: proposition prop:plch-hermite-transform (Transforms of Hermite functions)
@@ -60,7 +60,7 @@ They are orthonormal by @eq:plch-hermite-norm. Let $f \in L^2(\mathbb{R})$ with 
 
 Fix $\xi$. The partial sums of $e^{-2\pi i x \xi} = \sum_k \frac{(-2\pi i x \xi)^k}{k!}$ are bounded by $e^{2\pi |x \xi|}$. By the Cauchy-Schwarz inequality,
 $$ \int |f(x)| e^{-\pi x^2 + 2\pi |x \xi|} \, dx \le \lVert f \rVert_2 \Big( \int e^{-2\pi x^2 + 4\pi |x \xi|} \, dx \Big)^{1/2} < \infty . $$
-So dominated convergence allows us to integrate the series term by term, and $\hat \varphi(\xi) = \sum_k \frac{(-2\pi i \xi)^k}{k!} \int x^k \varphi(x) \, dx = 0$. The function $\varphi$ is integrable, so $\varphi = 0$ almost everywhere by the uniqueness theorem of Chapter 5. Hence $f = 0$ almost everywhere, and the system is complete by @def:hilb-complete-system.
+So dominated convergence allows us to integrate the series term by term, and $\hat \varphi(\xi) = \sum_k \frac{(-2\pi i \xi)^k}{k!} \int x^k \varphi(x) \, dx = 0$. The function $\varphi$ is integrable, so $\varphi = 0$ almost everywhere by the uniqueness theorem @cor:ftr-injective. Hence $f = 0$ almost everywhere, and the system is complete by @def:hilb-complete-system.
 :::
 
 ::: corollary cor:plch-eigenvalues (The transform is diagonal)

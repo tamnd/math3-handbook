@@ -19,7 +19,7 @@ $$ \langle H f, g \rangle = \int \overline{m \, \mathcal{F} f} \, \mathcal{F} g 
 Let $f$ be real and $u = H f$. By the conjugation rule @eq:plch-rules, $\mathcal{F} f(-\xi) = \overline{\mathcal{F} f(\xi)}$, and $m(-\xi) = \overline{m(\xi)}$. Hence $\mathcal{F} \overline{u}(\xi) = \overline{m(-\xi) \mathcal{F} f(-\xi)} = m(\xi) \mathcal{F} f(\xi) = \mathcal{F} u(\xi)$, so $\overline{u} = u$.
 :::
 
-For example, let $P(x) = \frac{1}{\pi (1 + x^2)}$. By Chapter 5, $\hat P(\xi) = e^{-2\pi |\xi|}$. The function $m \hat P$ is integrable, and
+For example, let $P(x) = \frac{1}{\pi (1 + x^2)}$. By part 4 of @ex:ftr-four, $\hat P(\xi) = e^{-2\pi |\xi|}$. The function $m \hat P$ is integrable, and
 $$ H P(x) = -i \int_0^\infty e^{-2\pi \xi (1 - i x)} \, d\xi + i \int_0^\infty e^{-2\pi \xi (1 + i x)} \, d\xi = \frac{-i}{2\pi} \Big( \frac{1}{1 - ix} - \frac{1}{1 + ix} \Big) = \frac{x}{\pi (1 + x^2)} . $$
 Here $P + i H P = \frac{i}{\pi (x + i)}$, which is holomorphic in the upper half plane.
 
@@ -34,7 +34,7 @@ Then $\lVert H_\varepsilon f - H f \rVert_2 \to 0$ as $\varepsilon \to 0$. If $f
 :::
 
 ::: proof
-Let $k(y) = \frac{1}{\pi y}$ for $\varepsilon < |y| < \frac{1}{\varepsilon}$ and $k(y) = 0$ otherwise. Then $k \in L^1$, and $H_\varepsilon f = k * f$ lies in $L^1 \cap L^2$ by Young's inequality (@prop:lsp-young-convolution). Its transform is $\hat k \hat f$ by the convolution theorem of Chapter 5, so $\mathcal{F}(H_\varepsilon f) = \hat k \, \mathcal{F} f$ by part 2 of @thm:plch-plancherel. Since $k$ is odd,
+Let $k(y) = \frac{1}{\pi y}$ for $\varepsilon < |y| < \frac{1}{\varepsilon}$ and $k(y) = 0$ otherwise. Then $k \in L^1$, and $H_\varepsilon f = k * f$ lies in $L^1 \cap L^2$ by Young's inequality (@prop:lsp-young-convolution). Its transform is $\hat k \hat f$ by the convolution theorem (@thm:ftr-convolution), so $\mathcal{F}(H_\varepsilon f) = \hat k \, \mathcal{F} f$ by part 2 of @thm:plch-plancherel. Since $k$ is odd,
 $$ \hat k(\xi) = -\frac{2i}{\pi} \int_\varepsilon^{1/\varepsilon} \frac{\sin 2\pi y \xi}{y} \, dy = -\frac{2i}{\pi} \operatorname{sgn}(\xi) \int_{2\pi |\xi| \varepsilon}^{2\pi |\xi| / \varepsilon} \frac{\sin t}{t} \, dt . $$
 For $1 \le a < b$, integration by parts gives $\big| \int_a^b \frac{\sin t}{t} dt \big| \le \frac1a + \frac1b + \big( \frac1a - \frac1b \big) \le 2$. On $[0, 1]$ the integrand is at most $1$. So the integral over any interval in $(0, \infty)$ is at most $3$, and $|\hat k| \le \frac{6}{\pi} < 2$. For $\xi \ne 0$, $\hat k(\xi) \to m(\xi)$ by the Dirichlet integral (@prop:res-dirichlet-integral). By Plancherel's theorem,
 $$ \lVert H_\varepsilon f - H f \rVert_2^2 = \int |\hat k(\xi) - m(\xi)|^2 \, |\mathcal{F} f(\xi)|^2 \, d\xi , $$

@@ -11,7 +11,7 @@ Let $a > 0$. Find the transform of $\mathbf{1}_{[-a, a]}$, and deduce that $\int
 :::
 
 ::: exercise exr:plch-h3 {level=1}
-Show that $h_3(x) = 4\sqrt{2\pi} \, (4\pi x^3 - 3x) e^{-\pi x^2}$, and use the derivative rules of Chapter 5 to check that $\mathcal{F} h_3 = i h_3$.
+Show that $h_3(x) = 4\sqrt{2\pi} \, (4\pi x^3 - 3x) e^{-\pi x^2}$, and use the derivative rules of @prop:ftr-derivative to check that $\mathcal{F} h_3 = i h_3$.
 :::
 
 ::: exercise exr:plch-double {level=2}
@@ -46,7 +46,7 @@ Give a second proof of @thm:plch-schwartz. For $f \in \mathcal{S}(\mathbb{R}^n)$
 Let $f \in L^1(\mathbb{R}^n) \cap L^2(\mathbb{R}^n)$ and $g = A_f$. Prove that $\lVert \hat f \rVert_2 = \lVert f \rVert_2$ without @thm:plch-schwartz and @prop:plch-autocorrelation.
 
 1. Show that $g$ is continuous and integrable, and that $\hat g = |\hat f|^2$.
-2. Let $G_\delta(x) = \delta^{-n/2} e^{-\pi |x|^2 / \delta}$ be the Gauss kernel of Chapter 5, with $\hat G_\delta(\xi) = e^{-\pi \delta |\xi|^2}$. Show that $\int |\hat f|^2 \hat G_\delta = \int g \, G_\delta$.
+2. Let $G_\delta(x) = \delta^{-n/2} e^{-\pi |x|^2 / \delta}$ be the Gauss kernel of Chapter 5, with $\hat G_\delta(\xi) = e^{-\pi \delta |\xi|^2}$ (@eq:ftr-gauss-kernel). Show that $\int |\hat f|^2 \hat G_\delta = \int g \, G_\delta$.
 3. Let $\delta \to 0$ and conclude that $\lVert \hat f \rVert_2 = \lVert f \rVert_2$.
 :::
 
