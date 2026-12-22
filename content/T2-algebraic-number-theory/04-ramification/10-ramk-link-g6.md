@@ -13,7 +13,7 @@ In algebra the same map is the inclusion of the polynomial ring $\mathbb{C}[x]$ 
 Now put $\mathbb{Z} \subseteq \mathbb{Z}[i]$ beside it. The prime $p$ is a point of the base. Over $5 = (2 + i)(2 - i)$ there are two points, and over $2$ there is one point with $e = 2$, since $(2) = (1 + i)^2$. There is one difference. Over $3$ there is one point with $e = 1$, the prime $(3)$, and its residue field is larger, with $f = 2$ (@fig:ramk-branched). Over $\mathbb{C}$ this cannot occur, because every residue field $\mathbb{C}[y]/(y - b)$ is $\mathbb{C}$, and $\mathbb{C}$ has no larger finite extension.
 
 ::: figure fig:ramk-branched {fig=t2-ramk-branched width=0.95}
-On the left, the real points of $y^2 = x$ over the line of $x$, and the two points $y = \pm i$ over $x = -1$ as hollow points. The two sheets meet over $0$. On the right, the primes of $\mathbb{Z}[i]$ over $2, 3, 5, 7, 11, 13$. The sheets meet over $2$, and the large hollow points over $3$, $7$ and $11$ have $f = 2$.
+On the left, the real points of $y^2 = x$ over the line of $x$, and the two points $y = \pm i$ over $x = -1$ as hollow points. The two sheets meet over $0$. On the right, the primes of $\mathbb{Z}[i]$ over $2, 3, 5, 7, 11, 13$. The sheets meet over $2$, where $e = 2$. They also join at the large hollow points over $3$, $7$ and $11$, but there $e = 1$ and $f = 2$.
 :::
 
 The two theories agree in the following places.
@@ -23,7 +23,7 @@ The two theories agree in the following places.
 | below | point of $Y$ | prime $\mathfrak{p}$ of $K$ |
 | above | points of the fibre | primes $\mathfrak{P}$ over $\mathfrak{p}$ |
 | local number | multiplicity $e_p$ | $e(\mathfrak{P}/\mathfrak{p})$ and $f(\mathfrak{P}/\mathfrak{p})$ |
-| the sum | $\sum e_p = n$ (@thm:brc-degree) | $\sum ef = n$ (@thm:ramk-fundamental) |
+| the sum | $\sum e_p = n$ for compact $X$ and $Y$ (@thm:brc-degree) | $\sum ef = n$ (@thm:ramk-fundamental) |
 | exceptions | finitely many branch points, if $Y$ is compact | finitely many ramified primes |
 | their weight | $e_p - 1$ | exponent of $\mathfrak{P}$ in $\mathfrak{D}_{L/K}$ |
 

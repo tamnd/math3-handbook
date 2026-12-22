@@ -26,9 +26,9 @@ The function in the brackets is constant. If $w$ and $w'$ stay bounded as $r \to
 
 ## The heat kernel
 
-The heat kernel on $\mathbb{R}^n$ is the function
+The [[heat-kernel|heat kernel]] on $\mathbb{R}^n$ is the function
 $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad x \in \mathbb{R}^n , \; t > 0 . $$ {#eq:pht-kernel}
-N8 has its relative on the circle (@def:fwrk-heat-kernel). @fig:pht-scaling shows how the curves of @fig:pht-opening fall on one curve.
+N8 finds it by the Fourier transform (@def:fpde-heat-kernel), and has its relative on the circle (@def:fwrk-heat-kernel). @fig:pht-scaling shows how the curves of @fig:pht-opening fall on one curve.
 
 ::: figure fig:pht-scaling {fig=n9-pht-scaling width=0.95}
 (a) The kernel $K_t(x)$ for $n = 1$ and $t = \frac14, 1, 4$. (b) The same three curves with $\sqrt t \, K_t(x)$ drawn over $\frac{x}{\sqrt t}$. They are one curve, the profile $(4\pi)^{-1/2} e^{-y^2/4}$. The marks are values of the three curves.
@@ -56,7 +56,7 @@ By part 4, a drop that spreads for the time $s$ and then for the time $t$ has sp
 ::: example ex:pht-ink (How far is the ink?)
 By part 2 the mean of the squared distance from the start is $2nt$, or $2nkt$ with the diffusivity $k$. For small molecules in water, $k$ is about $10^{-9} \, \mathrm{m^2/s}$. In a thin tube, $n = 1$, the root of the mean square after one day is $\sqrt{2 \cdot 10^{-9} \cdot 86400} \, \mathrm{m} = 0.0131 \, \mathrm{m}$. After $100$ days it is $13$ centimeters. Over $10^{-5} \, \mathrm{m}$, the size of a cell, diffusion takes about $0.05 \, \mathrm{s}$. In a cup the ink spreads much faster, because the water moves.
 
-Half of the ink in the tube lies within $|x| \le 0.954 \sqrt{kt}$, and $90$ percent within $|x| \le 2.326 \sqrt{kt}$. These numbers solve $\int_{-r}^r K_1 \, dx = 0.5$ and $0.9$.
+Half of the ink in the tube lies within $|x| \le 0.954 \sqrt{kt}$, and $90$ percent within $|x| \le 2.326 \sqrt{kt}$. For $kt = 1$ these are the numbers $r$ with $\int_{-r}^r K_1 \, dx = 0.5$ and $0.9$.
 :::
 
 The ink has no true front. The distance $\sqrt{2kt}$ grows with the speed $\sqrt{k/(2t)}$, which is large at first and tends to $0$. For the transport equation of Chapter 2 the speed is constant.
