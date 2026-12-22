@@ -35,7 +35,7 @@ Một công thức ở **dạng chuẩn tuyển**, viết tắt DNF, khi nó là
 
 Ví dụ, $(p \vee \neg q) \wedge \neg r$ ở dạng CNF với hai mệnh đề tuyển, và $(p \wedge \neg q) \vee (\neg p \wedge q)$ ở dạng DNF. Một literal đơn lẻ ở cả hai dạng.
 
-Một phép gán chân trị thỏa một mệnh đề tuyển khi nó cho giá trị 1 ít nhất một literal của mệnh đề đó, và nó thỏa một CNF khi nó thỏa từng mệnh đề tuyển. Vậy thứ tự các literal trong một mệnh đề tuyển và các lần lặp lại không quan trọng, và điều tương tự đúng với các mệnh đề tuyển của một CNF. Các chương trình lưu một mệnh đề tuyển dưới dạng một tập literal và một CNF dưới dạng một tập mệnh đề tuyển. Theo cách nhìn này, mệnh đề tuyển rỗng không có literal nào và không phép gán nào thỏa nó, còn CNF không có mệnh đề tuyển nào thì được mọi phép gán thỏa.
+Một phép gán chân trị thỏa một mệnh đề tuyển khi nó cho giá trị 1 ít nhất một literal của mệnh đề tuyển đó, và nó thỏa một CNF khi nó thỏa từng mệnh đề tuyển. Vậy thứ tự các literal trong một mệnh đề tuyển và các lần lặp lại không quan trọng, và điều tương tự đúng với các mệnh đề tuyển của một CNF. Các chương trình lưu một mệnh đề tuyển dưới dạng một tập literal và một CNF dưới dạng một tập mệnh đề tuyển. Theo cách nhìn này, mệnh đề tuyển rỗng không có literal nào và không phép gán nào thỏa nó, còn CNF không có mệnh đề tuyển nào thì được mọi phép gán thỏa.
 
 ## Mọi công thức đều có cả hai dạng chuẩn
 
