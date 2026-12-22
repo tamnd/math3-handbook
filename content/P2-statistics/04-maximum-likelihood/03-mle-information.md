@@ -14,6 +14,9 @@ $$ S_n(\theta) = \ell_n'(\theta) = \sum_{i=1}^n \frac{\partial}{\partial\theta} 
 We write $S(\theta; x) = \frac{\partial}{\partial\theta} \ln f(x; \theta)$ for the score of one observation.
 :::
 
+::: lean def:mle-score
+:::
+
 ::: example ex:mle-poisson-score
 For Poisson counts, $\ln f(x; \lambda) = x \ln\lambda - \lambda - \ln x!$, so $S(\lambda; x) = \frac{x}{\lambda} - 1$ and $S_n(\lambda) = \frac{T}{\lambda} - n$ with $T = \sum_i x_i$. @fig:mle-score draws $S_{20}$ for five simulated samples of size 20 from the law with $\lambda = 3$. Each curve falls, and it crosses 0 at its own mean $\frac{T}{20}$: at 3.35, 2.6, 3.25, 2.8 and 3.3. At the true value $\lambda = 3$ the five scores are scattered around 0.
 :::
@@ -40,6 +43,9 @@ In the Poisson example, $E_\lambda S(\lambda; X) = \frac{E X}{\lambda} - 1 = 0$.
 The **Fisher information** of one observation is
 $$ I(\theta) = E_\theta \big[ S(\theta; X)^2 \big] = \operatorname{Var}_\theta S(\theta; X) . $$
 The information of a sample $X_1, \dots, X_n$ is $I_n(\theta) = \operatorname{Var}_\theta S_n(\theta)$.
+:::
+
+::: lean def:mle-fisher-information
 :::
 
 The two forms agree by @prop:mle-score-mean-zero. A large information means that the score varies strongly with the data. Then the slope of $\ell_n$ at $\theta$ is a sensitive signal, and the data separate $\theta$ well from its neighbours. The next theorem gives a second formula, which is often easier to compute and which ties the information to the curvature of $\ell$.

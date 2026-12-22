@@ -2,7 +2,7 @@
 title: NP-hard problems
 ---
 
-We translate Section 9.6 into the language of D12.
+We translate @sec:sprs-hardness into the language of D12.
 
 ## Sparse solutions and NP-hardness {#sec:sprs-d12-link link=D12}
 

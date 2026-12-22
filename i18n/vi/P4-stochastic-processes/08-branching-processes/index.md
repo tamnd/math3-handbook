@@ -1,7 +1,7 @@
 ---
 title: Quá trình phân nhánh
 source: content/P4-stochastic-processes/08-branching-processes/index.md
-source_hash: "641df366"
+source_hash: "91839bee"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,6 @@ Phần lớn các câu trả lời phụ thuộc vào một con số, số con t
 ::: figure fig:brp-map {fig=p4-brp-map width=1.0}
 Chương này trong một sơ đồ. Hàng trên có ba trường hợp của trung bình $m$, mỗi trường hợp với một công thức cho sự sống sót hoặc cho kích thước. Hàng dưới có ba phần của chương xét chung mọi trường hợp.
 :::
-
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy.
 
 ## Mục tiêu
 

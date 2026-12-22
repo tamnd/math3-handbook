@@ -1,7 +1,7 @@
 ---
 title: Siêu đồ thị và tính chất B
 source: content/D4-probabilistic-method/01-first-moment/03-fmm-property-b.md
-source_hash: "dc6796af"
+source_hash: "cfa4b486"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ Một đồ thị là một họ các tập 2 phần tử. Nhiều bài toán c�
 Một **siêu đồ thị** $H = (V, E)$ là một tập hữu hạn $V$ gồm các điểm, còn gọi là các đỉnh, cùng với một tập $E$ gồm các tập con khác rỗng của $V$, gọi là các cạnh. Cho $k \ge 1$. Siêu đồ thị $H$ là một **siêu đồ thị k-đều** khi mọi cạnh có đúng $k$ điểm. Một **siêu đồ thị đều** là một siêu đồ thị $k$-đều với một $k$ nào đó.
 :::
 
+::: lean def:fmm-hypergraph
+:::
+
 Một siêu đồ thị 2-đều là một đồ thị đơn. Các đường thẳng của mặt phẳng qua 7 điểm trong @fig:fmm-fano tạo thành một siêu đồ thị 3-đều với 7 cạnh. Mọi tập con $k$ phần tử của một tập $n$ điểm tạo thành siêu đồ thị $k$-đều đầy đủ, với $\binom{n}{k}$ cạnh.
 
 ::: definition def:fmm-property-b (Tính chất B)
 Một siêu đồ thị $H = (V, E)$ có **tính chất B** nếu có một cách tô $V$ bằng hai màu, đỏ và xanh, sao cho không cạnh nào đơn sắc. Một cách tô như vậy là tốt cho $H$.
 :::
 
+::: lean def:fmm-property-b
+:::
+
 Tên gọi này để vinh danh F. Bernstein (1908). Một đồ thị có tính chất B khi và chỉ khi nó là một [[bipartite-graph|đồ thị hai phía]]. Bỏ bớt cạnh vẫn bảo toàn tính chất B, nên ta hỏi một siêu đồ thị $k$-đều không có tính chất B có thể có ít cạnh đến mức nào.
 
 ::: definition def:fmm-m-k (Số $m(k)$)
 Với $k \ge 2$, cho $m(k)$ là số cạnh nhỏ nhất của một siêu đồ thị $k$-đều không có tính chất B.
+:::
+
+::: lean def:fmm-m-k
 :::
 
 Tam giác không có phép tô hai màu nào trên các đỉnh của nó mà mọi cạnh đều có đủ hai màu, và mọi đồ thị có nhiều nhất 2 cạnh là một rừng, nên là đồ thị hai phía. Vậy $m(2) = 3$. Siêu đồ thị $k$-đều đầy đủ trên $2k - 1$ điểm không có tính chất B: trong mọi cách tô, có một màu chiếm ít nhất $k$ điểm, và các điểm này chứa một cạnh. Vậy $m(k) \le \binom{2k-1}{k} < 4^k$.
@@ -40,6 +49,9 @@ $$
 \mathbb{E} X = |E| \, 2^{1-k} < 1.
 $$
 Theo @eq:fmm-first-moment, $\mathbb{P}(X = 0) > 0$. Vậy có một cách tô không có cạnh đơn sắc nào, và $H$ có tính chất B.
+:::
+
+::: lean thm:fmm-property-b-lower
 :::
 
 Chứng minh cho nhiều hơn một cách tô. Một cách tô ngẫu nhiên là tốt với xác suất ít nhất $1 - |E| \, 2^{1-k}$. Nếu ta rút các cách tô cho đến khi được một cách tốt, số lần rút có phân phối hình học, với trung bình nhiều nhất là $1/(1 - |E| \, 2^{1-k})$.

@@ -12,6 +12,9 @@ $$ L_n(\hat\theta) = \sup_{\theta \in \Theta} L_n(\theta) . $$
 When such a value exists for every possible sample and is chosen by a fixed rule $\hat\theta = t(x)$, the [[estimator]] $\hat\theta_n = t(X)$ is a **maximum likelihood estimator** of $\theta$, or MLE.
 :::
 
+::: lean def:mle-mle
+:::
+
 The definition asks for a global maximum. It does not say that the maximum exists or that it is unique. Both can fail, and @pit:mle-may-not-exist shows how. When $\Theta$ is an open set, $\ell_n$ is differentiable and $\hat\theta$ is an interior maximum, the gradient of $\ell_n$ vanishes at $\hat\theta$. This gives the likelihood equations $\nabla \ell_n(\theta) = 0$. A solution of these equations is a [[critical-point|critical point]]. It is the MLE only if it is a global maximum, which we check separately.
 
 ::: example ex:mle-bernoulli
@@ -62,6 +65,9 @@ If $\hat\theta$ is an MLE of $\theta$, then $g(\hat\theta)$ is an MLE of $g(\the
 
 ::: proof
 Let $\hat\gamma = g(\hat\theta)$. For any value $\gamma$, each $\theta$ with $g(\theta) = \gamma$ has $L_n(\theta) \le L_n(\hat\theta)$, so $L^*(\gamma) \le L_n(\hat\theta)$. And $\hat\theta$ is one of the $\theta$ with $g(\theta) = \hat\gamma$, so $L^*(\hat\gamma) \ge L_n(\hat\theta)$. Thus $L^*(\hat\gamma) = L_n(\hat\theta) \ge L^*(\gamma)$ for every $\gamma$.
+:::
+
+::: lean prop:mle-invariance
 :::
 
 So the MLE of $\sigma$ in @ex:mle-normal is $\sqrt{\hat\sigma^2} \approx 1.247$, and the MLE of the probability of no call in a minute, in @ex:mle-exponential-likelihood, is $e^{-\hat\lambda} = e^{-0.77} \approx 0.46$. Unbiased estimators have no such rule, as Chapter 3 showed for $S$ and $\sigma$ (@pit:pest-bias-not-invariant).

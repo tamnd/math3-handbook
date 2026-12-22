@@ -1,0 +1,11 @@
+key: mahler1933
+type: article
+authors: [Kurt Mahler]
+title: "Zur Approximation algebraischer Zahlen. I. (Über den größten Primteiler binärer Formen)"
+journal: Mathematische Annalen
+volume: 107
+year: 1933
+pages: 691-730
+doi: 10.1007/BF01448915
+open: false
+note: In German. Extends the approximation theorem of Thue and Siegel to p-adic absolute values. The finiteness of the solutions of x + y = 1 in rational numbers with given primes goes back to this paper.

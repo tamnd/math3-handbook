@@ -10,6 +10,9 @@ A computer stores text as strings of bits. A code of fixed length gives each of 
 A binary code gives each letter of an alphabet a nonempty word over $\{0, 1\}$, its code word. It is a **prefix code** if no code word is a prefix of another code word. For frequencies $f_1, \dots, f_n > 0$ of the letters and code words of lengths $\ell_1, \dots, \ell_n$, the cost of the code is $\sum_i f_i \ell_i$.
 :::
 
+::: lean def:grd-prefix-code
+:::
+
 A prefix code is a binary tree. Start at the root, and go to the left child for 0 and to the right child for 1. Each code word leads to a node, and the prefix condition says that no code word leads to an ancestor of another. So we may take the code words to be the leaves, and the length $\ell_i$ is the depth of the leaf $i$. To read a string, walk down from the root, output a letter at each leaf, and jump back to the root. The cost is the number of bits of a text in which the letter $i$ occurs $f_i$ times.
 
 An optimal tree is full: each inner node has two children. Indeed, if a node has one child, then that child and its subtree can move up one level. This shortens each code word below it and keeps the code a prefix code.
@@ -26,6 +29,9 @@ A prefix code with the lengths $\ell_1, \dots, \ell_n$ satisfies $\sum_i 2^{-\el
 Let $\ell = \max_i \ell_i$. A code word of length $\ell_i$ is a prefix of exactly $2^{\ell - \ell_i}$ words of length $\ell$. For a prefix code these sets of words are disjoint, since a word of length $\ell$ with two code words as prefixes would make the shorter one a prefix of the longer one. So $\sum_i 2^{\ell - \ell_i} \le 2^\ell$, and the inequality follows.
 
 For the converse, sort the lengths so that $\ell_1 \le \dots \le \ell_n$, and set $c_i = \sum_{k < i} 2^{-\ell_k}$. Then $c_i < 1$ and $c_i$ is a multiple of $2^{-\ell_i}$, since $\ell_k \le \ell_i$ for $k < i$. Let the code word $i$ be the $\ell_i$ binary digits of $c_i$ after the point. The binary fractions whose digits start with this word form the interval $[c_i, c_i + 2^{-\ell_i})$. These intervals are disjoint, as $c_{i+1} = c_i + 2^{-\ell_i}$. If the code word $i$ were a prefix of the code word $j$, then $c_j$ would lie in the interval of $i$. So the code is a prefix code.
+:::
+
+::: lean prop:grd-kraft
 :::
 
 For "abracadabra", the code $a = 0$, $b = 110$, $c = 100$, $d = 101$, $r = 111$ has the Kraft sum $\frac12 + 4 \cdot \frac18 = 1$, and its cost is $5 \cdot 1 + 6 \cdot 3 = 23$ bits. The sum is 1 for every full tree, since each inner node passes its weight on to its two children.

@@ -2143,3 +2143,196 @@
     vi: [định lý hữu hạn của Hermite]
   home: T2/05-geometry-of-numbers/08-geon-hermite
   prerequisites: [minkowski-convex-body-theorem, canonical-embedding-number-field]
+
+# T2 Algebraic Number Theory, Chapter 6
+- id: class-number-field
+  term:
+    en: class number of a number field
+    vi: số lớp của một trường số
+  forms:
+    en: [class number, class numbers, class numbers of number fields]
+    vi: [số lớp, các số lớp của trường số]
+  home: T2/06-class-group/02-fcls-finite
+  prerequisites: [ideal-class-group, ring-of-integers]
+  mathlib: NumberField.classNumber
+- id: finiteness-of-class-group
+  term:
+    en: finiteness of the class group
+    vi: tính hữu hạn của nhóm lớp
+  forms:
+    en: [finiteness of class groups]
+    vi: [tính hữu hạn của các nhóm lớp]
+  home: T2/06-class-group/02-fcls-finite
+  prerequisites: [ideal-class-group, minkowski-bound, norm-of-ideal]
+- id: class-group-relation-matrix
+  term:
+    en: relation matrix of a class group
+    vi: ma trận quan hệ của nhóm lớp
+  forms:
+    en: [relation matrices of class groups]
+    vi: [các ma trận quan hệ của nhóm lớp]
+  home: T2/06-class-group/04-fcls-machine
+  prerequisites: [ideal-class-group, finiteness-of-class-group, integer-smith-form]
+- id: s-integers
+  term:
+    en: S-integer
+    vi: số S-nguyên
+  forms:
+    en: [S-integers, ring of S-integers]
+    vi: [các số S-nguyên, vành các số S-nguyên]
+  home: T2/06-class-group/06-fcls-s-integers
+  prerequisites: [ring-of-integers, dedekind-domain, ring-localization, prime-of-number-field]
+- id: hurwitz-division-lemma
+  term:
+    en: Hurwitz's division lemma
+    vi: bổ đề chia của Hurwitz
+  forms:
+    en: [Hurwitz's lemma]
+    vi: [bổ đề Hurwitz]
+  home: T2/06-class-group/07-fcls-second-proof
+  prerequisites: [number-field, integral-basis, ring-of-integers]
+- id: logarithmic-embedding
+  term:
+    en: logarithmic embedding
+    vi: phép nhúng lôgarit
+  forms:
+    en: [logarithmic embeddings]
+    vi: [các phép nhúng lôgarit]
+  home: T2/07-unit-theorem/02-unth-log
+  prerequisites: [signature-number-field]
+  mathlib: NumberField.Units.logEmbedding
+- id: unit-lattice
+  term:
+    en: unit lattice
+    vi: dàn các phần tử khả nghịch
+  forms:
+    en: [unit lattices]
+    vi: [các dàn phần tử khả nghịch]
+  home: T2/07-unit-theorem/02-unth-log
+  prerequisites: [logarithmic-embedding, euclidean-lattice]
+  mathlib: NumberField.Units.unitLattice
+- id: dirichlet-unit-theorem
+  term:
+    en: Dirichlet's unit theorem
+    vi: định lý Dirichlet về các phần tử khả nghịch
+  forms:
+    en: [Dirichlet unit theorem]
+    vi: [định lý Dirichlet về phần tử khả nghịch]
+  home: T2/07-unit-theorem/03-unth-dirichlet
+  prerequisites: [unit-lattice, minkowski-convex-body-theorem]
+- id: fundamental-units
+  term:
+    en: system of fundamental units
+    vi: hệ phần tử khả nghịch cơ bản
+  forms:
+    en: [systems of fundamental units, fundamental unit, fundamental units]
+    vi: [các hệ phần tử khả nghịch cơ bản, phần tử khả nghịch cơ bản]
+  home: T2/07-unit-theorem/04-unth-regulator
+  prerequisites: [dirichlet-unit-theorem]
+  mathlib: NumberField.Units.fundSystem
+- id: regulator-number-field
+  term:
+    en: regulator of a number field
+    vi: số điều chỉnh của một trường số
+  forms:
+    en: [regulators of number fields, regulator]
+    vi: [các số điều chỉnh của trường số, số điều chỉnh]
+  home: T2/07-unit-theorem/04-unth-regulator
+  prerequisites: [fundamental-units, lattice-covolume]
+  mathlib: NumberField.Units.regulator
+- id: cm-field
+  term:
+    en: CM field
+    vi: trường CM
+  forms:
+    en: [CM fields]
+    vi: [các trường CM]
+  home: T2/07-unit-theorem/06-unth-cm
+  prerequisites: [totally-real-field]
+  mathlib: NumberField.IsCMField
+- id: s-unit
+  term:
+    en: S-unit
+    vi: phần tử S-khả nghịch
+  forms:
+    en: [S-units]
+    vi: [các phần tử S-khả nghịch]
+  home: T2/07-unit-theorem/07-unth-s-units
+  prerequisites: [dedekind-domain, dirichlet-unit-theorem]
+- id: s-unit-equation
+  term:
+    en: S-unit equation
+    vi: phương trình phần tử S-khả nghịch
+  forms:
+    en: [S-unit equations]
+    vi: [các phương trình phần tử S-khả nghịch]
+  home: T2/07-unit-theorem/07-unth-s-units
+  prerequisites: [s-unit]
+# T2 Algebraic Number Theory, Chapter 10
+- id: dirichlet-series
+  term:
+    en: Dirichlet series
+    vi: chuỗi Dirichlet
+  forms:
+    vi: [các chuỗi Dirichlet]
+  home: T2/10-dedekind-zeta/02-dzet-series
+  prerequisites: [series, absolute-convergence]
+  mathlib: LSeries
+- id: lipschitz-boundary-cover
+  term:
+    en: Lipschitz boundary
+    vi: biên Lipschitz
+  forms:
+    en: [Lipschitz boundaries]
+    vi: [các biên Lipschitz]
+  home: T2/10-dedekind-zeta/03-dzet-counting
+  prerequisites: [lipschitz-map]
+- id: ideal-counting-function
+  term:
+    en: ideal counting function
+    vi: hàm đếm iđêan
+  forms:
+    en: [ideal counting functions]
+    vi: [các hàm đếm iđêan]
+  home: T2/10-dedekind-zeta/04-dzet-ideals
+  prerequisites: [norm-of-ideal, ideal-class-group]
+- id: dedekind-zeta-function
+  term:
+    en: Dedekind zeta function
+    vi: hàm zeta Dedekind
+  forms:
+    en: [Dedekind zeta functions]
+    vi: [các hàm zeta Dedekind]
+  home: T2/10-dedekind-zeta/05-dzet-formula
+  prerequisites: [dirichlet-series, norm-of-ideal, number-field]
+  mathlib: NumberField.dedekindZeta
+- id: analytic-class-number-formula
+  term:
+    en: analytic class number formula
+    vi: công thức giải tích cho số lớp
+  forms:
+    en: [class number formula]
+    vi: [công thức số lớp]
+  home: T2/10-dedekind-zeta/05-dzet-formula
+  prerequisites: [dedekind-zeta-function, ideal-class-group, field-discriminant]
+  mathlib: NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT
+- id: dirichlet-l-function
+  term:
+    en: Dirichlet L-function
+    vi: hàm L Dirichlet
+  forms:
+    en: [Dirichlet L-functions]
+    vi: [các hàm L Dirichlet]
+  home: T2/10-dedekind-zeta/06-dzet-l-functions
+  prerequisites: [dirichlet-series, dirichlet-character]
+  mathlib: DirichletCharacter.LFunction
+- id: dirichlet-density
+  term:
+    en: Dirichlet density
+    vi: mật độ Dirichlet
+  forms:
+    en: [Dirichlet densities]
+    vi: [các mật độ Dirichlet]
+  home: T2/10-dedekind-zeta/08-dzet-density
+  prerequisites: [dirichlet-series, prime-number]
+  mathlib: NumberField.Set.HasDirichletDensity

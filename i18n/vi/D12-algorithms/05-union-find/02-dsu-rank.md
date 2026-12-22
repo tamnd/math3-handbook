@@ -1,7 +1,7 @@
 ---
 title: "Rừng và hợp theo hạng"
 source: content/D12-algorithms/05-union-find/02-dsu-rank.md
-source_hash: "a0a34d2c"
+source_hash: "c1dc8bc8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một phép nối làm không cẩn thận có thể dựng nên một đường
 
 ::: definition def:dsu-rank (Hạng và hợp theo hạng)
 Mỗi nút $x$ của một rừng các tập rời nhau có một số nguyên $\mathrm{rank}(x)$. $\mathrm{MakeSet}(x)$ đặt $\mathrm{rank}(x) = 0$. Một phép nối hai gốc $r$ và $s$ với **hợp theo hạng** làm gốc có hạng nhỏ hơn thành con của gốc kia. Nếu $\mathrm{rank}(r) = \mathrm{rank}(s)$, nó làm $s$ thành con của $r$ và cộng 1 vào $\mathrm{rank}(r)$.
+:::
+
+::: lean def:dsu-rank
 :::
 
 Khi không có nén đường đi, hạng của một nút là chiều cao của cây con của nó. Phép nén đường đi hạ chiều cao nhưng không thay đổi hạng, nên về sau hạng chỉ là một cận trên của chiều cao.
@@ -69,6 +72,9 @@ Với tính chất 1, dùng quy nạp theo các thao tác. Một phép nối là
 Với tính chất 3, phép nén đường đi không thay đổi tập nào, nên cây của một gốc chứa tập của gốc đó. Một gốc mới có hạng 0 và 1 nút. Một phép nối các gốc có hạng $a > b$ giữ hạng $a$ và thêm nút. Một phép nối hai gốc có hạng $r - 1$ cho hạng $r$ và ít nhất $2^{r-1} + 2^{r-1} = 2^r$ nút. Tính chất 4 suy ra từ đó, vì một nút có hạng $r$ đã có ít nhất $2^r$ nút trong cây của nó khi nó là gốc, và $2^r \le n$.
 :::
 
+::: lean prop:dsu-rank-properties
+:::
+
 Tính chất 1 làm mỗi đường đi tìm leo qua các hạng tăng thực sự, và tính chất 4 chặn các hạng. Vậy một lần tìm không có nén thăm nhiều nhất $\lfloor \log_2 n \rfloor + 1$ nút, và $m$ thao tác tốn $O(m \log n)$. @exr:dsu-log-path dựng một rừng trong đó một lần tìm tốn $\log_2 n + 1$ bước, nên cận này là chặt khi không có nén.
 
 Bổ đề tiếp theo đếm các nút của mỗi hạng. Nó là nền tảng của mọi cận với nén đường đi.
@@ -83,6 +89,9 @@ So sánh rừng $F$ với rừng $F'$ mà cùng các thao tác đó dựng nên 
 Trong $F'$, một nút chỉ thay đổi cây con của nó khi nó là gốc, và khi đó cây con chỉ lớn lên. Khi một nút $x$ nhận hạng $r$, nó là một gốc có ít nhất $2^r$ nút, theo tính chất 3. Vậy tại mỗi thời điểm về sau, cây con của $x$ trong $F'$ có ít nhất $2^r$ nút.
 
 Lấy hai nút khác nhau $x$ và $y$ có hạng $r$ tại một thời điểm. Không nút nào là tổ tiên của nút kia trong $F'$, vì hạng tăng thực sự dọc theo mỗi đường đi. Vậy các cây con của chúng trong $F'$ rời nhau. Có tất cả $n$ nút, nên có nhiều nhất $n / 2^r$ cây con rời nhau có ít nhất $2^r$ nút.
+:::
+
+::: lean lem:dsu-rank-count
 :::
 
 ::: check chk:dsu-rank

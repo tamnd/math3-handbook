@@ -10,8 +10,6 @@ Chapter 2 decided such questions with invariant measures. An invariant measure s
 The chapter in one diagram. Each row has a function of the state on the left and what it proves on the right, and the note at the arrow names the further condition or the method. Here $F$ is a finite set of states, and the drift of a function is its mean change in one step. The three rows in blue use the drift of a function $V \ge 0$.
 :::
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy, so their samples differ from those of the Go examples.
-
 ## Goals
 
 After this chapter you can:

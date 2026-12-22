@@ -1,7 +1,7 @@
 ---
 title: "Cặp ghép bằng luồng"
 source: content/D12-algorithms/09-network-flows/06-flw-matching.md
-source_hash: "34fa0edf"
+source_hash: "211f9ac0"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,6 +95,9 @@ Một đồ thị hai phía với các phần $U$ và $W$ có một cặp ghép 
 Nếu một cặp ghép phủ $U$, nó ánh xạ $X$ tới $|X|$ đỉnh khác nhau của $N(X)$. Ngược lại, giả sử không cặp ghép nào phủ $U$. Khi đó luồng cực đại của $N_G$, với khả năng thông qua $n + 1$ trên các cung $(u, w)$, có giá trị nhỏ hơn $|U|$. Cho $(S, T)$ là một lát cắt cực tiểu, nên $c(S, T) < |U|$, và cho $X = U \cap S$. Lát cắt không có cung thuận $(u, w)$ nào, nên $N(X) \subseteq W \cap S$. Do đó
 $$|U| > c(S, T) = |U \setminus X| + |W \cap S| \ge |U| - |X| + |N(X)|,$$
 và $|N(X)| < |X|$.
+:::
+
+::: lean prop:flw-hall
 :::
 
 Trong @fig:flw-matching, tập $X = \{u_2, u_4\}$ có $N(X) = \{v_1\}$, nên không cặp ghép nào phủ cả năm đỉnh bên trái, và cặp ghép lớn nhất có kích thước 4. @sec:flw-lean phát biểu định lý Hall theo dạng của Mathlib.

@@ -1,7 +1,7 @@
 ---
 title: Hình ảnh của các hàm phức
 source: content/N5-complex-analysis/01-holomorphic/08-hol-pictures.md
-source_hash: "9a67579b"
+source_hash: "d8f68d47"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Cho $f = u + iv$ chỉnh hình trên $U$, và cho $a \in U$ với $f'(a) \neq 0$
 
 ::: proof
 Theo @eq:hol-cauchy-riemann, các gradient là $\nabla u = (u_x, u_y)$ và $\nabla v = (v_x, v_y) = (-u_y, u_x)$. Tích vô hướng của chúng bằng $0$, và cả hai có độ dài $\sqrt{u_x^2 + u_y^2} = |f'(a)|$, khác $0$. Theo N2 (@cor:inv-level-set-graph và @prop:tangent-space-kernel), đường mức của một hàm qua một điểm trực giao với gradient của hàm tại đó, nên hai đường mức cắt nhau theo góc vuông.
+:::
+
+::: lean cor:hol-orthogonal-levels
 :::
 
 Hai hình cho thấy cùng một sự kiện. Một ánh xạ chỉnh hình với $f'(a) \neq 0$ quay mọi hướng tại $a$ cùng một góc, nên nó giữ nguyên góc giữa các đường cong. Chương 9 gọi các ánh xạ như vậy là bảo giác.

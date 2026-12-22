@@ -18,6 +18,9 @@ Suppose not. Then there are $s$, a point $w \in \mathbb{C}$ and $\varepsilon > 0
 If the extension has $h(a) \ne 0$, then $f = w + 1/h$ is holomorphic near $a$, and $a$ is removable for $f$. If $h(a) = 0$, then $h$ has a zero of finite order $m$ at $a$. By @prop:laur-reciprocal, $f - w = 1/h$ has a pole of order $m$ at $a$, and so does $f$, since $f$ and $f - w$ have the same principal part. In both cases $a$ is not an essential singularity, which contradicts the hypothesis.
 :::
 
+::: lean thm:laur-casorati-weierstrass
+:::
+
 Together with @thm:laur-riemann-removable and @thm:laur-pole-order, the theorem sorts the singularities by the behaviour of $|f|$ near $a$. The point $a$ is removable when $f$ is bounded near $a$, a pole when $|f(z)| \to \infty$, and essential when $f(z)$ has no limit in $\mathbb{C} \cup \{\infty\}$ as $z \to a$.
 
 ## The function $e^{1/z}$

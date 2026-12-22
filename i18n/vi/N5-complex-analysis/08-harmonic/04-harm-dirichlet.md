@@ -1,7 +1,7 @@
 ---
 title: Bài toán Dirichlet trong đĩa
 source: content/N5-complex-analysis/08-harmonic/04-harm-dirichlet.md
-source_hash: "70478b64"
+source_hash: "e95075a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ f(z) = \frac{1}{2\pi} \int_0^{2\pi} \frac{e^{it} + z}{e^{it} - z} \, u(e^{it}
 
 ::: proof
 Cả hai vế đều chỉnh hình trên $\mathbb{D}$. Theo @thm:harm-poisson-formula và @eq:harm-herglotz chúng có cùng phần thực $u$. Hiệu của chúng có phần thực bằng $0$, nên nó là một hằng số thuần ảo theo @prop:hol-modulus-constant. Tại $z = 0$ tích phân là trung bình của $u$, tức là $\operatorname{Re} f(0)$. Vậy hiệu bằng $0$ tại $z = 0$.
+:::
+
+::: lean prop:harm-schwarz-formula
 :::
 
 Ví dụ, cho $u(e^{it}) = \cos t$. Khai triển $\frac{e^{it} + z}{e^{it} - z} = 1 + 2 \sum_{n \ge 1} z^n e^{-int}$ và lấy tích phân từng số hạng với $\cos t$. Chỉ còn số hạng với $n = 1$, và tích phân bằng $z$. Vậy các hàm chỉnh hình có phần thực $\cos t$ trên đường tròn là $z + ic$ với $c$ thực.

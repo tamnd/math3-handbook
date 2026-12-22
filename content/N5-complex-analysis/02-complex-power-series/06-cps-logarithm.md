@@ -72,6 +72,9 @@ $$ L(e^{it}) = it + 2\pi i \, k(t) $$
 for an integer $k(t)$. The function $k(t) = (L(e^{it}) - it)/(2\pi i)$ is continuous on the interval $[0, 2\pi]$ and has integer values, so it is constant by @prop:mcon-constant. But $e^{i \cdot 0} = e^{2\pi i}$, so $L(e^{i \cdot 0}) = L(e^{2\pi i})$, that is $2\pi i \, k(0) = 2\pi i + 2\pi i \, k(2\pi)$. This gives $k(0) = 1 + k(2\pi)$, a contradiction.
 :::
 
+::: lean prop:cps-no-global-log
+:::
+
 Chapter 3 shows that a branch exists on each region without holes that does not contain $0$.
 
 ## The series of $\operatorname{Log}(1 + z)$

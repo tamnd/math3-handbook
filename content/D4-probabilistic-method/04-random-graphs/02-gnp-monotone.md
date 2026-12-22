@@ -15,6 +15,9 @@ Let $Q$ be a property of graphs on $[n]$ that is closed under isomorphism: if $G
 A sequence $Q = (Q_n)$ is increasing, decreasing or nontrivial when $Q_n$ is, for all large $n$.
 :::
 
+::: lean def:gnp-monotone
+:::
+
 Containing a triangle and being connected are increasing, or an [increasing graph property]{.idx}, and being triangle-free is decreasing. A nontrivial increasing property contains $K_n$ but not the empty graph.
 
 ## The coupling of all G(n, p) at once
@@ -55,6 +58,9 @@ Let $Q = (Q_n)$ be a nontrivial increasing property. A function $p^* = p^*(n)$ w
 
 1. if $p / p^* \to 0$, then $\mathbb{P}_p(Q_n) \to 0$;
 2. if $p / p^* \to \infty$, then $\mathbb{P}_p(Q_n) \to 1$.
+:::
+
+::: lean def:gnp-threshold
 :::
 
 A threshold is an order of size: with $p^*$, each $a p^*$ for a constant $a > 0$ is a threshold too.

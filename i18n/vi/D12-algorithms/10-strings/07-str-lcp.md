@@ -1,7 +1,7 @@
 ---
 title: "Mảng lcp"
 source: content/D12-algorithms/10-strings/07-str-lcp.md
-source_hash: "19b2eb7e"
+source_hash: "40c5a2f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Các hậu tố đứng cạnh nhau trong mảng hậu tố có chung những ti
 ::: definition def:str-lcp (Mảng lcp)
 Cho $\mathrm{sa}$ là mảng hậu tố của một từ $s$ có độ dài $n$. **Mảng lcp** của $s$ được cho bởi $\mathrm{lcp}[0] = 0$ và
 $$ \mathrm{lcp}[i] = \operatorname{lcp}\bigl(s[\mathrm{sa}[i-1]:], \, s[\mathrm{sa}[i]:]\bigr) \quad \text{với } 1 \le i < n . $$
+:::
+
+::: lean def:str-lcp
 :::
 
 Với banana, mảng là $(0, 1, 3, 0, 0, 2)$, như trong @fig:str-suffix-array. Phần tử lớn nhất, 3, thuộc về ana và anana, và ana là từ con dài nhất của banana xuất hiện hai lần. Điều này đúng trong trường hợp tổng quát. Một từ con xuất hiện tại hai vị trí $i$ và $j$ là một tiền tố chung của $s[i:]$ và $s[j:]$. Mọi hậu tố nằm giữa hai hậu tố này theo thứ tự đã sắp xếp đều có chung tiền tố đó, nên hai hậu tố đứng cạnh nhau cũng có chung nó. Vậy từ con lặp lại dài nhất của $s$ có độ dài $\max_i \mathrm{lcp}[i]$, và nó bắt đầu tại $\mathrm{sa}[i]$ với một $i$ mà tại đó giá trị lớn nhất đạt được.

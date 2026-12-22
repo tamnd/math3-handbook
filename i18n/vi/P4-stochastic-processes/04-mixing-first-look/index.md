@@ -1,7 +1,7 @@
 ---
 title: Bước đầu về sự trộn
 source: content/P4-stochastic-processes/04-mixing-first-look/index.md
-source_hash: "c550e1a1"
+source_hash: "6acf23e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,6 @@ Chương có hai loại công cụ (@fig:mixt-map). Một phép ghép cặp hay 
 ::: figure fig:mixt-map {fig=p4-mixt-map width=1.0}
 Toàn bộ chương trong một sơ đồ. Mỗi hàng có một công cụ, cận mà nó cho, và các xích mà chương áp dụng nó. Các công cụ màu xanh là các thời điểm ngẫu nhiên, còn các công cụ màu cam là các con số của ma trận chuyển. Bất đẳng thức Cheeger nối hai công cụ cuối.
 :::
-
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy.
 
 ## Mục tiêu
 

@@ -1,7 +1,7 @@
 ---
 title: Tính chuẩn tiệm cận
 source: content/P2-statistics/04-maximum-likelihood/06-mle-asymptotic.md
-source_hash: "5b1814a6"
+source_hash: "cdeb23fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Tính vững nói rằng MLE tiến gần tới $\theta_0$. Để có một sai 
 ::: definition def:mle-asymptotic-normal (Ước lượng chuẩn tiệm cận)
 Một dãy các ước lượng $\hat\theta_n$ là một **ước lượng chuẩn tiệm cận** của $\theta$ với phương sai tiệm cận $v(\theta) > 0$ khi
 $$ \sqrt n \, (\hat\theta_n - \theta) \to \mathcal N(0, v(\theta)) \quad \text{theo phân phối dưới } P_\theta , \text{ với mọi } \theta \in \Theta . $$
+:::
+
+::: lean def:mle-asymptotic-normal
 :::
 
 Trung bình mẫu của một phân phối có phương sai $\sigma^2$ là chuẩn tiệm cận với $v = \sigma^2$, theo định lý giới hạn trung tâm (@thm:clt). Một ước lượng chuẩn tiệm cận thì vững, vì $\hat\theta_n - \theta = \frac{1}{\sqrt n} \cdot \sqrt n(\hat\theta_n - \theta)$ dần tới 0 theo xác suất.

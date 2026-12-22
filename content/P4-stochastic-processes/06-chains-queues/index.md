@@ -10,7 +10,7 @@ The number of callers, waiting or in service, over a simulated day of ten hours 
 
 P3 built such chains for finite sets of states, from a jump chain and exponential clocks. This chapter works on countable sets. Then a new effect appears: the chain can make infinitely many jumps in a finite time. The second half applies the theory to queues with many servers and to networks of queues.
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy. All data of this chapter are simulated.
+All data of this chapter are simulated.
 
 ## Goals
 

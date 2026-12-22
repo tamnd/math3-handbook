@@ -1,7 +1,7 @@
 ---
 title: "Phép quy dẫn thời gian đa thức"
 source: content/D12-algorithms/11-np-reductions/04-npc-reductions.md
-source_hash: "466e6928"
+source_hash: "22c5c677"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$
 x \in A \iff f(x) \in B .
 $$
 Nếu có một hàm như vậy, viết $A \le_p B$.
+:::
+
+::: lean def:npc-reduction
 :::
 
 @fig:npc-reduction vẽ định nghĩa này. Để chứng minh rằng $f$ là một phép quy dẫn, cần chỉ ra ba điều: $f$ mất thời gian đa thức; một thể hiện có đi tới một thể hiện có; và một thể hiện không đi tới một thể hiện không. Điều cuối thường được chỉ ra ở dạng phản đảo: nếu $f(x) \in B$, thì $x \in A$. Phép quy dẫn không cần biết liệu $x \in A$ hay không. Nó chỉ dựng $f(x)$.
@@ -56,6 +59,9 @@ Các phép quy dẫn đầu tiên đến từ D1. Một tập $S$ các đỉnh l
 $G$ có một tập độc lập gồm $k$ đỉnh khi và chỉ khi $\overline G$ có một clique gồm $k$ đỉnh, theo nhận xét ở trên. Đồ thị bù của đồ thị bù là $G$, nên điều tương tự đúng khi đổi vai trò. Việc lật các phần tử ngoài đường chéo của ma trận kề mất $O(n^2)$ bước.
 :::
 
+::: lean prop:npc-independent-clique
+:::
+
 @fig:npc-complement cho thấy một ví dụ. Hàm Go chỉ có một dòng.
 
 ::: figure fig:npc-complement {fig=d12-npc-complement width=0.8}
@@ -74,6 +80,9 @@ Một tập $S$ các đỉnh của $G$ là độc lập khi và chỉ khi $V \se
 
 ::: proof
 $S$ là độc lập khi và chỉ khi không cạnh nào có cả hai đầu trong $S$, tức là mọi cạnh có một đầu trong $V \setminus S$. Vậy $G$ có một tập độc lập gồm $k$ đỉnh khi và chỉ khi nó có một phủ đỉnh gồm $n - k$ đỉnh. Một phủ có ít đỉnh hơn có thể làm lớn hơn bằng cách thêm đỉnh, nên “nhiều nhất $n - k$” cho cùng câu trả lời. Ánh xạ tính $n - k$ và sao chép $G$.
+:::
+
+::: lean prop:npc-cover-independent
 :::
 
 Các phép thử kiểm tra cả hai mệnh đề trên mọi đồ thị có nhiều nhất 6 đỉnh, bằng một phép tìm kiếm qua mọi tập con.

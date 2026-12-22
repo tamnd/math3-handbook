@@ -1,7 +1,7 @@
 ---
 title: Cách dựng chuyển động Brown
 source: content/P4-stochastic-processes/10-brownian-construction/index.md
-source_hash: "f55ed9f1"
+source_hash: "93347d88"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,8 +15,6 @@ Một quỹ đạo Brown mô phỏng trên ba lưới, với hạt giống numpy
 Một hình vẽ trên lưới không phải là một chứng minh. Các phân phối của các giá trị tại hữu hạn thời điểm không quyết định được các quỹ đạo có liên tục hay không. Chương 1 đã dừng lại ở đó: quá trình của nó có các phân phối đúng, nhưng về các quỹ đạo của nó thì ta không biết gì.
 
 Chương này lấp khoảng trống đó. Công cụ chính là một định lý của Kolmogorov và Chentsov. Nếu các số gia của một quá trình đủ nhỏ theo trung bình, thì có thể sửa quá trình trên các tập có độ đo không để các quỹ đạo của nó liên tục. Cùng với Chương 1, định lý này cho ta chuyển động Brown, và nó cho biết các quỹ đạo có thể gồ ghề đến mức nào. Một chuỗi ngẫu nhiên các hàm sin cho ta chuyển động Brown thêm một lần nữa. Cùng phương pháp đó áp dụng được trong nhiều chiều, cho các mặt ngẫu nhiên và cho các quá trình Gauss khác.
-
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy.
 
 ## Mục tiêu
 

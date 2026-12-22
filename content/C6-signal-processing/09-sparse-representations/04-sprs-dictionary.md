@@ -11,7 +11,7 @@ $$ \text{minimize } \lVert x \rVert_0 \quad \text{subject to} \quad Ax = y . $$ 
 
 The columns of a dictionary are also called its *atoms*. For $N > m$ the null space of $A$ has the dimension $N - m > 0$, so each $y$ has infinitely many representations. For example, with the columns $(1, 0)$, $(0, 1)$ and $\frac{1}{\sqrt2}(1, 1)$ the vector $(2, 2)$ has the representations $(2, 2, 0)$ and $(0, 0, 2\sqrt2)$, among others. The second one is the sparsest.
 
-In the words of Section 6.4 a dictionary is a frame. Its canonical dual frame gives the representation with the smallest Euclidean norm, which is seldom sparse.
+In the words of @sec:tfrq-frames a dictionary is a frame. Its canonical dual frame gives the representation with the smallest Euclidean norm, which is seldom sparse.
 
 ## When is a sparse representation unique?
 
@@ -77,7 +77,7 @@ The bound can be attained (@exr:sprs-three-vectors). For $m = 64$ and $N = 128$ 
 ::: example ex:sprs-spikes-cosines (Spikes and cosines)
 Let the columns be the unit vectors $e_0, \dots, e_{m-1}$ of $\mathbb{R}^m$ and the vectors
 $$ c_k(n) = \sqrt{\tfrac2m} \cos\!\Big( \frac{\pi k (n + \frac12)}{m} \Big) \quad (1 \le k < m) , \qquad c_0(n) = \tfrac{1}{\sqrt m} . $$ {#eq:sprs-cosines}
-The vectors $c_k$ form an orthonormal basis of $\mathbb{R}^m$, the cosine basis that Section 8.7 uses for pictures. Let $m$ be a power of $2$. Then the largest product is $\mu = \sqrt{\frac2m} \cos \frac{\pi}{2m}$, at $n = 0$ and $k = 1$ among other places. @fig:sprs-coherence shows $m = 16$, where $\mu = 0.35185$.
+The vectors $c_k$ form an orthonormal basis of $\mathbb{R}^m$, the cosine basis that @sec:imgp-jpeg uses for pictures. Let $m$ be a power of $2$. Then the largest product is $\mu = \sqrt{\frac2m} \cos \frac{\pi}{2m}$, at $n = 0$ and $k = 1$ among other places. @fig:sprs-coherence shows $m = 16$, where $\mu = 0.35185$.
 
 For $m = 64$, $\mu = 0.17672$ and $\frac12 (1 + \frac1\mu) = 3.33$. So a representation with at most $3$ nonzero entries is the only sparsest one.
 :::
