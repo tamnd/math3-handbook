@@ -52,7 +52,7 @@ Một đa thức $g \in \mathbb{Z}[x]$ có bậc dương cho một đường con
 - Theo môđun $5$, $x^2 + 1 = (x - 2)(x - 3)$, và đường cong cắt thớ tại hai điểm $(5, x - 2)$ và $(5, x - 3)$.
 - Theo môđun $7$, $x^2 + 1$ không có nghiệm, và đường cong cắt thớ tại đúng một điểm $(7, x^2 + 1)$.
 
-Đây là ba cách một số nguyên tố hành xử trong các số nguyên Gauss, vì $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$. Số nguyên tố $2$ rẽ nhánh, $3$ và $7$ vẫn nguyên tố, còn $5 = (2 + i)(2 - i)$ phân rã. Chương 10 sẽ quay lại điều này.
+Đây là ba cách một số nguyên tố hành xử trong các số nguyên Gauss, vì $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$. Số nguyên tố $2$ phân nhánh, $3$ và $7$ vẫn nguyên tố, còn $5 = (2 + i)(2 - i)$ phân rã. Chương 10 sẽ quay lại điều này.
 
 Với $p$ nhỏ, một phép tìm kiếm trên các đa thức monic phân tích $\bar{g}$ và tìm ra các điểm này.
 

@@ -10,7 +10,7 @@ $$ \lVert f \rVert_{\alpha, \beta} = \sup_{x \in \mathbb{R}^n} \big| x^\alpha \,
 for all multi-indices $\alpha$ and $\beta$. Its elements are the **rapidly decreasing functions**. A sequence $f_k$ converges to $f$ in $\mathcal{S}(\mathbb{R}^n)$ when $\lVert f_k - f \rVert_{\alpha, \beta} \to 0$ for all $\alpha$ and $\beta$.
 :::
 
-The quantities $\lVert \cdot \rVert_{\alpha, \beta}$ are the Schwartz seminorms. Each is a seminorm, and together they separate the functions. N7 Chapter 12 studies spaces with such a family of seminorms in general. Here we need only the convergence of sequences that they define. A linear map $T$ of $\mathcal{S}(\mathbb{R}^n)$ into itself is continuous when each $\lVert Tf \rVert_{\alpha, \beta}$ is at most a constant times a finite sum of seminorms of $f$. Then $f_k \to f$ implies $T f_k \to T f$.
+The quantities $\lVert \cdot \rVert_{\alpha, \beta}$ are the Schwartz seminorms. Each is a seminorm, and together they separate the functions. N7 Chapter 12 studies spaces with such a family of seminorms in general (@def:lcvx-locally-convex). Here we need only the convergence of sequences that they define. A linear map $T$ of $\mathcal{S}(\mathbb{R}^n)$ into itself is continuous when each $\lVert Tf \rVert_{\alpha, \beta}$ is at most a constant times a finite sum of seminorms of $f$. Then $f_k \to f$ implies $T f_k \to T f$.
 
 The condition says that $\partial^\beta f(x)$ decays faster than any power of $|x|$. Since $(1 + |x|^2)^N$ is a finite sum of monomials $x^{2\alpha}$, and $|x^\alpha| \le (1 + |x|^2)^{|\alpha|}$, it is equivalent to
 $$ \sup_{x} \, (1 + |x|^2)^N |\partial^\beta f(x)| < \infty \quad \text{for all } N \text{ and } \beta . $$ {#eq:ftr-schwartz-weight}
