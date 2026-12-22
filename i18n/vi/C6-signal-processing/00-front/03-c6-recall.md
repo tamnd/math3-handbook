@@ -1,7 +1,7 @@
 ---
 title: "Những gì C6 nhắc lại từ các cuốn trước"
 source: content/C6-signal-processing/00-front/03-c6-recall.md
-source_hash: "3db335d0"
+source_hash: "408939c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,10 @@ Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và ph�
 **Thời gian và tần số cùng lúc.** Biến đổi Fourier thời gian ngắn của $f$ với cửa sổ $g$ là $V_g f(x, \xi) = \int f(t)\, \overline{g(t - x)}\, e^{-2\pi i t\xi}\, dt$ (@def:uncp-stft). Với $f, g \in L^2(\mathbb{R})$, tích phân của $|V_g f|^2$ trên mặt phẳng là $\|f\|^2 \|g\|^2$ (@prop:uncp-stft-inversion). N8 chủ yếu làm việc với một cửa sổ Gauss, và Chương 6 lấy một cửa sổ tổng quát.
 
 ## Dùng từ Chương 7 trở đi
+
+**Giới hạn dưới dấu tích phân.** Bổ đề Fatou nói rằng với các hàm đo được $f_n \ge 0$, tích phân của $\liminf f_n$ không vượt quá giới hạn dưới của các tích phân (@thm:mct-fatou). Nếu $f_n \to f$ hầu khắp nơi và một hàm khả tích chặn mọi $|f_n|$, thì $\int f_n \to \int f$ (@thm:mct-dominated). Chương 7 dùng cả hai khi dựng một hàm từ một bộ lọc, như giới hạn của một tích.
+
+**Đạo hàm và mômen.** Nếu $f$ và $x f$ khả tích trên đường thẳng, thì $\hat f$ có đạo hàm liên tục là $\widehat{g}$ với $g(x) = -2\pi i x f(x)$ (@prop:ftr-derivative). Một hàm khả tích trên đường tròn được xác định hầu khắp nơi bởi các hệ số Fourier của nó (@thm:fser-uniqueness).
 
 **Hệ Haar.** Các hàm Haar lập thành một hệ trực chuẩn đầy đủ của $L^2[0, 1]$, và một tổng riêng đến một thang mịn cho các trung bình trên những khoảng ngắn (@prop:hilb-haar-complete). Chương 7 chuyển chúng ra cả đường thẳng.
 
