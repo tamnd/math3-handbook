@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.03pt" height="125.25pt" viewBox="0 0 258.03 125.25">
 <!-- figure a7-intx-going-up from figs/A7/a7-intx-going-up.py, function going_up; fig:intx-going-up -->
-<metadata id="m3-figure">{"name": "a7-intx-going-up", "source": "figs/A7/a7-intx-going-up.py", "function": "going_up", "labels": ["fig:intx-going-up"], "sha256": "40cb48da488ea4ed94bb130c2f93f0e1006de4bb6c0a5be05dd9d6c96e1edb0e", "alt": "Two columns of primes. Left, Z[x]: (0), (x) and (x, 5) from bottom to top, joined by upward lines. Right, Z[i][x]: (0) and (x), then (x, 2 + i) and (x, 2 - i) side by side at the top. Accent arrows go up the right column, numbered 1 and 2, and dashed lines join each prime on the right to the prime on the left below it."}</metadata>
+<metadata id="m3-figure">{"name": "a7-intx-going-up", "source": "figs/A7/a7-intx-going-up.py", "function": "going_up", "labels": ["fig:intx-going-up"], "sha256": "0af7a9aac895ea49eef62d4960d7ebcff21edcfd6872dc70993da406af03d977", "alt": "Two columns of primes. Left, Z[x]: (0), (x) and (x, 5) from bottom to top, joined by upward lines. Right, Z[i][x]: (0) and (x), then (x, 2 + i) and (x, 2 - i) side by side at the top. Accent arrows go up the right column, numbered 1 and 2, and dashed lines join each prime on the right to the prime on the left below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,7 +60,7 @@
 <path fill="#962c54" stroke-width="0.794" stroke="#962c54" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0, -0.994, -0.994, 0, 152.66, 61.698)"/>
 <path fill="none" stroke-width="0.797" stroke="#962c54" stroke-miterlimit="10" d="M 161.24 -44.08 L 161.24 -14.43 " transform="matrix(0.994, 0, 0, -0.994, -7.617, 1.456)"/>
 <path fill="#962c54" stroke-width="0.794" stroke="#962c54" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0, -0.994, -0.994, 0, 152.66, 17.655)"/>
-<path fill="none" stroke-width="0.498" stroke="#cb96a9" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 188.34 -42.61 L 226.74 -9.61 " transform="matrix(0.994, 0, 0, -0.994, -7.617, 1.456)"/>
+<path fill="none" stroke-width="0.498" stroke="#cb96a9" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 165.18 -45.58 L 226.74 -9.61 " transform="matrix(0.994, 0, 0, -0.994, -7.617, 1.456)"/>
 <path fill="#1f2328" d="M 27.06 95.23 C 27.06 94.3 26.31 93.55 25.38 93.55 C 24.45 93.55 23.7 94.3 23.7 95.23 C 23.7 96.16 24.45 96.92 25.38 96.92 C 26.31 96.92 27.06 96.16 27.06 95.23 Z M 27.06 95.23 "/>
 <path fill="#1f2328" d="M 27.06 51.16 C 27.06 50.23 26.31 49.48 25.38 49.48 C 24.45 49.48 23.7 50.23 23.7 51.16 C 23.7 52.09 24.45 52.84 25.38 52.84 C 26.31 52.84 27.06 52.09 27.06 51.16 Z M 27.06 51.16 "/>
 <path fill="#1f2328" d="M 27.06 7.09 C 27.06 6.16 26.31 5.41 25.38 5.41 C 24.45 5.41 23.7 6.16 23.7 7.09 C 23.7 8.02 24.45 8.77 25.38 8.77 C 26.31 8.77 27.06 8.02 27.06 7.09 Z M 27.06 7.09 "/>

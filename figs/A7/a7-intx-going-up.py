@@ -43,6 +43,6 @@ def going_up(c):
         c.arrow((RX, YS[k - 1] + 0.12), (RX, YS[k] - 0.12), color=COL, width=0.8)
         c.label((RX + 0.06, (YS[k - 1] + YS[k]) / 2), str(k), pos="right", size="scriptsize", color="muted")
     c.point((RX + 1.4, 1.8), "(x, 2 - i)", pos="right", color=COL, hollow=True, size="footnotesize")
-    c.segment((RX + 0.55, 1.05), (RX + 1.33, 1.72), color=tint(COL, 0.5), width=0.5, dash="dotted")
+    c.segment((RX + 0.08, 0.99), (RX + 1.33, 1.72), color=tint(COL, 0.5), width=0.5, dash="dotted")
     c.label((LX, -0.3), r"\mathbb{Z}[x]", pos="below", size="footnotesize", color="muted")
     c.label((RX, -0.3), r"\mathbb{Z}[i][x]", pos="below", size="footnotesize", color="muted")

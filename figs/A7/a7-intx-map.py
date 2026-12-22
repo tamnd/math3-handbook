@@ -19,7 +19,7 @@ assert all((F(a, b) ** 2).denominator > 1 for a in range(-30, 31) for b in range
 
 ALT = ("Six rounded boxes. Top row: finite algebra, with arrows both ways to integral extension, the return arrow "
        "marked finitely generated. Below integral extension: lying over, going up, incomparability, and below that "
-       "dim B = dim A. Below finite algebra: A integrally closed, with an arrow to going down, marked B a domain.")
+       "dim B = dim A. Below finite algebra: A integrally closed, with an arrow to going down, marked B integral, a domain.")
 
 COL = "accent"
 BOX = {"fin": (1.1, 2.3, 1.9, "finite algebra"), "int": (4.4, 2.3, 2.0, "integral extension"),

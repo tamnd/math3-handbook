@@ -16,6 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
+| $\overline{A}$ | the integral closure of a domain $A$ in its field of fractions | @sec:intx-closure |
 | $\mathcal{O}$ | the integral closure of $\mathbb{Z}$ in $\mathbb{Q}(\sqrt d)$ | @sec:intx-closure |
 | $\operatorname{disc}(w_1, \dots, w_n)$ | the discriminant of a basis, $\det(\operatorname{Tr}(w_i w_j))$ | @sec:intx-finite |
-| $\mathcal{O}_L$ | the ring of integers of a number field $L$ | @sec:intx-finite |
+| $\mathcal{O}_L$ | the ring of integers of a number field $L$ | @sec:intx-closure |

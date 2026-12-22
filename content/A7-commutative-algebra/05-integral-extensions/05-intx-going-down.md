@@ -15,7 +15,7 @@ for some $n \ge 1$ and $a_1, \dots, a_n \in I$.
 :::
 
 ::: proof
-Write $y = c_1 b_1 + \dots + c_m b_m$ with $c_k \in I$ and $b_k \in B$. By part 2 of @prop:intx-tower, $M = A[b_1, \dots, b_m]$ is a finite $A$-module, and $yM \subseteq IM$. @lem:intx-determinant-trick, for multiplication by $y$, gives $a_1, \dots, a_n \in I$ with $(y^n + a_1 y^{n-1} + \dots + a_n) M = 0$. Since $1 \in M$, this is @eq:intx-ideal-equation.
+Write $y = c_1 b_1 + \dots + c_m b_m$ with $c_l \in I$ and $b_l \in B$. By part 2 of @prop:intx-tower, $M = A[b_1, \dots, b_m]$ is a finite $A$-module, and $yM \subseteq IM$. @lem:intx-determinant-trick, for multiplication by $y$, gives $a_1, \dots, a_n \in I$ with $(y^n + a_1 y^{n-1} + \dots + a_n) M = 0$. Since $1 \in M$, this is @eq:intx-ideal-equation.
 :::
 
 ::: lemma lem:intx-minpoly-ideal (Minimal polynomials over a prime)
@@ -24,7 +24,7 @@ $$ m_y = x^r + u_1 x^{r-1} + \dots + u_r \quad \text{with } u_1, \dots, u_r \in 
 :::
 
 ::: proof
-By @lem:intx-minpoly, $m_y$ lies in $A[x]$. Let $y_1, \dots, y_r$ be its roots in a splitting field over $L$, the conjugates of $y$ over $K$. Since $m_y$ divides the polynomial of @eq:intx-ideal-equation, each $y_j$ satisfies @eq:intx-ideal-equation. By part 2 of @prop:intx-tower, $C = A[y_1, \dots, y_r]$ is a finite $A$-module. Each $y_j^n = -(a_1 y_j^{n-1} + \dots + a_n)$ lies in $\mathfrak{p}C$, so $y_j$ lies in the radical of $\mathfrak{p}C$. Each $u_i$ is, up to sign, a polynomial in the $y_j$ with integer coefficients and no constant term. So $u_i$ lies in the radical too, and $c = u_i^k \in \mathfrak{p}C$ for some $k$. By @lem:intx-ideal-integral for $A \subseteq C$, $c^N = -(e_1 c^{N-1} + \dots + e_N)$ with $e_j \in \mathfrak{p}$. Since $c \in A$, the right side lies in $\mathfrak{p}$. So $c^N \in \mathfrak{p}$, and $u_i \in \mathfrak{p}$ since $\mathfrak{p}$ is prime.
+By @lem:intx-minpoly, $m_y$ lies in $A[x]$. Let $y_1, \dots, y_r$ be its roots in a splitting field over $L$, the conjugates of $y$ over $K$. Since $m_y$ divides the polynomial of @eq:intx-ideal-equation, each $y_j$ satisfies @eq:intx-ideal-equation. By part 2 of @prop:intx-tower, $C = A[y_1, \dots, y_r]$ is a finite $A$-module. Each $y_j^n = -(a_1 y_j^{n-1} + \dots + a_n)$ lies in $\mathfrak{p}C$, so $y_j$ lies in the radical of $\mathfrak{p}C$. Each $u_i$ is, up to sign, a polynomial in the $y_j$ with integer coefficients and no constant term. So $u_i$ lies in the radical too, and $c = u_i^t \in \mathfrak{p}C$ for some $t$. By @lem:intx-ideal-integral for $A \subseteq C$, $c^N = -(e_1 c^{N-1} + \dots + e_N)$ with $e_j \in \mathfrak{p}$. Since $c \in A$, the right side lies in $\mathfrak{p}$. So $c^N \in \mathfrak{p}$, and $u_i \in \mathfrak{p}$ since $\mathfrak{p}$ is prime.
 :::
 
 ## The theorem
@@ -56,10 +56,12 @@ Going down in $\mathbb{Z}[x] \subseteq \mathbb{Z}[i][x]$. The chain $(0) \subset
 Without an integrally closed base, a prime of $B$ can sit over $\mathfrak{p}$ with no prime below it over $\mathfrak{p}'$. The standard example glues two lines of the plane. Let $B = k[x, y]$ and let $A$ be the ring of the $f \in B$ with $f(0, y) = f(1, y)$. Then $x$ is a root of $T^2 - T - (x^2 - x)$ with $x^2 - x \in A$, so $B = A[x]$ is integral over $A$. Its spectrum is the plane with the line $x = 0$ glued to the line $x = 1$ (@fig:intx-counterexample). The origin and the point $(1, 0)$ become one point of $\operatorname{Spec} A$. The line $x + y = 1$ passes through $(1, 0)$ but not through the origin. Over the glued point, it has a branch only at $(1, 0)$. So going down from $(x - 1, y)$ to the prime of this line works, while from $(x, y)$ it fails. @exr:intx-going-down-fails proves this.
 
 ::: figure fig:intx-counterexample {fig=a7-intx-counterexample width=0.7}
-Going down fails for $A \subseteq k[x, y]$, where $A$ glues the line $x = 0$ to the line $x = 1$. The origin $\mathfrak{q} = (x, y)$ and the point $(1, 0)$ lie over the same prime of $A$. The line $x + y = 1$ gives a smaller prime of $A$, but every prime of $k[x, y]$ over it passes through $(1, 0)$ and misses the origin.
+Going down fails for $A \subseteq k[x, y]$, where $A$ glues the line $x = 0$ to the line $x = 1$. The origin $\mathfrak{q} = (x, y)$ and the point $(1, 0)$ lie over the same prime of $A$. The line $x + y = 1$ gives a smaller prime of $A$. The only prime of $k[x, y]$ over it is $(x + y - 1)$, whose line passes through $(1, 0)$ and misses the origin.
 :::
 
 The base ring $A$ is not integrally closed: $x = (x^3 - x^2)/(x^2 - x)$ lies in its field of fractions and is integral, but $x \notin A$.
+
+The ring $B$ must be a domain too. Let $A = k[x]$ and $B = k[x, y]/(xy, y^2 - y) \cong k[x] \times k$. The prime $(x, y - 1)$ lies over $(x)$ and contains no other prime, so no prime over $(0)$ lies below it.
 
 @fig:intx-map collects the results of this section and the three before it. Finite algebras are integral, and integral extensions have lying over, going up and incomparability. Going down needs more.
 

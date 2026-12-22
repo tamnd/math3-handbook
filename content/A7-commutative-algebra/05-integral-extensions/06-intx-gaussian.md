@@ -6,7 +6,7 @@ The extension $\mathbb{Z} \subseteq \mathbb{Z}[i]$ is the model for the theorems
 
 ## The fibres as ideals
 
-The fibre over $(0)$ is the one point $(0)$. A nonzero prime $\mathfrak{q}$ of $\mathbb{Z}[i]$ contains some $\alpha \ne 0$, and then the integer $N(\alpha) = \alpha\bar\alpha \ne 0$ lies in $\mathfrak{q} \cap \mathbb{Z}$. Over a prime $p$, the primes of $\mathbb{Z}[i]$ are the maximal ideals that contain $p$. The next statement writes them as ideals and says how $p$ factors into them. For a prime $\mathfrak{q}$ over $p$, number theory calls $f = \dim_{\mathbb{F}_p} \mathbb{Z}[i]/\mathfrak{q}$ the *residue degree*, and the exponent $e$ of $\mathfrak{q}$ in $(p)$ the *ramification index*.
+The fibre over $(0)$ is the one point $(0)$. A nonzero prime $\mathfrak{q}$ of $\mathbb{Z}[i]$ contains some $\alpha \ne 0$, and then the integer $N(\alpha) = \alpha\bar\alpha \ne 0$ lies in $\mathfrak{q} \cap \mathbb{Z}$. So $\mathfrak{q}$ lies over a prime $p$, contains $p$, and is maximal by @prop:intx-field, applied to $\mathbb{F}_p \subseteq \mathbb{Z}[i]/\mathfrak{q}$. Over a prime $p$, the primes of $\mathbb{Z}[i]$ are the maximal ideals that contain $p$. The next statement writes them as ideals and says how $p$ factors into them. For a prime $\mathfrak{q}$ over $p$, number theory calls $f = \dim_{\mathbb{F}_p} \mathbb{Z}[i]/\mathfrak{q}$ the *residue degree*, and the exponent $e$ of $\mathfrak{q}$ in $(p)$ the *ramification index*.
 
 ::: proposition prop:intx-gaussian-fibres (The primes of $\mathbb{Z}[i]$ over $p$)
 Let $p$ be a prime of $\mathbb{Z}$, and write $g$ for the number of primes of $\mathbb{Z}[i]$ over $p$.
@@ -28,21 +28,21 @@ For $p \equiv 1 \pmod 4$, the root $r$ exists by A4, @lem:ufd-minus-one-square, 
 
 For $p = 5$ take $r = 2$. Then $\mathfrak{q}_1 = (5, i - 2) = (2 - i)$, since $5 = (2 - i)(2 + i)$ and $i - 2 = -(2 - i)$. Likewise $\mathfrak{q}_2 = (5, i + 2) = (2 + i)$. A4 wrote $5 = (2 + i)(2 - i)$ as a product of elements. Here the same product is $(5) = \mathfrak{q}_1 \mathfrak{q}_2$, a product of ideals, and Chapter 10 extends this to rings where ideals factor but elements do not.
 
-The count $efg = 2$ has a reason. The ring $\mathbb{Z}[i]/(p)$ has $\mathbb{F}_p$-dimension 2, since $1$ and $i$ form a $\mathbb{Z}$-basis of $\mathbb{Z}[i]$. In the split case, the Chinese remainder theorem (A4, @thm:rcrt-crt) gives $\mathbb{Z}[i]/(p) \cong \mathbb{Z}[i]/\mathfrak{q}_1 \times \mathbb{Z}[i]/\mathfrak{q}_2$, of dimension $1 + 1$. In the ramified case, $\mathbb{Z}[i]/\mathfrak{q}^2$ has the chain $\mathfrak{q}^2 \subset \mathfrak{q}$ with two steps of dimension 1.
+The count $efg = 2$ has a reason. The ring $\mathbb{Z}[i]/(p)$ has $\mathbb{F}_p$-dimension 2, since $1$ and $i$ form a $\mathbb{Z}$-basis of $\mathbb{Z}[i]$. In the split case, the Chinese remainder theorem (A4, @thm:rcrt-crt) gives $\mathbb{Z}[i]/(p) \cong \mathbb{Z}[i]/\mathfrak{q}_1 \times \mathbb{Z}[i]/\mathfrak{q}_2$, of dimension $1 + 1$. In the ramified case, the chain $\mathfrak{q}^2 \subset \mathfrak{q} \subset \mathbb{Z}[i]$ has two steps, each of dimension $1$.
 
 ## Spec of the Gaussian integers over Spec Z
 
-@fig:intx-gaussian draws $\operatorname{Spec}\mathbb{Z}[i]$ as a curve over the line $\operatorname{Spec}\mathbb{Z}$, in the style of Mumford. Each part of the last two sections is visible in it.
+@fig:intx-gaussian draws $\operatorname{Spec}\mathbb{Z}[i]$ as a curve over the line $\operatorname{Spec}\mathbb{Z}$, in the style of Mumford. Each part of the last two sections is visible in it. Only the generic points $(0)$ are not drawn.
 
 - Lying over (@thm:intx-lying-over): every point of $\operatorname{Spec}\mathbb{Z}$ has a point above it, so the map is onto.
 - Incomparability (@prop:intx-incomparability): the points over $p$ are maximal, and no two of them are nested.
 - Going up and going down: the chain $(0) \subset (p)$ lifts to $(0) \subset \mathfrak{q}$ for each $\mathfrak{q}$ over $p$. Going down holds by @thm:intx-going-down, since $\mathbb{Z}$ is integrally closed.
 - Dimension (@cor:intx-dimension): $\dim \mathbb{Z}[i] = \dim \mathbb{Z} = 1$.
 
-Over most primes the curve has two sheets. They meet over $2$, where the fibre ring $\mathbb{F}_2[x]/((x + 1)^2)$ has a nilpotent. Over a prime $p \equiv 3 \pmod 4$ the two sheets pass through one point whose residue field is twice as large. The generic point $(0)$ lies over the generic point of $\operatorname{Spec}\mathbb{Z}$, and its residue field is $\mathbb{Q}(i)$, of degree 2 over $\mathbb{Q}$.
+Over a prime $p \equiv 1 \pmod 4$ the curve has two separate points. The two sheets meet over $2$, where the fibre ring $\mathbb{F}_2[x]/((x + 1)^2)$ has a nilpotent. Over a prime $p \equiv 3 \pmod 4$ they pass through one point. Its residue field has $p^2$ elements, so it has degree $2$ over $\mathbb{F}_p$. The generic point $(0)$ lies over the generic point of $\operatorname{Spec}\mathbb{Z}$, and its residue field is $\mathbb{Q}(i)$, of degree 2 over $\mathbb{Q}$.
 
 ::: figure fig:intx-gaussian {fig=a7-intx-gaussian width=0.95}
-$\operatorname{Spec}\mathbb{Z}[i]$ over $\operatorname{Spec}\mathbb{Z}$ as a double cover. The two sheets touch over $2$, where $(2) = (1 + i)^2$. Over $3$, $7$ and $11$ they pass through one large point with residue field $\mathbb{F}_{p^2}$. Over $5$ and $13$ they carry two points, $(2 \pm i)$ and $(3 \pm 2i)$.
+$\operatorname{Spec}\mathbb{Z}[i]$ over $\operatorname{Spec}\mathbb{Z}$ as a double cover. The two sheets touch over $2$, where $(2) = (1 + i)^2$. Over $3$, $7$ and $11$ they pass through one large point with residue field $\mathbb{F}_{p^2}$. Over $5$ and $13$ they carry two points, $(2 \pm i)$ and $(3 \pm 2i)$. Between the marked primes the curves have no meaning.
 :::
 
 The program below reads the fibre off the roots of $x^2 + 1$ modulo $p$, as in the proof. It returns the roots $r$, each naming the prime $(p, i - r)$, with $e$, $f$ and $g$. The tests run it on all primes below $30$, and check that $2$ is ramified, $3$ inert and $5$ split with the roots $2$ and $3$.

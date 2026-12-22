@@ -16,7 +16,7 @@ Let $A \subseteq B$. A prime $\mathfrak{q}$ of $B$ lies over a prime $\mathfrak{
 The primes over $\mathfrak{p}$ form the fibre of @def:lclz-fibre. Lying over says that every fibre is nonempty, and incomparability says that no fibre contains two primes one inside the other (@fig:intx-lying-over). The extension $k[x] \subseteq k[x, 1/x]$ has no prime over $(x)$, since $x$ is a unit above. So lying over fails, and this extension is not integral.
 
 ::: figure fig:intx-lying-over {fig=a7-intx-lying-over width=0.9}
-Lying over and incomparability for $\mathbb{Z} \subseteq \mathbb{Z}[\sqrt{-5}]$. The spectrum of $\mathbb{Z}[\sqrt{-5}]$ is drawn above that of $\mathbb{Z}$, and each column is the fibre over one prime, read from $x^2 + 5$ modulo $p$. No column is empty, and no two points of a column lie one inside the other.
+Lying over and incomparability for $\mathbb{Z} \subseteq \mathbb{Z}[\sqrt{-5}]$. The spectrum of $\mathbb{Z}[\sqrt{-5}]$ is drawn above that of $\mathbb{Z}$, and each column is the fibre over one prime, read from $x^2 + 5$ modulo $p$. No column is empty, and no two points of a column lie one inside the other. Hollow small points are the generic points $(0)$, and the large hollow point is the inert prime $(11)$.
 :::
 
 ## Integral extensions of domains
@@ -52,7 +52,7 @@ Let $A \subseteq B$ be an integral extension, and let $\mathfrak{q} \subseteq \m
 :::
 
 ::: proof
-Put $\mathfrak{p} = \mathfrak{q} \cap A$. As in part 2 of @prop:intx-field, $\bar A = A/\mathfrak{p} \subseteq \bar B = B/\mathfrak{q}$ is an integral extension of domains. The prime $\bar{\mathfrak{q}}' = \mathfrak{q}'/\mathfrak{q}$ of $\bar B$ meets $\bar A$ in zero, since an $a \in A$ whose class lies in $\bar{\mathfrak{q}}'$ lies in $\mathfrak{q}' \cap A = \mathfrak{p}$. Suppose that $\bar{\mathfrak{q}}'$ has a nonzero element $b$, and take an equation @eq:intx-integral-equation for $b$ over $\bar A$ of least degree. As in the proof of @prop:intx-field, $a_n \neq 0$. But $a_n = -b(b^{n-1} + \dots + a_{n-1})$ lies in $\bar{\mathfrak{q}}' \cap \bar A = 0$, a contradiction. So $\bar{\mathfrak{q}}' = 0$ and $\mathfrak{q}' = \mathfrak{q}$.
+Put $\mathfrak{p} = \mathfrak{q} \cap A$. As in part 2 of @prop:intx-field, $A/\mathfrak{p} \subseteq B/\mathfrak{q}$ is an integral extension of domains. The prime $\bar{\mathfrak{q}}' = \mathfrak{q}'/\mathfrak{q}$ of $B/\mathfrak{q}$ meets $A/\mathfrak{p}$ in zero, since an $a \in A$ whose class lies in $\bar{\mathfrak{q}}'$ lies in $\mathfrak{q}' \cap A = \mathfrak{p}$. Suppose that $\bar{\mathfrak{q}}'$ has a nonzero element $b$, and take an equation @eq:intx-integral-equation for $b$ over $A/\mathfrak{p}$ of least degree. As in the proof of @prop:intx-field, $a_n \neq 0$. But $a_n = -b(b^{n-1} + \dots + a_{n-1})$ lies in $\bar{\mathfrak{q}}' \cap (A/\mathfrak{p}) = 0$, a contradiction. So $\bar{\mathfrak{q}}' = 0$ and $\mathfrak{q}' = \mathfrak{q}$.
 :::
 
 ## Going up

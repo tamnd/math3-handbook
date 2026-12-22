@@ -12,7 +12,7 @@ Let $A \subseteq B$. The **integral closure** of $A$ in $B$ is the subring of th
 A domain $A$ is an **integrally closed domain** when it is integrally closed in its field of fractions, that is, when $\overline{A} = A$. Another name is normal domain.
 :::
 
-The integral closure $C$ of $A$ in $B$ is integrally closed in $B$. Indeed, an element of $B$ integral over $C$ is integral over $A$ by part 4 of @prop:intx-tower, so it lies in $C$. For a number field $K$, the integral closure of $\mathbb{Z}$ in $K$ is the ring of integers $\mathcal{O}_K$ of @sec:intx-opening.
+The integral closure $C$ of $A$ in $B$ is integrally closed in $B$. Indeed, an element of $B$ integral over $C$ is integral over $A$ by part 4 of @prop:intx-tower, so it lies in $C$. For a number field $K$, the integral closure of $\mathbb{Z}$ in $K$ is the ring of the integers of $K$ that Dedekind chose (@sec:intx-opening), written $\mathcal{O}_K$.
 
 ## Unique factorization domains
 
@@ -42,7 +42,7 @@ Let $f \in A[x]$ be monic with $f(b) = 0$. So $b$ is algebraic over $K$, and $m_
 
 Let $d \neq 0, 1$ be a squarefree integer. Every element of $\mathbb{Q}(\sqrt d)$ is $x = r + s\sqrt d$ with rational $r$ and $s$. Its conjugate is $\bar x = r - s\sqrt d$, and its trace and norm are
 $$ t = x + \bar x = 2r , \qquad n = x\bar x = r^2 - ds^2 . $$ {#eq:intx-trace-norm}
-So $x$ is a root of $X^2 - tX + n$. For $s \neq 0$ this is its minimal polynomial over $\mathbb{Q}$.
+So $x$ is a root of $X^2 - tX + n$. For $s \neq 0$ this is its minimal polynomial over $\mathbb{Q}$. Up to the end of the proof of @prop:intx-quadratic, $n$ is this norm, not a degree.
 
 ::: proposition prop:intx-quadratic (Integers of quadratic fields)
 Let $d \neq 0, 1$ be squarefree. The integral closure of $\mathbb{Z}$ in $\mathbb{Q}(\sqrt d)$ is
@@ -50,7 +50,7 @@ $$ \mathcal{O} = \begin{cases} \mathbb{Z}[\sqrt d] & \text{if } d \equiv 2, 3 \p
 :::
 
 ::: proof
-For $d \equiv 1 \pmod 4$, the number $(1 + \sqrt d)/2$ has $t = 1$ and $n = (1 - d)/4$, so it is a root of the monic integer polynomial $X^2 - X + (1 - d)/4$. The number $\sqrt d$ is a root of $X^2 - d$. So the ring on the right of @eq:intx-quadratic is integral, by part 3 of @prop:intx-tower.
+The case $d \equiv 0 \pmod 4$ does not occur, since $d$ is squarefree. For $d \equiv 1 \pmod 4$, the number $(1 + \sqrt d)/2$ has $t = 1$ and $n = (1 - d)/4$, so it is a root of the monic integer polynomial $X^2 - X + (1 - d)/4$. The number $\sqrt d$ is a root of $X^2 - d$. So the ring on the right of @eq:intx-quadratic is integral, by part 3 of @prop:intx-tower.
 
 Conversely, let $x = r + s\sqrt d$ be integral over $\mathbb{Z}$. If $s = 0$, then $x$ is a rational number integral over $\mathbb{Z}$, so $x \in \mathbb{Z}$ by @prop:intx-ufd-normal. If $s \neq 0$, @lem:intx-minpoly gives $t, n \in \mathbb{Z}$. Put $w = 2s$, so that $4n = t^2 - dw^2$ and $dw^2 \in \mathbb{Z}$. Write $w = u/v$ in lowest terms with $v > 0$. Then $v^2$ divides $du^2$, so $v^2$ divides $d$, and $v = 1$ since $d$ is squarefree. So $t, w \in \mathbb{Z}$ with
 $$ t^2 \equiv d w^2 \pmod 4 . $$
@@ -93,7 +93,7 @@ so $c/s$ is integral over $S^{-1}A$. Conversely, let $b/s \in S^{-1}B$ be integr
 2. Let $K$ be the field of fractions of $A$ and $C$ the integral closure of $A$ in $K$. For a prime $\mathfrak{p}$ and $S = A \setminus \mathfrak{p}$ we have $S^{-1}K = K$, so by part 1 the integral closure of $A_{\mathfrak{p}}$ is $C_{\mathfrak{p}}$. If $C = A$, then $C_{\mathfrak{p}} = A_{\mathfrak{p}}$ for every $\mathfrak{p}$. The second condition implies the third. If $C_{\mathfrak{m}} = A_{\mathfrak{m}}$ for every maximal $\mathfrak{m}$, then the $A$-module $C/A$ has $(C/A)_{\mathfrak{m}} = C_{\mathfrak{m}}/A_{\mathfrak{m}} = 0$, so $C/A = 0$ by @prop:lclz-exact-local.
 :::
 
-So being integrally closed is a local property in the sense of @def:lclz-local-property, as Chapter 2 announced. Chapter 10 uses this to reduce questions about rings of integers to local rings.
+So among domains, being integrally closed is a local property (@def:lclz-local-property), as Chapter 2 announced. The ring must be a domain from the start: the local rings of $k \times k$ are fields, but $k \times k$ is not a domain. Chapter 10 uses this to reduce questions about rings of integers to local rings.
 
 ::: check chk:intx-closure
 1. Is $(3 + \sqrt{-7})/2$ integral over $\mathbb{Z}$? Is $(1 + \sqrt{-7})/4$?

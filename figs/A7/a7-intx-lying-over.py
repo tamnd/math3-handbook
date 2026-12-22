@@ -21,8 +21,9 @@ NAMES = {2: [r"(2, 1 + \sqrt{-5})"], 3: [r"(3, 1 + \sqrt{-5})", r"(3, 1 - \sqrt{
          7: [r"(7, 3 + \sqrt{-5})", r"(7, 3 - \sqrt{-5})"], 11: ["(11)"]}
 assert all(len(NAMES[p]) == max(1, len(ROOTS[p])) for p in PRIMES)
 
-ALT = ("Two horizontal lines, Spec Z below and Spec Z[sqrt(-5)] above, with a generic point (0) at the left of each. "
-       "Above 2, 5 and 11 one point; above 3 and 7 two points stacked in a column. Each point is labeled with its "
+ALT = ("A horizontal line Spec Z below, and above it the points of Spec Z[sqrt(-5)] in columns, with a small hollow "
+       "generic point (0) at the left of each. "
+       "Above 2, 5 and 11 one point, the one above 11 large and hollow; above 3 and 7 two points stacked in a column. Each point is labeled with its "
        "prime ideal, and thin vertical lines join each column to its prime of Z.")
 
 COL = "accent"

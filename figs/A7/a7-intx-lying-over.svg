@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.22pt" height="118.44pt" viewBox="0 0 337.22 118.44">
 <!-- figure a7-intx-lying-over from figs/A7/a7-intx-lying-over.py, function lying_over; fig:intx-lying-over -->
-<metadata id="m3-figure">{"name": "a7-intx-lying-over", "source": "figs/A7/a7-intx-lying-over.py", "function": "lying_over", "labels": ["fig:intx-lying-over"], "sha256": "80496ea009b35f9c7004a866be9a60dde8a03cb1564b715ad468cd7471c9d538", "alt": "Two horizontal lines, Spec Z below and Spec Z[sqrt(-5)] above, with a generic point (0) at the left of each. Above 2, 5 and 11 one point; above 3 and 7 two points stacked in a column. Each point is labeled with its prime ideal, and thin vertical lines join each column to its prime of Z."}</metadata>
+<metadata id="m3-figure">{"name": "a7-intx-lying-over", "source": "figs/A7/a7-intx-lying-over.py", "function": "lying_over", "labels": ["fig:intx-lying-over"], "sha256": "5ce7c0698deaa4d11c630353cc77757aeff161cf9fb8301d13bf071d7060ddd2", "alt": "A horizontal line Spec Z below, and above it the points of Spec Z[sqrt(-5)] in columns, with a small hollow generic point (0) at the left of each. Above 2, 5 and 11 one point, the one above 11 large and hollow; above 3 and 7 two points stacked in a column. Each point is labeled with its prime ideal, and thin vertical lines join each column to its prime of Z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

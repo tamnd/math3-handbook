@@ -2,7 +2,7 @@
 
 For x = a + bi and y = c + di, Tr(xy) = 2(ac - bd). The y with Tr(xy) in Z for all x in Z[i] form (1/2) Z[i], and
 the dual basis of 1, i is 1/2, -i/2. Filled points are Z[i], hollow points the rest of the dual lattice. The shaded
-unit square holds 4 = |disc Z[i]| points of the dual lattice. The program checks all of this on a grid.
+unit square without its top and right sides holds 4 = |disc Z[i]| points of the dual lattice. The program checks all of this on a grid.
 """
 
 from fractions import Fraction as F
@@ -27,7 +27,7 @@ DISC = tr(BASIS[0], BASIS[0]) * tr(BASIS[1], BASIS[1]) - tr(BASIS[0], BASIS[1]) 
 assert DISC == -4
 
 ALT = ("Dots at the points of the dual lattice (1/2) Z[i] in the square from -1.5 to 1.5. Those in Z[i] are filled and "
-       "the others hollow. A shaded unit square with corner 0 holds four dots. Accent arrows go from 0 to 1/2 and "
+       "the others hollow. A shaded unit square with corner 0; without its top and right sides it holds four dots. Accent arrows go from 0 to 1/2 and "
        "from 0 to -i/2.")
 
 COL = "accent"

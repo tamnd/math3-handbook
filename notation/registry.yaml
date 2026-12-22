@@ -1020,6 +1020,8 @@ symbols:
         scope: F5/08-computably-enumerable
       - scope: A7/01-prime-spectrum
         meaning: the closure of a set Y of points of a spectrum in the Zariski topology, as \overline{Y}
+      - scope: A7/05-integral-extensions
+        meaning: the integral closure of a domain A in its field of fractions, as \overline{A}
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus

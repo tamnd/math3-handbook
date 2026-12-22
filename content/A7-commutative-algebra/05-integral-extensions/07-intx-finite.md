@@ -2,7 +2,7 @@
 title: Finiteness of integral closure
 ---
 
-The integral closure of $\mathbb{Z}$ in $\mathbb{Q}(\sqrt d)$ has a $\mathbb{Z}$-basis of two elements, by @prop:intx-quadratic. This section proves that such a finite basis exists for every number field, and in more generality (@thm:intx-finite-closure). The tool is the field trace of A5 (A5, @def:fext-norm-trace), which turns a basis of the field into a dual basis that bounds the integral closure. The proof has three steps, each a lemma. Throughout, $K$ is a field of fractions, $L/K$ is finite, $n = [L : K]$, and $\operatorname{Tr}$ is the trace from $L$ to $K$.
+The integral closure of $\mathbb{Z}$ in $\mathbb{Q}(\sqrt d)$ has a $\mathbb{Z}$-basis of two elements, by @prop:intx-quadratic. This section proves that such a finite basis exists for every number field, and more generally that the integral closure is a finite module (@thm:intx-finite-closure). The tool is the field trace of A5 (A5, @def:fext-norm-trace), which turns a basis of the field into a dual basis that bounds the integral closure. The proof has three steps, each a lemma. Throughout, $K$ is a field of fractions, $L/K$ is finite, $n = [L : K]$, and $\operatorname{Tr}$ is the trace from $L$ to $K$.
 
 ::: lemma lem:intx-denominators (Clearing denominators)
 Let $A$ be a domain with field of fractions $K$, and $L/K$ algebraic. For each $y \in L$ there is a nonzero $a \in A$ with $ay$ integral over $A$. So $L$ has a $K$-basis that lies in the integral closure of $A$ in $L$.
@@ -19,7 +19,7 @@ Let $A$ be an integrally closed domain with field of fractions $K$, and $L/K$ fi
 :::
 
 ::: proof
-Let $m_y$ be the minimal polynomial of $y$ over $K$, of degree $r$, and let $k = [L : K(y)]$. Choose a $K(y)$-basis $e_1, \dots, e_k$ of $L$. Then $L$ is the direct sum of the subspaces $K(y)e_j$, and multiplication by $y$ maps each one to itself. On each, its matrix in the basis $e_j, ye_j, \dots, y^{r-1}e_j$ is the companion matrix of $m_y$, by A5, @prop:fext-operator-minpoly. So the characteristic polynomial of $\mu_y$ on $L$ is $m_y^k$, and $\operatorname{Tr}(y) = -k u_1$, where $u_1$ is the coefficient of $x^{r-1}$ in $m_y$. By @lem:intx-minpoly, $m_y \in A[x]$, so $\operatorname{Tr}(y) \in A$.
+Let $m_y$ be the minimal polynomial of $y$ over $K$, of degree $r$, and let $s = [L : K(y)]$. Choose a $K(y)$-basis $e_1, \dots, e_s$ of $L$. Then $L$ is the direct sum of the subspaces $K(y)e_j$, and multiplication by $y$ maps each one to itself. On each, its matrix in the basis $e_j, ye_j, \dots, y^{r-1}e_j$ is the companion matrix of $m_y$, by A5, @prop:fext-operator-minpoly. So the characteristic polynomial of $\mu_y$ on $L$ is $m_y^s$, and $\operatorname{Tr}(y) = -s u_1$, where $u_1$ is the coefficient of $x^{r-1}$ in $m_y$. By @lem:intx-minpoly, $m_y \in A[x]$, so $\operatorname{Tr}(y) \in A$.
 :::
 
 For $y = \omega$ in $\mathbb{Q}(\sqrt{-3})$, $m_\omega = x^2 - x + 1$ gives $\operatorname{Tr}(\omega) = 1$. For $y = 1/2$, which is not integral, $\operatorname{Tr}(1/2) = 1 \in \mathbb{Z}$ as well, so the converse of the lemma fails.
@@ -36,12 +36,12 @@ Let $L/K$ be finite separable. Then the discriminant of every $K$-basis of $L$ i
 :::
 
 ::: proof
-By @eq:intx-disc-change, it is enough to show this for one basis. By the primitive element theorem (A5, @thm:sepn-primitive-element), $L = K(\alpha)$ for some $\alpha$. Take the basis $1, \alpha, \dots, \alpha^{n-1}$. Let $\alpha_1, \dots, \alpha_n$ be the roots of $m_\alpha$ in a splitting field $M$. They are distinct since $L/K$ is separable. By A5, @prop:fext-operator-minpoly, the characteristic polynomial of $\mu_\alpha$ is $m_\alpha$. Over $M$, the operator $\mu_\alpha$ has the $n$ distinct eigenvalues $\alpha_i$, so it is diagonalizable, and $\mu_\alpha^k = \mu_{\alpha^k}$ has the eigenvalues $\alpha_i^k$. Hence
-$$ \operatorname{Tr}(\alpha^k) = \alpha_1^k + \dots + \alpha_n^k . $$
+By @eq:intx-disc-change, it is enough to show this for one basis. By the primitive element theorem (A5, @thm:sepn-primitive-element), $L = K(\alpha)$ for some $\alpha$. Take the basis $1, \alpha, \dots, \alpha^{n-1}$. Let $\alpha_1, \dots, \alpha_n$ be the roots of $m_\alpha$ in a splitting field $M$. They are distinct since $L/K$ is separable. By A5, @prop:fext-operator-minpoly, the characteristic polynomial of $\mu_\alpha$ is $m_\alpha$. Over $M$, the operator $\mu_\alpha$ has the $n$ distinct eigenvalues $\alpha_i$, so it is diagonalizable, and $\mu_\alpha^h = \mu_{\alpha^h}$ has the eigenvalues $\alpha_i^h$. Hence
+$$ \operatorname{Tr}(\alpha^h) = \alpha_1^h + \dots + \alpha_n^h . $$
 Let $V$ be the Vandermonde matrix with entries $V_{ij} = \alpha_i^{j}$ for $1 \le i \le n$ and $0 \le j \le n - 1$. Then $\operatorname{Tr}(\alpha^{j}\alpha^{l}) = \sum_i \alpha_i^{j}\alpha_i^{l}$ is the entry $(j, l)$ of $V^{\mathsf T}V$. So the discriminant is $\det(V)^2 = \prod_{i < j} (\alpha_j - \alpha_i)^2$, which is nonzero.
 :::
 
-Separability is needed here. For $K = \mathbb{F}_p(t)$ and $L = K(t^{1/p})$, every element of $L$ has trace $0$. Each power of $\alpha = t^{1/p}$ either lies in $K$, with trace $p\,\alpha^k = 0$, or has minimal polynomial $x^p - t^k$, with trace $0$.
+Separability is needed here. For $K = \mathbb{F}_p(t)$ and $L = K(t^{1/p})$, every element of $L$ has trace $0$. Each power of $\alpha = t^{1/p}$ either lies in $K$, with trace $p\,\alpha^h = 0$, or has minimal polynomial $x^p - t^h$, with trace $0$.
 
 ## The theorem
 
@@ -68,7 +68,7 @@ Let $d \ne 0, 1$ be a squarefree integer.
 
 1. $\operatorname{disc}\mathbb{Z}[\sqrt d] = 4d$.
 2. For $d \equiv 1 \pmod 4$, $\operatorname{disc}\mathbb{Z}\bigl[\tfrac{1 + \sqrt d}{2}\bigr] = d$.
-3. If $R' \subseteq R$ have $\mathbb{Z}$-bases and $R'$ has index $m$ in $R$, then $\operatorname{disc} R' = m^2 \operatorname{disc} R$.
+3. If $R' \subseteq R$ both have $\mathbb{Z}$-bases with $n$ elements and $R'$ has index $m$ in $R$, then $\operatorname{disc} R' = m^2 \operatorname{disc} R$.
 :::
 
 ::: proof
@@ -77,12 +77,12 @@ Let $d \ne 0, 1$ be a squarefree integer.
 3. A basis of $R'$ is $P$ times a basis of $R$ for an integer matrix $P$ with $|\det P| = m$. To see this, bring $P$ to its Smith normal form (A4, @thm:snf-smith): the index $m$ is the product of the diagonal entries. Apply @eq:intx-disc-change.
 :::
 
-So the discriminant of the integral closure of $\mathbb{Z}$ in $\mathbb{Q}(\sqrt d)$ is $d$ when $d \equiv 1 \pmod 4$, and $4d$ otherwise. The ring $\mathbb{Z}[\sqrt{-3}]$ has $\operatorname{disc} = -12 = 2^2 \cdot (-3)$, and part 3 confirms that it has index 2 in $\mathbb{Z}[\omega]$. The discriminant thus detects a ring that is not integrally closed: if $\operatorname{disc} R$ is squarefree, then $R$ is the whole ring of integers.
+So the discriminant of the integral closure of $\mathbb{Z}$ in $\mathbb{Q}(\sqrt d)$ is $d$ when $d \equiv 1 \pmod 4$, and $4d$ otherwise. The ring $\mathbb{Z}[\sqrt{-3}]$ has $\operatorname{disc} = -12 = 2^2 \cdot (-3)$, and part 3 confirms that it has index 2 in $\mathbb{Z}[\omega]$. The discriminant gives a test. If $\operatorname{disc} R$ is squarefree, then $R$ is the whole ring of integers, since a larger ring of index $m > 1$ would give the factor $m^2$. The converse fails: $\mathbb{Z}[i]$ is integrally closed, and $\operatorname{disc}\mathbb{Z}[i] = -4$.
 
 The dual basis is a lattice picture (@fig:intx-trace). For $\mathbb{Z}[i]$ and $x = a + bi$, $y = c + ei$, the trace form is $\operatorname{Tr}(xy) = 2(ac - be)$. The dual basis of $1, i$ is $1/2, -i/2$, and the dual lattice $\tfrac12\mathbb{Z}[i]$ contains $\mathbb{Z}[i]$ with index $4 = |\operatorname{disc}\mathbb{Z}[i]|$. This holds in general: since $w_i = \sum_j \operatorname{Tr}(w_i w_j) w_j^*$, the matrix from the dual basis to the basis is $G$, and the index is $|\det G|$.
 
 ::: figure fig:intx-trace {fig=a7-intx-trace width=0.6}
-The trace form of $\mathbb{Z}[i]$. Filled points are $\mathbb{Z}[i]$, hollow points the dual lattice $\tfrac12\mathbb{Z}[i]$ of the $y$ with $\operatorname{Tr}(xy) \in \mathbb{Z}$ for all $x \in \mathbb{Z}[i]$. The arrows show the dual basis $1/2$ and $-i/2$. The shaded unit square holds 4 points of the dual lattice, one for each coset.
+The trace form of $\mathbb{Z}[i]$. Filled points are $\mathbb{Z}[i]$. Filled and hollow points together are the dual lattice $\tfrac12\mathbb{Z}[i]$ of the $y$ with $\operatorname{Tr}(xy) \in \mathbb{Z}$ for all $x \in \mathbb{Z}[i]$. The arrows show the dual basis $1/2$ and $-i/2$. The shaded unit square without its top and right sides holds 4 points of the dual lattice, one for each coset of $\mathbb{Z}[i]$.
 :::
 
 The program below computes the discriminant of a basis of a quadratic ring from the trace form, with exact rational arithmetic. The tests check $-4$ for $\mathbb{Z}[i]$, $-20$ for $\mathbb{Z}[\sqrt{-5}]$, $-12$ for $\mathbb{Z}[\sqrt{-3}]$, $-3$ for $\mathbb{Z}[\omega]$, $8$ for $\mathbb{Z}[\sqrt 2]$, and $5$ for $\mathbb{Z}[(1 + \sqrt 5)/2]$.

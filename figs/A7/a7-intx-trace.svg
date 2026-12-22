@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.34pt" height="161.34pt" viewBox="0 0 161.34 161.34">
 <!-- figure a7-intx-trace from figs/A7/a7-intx-trace.py, function trace; fig:intx-trace -->
-<metadata id="m3-figure">{"name": "a7-intx-trace", "source": "figs/A7/a7-intx-trace.py", "function": "trace", "labels": ["fig:intx-trace"], "sha256": "75b1b7219700074998b6a16b4e15c55e3a5b8d176966b45213246d42698f1ada", "alt": "Dots at the points of the dual lattice (1/2) Z[i] in the square from -1.5 to 1.5. Those in Z[i] are filled and the others hollow. A shaded unit square with corner 0 holds four dots. Accent arrows go from 0 to 1/2 and from 0 to -i/2."}</metadata>
+<metadata id="m3-figure">{"name": "a7-intx-trace", "source": "figs/A7/a7-intx-trace.py", "function": "trace", "labels": ["fig:intx-trace"], "sha256": "73f28dc75e6c0eea7ea99da7652eb0247fae741f8f5d80ddfd5015761e98ac8f", "alt": "Dots at the points of the dual lattice (1/2) Z[i] in the square from -1.5 to 1.5. Those in Z[i] are filled and the others hollow. A shaded unit square with corner 0; without its top and right sides it holds four dots. Accent arrows go from 0 to 1/2 and from 0 to -i/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

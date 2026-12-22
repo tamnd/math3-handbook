@@ -81,7 +81,7 @@ func TestGaussianFibres(t *testing.T) {
 }
 
 func TestDiscriminants(t *testing.T) {
-	// prop:intx-discriminant and Section 5.7: the discriminants of five quadratic rings.
+	// prop:intx-discriminant and Section 5.7: the discriminants of six quadratic rings.
 	cases := []struct {
 		name string
 		w    [2]Quad

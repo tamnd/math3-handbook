@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.07pt" height="138.36pt" viewBox="0 0 302.07 138.36">
 <!-- figure a7-intx-map from figs/A7/a7-intx-map.py, function chapter_map; fig:intx-map -->
-<metadata id="m3-figure">{"name": "a7-intx-map", "source": "figs/A7/a7-intx-map.py", "function": "chapter_map", "labels": ["fig:intx-map"], "sha256": "0617729477aab6907df556416b8c34e3b3c7f43daac142238e0720f4f2cc0183", "alt": "Six rounded boxes. Top row: finite algebra, with arrows both ways to integral extension, the return arrow marked finitely generated. Below integral extension: lying over, going up, incomparability, and below that dim B = dim A. Below finite algebra: A integrally closed, with an arrow to going down, marked B a domain."}</metadata>
+<metadata id="m3-figure">{"name": "a7-intx-map", "source": "figs/A7/a7-intx-map.py", "function": "chapter_map", "labels": ["fig:intx-map"], "sha256": "f63ade0c8be7352c7ce33b18446077307adf3042c6c3032a0926d1a7cdd8bc8d", "alt": "Six rounded boxes. Top row: finite algebra, with arrows both ways to integral extension, the return arrow marked finitely generated. Below integral extension: lying over, going up, incomparability, and below that dim B = dim A. Below finite algebra: A integrally closed, with an arrow to going down, marked B integral, a domain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

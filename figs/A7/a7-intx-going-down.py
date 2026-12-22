@@ -45,7 +45,8 @@ def going_down(c):
         c.arrow((RX, YS[k] - 0.12), (RX, YS[k - 1] + 0.12), color=COL, width=0.8)
         c.label((RX - 0.06, (YS[k - 1] + YS[k]) / 2), str(n), pos="left", size="scriptsize", color="muted")
     bx = RX + 1.7
-    c.point((bx, 0.9), "(2 - i)", pos="right", color="muted", hollow=True, size="footnotesize")
+    c.point((bx, 0.9), color="muted", hollow=True)
+    c.label((bx + 0.2, 0.9), "(2 - i)", pos="right", size="footnotesize", color="muted")
     c.segment((bx - 0.12, 0.78), (bx + 0.12, 1.02), color="ink", width=0.7)
     c.segment((bx - 0.12, 1.02), (bx + 0.12, 0.78), color="ink", width=0.7)
     c.label((LX, -0.3), r"\mathbb{Z}[x]", pos="below", size="footnotesize", color="muted")

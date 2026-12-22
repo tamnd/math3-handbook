@@ -1,8 +1,8 @@
 """A7, Chapter 5, fig:intx-determinant-trick. The three steps of the determinant trick.
 
-Left: the module M with generators m_1, ..., m_n and the map phi. Middle: phi(m_i) = sum_j p_ij m_j, written as
-(phi I_n - P) m = 0. Right: multiplying by the adjugate gives det(phi I_n - P) m = 0, so the characteristic
-polynomial of P at phi kills M. The program checks adj(Q) Q = det(Q) I for Q = t I - P on a sample 3 by 3 matrix and
+Left: the module M with generators m_1, ..., m_n and the map theta. Middle: theta(m_i) = sum_j p_ij m_j, written as
+(theta I_n - P) m = 0. Right: multiplying by the adjugate gives det(theta I_n - P) m = 0, so the characteristic
+polynomial of P at theta kills M. The program checks adj(Q) Q = det(Q) I for Q = t I - P on a sample 3 by 3 matrix and
 several t, and finds x^2 + 1 for multiplication by i on Z[i].
 """
 
@@ -34,8 +34,8 @@ for t in range(-3, 4):
 PI = [[0, 1], [-1, 0]]
 assert all(det([[t - PI[0][0], -PI[0][1]], [-PI[1][0], t - PI[1][1]]]) == t * t + 1 for t in range(-5, 6))
 
-ALT = ("Three rounded boxes in a row, joined by arrows. The first holds the generators m_1 to m_n of M, with phi "
-       "acting on them. The second holds the equation (phi I_n - P) m = 0. The third holds det(phi I_n - P) m = 0. "
+ALT = ("Three rounded boxes in a row, joined by arrows. The first holds the generators m_1 to m_n of M, with theta "
+       "acting on them. The second holds the equation (theta I_n - P) m = 0. The third holds det(theta I_n - P) m = 0. "
        "The arrow into the third box is marked with the adjugate.")
 
 COL = "accent"
@@ -52,10 +52,10 @@ def trick(c):
         if k != 1:
             c.point((x0 - 0.35, y), color=COL, r=1.8)
         c.label((x0 - 0.35, y), name, pos="right" if k != 1 else "center", size="footnotesize")
-    c.label((x0 + 0.4, 0.0), r"\varphi(M) \subseteq M", pos="center", size="scriptsize")
-    c.label((XS[1], 0.18), r"\varphi(m_i) = \textstyle\sum_j p_{ij} m_j", pos="center", size="scriptsize")
-    c.label((XS[1], -0.2), r"(\varphi I_n - P)\,\mathbf{m} = 0", pos="center", size="footnotesize")
-    c.label((XS[2], 0.0), r"\det(\varphi I_n - P)\,\mathbf{m} = 0", pos="center", size="scriptsize")
+    c.label((x0 + 0.4, 0.0), r"\theta(M) \subseteq M", pos="center", size="scriptsize")
+    c.label((XS[1], 0.18), r"\theta(m_i) = \textstyle\sum_j p_{ij} m_j", pos="center", size="scriptsize")
+    c.label((XS[1], -0.2), r"(\theta I_n - P)\,\mathbf{m} = 0", pos="center", size="footnotesize")
+    c.label((XS[2], 0.0), r"\det(\theta I_n - P)\,\mathbf{m} = 0", pos="center", size="scriptsize")
     c.arrow((XS[0] + W / 2 + 0.05, 0), (XS[1] - W / 2 - 0.05, 0), color=COL, width=0.7)
     c.arrow((XS[1] + W / 2 + 0.05, 0), (XS[2] - W / 2 - 0.05, 0), color=COL, width=0.7)
     c.label(((XS[1] + XS[2]) / 2, 0.08), r"\operatorname{adj}", pos="above", size="scriptsize")
