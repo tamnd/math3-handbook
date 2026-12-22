@@ -36,7 +36,7 @@ Let $x \in \mathbb{Q}_7$ be the root of $x^2 = 2$ with the digits @eq:lcmp-root-
 
 ## Maps into a complete field
 
-A completion is a set of classes of Cauchy sequences. We never want to work with it in this form. The next proposition says how to recognize a completion inside a field that we know.
+A completion is a set of classes of Cauchy sequences. The next proposition lets us recognize it inside a field that we know.
 
 ::: proposition prop:lcmp-extension (Extension of an embedding)
 Let $K$ and $L$ be fields with absolute values, and let $L$ be complete. Let $\sigma \colon K \to L$ be a homomorphism of fields with $\lvert \sigma(x) \rvert = \lvert x \rvert$ for all $x \in K$. Then there is exactly one continuous map $\hat\sigma \colon \hat K \to L$ that extends $\sigma$. It is a homomorphism of fields with $\lvert \hat\sigma(x) \rvert = \lvert x \rvert$, and its image is the closure of $\sigma(K)$ in $L$.

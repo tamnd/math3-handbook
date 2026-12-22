@@ -75,7 +75,7 @@ The sets of all sequences $(x_n)$ with a given entry $x_N$ form a basis of the t
 The rings $\mathcal{O}_K/\pi^n$ for $K = \mathbb{Q}_3$ and $n = 1, 2, 3$. Each class modulo $3^n$ has three classes modulo $3^{n + 1}$ above it. The marked path is $\frac14$, with the classes 1, 7, 7 modulo 3, 9, 27 and the digits $1, 2, 0$.
 :::
 
-What does the limit say about a computation? To know $x$ modulo $\pi^n$ is to know $n$ digits. The projections are homomorphisms of rings. So the first $n$ digits of a sum or a product of elements of $\mathcal{O}_K$ depend only on the first $n$ digits of the two elements. @sec:lcmp-computing uses this.
+To know $x$ modulo $\pi^n$ is to know $n$ digits, and the projections are homomorphisms of rings. So the first $n$ digits of a sum or a product in $\mathcal{O}_K$ depend only on the first $n$ digits of the two elements. @sec:lcmp-computing uses this.
 
 ::: check chk:lcmp-expansion
 1. Find the digits of $-2$ in $\mathbb{Q}_5$ for $S = \{0, 1, 2, 3, 4\}$ and for $S = \{-2, -1, 0, 1, 2\}$.

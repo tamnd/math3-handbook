@@ -4,7 +4,7 @@ title: Series
 
 ## Convergence
 
-In $\mathbb{R}$ the terms $\frac1n$ go to 0 and the sum $\sum \frac1n$ is infinite. In a complete field with a nonarchimedean absolute value this cannot happen. T2 proved it for $\mathbb{Q}_p$ (@lem:padl-terms). The proof uses nothing else about $\mathbb{Q}_p$, but we want the statement about the order of the terms too.
+In $\mathbb{R}$ the terms $\frac1n$ go to 0 and the sum $\sum \frac1n$ is infinite. In a complete field with a nonarchimedean absolute value this cannot happen. T2 proved it for $\mathbb{Q}_p$ (@lem:padl-terms). The general proof is the same, and we add a statement about the order of the terms.
 
 ::: proposition prop:lcmp-series (Series with terms that go to 0)
 Let $K$ be complete with a nonarchimedean absolute value, and let $a_0, a_1, a_2, \ldots \in K$.

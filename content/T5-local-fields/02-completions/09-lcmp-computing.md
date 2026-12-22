@@ -101,6 +101,6 @@ Let $x$ and $y$ be units that are known modulo $\pi^N$, with the same first $m$ 
 
 ::: check chk:lcmp-computing
 1. Use the algorithm to find $\frac17$ in $\mathbb{Z}_3$ modulo $3^4$.
-2. How many rounds does step 2 need for 50 digits?
+2. How many rounds does step 3 need for 50 digits?
 3. What does the algorithm do if $u$ is not a unit?
 :::

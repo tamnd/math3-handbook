@@ -55,7 +55,7 @@ title: Solutions
 ::: answer chk:lcmp-computing
 1. Since $7 \equiv 1 \pmod 3$, we start with $w = 1$. For $n = 2$ we get $1 \cdot (2 - 7) = -5 \equiv 4 \pmod 9$. For $n = 4$ we get $4(2 - 28) = -104 \equiv 58 \pmod{81}$. Check: $7 \cdot 58 = 406 = 1 + 5 \cdot 81$. The digits of 58 are $1, 1, 0, 2$.
 2. Six, since $2^5 < 50 \leq 2^6$.
-3. Step 1 finds no $w$, because $uw \equiv 0$ for all $w$. The program returns an error.
+3. Step 2 finds no $w$, because $uw \equiv 0$ for all $w$. The program returns an error.
 :::
 
 ## Exercises
@@ -186,5 +186,19 @@ The first difference is at the place 2. Both inverses start with $1 - \pi + \pi^
 :::
 
 ::: solution exr:lcmp-lean
-SOLUTIONLEAN
+Mathlib has the statement for sums in any order, `NonarchimedeanAddGroup.summable_of_tendsto_cofinite_zero`. It asks that the terms go to 0 along the filter `cofinite`: for each neighborhood of 0 only finitely many terms lie outside. On $\mathbb{N}$ this filter is `atTop`. The instances find that the additive group of $K$ is nonarchimedean and complete. A summable family has a sum, and the partial sums over `Finset.range n` go to it.
+
+```lean
+import Mathlib
+
+open Filter Topology
+
+example {K : Type*} [NormedField K] [IsUltrametricDist K] [CompleteSpace K]
+    (a : ℕ → K) (h : Tendsto a atTop (𝓝 0)) :
+    ∃ s, Tendsto (fun n => ∑ i ∈ Finset.range n, a i) atTop (𝓝 s) := by
+  have hs : Summable a := by
+    apply NonarchimedeanAddGroup.summable_of_tendsto_cofinite_zero
+    rwa [Nat.cofinite_eq_atTop]
+  exact ⟨∑' i, a i, hs.hasSum.tendsto_sum_nat⟩
+```
 :::

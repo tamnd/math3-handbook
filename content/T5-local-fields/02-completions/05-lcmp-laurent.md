@@ -24,7 +24,7 @@ Here $S = k$ is a set of representatives that is a field. The expansion of @thm:
 
 ## The other places
 
-For $a \in k$ the substitution $t \mapsto t - a$ is an automorphism of $k(t)$ over $k$. It takes the place of $t$ to the place of $t - a$. So the completion at $t - a$ is $k((t - a))$, the field of series in the variable $t - a$. In the same way $t \mapsto \frac1t$ takes the place of $t$ to the place at infinity, and the completion there is $k((\frac1t))$. An element of $k(t)$ has an expansion at each of these places.
+For $a \in k$ the substitution $t \mapsto t - a$ is an automorphism of $k(t)$ over $k$. It takes the place of $t$ to the place of $t - a$. So the completion at $t - a$ is $k((t - a))$, the field of series in the variable $t - a$. In the same way $t \mapsto \frac1t$ takes the place of $t$ to the place at infinity, and the completion there is $k((\frac1t))$.
 
 ::: example ex:lcmp-three-places (One function at three places)
 Let $x = \frac{1}{1 - t}$ in $k(t)$. At $t = 0$ it is $1 + t + t^2 + \cdots$ At $t = 1$ it is $-(t - 1)^{-1}$, a series with one term and $v = -1$. At infinity put $u = \frac1t$. Then $x = \frac{u}{u - 1} = -(u + u^2 + u^3 + \cdots)$, and $v = 1$. The orders 0, $-1$, 1 have the sum 0, as the [[product-formula]] asks (@prop:labs-product-formula).
@@ -65,7 +65,7 @@ The coefficients of $x = \frac{1}{1 - t - t^2}$ satisfy $a_n = a_{n - 1} + a_{n 
 $$ \frac{1}{1 - t - t^2} = (1 + t)(1 + t^3 + t^6 + \cdots) = \frac{1 + t}{1 + t^3} , $$
 and indeed $1 + t^3 = (1 + t)(1 + t + t^2)$ in $\mathbb{F}_2[t]$. Over $\mathbb{F}_3$ the period is 8, and over $\mathbb{F}_5$ it is 20 (@fig:lcmp-laurent).
 
-Now go back from digits to a function. Which element of $\mathbb{F}_2(t)$ has the coefficients $1, 0, 1, 1, 0, 1, 1, 0, 1, 1, \ldots$, where $0, 1, 1$ repeats? The part after the first 1 is $t(t + t^2)(1 + t^3 + \cdots)$. So
+Conversely, let $x$ have the coefficients $1, 0, 1, 1, 0, 1, 1, \ldots$ in $\mathbb{F}_2$, where $0, 1, 1$ repeats. The part after the first 1 is $t(t + t^2)(1 + t^3 + \cdots)$. So
 $$ x = 1 + \frac{t^2(1 + t)}{1 + t^3} = 1 + \frac{t^2}{1 + t + t^2} = \frac{1 + t}{1 + t + t^2} . $$
 :::
 
@@ -78,12 +78,12 @@ The first 24 coefficients of $\frac{1}{1 - t - t^2}$ over $\mathbb{F}_2$, $\math
 ::: example ex:lcmp-homeomorphic ($\mathbb{Z}_2$ and $\mathbb{F}_2[[t]]$)
 In both rings the digits are 0 and 1. The map
 $$ \mathbb{Z}_2 \to \mathbb{F}_2[[t]] , \qquad \sum s_i2^i \mapsto \sum s_it^i $$
-is a bijection by @thm:lcmp-expansion. By part 3 of the theorem it takes classes modulo $2^n$ to classes modulo $t^n$, so it is a homeomorphism. It even keeps distances, if we take $c = 2$ for the second ring. As metric spaces the two rings are the same. T2 showed that $\mathbb{Z}_2$ is homeomorphic to the Cantor set (@prop:padl-cantor), and so $\mathbb{F}_2[[t]]$ is too.
+is a bijection by @thm:lcmp-expansion. By part 3 of the theorem it takes classes modulo $2^n$ to classes modulo $t^n$, so it is a homeomorphism. With $c = 2$ for the second ring it also keeps distances. T2 showed that $\mathbb{Z}_2$ is homeomorphic to the Cantor set (@prop:padl-cantor), and so $\mathbb{F}_2[[t]]$ is too.
 
 But no isomorphism of rings exists. In $\mathbb{F}_2[[t]]$ we have $1 + 1 = 0$, and in $\mathbb{Z}_2$ we have $1 + 1 = 2 \neq 0$. The additive groups are not isomorphic either, since $x + x = 0$ holds for all elements of only one of them.
 :::
 
-So the topology of $\mathcal{O}_K$ knows little about $K$. The carries make the difference. How a formula for the carries builds $\mathbb{Z}_p$ from $\mathbb{F}_p$ is the subject of Chapter 9.
+So the topology of $\mathcal{O}_K$ says little about $K$. How a formula for the carries builds $\mathbb{Z}_p$ from $\mathbb{F}_p$ is the subject of Chapter 9.
 
 ::: check chk:lcmp-laurent
 1. Find the expansion of $\frac{1}{t^2 - t}$ over $k$ at 0 and at infinity.
