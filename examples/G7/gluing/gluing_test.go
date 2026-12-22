@@ -16,7 +16,7 @@ func TestOppositeWeights(t *testing.T) {
 		if n == 1 {
 			want = [][]int{{0, 1}, {1, 0}}
 		}
-		if got := sorted( Invariants([]int{n}, [][]int{{1, -1}})); !same(got, want) {
+		if got := sorted(Invariants([]int{n}, [][]int{{1, -1}})); !same(got, want) {
 			t.Errorf("n = %d: %v", n, got)
 		}
 	}

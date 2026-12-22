@@ -220,7 +220,7 @@ The sets $gU$ with $g \in G$ are affine and open, and they contain $gO = O$. By 
 ::: solution exr:vspc-cyclic-invariants
 For $n \ge 2$ the program returns $(1, 1)$, $(n, 0)$ and $(0, n)$. These are $w = xy$, $u = x^n$ and $v = y^n$, with the relation $uv = w^n$. For $n = 1$ it returns $x$ and $y$, and there is no relation.
 
-For the second action $x^ay^b$ is invariant if and only if $n$ divides $a + b$. The program finds the $n + 1$ monomials of degree $n$. No monomial of higher degree is kept, because each one of degree $2n$ or more is divisible by one of degree $n$.
+For the second action $x^ay^b$ is invariant if and only if $n$ divides $a + b$. The program finds the $n + 1$ monomials of degree $n$.
 :::
 
 ::: solution exr:vspc-lean

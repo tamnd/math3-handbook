@@ -20,7 +20,7 @@ def restriction(*cs):
                                           ("U_1", "U_2", r"U_1 \cup U_2")):
         c.segment((-L, 0), (L, 0), color="ink", width=0.7)
         c.curve([(x, f(x)) for x in (-L + 2 * L * i / 120 for i in range(121))], color="accent")
-        c.label((-L, f(-L)), name, pos="above", size="footnotesize")
+        c.label((-L, f(-L)), name, pos="below", size="footnotesize")
         if hole is not None:
             c.segment((hole, 0), (hole, f(hole)), color="muted", width=0.5, dash="dashed")
             c.point((hole, 0), letter, pos="above right", color="ink", hollow=True, r=2.0, size="footnotesize")
