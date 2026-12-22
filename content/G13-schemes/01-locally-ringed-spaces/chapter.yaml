@@ -1,0 +1,5 @@
+title: Sheaves and locally ringed spaces
+budget: 33
+concepts: [sheaf-on-basis, gluing-data-sheaves, support-of-section, ringed-space, structure-sheaf, local-ring-homomorphism, locally-ringed-space]
+figures: [g13-lrs-opening, g13-lrs-basis, g13-lrs-cocycle, g13-lrs-twisted, g13-lrs-stalks, g13-lrs-local, g13-lrs-glue, g13-lrs-value, g13-lrs-finite]
+sources: [leray1946, cartan1951, serre1955, grothendieck1960, gelfandkolmogorov1939, hartshorne1977, vakil2025, gortzwedhorn2010, stacksproject2026, mathlib2026]
