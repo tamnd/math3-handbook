@@ -1,7 +1,7 @@
 ---
 title: Dãy
 source: content/D2-combinatorics/07-symbolic-method/02-smb-sequence.md
-source_hash: "8eb8bc5d"
+source_hash: "9410f221"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \operatorname{SEQ}(\mathcal{B}) = \mathcal{E} + \mathcal{B} + \mathcal{B} \ti
 
 Dãy rỗng, với $k = 0$, là đối tượng cỡ 0. Điều kiện $b_0 = 0$ là cần thiết. Nếu $\mathcal{B}$ có một đối tượng $\varepsilon$ cỡ 0, thì các dãy $(\varepsilon)$, $(\varepsilon, \varepsilon)$, $(\varepsilon, \varepsilon, \varepsilon)$ và cứ thế đều có cỡ 0, và $\operatorname{SEQ}(\mathcal{B})$ sẽ không phải là một lớp.
 
-::: theorem thm:smb-sequence (Phép dựng dãy)
+::: theorem thm:smb-sequence (Phép dựng dãy) {lean="none: needs `Nat.card` of the fibers of lists of an infinite class, long"}
 Cho $\mathcal{B}$ là một lớp với $b_0 = 0$. Khi đó $\operatorname{SEQ}(\mathcal{B})$ là một lớp, và hàm sinh của nó là
 $$ \operatorname{SEQ}(\mathcal{B})(x) = \frac{1}{1 - B(x)} . $$ {#eq:smb-sequence}
 :::

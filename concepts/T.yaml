@@ -1734,6 +1734,115 @@
     vi: [các số lý tưởng]
   home: T2/03-ideal-factorization/07-idfn-ideal-numbers
   prerequisites: [norm-of-ideal, ideal-class-group, extended-ideal]
+# T2 Algebraic Number Theory, Chapter 4
+- id: ramification-index-prime
+  term:
+    en: ramification index of a prime ideal
+    vi: chỉ số rẽ nhánh của một iđêan nguyên tố
+  forms:
+    en: [ramification index of a prime, ramification indices of primes]
+    vi: [chỉ số rẽ nhánh của iđêan nguyên tố]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [prime-of-number-field, dedekind-domain]
+- id: residue-degree
+  term:
+    en: residue degree
+    vi: bậc thặng dư
+  forms:
+    en: [residue degrees, residue class degree]
+    vi: [bậc của trường thặng dư]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [prime-of-number-field, norm-of-ideal]
+- id: split-prime
+  term:
+    en: prime that splits completely
+    vi: số nguyên tố phân rã hoàn toàn
+  forms:
+    en: [primes that split completely, splits completely]
+    vi: [các số nguyên tố phân rã hoàn toàn]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [ramification-index-prime, residue-degree]
+- id: inert-prime
+  term:
+    en: inert prime
+    vi: số nguyên tố quán tính
+  forms:
+    en: [inert primes]
+    vi: [các số nguyên tố quán tính]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [ramification-index-prime, residue-degree]
+- id: ramified-prime
+  term:
+    en: ramified prime
+    vi: số nguyên tố rẽ nhánh
+  forms:
+    en: [ramified primes, totally ramified prime]
+    vi: [các số nguyên tố rẽ nhánh]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [ramification-index-prime]
+- id: conductor-of-order
+  term:
+    en: conductor of an order
+    vi: dẫn tử của một thứ tự
+  forms:
+    en: [conductors of orders]
+    vi: [dẫn tử của thứ tự]
+  home: T2/04-ramification/03-ramk-kummer-dedekind
+  prerequisites: [order-in-number-field]
+- id: kummer-dedekind-theorem
+  term:
+    en: Kummer-Dedekind theorem
+    vi: định lý Kummer-Dedekind
+  forms:
+    en: [theorem of Kummer and Dedekind]
+    vi: [định lý của Kummer và Dedekind]
+  home: T2/04-ramification/03-ramk-kummer-dedekind
+  prerequisites: [ramification-index-prime, residue-degree, index-of-algebraic-integer]
+- id: dedekind-criterion
+  term:
+    en: Dedekind's criterion
+    vi: tiêu chuẩn Dedekind
+  forms:
+    en: [Dedekind criterion]
+    vi: [tiêu chuẩn của Dedekind]
+  home: T2/04-ramification/04-ramk-dedekind-criterion
+  prerequisites: [kummer-dedekind-theorem]
+- id: different-ideal
+  term:
+    en: different of a number field
+    vi: iđêan sai phân của một trường số
+  forms:
+    en: [differents of number fields, relative different]
+    vi: [iđêan sai phân tương đối]
+  home: T2/04-ramification/06-ramk-different
+  prerequisites: [fractional-ideal, field-trace, field-discriminant]
+- id: decomposition-group
+  term:
+    en: decomposition group
+    vi: nhóm phân rã
+  forms:
+    en: [decomposition groups, decomposition group of a prime]
+    vi: [các nhóm phân rã]
+  home: T2/04-ramification/07-ramk-galois
+  prerequisites: [galois-group, prime-of-number-field]
+- id: inertia-group-prime
+  term:
+    en: inertia group of a prime
+    vi: nhóm quán tính của một số nguyên tố
+  forms:
+    en: [inertia groups of primes]
+    vi: [nhóm quán tính của số nguyên tố]
+  home: T2/04-ramification/07-ramk-galois
+  prerequisites: [decomposition-group]
+- id: frobenius-element
+  term:
+    en: Frobenius element
+    vi: phần tử Frobenius
+  forms:
+    en: [Frobenius elements]
+    vi: [các phần tử Frobenius]
+  home: T2/04-ramification/08-ramk-frobenius
+  prerequisites: [decomposition-group, inertia-group-prime, frobenius-automorphism]
 - id: quadratic-field
   term:
     en: quadratic field

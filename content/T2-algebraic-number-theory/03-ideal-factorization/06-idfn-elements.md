@@ -50,7 +50,7 @@ The right side shows the three factorizations
 $$ 21 = 3 \cdot 7 = (1 + 2\sqrt{-5})(1 - 2\sqrt{-5}) = (4 + \sqrt{-5})(4 - \sqrt{-5}) . $$ {#eq:idfn-21}
 In $\mathbb{Z}[\sqrt{-26}]$ the number $27$ has factorizations of the lengths $3$ and $2$. So the theorem shows again that $\mathbb{Q}(\sqrt{-26})$ has more than two classes.
 
-The converse of the theorem is true too. Carlitz proved in 1960 that $\mathcal{O}_K$ is half-factorial exactly when $\operatorname{Cl}(K)$ has at most two elements [@carlitz1960]. @exr:idfn-carlitz-converse proves this for fields in which every ideal class contains a prime.
+The converse of the theorem is true too. Carlitz proved in 1960 that $\mathcal{O}_K$ is half-factorial exactly when $\operatorname{Cl}(K)$ has at most two elements [@carlitz1960]. @exr:idfn-carlitz-converse proves this from two facts: the group $\operatorname{Cl}(K)$ is finite, as Chapter 6 shows, and every class contains a prime of $K$. The second fact holds for every number field, but we do not prove it here.
 
 ## Modules survive up to one ideal
 

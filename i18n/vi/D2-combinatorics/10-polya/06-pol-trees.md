@@ -1,7 +1,7 @@
 ---
 title: Cây và phân tử
 source: content/D2-combinatorics/10-polya/06-pol-trees.md
-source_hash: "603f1553"
+source_hash: "ba4b0c03"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Pólya viết định lý của ông để đếm các hợp chất hóa học, 
 
 Đặt $Z(S_0) = 1$.
 
-::: theorem thm:pol-symmetric-cycle-index (Các nhóm đối xứng gộp lại)
+::: theorem thm:pol-symmetric-cycle-index (Các nhóm đối xứng gộp lại) {lean="none: needs `exp` of power series over polynomials and the cycle type count"}
 Trong các chuỗi lũy thừa theo $t$ với hệ số là các đa thức theo $p_1, p_2, \dots$,
 $$ \sum_{n \ge 0} Z(S_n) \, t^n = \exp \Bigl( \sum_{k \ge 1} \frac{p_k \, t^k}{k} \Bigr) . $$ {#eq:pol-symmetric-gf}
 :::
