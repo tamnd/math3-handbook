@@ -2343,7 +2343,7 @@ volumes:
     level: undergraduate
     year: 4
     budget: 350
-    prerequisites: [N8, C3]
+    prerequisites: [N8, C3, P1, C4]
     msc: ["94A", "42C", "65T"]
     status: planned
   - code: C7

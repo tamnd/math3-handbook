@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/N8-fourier-analysis/99-back/02-n8-where-next.md
-source_hash: "d433315d"
+source_hash: "da822613"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Chương 12 đã giải một phương trình dạng tích chập trên toàn đ
 
 ## C6 Xử lý tín hiệu
 
-Mục 7.6 đã chứng minh định lý lấy mẫu, Chương 9 đã xây dựng biến đổi Fourier nhanh, và Mục 11.7 đã đo một tín hiệu đồng thời theo thời gian và theo tần số. C6 dùng các công cụ này cho âm thanh và hình ảnh. Nó thiết kế các bộ lọc, nghiên cứu biến đổi rời rạc trong thực hành, rồi đi tới wavelet và cảm biến nén. Nó cũng cần C3 Đại số tuyến tính số.
+Mục 7.6 đã chứng minh định lý lấy mẫu, Chương 9 đã xây dựng biến đổi Fourier nhanh, và Mục 11.7 đã đo một tín hiệu đồng thời theo thời gian và theo tần số. C6 dùng các công cụ này cho âm thanh và hình ảnh. Nó thiết kế các bộ lọc, nghiên cứu biến đổi rời rạc trong thực hành, rồi đi tới wavelet và cảm biến nén. Nó cũng cần C3 Đại số tuyến tính số, P1 Xác suất và C4 Tối ưu hóa.
 
 ## D8 Tổ hợp cộng tính
 

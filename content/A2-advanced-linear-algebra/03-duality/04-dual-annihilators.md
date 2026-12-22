@@ -11,6 +11,9 @@ Let $W$ be a subspace of $V$. The **annihilator** of $W$ is the set of the funct
 $$ W^0 = \{ \varphi \in V^{*} : \varphi(w) = 0 \text{ for all } w \in W \} . $$
 :::
 
+::: lean def:dual-annihilator
+:::
+
 $W^0$ is a subspace of $V^{*}$: if $\varphi$ and $\psi$ are zero on $W$, so are $\varphi + \psi$ and $c\varphi$. Two cases are clear: $\{0\}^0 = V^{*}$, and $V^0 = \{0\}$. The larger the subspace, the more conditions a functional must meet, so the smaller the annihilator: if $W_1 \subseteq W_2$, then $W_2^0 \subseteq W_1^0$.
 
 ::: example ex:dual-annihilator-line (The annihilator of a line in R^3)
@@ -60,6 +63,9 @@ First, $Z(W^0) = W$. Each vector of $W$ is a common zero of $W^0$, so $W \subset
 Next, $Z(U)^0 = U$ for each subspace $U$ of $V^{*}$. Each functional of $U$ vanishes on $Z(U)$, so $U \subseteq Z(U)^0$. For the dimensions, apply @thm:dual-annihilator-dimension to $U$ inside $V^{*}$: $\dim U^0 = n - \dim U$, where $U^0$ lies in $V^{**}$. The evaluation map $E$ of @thm:dual-double-dual is an isomorphism, and $E(v)$ lies in $U^0$ exactly when $v$ lies in $Z(U)$. So $\dim Z(U) = n - \dim U$, and by @eq:dual-annihilator-dimension $\dim Z(U)^0 = \dim U$. A subspace of $Z(U)^0$ with the same dimension is all of it.
 
 So the two maps are inverse to each other. A functional vanishes on $W_1 + W_2$ exactly when it vanishes on $W_1$ and on $W_2$, which gives the first formula. The second is a level 3 exercise.
+:::
+
+::: lean prop:dual-annihilator-match
 :::
 
 The proposition is a dictionary. A subspace of dimension $k$ in $V$ is the same thing as a subspace of dimension $n - k$ in $V^{*}$: the space of the equations that cut it out. Lines in $\mathbb{R}^3$ match planes of functionals, and planes match lines of functionals. Large subspaces of $V$ need few equations.

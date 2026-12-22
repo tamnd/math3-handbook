@@ -1,7 +1,7 @@
 ---
 title: Đối chiều
 source: content/A2-advanced-linear-algebra/02-quotients/05-quo-codimension.md
-source_hash: "faa026f4"
+source_hash: "a59cabce"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Số chiều của $V/W$ đo xem phần của $V$ nằm ngoài $W$ lớn đến 
 
 ::: definition def:quo-codimension (Đối chiều)
 **Đối chiều** của một không gian con $W$ của $V$ là $\operatorname{codim} W = \dim V/W$.
+:::
+
+::: lean def:quo-codimension
 :::
 
 Khi $V$ hữu hạn chiều, @thm:quo-dimension cho $\operatorname{codim} W = \dim V - \dim W$. Một đường thẳng trong $\mathbb{R}^3$ có đối chiều 2, một mặt phẳng có đối chiều 1, và $\{0\}$ có đối chiều 3. Đối chiều đếm số điều kiện tuyến tính độc lập cắt $W$ ra khỏi $V$, còn số chiều đếm số tham số tự do bên trong $W$.

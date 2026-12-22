@@ -1,7 +1,7 @@
 ---
 title: Phân tích nguyên sơ
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/05-minp-primary.md
-source_hash: "10472a95"
+source_hash: "6cbfbb28"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ và trên $\ker (pq)(T)$ toán tử $(tq)(T)$ là phép chiếu lên $\ker p(T)$
 
 ::: proof
 Thay $T$ vào đẳng thức: $s(T) p(T) + t(T) q(T) = I$. Đặt $E = (tq)(T)$ và $E' = (sp)(T)$, nên $E + E' = I$. Đặt $W = \ker (pq)(T)$. Cả $E$ và $E'$ đều biến $W$ vào $W$, theo @cor:minp-kernel-invariant. Với $w$ thuộc $W$, $p(T) E w = t(T) (pq)(T) w = 0$, nên $Ew$ thuộc $\ker p(T)$. Tương tự $E'w$ thuộc $\ker q(T)$. Vậy $w = Ew + E'w$ là tổng của một vectơ của $\ker p(T)$ và một vectơ của $\ker q(T)$. Cả hai hạt nhân đều nằm trong $W$. Nếu $w$ thuộc cả hai thì $w = t(T) q(T) w + s(T) p(T) w = 0$. Vậy tổng là trực tiếp. Cuối cùng, $E$ bằng $I$ trên $\ker p(T)$, vì $E' = s(T)p(T)$ bằng $0$ ở đó, và $E$ bằng $0$ trên $\ker q(T)$. Vậy $E$ là phép chiếu lên $\ker p(T)$ dọc theo $\ker q(T)$.
+:::
+
+::: lean lem:minp-coprime-kernels
 :::
 
 ::: theorem thm:minp-primary-decomposition (Phân tích nguyên sơ)

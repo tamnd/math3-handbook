@@ -58,7 +58,7 @@ The topics below appear in more than one volume. Their homes are fixed now so th
 
 ## 4. Edges between shelves (generated)
 
-The graph has 588 direct edges: 359 inside a shelf and 229 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
+The graph has 591 direct edges: 359 inside a shelf and 232 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
 
 | From \ to | S | F | A | N | G | T | D | P | C | X |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -66,14 +66,14 @@ The graph has 588 direct edges: 359 inside a shelf and 229 across shelves. A row
 | F | 0 | 30 | 3 | 1 | 3 | 1 | 2 | 0 | 0 | 2 |
 | A | 0 | 7 | 37 | 3 | 13 | 4 | 5 | 1 | 3 | 6 |
 | N | 0 | 3 | 3 | 73 | 12 | 5 | 2 | 9 | 20 | 3 |
-| G | 0 | 7 | 11 | 13 | 58 | 6 | 2 | 0 | 8 | 12 |
+| G | 0 | 7 | 11 | 13 | 57 | 6 | 2 | 0 | 8 | 12 |
 | T | 0 | 1 | 2 | 0 | 0 | 28 | 0 | 0 | 1 | 5 |
 | D | 0 | 2 | 3 | 0 | 0 | 0 | 33 | 3 | 5 | 2 |
-| P | 0 | 1 | 0 | 5 | 1 | 2 | 5 | 23 | 13 | 0 |
-| C | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 42 | 3 |
+| P | 0 | 1 | 0 | 5 | 1 | 2 | 5 | 23 | 14 | 0 |
+| C | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 43 | 3 |
 | X | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 7 |
 
-Three facts stand out. Shelf C takes from shelves A, N, G, T, D and P and gives only to X, so the applied volumes can be written late without blocking anything. Shelves N, G and A carry most cross edges: they are the core that the other shelves stand on. Shelf S enters the university shelves only through S24 (to F1, A1 and G24 Olympiad Geometry), so the school track and the university track can be written in parallel.
+Three facts stand out. Shelf C takes from shelves A, N, G, T, D and P and gives almost only to X, so the applied volumes can be written late and block little. The two exceptions are the edges from C8 Classical Mechanics to N17 and G16. Shelves N, G and A carry most cross edges: they are the core that the other shelves stand on. Shelf S enters the university shelves only through S24 (to F1, A1 and G24 Olympiad Geometry), so the school track and the university track can be written in parallel.
 
 ## 5. Numbers that order the writing (generated)
 
