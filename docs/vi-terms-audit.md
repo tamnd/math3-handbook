@@ -1781,7 +1781,7 @@ The vi text of the N7 front and back matter chose these words, with the N6 and A
 | Neumann series, Rayleigh quotient | chuỗi Neumann, thương Rayleigh |
 | min-max principle, Weyl's law | nguyên lý min-max, luật Weyl |
 | unitary (map, group) | unita |
-| tempered distributions, Fréchet space, Sobolev space | các phân bố tăng chậm, không gian Fréchet, không gian Sobolev |
+| tempered distributions, Fréchet space, Sobolev space | các phân bố ôn hòa, không gian Fréchet, không gian Sobolev |
 | Banach limit, ergodic theorem (mean, pointwise) | giới hạn Banach, định lý ergodic (trung bình, từng điểm) |
 | currents (geometric measure theory) | các dòng |
 | convex conjugate, subdifferential | liên hợp lồi, dưới vi phân |
@@ -2320,6 +2320,20 @@ A7 Chapter 3 (Noetherian and Artinian rings) chose these words. Chains are xích
 | filtration; subquotient | dãy lọc; thương của môđun con |
 | Euclidean algorithm; the tests (of a program) | thuật toán Euclid; các bài kiểm thử |
 
+A7 Chapter 4 (primary decomposition) chose these words. The registry gives phân tích nguyên sơ tối tiểu, iđêan nguyên tố liên kết, iđêan nguyên tố nhúng, thành phần nguyên sơ cô lập, lũy thừa ký hiệu, môđun con nguyên sơ and iđêan bất khả quy.
+
+| English | Vietnamese |
+|---|---|
+| ideal quotient; primary, $\mathfrak{p}$-primary | thương iđêan; nguyên sơ, $\mathfrak{p}$-nguyên sơ |
+| doubled line; staircase | đường thẳng kép; cầu thang |
+| splitting tree; leaf; node | cây tách; lá; nút |
+| minimal generators; least common multiple | phần tử sinh tối tiểu; bội chung nhỏ nhất |
+| prime avoidance; unmixed | tránh nguyên tố; không trộn lẫn |
+| modular systems (Macaulay); tract | hệ môđula; chuyên khảo |
+| isolated set (of radicals); redundant decomposition | tập cô lập; phân tích thừa |
+| primes belonging to $I$ | các iđêan nguyên tố thuộc về $I$ |
+| factorial ring; derivative across the line | miền phân tích duy nhất; đạo hàm ngang |
+
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 
 | English | Vietnamese |
@@ -2521,7 +2535,7 @@ N8 Chapter 5 chose these words. "Trapezoid rule" is công thức hình thang, as
 | half-width; step count | nửa độ rộng; số bước |
 | envelope; truncated integral | đường bao; tích phân bị cắt |
 | improper integral; Dirichlet integral | tích phân suy rộng; tích phân Dirichlet |
-| Schwartz seminorm; tempered distribution | nửa chuẩn Schwartz; phân bố tăng chậm |
+| Schwartz seminorm; tempered distribution | nửa chuẩn Schwartz; phân bố ôn hòa |
 | compact support; mollifier; smoothing kernel | giá compact; hàm làm trơn; nhân làm trơn |
 | Gaussian means; round trip | trung bình Gauss; cả lượt đi và về |
 | uncertainty principle; characteristic function | nguyên lý bất định; hàm đặc trưng |
@@ -2556,6 +2570,19 @@ N8 Chapter 7 chose these words. The theta law is "quy luật biến đổi của
 | cardinal function (Whittaker) | hàm chính yếu |
 | Dirac comb | lược Dirac |
 
+N8 Chapter 8 chose these words. A tempered distribution is "phân bố ôn hòa", the registry form, and the front and back pages of N8 and N7 and the notes of N8 now use it too. A distribution is always "phân bố", never "phân phối", which stays for probability.
+
+| English | Vietnamese |
+|---|---|
+| function of temperate growth; polynomial growth | hàm tăng ôn hòa; độ tăng đa thức |
+| pairing (of a distribution with a test function) | phép ghép cặp |
+| move an operation to the test function | chuyển phép toán sang hàm thử |
+| damped function | hàm tắt dần |
+| comb; delta; unit mass | lược; delta; khối lượng đơn vị |
+| fundamental solution; Bessel potential | nghiệm cơ bản; thế vị Bessel |
+| support away from 0 | giá tránh 0 |
+| structure theorem | định lý cấu trúc |
+
 ### 5.16 Coding theory (D5)
 
 Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concepts/D.yaml`.
@@ -2579,3 +2606,21 @@ Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concep
 | information set decoding; guess | giải mã theo tập thông tin; lần đoán |
 | three-dimensional matching | bài toán ghép bộ ba |
 | NP-hard; NP-complete | NP-khó; NP-đầy đủ |
+
+D5 Chapter 3 chose these words.
+
+| English | Vietnamese |
+|---|---|
+| trivial perfect code | mã hoàn hảo tầm thường |
+| redundancy | độ dư |
+| proportional vectors | vectơ tỉ lệ với nhau |
+| class (of vectors) | lớp |
+| unit word; check letter | từ đơn vị; chữ cái kiểm tra |
+| bordered circulant; matrix of signs | ma trận tuần hoàn có viền; ma trận dấu |
+| weight distribution; equidistant | phân bố trọng số; cách đều |
+| regular simplex; regular tetrahedron | đơn hình đều; tứ diện đều |
+| complete decoder; inner code | bộ giải mã đầy đủ; mã trong |
+| probe; football pool | tàu thăm dò; trò cá cược bóng đá |
+| discriminant; Lloyd's theorem | biệt thức; định lý Lloyd |
+| squares modulo $p$ | các bình phương modulo $p$ |
+| design; Steiner system | thiết kế; hệ Steiner |

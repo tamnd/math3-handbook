@@ -2,7 +2,7 @@
 title: Uncertainty on finite groups
 ---
 
-On a finite group the natural size of a function is the number of points where it is not $0$. For $f : \mathbb{Z}/N\mathbb{Z} \to \mathbb{C}$ let $\operatorname{supp} f = \{ j : f(j) \ne 0 \}$. We use the transform of Chapter 9,
+On a finite group the natural size of a function is the number of points where it is not $0$. For $f : \mathbb{Z}/N\mathbb{Z} \to \mathbb{C}$ let $\operatorname{supp} f = \{ j : f(j) \ne 0 \}$. We use the transform of @def:fagr-fourier,
 $$ \hat f(k) = \frac1N \sum_{j=0}^{N-1} f(j) \, e^{-2\pi i jk/N} , \qquad f(j) = \sum_{k=0}^{N-1} \hat f(k) \, e^{2\pi i jk/N} . $$ {#eq:uncp-dft}
 A constant factor in front of the transform does not change its support, so the results of this section hold for each normalization.
 

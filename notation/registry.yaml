@@ -607,6 +607,8 @@ symbols:
         meaning: the orthogonal space of a subspace U of a Lie algebra under a symmetric invariant form
       - meaning: the dual code of a linear code, the words orthogonal to all codewords
         scope: D5/02-linear-codes
+      - scope: N8/10-pontryagin-duality
+        meaning: the annihilator of a subgroup H, the characters of the group that are 1 on H
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -1773,6 +1775,8 @@ symbols:
     local:
       - scope: A8
         meaning: the character of a representation V, as \chi_V; also a numbered character, as \chi_1
+      - scope: N8/09-finite-abelian-groups
+        meaning: the k-th character of Z/NZ, e^{2 pi i jk/N} at j, as \chi_k; \chi_0 is the trivial character of any group
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -1844,6 +1848,10 @@ symbols:
         scope: G6
       - scope: D4/10-discrepancy
         meaning: the sum chi(S) of the colors of the points of a set S under a coloring chi of the points with +1 and -1
+      - scope: N8/09-finite-abelian-groups
+        meaning: the value of a character of a finite abelian group, or of a Dirichlet character
+      - scope: N8/10-pontryagin-duality
+        meaning: the value of a character of a locally compact abelian group at a point
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -2498,6 +2506,10 @@ symbols:
         meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
       - scope: N8/07-poisson-summation
         meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
+      - scope: N8/09-finite-abelian-groups
+        meaning: the convolution of two functions on a finite abelian group G, the mean of f(x - y) g(y) over y in G
+      - scope: N8/10-pontryagin-duality
+        meaning: the convolution of two functions on a locally compact abelian group G, the integral of f(x - y) g(y) dy over G for a Haar measure
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -2890,6 +2902,8 @@ symbols:
         scope: G5/02-fundamental-group
       - scope: A8
         meaning: the central character of an irreducible character chi, a homomorphism from the center of C[G] to C, as \omega_\chi; its value \omega_\chi(C) at the sum of a class C is |C| chi(g)/chi(1) for g in C
+      - scope: N8/09-finite-abelian-groups
+        meaning: the root of unity e^{2 pi i/N}, as \omega_N
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -3017,6 +3031,8 @@ symbols:
         meaning: the product of two σ-algebras or of two measures, as \mathcal{A} \otimes \mathcal{B} and \mu \otimes \nu
       - scope: G5
         meaning: the tensor product of two abelian groups and its elements a \otimes b
+      - scope: N8/10-pontryagin-duality
+        meaning: the character (x, y) -> chi(x) psi(y) of a product of two groups
   - latex: '. \otimes_{.} .'
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
@@ -3897,6 +3913,8 @@ symbols:
         meaning: the principal series character induced from B
       - scope: D4/05-local-lemma
         meaning: the van der Waerden number W(2, k), the least n such that every 2-coloring of {1, ..., n} has a monochromatic k-term arithmetic progression, as W(k)
+      - scope: N8/10-pontryagin-duality
+        meaning: the characters chi with |chi - 1| < epsilon on a compact set K, as W(K, \varepsilon)
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4481,6 +4499,8 @@ symbols:
         meaning: the domain of phi_e, the set of inputs on which P_e halts, as W_e
       - scope: C5/07-k-means
         meaning: the least within-cluster sum of squares over the partitions into at most k clusters
+      - scope: N8/09-finite-abelian-groups
+        meaning: the Walsh-Hadamard matrix of order 2^n with the entries (-1)^{a.x}, as W_n
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -5023,6 +5043,10 @@ symbols:
         meaning: the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx, as \hat f(\xi)
       - scope: N8/07-poisson-summation
         meaning: the Fourier transform of f in L^1(R^n) or in L^2(R), as \hat f(\xi)
+      - scope: N8/09-finite-abelian-groups
+        meaning: the Fourier transform of a function f on a finite abelian group G, the mean of f(x) times the conjugate of chi(x), as \hat f(\chi)
+      - scope: N8/10-pontryagin-duality
+        meaning: the Fourier transform of f in L^1(G) for a locally compact abelian group G, the integral of f times the conjugate of the character chi, as \hat f(\chi)
       - scope: N8/11-uncertainty
         meaning: the Fourier transform of f in L^1(R) or in L^2(R), as \hat f(\xi), and in Section 11.6 the discrete transform on Z/NZ, as \hat f(k)
   - latex: '\mathbf{P}(.)'
@@ -5340,6 +5364,8 @@ symbols:
         meaning: the wave e^{i n theta} on the circle, as e_n
       - scope: N8/06-plancherel
         meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
+      - scope: N8/10-pontryagin-duality
+        meaning: the evaluation chi -> chi(x) at a point x of G, a character of the dual group, as e_x; on the circle also the wave e_n(theta) = e^{i n theta}
       - scope: N8/11-uncertainty
         meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
   - latex: '\operatorname{Res}(.)'
@@ -6710,6 +6736,9 @@ symbols:
     meaning: the translate x \mapsto f(x + h) of a function f, as \tau_h f
     concept: translation
     volume: N6
+    local:
+      - scope: N8/10-pontryagin-duality
+        meaning: the translate x -> f(x - h) of a function f on a group, as \tau_h f
   # G4 Manifolds, Chapter 6
   - latex: 'g_{\alpha\beta}'
     meaning: the transition function of two local trivializations of a vector bundle, with values in the invertible matrices
@@ -6983,6 +7012,10 @@ symbols:
         meaning: the skew-symmetric 3 \times 3 matrix \hat{v} of a vector v in R^3, with \hat{v} w = v \times w
       - scope: N8/08-tempered-distributions
         meaning: the Fourier transform of a function or of a tempered distribution T, the functional phi -> T(\hat phi)
+      - scope: N8/09-finite-abelian-groups
+        meaning: the dual group of a finite abelian group G, its characters under multiplication, as \hat G
+      - scope: N8/10-pontryagin-duality
+        meaning: the dual group of a locally compact abelian group G, as \hat G
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -7038,6 +7071,9 @@ symbols:
     meaning: the convex conjugate of a function f, f^*(y) = sup_x (<y, x> - f(x))
     concept: convex-conjugate
     volume: C4
+    local:
+      - scope: N8/10-pontryagin-duality
+        meaning: the function x -> the conjugate of f(-x) on an abelian group
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
