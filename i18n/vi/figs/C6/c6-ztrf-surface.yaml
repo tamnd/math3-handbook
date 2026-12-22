@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-ztrf-surface.py in Vietnamese.
+# Alt: Bên trái, một mặt phẳng với các đường mức. Các đường khép kín bao quanh các dấu chéo tại hai cực điểm và các vòng tròn nhỏ tại 1 và -1, còn đường tròn đơn vị nét đậm đi sát các cực điểm và đi qua hai không điểm. Bên phải, độ lợi dọc theo đường tròn: nó đi lên từ những giá trị rất thấp tại 0, có một đỉnh nhọn 20.4 dB tại pi/4, rồi xuống những giá trị rất thấp tại pi.
+'(a)~level lines of $|H|$': '(a)~các đường mức của $|H|$'
+"(b)~the gain on the circle": "(b)~độ lợi trên đường tròn"

@@ -1,7 +1,7 @@
 ---
 title: Dữ liệu của cuốn sách này
 source: content/P4-stochastic-processes/00-front/03-p4-data.md
-source_hash: "85420114"
+source_hash: "80cbf5b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,13 +40,13 @@ Giấy phép: tệp chứa các con số của một bảng đã công bố, là
 
 ## Các trận động đất lớn
 
-Tệp `earthquakes-m7.csv` chứa 457 trận động đất có độ lớn từ 7 trở lên trên thế giới từ 1990 đến 2019, lấy từ danh mục của Cục Khảo sát Địa chất Hoa Kỳ [@usgs2026]. Trong số đó, 427 trận có độ lớn từ 7 đến 7.99, và 30 trận có độ lớn từ 8 trở lên. Một bản ghi là một trận động đất, với thời điểm theo giờ UTC, vĩ độ, kinh độ, độ sâu tính bằng km, độ lớn, loại thang độ lớn, mã trong danh mục và địa điểm. Trong 30 năm đó, trung bình mỗi năm có $15.23$ trận như vậy, với phương sai mẫu $12.87$. Năm ít nhất là 2017, với 7 trận, và năm nhiều nhất là 2010, với 24 trận. Chương 5 kiểm định các số đếm với phân phối Poisson và xem các độ lớn như các dấu, và Chương 7 dùng các khoảng thời gian giữa các trận động đất như một quá trình đổi mới.
+Tệp `earthquakes-m7.csv` chứa 457 trận động đất có độ lớn từ 7 trở lên trên thế giới từ 1990 đến 2019, lấy từ danh mục của Cục Khảo sát Địa chất Hoa Kỳ [@usgs2026]. Trong số đó, 427 trận có độ lớn từ 7 đến 7.99, và 30 trận có độ lớn từ 8 trở lên. Một bản ghi là một trận động đất, với thời điểm theo giờ UTC, vĩ độ, kinh độ, độ sâu tính bằng km, độ lớn, loại thang độ lớn, mã trong danh mục và địa điểm. Trong 30 năm đó, trung bình mỗi năm có $15.23$ trận như vậy, với phương sai mẫu $12.87$. Năm ít nhất là 2017, với 7 trận, và năm nhiều nhất là 2010, với 24 trận. Chương 5 kiểm định các số đếm với phân phối Poisson và xem các độ lớn như các dấu, và Chương 7 dùng các khoảng thời gian giữa các trận động đất như một quá trình đổi mới. Chương 13 kiểm định các thời điểm với giả thuyết cường độ không đổi.
 
 Giấy phép: thuộc phạm vi công cộng, một tác phẩm của chính phủ Hoa Kỳ. Danh mục có thể sửa một sự kiện sau ngày tải về, nên một lần tải mới có thể khác với tệp.
 
 ## Các thảm họa trong mỏ than
 
-Tệp `coal.csv` chứa ngày của 191 vụ nổ trong các mỏ than ở Anh làm chết từ 10 người trở lên, từ 15 tháng 3 năm 1851 đến 22 tháng 3 năm 1962. Danh sách là của Jarrett [@jarrett1979], theo bản trong gói R boot [@canty2025]. Một bản ghi là một thảm họa, với ngày của nó viết dưới dạng năm thập phân. Năm thập phân là 1851 cộng với số ngày sau 31 tháng 12 năm 1850, chia cho 365.25. Trong 191 thảm họa, 125 vụ xảy ra trước năm 1891. Khoảng cách trung bình giữa hai thảm họa là 213.4 ngày, và hai thảm họa cùng xảy ra vào ngày 6 tháng 12 năm 1875. Chương 5 dùng các ngày này cho một quá trình Poisson với cường độ thay đổi, giảm xuống vào khoảng năm 1890.
+Tệp `coal.csv` chứa ngày của 191 vụ nổ trong các mỏ than ở Anh làm chết từ 10 người trở lên, từ 15 tháng 3 năm 1851 đến 22 tháng 3 năm 1962. Danh sách là của Jarrett [@jarrett1979], theo bản trong gói R boot [@canty2025]. Một bản ghi là một thảm họa, với ngày của nó viết dưới dạng năm thập phân. Năm thập phân là 1851 cộng với số ngày sau 31 tháng 12 năm 1850, chia cho 365.25. Trong 191 thảm họa, 125 vụ xảy ra trước năm 1891. Khoảng cách trung bình giữa hai thảm họa là 213.4 ngày, và hai thảm họa cùng xảy ra vào ngày 6 tháng 12 năm 1875. Chương 5 dùng các ngày này cho một quá trình Poisson với cường độ thay đổi, giảm xuống vào khoảng năm 1890. Một bài tập của Chương 13 kiểm định xem các khoảng cách có cùng một phân phối hay không.
 
 Giấy phép: Unlimited, giấy phép của gói boot.
 

@@ -10,7 +10,7 @@ This is how @thm:rayleigh is proved. It shows more: $R(\mathbf{x}) = \lambda_1$ 
 
 ## The largest eigenvalue
 
-::: theorem thm:gmx-degree-bounds (Bounds by the degrees)
+::: theorem thm:gmx-degree-bounds (Bounds by the degrees) {lean="none: Mathlib has the Rayleigh quotient, but not its link to the largest eigenvalue of the adjacency matrix"}
 Let $G$ have the average degree $\bar d = 2m/n$ and the largest degree $\Delta$. Then $\bar d \le \lambda_1 \le \Delta$. Moreover $\lambda_1 = \bar d$ if and only if $G$ is regular.
 :::
 
@@ -22,7 +22,7 @@ If $G$ is $k$-regular, then $\bar d = \Delta = k$. If $\lambda_1 = \bar d = R(\m
 
 For the star $K_{1,n-1}$, $\bar d < 2$ and $\Delta = n - 1$, but $\lambda_1 = \sqrt{n - 1}$. The next result is the theorem of Perron and Frobenius for graphs; A2 proves it for all matrices with nonnegative entries. For graphs the proof is short.
 
-::: proposition prop:gmx-perron-graph (Perron's theorem for graphs)
+::: proposition prop:gmx-perron-graph (Perron's theorem for graphs) {lean="none: A2 has the Perron-Frobenius theorem, but its link to the sorted eigenvalues of a graph is long"}
 Let $G$ be a connected graph. Then:
 
 1. $\lambda_1$ has an eigenvector whose entries are all positive;
@@ -40,7 +40,7 @@ The positive unit eigenvector for $\lambda_1$ is the [Perron vector]{.idx} of $G
 
 ## Bipartite graphs and the diameter
 
-::: theorem thm:gmx-bipartite-symmetric (Bipartite graphs have symmetric spectra)
+::: theorem thm:gmx-bipartite-symmetric (Bipartite graphs have symmetric spectra) {lean="none: needs the multiplicities of eigenvalues and the traces of powers; the proof is long"}
 A graph $G$ is bipartite if and only if its spectrum is symmetric about 0: for every $\lambda$, the multiplicities of $\lambda$ and $-\lambda$ are equal. A connected graph $G$ is bipartite if and only if $\lambda_n = -\lambda_1$.
 :::
 
@@ -52,7 +52,7 @@ If the spectrum is symmetric, then $\operatorname{tr} A^k = \sum_i \lambda_i^k =
 Let $G$ be connected with $\lambda_n = -\lambda_1$, and let $\mathbf{x}$ be an eigenvector for $\lambda_n$. With $\lambda = \lambda_n$, @eq:gmx-perron-chain is a chain of equalities. As in the proof of @prop:gmx-perron-graph, no entry of $\mathbf{x}$ is zero. Equality in the triangle inequality, with $\sum a_{uv}x_ux_v = \lambda_n\mathbf{x}^{\mathsf T}\mathbf{x} < 0$, means that $x_ux_v < 0$ for every edge $uv$. So the signs of $\mathbf{x}$ split $V$ into two sides with no edge inside a side.
 :::
 
-::: theorem thm:gmx-diameter (Diameter and distinct eigenvalues)
+::: theorem thm:gmx-diameter (Diameter and distinct eigenvalues) {lean="none: needs the minimal polynomial of the adjacency matrix and counts of walks; the proof is long"}
 A connected graph of diameter $D$ has at least $D + 1$ distinct eigenvalues.
 :::
 
@@ -66,7 +66,7 @@ The bound is sharp for $K_n$, for the Petersen graph and for the cubes $Q_d$.
 
 Deleting a vertex cannot move the eigenvalues far. The eigenvalues of $G - v$ lie in the gaps between those of $G$. This **interlacing** holds for every induced subgraph, with a shift by the number of deleted vertices.
 
-::: theorem thm:gmx-interlacing (Interlacing)
+::: theorem thm:gmx-interlacing (Interlacing) {lean="none: Mathlib has no Courant-Fischer theorem and no interlacing of eigenvalues"}
 Let $H$ be an induced subgraph of $G$ with $n - k$ vertices, and let $\theta_1 \ge \dots \ge \theta_{n-k}$ be its eigenvalues. Then
 $$ \lambda_i \ge \theta_i \ge \lambda_{i+k} \qquad (1 \le i \le n - k) . $$
 In particular, the eigenvalues of $G - v$ interlace those of $G$: $\lambda_1 \ge \theta_1 \ge \lambda_2 \ge \theta_2 \ge \dots \ge \theta_{n-1} \ge \lambda_n$.

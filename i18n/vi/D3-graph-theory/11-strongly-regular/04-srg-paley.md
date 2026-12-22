@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị Paley"
 source: content/D3-graph-theory/11-strongly-regular/04-srg-paley.md
-source_hash: "edc23d95"
+source_hash: "d8c22a67"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Cho $t$ là một số không chính phương modulo $p$. Ánh xạ $x \mapsto t
 ::: lean prop:srg-paley-self-complementary
 :::
 
-::: theorem thm:srg-paley (Đồ thị Paley là chính quy mạnh)
+::: theorem thm:srg-paley (Đồ thị Paley là chính quy mạnh) {lean="none: needs quadratic character sums over ZMod p; the proof is long"}
 Cho $p$ là một số nguyên tố với $p \equiv 1 \pmod 4$. Đồ thị Paley $P(p)$ là một đồ thị hội nghị, với các tham số
 $$ \Big(p, \ \frac{p - 1}{2}, \ \frac{p - 5}{4}, \ \frac{p - 1}{4}\Big) . $$
 :::

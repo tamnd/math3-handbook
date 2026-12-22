@@ -1,0 +1,9 @@
+title: "Vành định giá, vành định giá rời rạc và miền Dedekind"
+budget: 34
+concepts: [valuation-ring, value-group, discrete-valuation, discrete-valuation-ring, uniformizer, dedekind-domain, fractional-ideal, invertible-ideal, ideal-class-group]
+figures: [a7-dede-opening, a7-dede-valuation, a7-dede-lex, a7-dede-dvr, a7-dede-local, a7-dede-factorization, a7-dede-two-generators, a7-dede-class-group, a7-dede-lattice-bound, a7-dede-steinitz, a7-dede-map]
+sources: [kummer1847, dedekind1871, dedekind1894, steinitz1911, noether1927, krull1932, prufer1932, zariskisamuel1958, zariskisamuel1960, atiyahmacdonald1969, matsumura1986, eisenbud1995, swansonhuneke2006, mathlib2026]
+source: content/A7-commutative-algebra/10-valuations-dedekind/chapter.yaml
+source_hash: "3063e980"
+translator: agent
+reviewed_by: ""
