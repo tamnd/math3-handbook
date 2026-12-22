@@ -36,14 +36,13 @@ NOISY = [run(D + V, mu) for mu in (0.02, 0.1)]
 assert abs(CLEAN[0][100] - 0.0642) < 5e-5 and abs(CLEAN[1][100] - 5.61e-4) < 5e-7
 assert len(CLEAN[2]) < 100
 FLOORS = [math.sqrt(sum(v * v for v in r[500:]) / len(r[500:])) for r in NOISY]
-print(FLOORS)
 assert abs(FLOORS[0] - 0.03) < 0.006 and abs(FLOORS[1] - 0.09) < 0.015, FLOORS
 
 ALT = ("Two plots of a distance on a logarithmic scale against the number of steps. Left: for the step 0.02 the distance "
        "falls to about 0.00002 after 500 steps, for 0.1 it falls to 0.00001 before 200 steps, and for 0.4 it grows out of "
        "the plot. Right: with noise in the record the curve for 0.1 falls fast and stays near 0.09, and the curve for "
        "0.02 falls slowly and stays near 0.03.")
-STYLE = [("series1", "0.02"), ("accent", "0.1"), ("series2", "0.4")]
+STYLE = [("series1", "0.02"), ("series3", "0.1"), ("series2", "0.4")]
 
 
 @figure("c6-fltr-lms", size=(FULL, 2.2), panels=2, aspect="auto", share=False, alt=ALT)
@@ -64,8 +63,8 @@ def lms(cs):
         c.caption = cap
         if end == 500:
             c.label(ax(330, math.log10(CLEAN[0][330])), "0.02", pos="right", color="series1", size="scriptsize", gap=5)
-            c.label(ax(150, math.log10(CLEAN[1][150])), "0.1", pos="right", color="accent", size="scriptsize", gap=5)
+            c.label(ax(150, math.log10(CLEAN[1][150])), "0.1", pos="right", color="series3", size="scriptsize", gap=5)
             c.label(ax(len(CLEAN[2]) - 5, 0.8), "0.4", pos="right", color="series2", size="scriptsize", gap=5)
         else:
-            c.label(ax(900, -1.0), "0.1", pos="above", color="accent", size="scriptsize", gap=8)
+            c.label(ax(900, -1.0), "0.1", pos="above", color="series3", size="scriptsize", gap=8)
             c.label(ax(900, -1.5), "0.02", pos="below", color="series1", size="scriptsize", gap=8)

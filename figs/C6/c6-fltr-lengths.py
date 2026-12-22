@@ -27,12 +27,11 @@ def lengths(c):
     ax = Ax(c, (10, 88), (0, 80), 3.0, 1.85, xticks=[(k, str(k)) for k in (20, 40, 60, 80)], origin=(10, 0),
             yticks=[(k, str(k)) for k in (20, 40, 60, 80)], xlabel="taps", ylabel="dB")
     c.construction(ax(10, 60), ax(88, 60))
-    for data, col, dash, name, at in ((EQ, "accent", "solid", r"\text{exchange}", 27), (KA, "series2", "dashed", "", 0),
-                                      (LS, "series3", "dotted", "", 0)):
+    for data, col, dash in ((EQ, "series1", "solid"), (KA, "series2", "dashed"), (LS, "series3", "dotted")):
         pts = [(2 * k + 1, data[k]) for k in KS]
         c.polyline([ax(*p) for p in pts], color=col, dash=dash, width=1.0)
         for p in pts:
             c.point(ax(*p), color=col, r=1.3)
-    c.label(ax(55, EQ[27]), r"\text{exchange}", pos="left", color="accent", size="scriptsize", gap=5)
+    c.label(ax(55, EQ[27]), r"\text{exchange}", pos="left", color="series1", size="scriptsize", gap=5)
     c.label(ax(47, KA[23]), r"\text{window}", pos="right", color="series2", size="scriptsize", gap=8)
     c.label(ax(71, LS[35]), r"\text{least squares}", pos="below", color="series3", size="scriptsize", gap=9)

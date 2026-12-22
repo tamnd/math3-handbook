@@ -36,12 +36,12 @@ def types(cs):
         c.view(-0.25, 1.3, -0.1, 1.15)
         ax = Ax(c, (-0.5, 3.5), (-0.6, 0.75), 1.05, 0.95, xticks=[(1, ""), (2, ""), (3, "3")] if name != "III" else
                 [(1, ""), (2, ""), (3, "")], yticks=[(-0.5, ""), (0.5, "")], origin=(-0.5, 0), xlabel="n", over=0.07)
-        ax.stems(list(enumerate(h)), color="accent")
+        ax.stems(list(enumerate(h)), color="series1")
         c.caption = f"type {name}"
         c = cs[i + 4]
         c.view(-0.25, 1.3, -0.25, 1.05)
         ax = Ax(c, (0, PI), (0, 1.1), 1.05, 0.9, xticks=[(PI / 2, ""), (PI, r"\pi")], yticks=[(1, "1")],
                 xlabel=r"\omega", over=0.07)
-        ax.curve([(PI * j / 200, a(PI * j / 200)) for j in range(201)], color="accent", width=1.1)
+        ax.curve([(PI * j / 200, a(PI * j / 200)) for j in range(201)], color="series1", width=1.1)
         for z in zeros:
             c.point(ax(z, 0), color="series2", r=1.8)

@@ -31,13 +31,13 @@ def draw(cs):
     t = 2 * np.arange(75) / 74 - 1
     win = np.i0(BETA * np.sqrt(np.maximum(0, 1 - t * t))) / np.i0(BETA)
     for n, v in enumerate(win):
-        a.point(ax(n, v), color="accent", r=0.9)
+        a.point(ax(n, v), color="series1", r=0.9)
     a.caption = "the window"
     ax = Ax(b, (0, PI), (FLOOR, 5), 2.1, 1.45, xticks=[(PI / 2, ""), (PI, "")], xlabel=r"\omega",
             yticks=[(-80, "-80"), (-60, "-60"), (-40, "-40"), (-20, "-20"), (0, "0")])
     for x, s in ((PI / 2, r"\frac{\pi}{2}"), (PI, r"\pi")):
         b.label((ax(x, 0)[0], ax(0, 0)[1]), s, pos="above", size="scriptsize", gap=3)
-    for h, col, dash, width in ((R, "series2", "dotted", 0.9), (H, "accent", "solid", 0.9)):
+    for h, col, dash, width in ((R, "series2", "dotted", 0.9), (H, "series1", "solid", 0.9)):
         y = 20 * np.log10(np.maximum(np.abs(amp(h, W)), 1e-9))
         ax.curve(list(zip(W, np.maximum(y, FLOOR))), color=col, dash=dash, width=width)
     b.construction(ax(0.55 * PI, -59.62), ax(PI, -59.62))

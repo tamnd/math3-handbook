@@ -30,7 +30,7 @@ def specification(cs):
     ax = Ax(a, (0, PI), (0, 1.15), 2.2, 1.5, xticks=[(0.4 * PI, r"\omega_p"), (0.6 * PI, r"\omega_s"), (PI, r"\pi")],
             yticks=[(0.06, ""), (0.9, r"1 - \delta_p"), (1.1, r"1 + \delta_p")], xlabel=r"\omega")
     for x0, x1, y0, y1 in ((0, 0.4 * PI, 0.9, 1.1), (0.6 * PI, PI, 0, 0.06)):
-        a.polygon([ax(x0, y0), ax(x1, y0), ax(x1, y1), ax(x0, y1)], fill="muted", opacity=0.25, stroke=None)
+        a.polygon([ax(x0, y0), ax(x1, y0), ax(x1, y1), ax(x0, y1)], fill="light", color=None)
     ax.curve(list(zip(W, np.abs(amp(HA, W)))), color="accent", width=1.1)
     a.label(ax(0.8 * PI, 0.06), r"\delta_s", pos="above", size="scriptsize", gap=3)
     a.caption = "a specification"

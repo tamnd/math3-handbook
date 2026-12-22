@@ -15,7 +15,7 @@ for i in range(3600):
 ALT = ("Left: the unit circle with a thick arc between the angles 0.7 and 2.5. Right: the same circle with four arcs of "
        "this length at slightly different distances from the center, each turned by a quarter of a full turn against "
        "the one before. Together they cover every angle.")
-STYLE = [("series1", "solid"), ("series2", "solid"), ("series3", "solid"), ("accent", "solid")]
+STYLE = [("series1", "solid"), ("series2", "solid"), ("series3", "solid"), ("series4", "solid")]
 
 
 def arc(r, a, b):

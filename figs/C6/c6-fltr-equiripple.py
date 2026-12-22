@@ -30,13 +30,13 @@ def equiripple(cs):
             xlabel=r"\omega")
     a.construction(ax(0, 1), ax(0.45 * PI, 1))
     w = np.linspace(0, PI, 801)
-    ax.curve(list(zip(w, amp(H, w))), color="accent", width=1.1)
+    ax.curve(list(zip(w, amp(H, w))), color="series1", width=1.1)
     a.caption = "the amplitude"
     ax = Ax(b, (0, PI), (-0.03, 0.03), 2.1, 1.4, xticks=[(PI / 2, ""), (PI, r"\pi")], xlabel=r"\omega",
             yticks=[(D, "0.0213"), (-D, "-0.0213")])
     for u, v, want, _ in BANDS:
         w = np.linspace(u, v, 501)
-        ax.curve(list(zip(w, want - amp(H, w))), color="accent", width=1.1)
+        ax.curve(list(zip(w, want - amp(H, w))), color="series1", width=1.1)
         for s in (D, -D):
             b.construction(ax(u, s), ax(v, s))
     for w, e in zip(REF, E):

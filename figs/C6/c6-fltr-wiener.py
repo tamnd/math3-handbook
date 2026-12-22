@@ -45,7 +45,7 @@ def wiener(cs):
         c.view(-0.25, 1.85, -0.1, 1.35)
         ax = Ax(c, (0, 150), (-4.2, 4.2), 1.6, 1.25, xticks=[(50, ""), (100, "100")],
                 yticks=[(-2, "-2"), (0, "0"), (2, "2")], xlabel="n")
-        ax.curve([(n, data[AT + n]) for n in range(150)], color="accent", width=0.7)
+        ax.curve([(n, data[AT + n]) for n in range(150)], color="series1", width=0.7)
         ax.curve([(n, X[AT + n]) for n in range(150)], color="ink", width=0.6)
         c.caption = cap
     c = cs[2]
