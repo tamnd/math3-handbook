@@ -344,6 +344,8 @@ symbols:
         meaning: the number N(t) of eigenvalues lambda <= t of a string or a membrane
       - scope: P4/05-poisson-processes
         meaning: the count of a point process in A
+      - scope: A9
+        meaning: the largest proper submodule of the Verma module M(lambda), as N(lambda)
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -585,6 +587,8 @@ symbols:
         meaning: the intensity measure of a point process
       - scope: D5/08-berlekamp-welch
         meaning: 'the error locator polynomial'
+      - scope: A9
+        meaning: the weight lattice of a root system
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -1559,6 +1563,8 @@ symbols:
         scope: F5/09-incompleteness-theorems
       - meaning: binary masking, a \preceq b when each binary digit 1 of a is a digit 1 of b
         scope: F5/13-hilberts-tenth-problem
+      - scope: A9
+        meaning: a chain of reflections, shifted by rho, leads from lambda down to mu, as mu \preceq lambda
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
@@ -1767,6 +1773,8 @@ symbols:
         meaning: the Riemann-Roch space L(D) of a divisor D, the meromorphic functions f with div f + D >= 0, and 0
       - scope: G6/06-riemann-roch
         meaning: the Riemann-Roch space L(D) of a divisor D, the meromorphic functions f with div f + D >= 0, and 0
+      - scope: A9
+        meaning: the irreducible quotient L(lambda) of the Verma module of highest weight lambda
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2356,6 +2364,8 @@ symbols:
     local:
       - meaning: the p-value of a test as a function of the observed statistic, as p(t)
         scope: P2/06-hypothesis-tests
+      - scope: A9
+        meaning: the Kostant partition function, the number of ways to write gamma as a sum of positive roots, as p(gamma)
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -3051,6 +3061,8 @@ symbols:
         meaning: the central character of an irreducible character chi, a homomorphism from the center of C[G] to C, as \omega_\chi; its value \omega_\chi(C) at the sum of a class C is |C| chi(g)/chi(1) for g in C
       - scope: N8/09-finite-abelian-groups
         meaning: the root of unity e^{2 pi i/N}, as \omega_N
+      - scope: A9
+        meaning: the i-th fundamental weight, as \omega_i
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -4125,6 +4137,8 @@ symbols:
         meaning: the mixed group M(K, H) of a group K of rotations and a subgroup H of index 2, the set H \cup (-(K \setminus H))
       - meaning: the moment generating function \mathbb{E}[e^{\theta X}]
         scope: P3/02-expectation-integral
+      - scope: A9
+        meaning: the Verma module of highest weight lambda, as M(lambda)
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -8237,6 +8251,8 @@ symbols:
         meaning: 'the load a/c of a server'
       - scope: P4/07-renewal-theory
         meaning: the load of a queue
+      - scope: A9/11-highest-weight-modules
+        meaning: half the sum of the positive roots
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -8806,6 +8822,8 @@ symbols:
     local:
       - scope: C8/10-liouville-arnold
         meaning: a basis vector v_j of the stabilizer, a discrete subgroup of R^n
+      - scope: A9
+        meaning: the vector 1 \otimes 1 that generates the Verma module M(lambda), as v_lambda
   # D4 Probabilistic Method, Chapter 12
   - latex: 'p_c(.)'
     meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
@@ -9705,6 +9723,23 @@ symbols:
   - latex: 'w_0'
     meaning: the longest element of the Weyl group
     concept: longest-element
+    volume: A9
+  # A9 Lie Algebras, Chapter 11
+  - latex: '\mathfrak{n}^+'
+    meaning: the sum of the root spaces of the positive roots
+    volume: A9
+  - latex: '\mathfrak{n}^-'
+    meaning: the sum of the root spaces of the negative roots
+    volume: A9
+  - latex: 'Q^+'
+    meaning: the set of the sums of simple roots with integer coefficients that are not negative
+    volume: A9
+  - latex: '\Lambda^+'
+    meaning: the set of the dominant weights
+    concept: dominant-weight
+    volume: A9
+  - latex: '\mu \leq \lambda'
+    meaning: lambda - mu is a sum of simple roots, the order on the weights
     volume: A9
   # N9 Partial Differential Equations, Chapter 1
   - latex: 'D^{.} .'
