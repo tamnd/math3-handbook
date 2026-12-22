@@ -2,7 +2,7 @@
 
 The program checks |psi(10^6) - 10^6| = 413.4 and the place where the two bounds cross."""
 
-from math import exp, log, log10, sqrt
+from math import log, log10, sqrt
 
 import numpy as np
 
@@ -32,10 +32,10 @@ f = lambda u: (u * log(10) - sqrt(u * log(10))) / log(10)               # noqa: 
 h = lambda u: u / 2 + 2 * log10(u * log(10))                            # noqa: E731
 U = [1 + k / 20 for k in range(221)]
 cross = [u for u, w in zip(U, U[1:]) if h(u) > f(u) and h(w) <= f(w)]
-print(cross, len(keep), exp(last and 0))
-assert len(cross) == 1 and 9 < cross[0] < 10.2
-ALT = ("Logarithmic axes, x from 10 to a trillion. A staircase, the true largest error up to a million, rises from 0.4 to about 800. "
-       "A dashed and a dotted curve lie far above it. The dotted one is higher at first, and they cross near x = ten to the 9.6.")
+assert abs(best[0] - 2.168) < 1e-3 and abs(last - 512.11) < 0.01
+assert len(cross) == 1 and cross[0] < 9.3706 < cross[0] + 0.051
+ALT = ("Logarithmic axes, x from 10 to a trillion. A staircase, the true largest error up to a million, rises from about 2 to about 500. "
+       "From x = 20 on a dashed and a dotted curve lie above it. The dotted one is higher at first, and they cross near x = ten to the 9.4.")
 
 
 @figure("t3-anxf-error", size=(FULL * 0.85, 2.9), aspect="auto", alt=ALT)
