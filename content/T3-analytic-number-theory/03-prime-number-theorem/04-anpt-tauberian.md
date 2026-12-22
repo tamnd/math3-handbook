@@ -10,7 +10,7 @@ A small example shows the difficulty. Let $f(t) = \cos t$ for $t \ge 0$. For $\o
 Let $f \colon [0, \infty) \to \mathbb{C}$ be bounded, and Riemann integrable on each bounded interval. For $\operatorname{Re} z > 0$ let $g(z) = \int_0^\infty f(t)\, e^{-zt}\, dt$. Suppose that $g$ extends to a holomorphic function on an open set $U$ that contains all $z$ with $\operatorname{Re} z \ge 0$. Then the integral $\int_0^\infty f(t)\, dt$ converges, and its value is $g(0)$.
 :::
 
-This is **Newman's Tauberian theorem**. The plan is to write $g(0) - \int_0^T f(t)\, dt$ as a contour integral around 0. A clever factor in the integrand makes the parts far from 0 small, and the part to the left of the line has $e^{zT}$ with $\operatorname{Re} z < 0$, which tends to 0 when $T \to \infty$.
+This is **Newman's Tauberian theorem**. The plan is to write $g(0) - \int_0^T f(t)\, dt$ as a contour integral around 0 (@fig:anpt-contour). A clever factor in the integrand makes the parts far from 0 small, and the part to the left of the line has $e^{zT}$ with $\operatorname{Re} z < 0$, which tends to 0 when $T \to \infty$.
 
 ::: figure fig:anpt-contour {fig=t3-anpt-contour width=0.62}
 The contour of Newman. $C_+$ is the half circle on the right. $C_-$ has the segment on $\operatorname{Re} z = -\delta$ and two short arcs, and it lies in the set $U$ (shaded, with the dotted border). For the entire function $g_T$ we may use the dashed half circle $C_-'$ in its place.

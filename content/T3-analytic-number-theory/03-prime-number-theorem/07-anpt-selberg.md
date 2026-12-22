@@ -14,7 +14,7 @@ Give each prime $p$ the weight $\log^2 p$, and give each product $pq$ of two pri
 | $10^4$ | 81 399.4 | 56 378.0 | 137 777.4 | 184 206.8 | $-4.6429$ |
 | $10^6$ | 12 796 869.5 | 10 168 349.2 | 22 965 218.7 | 27 631 021.1 | $-4.6658$ |
 
-The last column stays bounded. So the sum is $2x \log x$ with an error of the size $x$.
+The last column stays bounded. So the sum is $2x \log x$ with an error of the size $x$. @fig:anpt-selberg shows how the two parts add up.
 
 ::: figure fig:anpt-selberg {fig=t3-anpt-selberg width=1}
 Left: the weight $\log^2 p$ at each prime (solid bars) and the weight at each product of two primes (dashed bars with a dot), for $n \le 60$. Right: the sum of the weights up to $x$, divided by $x$. The thick curve is the sum of all weights, the thin one belongs to the primes and the dotted one to the products. The dashed line is $2 \log x$.

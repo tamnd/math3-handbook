@@ -46,7 +46,7 @@ Now let $t \ne 0$, and let $m \ge 0$ be the multiplicity of $1 + it$ as a zero o
 
 What would the primes look like if $1 + i\tau$ were a zero? The number $1 - i\tau$ would be a zero too, because $\zeta(\bar s) = \overline{\zeta(s)}$. For simple zeros the function $-\frac{\zeta'(s)}{\zeta(s)}$ would have the poles $\frac{1}{s - 1}$, $\frac{-1}{s - 1 - i\tau}$ and $\frac{-1}{s - 1 + i\tau}$. The formula $s \int_1^\infty \frac{x^{1 + i\tau}}{1 + i\tau}\, x^{-s - 1}\, dx = \frac{s}{(1 + i\tau)(s - 1 - i\tau)}$ shows which function of $x$ has such a pole with the residue 1. So we would expect
 $$ \frac{\psi(x)}{x} \approx 1 - \frac{x^{i\tau}}{1 + i\tau} - \frac{x^{-i\tau}}{1 - i\tau} = 1 - 2 \operatorname{Re} \frac{x^{i\tau}}{1 + i\tau} . $$ {#eq:anpt-swing}
-The right side has the period $\frac{2\pi}{\tau}$ in the variable $\log x$, and it never settles.
+The right side has the period $\frac{2\pi}{\tau}$ in the variable $\log x$, and it never settles (@fig:anpt-swing).
 
 ::: figure fig:anpt-swing {fig=t3-anpt-swing width=0.95}
 The function of @eq:anpt-swing for $\tau = 5$ (thick) and the true $\frac{\psi(x)}{x}$ (thin), for $1 \le x \le 10^4$. The wave has the amplitude $\frac{2}{\sqrt{26}} = 0.392$ for all $x$. The horizontal axis is logarithmic.

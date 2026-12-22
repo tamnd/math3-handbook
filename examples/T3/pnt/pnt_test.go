@@ -2,6 +2,7 @@ package pnt
 
 import (
 	"math"
+	"math/big"
 	"testing"
 
 	"github.com/tamnd/math3-handbook/examples/T3/arith"
@@ -260,3 +261,79 @@ func TestReciprocals(t *testing.T) {
 	near(t, "sum to 10^7", sum, 1.5746, 1e-4)
 	near(t, "with the tail", sum+1/math.Log(1e7), 1.6366, 1e-4)
 }
+
+// The smaller numbers that the text and the solutions print.
+func TestNumbersInText(t *testing.T) {
+	log := math.Log
+	near(t, "zeta(1.01)", first(Zeta(1.01)), 100.5779, 6e-5)
+	// The integral from 0 to 2 with a principal value is Euler's constant
+	// plus log log 2 plus the sum of (log 2)^k/(k k!).
+	const euler = 0.5772156649015329
+	c, p := euler+log(log(2)), 1.0
+	for k := 1.0; k < 40; k++ {
+		p *= log(2) / k
+		c += p / k
+	}
+	near(t, "the constant of the other li", c, 1.0452, 5.01e-5)
+	near(t, "li(200)", Li(200), 49.1, 0.0501)
+	near(t, "density near 10^8", 1000/log(1e8), 54.3, 0.0501)
+
+	last := Rows(1000000, func(x int) bool { return x == 1000000 })[0]
+	near(t, "R(10^6)", last.Theta-1e6, -1515.8, 0.0501)
+	near(t, "psi - theta", last.Psi-last.Theta, 1102, 0.5)
+	head := (last.Theta - 1e6) / log(1e6)
+	near(t, "first term", head, -109.7, 0.0501)
+	near(t, "second term", 2/log(2), 2.9, 0.0501)
+	near(t, "third term", float64(last.Pi)-Li(1e6)-head-2/log(2), -21.7, 0.0501)
+	near(t, "root of the lcm to 10^6", math.Exp(last.Psi/1e6), 2.7172, 5.01e-5)
+
+	squarefree := 0
+	arith.Blocks(1000000, 1<<16, func(b *arith.Block) {
+		for _, v := range b.Mu {
+			squarefree += v * v
+		}
+	})
+	if squarefree != 607926 {
+		t.Errorf("squarefree numbers: %d", squarefree)
+	}
+
+	lcm := big.NewInt(1)
+	for n := int64(2); n <= 100; n++ {
+		m := big.NewInt(n)
+		lcm.Mul(lcm, new(big.Int).Div(m, new(big.Int).GCD(nil, nil, lcm, m)))
+	}
+	if n := len(lcm.String()); n != 41 {
+		t.Errorf("the lcm to 100 has %d digits", n)
+	}
+	near(t, "root of the lcm to 100", math.Exp(0.940453), 2.561, 5.01e-4)
+
+	if n := TwoPrimes(30, arith.Primes(15)); n != 10 {
+		t.Errorf("products of two primes to 30: %d", n)
+	}
+	near(t, "quotient at 10^6", 210035*log(1e6)/(1e6*log(log(1e6))), 1.105, 5.01e-4)
+	primes := arith.Primes(1000000)
+	if n := len(primes); primes[n-3] != 999959 || primes[n-2] != 999961 {
+		t.Errorf("the last primes: %v", primes[n-3:])
+	}
+
+	// The integral of 1/log^2 is li(x) - x/log x + 2/log 2.
+	near(t, "integral of 1/log^2", Li(1e6)-1e6/log(1e6)+2/log(2), 6247.0, 0.0501)
+	near(t, "main term", 1e6/(log(1e6)*log(1e6)), 5239.2, 0.0501)
+	for _, c := range []struct{ x, pi, one, legendre float64 }{
+		{1e6, 78498, 467.6, -45.2}, {1e12, 37607912018, 57718368, -60615397},
+	} {
+		tol := max(0.0501, c.x*1e-12)
+		near(t, "a = 1", c.pi-c.x/(log(c.x)-1), c.one, tol)
+		near(t, "a = 1.08366", c.pi-c.x/(log(c.x)-1.08366), c.legendre, tol)
+	}
+	if h := OrderedProducts(8); h[6] != 3 || h[8] != 4 {
+		t.Errorf("ordered products: %v", h)
+	}
+	g := euler
+	near(t, "h(1)", 4*g*g-2*g, 0.178, 5.01e-4)
+	near(t, "h(2)", 2*log(2)-4*g+4*g*g, 0.410, 5.01e-4)
+	near(t, "19/210", Rows(10, power10)[1].MuOverN, 19.0/210, 1e-12)
+	near(t, "primes with 100 digits", 10/log(10)-100/(99*log(10)), 3.9, 0.0501)
+}
+
+func first(v, _ float64) float64 { return v }

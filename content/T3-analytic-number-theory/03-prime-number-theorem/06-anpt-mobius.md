@@ -53,11 +53,13 @@ where $\varepsilon(1) = 1$ and $\varepsilon(n) = 0$ for $n > 1$. It holds becaus
 
 ## How small is M(x)?
 
+The table has six values of $M(x)$, and @fig:anpt-mobius has all values up to $10^6$.
+
 ::: figure fig:anpt-mobius {fig=t3-anpt-mobius width=0.95}
 The Mertens function $M(x)$ for $x \le 10^6$, and the curves $\sqrt x$ and $-\sqrt x$ (dashed). In this range $\lvert M(x) \rvert < \sqrt x$ for all $x > 1$.
 :::
 
-@fig:anpt-mobius shows much more than $M(x) = o(x)$. What can we conclude? A bound $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ for every $\varepsilon > 0$ would show that the integral $\frac{1}{\zeta(s)} = s \int_1^\infty M(x)\, x^{-s - 1}\, dx$ converges for $\sigma > \frac12$. Then $\zeta(s)$ would have no zero there. This is the Riemann hypothesis, and nobody has a proof. Chapter 12 comes back to $M(x)$, and it shows that a table up to $10^6$ is weak evidence.
+The picture shows much more than $M(x) = o(x)$. What can we conclude? A bound $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ for every $\varepsilon > 0$ would show that the integral $\frac{1}{\zeta(s)} = s \int_1^\infty M(x)\, x^{-s - 1}\, dx$ converges for $\sigma > \frac12$. Then $\zeta(s)$ would have no zero there. This is the Riemann hypothesis, and nobody has a proof. Chapter 12 comes back to $M(x)$, and it shows that a table up to $10^6$ is weak evidence.
 
 ::: check chk:anpt-mobius
 1. Compute $M(10)$ and $\sum_{n \le 10} \frac{\mu(n)}{n}$ by hand.
