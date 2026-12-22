@@ -8955,6 +8955,13 @@ symbols:
     concept: heavy-top
     volume: C8
   # N9 Partial Differential Equations, Chapter 1
+  - latex: 'D^{.} .'
+    meaning: the partial derivative of a function with the multi-index alpha
+    concept: multi-index
+    volume: N9
+  - latex: '\nu'
+    meaning: the outward unit normal of a boundary, or the unit normal of a surface
+    volume: N9
   - latex: 'n_+'
     meaning: the number of positive eigenvalues of the matrix of a principal symbol of order 2, with multiplicity
     concept: principal-symbol

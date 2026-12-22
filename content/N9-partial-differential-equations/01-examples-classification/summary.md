@@ -19,6 +19,8 @@ title: Summary
 | $\nu$ | the outward unit normal of a boundary, or the unit normal of a surface | @sec:pcl-models |
 | $Q$ | the quadratic form a p^2 + 2b pq + c q^2 of the terms of order 2 | @sec:pcl-two-variables |
 | $\sigma(x, \xi)$ | the principal symbol of a linear operator | @sec:pcl-principal-symbol |
-| $n_+$, $n_-$, $n_0$ | the numbers of positive, negative and zero eigenvalues of the symbol | @sec:pcl-principal-symbol |
+| $n_+$ | the number of positive eigenvalues of the matrix of a principal symbol of order 2, with multiplicity | @sec:pcl-principal-symbol |
+| $n_-$ | the number of negative eigenvalues of the matrix of a principal symbol of order 2, with multiplicity | @sec:pcl-principal-symbol |
+| $n_0$ | the multiplicity of the eigenvalue 0 of the matrix of a principal symbol of order 2 | @sec:pcl-principal-symbol |
 | $P_r$ | the polydisc of radius r about 0 | @sec:pcl-kovalevskaya |
 | $\lVert v \rVert_r$ | the largest size of the components of v on P_r | @sec:pcl-kovalevskaya |

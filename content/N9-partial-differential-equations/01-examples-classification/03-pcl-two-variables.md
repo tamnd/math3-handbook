@@ -9,9 +9,9 @@ on an open set $U \subseteq \mathbb{R}^2$. The coefficients $a$, $b$, $c$ are co
 ::: definition def:pcl-types (The three types)
 At a point of $U$ the equation @eq:pcl-second-order is
 
-1. **hyperbolic** if $b^2 - ac > 0$;
-2. **parabolic** if $b^2 - ac = 0$;
-3. **elliptic** if $b^2 - ac < 0$.
+1. a **hyperbolic equation** if $b^2 - ac > 0$;
+2. a **parabolic equation** if $b^2 - ac = 0$;
+3. an **elliptic equation** if $b^2 - ac < 0$.
 
 It has a type on $U$ if it has this type at each point of $U$.
 :::

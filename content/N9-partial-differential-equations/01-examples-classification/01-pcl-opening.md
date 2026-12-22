@@ -19,11 +19,11 @@ For a [[multi-index]] $\alpha = (\alpha_1, \dots, \alpha_n)$ write $D^\alpha u =
 ::: definition def:pcl-order-linear (Order, linear, semilinear, quasilinear)
 Let $U \subseteq \mathbb{R}^n$ be open and $m \ge 1$. A partial differential equation on $U$ is an equation
 $$ F(x, u, Du, \dots, D^m u) = 0 , \qquad x \in U , $$
-for an unknown function $u$ on $U$, with a given function $F$. Its **order** is the largest $m$ for which a derivative of order $m$ of $u$ occurs in it. A classical solution is a function $u \in C^m(U)$ for which the equation holds at each point of $U$.
+for an unknown function $u$ on $U$, with a given function $F$. The **order of a partial differential equation** is the largest $m$ for which a derivative of order $m$ of $u$ occurs in it. A classical solution is a function $u \in C^m(U)$ for which the equation holds at each point of $U$.
 
 1. The equation is linear if it has the form $\sum_{|\alpha| \le m} a_\alpha(x) D^\alpha u = f(x)$. It is homogeneous if also $f = 0$.
 2. It is semilinear if it has the form $\sum_{|\alpha| = m} a_\alpha(x) D^\alpha u + H(x, u, \dots, D^{m-1} u) = 0$.
-3. It is **quasilinear** if it is linear in the derivatives of order $m$: these have coefficients $a_\alpha(x, u, \dots, D^{m-1} u)$, and the other terms contain derivatives of order at most $m - 1$.
+3. It is a **quasilinear equation** if it is linear in the derivatives of order $m$: these have coefficients $a_\alpha(x, u, \dots, D^{m-1} u)$, and the other terms contain derivatives of order at most $m - 1$.
 4. It is fully nonlinear if it is not quasilinear.
 :::
 

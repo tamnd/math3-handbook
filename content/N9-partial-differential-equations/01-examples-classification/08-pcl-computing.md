@@ -19,18 +19,18 @@ A Jacobi rotation makes one entry outside the diagonal equal to $0$. After a few
 // classify returns the type for the numbers of positive, negative and
 // zero eigenvalues.
 func classify(pos, neg, zero int) string {
-	n := pos + neg + zero
-	switch {
-	case zero == n:
-		return "not of order 2"
-	case pos == n || neg == n:
-		return "elliptic"
-	case zero == 0 && (pos == 1 || neg == 1):
-		return "hyperbolic"
-	case zero == 1 && (pos == n-1 || neg == n-1):
-		return "parabolic"
-	}
-	return "none"
+    n := pos + neg + zero
+    switch {
+    case zero == n:
+        return "not of order 2"
+    case pos == n || neg == n:
+        return "elliptic"
+    case zero == 0 && (pos == 1 || neg == 1):
+        return "hyperbolic"
+    case zero == 1 && (pos == n-1 || neg == n-1):
+        return "parabolic"
+    }
+    return "none"
 }
 ```
 
@@ -58,7 +58,7 @@ Input: a frequency $n \ge 1$ and a height $y > 0$. Output: the decimal logarithm
 ```go file=examples/N9/classify/classify.go region=growth
 // Growth returns the decimal logarithm of sinh(ny)/n for n >= 1, y > 0.
 func Growth(n, y float64) float64 {
-	return (n*y + math.Log(-math.Expm1(-2*n*y)/(2*n))) / math.Ln10
+    return (n*y + math.Log(-math.Expm1(-2*n*y)/(2*n))) / math.Ln10
 }
 ```
 
