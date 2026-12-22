@@ -5517,3 +5517,58 @@
     vi: [các thiết kế Witt]
   home: D5/11-assmus-mattson/06-asm-witt
   prerequisites: [steiner-system, golay-code, ternary-golay-code]
+# D5 Coding Theory, Chapter 12
+- id: tanner-graph
+  term:
+    en: Tanner graph
+    vi: đồ thị Tanner
+  forms:
+    en: [Tanner graphs]
+    vi: [các đồ thị Tanner]
+  home: D5/12-expander-codes/01-expc-opening
+  prerequisites: [linear-code, bipartite-graph]
+- id: low-density-parity-check-code
+  term:
+    en: low-density parity-check code
+    vi: mã kiểm tra chẵn lẻ mật độ thấp
+  forms:
+    en: [low-density parity-check codes, LDPC code, LDPC codes]
+    vi: [các mã kiểm tra chẵn lẻ mật độ thấp, mã LDPC]
+  home: D5/12-expander-codes/02-expc-ldpc
+  prerequisites: [tanner-graph]
+- id: bipartite-expander
+  term:
+    en: bipartite expander
+    vi: đồ thị giãn nở hai phía
+  forms:
+    en: [bipartite expanders, bipartite expander graph]
+    vi: [các đồ thị giãn nở hai phía]
+  home: D5/12-expander-codes/03-expc-expanders
+  prerequisites: [bipartite-graph]
+- id: unique-neighbour
+  term:
+    en: unique neighbour
+    vi: láng giềng duy nhất
+  forms:
+    en: [unique neighbours, unique neighbor]
+    vi: [các láng giềng duy nhất]
+  home: D5/12-expander-codes/03-expc-expanders
+  prerequisites: [bipartite-graph]
+- id: expander-code
+  term:
+    en: expander code
+    vi: mã giãn nở
+  forms:
+    en: [expander codes]
+    vi: [các mã giãn nở]
+  home: D5/12-expander-codes/04-expc-distance
+  prerequisites: [tanner-graph, bipartite-expander]
+- id: bit-flipping-algorithm
+  term:
+    en: bit flipping algorithm
+    vi: thuật toán lật bit
+  forms:
+    en: [bit flipping, bit flipping decoder]
+    vi: [lật bit]
+  home: D5/12-expander-codes/05-expc-flipping
+  prerequisites: [tanner-graph]
