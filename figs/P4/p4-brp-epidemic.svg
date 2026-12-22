@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.68pt" height="154.94pt" viewBox="0 0 374.68 154.94">
 <!-- figure p4-brp-epidemic from figs/P4/p4-brp-epidemic.py, function epidemic; fig:brp-epidemic -->
-<metadata id="m3-figure">{"name": "p4-brp-epidemic", "source": "figs/P4/p4-brp-epidemic.py", "function": "epidemic", "labels": ["fig:brp-epidemic"], "sha256": "0bcb6b7b0e7f6ab1f7d68dc670136ef72315a365b044076799cae5a1ee48ce54", "alt": "Two histograms of final sizes from 0 to 1000. (a) For R_0 = 0.8 the first bar holds almost all epidemics, and a few low bars follow it. (b) For R_0 = 2 one bar at the left end has the height 0.2, then there is a wide gap, and a group of bars has its peak near 800."}</metadata>
+<metadata id="m3-figure">{"name": "p4-brp-epidemic", "source": "figs/P4/p4-brp-epidemic.py", "function": "epidemic", "labels": ["fig:brp-epidemic"], "sha256": "f51524af726c547343cd8a206e84de017583235b7937bf874e1a097256b80e02", "alt": "Two histograms of final sizes from 0 to 1000. (a) For R_0 = 0.8 the first bar holds almost all epidemics, and a few low bars follow it. (b) For R_0 = 2 one bar at the left end has the height 0.2, then there is a wide gap, and a group of bars has its peak near 800."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
