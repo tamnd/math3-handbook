@@ -1,7 +1,7 @@
 ---
 title: "Hạng 2"
 source: content/A9-lie-algebras/07-root-systems/04-rsys-rank-two.md
-source_hash: "ba4f8ab9"
+source_hash: "69b5e09f"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Các nghiệm ngắn của $G_2$ lập thành một hệ nghiệm $A_2$, và cá
 
 ## Cùng một hình từ các đại số khác nhau
 
-Với định lý này ta có thể so sánh các hệ nghiệm bằng cách đếm. Các nghiệm của $\mathfrak{so}_5$ và của $\mathfrak{sp}_4$ đều lập thành một hệ nghiệm hạng $2$ với tám nghiệm. Vậy chúng đẳng cấu, mà không cần chọn một ánh xạ nào. Chương 9 phát biểu định lý rằng hai đại số nửa đơn có các hệ nghiệm đẳng cấu thì đẳng cấu với nhau, và phác thảo chứng minh.
+Với định lý này ta có thể so sánh các hệ nghiệm bằng cách đếm. Các nghiệm của $\mathfrak{so}_5$ và của $\mathfrak{sp}_4$ đều lập thành một hệ nghiệm hạng $2$ với tám nghiệm. Vậy chúng đẳng cấu, mà không cần chọn một ánh xạ nào. Chương 9 chỉ ra rằng hai đại số nửa đơn trên $\mathbb{C}$ có các hệ nghiệm đẳng cấu thì đẳng cấu với nhau. Chứng minh ở đó dùng định lý Serre, mà Chương 9 phát biểu không chứng minh.
 
 Đối ngẫu của một hệ nghiệm hạng $2$ có cùng số nghiệm. Vậy mỗi hệ trong bốn hệ đẳng cấu với đối ngẫu của nó. Trong $B_2$ và $G_2$ các nghiệm dài có các đối nghiệm ngắn.
 
