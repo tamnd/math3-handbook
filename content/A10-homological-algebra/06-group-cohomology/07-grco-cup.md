@@ -52,10 +52,10 @@ are isomorphisms for $i \geq 1$, and they are onto for $i = 0$. Let $t = \delta\
 
 ## Profinite groups
 
-A *profinite group* is a limit $G = \varprojlim G_i$ of finite groups. It has the topology in which the kernels of the maps $G \to G_i$ and their finite intersections are a base of neighborhoods of $1$. So the open normal subgroups $U$ form such a base, each $G/U$ is finite, and $G = \varprojlim G/U$. The group is compact, since it is a closed subset of a product of finite sets. Two examples are $\widehat{\mathbb{Z}} = \varprojlim \mathbb{Z}/n$ (@fig:grco-profinite) and the Galois group of an infinite Galois extension.
+A *profinite group* is a limit $G = \varprojlim G_i$ of finite groups. It has the topology in which the kernels of the maps $G \to G_i$ and their finite intersections are a base of neighborhoods of $1$. So the open normal subgroups $U$ form such a base, and each $G/U$ is finite. The group is compact, since it is a closed subset of a product of finite sets. Also $G = \varprojlim G/U$: the map from $G$ to this limit is injective, because the intersection of all $U$ is $1$. It is onto, because its image is compact and dense. Two examples are $\widehat{\mathbb{Z}} = \varprojlim \mathbb{Z}/n$ (@fig:grco-profinite) and the Galois group of an infinite Galois extension.
 
 ::: definition def:grco-discrete (Discrete module)
-Let $G$ be a profinite group. A **discrete $G$-module** is a $G$-module $A$ in which the stabilizer of each element is open. Let $C^n_c(G, A)$ be the group of the *continuous* functions $G^n \to A$, where $A$ has the discrete topology. The cohomology of the complex $C^\bullet_c(G, A)$ with the differential @eq:grco-cochain is $H^n(G, A)$.
+Let $G$ be a profinite group. A **discrete $G$-module** is a $G$-module $A$ in which the stabilizer of each element is open. Let $C^n_c(G, A)$ be the group of the *continuous* functions $G^n \to A$, where $A$ has the discrete topology. The cohomology of the complex $C^\bullet_c(G, A)$ with the differential @eq:grco-cochain is $H^n(G, A)$. The action $G \times A \to A$ is continuous, since the stabilizers are open. So the differential of a continuous function is continuous.
 :::
 
 A module is discrete exactly when $A = \bigcup_U A^U$ over the open normal $U$. For a profinite group the symbol $H^n(G, A)$ always has this meaning. If $G$ is finite, it is the old one.
@@ -74,6 +74,7 @@ Let $G$ be a profinite group and $A$ a discrete $G$-module.
 
 Let $C(G, A)$ be the module of the continuous functions $\varphi\colon G \to A$ with $(g\varphi)(x) = \varphi(xg)$. By part 1 for $n = 1$ each $\varphi$ is constant on the cosets of some open normal $U$, so $U$ fixes it, and the module is discrete. The map $a \mapsto (x \mapsto xa)$ embeds $A$ into $C(G, A)$. For $f \in C^n_c(G, C(G, A))$ with $n \geq 1$ put
 $$ (\sigma f)(g_1, \dots, g_{n-1})(x) = f(x, g_1, \dots, g_{n-1})(1) . $$
+By part 1 there is one open normal $U$ such that $f$ is constant on the cosets of $U^n$. So $\sigma f$ is a continuous function with values in $C(G, A)$.
 In $\sigma(df)(g_1, \dots, g_n)(x) = (df)(x, g_1, \dots, g_n)(1)$ the first term is $(xf(g_1, \dots, g_n))(1) = f(g_1, \dots, g_n)(x)$. The other terms are those of $-d(\sigma f)(g_1, \dots, g_n)(x)$. So $d\sigma + \sigma d = 1$ in positive degrees, and $H^n(G, C(G, A)) = 0$ for $n \geq 1$. So the delta functor is effaceable in positive degrees.
 
 If $I$ is an injective $G$-module, then $\bigcup_U I^U$ is injective in the category of discrete modules, since $I \mapsto \bigcup_U I^U$ is right adjoint to the inclusion (@prop:resl-adjoint). So this category has enough injectives, and @cor:drvf-universal gives the claim.

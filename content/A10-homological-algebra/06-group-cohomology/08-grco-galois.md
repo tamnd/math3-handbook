@@ -26,13 +26,13 @@ Let $L/k$ be a finite Galois extension with group $G$. Then $H^n(G, L) = 0$ for 
 
 ::: proof
 By Dedekind's theorem the trace $\sum_\sigma \sigma$ is not the zero function on $L$. Its values lie in $k$, and it is $k$-linear, so there is $\theta \in L$ with trace $1$. Let $f$ be a cocycle of degree $n \geq 1$, and put
-$$ b(g_1, \dots, g_{n-1}) = \sum_{k \in G} f(g_1, \dots, g_{n-1}, k) \cdot (g_1 \cdots g_{n-1}k)(\theta) . $$
-We repeat the proof of @lem:grco-average. Multiply $(df)(g_1, \dots, g_n, k) = 0$ by $w_k = (g_1 \cdots g_nk)(\theta)$ and take the sum over $k$. The first term gives $g_1b(g_2, \dots, g_n)$, since $w_k = g_1((g_2 \cdots g_nk)(\theta))$. In the middle terms $w_k$ is the weight that belongs to $b(\dots, g_ig_{i+1}, \dots)$. In the term with $g_nk$ it is the weight for the summand $g_nk$ of $b(g_1, \dots, g_{n-1})$. The last term is $(-1)^{n+1}f(g_1, \dots, g_n) \sum_k w_k$, and this sum is the trace of $\theta$, which is $1$. So $db = (-1)^nf$.
+$$ b(g_1, \dots, g_{n-1}) = \sum_{h \in G} f(g_1, \dots, g_{n-1}, h) \cdot (g_1 \cdots g_{n-1}h)(\theta) . $$
+We repeat the proof of @lem:grco-average. Multiply $(df)(g_1, \dots, g_n, h) = 0$ by $w_h = (g_1 \cdots g_nh)(\theta)$ and take the sum over $h$. The first term gives $g_1b(g_2, \dots, g_n)$, since $w_h = g_1((g_2 \cdots g_nh)(\theta))$. In the middle terms $w_h$ is the weight that belongs to $b(\dots, g_ig_{i+1}, \dots)$. In the term with $g_nh$ it is the weight for the summand $g_nh$ of $b(g_1, \dots, g_{n-1})$. The last term is $(-1)^{n+1}f(g_1, \dots, g_n) \sum_h w_h$, and this sum is the trace of $\theta$, which is $1$. So $db = (-1)^nf$.
 :::
 
 ## Two classical theories in two lines
 
-Let $k_s$ be a separable closure of $k$, that is, the union of the finite Galois extensions of $k$ inside an algebraic closure. Let $G_k = \operatorname{Gal}(k_s/k)$. For an open normal subgroup $U$ the field $L = k_s^U$ is a finite Galois extension with the group $G_k/U$. So by @thm:grco-profinite
+Let $k_s$ be a separable closure of $k$, that is, the union of the finite Galois extensions of $k$ inside an algebraic closure. Let $G_k = \operatorname{Gal}(k_s/k)$. For an open normal subgroup $U$ the field $L = k_s^U$ is a finite Galois extension with the group $G_k/U$. Each element of $k_s$ lies in such a field, so $k_s$ and $k_s^\times$ are discrete modules. So by @thm:grco-profinite
 $$ H^1(G_k, k_s^\times) = 0 , \qquad H^n(G_k, k_s) = 0 \quad (n \geq 1) . $$ {#eq:grco-separable}
 
 ::: corollary cor:grco-kummer (Kummer and Artin-Schreier)
@@ -46,7 +46,7 @@ For part 1, $x^n - a$ is separable for $a \neq 0$, so $1 \to \mu_n \to k_s^\time
 For part 2, $x^p - x - a$ has the derivative $-1$, so it is separable, and $0 \to \mathbb{F}_p \to k_s \xrightarrow{\wp} k_s \to 0$ is exact. The groups $H^n(G_k, k_s)$ are $0$ for $n \geq 1$. So the sequence gives $k \xrightarrow{\wp} k \to H^1(G_k, \mathbb{F}_p) \to 0$, and $0$ above degree $1$.
 :::
 
-A continuous homomorphism from $G_k$ onto a cyclic group of order $n$ has an open kernel, and the fixed field of the kernel is a cyclic extension of degree $n$. So part 1 lists the cyclic extensions of $k$ when $k$ contains the roots of unity, and part 2 lists the cyclic extensions of degree $p$ in characteristic $p$. A5 proves these results field by field (@thm:kumm-cyclic, @prop:kumm-artin-schreier). Here the two theorems on vanishing do all the work.
+A continuous homomorphism from $G_k$ onto a cyclic group of order $n$ has an open kernel, and the fixed field of the kernel is a cyclic extension of degree $n$. So part 1 lists the cyclic extensions of $k$ when $k$ contains the roots of unity, and part 2 lists the cyclic extensions of degree $p$ in characteristic $p$. A5 proves the first result in characteristic $0$ (@thm:kumm-cyclic) and the second one field by field (@prop:kumm-artin-schreier). Here the two theorems on vanishing do all the work.
 
 ::: example ex:grco-quadratic (Quadratic extensions)
 For $n = 2$ and a field of characteristic not $2$ we have $\mu_2 = \{1, -1\} \subset k$. So the quadratic extensions of $k$ correspond to the elements $\neq 1$ of $k^\times/(k^\times)^2$, as $a \mapsto k(\sqrt a)$. For $k = \mathbb{F}_q$ with odd $q$ there is one. For $k = \mathbb{Q}$ the group has the basis of $-1$ and all primes over $\mathbb{F}_2$. For $k = \mathbb{F}_2$ part 2 takes over: $\wp = 0$ on $\mathbb{F}_2$, so $k/\wp(k)$ has two elements, and there is one quadratic extension.

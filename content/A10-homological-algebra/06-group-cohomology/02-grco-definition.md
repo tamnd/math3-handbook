@@ -22,7 +22,7 @@ So $H^0(G, A) = A^G$ and $H_0(G, A) = A_G$, and a short exact sequence of $G$-mo
 $$ H^n(G, A) = \operatorname{Ext}^n_{\mathbb{Z}[G]}(\mathbb{Z}, A) , \qquad H_n(G, A) = \operatorname{Tor}_n^{\mathbb{Z}[G]}(\mathbb{Z}, A) . $$ {#eq:grco-ext}
 This is more than a new name. Ext and Tor can be computed with a resolution of the first variable (@thm:exto-ext-balance, @thm:exto-tor-balance). Let $P \to \mathbb{Z}$ be one resolution by projective $G$-modules. Then for every $A$
 $$ H^n(G, A) = H^n(\operatorname{Hom}_G(P, A)) , \qquad H_n(G, A) = H_n(P \otimes_G A) , $$ {#eq:grco-resolution}
-where $P$ becomes a complex of right modules by $pg = g^{-1}p$. The differential of $\operatorname{Hom}_G(P, A)$ is $f \mapsto fd$. The Hom complex of Chapter 1 has the sign $(-1)^{n+1}$ in degree $n$, but the kernels and the images are the same.
+where $P$ becomes a complex of right modules by $pg = g^{-1}p$. The differential of $\operatorname{Hom}_G(P, A)$ is $f \mapsto fd$. The Hom complex of Chapter 1 has the sign $(-1)^{n+1}$ in degree $n$, but the kernels and the images are the same. Only the connecting maps change. In this chapter $\delta$ is the connecting map of the complexes with the differential $f \mapsto fd$. Multiplication by $(-1)^{n(n+1)/2}$ in degree $n$ is the isomorphism to the derived functors that respects $\delta$ (@eq:exto-epsilon).
 
 ## The bar resolution
 

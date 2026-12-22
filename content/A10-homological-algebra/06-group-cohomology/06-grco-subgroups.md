@@ -6,7 +6,7 @@ title: Subgroups
 
 Let $H$ be a subgroup of $G$, and let $P \to \mathbb{Z}$ be a projective resolution over $\mathbb{Z}[G]$. The ring $\mathbb{Z}[G]$ is a free left $\mathbb{Z}[H]$-module, with one basis element in each coset $Hx$. So $P$ is also a projective resolution over $\mathbb{Z}[H]$. A homomorphism of $G$-modules is one of $H$-modules, so
 $$ \operatorname{Hom}_G(P, A) \subseteq \operatorname{Hom}_H(P, A) . $$ {#eq:grco-restriction}
-The **restriction** $\operatorname{res}\colon H^n(G, A) \to H^n(H, A)$ is the map on cohomology of this inclusion. In degree $0$ it is the inclusion $A^G \subseteq A^H$. On cochains it restricts a function on $G^n$ to $H^n$. It commutes with the connecting maps, because @eq:grco-restriction is natural in $A$. If $f$ is the factor set of an extension $E$ of $A$ by $G$, then its restriction belongs to the subgroup $\pi^{-1}(H)$ of $E$, which is an extension of $A$ by $H$.
+The **restriction** $\operatorname{res}\colon H^n(G, A) \to H^n(H, A)$ is the map on cohomology of this inclusion. In degree $0$ it is the inclusion $A^G \subseteq A^H$. The bar resolution of $H$ is a subcomplex of the one of $G$, and the inclusion is a map of resolutions over $\mathbb{Z}[H]$. So on cochains $\operatorname{res}$ restricts a function on $G^n$ to $H^n$. It commutes with the connecting maps, because @eq:grco-restriction is natural in $A$. If $f$ is the factor set of an extension $E$ of $A$ by $G$, then its restriction belongs to the subgroup $\pi^{-1}(H)$ of $E$, which is an extension of $A$ by $H$.
 
 ## Shapiro's lemma
 
@@ -74,6 +74,6 @@ For instance, let $A$ be the subgroup $\{1, -1\}$ of the group $\mathrm{SL}_2(\m
 
 ::: check chk:grco-subgroups
 1. The group $C_2$ exchanges the two coordinates of $\mathbb{Z}^2$. Use @thm:grco-shapiro to find $H^n(C_2, \mathbb{Z}^2)$ for all $n$.
-2. What is $\operatorname{cor}\colon H^0(H, \mathbb{Z}) \to H^0(G, \mathbb{Z})$ for the trivial module?
+2. What is $\operatorname{cor}\colon H^0(H, \mathbb{Z}) \to H^0(G, \mathbb{Z})$ for the trivial module and a subgroup $H$ of finite index?
 3. Let $G = S_3$ and let $A$ be a vector space over $\mathbb{F}_2$. Which subgroup decides whether a class in $H^n(S_3, A)$ is $0$?
 :::

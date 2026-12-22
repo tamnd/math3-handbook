@@ -55,7 +55,7 @@ title: Solutions
 ::: answer chk:grco-brauer
 1. $f(\sigma^{-1}, \sigma)^{-1} u_{\sigma^{-1}}$, since $u_{\sigma^{-1}}u_\sigma = f(\sigma^{-1}, \sigma)$. A left inverse in a finite dimensional algebra is also a right inverse.
 2. For $p = 5$ yes, since $5 = N(2 + i)$. For $p = 3$ no: if $3$ is a sum of two rational squares, then $3c^2 = a^2 + b^2$ with integers that have no common divisor. As $-1$ is not a square modulo $3$, the prime $3$ divides $a$ and $b$, and then it divides $c$.
-3. $1$, $2$, $3$ and $6$, since $6$ kills $H^2(G, L^\times)$.
+3. $1$, $2$, $3$ and $6$, since $6$ kills $H^2(G, L^\times)$. The number 6 does not say which of them occur.
 :::
 
 ## Exercises
