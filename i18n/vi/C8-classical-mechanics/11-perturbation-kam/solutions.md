@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C8-classical-mechanics/11-perturbation-kam/solutions.md
-source_hash: "48aea44e"
+source_hash: "c680526c"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ reviewed_by: ""
 
 ::: answer chk:kam-theorem
 1. Ma trận thứ nhất là $\operatorname{diag}(1, 0)$ có định thức $0$, nên không. Ma trận thứ hai là $\operatorname{diag}(1, -1)$ có định thức $-1$, nên có.
-2. Các xuyến trong $K$ có vectơ tần số thỏa mãn @eq:kam-diophantine với $\gamma$ và $\tau$ cố định. Các xuyến khác tồn tại ở đây chỉ vì không có nhiễu.
+2. Các xuyến trong $D_0$ có vectơ tần số thỏa mãn @eq:kam-diophantine với $\gamma$ và $\tau$ cố định. Các xuyến khác tồn tại ở đây chỉ vì không có nhiễu.
 3. Cho $H_0'(I_*) \ne 0$. Theo định lý hàm ẩn và tính compact của đường tròn, tập mức $H = H_0(I_*)$ gần $I_*$ là một đường cong kín $I = I(\varphi)$ với $\varepsilon$ nhỏ. Trên nó $\varphi' \ne 0$, nên quỹ đạo chạy quanh cả đường cong.
 :::
 
