@@ -8547,6 +8547,7 @@ symbols:
   - latex: '\mathbf{R}'
     meaning: the constraint force m x'' - F along a motion
     concept: constraint-force
+    volume: C8
   # C8 Classical Mechanics, Chapter 3
   - latex: '\delta S(.)[.]'
     meaning: the first variation of a functional S at a curve q in the direction h, as delta S(q)[h]

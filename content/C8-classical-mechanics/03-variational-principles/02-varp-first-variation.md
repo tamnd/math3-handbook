@@ -20,11 +20,13 @@ The set $W$ matters. For the length of a curve in the plane, $L = \lvert v \rver
 Let $q \colon [a, b] \to \mathbb{R}^n$ be a $C^1$ curve. A variation of $q$ is a family of curves $q_s$, for $\lvert s \rvert < \varepsilon$, with $q_0 = q$, for which $Q(s, t) = q_s(t)$ has continuous partial derivatives $\partial_s Q$, $\partial_t Q$ and $\partial_s\partial_t Q$. Its variation field is $h(t) = \partial_s Q(0, t)$. It is a **variation with fixed ends** if $q_s(a) = q(a)$ and $q_s(b) = q(b)$ for all $s$. Then $h(a) = h(b) = 0$.
 :::
 
+In @fig:varp-variation the curves of a variation share both ends.
+
 ::: figure fig:varp-variation {fig=c8-varp-variation width=0.75}
 A curve $q$ (thick) and a variation $q_s$ with fixed ends. The arrows are the variation field $h$, which vanishes at the ends.
 :::
 
-@fig:varp-variation shows a variation. For each $C^1$ field $h$ with $h(a) = h(b) = 0$ the family $q_s = q + sh$ is one, with the variation field $h$. For a general family, @lem:li-differentiate-under gives
+For each $C^1$ field $h$ with $h(a) = h(b) = 0$ the family $q_s = q + sh$ is one, with the variation field $h$. For a general family, @lem:li-differentiate-under gives
 $$ \partial_s Q(s, t) = \partial_s Q(s, a) + \int_a^t \partial_s\partial_\tau Q(s, \tau) \, d\tau , $$ {#eq:varp-mixed}
 so $h$ is $C^1$ and $h'(t) = \partial_s\partial_t Q(0, t)$.
 
@@ -69,11 +71,13 @@ A stationary curve gives $\int (L_q - \frac{d}{dt}L_v) \cdot h \, dt = 0$ for ma
 Let $f \colon [a, b] \to \mathbb{R}^n$ be continuous, with $\int_a^b f \cdot h \, dt = 0$ for each smooth $h \colon [a, b] \to \mathbb{R}^n$ that vanishes near $a$ and near $b$. Then $f = 0$.
 :::
 
+The idea is to choose $h$ as a bump near one point, as in @fig:varp-bump.
+
 ::: figure fig:varp-bump {fig=c8-varp-bump width=0.7}
 The proof of the fundamental lemma. Near a point $t_0$ with $f(t_0) > 0$ the function $f$ stays above $\frac12 f(t_0)$. A smooth bump $\beta$ that lives there makes $\int f\beta \, dt$ positive.
 :::
 
-The proof is @exr:varp-fundamental, with the bump function of @fig:varp-bump. The lemma needs only smooth $h$. So a curve is already stationary when $\delta S(q)[h] = 0$ for the smooth fields that vanish near the ends, if $L_v$ is $C^1$ along $q$.
+The proof with this bump is @exr:varp-fundamental. The lemma needs only smooth $h$. So a curve is already stationary when $\delta S(q)[h] = 0$ for the smooth fields that vanish near the ends, if $L_v$ is $C^1$ along $q$.
 
 ::: check chk:varp-first-variation
 1. Find $\delta S(q)[h]$ for $S(q) = \int_0^1 q'^2 \, dt$ at $q(t) = t$, and show that $q$ is stationary.

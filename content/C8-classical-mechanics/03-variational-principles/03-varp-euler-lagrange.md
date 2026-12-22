@@ -52,6 +52,8 @@ Let $a > 0$, $b > 0$ and $r > 0$.
 3. Consider all continuous $y \colon [0, a] \to \mathbb{R}$ with $y(0) = 0$ and $y(a) = b$ that are positive and $C^1$ on $(0, a]$. Among them the cycloid of part 2 has the least time of descent, and it is the only one with this time.
 :::
 
+Three of these curves are in @fig:varp-cycloid.
+
 ::: figure fig:varp-cycloid {fig=c8-varp-cycloid width=0.8}
 A circle of radius $r = 1$ rolls below the line $y = 0$, and a point of its rim draws the cycloid. The scaled cycloids are the brachistochrones to the marked points. The one to $(5, 1)$ goes down to the depth $1.789660$ and comes up again.
 :::
@@ -74,7 +76,7 @@ with the derivatives taken at $(z, z')$, and with a strict inequality where $u(x
 Let $0 < \delta < a$. A variation $z_s$ of $z$ on $[\delta, a]$ gives the variation $z_s^2$ of $y$. So $z$ is stationary for $F$ on $[\delta, a]$, since $y$ is stationary by part 1. Hence $F_z = \frac{d}{dx} F_w$, and the right side of @eq:varp-tangent-inequality is the derivative of $F_w \cdot (u - z)$. Since $u(a) = z(a)$, the integral of the left side over $[\delta, a]$ is at least $-F_w(\delta)\,(u(\delta) - z(\delta))$. Now $\lvert F_w \rvert = 4\lvert w \rvert/F \le 2$, and $u(\delta) - z(\delta) \to 0$ as $\delta \to 0$. So the integral over $[0, a]$ is at least $0$. It is positive, since @eq:varp-tangent-inequality is strict on some interval.
 :::
 
-So we do not only know that the cycloid is stationary on each interval away from the start. We know that it is the fastest graph. The proof does not cover curves that are not graphs over the $x$-axis. @fig:varp-cycloid shows three solutions. For $(\pi, 2)$ part 2 gives $\theta_1 = \pi$ and $r = 1$. For $(1, 1)$ it gives $\theta_1 = 2.412011$ and $r = 0.572917$, with the time $0.582895$ s against $0.638551$ s on the line. For $(5, 1)$ it gives $\theta_1 = 4.594586 > \pi$, $r = 0.894830$ and $1.387657$ s against $2.302328$ s.
+So we do not only know that the cycloid is stationary on each interval away from the start. We know that it is the fastest graph. The proof does not cover curves that are not graphs over the $x$-axis. For the point $(\pi, 2)$ of @fig:varp-cycloid part 2 gives $\theta_1 = \pi$ and $r = 1$. For $(1, 1)$ it gives $\theta_1 = 2.412011$ and $r = 0.572917$, with the time $0.582895$ s against $0.638551$ s on the line. For $(5, 1)$ it gives $\theta_1 = 4.594586 > \pi$, $r = 0.894830$ and $1.387657$ s against $2.302328$ s.
 
 ## The catenary
 

@@ -4,7 +4,7 @@ title: The geodesics of G3
 
 G3 met geodesics without mechanics, as the curves on a surface with no acceleration along the surface. This section shows that they are the free motions of @sec:varp-geodesics.
 
-## Geodesics on surfaces {#sec:varp-link-g3 link=G3}
+## Geodesics on surfaces {#sec:varp-link-g3-geodesics link=G3}
 
 For G3 a [[surface-geodesic|geodesic]] on a surface $S \subseteq \mathbb{R}^3$ is a curve whose velocity is a parallel field (@def:geo-geodesic). This means that its acceleration is normal to $S$. A free motion on $S$ has the same property: only the force of the surface acts on it. In a chart, both satisfy the same equations, @eq:varp-geodesic-equation and @prop:geo-equations. Part 1 of @prop:varp-free-motion is @prop:geo-constant-speed, and @ex:varp-great-circles is @prop:geo-sphere.
 
