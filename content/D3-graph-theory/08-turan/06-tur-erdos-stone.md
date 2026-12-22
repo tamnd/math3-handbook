@@ -17,7 +17,7 @@ Let $r \ge 1$, $t \ge 1$ and $\varepsilon > 0$. There is an $n_0$ such that ever
 
 Turán's theorem says that $(1 - \frac{1}{r}) \frac{n^2}{2}$ edges are about enough for one $K_{r+1}$. The Erdős-Stone theorem says that $\varepsilon n^2$ more edges give a blown-up $K_{r+1}$ with parts as large as we like. We do not prove it here. The proof in D7 Extremal Combinatorics uses the regularity lemma, and an older proof counts complete subgraphs in the spirit of @thm:tur-kst.
 
-::: theorem thm:tur-erdos-simonovits (Erdős and Simonovits)
+::: theorem thm:tur-erdos-simonovits (Erdős and Simonovits) {lean="none: Mathlib has the Erdős-Stone-Simonovits theorem only as an asymptotic equivalence with the Turán density, without its explicit value"}
 Let $H$ be a graph with at least one edge, and let $\chi(H) = r + 1$. Then
 $$ \operatorname{ex}(n, H) = \left(1 - \frac{1}{r} + o(1)\right) \frac{n^2}{2} . $$
 :::

@@ -31,7 +31,7 @@ Kernels. (a) The directed triangle has no kernel. (b) A directed 6-cycle with th
 
 Kernels give list colorings, by the next theorem. It extends the greedy bound $|L(v)| > \deg^{+}_D(v)$ from orientations without directed cycles to all kernel-perfect ones.
 
-::: theorem thm:lcol-kernel-coloring (Kernel-perfect orientations give list colorings)
+::: theorem thm:lcol-kernel-coloring (Kernel-perfect orientations give list colorings) {lean="none: Mathlib has no kernels of directed graphs; the proof is long"}
 Let $D$ be a kernel-perfect orientation of a graph $G$, and let $L$ be a list assignment with $|L(v)| > \deg^{+}_D(v)$ for every vertex $v$. Then $G$ has an $L$-coloring.
 :::
 
@@ -51,7 +51,7 @@ Let $G$ be bipartite with the sides $X$ and $Y$. The line graph $L(G)$ of Chapte
 Call this orientation $D_c$. An edge $e = xy$ with the color $i$ has at most $\Delta - i$ edges at $x$ with a larger color, and at most $i - 1$ edges at $y$ with a smaller color. So
 $$ \deg^{+}_{D_c}(e) \le (\Delta - i) + (i - 1) = \Delta - 1 . $$
 
-::: lemma lem:lcol-stable-kernel (Stable matchings are kernels)
+::: lemma lem:lcol-stable-kernel (Stable matchings are kernels) {lean="none: needs stable matchings and kernels; the proof is long"}
 The orientation $D_c$ is kernel-perfect.
 :::
 
@@ -72,7 +72,7 @@ The **list chromatic index** $\operatorname{ch}'(G)$ of a graph $G$ is the least
 
 Equal lists show that $\operatorname{ch}'(G) \ge \chi'(G) \ge \Delta(G)$.
 
-::: theorem thm:lcol-galvin (Galvin's theorem)
+::: theorem thm:lcol-galvin (Galvin's theorem) {lean="none: rests on kernels and stable matchings; the proof is long"}
 Every bipartite graph $G$ satisfies $\operatorname{ch}'(G) = \Delta(G)$.
 :::
 

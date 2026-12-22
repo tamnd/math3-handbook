@@ -1,7 +1,7 @@
 ---
 title: Định lý Tutte
 source: content/D3-graph-theory/02-general-matchings/02-gmat-tutte.md
-source_hash: "6421c7fb"
+source_hash: "6f9f3693"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Chứng minh không cho cách nhanh để tìm cặp ghép. @sec:gmat-blossom ch
 
 D1 đã suy ra định lý Petersen từ định lý Tutte: một đồ thị bậc ba không có cầu thì có cặp ghép hoàn hảo (@thm:match-petersen). Cùng phép đếm đó cho phép hai cầu.
 
-::: corollary cor:gmat-petersen-again (Đồ thị bậc ba có ít cầu)
+::: corollary cor:gmat-petersen-again (Đồ thị bậc ba có ít cầu) {lean="none: Mathlib has Tutte's theorem, but the count of the edges from odd components in a cubic graph is a long proof"}
 Mọi đồ thị bậc ba có nhiều nhất hai cầu đều có cặp ghép hoàn hảo.
 :::
 

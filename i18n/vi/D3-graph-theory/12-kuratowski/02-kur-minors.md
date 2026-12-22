@@ -1,7 +1,7 @@
 ---
 title: "Phép chia nhỏ và minor"
 source: content/D3-graph-theory/12-kuratowski/02-kur-minors.md
-source_hash: "c122c40d"
+source_hash: "c80acddc"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Một phép chia nhỏ của $H$ trong $G$ cho $H$ như một minor. Với một
 
 Một họ đồ thị là **đóng với minor** nếu nó chứa mọi minor của mỗi đồ thị của nó.
 
-::: theorem thm:kur-minor-closed (Họ đồ thị phẳng đóng với minor)
+::: theorem thm:kur-minor-closed (Họ đồ thị phẳng đóng với minor) {lean="none: needs graph minors and planarity, which Mathlib does not have"}
 Mọi minor của một đồ thị phẳng đều phẳng.
 :::
 
@@ -54,7 +54,7 @@ Một hình vẽ của $G$ chứa một hình vẽ của $G - v$ và của $G - 
 
 Với hai đồ thị có bậc lớn nhất 3, hai khái niệm này trùng nhau. Chứng minh dùng bổ đề sau về ba đỉnh trong một đồ thị liên thông.
 
-::: lemma lem:kur-tripod (Ba đỉnh trong một đồ thị liên thông)
+::: lemma lem:kur-tripod (Ba đỉnh trong một đồ thị liên thông) {lean="none: Mathlib has no internally disjoint paths; the proof is long"}
 Cho $D$ là một đồ thị liên thông và $a, b, c$ là các đỉnh của $D$. Khi đó $D$ có một đỉnh $z$ và ba đường đi từ $z$ tới $a$, $b$ và $c$ chỉ gặp nhau tại $z$. Một đường đi có thể có độ dài 0.
 :::
 
@@ -62,7 +62,7 @@ Cho $D$ là một đồ thị liên thông và $a, b, c$ là các đỉnh của 
 Lấy một đường đi $P$ từ $a$ tới $b$ trong $D$, và một đường đi ngắn nhất $Q$ từ $c$ tới một đỉnh của $P$. Cho $z$ là đầu mút của $Q$ trên $P$. Hai phần của $P$ từ $z$ tới $a$ và tới $b$, và $Q$ từ $z$ tới $c$, chỉ gặp nhau tại $z$, vì $Q$ chỉ có $z$ nằm trên $P$.
 :::
 
-::: theorem thm:kur-k5-k33-minor (Minor và phép chia nhỏ của các đồ thị Kuratowski)
+::: theorem thm:kur-k5-k33-minor (Minor và phép chia nhỏ của các đồ thị Kuratowski) {lean="none: needs graph minors and subdivisions, which Mathlib does not have"}
 1. Nếu $K_{3,3}$ là một minor của $G$, thì $G$ có một phép chia nhỏ của $K_{3,3}$.
 2. Nếu $K_5$ là một minor của $G$, thì $G$ có một phép chia nhỏ của $K_5$ hoặc của $K_{3,3}$.
 
@@ -79,7 +79,7 @@ Nếu không, có một $V_v$ không phải là hình sao, và $y \ne z$ nằm t
 Khẳng định cuối suy ra, vì một đồ thị con Kuratowski cho một minor theo các nhận xét ở trên.
 :::
 
-::: lemma lem:kur-contraction (Phép co giữ đồ thị con Kuratowski)
+::: lemma lem:kur-contraction (Phép co giữ đồ thị con Kuratowski) {lean="none: needs edge contraction and subdivisions, which Mathlib does not have"}
 Nếu $G/e$ có một đồ thị con Kuratowski, thì $G$ cũng có.
 :::
 

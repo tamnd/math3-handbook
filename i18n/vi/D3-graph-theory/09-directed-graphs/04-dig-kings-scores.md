@@ -1,7 +1,7 @@
 ---
 title: "Vua và điểm số"
 source: content/D3-graph-theory/09-directed-graphs/04-dig-kings-scores.md
-source_hash: "2e94103a"
+source_hash: "1f8b8e79"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Một giải đấu trên sáu đỉnh. Vua $v$ có điểm lớn nhất, bằng
 
 Các điểm thỏa mãn một điều kiện cần đơn giản. Bất kỳ $k$ đỉnh nào cũng đấu $\binom{k}{2}$ trận với nhau, và mỗi trận này cho một điểm cho một trong $k$ đỉnh đó. Vậy tổng $k$ điểm nhỏ nhất ít nhất là $\binom{k}{2}$. Landau đã chứng minh rằng điều kiện này là đủ.
 
-::: theorem thm:dig-landau-scores (Định lý Landau về dãy điểm)
+::: theorem thm:dig-landau-scores (Định lý Landau về dãy điểm) {lean="none: Mathlib has no tournaments and no score sequences; the proof is long"}
 Các số nguyên $0 \le s_1 \le s_2 \le \dots \le s_n$ là dãy điểm của một giải đấu khi và chỉ khi
 $$ \sum_{i=1}^{k} s_i \ge \binom{k}{2} \quad \text{với } k = 1, \dots, n, \quad \text{và có đẳng thức khi } k = n . $$ {#eq:dig-landau}
 :::

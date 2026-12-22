@@ -50,7 +50,7 @@ The algorithm of Gale and Shapley in three rounds. A coloured arrow is a proposa
 
 The result $\{A2, B1, C3\}$ is stable. $B$ has its first choice, so it is in no blocking pair. $A$ prefers $1$ to $2$, but $1$ prefers its partner $B$ to $A$. $C$ prefers $2$ to $3$, but $2$ prefers its partner $A$ to $C$.
 
-::: theorem thm:gale-shapley (Gale-Shapley theorem)
+::: theorem thm:gale-shapley (Gale-Shapley theorem) {lean="none: needs the bound on the number of proposals and the stability of the output of `matchGaleShapley`; the proof is long"}
 For all lists of preferences, @alg:gale-shapley stops after at most $n^2$ proposals, and it returns a stable matching. So a stable matching always exists.
 :::
 

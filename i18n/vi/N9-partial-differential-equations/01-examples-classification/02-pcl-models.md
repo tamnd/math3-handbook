@@ -1,7 +1,7 @@
 ---
 title: Các phương trình mẫu
 source: content/N9-partial-differential-equations/01-examples-classification/02-pcl-models.md
-source_hash: "d165d3b2"
+source_hash: "e73f322e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Với $g \in C^1(\mathbb{R}^n)$, hàm $u(x, t) = g(x - bt)$ là một nghiệm, 
 Với nhiệt, cho $T(x, t)$ là một nhiệt độ. Nhiệt lượng trên một đơn vị thể tích là $\kappa T$, với một hằng số $\kappa > 0$ của vật liệu. Định luật Fourier nói rằng nhiệt truyền từ nơi nóng sang nơi lạnh, tỉ lệ với độ dốc của nhiệt độ: $\mathbf{F} = -\lambda \nabla T$, với hằng số $\lambda > 0$ [@fourier1822]. Vì $\operatorname{div} \nabla T = \Delta T$, định luật cân bằng cho $\kappa T_t = \lambda \Delta T$. Với $k = \lambda/\kappa$ và $u = T$, đây là [[heat-equation|phương trình truyền nhiệt]]
 $$ u_t = k \, \Delta u . $$ {#eq:pcl-heat}
 
-Với sóng, một sợi dây có khối lượng $\rho$ trên một đơn vị độ dài và lực căng $\tau$, cả hai đều không đổi, và $u(x, t)$ là độ dời nhỏ của nó. Đại lượng trong định luật cân bằng là động lượng, với mật độ $\rho u_t$. Phần dây bên phải $x$ kéo phần bên trái với lực thẳng đứng $\tau u_x(x, t)$, miễn là độ dốc nhỏ. Vậy thông lượng động lượng sang phải là $-\tau u_x$, và định luật cân bằng cho $\rho u_{tt} = \tau u_{xx}$. Với $c = \sqrt{\tau/\rho}$, đây là $u_{tt} = c^2 u_{xx}$. Một màng có thông lượng $-\tau \nabla u$, và với $n$ biến, phương trình sóng là
+Với sóng, một sợi dây có khối lượng $\rho$ trên một đơn vị độ dài và lực căng $\tau$, cả hai đều không đổi, và $u(x, t)$ là độ dời nhỏ của nó. Đại lượng trong định luật cân bằng là động lượng, với mật độ $\rho u_t$. Phần dây bên phải $x$ kéo phần bên trái với lực thẳng đứng $\tau u_x(x, t)$, miễn là độ dốc nhỏ. Vậy thông lượng động lượng sang phải là $-\tau u_x$, và định luật cân bằng cho $\rho u_{tt} = \tau u_{xx}$. Với $c = \sqrt{\tau/\rho}$, đây là $u_{tt} = c^2 u_{xx}$. Một màng có thông lượng $-\tau \nabla u$, và với $n$ biến, [[wave-equation|phương trình sóng]] là
 $$ u_{tt} = c^2 \Delta u . $$ {#eq:pcl-wave}
 
 Ở trạng thái cân bằng, một nhiệt độ không thay đổi theo thời gian thỏa mãn phương trình Laplace

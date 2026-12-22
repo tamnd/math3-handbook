@@ -1,0 +1,12 @@
+key: canny1986
+type: article
+authors: [John Canny]
+title: A computational approach to edge detection
+journal: IEEE Transactions on Pattern Analysis and Machine Intelligence
+volume: PAMI-8
+number: 6
+year: 1986
+pages: 679-698
+doi: 10.1109/TPAMI.1986.4767851
+open: false
+note: "Edge detection by smoothing, maxima of the gradient across the edge and two thresholds."

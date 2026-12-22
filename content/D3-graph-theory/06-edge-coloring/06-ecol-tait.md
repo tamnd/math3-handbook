@@ -27,7 +27,7 @@ So the three pairs other than $00$ can serve as the three colors of a Tait color
 
 We use some facts on plane graphs from Chapter 12. In a plane graph, an edge on a cycle has different faces on its two sides, by the Jordan curve theorem (@thm:col-jordan), and a bridge has the same face on both sides. Every simple plane graph with at least three vertices is a spanning subgraph of a plane triangulation, a simple plane graph in which every face is bounded by a triangle. The dual of a plane graph has a vertex in each face and an edge across each edge, and it is a plane multigraph. The dual of a triangulation with at least four vertices is cubic and has no bridges.
 
-::: theorem thm:ecol-tait (Tait's theorem)
+::: theorem thm:ecol-tait (Tait's theorem) {lean="none: needs plane graphs and the four color theorem, which Mathlib does not have"}
 The four color theorem holds if and only if every cubic plane graph without bridges has a Tait coloring.
 :::
 

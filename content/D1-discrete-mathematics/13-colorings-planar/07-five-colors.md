@@ -6,7 +6,7 @@ We now return to the question of the chapter: how many colors does a map need? R
 
 ## Six colors
 
-::: proposition prop:col-six-colors (Six colors suffice)
+::: proposition prop:col-six-colors (Six colors suffice) {lean="none: rests on cor:col-degree-five and the deletion of a vertex from a drawing"}
 Every planar graph is 6-colorable.
 :::
 
@@ -38,7 +38,7 @@ Let $xy$ be an edge. If neither end is in $K$, nothing changes at $xy$. If both 
 
 ## Five colors
 
-::: theorem thm:five-color (The five color theorem)
+::: theorem thm:five-color (The five color theorem) {lean="none: rests on cor:col-degree-five and on the order of the neighbours of a vertex in a drawing"}
 Every planar graph is 5-colorable.
 :::
 
@@ -60,7 +60,7 @@ The proof is an algorithm: it removes vertices of degree at most 5 one at a time
 
 ## Four colors
 
-::: theorem thm:four-color (The four color theorem)
+::: theorem thm:four-color (The four color theorem) {lean="none: every known proof checks hundreds of configurations by computer, and there is no Lean form of it to build on"}
 Every planar graph is 4-colorable.
 :::
 
