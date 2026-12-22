@@ -600,6 +600,8 @@ symbols:
         meaning: the inner product of two smooth 1-forms with compact support, the integral of omega wedge star of the conjugate of eta, linear in the first slot
       - scope: A9
         meaning: the integer beta(h_alpha) = 2(beta, alpha)/(alpha, alpha) for two roots
+      - scope: N7/12-schwartz-distributions
+        meaning: the pairing <u, phi> of a distribution u with a test function phi
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -679,6 +681,8 @@ symbols:
         meaning: the Hilbert transform on L^2(R), as H f, the multiplier -i sgn(xi)
       - scope: A9
         meaning: a maximal toral subalgebra of a semisimple Lie algebra
+      - scope: N7/12-schwartz-distributions
+        meaning: the Heaviside function, the indicator function of (0, infinity)
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1045,6 +1049,8 @@ symbols:
         scope: F5/08-computably-enumerable
       - scope: A7/01-prime-spectrum
         meaning: the closure of a set Y of points of a spectrum in the Zariski topology, as \overline{Y}
+      - scope: A7/05-integral-extensions
+        meaning: the integral closure of a domain A in its field of fractions, as \overline{A}
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -1729,6 +1735,8 @@ symbols:
     concept: euler-constant
     volume: N1
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: 'the spectral gap of a reversible chain; \gamma_* is the absolute spectral gap'
       - scope: C3/12-conjugate-gradients
         meaning: 'the point $(b + a)/(b - a)$ outside the interval'
       - scope: C3/03-lu-cholesky
@@ -2427,6 +2435,8 @@ symbols:
     concept: standard-normal-distribution
     volume: P1
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: the conductance of a set of states
       - scope: S22
         meaning: the area under the standard normal curve to the left of z
       - scope: D12
@@ -2564,6 +2574,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: 'the largest total variation distance d(t) of the law of X_t to the stationary law; \bar d(t) is that between two starts'
       - meaning: the distance between two vertices of a graph, the length of a shortest path
         scope: D1
       - meaning: the diagonal function d(e) = f_e(e) + 1 of the unary primitive recursive terms
@@ -3341,6 +3353,8 @@ symbols:
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
     volume: D11
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: 'the separation distance of a chain at the time t'
       - scope: C5/07-k-means
         meaning: the silhouette of the point x_i in a partition
       - meaning: the syndrome of a word, as s(y) = H y^T
@@ -4003,6 +4017,8 @@ symbols:
         meaning: the entropy of a probability vector p, the sum of -p_k log p_k, as H(p)
       - scope: T4
         meaning: the height max(|p|, |q|) of a rational number p/q in lowest terms
+      - scope: N7/12-schwartz-distributions
+        meaning: the space of the holomorphic functions on an open set U, as H(U)
       - meaning: the relative entropy of \nu with respect to \mu
         scope: P3/08-large-deviations
       - scope: D4/02-alterations
@@ -4440,6 +4456,8 @@ symbols:
         meaning: the width of the neighbourhood N_2(theta) of the central path
       - scope: C8/06-rigid-bodies
         meaning: the Euler angle between the third axis of the body and the vertical
+      - scope: D5/04-bounds
+        meaning: the number 1 - 1/q for an alphabet of q letters
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -4560,6 +4578,8 @@ symbols:
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: 'the flow Q(A, B) of a stationary chain from the set A to the set B in one step'
       - meaning: the quasi-component of a point x of a topological space
         scope: G1/04-connected-spaces
       - meaning: the closed cube Q(x, s) with the centre x and the side s
@@ -5177,6 +5197,8 @@ symbols:
         meaning: the function on a group with the value 1 at x and 0 elsewhere, as \delta_x
       - scope: N8/08-tempered-distributions
         meaning: the delta at a point a, the functional phi -> phi(a), and the Dirac comb of a lattice L, the sum of the deltas at its points, as \delta_L
+      - scope: N7/12-schwartz-distributions
+        meaning: the Dirac delta distribution at a point a, phi -> phi(a), as \delta_a
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -5192,6 +5214,8 @@ symbols:
     local:
       - scope: T4/10-complex-multiplication
         meaning: an order in an imaginary quadratic field
+      - scope: A7/05-integral-extensions
+        meaning: the integral closure of Z in a quadratic field Q(sqrt d)
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -5343,6 +5367,8 @@ symbols:
         scope: D5/01-codes-channel
       - scope: N8/08-tempered-distributions
         meaning: the delta at 0, the functional phi -> phi(0)
+      - scope: N7/12-schwartz-distributions
+        meaning: the Dirac delta distribution at 0, phi -> phi(0)
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -7550,6 +7576,31 @@ symbols:
     meaning: the C*-algebra generated by an operator T
     concept: c-star-algebra
     volume: N7
+  # N7 Functional Analysis, Chapter 12
+  - latex: 'C_c^\infty(.)'
+    meaning: the smooth functions with compact support on an open set Omega, as C_c^\infty(\Omega)
+    concept: smooth-test-function
+    volume: N7
+  - latex: '\mathcal{D}_K'
+    meaning: the test functions with support in a compact set K, with the norms p_m
+    concept: smooth-test-function
+    volume: N7
+  - latex: '\mathcal{D}(\Omega)'
+    meaning: the space of test functions on an open set Omega
+    concept: test-function-space
+    volume: N7
+  - latex: "\\mathcal{D}'(\\Omega)"
+    meaning: the space of the distributions on an open set Omega
+    concept: schwartz-distribution
+    volume: N7
+  - latex: '\operatorname{pv} \frac{1}{x}'
+    meaning: the principal value of 1/x, a distribution on R
+    concept: principal-value-distribution
+    volume: N7
+  - latex: '\operatorname{supp} u'
+    meaning: the support of a distribution u
+    concept: support-of-distribution
+    volume: N7
   # G5 Algebraic Topology, Chapter 2
   - latex: '. \simeq_p .'
     meaning: the paths f and g are path homotopic
@@ -7937,6 +7988,24 @@ symbols:
     volume: P4
   - latex: '\Lambda_\omega'
     meaning: the random law of de Finetti's theorem
+    volume: P4
+  # P4 Chapter 4
+  - latex: '\bar d(.)'
+    meaning: the largest distance between the laws from two starts
+    volume: P4
+  - latex: 'a(n, r)'
+    meaning: the number of orders of n cards with r rising sequences
+    concept: riffle-shuffle
+    volume: P4
+  - latex: '\langle ., . \rangle_\pi'
+    meaning: the inner product of functions with the weights \pi
+    volume: P4
+  - latex: '\Phi_*'
+    meaning: the conductance of a chain
+    concept: chain-conductance
+    volume: P4
+  - latex: '\mathcal{E}(.)'
+    meaning: half the mean squared change of f in one stationary step
     volume: P4
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
@@ -8565,9 +8634,6 @@ symbols:
     meaning: the sum of the Schwartz seminorms with |alpha| and |beta| at most N
     concept: tempered-distribution
     volume: N8
-  - latex: '\operatorname{pv} \frac{1}{x}'
-    meaning: the principal value of 1/x, the limit of the integrals of phi(x)/x over |x| >= epsilon
-    volume: N8
   # A7 Commutative Algebra, Chapter 1
   - latex: '\operatorname{Spec} .'
     meaning: the prime spectrum of a commutative ring A, the set of its prime ideals with the Zariski topology
@@ -8639,6 +8705,8 @@ symbols:
         scope: T4/04-mordell
       - meaning: the discriminant of an order O of an imaginary quadratic field, as disc(O)
         scope: T4/10-complex-multiplication
+      - meaning: the discriminant of a basis w_1, ..., w_n of a field extension, det(Tr(w_i w_j)), or of a ring with a Z-basis
+        scope: A7/05-integral-extensions
   - latex: '\operatorname{herdisc}(.)'
     meaning: the hereditary discrepancy of a set system, the largest discrepancy of a restriction
     concept: hereditary-discrepancy
@@ -8954,6 +9022,15 @@ symbols:
     meaning: the energy of a Lagrange top without the constant part M_3^2/(2 I_3)
     concept: heavy-top
     volume: C8
+  # D5 Coding Theory, Chapter 4
+  - latex: 'A_q(., .)'
+    meaning: the largest number of words in a code of length n over q letters with all distances at least d, as A_q(n, d)
+    concept: singleton-bound
+    volume: D5
+  - latex: '\alpha_q(.)'
+    meaning: the best rate of arbitrarily long codes over q letters with relative distance at least delta
+    concept: asymptotically-good-codes
+    volume: D5
   # N9 Partial Differential Equations, Chapter 1
   - latex: 'D^{.} .'
     meaning: the partial derivative of a function with the multi-index alpha
