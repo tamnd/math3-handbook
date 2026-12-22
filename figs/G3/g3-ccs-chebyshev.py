@@ -23,7 +23,7 @@ P1, P2, M1, M2 = 2 * Q, 3 * Q, 6 * Q, 7 * Q
 
 
 def psi(s):
-    return math.acosh(math.exp(s)) - math.sqrt(1 - math.exp(-2 * s))
+    return math.acosh(max(1.0, math.exp(s))) - math.sqrt(max(0.0, 1 - math.exp(-2 * s)))
 
 
 def phi(u, v):
