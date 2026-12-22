@@ -27,11 +27,13 @@ $$ \hat \delta_L(\varphi) = \sum_{v \in L} \hat \varphi(v) = \frac{1}{\operatorn
 since $-L^* = L^*$. The lattice $\mathbb{Z}$ has volume $1$ and is its own dual. By part 1 of @prop:tdis-delta-transform the transform of $\sum_{|k| \le N} \delta_k$ is $\sum_{|k| \le N} e^{2\pi i k \xi}$. By part 2 of @thm:tdis-isomorphism these transforms tend to $\hat \delta_{\mathbb{Z}} = \delta_{\mathbb{Z}}$.
 :::
 
+@fig:tdis-comb shows a case with $\operatorname{vol}(L) = 2$.
+
 ::: figure fig:tdis-comb {fig=n8-tdis-comb width=0.95}
 Left: the comb of the lattice $2\mathbb{Z}$, with a unit mass at each even integer. Right: its transform, the comb of $\frac12 \mathbb{Z}$ with the mass $\frac12$ at each point.
 :::
 
-@fig:tdis-comb shows a case with $\operatorname{vol}(L) = 2$. N7 stated the series @eq:tdis-comb-series without proof, for the period $2\pi$. The substitution $x \mapsto \frac{x}{2\pi}$, part 4 of @prop:tdis-operations, turns $\delta_k$ into $2\pi \delta_{2\pi k}$. So @eq:tdis-comb-series becomes
+N7 stated the series @eq:tdis-comb-series without proof, for the period $2\pi$. The substitution $x \mapsto \frac{x}{2\pi}$, part 4 of @prop:tdis-operations, turns $\delta_k$ into $2\pi \delta_{2\pi k}$. So @eq:tdis-comb-series becomes
 $$ \frac{1}{2\pi} \sum_{k \in \mathbb{Z}} e^{ikx} = \sum_{k \in \mathbb{Z}} \delta_{2\pi k} , $$ {#eq:tdis-comb-angle}
 which is that statement, with convergence even in $\mathcal{S}'(\mathbb{R})$. The series converges at no point $x$, since its terms have absolute value $1$. @fig:tdis-delta shows two partial sums.
 

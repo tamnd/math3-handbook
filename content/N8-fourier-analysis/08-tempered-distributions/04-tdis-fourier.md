@@ -106,6 +106,8 @@ For the second formula, $\hat{\hat \varphi}(x) = \varphi(-x)$, so the first one 
 
 Take $\varphi(x) = x e^{-\pi x^2}$ with $\hat \varphi(\xi) = -i \xi e^{-\pi \xi^2}$. Then $\operatorname{sgn}(\hat \varphi) = -i \int |\xi| e^{-\pi \xi^2} \, d\xi = -\frac{i}{\pi}$. The right side is $\frac{1}{\pi i} \int e^{-\pi x^2} \, dx = -\frac{i}{\pi}$ too. The formula also fits $\operatorname{sgn}' = 2\delta$: by @prop:tdis-rules and @eq:tdis-products the transform of $\operatorname{sgn}'$ is $2\pi i \xi \cdot \frac{1}{\pi i} \operatorname{pv} \frac1\xi = 2$.
 
+@fig:tdis-sign shows the sign function and its transform.
+
 ::: figure fig:tdis-sign {fig=n8-tdis-sign width=0.95}
 Left: the sign function (solid) and the damped function $e^{-|x|/2} \operatorname{sgn}(x)$ (dashed). Right: the transforms divided by $-i$. The solid curve is $\frac{1}{\pi \xi}$, and the dashed curve is $\frac{4\pi \xi}{\varepsilon^2 + 4\pi^2 \xi^2}$ for $\varepsilon = \frac12$, which is odd and stays bounded near $0$.
 :::
