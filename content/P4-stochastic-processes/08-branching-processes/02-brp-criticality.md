@@ -24,7 +24,7 @@ Let $p_1 < 1$. Almost surely, either $Z_n = 0$ for all large $n$, or $Z_n \to \i
 ::: proof
 We show that each state $k \ge 1$ of the chain is transient. If $p_0 > 0$, the chain goes from $k$ to $0$ in one step with probability $p_0^k > 0$, and then it never returns to $k$. If $p_0 = 0$, each individual has at least one child, so the sizes never decrease. The chain leaves $k$ in one step with probability $1 - p_1^k > 0$, and then it stays above $k$.
 
-A transient state is visited only finitely often, almost surely (P1, @prop:markov-returns-geometric). Take the union of the exceptional events over $k = 1, 2, \ldots$ Almost surely, for each $K$ the chain is in $\{1, \ldots, K\}$ only finitely often. If it is never $0$, then $Z_n > K$ for all large $n$, for each $K$, which is $Z_n \to \infty$. The other statements are @thm:extinction-probability of P1.
+A transient state is visited only finitely often, almost surely (P1, @prop:markov-returns-geometric). Take the union of the exceptional events over $k = 1, 2, \ldots$. Almost surely, for each $K$ the chain is in $\{1, \ldots, K\}$ only finitely often. If it is never $0$, then $Z_n > K$ for all large $n$, for each $K$, which is $Z_n \to \infty$. The other statements are @thm:extinction-probability of P1.
 :::
 
 So no line lives forever at a moderate size, for any mean. In the critical case the mean size is 1 in each generation, and still the line dies out: a few large lines keep the mean at 1.
