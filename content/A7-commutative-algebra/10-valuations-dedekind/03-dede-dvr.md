@@ -12,11 +12,13 @@ A **discrete valuation ring**, or **DVR**, is the valuation ring $V = \{\alpha \
 Let $V$ be a DVR with discrete valuation $v$. A **uniformizer** of $V$, also called a **uniformizing parameter**, is an element $\pi \in V$ with $v(\pi) = 1$.
 :::
 
-By part 3 of @prop:dede-value-group, the ring $V$ determines $v$, since the only automorphism of the ordered group $\mathbb{Z}$ is the identity. A field is not a DVR. A discrete valuation takes the value $-1$, so $V \ne K$, while $K$ is the field of fractions of $V$.
+By part 3 of @prop:dede-value-group, the ring $V$ determines $v$, since the only automorphism of the ordered group $\mathbb{Z}$ is the identity. A field is not a DVR. The value group is $\mathbb{Z}$ and not $0$, so $v$ takes the value $-1$. So $V \ne K$, while $K$ is the field of fractions of $V$.
 
 Let $\pi$ be a uniformizer and $\alpha \in K^\times$ with $v(\alpha) = n$. Then $v(\alpha\pi^{-n}) = 0$, so
 $$ \alpha = u\pi^n \quad\text{with } u \in V^\times \text{ and } n = v(\alpha) , $$ {#eq:dede-unit-power}
 and $n$ and $u$ are determined by $\alpha$. In particular $(\pi)$ is the maximal ideal, and the uniformizers are the generators of the maximal ideal.
+
+Let $I$ be a nonzero ideal of $V$, and let $n$ be the smallest value of its nonzero elements. By @eq:dede-unit-power $I$ contains $\pi^n$, and every element of $I$ is a multiple of $\pi^n$. So $I = (\pi^n)$. Hence a DVR is a principal ideal domain. It is Noetherian, its primes are $0$ and $(\pi)$, and its dimension is $1$.
 
 ::: example ex:dede-dvrs (Three discrete valuation rings)
 - $\mathbb{Z}_{(p)}$ is the DVR of $v_p$ on $\mathbb{Q}$, with uniformizer $p$.
@@ -24,7 +26,7 @@ and $n$ and $u$ are determined by $\alpha$. In particular $(\pi)$ is the maximal
 - $k[[x]]$ is a DVR with uniformizer $x$. A nonzero series is $x^nu$ with $u(0) \ne 0$, and $u$ is a unit (@exr:dede-power-series).
 :::
 
-The ideals of a DVR form one chain, as @fig:dede-dvr shows for $k[[x]]$. We prove this from the generator of the maximal ideal, without a valuation, because the main theorem needs it in this form.
+So the ideals of a DVR form one chain, as @fig:dede-dvr shows for $k[[x]]$. The main theorem needs this for a ring where only a generator of the maximal ideal is given, and no valuation.
 
 ::: lemma lem:dede-powers (A principal maximal ideal)
 Let $A$ be a Noetherian local domain whose maximal ideal is $\mathfrak{m} = (\pi)$ with $\pi \ne 0$. Then every nonzero $a \in A$ is $u\pi^n$ for a unit $u$ and an integer $n \ge 0$, both determined by $a$. The nonzero ideals of $A$ are the ideals $(\pi^n) = \mathfrak{m}^n$ with $n \ge 0$, and they are all different.
@@ -35,7 +37,7 @@ First we show that $a \ne 0$ does not lie in every $\mathfrak{m}^n$. Suppose $a 
 
 Now let $n$ be the largest integer with $a \in \mathfrak{m}^n$, and write $a = u\pi^n$. Then $u \notin \mathfrak{m}$, so $u$ is a unit. If $u\pi^n = w\pi^m$ with $w$ a unit and $m \ge n$, then $\pi^{m-n}$ is a unit, so $m = n$ and $w = u$.
 
-Let $I \ne 0$ be an ideal, and let $n$ be the smallest exponent of its nonzero elements. Then $\pi^n \in I$, and every element of $I$ is a multiple of $\pi^n$. So $I = (\pi^n)$. These ideals are different, since $\pi^n \in (\pi^m)$ only for $n \ge m$.
+As for a DVR, a nonzero ideal is $(\pi^n)$, where $n$ is the smallest exponent of its nonzero elements. These ideals are different, since $\pi^n \in (\pi^m)$ only for $n \ge m$.
 :::
 
 ::: figure fig:dede-dvr {fig=a7-dede-dvr width=0.8}
