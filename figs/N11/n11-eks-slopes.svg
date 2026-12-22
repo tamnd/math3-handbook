@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.8pt" height="158.54pt" viewBox="0 0 324.8 158.54">
 <!-- figure n11-eks-slopes from figs/N11/n11-eks-slopes.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eks-slopes", "source": "figs/N11/n11-eks-slopes.py", "function": "draw", "labels": [], "sha256": "e3c693ffecb67897c1760b4d4703293c4dc1577a599a7f8aa2d5f0b6024b9610", "alt": "(a) A disk with a white ellipse in its middle. The rest of the disk is shaded, dark in the left half and light in the right half. (b) One region in the plane of slopes with a light left half and a dark right half, and a small circle about the origin inside it."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eks-slopes", "source": "figs/N11/n11-eks-slopes.py", "function": "draw", "labels": [], "sha256": "0e0d00ee1041ad6f4d1233346af2b4ab1ac008499d339711e5dfa98af684147f", "alt": "(a) A disk with a white ellipse in its middle. The left half of the rest is gray and the right half has a color. (b) One region in the plane of slopes. Its left half has the color and its right half is gray. A small circle about the origin is inside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
