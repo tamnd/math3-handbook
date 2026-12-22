@@ -1,0 +1,40 @@
+---
+title: Two bounds give all between
+---
+
+Let $(X, \mu)$ and $(Y, \nu)$ be measure spaces. An operator $T$ takes measurable functions on $X$ to measurable functions on $Y$.
+
+::: definition def:hip-type (Type of an operator) {lean="none: Mathlib has no name for operators of type p, q on a class of functions"}
+Let $D$ be a linear space of measurable functions on $X$, let $T$ map $D$ to the measurable functions on $Y$, and let $1 \le p, q \le \infty$.
+
+1. $T$ is of type $(p, q)$ if there is a constant $M$ with $\lVert Tf \rVert_q \le M \lVert f \rVert_p$ for all $f \in D \cap L^p(\mu)$. The least such $M$ is the norm of $T$ from $L^p$ to $L^q$.
+2. $T$ is of weak type $(p, q)$ with the constant $M$ if $\lVert Tf \rVert_{q,\infty} \le M \lVert f \rVert_p$ for all $f \in D \cap L^p(\mu)$. For $q = \infty$ this means type $(p, \infty)$, so we put $\lVert \cdot \rVert_{\infty,\infty} = \lVert \cdot \rVert_\infty$.
+3. The type diagram of $T$ is the set of the points $(\frac1p, \frac1q)$ in the square $[0, 1]^2$ for which $T$ is of type $(p, q)$.
+:::
+
+Markov's inequality gives $\alpha \, \nu\{ |g| > \alpha \}^{1/q} \le \lVert g \rVert_q$, so an operator of type $(p, q)$ is of weak type $(p, q)$ with the same constant. A bound of weak type is a [[weak-type-inequality|weak type inequality]]. For $0 < \theta < 1$ the segment from $(\frac{1}{p_0}, \frac{1}{q_0})$ to $(\frac{1}{p_1}, \frac{1}{q_1})$ contains the point $(\frac{1}{p}, \frac{1}{q})$ with
+$$ \frac1p = \frac{1 - \theta}{p_0} + \frac{\theta}{p_1} , \qquad \frac1q = \frac{1 - \theta}{q_0} + \frac{\theta}{q_1} . $$ {#eq:hip-theta}
+
+If $f$ lies in $L^{p_0}(\mu)$ and in $L^{p_1}(\mu)$, then with $p$ as in @eq:hip-theta
+$$ \lVert f \rVert_p \le \lVert f \rVert_{p_0}^{1 - \theta} \lVert f \rVert_{p_1}^{\theta} , $$ {#eq:hip-log-convex}
+so $\log \lVert f \rVert_p$ is a convex function of $\frac1p$. @exr:hip-log-convex asks for two proofs.
+
+## Two examples
+
+::: example ex:hip-convolution-diagram (Convolution)
+Let $g \in L^1(\mathbb{R}^n)$ and $Tf = f * g$. By @prop:lsp-young-convolution, $T$ is of type $(p, p)$ with norm at most $\lVert g \rVert_1$ for $1 \le p \le \infty$. So the type diagram contains the diagonal from $(0, 0)$ to $(1, 1)$. If $g$ is bounded too, then $\lVert f * g \rVert_\infty \le \lVert g \rVert_\infty \lVert f \rVert_1$ adds the corner $(1, 0)$, and @cor:hip-young adds the triangle between the three points.
+:::
+
+Let $L^{p_0}(\mu) + L^{p_1}(\mu)$ be the space of the sums $g + h$ with $g \in L^{p_0}(\mu)$ and $h \in L^{p_1}(\mu)$. The second example is the Fourier transform, defined on $L^1(\mathbb{R}^n) + L^2(\mathbb{R}^n)$ (N8, Section 6.7). Its type diagram contains $(1, 0)$ and $(\frac12, \frac12)$ with the constant $1$. By N8 no point off the line $\frac1p + \frac1q = 1$ belongs to the diagram, and by the chirps of @eq:plch-chirp, times Gaussians in the other variables, no point with $p > 2$ does.
+
+We can cut $f \in L^{4/3}(\mathbb{R}^n)$ at a height $A > 0$ into $g = f 1_{\{|f| > A\}}$ and $h = f - g$. On $\{ |f| > A \}$ we have $|f| \le A^{-1/3} |f|^{4/3}$, and on the rest $|f|^2 \le A^{2/3} |f|^{4/3}$. So
+$$ \lVert \hat g \rVert_\infty \le \lVert g \rVert_1 \le A^{-1/3} \lVert f \rVert_{4/3}^{4/3} , \qquad \lVert \hat h \rVert_2^2 = \lVert h \rVert_2^2 \le A^{2/3} \lVert f \rVert_{4/3}^{4/3} . $$
+No single $A$ shows that $\hat f$ lies in $L^4$. There are two ways to go on.
+
+- Let $A$ depend on the height at which we look at $\hat f$. This is the method of Marcinkiewicz (@sec:hip-marcinkiewicz). It needs neither linearity nor strong bounds, but its constant is larger than needed.
+- Join $f$ to functions in $L^1$ and in $L^2$ by a path $f_z$ that is analytic in $z$, and use the maximum principle. This is the method of Thorin (@sec:hip-riesz-thorin). It needs a linear operator and complex scalars, and it gives the constant $1$ here.
+
+::: check chk:hip-opening
+1. An operator is of type $(2, 6)$ and of type $(4, 4)$. Which $p$ and $q$ belong to the midpoint of the segment?
+2. The function $f$ has $\lVert f \rVert_1 = 4$ and $\lVert f \rVert_2 = 1$. What does @eq:hip-log-convex say about $\lVert f \rVert_{4/3}$?
+:::

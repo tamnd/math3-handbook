@@ -1,0 +1,12 @@
+key: stein1969
+type: article
+authors: [E. M. Stein]
+title: Note on the class L log L
+journal: Studia Mathematica
+volume: 32
+number: 3
+year: 1969
+pages: 305-310
+doi: 10.4064/sm-32-3-305-310
+open: false
+note: Shows that the maximal function of a function on a ball is integrable there only if f log f is integrable, by a weak bound in reverse.

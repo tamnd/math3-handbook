@@ -59,7 +59,7 @@ Let $n = 3$, $k = 2$ and $p = 2$. Then $\frac np = \frac32$ is not an integer, $
 :::
 
 ::: pitfall pit:esm-domain (The boundary matters)
-For a cusp the theorem is false. On $\{0 < x < 1, \ 0 < y < x^5\}$ the function $x^{-3/2}$ of @ex:esb-cusp is in $H^1$ but not in $L^4$, although $p = n = 2$. For $W_0^{k,p}(U)$ the shape does not matter, but the word "bounded" does. On an unbounded $U$ the exponents $q < p$ are lost.
+For a cusp the theorem is false. On $\{0 < x < 1, \ 0 < y < x^5\}$ the function $x^{-3/2}$ of @ex:esb-cusp is in $H^1$ but not in $L^4$, although $p = n = 2$. For $W_0^{k,p}(U)$ the shape does not matter, but the word "bounded" does. On an unbounded $U$ the exponents $q < p$ can be lost.
 :::
 
 ::: check chk:esm-domains

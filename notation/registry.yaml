@@ -167,6 +167,8 @@ symbols:
         meaning: the integer 2(alpha_i, alpha_j)/(alpha_j, alpha_j) of two simple roots, as a_{ij}
       - scope: C6/07-wavelets
         meaning: the averages at the scale j, as a_j[k]
+      - scope: N11/03-weak-solutions
+        meaning: the lower and the upper bound of a uniformly elliptic matrix A, as a_0 and a_1
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -622,6 +624,8 @@ symbols:
         meaning: a linear differential operator
       - scope: N9/09-hamilton-jacobi-equation
         meaning: the Lagrangian of a Hamiltonian H, its convex conjugate
+      - scope: N11
+        meaning: an elliptic operator of the second order
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -661,6 +665,8 @@ symbols:
         meaning: a lattice in $\mathbb{R}^n$
       - scope: T2/06-class-group
         meaning: the group of all relations among generators of a class group
+      - scope: G8
+        meaning: a lattice in \mathbb{R}^n, the integer combinations of a basis
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -882,6 +888,8 @@ symbols:
     local:
       - scope: P2
         meaning: the covariance matrix of a random vector
+      - scope: N11/03-weak-solutions
+        meaning: the set of the real numbers mu for which Lu = mu u has a weak solution other than 0
   - latex: '\lVert . \rVert_F'
     meaning: the Frobenius norm of a matrix, the square root of the sum of the squares of its entries
     concept: frobenius-norm
@@ -950,6 +958,8 @@ symbols:
         meaning: 'the shift of a signal by one step to the right, (Sx)[n] = x[n-1]'
       - scope: T2/06-class-group
         meaning: a finite set of nonzero primes of $K$
+      - scope: N13/02-interpolation-of-operators
+        meaning: the closed strip where Re z is between 0 and 1
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -3639,6 +3649,9 @@ symbols:
     meaning: the volume element of an oriented inner product space, the wedge of a positive orthonormal basis
     concept: hodge-star
     volume: A2
+    local:
+      - scope: G8
+        meaning: the volume of a Riemannian manifold or of a part of it, the integral of 1 against the density
   - latex: '\star .'
     meaning: the Hodge star of a k-vector
     concept: hodge-star
@@ -3937,6 +3950,8 @@ symbols:
         meaning: the energy of v with the source f, half of D(v) minus the integral of f v, as J(v)
       - scope: T2/09-cyclotomic-fields
         meaning: the Jacobi sum of two characters chi and psi of the group of units of F_p, as J(chi, psi)
+      - scope: N11/03-weak-solutions
+        meaning: the energy of v, whose minimum is the weak solution, as J(v)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -5528,6 +5543,8 @@ symbols:
         meaning: the decomposition group of a prime P in a Galois extension, as D(P)
       - scope: C6/04-filters
         meaning: 'the wanted amplitude of a filter at the frequency omega'
+      - scope: N11
+        meaning: the integral of the product of the gradients of u and v, as D(u, v)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -5629,6 +5646,8 @@ symbols:
         meaning: a regular component of a common level set of the integrals
       - scope: G13/01-locally-ringed-spaces
         meaning: the twisted form of the constant sheaf Z on a circle
+      - scope: N11/03-weak-solutions
+        meaning: a triangulation of a polygon
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -6359,6 +6378,9 @@ symbols:
     meaning: the closed upper half-space of $\mathbb{R}^n$, the points with $x^n \geq 0$
     concept: upper-half-space
     volume: G4
+    local:
+      - scope: G8
+        meaning: hyperbolic space of dimension n, with the constant curvature -1
   - latex: '\partial M'
     meaning: the boundary of a manifold with boundary M
     concept: boundary-of-manifold
@@ -7333,6 +7355,8 @@ symbols:
         meaning: the sum of the absolute increments of a path over steps of 2^{-n} up to t, as V_n(t)
       - scope: C6/06-time-frequency
         meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
+      - scope: N11/03-weak-solutions
+        meaning: the continuous functions that are linear on each triangle of a triangulation and 0 on the boundary
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -7567,6 +7591,9 @@ symbols:
     meaning: the Riemannian volume form of an oriented Riemannian manifold
     concept: riemannian-volume-form
     volume: G4
+    local:
+      - scope: G8
+        meaning: the Riemannian density of a metric, with no orientation, where M is not oriented
   - latex: '\operatorname{div} X'
     meaning: the divergence of a vector field X on a Riemannian manifold
     concept: riemannian-divergence
@@ -7608,6 +7635,9 @@ symbols:
     meaning: a distribution on a manifold, with the plane \mathcal{D}_p at the point p
     concept: distribution-on-manifold
     volume: G4
+    local:
+      - scope: N13
+        meaning: the set of all dyadic cubes
   # G4 Manifolds, Chapter 12
   - latex: 'SU(.)'
     meaning: the special unitary group, the unitary n \times n matrices of determinant 1, as SU(2)
@@ -8112,6 +8142,8 @@ symbols:
     local:
       - scope: N8/10-pontryagin-duality
         meaning: the function x -> the conjugate of f(-x) on an abelian group
+      - scope: N13/02-interpolation-of-operators
+        meaning: the decreasing rearrangement of f
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -9331,6 +9363,9 @@ symbols:
     meaning: the number of orders of n cards with r rising sequences
     concept: riffle-shuffle
     volume: P4
+    local:
+      - scope: N11
+        meaning: the bilinear form of an elliptic operator, as a(u, v)
   - latex: '\langle ., . \rangle_\pi'
     meaning: the inner product of functions with the weights \pi
     volume: P4
@@ -10092,6 +10127,8 @@ symbols:
         meaning: the length of the squared exponential covariance
       - scope: D5/13-list-decoding
         meaning: 'the largest degree in y of a monomial of weighted degree at most D'
+      - scope: N11
+        meaning: a bounded linear functional, the right side of a weak equation
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -10869,6 +10906,9 @@ symbols:
     meaning: the partial derivative of a function with the multi-index alpha
     concept: multi-index
     volume: N9
+    local:
+      - scope: N11
+        meaning: the matrix of the second derivatives of u, as D^2 u
   - latex: 'n_+'
     meaning: the number of positive eigenvalues of the matrix of a principal symbol of order 2, with multiplicity
     concept: principal-symbol
@@ -11895,6 +11935,36 @@ symbols:
   - latex: '\mathcal{C}_X'
     meaning: the sheaf of the continuous real functions on a space X
     volume: G13
+  # G8 Riemannian Geometry, Chapter 1
+  - latex: 'B \times_f F'
+    meaning: the warped product of the Riemannian manifolds B and F with the warping function f, with the metric g_B + f^2 g_F
+    concept: warped-product
+    volume: G8
+  - latex: '\mathrm{sn}_k'
+    meaning: the solution of f'' + kf = 0 with f(0) = 0 and f'(0) = 1
+    concept: rotational-metric
+    volume: G8
+  - latex: 'S^n(r)'
+    meaning: the sphere of radius r in \mathbb{R}^{n+1} with the round metric
+    concept: rotational-metric
+    volume: G8
+  - latex: '\langle ., . \rangle_{\mathrm{L}}'
+    meaning: the Lorentz form of \mathbb{R}^{n+1}, the sum of the products of the first n coordinates minus the product of the last ones
+    concept: hyperbolic-space
+    volume: G8
+  # N13 Harmonic Analysis, Chapter 1
+  - latex: '\widetilde{M}f'
+    meaning: the uncentred maximal function of f
+    concept: hardy-littlewood-maximal-function
+    volume: N13
+  - latex: 'd_f'
+    meaning: the distribution function of f
+    concept: distribution-function-measurable
+    volume: N13
+  - latex: 'L^{p,\infty}'
+    meaning: the weak L^p space
+    concept: weak-lp-space
+    volume: N13
 
   # G13 Schemes, Chapter 2
   - latex: 'u_X'
@@ -11913,3 +11983,13 @@ symbols:
   - latex: 'Y_0'
     meaning: the space of the closed points of a scheme Y of finite type over an algebraically closed field
     volume: G13
+  # N13 Harmonic Analysis, Chapter 2
+  - latex: 'L^{p,q}(\mu)'
+    meaning: the Lorentz space
+    concept: lorentz-space
+    volume: N13
+  # N11 Elliptic Equations, Chapter 3
+  - latex: 'H^{-1}(.)'
+    meaning: the dual space of H_0^1(U), the bounded linear functionals on it
+    concept: negative-sobolev-space
+    volume: N11
