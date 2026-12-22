@@ -41,7 +41,7 @@ Cho $a_n > 0$, và giả sử $a_{n+1} / a_n \to K$. Khi đó $a_n^{1/n} \to K$.
 :::
 
 ::: proof
-Cho $\varepsilon > 0$, và chọn $N$ với $K - \varepsilon \le a_{m+1}/a_m \le K + \varepsilon$ khi $m \ge N$. Nhân các chặn này với $m = N, \dots, n - 1$:
+Cho $\varepsilon > 0$, và chọn $N$ với $K - \varepsilon \le a_{m+1}/a_m \le K + \varepsilon$ khi $m \ge N$. Nhân các cận này với $m = N, \dots, n - 1$:
 $$ a_N (K - \varepsilon)^{n - N} \le a_n \le a_N (K + \varepsilon)^{n - N} . $$
 Lấy căn bậc $n$. Vì $c^{1/n} \to 1$ với mỗi hằng số $c > 0$, căn bậc $n$ của hai vế dần tới $K - \varepsilon$ và $K + \varepsilon$. Vậy $K - 2\varepsilon \le a_n^{1/n} \le K + 2\varepsilon$ với mọi $n$ đủ lớn.
 :::
@@ -70,9 +70,9 @@ Cho $A(x) = P(x)/Q(x)$, trong đó các đa thức $P$ và $Q$ không có nghi�
 ::: proof
 Theo phân tích thành phân thức đơn giản (@rem:gf-partial-fractions), với $n$ lớn hơn $\deg P$,
 $$ a_n = \sum_{i} q_i(n) \, \lambda_i^n , $$
-trong đó các $1/\lambda_i$ là các nghiệm khác nhau của $Q$ và $q_i$ là một đa thức có bậc nhỏ hơn bội của nghiệm một đơn vị. Không $q_i$ nào bằng 0, vì $P$ và $Q$ không có nghiệm chung. Chặn trên của @def:acf-growth-rate rõ ràng từ tổng này: $\lvert a_n \rvert \le c \, n^{d} \rho^{-n}$ với các hằng số $c$ và $d$.
+trong đó các $1/\lambda_i$ là các nghiệm khác nhau của $Q$ và $q_i$ là một đa thức có bậc nhỏ hơn bội của nghiệm một đơn vị. Không $q_i$ nào bằng 0, vì $P$ và $Q$ không có nghiệm chung. Cận trên của @def:acf-growth-rate rõ ràng từ tổng này: $\lvert a_n \rvert \le c \, n^{d} \rho^{-n}$ với các hằng số $c$ và $d$.
 
-Với chặn dưới, cho $d$ là bậc lớn nhất của các $q_i$ với $\lvert \lambda_i \rvert = 1/\rho$, và cho $c_i$ là hệ số của $n^d$ trong các $q_i$ này. Nó bằng 0 với một số đa thức trong đó, và khác 0 với ít nhất một đa thức. Viết $\lambda_i = \omega_i / \rho$ với $\lvert \omega_i \rvert = 1$. Khi đó
+Với cận dưới, cho $d$ là bậc lớn nhất của các $q_i$ với $\lvert \lambda_i \rvert = 1/\rho$, và cho $c_i$ là hệ số của $n^d$ trong các $q_i$ này. Nó bằng 0 với một số đa thức trong đó, và khác 0 với ít nhất một đa thức. Viết $\lambda_i = \omega_i / \rho$ với $\lvert \omega_i \rvert = 1$. Khi đó
 $$ \frac{a_n \rho^n}{n^d} = S(n) + o(1), \qquad S(n) = \sum_i c_i \, \omega_i^n . $$
 Trung bình của $\lvert S(n) \rvert^2$ trên $n = 0, \dots, N - 1$ là
 $$ \sum_i \lvert c_i \rvert^2 + \sum_{i \ne j} c_i \bar c_j \, \frac1N \sum_{n=0}^{N-1} (\omega_i / \omega_j)^n . $$

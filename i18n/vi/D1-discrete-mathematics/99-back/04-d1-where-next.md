@@ -14,7 +14,7 @@ Chương 1 đến 8 đã đếm bằng song ánh, bằng bao hàm và loại tr�
 
 ## D3 Lý thuyết đồ thị
 
-Chương 9 đến 13 đã phát biểu năm định lý mà không có chứng minh đầy đủ. D3 chứng minh cả năm định lý. Định lý Tutte về cặp ghép hoàn hảo nằm trong Chương 2 của nó, định lý Brooks trong Chương 5 và định lý Vizing trong Chương 6. Định lý ma trận và cây nằm trong Chương 10, và định lý Kuratowski trong Chương 12. Trên đường đi, D3 chứng minh định lý Menger về các đường đi rời nhau, định lý Turán về các đồ thị không chứa đồ thị con đầy đủ, và định lý Thomassen rằng mọi đồ thị phẳng tô được màu từ các danh sách cỡ 5. D3 cũng đọc cấu trúc của một đồ thị từ các trị riêng của các ma trận của nó. D3 cần A1 cùng với cuốn sách này.
+Chương 9 đến 13 đã phát biểu năm định lý mà không có chứng minh đầy đủ. D3 chứng minh cả năm định lý. Định lý Tutte về cặp ghép hoàn hảo nằm trong Chương 2 của nó, định lý Brooks trong Chương 5 và định lý Vizing trong Chương 6. Định lý ma trận-cây nằm trong Chương 10, và định lý Kuratowski trong Chương 12. Trên đường đi, D3 chứng minh định lý Menger về các đường đi rời nhau, định lý Turán về các đồ thị không chứa đồ thị con đầy đủ, và định lý Thomassen rằng mọi đồ thị phẳng tô được màu từ các danh sách cỡ 5. D3 cũng đọc cấu trúc của một đồ thị từ các trị riêng của các ma trận của nó. D3 cần A1 cùng với cuốn sách này.
 
 ## D11 Tổ hợp Olympic
 
@@ -36,6 +36,6 @@ Chương 16 đã đo chi phí của phép sắp xếp và của thuật toán Di
 
 D7 Tổ hợp cực trị sẽ bắt đầu từ D4 và sẽ hỏi một cấu trúc có thể có bao nhiêu cạnh hay bao nhiêu tập trước khi một mẫu buộc phải xuất hiện, như định lý Turán làm trong D3. D17 Lý thuyết Ramsey sẽ đi sau D7 và tiếp tục Chương 14, nơi định lý Schur trong @sec:schur là một định lý đầu tiên kiểu Ramsey cho các số. D19 Thiết kế và phân rã sẽ cần D7 và D5.
 
-D5 Lý thuyết mã sẽ cần D2 và A5 Lý thuyết Galois. D5 sẽ dựng các mã Hamming, Reed-Solomon và Reed-Muller trên các trường hữu hạn, và sẽ chứng minh các chặn cho kích thước của chúng bằng phép đếm. D6 Tổ hợp đại số sẽ cần D2 và A8 Biểu diễn của nhóm hữu hạn. D6 sẽ xây dựng các hàm đối xứng và tương ứng RSK, trong đó các phân hoạch của Chương 8 đánh chỉ số cho các biểu diễn của các nhóm đối xứng.
+D5 Lý thuyết mã sẽ cần D2 và A5 Lý thuyết Galois. D5 sẽ dựng các mã Hamming, Reed-Solomon và Reed-Muller trên các trường hữu hạn, và sẽ chứng minh các cận cho kích thước của chúng bằng phép đếm. D6 Tổ hợp đại số sẽ cần D2 và A8 Biểu diễn của nhóm hữu hạn. D6 sẽ xây dựng các hàm đối xứng và tương ứng RSK, trong đó các phân hoạch của Chương 8 đánh chỉ số cho các biểu diễn của các nhóm đối xứng.
 
 D13 Tập sắp thứ tự, dàn và matroid sẽ cần D2 và D3. Các rừng của một đồ thị là ví dụ đầu tiên về một matroid, và thuật toán tham lam của @sec:minimum-spanning-trees chạy đúng trên một matroid vì cùng lý do mà nó chạy đúng trên một đồ thị. C7 Tối ưu tổ hợp sẽ cần C4 Tối ưu hóa, D3 và D12. C7 sẽ coi các định lý Kőnig và Hall trong Chương 12 là các trường hợp của tính đối ngẫu của quy hoạch tuyến tính. D14 Độ phức tạp tính toán sẽ cần F5 Tính toán được, D4 và D12, và cột mốc của nó sẽ là định lý PCP. D15 Thuật toán ngẫu nhiên sẽ cần D4, D12 và P4 Quá trình ngẫu nhiên, và sẽ biến các lựa chọn ngẫu nhiên thành một phương pháp thiết kế thuật toán. Trong các kiến thức cần có khác này, A5, A8, C4 và F5 đã được viết, và P4 chưa được viết.

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bổ đề trở thành một công thức đếm khi mọi họ không giao nhau đều thuộc về hoán vị đồng nhất. Trên mặt phẳng, điều này xảy ra khi các nguồn và các đích nằm đúng thứ tự, vì hai đường đi buộc phải cắt nhau thì phải gặp nhau. Mục này chứng minh điều đó cho các đường đi trên lưới và áp dụng nó cho hai đường đi, trường hợp mà định thức cho một bất đẳng thức chặt của các hệ số nhị thức.
+Bổ đề trở thành một công thức đếm khi mọi họ không giao nhau đều thuộc về hoán vị đồng nhất. Trên mặt phẳng, điều này xảy ra khi các nguồn và các đích nằm đúng thứ tự, vì hai đường đi buộc phải cắt nhau thì phải gặp nhau. Mục này chứng minh điều đó cho các đường đi trên lưới và áp dụng nó cho hai đường đi, trường hợp mà định thức cho một bất đẳng thức ngặt của các hệ số nhị thức.
 
 ## Nguồn và đích tương thích
 

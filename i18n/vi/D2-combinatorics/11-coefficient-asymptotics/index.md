@@ -14,7 +14,7 @@ Các phân hoạch tập hợp có thứ tự của $[n]$ có hàm sinh mũ $1/(
 
 Chương này tìm tốc độ tăng của các hệ số của một hàm sinh từ chính hàm đó. Hai nguyên lý dẫn dắt nó. Vị trí của các điểm kỳ dị gần 0 nhất cho tốc độ tăng mũ, như $(1/\log 2)^n$ ở trên. Bản chất của các điểm kỳ dị này cho thừa số tăng chậm hơn, như $n^{-3/2}$ trong các số Catalan $C_n \sim 4^n / (\sqrt{\pi} \, n^{3/2})$. Khi hàm không có điểm kỳ dị nào, như $e^x$ hay $e^{e^x - 1}$, một điểm yên ngựa thế chỗ cho điểm kỳ dị.
 
-Chương này là cái nhìn đầu tiên về tổ hợp giải tích. Các phần sơ cấp của nó chỉ cần chuỗi với các số hạng dương, và chúng chứng minh các chặn trên chặt như $p(n) \le e^{\pi \sqrt{2n/3}}$. Ba mục Liên kết dùng giải tích của N1 để phát biểu các định lý đầy đủ: bán kính hội tụ, phương pháp điểm yên ngựa và định lý chuyển cho căn bậc hai.
+Chương này là cái nhìn đầu tiên về tổ hợp giải tích. Các phần sơ cấp của nó chỉ cần chuỗi với các số hạng dương, và chúng chứng minh các cận trên chặt như $p(n) \le e^{\pi \sqrt{2n/3}}$. Ba mục Liên kết dùng giải tích của N1 để phát biểu các định lý đầy đủ: bán kính hội tụ, phương pháp điểm yên ngựa và định lý chuyển cho căn bậc hai.
 
 ## Mục tiêu
 
@@ -29,4 +29,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ D1 bạn cần các [[formal-power-series|chuỗi lũy thừa hình thức]], các [[catalan-number|số Catalan]] (Chương 7), các [[bell-number|số Bell]] (Chương 8) và [[big-o-notation|ký hiệu O lớn]] của Chương 16. Từ cuốn sách này bạn cần các số phân hoạch của Chương 5 và tốc độ tăng của các hàm hữu tỉ của Chương 6. Bạn cũng cần các [[motzkin-number|số Motzkin]] và [[schroeder-number|số Schröder]], các [[unlabelled-rooted-tree|cây có gốc]] của Chương 7, và các hàm sinh mũ của Chương 8. Các mục sơ cấp dùng hàm mũ và hàm logarit thực của kệ sách phổ thông và số phức. Các mục Liên kết dùng giới hạn, chuỗi lũy thừa và tích phân từ N1.
+Từ D1 bạn cần các [[formal-power-series|chuỗi lũy thừa hình thức]], các [[catalan-number|số Catalan]] (Chương 7), các [[bell-number|số Bell]] (Chương 8) và [[big-o-notation|ký hiệu O lớn]] của Chương 16. Từ cuốn sách này bạn cần các số phân hoạch của Chương 5 và tốc độ tăng của các hàm hữu tỉ của Chương 6. Bạn cũng cần các [[motzkin-number|số Motzkin]] và [[schroeder-number|số Schröder]], các [[unlabelled-rooted-tree|cây có gốc]] của Chương 7, và các hàm sinh mũ của Chương 8. Các mục sơ cấp dùng hàm mũ và hàm lôgarit thực của kệ sách phổ thông và số phức. Các mục Liên kết dùng giới hạn, chuỗi lũy thừa và tích phân từ N1.

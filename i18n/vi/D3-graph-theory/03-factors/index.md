@@ -12,7 +12,7 @@ Sáu đội thi đấu một giải. Mỗi đội đấu với mỗi đội khá
 Một lịch thi đấu vòng tròn cho sáu đội. Mỗi màu là một vòng, một cặp ghép hoàn hảo của $K_6$. Vòng $i$ lấy cạnh từ tâm $5$ tới $i$ và các cạnh $\{i - j, i + j\}$ modulo 5 với $j = 1, 2$.
 :::
 
-Chương này nghiên cứu các đồ thị con bao trùm đó, các nhân tử. Một 1-nhân tử là một cặp ghép hoàn hảo, và một 2-nhân tử là một tập các chu trình rời nhau đi qua mọi đỉnh. Năm 1891 Petersen chứng minh rằng một đồ thị bậc ba không có cầu có một 1-nhân tử và mọi đồ thị chính quy bậc chẵn có một 2-nhân tử. Ta chứng minh cả hai, ở dạng mạnh hơn, rồi chứng minh định lý Sumner về các đồ thị không chứa vuốt. Cuối chương, cấu kiện của Tutte biến việc tìm một đồ thị con có các bậc cho trước thành việc tìm một cặp ghép hoàn hảo.
+Chương này nghiên cứu các đồ thị con bao trùm đó, các nhân tử. Một 1-nhân tử là một cặp ghép hoàn hảo, và một 2-nhân tử là một tập các chu trình rời nhau đi qua mọi đỉnh. Năm 1891 Petersen chứng minh rằng một đồ thị bậc ba không có cầu có một 1-nhân tử và mọi đồ thị chính quy bậc chẵn có một 2-nhân tử. Ta chứng minh cả hai, ở dạng mạnh hơn, rồi chứng minh định lý Sumner về các đồ thị không chứa vuốt. Cuối chương, khối ghép của Tutte biến việc tìm một đồ thị con có các bậc cho trước thành việc tìm một cặp ghép hoàn hảo.
 
 ## Mục tiêu
 

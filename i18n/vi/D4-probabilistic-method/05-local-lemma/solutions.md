@@ -16,13 +16,13 @@ reviewed_by: ""
 
 ::: answer chk:lll-statement
 1. Cận hợp cần $100/40 < 1$, mà $100/40 = 2.5$, nên nó không dùng được. @cor:lll-symmetric cần $e \cdot (1/40) \cdot 9 \le 1$, và $9e/40 \approx 0.61$, nên nó áp dụng được.
-2. Trong chứng minh (b), ta chia cho các thừa số $1 - x_j$, nên chúng phải dương. Cũng các thừa số đó cho $\mathbb{P}(C_S) > 0$ trong (a), để các xác suất có điều kiện trong (b) được xác định. Dòng cuối dùng điều này cho bất đẳng thức chặt trong @eq:lll-product.
+2. Trong chứng minh (b), ta chia cho các thừa số $1 - x_j$, nên chúng phải dương. Cũng các thừa số đó cho $\mathbb{P}(C_S) > 0$ trong (a), để các xác suất có điều kiện trong (b) được xác định. Dòng cuối dùng điều này cho bất đẳng thức ngặt trong @eq:lll-product.
 3. Khi đó $\mathbb{P}(A \cup B) = 0.6$, nên $\mathbb{P}(A \cap B) = 0$. Lấy 10 điểm đồng khả năng, $A = \{1, 2, 3\}$ và $B = \{4, 5, 6\}$. Với các trọng số bằng nhau $x$, điều kiện là $0.3 \le x (1 - x)$, nhưng $x (1 - x) \le 1/4$. Vậy @thm:lll-general không cho gì, dù $\mathbb{P}(A^c \cap B^c) = 0.4$.
 :::
 
 ::: answer chk:lll-property-b
 1. $e(d + 1) \le 32$ nghĩa là $d + 1 \le 11.77$, nên $d \le 10$.
-2. Mệnh đề bị vi phạm khi mỗi literal trong $k$ literal của nó đều sai. Mỗi literal sai với xác suất $1/2$, và $k$ biến khác nhau, nên các biến cố này độc lập. Một mệnh đề chứa $x_1$ và $\neg x_1$ thì luôn đúng, nên có thể bỏ nó đi.
+2. Mệnh đề tuyển bị vi phạm khi mỗi literal trong $k$ literal của nó đều sai. Mỗi literal sai với xác suất $1/2$, và $k$ biến khác nhau, nên các biến cố này độc lập. Một mệnh đề tuyển chứa $x_1$ và $\neg x_1$ thì luôn đúng, nên có thể bỏ nó đi.
 3. Cận hợp cần ít hơn $2^{4} = 16$ cạnh, nên @thm:fmm-property-b-lower không áp dụng được. @thm:lll-property-b cần $e \cdot 5 \approx 13.6 \le 16$, nên nó áp dụng được.
 :::
 
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lll-3sat-dependencies
-@eq:lll-ksat đòi hỏi $e(d + 1) \le 8$, nên $d + 1 \le 2.94$ và $d \le 1$. Nếu mỗi mệnh đề có chung biến với không quá một mệnh đề khác thì các mệnh đề chia thành các nhóm một hoặc hai mệnh đề, và các nhóm khác nhau không có biến chung. Với một mệnh đề, làm cho một literal của nó đúng. Với hai mệnh đề $C$ và $C'$, làm cho một literal của $C$ đúng. Việc này cố định một biến, và $C'$ có ba biến khác nhau, nên một literal của nó nằm trên một biến còn tự do; làm cho literal đó đúng. Các lựa chọn cho các nhóm khác nhau không ảnh hưởng lẫn nhau.
+@eq:lll-ksat đòi hỏi $e(d + 1) \le 8$, nên $d + 1 \le 2.94$ và $d \le 1$. Nếu mỗi mệnh đề tuyển có chung biến với không quá một mệnh đề tuyển khác thì các mệnh đề tuyển chia thành các nhóm một hoặc hai mệnh đề tuyển, và các nhóm khác nhau không có biến chung. Với một mệnh đề tuyển, làm cho một literal của nó đúng. Với hai mệnh đề tuyển $C$ và $C'$, làm cho một literal của $C$ đúng. Việc này cố định một biến, và $C'$ có ba biến khác nhau, nên một literal của nó nằm trên một biến còn tự do; làm cho literal đó đúng. Các lựa chọn cho các nhóm khác nhau không ảnh hưởng lẫn nhau.
 :::
 
 ::: solution exr:lll-union-fails
@@ -83,7 +83,7 @@ Mỗi đỉnh trong $k$ đỉnh của một cạnh nằm trong không quá $\Del
 :::
 
 ::: solution exr:lll-ksat-variable-degree
-Cho mỗi biến xuất hiện trong không quá $\ell \le 2^k/(ek)$ mệnh đề. Mỗi biến trong $k$ biến của một mệnh đề nằm trong không quá $\ell - 1$ mệnh đề khác, nên $d \le k (\ell - 1)$. Khi đó $e (d + 1) \le e \, k \ell \le 2^k$, và @thm:lll-ksat áp dụng được. Với $k = 2$ và $k = 3$, cận $2^k/(ek)$ nhỏ hơn 1, nên không biến nào xuất hiện và công thức không có mệnh đề nào; nó thỏa được.
+Cho mỗi biến xuất hiện trong không quá $\ell \le 2^k/(ek)$ mệnh đề tuyển. Mỗi biến trong $k$ biến của một mệnh đề tuyển nằm trong không quá $\ell - 1$ mệnh đề tuyển khác, nên $d \le k (\ell - 1)$. Khi đó $e (d + 1) \le e \, k \ell \le 2^k$, và @thm:lll-ksat áp dụng được. Với $k = 2$ và $k = 3$, cận $2^k/(ek)$ nhỏ hơn 1, nên không biến nào xuất hiện và công thức không có mệnh đề tuyển nào; nó thỏa được.
 :::
 
 ::: solution exr:lll-vdw-colors

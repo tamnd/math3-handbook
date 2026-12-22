@@ -18,4 +18,4 @@ Chương 9 chứng minh bất đẳng thức Janson cho đuôi dưới của s�
 
 ## Sách khác
 
-Sách [@alon2016] trình bày martingale phơi bày, định lý Shamir và Spencer, bất đẳng thức Talagrand và hàm có chứng nhận. Sách [@jansonluczakrucinski2000] cho các bất đẳng thức dành cho đồ thị ngẫu nhiên, cùng phương pháp Kim và Vu. Sách [@molloy2002] dùng bất đẳng thức Talagrand cho bài toán tô màu đồ thị. Bài [@aldous1999] kể câu chuyện về dãy con tăng dài nhất, từ sắp xếp patience đến định lý Baik, Deift và Johansson.
+Sách [@alon2016] trình bày martingale phơi bày, định lý Shamir và Spencer, bất đẳng thức Talagrand và hàm có chứng chỉ. Sách [@jansonluczakrucinski2000] cho các bất đẳng thức dành cho đồ thị ngẫu nhiên, cùng phương pháp Kim và Vu. Sách [@molloy2002] dùng bất đẳng thức Talagrand cho bài toán tô màu đồ thị. Bài [@aldous1999] kể câu chuyện về dãy con tăng dài nhất, từ sắp xếp patience đến định lý Baik, Deift và Johansson.

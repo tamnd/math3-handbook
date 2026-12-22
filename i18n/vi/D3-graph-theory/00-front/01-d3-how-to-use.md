@@ -16,7 +16,7 @@ Mười hai chương của cuốn sách này với tên ngắn, tô màu theo ph
 
 Đồ thị mô hình hóa các mạng lưới đường sá, máy tính, phân tử, con người và công việc. Một câu hỏi về một mạng lưới thường là một câu hỏi về một đồ thị. Bao nhiêu liên kết có thể hỏng trước khi mạng rời ra từng mảnh? Ta ghép cặp các nút, xếp lịch các công việc xung đột nhau, hay vẽ mạng mà không có giao điểm như thế nào? Các định lý của cuốn sách này trả lời chính xác những câu hỏi như vậy, và nhiều chứng minh của chúng cũng là thuật toán. Cuốn sách chuẩn bị cho bạn đọc D4 Phương pháp xác suất, D7 Tổ hợp cực trị, D10 Lý thuyết đồ thị cấu trúc và D12 Thuật toán. Sách cũng chuẩn bị cho bạn đọc D13 Tập sắp thứ tự, dàn và matroid, D22 Lý thuyết đồ thị phổ và đồ thị giãn nở, và C7 Tối ưu tổ hợp.
 
-D1 phát biểu năm định lý mà không chứng minh, và cuốn sách này chứng minh tất cả. Đó là định lý Tutte về cặp ghép hoàn hảo (Chương 2), định lý Brooks (Chương 5), định lý Vizing (Chương 6), định lý ma trận và cây (Chương 10) và định lý Kuratowski (Chương 12).
+D1 phát biểu năm định lý mà không chứng minh, và cuốn sách này chứng minh tất cả. Đó là định lý Tutte về cặp ghép hoàn hảo (Chương 2), định lý Brooks (Chương 5), định lý Vizing (Chương 6), định lý ma trận-cây (Chương 10) và định lý Kuratowski (Chương 12).
 
 Học xong cuốn sách, bạn có thể:
 
@@ -31,7 +31,7 @@ Học xong cuốn sách, bạn có thể:
 - làm việc với đồ thị có hướng, thành phần liên thông mạnh và giải đấu, và chứng minh các định lý của Rédei, của Camion, của Landau và của Gallai và Roy;
 - đếm cây khung bằng một định thức, kiểm tra một cặp ghép hoàn hảo bằng một định thức ngẫu nhiên, và chặn sắc số và số độc lập bằng trị riêng;
 - tính các trị riêng của một đồ thị chính quy mạnh từ các tham số của nó, và chứng minh định lý Hoffman-Singleton và định lý tình bạn;
-- chứng minh định lý Kuratowski, kiểm tra tính phẳng của một đồ thị, vẽ một đồ thị phẳng 3-liên thông với các mặt lồi, và chứng minh chặn Heawood cho các đồ thị trên các mặt khác.
+- chứng minh định lý Kuratowski, kiểm tra tính phẳng của một đồ thị, vẽ một đồ thị phẳng 3-liên thông với các mặt lồi, và chứng minh cận Heawood cho các đồ thị trên các mặt khác.
 
 ## Cuốn sách này dành cho ai
 

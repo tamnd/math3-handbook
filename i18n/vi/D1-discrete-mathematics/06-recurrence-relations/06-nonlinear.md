@@ -37,7 +37,7 @@ Quy tắc tổng quát $T(n) = a T(n/b) + f(n)$ của các thuật toán như v�
 
 Các quy tắc cho đến giờ lùi lại một số bước cố định. Một số quy tắc dùng mọi số hạng trước đó. Các số Catalan của Chương 7 tuân theo
 $$ C_0 = 1 , \qquad C_{n+1} = C_0 C_n + C_1 C_{n-1} + \dots + C_n C_0 , $$
-một tổng các tích. Các số hạng đầu là $1, 1, 2, 5, 14, 42$. Không phép đổi dãy nào làm quy tắc này tuyến tính, nhưng một hàm sinh giải được nó, và Chương 7 tìm ra $C_n = \frac{1}{n+1} \binom{2n}{n}$. Các hệ thức truy hồi có hệ số phụ thuộc vào $n$, chẳng hạn $D_n = (n - 1)(D_{n-1} + D_{n-2})$ cho các hoán vị không điểm cố định của Chương 5, cũng cần những công cụ khác, và Chương 7 xử lý hệ thức này bằng một hàm sinh mũ.
+một tổng các tích. Các số hạng đầu là $1, 1, 2, 5, 14, 42$. Không phép đổi dãy nào làm quy tắc này tuyến tính, nhưng một hàm sinh giải được nó, và Chương 7 tìm ra $C_n = \frac{1}{n+1} \binom{2n}{n}$. Các hệ thức truy hồi có hệ số phụ thuộc vào $n$, chẳng hạn $D_n = (n - 1)(D_{n-1} + D_{n-2})$ cho các hoán vị không điểm bất động của Chương 5, cũng cần những công cụ khác, và Chương 7 xử lý hệ thức này bằng một hàm sinh mũ.
 
 ## Phỏng đoán
 

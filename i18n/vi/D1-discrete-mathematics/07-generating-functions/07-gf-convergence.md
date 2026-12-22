@@ -25,7 +25,7 @@ Theo công thức tỉ số (@prop:ps-ratio-radius), nếu $\lvert a_{n+1}/a_n \
 - Với các số Fibonacci, $F_{n+1}/F_n$ tiến tới $\phi$, nên chuỗi @eq:gf-fibonacci có bán kính $1/\phi = \phi - 1 \approx 0.618$. Đây là nghiệm của $1 - x - x^2$ gần 0 nhất, nơi hàm $\frac{x}{1 - x - x^2}$ không xác định. N1 bàn về chuỗi này trong @ex:ps-fibonacci.
 - Với các số Catalan, theo @eq:gf-catalan-ratio, $C_{n+1}/C_n = \frac{4n + 2}{n + 2}$ tiến tới 4, nên $R = \frac14$.
 - Với các số phân hoạch, vì $p(n) \ge 1$, bán kính của @eq:gf-euler-product không quá 1. @exr:gf-partition-radius chỉ ra rằng nó đúng bằng 1: $p(n)$ tăng chậm hơn $c^n$ với mỗi $c > 1$.
-- Với các giai thừa, chuỗi thường $\sum n! \, x^n$ có bán kính 0. Nó không xác định hàm nào, vậy mà phương pháp hình thức của Mục 6 vẫn làm việc được với nó. Chuỗi mũ của các hoán vị không điểm cố định, $\frac{E(-x)}{1 - x}$, có bán kính 1, và nó là hàm $\frac{e^{-x}}{1 - x}$. Các hệ số $D_n/n!$ của nó tiến tới $e^{-1}$, như Chương 5 đã chỉ ra (@prop:ie-derangement-limit).
+- Với các giai thừa, chuỗi thường $\sum n! \, x^n$ có bán kính 0. Nó không xác định hàm nào, vậy mà phương pháp hình thức của Mục 6 vẫn làm việc được với nó. Chuỗi mũ của các hoán vị không điểm bất động, $\frac{E(-x)}{1 - x}$, có bán kính 1, và nó là hàm $\frac{e^{-x}}{1 - x}$. Các hệ số $D_n/n!$ của nó tiến tới $e^{-1}$, như Chương 5 đã chỉ ra (@prop:ie-derangement-limit).
 
 ## Chuỗi Catalan như một hàm {#sec:gf-catalan-function link=N1}
 

@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:gnp-subgraphs
 1. Các đồ thị con của $P_4$ có nhiều cạnh nhất so với số đỉnh của chúng là các đường đi, với các tỉ số $1/2$, $2/3$ và $3/4$. Vậy $m(P_4) = 3/4$ và ngưỡng là $n^{-4/3}$.
-2. Đồ thị $K_{2,3}$ có $d = 6/5$. Một đồ thị con trên 4 đỉnh có nhiều nhất 4 cạnh, là chu trình độ dài 4, với tỉ số 1, và ít đỉnh hơn thì cho tỉ số nhỏ hơn. Một đồ thị con thực sự trên cả 5 đỉnh có ít cạnh hơn. Vậy $K_{2,3}$ cân bằng chặt, và ngưỡng của nó là $n^{-5/6}$.
+2. Đồ thị $K_{2,3}$ có $d = 6/5$. Một đồ thị con trên 4 đỉnh có nhiều nhất 4 cạnh, là chu trình độ dài 4, với tỉ số 1, và ít đỉnh hơn thì cho tỉ số nhỏ hơn. Một đồ thị con thực sự trên cả 5 đỉnh có ít cạnh hơn. Vậy $K_{2,3}$ cân bằng ngặt, và ngưỡng của nó là $n^{-5/6}$.
 3. Ta có $m(K_4) = 3/2$, nên ngưỡng là $n^{-2/3}$, và $n^{-1/2}$ nằm rất xa phía trên ngưỡng này: có, whp. Còn $m(K_5) = 2$, nên $p = n^{-1/2}$ nằm đúng tại ngưỡng. Theo @rem:gnp-poisson-copies với $c = 1$ và $a_{K_5} = 120$, xác suất có một $K_5$ dần tới $1 - e^{-1/120} \approx 0.0083$. Vậy câu trả lời là không.
 :::
 
@@ -57,7 +57,7 @@ Trung bình là $n (1 - p)^{n - 1}$. Lôgarit của nó là $\ln n + (n - 1) \ln
 :::
 
 ::: solution exr:gnp-pendant-triangle
-Đồ thị $H$ có 4 đỉnh và 4 cạnh, nên $d(H) = 1$. Tam giác có tỉ số 1, và mọi đồ thị con khác có tỉ số nhỏ hơn, nên $m(H) = 1$. Vậy $H$ cân bằng, nhưng không cân bằng chặt, vì tam giác có cùng mật độ. Ngưỡng là $n^{-1/m(H)} = 1/n$.
+Đồ thị $H$ có 4 đỉnh và 4 cạnh, nên $d(H) = 1$. Tam giác có tỉ số 1, và mọi đồ thị con khác có tỉ số nhỏ hơn, nên $m(H) = 1$. Vậy $H$ cân bằng, nhưng không cân bằng ngặt, vì tam giác có cùng mật độ. Ngưỡng là $n^{-1/m(H)} = 1/n$.
 :::
 
 ::: solution exr:gnp-beta-two

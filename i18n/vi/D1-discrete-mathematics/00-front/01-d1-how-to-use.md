@@ -23,7 +23,7 @@ Học xong cuốn sách, bạn có thể:
 - đếm các cách sắp xếp, các cách chọn và các phân hoạch, và chứng minh một số đếm bằng một song ánh hay bằng phép đếm bằng hai cách;
 - chứng minh các đồng nhất thức cho hệ số nhị thức bằng phép đếm và bằng đại số, và đếm các đường đi trên lưới bằng nguyên lý phản xạ;
 - dùng nguyên lý chuồng bồ câu ở dạng tổng quát và dạng vô hạn, và chứng minh định lý Erdős-Szekeres về dãy con đơn điệu;
-- đếm bằng bao hàm và loại trừ: hoán vị không điểm cố định, toàn ánh và hàm phi Euler $\varphi$;
+- đếm bằng bao hàm và loại trừ: hoán vị không điểm bất động, toàn ánh và hàm phi Euler $\varphi$;
 - giải các hệ thức truy hồi tuyến tính hệ số hằng, và chứng minh công thức Binet cho các số Fibonacci;
 - tính toán với chuỗi lũy thừa hình thức, giải một hệ thức truy hồi bằng một hàm sinh, và dùng hàm sinh để đếm cây nhị phân, đường Dyck và phân hoạch số nguyên;
 - tính các số Stirling cả hai loại và các số Bell từ các hệ thức truy hồi của chúng;
@@ -71,9 +71,9 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các cuốn sách kinh điển. Các bài tập đánh dấu (Tính trên máy) yêu cầu bạn chạy một chương trình của chương, sửa nó, hay viết một chương trình. Các bài tập đánh dấu (Lean) yêu cầu bạn phát biểu hay chứng minh một sự kiện nhỏ trong Lean. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó. Nhiều chương kết thúc phần bài tập bằng “Cùng trao đổi”: các câu hỏi để thảo luận với một người bạn hay một nhóm.
 
-Một số mục mang dấu của một cuốn sách khác, như “Liên kết: N1”. Các mục Liên kết này dùng giải tích của N1 Giải tích hay ma trận của A1 Đại số tuyến tính, những thứ mà cuốn sách này không cần. Có bốn mục như vậy. Cuối Mục 5.3 chỉ ra rằng tỉ lệ các hoán vị không điểm cố định dần tới $1/e$. Mục 7.7 đọc một chuỗi lũy thừa hình thức như một hàm có bán kính hội tụ. Cuối Mục 9.7 đếm các hành trình bằng các lũy thừa của ma trận kề, và Mục 11.7 đếm các cây khung bằng một định thức. Bạn có thể bỏ qua một mục Liên kết, và không mục nào không mang dấu này phụ thuộc vào nó.
+Một số mục mang dấu của một cuốn sách khác, như “Liên kết: N1”. Các mục Liên kết này dùng giải tích của N1 Giải tích hay ma trận của A1 Đại số tuyến tính, những thứ mà cuốn sách này không cần. Có bốn mục như vậy. Cuối Mục 5.3 chỉ ra rằng tỉ lệ các hoán vị không điểm bất động dần tới $1/e$. Mục 7.7 đọc một chuỗi lũy thừa hình thức như một hàm có bán kính hội tụ. Cuối Mục 9.7 đếm các hành trình bằng các lũy thừa của ma trận kề, và Mục 11.7 đếm các cây khung bằng một định thức. Bạn có thể bỏ qua một mục Liên kết, và không mục nào không mang dấu này phụ thuộc vào nó.
 
-Cuốn sách phát biểu một vài định lý mà không có chứng minh đầy đủ, vì chứng minh của chúng dài: định lý Tutte về cặp ghép hoàn hảo, định lý Brooks, định lý Vizing, định lý ma trận và cây, và định lý Kuratowski. Mỗi phát biểu đi kèm các ví dụ và phần ngắn của chứng minh. D3 Lý thuyết đồ thị chứng minh cả năm định lý. Định lý bốn màu được phát biểu cùng lịch sử của nó, và Chương 13 chứng minh định lý năm màu.
+Cuốn sách phát biểu một vài định lý mà không có chứng minh đầy đủ, vì chứng minh của chúng dài: định lý Tutte về cặp ghép hoàn hảo, định lý Brooks, định lý Vizing, định lý ma trận-cây, và định lý Kuratowski. Mỗi phát biểu đi kèm các ví dụ và phần ngắn của chứng minh. D3 Lý thuyết đồ thị chứng minh cả năm định lý. Định lý bốn màu được phát biểu cùng lịch sử của nó, và Chương 13 chứng minh định lý năm màu.
 
 ## Cách đọc
 
@@ -85,7 +85,7 @@ Một máy tính giúp thử một công thức trên nhiều giá trị của $
 
 ## Ký hiệu
 
-Cuốn sách dùng ký hiệu của F1. Với một số nguyên $n \ge 0$, $[n] = \{1, 2, \dots, n\}$, và $\lvert A \rvert$ là cỡ của một tập hữu hạn $A$. Tập các tập con $k$ phần tử của $A$ là $\binom{A}{k}$, và giai thừa giảm là $n^{\underline{k}} = n (n - 1) \cdots (n - k + 1)$. Các số Stirling loại hai và loại một là $S(n, k)$ và $c(n, k)$, và cuốn sách chỉ dùng các số không dấu $c(n, k)$. Các số Fibonacci là $F_n$, các số hoán vị không điểm cố định là $D_n$, các số Bell là $B_n$, và $p(n)$ là số phân hoạch của số nguyên $n$. Hệ số của $x^n$ trong một chuỗi lũy thừa hình thức $A(x)$ là $[x^n] A(x)$.
+Cuốn sách dùng ký hiệu của F1. Với một số nguyên $n \ge 0$, $[n] = \{1, 2, \dots, n\}$, và $\lvert A \rvert$ là cỡ của một tập hữu hạn $A$. Tập các tập con $k$ phần tử của $A$ là $\binom{A}{k}$, và giai thừa giảm là $n^{\underline{k}} = n (n - 1) \cdots (n - k + 1)$. Các số Stirling loại hai và loại một là $S(n, k)$ và $c(n, k)$, và cuốn sách chỉ dùng các số không dấu $c(n, k)$. Các số Fibonacci là $F_n$, các số hoán vị không điểm bất động là $D_n$, các số Bell là $B_n$, và $p(n)$ là số phân hoạch của số nguyên $n$. Hệ số của $x^n$ trong một chuỗi lũy thừa hình thức $A(x)$ là $[x^n] A(x)$.
 
 Một đồ thị là $G = (V, E)$, và $uv$ là cạnh có hai đầu mút $u$ và $v$. Bậc của một đỉnh là $\deg(v)$, tập các đỉnh kề của nó là $N(v)$, và $\delta(G)$ và $\Delta(G)$ là bậc nhỏ nhất và bậc lớn nhất. Sắc số là $\chi(G)$ và chỉ số sắc là $\chi'(G)$. Đồ thị đầy đủ, đường đi và chu trình là $K_n$, $P_n$ và $C_n$. Trong Chương 7 và 11, $C_n$ cũng là số Catalan; văn bản luôn nói rõ nó chỉ cái nào.
 

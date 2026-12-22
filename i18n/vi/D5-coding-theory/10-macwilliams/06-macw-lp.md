@@ -45,7 +45,7 @@ $$ |C| = \sum_i A_i K_0(i) \le \sum_i A_i \beta(i) = \beta(0) + \sum_{i=d}^{n} A
 3. Theo @lem:cbd-change-length, ta có $A_2(n, d) = A_2(n - 1, d - 1)$. Thêm một bit chẵn lẻ vào mỗi từ của một mã lớn nhất độ dài $n - 1$. Mã mới có $A_2(n, d)$ từ trọng số chẵn, nên mọi khoảng cách của nó đều chẵn, và chúng đều ít nhất là $d$. Dùng mã này trong cả hai chứng minh.
 :::
 
-Đa thức $\beta$ là một chứng nhận. Một chương trình có thể tìm ra nó bằng bất kỳ cách nào, rồi một chương trình thứ hai kiểm tra các dấu.
+Đa thức $\beta$ là một chứng chỉ. Một chương trình có thể tìm ra nó bằng bất kỳ cách nào, rồi một chương trình thứ hai kiểm tra các dấu.
 
 ::: example ex:macw-plotkin (Cận Plotkin)
 Cho $qd > (q - 1)n$, và lấy $\beta = 1 + K_1/(qd - (q - 1)n)$. Vì $K_1(i) = (q - 1)n - qi$ giảm, ta có $\beta(i) \le \beta(d) = 0$ với $i \ge d$. Với $\theta = 1 - 1/q$, cận là $\beta(0) = d/(d - \theta n)$. Ta lại thu được @thm:cbd-plotkin theo cách này.
@@ -58,7 +58,7 @@ Cho $qd > (q - 1)n$, và lấy $\beta = 1 + K_1/(qd - (q - 1)n)$. Vì $K_1(i) = 
 4. đầu ra: giá trị, và các số $\beta_k$ từ dạng cuối cùng của tổng
 :::
 
-Đây là phương pháp đơn hình với phân số chính xác. Cách luôn lấy biến đầu tiên, kể cả khi nhiều biến cùng trở thành 0, là quy tắc Bland. Nó ngăn được vòng lặp vô tận. Đoạn mã tiếp theo kiểm tra chứng nhận, với `y[k]` cho $\beta_k$ và `at(i)` cho $\beta(i)$.
+Đây là phương pháp đơn hình với phân số chính xác. Cách luôn lấy biến đầu tiên, kể cả khi nhiều biến cùng trở thành 0, là quy tắc Bland. Nó ngăn được vòng lặp vô tận. Đoạn mã tiếp theo kiểm tra chứng chỉ, với `y[k]` cho $\beta_k$ và `at(i)` cho $\beta(i)$.
 
 ```go file=examples/D5/weights/weights.go region=certify
 at := func(i int) *big.Rat {

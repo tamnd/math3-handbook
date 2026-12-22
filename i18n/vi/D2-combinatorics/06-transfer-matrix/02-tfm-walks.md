@@ -31,7 +31,7 @@ Chứng minh này là tổng của chuỗi hình học của D1 (@thm:geometric-
 ::: proposition prop:tfm-cramer-entries (Các phần tử là thương của các định thức)
 Cho $A$ là một ma trận $m \times m$ và $Q(x) = \det(I - xA)$. Khi đó
 $$ \sum_{n \ge 0} (A^n)_{ij} x^n = \frac{(-1)^{i+j} \det (I - xA)_{(j,i)}}{Q(x)} . $$ {#eq:tfm-cramer-entries}
-Mẫu số có số hạng tự do 1 và bậc nhiều nhất $m$, và tử số có bậc nhiều nhất $m - 1$. Đa thức $Q$ là $x^m p_A(1/x)$, trong đó $p_A$ là đa thức đặc trưng của $A$, và
+Mẫu số có hạng tử tự do 1 và bậc nhiều nhất $m$, và tử số có bậc nhiều nhất $m - 1$. Đa thức $Q$ là $x^m p_A(1/x)$, trong đó $p_A$ là đa thức đặc trưng của $A$, và
 $$ Q(x) = 1 - (\operatorname{tr} A) x + \dots + (-1)^m (\det A) x^m . $$
 :::
 

@@ -30,10 +30,10 @@ Vậy $c_n(\tfrac12) \sim n^{-1/2}/\sqrt\pi$, và $\Gamma(\tfrac12) = \sqrt\pi$ 
 
 Trường hợp hay dùng nhất là $\alpha = -\tfrac12$. Ở đây $\Gamma(-\tfrac12) = \Gamma(\tfrac12)/(-\tfrac12) = -2\sqrt\pi$, nên
 $$ [z^n] \sqrt{1 - z} \sim -\frac{1}{2\sqrt\pi \, n^{3/2}} . $$ {#eq:acf-sqrt}
-@fig:acf-scale cho thấy thang này. Trên thang logarit theo cả $n$ và hệ số, mỗi $\alpha$ cho một đường thẳng có hệ số góc $\alpha - 1$. Một điểm kỳ dị tại $\rho$ thay cho 1 nhân các hệ số với $\rho^{-n}$, vì $[z^n] f(z/\rho) = \rho^{-n} [z^n] f(z)$.
+@fig:acf-scale cho thấy thang này. Trên thang lôgarit theo cả $n$ và hệ số, mỗi $\alpha$ cho một đường thẳng có hệ số góc $\alpha - 1$. Một điểm kỳ dị tại $\rho$ thay cho 1 nhân các hệ số với $\rho^{-n}$, vì $[z^n] f(z/\rho) = \rho^{-n} [z^n] f(z)$.
 
 ::: figure fig:acf-scale {fig=d2-acf-scale width=0.9}
-Giá trị tuyệt đối của các hệ số của $(1 - z)^{-\alpha}$ với $\alpha = -\tfrac12, \tfrac12, 1, 2, 3$, với $n$ từ 1 tới 1000, trên các thang logarit. Mỗi dãy gần với một đường thẳng có hệ số góc $\alpha - 1$, và các đường nét đứt là $n^{\alpha - 1}/\lvert \Gamma(\alpha) \rvert$. Các hệ số với $\alpha = -\tfrac12$ âm, và chúng giảm như $n^{-3/2}$.
+Giá trị tuyệt đối của các hệ số của $(1 - z)^{-\alpha}$ với $\alpha = -\tfrac12, \tfrac12, 1, 2, 3$, với $n$ từ 1 tới 1000, trên các thang lôgarit. Mỗi dãy gần với một đường thẳng có hệ số góc $\alpha - 1$, và các đường nét đứt là $n^{\alpha - 1}/\lvert \Gamma(\alpha) \rvert$. Các hệ số với $\alpha = -\tfrac12$ âm, và chúng giảm như $n^{-3/2}$.
 :::
 
 ::: proposition prop:acf-catalan (Các số Catalan)
@@ -75,7 +75,7 @@ và @thm:acf-transfer cho $M_n \sim \dfrac{3\sqrt3}{2\sqrt\pi} \, 3^n n^{-3/2}$.
 Các bước tương tự cho các số Schröder của @eq:smb-schroeder, với $\rho = 3 - 2\sqrt2$ và tốc độ tăng $3 + 2\sqrt2 \approx 5.83$, trong @exr:acf-schroeder. @fig:acf-catalan so sánh ba dãy với các dạng tiệm cận của chúng.
 
 ::: figure fig:acf-catalan {fig=d2-acf-catalan width=0.9}
-Tỉ số của mỗi số đếm với dạng tiệm cận $C \rho^{-n} n^{-3/2}$ của nó, cho các số Catalan, Motzkin và Schröder với $n$ tới 200, trên thang logarit theo $n$. Ba tỉ số, được tô màu, tiến tới 1 từ phía dưới, với sai số cỡ $1/n$. Các đường cong của số Catalan và số Schröder gần như trùng nhau.
+Tỉ số của mỗi số đếm với dạng tiệm cận $C \rho^{-n} n^{-3/2}$ của nó, cho các số Catalan, Motzkin và Schröder với $n$ tới 200, trên thang lôgarit theo $n$. Ba tỉ số, được tô màu, tiến tới 1 từ phía dưới, với sai số cỡ $1/n$. Các đường cong của số Catalan và số Schröder gần như trùng nhau.
 :::
 
 Với các [[unlabelled-rooted-tree|cây có gốc không gán nhãn]] của Chương 7 không có dạng đóng. Chuỗi $H(z)$ của chúng thỏa mãn $H = z \exp\bigl(H(z) + \sum_{k \ge 2} H(z^k)/k\bigr)$ theo @eq:smb-rooted-trees, và các số hạng với $k \ge 2$ giải tích trên một đĩa lớn hơn. Điểm kỳ dị đến từ nghiệm của một phương trình $H = z e^{H} \cdot E(z)$, nghiệm này có một điểm kỳ dị căn bậc hai tại điểm $\rho$ nơi định lý hàm ẩn không còn đúng. G. Pólya chứng minh năm 1937 rằng $h_n \sim C \rho^{-n} n^{-3/2}$ [@polya1937], và R. Otter tìm ra các hằng số năm 1948 [@otter1948]:

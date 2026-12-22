@@ -155,7 +155,7 @@ Với $k = 2$, cận này cần 21 đấu thủ, trong khi 7 đấu thủ là đ
 Với một số nguyên tố $p$ thỏa $p \equiv 3 \pmod 4$, số $-1$ không phải là số chính phương modulo $p$ (@exr:srg-minus-one). Vậy với $i \ne j$, đúng một trong hai số $j - i$ và $i - j$ là một số chính phương khác không. Giải đấu thặng dư bậc hai $Q_p$ trên các thặng dư modulo $p$ cho $i$ thắng $j$ khi $j - i$ là một số chính phương khác không. Giải đấu của @fig:fmm-opening là $Q_7$. Phép kiểm tra của @alg:fmm-property-sk cho thấy $Q_{11}$ không có $S_3$ còn $Q_{19}$ thì có.
 
 ::: remark rem:fmm-paley
-Graham và Spencer đã chứng minh rằng $Q_p$ có tính chất $S_k$ với mọi số nguyên tố $p \equiv 3 \pmod 4$ thỏa $p > k^2 4^{k-1}$ [@grahamspencer1971]. Chứng minh của họ dùng chặn Weil cho tổng đặc trưng, điều mà cuốn sách này không chứng minh. Cận tường minh $k^2 4^{k-1}$ này gấp $2^{k-3}$ lần cận $2k^2 2^k$ của @thm:fmm-erdos-tournament. Hai cận bằng nhau tại $k = 3$, và cận ngẫu nhiên nhỏ hơn với mọi $k \ge 4$.
+Graham và Spencer đã chứng minh rằng $Q_p$ có tính chất $S_k$ với mọi số nguyên tố $p \equiv 3 \pmod 4$ thỏa $p > k^2 4^{k-1}$ [@grahamspencer1971]. Chứng minh của họ dùng cận Weil cho tổng đặc trưng, điều mà cuốn sách này không chứng minh. Cận tường minh $k^2 4^{k-1}$ này gấp $2^{k-3}$ lần cận $2k^2 2^k$ của @thm:fmm-erdos-tournament. Hai cận bằng nhau tại $k = 3$, và cận ngẫu nhiên nhỏ hơn với mọi $k \ge 4$.
 :::
 
 ::: check chk:fmm-opening

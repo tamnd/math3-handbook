@@ -21,8 +21,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tur-more-proofs
-1. Chặn là $\frac{1}{n+1} + \frac{n}{2}$, trong khi $\alpha(K_{1,n}) = n$. Chặn này kém khi các bậc chênh lệch nhau nhiều.
-2. Với $n = rq$, mọi bậc đều bằng $n - q$, nên chặn là $\frac{n}{n - q + 1}$. Các phần là những tập độc lập lớn nhất, nên $\alpha = q$, và chặn nhiều nhất là $q$.
+1. Cận là $\frac{1}{n+1} + \frac{n}{2}$, trong khi $\alpha(K_{1,n}) = n$. Cận này kém khi các bậc chênh lệch nhau nhiều.
+2. Với $n = rq$, mọi bậc đều bằng $n - q$, nên cận là $\frac{n}{n - q + 1}$. Các phần là những tập độc lập lớn nhất, nên $\alpha = q$, và cận nhiều nhất là $q$.
 3. Đặt $\frac{1}{2}$ lên hai đầu mút của một cạnh. Vì $\omega(C_5) = 2$, @thm:tur-motzkin-straus nói rằng $\frac{1}{4}$ là giá trị lớn nhất.
 :::
 
@@ -55,7 +55,7 @@ Vì $n \ge r$ và các kích thước phần chênh nhau nhiều nhất 1, mọi
 :::
 
 ::: solution exr:tur-path-caro-wei
-Hai đầu mút có bậc 1 và $n - 2$ đỉnh còn lại có bậc 2, nên chặn là $1 + \frac{n-2}{3} = \frac{n+1}{3}$. Nhưng $\alpha(P_n) = \lceil n/2 \rceil$. Với $n = 8$, chặn là 3 và $\alpha = 4$.
+Hai đầu mút có bậc 1 và $n - 2$ đỉnh còn lại có bậc 2, nên cận là $1 + \frac{n-2}{3} = \frac{n+1}{3}$. Nhưng $\alpha(P_n) = \lceil n/2 \rceil$. Với $n = 8$, cận là 3 và $\alpha = 4$.
 :::
 
 ::: solution exr:tur-triangle-count
@@ -71,7 +71,7 @@ Cho $H$ là một đồ thị liên thông không có $P_4$. Nếu $H$ có một
 :::
 
 ::: solution exr:tur-caro-wei-equality
-Với một hợp các clique $K_{k_1}, \dots, K_{k_j}$, cả hai vế đều bằng $j$. Với chiều ngược lại, cho $v$ có bậc nhỏ nhất $d$, và cho $G' = G - N[v]$, trong đó $N[v] = N(v) \cup \{v\}$. Mỗi đỉnh của $N[v]$ có bậc ít nhất $d$, nên nó góp nhiều nhất $\frac{1}{d+1}$ vào chặn, và $d + 1$ đỉnh này góp nhiều nhất 1. Các bậc trong $G'$ không vượt quá các bậc trong $G$. Vậy theo quy nạp
+Với một hợp các clique $K_{k_1}, \dots, K_{k_j}$, cả hai vế đều bằng $j$. Với chiều ngược lại, cho $v$ có bậc nhỏ nhất $d$, và cho $G' = G - N[v]$, trong đó $N[v] = N(v) \cup \{v\}$. Mỗi đỉnh của $N[v]$ có bậc ít nhất $d$, nên nó góp nhiều nhất $\frac{1}{d+1}$ vào cận, và $d + 1$ đỉnh này góp nhiều nhất 1. Các bậc trong $G'$ không vượt quá các bậc trong $G$. Vậy theo quy nạp
 $$ \alpha(G) \ge 1 + \alpha(G') \ge 1 + \sum_{x \in G'} \frac{1}{\deg_{G'} x + 1} \ge \sum_{x \in G} \frac{1}{\deg_G x + 1} . $$
 Nếu đẳng thức xảy ra, thì mọi đỉnh của $N[v]$ có bậc $d$, và không cạnh nào nối $N(v)$ với $G'$. Vậy $N[v]$ là một thành phần trong đó mọi bậc đều bằng $|N[v]| - 1$, tức là một clique. Đẳng thức cũng xảy ra với $G'$, và quy nạp hoàn tất chứng minh.
 :::
@@ -98,7 +98,7 @@ Tổng $\sum_v \binom{\deg v}{2}$ đếm các cặp $\{a, b\}$ có một láng g
 :::
 
 ::: solution exr:tur-erdos-stone-paper
-Bài báo tìm được các phần có kích thước tăng như một hàm logarit lặp của $n$. Phép quy nạp theo $r$ của nó lấy một đồ thị $r$-phần đầy đủ lớn và tìm nhiều đỉnh được nối với những mảnh lớn của mọi phần của nó. Các công trình sau này nâng kích thước lên bậc $\log n$.
+Bài báo tìm được các phần có kích thước tăng như một hàm lôgarit lặp của $n$. Phép quy nạp theo $r$ của nó lấy một đồ thị $r$-phần đầy đủ lớn và tìm nhiều đỉnh được nối với những mảnh lớn của mọi phần của nó. Các công trình sau này nâng kích thước lên bậc $\log n$.
 :::
 
 ::: solution exr:tur-andrasfai-paper

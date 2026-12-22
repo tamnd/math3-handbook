@@ -14,7 +14,7 @@ Phương pháp kỳ vọng có điều kiện trên đồ thị Petersen. (a) C�
 
 Câu trả lời là có, và công cụ chính là giá trị trung bình. Đặt các đỉnh lần lượt từng đỉnh một. Trung bình của kích thước lát cắt, khi biết các phía đã chọn, là trung bình cộng của hai giá trị trung bình sau bước tiếp theo, nên một trong hai lựa chọn không làm nó giảm. Ở cuối, trung bình chính là kích thước của lát cắt.
 
-Chương này biến các chứng minh bằng phương pháp mômen bậc nhất thành thuật toán. Phương pháp kỳ vọng có điều kiện tìm được các lát cắt lớn, các phép gán thỏa phần lớn các mệnh đề, và các phép tô màu $K_n$ có ít clique đơn sắc. Trong một trò chơi, nó cho Breaker một chiến lược. Khi trung bình có điều kiện khó tính, một cận trên có cùng tính chất lấy trung bình sẽ làm thay việc đó. Nếu một chứng minh chỉ dùng tính độc lập $k$-bộ, việc tìm kiếm trên một không gian mẫu nhỏ sẽ thay cho lựa chọn ngẫu nhiên. Chương kết thúc với một cận dưới cho kích thước của các không gian như vậy.
+Chương này biến các chứng minh bằng phương pháp mômen bậc nhất thành thuật toán. Phương pháp kỳ vọng có điều kiện tìm được các lát cắt lớn, các phép gán thỏa phần lớn các mệnh đề tuyển, và các phép tô màu $K_n$ có ít clique đơn sắc. Trong một trò chơi, nó cho Breaker một chiến lược. Khi trung bình có điều kiện khó tính, một cận trên có cùng tính chất lấy trung bình sẽ làm thay việc đó. Nếu một chứng minh chỉ dùng tính độc lập $k$-bộ, việc tìm kiếm trên một không gian mẫu nhỏ sẽ thay cho lựa chọn ngẫu nhiên. Chương kết thúc với một cận dưới cho kích thước của các không gian như vậy.
 
 ## Mục tiêu
 

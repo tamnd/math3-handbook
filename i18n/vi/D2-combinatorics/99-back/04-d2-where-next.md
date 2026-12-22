@@ -18,7 +18,7 @@ Chương 9 đã tính hàm Möbius của dàn Boole, dàn các ước, dàn các
 
 ## D5 Lý thuyết mã
 
-Các không gian con của $\mathbb{F}_q^n$ mà Chương 4 đã đếm chính là các mã tuyến tính. Số đếm các đa thức bất khả quy trong @sec:mob-hall cho các trường hữu hạn mà các mã dùng. D5 xây dựng các mã Hamming, Reed-Solomon và Reed-Muller, chứng minh các chặn cho kích thước của chúng, và chứng minh đẳng thức MacWilliams cho các đa thức đếm trọng số của chúng. Nó cũng cần A5 Lý thuyết Galois.
+Các không gian con của $\mathbb{F}_q^n$ mà Chương 4 đã đếm chính là các mã tuyến tính. Số đếm các đa thức bất khả quy trong @sec:mob-hall cho các trường hữu hạn mà các mã dùng. D5 xây dựng các mã Hamming, Reed-Solomon và Reed-Muller, chứng minh các cận cho kích thước của chúng, và chứng minh đẳng thức MacWilliams cho các đa thức đếm trọng số của chúng. Nó cũng cần A5 Lý thuyết Galois.
 
 ## D3 Lý thuyết đồ thị
 

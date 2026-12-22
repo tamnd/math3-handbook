@@ -74,10 +74,10 @@ Cho $r, s \ne 0$, và cho $Q$ là một đa thức bậc $d$.
 :::
 
 ::: proof
-Cho $q$ có số hạng cao nhất $c n^d$. Theo @eq:rec-delta, $\Delta_r (q(n) s^n) = Q'(n) s^n$ với $Q'(n) = s q(n+1) - r q(n)$. Số hạng cao nhất của $q(n+1)$ cũng là $c n^d$, theo định lý nhị thức.
+Cho $q$ có hạng tử cao nhất $c n^d$. Theo @eq:rec-delta, $\Delta_r (q(n) s^n) = Q'(n) s^n$ với $Q'(n) = s q(n+1) - r q(n)$. Hạng tử cao nhất của $q(n+1)$ cũng là $c n^d$, theo định lý nhị thức.
 
-1. Nếu $s \ne r$, số hạng cao nhất của $Q'$ là $(s - r) c n^d \ne 0$, nên $\deg Q' = d$. Với khẳng định thứ hai, ta dùng quy nạp mạnh theo $d$. Cho $Q$ có số hạng cao nhất $e n^d$, và đặt $q_0(n) = \frac{e}{s - r} n^d$. Khi đó $\Delta_r (q_0(n) s^n) = Q_0(n) s^n$, trong đó $Q_0$ có cùng số hạng cao nhất với $Q$. Vậy $Q - Q_0$ có bậc nhỏ hơn $d$, hoặc bằng không. Theo giả thiết quy nạp, $(Q - Q_0)(n) s^n$ là ảnh qua $\Delta_r$ của một $q_1(n) s^n$ nào đó với $\deg q_1 < d$, và $q = q_0 + q_1$ thỏa mãn, vì $\Delta_r$ bảo toàn tổng.
-2. Nếu $s = r$, thì $Q'(n) = r \bigl( q(n+1) - q(n) \bigr)$, và các số hạng $c n^d$ triệt tiêu nhau. Vậy $\deg Q' < d$. Với khẳng định thứ hai, $(n+1)^{d+1} - n^{d+1}$ có số hạng cao nhất $(d + 1) n^d$. Vậy $q_0(n) = \frac{e}{(d+1) r} n^{d+1}$ cho một $Q_0$ có số hạng cao nhất $e n^d$, và phép quy nạp tiến hành như ở phần 1.
+1. Nếu $s \ne r$, hạng tử cao nhất của $Q'$ là $(s - r) c n^d \ne 0$, nên $\deg Q' = d$. Với khẳng định thứ hai, ta dùng quy nạp mạnh theo $d$. Cho $Q$ có hạng tử cao nhất $e n^d$, và đặt $q_0(n) = \frac{e}{s - r} n^d$. Khi đó $\Delta_r (q_0(n) s^n) = Q_0(n) s^n$, trong đó $Q_0$ có cùng hạng tử cao nhất với $Q$. Vậy $Q - Q_0$ có bậc nhỏ hơn $d$, hoặc bằng không. Theo giả thiết quy nạp, $(Q - Q_0)(n) s^n$ là ảnh qua $\Delta_r$ của một $q_1(n) s^n$ nào đó với $\deg q_1 < d$, và $q = q_0 + q_1$ thỏa mãn, vì $\Delta_r$ bảo toàn tổng.
+2. Nếu $s = r$, thì $Q'(n) = r \bigl( q(n+1) - q(n) \bigr)$, và các hạng tử $c n^d$ triệt tiêu nhau. Vậy $\deg Q' < d$. Với khẳng định thứ hai, $(n+1)^{d+1} - n^{d+1}$ có hạng tử cao nhất $(d + 1) n^d$. Vậy $q_0(n) = \frac{e}{(d+1) r} n^{d+1}$ cho một $Q_0$ có hạng tử cao nhất $e n^d$, và phép quy nạp tiến hành như ở phần 1.
 :::
 
 ::: lean lem:rec-step

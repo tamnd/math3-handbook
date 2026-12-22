@@ -11,7 +11,7 @@ Chạy @alg:drnd-max-cut trên chu trình $C_5$, với các đỉnh theo thứ t
 :::
 
 ::: exercise exr:drnd-sat-hand {level=1}
-Chạy @alg:drnd-max-sat trên bốn mệnh đề $x_1 \lor x_2$, $\neg x_1 \lor x_2$, $x_1 \lor \neg x_2$ và $\neg x_1 \lor \neg x_2$. Chứng minh rằng không có phép gán nào thỏa cả bốn, nên cận $(1 - 2^{-k}) m$ không thể cải thiện được với $k = 2$.
+Chạy @alg:drnd-max-sat trên bốn mệnh đề tuyển $x_1 \lor x_2$, $\neg x_1 \lor x_2$, $x_1 \lor \neg x_2$ và $\neg x_1 \lor \neg x_2$. Chứng minh rằng không có phép gán nào thỏa cả bốn, nên cận $(1 - 2^{-k}) m$ không thể cải thiện được với $k = 2$.
 :::
 
 ::: exercise exr:drnd-tic-tac-toe {level=1}
@@ -63,7 +63,7 @@ Trong một trò chơi lệch, Maker chiếm một điểm rồi Breaker chiếm
 :::
 
 ::: exercise exr:drnd-kwise-sat {level=3}
-Cho $\varphi$ là một công thức 3-SAT với $n$ biến và $m$ mệnh đề. Chứng minh rằng nếu các giá trị của các biến là các bit đều độc lập 3-bộ thì số trung bình các mệnh đề được thỏa là $7m/8$. Dùng @exr:drnd-three-wise, tìm một phép gán thỏa ít nhất $7m/8$ mệnh đề bằng một phép tìm kiếm trên $O(n)$ điểm.
+Cho $\varphi$ là một công thức 3-SAT với $n$ biến và $m$ mệnh đề tuyển. Chứng minh rằng nếu các giá trị của các biến là các bit đều độc lập 3-bộ thì số trung bình các mệnh đề tuyển được thỏa là $7m/8$. Dùng @exr:drnd-three-wise, tìm một phép gán thỏa ít nhất $7m/8$ mệnh đề tuyển bằng một phép tìm kiếm trên $O(n)$ điểm.
 :::
 
 ::: exercise exr:drnd-full-independence {level=3}

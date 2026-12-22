@@ -82,10 +82,10 @@ Với $n = 4$ có hai cây, đường đi và hình sao, và $h_4 - \frac12 (h_1
 
 ## Cây trong hóa học
 
-Một [ankan]{.idx} $\mathrm{C}_n \mathrm{H}_{2n+2}$ là một phân tử gồm $n$ nguyên tử cacbon và $2n + 2$ nguyên tử hiđro, trong đó các nguyên tử cacbon tạo thành một cây và mỗi nguyên tử cacbon có bốn liên kết. Các nguyên tử hiđro lấp đầy các liên kết mà cây để trống, nên một ankan là một cây có $n$ đỉnh bậc nhiều nhất 4. Các phân tử cùng công thức nhưng khác cây là các đồng phân. @fig:smb-alkanes cho thấy ba đồng phân của $\mathrm{C}_5 \mathrm{H}_{12}$.
+Một [ankan]{.idx} $\mathrm{C}_n \mathrm{H}_{2n+2}$ là một phân tử gồm $n$ nguyên tử cacbon và $2n + 2$ nguyên tử hiđrô, trong đó các nguyên tử cacbon tạo thành một cây và mỗi nguyên tử cacbon có bốn liên kết. Các nguyên tử hiđrô lấp đầy các liên kết mà cây để trống, nên một ankan là một cây có $n$ đỉnh bậc nhiều nhất 4. Các phân tử cùng công thức nhưng khác cây là các đồng phân. @fig:smb-alkanes cho thấy ba đồng phân của $\mathrm{C}_5 \mathrm{H}_{12}$.
 
 ::: figure fig:smb-alkanes {fig=d2-smb-alkanes width=0.9}
-Ba ankan $\mathrm{C}_5 \mathrm{H}_{12}$ dưới dạng các cây có năm nguyên tử cacbon: đường đi của pentan, cây của isopentan với một nhánh, và hình sao của neopentan. Các nguyên tử cacbon được tô màu, và các chấm xám nhỏ là các nguyên tử hiđro trên các liên kết tự do.
+Ba ankan $\mathrm{C}_5 \mathrm{H}_{12}$ dưới dạng các cây có năm nguyên tử cacbon: đường đi của pentan, cây của isopentan với một nhánh, và hình sao của neopentan. Các nguyên tử cacbon được tô màu, và các chấm xám nhỏ là các nguyên tử hiđrô trên các liên kết tự do.
 :::
 
 Cayley đã dùng các cây của ông để đếm các đồng phân như vậy. Phép đếm cần các cây con của một đỉnh dưới dạng một đa tập gồm nhiều nhất ba cây, và các đa tập có kích thước cố định cần nhiều hơn phép dựng của @thm:smb-multiset. Chương 10 nhận được chúng từ chỉ số chu trình của nhóm đối xứng, và đếm các ankan ở đó.

@@ -108,7 +108,7 @@ Thay các quả cân $2^i$ bằng các phần tử của một slice `w`, và gi
 :::
 
 ::: solution exr:atk-lean
-Một định nghĩa bằng phép đệ quy chia đôi cần một chứng minh rằng $n / 2 < n$ với $n \ge 2$, điều mà `omega` cung cấp trong một mệnh đề `decreasing_by`. Phép quy nạp theo `m` khi đó tách theo tính chẵn lẻ của `l`, như trong chứng minh của @prop:atk-josephus, và viết lại `2 ^ (m + 1) + l` thành hai lần `2 ^ m + l / 2`, hoặc giá trị đó cộng 1. Các giá trị của $R(n)$ với $n \le 10$ là một phép tính hữu hạn, nên `decide` kiểm tra chúng. Số đếm của bài toán cái cân được phát biểu là `f n = (2 * n - 1)‼`.
+Một định nghĩa bằng phép đệ quy chia đôi cần một chứng minh rằng $n / 2 < n$ với $n \ge 2$, điều mà `omega` cung cấp trong một phần `decreasing_by`. Phép quy nạp theo `m` khi đó tách theo tính chẵn lẻ của `l`, như trong chứng minh của @prop:atk-josephus, và viết lại `2 ^ (m + 1) + l` thành hai lần `2 ^ m + l / 2`, hoặc giá trị đó cộng 1. Các giá trị của $R(n)$ với $n \le 10$ là một phép tính hữu hạn, nên `decide` kiểm tra chúng. Số đếm của bài toán cái cân được phát biểu là `f n = (2 * n - 1)‼`.
 :::
 
 ::: solution exr:atk-euler-regions

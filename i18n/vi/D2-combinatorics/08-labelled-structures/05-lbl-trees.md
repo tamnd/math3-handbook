@@ -48,7 +48,7 @@ Một ánh xạ của $[n]$ là một hàm $f \colon [n] \to [n]$. **Đồ thị
 Có $n^n$ ánh xạ của $[n]$, theo phép đếm các hàm của D1. @fig:lbl-mapping vẽ đồ thị hàm của một ánh xạ của $[12]$. Mỗi đỉnh có đúng một cung đi ra. Đi theo các cung từ một điểm $i$: các điểm $i, f(i), f^2(i), \dots$ nằm trong một tập hữu hạn, nên có hai điểm bằng nhau, và từ đó trở đi đường đi chạy quanh một chu trình.
 
 ::: figure fig:lbl-mapping {fig=d2-lbl-mapping width=0.9}
-Đồ thị hàm của một ánh xạ của $[12]$. Nó có hai thành phần. Các điểm tuần hoàn 3, 7 và 11 tạo thành một chu trình, và điểm tuần hoàn 5 là một điểm cố định. Mỗi điểm tuần hoàn là gốc của một cây gồm các điểm đến nó đầu tiên, và mỗi cây có màu riêng. Các cung hướng về các chu trình.
+Đồ thị hàm của một ánh xạ của $[12]$. Nó có hai thành phần. Các điểm tuần hoàn 3, 7 và 11 tạo thành một chu trình, và điểm tuần hoàn 5 là một điểm bất động. Mỗi điểm tuần hoàn là gốc của một cây gồm các điểm đến nó đầu tiên, và mỗi cây có màu riêng. Các cung hướng về các chu trình.
 :::
 
 ::: theorem thm:lbl-mappings (Ánh xạ)

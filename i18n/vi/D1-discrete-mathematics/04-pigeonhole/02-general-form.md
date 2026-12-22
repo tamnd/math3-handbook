@@ -28,7 +28,7 @@ Như trong chứng minh của @thm:pigeonhole, các thớ $A_b$ thỏa mãn $m =
 ::: lean thm:pigeonhole-general
 :::
 
-Phát biểu vừa chứng minh là **nguyên lý chuồng bồ câu tổng quát**. Với $m = n + 1$, nó cho $\lceil (n+1)/n \rceil = 2$, tức là @thm:pigeonhole. Chặn này là tốt nhất: viết $m = qn + r$ với $0 \le r < n$, rồi xếp $q + 1$ vật vào $r$ hộp và $q$ vật vào mỗi hộp trong $n - r$ hộp còn lại. Khi đó không hộp nào chứa nhiều hơn $\lceil m/n \rceil$ vật, vì $\lceil m/n \rceil$ bằng $q + 1$ khi $r > 0$ và bằng $q$ khi $r = 0$.
+Phát biểu vừa chứng minh là **nguyên lý chuồng bồ câu tổng quát**. Với $m = n + 1$, nó cho $\lceil (n+1)/n \rceil = 2$, tức là @thm:pigeonhole. Cận này là tốt nhất: viết $m = qn + r$ với $0 \le r < n$, rồi xếp $q + 1$ vật vào $r$ hộp và $q$ vật vào mỗi hộp trong $n - r$ hộp còn lại. Khi đó không hộp nào chứa nhiều hơn $\lceil m/n \rceil$ vật, vì $\lceil m/n \rceil$ bằng $q + 1$ khi $r > 0$ và bằng $q$ khi $r = 0$.
 
 Chứng minh chỉ dùng một ý: giá trị trung bình. Các $n$ số $\lvert A_b \rvert$ có trung bình là $m/n$, và có một số không nhỏ hơn trung bình. Điều này cũng đúng với các số thực.
 
@@ -46,7 +46,7 @@ Nếu $x_i < \mu$ với mọi $i$, thì $x_1 + \dots + x_n < n\mu = x_1 + \dots 
 Nguyên lý tổng quát chính là @prop:pig-average cho các số nguyên: có một thớ có ít nhất $m/n$ phần tử, và vì số phần tử của nó là số nguyên, nó có ít nhất $\lceil m/n \rceil$ phần tử.
 
 ::: example ex:pig-months (Sinh nhật theo tháng)
-Trong 100 người, có một tháng chứa sinh nhật của ít nhất $\lceil 100/12 \rceil = 9$ người. Vì $100 = 8 \cdot 12 + 4$, chặn này là tốt nhất: xếp 9 sinh nhật vào mỗi tháng trong 4 tháng và 8 sinh nhật vào mỗi tháng trong 8 tháng còn lại.
+Trong 100 người, có một tháng chứa sinh nhật của ít nhất $\lceil 100/12 \rceil = 9$ người. Vì $100 = 8 \cdot 12 + 4$, cận này là tốt nhất: xếp 9 sinh nhật vào mỗi tháng trong 4 tháng và 8 sinh nhật vào mỗi tháng trong 8 tháng còn lại.
 :::
 
 ::: example ex:pig-circle (Các số trên một vòng tròn)

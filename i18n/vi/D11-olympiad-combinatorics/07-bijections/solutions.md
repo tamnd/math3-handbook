@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:bij-same-size
 1. Có $\binom{4}{2} = 6$ hợp thành. Các hợp thành $3 + 1 + 1$, $1 + 3 + 1$, $1 + 1 + 3$, $2 + 2 + 1$, $2 + 1 + 2$ và $1 + 2 + 2$ cho các tập khe $\{3, 4\}$, $\{1, 4\}$, $\{1, 2\}$, $\{2, 4\}$, $\{2, 3\}$ và $\{1, 3\}$.
 2. Với các đèn 1 và 2, các dãy được đếm bởi $N$ đổi trạng thái đèn 1 một số lẻ lần và đèn 2 một số chẵn lần: $1, 1, 1$ và $1, 2, 2$ và $2, 1, 2$ và $2, 2, 1$. Dãy duy nhất được đếm bởi $M$ là $1, 1, 1$. Vậy $N = 4 = 2^{3-1} M$.
-3. Trong dãy $1, 1, 1, 2$, đèn 2 được đổi trạng thái một lần, ở bước 4. Một tạo ảnh đổi trạng thái đèn 4 thay cho nó tại các bước của một tập con chẵn của $\{4\}$. Tập con chẵn duy nhất là tập rỗng, nên bước 4 đổi trạng thái đèn 2.
+3. Trong dãy $1, 1, 1, 2$, đèn 2 được đổi trạng thái một lần, ở bước 4. Một nghịch ảnh đổi trạng thái đèn 4 thay cho nó tại các bước của một tập con chẵn của $\{4\}$. Tập con chẵn duy nhất là tập rỗng, nên bước 4 đổi trạng thái đèn 2.
 :::
 
 ::: answer chk:bij-catalan
@@ -22,8 +22,8 @@ reviewed_by: ""
 
 ::: answer chk:bij-involutions
 1. Vế trái là $1 - 5 + 10 = 6$, và vế phải là $\binom{4}{2} = 6$. Các tập không có bạn ghép là sáu tập con 2 phần tử của $\{2, 3, 4, 5\}$.
-2. Điểm cố định nhỏ nhất của hoán vị đồng nhất là 1, nên bạn ghép là (hoán vị đồng nhất, $\{1, 2, 3\}$). Các cặp cố định là (một hoán vị không điểm cố định, $\varnothing$), và có hai cặp như vậy: hai chu trình độ dài 3.
-3. Loại thứ nhất, với $n = 4$ nằm trong một chu trình độ dài 2: $(1 \, 4)(2 \, 3)$, $(2 \, 4)(1 \, 3)$ và $(3 \, 4)(1 \, 2)$. Loại thứ hai, với 4 nằm trong một chu trình dài hơn: sáu chu trình độ dài 4. Vậy $9 = 3 \cdot (2 + 1)$, với $D_3 = 2$ hoán vị không điểm cố định loại thứ hai và $D_2 = 1$ loại thứ nhất cho mỗi giá trị $\sigma(4)$.
+2. Điểm bất động nhỏ nhất của hoán vị đồng nhất là 1, nên bạn ghép là (hoán vị đồng nhất, $\{1, 2, 3\}$). Các cặp cố định là (một hoán vị không điểm bất động, $\varnothing$), và có hai cặp như vậy: hai chu trình độ dài 3.
+3. Loại thứ nhất, với $n = 4$ nằm trong một chu trình độ dài 2: $(1 \, 4)(2 \, 3)$, $(2 \, 4)(1 \, 3)$ và $(3 \, 4)(1 \, 2)$. Loại thứ hai, với 4 nằm trong một chu trình dài hơn: sáu chu trình độ dài 4. Vậy $9 = 3 \cdot (2 + 1)$, với $D_3 = 2$ hoán vị không điểm bất động loại thứ hai và $D_2 = 1$ loại thứ nhất cho mỗi giá trị $\sigma(4)$.
 :::
 
 ::: answer chk:bij-partitions
@@ -91,7 +91,7 @@ Mỗi cặp cho một chữ $U$, cho người đến trước, và một chữ $
 :::
 
 ::: solution exr:bij-surjection-zero
-(a) Với một $S$ cố định có $k$ phần tử, có $(n - k)^m$ ánh xạ $h$, và có $\binom{n}{k}$ tập $S$ như vậy. (b) Ánh xạ $\varphi$ không thay đổi $h$, nên phần tử nhỏ nhất $x$ không phải là giá trị của $h$ vẫn giữ nguyên, và $\varphi$ áp dụng hai lần cho lại cặp ban đầu. Cặp mới nằm trong $X$: nếu $x$ được thêm vào $S$, ánh xạ $h$ vẫn tránh $S \cup \{x\}$, vì $x$ không phải là giá trị của $h$. Kích thước của $S$ thay đổi một, nên dấu đổi. Ánh xạ không được định nghĩa, và ta cho nó giữ cố định cặp, khi mọi phần tử của $[n]$ đều là giá trị của $h$. Khi đó $S = \varnothing$, và $h$ ánh xạ $[m]$ lên $[n]$. Vậy các điểm cố định là các cặp $(\varnothing, h)$ với $h$ là toàn ánh lên $[n]$, đều mang dấu $+1$. (c) Theo @lem:bij-involution, tổng bằng số toàn ánh từ $[m]$ lên $[n]$. Với $m < n$ không có toàn ánh nào. Với $m = n$ chúng là $n!$ song ánh.
+(a) Với một $S$ cố định có $k$ phần tử, có $(n - k)^m$ ánh xạ $h$, và có $\binom{n}{k}$ tập $S$ như vậy. (b) Ánh xạ $\varphi$ không thay đổi $h$, nên phần tử nhỏ nhất $x$ không phải là giá trị của $h$ vẫn giữ nguyên, và $\varphi$ áp dụng hai lần cho lại cặp ban đầu. Cặp mới nằm trong $X$: nếu $x$ được thêm vào $S$, ánh xạ $h$ vẫn tránh $S \cup \{x\}$, vì $x$ không phải là giá trị của $h$. Kích thước của $S$ thay đổi một, nên dấu đổi. Ánh xạ không được định nghĩa, và ta cho nó giữ cố định cặp, khi mọi phần tử của $[n]$ đều là giá trị của $h$. Khi đó $S = \varnothing$, và $h$ ánh xạ $[m]$ lên $[n]$. Vậy các điểm bất động là các cặp $(\varnothing, h)$ với $h$ là toàn ánh lên $[n]$, đều mang dấu $+1$. (c) Theo @lem:bij-involution, tổng bằng số toàn ánh từ $[m]$ lên $[n]$. Với $m < n$ không có toàn ánh nào. Với $m = n$ chúng là $n!$ song ánh.
 :::
 
 ::: solution exr:bij-subset-sums-p
@@ -117,7 +117,7 @@ Khi không có điểm đỏ nào, $c_h = n - h$ và $r_k = n - k$, và cả hai
 :::
 
 ::: solution exr:bij-even-derangements
-(a) Ở loại thứ nhất, $\sigma$ là $\tau$ cùng với chu trình $(j \, n)$, trong đó $\tau$ là một hoán vị không điểm cố định của $n - 2$ phần tử còn lại. Một chu trình độ dài 2 là lẻ, nên $\sigma$ và $\tau$ trái dấu. Ở loại thứ hai, $\sigma$ đến từ $\tau$ bằng cách chèn $n$ vào một chu trình, làm nó dài thêm một. Một chu trình độ dài $\ell$ có dấu $(-1)^{\ell - 1}$, nên một lần nữa $\sigma$ và $\tau$ trái dấu. Mỗi giá trị $j$ của $\sigma(n)$ cho hai song ánh, nên $d_n = -(n - 1)(d_{n-1} + d_{n-2})$. (b) Ta có $d_1 = 0$, và $d_2 = -(0 + 1) = -1$, vì hoán vị không điểm cố định duy nhất của $[2]$ là lẻ. Nếu $d_{n-1} = (-1)^{n-2}(n - 2)$ và $d_{n-2} = (-1)^{n-3}(n - 3)$ với $n \ge 3$, thì
+(a) Ở loại thứ nhất, $\sigma$ là $\tau$ cùng với chu trình $(j \, n)$, trong đó $\tau$ là một hoán vị không điểm bất động của $n - 2$ phần tử còn lại. Một chu trình độ dài 2 là lẻ, nên $\sigma$ và $\tau$ trái dấu. Ở loại thứ hai, $\sigma$ đến từ $\tau$ bằng cách chèn $n$ vào một chu trình, làm nó dài thêm một. Một chu trình độ dài $\ell$ có dấu $(-1)^{\ell - 1}$, nên một lần nữa $\sigma$ và $\tau$ trái dấu. Mỗi giá trị $j$ của $\sigma(n)$ cho hai song ánh, nên $d_n = -(n - 1)(d_{n-1} + d_{n-2})$. (b) Ta có $d_1 = 0$, và $d_2 = -(0 + 1) = -1$, vì hoán vị không điểm bất động duy nhất của $[2]$ là lẻ. Nếu $d_{n-1} = (-1)^{n-2}(n - 2)$ và $d_{n-2} = (-1)^{n-3}(n - 3)$ với $n \ge 3$, thì
 $$ d_n = -(n - 1)(-1)^n \bigl( (n - 2) - (n - 3) \bigr) = (-1)^{n-1} (n - 1) . $$
 (c) Ba tích của hai chu trình độ dài 2 là chẵn, và sáu chu trình độ dài 4 là lẻ, nên $d_4 = 3 - 6 = -3 = (-1)^3 \cdot 3$.
 :::

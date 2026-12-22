@@ -14,7 +14,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách. Ở cột mốc,
 2. Có thể tạo bao nhiêu từ bằng cả chín chữ cái của COMMITTEE? Phương trình $x_1 + x_2 + x_3 = 15$ có bao nhiêu nghiệm nguyên với $x_1 \ge 2$, $x_2 \ge 3$ và $x_3 \ge 0$?
 3. Chứng minh bằng phép đếm rằng $\sum_{k=0}^{n} k^2 \binom{n}{k} = n(n + 1) \, 2^{n-2}$ với $n \ge 2$. Sau đó đếm các đường đi trên lưới từ $(0, 0)$ đến $(5, 3)$ bằng các bước đơn vị sang phải và lên trên, và đếm các đường trong số đó không đi qua $(2, 2)$.
 4. Chứng minh rằng mọi dãy gồm 17 số thực phân biệt có một dãy con tăng hay một dãy con giảm có độ dài 5. Hãy cho một dãy gồm 16 số phân biệt không có dãy con nào như vậy.
-5. Tính số $D_5$ các hoán vị không điểm cố định của $[5]$. Có bao nhiêu số nguyên trong $\{1, \dots, 105\}$ không chia hết cho số nào trong các số 3, 5 và 7?
+5. Tính số $D_5$ các hoán vị không điểm bất động của $[5]$. Có bao nhiêu số nguyên trong $\{1, \dots, 105\}$ không chia hết cho số nào trong các số 3, 5 và 7?
 
 ## Hệ thức truy hồi và hàm sinh
 

@@ -21,7 +21,7 @@ Nghịch đảo của nó là hạng: $\mathrm{rank}[i] = r$ khi $\mathrm{sa}[r]
 ::: lean def:str-suffix-array
 :::
 
-Các hậu tố là phân biệt, vì chúng có độ dài khác nhau, nên thứ tự là chặt và mảng là duy nhất. Với $s = \text{banana}$, các hậu tố đã sắp xếp là a, ana, anana, banana, na, nana, và $\mathrm{sa} = (5, 3, 1, 0, 4, 2)$. @fig:str-suffix-array liệt kê chúng cùng với mảng lcp của mục sau. Mảng chiếm $n$ từ bộ nhớ. Nó không lưu chữ cái nào, vì mỗi hậu tố được cho bởi vị trí bắt đầu của nó.
+Các hậu tố là phân biệt, vì chúng có độ dài khác nhau, nên thứ tự là ngặt và mảng là duy nhất. Với $s = \text{banana}$, các hậu tố đã sắp xếp là a, ana, anana, banana, na, nana, và $\mathrm{sa} = (5, 3, 1, 0, 4, 2)$. @fig:str-suffix-array liệt kê chúng cùng với mảng lcp của mục sau. Mảng chiếm $n$ từ bộ nhớ. Nó không lưu chữ cái nào, vì mỗi hậu tố được cho bởi vị trí bắt đầu của nó.
 
 ::: figure fig:str-suffix-array {fig=d12-str-suffix-array width=0.8}
 Các hậu tố của banana theo thứ tự đã sắp xếp, với $\mathrm{sa}[i]$ và $\mathrm{lcp}[i]$. Các chữ cái được tô bóng của mỗi hậu tố là tiền tố chung của nó với hậu tố ở trên nó. Tổng các giá trị lcp là 6, và banana có $21 - 6 = 15$ xâu con khác rỗng phân biệt.
