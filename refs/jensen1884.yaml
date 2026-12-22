@@ -1,0 +1,10 @@
+key: jensen1884
+type: article
+authors: [Johan Jensen]
+title: Om Rækkers Konvergens
+journal: Tidsskrift for Mathematik, 5. Serie
+volume: 2
+year: 1884
+pages: 63-72
+open: false
+note: In Danish. On the convergence of series. Shows that a series of terms c_n times e^(-z g_n), with g_n that grow to infinity, converges in a half-plane and converges absolutely in a smaller half-plane.

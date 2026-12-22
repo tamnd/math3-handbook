@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Schrödinger tự do"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/06-fpde-schrodinger.md
-source_hash: "e6651602"
+source_hash: "3329f589"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong cơ học lượng tử một hạt tại thời điểm $t$ được mô 
 $$ i u_t + \Delta u = 0 . $$ {#eq:fpde-schrodinger}
 Theo bảng của @sec:fpde-examples nhân tử là $h_t(\xi) = e^{-4\pi^2 i t |\xi|^2}$. Nó là thừa số của phương trình truyền nhiệt tại thời gian ảo $it$. Bây giờ $|h_t| = 1$, và $t$ có thể âm.
 
-::: theorem thm:fpde-schrodinger (Phương trình Schrödinger tự do)
+::: theorem thm:fpde-schrodinger (Phương trình Schrödinger tự do) {lean="none: Mathlib has no Schrödinger equation for tempered distributions"}
 Cho $f \in \mathcal{S}'(\mathbb{R}^n)$.
 
 1. Có đúng một họ $u(t) \in \mathcal{S}'(\mathbb{R}^n)$, $t \in \mathbb{R}$, bị chặn trên mỗi khoảng $[-T, T]$, với $u'(t) = i \Delta u(t)$ và $u(0) = f$. Nó là $u(t) = T_{h_t} f$.
@@ -33,7 +33,7 @@ Toán tử $T_{h_{-t}}$ đảo ngược $T_{h_t}$. Phương trình truyền nhi�
 Với phương trình truyền nhiệt tại một thời gian phức $z$ có $\operatorname{Re} z > 0$ cho
 $$ g_z(x) = \frac{1}{(4\pi z)^{n/2}} \, e^{-|x|^2/(4z)} , \qquad (4\pi z)^{-n/2} = |4\pi z|^{-n/2} e^{-i n \arg(z)/2} , \quad |\arg z| < \frac\pi2 . $$
 
-::: proposition prop:fpde-dispersion (Nhân và cận tán sắc)
+::: proposition prop:fpde-dispersion (Nhân và cận tán sắc) {lean="none: Mathlib has no Schrödinger kernel and no dispersive bound"}
 Cho $f \in L^1(\mathbb{R}^n)$ và $t \ne 0$. Nghiệm $u(t)$ của @thm:fpde-schrodinger là hàm
 $$ u(x, t) = \frac{1}{(4\pi i t)^{n/2}} \int_{\mathbb{R}^n} e^{i|x - y|^2/(4t)} \, f(y) \, dy , \qquad \frac{1}{(4\pi i t)^{n/2}} = \frac{e^{-i\pi n \operatorname{sgn}(t)/4}}{(4\pi|t|)^{n/2}} , $$ {#eq:fpde-schrodinger-kernel}
 và $|u(x, t)| \le (4\pi|t|)^{-n/2} \, \lVert f \rVert_1$ với mọi $x$.

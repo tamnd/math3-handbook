@@ -20,7 +20,7 @@ Let $X = \{s_1, s_2, \eta\}$ be the space with the smallest open sets $U_{s_i} =
 :::
 
 ::: exercise exr:lrs-one-point {level=1}
-Describe all ringed spaces with one point and all morphisms between them. Which spaces and which morphisms are locally ringed? Give a morphism of ringed spaces between two locally ringed spaces with one point that is not a morphism of locally ringed spaces.
+Describe all ringed spaces with one point and all morphisms between them. Which spaces are locally ringed, and which morphisms are morphisms of locally ringed spaces? Give a morphism of ringed spaces between two locally ringed spaces with one point that is not a morphism of locally ringed spaces.
 :::
 
 ::: exercise exr:lrs-basis-morphisms {level=2}

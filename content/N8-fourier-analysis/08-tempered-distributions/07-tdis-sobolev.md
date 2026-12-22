@@ -17,7 +17,7 @@ The multiplier $(1 + |\xi|^2)^{s/2}$ is of temperate growth. So $J_s T$, the inv
 The weights $(1 + \xi^2)^s$ on $[-2, 2]$ for $s = -1, 0, 1, 2$. At $\xi = 1$ they are $\frac12, 1, 2, 4$.
 :::
 
-::: proposition prop:tdis-sobolev-integer (Integer order)
+::: proposition prop:tdis-sobolev-integer (Integer order) {lean="none: Mathlib has Sobolev spaces by the Bessel potential and the derivatives of Sobolev functions, but not the characterization of integer order by derivatives in L2"}
 Let $m \ge 0$ be an integer and $T \in \mathcal{S}'(\mathbb{R}^n)$. Then $T \in H^m(\mathbb{R}^n)$ if and only if $\partial^\beta T \in L^2(\mathbb{R}^n)$ for all $|\beta| \le m$.
 :::
 
@@ -25,7 +25,7 @@ Let $m \ge 0$ be an integer and $T \in \mathcal{S}'(\mathbb{R}^n)$. Then $T \in 
 By @thm:tdis-l2-restriction and @prop:tdis-rules, $\partial^\beta T \in L^2$ exactly when $(2\pi \xi)^\beta \hat T \in L^2$. The polynomial $\sum_{|\beta| \le m} (2\pi \xi)^{2\beta}$ contains the terms $1$ and $(2\pi \xi_j)^{2m}$, so it lies between $c (1 + |\xi|^2)^m$ and $C (1 + |\xi|^2)^m$ with constants $c, C > 0$.
 :::
 
-::: proposition prop:tdis-delta-sobolev (The delta)
+::: proposition prop:tdis-delta-sobolev (The delta) {lean="none: Mathlib has no computation of the Sobolev order of the delta"}
 Let $a \in \mathbb{R}^n$. Then $\delta_a \in H^s(\mathbb{R}^n)$ if and only if $s < -\frac n2$.
 :::
 
@@ -35,7 +35,7 @@ $|\hat \delta_a| = |e^{-2\pi i a \cdot \xi}| = 1$. In polar coordinates (@thm:cv
 
 The box $\mathbf{1}_{[-1/2, 1/2]}$ on $\mathbb{R}$ has $|\hat f(\xi)|^2 = \big( \frac{\sin \pi \xi}{\pi \xi} \big)^2$, so it lies in $H^s(\mathbb{R})$ exactly for $s < \frac12$. This is the threshold of the square wave in Section 3.4. Its derivative $\delta_{-1/2} - \delta_{1/2}$ lies in $H^{s-1}$, one order lower.
 
-::: theorem thm:tdis-sobolev-embedding (Sobolev embedding)
+::: theorem thm:tdis-sobolev-embedding (Sobolev embedding) {lean="none: Mathlib proves that the transform of a Sobolev function of order s greater than n/2 is in L1, but not that the function is of class Ck with these bounds"}
 Let $s > \frac n2 + k$ with an integer $k \ge 0$, and let $T \in H^s(\mathbb{R}^n)$. Then $T$ is a function $f$ that is $k$ times continuously differentiable. For $|\beta| \le k$, $\partial^\beta f(x) \to 0$ as $|x| \to \infty$, and
 $$ \sup_x |\partial^\beta f(x)| \le C \lVert f \rVert_{H^s} , \qquad C^2 = (2\pi)^{2|\beta|} \int_{\mathbb{R}^n} (1 + |\xi|^2)^{|\beta| - s} \, d\xi < \infty . $$ {#eq:tdis-embedding}
 :::
