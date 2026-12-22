@@ -1,0 +1,9 @@
+title: "Giải tích Fourier trên các nhóm abel hữu hạn và biến đổi Fourier nhanh"
+budget: 28
+concepts: [finite-abelian-character, finite-dual-group, fourier-transform-finite-abelian, dirichlet-character, walsh-hadamard-transform, cooley-tukey-algorithm]
+figures: [n8-fagr-opening, n8-fagr-characters, n8-fagr-product, n8-fagr-dirichlet, n8-fagr-walsh, n8-fagr-random-walk, n8-fagr-butterfly, n8-fagr-count, n8-fagr-multiplication]
+sources: [steinshakarchi2003a, dirichlet1837, walsh1923, cooley1965, gauss1866, heideman1984, higham2002, levin2017]
+source: content/N8-fourier-analysis/09-finite-abelian-groups/chapter.yaml
+source_hash: "a41bed1e"
+translator: agent
+reviewed_by: ""

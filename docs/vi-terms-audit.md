@@ -2717,6 +2717,22 @@ N8 Chapter 8 chose these words. A tempered distribution is "phân bố ôn hòa"
 | support away from 0 | giá tránh 0 |
 | structure theorem | định lý cấu trúc |
 
+N8 Chapter 9 chose these words. The registry gives đặc trưng của nhóm abel hữu hạn, nhóm đối ngẫu của nhóm abel hữu hạn, biến đổi Fourier trên nhóm abel hữu hạn, đặc trưng Dirichlet, biến đổi Walsh-Hadamard and thuật toán Cooley-Tukey.
+
+| English | Vietnamese |
+|---|---|
+| plain sum; mean | tổng không có thừa số; trung bình |
+| clock (as a picture of Z/NZ); wave | mặt đồng hồ; sóng |
+| residue class; unit modulo q | lớp đồng dư; phần tử khả nghịch modulo q |
+| primes in arithmetic progressions | số nguyên tố trong cấp số cộng |
+| Plancherel's identity; inversion | đẳng thức Plancherel; công thức nghịch đảo |
+| circulant matrix | ma trận tuần hoàn (as in A2) |
+| random walk; lazy walk; mixing time | bước đi ngẫu nhiên; bước đi lười; thời gian trộn |
+| radix-2 transform; in place; pass | biến đổi cơ số 2; tại chỗ; lượt |
+| discrete cosine transform | biến đổi côsin rời rạc (the registry form) |
+| carry (in a multiplication) | nhớ, số nhớ |
+| double dual | đối ngẫu lần hai, đối ngẫu của đối ngẫu |
+
 ### 5.16 Coding theory (D5)
 
 Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concepts/D.yaml`.
