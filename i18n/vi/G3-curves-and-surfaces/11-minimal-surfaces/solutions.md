@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/solutions.md
-source_hash: "cf1b6ea1"
+source_hash: "552af31f"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:msf-catenoid-isothermal
-1. Ta có $\mathbf{x}_u = (-a\cosh(z/a)\sin u, a\cosh(z/a)\cos u, 0)$ và $\mathbf{x}_z = (\sinh(z/a)\cos u, \sinh(z/a)\sin u, 1)$. Vậy $E = a^2\cosh^2(z/a)$, $F = 0$ và $G = 1 + \sinh^2(z/a) = \cosh^2(z/a)$. Khi đó $E = G$ khi và chỉ khi $a = 1$.
+1. Ta có
+$$ \begin{gathered} \mathbf{x}_u = (-a\cosh(z/a)\sin u, a\cosh(z/a)\cos u, 0) , \\ \mathbf{x}_z = (\sinh(z/a)\cos u, \sinh(z/a)\sin u, 1) . \end{gathered} $$
+Vậy $E = a^2\cosh^2(z/a)$, $F = 0$ và $G = 1 + \sinh^2(z/a) = \cosh^2(z/a)$. Khi đó $E = G$ khi và chỉ khi $a = 1$.
 2. Với $z = av$ bản đồ là $a(\cosh v\cos u, \cosh v\sin u, v)$, tức bản đồ $\mathbf{c}$ của @exr:msf-catenoid-harmonic nhân với $a$. Vậy $E = G = a^2\cosh^2 v$ và $F = 0$.
 3. Bản đồ $\mathbf{x}(u, \zeta(v))$ có $E = \rho(\zeta)^2$, $F = 0$ và $G = (1 + \rho'(\zeta)^2)\zeta'^2$. Nó đẳng nhiệt khi $\zeta' = \rho(\zeta)/\sqrt{1 + \rho'(\zeta)^2}$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Phép tính λ có kiểu đơn giản
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "29d8ae10"
+source_hash: "bafcd737"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Các biến tự do, tương đương α, phép thế và phép rút gọn β nh
 
 ::: definition def:stlc-typing (Phán đoán định kiểu)
 Một **phán đoán định kiểu** là một phát biểu $\Gamma \vdash M : A$, đọc là “$M$ có kiểu $A$ trong ngữ cảnh $\Gamma$”. Một phán đoán là suy dẫn được trong **phép tính λ có kiểu đơn giản** theo phong cách Church nếu nó là kết luận của một cây hữu hạn được dựng bằng ba quy tắc
-$$ \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ trong } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ trong } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \\[1ex] \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} \end{gathered} $$
 trong đó ở ${\to}\mathrm{I}$ biến $x$ không thuộc $\operatorname{dom}(\Gamma)$. Một cây như vậy là một phép suy dẫn định kiểu. Theo phong cách Curry, $M$ và $N$ là các λ-hạng thức thuần, và quy tắc ${\to}\mathrm{I}$ kết luận $\Gamma \vdash \lambda x.M : A \to B$ từ $\Gamma, x : A \vdash M : B$. Một hạng thức $M$ là định kiểu được nếu $\Gamma \vdash M : A$ suy dẫn được với một $\Gamma$ và một $A$ nào đó.
 :::
 

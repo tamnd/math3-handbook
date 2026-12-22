@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G5-algebraic-topology/04-covering-spaces/solutions.md
-source_hash: "c98b5b6a"
+source_hash: "d29bc46d"
 translator: agent
 reviewed_by: ""
 ---
@@ -129,7 +129,7 @@ Với mỗi cạnh $e$ của $X$ cùng ánh xạ $\chi_e \colon I \to X$, và m�
 :::
 
 ::: solution exr:covr-hall-compute
-Chương trình cho $s_n = 1, 3, 13, 71, 461, 3447, 29093, 273343, 2829325, 31998903$ với $n = 1, \dots, 10$, và $t_n = 1, 3, 26, 426, 11064$ và $c_n = 1, 3, 7, 26, 97$ với $n \le 5$. Các tích $(n - 1)! \, s_n$ khớp với $t_n$. Mỗi lớp liên hợp chứa ít nhất một nhóm con, nên $c_n \le s_n$. Với $n = 2$, cả ba nhóm con đều chuẩn tắc và $c_2 = s_2 = 3$. Với $n = 3$, các lớp của @exr:covr-seven-covers chứa $1, 1, 1, 1, 3, 3, 3$ nhóm con. Với $n = 4$, $26$ lớp chứa $71$ nhóm con.
+Chương trình cho $s_n = 1$, $3$, $13$, $71$, $461$, $3447$, $29093$, $273343$, $2829325$, $31998903$ với $n = 1, \dots, 10$, và $t_n = 1, 3, 26, 426, 11064$ và $c_n = 1, 3, 7, 26, 97$ với $n \le 5$. Các tích $(n - 1)! \, s_n$ khớp với $t_n$. Mỗi lớp liên hợp chứa ít nhất một nhóm con, nên $c_n \le s_n$. Với $n = 2$, cả ba nhóm con đều chuẩn tắc và $c_2 = s_2 = 3$. Với $n = 3$, các lớp của @exr:covr-seven-covers chứa $1, 1, 1, 1, 3, 3, 3$ nhóm con. Với $n = 4$, $26$ lớp chứa $71$ nhóm con.
 :::
 
 ::: solution exr:covr-fold-compute

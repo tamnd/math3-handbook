@@ -153,7 +153,7 @@ The count $653$ is the one of `TestFixedKappa100`. The bound uses the factor $1 
 
 ::: solution exr:gdes-hilbert
 The largest and the smallest singular values of $H$ are $1.7519$ and $1.09 \cdot 10^{-13}$. The noise has the relative size $\lVert e \rVert / \lVert H \bar x \rVert = 0.01$. With the filter factors @eq:gdes-filter, the error $\lVert x_k - \bar x \rVert$ is
-$$ \sqrt{10} \approx 3.16 \ (k = 0) , \quad 1.23 \ (10) , \quad 0.542 \ (100) , \quad 0.339 \ (1000) , \quad 0.321 \ (10^4) , \quad 1.16 \ (10^5) , \quad 4.77 \ (10^6) . $$
+$$ \begin{gathered} \sqrt{10} \approx 3.16 \ (k = 0) , \quad 1.23 \ (10) , \quad 0.542 \ (100) , \quad 0.339 \ (1000) , \\ 0.321 \ (10^4) , \quad 1.16 \ (10^5) , \quad 4.77 \ (10^6) . \end{gathered} $$
 The least error is $0.191$, at $k = 2949$; `TestSemiconvergence` checks the same numbers. The filter factor of $\sigma_i$ is close to $1$ once $k \sigma_i^2 / L \gg 1$, and close to $k \sigma_i^2 / L$ before. As $k$ grows, the iteration first fits the components of $\bar x$ along the large singular values. Later it reaches the small singular values, where the noise is divided by $\sigma_i$. The limit as $k \to \infty$ is the least squares solution $H^{-1} b$, whose error is about $2.9 \cdot 10^{11}$. Stopping near $k = 3000$ is a regularization, with the step count as its parameter.
 :::
 

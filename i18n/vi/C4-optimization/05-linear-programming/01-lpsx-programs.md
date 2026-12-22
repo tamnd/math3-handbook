@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán quy hoạch tuyến tính"
 source: content/C4-optimization/05-linear-programming/01-lpsx-programs.md
-source_hash: "5ed132ca"
+source_hash: "9daed70a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một bài toán quy hoạch tuyến tính tìm giá trị tốt nhất của m�
 
 ::: definition def:lpsx-linear-program (Bài toán quy hoạch tuyến tính)
 Một **bài toán quy hoạch tuyến tính** là một bài toán có dạng
-$$ \text{cực tiểu hóa (hoặc cực đại hóa) } \langle c, x \rangle \quad \text{với ràng buộc} \quad \langle a_i, x \rangle \le b_i \ (i \in I) , \quad \langle a_i, x \rangle \ge b_i \ (i \in J) , \quad \langle a_i, x \rangle = b_i \ (i \in E) , $$
+$$ \begin{gathered} \text{cực tiểu hóa (hoặc cực đại hóa) } \langle c, x \rangle \quad \text{với ràng buộc} \\ \langle a_i, x \rangle \le b_i \ (i \in I) , \quad \langle a_i, x \rangle \ge b_i \ (i \in J) , \quad \langle a_i, x \rangle = b_i \ (i \in E) , \end{gathered} $$
 với $x \in \mathbb{R}^n$ và một vectơ chi phí $c \in \mathbb{R}^n$. Hữu hạn ràng buộc được cho bởi các vectơ $a_i \in \mathbb{R}^n$, các số $b_i$ và ba tập chỉ số hữu hạn rời nhau $I$, $J$, $E$. **Quy hoạch tuyến tính** là ngành nghiên cứu các bài toán như vậy và các phương pháp giải chúng.
 :::
 
@@ -28,7 +28,7 @@ Cho $x_{ij} \ge 0$ là lượng gửi từ nhà máy $i$ đến thị trường 
 
 ::: definition def:lpsx-transportation (Bài toán vận tải)
 Cho $s_1, \dots, s_p \ge 0$ là các lượng cung và $d_1, \dots, d_q \ge 0$ là các nhu cầu, với $\sum_i s_i = \sum_j d_j$, và cho $c_{ij}$ là các chi phí đơn vị. **Bài toán vận tải** là
-$$ \text{cực tiểu hóa } \sum_{i, j} c_{ij} x_{ij} \quad \text{với ràng buộc} \quad \sum_j x_{ij} = s_i \ (i = 1, \dots, p) , \quad \sum_i x_{ij} = d_j \ (j = 1, \dots, q) , \quad x \ge 0 . $$ {#eq:lpsx-transport}
+$$ \begin{gathered} \text{cực tiểu hóa } \sum_{i, j} c_{ij} x_{ij} \quad \text{với ràng buộc} \\ \sum_j x_{ij} = s_i \ (i = 1, \dots, p) , \quad \sum_i x_{ij} = d_j \ (j = 1, \dots, q) , \quad x \ge 0 . \end{gathered} $$ {#eq:lpsx-transport}
 :::
 
 Ví dụ có $6$ biến và $5$ phương trình. Các phương trình không độc lập: tổng của hai phương trình cung bằng tổng của ba phương trình cầu. @sec:lpsx-applications giải bài toán này. Phương án tốt nhất tốn $350$, và @fig:lpsx-transport cho thấy phương án đó.

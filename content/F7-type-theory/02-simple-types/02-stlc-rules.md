@@ -37,7 +37,7 @@ The free variables, α-equivalence, substitution and β-reduction are as in Chap
 
 ::: definition def:stlc-typing (Typing judgement)
 A **typing judgement** is a statement $\Gamma \vdash M : A$, read "$M$ has the type $A$ in the context $\Gamma$". A judgement is derivable in the **simply typed λ-calculus** in the style of Church if it is the conclusion of a finite tree built with the three rules
-$$ \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ in } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ in } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \\[1ex] \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} \end{gathered} $$
 where in ${\to}\mathrm{I}$ the variable $x$ is not in $\operatorname{dom}(\Gamma)$. Such a tree is a typing derivation. In the style of Curry, $M$ and $N$ are pure λ-terms, and the rule ${\to}\mathrm{I}$ concludes $\Gamma \vdash \lambda x.M : A \to B$ from $\Gamma, x : A \vdash M : B$. A term $M$ is typable if $\Gamma \vdash M : A$ is derivable for some $\Gamma$ and $A$.
 :::
 
