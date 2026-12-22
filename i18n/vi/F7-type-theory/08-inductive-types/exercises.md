@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/08-inductive-types/exercises.md
-source_hash: "e5b81fd1"
+source_hash: "f81b12b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ Hãy chạy `indt -all`, lệnh kiểm tra mười sáu khai báo của `Chapter
 
 ::: exercise exr:indt-lean-wtype {level=2 lean=true}
 Với cây nhị phân `WTree α` của @sec:indt-w-types, hãy định nghĩa `WTree.size : WTree α → Nat`, số nút, bằng `WType.elim`. Chứng minh `WTree.size (WTree.node l a r) = WTree.size l + WTree.size r + 1` bằng `rfl`, và tính kích thước của cây trong @fig:indt-w-tree. Rồi đọc `#check @WType.equivSigma`, và chứng minh rằng nghịch đảo của nó gửi `⟨a, f⟩` tới `WType.mk a f`.
+:::
+
+::: lean exr:indt-lean-wtype
 :::
 
 ::: exercise exr:indt-family-rec-type {level=3}

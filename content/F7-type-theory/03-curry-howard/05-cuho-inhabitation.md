@@ -175,6 +175,9 @@ The type $((p \to q) \to p) \to p$ has no closed term. So $\nvdash_{\mathrm{i}} 
 Suppose it has a closed term. By @thm:cuho-normalization it has a closed normal term $N$, and by @lem:cuho-normal-shape $N$ is an introduction, since a closed term is not a spine, an abort or a case. So $N = \lambda x{:}(p \to q) \to p.N_1$ with $x : (p \to q) \to p \vdash N_1 : p$. The term $N_1$ is not an introduction, since $p$ is a variable, and it is not a case, since there is no $\vee$. A spine in this context has the head $x$, and its type is $(p \to q) \to p$ or $p$; none ends at $\bot$, so $N_1$ is not an abort, and $N_1 = x\,M$ with $x : (p \to q) \to p \vdash M : p \to q$. A spine in this context does not have the type $p \to q$, and $M$ is not an abort, since no spine type ends at $\bot$, nor a case, since there is no $\vee$. So $M$ is an introduction, $M = \lambda y{:}p.M_1$ with $x : (p \to q) \to p, y : p \vdash M_1 : q$. Now $M_1$ is not an introduction, since $q$ is a variable. It is not a spine or an abort of a spine either. The types of the spines with the heads $x$ and $y$ are $(p \to q) \to p$, $p$ and $p$, and none of them is $q$ or $\bot$. This is a contradiction.
 :::
 
+::: lean prop:cuho-peirce
+:::
+
 ## Decidability
 
 ::: theorem thm:cuho-inhabitation-decidable (Inhabitation is decidable)

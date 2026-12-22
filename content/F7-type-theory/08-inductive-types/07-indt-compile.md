@@ -34,6 +34,9 @@ $$ g\,l \equiv F\,l\,b_l. $$
 The second entry of $\mathit{go}\,(x :: t)$ has the type $\mathrm{motive}\,t \times \mathrm{List.below}\,t$, which is $\mathrm{List.below}\,(x :: t)$ by one ι-step, so the definition has a type. Prove $\mathit{go}\,l \equiv \langle g\,l, b_l \rangle$ by induction on the length of $l$. For $[\,]$, the ι-rule gives $\mathit{go}\,[\,] \equiv \langle F\,[\,]\,(), () \rangle$, whose first entry is $g\,[\,]$, and $b_{[\,]} = ()$. For $x :: t$, the ι-rule gives $\mathit{go}\,(x :: t) \equiv \langle F\,(x :: t)\,(\mathit{go}\,t), \mathit{go}\,t \rangle$, and by the hypothesis $\mathit{go}\,t \equiv \langle g\,t, b_t \rangle = b_{x :: t}$. So the first entry is $g\,(x :: t) \equiv F\,(x :: t)\,b_{x :: t}$ and the second is $b_{x :: t}$.
 :::
 
+::: lean prop:indt-compile
+:::
+
 So a definition whose recursive calls land on tails of the argument becomes $g$ for a suitable $F$. A call on the $k$-th tail reads the first entry of $b$ after $k - 1$ steps into the second entry. Lean builds `List.brecOn` in this way. For
 
 ```lean
@@ -82,6 +85,9 @@ for every $x$, as a propositional equality.
 ::: proof
 1. Use `Acc.rec` into `Prop` with the motive "no descending sequence starts at $x$". In the case `intro x h ih`, a sequence from $x$ has $r\,x_1\,x$, and $\mathit{ih}\,x_1$ says that no descending sequence starts at $x_1$, but $x_1, x_2, \dots$ is one.
 2. Write $\phi\,x\,a = \mathrm{Acc.rec}\,(\lambda x\,h\,\mathit{ih}.\,F\,x\,\mathit{ih})\,a$ for $a : \mathrm{Acc}\,r\,x$, so that $\mathit{fix}\,x = \phi\,x\,(\mathit{wf}\,x)$. The ι-rule of `Acc` gives $\phi\,x\,(\mathrm{intro}\,x\,h) \equiv F\,x\,(\lambda y\,p.\,\phi\,y\,(h\,y\,p))$. Prove $\phi\,x\,a = F\,x\,(\lambda y\,\_.\,\mathit{fix}\,y)$ for every $a : \mathrm{Acc}\,r\,x$, by case analysis on $a$ into `Prop`, and then take $a = \mathit{wf}\,x$. For $a = \mathrm{intro}\,x\,h$, the proofs $h\,y\,p$ and $\mathit{wf}\,y$ of `Acc r y` are equal by definition, since proof irrelevance is a rule of the definitional equality of Lean. So $\lambda y\,p.\,\phi\,y\,(h\,y\,p) \equiv \lambda y\,\_.\,\mathit{fix}\,y$, and the ι-rule gives the claim.
+:::
+
+::: lean prop:indt-acc
 :::
 
 The equation of part 2 is a theorem, not a step: the ι-rule of `Acc` fires only on a proof `intro x h`, and $\mathit{wf}\,x$ may use lemmas and axioms that do not reduce to `intro`. Lean has `WellFounded.fix` and the equation `WellFounded.fix_eq`, and `bits` above uses a variant for ℕ. By hand:

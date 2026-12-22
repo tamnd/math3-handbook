@@ -1,0 +1,12 @@
+key: zhao2005
+type: article
+authors: [Hongkai Zhao]
+title: A fast sweeping method for Eikonal equations
+journal: Mathematics of Computation
+volume: 74
+number: 250
+year: 2005
+pages: 603-627
+doi: 10.1090/S0025-5718-04-01678-3
+open: true
+note: Solves the grid equations of the eikonal equation by sweeps in alternating orders, and proves convergence and error estimates. The paper appeared online in 2004.

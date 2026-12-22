@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi có thêm một số hạng
 source: content/D1-discrete-mathematics/06-recurrence-relations/04-inhomogeneous.md
-source_hash: "0c8c5c0b"
+source_hash: "99e46bec"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Cho số hạng thêm là $f(n) = Q(n) s^n$, trong đó $Q$ là một đa thức
 Cho $(a_n)$ là một nghiệm bất kỳ. Quy tắc @eq:rec-linear với $n + k$ thay cho $n$ nói rằng $L_p a$ là dãy $g$ với $g_n = f(n + k) = Q(n + k) s^k \cdot s^n$, một đa thức bậc $d$ nhân với $s^n$. Theo phần 2 của @lem:rec-step, áp dụng $\Delta_s$ cho $g$ làm giảm bậc của đa thức, nên sau $d + 1$ bước ta được dãy không. Theo @lem:rec-peel, dùng $d + 1$ lần,
 $$ L_{p(x)(x - s)^{d+1}} \, a = \Delta_s \bigl( \Delta_s ( \cdots \Delta_s (L_p a) \cdots ) \bigr) = 0 , $$
 nên $a$ tuân theo $p(x)(x - s)^{d+1}$, trong đó $s$ là một nghiệm bội $m + d + 1$. Theo @thm:repeated-roots-solution, $a_n$ là tổng của $q^*(n) s^n$, với $\deg q^* < m + d + 1$, và của các số hạng $q_j(n) r_j^n$ ứng với các nghiệm khác $r_j$ của $p$, với $\deg q_j$ nhỏ hơn bội của chúng trong $p$. Các số hạng này, và các số hạng $c_i n^i s^n$ của $q^*(n) s^n$ với $i < m$, là nghiệm của phần thuần nhất, lại theo @thm:repeated-roots-solution. Bỏ chúng khỏi $a_n$. Phần còn lại vẫn là một nghiệm, theo @thm:inhomogeneous-solution, và nó có dạng $\sum_{i=m}^{m+d} c_i n^i s^n = n^m q(n) s^n$.
+:::
+
+::: lean prop:rec-particular
 :::
 
 Trong thực hành, ta thay $n^m q(n) s^n$ với các hệ số chưa biết vào quy tắc, rồi so sánh hai vế. Mệnh đề bảo đảm rằng các phương trình có nghiệm.

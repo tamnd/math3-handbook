@@ -1,7 +1,7 @@
 ---
 title: Ma trận thưa và phần tử lấp đầy
 source: content/C1-numerical-analysis/07-direct-methods/06-dls-sparse.md
-source_hash: "99fb7ecb"
+source_hash: "e1399dbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Phép nhân $Ax$ tốn $2 \operatorname{nnz}(A)$ flop, trong đó $\operatorname
 
 ::: definition def:dls-fill-in (Phần tử lấp đầy)
 Cho $A = LU$ được tính bằng phép khử. Một phần tử $(i, j)$ với $a_{ij} = 0$ và $l_{ij} \ne 0$ hoặc $u_{ij} \ne 0$ là một **phần tử lấp đầy**. Phần lấp đầy của phép phân tích là tập các phần tử này.
+:::
+
+::: lean def:dls-fill-in
 :::
 
 Phần lấp đầy phụ thuộc mạnh vào thứ tự của các ẩn. @fig:dls-arrow cho thấy trường hợp cực đoan.

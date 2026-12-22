@@ -1,7 +1,7 @@
 ---
 title: Một phép tính không có vòng lặp
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "be9ffcad"
+source_hash: "cbc06cd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \dfrac{\Gamma, p, E \Rightarrow C}{\Gamma, p, p \to E \Rightarrow C}\ \mathrm
 $$ \dfrac{\Gamma, A \to E, B \to E \Rightarrow C}{\Gamma, (A \vee B) \to E \Rightarrow C}\ \mathrm{L}{\vee}{\to} \qquad \dfrac{\Gamma, B \to E \Rightarrow A \to B \qquad \Gamma, E \Rightarrow C}{\Gamma, (A \to B) \to E \Rightarrow C}\ \mathrm{L}{\to}{\to} $$
 :::
 
+::: lean def:cutel-g4ip
+:::
+
 Phép tính G4ip là một **phép tính dãy suy diễn không co**: không tiền đề nào của một quy tắc lại chứa công thức chính của nó, nên không quy tắc nào có một phép co ẩn. Một công thức $\bot \to E$ không có quy tắc nào; nó tương đương với $\top$, và nó nằm lại bên trái mà không được dùng. Mỗi quy tắc trong bốn quy tắc đều đúng đắn: các công thức trái mới của mỗi tiền đề suy ra được từ vế trái của kết luận trong LJ, nên kết luận suy ra được từ các tiền đề. Trong $\mathrm{L}0{\to}$, nguyên tử $p$ và $p \to E$ cho $E$; trong $\mathrm{L}{\wedge}{\to}$ và $\mathrm{L}{\vee}{\to}$, các công thức mới suy ra từ công thức cũ. Trong $\mathrm{L}{\to}{\to}$, công thức $B \to E$ suy ra từ $(A \to B) \to E$, và nếu $A \to B$ suy ra từ nó thì $E$ cũng vậy.
 
 Quy tắc $\mathrm{L}{\to}{\to}$ là quy tắc loại bỏ vòng lặp. Nó nói: để dùng $(A \to B) \to E$, hãy chứng minh $A \to B$, nhưng với công thức yếu hơn $B \to E$ thay cho $(A \to B) \to E$. Như vậy là đủ, vì giả thiết $(A \to B) \to E$ chỉ có ích trong một chứng minh của $A \to B$ khi đã có $A$ trong tay, và khi đó $A \to B$ cũng như $B$, nên $B \to E$ làm được cùng việc đó.
@@ -48,6 +51,9 @@ Các quy tắc phải mất $C$ và có thêm các phần của nó, còn $\math
 Quan hệ $\prec$ bị chặn dưới tốt trên các trọng số của các dãy suy diễn. Mọi trọng số trong một phép tìm kiếm xuất phát từ một dãy suy diễn $S$ đều không vượt quá trọng số lớn nhất $n$ trong $S$, vì mỗi công thức có thêm nhẹ hơn một công thức mất đi. Ánh xạ một đa tập $M$ gồm các số trong $\{1, \ldots, n\}$ tới vectơ $(c_n, c_{n-1}, \ldots, c_1)$, trong đó $c_k$ là số bản sao của $k$ trong $M$. Nếu $N \prec M$ và $k$ là phần tử bị bỏ lớn nhất thì $N$ có ít bản sao của $k$ hơn $M$ và có cùng số bản sao của mỗi phần tử lớn hơn. Do đó vectơ của $N$ nhỏ hơn theo thứ tự từ điển. Thứ tự từ điển trên các vectơ gồm $n$ số tự nhiên không có dãy giảm vô hạn, bằng quy nạp theo $n$. Trong một dãy như vậy, thành phần đầu không bao giờ tăng, nên từ một lúc nào đó nó không đổi. Từ lúc đó các thành phần còn lại tạo thành một dãy giảm vô hạn gồm các vectơ $n - 1$ số. Vậy một nhánh không có dãy giảm vô hạn các trọng số.
 
 Cây tìm kiếm của một dãy suy diễn phân nhánh hữu hạn: tại mỗi nút chỉ có hữu hạn quy tắc và công thức chính để thử. Mỗi nhánh đều hữu hạn, nên theo bổ đề König (@thm:psc-konig), cây là hữu hạn, và phép tìm kiếm dừng.
+:::
+
+::: lean thm:cutel-g4ip-terminates
 :::
 
 ::: proposition prop:cutel-g4ip-equivalent (G4ip và LJ)

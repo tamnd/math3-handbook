@@ -1,7 +1,7 @@
 ---
 title: Nội suy dữ liệu tuần hoàn
 source: content/C1-numerical-analysis/05-trigonometric-fft/01-tgi-interpolation.md
-source_hash: "9c0b0f03"
+source_hash: "538f461e"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Biến đổi ngược cũng là một biến đổi thuận: $f = \frac{1}{N} \
 Theo @prop:cip-dft-unitary, ma trận $U$ với các phần tử $\omega^{jk}/\sqrt{N}$ là unita, và $F = \sqrt{N} \, U^{*} f$. Vậy $f = U U^{*} f = \frac{1}{\sqrt{N}} U F$, đó là @eq:tgi-inverse. Với khẳng định thứ hai, $G_j = \sum_k \overline{F_k} \, \omega^{-jk}$, nên $\overline{G_j} = \sum_k F_k \, \omega^{jk} = N f_j$.
 :::
 
+::: lean prop:tgi-inverse
+:::
+
 Vậy một chương trình cho biến đổi thuận cũng tính được biến đổi ngược, với hai phép lấy liên hợp và một phép chia cho $N$.
 
 ## Đa thức nội suy
@@ -38,6 +41,9 @@ $$ p(x) = \sum_{k = -n}^{n} \tilde{c}_k \, e^{ikx} . $$
 Với $N = 2n$ chẵn, nó là
 $$ p(x) = \sum_{k = -n + 1}^{n - 1} \tilde{c}_k \, e^{ikx} + \tilde{c}_n \cos nx . $$ {#eq:tgi-interpolant}
 Trong cả hai trường hợp, $\tilde{c}_k$ cho bởi @eq:tgi-coefficients.
+:::
+
+::: lean def:tgi-interpolant
 :::
 
 Ta viết $\mathcal{T}_N$ cho không gian sinh bởi các sóng của định nghĩa: $e^{ikx}$ với $\lvert k \rvert \le n$ khi $N$ lẻ, và $e^{ikx}$ với $\lvert k \rvert < n$ cùng với $\cos nx$ khi $N$ chẵn. Trong cả hai trường hợp, nó có số chiều $N$.

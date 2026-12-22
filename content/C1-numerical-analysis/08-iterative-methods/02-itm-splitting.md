@@ -12,6 +12,9 @@ $$ M x_{k + 1} = N x_k + b , \qquad \text{that is,} \qquad x_{k + 1} = x_k + M^{
 and $G = M^{-1} N = I - M^{-1} A$ is its [iteration matrix]{.idx}.
 :::
 
+::: lean def:itm-splitting
+:::
+
 The two forms in @eq:itm-splitting agree because $N = M - A$. If $Ax^{*} = b$, then $M x^{*} = N x^{*} + b$, so the solution is a fixed point. Subtract the two equations to get the error $e_k = x^{*} - x_k$:
 $$ e_{k + 1} = G e_k , \qquad e_k = G^{k} e_0 . $$ {#eq:itm-error}
 Every step multiplies the error by the same matrix. Two demands pull in opposite directions. A system with the matrix $M$ must be cheap to solve, so $M$ should be diagonal or triangular. And $G = I - M^{-1}A$ must be small, so $M$ should be close to $A$.

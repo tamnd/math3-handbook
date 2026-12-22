@@ -22,6 +22,9 @@ $$ \sum_{v \in C} \deg v \le 2\ell + 2(n - \ell) = 2n . $$
 But each degree is more than $2n/5$, so the sum is more than $\ell \cdot 2n/5 \ge 2n$. This contradiction proves the theorem.
 :::
 
+::: lean thm:tur-andrasfai
+:::
+
 ## The bound is sharp
 
 ::: proposition prop:tur-blowup (The blow-up of $C_5$)
@@ -30,6 +33,9 @@ Let $t \ge 1$. Replace each vertex of the 5-cycle by an independent set of $t$ v
 
 ::: proof
 Two vertices are adjacent only if their sets come from adjacent vertices of $C_5$. A triangle would come from three pairwise adjacent vertices of $C_5$, and $C_5$ has none. Each vertex has $t$ neighbours in each of the two neighbouring sets. One vertex from each set gives a 5-cycle, so the graph is not bipartite.
+:::
+
+::: lean prop:tur-blowup
 :::
 
 The graph is the [blow-up]{.idx} of $C_5$, drawn in @fig:tur-blowup. So the constant $2/5$ in @thm:tur-andrasfai cannot be lowered. Note what the theorem says in terms of edges. A graph with $\delta > 2n/5$ has more than $n^2/5$ edges, far below the $n^2/4$ of Mantel. A condition on the minimum degree is stronger than a condition on the edge count, and it gives the exact structure.

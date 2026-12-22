@@ -13,6 +13,9 @@ $$ \dfrac{\Gamma, z : \Sigma x{:}A.B \vdash C : \mathrm{Type} \quad \Gamma, x : 
 with the computation rule $\mathrm{rec}_{z.C}(x.y.c,\ (a, b)) \to c[x := a, y := b]$. In $\mathrm{rec}_{z.C}(x.y.c,\ p)$ the variable $z$ is bound in $C$, and $x, y$ are bound in $c$.
 :::
 
+::: lean def:dept-sigma
+:::
+
 When $x$ is not free in $B$, the Σ-type is the product $A \times B$. The type of the second projection uses the first. For $p : \Sigma n{:}\mathrm{Nat}.\,\mathrm{Vec}\,n$, $\mathrm{snd}\,p : \mathrm{Vec}\,(\mathrm{fst}\,p)$. @fig:dept-sigma draws a Σ-type as a family of types.
 
 ::: figure fig:dept-sigma {fig=f7-dept-sigma width=1.0}
@@ -31,6 +34,9 @@ Then the rules $\Sigma\mathrm{E}_1$ and $\Sigma\mathrm{E}_2$ hold, and so do the
 For $\mathrm{fst}$ take $C = A$. The premise for $c$ is $\Gamma, x : A, y : B \vdash x : A$, and the conclusion is $\mathrm{fst}\,p : A$, and $\mathrm{fst}\,(a, b) = \mathrm{rec}_{z.A}(x.y.x,\ (a, b)) \to x[x := a, y := b] = a$.
 
 For $\mathrm{snd}$ take $C = B[x := \mathrm{fst}\,z]$. The premise for $c$ asks for $y : B[x := \mathrm{fst}\,(x, y)]$, and $\mathrm{fst}\,(x, y)$ computes to $x$, so this type is equal up to computation to $B$. The conclusion is $\mathrm{snd}\,p : B[x := \mathrm{fst}\,p]$, and $\mathrm{snd}\,(a, b)$ computes to $b$ in the same way.
+:::
+
+::: lean prop:dept-projections
 :::
 
 The converse needs the η-rule: $p$ equals $(\mathrm{fst}\,p, \mathrm{snd}\,p)$ up to computation (@exr:dept-elim-from-proj). A Σ-type with the projections, or with the dependent eliminator, is the strong sum.
@@ -56,6 +62,9 @@ In Lean there is no function `w : (∃ n : Nat, True) → Nat` such that `w ⟨n
 
 ::: proof
 In Lean any two proofs of a proposition are equal (@prop:typ-proof-irrelevance), so the proofs `⟨0, trivial⟩` and `⟨1, trivial⟩` of `∃ n : Nat, True` are equal. If `w` existed, then `0 = w ⟨0, trivial⟩ = w ⟨1, trivial⟩ = 1`, but `0 ≠ 1` in `Nat`.
+:::
+
+::: lean prop:dept-exists
 :::
 
 A `match` that returns the witness as a number fails: the recursor `Exists.casesOn` can only eliminate into `Prop` (@exr:dept-exists-snd).

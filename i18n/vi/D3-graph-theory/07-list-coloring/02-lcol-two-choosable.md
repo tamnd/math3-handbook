@@ -1,7 +1,7 @@
 ---
 title: "Các đồ thị 2-chọn được"
 source: content/D3-graph-theory/07-list-coloring/02-lcol-two-choosable.md
-source_hash: "267c16ab"
+source_hash: "79d2ce69"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một đỉnh bậc 1 có một láng giềng. Dù láng giềng nhận màu nà
 
 ::: definition def:lcol-core (Lõi)
 Cho $G$ là một đồ thị liên thông. Loại bỏ một đỉnh bậc 1, và lặp lại chừng nào đồ thị còn một đỉnh bậc 1 và còn nhiều hơn một đỉnh. Đồ thị còn lại là [lõi]{.idx} của $G$.
+:::
+
+::: lean def:lcol-core
 :::
 
 Một cây co lại thành một đỉnh duy nhất, nên lõi của một cây là $K_1$. Nếu $G$ có một chu trình, lõi là đồ thị con lớn nhất của $G$ trong đó mọi đỉnh đều có bậc ít nhất 2. Hợp của mọi đồ thị con như vậy là một trong số chúng, và việc loại bỏ một đỉnh bậc 1 không bao giờ chạm tới một đỉnh của hợp này. Vì vậy lõi không phụ thuộc vào thứ tự loại bỏ.

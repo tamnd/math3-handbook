@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa và tính chính tắc
 source: content/F7-type-theory/13-strength/02-tstr-canonicity.md
-source_hash: "dcb719d6"
+source_hash: "e3ca103e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Viết $\underline{k}$ cho chữ số $\mathrm{Nat.succ}\,(\cdots(\mathrm{Nat.su
 
 ::: definition def:tstr-canonicity (Tính chính tắc)
 Một lý thuyết kiểu có **tính chính tắc** cho `Nat` khi mỗi hạng thức đóng $t : \mathrm{Nat}$ bằng một chữ số $\underline{k}$ theo định nghĩa. Tổng quát hơn, nó có tính chính tắc cho một kiểu quy nạp $T$ khi mỗi hạng thức đóng có kiểu $T$ bằng một hàm tạo của $T$ áp dụng vào các đối số theo định nghĩa.
+:::
+
+::: lean def:tstr-canonicity
 :::
 
 Với tính chính tắc, một hàm $f : \mathrm{Nat} \to \mathrm{Nat}$ là một chương trình: phép rút gọn tìm ra chữ số của $f\,\underline{k}$.

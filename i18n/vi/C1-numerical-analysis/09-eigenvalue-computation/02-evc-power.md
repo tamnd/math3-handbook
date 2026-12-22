@@ -1,7 +1,7 @@
 ---
 title: Phương pháp lũy thừa
 source: content/C1-numerical-analysis/09-eigenvalue-computation/02-evc-power.md
-source_hash: "ca05dd0b"
+source_hash: "dc54cd1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Vậy trong phương pháp lũy thừa $\lvert R(x_k) - \lambda_1 \rvert \le (\l
 Viết $x = \sum_i c_i v_i$ với $\lVert x \rVert = 1$, nên $\lvert c_j \rvert = \cos\theta$ và $\sum_{i \ne j} c_i^{2} = \sin^{2}\theta$. Khi đó
 $$ R(x) - \lambda_j = \sum_i c_i^{2} \lambda_i - \lambda_j \sum_i c_i^{2} = \sum_{i \ne j} c_i^{2} (\lambda_i - \lambda_j) , $$
 và mỗi $\lvert \lambda_i - \lambda_j \rvert \le \lambda_{\max} - \lambda_{\min}$. Với phương pháp lũy thừa, dùng $\sin \le \tan$ và @eq:evc-power-tan.
+:::
+
+::: lean thm:evc-rayleigh-symmetric
 :::
 
 @fig:evc-power chạy phương pháp trên một ma trận đối xứng $6 \times 6$ có các trị riêng $10, 8, 5, 3, 2, 1$. Góc giảm theo hệ số $0.8$ mỗi bước và sai số của thương giảm theo hệ số $0.64$, đúng như hai định lý dự đoán. Mười bước cho một chữ số của vectơ và hai chữ số của trị riêng.

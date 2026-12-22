@@ -1,7 +1,7 @@
 ---
 title: Phép khử như một phép phân tích
 source: content/C1-numerical-analysis/07-direct-methods/01-dls-lu.md
-source_hash: "465283d2"
+source_hash: "1b07127d"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Với $A = LU$, hệ $Ax = b$ trở thành hai hệ tam giác: $Ly = b$, rồi $
 Cho $L$ là ma trận tam giác dưới có đường chéo khác không. Phương pháp **thế xuôi** giải $Ly = b$ từ trên xuống:
 $$ y_i = \Bigl( b_i - \sum_{j < i} l_{ij} y_j \Bigr) \Big/ l_{ii} , \qquad i = 1, \dots, n . $$
 [[back-substitution|Phép thế ngược]] giải $Ux = y$ với một ma trận tam giác trên $U$ theo cùng cách, từ dưới lên.
+:::
+
+::: lean def:dls-forward-substitution
 :::
 
 ```go file=examples/C1/linsys/linsys.go region=forward-sub
@@ -68,6 +71,9 @@ Phân tích LU của một ma trận $n \times n$ tốn $\frac{2}{3} n^{3} - \fr
 Ở bước $k$, có $m = n - k$ hàng bên dưới phần tử trụ. Mỗi hàng cần một phép chia cho nhân tử của nó, và một phép nhân và một phép trừ cho mỗi phần tử trong $m$ phần tử bên phải. Vậy bước $k$ tốn $2m^{2} + m$, và
 $$ \sum_{m = 1}^{n - 1} (2m^{2} + m) = \frac{(n - 1) n (2n - 1)}{3} + \frac{n(n - 1)}{2} = \frac{2}{3} n^{3} - \frac{1}{2} n^{2} - \frac{1}{6} n . $$
 Hàng $i$ của phép thế ngược tốn $n - i$ phép nhân, $n - i$ phép trừ và một phép chia, và $\sum_{i = 1}^{n} (2(n - i) + 1) = n^{2}$. Với đường chéo đơn vị, các phép chia mất đi, còn lại $n^{2} - n$.
+:::
+
+::: lean prop:dls-flops
 :::
 
 @fig:dls-flops cho thấy thời gian chạy của chương trình Go theo $n$. Hệ số góc của đường thẳng qua các điểm gần bằng 3, như số đếm dự đoán. Tốc độ nằm giữa $5 \cdot 10^{8}$ và $10^{9}$ flop mỗi giây, và nó thấp hơn khi $n$ lớn, khi ma trận không còn vừa trong bộ nhớ nhanh của bộ xử lý. Các chương trình thư viện sắp xếp lại các vòng lặp thành các khối và đạt tốc độ cao hơn nhiều trên cùng máy đó, với cùng các sai số làm tròn.

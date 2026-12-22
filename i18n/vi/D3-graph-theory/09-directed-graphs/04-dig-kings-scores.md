@@ -1,7 +1,7 @@
 ---
 title: "Vua và điểm số"
 source: content/D3-graph-theory/09-directed-graphs/04-dig-kings-scores.md
-source_hash: "b0def948"
+source_hash: "2e94103a"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Trong mọi giải đấu, một đỉnh có điểm lớn nhất là một vua.
 
 ::: proof
 Cho $v$ có điểm lớn nhất, và cho $w \ne v$ là một đỉnh mà $v$ không thắng, nên $w \to v$. Giả sử không đỉnh nào mà $v$ thắng lại thắng $w$. Khi đó $w$ thắng mọi đỉnh mà $v$ thắng, và nó cũng thắng $v$. Vậy $s(w) \ge s(v) + 1$, trái với cách chọn $v$. Vậy $v \to x \to w$ với một $x$ nào đó.
+:::
+
+::: lean thm:dig-landau-king
 :::
 
 @fig:dig-king cho các đường đi từ một vua. Một giải đấu có thể có nhiều vua: trong chu trình có hướng độ dài 3, cả ba đỉnh đều là vua. Một đỉnh thắng mọi đỉnh khác là vua duy nhất. Nếu không đỉnh nào thắng mọi đỉnh khác, thì có ít nhất ba vua (@exr:dig-three-kings).

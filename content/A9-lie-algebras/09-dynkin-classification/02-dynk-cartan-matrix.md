@@ -10,7 +10,7 @@ A base has $n$ vectors, and we put their pairings in a square matrix.
 Let $\alpha_1, \dots, \alpha_n$ be the elements of a base $\Delta$ of $\Phi$, in a fixed order. The **Cartan matrix** of the base is the matrix $C = (c_{ij})$ with $c_{ij} = \langle\alpha_i, \alpha_j\rangle$.
 :::
 
-The first index is the root in the linear place. The second one is the root by whose length we divide:
+The first index is the root in the linear place. The second one is the root by whose squared length we divide:
 $$ c_{ij} = \frac{2(\alpha_i, \alpha_j)}{(\alpha_j, \alpha_j)}, \qquad s_{\alpha_j}(\alpha_i) = \alpha_i - c_{ij}\alpha_j . $$ {#eq:dynk-entry}
 This is the convention of Bourbaki and Humphreys. Some books use the transposed matrix.
 
@@ -21,7 +21,7 @@ What do the entries look like? The diagonal entries are $2$. Let $i \neq j$. By 
 ::: example ex:dynk-rank-two-matrices (Rank 2)
 For $A_1 \times A_1$ both entries off the diagonal are $0$, and for $A_2$ they are $-1$. The base $\alpha_1 = \varepsilon_1 - \varepsilon_2$, $\alpha_2 = \varepsilon_2$ of $B_2$ has $(\alpha_1, \alpha_2) = -1$. So $c_{12} = -2/1 = -2$ and $c_{21} = -2/2 = -1$. For $G_2$ we take $\alpha_1$ and $\alpha_2$ from @ex:rsys-g2-coordinates. The matrices of $B_2$ and $G_2$ are
 $$ \begin{pmatrix} 2 & -2 \\ -1 & 2 \end{pmatrix}, \qquad \begin{pmatrix} 2 & -1 \\ -3 & 2 \end{pmatrix} . $$
-In $B_2$ the second root is short, and in $G_2$ the first one. In both cases the entry below $-1$ stands in the column of the short root, because we divide by its length.
+In $B_2$ the second root is short, and in $G_2$ the first one. In both cases the entry below $-1$ stands in the column of the short root, because we divide by its squared length.
 :::
 
 @fig:dynk-cartan-g2 shows the matrix of $G_2$ beside its diagram and its two simple roots.

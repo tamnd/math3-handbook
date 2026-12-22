@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả của khử cắt
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "9e225c1f"
+source_hash: "61ef445b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Mọi công thức trong một phép suy dẫn trong LJ là một công thức c
 Với mỗi quy tắc của LJ, mọi công thức của một tiền đề là một công thức con của một công thức của kết luận. Các quy tắc phải và các quy tắc trái cho $\wedge$ và $\vee$ thay một công thức bằng các phần của nó. Các tiền đề của $\mathrm{L}{\to}$ có $A$ ở bên phải và $B$ ở bên trái, cả hai đều là phần của $A \to B$. Quy nạp theo chiều cao cho khẳng định với toàn bộ phép suy dẫn.
 :::
 
+::: lean prop:cutel-subformula
+:::
+
 Cùng với @thm:cutel-hauptsatz, một dãy suy diễn suy dẫn được trong LJ + Cut có một phép suy dẫn trong đó mọi công thức là một công thức con của dãy suy diễn cuối.
 
 ## Tính phi mâu thuẫn và tính chất tuyển
@@ -30,6 +33,9 @@ Nếu $\Rightarrow A \vee B$ suy dẫn được trong LJ + Cut thì $\Rightarrow
 
 ::: proof
 Lấy một phép suy dẫn trong LJ, theo @thm:cutel-hauptsatz. Vế trái của dãy suy diễn cuối của nó rỗng, nên quy tắc cuối cùng của nó không phải là một tiên đề, $\mathrm{L}{\bot}$ hay một quy tắc trái. Nó là một quy tắc phải cho $\vee$, và tiền đề của nó là $\Rightarrow A$ hoặc $\Rightarrow B$.
+:::
+
+::: lean prop:cutel-disjunction
 :::
 
 Chứng minh chỉ nhìn vào quy tắc cuối cùng. Hãy so sánh với @prop:cuho-disjunction, vốn cần đến hình dạng của mọi hạng thức chuẩn tắc.

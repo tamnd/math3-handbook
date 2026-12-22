@@ -17,7 +17,7 @@ The product $a_2 \cdots a_n$ lies outside the prime $\mathfrak{p}_1$, since no f
 The proof uses that the $\mathfrak{p}_i$ are prime. For ideals that are not prime the statement fails (@exr:kpit-avoidance-fails). @fig:kpit-avoidance shows the two cases.
 
 ::: figure fig:kpit-avoidance {fig=a7-kpit-avoidance width=0.75}
-Prime avoidance. An ideal $I$ that lies in the union of three primes lies in one of them. In (a) $I$ meets all three and is not inside their union: some element $a$ of $I$ avoids them all. In (b) $I$ lies in $\mathfrak{p}_2$.
+Prime avoidance. An ideal $I$ that lies in the union of three primes lies in one of them. In (a) $I$ lies in none of the three, so it is not inside their union: some element $a$ of $I$ avoids them all. In (b) $I$ lies in $\mathfrak{p}_2$.
 :::
 
 ## The height of an ideal

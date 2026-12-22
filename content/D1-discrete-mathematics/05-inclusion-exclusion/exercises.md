@@ -74,6 +74,9 @@ In Lean with Mathlib, `Nat.totient n` is $\varphi(n)$, and `Nat.totient_prime_po
 2. State the formula $\varphi(p^a) = p^a - p^{a-1}$ of @ex:ie-totient-values in Lean, for a prime $p$ and $a \ge 1$, and prove it from `Nat.totient_prime_pow`.
 :::
 
+::: lean exr:ie-totient-lean
+:::
+
 ::: exercise exr:ie-exactly-k {level=3}
 Keep the notation of Section 6, and let $N_k$ be the number of elements of $U$ with exactly $k$ of the properties.
 

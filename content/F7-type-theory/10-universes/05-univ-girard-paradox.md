@@ -40,6 +40,9 @@ The first type says that $\Omega$ lies in each inductive class. Let $p$ be a cla
 For $\ell_2$, let $h_0$ be a proof that $\Omega$ lies in each inductive class. First, $\Delta$ is inductive. Let $x : U$ and $h_2 : \sigma\,x\,\Delta$, and let $h_3 : \Pi p{:}\mathcal{P}U.\,\sigma\,x\,p \to p\,(\tau\,(\sigma\,x))$; we derive $\bot$, which proves $\Delta\,x$. The term $h_3\,\Delta\,h_2$ proves $\Delta\,(\tau\,(\sigma\,x))$, a negation, so it needs a proof that $\sigma\,(\tau\,(\sigma\,x))\,p$ implies $p\,(\tau\,(\sigma\,(\tau\,(\sigma\,x))))$ for every $p$. By @eq:univ-sigma-tau the hypothesis is $\sigma\,x\,p'$, and $h_3\,p'$ sends it to $p'\,(\tau\,(\sigma\,x))$, which is the conclusion. So $h_0\,\Delta\,(\dots)$ proves $\Delta\,\Omega$, that is $\neg\,\Pi p.\,\sigma\,\Omega\,p \to p\,(\tau\,(\sigma\,\Omega))$. Last, for each $p$ a proof of $\sigma\,\Omega\,p$ says that $p'$ is inductive, by @eq:univ-sigma-tau, and $h_0\,p'$ turns it into $p'\,\Omega = p\,(\tau\,(\sigma\,\Omega))$. This is the argument that $\Delta\,\Omega$ refutes, and $\ell_2$ is typed. Each step uses only the rules of λU⁻ and conversion by β.
 :::
 
+::: lean thm:univ-hurkens
+:::
+
 In the reading above, $\Omega$ is well founded, since it lies in each inductive class, and the proof of $\ell_2$ shows that $\tau\,(\sigma\,\Omega)$ is a predecessor of $\Omega$, while $\Delta\,\Omega$ says that it is not. It is the order of all well-founded orders, which is well founded and smaller than itself, as in the paradox of Burali-Forti (@thm:wo-burali-forti). @fig:univ-hurkens draws the chain of terms.
 
 ::: figure fig:univ-hurkens {fig=f7-univ-hurkens width=1.0}

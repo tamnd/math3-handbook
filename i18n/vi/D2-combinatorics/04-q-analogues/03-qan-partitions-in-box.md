@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch trong một hộp
 source: content/D2-combinatorics/04-q-analogues/03-qan-partitions-in-box.md
-source_hash: "bb29a838"
+source_hash: "c50b4dfd"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Tổng lấy trên các $j$ với $0 \le j \le m$ và $0 \le k - j \le n$.
 Cho $u \in W(m + n, k)$, và cắt nó thành phần đầu $u'$ độ dài $m$ và phần sau $u''$ độ dài $n$. Nếu $u'$ có $j$ số một, thì $u' \in W(m, j)$ và $u'' \in W(n, k - j)$, và mỗi cặp từ như vậy cho đúng một $u$. Một nghịch thế của $u$ là một chữ 1 đứng trước một chữ 0. Hoặc cả hai chữ nằm trong $u'$, hoặc cả hai nằm trong $u''$, hoặc chữ 1 nằm trong $u'$ và chữ 0 nằm trong $u''$. Có $j$ số một trong $u'$ và $n - (k - j)$ số không trong $u''$, nên
 $$ \operatorname{inv}(u) = \operatorname{inv}(u') + \operatorname{inv}(u'') + j (n - k + j) . $$
 Lấy tổng $q^{\operatorname{inv}(u)}$ trên các từ với một $j$ cho trước. Theo @thm:qan-inversions-of-words ta được số hạng thứ $j$ ở vế phải của @eq:qan-q-vandermonde. Cộng các số hạng theo $j$.
+:::
+
+::: lean thm:qan-q-vandermonde
 :::
 
 Trong hộp, vết cắt là một đường chéo. Đường của $u$ cắt đường thẳng $x + y = m$ tại điểm $(j, m - j)$ sau $m$ bước. @fig:qan-q-vandermonde cho thấy ba phần của các ô phía trên đường. Các ô phía trên phần đầu của đường tạo thành một phân hoạch trong hộp $(m - j) \times j$, và các ô phía trên phần sau tạo thành một phân hoạch trong hộp $(n - k + j) \times (k - j)$. Giữa chúng là một hình chữ nhật gồm $j$ cột và $n - k + j$ hàng, nằm hoàn toàn phía trên đường. $j (n - k + j)$ ô của nó cho lũy thừa của $q$.
