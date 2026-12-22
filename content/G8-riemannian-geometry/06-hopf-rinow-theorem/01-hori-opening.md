@@ -10,9 +10,9 @@ You can see the fault in three ways.
 2. *Distance.* The points $(-\frac1k, 0)$ form a Cauchy sequence for $d$. It has no limit in $M$.
 3. *Compact sets.* The set $\{x \in M : |x| \le 1\}$ is closed in $M$ and bounded. It is not compact.
 
-In each case the missing point does the harm. But on a general manifold you do not see any missing points. There is no larger space to look into, and we need conditions on $M$ itself. The three observations give three conditions, and Section 6.3 shows that they are equivalent.
+In each case the missing point does the harm. But a general manifold has no larger space around it, so we need conditions on $M$ itself. Section 6.3 shows that the three conditions are equivalent.
 
-The converse question has a different answer. In an open disc of the plane, the segment is a shortest curve between each two points. But geodesics stop at the boundary, Cauchy sequences can have no limit, and closed bounded sets can fail to be compact. So a manifold with the three faults can still have all its shortest paths. The three conditions suffice for shortest paths, and they are not necessary.
+The conditions suffice for shortest paths, but they are not necessary. In an open disc of the plane, the segment is a shortest curve between each two points. But the disc has the same three faults.
 
 ::: check chk:hori-opening
 1. Which pairs of points of $M = \mathbb{R}^2 \setminus \{0\}$ have no shortest curve between them?

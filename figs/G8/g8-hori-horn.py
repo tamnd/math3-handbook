@@ -37,8 +37,10 @@ ALT = ("A horn that lies on its side and gets thinner to the right. Five circles
 @figure("g8-hori-horn", size=(WIDE, 2.2), view=(-68, 14), alt=ALT)
 def picture(ax):
     s = Scene(ax)
-    s.surface(grid(horn, 0, 3, 0, 2 * math.pi, 30, 40), color="light", width=0.05, k=(0.3, 0.95))
-    ts = np.linspace(0, 2 * math.pi, 73)
+    # r = 3 u^2: small cells near the rim, where the surface bends most
+    s.surface(grid(lambda u, t: horn(3 * u * u, t), 0, 1, 0, 2 * math.pi, 26, 56), color="light", width=0.05,
+              k=(0.3, 0.95))
+    ts = np.linspace(0, 2 * math.pi, 169)
     for r, _, _ in LOOPS:
         s.curve([horn(r, t) for t in ts], bias=0.06, color="accent", width=1.3)
     s.draw()

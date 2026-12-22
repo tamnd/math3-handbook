@@ -8453,6 +8453,88 @@
   home: G8/04-curvature/08-rcur-groups
   prerequisites: [riemannian-submersion, sectional-curvature]
   mathlib: none
+
+# G8 Riemannian Geometry, Chapter 6: The Hopf-Rinow theorem.
+- id: geodesically-complete-manifold
+  term:
+    en: geodesically complete manifold
+    vi: đa tạp đầy đủ trắc địa
+  forms:
+    en: [geodesically complete manifolds]
+    vi: [các đa tạp đầy đủ trắc địa]
+  home: G8/06-hopf-rinow-theorem/02-hori-complete
+  prerequisites: [riemannian-geodesic, riemannian-exponential-map]
+  mathlib: none
+- id: hopf-rinow-theorem
+  term:
+    en: Hopf-Rinow theorem
+    vi: định lý Hopf-Rinow
+  forms:
+    en: [theorem of Hopf and Rinow]
+    vi: [định lý của Hopf và Rinow]
+  home: G8/06-hopf-rinow-theorem/03-hori-theorem
+  prerequisites: [geodesically-complete-manifold, riemannian-distance]
+  mathlib: none
+- id: length-space
+  term:
+    en: length space
+    vi: không gian độ dài
+  forms:
+    en: [length spaces]
+    vi: [các không gian độ dài]
+  home: G8/06-hopf-rinow-theorem/05-hori-length-spaces
+  prerequisites: [metric-space]
+  mathlib: none
+- id: geodesic-ray
+  term:
+    en: geodesic ray
+    vi: tia trắc địa
+  forms:
+    en: [geodesic rays]
+    vi: [các tia trắc địa]
+  home: G8/06-hopf-rinow-theorem/07-hori-closed
+  prerequisites: [riemannian-geodesic, riemannian-distance]
+  mathlib: none
+- id: geodesic-line
+  term:
+    en: geodesic line
+    vi: đường thẳng trắc địa
+  forms:
+    en: [geodesic lines]
+    vi: [các đường thẳng trắc địa]
+  home: G8/06-hopf-rinow-theorem/07-hori-closed
+  prerequisites: [geodesic-ray]
+  mathlib: none
+- id: closed-geodesic
+  term:
+    en: closed geodesic
+    vi: đường trắc địa đóng
+  forms:
+    en: [closed geodesics]
+    vi: [các đường trắc địa đóng]
+  home: G8/06-hopf-rinow-theorem/07-hori-closed
+  prerequisites: [riemannian-geodesic]
+  mathlib: none
+- id: myers-steenrod-theorem
+  term:
+    en: Myers-Steenrod theorem
+    vi: định lý Myers-Steenrod
+  forms:
+    en: [theorem of Myers and Steenrod]
+    vi: [định lý của Myers và Steenrod]
+  home: G8/06-hopf-rinow-theorem/08-hori-myers-steenrod
+  prerequisites: [riemannian-distance, riemannian-exponential-map]
+  mathlib: none
+- id: isometry-group-riemannian
+  term:
+    en: isometry group of a Riemannian manifold
+    vi: nhóm đẳng cự của một đa tạp Riemann
+  forms:
+    en: [isometry groups of Riemannian manifolds]
+    vi: [các nhóm đẳng cự của các đa tạp Riemann]
+  home: G8/06-hopf-rinow-theorem/08-hori-myers-steenrod
+  prerequisites: [myers-steenrod-theorem]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis

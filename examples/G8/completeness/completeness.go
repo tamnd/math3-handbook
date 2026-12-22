@@ -103,8 +103,6 @@ func size(m []float64) float64 {
 	return s
 }
 
-// region shorten
-
 // neighbours returns the points before and after loop[i]. The point after the last one is T(loop[0]).
 func neighbours(T Deck, loop [][]float64, i int) (p, q []float64) {
 	if n := len(loop); i > 0 {
@@ -118,14 +116,6 @@ func neighbours(T Deck, loop [][]float64, i int) (p, q []float64) {
 	return p, T.Do(loop[0])
 }
 
-// Sweep moves each point of the loop in turn to the middle of the geodesic between its two neighbours.
-func Sweep(g Metric, T Deck, loop [][]float64, steps int) {
-	for i := range loop {
-		p, q := neighbours(T, loop, i)
-		loop[i], _ = geodesics.Flow(g, p, between(g, p, q, steps, 1e-7), 0.5, steps)
-	}
-}
-
 // Length returns the sum of the lengths of the geodesics from each point of the loop to the next one.
 func Length(g Metric, T Deck, loop [][]float64, steps int) float64 {
 	s := 0.0
@@ -134,6 +124,16 @@ func Length(g Metric, T Deck, loop [][]float64, steps int) float64 {
 		s += geodesics.Speed(g, p, between(g, p, q, steps, 1e-10))
 	}
 	return s
+}
+
+// region shorten
+
+// Sweep moves each point of the loop in turn to the middle of the geodesic between its two neighbours.
+func Sweep(g Metric, T Deck, loop [][]float64, steps int) {
+	for i := range loop {
+		p, q := neighbours(T, loop, i)
+		loop[i], _ = geodesics.Flow(g, p, between(g, p, q, steps, 1e-7), 0.5, steps)
+	}
 }
 
 // Shorten sweeps in rounds of ten until one round makes the loop shorter by less than tol. It returns the length and
@@ -171,8 +171,7 @@ func Line(T Deck, x []float64, n int) [][]float64 {
 
 // region classes
 
-// Shortest looks for a shortest loop of the class (a, b) on the torus R^2/Z^2 with the metric g. It shortens m straight
-// loops with n points for ten sweeps, keeps the shortest result, and shortens this one until it does not change.
+// Shortest looks for a shortest loop of the class (a, b) on the torus R^2/Z^2 with the metric g.
 func Shortest(g Metric, a, b float64, m, n int) ([][]float64, float64) {
 	T := Shift(a, b)
 	var best [][]float64

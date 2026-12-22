@@ -2,7 +2,7 @@
 title: The theorem
 ---
 
-In this section $M$ is a connected Riemannian manifold, so the distance $d$ of @def:tlie-riemannian-distance is defined. We look for a shortest curve from $p$ to $q$. The first task is to find the direction in which it starts.
+In this section $M$ is a connected Riemannian manifold, so the distance $d$ of @def:tlie-riemannian-distance is defined. We look for a shortest curve from $p$ to $q$. We first find the direction in which it starts.
 
 ::: lemma lem:hori-small-sphere (The first step towards q)
 Let $p \ne q$ be points of the connected manifold $M$. Let $0 < \delta < d(p, q)$ be so small that $\exp_p$ is a diffeomorphism from an open ball of radius larger than $\delta$ onto a normal ball. Then there is a point $p'$ with
@@ -15,10 +15,10 @@ Let $S = \{\exp_p v : |v| = \delta\}$. By @thm:rgeo-locally-shortest $S$ is the 
 Let $c$ be a curve from $p$ to $q$. The function $d(p, c(t))$ is continuous, and it goes from $0$ to $d(p, q) > \delta$. So $c$ meets $S$ at a point $x$. The part of $c$ before $x$ has a length of at least $\delta$, and the part after $x$ has a length of at least $d(x, q) \ge d(p', q)$. The infimum over all $c$ gives $d(p, q) \ge \delta + d(p', q)$. The triangle inequality is the opposite inequality.
 :::
 
-@fig:hori-proof (a) shows the point $p'$. The proof of the theorem follows the geodesic from $p$ through $p'$, and shows that it never loses its way.
+@fig:hori-proof (a) shows the point $p'$. The proof of the theorem follows the geodesic from $p$ through $p'$.
 
 ::: figure fig:hori-proof {fig=g8-hori-proof width=1.0}
-The proof of @thm:hori-hopf-rinow. (a) The point $p'$ of the small sphere around $p$ that is nearest to $q$, and the geodesic $\gamma$ through it. (b) The step at $x = \gamma(s)$. If the point $x'$ of the small sphere around $x$ that is nearest to $q$ was not on $\gamma$, the path from $p$ over $x$ to $x'$ would have a corner. But it is a shortest path, and shortest paths have no corners.
+The proof of @thm:hori-hopf-rinow. (a) The point $p'$ of the small sphere around $p$ that is nearest to $q$, and the geodesic $\gamma$ through it. (b) The step at $x = \gamma(s)$. If the nearest point $x'$ of the small sphere around $x$ was not on $\gamma$, the shortest path from $p$ over $x$ to $x'$ would have a corner.
 :::
 
 ::: theorem thm:hori-hopf-rinow (Hopf and Rinow)
@@ -32,7 +32,7 @@ Let $M$ be a connected Riemannian manifold with the distance $d$.
    - (d) $M$ is geodesically complete.
 :::
 
-This is the **Hopf-Rinow theorem**. If (a) to (d) hold, then part 1 holds for each point $p$. So on a complete connected manifold each two points are joined by a shortest geodesic.
+This is the **Hopf-Rinow theorem**. If (a) to (d) hold, then part 1 holds for each point $p$. So on a complete connected manifold a shortest geodesic joins each two points.
 
 ::: proof
 *Plan for 1: start in the direction of $p'$, and show that at each time $t$ the distance to $q$ has decreased by $t$.*
@@ -45,7 +45,7 @@ The set $A$ contains $\delta$ by @eq:hori-first-step, so it is not empty. It is 
 
 *The step at $x$.* We apply @lem:hori-small-sphere to $x$ and $q$. It gives a $\delta' > 0$ with $\delta' < r - s$ and a point $x'$ with $d(x, x') = \delta'$ and $d(x', q) = r - s - \delta'$. The triangle inequality gives
 $$ d(p, x') \ge d(p, q) - d(x', q) = s + \delta' . $$ {#eq:hori-no-corner}
-Let $c$ be the curve that follows $\gamma$ from $p$ to $x$ and then the radial geodesic of unit speed from $x$ to $x'$. It is piecewise smooth, it has unit speed, and its length is $s + \delta'$. By @eq:hori-no-corner it is a shortest curve from $p$ to $x'$. By @cor:rgeo-shortest-is-geodesic $c$ is a geodesic. In particular it has no corner at $x$. It starts like $\gamma$, so $c = \gamma$ on $[0, s + \delta']$, and $x' = \gamma(s + \delta')$. Thus $d(\gamma(s + \delta'), q) = r - (s + \delta')$, and $s + \delta' \in A$. This contradicts the choice of $s$. So $s = r$, and 1 is proved.
+Let $c$ be the curve that follows $\gamma$ from $p$ to $x$ and then the radial geodesic of unit speed from $x$ to $x'$. It is piecewise smooth, it has unit speed, and its length is $s + \delta'$. By @eq:hori-no-corner it is a shortest curve from $p$ to $x'$. So it is a geodesic by @cor:rgeo-shortest-is-geodesic, and it has no corner at $x$. It starts like $\gamma$, so $c = \gamma$ on $[0, s + \delta']$, and $x' = \gamma(s + \delta')$. Thus $d(\gamma(s + \delta'), q) = r - (s + \delta')$, and $s + \delta' \in A$. This contradicts the choice of $s$. So $s = r$, and 1 is proved.
 
 *(a) implies (b).* Let $K$ be closed and bounded, with $d(p, x) \le R$ for all $x \in K$. By 1 each $x \in K$ is $\exp_p v$ with $|v| = d(p, x) \le R$. So $K$ is a closed subset of $\exp_p(\{|v| \le R\})$. This set is compact as the continuous image of a compact set. Hence $K$ is compact.
 
@@ -56,22 +56,20 @@ Let $c$ be the curve that follows $\gamma$ from $p$ to $x$ and then the radial g
 *(d) implies (a).* This is clear, since $M$ is not empty.
 :::
 
-In the proof of 1 we used only geodesics from $p$. The order of the steps is important: a proof of (a) $\Rightarrow$ (d) that takes limits of Cauchy sequences at the start would assume what it has to show.
-
-For surfaces this is @thm:ccs-hopf-rinow, which G3 stated without a proof. The proof above closes this gap.
+The proof of 1 uses only geodesics from $p$, and no completeness of $d$. For surfaces the theorem is @thm:ccs-hopf-rinow, which G3 stated without a proof.
 
 ## Balls
 
 For $r > 0$ the open ball is $B_r(p) = \{x : d(p, x) < r\}$, and the closed ball is $\bar{B}_r(p) = \{x : d(p, x) \le r\}$. In a general metric space $\bar{B}_r(p)$ can be larger than the closure of $B_r(p)$. On the connected manifold $M$ they are equal. Let $d(p, x) = r$ and $0 < \varepsilon < r$. A curve from $p$ to $x$ of a length less than $r + \varepsilon$ has a point $y$ with $d(p, y) = r - \varepsilon$. The rest of the curve is shorter than $2\varepsilon$, so $d(x, y) < 2\varepsilon$ and $y \in B_r(p)$.
 
-Condition (b) holds exactly if all closed balls are compact. In a manifold that is not complete, small closed balls are still compact, but large ones can fail to be. @fig:hori-balls shows this.
+Condition (b) holds exactly if all closed balls are compact. If $M$ is not complete, small closed balls are still compact, but some large ones are not (@fig:hori-balls).
 
 ::: figure fig:hori-balls {fig=g8-hori-balls width=1.0}
-Closed balls around $p$ of the radii $0.5$, $1$ and $1.5$. (a) In the plane each closed ball is compact. (b) In the plane without a point $o$ at the distance $1$ from $p$, the ball of radius $0.5$ is compact. The two larger ones are not: a sequence that converges to $o$ in the plane has no limit in them. The points on the dashed line lie behind $o$, and no shortest curve from $p$ reaches them.
+Closed balls around $p$ of the radii $0.5$, $1$ and $1.5$. (a) In the plane each closed ball is compact. (b) In the plane without a point $o$ at the distance $1$ from $p$, the ball of radius $0.5$ is compact. The two larger ones are not, since $o$ is missing. No shortest curve from $p$ reaches the points on the dashed line.
 :::
 
 ::: pitfall pit:hori-converse (What the theorem does not say)
-A shortest geodesic does not have to be the only one: two antipodal points of $S^2$ have infinitely many. A geodesic that runs for all times does not have to be shortest for long. And if each two points have a shortest geodesic, $M$ does not have to be complete, as the open disc shows.
+A shortest geodesic does not have to be the only one: two antipodal points of $S^2$ have infinitely many. A geodesic that runs for all times does not have to be shortest for long. The converse of part 1 fails for the open disc.
 :::
 
 ::: check chk:hori-theorem

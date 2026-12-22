@@ -2,7 +2,7 @@
 title: Computing shortest geodesics
 ---
 
-The proof of @thm:hori-closed-geodesic takes a limit and does not say how to find it. A program can make a loop shorter step by step. The package is `examples/G8/completeness`.
+The proof of @thm:hori-closed-geodesic does not say how to find the loop. The package `examples/G8/completeness` makes a loop shorter step by step.
 
 ## Shortening a loop
 
@@ -30,35 +30,12 @@ For 2 let $z$ be the limit loop. A sweep $S$ depends continuously on the points.
 :::
 
 ```go file=examples/G8/completeness/completeness.go region=shorten
-// neighbours returns the points before and after loop[i]. The point after the last one is T(loop[0]).
-func neighbours(T Deck, loop [][]float64, i int) (p, q []float64) {
-    if n := len(loop); i > 0 {
-        p = loop[i-1]
-    } else {
-        p = T.Undo(loop[n-1])
-    }
-    if i < len(loop)-1 {
-        return p, loop[i+1]
-    }
-    return p, T.Do(loop[0])
-}
-
 // Sweep moves each point of the loop in turn to the middle of the geodesic between its two neighbours.
 func Sweep(g Metric, T Deck, loop [][]float64, steps int) {
     for i := range loop {
         p, q := neighbours(T, loop, i)
         loop[i], _ = geodesics.Flow(g, p, between(g, p, q, steps, 1e-7), 0.5, steps)
     }
-}
-
-// Length returns the sum of the lengths of the geodesics from each point of the loop to the next one.
-func Length(g Metric, T Deck, loop [][]float64, steps int) float64 {
-    s := 0.0
-    for i, p := range loop {
-        _, q := neighbours(T, loop, i)
-        s += geodesics.Speed(g, p, between(g, p, q, steps, 1e-10))
-    }
-    return s
 }
 
 // Shorten sweeps in rounds of ten until one round makes the loop shorter by less than tol. It returns the length and
@@ -80,11 +57,11 @@ func Shorten(g Metric, T Deck, loop [][]float64, steps, most int, tol float64) (
 }
 ```
 
-The function `between` finds the vector $v$ with $\exp_p(v) = q$, by steps like those of @alg:rgeo-shooting.
+The function `between` finds the vector $v$ with $\exp_p(v) = q$, by steps like those of @alg:rgeo-shooting. `neighbours` returns the points before and after `loop[i]`, and `Length` adds the lengths of the pieces.
 
 ## Which loop is the shortest?
 
-The proposition does not say that the limit is a shortest loop. The limit can depend on the start. So the program tries several starts.
+The limit does not have to be a shortest loop, and it can depend on the start. So the program tries several starts.
 
 ::: algorithm alg:hori-classes (Shortest loops on a torus)
 Input: a metric $g$ on $\mathbb{R}^2/\mathbb{Z}^2$, a class $(a, b) \ne (0, 0)$, and numbers $m$ and $n$.
@@ -95,8 +72,7 @@ Input: a metric $g$ on $\mathbb{R}^2/\mathbb{Z}^2$, a class $(a, b) \ne (0, 0)$,
 :::
 
 ```go file=examples/G8/completeness/completeness.go region=classes
-// Shortest looks for a shortest loop of the class (a, b) on the torus R^2/Z^2 with the metric g. It shortens m straight
-// loops with n points for ten sweeps, keeps the shortest result, and shortens this one until it does not change.
+// Shortest looks for a shortest loop of the class (a, b) on the torus R^2/Z^2 with the metric g.
 func Shortest(g Metric, a, b float64, m, n int) ([][]float64, float64) {
     T := Shift(a, b)
     var best [][]float64
@@ -115,24 +91,24 @@ func Shortest(g Metric, a, b float64, m, n int) ([][]float64, float64) {
 
 The tests compare the results with known lengths.
 
-- *The flat torus, class $(1, 2)$.* Eight points of a segment are moved at random by up to $0.2$ in each coordinate. After 40 sweeps the length is $2.236067977$, which is $\sqrt5$.
+- *The flat torus, class $(1, 2)$.* Eight points of a segment are moved at random by up to $0.2$ in each coordinate. After 40 sweeps the length is $2.236067977$, close to $\sqrt5$.
 - *The cylinder $C_2$.* Four points on the line $x = y$ give a loop of the length $0.97890$. After 320 sweeps the length is $0.693147$, which is $\log 2$ (@ex:hori-cylinder-geodesic).
-- *The horn of @ex:hori-horn.* Twelve points start on the circle $r = 0$. After 5 sweeps the first point is at $r = 0.585$, and after 15 sweeps at $r = 1.066$. The lengths are $3.416$ and $2.143$. The loop slides away, since $M$ is not compact.
+- *The horn of @ex:hori-horn.* Twelve points start on the circle $r = 0$. After 5 sweeps the first point is at $r = 0.585$, and after 15 sweeps at $r = 1.066$. The lengths are $3.416$ and $2.143$. The loop slides away.
 
 ::: example ex:hori-bump (A torus with a bump)
-Let $\mathbb{R}^2/\mathbb{Z}^2$ have the metric of the graph of $h = \frac{1}{2} \sin^2(\pi x) \sin^2(\pi y)$, which is $g = dx^2 + dy^2 + dh^2$. The bump has the height $\frac{1}{2}$. We have $g \ge dx^2 + dy^2$, so each loop of the class $(a, b)$ has at least the length $\sqrt{a^2 + b^2}$. The line $y = 0$ has the length $1$, since $h = 0$ there. So the classes $(1, 0)$ and $(0, 1)$ have the shortest length $1$, and the program finds these lines.
+Let $\mathbb{R}^2/\mathbb{Z}^2$ have the metric $g = dx^2 + dy^2 + dh^2$ of the graph of $h = \frac{1}{2} \sin^2(\pi x) \sin^2(\pi y)$. We have $g \ge dx^2 + dy^2$, so each loop of the class $(a, b)$ has at least the length $\sqrt{a^2 + b^2}$. The lines $y = 0$ and $x = 0$ have the length $1$, since $h = 0$ there. So this is the shortest length of the classes $(1, 0)$ and $(0, 1)$, and the program finds these lines.
 
 For the class $(1, 1)$ the program finds a loop of the length $1.4679$ that goes around the bump (@fig:hori-shorten). The diagonal $x = y$ goes over the top. It is a closed geodesic by @prop:rgeo-fixed-set, since the reflection $(x, y) \mapsto (y, x)$ keeps $g$. Its length is $1.8394$. Sweeps that start on the diagonal stay on it, and sweeps that start close to it move away from it.
 
-What is proved? Up to the errors of the computation, the loop of the program is a loop of the class. So the shortest length is between $\sqrt2 = 1.4142$ and $1.4679$. The numbers do not prove that no other loop is shorter.
+What is proved? Up to the errors of the computation, the shortest length is between $\sqrt2 = 1.4142$ and $1.4679$. The numbers do not prove that no other loop is shorter.
 :::
 
 ::: figure fig:hori-shorten {fig=g8-hori-shorten width=1.0}
-Loops of the class $(1, 1)$ on the torus with a bump, with level lines of the height. (a) A loop with 8 points (dots) and the loops after one, two, three and four sweeps. (b) The loop of the program, of the length $1.4679$, and the closed geodesic over the top, of the length $1.8394$ (dashed).
+Loops of the class $(1, 1)$ on the torus with a bump, with level lines of the height. (a) A loop with 8 points (dots) and the loops after one, two, three and four sweeps. (b) The loop of the program, and the closed geodesic over the top (dashed).
 :::
 
 ::: check chk:hori-computing
 1. The points lie on a closed geodesic, but their distances are not equal. What does a sweep do?
 2. Start with points on a parallel of $S^2$ north of the equator, with close neighbours. What happens to the lengths of the loops?
-3. Give an upper and a lower bound for the length of a shortest loop of the class $(1, 2)$ on the torus with a bump. Use the length of one loop as an integral.
+3. Give an upper and a lower bound for the length of a shortest loop of the class $(1, 2)$ on the torus with a bump.
 :::

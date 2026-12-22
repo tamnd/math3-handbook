@@ -2,14 +2,14 @@
 title: Local isometries and coverings
 ---
 
-Let $F \colon M \to N$ be a local isometry between manifolds of the same dimension $n$. It maps geodesics to geodesics. Does it have to be onto, and does it have to be a covering map? The inclusion of the open unit disc in the plane shows that the answer is no in general. The trouble is that a geodesic of the disc stops while its image runs on. If $M$ is complete, this cannot happen.
+Let $F \colon M \to N$ be a local isometry between manifolds of the same dimension $n$. It maps geodesics to geodesics. It does not have to be onto, as the inclusion of the open unit disc in the plane shows. There a geodesic of the disc stops while its image runs on. If $M$ is complete, this cannot happen.
 
 ::: theorem thm:hori-covering (Local isometries from complete manifolds)
 Let $M$ be a complete Riemannian manifold that is not empty, let $N$ be a connected Riemannian manifold, and let $F \colon M \to N$ be a local isometry. Then $N$ is complete, and $F$ is a covering map from $M$ onto $N$.
 :::
 
 ::: proof
-*Lifts of geodesics.* Let $x \in M$, and let $\sigma$ be a geodesic of $N$ with $\sigma(0) = F(x)$. Let $v \in T_xM$ be the vector with $dF_x v = \sigma'(0)$. The geodesic $\gamma_v$ runs for all times, and $F \circ \gamma_v$ is a geodesic of $N$ with the same point and the same velocity as $\sigma$ at $0$. So $\sigma$ extends to all times, $\sigma = F \circ \gamma_v$, and $\gamma_v$ is the only lift of $\sigma$ to a geodesic from $x$. In other words, $\exp_{F(x)}$ is defined on all of $T_{F(x)}N$, and
+*Lifts of geodesics.* Let $x \in M$, and let $\sigma$ be a geodesic of $N$ with $\sigma(0) = F(x)$. Let $v \in T_xM$ be the vector with $dF_x v = \sigma'(0)$. The geodesic $\gamma_v$ runs for all times, and $F \circ \gamma_v$ is a geodesic of $N$ with the same point and the same velocity as $\sigma$ at $0$. So $\sigma$ extends to all times, $\sigma = F \circ \gamma_v$, and $\gamma_v$ is the only lift of $\sigma$ to a geodesic from $x$. So $\exp_{F(x)}$ is defined on all of $T_{F(x)}N$, and
 $$ F(\exp_x v) = \exp_{F(x)}(dF_x v) \qquad (v \in T_xM) . $$ {#eq:hori-lift}
 
 *$N$ is complete, and $F$ is onto.* Fix $x \in M$, and let $y = F(x)$. Since $\exp_y$ is defined on all of $T_yN$ and $N$ is connected, @thm:hori-hopf-rinow applies with the one point $y$. It says that $N$ is complete and that each point of $N$ is $\exp_y w$ for some $w$. By @eq:hori-lift this is $F(\exp_x v)$ with $dF_x v = w$.
@@ -24,7 +24,7 @@ $$ F(\exp_x v) = \exp_{F(x)}(dF_x v) \qquad (v \in T_xM) . $$ {#eq:hori-lift}
 :::
 
 ::: figure fig:hori-covering {fig=g8-hori-covering width=1.0}
-The covering of a flat torus by the plane, in the proof of @thm:hori-covering. (a) Four sheets $U_\alpha$ over the ball $B$. The ray $\sigma$ from $F(x)$ to $q$ has one lift from $x$, and its end $\alpha$ tells in which sheet $x$ lies. (b) The ball $B$ around $q$ in the torus.
+The covering of a flat torus by the plane, in the proof of @thm:hori-covering. (a) Four sheets over the ball $B$. The lift of $\sigma$ from $x$ ends at $\alpha$, so $x$ lies in the sheet $U_\alpha$. (b) The ball $B$ around $q$, and the geodesic $\sigma$ from $F(x)$ to $q$.
 :::
 
 ::: corollary cor:hori-covering-complete (Coverings of complete manifolds)
@@ -35,7 +35,7 @@ Let $\pi \colon \tilde{M} \to M$ be a covering map and a local isometry, with $M
 If $\tilde{M}$ is complete, then so is $M$ by the theorem. Let $M$ be complete, and let $\tilde{\gamma}$ be a geodesic of $\tilde{M}$ with $\tilde{\gamma}(0) = x$. The geodesic $\gamma$ of $M$ that contains $\pi \circ \tilde{\gamma}$ runs for all times. By @cor:covr-path-lifting it has a lift from $x$ that is defined on $\mathbb{R}$. This lift is a geodesic, since $\pi$ is a local isometry, and it extends $\tilde{\gamma}$.
 :::
 
-So the universal cover of a compact Riemannian manifold is complete, with the metric of @prop:rmet-covering-metric. Quotients also inherit completeness.
+So the universal cover of a compact Riemannian manifold is complete, with the metric of @prop:rmet-covering-metric.
 
 ::: example ex:hori-hyperbolic-cylinder (The hyperbolic cylinder)
 For $\lambda > 1$ the maps $z \mapsto \lambda^k z$, $k \in \mathbb{Z}$, are isometries of the half-plane $\mathbb{H}^2$ with the metric $(dx^2 + dy^2)/y^2$. The quotient $C_\lambda$ is a surface by @prop:rmet-covering-metric, and it is complete by @cor:hori-covering-complete. In the coordinates $z = e^{s + i\varphi}$ with $s \in \mathbb{R}$ and $0 < \varphi < \pi$ the metric is

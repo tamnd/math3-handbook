@@ -62,12 +62,10 @@ Is there a connected Riemannian manifold that is not complete, and in which each
 :::
 
 ::: exercise exr:hori-every-metric {level=4 source=nomizuozeki1961}
-Nomizu and Ozeki asked what it means for $M$ that all its metrics are complete [@nomizuozeki1961]. Show that for a connected manifold $M$ the following are equivalent: (i) $M$ is compact; (ii) each Riemannian metric on $M$ is complete; (iii) for each Riemannian metric on $M$ the distance is bounded.
+(Nomizu and Ozeki [@nomizuozeki1961].) Let $M$ be a connected manifold. Show that these are equivalent: (i) $M$ is compact; (ii) each Riemannian metric on $M$ is complete; (iii) each Riemannian metric on $M$ has a bounded distance.
 :::
 
 ::: exercise exr:hori-ambrose {level=4 source=ambrose1956}
-@thm:hori-covering is also named after Ambrose [@ambrose1956].
-
 1. Let $D \subset \mathbb{R}^2$ be the open disc of radius $1$ around $0$, and let $F \colon D \to \mathbb{R}^2/\mathbb{Z}^2$ be the projection. Show that $F$ is a local isometry and onto. How many points lie over the images of $(0, 0)$ and $(\frac12, \frac12)$? Is $F$ a covering map?
 2. Let $M$ be complete and not empty, $N$ connected, and $\dim M = \dim N$. Let $F \colon M \to N$ be a smooth map with $|dF v| \ge |v|$ for all $v \in TM$. Show that $N$ is complete and that $F$ is a covering map onto $N$.
 :::

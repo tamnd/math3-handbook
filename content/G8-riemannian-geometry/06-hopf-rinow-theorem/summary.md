@@ -3,8 +3,8 @@ title: Summary
 ---
 
 - A Riemannian manifold is complete if each geodesic runs for all times (@def:hori-complete). The metric $(dx^2 + dy^2)/y^{2a}$ on the half-plane is complete exactly for $a = 1$ (@ex:hori-powers).
-- On a connected $M$ it is equivalent that geodesics from one point run for all times, that closed bounded sets are compact, that the distance is complete, and that $M$ is complete. Then each two points have a shortest geodesic (@thm:hori-hopf-rinow).
-- Complete are: homogeneous manifolds (@prop:hori-homogeneous), closed submanifolds of complete ones (@prop:hori-submanifold), and all coverings of complete ones (@cor:hori-covering-complete). The test @prop:hori-divergent uses the length of curves that leave each compact set.
+- For connected $M$ these are equivalent: the geodesics from one point run for all times; closed bounded sets are compact; the distance is complete; $M$ is complete. Then each two points have a shortest geodesic (@thm:hori-hopf-rinow).
+- Complete are: homogeneous manifolds (@prop:hori-homogeneous), closed submanifolds of complete ones (@prop:hori-submanifold), and all coverings of complete ones (@cor:hori-covering-complete). A test is @prop:hori-divergent.
 - The exponential map of a compact connected Lie group is onto (@cor:hori-group-exp).
 - Each metric has a factor that makes it complete, and one that makes it bounded (@thm:hori-nomizu-ozeki).
 - A complete, locally compact length space has compact closed balls and shortest curves (@thm:hori-cohn-vossen).

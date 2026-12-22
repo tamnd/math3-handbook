@@ -4,7 +4,7 @@ title: First consequences
 
 ## Which manifolds are complete
 
-A compact manifold is complete. If it is connected, each two of its points are joined by a shortest geodesic. The next result covers many manifolds that are not compact.
+A compact connected manifold is complete, so each two points have a shortest geodesic. Many manifolds that are not compact are complete too.
 
 ::: proposition prop:hori-homogeneous (Homogeneous manifolds)
 Each homogeneous Riemannian manifold $M$ is complete.
@@ -24,15 +24,15 @@ Let $M$ be a complete Riemannian manifold, and let $N \subseteq M$ be an embedde
 A component of $N$ is closed in $N$, so it is closed in $M$. Hence we may take $N$ and $M$ connected. A curve in $N$ is a curve in $M$ of the same length, so $d_M \le d_N$ on $N$. Let $(x_k)$ be a Cauchy sequence for $d_N$. It is one for $d_M$, so it has a limit $x \in M$. Since $N$ is closed, $x \in N$. The topology of $N$ is the one that $M$ induces, and $d_N$ gives it (@thm:tlie-distance-metrizes). So $d_N(x_k, x) \to 0$. By @thm:hori-hopf-rinow $N$ is complete.
 :::
 
-So each closed surface in $\mathbb{R}^3$ is complete, for example a paraboloid or a hyperboloid. The converse fails (@exr:hori-closed-subset).
+So a paraboloid in $\mathbb{R}^3$ is complete. The converse fails (@exr:hori-closed-subset).
 
-The next test does not need the geodesics. A curve $c \colon [0, \infty) \to M$ leaves each compact set if for each compact $K \subseteq M$ there is a time $T$ with $c(t) \notin K$ for $t \ge T$.
+A curve $c \colon [0, \infty) \to M$ leaves each compact set if for each compact $K \subseteq M$ there is a time $T$ with $c(t) \notin K$ for $t \ge T$.
 
 ::: proposition prop:hori-divergent (Curves that leave each compact set)
 A connected Riemannian manifold $M$ is complete exactly if each piecewise smooth curve $c \colon [0, \infty) \to M$ that leaves each compact set has infinite length.
 :::
 
-The idea is that a curve of finite length stays in a closed ball. In the other direction, a geodesic that stops leaves each compact set, and it has finite length. @exr:hori-divergent asks for the details.
+A curve of finite length stays in a closed ball. Conversely, a geodesic that stops leaves each compact set and has finite length. @exr:hori-divergent asks for the details.
 
 ## Compact Lie groups
 
@@ -49,12 +49,12 @@ Each left-invariant metric on $SL(2, \mathbb{R})$ is complete by @prop:hori-homo
 $$ g = \begin{pmatrix} -2 & 0 \\ 0 & -\frac12 \end{pmatrix} , $$
 and suppose that $g = \exp(X)$. Then $h = \exp(\frac12 X)$ is a real matrix with $h^2 = g$. It commutes with $g$, and $g$ is diagonal with two different eigenvalues, so $h$ is diagonal. Its first entry $a$ satisfies $a^2 = -2$, which is not possible.
 
-So for no left-invariant metric all geodesics through $1$ are one-parameter groups. In particular no metric on this group is bi-invariant, which agrees with @exr:rmet-sl2.
+So for no left-invariant metric all geodesics through $1$ are one-parameter groups. In particular the group has no bi-invariant metric, as in @exr:rmet-sl2.
 :::
 
 ## A factor that makes a metric complete
 
-A factor $e^{2u}$ in front of the metric can move the missing points to infinity. In @ex:hori-powers the factor $1/y^2$ does this on the lower side of the flat half-plane.
+A factor in front of the metric can move the missing points to infinity, as $1/y^2$ does for the flat half-plane in @ex:hori-powers. @fig:hori-conformal shows this for the disc.
 
 ::: theorem thm:hori-nomizu-ozeki (Nomizu and Ozeki)
 Let $(M, g)$ be a connected Riemannian manifold.
@@ -80,11 +80,11 @@ So each two points have a distance less than $2$ for $f^2 g$.
 :::
 
 ::: figure fig:hori-conformal {fig=g8-hori-conformal width=1.0}
-The unit disc with two metrics. A dot marks each length $1$ on the eight rays from the centre. (a) The metric of the plane. The first dot would lie on the boundary, so each ray stops after the length $1$. The circle has the radius $\frac12$. (b) The metric $4|dx|^2/(1 - |x|^2)^2$, with the circles at the distances $1$, $2$, $3$ and $4$ from the centre. Each ray has infinite length.
+The unit disc with two metrics. A dot marks each length $1$ on the eight rays from the centre. (a) The metric of the plane. Each ray stops at the length $1$. The circle has the radius $\frac12$. (b) The metric $4|dx|^2/(1 - |x|^2)^2$, with the circles at the distances $1$, $2$, $3$ and $4$ from the centre. Each ray has infinite length.
 :::
 
 ::: example ex:hori-bounded (A bounded metric on the plane)
-On $\mathbb{R}^2$ let $g = |dx|^2/(1 + |x|^2)^2$. A ray from $0$ has the length $\int_0^\infty \frac{ds}{1 + s^2} = \frac{\pi}{2}$. So each two points have a distance less than $\pi$, and $g$ is not complete: the ray is a geodesic that stops after the time $\frac{\pi}{2}$. By @prop:tlie-round-metric, $4g$ is the round metric of the unit sphere in the stereographic chart. So $(\mathbb{R}^2, g)$ is the sphere of radius $\frac12$ without one point, and the largest distances are in fact at most $\frac{\pi}{2}$. The point at infinity is the missing point.
+On $\mathbb{R}^2$ let $g = |dx|^2/(1 + |x|^2)^2$. A ray from $0$ is a geodesic, up to the parameter, of the length $\int_0^\infty \frac{ds}{1 + s^2} = \frac{\pi}{2}$. So each two points have a distance less than $\pi$, and $g$ is not complete. By @prop:tlie-round-metric, $4g$ is the round metric of the unit sphere in the stereographic chart. So $(\mathbb{R}^2, g)$ is the sphere of radius $\frac12$ without one point.
 :::
 
 ::: check chk:hori-consequences

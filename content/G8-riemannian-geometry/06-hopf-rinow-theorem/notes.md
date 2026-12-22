@@ -8,7 +8,7 @@ Hopf and Rinow proved their theorem in 1931 for surfaces [@hopfrinow1931]. Cohn-
 
 ## Where it goes
 
-Most theorems of the next chapters start with the words "let $M$ be complete". Chapter 7 shows that a complete manifold with a positive lower bound for $\operatorname{Ric}$ is compact. Chapter 8 uses @thm:hori-covering to show that $\exp_p$ is a covering map for $K \le 0$. It also uses the geodesics of @exr:hori-deck as the axes of isometries. Chapter 10 finds the complete manifolds of constant curvature, and Chapter 12 uses rays and lines on manifolds with $\operatorname{Ric} \ge 0$. G17 studies length spaces that are not manifolds.
+Chapter 7 shows that a complete manifold with a positive lower bound for $\operatorname{Ric}$ is compact. Chapter 8 uses @thm:hori-covering to show that $\exp_p$ is a covering map for $K \le 0$. It also uses the geodesics of @exr:hori-deck as the axes of isometries. Chapter 10 finds the complete manifolds of constant curvature, and Chapter 12 uses rays and lines on manifolds with $\operatorname{Ric} \ge 0$. G17 studies length spaces that are not manifolds.
 
 ## Other books
 

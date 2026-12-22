@@ -1970,6 +1970,8 @@ symbols:
         meaning: the Riemann-Roch space L(D) of a divisor D on a curve, the rational functions f with div f + D >= 0, and 0
       - scope: G8/03-geodesics-exponential-map
         meaning: the length of a piecewise smooth curve c in the Riemannian metric, as L(c)
+      - scope: G8/06-hopf-rinow-theorem
+        meaning: the length of a curve c in a metric space, the supremum over partitions, as L(c)
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -5617,6 +5619,8 @@ symbols:
         meaning: the body in $\mathbb{R}^n$ where the sum of the absolute values of all embeddings is at most $t$, as B_(r_1,r_2)(t)
       - scope: G8/03-geodesics-exponential-map
         meaning: the open ball of radius rho around the point p for the Riemannian distance, as B_rho(p); also the ball in a tangent space
+      - scope: G8/06-hopf-rinow-theorem
+        meaning: the open ball of radius r around the point p of a metric space, as B_r(p); also the ball in a tangent space
   # C1 Numerical Analysis, Chapter 12
   - latex: '\mathcal{S}'
     meaning: the region of absolute stability of a method, the set of z in C for which its solutions of y' = lambda y with h lambda = z stay bounded
@@ -11923,6 +11927,19 @@ symbols:
   - latex: '\vec{H}'
     meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
     concept: mean-curvature-vector
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 6
+  - latex: '\bar{B}_r(p)'
+    meaning: the closed ball of radius r around the point p, the points with a distance of at most r from p
+    concept: hopf-rinow-theorem
+    volume: G8
+  - latex: 'C_\lambda'
+    meaning: the hyperbolic cylinder, the quotient of the hyperbolic plane by the maps z -> lambda^k z
+    concept: closed-geodesic
+    volume: G8
+  - latex: '\operatorname{Iso}(M)'
+    meaning: the isometry group of a Riemannian manifold M
+    concept: isometry-group-riemannian
     volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'

@@ -2,9 +2,7 @@
 title: Maps that keep distances
 ---
 
-An isometry of Riemannian manifolds is a diffeomorphism that keeps the inner products of tangent vectors. So it keeps the lengths of curves and the distances. Now start from the other end. A map keeps all distances, and nobody tells you that it has a derivative. Is it an isometry?
-
-We first compare distances near $p$ with distances in the tangent space.
+An isometry of Riemannian manifolds keeps the lengths of curves and the distances. Now let a map keep all distances, and do not assume that it has a derivative. Is it an isometry? We first compare distances near $p$ with distances in the tangent space.
 
 ::: lemma lem:hori-two-vectors (Two short geodesics)
 Let $M$ be connected, $p \in M$ and $v, w \in T_pM$. Then
@@ -37,17 +35,17 @@ The curve for $sv$ with $0 \le s \le 1$ is $t \mapsto c(st)$, so $A(sv) = sA(v)$
 *$\varphi$ is smooth.* By @eq:hori-conjugate, $\varphi = \exp_{p'} \circ A \circ \exp_p^{-1}$ on the ball $B_\varepsilon(p)$. This is a composition of smooth maps. Its derivative at $p$ is $A$, which keeps inner products. Since $p$ was any point, $\varphi$ is a local isometry. It is bijective, so it is a diffeomorphism.
 :::
 
-The proof uses twice that $\varphi$ is onto. The inverse map shows that the dimensions are equal, and at the end a bijective local isometry is a diffeomorphism. Without this condition the map $x \mapsto (x, 0)$ from $\mathbb{R}$ to $\mathbb{R}^2$ keeps distances and is no isometry.
+The proof uses twice that $\varphi$ is onto: for the equal dimensions, and at the end for the inverse. Without this condition the map $x \mapsto (x, 0)$ from $\mathbb{R}$ to $\mathbb{R}^2$ keeps distances and is no isometry.
 
 ::: pitfall pit:hori-two-isometries (Two meanings of isometric)
-A smooth map $F$ with $|dF v| = |v|$ keeps the lengths of curves. It does not have to keep the distances. The inclusion of the unit circle in the plane is an example. The distance of two antipodal points is $\pi$ on the circle and $2$ in the plane. The covering $\mathbb{R}^2 \to \mathbb{R}^2/\mathbb{Z}^2$ is a local isometry and does not keep distances either.
+A smooth map $F$ with $|dF v| = |v|$ keeps the lengths of curves. It does not have to keep the distances. For example, two antipodal points of the unit circle have the distance $\pi$ on the circle and $2$ in the plane.
 :::
 
 ## The isometry group
 
 The isometries of $M$ with the composition are a group, the **isometry group of a Riemannian manifold**. We write $\operatorname{Iso}(M)$ and use the compact-open topology. For compact $M$ this is the topology of the distance $D(\varphi, \psi) = \max_x d(\varphi(x), \psi(x))$.
 
-Myers and Steenrod proved more [@myerssteenrod1939]. For each connected $M$ the group $\operatorname{Iso}(M)$ is a Lie group, and it acts smoothly on $M$. We state this without a proof. An isometry is known from the image of one point and one orthonormal basis (@thm:rgeo-isometry-rigidity). So the dimension of $\operatorname{Iso}(M)$ is at most $n + \frac{1}{2} n(n - 1) = \frac{1}{2} n(n + 1)$ for $n = \dim M$. The spaces $\mathbb{R}^n$, $S^n$ and $\mathbb{H}^n$ reach this number. The next part has a short proof.
+Without a proof we state that for each connected $M$ the group $\operatorname{Iso}(M)$ is a Lie group that acts smoothly on $M$ [@myerssteenrod1939]. An isometry is known from the image of one point and one orthonormal basis (@thm:rgeo-isometry-rigidity). So the dimension of $\operatorname{Iso}(M)$ is at most $n + \frac{1}{2} n(n - 1) = \frac{1}{2} n(n + 1)$ for $n = \dim M$. The spaces $\mathbb{R}^n$, $S^n$ and $\mathbb{H}^n$ reach this number.
 
 ::: proposition prop:hori-isometry-compact (Compact isometry groups)
 If $M$ is compact and connected, then $\operatorname{Iso}(M)$ is a compact topological group.
@@ -61,7 +59,7 @@ Let $(\varphi_k)$ be a sequence in $\operatorname{Iso}(M)$, and take $\iota \col
 The map $\varphi$ is onto. Let $y \in M$ and $y = \varphi_k(x_k)$. Then $d(y, \varphi(x_k)) \le D(\varphi_k, \varphi) \to 0$. The set $\varphi(M)$ is compact, so $y \in \varphi(M)$. By @thm:hori-myers-steenrod $\varphi$ is an isometry. So each sequence in $\operatorname{Iso}(M)$ has a subsequence with a limit in $\operatorname{Iso}(M)$, and this metric space is compact.
 :::
 
-For example, $\operatorname{Iso}(S^n) = O(n + 1)$ is compact. The group of $\mathbb{R}^n$ contains the translations and is not compact.
+For example, $\operatorname{Iso}(S^n) = O(n + 1)$. The group of $\mathbb{R}^n$ contains the translations and is not compact.
 
 ::: check chk:hori-myers-steenrod
 1. Let $\varphi \colon \mathbb{R}^n \to \mathbb{R}^n$ keep the Euclidean distances and be onto. What does the theorem say, and which formula for $\varphi$ follows?

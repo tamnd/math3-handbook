@@ -3,7 +3,7 @@
 The unit disc with two metrics and eight rays from 0. (a) The metric of the plane, with the circle of radius 1/2. The
 points at the distance 1 are not in the disc. (b) The metric 4|dx|^2/(1 - |x|^2)^2, in which the point at the Euclidean
 radius s has the distance 2 artanh(s) from 0. The circles at the distances 1, 2, 3, 4 have the radii tanh(k/2) =
-0.462, 0.762, 0.905, 0.964. The dots at the distances 1, ..., 6 lie on the rays.
+0.462, 0.762, 0.905, 0.964. The dots at the distances 1, ..., 5 lie on the rays.
 
 The program checks these radii by adding up the length of a ray.
 """
@@ -12,7 +12,7 @@ import math
 
 from mhb.figlib import FULL, figure
 
-R = [math.tanh(k / 2) for k in range(1, 7)]
+R = [math.tanh(k / 2) for k in range(1, 6)]
 assert [round(r, 3) for r in R[:4]] == [0.462, 0.762, 0.905, 0.964]
 for k, r in enumerate(R, 1):
     n = 20000

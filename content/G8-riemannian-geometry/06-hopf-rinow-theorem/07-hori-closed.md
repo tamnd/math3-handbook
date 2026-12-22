@@ -8,7 +8,7 @@ title: Rays, lines and closed geodesics
 Let $M$ be a connected Riemannian manifold. A **geodesic ray** is a geodesic $\gamma \colon [0, \infty) \to M$ of unit speed that is shortest between any two of its points: $d(\gamma(s), \gamma(t)) = |s - t|$ for all $s, t \ge 0$. A **geodesic line** is a geodesic $\gamma \colon \mathbb{R} \to M$ with the same property for all $s, t \in \mathbb{R}$.
 :::
 
-In $\mathbb{R}^n$ and $\mathbb{H}^n$ each geodesic of unit speed is a line. On the cylinder $S^1 \times \mathbb{R}$ a geodesic that turns around the cylinder is not a ray, since after half a turn the other side is shorter. The generators $\{\theta\} \times \mathbb{R}$ are lines. A compact manifold has no ray, because its distance is bounded.
+In $\mathbb{R}^n$ and $\mathbb{H}^n$ each geodesic of unit speed is a line. On the cylinder $S^1 \times \mathbb{R}$ a geodesic that turns around is not a ray, since after half a turn the other side is shorter. The generators $\{\theta\} \times \mathbb{R}$ are lines. A compact manifold has no ray, because its distance is bounded.
 
 ::: proposition prop:hori-ray (Rays exist)
 Let $M$ be complete, connected and not compact. Then a ray starts at each point $p \in M$.
@@ -26,7 +26,7 @@ A line does not have to exist. The manifold has one if it has two ends (@exr:hor
 A **closed geodesic** is a geodesic $\gamma \colon \mathbb{R} \to M$ that is not constant and has a period $T > 0$: $\gamma(t + T) = \gamma(t)$ for all $t$. Its length is the length over the smallest period.
 :::
 
-A closed geodesic has no corner at the point $\gamma(0) = \gamma(T)$. A geodesic loop, which only returns to its start, can have one.
+It has no corner at $\gamma(0) = \gamma(T)$. A geodesic that only returns to its start can have one.
 
 A loop is a continuous map $c \colon [0, 1] \to M$ with $c(0) = c(1)$. Two loops are freely homotopic if there is a homotopy between them that consists of loops. The base point may move. The classes are the free homotopy classes. A class is trivial if it contains a constant loop.
 
@@ -46,7 +46,7 @@ Let $M$ be a compact connected Riemannian manifold, and let $\mathcal{C}$ be a f
 :::
 
 ::: proof
-*Plan: a sequence of loops whose lengths go to the infimum has a limit by Ascoli's theorem. The limit is in the class, and a corner would allow a shorter loop.*
+*Plan: by Ascoli's theorem there is a limit of loops whose lengths go to the infimum. A corner of the limit would allow a shorter loop.*
 
 Take $\delta$ from @lem:hori-near-loops, and let $\ell$ be the infimum of the lengths of the loops of $\mathcal{C}$.
 
@@ -61,14 +61,14 @@ By @lem:hori-near-loops $c$ is freely homotopic to $c_k$ for large $k$, so $c \i
 *No corners.* Extend $c$ to $\mathbb{R}$ with the period $1$. The last inequality still holds. Let $s < t$ with $\ell(t - s) < \frac{\delta}{2}$. We claim that $d(c(s), c(t)) = \ell(t - s)$. If not, replace $c$ on $[s, t]$ by the shortest geodesic from $c(s)$ to $c(t)$, and let $c'$ be the new loop, from $s$ to $s + 1$. On $[s, t]$ both loops stay closer than $\frac{\delta}{2}$ to $c(s)$, so $c'$ is freely homotopic to $c$. The part of $c$ on $[t, s + 1]$ has at most the length $\ell(1 - (t - s))$. So $L(c') < \ell(t - s) + \ell(1 - (t - s)) = \ell$, which contradicts the choice of $\ell$. This proves the claim, and by @lem:hori-metric-geodesic $c$ is a geodesic on $\mathbb{R}$. It has the period $1$ and the speed $\ell > 0$.
 :::
 
-The base point has no special role in the last step, since $s$ can be any time. This is why the limit has no corner there.
+In the last step $s$ can be any time, so the limit has no corner at the base point either.
 
 ::: example ex:hori-torus-classes (Flat tori)
-A loop in $\mathbb{R}^2/\mathbb{Z}^2$ lifts to a curve in $\mathbb{R}^2$ from $x$ to $x + (a, b)$ with $(a, b) \in \mathbb{Z}^2$. A homotopy of loops lifts too, so $(a, b)$ does not change, and it determines the class. The curve has a length of at least $\sqrt{a^2 + b^2}$, with equality for the segment. So the shortest loops of the class $(1, 2)$ are the segments with the direction $(1, 2)$, and their length is $\sqrt5$. @fig:hori-classes shows six classes. Through each point goes one loop of this length, so the shortest loop is not unique.
+A loop in $\mathbb{R}^2/\mathbb{Z}^2$ lifts to a curve in $\mathbb{R}^2$ from $x$ to $x + (a, b)$ with $(a, b) \in \mathbb{Z}^2$. A homotopy of loops lifts too, so $(a, b)$ does not change, and it determines the class. The curve has a length of at least $\sqrt{a^2 + b^2}$, with equality for the segment. So the shortest loops of the class $(1, 2)$ are the segments with the direction $(1, 2)$, and their length is $\sqrt5$. @fig:hori-classes shows six classes. Such a loop goes through each point, so the shortest loop is not unique.
 :::
 
 ::: figure fig:hori-classes {fig=g8-hori-classes width=1.0}
-A shortest loop of six classes $(a, b)$ on the square torus, drawn in the unit square with opposite sides glued. The lengths are $\sqrt{a^2 + b^2}$.
+A shortest loop of six classes $(a, b)$ on the square torus, drawn in the unit square with opposite sides glued.
 :::
 
 ::: example ex:hori-cylinder-geodesic (The hyperbolic cylinder)
@@ -77,10 +77,10 @@ A loop once around the cylinder $C_\lambda$ of @ex:hori-hyperbolic-cylinder lift
 There is no other closed geodesic, up to the parameter. Let $\tilde{\gamma}$ be a lift of a closed geodesic to $\mathbb{H}^2$. Then $\tilde{\gamma}(t + T) = \lambda^k \tilde{\gamma}(t)$ for some $k$, and $k \ne 0$, since $\mathbb{H}^2$ has no closed geodesic. So the image of $\tilde{\gamma}$ is invariant under $z \mapsto \lambda^k z$. A half-circle and a half-line $x = x_0 \ne 0$ are not, so it is the half-line $x = 0$.
 :::
 
-The surface $C_\lambda$ is not compact, and the shortest loop exists. In general it does not.
+The surface $C_\lambda$ is not compact, but the shortest loop exists. In general it does not.
 
 ::: example ex:hori-horn (A class without a shortest loop)
-Let $M = \mathbb{R} \times S^1$ with the metric $dr^2 + e^{-2r} d\theta^2$. It is complete by @exr:rgeo-cylinder. The circle at the height $r$ has the length $2\pi e^{-r}$, which goes to $0$ for $r \to \infty$. All these circles are in one class, which is not trivial. So the infimum of the lengths is $0$, and no loop of the class has the length $0$ (@fig:hori-horn). A sequence of loops with lengths going to the infimum slides to infinity.
+Let $M = \mathbb{R} \times S^1$ with the metric $dr^2 + e^{-2r} d\theta^2$. It is complete by @exr:rgeo-cylinder. The circle at the height $r$ has the length $2\pi e^{-r}$, which goes to $0$ for $r \to \infty$. All these circles are in one class, which is not trivial. So the infimum of the lengths is $0$, and no loop of the class has the length $0$ (@fig:hori-horn).
 :::
 
 ::: figure fig:hori-horn {fig=g8-hori-horn width=0.85}
