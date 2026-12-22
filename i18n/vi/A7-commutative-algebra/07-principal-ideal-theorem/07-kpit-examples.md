@@ -70,7 +70,7 @@ Theo @cor:kpit-local-finite, mọi vành địa phương của một vành Noeth
 
 Cho $k$ là một trường và $A = k[x_1, x_2, x_3, \dots]$, với đếm được vô hạn biến. Chia các biến thành các khối có cỡ $1, 2, 3, \dots$, và cho $\mathfrak{p}_i$ là iđêan sinh bởi khối thứ $i$:
 $$ \mathfrak{p}_1 = (x_1) , \quad \mathfrak{p}_2 = (x_2, x_3) , \quad \mathfrak{p}_3 = (x_4, x_5, x_6) , \quad \dots $$
-Mỗi $\mathfrak{p}_i$ là nguyên tố, và $S = A \setminus \bigcup_i \mathfrak{p}_i$ đóng với phép nhân. Vành $S^{-1}A$ là Noether. Các iđêan tối đại của nó là các iđêan $\mathfrak{p}_i S^{-1}A$, và $\mathfrak{p}_i S^{-1}A$ có độ cao $i$. Vậy $\dim S^{-1}A = \infty$ (@fig:kpit-nagata). Bài tập @exr:kpit-nagata chứng minh các sự kiện này.
+Mỗi $\mathfrak{p}_i$ là nguyên tố, và $S = A \setminus \bigcup_i \mathfrak{p}_i$ đóng với phép nhân. Vành $S^{-1}A$ là Noether. Các iđêan tối đại của nó là các iđêan $\mathfrak{p}_i S^{-1}A$, và $\mathfrak{p}_i S^{-1}A$ có độ cao $i$. Vậy $\dim S^{-1}A = \infty$ (@fig:kpit-nagata). @exr:kpit-nagata chứng minh các sự kiện này.
 
 ::: figure fig:kpit-nagata {fig=a7-kpit-nagata width=0.9}
 Ví dụ của Nagata. Các biến được chia thành các khối có cỡ $1, 2, 3, 4$, và cứ thế tiếp tục. Trên khối thứ $i$ là một xích iđêan nguyên tố có độ dài $i$, kết thúc tại iđêan tối đại sinh bởi khối đó. Mỗi xích đều hữu hạn, nhưng độ dài của chúng không bị chặn.

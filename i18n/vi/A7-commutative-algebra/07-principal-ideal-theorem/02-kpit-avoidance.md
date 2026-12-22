@@ -18,7 +18,7 @@ $$ a = a_1 + a_2 a_3 \cdots a_n \in I . $$
 Tích $a_2 \cdots a_n$ nằm ngoài iđêan nguyên tố $\mathfrak{p}_1$, vì không thừa số nào nằm trong nó, còn $a_1 \in \mathfrak{p}_1$. Vậy $a \notin \mathfrak{p}_1$. Với $j \ge 2$, tích nằm trong $\mathfrak{p}_j$ còn $a_1$ thì không, nên $a \notin \mathfrak{p}_j$.
 :::
 
-Chứng minh dùng việc các $\mathfrak{p}_i$ là nguyên tố. Với các iđêan không nguyên tố, khẳng định sai (@exr:kpit-avoidance-fails). Hình @fig:kpit-avoidance minh họa hai trường hợp.
+Chứng minh dùng việc các $\mathfrak{p}_i$ là nguyên tố. Với các iđêan không nguyên tố, khẳng định sai (@exr:kpit-avoidance-fails). @fig:kpit-avoidance minh họa hai trường hợp.
 
 ::: figure fig:kpit-avoidance {fig=a7-kpit-avoidance width=0.75}
 Tránh nguyên tố. Một iđêan $I$ nằm trong hợp của ba iđêan nguyên tố thì nằm trong một trong số chúng. Trong (a), $I$ không nằm trong iđêan nào trong ba iđêan, nên nó không nằm trong hợp của chúng: một phần tử $a$ nào đó của $I$ tránh được tất cả. Trong (b), $I$ nằm trong $\mathfrak{p}_2$.

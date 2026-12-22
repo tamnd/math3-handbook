@@ -29,7 +29,7 @@ Cho $A$ là $k[x, y]$ địa phương hóa tại $(x, y)$, và $B$ là $k[x, u]$
 
 Đẳng thức xảy ra trong @eq:kpit-fibre khi $\varphi$ có tính đi xuống, cho các iđêan nguyên tố của $B$ và co của chúng về $A$. Chương 12 chứng minh đẳng thức cho các đồng cấu phẳng, vốn có tính đi xuống. Đẳng thức không xảy ra với ánh xạ của @ex:kpit-blow-up, nên ánh xạ này không có tính đi xuống, và do đó nó không phẳng.
 
-Hình @fig:kpit-map tổng hợp các kết quả của chương.
+@fig:kpit-map tổng hợp các kết quả của chương.
 
 ::: figure fig:kpit-map {fig=a7-kpit-map width=0.95}
 Toàn bộ chương trong một hình. Định lý iđêan chính cho tiêu chuẩn phân tích duy nhất và định lý độ cao, và định lý độ cao cho tính hữu hạn của chiều các vành địa phương. Tính tránh nguyên tố và định lý độ cao cho định lý đảo. Từ định lý đảo suy ra chiều của $A[x]$, và cùng với kết quả địa phương, suy ra chặn cho các thớ.

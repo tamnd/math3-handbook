@@ -26,7 +26,7 @@ $$ x_i^r = y_i + a_i x_n , \qquad y_i \in \mathfrak{q} , \ a_i \in A . $$ {#eq:k
 
 Mẹo của @eq:kpit-change đổi $x_1, \dots, x_{n - 1}$ lấy các phần tử $y_i$ của $\mathfrak{q}$, trong khi $\mathfrak{p}$ vẫn là iđêan nguyên tố duy nhất chứa $(y_1, \dots, y_{n - 1}, x_n)$. Chẳng hạn, cho $A = k[x, y]_{(x, y)}$, $\mathfrak{p} = (x, y)$ và $\mathfrak{q} = (y^2 - x^3)$, một iđêan nguyên tố ngay dưới $\mathfrak{p}$, với các phần tử sinh $x_1 = y$ và $x_2 = x$. Khi đó $x \notin \mathfrak{q}$, và $y^2 = (y^2 - x^3) + x^2 \cdot x$ chính là @eq:kpit-change với $r = 2$. Vậy $y_1 = y^2 - x^3$, và $\mathfrak{q}$ là tối tiểu trên phần tử duy nhất này. Do đó $\operatorname{ht}(\mathfrak{q}) \le 1$ và $\operatorname{ht}(\mathfrak{p}) \le 2$.
 
-Hình @fig:kpit-cutting minh họa ý nghĩa hình học. Trên một trường đóng đại số, mỗi phương trình hạ chiều của một thành phần xuống nhiều nhất là một.
+@fig:kpit-cutting minh họa ý nghĩa hình học. Trên một trường đóng đại số, mỗi phương trình hạ chiều của một thành phần xuống nhiều nhất là một.
 
 ::: figure fig:kpit-cutting {fig=a7-kpit-cutting width=0.9}
 Cắt một vật thể bằng các phương trình. Trong (a) là một khối đặc trong $\mathbb{R}^3$, có chiều $3$. Trong (b), phương trình $z = x^2 + y^2$ cắt nó thành một mặt, và trong (c), phương trình thứ hai $z = 1$ cắt mặt đó thành một đường tròn. Theo @thm:kpit-height, mọi iđêan nguyên tố tối tiểu trên $n$ phần tử có độ cao không quá $n$.
