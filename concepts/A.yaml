@@ -6276,6 +6276,107 @@
   home: A7/06-nullstellensatz/07-nlst-jacobson
   prerequisites: [prime-ideal, maximal-ideal]
   mathlib: IsJacobsonRing
+
+# A7 Commutative Algebra, Chapter 7: Krull's principal ideal theorem.
+- id: prime-avoidance
+  term:
+    en: prime avoidance lemma
+    vi: bổ đề tránh nguyên tố
+  forms:
+    en: [prime avoidance]
+    vi: [tránh nguyên tố]
+  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
+  prerequisites: [prime-ideal]
+  mathlib: Ideal.subset_union_prime
+- id: ideal-height
+  term:
+    en: height of an ideal
+    vi: độ cao của một iđêan
+  forms:
+    en: [heights of ideals]
+    vi: [độ cao của iđêan]
+  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
+  prerequisites: [prime-height, minimal-prime-ideal]
+  mathlib: Ideal.height
+- id: krull-principal-ideal-theorem
+  term:
+    en: Krull's principal ideal theorem
+    vi: định lý iđêan chính Krull
+  forms:
+    en: [principal ideal theorem, Hauptidealsatz]
+    vi: [định lý iđêan chính]
+  home: A7/07-principal-ideal-theorem/03-kpit-principal
+  prerequisites: [ideal-height, principal-ideal, noetherian-ring]
+  mathlib: Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes
+- id: krull-height-theorem
+  term:
+    en: Krull's height theorem
+    vi: định lý độ cao Krull
+  home: A7/07-principal-ideal-theorem/04-kpit-height
+  prerequisites: [krull-principal-ideal-theorem]
+  mathlib: Ideal.height_le_spanFinrank
+
+# A7 Commutative Algebra, Chapter 8: completion and the Artin-Rees lemma.
+- id: adic-topology
+  term:
+    en: $I$-adic topology
+    vi: tôpô $I$-adic
+  forms:
+    en: [I-adic topology, adic topology]
+  home: A7/08-completion-artin-rees/02-acmp-topology
+  prerequisites: [ideal]
+  mathlib: Ideal.adicTopology
+- id: stable-filtration
+  term:
+    en: stable $I$-filtration
+    vi: bộ lọc $I$-ổn định
+  forms:
+    en: [stable $I$-filtrations, stable I-filtration, stable I-filtrations, stable filtration, stable filtrations]
+  home: A7/08-completion-artin-rees/02-acmp-topology
+  prerequisites: [adic-topology]
+  mathlib: Ideal.Filtration.Stable
+- id: adic-completion
+  term:
+    en: $I$-adic completion
+    vi: đầy đủ hóa $I$-adic
+  forms:
+    en: [$I$-adic completions, I-adic completion, I-adic completions, adic completion, adic completions]
+  home: A7/08-completion-artin-rees/03-acmp-completion
+  prerequisites: [adic-topology, inverse-limit]
+  mathlib: AdicCompletion
+- id: complete-local-ring
+  term:
+    en: complete local ring
+    vi: vành địa phương đầy đủ
+  forms:
+    en: [complete local rings]
+  home: A7/08-completion-artin-rees/03-acmp-completion
+  prerequisites: [adic-completion, local-ring]
+  mathlib: IsAdicComplete
+- id: rees-algebra
+  term:
+    en: Rees algebra
+    vi: đại số Rees
+  forms:
+    en: [Rees algebras]
+  home: A7/08-completion-artin-rees/04-acmp-artin-rees
+  prerequisites: [noetherian-ring, stable-filtration]
+  mathlib: reesAlgebra
+- id: artin-rees-lemma
+  term:
+    en: Artin-Rees lemma
+    vi: bổ đề Artin-Rees
+  home: A7/08-completion-artin-rees/04-acmp-artin-rees
+  prerequisites: [rees-algebra, noetherian-module]
+  mathlib: Ideal.exists_pow_inf_eq_pow_smul
+- id: krull-intersection-theorem
+  term:
+    en: Krull intersection theorem
+    vi: định lý giao Krull
+  home: A7/08-completion-artin-rees/07-acmp-krull-intersection
+  prerequisites: [artin-rees-lemma, nakayama-lemma]
+  mathlib: Ideal.iInf_pow_smul_eq_bot_of_le_jacobson
+
 # A7 Commutative Algebra, Chapter 9: Hilbert-Samuel functions and the dimension theorem.
 - id: graded-ring
   term:
@@ -6382,45 +6483,6 @@
     en: [Hilbert-Samuel multiplicity]
   home: A7/09-hilbert-samuel/08-hsam-multiplicity
   prerequisites: [hilbert-samuel-polynomial, dimension-theorem-local]
-
-# A7 Commutative Algebra, Chapter 7: Krull's principal ideal theorem.
-- id: prime-avoidance
-  term:
-    en: prime avoidance lemma
-    vi: bổ đề tránh nguyên tố
-  forms:
-    en: [prime avoidance]
-    vi: [tránh nguyên tố]
-  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
-  prerequisites: [prime-ideal]
-  mathlib: Ideal.subset_union_prime
-- id: ideal-height
-  term:
-    en: height of an ideal
-    vi: độ cao của một iđêan
-  forms:
-    en: [heights of ideals]
-    vi: [độ cao của iđêan]
-  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
-  prerequisites: [prime-height, minimal-prime-ideal]
-  mathlib: Ideal.height
-- id: krull-principal-ideal-theorem
-  term:
-    en: Krull's principal ideal theorem
-    vi: định lý iđêan chính Krull
-  forms:
-    en: [principal ideal theorem, Hauptidealsatz]
-    vi: [định lý iđêan chính]
-  home: A7/07-principal-ideal-theorem/03-kpit-principal
-  prerequisites: [ideal-height, principal-ideal, noetherian-ring]
-  mathlib: Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes
-- id: krull-height-theorem
-  term:
-    en: Krull's height theorem
-    vi: định lý độ cao Krull
-  home: A7/07-principal-ideal-theorem/04-kpit-height
-  prerequisites: [krull-principal-ideal-theorem]
-  mathlib: Ideal.height_le_spanFinrank
 
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
