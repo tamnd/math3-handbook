@@ -17,7 +17,7 @@ from mhb.figlib import figure, tint  # noqa: E402
 
 DEG = (-60, -35, 0, 35, 60)
 TH = np.radians(DEG)
-A, B, KAPPA = 0.55, 0.1, -0.02
+A, B, KAPPA = 0.73, 0.4, -0.03
 poly = np.polynomial.polynomial
 # Forms in (z, w) are lists of coefficients by the power of w. The plane i is z sin - w cos = 0.
 a, c = np.array([1.0, 0.0]), np.array([-A, -B])
@@ -27,8 +27,8 @@ for t in TH:
 at = lambda f, z, w: sum(k * z ** (len(f) - 1 - i) * w ** i for i, k in enumerate(f))
 d2 = np.sqrt(-at(D0, 0, 1) / at(c, 0, 1))                          # Delta = -c d^2 where a = 0
 e_ = np.sqrt(-at(D0, B, -A) / B)                                    # Delta = -a e^2 where c = 0
-d = np.array([-0.07, -0.52, d2])
-e1, e2 = -0.16, 0.13
+d = np.array([0.0, -0.46, d2])
+e1, e2 = -0.44, 0.08
 e = np.array([(e_ - e1 * B * -A - e2 * A * A) / B ** 2, e1, e2])
 f4 = poly.polyadd(D0, poly.polyadd(poly.polymul(a, poly.polymul(e, e)), poly.polymul(c, poly.polymul(d, d))))
 f4[np.abs(f4) < 1e-12] = 0
@@ -52,14 +52,14 @@ for i, t in enumerate(TH):
         LINES.append((i, sign * h, m))
 assert len(real_lines(F, (1, 0, 0, 0), (0, 1, 0, 0))) >= 11          # this also checks that there are 27 complex lines
 assert all(abs(m) < 0.7 for _, _, m in LINES)
-R, H = 1.0, 1.45
+R, H = 1.3, 1.8
 place = lambda i, r, h: np.array([r * np.cos(TH[i]), r * np.sin(TH[i]), h])
 
 ALT = ("Five upright planes in pale colours that all contain one thick vertical line, like the pages of an open book. In "
        "each plane two thinner lines in the colour of the plane cross the vertical line in two different points.")
 
 
-@figure("g7-cubs-five-planes", size=(4.6, 3.5), view=(-90, 28), alt=ALT)
+@figure("g7-cubs-five-planes", size=(4.6, 3.6), view=(-90, 28), alt=ALT)
 def five_planes(cv):
     at, eye = cv.camera.project, cv.camera.eye
     halves = sorted(((i, r) for i in range(5) for r in (-R, R)), key=lambda q: place(*q, 0) @ eye)

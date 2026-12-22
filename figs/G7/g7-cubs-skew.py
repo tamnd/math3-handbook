@@ -70,7 +70,7 @@ def skew(cv):
         i = next(i for i in left if not any(behind(cv.camera, segs[j], segs[i]) for j in left if j != i))
         left.remove(i)
         a, b = segs[i]
-        cv.segment(at(a + 0.2 * (b - a)), at(b - 0.13 * (b - a)), color="white", width=5.0)
+        cv.segment(at(a + 0.2 * (b - a)), at(b - 0.13 * (b - a)), color="white", width=3.6)
         cv.segment(at(a), at(b), color="ink" if i == 5 else "series2", width=1.0 if i == 5 else 1.3,
                    dash="dashed" if i == 5 else "solid")
     for i in range(5):

@@ -19,7 +19,7 @@ $$ \alpha(x^3 + y^3) + \gamma(z^3 + w^3) = (x + y + z + w)^3 . $$ {#eq:cubs-real
 It contains the line $x + y = z + w = 0$. A program finds the other lines with the five planes of @sec:cubs-planes. The pairs $(\alpha, \gamma) = (1, 1)$, $(\frac{1}{2}, 3)$, $(2, 5)$, $(5, 5)$ give $27$, $15$, $7$ and $3$ real lines (@fig:cubs-real).
 :::
 
-::: figure fig:cubs-real {fig=g7-cubs-real width=0.95}
+::: figure fig:cubs-real {fig=g7-cubs-real width=0.85}
 Four real cubic surfaces of the family @eq:cubs-real-family with all their real lines: $27$, $15$, $7$ and $3$. Only the part in a ball is drawn.
 :::
 

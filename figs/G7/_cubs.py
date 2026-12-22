@@ -77,17 +77,15 @@ class Surface:
         return ok
 
 
-def loops(f, level):
-    """The curves f = level on the unit grid, closed, with the larger values on the left."""
+def loops(f, level, exact):
+    """The curves f = level on the unit grid, closed, with the larger values on the left. The function exact gives the
+    values between the grid points, and the crossings with the edges of the grid come from a bisection with it."""
     ny, nx = f.shape
     nxt, pos = {}, {}
 
     def cut(p, q):
         k = (p, q) if p < q else (q, p)
-        if k not in pos:
-            a, b = f[k[0][1], k[0][0]], f[k[1][1], k[1][0]]
-            s = (level - a) / (b - a)
-            pos[k] = (k[0][0] + s * (k[1][0] - k[0][0]), k[0][1] + s * (k[1][1] - k[0][1]))
+        pos[k] = None
         return k
 
     up = f >= level
@@ -103,7 +101,17 @@ def loops(f, level):
                     nxt[s] = t
                 else:
                     nxt[t] = s
-    out = []
+    if not pos:
+        return []
+    A, B = np.array(list(pos), float).transpose(1, 0, 2)            # the ends of the edges, A below the level
+    swap = f[A[:, 1].astype(int), A[:, 0].astype(int)] >= level
+    A[swap], B[swap] = B[swap], A[swap]
+    shift = 0.01 * level * (B - A)                                  # so the curves of a jump over many levels are nested
+    for _ in range(7):
+        m = (A + B) / 2
+        high = exact(m[:, 0], m[:, 1]) >= level
+        A, B = np.where(high[:, None], A, m), np.where(high[:, None], m, B)
+    pos, out = dict(zip(pos, (A + B) / 2 + shift)), []
     while nxt:
         k0, k = nxt.popitem()
         P = [pos[k0]]
@@ -139,10 +147,10 @@ LIGHT = (0.35, 0.55, 0.75)              # right, up, to the eye
 BACK, FRONT = 4, 6                      # the numbers of tones of the two sides
 
 
-def shade(S, cam, n):
-    """The tones on a grid of n x n points of the page: 0 outside, then the side with F < 0, then the other side."""
-    e, u = cam.eye, np.linspace(-1.02, 1.02, n)
-    X = u[None, :, None] * cam.right + u[:, None, None] * cam.up
+def tones(S, cam, x, y):
+    """The tones at the points (x, y) of the page: 0 outside, then the side with F < 0, then the other side."""
+    e = cam.eye
+    X = x[..., None] * cam.right + y[..., None] * cam.up
     r = 1 - (X * X).sum(-1)
     t1 = np.where(r > 0, np.sqrt(np.maximum(r, 0)), np.nan)
     t = S.first(X, e, -t1, t1)
@@ -153,16 +161,17 @@ def shade(S, cam, n):
     L = np.array(LIGHT) / np.linalg.norm(LIGHT)
     b = np.clip(N @ (L[0] * cam.right + L[1] * cam.up + L[2] * e), 0, 0.9999)
     v = np.where(side, 1 + BACK + FRONT * b, 1 + BACK * b)
-    return np.where(np.isfinite(t), v, 0.0), u
+    return np.where(np.isfinite(t), v, 0.0)
 
 
 def surface(cv, S, n=260, at=(0, 0), tol=0.13):
     """Draw the surface. The tones are nested regions, and the larger ones come first."""
-    v, u = shade(S, cv.camera, n)
-    v[0], v[-1], v[:, 0], v[:, -1] = 0, 0, 0, 0
+    u = np.linspace(-1.02, 1.02, n)
     step, todo = u[1] - u[0], []
+    exact = lambda x, y: tones(S, cv.camera, u[0] + step * x, u[0] + step * y)
+    v = exact(*np.meshgrid(np.arange(n), np.arange(n)))
     for k in range(1, 1 + BACK + FRONT):
-        for P in loops(v, k + 1e-6):
+        for P in loops(v, k + 1e-6, exact):
             a = area(P)
             if abs(a) > 3:
                 todo.append((abs(a), k if a > 0 else k - 1, P))
