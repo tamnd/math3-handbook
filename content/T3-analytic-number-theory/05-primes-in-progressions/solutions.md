@@ -174,7 +174,23 @@ Notes for the reading. Let $a$ run through the squares and $b$ through the nonsq
 :::
 
 ::: solution exr:anpr-races
-RACES
+The function `RunRace` in `examples/T3/progressions/race.go` is such a program. The test that prints the races has an option for the end. In the folder `examples` run:
+
+```sh
+go test -count=1 -timeout 3h -v -run TestRaces ./T3/progressions -args -upto 100000000
+```
+
+1. There are $5\,761\,455$ primes up to $10^8$. For each $q$ one of them divides $q$ and is in no class of the race.
+
+| $q$ | primes at which a class leads | ties | changes |
+| --- | --- | --- | --- |
+| 3 | class 2: $5\,761\,454$ | 0 | 1 |
+| 4 | class 1: $1\,940$, class 3: $5\,759\,230$ | 284 | 125 |
+| 5 | class 1: $111\,919$, class 2: $2\,822\,658$, class 3: $2\,799\,305$, class 4: $292$ | $27\,280$ | $5\,791$ |
+| 8 | class 3: $1\,702\,523$, class 5: $2\,117\,331$, class 7: $1\,907\,447$ | $34\,153$ | $7\,453$ |
+
+2. Between $10^6$ and $10^8$ the class 1 takes the lead 38 times. All these ranges are between $12\,306\,137$ and $12\,382\,367$. The longest one begins at $12\,361\,513$ and ends at $12\,377\,311$, where the class 3 leads again.
+3. No, not up to $10^8$. The classes 1 and 4 modulo 5 are also classes of squares, but they lead at some primes. So a class of squares can lead, and this result proves nothing for all $x$.
 :::
 
 ::: solution exr:anpr-lean

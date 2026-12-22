@@ -37,7 +37,7 @@ func ClassCount(x, q int) []int {
 }
 ```
 
-The number of steps is $O(x \log\log x)$ for the sieve and does not depend on $q$, and the memory is $O(\sqrt x + H + q)$. A good test is the sum of all $C(a)$ with $\gcd(a, q) = 1$. It must be $\pi(x)$ minus the number of primes $p \le x$ that divide $q$. The value $\pi(x)$ comes from @alg:anpt-prime-count, which does not use a sieve.
+The number of steps is $O(x \log\log x)$ for the sieve and does not depend on $q$, and the memory is $O(\sqrt x + H + q)$. A good test is the sum of all $C(a)$ with $\gcd(a, q) = 1$. It must be $\pi(x)$ minus the number of primes $p \le x$ that divide $q$. The value $\pi(x)$ comes from @alg:anpt-prime-count.
 
 ## The leader
 
@@ -56,7 +56,7 @@ The race of @sec:anpr-races looks at the counts after each prime. A naive progra
 **Output:** the list of the pairs $(p, b)$, the number of primes for each leader, and the number of ties.
 :::
 
-For $q = 4$ and $x = 10^6$ the list has 49 entries. It begins with $(3, 3)$, $(26\,861, 1)$, $(26\,879, 3)$, $(616\,841, 1)$ and $(617\,039, 3)$. A tie between two leads of the same class leaves no trace in it.
+For $q = 4$ and $x = 10^6$ the list has 49 entries. It begins with $(3, 3)$, $(26\,861, 1)$, $(26\,879, 3)$, $(616\,841, 1)$ and $(617\,039, 3)$.
 
 ## The constants
 
@@ -71,7 +71,7 @@ To make the terms smaller, take the primes $p \le y$ out. Their terms $\frac{\ch
 
 Now add over the characters. By orthogonality, for $\gcd(a, q) = 1$
 $$ B(q, a) = \frac{1}{\varphi(q)} \Big( B - \sum_{p \mid q} \frac1p + \sum_{\chi \ne \chi_0} \overline{\chi(a)} \sum_p \frac{\chi(p)}{p} \Big) . $$ {#eq:anpr-b-formula}
-Here $B = 0.2614972128\ldots$ is the constant of Mertens. It belongs to $\chi_0$, since the sum of $\frac1p$ over all $p \nmid q$ is $\log\log x + B - \sum_{p \mid q} \frac1p + O_q(\frac{1}{\log x})$.
+Here $B = 0.2614972128\ldots$ is the constant of Mertens.
 
 | $q$ | $a$ | $B(q, a)$ | $q$ | $a$ | $B(q, a)$ |
 | --- | --- | --- | --- | --- | --- |

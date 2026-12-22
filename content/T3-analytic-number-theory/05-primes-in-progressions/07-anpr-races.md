@@ -36,9 +36,7 @@ $$ \Pi(x; q, a) - \pi(x; q, a) = \frac{N_q(a)}{\varphi(q)} \cdot \frac{\sqrt x}{
 :::
 
 ::: proof
-The left side is the sum of $\frac1k$ over the powers $p^k \le x$ with $k \ge 2$ and $p^k \equiv a$. For $k = 2$ these are the primes $p \le \sqrt x$ with $p^2 \equiv a$, that is, the primes in the $N_q(a)$ classes $b$ with $b^2 \equiv a$. Each such $b$ is prime to $q$. By @thm:anpr-prime-number they contribute
-$$ \frac12 \sum_{b^2 \equiv a} \pi(\sqrt x; q, b) = \frac{N_q(a)}{2 \varphi(q)} \cdot \frac{\sqrt x}{\log \sqrt x} \, (1 + o_q(1)) , $$
-and $\log \sqrt x = \frac12 \log x$. For a fixed $k \ge 3$ there are at most $x^{1/k} \le x^{1/3}$ powers, and only the $k \le \frac{\log x}{\log 2}$ occur. So these terms add at most $\frac{x^{1/3} \log x}{\log 2}$, which is $o\big( \frac{\sqrt x}{\log x} \big)$.
+The left side is the sum of $\frac1k$ over the powers $p^k \le x$ with $k \ge 2$ and $p^k \equiv a$. For $k = 2$ these are the primes $p \le \sqrt x$ with $p^2 \equiv a$, that is, the primes in the $N_q(a)$ classes $b$ with $b^2 \equiv a$. Each such $b$ is prime to $q$. By @thm:anpr-prime-number they contribute $\frac12 \sum_{b^2 \equiv a} \pi(\sqrt x; q, b) = \frac{N_q(a)}{2 \varphi(q)} \cdot \frac{\sqrt x}{\log \sqrt x} \, (1 + o_q(1))$, and $\log \sqrt x = \frac12 \log x$. For a fixed $k \ge 3$ there are at most $x^{1/k} \le x^{1/3}$ powers, and only the $k \le \frac{\log x}{\log 2}$ occur. So these terms add at most $\frac{x^{1/3} \log x}{\log 2}$, which is $o\big( \frac{\sqrt x}{\log x} \big)$.
 :::
 
 Modulo 4 we have $N_4(1) = 2$ and $N_4(3) = 0$. So the squares of primes put $\frac{\sqrt x}{\log x}$ more into the class 1, and nothing into the class 3. In general the sum of $N_q(a)$ over the classes is $\varphi(q)$, so the mean is 1. A class of squares has $N_q(a) \ge 2$ for $q \ge 3$, and the other classes have 0.
@@ -68,9 +66,7 @@ We state three theorems without proof. The first two are about the race modulo 4
 
 *Both lead infinitely often.* Littlewood proved in 1914 that the difference $\pi(x; 4, 3) - \pi(x; 4, 1)$ changes its sign infinitely often [@littlewood1914; @granvillemartin2006].
 
-*The bias.* The theorem of Rubinstein and Sarnak [@rubinsteinsarnak1994] has two hypotheses, and both are open. First, the generalized Riemann hypothesis: all zeros of the functions $L(s, \chi)$ with $0 < \sigma < 1$ have $\sigma = \frac12$. Second, the numbers $\gamma \ge 0$ for which some $L(\frac12 + i\gamma, \chi) = 0$ with a primitive $\chi$ are linearly independent over $\mathbb{Q}$. Under both hypotheses the set $E$ of all $x$ with $\pi(x; 4, 3) > \pi(x; 4, 1)$ has the logarithmic density
-$$ \lim_{X \to \infty} \frac{1}{\log X} \int_{\substack{1 \le x \le X \\ x \in E}} \frac{dx}{x} = 0.9959\ldots $$
-So the class 1 is ahead for a positive share of the time, but this share is small. [@granvillemartin2006] is a survey of such races.
+*The bias.* The theorem of Rubinstein and Sarnak [@rubinsteinsarnak1994] has two hypotheses, and both are open. First, the generalized Riemann hypothesis: all zeros of the functions $L(s, \chi)$ with $0 < \sigma < 1$ have $\sigma = \frac12$. Second, the numbers $\gamma \ge 0$ for which some $L(\frac12 + i\gamma, \chi) = 0$ with a primitive $\chi$ are linearly independent over $\mathbb{Q}$. Under both hypotheses the set $E$ of all $x$ with $\pi(x; 4, 3) > \pi(x; 4, 1)$ has the logarithmic density $\lim_{X \to \infty} \frac{1}{\log X} \int \frac{dx}{x} = 0.9959\ldots$, where the integral is over the $x \le X$ in $E$. So the class 1 is ahead for a positive share of the time, but this share is small. [@granvillemartin2006] is a survey of such races.
 
 *The first prime.* How long must we wait for the first runner of a class? Let $p(q, a)$ be the least prime in the class $a$ modulo $q$, and let $P(q)$ be the greatest $p(q, a)$ with $\gcd(a, q) = 1$.
 

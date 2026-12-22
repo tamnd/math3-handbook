@@ -70,10 +70,7 @@ If $\chi$ is complex, this is @prop:anpr-complex. If $\chi$ is real, then $L(1, 
 
 ## A second proof with Landau's lemma
 
-If we only want $L(1, \chi) \ne 0$ and no bound, there is a shorter way. For $\sigma > 1$ let $F(s) = \zeta(s) L(s, \chi) = \sum r(n) n^{-s}$, with $r(n) \ge 0$.
-Suppose that $L(1, \chi) = 0$. The zero cancels the pole of $\zeta(s)$ at $s = 1$, so $F$ is holomorphic for $\sigma > 0$. Now Landau's lemma (@thm:ands-landau, @rem:ands-landau-use) applies to a series with coefficients $r(n) \ge 0$. It says that the series converges for all $s > 0$. Take $s = \frac12$. By @lem:anpr-positive
-$$ \sum_{n = 1}^\infty \frac{r(n)}{\sqrt n} \ge \sum_{m = 1}^\infty \frac{r(m^2)}{m} \ge \sum_{m = 1}^\infty \frac1m = \infty . $$
-This is a contradiction, so $L(1, \chi) \ne 0$. The squares are again the reason. But the lemma argues by contradiction, and it gives no number.
+If we only want $L(1, \chi) \ne 0$ and no bound, there is a shorter way. For $\sigma > 1$ let $F(s) = \zeta(s) L(s, \chi) = \sum r(n) n^{-s}$, with $r(n) \ge 0$. Suppose that $L(1, \chi) = 0$. The zero cancels the pole of $\zeta(s)$ at $s = 1$, so $F$ is holomorphic for $\sigma > 0$. Now Landau's lemma (@thm:ands-landau, @rem:ands-landau-use) applies to a series with coefficients $r(n) \ge 0$. It says that the series converges for all $s > 0$. Take $s = \frac12$. By @lem:anpr-positive $\sum \frac{r(n)}{\sqrt n} \ge \sum \frac{r(m^2)}{m} \ge \sum \frac1m = \infty$. This is a contradiction, so $L(1, \chi) \ne 0$. The squares are again the reason, but the lemma gives no number.
 
 ::: check chk:anpr-real
 1. Compute $r(45)$ and $r(50)$ for $\chi_{-4}$ from the prime factors, and check them with sums of two squares.

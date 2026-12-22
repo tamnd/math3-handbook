@@ -10,7 +10,7 @@ Multiply all four functions $L(s, \chi)$ modulo 5. For real $s > 1$ the factors 
 | $1.01$ | $80.784$ | $0.792$ | $0.434$ | $27.77$ |
 | $1.001$ | $800.784$ | $0.790$ | $0.431$ | $272.44$ |
 
-The product grows like a constant times $\frac{1}{s - 1}$. If some $L(1, \chi)$ were 0, then it would grow more slowly, or it would tend to 0. The next proposition shows that it cannot tend to 0.
+The product grows like a constant times $\frac{1}{s - 1}$. If some $L(1, \chi)$ were 0, then it would stay bounded, or it would tend to 0. The next proposition shows that it cannot tend to 0.
 
 ::: proposition prop:anpr-complex (At most one zero at the point 1)
 Let $q \ge 1$, and let $P(s) = \prod_\chi L(s, \chi)$ be the product over all characters modulo $q$.

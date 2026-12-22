@@ -6,7 +6,6 @@ A prime above 5 ends with 1, 3, 7 or 9. The table counts the primes up to $x$ by
 
 | $x$ | digit 1 | digit 3 | digit 7 | digit 9 |
 | --- | --- | --- | --- | --- |
-| $10^3$ | 40 | 42 | 46 | 38 |
 | $10^4$ | 306 | 310 | 308 | 303 |
 | $10^5$ | 2 387 | 2 402 | 2 411 | 2 390 |
 | $10^6$ | 19 617 | 19 665 | 19 621 | 19 593 |

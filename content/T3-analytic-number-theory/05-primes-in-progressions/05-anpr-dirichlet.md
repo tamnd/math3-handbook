@@ -42,8 +42,6 @@ $$ \sum_{\substack{n \le x \\ n \equiv a \, (q)}} \frac{\Lambda(n)}{n} = \frac{1
 The powers $p^k$ with $k \ge 2$ contribute at most $\sum_p \frac{\log p}{p(p - 1)}$, which is a finite constant. Without them we have @eq:anpr-dirichlet. The right side is not bounded, so the class has infinitely many primes.
 :::
 
-For $q = 4$ all steps are so explicit that they give numbers.
-
 ::: example ex:anpr-four (The proof for q = 4 in one page)
 Let $\chi = \chi_{-4}$, so $\chi(n) = 1, -1$ for $n \equiv 1, 3 \pmod 4$ and $\chi(n) = 0$ for even $n$.
 
