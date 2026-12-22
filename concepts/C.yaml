@@ -5031,6 +5031,132 @@
     vi: [các rôto bị kích]
   home: C8/11-perturbation-kam/06-kam-standard-map
   prerequisites: [hamiltonian-function]
+
+# C6 Chapter 1 Linear time-invariant systems
+- id: linear-time-invariant-system
+  term:
+    en: linear time-invariant system
+    vi: hệ tuyến tính bất biến theo thời gian
+  forms:
+    en: [LTI system, LTI systems, linear time-invariant systems]
+    vi: [hệ LTI]
+  home: C6/01-lti-systems/01-ltis-opening
+  prerequisites: [linear-map, sequence-space]
+- id: unit-impulse
+  term:
+    en: unit impulse
+    vi: xung đơn vị
+  forms:
+    en: [unit impulses]
+    vi: [các xung đơn vị]
+  home: C6/01-lti-systems/02-ltis-impulse
+  prerequisites: [linear-time-invariant-system]
+- id: impulse-response
+  term:
+    en: impulse response
+    vi: đáp ứng xung
+  forms:
+    en: [impulse responses]
+    vi: [các đáp ứng xung]
+  home: C6/01-lti-systems/02-ltis-impulse
+  prerequisites: [unit-impulse, linear-time-invariant-system]
+- id: convolution-of-sequences
+  term:
+    en: convolution of sequences
+    vi: tích chập của dãy
+  forms:
+    en: [convolutions of sequences]
+    vi: [tích chập các dãy]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [impulse-response, convolution-of-functions]
+- id: causal-system
+  term:
+    en: causal system
+    vi: hệ nhân quả
+  forms:
+    en: [causal systems, causal filter, causal filters]
+    vi: [bộ lọc nhân quả]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [linear-time-invariant-system]
+- id: finite-impulse-response
+  term:
+    en: finite impulse response
+    vi: đáp ứng xung hữu hạn
+  forms:
+    en: [FIR filter, FIR filters]
+    vi: [bộ lọc FIR]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [impulse-response]
+- id: infinite-impulse-response
+  term:
+    en: infinite impulse response
+    vi: đáp ứng xung vô hạn
+  forms:
+    en: [IIR filter, IIR filters]
+    vi: [bộ lọc IIR]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [impulse-response]
+- id: bibo-stability
+  term:
+    en: bounded-input bounded-output stable
+    vi: ổn định đầu vào bị chặn đầu ra bị chặn
+  forms:
+    en: [BIBO stable, BIBO stability]
+    vi: [ổn định BIBO]
+  home: C6/01-lti-systems/04-ltis-stability
+  prerequisites: [convolution-of-sequences]
+- id: frequency-response
+  term:
+    en: frequency response
+    vi: đáp ứng tần số
+  forms:
+    en: [frequency responses]
+    vi: [các đáp ứng tần số]
+  home: C6/01-lti-systems/05-ltis-frequency
+  prerequisites: [impulse-response, fourier-coefficient]
+- id: group-delay
+  term:
+    en: group delay
+    vi: trễ nhóm
+  forms:
+    en: [group delays]
+    vi: [độ trễ nhóm]
+  home: C6/01-lti-systems/06-ltis-delay
+  prerequisites: [frequency-response]
+- id: cross-correlation
+  term:
+    en: cross-correlation
+    vi: tương quan chéo
+  forms:
+    en: [cross-correlations]
+    vi: [hàm tương quan chéo]
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [convolution-of-sequences]
+- id: autocorrelation
+  term:
+    en: autocorrelation
+    vi: tự tương quan
+  forms:
+    en: [autocorrelations]
+    vi: [hàm tự tương quan]
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [cross-correlation]
+- id: white-noise
+  term:
+    en: white noise
+    vi: nhiễu trắng
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [uncorrelated]
+- id: matched-filter
+  term:
+    en: matched filter
+    vi: bộ lọc phối hợp
+  forms:
+    en: [matched filters]
+    vi: [các bộ lọc phối hợp]
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [autocorrelation, white-noise]
+
 # C6 Chapter 2 The sampling theorem
 - id: folding-frequency
   term:

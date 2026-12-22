@@ -15,13 +15,13 @@ Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. 
 1. Cho $f(x) = 1$ với $-\frac12 \le x \le \frac12$ và $f(x) = 0$ với các $x$ khác. Tìm $\hat f(\xi) = \int f(x)\, e^{-2\pi i x \xi}\, dx$ với $\xi \ne 0$ và với $\xi = 0$.
 2. Một hàm liên tục $f \in L^2(\mathbb{R})$ có băng tần giới hạn trong $[-1, 1]$. Các giá trị của nó tại các điểm $n/2$, $n \in \mathbb{Z}$, có xác định $f$ không? Định lý nào nói điều đó, và với $W$ nào?
 3. Tính $A_k = \sum_{n=0}^{3} a_n e^{-2\pi i k n/4}$ với $k = 0, 1, 2, 3$ và các số $(a_0, a_1, a_2, a_3) = (1, 0, 0, 0)$.
-4. Cho $f$ là hàm của câu 1, và cho $g(x) = 1$ với $0 \le x \le 1$ và $g(x) = 0$ với các $x$ khác. Tìm $\int \overline{\hat f(\xi)}\, \hat g(\xi)\, d\xi$ mà không tính $\hat g$. Hãy đọc tích phân này như một tích vô hướng trong $L^2(\mathbb{R})$.
+4. Cho $f$ là hàm của câu 1, và cho $g(x) = 1$ với $0 \le x \le 1$ và $g(x) = 0$ với các $x$ khác. Tìm $\int \overline{\hat f(\xi)}\, \hat g(\xi)\, d\xi$ mà không tính $\hat g$. Hãy đọc tích phân này như một tích trong trong $L^2(\mathbb{R})$.
 
 ## Đại số tuyến tính trên máy tính
 
 5. Tìm số điều kiện theo chuẩn 2 của ma trận đường chéo với các phần tử $4$, $1$ và $\frac12$.
 6. Tìm đường thẳng $y = a + bt$ khớp tốt nhất với các điểm $(0, 1)$, $(1, 2)$ và $(2, 4)$ theo nghĩa bình phương tối thiểu.
-7. Một ma trận đối xứng xác định dương cỡ 100 chỉ có các giá trị riêng 1, 2 và 5. Trong số học chính xác, phương pháp gradient liên hợp đến được nghiệm sau nhiều nhất bao nhiêu bước?
+7. Một ma trận đối xứng xác định dương cỡ 100 chỉ có các trị riêng 1, 2 và 5. Trong số học chính xác, phương pháp gradient liên hợp đến được nghiệm sau nhiều nhất bao nhiêu bước?
 
 ## Xác suất
 
