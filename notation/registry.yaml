@@ -268,6 +268,8 @@ symbols:
         meaning: the orthogonal projection on V_j, as P_j
       - scope: G8/02-levi-civita-connection
         meaning: parallel transport along a curve c for a connection on a vector bundle, as P_c
+      - scope: A10/03-resolutions
+        meaning: 'the term of degree -n of a projective resolution, as P_n'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -1747,6 +1749,8 @@ symbols:
         meaning: the ring of the p-adic integers, the completion of Z at (p)
       - scope: T2/11-p-adic-numbers
         meaning: the ring of the p-adic integers, the closed unit ball of Q_p
+      - scope: A10/03-resolutions
+        meaning: 'the subsheaf of the constant sheaf with stalk 0 outside the open set U, as Z_U'
   - latex: '. \preceq .'
     meaning: a is below b in a partial order
     concept: partial-order
@@ -2032,6 +2036,8 @@ symbols:
         meaning: a Steiner system, as S(t, k, v)
       - scope: A7/13-groebner-bases
         meaning: the S-polynomial of two nonzero polynomials f and g, as S(f, g)
+      - scope: A10/05-ext-tor
+        meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -2575,6 +2581,8 @@ symbols:
         meaning: the energy of a solution of the wave equation at the time t
       - scope: N9/08-energy-methods
         meaning: the energy of a wave at the time t, as E(t)
+      - scope: A10/03-resolutions
+        meaning: 'the injective hull of a module M, as E(M)'
       - scope: G8/03-geodesics-exponential-map
         meaning: the energy of a curve c, half the integral of the square of its speed, as E(c)
   - latex: '\delta(.)'
@@ -2685,6 +2693,8 @@ symbols:
         scope: F3/01-paradoxes-axioms
       - meaning: the covariance function of a process
         scope: P3/13-brownian-motion
+      - scope: A10/05-ext-tor
+        meaning: 'the class of an extension of modules in Ext^1'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -5151,6 +5161,8 @@ symbols:
         meaning: a barrier at a boundary point, a superharmonic function that is 0 there and positive elsewhere
       - scope: P4/10-brownian-construction
         meaning: the excess of the exponent in the Kolmogorov-Chentsov condition
+      - scope: A10/02-long-exact-sequences
+        meaning: 'the Bockstein homomorphism'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -5601,6 +5613,8 @@ symbols:
         meaning: the covariance function K(s, t) of a process
       - scope: P4/13-donsker
         meaning: 'the limit distribution function of the Kolmogorov statistic, as K(a)'
+      - scope: A10/05-ext-tor
+        meaning: 'the Koszul complex of a sequence x_1, ..., x_n of ring elements'
       - scope: G8/04-curvature
         meaning: the sectional curvature of the plane sigma, also written K(u, v) for a basis u, v
   - latex: 'B_{.}'
@@ -7508,6 +7522,8 @@ symbols:
     local:
       - scope: G5
         meaning: the set of homotopy classes of maps from X to Y
+      - scope: A10/02-long-exact-sequences
+        meaning: 'the group of homotopy classes of morphisms from a complex X to a complex Y'
   # G4 Manifolds, Chapter 7
   - latex: '\mathfrak{X}^*(M)'
     meaning: the vector space of the smooth covector fields on a manifold M
@@ -11912,44 +11928,6 @@ symbols:
     meaning: the Hessian of a function f on a Riemannian manifold
     concept: riemannian-hessian
     volume: G8
-  # G8 Riemannian Geometry, Chapter 3
-  - latex: 'UM'
-    meaning: the unit tangent bundle of a Riemannian manifold M, the tangent vectors of length 1
-    concept: geodesic-flow
-    volume: G8
-  - latex: '\exp_p'
-    meaning: the exponential map of a Riemannian manifold at the point p, the end point at the time 1 of the geodesic with the velocity v
-    concept: riemannian-exponential-map
-    volume: G8
-  - latex: '\operatorname{inj}(p)'
-    meaning: the injectivity radius of a Riemannian manifold at the point p
-    concept: injectivity-radius
-    volume: G8
-  # G8 Riemannian Geometry, Chapter 4
-  - latex: 'R_{ijkl}'
-    meaning: the components of the curvature tensor in a chart, <R(d_i, d_j) d_k, d_l>
-    concept: riemann-curvature-tensor
-    volume: G8
-  - latex: '\operatorname{Ric}'
-    meaning: the Ricci curvature, the trace of X -> R(X, Y)Z as a bilinear form in Y and Z
-    concept: ricci-curvature
-    volume: G8
-  - latex: '\operatorname{scal}'
-    meaning: the scalar curvature, the trace of the Ricci curvature
-    concept: scalar-curvature
-    volume: G8
-  - latex: 'h \odot k'
-    meaning: the 4-linear form with the symmetries of a curvature tensor that two symmetric bilinear forms h and k give
-    concept: weyl-curvature-tensor
-    volume: G8
-  - latex: '\mathrm{II}(X, Y)'
-    meaning: the second fundamental form of a submanifold, the normal part of the derivative of Y along X
-    concept: second-fundamental-form-submanifold
-    volume: G8
-  - latex: '\vec{H}'
-    meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
-    concept: mean-curvature-vector
-    volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
     meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
@@ -12023,3 +12001,57 @@ symbols:
     meaning: the dual space of H_0^1(U), the bounded linear functionals on it
     concept: negative-sobolev-space
     volume: N11
+  # A10 Homological Algebra, Chapter 2
+  - latex: '\operatorname{cyl}(.)'
+    meaning: 'the cylinder of a morphism f from A to B of complexes, with A^i + A^(i+1) + B^i in degree i'
+    volume: A10
+  - latex: '{}_nM'
+    meaning: 'the n-torsion of an abelian group M, the elements x with nx = 0'
+    volume: A10
+  # A10 Homological Algebra, Chapter 3
+  - latex: '\Omega_{.}(.)'
+    meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
+    concept: syzygy-module
+    volume: A10
+  # A10 Homological Algebra, Chapter 5
+  - latex: '\beta_{ij}'
+    meaning: 'the graded Betti number of a graded module M, the number of generators of degree j in term i of the minimal graded free resolution'
+    volume: A10
+  # G8 Riemannian Geometry, Chapter 3
+  - latex: 'UM'
+    meaning: the unit tangent bundle of a Riemannian manifold M, the tangent vectors of length 1
+    concept: geodesic-flow
+    volume: G8
+  - latex: '\exp_p'
+    meaning: the exponential map of a Riemannian manifold at the point p, the end point at the time 1 of the geodesic with the velocity v
+    concept: riemannian-exponential-map
+    volume: G8
+  - latex: '\operatorname{inj}(p)'
+    meaning: the injectivity radius of a Riemannian manifold at the point p
+    concept: injectivity-radius
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 4
+  - latex: 'R_{ijkl}'
+    meaning: the components of the curvature tensor in a chart, <R(d_i, d_j) d_k, d_l>
+    concept: riemann-curvature-tensor
+    volume: G8
+  - latex: '\operatorname{Ric}'
+    meaning: the Ricci curvature, the trace of X -> R(X, Y)Z as a bilinear form in Y and Z
+    concept: ricci-curvature
+    volume: G8
+  - latex: '\operatorname{scal}'
+    meaning: the scalar curvature, the trace of the Ricci curvature
+    concept: scalar-curvature
+    volume: G8
+  - latex: 'h \odot k'
+    meaning: the 4-linear form with the symmetries of a curvature tensor that two symmetric bilinear forms h and k give
+    concept: weyl-curvature-tensor
+    volume: G8
+  - latex: '\mathrm{II}(X, Y)'
+    meaning: the second fundamental form of a submanifold, the normal part of the derivative of Y along X
+    concept: second-fundamental-form-submanifold
+    volume: G8
+  - latex: '\vec{H}'
+    meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
+    concept: mean-curvature-vector
+    volume: G8
