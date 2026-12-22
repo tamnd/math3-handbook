@@ -42,7 +42,7 @@ How likely is it that the total gain reaches $\sigma \sqrt n$ at some time up to
 | $n = 1000$ | 0.3134 | 0.3148 | 0.2070 | 0.2142 |
 | Brownian motion | 0.3173 | 0.3173 | 0.2048 | 0.2048 |
 
-The last row belongs to a [[brownian-motion|Brownian motion]] $B$ on $[0, 1]$. Its first number is $\mathbb{P}(\max_{t \le 1} B_t \ge 1)$ from @cor:ctm-maximum. Its second number comes from the arcsine law at $\frac1{10}$, by @prop:dnsk-arcsine below. The rows come closer to it, for both games.
+The last row belongs to a [[brownian-motion|Brownian motion]] $B$ on $[0, 1]$. Its first number is $\mathbb{P}(\max_{t \le 1} B_t \ge 1)$ from @cor:ctm-maximum. Its second number comes from the [[arcsine-law|arcsine law]] at $\frac1{10}$, by @prop:dnsk-arcsine below. The rows come closer to it, for both games.
 
 P3 proved for the steps $\pm 1$ that the values at finitely many times converge (P3, @prop:brown-walk-fdd). It stated without a proof that the whole path converges, for all steps with a finite variance (P3, @prop:brown-donsker). This chapter proves the statement and uses it. The limit does not depend on the law of the steps, so we may compute it with the steps for which it is easiest.
 
