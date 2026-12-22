@@ -53,7 +53,7 @@ Lấy khoảng từ một thời điểm lấy mẫu $t_j$ đến trung điểm 
 
 Biến đổi của $h'$ là $2\pi i \xi\, \hat h(\xi)$ với $|\xi| \le \frac W2$, nên $\lVert h' \rVert \le \pi W \lVert h \rVert$ theo định lý Plancherel. Kết hợp lại, $\lVert h - Vh \rVert \le \delta W \lVert h \rVert$. Cuối cùng, $h = P_W h$ và $P_W$ không làm tăng chuẩn, nên $\lVert h - P_W V h \rVert = \lVert P_W(h - Vh) \rVert \le \delta W \lVert h \rVert$.
 
-Áp dụng điều này cho $h = f - f_k$, hàm này có băng tần giới hạn theo quy nạp. Theo @eq:smpl-iteration, $f - f_{k+1} = h - P_W V h$. Vậy mỗi bước nhân chuẩn của sai số với một số không quá $\delta W$. Chặn tại một điểm là @eq:psum-band-sup.
+Áp dụng điều này cho $h = f - f_k$, hàm này có băng tần giới hạn theo quy nạp. Theo @eq:smpl-iteration, $f - f_{k+1} = h - P_W V h$. Vậy mỗi bước nhân chuẩn của sai số với một số không quá $\delta W$. Cận tại một điểm là @eq:psum-band-sup.
 :::
 
 Vậy mọi khoảng cách giữa hai thời điểm liền nhau phải ngắn hơn $\frac1W$, bước của tốc độ Nyquist. Chương trình `Irregular` trong `examples/C6/sampling/` dùng các hàm có chu kỳ $1$ với các tần số $|k| \le K$. Chứng minh vẫn như vậy, với chuỗi Fourier thay cho phép biến đổi, và với $W = 2K$.

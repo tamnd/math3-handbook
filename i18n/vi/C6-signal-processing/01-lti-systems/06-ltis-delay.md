@@ -47,7 +47,7 @@ $$ \tau(\omega) = \operatorname{Re} \frac{0.9\, e^{-i\omega}}{1 - 0.9\, e^{-i\om
 Tại $\omega = 0$ độ lợi có một điểm dừng, và $\tau(0) = \frac{0.09}{0.01} = 9$. Tại tần số $\frac{2\pi}{100}$ của @ex:ltis-smoothers, trễ nhóm đã giảm xuống $6.51$, trong khi độ trễ pha là $8.07$. Tại $\omega = \pi$, trễ nhóm là $-\frac{0.9}{1.9} \approx -0.47$.
 :::
 
-Để thấy độ trễ trên một sóng mang, nhân $h[n]$ với $e^{i\omega_0 n}$. Phép nhân này dời đáp ứng tần số đi $\omega_0$, nên tại $\omega_0$ bộ lọc mới có độ lợi $1$, pha $0$ và trễ nhóm $9$ (@fig:ltis-delay). Sai số lớn nhất của đường bao đã dời là $0.026$. Chặn của @prop:ltis-group-delay, với $\varepsilon = \frac{1}{40}$, $M = 1$ và $\sum_k k^2 \lvert h[k] \rvert = 171$, là $\frac{171 + 81}{3200} \approx 0.079$.
+Để thấy độ trễ trên một sóng mang, nhân $h[n]$ với $e^{i\omega_0 n}$. Phép nhân này dời đáp ứng tần số đi $\omega_0$, nên tại $\omega_0$ bộ lọc mới có độ lợi $1$, pha $0$ và trễ nhóm $9$ (@fig:ltis-delay). Sai số lớn nhất của đường bao đã dời là $0.026$. Cận của @prop:ltis-group-delay, với $\varepsilon = \frac{1}{40}$, $M = 1$ và $\sum_k k^2 \lvert h[k] \rvert = 171$, là $\frac{171 + 81}{3200} \approx 0.079$.
 
 ::: figure fig:ltis-delay {fig=c6-ltis-delay width=1}
 Một đường bao chậm trên một sóng mang, trước và sau một bộ lọc có trễ nhóm 9 tại tần số đó. Đầu vào là $x[n] = e^{-(n/40)^2/2}\, e^{i\omega_0 n}$ với $\omega_0 = \frac{2\pi}{10}$, và bộ lọc là bộ lọc đệ quy $y[n] = 0.9\, e^{i\omega_0} y[n-1] + 0.1\, x[n]$. Các khung cho thấy phần thực. Đường bao dời đi 9 mẫu, còn sóng mang bên trong không dời.
