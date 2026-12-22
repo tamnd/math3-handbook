@@ -1,0 +1,11 @@
+key: schaefer1955
+type: article
+authors: [Helmut Schaefer]
+title: "Über die Methode der a priori-Schranken"
+journal: "Mathematische Annalen"
+volume: 129
+year: 1955
+pages: 415-416
+doi: 10.1007/BF01362380
+open: false
+note: In German. Derives the Leray-Schauder theorem for x = tT(x) from the fixed point theorem of Schauder, on two pages and without the degree.

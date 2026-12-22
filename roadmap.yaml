@@ -950,7 +950,7 @@ volumes:
     budget: 400
     prerequisites: [N10, N7, P3]
     msc: ["37A", "28D"]
-    status: planned
+    status: writing
   - code: N17
     title: Calculus of Variations
     slug: calculus-of-variations

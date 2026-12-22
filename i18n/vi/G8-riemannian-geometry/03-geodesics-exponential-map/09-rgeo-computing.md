@@ -1,7 +1,7 @@
 ---
 title: "Tính đường trắc địa"
 source: content/G8-riemannian-geometry/03-geodesics-exponential-map/09-rgeo-computing.md
-source_hash: "1f4e161e"
+source_hash: "fc239a6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Phương pháp bắn trên ellipsoid với các bán trục $2$, $1.5$ và $1$, 
 Nửa mặt phẳng là một phép thử, vì @eq:rmet-half-space-distance cho khoảng cách. Từ $(0, 1)$ đến $(1, 1)$, chương trình tìm được độ dài $0.9624236501$. Giá trị chính xác $\operatorname{arcosh} \frac32$ có cùng mười chữ số ấy.
 
 ::: pitfall pit:rgeo-shooting
-Phương pháp bắn tìm ra một đường trắc địa từ $p$ đến $q$, không phải lúc nào cũng là đường ngắn nhất. Vectơ đầu tiên quyết định đó là đường nào. Trên ellipsoid của @fig:rgeo-shooting, chương trình cũng tìm một đường trắc địa đến các tọa độ $(1.9, 1.7 - 2\pi)$ của cùng điểm đó. Đường mà nó tìm được đi vòng qua phía bên kia của mặt và có độ dài $7.3499$. Nếu khoảng cách giữa hai điểm nhỏ hơn $\operatorname{inj}(p)$, thì vectơ với $|v| < \operatorname{inj}(p)$ cho đường cong ngắn nhất (@thm:rgeo-locally-shortest). Tại một vectơ mà đạo hàm của $\exp_p$ không khả nghịch, bước 3 có thể thất bại. Chương 7 nghiên cứu các vectơ này.
+Phương pháp bắn tìm ra một đường trắc địa từ $p$ đến $q$, không phải lúc nào cũng là đường ngắn nhất. Vectơ đầu tiên quyết định đó là đường nào. Trên ellipsoid của @fig:rgeo-shooting, chương trình cũng tìm một đường trắc địa đến các tọa độ $(1.9, 1.7 - 2\pi)$ của cùng điểm đó. Đường mà nó tìm được đi vòng qua phía bên kia của mặt và có độ dài $7.3499$. Nếu khoảng cách giữa hai điểm nhỏ hơn $\operatorname{inj}(p)$, thì vectơ với $|v| < \operatorname{inj}(p)$ cho đường cong ngắn nhất (@thm:rgeo-locally-shortest). Tại một vectơ mà đạo hàm của $\exp_p$ không khả nghịch, bước 3 có thể thất bại. Chương 5 nghiên cứu các vectơ này.
 :::
 
 ::: check chk:rgeo-computing

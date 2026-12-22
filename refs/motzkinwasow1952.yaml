@@ -1,0 +1,11 @@
+key: motzkinwasow1952
+type: article
+authors: [Theodore S. Motzkin, Wolfgang Wasow]
+title: On the approximation of linear elliptic differential equations by difference equations with positive coefficients
+journal: Journal of Mathematics and Physics
+volume: 31
+year: 1952
+pages: 253-259
+doi: 10.1002/sapm1952311253
+open: false
+note: Every uniformly elliptic operator has a scheme with weights that are not negative if the stencil may be wide.

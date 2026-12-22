@@ -148,7 +148,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [A19](A-algebra.md#a19-quiver-representations) | Quiver Representations | A9, A10 | 400 |
 | [A20](A-algebra.md#a20-kac-moody-algebras) | Kac-Moody Algebras | A9 | 400 |
 | [A21](A-algebra.md#a21-representations-of-p-adic-groups) | Representations of p-adic Groups | A11, T5 | 450 |
-| [N11](N-analysis.md#n11-elliptic-equations) | Elliptic Equations | N9 | 450 |
+| [N11](N-analysis.md#n11-elliptic-equations) | Elliptic Equations | N9 | 500 |
 | [N12](N-analysis.md#n12-spectral-theory) | Spectral Theory | N8 | 400 |
 | [N13](N-analysis.md#n13-harmonic-analysis) | Harmonic Analysis | N8 | 450 |
 | [N14](N-analysis.md#n14-operator-algebras) | Operator Algebras | N12 | 450 |
