@@ -14,10 +14,6 @@ The first piece $(x)$ is a prime: it is the ideal of the line. The second piece 
 
 Together, @eq:pdec-opening says that $f \in I$ exactly when $f$ vanishes on the line $x = 0$ and its derivative across the line vanishes at the origin. The line carries an extra point, and this point is not on the line as a set, only as a condition of first order. Geometers call it an *embedded point* (@fig:pdec-opening).
 
-::: figure fig:pdec-opening {fig=a7-pdec-opening width=0.6}
-The zero set of $(x^2, xy)$ is the line $x = 0$, drawn as the vertical axis. The ideal holds one more condition at the origin: the derivative in the direction of the arrow must vanish there. This fat point is the component $(x^2, y)$.
-:::
-
 ## A second decomposition
 
 The pieces are not unique. For every $a \in k$,

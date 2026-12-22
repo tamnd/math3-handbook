@@ -106,7 +106,7 @@ Let $A$ be Noetherian and $I = \mathfrak{q}_1 \cap \dots \cap \mathfrak{q}_r$ a 
 If $(I : x)$ is prime, then it equals its radical, so it is some $\mathfrak{p}_i$ by @thm:pdec-first-uniqueness. Conversely, fix $i$ and pick $x_i \in \bigcap_{j \neq i} \mathfrak{q}_j$ with $x_i \notin \mathfrak{q}_i$. Then $(I : x_i) = (\mathfrak{q}_i : x_i)$ is $\mathfrak{p}_i$-primary by @lem:pdec-colon-primary. By @prop:nart-radical-power it contains $\mathfrak{p}_i^n$ for some $n \ge 1$, so $\mathfrak{p}_i^n x_i \subseteq I$. Take the least such $n$, and $y \in \mathfrak{p}_i^{n - 1} x_i$ with $y \notin I$, where $\mathfrak{p}_i^0 = A$. Then $\mathfrak{p}_i y \subseteq I$, and $y \notin \mathfrak{q}_i$, since $y$ lies in every other $\mathfrak{q}_j$. So $(I : y) = (\mathfrak{q}_i : y)$ is $\mathfrak{p}_i$-primary and contains $\mathfrak{p}_i$. Hence $(I : y) = \mathfrak{p}_i$.
 :::
 
-So for $I = (x^2, xy)$, $\operatorname{Ass}(A/I) = \{(x), (x, y)\}$, as @ex:pdec-ass-xy expected. In $\mathbb{Z}/12$ the theorem recovers @ex:pdec-ass-z12.
+So for $I = (x^2, xy)$, $\operatorname{Ass}(A/I) = \{(x), (x, y)\}$, as @ex:pdec-ass-xy expected. In $\mathbb{Z}/12$ the proposition recovers @ex:pdec-ass-z12.
 
 ::: check chk:pdec-associated
 1. Find $\operatorname{Ass} \mathbb{Z}/8$ and $\operatorname{Ass} (\mathbb{Z} \oplus \mathbb{Z}/6)$.

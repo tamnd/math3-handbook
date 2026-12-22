@@ -1589,6 +1589,9 @@ symbols:
     meaning: the n-th derivative of a function, as f^{(n)}, with f^{(0)} = f
     concept: higher-derivative
     volume: N1
+    local:
+      - scope: A7/04-primary-decomposition
+        meaning: the n-th symbolic power of a prime p, as \mathfrak{p}^{(n)}
   - latex: 'C^{.}'
     meaning: the class of the functions with k continuous derivatives on an interval, as C^k(I); C^{\infty} for all k
     concept: continuously-differentiable
@@ -5642,6 +5645,8 @@ symbols:
     local:
       - scope: A7/03-noetherian-artinian
         meaning: the ideal of the x with xa in P, for an ideal P and a ring element a
+      - scope: A7/04-primary-decomposition
+        meaning: 'the ideal quotient (I : x), the a with ax in I'
   # F7 Type Theory, Chapter 10
   - latex: '\triangle'
     meaning: 'the third sort of the system λU⁻ of Hurkens, with the axiom □ : △'
@@ -8465,6 +8470,11 @@ symbols:
   - latex: '(A, \mathfrak{m}, k)'
     meaning: a local ring A with maximal ideal m and residue field k
     concept: local-ring
+    volume: A7
+  # A7 Commutative Algebra, Chapter 4
+  - latex: '\operatorname{Ass} .'
+    meaning: the set of the associated primes of a module M
+    concept: associated-prime
     volume: A7
   - latex: 'f'
     meaning: the element E_21 of sl_2, with [h, f] = -2f and [e, f] = h

@@ -31,7 +31,7 @@ Let $I = \mathfrak{q}_1 \cap \dots \cap \mathfrak{q}_r$ be a minimal primary dec
 
 ::: proof
 An element $a$ satisfies $ax \in I$ exactly when $ax \in \mathfrak{q}_i$ for every $i$. So $(I : x) = \bigcap_i (\mathfrak{q}_i : x)$. The radical of a finite intersection is the intersection of the radicals, and @lem:pdec-colon-primary gives the radical of each $(\mathfrak{q}_i : x)$. Hence
-$$ \operatorname{rad}(I : x) = \bigcap_{i \,:\, x \notin \mathfrak{q}_i} \mathfrak{p}_i , $$ {#eq:pdec-radical-colon}
+$$ \operatorname{rad}(I : x) = \bigcap_{i \,:\, x \notin \mathfrak{q}_i} \mathfrak{p}_i . $$ {#eq:pdec-radical-colon}
 where an empty intersection means $A$.
 
 Suppose that $\operatorname{rad}(I : x) = \mathfrak{p}$ is prime. Then $\mathfrak{p} \neq A$, so the intersection in @eq:pdec-radical-colon is over a set $T \neq \emptyset$. If $\mathfrak{p}$ contained no $\mathfrak{p}_i$ with $i \in T$, we could pick $a_i \in \mathfrak{p}_i \setminus \mathfrak{p}$ for each $i \in T$. Their product lies in every $\mathfrak{p}_i$ with $i \in T$, so in $\mathfrak{p}$, and this contradicts the primality of $\mathfrak{p}$. So $\mathfrak{p} \supseteq \mathfrak{p}_i$ for some $i \in T$. Also $\mathfrak{p} \subseteq \mathfrak{p}_i$, so $\mathfrak{p} = \mathfrak{p}_i$.
@@ -69,7 +69,15 @@ Input: the exponent vectors of generators $g_1, \dots, g_s$ of a monomial ideal 
 :::
 
 ```go file=examples/A7/primdec/primdec.go region=colon
-@@REGION:colon@@
+q := make([]Mono, len(I))
+for j, g := range I {
+    h := make(Mono, len(g))
+    for i := range g {
+        h[i] = max(g[i]-m[i], 0) // the exponent of x_i in g / gcd(g, m)
+    }
+    q[j] = h
+}
+return Minimalize(q) // a generator 1 means that m lies in I and (I : m) = (1)
 ```
 
 The test of the package runs @thm:pdec-first-uniqueness backwards. For each monomial $m$ that divides the least common multiple of the generators, it computes the radical of $(I : m)$ and keeps the primes. It finds the same primes as the decomposition of @sec:pdec-computing. @exr:pdec-monomial-witness shows that these monomials suffice.

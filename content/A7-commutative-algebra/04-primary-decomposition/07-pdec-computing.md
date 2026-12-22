@@ -27,7 +27,7 @@ Let $\mathfrak{q} = (x_{i_1}^{a_1}, \dots, x_{i_s}^{a_s})$ with distinct variabl
 ::: proof
 A monomial lies in $\mathfrak{q}$ exactly when its exponent of some $x_{i_j}$ is at least $a_j$. For part 2, pick monomials $w_l \in J_l$ outside $\mathfrak{q}$. Their least common multiple lies in every $J_l$. Its exponent of $x_{i_j}$ is the largest exponent of $x_{i_j}$ among the $w_l$, which is less than $a_j$. So it lies outside $\mathfrak{q}$.
 
-For part 1, the radical contains each $x_{i_j}$, and $\mathfrak{p}$ is prime, so $\operatorname{rad}(\mathfrak{q}) = \mathfrak{p}$. Let $B$ be the polynomial ring in the other variables. Every $f$ is $f_0 + f_1$ with $f_0 \in B$ and $f_1 \in \mathfrak{p}$. The class of $f_1$ is nilpotent modulo $\mathfrak{q}$, since $\mathfrak{p}^N \subseteq \mathfrak{q}$ for large $N$. Modulo $\mathfrak{q}$, the monomials of $B$ times the monomials outside $\mathfrak{q}$ in the variables of $\mathfrak{p}$ form a basis over $k$. So if $f_0 \neq 0$, then $f_0 g \in \mathfrak{q}$ forces $g \in \mathfrak{q}$. Now let $f \notin \mathfrak{p}$, so $f_0 \neq 0$, and let $fg \in \mathfrak{q}$. Then $f_0 g \equiv -f_1 g$, so $f_0^N g \equiv (-f_1)^N g \equiv 0$ modulo $\mathfrak{q}$, and $g \in \mathfrak{q}$. So every zero divisor modulo $\mathfrak{q}$ lies in $\mathfrak{p}$ and is nilpotent.
+For part 1, the radical contains each $x_{i_j}$, and $\mathfrak{p}$ is prime, so $\operatorname{rad}(\mathfrak{q}) = \mathfrak{p}$. Let $B$ be the polynomial ring in the other variables. Every $f$ is $f_0 + f_1$ with $f_0 \in B$ and $f_1 \in \mathfrak{p}$. The class of $f_1$ is nilpotent modulo $\mathfrak{q}$, since $\mathfrak{p}^N \subseteq \mathfrak{q}$ for large $N$. The monomials outside $\mathfrak{q}$ in the variables of $\mathfrak{p}$ form a basis of $A/\mathfrak{q}$ as a $B$-module. So $A/\mathfrak{q}$ is free over the domain $B$, and if $f_0 \neq 0$, then $f_0 g \in \mathfrak{q}$ forces $g \in \mathfrak{q}$. Now let $f \notin \mathfrak{p}$, so $f_0 \neq 0$, and let $fg \in \mathfrak{q}$. Then $f_0 g \equiv -f_1 g$, so $f_0^N g \equiv (-f_1)^N g \equiv 0$ modulo $\mathfrak{q}$, and $g \in \mathfrak{q}$. So every zero divisor modulo $\mathfrak{q}$ lies in $\mathfrak{p}$ and is nilpotent.
 :::
 
 The pieces at the leaves need not be minimal. A leaf can contain another leaf, and several leaves can share a radical. So we clean up, as in @sec:pdec-first-uniqueness.
@@ -43,7 +43,24 @@ Input: the exponent vectors of generators of a monomial ideal $I \neq A$ of $A =
 :::
 
 ```go file=examples/A7/primdec/primdec.go region=monomial
-@@REGION:monomial@@
+todo := [][]Mono{Minimalize(I)}
+var pieces [][]Mono
+for len(todo) > 0 {
+    J := todo[len(todo)-1]
+    todo = todo[:len(todo)-1]
+    k := slices.IndexFunc(J, func(g Mono) bool { return len(support([]Mono{g})) >= 2 })
+    if k < 0 {
+        pieces = append(pieces, J) // only powers of variables: J is irreducible
+        continue
+    }
+    m := J[k]
+    i := support([]Mono{m})[0] // the first variable of m
+    u := make(Mono, len(m))    // u = x_i^{m_i}
+    u[i] = m[i]
+    v := slices.Clone(m) // v = m / u, prime to u
+    v[i] = 0
+    todo = append(todo, with(J, u), with(J, v)) // J = (J, u) ∩ (J, v)
+}
 ```
 
 The output is a minimal primary decomposition. The leaves meet in $I$ by @eq:pdec-split, and step 4 keeps the intersection. The leaves are primary by part 1 of @lem:pdec-monomial-pieces, so each group meets in a primary ideal by @lem:pdec-intersection, and the radicals are distinct. Suppose a component contained the intersection of the others. Then every leaf $\mathfrak{q}$ in its group would contain an intersection of leaves from other groups. By part 2 of @lem:pdec-monomial-pieces, $\mathfrak{q}$ would contain one of those leaves, which step 4 rules out.
@@ -56,7 +73,17 @@ Input: a monomial ideal $I \neq A$. Output: the associated primes of $A/I$, each
 :::
 
 ```go file=examples/A7/primdec/primdec.go region=associated
-@@REGION:associated@@
+comps := Decompose(I)
+ass := make([]Prime, len(comps))
+for j, c := range comps {
+    ass[j].Vars = c.Prime // the radical of a component: these depend only on I
+    for _, d := range comps {
+        if len(d.Prime) < len(c.Prime) && subset(d.Prime, c.Prime) {
+            ass[j].Embedded = true // it strictly contains another associated prime
+        }
+    }
+}
+return ass
 ```
 
 By @prop:pdec-ass-decomposition the list is $\operatorname{Ass}(A/I)$, and by @prop:pdec-isolated-minimal the isolated ones are the minimal primes of $I$. For a monomial ideal these minimal primes are also the output of @alg:prsp-components. The test of the package checks the list against the primes among the $\operatorname{rad}(I : m)$, by @alg:pdec-colon.
