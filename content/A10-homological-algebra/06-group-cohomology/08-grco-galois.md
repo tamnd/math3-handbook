@@ -54,6 +54,6 @@ For $n = 2$ and a field of characteristic not $2$ we have $\mu_2 = \{1, -1\} \su
 
 ::: check chk:grco-galois
 1. Let $L = \mathbb{Q}(i)$. Find $c \in L$ with $\sigma(c)/c = (3 + 4i)/5$, where $\sigma$ is the complex conjugation.
-2. Use the proof of @thm:grco-hilbert-90 to show that $H^1(G, L^m) = 0$ for the $G$-module $L^m$.
+2. Let $\mu \subset L^\times$ be the group of all roots of unity in $L$. Which step of the proof of @thm:grco-hilbert-90 fails for $\mu$ in place of $L^\times$?
 3. Why is $H^n(G_k, \mathbb{F}_p) = 0$ for $n \geq 1$ when $k$ is a separably closed field, and also when $k = \mathbb{R}$ and $p$ is odd?
 :::
