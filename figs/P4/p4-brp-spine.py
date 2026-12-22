@@ -29,6 +29,7 @@ def spine(c):
     for v in TREE:
         c.point((X[v], -GEN[v]), color="series1" if v in on else "muted", r=2.4 if v in on else 1.8)
     for j, v in enumerate(SPINE):
-        c.label((X[v] + 0.12, -GEN[v]), f"v_{j}", pos="right", color="series1", halo=True)
+        c.label((X[v], -GEN[v] + (0.08 if j == 0 else 0)), f"v_{j}", pos="above right" if j == 0 else "right", gap=5,
+                color="series1")
     for g in range(5):
         c.label((-0.7, -g), str(g), pos="left", size="footnotesize", color="muted")

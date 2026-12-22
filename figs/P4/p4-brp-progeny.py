@@ -32,9 +32,9 @@ def progeny(a, b):
     for v in TREE:
         a.point((X[v], -GEN[v]), str(v + 1), pos="right", color="series1", lcolor="ink", r=2.4, size="footnotesize")
     a.caption = "the members in the order of the list"
-    b.axes(0, 9, -1, 3, xlabel="j", ylabel="S_j - j", xticks=[3, 6, 9], yticks=[-1, 1, 2, 3], over=0.3)
+    b.axes(0, 10.5, -1, 3, xlabel="j", ylabel="S_j - j", xticks=[3, 6, 9], yticks=[-1, 1, 2, 3], over=0.3)
     b.path([(0, -1), (9, -1)], color="muted", width=0.5, dash="dashed")
     b.path(list(enumerate(WALK)), color="series1", width=1.0)
     b.points(list(enumerate(WALK))[:-1], color="series1", r=1.7)
-    b.point((9, -1), "N = 9", pos="above", color="series2", r=2.2, size="footnotesize")
+    b.point((9, -1), "N = 9", pos="right", color="series2", r=2.2, size="footnotesize")
     b.caption = "the walk"

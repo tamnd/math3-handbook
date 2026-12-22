@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.97pt" height="162.33pt" viewBox="0 0 370.97 162.33">
 <!-- figure p4-brp-critical from figs/P4/p4-brp-critical.py, function critical; fig:brp-critical -->
-<metadata id="m3-figure">{"name": "p4-brp-critical", "source": "figs/P4/p4-brp-critical.py", "function": "critical", "labels": ["fig:brp-critical"], "sha256": "9a353857b94d56edca13ebcf6456058383c70ef3c31a6e5bde82100377515022", "alt": "Two panels. (a) Two rising curves of n P(Z_n &gt; 0) for n from 1 to 1000 on a log scale. One comes close to the dashed level 1, the other to the dashed level 2. (b) Ten bars of width 0.5 for the scaled sizes from 0 to 5, with the falling curve of the density e^{-x}. The bars follow the curve with small deviations."}</metadata>
+<metadata id="m3-figure">{"name": "p4-brp-critical", "source": "figs/P4/p4-brp-critical.py", "function": "critical", "labels": ["fig:brp-critical"], "sha256": "83163db188fa9ed40806f03eeb8c6a4a935a5c22f91692b38bd5c8b8e9db1f92", "alt": "Two panels. (a) Two rising curves of n P(Z_n &gt; 0) for n from 1 to 1000 on a log scale. One comes close to the dashed level 1, the other to the dashed level 2. (b) Ten bars of width 0.5 for the scaled sizes from 0 to 5, with the falling curve of the density e^{-x}. The bars become low as the curve does. The first bar is lower than the curve there, and the second one is higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

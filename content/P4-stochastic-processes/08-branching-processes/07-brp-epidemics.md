@@ -36,7 +36,7 @@ func ReedFrost(n int, p float64, rng *rand.Rand) int {
 The **basic reproduction number** $R_0$ is the mean number of people that one infective person infects when all others are susceptible. In the Reed-Frost model $R_0 = np$.
 :::
 
-@fig:brp-epidemic shows the final sizes of 10 000 simulated epidemics with $n = 1000$. For $R_0 = 0.8$ all are small. For $R_0 = 2$ an epidemic either stays below 25 cases or infects about 800 people. Nothing lies between.
+@fig:brp-epidemic shows the final sizes of 10 000 simulated epidemics with $n = 1000$. For $R_0 = 0.8$ about 97 percent have at most 25 cases, and the largest one has 167. For $R_0 = 2$ an epidemic either stays below 25 cases or infects about 800 people. Nothing lies between.
 
 ::: figure fig:brp-epidemic {fig=p4-brp-epidemic width=1.0 panels=2}
 Final sizes of 10 000 simulated epidemics among $n = 1000$ susceptible people. Each bar collects 25 sizes, and its height is the fraction of the epidemics. (a) For $R_0 = 0.8$ the bars decrease quickly. (b) For $R_0 = 2$ there are two groups: about 0.2 of the epidemics stay below 25 cases, and the others infect 700 to 900 people.

@@ -30,7 +30,7 @@ if __name__ == "__main__":
           "in 700 to 900:", np.mean((high >= 700) & (high <= 900)))
 
 HISTS = [np.histogram(x, bins=np.arange(0, 1001, WIDE) + 0.5)[0] / RUNS for x in (SMALL, LARGE)]
-assert abs(len(low) / RUNS - 0.2032) < 0.012 and low.max() <= 25 and high.min() > 600 and SMALL.max() < 400
+assert abs(len(low) / RUNS - 0.2032) < 0.012 and low.max() <= 25 and high.min() > 600 and SMALL.max() == 167 and abs(HISTS[0][0] - 0.97) < 5e-3
 assert np.mean((high >= 700) & (high <= 900)) > 0.99
 
 ALT = ("Two histograms of final sizes from 0 to 1000. (a) For R_0 = 0.8 the first bar holds almost all epidemics, and "
@@ -42,7 +42,7 @@ ALT = ("Two histograms of final sizes from 0 to 1000. (a) For R_0 = 0.8 the firs
 def epidemic(a, b):
     # the x axis is T/1000, with labels for T
     for p, h, top, ticks, col, name in ((a, HISTS[0], 1.0, [0.5, 1], "series1", "$R_0 = 0.8$"),
-                                        (b, HISTS[1], 0.22, [0.1, 0.2], "series2", "$R_0 = 2$")):
+                                        (b, HISTS[1], 0.32, [0.1, 0.2, 0.3], "series2", "$R_0 = 2$")):
         p.axes(0, 1.0, 0, top, xlabel="T", ylabel="", xticks=[0.25, 0.5, 0.75, 1], xticklabels=["250", "500", "750", "1000"],
                yticks=ticks, over=0.1 if top == 1 else 0.05)
         for i, y in enumerate(h):

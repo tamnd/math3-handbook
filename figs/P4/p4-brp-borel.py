@@ -63,7 +63,7 @@ def borel_law(a, b):
            xticklabels=["1", "10", "10^2", "10^3"], yticks=[-3, -2, -1, 0], yticklabels=["10^{-3}", "10^{-2}", "0.1", "1"],
            over=0.15, origin=(0, lo))
     ns = sorted({int(round(10 ** t)) for t in np.linspace(0, 3, 120)})
-    names = {0.5: ("series3", (0.78, -2.1), "right"), 0.9: ("series4", (2.02, -2.1), "right"),
+    names = {0.5: ("series3", (1.12, -2.1), "right"), 0.9: ("series4", (2.27, -2.1), "right"),
              1.0: ("series1", (2.3, -1.3), "above right"), 1.2: ("series2", (2.3, -0.5), "above")}
     for m, t in TAILS.items():
         pts, col = [], names[m][0]
