@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đa thức được xác định bởi các không điểm và bội của chúng, sai khác một thừa số hằng. Điều đó cũng đúng với một hàm phân hình trên một mặt Riemann compact, nếu ta liệt kê cả các cực điểm. Danh sách các điểm với hệ số nguyên này là ước của hàm. Hình @fig:divl-opening vẽ nó cho hai hàm $x$ và $y$ trên một mặt giống $2$. Không phải danh sách nào có số không điểm bằng số cực điểm cũng thuộc về một hàm. Chương này nghiên cứu ba câu hỏi. Những danh sách nào thuộc về một hàm? Có bao nhiêu hàm có cực điểm không tệ hơn các cực điểm cho trước? Các hàm này ánh xạ mặt vào không gian xạ ảnh ra sao?
+Một đa thức được xác định bởi các không điểm và bội của chúng, sai khác một thừa số hằng. Điều đó cũng đúng với một hàm phân hình trên một mặt Riemann compact, nếu ta liệt kê cả các cực điểm. Danh sách các điểm với hệ số nguyên này là ước của hàm. @fig:divl-opening vẽ nó cho hai hàm $x$ và $y$ trên một mặt giống $2$. Không phải danh sách nào có số không điểm bằng số cực điểm cũng thuộc về một hàm. Chương này nghiên cứu ba câu hỏi. Những danh sách nào thuộc về một hàm? Có bao nhiêu hàm có cực điểm không tệ hơn các cực điểm cho trước? Các hàm này ánh xạ mặt vào không gian xạ ảnh ra sao?
 
 ::: figure fig:divl-opening {fig=g6-divl-opening width=1}
 Mặt $y^2 = x^5 - 1$. Phép quay nửa vòng quanh trục nét đứt là ánh xạ $(x, y) \mapsto (x, -y)$. Nó giữ cố định sáu điểm: điểm $\infty$ và năm điểm $Q_0, \dots, Q_4$ có $y = 0$. (a) Hàm $x$ có các không điểm đơn tại $P_+$ ở mặt trước và $P_-$ ở mặt sau (chấm rỗng), và một cực điểm kép tại $\infty$. (b) Hàm $y$ có các không điểm đơn tại năm điểm $Q_k$ và một cực điểm cấp $5$ tại $\infty$. Số ghi tại $\infty$ là cấp của hàm ở đó.

@@ -83,14 +83,14 @@ lập thành một cơ sở của $L(n \infty)$.
 *Cơ sở.* Theo @eq:divl-hyperelliptic-orders, $x^i$ có cấp chẵn $-2i$ tại $\infty$ và $x^i y$ có cấp lẻ $-2i - 2g - 1$. Vậy các hàm $x^i y^j$ với $j \leq 1$ có cấp khác nhau tại $\infty$. Do đó cấp của một tổ hợp tuyến tính là cấp nhỏ nhất trong các cấp của các số hạng của nó. Một tổ hợp nằm trong $L(n \infty)$ đúng khi mỗi số hạng của nó nằm trong đó. Cùng sự kiện đó chứng tỏ các hàm này độc lập tuyến tính.
 :::
 
-Hình @fig:divl-pole-orders đếm các hàm này với $g = 2$, tức là với $y^2 = x^5 - 1$. Các cấp cực điểm có thể có tại $\infty$ là $2i + 5j$, tức là $0, 2, 4, 5, 6, 7, \dots$, còn các cấp $1$ và $3$ không xuất hiện. Vậy
+@fig:divl-pole-orders đếm các hàm này với $g = 2$, tức là với $y^2 = x^5 - 1$. Các cấp cực điểm có thể có tại $\infty$ là $2i + 5j$, tức là $0, 2, 4, 5, 6, 7, \dots$, còn các cấp $1$ và $3$ không xuất hiện. Vậy
 $$ l(n \infty) = 1, 1, 2, 2, 3, 4, 5 \qquad \text{với } n = 0, 1, \dots, 6 . $$ {#eq:divl-genus-two-dimensions}
 
 ::: figure fig:divl-pole-orders {fig=g6-divl-pole-orders width=0.85}
 Các hàm $x^i y^j$ trên $y^2 = x^5 - 1$ được vẽ thành các điểm $(i, j)$, bên cạnh mỗi điểm là cấp $2i + 5j$ của cực điểm tại $\infty$. Đường xiên là $2i + 5j = 7$. Sáu điểm nằm trên đường đó và bên trái nó là cơ sở $1, x, x^2, x^3, y, xy$ của $L(7 \infty)$.
 :::
 
-Với $n = 3$, chặn của @thm:divl-dimension-bound là $4$, nhưng $l(3 \infty) = 2$. Với $n \geq 2g - 1$, cơ sở @eq:divl-hyperelliptic-basis có $n + 1 - g$ phần tử, nên chặn kia lớn hơn đúng $g$. Bài tập @exr:divl-compute kiểm tra điều này với $g = 2$, và Chương 6 giải thích nó trên mọi mặt compact.
+Với $n = 3$, chặn của @thm:divl-dimension-bound là $4$, nhưng $l(3 \infty) = 2$. Với $n \geq 2g - 1$, cơ sở @eq:divl-hyperelliptic-basis có $n + 1 - g$ phần tử, nên chặn kia lớn hơn đúng $g$. @exr:divl-compute kiểm tra điều này với $g = 2$, và Chương 6 giải thích nó trên mọi mặt compact.
 
 ::: algorithm alg:divl-basis (Một cơ sở của $L(n \infty)$ trên $y^2 = h(x)$)
 Đầu vào: giống $g \geq 1$ của mặt $y^2 = h(x)$ với $\deg h = 2g + 1$, và một số nguyên $n$.

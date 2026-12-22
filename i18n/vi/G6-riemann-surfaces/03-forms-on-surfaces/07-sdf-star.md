@@ -71,7 +71,7 @@ Cho $\omega$ có kiểu $(1, 0)$ và $\eta$ có kiểu $(0, 1)$, cả hai đều
 Dạng $\bar{\eta}$ có kiểu $(1, 0)$, nên $\star \bar{\eta} = - i \bar{\eta}$ cũng có kiểu $(1, 0)$. Tích ngoài của hai dạng kiểu $(1, 0)$ bằng $0$.
 :::
 
-Vậy trên một mặt compact ta có $\Omega(X) \cap \overline{\Omega(X)} = 0$, và tổng $\Omega(X) \oplus \overline{\Omega(X)}$ gồm các dạng đóng. Bài tập @exr:sdf-upper-bound chứng minh rằng không có dạng khác không nào trong tổng này bằng $dF$ với một hàm trơn $F$. Chương 4 chứng minh rằng tổng này lấp đầy toàn bộ đối đồng điều bậc nhất với hệ số phức.
+Vậy trên một mặt compact ta có $\Omega(X) \cap \overline{\Omega(X)} = 0$, và tổng $\Omega(X) \oplus \overline{\Omega(X)}$ gồm các dạng đóng. @exr:sdf-upper-bound chứng minh rằng không có dạng khác không nào trong tổng này bằng $dF$ với một hàm trơn $F$. Chương 4 chứng minh rằng tổng này lấp đầy toàn bộ đối đồng điều bậc nhất với hệ số phức.
 
 ::: example ex:sdf-norms (Chuẩn trên hai mặt)
 Trên $X = \mathbb{C}/\Lambda$, ta có $\| dz \|^2 = 2 \int_X dx \wedge dy$, bằng hai lần diện tích một hình bình hành chu kỳ. Với $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ và $\operatorname{Im}(\omega_2/\omega_1) > 0$, số này bằng $2 \operatorname{Im}(\bar{\omega}_1 \omega_2)$. Vậy chuẩn được cho bởi các chu kỳ, một điều mà Chương 7 mở rộng cho mọi mặt compact.

@@ -26,7 +26,7 @@ Với $|w| < R - \varepsilon$, hàm $z \mapsto \rho_\varepsilon(z - w)$ có giá
 
 $$ P_\varepsilon(w) = \langle \xi, \, \rho_\varepsilon(z - w) \, dx \rangle , \qquad Q_\varepsilon(w) = \langle \xi, \, \rho_\varepsilon(z - w) \, dy \rangle . $$ {#eq:hodg-averages}
 
-Nếu $\xi$ là một dạng trơn $P \, dx + Q \, dy$ trên $D$ thì $P_\varepsilon(w) = \int \rho_\varepsilon(z - w) P(z) \, dA(z)$, tức là trung bình của $P$ trên một đĩa bán kính $\varepsilon$ với trọng số $\rho_\varepsilon$. Hình @fig:hodg-mollify cho thấy những trung bình như vậy.
+Nếu $\xi$ là một dạng trơn $P \, dx + Q \, dy$ trên $D$ thì $P_\varepsilon(w) = \int \rho_\varepsilon(z - w) P(z) \, dA(z)$, tức là trung bình của $P$ trên một đĩa bán kính $\varepsilon$ với trọng số $\rho_\varepsilon$. @fig:hodg-mollify cho thấy những trung bình như vậy.
 
 ::: figure fig:hodg-mollify {fig=g6-hodg-mollify width=0.95}
 Trung bình với một trọng số xuyên tâm, vẽ dọc theo một đường thẳng. (a) Các trọng số $\rho_\varepsilon$ với $\varepsilon = 0.5$, $0.7$ và $1$. (b) Các trung bình của một hàm gồ ghề (nét đứt) với $\varepsilon = 0.25$ (màu xanh lam) và $0.6$ (màu cam). Chúng trơn, và chúng thay đổi theo $\varepsilon$. (c) Các trung bình của hàm điều hòa $\operatorname{Re}(z^3 - z)$ với cùng hai bán kính đó nằm ngay trên chính hàm này, theo định lý giá trị trung bình.

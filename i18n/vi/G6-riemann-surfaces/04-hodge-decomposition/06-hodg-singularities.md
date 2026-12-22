@@ -38,7 +38,7 @@ là chỉnh hình, vì $|a/z| < 1$ và $|b/z| < 1$, và $d\ell = \frac{dz}{z - a
 Với $p$ và $q$ tổng quát, chọn các điểm đôi một khác nhau $p = p_0, p_1, \dots, p_k = q$ sao cho $p_{i-1}$ và $p_i$ nằm trong cùng một đĩa bản đồ. Các điểm như vậy tồn tại vì $X$ liên thông. Cho $\sigma_i$ là một vi phân như trên cho $p_{i-1}$ và $p_i$. Tại $p_i$ với $0 < i < k$, các cực điểm đơn của $\sigma_i$ và $\sigma_{i+1}$ có thặng dư $-1$ và $1$, nên chúng triệt tiêu nhau trong $\sigma_1 + \dots + \sigma_k$.
 :::
 
-Phần thực $\operatorname{Re} v$ trong phần 1 với $n = 1$ là một hàm điều hòa trên $X \setminus \{ p \}$ có dáng điệu giống $\operatorname{Re}(1/z)$ tại $p$. Nó được gọi là một *lưỡng cực*, theo tên thế vị của hai điện tích trái dấu nằm gần nhau. Hàm này tồn tại trên mọi mặt Riemann. Chương 9 dùng nó trên các mặt đơn liên, nơi $\operatorname{Re} v$ là phần thực của một hàm chỉnh hình ngoài $p$. Hình @fig:hodg-opening cho thấy hàm này trên một mặt giống $2$.
+Phần thực $\operatorname{Re} v$ trong phần 1 với $n = 1$ là một hàm điều hòa trên $X \setminus \{ p \}$ có dáng điệu giống $\operatorname{Re}(1/z)$ tại $p$. Nó được gọi là một *lưỡng cực*, theo tên thế vị của hai điện tích trái dấu nằm gần nhau. Hàm này tồn tại trên mọi mặt Riemann. Chương 9 dùng nó trên các mặt đơn liên, nơi $\operatorname{Re} v$ là phần thực của một hàm chỉnh hình ngoài $p$. @fig:hodg-opening cho thấy hàm này trên một mặt giống $2$.
 
 ::: definition def:hodg-second-kind (Vi phân loại hai)
 Một **vi phân loại hai** trên một mặt Riemann là một vi phân phân hình có ít nhất một cực điểm và mọi thặng dư của nó đều bằng $0$.
@@ -63,7 +63,7 @@ hội tụ đều trên các tập compact ngoài $\Lambda$ và thỏa $\zeta' =
 
 $$ v(z) = \zeta(z) - \pi \bar z $$
 
-bất biến dưới $z \mapsto z + 1$ và $z \mapsto z + i$. Nó là một hàm trên xuyến bỏ đi $0$, và $\tau = dv = - \wp(z) \, dz - \pi \, d\bar z$ là điều hòa. Gần $0$, dạng $\tau - d(1/z)$ là điều hòa. Phần chỉnh hình là $\sigma = - \wp \, dz$, một vi phân loại hai. Nó có các chu kỳ $c_1$ và $c_2$, và nó không có dạng $df$ với một hàm $f$ nào trên xuyến. Hình @fig:hodg-second-kind cho thấy các đường mức của $\operatorname{Re} v$.
+bất biến dưới $z \mapsto z + 1$ và $z \mapsto z + i$. Nó là một hàm trên xuyến bỏ đi $0$, và $\tau = dv = - \wp(z) \, dz - \pi \, d\bar z$ là điều hòa. Gần $0$, dạng $\tau - d(1/z)$ là điều hòa. Phần chỉnh hình là $\sigma = - \wp \, dz$, một vi phân loại hai. Nó có các chu kỳ $c_1$ và $c_2$, và nó không có dạng $df$ với một hàm $f$ nào trên xuyến. @fig:hodg-second-kind cho thấy các đường mức của $\operatorname{Re} v$.
 :::
 
 ::: figure fig:hodg-second-kind {fig=g6-hodg-second-kind width=0.55}

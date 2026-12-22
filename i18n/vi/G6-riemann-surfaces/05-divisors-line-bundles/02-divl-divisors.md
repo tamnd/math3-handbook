@@ -102,7 +102,7 @@ Vậy $([a] - [0]) + ([b] - [0]) \sim [a + b] - [0]$.
 *Các điều kiện là đủ.* Cho $D = \sum_a n_a \, [a]$ có bậc $0$. Khi đó $D = \sum_a n_a ([a] - [0])$, và theo bước vừa rồi $D \sim [S(D)] - [0]$. Nếu $S(D) = 0$ thì $D \sim 0$, nên $D$ là ước chính. Cùng công thức đó cho thấy ánh xạ @eq:divl-torus-classes là toàn ánh. Nó là đơn ánh, vì $[a] - [0]$ chỉ là ước chính khi $a = S([a] - [0]) = 0$.
 :::
 
-Vậy trên một xuyến, vật cản duy nhất ngoài bậc là một điểm của chính xuyến đó. Hình @fig:divl-lattice-sum vẽ ba điểm có tổng $0$, các không điểm của một hàm $\alpha + \beta \wp + \gamma \wp'$. Với $g \geq 2$, nhóm $\operatorname{Cl}^0(X)$ lớn hơn $X$. Chương 7 chứng tỏ rằng nó là một xuyến có số chiều phức $g$.
+Vậy trên một xuyến, vật cản duy nhất ngoài bậc là một điểm của chính xuyến đó. @fig:divl-lattice-sum vẽ ba điểm có tổng $0$, các không điểm của một hàm $\alpha + \beta \wp + \gamma \wp'$. Với $g \geq 2$, nhóm $\operatorname{Cl}^0(X)$ lớn hơn $X$. Chương 7 chứng tỏ rằng nó là một xuyến có số chiều phức $g$.
 
 ::: figure fig:divl-lattice-sum {fig=g6-divl-lattice-sum width=0.62}
 Một hình bình hành của $\Lambda$ có tâm tại $0$, và ba điểm $a$, $b$, $c$ với $a + b + c = 0$. Các mũi tên cộng $a$ với $b$, và $c$ là điểm đối xứng của $a + b$ qua gốc tọa độ. Ước $[a] + [b] + [c] - 3 [0]$ là ước chính.

@@ -62,7 +62,7 @@ $$ \frac{1}{\pi} \int_0^{2 \pi} \int_0^R \frac{r \, dr \, d\theta}{(1 + r^2)^2} 
 và nó dần tới $1$ khi $R \to \infty$.
 :::
 
-Vậy $\deg O(1) = 1$, đúng như @eq:divl-degree-od nói. Mêtric này là tự nhiên: trên phân thớ tự nhiên $O(-1)$, vectơ $(z, 1)$ có bình phương độ dài $|z|^2 + 1$ trong $\mathbb{C}^2$, và mêtric đối ngẫu là $h_0$. Mật độ trong @eq:divl-fubini-study là diện tích của mặt cầu đơn vị qua phép chiếu nổi, chia cho tổng diện tích $4 \pi$. Hình @fig:divl-fubini-study vẽ mật độ đó. Mêtric $h_0^n$ trên $O(n)$ có độ cong gấp $n$ lần, nên tích phân của nó bằng $n$.
+Vậy $\deg O(1) = 1$, đúng như @eq:divl-degree-od nói. Mêtric này là tự nhiên: trên phân thớ tự nhiên $O(-1)$, vectơ $(z, 1)$ có bình phương độ dài $|z|^2 + 1$ trong $\mathbb{C}^2$, và mêtric đối ngẫu là $h_0$. Mật độ trong @eq:divl-fubini-study là diện tích của mặt cầu đơn vị qua phép chiếu nổi, chia cho tổng diện tích $4 \pi$. @fig:divl-fubini-study vẽ mật độ đó. Mêtric $h_0^n$ trên $O(n)$ có độ cong gấp $n$ lần, nên tích phân của nó bằng $n$.
 
 ::: figure fig:divl-fubini-study {fig=g6-divl-fubini-study width=0.95}
 (a) Mật độ $1/(\pi (1 + |z|^2)^2)$ dọc trục thực. Trên toàn mặt phẳng, tích phân của nó là $1 = \deg O(1)$. (b) Phần $R^2/(1 + R^2)$ của tích phân trên đĩa $|z| < R$. Đĩa đơn vị, một nửa mặt cầu $\mathbb{P}^1$, nhận phần $\frac{1}{2}$.
