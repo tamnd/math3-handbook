@@ -1,0 +1,9 @@
+title: "Những áp dụng đầu tiên vào phương trình vi phân"
+budget: 26
+concepts: [heat-kernel, wave-equation, poisson-kernel-half-plane, fourier-multiplier, free-schrodinger-equation]
+figures: [n8-fpde-opening, n8-fpde-heat, n8-fpde-heat-solution, n8-fpde-wave, n8-fpde-light-cone, n8-fpde-half-plane, n8-fpde-multiplier, n8-fpde-elliptic, n8-fpde-schrodinger]
+sources: [fourier1822, dalembert1747, poisson1823, tychonoff1935b, kirchhoff1883, schrodinger1926, hormander1983, evans2010, folland1999, steinshakarchi2003a, mathlib2026]
+source: content/N8-fourier-analysis/12-applications-to-differential-equations/chapter.yaml
+source_hash: "c3fb037b"
+translator: agent
+reviewed_by: ""

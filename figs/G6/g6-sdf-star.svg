@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.23pt" height="144.19pt" viewBox="0 0 329.23 144.19">
 <!-- figure g6-sdf-star from figs/G6/g6-sdf-star.py, function plot; fig:sdf-star -->
-<metadata id="m3-figure">{"name": "g6-sdf-star", "source": "figs/G6/g6-sdf-star.py", "function": "plot", "labels": ["fig:sdf-star"], "sha256": "ed22179e82c0e06d66e84553491322a10dea39b096eece467a7ed91af02e15f2", "alt": "Two panels. (a) The quarter plane x, y &gt; 0 with eight points on two quarter circles. At each point a dark arrow points away from 0 and an accent arrow is perpendicular to it, turned counterclockwise; the arrows are longer at the outer points. (b) The upper half plane of w with the images of the points on two half circles. Again a dark arrow points away from 0 and an accent arrow is perpendicular to it, and all have one length."}</metadata>
+<metadata id="m3-figure">{"name": "g6-sdf-star", "source": "figs/G6/g6-sdf-star.py", "function": "plot", "labels": ["fig:sdf-star"], "sha256": "edf71f87e1530c2c5c94024c2fee197ec47b4180947fe57f18944bb2dd00dd8c", "alt": "Two panels. (a) The quarter plane x, y &gt; 0 with eight points on two quarter circles. At each point a dark arrow points away from 0 and an accent arrow is perpendicular to it, turned counterclockwise; the arrows are longer at the outer points. (b) The upper half-plane of w with the images of the points on two half circles. Again a dark arrow points away from 0 and an accent arrow is perpendicular to it, and all have one length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
