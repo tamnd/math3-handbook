@@ -42,7 +42,7 @@ Let $U$ be bounded. Show that the constant function $1$ is not in $W_0^{1,p}(U)$
 :::
 
 ::: exercise exr:esb-lines {level=3}
-Let $u \in L^p(U)$. Show that $u \in W^{1,p}(U)$ if and only if $u$ agrees almost everywhere with a function $\tilde u$ with this property: on almost all lines parallel to each axis, $\tilde u$ is absolutely continuous on every compact interval in $U$, and its classical partial derivatives are in $L^p(U)$. Use smooth $u_j$ with $\lVert u_{j+1} - u_j \rVert_{W^{1,p}(U)} \le 2^{-j}$.
+Let $u \in L^p(U)$. Show that $u \in W^{1,p}(U)$ if and only if $u$ agrees almost everywhere with a function $\tilde u$ with two properties. On almost all lines parallel to each axis $\tilde u$ is absolutely continuous on every compact interval in $U$, and its classical partial derivatives are in $L^p(U)$. Use smooth $u_j$ with $\lVert u_{j+1} - u_j \rVert_{W^{1,p}(U)} \le 2^{-j}$.
 :::
 
 ::: exercise exr:esb-max {level=3}
