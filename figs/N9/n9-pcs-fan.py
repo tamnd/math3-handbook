@@ -34,7 +34,7 @@ def draw(a, b, c, d):
     top = 2.4
     for p in (a, b):
         p.axes(-1.5, 4, 0, top, xlabel="x", ylabel="t", xticks=[1, 2], yticks=[2], over=0.15, halo=("y2",))
-    a.region([(0, 0), (0, top), (top, top)], color="series1", k=0.14)
+    a.polygon([(0, 0), (0, top), (top, top)], fill="series1!14", color="series1", width=0.01)
     for k in range(6):
         x = -1.5 + 0.3 * k
         a.segment((x, 0), (x, top), color="muted", width=0.5)

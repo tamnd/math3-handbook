@@ -32,7 +32,7 @@ ALT = ("The plane with x across and t upward. A thick line starts at x = 1 and g
 def draw(c):
     c.axes(LO, HI, 0, TOP, xlabel="x", ylabel="t", xticks=[1, 2], yticks=[2], over=0.15, halo=("y2",))
     curve = [(shock(2 + 3 * k / 80), 2 + 3 * k / 80) for k in range(81)]
-    c.region([(0, 0), *curve, (0, TOP)], color="series1", k=0.14)
+    c.polygon([(0, 0), *curve, (0, TOP)], fill="series1!14", color="series1", width=0.01)
     for k in range(1, 9):
         s = k / 8                                    # x = s t meets sqrt(2t) at t = 2/s^2
         t = min(TOP, 2 / s ** 2)

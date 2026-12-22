@@ -7,7 +7,7 @@ second scheme does not move the jump from 1 to 0, and that it moves the jump fro
 
 from mhb.figlib import FULL, figure
 
-H, MU, STEPS, N0, N1 = 0.05, 0.5, 80, 40, 80        # the cells are [jH, (j + 1)H] for -N0 <= j < N1
+H, MU, STEPS, N0, N1 = 0.05, 0.5, 80, 20, 100        # the cells are [jH, (j + 1)H] for -N0 <= j < N1
 XS = [(j + 0.5) * H for j in range(-N0, N1)]
 
 
@@ -24,9 +24,9 @@ def wrong(u, j):
     return u[j] - MU * u[j] * (u[j] - u[max(j - 1, 0)])
 
 
-def run(rule, a, b):
+def run(rule, a, b, steps=STEPS):
     u = [a if x < 0 else b for x in XS]
-    for _ in range(STEPS):
+    for _ in range(steps):
         u = [rule(u, j) for j in range(len(u))]
     return u
 
@@ -37,14 +37,16 @@ def front(u, a, b):
 
 
 assert abs(H * MU * STEPS - 2) < 1e-12
-CASES = {(1.0, 0.0): (1.0, 0.0), (1.2, 0.4): (1.6, 0.692 * 2)}
+CASES = {(1.0, 0.0): (1.0, 0.0), (1.2, 0.4): (1.6, 1.36)}
 RES = {}
+speed = (front(run(wrong, 1.2, 0.4, 160), 1.2, 0.4) - front(run(wrong, 1.2, 0.4, 80), 1.2, 0.4)) / (80 * H * MU)
+assert abs(speed - 0.692) < 0.001                  # after the first steps, when the front has its shape
 for (a, b), (exact, other) in CASES.items():
     good, bad = run(godunov, a, b), run(wrong, a, b)
     assert abs((a + b) / 2 * 2 - exact) < 1e-12
     assert abs(front(good, a, b) - exact) < 1e-9
-    assert all(abs(v - (a if x < exact else b)) < 0.05 * (a - b) for x, v in zip(XS, good) if abs(x - exact) > 0.13)
-    assert abs(front(bad, a, b) - other) < 0.01
+    assert all(abs(v - (a if x < exact else b)) < 0.05 * (a - b) for x, v in zip(XS, good) if abs(x - exact) > 0.1)
+    assert abs(front(bad, a, b) - other) < 0.001
     RES[a, b] = exact, good, bad
 
 ALT = ("Two panels with a step at the time 2 as a line, and computed values as dots. (a) The full dots follow the step from 1 "

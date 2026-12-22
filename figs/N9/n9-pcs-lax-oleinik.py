@@ -36,14 +36,15 @@ ALT = ("Three panels with the graph of A over y. The graph has a sharp lowest po
 def draw(*panels):
     names = ("$x = 2.4$", r"$x = 2\sqrt2$", "$x = 3.2$")
     for c, x, name in zip(panels, XS, names):
-        c.axes(-0.9, 5, 0.5, 1.9, xlabel="y", ylabel="A", xticks=[1, x], xticklabels=["1", "x"], yticks=[1],
+        c.axes(-0.9, 5, 0.5, 1.9, xlabel="y", ylabel="A", xticks=[1, x], xticklabels=["1", "x"], yticks=[],
                over=0.15, origin=(0, 0.5), zero="0")
         ys = sorted([-0.9 + 5.9 * k / 200 for k in range(201)] + [0.0, 1.0])
         pts = [(y, action(y, x)) for y in ys if action(y, x) <= 1.9]
         c.segment((-0.9, 1), (5, 1), color="muted", width=0.4, dash="dashed")
         c.path(pts, color="series1", width=1.3)
+        c.label((5, 1), "1", pos="right", size="footnotesize", gap=2)
         low = min(action(0, x), action(x, x))
         for y in (0, x):
             if abs(action(y, x) - low) < 1e-9:
-                c.point((y, action(y, x)), color="accent", r=2.2)
+                c.point((y, action(y, x)), color="series2", r=2.2)
         c.caption = name

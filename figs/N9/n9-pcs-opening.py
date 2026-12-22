@@ -82,4 +82,4 @@ def draw(c):
             c.path(pts, color="muted", width=0.5)
     ts = [END * k / 200 for k in range(201)]
     c.path([(end_of_queue(t), t) for t in ts], color="series1", width=1.6)
-    c.segment((0, 0), (0, 3), color="accent", width=2.6)
+    c.segment((0, 0), (0, 3), color="series2", width=2.6)

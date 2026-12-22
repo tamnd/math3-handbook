@@ -32,7 +32,8 @@ ALT = ("Three panels with the graph of u. At time 0 it is -1 on (-1, 0) and 2 on
 @figure("n9-pcs-n-wave", size=(FULL * 0.9, 1.75), panels=3, share=False, aspect="auto", alt=ALT)
 def draw(*panels):
     for c, t in zip(panels, (0, 2, 8)):
-        c.axes(-5, 6.4, -1.25, 2.2, xlabel="x", ylabel="u", xticks=[-4, 4], yticks=[1, 2], over=0.25, zero="")
+        c.axes(-5, 6.4, -1.25, 2.2, xlabel="x", ylabel="u", xticks=[-4, 4], xticklabels=["" if t == 8 else "-4", "4"],
+               yticks=[1, 2], over=0.25, zero="")
         if t == 0:
             pieces = [[(-5, 0), (-1, 0)], [(-1, -1), (0, -1)], [(0, 2), (1, 2)], [(1, 0), (6.2, 0)]]
         else:
@@ -42,4 +43,6 @@ def draw(*panels):
             c.segment(p[1], q[0], color="series1", width=0.5, dash="dashed")
         for p in pieces:
             c.path(p, color="series1", width=1.5)
+        if t == 8:
+            c.label((-4, 0), "-4", pos="above", size="footnotesize", gap=3)
         c.caption = f"$t = {t}$"

@@ -31,5 +31,5 @@ def draw(c):
     c.label((P[0] + 0.72 * N[0], P[1] + 0.72 * N[1]), "(1, -\\sigma'(t))", pos="right", size="footnotesize", gap=3, halo=True)
     c.point(P, r=1.8)
     c.label((P[0] - 0.55, P[1] + 0.1), "u_-", pos="center")
-    c.label((P[0] + 0.5, P[1] + 0.3), "u_+", pos="center")
+    c.label((P[0] + 0.62, P[1] + 0.1), "u_+", pos="center")
     c.label((curve(2.75), 2.75), "x = \\sigma(t)", pos="right", size="footnotesize", color="series1", gap=4)

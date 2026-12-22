@@ -27,7 +27,7 @@ A test function $\psi \in C^1$ is a limit of mollified functions $\psi * \zeta_\
 This function is called a **rarefaction wave**, or a fan. In such a wave a gas becomes thinner. @fig:pcs-fan compares it with the jump.
 
 ::: figure fig:pcs-fan {fig=n9-pcs-fan width=0.95}
-Two integral solutions of $u_t + uu_x = 0$ with the data $0$ for $x < 0$ and $1$ for $x > 0$, in the $(x, t)$ plane with thin characteristic lines. (a) The fan: $u = \frac xt$ in the shaded wedge $0 < x < t$. (b) The jump along $x = \frac t2$ (thick). The lines begin at the jump. Below each panel is the graph of $u$ at the time $t = 2$.
+Two integral solutions of $u_t + uu_x = 0$ with the data $0$ for $x < 0$ and $1$ for $x > 0$, in the $(x, t)$ plane with thin characteristic lines. (a) The fan: $u = \frac xt$ in the shaded wedge $0 < x < t$. (b) The jump along $x = \frac t2$ (thick). The lines begin at the jump. (c), (d) The graphs of the two solutions at the time $t = 2$.
 :::
 
 There are many more. For each $0 < c < 1$ one can take the fan from $0$ to $c$, then a jump from $c$ to $1$ with the speed $\frac{1 + c}{2}$, which is larger than $c$. Even the data $g = 0$ have infinitely many integral solutions (@exr:pcs-four-pieces). One of them is the slope $v_x$ of the function $v = \min(0, |x| - \frac t2)$ in @ex:phj-two-solutions.
