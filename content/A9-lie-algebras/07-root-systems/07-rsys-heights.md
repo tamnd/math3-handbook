@@ -66,6 +66,14 @@ It is a subgroup of $E$. By (B2) every element of $Q$ is a combination of $\Delt
 
 ## The positive roots of $G_2$
 
+First we show that the roots $\alpha_1$ and $\alpha_2$ of @ex:rsys-g2-coordinates form a base. Take $\gamma = \tfrac13(-1, -4, 5)$.
+
+| $\beta$ | $\alpha_1$ | $\alpha_2$ | $-\varepsilon_1 + \varepsilon_3$ | $-\varepsilon_2 + \varepsilon_3$ | $\varepsilon_1 - 2\varepsilon_2 + \varepsilon_3$ | $-\varepsilon_1 - \varepsilon_2 + 2\varepsilon_3$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| $(\beta, \gamma)$ | $1$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+
+All values are positive integers, so a sum of two positive roots has at least the value $2$. So neither $\alpha_1$ nor $\alpha_2$ is such a sum, and both are in $\Delta(\gamma)$. This base has two elements, so it is $\{\alpha_1, \alpha_2\}$. Since $(\alpha_1, \gamma) = (\alpha_2, \gamma) = 1$, the values are the heights.
+
 ::: example ex:rsys-g2-positive (All positive roots of $G_2$ from two integers)
 Let $\alpha_1$ and $\alpha_2$ be simple with $\langle\alpha_1, \alpha_2\rangle = -1$ and $\langle\alpha_2, \alpha_1\rangle = -3$, as in @ex:rsys-g2-coordinates. By part 2 of @prop:rsys-add-simple we find the roots of height $k + 1$ when we add $\alpha_1$ and $\alpha_2$ to the roots of height $k$. For a root $\beta \neq \alpha_i$ of height $k$, let $r$ and $q$ be the numbers of its string along $\alpha_i$. We know $r$ from the smaller heights, and $q = r - \langle\beta, \alpha_i\rangle$ by @prop:rsys-strings. So $\beta + \alpha_i$ is a root exactly when $r > \langle\beta, \alpha_i\rangle$.
 
@@ -93,6 +101,6 @@ The Hasse diagram of the positive roots of $G_2$, with the height on the left. E
 
 ::: check chk:rsys-heights
 1. Find the positive roots of $A_2$ and $B_2$ with their heights.
-2. The root system of $\mathfrak{sl}_{n+1}$ has the base $\alpha_i = \varepsilon_i - \varepsilon_{i+1}$. What is the height of $\varepsilon_i - \varepsilon_j$ for $i < j$?
+2. The root system of $\mathfrak{sl}_{n+1}$ has the base $\alpha_i = \varepsilon_i - \varepsilon_{i+1}$ (Section 7.9 proves this). What is the height of $\varepsilon_i - \varepsilon_j$ for $i < j$?
 3. Is $2\alpha_1 + 2\alpha_2$ in the root lattice of $G_2$? Is it a root?
 :::

@@ -35,10 +35,25 @@ Let $\Phi$ be a root system in $E$.
 3. The first map does not depend on the choice of $\gamma \in C$, by part 1. Let $C$ be a chamber, $\gamma \in C$ and $\Delta = \Delta(\gamma)$. By the proof of part 2, $C(\Delta)$ is the chamber of $\gamma$, which is $C$. Now let $\Delta$ be a base. In the proof of part 2 we found $\gamma \in C(\Delta)$ with $\Delta(\gamma) = \Delta$. So the first map sends $C(\Delta)$ back to $\Delta$.
 :::
 
-If we fix a base $\Delta$, then $C(\Delta)$ is the fundamental chamber of $\Delta$ (@fig:rsys-chambers-a2). It is the set of solutions of $\ell$ strict inequalities, one for each simple root. The other positive roots give no new condition.
+If we fix a base $\Delta$, then $C(\Delta)$ is the fundamental chamber of $\Delta$ (@fig:rsys-chambers-a2). It is the set of solutions of $\ell$ strict inequalities, one for each simple root. The other positive roots give no new condition. Each of them is a sum of simple roots with coefficients $\geq 0$, so its inner product with $v$ is positive when those of the simple roots are.
 
 ::: figure fig:rsys-chambers-a2 {fig=a9-rsys-chambers-a2 width=0.58}
 The six Weyl chambers of $A_2$. The fundamental chamber of the base $\alpha_1, \alpha_2$ is shaded. Its boundary lies on the mirrors of $\alpha_1$ and $\alpha_2$, and the root $\alpha_1 + \alpha_2$ points along its middle line.
+:::
+
+::: example ex:rsys-a2-sectors (Six sectors and six bases)
+In @fig:rsys-chambers-a2 the root $\alpha_1$ has the direction $0^\circ$ and $\alpha_2$ has $120^\circ$. The mirrors have the directions $30^\circ$, $90^\circ$ and $150^\circ$. So the middle line of each sector points along a root, and we take this root as $\gamma$. The positive roots are $\gamma$ and its two neighbors, and $\gamma$ is their sum. So the neighbors are the base.
+
+| Middle line | $\gamma$ | Base $\Delta(\gamma)$ |
+| --- | --- | --- |
+| $60^\circ$ | $\alpha_1 + \alpha_2$ | $\alpha_1$, $\alpha_2$ |
+| $120^\circ$ | $\alpha_2$ | $\alpha_1 + \alpha_2$, $-\alpha_1$ |
+| $180^\circ$ | $-\alpha_1$ | $\alpha_2$, $-\alpha_1 - \alpha_2$ |
+| $240^\circ$ | $-\alpha_1 - \alpha_2$ | $-\alpha_1$, $-\alpha_2$ |
+| $300^\circ$ | $-\alpha_2$ | $-\alpha_1 - \alpha_2$, $\alpha_1$ |
+| $0^\circ$ | $\alpha_1$ | $-\alpha_2$, $\alpha_1 + \alpha_2$ |
+
+From one row to the next we cross one mirror. The simple root of this mirror changes its sign.
 :::
 
 ::: example ex:rsys-chambers-rank-two (Chambers in the plane)
@@ -49,11 +64,11 @@ The $2m$ roots of $R_m$ have $m$ mirrors, and $m$ lines through $0$ cut the plan
 The twelve Weyl chambers of $G_2$ between its six mirrors, each with the angle $30^\circ$. The fundamental chamber of $\alpha_1, \alpha_2$ is shaded.
 :::
 
-In rank $2$ there are as many chambers as roots. This is an accident of the plane. In $A_3$ there are $12$ roots and $24$ chambers. We can see the $24$ now. The mirrors of $\varepsilon_i - \varepsilon_j$ in $\mathbb{R}^4$ are given by $v_i = v_j$. So a chamber is a set of vectors whose coordinates have a fixed order such as $v_2 > v_4 > v_1 > v_3$, and there are $4! = 24$ orders.
+In rank $2$ there are as many chambers as roots. This is an accident of the plane. Take $A_3$, the root system of $\mathfrak{sl}_4$. Its $12$ roots are $\varepsilon_i - \varepsilon_j$ in the space of vectors of $\mathbb{R}^4$ with coordinate sum $0$ (Section 7.9). It has $24$ chambers. The mirror of $\varepsilon_i - \varepsilon_j$ is given by $v_i = v_j$. So a chamber is a set of vectors whose coordinates have a fixed order such as $v_2 > v_4 > v_1 > v_3$, and there are $4! = 24$ orders. Each order of the coordinates occurs in this space, since we can subtract the mean.
 
 ## Mirrors move chambers
 
-A reflection $s_\alpha$ with $\alpha \in \Phi$ keeps the inner product and maps $\Phi$ to $\Phi$. So it maps regular vectors to regular vectors. It maps a chamber onto a chamber: if $\gamma$ and $\gamma'$ have the same signs against all roots, then $(s_\alpha\gamma, \beta) = (\gamma, s_\alpha\beta)$ and $(s_\alpha\gamma', \beta) = (\gamma', s_\alpha\beta)$ have the same sign for every root $\beta$. In the same way $s_\alpha(\Delta)$ is a base when $\Delta$ is a base.
+A reflection $s_\alpha$ with $\alpha \in \Phi$ keeps the inner product and maps $\Phi$ to $\Phi$. So it maps regular vectors to regular vectors. It also keeps chambers together: if $\gamma$ and $\gamma'$ have the same signs against all roots, then $(s_\alpha\gamma, \beta) = (\gamma, s_\alpha\beta)$ and $(s_\alpha\gamma', \beta) = (\gamma', s_\alpha\beta)$ have the same sign for every root $\beta$. So $s_\alpha$ maps each chamber into a chamber. Since $s_\alpha^2 = 1$, it maps it onto that chamber. In the same way $s_\alpha(\Delta)$ is a base when $\Delta$ is a base.
 
 In @fig:rsys-chambers-a2 the mirrors move the fundamental chamber to all six chambers, one after the other. Is this true in every root system, and can we count the chambers in this way? Chapter 8 answers both questions with the group that the reflections generate, and it explains the numbers $6$, $8$, $12$ and $24$.
 

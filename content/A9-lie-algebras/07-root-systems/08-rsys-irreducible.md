@@ -66,17 +66,21 @@ We show that $I$ is an ideal. Since $L = H \oplus \bigoplus_{\beta \in \Phi} L_\
 
 So $I$ is an ideal. It is not $0$, since $\Phi_1$ is not empty. It is not $L$, since it contains no $L_\beta$ with $\beta \in \Phi_2$. So $L$ is not simple.
 
-*An ideal gives a splitting of $\Phi$.* Let $I$ be an ideal of $L$ with $I \neq 0$ and $I \neq L$, and put $J = I^{\perp}$. By @lem:kill-split, $J$ is an ideal, $L = I \oplus J$ and $[I, J] = 0$. So also $J \neq 0$ and $J \neq L$. Both ideals are preserved by $\operatorname{ad} h$ for $h \in H$. By part 2 of @prop:rtsp-weight-decomposition, $I$ is the direct sum of $I \cap H$ and the spaces $I \cap L_\alpha$, and the same holds for $J$. We compare the parts of weight $\alpha$ in $L = I \oplus J$ and get $L_\alpha = (I \cap L_\alpha) \oplus (J \cap L_\alpha)$. Since $\dim L_\alpha = 1$, the line $L_\alpha$ lies in $I$ or in $J$, and not in both. Let $\Phi_I$ and $\Phi_J$ be the two sets of roots. Then $\Phi$ is their disjoint union.
+*An ideal gives a splitting of $\Phi$.* Let $I$ be an ideal of $L$ with $I \neq 0$ and $I \neq L$, and put $J = I^{\perp}$, the orthogonal space for the Killing form. By @lem:kill-split, $J$ is an ideal, $L = I \oplus J$ and $[I, J] = 0$. So also $J \neq 0$ and $J \neq L$. Both ideals are preserved by $\operatorname{ad} h$ for $h \in H$. By part 2 of @prop:rtsp-weight-decomposition, $I$ is the direct sum of $I \cap H$ and the spaces $I \cap L_\alpha$, and the same holds for $J$. We compare the parts of weight $\alpha$ in $L = I \oplus J$ and get $L_\alpha = (I \cap L_\alpha) \oplus (J \cap L_\alpha)$. Since $\dim L_\alpha = 1$, the line $L_\alpha$ lies in $I$ or in $J$, and not in both. Let $\Phi_I$ and $\Phi_J$ be the two sets of roots. Then $\Phi$ is their disjoint union.
 
 *The two sets are orthogonal.* Let $\alpha \in \Phi_I$ and $\beta \in \Phi_J$. The coroot $h_\alpha$ is in $[L_\alpha, L_{-\alpha}] \subseteq I$, since $L_\alpha \subseteq I$ and $I$ is an ideal. So $[h_\alpha, L_\beta] \subseteq [I, J] = 0$. But $h_\alpha$ acts on $L_\beta$ as $\beta(h_\alpha) = \langle\beta, \alpha\rangle$. So $(\beta, \alpha) = 0$.
 
 *The two sets are not empty.* Suppose that $\Phi_I$ is empty. Then $I \subseteq H$, and every $L_\beta$ is in $J$. For $x \in I$ we get $\beta(x)L_\beta = [x, L_\beta] \subseteq [I, J] = 0$ for all $\beta \in \Phi$. The roots span $H^*$, so $x = 0$ and $I = 0$, a contradiction. In the same way $\Phi_J$ is not empty. So $\Phi$ is reducible.
 :::
 
-The ideal of @eq:rsys-ideal contains with $L_\alpha$ also $L_{-\alpha}$ and $h_\alpha$, so it contains the whole algebra $S_\alpha$. In general, the simple ideals of $L$ correspond to the irreducible parts of $\Phi$ (@exr:rsys-simple-irreducible).
+The ideal of @eq:rsys-ideal contains with $L_\alpha$ also $L_{-\alpha}$ and $h_\alpha$, so it contains the whole algebra $S_\alpha \cong \mathfrak{sl}_2$ of @thm:rtsp-sl2-of-root. In general, the simple ideals of $L$ correspond to the irreducible parts of $\Phi$ (@exr:rsys-simple-irreducible).
 
 ::: example ex:rsys-so4-reducible ($\mathfrak{so}_4$ and $\mathfrak{sl}_3$)
-The four roots of $\mathfrak{so}_4$ form $A_1 \times A_1$, which is reducible. The two parts give the two ideals isomorphic to $\mathfrak{sl}_2$ of @ex:rtsp-so4. The root system $A_2$ is irreducible, so $\mathfrak{sl}_3$ is simple. We did not have to look at a single ideal of $\mathfrak{sl}_3$.
+The four roots of $\mathfrak{so}_4$ form $A_1 \times A_1$, which is reducible. The two parts give the two ideals isomorphic to $\mathfrak{sl}_2$ of @ex:rtsp-so4. We follow the proof. Let $\Phi_1 = \{\pm(\varepsilon_1 - \varepsilon_2)\}$ and $\Phi_2 = \{\pm(\varepsilon_1 + \varepsilon_2)\}$, and put $a_1 = E_{11} - E_{33}$ and $a_2 = E_{22} - E_{44}$. By @eq:rtsp-classical-coroots the space $H_1$ is spanned by $a_1 - a_2$. With the root vectors of @prop:rtsp-classical-roots, @eq:rsys-ideal gives for $\Phi_1$ and for $\Phi_2$
+$$ \begin{aligned} I &= \mathbb{C}(a_1 - a_2) \oplus \mathbb{C}(E_{12} - E_{43}) \oplus \mathbb{C}(E_{21} - E_{34}), \\ J &= \mathbb{C}(a_1 + a_2) \oplus \mathbb{C}(E_{14} - E_{23}) \oplus \mathbb{C}(E_{41} - E_{32}) . \end{aligned} $$
+The vectors $\pm2\varepsilon_1$ and $\pm2\varepsilon_2$ are not roots, so the root vectors of $I$ and $J$ commute. Also $\varepsilon_1 + \varepsilon_2$ is $0$ on $a_1 - a_2$, and $\varepsilon_1 - \varepsilon_2$ is $0$ on $a_1 + a_2$. So $[I, J] = 0$. The Killing form is a multiple of $\operatorname{tr}(xy)$, and this is $0$ for $x \in I$ and $y \in J$. Since $L = I \oplus J$, we get $J = I^{\perp}$. From this $I$ the second half of the proof gives back $\Phi_I = \Phi_1$ and $\Phi_J = \Phi_2$.
+
+The root system $A_2$ is irreducible, so $\mathfrak{sl}_3$ is simple.
 :::
 
 ::: pitfall pit:rsys-orthogonal-roots

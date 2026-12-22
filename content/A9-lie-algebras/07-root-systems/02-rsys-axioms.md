@@ -32,7 +32,7 @@ In rank $1$ a root system is $\{\alpha, -\alpha\}$ for some $\alpha \neq 0$, by 
 Three of the axioms exclude something that a geometer may want to keep.
 
 - If $\Phi$ does not span $E$, we can replace $E$ by the span of $\Phi$. So the first axiom makes the rank meaningful and costs nothing.
-- (R2) is the *reduced* condition. Without it one more family appears: the vectors $\pm\varepsilon_i$, $\pm2\varepsilon_i$ and $\pm\varepsilon_i \pm \varepsilon_j$ in $\mathbb{R}^n$, which books call $BC_n$. It satisfies the other axioms. We do not use it.
+- (R2) is the *reduced* condition. Without it one more family of irreducible systems appears (we do not prove that there is no other): the vectors $\pm\varepsilon_i$, $\pm2\varepsilon_i$ and $\pm\varepsilon_i \pm \varepsilon_j$ in $\mathbb{R}^n$, which books call $BC_n$. It satisfies the other axioms. For $n = 1$ it is $\pm\varepsilon_1, \pm2\varepsilon_1$.
 - (R4) is the *crystallographic* condition. Without it the vectors to the corners of every regular $2m$-gon with $m \geq 2$ would be allowed, and the decagon of Section 7.1 with them.
 
 We say in the proofs where (R2) and (R4) enter.

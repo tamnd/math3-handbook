@@ -210,12 +210,13 @@ func SimpleG2() []Vec {
 	return []Vec{NewVec(1, 1, -1, 0), NewVec(1, -2, 1, 1)}
 }
 
-// SimpleF4 returns the base of F_4 in Q^4.
+// SimpleF4 returns the base of F_4 in Q^4. The vectors are data here; Chapter 9 constructs this root system.
 func SimpleF4() []Vec {
 	return []Vec{NewVec(1, 0, 1, -1, 0), NewVec(1, 0, 0, 1, -1), NewVec(1, 0, 0, 0, 1), NewVec(2, 1, -1, -1, -1)}
 }
 
 // SimpleE returns the base of E_n in Q^8, for n = 6, 7, 8: the first n simple roots of E_8.
+// The vectors are data here; Chapter 9 constructs these root systems.
 func SimpleE(n int) []Vec {
 	s := []Vec{NewVec(2, 1, -1, -1, -1, -1, -1, -1, 1), NewVec(1, 1, 1, 0, 0, 0, 0, 0, 0)}
 	for i := 0; i < 6; i++ {

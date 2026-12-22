@@ -33,7 +33,7 @@ $$ \frac{\langle\beta, \alpha\rangle}{\langle\alpha, \beta\rangle} = \frac{(\bet
 So $\langle\alpha, \beta\rangle$ is the factor of smaller absolute value. The product is $p \in \{1, 2, 3\}$. These numbers have only the factorization $1 \cdot p$ into positive integers. So $\langle\alpha, \beta\rangle = \pm1$ and $\langle\beta, \alpha\rangle = \pm p$ with the same sign, and the ratio is $p$. From $\cos\theta = \pm\tfrac12\sqrt p$ we get the angles $60^\circ$, $45^\circ$, $30^\circ$ for the sign $+$ and $120^\circ$, $135^\circ$, $150^\circ$ for the sign $-$.
 :::
 
-@fig:rsys-angles draws the seven rows. For orthogonal roots each ratio of lengths needs its own look. In $A_1 \times A_1$ it can be any positive number. In $B_2$ two orthogonal roots have equal lengths. In $B_3$ the roots $\varepsilon_1$ and $\varepsilon_2 + \varepsilon_3$ are orthogonal with the ratio $\sqrt2$ of the lengths.
+@fig:rsys-angles draws the seven rows. For orthogonal roots each ratio of lengths needs its own look. In $A_1 \times A_1$ it can be any positive number. In $B_2$ two orthogonal roots have equal lengths. Now take the root system of $\mathfrak{so}_7$, with the roots $\pm\varepsilon_i$ and $\pm\varepsilon_i \pm \varepsilon_j$ in $\mathbb{R}^3$ (called $B_3$ in Section 7.9). There the roots $\varepsilon_1$ and $\varepsilon_2 + \varepsilon_3$ are orthogonal with the ratio $\sqrt2$ of the lengths.
 
 ::: figure fig:rsys-angles {fig=a9-rsys-angles width=1}
 The seven positions of two roots, with $\alpha$ not longer than $\beta$. Under each pair stand the angle and the ratio of the length of $\beta$ to the length of $\alpha$. For the right angle the ratio is not determined.

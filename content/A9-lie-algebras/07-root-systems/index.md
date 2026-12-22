@@ -25,7 +25,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 6 you need the [[lie-algebra-root|roots]] of a semisimple algebra, the coroots, the Euclidean space of the roots (@thm:rtsp-euclidean) and the table of @prop:rtsp-classical-roots. Section 7.8 uses the ideals of a semisimple algebra from Chapter 4. From A1 you need [[inner-product|inner products]] and [[householder-reflection|Householder reflections]] (Chapter 10). From F1 you need [[equivalence-relation|equivalence relations]] and [[hasse-diagram|Hasse diagrams]] (Chapter 6). The other sections use no Lie algebra.
+From Chapter 6 you need the [[lie-algebra-root|roots]] of a semisimple algebra, the coroots, the Euclidean space of the roots (@thm:rtsp-euclidean) and the table of @prop:rtsp-classical-roots. Section 7.8 uses the ideals of a semisimple algebra from Chapter 4. From A1 you need [[inner-product|inner products]] and [[householder-reflection|Householder reflections]] (Chapter 10). From F1 you need [[equivalence-relation|equivalence relations]] and [[hasse-diagram|Hasse diagrams]] (Chapter 6). The proofs in Sections 7.3 to 7.7 use no Lie algebra.
 
 ## Conventions
 

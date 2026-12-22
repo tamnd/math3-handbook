@@ -4,7 +4,7 @@ title: Summary
 
 - A root system is a finite set $\Phi$ that spans $E$, without $0$ and with no multiples except $\pm\alpha$. The reflections $s_\alpha$ preserve it, and the numbers $\langle\beta, \alpha\rangle$ are integers (@def:rsys-root-system). The roots of a semisimple Lie algebra form one (@thm:rsys-from-lie), and so do the coroots (@prop:rsys-dual).
 - For $\beta \neq \pm\alpha$ the product $\langle\alpha, \beta\rangle\langle\beta, \alpha\rangle = 4\cos^2\theta$ is $0$, $1$, $2$ or $3$. This gives seven angles, and for all but $90^\circ$ the ratio of the lengths (@prop:rsys-pairs).
-- If $(\alpha, \beta) > 0$, then $\alpha - \beta$ is a root (@cor:rsys-difference). Root strings have no gaps and at most four roots (@prop:rsys-strings).
+- If $\beta \neq \pm\alpha$ and $(\alpha, \beta) > 0$, then $\alpha - \beta$ is a root (@cor:rsys-difference). Root strings have no gaps and at most four roots (@prop:rsys-strings).
 - In rank $2$ there are $A_1 \times A_1$, $A_2$, $B_2$ and $G_2$ (@thm:rsys-rank-two).
 - A regular vector gives a base, and every base arises in this way (@thm:rsys-base-exists). Simple roots form obtuse or right angles (@lem:rsys-obtuse).
 - Weyl chambers and bases correspond one to one (@prop:rsys-chambers-bases).

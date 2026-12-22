@@ -78,7 +78,7 @@ In particular $\Phi$ has a base.
 Let $\alpha \in \Delta$. If $\alpha = \beta_1 + \beta_2$ with $\beta_1, \beta_2 \in \Phi^+(\gamma)$, then $1 = (\alpha, \gamma) = (\beta_1, \gamma) + (\beta_2, \gamma) \geq 2$, a contradiction. So $\alpha \in \Delta(\gamma)$, and $\Delta \subseteq \Delta(\gamma)$. By part 1 both sets are bases of $\Phi$, so both have $\ell$ elements. So $\Delta = \Delta(\gamma)$.
 :::
 
-The proof uses (R4) in @lem:rsys-obtuse, where the difference of two roots has to be a root. (R2) enters at the same place, through @prop:rsys-pairs. The spanning condition in (R1) gives (B1).
+The proof uses (R4) in @lem:rsys-obtuse, where the difference of two roots has to be a root. (R2) enters at the same place, through @prop:rsys-pairs. (R3) enters twice: it gives $-\alpha \in \Phi$, and it is used in the proof of @cor:rsys-difference. The spanning condition in (R1) gives (B1).
 
 Part 2 has a useful consequence. A base $\Delta$ consists of the positive roots that are not sums of two positive roots. So $\Phi^+$ determines $\Delta$, and $\Delta$ determines $\Phi^+$ by definition.
 
@@ -116,6 +116,21 @@ for _, b := range pos {
 
 ::: example ex:rsys-b2-base (A base of $B_2$)
 Take $\gamma = (2, 1)$ and the roots $\pm\varepsilon_1$, $\pm\varepsilon_2$, $\pm\varepsilon_1 \pm \varepsilon_2$. The positive roots are $\varepsilon_1$, $\varepsilon_2$, $\varepsilon_1 + \varepsilon_2$ and $\varepsilon_1 - \varepsilon_2$, with the values $2, 1, 3, 1$. Here $\varepsilon_1 = (\varepsilon_1 - \varepsilon_2) + \varepsilon_2$ and $\varepsilon_1 + \varepsilon_2$ are sums. So the base is $\alpha_1 = \varepsilon_1 - \varepsilon_2$, $\alpha_2 = \varepsilon_2$, with the angle $135^\circ$. The positive roots are $\alpha_1$, $\alpha_2$, $\alpha_1 + \alpha_2$ and $\alpha_1 + 2\alpha_2$.
+:::
+
+::: example ex:rsys-g2-base (A base of $G_2$)
+Take the twelve roots of @ex:rsys-g2-coordinates and $\gamma = (4, -1, -3)$. No root is orthogonal to $\gamma$, so $\gamma$ is regular. The table lists the positive roots by their values.
+
+| $(\beta, \gamma)$ | $\beta$ | Sum of two positive roots |
+| --- | --- | --- |
+| $2$ | $a = \varepsilon_2 - \varepsilon_3$ | no |
+| $3$ | $b = \varepsilon_1 - 2\varepsilon_2 + \varepsilon_3$ | no |
+| $5$ | $\varepsilon_1 - \varepsilon_2$ | $a + b$ |
+| $7$ | $\varepsilon_1 - \varepsilon_3$ | $(a + b) + a$ |
+| $9$ | $\varepsilon_1 + \varepsilon_2 - 2\varepsilon_3$ | $(2a + b) + a$ |
+| $12$ | $2\varepsilon_1 - \varepsilon_2 - \varepsilon_3$ | $(3a + b) + b$ |
+
+The smallest value is $2$, so a sum has at least the value $4$, and $a$ and $b$ are not sums. The other four are, so the base is $\{a, b\}$, with $a$ short and $b$ long.
 :::
 
 ::: check chk:rsys-bases
