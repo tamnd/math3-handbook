@@ -31,6 +31,8 @@ func Scheme(n int, b, c func(x float64) float64, upwind bool) Tri {
 	return m
 }
 
+// endregion
+
 // SignsOK reports if no coefficient beside the diagonal is positive and no
 // row has a negative sum.
 func (m Tri) SignsOK() bool {
@@ -41,8 +43,6 @@ func (m Tri) SignsOK() bool {
 	}
 	return true
 }
-
-// endregion
 
 // Solve finds W with the matrix applied to W equal to f at the points
 // 1, ..., n-1 and with the boundary values W[0] = left, W[n] = right.

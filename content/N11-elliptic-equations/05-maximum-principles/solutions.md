@@ -46,7 +46,7 @@ title: Solutions
 ::: answer chk:emx-moving-planes
 1. For $0.4 \le x_1 \le 1$. At $x_1 = 1$ the value is $4 \cdot 0.4 \cdot 0.6 = 0.96$.
 2. On the curved part of $\partial \Sigma_\lambda$. There $u(x) = 0$ and $u(x^\lambda) > 0$, so $w_\lambda$ is not negative and not zero everywhere.
-3. Let $m$ be a point where $u$ is largest. The function $u(2m - x)$ satisfies the same equation with the same value and the same derivative $0$ at $m$. By uniqueness for the initial value problem $u(x) = u(2m - x)$. If $m > 0$, then $u(2m - 1) = u(1) = 0$ at an interior point, which contradicts $u > 0$. In the same way $m < 0$ is impossible, so $m = 0$, and it is the only point with $u' = 0$: a second such point $q$ with $u'(q) = 0$ gives in the same way a symmetry about $q$ and again a zero inside. So $u' < 0$ for $x > 0$.
+3. Let $m$ be a point where $u$ is largest. The function $u(2m - x)$ satisfies the same equation with the same value and the same derivative $0$ at $m$. By uniqueness for the initial value problem $u(x) = u(2m - x)$. If $m > 0$, then $u(2m - 1) = u(1) = 0$ at an interior point, which contradicts $u > 0$. In the same way $m < 0$ is impossible, so $m = 0$. The argument used only $u'(m) = 0$. So $0$ is the only point in $(-1, 1)$ with $u' = 0$, and $u' < 0$ for $x > 0$.
 4. Yes, if $f(0) < 0$. On $(-\pi, \pi)$ the function $u = 1 + \cos x$ is a solution for $f(s) = s - 1$, and $u'(\pi) = 0$. If $f(0) \ge 0$, then $-\Delta u + cu = f(0) \ge 0$ with the bounded function $c = -\frac{f(u) - f(0)}{u}$, and @cor:emx-positive gives $\varphi'(R) < 0$.
 :::
 
@@ -60,8 +60,7 @@ title: Solutions
 ::: answer chk:emx-computing
 1. The rows are $16 \cdot (-1, 2, -1, 0, 0)$, $16 \cdot (0, -1, 2, -1, 0)$ and $16 \cdot (0, 0, -1, 2, -1)$. Beside the diagonal the signs are right, the sums are $0$, and from each row one can go to the left neighbor until the point $x = 0$ is reached.
 2. $h \le \frac{1}{50}$, so at least $50$ intervals. The layer has the width $\frac{1}{100}$, which is smaller than $h$. So the grid has no point in it. For $h = \frac1{50}$ the scheme gives $0$ at the last interior point, and the solution there is about $e^{-2} = 0.135$. The right signs do not give accuracy.
-3. $Z = \frac12 x (1 - x)$ still works, because $cZ \ge 0$. The constant $Z = \frac15$ works too, but it is larger.
-4. The four corners. No interior point has a corner as its neighbor.
+3. The four corners. No interior point has a corner as its neighbor.
 :::
 
 ## Solutions to the exercises
@@ -201,6 +200,20 @@ The bisection has the accuracy $0.01$. For $\mu$ a little larger than $\lambda_1
 At a local maximum $u' = 0$. Since $u'' > 0$, the point is also a local minimum. So $u$ is constant near the point, and $u'' = 0$ there.
 
 ```lean
-@@lean@@
+import Mathlib
+
+theorem no_local_max (u : ℝ → ℝ) (hu : ContDiffOn ℝ 2 u (Set.Ioo 0 1))
+    (h : ∀ x ∈ Set.Ioo (0 : ℝ) 1, -deriv (deriv u) x < 0) :
+    ∀ x ∈ Set.Ioo (0 : ℝ) 1, ¬ IsLocalMax u x := by
+  intro x hx hmax
+  have hc : ContinuousAt u x := hu.continuousOn.continuousAt (isOpen_Ioo.mem_nhds hx)
+  have hpos : 0 < deriv (deriv u) x := by linarith [h x hx]
+  have hmin := isLocalMin_of_deriv_deriv_pos hpos hmax.deriv_eq_zero hc
+  have heq : u =ᶠ[nhds x] fun _ => u x := by
+    filter_upwards [hmax, hmin] with y h1 h2 using le_antisymm h1 h2
+  have h0 : deriv (deriv u) x = 0 := by
+    rw [heq.deriv.deriv_eq]
+    simp
+  linarith
 ```
 :::

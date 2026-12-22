@@ -58,17 +58,17 @@ Let $U$ be bounded with $|x_1| < R$ in $U$. Let $|b| \le \beta$ with $\beta > 0$
 ::: exercise exr:emx-touching {level=3}
 Let $U$ be connected.
 
-1. Let $u \ge 0$ with $Lu \ge 0$, bounded coefficients and $c$ of any sign, and let $u(x_1) = 0$ for some $x_1 \in U$. Deduce $u = 0$ from the case $c \ge 0$ of @thm:emx-strong alone.
+1. Let $u \ge 0$ with $Lu \ge 0$, bounded coefficients and $c$ of any sign, and let $u(x_1) = 0$ for some $x_1 \in U$. Deduce $u = 0$ from the case $c \ge 0$ of @thm:emx-strong.
 2. Let $f(x, s, p)$ be of class $C^1$ on $U \times \mathbb{R} \times \mathbb{R}^n$, and let $u \le v$ be two solutions of $-\Delta u = f(x, u, \nabla u)$. Show that $u = v$, or $u < v$ in $U$.
 3. Let $n = 1$. Which theorem on ordinary differential equations gives part 2, and even more?
 :::
 
 ::: exercise exr:emx-convex-direction {level=3}
-Let $U$ be bounded, symmetric in the plane $x_1 = 0$ and convex in the direction $x_1$: with two points $x, y$ that differ only in the first coordinate, $U$ contains the segment between them. Let $f$ be Lipschitz on bounded intervals. Let $u$ be of class $C^2$ on $\bar U$ with $-\Delta u = f(u)$ and $u > 0$ in $U$, and $u = 0$ on $\partial U$. Show that $u$ is symmetric in $x_1$, and that $\partial_1 u < 0$ for $x_1 > 0$. Which steps of the proof of @thm:emx-moving-planes change? The caps need not be connected.
+Let $U$ be bounded, symmetric in the plane $x_1 = 0$ and convex in the direction $x_1$: with two points $x, y$ that differ only in the first coordinate, $U$ contains the segment between them. Let $f$ be Lipschitz on bounded intervals. Let $u$ be of class $C^2$ on $\bar U$ with $-\Delta u = f(u)$ and $u > 0$ in $U$, and $u = 0$ on $\partial U$. Show that $u$ is symmetric in $x_1$, and that $\partial_1 u < 0$ for $x_1 > 0$. The caps need not be connected.
 :::
 
 ::: exercise exr:emx-serrin {level=3}
-Let $U$ be bounded and connected with a boundary of class $C^2$. Let $u$ be of class $C^2$ on $\bar U$ with $-\Delta u = 1$ in $U$, $u = 0$ and $\partial_\nu u = -\kappa$ on $\partial U$, where $\kappa$ is a constant. Serrin proved that $U$ is a ball. Move the plane $x_1 = \lambda$ from the right. You may use this fact: the mirror image $\Sigma_\lambda'$ of the cap $\Sigma_\lambda = U \cap \{ x_1 > \lambda \}$ stays in $U$ until, for the first time at some $\lambda^*$, (a) $\bar \Sigma_{\lambda^*}'$ touches $\partial U$ at a point with $x_1 < \lambda^*$, or (b) the plane is orthogonal to $\partial U$ at some point.
+Let $U$ be bounded and connected with a boundary of class $C^2$. Let $u$ be of class $C^2$ on $\bar U$ with $-\Delta u = 1$ in $U$, $u = 0$ and $\partial_\nu u = -\kappa$ on $\partial U$, where $\kappa$ is a constant. Serrin proved that $U$ is a ball. Move the plane $x_1 = \lambda$ from the right. Let $\Sigma_\lambda'$ be the mirror image of the cap $\Sigma_\lambda = U \cap \{ x_1 > \lambda \}$. You may use this fact: it stays in $U$ until a first $\lambda^*$. There (a) $\bar \Sigma_{\lambda^*}'$ touches $\partial U$ at a point with $x_1 < \lambda^*$, or (b) the plane is orthogonal to $\partial U$ at some point.
 
 1. Let $w(x) = u(x^{\lambda^*}) - u(x)$ in the cap. Show that $w$ is harmonic and $w \ge 0$. In each component of the cap $w > 0$ or $w = 0$.
 2. Show with Hopf's lemma that in case (a) $w = 0$ in some component.
@@ -97,14 +97,14 @@ The paper of Gidas, Ni and Nirenberg treats more than balls. Let $f$ be Lipschit
 :::
 
 ::: exercise exr:emx-sliding {level=4 source=berestyckinirenberg1991}
-Berestycki and Nirenberg also slide a function in place of reflecting it. Let $\omega \subset \mathbb{R}^{n-1}$ be bounded, open and connected, and $U = (-a, a) \times \omega$. Let $f$ be Lipschitz on $[-1, 1]$. Let $u$ and $v$ be of class $C^2$ on $\bar U$ with $-\Delta u = f(u)$, $-\Delta v = f(v)$ and $-1 < u, v < 1$ in $U$, and with the same boundary values: $-1$ for $x_1 = -a$, $1$ for $x_1 = a$, and on $(-a, a) \times \partial \omega$ a function that increases with $x_1$ in the weak sense.
+Berestycki and Nirenberg also slide a function in place of reflecting it. Let $\omega \subset \mathbb{R}^{n-1}$ be bounded, open and connected, and $U = (-a, a) \times \omega$. Let $f$ be Lipschitz on $[-1, 1]$. Let $u$ and $v$ be of class $C^2$ on $\bar U$ with $-\Delta u = f(u)$, $-\Delta v = f(v)$ and $-1 < u, v < 1$ in $U$. Let them have the same boundary values: $-1$ for $x_1 = -a$, $1$ for $x_1 = a$, and on $(-a, a) \times \partial \omega$ a function that increases with $x_1$ in the weak sense.
 
 1. For $0 < \tau < 2a$ let $w_\tau(x) = u(x + \tau e_1) - v(x)$ on $(-a, a - \tau) \times \omega$. Show that $w_\tau \ge 0$ for all $\tau$. Start with $\tau$ near $2a$.
 2. Conclude that $u = v$, and that $u(x_1, y)$ increases strictly with $x_1$.
 :::
 
 ::: exercise exr:emx-first-mu {level=2 compute=true}
-Run the monotone iteration for $-\Delta u = \mu u (1 - u)$ from the supersolution $1$ with $K = \mu$, on the interval $(0, 1)$ and on the unit square. For small $\mu$ the iterates go to $0$. Find by bisection the first $\mu$ for which they do not. The functions `Interval`, `Square` and `FirstMu` of `examples/N11/maximum` do this. Compare with $\lambda_1$ of the domain and of the grid. The program stops when the maximum is below $0.001$. By how much does this change the answer?
+Run the monotone iteration for $-\Delta u = \mu u (1 - u)$ from the supersolution $1$ with $K = \mu$, on the interval $(0, 1)$ and on the unit square. For small $\mu$ the iterates go to $0$. Find by bisection the first $\mu$ for which they do not. Use `FirstMu` of `examples/N11/maximum`. Compare with $\lambda_1$ of the domain and of the grid. The program stops when the maximum is below $0.001$. By how much does this change the answer?
 :::
 
 ::: exercise exr:emx-lean-maximum {level=2 lean=true}
@@ -113,7 +113,6 @@ Prove in Lean: if $u$ is of class $C^2$ on $(0, 1)$ with $-u'' < 0$ there, then 
 
 ## Talk about it
 
-- A thin plate loses heat to the air, and a compost heap makes heat. Say in words what the sign of $c$ means for the warmest point of each.
 - Which proofs of this chapter look at one point, and which look at a set of positive measure? Which properties of $u$ does each kind need?
 - "The problem is symmetric, so the solution is symmetric." Give an example where this is false, and say what @thm:emx-moving-planes adds.
 - Project: fill a square with grid points, fix the values at the boundary, and replace each inner value by the mean of its four neighbors, again and again, by hand or in a spreadsheet. Start once from below and once from above. When do the two tables agree to two digits?
