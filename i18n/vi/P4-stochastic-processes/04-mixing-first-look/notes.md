@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P4-stochastic-processes/04-mixing-first-look/notes.md
-source_hash: "36eb7795"
+source_hash: "f0017c32"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Việc ghép cặp hai bản sao của một xích bắt nguồn từ Wolfgang Doeblin, và phần ghi chú của P1 kể câu chuyện này. Năm 1986, David Aldous và Persi Diaconis đưa thời điểm dừng vào việc xáo bài, với phép xáo từ trên xuống ngẫu nhiên làm ví dụ [@aldousdiaconis1986]. Năm 1992, Dave Bayer và Persi Diaconis tìm ra xác suất chính xác của mỗi thứ tự sau một số lần xáo kiểu riffle bất kỳ [@bayerdiaconis1992].
 
-Năm 1970, Jeff Cheeger chặn dưới trị riêng nhỏ nhất của toán tử Laplace trên một đa tạp bằng một hằng số đẳng chu [@cheeger1970]. Năm 1988, Gregory Lawler và Alan Sokal chứng minh một phiên bản cho xích Markov [@lawlersokal1988]. Năm 1989, Alistair Sinclair và Mark Jerrum dùng một phiên bản như vậy để chứng tỏ rằng một số bộ lấy mẫu là nhanh [@sinclair1989]. Thuật toán Metropolis có nguồn gốc từ một bài báo năm 1953 về mô phỏng chất lỏng [@metropolis1953], và Keith Hastings đưa ra dạng tổng quát của nó vào năm 1970 [@hastings1970].
+Năm 1970, Jeff Cheeger chặn dưới trị riêng dương nhỏ nhất của toán tử Laplace trên một đa tạp compact bằng một hằng số đẳng chu [@cheeger1970]. Năm 1988, Gregory Lawler và Alan Sokal chứng minh một phiên bản cho xích Markov [@lawlersokal1988]. Năm 1989, Alistair Sinclair và Mark Jerrum dùng một phiên bản như vậy để chứng tỏ rằng một số bộ lấy mẫu là nhanh [@sinclair1989]. Thuật toán Metropolis có nguồn gốc từ một bài báo năm 1953 về mô phỏng chất lỏng [@metropolis1953], và Keith Hastings đưa ra dạng tổng quát của nó vào năm 1970 [@hastings1970].
 
 ## Đi tiếp từ đây
 
