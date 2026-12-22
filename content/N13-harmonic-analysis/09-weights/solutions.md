@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:hwt-weak
 1. By @eq:hwt-share, $\frac14 \le 4 \, \frac{w(E)}{w(Q)}$. So the share is at least $\frac{1}{16}$.
 2. For centered balls @thm:hmx-radon holds for each Radon measure with a constant that depends only on $n$. We have no such theorem for all balls that contain $x$, so the constant could depend on $w$ in one more way.
-3. For $p > 2$. By @prop:hwt-power, $|x| \in A_p$ means $1 < p - 1$. For $p = 1$ the condition @eq:hwt-a1 fails too, because $|x|$ has the essential infimum $0$ on $[0, 1]$.
+3. For $p > 2$. Then $M$ is bounded on $L^p(|x| \, dx)$ by @prop:hwt-power, so the weak bound holds. For $1 < p \le 2$ the mean of $|x|^{-1/(p-1)}$ over $[0, 1]$ is infinite, so $|x|$ is not in $A_p$. For $p = 1$ the condition @eq:hwt-a1 fails too, because $|x|$ has the essential infimum $0$ on $[0, 1]$.
 :::
 
 ::: answer chk:hwt-reverse-holder
@@ -97,7 +97,7 @@ So $u \in A_1$, and $[u]_{A_1}$ is at most the larger of $2^b$ and the last cons
 ::: solution exr:hwt-nested
 Let $\theta = \frac{q-1}{p-1} > 1$ and $u = w^{-1/(q-1)}$. Then $u^\theta = w^{-1/(p-1)}$. By Jensen's inequality $(u_Q)^\theta \le (u^\theta)_Q$. We raise this to the power $p - 1$, and find that $(u_Q)^{q-1} \le \big( (w^{-1/(p-1)})_Q \big)^{p-1}$. Multiply by $w_Q$ and take the supremum over $Q$.
 
-By @prop:hwt-power, $|x|^{1/2}$ is in $A_q$ for $\frac12 < q - 1$, that is, for $q > \frac32$. For $1 < q \le \frac32$ it is not.
+By @prop:hwt-power and @thm:hwt-muckenhoupt, $|x|^{1/2}$ is in $A_q$ for $\frac12 < q - 1$, that is, for $q > \frac32$. For $1 < q \le \frac32$ it is not.
 :::
 
 ::: solution exr:hwt-doubling
@@ -155,7 +155,7 @@ Let $0 < \delta < 1$. We have $w = 1 \cdot u^{1-p}$ with $u = |x|^{-(1-\delta)}$
 
 On $(0, 1)$ we have $f^p w = x^{(\delta - 1) p + (1 - \delta)(p-1)} = x^{\delta - 1}$. So $\lVert f \rVert_{L^p(w)}^p = \frac1\delta < \infty$. For $0 < x < 1$ the ball $(0, 2x)$ with the center $x$ gives
 $$ Mf(x) \ge \frac{1}{2x} \int_0^x y^{\delta - 1} \, dy = \frac{x^{\delta - 1}}{2 \delta} = \frac{f(x)}{2 \delta} . $$
-Hence $\lVert Mf \rVert_{L^p(w)} \ge \frac{1}{2\delta} \lVert f \rVert_{L^p(w)}$. The supposed bound says $\frac{1}{2 \delta} \le C \big( \frac4\delta \big)^{s(p-1)}$ for all small $\delta$. So $s(p-1) \ge 1$.
+Hence $\lVert Mf \rVert_{L^p(w)} \ge \frac{1}{2\delta} \lVert f \rVert_{L^p(w)}$. As $[w]_{A_p} \ge 1$, we may assume $s \ge 0$. The supposed bound says $\frac{1}{2 \delta} \le C \big( \frac4\delta \big)^{s(p-1)}$ for all small $\delta$. So $s(p-1) \ge 1$.
 :::
 
 ::: solution exr:hwt-rubio-de-francia
@@ -176,7 +176,7 @@ Choose $U \in E$ with $\int F^2 U \, dx = \lVert F^2 \rVert_{p/2}$. For $F \ne 0
 $$ \int |Tf|^2 \, W \, dx = \sum_{k=0}^\infty 2^{-k} \int |Tf|^2 \, u_k \, dx \le B^2 \sum_{k=0}^\infty 2^{-k} \int |f|^2 \, u_{k+1} \, dx \le 2 B^2 \int |f|^2 \, W \, dx . $$
 Let $\mathcal{T} = \{H\}$, and let the bound for sequences hold on $L^p(\mathbb{R})$. If $u > 0$, then $W$ is a weight, because $L^s \subset L^1_{\mathrm{loc}}$. By @prop:hwt-necessary, $W \in A_2$. So each $u > 0$ in $L^s$ has a majorant in $A_2$ with a norm at most $2 \lVert u \rVert_s$, and $[W]_{A_2}$ has a bound that depends only on $B$.
 
-This is a complete proof of the two parts. The paper [@rubiodefrancia1984] builds the theory of factors and of extrapolation on such equivalences. The passage to $L^p(w)$ for all $p$ and all $w \in A_p$ is in the text, by the shorter method of @thm:hwt-extrapolation.
+The paper [@rubiodefrancia1984] builds the theory of factors and of extrapolation on such equivalences. The passage to $L^p(w)$ for all $p$ and all $w \in A_p$ is in the text, by the shorter method of @thm:hwt-extrapolation.
 :::
 
 ::: solution exr:hwt-a2-theorem
@@ -188,11 +188,11 @@ Let $M_d f(x) > 0$. This number is finite, because $f$ is bounded. Choose $k$ wi
 
 *Part 3.* Take $w = |x|^{1 - \delta}$ and $f = |x|^{\delta - 1} 1_{[0, 1]}$ as in @exr:hwt-sharp-exponent for $p = 2$. Then $[w]_{A_2} \le \frac4\delta$ and $f \in L^2(w)$. For $0 < x < 1$ and $0 < y < x$ we have $x + y < 2x$, and so
 $$ |Hf(-x)| = \frac1\pi \int_0^1 \frac{y^{\delta - 1}}{x + y} \, dy \ge \frac{1}{2 \pi x} \int_0^x y^{\delta - 1} \, dy = \frac{x^{\delta - 1}}{2 \pi \delta} . $$
-As $w$ is even, $\lVert Hf \rVert_{L^2(w)} \ge \frac{1}{2 \pi \delta} \lVert f \rVert_{L^2(w)}$. The truncations $\min(f, i)$ are bounded, and their images at $-x$ increase to $Hf(-x)$ up to the sign. So the bound for bounded functions gives $\frac{1}{2 \pi \delta} \le C \big( \frac4\delta \big)^s$ for all small $\delta$. Hence $s \ge 1$.
+As $w$ is even, $\lVert Hf \rVert_{L^2(w)} \ge \frac{1}{2 \pi \delta} \lVert f \rVert_{L^2(w)}$. The truncations $\min(f, i)$ are bounded, and their images at $-x$ increase to $Hf(-x)$ up to the sign. As $[w]_{A_2} \ge 1$, we may assume $s \ge 0$. So the bound for bounded functions gives $\frac{1}{2 \pi \delta} \le C \big( \frac4\delta \big)^s$ for all small $\delta$. Hence $s \ge 1$.
 :::
 
 ::: solution exr:hwt-compute-hilbert
-Put $y_i = w_i^{1/2} x_i$. Then the norm is that of the matrix $\frac1\pi w_i^{1/2} \frac{1}{i - j} w_j^{-1/2}$ on $\ell^2$, with $0$ on the diagonal. The power method for the matrix times its transpose gives lower bounds (`HilbertNorm`):
+Put $y_i = w_i^{1/2} x_i$. Then the norm is that of the matrix $\frac1\pi w_i^{1/2} \frac{1}{i - j} w_j^{-1/2}$ on $\ell^2$, with $0$ on the diagonal. The power method for the matrix times its transpose gives lower bounds after $40$ steps (`HilbertNorm`):
 
 | $a$ | $\frac{1}{1 - a^2}$ | $N = 100$ | $N = 200$ | $N = 400$ |
 |---|---|---|---|---|

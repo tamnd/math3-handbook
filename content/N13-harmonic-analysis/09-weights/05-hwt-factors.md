@@ -16,7 +16,7 @@ The series converges almost everywhere and in $L^p(\mu)$, and
 3. $S(\mathcal{R} h) \le 2B \, \mathcal{R} h$ almost everywhere.
 :::
 
-This is the **Rubio de Francia algorithm**. For $S = M$ property 3 is the condition @eq:hwt-a1-maximal, so $\mathcal{R} h$ is an $A_1$ weight (@fig:hwt-algorithm).
+This is the **Rubio de Francia algorithm**. For $S = M$ on $L^p(\mathbb{R}^n)$, $p > 1$, property 3 is the condition @eq:hwt-a1-maximal. So $\mathcal{R} h$ is an $A_1$ weight if $h$ is not $0$ almost everywhere (@fig:hwt-algorithm).
 
 ::: proof
 We have $\lVert S^k h \rVert_p \le B^k \lVert h \rVert_p$, so the norms of the terms add up to at most $\sum_k 2^{-k} \lVert h \rVert_p = 2 \lVert h \rVert_p$. By Minkowski's inequality and monotone convergence the series converges in $L^p(\mu)$ and almost everywhere. This gives 2, and 1 holds because all terms are $\ge 0$.
@@ -48,7 +48,7 @@ In $w_Q (v_Q)^{p-1}$ all means cancel, and this is @eq:hwt-jones. In particular 
 $$ S_1 f = \Big( w^{-1/p} \, M(f^s w^{1/p}) \Big)^{1/s} , \qquad S_2 f = w^{1/p} \, M(f w^{-1/p}) . $$ {#eq:hwt-two-operators}
 By @thm:hwt-muckenhoupt, $M$ is bounded on $L^p(w)$, and $\int (S_2 f)^p \, dx = \int M(f w^{-1/p})^p \, w \, dx \le C \int f^p \, dx$. Also $M$ is bounded on $L^{p'}(v)$, because $v \in A_{p'}$. As $\frac ps = p'$ and $w^{-p'/p} = v$, we get
 $$ \int (S_1 f)^p \, dx = \int M(f^s w^{1/p})^{p'} \, v \, dx \le C \int f^{s p'} \, w^{p'/p} \, v \, dx = C \int f^p \, dx . $$
-Both operators respect factors $c \ge 0$. $S_2$ is subadditive, because $M$ is. For $S_1$ let $u = w^{1/p}$. For each ball $B$ with the center $x$ the number $\big( \frac{1}{|B|} \int_B f^s u \, dy \big)^{1/s}$ is a norm of $f$ in the space $L^s$ of a measure. It is subadditive in $f$ by Minkowski's inequality, because $s \ge 1$. The supremum over $B$ is subadditive too, and so is $S_1 f = w^{-1/(ps)} M(f^s u)^{1/s}$.
+Both operators respect factors $c \ge 0$. $S_2$ is subadditive, because $M$ is. For $S_1$ let $u = w^{1/p}$. For each ball $B_r(x)$ the number $\big( \frac{1}{|B_r|} \int_{B_r(x)} f^s u \, dy \big)^{1/s}$ is a norm of $f$ in the space $L^s$ of a measure. It is subadditive in $f$ by Minkowski's inequality, because $s \ge 1$. The supremum over $r$ is subadditive too, and so is $S_1 f = w^{-1/(ps)} M(f^s u)^{1/s}$.
 
 So @lem:hwt-algorithm holds for $S = S_1 + S_2$ on $L^p(dx)$ with some bound $B$. Let $h(x) = e^{-|x|^2}$ and $g = \mathcal{R} h$. Then $0 < h \le g < \infty$ almost everywhere, and $Sg \le 2B g$. Hence $S_1 g \le 2B g$ and $S_2 g \le 2B g$, that is,
 $$ M(g^{p-1} w^{1/p}) \le (2B)^{p-1} \, g^{p-1} w^{1/p} , \qquad M(g w^{-1/p}) \le 2B \, g w^{-1/p} . $$

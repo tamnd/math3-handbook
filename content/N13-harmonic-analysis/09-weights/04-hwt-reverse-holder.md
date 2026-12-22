@@ -50,15 +50,13 @@ Hence $[w]_{A_q} \le D^{p-1} [w]_{A_p}$.
 *Part 2.* If $M$ is bounded on $L^p(w)$, Markov's inequality gives @eq:hwt-weak, and $w \in A_p$ by @thm:hwt-weak. Now let $w \in A_p$, and let $q$ be as in part 1. By @thm:hwt-weak, $M$ is of weak type $(q, q)$ for the measure $w \, dx$. Also $\lVert Mf \rVert_\infty \le \lVert f \rVert_\infty$, and $L^\infty(w) = L^\infty$. The operator $M$ is sublinear on $L^q(w) + L^\infty(w)$, where it has finite values almost everywhere. So @thm:hip-marcinkiewicz gives the bound on $L^p(w)$.
 :::
 
-By part 1 the set of all $p$ with $w \in A_p$ is an open interval $(p_0, \infty)$ or, if it contains $1$, the interval $[1, \infty)$.
+If $w$ is in some $A_p$, then by part 1 the set of all such $p$ is an open interval $(p_0, \infty)$ or, if it contains $1$, the interval $[1, \infty)$.
 
 ## The class $A_\infty$ and doubling
 
 ::: definition def:hwt-a-infinity ($A_\infty$ weight) {lean="none: new; Mathlib has no classes of weights"}
-A weight is an **$A_\infty$ weight** if it is in $A_p$ for some $p$ with $1 \le p < \infty$.
+A weight is an **$A_\infty$ weight** if it is in $A_p$ for some $p$ with $1 \le p < \infty$ (@fig:hwt-classes).
 :::
-
-@fig:hwt-classes shows these classes.
 
 ::: figure fig:hwt-classes {fig=n13-hwt-classes width=0.8}
 The classes $A_1 \subset A_2 \subset A_\infty$ of weights on the line, with one weight in each part. The weight $e^x$ is in none of them.

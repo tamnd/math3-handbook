@@ -16,8 +16,8 @@ func Characteristic(w, v []float64, p float64) (best float64, from, to int) {
 		for j := i; j < len(w); j++ {
 			sumW += w[j]
 			sumV += v[j]
-			m := float64(j - i + 1)
-			c := sumW / m * math.Pow(sumV/m, p-1)
+			cells := float64(j - i + 1)
+			c := sumW / cells * math.Pow(sumV/cells, p-1)
 			if c > best {
 				best, from, to = c, i, j
 			}

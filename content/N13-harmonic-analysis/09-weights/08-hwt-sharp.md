@@ -33,14 +33,14 @@ The norm of $M_d$ on $L^2(w)$ for the weights $w = |x|^a$ on the line, restricte
 
 ## Sparse operators
 
-For singular integrals the present proofs compare $T$ with positive operators of a simple form.
+For singular integrals the present proofs compare $T$ with positive operators of a simple form. A dyadic grid is one of the grids $\mathcal{D}^\tau$ of Chapter 1, or its image under a translation and a dilation. @thm:hmx-dyadic holds for it with the same proof.
 
 ::: definition def:hwt-sparse (Sparse family) {lean="none: new; the Carleson project works with other families of cubes"}
-Let $0 < \eta \le 1$. A family $\mathcal{S}$ of cubes of a dyadic grid is a **sparse family** with the constant $\eta$ if each $Q \in \mathcal{S}$ has a measurable subset $E_Q$ with $|E_Q| \ge \eta |Q|$, and the sets $E_Q$ are disjoint. The sparse operator of $\mathcal{S}$ is
+Let $0 < \eta \le 1$. A family $\mathcal{S}$ of cubes of a dyadic grid is a **sparse family** with the constant $\eta$ if the following holds. Each $Q \in \mathcal{S}$ has a measurable subset $E_Q$ with $|E_Q| \ge \eta |Q|$, and the sets $E_Q$ are disjoint. The sparse operator of $\mathcal{S}$ is
 $$ \mathcal{A}_{\mathcal{S}} f = \sum_{Q \in \mathcal{S}} f_Q \, 1_Q . $$ {#eq:hwt-sparse-operator}
 :::
 
-The cubes may lie inside each other, but each one keeps a fixed share for itself (@fig:hwt-sparse). In the proof of @thm:hwt-reverse-holder the cubes of all $U_k$ form a sparse family with $E_{Q_j} = Q_j \setminus U_{k+1}$ and $\eta = \frac12$.
+The cubes may lie inside each other, but each one keeps a fixed share for itself (@fig:hwt-sparse). In the proof of @thm:hwt-reverse-holder the cubes of all $U_k$ form a sparse family with $E_{Q_j} = Q_j \setminus U_{k+1}$ and the constant $\frac12$.
 
 ::: figure fig:hwt-sparse {fig=n13-hwt-sparse width=0.95}
 A sparse family of eight dyadic intervals in $[0, 1)$ in four generations. The thick part of each interval is its set $E_Q$. The sets $E_Q$ are disjoint, and each has at least half of the length of its interval.
@@ -52,11 +52,11 @@ $$ \lVert \mathcal{A}_{\mathcal{S}} f \rVert_{L^2(w)} \le \frac4\eta \, [w]_{A_2
 :::
 
 ::: proof
-We may assume $f \ge 0$. Let $h \ge 0$ be in $L^2(w)$, and let $v = \frac1w$. Let $M_v$ and $M_w$ be the maximal functions of the measures $v \, dx$ and $w \, dx$ over the cubes of the grid. For $Q \in \mathcal{S}$
+We may assume $f \ge 0$. Let $h \ge 0$ be in $L^2(w)$, and let $v = \frac1w$. Let $M_d^v$ and $M_d^w$ be the maximal functions of the measures $v \, dx$ and $w \, dx$ over the cubes of the grid. For $Q \in \mathcal{S}$
 $$ f_Q \int_Q h \, w \, dx = \Big( \frac{1}{v(Q)} \int_Q \frac fv \, v \, dx \Big) \Big( \frac{1}{w(Q)} \int_Q h \, w \, dx \Big) \, \frac{v(Q) \, w(Q)}{|Q|} . $$
-The last factor is $v_Q w_Q |Q| \le [w]_{A_2} |Q| \le \frac1\eta [w]_{A_2} |E_Q|$. The two means are at most $M_v(\frac fv)(x)$ and $M_w h(x)$ for each $x \in E_Q$. As the sets $E_Q$ are disjoint, the sum over $Q$ gives
-$$ \int \mathcal{A}_{\mathcal{S}} f \cdot h \, w \, dx \le \frac{[w]_{A_2}}{\eta} \sum_{Q \in \mathcal{S}} \int_{E_Q} M_v \Big( \frac fv \Big) M_w h \, dx \le \frac{[w]_{A_2}}{\eta} \int M_v \Big( \frac fv \Big) v^{1/2} \cdot M_w h \, w^{1/2} \, dx , $$
-because $v w = 1$. By the Cauchy-Schwarz inequality and @thm:hmx-dyadic with $p = 2$ the last integral is at most $2 \, \lVert \frac fv \rVert_{L^2(v)} \cdot 2 \, \lVert h \rVert_{L^2(w)} = 4 \, \lVert f \rVert_{L^2(w)} \lVert h \rVert_{L^2(w)}$. Now @lem:hip-converse gives @eq:hwt-sparse. In particular the sum of the terms $\ge 0$ is finite almost everywhere.
+The last factor is $v_Q w_Q |Q| \le [w]_{A_2} |Q| \le \frac1\eta [w]_{A_2} |E_Q|$. The two means are at most $M_d^v(\frac fv)(x)$ and $M_d^w h(x)$ for each $x \in E_Q$. As the sets $E_Q$ are disjoint, the sum over $Q$ gives
+$$ \int \mathcal{A}_{\mathcal{S}} f \cdot h \, w \, dx \le \frac{[w]_{A_2}}{\eta} \sum_{Q \in \mathcal{S}} \int_{E_Q} M_d^v \Big( \frac fv \Big) M_d^w h \, dx \le \frac{[w]_{A_2}}{\eta} \int M_d^v \Big( \frac fv \Big) v^{1/2} \cdot M_d^w h \, w^{1/2} \, dx , $$
+because $v w = 1$. By the Cauchy-Schwarz inequality and @thm:hmx-dyadic with $p = 2$ the last integral is at most $2 \, \lVert \frac fv \rVert_{L^2(v)} \cdot 2 \, \lVert h \rVert_{L^2(w)} = 4 \, \lVert f \rVert_{L^2(w)} \lVert h \rVert_{L^2(w)}$. With $h = 1_E$ this shows that $\mathcal{A}_{\mathcal{S}} f$ is integrable for $w \, dx$ over each set $E$ with $w(E) < \infty$. So it is finite almost everywhere, and @lem:hip-converse gives @eq:hwt-sparse.
 :::
 
 ## The $A_2$ theorem {#sec:hwt-n37-link}

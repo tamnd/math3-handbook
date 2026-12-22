@@ -13,7 +13,7 @@ $$ \lVert g \rVert_{L^p(w)} \le C \, \lVert f \rVert_{L^p(w)} . $$ {#eq:hwt-extr
 
 This is the **extrapolation theorem** for weights. If a right side is infinite, nothing is claimed. For an operator $T$, linear or not, we use the pairs $(|f|, |Tf|)$.
 
-The proof writes the norm of $g$ as a supremum of $\int g h \, w \, dx$. From $f$ and $h$ it makes one weight $W \in A_r$. Both sides of Hölder's inequality for $W$ then lead back to the norms in $L^p(w)$ and $L^{p'}(w)$.
+The proof writes the norm of $g$ as a supremum of $\int g h \, w \, dx$, and makes from $f$ and $h$ one weight $W \in A_r$. Hölder's inequality for $W$ then leads back to the norms in $L^p(w)$ and $L^{p'}(w)$.
 
 ::: proof
 *Two algorithms.* By @thm:hwt-muckenhoupt there is $B > 0$ that bounds the norm of $M$ on $L^p(w)$ and on $L^{p'}(v)$, where $v = w^{1 - p'} \in A_{p'}$. Let $S' h = \frac1w M(hw)$ for $h \ge 0$ in $L^{p'}(w)$. As $w^{-p'} w = v$ and $w^{p'} v = w$,
@@ -22,7 +22,7 @@ So @lem:hwt-algorithm holds for $M$ on $L^p(w)$ and for $S'$ on $L^{p'}(w)$. Let
 $$ M(\mathcal{R} k) \le 2B \, \mathcal{R} k , \qquad M(w \, \mathcal{R}' h) \le 2B \, w \, \mathcal{R}' h . $$ {#eq:hwt-two-a1}
 If $k$ and $h$ are not $0$ almost everywhere, both functions are positive, because $M$ of such a function is positive everywhere. They are finite almost everywhere. So by @eq:hwt-a1-maximal both are $A_1$ weights with a characteristic at most $a = 2B \omega_n n^{n/2}$.
 
-*The weight $W$.* Let $(f, g) \in \mathcal{F}$ with $\lVert f \rVert_{L^p(w)} < \infty$. Fix a function $k_0 > 0$ with $\lVert k_0 \rVert_{L^p(w)} = 1$ and a number $\varepsilon > 0$, and let $k = f + \varepsilon k_0$. Let $h \ge 0$ with $\lVert h \rVert_{L^{p'}(w)} = 1$. Put $W = (w \, \mathcal{R}' h) \, (\mathcal{R} k)^{1 - r}$. By @eq:hwt-jones, $W \in A_r$ with $[W]_{A_r} \le a \cdot a^{r-1} = a^r$. This number does not depend on $f$, $h$ and $\varepsilon$. By Hölder's inequality and property 2
+*The weight $W$.* Let $(f, g) \in \mathcal{F}$ with $\lVert f \rVert_{L^p(w)} < \infty$. Fix a function $k_0 > 0$ with $\lVert k_0 \rVert_{L^p(w)} = 1$, for example a multiple of $\sum_i 2^{-i} \, w(B_i(0))^{-1/p} \, 1_{B_i(0)}$. Let $\varepsilon > 0$ and $k = f + \varepsilon k_0$. Let $h \ge 0$ with $\lVert h \rVert_{L^{p'}(w)} = 1$. Put $W = (w \, \mathcal{R}' h) \, (\mathcal{R} k)^{1 - r}$. By @eq:hwt-jones, $W \in A_r$ with $[W]_{A_r} \le a \cdot a^{r-1} = a^r$. This number does not depend on $f$, $h$ and $\varepsilon$. By Hölder's inequality and property 2
 $$ J := \int (\mathcal{R} k)(\mathcal{R}' h) \, w \, dx \le \lVert \mathcal{R} k \rVert_{L^p(w)} \lVert \mathcal{R}' h \rVert_{L^{p'}(w)} \le 4 \, \big( \lVert f \rVert_{L^p(w)} + \varepsilon \big) . $$ {#eq:hwt-j}
 
 *The pairing.* As $h \le \mathcal{R}' h$, Hölder's inequality with the exponents $r$ and $r'$ gives
@@ -31,13 +31,13 @@ Here $\frac{r'}{r} = r' - 1$ and $(r - 1)(r' - 1) = 1$. So $W^{-r'/r} (w \, \mat
 $$ \int g^r \, W \, dx \le \varphi(a^r)^r \int f^r \, (\mathcal{R} k)^{1 - r} \, w \, \mathcal{R}' h \, dx \le \varphi(a^r)^r \, J . $$
 Together $\int g h \, w \, dx \le \varphi(a^r) \, J \le 4 \varphi(a^r) \big( \lVert f \rVert_{L^p(w)} + \varepsilon \big)$.
 
-*The end.* Let $\varepsilon \to 0$. Then $\int g h \, w \, dx \le 4 \varphi(a^r) \lVert f \rVert_{L^p(w)}$ for all $h \ge 0$ with the norm $1$ in $L^{p'}(w)$. By @lem:hip-converse for the measure $w \, dx$, $\lVert g \rVert_{L^p(w)} \le 4 \varphi(a^r) \lVert f \rVert_{L^p(w)}$.
+*The end.* Let $\varepsilon \to 0$. Then $\int g h \, w \, dx \le 4 \varphi(a^r) \lVert f \rVert_{L^p(w)}$ for all $h \ge 0$ with the norm $1$ in $L^{p'}(w)$. With $h$ a multiple of $1_E$ this shows that $g$ is integrable for $w \, dx$ over each set $E$ with $w(E) < \infty$. By @lem:hip-converse for the measure $w \, dx$, $\lVert g \rVert_{L^p(w)} \le 4 \varphi(a^r) \lVert f \rVert_{L^p(w)}$.
 :::
 
 The proof does not assume that $\lVert g \rVert_{L^p(w)}$ is finite, and it covers $p < r$ and $p > r$. If we treat these cases separately, each needs only one of the two algorithms [@duoandikoetxea2001, Chapter 7].
 
 ::: example ex:hwt-extrapolate-hilbert (One exponent is enough)
-Suppose we know @eq:hwt-singular only for $p = 2$. Take $r = 2$, the pairs $(|f|, |Tf|)$ for bounded $f$ with compact support, and for $\varphi(t)$ the constant for the upper bound $t$ of $[W]_{A_2}$. The theorem gives @eq:hwt-singular for $T$, all $p$ and all $w \in A_p$. For $w = 1$ these are the bounds on $L^p(\mathbb{R}^n)$, $1 < p < \infty$.
+Suppose we know @eq:hwt-singular only for $p = 2$. Take $r = 2$, the pairs $(|f|, |Tf|)$ for bounded $f$ with compact support. Let $\varphi(t)$ be the supremum of the norms of $T$ on $L^2(W)$ over all $W$ with $[W]_{A_2} \le t$. It is finite by @eq:hwt-singular for $p = 2$, and it is increasing. The theorem gives @eq:hwt-singular for $T$, all $p$ and all $w \in A_p$. For $w = 1$ these are the bounds on $L^p(\mathbb{R}^n)$, $1 < p < \infty$.
 :::
 
 ## Sequences of functions
@@ -48,7 +48,7 @@ $$ \Big\lVert \Big( \sum_j |T_j f_j|^r \Big)^{1/r} \Big\rVert_{L^p(w)} \le C \, 
 :::
 
 ::: proof
-We use the theorem twice. First take the pairs $(|f|, |T_j f|)$ for all $j$ and $f$, with the exponent $2$ in the hypothesis and the exponent $r$ in the conclusion. So there is an increasing function $\varphi_1$ with $\int |T_j f|^r \, W \, dx \le \varphi_1([W]_{A_r})^r \int |f|^r \, W \, dx$ for all $j$, $f$ and $W \in A_r$.
+We use the theorem twice. First take the pairs $(|f|, |T_j f|)$ for all $j$ and $f$, with the exponent $2$ in the hypothesis and the exponent $r$ in the conclusion. So there is an increasing function $\varphi_1$ with $\int |T_j f|^r \, W \, dx \le \varphi_1([W]_{A_r})^r \int |f|^r \, W \, dx$ for all $j$, $f$ and $W \in A_r$. For $\varphi_1(t)$ we take the least constant for all weights with $[W]_{A_r} \le t$.
 
 Put $f = f_j$ and add over $j$. For the pair of $F = (\sum_j |f_j|^r)^{1/r}$ and $G = (\sum_j |T_j f_j|^r)^{1/r}$ this gives $\int G^r \, W \, dx \le \varphi_1([W]_{A_r})^r \int F^r \, W \, dx$. This is @eq:hwt-start for all pairs $(F, G)$. The theorem with the exponent $r$ in the hypothesis and $p$ in the conclusion is @eq:hwt-vector.
 :::

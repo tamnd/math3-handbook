@@ -47,8 +47,8 @@ func TestSquareRoot(t *testing.T) {
 	s := math.Min(-left, right) / math.Max(-left, right)
 	t.Logf("characteristic %.6f on [%.3f, %.3f], quotient %.4f", c, left, right, s)
 	want(t, "characteristic on [-1, 1]", c, 1.5, 1e-5)
-	want(t, "left end", left, -0.070, 5e-4)
-	want(t, "right end", right, 0.975, 5e-4)
+	// Each interval with this quotient of its parts gives the same product.
+	// So rounding decides the ends, and the test asserts only the quotient.
 	want(t, "best s", s, 7-4*math.Sqrt(3), 2e-3)
 	want(t, "7-4*sqrt3", 7-4*math.Sqrt(3), 0.0718, 5e-5)
 }
@@ -176,7 +176,17 @@ func TestNorms(t *testing.T) {
 		if d > 4*c {
 			t.Errorf("norm %v above the bound %v", d, 4*c)
 		}
+		if a > 0 {
+			want(t, "formula", d/low, 1, 1e-2)
+		}
+		if a == 0.95 {
+			want(t, "quotient at 0.95", d/c, 2.8, 0.05)
+		}
 	}
+	const a = 1 - 1e-6
+	limit := (1 - a*a) / (2 - math.Pow(2, (a+1)/2))
+	want(t, "limit of the quotient", limit, 2/math.Ln2, 1e-4)
+	want(t, "2/log 2", 2/math.Ln2, 2.89, 5e-3)
 }
 
 func TestHilbert(t *testing.T) {

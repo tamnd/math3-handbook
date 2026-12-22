@@ -24,7 +24,7 @@ The idea is to divide $U = \{T^* f > \alpha\}$ into cubes $Q$ that have a point 
 
 *The cubes.* Let $Q_1, Q_2, \dots$ be the maximal dyadic cubes $Q$ with $3 \bar Q \subset U$. They exist because $|U| < \infty$, they are disjoint, and their union is $U$, because $U$ is open. By the sum over $j$ and @eq:hwt-a-infinity it is enough to show for each $Q = Q_j$
 $$ |\{x \in Q : T^* f(x) > 2 \alpha, \ Mf(x) \le \gamma \alpha\}| \le C_0 A \gamma \, |Q| . $$ {#eq:hwt-local-lambda}
-We may assume that the set on the left has a point $x_0$, and that $C_0 A \gamma < 1$.
+We may assume that the set on the left has a point $x_0$. We may also assume $C_0 A \gamma < 1$, because $D \ge 1$ and both bounds are trivial otherwise.
 
 *A point outside $U$.* Let $\ell = \ell(Q)$. The parent $P$ of $Q$ has the side $2 \ell$, and $3 \bar P$ contains a point $z \notin U$. So $T^* f(z) \le \alpha$. Let $\rho = 4 \sqrt n \, \ell$. Then $|x - z| \le \rho$ and $|x - x_0| \le \rho$ for all $x \in Q$. Put $f_1 = f 1_{B_{3\rho}(z)}$ and $f_2 = f - f_1$.
 
@@ -42,7 +42,7 @@ It remains to treat the points $y$ in exactly one of the sets $G$ and $G'$. If $
 
 Together $|T_\varepsilon f_2(x)| \le |T_{\varepsilon'} f(z)| + C_1 A \, Mf(x_0)$. The supremum over $\varepsilon$ gives @eq:hwt-far.
 
-*The end.* The right side of @eq:hwt-far is at most $\alpha + C_1 A \gamma \alpha$. Let $C_0 \ge 2 C_1$. Then $C_1 A \gamma < \frac12$, and $T^* f_2 \le \frac32 \alpha$ on $Q$. So $T^* f(x) > 2 \alpha$ implies $T^* f_1(x) > \frac\alpha2$, and @eq:hwt-near gives @eq:hwt-local-lambda if $C_0$ is at least the constant there. If $C_0 A \gamma \ge 1$, then @eq:hwt-good-lambda holds because $D \ge 1$.
+*The end.* The right side of @eq:hwt-far is at most $\alpha + C_1 A \gamma \alpha$. Let $C_0 \ge 2 C_1$. Then $C_1 A \gamma < \frac12$, and $T^* f_2 \le \frac32 \alpha$ on $Q$. So $T^* f(x) > 2 \alpha$ implies $T^* f_1(x) > \frac\alpha2$, and @eq:hwt-near gives @eq:hwt-local-lambda if $C_0$ is at least the constant there.
 :::
 
 ## The bound for singular integrals
@@ -67,10 +67,10 @@ $$ \int (T^* f)^p \, w \, dx \le 2^{p+1} \gamma^{-p} \int (Mf)^p \, w \, dx \le 
 $$ |Tf| \le T^* f + C A \, Mf + 2^{n/2} A \, |f| . $$ {#eq:hwt-t-by-truncation}
 Fix $x$ and $\varepsilon > 0$, and let $f_1 = f 1_{B_\varepsilon(x)}$ and $f_2 = f - f_1$. By @prop:hcz-kernel-formula, $Tf_2(y) = \int K(y, u) f_2(u) \, du$ for almost every $y \in B_{\varepsilon/2}(x)$. For $|y - x| < \frac\varepsilon2$ condition 3 and the sum over shells, as in the last proof, give $|Tf_2(y) - T_\varepsilon f(x)| \le C A \, Mf(x)$. So $|Tf(y)| \le T^* f(x) + C A \, Mf(x) + |Tf_1(y)|$ for almost every $y \in B_{\varepsilon/2}(x)$. We take means over this ball. By the Cauchy-Schwarz inequality and the bound of $T$ on $L^2$ the mean of $|Tf_1|$ is at most $\big( \frac{1}{|B_{\varepsilon/2}|} \int |Tf_1|^2 \, dy \big)^{1/2} \le 2^{n/2} A \, \big( \frac{1}{|B_\varepsilon|} \int_{B_\varepsilon(x)} |f|^2 \, dy \big)^{1/2}$. Let $\varepsilon \to 0$. By the Lebesgue differentiation theorem for $|Tf|$ and $|f|^2$ (@thm:ldiff-lebesgue-differentiation) we get @eq:hwt-t-by-truncation for almost every $x$. As $|f| \le Mf$ almost everywhere, @eq:hwt-singular follows.
 
-*The extension.* Let $f \in L^p(w)$, and let $f_i = f$ where $|x| \le i$ and $|f(x)| \le i$, and $f_i = 0$ elsewhere. By dominated convergence $f_i \to f$ in $L^p(w)$. So the bounded functions with compact support are dense, and the linear operator $T$ has exactly one continuous extension $\tilde T$. If also $f \in L^2$, then $f_i \to f$ in $L^2$ too. So $Tf_i \to \tilde T f$ in $L^p(w)$ and $Tf_i \to Tf$ in $L^2$. Subsequences converge almost everywhere, and $w \, dx$ and $dx$ have the same null sets. Hence $\tilde T f = Tf$ almost everywhere.
+*The extension.* Let $f \in L^p(w)$, and let $g_i = f$ where $|x| \le i$ and $|f(x)| \le i$, and $g_i = 0$ elsewhere. By dominated convergence $g_i \to f$ in $L^p(w)$. So the bounded functions with compact support are dense, and the linear operator $T$ has exactly one continuous extension $\tilde T$. If also $f \in L^2$, then $g_i \to f$ in $L^2$ too. So $Tg_i \to \tilde T f$ in $L^p(w)$ and $Tg_i \to Tf$ in $L^2$. Subsequences converge almost everywhere, and $w \, dx$ and $dx$ have the same null sets. Hence $\tilde T f = Tf$ almost everywhere.
 :::
 
-The first inequality of @eq:hwt-t-by-m holds for each $A_\infty$ weight for which $\int (Mf)^p \, w \, dx$ is finite.
+The first inequality of @eq:hwt-t-by-m holds for each $A_\infty$ weight.
 
 For the Hilbert transform the condition $A_p$ is also necessary.
 

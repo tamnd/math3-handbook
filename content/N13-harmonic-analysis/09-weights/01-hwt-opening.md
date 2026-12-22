@@ -2,7 +2,7 @@
 title: Which measures?
 ---
 
-Let $w > 0$ be a locally integrable function on $\mathbb{R}^n$, and let $1 < p < \infty$. We ask if there is a constant $C$ with
+Let $w > 0$ be a measurable function on $\mathbb{R}^n$, and let $1 < p < \infty$. We ask if there is a constant $C$ with
 $$ \int (Mf)^p \, w \, dx \le C \int |f|^p \, w \, dx \qquad \text{for all measurable } f . $$ {#eq:hwt-question}
 
 ## Two test functions
@@ -39,7 +39,7 @@ So a bound for $M$ gives one bound for these products over all cubes. For $w = |
 A **weight function**, or weight, is a locally integrable function $w$ on $\mathbb{R}^n$ with $0 < w(x) < \infty$ for almost every $x$. $L^p(w)$ is the space $L^p$ of the measure $w \, dx$, with $\lVert f \rVert_{L^p(w)} = \big( \int |f|^p \, w \, dx \big)^{1/p}$.
 :::
 
-The measure $w \, dx$ is a Radon measure, and it has the same null sets as $dx$. In particular $L^\infty(w) = L^\infty$, and "almost everywhere" has one meaning.
+The measure $w \, dx$ is a Radon measure, and it has the same null sets as $dx$. In Chapter 1 a weight could be $0$ on a set. From now on it is positive almost everywhere. In particular $L^\infty(w) = L^\infty$, and "almost everywhere" has one meaning.
 
 ::: check chk:hwt-opening
 1. For which $a$ is $M$ bounded on $L^3(\mathbb{R}^2)$ with the measure $|x|^a \, dx$?

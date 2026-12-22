@@ -36,7 +36,7 @@ Let $w = 1$ for $x < 0$ and $w = t > 0$ for $x > 0$, and let $p = 2$. If the par
 
 ## The class $A_1$
 
-For $p \to 1$ the factor $(v_Q)^{p-1}$ in @eq:hwt-ap tends to the supremum of $\frac1w$ on $Q$. This gives the definition for $p = 1$.
+For $p \to 1$ the factor $(v_Q)^{p-1}$ in @eq:hwt-ap tends to the essential supremum of $\frac1w$ on $Q$. This gives the definition for $p = 1$.
 
 ::: definition def:hwt-a1 ($A_1$ weight) {lean="none: new; Mathlib has no classes of weights"}
 A weight $w$ is an **$A_1$ weight** if there is a constant $C$ such that for each cube $Q$
