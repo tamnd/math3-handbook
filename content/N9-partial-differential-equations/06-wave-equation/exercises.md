@@ -106,7 +106,7 @@ $$ u(x, t) = \frac{1}{4\pi} \int_{\partial U} \Big( \frac{[\partial_\nu u]}{\var
 ::: exercise exr:pwv-order {level=2 compute=true}
 Use @alg:pwv-leapfrog with $c = 1$.
 
-1. The function $u = \sin \pi x \cos \pi t + \frac12 \sin 3\pi x \cos 3\pi t$ solves the equation on $[0, 1]$ with fixed ends. Take $\delta = \frac1N$ with $N = 20, 40, 80, 160$, and compute up to $t = 1$. Find the largest error for $\lambda = \frac12$ and for $\lambda = 1$, and the order.
+1. The function $u = \sin \pi x \cos \pi t + \frac12 \sin 3\pi x \cos 3\pi t$ solves the equation on $[0, 1]$ with fixed ends. Take $\delta = \frac1N$ with $N = 20, 40, 80, 160$, and compute up to $t = \frac34$. Find the largest error at this time for $\lambda = \frac12$ and for $\lambda = 1$, and the order.
 2. For $\lambda = 1.05$ start with $U_j^0 = U_j^1 = 1$ at the middle of a row with $N = 400$ and $0$ elsewhere. Compute $\lVert U^{k+1} \rVert / \lVert U^k \rVert$ for $k = 50$, $100$ and $150$, and compare with $q$.
 :::
 

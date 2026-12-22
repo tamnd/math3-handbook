@@ -6,13 +6,13 @@ title: The leapfrog scheme
 
 We compute the solution of $u_{tt} = c^2 u_{xx}$ on a grid. The letter $h$ is the initial speed in this chapter, so let $\delta > 0$ be the step in space and $\tau > 0$ the step in time. $U_j^k$ is the computed value at $x = j\delta$, $t = k\tau$. Replace both second derivatives by second differences:
 $$ \frac{U_j^{k+1} - 2U_j^k + U_j^{k-1}}{\tau^2} = c^2 \, \frac{U_{j+1}^k - 2U_j^k + U_{j-1}^k}{\delta^2} . $$
-With the Courant number $\lambda = \frac{c\tau}{\delta}$ this is the *leapfrog scheme*
+With the [[courant-number|Courant number]] $\lambda = \frac{c\tau}{\delta}$ this is the *leapfrog scheme*
 $$ U_j^{k+1} = 2U_j^k - U_j^{k-1} + \lambda^2 \big( U_{j+1}^k - 2U_j^k + U_{j-1}^k \big) . $$ {#eq:pwv-leapfrog}
 The scheme needs two rows to start. The first is $U_j^0 = g(j\delta)$. For the second one Taylor's formula with $u_{tt} = c^2 u_{xx}$ at $t = 0$ gives
 $$ U_j^1 = g(j\delta) + \tau h(j\delta) + \frac{\lambda^2}{2} \Big( g\big( (j+1)\delta \big) - 2g(j\delta) + g\big( (j-1)\delta \big) \Big) . $$ {#eq:pwv-leapfrog-start}
 
 ::: algorithm alg:pwv-leapfrog (Leapfrog scheme)
-Input: the rows $U^0$ and $U^1$ with the indices $0, \dots, N$, the number $\lambda$ and a number $K \ge 1$. Output: the row $U^K$. The end values stay fixed.
+Input: the rows $U^0$ and $U^1$ with the indices $0, \dots, N$ and the same end values, the number $\lambda$ and a number $K \ge 1$. Output: the row $U^K$.
 
 1. For $k = 1, \dots, K - 1$ compute $U_j^{k+1}$ from @eq:pwv-leapfrog for $0 < j < N$, and keep the two end values.
 2. Return $U^K$.
@@ -20,7 +20,8 @@ Input: the rows $U^0$ and $U^1$ with the indices $0, \dots, N$, the number $\lam
 
 ```go file=examples/N9/wave/wave.go region=leapfrog
 // Leapfrog returns the row number steps >= 1 of the leapfrog scheme with
-// the Courant number lambda, from the rows 0 and 1. The end values are kept.
+// the Courant number lambda, from the rows 0 and 1. These rows must have
+// the same end values, which are kept.
 func Leapfrog(u0, u1 []float64, lambda float64, steps int) []float64 {
     old := append([]float64(nil), u0...)
     now := append([]float64(nil), u1...)
@@ -66,11 +67,11 @@ For $\lambda \le 1$ we have $-1 \le p \le 1$ for all $\theta$. So $|z_1|, |z_2| 
 :::
 
 ::: example ex:pwv-courant (A Courant number five percent too large)
-For $\lambda = 1.05$ we have $\lambda^2 - 1 = 0.1025$ and $q = (1.05 + 0.32016)^2 = 1.8773$. Rounding errors of the size $10^{-16}$ contain the pattern $(-1)^j$. After $59$ steps the factor $q^k$ is larger than $10^{16}$. In @fig:pwv-leapfrog the data themselves contain short waves, and the pattern shows after LFSTEPS steps.
+For $\lambda = 1.05$ we have $\lambda^2 - 1 = 0.1025$ and $q = (1.05 + 0.32016)^2 = 1.8773$. Rounding errors of the size $10^{-16}$ contain the pattern $(-1)^j$. After $59$ steps the factor $q^k$ is larger than $10^{16}$. In @fig:pwv-leapfrog the data have a stronger part of this kind, and the pattern shows after $18$ steps.
 :::
 
 ::: figure fig:pwv-leapfrog {fig=n9-pwv-leapfrog width=0.95}
-FIGCAP
+Rows of the leapfrog scheme after $18$ steps for $c = 1$, $\delta = 0.1$, $g(x) = \max(0, 1 - x^2)^3$, $h = 0$ and the start @eq:pwv-leapfrog-start. (a) For $\lambda = 1$ the dots lie on the exact solution. (b) For $\lambda = 1.05$ the values run from $-3.0$ to $3.0$, on another scale. The thin curves are the exact solution at the times $1.8$ and $1.89$.
 :::
 
 There is a reason that needs no computation. The value $U_j^k$ uses the data at the grid points with $|x - j\delta| \le k\delta = \frac{ct}{\lambda}$, where $t = k\tau$. The domain of dependence of the exact value has the radius $ct$. For $\lambda > 1$ the scheme does not see all of it. A change of the data that it does not see changes the solution but not the computed value. So the computed values cannot converge to the solution for all data as $\delta \to 0$. Courant, Friedrichs and Lewy found this argument in 1928 [@courant1928].

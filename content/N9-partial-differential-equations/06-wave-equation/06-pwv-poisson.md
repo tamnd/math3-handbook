@@ -4,7 +4,7 @@ title: Two dimensions
 
 ## The method of descent
 
-A function on $\mathbb{R}^2$ is also a function on $\mathbb{R}^3$ that does not depend on the third variable. The same holds for solutions of the wave equation. Hadamard called the passage from a formula in $n + 1$ dimensions to one in $n$ dimensions the **method of descent**. We apply it to Kirchhoff's formula. The sphere $\partial B(x, t)$ in $\mathbb{R}^3$ then lies over the disc $B(x, t)$ in $\mathbb{R}^2$, as in @fig:pwv-descent, and an integral over the sphere becomes one over the disc.
+A function on $\mathbb{R}^2$ is also a function on $\mathbb{R}^3$ that does not depend on the third variable. The same holds for solutions of the wave equation. Hadamard called the passage from a formula in $n + 1$ dimensions to one in $n$ dimensions the **method of descent** [@hadamard1923]. We apply it to Kirchhoff's formula. The sphere $\partial B(x, t)$ in $\mathbb{R}^3$ then lies over the disc $B(x, t)$ in $\mathbb{R}^2$, as in @fig:pwv-descent, and an integral over the sphere becomes one over the disc.
 
 ::: theorem thm:pwv-poisson (Poisson's formula in two dimensions)
 Let $g \in C^3(\mathbb{R}^2)$ and $h \in C^2(\mathbb{R}^2)$. There is exactly one function $u$ of class $C^2$ on $\mathbb{R}^2 \times [0, \infty)$ with $u_{tt} = \Delta u$, $u(x, 0) = g(x)$ and $u_t(x, 0) = h(x)$. For $t > 0$ it is

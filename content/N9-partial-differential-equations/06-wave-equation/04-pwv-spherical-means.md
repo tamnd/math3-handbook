@@ -4,7 +4,7 @@ title: Spherical means
 
 ## From space to a line
 
-For $n \ge 2$ the operator $\partial_t^2 - \Delta$ is not a product of two transport operators as in @eq:pwv-factors. Poisson's idea is to look at the solution from one point $x$ and to forget directions. We take the mean of $u(\cdot, t)$ over the sphere of radius $r$ around $x$,
+For $n \ge 2$ the operator $\partial_t^2 - \Delta$ is not a product of two transport operators as in @eq:pwv-factors. Poisson's idea is to look at the solution from one point $x$ and to forget directions. We take the [[spherical-mean]] of $u(\cdot, t)$ over the sphere of radius $r$ around $x$,
 $$ M_u(x, r, t) = \frac{1}{n\omega_n} \int_{S^{n-1}} u(x + rz, t) \, d\sigma(z) . $$ {#eq:pwv-mean}
 For $r > 0$ this is @def:plp-spherical-mean for the function $u(\cdot, t)$. The integral makes sense for all real $r$. It is even in $r$, since $\sigma$ does not change under $z \mapsto -z$. For $r = 0$ it is $u(x, t)$. So if we know the mean for small $r$, we know the solution at $x$ (@fig:pwv-spherical-means).
 

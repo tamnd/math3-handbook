@@ -1,0 +1,12 @@
+key: kirchhoff1883
+type: article
+authors: [Gustav Kirchhoff]
+title: Zur Theorie der Lichtstrahlen
+journal: Annalen der Physik
+volume: 254
+number: 4
+year: 1883
+pages: 663-695
+doi: 10.1002/andp.18832540409
+open: false
+note: In German. Gives the value of a solution of the wave equation at a point as an integral over a closed surface around it, and uses it for the diffraction of light.

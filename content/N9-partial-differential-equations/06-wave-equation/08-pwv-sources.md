@@ -45,7 +45,7 @@ $$ u(x, t) = \frac{1}{4\pi c^2} \int_{B(x, ct)} \frac{f\big( y, \, t - |y - x|/c
 ::: example ex:pwv-switch (A source that is switched on)
 Let $f(y, t) = \varphi(y)$ with $\varphi \in C^2(\mathbb{R}^3)$ and $\varphi = 0$ outside $B(0, a)$. The source starts at $t = 0$ and then stays constant. For $t \ge |x| + a$ the ball $B(x, t)$ contains $B(0, a)$, and
 $$ u(x, t) = \int_{\mathbb{R}^3} \frac{\varphi(y)}{4\pi |y - x|} \, dy . $$
-From this time on, $u(x, t)$ is exactly the steady solution of $-\Delta u = \varphi$, the Newtonian potential of Chapter 4. For $t \le |x| - a$ the value is $0$. So the steady field builds up behind a front that moves with the speed $1$. In $\mathbb{R}^2$ the steady state is never reached exactly.
+From this time on, $u(x, t)$ is exactly the steady solution of $-\Delta u = \varphi$, the Newtonian potential of Chapter 4. For $t \le |x| - a$ the value is $0$. So the steady field builds up behind a front that moves with the speed $1$. In $\mathbb{R}^2$ there is no steady field: for $\varphi \ge 0$, not $0$ everywhere, the tail @eq:pwv-tail lets $u(x, t)$ grow at least like a multiple of $\ln t$.
 :::
 
 ::: example ex:pwv-source-line (A source on a line)

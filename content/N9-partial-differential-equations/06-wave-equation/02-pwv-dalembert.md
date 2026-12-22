@@ -81,7 +81,7 @@ The sides of the parallelogram are pieces of the lines $x \pm ct = \text{const}$
 The rule @eq:pwv-parallelogram for $c = 1$, $(x, t) = (2, 0.5)$, $\alpha = 1.5$ and $\beta = 1$. The sum of the values at the two filled points equals the sum at the two open points.
 :::
 
-No derivative occurs in the rule, so a function that is only continuous can satisfy it. The generalized solutions do: the rule passes from $u_k$ to the limit. We use the rule again for waves at a wall and for the leapfrog scheme.
+No derivative occurs in the rule, so a function that is only continuous can satisfy it. The generalized solutions do: the rule passes from $u_k$ to the limit. We use the rule again for the leapfrog scheme.
 
 ::: check chk:pwv-dalembert
 1. Let $c = 2$, $g(x) = x^2$ and $h(x) = x$. Find $u$, and check the equation and the data.
