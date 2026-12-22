@@ -1,7 +1,7 @@
 ---
 title: "Đường đi ngắn nhất như các quy hoạch động"
 source: content/D12-algorithms/08-dynamic-programming/07-dyp-shortest-paths.md
-source_hash: "9af318df"
+source_hash: "9a1afe34"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $G$ là một đồ thị có hướng với trọng số trên các cung v�
 
 ::: proof
 Viết $P$ dưới dạng $P_1 P_2 P_3$, với $P_2$ là phần từ $u$ tới $v$. Nếu một đường đi $Q$ từ $u$ tới $v$ có trọng số nhỏ hơn $P_2$, thì hành trình $P_1 Q P_3$ sẽ có trọng số nhỏ hơn $P$. Một hành trình từ $s$ tới $t$ lặp lại một đỉnh thì chứa một chu trình, và bỏ chu trình đó không làm tăng trọng số, vì không có chu trình nào âm. Lặp lại cho tới khi hành trình là một đường đi. Điều này cho một đường đi từ $s$ tới $t$ nhẹ hơn $P$, điều này sai.
+:::
+
+::: lean prop:dyp-optimality
 :::
 
 Nguyên lý thất bại với đường đi đơn dài nhất, một đường đi không lặp lại đỉnh nào và có số cung lớn nhất. Một đường đi đơn dài nhất từ $s$ tới $t$ có thể chứa một phần từ $u$ tới $v$ không phải là dài nhất từ $u$ tới $v$. Ngoài ra, hai phần dài nhất không nhất thiết nối thành một đường đi đơn, vì chúng có thể có chung một đỉnh (@exr:dyp-longest-path). Các bài toán con không còn độc lập: đường đi tốt nhất từ $u$ tới $v$ phụ thuộc vào các đỉnh mà phần còn lại của đường đi đã dùng. Để ghi nhớ các đỉnh đó, trạng thái phải chứa một tập, như trong @thm:dyp-held-karp, và bảng trở nên lớn theo hàm mũ. Trong một đồ thị không chu trình, không đường đi nào có thể lặp lại một đỉnh, nguyên lý lại đúng, và đường đi dài nhất mất $O(n + m)$ bước.

@@ -1,7 +1,7 @@
 ---
 title: "Sắp xếp tôpô"
 source: content/D12-algorithms/06-graph-algorithms/03-gra-topological.md
-source_hash: "bc3f98e1"
+source_hash: "e4add89c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các công việc của một dự án, các môn học của một chương tr�
 Một đồ thị có hướng là không chu trình nếu nó không có chu trình có hướng nào. Một thứ tự tôpô của một đồ thị có hướng là một danh sách $v_1, v_2, \dots, v_n$ gồm mọi đỉnh của nó, mỗi đỉnh một lần, sao cho mọi cung $(v_i, v_j)$ có $i < j$.
 :::
 
+::: lean def:gra-topological
+:::
+
 D3 nghiên cứu các đồ thị không chu trình và các thứ tự của chúng. Ở đây ta tìm một thứ tự thật nhanh. Nếu đồ thị có một chu trình $w_0, w_1, \dots, w_k = w_0$, không thứ tự nào tồn tại: vị trí của $w_0, w_1, \dots, w_k$ trong danh sách sẽ tăng thực sự, nhưng đỉnh cuối là đỉnh đầu. Chiều ngược lại cũng đúng, và tìm kiếm theo chiều sâu chứng minh nó.
 
 ::: theorem thm:gra-topological-sort (Sắp xếp tôpô theo thời điểm kết thúc)
@@ -20,6 +23,9 @@ Một đồ thị có hướng có một thứ tự tôpô đúng khi nó không
 
 ::: proof
 Ta đã chỉ ra ở trên rằng một đồ thị có chu trình không có thứ tự tôpô. Cho đồ thị không chu trình và cho $(u, v)$ là một cung. Theo @prop:gra-back-arc, phép tìm kiếm không tìm thấy cung ngược nào, nên cung là một cung cây, một cung xuôi hoặc một cung chéo. Với một cung cây hoặc cung xuôi, $v$ là một hậu duệ của $u$, và $f(v) < f(u)$ theo @lem:gra-parenthesis. Với một cung chéo, $f(v) < d(u) < f(u)$, như ta đã chỉ ra trong @sec:gra-dfs. Vậy theo thứ tự giảm dần của thời điểm kết thúc, $u$ đứng trước $v$.
+:::
+
+::: lean thm:gra-topological-sort
 :::
 
 Phương pháp này là một **thuật toán sắp xếp tôpô**: nó tính các thời điểm kết thúc bằng một lần tìm kiếm và liệt kê các đỉnh khi chúng kết thúc, theo thứ tự ngược lại. Phương thức `TopoSort` của gói Go trả về `Order` của @alg:gra-dfs-times, hoặc báo một chu trình.

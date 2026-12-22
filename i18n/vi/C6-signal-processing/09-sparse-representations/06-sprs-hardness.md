@@ -1,7 +1,7 @@
 ---
 title: "Vì sao việc tìm kiếm là khó"
 source: content/C6-signal-processing/09-sparse-representations/06-sprs-hardness.md
-source_hash: "115f5040"
+source_hash: "452b7b13"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Danh sách $\{1,2,3\}, \{1,2,4\}, \{3,5,6\}, \{4,5,6\}$ có phép phủ đúng m
 Danh sách $\{1,2,3\}, \{1,4,5\}, \{2,4,6\}, \{3,5,6\}$ không có phép phủ đúng một lần nào, vì hai bộ ba bất kỳ của nó có chung một phần tử. Ở đây các cột của $B$ độc lập tuyến tính, và mỗi phần tử nằm trong hai bộ ba. Vậy $x = (\frac12, \frac12, \frac12, \frac12)$ là nghiệm duy nhất, và nó có $4$ thành phần khác không.
 :::
 
-Mệnh đề nói về các ma trận có các phần tử $0$ và $1$ với ba số một trong mỗi cột. Nó không nói rằng bài toán là khó đối với các từ điển của Mục 9.4. Nếu $\mu$ nhỏ và $y$ có một biểu diễn đủ thưa, hai phương pháp nhanh tìm được nó. Hai mục tiếp theo chứng minh điều này. Mục Liên kết ở cuối chương trở lại với độ khó.
+Mệnh đề nói về các ma trận có các phần tử $0$ và $1$ với ba số một trong mỗi cột. Nó không nói rằng bài toán là khó đối với các từ điển của @sec:sprs-dictionary. Nếu $\mu$ nhỏ và $y$ có một biểu diễn đủ thưa, hai phương pháp nhanh tìm được nó. Hai mục tiếp theo chứng minh điều này. Mục Liên kết ở cuối chương trở lại với độ khó.
 
 ::: check chk:sprs-hardness
 1. Số các tập gồm $k$ cột tăng thế nào nếu ta tăng gấp đôi $N$ và giữ $k = 2$?

@@ -11,6 +11,9 @@ Let $\mathrm{sa}$ be the suffix array of a word $s$ of length $n$. The **lcp arr
 $$ \mathrm{lcp}[i] = \operatorname{lcp}\bigl(s[\mathrm{sa}[i-1]:], \, s[\mathrm{sa}[i]:]\bigr) \quad \text{for } 1 \le i < n . $$
 :::
 
+::: lean def:str-lcp
+:::
+
 For banana the array is $(0, 1, 3, 0, 0, 2)$, as in @fig:str-suffix-array. The largest entry, 3, belongs to ana and anana, and ana is the longest factor of banana that occurs twice. This holds in general. A factor that occurs at two positions $i$ and $j$ is a common prefix of $s[i:]$ and $s[j:]$. Every suffix between these two in the sorted order shares that prefix, so two neighbours share it too. So the longest repeated factor of $s$ has length $\max_i \mathrm{lcp}[i]$, and it starts at $\mathrm{sa}[i]$ for an $i$ where the maximum is reached.
 
 Comparing the neighbours letter by letter takes $O(n^2)$ steps in the worst case, as for $s = a^n$. The next method takes $O(n)$ steps. It visits the suffixes in the order of the text, $s[0:], s[1:], \dots$, and not in the order of the array.

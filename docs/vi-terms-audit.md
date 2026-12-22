@@ -3481,7 +3481,7 @@ G7 Chapters 1 to 7 chose these words. The volume writes afin, as P3 Chapter 8 do
 | cubic hypersurface; smooth | siêu mặt bậc ba; trơn |
 | proper (morphism); spectrum (of a ring) | riêng; phổ |
 | dimension of a variety; pure dimension; codimension | số chiều của đa tạp; số chiều thuần; đối chiều |
-| chain; maximal chain | xích; xích cực đại |
+| chain; maximal chain; maximal ideal | xích; xích tối đại; iđêan tối đại |
 | finite morphism; with finite fibres | cấu xạ hữu hạn; "có các thớ hữu hạn" |
 | projection from a point | phép chiếu từ một điểm |
 | fibre; theorem on the dimension of fibres; general fibre | thớ; định lý về số chiều của thớ; thớ tổng quát |
@@ -3514,9 +3514,46 @@ G7 Chapters 1 to 7 chose these words. The volume writes afin, as P3 Chapter 8 do
 | Veronese surface; Segre variety; dual curve | mặt Veronese; đa tạp Segre; đường cong đối ngẫu |
 | Pascal's theorem; Cayley-Bacharach theorem | định lý Pascal; định lý Cayley-Bacharach |
 
+G7 Chapter 8 added these words.
+
+| English | Vietnamese |
+|---|---|
+| divisor; effective; principal; canonical divisor | ước; ước hữu hiệu; ước chính; ước chính tắc |
+| linear equivalence; divisor class group | tương đương tuyến tính; nhóm lớp ước |
+| zero; simple, double zero; pole; order at a point | không điểm; không điểm đơn, kép; cực điểm; cấp tại một điểm |
+| genus; Riemann-Roch space; complete linear system | giống; không gian Riemann-Roch; hệ tuyến tính đầy đủ |
+| line section | thiết diện đường thẳng |
+| polar part; partial fraction decomposition | phần chính, as in G6; phép phân tích thành phân thức đơn giản |
+| repartition; entry of a repartition; adele | phân bố (trên đường cong); thành phần; adele |
+| index of speciality; special divisor; defect; obstruction | chỉ số đặc biệt; ước đặc biệt; độ hụt; vật cản |
+| residue; residue pairing; holomorphic differential | thặng dư; phép ghép cặp thặng dư; vi phân chỉnh hình |
+| ramification index; ramification point; branch point | chỉ số phân nhánh; điểm phân nhánh; điểm rẽ nhánh |
+| double covering; Hurwitz formula; handle | phủ hai lá; công thức Hurwitz; quai |
+| smooth projective model; canonical curve | mô hình xạ ảnh trơn; đường cong chính tắc |
+| to separate points, directions | tách các điểm, tách các phương |
+| gap; Clifford's bound | khoảng trống; cận Clifford |
+| stable subspace; finite rank; commutator (Tate's proof) | không gian con ổn định; hạng hữu hạn; giao hoán tử |
+
+G7 Chapter 10 added these words.
+
+| English | Vietnamese |
+|---|---|
+| Grassmannian; Grassmannian variety (the concept) | đa tạp Grassmann; đa tạp đại số Grassmann |
+| Plücker coordinates, relation, embedding | tọa độ Plücker, hệ thức Plücker, phép nhúng Plücker |
+| wedge product; decomposable; Klein quadric | tích ngoài; khả phân; mặt bậc hai Klein |
+| transversal (a line that meets the given lines) | đường cắt chung; the word hoành is only for transversal intersection |
+| full flag; flag variety; chain of subspaces | cờ đầy đủ; đa tạp cờ; xích các không gian con |
+| chart; pivot; row space | bản đồ; phần tử trụ; không gian hàng |
+| (reduced) echelon matrix; jump | ma trận bậc thang (rút gọn); bước nhảy |
+| Schubert cell, variety, calculus; class of a point | ô, đa tạp, phép tính Schubert; lớp của một điểm |
+| expected dimension; general translates | số chiều kỳ vọng; các tịnh tiến tổng quát |
+| eigenline; golden ratio | đường thẳng riêng; tỉ số vàng |
+| share (of cases); total positivity | tỉ lệ; tính dương toàn phần |
+| stated (without proof) | chỉ phát biểu |
+
 ### 5.19 Algebraic number theory (T2)
 
-T2 Chapters 1 to 5, 8, 9 and 11 chose these words.
+T2 chose these words.
 
 | English | Vietnamese |
 |---|---|
@@ -3531,3 +3568,63 @@ T2 Chapters 1 to 5, 8, 9 and 11 chose these words.
 | root of unity; character | căn của đơn vị; đặc trưng |
 | valuation; place; completion | định giá; chỗ của một trường số; bổ sung đầy đủ |
 | local-global principle | nguyên lý địa phương-toàn cục |
+| finiteness of the class group; relation matrix | tính hữu hạn của nhóm lớp; ma trận quan hệ |
+| S-integer; S-unit; S-unit equation | số S-nguyên; phần tử S-khả nghịch; phương trình phần tử S-khả nghịch |
+| unit theorem; unit rank; unit lattice | định lý về các phần tử khả nghịch; hạng của nhóm các phần tử khả nghịch; dàn các phần tử khả nghịch |
+| fundamental unit; system of fundamental units; regulator | phần tử khả nghịch cơ bản; hệ phần tử khả nghịch cơ bản; số điều chỉnh |
+| logarithmic embedding; CM field; real subfield | phép nhúng lôgarit; trường CM; trường con thực |
+| Artin's bound; norm equation; descent | cận Artin; phương trình chuẩn; phép xuống thang |
+| squarefree; cube-free | không có nhân tử bình phương; không có nhân tử lập phương |
+| Dirichlet series; Euler product; summation by parts | chuỗi Dirichlet; tích Euler; phép lấy tổng từng phần |
+| simple pole; residue; to continue (a function) | cực điểm đơn; thặng dư; thác triển |
+| lattice point; Lipschitz boundary; tame boundary | điểm dàn; biên Lipschitz; biên hiền |
+| Dedekind zeta function; completed zeta function | hàm zeta Dedekind; hàm zeta đầy đủ |
+| analytic class number formula; functional equation | công thức giải tích cho số lớp; phương trình hàm |
+| primitive character; character modulo m | đặc trưng nguyên thủy; đặc trưng modulo m |
+| quadratic residue; non-residue | thặng dư bậc hai; phi thặng dư bậc hai |
+| Dirichlet density; natural density | mật độ Dirichlet; mật độ tự nhiên |
+| composite (of two fields) | trường hợp thành |
+| leading coefficient (of an expansion at a point) | hệ số dẫn đầu; of a polynomial: hệ số cao nhất |
+
+### 5.20 Signal processing (C6)
+
+C6 Chapters 6 to 10 chose these words. "Bound" is cận, "bounded" is bị chặn, and noise is always nhiễu. The registry gives the terms with an entry of their own.
+
+| English | Vietnamese |
+|---|---|
+| gain; decibel; delay; impulse response; frequency response | độ lợi; đêxiben; độ trễ; đáp ứng xung; đáp ứng tần số |
+| tone; click; whistle; beats; envelope | âm thuần; tiếng tách; tiếng huýt sáo; phách; đường bao |
+| window; hop; overlap-add; Hann window; sine window | cửa sổ; bước dịch; cộng chồng; cửa sổ Hann; cửa sổ sin |
+| ridge (of a chirp); cross term; marginals | đường gờ; số hạng chéo; phân phối biên |
+| frame; bounds of a frame; frame operator; analysis map | khung; các cận của khung; toán tử khung; ánh xạ phân tích |
+| phase retrieval; sound coder | bài toán khôi phục pha; bộ mã hóa âm thanh |
+| scaling function; details; lifting step; cascade algorithm | hàm tỉ lệ; chi tiết; bước nâng; thuật toán tầng |
+| low-pass filter; high-pass filter; perfect reconstruction | bộ lọc thông thấp; bộ lọc thông cao; tái tạo hoàn hảo |
+| tap (of a filter); vanishing moments | hệ số của bộ lọc; mômen triệt tiêu |
+| pixel; picture; image; mask; edge detection | điểm ảnh; bức ảnh; ảnh; mặt nạ; phát hiện cạnh |
+| blur; deconvolution; matched filter | làm nhòe; giải chập; bộ lọc phối hợp |
+| nonzero entry of a vector; nonzero entry of a matrix; support | thành phần khác không; phần tử khác không; giá |
+| sparse; k-sparse; dictionary; atom; coherence; spark | thưa; k-thưa; từ điển; nguyên tử; độ kết hợp; spark |
+| soft thresholding; hard thresholding; greedy method | ngưỡng mềm; ngưỡng cứng; phương pháp tham lam |
+| basis pursuit; orthogonal matching pursuit; recovery | theo đuổi cơ sở; theo đuổi khớp trực giao; khôi phục |
+| oracle; risk; residual; union bound | nhà tiên tri (oracle); rủi ro; phần dư; cận hợp |
+| compressed sensing; measurement matrix; dual certificate | lấy mẫu nén; ma trận đo; chứng chỉ đối ngẫu |
+| null space property; restricted isometry constant | tính chất không gian null; hằng số đẳng cự hạn chế |
+
+C6 Chapters 1 to 5 chose these words.
+
+| English | Vietnamese |
+|---|---|
+| sample; sampling rate; oversampling; downsampling; upsampling | mẫu; tốc độ lấy mẫu; lấy mẫu vượt mức; giảm mẫu; tăng mẫu |
+| folding; folding frequency; aliasing; an alias | gấp; tần số gấp; chồng phổ; bí danh |
+| zero-order hold; second-order section | khâu giữ bậc không; khâu bậc hai |
+| quantizer; quantization error; dither | bộ lượng tử hóa; sai số lượng tử hóa; nhiễu rung |
+| frequency bin; spectral leakage; periodogram | ngăn tần số; rò rỉ phổ; chu kỳ đồ |
+| overlap-add method (a long convolution in blocks) | phương pháp cộng chồng |
+| passband; stopband; transition band; ripple | dải thông; dải chắn; dải chuyển tiếp; gợn sóng |
+| attenuation; cutoff; linear phase; equiripple | độ suy giảm; tần số cắt; pha tuyến tính; gợn sóng đều |
+| exchange method; level (of the error) | phương pháp trao đổi; mức |
+| wide-sense stationary; power spectral density | dừng theo nghĩa rộng; mật độ phổ công suất |
+| echo canceling; step (of a learning filter) | khử tiếng vọng; bước |
+| transfer function; region of convergence; minimum phase | hàm truyền; miền hội tụ; pha tối thiểu |
+| resonator; notch filter; all-pass filter | bộ cộng hưởng; bộ lọc chặn dải hẹp; bộ lọc toàn thông |

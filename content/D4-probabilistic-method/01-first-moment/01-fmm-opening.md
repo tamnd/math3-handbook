@@ -8,6 +8,9 @@ A [[tournament]] on $n$ players records the result of a round robin: for every t
 Let $1 \le k < n$. A tournament $T$ on $n$ players has property $S_k$ if for every set $K$ of $k$ players there is a player outside $K$ who beats every player of $K$. A tournament with property $S_k$ is a **k-paradoxical tournament**.
 :::
 
+::: lean def:fmm-property-sk
+:::
+
 The cyclic tournament on three players, in which $0$ beats $1$, $1$ beats $2$ and $2$ beats $0$, has property $S_1$: every player loses a game. Property $S_k$ gives $S_j$ for each $j < k$, since we can add players to a set of $j$ players until it has $k$ of them.
 
 Call a set $D$ of players dominating when every player outside $D$ is beaten by some player of $D$. So a tournament has property $S_k$ exactly when it has no dominating set of $k$ or fewer players.
@@ -130,6 +133,9 @@ $$
 g(n_0) = -(2 - \ln 2) k^2 + 2k \ln k + k \ln 2 + k 2^{-k} - \ln k!.
 $$
 Now $\ln k \le k/e$, $\ln 2 < 0.694$, $2 - \ln 2 > 1.306$, and $k 2^{-k} \le 1/2$. Hence $g(n_0) \le -0.570 k^2 + 0.694 k + 0.5 - \ln k!$. The quadratic part decreases for $k \ge 1$ and is $-0.392$ at $k = 2$, so $g(n_0) < 0$ for all $k \ge 2$. Then $g(n) < 0$ for all $n \ge n_0$, which gives @eq:fmm-tournament-bound.
+:::
+
+::: lean thm:fmm-erdos-tournament
 :::
 
 So $n = O(k^2 2^k)$ players suffice for property $S_k$. @fig:fmm-union shows the bound for $k = 2, 3, 4$.

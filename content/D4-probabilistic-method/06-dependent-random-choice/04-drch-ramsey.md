@@ -8,6 +8,9 @@ D1 Chapter 14 defined the [[ramsey-number|Ramsey number]] $R(s, t)$ for complete
 Let $H$ be a graph. The **Ramsey number of a graph** $H$, written $r(H)$, is the least positive integer $N$ such that every coloring of the edges of $K_N$ in red and blue has a [[monochromatic|monochromatic]] copy of $H$. A monochromatic copy is a [[subgraph|subgraph]] of $K_N$, isomorphic to $H$, whose edges all have the same color.
 :::
 
+::: lean def:drch-graph-ramsey
+:::
+
 Let $H$ have $k$ vertices. Then $H$ is a subgraph of $K_k$, so $r(H) \le R(k, k)$, and $r(H)$ exists by @thm:ramsey-finite. Also $r(H) \ge k$, since $K_{k-1}$ has too few vertices. For the complete graph, $r(K_k) = R(k, k)$, and $R(k, k) > 2^{k/2}$ by @thm:erdos-lower-bound. So $r(H)$ can be exponential in the number of vertices of $H$.
 
 For sparse graphs the situation is different. Burr and Erdős [@burrerdos1975] conjectured that $r(H) \le c(\Delta) \, n$ for every graph $H$ with $n$ vertices and maximum degree $\Delta$, where $c(\Delta)$ depends only on $\Delta$. Chvátal, Rödl, Szemerédi and Trotter proved it, and some bipartite graphs need $c(\Delta) \ge 2^{c \Delta}$ for a constant $c > 0$ [@foxsudakov2011, Section 6]. For bipartite graphs, dependent random choice gives a bound of the form $2^{c \Delta} n$.

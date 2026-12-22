@@ -1,7 +1,7 @@
 ---
 title: "Các ma trận ngẫu nhiên làm được điều đó"
 source: content/C6-signal-processing/10-compressed-sensing/06-cpsr-random.md
-source_hash: "b0c6d17d"
+source_hash: "dd6304d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Theo @eq:cpsr-rows ta có $\frac{m \delta^2}{24} \ge s \log \frac{9eN}{s} + \log
 Với $s = 2k$ và $\delta < \frac13$, điều này đáp ứng giả thiết của cột mốc. Cố định $\delta$ và $\eta$, và cho $2k \le N$. Khi đó $m \ge C k \log \frac Nk$ phép đo ngẫu nhiên là đủ cho mọi vectơ $k$-thưa, với xác suất ít nhất $1 - \eta$. Hằng số $C$ chỉ phụ thuộc vào $\delta$ và $\eta$. Số phép đo tỉ lệ với số $k$ các giá trị chưa biết, và độ dài $N$ chỉ góp phần qua lôgarit của nó.
 
 ::: example ex:cpsr-rows (Điều chứng minh đòi hỏi, và điều thực sự cần)
-Cho $N = 256$, $k = 8$ và $\eta = 0.01$. Với $\delta = \frac13$, điều kiện @eq:cpsr-rows với $s = 16$ đòi hỏi $m \ge 21\,777$. Số này gấp $85$ lần $N$, và định lý không nói gì về ma trận $64 \times 256$ của ta. Ngay cả với điều kiện tốt nhất $\delta = \frac{1}{\sqrt2}$ của Mục 10.5, nó cũng đòi hỏi $4840$ hàng.
+Cho $N = 256$, $k = 8$ và $\eta = 0.01$. Với $\delta = \frac13$, điều kiện @eq:cpsr-rows với $s = 16$ đòi hỏi $m \ge 21\,777$. Số này gấp $85$ lần $N$, và định lý không nói gì về ma trận $64 \times 256$ của ta. Ngay cả với điều kiện tốt nhất $\delta = \frac{1}{\sqrt2}$ của @sec:cpsr-stable, nó cũng đòi hỏi $4840$ hàng.
 
 Với $N$ lớn, định lý trở nên có ích. Cho $N = 10^6$, $k = 10$ và $\delta = \frac13$. Khi đó nó đòi hỏi $61\,698$ hàng, tức $6$ phần trăm của $N$.
 

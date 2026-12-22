@@ -46,6 +46,9 @@ $$ \log^{*} x = \min \{ i \geq 0 : \log_2^{(i)} x \le 1 \} . $$
 The tower function is $t(0) = 1$ and $t(j) = 2^{t(j-1)}$ for $j \geq 1$.
 :::
 
+::: lean def:dsu-log-star
+:::
+
 The iterated logarithm counts how often $\log_2$ must be applied to bring $x$ down to at most 1. The tower starts $1, 2, 4, 16, 65536, 2^{65536}$, and $t(5)$ has 19,729 decimal digits. The two functions are inverse to each other in this sense: $\log^{*} x \le j$ exactly when $x \le t(j)$. To see this, use induction on $j$. The case $j = 0$ is the definition. For $x > 1$, $\log^{*} x = 1 + \log^{*}(\log_2 x)$, and $\log_2 x \le t(j - 1)$ exactly when $x \le t(j)$.
 
 So $\log^{*} x = 4$ for $17 \le x \le 65536$, and $\log^{*} x = 5$ for $65536 < x \le 2^{65536}$. The number of atoms in the observable universe is about $10^{80} < 2^{266}$, so $\log^{*}$ of each number that a computer can hold is at most 5.

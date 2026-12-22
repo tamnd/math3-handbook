@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Paley-Zygmund
 source: content/D4-probabilistic-method/03-second-moment/02-smm-paley.md
-source_hash: "b050406f"
+source_hash: "6fc866cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \mathbb{P}(X > \theta \, \mathbb{E} X) \ge (1 - \theta)^2 \, \frac{(\mathbb{E
 Trung bình $\mathbb{E} X$ hữu hạn, vì $X \le 1 + X^2$. Gọi $B$ là biến cố $\{X > \theta \, \mathbb{E} X\}$. Tách $X = X \mathbf{1}_{B^c} + X \mathbf{1}_B$. Trên phần bù $B^c$ ta có $X \le \theta \, \mathbb{E} X$, nên $\mathbb{E}[X \mathbf{1}_{B^c}] \le \theta \, \mathbb{E} X$. Bất đẳng thức của Cauchy và Schwarz (@thm:cauchy-schwarz-expectation) cho $X$ và $\mathbf{1}_B$ cho
 $$ \mathbb{E}[X \mathbf{1}_B] \le \sqrt{\mathbb{E}[X^2] \, \mathbb{E}[\mathbf{1}_B^2]} = \sqrt{\mathbb{E}[X^2] \, \mathbb{P}(B)} . $$
 Cộng hai cận lại, ta được $(1 - \theta) \, \mathbb{E} X \le \sqrt{\mathbb{E}[X^2] \, \mathbb{P}(B)}$. Cả hai vế đều không âm. Bình phương hai vế và chia cho $\mathbb{E}[X^2] > 0$, ta được @eq:smm-paley-zygmund.
+:::
+
+::: lean thm:smm-paley-zygmund
 :::
 
 Kết quả này là **bất đẳng thức Paley-Zygmund** [@paleyzygmund1932]. Với $\theta = 0$, nó nói rằng

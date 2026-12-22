@@ -61,7 +61,7 @@ The share of the $50$ random vectors that each method finds, against the number 
 
 Both methods find all vectors for $k \le 9$, three times the limit of the theorems. At $k = 20$ the greedy method finds $23$ of the $50$ vectors, and basis pursuit still finds all. At $k = 25$ the numbers are $0$ and $26$. This order is not a law. For entries of the sizes $1, \frac45, (\frac45)^2, \dots$ and $k = 25$ the greedy method finds all $50$ vectors, and basis pursuit finds $31$ (@exr:sprs-compute).
 
-If $y$ has noise, the constraint $Ax = y$ is too strict. With a penalty in its place the problem becomes the [[lasso]] (@def:prox-lasso). Section 10.5 bounds the error of the form with the constraint $\lVert Az - y \rVert \le \varepsilon$, and shows how the two forms are related.
+If $y$ has noise, the constraint $Ax = y$ is too strict. With a penalty in its place the problem becomes the [[lasso]] (@def:prox-lasso). @sec:cpsr-stable bounds the error of the form with the constraint $\lVert Az - y \rVert \le \varepsilon$, and shows how the two forms are related.
 
 ::: check chk:sprs-basis-pursuit
 1. What does basis pursuit return if the columns of $A$ are an orthonormal basis?

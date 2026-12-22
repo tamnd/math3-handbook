@@ -7404,10 +7404,10 @@
 - id: order-at-point-curve
   term:
     en: order at a point
-    vi: bậc tại một điểm
+    vi: cấp tại một điểm
   forms:
     en: [orders at points]
-    vi: [các bậc tại một điểm]
+    vi: [cấp tại các điểm]
   home: G7/08-divisors-riemann-roch/02-cdiv-curves
   prerequisites: [smooth-projective-curve, discrete-valuation, uniformizer]
   mathlib: IsDiscreteValuationRing.addVal

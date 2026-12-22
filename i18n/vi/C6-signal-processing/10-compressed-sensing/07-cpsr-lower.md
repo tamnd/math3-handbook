@@ -1,7 +1,7 @@
 ---
 title: "Không phương pháp ổn định nào cần ít hơn nhiều"
 source: content/C6-signal-processing/10-compressed-sensing/07-cpsr-lower.md
-source_hash: "350fe60b"
+source_hash: "7d2af151"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Với $1 \le n \le k$, cho $H_n$ là ma trận $n \times n$ có các phần tử
 Vậy $x$ được xác định bởi $2k$ số $y_0, \dots, y_{2k-1}$.
 :::
 
-Ý tưởng là dãy $y_j$ thỏa mãn một phương trình sai phân, như trong Mục 5.3. Cho $p$ là đa thức monic có các không điểm là $r$ số $t_i$ với $x_i \ne 0$. Ta nhân $p(t_i) = 0$ với $x_i t_i^{\,j}$ và cộng theo $i$:
+Ý tưởng là dãy $y_j$ thỏa mãn một phương trình sai phân, như trong @sec:ztrf-difference. Cho $p$ là đa thức monic có các không điểm là $r$ số $t_i$ với $x_i \ne 0$. Ta nhân $p(t_i) = 0$ với $x_i t_i^{\,j}$ và cộng theo $i$:
 $$ y_{j+r} + c_{r-1} y_{j+r-1} + \dots + c_0 y_j = 0 , \qquad j = 0, \dots, r - 1 . $$ {#eq:cpsr-recurrence}
 Đây là $r$ phương trình tuyến tính cho các hệ số. Khi ta đã biết các không điểm, các giá trị $x_i$ có được từ một hệ với một ma trận Vandermonde (@def:itp-vandermonde). @exr:cpsr-prony hỏi chứng minh.
 
