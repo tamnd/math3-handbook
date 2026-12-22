@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="116.46pt" viewBox="0 0 376 116.46">
 <!-- figure t3-anzf-opening from figs/T3/t3-anzf-opening.py, function opening; fig:anzf-opening -->
-<metadata id="m3-figure">{"name": "t3-anzf-opening", "source": "figs/T3/t3-anzf-opening.py", "function": "opening", "labels": ["fig:anzf-opening"], "sha256": "866fa118968b739000ee33ddbc4410e3510c27dc23876d21484cd20d8f768f6f", "alt": "A map of a long strip, with t from 0 to 40 to the right and sigma from -1 to 2 upwards. The lower edge is light for large t, and the upper part has a middle grey. Six dark spots lie on the dotted middle line sigma = 1/2, at t = 14.1, 21.0, 25.0, 30.4, 32.9 and 37.6. At the left edge there is a light spot at sigma = 1."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anzf-opening", "source": "figs/T3/t3-anzf-opening.py", "function": "opening", "labels": ["fig:anzf-opening"], "sha256": "a84ac4969c7575b49fc9d9b4c8c59a55c3bb6a106b07b10402d330bf197fc004", "alt": "A map of a long strip, with t from 0 to 40 to the right and sigma from -1 to 2 upwards. The lower edge is light for large t, and the upper part has a middle grey. Six dark spots lie on the dotted middle line sigma = 1/2, at t = 14.1, 21.0, 25.0, 30.4, 32.9 and 37.6. At the left edge there is a light spot at sigma = 1 and a dark corner at sigma = -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
