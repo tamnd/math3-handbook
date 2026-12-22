@@ -48,4 +48,4 @@ Seven books cover much of the ground of this one, each with its own order and ta
 - S. Helgason, *Differential Geometry, Lie Groups, and Symmetric Spaces*, joins Chapter 11 to geometry.
 - M. S. Raghunathan, *Discrete Subgroups of Lie Groups*, goes on where Chapter 12 stops.
 
-Before you go on, take one group that you like and that is not in the first tables of this book, for example $U(3)/\{\pm 1\}$. Find its Lie algebra, its fundamental group, its center, its root datum and its smallest faithful representation, by hand or with the programs of this book. Each of these takes a few lines, and together they use almost every chapter.
+Before you go on, take one group that you like and that is not in the first tables of this book, for example $U(4)/\{\pm 1\}$. Find its Lie algebra, its fundamental group, its center, its root datum and its smallest faithful representation, by hand or with the programs of this book. Each of these takes a few lines, and together they use almost every chapter.
