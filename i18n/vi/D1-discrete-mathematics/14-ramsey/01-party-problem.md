@@ -1,7 +1,7 @@
 ---
 title: Bài toán bữa tiệc
 source: content/D1-discrete-mathematics/14-ramsey/01-party-problem.md
-source_hash: "f99db723"
+source_hash: "f8371e88"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:monochromatic (Cách tô màu các cạnh, đơn sắc)
 Cho $n \ge 1$ và $r \ge 1$. Một cách tô màu các cạnh của $K_n$ bằng $r$ màu là một hàm $c$ từ tập các cạnh của $K_n$ vào $\{1, \dots, r\}$. Một tập $S$ các đỉnh là **đơn sắc** theo màu $i$ nếu mọi cạnh có cả hai đầu mút trong $S$ đều có màu $i$. Nếu $|S| = s$, ta gọi $S$ là một $K_s$ màu $i$. Một tam giác đơn sắc là một tập đơn sắc gồm 3 đỉnh.
+:::
+
+::: lean def:monochromatic
 :::
 
 Khi có hai màu, ta gọi chúng là đỏ và xanh. Một tập gồm một đỉnh không có cạnh nào, nên nó đơn sắc theo mọi màu.

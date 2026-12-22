@@ -8,6 +8,9 @@ In how many ways can we write 5 as a sum of positive integers, when the order of
 Let $n \ge 0$ be an integer. An **integer partition** of $n$ is a finite list $\lambda = (\lambda_1, \lambda_2, \dots, \lambda_\ell)$ of positive integers with $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_\ell$ and $\lambda_1 + \dots + \lambda_\ell = n$. The $\lambda_i$ are its parts. We write $p(n)$ for the number of integer partitions of $n$.
 :::
 
+::: lean def:integer-partition
+:::
+
 The parts are listed from the largest to the smallest, so each way to write $n$ as a sum, with the order ignored, gives exactly one list. We also write a partition as a sum, as $3 + 1 + 1$. The number 0 has one partition, the empty list, so $p(0) = 1$. The first values are
 $$ p(0), p(1), \dots, p(12) = 1, 1, 2, 3, 5, 7, 11, 15, 22, 30, 42, 56, 77 . $$
 These are not the set partitions of F1 Chapter 6, which split a set into blocks; Chapter 8 compares the two kinds.
@@ -54,6 +57,9 @@ $$ \prod_{k=1}^{K} (1 + x^k) = \prod_{\substack{j \le K \\ j \text{ odd}}} \frac
 The last product is 1 plus terms of degree greater than $K$. Compare the coefficients of $x^n$ on the two sides for $n \le K$. The partitions of $n$ into distinct parts at most $K$ are as many as the partitions of $n$ into odd parts at most $K$. Since $n \le K$, the bound $K$ on the parts is no condition, and the theorem follows.
 :::
 
+::: lean thm:odd-equals-distinct
+:::
+
 The proof is a computation with series, and it gives no hint how to turn a partition of one kind into a partition of the other kind. J. W. L. Glaisher found such a bijection in 1883 [@glaisher1883]. It uses two facts. Each positive integer can be written in exactly one way as $m \cdot 2^j$ with $m$ odd and $j \ge 0$, and in exactly one way as a sum of distinct powers of 2, its binary form.
 
 ::: proof (Glaisher's proof)
@@ -77,6 +83,9 @@ Euler's product also gives an algorithm. Start with the series 1 and multiply by
 4. | for $m$ from $k$ to $n$
 5. | | set $r_m = r_m + r_{m-k}$
 6. return $r_0, \dots, r_n$, which are $p(0), \dots, p(n)$
+:::
+
+::: lean alg:partition-numbers
 :::
 
 After the pass for $k$, the number $r_m$ is $p_{\le k}(m)$, the number of partitions of $m$ with parts at most $k$, by @eq:gf-partitions-at-most. The algorithm makes about $n^2/2$ additions. The numbers grow fast, so the Go version in `examples/D1/partitions` uses the big integers of the package `math/big`:

@@ -127,3 +127,10 @@ example (k : Type*) [Field k] :
   sorry
 ```
 :::
+
+## Talk about it
+
+- Explain to a friend why the real picture of a curve can hide points.
+- Discuss: two nonempty open subsets of a line always meet. Which habits from $\mathbb{R}^n$ fail here?
+- Teach the main idea: how can a ring of functions know the shape of a variety?
+- Project: choose a parametrized plane curve. Count its points over $\mathbb{F}_7$ from the equation and from the parameter, and explain each difference.

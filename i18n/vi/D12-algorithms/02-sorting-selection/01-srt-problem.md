@@ -1,7 +1,7 @@
 ---
 title: "Bài toán sắp xếp"
 source: content/D12-algorithms/02-sorting-selection/01-srt-problem.md
-source_hash: "aacd4089"
+source_hash: "fa633aaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Ngoài số bước, hai tính chất của một phương pháp sắp xếp có
 Một phương pháp sắp xếp là một **sắp xếp ổn định** nếu các bản ghi có khóa bằng nhau xuất hiện ở đầu ra theo cùng thứ tự như ở đầu vào. Một thuật toán là một **thuật toán tại chỗ** nếu ngoài mảng đầu vào, nó chỉ dùng thêm $O(1)$ từ bộ nhớ, hoặc $O(\log n)$ từ cho một ngăn xếp các lời gọi đệ quy.
 :::
 
+::: lean def:srt-stable
+:::
+
 Tính ổn định có ý nghĩa khi các bản ghi được sắp xếp hai lần. Sắp xếp danh sách một lớp theo tên rồi, bằng một sắp xếp ổn định, theo điểm. Khi đó các học sinh có điểm bằng nhau vẫn theo thứ tự chữ cái. Sắp xếp theo cơ số ở @sec:srt-linear dùng ý này cho mỗi chữ số của các khóa. Bộ nhớ có ý nghĩa khi dữ liệu vừa đủ chứa trong bộ nhớ của máy. Khi đó một phương pháp cần một mảng thứ hai gồm $n$ bản ghi sẽ thất bại, còn một phương pháp tại chỗ vẫn chạy được.
 
 ::: example ex:srt-stable-sorts
@@ -34,6 +37,9 @@ Một dãy cách trạng thái đã sắp xếp bao xa? Một cách đo đếm c
 
 ::: definition def:srt-inversion (Nghịch thế)
 Cho $a_0, \dots, a_{n-1}$ là một dãy các khóa. Một **nghịch thế của dãy** là một cặp chỉ số $(i, j)$ với $i < j$ và $a_i > a_j$. Số nghịch thế của $a$ được viết là $\operatorname{inv}(a)$.
+:::
+
+::: lean def:srt-inversion
 :::
 
 Dãy $5, 2, 4, 6, 1, 3$ có 9 nghịch thế: $(5, 2)$, $(5, 4)$, $(5, 1)$, $(5, 3)$, $(2, 1)$, $(4, 1)$, $(4, 3)$, $(6, 1)$ và $(6, 3)$, viết theo các khóa của chúng. Một dãy đã sắp xếp không có nghịch thế nào, và một dãy $n$ khóa phân biệt theo thứ tự giảm có mọi cặp trong $\binom{n}{2} = n(n-1)/2$ cặp là nghịch thế. Với một hoán vị của $\{1, \dots, n\}$, đây là nghịch thế của hoán vị mà D2 dùng để định nghĩa dấu.
@@ -51,6 +57,9 @@ Một phép đổi chỗ hai phần tử kề nhau $a_k$ và $a_{k+1}$ với $a_
 $$
 \mathbb{E}[\operatorname{inv}(a)] = \sum_{i < j} \mathbb{E}[X_{ij}] = \binom{n}{2} \cdot \frac12 = \frac{n(n-1)}{4} .
 $$
+:::
+
+::: lean prop:srt-insertion-inversions
 :::
 
 Vậy sắp xếp chèn thực hiện trung bình từ $n(n-1)/4$ đến $n(n-1)/4 + n - 1$ phép so sánh. Chi phí trung bình của nó là $\Theta(n^2)$, cùng bậc với trường hợp xấu nhất của nó. Phần 1 nói nhiều hơn: mọi phương pháp chỉ di chuyển các bản ghi bằng các phép đổi chỗ hai phần tử kề nhau, như [sắp xếp nổi bọt]{.idx}, có chi phí trung bình $\Omega(n^2)$. Một thuật toán sắp xếp nhanh phải di chuyển các bản ghi qua những khoảng cách xa. Sắp xếp trộn chuyển chúng sang một mảng thứ hai, sắp xếp vun đống chuyển chúng giữa gốc và các lá của một cây, và sắp xếp nhanh chuyển chúng qua một phần tử chốt.

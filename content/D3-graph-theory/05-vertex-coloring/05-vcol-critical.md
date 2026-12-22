@@ -31,6 +31,9 @@ Every $k$-critical graph $G$ has $\delta(G) \ge k - 1$.
 Suppose that a vertex $v$ has degree at most $k - 2$. The graph $G - v$ is a proper subgraph, so it has a proper coloring with $k - 1$ colors. The neighbours of $v$ use at most $k - 2$ of these colors, so one color is free for $v$. This colors $G$ with $k - 1$ colors, which is impossible.
 :::
 
+::: lean thm:vcol-critical-degree
+:::
+
 A set $S$ of vertices [separates]{.idx} a connected graph $G$ if $G - S$ is not connected. A [separating clique]{.idx} is a separating set that is a clique. A cut vertex is a separating clique of size 1.
 
 ::: proposition prop:vcol-critical-no-cut (No separating clique)

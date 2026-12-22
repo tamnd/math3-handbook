@@ -1010,7 +1010,7 @@ The P4 front and back matter chose these words. The registry gives phân phối 
 | explosion, explosion time; network (of queues) | sự bùng nổ, thời điểm bùng nổ; mạng hàng đợi |
 | renewal function, renewal reward, renewal equation, residual life | hàm đổi mới, phần thưởng đổi mới, phương trình đổi mới, thời gian còn lại (as P3) |
 | arithmetic law (renewal theory) | phân phối có dạng lưới |
-| total progeny, offspring law, criticality, several types | tổng số hậu duệ, phân phối số con, tính tới hạn, nhiều kiểu |
+| total progeny, offspring law, criticality, several types | tổng số con cháu, phân phối của số con, tính tới hạn, nhiều loại |
 | epidemic, basic reproduction number, family line, male line | dịch bệnh, số sinh sản cơ bản, dòng họ, dòng nam |
 | covariance function, spectral measure, Gaussian process regression | hàm hiệp phương sai, độ đo phổ, hồi quy quá trình Gauss |
 | Wiener's series, Kolmogorov-Chentsov theorem, Blumenthal's law | chuỗi Wiener, định lý Kolmogorov-Chentsov, luật Blumenthal |
@@ -1104,6 +1104,29 @@ P4 Chapter 6 (continuous-time Markov chains and queues) chose these words. The r
 | reversed Q-matrix; equilibrium | ma trận Q đảo thời gian; trạng thái cân bằng |
 | arrival; departure; flow into, out of | lần đến; lần rời đi; dòng chảy vào, ra |
 | difference quotient; integral test | tỉ sai phân; tiêu chuẩn tích phân |
+
+P4 Chapter 7 (renewal theory) chose these words. The registry gives quá trình đổi mới, hàm đổi mới, định lý đổi mới sơ cấp, phương trình đổi mới, định lý đổi mới Blackwell, khả tích Riemann trực tiếp, định lý đổi mới then chốt, định lý đổi mới có thưởng, quá trình tái sinh, định luật Little, hàng đợi M/G/1 and định lý giới hạn trung tâm cho xích Markov. The six registry entries of this chapter that said "định lí" now say "định lý", as everywhere else. Residual life is thời gian còn lại, as in the P4 front matter. A weather record is chuỗi số liệu. As in Chapters 5 and 6, an arrival rate is cường độ.
+
+| English | Vietnamese |
+|---|---|
+| residual life; age; inspection paradox | thời gian còn lại; tuổi; nghịch lý kiểm tra |
+| arithmetic (lattice) law; span | phân phối có dạng lưới; bước |
+| locally bounded; upper sum; lower sum | bị chặn địa phương; tổng trên; tổng dưới |
+| size-biased law; reward; cycle | phân phối thiên lệch theo kích thước; phần thưởng; chu kỳ |
+| regeneration times; block sum; Foster's criterion | các thời điểm tái sinh; tổng khối; tiêu chuẩn Foster |
+| Pollaczek-Khinchine formula; load; drift | công thức Pollaczek-Khinchine; cường độ tải; độ trôi |
+| standardized count; geometric tails; fluctuations | số đếm chuẩn hóa; đuôi hình học; dao động |
+
+P4 Chapter 8 (branching processes) chose these words. The registry gives quá trình phân nhánh, tổng số con cháu and quá trình phân nhánh nhiều loại, and the P4 front and back matter now use the same words in place of tổng số hậu duệ and nhiều kiểu. The words of an epidemic follow the N4 chapter: dễ nhiễm, đang nhiễm, đã hồi phục.
+
+| English | Vietnamese |
+|---|---|
+| line (of descent); individual; founder; descendants | dòng họ, dòng; cá thể; cá thể gốc; con cháu |
+| spine; tree with a spine; change of law | xương sống; cây có xương sống; phép đổi phân phối |
+| Lotka's law; Yaglom's law; Borel law; Dwass's formula | phân phối Lotka; định luật Yaglom; phân phối Borel; công thức Dwass |
+| scaled size; mean matrix; singular process | kích thước co giãn; ma trận trung bình; quá trình suy biến |
+| susceptible; infective; recovered; immune | dễ nhiễm; đang nhiễm; đã hồi phục; miễn dịch |
+| final size; outbreak; case; contact | quy mô cuối cùng; đợt bùng phát; ca; tiếp xúc |
 
 ### 5.6 Category theory (F6)
 
@@ -2635,6 +2658,38 @@ A9 Chapter 7 (root systems) chose these words. The registry gives hệ nghiệm,
 | cuboctahedron | khối lập phương-bát diện |
 | dihedral group | nhóm nhị diện |
 
+A9 Chapter 8 (the Weyl group) chose these words. The registry gives nhóm Weyl, phép phản xạ đơn, độ dài trong nhóm Weyl, phần tử dài nhất của nhóm Weyl and số Coxeter của hệ nghiệm. "Từ" is a word in the simple reflections and "chữ cái" is a letter of it, as in Chapter 10. "Cấp" is the order of a group or of an element.
+
+| English | Vietnamese |
+|---|---|
+| inversion | nghịch thế |
+| deletion condition | điều kiện xóa |
+| to act freely / transitively | tác động tự do / bắc cầu |
+| orbit; stabilizer | quỹ đạo; nhóm con ổn định |
+| presentation of a group | phép trình bày của nhóm |
+| product of all simple reflections | tích của mọi phép phản xạ đơn |
+| exceptional types | các kiểu ngoại lệ |
+| closed chamber | buồng đóng |
+
+A9 Chapter 9 (Dynkin diagrams and the classification) chose these words. The registry gives ma trận Cartan, đồ thị Coxeter, sơ đồ Dynkin, tập chấp nhận được, nghiệm cao nhất, hệ thức Serre, định lý Serre về phần tử sinh và hệ thức, đại số Lie ngoại lệ and phân loại các đại số Lie đơn.
+
+| English | Vietnamese |
+|---|---|
+| vertex; neighbor (of a vertex) | đỉnh; đỉnh kề |
+| single / double / triple edge; multiple edge | cạnh đơn / kép / ba; cạnh bội |
+| stroke (of an edge); arrow | nét; mũi tên |
+| chain; branch; branch vertex | xích; nhánh; đỉnh rẽ nhánh |
+| center of a tree; to contract | tâm của cây; co lại |
+| renumbering | phép đánh số lại |
+| leading principal minor | định thức con chính dẫn đầu |
+| type; finite type | kiểu; kiểu hữu hạn |
+| half integer (of a coordinate) | nửa nguyên |
+| folding; to fold | phép gập; gập |
+| isomorphism theorem | định lý đẳng cấu |
+| exponents of a Weyl group | số mũ của nhóm Weyl |
+| path algebra; dimension vector | đại số đường đi; vectơ số chiều |
+| indecomposable representation | biểu diễn không phân tích được |
+
 A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these words. The registry gives đại số bao phổ dụng, đại số lọc, đại số phân bậc liên kết, định lý Poincaré-Birkhoff-Witt, cơ sở PBW and đại số Lie tự do.
 
 | English | Vietnamese |
@@ -2649,6 +2704,31 @@ A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these
 | Witt's formula; Hall basis | công thức Witt; cơ sở Hall |
 | resolution; cohomology of a Lie algebra | giải thức; đối đồng điều của đại số Lie |
 | defect of a path of swaps | độ lệch của một đường đi gồm các phép đổi chỗ |
+
+A9 Chapter 11 (highest weight modules) chose these words. The registry gives dàn trọng, trọng cơ bản, trọng trội, vectơ trọng cao nhất, môđun trọng cao nhất, môđun Verma and hàm phân hoạch Kostant. "Trội" alone is the adjective dominant.
+
+| English | Vietnamese |
+|---|---|
+| highest weight | trọng cao nhất |
+| root lattice; coset of a lattice | dàn nghiệm; lớp kề của dàn |
+| maximal submodule; irreducible quotient | môđun con tối đại; thương bất khả quy |
+| spin module; vector module | môđun spin; môđun vectơ |
+| chain of steps (between weights) | xích các bước |
+
+A9 Chapter 12 (the Weyl character formula) chose these words. The registry gives đặc trưng hình thức, vectơ Weyl, mẫu thức Weyl, đồng nhất thức mẫu thức, đặc trưng vô cùng bé, định lý Harish-Chandra, công thức Freudenthal, công thức đặc trưng Weyl and công thức số chiều Weyl.
+
+| English | Vietnamese |
+|---|---|
+| group ring of the weight lattice | vành nhóm của dàn trọng |
+| strictly dominant | trội ngặt |
+| alternating element; alternating sum | phần tử phản đối xứng; tổng đan dấu |
+| numerator; denominator | tử thức; mẫu thức |
+| shell (of weights) | lớp vỏ |
+| from the top down | từ trên xuống |
+| to act by a scalar / as a number | tác động bằng một vô hướng / như một số |
+| depth of a weight | độ sâu của một trọng |
+| recursion | công thức truy hồi |
+| maximal torus; integration formula | hình xuyến tối đại; công thức tích phân |
 
 ### 5.14 Classical mechanics (C8)
 

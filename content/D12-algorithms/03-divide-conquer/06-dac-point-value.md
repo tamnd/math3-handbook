@@ -39,6 +39,9 @@ $$
 has degree at most $n - 1$. The product for $i$ is 1 at $x_i$ and 0 at each other point $x_j$, so $A(x_i) = y_i$. Uniqueness: if $A$ and $A'$ both qualify, then $A - A'$ has degree less than $n$ and the $n$ roots $x_0, \dots, x_{n-1}$. A nonzero polynomial of degree $d$ has at most $d$ roots, so $A - A' = 0$.
 :::
 
+::: lean prop:dac-interpolation
+:::
+
 To find the coefficients from the values is to interpolate. So a product by values has three steps: evaluate $A$ and $B$ at $2n - 1$ points, multiply the values, and interpolate $C$. The middle step takes $O(n)$ operations. With Horner's rule at each point and Lagrange's formula, the first and the last step take $\Theta(n^2)$ operations, no better than the convolution formula. The gain must come from a choice of the points that makes evaluation and interpolation fast. The points $\pm x$ help: $A(x) = A_e(x^2) + x A_o(x^2)$, where $A_e$ and $A_o$ have the even and the odd coefficients of $A$. So the values at $x$ and $-x$ share the work of $A_e$ and $A_o$ at $x^2$. To repeat this split at each level, the squares must again come in pairs $\pm x^2$. The roots of unity have this property.
 
 ::: check chk:dac-point-value

@@ -46,6 +46,9 @@ $$ \sum_{a \in A} r(a) = \lvert R \rvert = \sum_{b \in B} c(b) . $$ {#eq:cnt-dou
 For $a \in A$, let $R_a = \{(a, b) \in R : b \in B\}$, the pairs of $R$ that start with $a$. Each pair of $R$ lies in exactly one $R_a$, so the sets $R_a$ are disjoint with union $R$. The map $(a, b) \mapsto b$ is a bijection from $R_a$ to the set of $b$ with $(a, b) \in R$, so $\lvert R_a \rvert = r(a)$. The sum rule (@thm:sum-rule) gives $\lvert R \rvert = \sum_a r(a)$. The same argument with the pairs that end in $b$ gives $\lvert R \rvert = \sum_b c(b)$.
 :::
 
+::: lean thm:double-counting
+:::
+
 To prove an identity by **double counting**, find one set that both sides count, and count it in two ways. The set $R$ is the whole idea, so name it in the proof.
 
 ::: example ex:cnt-committees (Committees)

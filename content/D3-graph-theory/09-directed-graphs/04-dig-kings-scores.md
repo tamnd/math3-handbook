@@ -23,6 +23,9 @@ In every tournament, a vertex of largest score is a king.
 Let $v$ have the largest score, and let $w \ne v$ be a vertex that $v$ does not beat, so $w \to v$. Suppose that no vertex that $v$ beats beats $w$. Then $w$ beats every vertex that $v$ beats, and it beats $v$ as well. So $s(w) \ge s(v) + 1$, against the choice of $v$. So $v \to x \to w$ for some $x$.
 :::
 
+::: lean thm:dig-landau-king
+:::
+
 @fig:dig-king shows the paths from a king. A tournament can have many kings: in the directed cycle of length 3 all three vertices are kings. A vertex that beats all others is the only king. If no vertex beats all others, there are at least three kings (@exr:dig-three-kings).
 
 ::: figure fig:dig-king {fig=d3-dig-king width=0.62}
