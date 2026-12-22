@@ -14,14 +14,16 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{F}_{t+}$ | the intersection of the $\mathcal{F}_s$ with $s > t$ | @sec:ctm-filtrations |
-| $\mathcal{F}_\tau$, $\mathcal{F}_{\tau+}$ | the past at a stopping time, for $(\mathcal{F}_t)$ and for $(\mathcal{F}_{t+})$ | @sec:ctm-filtrations |
-| $\tau_n$ | the next time after $\tau$ on the grid of mesh $2^{-n}$ | @sec:ctm-filtrations |
-| $X_t$, $\mu$ | the motion $B_t + \mu t$ and its drift | @sec:ctm-opening |
+| $\mathcal{F}_\tau$ | the σ-algebra of the events before the stopping time $\tau$ | @sec:ctm-filtrations |
+| $\mu$ | the drift of a Brownian motion | @sec:ctm-opening |
+| $X_t$ | the motion with drift | @sec:ctm-opening |
 | $W$ | the motion after a stopping time | @sec:ctm-strong-markov |
-| $\widetilde{B}$ | the path reflected after $\tau$ | @sec:ctm-reflection |
-| $M_t$ | a martingale, and in @sec:ctm-reflection the maximum of $B$ on $[0, t]$ | @sec:ctm-filtrations |
-| $T_a$ | the first time at the level $a$ | @sec:ctm-reflection |
-| $g$ | the last zero before the time $1$ | @sec:ctm-reflection |
+| $\mathbb{P}_x$, $\mathbb{E}_x$ | the probability and the mean for a Brownian motion with the start $x$ | @sec:ctm-strong-markov |
+| $M_t$ | a martingale, and in @sec:ctm-reflection the maximum of a Brownian motion on $[0, t]$ | @sec:ctm-filtrations |
+| $T_a$ | the first time at which a path is at the level $a$ | @sec:ctm-reflection |
+| $K_t$ | the number of the round trips that are complete by the time $t$ | @sec:ctm-reflection |
+| $g$ | the last zero of a Brownian motion before the time $1$ | @sec:ctm-reflection |
 | $S_\rho$ | the first time at the distance $\rho$ from $0$ | @sec:ctm-dynkin |
-| $\mathbb{P}_x$, $\mathbb{E}_x$ | probability and mean for the start $x$ | @sec:ctm-strong-markov |
+| $p_t(z)$ | the density of the increment of a Brownian motion over the time $t$ | @sec:ctm-dynkin |
+
+The filtration $\mathcal{F}_{t+} = \bigcap_{s > t} \mathcal{F}_s$, the past $\mathcal{F}_{\tau+}$ and the grid times $\tau_n$ after $\tau$ are defined in @sec:ctm-filtrations. The reflected path $\widetilde{B}$ is defined in @eq:ctm-reflected.

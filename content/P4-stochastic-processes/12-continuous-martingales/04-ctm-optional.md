@@ -48,7 +48,7 @@ $$ q \, e^{-2 \mu a} + (1 - q) \, e^{2 \mu b} = 1 . $$
 The first formula is the guess @eq:ctm-walk-guess, multiplied above and below by $-e^{2 \mu b}$.
 
 ::: example ex:ctm-firm (The answer for the firm)
-For $\mu = -\frac12$, $a = 1$ and $b = 2$ we get $q = \frac{1 - e^{-2}}{e - e^{-2}} = 0.3348$ and $\mathbb{E}[\tau] = 2(2 - 3q) = 1.9914$. The losses halve the probability of the sale, but the mean time is almost the same. The firm moves faster to its lower end, and this end is farther away.
+For $\mu = -\frac12$, $a = 1$ and $b = 2$ we get $q = \frac{1 - e^{-2}}{e - e^{-2}} = 0.3348$ and $\mathbb{E}[\tau] = 2(2 - 3q) = 1.9914$. The losses halve the probability of the sale, but the mean time is almost the same (@fig:ctm-optional). The firm moves faster to its lower end, and this end is farther away.
 
 For $\mu < 0$ let $b \to \infty$. The events "$a$ is reached before $-b$" increase to "$a$ is reached at some time". So
 $$ \mathbb{P}\Big(\sup_{t \ge 0} (B_t + \mu t) \ge a\Big) = e^{-2 \lvert \mu \rvert a} , \qquad \mu < 0 , $$ {#eq:ctm-sup-drift}
@@ -57,6 +57,16 @@ and the supremum has the exponential law with the rate $2 \lvert \mu \rvert$. Fo
 
 ::: figure fig:ctm-optional {fig=p4-ctm-optional width=1.0 panels=2}
 Exit from $(-2, 1)$ as a function of the drift $\mu$. The curves are the formulas of @prop:ctm-wald, and each dot comes from $4000$ simulated exits with the bridge step of @alg:ctm-exit, mesh $\frac{1}{50}$ and numpy seed $12$. (a) The probability of the exit at $1$. The open point is the firm. (b) The mean exit time. It is largest at $\mu \approx -0.23$, a drift away from the near end $1$.
+:::
+
+The whole law of the exit time can be found in the same way. A function with the same value at both ends turns the unknown place of the exit into a constant.
+
+::: example ex:ctm-exit-transform (The law of the exit time)
+Let $\mu = 0$, $\lambda > 0$, $\theta = \sqrt{2 \lambda}$ and $c = \frac{b - a}{2}$. The process
+$$ Y_t = e^{-\lambda t} \cosh\big(\theta (B_t + c)\big) = \tfrac12 e^{\theta c} e^{\theta B_t - \theta^2 t/2} + \tfrac12 e^{-\theta c} e^{-\theta B_t - \theta^2 t/2} $$
+is a martingale, and it is bounded up to the exit time $\tau$ from $(-b, a)$. At $B_\tau = a$ and at $B_\tau = -b$ we have $\lvert B_\tau + c \rvert = \frac{a+b}{2}$. So @cor:ctm-unbounded gives $\cosh(\theta c) = \mathbb{E}[e^{-\lambda \tau}] \cosh \frac{\theta (a+b)}{2}$, that is
+$$ \mathbb{E}[e^{-\lambda \tau}] = \frac{\cosh\big(\frac{a - b}{2} \sqrt{2 \lambda}\big)}{\cosh\big(\frac{a + b}{2} \sqrt{2 \lambda}\big)} . $$ {#eq:ctm-exit-transform}
+For small $\lambda$ the right side is $1 - \lambda \big(\frac{(a+b)^2}{4} - \frac{(a-b)^2}{4}\big) + O(\lambda^2) = 1 - \lambda ab + O(\lambda^2)$, which gives the mean $ab$ again.
 :::
 
 ::: check chk:ctm-optional

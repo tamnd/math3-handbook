@@ -10,7 +10,7 @@ Fix a probability space $(\Omega, \mathcal{F}, \mathbb{P})$. A filtration in con
 Put $\mathcal{F}_{t+} = \bigcap_{s > t} \mathcal{F}_s$. The filtration is a **right-continuous filtration** if $\mathcal{F}_{t+} = \mathcal{F}_t$ for all $t \ge 0$.
 :::
 
-The family $(\mathcal{F}_{t+})$ is always right-continuous, since $\bigcap_{s > t} \mathcal{F}_{s+} = \mathcal{F}_{t+}$. The natural filtration $\mathcal{F}_t = \sigma(B_u : u \le t)$ of a Brownian motion is not: on the space of continuous paths, "$B$ is above $B_t$ at some time in each interval $(t, t + \varepsilon)$" is an event of $\mathcal{F}_{t+}$, but the path up to $t$ does not decide it. Chapter 11 has the details.
+The family $(\mathcal{F}_{t+})$ is always right-continuous, since $\bigcap_{s > t} \mathcal{F}_{s+} = \mathcal{F}_{t+}$. The natural filtration $\mathcal{F}_t = \sigma(B_u : u \le t)$ of a Brownian motion is not. On the space of continuous paths take the event that $B$ is above $B_t$ at some time in each interval $(t, t + \varepsilon)$. It is in $\mathcal{F}_{t+}$, but the path up to $t$ does not decide it. Chapter 11 has the details.
 
 ::: definition def:ctm-usual-conditions (Usual conditions)
 Let $\mathcal{F}$ be complete. The filtration satisfies the **usual conditions** if it is right-continuous and $\mathcal{F}_0$ contains every subset of every event of probability $0$.
@@ -51,7 +51,7 @@ Let $k = \lfloor 2^n t \rfloor$ and $r = k 2^{-n} \le t$. Then $\{\tau_n \le t\}
 :::
 
 ::: figure fig:ctm-dyadic {fig=p4-ctm-dyadic width=1.0}
-A simulated path from numpy seed $SEED$, with the first time $\tau$ at the level $LEV$ and the grid times $\tau_1 > \tau_2 \ge \tau_3 \ge \tau_4$ after it. At $\tau_n$ we know that $\tau$ is over. The last grid time before $\tau$ would need knowledge of the future.
+A simulated path from numpy seed $89$, with the first time $\tau$ at the level $\frac12$ and the grid times $\tau_1 > \tau_2 > \tau_3 > \tau_4$ after it. At $\tau_n$ we know that $\tau$ is over. The last grid time before $\tau$ would need knowledge of the future.
 :::
 
 If $X$ is adapted, all its paths are right-continuous and $\tau < \infty$, then $X_\tau = \lim_n X_{\tau_n}$. Each $X_{\tau_n}$ is $\mathcal{F}_{\tau_n}$-measurable, so $X_\tau$ is $\mathcal{F}_{\tau+}$-measurable. If $\tau$ is a stopping time for $(\mathcal{F}_t)$, then $X_\tau$ is even $\mathcal{F}_\tau$-measurable. On $\{\tau < t\}$ it is the limit of the $\mathcal{F}_t$-measurable variables $X_{\min(\tau_n, t)}$, and on $\{\tau = t\}$ it is $X_t$.

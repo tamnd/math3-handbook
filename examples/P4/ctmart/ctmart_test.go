@@ -167,3 +167,14 @@ func TestLastSignChange(t *testing.T) {
 	near(t, "first class", hist[0], 0.2511, 5e-5)
 	near(t, "last class", hist[9], 0.1636, 5e-5)
 }
+
+// Round trips between 0 and 1 by the time 100, and the exact tail 2(1 - Phi(2)).
+func TestRoundTrips(t *testing.T) {
+	mean := 0.0
+	for n := 1; n < 200; n++ {
+		mean += 2 * (1 - Phi(float64(2*n)/10))
+	}
+	near(t, "mean number of trips", mean, 3.5027, 5e-5)
+	near(t, "no trip", 2*Phi(0.2)-1, 0.1585, 5e-5)
+	near(t, "maximum above 2", 2*(1-Phi(2)), 0.0455, 5e-5)
+}

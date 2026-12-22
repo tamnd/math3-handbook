@@ -19,6 +19,12 @@ Let $D_n = \{k 2^{-n} T : 0 \le k \le 2^n\}$. By right-continuity the supremum o
 2. If $\lVert M_T \rVert_p = \infty$, there is nothing to prove. Otherwise use P3, @thm:mart-doob-lp on $D_n$, and monotone convergence.
 :::
 
+::: example ex:ctm-exponential-bound (An exponential bound)
+Let $a, t, \theta > 0$. The process $e^{\theta B_s - \theta^2 s/2}$ is a martingale, so $e^{\theta B_s}$ is a submartingale with the mean $e^{\theta^2 s/2}$. By part 1 with $\lambda = e^{\theta a}$, $\mathbb{P}(\max_{s \le t} B_s \ge a) \le e^{-\theta a + \theta^2 t/2}$. The best choice is $\theta = \frac at$:
+$$ \mathbb{P}\Big(\max_{s \le t} B_s \ge a\Big) \le e^{-a^2/(2t)} . $$
+For $a = 2$ and $t = 1$ this is $0.1353$. @cor:ctm-maximum gives the exact value $0.0455$. The bound has the right exponent, and its proof needs no symmetry. So it also works for other processes with an exponential martingale.
+:::
+
 ::: proposition prop:ctm-convergence (Convergence)
 Let $X$ be a submartingale, let all its paths be right-continuous, and let $\sup_t \mathbb{E}[X_t^+] < \infty$. Then $X_t$ converges almost surely as $t \to \infty$ to an integrable variable $X_\infty$. If $M$ is a uniformly integrable martingale, and all its paths are right-continuous, then also $M_t \to M_\infty$ in $L^1$, and $M_t = \mathbb{E}[M_\infty \mid \mathcal{F}_t]$ almost surely for each $t$.
 :::
@@ -29,7 +35,7 @@ Let $a < b$ be rational. Let $U_n$ be the number of upcrossings of $[a, b]$ by $
 For $M$, P3, @thm:mconv-ui gives $M_n \to M_\infty$ in $L^1$ along the integers. For $n \ge t$ we have $M_t = \mathbb{E}[M_n \mid \mathcal{F}_t]$, and $n \to \infty$ gives $M_t = \mathbb{E}[M_\infty \mid \mathcal{F}_t]$. So for $t \ge n$ we have $\mathbb{E} \lvert M_t - M_n \rvert = \mathbb{E} \big\lvert \mathbb{E}[M_\infty - M_n \mid \mathcal{F}_t] \big\rvert \le \mathbb{E} \lvert M_\infty - M_n \rvert$, and $M_t \to M_\infty$ in $L^1$.
 :::
 
-Both results need right-continuous paths, as @ex:ctm-bad-version shows. The next theorem says that good paths can be had. Two processes $M$ and $N$ are modifications of each other if $\mathbb{P}(M_t = N_t) = 1$ for each $t$ (Chapter 10).
+Both results need right-continuous paths, as @ex:ctm-bad-version shows. The next theorem says that good paths can be had. Two processes $M$ and $N$ are modifications of each other if $\mathbb{P}(M_t = N_t) = 1$ for each $t$ (@def:bmc-modification).
 
 ::: theorem thm:ctm-cadlag (Càdlàg modification)
 Let the filtration satisfy the usual conditions, and let $M$ be a martingale. Then $M$ has a modification $N$ that is a martingale and whose paths are all càdlàg.

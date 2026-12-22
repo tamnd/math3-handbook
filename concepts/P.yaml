@@ -3565,3 +3565,66 @@
     vi: [chuyển động Brown nhiều chiều]
   home: P4/10-brownian-construction/07-bmc-dimensions
   prerequisites: [brownian-motion, random-vector]
+- id: continuous-time-martingale
+  term:
+    en: martingale in continuous time
+    vi: martingale thời gian liên tục
+  forms:
+    en: [continuous-time martingale, continuous-time martingales, martingales in continuous time]
+    vi: [martingale với thời gian liên tục]
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [martingale, right-continuous-filtration]
+- id: right-continuous-filtration
+  term:
+    en: right-continuous filtration
+    vi: bộ lọc liên tục phải
+  forms:
+    en: [right-continuous filtrations]
+    vi: []
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [filtration]
+- id: usual-conditions
+  term:
+    en: usual conditions
+    vi: các điều kiện thông thường
+  forms:
+    en: []
+    vi: []
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [right-continuous-filtration]
+- id: cadlag-path
+  term:
+    en: càdlàg path
+    vi: quỹ đạo càdlàg
+  forms:
+    en: [càdlàg paths, càdlàg, cadlag]
+    vi: [càdlàg]
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [stochastic-process]
+- id: brownian-reflection-principle
+  term:
+    en: reflection principle for Brownian motion
+    vi: nguyên lý phản xạ cho chuyển động Brown
+  forms:
+    en: []
+    vi: []
+  home: P4/12-continuous-martingales/06-ctm-reflection
+  prerequisites: [brownian-motion, strong-markov-property]
+- id: arcsine-law
+  term:
+    en: arcsine law
+    vi: luật arcsin
+  forms:
+    en: [arcsine laws, Lévy's arcsine law]
+    vi: [luật arcsin của Lévy]
+  home: P4/12-continuous-martingales/06-ctm-reflection
+  prerequisites: [brownian-motion]
+- id: dynkin-formula
+  term:
+    en: Dynkin's formula
+    vi: công thức Dynkin
+  forms:
+    en: [Dynkin formula]
+    vi: []
+  home: P4/12-continuous-martingales/07-ctm-dynkin
+  prerequisites: [brownian-motion, continuous-time-martingale]

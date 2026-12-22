@@ -19,7 +19,7 @@ For a general $\tau$ let $T > 0$, and use this result for $\tau \wedge T$. The p
 :::
 
 ::: figure fig:ctm-reflection {fig=p4-ctm-reflection width=1.0}
-A simulated path from numpy seed $SEED$ and its reflection after the first time $T_a$ at the level $a = 1$. The path ends at $x = B_t$ below $a$, and the reflected path ends at $2a - x$ above $a$.
+A simulated path from numpy seed $32$ and its reflection after the first time $T_a$ at the level $a = 1$. The path ends at $x = B_t$ below $a$, and the reflected path ends at $2a - x$ above $a$.
 :::
 
 ## The maximum
@@ -44,7 +44,7 @@ $$ h(m, x) = \frac{2 (2m - x)}{\sqrt{2 \pi t^3}} \, e^{-(2m - x)^2 / (2t)} . $$ 
 Part 2 is @prop:brown-maximum, which P3 states without a proof. In particular $\mathbb{P}(M_1 > 1) = 2 (1 - \Phi(1)) = 0.3173$, where $\Phi$ is the distribution function of $N(0, 1)$. @fig:ctm-maximum compares part 2 with a simulation.
 
 ::: figure fig:ctm-maximum {fig=p4-ctm-maximum width=1.0 panels=2}
-The maximum $M_1$ in $20000$ simulated paths with $100$ steps, from numpy seed $SEED$, against the density of $\lvert B_1 \rvert$. (a) The maximum over the grid times. There are too many small values. (b) In each step the maximum between the two grid times is drawn from its exact law, by @ex:ctm-bridge.
+The maximum $M_1$ in $20000$ simulated paths with $100$ steps, from numpy seed $5$, against the density of $\lvert B_1 \rvert$. (a) The maximum over the grid times. There are too many small values. (b) In each step the maximum between the two grid times is drawn from its exact law, by @ex:ctm-bridge.
 :::
 
 ::: example ex:ctm-bridge (The maximum between two grid times)
@@ -85,14 +85,19 @@ With $10^5$ paths and seed $3$, the fraction with $M_1 \ge 1$ is $0.3163$ for $5
 ::: proof
 1. By @cor:ctm-maximum and scaling, $\mathbb{P}(T_a \le t) = \mathbb{P}(\lvert B_t \rvert \ge a) = \mathbb{P}(a^2 / B_1^2 \le t)$. This tends to $1$ as $t \to \infty$. The derivative of $2 \big(1 - \Phi(a/\sqrt t)\big)$ is the density. For large $t$ the density times $t$ is close to $a / \sqrt{2 \pi t}$, so the mean is infinite.
 2. For $\theta = \sqrt{2 \lambda}$ the martingale $e^{\theta B_t - \lambda t}$ is at most $e^{\theta a}$ for $t \le T_a$. By @cor:ctm-unbounded, $1 = \mathbb{E}[e^{\theta a - \lambda T_a}]$.
-3. For $a < b$ the difference $T_b - T_a$ is the first time at which $W_t = B_{T_a + t} - a$ is $b - a$. By @thm:ctm-strong-markov it has the law of $T_{b-a}$ and is independent of $\mathcal{F}_{T_a+}$. All $T_c$ with $c \le a$ are $\mathcal{F}_{T_a+}$-measurable. So the increments over successive intervals are independent. If $a_n \uparrow a$, then $T_{a_n}$ increases to a time $S \le T_a$ with $B_S = \lim_n a_n = a$, so $S = T_a$.
-For the last claim, almost surely all $T_b$ are finite. If $B_t > a$, then $T_b \le t$ for all $b > a$ close to $a$, and $T_b \ge T_{a+}$ for all $b > a$. So $T_{a+} = \lim_{b \downarrow a} T_b$. This limit is increasing and right-continuous in $a$ and has limits from the left. The increment $T_{a+} - T_a$ has the law of $\lim_n T_{1/n}$, which is $0$ since $T_{1/n}$ has the law of $n^{-2} T_1$. So $T_{a+} = T_a$ almost surely for each $a$, and the laws of the increments carry over.
+3. For $a < b$ the difference $T_b - T_a$ is the first time at which $W_t = B_{T_a + t} - a$ is $b - a$. By @thm:ctm-strong-markov it has the law of $T_{b-a}$ and is independent of $\mathcal{F}_{T_a+}$. All $T_c$ with $c \le a$ are $\mathcal{F}_{T_a+}$-measurable. So the increments over successive intervals are independent. If $a_n \uparrow a$, then $T_{a_n}$ increases to a time $S \le T_a$ with $B_S = \lim_n a_n = a$, so $S = T_a$. For the last claim, almost surely all $T_b$ are finite. If $B_t > a$, then $T_b \le t$ for all $b > a$ close to $a$, and $T_b \ge T_{a+}$ for all $b > a$. So $T_{a+} = \lim_{b \downarrow a} T_b$. This limit is increasing and right-continuous in $a$ and has limits from the left. The increment $T_{a+} - T_a$ has the law of $\lim_n T_{1/n}$, which is $0$ since $T_{1/n}$ has the law of $n^{-2} T_1$. So $T_{a+} = T_a$ almost surely for each $a$, and the laws of the increments carry over.
 :::
 
 The passage times have a heavy tail. The median of $T_1$ is $2.198$, but $\mathbb{P}(T_1 > 100) = 0.0797$ (@fig:ctm-passage). The path $a \mapsto T_a$ jumps at each level $a$ where the path $B$ stays at or below its maximum $a$ for some time.
 
 ::: figure fig:ctm-passage {fig=p4-ctm-passage width=1.0 panels=2}
-(a) The density of $T_1$, with its median. (b) The probability $\mathbb{P}(T_1 > t)$ on logarithmic scales, and the line $\sqrt{2/(\pi t)}$, to which it is asymptotic. The dots come from $20000$ simulated paths with the bridge step of @alg:ctm-passage, up to the time $40$, from numpy seed $SEED$.
+(a) The density of $T_1$, with its median. (b) The probability $\mathbb{P}(T_1 > t)$ on logarithmic scales, and the line $\sqrt{2/(\pi t)}$, to which it is asymptotic. The dots come from $20000$ simulated paths with the bridge step of @alg:ctm-passage, up to the time $40$, from numpy seed $4$.
+:::
+
+::: example ex:ctm-round-trips (Round trips between two levels)
+Let $R_1$ be the first time at $0$ after $T_1$, let $R_2$ be the first time at $0$ after the next visit to $1$, and so on. By the strong Markov property a round trip consists of two independent passages over the distance $1$, and successive trips are independent. So $R_n$ has the law of $T_{2n}$. Let $K_t$ be the number of the round trips that are complete by the time $t$. Then for $n \ge 1$
+$$ \mathbb{P}(K_t \ge n) = \mathbb{P}(R_n \le t) = \mathbb{P}(T_{2n} \le t) = \mathbb{P}(\lvert B_t \rvert \ge 2n) . $$
+So $K_t$ has the law of $\big\lfloor \tfrac12 \lvert B_t \rvert \big\rfloor$. The number of trips grows as $\sqrt t$, not as $t$, since the trips have no finite mean time. For $t = 100$ the mean of $K_t$ is $3.5027$, and with the probability $0.1585$ there is no complete trip at all.
 :::
 
 ## The last zero
@@ -112,7 +117,7 @@ since the direction of $(Z, Z')$ is uniform. This is continuous in $s$, so $\mat
 The density is largest at the two ends (@fig:ctm-arcsine). In a game with fair coins the last tie is likely to be close to the start or to the end.
 
 ::: figure fig:ctm-arcsine {fig=p4-ctm-arcsine width=1.0 panels=2}
-(a) Five simulated paths from numpy seed $SEED$, each with its last zero before $1$. (b) The last zero in $20000$ simulated paths with $100$ steps and the bridge step, in $20$ classes, against the arcsine density.
+(a) Five simulated paths from numpy seed $27$, each with its last zero before $1$. (b) The last zero in $20000$ simulated paths with $100$ steps and the bridge step, in $20$ classes, against the arcsine density.
 :::
 
 ::: algorithm alg:ctm-last-zero (The last zero)

@@ -25,4 +25,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From P3 you need martingales in discrete time with [[optional-stopping|optional stopping]] (Chapter 10), [[uniform-integrability|uniform integrability]] and upcrossings (Chapter 11), and [[brownian-motion|Brownian motion]] (Chapter 13). From this volume you need the Q-matrix of Chapter 6 for a comparison, Brownian motion in several dimensions from Chapter 10, and Blumenthal's law from Chapter 11.
+From P3 you need martingales in discrete time with [[optional-stopping-theorem|optional stopping]] (Chapter 10), uniform integrability and upcrossings (Chapter 11), and [[brownian-motion|Brownian motion]] (Chapter 13). From this volume you need the Q-matrix of Chapter 6 for a comparison, Brownian motion in several dimensions (@def:bmc-brownian-rd), and Blumenthal's law from Chapter 11.

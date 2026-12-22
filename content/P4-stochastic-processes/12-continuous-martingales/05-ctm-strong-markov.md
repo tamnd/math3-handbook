@@ -20,8 +20,10 @@ The indicator of a closed set $F$ is the decreasing limit of the functions $\max
 
 If only $\mathbb{P}(\tau < \infty) > 0$, the same proof works on $\{\tau < \infty\}$. For $A \in \mathcal{F}_{\tau+}$ with $A \subseteq \{\tau < \infty\}$ and each measurable set $C$ of paths, $\mathbb{P}(A, W \in C) = \mathbb{P}(A) \, \mathbb{P}(B \in C)$. We use the theorem in this form too. For the motion with the start $x$, the path after $\tau$ is a Brownian motion with the start $B_\tau$.
 
+The constant $\tau = 0$ is a stopping time. For it the theorem says that $B$ is independent of $\mathcal{F}_{0+}$. But each $A \in \mathcal{F}_{0+}$ is itself an event about $B$, so it is independent of itself, and $\mathbb{P}(A) = \mathbb{P}(A)^2$. This is Blumenthal's law again: such an event has the probability $0$ or $1$. The form with $\mathcal{F}_{\tau+}$ therefore says more than a form with $\mathcal{F}_\tau$, which is empty of content at $\tau = 0$.
+
 ::: figure fig:ctm-strong-markov {fig=p4-ctm-strong-markov width=1.0 panels=2}
-(a) A simulated path from numpy seed $SEED$ up to its first time $T_1$ at the level $1$, and three independent ways to continue it. (b) The three continuations in their own time, moved to the start $0$. They are Brownian motions, and they do not depend on the path before $T_1$.
+(a) A simulated path from numpy seed $162$ up to its first time $T_1$ at the level $1$, and three independent ways to continue it. (b) The three continuations in their own time, moved to the start $0$. They are Brownian motions, and they do not depend on the path before $T_1$.
 :::
 
 The theorem needs a stopping time.

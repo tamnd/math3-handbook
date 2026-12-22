@@ -44,13 +44,23 @@ Let $S_\rho = \inf\{t \ge 0 : \lvert B_t \rvert = \rho\}$, and let $0 < r < \lve
 :::
 
 ::: figure fig:ctm-annulus {fig=p4-ctm-annulus width=1.0 panels=2}
-(a) Simulated planar paths from a point at the distance $1$ from $0$, up to the exit from the annulus $\frac12 < \lvert y \rvert < 2$, from numpy seed $SEED$. The inner circle is reached first with the probability $\frac12$. (b) The probability to reach the distance $\frac12$ before the distance $R$, from the distance $1$. For $d = 1$ and $2$ it tends to $1$, for $d = 2$ slowly. For $d = 3$ it tends to $\frac12$.
+(a) Three simulated planar paths from a point at the distance $1$ from $0$, up to the exit from the annulus $\frac12 < \lvert y \rvert < 2$, from numpy seed $12$. The inner circle is reached first with the probability $\frac12$. (b) The probability to reach the distance $\frac12$ before the distance $R$, from the distance $1$. For $d = 1$ and $2$ it tends to $1$, for $d = 2$ slowly. For $d = 3$ it tends to $\frac12$.
 :::
 
-In the plane the return takes long. From the distance $1$, a path reaches the distance $\frac{1}{100}$ before the distance $100$ with the probability $\frac12$, and before the distance $10^6$ with the probability $\frac{6}{8} = \frac34$. In dimension $3$ the first probability is $\frac{0.99}{99.99} = 0.0099$. P1 has the same change between the dimensions $2$ and $3$ for the simple random walk (@thm:polya-recurrence). The walk returns to its starting point in the plane, but Brownian motion returns only to each neighbourhood of it.
+In the plane the return takes long (@fig:ctm-annulus). From the distance $1$, a path reaches the distance $\frac{1}{100}$ before the distance $100$ with the probability $\frac12$, and before the distance $10^6$ with the probability $\frac{6}{8} = \frac34$. In dimension $3$ the first probability is $\frac{0.99}{99.99} = 0.0099$. P1 has the same change between the dimensions $2$ and $3$ for the simple random walk (@thm:polya-recurrence). The walk returns to its starting point in the plane, but Brownian motion returns only to each neighbourhood of it.
 
 ::: example ex:ctm-ball (The mean exit time from a ball)
 Let $\lvert x \rvert < R$. Take $f(y) = \lvert y \rvert^2$ for $\lvert y \rvert \le R$, cut off outside. There $\frac12 \Delta f = d$. So $R^2 = \lvert x \rvert^2 + d \, \mathbb{E}_x[S_R]$, and $\mathbb{E}_x[S_R] = \frac{R^2 - \lvert x \rvert^2}{d}$. For $d = 1$ and $a = b = R$ this is $ab$ again if the start is $0$.
+:::
+
+In dimension $3$ the path comes to a ball for the last time, so it spends a finite time there. The mean of this time has a short form.
+
+::: example ex:ctm-occupation (The time in the unit ball)
+Let $d = 3$. The substitution $u = \lvert z \rvert / \sqrt t$ gives, for $z \ne 0$,
+$$ \int_0^\infty p_t(z) \, dt = \frac{2}{(2 \pi)^{3/2} \lvert z \rvert} \int_0^\infty e^{-u^2/2} \, du = \frac{1}{2 \pi \lvert z \rvert} . $$
+By Fubini's theorem the mean total time in the unit ball for the start $0$ is
+$$ \int_{\lvert y \rvert \le 1} \frac{dy}{2 \pi \lvert y \rvert} = \int_0^1 \frac{4 \pi \rho^2}{2 \pi \rho} \, d\rho = 1 . $$
+The first exit from the ball comes after the mean time $\frac13$. So two thirds of the time belong to later visits. For $d \le 2$ the integral over $t$ diverges, since $p_t(z)$ is of the order $t^{-d/2}$.
 :::
 
 ::: check chk:ctm-dynkin
