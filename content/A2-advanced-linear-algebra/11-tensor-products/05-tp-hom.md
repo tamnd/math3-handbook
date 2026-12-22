@@ -17,6 +17,9 @@ If $V$ and $W$ are finite-dimensional, the map $\Phi$ of @eq:tp-hom-map is an is
 Let $e_1, \dots, e_n$ be a basis of $V$ with dual basis $\varepsilon_1, \dots, \varepsilon_n$ (@thm:dual-basis), and $f_1, \dots, f_m$ a basis of $W$. By @thm:tp-basis the tensors $\varepsilon_j \otimes f_i$ form a basis of $V^{*} \otimes W$. The map $\Phi(\varepsilon_j \otimes f_i)$ sends $e_j$ to $f_i$ and the other $e_k$ to 0, so its matrix is the matrix $E_{ij}$ with a single 1 in place $(i, j)$. These $mn$ matrices form a basis of the matrices of size $m \times n$, so the maps $\Phi(\varepsilon_j \otimes f_i)$ form a basis of $\operatorname{Hom}(V, W)$. A linear map that sends a basis to a basis is an isomorphism.
 :::
 
+::: lean thm:tp-hom
+:::
+
 The proof also says how to go back. A map $T$ with the matrix $[a_{ij}]$ in the two bases is
 $$ T = \Phi\Bigl(\sum_{i, j} a_{ij}\, \varepsilon_j \otimes f_i\Bigr). $$ {#eq:tp-hom-coordinates}
 
@@ -34,6 +37,9 @@ A tensor in $V^{*} \otimes V$ has a slot for a functional and a slot for a vecto
 The **tensor contraction** of $V^{*} \otimes V$ is the linear map $c : V^{*} \otimes V \to F$ with $c(\alpha \otimes v) = \alpha(v)$. More generally, in a tensor product of several factors that contains $V^{*}$ and $V$, the contraction of these two factors applies $c$ to them and does not change the other factors.
 :::
 
+::: lean def:tp-contraction
+:::
+
 On an operator $T$ of $V$, read as a tensor by @thm:tp-hom, the contraction gives a familiar number.
 
 ::: proposition prop:tp-trace-contraction (The trace is a contraction)
@@ -43,6 +49,9 @@ Let $V$ be finite-dimensional and $T \in \operatorname{End}(V)$. Then $\operator
 ::: proof
 Choose a basis $e_1, \dots, e_n$ of $V$ and let $[a_{ij}]$ be the matrix of $T$. By @eq:tp-hom-coordinates with $f_i = e_i$, $\Phi^{-1}(T) = \sum_{i, j} a_{ij}\, \varepsilon_j \otimes e_i$, and
 $$ c\Bigl(\sum_{i, j} a_{ij}\, \varepsilon_j \otimes e_i\Bigr) = \sum_{i, j} a_{ij}\, \varepsilon_j(e_i) = \sum_i a_{ii} = \operatorname{tr} T. $$
+:::
+
+::: lean prop:tp-trace-contraction
 :::
 
 The contraction $c$ and the map $\Phi$ are defined without bases, so this gives the trace of an operator with no choice of basis. In A1 that independence needed the rule $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ (@prop:similar-trace).

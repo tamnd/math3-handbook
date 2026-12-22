@@ -1,0 +1,12 @@
+key: rice2024
+type: article
+authors: [Michael Rice]
+title: A History of Channel Coding in Aeronautical Mobile Telemetry and Deep-Space Telemetry
+journal: Entropy
+volume: 26
+number: 8
+year: 2024
+pages: "694"
+doi: 10.3390/e26080694
+open: true
+note: Section 3 describes the code of length 32 on the Mariner spacecraft, with its generator matrix and its decoder.

@@ -10,6 +10,9 @@ Suppose an operator $T$ has an orthonormal basis of eigenvectors. Its matrix $D$
 An operator $T$ on a finite-dimensional inner product space is **normal** when $T^*T = TT^*$. A square complex matrix $A$ with $A^*A = AA^*$ is a **normal matrix**.
 :::
 
+::: lean def:spec-normal
+:::
+
 Most operators of Chapter 8 are normal:
 
 - a self-adjoint operator, since $T^*T = T^2 = TT^*$;
@@ -50,6 +53,9 @@ Let $T$ be normal. Then:
 Part 1 follows from the norm test: $Tv = 0$ exactly when $T^*v = 0$. For part 2, the operator $T - \lambda I$ is normal, because its adjoint is $T^* - \overline{\lambda}I$, and these two commute. Apply part 1 to it: $(T - \lambda I)v = 0$ gives $(T^* - \overline{\lambda}I)v = 0$. For part 3, let $Tu = \lambda u$ and $Tv = \mu v$ with $\lambda \neq \mu$. By part 2, $T^*u = \overline{\lambda}u$, so
 $$ \lambda\langle u, v \rangle = \langle \overline{\lambda}u, v \rangle = \langle T^*u, v \rangle = \langle u, Tv \rangle = \mu\langle u, v \rangle . $$
 Thus $(\lambda - \mu)\langle u, v \rangle = 0$, and $\langle u, v \rangle = 0$.
+:::
+
+::: lean prop:spec-normal-eigen
 :::
 
 Part 3 says that a normal operator separates its eigenspaces at right angles. The matrix $M$ of @fig:spec-opening fails this: its eigenvectors $(1, 0)$ and $(1, 1)$ are not orthogonal, so $M$ is not normal.

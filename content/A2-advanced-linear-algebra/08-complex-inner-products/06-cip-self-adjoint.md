@@ -10,6 +10,9 @@ A complex number $z$ is real when $\overline{z} = z$. For operators the adjoint 
 An operator $T$ on a finite-dimensional complex inner product space is **self-adjoint** when $T^* = T$, that is, when $\langle Tu, v \rangle = \langle u, Tv \rangle$ for all $u$ and $v$. A square complex matrix $A$ with $A^* = A$ is a **Hermitian matrix**.
 :::
 
+::: lean def:cip-self-adjoint
+:::
+
 By @sec:cip-adjoint, an operator is self-adjoint if and only if its matrix in an orthonormal basis is Hermitian. A Hermitian matrix has a real diagonal, and $a_{jk} = \overline{a_{kj}}$. The map $-iD$ of @ex:cip-derivative is self-adjoint.
 
 ::: example ex:cip-hermitian-2 (A Hermitian matrix of order 2)
@@ -38,6 +41,9 @@ so $(\lambda - \mu)\langle u, v \rangle = 0$, and $\langle u, v \rangle = 0$.
 Part 2. For each operator $S$ and all $u$ and $w$, the polarization identity for operators holds:
 $$ \langle u, Sw \rangle = \frac14\sum_{k=0}^{3} i^k\,\langle x_k, Sx_k \rangle, \qquad x_k = i^ku + w . $$ {#eq:cip-operator-polarization}
 The proof is that of @prop:cip-polarization: expand, multiply by $i^k$ and add. Now apply @eq:cip-operator-polarization to $S = T$ and to $S = T^*$. For every $x$, $\langle x, T^*x \rangle = \langle Tx, x \rangle = \overline{\langle x, Tx \rangle} = \langle x, Tx \rangle$, because $\langle x, Tx \rangle$ is real. So the two right sides agree, and $\langle u, T^*w \rangle = \langle u, Tw \rangle$ for all $u$ and $w$. Thus $T^* = T$.
+:::
+
+::: lean thm:cip-self-adjoint-real
 :::
 
 In the same way, $\langle v, Tv \rangle = 0$ for every $v$ gives $T = 0$. Over $\mathbb{R}$ both facts fail: the quarter turn $R$ of $\mathbb{R}^2$ has $\langle v, Rv \rangle = 0$ for every $v$.

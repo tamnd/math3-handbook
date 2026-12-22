@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C8-classical-mechanics/04-small-oscillations/notes.md
-source_hash: "f5fe640e"
+source_hash: "4614b788"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lagrange xét các dao động nhỏ của một hệ quanh một vị trí cân
 
 ## Đi tiếp từ đây
 
-Các công cụ đến từ N4, các Chương 1, 2, 4, 5, 9 và 10, từ N2, Chương 7, từ A1, Chương 12, và từ A2, các Chương 4 và 13. Chương 6 dùng các phương trình tuyến tính gần một chuyển động quay đều của một vật rắn. Chương 7 viết các dao động nhỏ như một hệ Hamilton. Chương 11 suy ra điều kiện của Kapitza bằng phép lấy trung bình.
+Các công cụ đến từ N4, các Chương 1, 2, 4, 5, 9 và 10, từ N2, Chương 7, từ A1, Chương 12, và từ A2, các Chương 4 và 13. Chương 6 dùng các phương trình tuyến tính gần một chuyển động quay đều của một vật rắn. Chương 7 viết các dao động nhỏ như một hệ Hamilton. @prop:kam-kapitza suy ra điều kiện của Kapitza bằng phép lấy trung bình.
 
 ## Sách khác
 

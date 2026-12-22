@@ -74,6 +74,9 @@ $$ \Lambda V = \Lambda^0 V \oplus \Lambda^1 V \oplus \dots \oplus \Lambda^n V $$
 with the product that extends the wedge product of @def:wedge-exterior-product by bilinearity: $(\sum_k \alpha_k) \wedge (\sum_l \beta_l) = \sum_{k, l} \alpha_k \wedge \beta_l$, where $\alpha_k \wedge \beta_l = 0$ when $k + l > n$. An element of $\Lambda^k V$ is homogeneous of degree $k$.
 :::
 
+::: lean def:wedge-exterior-algebra
+:::
+
 By @prop:wedge-product-rules the product on $\Lambda V$ is associative and bilinear, and $1 \in \Lambda^0 V$ is a unit. So $\Lambda V$ is an associative algebra with unit. Its dimension is $2^n$, with the basis $e_S$, one for each subset of $\{1, \dots, n\}$ (@fig:wedge-subsets). The elements of even degree commute with everything, by part 2.
 
 ## Independence in one test

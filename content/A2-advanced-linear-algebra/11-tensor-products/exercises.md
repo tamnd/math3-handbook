@@ -111,11 +111,17 @@ In Mathlib the tensor product of two modules is `TensorProduct R M N`, written `
 2. Explain which part of @thm:tp-basis this checks, and which part it does not.
 :::
 
+::: lean exr:tp-lean-finrank
+:::
+
 ::: exercise exr:tp-lean-trace {level=3 lean=true}
 In Mathlib, `A ⊗ₖ B` is the Kronecker product of matrices (after `open scoped Kronecker`), indexed by pairs, and `Matrix.trace_kronecker` is the rule 4 of @prop:tp-kronecker-rules.
 
 1. Find `Matrix.trace_kronecker` and `Matrix.det_kronecker` in Mathlib and compare their statements with @prop:tp-kronecker-rules and @prop:tp-kronecker-det. Why does `det_kronecker` need a commutative ring and `trace_kronecker` does not?
 2. Prove `Matrix.trace (A ⊗ₖ B) = Matrix.trace A * Matrix.trace B` for square matrices over a commutative ring without `trace_kronecker`. (The lemmas `Matrix.kronecker_apply`, `Fintype.sum_prod_type` and `Finset.sum_mul_sum` help.)
+:::
+
+::: lean exr:tp-lean-trace
 :::
 
 ::: exercise exr:tp-rank-r-vs-c {level=3}
