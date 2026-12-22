@@ -2273,6 +2273,21 @@ A7 Chapter 2 (localization) and the G6 front and back matter chose these words. 
 | Laurent tails; canonical curve; moduli | đuôi Laurent; đường cong chính tắc; moduli |
 | properly discontinuously; period parallelogram | gián đoạn thực sự; hình bình hành chu kỳ |
 
+A7 Chapter 3 (Noetherian and Artinian rings) chose these words. Chains are xích, and the two conditions are the điều kiện dây chuyền tăng and giảm, as in A4. The factors of a chain of modules are thương, and the factors of a product of rings are nhân tử.
+
+| English | Vietnamese |
+|---|---|
+| fat point; thick (in a direction); embedded point | điểm béo; dày; điểm nhúng |
+| maximal chain; chain lemma | xích tối đại; bổ đề xích |
+| strong induction; renumbering | quy nạp mạnh; đánh số lại |
+| local factors; natural map | nhân tử địa phương; ánh xạ tự nhiên |
+| principal ideal ring; graded ring | vành iđêan chính; vành phân bậc |
+| Akizuki's theorem; Cohen's theorem; Hopkins-Levitzki theorem | định lý Akizuki; định lý Cohen; định lý Hopkins-Levitzki |
+| Krull's principal ideal theorem | định lý iđêan chính của Krull |
+| prime power; exactly divides | lũy thừa nguyên tố; là lũy thừa lớn nhất chia hết |
+| filtration; subquotient | dãy lọc; thương của môđun con |
+| Euclidean algorithm; the tests (of a program) | thuật toán Euclid; các bài kiểm thử |
+
 ### 5.13 Lie algebras (A9)
 
 A9 Chapter 1 (Lie algebras and examples) chose these words. The registry gives đại số Lie trên một trường, hằng số cấu trúc, đại số Lie abel, đại số Lie tuyến tính tổng quát, đại số Lie tuyến tính đặc biệt, đại số Lie trực giao, đại số Lie symplectic, đại số Lie Heisenberg, đại số Lie con, iđêan Lie, đại số Lie thương, tâm của đại số Lie, đại số dẫn xuất, đại số Lie đơn, đồng cấu đại số Lie, phép suy dẫn của đại số Lie, phép suy dẫn trong, biểu diễn phụ hợp, biểu diễn của đại số Lie, môđun Lie and môđun Lie bất khả quy.
