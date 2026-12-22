@@ -8,13 +8,13 @@ The torus of revolution in $\mathbb{R}^3$ with the radii $a > b$ has the metric 
 
 No compact surface in $\mathbb{R}^3$ is flat. Its point farthest from the origin has $K > 0$ (@thm:gcv-compact-elliptic). The plane has $K = 0$, and a local isometry keeps $K$ (@thm:egr-theorema-egregium).
 
-Therefore this volume does not start from surfaces in space. The object is a manifold $M$ with an inner product on each tangent space, and a surface in $\mathbb{R}^3$ is a special case. By a theorem of Nash each Riemannian manifold is isometric to a submanifold of some $\mathbb{R}^N$ (see the notes), but it is easier to compute with the metric than with the embedding.
+Therefore this volume does not start from surfaces in space. The object is a manifold $M$ with an inner product on each tangent space, and a surface in $\mathbb{R}^3$ is a special case. By a theorem of Nash each Riemannian manifold is isometric to a submanifold of some $\mathbb{R}^N$ (see the notes), but we do not use this.
 
 ::: example ex:rmet-flat-lengths (The same curve on two tori)
 Let $\gamma(t) = (t, 2t + 1)$ for $0 \le t \le 2\pi$, in the coordinates $(u, v)$. It is a closed curve on both tori, the slanted line of @fig:rmet-opening. On the flat torus its speed is $\sqrt5$, so its length is $2\pi\sqrt5 = 14.0496$. On the torus of revolution with $a = 2$ and $b = 0.8$ its speed is $\sqrt{(2 + 0.8\cos v)^2 + 2.56}$ with $v = 2t + 1$. A numerical sum gives the length $16.2517$.
 :::
 
-Two questions follow. When are two metrics the same, up to an isometry? @prop:rmet-flat-tori answers this for flat tori. Which metrics does a given manifold carry? Chapter 4 proves that the sphere $S^2$ has no flat metric.
+@prop:rmet-flat-tori decides when two flat tori are isometric. Chapter 4 proves that the sphere $S^2$ has no flat metric.
 
 ::: check chk:rmet-opening
 1. Which length has the curve $t \mapsto F(t, 0)$, $0 \le t \le 2\pi$, on the flat torus?

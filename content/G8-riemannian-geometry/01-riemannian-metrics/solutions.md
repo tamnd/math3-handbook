@@ -143,7 +143,7 @@ Now let $x, y$ be real and $w = u + iv$. Then $du^2 + dv^2 = dw \, d\bar{w} = \f
 ::: solution exr:rmet-grid-error
 The outputs are $1.763802$, $1.763767$ and $1.763746$, with the errors $0.001055$, $0.001019$ and $0.000999$. With $m = 10$ and $200$ steps the output is $1.762891$ and the error is $0.000144$, smaller by the factor $6.93$.
 
-The size of this factor has a reason. A direction in a gap of the angle $a$ between two neighbouring steps costs an excess of at most about $a^2/8$. The slope of the geodesic runs through all values from $1$ to $-1$, so the part of the arc with directions in this gap is of order $a$. The gap adds a term of order $a^3$ to the error. The widest gaps lie beside the slopes $0$ and $\pm 1$, and their size is about $1/m$. So the error is of order $1/m^3$, and we expect a factor near $8$ from $m = 5$ to $m = 10$. The error of the midpoint rule changes this a little.
+The size of this factor has a reason. A direction in a gap of the angle $a$ between two neighbouring steps costs an excess of at most about $a^2/8$. The slope of the geodesic runs through all values from $1$ to $-1$, so the part of the arc with directions in this gap is of order $a$. The gap adds a term of order $a^3$ to the error. The widest gaps lie beside the slopes $0$ and $\pm 1$. Their size is about $1/m$ beside $0$ and about $1/(2m)$ beside $\pm 1$. So the error is of order $1/m^3$, and we expect a factor near $8$ from $m = 5$ to $m = 10$. The mesh also adds an error, and the midpoint rule hides a part of it. With exact weights the factor at $200$ steps is only $2.6$.
 :::
 
 ::: solution exr:rmet-lean-speed

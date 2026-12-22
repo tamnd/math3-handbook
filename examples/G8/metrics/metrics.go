@@ -145,7 +145,16 @@ func (q *queue) Pop() any {
 
 // Distance returns the length of a shortest path in the grid from the point
 // with the indices p to the point with the indices q, and the path.
+// The weight of an edge is its length by the midpoint rule with one part.
 func (gr Grid) Distance(g Metric, p, q [2]int) (float64, []Point) {
+	return gr.Shortest(func(x, y Point) float64 {
+		mid := Point{(x[0] + y[0]) / 2, (x[1] + y[1]) / 2}
+		return g.Norm(mid, Point{y[0] - x[0], y[1] - x[1]})
+	}, p, q)
+}
+
+// Shortest is Distance with a given weight of the edge from x to y.
+func (gr Grid) Shortest(weight func(x, y Point) float64, p, q [2]int) (float64, []Point) {
 	w := gr.NX + 1
 	dist := make([]float64, w*(gr.NY+1))
 	from := make([]int, len(dist))
@@ -170,9 +179,7 @@ func (gr Grid) Distance(g Metric, p, q [2]int) (float64, []Point) {
 			if a < 0 || a > gr.NX || b < 0 || b > gr.NY {
 				continue
 			}
-			x, y := gr.At(i, j), gr.At(a, b)
-			mid := Point{(x[0] + y[0]) / 2, (x[1] + y[1]) / 2}
-			d := top.d + g.Norm(mid, Point{y[0] - x[0], y[1] - x[1]})
+			d := top.d + weight(gr.At(i, j), gr.At(a, b))
 			if k := b*w + a; d < dist[k] {
 				dist[k], from[k] = d, top.k
 				heap.Push(pq, item{d, k})

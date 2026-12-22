@@ -36,7 +36,7 @@ A flat torus $\mathbb{R}^n/\Lambda$ with $n \ge 2$ is homogeneous, by the transl
 
 ## Metrics on Lie groups
 
-Let $G$ be a Lie group with the unit $e$. A metric on $G$ is left-invariant if all left translations $L_g$ are isometries. Each inner product $\langle \cdot, \cdot \rangle_e$ on $T_eG$ gives exactly one, with $\langle X, Y \rangle_g = \langle d(L_{g^{-1}})_g X, d(L_{g^{-1}})_g Y \rangle_e$ for $X, Y \in T_gG$. It is smooth, since its components in a frame of left-invariant fields (@prop:lgp-orientable) are constants. With such a metric $G$ is homogeneous.
+Let $G$ be a Lie group with the unit $e$. A metric on $G$ is left-invariant if all left translations $L_g$ are isometries. Each inner product on $T_eG$ extends to exactly one, for which each $d(L_g)_e$ is an isometry from $T_eG$ to $T_gG$. It is smooth, since its components in a frame of left-invariant fields (@prop:lgp-orientable) are constants. With such a metric $G$ is homogeneous.
 
 ::: definition def:rmet-biinvariant (Bi-invariant metric)
 A **bi-invariant metric** on a Lie group is a Riemannian metric for which all left translations and all right translations are isometries.
@@ -46,7 +46,7 @@ For $h \in G$ let $\operatorname{Ad}(h)$ be the differential at $e$ of the map $
 $$ \langle \operatorname{Ad}(h)X, \operatorname{Ad}(h)Y \rangle_e = \langle X, Y \rangle_e \qquad \text{for all } h \in G, \ X, Y \in T_eG . $$ {#eq:rmet-ad-invariant}
 
 ::: proposition prop:rmet-biinvariant (Compact groups have a bi-invariant metric)
-Each compact Lie group $G$ has a bi-invariant metric.
+Each compact Lie group $G$, connected or not, has a bi-invariant metric.
 :::
 
 ::: proof

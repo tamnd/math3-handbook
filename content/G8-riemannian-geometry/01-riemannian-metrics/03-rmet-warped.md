@@ -10,17 +10,13 @@ Let $f \colon B \to (0, \infty)$ be smooth. The **warped product** $B \times_f F
 
 The subset $\{ b \} \times F$ is a copy of $F$ with all lengths multiplied by $f(b)$. It is orthogonal to $B \times \{ x \}$, a copy of $B$.
 
-Each surface of revolution is a warped product. If $r$ is the length along the profile curve and $f(r)$ is the distance from the axis, its metric is $dr^2 + f(r)^2 d\theta^2$, with $B$ an interval and $F = S^1$. Its Gauss curvature is $K = -\frac{f''}{f}$. @fig:rmet-warped shows three cases.
+Away from the axis, each surface of revolution is a warped product. If $r$ is the length along the profile curve and $f(r)$ is the distance from the axis, its metric is $dr^2 + f(r)^2 d\theta^2$, with $B$ an interval or a circle and $F = S^1$. Its Gauss curvature is $K = -\frac{f''}{f}$ (@prop:gcv-revolution). @fig:rmet-warped shows three cases.
 
 ::: figure fig:rmet-warped {fig=g8-rmet-warped width=1.0}
-Three metrics $dr^2 + f(r)^2 d\theta^2$. Top: the warping functions $\sin r$, $\sqrt{1 + r^2}$ and $e^{-r}$. Bottom: surfaces of revolution with these metrics. The sphere has $K = 1$, the catenoid has $K = -\frac{1}{(1 + r^2)^2}$, and the pseudosphere has $K = -1$.
+Three metrics $dr^2 + f(r)^2 d\theta^2$. (a) to (c): the warping functions $\sin r$, $\sqrt{1 + r^2}$ and $e^{-r}$. (d) to (f): surfaces of revolution with these metrics. The sphere has $K = 1$, the catenoid has $K = -\frac{1}{(1 + r^2)^2}$, and the pseudosphere has $K = -1$.
 :::
 
 We can also multiply $g$ by a positive function. The metrics $e^{2u} g$ with $u \in C^\infty(M)$ form the conformal class of $g$. They measure the same angles as $g$. In the stereographic chart the round metric is conformal to the flat one, with the factor $\frac{4}{(1 + u^2 + v^2)^2}$ (@prop:tlie-round-metric).
-
-::: example ex:rmet-half-space-warped (The half-space as a warped product)
-Let $g = dt^2 + e^{2t}(dx_1^2 + \dots + dx_{n-1}^2)$, the warped product of $\mathbb{R}$ and $\mathbb{R}^{n-1}$ with $f(t) = e^t$. Put $y = e^{-t}$. Then $dy = -y \, dt$, so $g = \frac{1}{y^2}(dx_1^2 + \dots + dx_{n-1}^2 + dy^2)$ on the half-space $y > 0$. For $n = 2$ it is the hyperbolic plane of @def:ccs-hyperbolic-plane.
-:::
 
 ## Rotational metrics
 
@@ -62,18 +58,18 @@ Let $f(r) = ar$ with $a > 0$ and $n = 2$. The metric $dr^2 + a^2 r^2 d\theta^2$ 
 :::
 
 ::: figure fig:rmet-cone {fig=g8-rmet-cone width=1.0}
-Surfaces with the metric $dr^2 + f(r)^2 d\theta^2$ for $0 \le r \le 2$. Left: $f(r) = \frac{r}{2}$, a cone whose lines make $30$ degrees with the axis. Middle: $f(r) = r$, the flat disc. Right: a smooth cap with $f'(0) = 1$, which ends with the slope $f' = \frac12$ of the cone.
+Surfaces with the metric $dr^2 + f(r)^2 d\theta^2$ for $0 \le r \le 2$. (a) $f(r) = \frac{r}{2}$, a cone whose lines make $30$ degrees with the axis. (b) $f(r) = r$, the flat disc. (c) A smooth cap with $f'(0) = 1$, which ends with the slope $f' = \frac12$ of the cone.
 :::
 
 ## The three model metrics
 
 For $k \in \mathbb{R}$ let $\mathrm{sn}_k$ be the solution of $f'' + kf = 0$ with $f(0) = 0$ and $f'(0) = 1$. So
 $$ \mathrm{sn}_k(r) = \frac{\sin \sqrt{k} \, r}{\sqrt{k}} \ (k > 0) , \qquad \mathrm{sn}_0(r) = r , \qquad \mathrm{sn}_k(r) = \frac{\sinh \sqrt{-k} \, r}{\sqrt{-k}} \ (k < 0) . $$ {#eq:rmet-sn}
-Each is odd with the derivative $1$ at $0$. So $dr^2 + \mathrm{sn}_k(r)^2 ds^2$ is a smooth metric on a ball about $0$ in $\mathbb{R}^n$, with $b = \frac{\pi}{\sqrt{k}}$ for $k > 0$ and $b = \infty$ otherwise. For $n = 2$ its curvature is $-\frac{\mathrm{sn}_k''}{\mathrm{sn}_k} = k$.
+Each is odd with the derivative $1$ at $0$. So $dr^2 + \mathrm{sn}_k(r)^2 ds^2$ is a smooth metric on a ball about $0$ in $\mathbb{R}^n$, with $b = \frac{\pi}{\sqrt{k}}$ for $k > 0$ and $b = \infty$ otherwise. For $n = 2$ its curvature is $-\frac{\mathrm{sn}_k''}{\mathrm{sn}_k} = k$ (@thm:egr-orthogonal).
 
 For $k = 0$ it is the metric of $\mathbb{R}^n$. For $k = 1$ it is the metric of $S^n$ without one point: the map $(r, \omega) \mapsto (\sin r \, \omega, \cos r)$ has the derivative $(\cos r \, \omega, -\sin r)$ in $r$, of length $1$, and stretches vectors tangent to $S^{n-1}$ by $\sin r$. For $k = -1$ it is hyperbolic space (@sec:rmet-hyperbolic).
 
-In a rotational metric $|v| \ge |dr(v)|$, with equality for radial $v$. So the radial segments are shortest curves, and $d(0, x) = |x|$. Each point of $S^n$ can be the centre, by a rotation. So the distance on $S^n$ is $\arccos(x \cdot y)$, as G4 found for $n = 2$.
+In a rotational metric $|v| \ge |dr(v)|$, with equality for radial $v$. A curve from $0$ to $x$ has a first time at which it reaches the sphere $r = |x|$. Up to this time its length is at least $|x|$. So the radial segment is a shortest curve, and $d(0, x) = |x|$. Each point of $S^n$ can be the centre, by a rotation. So the distance on $S^n$ is $\arccos(x \cdot y)$, and for $y = -x$ this holds by continuity. G4 found it for $n = 2$.
 
 The sphere has two centres, $r = 0$ and $r = \pi$. In general, a metric $dr^2 + f(r)^2 ds^2$ on $0 < r < L$ closes to a smooth metric on a sphere exactly if $f(r)$ and $f(L - r)$ both satisfy the condition of @prop:rmet-rotational.
 

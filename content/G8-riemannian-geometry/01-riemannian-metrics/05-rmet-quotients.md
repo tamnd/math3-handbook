@@ -23,7 +23,7 @@ The charts of $M/\Gamma$ must be $x \circ (q|_V)^{-1}$, where $V$ is the domain 
 
 ## Projective spaces and lens spaces
 
-The group $\{ 1, -1 \}$ acts on $S^n$ by isometries and without fixed points, so the action is a covering space action (@lem:covr-finite-free). So $\mathbb{R}P^n$ has a metric that is locally the metric of $S^n$. The distance of $[x]$ and $[y]$ is $\arccos |x \cdot y|$, the smaller of the distances of $x$ to $y$ and to $-y$.
+The group $\{ 1, -1 \}$ acts on $S^n$ by isometries and without fixed points, so the action is a covering space action (@lem:covr-finite-free). So $\mathbb{R}P^n$ has a metric that is locally the metric of $S^n$. The distance of $[x]$ and $[y]$ is $\arccos |x \cdot y|$, the smaller of the distances of $x$ to $y$ and to $-y$. The reason is that a curve in $\mathbb{R}P^n$ lifts to a curve of the same length from $x$ to $y$ or to $-y$.
 
 Let $\zeta = e^{2\pi i/p}$ and let $q$ be prime to $p$. The isometry $(z_1, z_2) \mapsto (\zeta z_1, \zeta^q z_2)$ of $S^3$ generates a group of order $p$ whose action is a covering space action (@prop:covr-lens). So the lens space $L(p, q)$ has a metric that is locally the metric of $S^3$.
 
@@ -42,7 +42,7 @@ The square lattice $\mathbb{Z}^2$ has the shortest length $1$. The hexagonal lat
 :::
 
 ::: figure fig:rmet-tori {fig=g8-rmet-tori width=0.95}
-Two lattices with cells of area $1$, and their shortest nonzero vectors. Left: the square lattice has four of the length $1$. Right: the hexagonal lattice has six of the length $1.07457$.
+Two lattices with cells of area $1$, and their shortest nonzero vectors. (a) The square lattice has four of the length $1$. (b) The hexagonal lattice has six of the length $1.07457$.
 :::
 
 ::: proposition prop:rmet-flat-tori (When flat tori are isometric)
@@ -73,11 +73,11 @@ $$ 0 \le 2 \langle a, b \rangle \le |a|^2 \le |b|^2 . $$ {#eq:rmet-reduced}
 6. return $a, b$
 :::
 
-Each return to step 2 makes $|a|^2 + |b|^2$ smaller, and only finitely many lattice vectors are shorter than a given one, so the loop ends. At the end $|c| \ge |b|$, which means $2 |\langle a, b \rangle| \le |a|^2$. So the output satisfies @eq:rmet-reduced. The function `Reduce` of the package `examples/G8/metrics` does this. The basis $(4, 1), (7, 4)$ becomes $(-1, 2), (-4, -1)$, with $|a|^2 = 5$, $\langle a, b \rangle = 2$ and $|b|^2 = 17$.
+Each return to step 2 makes $|a|^2 + |b|^2$ smaller, and only finitely many lattice vectors are shorter than a given one, so the loop ends. Then $|c| \ge |b|$, so $2|\langle a, b \rangle| \le |a|^2$, and @eq:rmet-reduced holds. The function `Reduce` in `examples/G8/metrics` turns $(4, 1), (7, 4)$ into $(-1, 2), (-4, -1)$, with $|a|^2 = 5$, $\langle a, b \rangle = 2$ and $|b|^2 = 17$.
 
 The numbers $|a|^2, \langle a, b \rangle, |b|^2$ decide the isometry class of the torus. Let $k, l$ be integers with $l \ne 0$. By @eq:rmet-reduced,
 $$ |ka + lb|^2 \ge (k^2 - |kl| + l^2) |a|^2 + l^2 (|b|^2 - |a|^2) \ge |b|^2 , $$ {#eq:rmet-lattice-minima}
-since $k^2 - |kl| + l^2 \ge 1$. So $|a|$ is the shortest length of a nonzero vector, and $|b|$ is the shortest length outside the line of $a$. The area of the cell, with the square $|a|^2|b|^2 - \langle a, b \rangle^2$, then fixes $\langle a, b \rangle \ge 0$. So the lattice determines the three numbers. Conversely, if they agree for two lattices, the linear map from one reduced basis to the other is orthogonal, and the tori are isometric by @prop:rmet-flat-tori.
+since $k^2 - |kl| + l^2 \ge 1$. So $|a|$ is the shortest length of a nonzero vector, and $|b|$ is the least number $\rho$ such that the lattice vectors of length at most $\rho$ span the plane. The area of the cell, with the square $|a|^2|b|^2 - \langle a, b \rangle^2$, then fixes $\langle a, b \rangle \ge 0$. So the lattice determines the three numbers. Conversely, if they agree for two lattices, the linear map from one reduced basis to the other is orthogonal, and the tori are isometric by @prop:rmet-flat-tori.
 
 ::: check chk:rmet-quotients
 1. Are the tori of the lattices spanned by $(1, 0), (0, 2)$ and by $(1, 0), (1, 2)$ isometric?

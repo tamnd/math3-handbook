@@ -55,7 +55,7 @@ Let $g$ be a Riemannian metric on $S^2$ such that each rotation in $SO(3)$ is an
 Let $X_1 = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}$, $X_2 = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ and $X_3 = \begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix}$, a basis of the tangent space of $SU(2)$ at the unit element.
 
 1. Show that each left-invariant metric on $SU(2)$ is isometric to a left-invariant metric for which $X_1, X_2, X_3$ are orthogonal.
-2. The Berger metrics are those with $|X_1| = \epsilon$ and $|X_2| = |X_3| = 1$. Show that the right translations by the diagonal matrices of $SU(2)$ are isometries, and that $\frac12 H$ is a Riemannian submersion onto $S^2(\frac12)$ for each $\epsilon$. Find the length of the fibres.
+2. The Berger metrics are those for which $X_1, X_2, X_3$ are orthogonal with $|X_1| = \epsilon$ and $|X_2| = |X_3| = 1$. Show that the right translations by the diagonal matrices of $SU(2)$ are isometries, and that $\frac12 H$ is a Riemannian submersion onto $S^2(\frac12)$ for each $\epsilon$. Find the length of the fibres.
 :::
 
 ::: exercise exr:rmet-cpn-isotropic {level=3}

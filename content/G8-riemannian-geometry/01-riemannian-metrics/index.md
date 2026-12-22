@@ -5,10 +5,10 @@ title: "Riemannian metrics"
 Take a square and glue its opposite sides. The result is a torus with the geometry of the plane near each point: a small triangle on it has the angle sum $\pi$. The surface of a ring is also a torus, but its Gauss curvature $K$ takes positive and negative values (@fig:rmet-opening). The two are diffeomorphic, but no map between them keeps all lengths. So lengths are an extra structure on a smooth manifold, a Riemannian metric.
 
 ::: figure fig:rmet-opening {fig=g8-rmet-opening width=0.95}
-Two metrics on the torus. Left: the surface of revolution with the radii $2$ and $0.8$. Its curvature goes from $K = 0.4464$ on the outer circle to $K = -1.0417$ on the inner circle. Right: the square of side $2\pi$ with opposite sides glued, with $K = 0$ at each point. The closed line on it has the slope $2$.
+Two metrics on the torus. (a) The surface of revolution with the radii $2$ and $0.8$. Its curvature goes from $K = 0.4464$ on the outer circle to $K = -1.0417$ on the inner circle. (b) The square of side $2\pi$ with opposite sides glued, with $K = 0$ at each point. The closed line on it has the slope $2$.
 :::
 
-G4 defined Riemannian metrics, the length of a curve and the distance of two points. This chapter builds the examples that the volume uses, by a few constructions: products, warped products, and quotients by groups of isometries. They give spheres, projective spaces, flat tori, lens spaces and hyperbolic spaces.
+G4 defined Riemannian metrics, the length of a curve and the distance of two points. This chapter builds the examples of the volume by products, warped products, and quotients by groups of isometries.
 
 ## Goals
 

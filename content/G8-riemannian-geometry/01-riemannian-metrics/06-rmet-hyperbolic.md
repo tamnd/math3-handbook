@@ -14,7 +14,7 @@ The form @eq:rmet-lorentz is not positive on $\mathbb{R}^{n+1}$, so we must chec
 
 The map $(r, \omega) \mapsto (\sinh r \, \omega, \cosh r)$ covers $\mathbb{H}^n$. Its derivative in $r$ is $(\cosh r \, \omega, \sinh r)$, with the square $\cosh^2 r - \sinh^2 r = 1$. A vector tangent to $S^{n-1}$ is multiplied by $\sinh r$. So
 $$ g = dr^2 + \sinh^2 r \, ds^2 , $$ {#eq:rmet-hyperbolic-polar}
-the rotational metric with $f = \mathrm{sn}_{-1}$ of @sec:rmet-warped. So $r$ is the distance from $e_{n+1}$.
+for $n \ge 2$ the rotational metric with $f = \mathrm{sn}_{-1}$ of @sec:rmet-warped. For $n = 1$ the curve $(\sinh r, \cosh r)$ has the speed $1$. So $r$ is the distance from $e_{n+1}$.
 
 ## The ball and the half-space
 
@@ -37,16 +37,14 @@ $$ \kappa(b)_n = -1 + \frac{2(b_n + 1)}{|b + e|^2} = \frac{1 - |b|^2}{|b + e|^2}
 So $\kappa(b)$ is in the half-space exactly if $b$ is in the ball. Since $\kappa$ is its own inverse, it is a diffeomorphism from the ball onto the half-space. By @eq:rmet-inversion and @eq:rmet-kappa-height, $\frac{|d\kappa_b v|}{\kappa(b)_n} = \frac{2|v|}{1 - |b|^2}$. The left side is the length of $d\kappa_b v$ in $g_{\mathrm{half}}$, and the right side is the length of $v$ in $g_{\mathrm{ball}}$.
 :::
 
-For $n = 2$ the half-space model is the hyperbolic plane of @def:ccs-hyperbolic-plane, so $\mathbb{H}^2$ has $K = -1$ (@thm:ccs-hyperbolic-curvature). The ball and the half-space model are conformal to the flat metric, so they show angles correctly. @fig:rmet-models shows three geodesics in each model, taken from @thm:ccs-hyperbolic-geodesics.
+For $n = 2$ the half-space model is the hyperbolic plane of @def:ccs-hyperbolic-plane, with $K = -1$ (@thm:ccs-hyperbolic-curvature). @fig:rmet-models shows three of its geodesics (@thm:ccs-hyperbolic-geodesics) in each model.
 
 ::: figure fig:rmet-models {fig=g8-rmet-models width=1.0}
-Three geodesics (solid, dashed, dotted) in the three models of $\mathbb{H}^2$. Left: on the hyperboloid each lies in a plane through $0$. Middle: in the disc they are two diameters and an arc that meets the unit circle at right angles. Right: in the half-plane they are a vertical line and two half-circles with centres on the $x$-axis.
+Three geodesics (solid, dashed, dotted) in the three models of $\mathbb{H}^2$. (a) On the hyperboloid each lies in a plane through $0$. (b) In the disc they are two diameters and an arc that meets the unit circle at right angles. (c) In the half-plane they are a vertical line and two half-circles with centres on the $x$-axis.
 :::
 
 ::: example ex:rmet-half-plane-distance (A segment that is not shortest)
-In the half-plane let $p = (-1, 1)$ and $q = (1, 1)$. The horizontal segment has the height $1$, so its length is $2$. The two points also lie on the half-circle of radius $\sqrt2$ about $0$. With $x = \sqrt2 \cos\theta$, $y = \sqrt2 \sin\theta$ the speed is $\frac{1}{\sin\theta}$, so the arc from $\theta = \frac{\pi}{4}$ to $\frac{3\pi}{4}$ has the length
-$$ \int_{\pi/4}^{3\pi/4} \frac{d\theta}{\sin\theta} = \Big[ \ln \tan \frac{\theta}{2} \Big]_{\pi/4}^{3\pi/4} = 2 \ln(1 + \sqrt2) = 1.76275 . $$
-This is the distance, by @eq:rmet-half-space-distance in the next section.
+In the half-plane let $p = (-1, 1)$ and $q = (1, 1)$. The horizontal segment has the height $1$, so its length is $2$. The two points also lie on the half-circle $x = \sqrt2\cos\theta$, $y = \sqrt2\sin\theta$. Its speed is $\frac{1}{\sin\theta}$, with the antiderivative $\ln\tan\frac{\theta}{2}$. So the arc from $\frac{\pi}{4}$ to $\frac{3\pi}{4}$ has the length $2\ln(1 + \sqrt2) = 1.76275$. This is the distance, by @eq:rmet-half-space-distance in the next section.
 :::
 
 ::: check chk:rmet-hyperbolic

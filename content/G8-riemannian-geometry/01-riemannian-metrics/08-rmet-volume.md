@@ -9,7 +9,7 @@ $$ |dV_g|(v_1, \dots, v_n) = \sqrt{\det \big( \langle v_i, v_j \rangle \big)} \q
 This is the volume of the parallelepiped that the vectors span (@thm:wedge-gram-volume). It is $1$ on each orthonormal basis, and a linear map $A$ of $T_pM$ multiplies it by $|\det A|$, where an $n$-form has the factor $\det A$. The function $|dV_g|$ is the **Riemannian density** of $g$. On an oriented manifold it is the absolute value of $dV_g$, and we write $dV_g$ for it in all cases. In a chart $|dV_g|(\partial_1, \dots, \partial_n) = \sqrt{\det(g_{ij})}$.
 
 ::: proposition prop:rmet-density (Integration against the density)
-Let $(M, g)$ be a Riemannian manifold, with or without an orientation. There is exactly one linear map $f \mapsto \int_M f \, dV_g$ on the continuous functions with compact support such that, for each chart $x \colon U \to \mathbb{R}^n$ and each $f$ with support in $U$,
+Let $(M, g)$ be a Riemannian manifold, connected or not, with or without an orientation. There is exactly one linear map $f \mapsto \int_M f \, dV_g$ on the continuous functions with compact support such that, for each chart $x \colon U \to \mathbb{R}^n$ and each $f$ with support in $U$,
 $$ \int_M f \, dV_g = \int_{x(U)} \big( f \sqrt{\det(g_{ij})} \big) \circ x^{-1} \, dx^1 \cdots dx^n . $$ {#eq:rmet-density-chart}
 The integral is $\ge 0$ for $f \ge 0$. If $F \colon N \to M$ is an isometry, then $\int_N (f \circ F) \, dV = \int_M f \, dV$. If $M$ is oriented and $f$ is smooth, it is the integral of the form $f \, dV_g$.
 :::
@@ -34,21 +34,19 @@ If $\pi \colon \tilde{M} \to M$ is a local isometry and a covering with $k$ shee
 
 In a product chart of a warped product $B \times_f F$ with $\dim F = m$, the matrix of $g$ has the blocks $g_B$ and $f^2 g_F$. So its determinant is $f^{2m} \det g_B \det g_F$, and
 $$ dV_g = f^m \, dV_{g_B} \, dV_{g_F} , \qquad \mathrm{vol}(B \times_f F) = \mathrm{vol}(F) \int_B f^m \, dV_{g_B} $$ {#eq:rmet-warped-volume}
-for compact $F$. For a rotational metric the ball of radius $R$ about the centre has the volume $\mathrm{vol}(S^{n-1}) \int_0^R f(r)^{n-1} \, dr$.
+for compact $F$. If $B$ is not compact, the integral is again a supremum. For a rotational metric the ball of radius $R$ about the centre has the volume $\mathrm{vol}(S^{n-1}) \int_0^R f(r)^{n-1} \, dr$.
 
 ::: proposition prop:rmet-submersion-volume (Volume and submersions)
 Let $\pi \colon M \to N$ be a Riemannian submersion of compact manifolds in which all fibres have the volume $c$. Then $\mathrm{vol}(M) = c \cdot \mathrm{vol}(N)$.
 :::
 
 ::: proof
-Near $p \in M$ take a chart $(x, y)$ of $M$ in which $\pi$ is $(x, y) \mapsto x$ (@cor:sie-local-forms). Let $X_i$ be the horizontal lift of the coordinate field $\partial_{x^i}$ of $N$. In $M$, $\partial_{x^i} - X_i$ is vertical, so it is a combination of the $\partial_{y^k}$. So the change from the basis $(\partial_{x^i}, \partial_{y^k})$ to $(X_i, \partial_{y^k})$ has the determinant $1$. The $X_i$ are orthogonal to the $\partial_{y^k}$, so the Gram determinant is a product:
-$$ \det(g) = \det \big( \langle X_i, X_j \rangle \big) \cdot \det \big( \langle \partial_{y^k}, \partial_{y^l} \rangle \big) = \det(h) \circ \pi \cdot \det(g_{\text{fibre}}) . $$
+Near $p \in M$ take a chart $(x, y)$ of $M$ in which $\pi$ is $(x, y) \mapsto x$ (@cor:sie-local-forms). Let $X_i$ be the horizontal lift of the coordinate field $\partial_{x^i}$ of $N$. In $M$, $\partial_{x^i} - X_i$ is vertical, so it is a combination of the $\partial_{y^k}$. So the change from the basis $(\partial_{x^i}, \partial_{y^k})$ to $(X_i, \partial_{y^k})$ has the determinant $1$. The $X_i$ are orthogonal to the $\partial_{y^k}$, so $\det(g) = (\det(h) \circ \pi) \cdot \det(g_{\text{fibre}})$.
+
 By Fubini's theorem, for a continuous $f$ with support in this chart,
 $$ \int_M f \, dV_g = \int_N \Big( \int_{\pi^{-1}(q)} f \, dV \Big) dV_h(q) . $$ {#eq:rmet-coarea}
 By a partition of unity this holds for each continuous $f$ on $M$. For $f = 1$ the inner integral is $c$.
 :::
-
-For the Hopf map @exr:rmet-hopf-volume checks this in coordinates.
 
 ::: example ex:rmet-cpn-volume (The volume of complex projective space)
 The fibres of $S^{2n+1} \to \mathbb{C}P^n$ are great circles of the length $2\pi$. The unit ball in $\mathbb{R}^{2n+2}$ has the volume $\frac{\pi^{n+1}}{(n+1)!}$ (@thm:volume-ball), and its boundary has the volume $2n + 2$ times this, by polar coordinates. So

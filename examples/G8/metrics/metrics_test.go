@@ -37,7 +37,7 @@ func TestHalfPlane(t *testing.T) {
 	near(t, "2 ln(1 + sqrt 2)", 2*math.Log(1+math.Sqrt2), math.Acosh(3), 1e-12)
 	arc := func(s float64) Point { return Point{math.Sqrt2 * math.Cos(s), math.Sqrt2 * math.Sin(s)} }
 	near(t, "arc", Length(HalfPlane, Curve(arc, math.Pi/4, 3*math.Pi/4, 1000), 1), 1.76275, 5e-6)
-	// the polygon through (0, sqrt 2) and the one through (0, 1.4)
+	// the polygon through (0, sqrt 2)
 	near(t, "two sides", Length(HalfPlane, []Point{p, {0, math.Sqrt2}, q}, 1000), 1.81128, 5e-6)
 }
 
@@ -71,6 +71,35 @@ func TestGridDistance(t *testing.T) {
 	if n := len(Steps(5)); n != 80 {
 		t.Errorf("%d steps of size at most 5", n)
 	}
+}
+
+// segmentLength is the exact length of the segment from p to q in the
+// half-plane: |q - p| times the mean of 1/y on it.
+func segmentLength(p, q Point) float64 {
+	v := math.Hypot(q[0]-p[0], q[1]-p[1])
+	if p[1] == q[1] {
+		return v / p[1]
+	}
+	return v * math.Log(q[1]/p[1]) / (q[1] - p[1])
+}
+
+// The grid with exact weights: its output is a true upper bound, and with 200
+// steps the error for M = 5 is about 2.6 times the error for M = 10.
+func TestExactWeights(t *testing.T) {
+	near(t, "one segment", segmentLength(Point{0, 1}, Point{2, 2}), Length(HalfPlane, []Point{{0, 1}, {2, 2}}, 2000), 1e-6)
+	exact := math.Acosh(3)
+	e := map[int]float64{}
+	for _, m := range []int{5, 10} {
+		gr := Grid{X: -1.25, Y: 0.5, H: 0.0125, NX: 200, NY: 200, M: m}
+		d, _ := gr.Shortest(segmentLength, [2]int{20, 40}, [2]int{180, 40})
+		e[m] = d - exact
+		t.Logf("M = %d, exact weights: d = %.6f, error %.6f", m, d, e[m])
+		if e[m] < 0 {
+			t.Errorf("M = %d: the output %.6f is below the distance", m, d)
+		}
+	}
+	t.Logf("factor %.3f", e[5]/e[10])
+	near(t, "factor", e[5]/e[10], 2.6, 0.05)
 }
 
 // In the flat plane the grid distance does not converge to the distance: the

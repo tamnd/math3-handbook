@@ -56,6 +56,7 @@ def opening(a, b):
     s.surface(grid(lambda u, v: torus(u, v, A, R), 0, T, 0, T, NU, NV), edge="muted", width=0.03, colors=face)
     s.draw()
     a.label((A + R, 0, 0), "K > 0", pos="right", size="footnotesize", color="series1", gap=4)
+    a.label((0, 0, 0), "K < 0", pos="center", size="footnotesize", color="series2")
     b.camera = None
     b.region([(0, 0), (T, 0), (T, T), (0, T)], color="light", k=0.75)
     b.path([(0, 0), (T, 0), (T, T), (0, T)], color="ink", width=0.7, closed=True)
