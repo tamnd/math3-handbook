@@ -30,6 +30,9 @@ Both terms in the sum are at least 0, so both are 0: $f(u, v) = c(u, v)$ and $f(
 For the last claim, take a maximum flow $f$. By 1 and 3 some cut has the capacity $|f|$, and by @prop:flw-weak-duality no cut has less.
 :::
 
+::: lean thm:flw-max-flow-min-cut
+:::
+
 The proof of "2 implies 3" is an algorithm. Once a flow has no augmenting path, one search in $N_f$ gives a minimum cut.
 
 ::: algorithm alg:flw-min-cut (A minimum cut from a maximum flow)

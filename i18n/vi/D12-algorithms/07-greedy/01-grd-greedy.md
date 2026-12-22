@@ -1,7 +1,7 @@
 ---
 title: "Các lựa chọn tham lam"
 source: content/D12-algorithms/07-greedy/01-grd-greedy.md
-source_hash: "3e5abe94"
+source_hash: "89d14690"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Các khoảng của $O$ rời nhau, nên theo thứ tự thời điểm kết th
 Ta chứng minh $f_{i_r} \le f_{j_r}$ bằng quy nạp theo $r$. Với $r = 1$, thuật toán thêm khoảng đầu tiên của danh sách đã sắp xếp, khoảng có thời điểm kết thúc nhỏ nhất trong tất cả, nên $f_{i_1} \le f_{j_1}$. Cho $r \ge 2$ và giả sử $f_{i_{r-1}} \le f_{j_{r-1}}$. Khi đó $s_{j_r} \ge f_{j_{r-1}} \ge f_{i_{r-1}}$, và do đó $f_{j_r} > s_{j_r} \ge f_{i_{r-1}}$. Vậy $j_r$ đứng sau $i_{r-1}$ trong thứ tự đã sắp xếp. Khi vòng lặp tới $j_r$, có hai trường hợp. Nếu vòng lặp đã thêm một khoảng sau $i_{r-1}$ và trước $j_r$, thì khoảng này là $i_r$, và $f_{i_r} \le f_{j_r}$ theo thứ tự đã sắp xếp. Nếu không, thì $\ell = f_{i_{r-1}} \le s_{j_r}$, nên $j_r$ qua được phép thử ở dòng 4 và $i_r = j_r$. Trong cả hai trường hợp, $i_r$ tồn tại và $f_{i_r} \le f_{j_r}$.
 
 Phép quy nạp chạy với $r = 1, \dots, m$, và nó cho thấy $i_r$ tồn tại với mỗi $r$ đó. Vậy $m \le k$.
+:::
+
+::: lean thm:grd-interval-scheduling
 :::
 
 Chứng minh cho thấy nhiều hơn kích thước. Tập tham lam kết thúc yêu cầu thứ $r$ của nó sớm như bất kỳ tập tương thích nào có thể. Dạng chứng minh này là một lập luận luôn dẫn trước. Ta tìm một thước đo tiến độ, ở đây là thời điểm kết thúc của lựa chọn thứ $r$. Sau đó ta chứng minh bằng quy nạp rằng nghiệm tham lam dẫn trước theo thước đo này sau mỗi bước.

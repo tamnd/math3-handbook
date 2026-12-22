@@ -12,6 +12,9 @@ $$c_f(u, v) = c(u, v) - f(u, v) + f(v, u).$$
 The **residual network** $N_f$ has the vertices $V$ and an arc $(u, v)$ for each pair with $c_f(u, v) > 0$, with the capacity $c_f(u, v)$. An augmenting path for $f$ is a path from $s$ to $t$ in $N_f$, and its residual capacity $\delta$ is the least residual capacity of its arcs.
 :::
 
+::: lean def:flw-residual
+:::
+
 The residual capacity has two parts. The part $c(u, v) - f(u, v)$ is the room left on the arc $(u, v)$, and $f(v, u)$ is the flow on the reverse arc that we can cancel. An arc of $N_f$ is a forward arc when $f(u, v) < c(u, v)$, and a backward arc when it points against an arc with positive flow. If both arcs $(u, v)$ and $(v, u)$ exist, the two parts add. The residual network has at most $2m$ arcs, since each arc $(u, v)$ of $N$ gives at most the pairs $(u, v)$ and $(v, u)$.
 
 ::: figure fig:flw-residual {fig=d12-flw-residual width=0.95}

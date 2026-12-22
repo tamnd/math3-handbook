@@ -1,7 +1,7 @@
 ---
 title: Lý thuyết đổi mới
 source: content/P4-stochastic-processes/07-renewal-theory/index.md
-source_hash: "9a003a13"
+source_hash: "f5239c6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,8 +15,6 @@ Một chiếc đèn mô phỏng cho đến thời điểm $20$. Mỗi thanh là 
 Chương này nghiên cứu các sự kiện lặp lại sau những khoảng cách độc lập cùng phân phối, với phân phối bất kỳ. Các lần thăm một trạng thái của một xích Markov và các thời điểm một hàng đợi trở nên trống là những ví dụ khác. Phương pháp ở đây cắt một quỹ đạo ngẫu nhiên thành các chu kỳ độc lập cùng phân phối, rồi đọc ra dáng điệu về lâu dài từ một chu kỳ.
 
 Nửa đầu của chương tìm số trung bình các sự kiện, trong $[0, t]$ và trong một cửa sổ ở xa, và cùng với đó là tuổi của bóng đèn. Nửa sau dùng các chu kỳ. Chúng cho chi phí trên một đơn vị thời gian, số khách hàng trung bình trong một hàng đợi, và định lý giới hạn trung tâm cho xích Markov. Ở cuối chương, định lý này dự đoán số ngày mưa trong một mùa đông ở Los Angeles thay đổi bao nhiêu từ năm này sang năm khác. Bản ghi dao động nhiều hơn thế.
-
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy.
 
 ## Mục tiêu
 

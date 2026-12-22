@@ -1,7 +1,7 @@
 ---
 title: Chuỗi lũy thừa là hàm chỉnh hình
 source: content/N5-complex-analysis/02-complex-power-series/03-cps-holomorphic.md
-source_hash: "5de7593a"
+source_hash: "5fe55a2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Các chuỗi $\sum a_n (z - c)^n$, $\sum_{n \ge 1} n a_n (z - c)^{n-1}$ và $\su
 Nhân một chuỗi với $z - c$ không làm thay đổi tập các điểm $z \ne c$ mà tại đó chuỗi hội tụ, nên chuỗi đạo hàm có bán kính của $\sum n a_n (z - c)^n$. Vì $n^{1/n} = e^{(\ln n)/n} \to 1$, ta được
 $$ \limsup_{n \to \infty} |n a_n|^{1/n} = \limsup_{n \to \infty} n^{1/n} |a_n|^{1/n} = \limsup_{n \to \infty} |a_n|^{1/n} , $$
 và @thm:cps-cauchy-hadamard cho cùng bán kính. Chuỗi đạo hàm cấp hai là chuỗi đạo hàm của chuỗi đạo hàm cấp một.
+:::
+
+::: lean lem:cps-derived-radius
 :::
 
 ## Lấy đạo hàm từng số hạng

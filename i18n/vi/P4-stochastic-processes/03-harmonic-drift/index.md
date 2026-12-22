@@ -1,7 +1,7 @@
 ---
 title: Hàm điều hòa, martingale và các tiêu chuẩn Foster-Lyapunov
 source: content/P4-stochastic-processes/03-harmonic-drift/index.md
-source_hash: "a5ea332f"
+source_hash: "bc98329c"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,6 @@ Chương 2 giải quyết những câu hỏi như vậy bằng các độ đo b�
 ::: figure fig:drift-map {fig=p4-drift-map width=1.0}
 Toàn bộ chương trong một sơ đồ. Mỗi hàng có một hàm của trạng thái ở bên trái và điều mà hàm đó chứng minh ở bên phải, còn ghi chú ở mũi tên nêu điều kiện bổ sung hoặc phương pháp. Ở đây $F$ là một tập hữu hạn các trạng thái, và độ trôi của một hàm là thay đổi trung bình của nó trong một bước. Ba hàng màu xanh dùng độ trôi của một hàm $V \ge 0$.
 :::
-
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy, nên các mẫu của chúng khác với các mẫu của các ví dụ Go.
 
 ## Mục tiêu
 

@@ -1,7 +1,7 @@
 ---
 title: Tổng tập con phân biệt
 source: content/D4-probabilistic-method/03-second-moment/04-smm-subset-sums.md
-source_hash: "8c0634fc"
+source_hash: "ead1ff2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Không có hai tập con nào của $\{1, 2, 4, \dots, 2^{k - 1}\}$ có cùng t�
 
 ::: definition def:smm-distinct-sums (Tổng tập con phân biệt)
 Một tập $\{x_1, \dots, x_k\}$ gồm $k$ số nguyên dương là một **tập có tổng tập con phân biệt** khi $2^k$ tập con của nó có $2^k$ tổng khác nhau. Ở đây tập con rỗng có tổng 0.
+:::
+
+::: lean def:smm-distinct-sums
 :::
 
 Chẳng hạn, $\{3, 5, 6, 7\}$ có các tổng tập con phân biệt, còn $\{1, 2, 3\}$ thì không, vì $1 + 2 = 3$. Số $n$ nhỏ nhất sao cho $[n]$ chứa một tập gồm $k$ số nguyên có các tổng tập con phân biệt là bao nhiêu? Ta gọi nó là phần tử lớn nhất tối thiểu với $k$. Các lũy thừa của 2 cho thấy nó nhiều nhất là $2^{k - 1}$. @fig:smm-subset-sums cho thấy các tập có phần tử lớn nhất nhỏ hơn.

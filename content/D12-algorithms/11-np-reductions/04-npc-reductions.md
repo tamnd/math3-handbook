@@ -14,6 +14,9 @@ $$
 If one exists, write $A \le_p B$.
 :::
 
+::: lean def:npc-reduction
+:::
+
 @fig:npc-reduction draws the definition. To prove that $f$ is a reduction, three things must be shown: $f$ takes polynomial time; a yes instance goes to a yes instance; and a no instance goes to a no instance. The last is often shown in the contrapositive form: if $f(x) \in B$, then $x \in A$. The reduction does not need to know whether $x \in A$. It only builds $f(x)$.
 
 ::: figure fig:npc-reduction {fig=d12-npc-reduction width=0.85}
@@ -52,6 +55,9 @@ The map $(G, k) \mapsto (\overline G, k)$ is a polynomial-time reduction from IN
 $G$ has an independent set of $k$ vertices if and only if $\overline G$ has a clique of $k$ vertices, by the remark above. The complement of the complement is $G$, so the same holds with the roles exchanged. Flipping the entries of the adjacency matrix off the diagonal takes $O(n^2)$ steps.
 :::
 
+::: lean prop:npc-independent-clique
+:::
+
 @fig:npc-complement shows an example. The Go function is one line.
 
 ::: figure fig:npc-complement {fig=d12-npc-complement width=0.8}
@@ -70,6 +76,9 @@ A set $S$ of vertices of $G$ is independent if and only if $V \setminus S$ is a 
 
 ::: proof
 $S$ is independent if and only if no edge has both ends in $S$, that is, every edge has an end in $V \setminus S$. So $G$ has an independent set of $k$ vertices if and only if it has a vertex cover of $n - k$ vertices. A cover of fewer vertices can be made larger by adding vertices, so "at most $n - k$" gives the same answer. The map computes $n - k$ and copies $G$.
+:::
+
+::: lean prop:npc-cover-independent
 :::
 
 The tests check both propositions on all graphs with at most 6 vertices, by a search through all subsets.

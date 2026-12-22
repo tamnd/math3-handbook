@@ -69,7 +69,7 @@ The Go test simulates $10\,000$ walks with normal steps for each of three length
 The third column agrees with @lem:bpth-one-on-average. The last column grows with $\log n$, as the second idea says, and the share falls. The fall is slow: $\log n$ triples from the first row to the last, and the share falls to about a half. So a simulation on one grid cannot show that $B$ has no point of increase.
 :::
 
-@fig:bpth-increase shows a point of increase on a coarse grid that is lost on a finer one. By the table in @ex:bpth-increase-count, about one third of the walks with $2^4$ steps have such a point.
+@fig:bpth-increase shows a point of increase on a coarse grid that is lost on a finer one.
 
 ::: figure fig:bpth-increase {fig=p4-bpth-increase width=1.0 panels=2}
 A simulated path from numpy seed $1617$ on $[0, 1]$. (a) On the grid of mesh $2^{-5}$ the marked time $0.5625$ is a point of increase of the $33$ values: no earlier one is higher, and no later one is lower. (b) On the grid of mesh $2^{-12}$ it is none. The path is above the dashed level before the marked time and below it afterwards, in the thick parts. This finer grid has no point of increase at all.
