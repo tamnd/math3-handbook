@@ -36,8 +36,8 @@ for a, b in ((-1, 1), (0.5, 2), (3, 7)):
 def hopf(a, b):
     for k, name in ((0, "W"), (-1, "T^{-1}W"), (-2, "T^{-2}W"), (-3, "T^{-3}W")):
         a.region([(0, k), (5, k), (5, k + 1), (0, k + 1)], color="accent", k=0.6 if k == 0 else 0.86, edge="white")
-        a.label((5, k + 0.5), name, pos="left", size="footnotesize", gap=3)
-    a.axes(0, 5, -3, 5, "n", "x", xticks=(1, 2, 3, 4, 5), yticks=(-3, -2, -1, 1, 2, 3, 4, 5), over=0.3, zero="")
+        a.label((2.5, k + 0.5), name, pos="center", size="footnotesize")
+    a.axes(0, 5, -3, 5, "n", "x", xticks=(), yticks=(-3, -2, -1, 1, 2, 3, 4, 5), over=0.3, zero="")
     for n in range(5):
         a.point((n, 0.3 + n), color="ink", r=1.8)
     for n in range(4):

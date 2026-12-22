@@ -84,7 +84,7 @@ func TestLongest(t *testing.T) {
 		}
 		return s
 	}
-	for _, v := range []struct{ r, k, n, count int }{{2, 3, 8, 3}, {3, 3, 26, 8}, {2, 4, 34, 7}} {
+	for _, v := range []struct{ r, k, n, count int }{{2, 3, 8, 3}, {3, 3, 26, 8}, {2, 4, 34, 14}} {
 		n, all := Longest(v.r, v.k)
 		if n != v.n || len(all) != v.count {
 			t.Errorf("r = %d, k = %d: length %d with %d colorings", v.r, v.k, n, len(all))

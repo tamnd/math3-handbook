@@ -6,7 +6,7 @@ and that no earlier step gives the identity of the grid.
 """
 
 import numpy as np
-from mhb.figlib import FULL, figure
+from mhb.figlib import FULL, figure, tint
 
 N = 124
 STEPS = (0, 1, 2, 5, 10, 15)
@@ -50,14 +50,25 @@ assert (pictures[15] == face).all()
 assert all(p.sum() == face.sum() for p in pictures)
 
 
-@figure("n16-prc-opening", size=(FULL * 0.95, 3.5), backend="mpl", alt=ALT)
-def opening(fig):
-    axes = fig.subplots(2, 3)
-    for ax, t in zip(axes.flat, STEPS):
-        ax.imshow(1 - pictures[t].T.astype(float), cmap="gray", vmin=-0.15, vmax=1, origin="lower",
-                  interpolation="nearest")
-        ax.set_xticks([])
-        ax.set_yticks([])
-        for s in ax.spines.values():
-            s.set_visible(True)
-        ax.set_xlabel(f"step {t}")
+def outline(a):
+    """One closed polygon with the area of the dark pixels: in each row up and down along the runs of dark pixels, back
+    along the lower side of the row, and up the left side of the picture to the next row."""
+    pts = []
+    for y in range(N):
+        row = [0] + [int(v) for v in a[:, y]] + [0]
+        up = [x for x in range(N) if row[x + 1] > row[x]]
+        down = [x for x in range(1, N + 1) if row[x + 1] < row[x]]
+        assert len(up) == len(down) and sum(q - p for p, q in zip(up, down)) == a[:, y].sum()
+        pts.append((0, y))
+        for p, q in zip(up, down):
+            pts += [(p, y), (p, y + 1), (q, y + 1), (q, y)]
+        pts.append((0, y))
+    return pts + [(0, N)]
+
+
+@figure("n16-prc-opening", size=(FULL * 0.95, 3.6), panels=6, cols=3, alt=ALT)
+def opening(*canvases):
+    for c, t in zip(canvases, STEPS):
+        c.path(outline(pictures[t]), color=None, closed=True, fill=tint("accent", 0.0))
+        c.path([(0, 0), (N, 0), (N, N), (0, N)], closed=True, color="ink", width=0.4)
+        c.label((N / 2, 0), f"step {t}", pos="below", math=False, size="footnotesize", gap=3)
