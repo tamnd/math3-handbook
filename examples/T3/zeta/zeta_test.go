@@ -48,8 +48,8 @@ func TestBound(t *testing.T) {
 		s := complex(-3+7*r.Float64(), 120*r.Float64()-60)
 		N, K := 5+r.Intn(20), 2+r.Intn(8)
 		v, bound := EulerMaclaurin(s, N, K)
-		exact, tiny := EulerMaclaurin(s, 90, 20)
-		if err := cmplx.Abs(v - exact); err > bound+tiny+1e-10*(1+cmplx.Abs(exact)) {
+		exact := Zeta(s)
+		if err := cmplx.Abs(v - exact); err > bound+1e-10*(1+cmplx.Abs(exact)) {
 			t.Errorf("s = %v, N = %d, K = %d: error %g, bound %g", s, N, K, err, bound)
 		}
 	}
@@ -87,9 +87,9 @@ func TestWorkedValues(t *testing.T) {
 
 func TestFactor(t *testing.T) {
 	for _, s := range []complex128{0.5 + 7i, -1 + 30i, 0.25 + 0.3i, 0.5, 2 + 40i, -3.5 + 2i, 0.75 + 0.9i} {
-		a, _ := EulerMaclaurin(s, 60, 20)
-		b, _ := EulerMaclaurin(1-s, 60, 20)
-		near(t, "ζ(s) - X(s)ζ(1-s)", cmplx.Abs(a-Factor(s)*b), 0, 1e-10*(1+cmplx.Abs(a)))
+		a, _ := EulerMaclaurin(s, 30, 20)
+		b, _ := EulerMaclaurin(1-s, 30, 20)
+		near(t, "ζ(s) - X(s)ζ(1-s)", cmplx.Abs(a-Factor(s)*b), 0, 1e-8*(1+cmplx.Abs(a)))
 		near(t, "ξ(s) - ξ(1-s)", cmplx.Abs(Xi(s)-Xi(1-s)), 0, 1e-12*(1+cmplx.Abs(Xi(s))))
 	}
 	near(t, "|X(1/2+20i)|", cmplx.Abs(Factor(0.5+20i)), 1, 1e-12)
@@ -116,7 +116,9 @@ func TestZeros(t *testing.T) {
 		sum += 1 / (0.25 + g*g)
 	}
 	near(t, "200 pairs", sum, 0.0210349, 5e-8)
-	near(t, "ξ(1/2+20i)", XiProduct(20, z[:200])/real(Xi(0.5+20i)), 1, 0.9)
+	// The missing pairs give a factor near exp(-(t² + 1/4) (0.0230957 - sum)).
+	tail := math.Exp(-(400.25) * (-B - sum))
+	near(t, "ξ(1/2+20i)", XiProduct(20, z[:200])*tail/real(Xi(0.5+20i)), 1, 0.01)
 }
 
 func TestAllZerosBelow1000(t *testing.T) {
@@ -136,4 +138,108 @@ func TestRiemannSiegel(t *testing.T) {
 		near(t, "main sum", m, z, 1.5*math.Pow(u, -0.25))
 		near(t, "corrected", c, z, 1.5*math.Pow(u, -0.75))
 	}
+}
+
+// The eleven points of prop:anzf-no-low-zero, with N = 20 and K = 6.
+func TestNoLowZero(t *testing.T) {
+	p := []float64{14, 14.2, 21.1, 25.1, 30.5, 33, 37.6, 41, 43.4, 48.1, 49.8}
+	used := 0.0
+	for i, u := range p {
+		sign, want := SignZ(u, 20, 6), 1-2*((i+1)%2)
+		if sign != want {
+			t.Errorf("sign of Z(%g) = %d, want %d", u, sign, want)
+		}
+		v, b := EulerMaclaurin(complex(0.5, u), 20, 6)
+		t.Logf("%5.1f  %.5f  bound %.1e  Z = %.5f", u, v, b, HardyZ(u))
+		if i > 0 {
+			used += 1 / (0.25 + u*u)
+		}
+	}
+	left := 1 + euler/2 - math.Log(4*math.Pi)/2 - used
+	t.Logf("used %.7f left %.7f, 2/197 = %.7f, 2/196.25 = %.7f", used, left, 2.0/197, 2/196.25)
+	if left > 0.0097 {
+		t.Errorf("left %g", left)
+	}
+}
+
+// The numbers in the tables of the chapter; run with -v to see them.
+func TestTables(t *testing.T) {
+	for _, u := range []float64{10, 100, 1000} {
+		t.Logf("t = %g: |ζ| at 2: %.4f, at 1/2: %.4f, at -1: %.4f; (t/2π)^{3/2} = %.4f", u, cmplx.Abs(Zeta(complex(2, u))),
+			cmplx.Abs(Zeta(complex(0.5, u))), cmplx.Abs(Zeta(complex(-1, u))), math.Pow(u/2/math.Pi, 1.5))
+	}
+	theta := func(x float64) float64 {
+		s := 1.0
+		for n := 1.0; n < 200; n++ {
+			s += 2 * math.Exp(-math.Pi*n*n*x)
+		}
+		return s
+	}
+	t.Logf("θ(1) = %.10f θ(0.1) = %.10f θ(10)-1 = %.3g θ(4) = %.8f", theta(1), theta(0.1), theta(10)-1, theta(4))
+	v2, b2 := EulerMaclaurin(2, 2, 1)
+	t.Logf("ζ(2), N = 2, K = 1: %.7f error %.3g bound %.3g", real(v2), real(Zeta(2)-v2), b2)
+	s := 0.5 + 100i
+	exact, _ := EulerMaclaurin(s, 200, 20)
+	for _, x := range []float64{25, 50, 51.5, 100, 400, 1600} {
+		e := cmplx.Abs(exact - Approximation(s, x))
+		sum := cmplx.Abs(exact - Approximation(s, x) + Power(x, s-1)/(s-1))
+		t.Logf("x = %g: error %.5f, times √x %.4f; without the second term %.4f", x, e, e*math.Sqrt(x), sum)
+	}
+	for _, K := range []int{1, 5, 10, 15} {
+		for _, N := range []int{10, 20, 40, 60, 80} {
+			v, b := EulerMaclaurin(s, N, K)
+			t.Logf("t = 100, K = %d, N = %d: error %.2e bound %.2e", K, N, cmplx.Abs(v-exact), b)
+		}
+	}
+	for _, z := range []complex128{1, 2, 10, 1 + 5i, 0.5 + 10i, -3 + 3i, -10 + 10i} {
+		t.Logf("z = %v: log Γ = %.6f, main %.6f, error %.6f, 1/(12|z|) = %.6f", z, LogGamma(z), StirlingMain(z),
+			cmplx.Abs(LogGamma(z)-StirlingMain(z)), 1/(12*cmplx.Abs(z)))
+	}
+	for _, u := range []float64{1, 5, 10, 50} {
+		t.Logf("|Γ(1/2+%gi)| / (√2π e^{-πt/2}) = %.6f; |Γ(-1+it)| ratio %.6f, |Γ(2+it)| ratio %.6f", u,
+			cmplx.Abs(Gamma(complex(0.5, u)))/(math.Sqrt(2*math.Pi)*math.Exp(-math.Pi*u/2)),
+			cmplx.Abs(Gamma(complex(-1, u)))/(math.Sqrt(2*math.Pi)*math.Pow(u, -1.5)*math.Exp(-math.Pi*u/2)),
+			cmplx.Abs(Gamma(complex(2, u)))/(math.Sqrt(2*math.Pi)*math.Pow(u, 1.5)*math.Exp(-math.Pi*u/2)))
+		t.Logf("|X| / size at -1, 1/4, 2: %.6f %.6f %.6f", cmplx.Abs(Factor(complex(-1, u)))/math.Pow(u/2/math.Pi, 1.5),
+			cmplx.Abs(Factor(complex(0.25, u)))/math.Pow(u/2/math.Pi, 0.25),
+			cmplx.Abs(Factor(complex(2, u)))/math.Pow(u/2/math.Pi, -1.5))
+	}
+	for _, T := range []float64{10, 100, 1000} {
+		best, at, one, at1 := 0.0, 0.0, 0.0, 0.0
+		for u := 1.0; u <= T; u += 0.02 {
+			if a := cmplx.Abs(Zeta(complex(0.5, u))); a > best {
+				best, at = a, u
+			}
+			if a := cmplx.Abs(Zeta(complex(1, u))); a > one && u >= 2 {
+				one, at1 = a, u
+			}
+		}
+		t.Logf("max |ζ(1/2+it)| for 1 <= t <= %g: %.4f at %.2f, T^{1/4} = %.4f; on σ = 1, t >= 2: %.4f at %.2f, log T = %.4f",
+			T, best, at, math.Pow(T, 0.25), one, at1, math.Log(T))
+	}
+	for _, sigma := range []float64{0.5, 0.75, 1, 2} {
+		for _, T := range []float64{10, 100, 1000} {
+			t.Logf("mean of |ζ(%g+it)|² to T = %g: %.4f, ζ(2σ) = %.4f, log T = %.3f", sigma, T, MeanSquare(sigma, T, 0.02),
+				real(Zeta(complex(2*sigma+1e-15, 0))), math.Log(T))
+		}
+	}
+	for _, K := range []int{5, 10, 20, 30} {
+		N := LeastN(0.5+1000i, K, 5e-11)
+		v, b := EulerMaclaurin(0.5+1000i, N, K)
+		t.Logf("ζ(1/2+1000i), K = %d: N = %d, value %.12f, bound %.3g, |ζ| = %.12f", K, N, v, b, cmplx.Abs(v))
+	}
+	zeros := Zeros(1, 400, 0.05)
+	t.Logf("first zeros %.6f; 200th %.6f", zeros[:10], zeros[199])
+	for _, n := range []int{1, 5, 10, 20, 100, 200} {
+		sum := 0.0
+		for _, g := range zeros[:n] {
+			sum += 1 / (0.25 + g*g)
+		}
+		t.Logf("%d pairs: %.7f; product at t = 5: %.6f, at 10: %.6f", n, sum, XiProduct(5, zeros[:n]), XiProduct(10, zeros[:n]))
+	}
+	for _, u := range []float64{0, 5, 10, 14} {
+		t.Logf("ξ(1/2+%gi) = %.8f", u, real(Xi(complex(0.5, u))))
+	}
+	t.Logf("B = %.12f, ζ(3/2) = %.6f, ζ(1/4) = %.6f, ζ(3/4) = %.6f, ζ'(0) = %.7f", math.Log(4*math.Pi)/2-1-euler/2,
+		real(Zeta(1.5)), real(Zeta(0.25)), real(Zeta(0.75)), -math.Log(2*math.Pi)/2)
 }

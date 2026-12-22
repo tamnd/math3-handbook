@@ -1,6 +1,9 @@
 package zeta
 
-import "math"
+import (
+	"math"
+	"math/cmplx"
+)
 
 // Theta returns ϑ(t), the argument of π^{-it/2} Γ(1/4 + it/2) that is continuous in t and 0 at t = 0.
 func Theta(t float64) float64 {
@@ -12,6 +15,26 @@ func HardyZ(t float64) float64 {
 	z := Zeta(complex(0.5, t))
 	sin, cos := math.Sincos(Theta(t))
 	return cos*real(z) - sin*imag(z)
+}
+
+// SignZ returns the sign of Z(t) for t > 0 if the bounds for the errors prove it, and 0 if they do not. The value of ζ
+// comes from EulerMaclaurin with N and K. The angle comes from the main term of Stirling's formula at z = 1/4 + it/2,
+// and its error is at most 1/(6|z|).
+func SignZ(t float64, N, K int) int {
+	// region sign
+	v, bound := EulerMaclaurin(complex(0.5, t), N, K)
+	z := complex(0.25, t/2)
+	sin, cos := math.Sincos(imag(StirlingMain(z)) - t/2*math.Log(math.Pi))
+	x := cos*real(v) - sin*imag(v)
+	bound += cmplx.Abs(v) / (6 * cmplx.Abs(z))
+	switch {
+	case x > bound:
+		return 1
+	case x < -bound:
+		return -1
+	}
+	return 0
+	// endregion
 }
 
 // SignChange looks for a zero of f between a and b, where f(a) and f(b) have opposite signs, by bisection.
