@@ -1,5 +1,5 @@
 ---
-title: "Một tác động của $\mathbb{R}^n$"
+title: 'Một tác động của $\mathbb{R}^n$'
 source: content/C8-classical-mechanics/10-liouville-arnold/03-larn-action.md
 source_hash: "0c4c7a7b"
 translator: agent
