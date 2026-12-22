@@ -12275,7 +12275,6 @@ symbols:
   # N11 Elliptic Equations, Chapter 10
   - latex: 'A : D^2 u'
     meaning: the sum of the products of the coefficients a_ij and the second derivatives of u
-    concept: nondivergence-form-operator
     volume: N11
   - latex: '\Gamma^+'
     meaning: the upper contact set of a function, the points where a plane touches the graph from above
