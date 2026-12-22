@@ -11,7 +11,7 @@ reviewed_by: ""
 
 Điểm nút $y^2 = x^2 + x^3$ và cặp đường thẳng $y^2 = x^2$ nên có cùng một loại kỳ dị tại gốc tọa độ. Nếu $\operatorname{char} k \ne 2$ thì $1 + x$ có một căn bậc hai trong $k[[x]]$. Với $X = x\sqrt{1 + x}$ phương trình của điểm nút trở thành $y^2 = X^2$. Vì vậy ta cho phép các chuỗi lũy thừa làm tọa độ.
 
-Đặt $M = (x, y)$ là iđêan cực đại của $k[[x, y]]$. Các phần tử khả nghịch là các chuỗi lũy thừa có số hạng hằng khác $0$. Cho $X, Y \in M$ có các phần tuyến tính độc lập tuyến tính. Khi đó phép thế $\varphi(g) = g(X, Y)$ là một tự đẳng cấu của vành $k[[x, y]]$. Thật vậy, theo @prop:pcrv-invariant, mà phần thứ ba có cùng chứng minh cho chuỗi lũy thừa, $\varphi$ giữ nguyên cấp của mọi $g$, vậy nó là đơn ánh. Nó là toàn ánh: cho $h$ có cấp ít nhất $j$, một tổ hợp tuyến tính $g$ của các đơn thức bậc $j$ thỏa mãn $h - \varphi(g) \in M^{j + 1}$, vì các phần tuyến tính của $X$ và $Y$ độc lập. Ta lặp lại việc này và cộng các số hạng $g$. Ánh xạ ngược cũng giữ nguyên cấp, vậy nó cũng là một phép thế. Ta gọi $\varphi$ là một *phép đổi tọa độ hình thức*.
+Đặt $M = (x, y)$ là iđêan tối đại của $k[[x, y]]$. Các phần tử khả nghịch là các chuỗi lũy thừa có số hạng hằng khác $0$. Cho $X, Y \in M$ có các phần tuyến tính độc lập tuyến tính. Khi đó phép thế $\varphi(g) = g(X, Y)$ là một tự đẳng cấu của vành $k[[x, y]]$. Thật vậy, theo @prop:pcrv-invariant, mà phần thứ ba có cùng chứng minh cho chuỗi lũy thừa, $\varphi$ giữ nguyên cấp của mọi $g$, vậy nó là đơn ánh. Nó là toàn ánh: cho $h$ có cấp ít nhất $j$, một tổ hợp tuyến tính $g$ của các đơn thức bậc $j$ thỏa mãn $h - \varphi(g) \in M^{j + 1}$, vì các phần tuyến tính của $X$ và $Y$ độc lập. Ta lặp lại việc này và cộng các số hạng $g$. Ánh xạ ngược cũng giữ nguyên cấp, vậy nó cũng là một phép thế. Ta gọi $\varphi$ là một *phép đổi tọa độ hình thức*.
 
 ::: definition def:pcrv-equivalent (Tương đương hình thức)
 Cho $f$ và $g$ là các đa thức khác không với $f(p) = 0$ và $g(q) = 0$. Dời $p$ và $q$ về gốc tọa độ. Các điểm $p$ của $f$ và $q$ của $g$ là **các kỳ dị tương đương hình thức** nếu có một phép đổi tọa độ hình thức $\varphi$ và một phần tử khả nghịch $u \in k[[x, y]]$ với $\varphi(f) = ug$.
@@ -30,7 +30,7 @@ trong đó $g \in k[[x]]$ là $0$ hoặc có cấp ít nhất $2$, và $e$ là m
 :::
 
 ::: proof
-Vành $A = k[[x]]$ là một vành địa phương đầy đủ với iđêan cực đại $(x)$ (@prop:acmp-power-series và @prop:acmp-local). Xem $f_y$ như một đa thức theo $y$ trên $A$. Vì $f$ có bội $2$, đạo hàm $f_y$ của nó không có số hạng hằng, vậy $f_y(x, 0) \in (x)$. Đạo hàm của $f_y$ theo $y$ có tại gốc tọa độ giá trị $2c \ne 0$. Vậy @prop:acmp-hensel cho đúng một $a \in A$ với $f_y(x, a) = 0$ và $a \in (x)$.
+Vành $A = k[[x]]$ là một vành địa phương đầy đủ với iđêan tối đại $(x)$ (@prop:acmp-power-series và @prop:acmp-local). Xem $f_y$ như một đa thức theo $y$ trên $A$. Vì $f$ có bội $2$, đạo hàm $f_y$ của nó không có số hạng hằng, vậy $f_y(x, 0) \in (x)$. Đạo hàm của $f_y$ theo $y$ có tại gốc tọa độ giá trị $2c \ne 0$. Vậy @prop:acmp-hensel cho đúng một $a \in A$ với $f_y(x, a) = 0$ và $a \in (x)$.
 
 Khai triển đa thức $f(x, a + u) \in A[u]$ theo các lũy thừa của $u$. Số hạng hằng là $g = f(x, a)$ và hệ số của $u$ là $f_y(x, a) = 0$. Vậy @eq:pcrv-square đúng với $e \in A[u]$. Mọi số hạng của $f$ có bậc ít nhất $2$, và $a \in (x)$, vậy $g \in (x^2)$. Modulo $x$ ta có $a = 0$, vậy $f(0, u) = g(0) + e(0, u)u^2$, và hệ số của $u^2$ cho $e(0, 0) = c$. Vậy $e$ khả nghịch.
 :::
