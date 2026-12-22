@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Hilbert"
 source: content/N8-fourier-analysis/06-plancherel/06-plch-hilbert.md
-source_hash: "31e55fdf"
+source_hash: "5cebc44a"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Với $f \in L^2(\mathbb{R})$, **biến đổi Hilbert** của $f$ là
 $$ H f = \mathcal{F}^{-1} \big( m \, \mathcal{F} f \big) , \qquad m(\xi) = -i \operatorname{sgn}(\xi) . $$
 :::
 
-::: theorem thm:plch-hilbert-unitary (Biến đổi Hilbert trên $L^2$)
+::: theorem thm:plch-hilbert-unitary (Biến đổi Hilbert trên $L^2$) {lean="none: Mathlib has no Hilbert transform"}
 Biến đổi Hilbert là một toán tử unita của $L^2(\mathbb{R})$, với $H^2 = -I$ và $\langle H f, g \rangle = -\langle f, H g \rangle$. Nếu $f$ thực, thì $H f$ thực.
 :::
 
@@ -31,7 +31,7 @@ $$ H P(x) = -i \int_0^\infty e^{-2\pi \xi (1 - i x)} \, d\xi + i \int_0^\infty e
 
 Các phép cắt nhân $\frac{1}{\pi y}$ cho một công thức cho $H f$ theo biến $x$.
 
-::: proposition prop:plch-principal-value (Biến đổi Hilbert như một giá trị chính)
+::: proposition prop:plch-principal-value (Biến đổi Hilbert như một giá trị chính) {lean="none: Mathlib has no Hilbert transform and no principal value integrals"}
 Với $f \in L^1(\mathbb{R}) \cap L^2(\mathbb{R})$ và $0 < \varepsilon < 1$, đặt
 $$ H_\varepsilon f(x) = \frac{1}{\pi} \int_{\varepsilon < |y| < 1/\varepsilon} \frac{f(x - y)}{y} \, dy . $$
 Khi đó $\lVert H_\varepsilon f - H f \rVert_2 \to 0$ khi $\varepsilon \to 0$. Nếu $f$ hơn nữa khả vi liên tục với giá compact, thì giới hạn $\lim_{\varepsilon \to 0} H_\varepsilon f(x)$ tồn tại với mọi $x$, và nó bằng $H f(x)$ với hầu hết mọi $x$.

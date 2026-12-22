@@ -38,7 +38,7 @@ Three facts follow.
 
 We write $C_c(G)$ for the complex functions $f + ig$ with $f, g$ continuous of compact support. They are dense in $L^1(G)$ by @thm:rmk-cc-dense.
 
-::: lemma lem:pont-translation (Translation is continuous)
+::: lemma lem:pont-translation (Translation is continuous) {lean="none: Mathlib has no continuity of translation in L1 of a locally compact group"}
 1. Let $f \in C_c(G)$ and $\varepsilon > 0$. There is a neighbourhood $U$ of $0$ with $|f(x - h) - f(x)| < \varepsilon$ for all $x \in G$ and $h \in U$.
 2. Let $f \in L^1(G)$. Then $h \mapsto \tau_h f$ is a continuous map from $G$ to $L^1(G)$, and $\lVert \tau_h f \rVert_1 = \lVert f \rVert_1$.
 :::
@@ -52,7 +52,7 @@ We write $C_c(G)$ for the complex functions $f + ig$ with $f, g$ continuous of c
 
 On $\mathbb{R}^n$ the convolution of two integrable functions is defined by Fubini's theorem (@thm:fub-fubini). That theorem needs σ-finite measures, which fails for example on $\mathbb{R}$ with the discrete topology. So we start with $C_c(G)$, where the integral is a limit of finite sums, and extend by density.
 
-::: lemma lem:pont-sums (Convolution as a limit of sums)
+::: lemma lem:pont-sums (Convolution as a limit of sums) {lean="none: Mathlib has no approximation of a convolution by sums on a locally compact group"}
 Let $f, g \in C_c(G)$. Then $(f * g)(x) = \int_G f(x - y) g(y) \, dy$ defines a function $f * g \in C_c(G)$. For each $\varepsilon > 0$ and each neighbourhood $V$ of $0$ there are points $y_1, \dots, y_m$ and functions $h_1, \dots, h_m \in C_c(G)$ with $h_j \ge 0$, $\operatorname{supp} h_j \subseteq y_j + V$ and $\sum_j h_j = 1$ on $\operatorname{supp} g$, such that
 $$ \Big\lVert f * g - \sum_{j=1}^m c_j \, \tau_{y_j} f \Big\rVert_1 \le \varepsilon , \qquad c_j = \int_G g h_j \, dy . $$ {#eq:pont-sums}
 :::
@@ -63,7 +63,7 @@ $$ \Big| (f * g)(x) - \sum_j c_j f(x - y_j) \Big| \le \sum_j \int_G |f(x - y) - 
 for every $x$. Both functions on the left vanish outside $A + B$, since $y_j \in B$. So the norm in @eq:pont-sums is at most $\delta \lVert g \rVert_1 \, \mu(A + B)$, and we choose $\delta$ small.
 :::
 
-::: proposition prop:pont-l1-algebra (The algebra $L^1(G)$)
+::: proposition prop:pont-l1-algebra (The algebra $L^1(G)$) {lean="none: Mathlib has no convolution algebra L1 of a locally compact group"}
 1. For $f, g \in C_c(G)$ we have $f * g = g * f$ and $\lVert f * g \rVert_1 \le \lVert f \rVert_1 \lVert g \rVert_1$. The product extends in exactly one way to a continuous product on $L^1(G)$, and $L^1(G)$ is then a commutative [[banach-algebra|Banach algebra]].
 2. If $f \in L^1(G)$ and $g \in C_c(G)$, then $f * g$ is the continuous function $x \mapsto \int_G f(y) g(x - y) \, dy$.
 3. The algebra $L^1(G)$ has a unit if and only if $G$ is discrete.

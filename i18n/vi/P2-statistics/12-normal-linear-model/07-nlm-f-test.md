@@ -1,7 +1,7 @@
 ---
 title: "Kiểm định F cho một giả thuyết tuyến tính"
 source: content/P2-statistics/12-normal-linear-model/07-nlm-f-test.md
-source_hash: "c8792ba1"
+source_hash: "687136d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mọi câu hỏi ở phần mở đầu của chương đều có cùng một d�
 
 ::: definition def:nlm-linear-hypothesis (Giả thuyết tuyến tính tổng quát)
 Trong mô hình tuyến tính chuẩn, gọi $C$ là một ma trận $q \times p$ đã biết có hạng $q$, với $1 \le q \le p$. Giả thuyết $H_0 : C\boldsymbol{\beta} = \mathbf{0}$ là một **giả thuyết tuyến tính tổng quát** với $q$ ràng buộc.
+:::
+
+::: lean def:nlm-linear-hypothesis
 :::
 
 Ba trường hợp bao quát phần lớn các ứng dụng. Giả thuyết $\beta_j = 0$ có $q = 1$ và $C = \mathbf{e}_j^{\mathsf T}$. Giả thuyết rằng mọi hệ số trừ hệ số chặn đều bằng không có $q = p - 1$. Giả thuyết rằng $k$ trung bình nhóm bằng nhau, $\mu_1 = \mu_2 = \dots = \mu_k$, có $q = k - 1$ ràng buộc $\mu_1 - \mu_i = 0$. Một giả thuyết $C\boldsymbol{\beta} = \mathbf{d}$ với $\mathbf{d} \ne \mathbf{0}$ đưa được về dạng này: chọn $\boldsymbol{\beta}_0$ với $C\boldsymbol{\beta}_0 = \mathbf{d}$ và thay $\mathbf{Y}$ bằng $\mathbf{Y} - X\boldsymbol{\beta}_0$.

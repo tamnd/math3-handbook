@@ -1,7 +1,7 @@
 ---
 title: "Định lý đảo"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/05-kpit-converse.md
-source_hash: "c70f1dc2"
+source_hash: "95f2f0dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $\mathfrak{q}$ là tối tiểu trên $I_i$. Nó chứa $I_{i - 1}$, nên th
 
 Cuối cùng $I_n \subseteq \mathfrak{p}$, nên $\mathfrak{p}$ chứa một iđêan nguyên tố $\mathfrak{q}$ tối tiểu trên $I_n$, có độ cao $n$. Nếu $\mathfrak{q} \neq \mathfrak{p}$ thì $\operatorname{ht}(\mathfrak{p}) \ge n + 1$. Vậy $\mathfrak{p} = \mathfrak{q}$ là tối tiểu trên $I_n$.
 2. Theo @cor:kpit-local-finite, $d = \operatorname{ht}(\mathfrak{m})$ hữu hạn. Áp dụng phần 1 cho $\mathfrak{m}$. Mọi iđêan nguyên tố đều nằm trong $\mathfrak{m}$, nên $\mathfrak{m}$ là iđêan nguyên tố duy nhất chứa $(x_1, \dots, x_d)$, và căn của iđêan đó là $\mathfrak{m}$.
+:::
+
+::: lean thm:kpit-converse
 :::
 
 Chứng minh chọn từng $x_i$ bằng tính tránh nguyên tố, như @fig:kpit-converse minh họa. Phần 1 không nói rằng $\mathfrak{p}$ là căn của $(x_1, \dots, x_n)$. Có thể còn những iđêan nguyên tố khác cũng tối tiểu trên iđêan đó, như với đường bậc ba xoắn trong @sec:kpit-examples. Các phần tử của phần 2 lập thành một hệ tham số, một khái niệm mà Chương 9 nghiên cứu.

@@ -1,0 +1,12 @@
+key: stallings1968
+type: article
+authors: [John R. Stallings]
+title: On torsion-free groups with infinitely many ends
+journal: Annals of Mathematics
+volume: 88
+number: 2
+year: 1968
+pages: 312-334
+doi: 10.2307/1970577
+open: false
+note: Proves that a finitely generated torsion-free group with infinitely many ends is a free product of two nontrivial groups, and deduces that a finitely generated group of cohomological dimension one is free.

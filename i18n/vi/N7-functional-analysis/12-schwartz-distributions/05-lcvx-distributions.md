@@ -1,7 +1,7 @@
 ---
 title: "Phân bố"
 source: content/N7-functional-analysis/12-schwartz-distributions/05-lcvx-distributions.md
-source_hash: "f0c95a8e"
+source_hash: "88645570"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Cho $\varphi$ có giá $K$ nằm trong hợp đó. Mỗi $x \in K$ có một hì
 
 Với $g$ liên tục, @prop:lcvx-function-determined chứng tỏ rằng $u_g$ triệt tiêu trên $V$ khi và chỉ khi $g = 0$ trên $V$. Vậy $\operatorname{supp} u_g = \operatorname{supp} g$.
 
-::: proposition prop:lcvx-point-support (Phân bố có giá tại một điểm)
+::: proposition prop:lcvx-point-support (Phân bố có giá tại một điểm) {lean="none: the proof needs the Taylor formula in several variables with bounds for all the derivatives of the remainder, which Mathlib does not have"}
 Cho $u \in \mathcal{D}'(\mathbb{R}^n)$ với $\operatorname{supp} u \subseteq \{0\}$. Khi đó có một $m$ và các hằng số $c_\alpha$ với
 $$ \langle u, \varphi \rangle = \sum_{|\alpha| \le m} c_\alpha \, \partial^\alpha \varphi(0) \qquad (\varphi \in C_c^\infty(\mathbb{R}^n)) . $$
 :::

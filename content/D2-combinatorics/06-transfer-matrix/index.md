@@ -2,10 +2,10 @@
 title: Rational generating functions and the transfer matrix method
 ---
 
-A strip of 3 rows and 4 columns of unit squares can be covered by eleven dominoes in 11 ways. @fig:tfm-opening draws them. For a strip of 3 rows and $n$ columns the numbers are $1, 3, 11, 41, 153, 571, \dots$ for $n = 0, 2, 4, \dots$, and each is four times the one before, minus the one before that. Where does this rule come from, and how could you find it for 8 rows, where no rule is in sight?
+A strip of 3 rows and 4 columns of unit squares can be covered by six dominoes in 11 ways. @fig:tfm-opening draws them. For a strip of 3 rows and $n$ columns the numbers are $1, 3, 11, 41, 153, 571, \dots$ for $n = 0, 2, 4, \dots$, and each is four times the one before, minus the one before that. Where does this rule come from, and how could you find it for 8 rows, where no rule is in sight?
 
 ::: figure fig:tfm-opening {fig=d2-tfm-opening width=1.0}
-The 11 domino tilings of a strip of 3 rows and 4 columns. The dominoes that stand upright are coloured in one colour and those that lie flat in another. Each tiling cut between two columns crosses some flat dominoes, and the pattern of the cut is the state of the transfer matrix of @sec:tfm-tilings.
+The 11 domino tilings of a strip of 3 rows and 4 columns. The dominoes that stand upright are coloured in one colour and those that lie flat in another. A cut between two columns can cross flat dominoes, and the pattern of the cut is the state of the transfer matrix of @sec:tfm-tilings.
 :::
 
 The answer is to cut the strip into columns and to watch what crosses each cut. There are only a few patterns of crossing dominoes. A tiling is a walk through the patterns, one step for each column, and a count of tilings is a count of walks in a small graph. A1 counted walks by the powers of the adjacency matrix, and this chapter adds the generating function of the walks. It is a fraction with the denominator $\det(I - xA)$, so the counts satisfy a linear recurrence, and the largest eigenvalue of $A$ gives their growth.

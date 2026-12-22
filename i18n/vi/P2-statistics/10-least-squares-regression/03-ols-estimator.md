@@ -1,7 +1,7 @@
 ---
 title: Ước lượng bình phương tối thiểu
 source: content/P2-statistics/10-least-squares-regression/03-ols-estimator.md
-source_hash: "770f770c"
+source_hash: "f53b81e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:ols-estimator (Ước lượng bình phương tối thiểu)
 Trong mô hình của @def:ols-linear-model, **ước lượng bình phương tối thiểu** của $\boldsymbol{\beta}$ là vectơ $\hat{\boldsymbol{\beta}}$ cực tiểu hóa
 $$ S(\mathbf{b}) = \lVert \mathbf{Y} - X\mathbf{b} \rVert^2 = \sum_{i=1}^n (Y_i - \mathbf{x}_i^{\mathsf T}\mathbf{b})^2 , \qquad \mathbf{b} \in \mathbb{R}^p . $$
+:::
+
+::: lean def:ols-estimator
 :::
 
 Định nghĩa đòi hỏi một điểm cực tiểu. Định lý dưới đây nói rằng điểm đó tồn tại, duy nhất, và cách tính nó.
@@ -31,6 +34,9 @@ $$ S(\mathbf{b}) = S(\hat{\boldsymbol{\beta}}) + \lVert X(\hat{\boldsymbol{\beta
 Đẳng thức xảy ra khi và chỉ khi $X(\hat{\boldsymbol{\beta}} - \mathbf{b}) = \mathbf{0}$. Vì các cột của $X$ độc lập, điều này có nghĩa là $\mathbf{b} = \hat{\boldsymbol{\beta}}$. Vectơ $\mathbf{Y} - X\hat{\boldsymbol{\beta}}$ trực giao với mọi cột của $X$, nên $X\hat{\boldsymbol{\beta}}$ là hình chiếu trực giao của $\mathbf{Y}$ lên $C(X)$ (@prop:lsq-projection).
 :::
 
+::: lean thm:ols-estimator-formula
+:::
+
 Trên dữ liệu quan sát được $\mathbf{y}$, giá trị ước lượng $\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ là nghiệm bình phương tối thiểu của $X\mathbf{b} = \mathbf{y}$ theo nghĩa của A1 (@thm:least-squares-unique). Điều mới ở đây là góc nhìn. Trước khi thấy dữ liệu, $\hat{\boldsymbol{\beta}}$ là một vectơ ngẫu nhiên, một [[estimator|ước lượng]] của $\boldsymbol{\beta}$, và ta có thể hỏi về phân phối của nó. Định nghĩa không dùng đến xác suất: ước lượng bình phương tối thiểu được định nghĩa với mọi dữ liệu. Mô hình xuất hiện ở @sec:ols-moments, nơi nó đem lại cho ước lượng các tính chất của nó.
 
 Với mô hình đơn, @eq:ols-estimator cho lại @eq:ols-line. Chương 12 chứng minh rằng khi sai số có phân phối chuẩn, ước lượng bình phương tối thiểu cũng là ước lượng hợp lý cực đại của $\boldsymbol{\beta}$ (@def:mle-mle).
@@ -42,10 +48,16 @@ Với mô hình đơn, @eq:ols-estimator cho lại @eq:ols-line. Chương 12 ch�
 $$ H = X(X^{\mathsf T}X)^{-1}X^{\mathsf T} . $$
 :::
 
+::: lean def:ols-hat-matrix
+:::
+
 Tên gọi đến từ công thức $\hat{\mathbf{Y}} = H\mathbf{Y}$: ma trận $H$ đội chiếc mũ lên $\mathbf{Y}$. Nó là ma trận của phép chiếu trực giao lên $C(X)$, và chỉ phụ thuộc vào không gian con đó (@prop:orth-projection-matrix).
 
 ::: definition def:ols-fitted-residual (Giá trị khớp và phần dư)
 Các **giá trị khớp** là các phần tử của $\hat{\mathbf{Y}} = X\hat{\boldsymbol{\beta}} = H\mathbf{Y}$. Các phần dư là các phần tử của $\mathbf{e} = \mathbf{Y} - \hat{\mathbf{Y}} = (I - H)\mathbf{Y}$. Tổng bình phương phần dư là $\operatorname{RSS} = \lVert \mathbf{e} \rVert^2 = \sum_i e_i^2$.
+:::
+
+::: lean def:ols-fitted-residual
 :::
 
 Các [[residual|phần dư]] $e_i$ không phải là các sai số $\varepsilon_i$. Các sai số là khoảng cách đến đường thẳng thật và không quan sát được. Các phần dư là khoảng cách đến đường khớp và được tính từ dữ liệu.
@@ -63,6 +75,9 @@ Cho $X$ là một ma trận $n \times p$ có hạng $p$, và $H$ là ma trận m
 Ma trận $X^{\mathsf T}X$ đối xứng, nên nghịch đảo của nó cũng vậy, và $H^{\mathsf T} = X(X^{\mathsf T}X)^{-1}X^{\mathsf T} = H$. Tiếp theo,
 $$ H^2 = X(X^{\mathsf T}X)^{-1}(X^{\mathsf T}X)(X^{\mathsf T}X)^{-1}X^{\mathsf T} = H , \qquad HX = X(X^{\mathsf T}X)^{-1}X^{\mathsf T}X = X . $$
 Với vết, $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ cho $\operatorname{tr} H = \operatorname{tr}\big((X^{\mathsf T}X)^{-1}X^{\mathsf T}X\big) = \operatorname{tr} I_p = p$, và $\operatorname{tr}(I - H) = n - p$. Cuối cùng $X^{\mathsf T}\mathbf{e} = X^{\mathsf T}(I - H)\mathbf{Y} = \big((I - H)X\big)^{\mathsf T}\mathbf{Y} = \mathbf{0}$, và $\hat{\mathbf{Y}}^{\mathsf T}\mathbf{e} = \hat{\boldsymbol{\beta}}^{\mathsf T}X^{\mathsf T}\mathbf{e} = 0$. Nếu cột đầu tiên của $X$ là $\mathbf{1}$ thì phần tử đầu tiên của $X^{\mathsf T}\mathbf{e}$ là $\sum_i e_i = 0$.
+:::
+
+::: lean prop:ols-hat-properties
 :::
 
 Vậy vectơ dữ liệu tách thành hai phần trực giao, $\mathbf{Y} = \hat{\mathbf{Y}} + \mathbf{e}$, với $\hat{\mathbf{Y}}$ thuộc $C(X)$ và $\mathbf{e}$ trực giao với nó. Theo định lý Pythagore,

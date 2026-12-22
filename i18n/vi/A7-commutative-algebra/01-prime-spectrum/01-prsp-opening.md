@@ -1,7 +1,7 @@
 ---
 title: "Các điểm của một vành"
 source: content/A7-commutative-algebra/01-prime-spectrum/01-prsp-opening.md
-source_hash: "2d98eb41"
+source_hash: "adbbc581"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Vì sao lại giữ điểm $(0)$, vốn không tối đại? Một đồng cấ
 
 ::: definition def:prsp-spectrum (Phổ nguyên tố)
 Cho $A$ là một vành giao hoán. Ta gọi **phổ nguyên tố** của $A$ là tập $\operatorname{Spec} A$ gồm các iđêan nguyên tố của $A$. Ta gọi các phần tử của nó là các điểm của $\operatorname{Spec} A$, và viết chúng là $\mathfrak{p}$, $\mathfrak{q}$, hoặc $\mathfrak{m}$ cho một iđêan tối đại. Giá trị của $f \in A$ tại $\mathfrak{p}$ là ảnh $f(\mathfrak{p})$ của $f$ trong miền nguyên $A/\mathfrak{p}$, được đọc bên trong trường các thương của $A/\mathfrak{p}$. Phần tử $f$ triệt tiêu tại $\mathfrak{p}$ khi $f(\mathfrak{p}) = 0$, tức là khi $f \in \mathfrak{p}$.
+:::
+
+::: lean def:prsp-spectrum
 :::
 
 Trường các thương của $A/\mathfrak{p}$ là trường thặng dư tại $\mathfrak{p}$. Tại một iđêan tối đại $\mathfrak{m}$ nó chính là trường $A/\mathfrak{m}$ (A4, @thm:rquo-prime-maximal). Trong chương này mọi vành đều giao hoán và có $1$. Vành không không có iđêan nguyên tố nào, nên phổ của nó là rỗng. Mọi vành khác đều có một iđêan tối đại (A4, @prop:rquo-maximal-exists), nên phổ của nó khác rỗng.

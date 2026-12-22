@@ -1,7 +1,7 @@
 ---
 title: Hàm hữu tỉ và hàm phân hình
 source: content/D2-combinatorics/11-coefficient-asymptotics/03-acf-poles.md
-source_hash: "ba468b33"
+source_hash: "f0fd0b5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Số $D_n$ các [[derangement|hoán vị không điểm bất động]] của $[
 :::
 
 ::: proof
-Theo @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. Hàm này giải tích trừ tại $z = 1$, nơi $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic áp dụng được với mỗi $R' > 1$. Với khẳng định thứ hai, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, nên $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert \le n!/(n + 1)! = 1/(n + 1)$, nhỏ hơn $\tfrac12$ khi $n \ge 1$.
+Theo @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. Hàm này giải tích trừ tại $z = 1$, nơi $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic áp dụng được với mỗi $R' > 1$. Với khẳng định thứ hai, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, nên $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert < n!/(n + 1)! = 1/(n + 1)$, vì các dấu luân phiên và các số hạng giảm dần. Với $n \ge 1$, số này không vượt quá $\tfrac12$.
 :::
 
 ::: lean prop:acf-derangements

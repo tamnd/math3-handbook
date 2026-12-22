@@ -1,7 +1,7 @@
 ---
 title: "Một hàm liên tục không có đạo hàm"
 source: content/N8-fourier-analysis/04-series-at-work/07-fwrk-nowhere.md
-source_hash: "a1956372"
+source_hash: "aaac8e6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vậy $T_N * f = 2 \sigma_{2N+1} f - \sigma_N f$, chính là trung bình của c
 
 Ước lượng tiếp theo nói rằng các trung bình trễ nhìn thấy đạo hàm của $f$ tại một điểm, sai khác một thừa số $\log N$.
 
-::: proposition prop:fwrk-vallee-poussin (Các trung bình trễ tại một điểm khả vi)
+::: proposition prop:fwrk-vallee-poussin (Các trung bình trễ tại một điểm khả vi) {lean="none: Mathlib has no de la Vallée Poussin kernel"}
 Cho $f$ liên tục trên $\mathbb{T}$ và khả vi tại $\theta_0$. Tồn tại một hằng số $C$ sao cho với mọi $N \ge 0$
 $$ |(T_N * f)(\theta_0) - f(\theta_0)| \le C \, \frac{\log(N + 2)}{N + 1} , \qquad |(T_N * f)'(\theta_0)| \le C \log(N + 2) . $$
 :::
@@ -53,7 +53,7 @@ Với $M = N$ và $M = 2N + 1$, điều này cho cận thứ hai.
 
 Đặt $g(\theta) = W(\theta/\pi) = \sum_{k \ge 0} a^k \cos(b^k \theta)$. Khi $b$ là số nguyên, $g$ có chu kỳ $2\pi$, và $W$ có đạo hàm tại $x$ đúng khi $g$ có đạo hàm tại $\pi x$.
 
-::: theorem thm:fwrk-nowhere (Các hàm không đâu khả vi)
+::: theorem thm:fwrk-nowhere (Các hàm không đâu khả vi) {lean="none: Mathlib has no Weierstrass function and no proof that it is nowhere differentiable"}
 Cho $0 < a < 1$, cho $b \ge 2$ là một số nguyên, và giả sử $ab > 1$. Khi đó hàm Weierstrass $W$ không có đạo hàm hữu hạn tại điểm nào.
 :::
 

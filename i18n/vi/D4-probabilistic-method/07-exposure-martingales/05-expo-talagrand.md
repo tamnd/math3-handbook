@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Talagrand
 source: content/D4-probabilistic-method/07-exposure-martingales/05-expo-talagrand.md
-source_hash: "880764b6"
+source_hash: "2c3adea6"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\Omega = \Omega_1 \times \cdots \times \Omega_N$ với các tập hữu h�
 ::: definition def:expo-convex-distance (Khoảng cách lồi)
 Cho $A \subseteq \Omega$ khác rỗng và $x \in \Omega$. Đặt $U_A(x) = \{u(x, y) : y \in A\}$, và gọi $V_A(x)$ là tập các tổ hợp lồi của các vectơ trong $U_A(x)$. **Khoảng cách lồi** từ $x$ tới $A$ là
 $$ d_T(x, A) = \min\{ |v| : v \in V_A(x) \} . $$
+:::
+
+::: lean def:expo-convex-distance
 :::
 
 Tập $V_A(x)$ compact, nên giá trị nhỏ nhất tồn tại. Nó còn được gọi là **khoảng cách lồi Talagrand**. Nếu $x \in A$ thì $0 \in U_A(x)$ và $d_T(x, A) = 0$. Mỗi vectơ của $V_A(x)$ nằm trong $[0, 1]^N$, nên $d_T(x, A) \le \sqrt{N}$.
@@ -93,6 +96,9 @@ Khoảng cách lồi phát huy tác dụng với những hàm mà các giá tr�
 
 ::: definition def:expo-certifiable (Hàm có chứng chỉ)
 Một hàm $f \colon \Omega \to \{0, 1, 2, \dots\}$ là một **hàm có chứng chỉ** nếu với mọi $y \in \Omega$ và mọi số nguyên $s \ge 1$ với $f(y) \ge s$, có một tập $I \subseteq [N]$ với $|I| \le s$ sao cho $f(z) \ge s$ với mọi $z \in \Omega$ thỏa $z_i = y_i$ với mọi $i \in I$.
+:::
+
+::: lean def:expo-certifiable
 :::
 
 Các tọa độ của $y$ trong $I$ chứng nhận rằng $f \ge s$, bất kể các tọa độ khác ra sao. Độ dài của một dãy con tăng dài nhất là một hàm có chứng chỉ: $s$ số hạng của một dãy con tăng chứng nhận rằng độ dài ít nhất là $s$. Số cạnh của $G(n, p)$ là một hàm có chứng chỉ, với chứng chỉ là $s$ cặp của $s$ cạnh.

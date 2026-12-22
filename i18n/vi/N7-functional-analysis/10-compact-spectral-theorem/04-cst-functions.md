@@ -1,7 +1,7 @@
 ---
 title: "Hàm của một toán tử tự liên hợp compact"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/04-cst-functions.md
-source_hash: "e3b0a680"
+source_hash: "e44dd207"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Vậy khai triển Schmidt cho một chứng minh thứ hai của @prop:fred-fin
 
 Toán tử Volterra $V f(x) = \int_0^x f$ không có trị riêng nào (@ex:sptr-volterra-no-eigenvalue), nhưng các giá trị kỳ dị của nó có dạng tường minh. Theo @ex:sptr-volterra-adjoint, $V^* g(x) = \int_x^1 g$.
 
-::: proposition prop:cst-volterra-norm (Các giá trị kỳ dị của $V$)
+::: proposition prop:cst-volterra-norm (Các giá trị kỳ dị của $V$) {lean="none: Mathlib does not have the complete system of cosines with half-integer frequencies on an interval"}
 Toán tử $V^* V$ là toán tử tích phân trên $L^2[0, 1]$ với nhân $1 - \max(x, y)$. Các trị riêng của nó là $1/((n - \frac12)^2 \pi^2)$, $n \ge 1$, với các hàm riêng $\sqrt2 \cos((n - \frac12) \pi x)$, và các hàm riêng này tạo thành một hệ trực chuẩn đầy đủ của $L^2[0, 1]$. Vậy
 $$ s_n(V) = \frac{1}{(n - \frac12) \pi} , \qquad \lVert V \rVert = s_1(V) = \frac{2}{\pi} . $$
 :::

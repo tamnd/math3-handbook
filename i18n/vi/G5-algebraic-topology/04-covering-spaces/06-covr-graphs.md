@@ -1,7 +1,7 @@
 ---
 title: "Các phủ của đồ thị"
 source: content/G5-algebraic-topology/04-covering-spaces/06-covr-graphs.md
-source_hash: "04057797"
+source_hash: "dab4c1f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Xét các bộ $k$ phần tử $(\sigma_1, \dots, \sigma_k)$ gồm các hoán v�
 Câu cuối đúng vì các phép biến đổi phủ của một đồ thị phủ là các hoán vị của các đỉnh giao hoán với mỗi $\sigma_i$, được mở rộng theo từng mũi tên.
 
 ::: example ex:covr-figure-eight-covers (Các phủ của hình số tám)
-Một không gian phủ $2$ lá của hình số tám là một cặp $(\sigma, \tau)$ các hoán vị của $\{ 1, 2 \}$, không đồng thời là hoán vị đồng nhất. Có ba cặp như vậy: $\sigma = (1\ 2)$ và $\tau = 1$, hoặc $\sigma = 1$ và $\tau = (1\ 2)$, hoặc $\sigma = \tau = (1\ 2)$. Chúng cho các nhóm con $\langle a^2, b, a b a^{-1} \rangle$, $\langle a, b^2, b a b^{-1} \rangle$ và $\langle a^2, a b, b^2 \rangle$ có chỉ số $2$, là hạt nhân của các ánh xạ $F_2 \to \mathbb{Z}/2$ đếm các chữ $a$, các chữ $b$, hoặc mọi chữ, theo modulo $2$. Cả ba không gian phủ đều chuẩn tắc.
+Một không gian phủ liên thông $2$ lá của hình số tám là một cặp $(\sigma, \tau)$ các hoán vị của $\{ 1, 2 \}$, không đồng thời là hoán vị đồng nhất. Có ba cặp như vậy: $\sigma = (1\ 2)$ và $\tau = 1$, hoặc $\sigma = 1$ và $\tau = (1\ 2)$, hoặc $\sigma = \tau = (1\ 2)$. Chúng cho các nhóm con $\langle a^2, b, a b a^{-1} \rangle$, $\langle a, b^2, b a b^{-1} \rangle$ và $\langle a^2, a b, b^2 \rangle$ có chỉ số $2$, là hạt nhân của các ánh xạ $F_2 \to \mathbb{Z}/2$ đếm các chữ $a$, các chữ $b$, hoặc mọi chữ, theo modulo $2$. Cả ba không gian phủ đều chuẩn tắc.
 
 Cặp $\sigma = (1\ 2)$, $\tau = (2\ 3)$ của A3 cho không gian phủ $3$ lá của @fig:pres-schreier-graph. Nhóm con của nó là nhóm con ổn định của $1$, tự do trên $a^2$, $b$, $a b^2 a^{-1}$ và $a b a b^{-1} a^{-1}$. Chỉ có hoán vị đồng nhất giao hoán với cả $(1\ 2)$ và $(2\ 3)$, vì chúng sinh ra $S_3$, nhóm có tâm tầm thường. Vậy nhóm biến đổi phủ tầm thường, và không gian phủ này không chuẩn tắc. Sai khác đẳng cấu có bảy không gian phủ $3$ lá liên thông (@exr:covr-seven-covers). @fig:covr-figure-eight-covers vẽ sáu trong số mười không gian phủ của ví dụ này.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier trên một nhóm"
 source: content/N8-fourier-analysis/10-pontryagin-duality/04-pont-fourier.md
-source_hash: "86730f14"
+source_hash: "705c3813"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $$ \int_G \chi(x) \, \overline{\psi(x)} \, dx = \begin{cases} 1 , & \chi = \psi 
 
 ## Các tích
 
-::: proposition prop:pont-dual-product (Đối ngẫu của một tích)
+::: proposition prop:pont-dual-product (Đối ngẫu của một tích) {lean="none: Mathlib has no dual of a product of locally compact abelian groups"}
 Cho $G$ và $H$ là các nhóm LCA. Với $\chi \in \hat G$ và $\psi \in \hat H$ cho $(\chi \otimes \psi)(x, y) = \chi(x) \psi(y)$. Khi đó $(\chi, \psi) \mapsto \chi \otimes \psi$ là một đẳng cấu nhóm tôpô $\hat G \times \hat H \cong \widehat{G \times H}$.
 :::
 

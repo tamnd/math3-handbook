@@ -25,6 +25,9 @@ The **Wilson score interval** with the level $1 - \alpha$ is the set
 $$ \Bigl\{ p \in [0, 1] : \lvert \hat p - p \rvert \le z_{\alpha/2} \sqrt{\frac{p(1-p)}{n}} \Bigr\} . $$
 :::
 
+::: lean def:cint-wilson
+:::
+
 The set is approximately a $1 - \alpha$ interval: for every fixed $p$, $\frac{\hat p - p}{\sqrt{p(1-p)/n}}$ tends to $\mathcal N(0, 1)$ in law. Unlike the Wald pivot, this one needs no estimate.
 
 ::: proposition prop:cint-wilson-solves (The Wilson limits)
@@ -53,6 +56,9 @@ The third interval is exact in the sense that its coverage is at least $1 - \alp
 
 ::: definition def:cint-clopper-pearson (Clopper-Pearson interval)
 Let $x$ be the observed count. The lower limit $p_L(x)$ is 0 if $x = 0$, and otherwise the solution $p$ of $P_p(X \ge x) = \frac\alpha2$. The upper limit $p_U(x)$ is 1 if $x = n$, and otherwise the solution of $P_p(X \le x) = \frac\alpha2$. The **Clopper-Pearson interval** is $[p_L(x), p_U(x)]$.
+:::
+
+::: lean def:cint-clopper-pearson
 :::
 
 So $p_L$ is the smallest $p$ under which a count as large as $x$ is still not too rare, and $p_U$ is the same on the other side (@fig:cint-clopper). The solutions exist and are unique, by part 1 of the proof below. For the computation, @prop:desc-order-statistic-cdf with uniform variables gives $P_p(X \ge k) = P(U_{(k)} \le p)$, where $U_{(k)}$ has the beta law with the parameters $k$ and $n - k + 1$. So $p_L(x)$ is the $\frac\alpha2$ quantile of that beta law, and the incomplete beta function of Chapter 2 computes it.

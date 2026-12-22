@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N3-real-analysis/01-metric-spaces/solutions.md
-source_hash: "76e93c87"
+source_hash: "3ee14c75"
 translator: agent
 reviewed_by: ""
 ---
@@ -170,7 +170,7 @@ example (n : ℕ) (x : Fin n → Bool) : hammingDist x x = 0 :=
 
 ::: hint exr:ms-sequence-ultrametric
 1. Gọi $m$ và $m'$ là các vị trí đầu tiên mà $x, y$ và $y, z$ khác nhau. Trước vị trí $\min(m, m')$ cả ba dãy trùng nhau, nên $d(x, z) \le 2^{-\min(m, m')} = \max(d(x, y), d(y, z))$.
-2. $d(x, y) \le 2^{-m}$ nghĩa là $m$ số hạng đầu tiên trùng nhau. Số hạng thứ $m + 1$ chia hình cầu thành hai hình cầu bán kính $2^{-m-1}$.
+2. $d(x, y) \le 2^{-m}$ nghĩa là $x$ và $y$ không khác nhau trước vị trí $m$, nên $m - 1$ số hạng đầu tiên trùng nhau. Số hạng thứ $m$ chia hình cầu thành hai hình cầu bán kính $2^{-m-1}$.
 3. Nếu $m$ là vị trí khác nhau đầu tiên, $f(x) - f(y) = \pm 2 \cdot 3^{-m} + \sum_{k > m} 2(x_k - y_k) 3^{-k}$, và tổng có giá trị tuyệt đối không vượt quá $3^{-m}$.
 4. Hai dãy 0-1 khác nhau sai khác 1 tại một vị trí nào đó và sai khác nhiều nhất 1 tại mỗi vị trí.
 :::

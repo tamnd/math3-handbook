@@ -1,7 +1,7 @@
 ---
 title: "Định lý phân bố đều của Weyl"
 source: content/N8-fourier-analysis/04-series-at-work/04-fwrk-weyl.md
-source_hash: "37b485b3"
+source_hash: "bdb2468d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \lim_{N \to \infty} \frac{1}{N} \, \# \{ 1 \le n \le N : x_n - \lfloor x_n \r
 
 Mỗi khoảng nhận được phần các số hạng mà độ dài của nó dự đoán.
 
-::: theorem thm:fwrk-weyl-criterion (Tiêu chuẩn Weyl)
+::: theorem thm:fwrk-weyl-criterion (Tiêu chuẩn Weyl) {lean="none: Mathlib has no uniform distribution modulo 1 and no Weyl criterion"}
 Với một dãy số thực $x_1, x_2, \dots$, các điều sau là tương đương.
 
 1. Dãy phân bố đều modulo $1$.
@@ -45,7 +45,7 @@ Sự tương đương của (1) và (3) được gọi là **tiêu chuẩn Weyl*
 
 ## Các bội của một số
 
-::: theorem thm:fwrk-equidistribution (Sự phân bố đều của các bội)
+::: theorem thm:fwrk-equidistribution (Sự phân bố đều của các bội) {lean="none: Mathlib has no uniform distribution modulo 1 of sequences"}
 Dãy $x_n = n\alpha$ phân bố đều modulo $1$ đúng khi $\alpha$ là số vô tỉ.
 :::
 
@@ -59,7 +59,7 @@ Với $\alpha = \sqrt2$, $N = 1000$ và $k = 1$, trung bình trong (3) có giá 
 
 Weyl đã chứng minh nhiều hơn thế vào năm 1916. Kết quả sau được phát biểu không kèm chứng minh.
 
-::: proposition prop:fwrk-polynomial-sequences (Các dãy đa thức)
+::: proposition prop:fwrk-polynomial-sequences (Các dãy đa thức) {lean="none: Mathlib has no uniform distribution modulo 1 and no Weyl differencing"}
 Cho $p(x) = a_d x^d + \dots + a_1 x + a_0$ có hệ số thực, và giả sử ít nhất một trong các số $a_1, \dots, a_d$ là vô tỉ. Khi đó $p(1), p(2), \dots$ phân bố đều modulo $1$ [@weyl1916].
 :::
 
@@ -91,7 +91,7 @@ for n := 1; n <= length; n++ {
 
 Các lũy thừa $2, 4, 8, 16, 32, 64, 128, 256, 512, 1024$ bắt đầu bằng $1$ ba lần trong mười. Trong $1000$ lũy thừa đầu tiên, có $301$ lũy thừa bắt đầu bằng $1$.
 
-::: corollary cor:fwrk-benford (Chữ số đầu của các lũy thừa của hai)
+::: corollary cor:fwrk-benford (Chữ số đầu của các lũy thừa của hai) {lean="none: Mathlib has no uniform distribution modulo 1"}
 Với mỗi chữ số $d \in \{1, \dots, 9\}$, tỉ lệ các $n \le N$ mà $2^n$ bắt đầu bằng $d$ tiến về $\log_{10}(1 + \frac1d)$ khi $N \to \infty$.
 :::
 

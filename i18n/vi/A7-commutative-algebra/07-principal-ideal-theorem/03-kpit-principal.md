@@ -1,7 +1,7 @@
 ---
 title: "Định lý iđêan chính"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/03-kpit-principal.md
-source_hash: "faa22cb5"
+source_hash: "87bc5044"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một phương trình hạ số chiều xuống nhiều nhất là một. Phát 
 
 ::: theorem thm:kpit-principal (Định lý iđêan chính Krull)
 Cho $A$ là một vành Noether, $x \in A$, và $\mathfrak{p}$ là một iđêan nguyên tố tối tiểu trên $(x)$. Khi đó $\operatorname{ht}(\mathfrak{p}) \le 1$.
+:::
+
+::: lean thm:kpit-principal
 :::
 
 Chứng minh dùng các lũy thừa ký hiệu của Chương 4 và độ dài của một vành địa phương Artin từ Chương 3.
@@ -42,6 +45,9 @@ Trong một miền nguyên, cận này đạt được.
 
 ::: proposition prop:kpit-principal-prime (Iđêan nguyên tố chính có độ cao một)
 Cho $A$ là một miền Noether và $x \neq 0$ là một phần tử không khả nghịch. Mọi iđêan nguyên tố tối tiểu trên $(x)$ đều có độ cao $1$. Đặc biệt, một iđêan nguyên tố chính khác không của $A$ có độ cao $1$.
+:::
+
+::: lean prop:kpit-principal-prime
 :::
 
 Chứng minh là @exr:kpit-principal-prime. Xét một đa thức khác hằng $f$ trong $A = k[x_1, \dots, x_n]$ trên một trường. Các iđêan nguyên tố tối tiểu của $(f)$ là các iđêan $(g)$, với $g$ chạy qua các nhân tử bất khả quy của $f$. Vậy trong trường hợp đó, @cor:nlst-polynomial-dimension đã cho kết luận, và tập không điểm của $f$ là một hợp các siêu mặt (@fig:kpit-hypersurface). Định lý còn áp dụng được cho các vành không có phân tích duy nhất.

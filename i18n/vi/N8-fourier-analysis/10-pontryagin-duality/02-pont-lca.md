@@ -1,7 +1,7 @@
 ---
 title: "Nhóm abel compact địa phương"
 source: content/N8-fourier-analysis/10-pontryagin-duality/02-pont-lca.md
-source_hash: "55519d52"
+source_hash: "6750dc8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Từ đó có ba điều.
 
 Ta viết $C_c(G)$ cho tập các hàm phức $f + ig$ với $f, g$ liên tục có giá compact. Chúng trù mật trong $L^1(G)$ theo @thm:rmk-cc-dense.
 
-::: lemma lem:pont-translation (Phép tịnh tiến liên tục)
+::: lemma lem:pont-translation (Phép tịnh tiến liên tục) {lean="none: Mathlib has no continuity of translation in L1 of a locally compact group"}
 1. Cho $f \in C_c(G)$ và $\varepsilon > 0$. Có một lân cận $U$ của $0$ với $|f(x - h) - f(x)| < \varepsilon$ với mọi $x \in G$ và $h \in U$.
 2. Cho $f \in L^1(G)$. Khi đó $h \mapsto \tau_h f$ là một ánh xạ liên tục từ $G$ đến $L^1(G)$, và $\lVert \tau_h f \rVert_1 = \lVert f \rVert_1$.
 :::
@@ -56,7 +56,7 @@ Ta viết $C_c(G)$ cho tập các hàm phức $f + ig$ với $f, g$ liên tục 
 
 Trên $\mathbb{R}^n$ tích chập của hai hàm khả tích được định nghĩa nhờ định lý Fubini (@thm:fub-fubini). Định lý đó cần các độ đo σ-hữu hạn, và điều này sai chẳng hạn trên $\mathbb{R}$ với tôpô rời rạc. Vậy ta bắt đầu với $C_c(G)$, ở đó tích phân là giới hạn của các tổng hữu hạn, và mở rộng nhờ tính trù mật.
 
-::: lemma lem:pont-sums (Tích chập là giới hạn của các tổng)
+::: lemma lem:pont-sums (Tích chập là giới hạn của các tổng) {lean="none: Mathlib has no approximation of a convolution by sums on a locally compact group"}
 Cho $f, g \in C_c(G)$. Khi đó $(f * g)(x) = \int_G f(x - y) g(y) \, dy$ xác định một hàm $f * g \in C_c(G)$. Với mỗi $\varepsilon > 0$ và mỗi lân cận $V$ của $0$ có các điểm $y_1, \dots, y_m$ và các hàm $h_1, \dots, h_m \in C_c(G)$ với $h_j \ge 0$, $\operatorname{supp} h_j \subseteq y_j + V$ và $\sum_j h_j = 1$ trên $\operatorname{supp} g$, sao cho
 $$ \Big\lVert f * g - \sum_{j=1}^m c_j \, \tau_{y_j} f \Big\rVert_1 \le \varepsilon , \qquad c_j = \int_G g h_j \, dy . $$ {#eq:pont-sums}
 :::
@@ -67,7 +67,7 @@ $$ \Big| (f * g)(x) - \sum_j c_j f(x - y_j) \Big| \le \sum_j \int_G |f(x - y) - 
 với mọi $x$. Cả hai hàm ở vế trái bằng không ngoài $A + B$, vì $y_j \in B$. Vậy chuẩn trong @eq:pont-sums nhiều nhất là $\delta \lVert g \rVert_1 \, \mu(A + B)$, và ta chọn $\delta$ nhỏ.
 :::
 
-::: proposition prop:pont-l1-algebra (Đại số $L^1(G)$)
+::: proposition prop:pont-l1-algebra (Đại số $L^1(G)$) {lean="none: Mathlib has no convolution algebra L1 of a locally compact group"}
 1. Với $f, g \in C_c(G)$ ta có $f * g = g * f$ và $\lVert f * g \rVert_1 \le \lVert f \rVert_1 \lVert g \rVert_1$. Tích này mở rộng theo đúng một cách thành một tích liên tục trên $L^1(G)$, và khi đó $L^1(G)$ là một [[banach-algebra|đại số Banach]] giao hoán.
 2. Nếu $f \in L^1(G)$ và $g \in C_c(G)$, thì $f * g$ là hàm liên tục $x \mapsto \int_G f(y) g(x - y) \, dy$.
 3. Đại số $L^1(G)$ có đơn vị khi và chỉ khi $G$ rời rạc.

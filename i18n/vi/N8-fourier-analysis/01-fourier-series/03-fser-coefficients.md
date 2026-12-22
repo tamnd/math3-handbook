@@ -1,7 +1,7 @@
 ---
 title: "Các hệ số Fourier"
 source: content/N8-fourier-analysis/01-fourier-series/03-fser-coefficients.md
-source_hash: "9d01d09f"
+source_hash: "9371cfaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ N5 đã giới thiệu [[poisson-kernel|nhân Poisson]] (@def:harm-poisson-kerne
 $$ P_r(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} e^{i n \theta} = \frac{1 - r^2}{1 - 2 r \cos \theta + r^2} , $$
 theo @eq:harm-kernel.
 
-::: proposition prop:fser-poisson-coefficients (Các hệ số của nhân Poisson)
+::: proposition prop:fser-poisson-coefficients (Các hệ số của nhân Poisson) {lean="none: Mathlib has no Poisson kernel on the circle"}
 Với $0 \le r < 1$ và $n \in \mathbb{Z}$, $\hat P_r(n) = r^{|n|}$. Đặc biệt $P_r > 0$ và $\frac{1}{2\pi} \int_{-\pi}^{\pi} P_r = 1$.
 :::
 

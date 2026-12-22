@@ -1,7 +1,7 @@
 ---
 title: "Ngưỡng kỳ vọng"
 source: content/D4-probabilistic-method/12-thresholds/02-kkc-expectation.md
-source_hash: "edfe477c"
+source_hash: "b0e137d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cận dưới dễ nhất cho một ngưỡng là phương pháp mômen bậc nh
 
 ::: definition def:kkc-cover (Phủ, $p$-nhỏ, ngưỡng kỳ vọng)
 Cho $\mathcal{F}$ là một họ tăng không tầm thường gồm các tập con của một tập hữu hạn $X$, với họ các phần tử tối tiểu $\mathcal{H}$. Một *phủ* của $\mathcal{F}$ là một họ $\mathcal{G}$ các tập con của $X$ sao cho mỗi $S \in \mathcal{H}$ chứa một phần tử của $\mathcal{G}$. *Chi phí* của nó tại $p$ là $\sum_{T \in \mathcal{G}} p^{|T|}$. Họ tăng là *$p$-nhỏ* khi nó có một phủ với chi phí tại $p$ nhiều nhất là $1/2$. **Ngưỡng kỳ vọng** $q(\mathcal{F})$ là số $p \in [0, 1]$ lớn nhất mà tại đó $\mathcal{F}$ là $p$-nhỏ.
+:::
+
+::: lean def:kkc-cover
 :::
 
 Chi phí là một giá trị trung bình: vì $\mathbb{P}(T \subseteq X_p) = p^{|T|}$, chi phí của $\mathcal{G}$ tại $p$ là số trung bình các phần tử của $\mathcal{G}$ nằm trong $X_p$. Vậy $\mathcal{F}$ là $p$-nhỏ khi có một họ sao cho mỗi phần tử của $\mathcal{F}$ chứa một phần tử của họ đó, với số đếm trung bình nhiều nhất là $1/2$. Họ $\mathcal{H}$ là một phủ, và chi phí của nó là cận mômen bậc nhất của phần mở đầu. Xem như các tập có kích thước $1$, $N$ điểm của $X$ cũng tạo thành một phủ, vì mỗi phần tử tối tiểu đều khác rỗng.
@@ -26,6 +29,9 @@ Cho $\mathcal{F}$ là một họ tăng không tầm thường. Nếu $\mathcal{F
 Cho $\mathcal{G}$ là một phủ có chi phí tại $p$ nhiều nhất là $1/2$. Nếu $X_p \in \mathcal{F}$ thì $X_p$ chứa một phần tử tối tiểu $S$, và $S$ chứa một phần tử $T$ của $\mathcal{G}$. Vậy biến cố $X_p \in \mathcal{F}$ nằm trong hợp của các biến cố $T \subseteq X_p$ theo $T \in \mathcal{G}$. Theo cận hợp (@thm:union-bound),
 $$ \mu_p(\mathcal{F}) \le \sum_{T \in \mathcal{G}} \mathbb{P}(T \subseteq X_p) = \sum_{T \in \mathcal{G}} p^{|T|} \le \frac{1}{2} . $$
 Họ tăng là $q$-nhỏ tại $q = q(\mathcal{F})$, nên $\mu_q(\mathcal{F}) \le 1/2 = \mu_{p_c}(\mathcal{F})$. Vì $\mu_p(\mathcal{F})$ tăng ngặt theo $p$, điều này cho $q(\mathcal{F}) \le p_c(\mathcal{F})$.
+:::
+
+::: lean thm:kkc-q-le-pc
 :::
 
 ::: example ex:kkc-q-small (Ngưỡng kỳ vọng của ba họ tăng)

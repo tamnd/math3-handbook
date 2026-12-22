@@ -12,10 +12,16 @@ $$ Y_{ijl} = \mu + \alpha_i + \beta_j + \gamma_{ij} + \varepsilon_{ijl} , \qquad
 where the $\varepsilon_{ijl}$ are independent $\mathcal{N}(0, \sigma^2)$ and $\sum_i \alpha_i = \sum_j \beta_j = 0$, $\sum_i \gamma_{ij} = 0$ for each $j$, $\sum_j \gamma_{ij} = 0$ for each $i$. The analysis of this model is **two-way analysis of variance**. A design with the same number of units in every cell is **balanced**.
 :::
 
+::: lean def:anova-two-way-model
+:::
+
 The $\alpha_i$ and $\beta_j$ are the main effects. The cell mean is $\mu_{ij} = \mu + \alpha_i + \beta_j + \gamma_{ij}$.
 
 ::: definition def:anova-interaction (Interaction)
 The **interaction** of the cell $(i, j)$ is $\gamma_{ij} = \mu_{ij} - \overline{\mu}_{i\cdot} - \overline{\mu}_{\cdot j} + \overline{\mu}_{\cdot\cdot}$, where a dot is a mean over that index. The factors interact when some $\gamma_{ij} \ne 0$.
+:::
+
+::: lean def:anova-interaction
 :::
 
 Without interaction, the effect of a change of variety is the same under each plan, and the lines of cell means against $j$ are parallel (@fig:anova-interaction).

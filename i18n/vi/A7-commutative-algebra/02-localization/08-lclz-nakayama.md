@@ -1,7 +1,7 @@
 ---
 title: Vành địa phương và bổ đề Nakayama
 source: content/A7-commutative-algebra/02-localization/08-lclz-nakayama.md
-source_hash: "c975af07"
+source_hash: "5b58f534"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $M$ là một $A$-môđun hữu hạn sinh và $\mathfrak{p}$ là một iđ�
 
 ::: proof
 Vành $A_{\mathfrak{p}}$ là vành địa phương với iđêan tối đại $\mathfrak{p}A_{\mathfrak{p}}$ và trường thặng dư $k(\mathfrak{p})$, theo @prop:lclz-local. Môđun $M_{\mathfrak{p}}$ được sinh bởi ảnh của các phần tử sinh của $M$. Áp dụng A6, @prop:jrad-minimal-generators, và A6, @cor:jrad-lift-generators, cho $M_{\mathfrak{p}}$ trên $A_{\mathfrak{p}}$.
+:::
+
+::: lean prop:lclz-generators
 :::
 
 Không gian vectơ này cũng là $M \otimes_A k(\mathfrak{p})$. Thật vậy, $N \otimes_R R/I \cong N/IN$ với một môđun $N$ trên một vành $R$, và $M \otimes_A k(\mathfrak{p}) \cong M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k(\mathfrak{p})$ theo A6, @thm:injf-localization-tensor. Vậy để đếm chỉ cần một ma trận trình bày rút gọn vào $k(\mathfrak{p})$. Nếu $M$ có $n$ phần tử sinh và các cột của $P$ sinh ra các quan hệ giữa chúng, thì $M \otimes_A k(\mathfrak{p})$ là đối hạt nhân của $\bar P$, có số chiều $n - \operatorname{rank}\bar P$. Các iđêan Fitting của A6 (@def:talg-fitting-ideal) ghi lại các hạng này cho mọi iđêan nguyên tố cùng một lúc.
@@ -46,6 +49,9 @@ Với các $A$-môđun hữu hạn sinh $M$ và $N$, ta có $\operatorname{Supp}
 
 ::: proof
 Theo A6, @thm:injf-localization-tensor, $(M \otimes_A N)_{\mathfrak{p}} \cong M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} N_{\mathfrak{p}}$. Đặt $k = k(\mathfrak{p})$. Lấy tích tensor với $k$ và dùng tính kết hợp của tích tensor, ta được $(M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k) \otimes_k (N_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k)$, một tích tensor của hai không gian vectơ. Nó khác không đúng khi cả hai thừa số đều khác không. Theo @prop:lclz-generators, một thừa số bằng $0$ đúng khi môđun tương ứng bằng $0$ tại $\mathfrak{p}$, và điều tương tự đúng cho $M_{\mathfrak{p}} \otimes N_{\mathfrak{p}}$, một môđun hữu hạn sinh.
+:::
+
+::: lean cor:lclz-support-tensor
 :::
 
 Chẳng hạn $\mathbb{Z}/4 \otimes \mathbb{Z}/6 \cong \mathbb{Z}/2$, với giá $\{(2)\} = V(4) \cap V(6)$. Khi không hữu hạn sinh, điều này sai: $\mathbb{Q} \otimes \mathbb{Z}/2 = 0$, dù cả hai giá đều chứa $(2)$.

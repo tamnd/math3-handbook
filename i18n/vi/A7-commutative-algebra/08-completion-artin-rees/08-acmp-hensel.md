@@ -1,7 +1,7 @@
 ---
 title: "Nâng nghiệm"
 source: content/A7-commutative-algebra/08-completion-artin-rees/08-acmp-hensel.md
-source_hash: "6d286af4"
+source_hash: "cbb6a8e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ f(a_{n+1}) = f(a_n) + f'(a_n)h + gh^2 = gh^2 \in \mathfrak{m}^{2^{n+1}} . $$
 Vì $a_{n+1} - a_n \in \mathfrak{m}^{2^n}$ và $A$ đầy đủ, có một $b \in A$ với $b \equiv a_n \pmod{\mathfrak{m}^{2^n}}$ với mọi $n$. Khi đó $f(b) \equiv f(a_n) \equiv 0 \pmod{\mathfrak{m}^{2^n}}$ với mọi $n$, nên $f(b) \in \bigcap \mathfrak{m}^n = 0$.
 
 Về tính duy nhất, cho $f(b) = f(b') = 0$ với $b \equiv b' \equiv a \pmod{\mathfrak{m}}$, và đặt $h = b' - b \in \mathfrak{m}$. Theo @eq:acmp-taylor, $0 = h(f'(b) + gh)$. Nhân tử thứ hai không nằm trong $\mathfrak{m}$, nên nó khả nghịch, và $h = 0$.
+:::
+
+::: lean prop:acmp-hensel
 :::
 
 Ở đây $a$ modulo $\mathfrak{m}$ là một nghiệm đơn của $f$ trên trường thặng dư. Nhiều sách phát biểu bổ đề cho $f$ monic, nhưng chứng minh không dùng điều này. Với $\mathbb{Z}_p$, đây là bổ đề cổ điển của Hensel. Điều kiện $f'(a) \notin \mathfrak{m}$ là quan trọng: $x^2 - 5$ có nghiệm $0$ modulo $5$, nhưng không có nghiệm trong $\mathbb{Z}_5$. Bổ đề cũng cho thấy một khác biệt giữa một vành và đầy đủ hóa của nó. Trong $\mathbb{Z}_{(5)}$, đa thức $x^2 + 1$ có nghiệm đơn $2$ modulo $5$ nhưng không có nghiệm nào.

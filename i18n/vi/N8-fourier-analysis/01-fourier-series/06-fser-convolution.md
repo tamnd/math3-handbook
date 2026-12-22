@@ -1,7 +1,7 @@
 ---
 title: "Tích chập trên đường tròn"
 source: content/N8-fourier-analysis/01-fourier-series/06-fser-convolution.md
-source_hash: "d67dd75b"
+source_hash: "2b6f3d26"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ tại mỗi $\theta$ mà ở đó tích phân hội tụ tuyệt đối.
 
 Theo @eq:fser-shift, $f * g$ có chu kỳ $2\pi$, và tích phân có thể lấy trên một khoảng bất kỳ có độ dài $2\pi$.
 
-::: theorem thm:fser-convolution (Tích chập trên đường tròn)
+::: theorem thm:fser-convolution (Tích chập trên đường tròn) {lean="none: Mathlib has no convolution on the circle and no transform of a convolution of coefficients"}
 Cho $f, g, k \in L^1(\mathbb{T})$.
 
 1. Tích phân @eq:fser-convolution hội tụ tuyệt đối với hầu hết mọi $\theta$, và $\lVert f * g \rVert_1 \le \lVert f \rVert_1 \lVert g \rVert_1$.

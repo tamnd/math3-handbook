@@ -8,7 +8,7 @@ If $g(x) = f(\delta x)$ with $\delta > 0$, then $\hat g(\xi) = \delta^{-1} \hat 
 
 A width in the strictest sense is the length of an interval outside which the function is $0$. With this measure no function is narrow on both sides, for a reason that comes from complex analysis.
 
-::: proposition prop:uncp-compact-support (Transforms of functions with compact support)
+::: proposition prop:uncp-compact-support (Transforms of functions with compact support) {lean="none: Mathlib has no entire extension of the transform of a function with compact support"}
 Let $f \in L^1(\mathbb{R})$ be $0$ almost everywhere outside $[-R, R]$.
 
 1. The function

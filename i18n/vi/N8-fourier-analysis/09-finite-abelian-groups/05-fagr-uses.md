@@ -1,7 +1,7 @@
 ---
 title: "Ứng dụng"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/05-fagr-uses.md
-source_hash: "9b35c936"
+source_hash: "8f28a1d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các phép tịnh tiến của một nhóm giao hoán với nhau, và các đặc trưng là các vectơ riêng của tất cả chúng cùng một lúc: $\chi(x - a) = \overline{\chi(a)} \chi(x)$. Vậy một ánh xạ tuyến tính giao hoán với mỗi phép tịnh tiến hẳn phải có dạng chéo theo các đặc trưng.
 
-::: proposition prop:fagr-circulant (Các ánh xạ giao hoán với phép tịnh tiến)
+::: proposition prop:fagr-circulant (Các ánh xạ giao hoán với phép tịnh tiến) {lean="none: Mathlib has no circulant operators diagonalized by characters"}
 Cho $T$ là một ánh xạ tuyến tính của không gian các hàm trên $G$. Ánh xạ $T$ giao hoán với mọi phép tịnh tiến $(\tau_a f)(x) = f(x - a)$ khi và chỉ khi có một hàm $c$ trên $G$ với
 $$ (Tf)(x) = \sum_{y \in G} c(x - y) f(y) . $$ {#eq:fagr-circulant}
 Khi đó mỗi đặc trưng $\chi$ là một vectơ riêng của $T$, với trị riêng
@@ -37,7 +37,7 @@ $$ (W_n f)(a) = \sum_{x} (-1)^{a \cdot x} f(x) = 2^n \hat f(\chi_a) . $$ {#eq:fa
 Ma trận $W_3$, với các hàng và các cột được đánh số bằng ba bit. Các ô có $-1$ được tô bóng. Các đường đậm cắt nó thành các khối $W_2$, $W_2$, $W_2$ và $-W_2$.
 :::
 
-::: proposition prop:fagr-walsh (Biến đổi Walsh-Hadamard)
+::: proposition prop:fagr-walsh (Biến đổi Walsh-Hadamard) {lean="none: Mathlib has no Walsh-Hadamard transform"}
 1. $W_n$ đối xứng, và $W_n^2 = 2^n I$. Vậy $f = 2^{-n} W_n (W_n f)$.
 2. Sắp thứ tự các danh sách như các số nhị phân, với $x_1$ là chữ số đầu tiên. Khi đó $W_0 = (1)$ và
 $$ W_n = \begin{pmatrix} W_{n-1} & W_{n-1} \\ W_{n-1} & -W_{n-1} \end{pmatrix} . $$ {#eq:fagr-walsh-blocks}

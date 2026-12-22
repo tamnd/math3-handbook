@@ -1,7 +1,7 @@
 ---
 title: "Vành Artin"
 source: content/A7-commutative-algebra/03-noetherian-artinian/04-nart-artinian.md
-source_hash: "4cff8630"
+source_hash: "feb980d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong một vành Artin, mọi iđêan nguyên tố đều tối đại. Vậy m
 Cho $\mathfrak{p}$ là một iđêan nguyên tố của vành Artin $A$. Các iđêan của $A/\mathfrak{p}$ tương ứng với các iđêan của $A$ chứa $\mathfrak{p}$, nên các xích giảm trong $A/\mathfrak{p}$ đều dừng. Do đó $A/\mathfrak{p}$ là một miền nguyên Artin, nên là một trường theo A4, @prop:noeth-artinian-domain, và $\mathfrak{p}$ là tối đại. Một xích iđêan nguyên tố $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1$ sẽ làm cho $\mathfrak{p}_0$ là một iđêan tối đại nằm trong một iđêan thực sự, điều này không thể xảy ra. Vậy $\dim A = 0$ theo @def:prsp-krull-dimension.
 :::
 
+::: lean prop:nart-primes-maximal
+:::
+
 @exr:nart-primes-maximal cho một chứng minh trực tiếp, từ xích $(x) \supseteq (x^2) \supseteq \cdots$ trong $A/\mathfrak{p}$.
 
 ::: proposition prop:nart-finite-maximal (Hữu hạn iđêan tối đại)
@@ -24,6 +27,9 @@ Một vành Artin chỉ có hữu hạn iđêan tối đại.
 
 ::: proof
 Xét tập mọi giao hữu hạn $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$ của các iđêan tối đại của $A$. Theo điều kiện tối tiểu, tập này có một phần tử tối tiểu $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$. Với mọi iđêan tối đại $\mathfrak{m}$, giao $\mathfrak{m} \cap \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$ thuộc tập này và không nhỏ hơn thực sự, nên nó bằng $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$. Khi đó $\mathfrak{m} \supseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n \supseteq \mathfrak{m}_1 \mathfrak{m}_2 \cdots \mathfrak{m}_n$. Vì $\mathfrak{m}$ là nguyên tố, nó chứa một $\mathfrak{m}_i$ nào đó, và khi đó $\mathfrak{m} = \mathfrak{m}_i$.
+:::
+
+::: lean prop:nart-finite-maximal
 :::
 
 Vì mọi iđêan nguyên tố đều tối đại, căn Jacobson của một vành Artin, tức là giao của các iđêan tối đại, là giao của mọi iđêan nguyên tố. Theo @thm:prsp-nilradical, nó là căn lũy linh. A6 đã chứng minh rằng nó lũy linh (A6, @thm:jrad-artinian-nilpotent). Ta ghi lại ba sự kiện này.
@@ -36,6 +42,9 @@ iđêan này lũy linh, và $(\mathfrak{m}_1 \mathfrak{m}_2 \cdots \mathfrak{m}_
 
 ::: proof
 Hai khẳng định đầu đã được chứng minh ở trên. Với khẳng định thứ ba, lấy $N$ sao cho $\operatorname{nil}(A)^N = 0$, và dùng $\mathfrak{m}_1 \cdots \mathfrak{m}_r \subseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$.
+:::
+
+::: lean cor:nart-artinian-radical
 :::
 
 Vậy $\operatorname{Spec} A$ là một tập hữu hạn $\{\mathfrak{m}_1, \dots, \mathfrak{m}_r\}$. Mỗi điểm đều đóng, vì $V(\mathfrak{m}_i) = \{\mathfrak{m}_i\}$ theo @eq:prsp-closure-point. Một tập hữu hạn có mọi điểm đều đóng thì mọi tập con của nó đều đóng, nên tôpô là rời rạc.

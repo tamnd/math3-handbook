@@ -1,7 +1,7 @@
 ---
 title: "Nhân tử Fourier và phương trình eliptic"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/05-fpde-multipliers.md
-source_hash: "fc3ea7a2"
+source_hash: "1278b34f"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Phần 2 là quy tắc cho các đạo hàm (@prop:tdis-rules), và phần 1 là
 
 Để giải $u - \Delta u = f$ ta chia cho $1 + 4\pi^2 |\xi|^2$, và hàm này không có không điểm. Một toán tử như $1 - \Delta$, có nhân tử với giá trị tuyệt đối ít nhất là một hằng số nhân với $|\xi|^2$ khi $|\xi|$ lớn, được gọi là *eliptic*. Định lý tiếp theo cho $u$ nhiều hơn $f$ hai đạo hàm.
 
-::: theorem thm:fpde-elliptic (Được thêm hai đạo hàm)
+::: theorem thm:fpde-elliptic (Được thêm hai đạo hàm) {lean="none: Mathlib has Bessel potentials and Sobolev spaces for the operator 1 minus (2 pi) to the power -2 times the Laplacian, but not the solution of u minus the Laplacian of u equal to f with these bounds"}
 Cho $f \in \mathcal{S}'(\mathbb{R}^n)$. Có đúng một $u \in \mathcal{S}'(\mathbb{R}^n)$ với $u - \Delta u = f$. Nó được cho bởi $\hat u = \frac{\hat f}{1 + 4\pi^2 |\xi|^2}$. Nếu $f \in H^s(\mathbb{R}^n)$ với một $s \in \mathbb{R}$ nào đó, thì $u \in H^{s + 2}(\mathbb{R}^n)$ và
 $$ \lVert u \rVert_{H^{s + 2}} \le \lVert f \rVert_{H^s} \le 4\pi^2 \lVert u \rVert_{H^{s + 2}} . $$ {#eq:fpde-elliptic}
 Nếu $f \in \mathcal{S}(\mathbb{R}^n)$, thì $u \in \mathcal{S}(\mathbb{R}^n)$.

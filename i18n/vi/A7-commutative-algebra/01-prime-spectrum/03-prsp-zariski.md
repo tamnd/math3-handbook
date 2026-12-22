@@ -1,7 +1,7 @@
 ---
 title: "Tôpô Zariski"
 source: content/A7-commutative-algebra/01-prime-spectrum/03-prsp-zariski.md
-source_hash: "a0c2ab41"
+source_hash: "262450f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,10 +23,16 @@ Cho $A$ là một vành.
 4. Nếu $I \subseteq I'$, thì $V(I') \subseteq V(I)$.
 :::
 
+::: lean prop:prsp-closed-sets
+:::
+
 Chứng minh là @exr:prsp-closed-sets. Quy tắc 3 là quy tắc cần đến tính nguyên tố: nếu $\mathfrak{p}$ chứa $II'$ nhưng không chứa $I$, lấy $a \in I$ với $a \notin \mathfrak{p}$. Khi đó $ab \in \mathfrak{p}$ với mọi $b \in I'$, nên $I' \subseteq \mathfrak{p}$.
 
 ::: definition def:prsp-zariski (Tôpô Zariski)
 Ta gọi **tôpô Zariski** trên $\operatorname{Spec} A$ là tôpô có các tập đóng là các tập $V(I)$ với các iđêan $I$ của $A$.
+:::
+
+::: lean def:prsp-zariski
 :::
 
 Các quy tắc 1 đến 3 của @prop:prsp-closed-sets nói rằng các tập này thỏa mãn ba quy tắc của một tôpô. Từ nay, $\operatorname{Spec} A$ là tập các iđêan nguyên tố cùng với tôpô này.
@@ -67,6 +73,9 @@ với các $a_i \in A$ và $j_1, \dots, j_n \in J$ nào đó. Khi đó các $f_{
 Bây giờ cho $(U_j)$ là một phủ mở bất kỳ. Mỗi $U_j$ là một hợp của các tập mở cơ bản, và tất cả các tập cơ bản này gộp lại phủ $\operatorname{Spec} A$. Theo phần đầu, hữu hạn trong số chúng phủ được nó. Mỗi tập ấy nằm trong một $U_j$ nào đó, và hữu hạn các $U_j$ này phủ $\operatorname{Spec} A$.
 :::
 
+::: lean prop:prsp-quasi-compact
+:::
+
 Ta nói $\operatorname{Spec} A$ là tựa compact, vì nhiều sách dành từ compact cho các không gian Hausdorff (Mục 1.8). Mỗi tập mở cơ bản $D(f)$ cũng tựa compact (@exr:prsp-basic-open).
 
 ## Ánh xạ giữa các phổ
@@ -85,6 +94,9 @@ $$ (\varphi^*)^{-1}(V(I)) = V(\varphi(I)B) , \qquad (\varphi^*)^{-1}(D(f)) = D(\
 Nghịch ảnh ngược của một iđêan nguyên tố là nguyên tố (A4, @exr:rquo-preimage-prime), nên $\varphi^*$ là một ánh xạ giữa các phổ. Với một iđêan nguyên tố $\mathfrak{q}$ của $B$, $I \subseteq \varphi^{-1}(\mathfrak{q})$ đúng khi $\varphi(I) \subseteq \mathfrak{q}$. Vì $\mathfrak{q}$ là một iđêan, điều này xảy ra đúng khi iđêan $\varphi(I)B$ nằm trong $\mathfrak{q}$. Đó là đẳng thức thứ nhất. Đẳng thức thứ hai suy ra, vì $f \notin \varphi^{-1}(\mathfrak{q})$ đúng khi $\varphi(f) \notin \mathfrak{q}$. Nghịch ảnh ngược của mọi tập đóng là đóng, nên $\varphi^*$ liên tục.
 
 Với phần 2, chứng minh của @cor:prsp-radical-primes cho thấy $\mathfrak{q} \mapsto \pi^{-1}(\mathfrak{q})$ là một song ánh từ $\operatorname{Spec}(A/I)$ lên $V(I)$. Nó liên tục theo phần 1. Theo định lý tương ứng, một tập đóng của $\operatorname{Spec}(A/I)$ có dạng $V(J/I)$ với một iđêan $J \supseteq I$. Ảnh của nó là tập các iđêan nguyên tố chứa $J$, tức là $V(J) = V(I) \cap V(J)$. Vậy song ánh này biến các tập đóng thành các tập đóng của $V(I)$, và nó là một phép đồng phôi.
+:::
+
+::: lean prop:prsp-functorial
 :::
 
 Ngoài $\mathbb{Z} \to \mathbb{Q}$ ở Mục 1.1, sau đây là hai ánh xạ giữa các phổ.

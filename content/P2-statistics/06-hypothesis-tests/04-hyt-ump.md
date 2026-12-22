@@ -10,6 +10,9 @@ Let $\phi$ be a test of the level $\alpha$ for $H_0 : \theta \in \Theta_0$.
 The test $\phi$ is a **uniformly most powerful test** of the level $\alpha$ when $E_\theta \phi(X) \ge E_\theta \psi(X)$ for every $\theta \in \Theta_1$ and every test $\psi$ of the level $\alpha$.
 :::
 
+::: lean def:hyt-ump
+:::
+
 We write UMP test for short. A UMP test has the largest power among tests of the level $\alpha$ at each point of the alternative. Such a test need not exist; when it does, the choice of a test is settled.
 
 ## Monotone likelihood ratio
@@ -18,6 +21,9 @@ We write UMP test for short. A UMP test has the largest power among tests of the
 Let $\Theta \subseteq \mathbb R$. The family $\{f_\theta : \theta \in \Theta\}$ has a **monotone likelihood ratio** in the statistic $T$ when, for all $\theta < \theta'$, there is a nondecreasing function $g$ with values in $[0, \infty]$ such that
 $$ \frac{f_{\theta'}(x)}{f_\theta(x)} = g\bigl(T(x)\bigr) $$
 for every $x$ at which $f_\theta(x)$ and $f_{\theta'}(x)$ are not both 0.
+:::
+
+::: lean def:hyt-mlr
 :::
 
 The ratio says how much better $\theta'$ explains the data than $\theta$. In a family with a monotone likelihood ratio, a larger $T$ always favours the larger parameter.

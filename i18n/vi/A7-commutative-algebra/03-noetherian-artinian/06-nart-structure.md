@@ -1,7 +1,7 @@
 ---
 title: "Định lý cấu trúc"
 source: content/A7-commutative-algebra/03-noetherian-artinian/06-nart-structure.md
-source_hash: "074d7c30"
+source_hash: "c7242f70"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ta có $\mathbb{Z}/12 \cong \mathbb{Z}/4 \times \mathbb{Z}/3$, và mỗi nhân t
 Cho $A$ là một vành Artin với các iđêan tối đại $\mathfrak{m}_1, \dots, \mathfrak{m}_r$. Khi đó ánh xạ tự nhiên
 $$ A \longrightarrow A_{\mathfrak{m}_1} \times A_{\mathfrak{m}_2} \times \dots \times A_{\mathfrak{m}_r} $$ {#eq:nart-structure}
 là một đẳng cấu, và mỗi $A_{\mathfrak{m}_i}$ là một vành địa phương Artin. Nếu $A \cong B_1 \times \dots \times B_s$ với các vành địa phương Artin $B_j$, thì $s = r$, và sau khi đánh số lại, $B_i \cong A_{\mathfrak{m}_i}$.
+:::
+
+::: lean thm:nart-structure
 :::
 
 Đây là **định lý cấu trúc cho vành Artin**. Sau đây là chứng minh phần thứ nhất; tính duy nhất là @exr:nart-structure-unique.

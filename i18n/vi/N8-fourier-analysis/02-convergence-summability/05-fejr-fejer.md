@@ -1,7 +1,7 @@
 ---
 title: "Định lý Fejér"
 source: content/N8-fourier-analysis/02-convergence-summability/05-fejr-fejer.md
-source_hash: "37ec82d4"
+source_hash: "4d122878"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Với $N \ge 0$, **nhân Fejér** là
 $$ F_N(t) = \frac{D_0(t) + D_1(t) + \dots + D_N(t)}{N + 1} . $$
 :::
 
-::: proposition prop:fejr-fejer-formula (Nhân Fejér)
+::: proposition prop:fejr-fejer-formula (Nhân Fejér) {lean="none: Mathlib has no Fejér kernel"}
 Cho $N \ge 0$.
 
 1. $\sigma_N f = F_N * f$ với mọi $f$ khả tích trên đường tròn.
@@ -52,7 +52,7 @@ Nhân Dirichlet $D_N$ (nét mảnh) và nhân Fejér $F_N$ (nét đậm) với (
 
 ## Định lý
 
-::: theorem thm:fejr-fejer (Định lý Fejér)
+::: theorem thm:fejr-fejer (Định lý Fejér) {lean="none: Mathlib has no Fejér kernel and no Cesàro means of Fourier series"}
 Cho $f$ khả tích trên đường tròn.
 
 1. Nếu $f$ liên tục thì $\sigma_N f \to f$ đều trên đường tròn.
@@ -84,7 +84,7 @@ N7, Mục 5.2 đã chứng minh phần 1 bằng định lý Banach-Steinhaus. C�
 
 Theo phần 4 của @prop:fejr-fejer-formula, $F_N$ không vượt quá $N + 1$ và giảm như $t^{-2}$, đúng dáng của các nhân trong N6. Thác triển $f$ từ $[-\pi, \pi)$ thành một hàm tuần hoàn trên $\mathbb{R}$, hàm này khả tích địa phương; một điểm $\theta$ là một điểm Lebesgue của $f$ nếu nó là một điểm Lebesgue của thác triển này theo nghĩa của @def:ldiff-lebesgue-point.
 
-::: corollary cor:fejr-lebesgue-points (Sự hội tụ tại các điểm Lebesgue)
+::: corollary cor:fejr-lebesgue-points (Sự hội tụ tại các điểm Lebesgue) {lean="none: Mathlib has Lebesgue points but no Fejér means of Fourier series"}
 Cho $f \in L^1(\mathbb{T})$. Tại mọi điểm Lebesgue $\theta$ của $f$, $\sigma_N f(\theta) \to f(\theta)$. Vậy $\sigma_N f \to f$ hầu khắp nơi.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Các khối"
 source: content/P2-statistics/11-analysis-of-variance/06-anova-blocks.md
-source_hash: "25038a03"
+source_hash: "9429d850"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hai mươi thửa của Lan nằm trên năm dải của cánh đồng, và đ�
 Trong một **thiết kế khối ngẫu nhiên**, các đơn vị được chia thành $b$ khối gồm $k$ đơn vị tương tự nhau. Mỗi cách xử lý trong $k$ cách xử lý được áp dụng cho một đơn vị của mỗi khối, theo một thứ tự ngẫu nhiên trong khối. Mô hình là
 $$ Y_{ij} = \mu + \tau_i + \beta_j + \varepsilon_{ij} , \qquad \textstyle\sum_i \tau_i = \sum_j \beta_j = 0 , $$
 với các $\varepsilon_{ij} \sim \mathcal{N}(0, \sigma^2)$ độc lập, cho cách xử lý $i$ trong khối $j$.
+:::
+
+::: lean def:anova-block-design
 :::
 
 Đây là mô hình hai nhân tố với $n = 1$ và không có tương tác. Các tổng bình phương của các cách xử lý và các khối là $\operatorname{SS}_{\text{tr}} = b\sum_i (\overline{Y}_{i\cdot} - \overline{Y})^2$ và $\operatorname{SS}_{\text{bl}} = k\sum_j (\overline{Y}_{\cdot j} - \overline{Y})^2$. Sai số là phần trước đây là tương tác:

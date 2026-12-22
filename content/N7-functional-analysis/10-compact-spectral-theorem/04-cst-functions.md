@@ -56,7 +56,7 @@ So the Schmidt expansion gives a second proof of @prop:fred-finite-rank-limit. @
 
 The Volterra operator $V f(x) = \int_0^x f$ has no eigenvalues (@ex:sptr-volterra-no-eigenvalue), but its singular values are explicit. By @ex:sptr-volterra-adjoint, $V^* g(x) = \int_x^1 g$.
 
-::: proposition prop:cst-volterra-norm (The singular values of $V$)
+::: proposition prop:cst-volterra-norm (The singular values of $V$) {lean="none: Mathlib does not have the complete system of cosines with half-integer frequencies on an interval"}
 The operator $V^* V$ is the integral operator on $L^2[0, 1]$ with the kernel $1 - \max(x, y)$. Its eigenvalues are $1/((n - \frac12)^2 \pi^2)$, $n \ge 1$, with the eigenfunctions $\sqrt2 \cos((n - \frac12) \pi x)$, and these form a complete orthonormal system of $L^2[0, 1]$. So
 $$ s_n(V) = \frac{1}{(n - \frac12) \pi} , \qquad \lVert V \rVert = s_1(V) = \frac{2}{\pi} . $$
 :::

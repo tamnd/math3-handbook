@@ -1,7 +1,7 @@
 ---
 title: Kiểm định hoán vị
 source: content/P2-statistics/08-rank-permutation-tests/05-perm-permutation.md
-source_hash: "53626fde"
+source_hash: "6529af0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ p(z) = \frac{1}{N!} \, \#\{\pi : T(z \circ \pi) \ge T(z)\} . $$
 **Kiểm định hoán vị** ở mức $\alpha$ bác bỏ $H_0$ khi $p(z) \le \alpha$.
 :::
 
+::: lean def:perm-permutation-test
+:::
+
 Khi $T$ chỉ phụ thuộc vào việc giá trị nào rơi vào nhóm nào, mỗi cách trong $\binom{N}{m}$ cách chia đến từ $m! \, n!$ hoán vị, và $p(z)$ là một tỉ lệ của các cách chia. Giá trị p là đuôi trên của phân phối hoán vị của $T$ (@def:perm-permutation-distribution) tại giá trị quan sát được của nó. Mức của kiểm định dựa trên một sự kiện đếm.
 
 ::: lemma lem:perm-count (Ít giá trị nằm trong một đuôi trên mỏng)
@@ -26,6 +29,9 @@ Cho $t_1, \dots, t_M$ là các số thực, $q_k = \frac1M \#\{j : t_j \ge t_k\}
 
 ::: proof
 Nếu không có $q_k$ nào không vượt quá $\alpha$, không có gì phải chứng minh. Nếu không, trong các $k$ có $q_k \le \alpha$, chọn $k^*$ có $t_k$ nhỏ nhất. Mọi $k$ như vậy có $t_k \ge t_{k^*}$, nên nó nằm trong tập $\{j : t_j \ge t_{k^*}\}$, tập này có $M q_{k^*} \le \alpha M$ phần tử.
+:::
+
+::: lean lem:perm-count
 :::
 
 ::: theorem thm:perm-exact-level (Kiểm định hoán vị đạt mức của nó)

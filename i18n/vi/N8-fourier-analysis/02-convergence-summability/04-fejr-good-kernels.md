@@ -1,7 +1,7 @@
 ---
 title: "Nhân tốt"
 source: content/N8-fourier-analysis/02-convergence-summability/04-fejr-good-kernels.md
-source_hash: "884a9498"
+source_hash: "c584143c"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ N5, Mục 8.3 đã gặp một họ như vậy, các nhân Poisson $P_r$ (@prop:
 
 Với một hàm $f$ trên đường tròn và một số thực $t$, viết $\tau_t f(\theta) = f(\theta - t)$, và $\lVert g \rVert_p = \big( \frac{1}{2\pi} \int_{-\pi}^{\pi} |g|^p \big)^{1/p}$.
 
-::: theorem thm:fejr-good-kernel (Tích chập với nhân tốt)
+::: theorem thm:fejr-good-kernel (Tích chập với nhân tốt) {lean="none: Mathlib has no good kernels on the circle and no convolution on the circle"}
 Cho $(K_n)$ là các nhân tốt, với cận $A$ của tính chất 2.
 
 1. Nếu $f$ bị chặn và khả tích, và liên tục tại $\theta$, thì $K_n * f(\theta) \to f(\theta)$.

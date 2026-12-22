@@ -1,7 +1,7 @@
 ---
 title: "Đầy đủ hóa là Noether"
 source: content/A7-commutative-algebra/08-completion-artin-rees/06-acmp-noetherian.md
-source_hash: "1406fba8"
+source_hash: "5e46f3f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ h_i \equiv \sum_{n < m + d_i} u_{i,n} \pmod{\mathfrak{a}^m} \qquad \text{vớ
 Với mỗi $m$, theo modulo $\mathfrak{a}^m$ phần tử $f - \sum_i h_i f_i$ bằng $g_n$ với mọi $n$ đủ lớn, nên nó nằm trong $\mathfrak{a}^m$. Do đó $f - \sum_i h_i f_i \in \bigcap \mathfrak{a}^m = 0$.
 :::
 
+::: lean lem:acmp-graded
+:::
+
 ::: theorem thm:acmp-noetherian (Đầy đủ hóa là Noether)
 Cho $A$ là một vành Noether và $I$ là một iđêan của $A$. Khi đó đầy đủ hóa $I$-adic $\hat{A}$ là một vành Noether.
 :::
@@ -37,12 +40,18 @@ Cho $A$ là một vành Noether và $I$ là một iđêan của $A$. Khi đó đ
 Đặt $\mathfrak{a} = I\hat{A}$. Theo @prop:acmp-complete, $\hat{A}$ đầy đủ $\mathfrak{a}$-adic, và $\hat{A}/\mathfrak{a}^n \cong A/I^n$ với mọi $n$. Các đẳng cấu này tương thích, nên $\mathfrak{a}^n/\mathfrak{a}^{n+1} \cong I^n/I^{n+1}$, và $\operatorname{gr}_{\mathfrak{a}}(\hat{A}) \cong \operatorname{gr}_I(A)$. Giả sử $I = (a_1, \dots, a_s)$. Các lớp của các $a_i$ trong $I/I^2$ sinh ra $\operatorname{gr}_I(A)$ như một đại số trên $A/I$. Vậy $\operatorname{gr}_I(A)$ là một thương của $(A/I)[x_1, \dots, x_s]$. Vành này là Noether theo định lý cơ sở Hilbert (A4, @thm:noeth-hilbert-basis, @cor:noeth-polynomials). Bây giờ áp dụng @lem:acmp-graded cho $R = \hat{A}$.
 :::
 
+::: lean thm:acmp-noetherian
+:::
+
 ::: corollary cor:acmp-power-series (Vành chuỗi lũy thừa là Noether)
 Nếu $A$ là một vành Noether, thì $A[[x_1, \dots, x_n]]$ là Noether. Đặc biệt, $k[[x_1, \dots, x_n]]$ là Noether với mọi trường $k$, và vành $\mathbb{Z}_p$ các số nguyên $p$-adic là Noether.
 :::
 
 ::: proof
 Theo @prop:acmp-power-series, vành $A[[x_1, \dots, x_n]]$ là một đầy đủ hóa của $A[x_1, \dots, x_n]$, vốn là Noether theo A4, @cor:noeth-polynomials. Vành $\mathbb{Z}_p$ là đầy đủ hóa của $\mathbb{Z}$ theo $(p)$.
+:::
+
+::: lean cor:acmp-power-series
 :::
 
 Mọi đầy đủ hóa của một vành Noether là một thương của một vành chuỗi lũy thừa. Giả sử $I = (a_1, \dots, a_s)$. Ánh xạ $A[x_1, \dots, x_s] \to A$ với $x_i \mapsto a_i$ là toàn ánh. Nó biến $A$ thành một môđun hữu hạn sinh trên $A[x_1, \dots, x_s]$, và $(x_1, \dots, x_s)^n A = I^n$. Theo phần 1 của @thm:acmp-exact, ánh xạ đầy đủ hóa $A[[x_1, \dots, x_s]] \to \hat{A}$ là toàn ánh. Vậy các phần tử của $\hat{A}$ là các chuỗi lũy thừa theo $a_1, \dots, a_s$ với hệ số trong $A$. Với $A = \mathbb{Z}$ và $I = (p)$, điều này cho $\mathbb{Z}_p \cong \mathbb{Z}[[x]]/(x - p)$ (@exr:acmp-zp-power-series).

@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Fourier hội tụ tuyệt đối"
 source: content/N8-fourier-analysis/03-l2-theory/05-ltwo-absolute.md
-source_hash: "fe6dfd58"
+source_hash: "87b1acbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ theo phần 2 của @exr:ltwo-polarized, vì $f$ và $g$ nằm trong $L^2(\mathb
 
 @thm:ltwo-sobolev-embedding đặt $H^s(\mathbb{T})$ vào trong đại số Wiener khi $s > \frac12$. Tính liên tục là chưa đủ: có những hàm liên tục mà chuỗi Fourier phân kỳ tại một điểm (@thm:fejr-divergent), và các hàm đó không thể có $\sum |\hat f(n)| < \infty$. Một điều kiện trơn được phát biểu không cần đạo hàm là tính liên tục Hölder (@def:mcont-holder). Ta nói một hàm $f$ trên đường tròn là Hölder cấp $\alpha$ nếu $|f(x) - f(y)| \le C |x - y|^{\alpha}$ với mọi số thực $x, y$, trong đó $f$ được xem như một hàm tuần hoàn chu kỳ $2\pi$.
 
-::: theorem thm:ltwo-bernstein (Định lý Bernstein về hội tụ tuyệt đối)
+::: theorem thm:ltwo-bernstein (Định lý Bernstein về hội tụ tuyệt đối) {lean="none: Mathlib has no Bernstein theorem on absolute convergence for Hölder functions"}
 Cho $\frac12 < \alpha \le 1$, và cho $f$ là Hölder cấp $\alpha$ trên đường tròn với hằng số $C$. Khi đó $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$, và chuỗi Fourier của $f$ hội tụ tuyệt đối và đều tới $f$.
 :::
 

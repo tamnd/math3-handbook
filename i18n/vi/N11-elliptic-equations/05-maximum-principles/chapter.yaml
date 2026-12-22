@@ -1,0 +1,9 @@
+title: "Nguyên lý cực đại cho các toán tử tổng quát"
+budget: 32
+concepts: [maximum-principle-elliptic, nondivergence-form-operator, elliptic-subsolution, elliptic-supersolution, comparison-principle-elliptic, bernstein-gradient-method, moving-planes-method, monotone-iteration]
+figures: [n11-emx-opening, n11-emx-hopf, n11-emx-contact, n11-emx-narrow, n11-emx-truncation, n11-emx-moving-plane, n11-emx-annulus, n11-emx-iteration, n11-emx-discrete]
+sources: [gilbargtrudinger2001, evans2010, hanlin2011, hopf1927b, hopf1952, bernstein1915, alexandrov1962, serrin1971, gidas1979, berestyckinirenberg1991, coffman1984, mathlib2026]
+source: content/N11-elliptic-equations/05-maximum-principles/chapter.yaml
+source_hash: "8cffdc08"
+translator: agent
+reviewed_by: ""

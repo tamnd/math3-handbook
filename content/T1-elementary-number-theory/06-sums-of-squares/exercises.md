@@ -47,7 +47,7 @@ Prove that $x^2 + y^2 + z^2 = 2xyz$ has no solution in integers other than $x = 
 :::
 
 ::: exercise exr:sqs-zagier {level=4 source=zagier1990}
-Prove that Zagier's map $\iota$ of @prop:sqs-zagier-involution maps each of the three cases into another case, and that $\iota(\iota(s)) = s$ for every $s \in S$. Then draw the windmills of $S$ for $p = 29$ and find the fixed point of the swap.
+Prove that Zagier's map $\iota$ of @prop:sqs-zagier-involution maps the first case into the third, the third case into the first and the second case into itself, and that $\iota(\iota(s)) = s$ for every $s \in S$. Then draw the windmills of $S$ for $p = 29$ and find the fixed point of the swap.
 :::
 
 ::: exercise exr:sqs-liouville {level=4 source=hardy2008}
