@@ -1,7 +1,7 @@
 ---
 title: "Cấp và số Coxeter"
 source: content/A9-lie-algebras/08-weyl-group/08-wgrp-orders.md
-source_hash: "b813b1ed"
+source_hash: "37a798e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Cho $\Delta$ là một cơ sở nghiệm của một hệ nghiệm $\Phi$. Hai t
 
 Vậy $h_W$ chỉ phụ thuộc vào $\Phi$. Phép thử của chúng tôi tính cấp này cho hai mươi thứ tự ngẫu nhiên của các thừa số trong mỗi kiểu bất khả quy có hạng nhiều nhất $8$, và nó không tìm thấy giá trị nào khác.
 
-::: proposition prop:wgrp-coxeter-table (Các số Coxeter) {lean="none: Mathlib has no Coxeter numbers for root systems"}
+::: proposition prop:wgrp-coxeter-table (Các số Coxeter) {lean="none: a computation of the Coxeter numbers of all types; Mathlib does not construct the root systems of each type"}
 Các hệ nghiệm bất khả quy thuộc các kiểu sau đây có các số Coxeter này.
 
 | Kiểu | $A_n$ | $B_n$, $C_n$ | $D_n$, $n \geq 3$ | $G_2$ | $F_4$ | $E_6$ | $E_7$ | $E_8$ |

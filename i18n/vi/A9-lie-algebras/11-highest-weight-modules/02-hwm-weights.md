@@ -1,7 +1,7 @@
 ---
 title: "Dàn trọng"
 source: content/A9-lie-algebras/11-highest-weight-modules/02-hwm-weights.md
-source_hash: "c7365c5b"
+source_hash: "e99e0e3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các đối nghiệm $h_{\alpha_1}, \dots, h_{\alpha_\ell}$ của các nghiệm 
 Theo định nghĩa, các **trọng cơ bản** $\omega_1, \dots, \omega_\ell \in H^*$ là các phần tử thỏa mãn $\langle\omega_i, \alpha_j\rangle = \delta_{ij}$ với $1 \leq i, j \leq \ell$.
 :::
 
-::: proposition prop:hwm-lattice-basis (Một cơ sở của dàn trọng) {lean="none: Mathlib has no fundamental weights and no basis of the weight lattice"}
+::: proposition prop:hwm-lattice-basis (Một cơ sở của dàn trọng) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
 Một phần tử $\lambda \in H^*$ thuộc $\Lambda$ khi và chỉ khi $\langle\lambda, \alpha_i\rangle \in \mathbb{Z}$ với mọi $i$. Vậy $\Lambda$ là một nhóm abel tự do với cơ sở $\omega_1, \dots, \omega_\ell$. Nó nằm trong $E$, và $W$ ánh xạ nó lên chính nó.
 :::
 

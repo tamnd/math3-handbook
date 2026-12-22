@@ -4,7 +4,7 @@ title: The longest element
 
 By the length formula no element of $W$ is longer than $N = \lvert\Phi^+\rvert$. Exactly one element has this length.
 
-::: proposition prop:wgrp-longest (The longest element) {lean="none: Mathlib has no longest element of the Weyl group of a root system"}
+::: proposition prop:wgrp-longest (The longest element) {lean="none: the existence and uniqueness of the longest element need Weyl chambers, which Mathlib does not have"}
 
 1. There is exactly one $w_0 \in W$ with $w_0(\Phi^+) = \Phi^-$.
 2. $\ell(w_0) = N$, and every other element of $W$ is shorter.

@@ -20,7 +20,7 @@ The coroots $h_{\alpha_1}, \dots, h_{\alpha_\ell}$ of the simple roots form a ba
 The **fundamental weights** $\omega_1, \dots, \omega_\ell \in H^*$ are the elements with $\langle\omega_i, \alpha_j\rangle = \delta_{ij}$ for $1 \leq i, j \leq \ell$.
 :::
 
-::: proposition prop:hwm-lattice-basis (A basis of the weight lattice) {lean="none: Mathlib has no fundamental weights and no basis of the weight lattice"}
+::: proposition prop:hwm-lattice-basis (A basis of the weight lattice) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
 An element $\lambda \in H^*$ is in $\Lambda$ if and only if $\langle\lambda, \alpha_i\rangle \in \mathbb{Z}$ for all $i$. So $\Lambda$ is a free abelian group with the basis $\omega_1, \dots, \omega_\ell$. It is contained in $E$, and $W$ maps it onto itself.
 :::
 

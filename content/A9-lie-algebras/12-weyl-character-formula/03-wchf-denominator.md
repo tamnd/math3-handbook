@@ -13,7 +13,7 @@ $$ \rho = \tfrac12\sum_{\alpha \in \Phi^+} \alpha . $$
 
 We met it in @eq:hwm-rho. A half of a sum of roots need not be a weight, so the next statement is not automatic.
 
-::: proposition prop:wchf-rho (The Weyl vector in the fundamental weights) {lean="none: needs the fundamental weights, which Mathlib does not have"}
+::: proposition prop:wchf-rho (The Weyl vector in the fundamental weights) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
 $\rho = \omega_1 + \dots + \omega_\ell$. In particular, $\rho \in \Lambda$, and $\langle\rho, \alpha_i\rangle = 1$ for every $i$.
 :::
 

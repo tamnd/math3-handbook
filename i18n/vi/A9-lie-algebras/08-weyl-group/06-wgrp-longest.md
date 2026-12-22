@@ -1,14 +1,14 @@
 ---
 title: "Phần tử dài nhất"
 source: content/A9-lie-algebras/08-weyl-group/06-wgrp-longest.md
-source_hash: "b255f922"
+source_hash: "86a30c88"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo công thức độ dài không phần tử nào của $W$ dài hơn $N = \lvert\Phi^+\rvert$. Đúng một phần tử có độ dài này.
 
-::: proposition prop:wgrp-longest (Phần tử dài nhất) {lean="none: Mathlib has no longest element of the Weyl group of a root system"}
+::: proposition prop:wgrp-longest (Phần tử dài nhất) {lean="none: the existence and uniqueness of the longest element need Weyl chambers, which Mathlib does not have"}
 
 1. Có đúng một $w_0 \in W$ với $w_0(\Phi^+) = \Phi^-$.
 2. $\ell(w_0) = N$, và mọi phần tử khác của $W$ ngắn hơn.

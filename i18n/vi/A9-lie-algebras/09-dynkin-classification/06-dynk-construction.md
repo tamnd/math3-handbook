@@ -1,7 +1,7 @@
 ---
 title: "Các hệ nghiệm của các sơ đồ"
 source: content/A9-lie-algebras/09-dynkin-classification/06-dynk-construction.md
-source_hash: "c564933d"
+source_hash: "027d27ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Trong biểu đồ Hasse của $G_2$ ở Chương 7 có một nghiệm ở trên
 Cho $\Phi$ bất khả quy với một cơ sở nghiệm $\Delta$. Theo định nghĩa, **nghiệm cao nhất** của $\Phi$ đối với $\Delta$ là nghiệm dương $\theta$ có chiều cao lớn nhất.
 :::
 
-::: proposition prop:dynk-highest (Nghiệm cao nhất là duy nhất) {lean="none: Mathlib has no highest root of an irreducible root system"}
+::: proposition prop:dynk-highest (Nghiệm cao nhất là duy nhất) {lean="none: the uniqueness of the highest root needs a long argument on irreducible root systems; Mathlib does not have it"}
 Cho $\Phi$ bất khả quy với một cơ sở nghiệm $\alpha_1, \dots, \alpha_n$. Có đúng một nghiệm dương $\theta$ sao cho không có $\theta + \alpha_i$ nào là nghiệm. Mọi hệ số của $\theta$ đều dương. Với mọi nghiệm $\beta$ hiệu $\theta - \beta$ là một tổ hợp của các nghiệm đơn với các hệ số nguyên $\geq 0$.
 :::
 

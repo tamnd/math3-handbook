@@ -1,7 +1,7 @@
 ---
 title: "Vectơ Weyl và mẫu thức"
 source: content/A9-lie-algebras/12-weyl-character-formula/03-wchf-denominator.md
-source_hash: "5a3d8560"
+source_hash: "b90ac226"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \rho = \tfrac12\sum_{\alpha \in \Phi^+} \alpha . $$
 
 Ta đã gặp nó trong @eq:hwm-rho. Một nửa của một tổng các nghiệm không nhất thiết là một trọng, nên khẳng định tiếp theo không hiển nhiên.
 
-::: proposition prop:wchf-rho (Vectơ Weyl theo các trọng cơ bản) {lean="none: needs the fundamental weights, which Mathlib does not have"}
+::: proposition prop:wchf-rho (Vectơ Weyl theo các trọng cơ bản) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
 $\rho = \omega_1 + \dots + \omega_\ell$. Nói riêng, $\rho \in \Lambda$, và $\langle\rho, \alpha_i\rangle = 1$ với mọi $i$.
 :::
 

@@ -83,7 +83,7 @@ Let $\Delta$ be a base of a root system $\Phi$. Any two products of all the simp
 
 So $h_W$ depends only on $\Phi$. Our test computes the order for twenty random orders of the factors in each irreducible type of rank at most $8$, and it finds no other value.
 
-::: proposition prop:wgrp-coxeter-table (Coxeter numbers) {lean="none: Mathlib has no Coxeter numbers for root systems"}
+::: proposition prop:wgrp-coxeter-table (Coxeter numbers) {lean="none: a computation of the Coxeter numbers of all types; Mathlib does not construct the root systems of each type"}
 The irreducible root systems of the following types have these Coxeter numbers.
 
 | Type | $A_n$ | $B_n$, $C_n$ | $D_n$, $n \geq 3$ | $G_2$ | $F_4$ | $E_6$ | $E_7$ | $E_8$ |
