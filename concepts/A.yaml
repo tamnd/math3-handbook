@@ -8152,3 +8152,102 @@
     vi: [các đại số tích chéo, tích chéo]
   home: A10/06-group-cohomology/09-grco-brauer
   prerequisites: [factor-set, central-simple-algebra]
+- id: lie-algebra-cohomology
+  term:
+    en: Lie algebra cohomology
+    vi: đối đồng điều của đại số Lie
+  forms:
+    en: [cohomology of a Lie algebra, cohomology of Lie algebras]
+    vi: [đối đồng điều đại số Lie]
+  home: A10/07-lie-hochschild/03-lieh-complex
+  prerequisites: [ext-functor, exterior-power]
+- id: chevalley-eilenberg-complex
+  term:
+    en: Chevalley-Eilenberg complex
+    vi: phức Chevalley-Eilenberg
+  forms:
+    en: [Chevalley-Eilenberg complexes]
+    vi: [các phức Chevalley-Eilenberg]
+  home: A10/07-lie-hochschild/03-lieh-complex
+  prerequisites: [lie-algebra-cohomology, exterior-power, koszul-complex]
+- id: whitehead-lemmas
+  term:
+    en: "Whitehead's lemmas"
+    vi: các bổ đề Whitehead
+  forms:
+    en: [lemmas of Whitehead]
+    vi: [các bổ đề của Whitehead]
+  home: A10/07-lie-hochschild/05-lieh-whitehead
+  prerequisites: [lie-algebra-cohomology]
+- id: enveloping-algebra-associative
+  term:
+    en: enveloping algebra of an associative algebra
+    vi: đại số bao của một đại số kết hợp
+  forms:
+    en: [enveloping algebras of associative algebras]
+    vi: [đại số bao của đại số kết hợp]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [bimodule]
+- id: hochschild-cohomology
+  term:
+    en: Hochschild cohomology
+    vi: đối đồng điều Hochschild
+  forms:
+    en: [Hochschild complex]
+    vi: [phức Hochschild]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [enveloping-algebra-associative, ext-functor]
+- id: derivation-into-module
+  term:
+    en: derivation into a bimodule
+    vi: phép suy dẫn vào một song môđun
+  forms:
+    en: [derivations into a bimodule]
+    vi: [các phép suy dẫn vào một song môđun]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [bimodule, hochschild-cohomology]
+- id: separable-algebra
+  term:
+    en: separable algebra
+    vi: đại số tách được
+  forms:
+    en: [separable algebras]
+    vi: [các đại số tách được]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [enveloping-algebra-associative, hochschild-cohomology, semisimple-ring]
+- id: square-zero-extension
+  term:
+    en: square zero extension
+    vi: "mở rộng có bình phương bằng $0$"
+  forms:
+    en: [square zero extensions]
+    vi: ["các mở rộng có bình phương bằng $0$"]
+  home: A10/07-lie-hochschild/07-lieh-deformation
+  prerequisites: [hochschild-cohomology]
+- id: first-order-deformation
+  term:
+    en: first order deformation
+    vi: biến dạng cấp một
+  forms:
+    en: [first order deformations]
+    vi: [các biến dạng cấp một]
+  home: A10/07-lie-hochschild/07-lieh-deformation
+  prerequisites: [hochschild-cohomology]
+- id: obstruction-class
+  term:
+    en: obstruction class
+    vi: lớp cản trở
+  forms:
+    en: [obstruction classes]
+    vi: [các lớp cản trở]
+  home: A10/07-lie-hochschild/07-lieh-deformation
+  prerequisites: [first-order-deformation]
+- id: hochschild-homology
+  term:
+    en: Hochschild homology
+    vi: đồng điều Hochschild
+  forms:
+    en: [Hochschild homology groups]
+    vi: [các nhóm đồng điều Hochschild]
+  home: A10/07-lie-hochschild/08-lieh-forms
+  prerequisites: [tor-functor, enveloping-algebra-associative]
