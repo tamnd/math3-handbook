@@ -43,7 +43,7 @@ ALT = ("A plot over x from 1.92 to 2.08 with heights from about -1.4 to 1.4 in u
 def horner_fig(c):
     c.axes(1.92, 2.081, -1.45, 1.45, xlabel="x", ylabel="", xticks=[1.92, 1.96, 2.0, 2.04, 2.08],
            yticks=[-1, -0.5, 0, 0.5, 1], yticklabels=["-10^{-10}", "", "0", "", "10^{-10}"], origin=(1.92, -1.45), zero="",
-           grid=True, over=0.004)
+           grid=True, over=0.004, halo=True)
     c.segment((1.92, 0), (2.08, 0), color="muted", width=style.CONSTR)
     for x, (p, _) in zip(XS[::2], VAL[::2]):
         c.point((x, p * S), r=0.35, color="ink")
