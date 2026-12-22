@@ -80,7 +80,7 @@ Nhân với $x$. Tại $x = \frac12$ tổng là $\frac{(1/2)(3/2)}{1/8} = 6$.
 ::: solution exr:ps-artanh
 1. $L(-x) = -\sum \frac{x^n}{n}$, nên $L(x) - L(-x) = \sum \frac{(-1)^{n+1} + 1}{n} x^n$, có hệ số bằng $\frac2n$ khi $n$ lẻ và bằng 0 khi $n$ chẵn.
 2. $L(\frac13) - L(-\frac13) = \ln \frac43 - \ln \frac23 = \ln 2$.
-3. Mỗi số hạng không vượt quá $\frac19$ số hạng trước nó, nên phần đuôi không vượt quá số hạng bị bỏ đầu tiên nhân với $1 + \frac19 + \frac{1}{81} + \dots = \frac98$. Chặn này là $1.02 \times 10^{-10}$ với $N = 9$ và $1.02 \times 10^{-11}$ với $N = 10$, nên 10 số hạng là đủ. Tổng của chúng là $0.6931471805498\ldots$, với sai số $1.01 \times 10^{-11}$. 20 số hạng của @ex:ps-ln2 chỉ cho $4.6 \times 10^{-8}$, vì chuỗi đó có tỉ số $\frac12$.
+3. Mỗi số hạng không vượt quá $\frac19$ số hạng trước nó, nên phần đuôi không vượt quá số hạng bị bỏ đầu tiên nhân với $1 + \frac19 + \frac{1}{81} + \dots = \frac98$. Cận này là $1.02 \times 10^{-10}$ với $N = 9$ và $1.02 \times 10^{-11}$ với $N = 10$, nên 10 số hạng là đủ. Tổng của chúng là $0.6931471805498\ldots$, với sai số $1.01 \times 10^{-11}$. 20 số hạng của @ex:ps-ln2 chỉ cho $4.6 \times 10^{-8}$, vì chuỗi đó có tỉ số $\frac12$.
 :::
 
 ::: solution exr:ps-ratio-not-enough

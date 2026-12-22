@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý giá trị trung bình biến các sự kiện về $f'$ thành các sự kiện về $f$. Nếu ta biết một chặn hoặc dấu của $f'$ trên một khoảng, thì @eq:mvt-mean-value cho cùng chặn hoặc cùng dấu đó cho mỗi dây cung, và do đó cho các hiệu $f(y) - f(x)$.
+Định lý giá trị trung bình biến các sự kiện về $f'$ thành các sự kiện về $f$. Nếu ta biết một cận hoặc dấu của $f'$ trên một khoảng, thì @eq:mvt-mean-value cho cùng cận hoặc cùng dấu đó cho mỗi dây cung, và do đó cho các hiệu $f(y) - f(x)$.
 
 ::: proposition prop:zero-derivative-constant (Đạo hàm bằng 0)
 Cho $f$ liên tục trên một khoảng $I$ và khả vi với $f'(x) = 0$ tại mỗi điểm trong $x$ của $I$. Khi đó $f$ là hàm hằng trên $I$.
@@ -61,9 +61,9 @@ Mệnh đề giúp tìm các cực trị địa phương giữa các điểm t�
 Với mọi số nguyên $n \ge 1$ và mọi $x > -1$, ta có $(1 + x)^n \ge 1 + nx$. Đặt $g(x) = (1 + x)^n - 1 - nx$ trên $(-1, \infty)$. Khi đó $g'(x) = n\big((1 + x)^{n - 1} - 1\big)$. Biểu thức này $\le 0$ khi $-1 < x \le 0$ và $\ge 0$ khi $x \ge 0$. Vậy $g$ giảm trên $(-1, 0]$ và tăng trên $[0, \infty)$, và $g(x) \ge g(0) = 0$ với mọi $x > -1$.
 :::
 
-Một chặn của $|f'|$ cho một chặn của tốc độ thay đổi của $f$.
+Một cận của $|f'|$ cho một cận của tốc độ thay đổi của $f$.
 
-::: proposition prop:mvt-lipschitz (Chặn của đạo hàm)
+::: proposition prop:mvt-lipschitz (Cận của đạo hàm)
 Cho $f$ liên tục trên một khoảng $I$ và khả vi tại các điểm trong của nó, với $|f'(x)| \le M$ tại các điểm đó. Khi đó $|f(x) - f(y)| \le M|x - y|$ với mọi $x, y \in I$.
 :::
 
@@ -71,7 +71,7 @@ Cho $f$ liên tục trên một khoảng $I$ và khả vi tại các điểm tro
 Với $x \ne y$, @thm:mean-value cho một $c$ nằm giữa $x$ và $y$ với $|f(x) - f(y)| = |f'(c)|\,|x - y| \le M|x - y|$.
 :::
 
-Chẳng hạn, $|x^3 - y^3| \le 3|x - y|$ với $x, y \in [-1, 1]$, vì $|3t^2| \le 3$ trên đoạn đó. Một hàm có tính chất này với một $M$ nào đó được gọi là hàm Lipschitz. Theo @exr:cont-lipschitz, nó liên tục đều. Chương 13 dùng chặn này để chứng minh rằng phương pháp Newton hội tụ.
+Chẳng hạn, $|x^3 - y^3| \le 3|x - y|$ với $x, y \in [-1, 1]$, vì $|3t^2| \le 3$ trên đoạn đó. Một hàm có tính chất này với một $M$ nào đó được gọi là hàm Lipschitz. Theo @exr:cont-lipschitz, nó liên tục đều. Chương 13 dùng cận này để chứng minh rằng phương pháp Newton hội tụ.
 
 ::: check chk:mvt-consequences
 1. Chứng minh rằng $x^3 + x$ tăng ngặt trên $\mathbb{R}$.

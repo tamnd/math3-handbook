@@ -19,7 +19,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Tập hợp và hàm số
 
-5. Cho $f(x) = x^2$ với $x \in \mathbb{R}$. Tìm ảnh $f([-1, 2])$ và tạo ảnh $f^{-1}([1, 4])$.
+5. Cho $f(x) = x^2$ với $x \in \mathbb{R}$. Tìm ảnh $f([-1, 2])$ và nghịch ảnh $f^{-1}([1, 4])$.
 6. Cho $f(x) = \dfrac{2x + 1}{x - 1}$ với $x \ne 1$. Chứng minh rằng $f$ là đơn ánh, tìm ảnh của nó, và tìm hàm ngược trên ảnh đó.
 7. Một dãy được cho bởi $a_1 = 1$ và $a_{n+1} = \tfrac12 \left( a_n + \dfrac{2}{a_n} \right)$. Tính $a_2$, $a_3$ và $a_4$ dưới dạng phân số.
 

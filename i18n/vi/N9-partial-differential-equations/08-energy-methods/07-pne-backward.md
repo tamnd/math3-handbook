@@ -40,12 +40,12 @@ $$ e^{-Qt} \, \lVert w(\cdot, 0) \rVert \le \lVert w(\cdot, t) \rVert \le e^{-\l
 Vì $L' = -2 D(w)/\lVert w \rVert^2$ tăng, thương Rayleigh giảm theo thời gian (@fig:pne-log-convex).
 
 ::: figure fig:pne-log-convex {fig=n9-pne-log-convex width=0.8}
-Logarit của $\lVert u(\cdot, t) \rVert$ với ba nghiệm của phương trình truyền nhiệt trên $(0, 1)$ có giá trị $0$ tại hai đầu. Mỗi giá trị ban đầu có chuẩn $1$: $\sqrt2 \sin \pi x$, $\sqrt2 \sin 3\pi x$, và hỗn hợp $\sqrt2 \, (0.1 \sin \pi x + \sqrt{0.99} \sin 3\pi x)$. Hệ số góc của các đường thẳng là $-\pi^2$ và $-9\pi^2$.
+Lôgarit của $\lVert u(\cdot, t) \rVert$ với ba nghiệm của phương trình truyền nhiệt trên $(0, 1)$ có giá trị $0$ tại hai đầu. Mỗi giá trị ban đầu có chuẩn $1$: $\sqrt2 \sin \pi x$, $\sqrt2 \sin 3\pi x$, và hỗn hợp $\sqrt2 \, (0.1 \sin \pi x + \sqrt{0.99} \sin 3\pi x)$. Hệ số góc của các đường thẳng là $-\pi^2$ và $-9\pi^2$.
 :::
 
 Tính lồi cũng đặt $L$ nằm dưới dây cung của nó từ $t = 0$ đến $t = T$, tức là
 $$ \lVert w(\cdot, t) \rVert \le \lVert w(\cdot, 0) \rVert^{1 - t/T} \, \lVert w(\cdot, T) \rVert^{t/T} . $$ {#eq:pne-interpolation}
-Giả sử ta biết một chặn $\lVert w(\cdot, 0) \rVert \le M$ và đo hiện tại với sai số $\lVert w(\cdot, T) \rVert \le \delta$. Khi đó quá khứ tại thời điểm $t > 0$ được biết với sai số không quá $M^{1 - t/T} \delta^{t/T}$. Đại lượng này dần tới $0$ cùng với $\delta$, nhưng chậm khi $t$ nhỏ, và tại $t = 0$ nó không cho gì cả. Vậy bài toán ngược thời gian trở nên ổn định, theo một nghĩa yếu, ngay khi ta biết vật có thể đã nóng đến mức nào. Điều này không mâu thuẫn với @ex:pht-backward: một sóng ngắn, bây giờ nhỏ nhưng trước đây rất lớn, phá vỡ chặn $M$.
+Giả sử ta biết một cận $\lVert w(\cdot, 0) \rVert \le M$ và đo hiện tại với sai số $\lVert w(\cdot, T) \rVert \le \delta$. Khi đó quá khứ tại thời điểm $t > 0$ được biết với sai số không quá $M^{1 - t/T} \delta^{t/T}$. Đại lượng này dần tới $0$ cùng với $\delta$, nhưng chậm khi $t$ nhỏ, và tại $t = 0$ nó không cho gì cả. Vậy bài toán ngược thời gian trở nên ổn định, theo một nghĩa yếu, ngay khi ta biết vật có thể đã nóng đến mức nào. Điều này không mâu thuẫn với @ex:pht-backward: một sóng ngắn, bây giờ nhỏ nhưng trước đây rất lớn, phá vỡ cận $M$.
 
 ::: check chk:pne-backward
 1. Cho $w = e^{-\pi^2 t} \sin \pi x$ trên $(0, 1)$. Hãy tính $y$, $y'$ và $y''$, và kiểm tra @eq:pne-log-convex.

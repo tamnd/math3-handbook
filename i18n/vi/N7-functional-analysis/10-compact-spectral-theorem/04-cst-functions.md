@@ -79,7 +79,7 @@ Bây giờ cho $V^* V u = \mu u$ với $u \ne 0$. Khi đó $\mu > 0$, vì $\mu \
 Các hàm riêng $\cos((n - \frac12) \pi x)$ của $V^* V$ trên $[0, 1]$ với $n = 1, 2, 3, 4$.
 :::
 
-Một phép rời rạc hóa cho cùng các con số. Quy tắc hình thang với các nút $x_i = i/n$ và các trọng số $w_i$ biến bài toán trị riêng thành $\sum_j w_j k(x_i, x_j) u_j = \mu u_i$, một bài toán đối xứng đối với các ẩn $\sqrt{w_i} u_i$.
+Một phép rời rạc hóa cho cùng các con số. Công thức hình thang với các nút $x_i = i/n$ và các trọng số $w_i$ biến bài toán trị riêng thành $\sum_j w_j k(x_i, x_j) u_j = \mu u_i$, một bài toán đối xứng đối với các ẩn $\sqrt{w_i} u_i$.
 
 ::: algorithm alg:cst-kernel (Các trị riêng của một nhân rời rạc hóa)
 Cho $k$ là một nhân đối xứng liên tục trên $[0, 1]^2$. Lập ma trận $a_{ij} = \sqrt{w_i} \, k(x_i, x_j) \sqrt{w_j}$, tìm các trị riêng và các vectơ riêng đơn vị của nó bằng @alg:cst-jacobi, và chia các thành phần của mỗi vectơ riêng cho $\sqrt{w_i}$. Ta được các trị riêng xấp xỉ của toán tử tích phân và các hàm riêng của nó tại các nút.

@@ -70,7 +70,7 @@ Cho $\delta \le \varepsilon$, và cho $\{U_j\}$ là một δ-phủ của $E$ b�
 Với tập Cantor, độ đo là độ đo Cantor $\mu_c$ của Chương 3, với $\mu_c(C) = 1$ (@prop:omeas-cantor-measure). Hàm Cantor tăng thêm $2^{-k}$ trên mỗi khoảng của $C_k$, nên mỗi khoảng có khối lượng $2^{-k}$. @fig:haus-mass cho thấy một khoảng ngắn không bao giờ chứa nhiều khối lượng này.
 
 ::: figure fig:haus-mass {fig=n6-haus-mass width=0.95}
-Trái: hàm Cantor $c$, một khoảng $U = [0.6, 0.8]$ và khối lượng của nó $\mu_c(U) = c(0.8) - c(0.6) = \frac34 - \frac12 = \frac14$. Phải: khối lượng lớn nhất $\mu_c([x, x + h])$ của một khoảng có độ dài $h$, trên các trục logarit. Các chấm nằm dưới đường $h^{\,s}$, và các chấm lớn hơn, tại $h = 3^{-k}$, nằm trên đường đó. Chứng minh của @prop:haus-cantor dùng cận yếu hơn $2 h^{\,s}$ (nét đứt).
+Trái: hàm Cantor $c$, một khoảng $U = [0.6, 0.8]$ và khối lượng của nó $\mu_c(U) = c(0.8) - c(0.6) = \frac34 - \frac12 = \frac14$. Phải: khối lượng lớn nhất $\mu_c([x, x + h])$ của một khoảng có độ dài $h$, trên các trục lôgarit. Các chấm nằm dưới đường $h^{\,s}$, và các chấm lớn hơn, tại $h = 3^{-k}$, nằm trên đường đó. Chứng minh của @prop:haus-cantor dùng cận yếu hơn $2 h^{\,s}$ (nét đứt).
 :::
 
 ::: proposition prop:haus-cantor

@@ -53,7 +53,7 @@ Những ánh xạ nào sau đây trên $\ell^\infty$ là dưới tuyến tính? 
 :::
 
 ::: exercise exr:hahn-unique-strictly-convex {level=2}
-1. Cho $X$ là một không gian định chuẩn có đối ngẫu $X^*$ lồi chặt (@def:bsp-uniformly-convex). Chứng minh rằng mỗi phiếm hàm bị chặn trên một không gian con của $X$ có đúng một mở rộng lên $X$ có cùng chuẩn.
+1. Cho $X$ là một không gian định chuẩn có đối ngẫu $X^*$ lồi ngặt (@def:bsp-uniformly-convex). Chứng minh rằng mỗi phiếm hàm bị chặn trên một không gian con của $X$ có đúng một mở rộng lên $X$ có cùng chuẩn.
 2. Suy ra rằng mở rộng là duy nhất trong $\ell^p$ với $1 < p < \infty$. Dùng @prop:bsp-clarkson.
 3. Trong $\ell^1$, cho $M$ là đường thẳng đi qua $e_1$ và $f(t e_1) = t$. Tìm mọi mở rộng của $f$ có cùng chuẩn.
 :::
@@ -69,7 +69,7 @@ Dùng gói của @alg:hahn-gauge, @alg:hahn-one-step và @alg:hahn-separate.
 
 1. Tính cỡ của ngũ giác có các đỉnh $(2, 0)$, $(1, 2)$, $(-1, 1)$, $(-1, -1)$ và $(1, -2)$ tại các điểm $(3, 3)$, $(-2, 0)$, $(1, 1)$ và $(0, -3)$. Kiểm tra một giá trị bằng tay.
 2. Trong $\mathbb{R}^3$ với $\lVert \cdot \rVert_\infty$, đặt $f(t, t, 0) = t$ trên đường thẳng đi qua $(1, 1, 0)$. Tính khoảng của một bước mở rộng với $x_0 = (0, 0, 1)$ và với $x_0 = (1, 0, 0)$, và tìm mọi mở rộng của $f$ có cùng chuẩn.
-3. Cho $P = \{ (0, 0), (3, 0), (0, 3), (2, 2) \}$ và $Q = \{ (4, 3), (5, 1), (6, 4), (3, 5) \}$. Tìm một đường thẳng tách chặt hai bao lồi, và khoảng cách giữa hai bao lồi đó. Sau đó thêm điểm $(2, 1)$ vào $Q$, và giải thích câu trả lời của chương trình.
+3. Cho $P = \{ (0, 0), (3, 0), (0, 3), (2, 2) \}$ và $Q = \{ (4, 3), (5, 1), (6, 4), (3, 5) \}$. Tìm một đường thẳng tách ngặt hai bao lồi, và khoảng cách giữa hai bao lồi đó. Sau đó thêm điểm $(2, 1)$ vào $Q$, và giải thích câu trả lời của chương trình.
 :::
 
 ::: exercise exr:hahn-lean {level=2 lean=true}
@@ -110,7 +110,7 @@ Cho $X$ là một không gian định chuẩn khả li, và cho $p$ là một ph
 :::
 
 ::: exercise exr:hahn-moments-1927 {level=4 source=hahn1927}
-Bài báo năm 1927 của Hahn đặt câu hỏi khi nào một hệ phương trình tuyến tính cho một phiếm hàm có nghiệm với một chặn cho trước trên chuẩn của nó [@hahn1927]. Cho $X$ là một không gian định chuẩn, cho $x_1, \dots, x_n \in X$, cho $c_1, \dots, c_n$ là các số thực, và cho $K \ge 0$.
+Bài báo năm 1927 của Hahn đặt câu hỏi khi nào một hệ phương trình tuyến tính cho một phiếm hàm có nghiệm với một cận cho trước trên chuẩn của nó [@hahn1927]. Cho $X$ là một không gian định chuẩn, cho $x_1, \dots, x_n \in X$, cho $c_1, \dots, c_n$ là các số thực, và cho $K \ge 0$.
 
 1. Giả sử có một $f \in X^*$ với $f(x_i) = c_i$ với mọi $i$ và $\lVert f \rVert \le K$. Chứng minh rằng $\big| \sum_i a_i c_i \big| \le K \big\lVert \sum_i a_i x_i \big\rVert$ với mọi số thực $a_1, \dots, a_n$.
 2. Chứng minh điều ngược lại.

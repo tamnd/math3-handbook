@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:mct-series
 1. Ở đây $\int_0^1 \frac{x^k}{k^2} \, dx = \frac{1}{k^2 (k + 1)}$, và các số này có tổng hữu hạn. Vậy tích phân là $\sum_{k \ge 1} \frac{(-1)^k}{k^2 (k + 1)}$.
-2. Chặn $\frac{1}{N (N + 1)^N}$ xấp xỉ $2.9 \cdot 10^{-9}$ với $N = 8$ và $1.1 \cdot 10^{-10}$ với $N = 9$. Vậy cần $N = 9$ số hạng.
+2. Cận $\frac{1}{N (N + 1)^N}$ xấp xỉ $2.9 \cdot 10^{-9}$ với $N = 8$ và $1.1 \cdot 10^{-10}$ với $N = 9$. Vậy cần $N = 9$ số hạng.
 3. $\sum_n \frac1n = \infty$. Một điểm $x > 0$ nằm trong $[0, \frac1n]$ chỉ khi $n \le \frac1x$, và $0$ nằm trong tất cả các tập. Vậy $\limsup_n A_n = \{0\}$, với độ đo $0$. Một tổng phân kỳ không buộc $\limsup_n A_n$ phải lớn.
 :::
 
@@ -126,7 +126,7 @@ Mã đã được kiểm tra với Lean 4.36.0 và Mathlib.
 1. Tích phân từng phần cho
 $$ \int_R^S h(x) \sin x \, dx = h(R) \cos R - h(S) \cos S + \int_R^S h'(x) \cos x \, dx . $$
 Vì $h' \le 0$, tích phân cuối có giá trị tuyệt đối không vượt quá $\int_R^S |h'| = h(R) - h(S)$. Vậy toàn bộ không vượt quá $h(R) + h(S) + h(R) - h(S) = 2 h(R)$.
-2. Với $h(x) = \frac1x$, phần 1 cho $\big| \int_R^S \frac{\sin x}{x} \, dx \big| \le \frac2R$ với $S > R$. Vậy các tích phân trên $(0, R]$ tạo thành một họ Cauchy khi $R \to \infty$, và $I$ tồn tại, với $\big| I - \int_0^R \frac{\sin x}{x} \, dx \big| \le \frac2R$. Với $h(x) = \frac{e^{-tx}}{x}$, hàm này giảm và có $h(R) \le \frac1R$, phần 1 cho $\big| \int_R^S e^{-tx} \frac{\sin x}{x} \, dx \big| \le \frac2R$. Cho $S \to \infty$. Tích phân của @eq:mct-sinc-laplace hội tụ tuyệt đối, nên các tích phân trên $(0, S]$ dần tới $F(t)$, và ta được chặn cần tìm.
+2. Với $h(x) = \frac1x$, phần 1 cho $\big| \int_R^S \frac{\sin x}{x} \, dx \big| \le \frac2R$ với $S > R$. Vậy các tích phân trên $(0, R]$ tạo thành một họ Cauchy khi $R \to \infty$, và $I$ tồn tại, với $\big| I - \int_0^R \frac{\sin x}{x} \, dx \big| \le \frac2R$. Với $h(x) = \frac{e^{-tx}}{x}$, hàm này giảm và có $h(R) \le \frac1R$, phần 1 cho $\big| \int_R^S e^{-tx} \frac{\sin x}{x} \, dx \big| \le \frac2R$. Cho $S \to \infty$. Tích phân của @eq:mct-sinc-laplace hội tụ tuyệt đối, nên các tích phân trên $(0, S]$ dần tới $F(t)$, và ta được cận cần tìm.
 3. Trên $(0, R]$, các hàm $e^{-tx} \frac{\sin x}{x}$ dần tới $\frac{\sin x}{x}$ khi $t \to 0$, với hàm bao $1$ trên một tập có độ đo hữu hạn. Theo @cor:mct-bounded, áp dụng dọc theo một dãy bất kỳ $t_n \to 0$, các tích phân hội tụ. Vậy, với mọi $R$,
 $$ \limsup_{t \to 0} |F(t) - I| \le \frac2R + 0 + \frac2R . $$
 Do đó $F(t) \to I$. Nhưng $F(t) = \frac{\pi}{2} - \arctan t \to \frac{\pi}{2}$. Vậy $I = \frac{\pi}{2}$.

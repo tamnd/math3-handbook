@@ -52,7 +52,7 @@ $$ \partial_i u(x) = \int \partial_i \Phi(z) \, f(x - z) \, dz , \qquad \partial
 ::: proof
 Kế hoạch như sau: đặt đạo hàm cấp một lên $f$, rồi chuyển nó sang $\Phi$ bằng định lý divergence ở ngoài một hình cầu nhỏ. Sau đó đặt đạo hàm thứ hai lên $f$. Như vậy không có đạo hàm cấp hai nào của $\Phi$ bị lấy tích phân gần $0$.
 
-*Bước 1.* Cố định $\rho > 0$ và cho $|x| < \rho$. Nếu $f(x - z) \ne 0$ hoặc $\nabla f(x - z) \ne 0$ thì $|x - z| \le R$, nên $|z| < R' = R + \rho + 1$. Gọi $M$ là một chặn của $|f|$ và $|\nabla f|$. Xem như một hàm của $x_i$, hàm dưới dấu tích phân $\Phi(z) f(x - z)$ có đạo hàm $\Phi(z) \, \partial_i f(x - z)$. Giá trị tuyệt đối của đạo hàm này không vượt quá $M |\Phi(z)|$ khi $|z| < R'$ và bằng $0$ với các $z$ khác. Chặn này khả tích và không phụ thuộc vào $x$. Theo @thm:mct-parameter-derivative,
+*Bước 1.* Cố định $\rho > 0$ và cho $|x| < \rho$. Nếu $f(x - z) \ne 0$ hoặc $\nabla f(x - z) \ne 0$ thì $|x - z| \le R$, nên $|z| < R' = R + \rho + 1$. Gọi $M$ là một cận của $|f|$ và $|\nabla f|$. Xem như một hàm của $x_i$, hàm dưới dấu tích phân $\Phi(z) f(x - z)$ có đạo hàm $\Phi(z) \, \partial_i f(x - z)$. Giá trị tuyệt đối của đạo hàm này không vượt quá $M |\Phi(z)|$ khi $|z| < R'$ và bằng $0$ với các $z$ khác. Cận này khả tích và không phụ thuộc vào $x$. Theo @thm:mct-parameter-derivative,
 $$ \partial_i u(x) = \int \Phi(z) \, \partial_i f(x - z) \, dz . $$ {#eq:pgn-first-derivative}
 
 *Bước 2.* Cho $0 < \varepsilon < 1$ và cho $A_\varepsilon$ là vỏ cầu $\varepsilon < |z| < R'$. Theo biến $z$, ta có $\partial_i f(x - z) = -\frac{\partial}{\partial z_i} f(x - z)$. Vậy trên $A_\varepsilon$
@@ -61,7 +61,7 @@ $$ \Phi(z) \, \partial_i f(x - z) = \partial_i \Phi(z) \, f(x - z) - \frac{\part
 $$ \int_{A_\varepsilon} \Phi(z) \, \partial_i f(x - z) \, dz = \int_{A_\varepsilon} \partial_i \Phi(z) \, f(x - z) \, dz + \int_{|z| = \varepsilon} \Phi(z) f(x - z) \, \frac{z_i}{\varepsilon} \, dS(z) . $$
 Tích phân cuối có giá trị tuyệt đối không vượt quá $M \cdot |\Phi(\varepsilon e_1)| \cdot n\omega_n \varepsilon^{n-1}$. Số này bằng $M \varepsilon |\log \varepsilon|$ khi $n = 2$ và bằng $\frac{M \varepsilon}{n - 2}$ khi $n \ge 3$, và nó dần tới $0$ cùng với $\varepsilon$. Hai tích phân còn lại dần tới các tích phân trên $\mathbb{R}^n$, theo định lý hội tụ bị trội, vì $\Phi$ và $\partial_i \Phi$ khả tích trên $|z| < R'$. Đây là công thức thứ nhất của @eq:pgn-derivatives.
 
-*Bước 3.* Trong công thức này, $x$ chỉ xuất hiện trong $f$. Như ở bước 1, đạo hàm của hàm dưới dấu tích phân theo $x_j$ không vượt quá $M |\nabla \Phi(z)|$ khi $|z| < R'$ và bằng $0$ với các $z$ khác. Chặn này khả tích, và ta được công thức thứ hai. Hàm $\partial_j f$ liên tục, và cùng chặn đó cho phép dùng định lý hội tụ bị trội khi $x_k \to x$. Vậy các đạo hàm cấp hai của $u$ liên tục. Các đạo hàm cấp một và chính $u$ cũng vậy.
+*Bước 3.* Trong công thức này, $x$ chỉ xuất hiện trong $f$. Như ở bước 1, đạo hàm của hàm dưới dấu tích phân theo $x_j$ không vượt quá $M |\nabla \Phi(z)|$ khi $|z| < R'$ và bằng $0$ với các $z$ khác. Cận này khả tích, và ta được công thức thứ hai. Hàm $\partial_j f$ liên tục, và cùng cận đó cho phép dùng định lý hội tụ bị trội khi $x_k \to x$. Vậy các đạo hàm cấp hai của $u$ liên tục. Các đạo hàm cấp một và chính $u$ cũng vậy.
 
 *Bước 4.* Lấy $j = i$ trong @eq:pgn-derivatives rồi cộng lại:
 $$ \Delta u(x) = \int \nabla\Phi(z) \cdot (\nabla f)(x - z) \, dz = \lim_{\varepsilon \to 0} \int_{A_\varepsilon} \nabla\Phi(z) \cdot (\nabla f)(x - z) \, dz . $$

@@ -65,7 +65,7 @@ Theo @prop:bop-volterra-powers, $\lVert V^n \rVert \le 1/n!$, và $(1/n!)^{1/n} 
 Như vậy điều Chương 3 đã hứa được thực hiện: giới hạn của $\lVert V^n \rVert^{1/n}$ là bán kính phổ của $V$, và phổ của $V$ là $\{0\}$. @fig:sptr-gelfand so sánh các ước lượng $\lVert V^n \rVert^{1/n}$ với $\lVert S^n \rVert^{1/n} = 1$. Mỗi $z \ne 0$ thuộc tập giải của $V$. Vậy phương trình $(z - V) f = g$ có đúng một nghiệm $f \in L^2[0, 1]$ với mỗi $g$, như @thm:bop-volterra-inverse đã tìm ra với $z = 1/\lambda$.
 
 ::: figure fig:sptr-gelfand {fig=n7-sptr-gelfand width=0.75}
-Các ước lượng $\lVert V^n \rVert^{1/n}$ với $n = 1, \dots, 20$ (các chấm), được tính từ một bản rời rạc hóa của $V$, cùng với chặn $(1/n!)^{1/n}$ của @prop:bop-volterra-powers (đường liền), và các ước lượng hằng $\lVert S^n \rVert^{1/n} = 1$ của phép dịch phải (các vòng tròn nhỏ). Các ước lượng cho $V$ giảm dần về $r(V) = 0$, và ước lượng đầu tiên là $\lVert V \rVert = 2/\pi$.
+Các ước lượng $\lVert V^n \rVert^{1/n}$ với $n = 1, \dots, 20$ (các chấm), được tính từ một bản rời rạc hóa của $V$, cùng với cận $(1/n!)^{1/n}$ của @prop:bop-volterra-powers (đường liền), và các ước lượng hằng $\lVert S^n \rVert^{1/n} = 1$ của phép dịch phải (các vòng tròn nhỏ). Các ước lượng cho $V$ giảm dần về $r(V) = 0$, và ước lượng đầu tiên là $\lVert V \rVert = 2/\pi$.
 :::
 
 ## Ước lượng từ các lũy thừa

@@ -55,7 +55,7 @@ Cho $X$ là một không gian mêtric.
 
 Phần 2 nói rằng mỗi tập đóng là một giao đếm được của các tập mở. Lấy phần bù, mỗi tập mở là một hợp đếm được của các tập đóng. Chương 9 và Chương 13 quay lại các tập thuộc những loại này.
 
-Một hàm liên tục trên một tập $A \subseteq X$ không nhất thiết thác triển được thành một hàm liên tục trên $X$ khi $A$ không đóng. Ví dụ, hàm $\sin(1/x)$ trên $(0, 1]$ không có thác triển liên tục lên $[0, 1]$. Trên một tập đóng, mỗi hàm thực liên tục bị chặn thác triển được lên toàn không gian với cùng các chặn. Đây là định lý Tietze, và @exr:mcont-tietze chứng minh nó từ @prop:mcont-urysohn.
+Một hàm liên tục trên một tập $A \subseteq X$ không nhất thiết thác triển được thành một hàm liên tục trên $X$ khi $A$ không đóng. Ví dụ, hàm $\sin(1/x)$ trên $(0, 1]$ không có thác triển liên tục lên $[0, 1]$. Trên một tập đóng, mỗi hàm thực liên tục bị chặn thác triển được lên toàn không gian với cùng các cận. Đây là định lý Tietze, và @exr:mcont-tietze chứng minh nó từ @prop:mcont-urysohn.
 
 ::: check chk:mcont-urysohn
 1. Với $A = \{ 0 \}$ và $B = \{ 1 \}$ trong $\mathbb{R}$, viết $g$ của @prop:mcont-urysohn thành một công thức trên mỗi khoảng $(-\infty, 0]$, $[0, 1]$ và $[1, \infty)$.

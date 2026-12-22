@@ -26,7 +26,7 @@ $$ \Psi(g) = \Psi \big( (g \circ T) \circ T^{-1} \big) = \Phi(g \circ T) = g(T x
 Vậy $\Psi = J_Y (T x)$.
 :::
 
-Vậy tính phản xạ không phụ thuộc vào việc chọn một chuẩn tương đương. Các không gian $c_0$ và $\ell^1$ không đẳng cấu với bất kỳ không gian phản xạ nào, và không có chuẩn tương đương nào làm chúng phản xạ. @exr:refl-strict-not-enough cho $c_0$ một chuẩn tương đương lồi chặt. Không gian vẫn không phản xạ, nên định lý Milman-Pettis cần tính lồi đều.
+Vậy tính phản xạ không phụ thuộc vào việc chọn một chuẩn tương đương. Các không gian $c_0$ và $\ell^1$ không đẳng cấu với bất kỳ không gian phản xạ nào, và không có chuẩn tương đương nào làm chúng phản xạ. @exr:refl-strict-not-enough cho $c_0$ một chuẩn tương đương lồi ngặt. Không gian vẫn không phản xạ, nên định lý Milman-Pettis cần tính lồi đều.
 
 Cùng với @thm:refl-subspace, một không gian Banach có một không gian con đóng đẳng cấu với $c_0$ hoặc với $\ell^1$ thì không phản xạ. Chẳng hạn, gọi $v_k$ là hàm liên tục trên $[0, 1]$ bằng $1$ tại trung điểm của $[\frac1{k+1}, \frac1k]$, bằng $0$ ngoài khoảng này, và tuyến tính trên hai nửa của nó. Ánh xạ $x \mapsto \sum_k x_k v_k$ bảo toàn chuẩn từ $c_0$ vào $C[0, 1]$, vì giá của các $v_k$ chỉ gặp nhau tại các đầu mút, nơi mỗi $v_k$ bằng $0$. Vậy $C[0, 1]$ chứa một bản sao đẳng cự của $c_0$, và điều này chứng minh lại rằng $C[0, 1]$ không phản xạ.
 

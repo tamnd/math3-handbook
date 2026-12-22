@@ -33,7 +33,7 @@ Cho $\mathbf{x} = (1, -2, 0, 2)$ và $\mathbf{y} = (3, 0, -1, 1)$ trong $\mathbb
 :::
 
 ::: exercise exr:rn-operator-practice {level=1}
-Với mỗi ma trận, tính các chặn @eq:rn-entry-bounds cho chuẩn toán tử, rồi tính chuẩn đó.
+Với mỗi ma trận, tính các cận @eq:rn-entry-bounds cho chuẩn toán tử, rồi tính chuẩn đó.
 
 1. $\begin{bmatrix} 0 & 2 \\ -3 & 0 \end{bmatrix}$. Tìm ảnh của $\mathbf{e}_1$ và $\mathbf{e}_2$.
 2. $\begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$.
@@ -102,7 +102,7 @@ Dùng các trị riêng của $A^{\mathsf T} A$ cùng vết và định thức c
 :::
 
 ::: exercise exr:rn-norms-compact {level=3}
-Hãy cho một chứng minh thứ hai của chặn dưới trong @thm:norms-equivalent. Dùng sự kiện một hàm liên tục trên một tập đóng và bị chặn của $\mathbb{R}^n$ có giá trị nhỏ nhất (@thm:extreme-value-rn trong Chương 2), áp dụng trên mặt cầu đơn vị $\{\mathbf{x} : \lVert \mathbf{x} \rVert = 1\}$. Trước hết chứng tỏ rằng mỗi chuẩn $\nu$ là liên tục: $|\nu(\mathbf{x}) - \nu(\mathbf{y})| \le C \lVert \mathbf{x} - \mathbf{y} \rVert$.
+Hãy cho một chứng minh thứ hai của cận dưới trong @thm:norms-equivalent. Dùng sự kiện một hàm liên tục trên một tập đóng và bị chặn của $\mathbb{R}^n$ có giá trị nhỏ nhất (@thm:extreme-value-rn trong Chương 2), áp dụng trên mặt cầu đơn vị $\{\mathbf{x} : \lVert \mathbf{x} \rVert = 1\}$. Trước hết chứng tỏ rằng mỗi chuẩn $\nu$ là liên tục: $|\nu(\mathbf{x}) - \nu(\mathbf{y})| \le C \lVert \mathbf{x} - \mathbf{y} \rVert$.
 :::
 
 ::: exercise exr:rn-equality-triangle {level=3}

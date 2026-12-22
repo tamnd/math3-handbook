@@ -18,7 +18,7 @@ Các nhân tử của Chương 12 là các hàm của $-\Delta$, đọc qua bi�
 
 ## N13 Giải tích điều hòa
 
-Mục 6.6 đã gặp biến đổi Hilbert, và Mục 6.7 gặp biến đổi trên $L^p$. Chương 2 đã dùng hàm cực đại của N6 cho các trung bình của một chuỗi Fourier. N13 chứng minh các chặn đứng sau những công cụ này: bất đẳng thức cực đại, các định lý nội suy của Riesz-Thorin và Marcinkiewicz, và bất đẳng thức Hausdorff-Young. Cột mốc của nó là định lý của Calderón và Zygmund, nói rằng biến đổi Hilbert và các biến đổi họ hàng của nó bị chặn trên $L^p(\mathbb{R}^n)$ với $1 < p < \infty$. Nó cũng xét định lý Carleson, mà sách này phát biểu không chứng minh.
+Mục 6.6 đã gặp biến đổi Hilbert, và Mục 6.7 gặp biến đổi trên $L^p$. Chương 2 đã dùng hàm cực đại của N6 cho các trung bình của một chuỗi Fourier. N13 chứng minh các cận đứng sau những công cụ này: bất đẳng thức cực đại, các định lý nội suy của Riesz-Thorin và Marcinkiewicz, và bất đẳng thức Hausdorff-Young. Cột mốc của nó là định lý của Calderón và Zygmund, nói rằng biến đổi Hilbert và các biến đổi họ hàng của nó bị chặn trên $L^p(\mathbb{R}^n)$ với $1 < p < \infty$. Nó cũng xét định lý Carleson, mà sách này phát biểu không chứng minh.
 
 ## N23 Hàm đặc biệt, tiệm cận và xấp xỉ
 

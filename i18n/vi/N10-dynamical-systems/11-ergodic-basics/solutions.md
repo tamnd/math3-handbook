@@ -160,6 +160,6 @@ $$ \Bigl| \frac1N \sum_{n \le N} u_n \Bigr|^2 \le \frac{C}{H} + \frac{C}{H} \sum
 :::
 
 ::: solution exr:erg-birkhoff-paper
-1. Các chuyển động hồi quy của Birkhoff là các điểm hồi quy đều của phần 3 của @exr:erg-recurrence-proofs. Mỗi điểm như vậy nằm trong một tập cực tiểu, là bao đóng quỹ đạo của nó. @def:erg-recurrent đòi hỏi ít hơn: chỉ cần quỹ đạo quay lại gần điểm xuất phát, không có chặn cho các khoảng cách.
+1. Các chuyển động hồi quy của Birkhoff là các điểm hồi quy đều của phần 3 của @exr:erg-recurrence-proofs. Mỗi điểm như vậy nằm trong một tập cực tiểu, là bao đóng quỹ đạo của nó. @def:erg-recurrent đòi hỏi ít hơn: chỉ cần quỹ đạo quay lại gần điểm xuất phát, không có cận cho các khoảng cách.
 2. Birkhoff chuyển sang các tập đóng bất biến nhỏ hơn chừng nào còn làm được, và tính đếm được của một cơ sở làm cho quá trình dừng lại. Phần 1 sắp xếp cùng ý tưởng đó thành một dãy đánh chỉ số theo cơ sở. Bổ đề Zorn thay nó bằng một phần tử cực đại.
 :::

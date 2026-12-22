@@ -90,7 +90,7 @@ Nghiệm trên có $u(\tfrac12) = 4.0915$. Phương pháp Newton tìm được n
 Một phương pháp đơn giản hơn giữ một ma trận cho mọi bước, như chứng minh của định lý hàm ngược. Phép lặp điểm bất động $T u_{k+1} = \lambda e^{u_k}$, trong đó $T$ là ma trận của sai phân cấp hai, là một ánh xạ co gần nghiệm dưới. @fig:bder-quadratic so sánh nó với phương pháp Newton. Sai số của nó giảm theo thừa số $0.1145$ sau mỗi bước, nên nó cần khoảng mười lăm bước để đạt tới mức sai số làm tròn, mức mà phương pháp Newton đạt được trong ba bước. Nó chỉ tìm được nghiệm dưới, vì nó không là ánh xạ co gần nghiệm trên.
 
 ::: figure fig:bder-quadratic {fig=n3-bder-quadratic width=0.62}
-Các sai số $\max_i |u_k(x_i) - u(x_i)|$ đối với nghiệm dưới, từ $u_0 = 0$, trên thang logarit. Phương pháp Newton (chấm) có các sai số $0.1405$, $1.0 \cdot 10^{-3}$ và $6.0 \cdot 10^{-8}$, rồi đạt tới mức sai số làm tròn. Phép lặp điểm bất động (ô vuông) thu thêm khoảng một chữ số mỗi bước, với tỉ số $0.1145$.
+Các sai số $\max_i |u_k(x_i) - u(x_i)|$ đối với nghiệm dưới, từ $u_0 = 0$, trên thang lôgarit. Phương pháp Newton (chấm) có các sai số $0.1405$, $1.0 \cdot 10^{-3}$ và $6.0 \cdot 10^{-8}$, rồi đạt tới mức sai số làm tròn. Phép lặp điểm bất động (ô vuông) thu thêm khoảng một chữ số mỗi bước, với tỉ số $0.1145$.
 :::
 
 ::: check chk:bder-newton

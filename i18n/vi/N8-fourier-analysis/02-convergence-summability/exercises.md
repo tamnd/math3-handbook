@@ -47,7 +47,7 @@ Với chuỗi $\sum_{n \ge 0} (-1)^n n$, chứng minh rằng $s_{2k} = k$ và $s
 Đặt $T_N = 2 F_{2N+1} - F_N$, nhân de la Vallée Poussin.
 
 1. Chứng minh rằng $\hat T_N(n) = 1$ với $|n| \le N + 1$, nên $T_N * P = P$ với mọi đa thức lượng giác $P$ bậc không quá $N + 1$.
-2. Chứng minh rằng $(T_N)$ là một dãy nhân tốt với chặn $A = 3$, mặc dù $T_N$ nhận giá trị âm.
+2. Chứng minh rằng $(T_N)$ là một dãy nhân tốt với cận $A = 3$, mặc dù $T_N$ nhận giá trị âm.
 3. Cho $f$ liên tục và $P$ bậc không quá $N$. Chứng minh rằng $\lVert T_N * f - f \rVert_\infty \le 4 \lVert f - P \rVert_\infty$.
 :::
 
@@ -102,7 +102,7 @@ Du Bois-Reymond đã tìm ra một hàm liên tục có chuỗi Fourier phân k�
 :::
 
 ::: exercise exr:fejr-gibbs-compute {level=2 compute=true}
-Dùng @alg:fejr-gibbs để tính giá trị lớn nhất của $S_N w$ trên $(0, \pi)$ với $N = 9$, $99$ và $999$, và điểm đạt giá trị đó. Kiểm tra các giá trị $1.18233$, $1.17901$ và $1.17898$ và các điểm $\frac{\pi}{N + 1}$. Sau đó tính $\frac{2}{\pi} \operatorname{Si}(\pi)$ bằng quy tắc Simpson, và ước lượng các đỉnh tiến tới giá trị đó nhanh đến mức nào.
+Dùng @alg:fejr-gibbs để tính giá trị lớn nhất của $S_N w$ trên $(0, \pi)$ với $N = 9$, $99$ và $999$, và điểm đạt giá trị đó. Kiểm tra các giá trị $1.18233$, $1.17901$ và $1.17898$ và các điểm $\frac{\pi}{N + 1}$. Sau đó tính $\frac{2}{\pi} \operatorname{Si}(\pi)$ bằng công thức Simpson, và ước lượng các đỉnh tiến tới giá trị đó nhanh đến mức nào.
 :::
 
 ::: exercise exr:fejr-lean-summable {level=2 lean=true}

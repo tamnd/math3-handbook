@@ -1939,7 +1939,7 @@ N7 Chapter 1 (normed and Banach spaces) chose these words. The registry gives kh
 | gap (between two functions), largest gap, root mean square gap | độ chênh, độ chênh lớn nhất, độ chênh căn trung bình bình phương |
 | right shift, multiplication operator | phép dịch phải, toán tử nhân |
 | running operators (of the book) | các toán tử được dùng xuyên suốt |
-| metric completion, tail bound | bổ sung đầy đủ mêtric, chặn phần đuôi |
+| metric completion, tail bound | bổ sung đầy đủ mêtric, cận phần đuôi |
 | the choice in a class | cách chọn đại diện trong một lớp |
 | compact ball theorem | định lý hình cầu compact |
 | infimum, span | cận dưới đúng, bao tuyến tính |
@@ -3417,7 +3417,7 @@ N9 Chapter 10 (conservation laws) chose these words. The registry gives luật b
 |---|---|
 | weak solution; jump; fan; breaking time | nghiệm yếu; bước nhảy; quạt; thời điểm vỡ |
 | strictly convex; uniformly convex; strictly concave | lồi ngặt; lồi đều; lõm ngặt |
-| contraction theorem; doubling variables; one-sided bound | định lý co; nhân đôi biến; chặn một phía |
+| contraction theorem; doubling variables; one-sided bound | định lý co; nhân đôi biến; cận một phía |
 | viscosity; vanishing viscosity; traveling wave; N-wave | độ nhớt; độ nhớt triệt tiêu; sóng chạy; sóng N |
 | conservative scheme; monotone scheme; cell; chord | lược đồ bảo toàn; lược đồ đơn điệu; ô; dây cung |
 | traffic flow; traffic light; queue; density | dòng giao thông; đèn giao thông; hàng xe; mật độ |

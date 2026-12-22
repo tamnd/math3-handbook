@@ -80,7 +80,7 @@ func update(a, b, h float64) float64 {
 }
 ```
 
-Mỗi giá trị chỉ phụ thuộc vào các điểm kề có giá trị nhỏ hơn, nên thông tin chạy dọc theo các đường đặc trưng. Một lượt quét với các chỉ số tăng dần mang thông tin dọc theo mọi đường đặc trưng đi lên và sang phải, chỉ trong một lần đi qua. Bốn thứ tự phục vụ bốn góc phần tư của các hướng. Zhao đã chứng minh sự hội tụ và các chặn sai số [@zhao2005].
+Mỗi giá trị chỉ phụ thuộc vào các điểm kề có giá trị nhỏ hơn, nên thông tin chạy dọc theo các đường đặc trưng. Một lượt quét với các chỉ số tăng dần mang thông tin dọc theo mọi đường đặc trưng đi lên và sang phải, chỉ trong một lần đi qua. Bốn thứ tự phục vụ bốn góc phần tư của các hướng. Zhao đã chứng minh sự hội tụ và các cận sai số [@zhao2005].
 
 Với một nguồn tại tâm của hình vuông đơn vị, một vòng gồm bốn lượt quét cho các giá trị cuối cùng. Các sai số lớn nhất với $h = \frac{1}{40}, \frac{1}{80}, \frac{1}{160}, \frac{1}{320}$ là $0.0256$, $0.0155$, $0.0092$ và $0.0053$. Tỉ số giữa sai số và $h|\log h|$ nằm giữa $0.27$ và $0.30$. Lôgarit đến từ nguồn, nơi các đạo hàm cấp hai của khoảng cách có cấp $\frac1r$.
 

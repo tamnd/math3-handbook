@@ -31,7 +31,7 @@ Cho $F(t) = \int_0^\infty e^{-t x^2} \, dx = \frac12 \sqrt{\pi / t}$ với $t > 
 :::
 
 ::: exercise exr:mct-fatou-strict {level=2}
-Cho $f_n = 1 + \mathbf{1}_{[0, 1/2]}$ khi $n$ chẵn và $f_n = 1 + \mathbf{1}_{(1/2, 1]}$ khi $n$ lẻ, trên $[0, 1]$. Tìm $\liminf_n f_n$, và chứng minh rằng bất đẳng thức Fatou là chặt. Có dãy $f_n \ge 0$ nào với $\int \liminf_n f_n = 1$ và $\liminf_n \int f_n = \infty$ không?
+Cho $f_n = 1 + \mathbf{1}_{[0, 1/2]}$ khi $n$ chẵn và $f_n = 1 + \mathbf{1}_{(1/2, 1]}$ khi $n$ lẻ, trên $[0, 1]$. Tìm $\liminf_n f_n$, và chứng minh rằng bất đẳng thức Fatou là ngặt. Có dãy $f_n \ge 0$ nào với $\int \liminf_n f_n = 1$ và $\liminf_n \int f_n = \infty$ không?
 :::
 
 ::: exercise exr:mct-density-chain {level=2}
@@ -43,7 +43,7 @@ Cho $a_{n, k}$ là các số với $a_{n, k} \to a_k$ khi $n \to \infty$ với m
 :::
 
 ::: exercise exr:mct-second-dream {level=2 compute=true}
-Chứng minh rằng $\int_0^1 x^x \, dx = \sum_{n=1}^{\infty} (-1)^{n + 1} n^{-n}$ bằng @cor:mct-series-signed. Sau đó tìm tổng tới tám chữ số bằng các tổng riêng và chặn sai số của một chuỗi đan dấu.
+Chứng minh rằng $\int_0^1 x^x \, dx = \sum_{n=1}^{\infty} (-1)^{n + 1} n^{-n}$ bằng @cor:mct-series-signed. Sau đó tìm tổng tới tám chữ số bằng các tổng riêng và cận sai số của một chuỗi đan dấu.
 :::
 
 ::: exercise exr:mct-lean {level=2 lean=true}

@@ -53,7 +53,7 @@ Tập $C$ là hợp của các đồ thị của $\pm\sqrt{2(e - V(x))}$ trên $
 Vì $V'(a) < 0 < V'(b)$, ta có $V > e$ ngay bên trái $a$ và ngay bên phải $b$. Vậy có một $\eta > 0$ sao cho tập mức $E = e$ gặp dải $(a - \eta, b + \eta) \times \mathbb{R}$ đúng tại $C$. Một nghiệm xuất phát trên $C$ ở lại trong tập mức, và theo tính liên tục nó không thể nhảy từ $C$ sang một phần khác của tập mức. Vậy $C$ bất biến, và vì $C$ compact, @thm:exu-blowup cho thấy nghiệm với $(x(0), y(0)) = (a, 0)$ tồn tại với mọi thời gian. Tại $t = 0$ ta có $y' = -V'(a) > 0$, nên $y > 0$ trên một khoảng $(0, t^*)$, mà ta lấy cực đại. Trên khoảng đó $x$ tăng, và $x' = \sqrt{2(e - V(x))}$. Tách biến cho $t = \int_a^{x(t)} ds / \sqrt{2(e - V(s))} \le \tau$ với $0 < t < t^*$. Vậy $t^*$ hữu hạn, $y(t^*) = 0$, và $x(t^*) = b$ vì $x$ đã tăng từ $a$. Khi đó $t^* = \tau$. Tại $(b, 0)$ lực $-V'(b)$ âm, và cùng lập luận trên nửa dưới của $C$ đưa nghiệm trở lại $(a, 0)$ tại thời điểm $2\tau$. Vậy nghiệm trở lại điểm xuất phát, nó tuần hoàn với chu kỳ $2\tau$ theo @exr:exu-periodic, và quỹ đạo của nó đi qua mọi điểm của cả hai nửa của $C$.
 :::
 
-Điều này chứng minh khẳng định của Chương 3 cho các đường mức đóng của một hệ bảo toàn, và @sec:phpl-index chứng minh nó cho mọi tích phân đầu. Một cực tiểu chặt của $V$ cho cả một họ các đường cong như vậy.
+Điều này chứng minh khẳng định của Chương 3 cho các đường mức đóng của một hệ bảo toàn, và @sec:phpl-index chứng minh nó cho mọi tích phân đầu. Một cực tiểu ngặt của $V$ cho cả một họ các đường cong như vậy.
 
 ::: corollary cor:phpl-minimum (Một cực tiểu của thế năng là một tâm)
 Cho $V'(c) = 0$ và $V''(c) > 0$. Khi đó $(c, 0)$ có một lân cận trong đó mọi quỹ đạo khác $(c, 0)$ là một quỹ đạo đóng bao quanh $(c, 0)$.

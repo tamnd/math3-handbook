@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:orb-squaring-orbits
-Ta có $f^n(x) = x^{2^n}$. Các điểm $0$ và $1$ là điểm bất động, và $-1$ là điểm cuối cùng bất động, vì $f(-1) = 1$. Với $0 < |x| < 1$, quỹ đạo giảm tới $0$ từ bước đầu tiên trở đi và không bao giờ đạt tới nó, nên $x$ không cuối cùng tuần hoàn và $\omega(x) = \{ 0 \}$. Với $|x| > 1$ quỹ đạo tăng tới $\infty$, và $\omega(x)$ là tập rỗng. Các số âm không có tạo ảnh, $0$ có một tạo ảnh $0$, và mỗi $y > 0$ có hai tạo ảnh $\pm \sqrt y$.
+Ta có $f^n(x) = x^{2^n}$. Các điểm $0$ và $1$ là điểm bất động, và $-1$ là điểm cuối cùng bất động, vì $f(-1) = 1$. Với $0 < |x| < 1$, quỹ đạo giảm tới $0$ từ bước đầu tiên trở đi và không bao giờ đạt tới nó, nên $x$ không cuối cùng tuần hoàn và $\omega(x) = \{ 0 \}$. Với $|x| > 1$ quỹ đạo tăng tới $\infty$, và $\omega(x)$ là tập rỗng. Các số âm không có nghịch ảnh, $0$ có một nghịch ảnh $0$, và mỗi $y > 0$ có hai nghịch ảnh $\pm \sqrt y$.
 :::
 
 ::: solution exr:orb-quadratic-minus-one

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Gần một điểm bất thường cô lập, một hàm chỉnh hình có một chuỗi Laurent, và tích phân của hàm trên một đường tròn nhỏ quanh điểm đó chỉ giữ lại một hệ số của chuỗi, hệ số của $1/(z - a)$. Số này là thặng dư. Định lý thặng dư nói rằng tích phân dọc một đường cong đóng bằng $2\pi i$ nhân với tổng các thặng dư bên trong, mỗi thặng dư được đếm với chỉ số của đường cong. Như vậy một tích phân trở thành một tổng của vài số được tìm bằng đại số.
+Gần một điểm kỳ dị cô lập, một hàm chỉnh hình có một chuỗi Laurent, và tích phân của hàm trên một đường tròn nhỏ quanh điểm đó chỉ giữ lại một hệ số của chuỗi, hệ số của $1/(z - a)$. Số này là thặng dư. Định lý thặng dư nói rằng tích phân dọc một đường cong đóng bằng $2\pi i$ nhân với tổng các thặng dư bên trong, mỗi thặng dư được đếm với chỉ số của đường cong. Như vậy một tích phân trở thành một tổng của vài số được tìm bằng đại số.
 
 Định lý là một công cụ cho các tích phân thực và các tổng mà các phương pháp của N1 không với tới được. @fig:res-opening cho thấy ví dụ đầu tiên. Tích phân của $1/(1 + x^4)$ trên đường thẳng thực được khép lại bằng một nửa đường tròn lớn, nửa đường tròn này chứa hai trong bốn cực điểm. Tích phân trên nửa đường tròn dần tới $0$, và hai thặng dư cho ra $\pi/\sqrt2$.
 
@@ -22,7 +22,7 @@ Chương trình của chương tính các thặng dư bằng công thức hình 
 
 Sau chương này bạn có thể:
 
-- tính thặng dư tại các cực điểm đơn, tại các cực điểm cấp cao hơn và tại vô cùng;
+- tính thặng dư tại các cực điểm đơn, tại các cực điểm cấp cao hơn và ở vô cực;
 - phát biểu và chứng minh định lý thặng dư, và tính các tích phân dọc đường cong đóng từ các thặng dư;
 - tính các tích phân lượng giác, tích phân của hàm hữu tỉ và tích phân Fourier trên đường thẳng, với các ước lượng làm cho các cung phụ triệt tiêu;
 - dùng các chu tuyến có vết lõm và chu tuyến lỗ khóa cho các cực điểm trên đường thẳng, cho các lũy thừa và lôgarit;

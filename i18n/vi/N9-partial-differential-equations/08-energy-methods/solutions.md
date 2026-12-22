@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:pne-backward
 1. Ta có $y = \frac12 e^{-2\pi^2 t}$, $y' = -\pi^2 e^{-2\pi^2 t}$ và $y'' = 2\pi^4 e^{-2\pi^2 t}$. Vậy $(y')^2 = \pi^4 e^{-4\pi^2 t} = y \, y''$, xảy ra dấu bằng.
 2. Có. Khi đó $\partial_\nu w = 0$ trên $\partial U$, và mọi tích phân trên biên lại bằng $0$.
-3. Chặn là $\delta^{t}$. Tại $t = \frac12$ chặn bằng $10^{-3}$, và tại $t = \frac{1}{10}$ chặn bằng $10^{-0.6} = 0.25$.
+3. Cận là $\delta^{t}$. Tại $t = \frac12$ cận bằng $10^{-3}$, và tại $t = \frac{1}{10}$ cận bằng $10^{-0.6} = 0.25$.
 :::
 
 ::: answer chk:pne-damping
@@ -59,7 +59,7 @@ reviewed_by: ""
 ::: answer chk:pne-schemes
 1. Tích đó là $\lVert U^{k+1} - U^k \rVert^2 = -\frac\mu2 \langle D(U^{k+1} + U^k), D(U^{k+1} - U^k) \rangle = \frac\mu2 \big( \lVert DU^k \rVert^2 - \lVert DU^{k+1} \rVert^2 \big)$, và nó không nhỏ hơn $0$.
 2. Ta có $s = \sin^2 \frac{19\pi}{40} = 0.99384$, nên thừa số là $\frac{1 - 19.877}{1 + 19.877} = -0.904$.
-3. Với $V = U_1^k$ và $W = U_1^{k+1}$, năng lượng là $\frac{\delta}{2\tau^2} \big( (W - V)^2 + 2\lambda^2 VW \big) = \frac{\delta}{2\tau^2} \big( V^2 + W^2 - 2(1 - \lambda^2) VW \big)$. Biểu thức này dương khi và chỉ khi $|1 - \lambda^2| < 1$, tức là khi $\lambda < \sqrt2$. Trên một lưới mịn, chặn này tiến gần tới $1$.
+3. Với $V = U_1^k$ và $W = U_1^{k+1}$, năng lượng là $\frac{\delta}{2\tau^2} \big( (W - V)^2 + 2\lambda^2 VW \big) = \frac{\delta}{2\tau^2} \big( V^2 + W^2 - 2(1 - \lambda^2) VW \big)$. Biểu thức này dương khi và chỉ khi $|1 - \lambda^2| < 1$, tức là khi $\lambda < \sqrt2$. Trên một lưới mịn, cận này tiến gần tới $1$.
 :::
 
 ::: answer chk:pne-n11-link
@@ -94,7 +94,7 @@ Hiệu $w$ có $\Delta w = 0$ và $\partial_\nu w = -aw$ trên $\partial U$. The
 :::
 
 ::: solution exr:pne-heat-decay
-Đặt $y(t) = \lVert u(\cdot, t) \rVert^2$ và $D(t) = D(u(\cdot, t))$. Khi $t > 0$, @eq:pne-heat-energy cho $y' = -2D$. Hàm $u(\cdot, t)$ thuộc lớp $C^2$ trên $\bar U$ và bằng $0$ trên $\partial U$, nên nó thuộc $V(U)$ theo @prop:psv-classical. Gọi $c_k$ là các hệ số của nó theo các hàm riêng $\varphi_k$. Khi đó $D = \sum \lambda_k c_k^2 \ge \lambda_1 y$ theo @thm:psv-eigenfunctions. Vậy $(e^{2\lambda_1 t} y)' \le 0$ trên $(0, T]$. Vì $u$ liên tục trên tập compact $\bar U \times [0, T]$, hàm $y$ liên tục tại $0$ với $y(0) = \lVert g \rVert^2$. Điều này cho chặn thứ nhất.
+Đặt $y(t) = \lVert u(\cdot, t) \rVert^2$ và $D(t) = D(u(\cdot, t))$. Khi $t > 0$, @eq:pne-heat-energy cho $y' = -2D$. Hàm $u(\cdot, t)$ thuộc lớp $C^2$ trên $\bar U$ và bằng $0$ trên $\partial U$, nên nó thuộc $V(U)$ theo @prop:psv-classical. Gọi $c_k$ là các hệ số của nó theo các hàm riêng $\varphi_k$. Khi đó $D = \sum \lambda_k c_k^2 \ge \lambda_1 y$ theo @thm:psv-eigenfunctions. Vậy $(e^{2\lambda_1 t} y)' \le 0$ trên $(0, T]$. Vì $u$ liên tục trên tập compact $\bar U \times [0, T]$, hàm $y$ liên tục tại $0$ với $y(0) = \lVert g \rVert^2$. Điều này cho cận thứ nhất.
 
 Khi $t > 0$ ta có $u_t = 0$ trên $\partial U$. Theo @eq:pne-by-ut, $D' = -2 \int_U u_t \, \Delta u \, dx = -2 \int_U u_t^2 \, dx \le 0$. Với $0 < \varepsilon < t$, điều này cho @eq:pne-heat-balance, nên $2(t - \varepsilon) D(t) \le y(\varepsilon) \le \lVert g \rVert^2$. Cho $\varepsilon \to 0$.
 :::
@@ -161,11 +161,11 @@ Vậy các gradient tạo thành một dãy Cauchy theo trung bình bình phươ
 :::
 
 ::: solution exr:pne-friedrichs-lewy
-*Phần 1.* Ta có $2u_t (u_{tt} - u_{xx}) = (u_t^2 + u_x^2)_t - (2u_t u_x)_x$. Miền $G$ nằm giữa đồ thị của $\varphi$ và đồ thị của $t_1 - |x - x_1|$, và vì $|\varphi'| < 1$, mỗi đường thẳng qua $P$ cắt đồ thị đúng một lần. Theo định lý Green (@thm:green-general), với pháp tuyến ngoài $(\nu_x, \nu_t)$,
+*Phần 1.* Ta có $2u_t (u_{tt} - u_{xx}) = (u_t^2 + u_x^2)_t - (2u_t u_x)_x$. Miền $G$ nằm giữa đồ thị của $\varphi$ và đồ thị của $t_1 - |x - x_1|$, và vì $|\varphi'| < 1$, mỗi đường thẳng qua $P$ cắt đồ thị đúng một lần. Theo định lý Green (@thm:green-general), với pháp tuyến hướng ra ngoài $(\nu_x, \nu_t)$,
 $$ 0 = \int_{\partial G} \big( (u_t^2 + u_x^2) \, \nu_t - 2u_t u_x \, \nu_x \big) \, dS . $$
 Trên đồ thị $u = 0$, nên đạo hàm của $u$ dọc theo đồ thị là $u_x + \varphi' u_t = 0$. Cùng với $u_t = 0$, ta được $u_x = 0$, và phần này của tích phân bằng $0$. Trên đường thẳng bên trái, pháp tuyến là $\frac{1}{\sqrt2} (-1, 1)$ và hàm dưới dấu tích phân là $\frac{1}{\sqrt2} (u_t + u_x)^2$. Trên đường thẳng bên phải, hàm đó là $\frac{1}{\sqrt2} (u_t - u_x)^2$. Vậy $u_t + u_x = 0$ trên đường thẳng bên trái. Đây là đạo hàm của $u$ theo hướng $(1, 1)$ của đường thẳng đó. Vậy $u$ là hằng số trên đường thẳng này, và $u(P) = 0$.
 
-*Phần 2.* Đặt $I_t = (x_0 - t_0 + t, x_0 + t_0 - t)$ và $e(t) = \frac12 \int_{I_t} (u_t^2 + u_x^2 + u^2) \, dx$. Như trong @exr:pne-cubic, các số hạng tại hai đầu không lớn hơn $0$. Gọi $M$ là một chặn trên của $|\alpha|$, $|\beta|$ và $|\gamma|$. Khi đó
+*Phần 2.* Đặt $I_t = (x_0 - t_0 + t, x_0 + t_0 - t)$ và $e(t) = \frac12 \int_{I_t} (u_t^2 + u_x^2 + u^2) \, dx$. Như trong @exr:pne-cubic, các số hạng tại hai đầu không lớn hơn $0$. Gọi $M$ là một cận trên của $|\alpha|$, $|\beta|$ và $|\gamma|$. Khi đó
 $$ e'(t) \le \int_{I_t} u_t \, (\alpha u_t + \beta u_x + \gamma u + u) \, dx \le (3M + 1) \int_{I_t} (u_t^2 + u_x^2 + u^2) \, dx = (6M + 2) \, e(t) . $$
 Vì $e(0) = 0$, suy ra $e = 0$, và $u = 0$ trong tam giác.
 :::

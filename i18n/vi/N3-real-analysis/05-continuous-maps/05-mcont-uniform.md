@@ -107,7 +107,7 @@ Cho $f \colon X \to Y$.
 ::: example ex:mcont-sqrt-modulus (Môđun của hàm căn bậc hai)
 Cho $f(x) = \sqrt{x}$ trên $[0, 1]$, và cho $0 \le \delta \le 1$. Hiệu $\sqrt{a + \delta} - \sqrt{a} = \delta / (\sqrt{a + \delta} + \sqrt{a})$ giảm khi $a$ tăng. Vậy độ thay đổi lớn nhất trên một bước có độ dài nhiều nhất là $\delta$ xảy ra tại $a = 0$, và
 $$ \omega_f(\delta) = \sqrt{\delta} . $$
-Môđun này dần tới $0$, và nó nhiều nhất là $\delta^{1/2}$, nhưng không có chặn $L\delta$ nào đúng với $\delta$ nhỏ. @fig:mcont-sqrt-modulus cho thấy hai bước.
+Môđun này dần tới $0$, và nó nhiều nhất là $\delta^{1/2}$, nhưng không có cận $L\delta$ nào đúng với $\delta$ nhỏ. @fig:mcont-sqrt-modulus cho thấy hai bước.
 :::
 
 ::: figure fig:mcont-sqrt-modulus {fig=n3-mcont-sqrt-modulus width=0.6}

@@ -54,7 +54,7 @@ Với sóng răng cưa, N7 đã tìm được $\hat f(0) = 0$ và $\hat f(n) = (
 
 ## Tính các hệ số
 
-Lấy $M$ điểm $\theta_j = 2\pi j / M$, $j = 0, \dots, M - 1$, và thay tích phân trên $[0, 2\pi]$ bằng quy tắc hình thang. Với một hàm tuần hoàn, hai giá trị ở hai đầu của quy tắc bằng nhau, và quy tắc trở thành trung bình của các mẫu:
+Lấy $M$ điểm $\theta_j = 2\pi j / M$, $j = 0, \dots, M - 1$, và thay tích phân trên $[0, 2\pi]$ bằng công thức hình thang. Với một hàm tuần hoàn, hai giá trị ở hai đầu của quy tắc bằng nhau, và quy tắc trở thành trung bình của các mẫu:
 $$ c_n = \frac{1}{M} \sum_{j = 0}^{M - 1} f(\theta_j) e^{-i n \theta_j} . $$ {#eq:fser-trapezoid}
 Đây là biến đổi Fourier rời rạc của A2. Với cách chuẩn hóa của nó, $X_k = \frac{1}{\sqrt M} \sum_j x_j e^{-2\pi i j k / M}$ (@alg:cip-dft), vectơ mẫu $x_j = f(\theta_j)$ cho $c_n = X_n / \sqrt M$ và $c_{-n} = X_{M - n} / \sqrt M$ với $0 < n < M$.
 

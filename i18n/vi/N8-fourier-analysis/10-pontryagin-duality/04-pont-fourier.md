@@ -20,7 +20,7 @@ Cho $f \in L^1(G)$. Khi đó $\hat f$ liên tục trên $\hat G$ với $|\hat f|
 :::
 
 ::: proof
-Chặn trên đúng vì $|\chi| = 1$, và tính liên tục là phần 2 của @prop:pont-gelfand. Cho $D = \hat G \cup \{0\}$ là tập compact theo tôpô yếu-sao trong chứng minh của phần 3. Trên đó $\varphi \mapsto \varphi(f)$ liên tục, với giá trị $0$ tại $\varphi = 0$. Vậy $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$ đóng trong $D$, do đó compact, và nó nằm trong $\hat G$.
+Cận trên đúng vì $|\chi| = 1$, và tính liên tục là phần 2 của @prop:pont-gelfand. Cho $D = \hat G \cup \{0\}$ là tập compact theo tôpô yếu-sao trong chứng minh của phần 3. Trên đó $\varphi \mapsto \varphi(f)$ liên tục, với giá trị $0$ tại $\varphi = 0$. Vậy $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$ đóng trong $D$, do đó compact, và nó nằm trong $\hat G$.
 :::
 
 Trên $\mathbb{R}^n$ và trên $\mathbb{T}$ đây là bổ đề của các Chương 5 và 1, được chứng minh ở đây mà không dùng hàm trơn. Trên $\mathbb{Z}$ nó chỉ nói rằng $\hat f$ liên tục, vì $\hat{\mathbb{Z}}$ là compact.

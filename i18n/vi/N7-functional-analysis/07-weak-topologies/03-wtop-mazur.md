@@ -69,7 +69,7 @@ Nói riêng, nếu $x_n \rightharpoonup x$ thì $\lVert x \rVert \le \liminf_n \
 Tập trong phần 1 lồi, vì $\varphi$ lồi, và nó đóng theo chuẩn, vì $\varphi$ liên tục và $A$ đóng. Vậy nó đóng yếu theo @thm:wtop-mazur. Với phần 2, $A$ đóng yếu, nên $x \in A$. Đặt $L = \liminf_n \varphi(x_n)$ và giả sử $\varphi(x) > L$. Chọn $c$ với $L < c < \varphi(x)$. Có vô hạn $x_n$ nằm trong tập đóng yếu $\{ \varphi \le c \}$, và các $x_n$ này tạo thành một dãy con dần yếu tới $x$. Vậy $\varphi(x) \le c$, vô lý. Chuẩn là lồi và liên tục trên $A = X$.
 :::
 
-Bất đẳng thức có thể chặt: $e_n \rightharpoonup 0$ trong $\ell^2$, và $\lVert 0 \rVert = 0 < 1$. Một giới hạn yếu có thể mất chuẩn, nhưng không thể được thêm chuẩn. Trong một không gian Hilbert, sự mất mát này quyết định sự hội tụ theo chuẩn: nếu $x_n \rightharpoonup x$ và $\lVert x_n \rVert \to \lVert x \rVert$ thì $\lVert x_n - x \rVert \to 0$. @exr:wtop-norms chứng minh điều này, và chỉ ra rằng nó sai trong $c_0$.
+Bất đẳng thức có thể ngặt: $e_n \rightharpoonup 0$ trong $\ell^2$, và $\lVert 0 \rVert = 0 < 1$. Một giới hạn yếu có thể mất chuẩn, nhưng không thể được thêm chuẩn. Trong một không gian Hilbert, sự mất mát này quyết định sự hội tụ theo chuẩn: nếu $x_n \rightharpoonup x$ và $\lVert x_n \rVert \to \lVert x \rVert$ thì $\lVert x_n - x \rVert \to 0$. @exr:wtop-norms chứng minh điều này, và chỉ ra rằng nó sai trong $c_0$.
 
 ::: check chk:wtop-mazur
 1. Nửa không gian đóng $\{ x \in \ell^2 : x_1 + x_2 \le 1 \}$ có đóng yếu không? Mặt cầu đơn vị của $\ell^2$ có đóng yếu không?

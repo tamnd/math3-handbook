@@ -39,7 +39,7 @@ $$ \sum_{n \in \mathbb{Z}} |\hat f(n)| = 2 \hat f(0) = \frac{2}{2\pi} \int_{-\pi
 @fig:ltwo-holder so sánh các tổng riêng này với các tổng riêng của sóng vuông, vốn tăng như $\frac{2}{\pi} \log N$.
 
 ::: figure fig:ltwo-holder {fig=n8-ltwo-holder width=0.95}
-(a) Hàm $|\theta|^{0.6}$ trên $[-\pi, \pi]$, Hölder cấp $0.6$. (b) Các tổng riêng $\sum_{|n| \le N} |\hat f(n)|$ với $N$ tới $1000$, trên trục $N$ theo thang logarit. Với $|\theta|^{0.6}$, chúng tăng tới $\pi^{0.6}/0.8 \approx 2.4843$ (nét đứt). Với sóng vuông, chúng tăng không bị chặn, như $\frac{2}{\pi} \log N$.
+(a) Hàm $|\theta|^{0.6}$ trên $[-\pi, \pi]$, Hölder cấp $0.6$. (b) Các tổng riêng $\sum_{|n| \le N} |\hat f(n)|$ với $N$ tới $1000$, trên trục $N$ theo thang lôgarit. Với $|\theta|^{0.6}$, chúng tăng tới $\pi^{0.6}/0.8 \approx 2.4843$ (nét đứt). Với sóng vuông, chúng tăng không bị chặn, như $\frac{2}{\pi} \log N$.
 :::
 
 Đại số Wiener có một tính chất nghịch đảo mà Wiener đã chứng minh trong công trình của ông về các định lý Tauber [@wiener1932]. Nếu $\sum |\hat f(n)| < \infty$ và $f(\theta) \ne 0$ với mọi $\theta$, thì $1/f$ cũng có chuỗi Fourier hội tụ tuyệt đối. Đây là bổ đề Wiener. Các hệ số của $1/f$ không có công thức hữu hạn theo các $\hat f(n)$, nên không thể ước lượng trực tiếp. Chứng minh của Gelfand [@gelfand1941] tìm các iđêan tối đại của đại số Wiener, chính là các phép lấy giá trị tại điểm, và được trình bày ở Chương 11 của N7. @exr:ltwo-wiener-inverse kiểm tra bổ đề với $2 + \cos \theta$.

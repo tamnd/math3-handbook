@@ -60,11 +60,11 @@ reviewed_by: ""
 
 ::: solution exr:num-trapezoid-hand
 1. $T_2 = \tfrac{31}{40} = 0.775$, $T_4 = \tfrac{5323}{6800} \approx 0.782794$ và $S_4 = \tfrac{8011}{10200} \approx 0.785392$.
-2. Các sai số là $-1.04 \cdot 10^{-2}$, $-2.60 \cdot 10^{-3}$ và $-6.0 \cdot 10^{-6}$. Các chặn là $h^2/6 = \tfrac1{24} \approx 4.2 \cdot 10^{-2}$ cho $T_2$, $\tfrac1{96} \approx 1.0 \cdot 10^{-2}$ cho $T_4$, và $24 h^4/180 \approx 5.2 \cdot 10^{-4}$ cho $S_4$.
+2. Các sai số là $-1.04 \cdot 10^{-2}$, $-2.60 \cdot 10^{-3}$ và $-6.0 \cdot 10^{-6}$. Các cận là $h^2/6 = \tfrac1{24} \approx 4.2 \cdot 10^{-2}$ cho $T_2$, $\tfrac1{96} \approx 1.0 \cdot 10^{-2}$ cho $T_4$, và $24 h^4/180 \approx 5.2 \cdot 10^{-4}$ cho $S_4$.
 :::
 
 ::: solution exr:num-panels
-Với $1/x$ trên $[1, 3]$, $M_2 = 2$ và $M_4 = 24$. Chặn của công thức hình thang là $2 h^2 \cdot 2/12 = h^2/3$, và $h^2/3 \le 10^{-8}$ với $h = 2/n$ đòi hỏi $n^2 \ge 4/(3 \cdot 10^{-8})$, tức là $n \ge 11548$. Chặn của công thức Simpson là $2 h^4 \cdot 24/180 = 4h^4/15$, đòi hỏi $h \le 0.013916$, tức là $n \ge 144$.
+Với $1/x$ trên $[1, 3]$, $M_2 = 2$ và $M_4 = 24$. Cận của công thức hình thang là $2 h^2 \cdot 2/12 = h^2/3$, và $h^2/3 \le 10^{-8}$ với $h = 2/n$ đòi hỏi $n^2 \ge 4/(3 \cdot 10^{-8})$, tức là $n \ge 11548$. Cận của công thức Simpson là $2 h^4 \cdot 24/180 = 4h^4/15$, đòi hỏi $h \le 0.013916$, tức là $n \ge 144$.
 :::
 
 ::: solution exr:num-heron-newton
@@ -94,7 +94,7 @@ Với $1/x$ trên $[1, 3]$, $M_2 = 2$ và $M_4 = 24$. Chặn của công thức 
 :::
 
 ::: solution exr:num-simpson-sharp
-Với $h = 1$, $S_2 = \tfrac13 (1 + 0 + 1) = \tfrac23$ và $\int_{-1}^1 x^4\,dx = \tfrac25$, nên sai số là $\tfrac4{15}$. Chặn là $(b - a) h^4 M_4/180 = 2 \cdot 24/180 = \tfrac4{15}$.
+Với $h = 1$, $S_2 = \tfrac13 (1 + 0 + 1) = \tfrac23$ và $\int_{-1}^1 x^4\,dx = \tfrac25$, nên sai số là $\tfrac4{15}$. Cận là $(b - a) h^4 M_4/180 = 2 \cdot 24/180 = \tfrac4{15}$.
 :::
 
 ::: hint exr:num-double-root

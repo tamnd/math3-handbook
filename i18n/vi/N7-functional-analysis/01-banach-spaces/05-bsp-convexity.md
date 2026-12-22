@@ -12,17 +12,17 @@ Lấy $x = (1, 0)$ và $y = (0, 1)$ trong mặt phẳng. Với chuẩn $\lVert \
 Các mặt cầu đơn vị của $\lVert \cdot \rVert_1$ và $\lVert \cdot \rVert_2$ trong mặt phẳng, với $x = (1, 0)$, $y = (0, 1)$ và trung điểm $m = \frac12 (x + y)$ của chúng. Trong $\ell^1$, đoạn thẳng từ $x$ đến $y$ nằm trên mặt cầu. Trong $\ell^2$, trung điểm nằm bên trong hình cầu.
 :::
 
-::: definition def:bsp-uniformly-convex (Không gian lồi chặt và lồi đều)
+::: definition def:bsp-uniformly-convex (Không gian lồi ngặt và lồi đều)
 Cho $X$ là một không gian định chuẩn.
 
-1. $X$ là một **không gian lồi chặt** nếu $\lVert x \rVert = \lVert y \rVert = 1$ và $x \ne y$ kéo theo $\lVert \frac12 (x + y) \rVert < 1$.
+1. $X$ là một **không gian lồi ngặt** nếu $\lVert x \rVert = \lVert y \rVert = 1$ và $x \ne y$ kéo theo $\lVert \frac12 (x + y) \rVert < 1$.
 2. $X$ là **lồi đều** nếu với mỗi $\varepsilon \in (0, 2]$ có một $\delta > 0$ sao cho $\lVert x \rVert \le 1$, $\lVert y \rVert \le 1$ và $\lVert x - y \rVert \ge \varepsilon$ kéo theo $\lVert \frac12 (x + y) \rVert \le 1 - \delta$.
 :::
 
-Một không gian lồi đều thì lồi chặt: với các vectơ đơn vị $x \ne y$, lấy $\varepsilon = \lVert x - y \rVert$.
+Một không gian lồi đều thì lồi ngặt: với các vectơ đơn vị $x \ne y$, lấy $\varepsilon = \lVert x - y \rVert$.
 
 ::: proposition prop:bsp-not-strictly-convex (Mặt cầu đơn vị phẳng)
-Các không gian $\ell^1$, $\ell^\infty$, $c_0$, $C[0, 1]$ và $L^1[0, 1]$ không lồi chặt.
+Các không gian $\ell^1$, $\ell^\infty$, $c_0$, $C[0, 1]$ và $L^1[0, 1]$ không lồi ngặt.
 :::
 
 ::: proof
@@ -66,7 +66,7 @@ Thay $C$ bởi $C - x$; khi đó $x = 0$. Đặt $d = \inf_{z \in C} \lVert z \r
 
 1. Dãy $(c_n)$ là một dãy Cauchy. Cho $0 < \varepsilon \le 2$, và cho $\delta$ là số ứng với $\varepsilon/(d + 1)$ trong @def:bsp-uniformly-convex. Lấy $N$ với $\lVert c_n \rVert < \min(d + 1, d/(1 - \delta))$ khi $n \ge N$. Cho $m, n \ge N$ và $r = \max(\lVert c_m \rVert, \lVert c_n \rVert)$. Giả sử $\lVert c_m - c_n \rVert \ge \varepsilon$. Khi đó $c_m/r$ và $c_n/r$ nằm trong hình cầu đơn vị và cách nhau ít nhất $\varepsilon/r \ge \varepsilon/(d + 1)$. Vậy $\lVert \frac12 (c_m + c_n) \rVert \le r (1 - \delta) < d$. Nhưng $\frac12 (c_m + c_n) \in C$, vì $C$ lồi, và chuẩn của nó ít nhất là $d$. Vậy $\lVert c_m - c_n \rVert < \varepsilon$.
 2. $X$ đầy đủ và $C$ đóng, nên $c_n \to c \in C$, và $\lVert c \rVert = d$.
-3. Nếu $c' \in C$ cũng có $\lVert c' \rVert = d$ và $c' \ne c$, thì tính lồi chặt áp dụng cho $c/d$ và $c'/d$ cho $\lVert \frac12 (c + c') \rVert < d$, với $\frac12 (c + c') \in C$. Điều này không thể xảy ra, nên $c$ là duy nhất.
+3. Nếu $c' \in C$ cũng có $\lVert c' \rVert = d$ và $c' \ne c$, thì tính lồi ngặt áp dụng cho $c/d$ và $c'/d$ cho $\lVert \frac12 (c + c') \rVert < d$, với $\frac12 (c + c') \in C$. Điều này không thể xảy ra, nên $c$ là duy nhất.
 :::
 
 Với một không gian Hilbert $X$, đây là phần 1 của @thm:lsp-projection. Khi thiếu tính lồi đều, định lý không còn đúng. Trong mặt phẳng với $\lVert \cdot \rVert_1$, mỗi điểm $(t, t)$ với $0 \le t \le 1$ cách $(1, 0)$ một khoảng $1$, và vì thế là một điểm gần nó nhất trên đường thẳng đi qua $(1, 1)$ (@exr:bsp-l1-nearest). Trong $c_0$ ngay cả sự tồn tại cũng không còn đúng.

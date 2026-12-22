@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Các phần chính cho trước
 
-Một [[principal-part|phần chính]] tại một điểm $b$ là một tổng hữu hạn $\sum_{k=1}^{m} c_k (z - b)^{-k}$, một đa thức không có số hạng tự do theo $\frac{1}{z - b}$.
+Một [[principal-part|phần chính]] tại một điểm $b$ là một tổng hữu hạn $\sum_{k=1}^{m} c_k (z - b)^{-k}$, một đa thức không có hạng tử tự do theo $\frac{1}{z - b}$.
 
 ::: theorem thm:ent-mittag-leffler (Định lý Mittag-Leffler)
 Cho $b_1, b_2, \dots$ là các điểm phân biệt với $|b_n| \to \infty$, và cho $h_n(z)$ là một phần chính tại $b_n$ với mỗi $n$. Khi đó có các đa thức $q_n$ sao cho

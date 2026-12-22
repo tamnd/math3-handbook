@@ -39,7 +39,7 @@ Một dây có chiều dài $L$ được kéo tại điểm giữa lên độ ca
 :::
 
 ::: exercise exr:psv-trial-square {level=2}
-Hãy dùng $x(1 - x)y(1 - y)$ làm hàm thử nghiệm trên hình vuông đơn vị. Hãy so sánh chặn nhận được với $\lambda_1$. Từ đó suy ra chặn nào cho $\pi$?
+Hãy dùng $x(1 - x)y(1 - y)$ làm hàm thử nghiệm trên hình vuông đơn vị. Hãy so sánh cận nhận được với $\lambda_1$. Từ đó suy ra cận nào cho $\pi$?
 :::
 
 ::: exercise exr:psv-poincare {level=3}
@@ -73,7 +73,7 @@ Weyl làm việc với các toán tử tích phân, còn Courant với công th�
 
 1. Hãy chứng minh bất đẳng thức Weyl $\mu_{i+j-1}(T_1 + T_2) \le \mu_i(T_1) + \mu_j(T_2)$ với $i, j \ge 1$.
 2. Cho $k \mu_k(T_1) \to A$, $k \mu_k(T_2) \to 0$ và $k \mu_k(-T_2) \to 0$ khi $k \to \infty$. Hãy chứng tỏ rằng $k \mu_k(T_1 + T_2) \to A$. Vậy một thay đổi nhỏ của toán tử không làm thay đổi luật.
-3. Cho $U \subset \mathbb{R}^2$ bị chặn và mở. Giả sử với $0 < \rho \le 1$, diện tích của tập các điểm có khoảng cách đến $\partial U$ không quá $\rho$ không vượt quá $C_0 \rho$. Hãy chứng minh một chặn sai số kiểu chặn mà Courant tìm ra,
+3. Cho $U \subset \mathbb{R}^2$ bị chặn và mở. Giả sử với $0 < \rho \le 1$, diện tích của tập các điểm có khoảng cách đến $\partial U$ không quá $\rho$ không vượt quá $C_0 \rho$. Hãy chứng minh một cận sai số kiểu cận mà Courant tìm ra,
 $$ \Big| N(\lambda) - \frac{|U| \lambda}{4\pi} \Big| \le C \sqrt\lambda \log \lambda \qquad (\lambda \ge 2) . $$
 Hãy dùng các hình vuông lớn ở xa $\partial U$ và các hình vuông nhỏ ở gần nó, với các cạnh $1, \frac12, \frac14, \dots$ cho đến khoảng $\frac{1}{\sqrt\lambda}$.
 :::

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với một ánh xạ của một khoảng, entropy có thể đọc ra từ đồ thị của các bước lặp. Cho $f$ liên tục trên $[0, 1]$. Nó đơn điệu từng khúc nếu có các điểm $0 = c_0 < c_1 < \cdots < c_\ell = 1$ sao cho $f$ đơn điệu chặt trên mỗi $[c_{i-1}, c_i]$. Số $\ell$ nhỏ nhất như vậy là **số khúc** $\ell(f)$, và các khoảng đó là các khúc của $f$. @fig:chao-laps chỉ ra các bước lặp của ánh xạ logistic tại $\mu = 3.83$, với các số khúc $2, 4, 8, 14$.
+Với một ánh xạ của một khoảng, entropy có thể đọc ra từ đồ thị của các bước lặp. Cho $f$ liên tục trên $[0, 1]$. Nó đơn điệu từng khúc nếu có các điểm $0 = c_0 < c_1 < \cdots < c_\ell = 1$ sao cho $f$ đơn điệu ngặt trên mỗi $[c_{i-1}, c_i]$. Số $\ell$ nhỏ nhất như vậy là **số khúc** $\ell(f)$, và các khoảng đó là các khúc của $f$. @fig:chao-laps chỉ ra các bước lặp của ánh xạ logistic tại $\mu = 3.83$, với các số khúc $2, 4, 8, 14$.
 
 ::: figure fig:chao-laps {fig=n10-chao-laps panels=4 width=1.0}
 Đồ thị của $f, f^2, f^3, f^4$ với $f(x) = 3.83\, x(1 - x)$ trên $[0, 1]$, cùng đường chéo nét đứt, và các số khúc của chúng. Các bướu của $f^4$ có độ cao không đều. Một số khúc của $f^3$ có ảnh không chứa điểm ngoặt $\frac12$, nên $f^4$ không gấp chúng, và nó có $14$ khúc thay vì $16$.
@@ -26,7 +26,7 @@ Ta chứng minh rằng $h(f)$ không vượt quá giới hạn; bất đẳng th
 $$ \sum_{k=1}^{m-1} \bigl| f^i(x_{k+1}) - f^i(x_k) \bigr| \le 1 . $$
 Lấy tổng theo $i < n$ ta được nhiều nhất là $n$. Với mỗi $k$ có một số hạng với $i < n$ ít nhất bằng $\varepsilon$, vì $E$ là tập tách. Vậy $(m - 1) \varepsilon \le n$, và
 $$ s(n, \varepsilon) \le \ell(f^n) \Bigl( \frac{n}{\varepsilon} + 1 \Bigr) . $$
-Lấy logarit, chia cho $n$ và cho $n \to \infty$: thừa số $n/\varepsilon + 1$ không đóng góp gì.
+Lấy lôgarit, chia cho $n$ và cho $n \to \infty$: thừa số $n/\varepsilon + 1$ không đóng góp gì.
 :::
 
 Ánh xạ lều có $\ell(T^n) = 2^n$, nên $h(T) = \log 2$, và do đó $h(L) = \log 2$ theo @thm:chao-entropy-conjugacy. Với họ logistic, các số khúc được tính bằng cách theo dõi ảnh của mỗi khúc, như ở trên. Các ảnh là những khoảng có hai đầu nằm trên quỹ đạo của $c$ và trên quỹ đạo của các đầu mút của $[0, 1]$. Vậy chỉ có ít khoảng khác nhau xuất hiện, và mỗi khoảng được lưu một lần cùng với số khúc mà nó mang.

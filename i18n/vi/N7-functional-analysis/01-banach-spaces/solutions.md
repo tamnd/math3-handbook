@@ -15,13 +15,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsp-complete
-1. $\lVert u_k \rVert_\infty = 1/k!$ và $\sum 1/k! = e$, nên chuỗi hội tụ tuyệt đối. Chặn phần đuôi của @thm:nsp-absolute-series cho $\lVert e^x - s_n \rVert_\infty \le \sum_{k > n} 1/k! \le 2/(n + 1)!$, vì mỗi số hạng không vượt quá một nửa số hạng đứng trước nó.
+1. $\lVert u_k \rVert_\infty = 1/k!$ và $\sum 1/k! = e$, nên chuỗi hội tụ tuyệt đối. Cận phần đuôi của @thm:nsp-absolute-series cho $\lVert e^x - s_n \rVert_\infty \le \sum_{k > n} 1/k! \le 2/(n + 1)!$, vì mỗi số hạng không vượt quá một nửa số hạng đứng trước nó.
 2. Không. Các dãy $(1, \frac12, \dots, \frac1N, 0, \ldots)$ tạo thành một dãy Cauchy theo $\lVert \cdot \rVert_2$, vì $\sum_{k > n} 1/k^2 < 1/n$. Giới hạn $(1/k)$ của chúng trong $\ell^2$ không thuộc $c_{00}$, và cũng không thuộc $\ell^1$. Bổ sung đầy đủ là $\ell^2$, vì $c_{00}$ trù mật trong không gian Banach $\ell^2$: với $x \in \ell^2$ các phần đuôi $\sum_{k > n} |x_k|^2$ dần tới $0$.
-3. Với $K$ cố định, tổng theo $k \le K$ là hữu hạn, nên ta qua giới hạn $L \to \infty$ được theo từng số hạng, với các giới hạn $y_k - s^N_k$. Khi đó chặn đúng với mỗi $K$, và $K \to \infty$ là một giới hạn tăng. Theo thứ tự ngược lại, ta sẽ cần sự hội tụ trong $\ell^p$, chính là điều ta muốn chứng minh.
+3. Với $K$ cố định, tổng theo $k \le K$ là hữu hạn, nên ta qua giới hạn $L \to \infty$ được theo từng số hạng, với các giới hạn $y_k - s^N_k$. Khi đó cận đúng với mỗi $K$, và $K \to \infty$ là một giới hạn tăng. Theo thứ tự ngược lại, ta sẽ cần sự hội tụ trong $\ell^p$, chính là điều ta muốn chứng minh.
 :::
 
 ::: answer chk:bsp-finite-dim
-1. $a = 1$ và $b = \sqrt n$. Chặn $\lVert x \rVert_2 \le \lVert x \rVert_1$ là đẳng thức với $x = e_1$. Bất đẳng thức Cauchy-Schwarz cho $\lVert x \rVert_1 \le \sqrt n \, \lVert x \rVert_2$, với đẳng thức khi $x = (1, \dots, 1)$.
+1. $a = 1$ và $b = \sqrt n$. Cận $\lVert x \rVert_2 \le \lVert x \rVert_1$ là đẳng thức với $x = e_1$. Bất đẳng thức Cauchy-Schwarz cho $\lVert x \rVert_1 \le \sqrt n \, \lVert x \rVert_2$, với đẳng thức khi $x = (1, \dots, 1)$.
 2. $\lVert (1, 1) - t (2, 1) \rVert_1 = |1 - 2t| + |1 - t|$. Hàm này tuyến tính giữa các điểm gãy $t = \frac12$ và $t = 1$, với các giá trị $\frac12$ và $1$. Vậy khoảng cách bằng $\frac12$, đạt tại điểm $(1, \frac12)$.
 3. Chứng minh viết $c_{00}$ thành hợp của các bao tuyến tính của $e_1, \dots, e_n$. Trong $\ell^2$ các bao tuyến tính này không phủ toàn bộ không gian: $(1/k)$ không nằm trong bao nào. Vậy các vectơ đơn vị không phải là một cơ sở Hamel của $\ell^2$, và định lý Baire không cho mâu thuẫn nào.
 :::
@@ -115,11 +115,11 @@ Vậy mỗi chuỗi hội tụ tuyệt đối trong $X/M$ đều hội tụ, và
 1. Gọi $t$ là trung điểm của $[l, r]$, với $t - l = r - t = 2^{-j-1}$. Khi đó $a_{j,k} = \frac12 (f(t) - f(l)) + \frac12 (f(t) - f(r))$, nên $|a_{j,k}| \le L 2^{-j-1}$. Trên một ô $[u, v]$ có độ rộng $w = 2^{-n}$,
 $$ L_n f(x) - f(x) = \frac{(v - x)(f(u) - f(x)) + (x - u)(f(v) - f(x))}{w} , $$
 nên $|L_n f(x) - f(x)| \le 2 L (x - u)(v - x)/w \le L w / 2 = L 2^{-n-1}$.
-2. Đặt $g = L_n f - f$ trên một ô $[u, v]$, và cố định $x \in (u, v)$. Hàm $\phi(t) = g(t) - c \, (t - u)(v - t)$ với $c = g(x)/((x - u)(v - x))$ triệt tiêu tại $u$, $x$ và $v$. Áp dụng định lý Rolle hai lần, $\phi''(\xi) = -f''(\xi) + 2c = 0$ với một $\xi$ nào đó. Vậy $g(x) = \frac12 f''(\xi)(x - u)(v - x)$, và $|g(x)| \le \lVert f'' \rVert_\infty w^2/8 = \lVert f'' \rVert_\infty 4^{-n}/8$. Với $f = x^2$, $f'' = 2$ và chặn bằng $4^{-n-1}$, chính là sai số của @ex:bsp-faber-square.
+2. Đặt $g = L_n f - f$ trên một ô $[u, v]$, và cố định $x \in (u, v)$. Hàm $\phi(t) = g(t) - c \, (t - u)(v - t)$ với $c = g(x)/((x - u)(v - x))$ triệt tiêu tại $u$, $x$ và $v$. Áp dụng định lý Rolle hai lần, $\phi''(\xi) = -f''(\xi) + 2c = 0$ với một $\xi$ nào đó. Vậy $g(x) = \frac12 f''(\xi)(x - u)(v - x)$, và $|g(x)| \le \lVert f'' \rVert_\infty w^2/8 = \lVert f'' \rVert_\infty 4^{-n}/8$. Với $f = x^2$, $f'' = 2$ và cận bằng $4^{-n-1}$, chính là sai số của @ex:bsp-faber-square.
 :::
 
 ::: solution exr:bsp-l1-nearest
-Khoảng cách từ $(1, 0)$ tới $(t, t)$ là $|1 - t| + |t| \ge |(1 - t) + t| = 1$, với đẳng thức khi và chỉ khi $0 \le t \le 1$. Vậy mọi điểm của đoạn thẳng từ $(0, 0)$ tới $(1, 1)$ đều là điểm gần nhất. Hình cầu bán kính $1$ tâm $(1, 0)$ là một hình vuông, và một cạnh của nó nằm trên đường thẳng. Mặt phẳng với $\lVert \cdot \rVert_1$ không lồi chặt (@prop:bsp-not-strictly-convex), nên định lý không áp dụng được. Với $\lVert \cdot \rVert_2$ điểm gần nhất là hình chiếu trực giao $(\frac12, \frac12)$, ở khoảng cách $1/\sqrt2$. Với $\lVert \cdot \rVert_\infty$, $\max(|1 - t|, |t|)$ nhỏ nhất chỉ tại $t = \frac12$, với giá trị $\frac12$. Vậy, với điểm và đường thẳng này, điểm gần nhất duy nhất không đòi hỏi tính lồi đều.
+Khoảng cách từ $(1, 0)$ tới $(t, t)$ là $|1 - t| + |t| \ge |(1 - t) + t| = 1$, với đẳng thức khi và chỉ khi $0 \le t \le 1$. Vậy mọi điểm của đoạn thẳng từ $(0, 0)$ tới $(1, 1)$ đều là điểm gần nhất. Hình cầu bán kính $1$ tâm $(1, 0)$ là một hình vuông, và một cạnh của nó nằm trên đường thẳng. Mặt phẳng với $\lVert \cdot \rVert_1$ không lồi ngặt (@prop:bsp-not-strictly-convex), nên định lý không áp dụng được. Với $\lVert \cdot \rVert_2$ điểm gần nhất là hình chiếu trực giao $(\frac12, \frac12)$, ở khoảng cách $1/\sqrt2$. Với $\lVert \cdot \rVert_\infty$, $\max(|1 - t|, |t|)$ nhỏ nhất chỉ tại $t = \frac12$, với giá trị $\frac12$. Vậy, với điểm và đường thẳng này, điểm gần nhất duy nhất không đòi hỏi tính lồi đều.
 :::
 
 ::: solution exr:bsp-banach-1922
@@ -129,7 +129,7 @@ Khoảng cách từ $(1, 0)$ tới $(t, t)$ là $|1 - t| + |t| \ge |(1 - t) + t|
 :::
 
 ::: solution exr:bsp-clarkson-1936
-1. Nếu $X$ không lồi đều, thì có một $\varepsilon > 0$ và các $x_n$, $y_n$ trong hình cầu đơn vị với $\lVert x_n - y_n \rVert \ge \varepsilon$ và $\lVert \frac12 (x_n + y_n) \rVert > 1 - \frac1n$. Hình cầu đơn vị compact (@cor:nsp-finite-dim), nên với một dãy con, $x_n \to x$ và $y_n \to y$. Khi đó $\lVert x - y \rVert \ge \varepsilon$ và $1 = \lVert \frac12 (x + y) \rVert \le \frac12 (\lVert x \rVert + \lVert y \rVert) \le 1$. Vậy $\lVert x \rVert = \lVert y \rVert = 1$ với $x \ne y$, trái với tính lồi chặt.
+1. Nếu $X$ không lồi đều, thì có một $\varepsilon > 0$ và các $x_n$, $y_n$ trong hình cầu đơn vị với $\lVert x_n - y_n \rVert \ge \varepsilon$ và $\lVert \frac12 (x_n + y_n) \rVert > 1 - \frac1n$. Hình cầu đơn vị compact (@cor:nsp-finite-dim), nên với một dãy con, $x_n \to x$ và $y_n \to y$. Khi đó $\lVert x - y \rVert \ge \varepsilon$ và $1 = \lVert \frac12 (x + y) \rVert \le \frac12 (\lVert x \rVert + \lVert y \rVert) \le 1$. Vậy $\lVert x \rVert = \lVert y \rVert = 1$ với $x \ne y$, trái với tính lồi ngặt.
 2. Theo @exr:bsp-l1-dense-l2, $\lVert x \rVert_2 \le \lVert x \rVert_1$, nên $\lVert x \rVert_1 \le N(x) \le 2 \lVert x \rVert_1$. Là tổng của hai chuẩn, $N$ là một chuẩn. Giả sử $N(x) = N(y) = N(\frac12 (x + y)) = 1$. Khi đó mỗi bất đẳng thức trong hai bất đẳng thức tam giác đều là đẳng thức, đặc biệt $\lVert x + y \rVert_2 = \lVert x \rVert_2 + \lVert y \rVert_2$. Bình phương lên ta được $\langle x, y \rangle = \lVert x \rVert_2 \lVert y \rVert_2$, nên $y = \lambda x$ với $\lambda > 0$ theo bất đẳng thức Cauchy-Schwarz. Khi đó $N(y) = \lambda N(x)$ cho $\lambda = 1$ và $x = y$.
 3. $\lVert x \rVert_1 = \lVert y \rVert_1 = 1$ và $\lVert x \rVert_2 = \lVert y \rVert_2 = n^{-1/2}$. Đặt $a = 1 + n^{-1/2}$, $u = x/a$ và $v = y/a$, nên $N(u) = N(v) = 1$. Khi đó $N(u - v) \ge \lVert u - v \rVert_1 = 2/a \ge 1$. Vectơ $\frac12 (x + y)$ có $2n$ số hạng $\frac1{2n}$, nên $N(\frac12 (u + v)) = (1 + (2n)^{-1/2})/(1 + n^{-1/2}) \to 1$. Vậy không có $\delta > 0$ nào dùng được cho $\varepsilon = 1$.
 :::
@@ -149,7 +149,7 @@ Với $x^2$, `Faber` cho $a_0 = 0$, $a_1 = 1$ và $a_{j,k} = -4^{-j-1}$ ở mọ
 | 10 | $3.2389 \cdot 10^{-7}$ | $3.998$ | $2.3842 \cdot 10^{-7}$ |
 | 12 | $2.0250 \cdot 10^{-8}$ | $3.9995$ | $1.4901 \cdot 10^{-8}$ |
 
-Tỉ số là sai số ở mức $n - 1$ chia cho sai số ở mức $n$. Với $x^2$ nó đúng bằng $4$, với các sai số $4^{-n-1}$. Với $e^x$ nó tăng dần tới $4$. Phần 2 của @exr:bsp-faber-rates chặn sai số bởi $e \cdot 4^{-n}/8$, và tại $n = 12$ sai số bằng chặn này tới bốn chữ số. Độ chênh lớn nhất nằm ở ô cuối cùng, nơi $e^x$ lớn nhất.
+Tỉ số là sai số ở mức $n - 1$ chia cho sai số ở mức $n$. Với $x^2$ nó đúng bằng $4$, với các sai số $4^{-n-1}$. Với $e^x$ nó tăng dần tới $4$. Phần 2 của @exr:bsp-faber-rates chặn sai số bởi $e \cdot 4^{-n}/8$, và tại $n = 12$ sai số bằng cận này tới bốn chữ số. Độ chênh lớn nhất nằm ở ô cuối cùng, nơi $e^x$ lớn nhất.
 :::
 
 ::: solution exr:bsp-lean

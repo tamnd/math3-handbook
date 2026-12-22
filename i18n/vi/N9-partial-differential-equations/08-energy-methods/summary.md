@@ -12,7 +12,7 @@ reviewed_by: ""
 - Trong không gian năng lượng $V(U)$, năng lượng $\frac12 D(v) - \int_U f v \, dx$ có đúng một điểm cực tiểu với mỗi $f \in L^2(U)$, trên mọi tập mở bị chặn. Điểm đó là nghiệm yếu của $-\Delta u = f$ (@thm:pne-weak).
 - Năng lượng của một sóng trên một tập bị chặn với mép cố định hoặc tự do là hằng số, và nghiệm là duy nhất (@thm:pne-wave-uniqueness).
 - Năng lượng trong một nón co lại với tốc độ $1$ không tăng (@thm:pne-cone). Vậy sóng có tốc độ hữu hạn trong mọi số chiều. Trong $\mathbb{R}^3$, bài toán Cauchy đặt chỉnh (@cor:pne-wave-r3).
-- Với nhiệt và thành lạnh, $\lVert u \rVert^2$ giảm với tốc độ ít nhất là $2\lambda_1$, và $D(u) \le \frac{\lVert g \rVert^2}{2t}$ (@prop:pne-heat-decay). Logarit của $\lVert u \rVert$ là hàm lồi, nên quá khứ là duy nhất (@thm:pne-backward).
+- Với nhiệt và thành lạnh, $\lVert u \rVert^2$ giảm với tốc độ ít nhất là $2\lambda_1$, và $D(u) \le \frac{\lVert g \rVert^2}{2t}$ (@prop:pne-heat-decay). Lôgarit của $\lVert u \rVert$ là hàm lồi, nên quá khứ là duy nhất (@thm:pne-backward).
 - Sự tắt dần cho suy giảm theo hàm mũ trên một tập bị chặn, và hệ số tắt dần tốt nhất là $2\sqrt{\lambda_1}$ (@prop:pne-damped). Trên đường thẳng, hai nửa của năng lượng trở nên bằng nhau (@prop:pne-equipartition).
 - Lược đồ Crank-Nicolson làm giảm chuẩn sau mỗi bước (@prop:pne-crank). Lược đồ nhảy cóc bảo toàn một năng lượng rời rạc, dương khi $\lambda < 1$ (@prop:pne-leapfrog).
 

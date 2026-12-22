@@ -96,7 +96,7 @@ Cho $K = ([0, 1] \times \{ 0 \}) \cup \bigcup_{n \ge 1} (\{ 1/n \} \times [0, 1]
 ::: exercise exr:mcon-injections {level=3}
 1. Chứng minh rằng không có đơn ánh liên tục nào từ đường tròn $S$ vào $\mathbb{R}$. Hãy dùng @thm:mcont-compact-bijection và @ex:mcon-intervals-circle.
 2. Chứng minh rằng không có đơn ánh liên tục nào từ $\mathbb{R}^2$ vào $\mathbb{R}$.
-3. Cho $I$ là một khoảng và $f \colon I \to \mathbb{R}$ là một đơn ánh liên tục. Chứng minh rằng $f$ đơn điệu chặt. Nếu không, có $p < q$ trong $I$ với $f(p) > f(q)$ và $r < s$ trong $I$ với $f(r) < f(s)$. Hãy áp dụng @cor:mcon-ivt cho $f(y(t)) - f(x(t))$ trên $[0, 1]$, với $x(t) = (1 - t) p + t r$ và $y(t) = (1 - t) q + t s$.
+3. Cho $I$ là một khoảng và $f \colon I \to \mathbb{R}$ là một đơn ánh liên tục. Chứng minh rằng $f$ đơn điệu ngặt. Nếu không, có $p < q$ trong $I$ với $f(p) > f(q)$ và $r < s$ trong $I$ với $f(r) < f(s)$. Hãy áp dụng @cor:mcon-ivt cho $f(y(t)) - f(x(t))$ trên $[0, 1]$, với $x(t) = (1 - t) p + t r$ và $y(t) = (1 - t) q + t s$.
 :::
 
 ::: exercise exr:mcon-letters {level=3}

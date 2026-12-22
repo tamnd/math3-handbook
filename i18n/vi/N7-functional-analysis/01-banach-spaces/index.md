@@ -21,7 +21,7 @@ Sau chương này, bạn có thể:
 - tính chuẩn trong $\ell^p$, $c_0$, $C[0, 1]$ và $L^p$, và so sánh các không gian theo quan hệ bao hàm;
 - chứng minh rằng $\ell^p$ đầy đủ, và dựng bổ sung đầy đủ của một không gian định chuẩn;
 - tính một chuẩn thương, và tìm một phép chiếu bị chặn lên một không gian con đóng có đối chiều hữu hạn;
-- xác định một không gian có lồi chặt hay lồi đều không, và tìm điểm gần nhất của một tập lồi đóng;
+- xác định một không gian có lồi ngặt hay lồi đều không, và tìm điểm gần nhất của một tập lồi đóng;
 - xác định một không gian có khả li không, và khai triển một hàm liên tục theo cơ sở Faber-Schauder;
 - dựng một đẳng cấu giữa hai không gian định chuẩn, và dùng các điểm cực biên của một hình cầu đơn vị để chứng minh rằng hai không gian không đẳng cự.
 

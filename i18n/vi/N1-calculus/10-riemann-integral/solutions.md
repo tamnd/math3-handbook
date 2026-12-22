@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:ri-properties
 1. $\int_0^1 (x^2 - 2x + 1) \, dx = \tfrac13 - 2 \cdot \tfrac12 + 1 = \tfrac13$.
-2. Trên $[0, 1]$, $x(1 - x) = \tfrac14 - (x - \tfrac12)^2 \le \tfrac14$, nên $0 \le x^2(1 - x)^2 \le \tfrac1{16}$. Quy tắc thứ tự với hằng số $\tfrac1{16}$ cho chặn cần tìm.
+2. Trên $[0, 1]$, $x(1 - x) = \tfrac14 - (x - \tfrac12)^2 \le \tfrac14$, nên $0 \le x^2(1 - x)^2 \le \tfrac1{16}$. Quy tắc thứ tự với hằng số $\tfrac1{16}$ cho cận cần tìm.
 3. $\int_2^5 f - \int_3^5 f = \int_2^5 f + \int_5^3 f = \int_2^3 f$.
 :::
 
@@ -71,7 +71,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ri-bounds
-1. Trên $[0, 1]$, $1 \le 1 + x^3 \le 2$, nên $1 \le \sqrt{1 + x^3} \le \sqrt2$. Hàm liên tục, nên nó khả tích, và @eq:ri-integral-bounds cho các chặn. Hàm tăng, nên với $\{0, \tfrac12, 1\}$, tổng dưới là $\tfrac12 (1 + \sqrt{9/8}) \approx 1.0303$ và tổng trên là $\tfrac12 (\sqrt{9/8} + \sqrt2) \approx 1.2374$. Tích phân nằm trong $[1.030, 1.238]$.
+1. Trên $[0, 1]$, $1 \le 1 + x^3 \le 2$, nên $1 \le \sqrt{1 + x^3} \le \sqrt2$. Hàm liên tục, nên nó khả tích, và @eq:ri-integral-bounds cho các cận. Hàm tăng, nên với $\{0, \tfrac12, 1\}$, tổng dưới là $\tfrac12 (1 + \sqrt{9/8}) \approx 1.0303$ và tổng trên là $\tfrac12 (\sqrt{9/8} + \sqrt2) \approx 1.2374$. Tích phân nằm trong $[1.030, 1.238]$.
 2. Trên $[0, 1]$, $1 \le 1 + x \le 2$, nên $\tfrac12 x^2 \le \frac{x^2}{1 + x} \le x^2$. Quy tắc thứ tự và @ex:ri-x-squared cho $\tfrac16 \le \int_0^1 \frac{x^2}{1 + x} \, dx \le \tfrac13$.
 :::
 
@@ -82,7 +82,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ri-change-one-point
-Đặt $h = g - f$; hàm này bằng 0 trừ tại các điểm $p_1, \dots, p_m$. Gọi $B$ là một chặn của $|h|$. Cho $\eta > 0$, và cho $P$ là một phân hoạch với $\operatorname{mesh}(P) < \eta$. Mỗi $p_j$ nằm trong nhiều nhất hai đoạn con, nên có nhiều nhất $2m$ đoạn con chứa một trong các điểm đó. Trên các đoạn con còn lại, $h = 0$, nên $m_k = M_k = 0$. Trên mỗi đoạn con trong nhiều nhất $2m$ đoạn con kia, $-B \le m_k \le M_k \le B$. Do đó $U(h, P) \le 2mB\eta$ và $L(h, P) \ge -2mB\eta$. Theo @thm:riemann-criterion, $h$ khả tích, và tích phân của nó nằm trong $[-2mB\eta, 2mB\eta]$ với mọi $\eta > 0$, nên nó bằng 0. Theo tính tuyến tính, $g = f + h$ khả tích với $\int g = \int f + 0$.
+Đặt $h = g - f$; hàm này bằng 0 trừ tại các điểm $p_1, \dots, p_m$. Gọi $B$ là một cận của $|h|$. Cho $\eta > 0$, và cho $P$ là một phân hoạch với $\operatorname{mesh}(P) < \eta$. Mỗi $p_j$ nằm trong nhiều nhất hai đoạn con, nên có nhiều nhất $2m$ đoạn con chứa một trong các điểm đó. Trên các đoạn con còn lại, $h = 0$, nên $m_k = M_k = 0$. Trên mỗi đoạn con trong nhiều nhất $2m$ đoạn con kia, $-B \le m_k \le M_k \le B$. Do đó $U(h, P) \le 2mB\eta$ và $L(h, P) \ge -2mB\eta$. Theo @thm:riemann-criterion, $h$ khả tích, và tích phân của nó nằm trong $[-2mB\eta, 2mB\eta]$ với mọi $\eta > 0$, nên nó bằng 0. Theo tính tuyến tính, $g = f + h$ khả tích với $\int g = \int f + 0$.
 :::
 
 ::: solution exr:ri-step-functions

@@ -73,7 +73,7 @@ Cho $f \in C^2(\mathbb{R})$ với $f'' \ge \theta > 0$, cho $g$ bị chặn và 
 $$ |u(x, t)| \le \Big( \frac{2}{\theta t} \int_{-\infty}^\infty |g(y)| \, dy \Big)^{1/2} . $$ {#eq:pcs-decay}
 :::
 
-Ý tưởng của chứng minh: nếu $u(x, t) = w > 0$ thì theo @eq:pcs-one-sided, $u$ không thể nhỏ ngay bên trái $x$. Các giá trị ở đó tạo thành ít nhất một tam giác với chiều cao $w$ và đáy $\theta tw$. Diện tích $\frac12 \theta tw^2$ của nó không vượt quá $\int |u(y, t)| \, dy \le \int |g| \, dy$. @exr:pcs-decay-proof yêu cầu các chi tiết. Với dữ kiện $1$ trên $[0, 1]$, chặn này là $\sqrt{2/t}$, nên hằng số là tốt nhất.
+Ý tưởng của chứng minh: nếu $u(x, t) = w > 0$ thì theo @eq:pcs-one-sided, $u$ không thể nhỏ ngay bên trái $x$. Các giá trị ở đó tạo thành ít nhất một tam giác với chiều cao $w$ và đáy $\theta tw$. Diện tích $\frac12 \theta tw^2$ của nó không vượt quá $\int |u(y, t)| \, dy \le \int |g| \, dy$. @exr:pcs-decay-proof yêu cầu các chi tiết. Với dữ kiện $1$ trên $[0, 1]$, cận này là $\sqrt{2/t}$, nên hằng số là tốt nhất.
 
 Với dữ kiện có giá compact, sau một thời gian dài, nghiệm của phương trình Burgers gần bằng $\frac xt$ giữa hai sóng xung kích, và bằng $0$ ở bên ngoài. Đồ thị trông giống chữ N, và hàm này được gọi là một [sóng N]{.idx}. @fig:pcs-n-wave cho một ví dụ, và trong @exr:pcs-lax1957 bạn sẽ chứng minh điều đó. Chỉ có hai con số của dữ kiện còn tồn tại.
 

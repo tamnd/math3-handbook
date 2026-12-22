@@ -70,7 +70,7 @@ Cho $a, b > 0$ và $R = [x_0 - a, x_0 + a] \times [y_0 - b, y_0 + b]$. Cho $f : 
 
 *Bước 2: các hiệu co lại nhanh.* Ta chứng minh bằng quy nạp rằng với $x \in J$,
 $$ |\varphi_{n+1}(x) - \varphi_n(x)| \le \frac{M L^n |x - x_0|^{n+1}}{(n + 1)!} . $$ {#eq:ode-picard-step}
-Với $n = 0$ đây là chặn của Bước 1. Giả sử nó đúng với $n$, và cho $x \ge x_0$; trường hợp $x < x_0$ tương tự. Theo điều kiện Lipschitz,
+Với $n = 0$ đây là cận của Bước 1. Giả sử nó đúng với $n$, và cho $x \ge x_0$; trường hợp $x < x_0$ tương tự. Theo điều kiện Lipschitz,
 $$ |\varphi_{n+2}(x) - \varphi_{n+1}(x)| \le \int_{x_0}^x \big| f(t, \varphi_{n+1}(t)) - f(t, \varphi_n(t)) \big|\,dt \le L \int_{x_0}^x \frac{M L^n (t - x_0)^{n+1}}{(n + 1)!}\,dt , $$
 và tích phân cuối bằng $M L^{n+1} (x - x_0)^{n+2}/(n + 2)!$.
 

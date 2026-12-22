@@ -68,7 +68,7 @@ $$ m^*(E + x) = m^*(E), \qquad m^*(rE) = |r| \, m^*(E). $$ {#eq:omeas-translate}
 
 ## Độ đo ngoài của một khoảng
 
-Ta còn phải kiểm tra rằng độ đo ngoài cho một khoảng đúng độ dài của nó. Chặn khó nói rằng không phủ nào bằng nhiều khoảng có thể thắng một khoảng, và để có nó ta cần tính compact.
+Ta còn phải kiểm tra rằng độ đo ngoài cho một khoảng đúng độ dài của nó. Cận khó nói rằng không phủ nào bằng nhiều khoảng có thể thắng một khoảng, và để có nó ta cần tính compact.
 
 ::: theorem thm:omeas-interval (Độ đo ngoài của một khoảng là độ dài của nó)
 Với mọi khoảng $I$ có hai đầu $a \le b$, mở, đóng hay nửa mở, $m^*(I) = b - a$. Mọi khoảng không bị chặn có độ đo ngoài $\infty$.
@@ -77,7 +77,7 @@ Với mọi khoảng $I$ có hai đầu $a \le b$, mở, đóng hay nửa mở, 
 ::: proof
 Trước hết cho $I = [a, b]$. Phủ $(a - \varepsilon, b + \varepsilon)$ cho $m^*([a, b]) \le b - a + 2\varepsilon$ với mọi $\varepsilon > 0$.
 
-Với chặn kia, cho $I_1, I_2, \dots$ là các khoảng mở phủ $[a, b]$. Ta chứng minh $\sum_k \ell(I_k) \ge b - a$. Khoảng $[a, b]$ là compact, nên theo định lý Heine-Borel (@thm:heine-borel) có hữu hạn khoảng $I_k$ đã phủ nó. Chỉ cần chứng minh rằng hữu hạn khoảng này có tổng độ dài ít nhất $b - a$.
+Với cận kia, cho $I_1, I_2, \dots$ là các khoảng mở phủ $[a, b]$. Ta chứng minh $\sum_k \ell(I_k) \ge b - a$. Khoảng $[a, b]$ là compact, nên theo định lý Heine-Borel (@thm:heine-borel) có hữu hạn khoảng $I_k$ đã phủ nó. Chỉ cần chứng minh rằng hữu hạn khoảng này có tổng độ dài ít nhất $b - a$.
 
 Chọn trong chúng một khoảng $(a_1, b_1)$ chứa $a$. Nếu $b_1 > b$ thì dừng. Nếu không thì $b_1 \in [a, b]$, nên có một khoảng $(a_2, b_2)$ của họ hữu hạn chứa $b_1$. Khi đó $a_2 < b_1 < b_2$. Nếu $b_2 > b$ thì dừng; nếu không thì chọn $(a_3, b_3)$ chứa $b_2$, và cứ thế. Các đầu phải tăng, $b_1 < b_2 < \cdots$, nên không khoảng nào được chọn hai lần, và quá trình dừng sau không quá số bước bằng số khoảng của họ, tại một $(a_N, b_N)$ với $b_N > b$. Vì $a_{i+1} < b_i$ với mỗi $i$,
 $$ \sum_{i=1}^{N} (b_i - a_i) = b_N - a_1 + \sum_{i=1}^{N-1} (b_i - a_{i+1}) > b_N - a_1 > b - a. $$
@@ -86,7 +86,7 @@ Các khoảng được chọn là một số trong các $I_k$, nên $\sum_k \ell
 Nếu $I$ là một khoảng bị chặn bất kỳ có hai đầu $a < b$ thì $[a + \varepsilon, b - \varepsilon] \subseteq I \subseteq [a, b]$ với $\varepsilon > 0$ nhỏ, và theo tính đơn điệu $b - a - 2\varepsilon \le m^*(I) \le b - a$. Một khoảng không bị chặn chứa các khoảng $[c, c + n]$ với mọi $n$, nên độ đo ngoài của nó ít nhất là $n$ với mọi $n$.
 :::
 
-N3 đã chứng minh cùng chặn đó trong @thm:leb-interval-not-null. Cùng với @eq:omeas-subadditive, nó cho thấy các số vô tỉ của $[0, 1]$ có độ đo ngoài $1$, dù chúng không chứa khoảng nào (@exr:omeas-rationals-cover).
+N3 đã chứng minh cùng cận đó trong @thm:leb-interval-not-null. Cùng với @eq:omeas-subadditive, nó cho thấy các số vô tỉ của $[0, 1]$ có độ đo ngoài $1$, dù chúng không chứa khoảng nào (@exr:omeas-rationals-cover).
 
 ## Độ đo ngoài không cộng tính
 
@@ -120,7 +120,7 @@ Hàm $\mu^*$ của @eq:omeas-outer-from-cover là một độ đo ngoài trên $
 Chứng minh của @prop:omeas-outer-properties chỉ dùng việc các phủ có thể ghép lại với nhau và mọi tập đều có một phủ; thay $\ell$ bằng $\rho$. Tập $C$ tự phủ chính nó, nên $\mu^*(C) \le \rho(C)$.
 :::
 
-Bất đẳng thức có thể chặt, vì các phủ bằng những tập nhỏ hơn có thể thắng. Với độ dài, @thm:omeas-interval cho dấu bằng, và @sec:omeas-extension tìm một điều kiện trên $\rho$ cho dấu bằng trong trường hợp tổng quát.
+Bất đẳng thức có thể ngặt, vì các phủ bằng những tập nhỏ hơn có thể thắng. Với độ dài, @thm:omeas-interval cho dấu bằng, và @sec:omeas-extension tìm một điều kiện trên $\rho$ cho dấu bằng trong trường hợp tổng quát.
 
 ::: check chk:omeas-outer
 1. Dùng các phủ để chứng minh rằng $m^*(\{1/n : n \ge 1\} \cup [2, 5]) = 3$.

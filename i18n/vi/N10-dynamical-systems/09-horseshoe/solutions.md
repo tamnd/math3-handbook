@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:hors-horseshoe
-1. $(\frac14, \frac12) \in V_0$, nên $f(\frac14, \frac12) = (\frac34, \frac16)$. $(\frac56, \frac13) \in V_1$, nên $f(\frac56, \frac13) = (3 - \frac52, 1 - \frac19) = (\frac12, \frac89)$. Điểm $(\frac14, \frac12)$ không có tạo ảnh trong $S$, vì $\frac12$ không nằm trong $[0, \frac13]$ cũng không nằm trong $[\frac23, 1]$.
+1. $(\frac14, \frac12) \in V_0$, nên $f(\frac14, \frac12) = (\frac34, \frac16)$. $(\frac56, \frac13) \in V_1$, nên $f(\frac56, \frac13) = (3 - \frac52, 1 - \frac19) = (\frac12, \frac89)$. Điểm $(\frac14, \frac12)$ không có nghịch ảnh trong $S$, vì $\frac12$ không nằm trong $[0, \frac13]$ cũng không nằm trong $[\frac23, 1]$.
 2. $T(\frac14) = \frac34$ và $T(\frac34) = \frac34$, nên quỹ đạo của $\frac14$ ở lại trong $[0, \frac13] \cup [\frac23, 1]$ và $\frac14 \in C$. Vậy $(\frac14, \frac14) \in \Lambda$, còn $(\frac14, \frac12)$ và $(\frac12, \frac14)$ không nằm trong $\Lambda$, vì $\frac12 \notin C$.
 3. Các điều kiện là $x \in C_2$ và $y \in C_1$, nên diện tích là $\frac49 \cdot \frac23 = \frac{8}{27}$.
 :::
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:hors-itinerary
-1. $p \in V_0$, nên $f(p) = (0.3, 0.26667)$; điểm này lại nằm trong $V_0$, nên $f^2(p) = (0.9, 0.08889)$; điểm này nằm trong $V_1$, nên $f^3(p) = (0.3, 0.97037)$. Điểm $p$ nằm trong $H_1$, nên $f^{-1}(p) = (1 - \frac{0.1}{3}, 3 - 2.4) = (0.96667, 0.6)$. Tọa độ thứ hai $0.6$ của nó nằm trong phần ba ở giữa, nên nó không nằm trong $H_0 \cup H_1$ và không có tạo ảnh trong $S$.
+1. $p \in V_0$, nên $f(p) = (0.3, 0.26667)$; điểm này lại nằm trong $V_0$, nên $f^2(p) = (0.9, 0.08889)$; điểm này nằm trong $V_1$, nên $f^3(p) = (0.3, 0.97037)$. Điểm $p$ nằm trong $H_1$, nên $f^{-1}(p) = (1 - \frac{0.1}{3}, 3 - 2.4) = (0.96667, 0.6)$. Tọa độ thứ hai $0.6$ của nó nằm trong phần ba ở giữa, nên nó không nằm trong $H_0 \cup H_1$ và không có nghịch ảnh trong $S$.
 2. $x = 0.1 \in V_0$ và $y = 0.8 \in H_1$, nên $p$ nằm trong ô có nhãn $10$. Các ký hiệu là $s_{-1} = 1$, $s_0 = 0$, $s_1 = 0$, $s_2 = 1$ và $s_3 = 0$.
 3. Các tọa độ thứ nhất là $0.1, 0.3, 0.9, 0.3, 0.9, \ldots$, tất cả nằm trong $[0, \frac13] \cup [\frac23, 1]$. Từ $k = 1$ trở đi, $f^k(p)$ và điểm $f^{k-1}(\frac{3}{10}, \frac{9}{10})$ có cùng tọa độ thứ nhất và nằm trong cùng các dải, nên khoảng cách giữa các tọa độ thứ hai của chúng co lại theo thừa số $3$ ở mỗi bước.
 :::

@@ -27,7 +27,7 @@ Mọi tập con đóng bất biến khác rỗng $Y$ của $X$ chứa một tậ
 :::
 
 ::: proof
-Cho $\mathcal{F}$ là họ các tập con đóng bất biến khác rỗng của $Y$, sắp thứ tự theo quan hệ bao hàm ngược. Một xích $\mathcal{C}$ trong $\mathcal{F}$ có tính chất giao hữu hạn, vì hữu hạn tập bất kỳ của nó lồng nhau. Vì $X$ compact, giao của $\mathcal{C}$ khác rỗng. Giao này đóng và bất biến, nên nó là một chặn của $\mathcal{C}$ trong $\mathcal{F}$. Theo bổ đề Zorn (@thm:fld-zorn), $\mathcal{F}$ có một phần tử cực đại theo thứ tự này, và đó là một tập cực tiểu.
+Cho $\mathcal{F}$ là họ các tập con đóng bất biến khác rỗng của $Y$, sắp thứ tự theo quan hệ bao hàm ngược. Một xích $\mathcal{C}$ trong $\mathcal{F}$ có tính chất giao hữu hạn, vì hữu hạn tập bất kỳ của nó lồng nhau. Vì $X$ compact, giao của $\mathcal{C}$ khác rỗng. Giao này đóng và bất biến, nên nó là một cận của $\mathcal{C}$ trong $\mathcal{F}$. Theo bổ đề Zorn (@thm:fld-zorn), $\mathcal{F}$ có một phần tử cực đại theo thứ tự này, và đó là một tập cực tiểu.
 
 Cho $x \in M$. Quỹ đạo của $x$ nằm trong tập đóng $M$, nên $\omega(x) \subseteq M$. Theo nhận xét tại @eq:orb-omega-intersection, $\omega(x)$ khác rỗng, đóng và bất biến. Vậy $\omega(x) = M$.
 :::
@@ -61,7 +61,7 @@ Phép dịch cũng có những tập cực tiểu vô hạn, chẳng hạn bao �
 Đồng phôi đường tròn $f(x) = x + \frac13 + 0.03 \sin 6\pi x \bmod 1$. (a)~$F^3(x) - 1$ theo $x$ cùng với đường chéo; chúng gặp nhau tại sáu điểm của hai chu trình. (b)~Đường tròn với chu trình đẩy $\{0, \frac13, \frac23\}$, chu trình hút $\{\frac16, \frac12, \frac56\}$ và quỹ đạo của $0.02$.
 :::
 
-Các bước đi ngẫu nhiên cũng quay lại, và ở đó thời gian quay lại trung bình có một công thức. Cho $P$ là một xích chính quy (@def:regular-chain) với trạng thái dừng $\mathbf{q}$ (@def:steady-state). Bổ đề Kac nói rằng một xích bắt đầu tại trạng thái $i$ quay lại $i$ sau một thời gian ngẫu nhiên có trung bình $1/q_i$. Với xích hai trạng thái của @ex:mk-two-state, với $\mathbf{q} = (b, a)/(a + b)$, thời gian quay lại trung bình về trạng thái thứ nhất là $1 + a/b$ (@exr:erg-kac-two-state). Các trạng thái hiếm cần lâu để quay lại, đúng theo tỉ lệ.
+Các bước ngẫu nhiên cũng quay lại, và ở đó thời gian quay lại trung bình có một công thức. Cho $P$ là một xích chính quy (@def:regular-chain) với trạng thái dừng $\mathbf{q}$ (@def:steady-state). Bổ đề Kac nói rằng một xích bắt đầu tại trạng thái $i$ quay lại $i$ sau một thời gian ngẫu nhiên có trung bình $1/q_i$. Với xích hai trạng thái của @ex:mk-two-state, với $\mathbf{q} = (b, a)/(a + b)$, thời gian quay lại trung bình về trạng thái thứ nhất là $1 + a/b$ (@exr:erg-kac-two-state). Các trạng thái hiếm cần lâu để quay lại, đúng theo tỉ lệ.
 
 ::: check chk:erg-recurrence
 1. Tìm các tập cực tiểu và các điểm hồi quy của ánh xạ $x \mapsto x^2$ của $[0, 1]$.

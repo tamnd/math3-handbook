@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:bop-inverse
 1. Với $\lambda = 1$ và $g = e^x$, $f(x) = e^x + \int_0^x e^{x - y} e^y \, dy = (1 + x) e^x$. Kiểm tra: $V f(x) = \int_0^x (1 + y) e^y \, dy = x e^x$, và $f - V f = e^x$.
 2. Có. $M + 2 I = M_g$ với $g(x) = x + 2 \ge 2$. Theo @exr:bop-mult-range nghịch đảo của nó là $M_{1/(x + 2)}$, và theo @prop:bop-mult-norm chuẩn của nghịch đảo là $\lVert 1/(x + 2) \rVert_\infty = \frac12$.
-3. $\lVert \lambda V \rVert = 2 |\lambda|/\pi$ theo @ex:bop-volterra-norm, và giá trị này nhỏ hơn $1$ khi và chỉ khi $|\lambda| < \pi/2$. Với $|\lambda|$ lớn hơn, ta cần chặn trên của các lũy thừa $V^n$.
+3. $\lVert \lambda V \rVert = 2 |\lambda|/\pi$ theo @ex:bop-volterra-norm, và giá trị này nhỏ hơn $1$ khi và chỉ khi $|\lambda| < \pi/2$. Với $|\lambda|$ lớn hơn, ta cần cận trên của các lũy thừa $V^n$.
 :::
 
 ::: answer chk:bop-dual
@@ -59,7 +59,7 @@ Vậy tỉ số ít nhất là $(1 - 1/n)^2$, và nó dần tới $1$.
 :::
 
 ::: solution exr:bop-volterra-small
-$V^2 1 = x^2/2$, $V^3 1 = x^3/6$ và $V^2 x = V(x^2/2) = x^3/6$. Khi đó $\lVert V^3 1 \rVert^2 = \int_0^1 x^6/36 \, dx = \frac1{252}$, nên $\lVert V^3 1 \rVert = 1/\sqrt{252} \approx 0.0630$. Vì $\lVert 1 \rVert = 1$, giá trị này nằm dưới chặn trên $1/3! \approx 0.167$. Chặn trên tốt hơn $1/(2! \sqrt{30}) \approx 0.0913$ của @prop:bop-volterra-powers gần hơn.
+$V^2 1 = x^2/2$, $V^3 1 = x^3/6$ và $V^2 x = V(x^2/2) = x^3/6$. Khi đó $\lVert V^3 1 \rVert^2 = \int_0^1 x^6/36 \, dx = \frac1{252}$, nên $\lVert V^3 1 \rVert = 1/\sqrt{252} \approx 0.0630$. Vì $\lVert 1 \rVert = 1$, giá trị này nằm dưới cận trên $1/3! \approx 0.167$. Cận trên tốt hơn $1/(2! \sqrt{30}) \approx 0.0913$ của @prop:bop-volterra-powers gần hơn.
 :::
 
 ::: solution exr:bop-functional-norm
@@ -71,7 +71,7 @@ $A^{\mathsf{T}} A$ có các hàng $(1, 2)$ và $(2, 5)$, với các trị riêng
 :::
 
 ::: solution exr:bop-dual-c
-1. $|f_a(x)| \le |a_0| \, |\lim x| + \sum_{k \ge 1} |a_k| |x_k| \le \lVert a \rVert_1 \lVert x \rVert_\infty$. Để có chặn dưới, cố định $n$, và đặt $x = (\operatorname{sgn} a_1, \dots, \operatorname{sgn} a_n, \operatorname{sgn} a_0, \operatorname{sgn} a_0, \ldots)$. Khi đó $\lim x = \operatorname{sgn} a_0$ và $f_a(x) \ge |a_0| + \sum_{k \le n} |a_k| - \sum_{k > n} |a_k|$, dần tới $\lVert a \rVert_1$.
+1. $|f_a(x)| \le |a_0| \, |\lim x| + \sum_{k \ge 1} |a_k| |x_k| \le \lVert a \rVert_1 \lVert x \rVert_\infty$. Để có cận dưới, cố định $n$, và đặt $x = (\operatorname{sgn} a_1, \dots, \operatorname{sgn} a_n, \operatorname{sgn} a_0, \operatorname{sgn} a_0, \ldots)$. Khi đó $\lim x = \operatorname{sgn} a_0$ và $f_a(x) \ge |a_0| + \sum_{k \le n} |a_k| - \sum_{k > n} |a_k|$, dần tới $\lVert a \rVert_1$.
 2. Thu hẹp của $f$ lên $c_0$ là $\varphi_b$ với một $b \in \ell^1$ nào đó, với $b_k = f(e_k)$ (@thm:bop-dual-ell1, @exr:nsp-dual-c0). Đặt $a_k = b_k$ với $k \ge 1$ và $a_0 = f(\mathbf{1}) - \sum_{k \ge 1} b_k$. Với $x = L \mathbf{1} + y$, trong đó $L = \lim x$,
 $$ f(x) = L f(\mathbf{1}) + \sum_{k \ge 1} b_k (x_k - L) = L a_0 + \sum_{k \ge 1} a_k x_k = f_a(x) . $$
 Nếu $f = f_a$, thì $a_k = f(e_k)$ với $k \ge 1$ và $a_0 = f(\mathbf{1}) - \sum_{k \ge 1} a_k$, nên $a$ là duy nhất.
@@ -106,7 +106,7 @@ Nhân $1/(x + y)$ dương và đối xứng. Theo tích phân đã cho, $\int_0^
 :::
 
 ::: solution exr:bop-k-norm
-Hàm $u = \sin(\pi x)/\pi^2$ là nghiệm của $-u'' = \sin(\pi x)$ với $u(0) = u(1) = 0$. Hiệu của hai nghiệm của bài toán này là hàm tuyến tính và bằng $0$ tại hai đầu mút, nên nó bằng $0$. Vì $K f$ là nghiệm của bài toán với $f = \sin(\pi x)$ (Mục 3.1), $K \sin(\pi x) = \sin(\pi x)/\pi^2$. Nhân của $K$ dương và đối xứng, nên @prop:bop-schur áp dụng được với $p = q = \sin(\pi x)$ và $\alpha = \beta = 1/\pi^2$. Vậy $\lVert K \rVert \le 1/\pi^2$, và $f = \sin(\pi x)$ cho đẳng thức. Chặn trên $1/\sqrt{90} \approx 0.1054$ lớn hơn $1/\pi^2 \approx 0.1013$ khoảng $4\%$.
+Hàm $u = \sin(\pi x)/\pi^2$ là nghiệm của $-u'' = \sin(\pi x)$ với $u(0) = u(1) = 0$. Hiệu của hai nghiệm của bài toán này là hàm tuyến tính và bằng $0$ tại hai đầu mút, nên nó bằng $0$. Vì $K f$ là nghiệm của bài toán với $f = \sin(\pi x)$ (Mục 3.1), $K \sin(\pi x) = \sin(\pi x)/\pi^2$. Nhân của $K$ dương và đối xứng, nên @prop:bop-schur áp dụng được với $p = q = \sin(\pi x)$ và $\alpha = \beta = 1/\pi^2$. Vậy $\lVert K \rVert \le 1/\pi^2$, và $f = \sin(\pi x)$ cho đẳng thức. Cận trên $1/\sqrt{90} \approx 0.1054$ lớn hơn $1/\pi^2 \approx 0.1013$ khoảng $4\%$.
 :::
 
 ::: solution exr:bop-hardy
@@ -141,7 +141,7 @@ Hàm $x^{-1}$ trên $[1, \infty)$ có chuẩn $1$. Theo bất đẳng thức tam
 $$ I(s) \int_1^\infty x^{-2s} \, dx - \frac{1}{1 - s} \int_1^\infty x^{-1-s} \, dx = \frac{I(s)}{\varepsilon} - \frac{1}{s (1 - s)} . $$
 4. Theo các phần 1 đến 3,
 $$ \lVert H \rVert \ge \frac{\langle H a, a \rangle}{\lVert a \rVert_2^2} \ge \frac{I(s)/\varepsilon - 1/(s (1 - s))}{1 + 1/\varepsilon} = \frac{I(s) - \varepsilon/(s (1 - s))}{1 + \varepsilon} . $$
-Với $\frac14 \le s \le \frac34$, hàm dưới dấu tích phân của $I$ không vượt quá $(t^{-1/4} + t^{-3/4})/(1 + t)$, một hàm khả tích, nên $I$ liên tục tại $\frac12$ theo định lý hội tụ bị trội. Với $t = r^2$, $I(\frac12) = 2 \int_0^\infty dr/(1 + r^2) = \pi$. Khi $s \to \frac12$, $\varepsilon \to 0$ và chặn dưới dần tới $\pi$. Cùng với @thm:bop-hilbert-inequality, $\lVert H \rVert = \pi$.
+Với $\frac14 \le s \le \frac34$, hàm dưới dấu tích phân của $I$ không vượt quá $(t^{-1/4} + t^{-3/4})/(1 + t)$, một hàm khả tích, nên $I$ liên tục tại $\frac12$ theo định lý hội tụ bị trội. Với $t = r^2$, $I(\frac12) = 2 \int_0^\infty dr/(1 + r^2) = \pi$. Khi $s \to \frac12$, $\varepsilon \to 0$ và cận dưới dần tới $\pi$. Cùng với @thm:bop-hilbert-inequality, $\lVert H \rVert = \pi$.
 :::
 
 ::: solution exr:bop-compute
@@ -165,11 +165,11 @@ Với các ma trận của @alg:bop-discretize, các giá trị như sau.
 | 1000 | $0.6366196$ | $0.1013213$ |
 | giới hạn | $2/\pi = 0.6366198$ | $1/\pi^2 = 0.1013212$ |
 
-Các giá trị của $V$ tăng tới $2/\pi$ từ bên dưới, đúng như chặn trên $\lVert P V P \rVert \le \lVert V \rVert$ đòi hỏi. Các giá trị của $K$ giảm tới $1/\pi^2$ từ bên trên, với các sai số $8.4 \cdot 10^{-4}$, $8.3 \cdot 10^{-6}$ và $8.3 \cdot 10^{-8}$. Mỗi sai số bằng khoảng $1/100$ sai số trước đó, nên nó có cấp $h^2$.
+Các giá trị của $V$ tăng tới $2/\pi$ từ bên dưới, đúng như cận trên $\lVert P V P \rVert \le \lVert V \rVert$ đòi hỏi. Các giá trị của $K$ giảm tới $1/\pi^2$ từ bên trên, với các sai số $8.4 \cdot 10^{-4}$, $8.3 \cdot 10^{-6}$ và $8.3 \cdot 10^{-8}$. Mỗi sai số bằng khoảng $1/100$ sai số trước đó, nên nó có cấp $h^2$.
 :::
 
 ::: solution exr:bop-lean
-Trong Mathlib, `E →L[ℝ] F` là không gian các ánh xạ tuyến tính bị chặn, với chuẩn toán tử `ContinuousLinearMap.opNorm`. Bổ đề `le_opNorm` là chặn trên định nghĩa của nó. Một phiếm hàm `f : StrongDual ℝ E` là một ánh xạ `E →L[ℝ] ℝ`, nên cùng bổ đề đó áp dụng được.
+Trong Mathlib, `E →L[ℝ] F` là không gian các ánh xạ tuyến tính bị chặn, với chuẩn toán tử `ContinuousLinearMap.opNorm`. Bổ đề `le_opNorm` là cận trên định nghĩa của nó. Một phiếm hàm `f : StrongDual ℝ E` là một ánh xạ `E →L[ℝ] ℝ`, nên cùng bổ đề đó áp dụng được.
 
 ```lean
 import Mathlib.Analysis.Normed.Operator.Basic

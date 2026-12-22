@@ -37,7 +37,7 @@ Theo @prop:hder-five-point, tại các điểm trong ta có $|\Delta_h u - \Delt
 
 Đây là dạng rời rạc của @prop:plp-bound, với cùng hàm bậc hai. Với $u = \sin(\pi x) \sinh(\pi y) / \sinh \pi$ ta có $M = \pi^4$. Chương trình tìm được các sai số sau:
 
-| $N$ | Sai số lớn nhất | Chặn $\pi^4 h^2/48$ | Thừa số |
+| $N$ | Sai số lớn nhất | Cận $\pi^4 h^2/48$ | Thừa số |
 | --- | --- | --- | --- |
 | $8$ | $4.32 \cdot 10^{-3}$ | $3.17 \cdot 10^{-2}$ | |
 | $16$ | $1.11 \cdot 10^{-3}$ | $7.93 \cdot 10^{-3}$ | $3.90$ |

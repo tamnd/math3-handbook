@@ -27,14 +27,14 @@ và đại lượng này âm tại mọi điểm không phải là điểm cân 
 Cho $\mathbf{x}' = -\nabla V(\mathbf{x})$ là một hệ gradient trên $W$.
 
 1. Dọc theo mỗi nghiệm không phải là điểm cân bằng, $V$ giảm ngặt. Đặc biệt, hệ không có nghiệm tuần hoàn nào ngoài các điểm cân bằng.
-2. Nếu $\mathbf{p}$ là một cực tiểu địa phương chặt của $V$ và không có điểm tới hạn nào khác của $V$ nằm gần $\mathbf{p}$, thì $\mathbf{p}$ ổn định tiệm cận.
+2. Nếu $\mathbf{p}$ là một cực tiểu địa phương ngặt của $V$ và không có điểm tới hạn nào khác của $V$ nằm gần $\mathbf{p}$, thì $\mathbf{p}$ ổn định tiệm cận.
 3. Nếu một nghiệm ở lại trong một tập con compact của $W$ với mọi $t \ge 0$, thì mỗi điểm giới hạn của nó là một điểm cân bằng.
 :::
 
 ::: proof
 1. Theo tính duy nhất, một nghiệm đi qua một điểm có $\nabla V \ne \mathbf{0}$ không bao giờ tới một điểm cân bằng. Vậy @eq:lyap-gradient-vdot âm tại mọi thời điểm, và $V(\mathbf{x}(t))$ giảm ngặt. Một nghiệm tuần hoàn với chu kỳ $T > 0$ sẽ có $V(\mathbf{x}(T)) = V(\mathbf{x}(0))$.
 
-2. Chọn một hình cầu $B_r$ tâm $\mathbf{p}$ trong $W$ mà trên đó $V(\mathbf{x}) > V(\mathbf{p})$ với $\mathbf{x} \ne \mathbf{p}$ và $\nabla V(\mathbf{x}) \ne \mathbf{0}$ với $\mathbf{x} \ne \mathbf{p}$. Khi đó $V - V(\mathbf{p})$ là một hàm Lyapunov chặt tại $\mathbf{p}$ trên $B_r$, theo @eq:lyap-gradient-vdot. Áp dụng @thm:lyap-asymptotic.
+2. Chọn một hình cầu $B_r$ tâm $\mathbf{p}$ trong $W$ mà trên đó $V(\mathbf{x}) > V(\mathbf{p})$ với $\mathbf{x} \ne \mathbf{p}$ và $\nabla V(\mathbf{x}) \ne \mathbf{0}$ với $\mathbf{x} \ne \mathbf{p}$. Khi đó $V - V(\mathbf{p})$ là một hàm Lyapunov ngặt tại $\mathbf{p}$ trên $B_r$, theo @eq:lyap-gradient-vdot. Áp dụng @thm:lyap-asymptotic.
 
 3. Cho $\mathbf{x}(t)$ ở lại trong tập compact $K$. Như trong chứng minh @thm:lyap-lasalle, $V(\mathbf{x}(t))$ giảm tới một giới hạn $L$, $V = L$ trên $\omega(\boldsymbol{\xi})$, và $\dot V = 0$ tại mỗi điểm của $\omega(\boldsymbol{\xi})$, vì $\omega(\boldsymbol{\xi})$ bất biến (@lem:lyap-limit-set). Theo @eq:lyap-gradient-vdot, $\nabla V = \mathbf{0}$ ở đó.
 :::
@@ -42,12 +42,12 @@ Cho $\mathbf{x}' = -\nabla V(\mathbf{x})$ là một hệ gradient trên $W$.
 ::: lean prop:lyap-gradient
 :::
 
-Tuyến tính hóa tại một điểm cân bằng $\mathbf{p}$ là $A = -D^2 V(\mathbf{p})$, tức là đối của [[hessian-matrix|ma trận Hesse]] của $V$. Nó đối xứng (@prop:hessian-symmetric), nên các trị riêng của nó là thực. Do đó một hệ gradient không có điểm tiêu và không có tâm gần một điểm cân bằng mà tại đó ma trận Hesse khả nghịch. Khi ma trận Hesse xác định dương, $\mathbf{p}$ là một cực tiểu địa phương chặt (@thm:second-derivative-test-rn), và mọi trị riêng của $A$ đều âm.
+Tuyến tính hóa tại một điểm cân bằng $\mathbf{p}$ là $A = -D^2 V(\mathbf{p})$, tức là đối của [[hessian-matrix|ma trận Hesse]] của $V$. Nó đối xứng (@prop:hessian-symmetric), nên các trị riêng của nó là thực. Do đó một hệ gradient không có điểm tiêu và không có tâm gần một điểm cân bằng mà tại đó ma trận Hesse khả nghịch. Khi ma trận Hesse xác định dương, $\mathbf{p}$ là một cực tiểu địa phương ngặt (@thm:second-derivative-test-rn), và mọi trị riêng của $A$ đều âm.
 
 ::: example ex:lyap-gradient-two-wells (Hai giếng)
 Xét $V = x_1^4 - 2 x_1^2 + x_2^2$ trên $\mathbb{R}^2$. Hệ gradient là
 $$ x_1' = 4 x_1 - 4 x_1^3 , \qquad x_2' = -2 x_2 . $$
-Các điểm tới hạn là $\mathbf{0}$ và $(\pm 1, 0)$. Tại $(\pm 1, 0)$ ma trận Hesse là $\operatorname{diag}(8, 2)$, nên các điểm này là cực tiểu chặt với $V = -1$, và chúng ổn định tiệm cận. Tại $\mathbf{0}$ ma trận Hesse là $\operatorname{diag}(-4, 2)$, và tuyến tính hóa $\operatorname{diag}(4, -2)$ là một điểm yên ngựa.
+Các điểm tới hạn là $\mathbf{0}$ và $(\pm 1, 0)$. Tại $(\pm 1, 0)$ ma trận Hesse là $\operatorname{diag}(8, 2)$, nên các điểm này là cực tiểu ngặt với $V = -1$, và chúng ổn định tiệm cận. Tại $\mathbf{0}$ ma trận Hesse là $\operatorname{diag}(-4, 2)$, và tuyến tính hóa $\operatorname{diag}(4, -2)$ là một điểm yên ngựa.
 
 Ở đây hai phương trình không ràng buộc nhau, và ta có thể tìm chính xác các miền hút. Đường pha của $x_1' = 4 x_1 (1 - x_1^2)$ (@thm:foe-phase-line) cho thấy $x_1(t) \to 1$ khi $x_1(0) > 0$ và $x_1(t) \to -1$ khi $x_1(0) < 0$. Ngoài ra $x_2(t) = x_2(0) e^{-2t} \to 0$. Vậy miền hút của $(1, 0)$ là nửa mặt phẳng $x_1 > 0$, và miền hút của $(-1, 0)$ là nửa mặt phẳng $x_1 < 0$. Các nghiệm trên trục $x_2$ dần tới điểm yên ngựa. @fig:lyap-gradient cho thấy các quỹ đạo.
 :::
@@ -77,15 +77,15 @@ Con lắc $x_1' = x_2$, $x_2' = -\sin x_1$ là hệ Hamilton của năng lượn
 Cho $\mathbf{x}' = J \nabla H(\mathbf{x})$ là một hệ Hamilton trên $W$.
 
 1. $H$ là một [[first-integral|tích phân đầu]]: nó không đổi dọc theo mọi nghiệm.
-2. Nếu $\mathbf{p}$ là một cực tiểu địa phương chặt hoặc một cực đại địa phương chặt của $H$, thì $\mathbf{p}$ là một điểm cân bằng, và nó ổn định nhưng không ổn định tiệm cận.
+2. Nếu $\mathbf{p}$ là một cực tiểu địa phương ngặt hoặc một cực đại địa phương ngặt của $H$, thì $\mathbf{p}$ là một điểm cân bằng, và nó ổn định nhưng không ổn định tiệm cận.
 :::
 
 ::: proof
 1. Theo @eq:lyap-vdot, $\dot H = \nabla H \cdot J \nabla H = \nabla H^{\mathsf T} J \nabla H$. Số này bằng chuyển vị của nó $\nabla H^{\mathsf T} J^{\mathsf T} \nabla H = -\dot H$, nên $\dot H = 0$.
 
-2. Tại một cực trị địa phương $\nabla H(\mathbf{p}) = \mathbf{0}$, nên $\mathbf{p}$ là một điểm cân bằng. Cho $\mathbf{p}$ là một cực tiểu địa phương chặt. Trên một hình cầu $B_r$ tâm $\mathbf{p}$, hàm $H - H(\mathbf{p})$ dương trừ tại $\mathbf{p}$, và đạo hàm của nó dọc theo các nghiệm bằng $0$. Vậy nó là một hàm Lyapunov, và $\mathbf{p}$ ổn định theo @thm:lyap-stability. Với một cực đại chặt, dùng $H(\mathbf{p}) - H$, hàm này cũng không đổi dọc theo các nghiệm.
+2. Tại một cực trị địa phương $\nabla H(\mathbf{p}) = \mathbf{0}$, nên $\mathbf{p}$ là một điểm cân bằng. Cho $\mathbf{p}$ là một cực tiểu địa phương ngặt. Trên một hình cầu $B_r$ tâm $\mathbf{p}$, hàm $H - H(\mathbf{p})$ dương trừ tại $\mathbf{p}$, và đạo hàm của nó dọc theo các nghiệm bằng $0$. Vậy nó là một hàm Lyapunov, và $\mathbf{p}$ ổn định theo @thm:lyap-stability. Với một cực đại ngặt, dùng $H(\mathbf{p}) - H$, hàm này cũng không đổi dọc theo các nghiệm.
 
-Giả sử $\mathbf{p}$ ổn định tiệm cận, với mọi nghiệm xuất phát từ $B_\eta$ dần tới $\mathbf{p}$. Với $\boldsymbol{\xi} \in B_\eta$, $H(\boldsymbol{\xi}) = H(\varphi_t(\boldsymbol{\xi})) \to H(\mathbf{p})$, nên $H(\boldsymbol{\xi}) = H(\mathbf{p})$. Với $\boldsymbol{\xi} \ne \mathbf{p}$ gần $\mathbf{p}$, điều này mâu thuẫn với tính chặt của cực trị.
+Giả sử $\mathbf{p}$ ổn định tiệm cận, với mọi nghiệm xuất phát từ $B_\eta$ dần tới $\mathbf{p}$. Với $\boldsymbol{\xi} \in B_\eta$, $H(\boldsymbol{\xi}) = H(\varphi_t(\boldsymbol{\xi})) \to H(\mathbf{p})$, nên $H(\boldsymbol{\xi}) = H(\mathbf{p})$. Với $\boldsymbol{\xi} \ne \mathbf{p}$ gần $\mathbf{p}$, điều này mâu thuẫn với tính ngặt của cực trị.
 :::
 
 ::: lean prop:lyap-hamiltonian
@@ -96,7 +96,7 @@ Mệnh đề nói nhiều hơn tuyến tính hóa. Tại một điểm cân bằ
 ::: example ex:lyap-double-well (Một hạt trong giếng kép)
 Xét $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$. Hệ Hamilton là
 $$ x_1' = x_2 , \qquad x_2' = x_1 - x_1^3 . $$
-Nó mô tả một hạt trong thế $\frac14 x_1^4 - \frac12 x_1^2$, có hai giếng tại $x_1 = \pm 1$. Các điểm cân bằng là $\mathbf{0}$ và $(\pm 1, 0)$. Tại $(\pm 1, 0)$ ma trận Hesse của $H$ là $\operatorname{diag}(2, 1)$, nên các điểm này là cực tiểu chặt với $H = -\frac14$. Theo @prop:lyap-hamiltonian chúng ổn định và không ổn định tiệm cận. Các tuyến tính hóa của chúng có các trị riêng $\pm i\sqrt2$.
+Nó mô tả một hạt trong thế $\frac14 x_1^4 - \frac12 x_1^2$, có hai giếng tại $x_1 = \pm 1$. Các điểm cân bằng là $\mathbf{0}$ và $(\pm 1, 0)$. Tại $(\pm 1, 0)$ ma trận Hesse của $H$ là $\operatorname{diag}(2, 1)$, nên các điểm này là cực tiểu ngặt với $H = -\frac14$. Theo @prop:lyap-hamiltonian chúng ổn định và không ổn định tiệm cận. Các tuyến tính hóa của chúng có các trị riêng $\pm i\sqrt2$.
 
 Tại $\mathbf{0}$ tuyến tính hóa là $x_1' = x_2$, $x_2' = x_1$, với các trị riêng $\pm 1$, nên $\mathbf{0}$ không ổn định. Mỗi quỹ đạo nằm trong một tập mức của $H$. Với $-\frac14 < c < 0$, tập mức $H = c$ gồm hai đường cong kín, mỗi đường trong một giếng, và với $c > 0$ nó là một đường cong kín bao quanh cả hai giếng. Trường không triệt tiêu trên các đường cong này, nên mỗi đường là một quỹ đạo tuần hoàn. @fig:lyap-hamiltonian cho thấy chúng. So sánh với @fig:lyap-gradient: hệ gradient của cùng một loại hàm có các quỹ đạo cắt ngang các đường mức, còn hệ Hamilton có các quỹ đạo chạy dọc theo các đường mức.
 :::

@@ -26,7 +26,7 @@ Sau chương này bạn có thể:
 - tìm thời điểm nghiệm của $u_t + a(u)u_x = 0$ bị vỡ, và chứng minh rằng không có nghiệm $C^1$ nào đi xa hơn;
 - giải phương trình liên tục bằng định thức Jacobi của một dòng, và tìm tốc độ tăng trưởng của một quần thể có cấu trúc tuổi;
 - nói $g(x - bt)$ là nghiệm của phương trình vận chuyển theo nghĩa nào khi $g$ có bước nhảy;
-- lập trình lược đồ ngược gió, chứng minh chặn sai số của nó, và chọn bước thời gian cho nó.
+- lập trình lược đồ ngược gió, chứng minh cận sai số của nó, và chọn bước thời gian cho nó.
 
 ## Kiến thức cần có
 

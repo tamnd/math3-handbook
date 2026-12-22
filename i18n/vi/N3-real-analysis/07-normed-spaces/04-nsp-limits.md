@@ -54,7 +54,7 @@ Cho $K$ là một không gian mêtric compact, và cho $f_n, f \colon K \to \mat
 :::
 
 ::: proof
-Đặt $g_n = f - f_n$. Mỗi $g_n$ liên tục, $g_n \ge g_{n+1} \ge 0$, và $g_n(x) \to 0$ với mỗi $x$. Cho $\varepsilon > 0$, và đặt $U_n = \{ x \in K : g_n(x) < \varepsilon \}$. Mỗi $U_n$ là mở, vì là tạo ảnh của một tập mở qua một ánh xạ liên tục. Vì $g_{n+1} \le g_n$ nên $U_n \subseteq U_{n+1}$. Mỗi $x$ nằm trong một $U_n$ nào đó, vì $g_n(x) \to 0$. Vậy các tập $U_n$ tạo thành một phủ mở của $K$, và hữu hạn tập trong số chúng phủ $K$. Các tập này tăng dần, nên tập lớn nhất trong số đó, $U_N$, là toàn bộ $K$. Với $n \ge N$ và mọi $x$, điều này cho $0 \le g_n(x) \le g_N(x) < \varepsilon$. Với $f_n$ giảm, áp dụng điều này cho $-f_n$.
+Đặt $g_n = f - f_n$. Mỗi $g_n$ liên tục, $g_n \ge g_{n+1} \ge 0$, và $g_n(x) \to 0$ với mỗi $x$. Cho $\varepsilon > 0$, và đặt $U_n = \{ x \in K : g_n(x) < \varepsilon \}$. Mỗi $U_n$ là mở, vì là nghịch ảnh của một tập mở qua một ánh xạ liên tục. Vì $g_{n+1} \le g_n$ nên $U_n \subseteq U_{n+1}$. Mỗi $x$ nằm trong một $U_n$ nào đó, vì $g_n(x) \to 0$. Vậy các tập $U_n$ tạo thành một phủ mở của $K$, và hữu hạn tập trong số chúng phủ $K$. Các tập này tăng dần, nên tập lớn nhất trong số đó, $U_N$, là toàn bộ $K$. Với $n \ge N$ và mọi $x$, điều này cho $0 \le g_n(x) \le g_N(x) < \varepsilon$. Với $f_n$ giảm, áp dụng điều này cho $-f_n$.
 :::
 
 ::: lean prop:nsp-dini

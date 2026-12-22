@@ -29,7 +29,7 @@ Cho $n \ge 1$. Chứng tỏ rằng phương trình $e^{z} = 3 z^n$ có $n$ nghi�
 ::: exercise exr:argp-injective-entire {level=2}
 Cho $f$ là một hàm nguyên đơn ánh.
 
-1. Dùng @thm:argp-open-mapping để chứng tỏ rằng $f(1/z)$ không có điểm bất thường cốt yếu tại $0$. Gợi ý: so sánh ảnh của $\mathbb{D}$ và của $\{ |z| > 1 \}$, và dùng @thm:laur-casorati-weierstrass.
+1. Dùng @thm:argp-open-mapping để chứng tỏ rằng $f(1/z)$ không có điểm kỳ dị cốt yếu tại $0$. Gợi ý: so sánh ảnh của $\mathbb{D}$ và của $\{ |z| > 1 \}$, và dùng @thm:laur-casorati-weierstrass.
 2. Suy ra rằng $f$ là một đa thức, và cùng với @prop:argp-univalent-derivative rằng $f(z) = az + b$ với $a \ne 0$.
 :::
 

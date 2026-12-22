@@ -101,7 +101,7 @@ Với $y(0) = -1$, công thức $-(a - t)^2/4 = -1$ tại $t = 0$ cho $a = 2$. T
 :::
 
 ::: solution exr:exu-hard-spring
-Hệ là $x' = y$, $y' = -x - x^3$. Khi đó $\nabla H \cdot \mathbf{f} = (x + x^3)y + y(-x - x^3) = 0$. Vì $H \ge \frac12 (x^2 + y^2)$ nên mỗi tập mức bị chặn, và nó đóng vì là tạo ảnh của một điểm. Vậy mỗi nghiệm nằm trong một tập compact, và theo @cor:exu-blowup-strip nó tồn tại với mọi $t$. Điều kiện tăng trưởng không thỏa: $\lVert \mathbf{f}(x, 0) \rVert = |x + x^3|$ không bị chặn bởi $a + b|x|$. Tích phân đầu làm được điều mà @prop:exu-linear-growth không làm được.
+Hệ là $x' = y$, $y' = -x - x^3$. Khi đó $\nabla H \cdot \mathbf{f} = (x + x^3)y + y(-x - x^3) = 0$. Vì $H \ge \frac12 (x^2 + y^2)$ nên mỗi tập mức bị chặn, và nó đóng vì là nghịch ảnh của một điểm. Vậy mỗi nghiệm nằm trong một tập compact, và theo @cor:exu-blowup-strip nó tồn tại với mọi $t$. Điều kiện tăng trưởng không thỏa: $\lVert \mathbf{f}(x, 0) \rVert = |x + x^3|$ không bị chặn bởi $a + b|x|$. Tích phân đầu làm được điều mà @prop:exu-linear-growth không làm được.
 :::
 
 ::: solution exr:exu-blowup-compute

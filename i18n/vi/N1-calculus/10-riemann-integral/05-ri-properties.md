@@ -55,7 +55,7 @@ Tích của các hàm khả tích cũng khả tích. Chứng minh dùng @lem:ri-
 Miền dưới đồ thị của $f(x) = 0.6 + 1.4x - 0.75x^2 + 0.12x^3$ trên $[a, b] = [0.4, 3.6]$, bị cắt tại $c = 1.9$. Hai phần có diện tích $\int_a^c f \approx 2.0064$ và $\int_c^b f \approx 2.2636$, và gộp lại chúng cho diện tích $\int_a^b f \approx 4.2701$ của cả miền.
 :::
 
-Tính cộng tính là sự kiện 3 của @sec:ri-area, và tính thứ tự là sự kiện 2. Phần 3 áp dụng cho các hàm hằng, cùng với @ex:ri-constant, cho các chặn
+Tính cộng tính là sự kiện 3 của @sec:ri-area, và tính thứ tự là sự kiện 2. Phần 3 áp dụng cho các hàm hằng, cùng với @ex:ri-constant, cho các cận
 $$ m(b - a) \le \int_a^b f \le M(b - a) \qquad\text{khi } m \le f(x) \le M \text{ trên } [a, b] . $$ {#eq:ri-integral-bounds}
 
 ## Hướng của tích phân
@@ -74,7 +74,7 @@ $$ \int_0^1 (3x^2 - 2x + 5) \, dx = 3 \cdot \frac13 - 2 \cdot \frac12 + 5 \cdot 
 ::: example ex:ri-estimate (Một ước lượng không cần tính)
 Cho $f(x) = 1/(1 + x^2)$ trên $[0, 1]$. Hàm này liên tục, nên nó khả tích. Nó giảm từ 1 xuống $\tfrac12$, nên @eq:ri-integral-bounds cho
 $$ \frac12 \le \int_0^1 \frac{dx}{1 + x^2} \le 1 . $$
-Cắt tại $\tfrac12$ và dùng các chặn trên mỗi nửa, với $f(\tfrac12) = \tfrac45$:
+Cắt tại $\tfrac12$ và dùng các cận cho mỗi nửa, với $f(\tfrac12) = \tfrac45$:
 $$ \frac12 \cdot \frac45 + \frac12 \cdot \frac12 = 0.65 \le \int_0^1 \frac{dx}{1 + x^2} \le \frac12 \cdot 1 + \frac12 \cdot \frac45 = 0.9 . $$
 Đây là một tổng dưới và một tổng trên ứng với phân hoạch $\{0, \tfrac12, 1\}$. Chương 16 chỉ ra rằng tích phân này bằng $\pi/4 \approx 0.785$.
 :::

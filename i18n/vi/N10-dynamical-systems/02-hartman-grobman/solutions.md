@@ -71,7 +71,7 @@ Với $a = 0.3$ và $b = 0.3$, các điểm bất động thỏa $0.3 x^2 + 0.7 
 ::: solution exr:hgr-classify
 Trước hết giả sử $\lambda, \mu > 0$ và cả hai đều nhỏ hơn $1$. Chọn $\alpha > 0$ với $\lambda^\alpha = \mu$, tức là $\alpha = \log \mu / \log \lambda$, và cho $h(x) = \operatorname{sign}(x) |x|^\alpha$. Nó là một phép đồng phôi của $\mathbb{R}$, và $h(\lambda x) = \lambda^\alpha h(x) = \mu h(x)$. Cùng công thức đó dùng được khi cả hai lớn hơn $1$, và khi cả hai đều âm, vì $h(\lambda x) = \operatorname{sign}(\lambda) |\lambda|^\alpha h(x)$ với $|\lambda|^\alpha = |\mu|$.
 
-Ngược lại, cho $h$ liên hợp $x \mapsto \lambda x$ với $x \mapsto \mu x$. Một phép đồng phôi của $\mathbb{R}$ là đơn điệu chặt. Nếu $h$ tăng, $x \mapsto \mu x = h(\lambda h^{-1}(x))$ tăng đúng khi $\lambda > 0$, và điều này cũng đúng khi $h$ giảm, vì khi đó hai lần đảo chiều triệt tiêu nhau. Vậy $\lambda$ và $\mu$ cùng dấu. Một phép liên hợp đưa các quỹ đạo dần tới điểm bất động $0$ thành các quỹ đạo dần tới $h(0) = 0$, vì $0$ là điểm bất động duy nhất của mỗi ánh xạ. Vậy $|\lambda| < 1$ khi và chỉ khi $|\mu| < 1$.
+Ngược lại, cho $h$ liên hợp $x \mapsto \lambda x$ với $x \mapsto \mu x$. Một phép đồng phôi của $\mathbb{R}$ là đơn điệu ngặt. Nếu $h$ tăng, $x \mapsto \mu x = h(\lambda h^{-1}(x))$ tăng đúng khi $\lambda > 0$, và điều này cũng đúng khi $h$ giảm, vì khi đó hai lần đảo chiều triệt tiêu nhau. Vậy $\lambda$ và $\mu$ cùng dấu. Một phép liên hợp đưa các quỹ đạo dần tới điểm bất động $0$ thành các quỹ đạo dần tới $h(0) = 0$, vì $0$ là điểm bất động duy nhất của mỗi ánh xạ. Vậy $|\lambda| < 1$ khi và chỉ khi $|\mu| < 1$.
 :::
 
 ::: solution exr:hgr-adapted-two
@@ -113,7 +113,7 @@ Theo @thm:hgr-hartman-grobman, có một phép đồng phôi $h \colon U \to V$ 
 ::: solution exr:hgr-continuous-dependence
 Với $F = 0$, ánh xạ $f$ chính là $A$, và toán tử của @eq:hgr-operator là $T_G(u)_s = A u_s \circ A^{-1} + G(I + u)_s \circ A^{-1}$ và $T_G(u)_u = A^{-1}(u_u \circ A - G(I + u)_u)$. Nó là một ánh xạ co với hằng số $\kappa = \lambda + \delta$, vì $\lambda(1 + \delta) \le \lambda + \delta$. Với $u$ cố định, $\lVert T_G(u) - T_{G'}(u) \rVert_\infty \le \lVert G - G' \rVert_\infty$. Khi đó
 $$ \lVert u_G - u_{G'} \rVert_\infty = \lVert T_G(u_G) - T_{G'}(u_{G'}) \rVert_\infty \le \kappa \lVert u_G - u_{G'} \rVert_\infty + \lVert G - G' \rVert_\infty , $$
-điều này cho chặn với $C = 1/(1 - \lambda - \delta)$.
+điều này cho cận với $C = 1/(1 - \lambda - \delta)$.
 :::
 
 ::: solution exr:hgr-resonant-family

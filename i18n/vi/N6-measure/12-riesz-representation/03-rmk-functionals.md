@@ -15,7 +15,7 @@ Một **phiếm hàm tuyến tính dương** trên $C_c(X)$ là một ánh xạ 
 Một phiếm hàm dương thì đơn điệu: nếu $f \le g$, thì $\Lambda g - \Lambda f = \Lambda(g - f) \ge 0$. Vì $-|f| \le f \le |f|$, nó cho $|\Lambda f| \le \Lambda |f|$.
 
 ::: example ex:rmk-functionals (Các phiếm hàm dương)
-1. Phép định giá $\Lambda f = f(x)$ tại một điểm $x \in X$.
+1. Phép lấy giá trị $\Lambda f = f(x)$ tại một điểm $x \in X$.
 2. Tích phân $\Lambda f = \int_{\mathbb{R}^n} f \, dm_n$.
 3. Tổng $\Lambda f = \sum_{k \in \mathbb{Z}} f(k)$ trên $C_c(\mathbb{R})$. Chỉ hữu hạn số hạng khác $0$, vì giá của $f$ bị chặn.
 4. Tích phân $\Lambda f = \int f \, d\mu$ với một độ đo Borel $\mu$ hữu hạn trên các tập compact. Một hàm $f \in C_c(X)$ đo được Borel và $|f| \le M \mathbf{1}_{\operatorname{supp} f}$ với $M = \max |f|$, nên $f$ khả tích.

@@ -52,7 +52,7 @@ Vậy các trung bình Abel của một hàm liên tục $f$ chính là nghiệm
 ::: example ex:fejr-square-abel (Các trung bình Abel của sóng vuông)
 Theo @eq:fejr-square-sum, với $z = re^{i\theta}$,
 $$ A_r w(\theta) = \frac{4}{\pi} \sum_{k \text{ odd}} \frac{r^k \sin k\theta}{k} = \frac{4}{\pi} \operatorname{Im} \sum_{k \text{ odd}} \frac{z^k}{k} = \frac{2}{\pi} \operatorname{Im} \log \frac{1 + z}{1 - z} , $$
-ở đây ta dùng $\sum_{k \text{ odd}} z^k / k = \frac12 \log \frac{1 + z}{1 - z}$ khi $|z| < 1$, với nhánh chính của logarit. Như trong N5, $\frac{1 + z}{1 - z} = \frac{1 - r^2 + 2ir \sin \theta}{|1 - z|^2}$, có phần thực dương. Vậy
+ở đây ta dùng $\sum_{k \text{ odd}} z^k / k = \frac12 \log \frac{1 + z}{1 - z}$ khi $|z| < 1$, với nhánh chính của lôgarit. Như trong N5, $\frac{1 + z}{1 - z} = \frac{1 - r^2 + 2ir \sin \theta}{|1 - z|^2}$, có phần thực dương. Vậy
 $$ A_r w(\theta) = \frac{2}{\pi} \arctan \frac{2r \sin \theta}{1 - r^2} . $$ {#eq:fejr-square-abel}
 Với $0 < \theta < \pi$, giá trị này nằm ngặt giữa $0$ và $1$, nên các trung bình Abel không bao giờ vượt quá, và nó dần tới $1$ khi $r \to 1$. Tại $\theta = 0$ và $\theta = \pi$, nó bằng $0$.
 :::

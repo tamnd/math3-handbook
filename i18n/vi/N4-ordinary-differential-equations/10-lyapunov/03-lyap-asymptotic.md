@@ -8,12 +8,12 @@ reviewed_by: ""
 
 Trong @ex:lyap-find-quadratic, $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ dần tới $0$, và vì $V \ge \lVert \mathbf{x} \rVert^2$, mọi nghiệm đều dần tới $\mathbf{0}$. Điều khiến các nghiệm quay về là $\dot V = -2V$ âm tại mọi điểm trừ điểm cân bằng. Mục này chứng minh rằng một $\dot V$ âm cho ta tính ổn định tiệm cận, và dùng các tập mức của $V$ để tìm một miền gồm những điểm bị hút.
 
-## Hàm Lyapunov chặt
+## Hàm Lyapunov ngặt
 
-Một hàm Lyapunov $V \colon U \to \mathbb{R}$ tại $\mathbf{p}$ với $\dot V(\mathbf{x}) < 0$ với mọi $\mathbf{x} \in U$ mà $\mathbf{x} \ne \mathbf{p}$ được gọi là một **hàm Lyapunov chặt**. Năng lượng của con lắc trong @ex:lyap-pendulum không chặt, dù có hay không có ma sát, vì $\dot E = 0$ ở mọi nơi có $x_2 = 0$.
+Một hàm Lyapunov $V \colon U \to \mathbb{R}$ tại $\mathbf{p}$ với $\dot V(\mathbf{x}) < 0$ với mọi $\mathbf{x} \in U$ mà $\mathbf{x} \ne \mathbf{p}$ được gọi là một **hàm Lyapunov ngặt**. Năng lượng của con lắc trong @ex:lyap-pendulum không ngặt, dù có hay không có ma sát, vì $\dot E = 0$ ở mọi nơi có $x_2 = 0$.
 
 ::: theorem thm:lyap-asymptotic (Định lý Lyapunov về ổn định tiệm cận)
-Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, và cho $\mathbf{p} \in W$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$. Nếu $\mathbf{f}$ có một hàm Lyapunov chặt tại $\mathbf{p}$, thì $\mathbf{p}$ là một điểm cân bằng ổn định tiệm cận.
+Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, và cho $\mathbf{p} \in W$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$. Nếu $\mathbf{f}$ có một hàm Lyapunov ngặt tại $\mathbf{p}$, thì $\mathbf{p}$ là một điểm cân bằng ổn định tiệm cận.
 :::
 
 ::: proof
@@ -31,7 +31,7 @@ Chứng minh chỉ cần $\dot V < 0$ trên $B_\varepsilon$ bỏ đi $\mathbf{p}
 ::: example ex:lyap-cubic-pair (Tuyến tính hóa là một phép quay)
 Xét $x_1' = -x_2 - x_1^3$, $x_2' = x_1 - x_2^3$. Tuyến tính hóa tại $\mathbf{0}$ là phép quay $x_1' = -x_2$, $x_2' = x_1$, một tâm. Với $V = x_1^2 + x_2^2$,
 $$ \dot V = 2 x_1 (-x_2 - x_1^3) + 2 x_2 (x_1 - x_2^3) = -2 (x_1^4 + x_2^4) , $$
-là số âm trừ tại $\mathbf{0}$. Vậy $V$ là một hàm Lyapunov chặt trên $\mathbb{R}^2$, và $\mathbf{0}$ ổn định tiệm cận. Sự suy giảm là chậm: từ $x_1^4 + x_2^4 \ge \frac12 V^2$ ta được $\dot V \le -V^2$, nên $V(\mathbf{x}(t)) \le V(\boldsymbol{\xi}) / (1 + V(\boldsymbol{\xi}) t)$. Từ $x_1^4 + x_2^4 \le V^2$ ta được $\dot V \ge -2V^2$ và một cận dưới cùng loại. Vậy $V$ giảm như $1/t$, không theo hàm mũ. Mục 10.7 chỉ ra rằng các dấu $+x_1^3$ và $+x_2^3$ làm gốc tọa độ không ổn định (@ex:lyap-cubic-unstable).
+là số âm trừ tại $\mathbf{0}$. Vậy $V$ là một hàm Lyapunov ngặt trên $\mathbb{R}^2$, và $\mathbf{0}$ ổn định tiệm cận. Sự suy giảm là chậm: từ $x_1^4 + x_2^4 \ge \frac12 V^2$ ta được $\dot V \le -V^2$, nên $V(\mathbf{x}(t)) \le V(\boldsymbol{\xi}) / (1 + V(\boldsymbol{\xi}) t)$. Từ $x_1^4 + x_2^4 \le V^2$ ta được $\dot V \ge -2V^2$ và một cận dưới cùng loại. Vậy $V$ giảm như $1/t$, không theo hàm mũ. Mục 10.7 chỉ ra rằng các dấu $+x_1^3$ và $+x_2^3$ làm gốc tọa độ không ổn định (@ex:lyap-cubic-unstable).
 :::
 
 ## Miền hút
@@ -45,7 +45,7 @@ Cho $\mathbf{p}$ là một điểm cân bằng ổn định tiệm cận của $
 ::: lean def:lyap-basin
 :::
 
-Theo @def:lyap-asymptotic, miền hút chứa hình cầu $B_\eta$. Nó là một tập bất biến (@def:exu-invariant), vì hai điểm trên cùng một quỹ đạo có cùng tương lai sai khác một phép tịnh tiến thời gian. Nó cũng là tập mở, do tính liên tục của dòng (@exr:lyap-basin-open). Khi $\mathcal{A}(\mathbf{p}) = W$, ta nói $\mathbf{p}$ ổn định tiệm cận toàn cục. Trong @ex:lyap-cubic-pair gốc tọa độ ổn định tiệm cận toàn cục, vì $V$ chặt trên toàn bộ $\mathbb{R}^2$ và mọi đĩa $V \le c$ đều compact. Mệnh đề sau trình bày lập luận này trong trường hợp tổng quát.
+Theo @def:lyap-asymptotic, miền hút chứa hình cầu $B_\eta$. Nó là một tập bất biến (@def:exu-invariant), vì hai điểm trên cùng một quỹ đạo có cùng tương lai sai khác một phép tịnh tiến thời gian. Nó cũng là tập mở, do tính liên tục của dòng (@exr:lyap-basin-open). Khi $\mathcal{A}(\mathbf{p}) = W$, ta nói $\mathbf{p}$ ổn định tiệm cận toàn cục. Trong @ex:lyap-cubic-pair gốc tọa độ ổn định tiệm cận toàn cục, vì $V$ ngặt trên toàn bộ $\mathbb{R}^2$ và mọi đĩa $V \le c$ đều compact. Mệnh đề sau trình bày lập luận này trong trường hợp tổng quát.
 
 ::: proposition prop:lyap-sublevel (Các tập mức dưới nằm trong miền hút)
 Cho $\mathbf{p}$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$, cho $V \colon U \to \mathbb{R}$ là một hàm Lyapunov tại $\mathbf{p}$, và cho $c > 0$. Giả sử tập
@@ -56,7 +56,7 @@ là compact. Khi đó $\Omega_c$ bất biến dương, và mỗi nghiệm xuất
 ::: proof
 Cho $\boldsymbol{\xi} \in \Omega_c$ và $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$. Giả sử nghiệm rời khỏi $\Omega_c$, và cho $t_1 \ge 0$ là cận trên đúng của các thời điểm $s$ với $\mathbf{x}([0, s]) \subseteq \Omega_c$. Khi đó $\mathbf{x}(t_1) \in \Omega_c$, vì $\Omega_c$ đóng. Vì $U$ mở, $\mathbf{x}(t) \in U$ với $t$ thuộc một khoảng $[t_1, t_1 + h)$ nào đó. Trên $[0, t_1 + h)$ nghiệm nằm trong $U$, nên $V(\mathbf{x}(t))$ không tăng ở đó, và $V(\mathbf{x}(t)) \le V(\boldsymbol{\xi}) \le c$. Vậy $\mathbf{x}(t) \in \Omega_c$ trên $[0, t_1 + h)$, mâu thuẫn với cách chọn $t_1$. Do đó $\mathbf{x}(t) \in \Omega_c$ chừng nào nó còn tồn tại, và theo @thm:exu-blowup nó tồn tại với mọi $t \ge 0$.
 
-Bây giờ cho $\dot V < 0$ trên $\Omega_c$ bỏ đi $\mathbf{p}$. Tập $U' = \{ \mathbf{x} \in U : V(\mathbf{x}) < c \}$ mở và chứa $\mathbf{p}$, và thu hẹp của $V$ lên $U'$ là một hàm Lyapunov chặt. Vậy $\mathbf{p}$ ổn định tiệm cận theo @thm:lyap-asymptotic. Với $\boldsymbol{\xi} \in \Omega_c$, hai bước của chứng minh @thm:lyap-asymptotic vẫn đúng khi thay $\overline{B}_\varepsilon$ bằng $\Omega_c$, vì nghiệm ở lại trong tập compact $\Omega_c$. Ở Bước 1, tập $K$ bây giờ là $\Omega_c$ bỏ đi $B_\rho$, là tập compact và không chứa $\mathbf{p}$. Vậy $\mathbf{x}(t) \to \mathbf{p}$.
+Bây giờ cho $\dot V < 0$ trên $\Omega_c$ bỏ đi $\mathbf{p}$. Tập $U' = \{ \mathbf{x} \in U : V(\mathbf{x}) < c \}$ mở và chứa $\mathbf{p}$, và thu hẹp của $V$ lên $U'$ là một hàm Lyapunov ngặt. Vậy $\mathbf{p}$ ổn định tiệm cận theo @thm:lyap-asymptotic. Với $\boldsymbol{\xi} \in \Omega_c$, hai bước của chứng minh @thm:lyap-asymptotic vẫn đúng khi thay $\overline{B}_\varepsilon$ bằng $\Omega_c$, vì nghiệm ở lại trong tập compact $\Omega_c$. Ở Bước 1, tập $K$ bây giờ là $\Omega_c$ bỏ đi $B_\rho$, là tập compact và không chứa $\mathbf{p}$. Vậy $\mathbf{x}(t) \to \mathbf{p}$.
 :::
 
 Chứng minh dùng tính compact của $\Omega_c$. Với $V = x_1^2 / (1 + x_1^2) + x_2^2$ trên $\mathbb{R}^2$, tập $V \le c$ không bị chặn khi $c \ge 1$, và khi đó mệnh đề không nói gì về nó.
@@ -108,7 +108,7 @@ return false
 Phần kiểm thử của gói chạy phương pháp trên @eq:lyap-basin-system với một lưới $41 \times 41$ điểm trên hình vuông $[-4, 4]^2$, $T = 40$, $h = 0.01$, $r = 10^{-3}$ và $R = 100$. Mọi điểm lưới với $|x_1 x_2 - 2| \ge 0.1$ đều rơi vào đúng phía của hyperbol. Tỉ lệ điểm lưới được đánh dấu là bị hút là $0.6847$. Tỉ lệ chính xác của diện tích hình vuông nằm trong miền hút là $1 - (28 - 12 \ln 2)/64 \approx 0.6925$, và chênh lệch đến từ các điểm lưới gần hyperbol.
 
 ::: check chk:lyap-asymptotic
-1. $V = x_1^2 + x_2^2$ có phải là một hàm Lyapunov chặt tại $\mathbf{0}$ của $x_1' = -x_1$, $x_2' = -x_2 + x_1 x_2$ trên toàn bộ $\mathbb{R}^2$ không? Nó chặt trên đĩa nào?
+1. $V = x_1^2 + x_2^2$ có phải là một hàm Lyapunov ngặt tại $\mathbf{0}$ của $x_1' = -x_1$, $x_2' = -x_2 + x_1 x_2$ trên toàn bộ $\mathbb{R}^2$ không? Nó ngặt trên đĩa nào?
 2. Điểm cân bằng $0$ của $x' = -x + x^3$ ổn định tiệm cận. Tìm miền hút của nó.
 3. Vì sao miền hút của một điểm cân bằng ổn định tiệm cận không bao giờ chứa một điểm cân bằng thứ hai?
 :::

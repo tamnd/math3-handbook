@@ -18,7 +18,7 @@ Chương 5 đã làm chính xác khái niệm “liên tục” tại từng đi
 
 Học xong chương này, bạn có thể:
 
-- chứng minh một phương trình có nghiệm trong một khoảng cho trước, và tìm nghiệm đó với độ chính xác cho trước bằng phương pháp chia đôi, với một chặn đã được chứng minh cho sai số và cho số bước;
+- chứng minh một phương trình có nghiệm trong một khoảng cho trước, và tìm nghiệm đó với độ chính xác cho trước bằng phương pháp chia đôi, với một cận đã được chứng minh cho sai số và cho số bước;
 - chứng minh rằng mỗi đa thức bậc lẻ có một nghiệm thực, và mỗi ánh xạ liên tục từ $[a, b]$ vào chính nó có một điểm bất động;
 - phát biểu định lý giá trị lớn nhất nhỏ nhất, và chỉ ra bằng ví dụ rằng mỗi giả thiết của nó đều cần thiết;
 - xác định một hàm có liên tục đều hay không, bằng một $\delta$ dùng được cho mọi điểm, hoặc bằng hai dãy chứng tỏ rằng không có $\delta$ như vậy;

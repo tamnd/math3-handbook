@@ -96,7 +96,7 @@ interp := func(x float64) float64 {
 Hàm ở bước 3 nhận đúng các giá trị $f_i$ tại các nút. Với nhân $x y$, $g = 1$ và công thức hình thang với $n$ nút cách đều và bước $h = 1/(n - 1)$, ta có thể giải phương pháp này bằng tay. Công thức tính đúng tích phân của $y$ và cho $\frac13 + \frac{h^2}{6}$ thay cho $\int_0^1 y^2 \, dy$. Vậy nghiệm Nyström là $1 + \lambda c_n x$ với $c_n = \frac12 / \big( 1 - \lambda (\frac13 + \frac{h^2}{6}) \big)$. @fig:fred-nystrom so sánh nó với nghiệm đúng khi $\lambda = 2$.
 
 ::: figure fig:fred-nystrom {fig=n7-fred-nystrom width=0.95}
-Trái: các nghiệm Nyström với công thức hình thang trên $4$, $8$ và $16$ nút cho nhân $x y$, $g = 1$ và $\lambda = 2$, so với nghiệm đúng $1 + 3 x$. Phải: sai số tại $x = 1$ theo số nút, trên các thang logarit. Các giá trị tại $x = 1$ là $4.375$, $4.0625$ và khoảng $4.0134$.
+Trái: các nghiệm Nyström với công thức hình thang trên $4$, $8$ và $16$ nút cho nhân $x y$, $g = 1$ và $\lambda = 2$, so với nghiệm đúng $1 + 3 x$. Phải: sai số tại $x = 1$ theo số nút, trên các thang lôgarit. Các giá trị tại $x = 1$ là $4.375$, $4.0625$ và khoảng $4.0134$.
 :::
 
 ::: check chk:fred-alternative

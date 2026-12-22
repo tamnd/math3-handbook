@@ -49,7 +49,7 @@ Với sóng vuông, $J = 2$ tại $0$ và $J = -2$ tại $\pi$, và $f' = 0$. V�
 Theo bổ đề Riemann-Lebesgue của mục sau, tích phân trong @eq:fser-jumps dần tới $0$. Vậy một bước nhảy duy nhất $J \ne 0$ cho $|n \hat f(n)| \to |J| / 2\pi$, và các hệ số có cấp đúng bằng $1/n$. @fig:fser-coefficients so sánh ba tốc độ: một bước nhảy, một góc, và một hàm có đạo hàm mọi cấp.
 
 ::: figure fig:fser-coefficients {fig=n8-fser-coefficients width=0.6}
-Các độ lớn $|\hat f(n)|$ trên thang logarit. Sóng vuông có $2/(\pi n)$ với $n$ lẻ (chấm đặc, hệ số góc $-1$). Sóng tam giác có $2/(\pi n^2)$ với $n$ lẻ (chấm rỗng, hệ số góc $-2$). Hàm trơn $e^{\cos \theta}$ có các hệ số $0.565$, $0.136$, $0.0222$, $0.00274$, $0.000271$ và $0.0000225$ với $n = 1, \dots, 6$, giảm nhanh hơn mọi lũy thừa của $n$.
+Các độ lớn $|\hat f(n)|$ trên thang lôgarit. Sóng vuông có $2/(\pi n)$ với $n$ lẻ (chấm đặc, hệ số góc $-1$). Sóng tam giác có $2/(\pi n^2)$ với $n$ lẻ (chấm rỗng, hệ số góc $-2$). Hàm trơn $e^{\cos \theta}$ có các hệ số $0.565$, $0.136$, $0.0222$, $0.00274$, $0.000271$ và $0.0000225$ với $n = 1, \dots, 6$, giảm nhanh hơn mọi lũy thừa của $n$.
 :::
 
 Vì $e^{\cos \theta}$ là $C^k$ với mọi $k$, @eq:fser-decay chặn các hệ số của nó bởi một hằng số nhân $|n|^{-k}$ với mọi $k$.

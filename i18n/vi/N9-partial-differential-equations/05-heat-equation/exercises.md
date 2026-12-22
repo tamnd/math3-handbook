@@ -68,7 +68,7 @@ Cho $u$ là một nghiệm bị chặn của $u_t = u_{xx}$ trên $\mathbb{R} \t
 ::: exercise exr:pht-periodic {level=3}
 Cho $g$ liên tục trên $\mathbb{R}$ với chu kỳ $1$, đặt $m = \int_0^1 g \, dy$, và cho $u = K_t * g$. Hãy chứng minh rằng
 $$ |u(x, t) - m| \le \frac{1}{\sqrt{\pi t}} \max |g| . $$
-Hãy viết $u$ thành một tích phân trên một chu kỳ với nhân $\sum_{j \in \mathbb{Z}} K_t(x - y + j)$, và so sánh tổng này với $\int_{\mathbb{R}} K_t = 1$. Chặn này có sắc khi $t$ lớn không?
+Hãy viết $u$ thành một tích phân trên một chu kỳ với nhân $\sum_{j \in \mathbb{Z}} K_t(x - y + j)$, và so sánh tổng này với $\int_{\mathbb{R}} K_t = 1$. Cận này có sắc khi $t$ lớn không?
 :::
 
 ::: exercise exr:pht-mean-value {level=3}

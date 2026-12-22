@@ -37,7 +37,7 @@ reviewed_by: ""
 
 ::: answer chk:psv-general
 1. Không. Theo @eq:psv-gradient, gradient của nó bằng $0$, nên $D(u, u) = 0$, trái với @eq:psv-poincare.
-2. Chỉ điều kiện về các bản tịnh tiến. Các hàm $R^{1 - n/2} v(x/R)$ đều có cùng $D$, và chuẩn của chúng tăng như $R$. Các bản dịch chuyển của một hàm không có chặn chung cho phần đuôi.
+2. Chỉ điều kiện về các bản tịnh tiến. Các hàm $R^{1 - n/2} v(x/R)$ đều có cùng $D$, và chuẩn của chúng tăng như $R$. Các bản dịch chuyển của một hàm không có cận chung cho phần đuôi.
 3. Ta có $\lambda_1 = \lambda_2 = j_{0,1}^2 = 5.7832$, mỗi hình tròn cho một trị riêng. Vậy @prop:psv-first cần một tập liên thông.
 4. Nó điều hòa. Vậy bổ đề Weyl, tính chất giá trị trung bình và nguyên lý cực đại mạnh áp dụng được cho nó.
 :::
@@ -51,14 +51,14 @@ reviewed_by: ""
 ::: answer chk:psv-minmax
 1. Ta có $\frac{2\pi^2}{4} = 4.93 \le \lambda_1 \le \frac{5\pi^2}{4} = 12.34$.
 2. Không gian sinh bởi các $\varphi_i$ với $i$ lớn có cực tiểu lớn, nên cực đại theo $E$ của cực tiểu sẽ bằng $\infty$.
-3. Không, mọi thương đều ít nhất bằng $\lambda_1$. Một chặn dưới đến từ một tập lớn hơn hoặc từ bất đẳng thức Poincaré.
+3. Không, mọi thương đều ít nhất bằng $\lambda_1$. Một cận dưới đến từ một tập lớn hơn hoặc từ bất đẳng thức Poincaré.
 :::
 
 ::: answer chk:psv-weyl
 1. Luật dự đoán $\frac{\omega_3^2}{(2\pi)^3} \lambda^{3/2} = \frac{2}{9\pi} \lambda^{3/2} \approx 0.0707 \, \lambda^{3/2}$ trị riêng.
 2. Hàm $u$ không nhất thiết bằng $0$ trên các mặt của một hình lập phương ngoài. Phép tích phân từng phần @eq:psv-by-parts đặt hàm sin ở phía của $\nabla u$, nên không có số hạng biên, và nó dẫn tới các hệ số côsin của $u$.
 3. Ở Bước 4, để có $|\overline U| = |U|$.
-4. Trước hết là $\lambda \to \infty$. Với $\lambda$ cố định và $a$ nhỏ, không hình lập phương nào có trị riêng dưới $\lambda$, và chặn dưới bằng $0$.
+4. Trước hết là $\lambda \to \infty$. Với $\lambda$ cố định và $a$ nhỏ, không hình lập phương nào có trị riêng dưới $\lambda$, và cận dưới bằng $0$.
 :::
 
 ::: answer chk:psv-computing

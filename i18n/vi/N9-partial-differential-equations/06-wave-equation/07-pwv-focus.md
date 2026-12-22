@@ -31,7 +31,7 @@ $$ u(0, t) = v_r(0, t) = \frac{d}{dt} \big( t \gamma(t) \big) = \frac{d}{dt} \Bi
 Khi $t \to 1$, đạo hàm cấp hai của vế phải có dáng điệu như $-15 (1 - t^2)^{-1/2}$ và không bị chặn. Điều này mâu thuẫn với $u \in C^2(\mathbb{R}^3 \times [0, 1])$.
 :::
 
-Theo phần 2, không có chặn nào dạng $\sup_x |u(x, t)| \le C(t) \sup |g|$ đúng được trong $\mathbb{R}^3$. Số hạng $t \sup|\nabla g|$ trong @eq:pwv-kirchhoff-bound là cần thiết. Trên một đường thẳng, $\sup |g|$ là đủ, theo @eq:pwv-stability. Phần 3 chỉ ra rằng không thể thay lớp $C^3$ trong @thm:pwv-kirchhoff bằng $C^2$. Ở xa tâm, @eq:pwv-radial không chứa đạo hàm nào của dữ kiện: sự mất mát xảy ra tại nơi sóng gặp chính nó.
+Theo phần 2, không có cận nào dạng $\sup_x |u(x, t)| \le C(t) \sup |g|$ đúng được trong $\mathbb{R}^3$. Số hạng $t \sup|\nabla g|$ trong @eq:pwv-kirchhoff-bound là cần thiết. Trên một đường thẳng, $\sup |g|$ là đủ, theo @eq:pwv-stability. Phần 3 chỉ ra rằng không thể thay lớp $C^3$ trong @thm:pwv-kirchhoff bằng $C^2$. Ở xa tâm, @eq:pwv-radial không chứa đạo hàm nào của dữ kiện: sự mất mát xảy ra tại nơi sóng gặp chính nó.
 
 ::: example ex:pwv-focus (Một vỏ cầu chạy về tâm)
 Cho $h = 0$, và cho $\gamma(s) = \big( 1 - (s - 3)^2 \big)^4$ khi $2 \le s \le 4$ và $\gamma = 0$ tại các $s \ge 0$ khác. Dữ kiện là một vỏ cầu bán kính $3$ với giá trị lớn nhất bằng $1$. Dữ kiện này thuộc lớp $C^3$, vì $\gamma$ và ba đạo hàm đầu của nó bằng $0$ tại $s = 2$ và $s = 4$. Vỏ cầu tách thành hai nửa, một nửa chạy ra ngoài và một nửa chạy vào trong.
@@ -57,10 +57,10 @@ Lũy thừa của $t$ là tốt nhất: nếu $g = 0$ và $h(x) = \eta(|x|) \ge 
 
 Ý tưởng là phần nằm trong hình cầu $B(0, a)$ của một mặt cầu bán kính bất kỳ có diện tích không quá $4\pi a^2$. Trong @eq:pwv-kirchhoff-surface, diện tích này được chia cho $4\pi t^2$, và một thừa số $t$ quay lại cùng với $\nabla g$ và $h$. @exr:pwv-decay yêu cầu chứng minh.
 
-Chặn này dành cho giá trị lớn nhất trên mọi $x$. Tại một điểm cố định $x$, nghiệm bằng $0$ sau thời điểm $|x| + a$, theo nguyên lý Huygens.
+Cận này dành cho giá trị lớn nhất trên mọi $x$. Tại một điểm cố định $x$, nghiệm bằng $0$ sau thời điểm $|x| + a$, theo nguyên lý Huygens.
 
 ::: check chk:pwv-focus
 1. Cho $g = 0$ và $h(x) = |x|^2$. Hãy tìm $u(x, t)$ từ @eq:pwv-radial.
 2. Trong @ex:pwv-focus, vì sao $u(0, t) = 0$ khi $t \ge 4$?
-3. Dùng @prop:pwv-decay cho dữ kiện với $a = 1$, $A = 0$ và $B = 1$. Hãy so sánh chặn tại $t = 5$ với giá trị trong @ex:pwv-sound.
+3. Dùng @prop:pwv-decay cho dữ kiện với $a = 1$, $A = 0$ và $B = 1$. Hãy so sánh cận tại $t = 5$ với giá trị trong @ex:pwv-sound.
 :::

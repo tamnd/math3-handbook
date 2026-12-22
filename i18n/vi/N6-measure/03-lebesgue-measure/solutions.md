@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:omeas-outer
-1. Tập này chứa $[2, 5]$, nên độ đo ngoài của nó ít nhất là $3$ theo @thm:omeas-interval. Các điểm $1/n$ tạo thành một tập đếm được, có độ đo ngoài $0$ theo @prop:omeas-countable-null, nên tính cộng tính dưới cho chặn trên $0 + 3$.
+1. Tập này chứa $[2, 5]$, nên độ đo ngoài của nó ít nhất là $3$ theo @thm:omeas-interval. Các điểm $1/n$ tạo thành một tập đếm được, có độ đo ngoài $0$ theo @prop:omeas-countable-null, nên tính cộng tính dưới cho cận trên $0 + 3$.
 2. Chuỗi bắt đầu bằng một khoảng chứa $a$, rồi lấy một khoảng chứa đầu mút phải của khoảng vừa lấy, và cứ thế. Với $N$ khoảng, ở mỗi bước chuỗi dùng một khoảng mới, nên nó vượt qua $b$ sau nhiều nhất $N$ bước. Với vô hạn khoảng, các đầu mút phải có thể tăng tới một điểm $c < b$, và chuỗi không bao giờ tới được $b$.
 3. Không. Nó đơn điệu và $\mu^*(\emptyset) = 0$, nhưng $\mathbb{N}$ là hợp của các tập $\{n\}$, nên tính cộng tính dưới đếm được sẽ cho $1 \le 0$.
 :::

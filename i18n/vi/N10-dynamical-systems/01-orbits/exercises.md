@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:orb-squaring-orbits {level=1}
-Cho $f(x) = x^2$ trên $\mathbb{R}$. Với mỗi $x \in \mathbb{R}$, mô tả quỹ đạo thuận của $x$, cho biết $x$ là điểm bất động, điểm tuần hoàn hay điểm cuối cùng tuần hoàn, và tìm $\omega(x)$. Những điểm nào không có tạo ảnh, và những điểm nào có hai tạo ảnh?
+Cho $f(x) = x^2$ trên $\mathbb{R}$. Với mỗi $x \in \mathbb{R}$, mô tả quỹ đạo thuận của $x$, cho biết $x$ là điểm bất động, điểm tuần hoàn hay điểm cuối cùng tuần hoàn, và tìm $\omega(x)$. Những điểm nào không có nghịch ảnh, và những điểm nào có hai nghịch ảnh?
 :::
 
 ::: exercise exr:orb-quadratic-minus-one {level=1}

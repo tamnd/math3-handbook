@@ -9,7 +9,7 @@ reviewed_by: ""
 Cắt đĩa đơn vị dọc theo bán kính từ $-1$ tới $0$. Đĩa có vết cắt còn lại trông không giống đĩa: nó có một đoạn biên mà nó chạm tới từ hai phía. Dù vậy, vẫn có một ánh xạ chỉnh hình song ánh từ đĩa có vết cắt lên đĩa, được dựng từ một căn bậc hai và vài ánh xạ Möbius. @fig:rmt-opening cho thấy ánh xạ này biến đổi một lưới tọa độ cực như thế nào. Định lý ánh xạ Riemann nói rằng điều tương tự đúng cho mọi miền đơn liên khác $\mathbb{C}$. Miền đó có thể có biên gồ ghề như một fractal, và vẫn có một ánh xạ bảo giác đưa nó lên đĩa.
 
 ::: figure fig:rmt-opening {fig=n5-rmt-opening width=1}
-(a) Đĩa có vết cắt $U = \mathbb{D} \setminus (-1, 0]$ và tạo ảnh của các đường tròn $|w| = 0.25, 0.5, 0.75, 0.9$ và của mười sáu bán kính qua ánh xạ Riemann $f$ của $U$ với $f(1/2) = 0$ và $f'(1/2) > 0$. (b) Đĩa cùng các đường tròn và các bán kính.
+(a) Đĩa có vết cắt $U = \mathbb{D} \setminus (-1, 0]$ và nghịch ảnh của các đường tròn $|w| = 0.25, 0.5, 0.75, 0.9$ và của mười sáu bán kính qua ánh xạ Riemann $f$ của $U$ với $f(1/2) = 0$ và $f'(1/2) > 0$. (b) Đĩa cùng các đường tròn và các bán kính.
 :::
 
 Không có công thức nào cho ánh xạ trong trường hợp tổng quát, nên chứng minh phải tìm nó theo cách khác. Nó tìm ánh xạ có đạo hàm lớn nhất tại một điểm trong số các ánh xạ đơn ánh vào đĩa. Giá trị lớn nhất tồn tại nhờ một định lý compact cho các hàm chỉnh hình, định lý Montel về họ chuẩn tắc, xuất phát từ định lý Arzelà-Ascoli của N3. Chương này trước hết xây dựng không gian các hàm chỉnh hình với sự hội tụ đều địa phương, rồi chứng minh định lý Montel và định lý ánh xạ. Chương kết thúc với những gì xảy ra tại biên, hàm Koebe, và một phép lặp của Koebe để tính ánh xạ.

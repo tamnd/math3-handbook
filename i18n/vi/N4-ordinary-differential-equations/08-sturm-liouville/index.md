@@ -22,7 +22,7 @@ Sau chương này bạn có thể:
 - chứng minh đồng nhất thức Lagrange, và suy ra rằng các trị riêng là số thực và đơn, và các hàm riêng trực giao với trọng $w$;
 - chứng minh các định lý tách và so sánh của Sturm và dùng chúng để chặn khoảng cách giữa các không điểm;
 - lập phương trình của góc Prüfer, chứng minh rằng góc này tăng theo $\lambda$, và dùng nó để chứng minh định lý dao động;
-- tính các trị riêng bằng phương pháp bắn trên góc Prüfer, và ước lượng chúng bằng định luật Weyl;
+- tính các trị riêng bằng phương pháp bắn trên góc Prüfer, và ước lượng chúng bằng luật Weyl;
 - khai triển một hàm theo các hàm riêng, với sự hội tụ trung bình và, với các hàm trơn, sự hội tụ đều;
 - chặn trên và chặn dưới trị riêng thứ nhất bằng thương Rayleigh.
 

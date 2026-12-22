@@ -60,7 +60,7 @@ Tại $t = 2$, dây lại có hình dạng ban đầu. Tại $t = 1$, dây có h
 
 Góc của $g$ tách thành hai góc có độ mạnh bằng một nửa, chạy xa nhau với tốc độ $1$. Giữa chúng, độ dốc là trung bình của $4$ và $-\frac43$, tức là $\frac43$. Đây là đoạn thẳng ở giữa trong @fig:pwv-opening. Khi một góc tới một đầu dây, nó quay ngược lại.
 
-Chu kỳ $\frac{2L}{c}$ như nhau với mọi hình dạng và mọi độ mạnh của cú kéo. Vậy dây có một cao độ duy nhất, và hình dạng $g$ chỉ quyết định âm sắc. Chương 7 viết $u$ thành tổng của các sóng đứng $\sin \frac{m\pi x}{L} \cos \frac{m\pi ct}{L}$ với $m = 1, 2, \dots$ và tìm độ mạnh của chúng từ $g$.
+Chu kỳ $\frac{2L}{c}$ như nhau với mọi hình dạng và mọi độ mạnh của cú kéo. Vậy dây có một cao độ duy nhất, và hình dạng $g$ chỉ quyết định âm sắc. Chương 7 viết $u$ thành tổng của các sóng dừng $\sin \frac{m\pi x}{L} \cos \frac{m\pi ct}{L}$ với $m = 1, 2, \dots$ và tìm độ mạnh của chúng từ $g$.
 
 ::: check chk:pwv-reflection
 1. Hàm $g(x) = \sin x$, $h(x) = \cos x$ trên $[0, \infty)$ vi phạm điều kiện nào trong @eq:pwv-corner? Vì sao không thể có nghiệm lớp $C^2$?

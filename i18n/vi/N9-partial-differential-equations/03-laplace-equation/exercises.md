@@ -52,7 +52,7 @@ Cho $u$ điều hòa trên $\mathbb{R}^n$ với $u > 0$. Chứng minh rằng $u$
 :::
 
 ::: exercise exr:plp-gradient {level=3}
-Chứng minh chặn $|\nabla u(x)| \le \frac{n}{r} \max_{\partial B(x, r)} |u|$ của @prop:plp-gradient bằng định lý divergence.
+Chứng minh cận $|\nabla u(x)| \le \frac{n}{r} \max_{\partial B(x, r)} |u|$ của @prop:plp-gradient bằng định lý divergence.
 
 1. Với một vectơ đơn vị $e$, hãy áp dụng tính chất giá trị trung bình cho $e \cdot \nabla u$, rồi biến tích phân trên hình cầu thành một tích phân trên mặt cầu.
 2. Giữ lại thừa số $|e \cdot \nu|$, và tìm hằng số tốt hơn $\frac{3}{2r}$ khi $n = 3$.

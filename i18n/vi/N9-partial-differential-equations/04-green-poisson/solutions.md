@@ -150,7 +150,7 @@ Cuối cùng $\sigma(\sigma(x)) = x$ và $|\sigma(x)| = \frac1\rho$. Vậy $\mat
 
 *Các giá trị biên.* Cho $M = \sup |g|$, $y_0 \in \mathbb{R}^{n-1}$ và $\varepsilon > 0$. Chọn $\delta$ với $|g(y) - g(y_0)| \le \varepsilon$ khi $|y - y_0| < \delta$. Cho $|x - (y_0, 0)| < \frac\delta2$. Khi $|y - y_0| \ge \delta$ ta có $|x - y| \ge |y - y_0| - \frac\delta2 \ge \frac12 |y - y_0|$. Vậy
 $$ |u(x) - g(y_0)| \le \varepsilon + 2M \cdot \frac{2 x_n}{n\omega_n} \int_{|y - y_0| \ge \delta} \frac{2^n \, dy}{|y - y_0|^n} . $$
-Tích phân cuối cùng hữu hạn, vì số mũ $n$ lớn hơn số chiều $n - 1$. Chặn này dần tới $\varepsilon$ khi $x_n \to 0$.
+Tích phân cuối cùng hữu hạn, vì số mũ $n$ lớn hơn số chiều $n - 1$. Cận này dần tới $\varepsilon$ khi $x_n \to 0$.
 
 *Tính duy nhất.* Gọi $w$ là hiệu của hai nghiệm bị chặn, với $w = 0$ trên mặt phẳng. Theo @prop:pgn-reflection với $W = \mathbb{R}^n$, hàm này thác triển được thành một hàm điều hòa trên $\mathbb{R}^n$, và thác triển đó bị chặn. Theo @cor:plp-liouville nó là hằng số, và hằng số đó bằng $0$.
 :::

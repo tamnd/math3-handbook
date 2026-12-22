@@ -46,7 +46,7 @@ Cho $f$ thuộc lớp $C^1$ trên $[0, \pi]$ với $\int_0^\pi f = 0$. Thác tri
 :::
 
 ::: exercise exr:fwrk-log {level=2}
-Cho $x_n = \log n$, logarit tự nhiên. Gọi $c(N)$ là số các $n \le N$ có phần lẻ $\log n - \lfloor \log n \rfloor$ nằm trong $[0, \frac12)$.
+Cho $x_n = \log n$, lôgarit tự nhiên. Gọi $c(N)$ là số các $n \le N$ có phần lẻ $\log n - \lfloor \log n \rfloor$ nằm trong $[0, \frac12)$.
 
 1. Chứng minh rằng $c(N)/N \to \frac{1}{1 + \sqrt e} = 0.37754$ dọc theo $N = \lfloor e^M \rfloor$, $M = 1, 2, \dots$
 2. Chứng minh rằng $c(N)/N \to \frac{\sqrt e}{1 + \sqrt e} = 0.62246$ dọc theo $N = \lfloor e^{M + 1/2} \rfloor$. Kết luận rằng $\log n$ không phân bố đều modulo $1$.

@@ -68,7 +68,7 @@ Trong mỗi trường hợp, @thm:intermediate-value cho nghiệm.
 :::
 
 ::: solution exr:int-odd-degree-bound
-Chia cho 2: $x^3 - 3.5x + 15$. Khi đó $S = 0 + 3.5 + 15 = 18.5$ và $M = 37$. Ta được $p(37) = 101077 > 0$ và $p(-37) = -101017 < 0$. Vì $p(-3) = -3$ và $p(-2) = 28$, có một nghiệm nằm trong $(-3, -2)$. Với $x^2 + 1$, chặn cho $x^2(1 + r(x)) > 0$ với $|x| \ge M$ ở cả hai phía, vì $(-M)^2 > 0$. Không có lần đổi dấu nào.
+Chia cho 2: $x^3 - 3.5x + 15$. Khi đó $S = 0 + 3.5 + 15 = 18.5$ và $M = 37$. Ta được $p(37) = 101077 > 0$ và $p(-37) = -101017 < 0$. Vì $p(-3) = -3$ và $p(-2) = 28$, có một nghiệm nằm trong $(-3, -2)$. Với $x^2 + 1$, cận cho $x^2(1 + r(x)) > 0$ với $|x| \ge M$ ở cả hai phía, vì $(-M)^2 > 0$. Không có lần đổi dấu nào.
 :::
 
 ::: solution exr:int-onto-coincidence
@@ -102,7 +102,7 @@ Vì $g$ là toàn ánh, có $s, t \in [0, 1]$ với $g(s) = 0$ và $g(t) = 1$. �
 :::
 
 ::: solution exr:int-uniform-pieces
-1. Cho $\varepsilon > 0$, và cho $\delta_1$ và $\delta_2$ dùng được cho $\varepsilon/2$ trên $[a, b]$ và trên $[b, c]$. Đặt $\delta = \min(\delta_1, \delta_2)$, và cho $|x - y| < \delta$ với $x < y$. Nếu cả hai điểm nằm trong cùng một mảnh, chặn là hiển nhiên. Nếu $x \le b \le y$ thì $|x - b| < \delta$ và $|b - y| < \delta$, nên $|f(x) - f(y)| \le |f(x) - f(b)| + |f(b) - f(y)| < \varepsilon$.
+1. Cho $\varepsilon > 0$, và cho $\delta_1$ và $\delta_2$ dùng được cho $\varepsilon/2$ trên $[a, b]$ và trên $[b, c]$. Đặt $\delta = \min(\delta_1, \delta_2)$, và cho $|x - y| < \delta$ với $x < y$. Nếu cả hai điểm nằm trong cùng một mảnh, cận là hiển nhiên. Nếu $x \le b \le y$ thì $|x - b| < \delta$ và $|b - y| < \delta$, nên $|f(x) - f(y)| \le |f(x) - f(b)| + |f(b) - f(y)| < \varepsilon$.
 2. Theo @thm:heine-cantor, $f$ liên tục đều trên $[0, 1]$. Lập luận của phần 1 dùng được cho $[0, 1]$ và $[1, \infty)$ theo cùng cách.
 3. $\sqrt x$ liên tục trên $[0, \infty)$. Trên $[1, \infty)$, $|\sqrt x - \sqrt y| = |x - y|/(\sqrt x + \sqrt y) \le \tfrac12|x - y|$, nên hàm liên tục đều ở đó. Phần 2 cho kết quả.
 :::

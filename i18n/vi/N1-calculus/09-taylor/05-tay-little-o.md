@@ -54,7 +54,7 @@ $$ |R_n(x)| \le \varepsilon |\xi - a|^{n-1} |x - a| \le \varepsilon |x - a|^n . 
 Vậy $R_n(x) = o\big((x - a)^n\big)$.
 :::
 
-Dạng Peano không cho chặn nào với một $x$ cho trước. Nó chỉ cho biết $R_n(x)$ dần tới 0 nhanh đến mức nào khi $x \to a$. Đổi lại, nó cần ít giả thiết hơn: với $n = 2$, hàm $f'$ chỉ cần khả vi tại $a$.
+Dạng Peano không cho cận nào với một $x$ cho trước. Nó chỉ cho biết $R_n(x)$ dần tới 0 nhanh đến mức nào khi $x \to a$. Đổi lại, nó cần ít giả thiết hơn: với $n = 2$, hàm $f'$ chỉ cần khả vi tại $a$.
 
 Một đa thức xấp xỉ $f$ tới cấp $o\big((x - a)^n\big)$ chính là đa thức Taylor. Điều này cho phép ta tìm đa thức Taylor mà không cần đạo hàm.
 

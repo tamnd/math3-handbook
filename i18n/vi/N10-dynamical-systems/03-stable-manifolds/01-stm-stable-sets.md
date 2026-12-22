@@ -50,7 +50,7 @@ Hàm $w$ còn làm được nhiều hơn. Ánh xạ $h(x, y) = (x, \, y - x^2)$ 
 Các quỹ đạo của $f(x, y) = (x/2, \, 2y - \frac74 x^2)$. Các điểm trên parabol $y = x^2$ (màu nhấn) di chuyển dọc theo nó vào điểm yên ngựa tại $0$. Các điểm ở trên và ở dưới parabol tiến lại gần trục $y$, tập không ổn định, và khoảng cách $y - x^2$ nhân đôi sau mỗi bước.
 :::
 
-Trong ví dụ này, tập ổn định là một đường cong trơn toàn cục, cho bởi một công thức. Nói chung, cả hai điều đó đều không đúng. Ba mục tiếp theo chứng minh rằng tập ổn định địa phương của một điểm bất động hyperbolic là một đĩa trơn tiếp xúc với $E^s$. Tập toàn cục là hợp các tạo ảnh của nó, và @sec:stm-homoclinic cho thấy hợp đó có thể hỗn loạn đến mức nào.
+Trong ví dụ này, tập ổn định là một đường cong trơn toàn cục, cho bởi một công thức. Nói chung, cả hai điều đó đều không đúng. Ba mục tiếp theo chứng minh rằng tập ổn định địa phương của một điểm bất động hyperbolic là một đĩa trơn tiếp xúc với $E^s$. Tập toàn cục là hợp các nghịch ảnh của nó, và @sec:stm-homoclinic cho thấy hợp đó có thể hỗn loạn đến mức nào.
 
 ::: check chk:stm-stable-sets
 1. Với ánh xạ của @eq:stm-parabola-map, tính ba bước của các quỹ đạo của $(2, 4)$ và của $(2, 3)$, và các giá trị của $y - x^2$ dọc theo chúng.
