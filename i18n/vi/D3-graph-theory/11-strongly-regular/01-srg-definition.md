@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị chính quy mạnh"
 source: content/D3-graph-theory/11-strongly-regular/01-srg-definition.md
-source_hash: "d41e00fc"
+source_hash: "db22c52d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $G$ là một đồ thị có $n$ đỉnh, không đầy đủ và không ph
 1. mọi đỉnh có bậc $k$;
 2. hai đỉnh kề nhau bất kỳ có đúng $a$ đỉnh kề chung;
 3. hai đỉnh phân biệt không kề nhau bất kỳ có đúng $c$ đỉnh kề chung.
+:::
+
+::: lean def:srg-strongly-regular
 :::
 
 Ta loại $K_n$ và phần bù của nó, vì một trong hai số $a$ và $c$ không có nghĩa với chúng.
@@ -44,6 +47,9 @@ Phần bù của một đồ thị chính quy mạnh với các tham số $(n, k
 Phần bù $\bar G$ là $(n - k - 1)$-chính quy, và nó không đầy đủ và cũng có cạnh. Cho $u$ và $v$ phân biệt. Một đỉnh kề chung của $u$ và $v$ trong $\bar G$ là một đỉnh khác $u$ và $v$ nằm ngoài $N(u) \cup N(v)$. Nếu $u$ và $v$ kề nhau trong $\bar G$, thì $N(u) \cup N(v)$ có $2k - c$ phần tử, không phần tử nào là $u$ hay $v$, và còn lại $n - 2 - (2k - c)$ đỉnh. Nếu $u$ và $v$ kề nhau trong $G$, thì $N(u) \cup N(v)$ có $2k - a$ phần tử, hai trong số đó là $u$ và $v$, và còn lại $n - 2 - (2k - a - 2)$ đỉnh.
 :::
 
+::: lean prop:srg-complement
+:::
+
 Đồ thị Petersen cho $(10, 6, 3, 4)$, các tham số của $T(5)$, đúng như phải thế. Bốn tham số không độc lập với nhau.
 
 ::: theorem thm:srg-parameter-relation (Hệ thức giữa các tham số)
@@ -53,6 +59,9 @@ $$ k(k - a - 1) = (n - k - 1)c . $$ {#eq:srg-relation}
 
 ::: proof
 Cố định một đỉnh $v$. Cho $N$ là tập $k$ đỉnh kề của nó và $M$ là tập $n - k - 1$ đỉnh còn lại không kề với $v$. Ta đếm các cạnh giữa $N$ và $M$ theo hai cách (@fig:srg-double-count). Một đỉnh $w \in N$ có $k$ đỉnh kề: $v$, rồi $a$ đỉnh trong $N$, vì đó là các đỉnh kề chung của $v$ và $w$, và $k - a - 1$ đỉnh còn lại trong $M$. Một đỉnh $x \in M$ có đúng $c$ đỉnh kề trong $N$, là các đỉnh kề chung của $v$ và $x$. Vậy số cạnh là $k(k - a - 1) = (n - k - 1)c$.
+:::
+
+::: lean thm:srg-parameter-relation
 :::
 
 ::: figure fig:srg-double-count {fig=d3-srg-double-count width=0.55}

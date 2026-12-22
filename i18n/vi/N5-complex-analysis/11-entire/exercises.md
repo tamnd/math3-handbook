@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/11-entire/exercises.md
-source_hash: "9b384e34"
+source_hash: "279262fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Dùng @alg:ent-sine-product, bằng Go hoặc một ngôn ngữ khác.
 
 ::: exercise exr:ent-lean-euler {level=2 lean=true}
 Mathlib phát biểu tích của hàm sin là `Complex.tendsto_euler_sin_prod`: với mỗi số phức $z$, các tích riêng $\pi z \prod_{j < n} (1 - z^2/(j + 1)^2)$ dần tới $\sin \pi z$. Phát biểu điều này trong Lean với một $z$ tổng quát. Sau đó suy ra rằng tại $z = \frac{1}{2}$ các tích riêng dần tới $1$.
+:::
+
+::: lean exr:ent-lean-euler
 :::
 
 ::: exercise exr:ent-weierstrass-proof {level=3}

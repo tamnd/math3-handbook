@@ -42,6 +42,9 @@ $$ F(f_2, g_2) \circ F(f_1, g_1) = L_{X''}(g_2) \circ M_{Y'}(f_2) \circ L_{X'}(g
 The hypothesis for $f_2$ and $g_1$ replaces the middle pair by $L_{X''}(g_1) \circ M_Y(f_2)$. Then the laws of $L_{X''}$ and $M_Y$ give $L_{X''}(g_2 \circ g_1) \circ M_Y(f_2 \circ f_1) = F(f_2 \circ f_1, g_2 \circ g_1)$.
 :::
 
+::: lean thm:fnt-bifunctor
+:::
+
 For $\operatorname{Hom}$, the hypothesis is associativity: composing with $g$ after and with $f$ before can be done in either order. The theorem has a companion for natural transformations. Let $F, G \colon \mathcal{C} \times \mathcal{D} \to \mathcal{E}$ be functors and $\alpha_{X, Y} \colon F(X, Y) \to G(X, Y)$ a family of morphisms. If $\alpha$ is natural in $X$ for each fixed $Y$, and natural in $Y$ for each fixed $X$, then it is natural as a transformation $F \Rightarrow G$. The square for $(f, g)$ splits as the square for $(f, 1)$ beside the square for $(1, g)$, by the factorization in the proof. So "natural in each variable" and "natural" mean the same.
 
 ::: check chk:fnt-cat

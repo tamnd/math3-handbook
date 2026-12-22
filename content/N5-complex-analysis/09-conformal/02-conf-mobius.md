@@ -10,6 +10,9 @@ $$ T(z) = \frac{az + b}{cz + d} . $$ {#eq:conf-mobius}
 If $c \ne 0$, we put $T(-d/c) = \infty$ and $T(\infty) = \frac{a}{c}$. If $c = 0$, we put $T(\infty) = \infty$. We write $T_M$ for the map with the matrix $M = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$.
 :::
 
+::: lean def:conf-mobius
+:::
+
 The condition $ad - bc \ne 0$ says that the [[determinant]] of $M$ is not $0$. It excludes the constant maps: if $ad = bc$, the numerator and the denominator are proportional. The values at $\infty$ and at $-d/c$ are the limits of $T(z)$, so $T$ is continuous on $\hat{\mathbb{C}}$ with the chordal distance of Chapter 1. Where $cz + d \ne 0$,
 $$ T'(z) = \frac{a (cz + d) - c (az + b)}{(cz + d)^2} = \frac{ad - bc}{(cz + d)^2} \ne 0 , $$ {#eq:conf-mobius-derivative}
 so $T$ is conformal on $\mathbb{C}$ minus the pole.

@@ -1,7 +1,7 @@
 ---
 title: Khung
 source: content/F6-category-theory/03-equivalences/05-eqv-skeleton.md
-source_hash: "f24dddb5"
+source_hash: "0726c2dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các ví dụ của mục trước đã thay một phạm trù bằng một ph�
 
 ::: definition def:eqv-skeleton (Phạm trù khung, khung)
 Một phạm trù là một **phạm trù khung** khi hai vật đẳng cấu bất kỳ của nó đều bằng nhau. Một **khung** của một phạm trù $\mathcal{C}$ là một phạm trù con đầy $\mathcal{S}$ của $\mathcal{C}$ vừa là phạm trù khung vừa chứa một vật đẳng cấu với mỗi vật của $\mathcal{C}$.
+:::
+
+::: lean def:eqv-skeleton
 :::
 
 Vậy một khung có đúng một vật trong mỗi lớp các vật đẳng cấu của $\mathcal{C}$, và có mọi cấu xạ của $\mathcal{C}$ giữa các vật này.
@@ -35,6 +38,9 @@ Quan hệ đẳng cấu giữa các vật là một quan hệ tương đương, 
 Cho $\mathcal{S}$ là một khung bất kỳ. Hàm tử nhúng $I$ của nó đầy đủ và trung thành, vì $\mathcal{S}$ là một phạm trù con đầy, và mỗi vật của $\mathcal{C}$ đẳng cấu với một vật của $\mathcal{S}$. Theo @thm:eqv-criterion, $I$ là một tương đương.
 
 Cho $\mathcal{S}'$ là một khung thứ hai, với phép nhúng $I'$. Theo @prop:eqv-inverse và @prop:eqv-compose, có một tương đương $F \colon \mathcal{S} \to \mathcal{S}'$, là hợp thành của $I$ với một tương đương nghịch đảo của $I'$. Theo @thm:eqv-criterion, $F$ đầy đủ và trung thành và mỗi vật của $\mathcal{S}'$ đẳng cấu với một $F(X)$ nào đó, do đó bằng ảnh này, vì $\mathcal{S}'$ là phạm trù khung. Vậy $F$ toàn ánh trên các vật. Nếu $F(X) = F(X')$ thì $X \cong X'$ theo @lem:eqv-reflect, nên $X = X'$, vì $\mathcal{S}$ là phạm trù khung. Vậy $F$ là một song ánh trên các vật, và nó là một đẳng cấu theo @prop:eqv-iso-bijective.
+:::
+
+::: lean thm:eqv-skeleton
 :::
 
 Cùng lập luận đó chứng minh một sự kiện tổng quát: một tương đương giữa hai phạm trù khung là một đẳng cấu. Tiếp theo, @exr:eqv-skeletons-iso chỉ ra rằng hai phạm trù tương đương khi và chỉ khi các khung của chúng đẳng cấu. Vậy, sai khác tương đương, một phạm trù được xác định bởi một khung, và một khung được xác định sai khác đẳng cấu. @fig:eqv-skeleton cho thấy một khung của các tập hữu hạn.

@@ -8,6 +8,9 @@ The growth rate is the first part of @eq:acf-shape. For a rational function the 
 Let $A(z) = \sum a_n z^n$ have the radius of convergence $R$ with $0 < R < \infty$. A **dominant singularity** of $A$ is a point $\zeta$ with $\lvert \zeta \rvert = R$ such that $A$ cannot be extended to an analytic function on any disc around $\zeta$.
 :::
 
+::: lean def:acf-dominant-singularity
+:::
+
 For a rational function $P/Q$ in lowest terms, the singularities are the roots of $Q$, which are [poles]{.idx} of $A$, and the dominant ones are the roots of the smallest absolute value. For a series with nonnegative coefficients, $R$ itself is a dominant singularity by @thm:acf-pringsheim.
 
 ## Rational functions
@@ -73,6 +76,9 @@ The numbers $D_n$ of [[derangement|derangements]] of $[n]$ satisfy $D_n / n! = e
 
 ::: proof
 By @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. This function is analytic except at $z = 1$, where $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic applies with each $R' > 1$. For the second claim, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, so $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert \le n!/(n + 1)! = 1/(n + 1)$, which is less than $\tfrac12$ for $n \ge 1$.
+:::
+
+::: lean prop:acf-derangements
 :::
 
 These examples show the second principle of the chapter. The location of the dominant singularity gives $K$ in @eq:acf-shape, and its nature gives the factor $n^\beta$: a simple pole gives $n^0$, a pole of order $m$ gives $n^{m-1}$. @sec:acf-singularity shows that a square root gives $n^{-3/2}$. When there is no singularity at all, as for $e^z$, the next two sections replace it with a saddle point.

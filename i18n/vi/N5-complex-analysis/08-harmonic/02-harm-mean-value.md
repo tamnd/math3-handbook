@@ -1,7 +1,7 @@
 ---
 title: Tính chất giá trị trung bình
 source: content/N5-complex-analysis/08-harmonic/02-harm-mean-value.md
-source_hash: "9b26b4ec"
+source_hash: "ced58aff"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một hàm liên tục $u \colon U \to \mathbb{R}$ trên một tập mở $U$ c�
 $$ u(a) = \frac{1}{2\pi} \int_0^{2\pi} u(a + re^{it}) \, dt \qquad \text{với } 0 < r < \rho_a . $$ {#eq:harm-mean}
 :::
 
+::: lean def:harm-mean-value-property
+:::
+
 Định nghĩa chỉ đòi hỏi trung bình trên các đường tròn nhỏ. Các hàm điều hòa có tính chất này trên mọi đường tròn mà, cùng với phần bên trong của chúng, nằm trong $U$.
 
 ::: theorem thm:harm-mean-value (Định lý giá trị trung bình cho hàm điều hòa)
@@ -23,6 +26,9 @@ Cho $u$ điều hòa trên một tập mở $U$, và cho $\bar D(a, r) \subseteq
 
 ::: proof
 Đĩa đóng là compact và $U$ mở, nên $D(a, R) \subseteq U$ với một $R > r$ nào đó. Theo @thm:harm-conjugate-exists có một hàm chỉnh hình $f$ trên $D(a, R)$ với $\operatorname{Re} f = u$. Lấy phần thực trong @eq:cif-mean-value.
+:::
+
+::: lean thm:harm-mean-value
 :::
 
 @fig:harm-mean-value cho thấy các giá trị của một hàm điều hòa trên một đường tròn. Chúng nằm trên và dưới giá trị tại tâm, và diện tích phần trên và phần dưới bằng nhau.
@@ -56,6 +62,9 @@ Chứng minh của phần 1 cho thấy nhiều hơn: một hàm điều hòa tr�
 
 ::: definition def:harm-dirichlet-problem (Bài toán Dirichlet)
 Cho $U$ là một miền bị chặn và $g \colon \partial U \to \mathbb{R}$ liên tục. **Bài toán Dirichlet** cho $U$ và $g$ đòi hỏi một hàm $u$ liên tục trên $\bar U$, điều hòa trên $U$, và bằng $g$ trên $\partial U$.
+:::
+
+::: lean def:harm-dirichlet-problem
 :::
 
 Trong vật lý, $g$ là một nhiệt độ được giữ cố định trên mép của một tấm, và $u$ là nhiệt độ dừng bên trong. Hoặc $g$ là thế điện trên biên của một miền không có điện tích, và $u$ là thế bên trong. @sec:harm-physics quay lại các mô hình này.

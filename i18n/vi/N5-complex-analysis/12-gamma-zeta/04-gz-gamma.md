@@ -1,7 +1,7 @@
 ---
 title: Hàm gamma
 source: content/N5-complex-analysis/12-gamma-zeta/04-gz-gamma.md
-source_hash: "f6c143bc"
+source_hash: "1542ad5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \int_{1/n}^{n} t^{z} e^{-t} \, dt = \Big[ -t^{z} e^{-t} \Big]_{1/n}^{n} + z \
 và các số hạng biên dần tới $0$ với $\operatorname{Re} z > 0$. Đây là $\Gamma(z + 1) = z \Gamma(z)$. Liên hợp của $t^{z - 1}$ là $t^{\bar z - 1}$, vì $\ln t$ thực, và điều này cho đồng nhất thức cuối.
 :::
 
+::: lean prop:gz-gamma-holomorphic
+:::
+
 Giá trị $\Gamma(\frac12)$ đến từ tích phân Gauss (@thm:gaussian-integral). Phép đổi biến $t = u^2$ cho
 $$ \Gamma\big( \tfrac12 \big) = \int_0^\infty t^{-1/2} e^{-t} \, dt = 2 \int_0^\infty e^{-u^2} \, du = \sqrt\pi . $$ {#eq:gz-gamma-half}
 
@@ -38,6 +41,9 @@ $$ \Gamma(z) = \frac{\Gamma(z + n + 1)}{z (z + 1) \cdots (z + n)} , \qquad \oper
 
 ::: proof
 Với mỗi $n \ge 0$, vế phải của @eq:gz-gamma-shift chỉnh hình trên nửa mặt phẳng $\operatorname{Re} z > -n - 1$ trừ các điểm $0, -1, \dots, -n$. Theo $\Gamma(z + 1) = z \Gamma(z)$, áp dụng $n + 1$ lần, nó bằng $\Gamma$ trên $\operatorname{Re} z > 0$. Các công thức với $n$ và $n + 1$ trùng nhau trên miền chung, theo định lý đồng nhất, vì miền này liên thông và chứa nửa mặt phẳng phải. Vậy cùng nhau chúng xác định một hàm chỉnh hình trên $\mathbb{C} \setminus \{0, -1, -2, \dots\}$. Đồng nhất thức $\Gamma(z + 1) = z \Gamma(z)$ đúng trên nửa mặt phẳng phải, nên nó đúng trên toàn miền liên thông. Mọi thác triển khác trùng với thác triển này theo định lý đồng nhất.
+:::
+
+::: lean thm:gz-gamma-continuation
 :::
 
 Định lý dùng một phương trình hàm để vượt qua biên của nửa mặt phẳng. Bản thân tích phân phân kỳ với $\operatorname{Re} z \le 0$, nên nó không cho thông tin gì ở đó, nhưng phương trình thì có.

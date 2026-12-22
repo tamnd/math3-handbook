@@ -107,7 +107,7 @@ Trong bối cảnh của @ex:conj-lindley, cho $k = \frac n2 + \frac z2 \sqrt n$
 :::
 
 ::: exercise exr:conj-compute-hpd {level=3 compute=true}
-(Tính toán)
+(Tính trên máy)
 
 1. Cho $\pi$ là một mật độ liên tục, và cho $C = \{\theta : \pi(\theta) \ge c\}$ có xác suất $1 - \alpha$. Chứng minh rằng mọi tập $D$ với $P(\theta \in D) \ge 1 - \alpha$ có độ dài ít nhất bằng độ dài của $C$. (So sánh $\pi$ trên $C \setminus D$ và trên $D \setminus C$.)
 2. Hãy lập trình @alg:conj-hpd. Tìm các khoảng HPD 90% và 95% của $\operatorname{Beta}(3, 11)$ và của $\operatorname{Gamma}(124, 202)$, và so sánh chúng với các khoảng đuôi bằng nhau. Kiểm tra rằng mật độ tại hai đầu mút bằng nhau.

@@ -87,6 +87,9 @@ The best 2-factorization uses only Hamiltonian cycles.
 A **Hamiltonian decomposition** of a graph is a 2-factorization in which each 2-factor is a Hamiltonian cycle.
 :::
 
+::: lean def:fctr-hamiltonian-decomposition
+:::
+
 The complete graph $K_{2k+1}$ is $2k$-regular, and Walecki found a Hamiltonian decomposition of it in the 1880s. Place $2k$ vertices on a circle and one vertex $\infty$ at the center. A zigzag of parallel chords through the circle, closed through $\infty$, is a Hamiltonian cycle. Its $k$ rotations use each edge once, as in @fig:fctr-walecki.
 
 ::: figure fig:fctr-walecki {fig=d3-fctr-walecki width=0.85}

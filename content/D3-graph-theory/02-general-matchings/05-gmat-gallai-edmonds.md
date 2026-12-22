@@ -10,6 +10,9 @@ A graph can have many maximum matchings and many barriers. Gallai and Edmonds fo
 Let $G$ be a graph. The set $D(G)$ holds the vertices that some maximum matching of $G$ misses. The set $A(G)$ holds the vertices outside $D(G)$ with a neighbour in $D(G)$. The set $C(G)$ holds all other vertices. The partition $D(G), A(G), C(G)$ is the **Gallai-Edmonds decomposition** of $G$.
 :::
 
+::: lean def:gmat-gallai-edmonds-sets
+:::
+
 We write $D$, $A$ and $C$ when the graph is clear, and $c(D)$ for the number of components of $G[D]$. If $G$ has a perfect matching, then $D = A = \emptyset$ and $C = V(G)$. If $G$ is factor-critical, then $D = V(G)$. A vertex of $A$ or $C$ is covered by every maximum matching. @fig:gmat-gallai-edmonds shows the three sets.
 
 ::: figure fig:gmat-gallai-edmonds {fig=d3-gmat-gallai-edmonds width=0.65}

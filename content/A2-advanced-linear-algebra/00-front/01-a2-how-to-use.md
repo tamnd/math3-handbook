@@ -25,7 +25,7 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for students in the second half of the first year of university who have finished A1 Linear Algebra. It is also for adults who learn on their own and want the linear algebra that the rest of mathematics uses. It is the last book of the first year. A6 Modules, C1 Numerical Analysis, N4 Ordinary Differential Equations and N7 Functional Analysis start from it, and A3 Groups and A4 Rings use it all the time.
+The book is for students in the second half of the first year of university who have finished A1 Linear Algebra. It is also for adults who learn on their own and want the linear algebra that the rest of mathematics uses. It is the last book of the first year. A4 Rings, A6 Modules, C1 Numerical Analysis, N4 Ordinary Differential Equations and N7 Functional Analysis start from it, and @sec:a2-where-next tells what each later book uses.
 
 You need all of A1, and the proofs of F1 Proofs: induction, sets and functions, equivalence relations, and countable sets. Chapter 13 also uses the sequences and series of N1 Calculus. Take the test @sec:a2-are-you-ready first. It takes about 40 minutes. Each answer names the section of A1 or F1 that teaches the skill, so a wrong answer tells you what to read before you start.
 

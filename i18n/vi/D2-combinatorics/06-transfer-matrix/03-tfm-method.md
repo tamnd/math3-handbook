@@ -1,7 +1,7 @@
 ---
 title: Phương pháp ma trận chuyển
 source: content/D2-combinatorics/06-transfer-matrix/03-tfm-method.md
-source_hash: "75dc3667"
+source_hash: "f10db5c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Ta cho phép các cạnh có hướng và có trọng số. Một đồ thị c�
 **Ma trận chuyển** của một đồ thị có hướng có trọng số với các trạng thái $1, \dots, m$ là ma trận $m \times m$ $A$ có phần tử $a_{ij}$ là tổng các trọng số của các cạnh từ $i$ đến $j$.
 :::
 
+::: lean def:tfm-transfer-matrix
+:::
+
 Khi mỗi trọng số bằng 1, $a_{ij}$ là số cạnh từ $i$ đến $j$. Với một đồ thị của A1, mỗi cạnh là hai cạnh có hướng, mỗi chiều một cạnh, và ma trận chuyển là ma trận kề.
 
 ::: theorem thm:tfm-transfer (Định lý ma trận chuyển)
@@ -26,6 +29,9 @@ và tổng các trọng số của các hành trình đóng độ dài $n \ge 1$
 
 ::: proof
 Khẳng định thứ nhất được chứng minh như @thm:walks, bằng quy nạp theo $n$. Một hành trình độ dài $n + 1$ từ $i$ đến $j$ là một hành trình độ dài $n$ từ $i$ đến một $l$ nào đó và một cạnh từ $l$ đến $j$. Trọng số của nó là tích các trọng số của chúng. Với $l$ cố định, tổng các trọng số này là $W_{il}(n) \, a_{lj}$, theo luật phân phối, nên $W_{ij}(n + 1) = \sum_l W_{il}(n) a_{lj}$, phần tử $(i, j)$ của $A^n A$. Phần còn lại là @prop:tfm-cramer-entries và @thm:tfm-cycle-trace.
+:::
+
+::: lean thm:tfm-transfer
 :::
 
 **Phương pháp ma trận chuyển** đếm một tập đối tượng theo ba bước. Trước hết chọn các trạng thái, sao cho mỗi đối tượng cỡ $n$ là một hành trình độ dài $n$ trong một đồ thị các trạng thái, và mỗi hành trình là một đối tượng. Sau đó viết ma trận chuyển, với một trọng số ghi lại mọi tham số khác. Cuối cùng, đọc hàm sinh từ @thm:tfm-transfer. Thường thì các đối tượng là các hành trình bắt đầu trong một tập $S$ các trạng thái và kết thúc trong một tập $T$. Khi đó hàm sinh là tổng các phần tử $(i, j)$ của $(I - xA)^{-1}$ với $i \in S$ và $j \in T$. Tổng này là $\mathbf{u}^{\mathsf T} (I - xA)^{-1} \mathbf{v}$, trong đó các vectơ $\mathbf{u}$ và $\mathbf{v}$ gồm số không và số một đánh dấu $S$ và $T$.

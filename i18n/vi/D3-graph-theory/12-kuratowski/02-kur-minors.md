@@ -1,7 +1,7 @@
 ---
 title: "Phép chia nhỏ và minor"
 source: content/D3-graph-theory/12-kuratowski/02-kur-minors.md
-source_hash: "f926ec7d"
+source_hash: "c122c40d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đồ thị chứa một đồ thị không phẳng thì không phẳng. "
 
 ::: definition def:kur-subdivision (Phép chia nhỏ và minor tôpô)
 Một **phép chia nhỏ** của một đồ thị $H$ thay mỗi cạnh $uv$ của $H$ bằng một đường đi từ $u$ tới $v$. Các đỉnh trong của các đường đi là mới, và các đường đi khác nhau không có đỉnh trong nào chung. Các đỉnh của $H$ là các [đỉnh nhánh]{.idx} của phép chia nhỏ. Một đồ thị $H$ là một **minor tôpô** của $G$ nếu $G$ có một đồ thị con là một phép chia nhỏ của $H$.
+:::
+
+::: lean def:kur-subdivision
 :::
 
 Đường đi độ dài 1 được cho phép, nên $H$ là một phép chia nhỏ của chính nó. Một hình vẽ của một phép chia nhỏ của $H$ là một hình vẽ của $H$, nếu ta đọc mỗi đường đi như một cung. Vậy một đồ thị có một minor tôpô không phẳng thì không phẳng. Một [đồ thị con Kuratowski]{.idx} của $G$ là một đồ thị con là một phép chia nhỏ của $K_5$ hoặc của $K_{3,3}$. @fig:kur-subdivision cho thấy một đồ thị con như vậy trong đồ thị Petersen.
@@ -26,6 +29,9 @@ Một phép chia nhỏ của $H$ có các bậc của $H$ tại các đỉnh nh�
 
 ::: definition def:kur-minor (Minor)
 Một đồ thị $H$ là một **minor của đồ thị** $G$ nếu $G$ có các tập đỉnh rời nhau $V_h$, mỗi tập ứng với một đỉnh $h$ của $H$, với hai tính chất. Mỗi $G[V_h]$ liên thông, và với mỗi cạnh $hk$ của $H$ có một cạnh của $G$ nối $V_h$ với $V_k$. Các tập $V_h$ là các [tập nhánh]{.idx}.
+:::
+
+::: lean def:kur-minor
 :::
 
 Co mọi cạnh bên trong mỗi tập nhánh, xóa các đỉnh còn lại, và xóa các cạnh mà $H$ không cần. Kết quả là $H$. Ngược lại, một dãy các phép xóa và phép co (@def:kcon-contraction) cho một minor, có các tập nhánh là các tập đỉnh đã được gộp lại. Một minor của một minor là một minor: lấy hợp của các tập nhánh.

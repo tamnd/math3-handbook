@@ -41,6 +41,9 @@ $$ \Big| \oint_{\partial T} f(z) \, dz \Big| = \Big| \oint_{[z_0, q, r, z_0]} f(
 for every $s > 0$, and so the integral is $0$. If $p$ lies in $T$ but is no vertex, the segments from $p$ to the three vertices cut $T$ into three triangles with the vertex $p$. Some of them may be segments. Their boundaries add up to $\partial T$, and each has the integral $0$.
 :::
 
+::: lean thm:cint-goursat
+:::
+
 @fig:cint-goursat shows the nested triangles. Only $f'(z_0)$ at the one point $z_0$ enters the estimate, but $z_0$ is not known in advance.
 
 ::: figure fig:cint-goursat {fig=n5-cint-goursat width=0.55}

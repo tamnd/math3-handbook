@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/A3-groups/00-front/01-a3-how-to-use.md
-source_hash: "d15a220f"
+source_hash: "2670ed3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Học xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ hai đại học đã học xong F1 Chứng minh và A1 Đại số tuyến tính. Sách cũng dành cho người lớn tự học và muốn có phần lý thuyết nhóm mà phần còn lại của toán học dùng đến. Đây là cuốn sách đại số đầu tiên của năm thứ hai. A4 Vành, A5 Lý thuyết Galois, G2 Hình học cổ điển và D8 Tổ hợp cộng tính bắt đầu từ nó.
 
-Bạn cần toàn bộ F1: chứng minh, tập hợp và hàm số, quan hệ tương đương và tập thương, quy nạp, tính chia hết và đồng dư. Bạn cần Chương 2, 3, 7 và 10 của A1: ma trận và tích của chúng, định thức, dấu của một hoán vị và ma trận trực giao. Nhiều người đọc cũng đã đọc D1 Toán rời rạc và A2 Đại số tuyến tính nâng cao. Cuốn sách này không cần đến chúng, nhưng có nói chỗ nào chúng gặp nhau. Hãy làm bài kiểm tra @sec:a3-are-you-ready trước. Bài này mất khoảng 40 phút. Mỗi đáp án nêu tên mục của F1 hay A1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần toàn bộ F1: chứng minh, tập hợp và hàm số, quan hệ tương đương và tập thương, quy nạp, tính chia hết và đồng dư. Bạn cần Chương 2 đến 7 và 10 của A1: ma trận và tích của chúng, không gian con, cơ sở, ánh xạ tuyến tính cùng với hạt nhân và ảnh, định thức, dấu của một hoán vị và ma trận trực giao. Nhiều người đọc cũng đã đọc D1 Toán rời rạc và A2 Đại số tuyến tính nâng cao. Cuốn sách này không cần đến chúng, nhưng có nói chỗ nào chúng gặp nhau. Hãy làm bài kiểm tra @sec:a3-are-you-ready trước. Bài này mất khoảng 40 phút. Mỗi đáp án nêu tên mục của F1 hay A1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 

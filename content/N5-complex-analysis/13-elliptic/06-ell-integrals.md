@@ -10,6 +10,9 @@ This section shows how $\wp$ inverts an elliptic integral, and how the arithmeti
 An **elliptic integral** is an integral $\int R(t, \sqrt{p(t)}) \, dt$, where $R$ is a rational function of two variables and $p$ is a polynomial of degree $3$ or $4$ with distinct roots.
 :::
 
+::: lean def:ell-elliptic-integral
+:::
+
 The integral $K$ of @eq:conf-k is one example, with $p(t) = (1 - t^2)(1 - k^2 t^2)$. With $t = \sin \varphi$ it becomes
 $$ K(k) = \int_0^{\pi/2} \frac{d\varphi}{\sqrt{1 - k^2 \sin^2 \varphi}} , \qquad E(k) = \int_0^{\pi/2} \sqrt{1 - k^2 \sin^2 \varphi} \, d\varphi , $$ {#eq:ell-legendre-k}
 the complete integrals of the first and second kind, in the notation of Legendre. The ellipse $x = a \sin \varphi$, $y = b \cos \varphi$ with $a \ge b$ and eccentricity $e = \sqrt{1 - b^2/a^2}$ has length $4 \int_0^{\pi/2} \sqrt{a^2 \cos^2 \varphi + b^2 \sin^2 \varphi} \, d\varphi = 4 a E(e)$.
@@ -38,6 +41,9 @@ The period $T$ of a pendulum that swings to the angle $\theta_0$, divided by the
 For $a \ge b > 0$ let $a_0 = a$, $b_0 = b$ and
 $$ a_{n+1} = \frac{a_n + b_n}{2} , \qquad b_{n+1} = \sqrt{a_n b_n} . $$ {#eq:ell-agm}
 The common limit $M(a, b)$ of the two sequences is the **arithmetic-geometric mean** of $a$ and $b$.
+:::
+
+::: lean def:ell-agm
 :::
 
 The limit exists. By the inequality between the arithmetic and the geometric mean, $b_n \le b_{n+1} \le a_{n+1} \le a_n$. So $(a_n)$ falls, $(b_n)$ rises, and both converge. Also

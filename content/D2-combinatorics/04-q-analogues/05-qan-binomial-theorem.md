@@ -15,6 +15,9 @@ For each $n \ge 0$,
 $$ \prod_{i=0}^{n-1} (1 + q^i x) = \sum_{k=0}^{n} q^{\binom{k}{2}} \binom{n}{k}_q x^k . $$ {#eq:qan-q-binomial}
 :::
 
+::: lean thm:qan-q-binomial-theorem
+:::
+
 This identity is the **q-binomial theorem**. At $q = 1$ it is the binomial theorem $(1 + x)^n = \sum_k \binom{n}{k} x^k$ (@prop:bin-expansion). We give two proofs: one by induction, which uses a $q$-Pascal rule, and one that counts partitions.
 
 ::: proof

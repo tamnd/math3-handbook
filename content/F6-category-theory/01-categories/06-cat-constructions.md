@@ -10,6 +10,9 @@ Groups have subgroups, products and quotients, and each construction makes new g
 Let $\mathcal{C}$ be a category. The **opposite category** $\mathcal{C}^{\mathrm{op}}$ has the same objects as $\mathcal{C}$ and the hom-sets $\mathcal{C}^{\mathrm{op}}(X, Y) = \mathcal{C}(Y, X)$. Write $f^{\mathrm{op}} \colon Y \to X$ for the morphism of $\mathcal{C}^{\mathrm{op}}$ given by $f \colon X \to Y$. The composite is $f^{\mathrm{op}} \circ g^{\mathrm{op}} = (g \circ f)^{\mathrm{op}}$, and the identity of $X$ is $1_X^{\mathrm{op}}$.
 :::
 
+::: lean def:cat-opposite
+:::
+
 The axioms of $\mathcal{C}^{\mathrm{op}}$ are the axioms of $\mathcal{C}$ read backwards. For example, associativity in $\mathcal{C}^{\mathrm{op}}$ is
 $$ f^{\mathrm{op}} \circ (g^{\mathrm{op}} \circ h^{\mathrm{op}}) = (h \circ g \circ f)^{\mathrm{op}} = (f^{\mathrm{op}} \circ g^{\mathrm{op}}) \circ h^{\mathrm{op}} . $$
 Taking the opposite twice gives $\mathcal{C}$ back: $(\mathcal{C}^{\mathrm{op}})^{\mathrm{op}} = \mathcal{C}$.
@@ -57,6 +60,9 @@ The principle applies only to statements true in all categories. The statement "
 Let $\mathcal{C}$ and $\mathcal{D}$ be categories. The **product category** $\mathcal{C} \times \mathcal{D}$ has the pairs $(X, Y)$ with $X$ in $\mathcal{C}$ and $Y$ in $\mathcal{D}$ as objects, and the pairs $(f, g)$ with $f \colon X \to X'$ in $\mathcal{C}$ and $g \colon Y \to Y'$ in $\mathcal{D}$ as morphisms $(X, Y) \to (X', Y')$. Composition and identities are taken in each coordinate: $(f', g') \circ (f, g) = (f' \circ f, g' \circ g)$ and $1_{(X, Y)} = (1_X, 1_Y)$.
 :::
 
+::: lean def:cat-product-category
+:::
+
 ::: example ex:cat-product-category (Product categories)
 1. For preorders $P$ and $Q$, the product $P \times Q$ is the category of the preorder with $(p, q) \le (p', q')$ when $p \le p'$ and $q \le q'$.
 2. $\mathsf{2} \times \mathsf{2}$ has four objects, $(0, 0)$, $(0, 1)$, $(1, 0)$ and $(1, 1)$, and $9$ morphisms. It is a commutative square: the two paths from $(0, 0)$ to $(1, 1)$ give one morphism. So a commutative square in a category $\mathcal{C}$ is a picture of $\mathsf{2} \times \mathsf{2}$ in $\mathcal{C}$.
@@ -70,6 +76,9 @@ A family of sets indexed by $X$ is a set $A$ with a map $p \colon A \to X$: the 
 
 ::: definition def:cat-slice (Slice category)
 Let $X$ be an object of a category $\mathcal{C}$. The **slice category** $\mathcal{C}/X$ has the morphisms $p \colon A \to X$ of $\mathcal{C}$ as objects. A morphism from $p \colon A \to X$ to $q \colon B \to X$ is a morphism $f \colon A \to B$ of $\mathcal{C}$ with $q \circ f = p$. Composition and identities are those of $\mathcal{C}$.
+:::
+
+::: lean def:cat-slice
 :::
 
 The condition $q \circ f = p$ says that a triangle commutes (@fig:cat-slice, panel (a)). If $f$ and $f'$ are morphisms of $\mathcal{C}/X$ from $p$ to $q$ and from $q$ to $r$, then $r \circ (f' \circ f) = (r \circ f') \circ f = q \circ f = p$, so the composite is again a morphism of $\mathcal{C}/X$.
@@ -91,6 +100,9 @@ The slice category has the object $1_X \colon X \to X$, and each object $p \colo
 
 ::: definition def:cat-subcategory (Subcategory and full subcategory)
 A **subcategory** $\mathcal{D}$ of a category $\mathcal{C}$ is a class of objects of $\mathcal{C}$ and, for each two of them, a subset $\mathcal{D}(X, Y) \subseteq \mathcal{C}(X, Y)$. These must satisfy one condition: $\mathcal{D}$ contains the identities of its objects and the composites of its composable morphisms. It is a **full subcategory** when $\mathcal{D}(X, Y) = \mathcal{C}(X, Y)$ for all objects $X$ and $Y$ of $\mathcal{D}$.
+:::
+
+::: lean def:cat-subcategory
 :::
 
 A subcategory is a category with the composition of $\mathcal{C}$. A full subcategory is fixed by its objects only.

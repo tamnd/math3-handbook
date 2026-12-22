@@ -38,6 +38,9 @@ A direct bijection adds a new vertex $n + 1$ as the root, joined to the roots of
 A mapping of $[n]$ is a function $f \colon [n] \to [n]$. Its **functional graph** is the directed graph on $[n]$ with an arc from $i$ to $f(i)$ for each $i$. A point $i$ is cyclic if $f^k(i) = i$ for some $k \ge 1$.
 :::
 
+::: lean def:lbl-mapping
+:::
+
 There are $n^n$ mappings of $[n]$, by the count of functions of D1. @fig:lbl-mapping draws the functional graph of a mapping of $[12]$. Each vertex has exactly one arc out of it. Follow the arcs from a point $i$: the points $i, f(i), f^2(i), \dots$ lie in a finite set, so two of them are equal, and from then on the path goes round a cycle.
 
 ::: figure fig:lbl-mapping {fig=d2-lbl-mapping width=0.9}
@@ -56,6 +59,9 @@ Let $f$ be a mapping of $[n]$, and let $Z$ be its set of cyclic points. If $i \i
 For $c \in Z$, the points $i$ with $r(i) = c$ and the arcs from $i$ to $f(i)$ for $i \ne c$ form a tree with the root $c$. Indeed, each such $i \ne c$ has one arc towards $c$, and the path from $i$ ends at $c$. So $f$ gives a set of cycles, the cycles of $f$ on $Z$, in which each cyclic point carries a rooted tree. Conversely, such a set of cycles of trees gives back $f$: send each non-root point to its parent, and each root to the next root on its cycle. These maps are inverse to each other. So $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$, and the series is $\exp \log \frac{1}{1 - T} = \frac{1}{1 - T}$.
 
 A component of the functional graph is one cycle of trees. So the connected mappings form $\operatorname{CYC}(\mathcal{T})$, with the series $\log \frac{1}{1 - T}$.
+:::
+
+::: lean thm:lbl-mappings
 :::
 
 For $n = 3$, @eq:lbl-mappings gives $3! \, [x^3] (T + T^2 + T^3) = 6 \bigl( \frac32 + 2 + 1 \bigr) = 27 = 3^3$. The connected mappings of $[n]$ number $1, 3, 17, 142, 1569$ for $n \le 5$. In `examples/D2/labelled` the function `Mappings` computes $T$ by iterating $T \gets x \exp T$, and then the coefficients of $1/(1 - T)$. The test checks them against $n^n$ for $n \le 11$.

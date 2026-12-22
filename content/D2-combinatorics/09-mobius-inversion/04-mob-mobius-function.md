@@ -10,6 +10,9 @@ The zeta function has the value 1 on the diagonal, so @thm:mob-incidence-inverse
 Let $P$ be a locally finite poset. The **Möbius function of the poset** $P$ is the inverse $\mu = \zeta^{-1}$ of its zeta function in $I(P)$.
 :::
 
+::: lean def:mob-mobius
+:::
+
 ::: proposition prop:mob-recursion (The recursion for $\mu$)
 Let $P$ be a locally finite poset. Then $\mu(s, s) = 1$ for each $s$, and for $s < t$,
 $$ \mu(s, t) = -\sum_{s \le u < t} \mu(s, u) = -\sum_{s < u \le t} \mu(u, t) . $$ {#eq:mob-recursion}
@@ -18,6 +21,9 @@ In particular $\mu(s, t) = -1$ when $t$ covers $s$.
 
 ::: proof
 The equation $\mu \zeta = \delta$ says that $\sum_{s \le u \le t} \mu(s, u)$ is 1 for $s = t$ and 0 for $s < t$. Move the term $u = t$ to the other side to get the first form. The equation $\zeta \mu = \delta$ gives the second form in the same way. If $t$ covers $s$, the first sum has the one term $\mu(s, s) = 1$.
+:::
+
+::: lean prop:mob-recursion
 :::
 
 The first form fixes $s$ and climbs through the elements above it. Each value $\mu(s, t)$ is minus the sum of the values already found below $t$, as in @fig:mob-recursion. The values $\mu(s, t)$ depend only on the interval $[s, t]$ as a poset, since the recursion never leaves it. So two isomorphic intervals have the same value of $\mu$ at their ends.
@@ -74,6 +80,9 @@ For a function $h : P \to \mathbb{Q}$ and $\alpha \in I(P)$, let $h \alpha$ be t
 The left side of @eq:mob-inversion-below says $g = f \zeta$, and the right side says $f = g \mu$. If $g = f \zeta$, then $g \mu = f (\zeta \mu) = f \delta = f$. If $f = g \mu$, then $f \zeta = g (\mu \zeta) = g$.
 :::
 
+::: lean thm:mob-inversion-below
+:::
+
 ::: theorem thm:mob-inversion-above (Möbius inversion from above)
 Let $P$ be a poset in which each set $\{t : t \ge s\}$ is finite, and let $f, g : P \to \mathbb{Q}$. Then
 $$ g(s) = \sum_{t \ge s} f(t) \text{ for all } s \in P \quad \text{if and only if} \quad f(s) = \sum_{t \ge s} \mu(s, t) \, g(t) \text{ for all } s \in P . $$ {#eq:mob-inversion-above}
@@ -81,6 +90,9 @@ $$ g(s) = \sum_{t \ge s} f(t) \text{ for all } s \in P \quad \text{if and only i
 
 ::: proof
 Let $\alpha h$ be the function $s \mapsto \sum_{t \ge s} \alpha(s, t) \, h(t)$. As before, $\beta (\alpha h) = (\beta \alpha) h$. The left side says $g = \zeta f$, the right side says $f = \mu g$, and each follows from the other by $\mu \zeta = \zeta \mu = \delta$.
+:::
+
+::: lean thm:mob-inversion-above
 :::
 
 The two theorems together are **Möbius inversion on a poset**. In a finite poset both conditions of finiteness hold. On the numbers $0, 1, 2, \dots$ with $\mu$ of the chain, @eq:mob-inversion-below is the rule that a sum $g(n) = f(0) + \dots + f(n)$ has the differences $f(n) = g(n) - g(n - 1)$.
@@ -96,6 +108,9 @@ $$ \mu_{P \times Q}\bigl( (s, s'), (t, t') \bigr) = \mu_P(s, t) \, \mu_Q(s', t')
 Let $\nu$ be the function on the right side. By the first form of @eq:mob-recursion it is enough to show that the sum of $\nu((s, s'), (u, u'))$ over $(u, u') \in [(s, s'), (t, t')]$ is 1 when $(s, s') = (t, t')$ and 0 otherwise. This interval is $[s, t] \times [s', t']$, so the sum is
 $$ \Bigl( \sum_{s \le u \le t} \mu_P(s, u) \Bigr) \Bigl( \sum_{s' \le u' \le t'} \mu_Q(s', u') \Bigr) = \delta(s, t) \, \delta(s', t') , $$
 which is 1 exactly when $s = t$ and $s' = t'$.
+:::
+
+::: lean thm:mob-product
 :::
 
 By induction the theorem holds for products of more than two posets. With the values of $\mu$ on a chain, it gives $\mu$ on each product of chains. @fig:mob-product shows the values on $C_3 \times C_2$.
@@ -114,6 +129,9 @@ For subsets $S \subseteq T$ of a finite set, $\mu(S, T) = (-1)^{\lvert T \setmin
 By @ex:mob-divisors-product the Boolean lattice $B_n$ is the product of $n$ copies of $C_1$, and $S$ is its vector of zeros and ones. In each coordinate, $\mu_{C_1}$ is 1 if the two sets agree and $-1$ if $T$ has the element and $S$ does not. By @thm:mob-product, $\mu(S, T)$ is the product of these $n$ numbers.
 :::
 
+::: lean thm:mob-boolean
+:::
+
 ::: proposition prop:mob-inclusion-exclusion (Inclusion-exclusion by Möbius inversion)
 Let $A_1, \dots, A_n$ be subsets of a finite set $U$. For $J \subseteq [n]$ let $A_J$ be the intersection of the $A_i$ with $i \in J$, with $A_\varnothing = U$. Then
 $$ \Bigl\lvert U \setminus \bigcup_{i=1}^{n} A_i \Bigr\rvert = \sum_{J \subseteq [n]} (-1)^{\lvert J \rvert} \, \lvert A_J \rvert . $$
@@ -123,6 +141,9 @@ $$ \Bigl\lvert U \setminus \bigcup_{i=1}^{n} A_i \Bigr\rvert = \sum_{J \subseteq
 For $x \in U$ let $M(x)$ be the set of the $i$ with $x \in A_i$. For $J \subseteq [n]$ let $f(J)$ be the number of $x$ with $M(x) = J$. An element $x$ lies in $A_J$ exactly when $J \subseteq M(x)$, so $g(J) = \lvert A_J \rvert$ is the sum of $f(K)$ over $K \supseteq J$. By @thm:mob-inversion-above in $B_n$ and @thm:mob-boolean,
 $$ f(J) = \sum_{K \supseteq J} (-1)^{\lvert K \setminus J \rvert} \, \lvert A_K \rvert . $$
 For $J = \varnothing$ the left side counts the elements in none of the $A_i$.
+:::
+
+::: lean prop:mob-inclusion-exclusion
 :::
 
 This is @thm:inclusion-exclusion of D1, and the proof gives more: the number of elements with exactly the properties in $J$. Take the form from below in $B_N$, $g(T) = \sum_{S \subseteq T} f(S)$, with $f(S) = a_{\lvert S \rvert}$ and $g(T) = b_{\lvert T \rvert}$. Then @thm:mob-inversion-below and @thm:mob-boolean give the binomial inversion of Chapter 1: if $b_n = \sum_k \binom{n}{k} a_k$ for $n \le N$, then $a_n = \sum_k (-1)^{n-k} \binom{n}{k} b_k$ for $n \le N$.

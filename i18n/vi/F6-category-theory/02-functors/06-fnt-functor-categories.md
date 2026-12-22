@@ -1,7 +1,7 @@
 ---
 title: Phạm trù hàm tử
 source: content/F6-category-theory/02-functors/06-fnt-functor-categories.md
-source_hash: "11a7f22f"
+source_hash: "01614dbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ theo hình vuông của $\beta$ rồi đến hình vuông của $\alpha$. Phép 
 
 ::: definition def:fnt-functor-category (Phạm trù hàm tử)
 Cho $\mathcal{C}$ là phạm trù nhỏ và $\mathcal{D}$ là phạm trù nhỏ địa phương. **Phạm trù hàm tử** $[\mathcal{C}, \mathcal{D}]$ có các vật là các hàm tử $\mathcal{C} \to \mathcal{D}$ và các cấu xạ là các phép biến đổi tự nhiên, với phép hợp thành dọc và các phép biến đổi đồng nhất.
+:::
+
+::: lean def:fnt-functor-category
 :::
 
 Các luật của một phạm trù đúng theo từng thành phần, vì chúng đúng trong $\mathcal{D}$. Các điều kiện về kích thước làm cho mỗi tập hom là một tập. Một phép biến đổi tự nhiên là một họ cấu xạ đánh chỉ số bởi tập các vật của $\mathcal{C}$, nên các phép biến đổi từ $F$ đến $G$ tạo thành một tập con của tích các tập $\mathcal{D}(F(X), G(X))$. Theo @thm:fnt-componentwise-iso, các đẳng cấu của $[\mathcal{C}, \mathcal{D}]$ là các đẳng cấu tự nhiên.
@@ -37,6 +40,9 @@ Hai đường này bằng nhau, vì đẳng thức trên là hình vuông tự n
 
 ::: definition def:fnt-horizontal (Phép hợp thành ngang)
 **Phép hợp thành ngang** của $\alpha \colon F \Rightarrow G$ và $\beta \colon H \Rightarrow K$ là phép biến đổi tự nhiên $\beta \ast \alpha \colon H \circ F \Rightarrow K \circ G$ có các thành phần $(\beta \ast \alpha)_X = K(\alpha_X) \circ \beta_{F(X)}$.
+:::
+
+::: lean def:fnt-horizontal
 :::
 
 Nó là tự nhiên: với $f \colon X \to Y$, hình vuông của $\beta \ast \alpha$ tách thành hình vuông của $\alpha$ qua $K$ và hình vuông của $\beta$ tại $F(f)$. Hai trường hợp có tên riêng. Với một hàm tử $H$ và $\alpha \colon F \Rightarrow G$, phép ghép râu $H\alpha = 1_H \ast \alpha$ có các thành phần $H(\alpha_X)$. Với $\beta \colon H \Rightarrow K$ và một hàm tử $F$, phép ghép râu $\beta F = \beta \ast 1_F$ có các thành phần $\beta_{F(X)}$. Định nghĩa nói rằng $\beta \ast \alpha = K\alpha \circ \beta F$.
@@ -62,6 +68,9 @@ $$ (\delta \circ \gamma) \ast (\beta \circ \alpha) = (\delta \ast \beta) \circ (
 Cả hai vế đi từ $I \circ F$ đến $K \circ H$. Tại một vật $X$, vế trái là
 $$ K(\beta_X \circ \alpha_X) \circ \delta_{F(X)} \circ \gamma_{F(X)} = K(\beta_X) \circ K(\alpha_X) \circ \delta_{F(X)} \circ \gamma_{F(X)} . $$
 Vế phải là $K(\beta_X) \circ \delta_{G(X)} \circ J(\alpha_X) \circ \gamma_{F(X)}$. Hình vuông tự nhiên của $\delta$ ứng với $\alpha_X$ là $K(\alpha_X) \circ \delta_{F(X)} = \delta_{G(X)} \circ J(\alpha_X)$, nên hai vế bằng nhau.
+:::
+
+::: lean thm:fnt-interchange
 :::
 
 Luật này nói rằng một biểu đồ gồm các hàm tử và các phép biến đổi tự nhiên có một cái hợp thành duy nhất, dù các mảnh của nó được hợp thành theo thứ tự nào. Các phạm trù, các hàm tử và các phép biến đổi tự nhiên tạo thành một cấu trúc có ba tầng, gọi là một 2-phạm trù. Chương 13 gặp lại cấu trúc này trong Mathlib.

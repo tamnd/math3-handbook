@@ -1,7 +1,7 @@
 ---
 title: "Danh sách và tính chọn được"
 source: content/D3-graph-theory/07-list-coloring/01-lcol-lists.md
-source_hash: "92507351"
+source_hash: "2035e6dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,16 +15,25 @@ Một cách tô màu của D1 cho mỗi đỉnh một trong $k$ màu, và mọi 
 Cho $G$ là một đồ thị. Một **phép gán danh sách** $L$ của $G$ cho mỗi đỉnh $v$ một tập hữu hạn $L(v)$ các màu, gọi là danh sách của $v$. Một **tô màu theo danh sách** từ $L$, hay $L$-tô màu, là một cách tô màu đúng $c$ của $G$ với $c(v) \in L(v)$ với mọi đỉnh $v$. Đồ thị $G$ là [$L$-tô màu được]{.idx} nếu nó có một $L$-tô màu.
 :::
 
+::: lean def:lcol-list-assignment
+:::
+
 Nếu mọi danh sách đều là $\{1, \dots, k\}$, thì một $L$-tô màu là một cách tô màu đúng bằng $k$ màu. Nếu các danh sách khác nhau, một cách tô màu từ chúng có thể khó tìm hơn, vì hai láng giềng có thể phải chia nhau số ít màu của chúng. Ta hỏi những kích thước danh sách nào luôn đủ, bất kể các danh sách là gì.
 
 ::: definition def:lcol-choosable (Đồ thị chọn được)
 Cho $k \ge 1$. Một đồ thị $G$ là **k-chọn được** nếu $G$ là $L$-tô màu được với mọi phép gán danh sách $L$ có $|L(v)| \ge k$ với mọi đỉnh $v$.
 :::
 
+::: lean def:lcol-choosable
+:::
+
 Chỉ cần kiểm tra các danh sách có kích thước đúng bằng $k$. Một danh sách dài hơn chứa một danh sách kích thước $k$, và một cách tô màu từ các danh sách ngắn hơn cũng là một cách tô màu từ các danh sách dài hơn. Một đồ thị $k$-chọn được cũng là $(k+1)$-chọn được, vì cùng lý do đó.
 
 ::: definition def:lcol-choice-number (Số chọn)
 **Số chọn** $\operatorname{ch}(G)$ của một đồ thị $G$ là số $k$ nhỏ nhất sao cho $G$ là $k$-chọn được.
+:::
+
+::: lean def:lcol-choice-number
 :::
 
 Một số sách gọi $\operatorname{ch}(G)$ là sắc số danh sách và viết $\chi_\ell(G)$. Số chọn tồn tại, theo cận trên của kết quả tiếp theo. Nhắc lại từ Chương 5 rằng số tô màu $\operatorname{col}(G)$ là số $k$ nhỏ nhất sao cho các đỉnh có một thứ tự trong đó mỗi đỉnh có ít hơn $k$ láng giềng đứng trước nó.
@@ -38,6 +47,9 @@ $$ \chi(G) \le \operatorname{ch}(G) \le \operatorname{col}(G) \le \Delta(G) + 1 
 Cho $k = \operatorname{ch}(G)$. Các danh sách $L(v) = \{1, \dots, k\}$ có kích thước $k$, nên $G$ có một $L$-tô màu. Đây là một cách tô màu đúng bằng $k$ màu, và $\chi(G) \le k$.
 
 Cho $k = \operatorname{col}(G)$, và lấy một thứ tự của các đỉnh trong đó mỗi đỉnh có ít hơn $k$ láng giềng đứng trước nó. Cho $L$ là các danh sách kích thước $k$. Tô màu các đỉnh theo thứ tự này, và cho mỗi đỉnh một màu trong danh sách của nó mà không láng giềng nào đứng trước có. Các láng giềng đứng trước dùng nhiều nhất $k - 1$ màu, nên một màu như vậy tồn tại. Kết quả là một $L$-tô màu. Cuối cùng, $\operatorname{col}(G) \le \Delta(G) + 1$ đúng với mọi thứ tự.
+:::
+
+::: lean prop:lcol-choice-bounds
 :::
 
 Cận trên là tô màu tham lam, như trong @thm:greedy-bound, với các danh sách thay cho các màu $1, \dots, k$. Thuật toán tham lam không quan tâm các danh sách chứa những màu nào. Vì vậy mọi cây đều 2-chọn được, vì số tô màu của nó là 2, và mọi đồ thị phẳng đều 6-chọn được, vì mọi đồ thị con của một đồ thị phẳng đều có một đỉnh bậc nhiều nhất 5.

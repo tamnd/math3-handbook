@@ -14,6 +14,9 @@ $$ \sum_{w \in S_n} q^{\operatorname{st}(w)} = \sum_{k \ge 0} |\{w \in S_n : \op
 Two statistics are [equidistributed]{.idx} on $S_n$ if they have the same generating polynomial.
 :::
 
+::: lean def:pst-statistic
+:::
+
 Three statistics come from the cycles and the values:
 
 - $\operatorname{cyc}(w)$, the number of cycles of $w$;

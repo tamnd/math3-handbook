@@ -115,3 +115,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - N2 Chapters 1 to 16 have their `::: lean` boxes, 84 in English and 84 in Vietnamese, at most one in each section, for the N2 ties that math3-lean v0.2.16 adds.
 - G1 Chapters 1 to 12 have their `::: lean` boxes, 194 in English and 194 in Vietnamese, and N4 Chapters 1 to 12 have theirs, 113 in English and 113 in Vietnamese, for the G1 and N4 ties that math3-lean v0.2.17 adds. The 24 boxes for the Lean exercises follow the exercises.
 - G3 Chapters 1 to 12 have their `::: lean` boxes, 180 in English and 180 in Vietnamese, for the G3 ties of math3-lean v0.2.18. The 12 boxes of the Lean exercises follow the exercises.
+- D2 Chapters 1 to 12, D3 Chapters 1 to 12, N5 Chapters 1 to 13 and F6 Chapters 1 to 3 have their `::: lean` boxes, 123, 99, 187 and 66 in English and as many in Vietnamese, for the ties that math3-lean v0.2.19 and v0.2.20 add.

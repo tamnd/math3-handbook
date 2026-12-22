@@ -10,6 +10,9 @@ The ear decomposition builds a 2-connected graph from a cycle. For 3-connected g
 Let $e = xy$ be an edge of a graph $G$. The **contraction** of $e$ gives the graph $G/e$. It removes $x$ and $y$, adds a new vertex $v_e$, and joins $v_e$ to each other vertex that is adjacent to $x$ or to $y$ in $G$.
 :::
 
+::: lean def:kcon-contraction
+:::
+
 So $G/e$ has $n - 1$ vertices and $m - 1 - t$ edges, where $t$ is the number of triangles of $G$ that contain $e$. A contraction does not join two components, so $G/e$ is connected when $G$ is. A set $S$ of vertices of $G/e$ without $v_e$ is a set of vertices of $G$ too, and $(G - S)/e = G/e - S$.
 
 Contraction can lose connectivity. @fig:kcon-contraction shows the [prism]{.idx}, two triangles $abc$ and $a'b'c'$ joined by the edges $aa'$, $bb'$ and $cc'$. It is 3-connected, and so is its contraction by $aa'$, but its contraction by $ab$ is not.
@@ -60,6 +63,9 @@ For the converse, let $G_i$ be 3-connected and $H = G_{i+1}$, with $H/xy = G_i$.
 
 ::: definition def:kcon-wheel (Wheel)
 For $n \ge 3$ the **wheel** $W_n$ is the cycle $C_n$, the [rim]{.idx}, with one more vertex, the [hub]{.idx}, adjacent to all vertices of the rim. The edges at the hub are the [spokes]{.idx}.
+:::
+
+::: lean def:kcon-wheel
 :::
 
 The wheel $W_3$ is $K_4$, and the middle graph of @fig:kcon-contraction is $W_4$. Every wheel is 3-connected: without the hub a cycle remains, and the hub joins all other vertices. The contraction of a rim edge of $W_n$, for $n \ge 4$, gives $W_{n-1}$. The contraction of a spoke is not 3-connected.

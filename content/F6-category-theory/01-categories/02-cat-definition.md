@@ -22,6 +22,9 @@ These data satisfy two axioms.
 We also ask that the sets $\mathcal{C}(X, Y)$ be disjoint for different pairs $(X, Y)$, so that each morphism has one source and one target.
 :::
 
+::: lean def:cat-category
+:::
+
 The set $\mathcal{C}(X, Y)$ is the **hom-set** from $X$ to $Y$. Many books write it $\operatorname{Hom}(X, Y)$, with the name of the category as a subscript when it is not clear. Morphisms are also called *arrows*, and for most categories in this chapter they are maps of some kind. The class of objects can be too large to be a set, as the class of all sets is. @sec:cat-size comes back to this point.
 
 The composite $g \circ f$ is defined only when the target of $f$ is the source of $g$. It is read "$g$ after $f$", as for functions: first $f$, then $g$. We also write $gf$ for $g \circ f$. Mathlib writes the other order: its `f ≫ g` is our $g \circ f$.
@@ -32,6 +35,9 @@ The axioms are equations between morphisms, and pictures show such equations bes
 
 ::: definition def:cat-commutative-diagram (Commutative diagram)
 A diagram in a category is a set of objects and of morphisms between them, drawn as points and arrows. A **commutative diagram** is a diagram in which any two paths of arrows with the same start and the same end have the same composite.
+:::
+
+::: lean def:cat-commutative-diagram
 :::
 
 We say that a diagram *commutes* when it is a commutative diagram. A triangle with $f \colon X \to Y$, $g \colon Y \to Z$ and $h \colon X \to Z$ commutes when $h = g \circ f$. A square with $f \colon A \to B$, $g \colon B \to D$, $u \colon A \to C$ and $v \colon C \to D$ commutes when $g \circ f = v \circ u$. A path of length zero at an object is its identity, so a loop $e \colon X \to X$ in a commutative diagram must be $1_X$, unless we say that the loop is excluded.
@@ -73,6 +79,9 @@ Let $X$ be an object of a category. If $e \colon X \to X$ and $e' \colon X \to X
 
 ::: proof
 Compose the two: $e' \circ e = e$, since $e'$ is an identity, and $e' \circ e = e'$, since $e$ is an identity. So $e = e'$.
+:::
+
+::: lean prop:cat-identity-unique
 :::
 
 This is the proof that a group has one unit, and it uses only arrows. It is the first proof in this book that holds in every category at once.

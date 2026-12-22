@@ -67,6 +67,9 @@ example {C : Type*} [Category C] {X Y Z : C} (f : X ‚ü∂ Y) [IsIso f] (g h : Z ‚ü
 Which of the two cancellation laws of @def:cat-mono-epi does this statement give, in the notation $g \circ f$ of the book?
 :::
 
+::: lean exr:cat-lean-iso-mono
+:::
+
 ::: exercise exr:cat-mono-divisible {level=3}
 1. Write out the proof of @thm:cat-mono-concrete for $\mathsf{Grp}$ and for $\mathsf{Top}$ in full.
 2. An abelian group $D$ is *divisible* when for each $d \in D$ and each integer $n \ge 1$ there is $x \in D$ with $nx = d$. Show that $\mathbb{Q}$ and $\mathbb{Q}/\mathbb{Z}$ are divisible, and that the image of a divisible group under a homomorphism is divisible.

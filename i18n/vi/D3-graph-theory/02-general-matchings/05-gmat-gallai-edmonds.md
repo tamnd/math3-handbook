@@ -1,7 +1,7 @@
 ---
 title: Định lý cấu trúc Gallai-Edmonds
 source: content/D3-graph-theory/02-general-matchings/05-gmat-gallai-edmonds.md
-source_hash: "9887dc69"
+source_hash: "af864e08"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đồ thị có thể có nhiều cặp ghép cực đại và nhiều rà
 
 ::: definition def:gmat-gallai-edmonds-sets (Các tập Gallai-Edmonds)
 Cho $G$ là một đồ thị. Tập $D(G)$ gồm các đỉnh bị một cặp ghép cực đại nào đó của $G$ bỏ sót. Tập $A(G)$ gồm các đỉnh nằm ngoài $D(G)$ có một đỉnh kề trong $D(G)$. Tập $C(G)$ gồm mọi đỉnh còn lại. Phân hoạch $D(G), A(G), C(G)$ là **phân tích Gallai-Edmonds** của $G$.
+:::
+
+::: lean def:gmat-gallai-edmonds-sets
 :::
 
 Ta viết $D$, $A$ và $C$ khi đồ thị đã rõ, và $c(D)$ cho số thành phần liên thông của $G[D]$. Nếu $G$ có cặp ghép hoàn hảo thì $D = A = \emptyset$ và $C = V(G)$. Nếu $G$ là tới hạn nhân tử thì $D = V(G)$. Một đỉnh của $A$ hoặc $C$ được mọi cặp ghép cực đại phủ. @fig:gmat-gallai-edmonds cho thấy ba tập này.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-linear-algebra/14-data-pca/notes.md
-source_hash: "40f06d75"
+source_hash: "e8c78876"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ PCA lan rộng cùng với máy tính. Từ những năm 1970, SVD của dữ li
 
 Phần thống kê của PCA thuộc về các tập sách về xác suất và thống kê. Ở đó dữ liệu là một mẫu lấy từ một vectơ ngẫu nhiên, $S$ ước lượng ma trận hiệp phương sai của vectơ đó, và câu hỏi trở thành các hướng tính được cách các hướng thật bao xa. Thừa số $1/(N - 1)$ của @def:sample-covariance có được lý do của nó ở đó.
 
-Tập sách về đại số tuyến tính số xét SVD của các ma trận dữ liệu lớn. Nó trình bày phương pháp của Golub và Kahan, các phương pháp cho ma trận thưa, và các phương pháp ngẫu nhiên hóa của Chương 13 chỉ tính $k$ hướng đầu tiên. Nhiều phương pháp của học máy bắt đầu từ PCA, hoặc thay đổi một trong các phần của nó. PCA hạt nhân thay các tích vô hướng giữa các mẫu bằng một hàm khác, và nhờ đó tìm được một phần cấu trúc cong của @fig:pca-fails. PCA bền vững tách dữ liệu thành một ma trận hạng thấp và một vài sai số lớn, để chống lại các điểm ngoại lai của cùng hình đó. Phân tích nhân tố, một họ hàng đến từ tâm lý học, thêm một sai số riêng cho mỗi đặc trưng.
+Tập sách về đại số tuyến tính số xét SVD của các ma trận dữ liệu lớn. Nó trình bày phương pháp của Golub và Kahan, các phương pháp cho ma trận thưa, và các phương pháp ngẫu nhiên hóa của Chương 13 chỉ tính $k$ hướng đầu tiên. Nhiều phương pháp của học máy bắt đầu từ PCA, hoặc thay đổi một trong các phần của nó. PCA hạt nhân thay các tích vô hướng giữa các mẫu bằng một hàm khác, và nhờ đó tìm được một phần cấu trúc cong của @fig:pca-fails. Phương pháp principal component pursuit tách dữ liệu thành một ma trận hạng thấp và một vài sai số lớn, để chống lại các điểm ngoại lai của cùng hình đó. Phân tích nhân tố, một họ hàng đến từ tâm lý học, thêm một sai số riêng cho mỗi đặc trưng.
 
 ## Sách khác
 

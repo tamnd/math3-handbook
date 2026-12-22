@@ -1,7 +1,7 @@
 ---
 title: Định lý Vizing
 source: content/D3-graph-theory/06-edge-coloring/03-ecol-vizing.md
-source_hash: "130478d9"
+source_hash: "423a43a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Năm 1964, V. G. Vizing chứng minh rằng mọi đồ thị đơn đều có $
 
 ::: definition def:ecol-fan (Quạt Vizing)
 Cho $c$ là một cách tô màu cạnh bộ phận của $G$, và cho $uv_0$ là một cạnh chưa có màu. Một **quạt Vizing** tại $u$ là một dãy $v_0, v_1, \dots, v_k$ gồm các đỉnh kề khác nhau của $u$ sao cho với $1 \le i \le k$ cạnh $uv_i$ có màu, và màu này tự do tại $v_{i-1}$. Quạt là *tối đại* nếu không thể thêm đỉnh kề nào của $u$ vào cuối.
+:::
+
+::: lean def:ecol-fan
 :::
 
 @fig:ecol-fan cho một quạt với $k = 2$. Tìm một quạt tối đại là dễ. Bắt đầu với $v_0$. Chừng nào còn một cạnh $uw$, với $w$ chưa nằm trong quạt, có màu tự do tại đỉnh cuối, thêm $w$ vào.
@@ -63,6 +66,9 @@ Mọi đồ thị đơn $G$ đều có $\Delta(G) \le \chi'(G) \le \Delta(G) + 1
 
 ::: proof
 Cận dưới là @eq:col-index-lower. Với cận trên, bắt đầu khi chưa có cạnh nào được tô và áp dụng @thm:ecol-misra-gries một lần cho mỗi cạnh.
+:::
+
+::: lean thm:ecol-vizing
 :::
 
 Chứng minh cần một đồ thị đơn: quạt dùng các đỉnh kề khác nhau của $u$, mỗi đỉnh một cạnh. @sec:ecol-multigraphs chỉ ra rằng các đa đồ thị có thể cần nhiều màu hơn.

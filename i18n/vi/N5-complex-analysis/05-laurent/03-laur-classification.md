@@ -1,7 +1,7 @@
 ---
 title: Điểm bất thường cô lập
 source: content/N5-complex-analysis/05-laurent/03-laur-classification.md
-source_hash: "572a44f6"
+source_hash: "40b090fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,17 @@ Một hàm như $\sin z / z$, $1/z^2$ hay $e^{1/z}$ chỉnh hình gần $0$ như
 Cho $f$ chỉnh hình trên một đĩa thủng $D'(a, r) = \{ 0 < |z - a| < r \}$ với $r > 0$. Khi đó $a$ là một **điểm bất thường cô lập** của $f$. Hàm có thể xác định tại $a$ hoặc không, và giá trị của nó tại đó không quan trọng.
 :::
 
+::: lean def:laur-isolated
+:::
+
 Theo @thm:laur-laurent với hình vành khăn $A(a; 0, r)$, hàm có một chuỗi Laurent
 $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (0 < |z - a| < r) . $$ {#eq:laur-punctured}
 
 ::: definition def:laur-principal-part (Phần chính)
 **Phần chính** của $f$ tại điểm bất thường cô lập $a$ là phần âm $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ của chuỗi @eq:laur-punctured.
+:::
+
+::: lean def:laur-principal-part
 :::
 
 Phần âm của @eq:laur-punctured hội tụ khi $|z - a| > 0$, theo phần thảo luận sau @def:laur-laurent-series với $r = 0$. Vậy phần chính $P(z)$ chỉnh hình trên $\mathbb{C} \setminus \{a\}$, và $f - P$ là tổng của một chuỗi lũy thừa trên $D'(a, r)$. Với giá trị $c_0$ tại $a$, hàm $f - P$ chỉnh hình trên toàn bộ đĩa $D(a, r)$. Phần chính mang toàn bộ hành vi xấu của $f$ tại $a$, và ba loại dưới đây chỉ khác nhau ở phần này.
@@ -27,12 +33,21 @@ Phần âm của @eq:laur-punctured hội tụ khi $|z - a| > 0$, theo phần th
 Điểm bất thường cô lập $a$ của $f$ là một **điểm bất thường bỏ được** khi có một hàm $g$, chỉnh hình trên $D(a, r)$, với $g = f$ trên $D'(a, r)$.
 :::
 
+::: lean def:laur-removable
+:::
+
 ::: definition def:laur-pole (Cực điểm)
 Điểm bất thường cô lập $a$ của $f$ là một **cực điểm** khi phần chính của $f$ tại $a$ có ít nhất một và chỉ hữu hạn số hạng khác không.
 :::
 
+::: lean def:laur-pole
+:::
+
 ::: definition def:laur-essential (Điểm bất thường cốt yếu)
 Điểm bất thường cô lập $a$ của $f$ là một **điểm bất thường cốt yếu** khi phần chính của $f$ tại $a$ có vô hạn số hạng khác không.
+:::
+
+::: lean def:laur-essential
 :::
 
 Một điểm bất thường là bỏ được khi và chỉ khi phần chính của nó bằng $0$. Nếu phần chính bằng $0$, thì $g = f - P$ với $g(a) = c_0$ là hàm mở rộng. Nếu có một hàm mở rộng $g$, chuỗi Taylor của nó quanh $a$ hội tụ tới $f$ trên $D'(a, r)$, nên theo @prop:laur-uniqueness nó là chuỗi Laurent, và nó không có lũy thừa âm. Vậy mỗi điểm bất thường cô lập thuộc đúng một trong ba loại.
@@ -61,6 +76,9 @@ Cho $a$ là một điểm bất thường cô lập của $f$. Giả sử $|f(z)
 Ta chứng minh dạng tổng quát. Cho $M(\rho)$ là giá trị lớn nhất của $|f|$ trên $C(a, \rho)$ với $\rho > 0$ nhỏ. Giả thiết nói rằng $\rho \, M(\rho) \to 0$ khi $\rho \to 0$. Với $n \ge 1$, @prop:laur-coefficients cho
 $$ |c_{-n}| \le M(\rho) \, \rho^{n} = \rho M(\rho) \cdot \rho^{n - 1} \le \rho M(\rho) \quad (\rho \le 1) . $$
 Vế phải dần tới $0$, và $c_{-n}$ không phụ thuộc vào $\rho$. Vậy $c_{-n} = 0$ với mỗi $n \ge 1$, và phần chính bằng $0$. Một hàm bị chặn thỏa $|(z - a) f(z)| \le M |z - a| \to 0$.
+:::
+
+::: lean thm:laur-riemann-removable
 :::
 
 Định lý có một dạng hữu ích. Cho $f$ chỉnh hình trên $D'(a, r)$ và liên tục tại $a$, hoặc chỉ bị chặn gần $a$. Khi đó $f$ mở rộng thành một hàm chỉnh hình trên $D(a, r)$, và hàm mở rộng giải tích tại $a$. Không cần điều kiện nào về đạo hàm tại $a$.

@@ -1,7 +1,7 @@
 ---
 title: Cây gán nhãn và ánh xạ
 source: content/D2-combinatorics/08-labelled-structures/05-lbl-trees.md
-source_hash: "7d0db0fd"
+source_hash: "d91181f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Một song ánh trực tiếp thêm một đỉnh mới $n + 1$ làm gốc, nố
 Một ánh xạ của $[n]$ là một hàm $f \colon [n] \to [n]$. **Đồ thị hàm** của nó là đồ thị có hướng trên $[n]$ với một cung từ $i$ đến $f(i)$ với mỗi $i$. Một điểm $i$ là tuần hoàn nếu $f^k(i) = i$ với một $k \ge 1$ nào đó.
 :::
 
+::: lean def:lbl-mapping
+:::
+
 Có $n^n$ ánh xạ của $[n]$, theo phép đếm các hàm của D1. @fig:lbl-mapping vẽ đồ thị hàm của một ánh xạ của $[12]$. Mỗi đỉnh có đúng một cung đi ra. Đi theo các cung từ một điểm $i$: các điểm $i, f(i), f^2(i), \dots$ nằm trong một tập hữu hạn, nên có hai điểm bằng nhau, và từ đó trở đi đường đi chạy quanh một chu trình.
 
 ::: figure fig:lbl-mapping {fig=d2-lbl-mapping width=0.9}
@@ -60,6 +63,9 @@ Cho $f$ là một ánh xạ của $[n]$, và gọi $Z$ là tập các điểm tu
 Với $c \in Z$, các điểm $i$ có $r(i) = c$ và các cung từ $i$ đến $f(i)$ với $i \ne c$ tạo thành một cây với gốc $c$. Thật vậy, mỗi $i \ne c$ như vậy có một cung hướng về $c$, và đường đi từ $i$ kết thúc tại $c$. Vậy $f$ cho một tập các chu trình, các chu trình của $f$ trên $Z$, trong đó mỗi điểm tuần hoàn mang một cây có gốc. Ngược lại, một tập các chu trình cây như vậy cho lại $f$: gửi mỗi điểm không phải gốc đến cha của nó, và mỗi gốc đến gốc tiếp theo trên chu trình của nó. Các ánh xạ này là ngược của nhau. Vậy $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$, và chuỗi là $\exp \log \frac{1}{1 - T} = \frac{1}{1 - T}$.
 
 Một thành phần của đồ thị hàm là một chu trình các cây. Vậy các ánh xạ liên thông tạo thành $\operatorname{CYC}(\mathcal{T})$, với chuỗi $\log \frac{1}{1 - T}$.
+:::
+
+::: lean thm:lbl-mappings
 :::
 
 Với $n = 3$, @eq:lbl-mappings cho $3! \, [x^3] (T + T^2 + T^3) = 6 \bigl( \frac32 + 2 + 1 \bigr) = 27 = 3^3$. Số ánh xạ liên thông của $[n]$ là $1, 3, 17, 142, 1569$ với $n \le 5$. Trong `examples/D2/labelled`, hàm `Mappings` tính $T$ bằng cách lặp $T \gets x \exp T$, rồi các hệ số của $1/(1 - T)$. Bài kiểm thử so sánh chúng với $n^n$ với $n \le 11$.

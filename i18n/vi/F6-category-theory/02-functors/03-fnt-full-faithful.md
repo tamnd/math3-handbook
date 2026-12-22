@@ -1,7 +1,7 @@
 ---
 title: Hàm tử trung thành và hàm tử đầy
 source: content/F6-category-theory/02-functors/03-fnt-full-faithful.md
-source_hash: "030bcc9f"
+source_hash: "c2196cef"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một hàm tử $F \colon \mathcal{C} \to \mathcal{D}$ là
 3. một **hàm tử đầy đủ và trung thành** khi mỗi ánh xạ như vậy là song ánh.
 :::
 
+::: lean def:fnt-full-faithful
+:::
+
 Các điều kiện đặt trên các ánh xạ giữa các tập hom, xét từng cặp vật một. Một hàm tử trung thành có thể biến hai vật khác nhau thành một vật, và một hàm tử đầy có thể bỏ sót các vật. Vì vậy một hàm tử trung thành không nhất thiết đơn ánh trên toàn bộ các cấu xạ của $\mathcal{C}$.
 
 ::: example ex:fnt-full-faithful (Trung thành và đầy)
@@ -35,6 +38,9 @@ Các điều kiện đặt trên các ánh xạ giữa các tập hom, xét từ
 Một **phạm trù cụ thể** là một phạm trù $\mathcal{C}$ cùng với một hàm tử trung thành $U \colon \mathcal{C} \to \mathsf{Set}$.
 :::
 
+::: lean def:fnt-concrete
+:::
+
 Trong một phạm trù cụ thể, các cấu xạ từ $X$ đến $Y$, thông qua $U$, là một số ánh xạ từ $U(X)$ đến $U(Y)$. Điều này làm chính xác cụm từ “tập có cấu trúc” của Chương 1 (@ex:cat-concrete). Mọi phạm trù nhỏ đều là phạm trù cụ thể, theo cách dựng ở ý 2 của @exr:cat-freyd-outline. Freyd đã chứng minh rằng phạm trù đồng luân của các không gian có điểm gốc không phải là phạm trù cụ thể [@freyd1970].
 
 ## Ma trận và không gian vectơ
@@ -47,6 +53,9 @@ Quy tắc biến $n$ thành $K^n$ và biến một ma trận $m \times n$ là $A
 
 ::: proof
 Ma trận đơn vị cho ánh xạ đồng nhất, và $(BA)x = B(Ax)$, nên quy tắc này là một hàm tử. Một ánh xạ tuyến tính $T \colon K^n \to K^m$ có dạng $x \mapsto Ax$ với đúng một ma trận $A$: đó là ma trận có các cột là $T(e_1), \dots, T(e_n)$ (A1, @thm:matrix-of-map, chứng minh ở đó đúng trên mọi trường $K$). Vậy mỗi ánh xạ giữa các tập hom là một song ánh.
+:::
+
+::: lean prop:fnt-mat-vect
 :::
 
 Hàm tử này không phải là một đẳng cấu phạm trù. Một không gian $n$ chiều khác $K^n$, chẳng hạn không gian các đa thức bậc nhỏ hơn $n$, không là ảnh của vật nào. Nhưng mỗi không gian hữu hạn chiều đều đẳng cấu với một ảnh, và Chương 3 chỉ ra rằng điều đó đủ để $\mathrm{Mat}_K$ và các không gian hữu hạn chiều tương đương với nhau.

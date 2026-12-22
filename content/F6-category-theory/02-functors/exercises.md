@@ -61,6 +61,9 @@ example {C D : Type*} [Category C] [Category D] (F : C ⥤ D) {X Y : C} (f : X �
 Then state and prove the other half, with `F.map (inv f) ≫ F.map f`. Mathlib has the whole proposition as `Functor.map_isIso`.
 :::
 
+::: lean exr:fnt-lean-iso
+:::
+
 ::: exercise exr:fnt-no-dual-fields {level=3}
 Let $K$ be a field with more than $3$ elements. Prove @thm:fnt-no-natural-dual over $K$ in place of $\mathbb{Q}$: show that there is $c \in K$ with $c \neq 0$ and $c^2 \neq 1$, and use the map $x \mapsto cx$ of $K$. Where does the proof use the size of $K$?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Laurent
 source: content/N5-complex-analysis/05-laurent/01-laur-annulus.md
-source_hash: "73c9d89a"
+source_hash: "51d0e413"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,12 +15,18 @@ Cho $a \in \mathbb{C}$ và $0 \le r < R \le \infty$. **Hình vành khăn** có t
 $$ A(a; r, R) = \{ z \in \mathbb{C} : r < |z - a| < R \} . $$
 :::
 
+::: lean def:laur-annulus
+:::
+
 Với $r = 0$ hình vành khăn là đĩa thủng $D'(a, R) = D(a, R) \setminus \{a\}$. Với $R = \infty$ nó là phần bên ngoài của đĩa đóng $\bar D(a, r)$, và $A(a; 0, \infty)$ là mặt phẳng bỏ đi điểm $a$.
 
 ::: definition def:laur-laurent-series (Chuỗi Laurent)
 Một **chuỗi Laurent** có tâm $a$ là một chuỗi
 $$ \sum_{n = -\infty}^{\infty} c_n (z - a)^n $$ {#eq:laur-series}
 với các hệ số phức $c_n$, $n \in \mathbb{Z}$. Nó hội tụ tại $z$ khi hai chuỗi $\sum_{n \ge 0} c_n (z - a)^n$ và $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ cùng hội tụ, và khi đó tổng của nó là tổng của hai tổng.
+:::
+
+::: lean def:laur-laurent-series
 :::
 
 Hai phần là phần không âm và phần âm của chuỗi. Đặt $1/R = \limsup |c_n|^{1/n}$ và $r = \limsup |c_{-n}|^{1/n}$, các giới hạn lấy khi $n \to \infty$. Theo công thức Cauchy và Hadamard (@thm:cps-cauchy-hadamard), phần không âm hội tụ tuyệt đối khi $|z - a| < R$ và phân kỳ khi $|z - a| > R$. Phần âm là chuỗi lũy thừa $\sum_{n \ge 1} c_{-n} w^n$ với $w = 1/(z - a)$, và bán kính của nó là $1/r$. Vậy nó hội tụ tuyệt đối khi $|z - a| > r$ và phân kỳ khi $|z - a| < r$.
@@ -87,6 +93,9 @@ $$ |c_n| \le \frac{M(\rho)}{\rho^n} . $$ {#eq:laur-estimate}
 
 ::: proof
 Đường tròn có độ dài $2\pi\rho$, và trên nó $|f(\zeta) (\zeta - a)^{-n-1}| \le M(\rho) \rho^{-n-1}$. Áp dụng ước lượng theo độ dài @thm:cint-estimate cho @eq:laur-coefficients.
+:::
+
+::: lean prop:laur-coefficients
 :::
 
 Với $n < 0$ cận là $M(\rho) \rho^{|n|}$, nhỏ khi $\rho$ nhỏ và $M(\rho)$ vẫn bị chặn. Đây là ý tưởng của định lý Riemann trong @sec:laur-classification.

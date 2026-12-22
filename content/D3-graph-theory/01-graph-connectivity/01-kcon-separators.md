@@ -10,16 +10,25 @@ A graph $G$ is [[connected-graph|connected]] when every two vertices are joined 
 A set $S \subseteq V(G)$ is a **separating set** of $G$ when $G - S$ has more than one [[connected-component|component]]. For two vertices $x$ and $y$ outside $S$, the set $S$ [separates]{.idx} $x$ from $y$ when $x$ and $y$ lie in different components of $G - S$.
 :::
 
+::: lean def:kcon-separating-set
+:::
+
 A set that separates $x$ from $y$ meets every path from $x$ to $y$, and the converse holds too. If $x$ and $y$ are adjacent, no set of other vertices separates them. In @fig:kcon-opening the set $\{d\}$ separates $a$ from $e$, and $\{a, c\}$ separates $b$ from $d$.
 
 ::: definition def:kcon-connectivity (Connectivity)
 The **connectivity** $\kappa(G)$ of a graph $G$ is the least size of a set $S \subseteq V(G)$ such that $G - S$ is disconnected or has only one vertex.
 :::
 
+::: lean def:kcon-connectivity
+:::
+
 The second option is there for the complete graphs. No set of vertices disconnects $K_n$, since $K_n - S$ is a complete graph again, and $K_n$ falls to one vertex when $n - 1$ vertices go. So $\kappa(K_n) = n - 1$. Every other graph $G$ has two vertices $x, y$ that are not adjacent, and $V(G) \setminus \{x, y\}$ separates them. So $\kappa(G) \le n - 2$, and $\kappa(G)$ is the least size of a separating set.
 
 ::: definition def:kcon-k-connected (k-connected graph)
 A graph $G$ is a **k-connected graph** when it has more than $k$ vertices and $G - S$ is connected for every set $S$ of fewer than $k$ vertices.
+:::
+
+::: lean def:kcon-k-connected
 :::
 
 So $G$ is $k$-connected exactly when $\kappa(G) \ge k$, and $\kappa(G)$ is the largest $k$ for which $G$ is $k$-connected. A graph is 2-connected when it has at least three vertices and no vertex whose removal disconnects it.
@@ -30,6 +39,9 @@ Roads can fail as well as towns. For a set $X$ of vertices with $\varnothing \ne
 
 ::: definition def:kcon-edge-connectivity (Edge connectivity)
 The **edge connectivity** $\kappa'(G)$ of a graph $G$ with at least two vertices is the least size of a set $F$ of edges such that $G - F$ is disconnected. A graph is a **k-edge-connected graph** when it has at least two vertices and $G - F$ is connected for every set $F$ of fewer than $k$ edges.
+:::
+
+::: lean def:kcon-edge-connectivity
 :::
 
 A smallest set $F$ that disconnects $G$ is an edge cut: if $X$ is the vertex set of a component of $G - F$, then $[X, \overline{X}] \subseteq F$, and equality holds by the choice of $F$. A [[bridge|bridge]] is an edge cut of size 1, so a connected graph with at least two vertices is 2-edge-connected exactly when it has no bridge.
@@ -47,6 +59,9 @@ $$ \kappa(G) \le \kappa'(G) \le \delta(G) . $$ {#eq:kcon-whitney}
 The second inequality was shown above. For the first, let $[X, \overline{X}]$ be an edge cut of size $k = \kappa'(G)$. If every vertex of $X$ is adjacent to every vertex of $\overline{X}$, then $k = a(n - a)$ with $a = \lvert X \rvert$, and $a(n - a) - (n - 1) = (a - 1)(n - a - 1) \ge 0$. So $k \ge n - 1 \ge \kappa(G)$.
 
 Otherwise there are $x \in X$ and $y \in \overline{X}$ that are not adjacent. Build a set $S$ with one vertex for each edge of the cut. For an edge at $x$ take its end in $\overline{X}$, and for any other edge take its end in $X$. Then $\lvert S \rvert \le k$. Neither $x$ nor $y$ is in $S$, since $xy$ is not an edge. A path from $x$ to $y$ crosses the cut by an edge $uv$ with $u \in X$, and $u \in S$ if $u \ne x$, while $v \in S$ if $u = x$. So $S$ separates $x$ from $y$, and $\kappa(G) \le \lvert S \rvert \le k$.
+:::
+
+::: lean thm:kcon-whitney-inequality
 :::
 
 Both inequalities can be strict. In the graph of @fig:kcon-whitney-strict, the vertex $v$ is a separating set by itself, so $\kappa = 1$. Every edge cut has at least two edges, so $\kappa' = 2$, and $\delta = 3$.

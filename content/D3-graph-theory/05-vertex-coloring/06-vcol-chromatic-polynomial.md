@@ -8,6 +8,9 @@ G. D. Birkhoff counted the proper colorings of a map with $k$ colors in 1912 [@b
 Let $G$ be a graph and $k \ge 0$ an integer. Then $P(G, k)$ is the number of proper colorings of $G$ with colors from the set $\{1, \dots, k\}$. Not all $k$ colors need to be used.
 :::
 
+::: lean def:vcol-chromatic-polynomial
+:::
+
 So $\chi(G)$ is the least $k$ with $P(G, k) > 0$. The graph $\overline{K_n}$ with no edges has $P(\overline{K_n}, k) = k^n$. For $K_n$ the vertices take different colors one after another, so
 $$ P(K_n, k) = k (k - 1) (k - 2) \cdots (k - n + 1) . $$
 The recursion below shows that for each $G$ the count is a polynomial in $k$, of degree $n$. We call it the **chromatic polynomial** of $G$, and we write $P(G, x)$ for its value at a real number $x$.
