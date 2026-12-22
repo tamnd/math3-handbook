@@ -4719,6 +4719,61 @@
     vi: [các không gian mẫu nhỏ]
   home: D4/11-derandomization/05-drnd-kwise
   prerequisites: [k-wise-independent, sample-space]
+# D4 Probabilistic Method, Chapter 12
+- id: critical-probability
+  term:
+    en: critical probability
+    vi: xác suất tới hạn
+  forms:
+    en: [critical probabilities]
+    vi: [các xác suất tới hạn]
+  home: D4/12-thresholds/01-kkc-opening
+  prerequisites: [up-set, product-measure]
+- id: expectation-threshold
+  term:
+    en: expectation threshold
+    vi: ngưỡng kỳ vọng
+  forms:
+    en: [expectation thresholds, p-small family, p-small families, p-small]
+    vi: [các ngưỡng kỳ vọng, họ p-nhỏ]
+  home: D4/12-thresholds/02-kkc-expectation
+  prerequisites: [up-set, critical-probability]
+- id: fractional-expectation-threshold
+  term:
+    en: fractional expectation threshold
+    vi: ngưỡng kỳ vọng phân số
+  forms:
+    en: [fractional expectation thresholds, weakly p-small]
+    vi: [các ngưỡng kỳ vọng phân số, p-nhỏ yếu]
+  home: D4/12-thresholds/03-kkc-conjecture
+  prerequisites: [expectation-threshold]
+- id: spread-measure
+  term:
+    en: spread measure
+    vi: độ đo trải
+  forms:
+    en: [spread measures, spread family, spread families]
+    vi: [các độ đo trải, họ trải]
+  home: D4/12-thresholds/03-kkc-conjecture
+  prerequisites: [up-set, fractional-expectation-threshold]
+- id: park-pham-theorem
+  term:
+    en: Park-Pham theorem
+    vi: định lý Park-Pham
+  forms:
+    en: [theorem of Park and Pham]
+    vi: [định lý của Park và Phạm]
+  home: D4/12-thresholds/04-kkc-park-pham
+  prerequisites: [expectation-threshold, critical-probability]
+- id: sunflower
+  term:
+    en: sunflower
+    vi: hoa hướng dương
+  forms:
+    en: [sunflowers]
+    vi: [các hoa hướng dương]
+  home: D4/12-thresholds/06-kkc-sunflowers
+  prerequisites: [power-set]
 # D5 Coding Theory, Chapter 1
 - id: hamming-weight
   term:

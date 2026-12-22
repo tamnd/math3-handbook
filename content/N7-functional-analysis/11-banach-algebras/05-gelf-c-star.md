@@ -1,5 +1,5 @@
 ---
-title: C*-algebras
+title: "$C^*$-algebras"
 ---
 
 The Gelfand transform of $\ell^1(\mathbb{Z})$ is not onto $C(\mathbb{T})$, since a continuous function need not have an absolutely convergent Fourier series. Its norm is also smaller than the norm of $\ell^1(\mathbb{Z})$ for most elements. This section adds an involution and finds the algebras for which the transform is an isometry onto all of $C(\Delta(A))$.
@@ -24,7 +24,7 @@ If $a$ is invertible, then $a^*$ is invertible, with $(a^*)^{-1} = (a^{-1})^*$. 
 
 In example 2, if $T$ is normal, then each polynomial in $T$ and $T^*$ commutes with each other one, so $C^*(T)$ is commutative. The self-adjoint, normal and unitary elements of $B(H)$ are the [[self-adjoint-operator|self-adjoint]], [[normal-operator|normal]] and [[unitary-operator|unitary]] operators.
 
-## The spectrum in a C*-algebra
+## The spectrum in a $C^*$-algebra
 
 For self-adjoint operators, @thm:sptr-self-adjoint showed that the spectrum is real, and @thm:sptr-normal-radius that $r(T) = \lVert T \rVert$ for a normal $T$. Both facts hold in each C*-algebra. The proofs use only @eq:gelf-c-star.
 

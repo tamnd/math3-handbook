@@ -1,0 +1,11 @@
+key: openai2026b
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: An exponential bound for sunflowers
+series: Preprint of November 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf
+open: true
+note: Claims that for each r at least 3 more than B^k distinct sets of size at most k hold a sunflower with r petals, where B depends only on r. A formal proof in Lean covers sets of size exactly k. Not refereed.
