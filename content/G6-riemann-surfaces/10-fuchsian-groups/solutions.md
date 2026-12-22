@@ -161,5 +161,23 @@ It is continuous in $t$. For $t \to t_0$ we have $u \to 0$, and $v$ has a positi
 :::
 
 ::: solution exr:fuch-lean
-LEANTODO
+If $|x| \leq \frac{1}{2}$ and $x^2 + y^2 \geq 1$, then $y^2 \geq 1 - x^2 \geq \frac{3}{4}$. The two conditions are the two parts of `ModularGroup.fd`.
+
+```lean
+import Mathlib.NumberTheory.Modular
+
+open scoped MatrixGroups
+open UpperHalfPlane
+
+example (z : ℍ) : ∃ g : SL(2, ℤ), g • z ∈ ModularGroup.fd := by
+  exact ModularGroup.exists_smul_mem_fd z
+
+example (z : ℍ) (hz : z ∈ ModularGroup.fd) : 3 / 4 ≤ z.im ^ 2 := by
+  have h1 : 1 ≤ Complex.normSq (z : ℂ) := hz.1
+  have h2 : |z.re| ≤ 1 / 2 := hz.2
+  have h3 := abs_le.mp h2
+  rw [Complex.normSq_apply] at h1
+  simp only [UpperHalfPlane.coe_re, UpperHalfPlane.coe_im] at h1
+  nlinarith [h3.1, h3.2]
+```
 :::

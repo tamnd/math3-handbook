@@ -1,4 +1,4 @@
-// Package fuchsian reduces points of the upper half plane to the modular
+// Package fuchsian reduces points of the upper half-plane to the modular
 // domain and computes the genus of the modular curves X_0(N), the algorithms
 // of G6 Chapter 10. Reduce uses the maps S and T (alg:fuch-reduce), and Genus
 // counts in the projective line over Z/N (alg:fuch-genus).

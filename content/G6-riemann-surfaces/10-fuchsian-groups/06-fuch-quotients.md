@@ -8,7 +8,7 @@ We now make $H/\Gamma$ a Riemann surface, also at the elliptic points. For subgr
 
 Let $\Gamma \subset \operatorname{PSL}(2, \mathbb{Z})$ be a subgroup of finite index. The parabolic elements of $\operatorname{PSL}(2, \mathbb{Z})$ fix points of $\mathbb{P}^1(\mathbb{Q}) = \mathbb{Q} \cup \{ \infty \}$, by the quadratic equation in the proof of @prop:fuch-trace-types. Each such point is $\sigma \infty$ with $\sigma \in \operatorname{PSL}(2, \mathbb{Z})$, since $\frac{a}{c}$ in lowest terms is the image of $\infty$ under a matrix with the first column $(a, c)$. Some power of $\sigma T \sigma^{-1}$ lies in $\Gamma$. So $\mathbb{P}^1(\mathbb{Q})$ is the set of cusps of $\Gamma$. The least $h \geq 1$ with $\sigma T^h \sigma^{-1} \in \Gamma$ is the *width* of the cusp $\sigma \infty$. Let $X(\Gamma) = (H \cup \mathbb{P}^1(\mathbb{Q}))/\Gamma$. With $U_A = \{ \operatorname{Im} z > A \}$ the sets $\sigma(U_A) \cup \{ \sigma \infty \}$, $A \geq 1$, are the basic neighbourhoods of $\sigma \infty$.
 
-::: theorem thm:fuch-quotient (Quotients of the half plane)
+::: theorem thm:fuch-quotient (Quotients of the half-plane)
 1. Let $\Gamma$ be a Fuchsian group. Then $H/\Gamma$ is a Riemann surface and $q \colon H \to H/\Gamma$ is holomorphic. If $|\Gamma_p| = m$ and $w$ is a disc coordinate with $w(p) = 0$, then $w^m$ is a chart at $q(p)$, and $q$ has the ramification index $m$ at $p$.
 2. Let $\Gamma$ have finite index in $\operatorname{PSL}(2, \mathbb{Z})$. Then $X(\Gamma)$ is a compact Riemann surface that contains $H/\Gamma$. At a cusp $\sigma \infty$ of width $h$ the function $e^{2 \pi i \sigma^{-1}(z)/h}$ is a chart.
 :::

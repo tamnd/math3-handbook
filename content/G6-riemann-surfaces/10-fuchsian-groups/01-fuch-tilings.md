@@ -6,7 +6,7 @@ By Section 9.6 each compact Riemann surface of genus $g \geq 2$ is $\mathbb{D}/\
 
 ## The area of a polygon
 
-We use the disc and the half plane with the metrics of @prop:unfm-hyperbolic-metric. The *points at infinity* are the points of the unit circle, or of $\mathbb{R} \cup \{ \infty \}$ for $H$. A set is *convex* if it contains the geodesic segment between any two of its points. A *geodesic polygon* with $n$ vertices is a closed convex set bounded by $n$ geodesic sides, which meet in order at $n$ vertices. A vertex may be a point at infinity, and then its angle is $0$, since both sides are orthogonal to the boundary there. We also allow a vertex with the angle $\pi$ inside a straight side. A *geodesic triangle* has three vertices that are not on one geodesic.
+We use the disc and the half-plane with the metrics of @prop:unfm-hyperbolic-metric. The *points at infinity* are the points of the unit circle, or of $\mathbb{R} \cup \{ \infty \}$ for $H$. A set is *convex* if it contains the geodesic segment between any two of its points. A *geodesic polygon* with $n$ vertices is a closed convex set bounded by $n$ geodesic sides, which meet in order at $n$ vertices. A vertex may be a point at infinity, and then its angle is $0$, since both sides are orthogonal to the boundary there. We also allow a vertex with the angle $\pi$ inside a straight side. A *geodesic triangle* has three vertices that are not on one geodesic.
 
 ::: proposition prop:fuch-triangle-area (Area of a triangle)
 A geodesic triangle with the angles $\alpha$, $\beta$, $\gamma$ has the area $\pi - \alpha - \beta - \gamma$. Vertices at infinity, with the angle $0$, are allowed.

@@ -12,7 +12,7 @@ The count $3g - 3$ is due to Riemann. Teichmüller [@teichmuller1940] made it a 
 
 ## Where it goes
 
-T7 studies modular forms of all weights and their Hecke operators, on the curves of Section 10.6. G31 replaces the half plane by hyperbolic space of dimension $3$, where the discrete groups are the Kleinian groups. G15 studies complex manifolds of higher dimension.
+T7 studies modular forms of all weights and their Hecke operators, on the curves of Section 10.6. G31 replaces the half-plane by hyperbolic space of dimension $3$, where the discrete groups are the Kleinian groups. G15 studies complex manifolds of higher dimension.
 
 Two proofs in this chapter are worth a remark. The proof of Poincaré's theorem glues copies of the polygon by an abstract group, so it gives the relations of the group at the same time. For polygons with vertices at infinity one needs one more condition, and we only stated that case. The proof that $j$ separates the orbits uses the differential equation of $\wp$ in place of a contour integral.
 
