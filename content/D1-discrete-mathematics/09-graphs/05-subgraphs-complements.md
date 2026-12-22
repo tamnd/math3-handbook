@@ -19,6 +19,9 @@ A subgraph keeps some vertices and some edges, and each edge that it keeps must 
 Let $G = (V, E)$ be a graph and $S \subseteq V$. The subgraph **induced** by $S$ is the graph $G[S]$ with the vertex set $S$ and as edges all edges of $G$ with both ends in $S$.
 :::
 
+::: lean def:induced-subgraph
+:::
+
 So $G[S]$ is the largest subgraph of $G$ with the vertex set $S$: it keeps every edge that it can. A subgraph $H$ of $G$ is an [induced subgraph]{.idx} when $H = G[V(H)]$. @fig:subgraph-induced shows the difference.
 
 ::: figure fig:subgraph-induced {fig=d1-subgraph-induced width=1.0}
@@ -37,6 +40,9 @@ How many spanning subgraphs does $K_4$ have? A spanning subgraph is the choice o
 
 ::: definition def:complement-graph (Complement)
 The **complement** of a graph $G = (V, E)$ is the graph $\overline{G}$ with the same vertex set $V$ in which two different vertices are adjacent exactly when they are not adjacent in $G$.
+:::
+
+::: lean def:complement-graph
 :::
 
 The edges of $G$ and of $\overline{G}$ together are all the $\binom{n}{2}$ pairs, and no pair is in both. So

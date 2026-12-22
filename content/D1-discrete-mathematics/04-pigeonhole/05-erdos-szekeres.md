@@ -41,6 +41,9 @@ Every sequence of $N$ distinct real numbers has a monotone subsequence of length
 Let $r = \lceil \sqrt{N} \rceil - 1$. Then $r < \sqrt{N}$, so $r^2 + 1 \le N$. Apply @thm:erdos-szekeres with $s = r$ to the first $r^2 + 1$ terms: there is a monotone subsequence of length $r + 1 = \lceil \sqrt{N} \rceil$.
 :::
 
+::: lean cor:pig-monotone-sqrt
+:::
+
 ## Patience sorting
 
 The **longest increasing subsequence** of a sequence is an increasing subsequence of the largest possible length. There can be several, but they all have the same length. Seidenberg's labels find one in time $O(N^2)$: each $u_i$ needs a look at all places to its left. A card game does better.
@@ -58,6 +61,9 @@ Input: a sequence $a_1, \dots, a_N$ of numbers.
 6. from the top of the last pile, follow the back links, and output the terms in reverse order
 :::
 
+::: lean alg:patience-sorting
+:::
+
 For $3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7$ the game ends with six piles, with the tops $1, 2, 3, 5, 7, 9$ from left to right, and the back links give $1, 2, 3, 5, 8, 9$.
 
 ::: proposition prop:patience-sorting (Patience sorting is correct)
@@ -72,6 +78,9 @@ Let $L$ be the number of piles at the end. Each pile, read from the bottom up, i
 When $a_i$ goes on pile $j > 0$, its back link points to an earlier term on pile $j - 1$ that is smaller than $a_i$. Start at the top of the last pile and follow the links. They visit piles $L - 1, L - 2, \dots, 0$, and each step goes to an earlier and smaller term. So the terms, read in reverse, form an increasing subsequence of length $L$.
 
 Each of the $N$ steps is a binary search among at most $N$ tops, which takes time $O(\log N)$.
+:::
+
+::: lean prop:patience-sorting
 :::
 
 The program deals the piles in the same way. The slice `tops` holds the places of the tops, and `sort.Search` is the binary search.

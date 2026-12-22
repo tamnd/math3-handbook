@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Bonferroni
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/06-bonferroni.md
-source_hash: "133b1a80"
+source_hash: "067e3a72"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ N_0 \le \sum_{j=0}^{t} (-1)^j S_j \quad \text{nếu $t$ chẵn,} \qquad N_0 \
 Như trong chứng minh của @thm:inclusion-exclusion, ta đếm xem tổng riêng phần đếm mỗi phần tử $x$ bao nhiêu lần. Gọi $m$ là số tính chất của $x$. Khi đó $x$ thuộc $\binom{m}{j}$ tập trong số các tập $A_J$ với $\lvert J \rvert = j$, nên nó đóng góp $\sum_{j=0}^{t} (-1)^j \binom{m}{j}$ vào tổng riêng phần. Nếu $m = 0$, đóng góp này bằng 1, bằng đúng đóng góp của nó vào $N_0$. Nếu $m \ge 1$, đóng góp này bằng $(-1)^t \binom{m-1}{t}$ theo @lem:ie-partial-binomial, trong khi $x$ đóng góp 0 vào $N_0$. Vậy
 $$ \sum_{j=0}^{t} (-1)^j S_j - N_0 = (-1)^t \sum_{x \,:\, m(x) \ge 1} \binom{m(x) - 1}{t} , $$
 trong đó $m(x)$ là số tính chất của $x$. Tổng ở vế phải lớn hơn hoặc bằng 0, nên hiệu có cùng dấu với $(-1)^t$ hoặc bằng 0.
+:::
+
+::: lean thm:bonferroni
 :::
 
 Chứng minh cho ta nhiều hơn các bất đẳng thức: nó cho cả sai số. Sai số nhỏ khi có ít phần tử có nhiều hơn $t$ tính chất, vì $\binom{m-1}{t} = 0$ với $m \le t$.

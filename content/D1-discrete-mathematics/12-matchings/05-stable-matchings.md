@@ -39,6 +39,9 @@ There are $n!$ perfect matchings, so a check of all of them is too slow for larg
 7. return the pairs $(p, r)$ such that $r$ holds $p$
 :::
 
+::: lean alg:gale-shapley
+:::
+
 A receiver never accepts for good. It holds the best proposal so far and may drop it later. For this reason the method is also called [deferred acceptance]{.idx}. @fig:gale-shapley-rounds runs it on the lists above, with all free proposers proposing at the same time in each round. In round 1, $A$ and $B$ propose to $1$ and $C$ to $2$. Receiver $1$ prefers $B$, so it holds $B$ and rejects $A$. In round 2, $A$ proposes to $2$, and $2$ prefers $A$ to $C$, so $C$ is free again. In round 3, $C$ proposes to $3$, and all proposers are held.
 
 ::: figure fig:gale-shapley-rounds {fig=d1-gale-shapley-rounds width=1.0}

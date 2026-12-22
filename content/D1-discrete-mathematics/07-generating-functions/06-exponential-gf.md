@@ -9,6 +9,9 @@ The **exponential generating function** of a sequence $(a_n)_{n \ge 0}$ is the f
 $$ \hat{A}(x) = \sum_{n \ge 0} a_n \frac{x^n}{n!} = a_0 + a_1 x + a_2 \frac{x^2}{2} + a_3 \frac{x^3}{6} + \dots . $$
 :::
 
+::: lean def:exponential-generating-function
+:::
+
 So $a_n$ is $n!$ times the coefficient of $x^n$. Some first examples: the sequence $1, 1, 1, \dots$ has the exponential generating function
 $$ E(x) = \sum_{n \ge 0} \frac{x^n}{n!} = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \dots , $$
 and the sequence $n!$ of the numbers of permutations of $[n]$ has $\sum_{n \ge 0} n! \frac{x^n}{n!} = \frac{1}{1 - x}$. In N1 the series $E(x)$ is the exponential function $e^x$. Here it is a formal series with a name.
@@ -40,6 +43,9 @@ For all numbers $a$ and $b$, $E(ax) E(bx) = E((a + b) x)$. In particular $E(x) E
 The series $E(ax)$ is the exponential generating function of $a^n$. By @prop:gf-binomial-convolution the product $E(ax)E(bx)$ is the exponential generating function of $\sum_k \binom{n}{k} a^k b^{n-k} = (a + b)^n$, by the binomial theorem (@prop:bin-expansion). For $a = 1$ and $b = -1$ this gives $E(0 \cdot x) = 1$, and induction on $j$ gives $E(x)^j = E(jx)$.
 :::
 
+::: lean prop:gf-exp-add
+:::
+
 For integers $j$ the last formula also has a counting proof. A function from $[n]$ to $[j]$ splits $[n]$ into the $j$ labelled sets $f^{-1}(1), \dots, f^{-1}(j)$, with one structure on each set, so $E(x)^j$ counts the functions, and there are $j^n$ of them by @thm:count-functions.
 
 ## Derangements again
@@ -67,6 +73,9 @@ $$ \sum_{n \ge 0} \operatorname{Sur}(n, k) \, \frac{x^n}{n!} = \bigl( E(x) - 1 \
 
 ::: proof
 By the counting meaning of the product of $k$ exponential generating functions, the coefficient of $x^n/n!$ in $(E(x) - 1)^k$ is the number of ways to split $[n]$ into $k$ labelled sets $S_1, \dots, S_k$, each nonempty. These splits match the surjections $f$ onto $[k]$, by $S_i = f^{-1}(i)$ (@def:surjection-count).
+:::
+
+::: lean prop:gf-surjection-egf
 :::
 
 Expand the power by the binomial theorem, and use $E(x)^{k-j} = E((k-j)x)$:

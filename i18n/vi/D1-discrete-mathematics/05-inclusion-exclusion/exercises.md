@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/exercises.md
-source_hash: "fc2d3920"
+source_hash: "cde5a8eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Trong Lean với Mathlib, `Nat.totient n` là $\varphi(n)$, và `Nat.totient_pri
 
 1. Chứng minh `Nat.totient 8 = 4` từ `Nat.totient_prime_pow` và `Nat.prime_two`.
 2. Phát biểu công thức $\varphi(p^a) = p^a - p^{a-1}$ của @ex:ie-totient-values trong Lean, với một số nguyên tố $p$ và $a \ge 1$, rồi chứng minh nó từ `Nat.totient_prime_pow`.
+:::
+
+::: lean exr:ie-totient-lean
 :::
 
 ::: exercise exr:ie-exactly-k {level=3}

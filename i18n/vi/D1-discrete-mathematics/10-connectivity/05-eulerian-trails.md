@@ -1,7 +1,7 @@
 ---
 title: Đường đi Euler và chu trình Euler
 source: content/D1-discrete-mathematics/10-connectivity/05-eulerian-trails.md
-source_hash: "b9f12300"
+source_hash: "11af3b83"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 9 đã chỉ ra vì sao không có hành trình nào đi qua mỗi cây
 
 ::: definition def:eulerian-trail (Đường đi Euler)
 Một **đường đi Euler** trong một đa đồ thị $G$ là một đường đi không lặp cạnh dùng mỗi cạnh của $G$ đúng một lần. Một đường đi Euler khép kín là một **chu trình Euler**.
+:::
+
+::: lean def:eulerian-trail
 :::
 
 Lập luận về tính chẵn lẻ của @sec:graphs-as-models cho thấy hai sự kiện. Nếu $G$ có một chu trình Euler, mọi đỉnh đều có bậc chẵn. Nếu $G$ có một đường đi Euler từ $x$ tới $y \ne x$, thì $x$ và $y$ có bậc lẻ và mọi đỉnh khác có bậc chẵn. Định lý nói rằng với các đa đồ thị liên thông, các điều kiện này cũng là đủ.
@@ -49,6 +52,9 @@ Chứng minh chính là một thuật toán. Đi cho tới khi bị kẹt, rồi
 2. trong khi có một đỉnh $u$ của $C$ còn một cạnh chưa dùng:
 3. $\quad$ đi từ $u$ theo các cạnh chưa dùng cho tới khi bị kẹt, điều này xảy ra tại $u$
 4. $\quad$ chèn đường đi khép kín này vào $C$ tại $u$
+:::
+
+::: lean alg:hierholzer
 :::
 
 ::: figure fig:euler-circuit {fig=d1-euler-circuit width=0.95}

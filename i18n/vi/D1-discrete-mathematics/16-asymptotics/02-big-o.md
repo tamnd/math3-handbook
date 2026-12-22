@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu O, Ω và Θ
 source: content/D1-discrete-mathematics/16-asymptotics/02-big-o.md
-source_hash: "dc844d42"
+source_hash: "817db619"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Trong mục này, $f$ và $g$ là các dãy số thực, $f(n)$ và $g(n)$ với
 ::: definition def:big-o (O lớn)
 Ta viết $f(n) = O(g(n))$, và nói rằng $f$ là **O lớn** của $g$, nếu có một số thực $C > 0$ và một số tự nhiên $n_0$ sao cho
 $$ |f(n)| \le C \, |g(n)| \qquad \text{với mọi } n \ge n_0 . $$ {#eq:asy-big-o}
+:::
+
+::: lean def:big-o
 :::
 
 @fig:big-o-definition cho thấy hình ảnh này. Hằng số $C$ hấp thụ các khác biệt giữa các máy, và $n_0$ cho phép ta bỏ qua các đầu vào nhỏ.
@@ -47,9 +50,15 @@ O lớn cho một cận trên. Hai ký hiệu nữa cho một cận dưới và 
 Ta viết $f(n) = \Omega(g(n))$, và nói rằng $f$ là **Omega lớn** của $g$, nếu có một số thực $c > 0$ và một số tự nhiên $n_0$ sao cho $|f(n)| \ge c \, |g(n)|$ với mọi $n \ge n_0$.
 :::
 
+::: lean def:big-omega
+:::
+
 ::: definition def:big-theta (Theta lớn)
 Ta viết $f(n) = \Theta(g(n))$, và nói rằng $f$ là **Theta lớn** của $g$, nếu $f(n) = O(g(n))$ và $f(n) = \Omega(g(n))$. Như vậy có $c > 0$, $C > 0$ và $n_0$ với
 $$ c \, |g(n)| \le |f(n)| \le C \, |g(n)| \qquad \text{với mọi } n \ge n_0 . $$
+:::
+
+::: lean def:big-theta
 :::
 
 Vậy $f(n) = \Omega(g(n))$ đúng khi $g(n) = O(f(n))$: lấy $C = 1/c$. Và $f(n) = \Theta(g(n))$ nói rằng $f$ và $g$ có cùng tốc độ tăng, sai khác các thừa số hằng. Trong @ex:asy-quadratic, $T(n) \ge 3n^2$ với mọi $n$, nên $T(n) = \Theta(n^2)$.
@@ -91,6 +100,9 @@ $$ p(n) \ge a_d n^d - A n^{d-1} = n^{d-1} (a_d n - A) \ge \tfrac{a_d}{2} n^d $$
 ngay khi $n \ge 2A / a_d$.
 :::
 
+::: lean cor:asy-polynomial
+:::
+
 ## Tổng
 
 Các vòng lặp cộng dồn chi phí, nên ta thường cần tốc độ tăng của một tổng.
@@ -102,6 +114,9 @@ $$ \sum_{k=1}^{n} k^d = \Theta(n^{d+1}) . $$
 
 ::: proof
 Mỗi số hạng trong $n$ số hạng không quá $n^d$, nên tổng không quá $n^{d+1}$. Với cận dưới, chỉ giữ lại các số hạng có $k \ge n/2$. Có ít nhất $n/2$ số hạng như vậy, và mỗi số hạng ít nhất bằng $(n/2)^d$. Vậy tổng ít nhất bằng $(n/2)^{d+1} = 2^{-d-1} n^{d+1}$.
+:::
+
+::: lean prop:asy-power-sum
 :::
 
 Mẹo của cận dưới, giữ lại nửa trên của các số hạng, dùng được cho nhiều tổng. Các giá trị chính xác $\sum k = n(n+1)/2$ và $\sum k^2 = n(n+1)(2n+1)/6$ phù hợp với mệnh đề.

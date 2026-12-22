@@ -1,7 +1,7 @@
 ---
 title: Nhiều màu hơn
 source: content/D1-discrete-mathematics/14-ramsey/03-more-colors.md
-source_hash: "011b5037"
+source_hash: "7d87dd43"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tô màu các cạnh của một đồ thị đầy đủ bằng ba màu thay v�
 
 ::: definition def:ram-multicolor (Số Ramsey cho nhiều màu hơn)
 Cho $r \ge 1$ và $k_1, \dots, k_r \ge 1$. Số Ramsey $R(k_1, \dots, k_r)$ là số $n$ nhỏ nhất sao cho mọi cách tô màu các cạnh của $K_n$ bằng các màu $1, \dots, r$ đều có, với một $i$ nào đó, một $K_{k_i}$ màu $i$. Ta viết $R_r(3)$ thay cho $R(3, \dots, 3)$ với $r$ thành phần.
+:::
+
+::: lean def:ram-multicolor
 :::
 
 Với $r = 2$, đây là @def:ramsey-number với đỏ là màu 1 và xanh là màu 2. Với $r = 1$ chỉ có một màu, mọi cạnh đều có màu đó, và $R(k_1) = k_1$.
@@ -40,6 +43,9 @@ $R(3, 3, 3) \le 17$.
 
 ::: proof
 Tô màu các cạnh của $K_{17}$ bằng ba màu, và cố định một đỉnh $v$. Nó có 16 cạnh. Theo nguyên lý chuồng bồ câu tổng quát (@thm:pigeonhole-general), có ít nhất $\lceil 16/3 \rceil = 6$ cạnh trong số đó cùng màu, chẳng hạn màu 1, đi tới các đỉnh của một tập $A$ với $|A| \ge 6$. Nếu một cạnh bên trong $A$ có màu 1, nó tạo với $v$ một tam giác màu 1. Nếu không, các cạnh bên trong $A$ chỉ có các màu 2 và 3. Vì $|A| \ge 6 = R(3, 3)$, tập $A$ chứa một tam giác màu 2 hoặc màu 3.
+:::
+
+::: lean prop:ram-r333
 :::
 
 Cận này là chính xác: năm 1955, R. E. Greenwood và A. M. Gleason đã đưa ra một cách tô màu của $K_{16}$ bằng ba màu không có tam giác đơn sắc nào [@greenwood1955]. Vậy $R(3, 3, 3) = 17$ (@exr:ram-r333). Đó là giá trị chính xác duy nhất đã biết của một số Ramsey với nhiều hơn hai màu, ngoài các trường hợp tầm thường.

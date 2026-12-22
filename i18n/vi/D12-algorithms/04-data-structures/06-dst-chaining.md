@@ -1,7 +1,7 @@
 ---
 title: "Băm với nối chuỗi"
 source: content/D12-algorithms/04-data-structures/06-dst-chaining.md
-source_hash: "d763573d"
+source_hash: "919eeb4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$
 **Băm phổ quát** rút hàm băm một cách ngẫu nhiên từ một họ phổ quát.
 :::
 
+::: lean def:dst-universal-family
+:::
+
 Nếu $h(x)$ phân phối đều trên các ô và độc lập với các khóa khác nhau, xác suất xung đột đúng bằng $1/m$. Giả thiết này được gọi là [băm đều đơn giản]{.idx}. Nó là một mô hình của hàm băm chứ không phải một phương pháp: một bảng các giá trị ngẫu nhiên độc lập cho cả $U$ sẽ quá lớn. Một họ phổ quát cho cùng cận về xung đột với một mô tả nhỏ của $h$.
 
 ::: theorem thm:dst-chaining (Chi phí kỳ vọng với nối chuỗi)
@@ -50,6 +53,9 @@ Giả sử một bảng với nối chuỗi chứa $n$ khóa trong $m$ ô, với
 
 ::: proof
 Gọi $k_1, \dots, k_n$ là các khóa trong bảng, và $I_j$ là [[indicator-variable|biến chỉ thị]] của biến cố $h(k_j) = h(k)$. Nếu $k$ không có trong bảng, thì $k_j \ne k$ với mỗi $j$, nên $\mathbb{E}[I_j] \le 1/m$. Độ dài của chuỗi là $\sum_j I_j$, và theo tính tuyến tính của kỳ vọng, trung bình của nó nhiều nhất bằng $n/m = \alpha$. Nếu $k = k_i$, thì $I_i = 1$, và $n - 1$ số hạng còn lại có trung bình nhiều nhất $1/m$, nên trung bình nhiều nhất bằng $1 + (n - 1)/m < 1 + \alpha$. Mỗi thao tác tính $h(k)$ và duyệt một chuỗi.
+:::
+
+::: lean thm:dst-chaining
 :::
 
 Kỳ vọng lấy trên lựa chọn của $h$, và các khóa được cố định trước khi rút $h$. Không có đầu vào nào là tệ, nhưng mỗi bảng có thể gặp không may. Với giả thiết băm đều đơn giản, các cận của @thm:dst-chaining đúng với cùng chứng minh. Carter và Wegman [@carter1979] đã đưa ra họ sau đây.

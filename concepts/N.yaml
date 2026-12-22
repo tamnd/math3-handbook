@@ -8969,10 +8969,10 @@
 - id: transport-equation
   term:
     en: transport equation
-    vi: phương trình vận tải
+    vi: phương trình vận chuyển
   forms:
     en: [transport equations]
-    vi: [các phương trình vận tải]
+    vi: [các phương trình vận chuyển]
   home: N9/02-transport-characteristics/01-pfo-opening
   prerequisites: [directional-derivative, vector-field]
   mathlib: none
@@ -9026,10 +9026,10 @@
 - id: upwind-scheme
   term:
     en: upwind scheme
-    vi: sơ đồ ngược dòng
+    vi: lược đồ ngược gió
   forms:
     en: [upwind schemes]
-    vi: [các sơ đồ ngược dòng]
+    vi: [các lược đồ ngược gió]
   home: N9/02-transport-characteristics/08-pfo-upwind
   prerequisites: [transport-equation, courant-number]
   mathlib: none
@@ -9054,10 +9054,10 @@
 - id: elliptic-pde
   term:
     en: elliptic equation
-    vi: phương trình elliptic
+    vi: phương trình eliptic
   forms:
     en: [elliptic equations]
-    vi: [các phương trình elliptic]
+    vi: [các phương trình eliptic]
   home: N9/01-examples-classification/03-pcl-two-variables
   prerequisites: [order-of-pde, quadratic-form]
   mathlib: none
@@ -9114,10 +9114,10 @@
 - id: well-posed-problem
   term:
     en: well-posed problem
-    vi: bài toán đặt đúng
+    vi: bài toán đặt chỉnh
   forms:
     en: [well-posed problems]
-    vi: [các bài toán đặt đúng]
+    vi: [các bài toán đặt chỉnh]
   home: N9/01-examples-classification/05-pcl-well-posed
   prerequisites: [cauchy-problem, metric-space]
   mathlib: none
@@ -9499,6 +9499,61 @@
   home: N9/05-heat-equation/08-pht-smoothing
   prerequisites: [heat-equation]
   mathlib: none
+# N9 Partial Differential Equations, Chapter 9
+- id: eikonal-equation
+  term:
+    en: eikonal equation
+    vi: phương trình eikonal
+  forms:
+    en: [eikonal equations]
+    vi: [các phương trình eikonal]
+  home: N9/09-hamilton-jacobi-equation/01-phj-opening
+  prerequisites: [gradient]
+  mathlib: none
+- id: characteristic-strip
+  term:
+    en: characteristic strip
+    vi: dải đặc trưng
+  forms:
+    en: [characteristic strips]
+    vi: [các dải đặc trưng]
+  home: N9/09-hamilton-jacobi-equation/02-phj-characteristics
+  prerequisites: [method-of-characteristics]
+  mathlib: none
+- id: envelope-solution
+  term:
+    en: envelope of solutions
+    vi: bao hình của nghiệm
+  forms:
+    en: [envelopes of solutions]
+    vi: [các bao hình của nghiệm]
+  home: N9/09-hamilton-jacobi-equation/03-phj-envelopes
+  prerequisites: [method-of-characteristics]
+  mathlib: none
+- id: cauchy-problem-hamilton-jacobi
+  term:
+    en: Cauchy problem for the Hamilton-Jacobi equation
+    vi: bài toán Cauchy cho phương trình Hamilton-Jacobi
+  home: N9/09-hamilton-jacobi-equation/05-phj-hamilton
+  prerequisites: [cauchy-problem, characteristic-strip]
+  mathlib: none
+- id: hopf-lax-formula
+  term:
+    en: Hopf-Lax formula
+    vi: công thức Hopf-Lax
+  home: N9/09-hamilton-jacobi-equation/07-phj-hopf-lax
+  prerequisites: [cauchy-problem-hamilton-jacobi, convex-function-rn]
+  mathlib: none
+- id: semiconcave-function
+  term:
+    en: semiconcave function
+    vi: hàm nửa lõm
+  forms:
+    en: [semiconcave, semiconcave functions]
+    vi: [nửa lõm, các hàm nửa lõm]
+  home: N9/09-hamilton-jacobi-equation/08-phj-uniqueness
+  prerequisites: [convex-function-rn]
+  mathlib: none
 # N9 Partial Differential Equations, Chapter 4
 - id: newtonian-potential
   term:
@@ -9659,6 +9714,79 @@
     vi: [các thế trễ]
   home: N9/06-wave-equation/08-pwv-sources
   prerequisites: [kirchhoff-formula, duhamel-principle]
+  mathlib: none
+
+# N9 Partial Differential Equations, Chapter 8: Energy methods and uniqueness.
+- id: energy-method
+  term:
+    en: energy method
+    vi: phương pháp năng lượng
+  forms:
+    en: [energy methods]
+    vi: [các phương pháp năng lượng]
+  home: N9/08-energy-methods/01-pne-opening
+  prerequisites: [divergence-theorem]
+  mathlib: none
+- id: dirichlet-integral
+  term:
+    en: Dirichlet integral
+    vi: tích phân Dirichlet
+  forms:
+    en: [Dirichlet integrals]
+    vi: [các tích phân Dirichlet]
+  home: N9/08-energy-methods/02-pne-laplace
+  prerequisites: [gradient]
+  mathlib: none
+- id: dirichlet-principle-laplacian
+  term:
+    en: "Dirichlet's principle for the Laplace equation"
+    vi: nguyên lý Dirichlet cho phương trình Laplace
+  home: N9/08-energy-methods/02-pne-laplace
+  prerequisites: [dirichlet-integral, harmonic-function]
+  mathlib: none
+- id: wave-energy
+  term:
+    en: energy of a wave
+    vi: năng lượng của sóng
+  forms:
+    en: [energy of the wave]
+    vi: [năng lượng của một sóng]
+  home: N9/08-energy-methods/04-pne-waves
+  prerequisites: [wave-equation]
+  mathlib: none
+- id: finite-propagation-speed
+  term:
+    en: finite speed of propagation
+    vi: tốc độ lan truyền hữu hạn
+  forms:
+    en: [finite propagation speed]
+    vi: [vận tốc lan truyền hữu hạn]
+  home: N9/08-energy-methods/05-pne-cone
+  prerequisites: [wave-energy]
+  mathlib: none
+- id: backward-uniqueness
+  term:
+    en: backward uniqueness
+    vi: tính duy nhất ngược thời gian
+  home: N9/08-energy-methods/07-pne-backward
+  prerequisites: [heat-equation]
+  mathlib: none
+- id: equipartition-of-energy
+  term:
+    en: equipartition of energy
+    vi: sự chia đều năng lượng
+  home: N9/08-energy-methods/08-pne-damping
+  prerequisites: [wave-energy]
+  mathlib: none
+- id: crank-nicolson-scheme
+  term:
+    en: Crank-Nicolson scheme
+    vi: lược đồ Crank-Nicolson
+  forms:
+    en: [Crank-Nicolson schemes]
+    vi: [các lược đồ Crank-Nicolson]
+  home: N9/08-energy-methods/09-pne-schemes
+  prerequisites: [heat-equation]
   mathlib: none
 
 # N8 Fourier Analysis, Chapter 12: First applications to differential equations.
