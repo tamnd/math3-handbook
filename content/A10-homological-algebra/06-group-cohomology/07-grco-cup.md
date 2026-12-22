@@ -74,8 +74,7 @@ Let $G$ be a profinite group and $A$ a discrete $G$-module.
 
 Let $C(G, A)$ be the module of the continuous functions $\varphi\colon G \to A$ with $(g\varphi)(x) = \varphi(xg)$. By part 1 for $n = 1$ each $\varphi$ is constant on the cosets of some open normal $U$, so $U$ fixes it, and the module is discrete. The map $a \mapsto (x \mapsto xa)$ embeds $A$ into $C(G, A)$. For $f \in C^n_c(G, C(G, A))$ with $n \geq 1$ put
 $$ (\sigma f)(g_1, \dots, g_{n-1})(x) = f(x, g_1, \dots, g_{n-1})(1) . $$
-By part 1 there is one open normal $U$ such that $f$ is constant on the cosets of $U^n$. So $\sigma f$ is a continuous function with values in $C(G, A)$.
-In $\sigma(df)(g_1, \dots, g_n)(x) = (df)(x, g_1, \dots, g_n)(1)$ the first term is $(xf(g_1, \dots, g_n))(1) = f(g_1, \dots, g_n)(x)$. The other terms are those of $-d(\sigma f)(g_1, \dots, g_n)(x)$. So $d\sigma + \sigma d = 1$ in positive degrees, and $H^n(G, C(G, A)) = 0$ for $n \geq 1$. So the delta functor is effaceable in positive degrees.
+By part 1 there is one open normal $U$ such that $f$ is constant on the cosets of $U^n$. So $\sigma f$ is a continuous function with values in $C(G, A)$. In $\sigma(df)(g_1, \dots, g_n)(x) = (df)(x, g_1, \dots, g_n)(1)$ the first term is $(xf(g_1, \dots, g_n))(1) = f(g_1, \dots, g_n)(x)$. The other terms are those of $-d(\sigma f)(g_1, \dots, g_n)(x)$. So $d\sigma + \sigma d = 1$ in positive degrees, and $H^n(G, C(G, A)) = 0$ for $n \geq 1$. So the delta functor is effaceable in positive degrees.
 
 If $I$ is an injective $G$-module, then $\bigcup_U I^U$ is injective in the category of discrete modules, since $I \mapsto \bigcup_U I^U$ is right adjoint to the inclusion (@prop:resl-adjoint). So this category has enough injectives, and @cor:drvf-universal gives the claim.
 :::
