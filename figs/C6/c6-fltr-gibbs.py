@@ -27,11 +27,12 @@ ALT = ("Three plots of an amplitude from 0 to pi that falls from 1 to 0 at pi/2.
 def gibbs(cs):
     for c, (taps, h, w, peak) in zip(cs, DATA):
         c.view(-0.25, 1.65, -0.3, 1.35)
-        ax = Ax(c, (0, PI), (-0.12, 1.12), 1.4, 1.2, xticks=[(PI / 2, r"\frac{\pi}{2}"), (PI, r"\pi")],
+        ax = Ax(c, (0, PI), (-0.12, 1.12), 1.4, 1.2, xticks=[(PI / 2, ""), (PI, r"\pi")],
                 yticks=[(1, "1")], xlabel=r"\omega")
         c.construction(ax(0, 1), ax(PI / 2, 1))
         ws = np.unique(np.concatenate([W, np.linspace(0.46 * PI, 0.54 * PI, 400)]))
         ax.curve(list(zip(ws, amp(h, ws))), color="accent", width=0.8)
         c.point(ax(w, peak), r=1.3)
         c.label(ax(w, peak), f"{peak:.4f}", pos="above", size="scriptsize", gap=2.5)
+        c.label(ax(PI / 2, -0.12), r"\frac{\pi}{2}", pos="below", size="scriptsize", gap=1)
         c.caption = f"{taps} taps"

@@ -1,7 +1,7 @@
 """C6, Chapter 4, fig:fltr-lengths. The attenuation of three designs against the number of taps.
 
 The bands end at 0.45 pi and start at 0.55 pi. For the window the shape beta comes from the rule of Kaiser for the
-attenuation 8 + 2.285 M 0.1 pi. The program asserts the values with 33 and 67 taps."""
+attenuation 8 + 2.285 M 0.1 pi. The program asserts the values with 33, 67 and 75 taps."""
 
 from mhb.figlib import FULL, figure
 
@@ -13,12 +13,12 @@ EQ = {k: -db(exchange(k)[1]) for k in KS}
 LS = {k: attenuation(least_squares(k)) for k in KS}
 KA = {k: attenuation(kaiser(2 * k, kaiser_beta(8 + 2.285 * 2 * k * 0.1 * PI), PI / 2)) for k in KS}
 assert abs(EQ[33] - 60.99) < 5e-3 and abs(LS[33] - 49.80) < 5e-3 and abs(EQ[15] - 33.44) < 5e-3
-assert abs(KA[37] - 59.6) < 0.1, KA[37]
+assert abs(KA[37] - 60.60) < 5e-3, KA[37]
 assert all(EQ[k] > KA[k] and EQ[k] > LS[k] for k in KS)
 
 ALT = ("A plot of the attenuation in decibels from 0 to 80 against the number of taps from 15 to 83. The three designs "
        "give nearly straight rows of points. The exchange method is highest and reaches 60 decibels with 67 taps, the "
-       "window needs 77 taps, and least squares needs 83.")
+       "window needs 75 taps, and least squares needs 83.")
 
 
 @figure("c6-fltr-lengths", size=(FULL * 0.72, 2.5), aspect="auto", alt=ALT)

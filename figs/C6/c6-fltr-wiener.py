@@ -44,7 +44,7 @@ def wiener(cs):
     for c, data, cap in ((cs[0], Y, "the record"), (cs[1], Z, "the output")):
         c.view(-0.25, 1.85, -0.1, 1.35)
         ax = Ax(c, (0, 150), (-4.2, 4.2), 1.6, 1.25, xticks=[(50, ""), (100, "100")],
-                yticks=[(-2, "-2"), (0, "0"), (2, "2")], xlabel="n")
+                yticks=[(-2, "-2"), (0, "0"), (2, "2")], xlabel="n", origin=(0, -4.2))
         ax.curve([(n, data[AT + n]) for n in range(150)], color="series1", width=0.7)
         ax.curve([(n, X[AT + n]) for n in range(150)], color="ink", width=0.6)
         c.caption = cap
@@ -56,8 +56,8 @@ def wiener(cs):
     ax.curve([(w, math.log10(spec(w))) for w in ws], color="series1", width=1.1)
     ax.curve([(0, 0), (PI, 0)], color="series2", width=1.0, dash="dashed")
     ax.curve([(w, math.log10(spec(w) / (spec(w) + 1))) for w in ws], color="series3", width=1.1, dash="dotted")
-    c.label(ax(0.5, math.log10(spec(0.5))), "S", pos="right", color="series1", size="scriptsize", gap=4)
+    c.label(ax(0.3, math.log10(spec(0.3))), "S", pos="right", color="series1", size="scriptsize", gap=5)
     c.label(ax(2.7, 0), "S_w", pos="above", color="series2", size="scriptsize", gap=3)
-    c.label(ax(2.0, math.log10(spec(2.0) / (1 + spec(2.0)))), r"\frac{S}{S + S_w}", pos="below", color="series3",
+    c.label(ax(1.0, math.log10(spec(1.0) / (1 + spec(1.0)))), r"\frac{S}{S + S_w}", pos="left", color="series3",
             size="scriptsize", gap=5)
     c.caption = "spectra and response"

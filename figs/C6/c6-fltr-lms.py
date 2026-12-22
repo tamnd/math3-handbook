@@ -63,8 +63,8 @@ def lms(cs):
         c.caption = cap
         if end == 500:
             c.label(ax(330, math.log10(CLEAN[0][330])), "0.02", pos="right", color="series1", size="scriptsize", gap=5)
-            c.label(ax(150, math.log10(CLEAN[1][150])), "0.1", pos="right", color="series3", size="scriptsize", gap=5)
+            c.label(ax(100, math.log10(CLEAN[1][100])), "0.1", pos="right", color="series3", size="scriptsize", gap=5)
             c.label(ax(len(CLEAN[2]) - 5, 0.8), "0.4", pos="right", color="series2", size="scriptsize", gap=5)
         else:
-            c.label(ax(900, -1.0), "0.1", pos="above", color="series3", size="scriptsize", gap=8)
-            c.label(ax(900, -1.5), "0.02", pos="below", color="series1", size="scriptsize", gap=8)
+            c.label(ax(900, -0.85), "0.1", pos="above", color="series3", size="scriptsize", gap=8)
+            c.label(ax(600, -1.68), "0.02", pos="below", color="series1", size="scriptsize", gap=8)
