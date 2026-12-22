@@ -70,16 +70,18 @@ W, H = (WIDTH - 2 * 0.2) / 3, (HEIGHT - 0.12 - 0.24) / 2 - 0.24   # inches: the 
 
 
 def pixels(c, a):
-    """All strokes of a picture in a few paths, in page coordinates. The frame and the label fix the scale."""
+    """All strokes of a picture in a few paths, with one pixel as the unit. The frame and the label fix the scale."""
     s = c.scale_for(W, H)[0]
     x0, y0 = W * CM / 2 - N * s / 2, c.used(W, H, (s, s))[1] * CM - N * s
     strokes, rows = runs(a)
+    canvas = f"shift={{({x0:.4f},{y0:.4f})}},scale={s * 72 / 2.54:.5f}"
+    code = [f"\\begin{{scope}}[transform canvas={{{canvas}}},x=1bp,y=1bp]"]
     for m in range(0, len(strokes), 400):
-        code = []
+        code.append("\\draw[accent,line width=1bp]")
         for p, q, k in strokes[m:m + 400]:
-            u, v = ((p, k + 0.5), (q, k + 0.5)) if rows else ((k + 0.5, p), (k + 0.5, q))
-            code.append(f"({x0 + u[0] * s:.4f},{y0 + u[1] * s:.4f})--({x0 + v[0] * s:.4f},{y0 + v[1] * s:.4f})")
-        c.raw(f"\\draw[accent,line width={s:.4f}cm]\n" + "\n".join(code) + ";", layer=FILL)
+            code.append(f"({p},{k + 0.5})--({q},{k + 0.5})" if rows else f"({k + 0.5},{p})--({k + 0.5},{q})")
+        code.append(";")
+    c.raw("\n".join(code + ["\\end{scope}"]), layer=FILL)
 
 
 @figure("n16-prc-opening", size=(WIDTH, HEIGHT), panels=6, cols=3, alt=ALT)
