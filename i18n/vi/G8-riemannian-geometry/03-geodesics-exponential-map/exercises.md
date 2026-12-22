@@ -123,7 +123,7 @@ Lấy ellipsoid với các bán trục $1$, $1.5$ và $2$, với trục thứ ba
 $$ p = \Big( \frac{\pi}{3} \big( 1 + \{i \sqrt2 + \tfrac12\} \big) , \, 2\pi \{i \sqrt3 + \tfrac12\} \Big) , \qquad q = \Big( \frac{\pi}{3} \big( 1 + \{i \sqrt5 + \tfrac12\} \big) , \, \theta(p) + \pi \{i \sqrt7 + \tfrac12\} \Big) . $$
 Gói chương trình có `Ellipsoid`, `Shoot` và `Shortest`.
 
-1. Tìm đường trắc địa ngắn nhất từ $p$ đến $q$ mà phương pháp bắn cho với mười hướng đầu tiên. Dùng $q$ cả với $\theta - 2\pi$. Vì sao?
+1. Tìm đường trắc địa ngắn nhất từ $p$ đến $q$ mà phương pháp bắn cho với mười hướng xuất phát. Dùng $q$ cả với $\theta - 2\pi$. Vì sao?
 2. Chương trình chứng minh điều gì về $d(p, q)$, và nó không chứng minh điều gì?
 :::
 

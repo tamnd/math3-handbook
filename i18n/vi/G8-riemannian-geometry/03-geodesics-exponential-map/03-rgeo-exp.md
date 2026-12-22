@@ -28,7 +28,7 @@ $$ \varphi(\exp_p v) = \exp_{\varphi(p)}(d\varphi_p v) . $$ {#eq:rgeo-exp-isomet
 ## Gần các vectơ không
 
 ::: proposition prop:rgeo-exp-local (Đạo hàm tại không)
-1. Đạo hàm của $\exp_p$ tại $0$ là ánh xạ đồng nhất của $T_pM$. Vậy $\exp_p$ biến một quả cầu nào đó quanh $0$ thành một tập mở quanh $p$ bằng một vi phôi.
+1. Đạo hàm của $\exp_p$ tại $0$ là ánh xạ đồng nhất của $T_pM$. Vậy $\exp_p$ biến một hình cầu nào đó quanh $0$ thành một tập mở quanh $p$ bằng một vi phôi.
 2. Ánh xạ $F \colon \mathcal{E} \to M \times M$, $F(v) = (\pi(v), \exp v)$ với phép chiếu $\pi \colon TM \to M$, có đạo hàm khả nghịch tại mỗi vectơ không.
 :::
 
@@ -38,10 +38,10 @@ Không gian vectơ $T_pM$ là không gian tiếp xúc của chính nó tại $0$
 Với phần 2, dùng các tọa độ $(x, y)$ của $TM$ trong chứng minh của @thm:rgeo-geodesic-flow. Tại một vectơ không, $\exp(x, y)$ có đạo hàm $1$ theo $x$, vì $\exp(x, 0) = x$, và có đạo hàm $1$ theo $y$ theo phần 1. Vậy ma trận của $dF$ có các khối $1, 0$ ở hàng thứ nhất và $1, 1$ ở hàng thứ hai. Định thức của nó là $1$.
 :::
 
-Tập $U = \exp_p(B_r(0))$ là một quả cầu chuẩn tắc bán kính $r$ quanh $p$ nếu $\exp_p$ là một vi phôi từ quả cầu mở $B_r(0) \subset T_pM$ lên $U$, và $U$ mở. Phần 1 cho một quả cầu chuẩn tắc quanh mỗi điểm. Ta cần nhiều hơn: một bán kính dùng được cho mọi điểm gần $p$.
+Tập $U = \exp_p(B_r(0))$ là một hình cầu chuẩn tắc bán kính $r$ quanh $p$ nếu $\exp_p$ là một vi phôi từ hình cầu mở $B_r(0) \subset T_pM$ lên $U$, và $U$ mở. Phần 1 cho một hình cầu chuẩn tắc quanh mỗi điểm. Ta cần nhiều hơn: một bán kính dùng được cho mọi điểm gần $p$.
 
 ::: lemma lem:rgeo-uniformly-normal (Lân cận chuẩn tắc đều)
-Mỗi lân cận của $p \in M$ chứa một tập mở $W$ với $p \in W$ có tính chất sau với một $\varepsilon > 0$ nào đó. Với mỗi $q \in W$, tập $\exp_q(B_\varepsilon(0))$ là một quả cầu chuẩn tắc bán kính $\varepsilon$ quanh $q$, và nó chứa $W$. Vectơ $v \in B_\varepsilon(0) \subset T_qM$ với $\exp_q(v) = q'$ phụ thuộc trơn vào $(q, q') \in W \times W$.
+Mỗi lân cận của $p \in M$ chứa một tập mở $W$ với $p \in W$ có tính chất sau với một $\varepsilon > 0$ nào đó. Với mỗi $q \in W$, tập $\exp_q(B_\varepsilon(0))$ là một hình cầu chuẩn tắc bán kính $\varepsilon$ quanh $q$, và nó chứa $W$. Vectơ $v \in B_\varepsilon(0) \subset T_qM$ với $\exp_q(v) = q'$ phụ thuộc trơn vào $(q, q') \in W \times W$.
 :::
 
 ::: proof
@@ -52,7 +52,7 @@ Cho $q \in W$. Trên $B_\varepsilon(0) \subset T_qM$ ta có $F = (q, \exp_q)$. V
 
 ## Tọa độ chuẩn tắc
 
-Chọn một cơ sở trực chuẩn $e_1, \dots, e_n$ của $T_pM$ và một quả cầu chuẩn tắc $U$ quanh $p$. Các **tọa độ chuẩn tắc** tại $p$ của điểm $\exp_p(x^i e_i) \in U$ là các số $(x^1, \dots, x^n)$. Một cơ sở khác cho cùng các tọa độ, sai khác một ma trận trực giao.
+Chọn một cơ sở trực chuẩn $e_1, \dots, e_n$ của $T_pM$ và một hình cầu chuẩn tắc $U$ quanh $p$. Các **tọa độ chuẩn tắc** tại $p$ của điểm $\exp_p(x^i e_i) \in U$ là các số $(x^1, \dots, x^n)$. Một cơ sở khác cho cùng các tọa độ, sai khác một ma trận trực giao.
 
 ::: proposition prop:rgeo-normal-coordinates (Mêtric trong tọa độ chuẩn tắc)
 Trong tọa độ chuẩn tắc tại $p$, các điều sau đúng.
@@ -80,7 +80,7 @@ Cho $M$ là một đa tạp liên thông, và cho $\varphi, \psi \colon M \to N$
 :::
 
 ::: proof
-Gọi $A$ là tập mọi $q \in M$ với $\varphi(q) = \psi(q)$ và $d\varphi_q = d\psi_q$. Tập này chứa $p$, và nó đóng vì $\varphi$, $\psi$ và các đạo hàm của chúng liên tục. Cho $q \in A$, và cho $U$ là một quả cầu chuẩn tắc quanh $q$. Theo @eq:rgeo-exp-isometry, hai ánh xạ trùng nhau tại mỗi điểm $\exp_q v$ của $U$. Vậy các đạo hàm của chúng cũng trùng nhau trên $U$, và $U \subseteq A$. Do đó $A$ mở. Vì $M$ liên thông, $A = M$.
+Gọi $A$ là tập mọi $q \in M$ với $\varphi(q) = \psi(q)$ và $d\varphi_q = d\psi_q$. Tập này chứa $p$, và nó đóng vì $\varphi$, $\psi$ và các đạo hàm của chúng liên tục. Cho $q \in A$, và cho $U$ là một hình cầu chuẩn tắc quanh $q$. Theo @eq:rgeo-exp-isometry, hai ánh xạ trùng nhau tại mỗi điểm $\exp_q v$ của $U$. Vậy các đạo hàm của chúng cũng trùng nhau trên $U$, và $U \subseteq A$. Do đó $A$ mở. Vì $M$ liên thông, $A = M$.
 :::
 
 Vậy một phép đẳng cự của một $n$-đa tạp liên thông được xác định bởi một điểm và một ma trận trực giao. Kết quả tiếp theo mô tả các điểm bất động của một phép đẳng cự. Một đa tạp con nhúng $S \subseteq M$ là một **đa tạp con hoàn toàn trắc địa** nếu mỗi đường trắc địa của $M$ với $\gamma(0) \in S$ và $\gamma'(0) \in T_{\gamma(0)}S$ nằm trong $S$ khi $|t|$ nhỏ.
@@ -92,7 +92,7 @@ Cho $\varphi$ là một phép đẳng cự của $M$, và cho $F$ là một thà
 :::
 
 ::: proof
-Cho $p$ là một điểm bất động, đặt $V = \{v \in T_pM : d\varphi_p v = v\}$, và cho $U = \exp_p(B_r(0))$ là một quả cầu chuẩn tắc. Với $|v| < r$ ta có $\varphi(\exp_p v) = \exp_p(d\varphi_p v)$ và $|d\varphi_p v| = |v| < r$. Vì $\exp_p$ đơn ánh trên $B_r(0)$, điểm $\exp_p v$ bất động khi và chỉ khi $v \in V$. Vậy trong tọa độ chuẩn tắc, các điểm bất động trong $U$ tạo thành một phần của không gian con tuyến tính $V$.
+Cho $p$ là một điểm bất động, đặt $V = \{v \in T_pM : d\varphi_p v = v\}$, và cho $U = \exp_p(B_r(0))$ là một hình cầu chuẩn tắc. Với $|v| < r$ ta có $\varphi(\exp_p v) = \exp_p(d\varphi_p v)$ và $|d\varphi_p v| = |v| < r$. Vì $\exp_p$ đơn ánh trên $B_r(0)$, điểm $\exp_p v$ bất động khi và chỉ khi $v \in V$. Vậy trong tọa độ chuẩn tắc, các điểm bất động trong $U$ tạo thành một phần của không gian con tuyến tính $V$.
 
 Do đó, gần mỗi điểm $p$ của nó, tập các điểm bất động là một đa tạp con nhúng với không gian tiếp xúc $V$ tại $p$. Các thành phần của tập này mở trong nó, và số chiều là hằng trên mỗi thành phần. Vậy mỗi thành phần $F$ là một đa tạp con nhúng. Nó đóng trong tập mọi điểm bất động, và tập này đóng trong $M$. Nếu $v \in T_pF = V$, thì $\varphi \circ \gamma_v$ và $\gamma_v$ có cùng điều kiện đầu nên bằng nhau. Vậy $\gamma_v$ gồm các điểm bất động, và nó luôn nằm trong thành phần $F$ với mọi thời gian trong $I_v$.
 :::

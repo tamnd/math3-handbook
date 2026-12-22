@@ -53,7 +53,7 @@ func Flow(g Metric, x, v []float64, t float64, n int) ([]float64, []float64) {
 
 Ba phép thử dùng các kết quả của chương này.
 
-- Trên mặt cầu, đường trắc địa chính xác là một đường tròn lớn. Tại thời điểm $3$, khoảng cách đến nó là $1.9 \cdot 10^{-8}$ với $100$ bước và $1.2 \cdot 10^{-9}$ với $200$ bước. Khi bạn giảm độ dài bước một nửa, sai số giảm gần $16$ lần.
+- Trên mặt cầu, đường trắc địa chính xác là một đường tròn lớn. Tại thời điểm $3$, khoảng cách đến nó là $1.9 \cdot 10^{-8}$ với $100$ bước và $1.2 \cdot 10^{-9}$ với $200$ bước. Khi bạn giảm độ dài bước một nửa, sai số giảm khoảng $16$ lần.
 - Trên ellipsoid có ba trục khác nhau, tốc độ không đổi. Với một đường trắc địa, tốc độ là $0.747155051797$ tại thời điểm $0$, và nó có cùng mười hai chữ số ấy tại thời điểm $10$.
 - Trên mặt xuyến của @fig:rgeo-clairaut, số $f(r)^2 \, \theta'$ của @prop:rgeo-killing-clairaut không đổi với sai số dưới $10^{-9}$. Với $c = 1.5$ và $c = 2.5$, khoảng cách nhỏ nhất đến trục là $c$, với sai số không quá $10^{-3}$.
 

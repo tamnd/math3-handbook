@@ -18,7 +18,7 @@ $$ \int_M K \, dA = 2\pi \sum_{j} \operatorname{ind}_{p_j}(X) . $$ {#eq:rcur-ind
 ::: proof
 Cho $D_1, \dots, D_k$ là các đĩa đóng rời nhau quanh các không điểm trong các bản đồ dương, và gọi $M'$ là $M$ bỏ đi phần trong của chúng. Trên tập compact $M'$, ta có $|X| \ge c > 0$. Nhờ một phân hoạch đơn vị, có một trường trơn $Y$ với $|Y - X| < c$ trên $M'$. Vậy $Y \ne 0$ trên $M'$, và đoạn thẳng từ $X$ đến $Y$ không bao giờ gặp $0$. Do đó $X$ và $Y$ có cùng số vòng quấn dọc theo $\partial D_j$, và số đó là $\operatorname{ind}_{p_j}(X)$.
 
-Trên $M'$, đặt $e_1 = Y/|Y|$, và cho $e_2$ làm $(e_1, e_2)$ thành một khung trực chuẩn dương. Đặt $\alpha = \omega^2_1$, nên $\nabla e_1 = \alpha \, e_2$. Theo @thm:rcur-cartan-second, $d\alpha = \Omega^2_1 = -K \, dA$. Định lý Stokes cho
+Trên $M'$, đặt $e_1 = Y/|Y|$, và chọn $e_2$ sao cho $(e_1, e_2)$ là một khung trực chuẩn dương. Đặt $\alpha = \omega^2_1$, nên $\nabla e_1 = \alpha \, e_2$. Theo @thm:rcur-cartan-second, $d\alpha = \Omega^2_1 = -K \, dA$. Định lý Stokes cho
 $$ \int_{M'} K \, dA = -\int_{\partial M'} \alpha = \sum_j \int_{\partial D_j} \alpha , $$ {#eq:rcur-outside}
 trong đó $\partial D_j$ được định hướng như biên của $D_j$.
 
@@ -77,7 +77,7 @@ Mặt xuyến của @ex:rcur-torus. (a) Độ cong $K$ trên hình vuông cạnh
 ::: algorithm alg:rcur-gauss-bonnet (Tích phân của $K$)
 Đầu vào: một mêtric $g$ trên một hình chữ nhật của một bản đồ, và một số $n$.
 
-1. Lấy $n^2$ trung điểm của một lưới trong hình chữ nhật.
+1. Lấy tâm của $n^2$ ô của một lưới trên hình chữ nhật.
 2. Tại mỗi điểm, tính $K \sqrt{\det g} = R_{1221} / \sqrt{\det g}$ bằng @alg:rcur-riemann.
 3. Trả về tổng của các số này nhân với diện tích của một ô.
 :::

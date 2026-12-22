@@ -27,13 +27,13 @@ Cho một dạng $4$-tuyến tính $R$ có các tính chất 1 và 2 của @prop
 :::
 
 ::: exercise exr:rcur-einstein-three {level=2}
-Chứng minh rằng một mêtric Einstein trong số chiều $3$ có độ cong hằng.
+Chứng minh rằng một mêtric Einstein có số chiều $3$ có độ cong hằng.
 :::
 
 ::: exercise exr:rcur-product {level=2}
 Cho $M = M_1 \times M_2$ với mêtric tích.
 
-1. Biểu diễn $R$, $\operatorname{Ric}$ và $\operatorname{scal}$ của $M$ qua các đại lượng đó của các nhân tử.
+1. Biểu diễn $R$, $\operatorname{Ric}$ và $\operatorname{scal}$ của $M$ qua các đại lượng tương ứng của các nhân tử.
 2. Khi nào $M$ là đa tạp Einstein?
 3. Một tích của hai đa tạp có số chiều dương có thể có $K > 0$ không?
 :::
@@ -54,7 +54,7 @@ Cho $n \ge 4$. Chứng minh rằng $W = 0$ với $S^n$, $\mathbb{H}^n$ và $S^1 
 ::: exercise exr:rcur-motions {level=3}
 Các phép dời hình $w \mapsto e^{i\varphi} w + z$ của $\mathbb{C}$ tạo thành một nhóm với các tọa độ $(x + iy, \varphi) = (z, \varphi)$.
 
-1. Chứng minh rằng $E_1 = \cos\varphi \, \partial_x + \sin\varphi \, \partial_y$, $E_2 = -\sin\varphi \, \partial_x + \cos\varphi \, \partial_y$ và $E_3 = \partial_\varphi$ là bất biến trái. Chứng minh rằng mêtric mà với nó chúng trực chuẩn là phẳng.
+1. Chứng minh rằng $E_1 = \cos\varphi \, \partial_x + \sin\varphi \, \partial_y$, $E_2 = -\sin\varphi \, \partial_x + \cos\varphi \, \partial_y$ và $E_3 = \partial_\varphi$ là bất biến trái. Chứng minh rằng mêtric nhận chúng làm khung trực chuẩn là phẳng.
 2. Với $c > 0$, cho $E_1, \frac{1}{c} E_2, E_3$ là trực chuẩn. Tính $\operatorname{Ric}$. Với $c$ nào thì mêtric là phẳng?
 :::
 
@@ -80,14 +80,14 @@ Cho $g = dr^2 + f(r)^2 g_N$ có số chiều $n$, với $f'' = -kf$ trong đó $
 ::: exercise exr:rcur-milnor {level=4 source=milnor1976}
 Milnor nghiên cứu độ cong của các mêtric bất biến trái [@milnor1976]. Cho $e_1, e_2, e_3$ là một khung trực chuẩn bất biến trái trên một nhóm có số chiều $3$ với $[e_2, e_3] = \lambda_1 e_1$, $[e_3, e_1] = \lambda_2 e_2$, $[e_1, e_2] = \lambda_3 e_3$. Đặt $\mu_i = \frac{1}{2}(\lambda_1 + \lambda_2 + \lambda_3) - \lambda_i$.
 
-1. Chứng minh rằng $K(e_1, e_2) = \mu_3(\mu_1 + \mu_2) - \mu_1 \mu_2$ và $\operatorname{Ric}(e_1, e_1) = 2 \mu_2 \mu_3$, rằng các bản sao vòng quanh cũng đúng, và rằng $\operatorname{Ric}(e_i, e_j) = 0$ với $i \ne j$.
+1. Chứng minh rằng $K(e_1, e_2) = \mu_3(\mu_1 + \mu_2) - \mu_1 \mu_2$ và $\operatorname{Ric}(e_1, e_1) = 2 \mu_2 \mu_3$, rằng các công thức có được bằng hoán vị vòng quanh cũng đúng, và rằng $\operatorname{Ric}(e_i, e_j) = 0$ với $i \ne j$.
 2. Chứng minh rằng dấu của ba số $\operatorname{Ric}(e_i, e_i)$ là một trong các bộ sau, không kể thứ tự: $(+, +, +)$, $(+, -, -)$, $(+, 0, 0)$, $(-, 0, 0)$ hoặc $(0, 0, 0)$.
 3. Những bộ nào trong số này xuất hiện khi $\lambda_1, \lambda_2, \lambda_3 > 0$, tức là trường hợp của $SU(2)$?
 4. Tìm các số $\lambda_i$ cho hai trường hợp còn lại.
 :::
 
 ::: exercise exr:rcur-chern {level=4 source=chern1944}
-Chern chứng minh định lý Gauss-Bonnet trong mọi số chiều chẵn bằng một dạng trên đa tạp các vectơ tiếp xúc đơn vị [@chern1944]. Hãy làm điều này với một mặt compact có định hướng $M$. Cho $\pi \colon UM \to M$ là phân thớ các vectơ đơn vị, và cho $Je$ là $e$ quay đi $+90^\circ$.
+Chern chứng minh định lý Gauss-Bonnet trong mọi số chiều chẵn bằng một dạng trên đa tạp các vectơ tiếp xúc đơn vị [@chern1944]. Hãy làm điều này với một mặt compact có định hướng $M$. Cho $\pi \colon UM \to M$ là phân thớ các vectơ đơn vị, và cho $Je$ là vectơ có được khi quay $e$ một góc $+90^\circ$.
 
 1. Với một đường cong $e(t)$ trong $UM$, đặt $\alpha(e') = \langle D_t e, Je \rangle$. Chứng minh rằng đây là một $1$-dạng trơn trên $UM$ với $d\alpha = -\pi^*(K \, dA)$, và tích phân của nó trên mỗi thớ là $2\pi$.
 2. Cho $X$ là một trường đơn vị trơn trên $M$ bỏ đi các điểm $p_1, \dots, p_k$. Lấy tích phân của $X^* \alpha$ trên các đường tròn nhỏ quanh $p_j$, và cho bán kính tiến về $0$.

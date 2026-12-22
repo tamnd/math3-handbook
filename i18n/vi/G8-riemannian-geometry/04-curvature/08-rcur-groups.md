@@ -57,13 +57,13 @@ ta dùng bổ đề. Số hạng thứ nhất là $\langle \nabla_X \nabla_Y Y, 
 ## Không gian xạ ảnh phức
 
 ::: corollary cor:rcur-cpn (Độ cong của $\mathbb{C}P^n$)
-Cho $\mathbb{C}P^n$ mêtric của @def:rmet-fubini-study. Cho $u, v$ là các vectơ ngang trực chuẩn tại $z \in S^{2n+1}$, và gọi $\langle \cdot, \cdot \rangle$ là tích trong thực. Mặt phẳng của các ảnh của chúng có
+Trang bị cho $\mathbb{C}P^n$ mêtric của @def:rmet-fubini-study. Cho $u, v$ là các vectơ ngang trực chuẩn tại $z \in S^{2n+1}$, và gọi $\langle \cdot, \cdot \rangle$ là tích trong thực. Mặt phẳng của các ảnh của chúng có
 $$ K = 1 + 3 \langle iu, v \rangle^2 . $$ {#eq:rcur-cpn}
 Với $n = 1$, số này là $4$. Với $n \ge 2$, nó nhận mọi giá trị từ $1$ đến $4$. Mêtric này là mêtric Einstein với $\operatorname{Ric} = 2(n+1) \, g$.
 :::
 
 ::: proof
-Không gian thẳng đứng sinh bởi vectơ đơn vị $iz$. Mở rộng $u, v$ thành các trường ngang $U, V$. Đạo hàm của $z \mapsto iz$ dọc theo $U$ là $iU$, và $\langle V, iz \rangle = 0$. Vậy
+Không gian thẳng đứng được sinh bởi vectơ đơn vị $iz$. Mở rộng $u, v$ thành các trường ngang $U, V$. Đạo hàm của $z \mapsto iz$ dọc theo $U$ là $iU$, và $\langle V, iz \rangle = 0$. Vậy
 $$ \langle [U, V], iz \rangle = \langle \bar{\nabla}_U V - \bar{\nabla}_V U, iz \rangle = -\langle V, iU \rangle + \langle U, iV \rangle = -2 \langle iU, V \rangle , $$
 trong đó $\bar{\nabla}$ là đạo hàm trong $\mathbb{C}^{n+1}$. Mặt cầu có $K = 1$, nên @eq:rcur-oneill cho $1 + \frac{3}{4} \cdot 4 \langle iu, v \rangle^2$.
 
@@ -75,13 +75,13 @@ Một đường thẳng phức có $K = 4$. Một mặt phẳng thực, với $\
 ## Các mặt cầu Berger
 
 ::: example ex:rcur-berger (Các mặt cầu Berger)
-Trên $S^3 = SU(2)$ có các $1$-dạng trực chuẩn bất biến trái với $d\sigma^1 = -2 \sigma^2 \wedge \sigma^3$ và các bản sao vòng quanh của nó, và $\sigma^3$ đối ngẫu với trường đơn vị dọc theo các thớ Hopf. Với $\varepsilon > 0$, đặt $\theta^1 = \sigma^1$, $\theta^2 = \sigma^2$, $\theta^3 = \varepsilon \sigma^3$. Mêtric $g_\varepsilon = \sum_i (\theta^i)^2$ nhân độ dài của các thớ với $\varepsilon$. Bạn có thể kiểm tra phương trình cấu trúc thứ nhất với
+Trên $S^3 = SU(2)$ có các $1$-dạng trực chuẩn bất biến trái với $d\sigma^1 = -2 \sigma^2 \wedge \sigma^3$ và các đẳng thức có được từ nó bằng hoán vị vòng quanh. Dạng $\sigma^3$ đối ngẫu với trường đơn vị dọc theo các thớ Hopf. Với $\varepsilon > 0$, đặt $\theta^1 = \sigma^1$, $\theta^2 = \sigma^2$, $\theta^3 = \varepsilon \sigma^3$. Mêtric $g_\varepsilon = \sum_i (\theta^i)^2$ nhân độ dài của các thớ với $\varepsilon$. Bạn có thể kiểm tra phương trình cấu trúc thứ nhất với
 $$ \omega^1_2 = \big( \varepsilon - \tfrac{2}{\varepsilon} \big) \theta^3 , \qquad \omega^2_3 = -\varepsilon \, \theta^1 , \qquad \omega^3_1 = -\varepsilon \, \theta^2 . $$
 Khi đó $\Omega^1_2 = (4 - 3\varepsilon^2) \, \theta^1 \wedge \theta^2$, $\Omega^2_3 = \varepsilon^2 \, \theta^2 \wedge \theta^3$ và $\Omega^3_1 = \varepsilon^2 \, \theta^3 \wedge \theta^1$. Vậy các mặt phẳng chứa hướng của thớ có $K = \varepsilon^2$, và mặt phẳng ngang có $K = 4 - 3\varepsilon^2$ (@fig:rcur-berger). Với $\varepsilon < 1$, mọi mặt phẳng có một giá trị nằm giữa hai số này. Thật vậy, với một mặt phẳng có vectơ pháp tuyến đơn vị $\nu$, đó là trung bình của ba giá trị với các trọng số $\nu_i^2$. Đáy luôn là $S^2(\frac{1}{2})$ với $K = 4$. Điều này phù hợp với @eq:rcur-oneill: $|[e_1, e_2]^V| = 2\varepsilon$, và $4 - 3\varepsilon^2 + \frac{3}{4} (2\varepsilon)^2 = 4$.
 :::
 
 ::: figure fig:rcur-berger {fig=g8-rcur-berger width=1.0}
-Các mặt cầu Berger. (a) Độ cong $\varepsilon^2$ của các mặt phẳng chứa hướng của thớ, và độ cong $4 - 3\varepsilon^2$ của mặt phẳng ngang. Dải này chứa mọi độ cong thiết diện. (b) Độ cong vô hướng $8 - 2\varepsilon^2$, với các giá trị từ chương trình (các chấm), và thể tích $2\pi^2 \varepsilon$.
+Các mặt cầu Berger. (a) Độ cong $\varepsilon^2$ của các mặt phẳng chứa hướng của thớ, và độ cong $4 - 3\varepsilon^2$ của mặt phẳng ngang. Dải trong hình chứa mọi độ cong thiết diện. (b) Độ cong vô hướng $8 - 2\varepsilon^2$, với các giá trị từ chương trình (các chấm), và thể tích $2\pi^2 \varepsilon$.
 :::
 
 Khi $\varepsilon \to 0$, thể tích tiến về $0$, nhưng mọi độ cong vẫn nằm giữa $0$ và $4$.

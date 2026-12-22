@@ -1,5 +1,5 @@
 ---
-title: "Quả cầu lồi"
+title: "Hình cầu lồi"
 source: content/G8-riemannian-geometry/03-geodesics-exponential-map/06-rgeo-convex.md
 source_hash: "e22cdde1"
 translator: agent
@@ -15,7 +15,7 @@ Một tập con $U$ của một đa tạp Riemann $M$ là một **tập lồi m�
 Đường trắc địa này phải là duy nhất trong toàn bộ $M$, không chỉ trong $U$. Vậy giao của các tập lồi mạnh là một tập lồi mạnh hoặc rỗng: đường trắc địa duy nhất ấy nằm trong mỗi tập.
 
 ::: theorem thm:rgeo-convex (Whitehead)
-Mỗi $p \in M$ có một bán kính $\rho_0 > 0$ sao cho mọi quả cầu $B_\rho(p)$ với $0 < \rho \le \rho_0$ là lồi mạnh. Hơn nữa, có một $\varepsilon > 0$ sao cho với mỗi $q \in B_{\rho_0}(p)$, quả cầu $B_\varepsilon(q)$ là một quả cầu chuẩn tắc quanh $q$ và chứa $B_{\rho_0}(p)$.
+Mỗi $p \in M$ có một bán kính $\rho_0 > 0$ sao cho mọi hình cầu $B_\rho(p)$ với $0 < \rho \le \rho_0$ là lồi mạnh. Hơn nữa, có một $\varepsilon > 0$ sao cho với mỗi $q \in B_{\rho_0}(p)$, hình cầu $B_\varepsilon(q)$ là một hình cầu chuẩn tắc quanh $q$ và chứa $B_{\rho_0}(p)$.
 :::
 
 ::: proof
@@ -27,19 +27,19 @@ Tại $x = 0$, ma trận trong ngoặc là ma trận đơn vị. Vậy có một
 
 Lấy $W$ và $\varepsilon$ từ @lem:rgeo-uniformly-normal. Chọn $\rho_0 > 0$ với $B_{\rho_0}(p) \subseteq W$, $2\rho_0 \le \varepsilon$ và $3\rho_0 \le r_1$. Khẳng định cuối của định lý đúng do cách chọn $W$.
 
-Cho $0 < \rho \le \rho_0$ và $q, q' \in B_\rho(p)$. Khi đó $q'$ nằm trong quả cầu chuẩn tắc $B_\varepsilon(q)$. Theo @thm:rgeo-locally-shortest, có đúng một đường trắc địa ngắn nhất $\gamma \colon [0, 1] \to M$ từ $q$ đến $q'$. Độ dài của nó là $d(q, q') < 2\rho$, nên mỗi điểm của nó cách $p$ một khoảng nhỏ hơn $\rho + 2\rho \le r_1$. Do đó $f \circ \gamma$ lồi trên $[0, 1]$, và nó không vượt quá số lớn hơn trong hai giá trị tại hai đầu mút. Các giá trị này nhỏ hơn $\frac12 \rho^2$. Vậy $\gamma$ nằm trong $B_\rho(p)$.
+Cho $0 < \rho \le \rho_0$ và $q, q' \in B_\rho(p)$. Khi đó $q'$ nằm trong hình cầu chuẩn tắc $B_\varepsilon(q)$. Theo @thm:rgeo-locally-shortest, có đúng một đường trắc địa ngắn nhất $\gamma \colon [0, 1] \to M$ từ $q$ đến $q'$. Độ dài của nó là $d(q, q') < 2\rho$, nên mỗi điểm của nó cách $p$ một khoảng nhỏ hơn $\rho + 2\rho \le r_1$. Do đó $f \circ \gamma$ lồi trên $[0, 1]$, và nó không vượt quá số lớn hơn trong hai giá trị tại hai đầu mút. Các giá trị này nhỏ hơn $\frac12 \rho^2$. Vậy $\gamma$ nằm trong $B_\rho(p)$.
 :::
 
-::: example ex:rgeo-sphere-convex (Các quả cầu của mặt cầu)
-Quả cầu mở $B_\rho(p) = \{x \in S^2 : \langle p, x \rangle > \cos \rho\}$ với $0 < \rho \le \pi$ là lồi mạnh khi và chỉ khi $\rho \le \frac{\pi}{2}$.
+::: example ex:rgeo-sphere-convex (Các hình cầu của mặt cầu)
+Hình cầu mở $B_\rho(p) = \{x \in S^2 : \langle p, x \rangle > \cos \rho\}$ với $0 < \rho \le \pi$ là lồi mạnh khi và chỉ khi $\rho \le \frac{\pi}{2}$.
 
 Cho $\rho \le \frac{\pi}{2}$ và $x, y \in B_\rho(p)$. Cả hai nằm trong một nửa mặt cầu mở, nên $y \ne -x$, và có đúng một đường trắc địa ngắn nhất. Các điểm của nó là $z = \alpha x + \beta y$ với $\alpha, \beta \ge 0$ và $|z| = 1$. Vậy $\alpha + \beta \ge |z| = 1$, và
 $$ \langle p, z \rangle > (\alpha + \beta) \cos \rho \ge \cos \rho . $$
-Cho $\rho > \frac{\pi}{2}$. Khi đó quả cầu chứa đường tròn lớn $\langle p, x \rangle = 0$. Đường tròn này có các điểm đối tâm, và có vô số đường trắc địa ngắn nhất nối chúng. Vậy quả cầu không lồi mạnh. @fig:rgeo-convex cho thấy hai điểm khác mà đường trắc địa ngắn nhất giữa chúng rời khỏi quả cầu.
+Cho $\rho > \frac{\pi}{2}$. Khi đó hình cầu chứa đường tròn lớn $\langle p, x \rangle = 0$. Đường tròn này có các điểm đối tâm, và có vô số đường trắc địa ngắn nhất nối chúng. Vậy hình cầu không lồi mạnh. @fig:rgeo-convex cho thấy hai điểm khác mà đường trắc địa ngắn nhất giữa chúng rời khỏi hình cầu.
 :::
 
 ::: figure fig:rgeo-convex {fig=g8-rgeo-convex width=1.0}
-Hai quả cầu tâm $p$ trên mặt cầu đơn vị. (a) Bán kính là $60^\circ$. Đường trắc địa ngắn nhất giữa hai điểm của quả cầu luôn nằm trong quả cầu. (b) Bán kính là $120^\circ$, và mặt cầu được nhìn từ phía đối diện với $p$. Hai điểm cách $p$ một góc $105^\circ$. Đường trắc địa ngắn nhất giữa chúng rời khỏi quả cầu. Đường cong nét đứt trong quả cầu dài hơn.
+Hai hình cầu tâm $p$ trên mặt cầu đơn vị. (a) Bán kính là $60^\circ$. Đường trắc địa ngắn nhất giữa hai điểm của hình cầu luôn nằm trong hình cầu. (b) Bán kính là $120^\circ$, và mặt cầu được nhìn từ phía đối diện với $p$. Hai điểm cách $p$ một góc $105^\circ$. Đường trắc địa ngắn nhất giữa chúng rời khỏi hình cầu. Đường cong nét đứt trong hình cầu dài hơn.
 :::
 
 ## Tập hình sao và phủ tốt
@@ -63,19 +63,19 @@ Vậy $H(0) = 0$ và $H'(s) = 1/\varphi(su) > 0$. Ta khẳng định rằng $H(s
 :::
 
 ::: corollary cor:rgeo-good-cover (Phủ tốt tồn tại)
-Cho $M$ là một đa tạp với một mêtric Riemann. Mỗi phủ mở của $M$ có một phủ mịn hơn gồm các quả cầu $B_\rho(p)$ với $\rho \le \rho_0$ như trong @thm:rgeo-convex. Mỗi phủ mịn hơn như vậy là một phủ tốt: giao của hữu hạn tập của nó là rỗng hoặc vi phôi với $\mathbb{R}^n$.
+Cho $M$ là một đa tạp với một mêtric Riemann. Mỗi phủ mở của $M$ có một phủ mịn hơn gồm các hình cầu $B_\rho(p)$ với $\rho \le \rho_0$ như trong @thm:rgeo-convex. Mỗi phủ mịn hơn như vậy là một phủ tốt: giao của hữu hạn tập của nó là rỗng hoặc vi phôi với $\mathbb{R}^n$.
 :::
 
 ::: proof
-Với mỗi $p \in M$, lấy một quả cầu $B_\rho(p)$ với $\rho \le \rho_0$ nằm trong một tập của phủ đã cho. Các quả cầu này là một phủ mịn hơn. Cho $V$ là một giao khác rỗng của hữu hạn quả cầu trong số này, cho $B$ là một trong các quả cầu đó, và cho $q \in V$. Tập $V$ mở và lồi mạnh.
+Với mỗi $p \in M$, lấy một hình cầu $B_\rho(p)$ với $\rho \le \rho_0$ nằm trong một tập của phủ đã cho. Các hình cầu này là một phủ mịn hơn. Cho $V$ là một giao khác rỗng của hữu hạn hình cầu trong số này, cho $B$ là một trong các hình cầu đó, và cho $q \in V$. Tập $V$ mở và lồi mạnh.
 
-Theo phần cuối của @thm:rgeo-convex, có một quả cầu chuẩn tắc $\exp_q(B_\varepsilon(0))$ chứa $B$, nên nó chứa $V$. Gọi $\Omega \subseteq B_\varepsilon(0) \subset T_qM$ là tập mở với $\exp_q(\Omega) = V$. Nếu $v \in \Omega$, thì $t \mapsto \exp_q(tv)$, $0 \le t \le 1$, là đường trắc địa ngắn nhất duy nhất từ $q$ đến $\exp_q v$. Nó nằm trong $V$, nên $tv \in \Omega$. Do đó $\Omega$ là hình sao đối với $0$. Theo @lem:rgeo-star-shaped, $V$ vi phôi với $\Omega$ và với $\mathbb{R}^n$.
+Theo phần cuối của @thm:rgeo-convex, có một hình cầu chuẩn tắc $\exp_q(B_\varepsilon(0))$ chứa $B$, nên nó chứa $V$. Gọi $\Omega \subseteq B_\varepsilon(0) \subset T_qM$ là tập mở với $\exp_q(\Omega) = V$. Nếu $v \in \Omega$, thì $t \mapsto \exp_q(tv)$, $0 \le t \le 1$, là đường trắc địa ngắn nhất duy nhất từ $q$ đến $\exp_q v$. Nó nằm trong $V$, nên $tv \in \Omega$. Do đó $\Omega$ là hình sao đối với $0$. Theo @lem:rgeo-star-shaped, $V$ vi phôi với $\Omega$ và với $\mathbb{R}^n$.
 :::
 
 Mỗi đa tạp có một mêtric Riemann, nên mỗi đa tạp có một phủ tốt. G4 đã dùng điều này cho định lý de Rham (@def:drc-good-cover). Một đa tạp compact có một phủ tốt hữu hạn.
 
 ::: check chk:rgeo-convex
 1. Những khoảng mở nào của đường tròn có độ dài $2\pi$ là lồi mạnh?
-2. Một quả cầu mở bán kính $\frac14$ trong xuyến vuông $\mathbb{R}^2/\mathbb{Z}^2$ có lồi mạnh không?
+2. Một hình cầu mở bán kính $\frac14$ trong xuyến vuông $\mathbb{R}^2/\mathbb{Z}^2$ có lồi mạnh không?
 3. Tính $h$ trong @eq:rgeo-star với $\Omega = (-1, 1)$ và $\varphi(x) = 1 - x^2$ trên $\Omega$.
 :::

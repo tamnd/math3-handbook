@@ -41,7 +41,7 @@ Tính giá trị của các dạng này trên khung. Một vectơ có độ dài
 
 Với $N = S^{n-1}$, các hàm $f = \sin r$, $r$ và $\sinh r$ cho $K = 1$, $0$ và $-1$ với cả hai loại mặt phẳng, như trong @ex:rcur-models.
 
-::: example ex:rcur-tanh (Một không gian kết thúc như một mặt trụ)
+::: example ex:rcur-tanh (Một không gian mà ở xa giống một mặt trụ)
 Cho $f = \tanh r$ và $N = S^2$. Khi đó $g$ là một mêtric trơn trên $\mathbb{R}^3$, vì $f$ lẻ với $f'(0) = 1$ (Mục 1.3). Với $s = 1/\cosh r$, ta có $f' = s^2$ và $f'' = -2 s^2 \tanh r$. Vậy $K(\partial_r, X) = 2 s^2$ và $K(X, Y) = (1 - s^4)/\tanh^2 r = 1 + s^2$. Tại $r = 0$, cả hai bằng $2$. Khi $r \to \infty$, chúng tiến về $0$ và $1$, các giá trị của $S^2 \times \mathbb{R}$ (@fig:rcur-warped).
 :::
 
@@ -110,7 +110,7 @@ func Riemann(g Metric, x []float64) (h, inv [][]float64, R [][][][]float64) {
 }
 ```
 
-Trong các phép thử, với $20$ mêtric ngẫu nhiên trong số chiều $4$, các tính đối xứng của @prop:rcur-symmetries đúng với sai số đến $2 \cdot 10^{-16}$. Ba mô hình cho $1$, $0$ và $-1$ với sai số đến $10^{-10}$. Các công thức của @prop:rcur-warped và @prop:rcur-conformal phù hợp với phép tính trực tiếp.
+Trong các phép thử, với $20$ mêtric ngẫu nhiên có số chiều $4$, các tính đối xứng của @prop:rcur-symmetries đúng với sai số đến $2 \cdot 10^{-16}$. Ba mô hình cho $1$, $0$ và $-1$ với sai số đến $10^{-10}$. Các công thức của @prop:rcur-warped và @prop:rcur-conformal phù hợp với phép tính trực tiếp.
 
 ::: check chk:rcur-computing
 1. Với những $f > 0$ nào thì $dr^2 + f(r)^2 ds^2$ trên $I \times S^{n-1}$ có $K(\partial_r, X) = 0$ với mọi $X$?

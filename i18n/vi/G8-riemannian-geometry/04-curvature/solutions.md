@@ -10,11 +10,11 @@ reviewed_by: ""
 
 ::: answer chk:rcur-opening
 1. Có $9$ đạo hàm cấp hai và $8$ hệ số $c$, và hiệu là $1$.
-2. Các hệ số $c$ cộng thêm $c^j_{ikl} + c^i_{jkl}$ vào $\partial_k \partial_l g_{ij}(0)$. Vậy ba số hạng thay đổi các lượng $c^2_{112} + c^1_{122}$, $-c^2_{112}$ và $-c^1_{122}$, với tổng bằng $0$.
+2. Các hệ số $c$ cộng thêm $c^j_{ikl} + c^i_{jkl}$ vào $\partial_k \partial_l g_{ij}(0)$. Vậy ba số hạng lần lượt thay đổi các lượng $c^2_{112} + c^1_{122}$, $-c^2_{112}$ và $-c^1_{122}$, với tổng bằng $0$.
 :::
 
 ::: answer chk:rcur-tensor
-1. Hai thành phần $R_{1122} = 0$ và $R_{1123} = 0$, vì dạng này phản đối xứng theo hai chỉ số đầu. Hai thành phần kia là $\mp K$ của một mặt phẳng nhân với bình phương của một diện tích.
+1. Ta có $R_{1122} = 0$ và $R_{1123} = 0$, vì dạng này phản đối xứng theo hai chỉ số đầu. Hai thành phần kia là $\mp K$ của một mặt phẳng nhân với bình phương của một diện tích.
 2. Tensor $R$ là một dạng đối xứng trên $\Lambda^2$, và không gian này có cơ sở $e_1 \wedge e_2$, $e_1 \wedge e_3$, $e_2 \wedge e_3$. Vậy $R_{1212}, R_{1313}, R_{2323}, R_{1213}, R_{1223}, R_{1323}$ là đủ.
 3. Không. Trong một tập mở của mặt phẳng, phép vận chuyển dọc theo mỗi đường cong đóng là ánh xạ đồng nhất. Quanh đỉnh của một mặt nón, đó là một phép quay khác ánh xạ đồng nhất.
 :::
@@ -52,7 +52,7 @@ reviewed_by: ""
 ::: answer chk:rcur-groups
 1. Mặt phẳng của $X = (X_1, X_2)$ và $Y = (Y_1, Y_2)$ là phẳng nếu $[X_1, Y_1] = 0$ và $[X_2, Y_2] = 0$. Trong đại số Lie của $SU(2)$, điều này có nghĩa là $X_i$ và $Y_i$ tỉ lệ với nhau. Vậy các mặt phẳng phẳng là các mặt phẳng sinh bởi một $(A, 0)$ và một $(0, B)$ nào đó.
 2. Ta có $K_M \le K_N \le 0$ trên chúng.
-3. Ta có $\operatorname{Ric}(e_1, e_1) = \operatorname{Ric}(e_2, e_2) = 4 - 2\varepsilon^2$ và $\operatorname{Ric}(e_3, e_3) = 2\varepsilon^2$. Vậy với $\varepsilon < \sqrt{2}$.
+3. Ta có $\operatorname{Ric}(e_1, e_1) = \operatorname{Ric}(e_2, e_2) = 4 - 2\varepsilon^2$ và $\operatorname{Ric}(e_3, e_3) = 2\varepsilon^2$. Vậy điều kiện là $\varepsilon < \sqrt{2}$.
 :::
 
 ::: answer chk:rcur-gauss-bonnet
@@ -96,12 +96,12 @@ Cho $\operatorname{Ric} = \lambda g$, và đặt $K_{ij} = K(e_i, e_j)$ với m�
 :::
 
 ::: solution exr:rcur-torus-four
-Các trường $x_s = (-\sin s, \cos s, 0, 0)$ và $x_t = (0, 0, -\sin t, \cos t)$ là trực chuẩn. Các đạo hàm cấp hai $x_{ss} = -(\cos s, \sin s, 0, 0)$ và $x_{tt} = -(0, 0, \cos t, \sin t)$ là pháp tuyến với mặt xuyến, và $x_{st} = 0$. Vậy $\mathrm{II}(x_s, x_s) = x_{ss}$, $\mathrm{II}(x_t, x_t) = x_{tt}$, $\mathrm{II}(x_s, x_t) = 0$ và $\vec{H} = -x$. Do đó $K = \langle x_{ss}, x_{tt} \rangle - 0 = 0$.
+Các trường $x_s = (-\sin s, \cos s, 0, 0)$ và $x_t = (0, 0, -\sin t, \cos t)$ là trực chuẩn. Các đạo hàm cấp hai $x_{ss} = -(\cos s, \sin s, 0, 0)$ và $x_{tt} = -(0, 0, \cos t, \sin t)$ vuông góc với mặt xuyến, và $x_{st} = 0$. Vậy $\mathrm{II}(x_s, x_s) = x_{ss}$, $\mathrm{II}(x_t, x_t) = x_{tt}$, $\mathrm{II}(x_s, x_t) = 0$ và $\vec{H} = -x$. Do đó $K = \langle x_{ss}, x_{tt} \rangle - 0 = 0$.
 :::
 
 ::: solution exr:rcur-so-three
-1. Mêtric tại phần tử đơn vị là một tích trong trên đại số Lie, một không gian có số chiều $3$, và mọi $\operatorname{Ad}(h)$ đều bảo toàn nó. Theo @thm:lgp-su2-so3, các ánh xạ này là mọi phép quay đối với tích trong của @ex:rmet-su2. Chúng tác động bắc cầu trên mặt cầu đơn vị của nó. Vậy chuẩn mới là hằng trên mặt cầu này, và mêtric là một bội hằng $c^2$ của mêtric của mặt cầu đơn vị $S^3$. Nó có $K = 1/c^2$.
-2. Ba ma trận $E_i$ của các phép quay quanh các trục, với $E_i v = e_i \times v$, là trực chuẩn, và $[E_1, E_2] = E_3$ cùng các bản sao vòng quanh của nó. Với $X, Y$ trực chuẩn, móc Lie là tích có hướng, với độ dài $1$. Vậy $K = \frac{1}{4}$. Do đó $SU(2)$ với mêtric kéo lùi là một mặt cầu bán kính $2$ và có thể tích $2\pi^2 \cdot 8$. Nó phủ $SO(3)$ hai lần, nên thể tích của $SO(3)$ là $8\pi^2$.
+1. Mêtric tại phần tử đơn vị là một tích trong trên đại số Lie, một không gian có số chiều $3$, và mọi $\operatorname{Ad}(h)$ đều bảo toàn nó. Theo @thm:lgp-su2-so3, các ánh xạ này chính là mọi phép quay đối với tích trong của @ex:rmet-su2. Chúng tác động bắc cầu trên mặt cầu đơn vị của nó. Vậy chuẩn mới là hằng trên mặt cầu này, và mêtric là một bội hằng $c^2$ của mêtric của mặt cầu đơn vị $S^3$. Nó có $K = 1/c^2$.
+2. Ba ma trận $E_i$ của các phép quay quanh các trục, với $E_i v = e_i \times v$, là trực chuẩn, và $[E_1, E_2] = E_3$ cùng các đẳng thức có được từ nó bằng hoán vị vòng quanh. Với $X, Y$ trực chuẩn, móc Lie là tích có hướng, với độ dài $1$. Vậy $K = \frac{1}{4}$. Do đó $SU(2)$ với mêtric kéo lùi là một mặt cầu bán kính $2$ và có thể tích $2\pi^2 \cdot 8$. Nó phủ $SO(3)$ hai lần, nên thể tích của $SO(3)$ là $8\pi^2$.
 :::
 
 ::: solution exr:rcur-zero-weyl
@@ -126,7 +126,7 @@ Với $S^2 \times S^2$, ta có $\operatorname{Ric} = g$, nên $P$ là một bộ
 :::
 
 ::: solution exr:rcur-flat-hypersurface
-Cho $M \subseteq \mathbb{R}^{n+1}$ là compact, và cho $p \in M$ là một điểm tại đó $|x|$ lớn nhất. Khi đó $p \ne 0$, vì $M$ có nhiều hơn một điểm. Cho $v \in T_pM$ là một vectơ đơn vị và $\gamma$ là một đường cong trong $M$ với $\gamma(0) = p$, $\gamma'(0) = v$. Hàm $|\gamma|^2$ có một cực đại tại $0$. Vậy $\langle p, v \rangle = 0$, và $0 \ge \frac{1}{2} (|\gamma|^2)''(0) = |v|^2 + \langle \gamma''(0), p \rangle$. Hệ thức thứ nhất nói rằng $\nu = -p/|p|$ là một vectơ pháp tuyến đơn vị. Hệ thức thứ hai nói rằng $\langle \mathrm{II}(v, v), \nu \rangle \ge \frac{1}{|p|}$, vì $\langle \gamma''(0), \nu \rangle = \langle \mathrm{II}(v, v), \nu \rangle$. Vậy mọi giá trị riêng $\kappa_i$ của $S_\nu$ tại $p$ đều dương. Theo @eq:rcur-hypersurface, $K(e_1, e_2) = \kappa_1 \kappa_2 > 0$, và $M$ không phẳng.
+Cho $M \subseteq \mathbb{R}^{n+1}$ là compact, và cho $p \in M$ là một điểm tại đó $|x|$ lớn nhất. Khi đó $p \ne 0$, vì $M$ có nhiều hơn một điểm. Cho $v \in T_pM$ là một vectơ đơn vị và $\gamma$ là một đường cong trong $M$ với $\gamma(0) = p$, $\gamma'(0) = v$. Hàm $|\gamma|^2$ đạt giá trị lớn nhất tại $0$. Vậy $\langle p, v \rangle = 0$, và $0 \ge \frac{1}{2} (|\gamma|^2)''(0) = |v|^2 + \langle \gamma''(0), p \rangle$. Hệ thức thứ nhất nói rằng $\nu = -p/|p|$ là một vectơ pháp tuyến đơn vị. Hệ thức thứ hai nói rằng $\langle \mathrm{II}(v, v), \nu \rangle \ge \frac{1}{|p|}$, vì $\langle \gamma''(0), \nu \rangle = \langle \mathrm{II}(v, v), \nu \rangle$. Vậy mọi giá trị riêng $\kappa_i$ của $S_\nu$ tại $p$ đều dương. Theo @eq:rcur-hypersurface, $K(e_1, e_2) = \kappa_1 \kappa_2 > 0$, và $M$ không phẳng.
 :::
 
 ::: solution exr:rcur-warped-einstein
@@ -137,12 +137,12 @@ Vậy $\operatorname{Ric} = (n-1) k \, g$.
 :::
 
 ::: solution exr:rcur-milnor
-1. Các dạng đối ngẫu có $d\theta^1 = -\lambda_1 \theta^2 \wedge \theta^3$ và các bản sao vòng quanh. Ta có $\mu_1 + \mu_2 = \lambda_3$, và tương tự với các cặp khác. Các dạng $\omega^1_2 = -\mu_3 \theta^3$, $\omega^2_3 = -\mu_1 \theta^1$, $\omega^3_1 = -\mu_2 \theta^2$ thỏa mãn phương trình cấu trúc thứ nhất:
+1. Các dạng đối ngẫu có $d\theta^1 = -\lambda_1 \theta^2 \wedge \theta^3$ và các đẳng thức có được bằng hoán vị vòng quanh. Ta có $\mu_1 + \mu_2 = \lambda_3$, và tương tự với các cặp khác. Các dạng $\omega^1_2 = -\mu_3 \theta^3$, $\omega^2_3 = -\mu_1 \theta^1$, $\omega^3_1 = -\mu_2 \theta^2$ thỏa mãn phương trình cấu trúc thứ nhất:
 $$ -\omega^1_2 \wedge \theta^2 - \omega^1_3 \wedge \theta^3 = \mu_3 \, \theta^3 \wedge \theta^2 - \mu_2 \, \theta^2 \wedge \theta^3 = -\lambda_1 \, \theta^2 \wedge \theta^3 . $$
 Khi đó $\Omega^1_2 = d\omega^1_2 + \omega^1_3 \wedge \omega^3_2 = \mu_3 \lambda_3 \, \theta^1 \wedge \theta^2 + \mu_2 \mu_1 \, \theta^2 \wedge \theta^1$. Vậy $K(e_1, e_2) = \mu_3(\mu_1 + \mu_2) - \mu_1 \mu_2$. Tương tự, $K(e_1, e_3) = \mu_2 (\mu_1 + \mu_3) - \mu_1 \mu_3$. Tổng là $\operatorname{Ric}(e_1, e_1) = 2\mu_2 \mu_3$. Mỗi $\Omega^i_j$ chỉ chứa $\theta^i \wedge \theta^j$, nên $\operatorname{Ric}(e_i, e_j) = 0$ với $i \ne j$.
-2. Tích của ba số này là $8 (\mu_1 \mu_2 \mu_3)^2 \ge 0$. Nếu không có $\mu_i$ nào bằng $0$ thì một số chẵn trong ba số này là âm: $(+, +, +)$ hoặc $(+, -, -)$. Nếu chỉ có $\mu_3 = 0$ thì $2\mu_1 \mu_2 \ne 0$, và hai số kia triệt tiêu. Nếu hai trong các $\mu_i$ bằng $0$ thì cả ba số đều triệt tiêu.
+2. Tích của ba số này là $8 (\mu_1 \mu_2 \mu_3)^2 \ge 0$. Nếu không có $\mu_i$ nào bằng $0$ thì số các số âm trong ba số này là chẵn: $(+, +, +)$ hoặc $(+, -, -)$. Nếu chỉ có $\mu_3 = 0$ thì $2\mu_1 \mu_2 \ne 0$, và hai số kia triệt tiêu. Nếu hai trong các $\mu_i$ bằng $0$ thì cả ba số đều triệt tiêu.
 3. Tổng của hai trong các $\mu_i$ là một $\lambda_k > 0$ nào đó, nên nhiều nhất một $\mu_i$ là $\le 0$. Nếu cả ba đều dương, ta được $(+, +, +)$, chẳng hạn với $\lambda = (1, 1, 1)$. Nếu có một số âm, ta được $(+, -, -)$, chẳng hạn với $\lambda = (1, 1, 3)$. Nếu có một số bằng $0$, ta được $(+, 0, 0)$, chẳng hạn với $\lambda = (1, 1, 2)$. Hai trường hợp kia không xuất hiện.
-4. Bộ $\mu = (1, -1, 0)$, tức là $\lambda = (-1, 1, 0)$, cho $(-, 0, 0)$. Bộ $\mu = (1, 0, 0)$, tức là $\lambda = (0, 1, 1)$, cho $(0, 0, 0)$. Không kể thứ tự, đây là mêtric phẳng của @exr:rcur-motions. Đồng nhất thức Jacobi đúng với mọi $\lambda_i$, vì $[[e_1, e_2], e_3] = \lambda_3 [e_3, e_3] = 0$ và các bản sao vòng quanh cũng triệt tiêu.
+4. Bộ $\mu = (1, -1, 0)$, tức là $\lambda = (-1, 1, 0)$, cho $(-, 0, 0)$. Bộ $\mu = (1, 0, 0)$, tức là $\lambda = (0, 1, 1)$, cho $(0, 0, 0)$. Không kể thứ tự, đây là mêtric phẳng của @exr:rcur-motions. Đồng nhất thức Jacobi đúng với mọi $\lambda_i$, vì $[[e_1, e_2], e_3] = \lambda_3 [e_3, e_3] = 0$ và các biểu thức có được bằng hoán vị vòng quanh cũng triệt tiêu.
 :::
 
 ::: solution exr:rcur-chern

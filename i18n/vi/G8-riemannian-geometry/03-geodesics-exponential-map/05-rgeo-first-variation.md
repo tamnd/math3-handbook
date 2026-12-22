@@ -12,7 +12,7 @@ Với một đường cong trơn từng khúc $c \colon [a, b] \to M$, ta dùng 
 $$ L(c) = \int_a^b |c'| \, dt , \qquad E(c) = \frac12 \int_a^b |c'|^2 \, dt . $$ {#eq:rgeo-energy}
 Bất đẳng thức Cauchy-Schwarz cho $L(c)^2 \le 2(b - a) E(c)$, với đẳng thức khi và chỉ khi tốc độ không đổi. Năng lượng không có căn, nên nó dễ lấy đạo hàm hơn.
 
-Một biến phân của $c$ là một ánh xạ liên tục $f \colon (-\delta, \delta) \times [a, b] \to M$ với $f(0, t) = c(t)$. Ánh xạ này trơn trên các dải nằm giữa hữu hạn thời điểm $a = t_0 < t_1 < \dots < t_k = b$. Viết $c_s = f(s, \cdot)$. Trường biến phân là $V(t) = \partial_s f(0, t)$. Nó liên tục dọc theo $c$. Đặt $\Delta_i = c'(t_i^+) - c'(t_i^-)$ là bước nhảy của vận tốc tại $t_i$, với $0 < i < k$.
+Một biến phân của $c$ là một ánh xạ liên tục $f \colon (-\delta, \delta) \times [a, b] \to M$ với $f(0, t) = c(t)$. Ánh xạ này trơn trên các dải nằm giữa hữu hạn thời điểm $a = t_0 < t_1 < \dots < t_k = b$. Viết $c_s = f(s, \cdot)$. Trường biến phân là $V(t) = \partial_s f(0, t)$. Nó liên tục dọc theo $c$. Gọi $\Delta_i = c'(t_i^+) - c'(t_i^-)$ là bước nhảy của vận tốc tại $t_i$, với $0 < i < k$.
 
 ::: theorem thm:rgeo-first-variation (Biến phân bậc nhất của năng lượng và độ dài)
 **Biến phân bậc nhất của năng lượng** là

@@ -42,7 +42,7 @@ Cho $M$ là một đa tạp Riemann.
 ::: proof
 Một bản đồ $U$ của $M$ cho các tọa độ $(x, y)$ trên $TU$, ứng với vectơ $y^k \partial_k$ tại $x$. Trên $TU$, định nghĩa
 $$ Z = y^k \frac{\partial}{\partial x^k} - \Gamma^k_{ij}(x) \, y^i y^j \frac{\partial}{\partial y^k} . $$ {#eq:rgeo-geodesic-field}
-Một đường cong $(x(t), y(t))$ là một đường cong tích phân của $Z$ khi và chỉ khi $\dot{x} = y$ và $\dot{y}^k = -\Gamma^k_{ij} y^i y^j$. Vậy các đường cong tích phân của $Z$ chính là các đường cong $\gamma'$ với các đường trắc địa $\gamma$ trong $U$. Cách mô tả này không dùng bản đồ nào. Cho hai bản đồ cho các trường $Z$ và $\tilde{Z}$, và cho $\gamma$ là một đường trắc địa với $\gamma'(0) = v$. Tại $v$, cả hai trường đều là vận tốc của đường cong $\gamma'$ trong $TM$. Vậy các trường này trùng nhau, và $Z$ là một trường trơn trên toàn bộ $TM$.
+Một đường cong $(x(t), y(t))$ là một đường cong tích phân của $Z$ khi và chỉ khi $\dot{x} = y$ và $\dot{y}^k = -\Gamma^k_{ij} y^i y^j$. Vậy các đường cong tích phân của $Z$ chính là các đường cong $\gamma'$ với các đường trắc địa $\gamma$ trong $U$. Cách mô tả này không dùng bản đồ nào. Giả sử hai bản đồ cho các trường $Z$ và $\tilde{Z}$, và cho $\gamma$ là một đường trắc địa với $\gamma'(0) = v$. Tại $v$, cả hai trường đều là vận tốc của đường cong $\gamma'$ trong $TM$. Vậy các trường này trùng nhau, và $Z$ là một trường trơn trên toàn bộ $TM$.
 
 Theo @thm:vff-fundamental-flows, trường $Z$ có một dòng trên một tập mở của $\mathbb{R} \times TM$, và dòng này trơn ở đó. Đường cong tích phân xuất phát từ $v$ xác định trên một khoảng mở lớn nhất $I_v$. Hình chiếu của nó xuống $M$ là $\gamma_v$. Điều này chứng minh 1 và 2.
 
@@ -53,9 +53,9 @@ Với phần 4, đặt $r = |v|$. Nếu $r = 0$, đường trắc địa là h�
 
 Dòng trong phần 2 là **dòng trắc địa** của $M$, và $Z$ là trường trắc địa. Vì các đường trắc địa có tốc độ không đổi, dòng này biến phân thớ tiếp xúc đơn vị $UM = \{v \in TM : |v| = 1\}$ thành chính nó. Nếu $M$ không compact, một đường trắc địa có thể dừng lại. Trong đĩa đơn vị mở với mêtric của $\mathbb{R}^2$, đường trắc địa từ $0$ với $|v| = 1$ là $tv$ với $I_v = (-1, 1)$. Chương 6 mô tả các đa tạp mà trên đó mỗi đường trắc địa xác định với mọi thời gian.
 
-## Các không gian mẫu
+## Các không gian mô hình
 
-::: proposition prop:rgeo-model-geodesics (Đường trắc địa của các không gian mẫu)
+::: proposition prop:rgeo-model-geodesics (Đường trắc địa của các không gian mô hình)
 Cho $p \in M$ và $v \in T_pM$ với $|v| = 1$. Đường trắc địa $\gamma_v$ là
 $$ p + tv \ \text{ trong } \mathbb{R}^n, \qquad \cos t \, p + \sin t \, v \ \text{ trong } S^n, \qquad \cosh t \, p + \sinh t \, v \ \text{ trong } \mathbb{H}^n , $$ {#eq:rgeo-models}
 với mọi $t \in \mathbb{R}$. Ở đây $S^n \subset \mathbb{R}^{n+1}$ là mặt cầu đơn vị, và $\mathbb{H}^n \subset \mathbb{R}^{n,1}$ là mặt hyperboloid của @def:rmet-hyperbolic-space. Vậy các đường trắc địa của $S^n$ và $\mathbb{H}^n$ chạy trong các thiết diện cắt bởi các mặt phẳng qua $0$.

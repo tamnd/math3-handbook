@@ -15,7 +15,7 @@ Cho $N$ là một đa tạp Riemann với liên thông $\bar{\nabla}$, và cho $
 ::: definition def:rcur-second-form (Dạng cơ bản thứ hai)
 **Dạng cơ bản thứ hai của một đa tạp con** là $\mathrm{II}(X, Y) = (\bar{\nabla}_X Y)^\perp$ với các trường tiếp xúc $X, Y$ của $M$. Vậy
 $$ \bar{\nabla}_X Y = \nabla_X Y + \mathrm{II}(X, Y) . $$ {#eq:rcur-second-form}
-**Vectơ độ cong trung bình** là vết của nó $\vec{H} = \sum_i \mathrm{II}(e_i, e_i)$ trong một cơ sở trực chuẩn của $T_pM$. Với một trường pháp tuyến $\nu$, đặt $S_\nu X = -(\bar{\nabla}_X \nu)^\top$.
+**Vectơ độ cong trung bình** là vết của dạng này, $\vec{H} = \sum_i \mathrm{II}(e_i, e_i)$ trong một cơ sở trực chuẩn của $T_pM$. Với một trường pháp tuyến $\nu$, đặt $S_\nu X = -(\bar{\nabla}_X \nu)^\top$.
 :::
 
 Theo @prop:lcc-submanifold, phần tiếp xúc trong @eq:rcur-second-form là liên thông Levi-Civita $\nabla$ của $M$. Dạng $\mathrm{II}$ là một tensor đối xứng. Thật vậy, $\mathrm{II}(X, Y) - \mathrm{II}(Y, X)$ là phần pháp tuyến của $\bar{\nabla}_X Y - \bar{\nabla}_Y X = [X, Y]$, và trường này tiếp xúc với $M$. Giá trị tại $p$ chỉ phụ thuộc vào $X_p$, và theo tính đối xứng, chỉ phụ thuộc vào $Y_p$. Từ $X \langle Y, \nu \rangle = 0$ ta được

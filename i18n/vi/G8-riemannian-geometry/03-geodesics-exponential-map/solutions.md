@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:rgeo-opening
 1. Đường đi có tốc độ không đổi và là một đường thẳng, nên $\gamma'' = 0$.
-2. Vectơ $c'' = 4\gamma''$ là pháp tuyến, nên $c$ thỏa mãn phương trình này. Đường cong $\gamma(t^2)$ thì không. Đạo hàm cấp hai của nó có phần tiếp xúc $2\gamma'(t^2)$.
+2. Vectơ $c'' = 4\gamma''$ vuông góc với mặt, nên $c$ thỏa mãn phương trình này. Đường cong $\gamma(t^2)$ thì không. Đạo hàm cấp hai của nó có phần tiếp xúc $2\gamma'(t^2)$.
 3. Gia tốc của một đường tròn có tốc độ không đổi hướng về tâm của nó. Với xích đạo, tâm này là tâm của mặt cầu, nên gia tốc vuông góc với mặt cầu. Với các đường tròn khác, gia tốc có một phần tiếp xúc.
 :::
 
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:rgeo-exp
-1. Với $|v| = \pi$. Cả đường tròn biến thành $-p$. Với $|v| < \pi$, đạo hàm có các hệ số $1$ và $\sin|v|/|v| > 0$.
+1. Với $|v| = \pi$. Cả đường tròn biến thành $-p$. Với $|v| < \pi$, đạo hàm có các thừa số $1$ và $\sin|v|/|v| > 0$.
 2. Cả $\varphi \circ \varphi$ và ánh xạ đồng nhất đều cố định $p$ và có đạo hàm $1$ tại đó. Vậy chúng bằng nhau theo @thm:rgeo-isometry-rigidity.
 3. Không. Một thành phần có số chiều $1$ là hoàn toàn trắc địa, nên nó là một đường trắc địa. Đường tròn này không phải là đường trắc địa.
 :::
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:rgeo-convex
 1. Các khoảng có độ dài không quá $\pi$. Một khoảng dài hơn chứa hai điểm đối nhau, và giữa hai điểm này có hai đường trắc địa ngắn nhất.
-2. Có. Quả cầu này là ảnh của một quả cầu bán kính $\frac14$ trong $\mathbb{R}^2$. Hai điểm của nó có các điểm nâng ở đó cách nhau một khoảng nhỏ hơn $\frac12 = \operatorname{inj}$, và đoạn thẳng giữa hai điểm nâng nằm trong quả cầu. Ảnh của đoạn thẳng này là đường trắc địa ngắn nhất duy nhất.
+2. Có. Hình cầu này là ảnh của một hình cầu bán kính $\frac14$ trong $\mathbb{R}^2$. Hai điểm của nó có các điểm nâng ở đó cách nhau một khoảng nhỏ hơn $\frac12 = \operatorname{inj}$, và đoạn thẳng giữa hai điểm nâng nằm trong hình cầu. Ảnh của đoạn thẳng này là đường trắc địa ngắn nhất duy nhất.
 3. Ta có $h(x) = \int_0^x \frac{d\tau}{1 - \tau^2} = \operatorname{artanh} x$.
 :::
 
@@ -90,7 +90,7 @@ Các đường trắc địa của $S^2 \times \mathbb{R}$ là $(\sigma(t), \alp
 1. Ánh xạ $(s, z) \mapsto (\rho \cos\frac{s}{\rho}, \rho \sin\frac{s}{\rho}, z)$ từ $\mathbb{R}^2$ đến mặt trụ là một phép đẳng cự địa phương. Hai điểm có cùng một ảnh khi và chỉ khi chúng khác nhau một bội của $(2\pi\rho, 0)$. Vậy $\exp_p$ là một vi phôi địa phương trên $T_pM$. Nó đơn ánh trên $B_{\pi\rho}(0)$, vì hiệu của hai vectơ ở đó ngắn hơn $2\pi\rho$. Các vectơ $(\pm\pi\rho, 0)$ cho cùng một điểm.
 2. Cho $\gamma$ có tốc độ $\ell$. Khi đó $|r'| \le \ell$, nên trong một thời gian bị chặn, $r$ luôn nằm trong một khoảng compact $J$. Các vectơ có độ dài $\ell$ trên $J \times S^1$ là một tập compact. Theo @prop:vff-escape, đường trắc địa xác định với mọi thời gian.
 
-Nhờ một phép quay, ta cho $\theta = 0$, và đặt $p = (r, 0)$ và $q = (r, \pi)$. Nửa đường tròn cho $d(p, q) \le \pi e^{-r}$. Giả sử $d(p, q) < \operatorname{inj}(p)$. Khi đó có đúng một đường trắc địa ngắn nhất từ $p$ đến $q$. Phép đẳng cự $\theta \mapsto -\theta$ cố định $p$ và $q$, nên nó biến đường trắc địa này thành chính nó với cùng thời gian. Vậy đường trắc địa gồm các điểm bất động. Nhưng tập các điểm bất động là hợp của hai đường $\theta = 0$ và $\theta = \pi$, và hai đường này không gặp nhau. Đây là một mâu thuẫn, nên $\operatorname{inj}(p) \le d(p, q) \le \pi e^{-r}$.
+Nhờ một phép quay, ta cho $\theta = 0$, và đặt $p = (r, 0)$ và $q = (r, \pi)$. Nửa đường tròn cho $d(p, q) \le \pi e^{-r}$. Giả sử $d(p, q) < \operatorname{inj}(p)$. Khi đó có đúng một đường trắc địa ngắn nhất từ $p$ đến $q$. Phép đẳng cự $\theta \mapsto -\theta$ cố định $p$ và $q$, nên nó biến đường trắc địa này thành chính nó, với cùng các thời điểm. Vậy đường trắc địa gồm các điểm bất động. Nhưng tập các điểm bất động là hợp của hai đường $\theta = 0$ và $\theta = \pi$, và hai đường này không gặp nhau. Đây là một mâu thuẫn, nên $\operatorname{inj}(p) \le d(p, q) \le \pi e^{-r}$.
 :::
 
 ::: solution exr:rgeo-reparametrize
@@ -110,7 +110,7 @@ Với $c' = (-\sin t, \cos t)$, đây là $\lambda c'$ với $\lambda = -\cot t$
 
 ::: solution exr:rgeo-nearest
 1. Theo @thm:rgeo-locally-shortest, có một đường trắc địa từ $p$ đến $q$ có độ dài $d(p, q)$. Mỗi đường cong từ $p$ đến một điểm $q'$ của $S$ có độ dài ít nhất là $d(p, q') \ge d(p, q)$. Vậy đường trắc địa này là một đường cong ngắn nhất từ đa tạp con $\{p\}$ đến $S$. Theo @cor:rgeo-perpendicular, nó vuông góc với $S$.
-2. Bình phương khoảng cách từ $(0, 1)$ đến $(x, x^2)$ là $x^2 + (x^2 - 1)^2 = x^4 - x^2 + 1$. Đạo hàm $4x^3 - 2x$ của nó bằng $0$ tại $x = 0$ và $x = \pm\frac{1}{\sqrt2}$. Các giá trị là $1$ và $\frac34$. Vậy các điểm gần nhất là $(\pm\frac{1}{\sqrt2}, \frac12)$, cách một khoảng $\frac{\sqrt3}{2}$. Cả ba không điểm đều cho các đường thẳng gặp parabol theo góc vuông. Đường thẳng đến $(0, 0)$ cũng vậy, nhưng nó không ngắn nhất.
+2. Bình phương khoảng cách từ $(0, 1)$ đến $(x, x^2)$ là $x^2 + (x^2 - 1)^2 = x^4 - x^2 + 1$. Đạo hàm $4x^3 - 2x$ của nó bằng $0$ tại $x = 0$ và $x = \pm\frac{1}{\sqrt2}$. Các giá trị là $1$ và $\frac34$. Vậy các điểm gần nhất là $(\pm\frac{1}{\sqrt2}, \frac12)$, ở khoảng cách $\frac{\sqrt3}{2}$. Cả ba không điểm đều cho các đường thẳng gặp parabol theo góc vuông. Đường thẳng đến $(0, 0)$ cũng vậy, nhưng nó không ngắn nhất.
 :::
 
 ::: solution exr:rgeo-one-parameter
