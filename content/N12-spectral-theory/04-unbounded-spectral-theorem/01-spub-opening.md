@@ -18,7 +18,7 @@ Functions of $A$ come for free. For a bounded Borel function $f$ on $[0, \infty)
 $$ f(A) = \mathcal{F}^{-1} M_{f(4\pi^2 \xi^2)} \mathcal{F} . $$
 With $f(\lambda) = e^{-t\lambda}$ this is the multiplier $e^{-4\pi^2 t \xi^2}$ of the heat equation (@thm:fpde-heat), so $e^{-tA} u$ is the convolution of $u$ with the heat kernel of @def:fpde-heat-kernel. With $f(\lambda) = e^{-it\lambda}$ it is the multiplier $e^{-4\pi^2 i t \xi^2}$ that solves the Schrödinger equation (@thm:fpde-schrodinger). Both families are functions of one self-adjoint operator.
 
-Two questions remain. Does every self-adjoint operator have a projection-valued measure as in @eq:spub-laplacian-projections, when there is no Fourier transform at hand? And how are $f(A)$ and its domain defined for an unbounded $f$, such as $f(\lambda) = \lambda$ itself? Section 4.2 answers the second question for every projection-valued measure, and Section 4.3 answers the first.
+Two questions remain. Does every self-adjoint operator have a projection-valued measure as in @eq:spub-laplacian-projections, when there is no Fourier transform at hand? And how are $f(A)$ and its domain defined for an unbounded $f$, such as $f(\lambda) = \lambda$ itself? @sec:spub-integrals answers the second question for every projection-valued measure, and @sec:spub-theorem answers the first.
 
 ::: check chk:spub-opening
 1. Find $\lVert A u_a \rVert^2 / \lVert u_a \rVert^2$ for $u_a(x) = e^{-\pi a^2 x^2}$, using $\hat u_a(\xi) = a^{-1} e^{-\pi \xi^2 / a^2}$.

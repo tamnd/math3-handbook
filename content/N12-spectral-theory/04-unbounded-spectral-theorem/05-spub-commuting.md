@@ -24,7 +24,7 @@ $$ (Q P - P Q) u = -i x u' + i (x u)' = i u , $$
 the relation behind @thm:uncp-heisenberg. They do not commute strongly either. Let $E_1 = E_Q([0, 1]) = M_{\chi_{[0, 1]}}$ and $E_2 = E_P([-2\pi, 2\pi])$, the multiplier $\chi_{[-1, 1]}(\xi)$ (@ex:spub-momentum). If $E_1$ and $E_2$ commuted, $E_1 E_2$ would be the projection onto $\operatorname{ran} E_1 \cap \operatorname{ran} E_2$. A function $u$ in this intersection vanishes outside $[0, 1]$, and $u(x) = \int_{-1}^1 \hat u(\xi) e^{2\pi i x \xi} \, d\xi$ extends to an entire function of $x$, by differentiation under the integral. An entire function that vanishes on $(1, 2)$ is $0$, so $E_1 E_2 = 0$, and $E_2 E_1 = (E_1 E_2)^* = 0$ too. But $u(x) = \int_{-1}^1 e^{2\pi i x \xi} \, d\xi = \frac{\sin 2\pi x}{\pi x}$ lies in $\operatorname{ran} E_2$ and $E_1 u \ne 0$, since $u(0) = 2$. So $E_1$ and $E_2$ do not commute.
 :::
 
-Commuting families have a joint projection-valued measure on $\mathbb{R}^n$, defined as in @def:spbd-pvm with the Borel sets of $\mathbb{R}^n$. Recall $h(t) = t / \sqrt{1 + t^2}$ and its inverse $\tilde h$ from Section 4.4.
+Commuting families have a joint projection-valued measure on $\mathbb{R}^n$, defined as in @def:spbd-pvm with the Borel sets of $\mathbb{R}^n$. Recall $h(t) = t / \sqrt{1 + t^2}$ and its inverse $\tilde h$ from @sec:spub-multiplication.
 
 ::: theorem thm:spub-joint (Joint spectral theorem)
 Let $A_1, \dots, A_n$ be self-adjoint operators that commute strongly in pairs.

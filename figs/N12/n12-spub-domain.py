@@ -1,0 +1,69 @@
+"""N12, Chapter 4, fig:spub-domain. A vector in the domain of A and a vector outside it.
+
+For A = -d^2/dx^2 on the line, unit vectors x and y with spectral densities
+mu_x: exp(-lambda/(2 pi)) / (pi sqrt(2 lambda)), the normalized measure of the Gaussian exp(-pi x^2), and
+mu_y: (3/2) (1 + lambda)^{-5/2}.
+(a) The two densities on [0, 40]. (b) The partial integrals of lambda^2 against them on [0, 400]. For x the integral
+converges to 3 pi^2, so x is in D(A); for y it is 3 sqrt(1 + L) + 6/sqrt(1 + L) - (1 + L)^{-3/2} - 8, which grows like
+3 sqrt(L), so y is not in D(A). The program checks the masses, the limit 3 pi^2 and the closed form for y.
+"""
+
+import math
+
+import numpy as np
+
+from mhb.figlib import FULL, figure
+
+
+def dens_x(lam):
+    return np.exp(-lam / (2 * math.pi)) / (math.pi * np.sqrt(2 * lam))
+
+
+def dens_y(lam):
+    return 1.5 * (1 + lam) ** -2.5
+
+
+def partial_y(cap):
+    w = 1 + cap
+    return 3 * math.sqrt(w) + 6 / math.sqrt(w) - w ** -1.5 - 8
+
+
+S = np.linspace(0, 40, 400001)          # lambda = s^2 removes the singularity of dens_x at 0
+mass_x = np.trapezoid(2 * S * dens_x(np.maximum(S * S, 1e-300)), S)
+assert abs(mass_x - 1) < 1e-8, mass_x
+LAM = np.linspace(0, 2000, 2000001)
+assert abs(np.trapezoid(dens_y(LAM), LAM) - (1 - 2001 ** -1.5)) < 1e-8
+GRID = np.linspace(0, 400, 1001)
+FINE = np.linspace(0, 400, 400001)
+GX = FINE ** 1.5 * np.exp(-FINE / (2 * math.pi)) / (math.pi * math.sqrt(2))
+GY = FINE ** 2 * dens_y(FINE)
+cum_x = np.concatenate([[0], np.cumsum(np.diff(FINE) * 0.5 * (GX[1:] + GX[:-1]))])
+cum_y = np.concatenate([[0], np.cumsum(np.diff(FINE) * 0.5 * (GY[1:] + GY[:-1]))])
+assert abs(cum_x[-1] - 3 * math.pi ** 2) < 1e-6, cum_x[-1]
+assert abs(cum_y[-1] - partial_y(400)) < 1e-6, (cum_y[-1], partial_y(400))
+PX = np.interp(GRID, FINE, cum_x)
+PY = np.array([partial_y(c) for c in GRID])
+YMAX = 60.0
+assert PX.max() < YMAX and PY.max() < YMAX
+
+ALT = ("Two panels. Left: two decreasing densities on [0, 40]; the density of x has a spike at 0 and decays "
+       "exponentially, the density of y starts at 1.5 and decays like a power. Right: the partial integrals of "
+       "lambda squared up to 400. The curve for x levels off at 3 pi^2, about 29.6, marked by a dashed line; the "
+       "curve for y keeps rising like a square root.")
+
+
+@figure("n12-spub-domain", size=(FULL, 1.9), panels=2, aspect="auto", share=False, alt=ALT)
+def domain(a, b):
+    a.axes(0, 40, 0, 1.6, xlabel=r"\lambda", ylabel="", xticks=[10, 20, 30, 40], yticks=[0.5, 1, 1.5])
+    a.function(dens_x, 0.03, 40, n=400, ymax=1.6, color="accent")
+    a.function(dens_y, 0, 40, n=300, ymax=1.6, color="ink", width=0.8)
+    a.label((2.0, float(dens_x(2.0))), "x", pos="above right", size="footnotesize", color="accent")
+    a.label((0.5, float(dens_y(0.5))), "y", pos="right", size="footnotesize")
+    b.axes(0, 400, 0, YMAX, xlabel=r"\Lambda", ylabel="", xticks=[100, 200, 300, 400], yticks=[20, 40])
+    b.path([(0, 3 * math.pi ** 2), (400, 3 * math.pi ** 2)], color="muted", width=0.5, dash="dashed")
+    b.curve(list(zip(GRID, PX)), color="accent")
+    b.curve(list(zip(GRID, PY)), color="ink", width=0.8)
+    b.label((300, 3 * math.pi ** 2), "x", pos="above", size="footnotesize", color="accent")
+    b.label((330, partial_y(330)), "y", pos="above left", size="footnotesize")
+    a.caption = "the densities"
+    b.caption = r"$\int_0^\Lambda \lambda^2 \, d\mu$"

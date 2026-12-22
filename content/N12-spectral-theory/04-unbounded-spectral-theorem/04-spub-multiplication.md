@@ -19,7 +19,7 @@ $$ E_{M_g}(\Omega) = M_{\chi_\Omega \circ g} , \qquad f(M_g) = M_{f \circ g} $$
 for every Borel $f$, on the maximal domain. Indeed $G(\Omega) = M_{\chi_\Omega \circ g}$ is a projection-valued measure, by dominated convergence in $L^2(X, \mu)$, and $\int f \, dG = M_{f \circ g}$ for simple $f$, hence for bounded $f$ by uniform limits. The spectral measure of $u$ is $\mu^G_u(\Omega) = \int_{g^{-1}(\Omega)} |u|^2 \, d\mu$, so $\int |f|^2 \, d\mu^G_u = \int |f \circ g|^2 |u|^2 \, d\mu$, and the domain of $\int f \, dG$ is the maximal domain of $M_{f \circ g}$. On it the truncations $(f_n \circ g) u$ tend to $(f \circ g) u$ in $L^2$ by dominated convergence. With $f(\lambda) = \lambda$ this gives $\int \lambda \, dG = M_g$, so $G = E_{M_g}$ by uniqueness.
 :::
 
-With @eq:spub-unitary-invariance this is the calculus of Section 4.1: by @eq:spub-laplacian-line, $f(-\frac{d^2}{dx^2}) = \mathcal{F}^{-1} M_{f(4\pi^2 \xi^2)} \mathcal{F}$ for every Borel $f$. The same holds for the momentum.
+With @eq:spub-unitary-invariance this is the calculus of @sec:spub-opening: by @eq:spub-laplacian-line, $f(-\frac{d^2}{dx^2}) = \mathcal{F}^{-1} M_{f(4\pi^2 \xi^2)} \mathcal{F}$ for every Borel $f$. The same holds for the momentum.
 
 ::: example ex:spub-momentum (Spectral projections of the momentum)
 Let $P = -i \frac{d}{dx}$ on $H^1(\mathbb{R})$. By Section 2.4, $P = \mathcal{F}^{-1} M_{2\pi\xi} \mathcal{F}$, so

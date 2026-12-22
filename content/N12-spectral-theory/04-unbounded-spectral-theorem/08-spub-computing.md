@@ -31,7 +31,7 @@ $$ (1 + 4\pi t)^{-1/2} e^{-\pi L^2 / (4 (1 + 4\pi t))} . $$
 The sampling adds a second error, from the frequencies $|\xi| \ge \frac{N}{2L}$ that the grid cannot hold, of the order of $\hat u(\frac{N}{2L}) = e^{-\pi N^2/(4L^2)}$. With $N = 512$ and $L \le 40$ it is below $10^{-80}$. At $t = 1$ the image error is about $8 \times 10^{-4}$ for $L = 10$ and $2 \times 10^{-11}$ for $L = 20$, and for $L = 40$ only rounding remains (@fig:spub-computing). The tests check that the error is below $10^{-10}$ for $L = 40$, $N = 512$ and $t \le 1$.
 
 ::: figure fig:spub-computing {fig=n12-spub-computing width=0.95}
-The error of $e^{t\Delta} u$ for $u = e^{-\pi x^2}$, computed by @alg:spub-fft-calculus with $N = 512$ points, against the exact solution, on a $\log_{10}$ scale. (a) The largest error over the grid for $0 \le t \le 1$ on boxes of length $L = 10$, $20$ and $40$, with the image error of @eq:spub-periodization dashed. (b) The error over the box at $t = 1$: it comes from the edges, where the images enter.
+The error of $e^{t\Delta} u$ for $u = e^{-\pi x^2}$, computed by @alg:spub-fft-calculus with $N = 512$ points, against the exact solution, on a $\log_{10}$ scale. (a) The largest error over the grid for $0 \le t \le 1$ on boxes of length $L = 10$, $20$ and $40$, with the image error of @eq:spub-periodization dashed. (b) The error over the box of length $L = 10$ at $t = 1$: it comes from the edges, where the images enter.
 :::
 
 ## The spectral measure on the grid

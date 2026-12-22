@@ -47,6 +47,7 @@ Every $u \in L^2(0, \infty)$ is a superposition of these functions, $u(x) = \sqr
 ## The oscillator
 
 ::: proposition prop:spub-oscillator (The oscillator)
+<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 Let $H = -\frac{d^2}{dx^2} + 4\pi^2 x^2$ on $\mathcal{S}(\mathbb{R})$, and let $e_n$ be the normalized Hermite functions of @thm:plch-hermite-basis. Then $H$ is essentially self-adjoint, and its closure $\bar H$ has the eigenvectors $e_n$ with the eigenvalues $\lambda_n = 2\pi(2n + 1)$. Its spectrum is pure point,
 $$ \sigma(\bar H) = \{ 2\pi(2n + 1) : n \ge 0 \} , \qquad f(\bar H) u = \sum_{n \ge 0} f(\lambda_n) \langle e_n, u \rangle e_n , $$
 with $D(f(\bar H)) = \{ u : \sum |f(\lambda_n)|^2 |\langle e_n, u \rangle|^2 < \infty \}$.
@@ -59,7 +60,7 @@ $H$ is symmetric on $\mathcal{S}(\mathbb{R})$, by two integrations by parts, and
 The spectral measure of $u$ is $\sum_n |\langle e_n, u \rangle|^2 \delta_{\lambda_n}$. For the Gaussian $u = e^{-\pi x^2} = 2^{-1/4} e_0$ it is the single atom $2^{-1/2} \delta_{2\pi}$, while for $-\frac{d^2}{dx^2}$ the same $u$ has the spread-out measure of @eq:spub-gaussian-density. @fig:spub-oscillator shows the levels. The operator $-\frac{d^2}{dx^2} + x^2$ of @ex:sadj-oscillator is $(2\pi)^{-1}$ times $\bar H$ after the change of scale $x \mapsto x / \sqrt{2\pi}$, with eigenvalues $2n + 1$.
 
 ::: figure fig:spub-oscillator {fig=n12-spub-oscillator width=0.8}
-The oscillator $-\frac{d^2}{dx^2} + 4\pi^2 x^2$. The potential $4\pi^2 x^2$, the levels $2\pi(2n + 1)$ for $n = 0, \dots, 4$, and on each level the Hermite function $e_n$, drawn to scale. The levels are equally spaced, $4\pi$ apart.
+The oscillator $-\frac{d^2}{dx^2} + 4\pi^2 x^2$. The potential $4\pi^2 x^2$, the levels $2\pi(2n + 1)$ for $n = 0, \dots, 4$, and on each level the Hermite function $e_n$, with its amplitude enlarged four times. The levels are equally spaced, $4\pi$ apart.
 :::
 
 ::: check chk:spub-examples

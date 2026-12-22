@@ -1630,8 +1630,8 @@ symbols:
         scope: N7/11-banach-algebras
       - scope: T2/04-ramification
         meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
-      - scope: N12/03-bounded-spectral-theorem
-        meaning: the Borel functional calculus of A applied to f
+      - scope: N12
+        meaning: the Borel functional calculus of a normal or self-adjoint operator A applied to f
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -2689,7 +2689,7 @@ symbols:
         meaning: the energy of the Allen-Cahn equation, as E(u)
       - scope: N11/12-elliptic-systems
         meaning: the scaled energy r^(2-n) times the integral of |grad u|^2 over the ball B_r(x), as E(x, r)
-      - scope: N12/03-bounded-spectral-theorem
+      - scope: N12
         meaning: the spectral projection E(Omega) of a Borel set Omega
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
@@ -12843,4 +12843,17 @@ symbols:
     volume: N12
   - latex: 'J_N'
     meaning: the N x N Jacobi matrix of N steps of the Lanczos process
+    volume: N12
+  # N12 Spectral Theory, Chapter 4
+  - latex: 'D_f'
+    meaning: the domain of the integral of a Borel function f against a projection-valued measure
+    volume: N12
+  - latex: 'A_D'
+    meaning: the Dirichlet operator -d^2/dx^2 on the half-line, with u(0) = 0
+    volume: N12
+  - latex: 'A_{\mathrm{per}}'
+    meaning: the periodic operator -d^2/dx^2 on [0, 1]
+    volume: N12
+  - latex: 'A_L'
+    meaning: the operator -d^2/dx^2 on a periodic box of length L
     volume: N12

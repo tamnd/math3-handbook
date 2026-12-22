@@ -35,11 +35,11 @@ Part 4 is @exr:spub-integral-rules.
 The inclusions of part 4 can be strict. If $f(\lambda) = \lambda$ and $g(\lambda) = -\lambda$, then $f + g = 0$ and $I(f + g) = I$ is defined everywhere, while $I(f) + I(g)$ is defined only on $D_f$. The domain $D_f$ is decided by the tail of $\mu_x$ alone. Two vectors whose spectral measures have the same total mass may lie on different sides of it (@fig:spub-domain).
 
 ::: figure fig:spub-domain {fig=n12-spub-domain width=0.95}
-Two unit vectors $x$ and $y$ for the operator $A = \int \lambda \, dE$ of Section 4.1. (a) The densities of $\mu_x$, proportional to $e^{-\lambda/2\pi} \lambda^{-1/2}$, and of $\mu_y$, proportional to $(1 + \lambda)^{-5/2}$. (b) The partial integrals $\int_0^\Lambda \lambda^2 \, d\mu$. For $x$ they converge, so $x \in D(A)$. For $y$ they grow like $\Lambda^{1/2}$, so $y \notin D(A)$.
+Two unit vectors $x$ and $y$ for the operator $A = \int \lambda \, dE$ of @sec:spub-opening. (a) The densities of $\mu_x$, proportional to $e^{-\lambda/2\pi} \lambda^{-1/2}$, and of $\mu_y$, proportional to $(1 + \lambda)^{-5/2}$. (b) The partial integrals $\int_0^\Lambda \lambda^2 \, d\mu$. For $x$ they converge, so $x \in D(A)$. For $y$ they grow like $\Lambda^{1/2}$, so $y \notin D(A)$.
 :::
 
 ::: pitfall
-The formula $\langle y, I(f) x \rangle = \int f \, d\mu_{y, x}$ for the complex measure $\mu_{y, x}(\Omega) = \langle y, E(\Omega) x \rangle$ holds for $x \in D_f$ and every $y$ (@exr:spub-integral-rules), but it does not define $I(f) x$ for other $x$. If $x \notin D_f$, the integral may still exist for many $y$. For $E$ of Section 4.1 and $f(\lambda) = \lambda$, take $\hat x(\xi) = (1 + \xi^2)^{-1}$, which is not in $D_f$, and any $y$ with $\hat y$ of compact support.
+The formula $\langle y, I(f) x \rangle = \int f \, d\mu_{y, x}$ for the complex measure $\mu_{y, x}(\Omega) = \langle y, E(\Omega) x \rangle$ holds for $x \in D_f$ and every $y$ (@exr:spub-integral-rules), but it does not define $I(f) x$ for other $x$. If $x \notin D_f$, the integral may still exist for many $y$. For $E$ of @sec:spub-opening and $f(\lambda) = \lambda$, take $\hat x(\xi) = (1 + \xi^2)^{-1}$, which is not in $D_f$, and any $y$ with $\hat y$ of compact support.
 :::
 
 ::: check chk:spub-integrals

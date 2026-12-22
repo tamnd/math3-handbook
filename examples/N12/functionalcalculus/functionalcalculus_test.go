@@ -147,7 +147,7 @@ func TestSpectralMeasureOfGaussian(t *testing.T) {
 	cdf := weights[0]
 	for k := 1; k <= 100; k++ {
 		lam := atoms[k]
-		est := 2 * weights[k] / (c * (float64(k)+0.5) * (float64(k)+0.5) - c*(float64(k)-0.5)*(float64(k)-0.5))
+		est := 2 * weights[k] / (c*(float64(k)+0.5)*(float64(k)+0.5) - c*(float64(k)-0.5)*(float64(k)-0.5))
 		exact := math.Exp(-lam/(2*math.Pi)) / (2 * math.Pi * math.Sqrt(lam))
 		if k <= 40 {
 			maxDensity = math.Max(maxDensity, math.Abs(est-exact)/exact)
