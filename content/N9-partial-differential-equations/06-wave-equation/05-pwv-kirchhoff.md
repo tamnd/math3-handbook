@@ -91,7 +91,7 @@ func Kirchhoff(g func(Point) float64, grad func(Point) Point,
 }
 ```
 
-For the plane wave $\cos(x \cdot e - t)$ with $e = \frac13 (1, 2, 2)$ at $x = (0.3, -0.2, 0.5)$ and $t = 2$, the rule with $m = 12$ has an error below $10^{-9}$. For the sound of @ex:pwv-sound the integrand jumps, and the rule is slow. At $x = (0, 0, 5)$ and $t = 5$ the rule with $m = 400$ gives SOUNDVAL, with the exact value $0.05$.
+For the plane wave $\cos(x \cdot e - t)$ with $e = \frac13 (1, 2, 2)$ at $x = (0.3, -0.2, 0.5)$ and $t = 2$, the rule with $m = 12$ has an error below $10^{-9}$. For the sound of @ex:pwv-sound the integrand jumps, and the rule is slow. At $x = (0, 0, 5)$ and $t = 5$ the rule with $m = 400$ gives $0.0489$ instead of $0.05$.
 
 ::: check chk:pwv-kirchhoff
 1. Use @eq:pwv-kirchhoff for $g = 0$ and $h(x) = |x|^2$. Check the equation and the data.

@@ -7,8 +7,8 @@ import (
 	"github.com/tamnd/math3-handbook/examples/N9/laplace"
 )
 
-func zero(Point) float64   { return 0 }
-func noGrad(Point) Point   { return Point{} }
+func zero(Point) float64        { return 0 }
+func noGrad(Point) Point        { return Point{} }
 func near(a, b, e float64) bool { return math.Abs(a-b) <= e }
 
 func norm2(p Point) float64 { return p[0]*p[0] + p[1]*p[1] + p[2]*p[2] }
@@ -57,8 +57,8 @@ func TestSoundFromBall(t *testing.T) {
 	x := Point{0, 0, 5}
 	u := Kirchhoff(zero, noGrad, ball, x, 5, 400)
 	t.Logf("m = 400, t = 5: %.6f", u)
-	if !near(u, 0.05, 1e-3) {
-		t.Errorf("u = %g, want 0.05", u)
+	if !near(u, 0.0489, 5e-5) {
+		t.Errorf("u = %g, want 0.0489, with the exact value 0.05", u)
 	}
 	for _, s := range []float64{4.5, 5.5} {
 		want := (1 - (5-s)*(5-s)) / 20
@@ -190,7 +190,7 @@ func TestOrder(t *testing.T) {
 	last := 0.0
 	for _, n := range []int{20, 40, 80, 160} {
 		half, one := errorAt(0.5, n), errorAt(1, n)
-		t.Logf("N = %d: lambda 1/2: %.3e, order %.3f; lambda 1: %.1e", n, half, math.Log2(last/half), one)
+		t.Logf("N = %d: lambda 1/2: %.3e, ratio %.3f; lambda 1: %.1e", n, half, last/half, one)
 		if one > 1e-13 {
 			t.Errorf("N = %d: error %g for lambda = 1", n, one)
 		}
