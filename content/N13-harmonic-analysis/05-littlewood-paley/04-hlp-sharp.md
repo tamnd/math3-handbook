@@ -4,7 +4,7 @@ title: Sharp cuts
 
 On the line we can also divide the frequencies without overlap. For an interval $I \subset \mathbb{R}$ let $S_I$ be the operator with the symbol $1_I$. For $I$ with the end points $a < b$ the modulation $M_a f(x) = e^{2\pi i a x} f(x)$ and the Hilbert transform give, as in @eq:hht-modulation,
 $$ S_I = \frac i2 \big( M_a H M_{-a} - M_b H M_{-b} \big) . $$ {#eq:hlp-interval}
-By @thm:hht-riesz the right side is a bounded operator on $L^p(\mathbb{R})$ for $1 < p < \infty$, and it defines $S_I$ there. For one interval this is all we need. For a list of intervals we need one bound for the whole list. The factors $M_a$ change neither $|f|$ nor $|Hf|$, so all intervals lead to the same operator $H$.
+By @thm:hht-riesz the right side is a bounded operator on $L^p(\mathbb{R})$ for $1 < p < \infty$, and it defines $S_I$ there. For a list of intervals we need one bound for the whole list. The factors $M_a$ change neither $|f|$ nor $|Hf|$, so all intervals lead to the same operator $H$.
 
 ::: lemma lem:hlp-intervals (A list of intervals) {lean="none: new; Mathlib has no bound for the Hilbert transform on Lp"}
 Let $1 < p < \infty$. There is $C_p$ such that for all bounded intervals $I_1, \dots, I_N$ and all $f_1, \dots, f_N \in L^p(\mathbb{R})$
@@ -41,7 +41,7 @@ In @thm:hlp-sharp the intervals grow like powers of $2$. What happens for other 
 ::: remark rem:hlp-rubio (Arbitrary intervals)
 Let $I_1, I_2, \dots$ be any disjoint intervals of $\mathbb{R}$, and let $2 \le p < \infty$. The theorem of Rubio de Francia says that
 $$ \Big\lVert \Big( \sum_j |S_{I_j} f|^2 \Big)^{1/2} \Big\rVert_p \le C_p \lVert f \rVert_p \qquad (f \in L^p(\mathbb{R})) $$ {#eq:hlp-rubio}
-with a constant that does not depend on the intervals [@rubiodefrancia1985]. For $p = 2$ this is Plancherel's theorem. For $1 < p < 2$ it is false, and the intervals $[j, j + 1)$ show it. For these intervals @exr:hlp-arbitrary-intervals proves @eq:hlp-rubio for $p \ge 2$ and gives the counterexample for $p < 2$.
+with a constant that does not depend on the intervals [@rubiodefrancia1985]. For $p = 2$ this is Plancherel's theorem. For $1 < p < 2$ it is false. @exr:hlp-arbitrary-intervals treats the intervals $[j, j + 1)$: it proves @eq:hlp-rubio for $p \ge 2$ and gives a counterexample for $p < 2$.
 :::
 
 ::: check chk:hlp-sharp

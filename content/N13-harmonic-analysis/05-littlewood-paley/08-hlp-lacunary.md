@@ -6,7 +6,7 @@ Chapter 3 showed that the partial sums $S_N f$ of a Fourier series converge to $
 
 First we need the square function on the circle. Let $f \in L^1(\mathbb{T})$ have the Fourier coefficients $c_k$. For $j \ge 0$ let
 $$ \Delta_j f = \sum_{k \in \mathbb{Z}} \hat\psi(2^{-j} k) \, c_k \, e_k , \qquad V_j f = \sum_{k \in \mathbb{Z}} \hat\Phi(2^{-j} k) \, c_k \, e_k . $$ {#eq:hlp-circle-pieces}
-These sums are finite, and $V_j f = c_0 + \sum_{0 \le i \le j} \Delta_i f$ by @eq:hlp-telescope. We can see $f$ as a function on $\mathbb{R}$ with period $1$. The integral $\int_{\mathbb{R}} f(x - y) \, \psi_{2^{-j}}(y) \, dy$ converges absolutely, because $f$ is integrable over each period and $\psi$ decays fast. By Fubini's theorem its Fourier coefficients are $\hat\psi(2^{-j} k) c_k$. So $\Delta_j f = f * \psi_{2^{-j}}$ and $V_j f = f * \Phi_{2^{-j}}$ with convolutions on $\mathbb{R}$, and the kernels on the circle are the kernels of the line made periodic.
+These sums are finite, and $V_j f = c_0 + \sum_{0 \le i \le j} \Delta_i f$ by @eq:hlp-telescope. We see $f$ as a function on $\mathbb{R}$ with period $1$. The integral $\int_{\mathbb{R}} f(x - y) \, \psi_{2^{-j}}(y) \, dy$ converges absolutely, because $\psi$ decays fast, and by Fubini's theorem its Fourier coefficients are $\hat\psi(2^{-j} k) c_k$. So $\Delta_j f = f * \psi_{2^{-j}}$ and $V_j f = f * \Phi_{2^{-j}}$ with convolutions on $\mathbb{R}$. On the circle the kernels are those of the line made periodic.
 
 ::: lemma lem:hlp-circle (Square function on the circle) {lean="none: new; Mathlib has no Littlewood-Paley decomposition"}
 Let $1 < p < \infty$. There is an absolute constant $C$ with
@@ -47,10 +47,10 @@ Let $G = \big( \sum_{j \ge 0} |V_j f - S_{2^j} f|^2 \big)^{1/2}$. By @eq:hlp-cir
 
 *The smooth sums.* By @thm:hmx-majorant $|V_j f| \le C Mf$, where $Mf$ is the maximal function on $\mathbb{R}$ of the function of period $1$. For $0 < x < 1$ an interval with the center $x$ and the radius $r \le 1$ lies in $(-1, 2)$. For $r > 1$ it meets at most $2r + 2 \le 4r$ periods, so the mean of $|f|$ over it is at most $2 \lVert f \rVert_1$. So $Mf \le M(f 1_{(-1, 2)}) + 2 \lVert f \rVert_1$ on $(0, 1)$, and the maximal theorem gives $\lVert Mf \rVert_{L^p(0,1)} \le C_p \lVert f \rVert_p$. Hence
 $$ \sup_{j \ge 0} |S_{2^j} f| \le \sup_{j \ge 0} |V_j f| + G \le C Mf + G , $$
-which proves @eq:hlp-lacunary. For trigonometric polynomials $S_{2^j} h = h$ for large $j$. They are dense in $L^p(\mathbb{T})$, so @prop:hht-maximal-principle gives the convergence almost everywhere.
+which proves @eq:hlp-lacunary. For trigonometric polynomials $S_{2^j} h = h$ for large $j$. They are dense, so @prop:hht-maximal-principle gives the convergence almost everywhere.
 :::
 
-The theorem allows a null set of points without convergence, and @fig:hlp-lacunary shows a function that has such a point.
+@fig:hlp-lacunary shows a function with one point without convergence.
 
 ::: figure fig:hlp-lacunary {fig=n13-hlp-lacunary width=0.95}
 The function $f(x) = -\log |2 \sin \pi x| = \sum_{k \ge 1} \frac{\cos 2\pi k x}{k}$, dashed, and its partial sums $S_4 f$, $S_{16} f$ and $S_{64} f$. At the singular point $0$ they have the values $2.0833$, $3.3807$ and $4.7439$ and grow without bound. At every other point they converge to $f$.
@@ -58,13 +58,13 @@ The function $f(x) = -\log |2 \sin \pi x| = \sum_{k \ge 1} \frac{\cos 2\pi k x}{
 
 ## Lacunary series
 
-So far we took partial sums at the powers of $2$. Now we take a series whose frequencies grow like powers.
+Now we take a series whose frequencies grow like powers.
 
 ::: definition def:hlp-lacunary-sequence (Lacunary sequence) {lean="none: Mathlib has no name for these sequences"}
 A sequence $k_1 < k_2 < \cdots$ of positive integers is a **lacunary sequence** if there is $q > 1$ with $k_{j+1} \ge q \, k_j$ for all $j$.
 :::
 
-The powers of $2$ and the Fibonacci numbers are lacunary, and the squares are not. For $f_N = \sum_{j \le N} e_{2^j}$ we found that the norms in $L^4$ and $L^2$ are comparable. This holds for all exponents, as for the Rademacher functions.
+The powers of $2$ and the Fibonacci numbers are lacunary, and the squares are not. Sums with lacunary frequencies have comparable norms in all $L^p$, as sums of Rademacher functions do.
 
 ::: proposition prop:hlp-lacunary-series (Lacunary series) {lean="none: new; Mathlib has no Littlewood-Paley decomposition"}
 Let $q > 1$ and $0 < p < \infty$. There are $c, C > 0$ that depend only on $p$ and $q$ such that for all finite sums $f = \sum_j a_j e_{k_j}$ with $k_{j+1} \ge q \, k_j$ for all $j$

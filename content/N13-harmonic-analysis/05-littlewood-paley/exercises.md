@@ -23,7 +23,7 @@ Let $a_1, \dots, a_N$ be real, $F = \sum_j a_j r_j$ and $\sigma^2 = \sum_j a_j^2
 :::
 
 ::: exercise exr:hlp-marcinkiewicz-zygmund {level=2}
-Prove @prop:hlp-marcinkiewicz-zygmund. Apply Khinchin's inequality at each point of the space, and integrate over the point and over $t$.
+Prove @prop:hlp-marcinkiewicz-zygmund.
 :::
 
 ::: exercise exr:hlp-dual-square {level=2}
@@ -39,7 +39,7 @@ Let $s > \frac n2$ and $f \in H^s(\mathbb{R}^n)$. Prove with the pieces that $\l
 :::
 
 ::: exercise exr:hlp-fs-small-p {level=3}
-Prove @eq:hlp-fs-weak, and then the case $1 < p < r$ of @thm:hlp-fefferman-stein. Follow the plan in the proof of the theorem.
+Prove @eq:hlp-fs-weak, and then the case $1 < p < r$ of @thm:hlp-fefferman-stein.
 :::
 
 ::: exercise exr:hlp-fs-one {level=3}
@@ -83,4 +83,4 @@ For $u = 0$ this is @eq:hlp-fourth-moment. Why does the induction need all $u$?
 
 - Explain to a friend why $\lVert Sf \rVert_p$ does not change if we change the signs of some pieces, and why this says something about $f$.
 - Discuss: which proofs of this chapter use the Hilbert space $\ell^2$ in an essential way, and which would work with $\ell^r$?
-- Project: record a short sound, compute its pieces, and listen to each of them. Which pieces can you remove without a change that you hear?
+- Project: record a short sound, compute its pieces, and listen to each of them.

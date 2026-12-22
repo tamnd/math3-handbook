@@ -40,7 +40,7 @@ Let $f \in L^p(\mathbb{R}^n)$ with $1 \le p \le \infty$.
 $$ |f * \Phi_t(x) - f(x)| \le \int |\Phi_t(x - z)| \, |f(z) - f(x)| \, dz \le C \int P_t(x - z) \, |f(z) - f(x)| \, dz . $$
 The proof of part 2 of @thm:hmx-fatou shows that the last integral tends to $0$ for $t \to 0$ at each Lebesgue point of $f$. For $p < \infty$ Minkowski's inequality for integrals gives $\lVert f * \Phi_t - f \rVert_p \le \int |\Phi(y)| \, \lVert f(\cdot - ty) - f \rVert_p \, dy$. This tends to $0$ by @prop:lsp-translation and dominated convergence.
 
-*Part 3.* Here $t = 2^{1-j} \to \infty$. By Hölder's inequality $|f * \Phi_t(x)| \le \lVert f \rVert_p \lVert \Phi_t \rVert_{p'} = t^{-n/p} \lVert f \rVert_p \lVert \Phi \rVert_{p'} \to 0$. Let $1 < p < \infty$. For $g \in C_c(\mathbb{R}^n)$ @cor:hip-young gives $\lVert g * \Phi_t \rVert_p \le \lVert g \rVert_1 \lVert \Phi_t \rVert_p = t^{-n/p'} \lVert g \rVert_1 \lVert \Phi \rVert_p \to 0$. As $C_c(\mathbb{R}^n)$ is dense in $L^p$ and $\lVert f * \Phi_t \rVert_p \le \lVert \Phi \rVert_1 \lVert f \rVert_p$ for all $t$, the same limit holds for every $f \in L^p$.
+*Part 3.* Now $t = 2^{1-j} \to \infty$. By Hölder's inequality $|f * \Phi_t(x)| \le \lVert f \rVert_p \lVert \Phi_t \rVert_{p'} = t^{-n/p} \lVert f \rVert_p \lVert \Phi \rVert_{p'} \to 0$. Let $1 < p < \infty$. For $g \in C_c(\mathbb{R}^n)$ @cor:hip-young gives $\lVert g * \Phi_t \rVert_p \le \lVert g \rVert_1 \lVert \Phi_t \rVert_p = t^{-n/p'} \lVert g \rVert_1 \lVert \Phi \rVert_p \to 0$. As $C_c(\mathbb{R}^n)$ is dense in $L^p$ and $\lVert f * \Phi_t \rVert_p \le \lVert \Phi \rVert_1 \lVert f \rVert_p$ for all $t$, the same limit holds for every $f \in L^p$.
 :::
 
 Each limit in the proposition can fail at the end points. For $f = 1$ all $\Delta_j f$ are $0$, because $\int \psi \, dx = \hat\psi(0) = 0$. So for bounded functions we need the low part $\Delta_{<0} f$. For $f \in L^1$ the integral of each $\Delta_j f$ is $0$, so the sum over $\mathbb{Z}$ cannot converge to $f$ in $L^1$ if $\int f \, dx \ne 0$.
@@ -51,7 +51,7 @@ $$ \Delta_j \operatorname{sgn}(x) = G(2^j x) , \qquad G(x) = \int \operatorname{
 All pieces have the same shape and the same sup, which is $0.4149$ for our $\psi$. The function $G$ is odd, and it is a Schwartz function. So $\Delta_j \operatorname{sgn}$ lives near $0$ on the scale $2^{-j}$, and at a fixed $x \ne 0$ the pieces decay faster than each power of $2^{-j}$.
 :::
 
-So the pieces show where $f$ is not smooth: the sup of the pieces of high frequency stays near the jump and decays elsewhere. @fig:hlp-pieces shows a function that has a corner too. There the pieces have the size $2^{-j}$.
+So the pieces show where $f$ is not smooth. @fig:hlp-pieces shows a function that has a corner too. There the pieces have the size $2^{-j}$.
 
 ::: figure fig:hlp-pieces {fig=n13-hlp-pieces width=0.95}
 A function of period $1$ with a corner at $x = \frac14$ and a jump at $x = \frac34$ (left), and its pieces for $j = 2, \dots, 6$ (right), each on its own line with the same scale. From one line to the next the piece at the jump becomes thinner but not lower.
@@ -78,7 +78,7 @@ $$ \Big\lVert \sum_j \Delta_j f_j \Big\rVert_p \le C \max(p, p') \Big\lVert \Big
 3. $\lVert f \rVert_p \le C \max(p, p') \lVert Sf \rVert_p$ for $f \in L^p(\mathbb{R}^n)$.
 :::
 
-This is the **Littlewood-Paley theorem**. By parts 1 and 3 the norms of $f$ and $Sf$ are equivalent. The map from $f$ to the list $(\Delta_j f)_j$ is one singular integral with values in a Hilbert space. Part 1 is its bound, part 2 is the bound of the adjoint, and part 3 follows because the pieces add up to $f$. We state the first step for general kernels, since we need it again.
+This is the **Littlewood-Paley theorem**. By parts 1 and 3 the norms of $f$ and $Sf$ are equivalent. The map from $f$ to the list $(\Delta_j f)_j$ is one singular integral with values in a Hilbert space. Part 1 is its bound, part 2 is the bound of the adjoint, and part 3 follows because the pieces add up to $f$. We need the first step again, so we state it for general kernels.
 
 ::: lemma lem:hlp-vector (A list of kernels) {lean="none: new; Mathlib has no singular integrals"}
 Let $K_1, \dots, K_N \in C^1(\mathbb{R}^n)$ be bounded and integrable, and suppose for $\xi \in \mathbb{R}^n$ and $x \ne 0$
@@ -108,7 +108,7 @@ $$ f_J = \sum_{|j| \le J} \Delta_j f = \sum_{i=-1}^{1} \, \sum_{|j| \le J} \Delt
 converge to $f$ in $L^p$ for $J \to \infty$. For each $i$ part 2 bounds the inner sum by $C \max(p, p') \lVert Sf \rVert_p$. So $\lVert f_J \rVert_p \le 3C \max(p, p') \lVert Sf \rVert_p$, and the same holds for $f$.
 :::
 
-@fig:hlp-square compares $|f|$ and $Sf$. The two functions are not close to each other at single points: where the three terms of $f$ add up or cancel, $Sf$ sees only their sizes. The theorem compares only the norms.
+@fig:hlp-square compares $|f|$ and $Sf$. At single points they are not close to each other: where the three terms of $f$ add up or cancel, $Sf$ sees only their sizes.
 
 ::: figure fig:hlp-square {fig=n13-hlp-square width=0.95}
 The functions $|f|$ (left) and $Sf$ (right) for $f(x) = \cos 2\pi x + \cos 8\pi x + \cos 32\pi x$ on $[-1, 1]$ and $f = 0$ elsewhere. The three frequencies lie in different octaves, and $Sf$ has no peak of the height $3$ at $0$. The ratio $\lVert Sf \rVert_2 / \lVert f \rVert_2$ is $0.978$. By @eq:hlp-l2 it lies between $0.707$ and $1$.
@@ -117,10 +117,6 @@ The functions $|f|$ (left) and $Sf$ (right) for $f(x) = \cos 2\pi x + \cos 8\pi 
 The theorem says that the phases of the pieces do not matter. Let $|\varepsilon_j| \le 1$. Part 2 for $\varepsilon_j \tilde\Delta_j f$ in place of $f_j$, and then part 1, give for all $J$
 $$ \Big\lVert \sum_{|j| \le J} \varepsilon_j \Delta_j f \Big\rVert_p \le C \max(p, p')^2 \lVert f \rVert_p . $$ {#eq:hlp-signs}
 So an operator that multiplies each piece by a bounded number is bounded on $L^p$ for $1 < p < \infty$. This is false for the numbers in front of single exponentials, as the opening of the chapter said.
-
-::: pitfall
-Part 3 needs $f \in L^p$. The function $f = 1$ has $Sf = 0$, but its norm in $L^p$ is infinite. The pieces of a bounded function do not see a constant that we add to it.
-:::
 
 ::: check chk:hlp-decomposition
 1. In which pieces does $e^{2\pi i \xi \cdot x}$ appear for $|\xi| = 2^j$, and in which for $|\xi| = 3$?

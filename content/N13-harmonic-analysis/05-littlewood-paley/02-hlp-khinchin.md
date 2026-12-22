@@ -17,7 +17,7 @@ The Rademacher functions $r_1, r_2, r_3, r_4$ on $[0, 1)$. The function $r_{j+1}
 ::: example ex:hlp-fourth-moment (The fourth moment)
 For real $a_1, \dots, a_N$ let $F = \sum_j a_j r_j$ and $\sigma^2 = \sum_j a_j^2$. By @exr:hlp-fourth-moment
 $$ \int_0^1 F^4 \, dt = 3 \sigma^4 - 2 \sum_{j=1}^N a_j^4 . $$ {#eq:hlp-fourth-moment}
-For one term this is $a_1^4$. For $N$ equal terms with $\sigma = 1$ it is $3 - \frac2N$, which tends to the fourth moment $3$ of the normal distribution. For $N = 12$ it is $2.8333$. For $a_j = \frac cj$ with $j \le 12$ and $\sigma = 1$ it is $2.1163$. For the integers $a_j = 1, 2, \dots, 12$ the formula gives $1146\,080$, and the program of this chapter finds the same number as a mean over all $2^{12}$ signs.
+For one term this is $a_1^4$. For $N$ equal terms with $\sigma = 1$ it is $3 - \frac2N$, which tends to the fourth moment $3$ of the normal distribution. For $a_j = j$ with $j \le 12$ it is $1146\,080$, and the mean over all $2^{12}$ signs in our program is the same.
 :::
 
 By @eq:hlp-fourth-moment, $\sigma \le \lVert F \rVert_4 \le 3^{1/4} \sigma$, whatever $N$ is. The next theorem says this for every exponent.
@@ -47,7 +47,7 @@ $$ 1 = \int_0^1 |F|^{p/2} \, |F|^{(4 - p)/2} \, dt \le \lVert F \rVert_p^{p/2} \
 So $\lVert F \rVert_p \ge B_{4-p}^{-(4-p)/p}$.
 :::
 
-If $\sum |a_j|^2 < \infty$, then @eq:hlp-khinchin shows that the partial sums of $\sum a_j r_j$ are a Cauchy sequence in every $L^p(0, 1)$ with $1 \le p < \infty$. So the inequality holds for the sum of the series too. The bound @eq:hlp-gauss-tail does not see $N$ or the single $a_j$, only $\sigma$. @fig:hlp-khinchin compares it with two exact distributions.
+If $\sum |a_j|^2 < \infty$, then @eq:hlp-khinchin shows that the partial sums of $\sum a_j r_j$ are a Cauchy sequence in every $L^p(0, 1)$ with $1 \le p < \infty$. So the inequality holds for the sum of the series too. @fig:hlp-khinchin compares the bound @eq:hlp-gauss-tail with two exact distributions.
 
 ::: figure fig:hlp-khinchin {fig=n13-hlp-khinchin width=0.95}
 The measure of the set where $|\sum a_j r_j| > \alpha$, for $12$ terms with $\sigma = 1$, and the bound $2 e^{-\alpha^2/2}$ (dashed). Left: equal coefficients, with the fourth moment $2.8333$. Right: $a_j$ proportional to $\frac1j$, with the fourth moment $2.1163$.
@@ -64,10 +64,10 @@ Let $\mu$ and $\nu$ be $\sigma$-finite, let $1 \le p < \infty$, and let $T$ be l
 $$ \Big\lVert \Big( \sum_j |T f_j|^2 \Big)^{1/2} \Big\rVert_{L^p(\nu)} \le \frac{B_p}{A_p} \, M \, \Big\lVert \Big( \sum_j |f_j|^2 \Big)^{1/2} \Big\rVert_{L^p(\mu)} . $$ {#eq:hlp-marcinkiewicz-zygmund}
 :::
 
-@exr:hlp-marcinkiewicz-zygmund gives the proof. The constant does not depend on $T$ except by $M$, and the number of the functions does not enter.
+@exr:hlp-marcinkiewicz-zygmund gives the proof. The number of the functions does not enter.
 
 ::: pitfall
-The operator must be linear. For the maximal function, $M \big( \sum_j r_j(t) f_j \big)$ is not $\sum_j r_j(t) M f_j$, and the proof breaks down. There is a bound for lists of maximal functions, but it needs other tools (@sec:hlp-vector-maximal).
+The operator must be linear. For the maximal function, $M \big( \sum_j r_j(t) f_j \big)$ is not $\sum_j r_j(t) M f_j$, and the proof breaks down. A bound for lists of maximal functions needs other tools (@sec:hlp-vector-maximal).
 :::
 
 ::: check chk:hlp-khinchin

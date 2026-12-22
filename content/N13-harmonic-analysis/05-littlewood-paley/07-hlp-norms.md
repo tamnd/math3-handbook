@@ -29,7 +29,7 @@ where the values can be $\infty$.
 2. Let $0 < \gamma < 1$. There is $C$ that depends only on $n$ and $\gamma$ with the following properties. If $f \in C^{0,\gamma}$, then $\lVert \Delta_j f \rVert_\infty \le C \, 2^{-j\gamma} [f]_\gamma$ for all $j \in \mathbb{Z}$. If $f \in L^\infty(\mathbb{R}^n)$ and $B = \sup_{j \ge 0} 2^{j\gamma} \lVert \Delta_j f \rVert_\infty < \infty$, then $f$ is equal almost everywhere to a continuous function in $C^{0,\gamma}$ with $[f]_\gamma \le C (\lVert f \rVert_\infty + B)$.
 :::
 
-The first part is Plancherel's theorem. For the second we use the integral $0$ of $\psi$ in one direction. In the other direction we split the sum of the pieces at $2^j \approx \frac{1}{|x - y|}$. Slow pieces change little between $x$ and $y$, and fast pieces are small.
+Part 1 is Plancherel's theorem. For part 2 we use the integral $0$ of $\psi$ in one direction. In the other we split the sum of the pieces at $2^j \approx \frac{1}{|x - y|}$. Slow pieces change little between $x$ and $y$, and fast pieces are small.
 
 ::: proof
 *Part 1.* At each $\xi$ at most two of the symbols $\hat\Phi(2\xi)$ and $\hat\psi(2^{-j}\xi)$, $j \ge 0$, are not $0$, and their sum is $1$. So the sum of their squares is between $\frac12$ and $1$. Where $\hat\psi(2^{-j}\xi) \ne 0$ with $j \ge 0$, we have $2^{j-1} < |\xi| < 2^{j+1}$ and $\frac14 2^{2j} \le 1 + |\xi|^2 \le 5 \cdot 2^{2j}$. Where $\hat\Phi(2\xi) \ne 0$, we have $1 \le 1 + |\xi|^2 \le 2$. So $(1 + |\xi|^2)^s$ and the factors $2^{2js}$ and $1$ differ at most by the factor $5^s$. Multiply by $|\hat f(\xi)|^2$ and integrate.
@@ -44,10 +44,10 @@ $$ |f(x) - f(y)| \le C |x - y| \lVert f \rVert_\infty + CB |x - y| \! \sum_{2^j 
 For $|x - y| \ge 1$ we have $|f(x) - f(y)| \le 2 \lVert f \rVert_\infty \le 2 |x - y|^\gamma \lVert f \rVert_\infty$.
 :::
 
-For $\gamma = 1$ the first sum in @eq:hlp-holder-sum has the size $\log \frac{1}{|x - y|}$, and the converse fails. The function $f = \sum_{j \ge 1} 2^{-j} \cos(2\pi 2^j x)$ has $\Delta_j f = 2^{-j} \cos(2\pi 2^j x)$. If it were Lipschitz, $f'$ would be a bounded function of period $1$, but its Fourier coefficients at $\pm 2^j$ all have the modulus $\pi$. This contradicts Parseval's formula.
+For $\gamma = 1$ the converse fails. The function $f = \sum_{j \ge 1} 2^{-j} \cos(2\pi 2^j x)$ has $\Delta_j f = 2^{-j} \cos(2\pi 2^j x)$. If it were Lipschitz, $f'$ would be bounded, but its Fourier coefficients at $\pm 2^j$ all have the modulus $\pi$. This contradicts Parseval's formula.
 
 ::: pitfall
-Part 2 does not say that the numbers $\lVert \Delta_j f \rVert_\infty$ determine a bounded function. They are the same for $f$ and $f + 1$. So the norm $\lVert f \rVert_\infty$, or at least $\lVert \Delta_{<0} f \rVert_\infty$, must stand on the right side. For $\gamma > 0$ these two are equally good, since $\lVert f \rVert_\infty \le \lVert \Delta_{<0} f \rVert_\infty + \frac{B}{1 - 2^{-\gamma}}$.
+Part 2 does not say that the numbers $\lVert \Delta_j f \rVert_\infty$ determine a bounded function. They are the same for $f$ and $f + 1$. So the bound for $[f]_\gamma$ has a term for the low frequencies, here $\lVert f \rVert_\infty$.
 :::
 
 ::: example ex:hlp-root (The pieces of a cusp)
@@ -57,7 +57,7 @@ As $\hat\psi = 0$ near $0$, $\int y^m \psi(y) \, dy = 0$ for all $m \ge 0$. For 
 
 Let $f = a \chi$ with a smooth $\chi$ of compact support and $\chi = 1$ on $[-1, 1]$. For $|x| \le \frac12$ the functions $\Delta_j f$ and $a * \psi_{2^{-j}}$ differ only by an integral over $|y| \ge \frac12$, which is at most $C_m 2^{-jm}$ for each $m$. For $|x| > \frac12$ the function $f$ is smooth near $x$, and Taylor's formula gives $|\Delta_j f(x)| \le C_m 2^{-jm} (1 + |x|)^{-m}$ for $j \ge 0$. So
 $$ \lVert \Delta_j f \rVert_\infty = 2^{-j/2} \lVert F \rVert_\infty + O(2^{-jm}) , \qquad \lVert \Delta_j f \rVert_2 = 2^{-j} \lVert F \rVert_2 + O(2^{-jm}) . $$ {#eq:hlp-root-sizes}
-For our $\psi$ the program finds $\lVert F \rVert_\infty = 0.1081$. By @thm:hlp-holder $f$ is in $C^{0,\gamma}$ exactly for $\gamma \le \frac12$, and in $H^s$ exactly for $s < 1$. The piece $\Delta_j f$ is large only on an interval of length about $2^{-j}$. So in $L^2$ it is smaller by the factor $2^{-j/2}$ than in the sup.
+For our $\psi$ the program finds $\lVert F \rVert_\infty = 0.1081$. By @thm:hlp-holder $f$ is in $C^{0,\gamma}$ exactly for $\gamma \le \frac12$, and in $H^s$ exactly for $s < 1$. In $L^2$ the piece is smaller by the factor $2^{-j/2}$, because it is large only on an interval of length about $2^{-j}$.
 :::
 
 The functions of period $1$ in @fig:hlp-slopes show the same slope for a cusp, and two other slopes for a corner and a jump.

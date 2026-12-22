@@ -4,16 +4,16 @@ title: Notes
 
 ## History
 
-Rademacher introduced his functions in a paper on orthogonal series [@rademacher1922]. Khinchin (in German: Khintchine) proved the inequality with his name in 1923, when he studied the binary digits of numbers [@khinchin1923]. The best constants for all exponents are from Haagerup [@haagerup1981]. The short proof for $p = 1$ in the solution of @exr:hlp-best-constant follows Latała and Oleszkiewicz [@latalaoleszkiewicz1994].
+Rademacher introduced his functions in a paper on orthogonal series [@rademacher1922]. Khinchin (in German: Khintchine) proved the inequality with his name in 1923, when he studied the binary digits of numbers [@khinchin1923]. The best constants for all exponents are from Haagerup [@haagerup1981]. The proof for $p = 1$ in the solution of @exr:hlp-best-constant is from Latała and Oleszkiewicz [@latalaoleszkiewicz1994].
 
 Littlewood and Paley announced their theorems on dyadic blocks and on the function $g$ in 1931, for Fourier series and power series [@littlewoodpaley1931]. In 1932 Paley proved the theorem on dyadic blocks for series of products of Rademacher functions [@paley1932]. Marcinkiewicz and Zygmund used random signs to pass from an operator to lists of functions [@marcinkiewiczzygmund1939]. The first proofs used analytic functions, so they stayed in one variable. Stein found proofs in $\mathbb{R}^n$ by singular integrals [@stein1961]. The bounds for lists of maximal functions are from Fefferman and Stein [@feffermanstein1971]. Rubio de Francia proved in 1985 that the square function of arbitrary disjoint intervals is bounded for $p \ge 2$ [@rubiodefrancia1985].
 
 ## Where it goes
 
-Chapter 6 uses the pieces to prove that a function $m$ is a multiplier on $L^p$ when it is smooth on each octave, uniformly in the octaves. In Chapter 7 the square of $t \, \partial_t u$ gives a measure on the half-space, which describes the functions of bounded mean oscillation. In Chapter 8 the area integral describes the Hardy space, which takes the place of $L^1$ in @thm:hlp-g-function.
+Chapter 6 uses the pieces to prove that a function $m$ is a multiplier on $L^p$ when it is smooth on each octave, uniformly in the octaves. In Chapter 7 the square of $t \, \partial_t u$ gives a measure on the half-space, which describes the functions of bounded mean oscillation. In Chapter 8 the area integral describes the Hardy space, which takes the place of $L^1$ in @thm:hlp-g-function. The Haar functions (@prop:hilb-haar-complete) divide a function by scales too, but they have jumps. C6 builds wavelets, which can be smooth. N22 uses bounds of this kind for equations that change in time.
 
 ## Other books
 
 [@stein1970, Chapter IV] treats the functions $g(f)$ and $Af$ first, and the dyadic pieces after them. [@duoandikoetxea2001, Chapter 8] and [@grafakos2014, Chapter 6] begin with the pieces, as we did, and go on to multipliers.
 
-Mathlib has the Fourier transform of Schwartz functions, Plancherel's theorem and sub-Gaussian random variables [@mathlib2026]. It has no Littlewood-Paley decomposition, and the theorems of this chapter are not in it.
+Mathlib has the Fourier transform of Schwartz functions and Plancherel's theorem [@mathlib2026], but no Littlewood-Paley decomposition.

@@ -2,7 +2,7 @@
 title: Many maximal functions at once
 ---
 
-The maximal function is not linear, so @prop:hlp-marcinkiewicz-zygmund says nothing about it. But a bound for lists of maximal functions is what we need if each piece $\Delta_j f$ is hit by its own average. For $r = \infty$ there is one at once: $\sup_j Mf_j \le M(\sup_j |f_j|)$. What holds for a sum of powers in place of the supremum?
+The maximal function is not linear, so @prop:hlp-marcinkiewicz-zygmund says nothing about it. But we need a bound for lists of maximal functions if each piece $\Delta_j f$ is hit by its own average. For $r = \infty$ there is one at once: $\sup_j Mf_j \le M(\sup_j |f_j|)$. What holds for a sum of powers in place of the supremum?
 
 ::: theorem thm:hlp-fefferman-stein (Fefferman-Stein) {lean="none: new; the Carleson project has the maximal theorem but not for sequences"}
 Let $1 < p, r < \infty$. There is a constant $C$ that depends only on $n$, $p$ and $r$ such that for all sequences $(f_j)$ of measurable functions on $\mathbb{R}^n$

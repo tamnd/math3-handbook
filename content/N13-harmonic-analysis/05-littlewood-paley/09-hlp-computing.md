@@ -4,7 +4,7 @@ title: Computing
 
 ## Pieces of a sampled function
 
-Let a program know a function $f$ of period $1$ at the points $\frac in$, $0 \le i < n$, with $n = 2^m$. The discrete Fourier transform gives numbers $c_k$ for $|k| \le \frac n2$, and we multiply them by the symbols of @eq:hlp-circle-pieces.
+Let a program know the values $f(\frac in)$, $0 \le i < n = 2^m$, of a function of period $1$. We multiply the discrete Fourier transform by the symbols of @eq:hlp-circle-pieces.
 
 ::: algorithm alg:hlp-pieces (Pieces by the fast Fourier transform)
 Input: the values $f(\frac in)$ for $0 \le i < n = 2^m$.
@@ -28,9 +28,9 @@ for scale := 1; scale < n; scale *= 2 { // scale = 2^j
 }
 ```
 
-By @eq:hlp-telescope the $m$ symbols have the sum $\hat\Phi(2^{1-m} k) - \hat\Phi(2k)$. For $1 \le |k| \le \frac n2 = 2^{m-1}$ this is $1$. So the mean and the pieces add up to the samples exactly, except for rounding. The test finds an error of at most $10^{-12}$ for $n = 2^{14}$. The program needs $m + 1$ transforms of length $n$, so its cost is $O(n \log^2 n)$.
+By @eq:hlp-telescope the $m$ symbols have the sum $\hat\Phi(2^{1-m} k) - \hat\Phi(2k)$. For $1 \le |k| \le \frac n2 = 2^{m-1}$ this is $1$. So the mean and the pieces add up to the samples exactly, except for rounding. The test finds an error of at most $10^{-12}$ for $n = 2^{14}$. The cost of the $m + 1$ transforms is $O(n \log^2 n)$.
 
-The samples do not know all of $f$. If the Fourier coefficients of $f$ are absolutely summable, then $c_k$ is the sum of the true coefficients at $k, k \pm n, k \pm 2n, \dots$. For a function with a singular point like $|x|^\gamma$ the coefficients have the size $|k|^{-1-\gamma}$. So in each $c_k$ the error is about $n^{-1-\gamma}$, and in $\Delta_j f$ it is at most about $2^j n^{-1-\gamma}$. Compared with the size $2^{-j\gamma}$ of the piece this is
+If the Fourier coefficients of $f$ are absolutely summable, then $c_k$ is the sum of the true coefficients at $k, k \pm n, k \pm 2n, \dots$. For a function with a singular point like $|x|^\gamma$ the coefficients have the size $|k|^{-1-\gamma}$. So each $c_k$ has an error of about $n^{-1-\gamma}$, and $\Delta_j f$ of at most about $2^j n^{-1-\gamma}$. Compared with the size of the piece this is
 $$ \frac{2^j \, n^{-1-\gamma}}{2^{-j\gamma}} = \Big( \frac{2^j}{n} \Big)^{1+\gamma} . $$ {#eq:hlp-aliasing}
 The error is large in the last few octaves, and small in the others.
 
@@ -60,7 +60,7 @@ rest := math.Max(sll-slope*sjl, 0) // sum of the squared residuals
 return -slope, math.Sqrt(rest / (n - 2) / sjj)
 ```
 
-The range leaves out the first pieces, which see the whole period, and the last ones because of @eq:hlp-aliasing.
+The range leaves out the first pieces, which see the whole period, and the last ones, where @eq:hlp-aliasing is large.
 
 ::: example ex:hlp-exponents (Four exponents)
 With $n = 2^{16}$ points and the range $3 \le j \le 10$ the program finds
@@ -72,10 +72,10 @@ With $n = 2^{16}$ points and the range $3 \le j \le 10$ the program finds
 | $\operatorname{sgn} \sin 2\pi x$ | $-0.0001$ | $0.0002$ | $0$ |
 | $\sum_{j=1}^{15} 2^{-j/2} \cos(2\pi 2^j x)$ | $0.5000$ | $0.0000$ | $\frac12$ |
 
-In the last row each piece is one term of the sum, and the fit is exact. The first and the last function have the same exponent but not the same shape. The first is smooth except at the integers, and for the last one the pieces are equally large near every point.
+In the last row each piece is one term of the sum, and the fit is exact. The first and the last function have the same exponent. But the first is smooth except at the integers, and for the last one the pieces are equally large near every point.
 :::
 
-The standard error measures only how straight the points are. The residuals are not random, and in the first row the true error is larger than two standard errors. For $j \le 14$ the same fit gives $0.4537$ in the first row, because @eq:hlp-aliasing is not small for the last pieces. We must also be careful with the meaning of the result. Finitely many samples never prove that a function is in $C^{0,\gamma}$. They show the size of the pieces in the octaves that the grid can see.
+The standard error measures only how straight the points are. In the first row the true error is larger than two standard errors. For $j \le 14$ the same fit gives $0.4537$ in the first row, because @eq:hlp-aliasing is not small for the last pieces. Finitely many samples never prove that a function is in $C^{0,\gamma}$. They show the size of the pieces in the octaves that the grid can see.
 
 ::: check chk:hlp-computing
 1. Which pieces of the samples are not $0$ if $f$ is constant? Which are not $0$ if $f(\frac in) = (-1)^i$?

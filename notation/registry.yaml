@@ -12189,7 +12189,7 @@ symbols:
     concept: square-function
     volume: N13
   - latex: 'D_j f'
-    meaning: the part of f at the frequencies with 2^j <= |xi| < 2^{j+1}
+    meaning: the sharp piece of f at the frequencies from 2^j to 2^{j+1}
     concept: littlewood-paley-decomposition
     volume: N13
   - latex: 'Af'
