@@ -6371,6 +6371,146 @@
   home: G6/04-hodge-decomposition/07-hodg-functions
   prerequisites: [harmonic-function, dirichlet-problem]
   mathlib: none
+- id: divisor-on-riemann-surface
+  term:
+    en: divisor on a Riemann surface
+    vi: ước trên mặt Riemann
+  forms:
+    en: [divisors on a Riemann surface]
+    vi: [các ước trên mặt Riemann]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [riemann-surface, meromorphic-function-surface]
+  mathlib: none
+- id: effective-divisor
+  term:
+    en: effective divisor
+    vi: ước hữu hiệu
+  forms:
+    en: [effective divisors]
+    vi: [các ước hữu hiệu]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [divisor-on-riemann-surface]
+  mathlib: none
+- id: degree-of-divisor
+  term:
+    en: degree of a divisor
+    vi: bậc của ước
+  forms:
+    en: [degrees of divisors]
+    vi: [bậc của các ước]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [divisor-on-riemann-surface]
+  mathlib: none
+- id: principal-divisor
+  term:
+    en: principal divisor
+    vi: ước chính
+  forms:
+    en: [principal divisors]
+    vi: [các ước chính]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [divisor-on-riemann-surface, degree-of-divisor]
+  mathlib: none
+- id: linear-equivalence-divisors
+  term:
+    en: linear equivalence of divisors
+    vi: tương đương tuyến tính của các ước
+  forms:
+    en: [linearly equivalent divisors]
+    vi: [các ước tương đương tuyến tính]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [principal-divisor, equivalence-relation]
+  mathlib: none
+- id: divisor-class-group
+  term:
+    en: divisor class group
+    vi: nhóm lớp ước
+  forms:
+    en: [divisor class groups, Picard group of a Riemann surface]
+    vi: [các nhóm lớp ước, nhóm Picard của mặt Riemann]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [linear-equivalence-divisors, quotient-group]
+  mathlib: none
+- id: canonical-divisor
+  term:
+    en: canonical divisor
+    vi: ước chính tắc
+  forms:
+    en: [canonical divisors]
+    vi: [các ước chính tắc]
+  home: G6/05-divisors-line-bundles/02-divl-divisors
+  prerequisites: [linear-equivalence-divisors, meromorphic-differential]
+  mathlib: none
+- id: riemann-roch-space
+  term:
+    en: Riemann-Roch space
+    vi: không gian Riemann-Roch
+  forms:
+    en: [Riemann-Roch spaces]
+    vi: [các không gian Riemann-Roch]
+  home: G6/05-divisors-line-bundles/03-divl-spaces
+  prerequisites: [effective-divisor, principal-divisor, vector-space, dimension]
+  mathlib: none
+- id: holomorphic-line-bundle
+  term:
+    en: holomorphic line bundle
+    vi: phân thớ đường chỉnh hình
+  forms:
+    en: [holomorphic line bundles]
+    vi: [các phân thớ đường chỉnh hình]
+  home: G6/05-divisors-line-bundles/04-divl-bundles
+  prerequisites: [riemann-surface, vector-bundle, cocycle-condition]
+  mathlib: none
+- id: line-bundle-of-divisor
+  term:
+    en: line bundle of a divisor
+    vi: phân thớ đường của ước
+  forms:
+    en: [line bundles of divisors]
+    vi: [các phân thớ đường của ước]
+  home: G6/05-divisors-line-bundles/04-divl-bundles
+  prerequisites: [holomorphic-line-bundle, divisor-on-riemann-surface, riemann-roch-space]
+  mathlib: none
+- id: canonical-bundle
+  term:
+    en: canonical bundle
+    vi: phân thớ chính tắc
+  forms:
+    en: [canonical bundles, canonical bundle of a Riemann surface]
+    vi: [các phân thớ chính tắc, phân thớ chính tắc của mặt Riemann]
+  home: G6/05-divisors-line-bundles/04-divl-bundles
+  prerequisites: [holomorphic-line-bundle, holomorphic-differential, canonical-divisor]
+  mathlib: none
+- id: degree-of-line-bundle
+  term:
+    en: degree of a line bundle
+    vi: bậc của phân thớ đường
+  forms:
+    en: [degrees of line bundles]
+    vi: [bậc của các phân thớ đường]
+  home: G6/05-divisors-line-bundles/05-divl-degree
+  prerequisites: [line-bundle-of-divisor, degree-of-divisor]
+  mathlib: none
+- id: linear-system-divisors
+  term:
+    en: linear system of divisors
+    vi: hệ tuyến tính các ước
+  forms:
+    en: [linear systems of divisors, complete linear system, complete linear systems]
+    vi: [các hệ tuyến tính các ước, hệ tuyến tính đầy đủ, các hệ tuyến tính đầy đủ]
+  home: G6/05-divisors-line-bundles/06-divl-linear-systems
+  prerequisites: [riemann-roch-space, linear-equivalence-divisors, projective-space]
+  mathlib: none
+- id: base-point-linear-system
+  term:
+    en: base point of a linear system
+    vi: điểm cơ sở của hệ tuyến tính
+  forms:
+    en: [base points of a linear system, base point of the linear system]
+    vi: [các điểm cơ sở của hệ tuyến tính]
+  home: G6/05-divisors-line-bundles/06-divl-linear-systems
+  prerequisites: [linear-system-divisors]
+  mathlib: none
 - id: canonical-homology-basis
   term:
     en: canonical homology basis
