@@ -10,7 +10,7 @@ Các chương trình của Chương 6 đến Chương 13 dùng gói Go `gf` tron
 
 ## Phần tử và đa thức
 
-Một phần tử của $\mathbb{F}_{p^m}$ là một số nguyên từ $0$ đến $q - 1$. Các chữ số của nó trong cơ số $p$ là các hệ số của một đa thức bậc nhỏ hơn $m$, với hệ số tự do là chữ số cuối.
+Một phần tử của $\mathbb{F}_{p^m}$ là một số nguyên từ $0$ đến $p^m - 1$. Các chữ số của nó trong cơ số $p$ là các hệ số của một đa thức bậc nhỏ hơn $m$, với hệ số tự do là chữ số cuối.
 
 - Hàm `New(p, mod)` tạo trường của một đa thức bất khả quy trên $\mathbb{F}_p$, còn `Of(q)` tự chọn một đa thức nguyên thủy.
 - Các hàm `Add`, `Sub`, `Mul`, `Inv`, `Div`, `Pow`, `Trace`, `Exp`, `Log` và `Zech` tính toán với các phần tử, còn `Root(n)` có cấp $n$.
