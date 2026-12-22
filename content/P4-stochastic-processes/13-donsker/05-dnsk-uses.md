@@ -25,7 +25,7 @@ Let the steps have the variance $1$, and let $T$ be the first $k$ with $S_k \ge 
 $$ \mathbb{P}(T \le m) \approx 2 \big(1 - \Phi(10 / \sqrt m)\big) . $$
 For $m = 100$ this is $0.317$. It is $\frac12$ for $10 / \sqrt m = 0.6745$, that is, for $m \approx 220$. So about half of the walks need more than $220$ steps. The other end of the law is long: $\mathbb{P}(T > 10000) \approx 2 \Phi(0.1) - 1 = 0.080$.
 
-For the steps $\pm 1$ the exact values are $\mathbb{P}(T \le 100) = 0.320$, $\mathbb{P}(T \le 220) = 0.501$ and $\mathbb{P}(T > 10000) = 0.080$. The approximation uses only the variance of the steps. It is good if the level is large compared with the steps, since the walk jumps over the level by about one step.
+For the steps $\pm 1$ the exact values are $\mathbb{P}(T \le 100) = 0.320$, $\mathbb{P}(T \le 220) = 0.501$ and $\mathbb{P}(T > 10000) = 0.080$. The approximation uses only the variance of the steps. It is good if the level is large compared with the steps, since the walk jumps over the level by at most about one step.
 :::
 
 ::: example ex:dnsk-looks (A test with many looks)

@@ -36,12 +36,12 @@ At a fixed large $n$ the ratio $S_n / (\sigma \psi(n))$ is near $0$ with a high 
 
 ## Why a simulation does not show it
 
-The function $\log \log n$ grows extremely slowly. At $n = 10^6$ the bound $\psi(n) / \sqrt n$ is $2.29$, and at $n = 10^{100}$ it is $3.30$. For a normal variable $Z$ the probabilities $\mathbb{P}(\lvert Z \rvert > 2.29)$ and $\mathbb{P}(\lvert Z \rvert > 3.30)$ are $0.022$ and $0.00097$. So at a fixed $n$ in the range of a computer the walk is outside of the bounds with a probability of about $2$ percent. A walk of $10^7$ steps passes through only $16$ intervals of the form $[e^j, e^{j+1}]$, and $S_n / \sqrt n$ has the time to change its sign only a few times.
+The function $\log \log n$ grows extremely slowly. At $n = 10^6$ the bound $\psi(n) / \sqrt n$ is $2.29$, and at $n = 10^{100}$ it is $3.30$. For a normal variable $Z$ the probabilities $\mathbb{P}(\lvert Z \rvert > 2.29)$ and $\mathbb{P}(\lvert Z \rvert > 3.30)$ are $0.022$ and $0.00097$. So at the fixed time $n = 10^6$ the walk is outside of the bounds with a probability of about $2$ percent. A walk of $10^7$ steps passes through only $16$ intervals of the form $[e^j, e^{j+1}]$, so there are only a few nearly independent chances for $S_n / \sqrt n$ to be large.
 
 @fig:dnsk-lil shows this for simulated walks. It illustrates the size of $S_n$. It is no evidence for the limit $1$: a different constant in the bound would look as good.
 
 ::: figure fig:dnsk-lil {fig=p4-dnsk-lil width=1.0 panels=2}
-Simulated walks with $10^7$ steps $\pm 1$ from numpy seed $21$, on a logarithmic scale for $n \ge 10$. (a) $S_n / \sqrt n$ for four walks, with $\pm \psi(n) / \sqrt n$ dashed. (b) The largest value of $S_m / \psi(m)$ over $n \le m \le 10^7$ for the same walks. It says little about the limit $1$ as $n \to \infty$, since it stops at $10^7$.
+Simulated walks with $10^7$ steps $\pm 1$ from numpy seed $21$, on a logarithmic scale for $n \ge 10$. (a) $S_n / \sqrt n$ for four walks, with $\pm \psi(n) / \sqrt n$ dashed. (b) The largest value of $S_m / \psi(m)$ over $n \le m \le 10^7$ for the same walks. It says little about the limit $1$ as $n \to \infty$, since it stops at $10^7$. In (a) each narrow column of the picture shows only the least and the largest value in it.
 :::
 
 ::: check chk:dnsk-lil

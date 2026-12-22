@@ -21,7 +21,7 @@ and the right side tends to $0$ by dominated convergence, since $\mathbb{E}[\xi_
 $$ D_i = \frac{S_{\lfloor n t_i \rfloor} - S_{\lfloor n t_{i-1} \rfloor}}{\sqrt n} , \qquad i = 1, \ldots, m , $$
 are functions of disjoint blocks of steps, so they are independent. The block $i$ has $k_i = \lfloor n t_i \rfloor - \lfloor n t_{i-1} \rfloor$ steps, and $k_i / n \to t_i - t_{i-1} > 0$. By the central limit theorem (P3, @thm:chf-clt) the sum of the block over $\sqrt{k_i}$ tends in law to $N(0, 1)$. Multiply by $\sqrt{k_i / n}$. By Slutsky's lemma (P3, @thm:wconv-slutsky) $D_i \Rightarrow N(0, t_i - t_{i-1})$. The characteristic function of $(D_1, \ldots, D_m)$ is the product of those of the $D_i$. It converges to that of a vector of independent normal variables with the variances $t_i - t_{i-1}$. So the vectors converge in law (P3, @thm:chf-cramer-wold). The sums $D_1 + \cdots + D_i$ are a continuous function of the vector, so
 $$ \frac{1}{\sqrt n} \big(S_{\lfloor n t_1 \rfloor}, \ldots, S_{\lfloor n t_m \rfloor}\big) \Rightarrow (B_{t_1}, \ldots, B_{t_m}) . $$
-The time $t_i$ lies in the interval $[\frac{k}{n}, \frac{k+1}{n}]$ with $k = \lfloor n t_i \rfloor$, and $\widetilde{W}_n$ is linear there. So $\lvert \widetilde{W}_n(t_i) - S_{\lfloor n t_i \rfloor} / \sqrt n \rvert \le \max_{k \le n} \lvert \xi_k \rvert / \sqrt n$. By part 1 and @lem:dnsk-close the vectors $(\widetilde{W}_n(t_i))_i$ have the same limit.
+The time $t_i$ lies in the interval $[\frac{k}{n}, \frac{k+1}{n}]$ with $k = \lfloor n t_i \rfloor$, and $\widetilde{W}_n$ is linear there. So $\lvert \widetilde{W}_n(t_i) - S_{\lfloor n t_i \rfloor} / \sqrt n \rvert \le \max_{k \le n} \lvert \xi_k \rvert / \sqrt n$, and for $t_i = 1$ the difference is $0$. By part 1 and @lem:dnsk-close the vectors $(\widetilde{W}_n(t_i))_i$ have the same limit.
 :::
 
 ::: figure fig:dnsk-fdd {fig=p4-dnsk-fdd width=1.0 panels=2}
@@ -86,7 +86,7 @@ so $n^{-3/2} (S_1 + \cdots + S_n) \Rightarrow N(0, \frac{\sigma^2}{3})$, since $
 :::
 
 ::: pitfall pit:dnsk-one-time (Convergence at each time is not enough)
-The central limit theorem gives $\widetilde{W}_n(t) \Rightarrow B_t$ for each $t$. No statement about the maximum follows from this. The proof needs the modulus for all $n$ at once, which comes from @lem:dnsk-maximal. The variance must be finite: for steps with $\mathbb{E}[\xi_1^2] = \infty$ the largest step need not be small compared with $\sqrt n$.
+The central limit theorem gives $\widetilde{W}_n(t) \Rightarrow B_t$ for each $t$. The limit law of the maximum does not follow from this. The proof needs the modulus for all $n$ at once, which comes from @lem:dnsk-maximal. The variance must be finite: for steps with $\mathbb{E}[\xi_1^2] = \infty$ the largest step need not be small compared with $\sqrt n$.
 :::
 
 ::: check chk:dnsk-donsker

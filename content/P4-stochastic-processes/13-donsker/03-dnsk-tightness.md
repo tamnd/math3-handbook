@@ -13,7 +13,7 @@ A continuous function on $[0, 1]$ is uniformly continuous, so $\omega_x(\delta) 
 By the theorem of Arzelà and Ascoli (N3, @thm:asc-arzela-ascoli) a set $F \subseteq C[0, 1]$ has a compact closure if and only if it is bounded and equicontinuous. Equicontinuous means that $\sup_{x \in F} \omega_x(\delta) \to 0$ as $\delta \to 0$: one modulus serves all paths of $F$ (@fig:dnsk-compact).
 
 ::: figure fig:dnsk-compact {fig=p4-dnsk-compact width=1.0 panels=2}
-(a) Four paths from $0$ with $\omega_x(\delta) \le \sqrt\delta$ for all $\delta$. They stay in the grey region $\lvert x(t) \rvert \le \sqrt t$, and all paths with this common modulus form a compact set. (b) The tents of @ex:dnsk-tent for $n = 2, 4, 8, 16$. They are bounded, but no modulus serves all of them.
+(a) Four paths from $0$ with $\omega_x(\delta) \le \sqrt\delta$ for all $\delta$. They stay in the grey region $\lvert x(t) \rvert \le \sqrt t$, and all paths from $0$ with this common modulus form a compact set. (b) The tents of @ex:dnsk-tent for $n = 2, 4, 8, 16$. They are bounded, but no modulus serves all of them.
 :::
 
 ::: definition def:dnsk-modulus-tight (Uniformly small modulus)

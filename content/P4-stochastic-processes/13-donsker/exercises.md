@@ -87,7 +87,7 @@ Show that almost surely the set of the limit points of $S_n / (\sigma \psi(n))$ 
 Read the paper of Donsker [@donsker1951].
 
 1. For which functionals and under which conditions on the steps does he state his theorem? Compare with @cor:dnsk-functionals.
-2. Does he use tightness? Which step of our proof does the work of @lem:dnsk-maximal in his paper?
+2. Does he use tightness? Which step of his paper does the work of @lem:dnsk-maximal?
 :::
 
 ::: exercise exr:dnsk-strassen {level=4 source=strassen1964}
@@ -117,7 +117,7 @@ example [MeasurableSpace C(unitInterval, ℝ)] [BorelSpace C(unitInterval, ℝ)]
 :::
 
 ::: exercise exr:dnsk-change-point {level=2 compute=true}
-Let $x_1, \ldots, x_n$ be i.i.d. with a variance $\sigma^2 \in (0, \infty)$, and let $S_k$ be their partial sums. Let $R_n = \max_{k \le n} \lvert S_k - \frac kn S_n \rvert / (\hat\sigma \sqrt n)$, where $\hat\sigma^2$ is the variance of the sample.
+Let $x_1, \ldots, x_n$ be i.i.d. with a variance $\sigma^2 \in (0, \infty)$, and let $S_k$ be their partial sums. Let $R_n = \max_{k \le n} \lvert S_k - \frac kn S_n \rvert / (\hat\sigma \sqrt n)$, where $\hat\sigma^2 = \frac1n \sum_{k \le n} \big(x_k - \frac1n S_n\big)^2$.
 
 1. Show that $R_n \Rightarrow \max_{t \le 1} \lvert B_t - t B_1 \rvert$. The mean need not be $0$.
 2. Take the $190$ gaps between the coal mining disasters of @ex:ppp-coal. Compute $R_n$ and the index $k$ of the maximum. Do the gaps have one law?

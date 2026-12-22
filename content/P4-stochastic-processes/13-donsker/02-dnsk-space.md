@@ -34,7 +34,7 @@ For the last two we must show that $B$ avoids the bad paths almost surely. This 
 We also need a rule for two random paths that are close to each other. P3 has it for real variables and a constant limit (P3, @thm:wconv-slutsky).
 
 ::: lemma lem:dnsk-close (Close random elements have the same limit)
-Let $X_n$ and $Y_n$ be random elements of a separable metric space $(E, d)$ on one probability space for each $n$. If $X_n \Rightarrow X$ and $d(X_n, Y_n) \to 0$ in probability, then $Y_n \Rightarrow X$.
+Let $X_n$ and $Y_n$ be random elements of a separable metric space $(M, d)$ on one probability space for each $n$. If $X_n \Rightarrow X$ and $d(X_n, Y_n) \to 0$ in probability, then $Y_n \Rightarrow X$.
 :::
 
 ::: proof

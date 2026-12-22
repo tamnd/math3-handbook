@@ -7714,7 +7714,7 @@ symbols:
       - scope: D5/08-berlekamp-welch
         meaning: 'the unknown polynomials of the Berlekamp-Welch algorithm'
       - scope: P4/13-donsker
-        meaning: 'a step with the exponential law of mean 1'
+        meaning: 'an exponential variable with the mean 1'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -8944,7 +8944,7 @@ symbols:
     volume: P3
     local:
       - scope: P4/13-donsker
-        meaning: 'the rescaled empirical process of n uniform points, as G_n(t)'
+        meaning: 'the polygon through the points (U_(i), i/(n+1)) of n uniform points, as G_n(t)'
   - latex: 'A_t'
     meaning: the age at the time t
     volume: P3

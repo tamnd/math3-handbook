@@ -233,13 +233,13 @@ func TestQuakes(t *testing.T) {
 	slices.Sort(v)
 	d := KS(v)
 	s := math.Sqrt(float64(len(v))) * d
-	t.Logf("n = %d, D = %.4f, sqrt(n) D = %.4f, p = %.4f", len(v), d, s, 1-K(s))
+	t.Logf("n = %d, D = %.5f, sqrt(n) D = %.4f, p = %.4f", len(v), d, s, 1-K(s))
 	for i, x := range v {
 		if g := max(float64(i+1)/float64(len(v))-x, x-float64(i)/float64(len(v))); g == d {
 			t.Logf("at %d, %.4f, %v, F_n %.4f", i+1, x, a.Add(time.Duration(x*float64(b.Sub(a)))), float64(i+1)/float64(len(v)))
 		}
 	}
-	near(t, "D", d, 0.0303, 0.00005)
+	near(t, "D", d, 0.03028, 0.000005)
 	near(t, "sqrt(n) D", s, 0.647, 0.0005)
 	near(t, "p-value", 1-K(0.647), 0.80, 0.005)
 	c, err := data.Coal("../data")

@@ -134,7 +134,7 @@ This is a reading task. Look for the class of functionals, for the moments that 
 1. Let $a_k = \lvert S_k - B_k \rvert$. By @eq:dnsk-strong-approximation $a_k / \psi(k) \to 0$ almost surely. The function $\psi$ increases to $\infty$. For $3 \le k_0 < n$
 $$ \frac{1}{\psi(n)} \max_{k \le n} a_k \le \frac{1}{\psi(n)} \max_{k \le k_0} a_k + \sup_{k > k_0} \frac{a_k}{\psi(k)} . $$
 Let $n \to \infty$ and then $k_0 \to \infty$.
-2. This is a reading task. Part 1 shows that it is enough to answer the question for Brownian motion.
+2. This is a reading task. Part 1 shows that it is enough to answer the question for Brownian motion. The answer that is usually quoted is the set of the absolutely continuous paths $x$ with $x(0) = 0$ and $\int_0^1 x'(t)^2 \, dt \le 1$. For a check, look at the time $1$. By the Cauchy-Schwarz inequality these paths have $\lvert x(1) \rvert \le 1$, and the paths $x(t) = ct$ with $\lvert c \rvert \le 1$ reach each value of $[-1, 1]$.
 :::
 
 ::: solution exr:dnsk-distance

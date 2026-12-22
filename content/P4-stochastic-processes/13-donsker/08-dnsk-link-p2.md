@@ -18,14 +18,14 @@ We state the first part without proof [@billingsley1999]. The usual proof works 
 
 P2 states that $\mathbb{P}(\sqrt n \, D_n \le a)$ tends to Kolmogorov's function $K(a)$ (@eq:perm-kolmogorov). So we can now say what $K$ is: the distribution function of the largest absolute value of a Brownian bridge,
 $$ \mathbb{P}\big(\max_{t \le 1} \lvert X_t \rvert \le a\big) = K(a) = 1 - 2 \sum_{k \ge 1} (-1)^{k-1} e^{-2 k^2 a^2} , \qquad a > 0 . $$ {#eq:dnsk-kolmogorov}
-The gap on one side is simpler. By @ex:ctm-bridge the limit of $\mathbb{P}(\sqrt n \sup_t (F_n(t) - t) \ge a)$ is $e^{-2 a^2}$. For large $a$ the first term of the series gives twice this value, one for each side.
+The gap on one side is simpler. By @ex:ctm-bridge the limit of $\mathbb{P}(\sqrt n \sup_t (F_n(t) - t) \ge a)$ is $e^{-2 a^2}$. For large $a$ the first term $2 e^{-2 a^2}$ is nearly all of $1 - K(a)$, one $e^{-2 a^2}$ for each side.
 
 ::: figure fig:dnsk-bridge {fig=p4-dnsk-bridge width=1.0 panels=2}
 (a) The process $\sqrt n (F_n(t) - t)$ for $n = 1000$ simulated uniform points. (b) A simulated Brownian bridge on a grid with $1000$ steps. The numpy seed is $17$. The dotted lines are at $\pm 1.358$, and a path of the bridge leaves the strip between them with the probability $0.05$.
 :::
 
 ::: example ex:dnsk-quakes (The times of large earthquakes)
-The catalogue of @ex:ppp-quiet-months has $457$ earthquakes in the $30$ years from $1990$ to $2019$. If they form a homogeneous Poisson process, then given their number the times are independent and uniform on the $30$ years (@prop:ppp-conditional). The largest gap between $F_n$ and the diagonal is $D_n = 0.0303$. So $\sqrt n \, D_n = 0.647$, and $1 - K(0.647) = 0.80$. The test does not reject the constant rate. It looks at the long run of the record. It does not see that some earthquakes come in pairs within a day, as Chapter 5 found.
+The catalogue of @ex:ppp-quiet-months has $457$ earthquakes in the $30$ years from $1990$ to $2019$. If they form a homogeneous Poisson process, then given their number the times are independent and uniform on the $30$ years (@prop:ppp-conditional). The largest gap between $F_n$ and the diagonal is $D_n = 0.03028$. So $\sqrt n \, D_n = 0.647$, and $1 - K(0.647) = 0.80$. The test does not reject the constant rate. It looks at the long run of the record. It does not see that some earthquakes come in pairs within a day, as Chapter 5 found.
 :::
 
 ## Parameters from the same data {#sec:dnsk-fitted link=P2}
