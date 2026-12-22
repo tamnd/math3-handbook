@@ -52,13 +52,13 @@ $$ \hat w(\omega) = a_0\, \hat r(\omega) + \sum_{j=1}^{J} \frac{(-1)^j a_j}{2} \
 (c) If $x$ is a record of length $N$, then the transform of $x[n]\, w[n]$ at the bin $k$ is $a_0 X[k] + \sum_{j=1}^{J} \frac{(-1)^j a_j}{2} (X[k - j] + X[k + j])$, with the indices taken modulo $N$.
 :::
 
-You prove this in @exr:fftp-hann, first for the Hann window. There (c) says that the windowed transform is $\frac12 X[k] - \frac14 X[k-1] - \frac14 X[k+1]$. The three copies in $\hat w$ have side lobes with alternating signs. Far from the center they nearly cancel, and the side lobes of the Hann window fall like $\frac{1}{\lvert k \rvert^3}$. The price is a main lobe of twice the width.
+You prove this in @exr:fftp-hann, first for the Hann window. There (c) says that the windowed transform is $\frac12 X[k] - \frac14 X[k-1] - \frac14 X[k+1]$. The three copies in $\hat w$ have side lobes with alternating signs. Far from the center they nearly cancel, and the side lobes of the Hann window fall like $\frac{1}{\lvert k \rvert^3}$. The price is a main lobe of twice the width. @fig:fftp-windows shows four of the windows and their transforms.
 
 ::: figure fig:fftp-windows {fig=c6-fftp-windows width=1}
 The rectangular, Hann, Blackman and Kaiser ($\beta = 8.6$) windows of length 64 (insets) and the size of their transforms in decibels relative to the peak $\hat w(0)$. The horizontal axis is the distance from the peak in bins. The dashed lines mark the highest side lobes.
 :::
 
-@fig:fftp-windows shows four of the windows, and the table has four measures for all five at $N = 64$. The width is the distance of the two zeros, or lowest points, beside the peak. The side lobe is the largest value outside of the main lobe. A tone halfway between two bins appears too low, and the column "loss" says by how much. The last column is $N \sum_n w[n]^2 / \big(\sum_n w[n]\big)^2$, the [noise bandwidth]{.idx}: the factor by which the window weakens a tone on a bin against white noise (@exr:fftp-noise-bandwidth).
+The table has four measures for all five windows at $N = 64$. The width is the distance of the two zeros, or lowest points, beside the peak. The side lobe is the largest value outside of the main lobe. A tone halfway between two bins appears too low, and the column "loss" says by how much. The last column is $N \sum_n w[n]^2 / \big(\sum_n w[n]\big)^2$, the [noise bandwidth]{.idx}: the factor by which the window weakens a tone on a bin against white noise (@exr:fftp-noise-bandwidth).
 
 | Window | Width in bins | Side lobe | Loss | Noise bandwidth |
 | --- | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ The rectangular, Hann, Blackman and Kaiser ($\beta = 8.6$) windows of length 64 
 The decibels are relative to $\hat w(0)$. Every row pays for low side lobes with a wide main lobe. The Kaiser window has a parameter for this exchange: a larger $\beta$ lowers the side lobes and widens the main lobe, and $\beta = 0$ is the rectangular window.
 
 ::: example ex:fftp-weak-tone (A weak tone beside a strong one)
-Add to the tone of 440 Hz a tone of 550 Hz with the amplitude $0.01$, which is $-40$ dB relative to the first. It has the position $70.4$. Without a window, the strong tone alone gives $0.0200$ at bin 70, twice the weak tone. In @fig:fftp-weak-tone the sum shows $0.0125$ at bin 70 and $0.0237$ at bin 71. This is a small step in a smooth slope, and nobody would call it a tone.
+Add to the tone of 440 Hz a tone of 550 Hz with the amplitude $0.01$, which is $-40$ dB relative to the first. It has the position $70.4$. Without a window, the strong tone by itself gives $0.0200$ at bin 70, twice the weak tone. In @fig:fftp-weak-tone the sum shows $0.0125$ at bin 70 and $0.0237$ at bin 71. This is a small step in a smooth slope, and nobody would call it a tone.
 
 With the Hann window the strong tone leaks only $0.00011$ into bin 70. The sum shows $0.0091$ there, which is $-40.8$ dB, and at the bins 65 and 75 the values are $0.0004$ and $0.0001$. The weak tone stands free. Its amplitude reads a little low because $70.4$ is not a bin.
 :::

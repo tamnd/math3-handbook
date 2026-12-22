@@ -388,7 +388,7 @@ func TestStrang(t *testing.T) {
 func TestSteps(t *testing.T) {
 	for i, N := range []int{64, 256, 1024} {
 		b := Rectangular(N)
-		x, plain, circulant := SolveGeometric(b, 1e-10)
+		x, plain, circulant := SolveToeplitz(Geometric(N, 0.9), b, 1e-10)
 		near(t, "steps", float64(plain), []float64{40, 92, 144}[i], 2)
 		near(t, "steps with C", float64(circulant), []float64{3, 3, 2}[i], 0)
 		// The solution: 1/1.9 inside, 10/1.9 at the two ends.
@@ -396,7 +396,7 @@ func TestSteps(t *testing.T) {
 		near(t, "x[1]", x[1], 0.1/1.9, 1e-7)
 	}
 	b := NewRand(1).Noise(1024, 1)
-	x, plain, circulant := SolveGeometric(b, 1e-10)
+	x, plain, circulant := SolveToeplitz(Geometric(1024, 0.9), b, 1e-10)
 	near(t, "steps", float64(plain), 201, 3)
 	near(t, "steps with C", float64(circulant), 3, 0)
 	T := Embed(Geometric(1024, 0.9), 2048)
@@ -407,6 +407,54 @@ func TestSteps(t *testing.T) {
 	if r := math.Sqrt(dot(e, e) / dot(b, b)); r > 2e-10 {
 		t.Error("residual", r)
 	}
+}
+
+// TestSquares has the second system of the exercise, with the entries 1/(1 + |j−k|²).
+func TestSquares(t *testing.T) {
+	near(t, "minimum", pi/math.Sinh(pi), 0.272, 5e-4)
+	near(t, "maximum", pi/math.Tanh(pi), 3.153, 5e-4)
+	near(t, "quotient", math.Cosh(pi), 11.59, 5e-3)
+	for i, N := range []int{64, 256, 1024} {
+		c := make([]float64, N)
+		for k := range c {
+			c[k] = 1 / float64(1+k*k)
+		}
+		_, plain, circulant := SolveToeplitz(c, Rectangular(N), 1e-10)
+		near(t, "steps", float64(plain), []float64{26, 32, 32}[i], 2)
+		near(t, "steps with C", float64(circulant), 5, 0)
+	}
+}
+
+// TestSolutions has the small numbers of the answers and solutions.
+func TestSolutions(t *testing.T) {
+	near(t, "bin 18", 440.0/24, 18.33, 5e-3)
+	near(t, "duration", 4096.0/44100, 0.0929, 5e-5)
+	near(t, "delay", 896.0/8000, 0.112, 1e-12)
+	near(t, "long delay", 3968.0/8000, 0.496, 1e-12)
+	near(t, "41.1", 4*BlockCost(33, 256), 41.1, 0.05)
+	near(t, "20.6", 2*BlockCost(33, 256), 20.6, 0.05)
+	near(t, "cot", 1/math.Tan(pi/8), 2.4142, 5e-5)
+	near(t, "cot", 1/math.Tan(3*pi/8), 0.4142, 5e-5)
+	near(t, "power of the tone", 10*math.Log10(0.045), -13.5, 0.05)
+	near(t, "ordinate 5", math.Exp(-5), 0.0067, 5e-5)
+	near(t, "largest above 5", 1-math.Pow(1-math.Exp(-5), 511), 0.968, 5e-4)
+	near(t, "deviation", 1/math.Sqrt(8), 0.354, 5e-4)
+	v := -math.Log(-math.Log(0.95))
+	near(t, "v", v, 2.970, 5e-4)
+	near(t, "limit law", v+math.Log(511), 9.207, 5e-4)
+	near(t, "determinant", 6*4*2*4, 192, 0)
+	near(t, "allowed error", 4.6e-6*65536, 0.30, 5e-3)
+	near(t, "stored transform", 1024*11, 11264, 0)
+	near(t, "ratio of bound and error", RoundingBound(16, math.Ldexp(1, -24), math.Ldexp(1, -24))/SingleError(1<<16, 1), 30, 3)
+	// Rader's convolution for p = 5 and g = 2.
+	x, a, b := []float64{0, 1, 2, 3, 4}, make([]complex128, 4), make([]complex128, 4)
+	for q, n := range []int{1, 3, 4, 2} {
+		a[q] = complex(x[n], 0)
+	}
+	for q, n := range []int{1, 2, 4, 3} {
+		b[q] = root(n, 5)
+	}
+	near(t, "Rader", cmplx.Abs(CircularConvolve(a, b)[0]-DFT(complexes(x, 5))[1]), 0, 1e-12)
 }
 
 func TestRounding(t *testing.T) {

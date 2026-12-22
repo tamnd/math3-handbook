@@ -23,7 +23,7 @@ $$ x_j[n] = \begin{cases} x[n] & \text{if } jB \le n < (j+1)B , \\ 0 & \text{oth
 (c) This is @prop:tgi-zero-padding for two finite signals of the lengths $M + 1$ and $B$, whose convolution has the length $B + M \le L$.
 :::
 
-The outputs of two neighboring blocks overlap in $M$ places, and there we add them. This is the **overlap-add method**.
+The outputs of two neighboring blocks overlap in $M$ places, and there we add them. This is the **overlap-add method**, and @fig:fftp-overlap shows it for three blocks.
 
 ::: algorithm alg:fftp-overlap-add (Overlap-add method)
 Input: a signal $x$ with $x[n] = 0$ for $n < 0$, a filter $h[0], \dots, h[M]$, a length $L > M$.
@@ -70,7 +70,7 @@ A small $L$ wastes the overlap, and a large $L$ pays for the logarithm. For a fi
 
 The best power of 2 is $L = 1024$, and the minimum is flat. A complex product has four real ones, so this is $50.3$ real products per sample against $129$ for the direct sum. The signal and the filter are real, so one complex transform can carry two blocks, one in the real part and one in the imaginary part. Then the count falls to $25.1$.
 
-The price is a delay. The value $y[jB]$ can leave only after the whole block $j$ has arrived. At 8000 samples per second, a block of 896 samples takes $0.112$ seconds. For a call this is a lot, and a shorter block may be better although it costs more.
+The price is a delay. The value $y[jB]$ can leave only after the whole block $j$ has arrived. At 8000 samples per second, a block of 896 samples takes $0.112$ seconds. For a call this is a long time, and a shorter block may be better although it costs more.
 
 ::: check chk:fftp-overlap
 1. A filter has 3 taps and $B = 4$. Which outputs $y[n]$ get contributions from two blocks?

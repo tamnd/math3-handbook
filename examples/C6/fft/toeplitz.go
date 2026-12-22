@@ -100,11 +100,10 @@ func Geometric(N int, rho float64) []float64 {
 	return t
 }
 
-// SolveGeometric solves the system with the entries 0.9^|j−k| and the right side b, and returns the solution and the
-// steps of PCG without a preconditioner and with Strang's circulant matrix.
-func SolveGeometric(b []float64, tol float64) (x []float64, plain, circulant int) {
+// SolveToeplitz solves the system with the symmetric Toeplitz matrix of the first column t and the right side b, and
+// returns the solution and the steps of PCG without a preconditioner and with Strang's circulant matrix.
+func SolveToeplitz(t, b []float64, tol float64) (x []float64, plain, circulant int) {
 	N := len(b)
-	t := Geometric(N, 0.9)
 	T, C := Embed(t, 2*N), NewCirculant(StrangColumn(t))
 	mul := func(v []float64) []float64 { return T.Mul(v)[:N] }
 	_, plain = PCG(mul, func(v []float64) []float64 { return append([]float64(nil), v...) }, b, tol)

@@ -8,7 +8,7 @@ You record a sound for an eighth of a second, 1024 numbers at 8000 samples per s
 A tone of 440 Hz with the amplitude 1, cut to 1024 samples at 8000 samples per second. The thin curve is $\frac{2}{N} \lvert \hat x \rvert$, the size of the transform of the cut signal in units of the amplitude. The dots are its values at the bins, $7.8125$ Hz apart. The tone lies at the position $56.32$ (dashed line). Bin 56 shows $0.840$ and bin 57 shows $0.395$.
 :::
 
-The first two sections read such a spectrum: where the entries sit on the frequency axis, why a tone spreads over many of them, and how a window makes a weak tone visible beside a strong one. The next three are about speed. The fast transform of N8 needs a length that is a power of 2. We remove this condition, and we filter signals that are too long for one transform. Then the fast transform solves linear systems, and we bound its rounding errors.
+The first two sections read such a spectrum. Where do the entries sit on the frequency axis? Why does a tone spread over many of them? And how does a window make a weak tone visible beside a strong one? The next three are about speed. The fast transform of N8 needs a length that is a power of 2. We remove this condition, and we filter signals that are too long for one transform. Then the fast transform solves linear systems, and we bound its rounding errors.
 
 The last section asks what is left when the sound is noise. The spectrum of noise is as rough as the noise, and it stays rough however long we record. We find the law of its entries, and with it a test that tells a hidden tone from chance.
 

@@ -30,7 +30,7 @@ $$ \varepsilon_s \le \varepsilon_{s-1} + \eta (1 + \varepsilon_{s-1}) , \qquad \
 With $\varepsilon_0 = 0$ this gives $1 + \varepsilon_t \le (1 + \eta)^t \le e^{t\eta} \le \frac{1}{1 - t\eta}$. (For $x = 0$ all is $0$.)
 :::
 
-Why is the growth so slow? Each number of $X$ depends on all $N$ numbers of $x$, but only over $t$ operations in a row. And a unitary map does not enlarge the errors that are already there. The sum @eq:fftp-dft in its plain form has chains of $N$ additions, and its bound contains $N$ in the place of $\log_2 N$.
+Why is the growth so slow? Each number of $X$ depends on all $N$ numbers of $x$, but only over $t$ operations in a row. And a unitary map does not enlarge the errors that are already there. The sum @eq:fftp-dft in its plain form has chains of $N$ additions, and a bound of the same kind contains $N$ in the place of $\log_2 N$.
 
 In single precision $u = 2^{-24}$. For $N = 2^{16}$ the bound is $4.6 \cdot 10^{-6}$. The proof in [@higham2002, Chapter 24] groups the errors in another way, with $1 + 4\sqrt2$ in the place of $2 + 2\sqrt2$ for $\mu = u$, and the bound becomes $6.4 \cdot 10^{-6}$. @fig:fftp-rounding compares with measured errors for random complex signals. They are about 30 times smaller, $1.6 \cdot 10^{-7}$ at $N = 2^{16}$, because errors of different signs cancel. In double precision, a transform of the length $2^{20}$ has a relative error of at most $1.07 \cdot 10^{-14}$.
 
@@ -38,7 +38,7 @@ In single precision $u = 2^{-24}$. For $N = 2^{16}$ the bound is $4.6 \cdot 10^{
 Relative error of the radix-2 transform in single precision in the 2-norm, for one random complex signal of each length (dots). The solid line is the bound @eq:fftp-round with $\mu = u$. The dashed line is $u \log_2 N$, and the dotted line is $u$. Both axes are logarithmic.
 :::
 
-The theorem says that the whole vector is accurate, not each entry. An entry $X[k]$ that is much smaller than the others can have a large relative error. In decibels, errors of the relative size $10^{-7}$ make a floor near $-140$ dB relative to the whole spectrum, and a tone below it is lost.
+The theorem says that the whole vector is accurate, not each entry. An entry $X[k]$ that is much smaller than the others can have a large relative error. Errors of the relative size $10^{-7}$ are $-140$ dB relative to the norm of the whole spectrum. A tone far below this level is lost.
 
 ::: pitfall pit:fftp-twiddle-recursion (Twiddle factors by repeated products)
 It is tempting to compute $w^{k+1} = w^k \cdot w$ and to save the calls of sine and cosine. Then the error $\mu$ grows with $k$, in the worst case like $ku$. For $k$ up to $\frac N2$ this destroys the bound, since @eq:fftp-eta contains $\mu$ in full. Compute each factor by itself, or by formulas with order $\log_2 k$ products.

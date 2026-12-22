@@ -25,7 +25,7 @@ Let $T$ be symmetric and [[positive-definite|positive definite]]. The conjugate 
 
 Let $t$ be a real signal with $t[-k] = t[k]$ and $\sum_k \lvert t[k] \rvert < \infty$, that is, an even element of the [[wiener-algebra|Wiener algebra]] of N7. Its transform $\hat t(\omega) = \sum_k t[k]\, e^{-ik\omega}$ is real and continuous. Let $m$ and $M$ be its minimum and maximum, and let $T_N$ be the $N \times N$ Toeplitz matrix with the entries $t[j - k]$. For a vector $x \in \mathbb{C}^N$, taken as a cut signal,
 $$ x^* T_N\, x = \sum_{j,k} \overline{x[j]}\, t[j - k]\, x[k] = \frac{1}{2\pi} \int_{-\pi}^{\pi} \hat t(\omega)\, \lvert \hat x(\omega) \rvert^2 \, d\omega . $$ {#eq:fftp-toeplitz-form}
-To see this, insert the series of $\hat t$, which converges uniformly, and use that $\frac{1}{2\pi} \int e^{-i\ell\omega} \, d\omega$ is 1 for $\ell = 0$ and 0 for other integers. By @eq:ltis-energy the integral lies between $m \lVert x \rVert^2$ and $M \lVert x \rVert^2$. So all eigenvalues of $T_N$ lie in $[m, M]$ by @thm:man-courant-fischer. If $\hat t > 0$, then every $T_N$ is positive definite with a condition number of at most $\frac Mm$.
+To see this, insert the series of $\hat t$, which converges uniformly, and use that $\frac{1}{2\pi} \int e^{-i\ell\omega} \, d\omega$ is 1 for $\ell = 0$ and 0 for other integers. For $\hat t = 1$ the formula says that the mean of $\lvert \hat x \rvert^2$ is $\lVert x \rVert^2$. So the integral lies between $m \lVert x \rVert^2$ and $M \lVert x \rVert^2$. So all eigenvalues of $T_N$ lie in $[m, M]$ by @thm:man-courant-fischer. If $\hat t > 0$, then every $T_N$ is positive definite with a condition number of at most $\frac Mm$.
 
 This can be large. In 1986 Strang proposed as a [[preconditioner]] the circulant matrix that has the same middle diagonals as $T_N$. It has the first column
 $$ c_N[n] = \begin{cases} t[n] & \text{if } 0 \le n \le \frac N2 , \\ t[N - n] & \text{if } \frac N2 < n < N . \end{cases} $$ {#eq:fftp-strang}
@@ -63,9 +63,11 @@ Let $V$ be the span of the eigenvectors of $S$ whose eigenvalues satisfy $\lvert
 Finally, the eigenvalues of $S$ are values of $\frac{x^* T_N x}{x^* C_N x}$. The numerator lies in $[m, M]$ and the denominator in $[\frac m2, 2M]$ for $\lVert x \rVert = 1$.
 :::
 
-Now @prop:cgm-cluster bounds the steps. Take each eigenvalue outside of $[1 - \varepsilon, 1 + \varepsilon]$ as a center, at most $2K$ of them, and take the center $1$ another $s$ times. An eigenvalue $\lambda$ near 1 has $\lvert 1 - \lambda/\lambda' \rvert \le \frac{4M}{m}$ for each outer center $\lambda'$, and an outer eigenvalue is its own center. So after $2K + s$ steps the error is at most
-$$ \Big( \frac{4M}{m} \Big)^{2K} \varepsilon^s $$
-times the first error, in the norm of the proposition. For a fixed accuracy this needs a number of steps that does not depend on $N$. The whole solution then costs of the order of $N \log N$ operations.
+Now the argument of @prop:cgm-cluster bounds the steps. Let $\lambda'_1, \dots, \lambda'_r$ with $r \le 2K$ be the eigenvalues outside of $[1 - \varepsilon, 1 + \varepsilon]$, and take the polynomial
+$$ q(\lambda) = (1 - \lambda)^s \prod_{i=1}^{r} \Big( 1 - \frac{\lambda}{\lambda'_i} \Big) , \qquad q(0) = 1 . $$
+It is $0$ at the outer eigenvalues. At the others $\lvert 1 - \lambda \rvert \le \varepsilon$ and $\lvert 1 - \lambda/\lambda'_i \rvert \le \frac{4M}{m}$ by (b). So by @eq:cgm-minmax and @prop:pcd-pcg the error after $2K + s$ steps is at most
+$$ \Big( \frac{4M}{m} \Big)^{2K} \varepsilon^s $$ {#eq:fftp-steps}
+times the first error, in the norm $\lVert e \rVert_{T_N}$. For a fixed accuracy the count of steps does not depend on $N$. The whole solution then costs of the order of $N \log N$ operations.
 
 ::: example ex:fftp-toeplitz-system (The entries $0.9^{\lvert j-k \rvert}$)
 Let $t[k] = \rho^{\lvert k \rvert}$ with $\rho = 0.9$. Two geometric series give $\hat t(\omega) = \frac{1 - \rho^2}{1 - 2\rho \cos \omega + \rho^2}$, with the minimum $m = \frac{1 - \rho}{1 + \rho} = \frac{1}{19}$ and the maximum $M = 19$. So the condition number is below $361$ for every $N$. For $N = 1024$ it is $360.7$.
@@ -79,7 +81,7 @@ We solve $T_N x = b$ with $b = (1, \dots, 1)$ until the residual is $10^{-10}$ o
 | steps without a preconditioner | 40 | 92 | 144 |
 | steps with Strang's matrix | 3 | 3 | 2 |
 
-The first row can change by one or two with the rounding of your machine. For a right side of random numbers and $N = 1024$ the counts are about $201$ and $3$.
+The first row can change by one or two with the rounding of your machine. For a right side of random numbers and $N = 1024$ the counts are about $201$ and $3$. @fig:fftp-eigenvalues shows the eigenvalues before and after.
 :::
 
 ::: figure fig:fftp-eigenvalues {fig=c6-fftp-eigenvalues width=1}
@@ -89,7 +91,7 @@ Eigenvalues for $t[k] = 0.9^{\lvert k \rvert}$, each one a mark on a logarithmic
 The theorem needs $\hat t > 0$ on the whole circle. If $\hat t$ has a zero, the condition numbers of $T_N$ grow with $N$, and $C_N$ can be singular. The decay of $t$ matters too. The matrix @eq:fftp-strang drops the corners of $T_N$, and this is harmless only if they are small.
 
 ::: remark rem:fftp-other-preconditioners (Complex entries, other choices)
-The theorem and its proof hold for complex $t$ with $t[-k] = \overline{t[k]}$, if $c_N[n] = \overline{t[N - n]}$ for $n > \frac N2$ and, for even $N$, the entry $c_N[\frac N2]$ is replaced by $0$. T. Chan proposed the circulant matrix that is nearest to $T_N$ in the sum of the squares of the entries. It has the first column $\frac{(N - n)\, t[n] + n\, t[n - N]}{N}$, and it is positive definite whenever $T_N$ is. Chan and Strang proved the clustering of the eigenvalues in 1989 [@chanstrang1989].
+The theorem and its proof hold for complex $t$ with $t[-k] = \overline{t[k]}$, if $c_N[n] = \overline{t[N - n]}$ for $n > \frac N2$ and, for even $N$, the entry $c_N[\frac N2]$ is replaced by $0$. T. F. Chan proposed the circulant matrix that is nearest to $T_N$ in the Frobenius norm [@chan1988]. It has the first column $\frac{(N - n)\, t[n] + n\, t[n - N]}{N}$, and it is positive definite whenever $T_N$ is.
 :::
 
 ::: check chk:fftp-toeplitz

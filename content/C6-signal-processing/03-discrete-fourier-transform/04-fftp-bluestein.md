@@ -73,7 +73,7 @@ where the first term uses $b[1]$ and the third uses $b[15]$. Times $c[1]$ this i
 For $N = 10^6$ the number $\frac{\pi n^2}{N}$ grows to about $3 \cdot 10^6$. Its rounding error is then of the size $3 \cdot 10^6\, u$, and all of it goes into the angle. So reduce $n^2$ modulo $2N$ with integers first, as in step 2. Do not reduce modulo $N$: this changes the sign of $c[n]$ whenever $\lfloor n^2/N \rfloor$ is odd.
 :::
 
-There is a second way for prime lengths, found by Rader two years earlier. It orders the bins by the powers of a [[primitive-root|primitive root]] and also ends in a convolution (@exr:fftp-rader). So every length has a fast transform, and "of order $N \log N$" needs no condition on $N$.
+There is a second way for prime lengths, found by Rader two years earlier. It orders the bins by the powers of a primitive root, a number whose powers give all classes modulo $N$ except $0$. It also ends in a convolution (@exr:fftp-rader). So every length has a fast transform, and "of order $N \log N$" needs no condition on $N$.
 
 ::: check chk:fftp-bluestein
 1. Which $L$ does the algorithm take for $N = 500$, and which for $N = 520$?

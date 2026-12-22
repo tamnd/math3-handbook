@@ -31,14 +31,14 @@ Let $N$ be even, and let $x[0], \dots, x[N-1]$ be independent with the law $\mat
 ::: proof
 The vectors $e^{2\pi i jk/N}$, $0 \le k < N$, are orthogonal in $\mathbb{C}^N$ with the square norm $N$ (@prop:cip-dft-unitary). Take real and imaginary parts. The $N$ real vectors with the entries
 $$ \tfrac{1}{\sqrt N} , \quad \tfrac{(-1)^n}{\sqrt N} , \quad \sqrt{\tfrac 2N} \cos \tfrac{2\pi kn}{N} , \quad \sqrt{\tfrac 2N} \sin \tfrac{2\pi kn}{N} \qquad \big( 0 < k < \tfrac N2 \big) $$ {#eq:fftp-real-basis}
-are an orthonormal basis of $\mathbb{R}^N$. For example, with $e_k$ for the vector of the exponentials, $\cos$ is $\frac12 (e_k + e_{N-k})$, with the square norm $\frac14 (N + N) = \frac N2$. The products of two different vectors in the list vanish, because each pair $e_k, e_{N-k}$ spans the cosine and the sine of the same $k$ only, and $(e_k + e_{N-k}) \perp (e_k - e_{N-k})$.
+are an orthonormal basis of $\mathbb{R}^N$. For example, with $e_k$ for the vector of the exponentials, $\cos$ is $\frac12 (e_k + e_{N-k})$, with the square norm $\frac14 (N + N) = \frac N2$. Vectors in the list with different $k$ use different exponentials, so they are orthogonal. For the cosine and the sine of the same $k$, use $(e_k + e_{N-k}) \perp (e_k - e_{N-k})$.
 
 Let $Q$ be the orthogonal matrix with these rows, and $Z = \frac1\sigma Qx$. By @lem:fftp-rotation the entries of $Z$ are independent and standard normal. Call them $A_0$, $A_{N/2}$, $A_k$ and $B_k$ in the order of @eq:fftp-real-basis. Then $X[0] = \sigma \sqrt N A_0$, $X[\frac N2] = \sigma \sqrt N A_{N/2}$ and $X[k] = \sigma \sqrt{\frac N2}\, (A_k - i B_k)$. So
 $$ I[0] = \sigma^2 A_0^2 , \qquad I[\tfrac N2] = \sigma^2 A_{N/2}^2 , \qquad I[k] = \frac{\sigma^2}{2} \big( A_k^2 + B_k^2 \big) . $$ {#eq:fftp-ordinates}
 Different ordinates use different entries of $Z$, and (a) follows from @prop:jd-functions-independent. The sum $A_k^2 + B_k^2$ has the law $\chi^2(2)$, which is the exponential law with the mean 2 (@def:cl-chi-squared). Half of it has the mean 1. This gives (b), with the variance from @prop:cl-exponential-moments, and (c) with the mean 1 and the variance 2 of $\chi^2(1)$.
 :::
 
-Look at (b) once more. The number $N$ does not appear in the law. A record that is 16 times longer has 16 times as many ordinates, and each of them is as uncertain as before: its standard deviation equals its mean. A longer record does not make the spectrum of noise smoother (@fig:fftp-periodogram). This fact surprised many who computed periodograms in the first half of the twentieth century and took the highest peaks for hidden cycles.
+Look at (b) once more. The number $N$ does not appear in the law. A record that is 16 times longer has 16 times as many ordinates, and each of them is as uncertain as before: its standard deviation equals its mean. A longer record does not make the spectrum of noise smoother (@fig:fftp-periodogram). So a high peak in such a plot is not yet a sign of a tone.
 
 ## Averaging
 
@@ -88,7 +88,7 @@ White noise with $\sigma = 1$. Left: the periodogram of 256 samples. Middle: of 
 
 ## Is there a tone?
 
-A pure tone of the amplitude $A$ at a bin $k$ adds a term $\frac{A^2 N}{4}$ to the size of $I[k]$. This term grows with $N$, and the noise does not. So a longer record does help to find a tone. But how high must a peak be? A single ordinate exceeds $3.00\, \sigma^2$ with the probability $0.05$. If we look at 511 ordinates, some of them will do so almost surely. We must ask for the largest one.
+A pure tone of the amplitude $A$ at a bin $k$ with $0 < k < \frac N2$ raises the mean of $I[k]$ by $\frac{A^2 N}{4}$. This term grows with $N$, and the noise does not. So a longer record does help to find a tone. But how high must a peak be? A single ordinate exceeds $3.00\, \sigma^2$ with the probability $0.05$. If we look at 511 ordinates, some of them will do so almost surely. We must ask for the largest one.
 
 ::: proposition prop:fftp-largest-ordinate (The largest ordinate)
 Let $x$ be as in @thm:fftp-periodogram, let $m = \frac N2 - 1 \ge 1$, and let $\sigma^2$ be known. For $s \ge 0$,
@@ -98,7 +98,7 @@ This probability is $\alpha \in (0, 1)$ for $s = s_\alpha = -\log\big( 1 - (1 - 
 
 You prove this in @exr:fftp-largest-ordinate. For $N = 1024$ we have $m = 511$, and $s_\alpha = 9.207$ for $\alpha = 0.05$ and $10.84$ for $\alpha = 0.01$. The number $s_\alpha$ grows like $\log m$, so a longer search costs little.
 
-This is a test with the [[significance-level|significance level]] $\alpha$ for the hypothesis that the record is noise with the variance $\sigma^2$. Look at the bins between $0$ and $\frac N2$, and report a tone if the largest ordinate exceeds $s_\alpha \sigma^2$. The variance must be known, for example from a long record without the tone. If we estimate it from the same ordinates, the law of the ratio is another one. Fisher found it in 1929 [@fisher1929].
+This gives a test. Look at the bins between $0$ and $\frac N2$, and report a tone if the largest ordinate exceeds $s_\alpha \sigma^2$. If the record is noise with the variance $\sigma^2$, this false alarm has the probability $\alpha$. The variance must be known, for example from a long record without the tone. If we estimate it from the same ordinates, the law of the ratio is another one. Fisher found it in 1929 [@fisher1929].
 
 ::: example ex:fftp-hidden-tone (A tone hidden in noise)
 We take $N = 1024$ values of noise with $\sigma = 1$ from our generator with the seed 1. The largest ordinate is $6.62$, at bin 52. It is below $9.207$, and we report nothing.
