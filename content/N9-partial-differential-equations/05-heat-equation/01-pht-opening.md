@@ -26,9 +26,9 @@ The function in the brackets is constant. If $w$ and $w'$ stay bounded as $r \to
 
 ## The heat kernel
 
-The heat kernel on $\mathbb{R}^n$ is the function
+The [[heat-kernel|heat kernel]] on $\mathbb{R}^n$ is the function
 $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad x \in \mathbb{R}^n , \; t > 0 . $$ {#eq:pht-kernel}
-N8 has its relative on the circle (@def:fwrk-heat-kernel). @fig:pht-scaling shows how the curves of @fig:pht-opening fall on one curve.
+N8 finds it by the Fourier transform (@def:fpde-heat-kernel), and has its relative on the circle (@def:fwrk-heat-kernel). @fig:pht-scaling shows how the curves of @fig:pht-opening fall on one curve.
 
 ::: figure fig:pht-scaling {fig=n9-pht-scaling width=0.95}
 (a) The kernel $K_t(x)$ for $n = 1$ and $t = \frac14, 1, 4$. (b) The same three curves with $\sqrt t \, K_t(x)$ drawn over $\frac{x}{\sqrt t}$. They are one curve, the profile $(4\pi)^{-1/2} e^{-y^2/4}$. The marks are values of the three curves.
