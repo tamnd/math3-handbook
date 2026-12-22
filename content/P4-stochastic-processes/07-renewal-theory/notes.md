@@ -6,7 +6,7 @@ title: Notes
 
 William Feller studied recurrent events in 1949. These are events with i.i.d. whole gaps, such as the visits of a chain to a state [@feller1949]. David Blackwell proved in 1948 the theorem on the renewals in a window for non-arithmetic laws [@blackwell1948]. Walter Smith's survey of 1958 shows how far the theory had come ten years later [@smith1958].
 
-The theory of queues grew beside it. David Kendall looked at a queue at the departures in 1953, so that a process without the Markov property gave a Markov chain [@kendall1953]. F. G. Foster's paper on such chains is from the same year [@foster1953]. John Little proved $L = \lambda W$ in 1961 [@little1961]. Felix Pollaczek and Aleksandr Khinchine gave their names to the formula for the mean length.
+The theory of queues grew beside it. David Kendall looked at a queue at the departures in 1951, so that a process without the Markov property gave a Markov chain [@kendall1951]. His paper of 1953 applies the method to queues with many servers [@kendall1953], and F. G. Foster's paper on such chains is from the same year [@foster1953]. John Little proved $L = \lambda W$ in 1961 [@little1961]. Felix Pollaczek and Aleksandr Khinchine gave their names to the formula for the mean length.
 
 ## Where it goes
 

@@ -6,8 +6,8 @@ title: Summary
 - Wald's identity at the first renewal after $t$ ties the mean count to the mean wait: $U(t) = \frac t\mu - 1 + \frac{\mathbb{E}[R_t]}{\mu}$ (@eq:renw-count-residual). It gives $U(t)/t \to 1/\mu$ (@thm:renw-elementary).
 - Conditioning on the first gap gives a renewal equation. Its only locally bounded solution is $Z(t) = \mathbb{E}[\sum_{n \le N_t} z(t - S_n)]$ (@prop:renw-equation).
 - Far from the start a window of length $h$ holds $h/\mu$ renewals on average, for non-arithmetic laws (@thm:renw-blackwell).
-- If $z$ is directly Riemann integrable, the solution tends to $\frac1\mu \int_0^\infty z(s) \, ds$ (@thm:renw-key).
-- The gap that covers a late time $t$ has the size-biased law, and $t$ lies uniformly in it. The mean residual life tends to $\mathbb{E}[X^2]/(2\mu)$ (@prop:renw-age-limit).
+- If the law is non-arithmetic and $z$ is directly Riemann integrable, the solution tends to $\frac1\mu \int_0^\infty z(s) \, ds$ (@thm:renw-key).
+- For a non-arithmetic law the gap that covers a late time $t$ has the size-biased law in the limit, and $t$ lies uniformly in it. The mean residual life tends to $\mathbb{E}[X^2]/(2\mu)$ (@prop:renw-age-limit).
 - A long-run reward per unit of time is the mean reward of one cycle over the mean length of one cycle (@thm:renw-reward, @prop:renw-regenerative).
 - In a queue that empties again and again, $L = \lambda W$ for any order of service (@thm:renw-little). In the M/G/1 queue $L = \rho + \frac{\lambda^2 \mathbb{E}[B^2]}{2(1 - \rho)}$, so irregular services make a longer line (@prop:renw-pollaczek-khinchine).
 - For a chain the sums over excursions are i.i.d., and this gives a central limit theorem. Its variance is the mean square of one block sum over the mean return time (@thm:renw-chain-clt). For two states it is $\pi_0 \pi_1 \frac{1 + \lambda}{1 - \lambda}$ (@eq:renw-two-state-variance).

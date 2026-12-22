@@ -2,7 +2,7 @@
 title: Little's law and the M/G/1 queue
 ---
 
-P3 proved Little's law $L = \lambda W$ under two assumptions: the customers leave in the order of arrival, and the mean time $W$ in the system exists as a limit (P3, @prop:mkv-little). For a queue that empties again and again, renewal theory proves the second and does not need the first.
+P3 proved Little's law $L = \lambda W$ for customers who leave in the order of arrival, when the arrival rate $\lambda$ and the mean time $W$ in the system exist as limits (P3, @prop:mkv-little). For a queue that empties again and again, renewal theory proves that both limits exist, and it does not need the order.
 
 ## Little's law
 
@@ -38,7 +38,7 @@ Arrivals (upper staircase) and departures (lower staircase) in two cycles of a q
 
 The **M/G/1 queue** has one server. Customers arrive in a Poisson process of rate $\lambda$, and their service times $B_1, B_2, \ldots$ are i.i.d. with a general law on $(0, \infty)$, independent of the arrivals. The queue starts empty, and we serve in the order of arrival. The M stands for memoryless and the G for general. The load $\rho = \lambda \, \mathbb{E}[B_1]$ is the mean number of arrivals during one service, and we assume $\rho < 1$.
 
-For a general law of $B$ the number in the system is no Markov process, since the past of the running service matters. Kendall looked at the queue only at the times when a customer leaves [@kendall1953]. Let $D_n$ be the number of customers that customer $n$ leaves behind. The next customer to leave is served after that, and during this service $J_{n+1}$ new customers arrive. So
+For a general law of $B$ the number in the system is no Markov process, since the past of the running service matters. Kendall looked at the queue only at the times when a customer leaves [@kendall1951]. Let $D_n$ be the number of customers that customer $n$ leaves behind. The next customer to leave is served after that, and during this service $J_{n+1}$ new customers arrive. So
 $$ D_{n+1} = \max(D_n - 1, 0) + J_{n+1} , \qquad D_0 = 0 . $$ {#eq:renw-departures}
 The $J_n$ are i.i.d., since they count arrivals in disjoint service periods. Given $B = b$, the number $J$ is Poisson with the mean $\lambda b$. So $(D_n)$ is a Markov chain on $\mathbb{N}$, the *embedded chain*. Chapter 3 studied it for Poisson $J$, the case of a constant service time. Here
 $$ \mathbb{E}[J] = \rho , \qquad \mathbb{E}[J(J - 1)] = \lambda^2 \, \mathbb{E}[B^2] . $$ {#eq:renw-arrival-moments}
@@ -60,7 +60,7 @@ The left side is $\sum_j \pi(j) (1 + s + \cdots + s^{j-1})$, which increases to 
 
 *The queue regenerates.* Let $S_n$ be the time at which the server becomes idle for the $n$-th time. The arrivals after $S_n$ are a new Poisson process, independent of the past, and the service times to come are new. So the cycles are i.i.d. The number $\nu_1$ of customers in a cycle is the return time of the embedded chain to $0$, so $\mathbb{E}[\nu_1] = 1/\pi(0) = 1/(1 - \rho)$ by @eq:cmc-kac. A cycle is an idle time with the mean $1/\lambda$ and $\nu_1$ services. The event $\{\nu_1 \ge i\}$ is decided before the service of customer $i$ begins, so as in Wald's identity $\mu = \frac1\lambda + \mathbb{E}[B] \, \mathbb{E}[\nu_1] = \frac{1}{\lambda (1 - \rho)}$. So the rate of the arrivals in @eq:renw-little is $\mathbb{E}[\nu_1]/\mu = \lambda$.
 
-*The two means agree.* The customers that customer $i$ leaves behind are those who arrived during the time $W_i$. This time depends only on the arrivals up to $a_i$ and on the services $B_1, \ldots, B_i$, and so does the event $\{\nu_1 \ge i\}$. The later arrivals are independent of both. So $\mathbb{E}[D_i \mathbf{1}_{\{\nu_1 \ge i\}}] = \lambda \, \mathbb{E}[W_i \mathbf{1}_{\{\nu_1 \ge i\}}]$, and the sum over $i$ gives $\mathbb{E}[\sum_{i=1}^{\nu_1} D_i] = \lambda \, \mathbb{E}[V_1]$. The left side is $\mathbb{E}[\nu_1] \sum_j j \, \pi(j)$ by @eq:cmc-excursion-measure and @thm:cmc-invariant-measure. It is finite, so $\mathbb{E}[V_1] < \infty$ and @thm:renw-little applies. Hence $\sum_j j \, \pi(j) = \lambda \, \mathbb{E}[V_1] / \mathbb{E}[\nu_1] = \lambda W = L$.
+*The two means agree.* The customers that customer $i$ leaves behind are those who arrived during the time $W_i$. This time depends only on the arrivals up to $a_i$ and on the services $B_1, \ldots, B_i$, and so does the event $\{\nu_1 \ge i\}$. The later arrivals are independent of both. So $\mathbb{E}[D_i \mathbf{1}_{\{\nu_1 \ge i\}}] = \lambda \, \mathbb{E}[W_i \mathbf{1}_{\{\nu_1 \ge i\}}]$, and the sum over $i$ gives $\mathbb{E}[\sum_{i=1}^{\nu_1} D_i] = \lambda \, \mathbb{E}[V_1]$. Since $D_0 = D_{\nu_1} = 0$, the left side is $\mathbb{E}[\nu_1] \sum_j j \, \pi(j)$ by @eq:cmc-excursion-measure and @thm:cmc-invariant-measure. It is finite, so $\mathbb{E}[V_1] < \infty$ and @thm:renw-little applies. Hence $\sum_j j \, \pi(j) = \lambda \, \mathbb{E}[V_1] / \mathbb{E}[\nu_1] = \lambda W = L$.
 :::
 
 The service law enters only through its first two moments. At the same load, irregular services make a longer line (@fig:renw-mg1), and the reason is the inspection paradox. A customer who finds the server busy waits for the rest of a service that has already begun, and this rest has the mean $\mathbb{E}[B^2] / (2 \mathbb{E}[B])$. The factor $1/(1 - \rho)$ comes from the customers in front (@exr:renw-pk-wait).

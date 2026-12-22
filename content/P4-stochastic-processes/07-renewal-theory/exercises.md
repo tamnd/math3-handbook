@@ -51,6 +51,21 @@ $$ W_q = \frac{\lambda \, \mathbb{E}[B^2]}{2 (1 - \rho)} = \frac{\rho}{1 - \rho}
 3. A server has the load $0.8$ and exponential services. Is it better for $W_q$ to make all services equally long, or to make each service 10 percent shorter?
 :::
 
+::: exercise exr:renw-last-first {level=2}
+In the M/G/1 queue with $\rho < 1$ and $\mathbb{E}[B^2] < \infty$ the server now always takes the customer who came last. A service that has begun is not interrupted.
+
+1. Show that $W$ is the same as in the order of arrival.
+2. In one cycle customers arrive at the times $0$, $1$ and $2$, and the services last $3$, $1$ and $2$ in the order in which they are given. Find the times in the system for both rules.
+:::
+
+::: exercise exr:renw-on-off {level=2}
+A machine works for a time $Y_n$ and is then repaired for a time $Z_n$, for $n = 1, 2, \ldots$. The pairs $(Y_n, Z_n)$ are i.i.d., and $X_n = Y_n + Z_n > 0$ has the mean $\mu < \infty$. Let $p(t)$ be the probability that the machine works at the time $t$.
+
+1. Find the renewal equation of $p$.
+2. Let the law of $X$ be non-arithmetic. Find the limit of $p(t)$.
+3. What happens for $Y_n = Z_n = 1$?
+:::
+
 ::: exercise exr:renw-two-state-check {level=2}
 Consider the two-state chain of @ex:renw-two-state.
 
@@ -90,7 +105,7 @@ So in the limit the point $t$ lies uniformly in its gap, independently of the le
 :::
 
 ::: exercise exr:renw-blackwell-coupling {level=4 source=blackwell1948}
-Prove part 2 of @thm:renw-blackwell by a coupling for a gap $X$ with a density and $\mu < \infty$. Let $(S'_n)$ be the process of @exr:renw-stationary with its own gaps $X'_1, X'_2, \ldots$, independent of $(S_n)$. Take two facts from Durrett [@durrett2019, Theorems 5.4.1 and 5.4.8]. A random walk on $\mathbb{R}$ with integrable steps of mean $0$ is recurrent. It then comes close to each point of the smallest closed group that carries its steps, infinitely often.
+Prove part 2 of @thm:renw-blackwell by a coupling for a gap $X$ with a density and $\mu < \infty$. Let $(S'_n)$ be the process of @exr:renw-stationary with its own gaps $X'_1, X'_2, \ldots$, independent of $(S_n)$. Take two facts from Durrett [@durrett2019, Theorems 5.4.8 and 5.4.1]. A random walk on $\mathbb{R}$ with integrable steps of mean $0$ is recurrent. It then comes close to each point of the smallest closed group that carries its steps, infinitely often.
 
 1. Fix $\varepsilon > 0$. Show that the index $K = \min\{n \ge 0 : |S_n - S'_n| < \varepsilon\}$ is finite almost surely.
 2. Let $S''_n = S'_n$ for $n \le K$, and $S''_n = S'_K + (S_n - S_K)$ for $n > K$. Show that $(S''_n)$ has the law of $(S'_n)$.

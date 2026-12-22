@@ -2,7 +2,7 @@
 title: Blackwell's theorem and the key renewal theorem
 ---
 
-Far from the start a window $(t, t + h]$ should hold $h / \mu$ renewals on average. There is one obstacle. If all lifetimes are whole numbers of days, a window of one hour can be empty for every day.
+Far from the start a window $(t, t + h]$ should hold $h / \mu$ renewals on average. There is one obstacle. If all lifetimes are whole numbers of days, a window of one hour can be empty on each day.
 
 ::: definition def:renw-arithmetic (Arithmetic law)
 The law of $X > 0$ is an *arithmetic law* if $\mathbb{P}(X \in \{d, 2d, 3d, \ldots\}) = 1$ for some $d > 0$. The largest such $d$ is the *span* of the law. Otherwise the law is *non-arithmetic*.
@@ -17,7 +17,7 @@ The largest $d$ exists: if $\mathbb{P}(X = x_0) > 0$, then each such $d$ is one 
 Both parts together are **Blackwell's renewal theorem**. They hold for $\mu = \infty$ too, with the limit $0$.
 :::
 
-We prove part 1 for $\mu < \infty$, and @exr:renw-blackwell-infinite does the case $\mu = \infty$. We do not prove part 2. Durrett gives a proof [@durrett2019, Theorem 2.6.4], and @exr:renw-blackwell-coupling leads through another one for laws with a density.
+We prove part 1 for $\mu < \infty$, and @exr:renw-blackwell-infinite does the case $\mu = \infty$. We do not prove part 2. Durrett gives a proof [@durrett2019, Theorem 2.6.4], and @exr:renw-blackwell-coupling leads through a shorter version of his coupling for laws with a density.
 
 ::: proof
 *Part 1 for $\mu < \infty$.* Measure the time in units of $d$, so that $d = 1$. Write $p_k = \mathbb{P}(X = k)$ and $u_n = \mathbb{P}(n \text{ is a renewal time})$, with $u_0 = 1$. Let $A_n = n - S_{N_n}$ be the age at the time $n$. From the age $i$ the next age is $i + 1$ if the item lasts longer than $i + 1$, and $0$ if it fails at the age $i + 1$. So $(A_n)$ is a Markov chain from $0$ with

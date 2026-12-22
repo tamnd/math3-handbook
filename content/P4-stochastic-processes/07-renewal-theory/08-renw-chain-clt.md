@@ -29,7 +29,7 @@ For each $i$ the term tends to $0$ as $n \to \infty$, and it is at most $\mathbb
 $$ \mathbb{P}_x\big( |\Sigma_{N_n} - \Sigma_\ell| > \varepsilon \sqrt n \big) \le \mathbb{P}_x\big( |N_n - \ell| > \delta n \big) + 2 \, \frac{\delta n s^2}{\varepsilon^2 n} . $$
 The first term tends to $0$, since $N_n / n \to 1/m$ almost surely by @eq:renw-rate. The second is $2 \delta s^2 / \varepsilon^2$, and $\delta$ is free. So $(\Sigma_{N_n} - \Sigma_\ell)/\sqrt n \to 0$ in probability.
 
-*Step 3: the limit.* By the central limit theorem (P1, @thm:clt) $\Sigma_\ell / \sqrt \ell \to N(0, s^2)$ in law, and $\ell / n \to 1/m$. So $\Sigma_\ell / \sqrt n \to N(0, s^2 / m)$. By Steps 1 and 2 and Slutsky's theorem (P3, @thm:wconv-slutsky), $T_n / \sqrt n$ has the same limit.
+*Step 3: the limit.* For $s = 0$ all $Y_j$ are $0$ almost surely, so $\Sigma_\ell = 0$. For $s > 0$ the central limit theorem (P1, @thm:clt) gives $\Sigma_\ell / \sqrt \ell \to N(0, s^2)$ in law. Also $\ell / n \to 1/m$. So $\Sigma_\ell / \sqrt n \to N(0, s^2 / m)$. By Steps 1 and 2 and Slutsky's theorem (P3, @thm:wconv-slutsky), $T_n / \sqrt n$ has the same limit.
 
 *Step 4: other starts.* For an initial law $\mu$, the hitting time $\tau_x$ is finite almost surely (@prop:cmc-recurrent-closed). Given $\tau_x = i$, the path after $i$ is a chain from $x$, and $T_n$ for $n > i$ is the finite sum $h_i$ plus a copy of $T_{n-i}$ from $x$. So given $\tau_x = i$, $T_n / \sqrt n$ has the limit $N(0, \sigma^2)$ by Steps 1 to 3. The distribution functions converge at each point where that of the limit is continuous. Average over $i$ with the weights $\mathbb{P}_\mu(\tau_x = i)$, by dominated convergence.
 :::
@@ -46,7 +46,7 @@ $$ \sigma^2 = \pi_0 \pi_1 \, \frac{1 + \lambda}{1 - \lambda} . $$ {#eq:renw-two-
 For independent days $\lambda = 0$, and $\sigma^2 = \pi_0 \pi_1$ is the variance of one day.
 :::
 
-For the rain chain (@eq:cmc-rain-chain), $a = \frac{269}{2148}$ and $b = \frac12$. So $\pi_1 = 0.2003$ and $\lambda = 0.3748$, and $\sigma^2 = 0.1602 \cdot 2.199 = 0.3522$. In a winter of $90$ days the chain predicts a count (@fig:renw-clt) with the mean $18.0$ and the standard deviation $\sqrt{90 \cdot 0.3522} = 5.63$.
+For the rain chain (@eq:cmc-rain-chain), $a = \frac{269}{2148}$ and $b = \frac12$. So $\pi_1 = 0.2003$ and $\lambda = 0.3748$, and $\sigma^2 \approx 0.1602 \cdot 2.199 \approx 0.3522$. In a winter of $90$ days the chain predicts a count (@fig:renw-clt) with the mean $18.0$ and the standard deviation $\sqrt{90 \cdot 0.3522} = 5.63$.
 
 ::: figure fig:renw-clt {fig=p4-renw-clt width=1.0 panels=2}
 The number of wet days in a winter. (a) The histogram of the standardized count $(\text{count} - 90 \pi_1)/\sqrt{90 \sigma^2}$ for $20000$ simulated winters of the rain chain, with the normal density. (b) The counts of the $30$ winters of the record as dots, with the bands $18.0 \pm 5.63$ and $18.0 \pm 2 \cdot 5.63$ of the chain.
