@@ -61,7 +61,7 @@ Part 2. Let $a' = \frac1b < a$. Then $|f(x)| \le K e^{-\pi a' x^2}$ and $a' b = 
 Part 3. Take $a'$ with $a < a' < \frac1b$. For each $n$ the transform of $x^n e^{-\pi a' x^2}$ is a polynomial times $e^{-\pi \xi^2 / a'}$ (@prop:ftr-derivative). So the function and its transform satisfy @eq:uncp-hardy-bounds for some $K$.
 :::
 
-By @eq:uncp-hardy-F, $F$ has at most order $2$ (@def:ent-order), the order of $e^{-\pi z^2}$ (@prop:ent-order-examples). So the growth alone does not decide the case $ab = 1$. The bounds on both axes do.
+By @eq:uncp-hardy-F, $F$ has at most order $2$ (@def:ent-order), the order of $e^{-\pi z^2}$ (@prop:ent-order-examples). So this growth does not decide the case $ab = 1$. The bounds on both axes do.
 
 ::: check chk:uncp-hardy
 1. Is there an $f \ne 0$ with $|f(x)| \le e^{-4x^2}$ and $|\hat f(\xi)| \le e^{-4\xi^2}$?

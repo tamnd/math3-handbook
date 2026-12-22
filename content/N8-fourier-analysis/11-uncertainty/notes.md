@@ -6,7 +6,7 @@ title: Notes
 
 Heisenberg published the uncertainty relation in 1927, with an argument from thought experiments [@heisenberg1927]. In the same year Kennard proved the inequality for standard deviations [@kennard1927]. The proof by integration by parts and the Cauchy-Schwarz inequality is in Weyl's book of 1928 on group theory and quantum mechanics [@weyl1928]. Weyl says there that he owes it to Pauli.
 
-Hardy's paper of 1933 begins with a remark of Wiener, that a pair of transforms cannot both be very small [@hardy1933]. Paley and Wiener wrote their theorem in the book of 1934, which appeared after Paley's death [@paleywiener1934]. Gabor's paper of 1946 brought the inequality into communication theory [@gabor1946]. Donoho and Stark proved the inequality for finite groups in 1989 and applied it to the recovery of signals [@donohostark1989].
+Hardy's paper of 1933 begins with a remark of Wiener, that a pair of transforms cannot both be too small [@hardy1933]. Paley and Wiener wrote their theorem in the book of 1934, which appeared after Paley's death [@paleywiener1934]. Gabor's paper of 1946 brought the inequality into communication theory [@gabor1946]. Donoho and Stark proved the inequality for finite groups in 1989 and applied it to the recovery of signals [@donohostark1989].
 
 ## Where it goes
 

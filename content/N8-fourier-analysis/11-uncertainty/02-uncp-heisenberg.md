@@ -76,7 +76,7 @@ This is $\sqrt2$ times the bound $\frac{1}{4\pi} = 0.0795775$. @fig:uncp-heisenb
 :::
 
 ::: figure fig:uncp-heisenberg {fig=n8-uncp-heisenberg width=0.9}
-The boxes $[-\Delta(f), \Delta(f)] \times [-\Delta(\hat f), \Delta(\hat f)]$. Left: for $e^{-\pi x^2}$ (accent) and $e^{-\pi x^2/4}$ (dashed), both of the least area $\frac1\pi = 0.3183$. Right: for $e^{-|x|}$, of area $\frac{\sqrt2}{\pi} = 0.4502$, with the curve on which the corners of the boxes of least area lie.
+The boxes $[-\Delta(f), \Delta(f)] \times [-\Delta(\hat f), \Delta(\hat f)]$. Left: for $e^{-\pi x^2}$ (filled) and $e^{-\pi x^2/4}$ (dashed), both of the least area $\frac1\pi = 0.3183$. Right: for $e^{-|x|}$, of area $\frac{\sqrt2}{\pi} = 0.4502$, with the curve on which the corners of the boxes of least area lie.
 :::
 
 For the box $\mathbf{1}_{[-1/2, 1/2]}$, $\Delta(f) = \frac{1}{\sqrt{12}}$. But $|\xi \hat f(\xi)| = \frac{|\sin \pi \xi|}{\pi}$ is not square integrable, so $\Delta(\hat f) = \infty$. A jump costs an infinite spread of the frequencies.
