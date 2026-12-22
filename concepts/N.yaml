@@ -10633,6 +10633,87 @@
   home: N11/08-eigenvalue-problems/08-eei-stable
   prerequisites: [allen-cahn-equation]
   mathlib: none
+# N11 Elliptic Equations, Chapter 9
+- id: de-giorgi-iteration
+  term:
+    en: De Giorgi iteration
+    vi: phép lặp De Giorgi
+  forms:
+    en: ["De Giorgi's iteration"]
+    vi: [phép lặp của De Giorgi]
+  home: N11/09-de-giorgi-nash-moser/02-edg-bounded
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality, elliptic-subsolution]
+  mathlib: none
+- id: de-giorgi-nash-moser-theorem
+  term:
+    en: De Giorgi-Nash-Moser theorem
+    vi: định lý De Giorgi-Nash-Moser
+  forms:
+    en: [theorem of De Giorgi, Nash and Moser]
+    vi: ["định lý De Giorgi, Nash và Moser"]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration, uniformly-elliptic-operator, holder-continuous]
+  mathlib: none
+- id: oscillation-decay
+  term:
+    en: decay of oscillation
+    vi: sự giảm dao động
+  forms:
+    en: [oscillation decay]
+    vi: [dao động giảm]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration]
+  mathlib: none
+- id: moser-iteration
+  term:
+    en: Moser iteration
+    vi: phép lặp Moser
+  forms:
+    en: ["Moser's iteration"]
+    vi: [phép lặp của Moser]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality]
+  mathlib: none
+- id: weak-harnack-inequality
+  term:
+    en: weak Harnack inequality
+    vi: bất đẳng thức Harnack yếu
+  forms:
+    en: [weak Harnack inequalities]
+    vi: [các bất đẳng thức Harnack yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [moser-iteration, elliptic-subsolution]
+  mathlib: none
+- id: harnack-inequality-weak
+  term:
+    en: "Harnack's inequality for weak solutions"
+    vi: bất đẳng thức Harnack cho nghiệm yếu
+  forms:
+    en: [Harnack inequality for weak solutions]
+    vi: [bất đẳng thức Harnack của nghiệm yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [weak-harnack-inequality, harnack-inequality]
+  mathlib: none
+- id: periodic-homogenization
+  term:
+    en: periodic homogenization
+    vi: đồng nhất hóa tuần hoàn
+  forms:
+    en: [homogenization of periodic coefficients]
+    vi: [đồng nhất hóa hệ số tuần hoàn]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [weak-solution-elliptic, weak-convergence-normed]
+  mathlib: none
+- id: homogenized-coefficient
+  term:
+    en: homogenized coefficient
+    vi: hệ số đồng nhất hóa
+  forms:
+    en: [homogenized coefficients, homogenized matrix]
+    vi: [các hệ số đồng nhất hóa, ma trận đồng nhất hóa]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [periodic-homogenization]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube

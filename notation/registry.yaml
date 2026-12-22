@@ -570,6 +570,8 @@ symbols:
         meaning: the posterior probability of class k at x
       - scope: P4/12-continuous-martingales
         meaning: 'the density of the increment of a Brownian motion over the time t, as p_t(z)'
+      - scope: N11/09-de-giorgi-nash-moser
+        meaning: the heat kernel of the operator div(A grad u), as p_t(x, y)
   - latex: '\operatorname{tr} .'
     meaning: the trace of a square matrix, the sum of its diagonal entries
     concept: trace
@@ -2127,6 +2129,8 @@ symbols:
         meaning: the character of the quadratic field with discriminant d, as \chi_d; it tells how the primes split
       - scope: T2/09-cyclotomic-fields
         meaning: the trivial character of the group of units of F_p, as \chi_0
+      - scope: N11/09-de-giorgi-nash-moser
+        meaning: the periodic correction of the linear function e . y in a cell of a mixture, as \chi_e
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -3746,6 +3750,8 @@ symbols:
         meaning: 'the gradient mapping G_t(x) = (x - P_C(x - t grad f(x)))/t of the projected gradient method'
       - scope: C4/10-proximal-methods
         meaning: 'the gradient mapping G_{1/L}(x) = L (x - prox_{g/L}(x - grad f(x)/L)) of the proximal gradient method'
+      - scope: N11/09-de-giorgi-nash-moser
+        meaning: the Green's function of the operator -div(A grad u), as G_A(x, y)
   - latex: 'J_{.}(.)'
     meaning: the Jordan block of size k with eigenvalue λ
     concept: jordan-block
@@ -4192,6 +4198,8 @@ symbols:
         meaning: the probability that a planar Brownian motion leaves a region through a given part of its boundary
       - scope: N9/11-fourier-fundamental
         meaning: the frequency of a plane wave with the wave vector k, as omega(k)
+      - scope: N11/09-de-giorgi-nash-moser
+        meaning: the oscillation of a function in the ball of radius r, its supremum minus its infimum
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -6375,6 +6383,8 @@ symbols:
         meaning: 'the unit impulse, and the level of the error in the exchange method'
       - scope: A10
         meaning: 'a connecting morphism of a long exact sequence'
+      - scope: N11/09-de-giorgi-nash-moser
+        meaning: the number 1 - n/q, where q is the exponent of the data
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -8968,6 +8978,8 @@ symbols:
     local:
       - scope: C5/08-mixture-models
         meaning: the soft count N_j of component j, the sum of its responsibilities
+      - scope: N11/09-de-giorgi-nash-moser
+        meaning: the size of the right side f - div F on the ball of radius R, free of scale
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -9808,6 +9820,8 @@ symbols:
         meaning: the multiplicity of the point p on the curve F, as m_p(F)
       - scope: G7/07-bezout-theorem
         meaning: the multiplicity of the point p on the curve F, as m_p(F)
+      - scope: N11/09-de-giorgi-nash-moser
+        meaning: the mean of order p of a function v over the set E, as m_p(v, E)
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
@@ -10654,6 +10668,9 @@ symbols:
   - latex: '\chi'
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
+    local:
+      - scope: N11/09-de-giorgi-nash-moser
+        meaning: the factor n/(n - 2) between two powers in Moser's iteration, any number above 1 for n = 2
   - latex: 'U_M'
     meaning: the effective potential energy M^2/(2 m r^2) + U(r) of a central field for the angular momentum M
     concept: hamiltonian-function
@@ -12076,4 +12093,18 @@ symbols:
   - latex: '2^*'
     meaning: the Sobolev exponent 2n/(n - 2) of the exponent 2, infinite for n at most 2
     concept: sobolev-exponent
+    volume: N11
+  # N11 Elliptic Equations, Chapter 9
+  - latex: '\Phi_A'
+    meaning: the fundamental solution of -div(A grad u) for a constant symmetric matrix A
+    volume: N11
+  - latex: '\operatorname{cap}_A(.)'
+    meaning: the capacity of the compact set E for the matrix A, the least energy of a function that is at least 1 on E
+    volume: N11
+  - latex: 'H_{\mathrm{per}}^1'
+    meaning: the functions with period 1 in each variable that are in H^1 of each ball
+    volume: N11
+  - latex: '\bar A'
+    meaning: the homogenized coefficient of a periodic matrix A
+    concept: homogenized-coefficient
     volume: N11
