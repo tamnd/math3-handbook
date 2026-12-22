@@ -25,7 +25,7 @@ Put $\psi(n) = \chi(m)$. This does not depend on the choice of $m$. If $m'$ is a
 :::
 
 ::: example ex:anch-induced-twelve (Two tests)
-The numbers prime to $12$ with $n \equiv 1$ modulo $3$ are the classes $1$ and $7$. The character $1, -1, 1, -1$ is $1$ at both, so it is induced from modulus $3$. The last character $1, -1, -1, 1$ is $-1$ at $7 \equiv 1 \pmod 3$ and at $5 \equiv 1 \pmod 4$. So it is not induced from $3$ or $4$, and then also not from $1$, $2$ or $6$.
+The numbers prime to $12$ with $n \equiv 1$ modulo $3$ are the classes $1$ and $7$. The character $1, -1, 1, -1$ is $1$ at both, so it is induced from modulus $3$. The last character $1, -1, -1, 1$ is $-1$ at $7 \equiv 1 \pmod 6$ and at $5 \equiv 1 \pmod 4$. So it is not induced from $6$ or $4$, nor from their divisors $1$, $2$ and $3$.
 :::
 
 ## The conductor
