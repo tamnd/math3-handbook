@@ -1,7 +1,7 @@
 ---
 title: Tính hợp lưu
 source: content/F7-type-theory/01-untyped-lambda/06-ulc-confluence.md
-source_hash: "2474906b"
+source_hash: "f41a5100"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Một kết quả rút gọn song song của một hạng thức là đặc bi�
 
 ::: definition def:ulc-development (Khai triển đầy đủ)
 **Khai triển đầy đủ** $M^*$ của một hạng thức $M$ được định nghĩa bằng đệ quy theo $M$:
-$$ \begin{gathered} x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \\ ((\lambda x.M) N)^* = M^*[x := N^*], \qquad (M N)^* = M^* N^* \text{ nếu } M \text{ không phải là một phép } \lambda\text{-trừu tượng hóa}. \end{gathered} $$
+$$ \begin{gathered} x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \\ ((\lambda x.M) N)^* = M^*[x := N^*], \\ (M N)^* = M^* N^* \text{ nếu } M \text{ không phải là một phép } \lambda\text{-trừu tượng hóa}. \end{gathered} $$
 :::
 
 ::: lean def:ulc-development
