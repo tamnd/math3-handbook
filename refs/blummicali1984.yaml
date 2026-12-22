@@ -1,0 +1,12 @@
+key: blummicali1984
+type: article
+authors: [Manuel Blum, Silvio Micali]
+title: How to generate cryptographically strong sequences of pseudorandom bits
+journal: SIAM Journal on Computing
+volume: 13
+number: 4
+year: 1984
+pages: 850-864
+doi: 10.1137/0213053
+open: false
+note: Introduces unpredictable generators that iterate a one-way permutation and output a hard bit, with the discrete logarithm as the example.

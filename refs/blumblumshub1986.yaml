@@ -1,0 +1,12 @@
+key: blumblumshub1986
+type: article
+authors: [Lenore Blum, Manuel Blum, Michael Shub]
+title: A simple unpredictable pseudo-random number generator
+journal: SIAM Journal on Computing
+volume: 15
+number: 2
+year: 1986
+pages: 364-383
+doi: 10.1137/0215025
+open: false
+note: Squares repeatedly modulo a product of two primes, outputs the low bit of each state, and proves that prediction would decide quadratic residuosity.
