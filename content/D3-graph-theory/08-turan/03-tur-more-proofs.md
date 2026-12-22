@@ -11,6 +11,9 @@ Every graph $G$ satisfies
 $$ \alpha(G) \ge \sum_{v} \frac{1}{\deg v + 1} . $$
 :::
 
+::: lean thm:tur-caro-wei
+:::
+
 The sum on the right is the **Caro-Wei bound** of $G$. For $K_n$ it is $n \cdot \frac{1}{n} = 1$, and for a graph with no edges it is $n$; both are exact.
 
 ::: proof
@@ -62,6 +65,9 @@ A graph with $n$ vertices and average degree $d$ has $\alpha(G) \ge \dfrac{n}{d 
 By Cauchy-Schwarz for the vectors with the entries $(\deg v + 1)^{-1/2}$ and $(\deg v + 1)^{1/2}$,
 $$ n^2 \le \sum_v \frac{1}{\deg v + 1} \cdot \sum_v (\deg v + 1) = \sum_v \frac{1}{\deg v + 1} \cdot n(d + 1) . $$
 Divide by $n(d+1)$ and use @thm:tur-caro-wei.
+:::
+
+::: lean cor:tur-independence
 :::
 
 ## Turán from Caro-Wei

@@ -10,18 +10,30 @@ A traveller in a graph goes from a vertex to a neighbour, then to a neighbour of
 Let $G$ be a graph and $k \ge 0$. A **walk** of length $k$ in $G$ is a list $W = (v_0, v_1, \dots, v_k)$ of vertices in which $v_{i-1} v_i$ is an edge for each $i = 1, \dots, k$. It is a walk from $v_0$ to $v_k$, and the edges $v_{i-1} v_i$ are its steps. The walk is [closed]{.idx} when $v_k = v_0$.
 :::
 
+::: lean def:walk
+:::
+
 The length counts steps, not vertices. A walk of length 0 is one vertex and no step. A walk may use an edge several times, and it may go back along the edge that it used last.
 
 ::: definition def:trail (Trail)
 A **trail** is a walk that uses no edge twice: the edges $v_{i-1} v_i$ for $i = 1, \dots, k$ are all different.
 :::
 
+::: lean def:trail
+:::
+
 ::: definition def:path (Path)
 A **path** is a walk whose vertices $v_0, v_1, \dots, v_k$ are all different.
 :::
 
+::: lean def:path
+:::
+
 ::: definition def:cycle (Cycle)
 A **cycle** of length $k \ge 3$ is a closed walk $(v_0, v_1, \dots, v_k = v_0)$ in which $v_0, \dots, v_{k-1}$ are all different.
+:::
+
+::: lean def:cycle
 :::
 
 A path is a trail: two equal steps would need a repeated vertex. A cycle is a closed trail, since its length is at least 3. @fig:walk-trail-path at the start of the chapter shows the three kinds in one graph.
@@ -53,6 +65,9 @@ Every closed walk of odd length contains a cycle of odd length: the vertices and
 
 ::: proof
 We use [[strong-induction|strong induction]] on the length $k$ of the closed walk $(v_0, \dots, v_k = v_0)$. The length is at least 3, since a closed walk of length 1 would be a loop. If $v_0, \dots, v_{k-1}$ are all different, the walk is a cycle of odd length. If not, take $v_i = v_j$ with $0 \le i < j \le k - 1$. The walk splits into two closed walks, $(v_i, v_{i+1}, \dots, v_j)$ of length $j - i$, and $(v_j, \dots, v_k = v_0, v_1, \dots, v_i)$ of length $k - (j - i)$. The two lengths add up to the odd number $k$, so one of them is odd, and it is shorter than $k$ and at least 1. By induction it contains an odd cycle.
+:::
+
+::: lean prop:conn-odd-closed-walk
 :::
 
 ::: pitfall pit:conn-walk-length (Length counts edges)

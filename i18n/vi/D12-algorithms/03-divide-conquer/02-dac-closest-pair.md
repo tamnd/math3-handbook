@@ -1,7 +1,7 @@
 ---
 title: "Cặp điểm gần nhất"
 source: content/D12-algorithms/03-divide-conquer/02-dac-closest-pair.md
-source_hash: "38fd164e"
+source_hash: "cf3db030"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một kiểm soát viên không lưu theo dõi $n$ máy bay trên một bản đ
 
 ::: definition def:dac-closest-pair (Bài toán cặp điểm gần nhất)
 **Bài toán cặp điểm gần nhất** là: cho $n \ge 2$ điểm $p_1, \dots, p_n$ trong mặt phẳng, tìm khoảng cách nhỏ nhất $\delta = \min_{i < j} |p_i - p_j|$ và một cặp đạt khoảng cách đó.
+:::
+
+::: lean def:dac-closest-pair
 :::
 
 Các điểm có thể lặp lại, và khi đó $\delta = 0$. Ở đây mỗi bước của máy RAM theo từ xử lý một tọa độ thực. Thuật toán sắp xếp các điểm theo $x$ một lần, trước lời gọi đầu tiên. Sau đó mỗi lời gọi nhận các điểm của nó đã sắp xếp theo $x$, và trả chúng về đã sắp xếp theo $y$, như sắp xếp trộn làm.

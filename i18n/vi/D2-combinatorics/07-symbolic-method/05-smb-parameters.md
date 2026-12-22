@@ -1,7 +1,7 @@
 ---
 title: Tham số
 source: content/D2-combinatorics/07-symbolic-method/05-smb-parameters.md
-source_hash: "47b2f6f3"
+source_hash: "0a9f1a42"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Hệ số của $x^n u^k$ là $\binom{n-1}{k-1}$, số đếm của @prop:smb-co
 
 ::: definition def:smb-narayana (Số Narayana)
 Với $n \ge 1$ và $1 \le k \le n$, **số Narayana** $N(n, k)$ là số cây phẳng có $n$ cạnh và $k$ lá. Một lá là một đỉnh không có con.
+:::
+
+::: lean def:smb-narayana
 :::
 
 Trong ánh xạ đường viền của @thm:invol-catalan-bijections, một lá là một bước xuống theo sau ngay bởi bước quay lại, một đỉnh nhọn $UD$ của đường Dyck. Vậy $N(n, k)$ cũng đếm các đường Dyck nửa độ dài $n$ có $k$ đỉnh nhọn, như trong @exr:invol-narayana-count. @fig:smb-narayana sắp 14 cây phẳng có 4 cạnh theo số lá của chúng.
@@ -69,6 +72,9 @@ và $\operatorname{Var} \chi = \mathbb{E} \bigl( \chi(\chi - 1) \bigr) + \mathbb
 
 ::: proof
 Hệ số của $x^n$ trong $A_u$ là $A_n'(u) = \sum_k k \, a_{n,k} u^{k-1}$, bằng $\sum_k k \, a_{n,k}$ tại $u = 1$. Mỗi đối tượng có $\chi = k$ có xác suất $1/a_n$, nên tổng này là $a_n \mathbb{E} \chi$. Tương tự $A_n''(1) = \sum_k k(k - 1) a_{n,k}$. Cuối cùng $\operatorname{Var} \chi = \mathbb{E}(\chi^2) - (\mathbb{E} \chi)^2$ và $\chi^2 = \chi(\chi - 1) + \chi$.
+:::
+
+::: lean thm:smb-mean-variance
 :::
 
 Với số phần của một hợp thành, @eq:smb-composition-bgf cho

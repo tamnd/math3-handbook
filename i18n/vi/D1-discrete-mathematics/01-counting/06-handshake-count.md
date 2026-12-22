@@ -1,7 +1,7 @@
 ---
 title: Phép đếm bắt tay
 source: content/D1-discrete-mathematics/01-counting/06-handshake-count.md
-source_hash: "9a743290"
+source_hash: "e755e7c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Trong mọi buổi gặp mặt, số người bắt tay một số lẻ lần l�
 
 ::: proof
 Tách tổng trong @eq:cnt-handshake thành phần gồm những người có $\deg(p)$ chẵn và phần gồm những người có $\deg(p)$ lẻ. Tổng là số chẵn, và phần thứ nhất là tổng của các số chẵn, nên nó chẵn. Do đó phần thứ hai chẵn. Một tổng các số lẻ chỉ chẵn khi nó có một số chẵn số hạng.
+:::
+
+::: lean cor:cnt-odd-handshakes
 :::
 
 ::: example ex:cnt-nine-three (Một buổi gặp mặt không thể có)

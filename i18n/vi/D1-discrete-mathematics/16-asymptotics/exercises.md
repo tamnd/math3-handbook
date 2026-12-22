@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/16-asymptotics/exercises.md
-source_hash: "08f0ea38"
+source_hash: "04c8b800"
 translator: agent
 reviewed_by: ""
 ---
@@ -141,6 +141,9 @@ example (l : List ℕ) :
 ```
 
 Dùng `List.sortedLE_mergeSort` và `List.mergeSort_perm`. Sau đó tính `#eval [5, 2, 4, 6, 1, 3].mergeSort (fun x y => decide (x ≤ y))`. Mỗi sự kiện trong hai sự kiện của thư viện phát biểu phần nào của @thm:merge-sort-correct?
+:::
+
+::: lean exr:asy-lean
 :::
 
 ::: exercise exr:asy-master-general {level=3}
