@@ -1,10 +1,11 @@
 key: dalembert1747
 type: article
-authors: [Jean Le Rond d'Alembert]
-title: Recherches sur la courbe que forme une corde tendue mise en vibration
-journal: Histoire de l'Académie royale des sciences et belles lettres de Berlin
+authors: [Jean le Rond d'Alembert]
+title: Recherches sur la courbe que forme une corde tenduë mise en vibration
+journal: Histoire de l'Académie Royale des Sciences et des Belles-Lettres de Berlin
 volume: 3
 year: 1747
 pages: 214-219
+url: https://books.google.com/books?id=lJQDAAAAMAAJ&pg=PA214
 open: true
-note: In French. The volume for the year 1747, printed in 1749. Finds the motion of a stretched string as the sum of two waves that travel in opposite directions. A continuation follows on pages 220-249.
+note: In French. Finds the form of a vibrating string as a sum of two waves of arbitrary shape. The key uses 1747, the year of the volume; the volume was printed in 1749.

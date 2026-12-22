@@ -11,6 +11,9 @@ Let $T \colon V \to W$ be linear. The **dual map** of $T$ is
 $$ T' \colon W^{*} \to V^{*}, \qquad T'(\psi) = \psi \circ T . $$
 :::
 
+::: lean def:dual-map
+:::
+
 The composite $\psi \circ T$ is linear from $V$ to $F$, so it lies in $V^{*}$. The map $T'$ is linear: $(\psi_1 + \psi_2) \circ T = \psi_1 \circ T + \psi_2 \circ T$, and $(c\psi) \circ T = c(\psi \circ T)$. @fig:dual-map-diagram shows the definition as a diagram. Given $\psi$ on $W$, there is one obvious way to get a functional on $V$, and $T'$ is that way.
 
 ::: figure fig:dual-map-diagram {fig=a2-dual-map-diagram width=0.85}
@@ -53,6 +56,9 @@ Let $T \colon U \to V$ and $S \colon V \to W$ be linear. Then $(S T)' = T' S'$ a
 For $\psi$ in $W^{*}$, $(ST)'(\psi) = \psi \circ S \circ T = T'(\psi \circ S) = T'(S'(\psi))$. The identity is clear. If $T$ has the inverse $T^{-1}$, then $T' (T^{-1})' = (T^{-1} T)' = I'$, and in the same way $(T^{-1})' T' = I'$.
 :::
 
+::: lean prop:dual-map-rules
+:::
+
 The order reverses because $T'$ goes backwards. To pull a functional on $W$ back to $U$, first pull it back to $V$ through $S$, then to $U$ through $T$.
 
 ## The kernel of the dual map
@@ -66,6 +72,9 @@ $$ \ker T' = (\operatorname{im} T)^0 . $$ {#eq:dual-kernel}
 
 ::: proof
 $T'(\psi) = 0$ means $\psi(Tv) = 0$ for all $v$ in $V$, that is, $\psi$ is zero on $\operatorname{im} T$.
+:::
+
+::: lean prop:dual-map-kernel
 :::
 
 So $T'$ is one to one exactly when $\operatorname{im} T$ has the annihilator 0, that is, when $T$ is onto. Here we use that a subspace other than $W$ has a nonzero annihilator, which the first step of the proof of @prop:dual-annihilator-match shows in any dimension. A level 2 exercise asks for the mirror statement, that $T'$ is onto exactly when $T$ is one to one.

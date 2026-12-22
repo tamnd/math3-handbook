@@ -1,0 +1,11 @@
+key: leveque2002
+type: book
+authors: [Randall J. LeVeque]
+title: Finite Volume Methods for Hyperbolic Problems
+publisher: Cambridge University Press
+series: Cambridge Texts in Applied Mathematics 31
+year: 2002
+isbn: 978-0-521-00924-9
+doi: 10.1017/CBO9780511791253
+open: false
+note: The upwind method, the condition on the Courant number, and high-resolution methods for equations with discontinuous solutions.

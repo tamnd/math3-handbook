@@ -1,7 +1,7 @@
 ---
 title: Tổng trực tiếp của nhiều không gian con
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/01-inv-direct-sums.md
-source_hash: "80ad76d1"
+source_hash: "af4e5e79"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ A1, @sec:subspace-sums, đã ghép hai không gian con $U$ và $W$ thành tổng
 
 ::: definition def:inv-direct-sum-family (Tổng trực tiếp của các không gian con)
 Cho $V_1, \dots, V_k$ là các không gian con của $V$. Tổng $V_1 + \dots + V_k$ của chúng là tập mọi vectơ $v_1 + \dots + v_k$ với $v_j$ thuộc $V_j$ với mỗi $j$. Tổng là một **tổng trực tiếp của các không gian con** khi mỗi vectơ của nó viết được thành $v_1 + \dots + v_k$, với $v_j$ thuộc $V_j$, theo đúng một cách. Khi đó ta viết tổng là $V_1 \oplus \dots \oplus V_k$, và gọi $v_j$ là phần của vectơ trong $V_j$.
+:::
+
+::: lean def:inv-direct-sum-family
 :::
 
 Tổng là một không gian con: nó chứa $0 = 0 + \dots + 0$, và tổng và bội của các vectơ có dạng này cũng có cùng dạng. Với $k = 2$, định nghĩa chính là tổng trực tiếp của A1. Định lý tiếp theo cho năm cách thử một tổng. Cách thứ ba là phép thử của A1, áp dụng cho từng không gian con một.
@@ -60,6 +63,9 @@ Cho đến giờ các không gian con nằm trong cùng một không gian $V$. T
 Cho $V_1, \dots, V_k$ là các không gian vectơ trên $F$. **Tổng trực tiếp ngoài** $V_1 \oplus \dots \oplus V_k$ của chúng là tập các danh sách $(v_1, \dots, v_k)$ với $v_j$ thuộc $V_j$, với phép cộng và phép nhân với vô hướng lấy theo từng thành phần.
 :::
 
+::: lean def:inv-external-direct-sum
+:::
+
 Mỗi quy tắc của không gian vectơ đúng theo từng thành phần, nên tổng trực tiếp ngoài là một không gian vectơ, với phần tử không $(0, \dots, 0)$. Không gian $F^n$ là tổng trực tiếp ngoài của $n$ bản sao của $F$. Nếu $\mathcal{B}_j$ là một cơ sở của $V_j$, các danh sách có một thành phần lấy từ $\mathcal{B}_j$ và mọi thành phần khác bằng $0$ tạo thành một cơ sở. Vậy số chiều là $\dim V_1 + \dots + \dim V_k$.
 
 ::: proposition prop:inv-internal-external (Tổng trong và tổng ngoài)
@@ -68,6 +74,9 @@ Cho $V_1, \dots, V_k$ là các không gian con của $V$. Ánh xạ $\sigma(v_1,
 
 ::: proof
 Ánh xạ là tuyến tính vì phép cộng trong $V$ là tuyến tính. Ảnh của nó là tập mọi tổng $v_1 + \dots + v_k$. Hạt nhân của nó là tập các danh sách với $v_1 + \dots + v_k = 0$. Một ánh xạ tuyến tính là đơn ánh đúng khi hạt nhân của nó là $\{0\}$, và hạt nhân là $\{0\}$ đúng khi phép thử 2 đúng.
+:::
+
+::: lean prop:inv-internal-external
 :::
 
 Vậy một tổng trực tiếp của các không gian con là một bản sao của tổng trực tiếp ngoài, qua ánh xạ $\sigma$. Đó là lý do cả hai được dùng cùng ký hiệu $\oplus$. Trong phần còn lại của sách, ngữ cảnh cho biết ta đang nói về cái nào.

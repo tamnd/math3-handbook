@@ -10,6 +10,9 @@ The power method of A1 (@alg:power-method) finds one eigenvalue, the largest in 
 A square matrix $H$ is an upper **Hessenberg matrix** if $h_{ij} = 0$ whenever $i > j + 1$. It is unreduced if moreover $h_{j + 1, j} \neq 0$ for every $j$.
 :::
 
+::: lean def:nla-hessenberg
+:::
+
 So all the entries below the subdiagonal are 0. A triangular matrix would be better still, but a finite process of rational operations and square roots cannot reach it in general, since it would give the roots of every polynomial through its companion matrix. The Hessenberg form is the best that a finite process gives.
 
 ::: theorem thm:nla-hessenberg (Reduction to Hessenberg form)

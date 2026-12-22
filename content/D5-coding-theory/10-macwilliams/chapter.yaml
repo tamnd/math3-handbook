@@ -1,0 +1,5 @@
+title: "Weight enumerators and the MacWilliams identity"
+budget: 21
+concepts: [weight-distribution, weight-enumerator, additive-character, macwilliams-identity, krawtchouk-polynomial, pless-power-moments, gleason-weight-enumerator-theorem, linear-programming-bound]
+figures: [d5-macw-opening, d5-macw-dual-pair, d5-macw-characters, d5-macw-krawtchouk, d5-macw-mds, d5-macw-golay, d5-macw-mallows, d5-macw-lp]
+sources: [macwilliams1963, pless1963, gleason1971, mallowssloane1973, delsarte1973, mceliece1977, best1978, barg2026, rainssloane2002, baekkim2026, brouwer2026, macwilliams1977, huffmanpless2003]
