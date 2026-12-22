@@ -1,0 +1,12 @@
+key: berendbilu1996
+type: article
+authors: [Daniel Berend, Yuri Bilu]
+title: Polynomials with roots modulo every integer
+journal: Proceedings of the American Mathematical Society
+volume: 124
+number: 6
+year: 1996
+pages: 1663-1671
+doi: 10.1090/S0002-9939-96-03210-8
+open: true
+note: It decides from the Galois group whether a polynomial with integer coefficients has a root modulo every integer, and it gives examples without rational roots.

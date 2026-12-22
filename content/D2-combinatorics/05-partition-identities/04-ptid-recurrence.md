@@ -18,6 +18,9 @@ $$ \sum_{k = -\infty}^{\infty} (-1)^k \, p\bigl(n - k(3k - 1)/2\bigr) = 0 . $$
 The term $k = 0$ is $p(n)$. Move the other terms to the right side, and group $k$ with $-k$.
 :::
 
+::: lean thm:ptid-euler-recurrence
+:::
+
 The sum stops when the pentagonal numbers pass $n$. For $n = 30$ the generalized pentagonal numbers up to 30 are $1, 2, 5, 7, 12, 15, 22, 26$, and
 $$ p(30) = p(29) + p(28) - p(25) - p(23) + p(18) + p(15) - p(8) - p(4) . $$
 With the values $4565, 3718, 1958, 1255, 385, 176, 22, 5$ this is $5604$. @fig:ptid-recurrence marks these eight terms on the graph of $p(n)$.

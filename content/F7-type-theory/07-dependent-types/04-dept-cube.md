@@ -14,6 +14,9 @@ $$ \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash
 where $s, s_1, s_2, s_3 \in \mathcal{S}$, and in start and weakening the variable $x$ is not declared in $\Gamma$. A rule $(s_1, s_2)$ stands for $(s_1, s_2, s_2)$.
 :::
 
+::: lean def:dept-pts
+:::
+
 The conversion rule is the rule that @sec:dept-pi took for granted. The **λ-cube** is the family of the eight pure type systems with $\mathcal{S} = \{*, \square\}$, the axiom $* : \square$, the rule $(*, *)$, and any subset of $(\square, *)$, $(*, \square)$ and $(\square, \square)$. The rule $(*, *)$ forms the types $A \to B$ of the simply typed calculus, and $(\square, *)$ forms the types $\Pi X{:}*.A$ of System F. The rule $(*, \square)$ forms the kind $\mathrm{Nat} \to *$ of a family such as $\mathrm{Vec}$, and $(\square, \square)$ forms the kind $* \to *$ of the type operators. @fig:dept-cube draws the eight corners.
 
 ::: figure fig:dept-cube {fig=f7-dept-cube width=1.0}
@@ -45,6 +48,9 @@ For part 3, induct on the derivation. In the case of application, with $C = B[x 
 For part 4, the Church-Rosser theorem (@thm:ulc-church-rosser) holds with the same proof, as $\Pi$ is one more binder. A reduction of $\Pi x{:}A.B$ stays inside $A$ and $B$, so the common reduct is $\Pi x{:}A_2.B_2$ with $A \twoheadrightarrow_\beta A_2$, $A' \twoheadrightarrow_\beta A_2$, $B \twoheadrightarrow_\beta B_2$ and $B' \twoheadrightarrow_\beta B_2$.
 :::
 
+::: lean lem:dept-pts-basic
+:::
+
 ::: theorem thm:dept-subject-reduction (Subject reduction)
 In every pure type system, if $\Gamma \vdash t : C$ and $t \to_\beta t'$, then $\Gamma \vdash t' : C$.
 :::
@@ -64,6 +70,9 @@ The remaining case is the application rule when $t = (\lambda x{:}A.b)\,a$ is th
 Part 1 holds since a derivation with $\mathcal{R}$ uses only rules of $\mathcal{R}'$. For part 2 we treat the first term; the other two are alike. With $(\square, *)$ the term has the type $\Pi B{:}*.\,B \to B$, since $(*, *)$ gives $B \to B : *$ in the context $A : *, B : *$.
 
 Conversely, let $A : * \vdash \lambda B{:}*.\,\lambda x{:}B.x : C$. Generation gives a type $D$ of $\lambda x{:}B.x$ in $\Gamma = A : *, B : *$ with $A : * \vdash \Pi B{:}*.D : s$, and then $A : * \vdash * : s_1$, $\Gamma \vdash D : s_2$ and a rule $(s_1, s_2, s_3)$. Generation for $*$ gives $s_1 =_\beta \square$, so $s_1 = \square$, as distinct normal terms are not β-equal. Generation for the inner λ gives $D =_\beta B \to B$, and by Church-Rosser and subject reduction $\Gamma \vdash B \to B : s_2$. Both parts of $B \to B$ have the sort $*$, and the only rule of the cube that starts with $(*, *)$ is $(*, *, *)$, so $s_2 = *$. So the rule $(\square, *)$ is in the system.
+:::
+
+::: lean thm:dept-cube
 :::
 
 ::: algorithm alg:dept-pts (Type inference for a pure type system)

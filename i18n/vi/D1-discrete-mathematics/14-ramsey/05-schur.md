@@ -1,7 +1,7 @@
 ---
 title: Định lý Schur
 source: content/D1-discrete-mathematics/14-ramsey/05-schur.md
-source_hash: "d3a967ed"
+source_hash: "072a493d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Lý thuyết Ramsey không chỉ nói về đồ thị. Năm 1916, I. Schur nghi
 
 ::: definition def:sum-free (Tập không chứa tổng)
 Một tập $A$ các số nguyên dương là **tập không chứa tổng** nếu không có $x, y \in A$ nào với $x + y \in A$. Ở đây cho phép $x = y$: một tập không chứa tổng không bao giờ chứa cả $x$ và $2x$.
+:::
+
+::: lean def:sum-free
 :::
 
 Các số lẻ tạo thành một tập không chứa tổng, vì tổng của hai số lẻ là số chẵn. Tập $\{n + 1, \dots, 2n\}$ không chứa tổng, vì tổng của hai phần tử của nó ít nhất là $2n + 2$. Tập $\{1, 2, 3\}$ không phải là tập không chứa tổng, vì $1 + 2 = 3$, và $\{2, 4\}$ cũng không, vì $2 + 2 = 4$.

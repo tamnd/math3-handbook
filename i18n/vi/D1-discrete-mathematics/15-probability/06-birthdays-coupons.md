@@ -1,7 +1,7 @@
 ---
 title: Phép thử, ngày sinh và phiếu thưởng
 source: content/D1-discrete-mathematics/15-probability/06-birthdays-coupons.md
-source_hash: "e2467210"
+source_hash: "36eb918b"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ \mathbb{E}[W_n] = \sum_{k=0}^{n} (1 - q)^k = \frac{1 - (1 - q)^{n+1}}{q} . $$
 Tại mỗi kết cục, $Y = \sum_{k=0}^{m-1} \chi_{\{Y > k\}}$, vì đúng $Y$ biến chỉ thị bằng 1: những biến có $k < Y$. Lấy kỳ vọng theo tính tuyến tính. Với $W_n$, với $m = n + 1$, biến cố $\{W_n > k\}$ là “$k$ phép thử đầu tiên thất bại” khi $k \le n$, và tổng cấp số nhân cho dạng đóng.
 :::
 
+::: lean prop:dp-tail-sum
+:::
+
 Khi $n$ tăng, $\mathbb{E}[W_n]$ tăng tới $1/q$. Vậy về lâu dài, bạn chờ $1/q$ phép thử để có một lần thành công với xác suất $q$: trung bình 6 lần gieo xúc xắc để được một mặt 6. Một không gian có vô hạn kết cục chứa được toàn bộ dãy phép thử và cho đúng $\mathbb{E}[W] = 1/q$. P1 xây dựng các không gian như vậy, và ta dùng giá trị $1/q$ ở dưới.
 
 ## Bài toán ngày sinh
@@ -60,6 +63,9 @@ Số cặp người trùng ngày sinh kỳ vọng là $\binom{n}{2} / N$.
 
 ::: proof
 Các từ có $n$ chữ cái khác nhau là các đơn ánh từ $n$ người vào $N$ ngày, và theo @thm:count-injections có $N^{\underline{n}}$ đơn ánh như vậy. Chia cho $N^n$. Với cận, dùng $1 - x \le e^{-x}$ cho mỗi thừa số, và $0 + 1 + \dots + (n - 1) = n(n - 1)/2$. Với các cặp, gọi $A_{ij}$ là biến cố người $i$ và người $j$ trùng ngày sinh. Xác suất của nó là $1/N$, và @eq:dp-count-mean cộng $\binom{n}{2}$ số hạng như vậy.
+:::
+
+::: lean prop:birthday
 :::
 
 Với $N = 365$, xác suất $1 - q_n$ có một cặp trùng ngày sinh vượt $1/2$ tại $n = 23$, khi đó nó vào khoảng $0.507$. Với 23 người có $\binom{23}{2} = 253$ cặp, và mỗi cặp trùng nhau với xác suất $1/365$, nên trung bình có $0.69$ cặp trùng. @fig:birthday-curve cho thấy toàn bộ đường cong, và nó tăng nhanh: với 50 người, gần như chắc chắn có một cặp trùng ngày sinh. Cận cho thấy lý do. Một lần trùng trở nên nhiều khả năng ngay khi $n^2$ so sánh được với $N$, nên sau khoảng $\sqrt{N}$ lần rút, chứ không phải $N$.
@@ -93,6 +99,9 @@ Số hộp kỳ vọng là $\mathbb{E}[T] = n H_n$.
 ::: proof
 Chia các hộp thành các giai đoạn. Giai đoạn $i$, với $i = 0, 1, \dots, n - 1$, bắt đầu khi bạn có $i$ loại và kết thúc với hộp mang đến một loại mới. Gọi $T_i$ là số hộp trong giai đoạn $i$, nên $T = T_0 + T_1 + \dots + T_{n-1}$. Trong giai đoạn $i$, mỗi hộp mang đến một loại mới với xác suất $(n - i)/n$, độc lập với các hộp trước đó. Vậy $T_i$ là một thời gian chờ một lần thành công với xác suất này, và trung bình của nó là $n/(n - i)$. Theo tính tuyến tính,
 $$ \mathbb{E}[T] = \sum_{i=0}^{n-1} \frac{n}{n - i} = n \Bigl(\frac{1}{n} + \frac{1}{n - 1} + \dots + \frac{1}{1}\Bigr) = n H_n . $$
+:::
+
+::: lean prop:coupon-collector
 :::
 
 Các giai đoạn cuối là các giai đoạn chậm: riêng loại cuối cùng đã cần trung bình $n$ hộp. Chương 16 chỉ ra rằng $H_n$ nằm giữa $\ln n$ và $\ln n + 1$, nên $\mathbb{E}[T]$ gần với $n \ln n$. Với $n = 50$ loại, $\mathbb{E}[T] = 50 H_{50} \approx 225$. @fig:coupon-collector so sánh công thức với một mô phỏng.

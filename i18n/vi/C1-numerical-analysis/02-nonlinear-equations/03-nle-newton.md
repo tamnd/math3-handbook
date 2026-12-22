@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Newton
 source: content/C1-numerical-analysis/02-nonlinear-equations/03-nle-newton.md
-source_hash: "5e043544"
+source_hash: "a1af6921"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ $$ \frac{N_m(x) - p}{(x - p)^2} \to \frac{h'(p)}{m h(p)} \qquad (x \to p) . $$
 Đặt $e = x - p$. Khi đó $f'(x) = e^{m - 1} (m h + e h')$, nên $f/f' = e h/(m h + e h')$. Do đó
 $$ N(x) - p = e \Bigl( 1 - \frac{h}{m h + e h'} \Bigr) , \qquad N_m(x) - p = \frac{e^2 h'}{m h + e h'} , $$
 với $h$ và $h'$ lấy tại $x$. Cho $x \to p$.
+:::
+
+::: lean prop:nle-multiple-root
 :::
 
 Lấy $f(x) = (x - 1)^3 (x + 2)$, được lưu dưới dạng $x^4 - x^3 - 3x^2 + 5x - 2$, từ $x_0 = 2$. Các sai số của phương pháp thường giảm theo tỉ lệ $2/3$, và các sai số của phương pháp cải biên thỏa mãn $e_{n + 1} \approx e_n^2/9$, vì $h'(1)/(3 h(1)) = 1/9$. Ví dụ Go in ra các sai số của phương pháp thường tại $n = 10$ và $30$, thương $e_{20}/e_{19}$, và các sai số của phương pháp cải biên:

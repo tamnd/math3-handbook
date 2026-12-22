@@ -75,6 +75,9 @@ Let $S = \{1, \dots, 2k - 1\}$. The set $S$ has exactly $m$ subsets of size $k$.
 Suppose that $|A| \le k - 1$. Then $S \setminus A$ has at least $k$ elements, so it contains a subset of size $k$. This subset is the list of some vertex $x \in X$, and then $c(x) \notin A$, which is impossible. So $|A| \ge k$, and in the same way $|B| \ge k$. Each vertex of $X$ is adjacent to each vertex of $Y$, so $A$ and $B$ are disjoint subsets of $S$. Then $|S| \ge |A| + |B| \ge 2k$, which contradicts $|S| = 2k - 1$.
 :::
 
+::: lean thm:lcol-bipartite-not-choosable
+:::
+
 For $k = 2$ the theorem gives $m = 3$, and the lists are those of @fig:lcol-opening. The graphs $K_{m,m}$ all have chromatic number 2. So the difference $\operatorname{ch}(G) - \chi(G)$ can be as large as we like, even for bipartite graphs.
 
 The size $m$ grows fast with $k$. D4 Probabilistic Method shows with random colorings that $\operatorname{ch}(K_{n,n})$ grows like $\log_2 n$, so lists of size about $\log_2 n$ are always enough for $K_{n,n}$ [@erdos1979]. This growth is slow, but it has no bound.

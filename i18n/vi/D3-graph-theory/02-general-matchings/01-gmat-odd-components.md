@@ -1,7 +1,7 @@
 ---
 title: Chu trình lẻ và thành phần lẻ
 source: content/D3-graph-theory/02-general-matchings/01-gmat-odd-components.md
-source_hash: "b5e8336e"
+source_hash: "a2d12261"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Cho $G$ có $n$ đỉnh, và cho $S$ là một tập đỉnh.
 Số đỉnh là $n = \lvert S \rvert + \sum_K \lvert K \rvert$, lấy tổng theo các thành phần liên thông $K$ của $G - S$. Theo modulo 2, tổng này là $\operatorname{odd}(G - S)$, và $\lvert S \rvert \equiv -\lvert S \rvert$. Điều này cho phần thứ nhất.
 
 Cho $M$ là một cặp ghép. Nếu một thành phần lẻ $K$ được phủ bởi các cạnh của $M$ nằm trong $K$ thì $\lvert K \rvert$ chẵn. Vậy mỗi thành phần lẻ có một đỉnh tự do hoặc được ghép với một đỉnh nằm ngoài $K$. Đỉnh ngoài đó nằm trong $S$, vì không có cạnh nào nối hai thành phần liên thông của $G - S$. Nhiều nhất $\lvert S \rvert$ thành phần lẻ có được bạn cặp trong $S$, nên ít nhất $\operatorname{odd}(G - S) - \lvert S \rvert$ thành phần trong số đó chứa một đỉnh tự do. Một cặp ghép phủ $2\lvert M \rvert$ đỉnh, nên $2\lvert M \rvert \le n - \operatorname{def}_G(S)$ với mọi $S$.
+:::
+
+::: lean prop:gmat-deficiency-parity
 :::
 
 ::: example

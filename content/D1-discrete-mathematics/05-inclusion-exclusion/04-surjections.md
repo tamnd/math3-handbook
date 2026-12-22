@@ -12,6 +12,9 @@ The number of surjections from a set $X$ onto a set $Y$ depends only on $\lvert 
 For integers $n, k \ge 0$, the **surjection number** $\operatorname{Sur}(n, k)$ is the number of surjective functions from $[n]$ onto $[k]$.
 :::
 
+::: lean def:surjection-count
+:::
+
 A function from $[3]$ to $[2]$ is onto unless it is constant, so $\operatorname{Sur}(3, 2) = 2^3 - 2 = 6$. If $n < k$, a function from $[n]$ hits at most $n$ values, so $\operatorname{Sur}(n, k) = 0$. A surjection from $[n]$ onto $[n]$ is a bijection, so $\operatorname{Sur}(n, n) = n!$. And $\operatorname{Sur}(0, 0) = 1$, the empty function, while $\operatorname{Sur}(n, 0) = 0$ for $n \ge 1$.
 
 ::: theorem thm:surjection-count (Counting surjections)
@@ -43,6 +46,9 @@ For integers $k \ge 1$ and $0 \le n < k$,
 $$ \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^n = 0 , \qquad \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^k = k! . $$
 :::
 
+::: lean cor:ie-surjection-identities
+:::
+
 For $k = 3$, the second identity reads $27 - 3 \cdot 8 + 3 \cdot 1 - 0 = 6$.
 
 ## Stirling numbers of the second kind
@@ -56,6 +62,9 @@ $$ S(n, k) = \frac{1}{k!} \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^n . $$
 
 ::: proof
 Send each surjection $f$ to the partition $\{ f^{-1}(1), \dots, f^{-1}(k) \}$ of $[n]$. Each partition into $k$ nonempty blocks comes from exactly $k!$ surjections, one for each way to give the $k$ blocks the $k$ names $1, \dots, k$ (a bijection from the set of blocks to $[k]$, @thm:count-permutations). The division rule, @prop:sel-division-rule, gives $\operatorname{Sur}(n, k) = k! \, S(n, k)$. Then use @eq:ie-surjections.
+:::
+
+::: lean prop:ie-stirling-formula
 :::
 
 @fig:ie-surjections shows the case $n = 4$, $k = 3$: six partitions, each named in $3! = 6$ ways, give the 36 surjections.

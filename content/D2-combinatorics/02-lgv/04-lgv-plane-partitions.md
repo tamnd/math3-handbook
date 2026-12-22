@@ -31,6 +31,9 @@ Draw the stack in the plane as the eye sees it from far away in the direction $(
 The lines in the plane parallel to $e_1$, $e_2$ and $e_3$ through the points $u e_1 + v e_2$ with $u, v \in \mathbb{Z}$ cut the plane into unit triangles. A lozenge is the union of two unit triangles with a common side. A **lozenge tiling** of a region is a set of lozenges that cover the region and have no common interior points.
 :::
 
+::: lean def:lgv-lozenge-tiling
+:::
+
 A lozenge has two sides parallel to two of the three vectors, so there are three kinds of lozenges. Note that $e_1 + e_2 + e_3 = 0$. So the short diagonal of a lozenge is parallel to the third vector, and each unit triangle has one side in each of the three directions. From the direction $(1, 1, 1)$ the eye sees the top of each stack and the faces that look along $+x$ and along $+y$. Where there are no cubes, it sees the floor and the two back walls. These faces form a lozenge tiling of $H(a, b, c)$, as in @fig:lgv-lozenges. There are $ab$ tops, $bc$ faces that look along $+x$ and $ca$ faces that look along $+y$.
 
 ::: figure fig:lgv-lozenges {fig=d2-lgv-lozenges width=0.62}

@@ -36,6 +36,9 @@ The right side counts the $(k+1)$-subsets $S$ of $[n+1]$. Sort them by their lar
 $$ \binom{n+1}{k+1} = \sum_{m=k+1}^{n+1} \binom{m-1}{k} = \sum_{j=k}^{n} \binom{j}{k} . $$
 :::
 
+::: lean thm:hockey-stick
+:::
+
 The name comes from the shape of the entries in @fig:pascal-identities (b): a long handle down a diagonal and a short blade at the end. For $k = 1$ the theorem says $1 + 2 + \dots + n = \binom{n+1}{2} = n(n+1)/2$, the sum of F1 Chapter 7, with a new proof: a 2-subset of $[n+1]$ with largest element $m$ has $m - 1$ choices for its smaller element. We call the formula of @thm:hockey-stick the **hockey stick identity**.
 
 ::: example ex:bin-cannonballs (A pile of cannonballs)
@@ -55,6 +58,9 @@ $$ \sum_{j=0}^{k} \binom{m}{j} \binom{n}{k-j} = \binom{m+n}{k} . $$ {#eq:bin-van
 
 ::: proof
 A club has $m$ women and $n$ men, $m + n$ members in all, and the right side counts its committees of $k$ members. Sort the committees by the number $j$ of women in them, from 0 to $k$. A committee with $j$ women is a $j$-subset of the women together with a $(k-j)$-subset of the men. The two choices are free, so the product rule gives $\binom{m}{j}\binom{n}{k-j}$ such committees. The sum rule adds the classes. Terms with $j > m$ or $k - j > n$ are 0, as they should be: no such committee exists.
+:::
+
+::: lean thm:vandermonde
 :::
 
 @fig:vandermonde shows the case of 4 women, 3 men and committees of 3. We call @eq:bin-vandermonde **Vandermonde's identity**, and @exr:bin-vandermonde-two-ways proves it a second time by algebra.

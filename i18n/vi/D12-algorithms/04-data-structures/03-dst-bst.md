@@ -1,7 +1,7 @@
 ---
 title: "Cây tìm kiếm nhị phân"
 source: content/D12-algorithms/04-data-structures/03-dst-bst.md
-source_hash: "d3e43636"
+source_hash: "7f07ae1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một [cây nhị phân]{.idx} là một [[rooted-tree|cây có gốc]] trong đ
 Một **cây tìm kiếm nhị phân** là một cây nhị phân có một khóa tại mỗi nút, trong đó các khóa phân biệt và lấy từ một tập được sắp thứ tự toàn phần. Với mỗi nút $x$, mọi khóa trong cây con trái của $x$ nhỏ hơn khóa của $x$, và mọi khóa trong cây con phải của nó lớn hơn.
 :::
 
+::: lean def:dst-bst
+:::
+
 Để tìm kiếm $k$, bắt đầu ở gốc. Tại một nút $x$ có khóa $k$, dừng. Nếu $k$ nhỏ hơn khóa của $x$, đi tới con trái, ngược lại đi tới con phải. Nếu con đó không có, thì $k$ không có trong cây. Phép tìm kiếm thăm một nút trên mỗi mức, nên nó tốn $O(h)$ bước trong một cây có chiều cao $h$. Giá trị nhỏ nhất là nút trái nhất: đi theo các con trái từ gốc. Nút kế tiếp của một nút $x$ là nút trái nhất của cây con phải của nó, nếu $x$ có con phải. Ngược lại, nó là tổ tiên thấp nhất của $x$ có cây con trái chứa $x$ (@exr:dst-successor). Để chèn $k$, tìm kiếm nó. Nếu phép tìm kiếm kết thúc ở một con không có, đặt một nút mới có khóa $k$ vào đó.
 
 ::: proposition prop:dst-inorder (Duyệt trung thứ tự)
@@ -24,6 +27,9 @@ Phép duyệt trung thứ tự thăm cây con trái, rồi gốc, rồi cây con
 
 ::: proof
 Bằng quy nạp mạnh theo số nút. Khẳng định đúng với cây rỗng. Gọi $r$ là gốc, có khóa $k$. Theo giả thiết quy nạp, phép duyệt cây con trái liệt kê các khóa của nó theo thứ tự tăng dần, và mọi khóa đó nhỏ hơn $k$. Điều tương tự đúng với cây con phải, có các khóa lớn hơn $k$. Vậy cả danh sách là tăng. Ngược lại, nếu danh sách là tăng, thì mỗi khóa của cây con trái đứng trước $k$ trong đó nên nhỏ hơn $k$, và mỗi khóa của cây con phải lớn hơn. Các cây con cũng có danh sách tăng, nên theo giả thiết quy nạp chúng là cây tìm kiếm.
+:::
+
+::: lean prop:dst-inorder
 :::
 
 Một cây có $n$ nút liệt kê các khóa của nó trong $O(n)$ bước, vì phép duyệt thăm mỗi nút một lần. Vậy một cây tìm kiếm sắp xếp các khóa của nó, và một phép sắp xếp bằng $n$ lần chèn làm ít nhất $\log_2 n!$ phép so sánh theo cận dưới của Chương 2.

@@ -10,12 +10,18 @@ An arrangement puts some objects in a row, and two rows with the same objects in
 Let $A$ be a finite set. A **permutation** of $A$ is a bijection from $A$ to $A$. For $A = [n]$ we write the permutation $\sigma$ as the word $\sigma(1)\sigma(2)\cdots\sigma(n)$, which contains each element of $[n]$ exactly once. More generally, for $0 \le k \le \lvert A \rvert$, a $k$-[arrangement]{.idx} of $A$ is a word of length $k$ over $A$ whose $k$ letters are all different.
 :::
 
+::: lean def:permutation
+:::
+
 The permutations of $[3]$ are the six words 123, 132, 213, 231, 312 and 321, the leaves of @fig:permutations-tree with $a, b, c$ for $1, 2, 3$. The word 121 is a word of length 3 over $[3]$ but not a permutation: the letter 1 appears twice and the letter 3 not at all. A $k$-arrangement is the same as an injective function from $[k]$ to $A$, by the bijection of Chapter 1 between words and functions.
 
 ::: definition def:falling-factorial (Falling factorial)
 For integers $n$ and $k \ge 0$, the **falling factorial** is
 $$ n^{\underline{k}} = n (n - 1) (n - 2) \cdots (n - k + 1) , $$
 the product of $k$ factors that start at $n$ and go down by 1. For $k = 0$ the product is empty and $n^{\underline{0}} = 1$.
+:::
+
+::: lean def:falling-factorial
 :::
 
 For example, $8^{\underline{3}} = 8 \cdot 7 \cdot 6 = 336$, $5^{\underline{5}} = 120$ and $3^{\underline{5}} = 3 \cdot 2 \cdot 1 \cdot 0 \cdot (-1) = 0$. In general $n^{\underline{n}} = n!$, and $n^{\underline{k}} = 0$ when $0 \le n < k$, since then one of the factors is 0. The notation with the line under the exponent comes from [@graham1994]; other books write $(n)_k$ or $P(n, k)$.
@@ -39,6 +45,9 @@ A finite set with $n$ elements has exactly $n!$ permutations.
 
 ::: proof
 Let $\lvert A \rvert = n$. A bijection from $A$ to $A$ is injective, so there are at most $n^{\underline{n}} = n!$ of them by @thm:count-injections. Conversely, let $f \colon A \to A$ be injective. Then $f$ is a bijection from $A$ onto its image $f(A)$, so $\lvert f(A) \rvert = n$ by @prop:cnt-same-size. The sets $f(A)$ and $A \setminus f(A)$ are disjoint with union $A$, so the sum rule gives $\lvert A \setminus f(A) \rvert = n - n = 0$. Thus $f(A) = A$, and $f$ is onto. So the permutations of $A$ are exactly the injections from $A$ to $A$, and there are $n!$ of them.
+:::
+
+::: lean thm:count-permutations
 :::
 
 ::: example ex:sel-podium (Podiums and line-ups)
@@ -66,6 +75,9 @@ Input: a permutation $a_1 a_2 \cdots a_n$.
 2. Find the largest $j$ with $a_j > a_i$.
 3. Swap $a_i$ and $a_j$.
 4. Reverse the order of $a_{i+1}, \dots, a_n$.
+:::
+
+::: lean alg:next-permutation
 :::
 
 For 2431 the step 1 finds $i = 1$, since $2 < 4$ and the tail 431 decreases. Step 2 finds $a_3 = 3$, the last entry larger than 2. The swap gives 3421, and the reversal of the tail gives 3124. No permutation lies between 2431 and 3124 in lexicographic order: the permutations that begin with 2 end at 2431, the largest of them, and 3124 is the smallest one that begins with 3.

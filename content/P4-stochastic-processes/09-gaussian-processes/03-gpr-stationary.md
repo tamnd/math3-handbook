@@ -71,7 +71,7 @@ The tail of $\mu$ decides how rough the process is. By @eq:gpr-variogram,
 $$ \mathbb{E}\Big[ \Big( \frac{X_{t+h} - X_t}{h} \Big)^2 \Big] = \int_{\mathbb{R}} \frac{2 (1 - \cos(hx))}{h^2} \, \mu(dx) \to \int_{\mathbb{R}} x^2 \, \mu(dx) \qquad (h \to 0) . $$ {#eq:gpr-slope}
 The integrand is at most $x^2$ and converges to $x^2$. So the limit holds by dominated convergence if the right side is finite, and by Fatou's lemma if it is infinite. For the squared exponential the limit is $1/\ell^2$. For $e^{-\lambda |t|}$ it is infinite: the difference quotients have no limit in mean square.
 
-A covariance $r$ whose spectral measure has a density that is positive on an interval is positive definite in the strict sense. For a sum $\sum_j a_j e^{i t_j x}$ with different $t_j$ is analytic in $x$, and if it is $0$ on an interval, then all $a_j$ are $0$. So the matrices of the two covariances of @fig:gpr-spectral are invertible for different times.
+A covariance $r$ whose spectral measure has a density that is positive on an interval is positive definite in the strict sense. The reason is that a sum $\sum_j a_j e^{i t_j x}$ with different $t_j$ is analytic in $x$, and if it is $0$ on an interval, then all $a_j$ are $0$. So the matrices of the two covariances of @fig:gpr-spectral are invertible for different times.
 
 ::: pitfall pit:gpr-white-noise (A stationary covariance can lack a spectral measure)
 The continuity of $r$ is a hypothesis. Independent standard normal variables $X_t$, $t \in \mathbb{R}$, form a stationary Gaussian process with $r(t) = \mathbf{1}\{t = 0\}$. No measure $\mu$ satisfies @eq:gpr-spectral for this $r$, since the right side is continuous in $t$.
