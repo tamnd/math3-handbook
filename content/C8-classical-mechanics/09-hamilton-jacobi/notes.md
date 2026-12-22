@@ -12,4 +12,4 @@ Chapter 10 finds action-angle variables, like $(\ell, \Lambda)$, for all systems
 
 ## Other books
 
-[@arnold1989, §§46-48] treats Huygens's principle, the Hamilton-Jacobi method and generating functions. [@landau1976, §§47-48] gives a short account with more potentials that separate. [@josesaletan1998, Chapter 6] and [@goldsteinpoolesafko2002, Chapters 9 and 10] have many worked problems. [@evans2010, Section 3.3] treats the equation as a partial differential equation, also after the characteristics cross.
+[@arnold1989, §§46-48] treats Huygens's principle, the Hamilton-Jacobi method and generating functions. [@landau1976, Chapter VII] gives a short account with more potentials that separate. [@josesaletan1998, Chapter 6] and [@goldsteinpoolesafko2002, Chapters 9 and 10] have many worked problems. [@evans2010, Section 3.3] treats the equation as a partial differential equation, also after the characteristics cross.

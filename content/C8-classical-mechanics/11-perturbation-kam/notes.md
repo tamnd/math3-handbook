@@ -16,4 +16,4 @@ The tools came from many places: Gronwall's inequality and first return maps fro
 
 ## Other books
 
-[@arnold1989, Chapter 10 and Appendix 8] is the classical source for averaging, adiabatic invariants and the theorem. [@landau1976, §§27-30 and 49] treats fast oscillations, nonlinear oscillations and adiabatic invariants in a few pages. [@josesaletan1998, Chapter 7] has many pictures of maps and a guide to the proof of the KAM theorem. [@moser1973] gives lectures with proofs about stable and random motion.
+[@arnold1989, Chapter 10 and Appendix 8] is the classical source for averaging, adiabatic invariants and the theorem. [@landau1976, §§27-30 and Chapter VII] treats fast oscillations, nonlinear oscillations and adiabatic invariants in a few pages. [@josesaletan1998, Chapter 7] has many pictures of maps and a guide to the proof of the KAM theorem. [@moser1973] gives lectures with proofs about stable and random motion.

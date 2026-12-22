@@ -8,7 +8,7 @@ Liouville presented a note to the Bureau des Longitudes in June 1853, and it was
 
 Before quantum mechanics had its present form, physicists allowed only those tori of an atom whose actions are integer multiples of a constant. For the Kepler problem with $E = -mk^2/(2\Lambda^2)$ this gives the energy levels of hydrogen.
 
-Henri Mineur stated the theorem on tori and action-angle variables for $\mathbb{R}^n \times \mathbb{R}^n$ in the 1930s [@mineur1936]. Arnold did not know this work, and he proved the general case in 1963 [@pelayovungoc2011]. His survey of 1963 studies perturbed systems and the motion of planets [@arnold1963b], and his book gives the theorem with a proof [@arnold1989].
+Henri Mineur published a paper on systems with $n$ integrals in involution in 1936 [@mineur1936]. The survey [@pelayovungoc2011] says that he stated the theorem on tori and action-angle variables for $\mathbb{R}^n \times \mathbb{R}^n$ in the 1930s. It says too that Arnold did not know this work and proved the general case in 1963. His survey of 1963 studies perturbed systems and the motion of planets [@arnold1963b], and his book gives the theorem with a proof [@arnold1989].
 
 ## Where it goes
 
