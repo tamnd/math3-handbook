@@ -1,7 +1,7 @@
 ---
 title: "Mặt và trường hàm"
 source: content/G6-riemann-surfaces/08-algebraic-curves/05-acrv-equivalence.md
-source_hash: "c67dc2a9"
+source_hash: "3b5dc941"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Trên $X$: $y^2 = x^6 - 1$, có giống $2$, và $Y$: $v^2 = u^3 - 1$, có giố
 *Phần 3.* Lấy $f$, $w$ và $P$ như trong @thm:acrv-primitive cho $X$. Một hàm không là hằng tồn tại theo @thm:hodg-functions-exist. Khi đó $\mathcal{M}(X) \cong \mathbb{C}(x)[y]/(P) \cong \mathcal{M}(X_P)$. Dùng phần 1.
 :::
 
-Đây là dạng đại số của định lý tồn tại mà Mục 2.6 đã để ngỏ: mỗi mặt Riemann compact là mặt của một hàm đại số. Sự tương ứng đảo chiều các ánh xạ (@fig:acrv-dictionary). Chẳng hạn, cho $x, y$ là các tọa độ afin trên đường bậc bốn Klein với $z = 1$, và $\zeta = e^{2 \pi i/7}$. Tự đẳng cấu $\alpha$ của @prop:brc-klein-automorphisms là tự đẳng cấu $x \mapsto \zeta^{-1} x$, $y \mapsto \zeta^2 y$ của trường hàm.
+Đây là dạng đại số của định lý tồn tại mà Mục 2.6 đã để ngỏ: mỗi mặt Riemann compact là mặt của một hàm đại số. Sự tương ứng đảo chiều các ánh xạ (@fig:acrv-dictionary). Chẳng hạn, cho $x, y$ là các tọa độ afin trên đường bậc bốn Klein với $z = 1$, và $\zeta = e^{2 \pi i/7}$. Tự đẳng cấu $\alpha$ của @prop:brc-klein-automorphisms cho tự đẳng cấu $\alpha^*$ của trường hàm, với $x \mapsto \zeta^{-1} x$ và $y \mapsto \zeta^2 y$.
 
 ::: figure fig:acrv-dictionary {fig=g6-acrv-dictionary width=0.95}
 Các mặt ở bên trái và các trường hàm của chúng ở bên phải. Một ánh xạ $F$ bậc $n$ từ $X$ vào $Y$ tương ứng với một đồng cấu $F^*$ theo chiều ngược lại, và $\mathcal{M}(X)$ là một mở rộng bậc $n$ của ảnh của đồng cấu đó. Một hàm bậc $n$ trên $X$ là một ánh xạ vào $\mathbb{P}^1$, và nó tương ứng với phép bao hàm của trường $\mathbb{C}(f)$.
@@ -62,6 +62,6 @@ Theo @thm:acrv-finite-extension, $1, w$ là một cơ sở của $\mathcal{M}(X)
 
 ::: check chk:acrv-equivalence
 1. Ánh xạ chỉnh hình $\mathbb{P}^1 \to \mathbb{P}^1$ nào ứng với đồng cấu $\mathbb{C}(z) \to \mathbb{C}(z)$ trên $\mathbb{C}$ với $z \mapsto z^3 + 1$, và bậc của nó bằng bao nhiêu?
-2. Cho $X$ và $Y$ compact, và cho $\mathcal{M}(Y) \cong \mathbb{C}(z)$ trên $\mathbb{C}$. Mặt $Y$ là gì?
+2. Cho $Y$ compact, và cho $\mathcal{M}(Y) \cong \mathbb{C}(z)$ trên $\mathbb{C}$. Mặt $Y$ là gì?
 3. Phép liên hợp phức các hệ số là một đồng cấu $\mathbb{C}(z) \to \mathbb{C}(z)$. Vì sao nó không đến từ một ánh xạ chỉnh hình?
 :::

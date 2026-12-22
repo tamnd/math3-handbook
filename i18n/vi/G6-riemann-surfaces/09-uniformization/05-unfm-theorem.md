@@ -1,7 +1,7 @@
 ---
 title: "Định lý"
 source: content/G6-riemann-surfaces/09-uniformization/05-unfm-theorem.md
-source_hash: "8e4ab584"
+source_hash: "a9053f2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ta gọi @thm:unfm-uniformization là **định lý đơn trị hóa**. Phần c
 
 ## Các mặt có hàm Green
 
-Cho $X$ là một mặt đơn liên có các hàm Green $G_p$ với mọi $p \in X$. Chứng minh gồm ba bước.
+Cho $X$ là một mặt đơn liên có các hàm Green $G_p$ với mọi $p \in X$. Chứng minh của trường hợp này gồm các Bước 1 đến 3.
 
 *Bước 1: Một ánh xạ từ thế vị.* Ta tìm một hàm chỉnh hình $f_p \colon X \to \mathbb{D}$ với
 $$ |f_p| = e^{- G_p} \ \text{ trên } X \setminus \{ p \} , \qquad f_p(p) = 0 . $$ {#eq:unfm-green-map}
@@ -61,7 +61,7 @@ $$ \int_{X \setminus D} \chi \, \gamma'(u) \, du \wedge \star du = - \int_{X \se
 Theo phần 1, chuẩn cuối cùng hữu hạn. Cho $\varepsilon \to 0$. Tích phân của $\gamma'(u) \, du \wedge \star du$ trên $K \setminus D$ bằng $0$ với mỗi tập compact $K$. Vậy $du = 0$ trên tập mở $\{ u > M + \delta \} \setminus D$. Nếu tập này khác rỗng thì $f_p$ là hằng gần một điểm của nó, và do đó là hằng theo @prop:rsurf-identity. Nhưng $f_p$ có một cực điểm. Vậy $u \leq M + \delta$ trên $X \setminus D$ với mỗi $\delta > 0$. Bốn cách chọn $u$ cho ta khẳng định.
 :::
 
-Một năng lượng bị chặn và các hàm cắt nhỏ thay cho biên, nơi $f_p$ có thể lớn. Bây giờ cho $X$ là một mặt đơn liên có các hàm cắt nhỏ.
+Một năng lượng bị chặn và các hàm cắt nhỏ thay cho biên, nơi $f_p$ có thể lớn. Bây giờ cho $X$ là một mặt đơn liên có các hàm cắt nhỏ. Các Bước 4 và 5 xét trường hợp này, và Bước 6 kết thúc chứng minh định lý.
 
 *Bước 4: Hàm lưỡng cực là đơn ánh.* Cho $p \neq q$ là các điểm của $X$, và lấy các hàm $f_p$ và $f_q$ như trong @prop:unfm-dipole. Đặt $a = f_p(q)$ và $b = f_q(p)$, và
 $$ P = (f_p - a)(f_q - b) . $$ {#eq:unfm-dipole-product}
