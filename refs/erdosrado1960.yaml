@@ -1,0 +1,12 @@
+key: erdosrado1960
+type: article
+authors: [Paul Erdős, Richard Rado]
+title: Intersection theorems for systems of sets
+journal: Journal of the London Mathematical Society
+volume: s1-35
+number: 1
+year: 1960
+pages: 85-90
+doi: 10.1112/jlms/s1-35.1.85
+open: false
+note: Introduces sunflowers, which the paper calls Delta-systems, and proves that more than w!(p - 1)^w sets of size w contain a sunflower with p petals.

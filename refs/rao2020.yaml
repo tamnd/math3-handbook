@@ -1,0 +1,11 @@
+key: rao2020
+type: article
+authors: [Anup Rao]
+title: Coding for sunflowers
+journal: Discrete Analysis
+year: 2020
+pages: "2"
+doi: 10.19086/da.11887
+url: https://arxiv.org/abs/1909.04774
+open: true
+note: Proves that more than (C p log(p w))^w sets of size w contain a sunflower with p petals, by an argument on the length of codes.
