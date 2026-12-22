@@ -7,7 +7,7 @@ title: Summary
 - If $F$ sends injective objects to $G$-acyclic objects, then $(R^pG)(R^qF(A)) \Rightarrow R^{p+q}(GF)(A)$ (@thm:grss-grothendieck). This holds if $F$ has an exact left adjoint.
 - In the low corner $d_2$ is the composite of two connecting morphisms (@prop:grss-edges).
 - For a normal subgroup $N$ with the quotient $Q$ we have $H^p(Q, H^q(N, A)) \Rightarrow H^{p+q}(G, A)$ (@thm:grss-lhs). The edges are inflation and restriction (@cor:grss-inflation-restriction), and $Q$ acts by @eq:grss-action.
-- For coprime orders only the two edges remain (@prop:grss-coprime). For an extension with the class $c$ and an abelian kernel the transgression is $\varphi \mapsto \varphi_\ast c$ (@prop:grss-transgression).
+- For coprime orders only the two edges remain (@prop:grss-coprime). For an extension with the class $c$ and an abelian kernel the transgression is $\varphi \mapsto -\varphi_\ast c$ (@prop:grss-transgression).
 - Hopf's formula is $H_2(G, \mathbb{Z}) \cong (R \cap [F, F])/[F, R]$ (@thm:grss-hopf). For $C_m \times C_n$ this group is $\mathbb{Z}/\gcd(m, n)$ (@ex:grss-hopf-product).
 - For a continuous map $f\colon X \to Y$ we have $H^p(Y, R^qf_\ast\mathcal{F}) \Rightarrow H^{p+q}(X, \mathcal{F})$ (@thm:grss-leray).
 - For an open cover we have $\check{H}^p(\mathcal{U}, \mathcal{H}^q(\mathcal{F})) \Rightarrow H^{p+q}(X, \mathcal{F})$ (@thm:grss-cech). If the intersections have no cohomology in positive degrees, the Čech complex computes $H^p(X, \mathcal{F})$ (@cor:grss-leray-cover). In degree $1$ the limit over all covers is always right (@prop:grss-cech-h1).
