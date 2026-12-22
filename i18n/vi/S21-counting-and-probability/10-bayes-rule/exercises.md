@@ -63,7 +63,7 @@ Cho $A_1, \dots, A_k$ là một phân hoạch với $P(A_i) > 0$ với mọi $i$
 :::
 
 ::: exercise exr:bay-order {level=3}
-Hai xét nghiệm có tỉ số khả năng $L_1$ và $L_2$ cho một kết quả dương tính, và các kết quả của chúng là độc lập đối với mỗi người có bệnh và đối với mỗi người khỏe mạnh. Chứng minh rằng hai kết quả dương tính cho cùng một xác suất có bệnh theo thứ tự nào cũng vậy. Sau đó chứng minh rằng cặp kết quả có tỉ số khả năng $L_1 L_2$.
+Hai xét nghiệm có tỉ số hợp lý $L_1$ và $L_2$ cho một kết quả dương tính, và các kết quả của chúng là độc lập đối với mỗi người có bệnh và đối với mỗi người khỏe mạnh. Chứng minh rằng hai kết quả dương tính cho cùng một xác suất có bệnh theo thứ tự nào cũng vậy. Sau đó chứng minh rằng cặp kết quả có tỉ số hợp lý $L_1 L_2$.
 :::
 
 ::: exercise exr:bay-random-host {level=3}
@@ -75,7 +75,7 @@ Trong @pit:cnd-prosecutor, một thành phố có 200 000 người, và đúng m
 :::
 
 ::: exercise exr:bay-many-tests {level=4}
-Dùng xét nghiệm có độ nhạy 90% và độ đặc hiệu 95%, và tỉ lệ nền 1%. Các kết quả là độc lập đối với mỗi người có bệnh và đối với mỗi người khỏe mạnh. (a) Tìm số nhỏ nhất các kết quả dương tính làm cho xác suất có bệnh ít nhất là 0.999. (b) Cho một xét nghiệm có tỉ số khả năng $L > 1$ cho một kết quả dương tính. Chứng minh rằng sau $n$ kết quả dương tính, xác suất có bệnh dần tới 1 khi $n$ tăng. (c) Một người có $k$ kết quả dương tính và $m$ kết quả âm tính. Viết tỉ số cược có bệnh theo hai tỉ số khả năng.
+Dùng xét nghiệm có độ nhạy 90% và độ đặc hiệu 95%, và tỉ lệ nền 1%. Các kết quả là độc lập đối với mỗi người có bệnh và đối với mỗi người khỏe mạnh. (a) Tìm số nhỏ nhất các kết quả dương tính làm cho xác suất có bệnh ít nhất là 0.999. (b) Cho một xét nghiệm có tỉ số hợp lý $L > 1$ cho một kết quả dương tính. Chứng minh rằng sau $n$ kết quả dương tính, xác suất có bệnh dần tới 1 khi $n$ tăng. (c) Một người có $k$ kết quả dương tính và $m$ kết quả âm tính. Viết tỉ số cược có bệnh theo hai tỉ số hợp lý.
 :::
 
 ## Cùng trao đổi

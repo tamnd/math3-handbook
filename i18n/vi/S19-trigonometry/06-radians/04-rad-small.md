@@ -37,9 +37,9 @@ Với mọi số thực $x$, $|\sin x| \le |x|$, dấu bằng chỉ xảy ra khi
 Với $x = 0$, cả hai vế đều bằng 0. Với $0 < x < \frac{\pi}{2}$, hãy dùng @thm:rad-squeeze. Với $x \ge \frac{\pi}{2}$, ta có $|\sin x| \le 1 < \frac{\pi}{2} \le x$. Với $x < 0$, theo @prop:rad-symmetry, $|\sin x| = |\sin(-x)|$, và $-x > 0$.
 :::
 
-Côsin có một chặn cùng loại. Cho $0 < x < \pi$. Dây cung $AP$ của đường tròn đơn vị là đáy của tam giác cân $OAP$, với góc $x$ tại $O$. Đường phân giác của góc này vuông góc với $AP$ và chia nó làm đôi. Mỗi nửa là cạnh đối của góc $\frac{x}{2}$ trong một tam giác vuông có cạnh huyền 1. Vậy $AP = 2\sin\frac{x}{2}$, và theo @thm:rad-squeeze, số này nhỏ hơn $x$. Công thức khoảng cách @eq:pyt-distance cho $AP^2 = (\cos x - 1)^2 + \sin^2 x = 2 - 2\cos x$, vì $\cos^2 x + \sin^2 x = 1$ với điểm $P$ của đường tròn đơn vị. Vậy $2 - 2\cos x < x^2$.
+Côsin có một cận cùng loại. Cho $0 < x < \pi$. Dây cung $AP$ của đường tròn đơn vị là đáy của tam giác cân $OAP$, với góc $x$ tại $O$. Đường phân giác của góc này vuông góc với $AP$ và chia nó làm đôi. Mỗi nửa là cạnh đối của góc $\frac{x}{2}$ trong một tam giác vuông có cạnh huyền 1. Vậy $AP = 2\sin\frac{x}{2}$, và theo @thm:rad-squeeze, số này nhỏ hơn $x$. Công thức khoảng cách @eq:pyt-distance cho $AP^2 = (\cos x - 1)^2 + \sin^2 x = 2 - 2\cos x$, vì $\cos^2 x + \sin^2 x = 1$ với điểm $P$ của đường tròn đơn vị. Vậy $2 - 2\cos x < x^2$.
 
-::: proposition prop:rad-cos-bound (Một chặn cho côsin)
+::: proposition prop:rad-cos-bound (Một cận cho côsin)
 Với mọi số thực $x \ne 0$,
 $$ 1 - \frac{x^2}{2} < \cos x \le 1 . $$
 :::

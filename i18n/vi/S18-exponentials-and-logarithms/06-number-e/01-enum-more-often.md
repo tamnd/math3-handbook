@@ -33,7 +33,7 @@ Một đồng với lãi suất 100 % một năm. Số tiền trong năm khi ti�
 
 ## Số tiền tăng
 
-Bảng gợi ý rằng $a_n$ tăng theo $n$. Một bảng không chứng minh được điều đó, nhưng bất đẳng thức Bernoulli thì được. Trong chứng minh của @prop:dbl-bernoulli, bước từ $n$ sang $n + 1$ bỏ đi số hạng $nr^2$. Với $n \ge 1$ và $r \ne 0$ số hạng này dương, nên với $n \ge 2$ bất đẳng thức là chặt:
+Bảng gợi ý rằng $a_n$ tăng theo $n$. Một bảng không chứng minh được điều đó, nhưng bất đẳng thức Bernoulli thì được. Trong chứng minh của @prop:dbl-bernoulli, bước từ $n$ sang $n + 1$ bỏ đi số hạng $nr^2$. Với $n \ge 1$ và $r \ne 0$ số hạng này dương, nên với $n \ge 2$ bất đẳng thức là ngặt:
 $$ (1 + r)^n > 1 + nr \quad \text{với } r \ge -1, \ r \ne 0, \ n \ge 2. $$
 
 ::: proposition prop:enum-rise (Nhiều phần hơn, nhiều tiền hơn)
@@ -43,7 +43,7 @@ Với mọi số tự nhiên $n \ge 2$, $a_{n-1} < a_n$. Vậy $a_1 < a_2 < a_3 
 ::: proof
 Ta chỉ ra rằng $\frac{a_n}{a_{n-1}} > 1$. Viết $1 + \frac1n = \frac{n+1}{n}$ và $1 + \frac{1}{n-1} = \frac{n}{n-1}$. Khi đó
 $$ \frac{a_n}{a_{n-1}} = \frac{\left(\frac{n+1}{n}\right)^n}{\left(\frac{n}{n-1}\right)^{n-1}} = \frac{n}{n-1} \cdot \left(\frac{n+1}{n} \cdot \frac{n-1}{n}\right)^n = \frac{n}{n-1} \cdot \left(1 - \frac{1}{n^2}\right)^n. $$
-Ở bước giữa ta đã nhân cả tử và mẫu với $\frac{n}{n-1}$. Bây giờ dùng bất đẳng thức Bernoulli chặt với $r = -\frac{1}{n^2}$, số này không nhỏ hơn $-1$ và khác 0:
+Ở bước giữa ta đã nhân cả tử và mẫu với $\frac{n}{n-1}$. Bây giờ dùng bất đẳng thức Bernoulli ngặt với $r = -\frac{1}{n^2}$, số này không nhỏ hơn $-1$ và khác 0:
 $$ \left(1 - \frac{1}{n^2}\right)^n > 1 - \frac{n}{n^2} = 1 - \frac1n = \frac{n-1}{n}. $$
 Vậy $\frac{a_n}{a_{n-1}} > \frac{n}{n-1} \cdot \frac{n-1}{n} = 1$.
 :::
@@ -65,6 +65,6 @@ Ba dãy với cơ số $1 + \frac1n$, với $n = 1, \dots, 30$. Với số mũ $
 ::: check chk:enum-more-often
 1. Tính $a_3 = \left(\frac43\right)^3$ dưới dạng phân số và dưới dạng số thập phân.
 2. Một khoản tiền 5000 được hưởng lãi 4 % một năm, cộng mỗi ba tháng. Tìm số tiền sau một năm.
-3. Kiểm tra bất đẳng thức Bernoulli chặt với $r = -\frac14$ và $n = 2$.
+3. Kiểm tra bất đẳng thức Bernoulli ngặt với $r = -\frac14$ và $n = 2$.
 4. $\left(1 + \frac{1}{100}\right)^{100}$ lớn hơn hay nhỏ hơn $\left(1 + \frac{1}{99}\right)^{99}$? Hãy giải thích mà không dùng máy tính.
 :::

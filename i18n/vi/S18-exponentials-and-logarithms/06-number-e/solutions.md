@@ -78,7 +78,7 @@ $1.5 < e^{0.5} < 2$, $1.25 < e^{0.25} < 1.334$ và $1.1 < e^{0.1} < 1.112$. Máy
 :::
 
 ::: solution exr:enum-any-rate
-Thương bằng $\frac{(n + r)(n - 1)}{n(n - 1 + r)}$, và tử số nhỏ hơn mẫu số $r$ đơn vị. Đặt $x = -\frac{r}{n(n-1+r)}$. Khi đó $-1 < x < 0$, và bất đẳng thức Bernoulli chặt cho $(1 + x)^n > 1 + nx = \frac{n - 1}{n - 1 + r}$. Vậy
+Thương bằng $\frac{(n + r)(n - 1)}{n(n - 1 + r)}$, và tử số nhỏ hơn mẫu số $r$ đơn vị. Đặt $x = -\frac{r}{n(n-1+r)}$. Khi đó $-1 < x < 0$, và bất đẳng thức Bernoulli ngặt cho $(1 + x)^n > 1 + nx = \frac{n - 1}{n - 1 + r}$. Vậy
 $$\frac{c_n}{c_{n-1}} = \left(1 + \frac{r}{n-1}\right)(1 + x)^n > \frac{n - 1 + r}{n - 1} \cdot \frac{n - 1}{n - 1 + r} = 1.$$
 :::
 

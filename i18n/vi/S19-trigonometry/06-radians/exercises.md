@@ -113,7 +113,7 @@ Một đa giác đều $n$ cạnh có các đỉnh nằm trên đường tròn �
 
 (b) Dùng @cor:rad-sin-bound để chứng minh rằng chu vi nhỏ hơn $2\pi$.
 
-(c) Một đa giác đều $n$ cạnh bao quanh đường tròn đơn vị, với mỗi cạnh tiếp xúc với đường tròn, có chu vi $2n\tan\frac{\pi}{n}$. Chứng minh rằng $n\sin\frac{\pi}{n} < \pi < n\tan\frac{\pi}{n}$. Tính hai chặn đó bằng máy tính với $n = 6$, $12$ và $96$.
+(c) Một đa giác đều $n$ cạnh bao quanh đường tròn đơn vị, với mỗi cạnh tiếp xúc với đường tròn, có chu vi $2n\tan\frac{\pi}{n}$. Chứng minh rằng $n\sin\frac{\pi}{n} < \pi < n\tan\frac{\pi}{n}$. Tính hai cận đó bằng máy tính với $n = 6$, $12$ và $96$.
 :::
 
 ::: exercise exr:rad-sin-lower {level=3}

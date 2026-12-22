@@ -10,7 +10,7 @@ reviewed_by: ""
 1. Dấu này cho bạn biết rằng $A'$ là ảnh của $A$: điểm mà phép biến đổi đưa $A$ tới.
 2. $(3, 3) \mapsto (3 - 2, \; 3 + 1) = (1, 4)$. Điểm đi tới $(0, 0)$ có $x - 2 = 0$ và $y + 1 = 0$, nên đó là $(2, -1)$.
 3. Không. Các điểm $(0, 0)$ và $(0, 1)$ cách nhau 1, còn ảnh $(0, 0)$ và $(0, 3)$ của chúng cách nhau 3.
-4. Một điểm cố định có $-x = x$, nên $x = 0$. Các điểm cố định là các điểm $(0, y)$ của trục $y$.
+4. Một điểm bất động có $-x = x$, nên $x = 0$. Các điểm bất động là các điểm $(0, y)$ của trục $y$.
 :::
 
 ::: answer chk:mov-slides
@@ -154,9 +154,9 @@ Với phép quay, hãy lấy một điểm $P$ khác $O$. So sánh các tia $OP$
 :::
 
 ::: solution exr:mov-turn-fixed
-Phép quay để $O$ ở nguyên chỗ. Lấy một điểm $P$ khác $O$. Góc từ tia $OP$ đến tia $OP'$ là $\theta$, không bằng $0^\circ$ và không bằng $360^\circ$. Vậy $OP'$ là một tia xuất phát từ $O$ khác $OP$. Hai tia khác nhau xuất phát từ $O$ chỉ có điểm $O$ là điểm chung. Điểm $P'$ không phải là $O$, vì $OP' = OP$ khác 0. Vậy $P'$ không nằm trên tia $OP$, và $P' \ne P$. Vậy $O$ là điểm cố định duy nhất.
+Phép quay để $O$ ở nguyên chỗ. Lấy một điểm $P$ khác $O$. Góc từ tia $OP$ đến tia $OP'$ là $\theta$, không bằng $0^\circ$ và không bằng $360^\circ$. Vậy $OP'$ là một tia xuất phát từ $O$ khác $OP$. Hai tia khác nhau xuất phát từ $O$ chỉ có điểm $O$ là điểm chung. Điểm $P'$ không phải là $O$, vì $OP' = OP$ khác 0. Vậy $P'$ không nằm trên tia $OP$, và $P' \ne P$. Vậy $O$ là điểm bất động duy nhất.
 
-Với phép trượt, một điểm cố định có $x + a = x$ và $y + b = y$. Khi đó $a = 0$ và $b = 0$, nhưng phép trượt không phải theo $(0, 0)$. Vậy không có điểm cố định nào.
+Với phép trượt, một điểm bất động có $x + a = x$ và $y + b = y$. Khi đó $a = 0$ và $b = 0$, nhưng phép trượt không phải theo $(0, 0)$. Vậy không có điểm bất động nào.
 :::
 
 ::: hint exr:mov-flip-antidiagonal

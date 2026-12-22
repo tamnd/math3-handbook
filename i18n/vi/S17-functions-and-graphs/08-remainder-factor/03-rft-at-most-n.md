@@ -32,7 +32,7 @@ Vì $p$ khác 0, đa thức $s$ cũng khác 0. Tích $(x - a_1) \cdots (x - a_k)
 
 Với $n = 2$, đây lại chính là @prop:zp-at-most-two của S15. Chứng minh đó dùng tính chất tích bằng không cho hai nhân tử. Chứng minh ở trên dùng cùng tính chất đó, thông qua @cor:rft-distinct-roots, cho bất kỳ số nhân tử nào.
 
-Định lý cho một chặn trên. Nó không nói có bao nhiêu nghiệm. @fig:rft-root-counts cho thấy ba đa thức bậc ba: một đa thức có ba nghiệm, một đa thức có hai nghiệm và một đa thức chỉ có một nghiệm. Đa thức $x^2 + 1$ bậc 2 không có nghiệm nào cả.
+Định lý cho một cận trên. Nó không nói có bao nhiêu nghiệm. @fig:rft-root-counts cho thấy ba đa thức bậc ba: một đa thức có ba nghiệm, một đa thức có hai nghiệm và một đa thức chỉ có một nghiệm. Đa thức $x^2 + 1$ bậc 2 không có nghiệm nào cả.
 
 ::: figure fig:rft-root-counts {fig=s17-rft-root-counts width=1}
 Ba đa thức bậc ba và các nghiệm của chúng. (a) $x^3 - x = x(x - 1)(x + 1)$ có ba nghiệm $-1$, 0 và 1. (b) $(x - 1)^2(x + 1)$ có hai nghiệm $-1$ và 1, và đồ thị tiếp xúc với trục tại 1. (c) $x^3 + x = x\left(x^2 + 1\right)$ chỉ có nghiệm 0.
@@ -41,7 +41,7 @@ Ba đa thức bậc ba và các nghiệm của chúng. (a) $x^3 - x = x(x - 1)(x
 ::: example ex:rft-count-roots
 (a) Đa thức $x^5 - x$ có bậc 5, nên nó có nhiều nhất năm nghiệm. Ta tìm được ba nghiệm: $x^5 - x = x\left(x^4 - 1\right) = x\left(x^2 - 1\right)\left(x^2 + 1\right)$, với các nghiệm 0, 1 và $-1$. Nhân tử $x^2 + 1$ không có nghiệm, nên có đúng ba nghiệm.
 
-(b) Phương trình $x^4 - 5x^2 + 4 = 0$ có nhiều nhất bốn nghiệm. Đặt $x^2 = t$, ta được $t^2 - 5t + 4 = (t - 1)(t - 4)$, nên $x^2 = 1$ hoặc $x^2 = 4$. Bốn nghiệm là $\pm 1$ và $\pm 2$, và chặn trên đạt được.
+(b) Phương trình $x^4 - 5x^2 + 4 = 0$ có nhiều nhất bốn nghiệm. Đặt $x^2 = t$, ta được $t^2 - 5t + 4 = (t - 1)(t - 4)$, nên $x^2 = 1$ hoặc $x^2 = 4$. Bốn nghiệm là $\pm 1$ và $\pm 2$, và cận trên đạt được.
 :::
 
 ## Đường thẳng nằm ngang
@@ -68,7 +68,7 @@ Hệ quả cho ta một cách kiểm tra rằng một đồ thị không phải 
 
 ## Quá nhiều nghiệm
 
-Đôi khi ta biết một đa thức có nhiều nghiệm, nhưng không biết chính xác bậc của nó. Ta chỉ biết một chặn trên. Khi đó định lý nói rằng đa thức bằng 0.
+Đôi khi ta biết một đa thức có nhiều nghiệm, nhưng không biết chính xác bậc của nó. Ta chỉ biết một cận trên. Khi đó định lý nói rằng đa thức bằng 0.
 
 ::: corollary cor:rft-zero (Quá nhiều nghiệm cho đa thức không)
 Cho $p$ là một đa thức bằng 0 hoặc có bậc nhiều nhất là $n$. Nếu $p$ có nhiều hơn $n$ nghiệm khác nhau, thì $p$ là đa thức không: mọi hệ số của nó đều bằng 0.
@@ -82,7 +82,7 @@ Giả sử $p$ không phải là đa thức không. Khi đó $p$ có một bậc
 Hãy chứng minh $(x + 1)^2 - (x - 1)^2 - 4x$ là đa thức không mà không khai triển. Nó bằng 0 hoặc có bậc nhiều nhất là 2. Các giá trị của nó tại 0, 1 và 2 là $1 - 1 - 0 = 0$, $4 - 0 - 4 = 0$ và $9 - 1 - 8 = 0$. Vậy nó có ít nhất ba nghiệm, nhiều hơn 2, và theo @cor:rft-zero nó bằng 0. Vậy $(x + 1)^2 - (x - 1)^2 = 4x$ với mọi $x$.
 :::
 
-Đây là một chứng minh bằng các giá trị, và nó đúng. S15, Chương 3 đã cảnh báo rằng một phép kiểm tra bằng các giá trị không chứng minh được một phép khai triển. Sự khác biệt nằm ở số lượng: ở đây ta đã kiểm tra nhiều giá trị hơn số nghiệm mà chặn trên của bậc cho phép.
+Đây là một chứng minh bằng các giá trị, và nó đúng. S15, Chương 3 đã cảnh báo rằng một phép kiểm tra bằng các giá trị không chứng minh được một phép khai triển. Sự khác biệt nằm ở số lượng: ở đây ta đã kiểm tra nhiều giá trị hơn số nghiệm mà cận trên của bậc cho phép.
 
 ::: example ex:rft-hundred-roots
 Đây là một phản ví dụ. Đa thức $(x - 1)(x - 2)(x - 3) \cdots (x - 100)$ có 100 nghiệm $1, 2, \ldots, 100$, và nó không phải là đa thức không: giá trị của nó tại 0 là $100 \cdot 99 \cdots 1$, khác 0. Không có mâu thuẫn nào, vì bậc của nó là 100. Riêng việc có nhiều nghiệm không chứng minh được gì: ta cần nhiều nghiệm hơn bậc.

@@ -15,7 +15,7 @@ Lượng cafein của một tách cà phê trong cơ thể, với chu kỳ bán 
 Khi nào chỉ còn 10 mg, tức là một phần mười tách cà phê? Đồ thị cho biết: sau 15 giờ và trước 20 giờ. Nhưng chính xác là khi nào? Và vì sao các bước 5 giờ bằng nhau ở lúc đầu cũng như lúc cuối, khi cơ thể đào thải 50 mg trong bước thứ nhất và khoảng 6 mg trong bước thứ tư? Trong chương này ta trả lời cả hai câu hỏi. Câu trả lời cho câu hỏi thứ nhất là $5 \log_2 10 \approx 16.6$ giờ, vào khoảng 0:36 đêm hôm sau.
 
 ::: note {for=teachers}
-@sec:hlf-doubling-time và @sec:hlf-half-life là phần cốt lõi của chương. Cả hai chứng minh đều đến từ $b^{t + s} = b^t b^s$, và học sinh cần thấy rằng thời điểm bắt đầu $t$ biến mất. @sec:hlf-rule-of-70 chứng minh quy tắc 70 bằng các chặn của $\ln(1 + r)$, và nó lấy $e^x > 1 + x$ từ N1 Giải tích. @sec:hlf-dating áp dụng chu kỳ bán rã vào phương pháp định tuổi bằng cacbon. @sec:hlf-semi-log cần một tiết học với giấy nửa lôgarit hoặc một bảng tính. Các con xúc xắc của @ex:hlf-dice là một thí nghiệm tốt cho lớp học.
+@sec:hlf-doubling-time và @sec:hlf-half-life là phần cốt lõi của chương. Cả hai chứng minh đều đến từ $b^{t + s} = b^t b^s$, và học sinh cần thấy rằng thời điểm bắt đầu $t$ biến mất. @sec:hlf-rule-of-70 chứng minh quy tắc 70 bằng các cận của $\ln(1 + r)$, và nó lấy $e^x > 1 + x$ từ N1 Giải tích. @sec:hlf-dating áp dụng chu kỳ bán rã vào phương pháp định tuổi bằng cacbon. @sec:hlf-semi-log cần một tiết học với giấy nửa lôgarit hoặc một bảng tính. Các con xúc xắc của @ex:hlf-dice là một thí nghiệm tốt cho lớp học.
 :::
 
 ## Mục tiêu
@@ -24,7 +24,7 @@ Sau chương này bạn có thể:
 
 1. chứng minh rằng một mô hình hàm mũ nhân đôi, hoặc giảm một nửa, trong cùng một khoảng thời gian từ mọi thời điểm bắt đầu, và tính khoảng thời gian này bằng lôgarit;
 2. viết một mô hình dưới dạng $a \cdot 2^{t/T}$ hoặc $a \left(\frac12\right)^{t/H}$, và tìm $T$ hoặc $H$ từ hai lần đo;
-3. dùng quy tắc 70, giải thích vì sao nó đúng, và cho một chặn của sai số của nó;
+3. dùng quy tắc 70, giải thích vì sao nó đúng, và cho một cận của sai số của nó;
 4. tìm tuổi của một mẫu vật từ tỉ lệ cacbon-14 của nó;
 5. vẽ dữ liệu trên một đồ thị nửa lôgarit, quyết định một mô hình hàm mũ có khớp hay không, và đọc mô hình từ một đường thẳng.
 

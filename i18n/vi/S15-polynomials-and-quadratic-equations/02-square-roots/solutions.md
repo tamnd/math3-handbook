@@ -169,7 +169,7 @@ Với (b), hãy giả sử $\sqrt{2} + \sqrt{3} = r$ là số hữu tỉ và bì
 :::
 
 ::: hint exr:surd-small-steps
-Hãy viết $\sqrt{n + 1} - \sqrt{n} = \frac{1}{\sqrt{n + 1} + \sqrt{n}}$ và so sánh mẫu số với $2\sqrt{n}$. Với (c), bạn cũng cần một chặn dưới: hãy so sánh mẫu số với $2\sqrt{n + 1}$.
+Hãy viết $\sqrt{n + 1} - \sqrt{n} = \frac{1}{\sqrt{n + 1} + \sqrt{n}}$ và so sánh mẫu số với $2\sqrt{n}$. Với (c), bạn cũng cần một cận dưới: hãy so sánh mẫu số với $2\sqrt{n + 1}$.
 :::
 
 ::: solution exr:surd-small-steps

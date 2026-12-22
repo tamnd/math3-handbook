@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Để tìm $E(X)$ từ định nghĩa, bạn cần toàn bộ phân phối của $X$. Với số học sinh nhận được thẻ của mình trong câu hỏi mở đầu, phân phối cần đến các hoán vị không điểm cố định của Chương 6. Trong mục này, ta tìm trung bình mà hoàn toàn không cần phân phối. Công cụ là một quy tắc: trung bình của một tổng là tổng các trung bình.
+Để tìm $E(X)$ từ định nghĩa, bạn cần toàn bộ phân phối của $X$. Với số học sinh nhận được thẻ của mình trong câu hỏi mở đầu, phân phối cần đến các hoán vị không điểm bất động của Chương 6. Trong mục này, ta tìm trung bình mà hoàn toàn không cần phân phối. Công cụ là một quy tắc: trung bình của một tổng là tổng các trung bình.
 
 ## Tính tuyến tính của kỳ vọng
 

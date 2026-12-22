@@ -61,7 +61,7 @@ Cho $b > 1$, và cho $k \ge 1$ là một số tự nhiên. Khi đó $b^n > n^k$ 
 Đặt $c = b^{1/k}$. Khi đó $c > 1$, theo @thm:expf-shape. Theo @prop:dbl-wins, tăng theo hệ số $c$ thắng tăng theo một lượng cố định: có một số tự nhiên $N$ với $c^n > n$ với mọi $n \ge N$. Cả hai vế đều dương, nên nâng chúng lên lũy thừa $k$ giữ nguyên thứ tự (@prop:rexp-base-order). Vậy $b^n = \left(c^n\right)^k > n^k$ với mọi $n \ge N$.
 :::
 
-Chứng minh cho một chặn của $N$ từ @prop:dbl-wins. Với $b = 1.1$ và $k = 2$ nó cho một số lớn, còn giao điểm thật đến sớm hơn: $1.1^x$ vượt $x^2$ tại khoảng $x = 95.7$. @fig:expf-slow cho thấy cuộc đua này. Trong một thời gian dài hàm số mũ chậm có vẻ thua, rồi sau đó nó thắng.
+Chứng minh cho một cận của $N$ từ @prop:dbl-wins. Với $b = 1.1$ và $k = 2$ nó cho một số lớn, còn giao điểm thật đến sớm hơn: $1.1^x$ vượt $x^2$ tại khoảng $x = 95.7$. @fig:expf-slow cho thấy cuộc đua này. Trong một thời gian dài hàm số mũ chậm có vẻ thua, rồi sau đó nó thắng.
 
 ::: figure fig:expf-slow {fig=s18-expf-slow width=0.75}
 Cuộc đua chậm giữa $y = 1.1^x$ và $y = x^2$ với $0 \le x \le 110$. Parabol dẫn trước trong một thời gian dài. Tại khoảng $x = 95.7$ đường cong $1.1^x$ vượt qua nó, và sau đó dẫn trước mãi mãi.

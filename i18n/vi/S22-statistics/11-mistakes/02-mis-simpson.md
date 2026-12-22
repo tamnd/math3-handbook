@@ -50,7 +50,7 @@ Như vậy tỉ lệ chung là một [[weighted-mean|trung bình có trọng s�
 ::: proposition prop:mis-equal-weights (Với các trọng số bằng nhau thì không có đảo chiều)
 Giả sử hai cách điều trị có các tỉ lệ $p_j$ và $q_j$ trong các nhóm $j = 1, \ldots, k$, với $p_j \geq q_j$ với mọi $j$. Nếu cả hai cách điều trị có cùng các trọng số $w_1, \ldots, w_k$, thì
 $$ \sum_{j=1}^{k} w_j p_j \geq \sum_{j=1}^{k} w_j q_j . $$
-Nếu $p_j > q_j$ với ít nhất một $j$, bất đẳng thức là chặt.
+Nếu $p_j > q_j$ với ít nhất một $j$, bất đẳng thức là ngặt.
 :::
 
 ::: proof

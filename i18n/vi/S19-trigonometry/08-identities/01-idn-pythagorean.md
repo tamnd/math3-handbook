@@ -63,7 +63,7 @@ Cho $a$ và $b$ là các số thỏa mãn $a^2 + b^2 = 1$. Khi đó có một s�
 
 Chẳng hạn, $\left(\frac35\right)^2 + \left(\frac45\right)^2 = 1$. Vậy có một số $t$ với $\cos t = \frac35$ và $\sin t = \frac45$. Nó nằm giữa 0 và $\frac{\pi}{2}$, và máy tính cho $t \approx 0.927$. Mỗi bộ ba Pythagore $a^2 + b^2 = c^2$ cho một điểm như vậy, $\left(\frac{a}{c}, \frac{b}{c}\right)$.
 
-::: example ex:idn-sum-abs (Một chặn dưới)
+::: example ex:idn-sum-abs (Một cận dưới)
 Chứng minh rằng $|\sin t| + |\cos t| \ge 1$ với mọi $t$.
 
 Cả hai vế đều dương hoặc bằng 0, nên chỉ cần so sánh bình phương của chúng. Theo @eq:idn-pythagorean,

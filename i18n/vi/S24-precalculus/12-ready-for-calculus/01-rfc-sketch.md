@@ -47,7 +47,7 @@ Với mọi số thực $x$, $e^x \ge 1 + x$, và dấu bằng chỉ xảy ra t�
 ::: proof
 Với $x \le -1$, vế phải nhiều nhất là 0 còn vế trái dương. Cho $x > -1$. Với mọi số nguyên $n \ge 1$, số $r = \frac{x}{n}$ lớn hơn $-1$, nên bất đẳng thức Bernoulli @prop:dbl-bernoulli cho
 $$ \left(1 + \frac{x}{n}\right)^n \ge 1 + n \cdot \frac{x}{n} = 1 + x. $$
-Khi $n$ tăng, vế trái dần tới $e^x$, lãi kép liên tục của @def:enum-continuous với lãi suất $x$. S18 đã chứng minh điều này với $x > 0$, và N1 chứng minh nó với mọi $x$. Giới hạn của các số đều lớn hơn hoặc bằng $1 + x$ thì chính nó cũng lớn hơn hoặc bằng $1 + x$, nên $e^x \ge 1 + x$. Với $x \ne 0$ và $x > -2$, áp dụng điều này cho $\frac{x}{2}$, khi đó cả hai vế đều dương, rồi bình phương: $e^x \ge \left(1 + \frac{x}{2}\right)^2 = 1 + x + \frac{x^2}{4} > 1 + x$. Với $x \le -2$, bất đẳng thức là chặt theo dòng đầu tiên.
+Khi $n$ tăng, vế trái dần tới $e^x$, lãi kép liên tục của @def:enum-continuous với lãi suất $x$. S18 đã chứng minh điều này với $x > 0$, và N1 chứng minh nó với mọi $x$. Giới hạn của các số đều lớn hơn hoặc bằng $1 + x$ thì chính nó cũng lớn hơn hoặc bằng $1 + x$, nên $e^x \ge 1 + x$. Với $x \ne 0$ và $x > -2$, áp dụng điều này cho $\frac{x}{2}$, khi đó cả hai vế đều dương, rồi bình phương: $e^x \ge \left(1 + \frac{x}{2}\right)^2 = 1 + x + \frac{x^2}{4} > 1 + x$. Với $x \le -2$, bất đẳng thức là ngặt theo dòng đầu tiên.
 :::
 
 ::: lemma lem:rfc-log-bounds (Các cận của lôgarit)
@@ -97,7 +97,7 @@ Với $s < t \le 0$, ta có cả $t^2 < s^2$ và $e^{-t} < e^{-s}$, nên $f(t) <
 
 Bây giờ cho $0 < s < t$, và so sánh $f(t)$ với $f(s)$ thông qua
 $$ \ln\frac{f(t)}{f(s)} = 2\ln\frac{t}{s} - (t - s). $$
-Đặt $u = \frac{t - s}{s} > 0$, khi đó $\frac{t}{s} = 1 + u$ và $\frac{u}{1 + u} = \frac{t - s}{t}$. Theo @lem:rfc-log-bounds, với các bất đẳng thức chặt vì $u \ne 0$,
+Đặt $u = \frac{t - s}{s} > 0$, khi đó $\frac{t}{s} = 1 + u$ và $\frac{u}{1 + u} = \frac{t - s}{t}$. Theo @lem:rfc-log-bounds, với các bất đẳng thức ngặt vì $u \ne 0$,
 $$ \frac{t - s}{t} < \ln\frac{t}{s} < \frac{t - s}{s}. $$
 Nếu $t \le 2$, bất đẳng thức bên trái cho $2\ln\frac{t}{s} > \frac{2}{t}(t - s) \ge t - s$, nên $f(t) > f(s)$. Nếu $s \ge 2$, bất đẳng thức bên phải cho $2\ln\frac{t}{s} < \frac{2}{s}(t - s) \le t - s$, nên $f(t) < f(s)$. Trường hợp $s = 0$ đúng vì $f(0) = 0 < f(t)$.
 :::

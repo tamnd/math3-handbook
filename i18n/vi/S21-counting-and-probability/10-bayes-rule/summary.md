@@ -13,7 +13,7 @@ reviewed_by: ""
 5. Với một phân hoạch $A_1, \dots, A_k$, $P(A_j \mid B)$ là đường đi qua $A_j$ chia cho tổng của tất cả các đường đi đến $B$.
 6. Trong trò chơi ba cánh cửa, một người dẫn chương trình biết ô tô ở đâu và luôn mở một cửa có dê làm cho việc đổi cửa thắng với xác suất $\frac{2}{3}$. Đáp số phụ thuộc vào cách bằng chứng được tạo ra.
 7. Xác suất hậu nghiệm của một bước là xác suất tiên nghiệm của bước tiếp theo, khi các kết quả là độc lập đối với mỗi người có bệnh và đối với mỗi người khỏe mạnh.
-8. Tỉ số cược của $A$ là $\frac{P(A)}{1 - P(A)}$. Tỉ số cược sau một kết quả bằng tỉ số khả năng nhân với tỉ số cược trước kết quả đó.
+8. Tỉ số cược của $A$ là $\frac{P(A)}{1 - P(A)}$. Tỉ số cược sau một kết quả bằng tỉ số hợp lý nhân với tỉ số cược trước kết quả đó.
 
 ## Ký hiệu
 

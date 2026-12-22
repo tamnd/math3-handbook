@@ -43,7 +43,7 @@ $$ b^{n} > n(b - 1) \qquad \text{và} \qquad 0 < b^{-n} < \frac{1}{n(b - 1)}. $$
 Vậy ở bên phải, $b^x$ tăng vượt qua mọi số. Ở bên trái nó giảm xuống dưới mọi số dương, và nó vẫn dương. Theo ngôn ngữ của S17, trục $x$ là một [[horizontal-asymptote|tiệm cận ngang]] của đồ thị ở đầu bên trái (@def:rfn-horizontal).
 
 ::: example ex:expf-gap
-Ta phải đi sang trái bao xa để có $2^x < 0.01$? Theo @prop:expf-left với $b = 2$, ta được $2^{-n} < \frac{1}{n}$, nên $n = 100$ là đủ: $2^x \le 2^{-100} < 0.01$ với mọi $x \le -100$. Chặn này còn rộng rãi. Vì $2^7 = 128 > 100$, nên đã có $2^{-7} < 0.01$, và do đó $2^x < 0.01$ với mọi $x \le -7$. @fig:expf-asymptote cho thấy đồ thị nằm trong một dải có chiều cao $0.01$.
+Ta phải đi sang trái bao xa để có $2^x < 0.01$? Theo @prop:expf-left với $b = 2$, ta được $2^{-n} < \frac{1}{n}$, nên $n = 100$ là đủ: $2^x \le 2^{-100} < 0.01$ với mọi $x \le -100$. Cận này còn rộng rãi. Vì $2^7 = 128 > 100$, nên đã có $2^{-7} < 0.01$, và do đó $2^x < 0.01$ với mọi $x \le -7$. @fig:expf-asymptote cho thấy đồ thị nằm trong một dải có chiều cao $0.01$.
 :::
 
 ::: figure fig:expf-asymptote {fig=s18-expf-asymptote width=0.85}
