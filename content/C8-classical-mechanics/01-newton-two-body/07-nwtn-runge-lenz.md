@@ -48,7 +48,7 @@ For the running orbit, $\mathbf{x}_0' \times \mathbf{M} = (0, 1.2, 0) \times (0,
 @fig:nwtn-runge-lenz draws $\mathbf{A}$ at eight times on the running orbit.
 
 ::: figure fig:nwtn-runge-lenz {fig=c8-nwtn-runge-lenz width=0.8}
-The Runge-Lenz vector on the running orbit, drawn from the moving point at eight equal times (accent). It is always $(0.44, 0)$ and points toward the nearest point. At one point the two terms $\mathbf{x}' \times \mathbf{M}$ and $-\mathbf{x}/\lvert\mathbf{x}\rvert$ are drawn in grey. The program checks that $\mathbf{A}$ stays constant to $10^{-8}$ along a Runge-Kutta run.
+The Runge-Lenz vector on the running orbit, drawn from the moving point at eight equal times (accent). It is always $(0.44, 0)$ and points toward the nearest point. At one point the two terms $\mathbf{x}' \times \mathbf{M}$ and $-\mathbf{x}/\lvert\mathbf{x}\rvert$ are drawn in gray. The program checks that $\mathbf{A}$ stays constant to $10^{-8}$ along a Runge-Kutta run.
 :::
 
 ## Orbit elements from one state
@@ -56,7 +56,7 @@ The Runge-Lenz vector on the running orbit, drawn from the moving point at eight
 The Go package `kepler` writes the field as $-\mathrm{gm}\,\mathbf{x}/\lvert\mathbf{x}\rvert^3$ per unit mass, so $k = \mathrm{gm} \cdot m$.
 
 ::: algorithm alg:nwtn-orbit-elements (Orbit elements from a state)
-1. input: the constants $\mathrm{gm} > 0$ and $m > 0$, a position $\mathbf{x} \ne \mathbf{0}$ and a velocity $\mathbf{v}$
+1. input: the constants $\mathrm{gm} > 0$ and $m > 0$, a position $\mathbf{x}$ and a velocity $\mathbf{v}$ with $\mathbf{x} \times \mathbf{v} \ne \mathbf{0}$
 2. set $r = \lvert\mathbf{x}\rvert$, $k = \mathrm{gm} \cdot m$ and $E = \frac12 m\lvert\mathbf{v}\rvert^2 - k/r$
 3. set $\mathbf{M} = m\,\mathbf{x} \times \mathbf{v}$ and $\mathbf{A} = \mathbf{v} \times \mathbf{M} - k\,\mathbf{x}/r$
 4. set $p = \lvert\mathbf{M}\rvert^2/(mk)$, $e = \lvert\mathbf{A}\rvert/k$ and $r_{\min} = p/(1 + e)$
@@ -87,19 +87,19 @@ On the running orbit the program returns $E = -0.28$, $e = 0.44$, $a = 1.785714$
 
 ## Bertrand's theorem
 
-In a general central field the distance $r$ swings between $r_{\min}$ and $r_{\max}$, and the angle grows by some $\Phi$ in one swing. The orbit closes only when $\Phi$ is a rational multiple of $2\pi$. In the field of @fig:nwtn-rosette, $\Phi = 2\pi\sqrt{72/67}$ by @exr:nwtn-rosette, an irrational multiple of $2\pi$, so the orbit never closes.
+In a general central field, let a bounded orbit have two turning points $r_{\min} < r_{\max}$ as in @sec:nwtn-central. Then $r$ swings between them, and the angle grows by some $\Phi$ in one swing. The orbit closes only when $\Phi$ is a rational multiple of $2\pi$. In the field of @fig:nwtn-rosette, $\Phi = 2\pi\sqrt{72/67}$ by @exr:nwtn-rosette, an irrational multiple of $2\pi$, so the orbit never closes.
 
 ::: figure fig:nwtn-rosette {fig=c8-nwtn-rosette width=1.0}
 (a) The orbit of a unit mass in $U = -1/r - 0.05/r^2$ from $(1, 0)$ with the velocity $(0, 1.2)$, up to the time $70$. It winds between the circles $r = 1$ and $r = 67/33$, and its nearest point turns by $0.230229$ in each turn, as @exr:nwtn-rosette shows. (b) The running Kepler orbit from the same start, which closes after one period.
 :::
 
-Two fields close every bounded orbit: the Kepler field and the field of a spring, $U = ar^2$, whose orbits are ellipses with the center at the origin. Bertrand proved that there are no others [@bertrand1873].
+Two fields close every bounded orbit with $\mathbf{M} \ne \mathbf{0}$: the Kepler field and the field of a spring, $U = ar^2$, whose orbits are ellipses with the center at the origin. Bertrand proved that there are no others [@bertrand1873].
 
 ::: theorem thm:nwtn-bertrand (Bertrand's theorem)
-Let $U$ be a smooth function on $r > 0$, and suppose that the central field with the potential energy $U$ has bounded orbits. If all its bounded orbits are closed, then, up to an additive constant, $U = ar^2$ with $a > 0$ or $U = -k/r$ with $k > 0$.
+Let $U$ be a smooth function on $r > 0$, and suppose that the central field with the potential energy $U$ has bounded orbits with $\mathbf{M} \ne \mathbf{0}$. If all of these are closed, then, up to an additive constant, $U = ar^2$ with $a > 0$ or $U = -k/r$ with $k > 0$.
 :::
 
-This is **Bertrand's theorem**, stated here without proof. Arnold sets the proof as a problem with hints [@arnold1989, §8], and @exr:nwtn-bertrand follows these hints.
+This is **Bertrand's theorem**, stated without proof. @exr:nwtn-bertrand follows the hints of [@arnold1989, §8].
 
 ::: pitfall pit:nwtn-a-other-fields (The vector is special to 1/r)
 The vector $\mathbf{A}$ is constant only for the potential $-k/r$. In the field of @fig:nwtn-rosette it turns with the nearest point, by $0.230229$ in each turn.

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Kepler found in the observations of Mars by Tycho Brahe that the planet moves on an ellipse with the sun at a focus, and that it sweeps equal areas in equal times [@kepler1609]. He stated the third law ten years later [@kepler1619]. Galileo taught that a body on an endless horizontal plane keeps a uniform motion [@galilei1914]. Newton stated the laws of motion and the law of gravitation in the Principia. Its Book I proves the law of areas for every central force and finds the conic orbits [@newton1687] (@exr:nwtn-newton-areas). Bertrand proved @thm:nwtn-bertrand in 1873 [@bertrand1873]. Lenz used the constant vector of @sec:nwtn-runge-lenz for the perturbed Kepler motion in the old quantum theory [@lenz1924]. Goldstein showed that Laplace and others had found the vector long before [@goldstein1975].
+Kepler found in the observations of Mars by Tycho Brahe that the planet moves on an ellipse with the sun at a focus, and that it sweeps equal areas in equal times [@kepler1609]. He stated the third law ten years later [@kepler1619]. Galileo taught that a body on an endless horizontal plane keeps a uniform motion [@galilei1914, Fourth Day]. Newton stated the laws of motion and the law of gravitation in the Principia. Its Book I proves the law of areas for every central force and finds the conic orbits [@newton1687] (@exr:nwtn-newton-areas). Bertrand proved @thm:nwtn-bertrand in 1873 [@bertrand1873]. Lenz used the constant vector of @sec:nwtn-runge-lenz for the perturbed Kepler motion in the old quantum theory [@lenz1924]. Goldstein traced the earlier history of the vector [@goldstein1975].
 
 ## Where it goes
 

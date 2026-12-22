@@ -2,7 +2,7 @@
 title: The two-body problem
 ---
 
-The sun is not a fixed center: each planet pulls it as it pulls the planet. This section splits the motion of two bodies into a uniform motion of their center of mass and the motion of one body in a fixed central field [@arnold1989, §8], [@landau1976, §13].
+The sun is not a fixed center: each planet pulls it as it pulls the planet. This section splits the motion of two bodies into a uniform motion of their center of mass and the motion of one body in a fixed central field [@arnold1989, §10], [@landau1976, §13].
 
 The **two-body problem** is the motion of two points of masses $m_1, m_2 > 0$ with a potential energy $U(r)$ of class $C^2$, where $r = \lvert \mathbf{x}_1 - \mathbf{x}_2 \rvert > 0$:
 $$ m_1 \mathbf{x}_1'' = -U'(r) \frac{\mathbf{x}_1 - \mathbf{x}_2}{r} , \qquad m_2 \mathbf{x}_2'' = -U'(r) \frac{\mathbf{x}_2 - \mathbf{x}_1}{r} . $$ {#eq:nwtn-two-body}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.3pt" height="241.27pt" viewBox="0 0 241.3 241.27">
 <!-- figure c8-nwtn-conics from figs/C8/c8-nwtn-conics.py, function conics; fig:nwtn-conics -->
-<metadata id="m3-figure">{"name": "c8-nwtn-conics", "source": "figs/C8/c8-nwtn-conics.py", "function": "conics", "labels": ["fig:nwtn-conics"], "sha256": "9474afb502e414c20117bc779b2a2a94e99da0239ace5d7f46f8dfa25e8ae366", "alt": "Four curves through the point (1, 0), where all four start straight up. The smallest is a circle around the focus at the origin, then an ellipse, then a parabola that opens to the left, and the widest is a hyperbola. Labels give their eccentricities 0, 0.44, 1 and 1.56."}</metadata>
+<metadata id="m3-figure">{"name": "c8-nwtn-conics", "source": "figs/C8/c8-nwtn-conics.py", "function": "conics", "labels": ["fig:nwtn-conics"], "sha256": "183ad46089ac17e338dad43e56a4e0268807bdf0b8394aa16a3a9475fd015bbb", "alt": "Four curves through the point (1, 0), where all four start straight up. The smallest is a circle around the focus at the origin, then an ellipse, then a parabola that opens to the left, and the widest is a hyperbola. Labels give their eccentricities 0, 0.44, 1 and 1.56."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,18 +74,18 @@
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-3-2" x="145.064" y="94.914"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 84.61 49.41 L 58.19 49.41 C 57.64 49.41 57.19 49.86 57.19 50.41 L 57.19 56.32 C 57.19 56.88 57.64 57.32 58.19 57.32 L 84.61 57.32 C 85.15 57.32 85.6 56.88 85.6 56.32 L 85.6 50.41 C 85.6 49.86 85.15 49.41 84.61 49.41 Z M 84.61 49.41 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 49.28 54.1 L 22.86 54.1 C 22.31 54.1 21.87 54.55 21.87 55.1 L 21.87 61.02 C 21.87 61.57 22.31 62.01 22.86 62.01 L 49.28 62.01 C 49.83 62.01 50.27 61.57 50.27 61.02 L 50.27 55.1 C 50.27 54.55 49.83 54.1 49.28 54.1 Z M 49.28 54.1 "/>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-0" x="58.683" y="55.749"/>
+<use xlink:href="#glyph-3-0" x="23.357" y="60.44"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-1" x="63.912" y="55.749"/>
+<use xlink:href="#glyph-3-1" x="28.585" y="60.44"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-2" x="71.27" y="55.749"/>
-<use xlink:href="#glyph-3-3" x="74.965" y="55.749"/>
-<use xlink:href="#glyph-3-4" x="76.713" y="55.749"/>
-<use xlink:href="#glyph-3-4" x="80.408" y="55.749"/>
+<use xlink:href="#glyph-3-2" x="35.943" y="60.44"/>
+<use xlink:href="#glyph-3-3" x="39.638" y="60.44"/>
+<use xlink:href="#glyph-3-4" x="41.386" y="60.44"/>
+<use xlink:href="#glyph-3-4" x="45.081" y="60.44"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 143.75 12.73 L 126.48 12.73 C 125.93 12.73 125.48 13.18 125.48 13.73 L 125.48 19.63 C 125.48 20.18 125.93 20.62 126.48 20.62 L 143.75 20.62 C 144.3 20.62 144.75 20.18 144.75 19.63 L 144.75 13.73 C 144.75 13.18 144.3 12.73 143.75 12.73 Z M 143.75 12.73 "/>
 <g fill="#0d9488">

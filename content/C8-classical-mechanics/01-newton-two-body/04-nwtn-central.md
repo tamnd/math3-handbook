@@ -78,7 +78,7 @@ the energy is $E = \frac12 m r'^2 + U_{\mathrm{eff}}(r)$, and the angle follows 
 By @eq:nwtn-polar-velocity, the $\mathbf{e}_r$ part of $m\mathbf{x}'' = -U'(r)\mathbf{e}_r$ reads $m(r'' - r\theta'^2) = -U'(r)$. By @eq:nwtn-m-polar, $m r\theta'^2 = M^2/(mr^3)$, so $m r'' = -U'(r) + M^2/(mr^3) = -U_{\mathrm{eff}}'(r)$. Also $\lvert \mathbf{x}' \rvert^2 = r'^2 + r^2\theta'^2$, so $E = \frac12 m r'^2 + M^2/(2mr^2) + U(r)$.
 :::
 
-So @sec:nwtn-one-degree applies to $r$. A bounded motion swings between two turning points $r_{\min}$ and $r_{\max}$, where $U_{\mathrm{eff}} = E$.
+So @sec:nwtn-one-degree applies to $r$. If $U_{\mathrm{eff}} = E$ at $r_{\min} < r_{\max}$, $U_{\mathrm{eff}} < E$ between them, and $U_{\mathrm{eff}}'(r_{\min}) < 0 < U_{\mathrm{eff}}'(r_{\max})$, then by @prop:nwtn-period $r$ swings between the turning points $r_{\min}$ and $r_{\max}$.
 
 ::: example ex:nwtn-running-effective (The running orbit)
 The running orbit has $m = 1$, the force $-\mathbf{x}/\lvert\mathbf{x}\rvert^3$, so $U = -1/r$, and $M = 1.2$. So $U_{\mathrm{eff}} = -1/r + 0.72/r^2$ and $E = 0.72 - 1 = -0.28$. The turning points solve $0.28 r^2 - r + 0.72 = 0$, so $r = (1 \pm 0.44)/0.56$: $r_{\min} = 1$ and $r_{\max} = 18/7 = 2.571429$. The minimum of $U_{\mathrm{eff}}$ is at $r = 1.44$, with the value $-0.347222$. @fig:nwtn-effective-potential shows the graph.

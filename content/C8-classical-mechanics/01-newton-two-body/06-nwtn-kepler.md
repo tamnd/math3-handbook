@@ -37,6 +37,8 @@ since $M^2/(mp) = k$. So $\varepsilon^2 = 1 + 2pE/k$, and $\varepsilon = e$.
 
 If $e = 0$, the orbit is the circle $r = p$. Let $e > 0$ and $\theta_0 = 0$. With $\psi = \theta + \pi$, @eq:nwtn-conic becomes $r = e(p/e)/(1 - e\cos\psi)$. By @thm:plr-conic this is the conic with the focus at the pole, the eccentricity $e$ and the directrix at the distance $p/e$, turned by $\pi$. By @thm:fdx-eccentricity it is an ellipse, a parabola or a hyperbola as $e < 1$, $e = 1$ or $e > 1$, that is as $E < 0$, $E = 0$ or $E > 0$. For $e > 1$ the motion has $r > 0$, the branch around the focus by @thm:plr-conic.
 
+The motion covers the whole curve. Since $r \ge p/(1 + e)$, the energy bounds the speed, so on each bounded time interval the state stays in a compact set. So the solution exists for all times (N4, @thm:exu-blowup). Also $\theta' = M/(mr^2) > 0$. If $\theta$ had a limit where $1 + e\cos(\theta - \theta_0) > 0$, then $r$ would stay bounded and $\theta'$ would stay above a positive constant, a contradiction. The same holds as $t \to -\infty$.
+
 For $e < 1$ the nearest and the farthest points have $r = p/(1 + e)$ and $r = p/(1 - e)$. Their sum is $2a = 2p/(1 - e^2)$, and $1 - e^2 = -2pE/k$ gives $a = -k/(2E)$.
 :::
 
@@ -63,11 +65,11 @@ The running orbit has $m = k = 1$, $\mathbf{x}_0 = (1, 0, 0)$ and $\mathbf{v}_0 
 ::: example ex:nwtn-escape (The escape speed)
 A point with $M > 0$ escapes to infinity exactly when its orbit is a parabola or a hyperbola, that is when $E \ge 0$, or $\frac12 m v^2 \ge k/r$:
 $$ v \ge v_{\mathrm{esc}} = \sqrt{\frac{2k}{mr}} = \sqrt{\frac{2Gm_0}{r}} . $$
-This is $\sqrt2$ times the circular speed of @ex:nwtn-circular, for every direction of the start off the line through the center. In the running units at $r = 1$ it is $\sqrt2 = 1.414214$, the speed of the parabola in @fig:nwtn-conics.
+This is $\sqrt2$ times the circular speed of @ex:nwtn-circular. In the running units at $r = 1$ it is $\sqrt2 = 1.414214$, the speed of the parabola in @fig:nwtn-conics.
 :::
 
 ::: pitfall pit:nwtn-binet-zero (Binet's equation needs M > 0)
-For $M = 0$ the angle does not change, and $u$ is not a function of $\theta$. The orbit is a segment of a line through the center, not a conic, although @eq:nwtn-p-e gives $p = 0$ and $e = 1$.
+For $M = 0$ the angle does not change, and $u$ is not a function of $\theta$. The orbit lies on a half-line from the center, not a conic, although @eq:nwtn-p-e gives $p = 0$ and $e = 1$.
 :::
 
 ::: check chk:nwtn-kepler

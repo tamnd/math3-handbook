@@ -8,7 +8,7 @@ Why do the planets move on ellipses with the sun at a focus? Start a body at the
 The running orbit of the chapter. A unit mass starts at $\mathbf{x}_0 = (1, 0)$ with the velocity $\mathbf{v}_0 = (0, 1.2)$ in the field $-\mathbf{x}/\lvert \mathbf{x} \rvert^3$. The dots are steps of the Runge-Kutta method. The curve is the ellipse $r = 1.44/(1 + 0.44 \cos\theta)$ with the focus $F$ at the center. The dots lie on it to $10^{-6}$.
 :::
 
-Newton's equations are a system of differential equations of second order, and N4 gives a unique motion for each initial state. In a central field the angular momentum keeps the motion in a plane, and the energy reduces it to one degree of freedom. Two bodies move like one body around a fixed center. For the force $1/r^2$ the Runge-Lenz vector gives the orbit with no integration. The chapter ends with Kepler's equation for the time on the orbit.
+Newton's equations are a system of differential equations of second order, and N4 gives a unique motion for each initial state. In a central field the angular momentum keeps the motion in a plane, and the energy reduces it to one degree of freedom. Two bodies move like one body around a fixed center. For the force $1/r^2$ the Runge-Lenz vector gives the orbit with no integration.
 
 ## Goals
 

@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:nwtn-kepler-equation
 1. $u = \pi$, since $\pi - e\sin\pi = \pi$, and the solution is unique by @prop:nwtn-kepler-unique. The point is $(-a(1 + e), 0)$, the farthest point, with $r = a(1 + e)$.
-2. By the symmetries of @prop:nwtn-kepler-unique and @ex:nwtn-kepler-quarter, $u(-\pi/2) = -1.975289$ and $u(5\pi/2) = 2\pi + 1.975289 = 8.258474$.
+2. By the symmetries of @prop:nwtn-kepler-unique and @ex:nwtn-kepler-quarter, $u(-\pi/2) = -1.975289$ and $u(5\pi/2) = 2\pi + 1.975289 = 8.258475$.
 3. At $t_0 + T/2$, $\ell = nT/2 = \pi$. By part 1, $u = \pi$, the farthest point.
 :::
 
@@ -152,13 +152,15 @@ For $e = 0.44$, $0.44^{j+1} \le 10^{-12}$ needs $j + 1 \ge 12/\log_{10}(1/0.44) 
 $$ W''(x_0) = \frac{3U'(r) + rU''(r)}{U'(r)} . $$
 By @eq:nwtn-period with the mass $1$, $\Phi$ is the period of the motion $y'' = -W'(y)$ with the energy $E$. For $W''(x_0) > 0$ and $E \to W(x_0)$ it tends to the period $2\pi/\sqrt{W''(x_0)}$ of the linear equation, which is $\Phi_c$.
 
-3. Let $\Phi_c = 2\pi c$ with a constant $c > 0$. Then $U'/(3U' + rU'') = c^2$, so $rU''/U' = \alpha - 1$ with $\alpha = 1/c^2 - 2 > -2$. So $(\log U')' = (\alpha - 1)/r$ and $U' = Cr^{\alpha - 1}$ with $C > 0$. For $\alpha \ne 0$, $U = ar^\alpha$ with $a = C/\alpha$, up to a constant. For $\alpha = 0$, $U = C\log r$. In both cases $U'/(3U' + rU'') = 1/(\alpha + 2)$.
+3. Part 2 is needed at every $r > 0$, so we first show that there is a stable circle, with $W''(x_0) > 0$, at every radius. Take a bounded orbit with $M > 0$ that is not a circle, as given. It is closed, so it has $x_1 < x_2$ and $W < E$ between them. So $W$ has its smallest value $W_0$ on $[x_1, x_2]$ at a point $x_0$ inside, and $W'(x_0) = 0$. Suppose that $W''(x_0) = 0$. By Taylor's formula, $W(x) - W_0 \le C|x - x_0|^3$ near $x_0$. Take $E'$ a little above $W_0$ and $\delta = ((E' - W_0)/C)^{1/3}$. Let $(x_1', x_2')$ be the interval around $x_0$ where $W < E'$, so it contains $(x_0 - \delta, x_0 + \delta)$. If $W' = 0$ at an end, an orbit with the energy $E'$ tends to a circle and does not close. So $W' \ne 0$ at both ends, and part 1 gives $\Phi \ge 4\delta/\sqrt{2(E' - W_0)}$. This tends to $\infty$ as $E' \to W_0$, but $\Phi$ is constant. So $W''(x_0) > 0$.
 
-4. Let $\alpha > 0$, so $a > 0$ and $W(x) = x^2/2 + aM^\alpha x^{-\alpha}$. As $E \to \infty$, $x_2 \to \infty$ and $x_1 \to 0$. Put $x = x_2 y$. Then $2(E - W) = x_2^2\bigl((1 - y^2) - \varepsilon(y^{-\alpha} - 1)\bigr)$ with $\varepsilon = 2aM^\alpha x_2^{-\alpha - 2} \to 0$. The term with $\varepsilon$ matters only on a shrinking interval near $0$, and $\Phi \to 2\int_0^1 dy/\sqrt{1 - y^2} = \pi$.
+Now let $G$ be the set of all $r > 0$ with $U'(r) > 0$ and $3U'(r) + rU''(r) > 0$. With $M^2 = r^3U'(r)$, these are the radii of the stable circles, so $G$ is open and contains $M/x_0$. By part 2, $\Phi_c = \Phi$ on $G$. Let $\Phi = 2\pi c$ with a constant $c > 0$. Then $U'/(3U' + rU'') = c^2$ on $G$, so $rU''/U' = \alpha - 1$ with $\alpha = 1/c^2 - 2 > -2$. Let $I$ be the interval of $G$ that contains $M/x_0$. On $I$, $(\log U')' = (\alpha - 1)/r$ and $U' = Cr^{\alpha - 1}$ with $C > 0$. Suppose that $I$ has an end $r_2$ with $0 < r_2 < \infty$. By continuity, $U'(r_2) = Cr_2^{\alpha - 1} > 0$ and $3U' + rU'' = (\alpha + 2)U' > 0$ at $r_2$. So $r_2 \in G$, which is not possible for an end of $I$. So $I$ is the whole half-line $r > 0$. For $\alpha \ne 0$, $U = ar^\alpha$ with $a = C/\alpha$, up to a constant. For $\alpha = 0$, $U = C\log r$. In both cases $U'/(3U' + rU'') = 1/(\alpha + 2)$.
 
-Let $-2 < \alpha < 0$ and $\beta = -\alpha$, so $U = -br^{-\beta}$ with $b > 0$ and $W(x) = x^2/2 - bM^{-\beta}x^\beta$. At $E = 0$, $x_1 = 0$ and $x_2^{2 - \beta} = 2bM^{-\beta}$. With $x = x_2 y$, $2(0 - W) = x_2^2(y^\beta - y^2)$. Put $s = y^{(2 - \beta)/2}$. Then
+4. Let $\alpha > 0$, so $a > 0$ and $W(x) = x^2/2 + aM^\alpha x^{-\alpha}$. As $E \to \infty$, $x_2 \to \infty$ and $x_1 \to 0$. Put $x = x_2 y$. Then $2(E - W) = x_2^2\bigl((1 - y^2) - \varepsilon(y^{-\alpha} - 1)\bigr)$ with $\varepsilon = 2aM^\alpha x_2^{-\alpha - 2} \to 0$. Put $g(y) = (1 - y^2) - \varepsilon(y^{-\alpha} - 1)$, so $\Phi = 2\int_{y_1}^1 dy/\sqrt{g(y)}$ with $y_1 = x_1/x_2$. Here $g$ is concave, and $g(y_1) = g(1) = 0$. Fix $\delta \in (0, 1)$. For small $\varepsilon$, $g(\delta) > 0$, so $y_1 < \delta$ and $g(y) \ge g(\delta)(y - y_1)/(\delta - y_1)$ on $[y_1, \delta]$. So $\int_{y_1}^\delta dy/\sqrt{g} \le 2\delta/\sqrt{g(\delta)}$, and this tends to $2\delta/\sqrt{1 - \delta^2}$. On $[\delta, 1]$, the quotient $(y^{-\alpha} - 1)/(1 - y)$ is bounded. So $g(y)/(1 - y^2) \to 1$ uniformly there, and $\int_\delta^1 dy/\sqrt{g} \to \int_\delta^1 dy/\sqrt{1 - y^2}$. Now let $\delta \to 0$. Then $\Phi \to 2\int_0^1 dy/\sqrt{1 - y^2} = \pi$.
+
+Let $-2 < \alpha < 0$ and $\beta = -\alpha$, so $U = -br^{-\beta}$ with $b > 0$ and $W(x) = x^2/2 - bM^{-\beta}x^\beta$. The bounded orbits have $\min W < E < 0$. As $E \to 0$ from below, $x_1 \to 0$ and $x_2^{2 - \beta} \to 2bM^{-\beta}$. With $x = x_2 y$, $2(E - W) = x_2^2 g(y)$, where $g(y) = \eta y^\beta - y^2 - (\eta - 1)$ and $\eta = 2bM^{-\beta}x_2^{\beta - 2} \to 1$. In $z = y^\beta$, $G(z) = \eta z - z^{2/\beta} - (\eta - 1)$ is concave, since $2/\beta > 1$. It vanishes at $z_1 = y_1^\beta$ and at $1$. Fix $\delta \in (0, 1)$. As above, for $\eta$ near $1$, $z_1 < \delta$ and $G(z) \ge G(\delta)(z - z_1)/\delta$ on $[z_1, \delta]$. Put $\gamma = 1/\beta - 1 > -1/2$, so $dy = z^\gamma dz/\beta$. Then the part of $\int dy/\sqrt{g}$ with $z \in [z_1, \delta]$ is at most $\beta^{-1}\sqrt{\delta/G(\delta)}\int_{z_1}^\delta z^\gamma(z - z_1)^{-1/2}\,dz \le C_\beta\,\delta^{1/\beta}/\sqrt{G(\delta)}$. Here $G(\delta) \to \delta - \delta^{2/\beta}$, and $1/\beta > 1/2$, so this bound tends to $0$ as $\delta \to 0$. For $y \ge \delta^{1/\beta}$, $g(y)/(1 - y) \to (y^\beta - y^2)/(1 - y)$ uniformly. This limit is positive, with the value $2 - \beta$ at $y = 1$. So, as for $\alpha > 0$, $\Phi$ tends to the integral of the limit. Put $s = y^{(2 - \beta)/2}$. Then
 $$ \Phi \to 2\int_0^1 \frac{dy}{\sqrt{y^\beta - y^2}} = \frac{4}{2 - \beta}\int_0^1 \frac{ds}{\sqrt{1 - s^2}} = \frac{2\pi}{2 + \alpha} . $$
-Since $\Phi$ is constant and equal to $\Phi_c$: for $\alpha > 0$, $\pi = 2\pi/\sqrt{\alpha + 2}$ gives $\alpha = 2$. For $\alpha < 0$, $2\pi/(2 + \alpha) = 2\pi/\sqrt{2 + \alpha}$ gives $\alpha = -1$, so $U = -k/r$ with $k = -a > 0$. For $U = C\log r$, $\Phi = \Phi_c = 2\pi/\sqrt2$, an irrational multiple of $2\pi$, so the orbits do not close. This proves @thm:nwtn-bertrand.
+Since $\Phi$ is constant and equal to $\Phi_c$: for $\alpha > 0$, $\pi = 2\pi/\sqrt{\alpha + 2}$ gives $\alpha = 2$. For $\alpha < 0$, $2\pi/(2 + \alpha) = 2\pi/\sqrt{2 + \alpha}$ gives $\alpha = -1$, so $U = -k/r$ with $k = -a > 0$. For $U = C\log r$, $\Phi = \Phi_c = 2\pi/\sqrt2$, an irrational multiple of $2\pi$, so the orbits do not close. With the facts taken as given in part 3, this proves @thm:nwtn-bertrand.
 :::
 
 ::: solution exr:nwtn-newton-areas
@@ -170,14 +172,14 @@ Since $\Phi$ is constant and equal to $\Phi_c$: for $\alpha > 0$, $\pi = 2\pi/\s
 :::
 
 ::: solution exr:nwtn-compute
-`OrbitElements(1, 1, x0, v0)` returns $T = 14.993321$. Ten periods of `Step` with the field `Newton(1)` give these largest errors along the run:
+`OrbitElements(1, 1, x0, v0)` returns $T = 14.993321$. Ten periods of `Step` with the field `Newton(1)` give these largest changes of $\mathbf{A}$ and $E$ along the run, and the distance from the start at the end:
 
 | $h$ | change of $\mathbf{A}$ | change of $E$ | distance from the start |
 | --- | --- | --- | --- |
 | $T/1000$ | $2.0 \times 10^{-8}$ | $5.0 \times 10^{-10}$ | $3.4 \times 10^{-7}$ |
 | $T/4000$ | $7.8 \times 10^{-11}$ | $1.1 \times 10^{-12}$ | $9.1 \times 10^{-10}$ |
 
-When $h$ shrinks by $4$, the three errors drop by the factors $256$, $456$ and $377$. For a method of order $4$, as @alg:foe-rk4, the factor $4^4 = 256$ is the expected one, and the energy and the distance do a little better here. The test `TestTenPeriods` of the package checks the second row.
+When $h$ shrinks by $4$, the three errors drop by the factors $256$, $456$ and $377$. For a method of order $4$, as @alg:foe-rk4, the factor $4^4 = 256$ is the expected one, and the energy and the distance do a little better here. The test `TestTenPeriods` of the package checks both rows.
 :::
 
 ::: solution exr:nwtn-lean-torque

@@ -32,7 +32,7 @@ K = TIMES[3]
 
 ALT = ("The running ellipse with its focus on the right. From eight points of the orbit, at equal times, short "
        "accent arrows of the same length all point to the right, along the long axis toward the nearest point of "
-       "the orbit. At one point on the upper left two grey arrows, the two terms of the vector, add up to the accent "
+       "the orbit. At one point on the upper left two gray arrows, the two terms of the vector, add up to the accent "
        "arrow there.")
 
 

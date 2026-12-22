@@ -40,7 +40,8 @@ type Elements struct {
 }
 
 // OrbitElements returns the elements of the motion of a mass m in the field
-// -GM m x/|x|^3 that passes through x with the velocity v.
+// -GM m x/|x|^3 that passes through x with the velocity v. It needs
+// x × v != 0: for a radial motion M = 0 and RMax would be 0/0.
 func OrbitElements(gm, m float64, x, v Vec) Elements {
 	// region elements
 	r := x.Norm()

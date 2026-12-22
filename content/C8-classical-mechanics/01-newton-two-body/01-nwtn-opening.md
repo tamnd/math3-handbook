@@ -54,7 +54,7 @@ With $\mathbf{v} = \mathbf{x}'$, @eq:nwtn-newton becomes the system $\mathbf{x}'
 
 ## What relativity says about the forces
 
-Let the forces of a closed system be defined for all $(\mathbf{x}, \mathbf{v}, t)$. A Galilean transformation $g$ moves each event $(t, \mathbf{x}_i(t))$ of a motion to $g(t, \mathbf{x}_i(t))$. By @def:nwtn-inertial-frame the image of each motion is again a motion.
+Let the forces of a closed system be defined on a set of $(\mathbf{x}, \mathbf{v}, t)$ that every Galilean transformation maps to itself, with $\mathbf{x}$ and $\mathbf{v}$ for all the points together. Gravitation is defined where no two points meet. A Galilean transformation $g$ moves each event $(t, \mathbf{x}_i(t))$ of a motion to $g(t, \mathbf{x}_i(t))$. By @def:nwtn-inertial-frame the image of each motion is again a motion.
 
 ::: proposition prop:nwtn-galilean-invariance (Galilean invariance of the forces)
 Let every Galilean transformation map the solutions of @eq:nwtn-newton to solutions. Then:
@@ -67,7 +67,7 @@ Let every Galilean transformation map the solutions of @eq:nwtn-newton to soluti
 ::: proof
 Let $g$ have the parameters of @eq:nwtn-galilean. The image of a solution is $\mathbf{y}_i(t + s) = R\mathbf{x}_i(t) + \mathbf{u} t + \mathbf{b}$. Then $\mathbf{y}_i' = R\mathbf{x}_i' + \mathbf{u}$ and $\mathbf{y}_i'' = R\mathbf{x}_i''$. Since $\mathbf{y}$ is a solution,
 $$ R \, \mathbf{F}_i(\mathbf{x}, \mathbf{x}', t) = \mathbf{F}_i(R\mathbf{x} + \mathbf{u} t + \mathbf{b}, \ R\mathbf{x}' + \mathbf{u}, \ t + s) . $$
-By @thm:exu-picard-lindelof a solution passes through each $(\mathbf{x}, \mathbf{v})$ at each time $t$, so this holds for all $(\mathbf{x}, \mathbf{v}, t)$. With $R = I$ and $\mathbf{u} = \mathbf{b} = \mathbf{0}$ we get part 1. With $R = I$, $s = 0$, $\mathbf{u} = \mathbf{0}$ and $\mathbf{b} = -\mathbf{x}_1$, the forces equal their values at the points $\mathbf{x}_j - \mathbf{x}_1$. With $t = 0$, $\mathbf{b} = \mathbf{0}$ and $\mathbf{u} = -\mathbf{v}_1$ the same holds for the velocities. This is part 2. Part 3 is the case $s = 0$, $\mathbf{u} = \mathbf{b} = \mathbf{0}$.
+By @thm:exu-picard-lindelof a solution passes through each $(\mathbf{x}, \mathbf{v})$ at each time $t$, so this holds on the whole set. With $R = I$ and $\mathbf{u} = \mathbf{b} = \mathbf{0}$ we get part 1. With $R = I$, $s = 0$, $\mathbf{u} = \mathbf{0}$ and $\mathbf{b} = -\mathbf{x}_1$, the forces equal their values at the points $\mathbf{x}_j - \mathbf{x}_1$. With $t = 0$, $\mathbf{b} = \mathbf{0}$ and $\mathbf{u} = -\mathbf{v}_1$ the same holds for the velocities. This is part 2. Part 3 is the case $s = 0$, $\mathbf{u} = \mathbf{b} = \mathbf{0}$.
 :::
 
 ::: example ex:nwtn-inertia (One point in empty space)

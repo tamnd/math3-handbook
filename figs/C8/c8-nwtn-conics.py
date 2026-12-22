@@ -40,7 +40,7 @@ def branch(v, e):
 ALT = ("Four curves through the point (1, 0), where all four start straight up. The smallest is a circle around the "
        "focus at the origin, then an ellipse, then a parabola that opens to the left, and the widest is a hyperbola. "
        "Labels give their eccentricities 0, 0.44, 1 and 1.56.")
-LABELS = ((0, r"e = 0", (-0.71, 0.71), "below right"), (1, r"e = 0.44", (-1.6, 1.3), "above left"),
+LABELS = ((0, r"e = 0", (-0.71, 0.71), "below right"), (1, r"e = 0.44", (-2.35, 1.2), "above left"),
           (2, r"e = 1", (-0.33, 2.2), "left"), (3, r"e = 1.56", (0.45, 2.0), "right"))
 
 

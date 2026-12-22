@@ -2,11 +2,11 @@
 title: Time on the orbit
 ---
 
-@thm:nwtn-kepler-orbit gives the shape of the orbit but not the time. The position at a given time needs one more angle and an equation that Newton's method solves [@arnold1989, §8], [@goldsteinpoolesafko2002, Ch. 3].
+@thm:nwtn-kepler-orbit gives the shape of the orbit but not the time. The position at a given time needs one more angle and an equation that Newton's method solves [@goldsteinpoolesafko2002, Ch. 3].
 
 ## The eccentric anomaly
 
-Take an elliptic orbit with $M > 0$, the semi-major axis $a$, the eccentricity $0 \le e < 1$ and $b = a\sqrt{1 - e^2}$. Turn the axes so that $\mathbf{M}$ points along $\mathbf{e}_3$ and $\mathbf{A}$ along $\mathbf{e}_1$. Let $t_0$ be a time at which the point is nearest to the center. By @cor:nwtn-orbit-from-a, the nearest point is $(a(1 - e), 0)$ and the farthest is $(-a(1 + e), 0)$, so the orbit is
+Take an elliptic orbit with $M > 0$, the semi-major axis $a$, the eccentricity $0 \le e < 1$ and $b = a\sqrt{1 - e^2}$. Turn the axes so that $\mathbf{M}$ points along $\mathbf{e}_3$ and $\mathbf{A}$ along $\mathbf{e}_1$. Let $t_0$ be a time at which the point is nearest to the center. If $e = 0$, then $\mathbf{A} = \mathbf{0}$; take any $t_0$ and turn $\mathbf{e}_1$ along $\mathbf{x}(t_0)$. By @cor:nwtn-orbit-from-a, the nearest point is $(a(1 - e), 0)$ and the farthest is $(-a(1 + e), 0)$, so the orbit is
 $$ \frac{(x + ae)^2}{a^2} + \frac{y^2}{b^2} = 1 . $$
 Each point of it can be written as $x = a(\cos u - e)$, $y = b\sin u$. Along the motion there is exactly one continuous function $u(t)$ with this property and $u(t_0) = 0$. It is the eccentric anomaly, and $u$ is of class $C^1$, as the next proof shows.
 

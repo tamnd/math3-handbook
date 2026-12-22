@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:nwtn-center-of-mass {level=1}
-Three points of masses $1$, $2$ and $3$ start at $(0, 0, 0)$, $(3, 0, 0)$ and $(0, 2, 0)$ with the velocities $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$. They form a closed system. Find their center of mass at each time $t$.
+Three points of masses $1$, $2$ and $3$ start at $(0, 0, 0)$, $(3, 0, 0)$ and $(0, 2, 0)$ with the velocities $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$. They form a closed system, with forces in opposite pairs. Find their center of mass at each time $t$.
 :::
 
 ::: exercise exr:nwtn-escape-speed {level=1}
@@ -31,7 +31,7 @@ In @fig:nwtn-conics the start with $v = 1.6$ gives a hyperbola. Find $E$, $e$, t
 :::
 
 ::: exercise exr:nwtn-virial {level=2}
-For a bounded Kepler orbit, let $\langle f \rangle$ be the mean of $f$ over one period. Differentiate $m\,\mathbf{x} \cdot \mathbf{x}'$ to show $2\langle \frac12 m\lvert\mathbf{x}'\rvert^2 \rangle = -\langle U \rangle$. Find both means for the running orbit.
+For a bounded Kepler orbit with $M > 0$, let $\langle f \rangle$ be the mean of $f$ over one period. Differentiate $m\,\mathbf{x} \cdot \mathbf{x}'$ to show $2\langle \frac12 m\lvert\mathbf{x}'\rvert^2 \rangle = -\langle U \rangle$. Find both means for the running orbit.
 :::
 
 ::: exercise exr:nwtn-galilean-dimension {level=2}
@@ -51,7 +51,7 @@ Let $T(A) = 4K(\sin(A/2))$ as in @prop:nwtn-pendulum-period. Show that $T$ is in
 :::
 
 ::: exercise exr:nwtn-rosette {level=3}
-Let $U = -k/r + c/r^2$ with $k > 0$, and $M^2 + 2mc > 0$. Show that $u = 1/r$ solves $\ddot u + \gamma^2 u = mk/M^2$ with $\gamma^2 = 1 + 2mc/M^2$. Show that the nearest point turns by $2\pi/\gamma - 2\pi$ in each turn. For the field of @fig:nwtn-rosette, find $\gamma^2$, $r_{\max}$ and this angle.
+Let $U = -k/r + c/r^2$ with $k > 0$, and $M^2 + 2mc > 0$. Show that $u = 1/r$ solves $\ddot u + \gamma^2 u = mk/M^2$ with $\gamma^2 = 1 + 2mc/M^2$. Show that on a bounded orbit that is not a circle the nearest point turns by $2\pi/\gamma - 2\pi$ in each turn. For the field of @fig:nwtn-rosette, find $\gamma^2$, $r_{\max}$ and this angle.
 :::
 
 ::: exercise exr:nwtn-kepler-contraction {level=3}
@@ -63,7 +63,7 @@ Prove @thm:nwtn-bertrand along the hints of [@arnold1989, §8]. Let $m = 1$ and 
 
 1. Show that the angle from one nearest point to the next is $\Phi = 2\int_{x_1}^{x_2} dx/\sqrt{2(E - W(x))}$, where $W(x_1) = W(x_2) = E$.
 2. Show that for orbits close to the circle of radius $r$ it tends to $\Phi_c = 2\pi\sqrt{U'/(3U' + rU'')}$.
-3. Take as given that $\Phi$ is the same for all bounded orbits when they all close. Show that $U = ar^\alpha$ with $\alpha > -2$, $\alpha \ne 0$, or $U = b\log r$, and $\Phi_c = 2\pi/\sqrt{\alpha + 2}$.
+3. When all bounded orbits with $M > 0$ close, take as given that not all are circles and $\Phi$ is the same for all. Show that $U = ar^\alpha$ with $\alpha > -2$, $\alpha \ne 0$, or $U = b\log r$, and $\Phi_c = 2\pi/\sqrt{\alpha + 2}$.
 4. Show that $\Phi \to \pi$ as $E \to \infty$ for $\alpha > 0$, and $\Phi \to 2\pi/(2 + \alpha)$ as $E \to 0$ for $\alpha < 0$. Conclude.
 :::
 

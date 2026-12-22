@@ -44,10 +44,10 @@ $$ T(A) = 2\sqrt{2} \int_0^A \frac{dq}{\sqrt{\cos q - \cos A}} . $$
 Let $k = \sin(A/2)$. Then $\cos q - \cos A = 2(k^2 - \sin^2(q/2))$. Substitute $\sin(q/2) = k \sin\varphi$ with $0 \le \varphi \le \pi/2$. Then $\cos q - \cos A = 2k^2 \cos^2\varphi$ and $\frac12 \cos(q/2) \, dq = k \cos\varphi \, d\varphi$, with $\cos(q/2) = \sqrt{1 - k^2 \sin^2 \varphi}$. So the integrand becomes $\sqrt2 \, d\varphi / \sqrt{1 - k^2\sin^2\varphi}$, and $T(A) = 4K(k)$. The numbers come from the next paragraph.
 :::
 
-This is @eq:phpl-pendulum-period of N4. The theorem of Gauss, @thm:ell-agm-period with $a = 1$ and $b = \cos(A/2)$, gives $K(\sin(A/2)) = \pi / (2 M(1, \cos(A/2)))$ with the arithmetic-geometric mean $M$. For each amplitude up to $3$, five steps of the means give full double precision. The Go function `PendulumPeriod` computes $T$ in this way.
+This is @eq:phpl-pendulum-period of N4. The numbers come from the trapezoid rule for @eq:nwtn-k with $400$ equal steps, and $200$ steps give the same printed digits. A faster method uses the arithmetic-geometric mean $M$: $K(\sin(A/2)) = \pi / (2 M(1, \cos(A/2)))$. This is a theorem of Gauss, and a test of the Go package compares both methods. For each amplitude up to $3$, five steps of the means give full double precision. The Go function `PendulumPeriod` computes $T$ in this way.
 
 ::: example ex:nwtn-pendulum-periods (Three amplitudes)
-For $A = 0.1$, $K = 1.571779$ and $T = 6.287115$, only $0.06$ per cent above $2\pi$. For $A = 1$, $K = 1.674994$ and $T = 6.699976$, $6.6$ per cent above. For $A = \pi/2$, $k = 1/\sqrt2$, $K = 1.854075$ and $T = 7.416299$, $18$ per cent above. @fig:nwtn-period shows $T(A)$. At $A = 3$ it is $16.155539$, and $T \to \infty$ as $A \to \pi$.
+For $A = 0.1$, $K = 1.571779$ and $T = 6.287115$, only $0.06$ percent above $2\pi$. For $A = 1$, $K = 1.674994$ and $T = 6.699976$, $6.6$ percent above. For $A = \pi/2$, $k = 1/\sqrt2$, $K = 1.854075$ and $T = 7.416299$, $18$ percent above. @fig:nwtn-period shows $T(A)$. At $A = 3$ it is $16.155539$, and $T \to \infty$ as $A \to \pi$.
 :::
 
 ::: figure fig:nwtn-period {fig=c8-nwtn-period width=0.85}
@@ -55,7 +55,7 @@ The period $T(A) = 4K(\sin(A/2))$ of the pendulum against the amplitude. It star
 :::
 
 ::: pitfall pit:nwtn-small-angle (The small-angle law has limits)
-The law $T = 2\pi$ belongs to $q'' = -q$, not to the pendulum. For small $A$, $T(A) \approx 2\pi(1 + A^2/16)$, which gives $6.287112$ at $A = 0.1$. A clock whose amplitude grows from $0.1$ to $0.2$ loses about $0.19$ per cent, or $2.7$ minutes a day.
+The law $T = 2\pi$ belongs to $q'' = -q$, not to the pendulum. For small $A$, $T(A) \approx 2\pi(1 + A^2/16)$, which gives $6.287112$ at $A = 0.1$. A clock whose amplitude grows from $0.1$ to $0.2$ loses about $0.19$ percent, or $2.7$ minutes a day.
 :::
 
 ::: check chk:nwtn-one-degree

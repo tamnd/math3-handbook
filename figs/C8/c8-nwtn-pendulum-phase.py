@@ -47,8 +47,10 @@ ALT = ("A strip of the plane with q across and p up. Around the origin sit three
 
 @figure("c8-nwtn-pendulum-phase", size=(5.3, 2.4), alt=ALT)
 def portrait(c):
-    c.axes(Q0, Q1, -3.1, 3.1, xlabel="q", ylabel="p", xticks=(-math.pi, math.pi),
-           xticklabels=(r"-\pi", r"\pi"), yticks=(-2, 2), halo=True, zero="")
+    c.axes(Q0, Q1, -3.1, 3.1, xlabel="q", ylabel="p", xticks=(-math.pi, math.pi), xticklabels=("", ""),
+           yticks=(), halo=True, zero="")
+    for q, text in ((-math.pi, r"-\pi"), (math.pi, r"\pi")):
+        c.label((q, -0.42), text, pos="center", size="footnotesize")
     for a in AMPS:
         k = math.sin(a / 2)
         s = np.linspace(0, 2 * math.pi, 241)
