@@ -1,0 +1,11 @@
+key: openai2026
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Integral and fractional expectation thresholds are equivalent
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Integral-and-fractional-expectation-thresholds-are-equivalent-September-23-2026/paper.pdf
+open: true
+note: Claims that q_f is at most 25 * 512^4 times q for each nontrivial up-set, which is Conjecture 6.3 of Talagrand (2010). A formal proof in Lean is in the same repository. Not refereed.

@@ -2567,6 +2567,8 @@ symbols:
         meaning: 'the logistic loss $\log(1 + e^{-m})$ of the margin $m$'
       - scope: A7/03-noetherian-artinian
         meaning: the length of a module M, the length of a composition series
+      - scope: D4/12-thresholds
+        meaning: the largest size of a minimal element of an up-set F, as ell(F)
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -6847,6 +6849,8 @@ symbols:
     local:
       - meaning: the rate of a jump from x to y, and the rate out of x
         scope: P3/12-markov-processes
+      - scope: D4/12-thresholds
+        meaning: the expectation threshold of an up-set F, the largest p at which F is p-small, as q(F)
   - latex: 'd^*'
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
@@ -7989,6 +7993,15 @@ symbols:
     volume: D4
   - latex: 'v_{.}'
     meaning: the number of vertices of a graph H, as v_H
+    volume: D4
+  # D4 Probabilistic Method, Chapter 12
+  - latex: 'p_c(.)'
+    meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
+    concept: critical-probability
+    volume: D4
+  - latex: 'q_f(.)'
+    meaning: the fractional expectation threshold of an up-set F, as q_f(F)
+    concept: fractional-expectation-threshold
     volume: D4
   # A8 Representations of Finite Groups, Chapter 6
   - latex: 'H \backslash G / K'
