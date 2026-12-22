@@ -10,6 +10,9 @@ $$ x_{n + 1} = x_n - f(x_n) \frac{x_n - x_{n - 1}}{f(x_n) - f(x_{n - 1})} \qquad
 the zero of the line through $(x_{n - 1}, f(x_{n - 1}))$ and $(x_n, f(x_n))$, as long as $f(x_n) \ne f(x_{n - 1})$.
 :::
 
+::: lean def:nle-secant
+:::
+
 ```go file=examples/C1/roots/newton.go region=secant
 if f1 == f0 {
     break

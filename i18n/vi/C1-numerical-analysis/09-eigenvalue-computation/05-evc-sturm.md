@@ -1,7 +1,7 @@
 ---
 title: Ma trận ba đường chéo đối xứng, dãy Sturm và phương pháp Jacobi
 source: content/C1-numerical-analysis/09-eigenvalue-computation/05-evc-sturm.md
-source_hash: "980d515d"
+source_hash: "87436768"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $T$ là ma trận ba đường chéo đối xứng với đường chéo $a_
 **Dãy Sturm** của $T$ tại điểm $x$ là $q_0(x), q_1(x), \dots, q_n(x)$, trong đó $q_i(x) = \det(T_i - xI)$. Nó thỏa mãn
 $$ q_0 = 1 , \qquad q_1 = a_1 - x , \qquad q_i = (a_i - x) \, q_{i - 1} - b_{i - 1}^{2} \, q_{i - 2} \quad (i \ge 2) . $$ {#eq:evc-sturm}
 [Số đếm Sturm]{.idx} $\nu(x)$ là số lần đổi dấu trong dãy.
+:::
+
+::: lean def:evc-sturm
 :::
 
 Hệ thức truy hồi đến từ việc khai triển $\det(T_i - xI)$ theo hàng cuối của nó. Nó có cùng dạng với hệ thức truy hồi ba số hạng của các đa thức trực giao (@eq:bap-three-term), và đây không phải là ngẫu nhiên, như Mục 6 chỉ ra. Trong dấu phẩy động, ta không tính các $q_i$, vì chúng bị tràn số. Ta tính các tỉ số $d_i = q_i / q_{i - 1}$, chúng là các phần tử trụ của phép khử Gauss trên $T - xI$:

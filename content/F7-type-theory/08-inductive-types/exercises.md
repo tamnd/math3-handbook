@@ -64,6 +64,9 @@ Run `indt -all`, which checks the sixteen declarations of `Chapter` and prints t
 With the binary trees `WTree α` of @sec:indt-w-types, define `WTree.size : WTree α → Nat`, the number of nodes, by `WType.elim`. Prove `WTree.size (WTree.node l a r) = WTree.size l + WTree.size r + 1` by `rfl`, and compute the size of the tree of @fig:indt-w-tree. Then read `#check @WType.equivSigma`, and prove that its inverse sends `⟨a, f⟩` to `WType.mk a f`.
 :::
 
+::: lean exr:indt-lean-wtype
+:::
+
 ::: exercise exr:indt-family-rec-type {level=3}
 Extend @thm:indt-recursor-type to the inductive families of @def:indt-family: write the minor premise of a constructor with indices, and show that each ι-rule keeps the type. Check the step of `Vec.rec` at `Vec.cons a v` in full.
 :::

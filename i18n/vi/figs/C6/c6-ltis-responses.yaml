@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-ltis-responses.py in Vietnamese.
+# Alt: Hai đồ thị của ba độ lợi với các tần số từ 0 đến pi. Tất cả bắt đầu từ 1. Trung bình cộng của ba số kề nhau giảm xuống 0 tại hai phần ba pi rồi tăng trở lại đến một phần ba. Các trọng số 1/4, 1/2, 1/4 giảm đều xuống 0 tại pi. Bộ lọc đệ quy giảm nhanh ở gần 0 rồi giảm chậm xuống 1/19. Theo đêxiben, hai không điểm là hai chỗ lõm sâu và bộ lọc đệ quy kết thúc ở -25.575.
+'$\text{recursion}$': '$\text{đệ quy}$'
+'(b)~$20 \log_{10} \lvert \hat h(\omega) \rvert$ in dB': '(b)~$20 \log_{10} \lvert \hat h(\omega) \rvert$ theo dB'

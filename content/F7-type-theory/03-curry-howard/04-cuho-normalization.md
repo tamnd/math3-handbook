@@ -23,6 +23,9 @@ and the same for $\operatorname{inr}_A M$ with $N_2[y := M]$. We call them detou
 A step $M \to M'$ replaces one detour in $M$ by its reduct. A proof term is *normal* if it has no detour. A derivation has a detour, or is normal, if its proof term has a detour, or is normal.
 :::
 
+::: lean def:cuho-detour
+:::
+
 The steps of the third kind are the *commuting conversions*. A derivation with ${\vee}\mathrm{E}$ derives $C$ twice, once in each branch, and then eliminates $C$ below the rule. The conversion moves the elimination up into the two branches, where it may meet the introduction of $C$ and form a detour of the first kind. Without these steps, a normal term could still introduce a connective in a branch of a case and eliminate it below the case, and the subformula property below would fail.
 
 Each step keeps the type. For the first kind the proof is that of @thm:stlc-subject-reduction with the substitution lemma @prop:stlc-substitution. For the other two kinds the reduct is typed by the same rules as the term, in the other order. So, by @thm:cuho-curry-howard, a step turns a derivation of $A$ into another derivation of $A$ from the same open assumptions or fewer.
@@ -162,6 +165,9 @@ func Normalize(g Context, m *Term, limit int) ([]*Term, []string, bool) {
 2. Every proof term has a normal form: some sequence of steps from it ends in a normal term [@prawitz1965].
 :::
 
+::: lean thm:cuho-normalization
+:::
+
 We prove part 1 and take part 2 from Prawitz.
 
 ::: proof
@@ -180,6 +186,9 @@ By induction on $A$. A one-step reduct of $\operatorname{abort}_A P$ is $\operat
 If $A$ is an atom or $\bot$, we must show $\operatorname{abort}_A P \in \mathrm{SN}$. By induction on the pair of $P$, each one-step reduct is in SN, so $\operatorname{abort}_A P$ is in SN.
 
 If $A = B \to C$, let $N \in \mathrm{Red}_B$; we show $(\operatorname{abort}_A P) N \in \mathrm{Red}_C$ by CR3 for $C$, since this application is neutral. Here $N \in \mathrm{SN}$ by CR1, and we use induction on $\nu(N)$ and the pair of $P$. Its one-step reducts are of two kinds. The reduct $\operatorname{abort}_C P$ of the detour at the root is in $\mathrm{Red}_C$ by the induction hypothesis on the type. The terms $(\operatorname{abort}_A P') N$, $(\operatorname{abort}_A Q) N$ and $(\operatorname{abort}_A P) N'$ are in $\mathrm{Red}_C$ by the induction on $\nu(N)$ and the pair of $P$, with CR2 for $N'$. If $A = B \wedge C$, the same argument applies to $\operatorname{fst} (\operatorname{abort}_A P)$ and $\operatorname{snd} (\operatorname{abort}_A P)$.
+:::
+
+::: lean lem:cuho-abort
 :::
 
 The commuting conversions are the reason for the split in the theorem. Strong normalization also holds with them, but the proof needs more than Tait's method as Chapter 2 gives it. The reducible terms of $A \vee B$ must be defined through the case terms that take them apart, and Girard gives the proof in this form [@girard1989].
@@ -224,6 +233,9 @@ There is no closed proof term of $\bot$. So $\nvdash_{\mathrm{i}} \bot$: intuiti
 
 ::: proof
 Let $\vdash M : \bot$. By @thm:cuho-normalization, $M$ has a normal form $N$, and $\vdash N : \bot$. By @lem:cuho-normal-shape, $N$ is an introduction, a spine, an abort of a spine or a case on a spine. It is not an introduction, since no introduction has the type $\bot$. In the other three forms, $N$ is $S$, $\operatorname{abort}_\bot S$ or a case on $S$, for a spine $S$ that is not inside a $\lambda$ or a branch of $N$. The head of $S$ is a variable, and since $S$ is not under any binder of $N$, the head is free in $N$. So $N$ is not closed, which is a contradiction.
+:::
+
+::: lean prop:cuho-consistency
 :::
 
 ::: proposition prop:cuho-disjunction (Disjunction property)

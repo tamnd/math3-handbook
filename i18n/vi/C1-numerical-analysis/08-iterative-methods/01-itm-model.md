@@ -1,7 +1,7 @@
 ---
 title: Bài toán mẫu
 source: content/C1-numerical-analysis/08-iterative-methods/01-itm-model.md
-source_hash: "88fc41e3"
+source_hash: "737f4872"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ A_1 = \frac{1}{h^{2}} \begin{pmatrix} 2 & -1 & & \\ -1 & 2 & \ddots & \\ & \d
 Toán tử Laplace rời rạc hai chiều là ma trận $A_2$ cấp $n = m^{2}$ biến các giá trị lưới $u_{ij}$, $1 \le i, j \le m$, thành
 $$ (A_2 u)_{ij} = \frac{4 u_{ij} - u_{i - 1, j} - u_{i + 1, j} - u_{i, j - 1} - u_{i, j + 1}}{h^{2}} , $$ {#eq:itm-five-point}
 trong đó $u_{ij} = 0$ khi $i$ hoặc $j$ bằng 0 hoặc $m + 1$. Hệ $A_2 u = f$, với $f_{ij} = f(jh, ih)$, là [bài toán mẫu]{.idx} của chương này.
+:::
+
+::: lean def:itm-discrete-laplacian
 :::
 
 Công thức @eq:itm-five-point là [khuôn]{.idx} năm điểm: trọng số 4 tại điểm đó và $-1$ tại bốn điểm lân cận của nó. Nếu đánh số các ẩn theo từng hàng, với $u_{ij}$ ở vị trí $(i - 1) m + j$, thì $A_2$ là ma trận ba đường chéo khối:

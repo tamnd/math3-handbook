@@ -1,0 +1,9 @@
+title: "Đầy đủ hóa và bổ đề Artin-Rees"
+budget: 30
+concepts: [adic-topology, stable-filtration, adic-completion, complete-local-ring, rees-algebra, artin-rees-lemma, krull-intersection-theorem]
+figures: [a7-acmp-opening, a7-acmp-map, a7-acmp-filtration, a7-acmp-inverse-limit, a7-acmp-power-series, a7-acmp-rees, a7-acmp-artin-rees, a7-acmp-krull, a7-acmp-newton, a7-acmp-metric]
+sources: [krull1938, chevalley1943, cohen1946, rees1956, hensel1897, sharp2016, atiyahmacdonald1969, eisenbud1995, matsumura1986, mathlib2026]
+source: content/A7-commutative-algebra/08-completion-artin-rees/chapter.yaml
+source_hash: "19583e9c"
+translator: agent
+reviewed_by: ""

@@ -49,7 +49,7 @@ For $0 \le r \le m$ the minimum distance of $\operatorname{RM}(r, m)$ is $2^{m-r
 Use induction on $m$. For $r = 0$ the code is the repetition code of length $2^m$, with distance $2^m$. For $r = m$ it is $\mathbb{F}_2^{2^m}$, with distance 1. Now let $1 \le r \le m - 1$. By the induction hypothesis the two shorter codes in @prop:rmc-recursion have the distances $2^{m-1-r}$ and $2^{m-r}$. So $d = \min(2 \cdot 2^{m-1-r}, 2^{m-r}) = 2^{m-r}$ by @thm:rmc-uuv.
 :::
 
-So $\operatorname{RM}(1, 5)$ is a $[32, 6, 16]$ code and corrects 7 errors by @thm:chan-correct-detect. The code $\operatorname{RM}(2, 5)$ is a $[32, 16, 8]$ code and corrects 3. A word of weight $2^{m-r}$ is the word of the monomial $x_1 x_2 \cdots x_r$, a subcube as in @fig:rmc-cube.
+So $\operatorname{RM}(1, 5)$ is a $[32, 6, 16]$ code and corrects 7 errors by @thm:chan-correct-detect. The code $\operatorname{RM}(2, 5)$ is a $[32, 16, 8]$ code and corrects 3. The word of the monomial $x_1 x_2 \cdots x_r$ has the weight $2^{m-r}$, and its ones form a subcube as in @fig:rmc-cube.
 
 ## The dual code
 

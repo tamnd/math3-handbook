@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/03-curry-howard/exercises.md
-source_hash: "c24d4a0c"
+source_hash: "75bca264"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Trong Lean, chứng minh các mệnh đề sau bằng các hạng thức, không
 4. `p → ¬p → q`
 
 Dùng `#print axioms` để kiểm tra rằng không chứng minh nào dùng một tiên đề. Sau đó chứng minh `¬¬p → p` bằng `Classical.byContradiction`, và nói `#print axioms` in ra gì cho nó và tại sao.
+:::
+
+::: lean exr:cuho-lean-terms
 :::
 
 ::: exercise exr:cuho-negative-compute {level=2 compute=true}

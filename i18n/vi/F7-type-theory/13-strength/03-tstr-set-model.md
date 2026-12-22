@@ -1,7 +1,7 @@
 ---
 title: Mô hình tập hợp
 source: content/F7-type-theory/13-strength/03-tstr-set-model.md
-source_hash: "aded5f56"
+source_hash: "19c4ec30"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Phương pháp thứ hai của @sec:tstr-ways diễn giải các kiểu như cá
 Một **mô hình tập hợp** của một lý thuyết kiểu gán cho mỗi ngữ cảnh $\Gamma$ một tập $[\![\Gamma]\!]$ các môi trường, cho mỗi kiểu $A$ trong $\Gamma$ một tập $[\![A]\!]\gamma$ với mỗi $\gamma \in [\![\Gamma]\!]$, và cho mỗi hạng thức $\Gamma \vdash t : A$ một phần tử $[\![t]\!]\gamma \in [\![A]\!]\gamma$. Các hạng thức bằng nhau theo định nghĩa phải có giá trị bằng nhau. Các kiểu Π, λ và phép áp dụng được đọc là
 $$ [\![\Pi x{:}A.B]\!]\gamma = \prod_{a \in [\![A]\!]\gamma} [\![B]\!](\gamma, a) , \qquad [\![\lambda x{:}A.\,t]\!]\gamma = \bigl( a \mapsto [\![t]\!](\gamma, a) \bigr) , \qquad [\![f\,u]\!]\gamma = [\![f]\!]\gamma\,\bigl([\![u]\!]\gamma\bigr) , $$ {#eq:tstr-pi}
 trong đó tích là tập mọi hàm $g$ trên $[\![A]\!]\gamma$ có $g(a) \in [\![B]\!](\gamma, a)$ với mỗi $a$.
+:::
+
+::: lean def:tstr-set-model
 :::
 
 Trong mô hình tập hợp của Lean, `Nat` là tập $\mathbb{N}$ và $\bot$ là $\emptyset$. Một mệnh đề là một tập hợp có nhiều nhất một phần tử, nên `Prop` là tập $\{\emptyset, \{\emptyset\}\}$ gồm hai giá trị chân lý, và mỗi chứng minh có giá trị $\emptyset$. Mọi chứng minh của cùng một mệnh đề có cùng một giá trị, điều này xác nhận tính không phân biệt chứng minh (@prop:univ-irrelevance). Một kiểu Π có đối miền là một mệnh đề cũng là một mệnh đề, nhưng tích của @eq:tstr-pi là một tập các hàm, không phải một giá trị chân lý. Vì vậy Carneiro đọc nó là $\{\emptyset\}$ nếu mọi $[\![B]\!](\gamma, a)$ đều khác rỗng và là $\emptyset$ trong trường hợp ngược lại, và gán cho mỗi λ đi vào một mệnh đề và mỗi phép áp dụng của một chứng minh giá trị $\emptyset$ [@carneiro2019]. `Type u` là tầng $V_{\kappa_u}$ của phân cấp tích lũy tại một bản số không đạt tới được, như trong @sec:univ-sizes. @fig:tstr-set-model minh họa cách đọc một kiểu Π.
@@ -40,6 +43,9 @@ Phần 1 chứng minh bằng quy nạp theo phép suy dẫn. Một biến có gi
 Với phần 2, trước hết ta chứng minh bổ đề thế $[\![M[x := N]]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho]$, bằng quy nạp theo $M$. Với biến $x$, cả hai vế đều là $[\![N]\!]\rho$, và với một biến khác, cả hai vế đều là $\rho(y)$. Với một phép áp dụng, theo giả thiết quy nạp, cả hai vế đều là phép áp dụng của các giá trị của các phần. Với $\lambda y{:}B.M_1$ trong đó $y$ là biến mới, cả hai vế đều là hàm biến $b$ thành $[\![M_1]\!]\rho[x \mapsto [\![N]\!]\rho][y \mapsto b]$. Hai hàm này bằng nhau tại mỗi $b$, nên chúng là các tập bằng nhau.
 
 Khi đó một bước β ở gốc là $[\![(\lambda x{:}A.M)\,N]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho] = [\![M[x := N]]\!]\rho$. Một bước η ở gốc là $[\![\lambda x{:}A.\,M\,x]\!]\rho = (a \mapsto [\![M]\!]\rho\,(a)) = [\![M]\!]\rho$, vì $x$ không tự do trong $M$. Một bước bên trong một hạng thức thay đổi một phần, và phần đó giữ giá trị của nó, bằng quy nạp theo vị trí của bước, với các trường hợp ở gốc làm bước cơ sở. Giá trị của cả hạng thức được tính từ giá trị của các phần của nó, và một bước dưới một λ thay đổi hàm tại mỗi đối số theo cùng một phương trình. Vậy mỗi bước bảo toàn giá trị, và $=_{\beta\eta}$ cũng vậy, vì nó là một chuỗi các bước theo cả hai chiều.
+:::
+
+::: lean thm:tstr-set-model
 :::
 
 Vậy với $X = \emptyset$, mảnh → với một kiểu cơ sở $o$ không có hạng thức đóng nào có kiểu $o$, vì giá trị của nó sẽ là một phần tử của $\emptyset$. Với $X$ khác rỗng, các hạng thức có giá trị khác nhau thì không bằng nhau theo βη. @exr:tstr-set-model-sums thêm tích và tổng.
@@ -130,6 +136,9 @@ Cho $|X| = k$ và $m < n$. Các chữ số $\overline{m}$ và $\overline{n}$ có
 Cho $f : X \to X$ và $x \in X$. Dãy $x, f(x), f^2(x), \ldots$ đi vào một chu trình có độ dài $d \le k$ nào đó sau nhiều nhất $k - d \le k - 1$ bước. Nếu $m \ge k - 1$ và $d$ chia hết $n - m$, thì $f^m(x)$ nằm trên chu trình, và $f^n(x) = f^{n-m}(f^m(x)) = f^m(x)$. Vậy $f^m = f^n$ với mỗi $f$.
 
 Ngược lại, cho $X = \{0, \ldots, k - 1\}$. Nếu $m < k - 1$, lấy $f(x) = \min(x + 1, k - 1)$. Khi đó $f^m(0) = m$ và $f^n(0) = \min(n, k - 1) \ne m$. Nếu có một $d \le k$ không chia hết $n - m$, lấy hàm $f$ dời $0, 1, \ldots, d - 1$ quanh một chu trình và cố định các điểm còn lại. Khi đó $f^m(0) \ne f^n(0)$.
+:::
+
+::: lean prop:tstr-finite-model
 :::
 
 Với $k = 3$, quy tắc này tách $\overline{2}$ và $\overline{4}$, nhờ chu trình $0 \mapsto 1 \mapsto 2 \mapsto 0$. Trên một tập vô hạn, mô hình tách mọi chữ số (@exr:tstr-infinite-faithful).

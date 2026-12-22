@@ -1,7 +1,7 @@
 ---
 title: Đa thức Chebyshev
 source: content/C1-numerical-analysis/04-best-approximation/03-bap-chebyshev.md
-source_hash: "989b659a"
+source_hash: "6c80db07"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Câu trả lời là đa thức thứ hai, một đa thức Chebyshev được c
 ::: definition def:bap-chebyshev-t (Đa thức Chebyshev)
 Với $n \ge 0$, đa thức Chebyshev $T_n$ là hàm trên $[-1, 1]$ với
 $$ T_n(\cos \theta) = \cos n\theta \qquad (0 \le \theta \le \pi) . $$ {#eq:bap-chebyshev-t}
+:::
+
+::: lean def:bap-chebyshev-t
 :::
 
 Vậy $T_0 = 1$ và $T_1 = x$. Đồng nhất thức $\cos (n + 1)\theta + \cos (n - 1)\theta = 2 \cos \theta \cos n\theta$ cho hệ thức truy hồi
