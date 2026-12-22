@@ -6442,69 +6442,87 @@
 - id: toral-subalgebra
   term:
     en: toral subalgebra
+    vi: đại số con xuyến
   forms:
     en: [toral subalgebras, maximal toral subalgebra, maximal toral subalgebras]
+    vi: [các đại số con xuyến, đại số con xuyến tối đại, các đại số con xuyến tối đại]
   home: A9/06-root-space-decomposition/02-rtsp-toral
   prerequisites: [semisimple-element-lie]
 - id: weight-of-module
   term:
     en: weight of a module
+    vi: trọng của môđun
   forms:
     en: [weight of the module, weights of a module, weights of the module]
+    vi: [trọng của một môđun, các trọng của một môđun, các trọng của môđun]
   home: A9/06-root-space-decomposition/03-rtsp-weights
   prerequisites: [toral-subalgebra, lie-module, eigenvector]
   mathlib: LieModule.Weight
 - id: weight-space
   term:
     en: weight space
+    vi: không gian trọng
   forms:
     en: [weight spaces]
+    vi: [các không gian trọng]
   home: A9/06-root-space-decomposition/03-rtsp-weights
   prerequisites: [weight-of-module]
   mathlib: LieModule.weightSpace
 - id: cartan-subalgebra
   term:
     en: Cartan subalgebra
+    vi: đại số con Cartan
   forms:
     en: [Cartan subalgebras]
+    vi: [các đại số con Cartan]
   home: A9/06-root-space-decomposition/04-rtsp-cartan
   prerequisites: [nilpotent-lie-algebra, toral-subalgebra]
   mathlib: LieSubalgebra.IsCartanSubalgebra
 - id: lie-algebra-root
   term:
     en: root of a Lie algebra
+    vi: nghiệm của đại số Lie
   forms:
     en: [root of the Lie algebra, roots of a Lie algebra, roots of the Lie algebra]
+    vi: [nghiệm của một đại số Lie, các nghiệm của một đại số Lie, các nghiệm của đại số Lie]
   home: A9/06-root-space-decomposition/05-rtsp-decomposition
   prerequisites: [weight-of-module, toral-subalgebra, semisimple-lie-algebra]
 - id: root-space
   term:
     en: root space
+    vi: không gian nghiệm
   forms:
     en: [root spaces]
+    vi: [các không gian nghiệm]
   home: A9/06-root-space-decomposition/05-rtsp-decomposition
   prerequisites: [lie-algebra-root, weight-space]
   mathlib: LieAlgebra.rootSpace
 - id: root-space-decomposition
   term:
     en: root space decomposition
+    vi: phân tích không gian nghiệm
   forms:
     en: [root space decompositions]
+    vi: [các phân tích không gian nghiệm]
   home: A9/06-root-space-decomposition/05-rtsp-decomposition
   prerequisites: [root-space, killing-form]
 - id: coroot
   term:
     en: coroot
+    vi: đối nghiệm
   forms:
     en: [coroots]
+    vi: [các đối nghiệm]
   home: A9/06-root-space-decomposition/06-rtsp-sl2
   prerequisites: [lie-algebra-root, sl2-triple, killing-form]
   mathlib: LieAlgebra.IsKilling.coroot
 - id: root-string
   term:
     en: root string
+    vi: dây nghiệm
   forms:
     en: [root strings]
+    vi: [các dây nghiệm]
   home: A9/06-root-space-decomposition/07-rtsp-strings
   prerequisites: [lie-algebra-root, coroot]
 # A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
