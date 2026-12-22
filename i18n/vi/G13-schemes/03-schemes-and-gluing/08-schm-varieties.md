@@ -1,14 +1,14 @@
 ---
 title: "Các đa tạp là những lược đồ"
 source: content/G13-schemes/03-schemes-and-gluing/08-schm-varieties.md
-source_hash: "db035d76"
+source_hash: "45b31374"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lược đồ trên một trường
 
-Trong mục này $k$ là một trường đóng đại số, như trong G7. Cho cấu trúc của một $k$-lược đồ $Y \to \operatorname{Spec} k$ cũng là cho một đồng cấu $k \to \Gamma(Y, \mathcal{O}_Y)$ (@thm:aff-adjunction). Khi đó mọi vành $\mathcal{O}_Y(U)$ đều là các $k$-đại số. Một cấu xạ là một $k$-cấu xạ khi và chỉ khi phép kéo lùi các hàm là $k$-tuyến tính. Ta nói rằng $Y$ có *kiểu hữu hạn trên* $k$ nếu nó là một hợp hữu hạn của các tập mở afin mà vành của chúng là các $k$-đại số hữu hạn sinh. Khi đó mọi tập mở afin đều có một vành như vậy, theo @lem:schm-communication và phần 3 của @lem:schm-examples. Chương 4 xét các cơ sở khác $k$, và Chương 6 xét kiểu hữu hạn một cách tổng quát.
+Trong mục này $k$ là một trường đóng đại số, như trong G7. Cho cấu trúc của một $k$-lược đồ $Y \to \operatorname{Spec} k$ cũng là cho một đồng cấu $k \to \Gamma(Y, \mathcal{O}_Y)$ (@thm:aff-adjunction). Khi đó mọi vành $\mathcal{O}_Y(U)$ đều là các $k$-đại số. Một cấu xạ là một $k$-cấu xạ khi và chỉ khi phép kéo lùi các hàm là $k$-tuyến tính. Ta nói rằng $Y$ có *kiểu hữu hạn trên* $k$ nếu nó là một hợp hữu hạn của các tập mở afin mà vành của chúng là các $k$-đại số hữu hạn sinh. Khi đó mọi tập mở afin đều có một vành như vậy, theo @lem:schm-communication và phần 3 của @lem:schm-examples. Chương 4 xét các cơ sở khác $k$, và Chương 5 xét kiểu hữu hạn một cách tổng quát.
 
 Một tiền đa tạp của G7 là một không gian với các hàm, và là hợp của hữu hạn tập con mở afin (@def:vspc-prevariety). Nó có thể khả quy, và nó không nhất thiết là tách: đường thẳng có hai gốc là một ví dụ. Một đa tạp afin của G7 là tập các điểm của nó trong $k^n$, và nó cũng có thể khả quy. Lược đồ của nó có một điểm với mỗi tập con đóng bất khả quy (@fig:schm-variety).
 
