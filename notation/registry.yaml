@@ -2090,6 +2090,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: T3/07-explicit-formula
+        meaning: the argument function of the zeta function, arg zeta(1/2 + iT) divided by pi, as S(T)
       - scope: G13/02-spectrum-of-a-ring
         meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
       - scope: F5/02-turing-machines
@@ -12764,10 +12766,6 @@ symbols:
     concept: primitive-dirichlet-character
     volume: T3
   # T3 Chapter 7 The explicit formula
-  - latex: 'S(.)'
-    meaning: the argument function of the zeta function, arg zeta(1/2 + iT) divided by pi
-    concept: zeta-argument-function
-    volume: T3
   - latex: '\psi_0(.)'
     meaning: the sum of Lambda(n) over n < x with half of the term at x
     concept: riemann-explicit-formula

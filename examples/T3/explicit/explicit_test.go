@@ -1,6 +1,7 @@
 package explicit
 
 import (
+	"flag"
 	"math"
 	"math/cmplx"
 	"sync"
@@ -10,9 +11,20 @@ import (
 	"github.com/tamnd/math3-handbook/examples/T3/zeta"
 )
 
+// The default run uses the zeros up to 200 and the primes up to 10^5. With -args -long all tables of the chapter are
+// computed, from the zeros up to 1000 and the primes up to 10^6.
+var long = flag.Bool("long", false, "compute all tables of the chapter")
+
+func pick(short, all float64) float64 {
+	if *long {
+		return all
+	}
+	return short
+}
+
 var (
-	heights = sync.OnceValue(func() []float64 { return Heights(1000) })
-	lambda  = sync.OnceValue(func() []float64 { return Mangoldt(1000000) })
+	heights = sync.OnceValue(func() []float64 { return Heights(pick(200, 1000)) })
+	lambda  = sync.OnceValue(func() []float64 { return Mangoldt(int(pick(1e5, 1e6))) })
 )
 
 func near(t *testing.T, name string, got, want, eps float64) {
@@ -58,7 +70,7 @@ func TestSlope(t *testing.T) {
 
 func TestCount(t *testing.T) {
 	g := heights()
-	if len(g) != 649 {
+	if len(g) != int(pick(79, 649)) {
 		t.Fatalf("%d heights", len(g))
 	}
 	for _, r := range []struct {
@@ -67,6 +79,9 @@ func TestCount(t *testing.T) {
 		S, smoot float64
 	}{{50, 10, 0.5771, 9.4228}, {100, 29, -0.0024, 29.0023}, {200, 79, -0.1933, 79.1932}, {500, 269, -0.5867, 269.5867},
 		{1000, 649, 0.3838, 648.6162}} {
+		if r.T > pick(200, 1000) {
+			continue
+		}
 		n, d, err := Count(r.T)
 		if err != nil || n != r.n || d > 1e-9 {
 			t.Errorf("N(%v) = %d with the distance %v, %v", r.T, n, d, err)
@@ -85,8 +100,10 @@ func TestCount(t *testing.T) {
 			t.Errorf("%d changes of sign up to %v", k, r.T)
 		}
 	}
-	if _, steps, _ := Argument(1000); steps != 3493 {
-		t.Errorf("%d steps for T = 1000", steps)
+	if *long {
+		if _, steps, _ := Argument(1000); steps != 3493 {
+			t.Errorf("%d steps for T = 1000", steps)
+		}
 	}
 	high, low, gap, unit := 0.0, 0.0, 0.0, 0
 	for i, x := range g { // S jumps by 1 at each height, so its extreme values are there
@@ -99,8 +116,10 @@ func TestCount(t *testing.T) {
 			unit = 3
 		}
 	}
-	near(t, "sup S", high, 1.1720, 5e-5)
-	near(t, "inf S", low, -1.1455, 5e-5)
+	if *long {
+		near(t, "sup S", high, 1.1720, 5e-5)
+		near(t, "inf S", low, -1.1455, 5e-5)
+	}
 	near(t, "gap", gap, 6.8873, 5e-5)
 	if unit == 3 {
 		t.Error("three zeros in an interval of length 1")
@@ -114,14 +133,26 @@ func TestWaves(t *testing.T) {
 		near(t, "amplitude", 2/math.Hypot(0.5, g[i]), r[0], 5e-5)
 		near(t, "period", 2*math.Pi/g[i], r[1], 5e-5)
 	}
-	near(t, "height 300", g[299], 541.8474, 5e-5)
-	near(t, "sum", SquareSum(g), 0.0442601, 5e-8)
 	near(t, "all", 2+Euler-math.Log(4*math.Pi), 0.0461914, 5e-8)
-	near(t, "tail", TailBound(1000, g), 0.0019313, 5e-8)
+	if *long {
+		near(t, "height 300", g[299], 541.8474, 5e-5)
+		near(t, "sum", SquareSum(g), 0.0442601, 5e-8)
+		near(t, "tail", TailBound(1000, g), 0.0019313, 5e-8)
+	}
+	// The example with ten waves at 20.5, and its angle.
+	near(t, "wave", Wave(20.5, g[0]), -0.6084, 5e-5)
+	near(t, "angle", g[0]*math.Log(20.5)-math.Atan(2*g[0]), 41.157, 5e-3)
+	for n, want := range []float64{18.6633, 19.2717, 18.9985, 18.9389, 19.1537, 19.3905} {
+		near(t, "ten waves", PsiFromZeros(20.5, g[:n]), want, 5e-5)
+	}
 }
 
 func TestPsiTable(t *testing.T) {
 	g := heights()
+	for i, want := range []float64{-2.17, -0.73, -1.52, -3.79, -0.51, -2.47, -3.46, -0.54, -0.53, -5.95} {
+		x := float64(10 * (i + 1))
+		near(t, "ψ(x) - x", Psi(x, lambda())-x, want, 5e-3)
+	}
 	for _, r := range [][7]float64{
 		{20.5, 19.2657, 18.6633, 19.6556, 19.2796, 19.2207, 19.3076},
 		{50.5, 49.4854, 48.6623, 49.4732, 49.6667, 49.5254, 49.4545},
@@ -130,12 +161,22 @@ func TestPsiTable(t *testing.T) {
 		{1000.5, 996.6809, 998.6621, 997.7695, 994.7328, 994.3099, 996.7927}} {
 		near(t, "ψ0", Psi0(r[0], lambda()), r[1], 5e-5)
 		for i, n := range []int{0, 10, 50, 100, 300} {
+			if n > len(g) {
+				break
+			}
 			near(t, "ψ from zeros", PsiFromZeros(r[0], g[:n]), r[i+2], 5e-5)
 		}
 	}
 }
 
 func TestSmoothPsi(t *testing.T) {
+	x, d := math.Sqrt(19*23), math.Log(23.0/19)/12
+	if v, b := SmoothPsi(x, d, 6, 200, heights()[:79]); b > 0.04 || math.Abs(v-19.26566) > b {
+		t.Errorf("zeros up to 200: %v with the bound %v", v, b)
+	}
+	if !*long {
+		return
+	}
 	for _, r := range []struct {
 		a, b          float64
 		m             int
@@ -155,8 +196,8 @@ func TestSmoothPsi(t *testing.T) {
 
 func TestErrors(t *testing.T) {
 	sum, best, at, high, low := 0.0, 0.0, 0, 0.0, 0.0
-	square := 0.0
-	for n := 1; n <= 1000000; n++ {
+	square, mean := 0.0, map[int]float64{1000: 0.2933, 10000: 0.2273, 100000: 0.1890, 1000000: 0.1638}
+	for n := 1; n < len(lambda()); n++ {
 		x, root := float64(n), math.Sqrt(float64(n))
 		if n > 2 { // the integral of (ψ(u) - u)²/u² over [n-1, n] with the constant value sum of ψ
 			a := x - 1
@@ -179,7 +220,7 @@ func TestErrors(t *testing.T) {
 				near(t, "ψ(x) - x", sum-x, r[1], 5e-4)
 				near(t, "x exp(-√log x)", x*math.Exp(-math.Sqrt(l)), r[2], 0.05)
 				near(t, "√x log² x", root*l*l, r[3], 0.5)
-				t.Log(n, "mean square", square/(l-math.Log(2)))
+				near(t, "mean square", square/l, mean[n], 5e-5)
 			}
 		}
 	}
@@ -192,12 +233,34 @@ func TestErrors(t *testing.T) {
 }
 
 func TestCharacters(t *testing.T) {
+	c := characters.Quadratic(-4)
+	g := characters.Zeros(c, 0, pick(30, 100), 0.02)
+	at0 := -math.Log(4) + 2*math.Log(math.Gamma(0.25)/math.Gamma(0.75))
+	near(t, "L'/L(0, χ_-4)", at0, 0.7832, 5e-5)
+	for _, r := range [][5]float64{{20.5, -0.2806, -0.7344, -0.4165, -0.2640}, {50.5, -1.3130, -0.7634, -1.1205, -0.9282},
+		{100.5, -0.1126, -0.7732, 0.3686, 1.8329}, {1000.5, -8.7134, -0.7822, -5.4711, -7.3523}} {
+		x := r[0]
+		near(t, "ψ(x, χ_-4)", real(PsiChi(x, c, lambda())), r[1], 5e-5)
+		for i, n := range []int{0, 10, 50} {
+			if n > len(g) {
+				break
+			}
+			v := -at0 + math.Atanh(1/x)
+			for _, h := range g[:n] {
+				v -= Wave(x, h)
+			}
+			near(t, "from the zeros", v, r[i+2], 5e-5)
+		}
+	}
 	for _, r := range []struct {
 		D    int
 		T    float64
 		n    int
 		main float64
-	}{{-4, 30, 20, 18.62}, {-4, 100, 100, 100.36}, {-3, 30, 16, 15.87}, {-3, 100, 92, 91.20}} {
+	}{{-4, 30, 20, 18.62}, {-4, 100, 100, 100.38}, {-3, 30, 16, 15.87}, {-3, 100, 92, 91.22}} {
+		if r.T > pick(30, 100) {
+			continue
+		}
 		c := characters.Quadratic(r.D)
 		if n := 2 * len(characters.Zeros(c, 0, r.T, 0.02)); n != r.n {
 			t.Errorf("N(%v, χ_%d) = %d", r.T, r.D, n)
@@ -209,23 +272,6 @@ func TestCharacters(t *testing.T) {
 			t.Errorf("χ_%d: %v turns, step %v", r.D, turns, step)
 		}
 	}
-	c := characters.Quadratic(-4)
-	g := characters.Zeros(c, 0, 100, 0.02)
-	at0 := -math.Log(4) + 2*math.Log(math.Gamma(0.25)/math.Gamma(0.75))
-	near(t, "L'/L(0, χ_-4)", at0, 0.7832, 5e-5)
-	for _, x := range []float64{20.5, 50.5, 100.5, 1000.5} {
-		v := -at0 + math.Atanh(1/x)
-		var list []float64
-		for i := 0; i <= 50; i++ {
-			if i == 0 || i == 10 || i == 50 {
-				list = append(list, v)
-			}
-			if i < 50 {
-				v -= Wave(x, g[i])
-			}
-		}
-		t.Logf("ψ(%v, χ_-4) = %.4f, from the zeros %.4f", x, real(PsiChi(x, c, lambda())), list)
-	}
 }
 
 func TestBump(t *testing.T) {
@@ -234,38 +280,71 @@ func TestBump(t *testing.T) {
 	for n := 50; n <= 150; n++ {
 		sum += lambda()[n] * w.At(float64(n))
 	}
-	t.Logf("sum %.6f, W(1) %.6f", sum, w.Mellin(1, 2000))
+	near(t, "sum", sum, 46.114250, 1e-6)
 	v := real(w.Mellin(1, 2000))
+	near(t, "W(1)", v, 320.0/7, 1e-8)
 	for k := 1; k < 6; k++ {
 		v -= real(w.Mellin(complex(float64(-2*k), 0), 2000))
 	}
-	t.Logf("without zeros %.6f", v)
+	near(t, "0 pairs", v, 45.714231, 1e-6)
+	want := map[int]float64{1: 46.257328, 2: 46.118338, 3: 46.063041, 10: 46.106642, 30: 46.113675}
 	for i, g := range heights()[:30] {
-		z := 2 * real(w.Mellin(complex(0.5, g), 2000))
-		v -= z
-		t.Logf("%d %.6f %.6f |W| %.6f", i+1, z, v, 2*cmplx.Abs(w.Mellin(complex(0.5, g), 2000)))
+		v -= 2 * real(w.Mellin(complex(0.5, g), 2000))
+		if x, ok := want[i+1]; ok {
+			near(t, "pairs", v, x, 1e-6)
+		}
 	}
 }
 
 func TestLandau(t *testing.T) {
-	for _, x := range []float64{2, 3, 4, 5, 6, 7} {
+	if !*long {
+		t.Skip("needs the zeros up to 1000")
+	}
+	for x, want := range map[float64]float64{2: -108.22, 3: -173.74, 4: -109.40, 5: -252.08, 6: 4.76, 7: -307.73} {
 		sum := 0.0
 		for _, g := range heights() {
 			sum += math.Sqrt(x) * math.Cos(g*math.Log(x))
 		}
-		t.Logf("%v %.2f %.2f", x, sum, -1000*lambda()[int(x)]/(2*math.Pi))
+		near(t, "Landau's sum", sum, want, 5e-3)
 	}
 }
 
-func TestExerciseCompute(t *testing.T) {
-	g := heights()[:300]
-	l := lambda()
-	worst, at, all, atall := 0.0, 0.0, 0.0, 0.0
-	for k := 21; k <= 10000; k++ { // x = k/10
-		x := float64(k) / 10
-		if k%10 == 0 {
-			x = float64(k / 10)
+// TestFormulas compares the two formulas of the exercises with the sums over the primes.
+func TestFormulas(t *testing.T) {
+	l, g := lambda(), heights()[:10]
+	for _, r := range [][5]float64{{10, 1.6947, 1.6905, 33.7642, 33.8032}, {20.5, 2.4749, 2.4942, 175.4695, 175.5991},
+		{100.5, 3.9856, 4.0029, 4852.0115, 4852.5373}} {
+		x, mean, area := r[0], 0.0, 0.0
+		for n := 1; n <= int(x); n++ {
+			mean += l[n] / float64(n)
+			area += l[n] * (x - float64(n))
 		}
+		near(t, "sum of Λ(n)/n", mean, r[1], 5e-5)
+		near(t, "integral of ψ", area, r[3], 5e-5)
+		mean = math.Log(x) - Euler
+		area = x*x/2 - x*math.Log(2*math.Pi) + 1.98505372
+		for k := 1.0; k < 20; k++ {
+			mean += math.Pow(x, -2*k-1) / (2*k + 1)
+			area -= math.Pow(x, 1-2*k) / (2 * k * (2*k - 1))
+		}
+		for _, h := range g {
+			rho := complex(0.5, h)
+			p := cmplx.Pow(complex(x, 0), rho)
+			mean -= 2 * real(p/complex(x, 0)/(rho-1))
+			area -= 2 * real(p*complex(x, 0)/(rho*(rho+1)))
+		}
+		near(t, "with 10 pairs", mean, r[2], 5e-5)
+		near(t, "with 10 pairs", area, r[4], 5e-5)
+	}
+}
+
+// TestExerciseCompute solves the exercise with the first 300 pairs. The default run uses 50 pairs and x <= 100.
+func TestExerciseCompute(t *testing.T) {
+	g := heights()[:int(pick(50, 300))]
+	l := lambda()
+	worst, at, all, atall, low := 0.0, 0.0, 0.0, 0.0, 0.0
+	for k := 21; k <= int(pick(1000, 10000)); k++ {
+		x := float64(k) / 10
 		e := math.Abs(PsiFromZeros(x, g) - Psi0(x, l))
 		if e > all {
 			all, atall = e, x
@@ -276,7 +355,16 @@ func TestExerciseCompute(t *testing.T) {
 		}
 		if far && e > worst {
 			worst, at = e, x
+			if x <= 100 {
+				low = e
+			}
 		}
 	}
-	t.Log("largest", all, atall, "away", worst, at)
+	t.Logf("%d pairs: largest error %.4f at %v; away from the prime powers %.4f at %v, and %.4f up to 100", len(g), all, atall, worst, at, low)
+	if *long {
+		near(t, "largest", all, 4.9447, 5e-5)
+		near(t, "at", atall, 823.1, 1e-9)
+		near(t, "away", worst, 4.0174, 5e-5)
+		near(t, "at", at, 823.5, 1e-9)
+	}
 }

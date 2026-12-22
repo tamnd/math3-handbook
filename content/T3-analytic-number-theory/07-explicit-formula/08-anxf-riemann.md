@@ -49,7 +49,7 @@ If the Riemann hypothesis is false, then step 1 is already a contradiction, sinc
 For $10 \le x \le 10^6$ the quotient in @fig:anxf-oscillation stays between $-0.956$ and $0.711$. This is no bound for all $x$. In 1914 Littlewood proved that there are arbitrarily large $x$ with $\psi(x) - x > c \sqrt x \log\log\log x$, and also such $x$ with $\psi(x) - x < -c \sqrt x \log\log\log x$, for a constant $c > 0$ [@littlewood1914], [@ingham1932, Chapter 5]. We do not prove this here.
 
 ::: figure fig:anxf-oscillation {fig=t3-anxf-oscillation width=0.95}
-The quotient $\frac{\psi(x) - x}{\sqrt x}$ for $10 \le x \le 10^6$ on a logarithmic axis. The dashed lines are at $\pm \frac{1}{|\rho_1|} = \pm 0.0707$. By the theorem the curve comes back to these lines, or goes past them, on both sides for ever.
+The quotient $\frac{\psi(x) - x}{\sqrt x}$ for $10 \le x \le 10^6$ on a logarithmic axis. The dashed lines are at $\pm \frac{1}{|\rho_1|} = \pm 0.0707$. By the theorem the curve comes back to every neighborhood of these lines, or goes past them, on both sides for ever.
 :::
 
 For the number of primes there is a second effect. The sum $\psi(x)$ also counts the squares of primes, and $\pi(x)$ does not. This lowers $\pi(x)$ by about $\frac{\sqrt x}{\log x}$ against $\operatorname{li}(x)$. The waves, divided by $\log x$, have the same order, but for small $x$ they are smaller. So $\pi(x) < \operatorname{li}(x)$ in all tables. Littlewood's theorem says that $\pi(x) - \operatorname{li}(x)$ is also larger than $c \frac{\sqrt x}{\log x} \log\log\log x$ for arbitrarily large $x$, and smaller than the negative of this for others. So the sign changes infinitely often.
