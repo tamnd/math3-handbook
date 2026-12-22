@@ -102,7 +102,7 @@ Rees proved the lemma and the intersection theorem through a larger ring. Let $A
 :::
 
 ::: exercise exr:acmp-compute {level=2 compute=true}
-Run @alg:acmp-newton on $f = x^2 + 1$, $p = 5$ and $a = 2$ for $n = 2, \dots, 6$. Then compute the first six digits of the root with @alg:acmp-digits, and compare. How many evaluations of $f$ does the case $n = 1000$ need?
+Run @alg:acmp-newton on $f = x^2 + 1$, $p = 5$ and $a = 2$ for $n = 2, \dots, 6$. Then compute the first six digits of the root with @alg:acmp-digits (with $b = 1$), and compare. How many evaluations of $f$ does the case $n = 1000$ need?
 :::
 
 ::: exercise exr:acmp-lean {level=2 lean=true}

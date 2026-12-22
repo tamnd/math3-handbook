@@ -66,7 +66,7 @@ Khoảng cách là $D = \min(X, 1 - X)$, với giá trị trong $[0, \frac12]$. 
 :::
 
 ::: pitfall pit:cl-uniform-functions (Một hàm của một biến có phân phối đều hiếm khi có phân phối đều)
-Nếu $U \sim \operatorname{Unif}(0, 1)$ thì $2U$ và $3 - U$ có phân phối đều, nhưng $U^2$ thì không. Hàm phân phối của nó là $\mathbb{P}(U^2 \le y) = \mathbb{P}(U \le \sqrt y) = \sqrt y$ với $0 \le y \le 1$, nên $U^2$ nhận giá trị nhỏ thường xuyên hơn giá trị lớn. Chỉ các ánh xạ affine mới giữ cho một phân phối là phân phối đều.
+Nếu $U \sim \operatorname{Unif}(0, 1)$ thì $2U$ và $3 - U$ có phân phối đều, nhưng $U^2$ thì không. Hàm phân phối của nó là $\mathbb{P}(U^2 \le y) = \mathbb{P}(U \le \sqrt y) = \sqrt y$ với $0 \le y \le 1$, nên $U^2$ nhận giá trị nhỏ thường xuyên hơn giá trị lớn. Chỉ các ánh xạ afin mới giữ cho một phân phối là phân phối đều.
 :::
 
 ::: check chk:cl-uniform

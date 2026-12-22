@@ -44,7 +44,7 @@ Cho $A$ là một vành Jacobson, và cho $B$ là một $A$-đại số được
 1. Vành $B$ là một vành Jacobson.
 2. Nếu $\mathfrak{n}$ là một iđêan tối đại của $B$ thì $\mathfrak{m} = \varphi^{-1}(\mathfrak{n})$ là một iđêan tối đại của $A$, và $B/\mathfrak{n}$ là một mở rộng hữu hạn của $A/\mathfrak{m}$.
 
-Đặc biệt, mọi đại số affine trên một trường đều là vành Jacobson, và các vành $\mathbb{Z}[x_1, \dots, x_n]$ cùng các vành thương của chúng cũng vậy.
+Đặc biệt, mọi đại số afin trên một trường đều là vành Jacobson, và các vành $\mathbb{Z}[x_1, \dots, x_n]$ cùng các vành thương của chúng cũng vậy.
 :::
 
 ::: proof
