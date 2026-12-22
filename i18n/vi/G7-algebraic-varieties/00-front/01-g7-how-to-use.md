@@ -1,16 +1,16 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G7-algebraic-varieties/00-front/01-g7-how-to-use.md
-source_hash: "ba62096e"
+source_hash: "1e59e281"
 translator: agent
 reviewed_by: ""
 ---
 
-Phương trình $x^3 + y^3 + z^3 + 1 = 0$ xác định một mặt trong không gian. Mặt này cong, nhưng nó chứa những đường thẳng. Đặt $y = -x$ và $z = -1$. Khi đó vế trái là $x^3 - x^3 - 1 + 1 = 0$ với mọi $x$, nên mọi điểm $(t, -t, -1)$ nằm trên mặt, và chúng tạo thành một đường thẳng. Có thể ghép cặp các biến theo hai cách khác, và điều này cho thêm hai đường thẳng. Trên các số thực không còn đường thẳng nào khác.
+Phương trình $x^3 + y^3 + z^3 + 1 = 0$ xác định một mặt trong không gian. Mặt này cong, nhưng nó chứa những đường thẳng. Đặt $y = -x$ và $z = -1$. Khi đó vế trái là $x^3 - x^3 - 1 + 1 = 0$ với mọi $x$, nên mọi điểm $(t, -t, -1)$ nằm trên mặt, và chúng tạo thành một đường thẳng. Có thể ghép cặp bốn hạng tử theo hai cách khác, và điều này cho thêm hai đường thẳng. Trên các số thực không còn đường thẳng nào khác.
 
-Trên các số phức có nhiều hơn. Cho $\omega$ và $\omega'$ là các căn bậc ba của 1. Khi đó $y = -\omega x$, $z = -\omega'$ cũng là một đường thẳng trên mặt. Có chín cách chọn $\omega$ và $\omega'$ và ba cách ghép cặp các biến, nên mặt có 27 đường thẳng. Bây giờ hãy thay đổi một chút các hệ số của phương trình. Mặt bị uốn và các đường thẳng dịch chuyển, nhưng trong không gian xạ ảnh số của chúng vẫn đúng là 27. Năm 1849, Cayley và Salmon chứng minh rằng mọi mặt bậc ba trơn có đúng 27 đường thẳng, bất kể phương trình của nó là gì.
+Trên các số phức có nhiều hơn. Cho $\omega$ và $\omega'$ là các căn bậc ba của 1. Khi đó $y = -\omega x$, $z = -\omega'$ cũng là một đường thẳng trên mặt. Có chín cách chọn $\omega$ và $\omega'$ và ba cách ghép cặp các hạng tử, nên mặt có 27 đường thẳng. Bây giờ hãy thay đổi một chút các hệ số của phương trình. Mặt bị uốn và các đường thẳng dịch chuyển, nhưng trong không gian xạ ảnh số của chúng vẫn đúng là 27. Năm 1849, Cayley và Salmon chứng minh rằng mọi mặt bậc ba trơn có đúng 27 đường thẳng, bất kể phương trình của nó là gì.
 
-Để chứng minh điều này, bạn phải biết “trơn” nghĩa là gì khi không có giới hạn và đạo hàm, chỉ có đại số. Bạn phải thêm các điểm ở vô cực, và xem mọi đường thẳng của không gian như các điểm của một đa tạp mới. Bạn cũng phải biết số chiều của một tập nghiệm trước khi biết các nghiệm. Cuốn sách này xây dựng các công cụ đó và chứng minh định lý trong Chương 11. @fig:g7-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
+Để chứng minh điều này, bạn phải biết “trơn” nghĩa là gì khi không có giới hạn, chỉ có đại số. Bạn phải thêm các điểm ở vô cực, và xem mọi đường thẳng của không gian như các điểm của một đa tạp mới. Bạn cũng phải biết số chiều của một tập nghiệm trước khi biết các nghiệm. Cuốn sách này xây dựng các công cụ đó và chứng minh định lý trong Chương 11. @fig:g7-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:g7-chapter-graph {fig=g7-front-chapter-graph width=0.95}
 Mười hai chương của cuốn sách này, với tên gọi ngắn, trong các khung cho bốn phần. Các Chương 1 đến 5, 10 và 11 được tô màu chứa chứng minh của cột mốc. Một mũi tên từ một chương đến chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên đến nó, nên Chương 12 dùng các Chương 1 đến 8. Một chương thường chỉ dùng vài mục của một chương mà nó dùng, và các lộ trình đọc dưới đây có tính đến điều này. Chỉ những mũi tên không được cho bởi một đường đi khác theo các mũi tên mới được vẽ.
@@ -18,9 +18,9 @@ Mười hai chương của cuốn sách này, với tên gọi ngắn, trong cá
 
 ## Vì sao nên đọc
 
-Một hệ phương trình đa thức có một tập nghiệm, và tập này là một đối tượng hình học: một đường cong, một mặt hay một hình có số chiều cao hơn. Một tập như vậy được gọi là một đa tạp đại số. Đại số tuyến tính trả lời mọi câu hỏi về các phương trình tuyến tính, nhưng một phương trình bậc 3 với hai ẩn đã có thể khó. Hình học đại số hỏi về hình dạng của toàn bộ tập nghiệm. Nó có bao nhiêu mảnh? Số chiều của nó là bao nhiêu? Nó trơn ở đâu? Có công thức nào liệt kê các điểm của nó không? Nó có chứa một đường thẳng không?
+Một hệ phương trình đa thức có một tập nghiệm, và tập này là một đối tượng hình học: một số điểm, một đường cong, một mặt hay một hình có số chiều cao hơn. Một tập như vậy được gọi là một đa tạp đại số. Đại số tuyến tính trả lời mọi câu hỏi về các phương trình tuyến tính, nhưng một phương trình bậc 3 với hai ẩn đã có thể khó. Hình học đại số hỏi về hình dạng của toàn bộ tập nghiệm. Nó có bao nhiêu mảnh? Số chiều của nó là bao nhiêu? Nó trơn ở đâu? Có công thức nào liệt kê các điểm của nó không? Nó có chứa một đường thẳng không?
 
-Phương pháp là nghiên cứu một đa tạp qua các hàm trên nó. Trên một đa tạp affine, các hàm này tạo thành một vành, và A7 Đại số giao hoán đã chứng minh những định lý mạnh về các vành như vậy. Cuốn sách này biến các định lý đó thành hình học. Một iđêan nguyên tố trở thành một đường cong hay một mặt, một phép địa phương hóa trở thành một mảnh nhỏ của một đa tạp, và chiều Krull trở thành số chiều mà bạn nhìn thấy. Không bước nào cần giới hạn, nên các kết quả đúng trên mọi trường đóng đại số, kể cả trên bao đóng đại số của một trường hữu hạn.
+Phương pháp là nghiên cứu một đa tạp qua các hàm trên nó. Trên một đa tạp affine, các hàm này tạo thành một vành, và A7 Đại số giao hoán đã chứng minh những định lý mạnh về các vành như vậy. Cuốn sách này biến các định lý đó thành hình học. Một iđêan nguyên tố trở thành một đường cong hay một mặt, một phép địa phương hóa trở thành một mảnh nhỏ của một đa tạp, và chiều Krull trở thành số chiều mà bạn nhìn thấy. Không bước nào cần giới hạn, nên phần lớn các kết quả đúng trên mọi trường đóng đại số, kể cả trên bao đóng đại số của một trường hữu hạn. Một vài kết quả cần một điều kiện về đặc số, và văn bản nêu rõ điều kiện đó.
 
 Cột mốc của cuốn sách là định lý của Cayley và Salmon: mọi mặt bậc ba trơn trong không gian xạ ảnh phức 3 chiều chứa đúng 27 đường thẳng. Chứng minh dùng không gian của mọi đường thẳng, định lý về số chiều của các thớ và tính trơn của mặt, và nó đúng trên mọi trường đóng đại số.
 
@@ -46,7 +46,7 @@ Bạn không cần đa tạp trơn, bó, phạm trù, giải tích phức hay h�
 
 - Từ A7: lộ trình của nó đến cuốn sách này. Đó là các Chương 1 đến 9, các Mục 10.1 đến 10.3, và Chương 11. Hãy đọc cả Mục 10.4 về các miền Dedekind. Các chương này cho phổ nguyên tố, địa phương hóa, mở rộng nguyên, Nullstellensatz, chuẩn hóa Noether, định lý iđêan chính của Krull, hàm Hilbert, vành định giá rời rạc và vành địa phương chính quy.
 - Từ G1: các Chương 1 đến 4 và các Mục 5.1 và 5.2. Chúng cho tôpô, ánh xạ liên tục, không gian con và tích, không gian liên thông, không gian compact và không gian Hausdorff.
-- Từ A5: Chương 2 cho kết thức, Chương 4 cho các mở rộng tách được và định lý phần tử nguyên thủy, và Chương 11 cho bậc siêu việt và định lý Lüroth.
+- Từ A5: Chương 1 cho bậc của một mở rộng, Chương 2 cho kết thức, Chương 4 cho các mở rộng tách được và định lý phần tử nguyên thủy, và Chương 11 cho bậc siêu việt và định lý Lüroth.
 - Từ A4: các Chương 1 đến 6 và 11. Chúng cho iđêan và vành thương, phân tích duy nhất trong các vành đa thức, và định lý cơ sở Hilbert cùng các đa tạp đầu tiên.
 - Từ A2: Chương 10 cho các dạng toàn phương, Chương 11 cho tích tensor, và các Mục 12.1 đến 12.5 cho lũy thừa ngoài và tọa độ Plücker.
 - Từ A3: tác động của nhóm trong Chương 4, dùng cho các Chương 11 và 12.
@@ -79,7 +79,7 @@ Hãy vẽ các điểm thực của mọi đường cong và mọi mặt, rồi 
 Một vài đa tạp trở lại trong nhiều chương. Hãy thử mỗi định nghĩa mới và mỗi định lý trên chúng.
 
 - Đường bậc ba có điểm nút $y^2 = x^3 + x^2$, tự cắt tại gốc tọa độ, và đường bậc ba có điểm lùi $y^2 = x^3$, có một điểm nhọn ở đó. Cả hai được cho bởi các đa thức của một tham số.
-- Đường bậc ba $y^2 = x^3 - x$. Trong đặc số khác 2 nó trơn, và Chương 3 chứng minh rằng không có các hàm hữu tỉ của một tham số nào liệt kê các điểm của nó.
+- Đường bậc ba $y^2 = x^3 - x$. Trong đặc số khác 2 nó trơn, và Chương 3 chứng minh rằng không có những hàm hữu tỉ theo một tham số liệt kê được các điểm của nó.
 - Đường bậc ba xoắn, đường cong của các điểm $(t, t^2, t^3)$ trong không gian với một điểm ở vô cực.
 - Mặt nón $xz = y^2$, một mặt có một điểm kỳ dị.
 - Mặt bậc hai $xw = yz$ trong không gian xạ ảnh 3 chiều, mang hai họ đường thẳng.
@@ -101,7 +101,7 @@ Phần I, các Chương 1 đến 3, là về các đa tạp và các ánh xạ. 
 
 Phần II, các Chương 4 và 5, là về số chiều và tính trơn. Chương 4 tính số chiều theo nhiều cách, và chứng minh định lý về số chiều của các thớ. Chương 5 định nghĩa không gian tiếp xúc bằng đại số, và chứng minh rằng phần lớn các điểm của một đa tạp là trơn và một siêu phẳng tổng quát cắt một đa tạp xạ ảnh trơn theo một đa tạp trơn.
 
-Phần III, các Chương 6 đến 9, là về các đường cong. Chương 6 phân loại các điểm của một đường cong phẳng, và tìm các điểm uốn. Chương 7 đếm các điểm chung của hai đường cong phẳng và chứng minh định lý Bézout. Chương 8 hỏi một hàm trên một đường cong có thể có những không điểm và cực điểm nào, và chứng minh định lý Riemann-Roch. Chương 9 thay một điểm bằng tập các phương đi qua nó, và dùng điều này để loại bỏ các điểm kỳ dị của một đường cong.
+Phần III, các Chương 6 đến 9, là về các đường cong. Chương 6 phân loại các điểm của một đường cong phẳng, và tìm các điểm uốn (điểm mà tiếp tuyến gặp đường cong với bội lớn hơn 2). Chương 7 đếm các điểm chung của hai đường cong phẳng và chứng minh định lý Bézout. Chương 8 hỏi một hàm trên một đường cong có thể có những không điểm và cực điểm nào, và chứng minh định lý Riemann-Roch. Chương 9 thay một điểm bằng tập các phương đi qua nó, và dùng điều này để loại bỏ các điểm kỳ dị của một đường cong.
 
 Phần IV, các Chương 10 đến 12, là về các đường thẳng, các mặt và phép dán. Chương 10 làm cho tập mọi đường thẳng của không gian thành một đa tạp, và chứng minh rằng bốn đường thẳng tổng quát có đúng hai đường thẳng cắt cả bốn. Chương 11 chứng minh cột mốc. Sau đó chương cho thấy một mặt bậc ba trơn là mặt phẳng được nổ tại sáu điểm, và tìm nhóm các đối xứng của 27 đường thẳng, nhóm này có cấp 51840. Chương 12 định nghĩa các đa tạp không có không gian bao quanh, bằng phép dán, và kết thúc ở nơi lý thuyết lược đồ bắt đầu.
 
@@ -109,7 +109,7 @@ Phần IV, các Chương 10 đến 12, là về các đường thẳng, các m�
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng, và chương trình của @fig:g7-chapter-graph kiểm tra điều này theo từng mục.
 
-- Cột mốc: các Chương 1 và 2, các Mục 3.1 đến 3.7, 4.1 đến 4.7 và 5.1 đến 5.6, rồi các Mục 10.1 đến 10.5 và 11.1 đến 11.4.
+- Cột mốc: các Chương 1 và 2, các Mục 3.1 đến 3.7, 4.1 đến 4.7 và 5.1 đến 5.6. Sau đó đọc các Mục 10.1 đến 10.5 và 11.1 đến 11.4.
 - Lộ trình đến G13 Lược đồ: các Chương 1 đến 8, các Mục 9.1 đến 9.4, và Chương 12.
 - Lộ trình đến A11 Nhóm đại số: các Chương 1 đến 5 và các Mục 8.1, 8.2, 10.1 đến 10.4, 10.6 và 12.1 đến 12.7.
 - Lộ trình đến G29 Kỳ dị: các Chương 1 đến 9.

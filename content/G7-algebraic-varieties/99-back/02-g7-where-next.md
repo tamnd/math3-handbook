@@ -10,11 +10,11 @@ Chapter 12 described a variety as a space with functions, glued from affine piec
 
 ## A11 Algebraic Groups
 
-The groups $\mathrm{GL}_n$ and $\mathrm{SL}_n$ of Section 1.7 are varieties whose multiplication is a morphism. A11 studies all such groups. The flag varieties of Section 10.4 and the cells of Section 10.6 come back as quotients of a group and as its Bruhat cells. Its milestone is the classification of the split reductive groups by their root data. It needs A9 Lie Algebras and A10 Homological Algebra as well.
+The groups $\mathrm{GL}_n$ and $\mathrm{SL}_n$ of Section 1.7 are varieties whose multiplication is a morphism. A11 studies the affine varieties with such a multiplication. The flag varieties of Section 10.4 and the cells of Section 10.6 come back as quotients of a group and as its Bruhat cells. Its milestone is the classification of the split reductive groups by their root data. It needs A9 Lie Algebras and A10 Homological Algebra as well.
 
 ## G29 Singularities and G23 Stacks and Moduli
 
-Section 6.5 sorted the double points of plane curves into the types $A_1$, $A_2$, $A_3$ and so on, and Section 9.4 resolved them by blowing up. G29 continues the list. Its milestone is Arnold's theorem that the simple singularities of functions are $A_k$, $D_k$, $E_6$, $E_7$ and $E_8$, where the letters are those of the root systems of A9. It needs G9 Differential Topology and N15 Several Complex Variables. The Grassmannian of Chapter 10 is a variety whose points are the lines of space. G23 studies such spaces for curves and other objects, and treats resolution in higher dimension. It needs G14 Cohomology of Schemes and A11.
+Section 6.5 sorted the double points of plane curves into the types $A_1$, $A_2$, $A_3$ and so on, and Section 9.4 resolved them by blowing up. G29 continues the list, and it treats the resolution of singularities in higher dimension, in characteristic 0 and in outline. Its milestone is Arnold's theorem that the simple singularities of functions are $A_k$, $D_k$, $E_6$, $E_7$ and $E_8$, where the letters are those of the root systems of A9. It needs G9 Differential Topology and N15 Several Complex Variables. The Grassmannian of Chapter 10 is a variety whose points are the lines of space. G23 studies such spaces for curves and other objects. It needs G14 Cohomology of Schemes and A11.
 
 ## G6 Riemann Surfaces and T4 Elliptic Curves
 
@@ -22,7 +22,7 @@ Over $\mathbb{C}$ the smooth projective curves of Chapter 8 are the compact Riem
 
 ## A28 Tensor Rank
 
-The Segre and Veronese embeddings of Chapter 3 and the matrices of bounded rank of Section 4.6 are the first examples of A28. It asks how many simple terms a tensor needs, and uses the theorem on the dimension of fibres to answer this for a general tensor. Its milestone is the theorem of Alexander and Hirschowitz on sums of powers of linear forms. It needs A9 and D14 Computational Complexity.
+The Segre and Veronese embeddings of Chapter 3 and the matrices of bounded rank of Section 4.6 are the first examples of A28. It asks how many simple terms a tensor needs, and the theorem on the dimension of fibres gives a lower bound for a general tensor. Its milestone is the theorem of Alexander and Hirschowitz on sums of powers of linear forms. It needs A9 and D14 Computational Complexity.
 
 ## A30 Cluster Algebras
 
@@ -30,11 +30,11 @@ The Plücker coordinates of Section 10.2 satisfy relations with three terms, suc
 
 ## C32 Semidefinite Programming and Sums of Squares
 
-This book worked over algebraically closed fields, where a polynomial that is never zero is constant. Over $\mathbb{R}$ this is false, and the question which polynomials are never negative has its own theory. C32 writes such polynomials with sums of squares and finds them by optimization. Its milestone is Putinar's theorem with the convergence of the Lasserre hierarchy. It needs C7 Combinatorial Optimization and C17 Convex Analysis.
+This book worked over algebraically closed fields, where a polynomial that is never zero is constant. Over $\mathbb{R}$ this is false, and the question which polynomials are never negative has its own theory. C32 asks which of these polynomials are sums of squares, and finds the sums by optimization. Its milestone is Putinar's theorem with the convergence of the Lasserre hierarchy. It needs C7 Combinatorial Optimization and C17 Convex Analysis.
 
 ## F18 O-Minimality and Diophantine Geometry
 
-F18 asks which varieties contain many rational points. Its milestone is the counting theorem of Pila and Wilkie, with its use for products of modular curves. It uses the varieties and the dimension theory of Chapters 1 to 4. It needs F8 Model Theory and T7 Modular Forms.
+F18 counts the rational points of sets that are defined with real functions such as the exponential function. It shows that such a set has few rational points outside its algebraic pieces. Its milestone is the counting theorem of Pila and Wilkie, with its use for products of modular curves. It uses the varieties and the dimension theory of Chapters 1 to 4. It needs F8 Model Theory and T7 Modular Forms.
 
 ## Other books
 

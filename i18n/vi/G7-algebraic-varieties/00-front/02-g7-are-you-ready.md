@@ -1,7 +1,7 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/G7-algebraic-varieties/00-front/02-g7-are-you-ready.md
-source_hash: "81c34ac4"
+source_hash: "3c801ce8"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,4 +37,4 @@ Trong mọi câu hỏi, $k$ là một trường.
 
 13. Cho $k$ vô hạn, và gọi một tập con của $k$ là đóng khi nó hữu hạn hoặc bằng $k$. Đây có phải là một tôpô không? Khi đó $k$ có phải là một không gian Hausdorff không? Nó có liên thông không? Bao đóng của một tập con vô hạn là gì?
 14. Cho đặc số của $k$ khác 2. Tìm hạng của các dạng toàn phương $xz - y^2$ và $xy$ theo ba biến $x$, $y$, $z$. Dùng hạng để chứng minh rằng $xz - y^2$ không phải là tích của hai dạng tuyến tính.
-15. Một mặt phẳng trong $k^4$ được sinh bởi $(1, 0, 2, 3)$ và $(0, 1, 4, 5)$. Đánh số các tọa độ từ 0 đến 3, và cho $p_{ij}$ là định thức của các cột $i$ và $j$. Tính sáu số $p_{ij}$ với $i < j$, và kiểm tra rằng $p_{01}p_{23} - p_{02}p_{13} + p_{03}p_{12} = 0$. Các $p_{ij}$ thay đổi thế nào khi bạn chọn một cơ sở khác của mặt phẳng?
+15. Một mặt phẳng trong $k^4$ được sinh bởi $(1, 0, 2, 3)$ và $(0, 1, 4, 5)$. Viết hai vectơ thành các hàng của một ma trận $2 \times 4$, đánh số các cột từ 0 đến 3, và cho $p_{ij}$ là định thức của các cột $i$ và $j$. Tính sáu số $p_{ij}$ với $i < j$, và kiểm tra rằng $p_{01}p_{23} - p_{02}p_{13} + p_{03}p_{12} = 0$. Các $p_{ij}$ thay đổi thế nào khi bạn chọn một cơ sở khác của mặt phẳng?

@@ -2,11 +2,11 @@
 title: How to use this book
 ---
 
-The equation $x^3 + y^3 + z^3 + 1 = 0$ defines a surface in space. The surface is curved, but it contains straight lines. Put $y = -x$ and $z = -1$. Then the left side is $x^3 - x^3 - 1 + 1 = 0$ for every $x$, so all points $(t, -t, -1)$ lie on the surface, and they form a line. The variables can be paired in two other ways, and this gives two more lines. Over the real numbers there are no others.
+The equation $x^3 + y^3 + z^3 + 1 = 0$ defines a surface in space. The surface is curved, but it contains straight lines. Put $y = -x$ and $z = -1$. Then the left side is $x^3 - x^3 - 1 + 1 = 0$ for every $x$, so all points $(t, -t, -1)$ lie on the surface, and they form a line. The four terms can be paired in two other ways, and this gives two more lines. Over the real numbers there are no others.
 
-Over the complex numbers there are more. Let $\omega$ and $\omega'$ be cube roots of 1. Then $y = -\omega x$, $z = -\omega'$ is again a line on the surface. There are nine choices of $\omega$ and $\omega'$ and three ways to pair the variables, so the surface has 27 lines. Now change the coefficients of the equation a little. The surface bends and the lines move, but in projective space their number is again exactly 27. In 1849 Cayley and Salmon proved that every smooth cubic surface has exactly 27 lines, whatever its equation is.
+Over the complex numbers there are more. Let $\omega$ and $\omega'$ be cube roots of 1. Then $y = -\omega x$, $z = -\omega'$ is again a line on the surface. There are nine choices of $\omega$ and $\omega'$ and three ways to pair the terms, so the surface has 27 lines. Now change the coefficients of the equation a little. The surface bends and the lines move, but in projective space their number is again exactly 27. In 1849 Cayley and Salmon proved that every smooth cubic surface has exactly 27 lines, whatever its equation is.
 
-To prove this you must know what "smooth" means when there is no limit and no derivative, only algebra. You must add the points at infinity, and treat all lines of space as the points of one new variety. You must also know the dimension of a set of solutions before you know the solutions. This book builds these tools and proves the theorem in Chapter 11. @fig:g7-chapter-graph shows the twelve chapters of the book in four parts and how they depend on each other.
+To prove this you must know what "smooth" means when there are no limits, only algebra. You must add the points at infinity, and treat all lines of space as the points of one new variety. You must also know the dimension of a set of solutions before you know the solutions. This book builds these tools and proves the theorem in Chapter 11. @fig:g7-chapter-graph shows the twelve chapters of the book in four parts and how they depend on each other.
 
 ::: figure fig:g7-chapter-graph {fig=g7-front-chapter-graph width=0.95}
 The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 5, 10 and 11 hold the proof of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses every chapter from which a path of arrows reaches it, so Chapter 12 uses Chapters 1 to 8. A chapter often uses only a few sections of a chapter that it uses, and the reading paths below take this into account. Only the arrows that no other path of arrows gives are drawn.
@@ -14,9 +14,9 @@ The twelve chapters of this book, with short titles, in frames for the four part
 
 ## Why read it
 
-A system of polynomial equations has a set of solutions, and this set is a geometric object: a curve, a surface or something of higher dimension. Such a set is called a variety. Linear algebra answers every question about linear equations, but one equation of degree 3 in two unknowns can already be hard. Algebraic geometry asks for the shape of the whole set of solutions. How many pieces does it have? What is its dimension? Where is it smooth? Is there a formula that lists its points? Does it contain a line?
+A system of polynomial equations has a set of solutions, and this set is a geometric object: a set of points, a curve, a surface or something of higher dimension. Such a set is called a variety. Linear algebra answers every question about linear equations, but one equation of degree 3 in two unknowns can already be hard. Algebraic geometry asks for the shape of the whole set of solutions. How many pieces does it have? What is its dimension? Where is it smooth? Is there a formula that lists its points? Does it contain a line?
 
-The method is to study a variety through the functions on it. On an affine variety these functions form a ring, and A7 Commutative Algebra has proved strong theorems on such rings. This book turns the theorems into geometry. A prime ideal becomes a curve or a surface, a localization becomes a small piece of a variety, and the Krull dimension becomes the dimension that you see. No step needs limits, so the results hold over every algebraically closed field, also over the algebraic closure of a finite field.
+The method is to study a variety through the functions on it. On an affine variety these functions form a ring, and A7 Commutative Algebra has proved strong theorems on such rings. This book turns the theorems into geometry. A prime ideal becomes a curve or a surface, a localization becomes a small piece of a variety, and the Krull dimension becomes the dimension that you see. No step needs limits, so most results hold over every algebraically closed field, also over the algebraic closure of a finite field. A few need a condition on the characteristic, and the text states it.
 
 The milestone of the book is the theorem of Cayley and Salmon: every smooth cubic surface in complex projective 3-space contains exactly 27 lines. The proof uses the space of all lines, the theorem on the dimension of fibres and the smoothness of the surface, and it works over every algebraically closed field.
 
@@ -42,7 +42,7 @@ You do not need manifolds, sheaves, categories, complex analysis or projective g
 
 - From A7: its path to this book. This is Chapters 1 to 9, Sections 10.1 to 10.3, and Chapter 11. Read also Section 10.4 on Dedekind domains. These chapters give the prime spectrum, localization, integral extensions, the Nullstellensatz, Noether normalization, Krull's principal ideal theorem, Hilbert functions, discrete valuation rings and regular local rings.
 - From G1: Chapters 1 to 4 and Sections 5.1 and 5.2. They give topologies, continuous maps, subspaces and products, connected spaces, compact spaces and Hausdorff spaces.
-- From A5: Chapter 2 for the resultant, Chapter 4 for separable extensions and the primitive element theorem, and Chapter 11 for the transcendence degree and Lüroth's theorem.
+- From A5: Chapter 1 for the degree of an extension, Chapter 2 for the resultant, Chapter 4 for separable extensions and the primitive element theorem, and Chapter 11 for the transcendence degree and Lüroth's theorem.
 - From A4: Chapters 1 to 6 and 11. They give ideals and quotients, unique factorization in polynomial rings, and Hilbert's basis theorem with the first varieties.
 - From A2: Chapter 10 for quadratic forms, Chapter 11 for tensor products, and Sections 12.1 to 12.5 for exterior powers and the Plücker coordinates.
 - From A3: the actions of groups of Chapter 4, for Chapters 11 and 12.
@@ -97,15 +97,15 @@ Part I, Chapters 1 to 3, is about varieties and maps. Chapter 1 reads the Nullst
 
 Part II, Chapters 4 and 5, is about dimension and smoothness. Chapter 4 computes dimensions in several ways, and proves the theorem on the dimension of fibres. Chapter 5 defines the tangent space by algebra, and proves that most points of a variety are smooth and that a general hyperplane cuts a smooth projective variety in a smooth variety.
 
-Part III, Chapters 6 to 9, is about curves. Chapter 6 sorts the points of a plane curve, and finds the flexes. Chapter 7 counts the common points of two plane curves and proves Bézout's theorem. Chapter 8 asks which zeros and poles a function on a curve can have, and proves the Riemann-Roch theorem. Chapter 9 replaces a point by the set of directions through it, and uses this to remove the singular points of a curve.
+Part III, Chapters 6 to 9, is about curves. Chapter 6 sorts the points of a plane curve, and finds the flexes, the points where the tangent line meets the curve more than twice. Chapter 7 counts the common points of two plane curves and proves Bézout's theorem. Chapter 8 asks which zeros and poles a function on a curve can have, and proves the Riemann-Roch theorem. Chapter 9 replaces a point by the set of directions through it, and uses this to remove the singular points of a curve.
 
-Part IV, Chapters 10 to 12, is about lines, surfaces and gluing. Chapter 10 makes a variety of all lines of space, and proves that four general lines have exactly two common transversals. Chapter 11 proves the milestone. It then shows that a smooth cubic surface is the plane blown up at six points, and finds the group of symmetries of the 27 lines, which has order 51840. Chapter 12 defines varieties without a space around them, by gluing, and ends where the theory of schemes begins.
+Part IV, Chapters 10 to 12, is about lines, surfaces and gluing. Chapter 10 makes a variety of all lines of space, and proves that exactly two lines meet four general lines. Chapter 11 proves the milestone. It then shows that a smooth cubic surface is the plane blown up at six points, and finds the group of symmetries of the 27 lines, which has order 51840. Chapter 12 defines varieties without a space around them, by gluing, and ends where the theory of schemes begins.
 
 ## Reading paths
 
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:g7-chapter-graph checks this section by section.
 
-- The milestone: Chapters 1 and 2, Sections 3.1 to 3.7, 4.1 to 4.7 and 5.1 to 5.6, then Sections 10.1 to 10.5 and 11.1 to 11.4.
+- The milestone: Chapters 1 and 2, Sections 3.1 to 3.7, 4.1 to 4.7 and 5.1 to 5.6. After these, read Sections 10.1 to 10.5 and 11.1 to 11.4.
 - The path to G13 Schemes: Chapters 1 to 8, Sections 9.1 to 9.4, and Chapter 12.
 - The path to A11 Algebraic Groups: Chapters 1 to 5 and Sections 8.1, 8.2, 10.1 to 10.4, 10.6 and 12.1 to 12.7.
 - The path to G29 Singularities: Chapters 1 to 9.

@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G7-algebraic-varieties/99-back/02-g7-where-next.md
-source_hash: "98dda2f7"
+source_hash: "7dfa13df"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,11 @@ Chương 12 mô tả một đa tạp như một không gian với các hàm, đ�
 
 ## A11 Nhóm đại số
 
-Các nhóm $\mathrm{GL}_n$ và $\mathrm{SL}_n$ của Mục 1.7 là các đa tạp có phép nhân là một cấu xạ. A11 nghiên cứu mọi nhóm như vậy. Các đa tạp cờ của Mục 10.4 và các ô của Mục 10.6 trở lại như các thương của một nhóm và như các ô Bruhat của nó. Cột mốc của nó là phép phân loại các nhóm reductive tách theo dữ liệu nghiệm của chúng. Nó cũng cần A9 Đại số Lie và A10 Đại số đồng điều.
+Các nhóm $\mathrm{GL}_n$ và $\mathrm{SL}_n$ của Mục 1.7 là các đa tạp có phép nhân là một cấu xạ. A11 nghiên cứu các đa tạp affine có một phép nhân như vậy. Các đa tạp cờ của Mục 10.4 và các ô của Mục 10.6 trở lại như các thương của một nhóm và như các ô Bruhat của nó. Cột mốc của nó là phép phân loại các nhóm reductive tách theo dữ liệu nghiệm của chúng. Nó cũng cần A9 Đại số Lie và A10 Đại số đồng điều.
 
 ## G29 Kỳ dị và G23 Stack và moduli
 
-Mục 6.5 phân loại các điểm kép của đường cong phẳng thành các kiểu $A_1$, $A_2$, $A_3$ và cứ thế, và Mục 9.4 giải chúng bằng phép nổ. G29 tiếp tục danh sách này. Cột mốc của nó là định lý Arnold rằng các kỳ dị đơn của các hàm là $A_k$, $D_k$, $E_6$, $E_7$ và $E_8$, trong đó các chữ là tên các hệ nghiệm của A9. Nó cần G9 Tôpô vi phân và N15 Hàm nhiều biến phức. Đa tạp Grassmann của Chương 10 là một đa tạp có các điểm là các đường thẳng của không gian. G23 nghiên cứu các không gian như vậy cho các đường cong và các đối tượng khác, và trình bày phép giải kỳ dị trong số chiều cao hơn. Nó cần G14 Đối đồng điều của lược đồ và A11.
+Mục 6.5 phân loại các điểm kép của đường cong phẳng thành các kiểu $A_1$, $A_2$, $A_3$ và cứ thế, và Mục 9.4 giải chúng bằng phép nổ. G29 tiếp tục danh sách này, và trình bày sơ lược phép giải kỳ dị trong số chiều cao hơn, ở đặc số 0. Cột mốc của nó là định lý Arnold rằng các kỳ dị đơn của các hàm là $A_k$, $D_k$, $E_6$, $E_7$ và $E_8$, trong đó các chữ là tên các hệ nghiệm của A9. Nó cần G9 Tôpô vi phân và N15 Hàm nhiều biến phức. Đa tạp Grassmann của Chương 10 là một đa tạp có các điểm là các đường thẳng của không gian. G23 nghiên cứu các không gian như vậy cho các đường cong và các đối tượng khác. Nó cần G14 Đối đồng điều của lược đồ và A11.
 
 ## G6 Mặt Riemann và T4 Đường cong eliptic
 
@@ -26,7 +26,7 @@ Trên $\mathbb{C}$, các đường cong xạ ảnh trơn của Chương 8 là c�
 
 ## A28 Hạng tensor
 
-Các phép nhúng Segre và Veronese của Chương 3 và các ma trận có hạng bị chặn của Mục 4.6 là những ví dụ đầu tiên của A28. Nó hỏi một tensor cần bao nhiêu hạng tử đơn giản, và dùng định lý về số chiều của các thớ để trả lời câu hỏi này cho một tensor tổng quát. Cột mốc của nó là định lý Alexander và Hirschowitz về các tổng lũy thừa của các dạng tuyến tính. Nó cần A9 và D14 Độ phức tạp tính toán.
+Các phép nhúng Segre và Veronese của Chương 3 và các ma trận có hạng bị chặn của Mục 4.6 là những ví dụ đầu tiên của A28. Nó hỏi một tensor cần bao nhiêu hạng tử đơn giản, và định lý về số chiều của các thớ cho một chặn dưới đối với một tensor tổng quát. Cột mốc của nó là định lý Alexander và Hirschowitz về các tổng lũy thừa của các dạng tuyến tính. Nó cần A9 và D14 Độ phức tạp tính toán.
 
 ## A30 Đại số cụm
 
@@ -34,11 +34,11 @@ Các tọa độ Plücker của Mục 10.2 thỏa mãn các hệ thức có ba h
 
 ## C32 Quy hoạch nửa xác định và tổng bình phương
 
-Cuốn sách này làm việc trên các trường đóng đại số, nơi một đa thức không bao giờ bằng 0 là hằng. Trên $\mathbb{R}$ điều này sai, và câu hỏi những đa thức nào không bao giờ âm có lý thuyết riêng của nó. C32 viết các đa thức như vậy bằng các tổng bình phương và tìm chúng bằng tối ưu hóa. Cột mốc của nó là định lý Putinar cùng với sự hội tụ của hệ phân cấp Lasserre. Nó cần C7 Tối ưu tổ hợp và C17 Giải tích lồi.
+Cuốn sách này làm việc trên các trường đóng đại số, nơi một đa thức không bao giờ bằng 0 là hằng. Trên $\mathbb{R}$ điều này sai, và câu hỏi những đa thức nào không bao giờ âm có lý thuyết riêng của nó. C32 hỏi những đa thức nào trong số đó là tổng bình phương, và tìm các tổng này bằng tối ưu hóa. Cột mốc của nó là định lý Putinar cùng với sự hội tụ của hệ phân cấp Lasserre. Nó cần C7 Tối ưu tổ hợp và C17 Giải tích lồi.
 
 ## F18 Tính O-tối tiểu và hình học Diophantus
 
-F18 hỏi những đa tạp nào chứa nhiều điểm hữu tỉ. Cột mốc của nó là định lý đếm của Pila và Wilkie, cùng ứng dụng của nó cho các tích của các đường cong modula. Nó dùng các đa tạp và lý thuyết số chiều của các Chương 1 đến 4. Nó cần F8 Lý thuyết mô hình và T7 Dạng modula.
+F18 đếm các điểm hữu tỉ của những tập được định nghĩa bằng các hàm thực như hàm mũ. Nó cho thấy một tập như vậy có ít điểm hữu tỉ ở ngoài các mảnh đại số của nó. Cột mốc của nó là định lý đếm của Pila và Wilkie, cùng ứng dụng của nó cho các tích của các đường cong modula. Nó dùng các đa tạp và lý thuyết số chiều của các Chương 1 đến 4. Nó cần F8 Lý thuyết mô hình và T7 Dạng modula.
 
 ## Các sách khác
 
