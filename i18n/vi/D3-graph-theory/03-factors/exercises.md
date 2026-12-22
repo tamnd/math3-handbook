@@ -62,7 +62,7 @@ Cho $r \ge 3$ lẻ. Dựng một đồ thị $r$-chính quy, $(r - 2)$-liên th�
 :::
 
 ::: exercise exr:fctr-tutte-paper {level=4}
-Chứng minh chiều cần trong @thm:fctr-f-factor: cho $H$ là một $f$-nhân tử, và chứng minh rằng mỗi thành phần lẻ $C$ của $G - S - T$ có một cạnh của $H$ tới $S$ hoặc một cạnh của $G - H$ tới $T$. Sau đó đọc cách [@tutte1954] chứng minh chiều đủ từ cấu kiện.
+Chứng minh chiều cần trong @thm:fctr-f-factor: cho $H$ là một $f$-nhân tử, và chứng minh rằng mỗi thành phần lẻ $C$ của $G - S - T$ có một cạnh của $H$ tới $S$ hoặc một cạnh của $G - H$ tới $T$. Sau đó đọc cách [@tutte1954] chứng minh chiều đủ từ khối ghép.
 :::
 
 ::: exercise exr:fctr-sumner-square {level=4}

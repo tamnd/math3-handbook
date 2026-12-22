@@ -14,7 +14,7 @@ Chương 1 đến 8 đã đếm bằng song ánh, bằng bao hàm và loại tr�
 
 ## D3 Lý thuyết đồ thị
 
-Chương 9 đến 13 đã phát biểu năm định lý mà không có chứng minh đầy đủ. D3 chứng minh cả năm định lý. Định lý Tutte về cặp ghép hoàn hảo nằm trong Chương 2 của nó, định lý Brooks trong Chương 5 và định lý Vizing trong Chương 6. Định lý ma trận và cây nằm trong Chương 10, và định lý Kuratowski trong Chương 12. Trên đường đi, D3 chứng minh định lý Menger về các đường đi rời nhau, định lý Turán về các đồ thị không chứa đồ thị con đầy đủ, và định lý Thomassen rằng mọi đồ thị phẳng tô được màu từ các danh sách cỡ 5. D3 cũng đọc cấu trúc của một đồ thị từ các trị riêng của các ma trận của nó. D3 cần A1 cùng với cuốn sách này.
+Chương 9 đến 13 đã phát biểu năm định lý mà không có chứng minh đầy đủ. D3 chứng minh cả năm định lý. Định lý Tutte về cặp ghép hoàn hảo nằm trong Chương 2 của nó, định lý Brooks trong Chương 5 và định lý Vizing trong Chương 6. Định lý ma trận-cây nằm trong Chương 10, và định lý Kuratowski trong Chương 12. Trên đường đi, D3 chứng minh định lý Menger về các đường đi rời nhau, định lý Turán về các đồ thị không chứa đồ thị con đầy đủ, và định lý Thomassen rằng mọi đồ thị phẳng tô được màu từ các danh sách cỡ 5. D3 cũng đọc cấu trúc của một đồ thị từ các trị riêng của các ma trận của nó. D3 cần A1 cùng với cuốn sách này.
 
 ## D11 Tổ hợp Olympic
 

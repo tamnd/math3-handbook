@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-D1 đã chứng minh nguyên lý bao hàm và loại trừ bằng cách đếm xem công thức đếm mỗi phần tử bao nhiêu lần, và định lý nhị thức lo phần triệt tiêu (@thm:inclusion-exclusion). Ở cuối chứng minh, D1 nhận xét rằng một cách ghép cặp các tập có thể thay cho định lý nhị thức. Mục này biến nhận xét đó thành một phép đối hợp đổi dấu duy nhất trên một tập có dấu duy nhất. Rồi cũng phép đối hợp đó đếm các hoán vị không điểm cố định và các toàn ánh, và chứng minh đẳng thức nằm sau phép nghịch đảo nhị thức.
+D1 đã chứng minh nguyên lý bao hàm và loại trừ bằng cách đếm xem công thức đếm mỗi phần tử bao nhiêu lần, và định lý nhị thức lo phần triệt tiêu (@thm:inclusion-exclusion). Ở cuối chứng minh, D1 nhận xét rằng một cách ghép cặp các tập có thể thay cho định lý nhị thức. Mục này biến nhận xét đó thành một phép đối hợp đổi dấu duy nhất trên một tập có dấu duy nhất. Rồi cũng phép đối hợp đó đếm các hoán vị không điểm bất động và các toàn ánh, và chứng minh đẳng thức nằm sau phép nghịch đảo nhị thức.
 
 ## Một tập có dấu cho cả công thức
 
@@ -35,12 +35,12 @@ Các cặp $(x, T)$ cho một phần tử $x$, vẽ thành các tập con $T$ c�
 Hãy so sánh chứng minh này với chứng minh của D1. D1 lấy tổng theo $x$ trước và tính mỗi tổng bên trong $\sum_{T \subseteq P(x)} (-1)^{\lvert T \rvert} = (1 - 1)^{\lvert P(x) \rvert}$. Phép đối hợp làm việc trên toàn bộ $\Omega$ cùng một lúc, và nó không cần tính toán gì. Nó cũng cho dạng [có trọng]{.idx} mà không tốn công. Gán cho mỗi $x$ một trọng số $w(x)$ và cho mỗi cặp $(x, T)$ trọng số $w(x)$. Phép đối hợp giữ nguyên $x$, nên nó giữ nguyên trọng số, và
 $$ \sum_{x \in U,\ P(x) = \varnothing} y^{w(x)} = \sum_{J \subseteq [n]} (-1)^{\lvert J \rvert} \sum_{x \in A_J} y^{w(x)} . $$ {#eq:invol-weighted-ie}
 
-## Lại nói về hoán vị không điểm cố định và toàn ánh
+## Lại nói về hoán vị không điểm bất động và toàn ánh
 
-Trong phần lớn các ứng dụng, chính các phần tử $x$ là những cấu trúc, và $T$ là một tập các vị trí được đánh dấu, nơi cấu trúc là xấu. Một [[derangement|hoán vị không điểm cố định]] của $[n]$ là một hoán vị không có điểm bất động nào. Số $D_n$ của chúng được cho bởi @eq:ie-derangements.
+Trong phần lớn các ứng dụng, chính các phần tử $x$ là những cấu trúc, và $T$ là một tập các vị trí được đánh dấu, nơi cấu trúc là xấu. Một [[derangement|hoán vị không điểm bất động]] của $[n]$ là một hoán vị không có điểm bất động nào. Số $D_n$ của chúng được cho bởi @eq:ie-derangements.
 
-::: proposition prop:invol-derangement-involution (Hoán vị không điểm cố định bằng một phép đối hợp)
-Cho $\Omega_n$ là tập các cặp $(\sigma, T)$ trong đó $\sigma$ là một hoán vị của $[n]$ và $T$ là một tập các điểm bất động của $\sigma$, với dấu $(-1)^{\lvert T \rvert}$. Bật tắt điểm bất động nhỏ nhất của $\sigma$ trong $T$ là một phép đối hợp đổi dấu, có các điểm bất động là các cặp $(\sigma, \varnothing)$ với $\sigma$ là một hoán vị không điểm cố định. Vậy
+::: proposition prop:invol-derangement-involution (Hoán vị không điểm bất động bằng một phép đối hợp)
+Cho $\Omega_n$ là tập các cặp $(\sigma, T)$ trong đó $\sigma$ là một hoán vị của $[n]$ và $T$ là một tập các điểm bất động của $\sigma$, với dấu $(-1)^{\lvert T \rvert}$. Bật tắt điểm bất động nhỏ nhất của $\sigma$ trong $T$ là một phép đối hợp đổi dấu, có các điểm bất động là các cặp $(\sigma, \varnothing)$ với $\sigma$ là một hoán vị không điểm bất động. Vậy
 $$ D_n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)! . $$
 :::
 
@@ -51,7 +51,7 @@ $$ D_n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)! . $$
 ::: lean prop:invol-derangement-involution
 :::
 
-Với $n = 3$ tổng có dấu là $6 - 3 \cdot 2 + 3 \cdot 1 - 1 = 2$, và hai hoán vị không điểm cố định là $231$ và $312$. Trong 16 cặp của $\Omega_3$, phép đối hợp ghép 14 cặp thành bảy đôi. Chẳng hạn, phép đồng nhất có các điểm bất động $1, 2, 3$, và phép đối hợp ghép $(123, T)$ với $(123, T \triangle \{1\})$ với mỗi $T$.
+Với $n = 3$ tổng có dấu là $6 - 3 \cdot 2 + 3 \cdot 1 - 1 = 2$, và hai hoán vị không điểm bất động là $231$ và $312$. Trong 16 cặp của $\Omega_3$, phép đối hợp ghép 14 cặp thành bảy đôi. Chẳng hạn, phép đồng nhất có các điểm bất động $1, 2, 3$, và phép đối hợp ghép $(123, T)$ với $(123, T \triangle \{1\})$ với mỗi $T$.
 
 [[surjection-count|Toàn ánh]] cũng được xử lý theo cách đó. Cho $\Omega$ là tập các cặp $(f, T)$ trong đó $f: [n] \to [k]$ là một ánh xạ và $T$ là một tập các giá trị mà $f$ bỏ sót. Bật tắt giá trị bị bỏ sót nhỏ nhất là một phép đối hợp đổi dấu có các điểm bất động là các toàn ánh. Có $\binom{k}{j}(k - j)^n$ cặp với $\lvert T \rvert = j$, và điều này cho @eq:ie-surjections.
 
@@ -65,7 +65,7 @@ $$ \sum_{k=m}^{n} (-1)^{k - m} \binom{n}{k} \binom{k}{m} = [m = n] , $$ {#eq:inv
 trong đó $[m = n]$ bằng 1 nếu $m = n$ và bằng 0 trong các trường hợp khác. Vế trái là tổng có dấu của các cặp $(K, M)$ với $M \subseteq K \subseteq [n]$ và $\lvert M \rvert = m$, với dấu $(-1)^{\lvert K \rvert - m}$. Nếu $M \neq [n]$, gọi $i$ là phần tử nhỏ nhất của $[n] \setminus M$ và bật tắt $i$ trong $K$. Tập $M$ không đổi, nên $i$ không đổi, và dấu bị đảo. Điểm bất động duy nhất có thể có là $K = M = [n]$, và nó tồn tại đúng khi $m = n$.
 :::
 
-Ở dạng ma trận, @eq:invol-binomial-inverse nói rằng các ma trận tam giác dưới $\bigl(\binom{n}{k}\bigr)$ và $\bigl((-1)^{n-k}\binom{n}{k}\bigr)$, với các hàng và cột $0, 1, \dots, N$, là nghịch đảo của nhau. Vậy nếu $b_n = \sum_k \binom{n}{k} a_k$ với mọi $n$, thì $a_n = \sum_k (-1)^{n-k} \binom{n}{k} b_k$. Đây là [phép nghịch đảo nhị thức]{.idx}. Chẳng hạn, $n! = \sum_k \binom{n}{k} D_k$, vì một hoán vị là một tập các điểm bất động cùng một hoán vị không điểm cố định của phần còn lại. Phép nghịch đảo nhị thức biến đẳng thức này thành lại công thức của @prop:invol-derangement-involution. Chương 9 mở rộng phép nghịch đảo này từ các tập con của $[n]$ sang mọi tập sắp thứ tự bộ phận hữu hạn.
+Ở dạng ma trận, @eq:invol-binomial-inverse nói rằng các ma trận tam giác dưới $\bigl(\binom{n}{k}\bigr)$ và $\bigl((-1)^{n-k}\binom{n}{k}\bigr)$, với các hàng và cột $0, 1, \dots, N$, là nghịch đảo của nhau. Vậy nếu $b_n = \sum_k \binom{n}{k} a_k$ với mọi $n$, thì $a_n = \sum_k (-1)^{n-k} \binom{n}{k} b_k$. Đây là [phép nghịch đảo nhị thức]{.idx}. Chẳng hạn, $n! = \sum_k \binom{n}{k} D_k$, vì một hoán vị là một tập các điểm bất động cùng một hoán vị không điểm bất động của phần còn lại. Phép nghịch đảo nhị thức biến đẳng thức này thành lại công thức của @prop:invol-derangement-involution. Chương 9 mở rộng phép nghịch đảo này từ các tập con của $[n]$ sang mọi tập sắp thứ tự bộ phận hữu hạn.
 
 ::: check chk:invol-inclusion-exclusion
 1. Liệt kê các cặp $(\sigma, T)$ của $\Omega_3$ với $\sigma = 132$, và tìm đối tác của mỗi cặp dưới phép đối hợp của @prop:invol-derangement-involution.

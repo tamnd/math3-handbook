@@ -57,11 +57,11 @@ Tính mỗi tổng sau mà không cộng lần lượt từng số hạng.
 :::
 
 ::: exercise exr:bin-chains {level=2}
-Một xích cực đại các tập con của $[n]$ là một dãy $\varnothing = S_0 \subset S_1 \subset \dots \subset S_n = [n]$ với $\lvert S_i \rvert = i$. Trong @fig:subset-layers, nó là một đường đi dọc theo các cạnh từ góc dưới cùng tới góc trên cùng.
+Một xích tối đại các tập con của $[n]$ là một dãy $\varnothing = S_0 \subset S_1 \subset \dots \subset S_n = [n]$ với $\lvert S_i \rvert = i$. Trong @fig:subset-layers, nó là một đường đi dọc theo các cạnh từ góc dưới cùng tới góc trên cùng.
 
-1. Chứng minh rằng $[n]$ có $n!$ xích cực đại.
-2. Cho $S$ là một tập con $k$ phần tử của $[n]$. Chứng minh rằng có đúng $k!\,(n-k)!$ xích cực đại đi qua $S$.
-3. Suy ra @eq:bin-factorial-formula thêm một lần nữa, bằng cách đếm theo hai cách các cặp (xích cực đại, tập con $k$ phần tử nằm trên xích đó).
+1. Chứng minh rằng $[n]$ có $n!$ xích tối đại.
+2. Cho $S$ là một tập con $k$ phần tử của $[n]$. Chứng minh rằng có đúng $k!\,(n-k)!$ xích tối đại đi qua $S$.
+3. Suy ra @eq:bin-factorial-formula thêm một lần nữa, bằng cách đếm theo hai cách các cặp (xích tối đại, tập con $k$ phần tử nằm trên xích đó).
 :::
 
 ::: exercise exr:bin-catalan-paths {level=2}

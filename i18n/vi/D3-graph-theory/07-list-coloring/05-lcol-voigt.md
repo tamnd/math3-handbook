@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 
-Định lý Thomassen cho các danh sách kích thước 5 với đồ thị phẳng, và định lý bốn màu cho 4 màu khi mọi danh sách bằng nhau. Liệu các danh sách kích thước 4 có đủ không? Năm 1993, Voigt đã chỉ ra rằng không [@voigt1993]. Ví dụ của bà có 238 đỉnh. Ta đưa ra một ví dụ nhỏ hơn, dựng từ một bộ phận theo kiểu của Gutner [@gutner1996].
+Định lý Thomassen cho các danh sách kích thước 5 với đồ thị phẳng, và định lý bốn màu cho 4 màu khi mọi danh sách bằng nhau. Liệu các danh sách kích thước 4 có đủ không? Năm 1993, Voigt đã chỉ ra rằng không [@voigt1993]. Ví dụ của bà có 238 đỉnh. Ta đưa ra một ví dụ nhỏ hơn, dựng từ một khối ghép theo kiểu của Gutner [@gutner1996].
 
 ## Một đồ thị phẳng không 4-chọn được
 
@@ -15,14 +15,14 @@ reviewed_by: ""
 Tồn tại một đồ thị phẳng không 4-chọn được.
 :::
 
-Chứng minh ghép nhiều bản sao của một đồ thị phẳng đã vẽ nhỏ, gọi là bộ phận. Bộ phận có hai đỉnh $u$ và $v$ trên mặt ngoài của nó, và nó không có cách tô màu nào khi $u$ và $v$ có hai màu cho trước. @fig:lcol-voigt cho thấy bộ phận đó.
+Chứng minh ghép nhiều bản sao của một đồ thị phẳng đã vẽ nhỏ, gọi là khối ghép. Khối ghép có hai đỉnh $u$ và $v$ trên mặt ngoài của nó, và nó không có cách tô màu nào khi $u$ và $v$ có hai màu cho trước. @fig:lcol-voigt cho thấy khối ghép đó.
 
 ::: figure fig:lcol-voigt {fig=d3-lcol-voigt width=0.9}
-Bộ phận cho các màu $a$ và $b$. Hai tam giác $x_1 x_2 x_3$ và $y_1 y_2 y_3$ được vẽ đậm. Mỗi đỉnh hiển thị danh sách của nó. Khi $u$ có màu $a$ và $v$ có màu $b$, đỉnh $w$ nhận 1 hoặc 2. Với $w = 1$, tam giác bên trái chỉ còn các màu 3 và 4, và với $w = 2$, tam giác bên phải chỉ còn 5 và 6.
+Khối ghép cho các màu $a$ và $b$. Hai tam giác $x_1 x_2 x_3$ và $y_1 y_2 y_3$ được vẽ đậm. Mỗi đỉnh hiển thị danh sách của nó. Khi $u$ có màu $a$ và $v$ có màu $b$, đỉnh $w$ nhận 1 hoặc 2. Với $w = 1$, tam giác bên trái chỉ còn các màu 3 và 4, và với $w = 2$, tam giác bên phải chỉ còn 5 và 6.
 :::
 
 ::: proof
-Cho $a$ và $b$ là hai màu không thuộc $\{1, \dots, 6\}$. Bộ phận $G_{a,b}$ có các đỉnh $u, v, w, x_1, x_2, x_3, y_1, y_2, y_3$ và các cạnh sau:
+Cho $a$ và $b$ là hai màu không thuộc $\{1, \dots, 6\}$. Khối ghép $G_{a,b}$ có các đỉnh $u, v, w, x_1, x_2, x_3, y_1, y_2, y_3$ và các cạnh sau:
 
 - các tam giác $x_1 x_2 x_3$ và $y_1 y_2 y_3$;
 - $w$ nối với $u$, $v$, $x_1$, $x_3$, $y_1$ và $y_3$;
@@ -35,16 +35,16 @@ và $L(y_i)$ là $L(x_i)$ với 1, 3, 4 được thay bằng 2, 5, 6.
 
 Ta chỉ ra rằng không có $L$-tô màu nào của $G_{a,b}$ cho $u$ màu $a$ và $v$ màu $b$. Đỉnh $w$ kề với $u$ và $v$, nên màu của nó là 1 hoặc 2. Cho nó là 1. Đỉnh $x_1$ kề với $u$ và $w$, nên nó không thể nhận $a$ hay 1. Đỉnh $x_2$ kề với $u$ và $v$, nên nó không thể nhận $a$ hay $b$. Đỉnh $x_3$ kề với $v$ và $w$, nên nó không thể nhận $b$ hay 1. Như vậy cả ba đỉnh của tam giác $x_1 x_2 x_3$ đều phải nhận màu từ $\{3, 4\}$, và điều này không thể. Nếu $w$ có màu 2, cùng lập luận đó đúng với tam giác $y_1 y_2 y_3$ và các màu 5 và 6.
 
-Bây giờ cho $P = \{7, 8, 9, 10\}$. Với mỗi cặp có thứ tự trong 12 cặp $(a, b)$ gồm hai màu khác nhau từ $P$, lấy một bản sao của $G_{a,b}$. Dán cả 12 bản sao tại $u$ và tại $v$, và thêm cạnh $uv$. Kết quả $H$ có $2 + 12 \cdot 7 = 86$ đỉnh. Nó là đồ thị phẳng: vẽ mỗi bản sao trong một miền riêng của nó giữa $u$ và $v$, các miền nằm cạnh nhau, và vẽ cạnh $uv$ trong một miền nữa. Cho $u$ và $v$ danh sách $P$, và cho các đỉnh khác của mỗi bản sao danh sách của chúng từ bộ phận.
+Bây giờ cho $P = \{7, 8, 9, 10\}$. Với mỗi cặp có thứ tự trong 12 cặp $(a, b)$ gồm hai màu khác nhau từ $P$, lấy một bản sao của $G_{a,b}$. Dán cả 12 bản sao tại $u$ và tại $v$, và thêm cạnh $uv$. Kết quả $H$ có $2 + 12 \cdot 7 = 86$ đỉnh. Nó là đồ thị phẳng: vẽ mỗi bản sao trong một miền riêng của nó giữa $u$ và $v$, các miền nằm cạnh nhau, và vẽ cạnh $uv$ trong một miền nữa. Cho $u$ và $v$ danh sách $P$, và cho các đỉnh khác của mỗi bản sao danh sách của chúng từ khối ghép.
 
 Mọi danh sách của $H$ có kích thước 4. Trong một $L$-tô màu của $H$, hai đỉnh kề nhau $u$ và $v$ nhận hai màu khác nhau $a$ và $b$ từ $P$. Khi đó bản sao của $G_{a,b}$ không có cách tô màu nào, như ta đã chỉ ra. Vậy $H$ không 4-chọn được.
 :::
 
-Một phép tìm kiếm trong `examples/D3/listcolor` xác nhận rằng bộ phận không có cách tô màu nào với $u = a$ và $v = b$, nhưng có một cách tô màu với $u = b$ và $v = a$. Vì vậy $H$ cần một bản sao cho mỗi cặp có thứ tự.
+Một phép tìm kiếm trong `examples/D3/listcolor` xác nhận rằng khối ghép không có cách tô màu nào với $u = a$ và $v = b$, nhưng có một cách tô màu với $u = b$ và $v = a$. Vì vậy $H$ cần một bản sao cho mỗi cặp có thứ tự.
 
 ## Các đồ thị không có tam giác
 
-Đồ thị $H$ có nhiều tam giác, và lập luận cần đến chúng: mỗi bộ phận kết thúc bằng một tam giác với hai màu. Các đồ thị phẳng không có tam giác có ít cạnh hơn, và chúng cần các danh sách ngắn hơn. Kratochvíl và Tuza đã ghi nhận cận sau [@kratochvil1994].
+Đồ thị $H$ có nhiều tam giác, và lập luận cần đến chúng: mỗi khối ghép kết thúc bằng một tam giác với hai màu. Các đồ thị phẳng không có tam giác có ít cạnh hơn, và chúng cần các danh sách ngắn hơn. Kratochvíl và Tuza đã ghi nhận cận sau [@kratochvil1994].
 
 ::: proposition prop:lcol-triangle-free (Các đồ thị phẳng không có tam giác) {lean="none: needs Euler's formula for plane graphs, which Mathlib does not have"}
 Mọi đồ thị phẳng không có tam giác đều 4-chọn được.
@@ -88,7 +88,7 @@ Cho $G$ là đồ thị phẳng và hai phía. Theo đoạn vừa rồi, chỉ c
 :::
 
 ::: check chk:lcol-voigt
-1. Trong bộ phận, cho $u$ màu $b$ và $v$ màu $a$. Hãy tìm một $L$-tô màu.
+1. Trong khối ghép, cho $u$ màu $b$ và $v$ màu $a$. Hãy tìm một $L$-tô màu.
 2. Vì sao đồ thị $H$ cần cạnh $uv$?
 3. Chứng minh rằng chu trình độ dài 4 có một định hướng với các bậc ra nhiều nhất là 1, và dùng định lý Alon-Tarsi để chỉ ra rằng nó 2-chọn được.
 :::

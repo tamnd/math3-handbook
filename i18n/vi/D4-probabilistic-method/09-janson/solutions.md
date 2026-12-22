@@ -22,8 +22,8 @@ reviewed_by: ""
 
 ::: answer chk:jsn-poisson
 1. Ta có $S_1 = 1$, $S_2 = 1/4$ và $\mathbb{P}(X = 0) = 1/4$. Với $t = 0$, @eq:jsn-bonferroni trở thành $1 - 1 \le 1/4 \le 1$.
-2. Chu trình $C_4$ cân bằng chặt, với $v = e = 4$ và $a_H = 8$. Vậy $p = c/n$ và $\lambda = c^4/8$, và $\lambda = 1$ khi $c = 8^{1/4} \approx 1.682$.
-3. Đồ thị $H$ đó không cân bằng chặt: $K_4$ của nó có mật độ $3/2 > 4/3$. Hai bản sao có chung $K_4$ cho $K_2 = K_4$, với $v_{K_2} = 4$ và $e_{K_2} = 6$, và độ thay đổi của $\varphi$ là $-4 + \frac34 \cdot 6 = \frac12 > 0$. Vậy $\varphi(F) < 0$ không còn đúng, và tổng $S''_2$ không nhất thiết dần tới $0$.
+2. Chu trình $C_4$ cân bằng ngặt, với $v = e = 4$ và $a_H = 8$. Vậy $p = c/n$ và $\lambda = c^4/8$, và $\lambda = 1$ khi $c = 8^{1/4} \approx 1.682$.
+3. Đồ thị $H$ đó không cân bằng ngặt: $K_4$ của nó có mật độ $3/2 > 4/3$. Hai bản sao có chung $K_4$ cho $K_2 = K_4$, với $v_{K_2} = 4$ và $e_{K_2} = 6$, và độ thay đổi của $\varphi$ là $-4 + \frac34 \cdot 6 = \frac12 > 0$. Vậy $\varphi(F) < 0$ không còn đúng, và tổng $S''_2$ không nhất thiết dần tới $0$.
 :::
 
 ::: answer chk:jsn-clique

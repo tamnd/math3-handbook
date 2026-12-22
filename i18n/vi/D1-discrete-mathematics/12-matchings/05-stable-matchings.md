@@ -10,7 +10,7 @@ Trong các bài toán cho tới giờ, một cạnh hoặc được phép hoặc
 
 ## Thứ tự ưu tiên và cặp chặn
 
-Có $n$ [người đề nghị]{.idx} và $n$ [người nhận]{.idx}. Mỗi người đề nghị có một danh sách mọi người nhận theo thứ tự ưu tiên chặt, người tốt nhất đứng đầu, và mỗi người nhận có một danh sách như vậy gồm mọi người đề nghị. Một cặp ghép ở đây là một cặp ghép hoàn hảo của $K_{n,n}$: mỗi người đề nghị nhận một người nhận, và mỗi người nhận nhận một người đề nghị.
+Có $n$ [người đề nghị]{.idx} và $n$ [người nhận]{.idx}. Mỗi người đề nghị có một danh sách mọi người nhận theo thứ tự ưu tiên ngặt, người tốt nhất đứng đầu, và mỗi người nhận có một danh sách như vậy gồm mọi người đề nghị. Một cặp ghép ở đây là một cặp ghép hoàn hảo của $K_{n,n}$: mỗi người đề nghị nhận một người nhận, và mỗi người nhận nhận một người đề nghị.
 
 Một cặp $(p, r)$ gồm một người đề nghị và một người nhận không phải là bạn ghép của nhau là một [cặp chặn]{.idx} của một cặp ghép nếu $p$ thích $r$ hơn bạn ghép của mình và $r$ thích $p$ hơn bạn ghép của mình.
 

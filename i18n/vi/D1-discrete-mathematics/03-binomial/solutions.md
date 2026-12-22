@@ -95,7 +95,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bin-chains
-1. Một xích cực đại thêm một phần tử ở mỗi bước. Bước đầu tiên có $n$ lựa chọn, bước tiếp theo có $n - 1$, và cứ thế, nên theo quy tắc nhân có $n!$ xích. Xích ứng với hoán vị liệt kê các phần tử theo thứ tự chúng được thêm vào.
+1. Một xích tối đại thêm một phần tử ở mỗi bước. Bước đầu tiên có $n$ lựa chọn, bước tiếp theo có $n - 1$, và cứ thế, nên theo quy tắc nhân có $n!$ xích. Xích ứng với hoán vị liệt kê các phần tử theo thứ tự chúng được thêm vào.
 2. Một xích đi qua $S$ thêm $k$ phần tử của $S$ trước, theo một trong $k!$ thứ tự, rồi thêm $n - k$ phần tử còn lại, theo một trong $(n-k)!$ thứ tự.
 3. Mỗi xích trong $n!$ xích có đúng một tập con $k$ phần tử nằm trên nó. Mỗi tập con $k$ phần tử trong $\binom{n}{k}$ tập nằm trên $k!\,(n-k)!$ xích. Vậy $n! = \binom{n}{k}\,k!\,(n-k)!$.
 :::

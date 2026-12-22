@@ -25,7 +25,7 @@ $$ X(\omega^*) \ge \mathbb{E} X . $$ {#eq:drnd-end}
 Tương tự, dạng làm cực tiểu cho $X(\omega^*) \le \mathbb{E} X$. Nếu $X$ đếm các biến cố xấu và $\mathbb{E} X < 1$, phương pháp kết thúc tại một điểm với $X = 0$. @fig:drnd-tree cho thấy phương pháp trên một công thức nhỏ.
 
 ::: figure fig:drnd-tree {fig=d4-drnd-tree width=1}
-Cây các phép gán bộ phận cho công thức có các mệnh đề $x_1 \lor x_2 \lor x_3$, $\neg x_1 \lor x_2$, $\neg x_2 \lor \neg x_3$ và $\neg x_1 \lor x_3$. Mỗi nút cho thấy trung bình có điều kiện của số $X$ các mệnh đề được thỏa, khi biết các giá trị trên đường đi từ gốc; nút con bên trái đặt biến tiếp theo bằng 1. Gốc có $\mathbb{E} X = 25/8$. Phương pháp đi theo đường đậm $x_1 = 0$, $x_2 = 1$, $x_3 = 0$, qua các trung bình $7/2$, $7/2$ và 4, và nó thỏa cả 4 mệnh đề.
+Cây các phép gán bộ phận cho công thức có các mệnh đề tuyển $x_1 \lor x_2 \lor x_3$, $\neg x_1 \lor x_2$, $\neg x_2 \lor \neg x_3$ và $\neg x_1 \lor x_3$. Mỗi nút cho thấy trung bình có điều kiện của số $X$ các mệnh đề tuyển được thỏa, khi biết các giá trị trên đường đi từ gốc; nút con bên trái đặt biến tiếp theo bằng 1. Gốc có $\mathbb{E} X = 25/8$. Phương pháp đi theo đường đậm $x_1 = 0$, $x_2 = 1$, $x_3 = 0$, qua các trung bình $7/2$, $7/2$ và 4, và nó thỏa cả 4 mệnh đề tuyển.
 :::
 
 Phương pháp tính nhiều nhất $\sum_j \lvert \Omega_j \rvert$ trung bình có điều kiện. Nếu mỗi trung bình tốn thời gian đa thức thì phương pháp cũng vậy. @fig:drnd-tree cho thấy nó như một lối đi xuống trong cây các phép gán bộ phận.
@@ -65,31 +65,31 @@ for v := 0; v < n; v++ {
 
 Phép kiểm thử chạy nó trên 1000 đồ thị ngẫu nhiên với ít hơn 30 đỉnh và kiểm tra rằng lát cắt có ít nhất $m/2$ cạnh.
 
-## Thỏa phần lớn các mệnh đề
+## Thỏa phần lớn các mệnh đề tuyển
 
-Như trong Chương 5, một công thức $k$-SAT có các biến Boole $x_1, \dots, x_n$ và các mệnh đề, mỗi mệnh đề là phép “hoặc” của $k$ literal trên $k$ biến khác nhau; một literal là $x_i$ hoặc $\neg x_i$. Một phép gán ngẫu nhiên đều vi phạm một mệnh đề với xác suất $2^{-k}$, nên trung bình nó thỏa $(1 - 2^{-k}) m$ mệnh đề.
+Như trong Chương 5, một công thức $k$-SAT có các biến Boole $x_1, \dots, x_n$ và các mệnh đề tuyển, mỗi mệnh đề tuyển là phép “hoặc” của $k$ literal trên $k$ biến khác nhau; một literal là $x_i$ hoặc $\neg x_i$. Một phép gán ngẫu nhiên đều vi phạm một mệnh đề tuyển với xác suất $2^{-k}$, nên trung bình nó thỏa $(1 - 2^{-k}) m$ mệnh đề tuyển.
 
-::: theorem thm:drnd-max-sat (Phần lớn các mệnh đề của một công thức) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
-Cho $k \ge 1$, và cho $\varphi$ là một công thức $k$-SAT với $n$ biến và $m$ mệnh đề. @alg:drnd-max-sat tìm một phép gán thỏa ít nhất $(1 - 2^{-k}) m$ mệnh đề của $\varphi$, trong thời gian $O(k n m)$.
+::: theorem thm:drnd-max-sat (Phần lớn các mệnh đề tuyển của một công thức) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
+Cho $k \ge 1$, và cho $\varphi$ là một công thức $k$-SAT với $n$ biến và $m$ mệnh đề tuyển. @alg:drnd-max-sat tìm một phép gán thỏa ít nhất $(1 - 2^{-k}) m$ mệnh đề tuyển của $\varphi$, trong thời gian $O(k n m)$.
 :::
 
-::: algorithm alg:drnd-max-sat (Phần lớn các mệnh đề bằng kỳ vọng có điều kiện)
+::: algorithm alg:drnd-max-sat (Phần lớn các mệnh đề tuyển bằng kỳ vọng có điều kiện)
 1. với $j = 1, \dots, n$: đặt $w_+ = w_- = 0$
-2. lấy mỗi mệnh đề $C$ có một literal trên $x_j$ và không có literal đúng nào trên $x_1, \dots, x_{j-1}$. Gọi $u$ là số literal của nó trên $x_{j+1}, \dots, x_n$. Cộng $2^{-u}$ vào $w_+$ nếu $C$ chứa $x_j$, và vào $w_-$ nếu $C$ chứa $\neg x_j$
+2. lấy mỗi mệnh đề tuyển $C$ có một literal trên $x_j$ và không có literal đúng nào trên $x_1, \dots, x_{j-1}$. Gọi $u$ là số literal của nó trên $x_{j+1}, \dots, x_n$. Cộng $2^{-u}$ vào $w_+$ nếu $C$ chứa $x_j$, và vào $w_-$ nếu $C$ chứa $\neg x_j$
 3. đặt $x_j$ đúng nếu $w_+ \ge w_-$, và sai trong trường hợp ngược lại
 4. trả về phép gán
 :::
 
 ::: proof
-Cho các giá trị là các bit cân đối độc lập, và gọi $X$ là số mệnh đề được thỏa. Cố định các giá trị của $x_1, \dots, x_j$. Một mệnh đề $C$ không có literal cố định nào đúng và có $u$ literal trên các biến tự do bị vi phạm đúng khi $u$ literal này đều sai. Do đó
+Cho các giá trị là các bit cân đối độc lập, và gọi $X$ là số mệnh đề tuyển được thỏa. Cố định các giá trị của $x_1, \dots, x_j$. Một mệnh đề tuyển $C$ không có literal cố định nào đúng và có $u$ literal trên các biến tự do bị vi phạm đúng khi $u$ literal này đều sai. Do đó
 $$ \mathbb{P}(C \text{ được thỏa} \mid x_1, \dots, x_j) = \begin{cases} 1 & \text{nếu một literal cố định của } C \text{ đúng,} \\ 0 & \text{nếu mọi literal của } C \text{ đều cố định và sai,} \\ 1 - 2^{-u} & \text{trong các trường hợp khác.} \end{cases} $$ {#eq:drnd-clause-mean}
-Trung bình có điều kiện của $X$ là tổng của các số này. Giá trị của $x_j$ chỉ làm thay đổi các số hạng của các mệnh đề ở bước 2. Lấy một mệnh đề $C$ như thế cùng với $u$ của nó. Khi literal của $x_j$ trong $C$ đúng, @eq:drnd-clause-mean cho 1, và khi nó sai, công thức cho $1 - 2^{-u}$. Vậy giá trị đúng cho một trung bình có điều kiện lớn hơn một lượng $w_+ - w_-$, và bước 3 chính là phương pháp. Theo @eq:drnd-end, phép gán thỏa ít nhất $(1 - 2^{-k}) m$ mệnh đề. Bước 2 đọc $km$ literal một lần cho mỗi $j$, nên thời gian là $O(knm)$.
+Trung bình có điều kiện của $X$ là tổng của các số này. Giá trị của $x_j$ chỉ làm thay đổi các số hạng của các mệnh đề tuyển ở bước 2. Lấy một mệnh đề tuyển $C$ như thế cùng với $u$ của nó. Khi literal của $x_j$ trong $C$ đúng, @eq:drnd-clause-mean cho 1, và khi nó sai, công thức cho $1 - 2^{-u}$. Vậy giá trị đúng cho một trung bình có điều kiện lớn hơn một lượng $w_+ - w_-$, và bước 3 chính là phương pháp. Theo @eq:drnd-end, phép gán thỏa ít nhất $(1 - 2^{-k}) m$ mệnh đề tuyển. Bước 2 đọc $km$ literal một lần cho mỗi $j$, nên thời gian là $O(knm)$.
 :::
 
-Nếu $m < 2^k$ thì $(1 - 2^{-k}) m > m - 1$, nên phép gán thỏa mọi mệnh đề. Với các mệnh đề có độ dài khác nhau, chứng minh cho ít nhất $\sum_C (1 - 2^{-\lvert C \rvert})$ mệnh đề được thỏa. Hàm `MaxSat` giữ các trọng số dưới dạng số nguyên, nhân với $2^L$ với $L$ là độ dài của mệnh đề dài nhất. @fig:drnd-maxsat cho thấy nó trên các công thức ngẫu nhiên.
+Nếu $m < 2^k$ thì $(1 - 2^{-k}) m > m - 1$, nên phép gán thỏa mọi mệnh đề tuyển. Với các mệnh đề tuyển có độ dài khác nhau, chứng minh cho ít nhất $\sum_C (1 - 2^{-\lvert C \rvert})$ mệnh đề tuyển được thỏa. Hàm `MaxSat` giữ các trọng số dưới dạng số nguyên, nhân với $2^L$ với $L$ là độ dài của mệnh đề tuyển dài nhất. @fig:drnd-maxsat cho thấy nó trên các công thức ngẫu nhiên.
 
 ::: figure fig:drnd-maxsat {fig=d4-drnd-maxsat width=1}
-Tỉ lệ các mệnh đề mà @alg:drnd-max-sat thỏa trong các công thức 3-SAT ngẫu nhiên với $n = 50$ biến và $m = 50r$ mệnh đề, với $r = 1, \dots, 10$. Mỗi mệnh đề có 3 biến ngẫu nhiên khác nhau, mỗi biến bị phủ định với xác suất $1/2$ (hạt giống 2026). Các chấm cho trung bình của 20 công thức và các thanh cho khoảng giá trị. Đường nét đứt là $7/8$, trung bình của một phép gán ngẫu nhiên. Cả 200 tỉ lệ đều nằm phía trên nó; tỉ lệ thấp nhất là $0.924$, tại $m = 500$.
+Tỉ lệ các mệnh đề tuyển mà @alg:drnd-max-sat thỏa trong các công thức 3-SAT ngẫu nhiên với $n = 50$ biến và $m = 50r$ mệnh đề tuyển, với $r = 1, \dots, 10$. Mỗi mệnh đề tuyển có 3 biến ngẫu nhiên khác nhau, mỗi biến bị phủ định với xác suất $1/2$ (hạt giống 2026). Các chấm cho trung bình của 20 công thức và các thanh cho khoảng giá trị. Đường nét đứt là $7/8$, trung bình của một phép gán ngẫu nhiên. Cả 200 tỉ lệ đều nằm phía trên nó; tỉ lệ thấp nhất là $0.924$, tại $m = 500$.
 :::
 
 Trong @fig:drnd-maxsat, tỉ lệ giảm dần về phía $7/8$ khi $m/n$ tăng, nhưng nó vẫn nằm cao hơn khá xa.
@@ -120,6 +120,6 @@ Trong @fig:drnd-ramsey, phép tô màu tốt hơn cận khá nhiều. Tuy vậy,
 
 ::: check chk:drnd-conditional
 1. Trong @fig:drnd-tree, kiểm tra rằng trung bình $25/8$ ở gốc là trung bình cộng của các trung bình $11/4$ và $7/2$ của hai nút con của nó.
-2. Một công thức 2-SAT có 3 mệnh đề. @alg:drnd-max-sat thỏa ít nhất bao nhiêu mệnh đề?
+2. Một công thức 2-SAT có 3 mệnh đề tuyển. @alg:drnd-max-sat thỏa ít nhất bao nhiêu mệnh đề tuyển?
 3. Trong @prop:drnd-ramsey-coloring với $k = 3$ và $n = 4$, cận là bao nhiêu, và thuật toán bảo đảm điều gì?
 :::

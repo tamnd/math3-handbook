@@ -25,7 +25,7 @@ Học xong cuốn sách, bạn có thể:
 - chứng minh một hàm của nhiều lựa chọn độc lập là tập trung, bằng martingale hoặc bằng bất đẳng thức Talagrand;
 - chứng minh các biến cố tăng tương quan dương, và chặn xác suất để không biến cố nào của một họ xảy ra bằng bất đẳng thức Janson;
 - tính số clique và sắc số của $G(n, 1/2)$ tới bậc nhất;
-- tô màu một họ tập hợp với độ chênh lệch thấp, và biến một cách dựng ngẫu nhiên thành một thuật toán tất định;
+- tô màu một họ tập hợp với độ lệch thấp, và biến một cách dựng ngẫu nhiên thành một thuật toán tất định;
 - đọc chứng minh đầy đủ của định lý Park và Pham, và dùng nó để tìm các ngưỡng sai khác không quá một thừa số lôgarit.
 
 ## Cuốn sách này dành cho ai
@@ -56,7 +56,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Trong số đó có hằng số 6 của Spencer ở Chương 10, giới hạn $2\sqrt{n}$ của dãy con tăng dài nhất ở Chương 7, và bất đẳng thức van den Berg-Kesten ở Chương 8. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ.
 
-Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib định nghĩa đồ thị ngẫu nhiên $G(V, p)$. Nó có các bất đẳng thức Harris và Kleitman, định lý bốn hàm, các bất đẳng thức FKG và Holley, và các bất đẳng thức Hoeffding và Azuma. Nó không có giải đấu, tính chất B, bổ đề địa phương, bất đẳng thức Janson hay Talagrand, ngưỡng hay độ chênh lệch, nên các kết quả này chưa có chứng minh Lean.
+Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib định nghĩa đồ thị ngẫu nhiên $G(V, p)$. Nó có các bất đẳng thức Harris và Kleitman, định lý bốn hàm, các bất đẳng thức FKG và Holley, và các bất đẳng thức Hoeffding và Azuma. Nó không có giải đấu, tính chất B, bổ đề địa phương, bất đẳng thức Janson hay Talagrand, ngưỡng hay độ lệch, nên các kết quả này chưa có chứng minh Lean.
 
 ## Cách đọc
 
@@ -78,7 +78,7 @@ Cuốn sách dùng ký hiệu của D1 cho đồ thị và của P1 và P3 cho x
 
 $G(n, p)$ là đồ thị ngẫu nhiên trên các đỉnh $1, \dots, n$ trong đó mỗi cặp đỉnh là một cạnh với xác suất $p$, độc lập với các cặp khác. $G(n, m)$ là một đồ thị được chọn đều từ các đồ thị trên các đỉnh này có $m$ cạnh. Một biến cố xảy ra với xác suất cao, viết tắt là whp, khi xác suất của nó dần tới 1 khi $n$ dần tới vô cùng. Với một tập hữu hạn $X$, $2^X$ là họ các tập con của nó, và $\mu_p$ là độ đo tích trên $2^X$. Dưới $\mu_p$, một tập con ngẫu nhiên chứa mỗi phần tử với xác suất $p$, độc lập với các phần tử khác.
 
-$\omega(G)$, $\alpha(G)$ và $\chi(G)$ là số clique, số độc lập và sắc số của một đồ thị $G$, và $\operatorname{ch}(G)$ là số chọn của nó. $\Delta(G)$ là bậc lớn nhất. Ở Chương 3 và 9, các biến cố $A_i$ đến từ một tập con ngẫu nhiên, và $\mu$ là tổng các xác suất của chúng. Ở đó $\Delta$ là tổng của $\mathbb{P}(A_i \cap A_j)$ trên các cặp có thứ tự $i \ne j$ gồm các biến cố phụ thuộc. Ngữ cảnh luôn cho biết đó là $\Delta$ nào. $\operatorname{disc}$ và $\operatorname{herdisc}$ là độ chênh lệch và độ chênh lệch di truyền của một họ tập hợp. Với một họ tăng $\mathcal{F}$, $p_c(\mathcal{F})$ là xác suất tới hạn của nó và $q(\mathcal{F})$ là ngưỡng kỳ vọng của nó. $\ell(\mathcal{F})$ là cỡ của một phần tử tối tiểu lớn nhất của $\mathcal{F}$.
+$\omega(G)$, $\alpha(G)$ và $\chi(G)$ là số clique, số độc lập và sắc số của một đồ thị $G$, và $\operatorname{ch}(G)$ là số chọn của nó. $\Delta(G)$ là bậc lớn nhất. Ở Chương 3 và 9, các biến cố $A_i$ đến từ một tập con ngẫu nhiên, và $\mu$ là tổng các xác suất của chúng. Ở đó $\Delta$ là tổng của $\mathbb{P}(A_i \cap A_j)$ trên các cặp có thứ tự $i \ne j$ gồm các biến cố phụ thuộc. Ngữ cảnh luôn cho biết đó là $\Delta$ nào. $\operatorname{disc}$ và $\operatorname{herdisc}$ là độ lệch và độ lệch di truyền của một họ tập hợp. Với một họ tăng $\mathcal{F}$, $p_c(\mathcal{F})$ là xác suất tới hạn của nó và $q(\mathcal{F})$ là ngưỡng kỳ vọng của nó. $\ell(\mathcal{F})$ là cỡ của một phần tử tối tiểu lớn nhất của $\mathcal{F}$.
 
 Một tham chiếu như “P3, Mệnh đề 10.21” chỉ đến một kết quả của P3. Ở đây đó là bất đẳng thức Azuma-Hoeffding.
 
@@ -86,7 +86,7 @@ Một tham chiếu như “P3, Mệnh đề 10.21” chỉ đến một kết qu
 
 Phần I, Chương 1 đến 3, là phương pháp kỳ vọng. Chương 1 chứng minh một đối tượng tồn tại từ một trung bình: giải đấu, tính chất B của siêu đồ thị, tô màu theo danh sách và tập không chứa tổng. Chương 2 xóa các phần xấu của một đối tượng ngẫu nhiên, cho số Ramsey, tập độc lập, tập thống trị, bổ đề giao cắt và mã. Chương 3 dùng phương sai để chỉ ra rằng một số đếm là dương, với ngưỡng của $K_4$ và hai giá trị của số clique của $G(n, 1/2)$. Phần II, Chương 4 đến 6, nói về đồ thị ngẫu nhiên và các phụ thuộc hiếm. Chương 4 dựng $G(n, p)$ và chứng minh các ngưỡng đầu tiên của nó: đồ thị con nhỏ, tính liên thông và thành phần khổng lồ. Chương 5 chứng minh bổ đề địa phương Lovász và thuật toán của Moser và Tardos. Chương 6 dùng chọn ngẫu nhiên phụ thuộc cho số Turán và số Ramsey của đồ thị hai phía.
 
-Phần III, Chương 7 đến 9, bàn về sự tập trung và tương quan. Chương 7 dùng martingale phơi bày và bất đẳng thức Talagrand để chỉ ra rằng một hàm của nhiều lựa chọn độc lập gần trung bình của nó. Chương 8 chứng minh các bất đẳng thức Harris và FKG và định lý bốn hàm. Chương 9 chứng minh bất đẳng thức Janson và tìm sắc số của $G(n, 1/2)$. Phần IV, Chương 10 đến 12, trình bày độ chênh lệch, thuật toán và ngưỡng. Chương 10 chứng minh định lý Spencer rằng $n$ tập trên $n$ điểm có độ chênh lệch $O(\sqrt{n})$. Chương 11 loại bỏ các bit ngẫu nhiên khỏi chứng minh bằng kỳ vọng có điều kiện và không gian mẫu nhỏ. Chương 12 chứng minh định lý Park và Pham, cùng các ứng dụng của nó cho chu trình Hamilton, cặp ghép hoàn hảo của siêu đồ thị và cây khung có bậc bị chặn, và kết thúc bằng hoa hướng dương.
+Phần III, Chương 7 đến 9, bàn về sự tập trung và tương quan. Chương 7 dùng martingale phơi bày và bất đẳng thức Talagrand để chỉ ra rằng một hàm của nhiều lựa chọn độc lập gần trung bình của nó. Chương 8 chứng minh các bất đẳng thức Harris và FKG và định lý bốn hàm. Chương 9 chứng minh bất đẳng thức Janson và tìm sắc số của $G(n, 1/2)$. Phần IV, Chương 10 đến 12, trình bày độ lệch, thuật toán và ngưỡng. Chương 10 chứng minh định lý Spencer rằng $n$ tập trên $n$ điểm có độ lệch $O(\sqrt{n})$. Chương 11 loại bỏ các bit ngẫu nhiên khỏi chứng minh bằng kỳ vọng có điều kiện và không gian mẫu nhỏ. Chương 12 chứng minh định lý Park và Pham, cùng các ứng dụng của nó cho chu trình Hamilton, cặp ghép hoàn hảo của siêu đồ thị và cây khung có bậc bị chặn, và kết thúc bằng hoa hướng dương.
 
 ## Các lộ trình đọc
 

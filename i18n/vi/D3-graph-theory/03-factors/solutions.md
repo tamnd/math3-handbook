@@ -106,7 +106,7 @@ Cho $R = V(G) \setminus (S \cup T)$, và cho $C$ là một thành phần của $
 $$ f(C) + e_G(C, T) \equiv e_H(C, S) + e_{G - H}(C, T) \pmod 2 . $$
 Vậy một thành phần lẻ có một cạnh của $H$ tới $S$ hoặc một cạnh của $G - H$ tới $T$. Cộng trên các thành phần lẻ:
 $$ q(S, T) \le e_H(S, R) + e_{G - H}(T, R) . $$
-Các đỉnh của $S$ có $f(S)$ cạnh của $H$, nên $e_H(S, R) \le f(S) - e_H(S, T)$. Một đỉnh $v \in T$ có $\deg_{G - S}(v)$ cạnh trong $G - S$, và $f(v) - e_H(v, S)$ cạnh trong số đó nằm trong $H$. Vậy $e_{G - H}(T, R) \le \sum_{v \in T} \deg_{G - S}(v) - f(T) + e_H(S, T)$. Tổng của hai cận chính là điều kiện. Bài báo của Tutte chứng minh chiều ngược lại từ cấu kiện: nó áp dụng định lý Tutte cho $G_f$, và một cách chọn tập cẩn thận trong $G_f$ cho các tập $S$ và $T$.
+Các đỉnh của $S$ có $f(S)$ cạnh của $H$, nên $e_H(S, R) \le f(S) - e_H(S, T)$. Một đỉnh $v \in T$ có $\deg_{G - S}(v)$ cạnh trong $G - S$, và $f(v) - e_H(v, S)$ cạnh trong số đó nằm trong $H$. Vậy $e_{G - H}(T, R) \le \sum_{v \in T} \deg_{G - S}(v) - f(T) + e_H(S, T)$. Tổng của hai cận chính là điều kiện. Bài báo của Tutte chứng minh chiều ngược lại từ khối ghép: nó áp dụng định lý Tutte cho $G_f$, và một cách chọn tập cẩn thận trong $G_f$ cho các tập $S$ và $T$.
 :::
 
 ::: solution exr:fctr-sumner-square

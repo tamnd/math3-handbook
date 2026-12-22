@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:drnd-conditional
 1. Ta có $(11/4 + 7/2)/2 = (11/4 + 14/4)/2 = 25/8$.
-2. Ít nhất $(1 - 1/4) \cdot 3 = 9/4$, nên ít nhất 3 mệnh đề, vì số đếm là một số nguyên. Vậy nó thỏa cả 3.
+2. Ít nhất $(1 - 1/4) \cdot 3 = 9/4$, nên ít nhất 3 mệnh đề tuyển, vì số đếm là một số nguyên. Vậy nó thỏa cả 3.
 3. Cận là $\binom{4}{3} 2^{1 - 3} = 1$. Thuật toán bảo đảm có nhiều nhất 1 tam giác đơn sắc.
 :::
 
@@ -57,7 +57,7 @@ Cho chu trình là $v_1 v_2 v_3 v_4 v_5$, với $m = 5$. Đỉnh $v_1$ sang phí
 :::
 
 ::: solution exr:drnd-sat-hand
-Với $x_1$, các mệnh đề $x_1 \lor x_2$ và $x_1 \lor \neg x_2$ cho $w_+ = 1/2 + 1/2 = 1$, và hai mệnh đề kia cho $w_- = 1$. Khi hòa, $x_1$ được đặt đúng. Khi đó mệnh đề thứ nhất và thứ ba được thỏa. Với $x_2$, mệnh đề $\neg x_1 \lor x_2$ có $u = 0$ và cho $w_+ = 1$, và $\neg x_1 \lor \neg x_2$ cho $w_- = 1$. Vậy $x_2$ đúng, và 3 mệnh đề được thỏa. Một phép gán $(a, b)$ làm đúng một trong bốn mệnh đề sai: mệnh đề có hai literal đều sai tại $(a, b)$. Vậy mọi phép gán thỏa đúng 3 mệnh đề, tức là $(1 - 2^{-2}) \cdot 4$.
+Với $x_1$, các mệnh đề tuyển $x_1 \lor x_2$ và $x_1 \lor \neg x_2$ cho $w_+ = 1/2 + 1/2 = 1$, và hai mệnh đề tuyển kia cho $w_- = 1$. Khi hòa, $x_1$ được đặt đúng. Khi đó mệnh đề tuyển thứ nhất và thứ ba được thỏa. Với $x_2$, mệnh đề tuyển $\neg x_1 \lor x_2$ có $u = 0$ và cho $w_+ = 1$, và $\neg x_1 \lor \neg x_2$ cho $w_- = 1$. Vậy $x_2$ đúng, và 3 mệnh đề tuyển được thỏa. Một phép gán $(a, b)$ làm đúng một trong bốn mệnh đề tuyển sai: mệnh đề tuyển có hai literal đều sai tại $(a, b)$. Vậy mọi phép gán thỏa đúng 3 mệnh đề tuyển, tức là $(1 - 2^{-2}) \cdot 4$.
 :::
 
 ::: solution exr:drnd-tic-tac-toe
@@ -142,7 +142,7 @@ Nước đi đầu tiên của Maker làm $\Phi$ tăng nhiều nhất $q \Phi_0$
 :::
 
 ::: solution exr:drnd-kwise-sat
-Một mệnh đề có 3 biến khác nhau. Giá trị của chúng độc lập và có phân phối đều, nên mệnh đề sai với xác suất $1/8$. Theo tính tuyến tính, số trung bình các mệnh đề được thỏa là $7m/8$, và có một điểm của không gian đạt được con số này. Gọi $b \ge 2$ là số nhỏ nhất có $2^b \ge n$, và cho các biến các bit $Y_S$ phân biệt của @exr:drnd-three-wise. Không gian có $2^{b+1}$ điểm, ít hơn $4n$ với $n \ge 3$ và bằng 8 trong trường hợp còn lại. Việc kiểm tra mọi điểm tốn thời gian $O(n (n \log n + m))$.
+Một mệnh đề tuyển có 3 biến khác nhau. Giá trị của chúng độc lập và có phân phối đều, nên mệnh đề tuyển sai với xác suất $1/8$. Theo tính tuyến tính, số trung bình các mệnh đề tuyển được thỏa là $7m/8$, và có một điểm của không gian đạt được con số này. Gọi $b \ge 2$ là số nhỏ nhất có $2^b \ge n$, và cho các biến các bit $Y_S$ phân biệt của @exr:drnd-three-wise. Không gian có $2^{b+1}$ điểm, ít hơn $4n$ với $n \ge 3$ và bằng 8 trong trường hợp còn lại. Việc kiểm tra mọi điểm tốn thời gian $O(n (n \log n + m))$.
 :::
 
 ::: solution exr:drnd-full-independence

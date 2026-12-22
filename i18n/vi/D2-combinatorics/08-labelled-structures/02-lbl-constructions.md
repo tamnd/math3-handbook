@@ -35,7 +35,7 @@ Một tích gán nhãn xác định $S$, là tập các nhãn của phần thứ
 ::: lean thm:lbl-product
 :::
 
-Tích có tính kết hợp sai khác đẳng cấu. Một tích của $k$ đối tượng chia các nhãn thành $k$ tập theo một thứ tự cố định, và tích của $k$ lớp có chuỗi $A_1(x) \cdots A_k(x)$. Tích với $\mathcal{U}$, lớp các bình, thêm một tập nhãn không mang cấu trúc nào. Chẳng hạn, một hoán vị là một hoán vị không điểm cố định của một tập nhãn nào đó cùng với một bình các điểm cố định, nên $\mathcal{P} \cong \mathcal{D} \star \mathcal{U}$. Đây là phương trình $1/(1 - x) = D(x) \exp x$ mà D1 đã dùng cho các hoán vị không điểm cố định.
+Tích có tính kết hợp sai khác đẳng cấu. Một tích của $k$ đối tượng chia các nhãn thành $k$ tập theo một thứ tự cố định, và tích của $k$ lớp có chuỗi $A_1(x) \cdots A_k(x)$. Tích với $\mathcal{U}$, lớp các bình, thêm một tập nhãn không mang cấu trúc nào. Chẳng hạn, một hoán vị là một hoán vị không điểm bất động của một tập nhãn nào đó cùng với một bình các điểm bất động, nên $\mathcal{P} \cong \mathcal{D} \star \mathcal{U}$. Đây là phương trình $1/(1 - x) = D(x) \exp x$ mà D1 đã dùng cho các hoán vị không điểm bất động.
 
 ## Dãy
 

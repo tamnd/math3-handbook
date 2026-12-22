@@ -10,7 +10,7 @@ reviewed_by: ""
 - Một tập có dấu gán cho mỗi phần tử dấu $1$ hay $-1$, và tổng có dấu của nó đếm các phần tử dương trừ đi các phần tử âm.
 - Một phép đối hợp thỏa mãn $\iota(\iota(a)) = a$. Nếu nó đổi dấu ở ngoài các điểm bất động, tổng có dấu bằng tổng có dấu trên các điểm bất động, và điều tương tự đúng với các trọng số mà phép đối hợp giữ nguyên.
 - Một phép đối hợp phải thay đổi phần tử tại một vị trí mà sự thay đổi không làm dịch chuyển: phép bật tắt $n$, hay phép bật tắt tính chất xấu nhỏ nhất.
-- Nguyên lý bao hàm và loại trừ là một phép đối hợp đổi dấu trên các cặp $(x, T)$ với $T \subseteq P(x)$. Nó đếm các hoán vị không điểm cố định và các toàn ánh, và chứng minh đẳng thức nằm sau phép nghịch đảo nhị thức.
+- Nguyên lý bao hàm và loại trừ là một phép đối hợp đổi dấu trên các cặp $(x, T)$ với $T \subseteq P(x)$. Nó đếm các hoán vị không điểm bất động và các toàn ánh, và chứng minh đẳng thức nằm sau phép nghịch đảo nhị thức.
 - Một định thức là một tổng có dấu trên các hoán vị. Phép đối hợp của Gessel đổi chỗ hai người chơi đầu tiên có điểm số bằng nhau trong một giải đấu, và nó chứng minh công thức định thức Vandermonde.
 - Nguyên lý đối hợp của Garsia và Milne biến hai phép đối hợp đổi dấu và một song ánh giữ nguyên dấu thành một song ánh giữa các tập điểm bất động.
 - Đường Dyck, cây phẳng, cây nhị phân, phép tam giác phân và phân hoạch không cắt nhau đều được đếm bởi $C_n$, và các ánh xạ tường minh nối chúng với nhau.

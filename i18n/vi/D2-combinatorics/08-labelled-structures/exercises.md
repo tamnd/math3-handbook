@@ -41,7 +41,7 @@ Gọi $a_n$ là số hoán vị của $[n]$ mà mọi chu trình đều có đ�
 :::
 
 ::: exercise exr:lbl-no-fixed-maps {level=2 lean=true}
-1. Đếm trực tiếp các ánh xạ của $[n]$ không có điểm cố định.
+1. Đếm trực tiếp các ánh xạ của $[n]$ không có điểm bất động.
 2. Chứng minh rằng chuỗi của chúng là $\exp(-T(x))/(1 - T(x))$, bằng cách bỏ các chu trình độ dài 1 trong @thm:lbl-mappings.
 3. Kiểm tra các hệ số của chuỗi này với $n \le 3$.
 :::
