@@ -126,6 +126,7 @@ Use the package `divisors`, or a program of your own, for $y^2 = x^5 - 1$.
 In Mathlib the divisor of a function $f \colon \mathbb{C} \to \mathbb{C}$ on a set $U$ is `MeromorphicOn.divisor f U`. Prove in Lean that the divisor of a constant is $0$, and that a constant factor $c \neq 0$ does not change the divisor. The theorems `MeromorphicOn.divisor_const` and `MeromorphicOn.divisor_const_smul` help.
 
 ```lean
+import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Meromorphic.Divisor
 
 open MeromorphicOn

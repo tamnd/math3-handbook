@@ -145,6 +145,7 @@ So $\operatorname{rank} B = 2$ and $l(D) \leq 1$. The constants lie in $L(D)$, s
 The two theorems are the two statements. The second one needs $c \neq 0$, since for $c = 0$ the product is the zero function, to which Mathlib gives the divisor $0$.
 
 ```lean
+import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Meromorphic.Divisor
 
 open MeromorphicOn

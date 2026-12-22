@@ -100,6 +100,25 @@ Output: the pairs $(i, j)$ for which the functions $x^i y^j$ form a basis of $L(
 In step 2 no pair is output for the odd $m < 2g + 1$. These are the $g$ numbers $1, 3, \dots, 2g - 1$, the gaps in the list of pole orders. The function `Basis` of the Go package `divisors` carries this out.
 
 ```go file=examples/G6/divisors/divisors.go region=basis
+// Monomial is the function x^I y^J on a surface y^2 = h(x).
+type Monomial struct{ I, J int }
+
+// Pole returns the order of the pole of m at oo when deg h = 2g + 1.
+func (m Monomial) Pole(g int) int { return 2*m.I + (2*g+1)*m.J }
+
+// Basis returns the functions x^i y^j that form a basis of L(n oo) on
+// y^2 = h(x) with deg h = 2g + 1, by increasing order of the pole.
+func Basis(g, n int) []Monomial {
+    var b []Monomial
+    for m := 0; m <= n; m++ {
+        if m%2 == 0 {
+            b = append(b, Monomial{m / 2, 0})
+        } else if m >= 2*g+1 {
+            b = append(b, Monomial{(m - 2*g - 1) / 2, 1})
+        }
+    }
+    return b
+}
 ```
 
 ## Zeros by the norm
