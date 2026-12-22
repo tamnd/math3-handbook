@@ -1,0 +1,11 @@
+key: myerssteenrod1939
+type: article
+authors: [S. B. Myers, N. E. Steenrod]
+title: The group of isometries of a Riemannian manifold
+journal: Annals of Mathematics
+volume: 40
+pages: 400-416
+year: 1939
+doi: 10.2307/1968928
+open: false
+note: Shows that a map that keeps the distances of a Riemannian manifold is differentiable, and that the group of these maps is a Lie group.
