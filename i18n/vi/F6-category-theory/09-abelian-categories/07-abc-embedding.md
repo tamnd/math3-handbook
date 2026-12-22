@@ -1,7 +1,7 @@
 ---
 title: Định lý nhúng
 source: content/F6-category-theory/09-abelian-categories/07-abc-embedding.md
-source_hash: "effd4b5d"
+source_hash: "5f7e70aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các chứng minh của @sec:abc-chase dùng các phần tử của môđun. M�
 
 ::: theorem thm:abc-freyd-mitchell (Định lý nhúng Freyd-Mitchell)
 Cho $\mathcal{A}$ là một phạm trù abel nhỏ. Khi đó có một vành $R$ và một hàm tử khớp [[fully-faithful-functor|đầy đủ và trung thành]] $F \colon \mathcal{A} \to \mathsf{Mod}_R$.
+:::
+
+::: lean thm:abc-freyd-mitchell
 :::
 
 Ta phát biểu định lý mà không chứng minh. **Định lý nhúng Freyd-Mitchell** cần nhiều công cụ hơn những gì chương này có. Một chứng minh nhúng $\mathcal{A}$ vào phạm trù đối $\mathcal{D}^{\mathrm{op}}$ của một phạm trù abel $\mathcal{D}$ có các tổng vô hạn và có một vật nội xạ $E$ phát hiện được các cấu xạ khác không. Khi đó $F$ là một hàm tử Hom $\operatorname{Hom}(G, -)$ trên $\mathcal{D}^{\mathrm{op}}$, trong đó $G$ là một tích các bản sao của $E$ trong $\mathcal{D}$, và $R$ đến từ vành các tự đồng cấu của $G$. Ba ví dụ sau cho thấy định lý khẳng định điều gì.

@@ -12,6 +12,9 @@ The proofs of @sec:abc-chase use elements of modules. An abelian category $\math
 Let $\mathcal{A}$ be a small abelian category. Then there are a ring $R$ and a [[fully-faithful-functor|fully faithful]] exact functor $F \colon \mathcal{A} \to \mathsf{Mod}_R$.
 :::
 
+::: lean thm:abc-freyd-mitchell
+:::
+
 We state the theorem without proof. The **Freyd-Mitchell embedding theorem** needs more tools than this chapter has. One proof embeds $\mathcal{A}$ in the opposite $\mathcal{D}^{\mathrm{op}}$ of an abelian category $\mathcal{D}$ with infinite sums and an injective object $E$ that detects nonzero morphisms. Then $F$ is a hom-functor $\operatorname{Hom}(G, -)$ on $\mathcal{D}^{\mathrm{op}}$, where $G$ is a product of copies of $E$ in $\mathcal{D}$, and $R$ comes from the ring of endomorphisms of $G$. Three instances show what the theorem asserts.
 
 1. *Finite abelian groups.* The inclusion of the finite abelian groups in $\mathsf{Ab} = \mathsf{Mod}_{\mathbb{Z}}$ is fully faithful and exact, since kernels and cokernels of finite groups are finite.

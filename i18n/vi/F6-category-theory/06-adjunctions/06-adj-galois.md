@@ -1,7 +1,7 @@
 ---
 title: Liên thông Galois
 source: content/F6-category-theory/06-adjunctions/06-adj-galois.md
-source_hash: "5114a6cb"
+source_hash: "ae4fe416"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các phép liên hợp giữa các tập sắp thứ tự bộ phận là các p
 Cho $P$ và $Q$ là các [[partial-order|tập sắp thứ tự bộ phận]]. Một **liên thông Galois** giữa $P$ và $Q$ là một cặp ánh xạ đơn điệu $f \colon P \to Q$ và $g \colon Q \to P$ sao cho
 $$ f(x) \le y \iff x \le g(y) $$ {#eq:adj-galois}
 với mọi $x \in P$ và $y \in Q$. Ta gọi $f$ là liên hợp dưới và $g$ là liên hợp trên. Một số sách dùng các ánh xạ $f$ và $g$ đảo ngược thứ tự, với $y \le f(x) \iff x \le g(y)$. Một cặp như vậy là một liên thông Galois giữa $P$ và tập sắp thứ tự đối $Q^{\mathrm{op}}$.
+:::
+
+::: lean def:adj-galois
 :::
 
 Một liên thông Galois là một phép liên hợp $f \dashv g$ giữa các phạm trù ứng với $P$ và $Q$. Đơn vị nói rằng $x \le g(f(x))$, và đối đơn vị nói rằng $f(g(y)) \le y$. Sau đây là ba ví dụ.
@@ -40,6 +43,9 @@ Cho $f \colon P \to Q$ và $g \colon Q \to P$ là một liên thông Galois, và
 4. Theo @eq:adj-galois, tập các $x$ với $f(x) \le y$ là tập các $x$ với $x \le g(y)$, và phần tử lớn nhất của nó là $g(y)$. Phát biểu thứ hai cũng vậy.
 :::
 
+::: lean prop:adj-galois-closure
+:::
+
 Theo phần 4, một ánh xạ đơn điệu có nhiều nhất một liên hợp trên và nhiều nhất một liên hợp dưới, và đó là @thm:adj-unique cho các tập sắp thứ tự bộ phận. Trong một tập sắp thứ tự bộ phận, một giới hạn là một cận dưới lớn nhất và một đối giới hạn là một cận trên nhỏ nhất. Vậy @thm:adj-preserves-limits nói rằng một liên hợp dưới bảo toàn mọi cận trên nhỏ nhất tồn tại, và một liên hợp trên bảo toàn mọi cận dưới lớn nhất. Chẳng hạn, $f^\ast$ bảo toàn hợp và giao, vì nó có liên hợp ở cả hai phía, còn $f_\ast$ bảo toàn hợp nhưng không nhất thiết bảo toàn giao. Với các dàn đầy đủ, mệnh đề đảo đúng, không cần điều kiện về kích thước.
 
 ::: proposition prop:adj-galois-meets (Liên hợp giữa các dàn đầy đủ)
@@ -49,6 +55,9 @@ $$ f(x) = \bigwedge \{ y \in Q : x \le g(y) \} . $$
 
 ::: proof
 Đặt $T_x = \{ y : x \le g(y) \}$. Vì $g$ bảo toàn cận dưới lớn nhất, $g(f(x)) = \bigwedge_{y \in T_x} g(y)$, và $x$ là một cận dưới của các phần tử này, nên $x \le g(f(x))$. Nếu $f(x) \le y$ thì $x \le g(f(x)) \le g(y)$. Nếu $x \le g(y)$ thì $y \in T_x$, nên $f(x) \le y$. Ánh xạ $f$ đơn điệu, vì $x \le x'$ cho $T_{x'} \subseteq T_x$.
+:::
+
+::: lean prop:adj-galois-meets
 :::
 
 Bao đóng của một không gian là một ví dụ. Các tập đóng của $X$ tạo thành một dàn đầy đủ, phép bao hàm $j$ bảo toàn giao, và công thức cho $\overline{A}$ là giao của các tập đóng chứa $A$. Khi đó @prop:adj-galois-closure cho hai trong các tiên đề Kuratowski của G1, @thm:tsp-closure-axioms, cụ thể là $A \subseteq \overline{A}$ và $\overline{\overline{A}} = \overline{A}$, và cả $\overline{A} \subseteq \overline{B}$ với $A \subseteq B$. Hai tiên đề còn lại đúng vì $\varnothing$ là tập đóng và hợp của hai tập đóng là tập đóng. Các phần tử đóng của $\mathcal{P}(X)$ là các tập đóng. @fig:adj-closure cho thấy điều này với một không gian có ba điểm.

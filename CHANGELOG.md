@@ -118,3 +118,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - D2 Chapters 1 to 12, D3 Chapters 1 to 12, N5 Chapters 1 to 13 and F6 Chapters 1 to 3 have their `::: lean` boxes, 123, 99, 187 and 66 in English and as many in Vietnamese, for the ties that math3-lean v0.2.19 and v0.2.20 add.
 - `EDITION` pins math3-lean v0.2.21 (commit `dccebd48f163a2d91bcadc7426668d3fda0657d9`), which adds C5 Chapters 7 to 10 and F6 Chapters 7 to 9 and ten more ties to F6 Chapters 4 to 6, and `lean/book.json` is the `book.json` of that release.
 - P1 has a `::: lean` box for each label that math3-lean ties, 191 new ones in English and as many in Vietnamese.
+- F6 Chapters 4 to 9 have their `::: lean` boxes, 122 in English and as many in Vietnamese.

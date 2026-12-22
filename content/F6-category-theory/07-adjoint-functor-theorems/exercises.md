@@ -96,6 +96,9 @@ example {C : Type u} [Category.{v} C] {D : Type u'} [Category.{v} D]
 Note that Mathlib writes `G.IsRightAdjoint` for the statement that $G$ has a left adjoint.
 :::
 
+::: lean exr:aft-lean
+:::
+
 ## Talk about it
 
 - The free group can be built from reduced words or by @thm:aft-general. Explain to a friend what each construction tells you that the other one does not.

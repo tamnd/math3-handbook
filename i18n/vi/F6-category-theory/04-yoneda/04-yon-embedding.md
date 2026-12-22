@@ -1,7 +1,7 @@
 ---
 title: Phép nhúng Yoneda
 source: content/F6-category-theory/04-yoneda/04-yon-embedding.md
-source_hash: "28bc97a3"
+source_hash: "8ddf57f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Một cấu xạ $h \colon X \to X'$ cho phép biến đổi tự nhiên $\opera
 Cho $\mathcal{C}$ nhỏ. **Phép nhúng Yoneda** là hàm tử $\mathsf{y} \colon \mathcal{C} \to [\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ với $\mathsf{y}(X) = \operatorname{Hom}(-, X)$ và $\mathsf{y}(h) = \operatorname{Hom}(-, h)$.
 :::
 
+::: lean def:yon-embedding
+:::
+
 ::: theorem thm:yon-embedding (Phép nhúng Yoneda đầy đủ và trung thành)
 Cho $\mathcal{C}$ nhỏ. Hàm tử $\mathsf{y}$ đầy đủ và trung thành: với mọi vật $X$ và $X'$, ánh xạ $h \mapsto \operatorname{Hom}(-, h)$ là một song ánh từ $\operatorname{Hom}(X, X')$ lên $\operatorname{Nat}(\operatorname{Hom}(-, X), \operatorname{Hom}(-, X'))$.
 :::
 
 ::: proof
 Theo @cor:yon-hom, mỗi phép biến đổi tự nhiên $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ là $\operatorname{Hom}(-, h)$ với đúng một $h \colon X \to X'$. Điều này nói rằng ánh xạ trên là toàn ánh và đơn ánh.
+:::
+
+::: lean thm:yon-embedding
 :::
 
 Vậy $\mathcal{C}$ tương đương với phạm trù con đầy của $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ gồm các tiền bó đẳng cấu với một $\operatorname{Hom}(-, X)$ nào đó, tức là các tiền bó biểu diễn được. Điều này suy ra từ @thm:eqv-criterion, vì $\mathsf{y}$ đầy đủ và trung thành và mỗi tiền bó như vậy đẳng cấu với một vật trong ảnh của nó. Sai khác một tương đương, một phạm trù nhỏ là một phạm trù con đầy của một phạm trù các hàm tử vào $\mathsf{Set}$, cũng như một nhóm là một nhóm các hoán vị.
@@ -42,6 +48,9 @@ Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương, và cho $X$ và $
 
 ::: proof
 Nếu $h$ là một đẳng cấu thì $\operatorname{Hom}(-, h^{-1})$ là một nghịch đảo của $\operatorname{Hom}(-, h)$. Ngược lại, cho $\alpha$ là một đẳng cấu tự nhiên với nghịch đảo $\beta$. Theo @cor:yon-hom, $\alpha = \operatorname{Hom}(-, h)$ và $\beta = \operatorname{Hom}(-, k)$ với các cấu xạ $h \colon X \to X'$ và $k \colon X' \to X$ nào đó. Khi đó $\operatorname{Hom}(-, k \circ h) = \beta \circ \alpha$ là phép biến đổi đồng nhất, tức là $\operatorname{Hom}(-, 1_X)$. Theo tính duy nhất trong @cor:yon-hom, $k \circ h = 1_X$. Tương tự, $h \circ k = 1_{X'}$.
+:::
+
+::: lean cor:yon-iso
 :::
 
 Vậy một vật được xác định sai khác một đẳng cấu bởi các cấu xạ đi vào nó, cùng với các hợp thành của chúng. Các cấu xạ đi ra từ nó cũng làm được như vậy, khi ta áp dụng @cor:yon-covariant theo cùng cách. Đây là dạng chính xác của câu nói ở đầu chương.

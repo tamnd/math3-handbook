@@ -12,6 +12,9 @@ In $\mathsf{Ab}$ the trivial group $0$ has exactly one homomorphism to each grou
 Let $\mathcal{C}$ be a category. A **zero object** of $\mathcal{C}$ is an object $0$ that is both initial and terminal. If $\mathcal{C}$ has a zero object $0$, then for objects $X$ and $Y$ the **zero morphism** $0_{X, Y} \colon X \to Y$ is the composite $X \to 0 \to Y$ of the unique morphism $X \to 0$ and the unique morphism $0 \to Y$.
 :::
 
+::: lean def:abc-zero
+:::
+
 We write $0$ for $0_{X, Y}$ when $X$ and $Y$ are clear. Two zero objects $0$ and $0'$ are isomorphic by a unique isomorphism $u \colon 0 \to 0'$, since both are initial. The composite $X \to 0' \to Y$ is $X \to 0 \xrightarrow{u} 0' \to Y$, because the morphisms into and out of $0'$ are unique. This is $X \to 0 \to Y$, so the zero morphism does not depend on the choice of the zero object. For morphisms $f \colon Y \to Z$ and $g \colon W \to X$,
 $$ f \circ 0_{X, Y} = 0_{X, Z} , \qquad 0_{X, Y} \circ g = 0_{W, Y} . $$
 Indeed $f \circ 0_{X, Y}$ is $X \to 0 \to Y \to Z$, and $0 \to Y \to Z$ is the unique morphism $0 \to Z$. The second equation is the dual. So a composite with a zero morphism on either side is a zero morphism.
