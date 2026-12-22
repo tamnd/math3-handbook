@@ -15,7 +15,7 @@ $$ H = \{ (x_1, \dots, x_{r_1+r_2}) \in \mathbb{R}^{r_1+r_2} : x_1 + \dots + x_{
 a real vector space of dimension $r = r_1 + r_2 - 1$. This is the reason for the number $r$.
 
 ::: pitfall pit:unth-factor (The factor 2)
-Some books take $\log\lvert\sigma_i(\alpha)\rvert$ without the factor $2$ at a complex embedding. Then the units go into another subspace, where the coordinates are added with the weights $e_i$. The regulator of @sec:unth-regulator would change by a power of $2$. In this book the factor is always there.
+Some books take $\log\lvert\sigma_i(\alpha)\rvert$ without the factor $2$ at a complex embedding. Then the units go into another subspace, where the coordinates are added with the weights $e_i$. A minor as in @sec:unth-regulator would then depend by a factor $2$ on the kind of the column that is left out. In this book the factor is always there.
 :::
 
 ::: example ex:unth-log-cubic (The unit $\sqrt[3]2 - 1$)
@@ -44,7 +44,7 @@ We already get the shape of the unit group. Choose units $\varepsilon_1, \dots, 
 $$ u = \zeta\,\varepsilon_1^{k_1}\cdots\varepsilon_s^{k_s}, \qquad \zeta \in \mu_K, \ k_1, \dots, k_s \in \mathbb{Z} , $$ {#eq:unth-form}
 with unique $\zeta$ and $k_i$. As Chapter 1 announced, $\mu_K$ is the finite part of the answer.
 
-For $r = 0$ the proposition is the whole story. Then $H = \{0\}$ and every unit is a root of unity. The condition $r_1 + r_2 = 1$ holds for $\mathbb{Q}$ and for the imaginary quadratic fields. By @eq:nfld-w-quadratic such a field has $2$ units, except $\mathbb{Q}(i)$ with $4$ and $\mathbb{Q}(\sqrt{-3})$ with $6$.
+For $r = 0$ the proposition is the whole story. Then $H = \{0\}$ and every unit is a root of unity. The condition $r_1 + r_2 = 1$ holds for $\mathbb{Q}$, with the units $\pm1$, and for the imaginary quadratic fields. By @eq:nfld-w-quadratic an imaginary quadratic field has $2$ units, except $\mathbb{Q}(i)$ with $4$ and $\mathbb{Q}(\sqrt{-3})$ with $6$.
 
 ::: check chk:unth-log
 1. Compute $\operatorname{Log}_K(\eta)$ for $K = \mathbb{Q}(\sqrt2)$ and $\eta = 1 + \sqrt2$. Draw $H$ and $\Lambda_K$ in the plane.

@@ -8,9 +8,11 @@ The case of real quadratic fields is Pell's equation, and T1 tells its long hist
 
 Kronecker's theorem on integers with all conjugates in the unit disc is from 1857 [@kronecker1857]. In this chapter it gives the kernel of the logarithms, and the quotient $u/\bar u$ in a CM field.
 
+The bound of @lem:unth-artin is from lectures of Emil Artin in 1956 and 1957 [@artin1959, pages 169-170].
+
 Remak asked for which fields the regulator controls the discriminant [@remak1952]. He found that exactly the CM fields must be excluded. His paper was submitted in 1938 and printed in 1952, after his death.
 
-The equation $x + y = 1$ in units goes back to Siegel [@siegel1921a] and, for finitely many primes in $\mathbb{Q}$, to Mahler [@mahler1933]. Evertse and Győry describe the later history, up to finitely generated domains and bounds that can be computed [@evertsegyory2013].
+The equation $x + y = 1$ in units goes back to Siegel [@siegel1921a] and, for finitely many primes in $\mathbb{Q}$, to Mahler [@mahler1933]. Parry's theorem of 1950 contains the case of $S$-units of a number field [@parry1950]. Evertse and Győry describe the later history, up to finitely generated domains and bounds that can be computed [@evertsegyory2013].
 
 ## Where it goes
 

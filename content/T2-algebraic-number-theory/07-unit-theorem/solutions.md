@@ -140,7 +140,7 @@ In a real quadratic field $u\sigma(u) = \pm1$. So $\operatorname{Log}_K(\sigma(u
 :::
 
 ::: solution exr:unth-zeta-8
-The number $\zeta = (1 + i)/\sqrt2$ is a primitive eighth root of unity, and $K = \mathbb{Q}(\zeta)$ with the minimal polynomial $x^4 + 1$. Let $w$ be the order of $\mu_K$. Then $8$ divides $w$ and $\varphi(w)$ divides $4$ (@prop:nfld-roots-of-unity), so $w = 8$. The norm of $\lambda = 1 - \zeta$ is the value $2$ of $x^4 + 1$ at $1$, and $\lambda/\bar\lambda = -\zeta = \zeta^5$.
+The number $\zeta = (1 + i)/\sqrt2$ is a primitive eighth root of unity, and $K = \mathbb{Q}(\zeta)$ with the minimal polynomial $x^4 + 1$. Let $w$ be the order of $\mu_K$. Then $8$ divides $w$, and the value $\varphi(w)$ of Euler's function divides $4$ (@prop:nfld-roots-of-unity), so $w = 8$. The norm of $\lambda = 1 - \zeta$ is the value $2$ of $x^4 + 1$ at $1$, and $\lambda/\bar\lambda = -\zeta = \zeta^5$.
 
 Suppose the index is $2$. By @prop:unth-cm there is a unit $u$ with $u/\bar u = \zeta^k$ and odd $k$. Then $\beta = u/\lambda$ has $\beta/\bar\beta = \zeta^{k-5}$ with an even exponent $k - 5 = 2j$. So $\gamma = \zeta^{-j}\beta$ satisfies $\gamma = \bar\gamma$, and $\gamma \in K^+ = \mathbb{Q}(\sqrt2)$. Hence $\operatorname{N}_{K/\mathbb{Q}}(\gamma) = \operatorname{N}_{K^+/\mathbb{Q}}(\gamma)^2$ is the square of a rational number. On the other hand norms from $K$ are positive, so $\operatorname{N}_{K/\mathbb{Q}}(\gamma) = 1/\operatorname{N}_{K/\mathbb{Q}}(\lambda) = \frac12$. This is not a square, a contradiction. So the index is $1$. By @eq:unth-cm-regulator with $m = 2$ we get $R_K = 2\log(1 + \sqrt2) = 1.762\ldots$.
 :::
@@ -168,7 +168,7 @@ Equality holds exactly when $y = 1$ and $\varepsilon' = -\varepsilon^{-1}$. Then
 :::
 
 ::: solution exr:unth-pure-table
-The search of @alg:unth-cubic gives the unit for every $m$ except $29$. With $\theta = \sqrt[3]m$ the results are as follows.
+The search of @alg:unth-cubic gives the unit for every $m$ except $23$ and $29$. For these two we found a unit in another way, and we check below that it is no power. With $\theta = \sqrt[3]m$ the results are as follows.
 
 | $m$ | $\varepsilon$ | $R_K$ |
 |---|---|---|
@@ -188,7 +188,7 @@ The search of @alg:unth-cubic gives the unit for every $m$ except $29$. With $\t
 | $20$ | $11 + 4\theta + \tfrac32\theta^2$ | $3.493\ldots$ |
 | $21$ | $1705 + 618\theta + 224\theta^2$ | $8.539\ldots$ |
 | $22$ | $793 + 283\theta + 101\theta^2$ | $7.774\ldots$ |
-| $23$ | $2166673601 + 761875860\theta + 267901370\theta^2$ | $22.595\ldots$ |
+| $23$, see below | $2166673601 + 761875860\theta + 267901370\theta^2$ | $22.595\ldots$ |
 | $26$ | $9 + 3\theta + \theta^2$ | $3.283\ldots$ |
 | $28$ | $(10 + 4\theta + \theta^2)/6$ | $1.654\ldots$ |
 | $29$ | see below | $40.270\ldots$ |
@@ -196,12 +196,12 @@ The search of @alg:unth-cubic gives the unit for every $m$ except $29$. With $\t
 
 The other four numbers give fields that are already in the table, since $\sqrt[3]4 = \sqrt[3]2^{\,2}$, $\sqrt[3]9 = \sqrt[3]3^{\,2}$, $\sqrt[3]{18} = \sqrt[3]{12}^{\,2}/2$ and $\sqrt[3]{25} = \sqrt[3]5^{\,2}$. The smallest regulator is $1.347\ldots$ for $m = 2$ and $m = 4$. The largest is $40.270\ldots$ for $m = 29$.
 
-For $m = 23$ the search needs $267901370$ steps, and for $m = 29$ it would need about $10^{16}$. There we use lattices. For $s \geq 0$ give $\alpha \in \mathcal{O}_K$ the length
+For $m = 23$ the search would need $267901370$ steps, and for $m = 29$ about $10^{16}$. There we use lattices. For $s \geq 0$ give $\alpha \in \mathcal{O}_K$ the length
 $$ q_s(\alpha) = e^{-2s}\alpha^2 + 2e^s\lvert\sigma_2(\alpha)\rvert^2 . $$
 By the inequality of the arithmetic and the geometric mean $q_s(\alpha) \geq 3\lvert\operatorname{N}(\alpha)\rvert^{2/3} \geq 3$ for $\alpha \neq 0$. For $s = \log\varepsilon$ we have $q_s(\varepsilon) = 3$, so $\varepsilon$ is a shortest vector. Let $s$ grow in small steps. Reduce the basis of the last step again for the new $q_s$, and test the short vectors for the norm $1$. For $m = 29$ this gives after about $160$ steps of size $1/4$
 $$ \varepsilon = 102866541757601689 + 33481749309704842\,\theta + 10897883001448120\,\theta^2 . $$
 
-It remains to show that this unit is fundamental. If $\varepsilon = \varepsilon_1^k$, then $k \leq \log\varepsilon/\log A_K = 13.9\ldots$. So it is enough that $\varepsilon$ is not an $n$-th power for the primes $n \leq 13$. As in @ex:unth-pure-cubics we take a prime $p \equiv 1 \pmod n$ and an integer $t$ with $t^3 \equiv 29 \pmod p$. The map $\theta \mapsto t$ sends $\varepsilon$ to a class $w$ modulo $p$. If $w^{(p-1)/n} \not\equiv 1$, then $\varepsilon$ is not an $n$-th power.
+The number $\varepsilon$ of the table for $m = 23$ comes from the same method. It remains to show that both units are fundamental, first for $m = 29$. If $\varepsilon = \varepsilon_1^k$, then $k \leq \log\varepsilon/\log A_K = 13.9\ldots$. So it is enough that $\varepsilon$ is not an $n$-th power for the primes $n \leq 13$. As in @ex:unth-pure-cubics we take a prime $p \equiv 1 \pmod n$ and an integer $t$ with $t^3 \equiv 29 \pmod p$. The map $\theta \mapsto t$ sends $\varepsilon$ to a class $w$ modulo $p$. If $w^{(p-1)/n} \not\equiv 1$, then $\varepsilon$ is not an $n$-th power.
 
 | $n$ | $2$ | $3$ | $5$ | $7$ | $11$ | $13$ |
 |---|---|---|---|---|---|---|
@@ -209,6 +209,15 @@ It remains to show that this unit is fundamental. If $\varepsilon = \varepsilon_
 | $t$ | $4$ | $1$ | $6$ | $40$ | $8$ | $40$ |
 | $w$ | $2$ | $2$ | $7$ | $2$ | $8$ | $4$ |
 | $w^{(p-1)/n}$ | $4$ | $4$ | $5$ | $30$ | $18$ | $44$ |
+
+For $m = 23$ the norm of $\varepsilon$ is $1$ and $\log\varepsilon/\log A_K = 8.28\ldots$. So the primes $n \leq 7$ are enough, now with $t^3 \equiv 23 \pmod p$.
+
+| $n$ | $2$ | $3$ | $5$ | $7$ |
+|---|---|---|---|---|
+| $p$ | $11$ | $31$ | $11$ | $29$ |
+| $t$ | $1$ | $12$ | $1$ | $25$ |
+| $w$ | $2$ | $3$ | $2$ | $20$ |
+| $w^{(p-1)/n}$ | $10$ | $25$ | $4$ | $7$ |
 
 The bound $\varepsilon \leq A_K^2$ proves at once that the unit is fundamental for $m = 2, 3, 4, 7, 9, 14, 19, 20, 26, 28$. The closest case is $m = 3$ with $\varepsilon = 12.48\ldots$ and $A_K^2 = 14.41\ldots$. For the other $m$ we need the argument of the search or a test with residues.
 :::
