@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/08-labelled-structures/exercises.md
-source_hash: "dc7e9c1b"
+source_hash: "86f3b5a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ reviewed_by: ""
 ::: exercise exr:lbl-involutions-small {level=1 lean=true}
 1. Liệt kê 10 phép đối hợp của $[4]$, nhóm theo số 2-chu trình của chúng.
 2. Tính $t_n$ với $n \le 6$ bằng tổng trong @eq:lbl-involutions, và kiểm tra hệ thức truy hồi của @prop:lbl-involutions.
+:::
+
+::: lean exr:lbl-involutions-small
 :::
 
 ::: exercise exr:lbl-connected-small {level=1 compute=true}
@@ -41,6 +44,9 @@ Gọi $a_n$ là số hoán vị của $[n]$ mà mọi chu trình đều có đ�
 1. Đếm trực tiếp các ánh xạ của $[n]$ không có điểm cố định.
 2. Chứng minh rằng chuỗi của chúng là $\exp(-T(x))/(1 - T(x))$, bằng cách bỏ các chu trình độ dài 1 trong @thm:lbl-mappings.
 3. Kiểm tra các hệ số của chuỗi này với $n \le 3$.
+:::
+
+::: lean exr:lbl-no-fixed-maps
 :::
 
 ::: exercise exr:lbl-zigzag-eight {level=2 compute=true}

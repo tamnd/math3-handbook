@@ -1,7 +1,7 @@
 ---
 title: Hệ số nhị thức Gauss
 source: content/D2-combinatorics/04-q-analogues/02-qan-gaussian-binomial.md
-source_hash: "2b949753"
+source_hash: "1ece0e32"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hệ số nhị thức $\binom{n}{k}$ bằng $n!/(k!\,(n - k)!)$. Thay mỗi gia
 Với các số nguyên $0 \le k \le n$, **hệ số nhị thức Gauss** là
 $$ \binom{n}{k}_q = \frac{[n]_q!}{[k]_q! \, [n - k]_q!} . $$ {#eq:qan-gaussian}
 Với $k < 0$ hoặc $k > n$ ta đặt $\binom{n}{k}_q = 0$.
+:::
+
+::: lean def:qan-gaussian-binomial
 :::
 
 Các hệ số nhị thức Gauss còn được gọi là các hệ số $q$-nhị thức hay các đa thức Gauss. Theo định nghĩa, chúng là thương của các đa thức. Chẳng hạn,
@@ -63,6 +66,9 @@ Tại $q = 1$, $[n]_1 = n$, $[n]_1! = n!$ và $\binom{n}{k}_1 = \binom{n}{k}$.
 Hai đẳng thức đầu đúng theo từng số hạng. Với đẳng thức thứ ba, tổng các hệ số của $\binom{n}{k}_q$ bằng $|W(n, k)| = \binom{n}{k}$ theo @prop:qan-polynomial.
 :::
 
+::: lean cor:qan-q-to-one
+:::
+
 ## Các quy tắc q-Pascal
 
 Quy tắc Pascal $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$ có hai $q$-tương tự. Chúng khác nhau ở lũy thừa của $q$, và trùng nhau tại $q = 1$.
@@ -75,6 +81,9 @@ $$ \binom{n}{k}_q = q^{n-k} \binom{n-1}{k-1}_q + \binom{n-1}{k}_q . $$ {#eq:qan-
 
 ::: proof
 Phân loại các từ $u \in W(n, k)$ theo chữ cuối. Nếu $u_n = 1$, chữ cuối không nằm trong nghịch thế nào, và $u_1 \cdots u_{n-1}$ là một từ bất kỳ của $W(n - 1, k - 1)$ với cùng số nghịch thế. Nếu $u_n = 0$, chữ cuối tạo một nghịch thế với mỗi số một trong $k$ số một, và $u_1 \cdots u_{n-1}$ là một từ bất kỳ của $W(n - 1, k)$. Lấy tổng $q^{\operatorname{inv}(u)}$ trên hai loại và dùng @thm:qan-inversions-of-words: ta được @eq:qan-pascal-1. Thay vào đó, phân loại theo chữ đầu. Chữ đầu là 1 tạo một nghịch thế với mỗi số không trong $n - k$ số không, và chữ đầu là 0 không nằm trong nghịch thế nào. Ta được @eq:qan-pascal-2.
+:::
+
+::: lean thm:qan-pascal
 :::
 
 Cũng có một chứng minh bằng đại số. Rút thừa số chung $[n - 1]_q! / ([k]_q! \, [n - k]_q!)$ ra khỏi vế phải của @eq:qan-pascal-1. Phần còn lại là $[k]_q + q^k [n - k]_q$, bằng $[n]_q$ theo @eq:qan-q-add. Với @eq:qan-pascal-2 dùng $[n]_q = [n - k]_q + q^{n-k} [k]_q$. Mỗi quy tắc, cùng các giá trị biên $\binom{n}{0}_q = \binom{n}{n}_q = 1$, xác định mọi hệ số nhị thức Gauss bằng quy nạp theo $n$.

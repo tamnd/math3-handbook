@@ -18,6 +18,9 @@ The third model is ideal flow. A plane flow with velocity field $\mathbf{v}$ is 
 Let $\varphi$ be harmonic on a region $U$, and let $\psi$ be a harmonic conjugate of $\varphi$. The holomorphic function $\Phi = \varphi + i\psi$ is the **complex potential** of the flow with the velocity field $\nabla \varphi$. The function $\varphi$ is the velocity potential, and $\psi$ is the stream function.
 :::
 
+::: lean def:harm-complex-potential
+:::
+
 The velocity, as a complex number, is $v = \varphi_x + i\varphi_y$. The Cauchy-Riemann equations give $\Phi' = \varphi_x + i\psi_x = \varphi_x - i\varphi_y$. So
 $$ v = \overline{\Phi'(z)} , \qquad |v| = |\Phi'(z)| . $$ {#eq:harm-velocity}
 The particles of the fluid move along the level curves of $\psi$. Along a path $\gamma$ of a particle, $\frac{d}{ds} \psi(\gamma(s)) = \nabla \psi \cdot \nabla \varphi = 0$ by @sec:harm-conjugates. These level curves are the streamlines. Where $\Phi' = 0$ the fluid is at rest; these points are the stagnation points.

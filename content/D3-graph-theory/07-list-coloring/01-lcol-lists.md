@@ -10,16 +10,25 @@ A coloring of D1 gives each vertex one of $k$ colors, and all vertices use the s
 Let $G$ be a graph. A **list assignment** $L$ of $G$ gives each vertex $v$ a finite set $L(v)$ of colors, the list of $v$. A **list coloring** from $L$, or $L$-coloring, is a proper coloring $c$ of $G$ with $c(v) \in L(v)$ for every vertex $v$. The graph $G$ is [$L$-colorable]{.idx} if it has an $L$-coloring.
 :::
 
+::: lean def:lcol-list-assignment
+:::
+
 If all lists are $\{1, \dots, k\}$, an $L$-coloring is a proper coloring with $k$ colors. If the lists differ, a coloring from them can be harder to find, because two neighbours may have to share their few colors. We ask which list sizes are always enough, whatever the lists are.
 
 ::: definition def:lcol-choosable (Choosable graph)
 Let $k \ge 1$. A graph $G$ is **k-choosable** if $G$ is $L$-colorable for every list assignment $L$ with $|L(v)| \ge k$ for all vertices $v$.
 :::
 
+::: lean def:lcol-choosable
+:::
+
 It is enough to test lists of size exactly $k$. A longer list contains a list of size $k$, and a coloring from the shorter lists is a coloring from the longer ones. A $k$-choosable graph is also $(k+1)$-choosable, for the same reason.
 
 ::: definition def:lcol-choice-number (Choice number)
 The **choice number** $\operatorname{ch}(G)$ of a graph $G$ is the least $k$ for which $G$ is $k$-choosable.
+:::
+
+::: lean def:lcol-choice-number
 :::
 
 Some books call $\operatorname{ch}(G)$ the list chromatic number and write $\chi_\ell(G)$. The choice number exists, by the upper bound of the next result. Recall from Chapter 5 that the coloring number $\operatorname{col}(G)$ is the least $k$ for which the vertices have an order in which each vertex has fewer than $k$ neighbours before it.
@@ -33,6 +42,9 @@ $$ \chi(G) \le \operatorname{ch}(G) \le \operatorname{col}(G) \le \Delta(G) + 1 
 Let $k = \operatorname{ch}(G)$. The lists $L(v) = \{1, \dots, k\}$ have size $k$, so $G$ has an $L$-coloring. This is a proper coloring with $k$ colors, and $\chi(G) \le k$.
 
 Let $k = \operatorname{col}(G)$, and take an order of the vertices in which each vertex has fewer than $k$ neighbours before it. Let $L$ be lists of size $k$. Color the vertices in this order, and give each vertex a color of its list that no earlier neighbour has. The earlier neighbours use at most $k - 1$ colors, so such a color exists. The result is an $L$-coloring. Last, $\operatorname{col}(G) \le \Delta(G) + 1$ holds for every order.
+:::
+
+::: lean prop:lcol-choice-bounds
 :::
 
 The upper bound is greedy coloring, as in @thm:greedy-bound, with lists in place of the colors $1, \dots, k$. Greedy does not care which colors the lists contain. So every tree is 2-choosable, since its coloring number is 2, and every planar graph is 6-choosable, since every subgraph of a planar graph has a vertex of degree at most 5.

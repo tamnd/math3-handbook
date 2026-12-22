@@ -12,6 +12,9 @@ Chapter 1 found harmonic functions among the parts of holomorphic functions (@co
 Let $u$ be harmonic on an open set $U$. A harmonic function $v$ on $U$ is a **harmonic conjugate** of $u$ when $u + iv$ is holomorphic on $U$.
 :::
 
+::: lean def:harm-conjugate
+:::
+
 By the Cauchy-Riemann equations, $v$ is a harmonic conjugate of $u$ exactly when $u_x = v_y$ and $u_y = -v_x$ on $U$.
 
 ::: theorem thm:harm-real-part (Real and imaginary parts)
@@ -20,6 +23,9 @@ Let $f = u + iv$ be holomorphic on an open set $U$. Then $u$ and $v$ are harmoni
 
 ::: proof
 By @thm:cif-analytic, $f$ has derivatives of all orders, so $u$ and $v$ are of class $C^\infty$. Then @cor:hol-harmonic-parts shows that they are harmonic. The function $-if = v - iu$ is holomorphic, so $-u$ is a harmonic conjugate of $v$.
+:::
+
+::: lean thm:harm-real-part
 :::
 
 A harmonic conjugate on a region is unique up to an added constant. If $v_1$ and $v_2$ are harmonic conjugates of $u$, then $(u + iv_1) - (u + iv_2) = i(v_1 - v_2)$ is holomorphic with real part $0$, so it is constant by @prop:hol-modulus-constant.
@@ -36,6 +42,9 @@ Let $U$ be a simply connected region and $u$ harmonic on $U$. Then $u$ has a har
 Put $g = u_x - i u_y$. Its real part $u_x$ and imaginary part $-u_y$ have continuous partial derivatives, and they satisfy the Cauchy-Riemann equations:
 $$ (u_x)_x = u_{xx} = -u_{yy} = (-u_y)_y , \qquad (u_x)_y = u_{xy} = u_{yx} = -(-u_y)_x . $$
 By @thm:hol-cr-sufficient, $g$ is holomorphic on $U$. By @thm:cint-simply-connected, $g$ has a primitive $F = U_1 + iV_1$ on $U$. The Cauchy-Riemann equations for $F$ give $F' = \partial_x U_1 - i \, \partial_y U_1$. From $F' = g$ we get $\nabla U_1 = \nabla u$, so $U_1 - u$ is a constant $c$ on the region $U$. Then $f = F - c$ is holomorphic with $\operatorname{Re} f = u$, and $v = \operatorname{Im} f$ is a harmonic conjugate.
+:::
+
+::: lean thm:harm-conjugate-exists
 :::
 
 The proof is a recipe. The derivative of the wanted $f$ is $u_x - iu_y$, and $f$ is a primitive of it. In @ex:hol-find-conjugate we found the same primitive by integration in $x$ and in $y$.

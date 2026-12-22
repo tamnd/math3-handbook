@@ -1,7 +1,7 @@
 ---
 title: Hành trình và định thức của I - xA
 source: content/D2-combinatorics/06-transfer-matrix/02-tfm-walks.md
-source_hash: "74ddd07c"
+source_hash: "af5b79bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \sum_{n \ge 0} A^n x^n = (I - xA)^{-1} . $$ {#eq:tfm-walk-gf}
 Đặt $S = \sum_n A^n x^n$. Hệ số của $x^n$ trong $(I - xA) S$ là $A^n - A \cdot A^{n-1} = 0$ với $n \ge 1$, và $I$ với $n = 0$. Vậy $(I - xA) S = I$, và tương tự $S (I - xA) = I$.
 :::
 
+::: lean thm:tfm-walk-gf
+:::
+
 Chứng minh này là tổng của chuỗi hình học của D1 (@thm:geometric-series-formal), với một ma trận thay cho một số. Để tìm các phần tử của nghịch đảo, ta dùng ma trận phụ hợp. Chứng minh của nó trong A1 chỉ dùng tổng và tích của các phần tử, nên @prop:adjugate cũng đúng cho các ma trận chuỗi lũy thừa, miễn là định thức có nghịch đảo. Gọi $M_{(j,i)}$ là ma trận $M$ bỏ đi hàng $j$ và cột $i$.
 
 ::: proposition prop:tfm-cramer-entries (Các phần tử là thương của các định thức)
@@ -34,6 +37,9 @@ $$ Q(x) = 1 - (\operatorname{tr} A) x + \dots + (-1)^m (\det A) x^m . $$
 
 ::: proof
 Mỗi phần tử của $I - xA$ là một đa thức theo $x$, nên $Q$ là một đa thức, và tại $x = 0$ nó bằng $\det I = 1$. Vậy $Q$ có nghịch đảo trong các chuỗi lũy thừa. Phần tử $(i, j)$ của ma trận phụ hợp của $I - xA$ là phần bù đại số của phần tử $(j, i)$, chính là tử số của @eq:tfm-cramer-entries, và @prop:adjugate cho công thức. Mỗi phần tử của $I - xA$ có bậc nhiều nhất 1, nên một định thức cỡ $m$ hay $m - 1$ có bậc nhiều nhất $m$ hay $m - 1$. Cuối cùng $I - xA = x (x^{-1} I - A)$ với $x \ne 0$, nên $Q(x) = x^m \det(x^{-1} I - A) = x^m p_A(1/x)$. Các hệ số của $Q$ là các hệ số của $p_A$ theo thứ tự ngược lại, và @prop:eig-charpoly-coefficients cho chúng.
+:::
+
+::: lean prop:tfm-cramer-entries
 :::
 
 Vậy mỗi dãy $(A^n)_{ij}$ có một hàm sinh hữu tỉ với mẫu số $Q$, và theo @thm:gf-rational nó thỏa mãn hệ thức truy hồi $a_n = c_1 a_{n-1} + \dots + c_m a_{n-m}$ với $n \ge m$, trong đó $Q(x) = 1 - c_1 x - \dots - c_m x^m$. Một thương của các định thức có thể có thừa số chung, và khi đó phần tử có một hệ thức truy hồi ngắn hơn.

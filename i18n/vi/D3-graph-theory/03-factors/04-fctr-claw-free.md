@@ -1,7 +1,7 @@
 ---
 title: Đồ thị không chứa vuốt
 source: content/D3-graph-theory/03-factors/04-fctr-claw-free.md
-source_hash: "ea8dcea0"
+source_hash: "d8dd91e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 
 ::: definition def:fctr-claw-free (Đồ thị không chứa vuốt)
 Một đồ thị $G$ là một **đồ thị không chứa vuốt** khi không đồ thị con cảm sinh nào của $G$ là một vuốt. Một cách tương đương, không đỉnh nào của $G$ có ba đỉnh kề đôi một không kề nhau.
+:::
+
+::: lean def:fctr-claw-free
 :::
 
 @fig:fctr-claw cho thấy một vuốt và một đồ thị không chứa vuốt. Một đồ thị con cảm sinh của một đồ thị không chứa vuốt cũng không chứa vuốt, vì một vuốt cảm sinh của đồ thị con cũng là một vuốt cảm sinh của $G$.

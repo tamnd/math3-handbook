@@ -1,7 +1,7 @@
 ---
 title: Đồ thị 2-liên thông và các tai
 source: content/D3-graph-theory/01-graph-connectivity/03-kcon-ears.md
-source_hash: "25b26d5d"
+source_hash: "95a4bb24"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Whitney mô tả các đồ thị 2-liên thông theo hai cách: bằng các chu
 
 ::: definition def:kcon-ear-decomposition (Phân tích tai)
 Một [tai]{.idx} của một đồ thị con $H$ của $G$ là một đường đi của $G$ có hai đầu là hai đỉnh khác nhau của $H$ và các đỉnh, cạnh còn lại không thuộc $H$. Một **phân tích tai** của $G$ là một dãy $P_0, P_1, \dots, P_k$ trong đó $P_0$ là một chu trình, mỗi $P_i$ với $i \ge 1$ là một tai của $P_0 \cup \dots \cup P_{i-1}$, và $P_0 \cup \dots \cup P_k = G$.
+:::
+
+::: lean def:kcon-ear-decomposition
 :::
 
 Một tai có thể chỉ là một cạnh giữa hai đỉnh của $H$. Một [tai đóng]{.idx} của $H$ là một chu trình của $G$ có đúng một đỉnh trong $H$ và không có cạnh nào trong $H$. Một [phân tích tai đóng]{.idx} cho phép cả tai và tai đóng sau $P_0$.

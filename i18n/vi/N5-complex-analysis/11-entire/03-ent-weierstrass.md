@@ -1,7 +1,7 @@
 ---
 title: Định lý phân tích Weierstrass
 source: content/N5-complex-analysis/11-entire/03-ent-weierstrass.md
-source_hash: "319e5185"
+source_hash: "5b97aaab"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $a_1, a_2, \dots$ là các số phức khác không với $|a_n| \to \infty$
 ::: definition def:ent-elementary-factor (Nhân tử sơ cấp)
 Các **nhân tử sơ cấp** là các hàm nguyên
 $$ E_0(w) = 1 - w , \qquad E_p(w) = (1 - w) \exp \Big( w + \frac{w^2}{2} + \cdots + \frac{w^p}{p} \Big) \quad (p \ge 1) . $$
+:::
+
+::: lean def:ent-elementary-factor
 :::
 
 Mỗi $E_p$ có một không điểm, tại $w = 1$, và nó là không điểm đơn. Gần $w = 0$, $E_p(w)$ gần $1$ tới cấp $p + 1$, với một cận đúng trên toàn bộ đĩa đóng.

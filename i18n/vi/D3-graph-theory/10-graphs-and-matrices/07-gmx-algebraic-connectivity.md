@@ -1,7 +1,7 @@
 ---
 title: Độ liên thông đại số
 source: content/D3-graph-theory/10-graphs-and-matrices/07-gmx-algebraic-connectivity.md
-source_hash: "3104cc0a"
+source_hash: "e363d5c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trị riêng Laplace $\mu_1$ luôn bằng 0, và $\mu_2 > 0$ đúng khi $G$ liê
 
 ::: definition def:gmx-algebraic-connectivity (Độ liên thông đại số)
 **Độ liên thông đại số** của một đồ thị $G$ là trị riêng Laplace nhỏ thứ hai $\mu_2$ của nó. Một **vectơ Fiedler** của $G$ là một vectơ riêng của $L$ ứng với $\mu_2$.
+:::
+
+::: lean def:gmx-algebraic-connectivity
 :::
 
 Theo @thm:laplacian-components, bội của trị riêng 0 của $L$ là số thành phần liên thông của $G$. Vậy $\mu_2 > 0$ khi và chỉ khi $G$ liên thông. Vectơ $\mathbf{1}$ là một vectơ riêng ứng với $\mu_1 = 0$, nên ta có thể lấy $\mathbf{1}/\sqrt n$ làm vectơ đầu tiên của một cơ sở trực chuẩn gồm các vectơ riêng của $L$. Các vectơ còn lại sinh ra không gian các vectơ trực giao với $\mathbf{1}$. Như trong @eq:gmx-rayleigh-sum, với thứ tự các trị riêng đảo ngược, ta được

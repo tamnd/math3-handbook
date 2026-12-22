@@ -12,6 +12,9 @@ In this section a directed graph $D$ may have loops and several arcs with the sa
 Let $r$ be a vertex of a directed graph $D$. An **arborescence** of $D$ converging to $r$ is a set $T$ of arcs of $D$ with no directed cycle. Each vertex $v \ne r$ is the tail of exactly one arc of $T$, and $r$ is the tail of none. We write $\tau_r(D)$ for the number of these sets.
 :::
 
+::: lean def:gmx-arborescence
+:::
+
 From each vertex $v \ne r$, the arcs of $T$ give a directed path without repeated vertices, so it ends at $r$. So $T$ is a spanning tree of the underlying graph, with each arc directed toward $r$. A loop is a directed cycle, so it never lies in $T$.
 
 The out-degree Laplacian of $D$ is $L^{+} = D^{+} - A$. Here $A$ counts the arcs from $i$ to $j$ for $i \ne j$, and $D^{+}$ is the diagonal matrix of the out-degrees, both without the loops. Each row of $L^{+}$ sums to 0, but $L^{+}$ need not be symmetric. Let $L^{+}_r$ be $L^{+}$ with the row and the column of $r$ deleted.

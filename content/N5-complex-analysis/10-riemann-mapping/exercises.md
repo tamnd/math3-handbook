@@ -83,3 +83,6 @@ Let $U$ be the inside of a Jordan curve $J$, and $g \colon \mathbb{D} \to U$ con
 ::: exercise exr:rmt-lean {level=2 lean=true}
 Prove in Lean with Mathlib the form of the Arzelà-Ascoli theorem used in Montel's theorem. On a compact space, let a set of bounded continuous functions with values in $\mathbb{C}$ be bounded by $R$ at each point and equicontinuous. Show that its closure is compact. Use `BoundedContinuousFunction.arzela_ascoli`. Then show that a locally uniform limit of holomorphic functions on an open set is holomorphic, with `TendstoLocallyUniformlyOn.differentiableOn`.
 :::
+
+::: lean exr:rmt-lean
+:::

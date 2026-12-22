@@ -132,3 +132,6 @@ Mathlib states the Schwarz lemma as `Complex.norm_le_norm_of_mapsTo_ball`: if `f
 2. Why is it enough that $f$ maps the open disc into the closed disc?
 3. State and prove $|f'(0)| \le 1$ with `Complex.norm_deriv_le_one_of_mapsTo_ball`.
 :::
+
+::: lean exr:conf-lean
+:::

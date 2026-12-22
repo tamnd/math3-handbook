@@ -1,7 +1,7 @@
 ---
 title: Dạng lượng giác và căn
 source: content/N5-complex-analysis/01-holomorphic/02-hol-polar.md
-source_hash: "5e56a52e"
+source_hash: "935096ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ z = |z| (\cos\theta + i \sin\theta) $$ {#eq:hol-polar}
 là một **acgumen của số phức** $z$. Ta viết $\arg z$ cho tập mọi acgumen của $z$. Dạng @eq:hol-polar là dạng lượng giác của $z$.
 :::
 
+::: lean def:hol-argument
+:::
+
 Theo @prop:elem-circle, điểm $z/|z|$ của đường tròn đơn vị bằng $\cos\theta + i \sin\theta$ với đúng một $\theta \in [0, 2\pi)$. Vì hàm sin và hàm côsin có chu kỳ $2\pi$ và không có chu kỳ nhỏ hơn, tập $\arg z$ là $\theta + 2\pi\mathbb{Z}$. Vậy acgumen là một tập các góc, không phải một góc. Số $0$ không có acgumen. Trong [[polar-coordinates|tọa độ cực]] của N2, $|z|$ là bán kính $r$ và mỗi acgumen là một góc $\theta$ với $z = (r\cos\theta, r\sin\theta)$.
 
 ::: definition def:hol-principal-arg (Acgumen chính)
 **Acgumen chính** $\operatorname{Arg} z$ của $z \neq 0$ là acgumen của $z$ nằm trong khoảng $(-\pi, \pi]$.
+:::
+
+::: lean def:hol-principal-arg
 :::
 
 Chẳng hạn $\operatorname{Arg} i = \pi/2$, $\operatorname{Arg}(-1) = \pi$ và $\operatorname{Arg}(1 - i) = -\pi/4$, còn $\arg(1 - i) = -\pi/4 + 2\pi\mathbb{Z}$.
@@ -34,6 +40,9 @@ Vậy $\theta + \varphi$ là một acgumen của $zw$, và $\arg(zw) = \arg z + 
 
 ::: proof
 Khai triển bằng @eq:hol-product. Theo các công thức cộng (@prop:elem-addition), phần thực của $(\cos\theta + i\sin\theta)(\cos\varphi + i\sin\varphi)$ là $\cos\theta\cos\varphi - \sin\theta\sin\varphi = \cos(\theta + \varphi)$, và phần ảo là $\sin\theta\cos\varphi + \cos\theta\sin\varphi = \sin(\theta + \varphi)$.
+:::
+
+::: lean prop:hol-polar-product
 :::
 
 Phép nhân với một $w \neq 0$ cố định là một ánh xạ của mặt phẳng. Theo @prop:hol-polar-product, nó quay mỗi điểm quanh $0$ một góc bằng một acgumen của $w$ và nhân khoảng cách từ điểm đó đến $0$ với $|w|$. @fig:hol-multiplication cho thấy ánh xạ này với $w = 1 + i$. Theo ngôn ngữ của A1, phép nhân với $w = c + di$ là ánh xạ tuyến tính của $\mathbb{R}^2$ có ma trận
@@ -59,6 +68,9 @@ $$ z_k = |w|^{1/n} \Big( \cos\frac{\varphi + 2\pi k}{n} + i \sin\frac{\varphi + 
 Theo @eq:hol-de-moivre, mỗi $z_k$ là một nghiệm của phương trình. Các acgumen $(\varphi + 2\pi k)/n$ với $k = 0, \dots, n - 1$ khác nhau ít hơn $2\pi$, nên các $z_k$ đôi một khác nhau. Ngược lại, giả sử $z^n = w$ và viết $z = |z|(\cos\theta + i\sin\theta)$. Khi đó $|z|^n = |w|$, và $n\theta$ là một acgumen của $w$, nên $n\theta = \varphi + 2\pi m$ với một số nguyên $m$. Viết $m = qn + k$ với $0 \le k < n$. Khi đó $\theta$ và $(\varphi + 2\pi k)/n$ khác nhau $2\pi q$, và $z = z_k$.
 :::
 
+::: lean prop:hol-roots
+:::
+
 Các căn nằm trên đường tròn bán kính $|w|^{1/n}$ tâm $0$, tại các đỉnh của một đa giác đều $n$ cạnh. @fig:hol-roots cho thấy các căn bậc năm của $1 + i$. Với $w = 1$, các căn $e_k = \cos(2\pi k/n) + i\sin(2\pi k/n)$ là các căn bậc $n$ của đơn vị, và các căn của một $w$ bất kỳ là $z_0 e_k$.
 
 ::: figure fig:hol-roots {fig=n5-hol-roots width=0.4}
@@ -81,6 +93,9 @@ Hàm $\operatorname{Arg}$ liên tục trên $\mathbb{C} \setminus (-\infty, 0]$.
 Trên nửa mặt phẳng phải $\operatorname{Re} z > 0$ ta có $\operatorname{Arg} z = \arctan(\operatorname{Im} z / \operatorname{Re} z)$, một hàm liên tục. Trên nửa mặt phẳng trên $\operatorname{Im} z > 0$ ta có $\operatorname{Arg} z = \arccos(\operatorname{Re} z / |z|)$, vì số này nằm trong $(0, \pi)$, có côsin đúng và có sin dương. Trên nửa mặt phẳng dưới, $\operatorname{Arg} z = -\arccos(\operatorname{Re} z / |z|)$. Ba tập mở này phủ $\mathbb{C} \setminus (-\infty, 0]$, nên $\operatorname{Arg}$ liên tục trên đó. Tại $x < 0$, các điểm $x + i/n$ có $\operatorname{Arg} \to \pi$ và các điểm $x - i/n$ có $\operatorname{Arg} \to -\pi$.
 
 Giả sử $\theta$ liên tục trên $\mathbb{C} \setminus \{0\}$ và $\theta(z) \in \arg z$. Hàm $g(t) = (\theta(\cos t + i \sin t) - t)/2\pi$ trên $[0, 2\pi]$ liên tục và nhận giá trị nguyên, nên theo định lý giá trị trung gian nó là hằng. Nhưng $\cos t + i\sin t$ là cùng một điểm khi $t = 0$ và $t = 2\pi$, nên $g(2\pi) = g(0) - 1$, mâu thuẫn.
+:::
+
+::: lean prop:hol-arg-continuous
 :::
 
 Phần thứ hai của chứng minh là số vòng quấn của N2 dưới một dạng mới: một góc đi theo một điểm quanh $0$ một vòng thì tăng thêm $2\pi$ (@def:winding-number). Chương 2 gặp cùng trở ngại này với lôgarit, và Chương 3 biến nó thành một tích phân.

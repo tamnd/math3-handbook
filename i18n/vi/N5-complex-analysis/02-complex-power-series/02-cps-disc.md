@@ -1,7 +1,7 @@
 ---
 title: Đĩa hội tụ
 source: content/N5-complex-analysis/02-complex-power-series/02-cps-disc.md
-source_hash: "ef8bc9ac"
+source_hash: "12a4d383"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Cho $|z| > R$. Khi đó $1/|z| < \rho$, nên $|a_n|^{1/n} > 1/|z|$ với vô s�
 
 ::: definition def:cps-disc-of-convergence (Đĩa hội tụ)
 Số $R \in [0, \infty]$ của @thm:cps-cauchy-hadamard là [[radius-of-convergence|bán kính hội tụ]] của chuỗi lũy thừa @eq:cps-power-series. Đĩa mở $D(c, R) = \{ z : |z - c| < R \}$ là **đĩa hội tụ** của nó. Đĩa này là cả mặt phẳng nếu $R = \infty$, và là tập rỗng nếu $R = 0$. Đường tròn $|z - c| = R$ là đường tròn hội tụ.
+:::
+
+::: lean def:cps-disc-of-convergence
 :::
 
 Định lý không nói gì về các điểm trên đường tròn hội tụ (@ex:cps-boundary). Khi các tỉ số của các hệ số hội tụ, chúng cho bán kính mà không cần giới hạn trên. Nếu $a_n \ne 0$ với $n$ lớn và $|a_n/a_{n+1}| \to L$ thì $R = L$, theo cùng lập luận như trong N1 (@prop:ps-ratio-radius).

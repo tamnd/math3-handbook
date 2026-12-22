@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/03-permutation-statistics/exercises.md
-source_hash: "a60bea49"
+source_hash: "6a046f57"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Dùng `Distribution` của `examples/D2/permstat` để in các phân phối c�
 Chứng minh rằng $\operatorname{inv}(w^{-1}) = \operatorname{inv}(w)$ với mỗi hoán vị $w$, bằng một song ánh giữa các nghịch thế của $w$ và các nghịch thế của $w^{-1}$. Ánh xạ $w \mapsto w^{-1}$ làm gì với đồ thị điểm của $w$ trong @fig:pst-inversion-diagram?
 :::
 
+::: lean exr:pst-inverse-inversions
+:::
+
 ::: exercise exr:pst-average-inversions {level=2}
 Chứng minh theo hai cách rằng trung bình của $\operatorname{inv}(w)$ trên $w \in S_n$ là $n (n - 1)/4$.
 
@@ -37,6 +40,9 @@ Chứng minh theo hai cách rằng trung bình của $\operatorname{inv}(w)$ tr�
 
 ::: exercise exr:pst-sign-sum {level=2 lean=true}
 Thay $q = -1$ vào @eq:pst-inversion-gf và @eq:pst-macmahon. Suy ra rằng với $n \ge 2$ số hoán vị chẵn của $[n]$ bằng số hoán vị lẻ, và số hoán vị có chỉ số chính chẵn bằng số hoán vị có chỉ số chính lẻ.
+:::
+
+::: lean exr:pst-sign-sum
 :::
 
 ::: exercise exr:pst-des-gf {level=2 compute=true}

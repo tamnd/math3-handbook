@@ -10,6 +10,9 @@ Göring's proof of Menger's theorem is short, but it does not say how to find th
 A **directed graph** $D$ is a finite set $V(D)$ of vertices with a set $A(D)$ of [arcs]{.idx}, each an ordered pair $(u, v)$ of different vertices, written $uv$. The arc $uv$ goes from its [tail]{.idx} $u$ to its [head]{.idx} $v$. The **out-degree** $\deg^{+}(v)$ of a vertex $v$ is the number of arcs with the tail $v$, and the **in-degree** $\deg^{-}(v)$ is the number of arcs with the head $v$.
 :::
 
+::: lean def:kcon-directed-graph
+:::
+
 Each arc has one tail and one head, so
 $$ \sum_{v} \deg^{+}(v) = \sum_{v} \deg^{-}(v) = \lvert A(D) \rvert , $$ {#eq:kcon-directed-handshake}
 the directed form of the handshake lemma (@thm:handshake). A [directed path]{.idx} from $s$ to $t$ is a sequence of different vertices $s = v_0, v_1, \dots, v_k = t$ in which each $v_{i-1}v_i$ is an arc. Directed paths are [arc-disjoint]{.idx} when no arc lies on two of them.
@@ -34,6 +37,9 @@ Use induction on $k$. Let $k \ge 1$ and walk from $s$ along arcs of $F$, never u
 
 ::: definition def:kcon-residual-graph (Residual graph)
 Let $F$ be a unit flow in $D$. The **residual graph** $D_F$ has the vertices of $D$ and one arc for each arc $uv$ of $D$: the arc $uv$ if $uv \notin F$, and the reversed arc $vu$ if $uv \in F$. An [augmenting path]{.idx} for $F$ is a directed path from $s$ to $t$ in $D_F$.
+:::
+
+::: lean def:kcon-residual-graph
 :::
 
 Each arc of $D_F$ keeps the arc of $D$ that it comes from. A reversed arc in an augmenting path means that a path of $F$ gives up the arc $uv$ and takes another route.

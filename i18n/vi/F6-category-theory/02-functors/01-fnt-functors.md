@@ -1,7 +1,7 @@
 ---
 title: Hàm tử
 source: content/F6-category-theory/02-functors/01-fnt-functors.md
-source_hash: "b888f7ed"
+source_hash: "ff1274e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $\mathcal{C}$ và $\mathcal{D}$ là các phạm trù. Một **hàm tử** $F
 2. cho mỗi cấu xạ $f \colon X \to Y$ của $\mathcal{C}$ một cấu xạ $F(f) \colon F(X) \to F(Y)$ của $\mathcal{D}$,
 
 sao cho $F(1_X) = 1_{F(X)}$ với mỗi vật $X$, và $F(g \circ f) = F(g) \circ F(f)$ mỗi khi $g \circ f$ xác định.
+:::
+
+::: lean def:fnt-functor
 :::
 
 Ta thường viết $FX$ và $Ff$ thay cho $F(X)$ và $F(f)$. Hai luật nói rằng $F$ biến mỗi biểu đồ giao hoán của $\mathcal{C}$ thành một biểu đồ giao hoán của $\mathcal{D}$. Một tam giác $h = g \circ f$ đi đến tam giác $F(h) = F(g) \circ F(f)$.
@@ -63,6 +66,9 @@ Cho $F \colon \mathcal{C} \to \mathcal{D}$ là một hàm tử. Nếu $f \colon 
 
 ::: proof
 Ta có $F(f^{-1}) \circ F(f) = F(f^{-1} \circ f) = F(1_X) = 1_{F(X)}$, và tương tự $F(f) \circ F(f^{-1}) = 1_{F(Y)}$.
+:::
+
+::: lean prop:fnt-preserves-iso
 :::
 
 Mệnh đề này là một phép thử nhanh để thấy hai vật không đẳng cấu. Các không gian $\mathbb{R}$ và $\mathbb{R} \setminus \{0\}$ không đồng phôi, vì $\pi_0$ biến chúng thành các tập có $1$ và $2$ phần tử. Các nhóm $S_3$ và $\mathbb{Z}/6$ không đẳng cấu, vì abel hóa biến chúng thành $\mathbb{Z}/2$ và $\mathbb{Z}/6$. Bài tập bằng Lean ở cuối chương chứng minh mệnh đề này trong Mathlib.

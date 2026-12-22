@@ -8,6 +8,9 @@ A matching asks for many edges with no common end. The dual question asks for fe
 Let $G$ be a graph with no isolated vertices. An **edge cover** of $G$ is a set $L$ of edges such that every vertex of $G$ is an end of an edge of $L$. The edge cover number $\beta'(G)$ is the smallest size of an edge cover.
 :::
 
+::: lean def:gmat-edge-cover
+:::
+
 A graph with an isolated vertex has no edge cover, so the definition excludes it. An edge covers two vertices, so $\beta'(G) \ge n/2$, with equality exactly when $G$ has a perfect matching. The four numbers $\alpha$, $\beta$, $\nu$ and $\beta'$ come in two pairs, one for vertices and one for edges.
 
 ::: theorem thm:gmat-gallai-identities (Gallai's identities)

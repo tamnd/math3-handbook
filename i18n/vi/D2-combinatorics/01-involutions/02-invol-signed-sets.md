@@ -1,7 +1,7 @@
 ---
 title: Tập có dấu và phép đối hợp
 source: content/D2-combinatorics/01-involutions/02-invol-signed-sets.md
-source_hash: "8f02d854"
+source_hash: "aed2f021"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \sum_{a \in A} \operatorname{sgn} a = \lvert A^+ \rvert - \lvert A^- \rvert ,
 trong đó $A^+$ và $A^-$ là các phần tử có dấu $1$ và có dấu $-1$.
 :::
 
+::: lean def:invol-signed-set
+:::
+
 Với một tập có dấu gồm các tập con của $[n]$, dấu thường dùng là $(-1)^{\lvert S \rvert}$. Với dấu này, tổng có dấu của mọi tập con của $[n]$ là $\sum_k (-1)^k \binom{n}{k}$, bằng $(1 - 1)^n = 0$ khi $n \ge 1$ theo @eq:bin-alternating. Một tập có dấu cũng có thể mang một trọng số, và khi đó hàm sinh của nó là $\sum_{a} \operatorname{sgn}(a)\, x^{w(a)}$, một chuỗi với các hệ số nguyên mang dấu bất kỳ.
 
 ## Các phép đối hợp đổi dấu
@@ -23,6 +26,9 @@ Với một tập có dấu gồm các tập con của $[n]$, dấu thường d�
 ::: definition def:invol-sign-reversing (Phép đối hợp đổi dấu)
 Một **phép đối hợp** của một tập $A$ là một ánh xạ $\iota: A \to A$ với $\iota(\iota(a)) = a$ với mọi $a \in A$. Một phần tử với $\iota(a) = a$ là một [điểm bất động]{.idx} của $\iota$, và $\operatorname{Fix} \iota$ là tập các điểm bất động. Nếu $A$ là một tập có dấu, $\iota$ là một **phép đối hợp đổi dấu** khi
 $$ \operatorname{sgn} \iota(a) = -\operatorname{sgn} a \qquad \text{với mọi } a \notin \operatorname{Fix} \iota . $$
+:::
+
+::: lean def:invol-sign-reversing
 :::
 
 Một phép đối hợp là một song ánh, vì nó là nghịch đảo của chính nó. Nó chia $A$ thành các điểm bất động và các cặp $\{a, \iota(a)\}$ với $a \neq \iota(a)$. Khi $\iota$ đổi dấu, mỗi cặp chứa một phần tử dương và một phần tử âm.
@@ -35,6 +41,9 @@ Nếu $A$ còn có một trọng số và $w(\iota(a)) = w(a)$ với mọi $a$, 
 
 ::: proof
 Tập $A \setminus \operatorname{Fix} \iota$ là một hợp rời của các cặp $\{a, \iota(a)\}$. Trong mỗi cặp, hai dấu ngược nhau, nên cặp đó góp $\operatorname{sgn} a + \operatorname{sgn} \iota(a) = 0$ vào tổng. Khi có trọng số, cặp đó góp $(\operatorname{sgn} a + \operatorname{sgn} \iota(a))\,x^{w(a)} = 0$, vì hai phần tử có cùng trọng số. Chỉ còn lại các điểm bất động.
+:::
+
+::: lean thm:invol-signed-sum
 :::
 
 Định lý biến một câu hỏi đại số thành một cuộc tìm kiếm: để tính một tổng đan dấu, hãy tìm một tập mà tổng đó đếm có dấu, và một phép đối hợp triệt tiêu được nhiều nhất có thể. Một phép đối hợp tốt để lại ít điểm bất động, và tất cả cùng một dấu. Ví dụ đầu tiên không có điểm bất động nào.
@@ -54,6 +63,9 @@ $$ \sum_{k=0}^{m} (-1)^k \binom{n}{k} = (-1)^m \binom{n-1}{m} . $$ {#eq:invol-al
 Cho $A$ là tập các tập con $S \subseteq [n]$ với $\lvert S \rvert \le m$, với dấu $(-1)^{\lvert S \rvert}$. Tổng có dấu của nó là vế trái. Bật tắt $n$ khi kết quả vẫn nằm trong $A$:
 $$ \iota(S) = \begin{cases} S \triangle \{n\} & \text{nếu } \lvert S \triangle \{n\} \rvert \le m , \\ S & \text{trong các trường hợp khác.} \end{cases} $$
 Nếu $\iota(S) = S \triangle \{n\} = T$, thì $T \triangle \{n\} = S$ nằm trong $A$, nên $\iota(T) = S$. Vậy $\iota$ là một phép đối hợp, và nó thay đổi kích thước đi một ở ngoài các điểm bất động. Một tập $S$ là bất động đúng khi việc thêm $n$ sẽ cho $m + 1$ phần tử, tức là khi $n \notin S$ và $\lvert S \rvert = m$. Đó là các tập con $m$ phần tử của $[n - 1]$, mỗi tập mang dấu $(-1)^m$. Giờ áp dụng @thm:invol-signed-sum.
+:::
+
+::: lean prop:invol-alternating-binomial
 :::
 
 @fig:invol-pairing vẽ chứng minh với $n = 4$ và $m = 2$. Tổng $1 - 4 + 6 = 3$ là số các tập được khoanh tròn.

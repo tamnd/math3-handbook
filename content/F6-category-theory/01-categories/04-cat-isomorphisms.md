@@ -10,6 +10,9 @@ Each earlier book had its own notion of sameness: a bijection of sets, an isomor
 Let $\mathcal{C}$ be a category. A morphism $f \colon X \to Y$ is an *isomorphism* when there is a morphism $g \colon Y \to X$ with $g \circ f = 1_X$ and $f \circ g = 1_Y$. Such a $g$ is an *inverse* of $f$. Two objects $X$ and $Y$ with an isomorphism $X \to Y$ are **isomorphic objects**, and we write $X \cong Y$.
 :::
 
+::: lean def:cat-isomorphism
+:::
+
 The two equations say that a pair of triangles commutes, one at $X$ and one at $Y$. Both are needed. In $\mathsf{Set}$ the inclusion $f \colon \{0\} \to \{0, 1\}$ and the constant map $g \colon \{0, 1\} \to \{0\}$ satisfy $g \circ f = 1_{\{0\}}$, but $f \circ g$ is not the identity.
 
 ::: proposition prop:cat-inverse-unique (Inverses are unique)
@@ -19,6 +22,9 @@ An isomorphism $f \colon X \to Y$ has exactly one inverse. We write it $f^{-1}$.
 ::: proof
 Let $g$ and $g'$ be inverses of $f$. Then
 $$ g = g \circ 1_Y = g \circ (f \circ g') = (g \circ f) \circ g' = 1_X \circ g' = g' . $$
+:::
+
+::: lean prop:cat-inverse-unique
 :::
 
 The proof uses only the axioms, so it holds in every category. The proof in A3 that an element of a group has one inverse is the case of $\mathsf{B}G$. The same kind of calculation gives the rules for composites.
@@ -31,6 +37,9 @@ Let $f \colon X \to Y$ and $g \colon Y \to Z$ be isomorphisms. Then $1_X$ is an 
 The identity is its own inverse, since $1_X \circ 1_X = 1_X$. The equations for $f^{-1}$ are the equations for $f$ read the other way. For the composite,
 $$ (f^{-1} \circ g^{-1}) \circ (g \circ f) = f^{-1} \circ (g^{-1} \circ g) \circ f = f^{-1} \circ f = 1_X , $$
 and in the same way $(g \circ f) \circ (f^{-1} \circ g^{-1}) = 1_Z$.
+:::
+
+::: lean prop:cat-iso-compose
 :::
 
 ## Isomorphisms in the categories of the earlier books
@@ -59,12 +68,18 @@ In the category of a preorder, $x \cong y$ exactly when $x \le y$ and $y \le x$.
 If $x \le y$ and $y \le x$, then the composites of the two arrows are arrows $x \to x$ and $y \to y$. In a thin category these are the identities, so the arrows are inverse to each other. Conversely an isomorphism $x \to y$ and its inverse give $x \le y$ and $y \le x$. In a partial order these two relations give $x = y$ by antisymmetry, and the only arrow $x \to x$ is $1_x$.
 :::
 
+::: lean prop:cat-poset-iso
+:::
+
 So in the divisors of $12$ the only isomorphisms are the $6$ identities. The test `TestDivisorsOf12` checks this with the function `Inverse` of `fincat`, which searches the hom-set back for a morphism that satisfies both equations of @def:cat-isomorphism. In the divisibility preorder on $\mathbb{Z}$, the objects $n$ and $-n$ are isomorphic objects and not equal.
 
 ## Groupoids
 
 ::: definition def:cat-groupoid (Groupoid)
 A **groupoid** is a category in which every morphism is an isomorphism.
+:::
+
+::: lean def:cat-groupoid
 :::
 
 ::: example ex:cat-groupoids (Groupoids)

@@ -17,6 +17,9 @@ The **modular group** $\mathrm{SL}_2(\mathbb{Z})$ is the group of $2 \times 2$ m
 $$ g \tau = \frac{a \tau + b}{c \tau + d} , \qquad \operatorname{Im} (g\tau) = \frac{\operatorname{Im} \tau}{|c\tau + d|^2} . $$ {#eq:ell-modular-action}
 :::
 
+::: lean def:ell-modular-group
+:::
+
 The formula for the imaginary part follows from $\operatorname{Im} \frac{a\tau + b}{c\tau + d} = \frac{\operatorname{Im}((a\tau + b)(c\bar\tau + d))}{|c\tau + d|^2}$ and $ad - bc = 1$. So $g$ maps $\mathbb{H}$ into itself, and by @thm:conf-mobius-group the action respects products. The matrices $\pm I$ act as the identity. Two elements play a special part:
 $$ T = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \quad T\tau = \tau + 1 , \qquad S = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} , \quad S\tau = -\frac{1}{\tau} . $$
 
@@ -58,6 +61,9 @@ A function of lattices that does not change under scaling is a function on $\mat
 The **j-invariant** of a lattice $\Lambda$ is
 $$ j(\Lambda) = 1728 \, \frac{g_2^3}{g_2^3 - 27 g_3^2} , $$ {#eq:ell-j}
 and we write $j(\tau) = j(\Lambda_\tau)$ for $\tau \in \mathbb{H}$.
+:::
+
+::: lean def:ell-j-invariant
 :::
 
 The denominator is not $0$ by @prop:ell-distinct-roots. So $j(c\Lambda) = j(\Lambda)$, and $j(g\tau) = j(\tau)$ for $g \in \mathrm{SL}_2(\mathbb{Z})$ by @prop:ell-similar-lattices. The function $j$ is holomorphic on $\mathbb{H}$. The series $G_k(\tau) = \sum (m + n\tau)^{-k}$ converge uniformly on each compact set in $\mathbb{H}$, because the height @eq:ell-height of $\Lambda_\tau$ has a positive lower bound there. By @thm:cif-weierstrass the sums are holomorphic.

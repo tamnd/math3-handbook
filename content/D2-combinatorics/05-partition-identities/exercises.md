@@ -27,6 +27,9 @@ Let $p_{\le k}(n)$ be the number of partitions of $n$ into at most $k$ parts.
 3. Check that $p_{\le 3}(n)$ is the integer nearest to $(n + 3)^2/12$ for $n \le 12$.
 :::
 
+::: lean exr:ptid-at-most-k
+:::
+
 ::: exercise exr:ptid-twice {level=2}
 1. Prove that the partitions of $n$ in which no part occurs more than twice are as many as the partitions of $n$ with no part divisible by 3.
 2. List both kinds for $n = 6$, and apply $G_3$ of @thm:ptid-glaisher to each partition with no part divisible by 3.

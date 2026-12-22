@@ -15,6 +15,9 @@ For $0 \le r < 1$ and $t \in \mathbb{R}$ the **Poisson kernel** is
 $$ P_r(t) = \sum_{n \in \mathbb{Z}} r^{|n|} e^{int} = \frac{1 - r^2}{1 - 2r\cos t + r^2} . $$ {#eq:harm-kernel}
 :::
 
+::: lean def:harm-poisson-kernel
+:::
+
 The series converges absolutely, since $|r^{|n|} e^{int}| = r^{|n|}$. With $w = re^{it}$ it is $1 + 2 \operatorname{Re} \sum_{n \ge 1} w^n = \operatorname{Re} \frac{1 + w}{1 - w}$. Multiply the numerator and the denominator by $1 - \bar w$:
 $$ \frac{1 + w}{1 - w} = \frac{1 - |w|^2 + w - \bar w}{|1 - w|^2} , \qquad \operatorname{Re} \frac{1 + w}{1 - w} = \frac{1 - r^2}{1 - 2r \cos t + r^2} . $$
 So the two forms in @eq:harm-kernel agree. For $z = re^{i\theta}$ and $\zeta = e^{it}$ this reads
@@ -34,6 +37,9 @@ Let $0 \le r < 1$.
 2. The series converges uniformly in $t$, so we may integrate term by term. Only the term $n = 0$ has a nonzero integral.
 
 3. For $\delta \le |t| \le \pi$ we have $1 - 2r\cos t + r^2 = (1 - r)^2 + 2r(1 - \cos t) \ge 2r(1 - \cos \delta)$. So $P_r(t) \le (1 - r^2)/(2r(1 - \cos \delta))$, and this tends to $0$.
+:::
+
+::: lean prop:harm-kernel-properties
 :::
 
 @fig:harm-poisson-kernel shows the kernel. As $r \to 1$ it keeps the mean $1$ and gathers its mass near $t = 0$. Integrals against $P_r$ then pick out the value at $t = 0$, and this is the content of the next section.
@@ -59,6 +65,9 @@ $$ u(re^{i\theta}) = \sum_{n \in \mathbb{Z}} \frac{1}{2\pi} \int_0^{2\pi} r^{|n|
 The series for $P_r(\theta - t)$ converges uniformly in $t$, and $u$ is bounded on the circle, so the sum and the integral may be exchanged.
 :::
 
+::: lean thm:harm-poisson-formula
+:::
+
 At $r = 0$ the kernel is $1$, and the formula is the mean value property. For $r > 0$ the formula weights the values near $e^{i\theta}$ more and the far values less.
 
 The right side of @eq:harm-poisson makes sense for any continuous function on the circle. We write a continuous function on the unit circle as a continuous function $g$ on $\mathbb{R}$ with the period $2\pi$, so that $g(t)$ is the value at $e^{it}$.
@@ -66,6 +75,9 @@ The right side of @eq:harm-poisson makes sense for any continuous function on th
 ::: definition def:harm-poisson-integral (Poisson integral)
 Let $g$ be continuous on $\mathbb{R}$ with the period $2\pi$. Its **Poisson integral** is the function on $\mathbb{D}$
 $$ P[g](re^{i\theta}) = \frac{1}{2\pi} \int_0^{2\pi} P_r(\theta - t) \, g(t) \, dt . $$
+:::
+
+::: lean def:harm-poisson-integral
 :::
 
 So @thm:harm-poisson-formula says that $u = P[g]$ with $g(t) = u(e^{it})$. By @eq:harm-kernel-complex the Poisson integral is a real part:

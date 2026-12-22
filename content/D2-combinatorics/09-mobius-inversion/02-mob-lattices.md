@@ -10,6 +10,9 @@ In the subsets of a set, two sets $S$ and $T$ have a smallest set above both, th
 A **lattice** is a poset $L$ in which each two elements $s, t$ have a [[least-upper-bound|least upper bound]] $s \vee t$, their join, and a [[greatest-lower-bound|greatest lower bound]] $s \wedge t$, their meet.
 :::
 
+::: lean def:mob-lattice
+:::
+
 By F1, a least upper bound is unique when it exists, so $s \vee t$ and $s \wedge t$ are well defined. By induction each finite nonempty subset of $L$ has a join and a meet. So a finite lattice has a least element $\hat{0}$, the meet of all its elements, and a greatest element $\hat{1}$. Each interval of a lattice is again a lattice, with the same meets and joins.
 
 Not every poset with $\hat{0}$ and $\hat{1}$ is a lattice. Take two elements $a, b$ above $\hat{0}$, two elements $c, d$ that each cover both $a$ and $b$, and $\hat{1}$ above $c$ and $d$. Then $a$ and $b$ have the two upper bounds $c$ and $d$, which are not comparable, so $a \vee b$ does not exist.
@@ -38,6 +41,9 @@ The fourth lattice is the one of @fig:mob-opening.
 
 ::: definition def:mob-partition-lattice (Partition lattice)
 Let $\sigma$ and $\tau$ be set partitions of $[n]$. Then $\sigma$ refines $\tau$, written $\sigma \le \tau$, if each block of $\sigma$ lies inside a block of $\tau$. The set partitions of $[n]$ ordered by refinement form the **partition lattice** $\Pi_n$.
+:::
+
+::: lean def:mob-partition-lattice
 :::
 
 Refinement is a partial order. The least element $\hat{0}$ of $\Pi_n$ is the partition into $n$ singletons, and the greatest element $\hat{1}$ is the partition with one block. The meet $\sigma \wedge \tau$ has as blocks the nonempty intersections of a block of $\sigma$ with a block of $\tau$. The join $\sigma \vee \tau$ puts $i$ and $j$ in the same block when a sequence $i = i_0, i_1, \dots, i_m = j$ has each two neighbours in the same block of $\sigma$ or of $\tau$. So $\Pi_n$ is a lattice. Its number of elements is the [[bell-number|Bell number]] of D1, and it is graded with the rank $n - k$ for a partition into $k$ blocks. There are $S(n, k)$ elements of rank $n - k$.

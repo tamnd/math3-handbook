@@ -8,6 +8,9 @@ In 1880 P. G. Tait turned the four color problem into a problem on edge coloring
 A **Tait coloring** of a cubic graph is an edge coloring with three colors.
 :::
 
+::: lean def:ecol-tait-coloring
+:::
+
 A cubic graph has a Tait coloring if and only if it is of class one. So the snarks of @sec:ecol-classes are the cubic graphs without bridges and without a Tait coloring.
 
 ## Colors as pairs of bits

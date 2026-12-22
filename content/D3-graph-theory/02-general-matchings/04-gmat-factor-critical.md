@@ -10,12 +10,18 @@ In @fig:gmat-opening each odd component falls short of a perfect matching by one
 A graph $G$ is **factor-critical** when $G - v$ has a perfect matching for every vertex $v$ of $G$.
 :::
 
+::: lean def:gmat-factor-critical
+:::
+
 The graph $K_1$, the odd cycles and the complete graphs $K_{2k+1}$ are factor-critical. A factor-critical graph has an odd number of vertices. It is also connected. If $G$ had two components $K$ and $L$, then $G - v$ with $v \in K$ would make $\lvert L \rvert$ even, and $G - u$ with $u \in L$ would make $\lvert L \rvert$ odd. A bipartite graph with at least two vertices is not factor-critical: the removal of a vertex of the smaller side leaves sides of different sizes.
 
 Ears describe these graphs, as they describe the 2-connected graphs in Chapter 1. Recall from @def:kcon-ear-decomposition that an ear of a subgraph $H$ is a path with its two ends in $H$ and its inner vertices outside $H$. A closed ear of $H$ is a cycle with exactly one vertex in $H$.
 
 ::: definition def:gmat-odd-ear (Odd ear decomposition)
 An **odd ear decomposition** of a graph $G$ is a sequence $P_0, P_1, \dots, P_k$ of subgraphs whose union is $G$. Here $P_0$ is a single vertex, and each $P_i$ with $i \ge 1$ is an ear or a closed ear of $P_0 \cup \dots \cup P_{i-1}$ with an odd number of edges.
+:::
+
+::: lean def:gmat-odd-ear
 :::
 
 An ear with $\ell$ edges brings $\ell - 1$ new vertices, an even number. So a graph with an odd ear decomposition has an odd number of vertices, and the decomposition has $m - n + 1$ ears after $P_0$. @fig:gmat-odd-ears shows an odd ear decomposition with four ears.

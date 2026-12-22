@@ -14,6 +14,9 @@ $$ B(z) = z^m \prod_{n=1}^{\infty} \frac{|a_n|}{a_n} \, \frac{a_n - z}{1 - \bar 
 when the product converges.
 :::
 
+::: lean def:ent-blaschke
+:::
+
 A finite Blaschke product is holomorphic on a disc $D(0, R)$ with $R > 1$, it has the zeros $a_k$, and $|B| = 1$ on the circle by @prop:conf-phi. By the maximum modulus principle $|B| < 1$ on $\mathbb{D}$. For $n = 1$ the finite Blaschke products are the automorphisms of the disc (@thm:conf-disc-automorphisms). @fig:ent-blaschke shows one of degree $3$.
 
 ::: figure fig:ent-blaschke {fig=n5-ent-blaschke width=0.42}

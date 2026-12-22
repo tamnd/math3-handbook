@@ -1,7 +1,7 @@
 ---
 title: Định lý Cauchy trong một đĩa
 source: content/N5-complex-analysis/03-cauchy-theorem/05-cint-disc.md
-source_hash: "cbe98251"
+source_hash: "3cd7b4a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ với mỗi đường cong đóng trơn từng khúc $\gamma$ trong $U$.
 
 ::: proof
 Cho $T \subseteq U$ là một tam giác có $c$ là một đỉnh. Theo @thm:cint-goursat, ở dạng nào trong hai dạng của nó cũng vậy, $\oint_{\partial T} f = 0$. Vậy @cor:cint-primitive-star cho nguyên hàm $F(z) = \int_{[c, z]} f(w) \, dw$. Khi đó @eq:cint-cauchy suy ra từ @thm:cint-primitive-integral.
+:::
+
+::: lean thm:cint-cauchy-disc
 :::
 
 Đây là **định lý Cauchy** ở dạng đầu tiên. @fig:cint-star vẽ một tập hình sao và các đoạn thẳng từ tâm của nó xác định nguyên hàm. Một đĩa có hình sao đối với tâm của nó, và một tập lồi có hình sao đối với mỗi điểm của nó.

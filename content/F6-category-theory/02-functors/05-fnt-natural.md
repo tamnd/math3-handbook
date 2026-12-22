@@ -12,6 +12,9 @@ $$ G(f) \circ \alpha_X = \alpha_Y \circ F(f) . $$
 The morphism $\alpha_X$ is the component of $\alpha$ at $X$. The equation is the naturality square of $f$.
 :::
 
+::: lean def:fnt-natural
+:::
+
 The left half of @fig:fnt-naturality draws the square. Going right and then down, or down and then right, gives the same morphism $F(X) \to G(Y)$. The components are chosen one object at a time, and the squares tie the choices together.
 
 ::: figure fig:fnt-naturality {fig=f6-fnt-naturality width=0.9}
@@ -28,6 +31,9 @@ The quotient maps $q_G \colon G \to G/G'$ form a natural transformation from the
 Let $f \colon G \to H$ be a homomorphism, and $\bar f$ the induced map $gG' \mapsto f(g)H'$. Then $\bar f(q_G(g)) = f(g) H' = q_H(f(g))$ for each $g \in G$.
 :::
 
+::: lean prop:fnt-abelianization-natural
+:::
+
 Naturality is a strong condition. The natural transformations from the identity functor of $\mathsf{B}G$ to itself are the elements $a \in G$ with $g a = a g$ for all $g$, so they form the center of $G$. For $S_3$ there is one, the unit. Most families of maps are not natural.
 
 ## The double dual
@@ -42,6 +48,9 @@ The maps $E_V$ form a natural transformation $E$ from the identity functor of $\
 Let $T \colon V \to W$ be linear, $v \in V$ and $\varphi \in W^{*}$. Then
 $$ T''(E_V(v))(\varphi) = E_V(v)(T'(\varphi)) = (\varphi \circ T)(v) = \varphi(T v) = E_W(T v)(\varphi) . $$
 So $T'' \circ E_V = E_W \circ T$. The second claim is the theorem of A2.
+:::
+
+::: lean thm:fnt-double-dual
 :::
 
 @fig:fnt-double-dual draws the square for a map $\mathbb{Q}^2 \to \mathbb{Q}^3$, and the program checks it on vectors and functionals.
@@ -62,6 +71,9 @@ $$ T'(\theta_V(T v)) = 2\, \theta_V(2v) = 4\, \theta_V(v) . $$
 Naturality gives $4\, \theta_V(v) = \theta_V(v)$, so $\theta_V(v) = 0$ for every $v$. Then $\theta_V$ is not an isomorphism, a contradiction.
 :::
 
+::: lean thm:fnt-no-natural-dual
+:::
+
 The proof uses one space and one scalar. In terms of a bilinear form $B(v, w) = \theta_V(v)(w)$, naturality says that $B(Tv, Tw) = B(v, w)$ for every isomorphism $T$, and the scalar $2$ multiplies $B$ by $4$. This is the precise form of the remark of A2 that the map $V \to V^{*}$ "depends on the basis".
 
 ## The determinant
@@ -76,6 +88,9 @@ The maps $\det_R \colon \mathrm{GL}_n(R) \to R^{\times}$ form a natural transfor
 Each $\det_R$ is a homomorphism of groups, by $\det(AB) = \det A \det B$, and it takes values in $R^{\times}$, since $\det A \det A^{-1} = 1$. The determinant is a polynomial in the entries with integer coefficients, the sum over permutations of A1. A ring homomorphism $f$ respects sums, products and the integers. So $f(\det A) = \det f(A)$, where $f(A)$ applies $f$ to the entries.
 :::
 
+::: lean prop:fnt-determinant
+:::
+
 @fig:fnt-determinant draws the square for $f \colon \mathbb{Z} \to \mathbb{Z}/5$.
 
 ::: figure fig:fnt-determinant {fig=f6-fnt-determinant width=0.6}
@@ -88,6 +103,9 @@ The determinant square $\det \circ \mathrm{GL}_2(f) = f^{\times} \circ \det$ for
 A natural transformation $\alpha \colon F \Rightarrow G$ is a **natural isomorphism** when each component $\alpha_X$ is an isomorphism. Then we write $F \cong G$.
 :::
 
+::: lean def:fnt-natural-iso
+:::
+
 The double dual map is a natural isomorphism on the spaces of finite dimension. The test of an isomorphism is one object at a time, and the inverses are natural with no extra work.
 
 ::: theorem thm:fnt-componentwise-iso (Inverses of natural isomorphisms)
@@ -96,6 +114,9 @@ Let $\alpha \colon F \Rightarrow G$ be a natural transformation. Then $\alpha$ i
 
 ::: proof
 If such a $\beta$ exists, each $\alpha_X$ has the inverse $\beta_X$. Conversely, let each $\alpha_X$ be an isomorphism, and let $\beta_X = \alpha_X^{-1}$. For $f \colon X \to Y$, compose the square $G(f) \circ \alpha_X = \alpha_Y \circ F(f)$ with $\alpha_Y^{-1}$ on the left and $\alpha_X^{-1}$ on the right. This gives $\alpha_Y^{-1} \circ G(f) = F(f) \circ \alpha_X^{-1}$, which is the naturality square of $\beta$.
+:::
+
+::: lean thm:fnt-componentwise-iso
 :::
 
 ## Listing natural transformations

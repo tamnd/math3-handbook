@@ -1,7 +1,7 @@
 ---
 title: Các đối ngẫu
 source: content/F6-category-theory/03-equivalences/06-eqv-duality.md
-source_hash: "b69b9119"
+source_hash: "ed52b416"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một số tương đương hữu ích nhất đảo ngược chiều các mũi 
 Một **tương đương đối ngẫu** giữa $\mathcal{C}$ và $\mathcal{D}$ là một tương đương phạm trù $\mathcal{C}^{\mathrm{op}} \simeq \mathcal{D}$. Khi đó $\mathcal{C}$ và $\mathcal{D}$ là **tương đương đối ngẫu**.
 :::
 
+::: lean def:eqv-dual
+:::
+
 Viết ra cụ thể, một tương đương đối ngẫu là một cặp hàm tử phản biến $F \colon \mathcal{C} \to \mathcal{D}$ và $G \colon \mathcal{D} \to \mathcal{C}$ cùng các đẳng cấu tự nhiên $1_{\mathcal{C}} \cong G \circ F$ và $1_{\mathcal{D}} \cong F \circ G$. Hợp thành của hai hàm tử phản biến là hiệp biến, nên cả hai hợp thành đều là hàm tử theo nghĩa thông thường. Theo tiêu chuẩn, một hàm tử phản biến là một phần của một tương đương đối ngẫu khi và chỉ khi mỗi ánh xạ $\mathcal{C}(X, Y) \to \mathcal{D}(F(Y), F(X))$ là một song ánh và mỗi vật của $\mathcal{D}$ đẳng cấu với một $F(X)$ nào đó.
 
 ## Không gian hữu hạn chiều
@@ -24,6 +27,9 @@ Hàm tử $V \mapsto V^{*}$, $T \mapsto T'$ là một tương đương đối ng
 
 ::: proof
 Cho $D \colon \mathsf{FinVect}_K^{\mathrm{op}} \to \mathsf{FinVect}_K$ là hàm tử không gian đối ngẫu, và lấy chính $D$, đọc như một hàm tử phản biến theo chiều ngược lại, làm ứng viên cho nghịch đảo. Cả hai hợp thành đều biến $V$ thành $V^{**}$ và $T$ thành $T''$. Các ánh xạ thế giá trị $E_V \colon V \to V^{**}$ là tự nhiên theo @thm:fnt-double-dual, và chúng là đẳng cấu khi số chiều hữu hạn (A2, @thm:dual-double-dual). Vậy $E$ là một đẳng cấu tự nhiên $1 \Rightarrow D \circ D^{\mathrm{op}}$ giữa các hàm tử trên $\mathsf{FinVect}_K$. Đọc trong phạm trù đối, các nghịch đảo $E_V^{-1}$ cho một đẳng cấu tự nhiên $1 \Rightarrow D^{\mathrm{op}} \circ D$ trên $\mathsf{FinVect}_K^{\mathrm{op}}$. @fig:eqv-dual-vect cho thấy hình vuông tự nhiên của $E$.
+:::
+
+::: lean thm:eqv-dual-vect
 :::
 
 Hai hướng của đại số tuyến tính gặp nhau ở đây. Chương 2 đã chỉ ra rằng trên $\mathbb{Q}$ không có họ đẳng cấu $V \to V^{*}$ nào là tự nhiên (@thm:fnt-no-natural-dual). Định lý này nói một điều khác: phạm trù tương đương với phạm trù đối của nó, và tương đương đó chính là phép lấy đối ngẫu. Một không gian con $U \subseteq V$ đi tới một thương $V^{*} \to U^{*}$, một ánh xạ đơn ánh đi tới một ánh xạ toàn ánh, và hạt nhân của $T$ ứng với đối hạt nhân của $T'$.
@@ -48,6 +54,9 @@ Hàm tử phản biến $\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBool}
 *Mỗi đại số Boole hữu hạn là một tập lũy thừa.* Cho $B$ hữu hạn. Một nguyên tử là một phần tử cực tiểu của $B \setminus \{0\}$. Gọi $A$ là tập các nguyên tử và đặt $h(b) = \{a \in A : a \le b\}$. Với một nguyên tử $a$ và một $b$ bất kỳ, phần tử $a \wedge b$ bằng $0$ hoặc $a$, vì $a \wedge b \le a$. Nếu $a \wedge b = 0$ thì $a = a \wedge (b \vee b') = a \wedge b'$. Vậy $a$ nằm dưới $b$ hoặc dưới $b'$, và không nằm dưới cả hai, vì $b \wedge b' = 0$. Do đó $h(b') = A \setminus h(b)$. Ngoài ra $a \le b \wedge c$ khi và chỉ khi $a \le b$ và $a \le c$, nên $h(b \wedge c) = h(b) \cap h(c)$. Theo các luật De Morgan, $h$ cũng giữ $\vee$, và $h(0) = \varnothing$, $h(1) = A$. Vậy $h$ là một đồng cấu $B \to \mathcal{P}(A)$.
 
 Mỗi phần tử $b \ne 0$ có một nguyên tử nằm dưới nó, vì $B$ hữu hạn. Nếu $b \ne c$ thì $b \wedge c' \ne 0$ hoặc $c \wedge b' \ne 0$, vì nếu không thì $b \le c \le b$. Một nguyên tử nằm dưới $b \wedge c'$ thuộc $h(b)$ và không thuộc $h(c)$, nên $h$ là đơn ánh. Với $S \subseteq A$, gọi $s$ là cận trên nhỏ nhất của $S$. Một nguyên tử $a \notin S$ gặp mỗi $t \in S$ tại $0$, vì $a \wedge t$ hoặc bằng $0$, hoặc bằng cả $a$ lẫn $t$. Vậy $a \wedge s = 0$ theo tính phân phối, và $h(s) = S$. Do đó $h$ là một đẳng cấu $B \cong \mathcal{P}(A)$, và $\mathcal{P}$ đạt tới mọi vật sai khác đẳng cấu.
+:::
+
+::: lean thm:eqv-boolean
 :::
 
 Vậy một đại số Boole hữu hạn có $2^n$ phần tử, và một đồng cấu $\mathcal{P}(X) \to \mathcal{P}(Y)$ là nghịch ảnh của đúng một ánh xạ $Y \to X$. Có $|X|^{|Y|}$ đồng cấu như vậy. @fig:eqv-boolean cho thấy một đồng cấu trong số đó.

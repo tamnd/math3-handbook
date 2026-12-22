@@ -40,6 +40,9 @@ $$ D(x) = \exp \Bigl( \log \frac{1}{1 - x} - x \Bigr) = \frac{\exp(-x)}{1 - x} .
 A derangement is a permutation with no cycle of length 1. So $R = \{2, 3, \dots\}$, and the sum in part 1 of @prop:lbl-restricted-blocks is $\log \frac{1}{1 - x} - x$. Part 1 of @lem:smb-exp-log splits the exponential into a product.
 :::
 
+::: lean cor:lbl-derangements-egf
+:::
+
 This is the series @eq:gf-derangement-egf of D1, found there from the fixed points. Here it comes from the cycles. The odd cycles give a series with a square root, and a recurrence that is easier to use than the series.
 
 ::: proposition prop:lbl-odd-cycles (Odd cycles)
@@ -69,6 +72,9 @@ Moreover the coefficient of $x^n/n!$ in the first series is the rising factorial
 
 ::: proof
 The two series are part 4 of @thm:lbl-exponential-formula for the cycles of the permutations and for the blocks of the set partitions. Let $F$ be the first series, and $f_n(u)$ the coefficient of $x^n/n!$. By part 2 of @lem:smb-exp-log, $F' = \frac{u}{1 - x} F$, so $(1 - x) F' = u F$. The coefficients of $x^n/n!$ give $f_{n+1} - n f_n = u f_n$, so $f_{n+1} = (u + n) f_n$ with $f_0 = 1$, and $f_n = u^{\overline{n}}$.
+:::
+
+::: lean thm:lbl-stirling-bgf
 :::
 
 The last claim is @eq:ptn-rising of D1, and the coefficient of $u^k$ in the second series is the series @eq:gf-stirling-egf of D1. The bivariate series also gives means. The mean number of cycles of a permutation of $[n]$ is the derivative of $u^{\overline{n}}$ in $u$ at $u = 1$, divided by $n!$, as in @thm:smb-mean-variance. This is the harmonic number $1 + \frac12 + \dots + \frac1n$, as @exr:lbl-mean-cycles asks you to show.
