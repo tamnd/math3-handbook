@@ -7676,3 +7676,50 @@
   home: A10/01-chain-complexes/08-chcx-double
   prerequisites: [double-complex-commuting]
   mathlib: HomologicalComplex₂.total
+- id: long-exact-cohomology-sequence
+  term:
+    en: long exact cohomology sequence
+    vi: dãy khớp dài đối đồng điều
+  forms:
+    en: [long exact cohomology sequences]
+    vi: [các dãy khớp dài đối đồng điều]
+  home: A10/02-long-exact-sequences/02-lexh-sequence
+  prerequisites: [cochain-complex, snake-lemma, exact-sequence]
+  mathlib: CategoryTheory.ShortComplex.ShortExact.δ
+- id: bockstein-homomorphism
+  term:
+    en: Bockstein homomorphism
+    vi: đồng cấu Bockstein
+  forms:
+    en: [Bockstein homomorphisms]
+    vi: [các đồng cấu Bockstein]
+  home: A10/02-long-exact-sequences/03-lexh-bockstein
+  prerequisites: [long-exact-cohomology-sequence]
+- id: cone-of-morphism
+  term:
+    en: cone of a morphism of complexes
+    vi: nón của một cấu xạ phức
+  forms:
+    en: [cone of a morphism, cones of morphisms of complexes]
+    vi: [nón của một cấu xạ]
+  home: A10/02-long-exact-sequences/04-lexh-cone
+  prerequisites: [morphism-of-complexes, shift-of-complex]
+  mathlib: CochainComplex.mappingCone
+- id: degreewise-split-sequence
+  term:
+    en: degreewise split sequence
+    vi: dãy chẻ ra theo từng bậc
+  forms:
+    en: [degreewise split sequences]
+    vi: [các dãy chẻ ra theo từng bậc]
+  home: A10/02-long-exact-sequences/05-lexh-ses-cone
+  prerequisites: [morphism-of-complexes, cone-of-morphism]
+- id: cylinder-of-morphism
+  term:
+    en: cylinder of a morphism of complexes
+    vi: trụ của một cấu xạ phức
+  forms:
+    en: [cylinder of a morphism, cylinders of morphisms of complexes]
+    vi: [trụ của một cấu xạ]
+  home: A10/02-long-exact-sequences/05-lexh-ses-cone
+  prerequisites: [cone-of-morphism, homotopy-of-complexes]

@@ -6,7 +6,7 @@ title: Turning the triangle
 
 A morphism $f\colon A \to B$ of complexes in an additive category gives the sequence
 $$ A \xrightarrow{\ f\ } B \xrightarrow{\ \iota\ } \operatorname{cone}(f) \xrightarrow{\ \pi\ } A[1] . $$ {#eq:lexh-triangle}
-We call it the *cone triangle* of $f$. The next morphism would be $f[1]\colon A[1] \to B[1]$, so the sequence goes on without end. On cohomology it is @eq:lexh-cone-long. There no term is special. We now show that this is true for the complexes themselves, in $\mathsf{K}(\mathcal{A})$. The cone triangle of $\iota\colon B \to \operatorname{cone}(f)$ has the complex $\operatorname{cone}(\iota)$ in the third place, and this is a large complex: it contains $B$ twice.
+We call it the *cone triangle* of $f$. On cohomology it is @eq:lexh-cone-long, where no term is special. We now show that this is true for the complexes themselves, in $\mathsf{K}(\mathcal{A})$. The cone triangle of $\iota\colon B \to \operatorname{cone}(f)$ has the third complex $\operatorname{cone}(\iota)$, which contains $B$ twice.
 
 ::: theorem thm:lexh-rotation (Rotation)
 Let $f\colon A \to B$ be a morphism of complexes in an additive category, and let $\iota\colon B \to \operatorname{cone}(f)$ be as in @eq:lexh-iota-pi. The morphism
@@ -23,19 +23,19 @@ $$ \begin{aligned} (dh + hd)(b', a, b) &= (-db,\ 0,\ b) + (b' + fa + db,\ 0,\ 0)
 The morphism $\operatorname{cone}(f) \to \operatorname{cone}(\iota)$ is $(a, b) \mapsto (0, a, b)$, and $\rho$ sends this to $a$. The morphism $\operatorname{cone}(\iota) \to B[1]$ is $(b', a, b) \mapsto b'$, and it sends $\sigma(a)$ to $-fa$.
 :::
 
-The minus sign is necessary. The term $b'$ in the differential must cancel $fa$, so $\sigma$ has the component $-fa$. @fig:lexh-rotation shows three turns.
+The minus sign is necessary: the term $b'$ in the differential must cancel $fa$. @fig:lexh-rotation shows three turns.
 
 ::: figure fig:lexh-rotation {fig=a10-lexh-rotation width=0.95}
 Three turns of a cone triangle. Each turn drops the first object and adds its shift at the end, with a minus sign on the new morphism. After three turns the three objects are back, shifted by $1$, and all three morphisms have changed their sign.
 :::
 
-Apply the theorem again to @eq:lexh-rotated. The triangles after two and three turns are
-$$ \operatorname{cone}(f) \xrightarrow{\ \pi\ } A[1] \xrightarrow{-f[1]} B[1] \xrightarrow{-\iota[1]} \operatorname{cone}(f)[1], \qquad A[1] \xrightarrow{-f[1]} B[1] \xrightarrow{-\iota[1]} \operatorname{cone}(f)[1] \xrightarrow{-\pi[1]} A[2] . $$
-The second one agrees with a direct computation: the complex $\operatorname{cone}(-f[1])$ is equal to $\operatorname{cone}(f)[1]$, since both have the differential $(a, b) \mapsto (da,\ -fa - db)$. Chapter 11 takes these properties as axioms for a triangulated category.
+After three turns we have the triangle
+$$ A[1] \xrightarrow{-f[1]} B[1] \xrightarrow{-\iota[1]} \operatorname{cone}(f)[1] \xrightarrow{-\pi[1]} A[2] . $$
+This agrees with a direct computation: the complex $\operatorname{cone}(-f[1])$ is equal to $\operatorname{cone}(f)[1]$, since both have the differential $(a, b) \mapsto (da,\ -fa - db)$. Chapter 11 takes these properties as axioms for a triangulated category.
 
 ## Long exact sequences of homotopy classes
 
-The cohomology of a complex of modules is a group of homotopy classes, $H^n(C) = \operatorname{Hom}_{\mathsf{K}}(R, C[n])$, by @thm:chcx-hom-cohomology with the module $R$ in degree $0$. So the next result contains @eq:lexh-cone-long, and it holds in every additive category.
+By @thm:chcx-hom-cohomology, $H^n(C) = \operatorname{Hom}_{\mathsf{K}}(R, C[n])$ for a complex $C$ of $R$-modules. So the next result contains @eq:lexh-cone-long, and it holds in every additive category.
 
 ::: corollary cor:lexh-hom-sequence (Homotopy classes and the cone)
 Let $f\colon A \to B$ be a morphism of complexes in an additive category $\mathcal{A}$, and let $X$ be a complex. Write $[X, Y]$ for $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(X, Y)$. The sequences of abelian groups

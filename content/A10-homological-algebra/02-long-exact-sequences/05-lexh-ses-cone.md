@@ -4,7 +4,7 @@ title: A short exact sequence is a cone
 
 ## The comparison
 
-Let $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ be a short exact sequence of complexes. Then $C$ is the cokernel of $f$. The cone of $f$ is another complex behind $A \to B$, and it is made without any choice. The two are related by the morphism
+Let $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ be a short exact sequence of complexes. Then $C$ is the cokernel of $f$. It is related to the cone of $f$ by the morphism
 $$ \varphi\colon \operatorname{cone}(f) \to C, \qquad \varphi(a, b) = gb . $$ {#eq:lexh-phi}
 It commutes with the differentials, because $g(fa + db) = dgb$.
 
@@ -16,11 +16,11 @@ For a short exact sequence of complexes in an abelian category, $\varphi\colon \
 $\varphi$ is epi, because $g$ is. Its kernel consists of the $(a, b)$ with $gb = 0$, that is $b = fa'$ for a unique $a'\colon X \to A^i$. So $(a, a') \mapsto (a, fa')$ is an isomorphism from $\operatorname{cone}(1_A)$ to $\ker \varphi$, and it commutes with the differentials since $d(a, fa') = (-da,\ f(a + da'))$. By @ex:lexh-cones, $\operatorname{cone}(1_A)$ is contractible, so $\ker \varphi$ is acyclic. The long exact sequence of $0 \to \ker\varphi \to \operatorname{cone}(f) \to C \to 0$ shows that $\varphi$ is a quasi-isomorphism.
 :::
 
-So every short exact sequence is the sequence of a cone, up to a quasi-isomorphism. For $n\colon C \to C$ this is the claim of @ex:lexh-cones that $\operatorname{cone}(n)$ has the cohomology of $C/nC$.
+For $n\colon C \to C$ this is the claim of @ex:lexh-cones that $\operatorname{cone}(n)$ has the cohomology of $C/nC$.
 
 ## A sign
 
-The cone gives a morphism to $A[1]$. Now $H^i(C)$ has two morphisms to $H^{i+1}(A)$: the connecting morphism $\delta$, and the morphism $H^i(\pi) H^i(\varphi)^{-1}$ through the cone. They are not equal.
+Now $H^i(C)$ has two morphisms to $H^{i+1}(A)$: the connecting morphism $\delta$, and $H^i(\pi) H^i(\varphi)^{-1}$ through the cone. They are not equal.
 
 ::: proposition prop:lexh-triangle-sign (The sign of the triangle)
 For a short exact sequence of complexes in an abelian category,
@@ -36,7 +36,7 @@ Let $(a, b)\colon X \to \operatorname{cone}(f)^i$ be a cocycle. Then $da = 0$ an
 Let $A = \mathbb{F}_3[-1]$, let $B$ be $\mathbb{F}_3 \xrightarrow{1} \mathbb{F}_3$ in the degrees $0$ and $1$, and let $C = \mathbb{F}_3$ in degree $0$. The inclusion $f$ in degree $1$ and the quotient $g$ in degree $0$ make a short exact sequence. Let $c = 1$. Its lift is $b = 1$, and $db = 1$, so $\delta[1] = [1]$. A cocycle of $\operatorname{cone}(f)$ in degree $0$ is a pair $(a, b)$ with $a + b = 0$. The one that goes to $c = 1$ is $(-1, 1)$, and $\pi(-1, 1) = -1$. In $\mathbb{F}_3$ we have $-1 \neq 1$.
 :::
 
-The sign cannot be moved away for all sequences at once. If we replace $\pi$ by $-\pi$, the sign leaves @eq:lexh-sign. But then the morphism that the cone sequence of $f$ attaches to $A[1]$ in @prop:lexh-cone-sequence is $-H(f)$. This book keeps $\pi$, and it puts the sign into the comparison. @exr:lexh-negative studies the other choice.
+This book keeps $\pi$ and puts the sign into the comparison. @exr:lexh-negative studies the other choice, $-\pi$.
 
 ## Sequences that split in each degree
 
@@ -79,7 +79,7 @@ So in $\mathsf{K}(\mathcal{A})$ the sequence $A \to B \to C$ together with $-\th
 
 ## The cylinder
 
-Every morphism becomes the first morphism of a degreewise split sequence, if we replace its target by a complex that is homotopy equivalent to it.
+Every morphism becomes the first morphism of a degreewise split sequence, if we replace its target by a homotopy equivalent complex.
 
 ::: definition def:lexh-cylinder (Cylinder of a morphism)
 Let $f\colon A \to B$ be a morphism of complexes in an additive category. The **cylinder of a morphism** $f$ is the complex $\operatorname{cyl}(f)$ with

@@ -15,9 +15,7 @@ is exact. It is the **long exact cohomology sequence**, and $\delta$ is its *con
 ::: proof
 For a complex $X$ the differential $d^i$ induces a morphism $\bar d_X\colon X^i/B^i(X) \to Z^{i+1}(X)$. By @eq:chcx-four-term its kernel is $H^i(X)$ and its cokernel is $H^{i+1}(X)$. Consider the diagram
 $$ \begin{array}{ccccccccc} & & A^i/B^i(A) & \to & B^i/B^i(B) & \to & C^i/B^i(C) & \to & 0 \\ & & \downarrow \bar d_A & & \downarrow \bar d_B & & \downarrow \bar d_C & & \\ 0 & \to & Z^{i+1}(A) & \to & Z^{i+1}(B) & \to & Z^{i+1}(C) & & \end{array} $$ {#eq:lexh-diagram}
-It commutes, since $f$ and $g$ are morphisms of complexes. The upper row consists of the cokernels of the three morphisms $d^{i-1}$, and the lower row of the kernels of the three morphisms $d^{i+1}$. So the rows are exact, by the two ends of @eq:chcx-snake for the differentials $d^{i-1}$ and $d^{i+1}$ of the given sequence. Here the upper row ends in $0$ because $g$ is epi in degree $i$, and the lower row begins with $0$ because $f$ is mono in degree $i + 1$. Now @thm:chcx-snake for @eq:lexh-diagram gives an exact sequence
-$$ H^i(A) \to H^i(B) \to H^i(C) \xrightarrow{\ \delta\ } H^{i+1}(A) \to H^{i+1}(B) \to H^{i+1}(C) . $$
-The sequences for $i$ and for $i + 1$ overlap in three terms, with the same morphisms between them. Every term of @eq:lexh-long-exact is an inner term of one of these sequences. So the long sequence is exact.
+It commutes, since $f$ and $g$ are morphisms of complexes. The upper row consists of the cokernels of the three morphisms $d^{i-1}$, and the lower row of the kernels of the three morphisms $d^{i+1}$. So the rows are exact, by the two ends of @eq:chcx-snake for the differentials $d^{i-1}$ and $d^{i+1}$ of the given sequence. Here the upper row ends in $0$ because $g$ is epi in degree $i$, and the lower row begins with $0$ because $f$ is mono in degree $i + 1$. Now @thm:chcx-snake for @eq:lexh-diagram gives the part of @eq:lexh-long-exact from $H^i(A)$ to $H^{i+1}(C)$ and its exactness. The parts for $i$ and for $i + 1$ overlap in three terms, with the same morphisms between them. Every term of @eq:lexh-long-exact is an inner term of one of these parts.
 :::
 
 ## The formula for the connecting morphism
@@ -47,7 +45,7 @@ Tensor the exact sequence $0 \to \mathbb{Z}/2 \xrightarrow{2} \mathbb{Z}/4 \to \
 $$ A\colon \mathbb{Z}/2 \xrightarrow{0} \mathbb{Z}/2, \qquad B\colon \mathbb{Z}/4 \xrightarrow{2} \mathbb{Z}/4, \qquad C\colon \mathbb{Z}/2 \xrightarrow{0} \mathbb{Z}/2 , $$
 with $f(1) = 2$ and $g(1) = 1$ in both degrees. We have $H^0(B) = \{0, 2\}$ and $H^1(B) = (\mathbb{Z}/4)/\{0, 2\}$, and the other four groups are $\mathbb{Z}/2$. So all six groups have order $2$.
 
-For $\delta$, take $c = 1$ in $C^0$. It lifts to $b = 1$ in $\mathbb{Z}/4$, then $db = 2$, and $2 = f(1)$. So $a = 1$ and $\delta$ is an isomorphism. With the lift $b = 3$ we find $db = 6 = 2$, and the same class. The other maps are now forced. $H^0(f)$ sends $1$ to $2$, so it is an isomorphism. $H^0(g)$ sends $2$ to $0$, so it is $0$. $H^1(f)$ sends $1$ to the class of $2$, which is $0$, and $H^1(g)$ is an isomorphism. The kernel of each map is the image of the one before.
+For $\delta$, take $c = 1$ in $C^0$. It lifts to $b = 1$ in $\mathbb{Z}/4$, then $db = 2$, and $2 = f(1)$. So $a = 1$ and $\delta$ is an isomorphism. With the lift $b = 3$ we find $db = 6 = 2$, and the same class. $H^0(f)$ sends $1$ to $2$, so it is an isomorphism, and $H^0(g)$ sends $2$ to $0$. $H^1(f)$ sends $1$ to the class of $2$, which is $0$, and $H^1(g)$ is an isomorphism. The kernel of each map is the image of the one before.
 :::
 
 ## Naturality
@@ -62,7 +60,7 @@ so the two long exact sequences and the three families $H(\alpha)$, $H(\beta)$, 
 
 ## The matrix of the connecting morphism
 
-For complexes of finite dimensional vector spaces the chase is linear algebra. The short exact sequence consists of matrices $f$ and $g$ in each degree.
+For complexes of finite dimensional vector spaces the chase is linear algebra.
 
 ::: algorithm alg:lexh-delta (The matrix of the connecting morphism)
 Input: a short exact sequence of bounded complexes of finite dimensional vector spaces over a field, by matrices, and a degree $i$. Output: the matrix of $\delta\colon H^i(C) \to H^{i+1}(A)$.
@@ -83,7 +81,7 @@ for j, c := range basisC {
 }
 ```
 
-The package `lexh` works over $\mathbb{F}_p$. Its tests build $500$ random short exact sequences and check that @eq:lexh-long-exact is exact at every term.
+The package works over $\mathbb{F}_p$. Its tests check @eq:lexh-long-exact for $500$ random short exact sequences.
 
 ::: check chk:lexh-sequence
 1. In @prop:lexh-delta-formula, let $c = gb$ with $db = 0$. What is $\delta[c]$?

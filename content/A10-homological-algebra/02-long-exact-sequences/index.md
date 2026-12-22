@@ -2,13 +2,13 @@
 title: Long exact sequences
 ---
 
-Three complexes stand in a short exact sequence, and we know the cohomology of two of them. What can we say about the third? Not everything: the three groups in one degree need not form a short exact sequence. What is missing sits one degree higher. A class of the quotient may fail to lift, and the obstacle is a class of the subcomplex in the next degree. @fig:lexh-ladder shows how the groups of all degrees then join into one thread.
+Three complexes stand in a short exact sequence, and we know the cohomology of two of them. What can we say about the third? A class of the quotient may fail to lift, and the obstacle is a class of the subcomplex in the next degree. @fig:lexh-ladder shows how the groups of all degrees join into one thread.
 
 ::: figure fig:lexh-ladder {fig=a10-lexh-ladder width=0.95}
 The long exact sequence as a spiral. Each turn has the cohomology of $A$, $B$ and $C$ in one degree. The colored arrow $\delta$ leads from $C$ in one degree to $A$ in the next.
 :::
 
-This chapter builds the thread in any abelian category, and then it asks where the arrow $\delta$ comes from. The answer is a complex, the cone of a morphism. Its cohomology measures how far the morphism is from an isomorphism on cohomology, and every short exact sequence of complexes is, up to a quasi-isomorphism, the sequence of a cone. The cone also has a symmetry that a short exact sequence does not have: we can turn it. After three turns we come back to the start, one degree higher. The derived category of Chapter 12 keeps the cones and forgets the short exact sequences.
+This chapter builds the thread in any abelian category, and then it asks where the arrow $\delta$ comes from. The answer is a complex, the cone of a morphism. Every short exact sequence of complexes is, up to a quasi-isomorphism, the sequence of a cone. The cone also has a symmetry that a short exact sequence does not have: we can turn it. After three turns we come back to the start, one degree higher.
 
 ## Goals
 

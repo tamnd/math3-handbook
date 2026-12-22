@@ -26,20 +26,18 @@ For part 2 let $\rho\colon H^i(C) \to H^i(C/nC)$ be the reduction, in every degr
 For part 3, multiplication by $n$ is well defined and mono from $C/nC$ to $C/n^2C$, because $C$ is torsion-free. The reductions $C \to C/nC$ and $C \to C/n^2C$ and the identity of $C/nC$ form a morphism from @eq:lexh-n to the new sequence. By @prop:lexh-natural the new connecting morphism is $\rho\delta = \beta$.
 :::
 
-The morphism $\beta$ is the **Bockstein homomorphism**. By part 3 it needs only the complex $C/n^2C$. For $n = p$ prime, $H(C/pC)$ is a graded vector space with a differential $\beta$ of degree $1$.
+The morphism $\beta$ is the **Bockstein homomorphism**. By part 3 it needs only the complex $C/n^2C$.
 
 ## The opening question
 
-For a chain complex, @eq:lexh-bockstein reads
-$$ 0 \to H_i(C)/nH_i(C) \to H_i(C/nC) \to {}_nH_{i-1}(C) \to 0 . $$ {#eq:lexh-bockstein-chain}
-Take $n = 2$ and the homology $\mathbb{Z}, \mathbb{Z}/2, 0$ of @eq:lexh-opening. The quotients $H_i/2H_i$ have the dimensions $1, 1, 0$, and the torsion groups ${}_2H_{i-1}$ in the same degrees $i = 0, 1, 2$ have the dimensions $0, 0, 1$. So the homology of $C/2C$ has the dimensions $1, 1, 1$, for every complex of torsion-free groups with this homology. The integral homology determines the size of the homology modulo $n$.
+For a chain complex the torsion in @eq:lexh-bockstein is the one of $H_{i-1}(C)$. Take $n = 2$ and the homology $\mathbb{Z}, \mathbb{Z}/2, 0$ of @eq:lexh-opening. The quotients $H_i/2H_i$ have the dimensions $1, 1, 0$, and the torsion groups ${}_2H_{i-1}$ in the same degrees $i = 0, 1, 2$ have the dimensions $0, 0, 1$. So the homology of $C/2C$ has the dimensions $1, 1, 1$, for every complex of torsion-free groups with this homology.
 
-It works for all complexes of torsion-free groups with finitely generated cohomology. A summand $\mathbb{Z}$ of $H^i(C)$ gives $\mathbb{Z}/n$ in $H^i(C/nC)$. A summand $\mathbb{Z}/m$ gives $\mathbb{Z}/\gcd(m, n)$ in two degrees: in $H^i(C/nC)$ as a quotient, and in $H^{i-1}(C/nC)$ as torsion. Chapter 5 shows that @eq:lexh-bockstein splits when the $C^i$ are free, but there is no natural choice of the splitting.
+In general, let the cohomology of $C$ be finitely generated. A summand $\mathbb{Z}$ of $H^i(C)$ gives $\mathbb{Z}/n$ in $H^i(C/nC)$. A summand $\mathbb{Z}/m$ gives $\mathbb{Z}/\gcd(m, n)$ in two degrees: in $H^i(C/nC)$ as a quotient, and in $H^{i-1}(C/nC)$ as torsion. Chapter 5 shows that @eq:lexh-bockstein splits when the $C^i$ are free, but there is no natural choice of the splitting.
 
 ## What the Bockstein homomorphism sees
 
 ::: example ex:lexh-four (A class of order four)
-Let $C$ be $\mathbb{Z} \xrightarrow{4} \mathbb{Z}$ in the degrees $0$ and $1$, and let $n = 2$. Then $H^0(C) = 0$ and $H^1(C) = \mathbb{Z}/4$. The complex $C/2C$ is $\mathbb{Z}/2 \xrightarrow{0} \mathbb{Z}/2$, so $H^0(C/2C) = H^1(C/2C) = \mathbb{Z}/2$. This agrees with @eq:lexh-bockstein, since ${}_2(\mathbb{Z}/4) = \{0, 2\}$ and $(\mathbb{Z}/4)/2(\mathbb{Z}/4)$ have two elements each.
+Let $C$ be $\mathbb{Z} \xrightarrow{4} \mathbb{Z}$ in the degrees $0$ and $1$, and let $n = 2$. Then $H^0(C) = 0$ and $H^1(C) = \mathbb{Z}/4$. The complex $C/2C$ is $\mathbb{Z}/2 \xrightarrow{0} \mathbb{Z}/2$, so $H^0(C/2C) = H^1(C/2C) = \mathbb{Z}/2$, in agreement with @eq:lexh-bockstein.
 
 Let $c = 1$ be the generator of $C^0$. Then $dc = 4 = 2 \cdot 2$, so $\delta[c]$ is the class of $2$ in $\mathbb{Z}/4$. It is not $0$. But its reduction modulo $2$ is $0$, so $\beta = 0$.
 :::
@@ -48,7 +46,7 @@ Let $c = 1$ be the generator of $C^0$. Then $dc = 4 = 2 \cdot 2$, so $\delta[c]$
 Two traces of a cyclic group modulo $2$. Left: for $H^1(C) = \mathbb{Z}/2$, the morphism $\beta$ joins the two traces. Right: for $H^1(C) = \mathbb{Z}/4$, the lower class goes to $2$ in $\mathbb{Z}/4$, whose reduction is $0$, and $\beta$ does not see the pair.
 :::
 
-For $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ the same computation gives $dc = 2 \cdot 1$, and $\beta$ is an isomorphism. @fig:lexh-bockstein compares the two. In general, let $p$ be a prime and let $H^{i+1}(C)$ be finitely generated. The rank of $\beta$ on $H^i(C/pC)$ is the number of summands $\mathbb{Z}/p$ in the decomposition of $H^{i+1}(C)$ into cyclic groups of prime power or infinite order. Each summand $\mathbb{Z}/p^k$ of it has one element of order $p$ up to multiples, namely $p^{k-1}$, and its reduction modulo $p$ is not $0$ exactly when $k = 1$. The summands with $k = 2$ need a second operation, on the cohomology of $\beta$. This leads to an exact couple (@exr:lexh-couple) and to the spectral sequences of Chapter 8.
+For $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ the same computation gives $dc = 2 \cdot 1$, and $\beta$ is an isomorphism. @fig:lexh-bockstein compares the two. In general, let $p$ be a prime and let $H^{i+1}(C)$ be finitely generated. The rank of $\beta$ on $H^i(C/pC)$ is the number of summands $\mathbb{Z}/p$ in the decomposition of $H^{i+1}(C)$ into cyclic groups of prime power or infinite order. Each summand $\mathbb{Z}/p^k$ of it has one element of order $p$ up to multiples, namely $p^{k-1}$, and its reduction modulo $p$ is not $0$ exactly when $k = 1$. The summands with $k = 2$ need a second operation, on the cohomology of $\beta$ (@exr:lexh-couple). Chapter 8 makes this into a spectral sequence.
 
 ::: check chk:lexh-bockstein
 1. Let $H^i(C) = \mathbb{Z}/6$ for $i = 3$ and $0$ otherwise, for a complex $C$ of torsion-free groups. Find the orders of the groups $H^i(C/4C)$.

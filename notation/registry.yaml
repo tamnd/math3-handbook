@@ -5094,6 +5094,8 @@ symbols:
         meaning: a barrier at a boundary point, a superharmonic function that is 0 there and positive elsewhere
       - scope: P4/10-brownian-construction
         meaning: the excess of the exponent in the Kolmogorov-Chentsov condition
+      - scope: A10/02-long-exact-sequences
+        meaning: 'the Bockstein homomorphism'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -7430,6 +7432,8 @@ symbols:
     local:
       - scope: G5
         meaning: the set of homotopy classes of maps from X to Y
+      - scope: A10/02-long-exact-sequences
+        meaning: 'the group of homotopy classes of morphisms from a complex X to a complex Y'
   # G4 Manifolds, Chapter 7
   - latex: '\mathfrak{X}^*(M)'
     meaning: the vector space of the smooth covector fields on a manifold M
@@ -11741,4 +11745,11 @@ symbols:
     volume: A10
   - latex: 'F^pH^n'
     meaning: 'the step p of the decreasing filtration on the limit H^n of a spectral sequence'
+    volume: A10
+  # A10 Homological Algebra, Chapter 2
+  - latex: '\operatorname{cyl}(.)'
+    meaning: 'the cylinder of a morphism f from A to B of complexes, with A^i + A^(i+1) + B^i in degree i'
+    volume: A10
+  - latex: '{}_nM'
+    meaning: 'the n-torsion of an abelian group M, the elements x with nx = 0'
     volume: A10

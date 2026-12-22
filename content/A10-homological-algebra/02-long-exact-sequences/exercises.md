@@ -61,7 +61,7 @@ A *periodic complex* consists of two abelian groups $C^0, C^1$ and homomorphisms
 
 1. Show that a short exact sequence of periodic complexes gives an exact hexagon of six groups.
 2. Suppose that $H^0(C)$ and $H^1(C)$ are finite, and put $h(C) = |H^0(C)| / |H^1(C)|$. Show that $h(B) = h(A) h(C)$ in a short exact sequence in which all these groups are finite.
-3. Show that $h(C) = 1$ when $C^0$ and $C^1$ are finite.
+3. Let $C^0$ and $C^1$ be finite. Show that $h(C) = |C^0| / |C^1|$. So $h(C) = 1$ when they have the same order.
 :::
 
 ::: exercise exr:lexh-triple {level=3}
