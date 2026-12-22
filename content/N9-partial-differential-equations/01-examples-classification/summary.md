@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- Solutions of a partial differential equation contain free functions. The terms of the highest order give its order and its class (@def:pcl-order-linear).
+- Solutions of a partial differential equation contain free functions. The terms of the highest order give its order and decide whether it is quasilinear (@def:pcl-order-linear).
 - A balance law is the equation $u_t + \operatorname{div} \mathbf{F} = f$ (@prop:pcl-balance). With a law for the flux it gives the transport, heat, wave and Laplace equations.
 - In two variables the sign of $b^2 - ac$ gives the type, which does not depend on the coordinates (@def:pcl-types, @prop:pcl-invariant). Near a point of constant type there are canonical forms: $v_{\xi\eta}$, $v_{\eta\eta}$ or $v_{\xi\xi} + v_{\eta\eta}$ plus lower terms (@thm:pcl-canonical).
 - In $n$ variables the type comes from the signs of the eigenvalues of the principal symbol (@def:pcl-symbol, @def:pcl-types-n, @prop:pcl-sylvester).

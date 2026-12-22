@@ -175,7 +175,7 @@ The function `BestFactor` of the package gives these numbers.
 | $16$ | $1.68$ | $67$ | $491$ | $0.190$ | $0.195$ |
 | $32$ | $1.83$ | $135$ | $1820$ | $0.093$ | $0.098$ |
 
-The best factor moves toward $2$ as $N$ grows. The number of sweeps doubles with $N$ for the best factor, and it grows by a factor near $4$ for $\omega = 1$. The last two columns are close, which suggests $\omega = \frac{2}{1 + \sin(\pi/N)}$. This is Young's formula [@young1954]. The factor with the fewest sweeps is a little larger than the formula, because the stopping rule sees only a finite number of sweeps.
+The best factor moves toward $2$ as $N$ grows. Each time $N$ doubles, the number of sweeps doubles for the best factor, and it grows by a factor near $4$ for $\omega = 1$. The last two columns are close, which suggests $\omega = \frac{2}{1 + \sin(\pi/N)}$. This is Young's formula [@young1954]. The factor with the fewest sweeps is a little larger than the formula, because the stopping rule sees only a finite number of sweeps.
 :::
 
 ::: solution exr:plp-lean-add

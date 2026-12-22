@@ -50,7 +50,7 @@ Refinement is a partial order. The least element $\hat{0}$ of $\Pi_n$ is the par
 
 The intervals of $\Pi_n$ are products of smaller partition lattices, and this fact drives the computations of @sec:mob-computing.
 
-::: proposition prop:mob-partition-intervals (Intervals of the partition lattice)
+::: proposition prop:mob-partition-intervals (Intervals of the partition lattice) {lean="none: lattice isomorphisms of `Finpartition`, long"}
 Let $\sigma \le \tau$ in $\Pi_n$, and let the blocks $T_1, \dots, T_m$ of $\tau$ contain $c_1, \dots, c_m$ blocks of $\sigma$. Then $[\sigma, \tau]$ is isomorphic to $\Pi_{c_1} \times \dots \times \Pi_{c_m}$. In particular $[\sigma, \hat{1}]$ is isomorphic to $\Pi_k$, where $k$ is the number of blocks of $\sigma$.
 :::
 

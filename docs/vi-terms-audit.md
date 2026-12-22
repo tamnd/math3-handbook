@@ -2743,6 +2743,14 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | time average; space average | trung bình theo thời gian; trung bình theo không gian |
 | arithmetic-geometric mean; modulus; node (of a quadrature rule) | trung bình cộng-nhân; môđun; điểm nút |
 | rosette orbit; ring (in the plane) | quỹ đạo hình hoa thị; vành |
+| kick; perturbation; secular term (Chapter 11) | cú kích; nhiễu; số hạng trường kỳ |
+| averaging principle; averaged potential | nguyên lý trung bình hóa; thế lấy trung bình |
+| homological equation; Diophantine | phương trình đồng điều; Diophantus |
+| invariant circle; island; annulus | đường tròn bất biến; đảo; hình vành khăn |
+| twist map; twist theorem; return map | ánh xạ xoắn; định lý xoắn; ánh xạ quay về |
+| overlap (of resonances); Arnold diffusion | sự chồng lấn; khuếch tán Arnold |
+| slab; strip; gap; layer | tấm; dải; khe; lớp |
+| golden number; pigeonhole principle | tỉ số vàng; nguyên lý chuồng bồ câu |
 
 "Inertia tensor" is tensor quán tính, not tenxơ quán tính, because all other tensor terms of the registry use the spelling "tensor".
 
@@ -2842,6 +2850,35 @@ N8 Chapter 10 chose these words. The registry gives nhóm abel compact địa ph
 | mixed radix | hệ cơ số hỗn hợp |
 | law (of a random variable); characteristic function | phân phối; hàm đặc trưng |
 | p-adic number | số p-adic |
+
+N8 Chapter 11 chose these words. The registry gives nguyên lý bất định Heisenberg and biến đổi Fourier thời gian ngắn. The equality case of an inequality is "trường hợp dấu bằng".
+
+| English | Vietnamese |
+|---|---|
+| spread; mean (of a density) | độ phân tán; trung bình |
+| sector; quadrant; upper half plane | hình quạt; góc phần tư; nửa mặt phẳng trên |
+| window; spectrogram | cửa sổ; phổ đồ |
+| time-frequency atom | nguyên tử thời gian-tần số |
+| creation / annihilation operator | toán tử sinh / toán tử hủy |
+| harmonic oscillator; level | dao động tử điều hòa; mức |
+| chirp; tone; hertz | hàm chirp; âm; héc |
+| spike; tolerance | đỉnh nhọn; dung sai |
+
+N8 Chapter 12 chose these words. The registry gives nhân nhiệt and nhân tử Fourier. A multiplier is "nhân tử", and Chapters 6 and 8 now use it too, in place of "hàm nhân".
+
+| English | Vietnamese |
+|---|---|
+| free Schrödinger equation; wave equation | phương trình Schrödinger tự do; phương trình sóng |
+| Poisson kernel for the half-plane; conjugate function | nhân Poisson cho nửa mặt phẳng; hàm liên hợp |
+| data; boundary values | dữ kiện; giá trị biên |
+| solution that runs backwards | nghiệm đi ngược thời gian |
+| smoothing; steady temperature | làm trơn; nhiệt độ dừng |
+| front; sharp front; Huygens' principle | mặt sóng; mặt sóng sắc; nguyên lý Huygens |
+| wave packet; standing wave | bó sóng; sóng dừng |
+| dispersion; dispersive bound | sự tán sắc; cận tán sắc |
+| bump; corner; jump | bướu; điểm gãy; bước nhảy |
+| separation of variables; pure transport | tách biến; chuyển dời thuần túy |
+| elliptic | eliptic |
 
 ### 5.16 Coding theory (D5)
 
