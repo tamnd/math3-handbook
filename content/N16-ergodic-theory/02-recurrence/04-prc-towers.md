@@ -4,7 +4,7 @@ title: Towers
 
 If the columns in @fig:prc-kac had the same height $n$, the space would be a stack of $n$ equal floors, and $T$ would go up one floor at a time. Rokhlin's lemma gives this up to a small set.
 
-An atom of $\mu$ is a set $E$ with $\mu(E) > 0$ whose subsets all have the measure $0$ or $\mu(E)$. If $\mu$ has no atoms, there are sets of small positive measure: a set $E$ with $\mu(E) > 0$ has a subset $E'$ with $0 < \mu(E') < \mu(E)$, one of $E'$ and $E \setminus E'$ has at most half the measure of $E$, and we go on with it.
+An atom of $\mu$ is a set $E$ with $\mu(E) > 0$ whose subsets all have the measure $0$ or $\mu(E)$. If $\mu$ has no atoms, there are sets of small positive measure: a set $E$ with $\mu(E) > 0$ has a subset $E'$ with $0 < \mu(E') < \mu(E)$. One of $E'$ and $E \setminus E'$ has at most half the measure of $E$, and we go on with it.
 
 ::: theorem thm:prc-rokhlin (Rokhlin's lemma)
 Let $(X, \mathcal{B}, \mu, T)$ be an ergodic system without atoms. Let $n \ge 1$ and $\varepsilon > 0$. Then there is a set $B$ such that $B, T^{-1}B, \dots, T^{-(n-1)}B$ are pairwise disjoint and their union has a measure above $1 - \varepsilon$. If $T$ is invertible, then $B' = T^{-(n-1)}B$ has the pairwise disjoint images $B', TB', \dots, T^{n-1}B'$ with the same union.

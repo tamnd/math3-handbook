@@ -4642,6 +4642,8 @@ symbols:
     concept: lambert-w-function
     volume: D2
     local:
+      - scope: N16/02-recurrence
+        meaning: the van der Waerden number for r colors and k terms
       - scope: N7
         meaning: the numerical range of a bounded operator T on a Hilbert space, the set of <x, Tx> over the unit vectors x
       - scope: C3
@@ -12457,8 +12459,3 @@ symbols:
     meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
     concept: syzygy-module
     volume: A10
-  # N16 Ergodic Theory, Chapter 2
-  - latex: 'W(., .)'
-    meaning: 'the van der Waerden number for r colors and k terms, as W(r, k)'
-    concept: van-der-waerden-number
-    volume: N16

@@ -91,11 +91,11 @@ By @thm:prc-vdw the coloring $c$ has a progression of $k$ terms in one color. Le
 :::
 
 ::: solution exr:prc-colorings
-Let $c_i$ be the color of $i$. After an exchange of the colors, $c_5 = $ R.
+Let $c_i$ be the color of $i$. After an exchange of the colors, $c_5 = \mathrm{R}$.
 
-*Case $c_4 = $ R.* The progressions $3, 4, 5$ and $4, 5, 6$ force $c_3 = c_6 = $ B. The conditions that are left are: not both $c_2, c_8$ are R (from $2, 5, 8$), not both $c_1, c_7$ are R (from $1, 4, 7$), not both $c_7, c_8$ are B (from $6, 7, 8$), and not both $c_1, c_2$ are B (from $1, 2, 3$). If $c_8 = $ R, then $c_2 = $ B, $c_1 = $ R and $c_7 = $ B. If $c_8 = $ B, then $c_7 = $ R, $c_1 = $ B and $c_2 = $ R. This gives RBBRRBBR and BRBRRBRB.
+*Case $c_4 = \mathrm{R}$.* The progressions $3, 4, 5$ and $4, 5, 6$ force $c_3 = c_6 = \mathrm{B}$. The conditions that are left are: not both $c_2, c_8$ are R (from $2, 5, 8$), not both $c_1, c_7$ are R (from $1, 4, 7$), not both $c_7, c_8$ are B (from $6, 7, 8$), and not both $c_1, c_2$ are B (from $1, 2, 3$). If $c_8 = \mathrm{R}$, then $c_2 = \mathrm{B}$, $c_1 = \mathrm{R}$ and $c_7 = \mathrm{B}$. If $c_8 = \mathrm{B}$, then $c_7 = \mathrm{R}$, $c_1 = \mathrm{B}$ and $c_2 = \mathrm{R}$. This gives RBBRRBBR and BRBRRBRB.
 
-*Case $c_4 = $ B.* If $c_3 = $ R, then $1, 3, 5$ and $3, 5, 7$ force $c_1 = c_7 = $ B, and $1, 4, 7$ are all B. So $c_3 = $ B. Then $c_2 = $ R (from $2, 3, 4$), $c_8 = $ B (from $2, 5, 8$), $c_6 = $ R (from $4, 6, 8$), $c_7 = $ B (from $5, 6, 7$) and $c_1 = $ R (from $1, 4, 7$). This gives RRBBRRBB.
+*Case $c_4 = \mathrm{B}$.* If $c_3 = \mathrm{R}$, then $1, 3, 5$ and $3, 5, 7$ force $c_1 = c_7 = \mathrm{B}$, and $1, 4, 7$ are all B. So $c_3 = \mathrm{B}$. Then $c_2 = \mathrm{R}$ (from $2, 3, 4$), $c_8 = \mathrm{B}$ (from $2, 5, 8$), $c_6 = \mathrm{R}$ (from $4, 6, 8$), $c_7 = \mathrm{B}$ (from $5, 6, 7$) and $c_1 = \mathrm{R}$ (from $1, 4, 7$). This gives RRBBRRBB.
 
 A check of the $12$ progressions in $1, \dots, 8$ shows that all three colorings are good. With the exchange of the colors there are six.
 :::
