@@ -14,7 +14,7 @@ $$ \Big\lVert \Big( \sum_{j \ge 0} |\Delta_j f|^2 \Big)^{1/2} \Big\rVert_p \le C
 If $c_0 = 0$, then also $\lVert f \rVert_p \le C \max(p, p') \, \big\lVert \big( \sum_{j \ge 0} |\Delta_j f|^2 \big)^{1/2} \big\rVert_p$.
 :::
 
-A function of period $1$ is not in $L^p(\mathbb{R})$. We cut it off far away and use the theorem on the line. The cut changes the pieces only near the ends of the cut.
+A function of period $1$ is not in $L^p(\mathbb{R})$. We cut it off far away and use the theorem on the line. Far from the ends of the cut the pieces change only a little.
 
 ::: proof
 Let $R \ge 2$ be an even integer, let $F = f 1_{(-R, R)}$ on $\mathbb{R}$, and fix $J$. For $|x| \le \frac R2$ and $0 \le j \le J$

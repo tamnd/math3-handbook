@@ -11480,3 +11480,133 @@
   home: N13/05-littlewood-paley/08-hlp-lacunary
   prerequisites: [fourier-series]
   mathlib: none
+- id: lp-multiplier
+  term:
+    en: $L^p$ multiplier
+    vi: nhân tử $L^p$
+  forms:
+    en: [$L^p$ multipliers, $L^p$ Fourier multiplier]
+    vi: [các nhân tử $L^p$, nhân tử Fourier trên $L^p$]
+  home: N13/06-multipliers/02-hml-rules
+  prerequisites: [fourier-multiplier, lp-space]
+  mathlib: none
+- id: marcinkiewicz-multiplier-theorem
+  term:
+    en: Marcinkiewicz multiplier theorem
+    vi: định lý nhân tử Marcinkiewicz
+  forms:
+    en: [multiplier theorem of Marcinkiewicz]
+    vi: [định lý nhân tử của Marcinkiewicz]
+  home: N13/06-multipliers/04-hml-marcinkiewicz
+  prerequisites: [lp-multiplier, bounded-variation]
+  mathlib: none
+- id: mikhlin-multiplier-theorem
+  term:
+    en: Mikhlin multiplier theorem
+    vi: định lý nhân tử Mikhlin
+  forms:
+    en: [theorem of Mikhlin and Hörmander, Mikhlin's condition]
+    vi: [định lý Mikhlin-Hörmander, điều kiện Mikhlin]
+  home: N13/06-multipliers/05-hml-mikhlin
+  prerequisites: [lp-multiplier, hormander-condition]
+  mathlib: none
+- id: bessel-potential-space
+  term:
+    en: Bessel potential space
+    vi: không gian thế vị Bessel
+  forms:
+    en: [Bessel potential spaces]
+    vi: [các không gian thế vị Bessel]
+  home: N13/06-multipliers/06-hml-derivatives
+  prerequisites: [tempered-distribution, mikhlin-multiplier-theorem]
+  mathlib: none
+- id: transference-multipliers
+  term:
+    en: transference of multipliers
+    vi: chuyển nhân tử sang hình xuyến
+  forms:
+    en: [transference theorem of de Leeuw]
+    vi: [định lý chuyển nhân tử của de Leeuw]
+  home: N13/06-multipliers/08-hml-transference
+  prerequisites: [lp-multiplier, fourier-series]
+  mathlib: none
+- id: bmo-space
+  term:
+    en: bounded mean oscillation
+    vi: dao động trung bình bị chặn
+  forms:
+    en: [BMO, functions of bounded mean oscillation]
+    vi: [BMO, hàm có dao động trung bình bị chặn]
+  home: N13/07-bmo/02-hbm-space
+  prerequisites: [locally-integrable-function]
+  mathlib: none
+- id: john-nirenberg-inequality
+  term:
+    en: John-Nirenberg inequality
+    vi: bất đẳng thức John-Nirenberg
+  forms:
+    en: []
+    vi: []
+  home: N13/07-bmo/03-hbm-john-nirenberg
+  prerequisites: [bmo-space, dyadic-cube]
+  mathlib: none
+- id: sharp-maximal-function
+  term:
+    en: sharp maximal function
+    vi: hàm cực đại sharp
+  forms:
+    en: [sharp maximal functions]
+    vi: [các hàm cực đại sharp]
+  home: N13/07-bmo/05-hbm-sharp
+  prerequisites: [bmo-space, hardy-littlewood-maximal-function]
+  mathlib: none
+- id: good-lambda-inequality
+  term:
+    en: good lambda inequality
+    vi: bất đẳng thức lambda tốt
+  forms:
+    en: [good lambda inequalities]
+    vi: [các bất đẳng thức lambda tốt]
+  home: N13/07-bmo/05-hbm-sharp
+  prerequisites: [dyadic-maximal-function]
+  mathlib: none
+- id: carleson-measure
+  term:
+    en: Carleson measure
+    vi: độ đo Carleson
+  forms:
+    en: [Carleson measures]
+    vi: [các độ đo Carleson]
+  home: N13/07-bmo/06-hbm-carleson
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: paraproduct
+  term:
+    en: paraproduct
+    vi: tích para
+  forms:
+    en: [paraproducts]
+    vi: [các tích para]
+  home: N13/07-bmo/07-hbm-paraproduct
+  prerequisites: [littlewood-paley-decomposition, carleson-measure]
+  mathlib: none
+- id: commutator-with-function
+  term:
+    en: commutator with the function
+    vi: giao hoán tử với hàm
+  forms:
+    en: [commutator with a function, commutators with a function]
+    vi: [các giao hoán tử với hàm]
+  home: N13/07-bmo/08-hbm-commutator
+  prerequisites: [calderon-zygmund-operator, bmo-space]
+  mathlib: none
+- id: vmo-space
+  term:
+    en: vanishing mean oscillation
+    vi: dao động trung bình triệt tiêu
+  forms:
+    en: [VMO, functions of vanishing mean oscillation]
+    vi: [VMO, hàm có dao động trung bình triệt tiêu]
+  home: N13/07-bmo/08-hbm-commutator
+  prerequisites: [bmo-space]
+  mathlib: none
