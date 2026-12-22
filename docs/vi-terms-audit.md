@@ -3664,7 +3664,7 @@ These concepts keep two words, because the meanings differ:
 
 | English | Vietnamese |
 |---|---|
-| kernel | hạt nhân (of a map), nhân (of an integral: Poisson, heat, Dirichlet), hạch (a Markov kernel, a kernel of machine learning) |
+| kernel | hạt nhân (of a map), nhân (of an integral: Poisson, heat, Dirichlet), hạch (a Markov kernel, a kernel of machine learning, the kernel of a density estimate) |
 | separable | khả li (a space), tách được (a field extension, a polynomial) |
 | module | môđun (algebra, and the modulus of a number), mô-đun (a module of software, as in Lean) |
 | fixed point | điểm bất động; điểm cố định only for a point that is held in place |
