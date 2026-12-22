@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/D11-olympiad-combinatorics/01-attack/exercises.md
-source_hash: "9230211a"
+source_hash: "551a3b24"
 translator: agent
 reviewed_by: ""
 ---
@@ -126,5 +126,5 @@ Cho $f(1) = \alpha$, $f(2n) = 2f(n) + \beta$ và $f(2n + 1) = 2f(n) + \gamma$ v�
 - Bốn giai đoạn của Pólya được vẽ thành một vòng lặp trong @fig:atk-polya-loop. Hãy nghĩ tới bài toán gần nhất đã làm bạn mất hơn một giờ, trong toán học hay ở nơi khác, và trao đổi với một người bạn về chỗ bạn đã đi vòng quanh vòng lặp, và chỗ bạn đã bỏ qua một giai đoạn.
 - Bảng của $R(n)$ đã đánh lừa nhiều người, còn bảng của $J(n)$ thì không. Hãy thảo luận xem, trước khi có chứng minh, điều gì có thể làm bạn tin một quy luật hơn một quy luật khác: số mục, một lý do đằng sau quy luật, hay một lần kiểm tra trên một mục mới.
 - Mục 6 nói rằng giám khảo chỉ đọc trang giấy. Hãy trao đổi một lời giải viết ra với một người bạn, đọc lời giải của nhau như một giám khảo, và đánh dấu mỗi bước không có lý do.
-- Hãy dạy câu đố bắt tay cho một người chưa từng thấy nó. Để họ thử trong mười phút trước, rồi dẫn họ tới đáp số chỉ bằng các câu hỏi, theo thứ tự của Mục 1: cái gì đã cho, đáp số có dạng gì, và các câu trả lời cực đoan cho ta biết điều gì.
+- Hãy dạy câu đố bắt tay cho một người chưa từng thấy nó. Để họ thử trong mười phút trước. Sau đó dẫn họ tới đáp số chỉ bằng các câu hỏi, theo thứ tự của Mục 1: cái gì đã cho, đáp số có dạng gì, và các câu trả lời cực đoan cho ta biết điều gì.
 - Một dự án nhỏ: viết một chương trình vẽ $n$ điểm ngẫu nhiên trên một đường tròn, đếm các miền bằng `CircleRegions` từ `examples/D11/smallcases`, và so sánh số đếm với $1 + \binom{n}{2} + \binom{n}{4}$. Sau đó đặt các điểm tại các đỉnh của một $n$-giác đều, và lập bảng xem mất bao nhiêu miền, với $n$ từ 6 tới 12.

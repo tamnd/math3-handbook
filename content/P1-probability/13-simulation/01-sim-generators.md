@@ -10,6 +10,9 @@ Each method of this chapter starts from a supply of uniform numbers. A computer 
 A **pseudorandom generator** consists of a finite set $\Sigma$ of states, a map $f : \Sigma \to \Sigma$, the step, and a map $g : \Sigma \to [0, 1)$, the output. From a state $s_0$, the seed, it computes the states $s_{k+1} = f(s_k)$ and returns the numbers $u_k = g(s_k)$ for $k = 1, 2, \dots$.
 :::
 
+::: lean def:pseudorandom-generator
+:::
+
 The definition has no probability in it. The numbers $u_1, u_2, \dots$ are a fixed sequence, given by the seed. A generator is good when the sequence behaves like a sample of independent uniform variables for the questions that we ask.
 
 ::: proposition prop:sim-period (Every generator repeats)
@@ -18,6 +21,9 @@ Let a generator have $|\Sigma| = N$ states. Then for each seed there are integer
 
 ::: proof
 The $N + 1$ states $s_0, s_1, \dots, s_N$ lie in a set of $N$ elements, so two of them are equal by the pigeonhole principle: $s_\mu = s_{\mu + \lambda}$ for some $\mu \ge 0$ and $\lambda \ge 1$ with $\mu + \lambda \le N$. The step is a map, so $s_{\mu + 1} = f(s_\mu) = f(s_{\mu + \lambda}) = s_{\mu + \lambda + 1}$, and by induction $s_{k + \lambda} = s_k$ for all $k \ge \mu$. The outputs $u_k = g(s_k)$ repeat in the same way.
+:::
+
+::: lean prop:sim-period
 :::
 
 The smallest such $\lambda$ is the [period]{.idx} of the generator from the seed. A simulation that uses more numbers than the period uses the same numbers twice, and its error bars are then false.

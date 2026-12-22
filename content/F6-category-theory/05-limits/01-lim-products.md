@@ -12,6 +12,9 @@ Chapter 3 met these objects in passing (@sec:eqv-invariance). Here is their defi
 Let $\mathcal{C}$ be a category. An object $T$ of $\mathcal{C}$ is a **terminal object** when each object $X$ has exactly one morphism $X \to T$. An object $I$ is an **initial object** when each object $X$ has exactly one morphism $I \to X$.
 :::
 
+::: lean def:lim-terminal
+:::
+
 An initial object of $\mathcal{C}$ is a terminal object of $\mathcal{C}^{\mathrm{op}}$. So each statement about terminal objects gives a statement about initial objects, by the duality principle (@thm:cat-duality).
 
 ::: example ex:lim-terminal (Terminal and initial objects)
@@ -30,6 +33,9 @@ Let $T$ and $T'$ be terminal objects of a category. There is exactly one morphis
 Let $f \colon T \to T'$ and $g \colon T' \to T$ be the unique morphisms. Then $g \circ f$ and $1_T$ are both morphisms $T \to T$. Since $T$ is terminal there is only one such morphism, so $g \circ f = 1_T$. In the same way $f \circ g = 1_{T'}$. So $f$ is an isomorphism, and it is the only morphism $T \to T'$. The case of initial objects is the dual statement.
 :::
 
+::: lean prop:lim-terminal-unique
+:::
+
 ## Products
 
 The product of two sets comes with its two projections, and a map into it is a pair of maps. The definition keeps this property and drops the elements.
@@ -38,6 +44,9 @@ The product of two sets comes with its two projections, and a map into it is a p
 Let $\mathcal{C}$ be a category, and let $(X_i)_{i \in I}$ be a family of objects indexed by a set $I$. A **categorical product** of the family is an object $P$ with morphisms $p_i \colon P \to X_i$, the projections, such that the following holds. For each object $T$ and each family of morphisms $f_i \colon T \to X_i$, there is exactly one morphism $u \colon T \to P$ with $p_i \circ u = f_i$ for all $i$.
 
 A **coproduct** of the family is an object $S$ with morphisms $\iota_i \colon X_i \to S$, the inclusions, such that for each family $f_i \colon X_i \to T$ there is exactly one $v \colon S \to T$ with $v \circ \iota_i = f_i$ for all $i$.
+:::
+
+::: lean def:lim-product
 :::
 
 We write $\prod_i X_i$ for a product and $\coprod_i X_i$ for a coproduct. For two objects we write $X \times Y$ and $X \sqcup Y$. The morphism $u$ for a pair $f$, $g$ is $\langle f, g \rangle \colon T \to X \times Y$, and the morphism $v$ is $[f, g] \colon X \sqcup Y \to T$. A coproduct in $\mathcal{C}$ is a product in $\mathcal{C}^{\mathrm{op}}$.
@@ -73,7 +82,7 @@ Coproducts are the dual notion, and they differ more from one category to the ne
 5. *Posets.* Dually to the products, a coproduct of $x$ and $y$ in a poset is a [[least-upper-bound|least upper bound]] $x \vee y$. In the divisors of $12$ it is the least common multiple.
 :::
 
-In $\mathsf{Grp}$ the product and the coproduct are far apart. The group $\mathbb{Z} \times \mathbb{Z}$ is abelian. The group $\mathbb{Z} \ast \mathbb{Z}$ is the free group on two generators $a$ and $b$. The reason is that $\mathbb{Z} \ast \mathbb{Z}$ and the free group on $a$ and $b$ have the same property: a homomorphism from each of them to $K$ is a pair of elements of $K$, and @thm:yon-unique makes them isomorphic. So $ab \ne ba$ in $\mathbb{Z} \ast \mathbb{Z}$. The group $\mathbb{Z}/2 \ast \mathbb{Z}/2$ is infinite, although both factors are finite. Let $s(x) = -x$ and $t(x) = 1 - x$ act on $\mathbb{Z}$. Both have order $2$, so each gives a homomorphism from $\mathbb{Z}/2$ to the group of the bijections of $\mathbb{Z}$, and $[s, t]$ is a homomorphism from $\mathbb{Z}/2 \ast \mathbb{Z}/2$ to that group. The image of the product of the two generators is $s \circ t \colon x \mapsto x - 1$, which has infinite order. So the product of the generators has infinite order in $\mathbb{Z}/2 \ast \mathbb{Z}/2$ too.
+In $\mathsf{Grp}$ the product and the coproduct are far apart. The group $\mathbb{Z} \times \mathbb{Z}$ is abelian. The group $\mathbb{Z} \ast \mathbb{Z}$ is the free group on two generators $a$ and $b$. The reason is that a homomorphism from $\mathbb{Z} \ast \mathbb{Z}$ to $K$ is a pair of elements of $K$, and so is a homomorphism from the free group on $a$ and $b$. Then @thm:yon-unique makes the two groups isomorphic. So $ab \ne ba$ in $\mathbb{Z} \ast \mathbb{Z}$. The group $\mathbb{Z}/2 \ast \mathbb{Z}/2$ is infinite, although both factors are finite. Let $s(x) = -x$ and $t(x) = 1 - x$ act on $\mathbb{Z}$. Both have order $2$, so each gives a homomorphism from $\mathbb{Z}/2$ to the group of the bijections of $\mathbb{Z}$, and $[s, t]$ is a homomorphism from $\mathbb{Z}/2 \ast \mathbb{Z}/2$ to that group. The image of the product of the two generators is $s \circ t \colon x \mapsto x - 1$, which has infinite order. So the product of the generators has infinite order in $\mathbb{Z}/2 \ast \mathbb{Z}/2$ too.
 
 ## One object, two roles
 

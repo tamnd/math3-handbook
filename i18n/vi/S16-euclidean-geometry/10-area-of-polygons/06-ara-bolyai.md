@@ -1,7 +1,7 @@
 ---
 title: "Cắt một đa giác thành một đa giác khác"
 source: content/S16-euclidean-geometry/10-area-of-polygons/06-ara-bolyai.md
-source_hash: "695ac047"
+source_hash: "ede0f4fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Nếu $P$ tương đương cắt ghép với $Q$, và $Q$ tương đương cắt
 :::
 
 ::: proof
-Ta phác thảo ý tưởng. Miền $Q$ mang hai cách cắt thành tam giác: một cách từ $P$ và một cách từ $R$. Vẽ cả hai cách cắt cùng lúc. Mỗi tam giác của cách cắt thứ nhất gặp mỗi tam giác của cách cắt thứ hai theo một đa giác lồi hoặc không gặp nhau, và các đa giác lồi nhỏ này cắt $Q$ thành các mảnh làm mịn cả hai cách cắt. Cắt mỗi đa giác nhỏ thành các tam giác. Mỗi tam giác nhỏ nằm trong một tam giác của cách cắt thứ nhất, là bản sao đã di chuyển của một tam giác của $P$, nên nó có một bản sao trong $P$, và tương tự có một bản sao trong $R$. Các bản sao này cắt $P$ và $R$ thành các tam giác bằng nhau tương ứng.
+Ta phác thảo ý tưởng. Miền $Q$ mang hai cách cắt thành tam giác: một cách từ $P$ và một cách từ $R$. Vẽ cả hai cách cắt cùng lúc. Mỗi tam giác của cách cắt thứ nhất gặp mỗi tam giác của cách cắt thứ hai theo một đa giác lồi hoặc không gặp nhau, và các đa giác lồi nhỏ này cắt $Q$ thành các mảnh làm mịn cả hai cách cắt. Cắt mỗi đa giác nhỏ thành các tam giác. Mỗi tam giác nhỏ nằm trong một tam giác của cách cắt thứ nhất, là bản sao đã di chuyển của một tam giác của $P$. Vậy nó có một bản sao trong $P$, và tương tự có một bản sao trong $R$. Các bản sao này cắt $P$ và $R$ thành các tam giác bằng nhau tương ứng.
 :::
 
 ::: proof

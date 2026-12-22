@@ -121,7 +121,7 @@ $$ (I_n \otimes A + B^{\mathsf T} \otimes I_m) \operatorname{vec} X = \operatorn
 of size $mn$.
 
 ::: corollary cor:tp-sylvester (When the Sylvester equation has one solution)
-Let $A$ and $B$ be complex square matrices. The equation $AX + XB = C$ has exactly one solution $X$ for every $C$ if and only if no eigenvalue $\lambda$ of $A$ and eigenvalue $\mu$ of $B$ satisfy $\lambda + \mu = 0$, that is, if $A$ and $-B$ have no common eigenvalue.
+Let $A$ and $B$ be complex square matrices. The equation $AX + XB = C$ has exactly one solution $X$ for every $C$ if and only if no eigenvalue $\lambda$ of $A$ and eigenvalue $\mu$ of $B$ satisfy $\lambda + \mu = 0$. Equivalently, $A$ and $-B$ have no common eigenvalue.
 :::
 
 ::: proof

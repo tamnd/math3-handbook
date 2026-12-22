@@ -17,6 +17,9 @@ Let $(\Omega, \mathcal{F}, \mathbb{P})$ be a probability space and let $B$ be an
 $$\mathbb{P}(A \mid B) = \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)}.$$
 :::
 
+::: lean def:conditional-probability
+:::
+
 Read $\mathbb{P}(A \mid B)$ as "the probability of $A$ given $B$". The event $B$ is what we know. The definition does not say that $B$ comes before $A$ in time; it says only that we compute inside $B$.
 
 ::: example ex:cp-cards (A card from a deck)

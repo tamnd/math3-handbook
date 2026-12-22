@@ -55,7 +55,7 @@ Let $AB$ be a chord of a circle with centre $O$, and let $M$ be the midpoint of 
 ::: proof
 (a) We have $OA = OB = r$. So $O$ is equally far from $A$ and $B$, and by @thm:iso-perp-bisector it lies on the perpendicular bisector of $AB$.
 
-(b) First, $O$ is not on the line $AB$. If it were, then $O$ would be a point of the line with $OA = OB$, and the only such point is the midpoint $M$ (a point of the line beyond $A$ or beyond $B$ is closer to one end than to the other). Then $AB$ would be a diameter. So $O \ne M$. The perpendicular bisector of $AB$ passes through $M$ and, by (a), through $O$, so it is the line $OM$. So $OM \perp AB$. By @thm:pll-perpendicular-exists there is only one line through $O$ perpendicular to the line $AB$, so its foot is $M$.
+(b) First, $O$ is not on the line $AB$. If it were, then $O$ would be a point of the line with $OA = OB$, and the only such point is the midpoint $M$. (A point of the line beyond $A$ or beyond $B$ is closer to one end than to the other.) Then $AB$ would be a diameter. So $O \ne M$. The perpendicular bisector of $AB$ passes through $M$ and, by (a), through $O$, so it is the line $OM$. So $OM \perp AB$. By @thm:pll-perpendicular-exists there is only one line through $O$ perpendicular to the line $AB$, so its foot is $M$.
 :::
 
 In words: the perpendicular from the centre to a chord meets the chord at its midpoint, and the line from the centre to the midpoint of a chord is perpendicular to the chord.

@@ -1,7 +1,7 @@
 ---
 title: "Miền đa giác và các tiên đề diện tích"
 source: content/S16-euclidean-geometry/10-area-of-polygons/01-ara-axioms.md
-source_hash: "683fd832"
+source_hash: "945a444c"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Trong cuốn sách này, một tam giác là ba đoạn thẳng. Diện tích của nó thuộc về phần mặt phẳng mà ba đoạn thẳng đó bao quanh. Vì vậy trước hết ta đặt tên cho phần đó. Một điểm nằm trong tam giác $ABC$ khi có đủ ba điều sau. Nó nằm cùng phía với $A$ đối với đường thẳng $BC$, cùng phía với $B$ đối với đường thẳng $CA$, và cùng phía với $C$ đối với đường thẳng $AB$ (Tiên đề 3, @def:prf-axiom-plane). Tam giác cùng với các điểm nằm trong nó là *miền tam giác* $ABC$.
 
 ::: definition def:ara-polygonal-region (Miền đa giác)
-Một **miền đa giác** là một hình có thể cắt thành hữu hạn miền tam giác, sao cho hai miền tam giác bất kỳ gặp nhau nhiều nhất tại một đỉnh chung hoặc một phần của một cạnh chung. Hai miền *không chồng lên nhau* khi không có điểm nào nằm trong cả hai miền. Chúng có thể có chung các điểm trên biên.
+Một **miền đa giác** là một hình có thể cắt thành hữu hạn miền tam giác, sao cho hai miền bất kỳ trong số đó gặp nhau nhiều nhất tại một đỉnh chung hoặc một phần của một cạnh chung. Hai miền *không chồng lên nhau* khi không có điểm nào nằm trong cả hai miền. Chúng có thể có chung các điểm trên biên.
 :::
 
 Miền của một đa giác lồi là một miền đa giác: các đường chéo kẻ từ một đỉnh cắt nó thành các tam giác, như trong chứng minh của @thm:pll-polygon-sum. @fig:ara-regions cho thấy một miền có chỗ lõm, được cắt thành các tam giác theo hai cách. Hình chữ L của @fig:ara-opening là một miền đa giác, và một hình gồm hai hình vuông chỉ chạm nhau tại một góc cũng vậy. Một hình tròn thì không, vì không có tập hữu hạn tam giác nào lấp đầy nó một cách chính xác.

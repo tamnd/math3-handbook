@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Jensen
 source: content/P1-probability/04-expectation/07-exp-jensen.md
-source_hash: "efb78c13"
+source_hash: "9973f4da"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Trước hết, $m = \mathbb{E}[X]$ nằm trong $I = (\alpha, \beta)$. Giả s�
 Bây giờ lấy số $c$ của @lem:exp-supporting-line cho điểm $m$. Tại mỗi kết cục, $\varphi(X) \ge \varphi(m) + c(X - m)$. Cả hai vế đều khả tích, nên tính đơn điệu và tính tuyến tính (@thm:linearity-expectation) cho
 $$ \mathbb{E}[\varphi(X)] \ge \varphi(m) + c \, (\mathbb{E}[X] - m) = \varphi(m) . $$
 Với $\varphi$ lõm, áp dụng kết quả này cho hàm lồi $-\varphi$.
+:::
+
+::: lean thm:jensen
 :::
 
 @fig:exp-jensen minh họa chứng minh. Đường thẳng tựa tại kỳ vọng nằm phía dưới đồ thị. Kỳ vọng của $\varphi(X)$ không nhỏ hơn kỳ vọng của đường thẳng, và kỳ vọng của đường thẳng là giá trị của đường thẳng tại $\mathbb{E}[X]$, tức là $\varphi(\mathbb{E}[X])$.

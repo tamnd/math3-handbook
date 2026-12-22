@@ -59,6 +59,9 @@ $$ L'(h) = -p + q(h), \qquad L''(h) = q(h)\big(1 - q(h)\big), \qquad \text{where
 So $L'(0) = 0$, and $L''(h) \le \frac14$, since $q(1 - q) \le \frac14$ for each $q \in [0, 1]$. By Taylor's theorem with the Lagrange remainder (@thm:taylor-lagrange), $L(h) = L(0) + L'(0) h + \frac12 L''(\xi) h^2 \le \frac{h^2}{8}$ for some $\xi$ between 0 and $h$. Hence $\mathbb{E}[e^{tX}] \le e^{h^2/8} = e^{t^2 (b-a)^2/8}$.
 :::
 
+::: lean lem:lln-hoeffding-lemma
+:::
+
 ::: theorem thm:hoeffding (Hoeffding's inequality)
 Let $X_1, \ldots, X_n$ be independent random variables with $a_i \le X_i \le b_i$, and let $S_n = X_1 + \cdots + X_n$. Then for each $s > 0$,
 $$ \mathbb{P}\big(S_n - \mathbb{E}[S_n] \ge s\big) \le \exp\Big( -\frac{2 s^2}{\sum_{i=1}^n (b_i - a_i)^2} \Big) , $$
@@ -72,6 +75,9 @@ $$ \mathbb{E}\big[e^{t(S_n - \mathbb{E}[S_n])}\big] = \prod_{i=1}^n \mathbb{E}[e
 Write $c = \sum_i (b_i - a_i)^2$. As in the proof of @thm:chernoff-bound,
 $$ \mathbb{P}\big(S_n - \mathbb{E}[S_n] \ge s\big) \le e^{-ts} \, e^{t^2 c / 8} . $$
 The exponent $-ts + \frac{t^2 c}{8}$ is smallest at $t = \frac{4s}{c}$, where it equals $-\frac{2s^2}{c}$. For the lower tail, apply this to the variables $-X_i$. For the mean, take $s = n\varepsilon$ and $c = n(b-a)^2$, and add the bounds of the two tails.
+:::
+
+::: lean thm:hoeffding
 :::
 
 For a fair coin, $a = 0$, $b = 1$ and $\varepsilon = 0.1$ give $\mathbb{P}(S_n \ge 0.6\,n) \le e^{-0.02\,n}$. This is the dashed line of @fig:lln-chernoff, a little above Chernoff's bound, with the same kind of decay.

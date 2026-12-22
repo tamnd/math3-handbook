@@ -1,7 +1,7 @@
 ---
 title: Các phân phối rời rạc
 source: content/P1-probability/13-simulation/03-sim-discrete.md
-source_hash: "c2379529"
+source_hash: "80305d49"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,10 +24,16 @@ $$ q(j) = \frac1n \Big( \mathrm{Prob}(j) + \sum_{i \,:\, \mathrm{Alias}(i) = j} 
 Bảng là một bảng bí danh cho phân phối $p$ nếu $q = p$.
 :::
 
+::: lean def:alias-table
+:::
+
 Bộ lấy mẫu rút một cột $I$ đều trên $\{0, \dots, n - 1\}$ và một số đều $V$ trên $[0, 1)$, độc lập. Nó trả về $I$ nếu $V < \mathrm{Prob}(I)$ và $\mathrm{Alias}(I)$ trong trường hợp ngược lại. Giá trị $j$ xuất hiện theo hai cách. Cột $j$ giữ giá trị của chính nó với xác suất $\frac1n \mathrm{Prob}(j)$. Và mỗi cột $i$ có bí danh $j$ cho ra $j$ với xác suất $\frac1n (1 - \mathrm{Prob}(i))$. Tổng là $q(j)$ của @eq:sim-alias-law. Vậy bộ lấy mẫu rút từ $q$, và từ $p$ khi bảng là một bảng bí danh cho $p$.
 
 ::: proposition prop:alias-correct (Mọi phân phối đều có một bảng bí danh)
 Cho $p$ là một phân phối trên $\{0, \dots, n - 1\}$. Khi đó $p$ có một bảng bí danh, và phép san bằng dưới đây xây dựng một bảng như vậy trong $O(n)$ bước. Nhiều nhất $n - 1$ cột của bảng có $\mathrm{Prob}(i) < 1$.
+:::
+
+::: lean prop:alias-correct
 :::
 
 Chứng minh được để lại cho @exr:sim-alias-split. Ý chính là chỉ ra rằng tổng chiều cao của các cột chưa hoàn thành luôn bằng số cột đó. Thuật toán dưới đây là phép san bằng trong dạng của Michael Vose (1991), người giữ các giá trị thấp và các giá trị cao trong hai danh sách [@walker1977; @vose1991].
@@ -41,6 +47,9 @@ Chứng minh được để lại cho @exr:sim-alias-split. Ý chính là chỉ 
 4. | Đặt $h(l) = h(l) - (1 - h(s))$. Nếu $h(l) < 1$, chuyển $l$ từ Large sang Small.
 5. Với mỗi $i$ còn lại trong Small hoặc Large, đặt $\mathrm{Prob}(i) = 1$ và $\mathrm{Alias}(i) = i$.
 6. Để lấy mẫu: rút $I$ đều trên $\{0, \dots, n - 1\}$ và $V$ đều trên $[0, 1)$. Trả về $I$ nếu $V < \mathrm{Prob}(I)$, nếu không thì trả về $\mathrm{Alias}(I)$.
+:::
+
+::: lean alg:alias-method
 :::
 
 Bộ lấy mẫu dùng một lần gọi `IntN` và một lần gọi `Float64`.

@@ -1,0 +1,12 @@
+key: friedgut1999
+type: article
+authors: [Ehud Friedgut]
+title: Sharp thresholds of graph properties, and the k-sat problem
+journal: Journal of the American Mathematical Society
+volume: 12
+number: 4
+year: 1999
+pages: 1017-1054
+doi: 10.1090/S0894-0347-99-00305-7
+note: With an appendix by Jean Bourgain. Proves that a monotone graph property with a coarse threshold is close to the property of containing one of a few small graphs, and applies it to random k-SAT.
+open: true

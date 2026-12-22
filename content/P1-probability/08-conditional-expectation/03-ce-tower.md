@@ -13,6 +13,9 @@ Let $Y$ have an expectation, and let $X$ be discrete, or let $(X, Y)$ have a joi
 $$ \mathbb{E}[Y \mid X] = g(X) . $$
 :::
 
+::: lean def:conditional-expectation
+:::
+
 The points where we set $g(x) = 0$ do not matter. For a discrete $X$, they are the values with $p_X(x) = 0$, which $X$ never takes. With a density, they form a set that $X$ hits with the probability 0; we show this in the proof of @thm:tower-rule. In both cases the function $g$ is a Borel function in all our examples, so $g(X)$ is a random variable by @prop:rv-function-of-rv.
 
 ::: example ex:ce-rv-examples (Conditional expectations as random variables)
@@ -63,12 +66,18 @@ Let $X$ and $Y$ be as in @thm:tower-rule, and let $h$ be a bounded function such
 Given $X = x$, the factor $h(X)$ is the constant $h(x)$. In the discrete case, $\mathbb{E}[h(X) Y \mid X = x] = \sum_y h(x) \, y \, p_{Y \mid X}(y \mid x) = h(x) \, g(x)$. The case with a density is the same with an integral; for $\mathbb{E}[h(X) \mid X]$, use the variable $Y = 1$. Now put $X$ in place of $x$.
 :::
 
+::: lean prop:ce-take-out
+:::
+
 ::: proposition prop:independent-conditioning (Conditioning on an independent variable)
 Let $X$ and $Y$ be independent, with $X$ discrete or with $(X, Y)$ having a joint density, and let $Y$ have an expectation. Then $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$, a constant.
 :::
 
 ::: proof
 By part 3 of @ex:ce-pmf-examples, or of @ex:ce-density-examples, the conditional law of $Y$ given $X = x$ is the law of $Y$ for each $x$ with $p_X(x) > 0$ or $f_X(x) > 0$. So $g(x) = \mathbb{E}[Y]$ for these $x$, and $\mathbb{E}[Y \mid X] = g(X) = \mathbb{E}[Y]$ with the probability 1.
+:::
+
+::: lean prop:independent-conditioning
 :::
 
 The converse fails: $\mathbb{E}[Y \mid X]$ can be constant when $X$ and $Y$ are dependent. Let $X$ be uniform on $\{-1, 0, 1\}$, and let $Y = 0$ when $X = 0$, and $Y = \pm 1$ with the probabilities $\frac12$ each when $X = \pm 1$. Then $\mathbb{E}[Y \mid X] = 0 = \mathbb{E}[Y]$, but $|Y| = |X|$, so $Y$ depends on $X$. @exr:ce-mean-independence places this property between independence and zero covariance.

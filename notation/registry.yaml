@@ -144,6 +144,8 @@ symbols:
         meaning: the spectral norm of a matrix, its largest singular value
       - scope: N2
         meaning: the Euclidean norm of a vector of R^n, and the operator norm of a linear map or a matrix
+      - scope: G6/04-hodge-decomposition
+        meaning: the norm of a square integrable 1-form
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -716,8 +718,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
-      - scope: C8/03-variational-principles
-        meaning: the functional of a Lagrangian, or the action, as in S(q)
+      - scope: D5/03-hamming-golay
+        meaning: the 6 x 6 matrix of signs in the generator matrix [I | S] of the extended ternary Golay code
       - scope: C3/13-preconditioning
         meaning: 'the Schur complement $B A^{-1} B^{\mathsf T}$'
       - scope: C3/03-lu-cholesky
@@ -732,6 +734,8 @@ symbols:
         meaning: the smoother matrix of a linear fit, with y-hat = S y
       - scope: P4/02-countable-chains
         meaning: a countable state space
+      - scope: C8/03-variational-principles
+        meaning: the functional of a Lagrangian, or the action, as in S(q)
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1633,6 +1637,8 @@ symbols:
         meaning: the potential energy, as U(r) for a central field
       - scope: C8/02-lagrangian-mechanics
         meaning: the potential energy U(q) of a mechanical system
+      - scope: A9
+        meaning: the universal enveloping algebra of a Lie algebra L
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2042,10 +2048,10 @@ symbols:
     concept: hypercube-graph
     volume: D1
     local:
-      - scope: C8/03-variational-principles
-        meaning: the part Q_E of the configuration space where U < E
       - meaning: the quadratic residue tournament on the residues modulo a prime p
         scope: D4/01-first-moment
+      - scope: C8/03-variational-principles
+        meaning: the part Q_E of the configuration space where U < E
   - latex: 'V(.)'
     meaning: the vertex set of a graph G
     concept: graph-vertex
@@ -2076,6 +2082,8 @@ symbols:
         meaning: the Euclidean group of the plane, as E(2)
       - meaning: the group of the points of an elliptic curve E with coordinates in a field K, with the point O, as E(K)
         scope: T4
+      - scope: G6/04-hodge-decomposition
+        meaning: the Dirichlet energy of a function u, the integral of u_x^2 + u_y^2, as E(u)
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2527,8 +2535,6 @@ symbols:
     concept: euler-method
     volume: N1
     local:
-      - scope: C8/03-variational-principles
-        meaning: the variation field of a family of curves, or the step of a method
       - scope: C1/08-iterative-methods
         meaning: the mesh width 1/(m + 1) of the model problem on the unit square
       - scope: C1/10-one-step-methods
@@ -2539,6 +2545,8 @@ symbols:
         meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
       - scope: P4/03-harmonic-drift
         meaning: a hitting probability as a function of the start
+      - scope: C8/03-variational-principles
+        meaning: the variation field of a family of curves, or the step of a method
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -2607,6 +2615,8 @@ symbols:
         meaning: 'the logistic loss $\log(1 + e^{-m})$ of the margin $m$'
       - scope: A7/03-noetherian-artinian
         meaning: the length of a module M, the length of a composition series
+      - scope: D4/12-thresholds
+        meaning: the largest size of a minimal element of an up-set F, as ell(F)
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3254,6 +3264,8 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
+      - scope: D5/03-hamming-golay
+        meaning: the 12 x 12 bordered circulant in the generator matrix [I | B] of the extended Golay code
       - scope: C3/05-singular-value-decomposition
         meaning: the upper bidiagonal matrix of the Golub-Kahan reduction
       - scope: C5/03-pca
@@ -3662,6 +3674,8 @@ symbols:
         scope: G4
       - scope: C4/10-proximal-methods
         meaning: the augmented Lagrangian L_rho(x, z, y) of the ADMM problem, and L_0 its Lagrange function
+      - scope: A9
+        meaning: the part of degree m of the free Lie algebra on a set X, as L_m(X)
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -4357,8 +4371,6 @@ symbols:
     concept: bunch-kaufman-pivoting
     volume: C3
     local:
-      - scope: C8/03-variational-principles
-        meaning: the multiplier of an integral constraint
       - scope: A8/08-symmetric-group
         meaning: a partition of n, as lambda = (lambda_1, lambda_2, ...)
       - scope: C3/05-singular-value-decomposition
@@ -4379,6 +4391,8 @@ symbols:
         meaning: the factor of a geometric drift
       - scope: C8/02-lagrangian-mechanics
         meaning: the multipliers lambda_1, ..., lambda_k of the constraint force
+      - scope: C8/03-variational-principles
+        meaning: the multiplier of an integral constraint
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -4519,8 +4533,6 @@ symbols:
     concept: fisher-information
     volume: P2
     local:
-      - scope: C8/03-variational-principles
-        meaning: the second variation of the action of the oscillator, as in I(h)
       - scope: A4/11-noetherian-rings
         meaning: the ideal of the polynomials that vanish at every point of a set X, as I(X)
       - meaning: the rate function of Cramér's theorem, the Legendre transform of \Lambda
@@ -4529,6 +4541,8 @@ symbols:
         meaning: the number of incidences between a set P of points and a set L of lines or curves in the plane, as I(P, L)
       - scope: A7/01-prime-spectrum
         meaning: the intersection of the prime ideals in a set Y of points of a spectrum, as I(Y)
+      - scope: C8/03-variational-principles
+        meaning: the second variation of the action of the oscillator, as in I(h)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -6697,6 +6711,8 @@ symbols:
         meaning: the total energy T + U of a motion
       - scope: C8/02-lagrangian-mechanics
         meaning: the energy function of a Lagrangian, the sum of v^i dL/dv^i minus L
+      - scope: G6/04-hodge-decomposition
+        meaning: the closure of the forms df with f smooth of compact support
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -6903,6 +6919,9 @@ symbols:
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
     volume: C4
+    local:
+      - scope: A9
+        meaning: the free Lie algebra on a set X; with an index m, its part of degree m
   # N6 Measure, Chapter 10
   - latex: 'L^1_{\mathrm{loc}}(\mathbb{R}^n)'
     meaning: the space of locally integrable functions on \mathbb{R}^n
@@ -6927,6 +6946,8 @@ symbols:
     local:
       - meaning: the rate of a jump from x to y, and the rate out of x
         scope: P3/12-markov-processes
+      - scope: D4/12-thresholds
+        meaning: the expectation threshold of an up-set F, the largest p at which F is p-small, as q(F)
   - latex: 'd^*'
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
@@ -6969,12 +6990,12 @@ symbols:
     concept: soft-thresholding
     volume: C4
     local:
-      - scope: C8/03-variational-principles
-        meaning: the discrete action S_h with the step h, or the reduced action S_0 of a curve
       - scope: A8/08-symmetric-group
         meaning: the Young subgroup S_lambda of the permutations that keep each block of the partition lambda
       - scope: N8
         meaning: the partial sum of order N of the Fourier series of f, the sum of hat f(n) e^{i n theta} over |n| <= N, as S_N f
+      - scope: C8/03-variational-principles
+        meaning: the discrete action S_h with the step h, or the reduced action S_0 of a curve
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -7580,6 +7601,9 @@ symbols:
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
     volume: P3
+    local:
+      - scope: G6/04-hodge-decomposition
+        meaning: the completion of the smooth 1-forms with compact support on a Riemann surface X, as L^2(X)
   - latex: '\mathbb{P}_Y'
     meaning: the law of Y
     volume: P3
@@ -7590,8 +7614,6 @@ symbols:
     meaning: the probability 1 - p of a failure
     volume: P3
     local:
-      - scope: C8/03-variational-principles
-        meaning: a curve with values in R^n, or a chart of the configuration space
       - meaning: the variance of the state noise
         scope: P3/09-conditional-expectations
       - scope: T4/10-complex-multiplication
@@ -7600,6 +7622,8 @@ symbols:
         meaning: the number e^(2 pi i tau)
       - scope: C8/02-lagrangian-mechanics
         meaning: the generalized coordinates q = (q^1, ..., q^n) of a configuration space
+      - scope: C8/03-variational-principles
+        meaning: a curve with values in R^n, or a chart of the configuration space
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -8027,6 +8051,19 @@ symbols:
     meaning: the period map of a closed 1-form omega, from H_1(X, Z) to C, as per_omega
     concept: period-of-closed-form
     volume: G6
+  # G6 Riemann Surfaces, Chapter 4
+  - latex: 'A^1_c(.)'
+    meaning: the smooth complex 1-forms with compact support on a Riemann surface X, as A^1_c(X)
+    concept: square-integrable-form
+    volume: G6
+  - latex: '\mathcal{H}(.)'
+    meaning: the space of the harmonic differentials of finite norm on a Riemann surface X, as \mathcal{H}(X)
+    concept: harmonic-differential
+    volume: G6
+  - latex: 'E^\star'
+    meaning: the closure of the forms star df with f of compact support, in the square integrable 1-forms; E is the closure of the forms df
+    concept: square-integrable-form
+    volume: G6
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
     meaning: the ratio cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / |A_j|
@@ -8122,6 +8159,15 @@ symbols:
     volume: D4
   - latex: 'v_{.}'
     meaning: the number of vertices of a graph H, as v_H
+    volume: D4
+  # D4 Probabilistic Method, Chapter 12
+  - latex: 'p_c(.)'
+    meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
+    concept: critical-probability
+    volume: D4
+  - latex: 'q_f(.)'
+    meaning: the fractional expectation threshold of an up-set F, as q_f(F)
+    concept: fractional-expectation-threshold
     volume: D4
   # A8 Representations of Finite Groups, Chapter 6
   - latex: 'H \backslash G / K'
@@ -8518,6 +8564,31 @@ symbols:
     meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
     concept: linear-code
     volume: D5
+  # D5 Coding Theory, Chapter 3
+  - latex: '\operatorname{Ham}(r, q)'
+    meaning: the Hamming code of redundancy r over the field with q elements
+    concept: hamming-code
+    volume: D5
+  - latex: '\widehat{C}'
+    meaning: the extended code of a linear code C, with one more letter that makes the sum of the letters 0
+    concept: extended-code
+    volume: D5
+  - latex: '\mathcal{G}_{24}'
+    meaning: the extended binary Golay code, of length 24
+    concept: golay-code
+    volume: D5
+  - latex: '\mathcal{G}_{23}'
+    meaning: the binary Golay code, of length 23
+    concept: golay-code
+    volume: D5
+  - latex: '\mathcal{G}_{12}'
+    meaning: the extended ternary Golay code, of length 12
+    concept: ternary-golay-code
+    volume: D5
+  - latex: '\mathcal{G}_{11}'
+    meaning: the ternary Golay code, of length 11
+    concept: ternary-golay-code
+    volume: D5
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra
@@ -8548,6 +8619,23 @@ symbols:
     meaning: the constraint force m x'' - F along a motion
     concept: constraint-force
     volume: C8
+  # A9 Lie Algebras, Chapter 10
+  - latex: '\iota'
+    meaning: the map from a Lie algebra to its universal enveloping algebra
+    concept: universal-enveloping-algebra
+    volume: A9
+  - latex: 'U_p(.)'
+    meaning: the span in U(L) of the products of at most p elements of L
+    concept: filtered-algebra
+    volume: A9
+  - latex: '\operatorname{gr} .'
+    meaning: the associated graded algebra of a filtered algebra A
+    concept: associated-graded-algebra
+    volume: A9
+  - latex: '\ell_m'
+    meaning: the dimension of the part of degree m of the free Lie algebra on n letters
+    concept: free-lie-algebra
+    volume: A9
   # C8 Classical Mechanics, Chapter 3
   - latex: '\delta S(.)[.]'
     meaning: the first variation of a functional S at a curve q in the direction h, as delta S(q)[h]

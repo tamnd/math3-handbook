@@ -1,14 +1,14 @@
 ---
 title: "Ghi chú"
 source: content/S16-euclidean-geometry/10-area-of-polygons/notes.md
-source_hash: "1362bdaf"
+source_hash: "9b44bb74"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Euclid chưa bao giờ gán một con số cho một diện tích. Trong Quyển I của bộ *Cơ sở*, hai hình là “bằng nhau” khi chúng có cùng độ lớn, và các quy tắc của ông cho sự bằng nhau này gần với Tiên đề 7 (b) và (c) [@heath1908]. Các hình bằng nhau thì bằng nhau, cộng những cái bằng nhau vào những cái bằng nhau thì được những cái bằng nhau, bớt những cái bằng nhau khỏi những cái bằng nhau thì được những cái bằng nhau. Các Mệnh đề 35 đến 41 của Quyển I là các định lý của @sec:ara-formulas và @sec:ara-same-base trong ngôn ngữ này. Các hình bình hành có cùng đáy và nằm giữa hai đường thẳng song song thì bằng nhau, các tam giác có cùng đáy và nằm giữa hai đường thẳng song song thì bằng nhau, và một tam giác bằng một nửa hình bình hành có cùng đáy và nằm giữa hai đường thẳng song song đó [@joyce1996c]. Các Mệnh đề 42 đến 45 dựng một hình bình hành bằng một đa giác cho trước, và Quyển II, Mệnh đề 14, dựng một hình vuông bằng đa giác đó. Đây là bước đi từ một đa giác đến một hình vuông mà @sec:ara-bolyai thực hiện bằng các mảnh.
+Euclid chưa bao giờ gán một con số cho một diện tích. Trong Quyển I của bộ *Cơ sở*, hai hình là “bằng nhau” khi chúng có cùng độ lớn, và các quy tắc của ông cho sự bằng nhau này gần với Tiên đề 7 (b) và (c) [@heath1908]. Các hình bằng nhau thì bằng nhau, cộng những cái bằng nhau vào những cái bằng nhau thì được những cái bằng nhau, bớt những cái bằng nhau khỏi những cái bằng nhau thì được những cái bằng nhau. Các Mệnh đề 35 đến 41 của Quyển I là các định lý của @sec:ara-formulas và @sec:ara-same-base trong ngôn ngữ này. Các hình bình hành có cùng đáy và nằm giữa hai đường thẳng song song thì bằng nhau, và các tam giác có cùng đáy và nằm giữa hai đường thẳng song song cũng vậy. Một tam giác bằng một nửa hình bình hành có cùng đáy và nằm giữa hai đường thẳng song song đó [@joyce1996c]. Các Mệnh đề 42 đến 45 dựng một hình bình hành bằng một đa giác cho trước, và Quyển II, Mệnh đề 14, dựng một hình vuông bằng đa giác đó. Đây là bước đi từ một đa giác đến một hình vuông mà @sec:ara-bolyai thực hiện bằng các mảnh.
 
 Chứng minh Mệnh đề 35 của Euclid dùng phép trừ: từ hai hình bằng nhau, ông bỏ đi một phần chung [@joyce1996i35]. Mệnh đề 37 suy ra từ đó [@joyce1996i37]. Đó là chứng minh của @thm:ara-parallelogram, ở đó ta đã thêm vào một tam giác chung. Nó chỉ ra rằng hai hình có diện tích bằng nhau, nhưng không chỉ ra rằng có thể cắt hình này thành các mảnh ghép lại được thành hình kia. Hilbert đã nghiên cứu kỹ sự khác biệt này trong cuốn *Cơ sở của hình học* [@hilbert1902]. Ông gọi các hình là tương đương cắt ghép khi chúng có thể cắt thành các mảnh bằng nhau, và “bằng nhau về nội dung” khi có thể thêm vào cả hai hình những mảnh bằng nhau để chúng trở thành tương đương cắt ghép. Trong mặt phẳng, với các tiên đề của chúng ta, hai khái niệm này trùng nhau, và đó là định lý Bolyai-Gerwien. Hilbert cũng chứng minh rằng tổng của nửa tích đáy và chiều cao theo các tam giác của một cách cắt không phụ thuộc vào cách cắt, nên một hàm diện tích tồn tại.
 

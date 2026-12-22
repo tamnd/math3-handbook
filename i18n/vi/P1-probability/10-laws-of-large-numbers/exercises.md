@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/10-laws-of-large-numbers/exercises.md
-source_hash: "ff371b4d"
+source_hash: "d57330b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,6 +119,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
 ```
 
 Sau đó hãy giải thích bằng lời cách `MeasureTheory.tendstoInMeasure_of_tendsto_ae` biến kết quả này thành luật yếu. Định lý của Mathlib chỉ đòi hỏi tính độc lập đôi một. Hãy so sánh điều này với @thm:strong-law.
+:::
+
+::: lean exr:lln-lean-strong-law
 :::
 
 ::: exercise exr:lln-strong-law-details {level=3}

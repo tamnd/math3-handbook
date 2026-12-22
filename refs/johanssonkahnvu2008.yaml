@@ -1,0 +1,12 @@
+key: johanssonkahnvu2008
+type: article
+authors: [Anders Johansson, Jeff Kahn, Van Vu]
+title: Factors in random graphs
+journal: Random Structures & Algorithms
+volume: 33
+number: 1
+year: 2008
+pages: 1-28
+doi: 10.1002/rsa.20224
+open: false
+note: Finds the threshold for a perfect matching in a random k-uniform hypergraph, of order log n / n^(k-1), and for a factor of a fixed balanced graph, which settles Shamir's problem.
