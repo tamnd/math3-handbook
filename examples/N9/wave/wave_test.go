@@ -188,10 +188,14 @@ func TestOrder(t *testing.T) {
 		return worst
 	}
 	last := 0.0
-	for _, n := range []int{20, 40, 80, 160} {
+	want := []float64{1.73e-2, 4.47e-3, 1.12e-3, 2.81e-4}
+	for i, n := range []int{20, 40, 80, 160} {
 		half, one := errorAt(0.5, n), errorAt(1, n)
+		if !near(half/want[i], 1, 5e-3) {
+			t.Errorf("N = %d: error %g for lambda = 1/2", n, half)
+		}
 		t.Logf("N = %d: lambda 1/2: %.3e, ratio %.3f; lambda 1: %.1e", n, half, last/half, one)
-		if one > 1e-13 {
+		if one > 1e-14 {
 			t.Errorf("N = %d: error %g for lambda = 1", n, one)
 		}
 		if last > 0 && !near(math.Log2(last/half), 2, 0.1) {

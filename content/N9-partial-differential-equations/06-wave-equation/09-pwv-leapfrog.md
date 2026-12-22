@@ -10,6 +10,7 @@ With the [[courant-number|Courant number]] $\lambda = \frac{c\tau}{\delta}$ this
 $$ U_j^{k+1} = 2U_j^k - U_j^{k-1} + \lambda^2 \big( U_{j+1}^k - 2U_j^k + U_{j-1}^k \big) . $$ {#eq:pwv-leapfrog}
 The scheme needs two rows to start. The first is $U_j^0 = g(j\delta)$. For the second one Taylor's formula with $u_{tt} = c^2 u_{xx}$ at $t = 0$ gives
 $$ U_j^1 = g(j\delta) + \tau h(j\delta) + \frac{\lambda^2}{2} \Big( g\big( (j+1)\delta \big) - 2g(j\delta) + g\big( (j-1)\delta \big) \Big) . $$ {#eq:pwv-leapfrog-start}
+For $\lambda = 1$ this row is exact if $h = 0$, and otherwise has an error of the order $\delta^3$ for $h \in C^2$.
 
 ::: algorithm alg:pwv-leapfrog (Leapfrog scheme)
 Input: the rows $U^0$ and $U^1$ with the indices $0, \dots, N$ and the same end values, the number $\lambda$ and a number $K \ge 1$. Output: the row $U^K$.
@@ -42,7 +43,7 @@ func Leapfrog(u0, u1 []float64, lambda float64, steps int) []float64 {
 
 For a row $V = (V_j)_{j \in \mathbb{Z}}$ let $\lVert V \rVert = \big( \sum_j |V_j|^2 \big)^{1/2}$. We consider rows with a finite norm. The scheme with the Courant number $\lambda$ is called *stable* if there is a constant $C$ with
 $$ \lVert U^k \rVert \le Ck \big( \lVert U^0 \rVert + \lVert U^1 \rVert \big) \qquad \text{for all } k \ge 1 \text{ and all rows } U^0, U^1 . $$ {#eq:pwv-stable}
-A factor $k$ must be allowed. The equation itself has the solution $u = t$, and the scheme has $U_j^k = k$.
+A factor $k$ must be allowed. The scheme has the solution $U_j^k = k$, like $u = t$, and long waves of finite norm come close to it.
 
 ::: proposition prop:pwv-leapfrog (The leapfrog scheme on a line)
 Let $\lambda > 0$. Put $q = 1$ if $\lambda \le 1$, and $q = \big( \lambda + \sqrt{\lambda^2 - 1} \, \big)^2$ if $\lambda > 1$.

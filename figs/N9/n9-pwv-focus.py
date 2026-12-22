@@ -24,7 +24,8 @@ assert [f"{a:.2f} {b:.2f}" for a, b in RANGE.values()] == ["0.00 1.01", "0.00 5.
 
 ALT = ("Three panels of u against r from 0 to 9.5. (a) At time 1.5 there are two humps, one of height 1 near r = 1.5 "
        "and one of height 0.33 near r = 4.5, and the dashed start is a hump of height 1 at r = 3. (b) Near the focus "
-       "the value at r = 0 is 5.6 and falls to 0 at r = 1.3. (c) After the focus there is a negative hump, -0.78 "
+       "the value at r = 0 is 5.6 and falls to 0 at r = 1.3, and there is a small hump, 0.27 near r = 5.7. "
+       "(c) After the focus there is a negative hump, -0.78 "
        "near r = 1.9, and a small positive one, 0.19 near r = 8.")
 
 

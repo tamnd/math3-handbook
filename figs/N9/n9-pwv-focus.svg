@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.89pt" height="126.03pt" viewBox="0 0 357.89 126.03">
 <!-- figure n9-pwv-focus from figs/N9/n9-pwv-focus.py, function draw; fig:pwv-focus -->
-<metadata id="m3-figure">{"name": "n9-pwv-focus", "source": "figs/N9/n9-pwv-focus.py", "function": "draw", "labels": ["fig:pwv-focus"], "sha256": "d59b4cd62b63ced799b09373ae28c1b33c31cee88c0ee8b91636651f6c4327fb", "alt": "Three panels of u against r from 0 to 9.5. (a) At time 1.5 there are two humps, one of height 1 near r = 1.5 and one of height 0.33 near r = 4.5, and the dashed start is a hump of height 1 at r = 3. (b) Near the focus the value at r = 0 is 5.6 and falls to 0 at r = 1.3. (c) After the focus there is a negative hump, -0.78 near r = 1.9, and a small positive one, 0.19 near r = 8."}</metadata>
+<metadata id="m3-figure">{"name": "n9-pwv-focus", "source": "figs/N9/n9-pwv-focus.py", "function": "draw", "labels": ["fig:pwv-focus"], "sha256": "1ea34481a462aff8af8756403ad6b68366d42df817620ae5cc42facf75057577", "alt": "Three panels of u against r from 0 to 9.5. (a) At time 1.5 there are two humps, one of height 1 near r = 1.5 and one of height 0.33 near r = 4.5, and the dashed start is a hump of height 1 at r = 3. (b) Near the focus the value at r = 0 is 5.6 and falls to 0 at r = 1.3, and there is a small hump, 0.27 near r = 5.7. (c) After the focus there is a negative hump, -0.78 near r = 1.9, and a small positive one, 0.19 near r = 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

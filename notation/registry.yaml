@@ -1891,7 +1891,7 @@ symbols:
       - scope: C8/11-perturbation-kam
         meaning: a constant of the Diophantine condition
       - scope: N9/06-wave-equation
-        meaning: the initial value of a radial wave as an even function of the distance from the origin
+        meaning: the initial value of a radial wave as an even function of the distance from the origin; in Section 6 the height of a point of the upper half sphere
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
