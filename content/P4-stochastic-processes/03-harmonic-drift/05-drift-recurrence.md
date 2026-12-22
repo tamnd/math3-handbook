@@ -13,6 +13,21 @@ A function $V \ge 0$ is superharmonic on $D$ exactly when its drift is at most $
 
 ::: algorithm alg:drift-check (The drift of a test function)
 ```go file=examples/P4/drift/drift.go region=drift
+// Move is a transition of a chain on S: the next state and its probability.
+type Move[S any] struct {
+    To S
+    P  float64
+}
+
+// Drift returns the drift PV(x) - V(x), the sum of P(x, y) (V(y) - V(x)) over the moves y from x. The function row
+// lists the moves from each state.
+func Drift[S any](row func(x S) []Move[S], V func(x S) float64, x S) float64 {
+    d, v := 0.0, V(x)
+    for _, m := range row(x) {
+        d += m.P * (V(m.To) - v)
+    }
+    return d
+}
 ```
 :::
 
