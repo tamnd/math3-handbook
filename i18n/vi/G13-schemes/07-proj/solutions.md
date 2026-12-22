@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G13-schemes/07-proj/solutions.md
-source_hash: "98a1d56e"
+source_hash: "3166b081"
 translator: agent
 reviewed_by: ""
 ---
@@ -182,7 +182,7 @@ Vậy $q$ là một phép nhúng đóng vào tập mở $P_1^\circ \cup \dots \c
 :::
 
 ::: solution exr:prj-compute
-Gọi $\ell_0, \ell_1, \ell_2$ là ba dạng tuyến tính. Kéo lùi của một dạng $G$ bậc $d$ theo $y_0, y_1, y_2$ là $G(\ell_0, \ell_1, \ell_2)$ tại $(s^3 : s^2t : st^2 : t^3)$. Nó bằng $0$ như một đa thức theo $s$ và $t$ đúng khi $G(\ell_0, \ell_1, \ell_2) \in I$. Thật vậy, modulo $I$ mỗi đơn thức là một trong các $x_0^ax_3^b$, $x_0^ax_1x_3^b$ và $x_0^ax_2x_3^b$, và chúng có các ảnh $s^it^j$ khác nhau. Các dạng bậc $d$ trong $I$ tạo thành không gian sinh bởi các tích của ba phần tử sinh với các đơn thức bậc $d - 2$. Vậy các $G$ bậc $d$ là hạt nhân của một ánh xạ tuyến tính trên $\mathbb{F}_p$. Chương trình làm việc với một ma trận. Các hàng của nó là các tích, mỗi tích có các số $0$ theo sau, rồi đến các dạng $m(\ell)$ với các đơn thức $m$ bậc $d$ theo các $y_i$. Theo sau mỗi dạng này là một vectơ đơn vị ghi nhớ $m$. Trong dạng bậc thang, các hàng bằng $0$ ở phần thứ nhất cho hạt nhân.
+Gọi $\ell_0, \ell_1, \ell_2$ là ba dạng tuyến tính. Kéo lùi của một dạng $G$ bậc $d$ theo $y_0, y_1, y_2$ là $G(\ell_0, \ell_1, \ell_2)$ tại $(s^3 : s^2t : st^2 : t^3)$. Nó bằng $0$ như một đa thức theo $s$ và $t$ đúng khi $G(\ell_0, \ell_1, \ell_2) \in I$. Thật vậy, modulo $I$ mỗi đơn thức là một trong các $x_0^ax_3^b$, $x_0^ax_1x_3^b$ và $x_0^ax_2x_3^b$, và chúng có các ảnh $s^it^j$ khác nhau. Các dạng bậc $d$ trong $I$ tạo thành không gian sinh bởi các tích của ba phần tử sinh với các đơn thức bậc $d - 2$. Vậy các $G$ bậc $d$ là hạt nhân của một ánh xạ tuyến tính trên $\mathbb{F}_p$. Chương trình làm việc với một ma trận. Các hàng của nó là các tích, mỗi tích có các số không theo sau, rồi đến các dạng $m(\ell)$ với các đơn thức $m$ bậc $d$ theo các $y_i$. Theo sau mỗi dạng này là một vectơ đơn vị ghi nhớ $m$. Trong dạng bậc thang, các hàng bằng $0$ ở phần thứ nhất cho hạt nhân.
 
 ```go file=examples/G13/proj/image.go region=image
 // Image returns a basis of the forms G of degree d over F_p such that G(ls[0], ..., ls[r]) is in the ideal of the forms
