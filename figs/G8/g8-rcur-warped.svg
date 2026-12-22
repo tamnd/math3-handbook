@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.66pt" height="142.5pt" viewBox="0 0 375.66 142.5">
 <!-- figure g8-rcur-warped from figs/G8/g8-rcur-warped.py, function warped; fig:rcur-warped -->
-<metadata id="m3-figure">{"name": "g8-rcur-warped", "source": "figs/G8/g8-rcur-warped.py", "function": "warped", "labels": ["fig:rcur-warped"], "sha256": "d2f368f14d7ed187bc7e9e828bf118e499da2062153cc0d5bafc0310557833de", "alt": "Two panels. On the left the curve tanh r starts like the line r, stays below 1 and becomes flat. The dashed line r and the dashed arch sin r are beside it. On the right two falling curves start at 2. One goes to 0, the other to 1."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rcur-warped", "source": "figs/G8/g8-rcur-warped.py", "function": "warped", "labels": ["fig:rcur-warped"], "sha256": "326d31c36ae69e845c524f82fcbce806f2b64cc34e750c84469fd41fd82d6964", "alt": "Two panels. On the left the curve tanh r starts like the line r, stays below 1 and becomes flat. The dashed line r and the dashed arch sin r are beside it. On the right two falling curves start at 2. One goes to 0, the other to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.84pt" height="136.83pt" viewBox="0 0 372.84 136.83">
 <!-- figure g8-rcur-small-balls from figs/G8/g8-rcur-small-balls.py, function balls; fig:rcur-small-balls -->
-<metadata id="m3-figure">{"name": "g8-rcur-small-balls", "source": "figs/G8/g8-rcur-small-balls.py", "function": "balls", "labels": ["fig:rcur-small-balls"], "sha256": "6325cf95399a7051b2b750c5ca6af398f3ed15efe81b43ed2f13c65089ca83f7", "alt": "Two panels. On the left three curves start at 1. The curve for hyperbolic space goes up, the line for Euclidean space stays at 1 and the curve for the sphere goes down. Dashed parabolas stay close to them. On the right two curves that start at the same height 0.019 at r = 0, one goes up slowly and one goes down."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rcur-small-balls", "source": "figs/G8/g8-rcur-small-balls.py", "function": "balls", "labels": ["fig:rcur-small-balls"], "sha256": "c6ec5a76e7dea6795ba7d2340df41a745eddf59a8d6e0f8ae2eb393a9c70e807", "alt": "Two panels. On the left three curves start at 1. The curve for hyperbolic space goes up, the line for Euclidean space stays at 1 and the curve for the sphere goes down. Dashed parabolas stay close to them. On the right two curves that start at the same height 0.019 at r = 0, one goes up slowly and one goes down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

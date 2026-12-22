@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.74pt" height="153.27pt" viewBox="0 0 375.74 153.27">
 <!-- figure g8-rcur-berger from figs/G8/g8-rcur-berger.py, function berger; fig:rcur-berger -->
-<metadata id="m3-figure">{"name": "g8-rcur-berger", "source": "figs/G8/g8-rcur-berger.py", "function": "berger", "labels": ["fig:rcur-berger"], "sha256": "7e93deae92326612ae7adee261df82bd538a6bc47183a5be9edfa4af04963f47", "alt": "Two panels. On the left a band between a rising parabola from 0 and a falling parabola from 4. They meet at the value 1 for e = 1. On the right a curve that falls from 8 to 6 with four dots on it, and a line from 0 that rises to 19.7 at e = 1."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rcur-berger", "source": "figs/G8/g8-rcur-berger.py", "function": "berger", "labels": ["fig:rcur-berger"], "sha256": "b80232059797a5128c553c0bfd74adfbe952d1650c13f5d738aef337ea689cf5", "alt": "Two panels. On the left a band between a rising parabola from 0 and a falling parabola from 4. They meet at the value 1 for e = 1. On the right a curve that falls from 8 to 6 with four dots on it, and a line from 0 that rises to 19.7 at e = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

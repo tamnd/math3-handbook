@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.61pt" height="139.1pt" viewBox="0 0 375.61 139.1">
 <!-- figure g8-rcur-count from figs/G8/g8-rcur-count.py, function count; fig:rcur-count -->
-<metadata id="m3-figure">{"name": "g8-rcur-count", "source": "figs/G8/g8-rcur-count.py", "function": "count", "labels": ["fig:rcur-count"], "sha256": "9e402e52ebedbdec41e6940bb07e936d15a6e78af5e0608a1e73d7cd39a3ddd2", "alt": "Two bar charts. On the left three groups of three bars for n = 2, 3, 4. All bars are grey except the top of the third bar in each group, with 1, 6 and 20 numbers. On the right five bars for n = 2 to 6 with the heights 1, 6, 20, 50 and 105."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rcur-count", "source": "figs/G8/g8-rcur-count.py", "function": "count", "labels": ["fig:rcur-count"], "sha256": "85197d86cee266cd823313090a7c84440b3277e873ec5a7c61f25950664ec46f", "alt": "Two bar charts. On the left three groups of three bars for n = 2, 3, 4. All bars are grey except the top of the third bar in each group, with 1, 6 and 20 numbers. On the right five bars for n = 2 to 6 with the heights 1, 6, 20, 50 and 105."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

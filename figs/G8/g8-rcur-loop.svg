@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.58pt" height="176.22pt" viewBox="0 0 372.58 176.22">
 <!-- figure g8-rcur-loop from figs/G8/g8-rcur-loop.py, function loop; fig:rcur-loop -->
-<metadata id="m3-figure">{"name": "g8-rcur-loop", "source": "figs/G8/g8-rcur-loop.py", "function": "loop", "labels": ["fig:rcur-loop"], "sha256": "007798731cdd6f17015705c01574b9a3c550866c4eb91482338b9c144af0b5c3", "alt": "Two panels. On the left a piece of a sphere with a square of coordinate lines. Arrows along the square show a vector that is carried around. At the start corner the vector that comes back is turned by about 26 degrees. On the right nine points that go down to 0 along a line as h goes to 0."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rcur-loop", "source": "figs/G8/g8-rcur-loop.py", "function": "loop", "labels": ["fig:rcur-loop"], "sha256": "b1a57809973d39f5712ba9bf491f64ae80e4cb9363b63ea4c4d97232fd6d5dd7", "alt": "Two panels. On the left a piece of a sphere with a square of coordinate lines. Arrows along the square show a vector that is carried around. At the start corner the vector that comes back is turned by about 26 degrees. On the right nine points that go down to 0 along a line as h goes to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
