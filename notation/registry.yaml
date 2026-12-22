@@ -7608,6 +7608,9 @@ symbols:
     meaning: the smooth functions with compact support on an open set Omega, as C_c^\infty(\Omega)
     concept: smooth-test-function
     volume: N7
+    local:
+      - scope: N9/03-laplace-equation
+        meaning: the smooth functions that vanish outside a compact subset of U
   - latex: '\mathcal{D}_K'
     meaning: the test functions with support in a compact set K, with the norms p_m
     concept: smooth-test-function
@@ -9116,10 +9119,6 @@ symbols:
   - latex: '\partial_\nu u'
     meaning: the derivative in the direction of the outward unit normal
     concept: neumann-problem-laplace
-    volume: N9
-  - latex: 'C_c^\infty(U)'
-    meaning: the smooth functions that vanish outside a compact subset of U
-    concept: weyl-lemma-laplacian
     volume: N9
   - latex: 'r_x'
     meaning: a radius up to which v(x) is at most the mean of v
