@@ -7,7 +7,7 @@ title: Boundary values
 The boundary $\partial U$ is a null set, so the values of $u \in L^p(U)$ on it mean nothing. For $u \in W^{1,p}(U)$ the gradient controls how fast $u$ changes when we go to the boundary, and this is enough for boundary values in $L^p(\partial U)$.
 
 ::: theorem thm:esb-trace (Trace theorem)
-Let $U$ be a Lipschitz domain and $1 \le p < \infty$. There is exactly one bounded linear map $T \colon W^{1,p}(U) \to L^p(\partial U)$, the **trace operator**, with $Tu = u|_{\partial U}$ for all $u \in W^{1,p}(U)$ that are continuous on $\bar U$. There is a constant $C$ such that for all $u \in W^{1,p}(U)$
+Let $U$ be a Lipschitz domain and $1 \le p < \infty$. There is exactly one bounded linear map $T \colon W^{1,p}(U) \to L^p(\partial U)$, the **trace operator**, with $Tu = u|_{\partial U}$ for all $u \in W^{1,p}(U)$ that are continuous on $\bar U$. There is a constant $C$ that depends only on $U$ and $p$ such that for all $u \in W^{1,p}(U)$
 $$ \lVert Tu \rVert_{L^p(\partial U)}^p \le C \big( \lVert u \rVert_{L^p(U)}^p + \lVert u \rVert_{L^p(U)}^{p-1} \, \lVert \nabla u \rVert_{L^p(U)} \big) . $$ {#eq:esb-trace-bound}
 :::
 

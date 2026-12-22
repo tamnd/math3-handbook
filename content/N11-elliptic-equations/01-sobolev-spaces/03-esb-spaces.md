@@ -78,7 +78,7 @@ With small copies of such a function around the points $q_1, q_2, \dots$ of a de
 ::: example ex:esb-loglog (The plane)
 Let $n = 2$ and $u(x) = \log \log \frac{e}{|x|}$ on $B_1$. This tends to $\infty$ at $0$, and $u = 0$ for $|x| = 1$. With $s = \log \frac er$ we get $u_r = -\frac{1}{r s}$ and
 $$ \int_{B_1} |\nabla u|^2 \, dx = 2\pi \int_0^1 \frac{r \, dr}{r^2 \log^2 \frac er} = 2\pi \int_1^\infty \frac{ds}{s^2} = 2\pi . $$
-The function grows so slowly that $\varepsilon u(\varepsilon) \to 0$, and the argument for $\varepsilon \to 0$ in @prop:esb-powers works again. So $u \in H^1(B_1)$. @fig:esb-loglog shows $u$ and its energy density.
+The function grows so slowly that $\varepsilon u(\varepsilon) \to 0$, and the argument for $\varepsilon \to 0$ in @prop:esb-powers works again. So $u \in H^1(B_1)$. @fig:esb-loglog shows $u$ and its energy in small discs.
 :::
 
 ::: figure fig:esb-loglog {fig=n11-esb-loglog width=0.95}

@@ -36,7 +36,11 @@ func Extension(a, b []float64, r, theta float64) float64 {
 // JumpExtension returns the harmonic function in the disc with the boundary
 // values 1 on the upper and -1 on the lower half of the circle.
 func JumpExtension(r, theta float64) float64 {
-	return 2 / math.Pi * math.Atan2(2*r*math.Sin(theta), 1-r*r)
+	y := 2 * r * math.Sin(theta)
+	if math.Abs(y) < 1e-12 {
+		return 0 // the center line, and the mean value at the two jumps
+	}
+	return 2 / math.Pi * math.Atan2(y, 1-r*r)
 }
 
 // region grid
