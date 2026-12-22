@@ -74,6 +74,6 @@ A shortest geodesic does not have to be the only one: two antipodal points of $S
 
 ::: check chk:hori-theorem
 1. Where does the proof of part 1 use that $\gamma$ runs up to the time $r$?
-2. In the punctured plane take $p = (-1, 0)$ and $q = (1, 0)$. Which times $t$ satisfy $d(\gamma(t), q) = 2 - t$ for $\gamma(t) = (-1 + t, 0)$?
+2. In the punctured plane take $p = (-1, 0)$ and $q = (1, 0)$. Which times $t \ge 0$ satisfy $d(\gamma(t), q) = 2 - t$ for $\gamma(t) = (-1 + t, 0)$?
 3. Is a complete manifold with two components a counterexample to part 1?
 :::

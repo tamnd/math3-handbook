@@ -105,7 +105,7 @@ Let $c$ be an integral curve. The local flow $\varphi_s$ of $X$ consists of isom
 :::
 
 ::: solution exr:hori-no-conjugate
-Since $M$ is complete, $\exp_p$ is defined on $T_pM$. By @thm:jac-conjugate-critical its derivative is invertible at each $v$, since $\exp_p v$ is not conjugate to $p$ along $t \mapsto \exp_p(tv)$. So $h = \exp_p^* g$ is a Riemannian metric on $T_pM$, and $\exp_p$ is a local isometry from $(T_pM, h)$ to $M$. The curves $t \mapsto tv$ are mapped to geodesics, so they are geodesics of $h$. They run for all times, and they are all geodesics of $h$ through $0$. By @thm:hori-hopf-rinow, (a) implies (d), $(T_pM, h)$ is complete.
+Since $M$ is complete, $\exp_p$ is defined on $T_pM$. By @thm:jac-conjugate-critical its derivative is invertible at each $v \ne 0$, since $\exp_p v$ is not conjugate to $p$ along $t \mapsto \exp_p(tv)$. At $0$ it is the identity. So $h = \exp_p^* g$ is a Riemannian metric on $T_pM$, and $\exp_p$ is a local isometry from $(T_pM, h)$ to $M$. The curves $t \mapsto tv$ are mapped to geodesics, so they are geodesics of $h$. They run for all times, and they are all geodesics of $h$ through $0$. By @thm:hori-hopf-rinow, (a) implies (d), $(T_pM, h)$ is complete.
 
 By @thm:hori-covering $\exp_p \colon T_pM \to M$ is a covering map. $M$ is simply connected and $T_pM$ is connected, so it is a homeomorphism (@cor:covr-simply-connected-lift). A bijective local diffeomorphism is a diffeomorphism.
 

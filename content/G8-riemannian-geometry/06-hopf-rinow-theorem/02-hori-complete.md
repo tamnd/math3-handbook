@@ -38,11 +38,11 @@ For 1, suppose that $M = U$ is open in $N$ and $U \ne N$. Since $N$ is connected
 
 For 2, let $M$ be the cone, open in a connected $N \ne M$. As before there is a geodesic $c \colon [0, 1] \to N$ from a point of $M$ to a point outside $M$. Let $t_1$ be the first time with $q = c(t_1) \notin M$. On $[0, t_1)$ the curve has a finite length, and $|dr(c')| \le |c'|$. So $r(c(t))$ has a limit $r_1 \ge 0$ for $t \to t_1$. If $r_1 > 0$, then $c(t)$ stays in a compact set $\{r_1/2 \le r \le 2r_1\}$ of $M$, so $q \in M$, a contradiction. So $r_1 = 0$.
 
-The circle through $c(t)$ around the tip has the length $2\pi a \, r(c(t)) \to 0$. So for $t \to t_1$ these loops lie in one chart of $N$ around $q$, and their lengths go to $0$. The equation of parallel transport in this chart shows that the transport around the loops goes to the identity. But on the cone the transport around each circle is a rotation by the angle $2\pi a$, as @fig:lcc-cone shows. It does not depend on $r$, and it is not the identity for $0 < a < 1$. This is a contradiction.
+The circle through $c(t)$ around the tip has the length $2\pi a \, r(c(t)) \to 0$. So for $t \to t_1$ these loops lie in one chart of $N$ around $q$, and their lengths go to $0$. The equation of parallel transport in this chart shows that the transport around the loops goes to the identity. But on the cone the transport around each circle is a rotation by the angle $2\pi a$, as @fig:lcc-cone shows for $a = \frac{1}{2}$. It does not depend on $r$, and it is not the identity for $0 < a < 1$. This is a contradiction.
 :::
 
 ::: check chk:hori-complete
 1. Is the open disc with the metric of the plane complete? Is it with the metric of the disc model of $\mathbb{H}^2$?
-2. For which $a$ does the metric $dr^2 + a^2 r^2 \, d\theta^2$ on $r > 0$ belong to a proper open subset of the plane?
+2. For which $a$ does the metric $dr^2 + a^2 r^2 \, d\theta^2$ on $r > 0$ give a surface that is isometric to a proper open subset of the plane?
 3. Let $M$ be complete, and remove one point from $M$. Can the rest be complete with the same metric?
 :::

@@ -49,7 +49,7 @@ Now let $c(0) = x$, $c(1) = y$, let $c(\frac12)$ be a midpoint of $x$ and $y$, a
 Midpoints build a shortest path on the surface of a cube of side $1$, from the middle $x$ of one face to a corner $y$ of the opposite face. The distance is $\frac{\sqrt{10}}{2} = 1.581$. (a) One midpoint. (b) Three points. (c) Seven points and the limit path.
 :::
 
-Local compactness and completeness are both necessary. The punctured plane is locally compact and not complete. In an infinite-dimensional Hilbert space, which is a complete length space, closed balls are not compact.
+Neither local compactness nor completeness can be left out. The punctured plane is locally compact and not complete. In an infinite-dimensional Hilbert space, which is a complete length space, closed balls are not compact.
 
 For a Riemannian manifold the theorem gives again the step from (c) to (b) and the shortest curves. It does not contain (a) and (d), which speak of geodesics that run for all times. For locally compact length spaces there is also a form with a condition on the shortest curves from one point [@bishop2013, Section 8].
 

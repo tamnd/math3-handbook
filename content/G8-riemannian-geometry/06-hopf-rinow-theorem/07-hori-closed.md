@@ -18,7 +18,7 @@ Let $M$ be complete, connected and not compact. Then a ray starts at each point 
 By @thm:hori-hopf-rinow (b), $M$ is not bounded. So there are points $q_k$ with $r_k = d(p, q_k) \to \infty$. Let $t \mapsto \exp_p(tv_k)$, $0 \le t \le r_k$, with $|v_k| = 1$ be a shortest geodesic from $p$ to $q_k$. The unit sphere of $T_pM$ is compact. So we may pass to a subsequence with $v_k \to v$. Let $s, t \ge 0$. For large $k$ we have $r_k \ge s, t$, so $d(\exp_p(sv_k), \exp_p(tv_k)) = |s - t|$. The map $\exp_p$ and the distance are continuous. Hence $d(\exp_p(sv), \exp_p(tv)) = |s - t|$, and $t \mapsto \exp_p(tv)$ is a ray.
 :::
 
-A line does not have to exist. The manifold has one if it has two ends (@exr:hori-line).
+A line does not have to exist. The manifold has one if a compact set cuts it into parts of which two are not bounded (@exr:hori-line).
 
 ## Closed geodesics
 
@@ -42,7 +42,7 @@ Cover $M$ by the sets $W$ of @lem:rgeo-uniformly-normal. The compact space $M$ h
 :::
 
 ::: theorem thm:hori-closed-geodesic (Shortest loops of a class)
-Let $M$ be a compact connected Riemannian manifold, and let $\mathcal{C}$ be a free homotopy class of loops that is not trivial. Then $\mathcal{C}$ contains a loop of least length. With constant speed it is a closed geodesic.
+Let $M$ be a compact connected Riemannian manifold, and let $\mathcal{C}$ be a free homotopy class of loops that is not trivial. Then $\mathcal{C}$ contains a loop of least length. Each such loop is a closed geodesic, if it has constant speed.
 :::
 
 ::: proof
@@ -58,13 +58,13 @@ The maps $\iota \circ c_k \colon [0, 1] \to \mathbb{R}^N$ are equicontinuous and
 
 By @lem:hori-near-loops $c$ is freely homotopic to $c_k$ for large $k$, so $c \in \mathcal{C}$. By @lem:hori-semicontinuous $L(c) \le \ell$, so $L(c) = \ell$. The limit of $d(c_k(s), c_k(t)) \le \ell_k |s - t|$ is $d(c(s), c(t)) \le \ell |s - t|$.
 
-*No corners.* Extend $c$ to $\mathbb{R}$ with the period $1$. The last inequality still holds. Let $s < t$ with $\ell(t - s) < \frac{\delta}{2}$. We claim that $d(c(s), c(t)) = \ell(t - s)$. If not, replace $c$ on $[s, t]$ by the shortest geodesic from $c(s)$ to $c(t)$, and let $c'$ be the new loop, from $s$ to $s + 1$. On $[s, t]$ both loops stay closer than $\frac{\delta}{2}$ to $c(s)$, so $c'$ is freely homotopic to $c$. The part of $c$ on $[t, s + 1]$ has at most the length $\ell(1 - (t - s))$. So $L(c') < \ell(t - s) + \ell(1 - (t - s)) = \ell$, which contradicts the choice of $\ell$. This proves the claim, and by @lem:hori-metric-geodesic $c$ is a geodesic on $\mathbb{R}$. It has the period $1$ and the speed $\ell > 0$.
+*No corners.* Extend $c$ to $\mathbb{R}$ with the period $1$. The last inequality still holds. Let $s < t$ with $\ell(t - s) < \frac{\delta}{2}$. We claim that $d(c(s), c(t)) = \ell(t - s)$. If not, replace $c$ on $[s, t]$ by the shortest geodesic from $c(s)$ to $c(t)$, and let $c'$ be the new loop, from $s$ to $s + 1$. On $[s, t]$ both loops stay closer than $\frac{\delta}{2}$ to $c(s)$, so $c'$ is freely homotopic to $c$. The part of $c$ on $[t, s + 1]$ has at most the length $\ell(1 - (t - s))$. So $L(c') < \ell(t - s) + \ell(1 - (t - s)) = \ell$, which contradicts the choice of $\ell$. This proves the claim, and by @lem:hori-metric-geodesic $c$ is a geodesic on $\mathbb{R}$. It has the period $1$ and the speed $\ell > 0$. This step uses only that $c$ has constant speed and the length $\ell$, so it holds for each shortest loop of $\mathcal{C}$.
 :::
 
 In the last step $s$ can be any time, so the limit has no corner at the base point either.
 
 ::: example ex:hori-torus-classes (Flat tori)
-A loop in $\mathbb{R}^2/\mathbb{Z}^2$ lifts to a curve in $\mathbb{R}^2$ from $x$ to $x + (a, b)$ with $(a, b) \in \mathbb{Z}^2$. A homotopy of loops lifts too, so $(a, b)$ does not change, and it determines the class. The curve has a length of at least $\sqrt{a^2 + b^2}$, with equality for the segment. So the shortest loops of the class $(1, 2)$ are the segments with the direction $(1, 2)$, and their length is $\sqrt5$. @fig:hori-classes shows six classes. Such a loop goes through each point, so the shortest loop is not unique.
+A loop in $\mathbb{R}^2/\mathbb{Z}^2$ lifts to a curve in $\mathbb{R}^2$ from $x$ to $x + (a, b)$ with $(a, b) \in \mathbb{Z}^2$. A homotopy of loops lifts too, so $(a, b)$ does not change, and it determines the class. The curve has a length of at least $\sqrt{a^2 + b^2}$, with equality for the segment. So the shortest loops of the class $(1, 2)$ are the segments with the direction $(1, 2)$, and their length is $\sqrt5$. @fig:hori-classes shows six classes. Through each point there is such a loop, so the shortest loop is not unique.
 :::
 
 ::: figure fig:hori-classes {fig=g8-hori-classes width=1.0}

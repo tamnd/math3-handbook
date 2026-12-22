@@ -64,7 +64,7 @@ Let $(M, g)$ be a connected Riemannian manifold.
 :::
 
 ::: proof
-For a continuous function $\kappa > 0$ on $M$ there is a smooth function $f > \kappa$. Take a partition of unity $(\psi_i)$ with compact supports (@thm:pou-partition-exists), constants $c_i > \max_{\operatorname{supp} \psi_i} \kappa$, and $f = \sum_i c_i \psi_i$.
+For a continuous function $\kappa \ge 0$ on $M$ there is a smooth function $f > \kappa$. Take a partition of unity $(\psi_i)$ with compact supports (@thm:pou-partition-exists), constants $c_i > \max_{\operatorname{supp} \psi_i} \kappa$, and $f = \sum_i c_i \psi_i$.
 
 *Part 1.* If $g$ is complete, take $f = 1$. Let $g$ not be complete. For $p \in M$ let $\rho(p)$ be the supremum of all $r > 0$ such that $\bar{B}_r(p)$ is compact. It is positive, since small closed balls are compact. It is finite: otherwise all closed balls around $p$ are compact, so each closed bounded set is compact, and $g$ is complete.
 

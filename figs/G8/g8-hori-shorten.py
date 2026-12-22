@@ -63,7 +63,7 @@ def ground(ax, tops):
 
 @figure("g8-hori-shorten", size=(FULL, 2.9), panels=2, share=True, alt=ALT)
 def picture(a, b):
-    tops = ((0, 0), (-1, 0), (0, 1))
+    tops = ((0, 0), (-1, 0), (0, 1), (-1, 1))
     ground(a, tops)
     ground(b, tops)
     for k, loop in enumerate(STEPS):

@@ -27,7 +27,7 @@ for r, _, text in LOOPS:
 
 
 def horn(r, t):
-    return np.array([height(r) * 1.15, math.exp(-r) * math.cos(t), math.exp(-r) * math.sin(t)])
+    return np.array([height(r), math.exp(-r) * math.cos(t), math.exp(-r) * math.sin(t)])
 
 
 ALT = ("A horn that lies on its side and gets thinner to the right. Five circles go around it. They become smaller from "
