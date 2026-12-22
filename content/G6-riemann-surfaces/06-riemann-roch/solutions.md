@@ -67,7 +67,7 @@ The functions $(z - a)^{-k}$ with $0 \leq k \leq n$ lie in $L(n [a])$. They have
 
 ::: solution exr:rroc-genus-one-degree-two
 1. By @prop:rroc-large-degree $l(p + q) = 2$, so $L(p + q)$ contains a nonconstant function $f$. Its poles are bounded by $p + q$. If it had only one pole, of order $1$, then $g = 0$ by @cor:brc-simple-pole. So the divisor of the poles is $p + q$, and $f$ has degree $2$.
-2. By the Riemann-Hurwitz formula $0 = 2 \cdot (-2) + b$. Each ramification point has multiplicity $2$, so there are $b = 4$ of them. On a torus with $p = q = 0$ the function is $a \wp + b$ with $a \neq 0$, and they are the four points of order at most $2$.
+2. By the Riemann-Hurwitz formula $0 = 2 \cdot (-2) + b$. Each ramification point has multiplicity $2$, so there are $b = 4$ of them. On a torus with $p = q = 0$ the function is $a \wp + c$ with $a \neq 0$, and they are the four points of order at most $2$.
 :::
 
 ::: solution exr:rroc-degree-one

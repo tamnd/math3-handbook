@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/C9-cryptography/99-back/02-c9-where-next.md
-source_hash: "1db2170d"
+source_hash: "9f73c50e"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Mục 10.7 đã phát biểu công thức tổng Poisson cho một dàn mà khô
 
 ## T2 và hình học của các số
 
-Chương 10 đã chứng minh định lý Minkowski và dùng nó để chặn độ dài vectơ ngắn nhất của một dàn. Lý thuyết số dùng cùng định lý đó cho các dàn đến từ các trường số. T2 Lý thuyết số đại số là cuốn sách của bộ sách về các trường số. Cuốn này chưa được viết. Vành $\mathbb{Z}[X]/(X^n + 1)$ của Chương 11 là một ví dụ về các vành mà nó nghiên cứu.
+Chương 10 đã phát biểu định lý Minkowski mà không chứng minh, và dùng nó để chặn độ dài vectơ ngắn nhất của một dàn. Lý thuyết số dùng cùng định lý đó cho các dàn đến từ các trường số. T2 Lý thuyết số đại số là cuốn sách của bộ sách về các trường số, và chứng minh của định lý thuộc về Chương 5 của nó. T2 chưa được viết. Vành $\mathbb{Z}[X]/(X^n + 1)$ của Chương 11 là một ví dụ về các vành mà nó nghiên cứu.
 
 ## Chứng minh, tính ngẫu nhiên và máy tính lượng tử
 
