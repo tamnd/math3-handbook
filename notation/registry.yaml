@@ -433,6 +433,9 @@ symbols:
     meaning: the coordinate vector of a vector in a basis, as [\mathbf{x}]_{\mathcal{B}}
     concept: coordinate-vector
     volume: A1
+    local:
+      - scope: N11/06-schauder-estimates
+        meaning: the Hölder seminorm of u with the exponent gamma
   - latex: '\det .'
     meaning: the determinant of a square matrix
     concept: determinant
@@ -658,6 +661,8 @@ symbols:
         meaning: a lattice in $\mathbb{R}^n$
       - scope: T2/06-class-group
         meaning: the group of all relations among generators of a class group
+      - scope: N11/06-schauder-estimates
+        meaning: a bound for the norms of the coefficients of an operator in a Hölder space
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -3908,6 +3913,8 @@ symbols:
         meaning: the Jacobi sum of two characters chi and psi of the group of units of F_p, as J(chi, psi)
       - scope: N11/03-weak-solutions
         meaning: the energy of v, whose minimum is the weak solution, as J(v)
+      - scope: N11/06-schauder-estimates
+        meaning: the integral over E of the squared distance of g to its mean, as J(g, E)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -5472,6 +5479,9 @@ symbols:
     meaning: the observed information of a sample of size n, minus the second derivative of the log-likelihood
     concept: observed-information
     volume: P2
+    local:
+      - scope: N11/06-schauder-estimates
+        meaning: the least integral over E of the squared distance of g to a multiple of the last unit vector, as J_n(g, E)
   - latex: 'D(.)'
     meaning: the Kullback-Leibler divergence D(f \| g) of a density or mass function g from f
     concept: kullback-leibler-divergence
@@ -10675,6 +10685,8 @@ symbols:
     local:
       - scope: D5/10-macwilliams
         meaning: the sum K_0 + ... + K_t of Krawtchouk polynomials
+      - scope: N11/06-schauder-estimates
+        meaning: the operator (1 - t) L_0 + t L_1 between two operators
   - latex: 'u_n'
     meaning: the probability that n is a renewal time
     volume: P4

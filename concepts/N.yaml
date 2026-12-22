@@ -10295,3 +10295,62 @@
   home: N11/04-l2-regularity/08-edq-fem
   prerequisites: [finite-element-method, interior-regularity]
   mathlib: none
+# N11 Elliptic Equations, Chapter 6
+- id: holder-space
+  term:
+    en: Hölder space
+    vi: không gian Hölder
+  forms:
+    en: [Hölder spaces]
+    vi: [các không gian Hölder]
+  home: N11/06-schauder-estimates/02-esc-spaces
+  prerequisites: [holder-continuous, banach-space]
+  mathlib: MemHolder
+- id: campanato-characterization
+  term:
+    en: "Campanato's characterization"
+    vi: cách đặc trưng Campanato
+  home: N11/06-schauder-estimates/03-esc-campanato
+  prerequisites: [holder-space, lp-space]
+  mathlib: none
+- id: freezing-coefficients
+  term:
+    en: freezing the coefficients
+    vi: đóng băng hệ số
+  home: N11/06-schauder-estimates/05-esc-interior
+  prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
+  mathlib: none
+- id: schauder-estimate
+  term:
+    en: Schauder estimate
+    vi: ước lượng Schauder
+  forms:
+    en: [Schauder estimates]
+    vi: [các ước lượng Schauder]
+  home: N11/06-schauder-estimates/05-esc-interior
+  prerequisites: [holder-space, campanato-characterization, freezing-coefficients]
+  mathlib: none
+- id: a-priori-estimate
+  term:
+    en: a priori estimate
+    vi: ước lượng tiên nghiệm
+  forms:
+    en: [a priori estimates]
+    vi: [các ước lượng tiên nghiệm]
+  home: N11/06-schauder-estimates/07-esc-continuity
+  prerequisites: [schauder-estimate]
+  mathlib: none
+- id: method-of-continuity
+  term:
+    en: method of continuity
+    vi: phương pháp liên tục
+  home: N11/06-schauder-estimates/07-esc-continuity
+  prerequisites: [a-priori-estimate, neumann-series, banach-space]
+  mathlib: none
+- id: elliptic-bootstrapping
+  term:
+    en: bootstrapping
+    vi: lập luận bootstrap
+  home: N11/06-schauder-estimates/08-esc-bootstrap
+  prerequisites: [schauder-estimate]
+  mathlib: none

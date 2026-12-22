@@ -27,7 +27,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 2: Hölder spaces (@def:esm-holder-space), the embedding theorem (@thm:esm-embedding) and Poincaré's inequality on balls (@cor:esm-sobolev-poincare). From Chapter 3: weak solutions (@def:ewk-weak-solution) and their existence (@thm:ewk-existence). From Chapter 4: Caccioppoli's inequality (@prop:edq-caccioppoli), interior regularity (@thm:edq-interior-smooth) and the smooth Dirichlet problem (@cor:edq-classical). From Chapter 5: the bound of a solution by its data (@prop:emx-bound). From N3: the theorem of Arzelà and Ascoli (@thm:asc-arzela-ascoli) and the Neumann series (@prop:cmap-neumann). From N6: Lebesgue points (@thm:ldiff-lebesgue-differentiation). From N9: Weyl's lemma (@thm:plp-weyl).
+From Chapter 2: Hölder spaces (@def:esm-holder-space) and the embedding theorem (@thm:esm-embedding). From Chapter 3: weak solutions (@def:ewk-weak-solution) and their existence (@thm:ewk-existence). From Chapter 4: Caccioppoli's inequality (@prop:edq-caccioppoli), interior regularity (@thm:edq-interior-smooth) and the smooth Dirichlet problem (@cor:edq-classical). From Chapter 5: the bound of a solution by its data (@prop:emx-bound). From N3: the theorem of Arzelà and Ascoli (@thm:asc-arzela-ascoli) and the Neumann series (@prop:cmap-neumann). From N6: Lebesgue points (@thm:ldiff-lebesgue-differentiation). From N9: Poincaré's inequality (@prop:psv-poincare) and, in the exercises, Weyl's lemma (@thm:plp-weyl).
 
 In this chapter $0 < \gamma < 1$, if nothing else is said. The operator is in nondivergence form,
 $$ Lu = -\sum_{i,j=1}^n a_{ij} \, \partial_{ij} u + b \cdot \nabla u + c u , $$ {#eq:esc-operator}
