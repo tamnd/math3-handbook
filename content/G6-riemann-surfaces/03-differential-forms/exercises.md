@@ -104,7 +104,7 @@ Let $X$ be a compact Riemann surface.
 1. Let $p \in X$, and let $\omega$ be a holomorphic differential on $X$ with $\operatorname{ord}_p \omega = 0$. Show by residues that no meromorphic function on $X$ has exactly one pole, a simple one at $p$.
 2. Let $X$ be the surface $y^2 = h(x)$ of @prop:sdf-hyperelliptic-differentials with $g \geq 1$. Find such an $\omega$ for each point $p$.
 3. Do the same for a smooth projective plane curve of degree $d \geq 3$.
-4. For a general $X$ of genus $g \geq 1$ the existence of such an $\omega$ needs Chapter 6. Prove the statement for these $X$ by Section 2.2 instead: a function with a single simple pole would be a map of degree $1$ to $\mathbb{P}^1$.
+4. For a general $X$ of genus $g \geq 1$ the existence of such an $\omega$ needs Chapter 6. Prove the statement for these $X$ by @cor:brc-simple-pole instead.
 :::
 
 ::: exercise exr:sdf-upper-bound {level=3}

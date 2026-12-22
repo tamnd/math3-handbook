@@ -40,9 +40,9 @@ So $df$ has no simple pole. The quotient $df/f$ has only simple poles, at the ze
 
 ## Hyperelliptic surfaces
 
-Let $h$ be a polynomial with distinct roots, of degree $2g + 1$ or $2g + 2$ with $g \geq 1$. Let $X$ be the compact surface $y^2 = h(x)$, which Section 2.4 glues from the two affine curves
+Let $h$ be a polynomial with distinct roots, of degree $2g + 1$ or $2g + 2$ with $g \geq 1$. Let $X$ be the compact surface $y^2 = h(x)$, glued as in Section 2.4 from the two affine curves
 $$ y^2 = h(x) , \qquad v^2 = k(u) = u^{2g + 2} \, h(1/u) , \qquad u = \frac{1}{x} , \quad v = \frac{y}{x^{g + 1}} . $$ {#eq:sdf-hyperelliptic-charts}
-The polynomial $k$ again has distinct roots. Section 2.4 shows that $X$ has genus $g$.
+The polynomial $k$ again has distinct roots, and $X$ has genus $g$ (@prop:brc-hyperelliptic-genus).
 
 ::: proposition prop:sdf-hyperelliptic-differentials (Differentials on $y^2 = h(x)$)
 The differentials
@@ -58,7 +58,7 @@ For $0 \leq j \leq g - 1$ this has no pole at the points with $u = 0$. For $j \g
 
 ## Smooth plane curves
 
-Let $C \subset \mathbb{P}^2$ be a smooth projective plane curve of degree $d$, given by $F(X, Y, Z)$, and let $f(x, y) = F(x, y, 1)$ define its affine part. By Section 2.5, $C$ is connected, so it is a compact Riemann surface, of genus $(d - 1)(d - 2)/2$. On the affine part $f_x \, dx + f_y \, dy = 0$, since $f = 0$ there. So
+Let $C \subset \mathbb{P}^2$ be a smooth projective plane curve of degree $d$, given by $F(X, Y, Z)$, and let $f(x, y) = F(x, y, 1)$ define its affine part. By @prop:brc-plane-curve-genus, $C$ is connected, so it is a compact Riemann surface, and its genus is $(d - 1)(d - 2)/2$. On the affine part $f_x \, dx + f_y \, dy = 0$, since $f = 0$ there. So
 $$ \frac{dx}{f_y} = - \frac{dy}{f_x} $$ {#eq:sdf-plane-form}
 where both denominators are not $0$. For a polynomial $P(x, y)$ let $\omega_P$ be the differential on the affine part that is $P \, dx/f_y$ where $f_y \neq 0$ and $- P \, dy/f_x$ where $f_x \neq 0$. By smoothness these two sets cover the affine part. Neither $f_x$ nor $f_y$ is $0$ on all of $C$ when $d \geq 2$. For example, if $f_y$ were, the irreducible $F$ would divide $F_Y$, which has lower degree, so $F_Y = 0$. Then $F$ would be a polynomial in $X$ and $Z$, and $(0 : 1 : 0)$ would be a singular point of $C$.
 

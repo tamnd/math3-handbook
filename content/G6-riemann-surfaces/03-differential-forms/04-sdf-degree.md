@@ -16,11 +16,11 @@ $$ \deg \omega = 2g - 2 . $$ {#eq:sdf-degree}
 :::
 
 ::: proof
-*All degrees are equal.* Let $\omega$ and $\eta$ be nonzero meromorphic differentials. By @prop:sdf-quotient, $\omega = \varphi \, \eta$ with a nonzero meromorphic function $\varphi$, and $\deg \omega = \deg \eta + \sum_p \operatorname{ord}_p \varphi$. The last sum is $0$. This is clear for a constant $\varphi$, and otherwise $\varphi$ takes the values $0$ and $\infty$ equally often, by Section 2.2.
+*All degrees are equal.* Let $\omega$ and $\eta$ be nonzero meromorphic differentials. By @prop:sdf-quotient, $\omega = \varphi \, \eta$ with a nonzero meromorphic function $\varphi$, and $\deg \omega = \deg \eta + \sum_p \operatorname{ord}_p \varphi$. The last sum is $0$. For a constant $\varphi$ each term is $0$. Otherwise $\varphi$ takes the values $0$ and $\infty$ equally often, by @thm:brc-degree.
 
-*The degree of $df$.* Let $f$ be a meromorphic function that is not constant. It is a holomorphic map $X \to \mathbb{P}^1$ (@prop:rsurf-meromorphic-maps). Let $n$ be its degree and $e_p$ its multiplicity at $p$. At a pole $p$ of $f$ the order of the pole is $e_p$. So by @eq:sdf-order-df, $\operatorname{ord}_p (df)$ is $e_p - 1$ if $f(p) \neq \infty$, and $- e_p - 1 = (e_p - 1) - 2 e_p$ if $f(p) = \infty$. The sum of $e_p$ over the poles is $n$, so
+*The degree of $df$.* Let $f$ be a meromorphic function that is not constant. It is a holomorphic map $X \to \mathbb{P}^1$ (@prop:rsurf-meromorphic-maps). Let $n$ be its degree (@def:brc-degree) and $e_p$ its multiplicity at $p$ (@def:brc-multiplicity). At a pole $p$ of $f$ the order of the pole is $e_p$. So by @eq:sdf-order-df, $\operatorname{ord}_p (df)$ is $e_p - 1$ if $f(p) \neq \infty$, and $- e_p - 1 = (e_p - 1) - 2 e_p$ if $f(p) = \infty$. The sum of $e_p$ over the poles is $n$, so
 $$ \deg (df) = \sum_{p \in X} (e_p - 1) - 2n . $$
-The Riemann-Hurwitz formula of Section 2.4 for $f \colon X \to \mathbb{P}^1$ says $2g - 2 = n \cdot (-2) + \sum_p (e_p - 1)$. So $\deg (df) = 2g - 2$.
+The Riemann-Hurwitz formula (@thm:brc-riemann-hurwitz) for $f \colon X \to \mathbb{P}^1$ says $2g - 2 = n \cdot (-2) + \sum_p (e_p - 1)$. So $\deg (df) = 2g - 2$.
 :::
 
 Chapter 4 proves that each compact Riemann surface has a meromorphic function that is not constant. After that the hypothesis can be dropped. All examples so far have such functions: $z$ on $\mathbb{P}^1$, $\wp$ on a torus, $x$ on $y^2 = h(x)$, and $x$ or $y$ on a plane curve of degree at least $2$.
@@ -50,7 +50,7 @@ Let $f = x^3 y + y^3 + x$ and $P = 1$. On the affine part $\omega_1$ has no zero
 
 The same argument finds the zeros of $\omega_P$ on any smooth plane curve. If $P^* (X, Y, Z) = Z^{d - 3} P(X/Z, Y/Z)$ is the homogeneous form of degree $d - 3$ that belongs to $P$, then $\omega_P$ vanishes exactly at the points of $C$ where $P^* = 0$. For $d = 4$ these are the points where a line meets the quartic, four points when each is counted with its order.
 
-The theorem also computes the genus. On $y^2 = h(x)$ with $\deg h = 2g + 1$ or $2g + 2$, @eq:sdf-hyperelliptic-infinity shows that $dx/y$ has no zeros except over $\infty$, where its order is $(g - 1) \operatorname{ord} u$. For odd degree there is one such point with $\operatorname{ord} u = 2$. For even degree there are two with $\operatorname{ord} u = 1$. In both cases $\deg (dx/y) = 2g - 2$, so the genus of $X$ is $g$, as Section 2.4 found.
+The theorem also computes the genus. On $y^2 = h(x)$ with $\deg h = 2g + 1$ or $2g + 2$, @eq:sdf-hyperelliptic-infinity shows that $dx/y$ has no zeros except over $\infty$, where its order is $(g - 1) \operatorname{ord} u$. For odd degree there is one such point with $\operatorname{ord} u = 2$. For even degree there are two with $\operatorname{ord} u = 1$. In both cases $\deg (dx/y) = 2g - 2$, so the genus of $X$ is $g$, as in @prop:brc-hyperelliptic-genus.
 
 ::: check chk:sdf-degree
 1. Find the zeros and poles of $d\wp$ on $\mathbb{C}/\Lambda$, and check @eq:sdf-degree.
