@@ -1,0 +1,12 @@
+key: friedrichslewy1928
+type: article
+authors: [Kurt Friedrichs, Hans Lewy]
+title: Über die Eindeutigkeit und das Abhängigkeitsgebiet der Lösungen beim Anfangswertproblem linearer hyperbolischer Differentialgleichungen
+journal: Mathematische Annalen
+volume: 98
+number: 1
+year: 1928
+pages: 192-204
+doi: 10.1007/BF01451589
+open: false
+note: In German. Proves uniqueness and finds the domain of dependence for linear hyperbolic equations with initial values on a curve or a surface, by integrals of squares of the first derivatives.

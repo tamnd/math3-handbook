@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/solutions.md
-source_hash: "76a9234a"
+source_hash: "abb28910"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Hàm này nằm trong $L(3 [0])$ và triệt tiêu tại $a$ và $b$, nơi hai h
 
 ::: solution exr:divl-degree-two
 1. Một ước hữu hiệu bậc $2$ có dạng $[p] + [q]$. Theo @prop:divl-torus-classes, nó tương đương với $D$ khi và chỉ khi $p + q = S(D)$.
-2. Theo @prop:divl-torus-spaces, $l(D) = 2$, và $l(D - p) = 1$ với mỗi $p$, vì $D - p$ có bậc $1$. Vậy $|D|$ không có điểm cơ sở theo @eq:divl-base-point-free. Cho $f_0, f_1$ là một cơ sở của $L(D)$. Các ước $E_0 = \operatorname{div} f_0 + D$ và $E_1 = \operatorname{div} f_1 + D$ không có điểm chung, vì một điểm chung sẽ là một điểm cơ sở: một tổ hợp $a_0 f_0 + a_1 f_1$ sẽ nằm trong $L(D - p)$ với mọi $a_0, a_1$. Hàm $f_0/f_1$ có ước $E_0 - E_1$, nên nó có hai không điểm. Bậc của nó bằng $2$, và sai khác thứ tự các tọa độ, nó chính là $\varphi_D$.
+2. Theo @prop:divl-torus-spaces, $l(D) = 2$, và $l(D - p) = 1$ với mỗi $p$, vì $D - p$ có bậc $1$. Vậy $|D|$ không có điểm cơ sở theo @eq:divl-base-point-free. Cho $f_0, f_1$ là một cơ sở của $L(D)$. Các ước $E_0 = \operatorname{div} f_0 + D$ và $E_1 = \operatorname{div} f_1 + D$ không có điểm chung, vì một điểm chung sẽ là một điểm cơ sở: một tổ hợp $a_0 f_0 + a_1 f_1$ sẽ nằm trong $L(D - p)$ với mọi $a_0, a_1$. Hàm $f_0/f_1$ có ước $E_0 - E_1$, nên nó có hai không điểm. Bậc của nó bằng $2$, và nó chính là $\varphi_D$.
 3. Theo @thm:divl-linear-system-map, thớ phía trên một điểm của $\mathbb{P}^1$ là một ước $[p] + [q]$ trong $|D|$. Điểm $p$ là một điểm phân nhánh khi và chỉ khi $q = p$, tức là $2p = S(D)$. Phương trình này có bốn nghiệm trong $\mathbb{C}/\Lambda$, sai khác nhau các nửa chu kỳ.
 :::
 
