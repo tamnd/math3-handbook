@@ -10096,10 +10096,10 @@
 - id: riesz-thorin-theorem
   term:
     en: Riesz-Thorin theorem
-    vi: định lý Riesz-Thorin
+    vi: định lý nội suy Riesz-Thorin
   forms:
     en: [theorem of Riesz and Thorin, Riesz-Thorin interpolation theorem]
-    vi: [định lý nội suy Riesz-Thorin]
+    vi: [định lý Riesz-Thorin]
   home: N13/02-interpolation/03-hip-riesz-thorin
   prerequisites: [lp-space, three-lines-theorem]
   mathlib: none
@@ -10133,10 +10133,10 @@
 - id: decreasing-rearrangement
   term:
     en: decreasing rearrangement
-    vi: sắp xếp lại giảm
+    vi: bản sắp xếp lại giảm
   forms:
     en: [decreasing rearrangements]
-    vi: [hàm sắp xếp lại giảm]
+    vi: [các bản sắp xếp lại giảm]
   home: N13/02-interpolation/06-hip-lorentz
   prerequisites: [lp-norm]
   mathlib: none
@@ -10173,10 +10173,10 @@
 - id: analytic-family-of-operators
   term:
     en: analytic family of operators
-    vi: họ toán tử giải tích
+    vi: họ giải tích các toán tử
   forms:
     en: [analytic families of operators, analytic family]
-    vi: [các họ toán tử giải tích]
+    vi: [các họ giải tích các toán tử, họ giải tích]
   home: N13/02-interpolation/08-hip-stein
   prerequisites: [holomorphic-function, three-lines-theorem]
   mathlib: none

@@ -26,11 +26,13 @@ ALT = ("Two graphs over 0 <= x <= 1. The dashed chord goes from (0, 0) to (1, 1)
 
 @figure("n13-hip-three-lines", size=(3.6, 2.6), aspect="auto", alt=ALT)
 def three_lines(c):
-    c.axes(0, 1, -0.4, 1, xlabel="x", ylabel="", xticks=[1 / 3, 1], xticklabels=[r"\frac13", "1"],
+    c.axes(0, 1, -0.4, 1, xlabel="x", ylabel="", xticks=[1], xticklabels=["1"],
            yticks=[-1 / 3, 1], yticklabels=[r"-\frac13", "1"], over=0.1)
     c.segment((0, 0), (1, 1), color="muted", width=1.0, dash="dashed")
     c.function(log_m, 0, 1, color="accent", width=1.4)
     c.segment((1 / 3, log_m(1 / 3)), (1 / 3, 1 / 3), color="light", width=0.6)
+    c.segment((1 / 3, -0.012), (1 / 3, 0.012), color="ink", width=0.7)
+    c.label((1 / 3, 0), r"\frac13", pos="below right", size="scriptsize")
     c.point((1 / 3, 1 / 3), r=1.4, color="muted")
     c.point((1 / 3, log_m(1 / 3)), r=1.4, color="accent")
     c.label((0.55, 0.55), r"\log(M_0^{1-x} M_1^x)", pos="above left", color="muted", size="scriptsize")

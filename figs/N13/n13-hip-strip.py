@@ -25,7 +25,7 @@ for i in range(11):
         assert 1 <= factor(x, y) / math.exp(-K * y * y) <= math.exp(K)
 
 H = 2.2
-BANDS = 44
+BANDS = 24
 
 ALT = ("A vertical strip between the lines Re z = 0 and Re z = 1. The shading is darkest near the real axis and fades "
        "upwards and downwards. The point theta on the real axis is marked with the value 1. The left side carries the "
@@ -34,10 +34,11 @@ ALT = ("A vertical strip between the lines Re z = 0 and Re z = 1. The shading is
 
 @figure("n13-hip-strip", size=(4.4, 2.7), aspect="auto", alt=ALT)
 def strip(c):
-    for b in range(BANDS):
-        y0, y1 = -H + 2 * H * b / BANDS, -H + 2 * H * (b + 1) / BANDS
-        c.region([(0, y0), (1, y0), (1, y1), (0, y1)], color="accent", k=0.42 * math.exp(-K * ((y0 + y1) / 2) ** 2))
-    c.axes(-0.9, 1.9, -H, H, xlabel=r"\operatorname{Re} z", ylabel="", xticks=[1], yticks=(), over=0.1)
+    for b in range(BANDS, 0, -1):
+        y, mid = H * b / BANDS, H * (b - 0.5) / BANDS
+        c.region([(0, -y), (1, -y), (1, y), (0, y)], color="accent", k=1 - 0.5 * math.exp(-K * mid**2))
+    c.axes(-0.9, 1.9, -H, H, xlabel=r"\operatorname{Re} z", ylabel="", xticks=(), yticks=(), over=0.1)
+    c.label((1, 0), "1", pos="below right", size="scriptsize")
     c.segment((0, -H), (0, H), color="ink", width=1.3)
     c.segment((1, -H), (1, H), color="ink", width=1.3)
     c.point((T, 0), label=r"\theta", pos="above right", r=1.7)
