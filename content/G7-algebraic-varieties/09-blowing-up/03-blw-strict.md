@@ -4,7 +4,7 @@ title: The strict transform and the tangent cone
 
 ## Curves on the blow-up
 
-Let $p$ be a smooth point of a surface $S$, and let $\sigma : \widetilde{S} \to S$ be the blow-up at $p$. A curve $C$ through $p$ gives two sets on $\widetilde{S}$, and in @eq:blw-node we have seen both.
+Let $p$ be a smooth point of a surface $S$, and let $\sigma : \widetilde{S} \to S$ be the blow-up at $p$. A curve $C$ through $p$ gives two sets on $\widetilde{S}$.
 
 ::: definition def:blw-transforms (Total and strict transform)
 Let $C \subseteq S$ be a closed set of pure dimension $1$. The **total transform** of $C$ is $\sigma^{-1}(C)$. The **strict transform** $\widetilde{C}$ of $C$ is the closure of $\sigma^{-1}(C \setminus \{ p \})$ in $\widetilde{S}$.
@@ -42,11 +42,9 @@ For the cusp $f = y^2 - x^3$ we get $f_1 = y_1^2 - x$. This curve is smooth. It 
 The cusp $y^2 = x^3$ and its strict transform $x = y_1^2$. The point of the cusp becomes a smooth point, and the strict transform touches $E$ there.
 :::
 
-
-
 ## The tangent cone
 
-The points of $\widetilde{C}$ on $E$ come from the lowest part of one equation. A variety in $\mathbb{A}^n$ has many equations, and we use the lowest parts of all of them. For a polynomial $f \ne 0$ let $f_*$ be the lowest part of $f$ at the origin.
+A variety in $\mathbb{A}^n$ has many equations, and we use the lowest parts of all of them. For a polynomial $f \ne 0$ let $f_*$ be the lowest part of $f$ at the origin.
 
 ::: definition def:blw-tangent-cone (Tangent cone)
 Let $X \subseteq \mathbb{A}^n$ be closed with $0 \in X$. The **tangent cone to a variety** $X$ at $0$ is the set
@@ -79,8 +77,6 @@ is a polynomial. It vanishes at all points of $X$ with $x_1 \ne 0$, so $x_1h \in
 
 *Part 3.* If $X = \{ 0 \}$, both statements are true. Let $r \ge 1$. The point $0$ is smooth exactly when $\dim T_0X = r$. In this case $C_0X$ is a closed subset of dimension $r$ in a linear space of dimension $r$, and so $C_0X = T_0X$. Conversely, if they are equal, then $\dim T_0X = r$ by part 2.
 :::
-
-
 
 ::: example ex:blw-cone (A quadric cone)
 Let $X = V(xz - y^2) \subseteq \mathbb{A}^3$. The equation is a form, so $C_0X = X$. We blow up $X$ at $0$. In the chart with $y = xy_1$ and $z = xz_1$ the equation becomes $x^2z_1 = x^2y_1^2$. So $\widetilde{X}$ is there the surface $z_1 = y_1^2$, which is isomorphic to $\mathbb{A}^2$ with the coordinates $x, y_1$. The chart that belongs to $z$ is similar. In the third chart $x_1z_1 = 1$, so its points lie in the other two charts too. Hence $\widetilde{X}$ is smooth. The curve $E$ is the conic $xz = y^2$ in $\mathbb{P}^2$, one point for each line of the cone (@fig:blw-cone). In @exr:blw-cone-resolved the same is shown for the cone over a smooth plane curve.

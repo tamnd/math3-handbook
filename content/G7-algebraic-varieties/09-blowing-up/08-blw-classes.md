@@ -7,7 +7,7 @@ title: Curves on the plane blown up at points
 Let $p_1, \dots, p_r$ be different points of $\mathbb{P}^2$, and let $\sigma : S \to \mathbb{P}^2$ be the blow-up at these points, with the exceptional curves $E_1, \dots, E_r$. An irreducible curve on $S$ is one of the $E_i$ or the strict transform of an irreducible plane curve. We allow multiplicities as for plane curves. So a *curve on $S$* is a finite sum of irreducible curves with coefficients $\ge 0$, not all $0$. The strict transform of a form $F$ is the sum of the strict transforms of its irreducible factors, each as often as it occurs.
 
 ::: definition def:blw-class (Class of a curve)
-Let $F$ be a plane curve of degree $d$ with the multiplicities $m_i = m_{p_i}(F)$. The **class of a curve on a blown-up plane**, here of its strict transform, is $(d; m_1, \dots, m_r) \in \mathbb{Z}^{r + 1}$. The class of $E_i$ is $(0; 0, \dots, -1, \dots, 0)$ with $-1$ at the place $i$. The class of a sum of curves is the sum of the classes. For two classes we set
+Let $F$ be a plane curve of degree $d$ with the multiplicities $m_i = m_{p_i}(F)$. The **class on a blown-up plane** of its strict transform is $(d; m_1, \dots, m_r) \in \mathbb{Z}^{r + 1}$. The class of $E_i$ is $(0; 0, \dots, -1, \dots, 0)$ with $-1$ at the place $i$. The class of a sum of curves is the sum of the classes. For two classes we set
 $$ (d; m_1, \dots, m_r) \cdot (d'; m_1', \dots, m_r') = dd' - \sum_{i = 1}^r m_im_i' . $$ {#eq:blw-form}
 The *self-intersection number* of a curve is the value of this product for its class with itself.
 :::
@@ -36,7 +36,7 @@ $$ \sum_{q \in S}i_q(C, D) = \sum_{p \in \mathbb{P}^2}i_p(F, G) - \sum_i m_im_i'
 
 ## Negative curves
 
-The curve $E_i$ has the self-intersection number $-1$. A negative number has a meaning.
+The curve $E_i$ has the self-intersection number $-1$.
 
 ::: corollary cor:blw-negative (Curves that cannot move)
 Let $C$ be an irreducible curve on $S$ with $[C] \cdot [C] < 0$. Then $C$ is the only curve on $S$ with the class $[C]$.
@@ -46,17 +46,15 @@ Let $C$ be an irreducible curve on $S$ with $[C] \cdot [C] < 0$. Then $C$ is the
 Let $D$ be a curve with $[D] = [C]$. Then $[C] \cdot [D] < 0$, so $C$ and $D$ have a common component, which is $C$. Hence $D = C + D'$, where $D'$ is $0$ or a curve with the class $0$. A curve of degree $0$ is a sum $\sum n_iE_i$ with the class $(0; -n_1, \dots, -n_r)$. So $D' = 0$.
 :::
 
-
-
 ::: example ex:blw-hexagon (The hexagon)
 Blow up the three coordinate points as in @prop:blw-cremona. The line $x = 0$ passes through $p_2$ and $p_3$, so $L_1$ has the class $(1; 0, 1, 1)$. In the same way $L_2$ has $(1; 1, 0, 1)$ and $L_3$ has $(1; 1, 1, 0)$. All six sides of the hexagon in @fig:blw-cremona have the self-intersection number $-1$. The product of two different sides is $1$ for neighbours, for example $L_1 \cdot E_2 = 1$, and $0$ otherwise, for example $L_1 \cdot L_2 = 1 - 1 = 0$.
 :::
 
-Six points of the plane, no three on a line and not all on a conic, give $27$ curves with the number $-1$: the $6$ curves $E_i$, the $15$ lines through two of the points, and the $6$ conics through five of them, with $4 - 5 = -1$. In Chapter 11 they become the $27$ lines on a cubic surface.
+Take six points of the plane, no three on a line and not all on a conic. They give $27$ curves with the number $-1$: the $6$ curves $E_i$, the $15$ lines through two of the points, and the $6$ conics through five of them. In Chapter 11 they become the $27$ lines on a cubic surface.
 
 ## Beyond curves
 
-A surface can be singular along a whole curve, so blow-ups of points are not enough for its resolution. One can also blow up along a smooth subvariety. Zariski [@zariski1939] proved by algebra that every projective surface in characteristic $0$ has a resolution. The theorem of Hironaka [@hironaka1964] says this in all dimensions: if $X$ is a projective variety over a field of characteristic $0$, then there is a smooth projective variety $X'$ with a birational morphism $X' \to X$ that is an isomorphism over the smooth points of $X$. It is a composition of blow-ups along smooth subvarieties. We do not prove this theorem and do not use it.
+A surface can be singular along a whole curve, so blow-ups of points are not enough for its resolution. One can also blow up along a smooth subvariety. The theorem of Hironaka [@hironaka1964] holds in all dimensions. Let $X$ be an irreducible projective variety over a field of characteristic $0$. Then there are a smooth projective variety $X'$ and a birational morphism $X' \to X$ that is an isomorphism over the smooth points of $X$. It is a composition of blow-ups along smooth subvarieties. We do not prove or use this theorem.
 
 ::: check chk:blw-classes
 1. Compute the self-intersection number of the strict transform of a nodal cubic, if we blow up its node.

@@ -4,7 +4,7 @@ title: The genus of a singular curve
 
 ## Corrections to a formula
 
-A smooth plane curve of degree $d$ has the genus $(d - 1)(d - 2)/2$ (@thm:cdiv-plane-genus). An irreducible curve $F$ with singular points has a resolution, which is the smooth projective model of its function field (@sec:blw-resolution).
+A smooth plane curve of degree $d$ has the genus $(d - 1)(d - 2)/2$ (@thm:cdiv-plane-genus).
 
 ::: definition def:blw-genus (Geometric genus)
 The **geometric genus of a plane curve** that is irreducible is the genus of its smooth projective model.
@@ -18,7 +18,7 @@ $$ g = \frac{(d - 1)(d - 2)}{2} - \sum_q \frac{m_q(m_q - 1)}{2} , $$ {#eq:blw-ge
 where $q$ runs through the singular points of $F$ and their infinitely near points, and $m_q = m_q(F)$.
 :::
 
-The sum is the sum of the numbers $\delta(p)$ over the singular points $p$ (@thm:blw-resolution). The proof repeats the computation of @prop:cdiv-plane-differentials and watches the differential during the blow-ups.
+By @thm:blw-resolution the sum is $\sum_p\delta(p)$ over the singular points $p$.
 
 ::: proof
 For $d = 1$ the curve is a line and $g = 0$. Let $d \ge 2$, and let $\nu : C' \to V(F)$ be the resolution. We choose the coordinates such that no singular point lies on the line $z = 0$. Let $f = F(x, y, 1)$. Since $F$ is irreducible of degree at least $2$ and $\operatorname{char} k = 0$, the derivatives $f_x$ and $f_y$ are not $0$ on the curve. So
@@ -84,7 +84,7 @@ for _, c := range roots {
     }
     node.Near = append(node.Near, next)
 }
-if m >= 2 && low.VerticalOrder() >= 2 { // the direction x = 0
+if low.VerticalOrder() >= 2 { // the direction x = 0
     next, err := Resolve(f.Swap().Chart(new(big.Rat), m))
     if err != nil {
         return nil, err

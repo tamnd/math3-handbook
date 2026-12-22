@@ -4,8 +4,6 @@ title: Infinitely near points
 
 ## Points over a point
 
-The points that we blow up over $p$ behave like points of the curve that lie very close to $p$.
-
 ::: definition def:blw-near (Infinitely near points)
 Let $p$ be a smooth point of a surface $S$. An **infinitely near point** of $p$ is a point $q_n$, $n \ge 1$, at the end of a chain $q_0 = p, q_1, \dots, q_n$. Here $S_0 = S$, the surface $S_{i + 1}$ is the blow-up of $S_i$ at $q_i$, and $q_{i + 1}$ is a point of the exceptional curve of this blow-up.
 :::
@@ -39,8 +37,6 @@ Let $\operatorname{char} k \ne 2$. The cusps $y^2 = x^3$ and $y^2 = 2x^3$ have t
 ::: figure fig:blw-noether {fig=g7-blw-noether width=0.95}
 The two cusps of @ex:blw-two-cusps, their strict transforms after one blow-up, and after two. The numbers are the products of the multiplicities at the common points $p$, $q_1$ and $q_2$. In the last picture both axes are exceptional curves.
 :::
-
-The two sides of @eq:blw-noether need different work. The left side needs a basis of an algebra, or the seven rules of @thm:bzt-rules. The right side needs substitutions and lowest parts only.
 
 ::: check chk:blw-noether
 1. Find the common infinitely near points of the cusp $y^2 = x^3$ and the line $y = 0$, and check @eq:blw-noether.
