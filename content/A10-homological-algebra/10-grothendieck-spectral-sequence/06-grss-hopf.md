@@ -33,7 +33,7 @@ Let $G = C_m \times C_n$, let $F$ be free on $x$ and $y$, and let $R$ be the nor
 *At least $d$.* Let $U$ be the group of upper triangular $3 \times 3$ matrices over $\mathbb{Z}/d$ with $1$ on the diagonal. Let $e_{ij}$ be the matrix with a single $1$ at $(i, j)$. Send $x$ to $X = 1 + e_{12}$ and $y$ to $Y = 1 + e_{23}$. Then $X^m = 1 + me_{12} = 1$ and $Y^n = 1$, and $[X, Y] = 1 + e_{13}$ is central of order $d$. So $R$ goes to the center of $U$, and $[F, R]$ goes to $1$. We get a homomorphism $E \to U$ that sends $z$ to an element of order $d$.
 :::
 
-So two commuting elements of the orders $m$ and $n$ can be lifted to a central extension in which they do not commute, and their commutator can have each order that divides $\gcd(m, n)$. This is what a class in $H_2$ records. The Künneth theorem of Chapter 5 gives the same group as $\mathbb{Z}/m \otimes \mathbb{Z}/n$.
+So, if $\gcd(m, n) > 1$, two commuting elements of the orders $m$ and $n$ can be lifted to a central extension in which they do not commute, and their commutator can have each order that divides $\gcd(m, n)$. This is what a class in $H_2$ records. The Künneth theorem of Chapter 5 gives the same group as $\mathbb{Z}/m \otimes \mathbb{Z}/n$.
 
 ::: check chk:grss-hopf
 1. Use $F = G$ and $R = 1$ in @eq:grss-hopf for a free group $G$. What does it say?

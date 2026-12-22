@@ -9,7 +9,7 @@ Let $k \subseteq L \subseteq M$ be fields, and let $M/k$ and $L/k$ be finite Gal
 ::: proposition prop:grss-brauer (Brauer groups in a tower)
 There is an exact sequence
 $$ 0 \to \operatorname{Br}(L/k) \to \operatorname{Br}(M/k) \to \operatorname{Br}(M/L)^Q \xrightarrow{\ d_3\ } H^3(Q, L^\times) \to H^3(G, M^\times) . $$ {#eq:grss-brauer}
-The first map is the inclusion, and the second one sends the class of $B$ to the class of $B \otimes_k L$.
+The first map is the inclusion, and the second one sends the class of $B$ to the class of $B \otimes_k L$. An element $x \in Q$ acts on $\operatorname{Br}(M/L)$ in this way: it sends the class of $B$ to the class of the same ring $B$, in which $a \in L$ now acts as $x^{-1}(a)$ did.
 :::
 
 ::: proof

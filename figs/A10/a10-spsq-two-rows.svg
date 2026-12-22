@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.94pt" height="138.77pt" viewBox="0 0 376.94 138.77">
 <!-- figure a10-spsq-two-rows from figs/A10/a10-spsq-two-rows.py, function two; fig:spsq-two-rows -->
-<metadata id="m3-figure">{"name": "a10-spsq-two-rows", "source": "figs/A10/a10-spsq-two-rows.py", "function": "two", "labels": ["fig:spsq-two-rows"], "sha256": "3914ce9eb2205ab4c1528916a45872ceb4f681a897cf7ff2aedf9e8f204a5b6c"}</metadata>
+<metadata id="m3-figure">{"name": "a10-spsq-two-rows", "source": "figs/A10/a10-spsq-two-rows.py", "function": "two", "labels": ["fig:spsq-two-rows"], "sha256": "1dd5f5a3089f37a5a746260488d5e827becb0a00a14998c950d8fa5efc04ef21", "alt": "A page with p from 0 to 5. The rows q equal to 0 and q equal to 2 have dots, and the row between them has the number 0 at each place. Three parallel arrows d 3 go from the upper row to the lower row, three places to the right. The one from (1, 2) to (4, 0) is colored. A dashed colored arrow goes from (3, 0) up to (1, 2), and H 3 is written in its middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

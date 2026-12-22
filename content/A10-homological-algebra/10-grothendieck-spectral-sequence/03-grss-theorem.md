@@ -54,6 +54,8 @@ $$ D(z + w) = d_Iz - d_{II}z + d_Iw + d_{II}w = d_{II}w . $$
 The element $z + w$ is in the layer $0$ with the class $x$, and its differential is in the layer $2$. So $d_2x$ is the class of $d_{II}w$.
 :::
 
+The proofs of Parts 1 and 3 use only that $F$ sends injective objects to $G$-acyclic objects. In Part 2 the stronger hypothesis is needed for the existence of $\varphi$.
+
 ## Left derived functors
 
 For right exact functors we pass to the opposite categories. Let $F$ and $G$ be right exact, let $\mathcal{A}$ and $\mathcal{B}$ have enough projectives, and let $F$ send projective objects to $G$-acyclic objects. Then

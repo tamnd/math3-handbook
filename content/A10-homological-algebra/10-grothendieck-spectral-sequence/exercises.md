@@ -53,8 +53,8 @@ Let $X$ be a Hausdorff space, and let $f\colon X \to Y$ be a continuous map that
 Prove @prop:grss-transgression in these steps. Let $A \to I$ be a mono into an injective $G$-module. Choose a section $u\colon Q \to G$ with $u(1) = 1$, and let $f(x, y) = u(x)u(y)u(xy)^{-1} \in N$. Let $\varphi \in \operatorname{Hom}_Q(N, A)$.
 
 1. Show that there is $i \in I$ with $ni - i = \varphi(n)$ for all $n \in N$, and that $u(x)i - i \in I^N$ for all $x \in Q$.
-2. Show that the first connecting morphism in @prop:grss-edges sends $\varphi$ to the class of $x \mapsto u(x)i - i$ modulo $A$ in $H^1(Q, I^N/A)$.
-3. Compute the second one, and find $\varphi(f(x, y))$.
+2. Show that the first connecting morphism in @prop:grss-edges sends $\varphi$ to minus the class of $x \mapsto u(x)i - i$ modulo $A$ in $H^1(Q, I^N/A)$. The sign comes from the identification of $H^1(N, A)$ with a quotient of $(I/A)^N$.
+3. Compute the second one, and find $-\varphi(f(x, y))$.
 :::
 
 ::: exercise exr:grss-dihedral-eight {level=3}
@@ -90,7 +90,7 @@ Let $G$ be the semidirect product of an abelian normal subgroup $N$ and a group 
 
 1. Show that no nonzero differential of @eq:grss-lhs arrives at the row $q = 0$.
 2. Let $H^q(N, A) = 0$ for $q \geq 3$. Which differentials can be nonzero?
-3. Project. Totaro shows that differentials of split extensions with abelian $N$ can be nonzero, even $d_\ell$ or later ones, for coefficients in $\mathbb{F}_\ell$. Read his paper. Explain why the cohomology of a wreath product has no differentials, and why the Steenrod operations are an obstruction in other cases.
+3. Project. Totaro shows that differentials of split extensions with abelian $N$ can be nonzero for coefficients in $\mathbb{F}_\ell$. Read his paper. Explain why the cohomology of a wreath product has no differentials, and why the Steenrod operations are an obstruction in other cases.
 :::
 
 ::: exercise exr:grss-compute-six {level=2 compute=true}

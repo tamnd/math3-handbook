@@ -27,7 +27,7 @@ If the orders are not coprime, the differentials matter. Let $N$ be abelian. The
 
 ::: proposition prop:grss-transgression (The transgression of an extension)
 Let $N$ be abelian, and let $A$ be a $Q$-module. The transgression $d_2\colon H^1(N, A)^Q \to H^2(Q, A)$ is the map
-$$ \operatorname{Hom}_Q(N, A) \to H^2(Q, A) , \qquad \varphi \mapsto \varphi_\ast c . $$ {#eq:grss-transgression}
+$$ \operatorname{Hom}_Q(N, A) \to H^2(Q, A) , \qquad \varphi \mapsto -\varphi_\ast c . $$ {#eq:grss-transgression}
 :::
 
 @exr:grss-transgression leads to the proof. A homomorphism $\varphi$ with $\varphi_\ast c \neq 0$ does not survive. This means that $\varphi$ is not the restriction of a crossed homomorphism on $G$ (@fig:grss-transgression).
@@ -39,7 +39,7 @@ The transgression for $C_2$ in a group of order $4$, with $A = \mathbb{F}_2$. Ea
 ::: example ex:grss-order-four (Two groups of order four)
 Let $N = C_2$ be a subgroup of $G$ with $Q = C_2$, and $A = \mathbb{F}_2$. In both cases all $E_2^{p,q}$ are $\mathbb{F}_2$. There is one homomorphism $\varphi \neq 0$, and $H^2(Q, \mathbb{F}_2) = \mathbb{F}_2$.
 
-*The group $C_4$.* It does not split over $N$, so $c \neq 0$ and $d_2\varphi = \varphi_\ast c \neq 0$. So the place $(0, 1)$ and the place $(2, 0)$ are $0$ on page $3$. The spectral sequence has products, and then this one value determines all others by @eq:spsq-leibniz: $d_2\colon E_2^{p,q} \to E_2^{p+2,q-1}$ is an isomorphism for odd $q$, and it is $0$ for even $q$. Only the places $(0, q)$ and $(1, q)$ with even $q$ survive. This is one place in each total degree, in agreement with $H^n(C_4, \mathbb{F}_2) \cong \mathbb{F}_2$.
+*The group $C_4$.* It does not split over $N$, so $c \neq 0$ and $d_2\varphi = -\varphi_\ast c \neq 0$. So the place $(0, 1)$ and the place $(2, 0)$ are $0$ on page $3$. The spectral sequence has products, which on page $2$ are the cup products up to sign [@hochschildserre1953]. We use this without proof. Here $E_2 = \mathbb{F}_2[x] \otimes \mathbb{F}_2[t]$, with $x$ at $(1, 0)$, with $t = \varphi$ at $(0, 1)$, and with $d_2t = x^2$. By @eq:spsq-leibniz this one value determines all others: $d_2(x^pt^q) = q\,x^{p+2}t^{q-1}$. So $d_2\colon E_2^{p,q} \to E_2^{p+2,q-1}$ is an isomorphism for odd $q$, and it is $0$ for even $q$. Only the places $(0, q)$ and $(1, q)$ with even $q$ survive. This is one place in each total degree, in agreement with $H^n(C_4, \mathbb{F}_2) \cong \mathbb{F}_2$.
 
 *The group $C_2 \times C_2$.* Now $c = 0$. By the Künneth theorem $\dim H^n(G, \mathbb{F}_2) = n + 1$. This is the number of places with $p + q = n$, so all differentials are $0$.
 :::
