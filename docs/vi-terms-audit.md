@@ -2386,7 +2386,7 @@ A7 Chapter 2 (localization) and the G6 front and back matter chose these words. 
 | branch point; deck group | điểm rẽ nhánh; nhóm biến đổi phủ |
 | line bundle; Jacobian | phân thớ đường thẳng; đa tạp Jacobi |
 | modular group / curve / form | nhóm / đường cong / dạng modula |
-| cusp; cusp form | cusp; dạng cusp |
+| cusp (of a Fuchsian group); cusp form | điểm nhọn; dạng cusp |
 | hyperelliptic; Klein quartic | siêu eliptic; đường bậc bốn Klein |
 | Laurent tails; canonical curve; moduli | đuôi Laurent; đường cong chính tắc; moduli |
 | properly discontinuously; period parallelogram | gián đoạn thực sự; hình bình hành chu kỳ |
@@ -2561,6 +2561,19 @@ G6 Chapter 9 (the uniformization theorem) chose these words. The registry gives 
 | sweep; tolerance; inner point; outer point | lượt quét; dung sai; điểm trong; điểm ngoài |
 | geodesic; area element; isometry | đường trắc địa; phần tử diện tích; phép đẳng cự |
 | Picard's little theorem; annulus; Jacobian (of a change of variables) | định lý Picard nhỏ; hình vành khăn; định thức Jacobi |
+
+G6 Chapter 10 (Fuchsian groups) chose these words. The registry gives nhóm Fuchs, điểm eliptic của nhóm Fuchs, miền Dirichlet, phép ghép cạnh, định lý Poincaré về đa giác, nhóm tam giác, điểm nhọn của nhóm Fuchs, ký hiệu của nhóm Fuchs, đường cong modula, không gian moduli của mặt Riemann and không gian Teichmüller. A cusp is điểm nhọn everywhere in G6 vi, the front and back matter too; a cusp form stays dạng cusp. A hyperbolic tiling and its tiles are phép lát and viên lát, as in G2; an angle sum is tổng các góc, as in the registry; properly discontinuously is gián đoạn thực sự, as in section 5.12 above.
+
+| English | Vietnamese |
+|---|---|
+| tiling; tile; geodesic polygon; fundamental polygon | phép lát; viên lát; đa giác trắc địa; đa giác cơ bản |
+| vertex cycle; angle sum; point at infinity; bisector | chu trình đỉnh; tổng các góc; điểm ở vô cực; đường trung trực |
+| disc coordinate; modular domain; octagon; heptagon | tọa độ đĩa; miền modula; bát giác; thất giác |
+| width (of a cusp); basic neighbourhood; congruence group of level $N$ | bề rộng; lân cận cơ sở; nhóm đồng dư mức $N$ |
+| weight (of a modular form); holomorphic quadratic differential | trọng số; vi phân bậc hai chỉnh hình |
+| marking; marked surface; pair of pants; twist | phép đánh dấu; mặt được đánh dấu; chiếc quần; độ xoắn |
+| elliptic, parabolic, hyperbolic, loxodromic (element) | eliptic, parabolic, hyperbolic, loxodromic |
+| Chinese remainder theorem | định lý phần dư Trung Hoa |
 
 ### 5.13 Lie algebras (A9)
 

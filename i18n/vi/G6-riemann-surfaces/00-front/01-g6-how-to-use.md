@@ -27,7 +27,7 @@ Khi học xong cuốn sách, bạn có thể:
 - tính một ma trận chu kỳ, dựng đa tạp Jacobi, và quyết định bằng định lý Abel một ước bậc 0 có là ước của một hàm hay không;
 - nhúng một mặt Riemann compact vào không gian xạ ảnh, tìm trường hàm của nó, và tính đường cong chính tắc của nó;
 - phát biểu định lý đơn trị hóa, và phân loại các mặt Riemann theo phủ phổ dụng của chúng;
-- tìm một miền cơ bản của một nhóm Fuchs, và tính giống, các điểm eliptic và các cusp của một đường cong modula.
+- tìm một miền cơ bản của một nhóm Fuchs, và tính giống, các điểm eliptic và các điểm nhọn của một đường cong modula.
 
 ## Cuốn sách này dành cho ai
 
