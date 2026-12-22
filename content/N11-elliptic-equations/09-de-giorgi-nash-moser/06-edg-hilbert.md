@@ -49,9 +49,9 @@ One equation is essential here. For a system of equations with several unknown f
 4. Let $G \in C^{2}$ only. What does the proof still give?
 :::
 
-## Minimizers without an equation {#sec:edg-n17-link link=N17}
+## Minimizers without an equation {#sec:edg-minimizers}
 
-This optional section links the chapter to N17 on the calculus of variations. The rest of the book does not depend on it.
+This part is optional, and the rest of the book does not depend on it. It leads to N17 on the calculus of variations.
 
 N17 starts from an energy $\int_U G(x, u, \nabla u) \, dx$ and asks for functions that minimize it. The existence of a minimizer in $W^{1,p}(U)$ follows from weak compactness, if $G$ is convex in its last variable. The minimizer is a function in a Sobolev space, and @thm:edg-smooth is the bridge from it to a function that one can differentiate.
 

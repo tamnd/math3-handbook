@@ -65,7 +65,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-A few theorems are stated without proof, because their proofs need other tools or a book of their own. The best constant in Sobolev's inequality and the theorem of Evans and Krylov on convex equations are two of them. The text marks each of them and says where to find its proof. Six chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are N12 Spectral Theory, N13 Harmonic Analysis, N17 Calculus of Variations, N20 Geometric Measure Theory and P4 Stochastic Processes. No later section of this book uses a Link section.
+A few theorems are stated without proof, because their proofs need other tools or a book of their own. The best constant in Sobolev's inequality and the theorem of Evans and Krylov on convex equations are two of them. The text marks each of them and says where to find its proof. Chapters 7, 8 and 10 end with a part that shows where the chapter meets a book outside the closure. These books are N13 Harmonic Analysis, N12 Spectral Theory and P4 Stochastic Processes. No later section of this book uses these parts.
 
 ## How to read
 
