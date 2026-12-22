@@ -8,7 +8,7 @@ Let $C_c^\infty(U)$ be the set of functions $\varphi$ on $U$ that have continuou
 $$ \int_U \Delta u \, \varphi \, dx = \int_U u \, \Delta \varphi \, dx \qquad \text{for all } \varphi \in C_c^\infty(U) . $$ {#eq:plp-parts}
 There are no boundary terms, because $\varphi$ is $0$ near $\partial U$. (Extend $\varphi u$ and the other products by $0$ to $\mathbb{R}^n$ and integrate over lines.) So a harmonic $u$ has $\int_U u \, \Delta\varphi \, dx = 0$ for all $\varphi$.
 
-The right side needs no derivatives of $u$. It makes sense for each [[locally-integrable-function]] $u$. Could there be a function with jumps or kinks that satisfies the identity? For other equations there is. In Chapter 2 such solutions carry shocks. For the wave equation $u_{tt} = u_{xx}$ the function $F(x - t)$ satisfies the matching identity for each locally integrable $F$. For the Laplace equation there are no such solutions.
+The right side needs no derivatives of $u$. It makes sense for each [[locally-integrable-function]] $u$. Could a function with jumps or kinks satisfy the identity? For other equations this happens. For the wave equation $u_{tt} = u_{xx}$ the function $F(x - t)$ satisfies the matching identity for each locally integrable $F$. For the Laplace equation there are no such solutions.
 
 ::: theorem thm:plp-weyl (Weyl's lemma for the Laplacian)
 Let $u$ be locally integrable on the open set $U \subseteq \mathbb{R}^n$, and let

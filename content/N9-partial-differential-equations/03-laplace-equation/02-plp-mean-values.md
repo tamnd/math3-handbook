@@ -33,8 +33,6 @@ $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} \
 because $\nu = \xi$ at the point $x + r\xi$. The divergence theorem @eq:plp-divergence for the ball and $F = \nabla u$ gives the claim.
 :::
 
-The formula has a meaning for heat. The flux out of the ball is proportional to $-\int_{\partial B} \partial_\nu u \, dS$. Without sources the total flux is $0$, and then the mean over the sphere does not change with the radius.
-
 ::: theorem thm:plp-mean-value (Mean value property)
 Let $u$ be of class $C^2$ on the open set $U \subseteq \mathbb{R}^n$.
 
@@ -78,7 +76,7 @@ The mean of $1/|x - a|$ over the sphere $|x| = r$ in $\mathbb{R}^3$, for $|a| = 
 
 ## The converse for continuous functions
 
-Part 2 of the theorem assumes that $u$ has second derivatives. This is not necessary.
+Part 2 of the theorem assumes that $u$ has second derivatives. We now remove this hypothesis.
 
 ::: theorem thm:plp-converse (Converse of the mean value property)
 Let $u$ be continuous on $U$, and let $u(x) = M_u(x, r)$ for each closed ball $\bar B(x, r) \subseteq U$. Then $u$ has continuous derivatives of all orders on $U$, and $u$ is harmonic.
@@ -104,7 +102,7 @@ A harmonic function on $U$ has continuous derivatives of all orders on $U$, and 
 By part 1 of @thm:plp-mean-value a harmonic function satisfies the hypothesis of @thm:plp-converse. The partial derivatives commute (@thm:schwarz), so $\Delta (D^\alpha u) = D^\alpha (\Delta u) = 0$.
 :::
 
-So a solution of $\Delta u = 0$ is better than the equation demands. For the wave equation this is false: $u(x, t) = F(x - ct)$ is no smoother than $F$.
+For the wave equation this is false: $u(x, t) = F(x - ct)$ is no smoother than $F$.
 
 ## Means on a computer
 

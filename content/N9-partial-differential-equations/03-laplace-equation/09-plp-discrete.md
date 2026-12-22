@@ -96,7 +96,7 @@ In one sweep each value changes by at most $\omega \max |d|$. So after the sweep
 The steady state has the least energy $J$. Chapter 8 proves this for the Laplace equation itself. The speed depends strongly on $\omega$. For $N = 32$ and the square with one hot side, the program needs $1820$ sweeps until $|d| \le 10^{-10}$ with $\omega = 1$, but $626$ with $\omega = 1.5$ and $137$ with $\omega = 1.82$. With $\omega = 1.9$ it needs $226$. @fig:plp-relax shows how the error falls.
 
 ::: figure fig:plp-relax {fig=n9-plp-relax width=0.8}
-The largest error against the number of sweeps for the square with one hot side, $N = 32$, with three factors $\omega$. The vertical scale is logarithmic.
+The square with one hot side, $N = 32$, with three factors $\omega$: the largest difference from the solution of the five-point equations, against the number of sweeps. The vertical scale is logarithmic.
 :::
 
 ::: pitfall pit:plp-small-change (A small change is not a small error)

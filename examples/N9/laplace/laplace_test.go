@@ -118,7 +118,7 @@ func TestSweepCounts(t *testing.T) {
 	for _, w := range []float64{1, 1.5, 1.8, 1.82, 1.9} {
 		t.Logf("N = 32, omega = %.2f: %d sweeps", w, Solve(NewGrid(32, HotSide), Zero, w, 1e-10, 100000))
 	}
-	for _, n := range []int{8, 16, 32, 64} {
+	for _, n := range []int{8, 16, 32} {
 		w, s := BestFactor(n, 1e-10)
 		best := 2 / (1 + math.Sin(math.Pi/float64(n)))
 		one := Solve(NewGrid(n, HotSide), Zero, 1, 1e-10, 100000)

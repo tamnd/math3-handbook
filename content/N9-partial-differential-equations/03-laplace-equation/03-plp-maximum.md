@@ -26,14 +26,14 @@ The set $V$ is bounded and not empty, so it is not closed: the only open and clo
 For minima, use $-u$.
 :::
 
-The first part is the **strong maximum principle for harmonic functions**. The second part is often called the weak maximum principle. It says less, since it allows more maximum points inside, but it does not need a connected set. @fig:plp-maximum shows the idea of the first part.
+The first part is the **strong maximum principle for harmonic functions**. The second part does not need a connected set. It is often called the weak maximum principle. @fig:plp-maximum shows the idea of the first part.
 
 ::: figure fig:plp-maximum {fig=n9-plp-maximum width=0.8}
 A chain of balls in a connected set $U$ from $x_0$ to $x$. The center of each ball lies in the ball before it. If $u$ has its maximum at $x_0$, then $u$ is constant on the first ball. So it has its maximum at the next center, and so on up to $x$.
 :::
 
 ::: pitfall pit:plp-connected (A maximum inside does not make $u$ constant)
-Let $U$ be the union of two disjoint open balls, $u = 1$ on the first and $u = 0$ on the second. Then $u$ is harmonic on $U$ and has its maximum at each point of the first ball, and $u$ is not constant. What fails is that $U$ is not connected. Part 1 gives only that $u$ is constant on the component of the maximum point. Part 2 holds: $u = 1$ on the boundary of the first ball.
+Let $U$ be the union of two disjoint open balls, $u = 1$ on the first and $u = 0$ on the second. Then $u$ is harmonic on $U$ and has its maximum at each point of the first ball, and $u$ is not constant. The reason is that $U$ is not connected. Part 1 holds only on the component of the maximum point. Part 2 holds: $u = 1$ on the boundary of the first ball.
 :::
 
 ::: pitfall pit:plp-unbounded (Unbounded sets)
@@ -55,7 +55,7 @@ In particular, @eq:plp-dirichlet has at most one solution.
 The function $w = u_1 - u_2$ is harmonic on $U$ and continuous on $\bar U$, with the boundary values $g_1 - g_2$. By part 2 of @thm:plp-strong-maximum, for $w$ and for $-w$, both $\max w$ and $\max (-w)$ are attained on $\partial U$. The larger of the two is $\max |w|$. If $g_1 = g_2$, it is $0$.
 :::
 
-So two of the three properties of a well-posed problem (@def:pcl-well-posed) hold for the Dirichlet problem: an error in the data does not grow. The third one, existence, is harder. Chapter 4 proves it for balls and then for many other sets.
+So the Dirichlet problem has two of the three properties of a well-posed problem (@def:pcl-well-posed): uniqueness and dependence on the data. Existence is harder. Chapter 4 proves it for balls and then for many other sets.
 
 ::: example ex:plp-hot-side (The center of the square)
 Let $Q = (0, 1)^2$. Let $u$ be a bounded harmonic function on $Q$ that extends continuously to $\partial Q$ without the corners, with the value $1$ on the top side and $0$ on the other sides. Such a function exists: the program for @fig:plp-opening sums its series of terms $\sin(k\pi x) \sinh(k\pi y)$. What is $u$ at the center $c$?

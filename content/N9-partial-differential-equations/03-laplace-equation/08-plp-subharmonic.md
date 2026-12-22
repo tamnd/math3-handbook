@@ -66,7 +66,7 @@ $$ V(x) = v(x) \le M_v(x, r) \le M_V(x, r) . $$
 
 The function $V$ is the **harmonic lift** of $v$ on $B$. The hypothesis asks for a solution of the Dirichlet problem in a ball for continuous data. In the plane N5 proves that it exists (@thm:harm-dirichlet-disc). In $\mathbb{R}^n$ Chapter 4 proves it with the Poisson formula for the ball. That proof uses the mean value property and the maximum principle of this chapter. It uses nothing from this section, so there is no circle.
 
-Once this is known, part 3 holds for each closed ball in $U$. So the small radii $r_x$ of @def:plp-subharmonic can be replaced by all radii with $\bar B(x, r) \subset U$. The definition uses small radii, because they are what one can check at once for $V$.
+Once this is known, part 3 holds for each closed ball in $U$. So the small radii of @def:plp-subharmonic can be replaced by all radii with $\bar B(x, r) \subset U$. The definition uses small ones, because for them the proof of part 1 is short.
 
 ::: example ex:plp-lift (A lift in the plane)
 Let $v(x) = |x_1|$ on $\mathbb{R}^2$ and let $B$ be the unit disc. The boundary values are $|\cos \theta|$, with the Fourier series $\frac{2}{\pi} + \frac{4}{\pi} \sum_{k \ge 1} \frac{(-1)^{k+1}}{4k^2 - 1} \cos 2k\theta$. So the lift in $B$ is
@@ -80,7 +80,7 @@ The subharmonic function $v = |x_1|$ (dashed) and its harmonic lift $V$ on the u
 
 ## What the lift is for
 
-Let $g$ be continuous on the boundary of a bounded set $U$. Consider all functions $v$ that are continuous on $\bar U$ and subharmonic on $U$, with $v \le g$ on $\partial U$. By the comparison, each of them lies below the solution of the Dirichlet problem, if there is one. Perron's idea was to take at each point the supremum of all these $v$ [@perron1923]. The maximum of two and the lift stay in the family, and Harnack's principle shows that the supremum is harmonic. Chapter 4 carries this out, and it asks at which boundary points the values $g$ are attained.
+Let $g$ be continuous on the boundary of a bounded set $U$. Consider all functions $v$ that are continuous on $\bar U$ and subharmonic on $U$, with $v \le g$ on $\partial U$. By the comparison, each of them lies below the solution of the Dirichlet problem, if there is one. Perron's idea was to take at each point the supremum of all these $v$ [@perron1923]. The maximum of two and the lift stay in the family, and Harnack's principle shows that the supremum is harmonic. Chapter 4 carries this out.
 
 ::: check chk:plp-subharmonic
 1. For which real $a$ is $x_1^2 + a x_2^2$ subharmonic on $\mathbb{R}^2$?

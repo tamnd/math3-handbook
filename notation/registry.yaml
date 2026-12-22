@@ -1083,6 +1083,8 @@ symbols:
         meaning: the cube root of 1 given by (-1 + sqrt(-3))/2
       - scope: C5/06-model-selection
         meaning: the expected optimism of the training error
+      - scope: N9/03-laplace-equation
+        meaning: the factor of relaxation
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2858,6 +2860,9 @@ symbols:
     meaning: the area element of a surface, the length of r_u x r_v times du dv
     concept: surface-area
     volume: N2
+    local:
+      - scope: N9/03-laplace-equation
+        meaning: the surface measure of a boundary
   - latex: 'd\mathbf{S}'
     meaning: the vector area element of an oriented surface, (r_u x r_v) du dv, equal to n dS
     concept: flux-integral
@@ -7451,6 +7456,8 @@ symbols:
         meaning: a nonnegative function on the states, superharmonic or with a bound on its drift off a set F
       - scope: C8/05-symmetry-noether
         meaning: the effective potential energy in the frame that turns with two bodies
+      - scope: N9/03-laplace-equation
+        meaning: the harmonic lift of v on a ball
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -8974,3 +8981,23 @@ symbols:
     meaning: the energy of a Lagrange top without the constant part M_3^2/(2 I_3)
     concept: heavy-top
     volume: C8
+  # N9 Partial Differential Equations, Chapter 3
+  - latex: 'M_u(x, r)'
+    meaning: the mean of u over the sphere of radius r with center x
+    concept: spherical-mean
+    volume: N9
+  - latex: '\partial_\nu u'
+    meaning: the derivative in the direction of the outward unit normal
+    concept: neumann-problem-laplace
+    volume: N9
+  - latex: 'C_c^\infty(U)'
+    meaning: the smooth functions that vanish outside a compact subset of U
+    concept: weyl-lemma-laplacian
+    volume: N9
+  - latex: 'r_x'
+    meaning: a radius up to which v(x) is at most the mean of v
+    concept: subharmonic-function
+    volume: N9
+  - latex: '\Delta_h'
+    meaning: the five-point Laplacian on a grid with the step h
+    volume: N9

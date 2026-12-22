@@ -10,7 +10,7 @@ The steady temperature of a square with the top side at $1$ and the other sides 
 
 The steady temperature solves the Laplace equation. Its solutions, the harmonic functions, have one property from which nearly all the others follow: the value at a point is the mean of the values over each sphere around it. So a harmonic function has no hot spot inside. It is determined by its boundary values. It has derivatives of all orders, and it cannot oscillate fast.
 
-N5 proved much of this in the plane with holomorphic functions. In $\mathbb{R}^n$ there are no holomorphic functions to help, and the mean value property takes their place. Most of the proofs use only means and connected sets, so they also work for other equations and on a grid.
+N5 proved much of this in the plane with holomorphic functions. In $\mathbb{R}^n$ the mean value property takes their place. Most of the proofs use only means and connected sets, so they also work on a grid.
 
 ## Goals
 

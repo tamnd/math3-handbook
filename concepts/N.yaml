@@ -8901,3 +8901,68 @@
   home: N8/08-tempered-distributions/07-tdis-sobolev
   prerequisites: [fourier-transform-distribution, lp-space, hilbert-space]
   mathlib: TemperedDistribution.MemSobolev
+# N9 Partial Differential Equations, Chapter 3
+- id: spherical-mean
+  term:
+    en: spherical mean
+    vi: trung bình cầu
+  forms:
+    en: [spherical means]
+    vi: [các trung bình cầu]
+  home: N9/03-laplace-equation/02-plp-mean-values
+  prerequisites: [continuous-map, lebesgue-measure]
+  mathlib: none
+- id: strong-maximum-principle-harmonic
+  term:
+    en: strong maximum principle for harmonic functions
+    vi: nguyên lý cực đại mạnh cho hàm điều hòa
+  home: N9/03-laplace-equation/03-plp-maximum
+  prerequisites: [harmonic-function, spherical-mean]
+  mathlib: none
+- id: hopf-boundary-lemma
+  term:
+    en: Hopf's boundary point lemma
+    vi: bổ đề điểm biên của Hopf
+  forms:
+    en: [Hopf's lemma]
+    vi: [bổ đề Hopf]
+  home: N9/03-laplace-equation/04-plp-hopf
+  prerequisites: [harmonic-function]
+  mathlib: none
+- id: neumann-problem-laplace
+  term:
+    en: Neumann problem for the Laplace equation
+    vi: bài toán Neumann cho phương trình Laplace
+  forms:
+    en: [Neumann problem]
+    vi: [bài toán Neumann]
+  home: N9/03-laplace-equation/04-plp-hopf
+  prerequisites: [harmonic-function, hopf-boundary-lemma]
+  mathlib: none
+- id: weyl-lemma-laplacian
+  term:
+    en: Weyl's lemma for the Laplacian
+    vi: bổ đề Weyl cho toán tử Laplace
+  home: N9/03-laplace-equation/07-plp-weyl
+  prerequisites: [harmonic-function, spherical-mean, mollifier, locally-integrable-function]
+  mathlib: none
+- id: subharmonic-function
+  term:
+    en: subharmonic function
+    vi: hàm điều hòa dưới
+  forms:
+    en: [subharmonic functions, subharmonic]
+    vi: [các hàm điều hòa dưới, điều hòa dưới]
+  home: N9/03-laplace-equation/08-plp-subharmonic
+  prerequisites: [spherical-mean, harmonic-function]
+  mathlib: none
+- id: harmonic-lift
+  term:
+    en: harmonic lift
+    vi: nâng điều hòa
+  forms:
+    en: [harmonic lifts]
+    vi: [các nâng điều hòa]
+  home: N9/03-laplace-equation/08-plp-subharmonic
+  prerequisites: [subharmonic-function, dirichlet-problem]
+  mathlib: none
