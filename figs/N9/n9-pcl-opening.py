@@ -34,7 +34,7 @@ ALT = ("Two panels over the interval from 0 to pi. Left, at time 0: one arch of 
 
 @figure("n9-pcl-opening", size=(FULL * 0.95, 1.9), panels=2, share=False, aspect="auto", alt=ALT)
 def opening(left, right):
-    for c, t, cap in ((left, 0.0, "(a) $t = 0$"), (right, T, "(b) $t = 0.4$")):
+    for c, t, cap in ((left, 0.0, "$t = 0$"), (right, T, "$t = 0.4$")):
         c.axes(0, PI + 0.1, 0, 1.4, xlabel="x", ylabel="", xticks=[PI], xticklabels=[r"\pi"], yticks=[1], over=0.15,
                zero="")
         for j, dash in enumerate(("solid", "dashed", "dotted")):

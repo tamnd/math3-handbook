@@ -5,7 +5,7 @@ title: "Examples and classification"
 A thin metal rod lies along the interval $[0, \pi]$, and its two ends are held at temperature $0$. What must you know now to know the temperature at a later time? @fig:pcl-opening shows three rods with different temperatures at the start. The equation of heat is the same for all three, and it does not fix the temperature until the start is given.
 
 ::: figure fig:pcl-opening {fig=n9-pcl-opening width=0.95}
-Three temperatures of a rod with its ends held at $0$. (a) At the time $t = 0$: $\sin x$, $\sin x + \frac12 \sin 3x$ and $\sin x - \frac12 \sin 2x$. (b) The same rods at $t = 0.4$, when the equation is $u_t = u_{xx}$. The parts $\sin 2x$ and $\sin 3x$ have almost gone.
+Three temperatures of a rod with its ends held at $0$. (a) At the time $t = 0$: $\sin x$, $\sin x + \frac12 \sin 3x$ and $\sin x - \frac12 \sin 2x$. (b) The same rods at $t = 0.4$, when the equation is $u_t = u_{xx}$. The part $\sin 3x$ has almost gone, and the part $\sin 2x$ is small.
 :::
 
 A partial differential equation is an equation between a function of several variables and its partial derivatives. For an ordinary equation of order $m$, the value and $m - 1$ derivatives at one point select one solution. For a partial equation the right data depend on the equation: they can be given on the whole boundary, or at one time, or on both. With the wrong data a small error can grow without bound.

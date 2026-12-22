@@ -37,4 +37,4 @@ def radius(c):
     c.label((RADII[-1], 0), r"R - \delta", pos="below left", size="footnotesize", gap=3)
     c.brace((RADII[1], 0.03), (RADII[0], 0.03), label=r"\delta/5", size="scriptsize")
     y = -math.sin(a) * R - 0.02
-    c.brace((R * math.cos(a), y), (RADII[-1] * math.cos(a), y), label=r"\delta", size="footnotesize")
+    c.brace((R, y), (RADII[-1], y), label=r"\delta", size="footnotesize")

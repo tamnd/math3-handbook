@@ -33,7 +33,7 @@ ALT = ("The plane with a horizontal line y = 0. The half above is shaded and nam
 
 @figure("n9-pcl-tricomi", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def tricomi(c):
-    c.view(-3.6, 4.0, LOW - 0.05, 1.15)
+    c.view(-3.6, 5.6, LOW - 0.05, 1.15)
     c.region([(-3.5, 0), (3.5, 0), (3.5, 1.0), (-3.5, 1.0)], color="muted", k=0.88)
     ys = [LOW * (i / 80) ** 1.5 for i in range(81)]
     for start in STARTS:
@@ -44,6 +44,5 @@ def tricomi(c):
     c.path([(0, 0), (0, 1.1)], color="ink", width=0.5, arrow="->")
     c.label((3.7, 0), "x", pos="right", gap=2)
     c.label((0, 1.1), "y", pos="right", gap=3)
-    c.text((-1.9, 0.5), "elliptic", size="footnotesize")
-    c.text((1.9, 0.5), "$y > 0$", size="footnotesize")
-    c.text((1.5, -1.1), "hyperbolic", size="footnotesize", halo=True)
+    c.text((3.65, 0.55), "elliptic", pos="right", size="footnotesize")
+    c.text((3.65, -0.85), "hyperbolic", pos="right", size="footnotesize")

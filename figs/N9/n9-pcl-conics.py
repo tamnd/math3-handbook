@@ -34,8 +34,8 @@ ALT = ("Three panels with axes p and q. Left: a circle of radius 1. Middle: the 
 
 @figure("n9-pcl-conics", size=(FULL * 0.95, 1.85), panels=3, share=False, aspect="equal", alt=ALT)
 def conics(one, two, three):
-    for c, curves, cap in ((one, [CIRCLE], "(a) $p^2 + q^2 = 1$"), (two, LINES, "(b) $p^2 = 1$"),
-                           (three, BRANCHES, "(c) $p^2 - q^2 = 1$")):
+    for c, curves, cap in ((one, [CIRCLE], "$p^2 + q^2 = 1$"), (two, LINES, "$p^2 = 1$"),
+                           (three, BRANCHES, "$p^2 - q^2 = 1$")):
         c.axes(-2.2, 2.2, -2.0, 2.0, xlabel="", ylabel="", xticks=(), yticks=(), over=0.3, zero="")
         c.label((2.5, 0), "p", pos="below", size="footnotesize", gap=3)
         c.label((0, 2.3), "q", pos="right", size="footnotesize", gap=3)

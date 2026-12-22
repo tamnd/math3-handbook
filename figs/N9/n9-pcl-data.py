@@ -33,8 +33,8 @@ def data(one, two, three):
     one.path(BLOB, color="accent", width=1.8)
     one.label((0, 0.95), r"\Delta u = 0", pos="center", size="footnotesize")
     one.label(BLOB[20], "u", pos="above right", size="footnotesize", gap=4)
-    one.caption = "(a) Laplace"
-    for c, name, eq, cap in ((two, "heat", r"u_t = u_{xx}", "(b) heat"), (three, "wave", r"u_{tt} = u_{xx}", "(c) wave")):
+    one.caption = "Laplace"
+    for c, name, eq, cap in ((two, "heat", r"u_t = u_{xx}", "heat"), (three, "wave", r"u_{tt} = u_{xx}", "wave")):
         c.region([(-1, 0), (1, 0), (1, 1.8), (-1, 1.8)], color="accent")
         c.path([(-1, 1.8), (-1, 0), (1, 0), (1, 1.8)], color="accent", width=1.8)
         c.label((0, 0.95), eq, pos="center", size="footnotesize")

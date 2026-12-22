@@ -27,5 +27,5 @@ def balance(c):
     c.label((X + 0.55, 0.65), "u", pos="center")
     c.arrow((X + 1.35, 1.65), (X + 1.35, 0.85), color="ink")
     c.label((X + 1.35, 0.8), "f", pos="below", gap=2)
-    c.label((X, 0), "x", pos="below", gap=4)
+    c.label((X, 0), r"x\vphantom{h}", pos="below", gap=4)
     c.label((X + H, 0), "x + h", pos="below", gap=4)
