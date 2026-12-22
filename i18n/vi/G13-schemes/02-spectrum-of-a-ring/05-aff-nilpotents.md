@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ con đóng và phần tử lũy linh"
 source: content/G13-schemes/02-spectrum-of-a-ring/05-aff-nilpotents.md
-source_hash: "fc6f52f0"
+source_hash: "9e3715b2"
 translator: agent
 reviewed_by: ""
 ---

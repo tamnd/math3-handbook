@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G13-schemes/02-spectrum-of-a-ring/solutions.md
-source_hash: "6ecbf31e"
+source_hash: "f054a5b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ reviewed_by: ""
 1. Với các số $n$ mà các ước nguyên tố đúng là $2$ và $3$, tức là $n = \pm 2^i3^j$ với $i, j \ge 1$. Vì $144 = 8 \cdot 18$ nên $5/18 = 40/144 = 40/12^2$.
 2. Ta có $\mathcal{O}_X(D(2)) = (\mathbb{Z}/12)_2 = \mathbb{Z}/3$, vì $2$ là một phần tử khả nghịch modulo $3$ và lũy linh modulo $4$. Tương tự, $\mathcal{O}_X(D(3)) = \mathbb{Z}/4$. Theo @thm:rcrt-crt ta có $\mathbb{Z}/12 \cong \mathbb{Z}/4 \times \mathbb{Z}/3$. Đây là điều kiện bó cho phủ gồm $D(2)$ và $D(3)$, có phần giao là rỗng.
 3. Nếu $b$ là giá trị chung thì $a_1 = 4b$ và $a_2 = 9b$. Từ $1 = 9 - 2 \cdot 4$ ta được $b = a_2 - 2a_1$.
-4. Hệ thức @eq:aff-relation không còn, vì $1$ không phải là một bội của $2^N$. Phép dán sai: phần tử $1/2 \in \mathbb{Z}[1/2]$ trùng với chính nó trên phần giao duy nhất, và nó không phải là một số nguyên. Ánh xạ $\mathbb{Z} \to \mathbb{Z}[1/2]$ vẫn là đơn ánh, nhưng chỉ vì $\mathbb{Z}$ là một miền nguyên.
+4. Hệ thức @eq:aff-relation không còn, vì $1$ không phải là một bội của $2^N$ với $N \ge 1$. Phép dán sai: phần tử $1/2 \in \mathbb{Z}[1/2]$ trùng với chính nó trên phần giao duy nhất, và nó không phải là một số nguyên. Ánh xạ $\mathbb{Z} \to \mathbb{Z}[1/2]$ vẫn là đơn ánh, nhưng chỉ vì $\mathbb{Z}$ là một miền nguyên.
 :::
 
 ::: answer chk:aff-duality
@@ -143,14 +143,14 @@ Theo @exr:aff-product phổ là hợp rời của hai mảnh. Mảnh thứ nhấ
    Cho $\mathfrak{p}$ là một iđêan nguyên tố và đặt $F = \{ P : 1_P \notin \mathfrak{p} \}$. Nếu $P, Q \in F$ thì $1_P1_Q \notin \mathfrak{p}$, nên $P \cap Q \in F$. Nếu $P \in F$ và $P \subseteq Q$ thì $1_P = 1_P1_Q \notin \mathfrak{p}$, nên $1_Q \notin \mathfrak{p}$ và $Q \in F$. Với $P' = \mathbb{N} \setminus P$ ta có $1_P1_{P'} = 0 \in \mathfrak{p}$ và $1_P + 1_{P'} = 1 \notin \mathfrak{p}$. Vậy đúng một trong hai phần tử đó thuộc $\mathfrak{p}$. Do đó $F$ là một siêu lọc.
 
    Ngược lại, cho $F$ là một siêu lọc và đặt $\mathfrak{p} = \{ 1_P : P \notin F \}$. Một trong hai tập $\mathbb{N}$ và $\varnothing$ thuộc $F$, nên $\mathbb{N} \in F$ theo tính chất thứ hai, và $\varnothing \notin F$. Vậy $0 \in \mathfrak{p}$ và $1 \notin \mathfrak{p}$. Nếu $P, Q \notin F$ thì các phần bù của chúng thuộc $F$, nên phần bù của $P \cup Q$ thuộc $F$, và $P \cup Q \notin F$. Khi đó tập nhỏ hơn $P \triangle Q$ không thuộc $F$. Nếu $P \notin F$ thì $P \cap Q \notin F$ với mọi $Q$. Vậy $\mathfrak{p}$ là một iđêan. Nếu $P, Q \in F$ thì $P \cap Q \in F$, nên $\mathfrak{p}$ là nguyên tố. Hai cách dựng này ngược nhau.
-2. Các siêu lọc trong $D(1_P)$ là những siêu lọc chứa $P$. Với $n \in \mathbb{N}$, phép tính giá trị $A \to \mathbb{F}_2$ tại $n$ có hạt nhân là nguyên tố, và hạt nhân này ứng với siêu lọc gồm mọi tập chứa $n$. Một siêu lọc $F$ với $\{ n \} \in F$ là siêu lọc này: với $P$ mà $n \notin P$, phần bù của $P$ chứa $\{ n \}$, nên nó thuộc $F$. Các hàm $1_P$ với $P$ hữu hạn lập thành một iđêan không chứa $1$. Một iđêan tối đại chứa nó cho một siêu lọc không có tập hữu hạn nào, và siêu lọc này không ứng với $n$ nào.
+2. Các siêu lọc trong $D(1_P)$ là những siêu lọc chứa $P$. Với $n \in \mathbb{N}$, ánh xạ lấy giá trị $A \to \mathbb{F}_2$ tại $n$ có hạt nhân là nguyên tố, và hạt nhân này ứng với siêu lọc gồm mọi tập chứa $n$. Một siêu lọc $F$ với $\{ n \} \in F$ là siêu lọc này: với $P$ mà $n \notin P$, phần bù của $P$ chứa $\{ n \}$, nên nó thuộc $F$. Các hàm $1_P$ với $P$ hữu hạn lập thành một iđêan không chứa $1$. Một iđêan tối đại chứa nó cho một siêu lọc không có tập hữu hạn nào, và siêu lọc này không ứng với $n$ nào.
 :::
 
 ::: solution exr:aff-unit-counit
 1. Đơn vị $u_X$ ứng với ánh xạ đồng nhất của $\Gamma(X, \mathcal{O}_X)$. Theo @eq:aff-point-map nó gửi $x$ đến iđêan nguyên tố gồm mọi hàm toàn cục $s$ với $s(x) = 0$. Đối đơn vị là một cấu xạ từ $\Gamma(\operatorname{Spec} A, \mathcal{O})$ đến $A$ trong phạm trù đối, tức là một đồng cấu $A \to \Gamma(\operatorname{Spec} A, \mathcal{O})$. Nó ứng với cấu xạ đồng nhất của $\operatorname{Spec} A$, nên nó là phép đồng nhất hóa của @thm:aff-structure-sheaf, một đẳng cấu.
 
    Với đẳng thức thứ nhất, hợp thành $\Gamma(X) \to \Gamma(\operatorname{Spec}\Gamma(X)) \to \Gamma(X)$ của đối đơn vị với $u_X^\flat$ là đồng nhất theo định nghĩa của $u_X$. Với đẳng thức thứ hai, ta lấy $u_{\operatorname{Spec} A} : \operatorname{Spec} A \to \operatorname{Spec}\Gamma(\operatorname{Spec} A)$, rồi đến cấu xạ giữa các phổ của đối đơn vị $A \to \Gamma(\operatorname{Spec} A)$. Hợp thành là một cấu xạ $\operatorname{Spec} A \to \operatorname{Spec} A$. Trên các hàm toàn cục nó là đồng nhất của $A$. Theo @cor:aff-duality nó là đồng nhất.
-2. Ở đây $\Gamma(X, \mathcal{O}_X)$ là vành $A$ mọi hàm $\mathbb{N} \to \mathbb{F}_2$, và $u_X$ gửi $n$ đến hạt nhân của phép tính giá trị tại $n$. Theo @exr:aff-ultrafilters đây là điểm duy nhất mà siêu lọc của nó chứa $\{ n \}$, nên nó là tập mở $D(1_{\{ n \}})$. Do đó $u_X$ gửi mỗi tập con của $X$ đến một tập mở, và nó là một ánh xạ mở. Nó là đơn ánh và không là toàn ánh. Nó là một đẳng cấu lên tập mở $U$ của @exr:aff-quasi-compact.
+2. Ở đây $\Gamma(X, \mathcal{O}_X)$ là vành $A$ mọi hàm $\mathbb{N} \to \mathbb{F}_2$, và $u_X$ gửi $n$ đến hạt nhân của ánh xạ lấy giá trị tại $n$. Theo @exr:aff-ultrafilters đây là điểm duy nhất mà siêu lọc của nó chứa $\{ n \}$, nên nó là tập mở $D(1_{\{ n \}})$. Do đó $u_X$ gửi mỗi tập con của $X$ đến một tập mở, và nó là một ánh xạ mở. Nó là đơn ánh và không là toàn ánh. Nó là một đẳng cấu lên tập mở $U$ của @exr:aff-quasi-compact.
 :::
 
 ::: solution exr:aff-hausdorff
@@ -165,7 +165,7 @@ Ta chứng tỏ bằng quy nạp theo số điểm rằng có một $\mathbb{Q}$
 
 *Điểm $w$.* Cho $X$ khác rỗng. Với $x, y \in X$, viết $x \le y$ nếu $y$ nằm trong bao đóng của $x$. Đây là một thứ tự bộ phận, vì $X$ là một không gian $T_0$. Gọi $w$ là một phần tử tối tiểu. Không điểm nào khác có $w$ trong bao đóng của nó. Vậy $X' = X \setminus \{ w \}$ là hợp của các bao đóng của các điểm của nó, tức là của hữu hạn tập đóng. Do đó $X'$ là đóng và $\{ w \}$ là mở. Theo quy nạp có một $\mathbb{Q}$-đại số $C$ và một đồng phôi $X' \cong \operatorname{Spec} C$. Gọi $F$ là bao đóng của $w$ bỏ đi điểm $w$. Đây là một tập con đóng của $X'$, nên $F = V(J)$ với iđêan $J = \bigcap_{\mathfrak{p} \in F}\mathfrak{p}$ của $C$. Gọi $\mathfrak{p}_1, \dots, \mathfrak{p}_r$ là các phần tử tối tiểu của $F$. Khi đó $J = \mathfrak{p}_1 \cap \dots \cap \mathfrak{p}_r$, và $C/J$ là một vành con của tích các trường $\kappa(\mathfrak{p}_i)$.
 
-*Một miền nguyên có hữu hạn iđêan tối đại.* Có một trường $E$ chứa một bản sao của mỗi $\kappa(\mathfrak{p}_i)$. Để có nó, lấy tích tensor của các $\kappa(\mathfrak{p}_i)$ trên $\mathbb{Q}$, vốn khác $0$, và chia cho một iđêan tối đại. Vậy ta có một đồng cấu $\delta : C \to E^r$ với hạt nhân $J$. Cho $a_1, \dots, a_r \in \mathbb{Q}$ là các số khác nhau. Gọi $B \subseteq E(t)$ là vành mọi phân thức $g/h$ với $g, h \in E[t]$, $h \ne 0$ và $h(a_i) \ne 0$ với mọi $i$. Phép tính giá trị $\operatorname{ev} : B \to E^r$, $b \mapsto (b(a_1), \dots, b(a_r))$ là toàn ánh, nhờ phép nội suy. Gọi $I$ là hạt nhân của nó. Vành $B$ là một địa phương hóa của miền iđêan chính $E[t]$. Vậy các iđêan nguyên tố của nó là $(0)$ và các $(t - a_i)$. Với $r = 0$ điều này nghĩa là $B = E(t)$ và $I = B$.
+*Một miền nguyên có hữu hạn iđêan tối đại.* Có một trường $E$ chứa một bản sao của mỗi $\kappa(\mathfrak{p}_i)$. Để có nó, lấy tích tensor của các $\kappa(\mathfrak{p}_i)$ trên $\mathbb{Q}$, vốn khác $0$, và chia cho một iđêan tối đại. Vậy ta có một đồng cấu $\delta : C \to E^r$ với hạt nhân $J$. Cho $a_1, \dots, a_r \in \mathbb{Q}$ là các số khác nhau. Gọi $B \subseteq E(t)$ là vành mọi phân thức $g/h$ với $g, h \in E[t]$, $h \ne 0$ và $h(a_i) \ne 0$ với mọi $i$. Ánh xạ lấy giá trị $\operatorname{ev} : B \to E^r$, $b \mapsto (b(a_1), \dots, b(a_r))$ là toàn ánh, nhờ phép nội suy. Gọi $I$ là hạt nhân của nó. Vành $B$ là một địa phương hóa của miền iđêan chính $E[t]$. Vậy các iđêan nguyên tố của nó là $(0)$ và các $(t - a_i)$. Với $r = 0$ điều này nghĩa là $B = E(t)$ và $I = B$.
 
 *Vành cần tìm.* Đặt
 $$ A = \{ (c, b) \in C \times B : \delta(c) = \operatorname{ev}(b) \} . $$

@@ -1,7 +1,7 @@
 ---
 title: "Các thớ của một ánh xạ giữa các phổ"
 source: content/G13-schemes/02-spectrum-of-a-ring/07-aff-fibres.md
-source_hash: "2c6db507"
+source_hash: "ed9b95d5"
 translator: agent
 reviewed_by: ""
 ---

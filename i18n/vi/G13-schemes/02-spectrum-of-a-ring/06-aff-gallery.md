@@ -1,7 +1,7 @@
 ---
 title: "Một phòng trưng bày"
 source: content/G13-schemes/02-spectrum-of-a-ring/06-aff-gallery.md
-source_hash: "ba1fbadc"
+source_hash: "0a9cc81f"
 translator: agent
 reviewed_by: ""
 ---

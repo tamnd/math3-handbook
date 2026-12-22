@@ -1,7 +1,7 @@
 ---
 title: "Bó cấu trúc"
 source: content/G13-schemes/02-spectrum-of-a-ring/03-aff-structure-sheaf.md
-source_hash: "253e1b19"
+source_hash: "9ca2502d"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Cùng chứng minh đó dùng được cho một môđun. Khi thay $\mathcal{O}(
 Bó $\mathcal{O}_X$ của @thm:aff-structure-sheaf là **bó cấu trúc của một phổ** $X = \operatorname{Spec} A$. Từ đây $\operatorname{Spec} A$ có nghĩa là không gian vành địa phương $(\operatorname{Spec} A, \mathcal{O}_{\operatorname{Spec} A})$. Một **lược đồ afin** là một không gian vành địa phương đẳng cấu với $\operatorname{Spec} A$ với một vành $A$ nào đó. Một *cấu xạ giữa các lược đồ afin* là một cấu xạ giữa các không gian vành địa phương.
 :::
 
-Vành không cho không gian rỗng, với vành không là vành các hàm duy nhất của nó. Vậy lược đồ rỗng là một lược đồ afin, $\operatorname{Spec} 0 = \varnothing$. Một trường $k$ cho một điểm với vành $k$. Các trường đẳng cấu cho các lược đồ đẳng cấu, nhưng $\operatorname{Spec}\mathbb{Q}$ và $\operatorname{Spec}\mathbb{R}$ khác nhau, dù mỗi cái chỉ là một điểm.
+Vành không cho không gian rỗng, với vành không là vành các hàm duy nhất của nó. Vậy không gian rỗng với vành này là một lược đồ afin, $\operatorname{Spec} 0 = \varnothing$. Một trường $k$ cho một điểm với vành $k$. Các trường đẳng cấu cho các lược đồ đẳng cấu, nhưng $\operatorname{Spec}\mathbb{Q}$ và $\operatorname{Spec}\mathbb{R}$ khác nhau, dù mỗi cái chỉ là một điểm.
 
 ::: proposition prop:aff-basic-affine (Các tập mở cơ bản là afin)
 Cho $X = \operatorname{Spec} A$ và $f \in A$. Không gian con mở $(D(f), \mathcal{O}_X|_{D(f)})$ đẳng cấu với $\operatorname{Spec} A_f$.

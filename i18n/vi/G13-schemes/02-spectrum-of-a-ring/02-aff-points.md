@@ -1,7 +1,7 @@
 ---
 title: "Các điểm và tôpô"
 source: content/G13-schemes/02-spectrum-of-a-ring/02-aff-points.md
-source_hash: "16d16fe6"
+source_hash: "ecea1261"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Không gian $\operatorname{Spec}\mathbb{Z}[x]$ là **đường thẳng afin trê
 | $(f)$ | $\mathbb{Q}[x]/(f)$ | đường cong $V(f)$ |
 | $(p, g)$ | $\mathbb{F}_p[x]/(\bar g)$ | chính điểm đó |
 
-Phép bao hàm $\mathbb{Z} \to \mathbb{Z}[x]$ cho một ánh xạ $\operatorname{Spec}\mathbb{Z}[x] \to \operatorname{Spec}\mathbb{Z}$, và ánh xạ này gửi một iđêan nguyên tố $P$ đến $P \cap \mathbb{Z}$. Nằm trên điểm $(p)$ là các iđêan nguyên tố chứa $p$. Chúng là các điểm của đường thẳng afin trên $\mathbb{F}_p$. Nằm trên điểm $(0)$ là các iđêan nguyên tố $(0)$ và $(f)$, và chúng là các điểm của đường thẳng afin trên $\mathbb{Q}$. Vậy đường thẳng afin trên $\mathbb{Z}$ là họ các đường thẳng afin trên mọi trường nguyên tố. Một đa thức $F \in \mathbb{Z}[x]$ là một hàm trên họ này. Nếu $F$ có bậc dương thì các không điểm của nó tạo thành một đường cong cắt mọi thớ, trừ hữu hạn thớ. Trong @fig:aff-zx ta thấy đường cong $x^2 + 1 = 0$ và hàm $2x - 1$.
+Phép bao hàm $\mathbb{Z} \to \mathbb{Z}[x]$ cho một ánh xạ $\operatorname{Spec}\mathbb{Z}[x] \to \operatorname{Spec}\mathbb{Z}$, và ánh xạ này gửi một iđêan nguyên tố $P$ đến $P \cap \mathbb{Z}$. Nằm trên điểm $(p)$ là các iđêan nguyên tố chứa $p$. Chúng là các điểm của đường thẳng afin trên $\mathbb{F}_p$. Nằm trên điểm $(0)$ là các iđêan nguyên tố $(0)$ và $(f)$, và chúng là các điểm của đường thẳng afin trên $\mathbb{Q}$. Vậy đường thẳng afin trên $\mathbb{Z}$ là họ các đường thẳng afin trên mọi trường nguyên tố. Một đa thức $F \in \mathbb{Z}[x]$ là một hàm trên họ này. Nếu $F$ là đa thức nguyên thủy có bậc dương thì các không điểm của nó tạo thành một đường cong cắt mọi thớ, trừ hữu hạn thớ. Trong @fig:aff-zx ta thấy đường cong $x^2 + 1 = 0$ và hàm $2x - 1$.
 
 ::: figure fig:aff-zx {fig=g13-aff-zx width=0.95}
 Không gian $\operatorname{Spec}\mathbb{Z}[x]$ với các thớ của nó trên $2$, $3$, $5$ và $7$. Một chương trình đã tìm ra các điểm. Điểm $(p, x - r)$ có độ cao $r/p$ trong thớ của nó. Các chấm trên đường cong: các điểm của $V(x^2 + 1)$. Trên $2$ có một điểm, được đếm hai lần. Trên $3$ và $7$ có một điểm với trường thặng dư bậc $2$, được vẽ rỗng. Trên $5$ có hai điểm. Các ô vuông: các không điểm của $2x - 1$. Trên $2$ không có không điểm nào. Giữa các thớ, đường cong chỉ là một nét vẽ. Các chỗ cắt nhau trên $3$ và $7$ không phải là các điểm kỳ dị.
