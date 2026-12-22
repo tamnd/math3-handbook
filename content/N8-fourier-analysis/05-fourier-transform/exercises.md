@@ -54,7 +54,7 @@ $$ \int_{-\infty}^{\infty} e^{-|x|} \, \frac{\sin \pi x}{\pi x} \, dx = \frac{2}
 Let $f \in \mathcal{S}(\mathbb{R})$. Suppose that $u(t, x)$ solves $\partial_t u = \partial_x^2 u$ for $t > 0$, with $u(t, \cdot) \in \mathcal{S}(\mathbb{R})$, derivatives under the integral allowed, and $u(t, \cdot) \to f$ in $L^1$ as $t \to 0$.
 
 1. Show that $\hat u(t, \xi) = e^{-4\pi^2 t \xi^2} \hat f(\xi)$.
-2. Deduce $u(t, \cdot) = H_t * f$ with $H_t(x) = \frac{1}{\sqrt{4\pi t}} e^{-x^2/(4t)}$, and relate $H_t$ to the kernel $G_\delta$ of @eq:ftr-gauss-kernel.
+2. Deduce $u(t, \cdot) = K_t * f$ with $K_t(x) = \frac{1}{\sqrt{4\pi t}} e^{-x^2/(4t)}$, and relate $K_t$ to the kernel $G_\delta$ of @eq:ftr-gauss-kernel.
 :::
 
 ::: exercise exr:ftr-lean {level=2 lean=true}

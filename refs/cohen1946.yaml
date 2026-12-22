@@ -1,0 +1,12 @@
+key: cohen1946
+type: article
+authors: [Irvin S. Cohen]
+title: On the structure and ideal theory of complete local rings
+journal: Transactions of the American Mathematical Society
+volume: 59
+number: 1
+year: 1946
+pages: 54-106
+doi: 10.1090/S0002-9947-1946-0016094-3
+open: true
+note: Proves the structure theorem for complete local rings, as quotients of power series rings over a field or over a complete discrete valuation ring.

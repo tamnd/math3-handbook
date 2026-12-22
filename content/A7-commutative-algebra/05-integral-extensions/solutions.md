@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:intx-going-down
 1. The primes over $(5)$ are $(2 + i)$ and $(2 - i)$. A prime over $(5)$ contains $5 = (2 + i)(2 - i)$, so it contains $2 + i$ or $2 - i$. Both $(2 + i)$ and $(2 - i)$ lie over $(5)$, so by @prop:intx-incomparability the prime is one of them. Modulo $(x - 2, 2 - i)$ we have $i \equiv 2$, so $2 + i \equiv 4 \not\equiv 0$ in $\mathbb{F}_5$. Only $(2 - i)$ lies inside.
 2. If $as = 0$ in the domain $B$, then $a = 0$ or $s = 0$. But $0 \in \mathfrak{p}'$ and $0 \in \mathfrak{q}$.
-3. Yes. The base $\mathbb{Z}$ is integrally closed, and only the base needs to be. Going down holds anyway: any $\mathfrak{q}$ over $(p)$ contains $(0)$, which lies over $(0)$.
+3. Yes. The base $\mathbb{Z}$ is integrally closed, and $\mathbb{Z}[\sqrt{-3}]$ is a domain. It need not be integrally closed itself. Directly: any $\mathfrak{q}$ over $(p)$ contains $(0)$, which lies over $(0)$.
 :::
 
 ::: answer chk:intx-gaussian

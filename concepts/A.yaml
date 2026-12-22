@@ -5876,7 +5876,7 @@
     vi: [độ cao của một iđêan nguyên tố]
   home: A7/01-prime-spectrum/07-prsp-dimension
   prerequisites: [prime-chain]
-  mathlib: Ideal.primeHeight
+  mathlib: Ideal.height
 - id: ring-localization
   term:
     en: localization of a ring
@@ -6362,6 +6362,213 @@
   home: A7/06-nullstellensatz/07-nlst-jacobson
   prerequisites: [prime-ideal, maximal-ideal]
   mathlib: IsJacobsonRing
+
+# A7 Commutative Algebra, Chapter 7: Krull's principal ideal theorem.
+- id: prime-avoidance
+  term:
+    en: prime avoidance lemma
+    vi: bổ đề tránh nguyên tố
+  forms:
+    en: [prime avoidance]
+    vi: [tránh nguyên tố]
+  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
+  prerequisites: [prime-ideal]
+  mathlib: Ideal.subset_union_prime
+- id: ideal-height
+  term:
+    en: height of an ideal
+    vi: độ cao của một iđêan
+  forms:
+    en: [heights of ideals]
+    vi: [độ cao của iđêan]
+  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
+  prerequisites: [prime-height, minimal-prime-ideal]
+  mathlib: Ideal.height
+- id: krull-principal-ideal-theorem
+  term:
+    en: Krull's principal ideal theorem
+    vi: định lý iđêan chính Krull
+  forms:
+    en: [principal ideal theorem, Hauptidealsatz]
+    vi: [định lý iđêan chính]
+  home: A7/07-principal-ideal-theorem/03-kpit-principal
+  prerequisites: [ideal-height, principal-ideal, noetherian-ring]
+  mathlib: Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes
+- id: krull-height-theorem
+  term:
+    en: Krull's height theorem
+    vi: định lý độ cao Krull
+  home: A7/07-principal-ideal-theorem/04-kpit-height
+  prerequisites: [krull-principal-ideal-theorem]
+  mathlib: Ideal.height_le_spanFinrank
+
+# A7 Commutative Algebra, Chapter 8: completion and the Artin-Rees lemma.
+- id: adic-topology
+  term:
+    en: $I$-adic topology
+    vi: tôpô $I$-adic
+  forms:
+    en: [I-adic topology, adic topology]
+  home: A7/08-completion-artin-rees/02-acmp-topology
+  prerequisites: [ideal]
+  mathlib: Ideal.adicTopology
+- id: stable-filtration
+  term:
+    en: stable $I$-filtration
+    vi: bộ lọc $I$-ổn định
+  forms:
+    en: [stable $I$-filtrations, stable I-filtration, stable I-filtrations, stable filtration, stable filtrations]
+  home: A7/08-completion-artin-rees/02-acmp-topology
+  prerequisites: [adic-topology]
+  mathlib: Ideal.Filtration.Stable
+- id: adic-completion
+  term:
+    en: $I$-adic completion
+    vi: đầy đủ hóa $I$-adic
+  forms:
+    en: [$I$-adic completions, I-adic completion, I-adic completions, adic completion, adic completions]
+  home: A7/08-completion-artin-rees/03-acmp-completion
+  prerequisites: [adic-topology, inverse-limit]
+  mathlib: AdicCompletion
+- id: complete-local-ring
+  term:
+    en: complete local ring
+    vi: vành địa phương đầy đủ
+  forms:
+    en: [complete local rings]
+  home: A7/08-completion-artin-rees/03-acmp-completion
+  prerequisites: [adic-completion, local-ring]
+  mathlib: IsAdicComplete
+- id: rees-algebra
+  term:
+    en: Rees algebra
+    vi: đại số Rees
+  forms:
+    en: [Rees algebras]
+  home: A7/08-completion-artin-rees/04-acmp-artin-rees
+  prerequisites: [noetherian-ring, stable-filtration]
+  mathlib: reesAlgebra
+- id: artin-rees-lemma
+  term:
+    en: Artin-Rees lemma
+    vi: bổ đề Artin-Rees
+  home: A7/08-completion-artin-rees/04-acmp-artin-rees
+  prerequisites: [rees-algebra, noetherian-module]
+  mathlib: Ideal.exists_pow_inf_eq_pow_smul
+- id: krull-intersection-theorem
+  term:
+    en: Krull intersection theorem
+    vi: định lý giao Krull
+  home: A7/08-completion-artin-rees/07-acmp-krull-intersection
+  prerequisites: [artin-rees-lemma, nakayama-lemma]
+  mathlib: Ideal.iInf_pow_smul_eq_bot_of_le_jacobson
+
+# A7 Commutative Algebra, Chapter 9: Hilbert-Samuel functions and the dimension theorem.
+- id: graded-ring
+  term:
+    en: graded ring
+    vi: vành phân bậc
+  forms:
+    en: [graded rings]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [polynomial-ring]
+  mathlib: GradedRing
+- id: graded-module
+  term:
+    en: graded module
+    vi: môđun phân bậc
+  forms:
+    en: [graded modules]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [graded-ring]
+- id: homogeneous-ideal
+  term:
+    en: homogeneous ideal
+    vi: iđêan thuần nhất
+  forms:
+    en: [homogeneous ideals]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [graded-ring]
+  mathlib: Ideal.IsHomogeneous
+- id: associated-graded-ring
+  term:
+    en: associated graded ring
+    vi: vành phân bậc liên kết
+  forms:
+    en: [associated graded rings]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [graded-ring]
+- id: hilbert-function
+  term:
+    en: Hilbert function
+    vi: hàm Hilbert
+  forms:
+    en: [Hilbert functions]
+  home: A7/09-hilbert-samuel/03-hsam-hilbert
+  prerequisites: [graded-module, module-length]
+- id: hilbert-series
+  term:
+    en: Hilbert series
+    vi: chuỗi Hilbert
+  forms:
+    en: [Hilbert-Poincaré series]
+  home: A7/09-hilbert-samuel/03-hsam-hilbert
+  prerequisites: [hilbert-function]
+- id: hilbert-polynomial
+  term:
+    en: Hilbert polynomial
+    vi: đa thức Hilbert
+  forms:
+    en: [Hilbert polynomials]
+  home: A7/09-hilbert-samuel/03-hsam-hilbert
+  prerequisites: [hilbert-function]
+  mathlib: Polynomial.hilbertPoly
+- id: ideal-of-definition
+  term:
+    en: ideal of definition
+    vi: iđêan định nghĩa
+  forms:
+    en: [ideals of definition]
+  home: A7/09-hilbert-samuel/04-hsam-samuel
+  prerequisites: [local-ring]
+- id: hilbert-samuel-function
+  term:
+    en: Hilbert-Samuel function
+    vi: hàm Hilbert-Samuel
+  forms:
+    en: [Hilbert-Samuel functions]
+  home: A7/09-hilbert-samuel/04-hsam-samuel
+  prerequisites: [ideal-of-definition, associated-graded-ring]
+- id: hilbert-samuel-polynomial
+  term:
+    en: Hilbert-Samuel polynomial
+    vi: đa thức Hilbert-Samuel
+  forms:
+    en: [Hilbert-Samuel polynomials]
+  home: A7/09-hilbert-samuel/04-hsam-samuel
+  prerequisites: [hilbert-samuel-function]
+- id: dimension-theorem-local
+  term:
+    en: dimension theorem for local rings
+    vi: định lý chiều cho vành địa phương
+  home: A7/09-hilbert-samuel/06-hsam-dimension
+  prerequisites: [hilbert-samuel-polynomial, krull-dimension]
+- id: system-of-parameters
+  term:
+    en: system of parameters
+    vi: hệ tham số
+  forms:
+    en: [systems of parameters]
+  home: A7/09-hilbert-samuel/07-hsam-parameters
+  prerequisites: [ideal-of-definition, dimension-theorem-local]
+- id: local-multiplicity
+  term:
+    en: multiplicity of a local ring
+    vi: bội của vành địa phương
+  forms:
+    en: [Hilbert-Samuel multiplicity]
+  home: A7/09-hilbert-samuel/08-hsam-multiplicity
+  prerequisites: [hilbert-samuel-polynomial, dimension-theorem-local]
 
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
