@@ -43,7 +43,7 @@ The tests in `examples/A7/nullstellensatz` confirm the example for $d = 2$ and $
 Bounded search is slow, since the linear systems are large. Chapter 13 computes certificates in another way. A Gröbner basis of the ideal $(f_1, \dots, f_m)$ contains a constant exactly when the ideal is the whole ring. With @lem:nlst-rabinowitsch it also decides whether a polynomial lies in the radical of an ideal.
 
 ::: figure fig:nlst-map {fig=a7-nlst-map width=0.95}
-The main results of the chapter. An arrow from one box to another means that the first result is used to prove the second. The accent marks Zariski's lemma, where all the arrows begin, except for the one from normalization to the dimension.
+The main results of the chapter. An arrow from one box to another means that the first result is used to prove the second. The accent marks Zariski's lemma. All results in the second and third columns use it, directly or through the box before them. Noether normalization is proved without it.
 :::
 
 ::: check chk:nlst-effective
