@@ -3,7 +3,7 @@
 'is a pair left?': 'còn cặp nào không?'
 '$G$ is a Gröbner basis': '$G$ là cơ sở Gröbner'
 "$r$ = remainder of $S(g, g')$": "$r$ = phần dư của $S(g, g')$"
-'is $r = 0$?': '$r = 0$ không?'
+'is $r = 0$?': '$r = 0$?'
 'append $r$ to $G$': 'thêm $r$ vào $G$'
 'no': 'không'
 'yes': 'có'
