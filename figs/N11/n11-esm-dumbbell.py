@@ -45,5 +45,5 @@ def draw(one, two):
     one.label((0.5, 0.5), "u = -1", pos="center", size="footnotesize")
     one.label((2.5, 0.5), "u = 1", pos="center", size="footnotesize")
     one.label((1.5, B), "w", pos="above", size="footnotesize", gap=3)
-    two.axes(0, 3.1, -1.2, 1.3, xlabel="x_1", ylabel="u", xticks=[1, 2, 3], yticks=[-1, 1], over=0.12)
+    two.axes(0, 3.4, -1.2, 1.3, xlabel="x_1", ylabel="u", xticks=[1, 2, 3], yticks=[-1, 1], over=0.12)
     two.path([(0, -1), (1, -1), (2, 1), (3, 1)], color="accent", width=1.4)

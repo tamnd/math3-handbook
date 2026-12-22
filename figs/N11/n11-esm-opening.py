@@ -41,12 +41,14 @@ ALT = ("Two panels. (a) Three bumps of the same height over an axis, one inside 
 
 @figure("n11-esm-opening", size=(FULL * 0.95, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(one, two):
-    one.axes(-1.15, 1.15, 0, 1.1, xlabel="x_1", ylabel="", xticks=[-1, 1], yticks=[1], over=0.08)
+    one.axes(-1.15, 1.15, 0, 1.1, xlabel="x_1", ylabel="", xticks=[-1, 1], yticks=[], over=0.08)
+    one.label((0, 1), "1", pos="above right", size="scriptsize", gap=3)
     xs = [-1.1 + i / 200 for i in range(441)]
     for r, col, w in ((4, "accent", 1.0), (2, "accent", 1.0), (1, "ink", 1.4)):
         one.path([(x, u(r * x)) for x in xs], color=col, width=w)
     one.label((0.6, u(0.6)), "u(x)", pos="above right", size="scriptsize", gap=2)
-    one.label((0.3, 0), "u(4x)", pos="above right", size="scriptsize", color="accent", gap=3)
+    one.label((-0.62, 0.62), "u(4x)", pos="left", size="scriptsize", color="accent", gap=2)
+    one.segment((-0.62, 0.62), (-0.118, 0.62), color="accent", width=0.4)
     two.axes(0, 15.4, 0, 1.1, xlabel="", ylabel="", xticks=[], yticks=[0.5, 1], over=0.08)
     for g, r in enumerate(SCALES):
         x0 = 0.8 + 5 * g

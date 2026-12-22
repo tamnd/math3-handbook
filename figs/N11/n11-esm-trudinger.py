@@ -56,6 +56,6 @@ def draw(c):
         c.point((root, cut(level, root) / TEN), color="ink", r=1.8)
     c.path([(t, loglog(t) / TEN) for t in ts if loglog(t) / TEN >= LOW], color="accent", width=1.4)
     c.label((2.6, bound(2.6) / TEN), r"5 e^{-t^2/(2e)}", pos="above right", size="footnotesize", gap=2)
-    c.label((1.75, loglog(1.75) / TEN), r"\log\log \frac{e}{|x|}", pos="below left", size="footnotesize", color="accent", gap=3)
+    c.label((2.18, loglog(2.18) / TEN), r"\log\log \frac{e}{|x|}", pos="left", size="footnotesize", color="accent", gap=3)
     c.label((1, cut(1, 1) / TEN), "w_k", pos="above right", size="footnotesize", gap=3)
     c.label((2.75, -2 * 2.75 ** 2 / TEN), "e^{-2t^2}", pos="above right", size="footnotesize", gap=2)

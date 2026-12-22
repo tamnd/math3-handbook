@@ -42,4 +42,4 @@ def draw(c):
     c.label((-GAP, END, 1.6), "E_1", pos="right", size="footnotesize", gap=2)
     c.label((END, -GAP, 1.6), "E_2", pos="left", size="footnotesize", gap=2)
     c.label((END, 1.2, -GAP), "E_3", pos="below", size="footnotesize", gap=3)
-    c.label((0.5, 0.5, 2), "E", pos="above", color="accent", gap=5)
+    c.label((0.5, 0.5, 2), "E", pos="center", color="ink")

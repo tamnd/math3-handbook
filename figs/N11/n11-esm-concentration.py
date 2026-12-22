@@ -49,4 +49,5 @@ def draw(one, two, three):
     two.label((0.12, 1.3), "k = 4", pos="right", size="scriptsize", color="accent", gap=2)
     two.label((0.42, density(1, 0.42, 6)), "k = 1", pos="above right", size="scriptsize", gap=2)
     three.label((0.6, density(1, 0.6, 2)), "k = 1", pos="above right", size="scriptsize", gap=2)
-    three.label((0.08, 0.27), "k = 4", pos="above", size="scriptsize", color="accent", gap=2)
+    three.label((0.01, 0.84), "k = 4", pos="above right", size="scriptsize", color="accent", gap=2)
+    three.segment((0.11, 0.84), (0.112, 0.28), color="accent", width=0.4)
