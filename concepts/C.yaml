@@ -5459,3 +5459,66 @@
     vi: học từ điển
   home: C6/09-sparse-representations/09-sprs-learning
   prerequisites: [orthogonal-matching-pursuit, normal-equations]
+
+# C6 Signal Processing, Chapter 10
+- id: compressed-sensing
+  term:
+    en: compressed sensing
+    vi: lấy mẫu nén
+  forms:
+    en: [compressive sensing]
+  home: C6/10-compressed-sensing/01-cpsr-opening
+  prerequisites: [sparse-vector, basis-pursuit]
+  mathlib: none
+- id: measurement-matrix
+  term:
+    en: measurement matrix
+    vi: ma trận đo
+  forms:
+    en: [measurement matrices]
+  home: C6/10-compressed-sensing/01-cpsr-opening
+  mathlib: none
+- id: null-space-property
+  term:
+    en: null space property
+    vi: tính chất không gian null
+  home: C6/10-compressed-sensing/02-cpsr-null-space
+  prerequisites: [sparse-vector, basis-pursuit]
+  mathlib: none
+- id: restricted-isometry-constant
+  term:
+    en: restricted isometry constant
+    vi: hằng số đẳng cự hạn chế
+  forms:
+    en: [restricted isometry constants]
+  home: C6/10-compressed-sensing/03-cpsr-isometry
+  prerequisites: [sparse-vector]
+  mathlib: none
+- id: restricted-isometry-property
+  term:
+    en: restricted isometry property
+    vi: tính chất đẳng cự hạn chế
+  home: C6/10-compressed-sensing/03-cpsr-isometry
+  prerequisites: [restricted-isometry-constant]
+  mathlib: none
+- id: prony-method
+  term:
+    en: Prony's method
+    vi: phương pháp Prony
+  home: C6/10-compressed-sensing/07-cpsr-lower
+  prerequisites: [sparse-vector, vandermonde-matrix]
+  mathlib: none
+- id: iterative-hard-thresholding
+  term:
+    en: iterative hard thresholding
+    vi: lấy ngưỡng cứng lặp
+  home: C6/10-compressed-sensing/08-cpsr-algorithms
+  prerequisites: [sparse-vector, restricted-isometry-constant]
+  mathlib: none
+- id: phase-transition-recovery
+  term:
+    en: phase transition of sparse recovery
+    vi: chuyển pha của khôi phục thưa
+  home: C6/10-compressed-sensing/08-cpsr-algorithms
+  prerequisites: [basis-pursuit]
+  mathlib: none

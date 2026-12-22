@@ -2148,6 +2148,8 @@ symbols:
         meaning: the hybrids H_0, ..., H_k of a hybrid argument
       - scope: D5/08-berlekamp-welch
         meaning: 'the Hankel matrix of the syndromes S_1, ..., S_{2 nu - 1}'
+      - scope: C6/10-compressed-sensing
+        meaning: the n by n matrix of the numbers y_{i+j} in Prony's method, as H_n
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -3164,6 +3166,8 @@ symbols:
         meaning: the heat kernel on the circle H_t(theta), the sum over n of e^{-n^2 t} e^{in theta}
       - scope: A7/09-hilbert-samuel
         meaning: the Hilbert function of a graded module M, the length of the piece of degree n
+      - scope: C6/10-compressed-sensing
+        meaning: the vector that keeps the k entries of u of largest size, as H_k(u)
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -5903,6 +5907,8 @@ symbols:
         meaning: the number that measures how singular a plane curve is at a point q, as \delta_q
       - scope: D5/12-expander-codes
         meaning: the relative distance of the inner code, as delta_0
+      - scope: C6/10-compressed-sensing
+        meaning: the restricted isometry constant of order k of a matrix, as \delta_k
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -11103,4 +11109,22 @@ symbols:
   - latex: '\theta^\perp'
     meaning: 'the direction (-sin phi, cos phi) of the lines at the angle phi of the Radon transform'
     concept: radon-transform
+    volume: C6
+  # C6 Signal Processing, Chapter 10
+  - latex: 'h_S'
+    meaning: the vector that agrees with h on the index set S and is 0 elsewhere
+    volume: C6
+  - latex: 'S^c'
+    meaning: the set of the indices that are not in S
+    volume: C6
+  - latex: 'C_0'
+    meaning: the constant of the inexact sparsity in the bound for stable recovery
+    concept: restricted-isometry-constant
+    volume: C6
+  - latex: 'C_1'
+    meaning: the constant of the data error in the bound for stable recovery
+    concept: restricted-isometry-constant
+    volume: C6
+  - latex: '\lVert w \rVert_A'
+    meaning: the smallest 1-norm of a vector z with Az = w
     volume: C6
