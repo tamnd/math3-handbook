@@ -24,6 +24,9 @@ The inverse is also a forward transform: $f = \frac{1}{N} \overline{G}$, where $
 By @prop:cip-dft-unitary the matrix $U$ with the entries $\omega^{jk}/\sqrt{N}$ is unitary, and $F = \sqrt{N} \, U^{*} f$. So $f = U U^{*} f = \frac{1}{\sqrt{N}} U F$, which is @eq:tgi-inverse. For the second claim, $G_j = \sum_k \overline{F_k} \, \omega^{-jk}$, so $\overline{G_j} = \sum_k F_k \, \omega^{jk} = N f_j$.
 :::
 
+::: lean prop:tgi-inverse
+:::
+
 So a program for the forward transform also computes the inverse, with two conjugations and a division by $N$.
 
 ## The interpolant
@@ -34,6 +37,9 @@ $$ p(x) = \sum_{k = -n}^{n} \tilde{c}_k \, e^{ikx} . $$
 For even $N = 2n$ it is
 $$ p(x) = \sum_{k = -n + 1}^{n - 1} \tilde{c}_k \, e^{ikx} + \tilde{c}_n \cos nx . $$ {#eq:tgi-interpolant}
 In both cases $\tilde{c}_k$ is given by @eq:tgi-coefficients.
+:::
+
+::: lean def:tgi-interpolant
 :::
 
 We write $\mathcal{T}_N$ for the space spanned by the waves of the definition: $e^{ikx}$ with $\lvert k \rvert \le n$ for odd $N$, and $e^{ikx}$ with $\lvert k \rvert < n$ together with $\cos nx$ for even $N$. In both cases it has dimension $N$.

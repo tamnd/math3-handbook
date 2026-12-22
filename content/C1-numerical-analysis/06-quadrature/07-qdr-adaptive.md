@@ -16,6 +16,9 @@ The difference of two computed numbers estimates the error of the better one. Ad
 **Adaptive quadrature** is a method that computes $\int_a^b f$ to a given tolerance by applying a basic rule and an error estimate on subintervals, and dividing only the subintervals whose estimate is too large. The subintervals are chosen from the values of $f$ during the computation.
 :::
 
+::: lean def:qdr-adaptive
+:::
+
 The simplest form divides by recursion. Each half gets half the tolerance.
 
 ::: algorithm alg:qdr-adaptive-simpson (Adaptive Simpson)

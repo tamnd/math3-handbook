@@ -32,6 +32,9 @@ $$ \hat{s} = x_1 \prod_{k = 2}^{n} (1 + \delta_k) + \sum_{i = 2}^{n} x_i \prod_{
 By @lem:nla-gamma a product of $m$ such factors is $1 + \theta$ with $\lvert \theta \rvert \le \gamma_m$, which gives @eq:flp-sum-backward. Then $\hat{s} - s = \sum_i x_i \theta_i$, and each $\lvert \theta_i \rvert \le \gamma_{n - 1}$ because $\gamma_m$ grows with $m$. The triangle inequality gives @eq:flp-sum-forward.
 :::
 
+::: lean thm:flp-recursive-sum
+:::
+
 So the computed sum is the exact sum of terms changed by relative amounts of at most $\gamma_{n - 1} \approx (n - 1) u$, a small backward error in the words of @sec:flp-stability. The bound @eq:flp-sum-forward is relative to $\sum \lvert x_i \rvert$, not to $\lvert s \rvert$. For terms of one sign the two are equal; if the terms cancel, the relative error can be large.
 
 The second form of the model, $\hat{s}_k (1 + \eta_k) = \hat{s}_{k - 1} + x_k$, shows the effect of the order. Sum $\hat{s}_k = \hat{s}_{k - 1} + x_k - \eta_k \hat{s}_k$ over $k = 2, \dots, n$:

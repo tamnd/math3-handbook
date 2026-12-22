@@ -16,6 +16,9 @@ Let $R$ and $S$ be candidates. If $P[x := N] \in S$ for every $N \in R$, then $\
 The proof of @lem:stlc-abstraction uses only CR1, CR2 and CR3 for $\mathrm{Red}_A$ and $\mathrm{Red}_B$, and @lem:stlc-subst-step. With $R$ and $S$ in their places it proves the lemma.
 :::
 
+::: lean lem:girsn-abstraction
+:::
+
 As in @thm:stlc-tait, the statement puts terms for all the free variables at once, with the simultaneous substitution $M[\vec{x} := \vec{N}]$ of @sec:stlc-tait and its property @eq:stlc-simultaneous.
 
 ::: theorem thm:girsn-adequacy (Adequacy)
@@ -36,6 +39,9 @@ If the last rule is ${\forall}\mathrm{I}$, then $B = \forall X.A$ with $\Gamma \
 If the last rule is ${\forall}\mathrm{E}$, then $B = A[X := C]$ with $\Gamma \vdash M : \forall X.A$. The induction hypothesis gives $M[\vec{x} := \vec{N}] \in [\![\forall X.A]\!]\rho$. The set $[\![C]\!]\rho$ is a candidate by @thm:girsn-candidates, so it is one of the $R$ of the intersection, and $M[\vec{x} := \vec{N}] \in [\![A]\!]\rho[X \mapsto [\![C]\!]\rho] = [\![A[X := C]]\!]\rho$ by @prop:girsn-substitution.
 :::
 
+::: lean thm:girsn-adequacy
+:::
+
 The case of ${\forall}\mathrm{E}$ is where impredicativity enters. The candidate $[\![C]\!]\rho$ may be the interpretation of a type larger than $\forall X.A$, even of $\forall X.A$ itself, and the intersection covers it because it ranges over all candidates. Tait's clause @eq:girsn-tait-forall failed at exactly this point.
 
 @fig:girsn-adequacy follows the induction on a derivation of $\vdash \lambda x.x : \mathrm{Nat} \to \mathrm{Nat}$, whose last rule takes $C = \mathrm{Nat}$.
@@ -52,6 +58,9 @@ Every term that is typable in System F, in the style of Church or of Curry, is s
 
 ::: proof
 Let $x_1 : A_1, \dots, x_n : A_n \vdash M : B$ in the style of Curry. Let $\rho$ send every type variable to SN, a candidate by @prop:girsn-sn-candidate. Each $[\![A_i]\!]\rho$ is a candidate by @thm:girsn-candidates, so it contains the variable $x_i$. @thm:girsn-adequacy with $N_i = x_i$ gives $M \in [\![B]\!]\rho$, and $[\![B]\!]\rho \subseteq \mathrm{SN}$ by CR1. A derivation in the style of Church erases to a derivation of the erased term in the style of Curry. So a term $M$ of the style of Church has $|M| \in \mathrm{SN}$, and $M$ is strongly normalizing by @lem:girsn-erasure.
+:::
+
+::: lean thm:girsn-girard
 :::
 
 This is **Girard's normalization theorem**. With @thm:sysf-church-rosser, each typed term has exactly one normal form, and every reduction reaches it. So the closed terms of $\mathrm{Bool}$ reduce to $\mathrm{true}$ or to $\mathrm{false}$, as @sec:sysf-encodings announced, and two typed terms are β-equal exactly when their normal forms are equal, which a program can decide.

@@ -1011,6 +1011,8 @@ symbols:
         meaning: the death rate as a function of the age
       - scope: P4/09-gaussian-processes
         meaning: the spectral measure of a stationary process
+      - scope: C6/09-sparse-representations
+        meaning: the mutual coherence of the dictionary A
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1994,6 +1996,8 @@ symbols:
         meaning: the infinitesimal character of a highest weight module of highest weight lambda, as chi_lambda
       - scope: A7/09-hilbert-samuel
         meaning: the Hilbert-Samuel polynomial of M for the ideal of definition q
+      - scope: T2/08-quadratic-fields
+        meaning: the character of the quadratic field with discriminant d, as \chi_d; it tells how the primes split
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2157,6 +2161,8 @@ symbols:
         meaning: a norm or seminorm of a function named by its subscript, the L^2 norm with 2, the Sobolev norm with H^s and the Schwartz seminorm with alpha, beta
       - scope: N8/11-uncertainty
         meaning: the L^p norm of a function on R^n named by its subscript, as \lVert f \rVert_1 and \lVert f \rVert_2
+      - scope: C6
+        meaning: the p-norm of a vector or a signal with p, the max norm with \infty, and the number of nonzero entries with 0
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -3891,6 +3897,9 @@ symbols:
     meaning: the sum of the k-th powers of the positive divisors of n
     concept: divisor-sum-function
     volume: T1
+    local:
+      - scope: C6/09-sparse-representations
+        meaning: the error of the best approximation of x by a vector with at most k nonzero entries
   - latex: '\mu(.)'
     meaning: the Möbius function, 0 when a square greater than 1 divides n and (-1)^k when n is a product of k distinct primes
     concept: mobius-function
@@ -3908,6 +3917,8 @@ symbols:
         meaning: the coherence of a subspace
       - scope: N8/11-uncertainty
         meaning: the mean of the density |f|^2/||f||^2 of a function f in L^2(R), as \mu(f)
+      - scope: C6
+        meaning: the mutual coherence of a dictionary, the largest size of an inner product of two different columns
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -4572,6 +4583,8 @@ symbols:
         meaning: the binary entropy function h(alpha) = -alpha log_2 alpha - (1 - alpha) log_2 (1 - alpha)
       - meaning: 'the binary entropy function h(x) = -x log_2 x - (1 - x) log_2 (1 - x)'
         scope: D5/01-codes-channel
+      - scope: T2/08-quadratic-fields
+        meaning: the class number of the quadratic field with discriminant d
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -6753,6 +6766,8 @@ symbols:
         meaning: 'the angle of the elliptic coordinates'
       - scope: N9/06-wave-equation
         meaning: the initial speed of a radial wave as an even function of the distance from the origin
+      - scope: T2/08-quadratic-fields
+        meaning: the least unit greater than 1 with norm 1 of a real quadratic field
   - latex: '\varepsilon'
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
@@ -6774,6 +6789,8 @@ symbols:
         meaning: the sign of an element w of the Weyl group, its determinant, as epsilon(w)
       - scope: C8/11-perturbation-kam
         meaning: the small parameter
+      - scope: T2/08-quadratic-fields
+        meaning: the fundamental unit of a real quadratic field, the least unit greater than 1
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -7990,6 +8007,9 @@ symbols:
     meaning: the division polynomial psi_n of y^2 = x^3 + ax + b, zero at the points of E[n] other than O
     concept: division-polynomial
     volume: T4
+    local:
+      - scope: T2/08-quadratic-fields
+        meaning: the i-th genus character of the narrow classes of a quadratic field, as \psi_i
   - latex: '\phi_{.}'
     meaning: the polynomial phi_n = x psi_n^2 - psi_{n+1} psi_{n-1}, the numerator of x(nP)
     concept: division-polynomial
@@ -9160,6 +9180,8 @@ symbols:
         meaning: the ideal class group of a Dedekind domain A, the nonzero fractional ideals modulo the principal ones
       - scope: T2/03-ideal-factorization
         meaning: the ideal class group of a number field K, the nonzero fractional ideals of O_K modulo the principal ones
+      - scope: T2/08-quadratic-fields
+        meaning: the ideal class group of a number field K, the nonzero fractional ideals of O_K modulo the principal ones
   - latex: 'l(.)'
     meaning: the dimension l(D) of the Riemann-Roch space L(D)
     concept: riemann-roch-space
@@ -9819,6 +9841,9 @@ symbols:
     meaning: the product of the variables x_i with i in the set S
     concept: reed-muller-code
     volume: D5
+    local:
+      - scope: C6/09-sparse-representations
+        meaning: the entries of the vector x with the indices in the set S
   - latex: 'Q_S(b)'
     meaning: the subcube of F_2^m through b in which the coordinates in S are free
     concept: majority-logic-decoding
@@ -10750,6 +10775,31 @@ symbols:
   - latex: 'q^*'
     meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
     volume: T2
+  # T2 Algebraic Number Theory, Chapter 8
+  - latex: '\operatorname{Cl}^+(.)'
+    meaning: the narrow class group of a quadratic field K, the nonzero fractional ideals modulo the principal ideals with a generator of positive norm
+    concept: narrow-class-group
+    volume: T2
+  - latex: '[\mathfrak{a}]^+'
+    meaning: the narrow class of a fractional ideal of a quadratic field
+    concept: narrow-class-group
+    volume: T2
+  - latex: 'h^+(.)'
+    meaning: the order of the narrow class group of the quadratic field with discriminant d
+    concept: narrow-class-group
+    volume: T2
+  # C6 Signal Processing, Chapter 9
+  - latex: '\operatorname{spark}(.)'
+    meaning: the smallest number of linearly dependent columns of a matrix
+    concept: spark-of-matrix
+    volume: C6
+  - latex: 'A_S'
+    meaning: the matrix of the columns of A with the indices in the set S
+    volume: C6
+  - latex: '\operatorname{supp} x'
+    meaning: the set of the indices where a vector x is not 0
+    concept: sparse-vector
+    volume: C6
   # T2 Algebraic Number Theory, Chapter 5
   - latex: '\operatorname{covol}(.)'
     meaning: the covolume of a lattice $\Lambda$, the volume of a cell

@@ -1,7 +1,7 @@
 ---
 title: Phép thế
 source: content/F7-type-theory/01-untyped-lambda/03-ulc-substitution.md
-source_hash: "a50aa24e"
+source_hash: "0e875282"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,6 +103,9 @@ Bây giờ quy nạp theo kích thước của $M$.
 Nếu $M = x$, cả hai vế là $N[y := L]$. Nếu $M = y$, vế trái là $y[y := L] = L$, vì $y \neq x$, và vế phải là $L[x := N[y := L]] = L$, theo sự kiện thứ nhất, vì $x \notin \operatorname{FV}(L)$. Nếu $M$ là một biến khác $z$, cả hai vế là $z$. Nếu $M = P Q$, cả hai vế tách ra theo điều kiện 2, và giả thiết quy nạp cho $P$ và cho $Q$ cho kết quả. Nếu $M = \lambda z.P$, thì $z$ không tự do trong $N$, $L$ hay $N[y := L]$, nên @eq:ulc-under-lambda đưa cả hai phép thế ở mỗi vế vào trong $\lambda$:
 $$ (\lambda z.P)[x := N][y := L] = \lambda z.P[x := N][y := L] = \lambda z.P[y := L][x := N[y := L]], $$
 theo giả thiết quy nạp cho $P$ và điều kiện 3 của @def:ulc-alpha, và vế phải là $(\lambda z.P)[y := L][x := N[y := L]]$.
+:::
+
+::: lean thm:ulc-substitution-lemma
 :::
 
 Không thể bỏ điều kiện $x \notin \operatorname{FV}(L)$ (@exr:ulc-substitution-lemma-fails). Phép thử `TestSubstitutionLemma` của gói kiểm tra @eq:ulc-substitution-lemma trên mọi hạng thức $M$ có kích thước tới $5$ với các biến tự do trong số $x$, $y$ và $z$, với ba cách chọn $N$ và hai cách chọn $L$.
