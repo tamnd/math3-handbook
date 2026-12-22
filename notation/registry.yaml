@@ -423,6 +423,8 @@ symbols:
         meaning: the complexity C_M(x) for a machine M, or the stage-s approximation C_s(x) from above
       - scope: A8/09-young-tableaux
         meaning: the column group C_t of a tableau t, the permutations that keep each column of t as a set
+      - scope: A9
+        meaning: the root system of rank n of sp(2n)
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -8896,10 +8898,6 @@ symbols:
     volume: A9
   - latex: 'G_2'
     meaning: the root system of rank 2 with twelve roots
-    concept: root-system
-    volume: A9
-  - latex: 'C_n'
-    meaning: the root system of rank n of sp(2n)
     concept: root-system
     volume: A9
   # C8 Classical Mechanics, Chapter 2
