@@ -27,10 +27,10 @@ def tower(c):
         c.label((-1.75, y), ring, pos="center", size="footnotesize")
         c.point((0, y), elem, pos="right", color=COL, size="footnotesize", r=2.2)
     for lo, hi in ((0.0, 0.7), (0.7, 1.4)):
-        c.arrow((0, hi - 0.08), (0, lo + 0.1), color=COL, width=0.7)
-        c.arrow((-1.75, hi - 0.17), (-1.75, lo + 0.17), color="ink", width=0.7)
+        c.arrow((0, hi - 0.08), (0, lo + 0.21), color=COL, width=0.7)
+        c.arrow((-1.75, hi - 0.17), (-1.75, lo + 0.19), color="ink", width=0.7)
     for x, d in ((0, 0.08), (-1.75, 0.17)):
         ink = COL if x == 0 else "ink"
         c.arrow((x, 2.55 - d), (x, 2.12), color=ink, width=0.7)
         c.label((x, 1.97), r"\vdots", pos="center", size="footnotesize", color=ink)
-        c.arrow((x, 1.8), (x, 1.4 + d + 0.02), color=ink, width=0.7)
+        c.arrow((x, 1.8), (x, 1.4 + (0.21 if x == 0 else 0.19)), color=ink, width=0.7)
