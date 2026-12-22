@@ -17,7 +17,7 @@ $$ d(p, c(t))^2 \le (1 - t) \, d(p, c(0))^2 + t \, d(p, c(1))^2 - t(1 - t) L^2 .
 ::: proof
 Với phần 1, đặt $h(t) = d(p, c(t))^2 - L^2 t^2$. Theo phần 1 của @prop:chad-convex, $h'' \ge 2L^2 - 2L^2 = 0$. Vậy $h(t) \le (1 - t)h(0) + t h(1)$, và đây là điều cần chứng minh. Trong mặt phẳng, $h'' = 0$, và dấu bằng xảy ra.
 
-Với phần 2, nếu $a$ và $b$ nằm trên một cạnh, thì hai khoảng cách bằng nhau. Nếu không, cho $a$ nằm trên $xy$ và $b$ nằm trên $xz$, tại phần $t$ của đoạn đường từ $x$ đến $z$. Trước hết lấy $p = z$ và cạnh $xy$ trong 1. Trong mặt phẳng, dấu bằng xảy ra với cùng các số ở vế phải, nên $d(z, a) \le |\bar{z} - \bar{a}|$. Bây giờ lấy $p = a$ và cạnh $xz$:
+Với phần 2, nếu $a$ và $b$ nằm trên một cạnh, thì hai khoảng cách bằng nhau. Nếu không, cho $a$ nằm trên $xy$ và $b$ nằm trên $xz$, ở vị trí ứng với phần $t$ của đoạn đường từ $x$ đến $z$. Trước hết lấy $p = z$ và cạnh $xy$ trong phần 1. Trong mặt phẳng, dấu bằng xảy ra với cùng các số ở vế phải, nên $d(z, a) \le |\bar{z} - \bar{a}|$. Bây giờ lấy $p = a$ và cạnh $xz$:
 $$ d(a, b)^2 \le (1 - t) \, d(a, x)^2 + t \, d(a, z)^2 - t(1 - t) \, d(x, z)^2 . $$
 Ở đây $d(a, x) = |\bar{a} - \bar{x}|$ và $d(a, z) \le |\bar{a} - \bar{z}|$. Vậy vế phải không lớn hơn $|\bar{a} - \bar{b}|^2$.
 :::
@@ -46,10 +46,10 @@ Trừ đi $(1 - t) d(x, q)^2$, chia cho $t$, rồi cho $t \to 0$. Đây là @eq:
 Để chứng minh tính liên tục, cho $x_i \to x$ và $q_i = \pi_C(x_i)$. Khi đó $d(x_i, q_i) \le d(x_i, q)$, nên dãy $q_i$ bị chặn. Giới hạn $q'$ của một dãy con hội tụ nằm trong $C$ và thỏa mãn $d(x, q') \le d(x, q)$, nên $q' = q$. Do đó $q_i \to q$.
 :::
 
-Trên mặt cầu, tính duy nhất không đúng: mỗi điểm của xích đạo là một điểm gần nhất với cực bắc. Trong $H$, @exr:chad-projection cho thấy nhiều hơn: ánh xạ $\pi_C$ không làm tăng khoảng cách.
+Trên mặt cầu, tính duy nhất không đúng: mỗi điểm của xích đạo là một điểm gần nhất với cực bắc. Trong $H$, @exr:chad-projection cho một kết quả mạnh hơn: ánh xạ $\pi_C$ không làm tăng khoảng cách.
 
 ::: check chk:chad-thin
-1. Chứng minh của phần 2 trong @thm:chad-cat0 dùng phát biểu 1 hai lần ở đâu?
+1. Chứng minh của phần 2 trong @thm:chad-cat0 dùng phát biểu 1 hai lần, ở những chỗ nào?
 2. Những tam giác nào của $\mathbb{R}^n$ có dấu bằng trong phần 2 của @thm:chad-cat0?
 3. Cho $C$ là ảnh của một đường trắc địa của $\mathbb{H}^2$. Góc tại $\pi_C(x)$ giữa $C$ và đường trắc địa đến $x \notin C$ là bao nhiêu?
 :::

@@ -11,11 +11,11 @@ reviewed_by: ""
 ::: answer chk:chad-opening
 1. Không. Theo @eq:chad-expand, đạo hàm của $\exp_p$ đơn ánh tại mỗi $v$, và các điểm liên hợp là các giá trị tới hạn của nó.
 2. Các đường $t \mapsto (t, t)$ và $t \mapsto (t, -t)$, cả hai tại $t = \frac{1}{2}$, vì $(\frac{1}{2}, -\frac{1}{2})$ và $(\frac{1}{2}, \frac{1}{2})$ là cùng một điểm.
-3. Phần đầu tiên. Ở nơi $K > 0$, các trường Jacobi có thể lại gần nhau, nên có thể có các điểm liên hợp. Chẳng hạn, xích đạo ngoài là một đường trắc địa với $K > 0$ và $K$ là hằng, và nó có các điểm liên hợp.
+3. Phần đầu tiên. Ở nơi $K > 0$, các trường Jacobi có thể lại gần nhau, nên có thể có các điểm liên hợp. Chẳng hạn, xích đạo ngoài là một đường trắc địa mà dọc theo nó $K$ là hằng và $K > 0$, và nó có các điểm liên hợp.
 :::
 
 ::: answer chk:chad-theorem
-1. Việc $M$ đầy đủ: $\exp_p$ xác định trên cả $T_pM$, và các đường thẳng qua $0$ chạy với mọi thời gian, nên $\hat{g}$ đầy đủ. Việc $K \le 0$: chỉ dùng cho @eq:chad-expand, để $\exp_p$ là một vi phôi địa phương.
+1. Việc $M$ đầy đủ: $\exp_p$ xác định trên cả $T_pM$, và các đường thẳng qua $0$ xác định với mọi thời gian, nên $\hat{g}$ đầy đủ. Việc $K \le 0$: chỉ dùng cho @eq:chad-expand, để $\exp_p$ là một vi phôi địa phương.
 2. Không. Nó đơn liên, nên nó sẽ vi phôi với $\mathbb{R}^3$. Nhưng $H_2(S^2 \times \mathbb{R}) \cong \mathbb{Z}$.
 3. Một đa tạp liên thông và đầy đủ có số chiều $1$ được phủ bởi $\mathbb{R}$. Vậy nó đẳng cự với $\mathbb{R}$ hoặc với một đường tròn.
 :::
@@ -144,15 +144,15 @@ Vậy $(u' \sinh t - u \cosh t)' = (u'' - u) \sinh t \ge 0$, và hàm này bằn
 
 *So sánh.* Cho $\iota \colon T_zH \to T_o\mathbb{H}^n$ là một phép đẳng cự tuyến tính, và $\Psi = \exp_o \circ \iota \circ \exp_z^{-1} \colon H \to \mathbb{H}^n$. Theo bổ đề Gauss, $\Psi$ bảo toàn độ dài của các vectơ xuyên tâm và biến các vectơ trực giao với chúng thành các vectơ trực giao. Theo ước lượng trên, nó không làm tăng độ dài của các vectơ loại thứ hai, vì trong $\mathbb{H}^n$ dấu bằng xảy ra. Vậy $\Psi$ không làm tăng độ dài của các đường cong, và $d(x, y) \ge d(\Psi(x), \Psi(y))$. Các điểm $o, \Psi(x), \Psi(y)$ tạo thành một tam giác có các cạnh $a, b$ và góc $\gamma$. Cạnh thứ ba của nó được cho bởi @eq:chad-law, và $\cosh$ là hàm tăng.
 
-2. Với $h = 0$, khẳng định đúng. Cho $q$ là điểm của đoạn gần $p$ nhất, với $h = d(p, q) > 0$. Cho $x$ là một trong hai đầu mút, được chọn sao cho góc $\varphi$ tại $p$ giữa $q$ và $x$ ít nhất là $\frac{\theta}{2}$. Ta chọn được như vậy, vì hai góc có tổng ít nhất là $\theta$. Nếu chính $q$ là một đầu mút, thì lấy đầu mút kia. Vậy $x \ne q$, và theo biến phân bậc nhất, góc tại $q$ giữa $p$ và $x$ ít nhất là $\frac{\pi}{2}$. Đặt $e = d(q, x)$. Theo phần 1 tại $q$ và tại $p$,
+2. Với $h = 0$, khẳng định đúng. Cho $q$ là điểm gần $p$ nhất của đoạn trắc địa đó, với $h = d(p, q) > 0$. Cho $x$ là một trong hai đầu mút, được chọn sao cho góc $\varphi$ tại $p$ giữa $q$ và $x$ ít nhất là $\frac{\theta}{2}$. Ta chọn được như vậy, vì hai góc có tổng ít nhất là $\theta$. Nếu chính $q$ là một đầu mút, thì lấy đầu mút kia. Vậy $x \ne q$, và theo biến phân bậc nhất, góc tại $q$ giữa $p$ và $x$ ít nhất là $\frac{\pi}{2}$. Đặt $e = d(q, x)$. Theo phần 1 tại $q$ và tại $p$,
 $$ \cosh s \ge \cosh h \cosh e, \qquad \cosh e \ge \cosh h \cosh s - \sinh h \sinh s \cos \varphi . $$
 Thay bất đẳng thức thứ hai vào bất đẳng thức thứ nhất. Với $\cosh^2 h - 1 = \sinh^2 h$, điều này cho $\cosh h \sinh h \sinh s \cos \varphi \ge \sinh^2 h \cosh s$. Vậy $\cos \frac{\theta}{2} \ge \cos \varphi \ge \tanh h \coth s \ge \tanh h$.
 
-3. *Sự tồn tại.* Cho $p \in H$, và cho $\sigma$ và $\rho$ là các tia từ $p$ trong $\xi$ và $\eta$. Góc $\theta$ giữa chúng là dương. Nếu $\theta = \pi$, thì hai tia tạo thành một đường trắc địa. Nếu không, đặt $h_0 = \operatorname{artanh} \cos \frac{\theta}{2}$, và cho $c_s$ là đường trắc địa có tốc độ đơn vị qua $\rho(s)$ và $\sigma(s)$ theo hướng này, với $c_s(0)$ là điểm giữa chúng gần $p$ nhất. Theo phần 2, $d(p, c_s(0)) \le h_0$. Các vectơ đơn vị $c_s'(0)$ nằm trong một tập compact, nên $c_s'(0) \to c'(0)$ với một dãy các giá trị $s \to \infty$, trong đó $c$ là một đường trắc địa. Cho $\sigma(s) = c_s(b_s)$. Khi đó $|b_s - s| \le h_0$. Xét các đường trắc địa từ $p$ đến $\sigma(s)$ và từ $c_s(0)$ đến $\sigma(s)$, cả hai có tham số trong $[0, 1]$. Chúng cách nhau một khoảng không quá $h_0$ theo tính lồi. Vậy với một $t \ge 0$ cố định và $s$ lớn,
+3. *Sự tồn tại.* Cho $p \in H$, và cho $\sigma$ và $\rho$ là các tia từ $p$ trong $\xi$ và $\eta$. Góc $\theta$ giữa chúng là dương. Nếu $\theta = \pi$, thì hai tia tạo thành một đường trắc địa. Nếu không, đặt $h_0 = \operatorname{artanh} \cos \frac{\theta}{2}$, và cho $c_s$ là đường trắc địa có tốc độ đơn vị qua $\rho(s)$ và $\sigma(s)$ theo hướng này, với $c_s(0)$ là điểm giữa chúng gần $p$ nhất. Theo phần 2, $d(p, c_s(0)) \le h_0$. Các vectơ đơn vị $c_s'(0)$ nằm trong một tập compact, nên $c_s'(0) \to c'(0)$ với một dãy các giá trị $s \to \infty$, trong đó $c$ là một đường trắc địa. Cho $\sigma(s) = c_s(b_s)$. Khi đó $|b_s - s| \le h_0$. Xét các đường trắc địa từ $p$ đến $\sigma(s)$ và từ $c_s(0)$ đến $\sigma(s)$, cả hai có tham số trong $[0, 1]$. Theo tính lồi, chúng cách nhau một khoảng không quá $h_0$. Vậy với một $t \ge 0$ cố định và $s$ lớn,
 $$ d(c_s(t), \sigma(t)) \le h_0 + t \Big| 1 - \frac{s}{b_s} \Big| \le h_0 + \frac{t h_0}{b_s} . $$
 Khi $s \to \infty$, ta được $d(c(t), \sigma(t)) \le h_0$. Vậy $c$ tiến đến $\xi$ khi $t \to \infty$. Theo cùng cách đó, nó tiến đến $\eta$ khi $t \to -\infty$.
 
-*Tính duy nhất.* Cho $c$ và $c'$ là hai đường trắc địa như vậy. Khi đó $d(c(t), c'(t))$ bị chặn trên $\mathbb{R}$. Theo @lem:chad-flat-strip, chúng trùng nhau, sai khác một phép dời, hoặc chúng bao một dải phẳng. Trường hợp thứ hai không thể xảy ra khi $K \le -1$.
+*Tính duy nhất.* Cho $c$ và $c'$ là hai đường trắc địa như vậy. Khi đó $d(c(t), c'(t))$ bị chặn trên $\mathbb{R}$. Theo @lem:chad-flat-strip, chúng trùng nhau, sai khác một phép dời tham số, hoặc chúng bao một dải phẳng. Trường hợp thứ hai không thể xảy ra khi $K \le -1$.
 :::
 
 ::: solution exr:chad-byers

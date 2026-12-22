@@ -9,7 +9,7 @@ reviewed_by: ""
 Mặt xuyến có nhóm cơ bản $\mathbb{Z}^2$, và nó có một mêtric phẳng. Một đa tạp compact có nhóm cơ bản $\mathbb{Z}^2$, hoặc một nhóm lớn hơn chứa nó, có thể có một mêtric với $K < 0$ không?
 
 ::: theorem thm:chad-preissmann (Preissmann)
-Cho $M$ là một đa tạp liên thông compact với $K < 0$. Khi đó mỗi nhóm con abel có nhiều hơn một phần tử của $\pi_1(M)$ là cyclic vô hạn.
+Cho $M$ là một đa tạp liên thông compact với $K < 0$. Khi đó mỗi nhóm con abel của $\pi_1(M)$ có nhiều hơn một phần tử đều là nhóm cyclic vô hạn.
 :::
 
 Đây là **định lý Preissmann**. *Ý tưởng:* một phần tử $\beta$ giao hoán với $\alpha$ thì biến trục của $\alpha$ thành chính nó. Chỉ có một trục như vậy, nên cả nhóm tác động lên một đường.
@@ -28,7 +28,7 @@ Trong @fig:chad-preissmann có hai phần tử không giao hoán với nhau.
 Hai phép biến đổi phủ $a$ và $b$ của $\mathbb{H}^2$ cho mặt có giống $2$. Trục của $a$ là $c$, và trục của $bab^{-1}$ là $b(c)$. Ánh xạ $b$ biến điểm $y$ của $c$ thành điểm $by$ của $b(c)$. Nếu $a$ và $b$ giao hoán với nhau, thì cả hai đường đều là trục của $a$. Các đường $c$ và $b(c)$ khác nhau, nên $ab \ne ba$.
 :::
 
-::: corollary cor:chad-products (Các mặt xuyến và các tích)
+::: corollary cor:chad-products (Các xuyến và các tích)
 Các đa tạp sau đây không có mêtric nào với $K < 0$:
 
 1. xuyến $T^n$ với $n \ge 2$;

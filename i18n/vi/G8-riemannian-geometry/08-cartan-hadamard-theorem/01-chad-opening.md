@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho $M$ là một đa tạp đầy đủ trong đó mọi độ cong thiết diện đều không lớn hơn $0$. Ta viết điều này là $K \le 0$. Với $n = 1$ thì không có độ cong thiết diện nào, và điều kiện này là rỗng.
+Cho $M$ là một đa tạp đầy đủ trong đó mọi độ cong thiết diện đều không lớn hơn $0$. Ta viết điều này là $K \le 0$. Với $n = 1$ thì không có độ cong thiết diện nào, và điều kiện này luôn thỏa mãn.
 
 ## Độ cong cho ta điều gì
 
@@ -18,7 +18,7 @@ Trong mặt phẳng, dấu bằng xảy ra. Vậy các đường trắc địa g
 
 Trên xuyến phẳng $\mathbb{R}^2/\mathbb{Z}^2$ ta có $K = 0$. Các đường trắc địa $t \mapsto (t, 0)$ và $t \mapsto (0, t)$ từ $p = (0, 0)$ tách ra theo một góc vuông, và chúng gặp lại nhau tại $p$ ở thời điểm $1$. Độ cong không uốn chúng. Chúng gặp nhau vì các điểm $(1, 0)$ và $(0, 1)$ của mặt phẳng là cùng một điểm của mặt xuyến.
 
-Mặt hyperboloid $x^2 + y^2 - z^2 = 1$ thì đơn giản hơn. Nó có $K < 0$. Hai nửa của đường tròn hẹp nhất $z = 0$ là các đường trắc địa từ $(1, 0, 0)$, và chúng gặp nhau tại $(-1, 0, 0)$. Cùng với nhau, chúng đi một vòng quanh mặt, và không có đồng luân nào trong mặt đưa nửa này đến nửa kia với hai đầu cố định.
+Mặt hyperboloid $x^2 + y^2 - z^2 = 1$ thì đơn giản hơn. Nó có $K < 0$. Hai nửa của đường tròn hẹp nhất $z = 0$ là các đường trắc địa từ $(1, 0, 0)$, và chúng gặp nhau tại $(-1, 0, 0)$. Hợp lại, chúng đi một vòng quanh mặt, và không có đồng luân nào trong mặt đưa nửa này đến nửa kia với hai đầu cố định.
 
 Trong cả hai trường hợp, các đường trắc địa gặp nhau trong $M$, nhưng các nâng của chúng lên phủ phổ dụng thì không. Không gian tiếp xúc $T_pM$ vẫn phân biệt các vectơ $v \ne w$, ngay cả khi $\exp_p v = \exp_p w$. Mục tiếp theo cho thấy rằng $T_pM$ với mêtric thích hợp *chính là* phủ phổ dụng.
 

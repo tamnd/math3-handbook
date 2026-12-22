@@ -10,7 +10,7 @@ reviewed_by: ""
 Một **đa tạp Hadamard** là một đa tạp Riemann đầy đủ, liên thông và đơn liên với $K \le 0$.
 :::
 
-Trong chương này, $H$ là một đa tạp Hadamard có số chiều $n \ge 1$. Các ví dụ là $\mathbb{R}^n$, $\mathbb{H}^n$, các tích của chúng (@exr:chad-product), và phủ phổ dụng của mỗi $M$ đầy đủ, liên thông với $K \le 0$. Theo @thm:chad-cartan-hadamard, giữa hai điểm bất kỳ có đúng một đường trắc địa $[0, 1] \to H$, và $d(p, \exp_p v) = |v|$. Ta gọi nó là *đường trắc địa từ $x$ đến $y$*. Với $x = y$, nó là hằng. Ánh xạ $(x, v) \mapsto (x, \exp_x v)$ từ $TH$ đến $H \times H$ là song ánh, và đạo hàm của nó khả nghịch. Vậy $\exp_x^{-1}(y)$ phụ thuộc trơn vào $x$ và $y$.
+Trong chương này, $H$ là một đa tạp Hadamard có số chiều $n \ge 1$. Các ví dụ là $\mathbb{R}^n$, $\mathbb{H}^n$, các tích của chúng (@exr:chad-product), và phủ phổ dụng của mỗi $M$ đầy đủ, liên thông với $K \le 0$. Theo @thm:chad-cartan-hadamard, giữa hai điểm bất kỳ có đúng một đường trắc địa $[0, 1] \to H$, và $d(p, \exp_p v) = |v|$. Ta gọi đường này là *đường trắc địa từ $x$ đến $y$*. Với $x = y$, nó là hằng. Ánh xạ $(x, v) \mapsto (x, \exp_x v)$ từ $TH$ đến $H \times H$ là song ánh, và đạo hàm của nó khả nghịch. Vậy $\exp_x^{-1}(y)$ phụ thuộc trơn vào $x$ và $y$.
 
 ::: definition def:chad-convex-function (Tập lồi và hàm lồi)
 Một tập con $C \subseteq H$ là lồi nếu nó chứa đường trắc địa giữa hai điểm bất kỳ của nó. Một hàm $f \colon C \to \mathbb{R}$ trên một tập lồi là một **hàm lồi trắc địa** nếu $f \circ c \colon [0, 1] \to \mathbb{R}$ là lồi với mỗi đường trắc địa $c \colon [0, 1] \to C$.
@@ -43,7 +43,7 @@ Với phần 3, lấy $c_0 = p$ là hằng. Nếu $d(p, c(0)) \le r$ và $d(p, c
 Trong $\mathbb{R}^n$ ta có $\operatorname{Hess} f(w, w) = |w|^2$. Trong $\mathbb{H}^n$, gọi $\gamma$ là đường trắc địa có tốc độ đơn vị từ $p$ đến một điểm cách nó một khoảng $r$. Với $w \perp \gamma'$, trường Jacobi có $|J|$ tỉ lệ với $\sinh(rt)$ trên $[0, 1]$. Vậy $\operatorname{Hess} f$ có trị riêng $1$ theo hướng $\gamma'$, và trị riêng $r \coth r \ge 1$ trên phần bù của hướng này. Trên mặt cầu đơn vị, $\sin$ thay cho $\sinh$, và trị riêng $r \cot r$ nhỏ hơn $1$. Với $r > \frac{\pi}{2}$, nó âm (@exr:chad-sphere-square).
 :::
 
-Trong @fig:chad-convex có phát biểu 2 cho hai đường trắc địa của $\mathbb{H}^2$.
+Trong @fig:chad-convex, ta thấy phát biểu 2 với hai đường trắc địa của $\mathbb{H}^2$.
 
 ::: figure fig:chad-convex {fig=g8-chad-convex width=1.0}
 (a) Hai đường trắc địa $c_0$ và $c_1$ của $\mathbb{H}^2$ có tốc độ đơn vị và các đoạn giữa $c_0(s)$ và $c_1(s)$ với $s = -2, \dots, 2$. Chúng xuất phát cách nhau một khoảng $1$. (b) Khoảng cách $d(c_0(s), c_1(s))$, nét liền, và khoảng cách với cùng điều kiện ban đầu trong mặt phẳng, nét đứt. Cả hai hàm đều lồi. Tại $s = 2$, các giá trị là $1.333$ và $0.248$.

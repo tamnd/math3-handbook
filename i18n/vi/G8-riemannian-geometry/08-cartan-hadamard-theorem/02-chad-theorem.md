@@ -49,7 +49,7 @@ Xuyến phẳng $\mathbb{R}^n/\mathbb{Z}^n$ có $K = 0$, và $\exp_0$ là phép 
 (a) $\mathbb{H}^2$ trong mô hình đĩa, được cắt thành các hình bát giác có các góc $\frac{\pi}{4}$. (b) Một hình bát giác có các cạnh đối được dán với nhau là một mặt có giống $2$. Các vòng kín $a$ và $b$ trong (b) là các đường trắc địa đóng có độ dài $3.057$ qua $p$. Các nâng của chúng từ $p$ trong (a) kết thúc tại hai điểm khác nhau $ap$ và $bp$, và vòng kín $a$ đi hai lần thì kết thúc tại $a^2p$.
 :::
 
-Định lý không nói rằng nhóm cơ bản xác định $M$. Nó nói rằng ngoài nhóm này không còn gì khác của tôpô: $M$ là $\mathbb{R}^n$ theo modulo một nhóm tác động tự do. G10 định nghĩa các nhóm đồng luân bậc cao. Một phủ không làm chúng thay đổi, nên với $M$ có $K \le 0$, mọi nhóm này đều tầm thường.
+Định lý không nói rằng nhóm cơ bản xác định $M$. Nó nói rằng ngoài nhóm này, tôpô không còn gì khác: $M$ là thương của $\mathbb{R}^n$ theo một nhóm tác động tự do. G10 định nghĩa các nhóm đồng luân bậc cao. Một phủ không làm chúng thay đổi, nên với $M$ có $K \le 0$, mọi nhóm này đều tầm thường.
 
 ::: check chk:chad-theorem
 1. Chứng minh dùng việc $M$ đầy đủ ở đâu, và dùng việc $K \le 0$ ở đâu?

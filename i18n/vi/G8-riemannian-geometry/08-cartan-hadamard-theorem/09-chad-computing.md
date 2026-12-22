@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong $\mathbb{H}^2$, mọi khoảng cách đều có công thức dạng đóng. Ta dùng mặt hyperboloid với dạng $\langle p, q \rangle_L = p_1 q_1 + p_2 q_2 - p_3 q_3$ và $\cosh d(p, q) = -\langle p, q \rangle_L$ (@ex:rmet-hyperbolic-distance). Với các điểm gần nhau, công thức này mất mọi chữ số, vì $\cosh d - 1 \approx \frac{1}{2} d^2$. Dạng của hiệu thì tốt hơn: $\langle p - q, p - q \rangle_L = 2 \cosh d - 2 = 4 \sinh^2 \frac{d}{2}$.
+Trong $\mathbb{H}^2$, mọi khoảng cách đều có công thức dạng đóng. Ta dùng mặt hyperboloid với dạng $\langle p, q \rangle_L = p_1 q_1 + p_2 q_2 - p_3 q_3$ và $\cosh d(p, q) = -\langle p, q \rangle_L$ (@ex:rmet-hyperbolic-distance). Với các điểm gần nhau, công thức này làm mất mọi chữ số có nghĩa, vì $\cosh d - 1 \approx \frac{1}{2} d^2$. Dạng của hiệu thì tốt hơn: $\langle p - q, p - q \rangle_L = 2 \cosh d - 2 = 4 \sinh^2 \frac{d}{2}$.
 
 ## Tam giác
 
@@ -43,11 +43,11 @@ func Angles(f func(float64) float64, a, b, c float64) [3]float64 {
 }
 ```
 
-Với $a = b = 1$ và $\gamma = 60°$, chương trình cho $c = 1.11633$. Một phép thử lấy $1000$ bộ ba điểm ngẫu nhiên, bỏ qua $16$ bộ gần như nằm trên một đường trắc địa, và lấy mười dây cung trong mỗi tam giác còn lại. Nó kiểm tra rằng không góc nào và không dây cung nào lớn hơn trong tam giác so sánh.
+Với $a = b = 1$ và $\gamma = 60°$, chương trình cho $c = 1.11633$. Một phép thử lấy $1000$ bộ ba điểm ngẫu nhiên, bỏ qua $16$ bộ gần như nằm trên một đường trắc địa, và lấy mười dây cung trong mỗi tam giác còn lại. Nó kiểm tra rằng không góc nào và không dây cung nào lớn hơn góc hoặc dây cung tương ứng trong tam giác so sánh.
 
 ## Tâm của một tập hữu hạn
 
-Tâm trong @prop:chad-ball là điểm mà tại đó khoảng cách lớn nhất là nhỏ nhất. Hàm $F$ không trơn, nhưng một quy tắc đơn giản hội tụ: đi về phía một điểm xa nhất, với các bước ngày càng nhỏ.
+Tâm trong @prop:chad-ball là điểm mà tại đó khoảng cách lớn nhất là nhỏ nhất. Hàm $F$ không trơn, nhưng một quy tắc đơn giản vẫn hội tụ: đi về phía một điểm xa nhất, với các bước ngày càng nhỏ.
 
 ::: algorithm alg:chad-centre (Quy tắc điểm xa nhất)
 Đầu vào: một tập hữu hạn $A \subset H$ khác rỗng, một điểm $c_1 \in H$, và một sai số $\varepsilon > 0$.
@@ -105,7 +105,7 @@ Cho $c$ là tâm và $r > 0$ là bán kính. Với mỗi $a \in A$ có $d(c, a) 
 Vậy $0$ nằm trong bao lồi. Bao lồi này là một đoạn thẳng hoặc một đa giác có các đỉnh trong số các vectơ $u_a$. Một đa giác có thể được cắt thành các tam giác có cùng các đỉnh đó. Vậy $0$ là một tổ hợp của hai hoặc ba vectơ trong số đó với các hệ số dương. Một vectơ thì không đủ, vì $|u_a| = 1$. Cho $S$ là tập gồm hai hoặc ba điểm này. Với $z \ne c$, đặt $w = \exp_c^{-1}(z)$. Có một $a \in S$ với $\langle w, u_a \rangle \le 0$, và khi đó $d(z, a)^2 \ge d(z, c)^2 + r^2 > r^2$ theo @thm:chad-cosine. Vậy $c$ cũng là tâm của $S$, với cùng bán kính.
 :::
 
-Với hai điểm, tâm là trung điểm, tức là $p + q$ chia cho độ dài của nó. Tâm $x$ của ba điểm $p, q, s$ trên biên thỏa mãn $\langle x, p \rangle_L = \langle x, q \rangle_L = \langle x, s \rangle_L$. Vậy $x$ là một bội của vectơ trực giao với $p - q$ và $p - s$ đối với dạng $\langle , \rangle_L$. Hàm `Ball` của gói chương trình bắt đầu với một tập $S$ gồm một điểm của $A$. Trong mỗi vòng, nó thêm vào $S$ một điểm của $A$ xa tâm của $S$ nhất, rồi chỉ giữ lại hai hoặc ba điểm xác định hình cầu. Hình cầu cũ không chứa điểm mới, nên bán kính tăng trong mỗi vòng. Do đó không tập $S$ nào trở lại, và phương pháp dừng. Trong @exr:chad-hundred-centres, bạn so sánh phương pháp này với @alg:chad-centre.
+Với hai điểm, tâm là trung điểm, tức là $p + q$ chia cho độ dài của nó. Tâm $x$ của ba điểm $p, q, s$ trên biên thỏa mãn $\langle x, p \rangle_L = \langle x, q \rangle_L = \langle x, s \rangle_L$. Vậy $x$ là một bội của vectơ trực giao với $p - q$ và $p - s$ đối với dạng $\langle , \rangle_L$. Hàm `Ball` của gói chương trình bắt đầu với một tập $S$ gồm một điểm của $A$. Trong mỗi vòng, nó thêm vào $S$ một điểm của $A$ xa tâm của $S$ nhất, rồi chỉ giữ lại hai hoặc ba điểm xác định hình cầu. Hình cầu cũ không chứa điểm mới, nên bán kính tăng trong mỗi vòng. Do đó không tập $S$ nào lặp lại, và phương pháp dừng. Trong @exr:chad-hundred-centres, bạn so sánh phương pháp này với @alg:chad-centre.
 
 ::: check chk:chad-computing
 1. Điều gì xảy ra với $\gamma$ trong @eq:chad-tangent nếu $c$ tiến đến $a + b$?

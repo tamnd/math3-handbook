@@ -55,7 +55,7 @@ Trong mô hình quả cầu của $\mathbb{H}^n$, mỗi tia $c$ hội tụ trong
 ::: proof
 Các tia từ tâm $0$ của quả cầu là $\sigma(t) = \tanh(\frac{t}{2}) u$ với $|u| = 1$, và chúng tiến đến $u$. Cho $c$ là một tia và $\sigma$ là tia từ $0$ tiệm cận với nó, với $d(\sigma(t), c(t)) \le D$. Theo @ex:rmet-hyperbolic-distance,
 $$ 2|\sigma(t) - c(t)|^2 = (\cosh d(\sigma(t), c(t)) - 1)(1 - |\sigma(t)|^2)(1 - |c(t)|^2) \le \cosh(D) \, (1 - |\sigma(t)|^2) \to 0 . $$
-Vậy $c(t) \to u$. Hai tia tiệm cận với nhau khi và chỉ khi chúng có cùng $\sigma$, tức là cùng $u$. Với điểm gốc $0$, ánh xạ $c(\infty) \mapsto u$ là ánh xạ đồng nhất của $S^{n-1}$, sai khác nhân tử giữa mêtric tại $0$ và mêtric của $\mathbb{R}^n$. Vậy nó là một phép đồng phôi.
+Vậy $c(t) \to u$. Hai tia tiệm cận với nhau khi và chỉ khi chúng có cùng $\sigma$, tức là cùng $u$. Với điểm gốc $0$, ánh xạ $c(\infty) \mapsto u$ là ánh xạ đồng nhất của $S^{n-1}$, sai khác một nhân tử giữa mêtric tại $0$ và mêtric của $\mathbb{R}^n$. Vậy nó là một phép đồng phôi.
 :::
 
 Tác động ở vô cực phân biệt các phép đẳng cự của @ex:chad-plane-isometries. Trong nửa mặt phẳng, các điểm ở vô cực là $\mathbb{R} \cup \{\infty\}$. Ánh xạ $z \mapsto 4z$ cố định hai điểm trong số đó, $0$ và $\infty$, còn $z \mapsto z + 1$ chỉ cố định $\infty$. Ánh xạ $z \mapsto -1/z$ không cố định điểm nào. Nếu độ cong không lớn hơn $-1$, thì hai điểm khác nhau ở vô cực là hai đầu của đúng một đường trắc địa (@exr:chad-join). Trong mặt phẳng, chỉ các hướng ngược nhau là hai đầu của một đường trắc địa, và khi đó là của vô số đường.

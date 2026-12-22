@@ -44,7 +44,7 @@ Cho $M$ đầy đủ và liên thông với $K \le 0$. Mỗi phần tử của $
 :::
 
 ::: proof
-Nhóm $\pi_1(M)$ tác động lên phủ phổ dụng, vốn là một đa tạp Hadamard, bằng các phép biến đổi phủ, và chúng là các phép đẳng cự. Một phần tử có cấp hữu hạn sinh ra một nhóm hữu hạn. Nhóm này có một điểm bất động theo @thm:chad-cartan-fixed-point. Nhưng một phép biến đổi phủ có một điểm bất động là ánh xạ đồng nhất.
+Nhóm $\pi_1(M)$ tác động lên phủ phổ dụng, vốn là một đa tạp Hadamard, bằng các phép biến đổi phủ, và chúng là các phép đẳng cự. Một phần tử có cấp hữu hạn sinh ra một nhóm hữu hạn. Nhóm này có một điểm bất động theo @thm:chad-cartan-fixed-point. Nhưng một phép biến đổi phủ có một điểm bất động thì phải là ánh xạ đồng nhất.
 :::
 
 ::: example ex:chad-compact-subgroups (Các nhóm ma trận compact)

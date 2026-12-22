@@ -40,20 +40,20 @@ Với $\varphi(z) = z + 1$, ta được $\sinh \frac{\delta(z)}{2} = \frac{1}{2y
 Phép đẳng cự $\varphi(z) = -1/z$ có điểm bất động $i$, nên nó không có trục.
 :::
 
-Bên cạnh trục, độ dời lớn hơn, như trong @fig:chad-axis.
+Ở ngoài trục, độ dời lớn hơn, như trong @fig:chad-axis.
 
 ::: figure fig:chad-axis {fig=g8-chad-axis width=0.8}
 Một phép đẳng cự có trục của $\mathbb{H}^2$ với $\ell = 0.9$. Nó dời các điểm $y$ của trục đi $0.9$, và dời điểm $x$ cách trục một khoảng $1$ đi $1.335$. Các điểm $\varphi^k(x)$ nằm trên một đường cong có khoảng cách không đổi đến trục, và đường cong này không phải là một đường trắc địa.
 :::
 
-Các thương của hai phép đầu tiên cho thấy cùng sự khác nhau đó. Mêtric $dr^2 + \cosh^2(r) \, d\theta^2$ trên $\mathbb{R} \times S^1$ có $K = -1$ và có đúng một đường trắc địa đóng, sai khác tham số, là đường tròn $r = 0$. Mêtric $dr^2 + e^{2r} d\theta^2$ có $K = -1$ và không có đường trắc địa đóng nào (@exr:chad-no-closed). Cả hai không gian đều đầy đủ và có nhóm cơ bản $\mathbb{Z}$, và không không gian nào compact.
+Các thương theo hai phép đầu tiên cũng cho thấy sự khác nhau đó. Mêtric $dr^2 + \cosh^2(r) \, d\theta^2$ trên $\mathbb{R} \times S^1$ có $K = -1$ và có đúng một đường trắc địa đóng, sai khác tham số, là đường tròn $r = 0$. Mêtric $dr^2 + e^{2r} d\theta^2$ có $K = -1$ và không có đường trắc địa đóng nào (@exr:chad-no-closed). Cả hai không gian đều đầy đủ và có nhóm cơ bản $\mathbb{Z}$, và cả hai đều không compact.
 
 ## Hai trục
 
 Một phép tịnh tiến của mặt phẳng có vô số trục, và chúng song song với nhau. Bổ đề tiếp theo cho thấy rằng các đường trắc địa song song buộc độ cong phải bằng $0$.
 
 ::: lemma lem:chad-flat-strip (Dải phẳng)
-Cho $c_0, c_1 \colon \mathbb{R} \to H$ là các đường trắc địa có tốc độ đơn vị sao cho $d(c_0(s), c_1(s))$ bị chặn với $s \in \mathbb{R}$. Khi đó, sau một phép dời của tham số của $c_1$, điểm $c_1(s)$ là điểm của $c_1(\mathbb{R})$ gần $c_0(s)$ nhất với mỗi $s$, và khoảng cách $a = d(c_0(s), c_1(s))$ là hằng. Nếu $a > 0$, thì có một ánh xạ $F \colon \mathbb{R} \times [0, a] \to H$ với $F(s, 0) = c_0(s)$, $F(s, a) = c_1(s)$ và
+Cho $c_0, c_1 \colon \mathbb{R} \to H$ là các đường trắc địa có tốc độ đơn vị sao cho $d(c_0(s), c_1(s))$ bị chặn với $s \in \mathbb{R}$. Khi đó, sau một phép dời tham số của $c_1$, điểm $c_1(s)$ là điểm của $c_1(\mathbb{R})$ gần $c_0(s)$ nhất với mỗi $s$, và khoảng cách $a = d(c_0(s), c_1(s))$ là hằng. Nếu $a > 0$, thì có một ánh xạ $F \colon \mathbb{R} \times [0, a] \to H$ với $F(s, 0) = c_0(s)$, $F(s, a) = c_1(s)$ và
 $$ d(F(u), F(v)) = |u - v| \qquad \text{với mọi } u, v \in \mathbb{R} \times [0, a] . $$ {#eq:chad-strip}
 Vậy ảnh là một dải phẳng được nhúng và hoàn toàn trắc địa.
 :::

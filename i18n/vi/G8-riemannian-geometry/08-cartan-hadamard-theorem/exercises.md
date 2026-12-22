@@ -28,11 +28,11 @@ Cho $p \in S^2$, $r = d(p, \cdot)$ và $f = \frac{1}{2} r^2$. Tìm các trị ri
 :::
 
 ::: exercise exr:chad-product {level=2}
-Chứng minh rằng tích của hai đa tạp Hadamard là một đa tạp Hadamard. Chứng minh rằng một mêtric tích có các nhân tử có số chiều dương không bao giờ có $K < 0$.
+Chứng minh rằng tích của hai đa tạp Hadamard là một đa tạp Hadamard. Chứng minh rằng một mêtric tích với các nhân tử có số chiều dương không bao giờ thỏa mãn $K < 0$.
 :::
 
 ::: exercise exr:chad-ideal {level=2}
-Cho $\alpha(a)$ là góc của tam giác trong $\mathbb{H}^2$ có ba cạnh $a$. Chứng minh rằng $\tan^2 \frac{\alpha(a)}{2} = \frac{1}{1 + 2\cosh a}$. Tìm các giới hạn của tổng các góc khi $a \to 0$ và $a \to \infty$, và giới hạn của diện tích khi $a \to \infty$.
+Cho $\alpha(a)$ là góc của tam giác trong $\mathbb{H}^2$ có cả ba cạnh bằng $a$. Chứng minh rằng $\tan^2 \frac{\alpha(a)}{2} = \frac{1}{1 + 2\cosh a}$. Tìm các giới hạn của tổng các góc khi $a \to 0$ và $a \to \infty$, và giới hạn của diện tích khi $a \to \infty$.
 :::
 
 ::: exercise exr:chad-no-closed {level=2}
@@ -66,11 +66,11 @@ Cho $H$ là một đa tạp Hadamard với $K \le -1$.
 
 1. Chứng minh rằng $\cosh c \ge \cosh a \cosh b - \sinh a \sinh b \cos \gamma$ với một tam giác như trong @thm:chad-cosine.
 2. Cho $\sigma$ và $\rho$ là các tia từ $p$ tạo với nhau góc $\theta > 0$. Chứng minh rằng với mỗi $s > 0$, khoảng cách $h$ từ $p$ đến đường trắc địa giữa $\sigma(s)$ và $\rho(s)$ thỏa mãn $\tanh h \le \cos \frac{\theta}{2}$.
-3. Cho $\xi, \eta \in H(\infty)$ khác nhau. Chứng minh rằng có một đường trắc địa $c \colon \mathbb{R} \to H$ có tốc độ đơn vị với $c(t) \to \xi$ khi $t \to \infty$ và $c(t) \to \eta$ khi $t \to -\infty$. Điều này có nghĩa là hai nửa của nó là các tia trong hai lớp này. Chứng minh rằng $c$ là duy nhất, sai khác một phép dời của tham số.
+3. Cho $\xi, \eta \in H(\infty)$ khác nhau. Chứng minh rằng có một đường trắc địa $c \colon \mathbb{R} \to H$ có tốc độ đơn vị với $c(t) \to \xi$ khi $t \to \infty$ và $c(t) \to \eta$ khi $t \to -\infty$. Điều này có nghĩa là hai nửa của nó là các tia trong hai lớp này. Chứng minh rằng $c$ là duy nhất, sai khác một phép dời tham số.
 :::
 
 ::: exercise exr:chad-byers {level=4 source=byers1970}
-Cho $M$ compact và liên thông với $K < 0$. Chứng minh rằng mỗi nhóm con giải được có nhiều hơn một phần tử của $\pi_1(M)$ là cyclic vô hạn.
+Cho $M$ compact và liên thông với $K < 0$. Chứng minh rằng mỗi nhóm con giải được của $\pi_1(M)$ có nhiều hơn một phần tử đều là nhóm cyclic vô hạn.
 :::
 
 ::: exercise exr:chad-milnor {level=4 source=milnor1968}
