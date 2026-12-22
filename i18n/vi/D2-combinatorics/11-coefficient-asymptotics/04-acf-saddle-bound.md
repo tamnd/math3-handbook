@@ -1,5 +1,5 @@
 ---
-title: Chặn điểm yên ngựa
+title: Cận điểm yên ngựa
 source: content/D2-combinatorics/11-coefficient-asymptotics/04-acf-saddle-bound.md
 source_hash: "ccb9333f"
 translator: agent
@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Chuỗi $e^z$ không có điểm kỳ dị nào, và các phương pháp của @sec:acf-poles không nói gì về $1/n!$. Dù vậy, một bất đẳng thức đơn giản vẫn cho các chặn tốt, với mọi chuỗi có các hệ số không âm và với mọi $n$.
 
-::: theorem thm:acf-saddle-bound (Chặn điểm yên ngựa)
+::: theorem thm:acf-saddle-bound (Cận điểm yên ngựa)
 Cho $a_n \ge 0$ với mọi $n$, và cho $A(r) = \sum a_k r^k$ hội tụ với $0 < r < R$. Khi đó với mỗi $n$ và mỗi $r$ thỏa mãn $0 < r < R$,
 $$ a_n \le \frac{A(r)}{r^n} . $$ {#eq:acf-saddle-bound}
 :::
@@ -24,7 +24,7 @@ Chặn đúng với mọi $r$, và chặn tốt nhất làm cực tiểu $A(r)/r
 $$ a(r) = n , \qquad\text{trong đó}\quad a(r) = \frac{r A'(r)}{A(r)} . $$ {#eq:acf-saddle-equation}
 
 ::: definition def:acf-saddle-point (Điểm yên ngựa)
-Cho $a_n \ge 0$, và cho $A$ có ít nhất hai hệ số khác không. [Điểm yên ngựa]{.idx} của $A(r)/r^n$ là nghiệm $r = r_n$ của @eq:acf-saddle-equation trong $(0, R)$, khi nghiệm này tồn tại. Chặn $a_n \le A(r_n)/r_n^n$ là **chặn điểm yên ngựa**.
+Cho $a_n \ge 0$, và cho $A$ có ít nhất hai hệ số khác không. [Điểm yên ngựa]{.idx} của $A(r)/r^n$ là nghiệm $r = r_n$ của @eq:acf-saddle-equation trong $(0, R)$, khi nghiệm này tồn tại. Chặn $a_n \le A(r_n)/r_n^n$ là **cận điểm yên ngựa**.
 :::
 
 Cái tên đến từ mặt phẳng phức, nơi $r_n$ là một điểm yên ngựa của $\lvert A(z) / z^n \rvert$: @sec:acf-saddle-point cho thấy mặt này. Nghiệm là duy nhất khi nó tồn tại. Viết $p_k = a_k r^k / A(r)$: các số này không âm và có tổng bằng 1, và $a(r) = \sum k \, p_k$ là trung bình của $k$ theo các trọng số này. Đạo hàm của nó thỏa mãn
@@ -39,7 +39,7 @@ Với $A(r) = e^r$, chặn nói rằng $1/n! \le e^r / r^n$ với mọi $r > 0$.
 Chặn $e^r / r^5$ cho $1/5! = 1/120$ như một hàm của $r$, trên thang logarit. Mỗi $r > 0$ cho một chặn trên, và chặn tốt nhất nằm tại điểm yên ngựa $r = 5$, được tô màu. Đường nét đứt là giá trị thật $1/120$.
 :::
 
-Chặn điểm yên ngựa không cần điểm kỳ dị, nên nó áp dụng được cho các hàm sinh mũ của những số đếm tăng nhanh.
+Cận điểm yên ngựa không cần điểm kỳ dị, nên nó áp dụng được cho các hàm sinh mũ của những số đếm tăng nhanh.
 
 ::: proposition prop:acf-bell-bound (Một chặn cho các số Bell)
 Cho $r_n$ là nghiệm dương của $r e^r = n$. Khi đó
@@ -75,7 +75,7 @@ Vế phải nhỏ nhất tại $t = \pi / \sqrt{6n}$, nơi cả hai số hạng 
 Chứng minh không dùng điểm yên ngựa chính xác của $P(r)/r^n$, mà dùng điểm yên ngựa của chặn đơn giản hơn $e^{\pi^2/(6t) + nt}$. Với $n = 100$ chặn là $e^{25.65} \approx 1.4 \cdot 10^{11}$, so với $p(100) = 190{,}569{,}292$. Số mũ là đúng: @sec:acf-partitions chỉ ra rằng $\log p(n) \sim \pi \sqrt{2n/3}$, nên chặn chỉ mất một thừa số tăng chậm hơn mọi $e^{\varepsilon \sqrt n}$.
 
 ::: check chk:acf-saddle-bound
-1. Tìm chặn điểm yên ngựa cho hệ số của $x^n$ trong $(1 + x)^{2n}$, và so sánh nó với $\binom{2n}{n}$ khi $n = 5$.
+1. Tìm cận điểm yên ngựa cho hệ số của $x^n$ trong $(1 + x)^{2n}$, và so sánh nó với $\binom{2n}{n}$ khi $n = 5$.
 2. Với $A(r) = 1/(1 - r)$, $a(r)$ và điểm yên ngựa là gì? Chặn cho kết quả gì?
 3. Tìm $r_n$ cho các số Bell với $n = 3$ tới hai chữ số, và chặn cho $B_3 = 5$.
 :::

@@ -1,12 +1,12 @@
 ---
 title: "Nghiệm cơ bản"
 source: content/N8-fourier-analysis/08-tempered-distributions/08-tdis-fundamental.md
-source_hash: "ed30be73"
+source_hash: "09171bad"
 translator: agent
 reviewed_by: ""
 ---
 
-Cho $L = \sum_{|\alpha| \le m} a_\alpha \partial^\alpha$ là một toán tử vi phân với hệ số hằng trên $\mathbb{R}^n$, và $P(\xi) = \sum_\alpha a_\alpha (2\pi i \xi)^\alpha$. Trong N7, một nghiệm cơ bản của $L$ là một phân bố $E$ với $LE = \delta$, và khi đó $u = E * f$ giải $Lu = f$ với $f \in C_c^\infty(\mathbb{R}^n)$. Với $E$ ôn hòa, @prop:tdis-rules và $\hat \delta = 1$ biến phương trình thành
+Cho $L = \sum_{|\alpha| \le m} a_\alpha \partial^\alpha$ là một toán tử vi phân với hệ số hằng trên $\mathbb{R}^n$, và $P(\xi) = \sum_\alpha a_\alpha (2\pi i \xi)^\alpha$. Trong N7, một nghiệm cơ bản của $L$ (@def:lcvx-fundamental) là một phân bố $E$ với $LE = \delta$, và khi đó $u = E * f$ giải $Lu = f$ với $f \in C_c^\infty(\mathbb{R}^n)$. Với $E$ ôn hòa, @prop:tdis-rules và $\hat \delta = 1$ biến phương trình thành
 $$ P(\xi) \, \hat E = 1 . $$ {#eq:tdis-division}
 Vậy ta phải chia cho một đa thức. Nếu $1/P$ khả tích địa phương và $(1 + |\xi|^2)^{-m} / P$ khả tích với một $m$ nào đó, thì $1/P$ là một phân bố ôn hòa, và $\hat E = 1/P$ là một nghiệm. Nếu $1/P$ không khả tích gần một không điểm của $P$, thì cần làm thêm.
 
@@ -39,7 +39,7 @@ Các nhân $\frac{e^{-r}}{4\pi r}$ của $1 - \Delta$ (nét liền) và $\frac{1
 
 Bây giờ cho $a \to 0$. Trên $\mathbb{R}^3$ các hàm $\frac{1}{4\pi|x|}$ và $\frac{1}{4\pi^2|\xi|^2}$ khả tích địa phương, vì $r^{-1}$ và $r^{-2}$ khả tích gần $0$ đối với $r^2 \, dr$. Chúng chặn trên $E_a$ và $\hat E_a$. Theo định lý hội tụ bị trội, $E_a \to \frac{1}{4\pi|x|}$ và $\hat E_a \to \frac{1}{4\pi^2|\xi|^2}$ trong $\mathcal{S}'(\mathbb{R}^3)$. Phép biến đổi liên tục yếu-sao (@thm:tdis-isomorphism), nên
 $$ \widehat{\frac{1}{4\pi |x|}} = \frac{1}{4\pi^2 |\xi|^2} , \qquad -\Delta \, \frac{1}{4\pi|x|} = \delta \quad \text{trên } \mathbb{R}^3 . $$ {#eq:tdis-newton}
-Đây là nghiệm cơ bản mà N7 tìm ra bằng định lý Gauss. N7 viết nó cho $\Delta$, dưới dạng $\Delta \big( -\frac{1}{4\pi|x|} \big) = \delta$.
+Đây là nghiệm cơ bản mà N7 tìm ra bằng định lý Gauss (@thm:lcvx-fundamental-laplace). N7 viết nó cho $\Delta$, dưới dạng $\Delta \big( -\frac{1}{4\pi|x|} \big) = \delta$.
 
 Phương pháp này có hai giới hạn. Trên $\mathbb{R}^2$ và trên $\mathbb{R}$, hàm $\frac{1}{4\pi^2|\xi|^2}$ không khả tích gần $0$, nên nó không phải là một phân bố theo @eq:tdis-function. Các nghiệm cơ bản có tồn tại, là $-\frac{1}{2\pi} \log |x|$ và $-\frac12 |x|$ cho $-\Delta$, nhưng phép chia không cho ra chúng. Ngoài ra, $4\pi^2|\xi|^2$ triệt tiêu tại $0$, nên nghiệm trên $\mathbb{R}^3$ không duy nhất. @exr:tdis-liouville chứng tỏ rằng hai nghiệm ôn hòa khác nhau một đa thức.
 

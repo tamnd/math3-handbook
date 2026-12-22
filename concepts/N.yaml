@@ -9128,6 +9128,67 @@
   home: N9/01-examples-classification/06-pcl-kovalevskaya
   prerequisites: [cauchy-problem, characteristic-surface, holomorphic-function]
   mathlib: none
+- id: lca-group
+  term:
+    en: locally compact abelian group
+    vi: nhóm abel compact địa phương
+  forms:
+    en: [locally compact abelian groups, LCA group, LCA groups]
+    vi: [các nhóm abel compact địa phương, nhóm LCA]
+  home: N8/10-pontryagin-duality/02-pont-lca
+  prerequisites: [topological-group, locally-compact]
+  mathlib: none
+- id: circle-group
+  term:
+    en: circle group
+    vi: nhóm đường tròn
+  forms:
+    en: [circle groups]
+    vi: [các nhóm đường tròn]
+  home: N8/10-pontryagin-duality/02-pont-lca
+  prerequisites: [topological-group]
+  mathlib: Circle
+- id: dual-group
+  term:
+    en: Pontryagin dual
+    vi: đối ngẫu Pontryagin
+  forms:
+    en: [Pontryagin duals]
+    vi: [các đối ngẫu Pontryagin]
+  home: N8/10-pontryagin-duality/03-pont-dual
+  prerequisites: [lca-group, circle-group, compact-open-topology]
+  mathlib: PontryaginDual
+- id: fourier-transform-lca
+  term:
+    en: Fourier transform on LCA groups
+    vi: biến đổi Fourier trên nhóm abel compact địa phương
+  forms:
+    en: [Fourier transform on a locally compact abelian group, Fourier transforms on locally compact abelian groups]
+    vi: [các biến đổi Fourier trên nhóm abel compact địa phương]
+  home: N8/10-pontryagin-duality/04-pont-fourier
+  prerequisites: [lca-group, dual-group, haar-measure]
+  mathlib: none
+- id: positive-definite-function
+  term:
+    en: positive definite function
+    vi: hàm xác định dương
+  forms:
+    en: [positive definite functions]
+    vi: [các hàm xác định dương]
+  home: N8/10-pontryagin-duality/05-pont-positive-definite
+  prerequisites: [lca-group]
+  mathlib: none
+- id: pontryagin-duality-theorem
+  term:
+    en: Pontryagin duality theorem
+    vi: định lý đối ngẫu Pontryagin
+  forms:
+    en: [Pontryagin's duality theorem]
+    vi: [định lý đối ngẫu của Pontryagin]
+  home: N8/10-pontryagin-duality/07-pont-duality
+  prerequisites: [dual-group, circle-group]
+  mathlib: none
+
 - id: finite-abelian-character
   term:
     en: character of a finite abelian group
