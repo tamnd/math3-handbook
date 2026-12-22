@@ -125,7 +125,7 @@ for a in BOX:   # no two boxes overlap
         if a < b:
             p, q = BOX[a], BOX[b]
             assert p[2] < q[0] or q[2] < p[0] or p[3] < q[1] or q[3] < p[1], (a, b)
-FRAME = {"I": (0.0, -0.1, 9.1, 2.3), "II": (9.6, -0.1, 23.5, 2.3), "IV": (4.8, 2.7, 13.9, 5.1),
+FRAME = {"I": (0.0, -0.1, 9.1, 2.3), "II": (9.6, -0.1, 23.5, 2.3), "IV": (4.2, 2.7, 13.9, 5.1),
          "III": (14.4, 2.7, 23.5, 5.1), "V": (0.0, 5.5, 13.9, 7.9)}
 for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters, and no other box
     f = FRAME[p]
