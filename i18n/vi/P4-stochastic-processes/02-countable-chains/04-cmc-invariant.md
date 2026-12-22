@@ -1,7 +1,7 @@
 ---
 title: Các độ đo bất biến
 source: content/P4-stochastic-processes/02-countable-chains/04-cmc-invariant.md
-source_hash: "75058b72"
+source_hash: "c2711151"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Cho $\lambda$ là một độ đo bất biến, và trước hết giả sử $\
 $$ \lambda(y) = \sum_{k=1}^{n} \mathbb{P}_x(X_k = y, \ k \le \tau) + \sum_{z_1, \ldots, z_n \ne x} \lambda(z_n) P(z_n, z_{n-1}) \cdots P(z_1, y) \ge \sum_{k=1}^{n} \mathbb{P}_x(X_k = y, \ k \le \tau) , $$
 vì số hạng thứ $k$ của tổng thứ nhất là tổng của $P(x, z_{k-1}) P(z_{k-1}, z_{k-2}) \cdots P(z_1, y)$ theo $z_1, \ldots, z_{k-1} \ne x$. Cho $n \to \infty$. Theo phần đầu của chứng minh, vế phải tiến đến $\mu_x(y)$, nên $\lambda \ge \mu_x$. Bây giờ $\nu = \lambda - \mu_x$ nhận giá trị trong $[0, \infty)$, thỏa mãn $\nu P = \nu$, và $\nu(x) = 0$. Với mỗi $z$, chọn $m$ với $P^m(z, x) > 0$. Khi đó $0 = \nu(x) = (\nu P^m)(x) \ge \nu(z) P^m(z, x)$, nên $\nu(z) = 0$. Vậy $\lambda = \mu_x$.
 
-Cùng lập luận đó với $\nu = \lambda$ chứng tỏ rằng $\lambda(x) = 0$ kéo theo $\lambda = 0$, mà hàm này không phải là một độ đo. Vậy $\lambda(x) > 0$, và trường hợp $\lambda(x) = 1$ áp dụng cho $\lambda / \lambda(x)$ cho $\lambda = \lambda(x) \mu_x$.
+Cùng lập luận đó với $\nu = \lambda$ chứng tỏ rằng $\lambda(x) = 0$ kéo theo $\lambda = 0$, mà hàm này không phải là một độ đo bất biến. Vậy $\lambda(x) > 0$, và trường hợp $\lambda(x) = 1$ áp dụng cho $\lambda / \lambda(x)$ cho $\lambda = \lambda(x) \mu_x$.
 :::
 
 Vậy một xích tối giản hồi quy có một độ đo bất biến duy nhất, sai khác một thừa số dương. Việc chọn $x$ chỉ thay đổi thừa số đó: $\mu_y = \mu_x / \mu_x(y)$. Đoạn mã ước lượng $\mu_x$ bằng cách chạy các chuyến đi và đếm các lần thăm.

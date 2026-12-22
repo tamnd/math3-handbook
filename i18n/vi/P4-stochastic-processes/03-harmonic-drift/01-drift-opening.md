@@ -1,7 +1,7 @@
 ---
 title: Một hàng đợi đi xa đến đâu
 source: content/P4-stochastic-processes/03-harmonic-drift/01-drift-opening.md
-source_hash: "22d21e7d"
+source_hash: "8c48852a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Trung bình $\rho$ của số khách đến trong một đơn vị thời gian l
 Một quỹ đạo của hàng đợi @eq:drift-queue từ $0$ qua $10^4$ bước, với ba giá trị của cường độ tải. Các thang dọc khác nhau. (a) Với $\rho = 0.8$, hàng chờ không bao giờ dài quá $18$. (b) Với $\rho = 1$, hàng chờ đạt tới $172$. (c) Với $\rho = 1.2$, hàng chờ kết thúc ở $1899$.
 :::
 
-Quỹ đạo với $\rho = 0.8$ ở tại $0$ khoảng $20\%$ thời gian. Quỹ đạo với $\rho = 1.2$ tăng khoảng $0.2$ sau mỗi bước. Quỹ đạo với $\rho = 1$ thì khó phán đoán. Nó rời $0$ lần cuối tại bước $611$, và sau $10^4$ bước nó ở tại $145$. Nó có bao giờ quay lại không? Không mô phỏng nào trả lời được câu hỏi này.
+Quỹ đạo với $\rho = 0.8$ ở tại $0$ khoảng $20\%$ thời gian. Quỹ đạo với $\rho = 1.2$ tăng khoảng $0.2$ sau mỗi bước. Quỹ đạo với $\rho = 1$ thì khó phán đoán. Trong lần chạy này, nó ở tại $0$ lần cuối tại bước $611$, và sau $10^4$ bước nó ở tại $145$. Nó có bao giờ quay lại không? Không mô phỏng nào trả lời được câu hỏi này.
 
 Xích này tối giản. Với xác suất $e^{-\rho} > 0$ không có ai đến, và khi đó hàng chờ ngắn đi $1$. Từ $0$, mọi độ dài đều có xác suất dương sau một bước. Vậy xích là tạm thời, hồi quy không hoặc hồi quy dương (@sec:cmc-positive).
 

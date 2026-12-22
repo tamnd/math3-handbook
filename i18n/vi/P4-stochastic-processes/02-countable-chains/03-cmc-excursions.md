@@ -1,7 +1,7 @@
 ---
 title: Các chuyến đi
 source: content/P4-stochastic-processes/02-countable-chains/03-cmc-excursions.md
-source_hash: "b8a6e92a"
+source_hash: "01f8709e"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ với mọi $k$ và mọi $w_j$. Đây chính là tính độc lập của $E_1,
 ::: example ex:cmc-rain-excursions (Các chuyến đi từ một ngày mưa)
 Trong xích mưa @eq:cmc-rain-chain, một chuyến đi từ trạng thái mưa có độ dài $1$ khi ngày hôm sau là ngày mưa, với xác suất $1 - b$. Trong trường hợp còn lại, nó là một ngày mưa theo sau bởi một đợt khô, mà độ dài có phân phối hình học với kỳ vọng $1/a$. Vậy
 $$ m_{\text{mưa}} = \mathbb{E}_{\text{mưa}}[\tau_{\text{mưa}}^+] = (1 - b) + b \Big(1 + \frac1a\Big) = 1 + \frac{b}{a} = \frac{1343}{269} \approx 4.993 . $$
-Số này bằng $1/\pi(1)$, theo @eq:cmc-rain-wet. Trong bản ghi có $506$ cặp ngày mưa trong cùng một mùa đông mà giữa chúng không có ngày mưa nào. Khoảng cách bằng $1$ ngày ở $265$ cặp trong số đó, một tỉ lệ $0.524$ so với $1 - b = 0.5$. Khoảng cách trung bình là $4.42$ ngày. Cũng như với các đợt khô của @ex:cmc-rain-spells, các khoảng cách vắt qua cuối một mùa đông bị mất, và đó là những khoảng cách dài.
+Số này bằng $1/\pi(1)$, theo @eq:cmc-rain-wet. Bản ghi có $506$ cặp ngày mưa liên tiếp trong cùng một mùa đông. Khoảng cách bằng $1$ ngày ở $265$ cặp trong số đó, một tỉ lệ $0.524$ so với $1 - b = 0.5$. Khoảng cách trung bình là $4.42$ ngày. Cũng như với các đợt khô của @ex:cmc-rain-spells, các khoảng cách vắt qua cuối một mùa đông bị mất, và đó là những khoảng cách dài.
 :::
 
 Với bước ngẫu nhiên phản xạ @eq:cmc-reflected-walk, một chuyến đi từ $0$ có độ dài $1$ khi bước ngẫu nhiên đứng yên tại $0$, với xác suất $1 - p$. Trong trường hợp còn lại, nó bước sang $1$, và độ dài của nó bằng $1$ cộng thời gian bước ngẫu nhiên cần để đi xuống từ $1$ về $0$. Khi $p < \frac12$, thời gian này có kỳ vọng $1/(1 - 2p)$, theo đẳng thức Wald (P3, @thm:mart-wald) áp dụng cho bước ngẫu nhiên trên $\mathbb{Z}$ với các bước $\pm 1$. Đẳng thức Wald cần thời gian này có kỳ vọng hữu hạn, và @exr:cmc-descent chứng minh điều đó. Vậy
