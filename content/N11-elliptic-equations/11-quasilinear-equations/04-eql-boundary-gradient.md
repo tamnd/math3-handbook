@@ -7,7 +7,7 @@ title: The gradient at the boundary
 Let $u$ be a film over $U$ with the wire $g$, and let $x_0 \in \partial U$. Suppose that a plane goes through the point $(x_0, g(x_0))$ and that the whole wire lies on or below it. The plane is a film too. So by comparison the film $u$ is below the plane. If a second plane through this point is below the wire, then $u$ is caught between the two (@fig:eql-slope).
 
 ::: figure fig:eql-slope {fig=n11-eql-slope width=0.95}
-Two planes at a boundary point $x_0$ of the unit disc, for the wire $g = x_1^2$. (a) A cut through the disc from $x_0 = (1, 0)$ along the $x_1$-axis, with the solution between the graphs of $l^-$ and $l^+$. (b) The wire over the circle, unrolled, for $x_0$ at the angle $\theta_0 = \frac\pi3$. Both functions $l^\pm$ touch $g$ at $\theta_0$.
+Two planes at a boundary point $x_0$ of the unit disc, for the wire $g = x_1^2$. (a) A cut through the disc from $x_0 = (1, 0)$ along the $x_1$-axis, with the solution $u$ of $\Delta u = 0$ between the graphs of $l^-$ and $l^+$. (b) The wire over the circle, unrolled, for $x_0$ at the angle $\theta_0 = \frac\pi3$. Both functions $l^\pm$ touch $g$ at $\theta_0$.
 :::
 
 ::: definition def:eql-bounded-slope (Bounded slope condition)
@@ -28,7 +28,7 @@ An inequality of this kind is a **boundary gradient estimate**. It is the only s
 
 ## Domains that are curved outward
 
-When does a function satisfy the condition? Let $x_0$ and two other boundary points lie on one line, for example on a side of a square. An affine function that is $\ge g$ on this side and equal to $g$ at an inner point of the side forces a condition on $g$: if both $l^+$ and $l^-$ exist, then $g$ is affine on the side. So the boundary must not contain segments. It must also not be curved inward: if $x_0$ is a mean value $\sum t_i x_i$ of other boundary points with $t_i > 0$, then $g(x_0) = \sum t_i \, g(x_i)$. The next condition excludes both, with a number.
+When does a function satisfy the condition? Let $x_0$ and two other boundary points lie on one line, for example on a side of a square. On this side $l^- \le g \le l^+$, with equality at the inner point $x_0$. Two affine functions on a segment that are ordered and meet at an inner point are equal. So $g$ must be affine on the side. So the boundary must not contain segments. It must also not be curved inward: if $x_0$ is a mean value $\sum t_i x_i$ of other boundary points with $t_i > 0$, then $g(x_0) = \sum t_i \, g(x_i)$. The next condition excludes both, with a number.
 
 ::: definition def:eql-uniformly-convex (Uniformly convex domains)
 A bounded open convex set $U \subset \mathbb{R}^n$ is a **uniformly convex domain** with the radius $R$ if for each $x_0 \in \partial U$ there is a ball of radius $R$ that contains $U$ and has $x_0$ on its boundary.

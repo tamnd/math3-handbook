@@ -10769,6 +10769,53 @@
   home: N11/10-krylov-safonov/08-eks-computing
   prerequisites: [nondivergence-form-operator, maximum-principle-elliptic]
   mathlib: none
+- id: quasilinear-elliptic-equation
+  term:
+    en: quasilinear elliptic equation
+    vi: phương trình eliptic tựa tuyến tính
+  forms:
+    en: [quasilinear elliptic equations]
+    vi: [các phương trình eliptic tựa tuyến tính]
+  home: N11/11-quasilinear-equations/02-eql-comparison
+  prerequisites: [quasilinear-pde, elliptic-pde]
+  mathlib: none
+- id: leray-schauder-theorem
+  term:
+    en: Leray-Schauder theorem
+    vi: định lý Leray-Schauder
+  forms:
+    en: ["theorem of Leray and Schauder"]
+    vi: [định lý của Leray và Schauder]
+  home: N11/11-quasilinear-equations/03-eql-leray-schauder
+  prerequisites: [schauder-fixed-point-theorem, a-priori-estimate]
+  mathlib: none
+- id: bounded-slope-condition
+  term:
+    en: bounded slope condition
+    vi: điều kiện độ dốc bị chặn
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [gradient]
+  mathlib: none
+- id: boundary-gradient-estimate
+  term:
+    en: boundary gradient estimate
+    vi: ước lượng gradient tại biên
+  forms:
+    en: [boundary gradient estimates]
+    vi: [các ước lượng gradient tại biên]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [bounded-slope-condition, quasilinear-elliptic-equation]
+  mathlib: none
+- id: uniformly-convex-domain
+  term:
+    en: uniformly convex domain
+    vi: miền lồi đều
+  forms:
+    en: [uniformly convex domains]
+    vi: [các miền lồi đều]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [convex-set]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube

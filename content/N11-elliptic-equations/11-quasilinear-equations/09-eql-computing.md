@@ -117,14 +117,12 @@ We take the unit disc, the boundary values of @ex:eql-scherk, and $32$ steps alo
 | 4 | $4.9 \cdot 10^{-9}$ | $1.2 \cdot 10^{-3}$ |
 | 5 | $4.5 \cdot 10^{-16}$ | $5.5 \cdot 10^{-4}$ |
 
-Newton's method doubles the number of correct digits in each step. The frozen iteration needs $48$ steps to come to $10^{-12}$. In the end the factor is $0.650$. By @eq:eql-frozen-rate with $M = \tan 1$ it is at most $\sin^2 1 = 0.708$. Both methods end at the same function. Its distance to @eq:eql-scherk is $1.7 \cdot 10^{-4}$, and this is the error of the mesh.
+Newton's method doubles the number of correct digits in each step. The frozen iteration needs $48$ steps to come to $10^{-12}$. In the end the factor is $0.650$. By @eq:eql-frozen-rate with $M = \tan 1$ it is at most $\sin^2 1 = 0.708$. Both methods end at the same function. Its distance to @eq:eql-scherk is $1.7 \cdot 10^{-4}$, and this is the error of the mesh. @fig:eql-iteration shows the same comparison on a coarser mesh, for the errors in place of the changes.
 :::
 
 ::: figure fig:eql-iteration {fig=n11-eql-iteration width=0.9}
 The distance to the discrete film after $k$ steps, for Scherk's boundary values on a mesh of the disc with $12$ steps along the radius. Newton's method reaches the accuracy of the machine after five steps. The frozen iteration follows a straight line. The dashed line has the slope that @eq:eql-frozen-rate allows.
 :::
-
-@fig:eql-iteration shows the same comparison on a coarser mesh, for the errors in place of the changes.
 
 ## A computer looks for a film that does not exist
 

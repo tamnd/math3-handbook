@@ -14,7 +14,7 @@ $$ x \in X , \ t \in [0, 1] , \ x = t \, T(x) \quad \Longrightarrow \quad \lVert
 Then $T$ has a fixed point.
 :::
 
-This is the **Leray-Schauder theorem**. In words: if all possible solutions of all problems $x = tT(x)$ lie in one ball, then there is a solution for $t = 1$. The bound is needed for the solutions only, and not for other functions $x$.
+This is the **Leray-Schauder theorem**. In words: if all possible solutions of all problems $x = tT(x)$ lie in one ball, then there is a solution for $t = 1$. The bound is needed for the solutions only, and not for other elements $x$. @fig:eql-homotopy has two examples on the line.
 
 ::: proof
 Let $R = M + 1$ and $D = \{ x \in X : \lVert x \rVert \le R \}$. The map $\rho(y) = y$ for $\lVert y \rVert \le R$ and $\rho(y) = \frac{R}{\lVert y \rVert} \, y$ for $\lVert y \rVert > R$ is continuous from $X$ to $D$. Let $T^* = \rho \circ T$. It is continuous and maps $D$ to itself. The set $T^*(D)$ is a subset of $\rho \big( \overline{T(D)} \big)$, which is compact as the continuous image of a compact set. So @thm:fred-schauder-fixed-point gives $x \in D$ with $x = T^*(x)$.

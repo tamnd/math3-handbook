@@ -144,8 +144,7 @@ For $\beta = 1$ the argument needs $C < 1$. The growth $|p|^2$ in @ex:eql-one-di
 1. $\Delta w = e^u (\Delta u + |\nabla u|^2) = - w$. So $-\Delta w = w$ in $U$ and $w = 1$ on $\partial U$, with $w > 0$.
 2. Let $u \in C^2(\bar U)$ be a solution, and let $\varphi_1 > 0$ be the principal eigenfunction. By Green's formula
 $$ \int_U w \varphi_1 \, dx = - \int_U \varphi_1 \Delta w \, dx = \lambda_1 \int_U w \varphi_1 \, dx + \int_{\partial U} \partial_\nu \varphi_1 \, dS . $$
-By @lem:emx-hopf $\partial_\nu \varphi_1 < 0$, so $(\lambda_1 - 1) \int w \varphi_1 \, dx > 0$ and $\lambda_1 > 1$.
-Now let $\lambda_1 > 1$. We look for $w = 1 + z$, so $-\Delta z - z = 1$ in $U$ and $z = 0$ on $\partial U$. Since $1$ is smaller than all eigenvalues, @thm:ewk-fredholm gives a solution $z \in H_0^1(U)$, and it is smooth on $\bar U$ by @cor:edq-smooth. We test with $z_- = \max(-z, 0)$ and get $-\int |\nabla z_-|^2 + \int z_-^2 = \int z_- \ge 0$. But $\int |\nabla z_-|^2 \ge \lambda_1 \int z_-^2$. So $z_- = 0$ and $w \ge 1$. The function $u = \log w$ is a solution.
+By @lem:emx-hopf $\partial_\nu \varphi_1 < 0$, so $(\lambda_1 - 1) \int w \varphi_1 \, dx > 0$ and $\lambda_1 > 1$. Now let $\lambda_1 > 1$. We look for $w = 1 + z$, so $-\Delta z - z = 1$ in $U$ and $z = 0$ on $\partial U$. Since $1$ is smaller than all eigenvalues, @thm:ewk-fredholm gives a solution $z \in H_0^1(U)$, and it is smooth on $\bar U$ by @cor:edq-smooth. We test with $z_- = \max(-z, 0)$ and get $-\int |\nabla z_-|^2 + \int z_-^2 = \int z_- \ge 0$. But $\int |\nabla z_-|^2 \ge \lambda_1 \int z_-^2$. So $z_- = 0$ and $w \ge 1$. The function $u = \log w$ is a solution.
 3. $\lambda_1 = \frac{\pi^2}{R^2}$ in $\mathbb{R}^3$, so the condition is $R < \pi$. The function $\frac{\sin r}{r}$ satisfies $-\Delta w = w$. Hence $u = \log \frac{R \sin r}{r \sin R}$.
 4. For the disc $\lambda_1 = \frac{j_{0,1}^2}{R^2}$ with $j_{0,1} = 2.405$, so $R < 2.405$. For an interval of length $\ell$ we have $\lambda_1 = \frac{\pi^2}{\ell^2}$ and $\ell < \pi$, as in the example.
 :::
@@ -237,10 +236,12 @@ open Real
 /-- The derivative of the catenary `s ↦ c * cosh (s / c)` is `sinh (s / c)`. -/
 theorem catenary_hasDerivAt {c : ℝ} (hc : 0 < c) (s : ℝ) :
     HasDerivAt (fun s => c * cosh (s / c)) (sinh (s / c)) s := by
-  have h := (((hasDerivAt_id s).div_const c).cosh).const_mul c
-  convert h using 1
-  simp only [id]
-  field_simp
+  have h := (((hasDerivAt_id' s).div_const c).cosh).const_mul c
+  have e : c * (sinh (s / c) * (1 / c)) = sinh (s / c) := by
+    have := hc.ne'
+    field_simp
+  rw [e] at h
+  exact h
 
 /-- The first integral of the catenary. -/
 theorem catenary_first_integral {c : ℝ} (hc : 0 < c) (s : ℝ) :

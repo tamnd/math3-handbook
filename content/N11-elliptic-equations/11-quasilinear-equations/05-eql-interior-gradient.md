@@ -40,7 +40,7 @@ Let $U$ be the unit disc and $g = x_1^2$. By @ex:eql-disc-slope each solution of
 
 ## Bounds that see less
 
-The bound $K$ needs all of $\partial U$ and smooth data. For the minimal surface equation more is true: the slope at a point has a bound by $u$ alone. If $u > 0$ solves the equation in the ball $B_R \subset \mathbb{R}^n$, then
+The bound $K$ needs all of $\partial U$ and smooth data. For the minimal surface equation more is true: the slope at a point has a bound that uses only $u$. If $u > 0$ solves the equation in the ball $B_R \subset \mathbb{R}^n$, then
 $$ |\nabla u(0)| \le C_1 \, e^{C_2 u(0)^2 / R^2} $$ {#eq:eql-interior-bound}
 with constants that depend only on $n$. In two variables a bound of this kind goes back to Finn [@finn1954]. Bombieri, De Giorgi and Miranda proved an interior bound for all $n$ [@bombieridegiorgimiranda1969], and Korevaar found a proof that needs only the maximum principle [@korevaar1986]. @exr:eql-interior-bound leads through it. With such a bound one can solve the Dirichlet problem for boundary values that are only continuous. For harmonic functions $u > 0$ the bound is $|\nabla u(0)| \le \frac nR \, u(0)$, with no exponential function.
 

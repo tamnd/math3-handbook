@@ -41,14 +41,14 @@ In the square $|x| < \frac\pi2$, $|y| < \frac\pi2$ let
 $$ u(x, y) = \log \frac{\cos y}{\cos x} . $$ {#eq:eql-scherk}
 Then $u_x = \tan x$, $u_y = - \tan y$, $u_{xy} = 0$, $u_{xx} = 1 + \tan^2 x$ and $u_{yy} = - (1 + \tan^2 y)$. So @eq:eql-lagrange holds:
 $$ (1 + \tan^2 y)(1 + \tan^2 x) - (1 + \tan^2 x)(1 + \tan^2 y) = 0 . $$
-The unit disc lies in the square. So $u$ is the solution of @thm:eql-minimal-surface over the disc for its own boundary values. The largest slope is at $(\pm 1, 0)$ and $(0, \pm 1)$, and it is $\tan 1 = 1.557$. There also $|D^2 u|$ is largest, with the value $1 + \tan^2 1 = 3.426$. With $g = u$ the bound of the theorem is $K = 4.983$. The true slope is below it, by a factor of about $3$.
+The unit disc lies in the square. So $u$ is the solution of @thm:eql-minimal-surface over the disc for its own boundary values. The largest slope is at $(\pm 1, 0)$ and $(0, \pm 1)$, and it is $\tan 1 = 1.557$. There also $|D^2 u|$ is largest, with the value $1 + \tan^2 1 = 3.426$. With $g = u$ the bound of the theorem is $K = 4.983$. The true slope is below it, by a factor of about $3$. @fig:eql-scherk shows the surface.
 :::
 
 ::: figure fig:eql-scherk {fig=n11-eql-scherk width=0.95}
 Scherk's surface. (a) Level curves of @eq:eql-scherk in the square. The two diagonals have the height $0$. At the vertical sides $u \to +\infty$, and at the horizontal sides $u \to -\infty$. The dashed circle is the boundary of the unit disc. (b) The boundary values on the unit circle, against the angle. The dotted curve is $\frac12 (x^2 - y^2)$, the part of degree $2$ of $u$.
 :::
 
-@fig:eql-scherk shows more than the example needs. Over the full square $u$ is a solution with infinite boundary values. A harmonic function cannot do this on a whole side of a square. Suppose that it tends to $+\infty$ on a side. Take a half-disc at this side and let $\omega > 0$ be the harmonic function in it that is $1$ on the straight part and $0$ on the round part. By the maximum principle our function is at least $N \omega - M$ for each $N$, with one number $M$. So it would be infinite in the half-disc. For the minimal surface equation such solutions exist because a steep film pulls only with the force $1$ per unit length.
+The figure shows more than the example needs. Over the full square $u$ is a solution with infinite boundary values. A harmonic function cannot do this on a whole side of a square. Suppose that it tends to $+\infty$ on a side. Take a half-disc at this side and let $\omega > 0$ be the harmonic function in it that is $1$ on the straight part and $0$ on the round part. By the maximum principle our function is at least $N \omega - M$ for each $N$, with one number $M$. So it would be infinite in the half-disc. For the minimal surface equation such solutions exist because a steep film pulls only with the force $1$ per unit length.
 
 ## Data that are only continuous
 

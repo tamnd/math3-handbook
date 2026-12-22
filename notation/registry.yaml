@@ -796,6 +796,8 @@ symbols:
         meaning: 'the matrix of the normal equations for a filter design, the weighted integrals of cos(j omega) cos(k omega)'
       - scope: G7/10-grassmannians
         meaning: 'the quadratic form of the Klein quadric in the Plücker coordinates of a line'
+      - scope: N11/11-quasilinear-equations
+        meaning: a quasilinear elliptic operator with coefficients that depend on the gradient, as Qu
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -5224,6 +5226,8 @@ symbols:
         meaning: the trace operator, which gives the boundary values of a Sobolev function
       - scope: N11/07-lp-estimates
         meaning: the operator that takes f to a second derivative of the solution u of -Laplace u = f
+      - scope: N11/11-quasilinear-equations
+        meaning: the map of the Leray-Schauder theorem, for the Dirichlet problem the solution with the coefficients a_ij(grad v), as Tv
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -5251,6 +5255,8 @@ symbols:
         meaning: the product of all simple reflections in the order of their numbers
       - scope: D5/12-expander-codes
         meaning: the degree of the positions in a Tanner graph
+      - scope: N11/11-quasilinear-equations
+        meaning: the number of a film between two rings, its vertical pull divided by 2 pi
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -7413,6 +7419,8 @@ symbols:
         meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
       - scope: N11/03-weak-solutions
         meaning: the continuous functions that are linear on each triangle of a triangulation and 0 on the boundary
+      - scope: N11/11-quasilinear-equations
+        meaning: the continuous functions that are linear on each triangle of a mesh and have the given boundary values, as V_g
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -8003,6 +8011,8 @@ symbols:
         meaning: a canonical divisor of a curve
       - scope: N11/07-lp-estimates
         meaning: the kernel of T, a second derivative of the fundamental solution
+      - scope: N11/11-quasilinear-equations
+        meaning: a bound for the slope of the boundary planes, and so for the gradient of a solution
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -8275,6 +8285,8 @@ symbols:
         meaning: the signed area of a closed curve z(theta) = x + iy, half the integral of x y' - y x'
       - meaning: the disc algebra of the continuous functions on the closed unit disc that are holomorphic inside
         scope: N7/11-banach-algebras
+      - scope: N11/11-quasilinear-equations
+        meaning: the area of the graph of a function u, as \mathcal{A}(u)
   - latex: '\mathcal{L}(.)'
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
@@ -9172,6 +9184,8 @@ symbols:
         meaning: 'the weight of an error in the design of a filter'
       - scope: G7/11-cubic-surfaces
         meaning: 'the space of the cubic forms in three variables that are 0 at six points of the plane'
+      - scope: N11/11-quasilinear-equations
+        meaning: the number sqrt(1 + s^2) for a graph with the slope s, its area over a unit of area
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -12147,4 +12161,12 @@ symbols:
   - latex: 'w_e'
     meaning: the weight of the direction e in a difference scheme
     concept: monotone-difference-scheme
+    volume: N11
+  # N11 Elliptic Equations, Chapter 11
+  - latex: '\operatorname{arcosh} .'
+    meaning: the inverse of cosh with values >= 0, equal to log(x + sqrt(x^2 - 1)) for x >= 1
+    volume: N11
+  - latex: 'l^\pm'
+    meaning: the two affine functions that enclose the boundary values at a boundary point
+    concept: bounded-slope-condition
     volume: N11

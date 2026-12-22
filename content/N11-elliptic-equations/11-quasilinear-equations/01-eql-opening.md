@@ -35,13 +35,13 @@ $$ h(1) = \operatorname{arcosh} R . $$ {#eq:eql-critical}
 So there is exactly one radial film for each height $0 < h \le \operatorname{arcosh} R$, and none above. The largest height is $\operatorname{arcosh} 2 = 1.3170$ for $R = 2$ and $\operatorname{arcosh} 3 = 1.7627$ for $R = 3$. For $c = 1$ the slope at the inner ring is infinite.
 :::
 
-The number $c$ has a meaning. The film pulls at the inner ring with a force that has the vertical part $\int_{|x| = 1} \frac{|u'|}{W} \, dS = 2 \pi c$, in units of the surface tension. A vertical film would pull with $2 \pi$, and no film can pull more. We shall see this number again in a computation.
+The number $c$ has a meaning. The film pulls at the inner ring with a force that has the vertical part $\int_{|x| = 1} \frac{|u'|}{W} \, dS = 2 \pi c$, in units of the surface tension. A vertical film would pull with $2 \pi$, and no film can pull more. We shall see this number again in a computation. @fig:eql-catenary shows films for five values of it.
 
 ::: figure fig:eql-catenary {fig=n11-eql-catenary width=0.8}
 The profiles of films that hang from the outer ring at $r = 2$, for five numbers $c$. The thick parts are graphs over $1 \le r \le 2$. The thin curves show how the catenaries go on through their necks. For $c = 1$ the profile is vertical at $r = 1$. The dashed curve is the envelope, and no catenary through the outer ring gets above it.
 :::
 
-@fig:eql-catenary shows what happens above the critical height. For a while there is still a surface, a catenoid with a neck between the rings. But over the points near the inner ring it has two heights, so it is not a graph. For @eq:eql-minimal-surface the problem has no solution. We prove in @prop:eql-annulus that there is no solution that is not radial either.
+The thin curves show what happens above the critical height. For a while there is still a surface, a catenoid with a neck between the rings. But over the points near the inner ring it has two heights, so it is not a graph. For @eq:eql-minimal-surface the problem has no solution. We prove in @prop:eql-annulus that there is no solution that is not radial either.
 
 ## What decides?
 

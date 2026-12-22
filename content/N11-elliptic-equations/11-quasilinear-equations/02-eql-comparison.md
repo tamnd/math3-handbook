@@ -41,7 +41,7 @@ By assumption $Lw \le 0$ in $U$. Let $V \Subset U$. On the compact set $\bar V$ 
 *Part 2.* Here $w \le 0$, and $E = \{ x \in U : w(x) = 0 \}$ is closed in $U$ and not empty. Let $x \in E$ and let $V \Subset U$ be a ball with center $x$. By @thm:emx-strong $w = 0$ in $V$. So $E$ is open, and $E = U$.
 :::
 
-The operator $L$ depends on $u$ and $v$, and near $\partial U$ its coefficients may be unbounded. The proof avoids this with the set $V$ around the points of the maximum.
+@fig:eql-comparison shows both parts. The operator $L$ depends on $u$ and $v$, and near $\partial U$ its coefficients may be unbounded. The proof avoids this with the set $V$ around the points of the maximum.
 
 ::: figure fig:eql-comparison {fig=n11-eql-comparison width=0.95}
 Two films with the same outer ring, in profile. (a) Two solutions that are ordered on the boundary stay ordered. (b) The impossible case: $u$ touches $v$ from below at an inner point. At this point $\nabla u = \nabla v$, and $w = u - v$ solves a linear equation and has a maximum there.
