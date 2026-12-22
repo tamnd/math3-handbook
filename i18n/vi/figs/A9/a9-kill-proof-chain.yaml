@@ -1,0 +1,12 @@
+# The labels of figs/A9/a9-kill-proof-chain.py in Vietnamese.
+"$\\operatorname{tr}(xy) = 0$ for $x \\in [L, L]$, $y \\in L$": "$\\operatorname{tr}(xy) = 0$ với $x \\in [L, L]$, $y \\in L$"
+"$\\operatorname{tr}(xz) = 0$ for $x \\in [L, L]$, $z \\in M$": "$\\operatorname{tr}(xz) = 0$ với $x \\in [L, L]$, $z \\in M$"
+"every $x \\in [L, L]$ is nilpotent": "mọi $x \\in [L, L]$ lũy linh"
+"$[L, L]$ is a nilpotent Lie algebra": "$[L, L]$ là đại số Lie lũy linh"
+"$L$ is solvable": "$L$ giải được"
+"the trace form is invariant": "dạng vết là bất biến"
+"the trace lemma, with Jordan-Chevalley": "bổ đề vết, với Jordan-Chevalley"
+"Engel's theorem": "định lý Engel"
+"$L/[L, L]$ is abelian": "$L/[L, L]$ là abel"
+"the converse,": "chiều ngược lại,"
+"by Lie's theorem": "theo định lý Lie"
