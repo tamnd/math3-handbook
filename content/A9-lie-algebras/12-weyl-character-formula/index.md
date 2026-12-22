@@ -28,7 +28,7 @@ From Chapter 11 you need the [[weight-lattice|weight lattice]] $\Lambda$, the [[
 
 ## Conventions
 
-We keep the conventions of Chapter 11. All vector spaces are over $\mathbb{C}$, and $\mathfrak{g} \neq 0$ is a [[semisimple-lie-algebra|semisimple Lie algebra]] of finite dimension. We fix a Cartan subalgebra $H$, the roots $\Phi$, a base $\Delta = \{\alpha_1, \dots, \alpha_\ell\}$ and the positive roots $\Phi^+$. The real span of the roots is $E$. The simple reflections are $s_1, \dots, s_\ell$. We write $\mu \leq \lambda$ if $\lambda - \mu \in Q^+$, that is, if $\lambda - \mu$ is a sum of simple roots (@eq:hwm-order).
+We keep the conventions of Chapter 11. All vector spaces are over $\mathbb{C}$, and $\mathfrak{g} \neq 0$ is a [[semisimple-lie-algebra|semisimple Lie algebra]] of finite dimension. We fix a Cartan subalgebra $H$, the roots $\Phi$, a base $\Delta = \{\alpha_1, \dots, \alpha_\ell\}$ and the positive roots $\Phi^+$. The real span of the roots is $E$. The simple reflections are $s_1, \dots, s_\ell$. The root lattice $Q$ is the set of the sums $\sum k_i\alpha_i$ with $k_i \in \mathbb{Z}$, and $Q^+$ is the subset with all $k_i \geq 0$. We write $\mu \leq \lambda$ if $\lambda - \mu \in Q^+$, that is, if $\lambda - \mu$ is a sum of simple roots (@eq:hwm-order).
 
 The form $(\,\cdot\,,\,\cdot\,)$ on $H^*$ comes from the Killing form (@eq:rtsp-form-dual). It is positive definite on $E$, and $W$ preserves it. Put $\lvert v\rvert^2 = (v, v)$ for $v \in E$. For a root $\alpha$, $\langle\mu, \alpha\rangle = 2(\mu, \alpha)/(\alpha, \alpha) = \mu(h_\alpha)$.
 

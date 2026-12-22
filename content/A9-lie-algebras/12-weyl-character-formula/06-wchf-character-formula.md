@@ -13,7 +13,7 @@ $$ fg = \sum_{\sigma} \Bigl(\sum_{\mu + \nu = \sigma} f_\mu g_\nu\Bigr)e^\sigma 
 
 The product is defined, because the inner sum is finite. Suppose that $\mu \leq \nu_i$ and $\nu \leq \nu'_j$ with $\mu + \nu = \sigma$. Then $\nu_i - \mu$ and $\nu'_j - \nu$ are elements of $Q^+$ with the sum $\nu_i + \nu'_j - \sigma$. An element of $Q^+$ is a sum of two elements of $Q^+$ in finitely many ways. Moreover $\sigma \leq \nu_i + \nu'_j$, so $fg \in \mathcal{E}$. So $\mathcal{E}$ is a commutative ring, and it contains $\mathbb{Z}[\Lambda]$ as a subring. The group $W$ acts on $\mathbb{Z}[\Lambda]$ but not on $\mathcal{E}$, because $w$ can turn a sum that is bounded above into one that is not.
 
-Let $V$ be a highest weight module of highest weight $\lambda \in H^*$. Its weight spaces have finite dimension, and its weights are $\leq \lambda$ (@thm:hwm-structure). So $\operatorname{ch} V = \sum_\mu (\dim V_\mu)e^\mu$ is in $\mathcal{E}$. The rule $\operatorname{ch} V = \operatorname{ch} U + \operatorname{ch}(V/U)$ for a submodule $U$ holds with the proof of @prop:wchf-character-ring.
+Let $V$ be a highest weight module of highest weight $\lambda \in H^*$. Its weight spaces have finite dimension, and its weights are $\leq \lambda$ (@thm:hwm-structure). So $\operatorname{ch} V = \sum_\mu (\dim V_\mu)e^\mu$ is in $\mathcal{E}$, and we define $\operatorname{ch}$ in the same way for the submodules and the quotients of $V$. The rule $\operatorname{ch} V = \operatorname{ch} U + \operatorname{ch}(V/U)$ for a submodule $U$ holds with the proof of @prop:wchf-character-ring.
 
 ::: lemma lem:wchf-verma-character (The character of a Verma module)
 In $\mathcal{E}$ the Weyl denominator is invertible, and for every $\lambda \in H^*$

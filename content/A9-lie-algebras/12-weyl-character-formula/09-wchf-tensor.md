@@ -2,13 +2,13 @@
 title: Tensor products
 ---
 
-By Weyl's theorem $L(\lambda) \otimes L(\mu)$ is a direct sum of modules $L(\kappa)$. Which $\kappa$ occur, and how often? For $\mathfrak{sl}_2$ the Clebsch-Gordan formula @eq:sltw-clebsch-gordan answers this. We now treat the general case with characters.
+By Weyl's theorem $L(\lambda) \otimes L(\mu)$ is a direct sum of modules $L(\tau)$. Which $\tau$ occur, and how often? For $\mathfrak{sl}_2$ the Clebsch-Gordan formula @eq:sltw-clebsch-gordan answers this. We now treat the general case with characters.
 
 ## Reading off the summands
 
-Let $V$ be a module of finite dimension, and let $n_\kappa$ be the number of the summands $L(\kappa)$ in a decomposition of $V$. By the character formula
-$$ A_\rho \cdot \operatorname{ch} V = \sum_{\kappa \in \Lambda^+} n_\kappa A_{\kappa + \rho} . $$ {#eq:wchf-decompose}
-Each $A_{\kappa + \rho}$ contains exactly one strictly dominant weight, $\kappa + \rho$. So $n_\kappa$ is the coefficient of $e^{\kappa + \rho}$ in $A_\rho \cdot \operatorname{ch} V$. For a tensor product we can say more.
+Let $V$ be a module of finite dimension, and let $n_\tau$ be the number of the summands $L(\tau)$ in a decomposition of $V$. By the character formula
+$$ A_\rho \cdot \operatorname{ch} V = \sum_{\tau \in \Lambda^+} n_\tau A_{\tau + \rho} . $$ {#eq:wchf-decompose}
+Each $A_{\tau + \rho}$ contains exactly one strictly dominant weight, $\tau + \rho$. So $n_\tau$ is the coefficient of $e^{\tau + \rho}$ in $A_\rho \cdot \operatorname{ch} V$. For a tensor product we can say more.
 
 ::: lemma lem:wchf-tensor (A character times an alternating sum)
 Let $V$ be a module of finite dimension and $\mu \in \Lambda^+$. Then

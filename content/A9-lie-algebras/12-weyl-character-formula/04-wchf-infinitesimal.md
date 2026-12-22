@@ -8,7 +8,7 @@ The Casimir element commutes with $\mathfrak{g}$ and acts on $V(m)$ as a number.
 
 Let $Z(\mathfrak{g})$ be the center of the ring $U(\mathfrak{g})$, the set of the $z$ with $zu = uz$ for all $u \in U(\mathfrak{g})$. In Chapter 1 the same letter stands for the center of a Lie algebra. The center of the Lie algebra $\mathfrak{g}$ is $0$ here, so we do not need it.
 
-Since $\mathfrak{g}$ generates $U(\mathfrak{g})$, an element that commutes with all $x \in \mathfrak{g}$ is in $Z(\mathfrak{g})$. The proof of @prop:ssla-casimir-commutes holds in $U(\mathfrak{g})$ with the products $x_iy_i$ of $U(\mathfrak{g})$. So the Casimir element of an invariant form is an element of $Z(\mathfrak{g})$.
+Since $\mathfrak{g}$ generates $U(\mathfrak{g})$, an element that commutes with all $x \in \mathfrak{g}$ is in $Z(\mathfrak{g})$. The proof of @prop:ssla-casimir-commutes holds in $U(\mathfrak{g})$ with the products $x_iy_i$ of $U(\mathfrak{g})$. So the Casimir element of a nondegenerate symmetric invariant form is an element of $Z(\mathfrak{g})$.
 
 ::: proposition prop:wchf-center-scalar (The center on a highest weight module)
 Let $\lambda \in H^*$. There is exactly one homomorphism of algebras $\chi_\lambda : Z(\mathfrak{g}) \to \mathbb{C}$ such that each $z \in Z(\mathfrak{g})$ acts on every highest weight module of highest weight $\lambda$ as the number $\chi_\lambda(z)$.
@@ -45,12 +45,12 @@ Let $\mathfrak{g}$ be a semisimple Lie algebra of finite dimension over $\mathbb
 $$ \mu + \rho = w(\lambda + \rho) \quad \text{for some } w \in W . $$
 :::
 
-This is **Harish-Chandra's theorem** [@harishchandra1951]. A proof is in [@etingof2024, Theorem 14.1]. It gives more: $Z(\mathfrak{g})$ is isomorphic to the ring of the polynomial functions on $H^*$ that $W$ fixes. For $\mathfrak{sl}_2$ this is the ring of the polynomials in $(\lambda + 1)^2$.
+This is **Harish-Chandra's theorem** [@harishchandra1951]. A proof is in [@etingof2024, Theorem 14.1]. It gives more: for each $z \in Z(\mathfrak{g})$ there is a polynomial function $f_z$ on $H^*$ that $W$ fixes, with $\chi_\lambda(z) = f_z(\lambda + \rho)$ for all $\lambda$. The map $z \mapsto f_z$ is an isomorphism of $Z(\mathfrak{g})$ onto the ring of the polynomial functions that $W$ fixes. For $\mathfrak{sl}_2$ the functions $\lambda \mapsto \chi_\lambda(z)$ are the polynomials in $(\lambda + 1)^2$.
 
 We do not use this theorem in any proof. For the character formula one element of $Z(\mathfrak{g})$ is enough, the Casimir element. It gives a weaker condition than the theorem, as the next example shows. @exr:wchf-linked proves one direction of the theorem.
 
 ::: example ex:wchf-casimir-weaker (The Casimir element does not separate all weights)
-Let $\mathfrak{g} = \mathfrak{sl}_3$. The modules $\mathbb{C}^3 = L(1, 0)$ and $(\mathbb{C}^3)^* = L(0, 1)$ are dual, and the Casimir element has the same value on both. But $(1, 0) + \rho = (2, 1)$ and $(0, 1) + \rho = (1, 2)$ are two different points of the fundamental chamber. So they are not in one $W$-orbit (@prop:wgrp-fundamental-domain). By Harish-Chandra's theorem some element of $Z(\mathfrak{sl}_3)$ acts on the two modules by different numbers.
+Let $\mathfrak{g} = \mathfrak{sl}_3$. The modules $\mathbb{C}^3 = L(1, 0)$ and $(\mathbb{C}^3)^* = L(0, 1)$ are dual, and the Casimir element has the same value on both. For on $V^*$ it acts as the transpose of its action on $V$ (see also @eq:wchf-casimir-sl3). But $(1, 0) + \rho = (2, 1)$ and $(0, 1) + \rho = (1, 2)$ are two different points of the fundamental chamber. So they are not in one $W$-orbit (@prop:wgrp-fundamental-domain). By Harish-Chandra's theorem some element of $Z(\mathfrak{sl}_3)$ acts on the two modules by different numbers.
 :::
 
 ::: check chk:wchf-infinitesimal

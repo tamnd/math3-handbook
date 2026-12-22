@@ -39,7 +39,7 @@ $$ \dim L(a, b) = \tfrac16AB(A + B)(2A + B) . $$
 - $G_2$: $d_1 = 1$ and $d_2 = 3$. The roots $\alpha_1$, $\alpha_2$, $\alpha_1 + \alpha_2$, $2\alpha_1 + \alpha_2$, $3\alpha_1 + \alpha_2$ and $3\alpha_1 + 2\alpha_2$ give
 $$ \dim L(a, b) = \tfrac1{120}AB(A + B)(A + 2B)(A + 3B)(2A + 3B) . $$ {#eq:wchf-g2-dimension}
 
-For $B_2$ this gives $\dim L(1, 0) = 5$, $\dim L(0, 1) = 4$ and $\dim L(0, 2) = 10$. These are the vector module, the spin module and the adjoint module of $\mathfrak{so}_5$. For $G_2$ we get $7$, $14$, $27$ and $64$ at $(1, 0)$, $(0, 1)$, $(2, 0)$ and $(1, 1)$. @fig:wchf-g2-27 shows the weights of the module of dimension $27$.
+For $B_2$ this gives $\dim L(1, 0) = 5$, $\dim L(0, 1) = 4$ and $\dim L(0, 2) = 10$. These are the vector module, the spin module and the adjoint module of $\mathfrak{so}_5$. The formula also gives $\dim L(1, 1) = 16$ and $\dim L(2, 0) = 14$. For $G_2$ we get $7$, $14$, $27$ and $64$ at $(1, 0)$, $(0, 1)$, $(2, 0)$ and $(1, 1)$. @fig:wchf-g2-27 shows the weights of the module of dimension $27$.
 :::
 
 ::: figure fig:wchf-g2-27 {fig=a9-wchf-g2-27 width=0.8}
@@ -77,7 +77,7 @@ The product is an integer, but the partial products need not be integers. So the
 The dimensions of the modules $L(\omega_i)$ of the exceptional simple Lie algebras. Each number stands at the vertex $i$ of the Dynkin diagram, and the small number is $i$. The marked vertices belong to the adjoint modules, of the dimensions $14$, $52$, $78$, $133$ and $248$.
 :::
 
-The smallest modules that are not trivial have the dimensions $7$, $26$, $27$, $56$ and $248$, for $G_2$, $F_4$, $E_6$, $E_7$ and $E_8$. For $E_8$ the smallest one is the adjoint module, with highest weight $\omega_8$. The next fundamental module is $L(\omega_1)$, of dimension $3875$. These are values at fundamental weights, and they are enough: if $\lambda = \lambda' + \omega_i$ with $\lambda' \in \Lambda^+$, then each factor of @eq:wchf-dimension for $\lambda$ is at least the factor for $\omega_i$.
+The smallest modules that are not trivial have the dimensions $7$, $26$, $27$, $56$ and $248$, for $G_2$, $F_4$, $E_6$, $E_7$ and $E_8$. The first four belong to $\omega_1$ of $G_2$, $\omega_4$ of $F_4$, $\omega_1$ and $\omega_6$ of $E_6$, and $\omega_7$ of $E_7$. For $E_8$ the smallest one is the adjoint module, with highest weight $\omega_8$. The next fundamental module is $L(\omega_1)$, of dimension $3875$. These are values at fundamental weights, and they are enough: if $\lambda = \lambda' + \omega_i$ with $\lambda' \in \Lambda^+$, then each factor of @eq:wchf-dimension for $\lambda$ is at least the factor for $\omega_i$.
 
 ::: check chk:wchf-dimension
 1. Find the dimension of $L(3, 0)$ for $G_2$.

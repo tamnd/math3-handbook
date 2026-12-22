@@ -51,9 +51,9 @@ For $G_2$ make a table with the numbers $(\lambda + \rho, \alpha)$ for the six p
 ::: exercise exr:wchf-linked {level=2}
 This exercise proves one direction of @thm:wchf-harish-chandra.
 
-1. Let $\kappa \in \Lambda$, let $\alpha_i$ be a simple root, and put $\kappa' = s_i(\kappa + \rho) - \rho$. Show that $\kappa' = \kappa - k\alpha_i$ with $k = \langle\kappa + \rho, \alpha_i\rangle$.
-2. Show that $\chi_\kappa = \chi_{\kappa'}$. Use @lem:hwm-simple-step for $k \geq 1$.
-3. Show that $\chi_\kappa = \chi_{w(\kappa + \rho) - \rho}$ for all $w \in W$ and all $\kappa \in H^*$. For fixed $z$, first show that $\chi_\kappa(z)$ is a polynomial in the coordinates of $\kappa$.
+1. Let $\tau \in \Lambda$, let $\alpha_i$ be a simple root, and put $\tau' = s_i(\tau + \rho) - \rho$. Show that $\tau' = \tau - k\alpha_i$ with $k = \langle\tau + \rho, \alpha_i\rangle$.
+2. Show that $\chi_\tau = \chi_{\tau'}$. Use @lem:hwm-simple-step for $k \geq 1$.
+3. Show that $\chi_\tau = \chi_{w(\tau + \rho) - \rho}$ for all $w \in W$ and all $\tau \in H^*$. For fixed $z$, first show that $\chi_\tau(z)$ is a polynomial in the coordinates of $\tau$.
 :::
 
 ::: exercise exr:wchf-strings {level=3}
@@ -65,11 +65,11 @@ Prove @thm:wchf-freudenthal with modules of $\mathfrak{sl}_2$ in place of @eq:wc
 :::
 
 ::: exercise exr:wchf-laplacian {level=3}
-Prove @thm:wchf-character-formula without Verma modules. Work with complex coefficients in the group ring of $\tfrac12\Lambda$, and write $\chi = \operatorname{ch} L(\lambda)$. Define linear maps by $\Delta(e^\mu) = (\mu, \mu)e^\mu$ and $\nabla_\alpha(e^\mu) = (\mu, \alpha)e^\mu$, and a bilinear map by $B(e^\mu, e^\nu) = (\mu, \nu)e^{\mu + \nu}$.
+Prove @thm:wchf-character-formula without Verma modules. Work with complex coefficients in the group ring of $\tfrac12\Lambda$, and write $\chi = \operatorname{ch} L(\lambda)$. Define linear maps by $\mathcal{L}(e^\mu) = (\mu, \mu)e^\mu$ and $\nabla_\alpha(e^\mu) = (\mu, \alpha)e^\mu$, and a bilinear map by $B(e^\mu, e^\nu) = (\mu, \nu)e^{\mu + \nu}$.
 
-1. Show that $\Delta(fg) = \Delta(f)g + 2B(f, g) + f\Delta(g)$.
-2. Let $G_\alpha = \sum_\mu g_\alpha(\mu)e^\mu$ with the traces $g_\alpha(\mu)$ of the proof of @thm:wchf-freudenthal. Show that $(1 - e^{-\alpha})G_\alpha = \nabla_\alpha(\chi)$ and $(\lambda, \lambda + 2\rho)\chi = \Delta(\chi) + \sum_{\alpha \in \Phi^+} (1 + e^{-\alpha})G_\alpha$.
-3. Deduce that $\Delta(D\chi) = \lvert\lambda + \rho\rvert^2D\chi$.
+1. Show that $\mathcal{L}(fg) = \mathcal{L}(f)g + 2B(f, g) + f\mathcal{L}(g)$.
+2. Let $G_\alpha = \sum_\mu g_\alpha(\mu)e^\mu$ with the traces $g_\alpha(\mu)$ of the proof of @thm:wchf-freudenthal. Show that $(1 - e^{-\alpha})G_\alpha = \nabla_\alpha(\chi)$ and $(\lambda, \lambda + 2\rho)\chi = \mathcal{L}(\chi) + \sum_{\alpha \in \Phi^+} (1 + e^{-\alpha})G_\alpha$.
+3. Deduce that $\mathcal{L}(D\chi) = \lvert\lambda + \rho\rvert^2D\chi$.
 4. Prove the character formula.
 :::
 
@@ -99,7 +99,7 @@ Kostant's paper expresses multiplicities by the partition function. Here are two
 :::
 
 ::: exercise exr:wchf-adjoint-zero {level=4 source=freudenthal1954}
-Freudenthal's paper computes characters from the action of the Casimir element. Let $\mathfrak{g}$ be simple, so $\Phi$ is irreducible.
+This exercise uses the formula of Freudenthal's paper of 1954. Let $\mathfrak{g}$ be simple, so $\Phi$ is irreducible.
 
 1. Let $\theta$ be the highest root, so $\mathfrak{g} \cong L(\theta)$. Show from Freudenthal's formula at $\mu = 0$ that $\dim H = \sum_{\alpha \in \Phi} (\alpha, \alpha)$, and prove this equation also from @eq:rtsp-form-as-sum.
 2. Call the roots of the smallest length short. Show that exactly one short root $\theta_s$ is dominant.

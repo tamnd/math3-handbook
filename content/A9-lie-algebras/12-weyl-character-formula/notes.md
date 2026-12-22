@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Hermann Weyl proved the character formula in his papers of 1925 and 1926 on the representations of the semisimple groups [@weyl1925]. His proof used analysis on compact groups: the integration formula of @sec:wchf-link-a8 and the orthogonality of characters. Harish-Chandra determined the center of the enveloping algebra in 1951 [@harishchandra1951]. Freudenthal published his formula for the multiplicities in 1954 [@freudenthal1954]. Its proof is the trace computation of @sec:wchf-freudenthal. Kostant expressed the multiplicities by the partition function in 1959 [@kostant1959].
+Hermann Weyl proved the character formula in his papers of 1925 and 1926 on the representations of the semisimple groups [@weyl1925]. His proof used analysis on compact groups: the integration formula of @sec:wchf-link-a8 and the orthogonality of characters. Harish-Chandra determined the center of the enveloping algebra in 1951 [@harishchandra1951]. Freudenthal published his formula for the multiplicities in 1954 [@freudenthal1954]. The proof in this book is the trace computation of @sec:wchf-freudenthal. Kostant expressed the multiplicities by the partition function in 1959 [@kostant1959].
 
 The algebraic proof of @sec:wchf-character-formula needs only the Casimir element. A proof with the same steps, which builds the modules in another way, is in [@etingof2022, Section 26.4].
 

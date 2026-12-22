@@ -71,12 +71,12 @@ The plan is to show that $D$ is alternating, and then that only one strictly dom
 
 *$D$ is alternating.* Apply $s_i$ to @eq:wchf-denominator-half. By @lem:wgrp-simple-permutes it permutes the factors with $\alpha \neq \alpha_i$. The factor of $\alpha_i$ becomes $e^{-\alpha_i/2} - e^{\alpha_i/2}$, so it changes its sign. So $s_i(D) = -D$. The $s_i$ generate $W$ (@thm:wgrp-generated), so $w(D) = \varepsilon(w)D$ for all $w$.
 
-*One weight remains.* Multiply out @eq:wchf-denominator. The terms are $\pm e^{\rho - \gamma}$, where $\gamma$ is a sum of different positive roots. So every weight in $D$ is $\leq \rho$. The coefficient of $e^\rho$ is $1$, because only the empty sum gives $\gamma = 0$. Let $\nu$ be a strictly dominant weight with a coefficient $\neq 0$ in $D$. Then $\nu = \rho + \kappa$ with $\kappa \in \Lambda^+$, and $-\kappa = \rho - \nu$ is a sum $\sum k_i\alpha_i$ with $k_i \geq 0$. So
-$$ (\kappa, \kappa) = -\sum_i k_i(\kappa, \alpha_i) \leq 0 , $$
-and $\kappa = 0$. By @lem:wchf-alternating, $D = A_\rho$.
+*One weight remains.* Multiply out @eq:wchf-denominator. The terms are $\pm e^{\rho - \gamma}$, where $\gamma$ is a sum of different positive roots. So every weight in $D$ is $\leq \rho$. The coefficient of $e^\rho$ is $1$, because only the empty sum gives $\gamma = 0$. Let $\nu$ be a strictly dominant weight with a coefficient $\neq 0$ in $D$. Then $\nu = \rho + \tau$ with $\tau \in \Lambda^+$, and $-\tau = \rho - \nu$ is a sum $\sum k_i\alpha_i$ with $k_i \geq 0$. So
+$$ (\tau, \tau) = -\sum_i k_i(\tau, \alpha_i) \leq 0 , $$
+and $\tau = 0$. By @lem:wchf-alternating, $D = A_\rho$.
 :::
 
-The identity says that most of the $2^N$ terms of the product cancel, where $N$ is the number of positive roots. For $A_2$, $B_2$ and $G_2$ there are $8$, $16$ and $64$ terms, and $6$, $8$ and $12$ of them remain.
+The identity says that all but $\lvert W\rvert$ of the $2^N$ terms of the product cancel, where $N$ is the number of positive roots. For $A_2$, $B_2$ and $G_2$ there are $8$, $16$ and $64$ terms, and $6$, $8$ and $12$ of them remain.
 
 ::: example ex:wchf-vandermonde (The denominator of $\mathfrak{sl}_n$)
 Let $x_i = e^{\varepsilon_i}$, so $x_1 \cdots x_n = 1$. The positive roots are $\varepsilon_i - \varepsilon_j$ with $i < j$. Since $\varepsilon_1 + \dots + \varepsilon_n = 0$, we have $\rho = \sum_i (n - i)\varepsilon_i$. So $e^\rho = \prod_{i<j} x_i$, and
