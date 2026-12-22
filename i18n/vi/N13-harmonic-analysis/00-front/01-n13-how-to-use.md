@@ -10,7 +10,7 @@ Một tín hiệu là một tổng các sóng. Dịch mỗi sóng của nó đi 
 
 Lấy khối bằng 1 trên khoảng $[0, 1]$ và bằng 0 ở chỗ khác. Các sóng đã dịch cộng lại thành hàm $\frac{1}{\pi}\log\left|\frac{x}{x - 1}\right|$. Năng lượng, tức tích phân của bình phương, vẫn bằng 1, vì không sóng nào đổi độ lớn. Nhưng khối ban đầu bị chặn bởi 1, còn hàm mới không bị chặn. Ở khoảng cách $1/1000$ tới mép $x = 1$, giá trị của nó khoảng 2.2, và ở khoảng cách $10^{-6}$ thì khoảng 4.4. Ở xa, nó chỉ giảm như $1/(\pi x)$, nên tích phân của nó trên đường thẳng là vô hạn.
 
-Vậy hai chặn bị mất, một cho giá trị lớn nhất và một cho tích phân. Giữa chúng còn lại bao nhiêu? Với mỗi độ cao $\alpha > 0$, tập mà trên đó hàm mới có giá trị tuyệt đối lớn hơn $\alpha$ có độ dài $2/\sinh(\pi\alpha)$. Độ dài này là 0.17 với $\alpha = 1$ và nhỏ hơn 0.008 với $\alpha = 2$. Vậy các giá trị lớn là hiếm, và tích phân của $|\,\cdot\,|^p$ hữu hạn với mỗi $p$ thỏa mãn $1 < p < \infty$.
+Vậy hai cận bị mất, một cho giá trị lớn nhất và một cho tích phân. Giữa chúng còn lại bao nhiêu? Với mỗi độ cao $\alpha > 0$, tập mà trên đó hàm mới có giá trị tuyệt đối lớn hơn $\alpha$ có độ dài $2/\sinh(\pi\alpha)$. Độ dài này là 0.17 với $\alpha = 1$ và nhỏ hơn 0.008 với $\alpha = 2$. Vậy các giá trị lớn là hiếm, và tích phân của $|\,\cdot\,|^p$ hữu hạn với mỗi $p$ thỏa mãn $1 < p < \infty$.
 
 Cột mốc của cuốn sách này là định lý của Calderón và Zygmund. Nó nói rằng điều này đúng với mọi tín hiệu, với một hằng số cho mỗi $p$, và trong mọi số chiều. Nó đúng cho một lớp rộng các toán tử, các tích phân kỳ dị. Các nhân của chúng lớn ở gần một điểm đến mức các tích phân chỉ hội tụ nhờ sự triệt tiêu.
 
@@ -29,13 +29,13 @@ Trong $L^2$, định lý Plancherel thường cho bất đẳng thức này tron
 Khi đọc xong cuốn sách, bạn có thể:
 
 - kiểm soát một hàm bằng hàm cực đại của nó, trên các hình cầu, trên các hình lập phương và với một độ đo tổng quát;
-- chứng minh một chặn tại hai điểm đầu mút và thu được các chặn ở giữa chúng, bằng các định lý của Riesz và Thorin, của Marcinkiewicz, và của Stein;
+- chứng minh một cận tại hai điểm đầu mút và thu được các cận ở giữa chúng, bằng các định lý của Riesz và Thorin, của Marcinkiewicz, và của Stein;
 - cắt một hàm thành một phần tốt và một phần xấu, và chứng minh định lý của Calderón và Zygmund;
 - cắt một hàm thành các mảnh theo tần số, và đọc độ lớn cùng độ trơn của nó từ các mảnh;
 - quyết định với nhiều ký hiệu xem chúng có cho một toán tử bị chặn trên $L^p$ không;
 - dùng không gian BMO thay cho $L^\infty$, và không gian Hardy $H^1$ thay cho $L^1$;
 - kiểm tra một hàm trọng, và chuyển một ước lượng sang một không gian có trọng;
-- tìm số hạng chính của một tích phân dao động, và chặn sai số;
+- tìm số hạng chính của một tích phân dao động, và cận sai số;
 - chứng minh định lý của Stein và Tomas, và dùng nó cho phương trình Schrödinger;
 - dựng một tập có diện tích 0 chứa một đoạn thẳng đơn vị theo mọi phương, và nói nó cấm điều gì.
 
@@ -69,7 +69,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác hoặc cần cả một cuốn sách riêng. Định lý Carleson về chuỗi Fourier và chặn với lũy thừa bậc nhất của đặc trưng của một trọng $A_2$ là hai định lý như vậy. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Bốn chương kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục đó cho thấy chỗ chương gặp một cuốn sách ngoài bao đóng. Các cuốn sách đó là N11 Phương trình eliptic, N36 và N37. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
+Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác hoặc cần cả một cuốn sách riêng. Định lý Carleson về chuỗi Fourier và cận với lũy thừa bậc nhất của đặc trưng của một trọng $A_2$ là hai định lý như vậy. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Bốn chương kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục đó cho thấy chỗ chương gặp một cuốn sách ngoài bao đóng. Các cuốn sách đó là N11 Phương trình eliptic, N36 và N37. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
 
 ## Cách đọc
 
@@ -77,9 +77,9 @@ Chứng minh là nội dung chính của cuốn sách này, và phần lớn ch�
 
 Thứ nhất, nó thay đổi theo tỉ lệ thế nào? Thay $f(x)$ bằng $f(rx)$ và xem hai vế thay đổi ra sao. Một bất đẳng thức trên toàn không gian chỉ có thể đúng với mọi $f$ nếu hai vế thay đổi theo cùng một thừa số. Phép thử này mất một phút, và nó tìm ra các số mũ duy nhất có thể xảy ra.
 
-Thứ hai, điều gì xảy ra tại các điểm đầu mút? Một định lý cho $1 < p < \infty$ có một hằng số phụ thuộc vào $p$. Hãy hỏi nó tăng thế nào khi $p$ dần tới 1 và tới $\infty$, và điều gì đúng tại $p = 1$. Chặn yếu, không gian BMO và không gian Hardy là ba câu trả lời cho câu hỏi này.
+Thứ hai, điều gì xảy ra tại các điểm đầu mút? Một định lý cho $1 < p < \infty$ có một hằng số phụ thuộc vào $p$. Hãy hỏi nó tăng thế nào khi $p$ dần tới 1 và tới $\infty$, và điều gì đúng tại $p = 1$. Cận yếu, không gian BMO và không gian Hardy là ba câu trả lời cho câu hỏi này.
 
-Thứ ba, toán tử đã được định nghĩa cho những hàm nào? Thường thì công thức chỉ có nghĩa với các hàm trơn. Khi đó bất đẳng thức mở rộng toán tử ra toàn bộ $L^p$, và nó không nói rằng công thức đúng ở đó. Điều ấy cần một chặn cho một hàm cực đại, và nó là một định lý riêng.
+Thứ ba, toán tử đã được định nghĩa cho những hàm nào? Thường thì công thức chỉ có nghĩa với các hàm trơn. Khi đó bất đẳng thức mở rộng toán tử ra toàn bộ $L^p$, và nó không nói rằng công thức đúng ở đó. Điều ấy cần một cận cho một hàm cực đại, và nó là một định lý riêng.
 
 Một vài hàm trở lại trong nhiều chương. Hãy thử mỗi định lý mới trên chúng.
 
@@ -105,7 +105,7 @@ $H^1(\mathbb{R}^n)$ là không gian Hardy. Trong N8, cùng ký hiệu đó là m
 
 ## Năm phần
 
-Phần I, các Chương 1 và 2, có hai công cụ mà mọi chương sau dùng. Chương 1 nghiên cứu hàm cực đại trên các hình lập phương, với các độ đo tổng quát và tại điểm đầu mút $p = 1$. Chương 2 chứng minh các định lý của Riesz và Thorin và của Marcinkiewicz. Chúng biến hai chặn thành mọi chặn ở giữa. Phần II, các Chương 3 và 4, nói về các tích phân kỳ dị. Chương 3 chứng minh định lý của M. Riesz về biến đổi Hilbert, trên đường thẳng và trên đường tròn. Chương 4 cắt một hàm thành một phần tốt và một phần xấu, và chứng minh cột mốc.
+Phần I, các Chương 1 và 2, có hai công cụ mà mọi chương sau dùng. Chương 1 nghiên cứu hàm cực đại trên các hình lập phương, với các độ đo tổng quát và tại điểm đầu mút $p = 1$. Chương 2 chứng minh các định lý của Riesz và Thorin và của Marcinkiewicz. Chúng biến hai cận thành mọi cận ở giữa. Phần II, các Chương 3 và 4, nói về các tích phân kỳ dị. Chương 3 chứng minh định lý của M. Riesz về biến đổi Hilbert, trên đường thẳng và trên đường tròn. Chương 4 cắt một hàm thành một phần tốt và một phần xấu, và chứng minh cột mốc.
 
 Phần III, các Chương 5 và 6, cắt một hàm theo tần số. Chương 5 chứng minh rằng hàm bình phương của các mảnh có độ lớn của hàm trong $L^p$. Chương 6 quyết định những ký hiệu nào cho một toán tử bị chặn, bằng các định lý của Mikhlin và của Marcinkiewicz.
 

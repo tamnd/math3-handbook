@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể cắt một hàm theo độ cao, theo các hình lập phương và theo tần số, và chứng minh một chặn trong $L^p$ từ các chặn tại hai điểm đầu mút. Bạn biết các tích phân kỳ dị với các điểm đầu mút của chúng trong BMO và trong không gian Hardy, và bạn có thể chuyển các chặn của chúng sang các không gian có trọng. Bạn cũng biết độ cong cho điều gì: biến đổi Fourier của một mặt giảm ở vô cực, và các ống mảnh theo nhiều phương vẫn phủ một tập có độ đo 0. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể cắt một hàm theo độ cao, theo các hình lập phương và theo tần số, và chứng minh một cận trong $L^p$ từ các cận tại hai điểm đầu mút. Bạn biết các tích phân kỳ dị với các điểm đầu mút của chúng trong BMO và trong không gian Hardy, và bạn có thể chuyển các cận của chúng sang các không gian có trọng. Bạn cũng biết độ cong cho điều gì: biến đổi Fourier của một mặt giảm ở vô cực, và các ống mảnh theo nhiều phương vẫn phủ một tập có độ đo 0. Các kỹ năng này mở ra nhiều con đường.
 
 ## N11 Phương trình eliptic
 
@@ -22,7 +22,7 @@ Một nhân tử có một ký hiệu chỉ phụ thuộc vào $\xi$. N19 cho ph
 
 ## N22 Phương trình tiến hóa
 
-Mục 11.5 đã chặn một nghiệm của phương trình Schrödinger tự do trong một không gian $L^q$ của không gian và thời gian. N22 chứng minh các chặn như vậy cho cả một dải các số mũ, và dùng chúng để giải các phương trình có một số hạng phi tuyến. Các mảnh tần số của Chương 5 ước lượng các tích. Cột mốc của nó là định lý Leray: hệ phương trình Navier-Stokes trong $\mathbb{R}^3$ có một nghiệm yếu toàn cục với mỗi vận tốc ban đầu có năng lượng hữu hạn. Nó cũng cần N11.
+Mục 11.5 đã cận một nghiệm của phương trình Schrödinger tự do trong một không gian $L^q$ của không gian và thời gian. N22 chứng minh các cận như vậy cho cả một dải các số mũ, và dùng chúng để giải các phương trình có một số hạng phi tuyến. Các mảnh tần số của Chương 5 ước lượng các tích. Cột mốc của nó là định lý Leray: hệ phương trình Navier-Stokes trong $\mathbb{R}^3$ có một nghiệm yếu toàn cục với mỗi vận tốc ban đầu có năng lượng hữu hạn. Nó cũng cần N11.
 
 ## N29 Lý thuyết hàm hình học
 
@@ -38,11 +38,11 @@ Các Chương 11 và 12 đã phát biểu ba giả thuyết và chứng minh m�
 
 ## N37 Hội tụ từng điểm và giải tích thời gian-tần số
 
-Mục 3.6 đã phát biểu định lý Carleson và cho thấy một chặn cho tổng riêng lớn nhất cho điều gì. N37 chứng minh chặn này: chuỗi Fourier của một hàm trong $L^2$ của đường tròn hội tụ hầu khắp nơi. Chứng minh cắt một hàm đồng thời theo thời gian và theo tần số. Cuốn này cũng chứng minh các chặn có trọng tốt nhất mà Chương 9 đã phát biểu. Nó cũng cần N16 Lý thuyết ergodic.
+Mục 3.6 đã phát biểu định lý Carleson và cho thấy một cận cho tổng riêng lớn nhất cho điều gì. N37 chứng minh cận này: chuỗi Fourier của một hàm trong $L^2$ của đường tròn hội tụ hầu khắp nơi. Chứng minh cắt một hàm đồng thời theo thời gian và theo tần số. Cuốn này cũng chứng minh các cận có trọng tốt nhất mà Chương 9 đã phát biểu. Nó cũng cần N16 Lý thuyết ergodic.
 
 ## T19 Phương pháp đường tròn
 
-Bổ đề van der Corput của Chương 10 chặn các tích phân, và nó có một dạng cho các tổng trên các số nguyên. T19 đếm các nghiệm nguyên của các phương trình bằng các tổng như vậy. Cột mốc của nó là định lý của Bourgain, Demeter và Guth về giá trị trung bình Vinogradov, trong mọi bậc. Nó cũng cần T3.
+Bổ đề van der Corput của Chương 10 cận các tích phân, và nó có một dạng cho các tổng trên các số nguyên. T19 đếm các nghiệm nguyên của các phương trình bằng các tổng như vậy. Cột mốc của nó là định lý của Bourgain, Demeter và Guth về giá trị trung bình Vinogradov, trong mọi bậc. Nó cũng cần T3.
 
 ## Các cuốn sách khác
 
@@ -54,4 +54,4 @@ Năm cuốn sách sau bao quát phần lớn nội dung của cuốn này, mỗi
 - P. Mattila, *Fourier Analysis and Hausdorff Dimension*, tiếp nối các Chương 10 đến 12, với số chiều của các tập ở trung tâm.
 - C. Demeter, *Fourier Restriction, Decoupling, and Applications*, tiếp nối Chương 11 đến các định lý mới hơn.
 
-Hãy đọc lại ghi chép của chính bạn với một câu hỏi trong đầu. Với mỗi định lý, hàm đã bị cắt thế nào, và chặn nào đã được dùng trên mảnh nào? Một số nhát cắt được làm ở một độ cao, một số theo các hình lập phương, và một số theo tần số. Một người đọc nêu được nhát cắt và hai chặn của mỗi chứng minh có thể tìm lại chứng minh đó.
+Hãy đọc lại ghi chép của chính bạn với một câu hỏi trong đầu. Với mỗi định lý, hàm đã bị cắt thế nào, và cận nào đã được dùng trên mảnh nào? Một số nhát cắt được làm ở một độ cao, một số theo các hình lập phương, và một số theo tần số. Một người đọc nêu được nhát cắt và hai cận của mỗi chứng minh có thể tìm lại chứng minh đó.
