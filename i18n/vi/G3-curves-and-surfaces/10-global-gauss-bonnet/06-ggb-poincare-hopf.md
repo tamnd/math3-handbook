@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ và định lý Poincaré-Hopf
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/06-ggb-poincare-hopf.md
-source_hash: "b87301e6"
+source_hash: "8ed9b695"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ \mathbf{c}(u, v) = \big( \mathbf{w} \cdot \mathbf{e}_1, \ \mathbf{w} \cdot \m
 từ $U$ vào $\mathbb{R}^2$, bằng $\mathbf{0}$ đúng tại các không điểm của $\mathbf{w}$.
 
 ::: definition def:ggb-index (Chỉ số của một không điểm)
-Cho $\mathbf{p}$ là một không điểm cô lập của một trường vectơ $\mathbf{w}$ trên một mặt định hướng, cho $\mathbf{x} \colon U \to S$ là một bản đồ dương với $\mathbf{x}(\mathbf{q}) = \mathbf{p}$, và cho $r > 0$ đủ nhỏ để hình tròn đóng bán kính $r$ quanh $\mathbf{q}$ nằm trong $U$ và không chứa không điểm nào khác. Cho $\boldsymbol{\beta}_r(t) = \mathbf{q} + r(\cos t, \sin t)$ với $0 \le t \le 2\pi$. **Chỉ số** của $\mathbf{w}$ tại $\mathbf{p}$ là số vòng quấn
+Cho $\mathbf{p}$ là một không điểm cô lập của một trường vectơ $\mathbf{w}$ trên một mặt định hướng, và cho $\mathbf{x} \colon U \to S$ là một bản đồ dương với $\mathbf{x}(\mathbf{q}) = \mathbf{p}$. Cho $r > 0$ đủ nhỏ để hình tròn đóng bán kính $r$ quanh $\mathbf{q}$ nằm trong $U$ và không chứa không điểm nào khác. Cho $\boldsymbol{\beta}_r(t) = \mathbf{q} + r(\cos t, \sin t)$ với $0 \le t \le 2\pi$. **Chỉ số** của $\mathbf{w}$ tại $\mathbf{p}$ là số vòng quấn
 $$ I_{\mathbf{p}}(\mathbf{w}) = w(\mathbf{c} \circ \boldsymbol{\beta}_r, \mathbf{0}) . $$ {#eq:ggb-index}
 :::
 

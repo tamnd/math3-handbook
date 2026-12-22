@@ -1,7 +1,7 @@
 ---
 title: Holonomy
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/05-lgb-holonomy.md
-source_hash: "09d0b0f8"
+source_hash: "b802d072"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,10 @@ Chương 8 định nghĩa phép chuyển song song dọc theo một đường co
 
 Một trường song song giữ nguyên độ dài, vì $(\mathbf{w} \cdot \mathbf{w})' = 2\,\mathbf{w}' \cdot \mathbf{w} = 2\,\frac{D\mathbf{w}}{dt} \cdot \mathbf{w} = 0$, do $\mathbf{w}' - D\mathbf{w}/dt$ pháp tuyến với mặt. Nó cũng giữ nguyên góc: nếu $\mathbf{v}$ và $\mathbf{w}$ là các trường song song đơn vị dọc theo một cạnh và $\varphi$ là một góc từ $\mathbf{v}$ đến $\mathbf{w}$, thì $\varphi' = 0$ theo @thm:lgb-angle-derivative. Dọc theo một đa giác cong $\varphi$ liên tục, theo @thm:gpc-lifting, và là hằng trên mỗi cạnh, nên nó là hằng.
 
-Bây giờ cho $\boldsymbol{\alpha} \colon [0, \ell] \to S$ là một đa giác cong đóng trên một mặt định hướng, với $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. Cho $\mathbf{v}$ là trường song song dọc theo nó với một vectơ đơn vị $\mathbf{v}(0)$, và cho $\Delta$ là một góc từ $\mathbf{v}(0)$ đến $\mathbf{v}(\ell)$ trong mặt phẳng tiếp xúc $T_{\mathbf{p}}S$, sao cho $\mathbf{v}(\ell)$ là $\mathbf{v}(0)$ quay một góc $\Delta$. Với một trường song song đơn vị thứ hai $\mathbf{w}$, góc từ $\mathbf{v}$ đến $\mathbf{w}$ là như nhau tại $0$ và tại $\ell$. Vậy $\mathbf{w}(\ell)$ là $\mathbf{w}(0)$ quay cùng góc $\Delta$. Vì phép chuyển song song giữ nguyên độ dài, điều này đúng với mọi vectơ tiếp xúc tại $\mathbf{p}$, dù độ dài của nó là bao nhiêu.
+Bây giờ cho $\boldsymbol{\alpha} \colon [0, \ell] \to S$ là một đa giác cong đóng trên một mặt định hướng, với $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. Cho $\mathbf{v}$ là trường song song dọc theo nó với một vectơ đơn vị $\mathbf{v}(0)$. Cho $\Delta$ là một góc từ $\mathbf{v}(0)$ đến $\mathbf{v}(\ell)$ trong mặt phẳng tiếp xúc $T_{\mathbf{p}}S$, sao cho $\mathbf{v}(\ell)$ là $\mathbf{v}(0)$ quay một góc $\Delta$. Với một trường song song đơn vị thứ hai $\mathbf{w}$, góc từ $\mathbf{v}$ đến $\mathbf{w}$ là như nhau tại $0$ và tại $\ell$. Vậy $\mathbf{w}(\ell)$ là $\mathbf{w}(0)$ quay cùng góc $\Delta$. Vì phép chuyển song song giữ nguyên độ dài, điều này đúng với mọi vectơ tiếp xúc tại $\mathbf{p}$, dù độ dài của nó là bao nhiêu.
 
 ::: definition def:lgb-holonomy (Góc holonomy)
-Cho $\boldsymbol{\alpha}$ là một đa giác cong đóng trên một mặt định hướng, với $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. **Góc holonomy** của $\boldsymbol{\alpha}$ là số $\Delta$, xác định sai khác một bội của $2\pi$, sao cho phép chuyển song song dọc theo $\boldsymbol{\alpha}$ biến mỗi vectơ tiếp xúc tại $\mathbf{p}$ thành chính vectơ đó quay một góc $\Delta$ trong $T_{\mathbf{p}}S$.
+Cho $\boldsymbol{\alpha}$ là một đa giác cong đóng trên một mặt định hướng, với $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. **Góc holonomy** của $\boldsymbol{\alpha}$ là số $\Delta$ sao cho phép chuyển song song dọc theo $\boldsymbol{\alpha}$ biến mỗi vectơ tiếp xúc tại $\mathbf{p}$ thành chính vectơ đó quay một góc $\Delta$ trong $T_{\mathbf{p}}S$. Nó được xác định sai khác một bội của $2\pi$.
 :::
 
 ::: lean def:lgb-holonomy

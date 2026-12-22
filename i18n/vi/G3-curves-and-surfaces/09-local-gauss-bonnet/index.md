@@ -1,7 +1,7 @@
 ---
 title: "Định lý Gauss-Bonnet địa phương"
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/index.md
-source_hash: "b8cdd606"
+source_hash: "4e3c9410"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một tam giác trắc địa trên mặt cầu đơn vị, được cắt ra b�
 
 Chương này chứng minh định lý Gauss-Bonnet địa phương: với một miền đơn $R$ của một mặt, được bao bởi một đường cong có góc,
 $$ \oint \kappa_g\,ds + \iint_R K\,dA + \sum \theta_i = 2\pi , $$
-trong đó các $\theta_i$ là các góc ngoài tại các đỉnh góc. Chứng minh lấy một hệ khung trên một bản đồ, đo sự quay của biên so với hệ khung đó, và dùng định lý Green để biến sự xoắn của hệ khung thành tích phân của $K$. Sau đó định lý cho tổng các góc của tam giác trắc địa, công thức Girard cho diện tích của một tam giác cầu, góc quay của một vectơ được mang quanh một vòng kín, sự quay chậm của con lắc Foucault, và những giới hạn cho các đường trắc địa ở nơi $K \le 0$.
+trong đó các $\theta_i$ là các góc ngoài tại các đỉnh góc. Chứng minh lấy một hệ khung trên một bản đồ, đo sự quay của biên so với hệ khung đó, và dùng định lý Green để biến sự xoắn của hệ khung thành tích phân của $K$. Sau đó định lý cho tổng các góc của tam giác trắc địa, công thức Girard cho diện tích của một tam giác cầu, và góc quay của một vectơ được mang quanh một vòng kín. Nó cũng cho sự quay chậm của con lắc Foucault, và những giới hạn cho các đường trắc địa ở nơi $K \le 0$.
 
 ## Mục tiêu
 

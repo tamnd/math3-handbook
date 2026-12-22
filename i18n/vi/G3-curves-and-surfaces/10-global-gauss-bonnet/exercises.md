@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/exercises.md
-source_hash: "9398dfff"
+source_hash: "5bc449df"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Dùng @lem:ggb-gluing.
 :::
 
 ::: exercise exr:ggb-bonnet1848 {level=4 source=bonnet1848}
-Trong công trình năm 1848 về lý thuyết tổng quát của các mặt [@bonnet1848], Bonnet mở rộng định lý của Gauss về các tam giác trắc địa cho một miền được bao bởi một đường cong đóng bất kỳ trên một mặt. Ông dùng độ cong trắc địa của biên, tức là độ cong của đường cong nhìn trong mặt phẳng tiếp xúc, và ông tìm ra rằng tích phân của nó dọc theo biên cộng với độ cong tích phân của miền bằng $2\pi$ đối với một miền kiểu hình tròn.
+Trong công trình năm 1848 về lý thuyết tổng quát của các mặt [@bonnet1848], Bonnet mở rộng định lý của Gauss về các tam giác trắc địa cho một miền được bao bởi một đường cong đóng bất kỳ trên một mặt. Ông dùng độ cong trắc địa của biên, tức là độ cong của đường cong nhìn trong mặt phẳng tiếp xúc. Ông tìm ra rằng tích phân của nó dọc theo biên cộng với độ cong tích phân của miền bằng $2\pi$ đối với một miền kiểu hình tròn.
 
 1. Viết khẳng định của Bonnet theo ký hiệu của @thm:lgb-gauss-bonnet. Vai trò của các góc trong đó là gì?
 2. Suy ra từ nó định lý của Gauss rằng các góc của một tam giác trắc địa cộng lại bằng $\pi$ cộng với độ cong tích phân.
@@ -118,7 +118,7 @@ Trong phần thứ ba của công trình về các đường cong xác định b
 :::
 
 ::: exercise exr:ggb-hopf1927 {level=4 source=hopf1927}
-Trong "Vektorfelder in n-dimensionalen Mannigfaltigkeiten" [@hopf1927], Hopf chứng minh rằng tổng các chỉ số của một trường vectơ có các không điểm cô lập trên một đa tạp đóng có số chiều bất kỳ bằng đặc trưng Euler của nó, một số được định nghĩa bằng một phân tích ô theo cùng cách như $V - E + F$.
+Trong "Vektorfelder in n-dimensionalen Mannigfaltigkeiten" [@hopf1927], Hopf chứng minh rằng tổng các chỉ số của một trường vectơ có các không điểm cô lập trên một đa tạp đóng có số chiều bất kỳ bằng đặc trưng Euler của nó. Số này được định nghĩa bằng một phân tích ô theo cùng cách như $V - E + F$.
 
 1. Trên mặt cầu $x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1$ trong $\mathbb{R}^4$, chứng tỏ rằng $\mathbf{w}(\mathbf{x}) = (-x_2, x_1, -x_4, x_3)$ tiếp xúc và không có không điểm nào. Định lý của Hopf nói gì về đặc trưng Euler của mặt cầu này?
 2. Tìm một trường không có không điểm nào trên đường tròn $x_1^2 + x_2^2 = 1$, và giải thích vì sao cùng ý tưởng đó không dùng được trên $S^2$.
