@@ -24,7 +24,7 @@ Theo công thức độ dài không phần tử nào của $W$ dài hơn $N = \l
 :::
 
 ::: definition def:wgrp-longest (Phần tử dài nhất)
-Ta gọi **phần tử dài nhất của nhóm Weyl** đối với $\Delta$ là phần tử $w_0$ của @prop:wgrp-longest.
+Theo định nghĩa, **phần tử dài nhất của nhóm Weyl** đối với $\Delta$ là phần tử $w_0$ của @prop:wgrp-longest.
 :::
 
 Nó gửi buồng cơ bản $C$ đến buồng đối diện $-C$. Vậy cả $N$ gương ngăn cách $C$ với $w_0C$, và một hành lang của một từ ngắn nhất của $w_0$ vượt qua mỗi gương một lần.

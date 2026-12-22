@@ -1,5 +1,5 @@
 ---
-title: "Các đối xứng của hình lục giác"
+title: "Các phép đối xứng của hình lục giác"
 source: content/A9-lie-algebras/08-weyl-group/01-wgrp-opening.md
 source_hash: "3c66f209"
 translator: agent
@@ -25,7 +25,7 @@ Ta cho một hoán vị $w$ tác động bởi $w\varepsilon_i = \varepsilon_{w(
 | $s_2s_1$ | $(1\ 3\ 2)$ | phép quay góc $240^\circ$ |
 | $s_1s_2s_1 = s_2s_1s_2$ | $(1\ 3)$ | phép phản xạ |
 
-Hai phép phản xạ là đủ: phép thứ ba là $s_1s_2s_1$. Sáu ánh xạ hoán vị các đỉnh của hình lục giác trong @fig:wgrp-opening. Nhưng chúng không phải là mọi đối xứng của hình lục giác, vốn có $12$. Phép quay góc $60^\circ$ không thuộc nhóm, và $-1$ cũng không.
+Hai phép phản xạ là đủ: phép thứ ba là $s_1s_2s_1$. Sáu ánh xạ hoán vị các đỉnh của hình lục giác trong @fig:wgrp-opening. Nhưng chúng không phải là mọi phép đối xứng của hình lục giác, vì hình này có $12$ phép. Phép quay góc $60^\circ$ không thuộc nhóm, và $-1$ cũng không.
 
 ## Hình vuông và $G_2$
 
@@ -48,7 +48,7 @@ Hai cột cuối trùng nhau. Từ đó có ba câu hỏi.
 - Trong mỗi hình hai phép phản xạ sinh ra nhóm. Trong trường hợp tổng quát ta cần bao nhiêu, và giữa chúng có những hệ thức nào?
 
 ::: check chk:wgrp-opening
-1. Tính $s_1s_2$ và $s_2s_1$ như các hoán vị theo quy tắc nhân tử bên phải tác động trước. So sánh với bảng.
+1. Tính $s_1s_2$ và $s_2s_1$ như các hoán vị theo quy tắc thừa số bên phải tác động trước. So sánh với bảng.
 2. Nhóm nào trong ba nhóm chứa $-1$?
-3. Kể tên sáu đối xứng của hình lục giác không thuộc nhóm của $A_2$.
+3. Kể tên sáu phép đối xứng của hình lục giác không thuộc nhóm của $A_2$.
 :::

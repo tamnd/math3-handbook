@@ -13,7 +13,7 @@ Một phần tử của $W$ là một tích của các phép phản xạ đơn t
 Một từ là một dãy hữu hạn $(i_1, \dots, i_k)$ các chỉ số từ $1$ đến $\ell$. Tích của nó là $s_{i_1}s_{i_2}\cdots s_{i_k}$, và trên một vectơ chữ cái cuối $s_{i_k}$ của nó tác động trước. Theo @thm:wgrp-generated mọi $w \in W$ là tích của một từ.
 
 ::: definition def:wgrp-length (Độ dài)
-Ta gọi **độ dài trong nhóm Weyl** của $w \in W$ là số $k$ nhỏ nhất sao cho $w$ là một tích của $k$ phép phản xạ đơn. Ta viết $\ell(w)$. Một từ ngắn nhất của $w$ là một từ với $\ell(w)$ chữ cái và với tích $w$.
+Theo định nghĩa, **độ dài trong nhóm Weyl** của $w \in W$ là số $k$ nhỏ nhất sao cho $w$ là một tích của $k$ phép phản xạ đơn. Ta viết $\ell(w)$. Một từ ngắn nhất của $w$ là một từ với $\ell(w)$ chữ cái và với tích $w$.
 :::
 
 Độ dài phụ thuộc vào cơ sở nghiệm. Ta có $\ell(w) = 0$ chỉ với $w = e$, và $\ell(w) = 1$ đúng với các phép phản xạ đơn. Từ theo thứ tự ngược lại cho $w^{-1}$, nên $\ell(w^{-1}) = \ell(w)$.
@@ -101,7 +101,7 @@ for _, b := range pos {
 Trong $A_n$ công thức nói về các hoán vị. Các nghiệm dương là $\varepsilon_i - \varepsilon_j$ với $i < j$, và $w(\varepsilon_i - \varepsilon_j) = \varepsilon_{w(i)} - \varepsilon_{w(j)}$. Vậy $\ell(w)$ là số các cặp $i < j$ với $w(i) > w(j)$, tức là các nghịch thế của hoán vị. Với hoán vị $3142$ các cặp giá trị sai thứ tự là $31$, $32$ và $42$, nên độ dài là $3$.
 
 ::: figure fig:wgrp-length-a3 {fig=a9-wgrp-length-a3 width=1}
-$24$ phần tử của $W(A_3) = S_4$ xếp thành hàng theo độ dài, mỗi phần tử viết thành danh sách $w(1)w(2)w(3)w(4)$. Độ dài ở bên trái, và số các phần tử có độ dài này ở bên phải. $36$ đường nối $w$ và $ws_i$, phần tử này đổi chỗ hai vị trí kề nhau của danh sách.
+$24$ phần tử của $W(A_3) = S_4$ xếp thành hàng theo độ dài, mỗi phần tử viết thành danh sách $w(1)w(2)w(3)w(4)$. Độ dài ở bên trái, và số các phần tử có độ dài này ở bên phải. $36$ đường nối $w$ và $ws_i$; bước này đổi chỗ hai vị trí kề nhau của danh sách.
 :::
 
 @fig:wgrp-length-a3 cho thấy các số $1, 3, 5, 6, 5, 3, 1$ phần tử ứng với mỗi độ dài. Để đếm chúng trong một kiểu khác, hãy chạy @alg:wgrp-orbit từ điểm có $p_j = 1$ với mọi $j$. Mục tiếp theo chứng tỏ rằng quỹ đạo này có một điểm cho mỗi phần tử của $W$. Số bước đến điểm $wv$ là $\ell(w)$.

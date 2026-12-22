@@ -115,11 +115,11 @@ Cho $u_a = s_{i_{a+1}}\cdots s_{i_k}$. Khi đó $\gamma_a = u_a^{-1}(\alpha_{i_a
 
 1. Theo phần 3 của @prop:wgrp-finite, $s_{\gamma_a} = u_a^{-1}s_{i_a}u_a$. Vì $w = s_{i_1}\cdots s_{i_a}u_a$, ta được $ws_{\gamma_a} = s_{i_1}\cdots s_{i_a}s_{i_a}u_a = s_{i_1}\cdots s_{i_{a-1}}u_a$.
 
-2. Giả sử $\gamma_a = \pm\gamma_b$ với $a < b$. Khi đó $s_{\gamma_a} = s_{\gamma_b}$. Theo phần 1 từ này không có $i_a$ và từ này không có $i_b$ có cùng tích. Ta giản ước các chữ cái chung ở hai đầu và được
+2. Giả sử $\gamma_a = \pm\gamma_b$ với $a < b$. Khi đó $s_{\gamma_a} = s_{\gamma_b}$. Theo phần 1 từ này sau khi bỏ $i_a$ và từ này sau khi bỏ $i_b$ có cùng tích. Ta giản ước các chữ cái chung ở hai đầu và được
 $$ s_{i_{a+1}}\cdots s_{i_b} = s_{i_a}s_{i_{a+1}}\cdots s_{i_{b-1}} . $$
 Nhân với $s_{i_a}$ ở bên trái: $s_{i_a}s_{i_{a+1}}\cdots s_{i_b} = s_{i_{a+1}}\cdots s_{i_{b-1}}$. Vậy $w$ là tích của một từ với $k - 2$ chữ cái, một mâu thuẫn.
 
-3. Đặt $\beta_k = \beta$ và $\beta_{a-1} = s_{i_a}\beta_a$, nên $\beta_a = u_a\beta$. Theo @lem:wgrp-simple-permutes, áp dụng cho $\beta_a$ hoặc $-\beta_a$, dấu của $\beta_a$ và $\beta_{a-1}$ khác nhau khi và chỉ khi $\beta_a = \pm\alpha_{i_a}$. Điều này có nghĩa là $\beta = \pm\gamma_a$. Theo phần 2 điều này xảy ra với nhiều nhất một $a$. Vậy $w\beta = \beta_0$ âm khi và chỉ khi $\beta$ là một trong các nghiệm $\pm\gamma_a$. Với mỗi $a$ đúng một trong $\gamma_a$ và $-\gamma_a$ dương, và theo phần 2 các nghiệm dương này, $k$ nghiệm, là khác nhau. Do đó $n(w) = k = \ell(w)$.
+3. Đặt $\beta_k = \beta$ và $\beta_{a-1} = s_{i_a}\beta_a$, nên $\beta_a = u_a\beta$. Theo @lem:wgrp-simple-permutes, áp dụng cho $\beta_a$ hoặc $-\beta_a$, dấu của $\beta_a$ và $\beta_{a-1}$ khác nhau khi và chỉ khi $\beta_a = \pm\alpha_{i_a}$. Điều này có nghĩa là $\beta = \pm\gamma_a$. Theo phần 2 điều này xảy ra với nhiều nhất một $a$. Vậy $w\beta = \beta_0$ âm khi và chỉ khi $\beta$ là một trong các nghiệm $\pm\gamma_a$. Với mỗi $a$ đúng một trong $\gamma_a$ và $-\gamma_a$ dương, và theo phần 2 cả $k$ nghiệm dương này khác nhau. Do đó $n(w) = k = \ell(w)$.
 :::
 
 ::: solution exr:wgrp-longest
@@ -248,7 +248,7 @@ $$ p = (x + 1)P_7 - xP_2P_4 . $$
 
 3. Ta có $(x^5 + 1)(x^3 + 1) = x^8 + x^5 + x^3 + 1$. Ta nhân $p$ với mỗi số hạng này và cộng lại. Mọi số hạng triệt tiêu trừ $x^{16} + x^{15} + x + 1 = (x^{15} + 1)(x + 1)$.
 
-Các nghiệm của đa thức $x^{15} + 1$ là $15$ số $z$ với $z^{15} = -1$. Cấp của chúng như các căn của đơn vị là $2d$ với $d$ là một ước của $15$, tức là $2$, $6$, $10$ hoặc $30$. Các nghiệm của $x^5 + 1$ là các số cấp $2$ hoặc $10$, và các nghiệm của $x^3 + 1$ là các số cấp $2$ hoặc $6$. Mọi đa thức này có các nghiệm đơn. Ở vế phải $-1$ là một nghiệm kép, và ở vế trái hai nhân tử đã biết chiếm trọn nghiệm này. Vậy các nghiệm của $p$ là các số có cấp đúng bằng $30$. Đó là $e^{2\pi ik/30}$ với $k = 1, 7, 11, 13, 17, 19, 23, 29$, tám số khác nhau.
+Các nghiệm của đa thức $x^{15} + 1$ là $15$ số $z$ với $z^{15} = -1$. Cấp của chúng với tư cách là các căn của đơn vị là $2d$ với $d$ là một ước của $15$, tức là $2$, $6$, $10$ hoặc $30$. Các nghiệm của $x^5 + 1$ là các số cấp $2$ hoặc $10$, và các nghiệm của $x^3 + 1$ là các số cấp $2$ hoặc $6$. Mọi đa thức này có các nghiệm đơn. Ở vế phải $-1$ là một nghiệm kép, và ở vế trái hai thừa số đã biết chiếm trọn nghiệm này. Vậy các nghiệm của $p$ là các số có cấp đúng bằng $30$. Đó là $e^{2\pi ik/30}$ với $k = 1, 7, 11, 13, 17, 19, 23, 29$, tám số khác nhau.
 
 Vậy $c$ có tám trị riêng khác nhau và chéo hóa được trên $\mathbb{C}$. Lũy thừa bậc $k$ của nó là ánh xạ đồng nhất khi và chỉ khi mọi trị riêng có lũy thừa bậc $k$ bằng $1$. Do đó cấp của $c$ là $30$, và $h_W = 30$.
 :::

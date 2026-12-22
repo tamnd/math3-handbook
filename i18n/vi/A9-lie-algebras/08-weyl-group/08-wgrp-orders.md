@@ -67,7 +67,7 @@ Bây giờ @alg:wgrp-order cho các cấp. Với $E_8$ các kích thước của
 ## Tích của mọi phép phản xạ đơn
 
 ::: definition def:wgrp-coxeter-number (Số Coxeter)
-Cho $\Phi$ là một hệ nghiệm bất khả quy với cơ sở nghiệm $\alpha_1, \dots, \alpha_\ell$. Ta gọi **số Coxeter của hệ nghiệm** $\Phi$ là cấp $h_W$ của phần tử $c = s_1s_2\cdots s_\ell$ của $W$.
+Cho $\Phi$ là một hệ nghiệm bất khả quy với cơ sở nghiệm $\alpha_1, \dots, \alpha_\ell$. Theo định nghĩa, **số Coxeter của hệ nghiệm** $\Phi$ là cấp $h_W$ của phần tử $c = s_1s_2\cdots s_\ell$ của $W$.
 :::
 
 Trong $A_2$ phần tử $c = s_1s_2$ là một phép quay góc $120^\circ$, nên $h_W = 3$ (@fig:wgrp-coxeter-element-a2).
@@ -79,13 +79,13 @@ Phần tử $c = s_1s_2$ của $W(A_2)$. Gương của $\alpha_2$ gửi $v$ đ�
 $h_W$ có phụ thuộc vào các lựa chọn của ta không? Định nghĩa dùng một cơ sở nghiệm và một thứ tự các phần tử của nó.
 
 - *Cơ sở nghiệm.* Theo @thm:wgrp-regular mọi cơ sở nghiệm khác là $u\Delta$ với $u \in W$. Các phép phản xạ của nó là $us_iu^{-1}$, và tích của chúng là $ucu^{-1}$ nếu ta đánh số cơ sở nghiệm đó theo cùng cách. Phần tử này có cùng cấp với $c$.
-- *Thứ tự các phép phản xạ đơn.* Chuyển nhân tử đầu xuống cuối cho $s_2\cdots s_\ell s_1 = s_1cs_1$, một liên hợp của $c$. Thứ tự ngược lại cho $c^{-1}$. Vậy những thay đổi này không ảnh hưởng gì. Với mọi thứ tự khác ta dùng định lý tiếp theo.
+- *Thứ tự các phép phản xạ đơn.* Chuyển thừa số đầu xuống cuối cho $s_2\cdots s_\ell s_1 = s_1cs_1$, một liên hợp của $c$. Thứ tự ngược lại cho $c^{-1}$. Vậy những thay đổi này không ảnh hưởng gì. Với mọi thứ tự khác ta dùng định lý tiếp theo.
 
 ::: theorem thm:wgrp-coxeter-conjugate (Các tích của mọi phép phản xạ đơn, không chứng minh)
 Cho $\Delta$ là một cơ sở nghiệm của một hệ nghiệm $\Phi$. Hai tích bất kỳ của mọi phép phản xạ đơn của $\Delta$, mỗi phép dùng một lần và theo hai thứ tự bất kỳ, liên hợp với nhau trong $W$. Một chứng minh có trong [@humphreys1990, Proposition 3.16]; xem thêm [@armstrong2009, Lemma 2.6.2].
 :::
 
-Vậy $h_W$ chỉ phụ thuộc vào $\Phi$. Phép thử của chúng tôi tính cấp này cho hai mươi thứ tự ngẫu nhiên của các nhân tử trong mỗi kiểu bất khả quy có hạng nhiều nhất $8$, và nó không tìm thấy giá trị nào khác.
+Vậy $h_W$ chỉ phụ thuộc vào $\Phi$. Phép thử của chúng tôi tính cấp này cho hai mươi thứ tự ngẫu nhiên của các thừa số trong mỗi kiểu bất khả quy có hạng nhiều nhất $8$, và nó không tìm thấy giá trị nào khác.
 
 ::: proposition prop:wgrp-coxeter-table (Các số Coxeter)
 Các hệ nghiệm bất khả quy thuộc các kiểu sau đây có các số Coxeter này.
@@ -100,9 +100,9 @@ Trong mỗi kiểu này $2N = \ell h_W$.
 ::: proof
 Ta dùng các cơ sở nghiệm của @prop:rsys-classical.
 
-*$A_n$.* Ở đây $c$ là tích $(1\ 2)(2\ 3)\cdots(n\ \ n{+}1)$ của các phép chuyển vị, và nhân tử cuối tác động trước. Nó gửi $i$ đến $i + 1$ với $i \leq n$, và $n + 1$ đến $1$. Vậy nó là một chu trình của $n + 1$ chữ cái, và cấp của nó là $n + 1$.
+*$A_n$.* Ở đây $c$ là tích $(1\ 2)(2\ 3)\cdots(n\ \ n{+}1)$ của các phép chuyển vị, và thừa số cuối tác động trước. Nó gửi $i$ đến $i + 1$ với $i \leq n$, và $n + 1$ đến $1$. Vậy nó là một chu trình của $n + 1$ chữ cái, và cấp của nó là $n + 1$.
 
-*$B_n$ và $C_n$.* Nhân tử cuối đổi dấu tọa độ cuối. Vậy $c\varepsilon_i = \varepsilon_{i+1}$ với $i < n$, và $c\varepsilon_n = -\varepsilon_1$. Các lũy thừa của $c$ gửi $\varepsilon_1$ đến $\varepsilon_2, \dots, \varepsilon_n, -\varepsilon_1, \dots, -\varepsilon_n$ rồi trở lại $\varepsilon_1$. Vậy cấp là $2n$.
+*$B_n$ và $C_n$.* Thừa số cuối đổi dấu tọa độ cuối. Vậy $c\varepsilon_i = \varepsilon_{i+1}$ với $i < n$, và $c\varepsilon_n = -\varepsilon_1$. Các lũy thừa của $c$ gửi $\varepsilon_1$ đến $\varepsilon_2, \dots, \varepsilon_n, -\varepsilon_1, \dots, -\varepsilon_n$ rồi trở lại $\varepsilon_1$. Vậy cấp là $2n$.
 
 *$D_n$.* Tích $s_{n-1}s_n$ đổi dấu hai tọa độ cuối. Vậy $c\varepsilon_i = \varepsilon_{i+1}$ với $i < n - 1$, $c\varepsilon_{n-1} = -\varepsilon_1$ và $c\varepsilon_n = -\varepsilon_n$. Như trước, $c$ có cấp $2(n - 1)$ trên $n - 1$ tọa độ đầu. Số này chẵn, nên $c^{2n-2}\varepsilon_n = \varepsilon_n$, và cấp là $2n - 2$.
 

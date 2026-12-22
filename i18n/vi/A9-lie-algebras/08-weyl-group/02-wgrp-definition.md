@@ -11,7 +11,7 @@ Các phép phản xạ của một hệ nghiệm bất kỳ sinh ra một nhóm.
 ## Định nghĩa
 
 ::: definition def:wgrp-weyl-group (Nhóm Weyl)
-Ta gọi **nhóm Weyl** $W = W(\Phi)$ của một hệ nghiệm $\Phi$ trong $E$ là nhóm các ánh xạ tuyến tính của $E$ được sinh bởi các phép phản xạ $s_\alpha$ với $\alpha \in \Phi$.
+Theo định nghĩa, **nhóm Weyl** $W = W(\Phi)$ của một hệ nghiệm $\Phi$ trong $E$ là nhóm các ánh xạ tuyến tính của $E$ được sinh bởi các phép phản xạ $s_\alpha$ với $\alpha \in \Phi$.
 :::
 
 Vì $s_\alpha^{-1} = s_\alpha$, các phần tử của $W$ là các tích $s_{\beta_1}s_{\beta_2}\cdots s_{\beta_k}$ với $\beta_1, \dots, \beta_k \in \Phi$. Tích rỗng là $e$. Với hệ nghiệm của một đại số Lie nửa đơn, $W$ được gọi là nhóm Weyl của đại số đó.
@@ -38,7 +38,7 @@ Phần 3 nói rằng $w$ mang gương của $\alpha$ đến gương của $w\alp
 
 ## Các phần trực giao
 
-Cho $\Phi$ là hợp trực giao của $\Phi_1$ và $\Phi_2$, với $E = E_1 \oplus E_2$. Một phép phản xạ theo một nghiệm của $\Phi_1$ cố định mọi vectơ của $E_2$ và đưa $E_1$ đến chính nó, và điều tương tự đúng khi đổi vai trò hai phần. Vậy các phép phản xạ của hai phần giao hoán với nhau, và mỗi $w \in W$ là một tích $w_1w_2$ với $w_i$ thuộc nhóm sinh bởi các phép phản xạ của $\Phi_i$. Nhân tử $w_i$ là hạn chế của $w$ xuống $E_i$, được mở rộng bằng ánh xạ đồng nhất. Vậy $w$ xác định $w_1$ và $w_2$, và
+Cho $\Phi$ là hợp trực giao của $\Phi_1$ và $\Phi_2$, với $E = E_1 \oplus E_2$. Một phép phản xạ theo một nghiệm của $\Phi_1$ cố định mọi vectơ của $E_2$ và đưa $E_1$ đến chính nó, và điều tương tự đúng khi đổi vai trò hai phần. Vậy các phép phản xạ của hai phần giao hoán với nhau, và mỗi $w \in W$ là một tích $w_1w_2$ với $w_i$ thuộc nhóm sinh bởi các phép phản xạ của $\Phi_i$. Thừa số $w_i$ là thu hẹp của $w$ xuống $E_i$, được mở rộng bằng ánh xạ đồng nhất. Vậy $w$ xác định $w_1$ và $w_2$, và
 $$ W(\Phi) \cong W(\Phi_1) \times W(\Phi_2) . $$ {#eq:wgrp-product}
 Theo @prop:rsys-decomposition mọi nhóm Weyl là một tích trực tiếp của các nhóm Weyl của những hệ nghiệm bất khả quy. Chẳng hạn, $W(A_1) = \{e, -1\}$ có cấp $2$, và $W(A_1 \times A_1)$ có cấp $4$.
 
@@ -48,7 +48,7 @@ Ta dùng các hệ nghiệm của @prop:rsys-classical. Một hoán vị có d�
 
 ::: proposition prop:wgrp-classical (Các nhóm Weyl của các kiểu cổ điển)
 
-1. $W(A_n)$ đẳng cấu với $S_{n+1}$. Nó gồm các ánh xạ $\varepsilon_i \mapsto \varepsilon_{w(i)}$ với $w \in S_{n+1}$, hạn chế xuống các vectơ có tổng tọa độ $0$. Cấp của nó là $(n + 1)!$.
+1. $W(A_n)$ đẳng cấu với $S_{n+1}$. Nó gồm các ánh xạ $\varepsilon_i \mapsto \varepsilon_{w(i)}$ với $w \in S_{n+1}$, thu hẹp xuống các vectơ có tổng tọa độ $0$. Cấp của nó là $(n + 1)!$.
 2. $W(B_n) = W(C_n)$ là nhóm mọi hoán vị có dấu của $\mathbb{R}^n$. Cấp của nó là $2^nn!$.
 3. $W(D_n)$ với $n \geq 2$ là nhóm các hoán vị có dấu với một số chẵn lần đổi dấu. Cấp của nó là $2^{n-1}n!$.
 :::
