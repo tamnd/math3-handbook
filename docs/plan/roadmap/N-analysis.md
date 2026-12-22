@@ -440,7 +440,7 @@ level: graduate
 prereqs: [N10, N7, P3]
 pages: 400
 msc: [37A, 28D]
-status: planned
+status: writing
 ```
 
 **Why read it.** Ergodic theory studies the statistics of orbits: how much time a typical orbit spends in a given set. Its theorems give a law of large numbers for dynamics, and its methods prove results in number theory and combinatorics, such as Szemerédi's theorem on arithmetic progressions.
