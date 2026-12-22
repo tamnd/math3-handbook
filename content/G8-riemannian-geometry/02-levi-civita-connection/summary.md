@@ -9,7 +9,7 @@ title: Summary
 - The curvature forms are $\Omega = d\omega + \omega \wedge \omega$ (@thm:lcc-structure). The curvature vanishes exactly if there are parallel frames near each point (@thm:lcc-flat).
 - The curvature is the vertical part of brackets of horizontal lifts, up to the sign (@prop:lcc-horizontal). Flat bundles correspond to homomorphisms $\pi_1(M, p) \to \mathrm{GL}(r)$ up to conjugation (@thm:lcc-flat-bundles). The form $\operatorname{tr} \Omega$ is closed, and its class depends only on the bundle (@prop:lcc-bianchi).
 - A Riemannian manifold has exactly one metric connection with no torsion (@thm:lcc-levi-civita). The formulas @eq:lcc-koszul and @eq:lcc-christoffel compute it. On a submanifold it is the tangential part (@prop:lcc-submanifold).
-- In an orthonormal frame $d\theta^i = -\omega^i_j \wedge \theta^j$ with skew $\omega$ determines it (@thm:lcc-cartan-first). For a bi-invariant metric $\nabla_X Y = \frac{1}{2} [X, Y]$ (@prop:lcc-biinvariant).
+- In an orthonormal frame $d\theta^i = -\omega^i_j \wedge \theta^j$ with skew $\omega$ determines it (@thm:lcc-cartan-first). For a bi-invariant metric and left-invariant fields, $\nabla_X Y = \frac{1}{2} [X, Y]$ (@prop:lcc-biinvariant).
 - $\operatorname{Hess} f$ is the derivative of the gradient (@def:lcc-hessian), and $\operatorname{div} X$ is the trace of $\nabla X$ (@prop:lcc-divergence). $X$ is a Killing field exactly if $\nabla X$ is skew (@prop:lcc-killing).
 
 ## Symbols
