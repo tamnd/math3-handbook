@@ -3453,3 +3453,21 @@ G7 Chapters 1 to 4 chose these words. The volume writes afin, as P3 Chapter 8 do
 | separating transcendence basis; perfect field | cơ sở siêu việt tách; trường hoàn chỉnh |
 | lying over; height (of a prime) | tính nằm trên; độ cao |
 | strictly upper triangular; leading coefficient; monic | tam giác trên chặt; hệ số cao nhất; monic |
+
+### 5.19 Algebraic number theory (T2)
+
+T2 Chapters 1 to 5, 8, 9 and 11 chose these words.
+
+| English | Vietnamese |
+|---|---|
+| number field; ring of integers; integral basis | trường số; vành các số nguyên; cơ sở nguyên |
+| embedding; signature; norm; trace | phép nhúng; ký số; chuẩn; vết |
+| discriminant; different; conductor | biệt thức; iđêan sai phân; dẫn tử |
+| ideal class group; class number | nhóm lớp iđêan; số lớp |
+| ramified; totally ramified; inert; splits | rẽ nhánh; rẽ nhánh hoàn toàn; quán tính; phân rã |
+| residue degree | bậc thặng dư |
+| lattice; covolume; Minkowski bound | dàn; đối thể tích; chặn Minkowski |
+| reduced form; genus | dạng rút gọn; giống |
+| root of unity; character | căn của đơn vị; đặc trưng |
+| valuation; place; completion | định giá; chỗ của một trường số; bổ sung đầy đủ |
+| local-global principle | nguyên lý địa phương-toàn cục |
