@@ -1,7 +1,7 @@
 ---
 title: "Tính đi xuống"
 source: content/A7-commutative-algebra/05-integral-extensions/05-intx-going-down.md
-source_hash: "043bc795"
+source_hash: "b448bae1"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,5 +76,5 @@ Các kết quả của chương cho đến đây. Một đại số hữu hạn 
 ::: check chk:intx-going-down
 1. Tìm các iđêan nguyên tố của $\mathbb{Z}[i][x]$ nằm trên $(5)$ và nằm trong $(x - 2, 2 - i)$.
 2. Trong chứng minh, vì sao $U$ không chứa $0$?
-3. Mở rộng $\mathbb{Z} \subseteq \mathbb{Z}[\sqrt{-3}]$ có thuộc phạm vi của @thm:intx-going-down không? Dù sao thì tính đi xuống có đúng cho nó không?
+3. Mở rộng $\mathbb{Z} \subseteq \mathbb{Z}[\sqrt{-3}]$ có thuộc phạm vi của @thm:intx-going-down không? Hãy kiểm tra trực tiếp tính đi xuống cho nó.
 :::

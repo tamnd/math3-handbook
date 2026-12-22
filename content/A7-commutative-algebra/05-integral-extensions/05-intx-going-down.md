@@ -72,5 +72,5 @@ The results of the chapter so far. A finite algebra is integral, and an integral
 ::: check chk:intx-going-down
 1. Find the primes of $\mathbb{Z}[i][x]$ over $(5)$ that lie inside $(x - 2, 2 - i)$.
 2. In the proof, why does $U$ not contain $0$?
-3. Is $\mathbb{Z} \subseteq \mathbb{Z}[\sqrt{-3}]$ covered by @thm:intx-going-down? Does going down hold for it anyway?
+3. Is $\mathbb{Z} \subseteq \mathbb{Z}[\sqrt{-3}]$ covered by @thm:intx-going-down? Check going down for it directly.
 :::

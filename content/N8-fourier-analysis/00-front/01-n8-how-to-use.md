@@ -36,15 +36,15 @@ When you finish the book, you can:
 
 The book is for students in the fourth year of university who have finished N5 Complex Analysis and N7 Functional Analysis. It is also for adults who learn on their own. It is the first analysis book of the fourth year. N9 Partial Differential Equations, N12 Spectral Theory, N13 Harmonic Analysis, N23 Special Functions, Asymptotics and Approximation and N24 Integral Equations start from it. D8 Additive Combinatorics and C6 Signal Processing start from it too.
 
-From N7 you need the core, Chapters 1 to 5, and Chapters 6 to 10 and 12, as N7 says in its path to this book. They give orthonormal bases with Parseval's identity, the Banach-Steinhaus theorem, the weak-star topology and the distributions. This book also uses the Banach algebras of N7, Chapter 11, which its path to this book does not name. Sections 3.5 and 10.3 use the Wiener algebra and the Gelfand transform of $\ell^1(\mathbb{Z})$ from that chapter.
+From N7 you need the core, Chapters 1 to 5, and Chapters 6 to 10 and 12, as N7 says in its path to this book. They give orthonormal bases with Parseval's identity, the Banach-Steinhaus theorem, the weak-star topology and the distributions. This book also uses the Banach algebras of N7, Chapter 11, which its path to this book does not name. Section 3.5 meets the Wiener algebra, and Sections 10.3 and 10.4 use the Gelfand transform from that chapter.
 
 From N5 you need the core, Chapters 1 to 6, and Chapters 8, 11 and 12; N5 has no path to this book. These chapters give Fourier integrals by residues, the Poisson kernel of the disc and the order of an entire function. They also give the theta function, whose transformation law Chapter 7 of this book proves.
 
 From N6 you need the core, Chapters 1 to 6, and Chapters 7, 8, 10 and 11, as N6 says in its path to harmonic analysis and partial differential equations. They give Fubini's theorem and convolution, the spaces $L^p$ with Young's inequality, the maximal function, the Lebesgue points and the Gaussian integrals in $\mathbb{R}^n$. Section 3.6 and Chapter 10 also use the Riesz representation theorem and the Haar measure of N6, Chapter 12, which N7 uses as well.
 
-From N3 you need the core, Chapters 1 to 7, and Chapters 8, 9, 12 and 13, as N3 says in its path to N6 and N7. They give the M-test, a continuous function whose Fourier series diverges, and the functions of bounded variation. Chapter 1 also uses the density of the trigonometric polynomials, which N3, Chapter 14 proves by the Stone-Weierstrass theorem. From A2 you need its analysis path, Chapters 1 to 6, 8, 9 and 13. Its Chapter 8 builds the discrete Fourier transform and computes the coefficients of the sawtooth. From G1 you need the topological groups of Chapter 3 and the compact-open topology of Chapter 12, which lie on its path to N6 and N7. Chapters 4 and 12 use Green's theorem and the heat equation of N2, Chapters 13 and 15. Chapter 5 uses the improper integrals of N1, Chapter 12, and Chapter 9 uses the roots of unity of S23, Chapter 10.
+From N3 you need the core, Chapters 1 to 7, and Chapters 8, 9, 12 and 13, as N3 says in its path to N6 and N7. They give the M-test, a continuous function whose Fourier series diverges, and the functions of bounded variation. Chapters 2 to 4 also use the density of the trigonometric polynomials, which N3, Chapter 14 proves by the Stone-Weierstrass theorem. From A2 you need its analysis path, Chapters 1 to 6, 8, 9 and 13. Its Chapter 8 builds the discrete Fourier transform and computes the coefficients of the sawtooth. For Chapter 10 you need from G1 the topological groups of Chapter 3, the compact spaces of Chapter 5, Tychonoff's theorem of Chapter 9 and the compact-open topology of Chapter 12. Chapters 4 and 12 use Green's theorem and the heat equation of N2, Chapters 13 and 15. Chapter 5 uses the improper integrals of N1, Chapter 12, and Chapter 9 uses the residue classes of F1, Chapter 9 and the roots of unity of S23, Chapter 10.
 
-The closure of this book also holds A1, F1 and F3, and the school volumes. Take the test @sec:n8-are-you-ready first. It takes about 45 minutes. Each answer names the section of N5, N6, N7, N3 or A2 that teaches the skill, so a wrong answer tells you what to read before you start.
+The closure of this book also holds A1 and F3, and the school volumes. Take the test @sec:n8-are-you-ready first. It takes about 45 minutes. Each answer names the section of N5, N6, N7, N3 or A2 that teaches the skill, so a wrong answer tells you what to read before you start.
 
 ## How a chapter goes
 
@@ -61,13 +61,13 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from classic papers and books. Every exercise has a solution or a hint at the end of its chapter.
 
-A few theorems are stated without proof, because their proofs are long or need the tools of later books. Carleson's theorem, which says that the Fourier series of a function in $L^2$ converges almost everywhere, is one of them. The text marks each of them, says where to find its proof, and checks it on examples. Seven chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are N4 Ordinary Differential Equations, N10 Dynamical Systems, P3 Probability Theory, C1 Numerical Analysis and A8 Representations of Finite Groups. No later section of this book uses a Link section.
+A few theorems are stated without proof, because their proofs are long or need the tools of later books. Carleson's theorem, which says that the Fourier series of a function in $L^2$ converges almost everywhere, is one of them. The text marks each of them, says where to find its proof, and checks it on examples. Seven chapters end with a Link section, Sections 2.9, 4.8, 5.8, 7.7, 9.8, 10.8 and 12.7. It shows where the chapter meets a book outside the closure. These books are N4 Ordinary Differential Equations, N10 Dynamical Systems, P3 Probability Theory, C1 Numerical Analysis and A8 Representations of Finite Groups. No later section of this book uses a Link section.
 
 ## How to read
 
 Proofs are the main content of this book. Read each proof with a pencil. Before you read a proof, try to find the idea yourself for a few minutes. After you read it, close the book and write the proof again in your own words.
 
-Compute before you read a theorem. Five functions come back in every chapter.
+Compute before you read a theorem. Five functions come back through the whole book.
 
 - The square wave $\operatorname{sign}\theta$ on $(-\pi, \pi)$. Its coefficients are $2/(\pi i n)$ for odd $n$ and 0 for even $n$. They decay like $1/n$, as the coefficients of a function with a jump do. Its partial sums overshoot near the jump by about 9 percent of the jump.
 - The triangle wave $|\theta|$ on $[-\pi, \pi]$. Its coefficients are $\pi/2$ for $n = 0$, $-2/(\pi n^2)$ for odd $n$ and 0 for the other even $n$. Its series converges uniformly. At $\theta = 0$ it gives $\sum_{k \text{ odd}} 1/k^2 = \pi^2/8$, and Parseval's identity gives $\sum 1/n^4 = \pi^4/90 \approx 1.0823$.
@@ -91,7 +91,7 @@ and on $\mathbb{R}^n$ the transform and its inverse are
 $$ \hat{f}(\xi) = \int_{\mathbb{R}^n} f(x)\,e^{-2\pi i x \cdot \xi}\,dx , \qquad f(x) = \int_{\mathbb{R}^n} \hat{f}(\xi)\,e^{2\pi i x \cdot \xi}\,d\xi . $$
 With the second convention $e^{-\pi x^2}$ is its own transform, and the inversion formula has no constant. Mathlib uses the same convention. N5, Section 6.5 uses the kernel $e^{-i\xi x}$ on $\mathbb{R}$ instead. Its integral $\int f(x)\,e^{-i\xi x}\,dx$ is $\hat{f}(\xi/2\pi)$ in this book.
 
-Some letters have other meanings in earlier books. N5 writes $\theta$ for the theta function, and this book writes $\vartheta$, since $\theta$ is the angle on the circle. $H^s$ is a Sobolev space here, while N6 writes $\mathcal{H}^s$ for the Hausdorff measure. $H$ is the Hilbert transform and $H_t$ is the heat kernel, and the text says which one it means. A reference such as "N6, Section 8.6" points to a section of N6. A numbered statement of an earlier book is cited in the same way, with the name of the book first, as "N5, Proposition" and its number.
+Some letters have other meanings in earlier books. N5 writes $\theta$ for the theta function, and this book writes $\vartheta$, since $\theta$ is the angle on the circle. $H^s$ is a Sobolev space here, while N6 writes $\mathcal{H}^s$ for the Hausdorff measure. $H$ is the Hilbert transform. The heat kernel is $H_t$ on the circle in Chapter 4 and $K_t$ on $\mathbb{R}^n$ in Chapter 12. A reference such as "N6, Section 8.6" points to a section of N6. A numbered statement of an earlier book is cited in the same way, with the name of the book first, as "N5, Proposition" and its number.
 
 ## The four parts
 
@@ -102,8 +102,8 @@ Part I, Chapters 1 to 4, is about Fourier series. Chapter 1 computes coefficient
 You can read the book in order. The paths below are shorter, and each path after the core leads to a group of later books. Each path holds every section that its sections use, and the program of @fig:n8-chapter-graph checks this section by section.
 
 - The core, for every reader: Chapters 1, 2, 3, 5 and 6.
-- The path to N9 Partial Differential Equations and N11 Elliptic Equations: the core, then Sections 4.5 and 4.6, Sections 7.1 to 7.3, and Chapters 8 and 12.
-- The path to N12 Spectral Theory and N13 Harmonic Analysis: the core, then Sections 4.5 and 4.6, Sections 7.1 to 7.3 and 7.6, and Chapter 8. After these come Sections 9.1 to 9.3 and Chapters 10 and 11.
-- The path to C6 Signal Processing: the core, then Sections 4.5 and 4.6, Sections 7.1 to 7.3 and 7.6, Chapter 9 and Section 11.7.
-- The path to D8 Additive Combinatorics: Chapter 1, Sections 2.1 to 2.5, Chapter 3, Section 4.4, Chapter 9 and Section 11.6.
+- The path to N9 Partial Differential Equations and N11 Elliptic Equations: the core, then Sections 4.1, 4.5 and 4.6, Sections 7.1 to 7.3, and Chapters 8 and 12.
+- The path to N12 Spectral Theory and N13 Harmonic Analysis: the core, then Sections 4.1, 4.5 and 4.6, Sections 7.1 to 7.3 and 7.6, and Chapter 8. After these come Sections 9.1 to 9.3 and Chapters 10 and 11.
+- The path to C6 Signal Processing: the core, then Sections 4.1, 4.5 and 4.6 and Sections 7.1 to 7.3 and 7.6. After these come Chapter 9 and Sections 11.1, 11.2 and 11.7.
+- The path to D8 Additive Combinatorics: Chapter 1, Sections 2.1 to 2.6, Chapter 3, Section 4.4, Chapter 9 and Section 11.6.
 - A course of one semester: Chapters 1 to 3, Sections 4.1 to 4.6, Chapters 5 and 6, and Sections 7.1 to 7.4 and 8.1 to 8.5. Chapter 9 can serve as a project.
