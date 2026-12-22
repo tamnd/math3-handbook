@@ -58,7 +58,7 @@ with the least value $\frac13 - \frac{5}{432} = 0.321759$ at $s = \frac{5}{18}$.
 :::
 
 ::: pitfall pit:varp-regular (Length at a point where the velocity is zero)
-Let $q$ be a constant curve in the plane, and let $q_s = q + sh$ with $h \ne 0$. The length of $q_s$ is $\lvert s \rvert \int_a^b \lvert h' \rvert \, dt$. It has no derivative at $s = 0$, although $q$ has the least length. The formula @eq:varp-first-variation needs $v \ne 0$ along the whole curve.
+Let $q$ be a constant curve in the plane, and let $q_s = q + sh$ with $h \ne 0$ and $h(a) = h(b) = 0$. The length of $q_s$ is $\lvert s \rvert \int_a^b \lvert h' \rvert \, dt$. It has no derivative at $s = 0$, although $q$ has the least length. The formula @eq:varp-first-variation needs $v \ne 0$ along the whole curve.
 :::
 
 ## The fundamental lemma

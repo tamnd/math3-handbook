@@ -83,7 +83,7 @@ Let $D = \sqrt{1 + y'^2}$ and $L = D/y$. Then $L_v = y'/(yD)$ and $L_y = -D/y^2$
 $$ \frac{y''}{yD^3} - \frac{y'^2}{y^2D} = -\frac{D}{y^2} . $$
 Multiply by $y^2D^3$. Since $D^4 - y'^2D^2 = D^2$, it becomes $y\,y'' = -(1 + y'^2)$.
 
-On the half circle $y = \sqrt{R^2 - (x - x_0)^2}$ we have $y\,y' = -(x - x_0)$, and one more derivative gives $y'^2 + y\,y'' = -1$. So half circles with the center on the axis are solutions. Let $y$ be any solution with $y(x_1) = y_1$ and $y'(x_1) = m$. The half circle with $x_0 = x_1 + y_1m$ and $R = y_1\sqrt{1 + m^2}$ has the same values at $x_1$. The equation $y'' = -(1 + y'^2)/y$ is smooth for $y > 0$, so by @thm:exu-picard-lindelof $y$ is an arc of this half circle.
+On the half circle $y = \sqrt{R^2 - (x - x_0)^2}$ we have $y\,y' = -(x - x_0)$, and one more derivative gives $y'^2 + y\,y'' = -1$. So half circles with the center on the axis are solutions. Let $y$ be any solution with $y(x_1) = y_1$ and $y'(x_1) = m$. The half circle with $x_0 = x_1 + y_1m$ and $R = y_1\sqrt{1 + m^2}$ has the same values at $x_1$. The equation $y'' = -(1 + y'^2)/y$ is smooth for $y > 0$, so by @thm:exu-picard-lindelof $y$ is an arc of this half circle. It cannot go past an end, since $y$ would be $0$ there.
 :::
 
 ::: solution exr:varp-fundamental

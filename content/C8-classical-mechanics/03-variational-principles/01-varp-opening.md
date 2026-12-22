@@ -10,7 +10,7 @@ Let the bead have the mass $m$, and measure the depth $y$ downward from the star
 
 Let the wire be $\sigma(s) = (x(s), y(s))$ for $0 \le s \le 1$, a $C^1$ curve with $\sigma(0) = (0, 0)$ and $y(s) > 0$ for $s > 0$. A piece of the length $\lvert\sigma'(s)\rvert \, ds$ takes the time $\lvert\sigma'(s)\rvert \, ds/v$. The time of descent is
 $$ T(\sigma) = \int_0^1 \frac{\lvert\sigma'(s)\rvert}{\sqrt{2g\,y(s)}} \, ds . $$ {#eq:varp-descent-time}
-At $s = 0$ the integrand is not bounded, since the bead starts from rest. If $y'(0) > 0$, then $y(s) \ge cs$ for some $c > 0$ and all $s \in [0, 1]$. The integrand is then at most $C/\sqrt s$ with a constant $C$, and the improper integral converges.
+At $s = 0$ the integrand need not be bounded, since the bead starts from rest. If $y'(0) > 0$, then $y(s) \ge cs$ for some $c > 0$ and all $s \in [0, 1]$. The integrand is then at most $C/\sqrt s$ with a constant $C$, and the improper integral converges.
 
 The straight line $\sigma(s) = (as, bs)$ to the point $(a, b)$, with $a \ge 0$ and $b > 0$, has the time
 $$ T = \sqrt{\frac{a^2 + b^2}{2gb}} \int_0^1 \frac{ds}{\sqrt s} = \sqrt{\frac{2(a^2 + b^2)}{gb}} . $$ {#eq:varp-line-time}

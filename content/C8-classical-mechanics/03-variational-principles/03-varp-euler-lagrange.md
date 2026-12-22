@@ -69,7 +69,7 @@ With $\varphi = \theta/2 \in (0, \pi)$, the function $\sin\varphi - \varphi\cos\
 $$ F(z, w) = \sqrt{z^{-2} + 4w^2} , \qquad z > 0 . $$ {#eq:varp-convex-integrand}
 This $F$ is the length of the vector $(1/z, 2w)$. Since $1/z$ is strictly convex, the length increases with the first component $1/z > 0$, and the length is a convex function, $F$ is convex. It is strictly convex on segments along which $z$ is not constant. Let $z$ belong to the cycloid of part 2, and let $u \ne z$ belong to another curve with a finite time. By @prop:ext-convex-tangent, at each $x \in (0, a]$,
 $$ F(u, u') - F(z, z') \ge F_z \cdot (u - z) + F_w \cdot (u' - z') , $$ {#eq:varp-tangent-inequality}
-with the derivatives taken at $(z, z')$, and with a strict inequality where $u(x) \ne z(x)$.
+with the derivatives taken at $(z, z')$, and with a strict inequality where $u(x) \ne z(x)$, by strict convexity and the same inequality at the midpoint.
 
 Let $0 < \delta < a$. A variation $z_s$ of $z$ on $[\delta, a]$ gives the variation $z_s^2$ of $y$. So $z$ is stationary for $F$ on $[\delta, a]$, since $y$ is stationary by part 1. Hence $F_z = \frac{d}{dx} F_w$, and the right side of @eq:varp-tangent-inequality is the derivative of $F_w \cdot (u - z)$. Since $u(a) = z(a)$, the integral of the left side over $[\delta, a]$ is at least $-F_w(\delta)\,(u(\delta) - z(\delta))$. Now $\lvert F_w \rvert = 4\lvert w \rvert/F \le 2$, and $u(\delta) - z(\delta) \to 0$ as $\delta \to 0$. So the integral over $[0, a]$ is at least $0$. It is positive, since @eq:varp-tangent-inequality is strict on some interval.
 :::
