@@ -44,7 +44,7 @@ By @exr:fpr-graph the graph $\Gamma_u$ is the base change of $\Delta_Y$ along $u
 
 Part 3 is a method. Let $\mathbf{P}$ be a property of morphisms that closed immersions have, and that is kept under composition and base change. If $X \to S$ has $\mathbf{P}$ and $Y$ is separated over $S$, then every $S$-morphism $X \to Y$ has $\mathbf{P}$. For example, every $S$-morphism from a finite $S$-scheme to a separated $S$-scheme is finite. We use this for proper morphisms in @sec:vlc-proper.
 
-Part 2 also gives sections. If $f : X \to S$ is separated and $s : S \to X$ satisfies $f \circ s = \mathrm{id}_S$, then $s$ is the graph of an $S$-morphism from $S$ to $X$. So $s$ is a closed immersion.
+Part 1 also gives sections. If $f : X \to S$ is separated and $s : S \to X$ satisfies $f \circ s = \mathrm{id}_S$, then $s$ is the graph of an $S$-morphism from $S$ to $X$. So $s$ is a closed immersion.
 
 ## Two morphisms that agree on a dense set
 

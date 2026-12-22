@@ -1,7 +1,7 @@
 ---
 title: "Tính tách cho ta điều gì"
 source: content/G13-schemes/06-separated-and-proper/03-vlc-consequences.md
-source_hash: "11c93893"
+source_hash: "e497287a"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Theo @exr:fpr-graph, đồ thị $\Gamma_u$ là phép đổi cơ sở của $\De
 
 Phần 3 là một phương pháp. Cho $\mathbf{P}$ là một tính chất của các cấu xạ mà các phép nhúng đóng có, và được bảo toàn khi lấy hợp thành và khi đổi cơ sở. Nếu $X \to S$ có $\mathbf{P}$ và $Y$ tách trên $S$ thì mỗi $S$-cấu xạ $X \to Y$ có $\mathbf{P}$. Chẳng hạn, mỗi $S$-cấu xạ từ một $S$-lược đồ hữu hạn đến một $S$-lược đồ tách là hữu hạn. Ta dùng điều này cho các cấu xạ riêng trong @sec:vlc-proper.
 
-Phần 2 cũng cho kết quả về các lát cắt. Nếu $f : X \to S$ là tách và $s : S \to X$ thỏa mãn $f \circ s = \mathrm{id}_S$ thì $s$ là đồ thị của một $S$-cấu xạ từ $S$ đến $X$. Vậy $s$ là một phép nhúng đóng.
+Phần 1 cũng cho kết quả về các lát cắt. Nếu $f : X \to S$ là tách và $s : S \to X$ thỏa mãn $f \circ s = \mathrm{id}_S$ thì $s$ là đồ thị của một $S$-cấu xạ từ $S$ đến $X$. Vậy $s$ là một phép nhúng đóng.
 
 ## Hai cấu xạ trùng nhau trên một tập trù mật
 
