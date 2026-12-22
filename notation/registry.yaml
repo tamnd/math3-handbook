@@ -2345,6 +2345,8 @@ symbols:
     concept: graph-edge
     volume: D1
     local:
+      - scope: N9/08-energy-methods
+        meaning: the energy of a wave at the time t, as E(t)
       - meaning: the exponential series, the sum of x^n/n! over n
         scope: D1/07-generating-functions
       - meaning: the expected value of the random variable X, the sum of its values times their probabilities
@@ -3638,6 +3640,8 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
+      - scope: N9/08-energy-methods
+        meaning: the energy of v with the source f, half of D(v) minus the integral of f v, as J(v)
       - scope: C3/09-classical-iteration
         meaning: the matrix alpha D^(-1) L + alpha^(-1) D^(-1) U of a consistent ordering, as J(alpha)
       - scope: C3/05-singular-value-decomposition
@@ -4362,6 +4366,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: N9/08-energy-methods
+        meaning: the energy in the slice of a cone at the time t, as e(t)
       - meaning: the chosen leader of the coset with the syndrome s, as e(s)
         scope: D5/02-linear-codes
       - scope: A7/09-hilbert-samuel
@@ -5084,6 +5090,8 @@ symbols:
     concept: kullback-leibler-divergence
     volume: P2
     local:
+      - scope: N9/08-energy-methods
+        meaning: the Dirichlet integral of v, as D(v), and the integral of the product of the gradients of u and v, as D(u, v)
       - scope: F7/12-lean-kernel
         meaning: the axioms of a declaration d of Lean, the axioms that its closure under dependencies uses
       - scope: C5/07-k-means
@@ -10268,14 +10276,6 @@ symbols:
     concept: heat-equation
     volume: N9
   # N9 Partial Differential Equations, Chapter 8
-  - latex: 'D(.)'
-    meaning: the Dirichlet integral, the integral of the square of the length of the gradient
-    concept: dirichlet-integral
-    volume: N9
-  - latex: 'D(., .)'
-    meaning: the integral of the inner product of the gradients of two functions
-    concept: dirichlet-integral
-    volume: N9
   - latex: 'E^{k+1/2}'
     meaning: the discrete energy of the rows k and k + 1 of the leapfrog scheme
     concept: wave-energy

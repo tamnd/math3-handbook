@@ -90,7 +90,7 @@ Let $E = \frac12 \int_U (u_t^2 + |\nabla u|^2 + u^2) \, dx$. If $u_t = 0$ on $\p
 :::
 
 ::: solution exr:pne-heat-decay
-Let $y(t) = \lVert u(\cdot, t) \rVert^2$ and $D(t) = D(u(\cdot, t))$. For $t > 0$ @eq:pne-heat-energy gives $y' = -2D$. The function $u(\cdot, t)$ is of class $C^2$ on $\bar U$ and $0$ on $\partial U$, so it is in $V(U)$ by @prop:psv-classical, and $D \ge \lambda_1 y$ by @prop:psv-first. So $(e^{2\lambda_1 t} y)' \le 0$ on $(0, T]$. Since $u$ is continuous on the compact set $\bar U \times [0, T]$, $y$ is continuous at $0$ with $y(0) = \lVert g \rVert^2$. This gives the first bound.
+Let $y(t) = \lVert u(\cdot, t) \rVert^2$ and $D(t) = D(u(\cdot, t))$. For $t > 0$ @eq:pne-heat-energy gives $y' = -2D$. The function $u(\cdot, t)$ is of class $C^2$ on $\bar U$ and $0$ on $\partial U$, so it is in $V(U)$ by @prop:psv-classical. Let $c_k$ be its coefficients for the eigenfunctions $\varphi_k$. Then $D = \sum \lambda_k c_k^2 \ge \lambda_1 y$ by @thm:psv-eigenfunctions. So $(e^{2\lambda_1 t} y)' \le 0$ on $(0, T]$. Since $u$ is continuous on the compact set $\bar U \times [0, T]$, $y$ is continuous at $0$ with $y(0) = \lVert g \rVert^2$. This gives the first bound.
 
 For $t > 0$ we have $u_t = 0$ on $\partial U$. By @eq:pne-by-ut $D' = -2 \int_U u_t \, \Delta u \, dx = -2 \int_U u_t^2 \, dx \le 0$. For $0 < \varepsilon < t$ this gives @eq:pne-heat-balance, so $2(t - \varepsilon) D(t) \le y(\varepsilon) \le \lVert g \rVert^2$. Let $\varepsilon \to 0$.
 :::
@@ -125,7 +125,7 @@ $$ \frac{d}{dt} \, \tfrac12 \lVert z \rVert^2 = -\int_U \nabla z \cdot \nabla u 
 $$ \frac{d}{dt} \, \tfrac12 \big( D(u) - \gamma \lVert u \rVert^2 \big) = \int_U \nabla u \cdot \nabla z \, dx - \beta D(u) - \gamma \langle u, z \rangle + \beta\gamma \lVert u \rVert^2 . $$
 The sum is $F' = -(a - \beta) \lVert z \rVert^2 - \beta D(u) + \beta\gamma \lVert u \rVert^2 = -2\beta F - (a - 2\beta) \lVert z \rVert^2 \le -2\beta F$. So $F(t) \le e^{-2\beta t} F(0)$.
 
-Now compare. For each $t$ we have $u \in V(U)$ by @prop:psv-classical, so $\lambda_1 \lVert u \rVert^2 \le D(u)$. Let $\theta = 1 - \frac{\gamma}{\lambda_1} \in (0, 1)$. Then $F \ge \frac12 \lVert z \rVert^2 + \frac\theta2 D(u)$. From $\beta \le a - \beta$ we get $\beta^2 \le \gamma < \lambda_1$. So $\lVert u_t \rVert^2 \le 2 \lVert z \rVert^2 + 2\beta^2 \lVert u \rVert^2 \le 2 \lVert z \rVert^2 + 2D(u)$, and
+Now compare. For each $t$ we have $u \in V(U)$ by @prop:psv-classical, so $\lambda_1 \lVert u \rVert^2 \le D(u)$ as in the solution of @exr:pne-heat-decay. Let $\theta = 1 - \frac{\gamma}{\lambda_1} \in (0, 1)$. Then $F \ge \frac12 \lVert z \rVert^2 + \frac\theta2 D(u)$. From $\beta \le a - \beta$ we get $\beta^2 \le \gamma < \lambda_1$. So $\lVert u_t \rVert^2 \le 2 \lVert z \rVert^2 + 2\beta^2 \lVert u \rVert^2 \le 2 \lVert z \rVert^2 + 2D(u)$, and
 $$ E \le \lVert z \rVert^2 + \tfrac32 D(u) \le \tfrac3\theta F . $$
 On the other side $\frac12 \lVert z \rVert^2 \le \lVert u_t \rVert^2 + \beta^2 \lVert u \rVert^2$ and $\beta^2 - \frac\gamma2 \le \frac{\beta^2}{2} \le \frac{\lambda_1}{2}$. So $F \le \lVert u_t \rVert^2 + \frac12 D(u) + \frac12 D(u) = 2E$. Together $E(t) \le \frac3\theta F(t) \le \frac3\theta e^{-2\beta t} F(0) \le \frac6\theta e^{-2\beta t} E(0)$.
 :::

@@ -41,7 +41,7 @@ The logarithm of $\lVert u(\cdot, t) \rVert$ for three solutions of the heat equ
 
 Convexity also puts $L$ below its chord from $t = 0$ to $t = T$, that is
 $$ \lVert w(\cdot, t) \rVert \le \lVert w(\cdot, 0) \rVert^{1 - t/T} \, \lVert w(\cdot, T) \rVert^{t/T} . $$ {#eq:pne-interpolation}
-Suppose that we know a bound $\lVert w(\cdot, 0) \rVert \le M$ and measure the present with an error $\lVert w(\cdot, T) \rVert \le \delta$. Then the past at the time $t > 0$ is known up to $M^{1 - t/T} \delta^{t/T}$. This tends to $0$ with $\delta$, but slowly for small $t$, and at $t = 0$ it gives nothing.
+Suppose that we know a bound $\lVert w(\cdot, 0) \rVert \le M$ and measure the present with an error $\lVert w(\cdot, T) \rVert \le \delta$. Then the past at the time $t > 0$ is known up to $M^{1 - t/T} \delta^{t/T}$. This tends to $0$ with $\delta$, but slowly for small $t$, and at $t = 0$ it gives nothing. So the backward problem becomes stable, in a weak sense, as soon as we know how hot the body can have been. This does not contradict @ex:pht-backward: a short wave that is small now and was huge then breaks the bound $M$.
 
 ::: check chk:pne-backward
 1. Let $w = e^{-\pi^2 t} \sin \pi x$ on $(0, 1)$. Compute $y$, $y'$ and $y''$, and check @eq:pne-log-convex.

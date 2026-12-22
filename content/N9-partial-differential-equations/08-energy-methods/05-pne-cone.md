@@ -2,7 +2,7 @@
 title: Finite speed
 ---
 
-A lamp flashes at a distance of $300$ meters. For almost a microsecond nobody here can know it. Kirchhoff's formula shows this in $\mathbb{R}^3$, and the energy shows it in every dimension. The idea is to measure the energy in a ball that shrinks with the speed $1$. No wave is fast enough to enter it from outside.
+A lamp flashes at a distance of $300$ meters. For a microsecond nobody here can know it. Kirchhoff's formula shows this in $\mathbb{R}^3$, and the energy shows it in every dimension. The idea is to measure the energy in a ball that shrinks with the speed $1$. No wave is fast enough to enter it from outside.
 
 ## The energy in a cone
 
@@ -31,14 +31,14 @@ So $e' \le 0$ on $(0, t_0)$. The derivatives of $u$ are continuous up to $t = 0$
 *Part 2.* Here $\nabla u = 0$ and $u_t = 0$ on $B_{t_0}$ at $t = 0$, so $e(0) = 0$. Since $0 \le e(t) \le e(0)$, we get $u_t = 0$ in the cone. If $(x, t)$ is in the cone, then so is $(x, s)$ for $0 \le s \le t$. Hence $u(x, t) = u(x, 0) + \int_0^t u_t(x, s) \, ds = 0$.
 :::
 
-@fig:pne-cone shows this balance. The vector $-u_t \nabla u$ is the flow of energy. Its size is at most the density $q$, so energy moves at most with the speed $1$. What leaves the ball is not lost: it is outside.
+@fig:pne-cone shows this balance. The vector $-u_t \nabla u$ is the flow of energy. Its size is at most the density $q$, so energy moves at most with the speed $1$. What leaves the ball is not lost: it is outside. In the example of the figure $e$ falls in two steps, since $g'^2$ has two humps, one on each side of $x = 0$. They cross the edge one after the other, and at $t = \frac12$ one half of the energy has left.
 
 ::: figure fig:pne-cone {fig=n9-pne-cone width=0.95}
 (a) The backward cone for $n = 1$, with the tip $(0, 1)$. The slices shrink with the speed $1$, and energy can leave through the edge but not enter. (b) The energy $e(t)$ in the slices for $u = \frac12 (g(x + t) + g(x - t))$ with $g(x) = e^{-10x^2}$, divided by $e(0)$. For comparison, the energy in the fixed interval $(-1, 1)$, on the same scale.
 :::
 
 ::: definition def:pne-finite-speed (Finite speed of propagation)
-An equation of evolution has **finite speed of propagation** if there is a number $c$ such that, for all $x_0$ and $t_0 > 0$, two solutions with the same data in the ball $|x - x_0| \le c \, t_0$ have the same value at $(x_0, t_0)$.
+An equation of evolution has **finite speed of propagation** if there is a number $c$ with this property. For all $x_0$ and $t_0 > 0$, two solutions with the same data in the ball $|x - x_0| \le c \, t_0$ have the same value at $(x_0, t_0)$.
 :::
 
 The difference of two $C^2$ solutions of $u_{tt} = \Delta u$ satisfies part 2 of the theorem, so the wave equation has finite speed, with $c = 1$ in our units (@fig:pne-influence). For the heat equation there is no such $c$, even among bounded solutions (@def:pht-infinite-speed). For data that differ in the ball, part 1 compares the two solutions: the energy of the difference in $B_{t_0 - t}$ is at most its energy in $B_{t_0}$ at the start.

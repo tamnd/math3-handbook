@@ -16,7 +16,7 @@ $$ U^{k+1} - U^k = \frac\mu2 \big( A U^{k+1} + A U^k \big) . $$ {#eq:pne-crank}
 1. For every $\mu > 0$ and every row $U^k$ equation @eq:pne-crank has exactly one solution $U^{k+1}$. It satisfies
 $$ \lVert U^{k+1} \rVert^2 = \lVert U^k \rVert^2 - \frac\mu2 \, \lVert D (U^{k+1} + U^k) \rVert^2 , $$ {#eq:pne-crank-energy}
 and $\lVert U^{k+1} \rVert < \lVert U^k \rVert$ if $U^k \ne 0$.
-2. Let $u$ solve $u_t = u_{xx}$ with $u = 0$ at $x = 0$ and $x = 1$, and let the derivatives of $u$ in $t$ up to the order $3$ and in $x$ up to the order $4$ be continuous on $[0, 1] \times [0, T]$, with $|u_{ttt}|, |u_{xxxx}| \le M$. If $U_j^0 = u(j\delta, 0)$ and $u^k$ is the row of the values $u(j\delta, k\tau)$, then $\lVert U^k - u^k \rVert \le \frac{M}{12} \, k\tau \, (\tau^2 + \delta^2)$ for $k\tau \le T$.
+2. Let $u$ solve $u_t = u_{xx}$ with $u = 0$ at $x = 0$ and $x = 1$. Let the derivatives of $u$ in $t$ up to the order $3$ and in $x$ up to the order $4$ be continuous on $[0, 1] \times [0, T]$, with $|u_{ttt}|, |u_{xxxx}| \le M$. If $U_j^0 = u(j\delta, 0)$ and $u^k$ is the row of the values $u(j\delta, k\tau)$, then $\lVert U^k - u^k \rVert \le \frac{M}{12} \, k\tau \, (\tau^2 + \delta^2)$ for $k\tau \le T$.
 :::
 
 ::: proof

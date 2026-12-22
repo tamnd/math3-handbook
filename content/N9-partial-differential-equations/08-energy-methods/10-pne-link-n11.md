@@ -4,7 +4,7 @@ title: "Link: Sobolev spaces"
 
 This section shows where the energy space leads.
 
-## The space behind the energy {#sec:pne-n11-link link=N11}
+## The space behind the energy {#sec:pne-n11-link}
 
 N11 builds a whole family of spaces of functions with weak derivatives in $L^2(U)$, the Sobolev spaces. The energy space $V(U)$ is one of them, and there it is called $H_0^1(U)$. The theorem of this chapter then goes further in three directions.
 
