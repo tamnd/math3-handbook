@@ -69,7 +69,7 @@ The proof of part 2 uses the idea of [[schur-lemma|Schur's lemma]], and it needs
 ::: example ex:ssla-casimir-sl2 (The Casimir element of $\mathfrak{sl}_2$)
 Take the form $\operatorname{tr}(xy)$ of $\mathbb{C}^2$. By @ex:ssla-dual-sl2 its Casimir element is
 $$ c = ef + \tfrac12h^2 + fe, $$
-the operator of Chapter 2. On $V(m)$ it is a number. We find the number on $v_0$: $efv_0 = mv_0$, $\tfrac12h^2v_0 = \tfrac12m^2v_0$ and $fev_0 = 0$. So
+the operator of @prop:sltw-c-central. On $V(m)$ it is a number (@prop:sltw-c-scalar). We find the number on $v_0$ again: $efv_0 = mv_0$, $\tfrac12h^2v_0 = \tfrac12m^2v_0$ and $fev_0 = 0$. So
 $$ c = \tfrac12m(m + 2) \quad \text{on } V(m) . $$
 On $V(1)$ this is $\tfrac32 = \dim L/\dim V$. The Killing form is $4\operatorname{tr}(xy)$, so its Casimir element is $\tfrac14c$, with the value $\tfrac18m(m + 2)$ on $V(m)$. On the adjoint module $V(2)$ it is $1$, as @prop:ssla-casimir-scalar says, since $\dim L = \dim V$ there.
 

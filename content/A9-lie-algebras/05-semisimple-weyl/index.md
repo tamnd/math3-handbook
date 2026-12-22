@@ -2,7 +2,7 @@
 title: Semisimple algebras and Weyl's complete reducibility theorem
 ---
 
-On each module $V(m)$ of $\mathfrak{sl}_2$ from Chapter 2, the element $h$ acts by a diagonal matrix and $e$ by a nilpotent one (@fig:ssla-opening). The matrices depend on the module, but the two types do not. Also, every module of $\mathfrak{sl}_2$ of finite dimension over $\mathbb{C}$ splits into modules $V(m)$.
+On each module $V(m)$ of $\mathfrak{sl}_2$ from Chapter 2, the element $h$ acts by a diagonal matrix and $e$ by a nilpotent one (@fig:ssla-opening). The matrices depend on the module, but the two types do not. Also, every module of $\mathfrak{sl}_2$ of finite dimension over $\mathbb{C}$ splits into modules $V(m)$ (@prop:sltw-complete-reducibility).
 
 ::: figure fig:ssla-opening {fig=a9-ssla-opening width=0.8}
 The matrices of $h$ and $e$ on $V(3)$ in the basis $v_0, v_1, v_2, v_3$. The matrix of $h$ is diagonal. The matrix of $e$ has its three nonzero entries above the diagonal, so $e^4 = 0$ there.
@@ -32,4 +32,4 @@ Every Lie algebra and every module has finite dimension, unless we say otherwise
 
 For $m \ge 0$, the module $V(m)$ of $\mathfrak{sl}_2$ has the basis $v_0, \dots, v_m$ with $v_i = f^iv_0/i!$ and
 $$ hv_i = (m - 2i)v_i, \qquad ev_i = (m - i + 1)v_{i-1}, \qquad fv_i = (i + 1)v_{i+1}, $$ {#eq:ssla-vm}
-where $v_{-1} = v_{m+1} = 0$. Chapter 2 shows that these modules are irreducible, and that over $\mathbb{C}$ every irreducible $\mathfrak{sl}_2$-module of finite dimension is isomorphic to exactly one of them. $V(0)$ is the trivial module $\mathbb{C}$, $V(1)$ is $\mathbb{C}^2$, and $V(2)$ is the adjoint module.
+where $v_{-1} = v_{m+1} = 0$. By @thm:sltw-classification these modules are irreducible, and over $\mathbb{C}$ every irreducible $\mathfrak{sl}_2$-module of finite dimension is isomorphic to exactly one of them. $V(0)$ is the trivial module $\mathbb{C}$, $V(1)$ is $\mathbb{C}^2$, and $V(2)$ is the adjoint module.

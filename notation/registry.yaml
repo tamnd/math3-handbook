@@ -4241,6 +4241,8 @@ symbols:
         meaning: the space of the convergent real sequences, with the sup norm
       - scope: A9/02-sl2-representations
         meaning: the operator ef + fe + h^2/2 on a module of sl_2, which commutes with e, h and f
+      - scope: A9/05-semisimple-weyl
+        meaning: the Casimir element of the form in use; for sl_2 with the form tr(xy) it is ef + h^2/2 + fe
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point

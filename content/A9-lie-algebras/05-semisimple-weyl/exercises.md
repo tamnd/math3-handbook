@@ -86,7 +86,7 @@ Let $L = A \times B$ with $A = B = \mathfrak{sl}_2(\mathbb{C})$. By @prop:lalg-s
 :::
 
 ::: exercise exr:ssla-casimir-waerden {level=4 source=casimirwaerden1935}
-This is the idea of the first algebraic proof, for $\mathfrak{sl}_2(\mathbb{C})$. Do not use Section 5.5 or the splitting theorem for $\mathfrak{sl}_2$ in Chapter 2. Let $c = ef + \tfrac12h^2 + fe$, and let $W \subseteq V$ be modules with $W \cong V(m)$ and $V/W \cong V(n)$.
+This is the idea of the first algebraic proof, for $\mathfrak{sl}_2(\mathbb{C})$. Do not use Section 5.5, @prop:sltw-complete-reducibility or @exr:sltw-second-proof. Let $c = ef + \tfrac12h^2 + fe$, and let $W \subseteq V$ be modules with $W \cong V(m)$ and $V/W \cong V(n)$.
 
 1. Let $m \neq n$. Show that $W$ has a complement.
 2. Let $m = n$. Show that $ef^{m+1}v = (m + 1)f^m(h - m)v$ for every $v \in V$ with $ev = 0$. Deduce that $h$ is diagonal on the generalized eigenspace of $h$ for $m$, and that $W$ has a complement.

@@ -26,7 +26,7 @@ $$ e(X^{p-1}Y) = X^p, \qquad f(XY^{p-1}) = Y^p . $$
 Suppose that $V = W \oplus U$ with a submodule $U$, and write $X^{p-1}Y = w + u$. Then $X^p = ew + eu = eu \in U$. But $X^p \in W$ and $X^p \neq 0$, a contradiction. So $W$ has no complement.
 :::
 
-This works for each prime $p$. For $p > 2$ the algebra $\mathfrak{sl}_2(k)$ is simple (@thm:lalg-sl2-simple), so the characteristic is the reason. Chapter 2 finds such a module for $p = 3$. For $p = 3$ we can see one step of our proof that breaks. The trace of $c_V$ is $\dim L = 3 = 0$ in $k$, so the equation $\lambda \dim W = \dim L$ of @lem:ssla-codim-one no longer gives $\lambda \neq 0$. Cartan's criterion fails in characteristic $p$ as well.
+This works for each prime $p$. For $p > 2$ the algebra $\mathfrak{sl}_2(k)$ is simple (@thm:lalg-sl2-simple), so the characteristic is the reason. @exr:sltw-char-three treats the module for $p = 3$. For $p = 3$ we can see one step of our proof that breaks. The trace of $c_V$ is $\dim L = 3 = 0$ in $k$, so the equation $\lambda \dim W = \dim L$ of @lem:ssla-codim-one no longer gives $\lambda \neq 0$. Cartan's criterion fails in characteristic $p$ as well.
 
 ## Infinite dimension
 
