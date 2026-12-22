@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.88pt" height="178.62pt" viewBox="0 0 337.88 178.62">
 <!-- figure n11-eql-iteration from figs/N11/n11-eql-iteration.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eql-iteration", "source": "figs/N11/n11-eql-iteration.py", "function": "draw", "labels": [], "sha256": "ec37065127045e54052dc3c499573a1eada2ad7cb59c9e84b6292cac77b750f6", "alt": "The number of steps from 0 to 24 against the error on a logarithmic axis. The points of Newton's method fall faster and faster, to the bottom after five steps. The points of the other method lie close to a falling straight line. A dashed line above them falls a little more slowly."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eql-iteration", "source": "figs/N11/n11-eql-iteration.py", "function": "draw", "labels": [], "sha256": "ad311358e07d93832ba5645f11bbe9226700dddc3dc6e4ede9baec16a019960a", "alt": "The number of steps from 0 to 24 against the error on a logarithmic axis. The points of Newton's method fall faster and faster, to the bottom after five steps. The points of the other method lie close to a falling straight line. A dashed line above them falls a little more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -203,14 +203,14 @@
 <use xlink:href="#glyph-2-4" x="18.979" y="62.965"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-4-0" x="80.421" y="165.023"/>
-<use xlink:href="#glyph-4-1" x="85.98" y="165.023"/>
+<use xlink:href="#glyph-4-0" x="68.88" y="102.085"/>
+<use xlink:href="#glyph-4-1" x="74.439" y="102.085"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-4-2" x="89.488" y="165.023"/>
-<use xlink:href="#glyph-4-3" x="95.429" y="165.023"/>
-<use xlink:href="#glyph-4-4" x="97.942" y="165.023"/>
-<use xlink:href="#glyph-4-5" x="101.95" y="165.023"/>
+<use xlink:href="#glyph-4-2" x="77.947" y="102.085"/>
+<use xlink:href="#glyph-4-3" x="83.888" y="102.085"/>
+<use xlink:href="#glyph-4-4" x="86.401" y="102.085"/>
+<use xlink:href="#glyph-4-5" x="90.409" y="102.085"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-6" x="197.98" y="85.219"/>

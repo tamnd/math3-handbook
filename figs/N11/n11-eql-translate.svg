@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.67pt" height="141.99pt" viewBox="0 0 344.67 141.99">
 <!-- figure n11-eql-translate from figs/N11/n11-eql-translate.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eql-translate", "source": "figs/N11/n11-eql-translate.py", "function": "draw", "labels": [], "sha256": "1b88f851e89598cf73f8bbe8b78a9be58c3421e55ed9a11c9892f1151319def1", "alt": "Two pictures. (a) Two circles of the same size, one moved to the left. Their common part is shaded. An arrow goes from a point z on the boundary of the common part to a point on the first circle. (b) Two convex curves over the common interval. The vertical distance between them is marked at the right end, where it is largest."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eql-translate", "source": "figs/N11/n11-eql-translate.py", "function": "draw", "labels": [], "sha256": "da7152f85dca65fafa363ec29b4b537ae15cc641170a02aa840b75dd084f05d1", "alt": "Two pictures. (a) Two circles of the same size, one moved to the left. Their common part is shaded. An arrow goes from a point z on the boundary of the common part to a point on the first circle. (b) Two convex curves over the common interval. The vertical distance between them is marked at the right end, where it is largest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

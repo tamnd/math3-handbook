@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.29pt" height="140.43pt" viewBox="0 0 358.29 140.43">
 <!-- figure n11-eql-comparison from figs/N11/n11-eql-comparison.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eql-comparison", "source": "figs/N11/n11-eql-comparison.py", "function": "draw", "labels": [], "sha256": "9e549c719b76e226f05fe51727e06a393bc0643f488ed5d9fb5dbacd79d8cfbc", "alt": "Two pictures of curves over the interval from 1 to 2. All curves fall to the same point at the right end. (a) The curve v is above the curve u. (b) The curve u is below v and touches it at one inner point, where both have the same tangent."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eql-comparison", "source": "figs/N11/n11-eql-comparison.py", "function": "draw", "labels": [], "sha256": "725a753b24ef272317d2a5c72367ec702dbf00642ab1e41d3847c60f869a256a", "alt": "Two pictures of curves over the interval from 1 to 2. All curves fall to the same point at the right end. (a) The curve v is above the curve u. (b) The curve u is below v and touches it at one inner point, where both have the same tangent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

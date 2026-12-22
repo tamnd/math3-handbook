@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.89pt" height="156.58pt" viewBox="0 0 358.89 156.58">
 <!-- figure n11-eql-homotopy from figs/N11/n11-eql-homotopy.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eql-homotopy", "source": "figs/N11/n11-eql-homotopy.py", "function": "draw", "labels": [], "sha256": "cc492d589fe993fb952300c1af64e5b4e605286f2cd8481b24ad23f483089f2f", "alt": "Two pictures with t on the horizontal axis. (a) A curve starts at the origin, rises, and meets the vertical line t = 1 inside a shaded strip. (b) A curve starts at the origin, rises faster and faster, and goes off to infinity before it reaches the dashed line t = 1."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eql-homotopy", "source": "figs/N11/n11-eql-homotopy.py", "function": "draw", "labels": [], "sha256": "4918cdd61dd7e71958f4d0ec93ac66e81f8aaa993d2013559f5b00caafdda9a5", "alt": "Two pictures with t on the horizontal axis. (a) A curve starts at the origin, rises, and meets the vertical line t = 1 inside a shaded strip. (b) A curve starts at the origin, rises faster and faster, and goes off to infinity before it reaches the dashed line t = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
