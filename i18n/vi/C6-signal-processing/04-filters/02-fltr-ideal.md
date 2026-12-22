@@ -21,7 +21,7 @@ Bộ lọc thông thấp lý tưởng với tần số cắt $\omega_c$ là phé
 :::
 
 ::: proof
-Phép nhân với $m$ giữ nguyên đúng các tín hiệu của tập này. Với $x$ bất kỳ, biến đổi của $Tx$ và $x - Tx$ là $m \hat x$ và $(1 - m) \hat x$. Tích của chúng bằng $0$ tại mọi $\omega$. Theo đẳng thức Parseval, $x - Tx$ trực giao với cả tập, nên $T$ là phép chiếu.
+Phép nhân với $m$ giữ nguyên đúng các tín hiệu của tập này. Với $x$ bất kỳ, biến đổi của $Tx$ và $x - Tx$ là $m \hat x$ và $(1 - m) \hat x$. Với $y$ thuộc tập này, $\hat y = m \hat y$, nên tích của $(1 - m) \hat x$ và $\overline{\hat y}$ bằng $0$. Theo đẳng thức Parseval, $x - Tx$ trực giao với $y$, nên $T$ là phép chiếu.
 
 Bộ lọc không nhân quả, vì $h[-1] = \frac{\sin \omega_c}{\pi} > 0$. Giả sử nó ổn định. Khi đó $h \in \ell^1$ theo @thm:ltis-stability, và $\hat h$ là giới hạn đều của các hàm liên tục, nên nó liên tục. Nhưng $\hat h = m$ hầu khắp nơi, và không có hàm liên tục nào trùng với $m$ hầu khắp nơi ở gần bước nhảy của $m$.
 :::

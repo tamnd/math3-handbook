@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bản ghi của cuộc gọi có 8000 mẫu mỗi giây. Một âm $f$ Hz có tần số $\omega = \frac{2\pi f}{8000}$, nên giọng nói lấp đầy khoảng từ $0.075\pi$ đến $0.85\pi$. Tiếng ù nằm tại $0.0125\pi$ và $0.025\pi$.
 
-Bộ lọc hiệu $h = (1, -1)$ có độ lợi $\lvert 1 - e^{-i\omega} \rvert = 2 \sin \frac{\omega}{2}$ với $0 \le \omega \le \pi$. Giá trị này là $0.039$ tại 50 Hz, $0.235$ tại 300 Hz và $1.945$ tại 3400 Hz. Tiếng ù đã mất, nhưng các âm thấp của giọng nói cũng trở nên yếu.
+Bộ lọc hiệu $h = (1, -1)$ có độ lợi $\lvert 1 - e^{-i\omega} \rvert = 2 \sin \frac{\omega}{2}$ với $0 \le \omega \le \pi$. Giá trị này là $0.039$ tại 50 Hz, $0.235$ tại 300 Hz và $1.945$ tại 3400 Hz. Tiếng ù đã yếu đi, nhưng các âm thấp của giọng nói cũng trở nên yếu.
 
 Không có bộ lọc nào với hữu hạn hệ số có độ lợi $1$ trên một khoảng và $0$ trên khoảng tiếp theo: độ lợi của nó liên tục. Vì vậy ta đòi hỏi ít hơn.
 

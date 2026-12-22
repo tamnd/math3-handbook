@@ -56,7 +56,7 @@ For a low-pass filter $X = [-1, \cos \omega_s] \cup [\cos \omega_p, 1]$ and $r =
 
 ## The exchange method
 
-The [[remez-algorithm]] of C1 looks for the alternation points. We run it on a finite set $X$ of many frequencies in the bands. Such a set is compact, so @thm:fltr-alternation applies to it.
+The [[remez-algorithm]] of C1 looks for the alternation points. We run it on a finite set $X$ of many frequencies in the bands. This set is compact, so @thm:fltr-alternation applies.
 
 ::: algorithm alg:fltr-exchange (Exchange method)
 **Input:** a finite set $X$ with the values $f(x)$ and $W(x)$, and the number $r$ of coefficients.
@@ -115,7 +115,7 @@ The best filter with 33 taps for the bands up to $0.45\pi$ and from $0.55\pi$. (
 ::: example ex:fltr-three-methods (Three methods, one specification)
 We count odd numbers of taps only. For 60 dB the exchange method needs 67, the window 75 and least squares 83 (@fig:fltr-lengths). By @thm:fltr-alternation no type I filter with 65 taps can do it.
 
-For the telephone the window needed 99 taps for 40 dB, and the exchange method needs 87. Its delay is $43$ samples or $5.4$ milliseconds.
+For the telephone Kaiser's rule gave 99 taps for 40 dB, and the exchange method needs 87. Its delay is $43$ samples or $5.4$ milliseconds.
 :::
 
 ::: figure fig:fltr-lengths {fig=c6-fltr-lengths width=0.72}

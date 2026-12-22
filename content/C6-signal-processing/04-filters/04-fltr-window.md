@@ -24,17 +24,17 @@ $$ w[n] = \frac{I_0\big( \beta \sqrt{1 - (\tfrac{2n}{M} - 1)^2} \big)}{I_0(\beta
 which is the window of length $M$ in Chapter 3 with the value for $n = M$ added.
 
 ::: algorithm alg:fltr-kaiser (Low-pass filter with a Kaiser window)
-**Input:** the ends $\omega_p < \omega_s$ of the bands and an attenuation $\alpha$ in decibels for both bands.
+**Input:** the ends $\omega_p < \omega_s$ of the bands and an attenuation $\alpha \ge 21$ in decibels for both bands.
 
 1. $\Delta\omega \leftarrow \omega_s - \omega_p$ and $\omega_c \leftarrow \frac12 (\omega_p + \omega_s)$
-2. $\beta \leftarrow 0.1102\, (\alpha - 8.7)$ if $\alpha > 50$. For $21 \le \alpha \le 50$, $\beta \leftarrow 0.5842\, (\alpha - 21)^{0.4} + 0.07886\, (\alpha - 21)$. Otherwise $\beta \leftarrow 0$
+2. $\beta \leftarrow 0.1102\, (\alpha - 8.7)$ if $\alpha > 50$. For $\alpha \le 50$, $\beta \leftarrow 0.5842\, (\alpha - 21)^{0.4} + 0.07886\, (\alpha - 21)$
 3. $M \leftarrow \big\lceil \frac{\alpha - 8}{2.285\, \Delta\omega} \big\rceil$; add $1$ if you need type I and $M$ is odd
 4. for $n = 0, \dots, M$: $h[n] \leftarrow w[n]\, \frac{\sin \omega_c (n - M/2)}{\pi (n - M/2)}$ with $w$ from @eq:fltr-kaiser-window, and with the factor $\frac{\omega_c}{\pi}$ at $n = \frac M2$
 
 **Output:** the taps $h[0], \dots, h[M]$.
 :::
 
-The two formulas in steps 2 and 3 are not theorems. J. F. Kaiser fitted them to the results of many computed designs [@oppenheimschafer2010, Chapter 7]. The program is `examples/C6/filters/kaiser.go`.
+The two formulas in steps 2 and 3 are not theorems. J. F. Kaiser fitted them to many computed designs [@oppenheimschafer2010, Chapter 7]. The program is `examples/C6/filters/kaiser.go`.
 
 ::: example ex:fltr-kaiser (Attenuation 60 dB)
 We want a passband up to $0.45\pi$, a stopband from $0.55\pi$, and errors of at most $\delta = 0.001$ in both. We keep this specification for the rest of the chapter. Here $\alpha = 60$ and $\Delta\omega = 0.1\pi$. The rule gives $\beta = 0.1102 \cdot 51.3 = 5.65326$ and $M = \lceil 52/0.71785 \rceil = \lceil 72.44 \rceil = 73$, so 74 taps.

@@ -4,7 +4,7 @@ title: What a filter must do
 
 The record of the call has 8000 samples in a second. A tone of $f$ Hz has the frequency $\omega = \frac{2\pi f}{8000}$, so the voice fills the interval from $0.075\pi$ to $0.85\pi$. The hum lies at $0.0125\pi$ and $0.025\pi$.
 
-The difference filter $h = (1, -1)$ has the gain $\lvert 1 - e^{-i\omega} \rvert = 2 \sin \frac{\omega}{2}$ for $0 \le \omega \le \pi$. This is $0.039$ at 50 Hz, $0.235$ at 300 Hz and $1.945$ at 3400 Hz. The hum is gone, but the low tones of the voice have become weak.
+The difference filter $h = (1, -1)$ has the gain $\lvert 1 - e^{-i\omega} \rvert = 2 \sin \frac{\omega}{2}$ for $0 \le \omega \le \pi$. This is $0.039$ at 50 Hz, $0.235$ at 300 Hz and $1.945$ at 3400 Hz. The hum is weak, but the low tones of the voice have become weak.
 
 No filter with finitely many taps has the gain $1$ on one interval and $0$ on the next one: its gain is continuous. So we ask for less.
 

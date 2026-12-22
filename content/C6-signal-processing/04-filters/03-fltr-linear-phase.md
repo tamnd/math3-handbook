@@ -18,7 +18,7 @@ $$ \hat h(\omega) = e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M}
 $$ \hat h(\omega) = i\, e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M} h[n] \sin \big( (\tfrac M2 - n)\, \omega \big) \qquad \text{(antisymmetric)}. $$ {#eq:fltr-antisymmetric}
 The real function $A$ is the [amplitude]{.idx} of the filter. Its size is the gain, and it can be negative. Where $A(\omega) \ne 0$ we have $\frac{\hat h'}{\hat h} = -\frac{iM}{2} + \frac{A'}{A}$. So by @def:ltis-group-delay the group delay is $\frac M2$ at every such frequency.
 
-Let $M$ be even, let $\hat x = 0$ outside the passband, and let $\lvert A - 1 \rvert \le \delta_p$ there. The transforms of $h * x$ and of the delayed signal $S^{M/2} x$ differ by the factor $A - 1$. So Parseval's identity gives
+Let $h$ have type I, let $\hat x = 0$ outside the passband, and let $\lvert A - 1 \rvert \le \delta_p$ there. The transforms of $h * x$ and of the delayed signal $S^{M/2} x$ differ by the factor $A - 1$. So Parseval's identity gives
 $$ \lVert h * x - S^{M/2} x \rVert_2 \le \delta_p\, \lVert x \rVert_2 . $$ {#eq:fltr-delay-error}
 The output is the input, $\frac M2$ steps later, with a relative error of at most $\delta_p$.
 

@@ -29,7 +29,7 @@ def rotations(left, right):
         c.polyline(arc(1, 0, 2 * math.pi), color="muted", width=0.6)
         c.point((0, 0), r=1.2)
     left.polyline(arc(1, A, B), color="series1", width=2.2)
-    left.label((1.0 * math.cos(1.6), math.sin(1.6)), "\\hat h = 0", pos="above", size="scriptsize", gap=4)
+    left.label((1.0 * math.cos(1.6), math.sin(1.6)), "F = 0", pos="above", size="scriptsize", gap=4)
     for t, s, p in ((A, r"e^{i\alpha}", "right"), (B, r"e^{i\beta}", "left")):
         left.point((math.cos(t), math.sin(t)), r=1.4)
         left.label((math.cos(t), math.sin(t)), s, pos=p, size="scriptsize", gap=4)

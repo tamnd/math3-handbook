@@ -22,7 +22,7 @@ $$ \hat h(\omega) = e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M}
 $$ \hat h(\omega) = i\, e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M} h[n] \sin \big( (\tfrac M2 - n)\, \omega \big) \qquad \text{(phản đối xứng)}. $$ {#eq:fltr-antisymmetric}
 Hàm thực $A$ là [biên độ]{.idx} của bộ lọc. Độ lớn của nó là độ lợi, và nó có thể âm. Tại nơi $A(\omega) \ne 0$, ta có $\frac{\hat h'}{\hat h} = -\frac{iM}{2} + \frac{A'}{A}$. Vậy theo @def:ltis-group-delay, trễ nhóm là $\frac M2$ tại mọi tần số như vậy.
 
-Cho $M$ chẵn, cho $\hat x = 0$ ngoài dải thông, và cho $\lvert A - 1 \rvert \le \delta_p$ ở đó. Biến đổi của $h * x$ và của tín hiệu trễ $S^{M/2} x$ hơn kém nhau thừa số $A - 1$. Vậy đẳng thức Parseval cho
+Cho $h$ thuộc loại I, cho $\hat x = 0$ ngoài dải thông, và cho $\lvert A - 1 \rvert \le \delta_p$ ở đó. Biến đổi của $h * x$ và của tín hiệu trễ $S^{M/2} x$ hơn kém nhau thừa số $A - 1$. Vậy đẳng thức Parseval cho
 $$ \lVert h * x - S^{M/2} x \rVert_2 \le \delta_p\, \lVert x \rVert_2 . $$ {#eq:fltr-delay-error}
 Đầu ra là đầu vào, muộn hơn $\frac M2$ bước, với sai số tương đối không quá $\delta_p$.
 

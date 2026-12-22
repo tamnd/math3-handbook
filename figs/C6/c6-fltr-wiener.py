@@ -56,8 +56,8 @@ def wiener(cs):
     ax.curve([(w, math.log10(spec(w))) for w in ws], color="series1", width=1.1)
     ax.curve([(0, 0), (PI, 0)], color="series2", width=1.0, dash="dashed")
     ax.curve([(w, math.log10(spec(w) / (spec(w) + 1))) for w in ws], color="series3", width=1.1, dash="dotted")
-    c.label(ax(0.3, math.log10(spec(0.3))), "S", pos="right", color="series1", size="scriptsize", gap=5)
+    c.label(ax(0.3, math.log10(spec(0.3))), "S_x", pos="right", color="series1", size="scriptsize", gap=5)
     c.label(ax(2.7, 0), "S_w", pos="above", color="series2", size="scriptsize", gap=3)
-    c.label(ax(1.0, math.log10(spec(1.0) / (1 + spec(1.0)))), r"\frac{S}{S + S_w}", pos="left", color="series3",
+    c.label(ax(1.0, math.log10(spec(1.0) / (1 + spec(1.0)))), r"\frac{S_x}{S_x + S_w}", pos="left", color="series3",
             size="scriptsize", gap=5)
     c.caption = "spectra and response"

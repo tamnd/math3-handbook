@@ -6,7 +6,7 @@ The Wiener filter needs the covariances. In a loudspeaker telephone they are not
 
 ## One step for each sample
 
-All numbers in this section are real. We collect the last $L$ input samples in the column $x_n = (x[n], x[n-1], \dots, x[n-L+1])^{\mathsf T}$. A filter with the taps $h \in \mathbb{R}^L$ gives the output $h^{\mathsf T} x_n$. We want to make $f(h) = \frac12\, \mathbb{E}\, (d[n] - h^{\mathsf T} x_n)^2$ small. The gradient of $f$ is $-\mathbb{E}\big[ (d[n] - h^{\mathsf T} x_n)\, x_n \big]$, and we cannot compute this mean. Stochastic gradient descent replaces a mean by one sample (@def:sgd-method). We take the present sample.
+All numbers in this section are real. We collect the last $L$ input samples in the column $x_n = (x[n], x[n-1], \dots, x[n-L+1])^{\mathsf T}$. A filter with the taps $h \in \mathbb{R}^L$ gives the output $h^{\mathsf T} x_n$. We want to make $f(h) = \frac12\, \mathbb{E}\, (d[n] - h^{\mathsf T} x_n)^2$ small. The gradient of $f$ is $-\mathbb{E}\big[ (d[n] - h^{\mathsf T} x_n)\, x_n \big]$, and we cannot compute this mean. Stochastic gradient descent replaces a mean by one sample (@def:sgd-method), here the present one.
 
 ::: definition def:fltr-lms (Least mean squares algorithm)
 Let $\mu > 0$ be the step, and let $h_0 \in \mathbb{R}^L$. The **least mean squares algorithm**, or LMS algorithm, computes for $n = 0, 1, 2, \dots$
@@ -49,7 +49,7 @@ The slowest direction for a small step has the smallest eigenvalue. The largest 
 
 ## The mean is not enough
 
-A mean can tend to $0$ while the values themselves grow. We compute the mean square for white normal input. The entries of $x_n$ are independent standard normal variables, so $R = I$. Let $d[n] = h^{*\mathsf T} x_n + v[n]$ with noise $v[n]$ of mean $0$ and variance $\sigma^2$, independent of everything else. Put $u_n = h_n - h^*$. Then $u_{n+1} = (I - \mu\, x_n x_n^{\mathsf T}) u_n + \mu\, v[n]\, x_n$. For a fixed vector $u$ we have $\mathbb{E}\, (x_n^{\mathsf T} u)^2 = \lVert u \rVert^2$ and $\mathbb{E}\, \lVert x_n \rVert^2 (x_n^{\mathsf T} u)^2 = (L + 2) \lVert u \rVert^2$. For the second mean, turn the axes so that $u$ lies along the first one. Then use $\mathbb{E}\, z^4 = 3$ for a standard normal $z$ and $\mathbb{E}\, z^2 = 1$ for the other $L - 1$ entries. Together
+A mean can tend to $0$ while the values themselves grow. We compute the mean square for white normal input, with the independence of @prop:fltr-lms-mean. The entries of $x_n$ are independent standard normal variables, so $R = I$. Let $d[n] = h^{*\mathsf T} x_n + v[n]$ with noise $v[n]$ of mean $0$ and variance $\sigma^2$, independent of everything else. Put $u_n = h_n - h^*$. Then $u_{n+1} = (I - \mu\, x_n x_n^{\mathsf T}) u_n + \mu\, v[n]\, x_n$. For a fixed vector $u$ we have $\mathbb{E}\, (x_n^{\mathsf T} u)^2 = \lVert u \rVert^2$ and $\mathbb{E}\, \lVert x_n \rVert^2 (x_n^{\mathsf T} u)^2 = (L + 2) \lVert u \rVert^2$. For the second mean, turn the axes so that $u$ lies along the first one. Then use $\mathbb{E}\, z^4 = 3$ for a standard normal $z$ and $\mathbb{E}\, z^2 = 1$ for the other $L - 1$ entries. Together
 $$ \mathbb{E}\, \lVert u_{n+1} \rVert^2 = \big( 1 - 2\mu + (L + 2)\, \mu^2 \big)\, \mathbb{E}\, \lVert u_n \rVert^2 + \mu^2 \sigma^2 L . $$ {#eq:fltr-lms-square}
 The factor is smaller than $1$ only for $0 < \mu < \frac{2}{L + 2}$. For $L = 8$ this is $0.2$, while @prop:fltr-lms-mean allows every step below $2$.
 
@@ -58,7 +58,7 @@ $$ \frac{\mu\, \sigma^2 L}{2 - (L + 2)\, \mu} . $$ {#eq:fltr-lms-floor}
 So with noise the taps never come to rest. A small step learns slowly and ends close to $h^*$, and a large step does the opposite.
 
 ::: pitfall pit:fltr-lms-mean (Convergence of the mean)
-The bound $\frac{2}{\lambda_{\max}}$ is a statement about $\mathbb{E}\, h_n$. For the input above and a step between $\frac{2}{L+2}$ and $2$, the taps of one run can explode. Use a step that is several times smaller than the bound.
+The bound $\frac{2}{\lambda_{\max}}$ is a statement about $\mathbb{E}\, h_n$. For the input above and a step between $\frac{2}{L+2}$ and $2$, the taps of one run can explode. Use a step that is several times smaller than $\frac{2}{L\, \mathbb{E}\, x[n]^2}$.
 :::
 
 ::: example ex:fltr-echo (An echo canceled in 500 steps)
@@ -69,7 +69,7 @@ The room has the echo path $h^* = (0, 0, 0.5, 0, 0, -0.25, 0, 0.125)$: three ref
 | 50 | $0.223$ | $0.0120$ | $2.0 \cdot 10^4$ |
 | 100 | $0.0642$ | $5.6 \cdot 10^{-4}$ | $1.1 \cdot 10^9$ |
 | 200 | $0.00783$ | $7.8 \cdot 10^{-8}$ | |
-| 500 | $1.6 \cdot 10^{-5}$ | $2.6 \cdot 10^{-17}$ | |
+| 500 | $1.6 \cdot 10^{-5}$ | below $10^{-15}$ | |
 
 For $\mu = 0.02$ the mean of the error shrinks by $0.98^{500} = 4.1 \cdot 10^{-5}$, to a distance of $2.3 \cdot 10^{-5}$. The step $0.4$ is below the bound for the mean, but above $0.2$, and the run explodes.
 
@@ -80,7 +80,7 @@ Now a second person speaks into the microphone. We model this voice by noise wit
 The distance of the taps from the echo path on a logarithmic scale. (a) Without noise, for the steps $0.02$, $0.1$ and $0.4$. (b) With noise of the standard deviation $0.1$ in the microphone, for the steps $0.02$ and $0.1$.
 :::
 
-The learning filter needs no design, but its error never disappears. In a room that changes, the same steps let the taps follow the change.
+The learning filter needs no design. In a room that changes, the same steps let the taps follow the change.
 
 ::: check chk:fltr-lms
 1. Let $L = 1$, $x[n] = 1$ and $d[n] = 3$ for all $n$. Write down $h_n$ for $h_0 = 0$. For which $\mu$ does it tend to $3$, and which $\mu$ is fastest?

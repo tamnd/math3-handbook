@@ -28,17 +28,17 @@ $$ w[n] = \frac{I_0\big( \beta \sqrt{1 - (\tfrac{2n}{M} - 1)^2} \big)}{I_0(\beta
 tức là cửa sổ độ dài $M$ của Chương 3, thêm giá trị tại $n = M$.
 
 ::: algorithm alg:fltr-kaiser (Bộ lọc thông thấp với cửa sổ Kaiser)
-**Đầu vào:** các đầu mút $\omega_p < \omega_s$ của hai dải và một độ suy giảm $\alpha$ tính bằng đêxiben cho cả hai dải.
+**Đầu vào:** các đầu mút $\omega_p < \omega_s$ của hai dải và một độ suy giảm $\alpha \ge 21$ tính bằng đêxiben cho cả hai dải.
 
 1. $\Delta\omega \leftarrow \omega_s - \omega_p$ và $\omega_c \leftarrow \frac12 (\omega_p + \omega_s)$
-2. $\beta \leftarrow 0.1102\, (\alpha - 8.7)$ nếu $\alpha > 50$. Với $21 \le \alpha \le 50$, $\beta \leftarrow 0.5842\, (\alpha - 21)^{0.4} + 0.07886\, (\alpha - 21)$. Ngoài ra $\beta \leftarrow 0$
+2. $\beta \leftarrow 0.1102\, (\alpha - 8.7)$ nếu $\alpha > 50$. Với $\alpha \le 50$, $\beta \leftarrow 0.5842\, (\alpha - 21)^{0.4} + 0.07886\, (\alpha - 21)$
 3. $M \leftarrow \big\lceil \frac{\alpha - 8}{2.285\, \Delta\omega} \big\rceil$; cộng thêm $1$ nếu bạn cần loại I và $M$ lẻ
 4. với $n = 0, \dots, M$: $h[n] \leftarrow w[n]\, \frac{\sin \omega_c (n - M/2)}{\pi (n - M/2)}$ với $w$ từ @eq:fltr-kaiser-window, và với thừa số $\frac{\omega_c}{\pi}$ tại $n = \frac M2$
 
 **Đầu ra:** các hệ số $h[0], \dots, h[M]$.
 :::
 
-Hai công thức ở bước 2 và bước 3 không phải là định lý. J. F. Kaiser đã khớp chúng với kết quả của nhiều thiết kế tính bằng máy [@oppenheimschafer2010, Chapter 7]. Chương trình là `examples/C6/filters/kaiser.go`.
+Hai công thức ở bước 2 và bước 3 không phải là định lý. J. F. Kaiser đã khớp chúng với nhiều thiết kế tính bằng máy [@oppenheimschafer2010, Chapter 7]. Chương trình là `examples/C6/filters/kaiser.go`.
 
 ::: example ex:fltr-kaiser (Độ suy giảm 60 dB)
 Ta muốn một dải thông đến $0.45\pi$, một dải chắn từ $0.55\pi$, và sai số không quá $\delta = 0.001$ trong cả hai dải. Ta giữ yêu cầu này cho phần còn lại của chương. Ở đây $\alpha = 60$ và $\Delta\omega = 0.1\pi$. Quy tắc cho $\beta = 0.1102 \cdot 51.3 = 5.65326$ và $M = \lceil 52/0.71785 \rceil = \lceil 72.44 \rceil = 73$, vậy cần 74 hệ số.

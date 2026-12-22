@@ -17,7 +17,7 @@ The ideal low-pass filter with the cutoff $\omega_c$ is the orthogonal projectio
 :::
 
 ::: proof
-The multiplication by $m$ keeps exactly the signals of this set. For a general $x$, the transforms of $Tx$ and $x - Tx$ are $m \hat x$ and $(1 - m) \hat x$. Their product is $0$ at every $\omega$. By Parseval's identity $x - Tx$ is orthogonal to the whole set, so $T$ is the projection.
+The multiplication by $m$ keeps exactly the signals of this set. For a general $x$, the transforms of $Tx$ and $x - Tx$ are $m \hat x$ and $(1 - m) \hat x$. For $y$ in the set $\hat y = m \hat y$, so the product of $(1 - m) \hat x$ and $\overline{\hat y}$ is $0$. By Parseval's identity $x - Tx$ is orthogonal to $y$, so $T$ is the projection.
 
 The filter is not causal, since $h[-1] = \frac{\sin \omega_c}{\pi} > 0$. Suppose that it is stable. Then $h \in \ell^1$ by @thm:ltis-stability, and $\hat h$ is a uniform limit of continuous functions, so it is continuous. But $\hat h = m$ almost everywhere, and no continuous function agrees almost everywhere with $m$ near its jump.
 :::

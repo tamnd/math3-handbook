@@ -73,7 +73,7 @@ More taps help less and less:
 | --- | --- | --- | --- | --- | --- | --- |
 | Error | $0.5$ | $0.2975$ | $0.24608$ | $0.22206$ | $0.21796$ | $0.32983$ |
 
-The last column is a causal filter. It is worse than the symmetric filter with three taps.
+The last column is a causal filter, worse than the symmetric one with three taps.
 
 A prediction uses the same theorem. For the signal @eq:fltr-signal without noise, let $d[n] = x[n+1]$ and $F = \{0, \dots, L-1\}$. Then $g[k] = c_x[k+1] = 0.9\, c_x[k]$, so $h = (0.9, 0, \dots, 0)$. The best linear prediction is $0.9$ times the last value, and the error is $1 - 0.81 = 0.19$.
 
