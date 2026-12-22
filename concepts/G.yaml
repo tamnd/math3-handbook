@@ -7837,6 +7837,75 @@
   home: G7/09-blowing-up/08-blw-classes
   prerequisites: [exceptional-curve, strict-transform]
   mathlib: none
+- id: cubic-surface
+  term:
+    en: cubic surface
+    vi: mặt bậc ba
+  forms:
+    en: [cubic surfaces]
+    vi: [các mặt bậc ba]
+  home: G7/11-cubic-surfaces/02-cubs-points
+  prerequisites: [projective-variety, projective-tangent-space]
+  mathlib: none
+- id: eckardt-point
+  term:
+    en: Eckardt point
+    vi: điểm Eckardt
+  forms:
+    en: [Eckardt points]
+    vi: [các điểm Eckardt]
+  home: G7/11-cubic-surfaces/02-cubs-points
+  prerequisites: [cubic-surface]
+  mathlib: none
+- id: tritangent-plane
+  term:
+    en: tritangent plane
+    vi: mặt phẳng tiếp xúc tại ba điểm
+  forms:
+    en: [tritangent planes]
+    vi: [các mặt phẳng tiếp xúc tại ba điểm]
+  home: G7/11-cubic-surfaces/03-cubs-planes
+  prerequisites: [cubic-surface]
+  mathlib: none
+- id: twenty-seven-lines
+  term:
+    en: twenty-seven lines on a cubic surface
+    vi: hai mươi bảy đường thẳng trên một mặt bậc ba
+  forms:
+    en: [27 lines on a cubic surface]
+    vi: [27 đường thẳng trên một mặt bậc ba]
+  home: G7/11-cubic-surfaces/04-cubs-theorem
+  prerequisites: [cubic-surface, fano-variety-of-lines, tritangent-plane]
+  mathlib: none
+- id: points-general-position-cubic
+  term:
+    en: points in general position for cubics
+    vi: các điểm ở vị trí tổng quát đối với đường bậc ba
+  forms:
+    vi: [sáu điểm ở vị trí tổng quát đối với đường bậc ba]
+  home: G7/11-cubic-surfaces/06-cubs-six-points
+  prerequisites: [projective-space-over-field, linear-system-of-curves]
+  mathlib: none
+- id: double-six
+  term:
+    en: double-six
+    vi: bộ sáu kép
+  forms:
+    en: [double-sixes]
+    vi: [các bộ sáu kép]
+  home: G7/11-cubic-surfaces/07-cubs-configuration
+  prerequisites: [twenty-seven-lines]
+  mathlib: none
+- id: clebsch-diagonal-surface
+  term:
+    en: Clebsch diagonal surface
+    vi: mặt chéo Clebsch
+  forms:
+    en: [Clebsch surface]
+    vi: [mặt Clebsch]
+  home: G7/11-cubic-surfaces/08-cubs-real
+  prerequisites: [twenty-seven-lines]
+  mathlib: none
 - id: space-with-functions
   term:
     en: space with functions
