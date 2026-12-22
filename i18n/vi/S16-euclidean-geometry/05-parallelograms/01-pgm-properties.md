@@ -1,7 +1,7 @@
 ---
 title: Các tính chất của hình bình hành
 source: content/S16-euclidean-geometry/05-parallelograms/01-pgm-properties.md
-source_hash: "eb4a6b77"
+source_hash: "280ac9ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,10 +36,10 @@ Cộng chúng lại và giản ước $\angle CAD + \angle BAD$. Kết quả là
 Theo Tiên đề 3 (b), đoạn thẳng $BD$ cắt đường thẳng $AC$ tại một điểm $O$, và đoạn thẳng $AC$ cắt đường thẳng $BD$ tại một điểm $O'$. Hai đường thẳng $AC$ và $BD$ khác nhau, nên theo @thm:prf-lines-meet-once chúng chỉ cắt nhau tại một điểm. Cả $O$ và $O'$ đều nằm trên cả hai đường thẳng, nên $O = O'$. Điểm này nằm trên cả hai đường chéo. Nó không phải là một đỉnh, vì không đỉnh nào nằm trên đường thẳng chứa đường chéo kia.
 :::
 
-Bổ đề này sai với một tứ giác có một chỗ lõm, như trong @fig:pgm-diagonals (b). Ở đó đường chéo $BD$ nằm bên ngoài tứ giác, và $A$ và $C$ nằm cùng phía đối với đường thẳng $BD$. Trong chứng minh, bước không còn đúng là “$C$ nằm trong $\angle BAD$”: bước này đã dùng tính lồi.
+Bổ đề này sai với một tứ giác có một chỗ lõm, như trong @fig:pgm-diagonals (b). Ở đó đường chéo $AC$ nằm bên ngoài tứ giác, và $B$ và $D$ nằm cùng phía đối với đường thẳng $AC$. Trong chứng minh, các bước không còn đúng là “$B$ nằm trong $\angle CAD$” và “$C$ nằm trong $\angle BAD$”: cả hai bước này đã dùng tính lồi. Ở đây thì $D$ nằm trong $\angle BAC$.
 
 ::: figure fig:pgm-diagonals {fig=s16-pgm-diagonals width=0.68}
-(a) Trong một tứ giác lồi, hai đường chéo cắt nhau tại một điểm $O$ nằm trên cả hai đường chéo. (b) Trong một tứ giác có một chỗ lõm tại $D$, đường chéo $BD$ nằm bên ngoài, và hai đoạn thẳng $AC$ và $BD$ không cắt nhau.
+(a) Trong một tứ giác lồi, hai đường chéo cắt nhau tại một điểm $O$ nằm trên cả hai đường chéo. (b) Trong một tứ giác có một chỗ lõm tại $D$, đường chéo $BD$ nằm bên trong và đường chéo $AC$ (nét đứt) nằm bên ngoài. Hai đoạn thẳng $AC$ và $BD$ không cắt nhau.
 :::
 
 ## Ba tính chất

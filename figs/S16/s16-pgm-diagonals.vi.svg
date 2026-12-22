@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.53pt" height="100.94pt" viewBox="0 0 236.53 100.94">
 <!-- figure s16-pgm-diagonals from figs/S16/s16-pgm-quads.py, function diagonals; fig:pgm-diagonals -->
-<metadata id="m3-figure">{"name": "s16-pgm-diagonals", "source": "figs/S16/s16-pgm-quads.py", "function": "diagonals", "labels": ["fig:pgm-diagonals"], "sha256": "7cf2b17c45ea954b1a9cadc7b64f1fac71d63bae5dcd9053ad606236194cb042"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-diagonals", "source": "figs/S16/s16-pgm-quads.py", "function": "diagonals", "labels": ["fig:pgm-diagonals"], "sha256": "92835f75abec1f7bbd382e65e64bdf43668adcb47e3074bc9c32052da780038d", "alt": "(a) Một tứ giác lồi ABCD được tô màu, A ở dưới bên trái; hai đường chéo cắt nhau tại O. (b) Một tứ giác ABCD được tô màu, có chỗ lõm tại D: A dưới bên trái, B dưới bên phải, C ở trên, D lõm vào. Đường chéo BD nằm trong hình; đường chéo nét đứt AC nằm ngoài hình, ngang qua chỗ lõm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,8 +60,8 @@
 <use xlink:href="#glyph-1-2" x="51.342" y="93.683"/>
 </g>
 <path fill="#dde4f9" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 160.27 -68.63 L 235.68 -65.03 L 206.96 -14.77 L 196.19 -48.87 Z M 160.27 -68.63 " transform="matrix(0.998, 0, 0, -0.998, -11.737, -1.175)"/>
-<path fill="none" stroke-width="0.797" stroke="#0d9488" stroke-miterlimit="10" d="M 160.27 -68.63 L 206.96 -14.77 " transform="matrix(0.998, 0, 0, -0.998, -11.737, -1.175)"/>
-<path fill="none" stroke-width="0.797" stroke="#0d9488" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 235.68 -65.03 L 196.19 -48.87 " transform="matrix(0.998, 0, 0, -0.998, -11.737, -1.175)"/>
+<path fill="none" stroke-width="0.797" stroke="#0d9488" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 160.27 -68.63 L 206.96 -14.77 " transform="matrix(0.998, 0, 0, -0.998, -11.737, -1.175)"/>
+<path fill="none" stroke-width="0.797" stroke="#0d9488" stroke-miterlimit="10" d="M 235.68 -65.03 L 196.19 -48.87 " transform="matrix(0.998, 0, 0, -0.998, -11.737, -1.175)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="138.115" y="75.942"/>
 </g>

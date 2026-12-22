@@ -47,12 +47,12 @@ ALT_CGR_ASA = ("(a) The shaded triangle ABC; AB has one tick, the angle at A one
 def asa(a, b):
     A, B, C = np.array((0.0, 0.0)), np.array((2.0, 0.0)), np.array((0.7, 1.2))
     tri(a, A, B, C, fill=FILL)
+    tri(b, A, B, C, fill=FILL2)
     for c, X, Y, Z in ((a, A, B, C), (b, A, B, C)):
         c.equal_marks(X, Y, 1)
         ang(c, X, Y, Z, 1, color="series3")
         ang(c, Y, X, Z, 2, color="series3")
     names(a, {"A": A, "B": B, "C": C})
-    tri(b, A, B, C, fill=FILL2)
     names(b, {"D": A, "E": B, "F": C})
     Cp = A + 1.35 * (C - A)
     b.segment(C, Cp, color="muted", dash="dashed")

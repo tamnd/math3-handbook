@@ -11,7 +11,7 @@
 '(b)~three sides': '(b)~ba cạnh'
 alt:
   s16-cns-opening: '(a) Góc tại A; một cung tâm A cắt hai cạnh tại B và C, các cung nhỏ cắt nhau tại D, nét đứt AD chia đôi góc, mỗi nửa một cung. Nhãn: chia đôi: dễ. (b) Góc tại O ghi 60 độ; hai tia nét đứt kết thúc bằng dấu chấm hỏi. Nhãn: chia ba: dấu chấm hỏi.'
-  s16-cns-two-circles: 'Đường tròn lớn tâm A, nhỏ tâm B. (a) Tách rời; nét đứt AB. Nhãn: d lớn hơn r cộng s. (b) Cắt nhau tại P và Q. Nhãn: d nằm giữa giá trị tuyệt đối của r trừ s và r cộng s. (c) Lồng nhau. Nhãn: d nhỏ hơn r trừ s.'
+  s16-cns-two-circles: 'Đường tròn lớn tâm A, nhỏ tâm B. (a) Tách rời; nét đứt AB. Nhãn: d lớn hơn r cộng s. (b) Cắt nhau tại P và Q. Nhãn: d nằm giữa giá trị tuyệt đối của r trừ s và r cộng s. (c) Lồng nhau. Nhãn: d nhỏ hơn giá trị tuyệt đối của r trừ s.'
   s16-cns-triangles: (a) Tam giác đều ABC; các cung tròn tâm A và B cắt nhau tại C. (b) Tam giác ABC với BC ghi a, CA ghi b và AB ghi c; hai cung cắt nhau tại A ở trên BC, và hai cung nét đứt cắt nhau tại một điểm mờ A' ở dưới BC.
   s16-cns-copy-angle: (a) Góc ABC; một cung tâm B cắt hai cạnh tại P và Q; nét đứt PQ. (b) Tia ED có X nằm trên; các cung tâm E và tâm X cắt nhau tại Y; tia EY và nét đứt XY.
   s16-cns-bisect: (a) Đoạn thẳng AB; các cung cắt nhau tại P ở trên, Q ở dưới; PQ vuông góc với AB tại M, AM và MB mỗi đoạn một vạch. (b) Góc tại A; một cung cắt hai cạnh tại C và B, nét đứt CB; các cung nhỏ cắt nhau tại D; tia AD gặp CB tại M.

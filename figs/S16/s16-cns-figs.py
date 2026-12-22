@@ -119,13 +119,13 @@ def opening(a, b):
 
 ALT_CNS_TWO_CIRCLES = ("Large circle about A, small about B. (a) Apart; dashed AB. Label: d greater than r plus s. "
                        "(b) Crossing at P and Q. Label: d between the absolute value of r minus s and r plus s. (c) "
-                       "Nested. Label: d less than r minus s.")
+                       "Nested. Label: d less than the absolute value of r minus s.")
 
 
 @figure("s16-cns-two-circles", size=(5.3, 1.55), panels=3, alt=ALT_CNS_TWO_CIRCLES)
 def two_circles(p, q, w):
     r, s = 1.0, 0.6
-    for cv, d, cap in ((p, 1.9, "d > r + s"), (q, 1.2, "|r - s| < d < r + s"), (w, 0.22, "d < r - s")):
+    for cv, d, cap in ((p, 1.9, "d > r + s"), (q, 1.2, "|r - s| < d < r + s"), (w, 0.22, "d < |r - s|")):
         C1, C2 = A((0.0, 0.0)), A((d, 0.0))
         cv.circle(C1, r, color="series1")
         cv.circle(C2, s, color="series2")

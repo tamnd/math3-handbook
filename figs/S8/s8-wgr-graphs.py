@@ -15,7 +15,7 @@ tests the ratios that the text quotes.
 """
 from fractions import Fraction
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import FULL, figure, tint
 from mhb.figlib.school import kid
 
 from s8kit_wgr import SLICE, bars, check, frame, line, pie
@@ -108,8 +108,12 @@ def picture(a, b):
 
 
 ALT_WGR_GAME = ("A bar graph of cars, with bars red, blue and green. The scale marks 0, 5, 10, 50 and 100 are "
-                "evenly spaced. The red bar reaches 10, the blue bar 50 and the green bar 100. The bars are not "
-                "drawn in the colours they name.")
+                "evenly spaced. The red bar reaches 10, the blue bar 50 and the green bar 100. Each bar has the "
+                "colour that it names.")
+
+
+# Each bar is drawn in the colour that it names: series 5 is red, series 1 blue and series 3 green.
+GAME = [tint(s, 0.55) for s in ("series5", "series1", "series3")]
 
 
 @figure("s8-wgr-game", size=(3.2, 2.2), alt=ALT_WGR_GAME)
@@ -118,7 +122,7 @@ def game(c):
     h = 0.42
     ticks = [(0, 0), (5, h), (10, 2 * h), (50, 3 * h), (100, 4 * h)]
     cars = [10, 50, 100]
-    mids, right = bars(c, cars, ["red", "blue", "green"], w=0.6, gap=0.45, ticks=ticks, fills=SLICE,
+    mids, right = bars(c, cars, ["red", "blue", "green"], w=0.6, gap=0.45, ticks=ticks, fills=GAME,
                        size="footnotesize")
     check("blue to red", Fraction(cars[1], cars[0]), 5)
     c.text((-0.55, 4 * h + 0.35), "cars", pos="above", size="footnotesize")
