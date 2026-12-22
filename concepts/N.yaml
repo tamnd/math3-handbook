@@ -9729,7 +9729,7 @@
     en: [spherical harmonics]
     vi: [các hàm điều hòa cầu]
   home: N9/07-separation-eigenfunctions/04-psv-sphere
-  prerequisites: [harmonic-function, homogeneous-polynomial, legendre-polynomial-ode]
+  prerequisites: [harmonic-function, homogeneous-function, legendre-polynomial-ode]
   mathlib: none
 - id: energy-space
   term:

@@ -35,7 +35,7 @@ The equation @eq:psv-radial is singular at $r = 0$, so the expansion theorem of 
 $$ G_m(r, s) = \frac{1}{2m} a^m ( b^{-m} - b^m ) \quad (m \ge 1) , \qquad G_0(r, s) = -\log b . $$ {#eq:psv-disc-green}
 Let $(A_m f)(r) = \int_0^1 G_m(r, s) f(s) \, s \, ds$ for $f \in H$. By the Cauchy-Schwarz inequality $\int_0^r s |f| \, ds \le \frac{r}{\sqrt2} \lVert f \rVert$, so the integrals below exist. For $u = A_m f$ and $m \ge 1$ we have
 $$ u(r) = \frac{r^{-m} - r^m}{2m} \int_0^r s^{m+1} f(s) \, ds + \frac{r^m}{2m} \int_r^1 (s^{-m} - s^m) \, s f(s) \, ds , $$ {#eq:psv-disc-solve}
-and $u(r) = -\log r \int_0^r s f \, ds - \int_r^1 s \log s \, f \, ds$ for $m = 0$. Differentiate. The terms with $f(r)$ cancel in $u'$. So $u'$ is a continuous function, and a second derivative exists for almost every $r$:
+and $u(r) = -\log r \int_0^r s f \, ds - \int_r^1 s \log s \, f \, ds$ for $m = 0$. Differentiate. The terms with $f(r)$ cancel in $u'$, for almost every $r$. The rest is continuous and $u$ is its integral, so $u$ is $C^1$. A second derivative exists for almost every $r$:
 $$ (r u')' = \frac{m^2}{r} u - r f , \qquad u(1) = 0 . $$ {#eq:psv-disc-ode}
 
 *The behavior at $0$.* The function $u$ is bounded. For $m \ge 1$ the first integral in @eq:psv-disc-solve is at most $r^{m+1} \lVert f \rVert$. The second is at most $\big( \int_r^1 s^{1-2m} ds \big)^{1/2} \lVert f \rVert$, which is at most $r^{1-m} \lVert f \rVert$ for $m \ge 2$ and $|\log r|^{1/2} \lVert f \rVert$ for $m = 1$. For $m = 0$ use $r |\log r| \le 1$ and $\int_0^1 s \log^2 s \, ds < \infty$.
@@ -78,7 +78,7 @@ Input: an integer $m \ge 0$ and a bound $x_{\max}$. Output: all zeros of $J_m$ i
 2. In each step with a change of sign, halve the interval until its length is below $10^{-13} x$, and keep the half with the change. Add the middle to the list.
 :::
 
-A step of length $1$ contains at most one zero. For $m \ge 1$ the zeros are at least $\pi$ apart (@sec:frob-bessel-zeros). For $m = 0$ and $x > 2$ the coefficient in @eq:frob-bessel-normal is at most $1 + \frac{1}{16}$, so by the same comparison the zeros are more than $3$ apart.
+A step of length $1$ contains at most one zero. For $m \ge 1$ the zeros are at least $\pi$ apart (@sec:frob-bessel-zeros). For $m = 0$ the series gives $J_0 > 1 - \frac{x^2}{4} \ge 0$ on $(0, 2]$. For $x > 2$ the coefficient in @eq:frob-bessel-normal is at most $1 + \frac{1}{16}$, so by the same comparison the zeros are more than $3$ apart.
 
 ```go file=examples/N9/eigen/eigen.go region=zeros
 // Zeros returns the zeros of the Bessel function J_m in (0, max].

@@ -83,7 +83,7 @@ So $W$ is equal almost everywhere to a harmonic function $w$ on $U \times \mathb
 *Step 4.* By @eq:psv-weak-eigen, $D(\varphi_j, \varphi_k) = \lambda_j \langle \varphi_j, \varphi_k \rangle$. So the functions $e_k = \lambda_k^{-1/2} \varphi_k$ are orthonormal in $V(U)$. If $D(u, \varphi_k) = 0$ for all $k$, then $\langle u, \varphi_k \rangle = 0$ for all $k$ and $u = 0$. So they are complete in $V(U)$. For $u \in V(U)$ we have $D(u, e_k) = \sqrt{\lambda_k} \, c_k$, and Parseval's identity (@thm:hilb-parseval) gives $D(u, u) = \sum \lambda_k c_k^2$ with convergence in $V(U)$. Conversely, let $\sum \lambda_k c_k^2 < \infty$. Then the partial sums of $\sum c_k \varphi_k$ form a Cauchy sequence in $V(U)$. The limit there is also the limit in $L^2(U)$, so it is $u$.
 :::
 
-From now on $\varphi_k$ is the smooth function of part 2. We do not claim that $\varphi_k$ is continuous up to $\partial U$. For a set with a corner that points inward, as in @fig:psv-general, one can show that it is, but its gradient is not bounded there. If a disc loses its center, the $\varphi_k$ do not change, and at this new boundary point $\varphi_1$ does not tend to $0$.
+From now on $\varphi_k$ is the smooth function of part 2. We do not claim that $\varphi_k$ is continuous up to $\partial U$. For a set with a corner that points inward, as in @fig:psv-general, one can show that it is, but the gradient of $\varphi_1$ is not bounded there. If a disc loses its center, the $\varphi_k$ do not change, and at this new boundary point $\varphi_1$ does not tend to $0$.
 
 ## The first eigenvalue
 

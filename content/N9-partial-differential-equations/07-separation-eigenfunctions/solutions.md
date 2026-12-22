@@ -18,7 +18,7 @@ title: Solutions
 :::
 
 ::: answer chk:psv-disc
-1. $\frac{j_{m,k}^2}{4}$ gives $1.4458$ (simple), $3.6705$ (double) and $6.5936$ (double).
+1. $\frac{j_{m,k}^2}{4}$ gives $1.4458$ (simple), $3.6705$ (double) and $6.5937$ (double).
 2. The equation has two independent solutions for each $\lambda$, and a combination of them is $0$ at $r = 1$. So without the condition every $\lambda$ would be allowed. The proof uses it in Step 3, to exclude $f_2$.
 3. The coefficient is $\int_0^1 J_0(jr) \, r \, dr = \frac{J_1(j)}{j}$ divided by $\frac12 J_1(j)^2$. So $1 = \sum_k \frac{2}{j_{0,k} J_1(j_{0,k})} J_0(j_{0,k} r)$ in $L^2$.
 4. The frequencies are proportional to $\frac1a$. So they are $50$ Hz and $1.5933 \cdot 50 = 79.7$ Hz.
@@ -197,7 +197,7 @@ because $J \le \log_2 \sqrt\lambda$. The constants $C$ in one line may differ.
 $$ \begin{aligned} f_0' &= f_1 + f_2 + f_4 , & f_1' &= f_0 + f_5 - f_4 , & f_2' &= f_0 + f_3 - f_1 , & f_4' &= f_0 + f_6 - f_2 , \\ f_6' &= f_2 - f_5 - f_3 , & f_5' &= f_4 - f_3 - f_6 , & f_3' &= f_1 - f_6 - f_5 . \end{aligned} $$
 Let $f$ be a test function on $U$. Two functions $f_i$ and $f_j$ agree on a side where the triangles $i$ and $j$ are glued, and $f_i = 0$ on each side of $i$ that lies on $\partial U$. So on the sides of $T$
 $$ \begin{aligned} a&: & f_0 &= f_1 , & f_2 &= f_5 , & f_3 &= f_4 = f_6 = 0 , \\ b&: & f_0 &= f_2 , & f_4 &= f_3 , & f_1 &= f_5 = f_6 = 0 , \\ c&: & f_0 &= f_4 , & f_1 &= f_6 , & f_2 &= f_3 = f_5 = 0 . \end{aligned} $$
-We check the side $a$ of $U'$. The triangles $0'$ and $1'$ are glued there, and $f_0' = f_0 + f_2 = f_0 + f_5 = f_1'$. Also $4'$ and $3'$ are glued, and $f_4' = f_0 - f_2 = f_1 - f_5 = f_3'$. The other three lie on $\partial U'$, and $f_2' = f_0 - f_1 = 0$, $f_6' = f_2 - f_5 = 0$, $f_5' = 0$. On $b$ and $c$ the check is the same, since the change $a \to b \to c \to a$, $1 \to 2 \to 4 \to 1$, $5 \to 3 \to 6 \to 5$, also with primes, maps all rules to themselves. So $f'$ is continuous, smooth on each closed triangle, and $0$ on $\partial U'$. Hence $f' \in V(U')$, as in the proof of @prop:psv-classical. By limits $f \mapsto f'$ is a bounded map $M$ from $V(U)$ to $V(U')$.
+We check the side $a$ of $U'$. The triangles $0'$ and $1'$ are glued there, and $f_0' = f_0 + f_2 = f_0 + f_5 = f_1'$. Also $4'$ and $3'$ are glued, and $f_4' = f_0 - f_2 = f_1 - f_5 = f_3'$. The other three lie on $\partial U'$, and $f_2' = f_0 - f_1 = 0$, $f_6' = f_2 - f_5 = 0$, $f_5' = 0$. On $b$ and $c$ the check is the same, since the change $a \to b \to c \to a$, $1 \to 2 \to 4 \to 1$, $5 \to 3 \to 6 \to 5$, also with primes, maps all rules to themselves. So $f'$ is continuous, smooth on each closed triangle, and $0$ on $\partial U'$. Hence $f' \in V(U')$, as in the proof of @prop:psv-classical, where the mollified gradients now converge in $L^2$. By limits $f \mapsto f'$ is a bounded map $M$ from $V(U)$ to $V(U')$.
 
 *Part 2, the way back.* For $v \in V(U')$ let $M^* v$ be the function on $U$ with the transposed matrix:
 $$ \begin{aligned} & v_1' + v_2' + v_4' , \quad v_0' - v_2' + v_3' , \quad v_0' - v_4' + v_6' , \quad v_2' - v_6' - v_5' , \\ & v_0' - v_1' + v_5' , \quad v_1' - v_6' - v_3' , \quad v_4' - v_5' - v_3' \end{aligned} $$

@@ -59,7 +59,7 @@ The package gives the following first eigenvalues. The L-shaped region is the on
 | $\frac{1}{80}$ | $5.7404$ | $9.6453$ |
 | exact | $5.7832$ | $9.6397$ |
 
-For the disc the grid replaces the circle by a staircase. The error is about proportional to $h$, and the last value is still $0.7$ percent too small. For the L-shaped region the sides fit the grid. There the trouble is the corner that points inward, where the gradient of $\varphi_1$ is not bounded. The errors are $0.0486$, $0.0273$, $0.0128$ and $0.0056$. They fall more slowly than for the square, as @fig:psv-lshape shows.
+For the disc the grid replaces the circle by a staircase. The error is about proportional to $h$, and the last value is still $0.7$ percent too small. For the L-shaped region the sides fit the grid. There the trouble is the corner that points inward, where the gradient of $\varphi_1$ is not bounded. Here the values are too large, by $0.0486$, $0.0272$, $0.0128$ and $0.0056$. These errors fall more slowly than for the square, as @fig:psv-lshape shows.
 
 ::: figure fig:psv-lshape {fig=n9-psv-lshape width=0.8}
 The error $|\lambda_1^h - \lambda_1|$ against the step $h$ on logarithmic scales, for three regions. At $h = \frac{1}{10}$ they are, from top to bottom, the unit disc, the unit square and the L-shaped region. The dashed lines have, in this order, the slopes $1$, $2$ and $\frac43$.

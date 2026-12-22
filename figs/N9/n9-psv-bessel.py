@@ -38,7 +38,7 @@ ALT = ("Three waves over the axis from 0 to 12. J_0 starts at 1, J_1 and J_2 sta
 
 @figure("n9-psv-bessel", size=(FULL * 0.8, 2.2), aspect="auto", alt=ALT)
 def draw(c):
-    c.axes(0, END, -0.45, 1.05, xlabel="", ylabel="", xticks=[2, 4, 6, 8, 10, 12], yticks=[-0.4, 0.5, 1], over=0.12,
+    c.axes(0, END, -0.45, 1.05, xlabel="", ylabel="", xticks=[2, 6, 10], yticks=[-0.4, 0.5, 1], over=0.12,
            halo=True)
     c.label((END + 0.12, 0), "x", pos="right", gap=2)
     for m, (col, dash) in enumerate((("series1", "solid"), ("series2", "dashed"), ("series3", "dotted"))):

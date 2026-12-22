@@ -23,6 +23,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From N9: harmonic functions, the mean value property, the maximum principle and Weyl's lemma (Chapter 3), Poisson's formula for the ball (Chapter 4), and the maximum principle for the heat equation (Chapter 5). From N4: the eigenvalue problem on an interval, and the functions of Bessel and Legendre. From N7: complete orthonormal systems and the spectral theorem for compact self-adjoint operators. From N8: Fejér's theorem.
+From N9: harmonic functions, the mean value property, the maximum principle and Weyl's lemma (Chapter 3), Poisson's formula for the ball (Chapter 4), and the maximum principle for the heat equation (Chapter 5). From N4: the eigenvalue problem on an interval, and the functions of Bessel and Legendre. From N7: complete orthonormal systems and the spectral theorem for compact self-adjoint operators. From N3 and N6: the Stone-Weierstrass and Kolmogorov-Riesz theorems, and dense classes in $L^2$. From N8: Fejér's theorem.
 
 Functions are real unless the text says otherwise. We write $\langle u, v \rangle = \int_U u v \, dx$ and $\lVert u \rVert$ for the inner product and the norm of $L^2(U)$. Eigenvalues are listed in increasing order, each one as many times as the dimension of its eigenspace.
