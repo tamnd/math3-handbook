@@ -23,7 +23,7 @@ Let $c \colon \mathbb{R} \to \mathbb{R}$ be continuous with the period $\tau$, a
 :::
 
 ::: proof
-The system for $(q, q')$ has a matrix with the trace $0$, so $\det M = 1$ by Liouville's formula (@thm:dep-liouville). The multipliers are the roots of $\rho^2 - (\operatorname{tr}M)\rho + 1 = 0$, and their product is $1$.
+The system for $(q, q')$ has a matrix with the trace $0$, so $\det M = 1$ by Abel's formula (@thm:lvar-abel). The multipliers are the roots of $\rho^2 - (\operatorname{tr}M)\rho + 1 = 0$, and their product is $1$.
 
 1. The roots are $e^{\pm i\alpha}$ with $0 < \alpha < \pi$. They are different and have the absolute value $1$. So the solutions are bounded on $[0, \infty)$ by part 2 of @prop:lvar-multiplier-stability. The same holds for $q(-t)$, whose monodromy matrix is similar to $M^{-1}$ and has the same trace.
 
@@ -38,7 +38,7 @@ This is the test @thm:lvar-hill of N4. The case $\lvert\operatorname{tr}M\rvert 
 An oscillator $q'' = -\nu^2(1 + \varepsilon p(t))q$ with $\nu > 0$ and a periodic function $p$ is in **parametric resonance** if it has an unbounded solution.
 :::
 
-By part 3, a weak change of the coefficient can do this only if $\nu$ is close to $j\pi/\tau$ for some $j = 1, 2, \dots$. With the rate $\Omega = 2\pi/\tau$ this is $\Omega \approx 2\nu/j$. The strongest case is $j = 1$: change the coefficient at twice the frequency of the swing. A force resonates at $\Omega = \nu$, and the motion grows like $t$. Here the motion needs a start different from $0$, and then grows by the factor $\lvert\rho\rvert$ in each period.
+By part 3, a weak change of the coefficient can do this only if $\nu$ is close to $j\pi/\tau$ for some $j = 1, 2, \dots$. With the rate $\Omega = 2\pi/\tau$ this is $\Omega \approx 2\nu/j$. For $p = \cos\Omega t$ and small $\varepsilon$ the strongest case is $j = 1$: change the coefficient at twice the frequency of the swing. A force resonates at $\Omega = \nu$, and the motion grows like $t$. Here the motion needs a start different from $0$, and then grows by the factor $\lvert\rho\rvert$ in each period.
 
 ## The Mathieu chart
 

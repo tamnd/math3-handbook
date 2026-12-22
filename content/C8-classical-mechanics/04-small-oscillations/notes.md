@@ -8,7 +8,7 @@ Lagrange treated the small oscillations of a system about an equilibrium in the 
 
 ## Where it goes
 
-The tools came from N4, Chapters 2, 5, 9 and 10, from A1, Chapter 12, and from A2, Chapters 4 and 13. Chapter 6 uses the linear equations near a steady rotation of a rigid body. Chapter 7 writes small oscillations as a Hamiltonian system. Chapter 11 derives the condition of Kapitza by averaging.
+The tools came from N4, Chapters 1, 2, 4, 5, 9 and 10, from N2, Chapter 7, from A1, Chapter 12, and from A2, Chapters 4 and 13. Chapter 6 uses the linear equations near a steady rotation of a rigid body. Chapter 7 writes small oscillations as a Hamiltonian system. Chapter 11 derives the condition of Kapitza by averaging.
 
 ## Other books
 

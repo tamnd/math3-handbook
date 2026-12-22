@@ -24,7 +24,7 @@ You prove this in @exr:sosc-normal-modes. The idea is to use $x \cdot T_0y$ as t
 $$ A = C^{-1}U_0C^{-\mathsf T} . $$ {#eq:sosc-reduced}
 The spectral theorem (@thm:spectral-real) gives an orthonormal basis of eigenvectors of $A$, and $C^{-\mathsf T}$ takes it back to the basis $s_1, \dots, s_n$.
 
-Compare this with @thm:inv-simultaneous-diagonal: two diagonalizable operators have a common basis of eigenvectors only if they commute. Two quadratic forms do not have to commute. But one of the two forms has to be positive definite: $\frac12(x^2 - y^2)$ and $xy$ have no common diagonal basis (@exr:sosc-two-forms).
+Compare this with @thm:inv-simultaneous-diagonal: two diagonalizable operators have a common basis of eigenvectors only if they commute. Two quadratic forms do not have to commute. But without a positive definite form the theorem can fail: $\frac12(x^2 - y^2)$ and $xy$ have no common diagonal basis (@exr:sosc-two-forms).
 
 @fig:sosc-ellipses shows the theorem for the double pendulum. Along $s_1$ and $s_2$ the two ellipses have parallel tangents, since $U_0s$ and $T_0s$ are normal vectors there.
 
@@ -49,13 +49,13 @@ The numbers $\nu_k = \sqrt{\lambda_k}$ for the positive roots $\lambda_k$ of @eq
 A **zero mode** is a column $s \ne 0$ with $U_0s = 0$. Then $\lambda = 0$ is a root of @eq:sosc-secular, and $q(t) = (a + bt)s$ is a motion of the linearized system for all numbers $a$ and $b$.
 :::
 
-By @eq:sosc-congruence the frequencies do not depend on the chart: if $\tilde{q} = Aq$, then $\det(U_0 - \lambda T_0) = (\det A)^2\det(\tilde{U}_0 - \lambda\tilde{T}_0)$. The period of the mode is $2\pi/\nu$.
+By @eq:sosc-congruence the frequencies do not depend on the chart: if $\tilde{q} = Jq$, then $\det(U_0 - \lambda T_0) = (\det J)^2\det(\tilde{U}_0 - \lambda\tilde{T}_0)$. The period of the mode is $2\pi/\nu$.
 
 If $U_0$ is positive definite, every motion of the linearized system is a sum of $n$ normal modes. By @eq:sosc-diagonal each mode keeps its own energy $\frac12(y_k'^2 + \nu_k^2y_k^2)$, and no energy moves from one mode to another. The start fixes the amplitudes: by @eq:sosc-orthogonal, $y_k(0) = s_k \cdot T_0q(0)$ and $y_k'(0) = s_k \cdot T_0q'(0)$.
 
 If two roots are equal, $\lambda_k = \lambda_{k+1}$, then each combination of $s_k$ and $s_{k+1}$ is again the shape of a mode. An example is the spherical pendulum, which can swing in each vertical plane.
 
-If one $\lambda_k$ is negative, a small start along $s_k$ grows like $e^{\kappa t}$ in the linear system. This happens at the two equilibria of the double pendulum with one rod up. The two results of Section 4.1 do not cover them.
+If one $\lambda_k$ is negative, a small start along $s_k$ grows like $e^{\kappa t}$ in the linear system. This happens at the two equilibria of the double pendulum with one rod up. The two results of Section 4.1 do not cover them. But the linearization has the eigenvalue $\kappa > 0$, so both are unstable in the nonlinear system too (@exr:lzn-unstable-not-stable).
 
 ::: pitfall pit:sosc-zero-mode (A zero mode is not an oscillation)
 With $\lambda = 0$ the solution is $a + bt$, which is not periodic when $b \ne 0$, and not bounded. The full system can be stable or not, as @pit:sosc-flat shows.

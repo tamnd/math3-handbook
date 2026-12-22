@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:sosc-linearization
 1. $T = \frac12m(1 + 4k^2x^2)x'^2$ and $U = mgkx^2$. So $T_0 = m$ and $U_0 = 2mgk$, and the frequency is $\sqrt{U_0/T_0} = \sqrt{2gk}$.
-2. By @eq:sosc-congruence both numbers get the same factor $A^2$ when the coordinate changes, so the quotient $U_0/T_0$ stays the same.
+2. By @eq:sosc-congruence both numbers get the same factor $J^2$ when the coordinate changes, so the quotient $U_0/T_0$ stays the same.
 3. Nothing. Here $U_0 = 0$, and @pit:sosc-flat gives a stable and an unstable system with this $L_2$.
 :::
 
@@ -190,7 +190,7 @@ We have $cc'w^2 = -\frac{\pi}{l}\tan\frac{\pi x}{l}\;y^2$. Near an end, $\lvert 
 $$ V(\bar{q}) = -\frac g\ell\cos\bar{q} + \frac{d^2\Omega^2}{4\ell^2}\sin^2\bar{q} , \qquad V'(\bar{q}) = \sin\bar{q}\,\Bigl( \frac g\ell + \frac{d^2\Omega^2}{2\ell^2}\cos\bar{q} \Bigr) . $$
 The equilibria are $0$, $\pi$ and, if $d^2\Omega^2 > 2g\ell$, the angles with $\cos\bar{q} = -2g\ell/(d^2\Omega^2)$. The second derivative is $V'' = \frac g\ell\cos\bar{q} + \frac{d^2\Omega^2}{2\ell^2}\cos2\bar{q}$. At $0$ it is positive, so the lowest position is stable.
 
-At $\pi$ it is $\frac{d^2\Omega^2}{2\ell^2} - \frac g\ell$. So the upright position is stable for $d^2\Omega^2 > 2g\ell$, and unstable for $d^2\Omega^2 < 2g\ell$. This is the condition of @prop:sosc-kapitza. At the angles between, put $B = \frac{d^2\Omega^2}{2\ell^2}$. Then $\frac g\ell = -B\cos\bar{q}$ and $V'' = B(-\cos^2\bar{q} + 2\cos^2\bar{q} - 1) = -B\sin^2\bar{q} < 0$, so these equilibria are unstable.
+At $\pi$ it is $\frac{d^2\Omega^2}{2\ell^2} - \frac g\ell$. So the upright position is stable for $d^2\Omega^2 > 2g\ell$, and unstable for $d^2\Omega^2 < 2g\ell$. For $d^2\Omega^2 = 2g\ell$ we have $V' = \frac g\ell\sin\bar{q}\,(1 + \cos\bar{q})$. It is positive before $\pi$ and negative after it, so $\pi$ is a strict maximum and unstable. This is the condition of @prop:sosc-kapitza. At the angles between, put $B = \frac{d^2\Omega^2}{2\ell^2}$. Then $\frac g\ell = -B\cos\bar{q}$ and $V'' = B(-\cos^2\bar{q} + 2\cos^2\bar{q} - 1) = -B\sin^2\bar{q} < 0$, so these equilibria are unstable.
 
 They are the tops of the walls of the well about $\pi$. Let $\psi$ be the angle with $\cos\psi = 2g\ell/(d^2\Omega^2)$ and $0 < \psi < \frac\pi2$. A rod that starts at rest in the slow motion, with a lean of less than $\psi$ from the upright position, swings about this position. With a larger lean it falls.
 

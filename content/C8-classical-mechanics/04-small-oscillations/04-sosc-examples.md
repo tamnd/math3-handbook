@@ -42,7 +42,7 @@ The energy moves between the pendulums, but not between the modes. Each mode kee
 
 ## A chain of masses
 
-Put $n$ equal masses $m$ on a line, joined by springs of stiffness $k$, with the first and the last fixed to walls. Let $q_j$ be the displacement of the mass $j$, and set $q_0 = q_{n+1} = 0$. Then
+Put $n$ equal masses $m$ on a line between two walls. Springs of stiffness $k$ join neighbors, and also join the first and the last mass to the walls. Let $q_j$ be the displacement of the mass $j$, and set $q_0 = q_{n+1} = 0$. Then
 $$ U = \tfrac12k\sum_{j=0}^{n}(q_{j+1} - q_j)^2 , \qquad mq_j'' = k(q_{j-1} - 2q_j + q_{j+1}) . $$ {#eq:sosc-chain}
 
 ::: proposition prop:sosc-chain (The chain with fixed ends)

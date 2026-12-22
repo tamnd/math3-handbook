@@ -18,9 +18,9 @@ The function $L_2(q, v) = T_2(v) - U_2(q)$ is the linearized Lagrangian at $p$.
 
 Here $q$ and $v$ are columns of $n$ numbers. The matrix $T_0$ is always positive definite. The matrix $U_0$ is only symmetric.
 
-Let $\tilde{q} = \tau(q)$ be another chart with $\tau(0) = 0$, and let $A = D\tau(0)$. Then
-$$ T_0 = A^{\mathsf T}\tilde{T}_0A , \qquad U_0 = A^{\mathsf T}\tilde{U}_0A . $$ {#eq:sosc-congruence}
-The first rule holds since $\tilde{v} = Av$ at $p$. For the second, differentiate $U(q) = \tilde{U}(\tau(q))$ twice. The terms with second derivatives of $\tau$ carry a factor $\partial\tilde{U}/\partial\tilde{q}^i$, which is $0$ at $p$.
+Let $\tilde{q} = \chi(q)$ be another chart with $\chi(0) = 0$, and let $J = D\chi(0)$. Then
+$$ T_0 = J^{\mathsf T}\tilde{T}_0J , \qquad U_0 = J^{\mathsf T}\tilde{U}_0J . $$ {#eq:sosc-congruence}
+The first rule holds since $\tilde{v} = Jv$ at $p$. For the second, differentiate $U(q) = \tilde{U}(\chi(q))$ twice. The terms with second derivatives of $\chi$ carry a factor $\partial\tilde{U}/\partial\tilde{q}^i$, which is $0$ at $p$.
 
 ## The linear equations
 

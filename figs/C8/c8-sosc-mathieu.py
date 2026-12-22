@@ -70,7 +70,7 @@ def chart(c):
         if r is not REG[0]:
             c.path([(lo, b) for b, lo, hi in r], color="accent", width=style.VECTOR)
     c.axes(-0.5, 2.78, 0, 1.08, xlabel="a", ylabel="b", xticks=(0.25, 1, 2.25),
-           xticklabels=(r"\frac14", "1", r"\frac94"), yticks=(0.5, 1), zero="", over=0.0, halo=("y0.5", "y1"))
+           xticklabels=(r"\frac14", "1", r"\frac94"), yticks=(0.5, 1), origin=(-0.5, 0), zero="", over=0.0)
     c.label((0, 0), "0", pos="below", gap=3, size="footnotesize")
     for x in BASES[1:]:
         c.point((x, 0), r=2.2)

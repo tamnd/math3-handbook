@@ -41,7 +41,7 @@ Let $\lambda_k$ be the roots for $(T_0, U_0)$.
 2. If $T_0' - T_0$ and $U_0$ are positive semidefinite, then the roots $\lambda_k'$ for $(T_0', U_0)$ satisfy $\lambda_k' \le \lambda_k$ for all $k$.
 :::
 
-So more stiffness never lowers a frequency, and more mass never raises one. The proof is @exr:sosc-stiffer. In part 2 the condition on $U_0$ is needed: at a maximum of $U$ the $\lambda_k$ are negative, and more mass brings them closer to $0$, that is up.
+So more stiffness never lowers a frequency, and more mass never raises one. The proof is @exr:sosc-stiffer. In part 2 the condition on $U_0$ is needed: if $U_0$ is negative definite, the $\lambda_k$ are negative, and more mass can bring them closer to $0$, that is up.
 
 ## One constraint
 

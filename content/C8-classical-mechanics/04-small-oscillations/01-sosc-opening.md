@@ -27,7 +27,7 @@ $$ V(q, v) = E(q, v) - U(p) = T(q, v) + \bigl( U(q) - U(p) \bigr) $$ {#eq:sosc-l
 for $q$ near $p$. Both terms are positive or zero. They are both zero only at $(p, 0)$, since the minimum is strict. The energy is constant along each motion, so $\dot{V} = 0$. You write the proof in @exr:sosc-lagrange-dirichlet. @fig:sosc-well shows the reason in one degree of freedom: a motion with a small energy is caught in the well.
 
 ::: figure fig:sosc-well {fig=c8-sosc-well width=0.95}
-The system $q'' = -U'(q)$ with $U = \frac12q^2 - \frac13q^3$. (a) The potential has a strict minimum at $0$ and a maximum at $1$ with the height $\frac16$. (b) The level curves of $E = \frac12v^2 + U$ for $E = 0.02$, $0.07$ and $0.13$ are closed curves around $(0, 0)$ (full lines). The level $\frac16$ (dashed) passes through $(1, 0)$, and outside its loop motions escape.
+The system $q'' = -U'(q)$ with $U = \frac12q^2 - \frac13q^3$. (a) The potential has a strict minimum at $0$ and a maximum at $1$ with the height $\frac16$. (b) The level curves of $E = \frac12v^2 + U$ for $E = 0.02$, $0.07$ and $0.13$ contain closed curves around $(0, 0)$ (full lines). The level $\frac16$ (dashed) passes through $(1, 0)$. Every motion with $E > \frac16$ escapes.
 :::
 
 The Hessian of $U$ gives a quick test. If the matrix of the second derivatives of $U$ at the critical point $p$ is positive definite, then $U$ has a strict local minimum there (@thm:second-derivative-test-rn), and $p$ is stable. For the double pendulum with both rods down this matrix is the diagonal matrix with the entries $2$ and $1$. So this equilibrium is stable.

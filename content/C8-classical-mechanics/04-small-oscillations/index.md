@@ -2,7 +2,7 @@
 title: Small oscillations
 ---
 
-Pull the two bobs of a double pendulum a little to one side and let go. The motion usually looks irregular, but two starts are special. If the lower rod leans $\sqrt2$ times as far as the upper one, to the same side, both rods swing together in one slow rhythm. If it leans $\sqrt2$ times as far to the other side, they swing against each other in one faster rhythm. @fig:sosc-opening shows both patterns. Every small motion is a sum of these two.
+Pull the two bobs of a double pendulum a little to one side and let go. The motion usually looks irregular, but two starts are special. If the lower rod leans $\sqrt2$ times as far as the upper one, to the same side, both rods swing together in one slow rhythm. If it leans $\sqrt2$ times as far to the other side, they swing against each other in one faster rhythm. @fig:sosc-opening shows both patterns. Every small motion is close to a sum of these two.
 
 ::: figure fig:sosc-opening {fig=c8-sosc-opening width=0.95}
 The two patterns of a double pendulum with equal masses and equal rods near rest, in the unit of time with $g/\ell = 1$. Each picture shows seven positions of the rods, spaced equally in time over half a period, with the angles enlarged. (a) In the slow pattern both rods lean to the same side. (b) In the fast pattern they lean to opposite sides.
