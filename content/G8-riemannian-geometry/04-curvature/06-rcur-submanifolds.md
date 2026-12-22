@@ -52,7 +52,7 @@ $$ K(e_i, e_j) = \kappa_i \kappa_j \quad (i \ne j) , \qquad \operatorname{scal} 
 The sphere of radius $r$ with $\nu = x/r$ has $\bar{\nabla}_X \nu = X/r$. So $\mathrm{II}(X, Y) = -\frac{1}{r} \langle X, Y \rangle \nu$, all $\kappa_i = -\frac{1}{r}$, and $K = \frac{1}{r^2}$ again. Its mean curvature vector is $\vec{H} = -\frac{n}{r} \nu$, which points to the centre.
 :::
 
-For $n \ge 3$ the three products $\kappa_1 \kappa_2$, $\kappa_2 \kappa_3$, $\kappa_1 \kappa_3$ cannot all be negative. So no hypersurface of $\mathbb{R}^4$ has $K < 0$ for all planes at a point.
+The products $\kappa_1 \kappa_2$, $\kappa_2 \kappa_3$ and $\kappa_1 \kappa_3$ cannot all be negative. So no hypersurface of $\mathbb{R}^4$ has $K < 0$ for all planes at a point.
 
 ## The meaning of one plane
 
@@ -65,7 +65,6 @@ The sectional curvature $K(\sigma)$ is the Gauss curvature at $p$ of the surface
 ::: proof
 We have $T_pS = \sigma$, because $d(\exp_p)_0$ is the identity. For $v \in \sigma$ the curve $\gamma(t) = \exp_p(tv)$ is a geodesic of $M$ and lies in $S$. As above, $\mathrm{II}(v, v) = 0$. Hence $\mathrm{II} = 0$ at $p$, and @eq:rcur-gauss-sectional gives $K_S(p) = K(\sigma)$.
 :::
-
 
 ::: example ex:rcur-heisenberg-discs (Two discs in the Heisenberg group)
 On $\mathbb{R}^3$ take the metric $dx^2 + dy^2 + \big( dz - \frac{1}{2}(x \, dy - y \, dx) \big)^2$. The lines through $0$ in the plane $z = 0$ are geodesics (@exr:rcur-heisenberg). So the plane $\sigma$ of $\partial_x$ and $\partial_y$ at $0$ gives a disc in the plane $z = 0$. In polar coordinates $x \, dy - y \, dx = r^2 d\theta$, and the induced metric is $dr^2 + \big( r^2 + \frac{1}{4} r^4 \big) d\theta^2$. With $f = r \sqrt{1 + \frac{1}{4} r^2} = r + \frac{1}{8} r^3 + \dots$ the limit of $-f''/f$ at $r = 0$ is $-\frac{3}{4}$. So $K(\sigma) = -\frac{3}{4}$. The plane of $\partial_x$ and $\partial_z$ has $K = +\frac{1}{4}$. The lengths of the circles show the two signs (@fig:rcur-exp-surface).

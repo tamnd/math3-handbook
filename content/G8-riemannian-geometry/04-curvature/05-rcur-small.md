@@ -2,7 +2,6 @@
 title: Small balls and circles
 ---
 
-
 ## The metric in normal coordinates
 
 Let $x$ be normal coordinates at $p$ (Section 3.3). They are the coordinates in which each line $t \mapsto tx$ is a geodesic, and $g_{ij}(0) = \delta_{ij}$.

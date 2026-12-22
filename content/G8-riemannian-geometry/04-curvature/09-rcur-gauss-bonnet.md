@@ -61,7 +61,8 @@ So $V - E + F$ is the same for all triangulations, and $\int K \, dA$ is the sam
 ## A torus that does not fit in space
 
 ::: example ex:rcur-torus (A torus that is not a surface in $\mathbb{R}^3$)
-On the torus $\mathbb{R}^2 / (2\pi \mathbb{Z})^2$ let $g = e^{2u} (dx^2 + dy^2)$ with $u = \frac{1}{4} \cos x \cos y$. By @prop:rcur-conformal $K \, dA = -\Delta u \, dx \, dy = \frac{1}{2} \cos x \cos y \, dx \, dy$, with the Laplacian of the flat metric. The integral of $|\cos|$ over a period is $4$, so the integral of $|K|$ is $8$. The parts with $K > 0$ and $K < 0$ give $+4$ and $-4$ (@fig:rcur-gauss-bonnet). 
+On the torus $\mathbb{R}^2 / (2\pi \mathbb{Z})^2$ let $g = e^{2u} (dx^2 + dy^2)$ with $u = \frac{1}{4} \cos x \cos y$. By @prop:rcur-conformal $K \, dA = -\Delta u \, dx \, dy = \frac{1}{2} \cos x \cos y \, dx \, dy$, with the Laplacian of the flat metric. The integral of $|\cos|$ over a period is $4$, so the integral of $|K|$ is $8$. The parts with $K > 0$ and $K < 0$ give $+4$ and $-4$ (@fig:rcur-gauss-bonnet).
+
 A compact surface in $\mathbb{R}^3$ has $\int K \, dA \ge 4\pi = 12.566$ over its part with $K > 0$. In fact each unit vector $v$ is the outer normal at the point where $\langle x, v \rangle$ is greatest, and $K \ge 0$ there. So the normals at the points with $K \ge 0$ fill $S^2$. The integral of $K$ is at least the area of the image under the normal map, and the points with $K = 0$ give the area $0$ by @thm:pou-sard. So our torus is not isometric to any surface in $\mathbb{R}^3$.
 :::
 

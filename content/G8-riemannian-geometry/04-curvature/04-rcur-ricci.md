@@ -2,7 +2,6 @@
 title: Ricci curvature and the decomposition
 ---
 
-
 ::: definition def:rcur-ricci (Ricci and scalar curvature)
 The **Ricci curvature** is the bilinear form $\operatorname{Ric}(Y, Z) = \operatorname{tr} \big( X \mapsto R(X, Y) Z \big)$, and the **scalar curvature** is its trace. In an orthonormal basis of $T_pM$
 $$ \operatorname{Ric}(Y, Z) = \sum_i \langle R(e_i, Y) Z, e_i \rangle , \qquad \operatorname{scal} = \sum_j \operatorname{Ric}(e_j, e_j) . $$ {#eq:rcur-ricci}
@@ -62,7 +61,7 @@ This is the **curvature operator**. It is symmetric, so it has an orthonormal ba
 
 How much of $R$ does $\operatorname{Ric}$ know? For symmetric bilinear forms $h, k$ on $V$ let
 $$ (h \odot k)(x, y, z, w) = h(x, w) k(y, z) + h(y, z) k(x, w) - h(x, z) k(y, w) - h(y, w) k(x, z) . $$ {#eq:rcur-odot}
-This form is in $\mathcal{R}(V)$. Constant curvature $k$ means $R = \frac{k}{2} \, g \odot g$.
+This form is in $\mathcal{R}(V)$. Constant curvature $c$ means $R = \frac{c}{2} \, g \odot g$.
 
 ::: proposition prop:rcur-decomposition (Scalar part, Ricci part and Weyl part)
 Let $n \ge 3$. There is exactly one symmetric form $P$ and one $W \in \mathcal{R}(T_pM)$ whose Ricci form is $0$, with

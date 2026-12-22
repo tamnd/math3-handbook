@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Riemann introduced the curvature of a manifold of any dimension in his lecture of 1854, by the surfaces of @cor:rcur-riemann-meaning [@riemann1868]. Christoffel found the four-index symbols when he studied changes of variables in quadratic forms [@christoffel1869], and Ricci and Levi-Civita made them part of a calculus of tensors [@riccilevicivita1900]. Schur's paper is [@schur1886]. The tensor $W$ appears in Weyl's work on conformal changes [@weyl1918]. O'Neill found @thm:rcur-oneill in 1966 [@oneill1966], and Gray computed further terms of the expansion of @cor:rcur-small-balls [@gray1973].
+Riemann introduced the curvature of a manifold of any dimension in his lecture of 1854, by the surfaces of @cor:rcur-riemann-meaning [@riemann1868]. Christoffel found the four-index symbols when he studied changes of variables in quadratic forms [@christoffel1869], and Ricci and Levi-Civita made them part of a calculus of tensors [@riccilevicivita1900]. Schur's paper is [@schur1886]. The tensor $W$ appears in Weyl's work on conformal changes [@weyl1918]. O'Neill found @thm:rcur-oneill in 1966 [@oneill1966]. Gray's paper on the volume of small balls is [@gray1973].
 
-Chern proved the theorem of Gauss and Bonnet for closed oriented Riemannian manifolds of even dimension without an embedding [@chern1944]. The proof of Section 4.9 is his idea in dimension $2$ (@exr:rcur-chern).
+Chern proved the theorem of Gauss and Bonnet for closed oriented Riemannian manifolds of even dimension without an embedding [@chern1944]. @exr:rcur-chern does this in dimension $2$.
 
 ## Where it goes
 

@@ -2,7 +2,6 @@
 title: Computing curvature
 ---
 
-
 ## The second structure equation
 
 ::: theorem thm:rcur-cartan-second (Second structure equation)
@@ -60,7 +59,8 @@ $$ R'(X, Y)Z - R(X, Y) Z = (\nabla_X A)(Y, Z) - (\nabla_Y A)(X, Z) + A(X, A(Y, Z
 We pair with $W$. Let $h = \operatorname{Hess} u$. In the first two terms $h(X, Y) Z$ cancels, and what remains is
 $$ h(X, Z) \langle Y, W \rangle - h(Y, Z) \langle X, W \rangle - \langle Y, Z \rangle h(X, W) + \langle X, Z \rangle h(Y, W) = -(h \odot g)(X, Y, Z, W) . $$
 In the last two terms $A(Y, Z) u = 2 (Yu)(Zu) - \langle Y, Z \rangle |G|^2$. The terms that are symmetric in $X, Y$ cancel. What remains, paired with $W$, is $\big( du \otimes du - \frac{1}{2} |du|^2 g \big) \odot g$, because it is
-$$ (Yu)(Zu) X - (Xu)(Zu) Y + \big( (Xu) \langle Y, Z \rangle - (Yu) \langle X, Z \rangle \big) G - |G|^2 \big( \langle Y, Z \rangle X - \langle X, Z \rangle Y \big) . $$ The factor $e^{2u}$ in @eq:rcur-conformal comes from $\langle \cdot, W \rangle' = e^{2u} \langle \cdot, W \rangle$.
+$$ (Yu)(Zu) X - (Xu)(Zu) Y + \big( (Xu) \langle Y, Z \rangle - (Yu) \langle X, Z \rangle \big) G - |G|^2 \big( \langle Y, Z \rangle X - \langle X, Z \rangle Y \big) . $$
+The factor $e^{2u}$ in @eq:rcur-conformal comes from $\langle \cdot, W \rangle' = e^{2u} \langle \cdot, W \rangle$.
 
 For $K'$, divide $R'(X, Y, Y, X)$ by $e^{4u}$. For $n = 2$ the sum $B(X, X) + B(Y, Y)$ is $-\Delta u + |du|^2 - |du|^2$. For $n \ge 3$ write $R = P \odot g + W$. Then $R' = (P + B) \odot g' + e^{2u} W$, and the last form has the Ricci form $0$. By the uniqueness in @prop:rcur-decomposition it is $W'$.
 :::

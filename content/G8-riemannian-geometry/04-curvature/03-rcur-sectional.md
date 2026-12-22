@@ -2,7 +2,6 @@
 title: Sectional curvature
 ---
 
-
 ::: definition def:rcur-sectional (Sectional curvature)
 Let $\sigma \subseteq T_pM$ be a plane, that is, a subspace of dimension $2$, with the basis $u, v$. The **sectional curvature** of $\sigma$ is
 $$ K(\sigma) = K(u, v) = \frac{\langle R(u, v) v, u \rangle}{|u|^2 |v|^2 - \langle u, v \rangle^2} . $$ {#eq:rcur-sectional}
@@ -13,7 +12,7 @@ The denominator is the square of the area of the parallelogram of $u$ and $v$. A
 For $n = 2$ there is one plane at each point, and $K$ is a function on $M$. We call it the Gauss curvature also when $M$ does not lie in $\mathbb{R}^3$. For a surface in $\mathbb{R}^3$ it is the [[gauss-curvature|Gauss curvature]] of G3, as we saw after @eq:rcur-chart. In an orthonormal frame @ex:lcc-warped-frame gives $K = -f''/f$ for the metric $dr^2 + f(r)^2 d\theta^2$.
 
 ::: example ex:rcur-spheroid (A spheroid)
-Rotate the ellipse with the half axes $1$ and $c$ around the axis of length $c$. The point $(\sin\varphi \cos\theta, \sin\varphi \sin\theta, c \cos\varphi)$ gives the metric $w^2 d\varphi^2 + \sin^2\varphi \, d\theta^2$ with $w^2 = \cos^2\varphi + c^2 \sin^2\varphi$. The arc length $r$ of the profile has $dr = w \, d\varphi$. With $f = \sin\varphi$ we get $\frac{df}{dr} = \frac{\cos\varphi}{w}$. Since $w^2 + (c^2 - 1) \cos^2\varphi = c^2$, the second derivative is $-\frac{c^2 \sin\varphi}{w^4}$, and $K = \frac{c^2}{w^4}$. At the poles $K = c^2$, and on the equator $K = 1/c^2$. For $c > 1$ the surface is long, and it is most curved at its two ends.
+Rotate the ellipse with the half axes $1$ and $c$ around the axis of length $c$. The point $(\sin\varphi \cos\theta, \sin\varphi \sin\theta, c \cos\varphi)$ gives the metric $w^2 d\varphi^2 + \sin^2\varphi \, d\theta^2$ with $w^2 = \cos^2\varphi + c^2 \sin^2\varphi$. The arc length $r$ of the profile has $dr = w \, d\varphi$. With $f = \sin\varphi$ we get $\frac{df}{dr} = \frac{\cos\varphi}{w}$. Since $w^2 + (c^2 - 1) \cos^2\varphi = c^2$, the second derivative is $-\frac{c^2 \sin\varphi}{w^4}$, and $K = \frac{c^2}{w^4}$. At the poles $K = c^2$, and on the equator $K = 1/c^2$.
 :::
 
 ## The planes determine the tensor
@@ -25,7 +24,6 @@ Let $R$ and $R'$ be in $\mathcal{R}(V)$. If $R(u, v, v, u) = R'(u, v, v, u)$ for
 ::: proof
 The difference $D = R - R'$ is in $\mathcal{R}(V)$, and $D(u, v, v, u) = 0$ for all $u, v$. Put $u + w$ for $u$. The mixed terms give $D(u, v, v, w) + D(w, v, v, u) = 0$. By the symmetries the two terms are equal: $D(w, v, v, u) = D(v, u, w, v) = D(u, v, v, w)$. So $D(u, v, v, w) = 0$. Now put $v + z$ for $v$. We get $D(u, v, z, w) = -D(u, z, v, w)$, so $D$ is skew in the second and third argument. It is skew in the first and second argument too. Hence it does not change under a cyclic change of the first three arguments, and the first Bianchi identity says $3D = 0$.
 :::
-
 
 ::: corollary cor:rcur-constant (Constant curvature)
 At a point $p$ all planes have the sectional curvature $k$ if and only if

@@ -8250,3 +8250,124 @@
   home: G8/02-levi-civita-connection/08-lcc-frames
   prerequisites: [levi-civita-connection, hessian-matrix]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 4: Curvature.
+- id: riemann-curvature-tensor
+  term:
+    en: Riemann curvature tensor
+    vi: tensor độ cong Riemann
+  forms:
+    en: [Riemann curvature tensors]
+    vi: [tensor độ cong Riemann của một đa tạp]
+  home: G8/04-curvature/02-rcur-tensor
+  prerequisites: [levi-civita-connection, curvature-of-connection]
+  mathlib: none
+- id: bianchi-identities
+  term:
+    en: Bianchi identities
+    vi: các đồng nhất thức Bianchi
+  forms:
+    en: [Bianchi identity, first Bianchi identity, second Bianchi identity]
+    vi: [đồng nhất thức Bianchi, đồng nhất thức Bianchi thứ nhất, đồng nhất thức Bianchi thứ hai]
+  home: G8/04-curvature/02-rcur-tensor
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: sectional-curvature
+  term:
+    en: sectional curvature
+    vi: độ cong thiết diện
+  forms:
+    en: [sectional curvatures]
+    vi: [các độ cong thiết diện]
+  home: G8/04-curvature/03-rcur-sectional
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: ricci-curvature
+  term:
+    en: Ricci curvature
+    vi: độ cong Ricci
+  forms:
+    en: [Ricci curvatures]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: scalar-curvature
+  term:
+    en: scalar curvature
+    vi: độ cong vô hướng
+  forms:
+    en: [scalar curvatures]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [ricci-curvature]
+  mathlib: none
+- id: einstein-metric
+  term:
+    en: Einstein metric
+    vi: mêtric Einstein
+  forms:
+    en: [Einstein metrics]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [ricci-curvature]
+  mathlib: none
+- id: schur-curvature-theorem
+  term:
+    en: Schur's theorem on curvature
+    vi: định lý Schur về độ cong
+  forms:
+    en: []
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [bianchi-identities, sectional-curvature]
+  mathlib: none
+- id: curvature-operator
+  term:
+    en: curvature operator
+    vi: toán tử độ cong
+  forms:
+    en: [curvature operators]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: weyl-curvature-tensor
+  term:
+    en: Weyl curvature tensor
+    vi: tensor độ cong Weyl
+  forms:
+    en: [Weyl curvature tensors]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [ricci-curvature, scalar-curvature]
+  mathlib: none
+- id: second-fundamental-form-submanifold
+  term:
+    en: second fundamental form of a submanifold
+    vi: dạng cơ bản thứ hai của một đa tạp con
+  forms:
+    en: [second fundamental forms of submanifolds]
+    vi: [dạng cơ bản thứ hai của đa tạp con]
+  home: G8/04-curvature/06-rcur-submanifolds
+  prerequisites: [levi-civita-connection, second-fundamental-form]
+  mathlib: none
+- id: mean-curvature-vector
+  term:
+    en: mean curvature vector
+    vi: vectơ độ cong trung bình
+  forms:
+    en: [mean curvature vectors]
+    vi: []
+  home: G8/04-curvature/06-rcur-submanifolds
+  prerequisites: [second-fundamental-form-submanifold]
+  mathlib: none
+- id: oneill-formula
+  term:
+    en: O'Neill's formula
+    vi: công thức O'Neill
+  forms:
+    en: []
+    vi: []
+  home: G8/04-curvature/08-rcur-groups
+  prerequisites: [riemannian-submersion, sectional-curvature]
+  mathlib: none
