@@ -1424,6 +1424,9 @@ symbols:
     meaning: the graph of a function
     concept: graph-of-function
     volume: F1
+    local:
+      - scope: N9/05-heat-equation
+        meaning: the parabolic boundary of the cylinder U_T, as Gamma_T
   - latex: '. \circ .'
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
@@ -2287,6 +2290,8 @@ symbols:
         meaning: the canonical bundle K_X of a Riemann surface X, with the holomorphic differentials as its sections
       - scope: C8/08-canonical-transformations
         meaning: the kick of a splitting method, as K_a
+      - scope: N9
+        meaning: the heat kernel on R^n at the time t, as K_t
       - scope: P4/09-gaussian-processes
         meaning: the covariance function K_H of fractional Brownian motion with the Hurst index H
   - latex: 'Q_{.}'
@@ -2473,6 +2478,8 @@ symbols:
         meaning: the de la Vallee Poussin kernel T_N = 2F_{2N+1} - F_N
       - scope: N7/10-compact-spectral-theorem
         meaning: the Green operator T_G f(t) = integral of G(t, s) f(s) w(s) ds of a Sturm-Liouville problem
+      - scope: N9/05-heat-equation
+        meaning: the time 1/(4a) up to which data with the growth constant a have a solution, as T_a
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -2760,6 +2767,8 @@ symbols:
         meaning: the regularized incomplete gamma function P(a, x)
       - meaning: a Markov kernel, as P(x, A), the probability to go from x into the set A in one step
         scope: P3/12-markov-processes
+      - scope: N9/04-green-poisson
+        meaning: the Poisson kernel of the half-space, as P(x, y)
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -4695,6 +4704,8 @@ symbols:
         meaning: the birth rate as a function of the age
       - scope: D5/10-macwilliams
         meaning: the polynomial of a certificate for a linear programming bound
+      - scope: N9/04-green-poisson
+        meaning: a barrier at a boundary point, a superharmonic function that is 0 there and positive elsewhere
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -4851,6 +4862,8 @@ symbols:
         meaning: the arrival rate of a queue; in the section on chains 1 - a - b for the two-state chain
       - scope: N9/02-transport-characteristics
         meaning: the Courant number b tau / h of an explicit scheme
+      - scope: N9/05-heat-equation
+        meaning: the ratio tau / h^2 of a scheme for the heat equation; also the factor of a change of scale
       - scope: P4/09-gaussian-processes
         meaning: the rate of an Ornstein-Uhlenbeck process
   - latex: 'u_f'
@@ -5079,6 +5092,8 @@ symbols:
         meaning: the complete elliptic integral of the first kind with the modulus kappa
       - scope: P4/07-renewal-theory
         meaning: the generating function of the number of arrivals during a service
+      - scope: N9/04-green-poisson
+        meaning: the Poisson kernel of a ball of R^n, as K(x, y)
       - scope: P4/09-gaussian-processes
         meaning: the covariance function K(s, t) of a process
   - latex: 'B_{.}'
@@ -6279,6 +6294,8 @@ symbols:
         meaning: the quadratic Gauss sum, the sum of e^{2 pi i n^2/N} over n mod N
       - scope: P4/07-renewal-theory
         meaning: the generating function of the stationary law of the embedded chain; in exercises the distribution function of the stationary residual life
+      - scope: N9/04-green-poisson
+        meaning: the Green's function of the Laplacian for a region, as G(x, y) with the pole x
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -7681,6 +7698,9 @@ symbols:
     meaning: the snapshot of SVRG
     concept: svrg
     volume: C4
+    local:
+      - scope: N9/04-green-poisson
+        meaning: the image point of x in a sphere of radius r around 0, the point r^2 x/|x|^2
   - latex: 'G_{k,j}'
     meaning: the sum of the squares of the entries j of the first k + 1 stochastic gradients, in AdaGrad
     concept: adagrad
@@ -7795,6 +7815,8 @@ symbols:
         meaning: a linear functional on H^1(D); or the map of a surface of genus 1 to the projective plane
       - scope: D5/10-macwilliams
         meaning: the weight enumerator x^8 + 14x^4y^4 + y^8 of the extended Hamming code of length 8
+      - scope: N9/05-heat-equation
+        meaning: the flat function exp(-1/t^2) for t > 0 and 0 for t <= 0
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -8194,6 +8216,8 @@ symbols:
         meaning: a root system in a Euclidean space E
       - scope: N9/02-transport-characteristics
         meaning: the map xi -> xi + t F(xi) from the start of a characteristic line to its point at the time t, written Phi_t
+      - scope: N9/04-green-poisson
+        meaning: the fundamental solution of the Laplacian, the potential of a point charge 1 at the origin
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -8957,6 +8981,9 @@ symbols:
     meaning: the weighted character table, with the entry chi(g_C) sqrt(|C|/|G|) in row chi and column C
     concept: column-orthogonality
     volume: A8
+    local:
+      - scope: N9/05-heat-equation
+        meaning: the space-time cylinder U x (0, T] over an open set U, as U_T
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -9798,7 +9825,6 @@ symbols:
     concept: symmetric-cipher
     volume: C9
   - latex: '. \leftarrow .'
-    macro: '\leftarrow'
     meaning: a random choice, uniform from a finite set S in x <- S, by the law D in x <- D
     concept: security-game
     volume: C9
@@ -9808,7 +9834,6 @@ symbols:
     concept: security-game
     volume: C9
   - latex: '\Pr[.]'
-    macro: '\Pr'
     meaning: the probability of an event in a security game
     concept: security-game
     volume: C9
@@ -10122,3 +10147,38 @@ symbols:
     meaning: the class of a nonzero fractional ideal I in the ideal class group
     concept: ideal-class-group
     volume: A7
+  # N9 Partial Differential Equations, Chapter 4
+  - latex: '\mathbb{R}^n_+'
+    meaning: the open half-space of the points of R^n whose last coordinate is positive
+    volume: N9
+  - latex: 'x^*'
+    meaning: the mirror image of the point x of R^n in the plane where the last coordinate is 0
+    concept: method-of-images
+    volume: N9
+  - latex: '\mathcal{K} .'
+    meaning: the Kelvin transform of a function
+    concept: kelvin-transform
+    volume: N9
+  - latex: 'S_g'
+    meaning: the subharmonic functions on a bounded open set that are continuous on the closure and at most g on the boundary
+    concept: perron-method
+    volume: N9
+  - latex: 'u_g'
+    meaning: the Perron solution for the boundary function g, the supremum of the family S_g
+    concept: perron-method
+    volume: N9
+  - latex: '\operatorname{cap}(.)'
+    meaning: the capacity of a compact set of R^n, the largest charge on it whose potential is at most 1
+    volume: N9
+  # N9 Partial Differential Equations, Chapter 5
+  - latex: '\operatorname{erf}'
+    meaning: the error function, 2/sqrt(pi) times the integral of exp(-s^2) from 0 to z
+    volume: N9
+  - latex: '\Phi_S'
+    meaning: the comparison function (S - t)^{-n/2} exp(|x|^2 / (4(S - t))) for the heat equation, which becomes infinite at the time S
+    concept: heat-equation
+    volume: N9
+  - latex: '\mathcal{E}_T'
+    meaning: the class of solutions on R^n x [0, T] with a bound |u(x, t)| <= B exp(b |x|^2)
+    concept: heat-equation
+    volume: N9
