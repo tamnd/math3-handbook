@@ -8,7 +8,7 @@ title: Summary
 - $B_t + \mu t$ with $\mu \ne 0$ leaves $(-b, a)$ at $a$ with the probability $\frac{e^{2 \mu b} - 1}{e^{2 \mu b} - e^{-2 \mu a}}$ (@prop:ctm-wald).
 - After an almost surely finite stopping time a Brownian motion starts afresh, independently of $\mathcal{F}_{\tau+}$ (@thm:ctm-strong-markov). So almost surely no zero is isolated (@cor:ctm-zero-set-perfect).
 - The path reflected after a stopping time is a Brownian motion (@thm:ctm-reflection). This gives the law of $(M_t, B_t)$ (@cor:ctm-maximum), the passage times (@prop:ctm-first-passage) and the arcsine law of the last zero (@prop:ctm-arcsine-last-zero).
-- For $f \in C^2$ with compact support and $\mathbb{E}_x[\tau] < \infty$, Dynkin's formula gives the mean of $f(B_\tau)$ (@thm:ctm-dynkin). Brownian motion visits each open set at arbitrarily large times for $d \le 2$, and tends to infinity for $d \ge 3$, both almost surely (@prop:ctm-recurrence).
+- For $f \in C^2$ with compact support and $\mathbb{E}_x[\tau] < \infty$, Dynkin's formula gives the mean of $f(B_\tau)$ (@thm:ctm-dynkin). Brownian motion visits each nonempty open set at arbitrarily large times for $d \le 2$, and tends to infinity for $d \ge 3$, both almost surely (@prop:ctm-recurrence).
 
 ## Symbols
 
@@ -24,6 +24,7 @@ title: Summary
 | $K_t$ | the number of the round trips that are complete by the time $t$ | @sec:ctm-reflection |
 | $g$ | the last zero of a Brownian motion before the time $1$ | @sec:ctm-reflection |
 | $S_\rho$ | the first time at the distance $\rho$ from $0$ | @sec:ctm-dynkin |
+| $N_t$ | the martingale of Dynkin's formula | @sec:ctm-dynkin |
 | $p_t(z)$ | the density of the increment of a Brownian motion over the time $t$ | @sec:ctm-dynkin |
 
 The filtration $\mathcal{F}_{t+} = \bigcap_{s > t} \mathcal{F}_s$, the past $\mathcal{F}_{\tau+}$ and the grid times $\tau_n$ after $\tau$ are defined in @sec:ctm-filtrations. The reflected path $\widetilde{B}$ is defined in @eq:ctm-reflected.

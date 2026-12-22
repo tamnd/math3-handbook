@@ -8482,6 +8482,8 @@ symbols:
         meaning: 'the Yule process'
       - scope: P4/07-renewal-theory
         meaning: the number of renewals up to t
+      - scope: P4/12-continuous-martingales
+        meaning: "the martingale of Dynkin's formula, or the count of a Poisson process"
   # P3 Probability Theory, Chapter 13
   - latex: '\mathbb{W}'
     meaning: the Wiener measure on the space of continuous paths

@@ -2,7 +2,7 @@
 title: Dynkin's formula and recurrence
 ---
 
-For a chain in continuous time with the Q-matrix $Q$, the mean of a function changes at the rate $Qf$ (Chapter 6). For Brownian motion the operator $\frac12 \Delta$ plays the part of $Q$, where $\Delta f = \sum_i \partial_i^2 f$. P6 has the general theory. Here we need one formula.
+For a chain in continuous time with the Q-matrix $Q$ and a function $f$ that is $1$ at one state and $0$ elsewhere, the mean of $f(X_t)$ has the derivative $\mathbb{E}[(Qf)(X_t)]$. This is the forward equation of Chapter 6. For Brownian motion the operator $\frac12 \Delta$ plays the part of $Q$, where $\Delta f = \sum_i \partial_i^2 f$. P6 has the general theory. Here we need one formula.
 
 ::: theorem thm:ctm-dynkin (Dynkin's formula)
 Let $f \in C^2(\mathbb{R}^d)$ have compact support, and let $B$ start at $x$. Then

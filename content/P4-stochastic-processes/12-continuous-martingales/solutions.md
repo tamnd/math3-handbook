@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:ctm-strong-markov
 1. Yes, by the proof of @prop:ctm-hitting-times. Since $B_\tau = 0$, the law of $B_{\tau + 1}$ is $N(0, 1)$.
 2. In the limit $n \to \infty$. Continuity from the right at the times $\tau + t_i$ is enough there.
-3. No. After this time the path stays at or below $B_\tau$ up to the time $1$, but a Brownian motion takes positive values at once.
+3. No. Almost surely $\tau < 1$, since the path reversed from the time $1$ takes positive values at once. After $\tau$ the path stays at or below $B_\tau$ up to the time $1$, but a Brownian motion takes positive values at once.
 :::
 
 ::: answer chk:ctm-reflection
@@ -85,7 +85,7 @@ $$ \int_0^\infty \frac{e^{-y^2/(2t)}}{\sqrt{2 \pi t}} \cdot \frac{a \, e^{-a^2/(
 
 ::: solution exr:ctm-next-zero
 1. The process $t^{-1/2} B_{tu}$, $u \ge 0$, is a Brownian motion. $B$ has no zero in $[s, t]$ if and only if the last zero of this process before $1$ is less than $\frac st$. Use @prop:ctm-arcsine-last-zero.
-2. For $t > 1$, $\{d > t\}$ says that there is no zero in $[1, t]$. So $\mathbb{P}(1/d < s) = \frac2\pi \arcsin \sqrt s$ with $s = \frac1t$, and $1/d$ has the arcsine law. Since $\arcsin x \ge x$, $\mathbb{E}[d] \ge \int_1^\infty \frac2\pi t^{-1/2} \, dt = \infty$. It is a stopping time, by the proof of @prop:ctm-hitting-times on $[1, t]$.
+2. For $t > 1$, $\{d_1 > t\}$ says that there is no zero in $[1, t]$. So $\mathbb{P}(1/d_1 < s) = \frac2\pi \arcsin \sqrt s$ with $s = \frac1t$, and $1/d_1$ has the arcsine law. Since $\arcsin x \ge x$, $\mathbb{E}[d_1] \ge \int_1^\infty \frac2\pi t^{-1/2} \, dt = \infty$. It is a stopping time, by the proof of @prop:ctm-hitting-times on $[1, t]$.
 :::
 
 ::: solution exr:ctm-optional-ui
@@ -116,7 +116,7 @@ Let $n \to \infty$, and add $\mathbb{E}[M_\infty ; A \cap \{\tau = \infty\}]$ on
 ::: solution exr:ctm-hunt
 1. This is a reading task. Compare with the times and the σ-algebra $\mathcal{F}_{\tau+}$ of @thm:ctm-strong-markov.
 2. For fixed $r$ the process $(X_{r+t} - X_r)_t$ has independent increments with the laws of those of $X$, so it has the law of $X$. It is independent of $\mathcal{F}_r$: by independent increments it is independent of $X_{u_1}, \ldots, X_{u_k}$ for all $u_i \le r$, and such events form a π-system. So @eq:ctm-strong-grid holds with $X$ in the place of $B$. In the limit $\tau_n > \tau$ and $\tau_n \to \tau$, so right-continuity gives $X_{\tau_n + t} - X_{\tau_n} \to X_{\tau + t} - X_\tau$. The rest of the proof is unchanged.
-3. $\{J \le t\} = \{N_t \ge 1\}$, so $J$ is a stopping time. After $J$ a new Poisson process starts, independent of $J$. The last jump before $1$ is not a stopping time: no jump follows it up to the time $1$.
+3. $\{J \le t\} = \{N_t \ge 1\}$, so $J$ is a stopping time. After $J$ a new Poisson process starts, independent of $J$. The last jump before $1$, with the value $1$ if there is none, is not a stopping time: no jump follows it up to the time $1$.
 :::
 
 ::: solution exr:ctm-kakutani

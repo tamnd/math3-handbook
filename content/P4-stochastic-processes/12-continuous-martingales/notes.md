@@ -6,7 +6,7 @@ title: Notes
 
 The book of Joseph Doob (1953) treats martingales in discrete and in continuous time, with their paths and with optional stopping [@doob1953]. Paul Lévy studied the maximum, the passage times and the zeros of Brownian motion through its paths. His book of 1948 contains the arcsine laws [@levy1948].
 
-The Markov property at random times was used before it had a name and a proof. Gilbert Hunt (1956) and Robert Blumenthal (1957) published papers on it [@hunt1956; @blumenthal1957]. Shizuo Kakutani (1944) connected planar Brownian motion with harmonic functions [@kakutani1944]. The formula of @thm:ctm-dynkin carries the name of Eugene Dynkin, whose book of 1959 on Markov processes appeared in English in 1961 [@dynkin1961].
+The Markov property at special random times had been used since the 1930s. Gilbert Hunt (1956) and, independently, Eugene Dynkin gave rigorous proofs [@hunt1956; @morters2010]. Robert Blumenthal (1957) published a paper on it [@blumenthal1957]. Shizuo Kakutani (1944) connected planar Brownian motion with harmonic functions [@kakutani1944]. The formula of @thm:ctm-dynkin carries the name of Eugene Dynkin, whose book of 1959 on Markov processes appeared in English in 1961 [@dynkin1961].
 
 ## Where it goes
 

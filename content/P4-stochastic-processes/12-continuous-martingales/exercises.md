@@ -42,7 +42,7 @@ Let $\mu > 0$, $X_t = B_t + \mu t$ and $T = \inf\{t : X_t = a\}$ with $a > 0$.
 
 ::: exercise exr:ctm-next-zero {level=2}
 1. Show that $\mathbb{P}(B \text{ has no zero in } [s, t]) = \frac2\pi \arcsin \sqrt{s/t}$ for $0 < s < t$.
-2. Let $d = \inf\{t \ge 1 : B_t = 0\}$. Find the law of $1/d$, and $\mathbb{E}[d]$. Is $d$ a stopping time?
+2. Let $d_1 = \inf\{t \ge 1 : B_t = 0\}$. Find the law of $1/d_1$, and $\mathbb{E}[d_1]$. Is $d_1$ a stopping time?
 :::
 
 ::: exercise exr:ctm-optional-ui {level=3}

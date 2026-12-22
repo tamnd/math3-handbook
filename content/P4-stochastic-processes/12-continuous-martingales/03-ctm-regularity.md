@@ -35,7 +35,7 @@ Let $a < b$ be rational. Let $U_n$ be the number of upcrossings of $[a, b]$ by $
 For $M$, P3, @thm:mconv-ui gives $M_n \to M_\infty$ in $L^1$ along the integers. For $n \ge t$ we have $M_t = \mathbb{E}[M_n \mid \mathcal{F}_t]$, and $n \to \infty$ gives $M_t = \mathbb{E}[M_\infty \mid \mathcal{F}_t]$. So for $t \ge n$ we have $\mathbb{E} \lvert M_t - M_n \rvert = \mathbb{E} \big\lvert \mathbb{E}[M_\infty - M_n \mid \mathcal{F}_t] \big\rvert \le \mathbb{E} \lvert M_\infty - M_n \rvert$, and $M_t \to M_\infty$ in $L^1$.
 :::
 
-Both results need right-continuous paths, as @ex:ctm-bad-version shows. The next theorem says that good paths can be had. Two processes $M$ and $N$ are modifications of each other if $\mathbb{P}(M_t = N_t) = 1$ for each $t$ (@def:bmc-modification).
+Both results need right-continuous paths. For the inequalities @ex:ctm-bad-version shows this. For the convergence, take the $U$ of that example, and let $M_t = 1$ if $t - U$ is one of the numbers $0, 1, 2, \ldots$ and $M_t = 0$ otherwise. Again $M_t = 0$ almost surely for each $t$, but no path converges. The next theorem says that good paths can be had. Two processes $M$ and $N$ are modifications of each other if $\mathbb{P}(M_t = N_t) = 1$ for each $t$ (@def:bmc-modification).
 
 ::: theorem thm:ctm-cadlag (Càdlàg modification)
 Let the filtration satisfy the usual conditions, and let $M$ be a martingale. Then $M$ has a modification $N$ that is a martingale and whose paths are all càdlàg.

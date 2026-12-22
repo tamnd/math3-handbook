@@ -14,7 +14,7 @@ For $\mu = 0$ the answers are in P3, @prop:brown-exit. The sale has the probabil
 Six simulated paths of $X_t = B_t - \frac12 t$ up to the exit from $(-2, 1)$, from numpy seed $7$, on a grid of mesh $\frac{1}{500}$. The dashed line is the drift. The marked points are the ends: two paths end at the level $1$ and four at $-2$.
 :::
 
-A walk gives a guess. Let a walk make a step of $\pm \delta$ in each time $\delta^2$, up with the probability $\frac12 (1 + \mu \delta)$. Its steps have the mean $\mu \delta^2$, so it has the drift $\mu$ per unit of time, and its variance per unit of time is close to $1$. By P1, @prop:gamblers-ruin with $\rho = \frac{1 - \mu \delta}{1 + \mu \delta}$ it reaches $a$ before $-b$ with the probability
+A walk gives a guess. Let $\frac a\delta$ and $\frac b\delta$ be integers, and let a walk make a step of $\pm \delta$ in each time $\delta^2$, up with the probability $\frac12 (1 + \mu \delta)$. Its steps have the mean $\mu \delta^2$, so it has the drift $\mu$ per unit of time, and its variance per unit of time is close to $1$. By P1, @prop:gamblers-ruin with $\rho = \frac{1 - \mu \delta}{1 + \mu \delta}$ it reaches $a$ before $-b$ with the probability
 $$ \frac{1 - \rho^{b/\delta}}{1 - \rho^{(a+b)/\delta}} \longrightarrow \frac{1 - e^{-2 \mu b}}{1 - e^{-2 \mu (a + b)}} \qquad (\delta \to 0) , $$ {#eq:ctm-walk-guess}
 since $\rho^{1/\delta} \to e^{-2\mu}$. For the firm this is $\frac{1 - e^2}{1 - e^3} = 0.3348$. The losses halve the probability of the sale. The guess is not a proof, since we have not shown that the walk and its exit tend to $X$ and $\tau$.
 

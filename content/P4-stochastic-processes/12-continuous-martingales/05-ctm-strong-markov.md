@@ -46,7 +46,7 @@ Let $t \in \mathcal{Z}$ be different from all $d_q$. Then $t > 0$. For each rati
 The set $\mathcal{Z}$ is closed and not empty, so it is a complete metric space. Without isolated points it is uncountable by N3, @prop:baire-perfect-uncountable.
 :::
 
-Most zeros are not of the form $d_q$, since there are only countably many of these. A zero of the form $d_q$ can have a gap on its left, but never on its right.
+Most zeros are not of the form $d_q$, since there are only countably many of these. Almost surely no zero of the form $d_q$ has a gap on its right, but it can have one on its left.
 
 ::: check chk:ctm-strong-markov
 1. Let $\tau$ be the first time after $T_1$ at which $B$ is $0$. Is it a stopping time? What is the law of $B_{\tau + 1}$?

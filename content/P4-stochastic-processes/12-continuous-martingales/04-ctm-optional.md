@@ -45,10 +45,10 @@ $$ q \, e^{-2 \mu a} + (1 - q) \, e^{2 \mu b} = 1 . $$
 *Small drift.* The expansion $e^x = 1 + x + \frac{x^2}{2} + O(x^3)$ gives $q = \frac{b}{a+b} \big(1 + \mu a + O(\mu^2)\big)$, so $(a + b) q - b = \mu a b + O(\mu^2)$.
 :::
 
-The first formula is the guess @eq:ctm-walk-guess, multiplied above and below by $-e^{2 \mu b}$.
+The first formula is the guess @eq:ctm-walk-guess, multiplied above and below by $e^{2 \mu b}$.
 
 ::: example ex:ctm-firm (The answer for the firm)
-For $\mu = -\frac12$, $a = 1$ and $b = 2$ we get $q = \frac{1 - e^{-2}}{e - e^{-2}} = 0.3348$ and $\mathbb{E}[\tau] = 2(2 - 3q) = 1.9914$. The losses halve the probability of the sale, but the mean time is almost the same (@fig:ctm-optional). The firm moves faster to its lower end, and this end is farther away.
+For $\mu = -\frac12$, $a = 1$ and $b = 2$ we get $q = \frac{1 - e^{-2}}{e - e^{-2}} = 0.3348$ and $\mathbb{E}[\tau] = 2(2 - 3q) = 1.9914$. The mean time is almost the same as without the losses, where it is $ab = 2$ (@fig:ctm-optional). The firm moves faster to its lower end, and this end is farther away.
 
 For $\mu < 0$ let $b \to \infty$. The events "$a$ is reached before $-b$" increase to "$a$ is reached at some time". So
 $$ \mathbb{P}\Big(\sup_{t \ge 0} (B_t + \mu t) \ge a\Big) = e^{-2 \lvert \mu \rvert a} , \qquad \mu < 0 , $$ {#eq:ctm-sup-drift}
