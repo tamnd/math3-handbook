@@ -20,7 +20,7 @@ The integral of this probability over $u > 0$ is at most $2 + \frac{\pi^2}{6} \i
 *The integral.* Put $a_k = 1/\sqrt{1 + \log k}$. For $j \ne k$ we have $d(j, k) = \sqrt{a_j^2 + a_k^2} > a_k$. So for $\varepsilon \le a_k$ the point $k$ is in no ball of radius $\varepsilon$ around another point, and it must be a centre itself. Hence $N(\mathbb{N}, d, \varepsilon)$ is at least the number of $k$ with $a_k \ge \varepsilon$, that is, with $k \le e^{\varepsilon^{-2} - 1}$. For $\varepsilon \le \frac12$ this gives $\log N(\mathbb{N}, d, \varepsilon) \ge \varepsilon^{-2} - 1 - \log 2 \ge \frac12 \varepsilon^{-2}$, and the integral of $\frac{1}{\sqrt 2 \, \varepsilon}$ over $(0, \frac12)$ is infinite.
 :::
 
-The union bound for all points at once is good here, because it can give a small variance a large deviation. At the scale $\varepsilon$ a chain treats all points with $a_k \approx \varepsilon$ in the same way, and it pays for each scale again.
+The union bound for all points at once is good here, because it can give a small variance a large deviation. A chain treats all points with $a_k \approx \varepsilon$ in the same way, and it pays for each scale again.
 
 ::: figure fig:chn-gap {fig=p8-chn-gap width=1.0 panels=2}
 (a) The points $t_1$, $t_2$ and $t_3$ on the axes of $\mathbb{R}^3$. (b) For the first $n$ points: the entropy integral (upper dots) and the mean of the supremum (lower dots). The axis of $n$ is logarithmic.

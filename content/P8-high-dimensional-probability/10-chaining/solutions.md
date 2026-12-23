@@ -208,7 +208,6 @@ example {α : Type*} [MetricSpace α] (x : α → ℝ) (A B : Finset α)
   refine ⟨p, hp, Finset.sup'_le hB x fun s hs => ?_⟩
   have h1 := Finset.le_sup' x (hp s hs).1
   have h2 := Finset.le_sup' (fun s => x s - x (p s)) hs
-  simp only at h2
   linarith
 ```
 :::

@@ -8,7 +8,7 @@ For the $N$ values of a Brownian motion on a grid of $[0, 1]$ the union bound gr
 (a) A path of Brownian motion on $[0, 1]$ and its maximum (dot). (b) The mean of the maximum over the grid $\frac1N, \frac2N, \ldots, 1$ (dots), its limit $\sqrt{2/\pi}$ (dashed), and the bound $\sqrt{2 \log N}$ of Section 1.8 (solid). The axis of $N$ is logarithmic.
 :::
 
-The union bound does not use that neighbours are almost equal. In chaining each point is joined to a point of a coarse net by a chain of short steps through finer and finer nets. There are many steps at the fine scales, but they are short, and the sum of all scales can be finite. The result is a bound for the supremum of a process by the covering numbers of its index set.
+The union bound does not use that neighbours are almost equal. In chaining each point is joined to a point of a coarse net by a chain of short steps through finer and finer nets. The fine scales have many steps, but these are short, and the sum of all scales can be finite. The result is a bound for the supremum of a process by the covering numbers of its index set.
 
 ## Goals
 
