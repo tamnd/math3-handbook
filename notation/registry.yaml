@@ -2293,7 +2293,7 @@ symbols:
       - scope: A10
         meaning: 'the group of the global sections of a sheaf on a space X'
       - scope: G12/09-weyl-formulas
-        meaning: 'the functions f on G with f(gt) = e^{-\lambda}(t)f(g) that the root spaces of the negative roots kill, as \Gamma(\lambda)'
+        meaning: 'the functions on G in the theorem of Borel and Weil, with f(gt) = e^{-\lambda}(t)f(g) and Zf = 0 for the root vectors Z of the negative roots, as \Gamma(\lambda)'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
