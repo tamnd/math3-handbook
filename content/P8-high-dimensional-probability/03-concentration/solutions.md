@@ -202,9 +202,9 @@ $$ \sigma(B_t) \le \liminf_{k \to \infty} \sigma\big( (B_k)_{\le t - 1/k} \big) 
 :::
 
 ::: solution exr:cms-least-dimension
-1. We ran `Keeps` for $m = 100, 120, \ldots, 220$ with $20$ projections each. The shares are $0$, $0$, $0.40$, $0.75$, $0.95$, $1$ and $1$. So the least $m$ for one half is near $160$, and for nearly all projections it is near $200$. The points and the projections are random, so another run can move the results by one step.
+1. We ran `Keeps` for $m = 100, 120, \ldots, 220$ with $50$ projections for each $m$. The shares are $0$, $0.02$, $0.22$, $0.62$, $0.96$, $1$ and $1$. They are not independent, because one run of the projection uses the same basis vectors for every $m$. The least $m$ for one half is near $160$, and for nearly all projections it is near $180$. The points and the projections are random, so another run can move the results by one step.
 2. The bound is $24 \cdot 25 \cdot \log 100 = 2{,}763$. It is more than ten times too large. It is even above $n$, so it gives no smaller dimension here. The bound has to hold for all sets of $100$ points and with the probability $0.99$, and the union bound and the bound for one vector both lose something.
-3. There are $4{,}950$ distances and two signs, so take the maximum of $9{,}900$ errors. By @prop:sgv-maximum the mean of the maximum is at most $\sqrt{2 \log 9{,}900} = 4.29$ standard deviations. The equation $\frac15 = 4.29 \sqrt{(1 - m/n)/(2m)}$ with $n = 1{,}000$ has the solution $m = 187$. This is near the results of part 1. It is a prediction and not a proof, because the errors are only approximately Gaussian.
+3. There are $4{,}950$ distances and two signs, so take the maximum of $9{,}900$ errors. By @prop:sgv-maximum the mean of the maximum is at most $\sqrt{2 \log 9{,}900} = 4.29$ standard deviations. The equation $\frac15 = 4.29 \sqrt{(1 - m/n)/(2m)}$ with $n = 1{,}000$ has the solution $m = 187$. This is above the $160$ of part 1, because $4.29$ is only an upper bound for the mean. With the mean $3.86$ in the table of @sec:cms-computing for $10{,}000$ variables the solution is $157$. Both are predictions and not proofs, because the errors are only approximately Gaussian.
 :::
 
 ::: solution exr:cms-lean-direction

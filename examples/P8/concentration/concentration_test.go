@@ -184,9 +184,9 @@ func TestLeast(t *testing.T) {
 		xs[i] = Gauss(rng, 1000)
 	}
 	dims := []int{100, 120, 140, 160, 180, 200, 220}
-	shares := Keeps(rng, xs, dims, 0.2, 100)
+	shares := Keeps(rng, xs, dims, 0.2, 50)
 	t.Logf("shares %.2f", shares)
-	for k, want := range []float64{0, 0, 0, 0, 0, 0, 0} {
+	for k, want := range []float64{0, 0.02, 0.22, 0.62, 0.96, 1, 1} {
 		near(t, "share", shares[k], want, 1e-9)
 	}
 }

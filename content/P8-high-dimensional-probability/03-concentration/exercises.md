@@ -118,7 +118,7 @@ $$ A^u = (A \cap \rho A) \cup \big( S_+ \cap (A \cup \rho A) \big) . $$
 :::
 
 ::: exercise exr:cms-least-dimension {level=2 compute=true}
-Take $N = 100$ independent standard Gaussian points in $\mathbb{R}^{1000}$ and $\varepsilon = \frac15$. The function `Keeps` projects the points to random subspaces of dimension $m$ and returns the share of the projections for which @eq:cms-distances holds.
+Take $N = 100$ independent standard Gaussian points in $\mathbb{R}^{1000}$ and $\varepsilon = \frac15$. The function `Keeps` projects the points to random subspaces. For each dimension $m$ of a list it returns the share of the projections for which @eq:cms-distances holds.
 
 1. Find, up to a step of $20$, the least $m$ for which at least half of the projections keep all distances. Find also the least $m$ for which nearly all of them do.
 2. Compare the result with the bound $24 \varepsilon^{-2} \log N$ of @ex:cms-million.
