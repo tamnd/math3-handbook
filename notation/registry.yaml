@@ -3023,6 +3023,8 @@ symbols:
         meaning: 'the map x -> bx mod 1 for an integer b >= 2, as T_b'
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the operator that sends h to k * h on the square integrable functions on a compact group, as T_k'
+      - scope: G17/02-quasi-isometries
+        meaning: the regular tree in which each vertex has the valence k, as T_k
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -7014,6 +7016,8 @@ symbols:
     local:
       - scope: G8
         meaning: hyperbolic space of dimension n, with the constant curvature -1
+      - scope: G17
+        meaning: the hyperbolic plane, as \mathbb{H}^2, the upper half-plane with the hyperbolic distance
   - latex: '\partial M'
     meaning: the boundary of a manifold with boundary M
     concept: boundary-of-manifold
@@ -14057,3 +14061,12 @@ symbols:
   - latex: 'n_\alpha'
     meaning: 'the image of the matrix J = (0 1; -1 0) under \varphi_\alpha, an element of N(T)'
     volume: G12
+  # G17 Geometric Group Theory, Chapter 2
+  - latex: '\operatorname{Cone}_\omega(.)'
+    meaning: the asymptotic cone of a metric space X for a nonprincipal ultrafilter \omega, as \operatorname{Cone}_\omega(X)
+    concept: asymptotic-cone
+    volume: G17
+  - latex: '\lim_\omega .'
+    meaning: the limit of a bounded sequence of real numbers along an ultrafilter \omega, as \lim_\omega a_n
+    concept: ultrafilter
+    volume: G17

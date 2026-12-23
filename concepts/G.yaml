@@ -10824,3 +10824,94 @@
   home: G13/12-functor-of-points/07-fop-moduli
   prerequisites: [representable-functor, universal-element]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 2: Quasi-isometries and the Švarc-Milnor lemma.
+- id: quasi-isometric-embedding
+  term:
+    en: quasi-isometric embedding
+    vi: phép nhúng tựa đẳng cự
+  forms:
+    en: [quasi-isometric embeddings]
+    vi: [các phép nhúng tựa đẳng cự]
+  home: G17/02-quasi-isometries/02-qiso-definition
+  prerequisites: [metric-space]
+  mathlib: none
+- id: quasi-isometry
+  term:
+    en: quasi-isometry
+    vi: tựa đẳng cự
+  forms:
+    en: [quasi-isometries, quasi-isometric]
+    vi: [các tựa đẳng cự, phép tựa đẳng cự]
+  home: G17/02-quasi-isometries/02-qiso-definition
+  prerequisites: [quasi-isometric-embedding]
+  mathlib: none
+- id: quasi-inverse
+  term:
+    en: quasi-inverse
+    vi: tựa nghịch đảo
+  forms:
+    en: [quasi-inverses]
+    vi: [các tựa nghịch đảo]
+  home: G17/02-quasi-isometries/02-qiso-definition
+  prerequisites: [quasi-isometry]
+  mathlib: none
+- id: proper-metric-space
+  term:
+    en: proper metric space
+    vi: không gian mêtric riêng
+  forms:
+    en: [proper metric spaces]
+    vi: [các không gian mêtric riêng]
+  home: G17/02-quasi-isometries/03-qiso-svarc-milnor
+  prerequisites: [metric-space, top-compact-space]
+  mathlib: ProperSpace
+- id: geometric-action
+  term:
+    en: geometric action
+    vi: tác động hình học
+  forms:
+    en: [geometric actions, acts geometrically]
+    vi: [các tác động hình học, tác động một cách hình học]
+  home: G17/02-quasi-isometries/03-qiso-svarc-milnor
+  prerequisites: [group-action, isometry, proper-metric-space]
+  mathlib: none
+- id: svarc-milnor-lemma
+  term:
+    en: Švarc-Milnor lemma
+    vi: bổ đề Švarc-Milnor
+  forms:
+    en: []
+    vi: []
+  home: G17/02-quasi-isometries/03-qiso-svarc-milnor
+  prerequisites: [geometric-action, quasi-isometry, finitely-generated-group]
+  mathlib: none
+- id: quasi-isometry-invariant
+  term:
+    en: quasi-isometry invariant
+    vi: bất biến tựa đẳng cự
+  forms:
+    en: [quasi-isometry invariants]
+    vi: [các bất biến tựa đẳng cự]
+  home: G17/02-quasi-isometries/05-qiso-invariants
+  prerequisites: [quasi-isometry, finitely-generated-group]
+  mathlib: none
+- id: quasi-geodesic
+  term:
+    en: quasi-geodesic
+    vi: đường tựa trắc địa
+  forms:
+    en: [quasi-geodesics]
+    vi: [các đường tựa trắc địa]
+  home: G17/02-quasi-isometries/06-qiso-quasigeodesics
+  prerequisites: [quasi-isometric-embedding]
+  mathlib: none
+- id: asymptotic-cone
+  term:
+    en: asymptotic cone
+    vi: nón tiệm cận
+  forms:
+    en: [asymptotic cones]
+    vi: [các nón tiệm cận]
+  home: G17/02-quasi-isometries/07-qiso-cones
+  prerequisites: [ultrafilter, quasi-isometry]
+  mathlib: none
