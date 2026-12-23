@@ -17,7 +17,7 @@ The phase $-2\pi x \cdot \omega$ with a unit vector $\omega$ gives $I(\lambda) =
 ::: theorem thm:hos-nonstationary (Nonstationary phase) {lean="none: new; Mathlib has only the lemma of Riemann and Lebesgue for linear phases"}
 In @def:hos-oscillatory-integral let $\nabla\varphi \ne 0$ on the support of $a$. Then for each $N \ge 0$ there is a constant $C_N$ with
 $$ |I(\lambda)| \le C_N \, \lambda^{-N} \qquad (\lambda > 0) . $$
-Let $K \subset U$ be compact and let $B, c > 0$. One constant $C_N$ holds for all phases and amplitudes with $\operatorname{supp} a \subseteq K$, with $|\nabla\varphi| \ge c$ on $\operatorname{supp} a$, and with derivatives of $\varphi$ up to order $N + 1$ and of $a$ up to order $N$ that are bounded by $B$ on $K$.
+Let $K \subset U$ be compact and let $B, c > 0$. Take all $\varphi$ and $a$ with $\operatorname{supp} a \subseteq K$ and $|\nabla\varphi| \ge c$ on $\operatorname{supp} a$ for which the derivatives of $\varphi$ up to order $N + 1$ and of $a$ up to order $N$ are at most $B$ on $K$. One constant $C_N$ holds for all of them.
 :::
 
 As in Section 10.1, $e^{i\lambda\varphi}$ is $\frac1\lambda$ times a derivative of itself. So each integration by parts gives one factor $\frac1\lambda$. This is the method of **nonstationary phase**.
@@ -27,7 +27,7 @@ On the open set where $\nabla\varphi \ne 0$ let $v = \frac{\nabla\varphi}{|\nabl
 $$ I(\lambda) = \frac{1}{i\lambda} \int a \, v \cdot \nabla e^{i\lambda\varphi} \, dx = \frac1\lambda \int e^{i\lambda\varphi} \, Da \, dx , \qquad Da = i \operatorname{div}(a v) . $$ {#eq:hos-parts}
 The function $Da$ is again in $C_c^\infty(U)$ with support in $\operatorname{supp} a$. So we can repeat the step. After $N$ steps $I(\lambda) = \lambda^{-N} \int e^{i\lambda\varphi} \, D^N a \, dx$, so $|I(\lambda)| \le \lambda^{-N} \, \lVert D^N a \rVert_1$.
 
-For the last statement we look at $D^N a$. By the rules for products and quotients it is a sum of products of derivatives of $a$ of order at most $N$, of derivatives of $\varphi$ of order at most $N + 1$, and of powers of $|\nabla\varphi|^{-2}$. The number of terms depends only on $n$ and $N$. On $\operatorname{supp} a$ each factor is bounded in terms of $B$ and $c$, and outside the support $D^N a = 0$. So $\lVert D^N a \rVert_1$ is at most a constant that depends only on $n$, $N$, $|K|$, $B$ and $c$.
+For the last statement we look at $D^N a$. By the rules for products and quotients it is a sum of products. The factors are derivatives of $a$ up to order $N$, derivatives of $\varphi$ up to order $N + 1$, and powers of $|\nabla\varphi|^{-2}$. The number of terms depends only on $n$ and $N$. On $\operatorname{supp} a$ each factor is bounded in terms of $B$ and $c$, and outside the support $D^N a = 0$. So $\lVert D^N a \rVert_1$ is at most a constant that depends only on $n$, $N$, $|K|$, $B$ and $c$.
 :::
 
 ## The amplitude must be smooth

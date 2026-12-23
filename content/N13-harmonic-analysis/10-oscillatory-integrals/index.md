@@ -10,7 +10,7 @@ The numbers $e^{i\lambda x^2}$ have the modulus $1$. For large $\lambda$ they tu
 The points $\int_0^u e^{it^2} \, dt$ for $-6 \le u \le 6$. The curve has speed $1$ and turns faster and faster. It winds around the two points $\pm \frac{\sqrt\pi}{2} \, e^{i\pi/4}$. The distance of these points is $\sqrt\pi$.
 :::
 
-With $t = \sqrt\lambda \, x$ this curve gives the integral over $[-1, 1]$: it is about $\sqrt{\pi/\lambda} \, e^{i\pi/4}$, and almost all of it comes from an interval of length about $\lambda^{-1/2}$ around the point where the derivative of $x^2$ is $0$. This chapter makes this precise on the line and in $\mathbb{R}^n$. The same principle gives the decay of the Fourier transform of a sphere, the number of integer points in a large disc, and a maximal theorem for means over spheres.
+With $t = \sqrt\lambda \, x$ this curve gives the integral over $[-1, 1]$: it is about $\sqrt{\pi/\lambda} \, e^{i\pi/4}$. Almost all of it comes from an interval of length about $\lambda^{-1/2}$ around the point where the derivative of $x^2$ is $0$. This chapter makes this precise on the line and in $\mathbb{R}^n$. The same principle gives the decay of the Fourier transform of a sphere, the number of integer points in a large disc, and a maximal theorem for means over spheres.
 
 ## Goals
 

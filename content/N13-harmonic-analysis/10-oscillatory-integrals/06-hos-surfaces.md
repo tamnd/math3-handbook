@@ -27,8 +27,7 @@ Here $\psi$ is smooth if $\psi(y, h(y))$ is smooth on each graph. On a flat piec
 A hypersurface $S$ has *nonzero Gauss curvature* at the point $(y, h(y))$ of the graph @eq:hos-graph if $\det D^2 h(y) \ne 0$.
 :::
 
-This does not depend on the graph. Let $\nu$ be a unit normal of $S$ at $x_0 = X(y_0)$, so $\nu = \pm (1 + |\nabla h(y_0)|^2)^{-1/2} \, (-\nabla h(y_0), 1)$. The function $f(y) = \nu \cdot X(y)$ has a critical point at $y_0$, and $D^2 f(y_0) = \pm (1 + |\nabla h(y_0)|^2)^{-1/2} \, D^2 h(y_0)$.
-For a second graph with $X = \tilde X \circ \tau$ let $\tilde f = \nu \cdot \tilde X$. Then $f = \tilde f \circ \tau$. At a critical point the Hessian changes by $D^2 f = D\tau^{\mathsf T} \, D^2 \tilde f \, D\tau$, because the terms with first derivatives of $\tilde f$ are $0$. So $D^2 f$ is invertible exactly when $D^2 \tilde f$ is.
+This does not depend on the graph. Let $\nu$ be a unit normal of $S$ at $x_0 = X(y_0)$, so $\nu = \pm (1 + |\nabla h(y_0)|^2)^{-1/2} \, (-\nabla h(y_0), 1)$. The function $f(y) = \nu \cdot X(y)$ has a critical point at $y_0$, and $D^2 f(y_0) = \pm (1 + |\nabla h(y_0)|^2)^{-1/2} \, D^2 h(y_0)$. For a second graph with $X = \tilde X \circ \tau$ let $\tilde f = \nu \cdot \tilde X$. Then $f = \tilde f \circ \tau$. At a critical point the Hessian changes by $D^2 f = D\tau^{\mathsf T} \, D^2 \tilde f \, D\tau$, because the terms with first derivatives of $\tilde f$ are $0$. So $D^2 f$ is invertible exactly when $D^2 \tilde f$ is.
 
 The unit sphere is near its lowest point the graph of $h(y) = -\sqrt{1 - |y|^2}$ with $D^2 h(0) = 1$. By symmetry the sphere has nonzero curvature everywhere. The paraboloid $x_n = |y|^2$ has $D^2 h = 2$. For a cylinder $h$ does not depend on one variable, so $\det D^2 h = 0$.
 
@@ -62,7 +61,7 @@ If $\nabla_y \varphi(y_0, \omega_0) \ne 0$, then $|\nabla_y \varphi| \ge c > 0$ 
 
 ## The sphere
 
-For the unit sphere with $\psi = 1$ we find the main term. By symmetry let $\xi = |\xi| \, e_n$. The normals in this direction are at the points $\pm e_n$. Near $e_n$ the phase is $-\sqrt{1 - |y|^2}$ with the value $-1$, the Hessian $1$ and the signature $n - 1$. By part 1 of @thm:hos-stationary-phase the main term is $e^{-i\lambda} \, e^{i\pi(n-1)/4} \, (\frac{2\pi}{\lambda})^{(n-1)/2}$ with $\lambda = 2\pi|\xi|$. The point $-e_n$ gives the complex conjugate, and the rest of the sphere gives $O(\lambda^{-N})$ by part 2 of the last theorem. So
+For the unit sphere with $\psi = 1$ we find the main term. By symmetry let $\xi = |\xi| \, e_n$. The normals in this direction are at the points $\pm e_n$ (@fig:hos-sphere). Near $e_n$ the phase is $-\sqrt{1 - |y|^2}$ with the value $-1$, the Hessian $1$ and the signature $n - 1$. By part 1 of @thm:hos-stationary-phase the main term is $e^{-i\lambda} \, e^{i\pi(n-1)/4} \, (\frac{2\pi}{\lambda})^{(n-1)/2}$ with $\lambda = 2\pi|\xi|$. The point $-e_n$ gives the complex conjugate, and the rest of the sphere gives $O(\lambda^{-N})$ by part 2 of the last theorem. So
 $$ \hat\sigma(\xi) = 2 \, |\xi|^{-(n-1)/2} \cos\big( 2\pi|\xi| - \tfrac{\pi(n-1)}{4} \big) + O\big( |\xi|^{-(n+1)/2} \big) \qquad (|\xi| \ge 1) . $$ {#eq:hos-sphere}
 
 ::: figure fig:hos-sphere {fig=n13-hos-sphere width=0.95}
