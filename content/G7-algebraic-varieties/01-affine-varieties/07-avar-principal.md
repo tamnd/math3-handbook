@@ -17,7 +17,7 @@ $$ X_f = \{ (p, s) \in X \times \mathbb{A}^1 : s\,f(p) = 1 \} \subseteq \mathbb{
 The real points of the hyperbola $xs = 1$ above the line. Each point $x \neq 0$ of the line has exactly one point of the curve above or below it, at the height $s = 1/x$. No point of the curve lies over $0$.
 :::
 
-::: proposition prop:avar-principal (A principal open set is an affine variety)
+::: proposition prop:avar-principal (A principal open set is an affine variety) {lean="none: Mathlib has no affine variety X_f in k^(n + 1) for a principal open set, nor the isomorphism of its coordinate ring with the localization"}
 Let $X$ be an affine variety and $f \in k[X]$. The set $X_f$ is an affine variety, and the projection $\pi : X_f \to X$, $(p, s) \mapsto p$, is a homeomorphism from $X_f$ onto $D(f)$. The coordinate ring $k[X_f]$ is isomorphic to the localization $k[X]_f$.
 :::
 

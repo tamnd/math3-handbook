@@ -12,7 +12,7 @@ Let $X \subsetneq \mathbb{P}^n$ be an irreducible projective variety. The **dual
 
 The bad hyperplanes in the proof of @thm:tspc-bertini are the points of $X^*$. For a conic we can find $X^*$ with a matrix. In characteristic not $2$, write the quadratic form as $v^{\mathsf{T}}Av$ with a symmetric matrix $A$. The derivatives of the form at $v$ are the entries of $2Av$. If they are $0$, then $v^{\mathsf{T}}Av = 0$ too. So the form is smooth exactly when $A$ is invertible, and then the conic is irreducible (@thm:pvar-quadrics).
 
-::: proposition prop:tspc-dual-conic (The dual of a conic)
+::: proposition prop:tspc-dual-conic (The dual of a conic) {lean="none: the dual of a conic needs the tangent lines of a conic and the closure in the dual plane, a computation with Projectivization that Mathlib does not give as a short proof"}
 Let $\operatorname{char} k \ne 2$, and let $C = \{ [v] \in \mathbb{P}^2 : v^{\mathsf{T}}Av = 0 \}$ with an invertible symmetric matrix $A$. Then
 $$ C^* = \{ [w] \in \check{\mathbb{P}}^2 : w^{\mathsf{T}}A^{-1}w = 0 \} , $$
 and $C^{**} = C$.
@@ -74,7 +74,7 @@ Let $\varphi : \mathbb{A}^2 \to \mathbb{A}^1$, $\varphi(x, y) = y^2 - x^3$. The 
 So in the characteristics $2$ and $3$ every fibre is singular, although the plane is smooth.
 :::
 
-::: lemma lem:tspc-generic-surjective (Surjective at a general point)
+::: lemma lem:tspc-generic-surjective (Surjective at a general point) {lean="none: Mathlib has no separable function fields of varieties and no differentials of morphisms of varieties, so this lemma has no statement there"}
 Let $\operatorname{char} k = 0$, and let $\varphi : X \to Y$ be a dominant morphism of irreducible quasi-projective varieties. There is a nonempty open set of smooth points $p$ of $X$ such that $\varphi(p)$ is a smooth point of $Y$ and $d_p\varphi$ is surjective.
 :::
 
@@ -86,7 +86,7 @@ The points $p \in X$ with $e_j(p) \ne 0$ for all $j$ form a nonempty open set. L
 
 Characteristic $0$ enters in one place: the derivative $\partial P_j/\partial U$ is not $0$. For the Frobenius map $x \mapsto t = x^p$ the relation is $P(T, U) = U^p - T$, and $\partial P/\partial U = 0$.
 
-::: theorem thm:tspc-generic-smooth (Generic smoothness)
+::: theorem thm:tspc-generic-smooth (Generic smoothness) {lean="none: Mathlib has no morphisms of varieties with differentials and no theorem on the dimension of fibres, so generic smoothness has no statement there"}
 Let $\operatorname{char} k = 0$. Let $\varphi : X \to Y$ be a dominant morphism of irreducible quasi-projective varieties, with $X$ smooth, $r = \dim X$ and $s = \dim Y$. There is a nonempty open set $V \subseteq Y$ of smooth points of $Y$ such that for every $q \in V$ the fibre $\varphi^{-1}(q)$ is nonempty and smooth, of pure dimension $r - s$. At each point $p$ of such a fibre $d_p\varphi$ is surjective, with the kernel $T_p\varphi^{-1}(q)$.
 :::
 

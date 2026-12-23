@@ -76,7 +76,7 @@ Let $Z \neq V(f)$ be a closed subset of an irreducible curve $V(f)$. There is a 
 
 A7 attached to every ring $A$ the space $\operatorname{Spec} A$ of its prime ideals. Its closed points are the maximal ideals (A7, @sec:prsp-correspondence). So for $A = k[X]$ the closed points are the points of $X$. The topologies match too.
 
-::: proposition prop:avar-closed-points (A variety as the closed points of a spectrum)
+::: proposition prop:avar-closed-points (A variety as the closed points of a spectrum) {lean="none: Mathlib has the closed points of PrimeSpectrum, but not the homeomorphism from an affine variety as a set of points onto them"}
 Let $X$ be an affine variety. The map $\mu : X \to \operatorname{Spec} k[X]$, $p \mapsto \mathfrak{m}_p$, is a homeomorphism from $X$ onto the subspace of the closed points of $\operatorname{Spec} k[X]$. The map $Z \mapsto \mu^{-1}(Z)$ is a bijection from the closed subsets of $\operatorname{Spec} k[X]$ to the closed subsets of $X$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Các siêu mặt là đủ"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/07-vdim-hypersurface-model.md
-source_hash: "1c13d5e2"
+source_hash: "57a50f87"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Vậy không mất thông tin nào: đường cong không gian đẳng cấu v�
 
 Chứng minh dùng định lý phần tử nguyên thủy, và định lý này cần một mở rộng tách được. Đây là một ví dụ về điều có thể hỏng khi đặc số là $p$. Lấy đường thẳng có trường hàm $k(y)$, và cho $x = y^p$. Khi đó $x$ là một cơ sở siêu việt của $k(y)$ trên $k$, nhưng $k(y)$ không tách được trên $k(x)$. Cách chọn khác là $y$ thì tốt. Luôn có một cách chọn tốt.
 
-::: lemma lem:vdim-separating (Một cơ sở siêu việt tách)
+::: lemma lem:vdim-separating (Một cơ sở siêu việt tách) {lean="none: Mathlib has separable extensions and transcendence bases, but not a separating transcendence basis chosen among the generators over a perfect field"}
 Cho $k$ là một trường hoàn chỉnh và $K = k(a_1, \dots, a_m)$ là một trường mở rộng hữu hạn sinh. Khi đó một số phần tử trong các $a_i$ lập thành một cơ sở siêu việt của $K$ trên $k$ sao cho $K$ là một mở rộng tách được hữu hạn của trường mà chúng sinh ra trên $k$.
 :::
 
@@ -32,7 +32,7 @@ Cho $\partial G/\partial T_i \ne 0$, và cho $L$ là trường sinh trên $k$ b�
 
 Một trường đóng đại số là hoàn chỉnh (A5, @def:sepn-perfect), nên bổ đề đúng với $k$ của ta.
 
-::: theorem thm:vdim-hypersurface-model (Mọi đa tạp song hữu tỉ với một siêu mặt)
+::: theorem thm:vdim-hypersurface-model (Mọi đa tạp song hữu tỉ với một siêu mặt) {lean="none: Mathlib has no birational equivalence of varieties and no primitive element theorem combined with a separating transcendence basis"}
 Cho $X$ là một đa tạp tựa xạ ảnh bất khả quy có số chiều $r$. Khi đó $X$ song hữu tỉ với một siêu mặt bất khả quy trong $\mathbb{A}^{r + 1}$, và với một siêu mặt bất khả quy trong $\mathbb{P}^{r + 1}$.
 :::
 

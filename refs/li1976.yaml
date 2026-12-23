@@ -1,0 +1,11 @@
+key: li1976
+type: article
+authors: [Tien-Yien Li]
+title: "Finite approximation for the Frobenius-Perron operator. A solution to Ulam's conjecture"
+journal: Journal of Approximation Theory
+volume: 17
+year: 1976
+pages: 177-186
+doi: 10.1016/0021-9045(76)90037-X
+open: false
+note: Proves that Ulam's method converges for a class of piecewise smooth expanding maps of the interval.
