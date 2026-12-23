@@ -23,7 +23,7 @@ For $N \ge 2$ take $\lambda = \sqrt{2\log N}/\sigma$. For $N = 1$ let $\lambda \
 The hypothesis holds for Gaussian variables with mean 0 and variances of at most $\sigma^2$. By @thm:sgv-equivalence it holds with $\sigma^2 = 2K^2$ for variables with mean 0 and $\lVert X_i \rVert_{\psi_2} \le K$. The union bound controls the tail in the same way: for $t \ge 0$
 $$ \mathbb{P}\Big(\max_{i \le N} X_i \ge \sigma\sqrt{2\log N} + t\Big) \le N\exp\Big(-\frac{(\sigma\sqrt{2\log N} + t)^2}{2\sigma^2}\Big) \le e^{-t^2/(2\sigma^2)} . $$ {#eq:sgv-maximum-tail}
 
-For independent Gaussian variables the bound is the truth.
+For independent Gaussian variables the constant is right.
 
 ::: proposition prop:sgv-gaussian-maximum (Independent Gaussian variables) {lean="none: not in Mathlib"}
 Let $g_1, g_2, \ldots$ be independent standard Gaussian variables. Then $\mathbb{E}[\max_{i \le N} g_i]/\sqrt{2\log N}$ tends to 1 as $N \to \infty$.

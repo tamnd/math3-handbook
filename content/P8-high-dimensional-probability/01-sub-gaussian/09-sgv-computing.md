@@ -6,7 +6,7 @@ For sums of coins we can compute the exact tail and compare. The package `exampl
 
 ## Tails in logarithms
 
-The probability of 600 heads is $\binom{1000}{600}\,2^{-1000}$. The binomial coefficient is about $10^{290}$, close to the largest floating-point number, and for 2,000 tosses it overflows. So the program computes the logarithm of each term with the logarithm of the gamma function. To add the terms, it takes out the largest one:
+The probability of 600 heads is $\binom{1000}{600}\,2^{-1000}$. The binomial coefficient is about $10^{290}$, close to the largest floating-point number, and for 2,000 tosses it overflows. So the program computes the logarithm of each term. To add the terms, it takes out the largest one:
 $$ \log\sum_j e^{l_j} = L + \log\sum_j e^{l_j - L} , \qquad L = \max_j l_j . $$ {#eq:sgv-logsumexp}
 Then each term of the sum is at most 1, and one is equal to 1.
 
@@ -108,7 +108,7 @@ func orlicz(x, p []float64, e func(float64) float64) float64 {
 ```
 :::
 
-For small $s$ the exponential overflows to infinity. This does no harm, because infinity is larger than 2. For the three-point law the result agrees with @eq:sgv-three-points. A law with a density can be replaced by a law on many points: 2,000 points give the norm $0.7727$ of the uniform law on $[-1, 1]$.
+For small $s$ the exponential overflows to infinity. This does no harm: infinity is larger than 2. For the three-point law the result agrees with @eq:sgv-three-points. A law with a density can be replaced by a law on many points: 2,000 points give the norm $0.7727$ of the uniform law on $[-1, 1]$.
 
 ::: check chk:sgv-computing
 1. Why does the program not compute $1 - \mathbb{P}(H \le 599)$ with floating-point numbers?
