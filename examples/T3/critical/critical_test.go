@@ -62,11 +62,8 @@ func TestGram(t *testing.T) {
 	for n, want := range map[int]float64{-1: 9.6669, 0: 17.8456, 1: 23.1703, 2: 27.6702, 3: 31.7180, 125: 280.8025, 126: 282.4547, 127: 284.1044, 134: 295.5839} {
 		near(t, "g_n", Gram(n), want, 1e-4)
 	}
-	for n := -1; n <= 5; n++ {
-		t.Logf("g %d %.4f Z %.4f", n, Gram(n), zeta.HardyZ(Gram(n)))
-	}
-	for n := 124; n <= 128; n++ {
-		t.Logf("g %d %.4f Z %.4f", n, Gram(n), zeta.HardyZ(Gram(n)))
+	for n, want := range map[int]float64{0: 2.3402, 1: -1.4574, 2: 2.8451, 3: -0.9253, 125: -7.0032, 126: -0.0276, 127: -1.4283, 128: 1.9804} {
+		near(t, "Z(g_n)", zeta.HardyZ(Gram(n)), want, 1e-4)
 	}
 	all := []int{126, 134, 195, 211, 232, 254, 288, 367, 377, 379, 397, 400, 461, 507, 518, 529, 567, 578, 595, 618, 626, 637}
 	last, want := int(pick(134, 647)), all[:2]
@@ -167,18 +164,23 @@ func TestMertens(t *testing.T) {
 	must(t, "place", at, 926265)
 	near(t, "largest quotient", r, 0.4722, 1e-4)
 	v, l := MertensTable([]int{10, 100, 1000, 10000, 100000, 1000000})
-	t.Log(v, l)
+	if !same(v, []int{-1, 1, 2, -23, -48, 212}) || !same(l, []int{2, 4, 12, 43, 132, 368}) {
+		t.Error("wrong table of M", v, l)
+	}
 }
 
 func TestIntervalPrimes(t *testing.T) {
 	primes := arith.Primes(20000)
-	for _, x := range []int{1e6, 1e8} {
-		for _, theta := range []float64{0.5, 0.525, 17.0 / 30, 7.0 / 12, 0.75} {
-			h := int(math.Pow(float64(x), theta) + 1e-6)
-			n := IntervalPrimes(x, h, primes)
-			q := float64(n) * math.Log(float64(x)) / float64(h)
-			t.Logf("%d %.4f %d %d %.4f", x, theta, h, n, q)
-		}
+	x := 100000000
+	for _, r := range []struct {
+		theta    float64
+		h, count int
+		quotient float64
+	}{{0.5, 10000, 551, 1.0150}, {0.525, 15848, 863, 1.0031}, {17.0 / 30, 34145, 1854, 1.0002}, {7.0 / 12, 46415, 2531, 1.0045}, {0.75, 1000000, 54208, 0.9985}} {
+		h := int(math.Pow(float64(x), r.theta) + 1e-6)
+		must(t, "length", h, r.h)
+		must(t, "primes in the interval", IntervalPrimes(x, h, primes), r.count)
+		near(t, "quotient", float64(r.count)*math.Log(float64(x))/float64(h), r.quotient, 1e-4)
 	}
 	p, gap, at := arith.Primes(1e6), 0, 0
 	for i := 1; i < len(p); i++ {
