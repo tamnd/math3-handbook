@@ -12,7 +12,7 @@ and the elements of $V_4$ are the 16 subsets of $V_3$, the dots of @fig:absm-ope
 
 *Extensionality is true in $V_4$.* Let two of the 16 sets have the same elements in $V_4$. Each element of an element of $V_4$ is in $V_4$ too. So the two sets have the same elements, and they are equal. A person in $V_4$ can tell the 16 sets apart by looking at their elements.
 
-*Foundation is true in $V_4$.* Each nonempty set among the 16 has an element that is disjoint from it, and this element is in $V_4$.
+*Foundation is true in $V_4$.* Each nonempty set among the 16 has an element that is disjoint from it.
 
 *Pairing is false in $V_4$.* The axiom asks for a set $c$ with $a \in c$ and $b \in c$, for any two sets $a$ and $b$. Let us count. There are $16 \cdot 15 / 2 = 120$ pairs $\{a, b\}$ with $a \ne b$, and 16 sets $\{a, a\} = \{a\}$. This makes 136 sets. Which of them are elements of $V_4$? The set $\{a, b\}$ is an element of $V_4$ exactly when $a$ and $b$ are in $V_3$. Since $V_3$ has 4 elements, there are $6 + 4 = 10$ such sets. The other 126 pairs are outside. A person in $V_4$ sees the sets $V_3$ and $\{V_2\}$ and finds no set that contains both.
 
@@ -32,4 +32,4 @@ But $M$ is countable. So it contains only countably many real numbers, and from 
 
 What else does $M$ not know? At least one real number is missing in $M$, since we can apply Cantor's diagonal to our list. The set that $M$ calls "the set of all subsets of $\omega$" is not the true one, and the ordinal that $M$ calls $\omega_1$ is countable. But $M$ is not wrong about everything. It has the correct number $\omega$, the correct sum of two ordinals, and the correct answer to the question if a given relation is a well-order.
 
-This chapter finds the line between the two kinds of notions. In Chapters 4 to 6 we add a new real number to such a set $M$ and get a larger model $M[G]$. Then we must know at each step which statements about the elements of $M$ stay true.
+This chapter finds the line between the two kinds of notions. In Chapters 4 to 6 we add a new real number to such a set $M$ and get a larger model $M[G]$.

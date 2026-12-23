@@ -2,7 +2,7 @@
 title: The well-founded sets
 ---
 
-Here is a first full use of the method of Section 1.2. We show that the axiom of foundation cannot lead to a contradiction, if the other axioms do not. In this section we work in ZF without the axiom of foundation. Choice is not used unless we say so.
+We now use the method of Section 1.2 to show that the axiom of foundation cannot lead to a contradiction, if the other axioms do not. In this section we work in ZF without the axiom of foundation. Choice is not used unless we say so.
 
 ## Sets outside the stages
 
@@ -68,9 +68,7 @@ If ZF without the axiom of foundation is consistent, then ZF is consistent. If Z
 Apply @thm:absm-relative-consistency. For the first claim, $S$ is ZF, $T$ is ZF without foundation, and $N$ is $\mathrm{WF}$. $T$ proves that $\mathrm{WF}$ is not empty, since $\emptyset \in V_1$. By @thm:absm-wf, $T$ proves each axiom of $S$ in $\mathrm{WF}$. The second claim is the same with choice added to both theories.
 :::
 
-The proof is a model for Chapters 2 and 3. There the class $\mathbf{L}$ takes the place of $\mathrm{WF}$, and the axiom of choice and GCH take the place of foundation.
-
-From the next section on we assume foundation again, as F3 does, and then $\mathbf{V} = \mathrm{WF}$.
+In Chapters 2 and 3 the class $\mathbf{L}$ takes the place of $\mathrm{WF}$. From the next section on we assume foundation again, as F3 does, and then $\mathbf{V} = \mathrm{WF}$.
 
 ::: check chk:absm-well-founded-sets
 1. Let $a = \{b\}$ and $b = \{a\}$ with $a \ne b$. Which of the sets $a$, $\{a, 1\}$, $\emptyset$ and $a \cap b$ are in $\mathrm{WF}$?

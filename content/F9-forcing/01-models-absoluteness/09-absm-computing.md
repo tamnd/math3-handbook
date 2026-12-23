@@ -11,7 +11,7 @@ $$ c(0) = 0, \quad c(1) = 2^0 = 1, \quad c(\{1\}) = 2^1 = 2, \quad c(2) = 2^0 + 
 and the codes 0 to 15 are the 16 elements of $V_4$. So $V_4$ has the code $2^{16} - 1 = 65535$. @fig:absm-codes shows the relation $\in$ on these codes. For example, $13 = 8 + 4 + 1$, so the set with code 13 has the elements with the codes 0, 2 and 3. This is $\{0, \{1\}, 2\}$.
 
 ::: figure fig:absm-codes {fig=f9-absm-codes width=0.95}
-The 16 elements of $V_4$ by their codes, in rows by rank. An arrow goes from $m$ to $n$ if the set with code $m$ is an element of the set with code $n$. There are 32 arrows, and each goes to a higher row.
+The 16 elements of $V_4$ by their codes, in rows by rank. An arrow goes from $m$ to $n$ if the set with code $m$ is an element of the set with code $n$. There are 32 arrows, and each goes to a higher row. The three arrows into 13 are in colour.
 :::
 
 A set $M$ of codes is transitive if with each point $M$ contains all the points from which an arrow goes to it. $M$ is itself given by a number, and the bits of this number are the elements of $M$. The program goes through all numbers below $2^{16}$.
@@ -73,10 +73,7 @@ The line for `ExistsIn` shows @thm:absm-delta-zero at work. If `m` is transitive
 ::: example ex:absm-evaluate (Which of the 16 sets are ordered pairs?)
 We evaluate "$z$ is an ordered pair" for each of the 16 elements of $V_4$. The answer is true for the codes 2, 4, 10 and 12. They are
 $$ (0, 0) = \{1\}, \quad (1, 1) = \{\{1\}\}, \quad (0, 1) = \{1, 2\}, \quad (1, 0) = \{\{1\}, 2\} . $$
-The program does the evaluation twice, in $V_4$ and in the least transitive set that contains $z$, and gets the same answers. The bounded formula of @prop:absm-basic-notions looks at 1251 atomic formulas in the 16 cases together. The formula $\exists x\, \exists y\ (z = (x, y))$, in which $x$ and $y$ run over all of $V_4$, looks at 8850. In a larger transitive set the first number stays the same, and the second one grows.
-
-The formula "$x$ is a natural number" is true for the codes 0, 1, 3 and 11, the numbers 0, 1, 2 and 3.
-:::
+The program does the evaluation twice, in $V_4$ and in the least transitive set that contains $z$, and gets the same answers. The bounded formula of @prop:absm-basic-notions looks at 1251 atomic formulas in the 16 cases together. The formula $\exists x\, \exists y\ (z = (x, y))$, in which $x$ and $y$ run over all of $V_4$, looks at 8850.:::
 
 ## The axioms in finite sets
 
@@ -113,7 +110,7 @@ The table shows the other axioms for the nonempty transitive subsets of $V_3$, a
 
 In $\{0, 1, 2\}$ separation is false, since the subset $\{1\}$ of $2$ is missing. Choice is true there: the only set of nonempty sets in this $M$ is $0$, which has the empty choice function. In $\{0, 1, \{1\}\}$ choice is false: the family $\{1\}$ needs the choice function $\{(1, 0)\}$. Of the 4130 nonempty transitive subsets of $V_4$, separation is true in 91, and union in 4126.
 
-No finite set is a model of pairing. So the program will never find a model of the axioms that forcing needs. But it shows on small sets how truth depends on the world in which the quantifiers live.
+No finite set is a model of pairing, so the program will never find a model that forcing needs.
 
 ::: check chk:absm-computing
 1. Which set has the code 9? Is it transitive?

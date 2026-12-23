@@ -123,7 +123,7 @@ Books on forcing start their proofs with the words "Let $M$ be a countable trans
 
 > We fix a finite list $\Lambda$ of axioms of ZFC. It contains the axioms that the argument uses in $M$, and it is long enough. Let $M$ be a countable transitive model of $\Lambda$. Such an $M$ exists by @thm:absm-ctm.
 
-Each argument is a finite text, so it uses finitely many axioms in $M$, and its proof shows which ones. We do not print the list.
+Each argument is a finite text, so it uses finitely many axioms in $M$. We do not print the list.
 
 This is enough to prove that $\neg$CH is consistent with ZFC. Here is the plan, which Section 5.8 carries out. Suppose that ZFC with $\neg$CH is inconsistent. The proof of a contradiction uses only finitely many axioms $\sigma_1, \dots, \sigma_k$ of ZFC, and $\neg$CH. The theory of forcing gives, for these $\sigma_i$, a finite list $\Lambda$ and a proof in ZFC of this statement: each countable transitive model $M$ of $\Lambda$ has an extension $M[G]$ in which $\sigma_1, \dots, \sigma_k$ and $\neg$CH are true. By @thm:absm-ctm, ZFC proves that there is such an $M$. So ZFC proves that there is a set in which $\sigma_1, \dots, \sigma_k, \neg$CH are all true. But no set is a model of sentences that lead to a contradiction. So ZFC is inconsistent.
 

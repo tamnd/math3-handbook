@@ -53,7 +53,7 @@ Let $C$ be a club in $\omega_1$, and let $X \preccurlyeq H(\omega_2)$ be countab
 If $X$ contains countably many clubs, then $\delta_X$ is in all of them, so their intersection is not empty.
 :::
 
-The set $H(\theta)$ must contain the objects of the proof and be right about them. A text often says "let $\theta$ be large enough". It means that all sets of the proof, and their power sets as far as the proof uses them, are in $H(\theta)$.
+A text often says "let $\theta$ be large enough". It means that all sets of the proof, and their power sets as far as the proof uses them, are in $H(\theta)$.
 
 ::: check chk:absm-elementary-submodels
 1. Let $X \preccurlyeq H(\omega_2)$ be countable. Is $\delta_X \in X$? Is $\mathcal{P}(\omega) \in X$?

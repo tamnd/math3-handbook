@@ -33,7 +33,7 @@ $$ \exists y\, \Bigl( y \in M \wedge \forall z\, \bigl( z \in M \to ( z \in y \l
 1. The least domain is $\{x\} \cup \operatorname{TC}(x) = \{0, 1, \{1\}, \{\{1\}\}, x\}$. The approximation is
 $$ \{(0, 0), \ (1, 1), \ (\{1\}, 2), \ (\{\{1\}\}, 3), \ (x, 4)\} . $$
 2. The sum of ordinals is an absolute function by @prop:absm-recursive-notions, and by @def:absm-absolute its values at elements of $M$ are in $M$. As $\omega \in M$, also $\omega + \omega \in M$.
-3. The proof wants a function $\rho \in M$ with $\rho(y) < \rho(x)$ whenever $y \mathrel{R} x$. There is no such function, in $M$ or outside, since $\rho(0) > \rho(2) > \rho(4) > \cdots$ would be a decreasing sequence of ordinals. The step that fails is the recursion inside $M$. Its proof takes the set $X$ of all points that no approximation reaches, and $M$ has not enough separation to form it: this $X$ is the set of the even numbers.
+3. The proof wants a function $\rho \in M$ with $\rho(y) < \rho(x)$ whenever $y \mathrel{R} x$. There is no such function, in $M$ or outside, since $\rho(0) > \rho(2) > \rho(4) > \cdots$ would be a decreasing sequence of ordinals. The step that fails is the recursion inside $M$. Its proof builds approximations and cuts out the set $X$ of the points that no approximation reaches. In $\mathbf{V}$ this $X$ is the set of the even numbers. $M$ has neither this set nor the approximations, so the proof cannot be carried out in $M$.
 :::
 
 ::: answer chk:absm-well-founded-sets

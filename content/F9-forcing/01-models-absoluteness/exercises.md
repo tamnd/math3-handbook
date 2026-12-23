@@ -65,11 +65,11 @@ Let $M$ be a transitive set, and let $\alpha$ be the least ordinal that is not i
 :::
 
 ::: exercise exr:absm-compute {level=2 compute=true}
-A nonempty transitive subset of $V_4$ with at most 6 elements is a small model. Write a program that lists these sets and tests the nine axioms in each of them, or use the package `examples/F9/models`. How many sets are there of each size? In how many is each axiom true? Which of them satisfy the most axioms?
+A nonempty transitive subset of $V_4$ with at most 6 elements is a small model. List these sets with a program, or use the package `examples/F9/models`. How many are there of each size? In how many is each axiom true? Which of them satisfy the most axioms?
 :::
 
 ::: exercise exr:absm-lean {level=2 lean=true}
-Mathlib defines the ordered pair by `ZFSet.pair x y = {{x}, {x, y}}` and has the ranks `ZFSet.rank_singleton` and `ZFSet.rank_pair` of the sets $\{x\}$ and $\{x, y\}$. Prove in Lean that the rank of `ZFSet.pair x y` is $\max(\operatorname{rank}(x), \operatorname{rank}(y)) + 2$.
+Mathlib defines the ordered pair by `ZFSet.pair x y = {{x}, {x, y}}`. The lemmas `ZFSet.rank_singleton` and `ZFSet.rank_pair` give the ranks of $\{x\}$ and $\{x, y\}$. Prove in Lean that the rank of `ZFSet.pair x y` is $\max(\operatorname{rank}(x), \operatorname{rank}(y)) + 2$.
 :::
 
 ::: exercise exr:absm-wrong-numbers {level=3}

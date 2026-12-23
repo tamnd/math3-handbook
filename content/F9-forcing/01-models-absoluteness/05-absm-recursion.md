@@ -84,7 +84,7 @@ Let $M$ be a transitive class in which the axioms of ZF without the power set ax
 ::: proof
 Let $R$ be well-founded on $A$. The statement is $\Pi_1$, so it goes down to $M$ by @cor:absm-sigma-one.
 
-Now let the statement be true in $M$. We use part 1 of @thm:absm-recursion in $M$, for the set $A$, the relation $R$ and the function $G(x, s) = \bigcup \{\beta \cup \{\beta\} : \beta \in \operatorname{ran} s\}$. It gives a function $\rho \in M$ from $A$ into the ordinals of $M$ such that $\rho(y) < \rho(x)$ whenever $y \mathrel{R} x$. That $\rho$ is a set in $M$ follows from replacement in $M$. "Function", "ordinal" and "$<$" are absolute, so $\rho$ has the same properties in $\mathbf{V}$. Let $X \subseteq A$ be a nonempty set, in $M$ or not. The ordinals $\rho(x)$ with $x \in X$ have a least one, $\rho(m)$. Then no $y \in X$ has $y \mathrel{R} m$, so $m$ is $R$-minimal in $X$.
+Now let the statement be true in $M$. We use part 1 of @thm:absm-recursion in $M$, for the set $A$, the relation $R$ and the function $G(x, s) = \bigcup \{\beta \cup \{\beta\} : \beta \in \operatorname{ran} s\}$. It gives a function $\rho \in M$ from $A$ into the ordinals of $M$ such that $\rho(y) < \rho(x)$ whenever $y \mathrel{R} x$. It is a set in $M$ by replacement. "Function", "ordinal" and "$<$" are absolute, so $\rho$ has the same properties in $\mathbf{V}$. Let $X \subseteq A$ be a nonempty set, in $M$ or not. The ordinals $\rho(x)$ with $x \in X$ have a least one, $\rho(m)$. Then no $y \in X$ has $y \mathrel{R} m$, so $m$ is $R$-minimal in $X$.
 :::
 
 The function $\rho$ is a witness for a statement about all subsets of $A$, also about those that $M$ does not have. So "$R$ is well-founded" is $\Delta_1$ in ZF: it is equivalent to "there is a function from $A$ into an ordinal that is increasing along $R$".
@@ -94,8 +94,6 @@ Let $R = \{(2n + 2, 2n) : n \in \omega\}$ on $\omega$. The set of the even numbe
 
 Let $M$ be the least transitive set that contains $\omega$ and $R$. The only infinite subset of $\omega$ in $M$ is $\omega$ itself, and $1$ is $R$-minimal in it. In a nonempty finite set the largest element is $R$-minimal. So "$R$ is well-founded on $\omega$" is true in $M$. The model $M$ does not have the set of the even numbers. Separation fails in $M$, and so does the recursion that would give $\rho$.
 :::
-
-The proposition returns in Chapter 11, where well-founded trees carry statements on real numbers from one model to another.
 
 ::: check chk:absm-recursion
 1. For the recursion of the rank, write the approximation with the least domain that has $x = \{1, \{\{1\}\}\}$ in it.
