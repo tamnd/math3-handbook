@@ -12,7 +12,7 @@ with the graph norm equivalent to the norm of $H^2(U)$ by @eq:edq-global. The sa
 
 N11 proves @lem:qfrm-compact-embedding as the Rellich-Kondrachov theorem (@thm:esm-rellich-kondrachov), on Lipschitz domains also for $H^1(U)$. It treats the Neumann and Robin problems with the forms of @sec:qfrm-extensions (@thm:ewk-neumann, @prop:ewk-robin) and bounds the error of finite elements (@thm:ewk-fem).
 
-N11 Chapter 8 continues @thm:qfrm-dirichlet-compact. @thm:eei-spectrum gives the min-max formula. Part 3 of @cor:eei-monotone, stated for every $\lambda_k$ on bounded sets, contains the inequality of @prop:qfrm-domain-inclusion for bounded sets, and on a bounded connected domain with smooth boundary @thm:eei-principal makes the first eigenvalue simple with a positive eigenfunction. By the inequality of Faber and Krahn (@eq:eei-faber-krahn), the L-shape, with area $3$, has $\lambda_1 \ge 18.168 / 3 = 6.056$.
+N11 Chapter 8 continues @thm:qfrm-dirichlet-compact. @thm:eei-spectrum gives the min-max formula. Part 3 of @cor:eei-monotone, stated for every $\lambda_k$ on bounded sets, contains the inequality of @prop:qfrm-domain-inclusion for bounded sets. On a bounded connected domain with smooth boundary, @thm:eei-principal makes the first eigenvalue simple with a positive eigenfunction. By the inequality of Faber and Krahn (@eq:eei-faber-krahn), the L-shape, with area $3$, has $\lambda_1 \ge 18.168 / 3 = 6.056$.
 
 ::: check chk:qfrm-link-n11
 1. Show that extension by $0$ maps $H_0^1(U)$ of N11 isometrically onto $Q_U$.
