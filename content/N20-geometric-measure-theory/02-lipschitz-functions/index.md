@@ -12,7 +12,7 @@ This is the theorem of Rademacher. It makes Lipschitz maps the right maps for ge
 
 What is known about the null set that is left? On the line every null set lies in the bad set of some Lipschitz function. In the plane this is false for real functions.
 
-Three more theorems turn Lipschitz maps into tools. A Lipschitz map on a subset extends with the same constant. It is equal to a map of class $C^1$ outside a set of small measure. And it falls into countably many pieces that are linear up to a factor $t > 1$ of your choice.
+Three more theorems turn Lipschitz maps into tools. A Lipschitz map on a subset extends with the same constant. It is equal to a map of class $C^1$ outside a set of small measure. And where its derivative is injective, it falls into countably many pieces that are linear up to a factor $t > 1$ of your choice.
 
 ## Goals
 
@@ -23,11 +23,11 @@ After this chapter you can:
 - prove Rademacher's theorem in two ways, and Stepanov's theorem from it;
 - extend a function of class $C^1$ from a closed set with the cubes of Whitney;
 - replace a Lipschitz map by a map of class $C^1$ outside a set of small measure;
-- cut a Lipschitz map into pieces that are linear up to a factor $t$;
+- cut a Lipschitz map with an injective derivative into pieces that are linear up to a factor $t$;
 - say what is known about the null set of Rademacher's theorem.
 
 ## Prerequisites
 
-From N9: Rademacher's theorem for real functions on $\mathbb{R}^m$ (@prop:phj-rademacher). From N11: weak derivatives (@def:esb-weak-derivative) and Morrey's inequality (@thm:esm-morrey). From N6: the regularity of Borel measures (@thm:rmk-regular), Egorov's theorem (@thm:mfn-egorov), Vitali's covering lemma (@thm:ldiff-vitali-lemma), Lebesgue points (@thm:ldiff-lebesgue-differentiation), points of density (@thm:ldiff-density) and the fundamental theorem of calculus (@thm:ldiff-ftc). From A2: the square root of a positive operator (@thm:spec-square-root).
+From N9: Rademacher's theorem for real functions on $\mathbb{R}^m$ (@prop:phj-rademacher). From N11: weak derivatives (@def:esb-weak-derivative) and Morrey's inequality (@thm:esm-morrey). From N6: the regularity of Borel measures (@thm:rmk-regular), Egorov's theorem (@thm:mfn-egorov), Vitali's covering lemma (@thm:ldiff-vitali-lemma), Lebesgue points (@thm:ldiff-lebesgue-differentiation), points of density (@thm:ldiff-density), the fundamental theorem of calculus (@thm:ldiff-ftc), dominated convergence (@thm:mct-dominated) and Tonelli's theorem (@thm:fub-tonelli). From A2: the square root of a positive operator (@thm:spec-square-root).
 
 The norm $|\cdot|$ on $\mathbb{R}^n$ and on $\mathbb{R}^N$ is the Euclidean norm, and for a matrix $|M|$ is the largest value of $|Mv|$ over the unit vectors $v$. The letter $n$ or $m$ is the dimension of the domain, and $N \ge 1$ that of the target. We write $B(x, r)$ and $\overline{B}(x, r)$ for the open and the closed ball, and $\overline{B}(x, 0) = \{x\}$. The Lebesgue measure of a set $A$ is $|A|$. For a set that is not measurable $|A|$ is the outer measure. A statement holds at almost every point of an arbitrary set $A$ if the points of $A$ where it fails form a set of measure $0$. The distance of a point $x$ from a nonempty set $F$ is $d(x, F)$.

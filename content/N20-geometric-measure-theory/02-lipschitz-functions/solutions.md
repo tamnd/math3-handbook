@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:lipf-rademacher
 1. Only at $0$. With $F = \{0\}$ it is the function $d$. Each $x \ne 0$ has the only nearest point $0$, and at $0$ the slopes are $1$ in all directions.
-2. The factor $r^{1 - n/p}$ and Morrey's inequality. For $p = n \ge 2$ the exponent is $0$, and by @ex:lipf-poles there is no such inequality.
+2. Morrey's inequality. The powers of $r$ still fit for $p = n$, but by @ex:lipf-poles there is no such inequality for $p = n \ge 2$.
 3. No. By @thm:lipf-rademacher the derivative has a norm of at most $1$. This matrix sends the unit vector $\frac{1}{\sqrt2}(1, 1)$ to $(\sqrt2, 0)$, so its norm is $\sqrt2$.
 :::
 

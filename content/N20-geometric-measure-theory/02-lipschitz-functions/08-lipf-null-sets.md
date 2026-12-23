@@ -2,7 +2,7 @@
 title: The exceptional null sets
 ---
 
-Rademacher's theorem gives a null set and says nothing about it. Is every null set possible? On the line the answer is yes. In higher dimensions it depends on the number of coordinates of the map.
+Rademacher's theorem gives a null set and says nothing about it. Does every null set lie in such a set? On the line it does. In higher dimensions it depends on the number of coordinates of the map.
 
 ## The line
 
@@ -40,7 +40,7 @@ The rest of this section states results without proof, and no later proof uses t
 
 In dimension $n \ge 2$ the first half of the picture changes. There is a set of measure $0$ in $\mathbb{R}^n$ that contains a point of differentiability of every Lipschitz function $f \colon \mathbb{R}^n \to \mathbb{R}$. This is a result of Preiss [@preiss1990]. Every null set that is a countable intersection of open sets and contains each line through two different points with rational coordinates has this property [@preisspeight2015]. So the proposition is false for real functions of two variables.
 
-Preiss and Speight show that for each $n > 1$ there is a null set in $\mathbb{R}^n$ that contains a point of differentiability of every Lipschitz map $f \colon \mathbb{R}^n \to \mathbb{R}^{n-1}$ [@preisspeight2015]. So $n - 1$ coordinates are too few. For $n$ and more coordinates they report results of other authors that go in the other direction: every null set of $\mathbb{R}^n$ is then in the bad set of some Lipschitz map. At the time of their paper this had been announced.
+Preiss and Speight show that for each $n > 1$ there is a null set in $\mathbb{R}^n$ that contains a point of differentiability of every Lipschitz map $f \colon \mathbb{R}^n \to \mathbb{R}^{n-1}$ [@preisspeight2015]. So $n - 1$ coordinates are too few. For $n$ and more coordinates they cite announced results that go in the other direction: every null set of $\mathbb{R}^n$ is then in the bad set of some Lipschitz map.
 
 The statement on measures survives in every dimension. De Philippis and Rindler prove the following [@dephilippisrindler2016, Theorem 1.14]. Let $\mu$ be a positive Radon measure on $\mathbb{R}^n$ such that every Lipschitz function $f \colon \mathbb{R}^n \to \mathbb{R}$ is differentiable at $\mu$-almost every point. Then $\mu$ is absolutely continuous with respect to Lebesgue measure.
 

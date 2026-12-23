@@ -62,7 +62,7 @@ This gives Rademacher's theorem again, and this time we use no result on Lipschi
 
 ## The limits of the method
 
-The condition $p > n$ is needed.
+For $n \ge 2$ and $p = n$ there need not be a continuous version.
 
 ::: example ex:lipf-poles (The exponent n)
 Let $n \ge 2$, and let $\varphi(x) = \log \big( 1 + \log \frac{1}{|x|} \big)$ for $0 < |x| < 1$ and $\varphi(x) = 0$ for $|x| \ge 1$. It tends to infinity at $0$. With $s = 1 + \log \frac1r$ we have $|\nabla \varphi| = \frac{1}{rs}$ for $r = |x| < 1$, and

@@ -12,10 +12,10 @@ The question on the null sets is newer. Preiss studied the points of differentia
 
 ## Where it goes
 
-Section 3.3 cuts a Lipschitz map into the pieces of @sec:lipf-linearization to prove the area formula. Section 4.2 uses @sec:lipf-lusin to cover rectifiable sets with surfaces of class $C^1$. N19 treats Whitney's theorem for derivatives of higher order.
+Section 3.3 cuts a Lipschitz map into the pieces of @sec:lipf-linearization to prove the area formula. Section 4.2 uses @sec:lipf-lusin to cover rectifiable sets with surfaces of class $C^1$.
 
 ## Other books
 
-[@evansgariepy2015] and [@federer1969] have these theorems and what follows from them for areas. [@mattila1995] uses Lipschitz maps in the geometry of sets of any dimension. [@stein1970, Chapter VI] treats extension from closed sets and from domains.
+[@federer1969] has these theorems and what follows from them for areas. [@evansgariepy2015] has those of Rademacher and Whitney and the approximation by $C^1$ maps. [@mattila1995] uses Lipschitz maps in the geometry of sets of any dimension. [@stein1970, Chapter VI] treats extension from closed sets and from domains.
 
 The library Mathlib [@mathlib2026] contains Rademacher's theorem as `LipschitzWith.ae_differentiableAt` and the extension of real functions as `LipschitzOnWith.extend_real`.

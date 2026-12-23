@@ -96,7 +96,7 @@ func shrink(a, b float64, g func(float64) float64) float64 {
 
 By @lem:lipf-balls the result satisfies $\lambda \le 1$. For @ex:lipf-triangle the program returns $p = (0.75, \, 0.4)$ and $\lambda = 0.85$, up to rounding errors. You can add many points one after the other. The constant stays the same up to the errors of the steps.
 
-In @ex:lipf-bowl the extreme values of $\frac{|v|^2 + (p \cdot v)^2}{|v|^2 + (c \cdot v)^2}$ over $v \ne 0$ are the two roots of a quadratic equation, $\det \big( I + p p^{\mathsf T} - s \, (I + c c^{\mathsf T}) \big) = 0$. The program computes them for a grid of points $p$ in each cell that contains the corners. The largest factor belongs to a corner, because the function $p \mapsto (p \cdot v)^2$ is convex.
+In @ex:lipf-bowl the extreme values of $\frac{|v|^2 + (p \cdot v)^2}{|v|^2 + (c \cdot v)^2}$ over $v \ne 0$ are the two roots of a quadratic equation, $\det \big( I + p p^{\mathsf T} - s \, (I + c c^{\mathsf T}) \big) = 0$. The program computes them for a grid of points $p$ in each cell that contains the corners. This is enough. For a fixed $v$ the largest value of $(p \cdot v)^2$ is at a corner. The smallest is at a corner or is $0$, and if $p \cdot v = 0$ the factor is at most $\sqrt{1 + |p - c|^2} \le 1.061$.
 
 ::: check chk:lipf-computing
 1. What are $F^+$ and $F^-$ for one data point?

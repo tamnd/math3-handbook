@@ -38,7 +38,7 @@ The quotient $\frac{f(x+h) - f(x)}{h}$ is a sum of terms of size at most $2^{-j}
 The function of @ex:lipf-sum with the order $0, 1, \frac12, \frac13, \frac23, \frac14, \frac34, \frac15, \dots$ of the rational numbers. (a) The sums of the first $1$, $3$ and $11$ terms; the last curve differs from $f$ by at most $2^{-11}$ on $[0, 1]$. (b) The derivative of the sum of $11$ terms jumps at each of the $11$ points, by $2 \cdot 2^{-k}$ at $q_k$.
 :::
 
-The corners of $f$ are dense, but they form a countable set. Can a Lipschitz function have more bad points? By Rademacher's theorem in @sec:lipf-rademacher the bad set has measure $0$. On the line nothing more can be said (@sec:lipf-null-sets).
+The corners of $f$ are dense, but they form a countable set. Can a Lipschitz function have more bad points? By Rademacher's theorem in @sec:lipf-rademacher the bad set has measure $0$. On the line every null set lies in such a set (@sec:lipf-null-sets).
 
 ::: check chk:lipf-opening
 1. Which linear map would be the derivative of $g$ at $0$ if it existed? Which point shows that it is not?
