@@ -11,7 +11,7 @@ title: Summary
 
 | Group | Amenable? | Reason |
 | --- | --- | --- |
-| $\mathbb{Z}^d$ | yes | cubes, share $\frac2n$ |
+| the grid $\mathbb{Z}^d$ | yes | cubes, share $\frac2n$ |
 | lamplighter group | yes | @eq:flr-lamp-folner, but not the balls |
 | free group, $\mathrm{SL}_2(\mathbb{Z})$ | no | paradoxical decomposition |
 
