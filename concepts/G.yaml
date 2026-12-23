@@ -10913,3 +10913,73 @@
   home: G12/12-lattices/05-mahl-criterion
   prerequisites: [space-of-lattices, siegel-set]
   mathlib: none
+- id: cartan-involution
+  term:
+    en: Cartan involution
+    vi: phép đối hợp Cartan
+  forms:
+    en: [Cartan involutions]
+    vi: [các phép đối hợp Cartan]
+  home: G12/11-noncompact-groups/02-ncss-involution
+  prerequisites: [killing-form]
+  mathlib: none
+- id: cartan-decomposition
+  term:
+    en: Cartan decomposition
+    vi: phân tích Cartan
+  forms:
+    en: [Cartan decompositions]
+    vi: [các phân tích Cartan]
+  home: G12/11-noncompact-groups/03-ncss-cartan
+  prerequisites: [cartan-involution]
+  mathlib: none
+- id: restricted-root
+  term:
+    en: restricted root
+    vi: nghiệm hạn chế
+  forms:
+    en: [restricted roots]
+    vi: [các nghiệm hạn chế]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [cartan-involution, root-system]
+  mathlib: none
+- id: real-rank
+  term:
+    en: real rank
+    vi: hạng thực
+  forms:
+    en: [real ranks]
+    vi: [các hạng thực]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [restricted-root]
+  mathlib: none
+- id: iwasawa-decomposition
+  term:
+    en: Iwasawa decomposition
+    vi: phân tích Iwasawa
+  forms:
+    en: [Iwasawa decompositions]
+    vi: [các phân tích Iwasawa]
+  home: G12/11-noncompact-groups/05-ncss-iwasawa
+  prerequisites: [cartan-decomposition, restricted-root]
+  mathlib: none
+- id: real-parabolic-subgroup
+  term:
+    en: standard parabolic subgroup of a semisimple Lie group
+    vi: nhóm con parabolic chuẩn của một nhóm Lie nửa đơn
+  forms:
+    en: [standard parabolic subgroups of a semisimple Lie group]
+    vi: [các nhóm con parabolic chuẩn của một nhóm Lie nửa đơn]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [iwasawa-decomposition]
+  mathlib: none
+- id: bruhat-decomposition-real
+  term:
+    en: Bruhat decomposition of a real semisimple group
+    vi: phân tích Bruhat của một nhóm nửa đơn thực
+  forms:
+    en: [Bruhat decompositions of a real semisimple group]
+    vi: [các phân tích Bruhat của một nhóm nửa đơn thực]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [real-parabolic-subgroup]
+  mathlib: none
