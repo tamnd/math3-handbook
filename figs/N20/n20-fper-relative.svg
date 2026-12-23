@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.73pt" height="154.98pt" viewBox="0 0 353.73 154.98">
 <!-- figure n20-fper-relative from figs/N20/n20-fper-relative.py, function draw; fig:fper-relative -->
-<metadata id="m3-figure">{"name": "n20-fper-relative", "source": "figs/N20/n20-fper-relative.py", "function": "draw", "labels": ["fig:fper-relative"], "sha256": "1c6a76395664e5336a21b89fc4c4d38edfd3202fc4b82f70456cda751ad23202"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fper-relative", "source": "figs/N20/n20-fper-relative.py", "function": "draw", "labels": ["fig:fper-relative"], "sha256": "1c6a76395664e5336a21b89fc4c4d38edfd3202fc4b82f70456cda751ad23202", "alt": "In (a) a disc B. A vertical chord cuts off a smaller part E on the right. Two radii to the ends of the chord make the angle 2 alpha. In (b) the graph of the quotient over alpha from 0 to 90 degrees. It rises from 0 to 0.627."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.13pt" height="127.7pt" viewBox="0 0 359.13 127.7">
 <!-- figure n20-fper-union from figs/N20/n20-fper-union.py, function draw; fig:fper-union -->
-<metadata id="m3-figure">{"name": "n20-fper-union", "source": "figs/N20/n20-fper-union.py", "function": "draw", "labels": ["fig:fper-union"], "sha256": "63ee936c2fda988363f050a09db99c44c68ecd915c356ade3f1b56bc8a29d812"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fper-union", "source": "figs/N20/n20-fper-union.py", "function": "draw", "labels": ["fig:fper-union"], "sha256": "63ee936c2fda988363f050a09db99c44c68ecd915c356ade3f1b56bc8a29d812", "alt": "In (a) a square E and a disc F overlap. A thick outer line goes around both, and a thinner dark line goes around the common part. In (b) two squares have one side in common. The thick line goes around both, and the common side is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.39pt" height="142.18pt" viewBox="0 0 351.39 142.18">
 <!-- figure n20-fper-coarea from figs/N20/n20-fper-coarea.py, function draw; fig:fper-coarea -->
-<metadata id="m3-figure">{"name": "n20-fper-coarea", "source": "figs/N20/n20-fper-coarea.py", "function": "draw", "labels": ["fig:fper-coarea"], "sha256": "c7a92e39d54071ab5d82ed52939796752490c5d7008bf8d311b45d75901031a8"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fper-coarea", "source": "figs/N20/n20-fper-coarea.py", "function": "draw", "labels": ["fig:fper-coarea"], "sha256": "c7a92e39d54071ab5d82ed52939796752490c5d7008bf8d311b45d75901031a8", "alt": "In (a) the graph of a function with three bumps over the line and four horizontal levels. On each level the parts where the function is larger are marked, with 6, 4, 4 and 2 end points. In (b) four nested regions around two centers. The two larger ones are connected, and the two smaller ones have two parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

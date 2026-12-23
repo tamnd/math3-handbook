@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.29pt" height="127.96pt" viewBox="0 0 359.29 127.96">
 <!-- figure n20-fper-opening from figs/N20/n20-fper-opening.py, function draw; fig:fper-opening -->
-<metadata id="m3-figure">{"name": "n20-fper-opening", "source": "figs/N20/n20-fper-opening.py", "function": "draw", "labels": ["fig:fper-opening"], "sha256": "804eeb1ab93ca7b2285322c6e3be0a71bdbef31315c0ef8b766b7d00786e075c"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fper-opening", "source": "figs/N20/n20-fper-opening.py", "function": "draw", "labels": ["fig:fper-opening"], "sha256": "804eeb1ab93ca7b2285322c6e3be0a71bdbef31315c0ef8b766b7d00786e075c", "alt": "Three panels. In (a) a disc with the radius 1. In (b) the union of 52 square pixels with the side 1/4 covers nearly the same disc and has a boundary with steps. In (c) the 208 pixels have the side 1/8, and the steps are smaller."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

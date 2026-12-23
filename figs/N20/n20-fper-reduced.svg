@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.02pt" height="128.13pt" viewBox="0 0 359.02 128.13">
 <!-- figure n20-fper-reduced from figs/N20/n20-fper-reduced.py, function draw; fig:fper-reduced -->
-<metadata id="m3-figure">{"name": "n20-fper-reduced", "source": "figs/N20/n20-fper-reduced.py", "function": "draw", "labels": ["fig:fper-reduced"], "sha256": "842b67eb629f153140b29cd4674bbd0cf24f8395d14613b0ea7cddcc6d60a12a"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fper-reduced", "source": "figs/N20/n20-fper-reduced.py", "function": "draw", "labels": ["fig:fper-reduced"], "sha256": "842b67eb629f153140b29cd4674bbd0cf24f8395d14613b0ea7cddcc6d60a12a", "alt": "Three panels, each with a set and a disc around a boundary point. In (a) the boundary is smooth, and the arrow of the mean normal is nearly as long as a unit normal. In (b) the set has a corner of 90 degrees, and the arrow bisects the outer angle and is shorter. In (c) the set is a thin cusp that opens to the right, and the arrow is short and points to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
