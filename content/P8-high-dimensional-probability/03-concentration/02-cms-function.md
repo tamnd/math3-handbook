@@ -21,7 +21,7 @@ The spaces of this chapter come in families, with one space for each dimension $
 
 The useful form of concentration is about functions. We write $Mf$ for a [[median|median]] of $f$ under $\mu$, so $\mu(f \le Mf) \ge \frac12$ and $\mu(f \ge Mf) \ge \frac12$.
 
-::: proposition prop:cms-equivalence (Sets and Lipschitz functions)
+::: proposition prop:cms-equivalence (Sets and Lipschitz functions) {lean="none: a new tie, planned for this chapter"}
 Let $\alpha$ be the concentration function of $(T, d, \mu)$, and let $t > 0$.
 
 1. For each $1$-Lipschitz $f : T \to \mathbb{R}$ and each median $Mf$ of $f$,
@@ -43,7 +43,7 @@ So $\alpha(t)$ is the largest value of $\mu(f \ge Mf + t)$ over the $1$-Lipschit
 
 The median fits to sets, but proofs with exponential moments give the mean. We can exchange the two and lose only a constant factor in the exponent.
 
-::: lemma lem:cms-median-mean (Median and mean)
+::: lemma lem:cms-median-mean (Median and mean) {lean="none: a new tie, planned for this chapter"}
 Let $Y$ be a random variable and let $K > 0$.
 
 1. Suppose that $\mathbb{P}(\lvert Y - m \rvert \ge t) \le 2e^{-t^2/K^2}$ for some $m \in \mathbb{R}$ and all $t \ge 0$. Then $Y$ is integrable, $\lvert \mathbb{E} Y - m \rvert \le \sqrt\pi \, K$, and $\mathbb{P}(\lvert Y - \mathbb{E} Y \rvert \ge t) \le 2e^{-t^2/(12K^2)}$ for all $t \ge 0$.

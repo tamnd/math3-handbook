@@ -122,7 +122,7 @@ Take $N = 100$ independent standard Gaussian points in $\mathbb{R}^{1000}$ and $
 
 1. Find, up to a step of $20$, the least $m$ for which at least half of the projections keep all distances. Find also the least $m$ for which nearly all of them do.
 2. Compare the result with the bound $24 \varepsilon^{-2} \log N$ of @ex:cms-million.
-3. One projection has a relative error with the standard deviation near $\sqrt{(1 - m/n)/(2m)}$. Use this and @prop:sgv-gaussian-maximum to predict the $m$ of part 1.
+3. One projection has a relative error with the standard deviation near $\sqrt{(1 - m/n)/(2m)}$. Use this and @prop:sgv-maximum to predict the $m$ of part 1.
 :::
 
 ::: exercise exr:cms-lean-direction {level=2 lean=true}
