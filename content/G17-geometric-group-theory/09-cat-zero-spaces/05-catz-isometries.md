@@ -2,7 +2,7 @@
 title: Isometries
 ---
 
-How does an isometry $g$ of a CAT(0) space move the points? A translation of the plane moves all points equally far. A rotation has one fixed point, and other points move farther the farther away they are. The function $x \mapsto d(x, gx)$ tells these cases apart.
+A translation of the plane moves all points equally far. A rotation has one fixed point, and other points move farther the farther away they are. The function $x \mapsto d(x, gx)$ tells these cases apart.
 
 ::: definition def:catz-translation-length (Translation length)
 Let $g$ be an isometry of a metric space $X$. Its **translation length** is $\ell(g) = \inf_{x \in X} d(x, gx)$, and $\operatorname{Min}(g)$ is the set of all $x$ with $d(x, gx) = \ell(g)$.
@@ -10,7 +10,7 @@ Let $g$ be an isometry of a metric space $X$. Its **translation length** is $\el
 
 If $h$ is another isometry, then $d(hx, hgh^{-1}hx) = d(x, gx)$. So
 $$ \ell(hgh^{-1}) = \ell(g) , \qquad \operatorname{Min}(hgh^{-1}) = h \operatorname{Min}(g) . $$ {#eq:catz-conjugate}
-In particular, if $h$ commutes with $g$, then $h$ maps $\operatorname{Min}(g)$ to itself. In a CAT(0) space $g$ maps geodesics to geodesics, so $x \mapsto d(x, gx)$ is convex on each geodesic by @eq:catz-convex. Hence $\operatorname{Min}(g)$ is closed and convex.
+If $h$ commutes with $g$, then $h$ maps $\operatorname{Min}(g)$ to itself. In a CAT(0) space $g$ maps geodesics to geodesics, so $x \mapsto d(x, gx)$ is convex on each geodesic by @eq:catz-convex. Hence $\operatorname{Min}(g)$ is closed and convex.
 
 ::: definition def:catz-semisimple (Semisimple isometry)
 An isometry $g$ is a **semisimple isometry** if $\operatorname{Min}(g) \neq \emptyset$. It is elliptic if it has a fixed point, and hyperbolic if it is semisimple with $\ell(g) > 0$.
@@ -42,10 +42,8 @@ Let $g$ be an isometry of a CAT(0) space $X$.
 2. Let $y \in X$ and $n \geq 1$. Then
 $$ n\, d(y, gy) \geq d(y, g^n y) \geq d(c(0), g^n c(0)) - 2d(y, c(0)) = na - 2d(y, c(0)) . $$
 Divide by $n$ and let $n \to \infty$. So $d(y, gy) \geq a$, with equality on $c$.
-3. If $g$ has a fixed point, then $g^n$ has the same one. Let $g$ be hyperbolic with the line $c$ of part 1. For $n > 0$ we have $g^n c(t) = c(t + n\ell)$, and part 2 applies to $g^n$. For $n < 0$ use the line $t \mapsto c(-t)$, and for $n = 0$ there is nothing to show.
+3. If $g$ has a fixed point, then $g^n$ has the same one. Let $g$ be hyperbolic with the line $c$ of part 1. For $n > 0$ we have $g^n c(t) = c(t + n\ell)$, and part 2 applies to $g^n$. For $n < 0$ use the line $t \mapsto c(-t)$. The case $n = 0$ is trivial.
 :::
-
-An isometry can leave a smaller space invariant. Then the translation length can be computed there.
 
 ::: lemma lem:catz-invariant (Invariant subsets)
 Let $g$ be an isometry of a CAT(0) space $X$, and let $C \subseteq X$ be convex, complete and not empty with $gC = C$. The restriction of $g$ to $C$ has the translation length $\ell(g)$. If $g$ is semisimple, then so is the restriction.
@@ -55,21 +53,15 @@ Let $g$ be an isometry of a CAT(0) space $X$, and let $C \subseteq X$ be convex,
 Let $\pi$ be the projection to $C$. The nearest point of $gC = C$ to $gx$ is $g\pi(x)$, so $\pi(gx) = g\pi(x)$. By @prop:catz-projection $d(\pi(x), g\pi(x)) \leq d(x, gx)$. So the infimum over $C$ is not larger than $\ell(g)$, and $\pi$ maps $\operatorname{Min}(g)$ to $\operatorname{Min}(g) \cap C$.
 :::
 
-For a geometric action the two cases with trouble do not occur: no infimum is missed, and $\ell(g) = 0$ only for elements of finite order.
-
 ::: proposition prop:catz-geometric (Elements in a geometric action)
-Let a group $G$ act geometrically on a CAT(0) space $X$. Then each $g \in G$ is semisimple. It has a fixed point exactly if its order is finite. So $\ell(g) > 0$ for each element $g$ of infinite order. For each $R > 0$ only finitely many numbers $\ell(g) \leq R$ occur for $g \in G$.
+Let a group $G$ act geometrically on a CAT(0) space $X$. Then each $g \in G$ is semisimple. It has a fixed point exactly if its order is finite. So $\ell(g) > 0$ for each element $g$ of infinite order.
 :::
 
 ::: proof
 Let $X = \bigcup_{h \in G} hK$ with a compact set $K$. Choose $x_n$ with $d(x_n, gx_n) \to \ell(g)$ and $h_n \in G$ with $y_n = h_n^{-1}x_n \in K$. For $g_n = h_n^{-1}gh_n$ we have $d(y_n, g_n y_n) = d(x_n, gx_n)$. So there is a ball $B$ that contains all $y_n$ and all $g_n y_n$, and only finitely many elements of $G$ occur among the $g_n$. We pass to a subsequence for which $g_n = g'$ is constant and $y_n$ converges to a point $y \in K$. Then $d(y, g'y) = \ell(g) = \ell(g')$ by @eq:catz-conjugate, so $g'$ is semisimple. Since $g$ is conjugate to $g'$, it is semisimple too.
 
 If the order of $g$ is finite, then $g$ has a fixed point by @thm:catz-fixed-point, since $X$ is complete (@lem:catz-proper). Conversely let $gx = x$. All powers $g^n$ fix $x$. They are finitely many elements, since the action is geometric. So the order of $g$ is finite.
-
-For the last claim let $\ell(g) \leq R$ and $x \in \operatorname{Min}(g)$. After a conjugation we may assume that $x \in K$. Then $x$ and $gx$ lie in a fixed ball $B$ that depends only on $K$ and $R$. So $g$ is conjugate to one of finitely many elements.
 :::
-
-The translation $z \mapsto z + 1$ belongs to the action of $SL(2, \mathbb{Z})$ on $\mathbb{H}^2$. So this action cannot be geometric, as @ex:qiso-modular shows in another way.
 
 ::: check chk:catz-isometries
 1. Find $\ell(g)$ and $\operatorname{Min}(g)$ for the rotation of the plane by $90$ degrees around $0$, and for the screw motion $g(x, y, z) = (-y, x, z + 1)$ of $E^3$.

@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-Two parts of the chapter can be computed for a given example: the link condition for a finite complex, and the centre of a finite set.
+We compute the link condition for a finite complex, and the centre of a finite set.
 
 ::: algorithm alg:catz-links (The link condition in dimension 2)
 Input: a finite list of regular polygons with side $1$, each as a word in the oriented edges of the complex. Output: the length of a shortest injective loop in the links, or $\infty$.
@@ -12,7 +12,7 @@ Input: a finite list of regular polygons with side $1$, each as a word in the or
 3. Return the smallest of these sums. The complex satisfies the link condition exactly if the result is at least $2\pi$.
 :::
 
-Step 1 gives the links of all vertices at once, as the parts of one graph. Step 2 finds for each edge the shortest injective loop that contains it. A capital letter in a word stands for an edge that is run through from its end to its start. Lengths are multiples of $\pi$.
+The graph of step 1 is the union of all links. A capital letter in a word stands for an edge that is run through from its end to its start. Lengths are multiples of $\pi$.
 
 ```go file=examples/G17/catzero/links.go region=links
 // Edge is an edge of a link. Its length is an angle, in multiples of pi.
@@ -21,9 +21,7 @@ type Edge struct {
     Length float64
 }
 
-// Links returns the edges of all links of the complex. The start of the edge a is the vertex 0, its end is the vertex
-// 1, the start of b is 2, and so on. The corner between two sides s and t of a regular polygon joins the end of s to
-// the start of t.
+// Links returns the edges of all links. The start of a is the vertex 0, its end is 1, the start of b is 2, and so on.
 func Links(polygons []string) []Edge {
     var link []Edge
     for _, w := range polygons {
@@ -43,8 +41,7 @@ func Links(polygons []string) []Edge {
     return link
 }
 
-// ShortestLoop returns the length of a shortest injective loop in the graph. It removes one edge after the other and
-// looks for a shortest way between its two ends.
+// ShortestLoop returns the length of a shortest injective loop in the graph.
 func ShortestLoop(link []Edge) float64 {
     best := math.Inf(1)
     for i, e := range link {
@@ -77,7 +74,7 @@ func ShortestLoop(link []Edge) float64 {
 | genus $2$ from three squares | $abAP$, $pBqD$, $cdCQ$ | $12$ | $6\pi$ | holds |
 | $BS(1, 2)$ as a pentagon | $taTAA$ | $5$ | $\frac{9\pi}{5}$ | fails |
 
-If the condition fails, the group can still be a CAT(0) group, since another complex may be better. For $BS(1, 2)$ no complex helps, by @prop:catz-not-groups.
+If the condition fails, another complex may be better. For $BS(1, 2)$ none is, by @prop:catz-not-groups.
 
 ## The centre of a finite set
 
@@ -104,17 +101,16 @@ $$ \delta_{i+1} \leq (1 - t)\delta_i + tr^2 - t(1 - t)(r^2 + \delta_i) = (1 - t)
 We have $\delta_1 \leq r^2$. If $\delta_i \leq \frac{r^2}{i}$, then $\delta_{i+1} \leq \frac{ir^2}{(i+1)^2} + \frac{r^2}{(i+1)^2} = \frac{r^2}{i+1}$.
 :::
 
-In a tree the answer is exact: $c_Y$ is the midpoint $m$ of two points $y, z \in Y$ with the largest distance. Suppose that $d(m, w) > \frac12 d(y, z)$ for some $w \in Y$. The path from $m$ to $w$ leaves $m$ in another direction than $[m, y]$ or than $[m, z]$. So $d(w, y)$ or $d(w, z)$ is larger than $d(y, z)$, which is a contradiction. In the plane this rule fails. For a regular triangle with side $1$ the radius is $\frac{1}{\sqrt3} = 0.577$ and not $\frac12$.
+In a tree the answer is exact: $c_Y$ is the midpoint $m$ of two points $y, z \in Y$ with the largest distance. Otherwise $d(m, w) > \frac12 d(y, z)$ for some $w \in Y$. The path from $m$ to $w$ leaves $m$ in another direction than $[m, y]$ or than $[m, z]$, so $w$ is too far from $y$ or $z$. In the plane this rule fails. For a regular triangle with side $1$ the radius is $\frac{1}{\sqrt3} = 0.577$ and not $\frac12$.
 
 ```go file=examples/G17/catzero/centre.go region=centre
-// Space is a geodesic space: Dist is the distance, and Along(x, y, t) is the point of [x, y] at the distance
-// t*Dist(x, y) from x.
+// Space is a geodesic space. Along(x, y, t) is the point at the fraction t of [x, y].
 type Space[P any] interface {
     Dist(x, y P) float64
     Along(x, y P, t float64) P
 }
 
-// Farthest returns a point of ys with the largest distance from x, and this distance.
+// Farthest returns a farthest point of ys from x, and its distance.
 func Farthest[P any](s Space[P], x P, ys []P) (P, float64) {
     far, r := ys[0], 0.0
     for _, y := range ys {
@@ -125,7 +121,7 @@ func Farthest[P any](s Space[P], x P, ys []P) (P, float64) {
     return far, r
 }
 
-// Centre starts in ys[0] and moves toward the farthest point. The step number i covers the fraction 1/(i+1) of the way.
+// Centre starts in ys[0] and moves toward the farthest point.
 func Centre[P any](s Space[P], ys []P, steps int) P {
     x := ys[0]
     for i := 1; i <= steps; i++ {
@@ -134,17 +130,9 @@ func Centre[P any](s Space[P], ys []P, steps int) P {
     }
     return x
 }
-
-// Midpoint returns the midpoint of two points of ys with the largest distance in a tree: any point, its farthest
-// point y, and the farthest point z of y.
-func Midpoint(t Tree, ys []TreePoint) TreePoint {
-    y, _ := Farthest(t, ys[0], ys)
-    z, _ := Farthest(t, y, ys)
-    return t.Along(y, z, 0.5)
-}
 ```
 
-The function `Midpoint` needs only two rounds. Seen from any point $x$, the farthest $y$ lies behind the centre, with $d(x, y) = d(x, c_Y) + r_Y$. So $d(y, c_Y) = r_Y$, and the farthest point $z$ from $y$ has the distance $2r_Y$. We take $1000$ random vertices of a random tree with $5000$ vertices, and $1000$ random points of a disc with radius $3$ in $\mathbb{H}^2$.
+The next table shows @alg:catz-centre for $1000$ random vertices of a random tree with $5000$ vertices, and for $1000$ random points of a disc with radius $3$ in $\mathbb{H}^2$.
 
 | Steps | $R$ in the tree | Distance from $c_Y$ | Bound | $R$ in $\mathbb{H}^2$ |
 |---|---|---|---|---|
@@ -152,7 +140,7 @@ The function `Midpoint` needs only two rounds. Seen from any point $x$, the fart
 | $100$ | $15.040$ | $0.040$ | $1.493$ | $3.007$ |
 | $1000$ | $15.004$ | $0.004$ | $0.474$ | $3.000$ |
 
-In the tree `Midpoint` gives the exact radius $15$. In these examples the algorithm is much better than its bound.
+The exact radius in the tree is $15$. In these examples the algorithm is much better than its bound.
 
 ::: check chk:catz-computing
 1. Which graph does step 1 of @alg:catz-links give for the single word $aaa$, and what is the shortest loop?

@@ -24,9 +24,7 @@ type Edge struct {
 	Length float64
 }
 
-// Links returns the edges of all links of the complex. The start of the edge a is the vertex 0, its end is the vertex
-// 1, the start of b is 2, and so on. The corner between two sides s and t of a regular polygon joins the end of s to
-// the start of t.
+// Links returns the edges of all links. The start of a is the vertex 0, its end is 1, the start of b is 2, and so on.
 func Links(polygons []string) []Edge {
 	var link []Edge
 	for _, w := range polygons {
@@ -46,8 +44,7 @@ func Links(polygons []string) []Edge {
 	return link
 }
 
-// ShortestLoop returns the length of a shortest injective loop in the graph. It removes one edge after the other and
-// looks for a shortest way between its two ends.
+// ShortestLoop returns the length of a shortest injective loop in the graph.
 func ShortestLoop(link []Edge) float64 {
 	best := math.Inf(1)
 	for i, e := range link {

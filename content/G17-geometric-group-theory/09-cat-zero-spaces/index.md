@@ -2,7 +2,7 @@
 title: "CAT(0) spaces and the groups that act on them"
 ---
 
-Three cities lie on a sphere, one at the pole and two on the equator, a quarter of the equator apart. All three distances are equal. Now go from the pole to the middle of the opposite side. On the sphere this way is longer than in a plane triangle with the same sides. In a tree it is shorter (@fig:catz-opening).
+Take a triangle with equal sides, and go from a corner to the middle of the opposite side. On a sphere this way is longer than in a plane triangle with the same sides. In a tree it is shorter (@fig:catz-opening).
 
 ::: figure fig:catz-opening {fig=g17-catz-opening width=1.0}
 Three triangles with equal sides (top), and the triangle in the plane with the same sides (bottom). The coloured line goes from a corner to the midpoint $m$ of the opposite side. In a tree with sides $2$ its length is $1$ instead of $1.732$. In the plane there is no difference. On the unit sphere with sides $\frac\pi2$ the length is $1.571$ instead of $1.360$.

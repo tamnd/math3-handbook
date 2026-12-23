@@ -2,7 +2,7 @@
 title: Flat strips
 ---
 
-In the plane two parallel lines bound a strip. In a CAT(0) space parallel lines need not exist at all. But if two lines stay near each other, then a flat strip lies between them. In this section a line is a geodesic line. Two lines $c, c'$ are parallel if $d(c(t), c'(t))$ is bounded for $t \in \mathbb{R}$.
+If two geodesic lines stay near each other, then a flat strip lies between them. In this section a line is a geodesic line. Two lines $c, c'$ are parallel if $d(c(t), c'(t))$ is bounded for $t \in \mathbb{R}$.
 
 ::: theorem thm:catz-flat-strip (The flat strip theorem)
 Let $c$ and $c'$ be parallel lines in a CAT(0) space $X$. After a shift of the parameter of $c'$ there is a number $D \geq 0$ with
@@ -32,7 +32,7 @@ This is the **flat strip theorem**. If $c$ and $c'$ do not have the same image, 
 
 ## All parallel lines
 
-We say that two lines $c, c'$ are matched if @eq:catz-strip holds for them without a shift. By the theorem, each line parallel to $c$ is matched to $c$ after exactly one shift. Is a line matched to $c$ also matched to each other line that is matched to $c$? In $E^n$ this is so. In general the shifts could add up on the way around. The next proof excludes this with one path.
+We say that two lines $c, c'$ are matched if @eq:catz-strip holds for them without a shift. By the theorem, each line parallel to $c$ is matched to $c$ after exactly one shift. Are two lines that are matched to $c$ also matched to each other? The shifts could add up on the way around. The next proof excludes this with one path.
 
 ::: proposition prop:catz-product (Parallel lines form a product)
 Let $c$ be a line in a CAT(0) space $X$, and let $X_c$ be the union of all lines that are parallel to $c$. Then $X_c$ is convex, and there is a CAT(0) space $Y$ and an isometry $Y \times \mathbb{R} \to X_c$ that maps the sets $\{y\} \times \mathbb{R}$ to the lines parallel to $c$. If $X$ is complete, then so are $X_c$ and $Y$.
@@ -45,12 +45,12 @@ $$ c(0) , \qquad c_1(D_1 s) , \qquad c_2((D_1 + D_3)s - b) , \qquad c(as - b) $$
 $$ a^2 \geq b^2 - 2abs \qquad \text{for all } s \in \mathbb{R} . $$
 This forces $ab = 0$. If $a = 0$, then $c_1 = c = c_2$ and $b = 0$. So $b = 0$ in each case, and $c_1$ and $c_2$ are matched.
 
-*The product.* Let $Y$ be the set of all lines matched to $c$, with the distance $d(c_1, c_2) = d(c_1(0), c_2(0))$. Since any two of them are matched, the map $(c_1, t) \mapsto c_1(t)$ is an isometry from $Y \times \mathbb{R}$ to $X_c$. Let $c_1, c_2 \in Y$. The strip between them consists of lines that are matched to $c_1$. By the first step, applied to the lines matched to $c_1$, they are matched to $c$ too. So $X_c$ contains the strip, and it is convex. Also, the geodesic from $c_1(0)$ to $c_2(0)$ consists of points $c'(0)$ with $c' \in Y$. So $Y$ is isometric to a convex subset of $X$, and it is a CAT(0) space.
+*The product.* Let $Y$ be the set of all lines matched to $c$, with the distance $d(c_1, c_2) = d(c_1(0), c_2(0))$. Since any two of them are matched, the map $(c_1, t) \mapsto c_1(t)$ is an isometry from $Y \times \mathbb{R}$ to $X_c$. Let $c_1, c_2 \in Y$. The strip between them consists of lines that are matched to $c_1$. By the first step, applied to the lines matched to $c_1$, they are matched to $c$ too. So $X_c$ contains the strip, and it is convex. Also $\{c'(0) : c' \in Y\}$ is convex, so $Y$ is a CAT(0) space.
 
-*Completeness.* Let $X$ be complete, and let $c_n \in Y$ be a Cauchy sequence. As $d(c_n(t), c_m(t))$ does not depend on $t$, the limits $c_\infty(t) = \lim c_n(t)$ exist, and $c_\infty$ is a line matched to $c$. So $Y$ is complete, and so is the product $X_c$.
+*Completeness.* If $X$ is complete and $c_n \in Y$ is a Cauchy sequence, then the limits $c_\infty(t) = \lim c_n(t)$ exist, and $c_\infty$ is a line matched to $c$. So $Y$ and $X_c$ are complete.
 :::
 
-For $X = E^n$ the space $Y$ is $E^{n-1}$. For $X = T \times \mathbb{R}$ with a tree $T$ and the line $c = \{y\} \times \mathbb{R}$ it is $T$. If $c$ lies in $T \times \{0\}$, then $Y$ is a line, since parallel lines in a tree have the same image. For us the main use is the set $\operatorname{Min}(g)$.
+For $X = E^n$ the space $Y$ is $E^{n-1}$. For $X = T \times \mathbb{R}$ with a tree $T$ and the line $c = \{y\} \times \mathbb{R}$ it is $T$.
 
 ::: corollary cor:catz-min (The set of least displacement is a product)
 Let $g$ be a hyperbolic isometry of a CAT(0) space $X$. Then $\operatorname{Min}(g)$ is isometric to $Y \times \mathbb{R}$ with a CAT(0) space $Y$, and $g(y, t) = (y, t + \ell(g))$. If an isometry $h$ of $X$ commutes with $g$, then $h$ maps $\operatorname{Min}(g)$ to itself, and there is an isometry $h'$ of $Y$ and a number $\tau(h)$ with $h(y, t) = (h'(y), t + \tau(h))$. If $X$ is complete, then so is $Y$.
@@ -64,6 +64,6 @@ Let $hg = gh$. Then $hc$ is again a line with $ghc(t) = hc(t + \ell(g))$. So $h$
 
 ::: check chk:catz-strips
 1. In the plane with the maximum norm $\max(|x|, |y|)$ the maps $t \mapsto (t, 0)$ and $t \mapsto (t, \sin t)$ are both isometric. Why does this not contradict the flat strip theorem?
-2. Let $X = E^2$ and let $c, c_1, c_2$ be three parallel lines with $D_1 = 1$, $D_2 = 2$. Which values can $D_3$ have?
-3. Let $g$ be the glide reflection of @ex:catz-isometries. What are $Y$ and $h'$ for $h = g$? What are they for $g^2$ and $h = g$?
+2. Which lines are parallel to a line $c \subset T \times \{0\}$ in the product of a tree $T$ and $\mathbb{R}$?
+3. Let $h$ be the glide reflection of @ex:catz-isometries. Find $Y$, $h'$ and $\tau(h)$ in @cor:catz-min for $g = h$ and for $g = h^2$.
 :::
