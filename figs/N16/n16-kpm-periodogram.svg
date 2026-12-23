@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.16pt" height="133.23pt" viewBox="0 0 357.16 133.23">
 <!-- figure n16-kpm-periodogram from figs/N16/n16-kpm-periodogram.py, function periodograms; fig:kpm-periodogram -->
-<metadata id="m3-figure">{"name": "n16-kpm-periodogram", "source": "figs/N16/n16-kpm-periodogram.py", "function": "periodograms", "labels": ["fig:kpm-periodogram"], "sha256": "6c1995f0f3943677366e231d8973aa671d988d0fb832111253befda98ab5f1b4", "alt": "Three graphs over x from 0 to 1/2. Left, one very high peak of the height 391 near 0.38 and a few low ones. Middle, a dense comb of irregular lines up to about 10 over the whole interval. Right, groups of thin peaks, the highest of the height 55 near 1/3, with low gaps between the groups."}</metadata>
+<metadata id="m3-figure">{"name": "n16-kpm-periodogram", "source": "figs/N16/n16-kpm-periodogram.py", "function": "periodograms", "labels": ["fig:kpm-periodogram"], "sha256": "ad9f2261ce18fe54fd1a70375d8200d8d01d86ad97b771909c6069aed1b61784", "alt": "Three graphs over x from 0 to 1/2. Left, one very high peak of the height 391 near 0.38 and a few low ones. Middle, a dense comb of irregular lines up to about 6 over the whole interval. Right, groups of thin peaks, the highest of the height 55 near 1/3, with low gaps between the groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
