@@ -4,7 +4,7 @@ title: The distance of the zero
 
 ## From the value to the zero
 
-Siegel's theorem speaks about $L(1, \chi)$, but the explicit formula needs a bound for the zero $\beta$. The mean value theorem connects the two. The function $L(s, \chi)$ has to climb from $0$ at $\beta$ to $L(1, \chi)$ at $1$, and its slope is not large.
+Siegel's theorem speaks about $L(1, \chi)$, but the explicit formula needs a bound for the zero $\beta$. The function $L(s, \chi)$ has to climb from $0$ at $\beta$ to $L(1, \chi)$ at $1$, and its slope is not large.
 
 ::: corollary cor:ansg-zero (Siegel's bound for a real zero)
 For every $\varepsilon > 0$ there is a number $C(\varepsilon) > 0$ such that for every $q > 1$ and every real character $\chi \neq \chi_0$ modulo $q$, each real zero $\beta$ of $L(s, \chi)$ satisfies
@@ -26,7 +26,7 @@ For $\varepsilon > \frac12$ we know more. @prop:anzr-effective gives $1 - \beta 
 
 ## Three bounds for one zero
 
-Let $\beta_1$ be an exceptional zero modulo $q$. The numbers $\frac{1}{1 - \beta_1}$ and $\log x$ have to be compared: the bad term of @thm:ansg-exceptional is a small part of the share only for $\log x$ much larger than $\frac{1}{1 - \beta_1}$. The table shows how large $\frac{1}{1 - \beta_1}$ can be.
+Let $\beta_1$ be an exceptional zero modulo $q$. The bad term of @thm:ansg-exceptional is a small part of the share only for $\log x$ much larger than $\frac{1}{1 - \beta_1}$. The table shows how large this number can be.
 
 | bound | $\frac{1}{1 - \beta_1}$ at most | constant |
 |---|---|---|
@@ -34,17 +34,13 @@ Let $\beta_1$ be an exceptional zero modulo $q$. The numbers $\frac{1}{1 - \beta
 | Siegel | $\frac{1}{C(\varepsilon)} q^\varepsilon$, every $\varepsilon > 0$ | not effective for $\varepsilon < \frac12$ |
 | no exceptional zero | $\frac1c \log 2q$ | effective, not proved for all $q$ |
 
-For $q = 10^6$ the first row is $9.4 \cdot 10^8$. So we would need $\log x$ of this size, which means numbers $x$ with $4 \cdot 10^8$ digits. The second row would be far smaller, if we could compute it.
+For $q = 10^6$ the first row is $9.4 \cdot 10^8$, which means numbers $x$ with $4 \cdot 10^8$ digits.
 
 ## And back
 
-The two forms of Siegel's theorem say the same thing. Suppose that we know $\beta \le 1 - C q^{-\varepsilon}$ for all real zeros modulo $q$. Put $\eta = \min\big( \frac C2 q^{-\varepsilon}, \frac18 \big)$. Then $L(s, \chi)$ has no zero in $[1 - \eta, 1]$, and we can use @eq:ansg-two-below at $s = 1 - \eta$ as in case 1. The left side is negative, so
-$$ L(1, \chi) \ge \frac\eta2 \, (256 \, q)^{-6\eta} . $$ {#eq:ansg-back}
-Since $\eta \log q$ is bounded, this is at least a constant times $q^{-\varepsilon}$. The exercise @exr:ansg-way-back has the details. It also shows that this step is effective: whoever has a constant for the zeros gets one for the values.
-
-In the first direction we lost a factor $\log^2 q$. In the second one we lose only a constant factor. So if the largest real zero $\beta$ is near $1$, the numbers $1 - \beta$ and $L(1, \chi)$ have the same size up to a factor $\log^2 q$.
+The two forms of Siegel's theorem say the same thing. Suppose that we know $\beta \le 1 - C q^{-\varepsilon}$ for all real zeros modulo $q$. Put $\eta = \min\big( \frac C2 q^{-\varepsilon}, \frac18 \big)$. Then $L(s, \chi)$ has no zero in $[1 - \eta, 1]$, and we can use @eq:ansg-two-below at $s = 1 - \eta$ as in case 1. The left side is negative, so $L(1, \chi) \ge \frac\eta2 (256 \, q)^{-6\eta}$. Since $\eta \log q$ is bounded, this is at least a constant times $q^{-\varepsilon}$. This step is effective (@exr:ansg-way-back): whoever has a constant for the zeros gets one for the values.
 
 ::: check chk:ansg-zero
 1. Suppose that $L(1, \chi) \ge \frac{1}{10 \log q}$ for some $q \ge 8$. Which bound for the real zeros follows?
-2. Why does @eq:ansg-back need that the zeros keep away from $1$ on the whole interval $[1 - \eta, 1]$, and not only at the point $1 - \eta$?
+2. Why does the way back need that the zeros keep away from $1$ on the whole interval $[1 - \eta, 1]$, and not only at the point $1 - \eta$?
 :::

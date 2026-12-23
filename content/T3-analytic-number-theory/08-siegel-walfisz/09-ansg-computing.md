@@ -4,7 +4,7 @@ title: Computing
 
 ## All L-values from class numbers
 
-A value $L(1, \chi_D)$ from its series needs many terms. The class number formula needs only a count of triples, and one run finds the class numbers of all discriminants up to a bound.
+The class number formula turns the values $L(1, \chi_D)$ into a count of triples, and one run finds them for all discriminants up to a bound.
 
 ::: algorithm alg:ansg-class-number (Class numbers and values at 1)
 **Input:** a bound $X \ge 3$.
@@ -34,22 +34,15 @@ for a := 1; 3*a*a <= X; a++ {
 return h
 ```
 
-There are at most $\frac{X + b^2}{4a}$ values of $c$ for each pair $(a, b)$. So the loop takes about $X^{3/2}$ steps, while one class number after the other would take $X^2$. For $X = 10^6$ there are $303\,968$ fundamental discriminants. The command `go test -v ./T3/siegel -args -long` in the folder `examples` runs the full list. On a busy server the list took $15$ seconds. The usual tests stop at $X = 10^5$.
+The loop takes about $X^{3/2}$ steps. For $X = 10^6$ there are $303\,968$ fundamental discriminants. The command `go test -v ./T3/siegel -args -long` in the folder `examples` runs the full list. On a busy server this took $15$ seconds. The usual tests stop at $X = 10^5$.
 
-The table shows some of the places where $L(1, \chi_D)$ is smaller than all values before it.
-
-| $D$ | $-3$ | $-43$ | $-67$ | $-163$ | $-85507$ | $-222643$ | $-991027$ |
-|---|---|---|---|---|---|---|---|
-| $h(D)$ | $1$ | $1$ | $1$ | $1$ | $22$ | $33$ | $63$ |
-| $L(1, \chi_D)$ | $0.6046$ | $0.4791$ | $0.3838$ | $0.2461$ | $0.2364$ | $0.2197$ | $0.1988$ |
+After $-163$ the first smaller value is $L(1, \chi_{-85507}) = 0.2364$, with $h = 22$. The least value up to $10^6$ is $L(1, \chi_{-991027}) = 0.1988$, with $h = 63$.
 
 ::: figure fig:ansg-l-one {fig=t3-ansg-l-one width=0.95}
 The values $L(1, \chi_D)$ for the fundamental discriminants with $|D| \le 1000$, $D < 0$ on the left and $D > 0$ on the right. The circles mark the least value on each side, at $D = -163$ and at $D = LEASTPOS$.
 :::
 
-After $-163$ the first smaller value comes only at $-85507$, and then the values fall very slowly. The least value up to $10^6$ is still larger than $\frac{1}{2 \log \log |D|}$. Siegel's theorem does not show this. It would allow values like $|D|^{-0.01}$ for large $|D|$, and they tend to $0$ much faster than $\frac{1}{\log\log |D|}$. @exr:ansg-compute looks at this scale.
-
-The last discriminants in the list with a small class number also show @cor:ansg-class-number at work. The class numbers $1, 2, 3, 4, 5$ occur for the last time at $D = -163$, $-427$, $-907$, $-1555$ and $-2683$. Up to $10^6$ there are $9$, $18$, $16$, $54$ and $25$ discriminants with these class numbers.
+The value at $-991027$ is still larger than $\frac{1}{2 \log \log |D|}$. Siegel's theorem would allow much smaller values, like $|D|^{-0.01}$ for large $|D|$. @exr:ansg-compute looks at this scale. The class numbers $1, 2, 3, 4, 5$ occur in the list for the last time at $D = -163$, $-427$, $-907$, $-1555$ and $-2683$.
 
 ## Counting representations
 
@@ -76,16 +69,16 @@ Here $k = 2$. With $k = 3$ the program counts numbers without a cube factor, as 
 
 ## The error in the range of the theorem
 
-At last we measure what the main theorem speaks about. For $A = 2$ and a given $x$ we take all $q \le \log^2 x$ and all classes prime to $q$, and look for the largest value of $\big| \psi(x; q, a) - \frac{x}{\varphi(q)} \big|$.
+For $A = 2$ and a given $x$ we take all $q \le \log^2 x$ and all classes prime to $q$, and look for the largest value of $\big| \psi(x; q, a) - \frac{x}{\varphi(q)} \big|$.
 
-| $x$ | largest $q$ | largest error | at $q$ and $a$ | divided by $\sqrt x$ | $x e^{-\sqrt{\log x}}$ |
+| $x$ | largest $q$ | largest error | at $q$ and $a$ | $\sqrt x$ | $x e^{-\sqrt{\log x}}$ |
 |---|---|---|---|---|---|
-| $10^3$ | $47$ | $20.2$ | $34$, $33$ | $0.64$ | $72.2$ |
-| $10^4$ | $84$ | $63.0$ | $16$, $5$ | $0.63$ | $480.8$ |
-| $10^5$ | $132$ | $186.8$ | $53$, $29$ | $0.59$ | $3360.5$ |
-| $10^6$ | $190$ | $726.9$ | $34$, $13$ | $0.73$ | $24308.7$ |
+| $10^3$ | $47$ | $20.2$ | $34$, $33$ | $31.6$ | $72.2$ |
+| $10^4$ | $84$ | $63.0$ | $16$, $5$ | $100$ | $480.8$ |
+| $10^5$ | $132$ | $186.8$ | $53$, $29$ | $316.2$ | $3360.5$ |
+| $10^6$ | $190$ | $726.9$ | $34$, $13$ | $1000$ | $24308.7$ |
 
-The largest error stays below $\sqrt x$. The function $x e^{-\sqrt{\log x}}$ in the last column is the shape of the bound in the theorem, but with $1$ in place of the tiny constant $\kappa$. So the theorem is far weaker than the truth. Its value is that it holds for all $x$ and all $q$ in the range, without any hypothesis.
+The largest error stays below $\sqrt x$. The last column has the shape of the bound in the theorem, but with $1$ in place of the tiny constant $\kappa$. So the theorem is far weaker than what we see. Its value is that it holds for all $x$ and all $q$ in the range, without any hypothesis.
 
 ::: check chk:ansg-computing
 1. Follow @alg:ansg-class-number for $X = 8$. Which triples $(a, b, c)$ occur, and which class numbers result?

@@ -23,6 +23,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-The chapter uses the characters and the bound for $L(s, \chi)$ in $\sigma > 0$ from Chapter 4, and the positive numbers $r(n) = \sum_{d \mid n} \chi(d)$ from Section 5.4. From Chapter 6 it uses the zero-free region with its [[exceptional-zero|exceptional zero]], and from Chapter 7 the explicit formula for $\psi(x, \chi)$. From N5 you need Taylor series and Cauchy's bound for their coefficients.
+The chapter uses the bound for $L(s, \chi)$ in $\sigma > 0$ from Chapter 4 and the numbers $r(n) = \sum_{d \mid n} \chi(d)$ from Section 5.4. From Chapter 6 it uses the zero-free region with its [[exceptional-zero|exceptional zero]], and from Chapter 7 the explicit formula for $\psi(x, \chi)$. From N5 you need Cauchy's bound for Taylor coefficients.
 
-As before, $\log$ is the natural logarithm, $p$ is a prime, $s = \sigma + it$, and $\chi_0$ is the principal character. The function $\psi(x; q, a)$ is the sum of $\Lambda(n)$ over the $n \le x$ with $n \equiv a \pmod q$. The functions $\theta(x; q, a)$ and $\pi(x; q, a)$ are the sum of $\log p$ and the number of the primes $p \le x$ in the class. In this chapter some constants cannot be computed from the proofs, and the text says so each time.
+As before, $\log$ is the natural logarithm, $p$ is a prime, $s = \sigma + it$, and $\chi_0$ is the principal character. The function $\psi(x; q, a)$ is the sum of $\Lambda(n)$ over the $n \le x$ with $n \equiv a \pmod q$. The functions $\theta(x; q, a)$ and $\pi(x; q, a)$ are the sum of $\log p$ and the number of the primes $p \le x$ in the class. Some constants of this chapter cannot be computed from the proofs, and the text says so each time.

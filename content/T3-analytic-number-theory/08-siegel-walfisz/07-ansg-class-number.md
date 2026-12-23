@@ -18,7 +18,7 @@ From $4ac = b^2 + |D| \le a^2 + |D|$ and $c \ge a$ we get $a \le \sqrt{|D|/3}$.
 
 The analytic class number formula of Dirichlet connects this count with an L-value: for every fundamental discriminant $D < -4$
 $$ L(1, \chi_D) = \frac{\pi \, h(D)}{\sqrt{|D|}} . $$ {#eq:ansg-class-formula}
-For $D = -3$ and $D = -4$ we have $h(D) = 1$, and the right side must be divided by $3$ and by $2$. We quote this formula, and the Link section says where it is proved. For $D = -163$ it gives $\frac{\pi}{\sqrt{163}} = 0.246069\dots$, and for $D = -23$ it gives $\frac{3 \pi}{\sqrt{23}} = 1.965202\dots$ The Go package compares both sides with ten digits.
+For $D = -3$ and $D = -4$ we have $h(D) = 1$, and the right side must be divided by $3$ and by $2$. We quote this formula. For $D = -163$ it gives $\frac{\pi}{\sqrt{163}} = 0.246069\dots$, and for $D = -23$ it gives $\frac{3 \pi}{\sqrt{23}} = 1.965202\dots$ The Go package compares both sides with ten digits.
 
 ## Class numbers go to infinity
 
@@ -40,13 +40,12 @@ The class number $h(D)$ for the fundamental discriminants $-2000 \le D < 0$ (poi
 
 ## A finite list that one cannot close
 
-Up to $|D| = 10^6$ the class number is $1$ exactly for
-$$ D = -3, -4, -7, -8, -11, -19, -43, -67, -163 . $$ {#eq:ansg-class-one}
-By @cor:ansg-class-number the full list is finite. But the corollary does not say where to stop. After a search up to any bound there could be one more $D$ beyond it. This is what an ineffective constant means in practice.
+Up to $|D| = 10^6$ the class number is $1$ exactly for the nine numbers $D = -3, -4, -7, -8, -11, -19, -43, -67, -163$.
+By @cor:ansg-class-number the full list is finite. But the corollary does not say where to stop. After a search up to any bound there could be one more $D$ beyond it.
 
-Tatuzawa's theorem comes near. If $h(D) = 1$ and $D < -4$, then $L(1, \chi_D) = \frac{\pi}{\sqrt{|D|}}$. By @thm:ansg-tatuzawa with $\varepsilon = \frac14$ this is at least $\frac{1}{64 \cdot 7776} |D|^{-1/4}$, with at most one exception. So $|D|^{1/4} \le 64 \cdot 7776 \, \pi$, and $|D| < 6 \cdot 10^{24}$. Beyond this bound there is at most one $D$ with class number $1$. Such a $D$ would be a tenth discriminant. K. Heegner, A. Baker and H. Stark showed with other methods that it does not exist [@heegner1952; @baker1966; @stark1967].
+Tatuzawa's theorem comes near. If $h(D) = 1$ and $D < -4$, then $L(1, \chi_D) = \frac{\pi}{\sqrt{|D|}}$. By @thm:ansg-tatuzawa with $\varepsilon = \frac14$ this is at least $\frac{1}{64 \cdot 7776} |D|^{-1/4}$, with at most one exception. So $|D| \le (64 \cdot 7776 \, \pi)^4 < 6 \cdot 10^{24}$, and beyond this bound there is at most one $D$ with class number $1$. K. Heegner, A. Baker and H. Stark showed with other methods that it does not exist [@heegner1952; @baker1966; @stark1967].
 
-For all class numbers there is now an effective theorem. D. Goldfeld showed in 1976 that a zero of high order would help: an elliptic curve whose L-function has a zero of order at least $3$ at its central point gives an effective lower bound for all $h(D)$ [@goldfeld1976]. B. Gross and D. Zagier found such a curve [@gross1986].
+For all class numbers there is now an effective theorem. D. Goldfeld showed in 1976 that an elliptic curve whose L-function has a zero of order at least $3$ at its central point gives an effective lower bound for all $h(D)$ [@goldfeld1976]. B. Gross and D. Zagier found such a curve [@gross1986].
 
 ::: theorem thm:ansg-goldfeld-gross-zagier (Goldfeld, Gross and Zagier)
 There is a constant $C > 0$, which one can compute, such that for every fundamental discriminant $D < 0$
@@ -54,7 +53,7 @@ $$ h(D) \ge \frac1C \, \log |D| \, \prod_{\substack{p \mid D \\ p \neq P}} \Big(
 where $P$ is the largest prime that divides $D$. One can take $C = 7000$.
 :::
 
-We do not prove this. The statement and the constant are in [@oesterle1985, Théorème 1 and Section 5.1]. The bound is much smaller than the one of Siegel, a logarithm in place of nearly $\sqrt{|D|}$. But a computer can use it. For $h(D) = 1$ only one prime divides $D$, so the product is empty, and $\log |D| \le 7000$. Then a finite search is left, with further ideas to make it short. M. Watkins found in this way all $D$ with $h(D) \le 100$ [@watkins2004].
+We do not prove this. The statement and the constant are in [@oesterle1985, Théorème 1 and Section 5.1]. The bound is much smaller than the one of Siegel, a logarithm in place of nearly $\sqrt{|D|}$. But it leaves a finite search. M. Watkins found with such a bound and further ideas all $D$ with $h(D) \le 100$ [@watkins2004].
 
 ::: check chk:ansg-class-number
 1. Find all reduced forms with $D = -15$.
