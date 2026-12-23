@@ -2,7 +2,7 @@
 title: How many fields?
 ---
 
-For a prime $p$ and a degree $n$ there are finitely many extensions of $\mathbb{Q}_p$ (@thm:lunr-finitely-many). For $\mathbb{Q}$ this is false: there are infinitely many quadratic fields. But if we fix the primes that may be ramified, the local bound for the different gives a bound for the discriminant.
+For a prime $p$ and a degree $n$ there are finitely many extensions of $\mathbb{Q}_p$ of degree $n$ (@thm:lunr-finitely-many). For $\mathbb{Q}$ this is false: there are infinitely many quadratic fields. But if we fix the primes that may be ramified, the local bound for the different gives a bound for the discriminant.
 
 ::: theorem thm:ldif-finite (Fields with given ramified primes)
 Let $S$ be a finite set of primes and $n \geq 1$. For each number field $E$ of degree $n$ that is unramified outside $S$
@@ -28,7 +28,7 @@ $$ -3 , \quad -4 , \quad \pm8 , \quad 12 , \quad \pm24 . $$
 For cubic fields the bound in @eq:ldif-finite is $2^5 \cdot 3^5$. We can do better. If $2$ is ramified, then either $e = 3$ with $d = 2$, or there is a place with $e = 2$ and $f = 1$, and then $d \leq 3$. So the exponent of $2$ is at most $3$. For $3$ the bound $5$ is reached by $\mathbb{Q}_3(\sqrt[3]3)$. So $\lvert d_E \rvert \leq 2^3 \cdot 3^5 = 1944$.
 
 ::: example ex:ldif-two-three (The nine cubic fields)
-A theorem of Hunter gives an integer $\alpha$ of $E$ with $\alpha \notin \mathbb{Z}$ and the trace $0$ or $1$ [@cohen1993, Theorem 6.4.2]. The sum of the squares of the absolute values of its conjugates is at most $\frac13 + \frac2{\sqrt3}\sqrt{\frac{\lvert d_E \rvert}3}$. Since the degree is $3$, $\alpha$ generates $E$. For $\lvert d_E \rvert \leq 1944$ the sum is less than $30$. So the minimal polynomial of $\alpha$ is one of finitely many. A computer finds $d_E$ for all of them with @alg:ldif-discriminant. Up to isomorphism there are nine cubic fields that are unramified outside $\{2, 3\}$.
+By a theorem of Hunter there is an integer $\alpha$ of $E$ with these three properties [@cohen1993, Theorem 6.4.2]: $\alpha \notin \mathbb{Z}$, its trace is $0$ or $1$, and the sum of the squares of the absolute values of its conjugates is at most $\frac13 + \frac2{\sqrt3}\sqrt{\frac{\lvert d_E \rvert}3}$. Since the degree is $3$, $\alpha$ generates $E$. For $\lvert d_E \rvert \leq 1944$ the sum is less than $30$. So the minimal polynomial of $\alpha$ is one of finitely many. A computer finds $d_E$ for all of them with @alg:ldif-discriminant. Up to isomorphism there are nine cubic fields that are unramified outside $\{2, 3\}$.
 
 | $d_E$ | polynomial | $d_E$ | polynomial | $d_E$ | polynomial |
 | --- | --- | --- | --- | --- | --- |

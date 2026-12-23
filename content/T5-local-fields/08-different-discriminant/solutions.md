@@ -77,7 +77,7 @@ Let $h(x) = x^3 - 12$. Over $\mathbb{Q}_2$ the polygon has one side of slope $-\
 :::
 
 ::: solution exr:ldif-quadratic-eisenstein
-The term with $i = 1$ is $2v_2(a) $, and the one with $i = 2$ is $v_L(2) + 1 = 3$. So $d = \min(2v_2(a), 3)$. This is $2$ for $v_2(a) = 1$ and $3$ for $v_2(a) \geq 2$, also for $a = 0$.
+The term with $i = 1$ is $2v_2(a)$, and the one with $i = 2$ is $v_L(2) + 1 = 3$. So $d = \min(2v_2(a), 3)$. This is $2$ for $v_2(a) = 1$ and $3$ for $v_2(a) \geq 2$, also for $a = 0$.
 
 The four fields $\mathbb{Q}_2(\sqrt c)$ with even $c$ have the polynomials $x^2 - c$, so they belong to the second case. $\mathbb{Q}_2(\sqrt3)$ and $\mathbb{Q}_2(\sqrt7)$ have the polynomials $x^2 + 2x - 2$ and $x^2 + 2x - 6$ and belong to the first case. All Eisenstein polynomials of one field are in the same case, since $d$ depends only on the field.
 :::
