@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.74pt" height="141.91pt" viewBox="0 0 375.74 141.91">
 <!-- figure n12-krel-hardy from figs/N12/n12-krel-hardy.py, function hardy; fig:krel-hardy -->
-<metadata id="m3-figure">{"name": "n12-krel-hardy", "source": "figs/N12/n12-krel-hardy.py", "function": "hardy", "labels": ["fig:krel-hardy"], "sha256": "78c00b1f5f0a673e72be28b693dedffce4f16b6a579278b76cd10c55e97ec23c", "alt": "Two panels. Left: on 0.01 &lt;= r &lt;= 1, three profiles that equal 1 at r = 0.1, rise towards r = 0 and fall to 0 at r = 1; the one for eps = 0.1 rises highest, to about 2.8. Right: against eps from 0 to 1, the ratio rises from 1/4 (a dashed level) to 2.25, as the parabola (eps + 1/2)^2."}</metadata>
+<metadata id="m3-figure">{"name": "n12-krel-hardy", "source": "figs/N12/n12-krel-hardy.py", "function": "hardy", "labels": ["fig:krel-hardy"], "sha256": "85ecfda2b4b65f133f199b9804dffe9ee6e99a05d6cf2848b5a8a91f887a9484", "alt": "Two panels. Left: on 0.01 &lt;= r &lt;= 1, three profiles that equal 1 at r = 0.1, rise towards r = 0 and fall to 0 at r = 1; the one for eps = 0.1 rises highest, to about 2.8. Right: against eps from 0 to 1, the ratio rises from 1/4 (a dashed level) to 2.25, as the parabola (eps + 1/2)^2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
