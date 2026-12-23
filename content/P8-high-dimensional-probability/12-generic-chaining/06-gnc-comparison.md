@@ -48,7 +48,7 @@ $$ Y_{x,y} = r(S) \, \langle g, x \rangle + r(T) \, \langle h, y \rangle $$
 with independent standard Gaussian vectors $g$ and $h$ (@exr:gnc-chevet). In contrast to @thm:gcp-chevet, no condition on the point $0$ or on spheres is necessary. For two unit spheres @eq:gnc-chevet is $\mathbb{E} \lVert A \rVert \le CK(\sqrt n + \sqrt m)$ again. Sparse vectors show what is new.
 
 ::: example ex:gnc-sparse (The norm on sparse vectors)
-Let $n = 10{,}000$ and $m = 100$, let $T$ be the set of the unit vectors in $\mathbb{R}^n$ with at most $s = 5$ entries that are not $0$, and let $S = S^{m-1}$. A union bound over the $\binom ns$ supports gives $w(T) \le \sqrt s + \sqrt{2 \log \binom ns} < 11.4$. So for a matrix of random signs
+Let $n = 10{,}000$ and $m = 100$, let $T$ be the set of the unit vectors in $\mathbb{R}^n$ with at most $s = 5$ entries that are not $0$, and let $S = S^{m-1}$. The length of a part of $g$ with $s$ entries has a mean of at most $\sqrt s$, and by @thm:lsi-herbst it deviates like a Gaussian variable. So @prop:sgv-maximum for the $\binom ns$ supports gives $w(T) \le \sqrt s + \sqrt{2 \log \binom ns} < 11.4$. So for a matrix of random signs
 $$ \mathbb{E} \sup_{x \in T} \lvert Ax \rvert \le CK (11.4 + 10) , $$
 while $\mathbb{E} \lVert A \rVert$ has the order $\sqrt n + \sqrt m = 110$.
 :::
@@ -67,6 +67,6 @@ Without the hypothesis on $t_0$ the statement holds for the differences $X_t - X
 
 ::: check chk:gnc-comparison
 1. In @thm:gnc-comparison let $T$ have two points. Which inequality is @eq:gnc-comparison then?
-2. Is @thm:gnc-comparison true for a process $(X_t)$ with $\mathbb{E}(X_s - X_t)^2 \le \mathbb{E}(Y_s - Y_t)^2$ and no other condition? Test $n$ independent variables with $\mathbb{P}(X_i = \sqrt n) = \frac1n$.
+2. Is @thm:gnc-comparison true for a process $(X_t)$ with $\mathbb{E}(X_s - X_t)^2 \le \mathbb{E}(Y_s - Y_t)^2$ and no other condition? Test $n$ independent variables with $\mathbb{P}(X_i = \sqrt n) = \frac1n$ and $X_i = 0$ otherwise, minus their means.
 3. Which $Y_k$ and $M$ does @prop:gnc-hull allow for the points of @ex:gnc-first-points together with $0$?
 :::
