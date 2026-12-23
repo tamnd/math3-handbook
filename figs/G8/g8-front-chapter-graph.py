@@ -16,7 +16,7 @@ PARTS = {"I": [1, 2, 3], "II": [4, 5, 6], "III": [7, 8, 9], "IV": [10, 11, 12]}
 MILESTONE = {1, 2, 3, 4, 5, 6, 7}   # the chapters that hold the proof of the milestone
 # The chapters that each chapter uses, from docs/plan/62_g8.md, Section 4.
 USES = {2: [1], 3: [1, 2], 4: [1, 2, 3], 5: [1, 2, 3, 4], 6: [1, 2, 3], 7: [1, 2, 3, 4, 5, 6],
-        8: [1, 2, 3, 4, 5, 6, 7], 9: [2, 3, 4, 5, 6, 7], 10: [1, 3, 4, 5, 6, 7], 11: [1, 2, 3, 4, 5, 6, 8],
+        8: [1, 2, 3, 4, 5, 6, 7], 9: [2, 3, 4, 5, 6, 7], 10: [1, 3, 4, 5, 6, 7, 8], 11: [1, 2, 3, 4, 5, 6, 8],
         12: [1, 2, 3, 4, 5, 6, 7]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
@@ -32,7 +32,7 @@ def reach(edges):
 USED = {(u, c) for c, us in USES.items() for u in us}
 FULL_REACH = reach(USED)
 ARROWS = sorted((a, b) for a, b in USED if not any((a, m) in FULL_REACH and (m, b) in FULL_REACH for m in TITLES))
-assert ARROWS == [(1, 2), (2, 3), (3, 4), (3, 6), (4, 5), (5, 7), (6, 7), (7, 8), (7, 9), (7, 10), (7, 12), (8, 11)]
+assert ARROWS == [(1, 2), (2, 3), (3, 4), (3, 6), (4, 5), (5, 7), (6, 7), (7, 8), (7, 9), (7, 12), (8, 10), (8, 11)]
 assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 assert all((7, c) in FULL_REACH for c in range(8, 13))   # as the caption says
 
@@ -65,9 +65,10 @@ SEC_USES = {
     (9, 1): [(5, 1), (4, 3)], (9, 2): [(9, 1), (5, 6), (5, 3), (2, 8)], (9, 3): [(9, 2), (7, 3), (5, 4)],
     (9, 4): [(9, 3), (6, 3)], (9, 5): [(9, 4), (9, 2), (7, 5)], (9, 6): [(7, 5), (7, 8), (9, 3), (6, 7)],
     (9, 7): [(9, 5), (9, 6)], (9, 8): [(9, 5), (6, 6)], (9, 9): [(9, 5), (3, 9)], (9, 10): [(9, 7), (9, 8)],
-    (10, 1): [(1, 5)], (10, 2): [(10, 1), (5, 7), (6, 6), (1, 5), (4, 3)], (10, 3): [(10, 2), (3, 2), (3, 3)],
-    (10, 4): [(10, 2), (10, 3), (7, 8)], (10, 5): [(10, 4), (1, 7)], (10, 6): [(10, 2), (10, 3)],
-    (10, 7): [(10, 6), (1, 5)], (10, 8): [(10, 2), (10, 3), (6, 3)], (10, 10): [(10, 8)],
+    (10, 1): [(1, 5), (5, 7)], (10, 2): [(10, 1), (1, 5), (3, 3), (4, 3), (5, 3), (5, 4), (5, 7), (6, 6), (8, 5)],
+    (10, 3): [(10, 2), (1, 3), (1, 7), (3, 2), (3, 3), (6, 3), (6, 4), (8, 9)], (10, 4): [(10, 2), (10, 3), (7, 8)],
+    (10, 5): [(10, 4), (1, 7)], (10, 6): [(10, 2), (10, 3), (8, 2)], (10, 7): [(10, 6), (1, 5), (8, 2)],
+    (10, 8): [(10, 2), (10, 3), (10, 4), (10, 5), (6, 3)], (10, 9): [(10, 8), (1, 5), (8, 6)], (10, 10): [(10, 8)],
     (11, 1): [(1, 7), (3, 3)], (11, 2): [(11, 1), (6, 4), (6, 3), (2, 3)],
     (11, 3): [(11, 2), (5, 7), (6, 6), (4, 2)], (11, 4): [(11, 2), (1, 7), (6, 8), (1, 4)],
     (11, 5): [(11, 4), (4, 8), (4, 6)], (11, 7): [(11, 5), (8, 3)], (11, 8): [(11, 5), (11, 7)],
@@ -123,14 +124,15 @@ for name, path in PATHS.items():
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. Parts I and II are the two upper rows,
 # and Parts IV and III the two lower rows. The path of the arrows starts at Chapter 1 at the top left, goes to the
-# right to Chapter 7, and comes back to the left below. The arrows from 7 to 12 and to 10 leave the bottom of 7 beside
-# the arrow to 9. They run to the left at two heights between the lower rows, so they do not cross.
+# right to Chapter 7, and comes back to the left below. The arrow from 7 to 12 leaves the bottom of 7 beside
+# the arrow to 9, and the arrow from 8 to 10 leaves the bottom of 8. They run to the left at two heights between the
+# lower rows, so they do not cross.
 W, H = 5.0, 1.0
 XS = [2.75, 8.9, 15.0, 20.8]
 YS = [0.8, 3.6, 6.8, 8.6]
 AT = {1: (XS[0], YS[3]), 2: (XS[0], YS[2]), 3: (XS[1], YS[2]), 4: (XS[2], YS[3]), 5: (XS[3], YS[3]),
-      6: (XS[2], YS[2]), 7: (XS[3], YS[1]), 8: (XS[2], YS[1]), 9: (XS[3], YS[0]), 10: (XS[1], YS[0]),
-      11: (XS[1], YS[1]), 12: (XS[0], YS[0])}
+      6: (XS[2], YS[2]), 7: (XS[3], YS[1]), 8: (XS[2], YS[1]), 9: (XS[3], YS[0]), 10: (XS[0], YS[0]),
+      11: (XS[1], YS[1]), 12: (XS[1], YS[0])}
 BOX = {n: (x - W / 2, y - H / 2, x + W / 2, y + H / 2) for n, (x, y) in AT.items()}
 for a in BOX:   # no two boxes overlap
     for b in BOX:
@@ -145,12 +147,12 @@ for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
 
 # The path of each arrow, from the edge of one box to the edge of the other, a gap g away.
 g = 0.08
-HIGH, LOW = 2.5, 1.9   # the heights at which the arrows from 7 to 12 and from 7 to 10 run to the left
+HIGH, LOW = 2.5, 1.9   # the heights at which the arrows from 8 to 10 and from 7 to 12 run to the left
 X7, Y7 = AT[7]
 ROUTE = {(3, 4): [(AT[3][0], BOX[3][3] + g), (AT[3][0], AT[4][1]), (BOX[4][0] - g, AT[4][1])],
          (6, 7): [(BOX[6][2] + g, AT[6][1]), (X7 - 1.2, AT[6][1]), (X7 - 1.2, BOX[7][3] + g)],
-         (7, 12): [(X7 - 1.4, BOX[7][1] - g), (X7 - 1.4, HIGH), (AT[12][0], HIGH), (AT[12][0], BOX[12][3] + g)],
-         (7, 10): [(X7 - 0.7, BOX[7][1] - g), (X7 - 0.7, LOW), (AT[10][0], LOW), (AT[10][0], BOX[10][3] + g)]}
+         (8, 10): [(AT[8][0], BOX[8][1] - g), (AT[8][0], HIGH), (AT[10][0], HIGH), (AT[10][0], BOX[10][3] + g)],
+         (7, 12): [(X7 - 0.7, BOX[7][1] - g), (X7 - 0.7, LOW), (AT[12][0], LOW), (AT[12][0], BOX[12][3] + g)]}
 for a, b in ARROWS:
     if (a, b) in ROUTE:
         continue
@@ -191,8 +193,8 @@ ALT = ("Twelve small boxes, one for each chapter of the book, with its number an
        "and Chapter 6 below it. An arrow goes up and right from 3 to 4, one goes right from 3 to 6, and one goes right "
        "from 4 to 5. Part III is at the bottom right. It has Chapter 7, with Chapter 8 to its left and Chapter 9 below "
        "it. Arrows go down from 5 to 7, and right and down from 6 to 7. Part IV is at the bottom left, with Chapter 11 "
-       "above Chapter 10 and Chapter 12 at the lower left. Four arrows leave Chapter 7: left to 8, down to 9, and down "
-       "and left to 10 and to 12. An arrow goes left from 8 to 11.")
+       "above Chapter 12 and Chapter 10 at the lower left. Three arrows leave Chapter 7: left to 8, down to 9, and down "
+       "and left to 12. Two arrows leave Chapter 8: left to 11, and down and left to 10.")
 
 
 @figure("g8-front-chapter-graph", size=(FULL, 2.75), alt=ALT)
