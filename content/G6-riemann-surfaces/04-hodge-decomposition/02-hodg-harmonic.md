@@ -6,7 +6,7 @@ A harmonic function on a compact surface is constant, as this section shows. So 
 
 ## The definition
 
-::: definition def:hodg-harmonic-differential (Harmonic differential)
+::: definition def:hodg-harmonic-differential (Harmonic differential) {lean="none: Mathlib has no differential forms on a manifold, and no exterior derivative or star operator on them"}
 Let $X$ be a Riemann surface. A **harmonic differential** on $X$ is a smooth $1$-form $\omega$ on $X$ with
 
 $$ d\omega = 0 \qquad \text{and} \qquad d \star \omega = 0 . $$ {#eq:hodg-harmonic}
@@ -18,7 +18,7 @@ $$ P_y = Q_x \qquad \text{and} \qquad P_x = - Q_y . $$ {#eq:hodg-harmonic-chart}
 
 These are the Cauchy-Riemann equations for $P - iQ$ when $P$ and $Q$ are real. A harmonic differential also satisfies $P_{xx} + P_{yy} = - Q_{yx} + Q_{xy} = 0$, and in the same way $Q$ is harmonic.
 
-::: proposition prop:hodg-harmonic-local (Local form)
+::: proposition prop:hodg-harmonic-local (Local form) {lean="none: the statement uses harmonic differentials on a surface, which Mathlib does not have"}
 A smooth $1$-form $\omega$ on $X$ is harmonic if and only if each point of $X$ has a neighbourhood $U$ and a complex harmonic function $u$ on $U$ with $\omega = du$ on $U$.
 :::
 
@@ -44,7 +44,7 @@ By @prop:sdf-star-conformal, $\star$ multiplies forms of type $(1, 0)$ by $-i$ a
 
 $$ \omega^{1, 0} = \tfrac{1}{2} (\omega + i \star \omega) , \qquad \omega^{0, 1} = \tfrac{1}{2} (\omega - i \star \omega) . $$ {#eq:hodg-parts-star}
 
-::: proposition prop:hodg-harmonic-split (Harmonic is holomorphic plus antiholomorphic)
+::: proposition prop:hodg-harmonic-split (Harmonic is holomorphic plus antiholomorphic) {lean="none: the statement uses harmonic differentials and the star operator on a surface, which Mathlib does not have"}
 A smooth $1$-form $\omega$ on $X$ is harmonic if and only if $\omega = \alpha + \bar\beta$ with $\alpha, \beta \in \Omega(X)$. The forms $\alpha$ and $\beta$ are unique. If $\omega$ is harmonic, then so are $\star \omega$ and $\bar\omega$.
 :::
 
@@ -56,7 +56,7 @@ Conversely, let $\alpha \in \Omega(X)$. Then $d\alpha = 0$ by the same theorem a
 
 For example, $\mathbb{P}^1$ has no holomorphic differential but $0$ (@prop:sdf-sphere-dz). So it has no harmonic differential but $0$. The surface $X_{a, b}$ of @ex:hodg-l-shape has the harmonic differentials $dz$ and $d\bar z$, and so $dx$ and $dy$. We shall see that there are two more dimensions of them.
 
-::: proposition prop:hodg-torus (Harmonic differentials on a torus)
+::: proposition prop:hodg-torus (Harmonic differentials on a torus) {lean="none: Mathlib has no de Rham cohomology and no differential forms on a manifold"}
 The harmonic differentials on $X = \mathbb{C}/\Lambda$ are the forms $a \, dx + b \, dy$ with $a, b \in \mathbb{C}$. Each class in $H^1(X; \mathbb{C})$ contains exactly one of them.
 :::
 

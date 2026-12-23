@@ -17,7 +17,7 @@ Let $F(x, y, z)$ be a homogeneous polynomial of degree $d \ge 1$, and let $C$ be
 
 By @eq:rsurf-euler, a common zero of the three partial derivatives is a zero of $F$. So the condition says that $C$ has no singular point.
 
-::: theorem thm:rsurf-projective-curve (Components of smooth projective curves are compact Riemann surfaces)
+::: theorem thm:rsurf-projective-curve (Components of smooth projective curves are compact Riemann surfaces) {lean="none: Mathlib has no complex manifold structure on projective space or on a smooth curve in it"}
 Let $C$ be a smooth projective plane curve given by $F$ of degree $d$.
 
 1. In the affine coordinates $(x, y)$ of $U_z$, the set $C \cap U_z$ is the zero set of $f(x, y) = F(x, y, 1)$. It is a smooth affine plane curve, or empty if $f$ is constant. The same holds for $U_x$ and $U_y$.

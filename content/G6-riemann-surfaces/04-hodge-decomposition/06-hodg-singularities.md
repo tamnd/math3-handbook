@@ -10,7 +10,7 @@ The construction for $n = 1$ on the square torus, along a horizontal line at the
 
 ## Poles without residues
 
-::: theorem thm:hodg-singularities (Differentials with given singularities)
+::: theorem thm:hodg-singularities (Differentials with given singularities) {lean="none: the proof needs the Hodge decomposition on a surface and the lemma on the logarithmic potential, which Mathlib does not have"}
 Let $X$ be a Riemann surface, compact or not.
 
 1. Let $p \in X$, let $z$ be a chart at $p$ with $z(p) = 0$, and let $n \ge 1$. There is a smooth function $v$ on $X \setminus \{ p \}$ such that $\tau = dv$ is a harmonic differential, $\tau - d(z^{-n})$ extends to a harmonic differential near $p$, and $\tau$ has finite norm outside each neighbourhood of $p$.

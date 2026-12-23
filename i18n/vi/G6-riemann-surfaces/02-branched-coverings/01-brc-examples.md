@@ -1,7 +1,7 @@
 ---
 title: Bốn ánh xạ
 source: content/G6-riemann-surfaces/02-branched-coverings/01-brc-examples.md
-source_hash: "89c01d19"
+source_hash: "c6392866"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $X$ là mặt Riemann compact của $y^2 = x^5 - 1$ trong Mục 1.7. Đó l�
 
 Cho $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ là một lưới (@def:ell-lattice), và cho $\wp$ là hàm Weierstrass của nó (@def:ell-wp). Hàm này eliptic, nên nó cho một hàm trên hình xuyến $\mathbb{C}/\Lambda$ (@def:ell-torus). Các cực điểm duy nhất của nó là các điểm của $\Lambda$, nơi nó có phần chính $1/z^2$. Vậy nó là một ánh xạ chỉnh hình $\wp \colon \mathbb{C}/\Lambda \to \mathbb{P}^1$, với $\wp(0) = \infty$.
 
-::: proposition prop:brc-wp-degree (Hàm $\wp$ trên hình xuyến)
+::: proposition prop:brc-wp-degree (Hàm $\wp$ trên hình xuyến) {lean="none: Mathlib không có định lý rằng một hàm eliptic có số không điểm bằng số cực điểm"}
 Mỗi giá trị $c \in \mathbb{P}^1$ được $\wp$ nhận tại hai điểm của $\mathbb{C}/\Lambda$, tính cả bội. Các tạo ảnh của $\wp(z)$ là $z$ và $-z$. Chúng trùng nhau đúng tại bốn điểm có $2z \in \Lambda$, đó là
 $$ 0 , \quad \tfrac{1}{2} \omega_1 , \quad \tfrac{1}{2} \omega_2 , \quad \tfrac{1}{2} (\omega_1 + \omega_2) , $$ {#eq:brc-half-periods}
 với các giá trị $\infty$, $e_1$, $e_3$ và $e_2$ của @prop:ell-distinct-roots, mỗi giá trị được nhận với bội $2$.
