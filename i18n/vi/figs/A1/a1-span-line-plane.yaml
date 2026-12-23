@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-span-line-plane.py in Vietnamese.
 '(a)~one vector: a line': '(a)~một vectơ: một đường thẳng'
 '(b)~two vectors: a plane': '(b)~hai vectơ: một mặt phẳng'
+alt:
+  a1-span-line-plane: (a) Các trục x, y, z và một đường thẳng qua gốc tọa độ, có mũi tên w1 và các chấm tại 2 w1 và âm w1. (b) Một mặt phẳng tô màu có kẻ lưới qua gốc tọa độ, chứa các mũi tên w1, w2 và w1 + w2, với các nét đứt khép kín hình bình hành.

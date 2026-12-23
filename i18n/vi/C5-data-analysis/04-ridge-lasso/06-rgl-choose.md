@@ -13,7 +13,7 @@ Cả hai phương pháp đều có một trọng số mà dữ liệu phải ch�
 @fig:rgl-test-error cho sai số kiểm tra @eq:rgl-test-error của hồi quy ridge tại 161 trọng số $10^{k/20}$ với $k = -40, \dots, 120$, và của lasso tại 100 trọng số của @sec:rgl-coordinate.
 
 ::: figure fig:rgl-test-error {fig=c5-rgl-test-error width=1}
-Sai số kiểm tra trên 400 mẫu rượu vang kiểm tra theo trọng số, trên các thang logarit giảm dần sang phải. Trái: hồi quy ridge, nhỏ nhất tại $\lambda = 224$. Phải: lasso, nhỏ nhất tại $\lambda = 0.0298$. Các đường chấm chấm đánh dấu bình phương tối thiểu, 0.436.
+Sai số kiểm tra trên 400 mẫu rượu vang kiểm tra theo trọng số, trên các thang lôgarit giảm dần sang phải. Trái: hồi quy ridge, nhỏ nhất tại $\lambda = 224$. Phải: lasso, nhỏ nhất tại $\lambda = 0.0298$. Các đường chấm chấm đánh dấu bình phương tối thiểu, 0.436.
 :::
 
 Hồi quy ridge có sai số kiểm tra nhỏ nhất, 0.430, tại $\lambda = 10^{2.35} = 224$, với $\operatorname{df}(\lambda) = 8.07$. Lasso có sai số kiểm tra nhỏ nhất, 0.432, tại $\lambda = 0.0298$, với sáu hệ số khác không: độ axit bay hơi, clorua, lưu huỳnh đioxit toàn phần, pH, sulphat và nồng độ cồn. Năm phép đo mà nó bỏ đi đúng là năm phép đo có thanh cắt qua 0 trong @fig:rgl-opening. Bình phương tối thiểu có 0.436, và phép dự đoán $\bar y$ có 0.635.

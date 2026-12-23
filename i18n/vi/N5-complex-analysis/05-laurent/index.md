@@ -1,5 +1,5 @@
 ---
-title: Chuỗi Laurent và điểm bất thường cô lập
+title: Chuỗi Laurent và điểm kỳ dị cô lập
 source: content/N5-complex-analysis/05-laurent/index.md
 source_hash: "db707a40"
 translator: agent
@@ -14,16 +14,16 @@ Ba hình vành khăn trên đó $f(z) = 1/(z(z - 1))$ là một tổng các lũy
 
 Một chuỗi như vậy là một chuỗi Laurent. Mục đầu tiên chứng tỏ rằng mỗi hàm chỉnh hình trên một hình vành khăn là tổng của một chuỗi Laurent, với các hệ số cho bởi các tích phân trên đường tròn. Mục thứ hai tính chuỗi Laurent từ các chuỗi lũy thừa đã biết. Nó tìm ra các số Bernoulli như là các hệ số của $z/(e^z - 1)$.
 
-Một điểm nơi một hàm không xác định, nhưng hàm chỉnh hình trên một đĩa thủng nhỏ quanh nó, là một điểm bất thường cô lập. Chuỗi Laurent trên đĩa thủng chia các điểm này thành ba loại. Tại một điểm bất thường bỏ được, hàm mở rộng thành một hàm chỉnh hình. Tại một cực điểm, nó dần tới $\infty$ như một lũy thừa của $1/(z - a)$. Tại một điểm bất thường cốt yếu, các giá trị của nó đến gần mọi số phức. Điểm $\infty$ cũng nằm trong cùng sơ đồ đó. Hệ quả là một hàm phân hình trên toàn bộ mặt cầu Riemann là một hàm hữu tỉ, và chứng minh cho ta phân thức đơn giản của nó.
+Một điểm nơi một hàm không xác định, nhưng hàm chỉnh hình trên một đĩa thủng nhỏ quanh nó, là một điểm kỳ dị cô lập. Chuỗi Laurent trên đĩa thủng chia các điểm này thành ba loại. Tại một điểm kỳ dị bỏ được, hàm mở rộng thành một hàm chỉnh hình. Tại một cực điểm, nó dần tới $\infty$ như một lũy thừa của $1/(z - a)$. Tại một điểm kỳ dị cốt yếu, các giá trị của nó đến gần mọi số phức. Điểm $\infty$ cũng nằm trong cùng sơ đồ đó. Hệ quả là một hàm phân hình trên toàn bộ mặt cầu Riemann là một hàm hữu tỉ, và chứng minh cho ta phân thức đơn giản của nó.
 
 ## Mục tiêu
 
 Sau chương này bạn có thể:
 
 - tìm chuỗi Laurent của một hàm trên mỗi hình vành khăn nơi nó chỉnh hình, và tìm các hệ số của nó dưới dạng tích phân;
-- quyết định một điểm bất thường cô lập là bỏ được, là cực điểm hay là cốt yếu, và tìm cấp của một cực điểm;
-- dùng các định lý của Riemann và của Casorati và Weierstrass để tìm hành vi của một hàm gần một điểm bất thường;
-- tìm điểm bất thường của một hàm tại $\infty$, và viết một hàm hữu tỉ dưới dạng một đa thức cộng các phần chính của nó;
+- quyết định một điểm kỳ dị cô lập là bỏ được, là cực điểm hay là cốt yếu, và tìm cấp của một cực điểm;
+- dùng các định lý của Riemann và của Casorati và Weierstrass để tìm hành vi của một hàm gần một điểm kỳ dị;
+- tìm điểm kỳ dị của một hàm tại $\infty$, và viết một hàm hữu tỉ dưới dạng một đa thức cộng các phần chính của nó;
 - tính các hệ số Laurent từ các giá trị trên một đường tròn bằng công thức hình thang.
 
 ## Kiến thức cần có

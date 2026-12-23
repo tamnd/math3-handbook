@@ -13,7 +13,7 @@ Vậy câu hỏi của chương này là: $\operatorname{Cl}(K)$ lớn đến đ
 
 ## Các con số
 
-Bảng dưới đây liệt kê cấp của $\operatorname{Cl}(K)$ với các trường bậc hai $K = \mathbb{Q}(\sqrt{-d})$ và $K = \mathbb{Q}(\sqrt d)$ với $d$ không có nhân tử bình phương từ $2$ đến $47$. Các cột $-d$ cho cấp với $\mathbb{Q}(\sqrt{-d})$, và các cột $+d$ cho cấp với $\mathbb{Q}(\sqrt d)$. @sec:fcls-finite gọi cấp này là số lớp $h_K$.
+Bảng dưới đây liệt kê cấp của $\operatorname{Cl}(K)$ với các trường bậc hai $K = \mathbb{Q}(\sqrt{-d})$ và $K = \mathbb{Q}(\sqrt d)$ với $d$ không có ước chính phương từ $2$ đến $47$. Các cột $-d$ cho cấp với $\mathbb{Q}(\sqrt{-d})$, và các cột $+d$ cho cấp với $\mathbb{Q}(\sqrt d)$. @sec:fcls-finite gọi cấp này là số lớp $h_K$.
 
 | $d$ | $-d$ | $+d$ | $d$ | $-d$ | $+d$ | $d$ | $-d$ | $+d$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

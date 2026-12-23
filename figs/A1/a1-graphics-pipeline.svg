@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.53pt" height="133.77pt" viewBox="0 0 372.53 133.77">
 <!-- figure a1-graphics-pipeline from figs/A1/a1-graphics-pipeline.py, function pipeline; fig:graphics-pipeline -->
-<metadata id="m3-figure">{"name": "a1-graphics-pipeline", "source": "figs/A1/a1-graphics-pipeline.py", "function": "pipeline", "labels": ["fig:graphics-pipeline"], "sha256": "3ed49d02b4bb9247892f9a716dc4489e7144e51cb1562752dc77e15a81e978b8"}</metadata>
+<metadata id="m3-figure">{"name": "a1-graphics-pipeline", "source": "figs/A1/a1-graphics-pipeline.py", "function": "pipeline", "labels": ["fig:graphics-pipeline"], "sha256": "38977f7cf3bccc267c21c7b0209819cbc22dbce9644f7e3d746ffaa8d4c2cc10", "alt": "(a) A wire cube on axes x, y, z, hidden edges dotted. (b) A dot labelled camera with axes x, y and minus z; thin rays join it to the corners of the cube, and the face nearest it is shaded. (c) The cube in perspective, the shaded near face large and the far face small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="102.39pt" viewBox="0 0 378.07 102.39">
 <!-- figure a1-inverse-undo from figs/A1/a1-inverse-undo.py, function inverse_undo; fig:inverse-undo -->
-<metadata id="m3-figure">{"name": "a1-inverse-undo", "source": "figs/A1/a1-inverse-undo.py", "function": "inverse_undo", "labels": ["fig:inverse-undo"], "sha256": "3d24bac5bb4a9ed328e2f9087793c3ba580851bc69085339476f566516187d5e"}</metadata>
+<metadata id="m3-figure">{"name": "a1-inverse-undo", "source": "figs/A1/a1-inverse-undo.py", "function": "inverse_undo", "labels": ["fig:inverse-undo"], "sha256": "a8465c2a84a6cb6b2c6a653ae116f5558b478b9b63c4df27ac8fb3c568f1b9dc", "alt": "Three grids with a shaded house and its door. (a) The house upright. (b) The house squeezed into a thin slanted shape on a slanted grid, the house dashed. (c) The house upright again, the slanted shape dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

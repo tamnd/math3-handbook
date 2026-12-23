@@ -148,7 +148,7 @@ theorem lipschitz_bv (f : ℝ → ℝ) {C : NNReal} {a b : ℝ} (hab : a ≤ b)
 
 ::: solution exr:bv-jordan-minimal
 1. Let $x < y$. For each partition of $[x, y]$, $|\Delta f_i| \le \Delta g_i + \Delta h_i$, so $V_x^y(f) \le (g(y) - g(x)) + (h(y) - h(x))$. With $v(y) - v(x) = V_x^y(f)$ (@prop:bv-additive) and @eq:bv-jordan,
-$$ p(y) - p(x) = \tfrac12 \big( V_x^y(f) + f(y) - f(x) \big) \le \tfrac12 \big( (g(y) - g(x)) + (h(y) - h(x)) + (g(y) - g(x)) - (h(y) - h(x)) \big) , $$
+$$ \begin{aligned} p(y) - p(x) &= \tfrac12 \big( V_x^y(f) + f(y) - f(x) \big) \\ &\le \tfrac12 \big( (g(y) - g(x)) + (h(y) - h(x)) + (g(y) - g(x)) - (h(y) - h(x)) \big) , \end{aligned} $$
 which is $g(y) - g(x)$. So $g - p$ is increasing, and $h - n = g - p - f(a)$ is increasing too.
 2. Part 1 with $x = a$ and $y = b$ gives $V_a^b(f) \le (g(b) - g(a)) + (h(b) - h(a))$. The pair $(p, n)$ gives equality, since $p(b) + n(b) = v(b)$ and $p(a) = n(a) = 0$.
 :::

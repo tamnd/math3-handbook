@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.01pt" height="146.6pt" viewBox="0 0 251.01 146.6">
 <!-- figure a1-three-vectors from figs/A1/a1-three-vectors.py, function third; fig:three-vectors -->
-<metadata id="m3-figure">{"name": "a1-three-vectors", "source": "figs/A1/a1-three-vectors.py", "function": "third", "labels": ["fig:three-vectors"], "sha256": "f1f2861c410339290e862cc733af124b1d90368a72f2b19eacba3486ca5293f4"}</metadata>
+<metadata id="m3-figure">{"name": "a1-three-vectors", "source": "figs/A1/a1-three-vectors.py", "function": "third", "labels": ["fig:three-vectors"], "sha256": "8443e2838f923d382bca337408ea5ace029d23cbd00a35c93fd300717debad98", "alt": "Both panels show axes x, y, z and a shaded slanted plane with arrows w1 and w2. (a) A bold arrow w3 to the far corner of the dashed parallelogram on w1 and w2. (b) A bold arrow e3 up the z axis, with a dashed segment from its tip to a dot on the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,5 +1,5 @@
 ---
-title: Phép định giá và luật mũ
+title: Phép lấy giá trị và luật mũ
 source: content/G1-topology/12-function-spaces/04-fsp-evaluation.md
 source_hash: "838fad39"
 translator: agent
@@ -8,8 +8,8 @@ reviewed_by: ""
 
 Một không gian ánh xạ có ích khi ta tính toán được với các điểm của nó: áp một ánh xạ vào một điểm, và chuyển qua lại giữa các ánh xạ hai biến và các họ ánh xạ một biến.
 
-::: definition def:fsp-evaluation (Ánh xạ định giá)
-Cho $X$ và $Y$ là các không gian tôpô. **Ánh xạ định giá** là $\operatorname{ev} \colon C(X, Y) \times X \to Y$, $\operatorname{ev}(f, x) = f(x)$.
+::: definition def:fsp-evaluation (Ánh xạ lấy giá trị)
+Cho $X$ và $Y$ là các không gian tôpô. **Ánh xạ lấy giá trị** là $\operatorname{ev} \colon C(X, Y) \times X \to Y$, $\operatorname{ev}(f, x) = f(x)$.
 :::
 
 ::: lean def:fsp-evaluation
@@ -17,7 +17,7 @@ Cho $X$ và $Y$ là các không gian tôpô. **Ánh xạ định giá** là $\op
 
 Với mỗi $f$ cố định, ánh xạ $x \mapsto f(x)$ liên tục. Với mỗi $x$ cố định, ánh xạ $f \mapsto f(x)$ liên tục, vì $V(\{ x \}, U)$ là mở. Muốn liên tục theo cả hai biến cùng lúc, ta cần một điều kiện trên $X$.
 
-::: theorem thm:fsp-evaluation (Phép định giá liên tục)
+::: theorem thm:fsp-evaluation (Phép lấy giá trị liên tục)
 Nếu $X$ là một không gian Hausdorff compact địa phương thì $\operatorname{ev} \colon C(X, Y) \times X \to Y$ liên tục với mọi không gian $Y$.
 :::
 
@@ -28,7 +28,7 @@ Cho $(f, x) \in C(X, Y) \times X$, và cho $W$ là một tập mở của $Y$ v�
 ::: lean thm:fsp-evaluation
 :::
 
-Điều kiện này cần thiết: với $X = \mathbb{Q}$ và $Y = \mathbb{R}$, phép định giá không liên tục (@exr:fsp-eval-rationals). Cho $f \colon X \times Y \to Z$ là một ánh xạ hai biến. Với mỗi $x$, gọi $\hat{f}(x) \colon Y \to Z$ là ánh xạ $y \mapsto f(x, y)$. Vậy $\hat{f}$ gửi một điểm của $X$ thành một ánh xạ, và $\hat{f}(x)(y) = f(x, y)$.
+Điều kiện này cần thiết: với $X = \mathbb{Q}$ và $Y = \mathbb{R}$, phép lấy giá trị không liên tục (@exr:fsp-eval-rationals). Cho $f \colon X \times Y \to Z$ là một ánh xạ hai biến. Với mỗi $x$, gọi $\hat{f}(x) \colon Y \to Z$ là ánh xạ $y \mapsto f(x, y)$. Vậy $\hat{f}$ gửi một điểm của $X$ thành một ánh xạ, và $\hat{f}(x)(y) = f(x, y)$.
 
 ::: theorem thm:fsp-exponential-law (Luật mũ)
 Cho $X$, $Y$ và $Z$ là các không gian tôpô và $f \colon X \times Y \to Z$ là một ánh xạ.
@@ -38,7 +38,7 @@ Cho $X$, $Y$ và $Z$ là các không gian tôpô và $f \colon X \times Y \to Z$
 :::
 
 ::: proof
-1. Ánh xạ $\hat{f}(x)$ là hợp của $f$ với ánh xạ liên tục $y \mapsto (x, y)$. Cho $x \in X$ với $\hat{f}(x) \in V(K, U)$, tức là $f(\{ x \} \times K) \subseteq U$. Tập $f^{-1}(U)$ mở và chứa $\{ x \} \times K$. Theo bổ đề ống (@thm:tcpt-tube), có một tập mở $N \ni x$ với $N \times K \subseteq f^{-1}(U)$. Khi đó $\hat{f}(N) \subseteq V(K, U)$. Vậy tạo ảnh của mỗi tập tiền cơ sở là mở.
+1. Ánh xạ $\hat{f}(x)$ là hợp của $f$ với ánh xạ liên tục $y \mapsto (x, y)$. Cho $x \in X$ với $\hat{f}(x) \in V(K, U)$, tức là $f(\{ x \} \times K) \subseteq U$. Tập $f^{-1}(U)$ mở và chứa $\{ x \} \times K$. Theo bổ đề ống (@thm:tcpt-tube), có một tập mở $N \ni x$ với $N \times K \subseteq f^{-1}(U)$. Khi đó $\hat{f}(N) \subseteq V(K, U)$. Vậy nghịch ảnh của mỗi tập tiền cơ sở là mở.
 2. Ánh xạ $f$ là hợp của $\hat{f} \times \mathrm{id}_Y \colon X \times Y \to C(Y, Z) \times Y$ với $\operatorname{ev}$, và $\operatorname{ev}$ liên tục theo @thm:fsp-evaluation.
 :::
 
@@ -48,7 +48,7 @@ Cho $X$, $Y$ và $Z$ là các không gian tôpô và $f \colon X \times Y \to Z$
 Vậy khi $Y$ là không gian Hausdorff compact địa phương, ánh xạ $f \mapsto \hat{f}$ là một song ánh từ $C(X \times Y, Z)$ lên $C(X, C(Y, Z))$. Nếu viết $Z^Y$ cho tập các ánh xạ, đẳng thức này thành $Z^{X \times Y} = (Z^Y)^X$, giống như với lũy thừa của các số. Đó là lý do của tên gọi (@fig:fsp-curry). Trong khoa học máy tính, $\hat{f}$ được gọi là dạng *curry* của $f$, theo tên Haskell Curry.
 
 ::: figure fig:fsp-curry {fig=g1-fsp-curry width=0.75}
-Luật mũ. Một ánh xạ liên tục $f$ hai biến cho ánh xạ liên tục $\hat{f}$ vào không gian ánh xạ, và ta lấy lại $f$ từ $\hat{f}$ qua phép định giá: $f = \operatorname{ev} \circ (\hat{f} \times \mathrm{id}_Y)$. Chiều về cần $Y$ là một không gian Hausdorff compact địa phương.
+Luật mũ. Một ánh xạ liên tục $f$ hai biến cho ánh xạ liên tục $\hat{f}$ vào không gian ánh xạ, và ta lấy lại $f$ từ $\hat{f}$ qua phép lấy giá trị: $f = \operatorname{ev} \circ (\hat{f} \times \mathrm{id}_Y)$. Chiều về cần $Y$ là một không gian Hausdorff compact địa phương.
 :::
 
 ## Đồng luân là đường đi

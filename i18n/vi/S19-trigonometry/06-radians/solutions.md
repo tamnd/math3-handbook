@@ -109,7 +109,7 @@ Tốc độ góc là $\frac{2\pi}{24}$ radian trên giờ. Tốc độ là $42\,
 :::
 
 ::: hint exr:rad-polygons
-(a) Mỗi cạnh là đáy của một tam giác cân có hai cạnh bên bằng 1 và góc $\frac{2\pi}{n}$ tại $O$. Đường phân giác của góc này chia cạnh đó thành hai nửa, mỗi nửa dài $\sin\frac{\pi}{n}$. (b) $\sin\frac{\pi}{n} < \frac{\pi}{n}$, nên $2n\sin\frac{\pi}{n} < 2\pi$. (c) Chia (b) cho 2, và dùng $\frac{\pi}{n} < \tan\frac{\pi}{n}$ từ @thm:rad-squeeze với $n \ge 3$. Các chặn là 3 và 3,4641 với $n = 6$; 3,1058 và 3,2154 với $n = 12$; và 3,1410 và 3,1427 với $n = 96$.
+(a) Mỗi cạnh là đáy của một tam giác cân có hai cạnh bên bằng 1 và góc $\frac{2\pi}{n}$ tại $O$. Đường phân giác của góc này chia cạnh đó thành hai nửa, mỗi nửa dài $\sin\frac{\pi}{n}$. (b) $\sin\frac{\pi}{n} < \frac{\pi}{n}$, nên $2n\sin\frac{\pi}{n} < 2\pi$. (c) Chia (b) cho 2, và dùng $\frac{\pi}{n} < \tan\frac{\pi}{n}$ từ @thm:rad-squeeze với $n \ge 3$. Các cận là 3 và 3,4641 với $n = 6$; 3,1058 và 3,2154 với $n = 12$; và 3,1410 và 3,1427 với $n = 96$.
 :::
 
 ::: hint exr:rad-sin-lower

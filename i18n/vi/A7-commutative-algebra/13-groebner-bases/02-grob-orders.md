@@ -37,7 +37,7 @@ Cố định một thứ tự đơn thức trên $P$. Mọi tập khác rỗng c
 Cho $M$ là một tập khác rỗng các đơn thức. Theo bổ đề Dickson (A4, @thm:noeth-dickson), có hữu hạn phần tử $m_1, \dots, m_s$ của $M$ sinh ra iđêan $(M)$. Mọi $m \in M$ là bội của một $m_i$ nào đó (A4, @lem:noeth-monomial-membership), nên $m \ge m_i$. Do đó phần tử nhỏ nhất trong $m_1, \dots, m_s$ là phần tử nhỏ nhất của $M$. Một dãy giảm vô hạn sẽ là một tập không có phần tử nhỏ nhất.
 :::
 
-Theo lex trên $k[x, y]$, có vô hạn đơn thức nhỏ hơn $x$, đó là mọi lũy thừa của $y$. Mệnh đề vẫn nói rằng mọi dãy giảm đều dừng, nhưng nó không cho chặn nào cho số bước. Tính chất 2 là cần thiết: nếu $1 > x$, thì $1 > x > x^2 > \cdots$ không bao giờ kết thúc.
+Theo lex trên $k[x, y]$, có vô hạn đơn thức nhỏ hơn $x$, đó là mọi lũy thừa của $y$. Mệnh đề vẫn nói rằng mọi dãy giảm đều dừng, nhưng nó không cho cận nào cho số bước. Tính chất 2 là cần thiết: nếu $1 > x$, thì $1 > x > x^2 > \cdots$ không bao giờ kết thúc.
 
 ## Hạng tử cao nhất
 

@@ -51,10 +51,10 @@ Hàm dưới dấu tích phân thứ nhất bị chặn bởi $\sup |f'|$, và t
 
 Vậy $H f$ là tích chập của $f$ với $\frac{1}{\pi x}$, lấy như một [[cauchy-principal-value|giá trị chính]] tại $0$ và ở vô cực, như trong @def:res-principal-value. Với hàm hộp $\mathbf{1}_{[-1, 1]}$ và $x \ne \pm 1$, tập các $y$ với $x - 1 \le y \le x + 1$ và $\varepsilon < |y| < \frac{1}{\varepsilon}$ là một hoặc hai khoảng, và các tích phân của $\frac1y$ trên chúng cho
 $$ H \mathbf{1}_{[-1, 1]}(x) = \frac{1}{\pi} \ln \Big| \frac{x + 1}{x - 1} \Big| . $$ {#eq:plch-hilbert-box}
-Theo phần đầu của @prop:plch-principal-value điều này đúng hầu khắp nơi. @fig:plch-hilbert cho thấy các đỉnh logarit tại các bước nhảy.
+Theo phần đầu của @prop:plch-principal-value điều này đúng hầu khắp nơi. @fig:plch-hilbert cho thấy các đỉnh lôgarit tại các bước nhảy.
 
 ::: figure fig:plch-hilbert {fig=n8-plch-hilbert width=0.85}
-Hàm hộp $\mathbf{1}_{[-1, 1]}$ (nét đứt) và biến đổi Hilbert $\frac{1}{\pi} \ln \big| \frac{x + 1}{x - 1} \big|$ của nó. Biến đổi này lẻ, với các đỉnh logarit tại $\pm 1$. Nó nhận giá trị $\frac{\ln 3}{\pi} = 0.3497$ tại $2$ và tại $\frac12$, và nó giảm như $\frac{2}{\pi x}$. Tích phân của bình phương của nó là $2$, như với hàm hộp.
+Hàm hộp $\mathbf{1}_{[-1, 1]}$ (nét đứt) và biến đổi Hilbert $\frac{1}{\pi} \ln \big| \frac{x + 1}{x - 1} \big|$ của nó. Biến đổi này lẻ, với các đỉnh lôgarit tại $\pm 1$. Nó nhận giá trị $\frac{\ln 3}{\pi} = 0.3497$ tại $2$ và tại $\frac12$, và nó giảm như $\frac{2}{\pi x}$. Tích phân của bình phương của nó là $2$, như với hàm hộp.
 :::
 
 Ví dụ cho thấy điều gì hỏng bên ngoài $L^2$. Hàm hộp bị chặn và khả tích, nhưng biến đổi Hilbert của nó không bị chặn gần $\pm 1$, và cũng không khả tích, vì nó cư xử như $\frac{2}{\pi |x|}$ ở vô cực. Với $1 < p < \infty$ không có chỗ hỏng nào như vậy. M. Riesz chứng minh năm 1928 rằng có một hằng số $C_p$ với $\lVert H f \rVert_p \le C_p \lVert f \rVert_p$ cho $f \in L^2 \cap L^p$, nên $H$ mở rộng thành một toán tử bị chặn của $L^p$. Điều tương tự đúng cho hàm liên hợp trên đường tròn [@riesz1928]. Ta phát biểu điều này mà không chứng minh.

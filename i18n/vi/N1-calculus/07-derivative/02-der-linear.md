@@ -39,7 +39,7 @@ $$ 0 < 2 + \frac h4 - \sqrt{4 + h} = \frac{h^2/16}{2 + h/4 + \sqrt{4 + h}} < \fr
 3. Với $1/x$ tại $a = 1$, đạo hàm là $-1$, nên $1/(1 + h) \approx 1 - h$. Sai số là $1/(1 + h) - (1 - h) = h^2/(1 + h)$, nhỏ so với $h$.
 :::
 
-Xấp xỉ này tốt khi gần $a$ và có thể kém khi xa $a$. Tiếp tuyến của $\sqrt x$ tại 4 cho $\sqrt 9 \approx 2 + 5/4 = 3.25$, với sai số $0.25$. Chương 9 thêm các số hạng chứa $h^2$, $h^3$ và các lũy thừa cao hơn, và chứng minh các chặn cho sai số tại một khoảng cách cho trước từ $a$.
+Xấp xỉ này tốt khi gần $a$ và có thể kém khi xa $a$. Tiếp tuyến của $\sqrt x$ tại 4 cho $\sqrt 9 \approx 2 + 5/4 = 3.25$, với sai số $0.25$. Chương 9 thêm các số hạng chứa $h^2$, $h^3$ và các lũy thừa cao hơn, và chứng minh các cận cho sai số tại một khoảng cách cho trước từ $a$.
 
 Dạng @eq:der-linear-approximation là dạng mà các tập sau mở rộng. Với một hàm hai biến, một hệ số góc duy nhất là không đủ; đạo hàm tại một điểm trở thành một ánh xạ tuyến tính, và $Lh$ trở thành ánh xạ này tác động lên một vectơ $h$. Tỉ sai phân của @def:derivative không còn nghĩa ở đó, vì ta không thể chia cho một vectơ, nhưng điều kiện “sai số nhỏ so với $h$” thì vẫn có nghĩa.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.09pt" height="154.98pt" viewBox="0 0 311.09 154.98">
 <!-- figure s16-ctr-opening from figs/S16/s16-ctr-figs.py, function opening; fig:ctr-opening -->
-<metadata id="m3-figure">{"name": "s16-ctr-opening", "source": "figs/S16/s16-ctr-figs.py", "function": "opening", "labels": ["fig:ctr-opening"], "sha256": "a4401d1200c7f00ff2a3d3ced298990e00f14d4447df5d4b838368deaee7fc47"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-opening", "source": "figs/S16/s16-ctr-figs.py", "function": "opening", "labels": ["fig:ctr-opening"], "sha256": "6c549e8c61901fd831a32590749fa6ab8899282f13665753747699f89e959dfb", "alt": "Two shaded paper triangles with dashed folds. (a) Acute: the folds cross at H inside. (b) Obtuse, long and thin: dotted segments extend the two short sides, and the folds meet at H far above the triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

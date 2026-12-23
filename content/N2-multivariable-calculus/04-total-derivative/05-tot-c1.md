@@ -44,7 +44,7 @@ is not continuous at the origin. It equals $1/y$ on the line $x = 0$, while $f_x
 :::
 
 The implications between our notions form a chain:
-$$ C^1 \text{ on a neighbourhood of } \mathbf{a} \;\Longrightarrow\; \text{differentiable at } \mathbf{a} \;\Longrightarrow\; \text{all directional derivatives at } \mathbf{a} \;\Longrightarrow\; \text{all partial derivatives at } \mathbf{a} . $$
+$$ \begin{aligned} C^1 \text{ on a neighbourhood of } \mathbf{a} &\;\Longrightarrow\; \text{differentiable at } \mathbf{a} \\ &\;\Longrightarrow\; \text{all directional derivatives at } \mathbf{a} \\ &\;\Longrightarrow\; \text{all partial derivatives at } \mathbf{a} . \end{aligned} $$
 The examples of @sec:tot-not-enough show that the last two arrows do not reverse.
 
 ::: pitfall pit:tot-c1-not-necessary (A differentiable map need not be of class $C^1$)

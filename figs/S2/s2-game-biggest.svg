@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.27pt" height="72.16pt" viewBox="0 0 285.27 72.16">
 <!-- figure s2-game-biggest from figs/S2/s2-game-biggest.py, function game; fig:game-biggest -->
-<metadata id="m3-figure">{"name": "s2-game-biggest", "source": "figs/S2/s2-game-biggest.py", "function": "game", "labels": ["fig:game-biggest"], "sha256": "521676a892a8243c667ca17ca6e3b8627a5ff3245bb6c367cc8a930133c6456d"}</metadata>
+<metadata id="m3-figure">{"name": "s2-game-biggest", "source": "figs/S2/s2-game-biggest.py", "function": "game", "labels": ["fig:game-biggest"], "sha256": "f025ad52fa13a839edfb6b5f617b83659feede70bb7940eb2ac8fde5e8b86e2e", "alt": "(a) Roll three dice: the dice show 2, 5 and 4. (b) Make the biggest number: three boxes headed hundreds, tens and ones hold the digits 5, 4 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

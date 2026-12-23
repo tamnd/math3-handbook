@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.84pt" height="111.54pt" viewBox="0 0 260.84 111.54">
 <!-- figure s8-pzr-opening from figs/S8/s8-pzr-squares.py, function opening; fig:pzr-opening -->
-<metadata id="m3-figure">{"name": "s8-pzr-opening", "source": "figs/S8/s8-pzr-squares.py", "function": "opening", "labels": ["fig:pzr-opening"], "sha256": "19f66d91df9b80d1a04c4e96e9fcef3f311612e71acf78134f9281678ca3a2e4"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pzr-opening", "source": "figs/S8/s8-pzr-squares.py", "function": "opening", "labels": ["fig:pzr-opening"], "sha256": "c2cdce4b15b76dd0c3cb6bc133ac4d943e3a96730139689cc44f49d8b20b2605", "alt": "On the left, an empty 3 by 3 square of 9 boxes. On the right, 9 number cards, 1 to 9, laid out in three rows of three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

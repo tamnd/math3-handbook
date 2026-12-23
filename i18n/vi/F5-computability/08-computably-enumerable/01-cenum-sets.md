@@ -49,7 +49,7 @@ Chứng minh của $2 \Rightarrow 1$ chạy đan xen trên các cặp $(u, t)$, 
 
 Các tập c.e. đóng với phép và, phép hoặc, $\exists$ và $\forall$ bị chặn, nhưng không đóng với phép phủ định hay $\forall$ không bị chặn.
 
-::: proposition prop:cenum-union (Tính đóng với hợp, giao và tạo ảnh)
+::: proposition prop:cenum-union (Tính đóng với hợp, giao và nghịch ảnh)
 Nếu $A$ và $B$ là c.e., thì $A \cup B$ và $A \cap B$ cũng vậy. Nếu $f$ toàn phần và tính được và $B$ là c.e., thì $f^{-1}(B)$ là c.e. Nói riêng, nếu $A \le_m B$ và $B$ là c.e., thì $A$ là c.e.
 :::
 

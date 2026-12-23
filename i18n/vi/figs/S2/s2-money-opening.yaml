@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-money-opening.py in Vietnamese.
 "Ben's coins": 'các đồng xu của Ben'
 'the toy car': 'chiếc ô tô đồ chơi'
+alt:
+  s2-money-opening: 'Bên trái là các đồng xu của Ben xếp thành hàng: 10, 10, 5, 5, 2, 2 và 1. Bên phải là chiếc ô tô đồ chơi có nhãn giá 35.'

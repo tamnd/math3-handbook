@@ -6,21 +6,21 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hình số tám và đường thẳng trù mật không phải là đa tạp con nhúng, nhưng chúng là ảnh của các phép dìm đơn ánh, và ta có thể cho chúng cấu trúc của miền xác định. Mục này đặt tên cho các tập con như vậy và chỉ ra điều gì hỏng khi tôpô không phải là tôpô không gian con.
+Hình số tám và đường thẳng trù mật không phải là đa tạp con nhúng, nhưng chúng là ảnh của các phép dìm đơn ánh, và ta có thể cho chúng cấu trúc của miền xác định. Mục này đặt tên cho các tập con như vậy và chỉ ra điều gì hỏng khi tôpô không phải là tôpô con.
 
 ## Định nghĩa và ví dụ
 
 ::: definition def:sie-immersed-submanifold (Đa tạp con dìm)
-Một **đa tạp con dìm** của $M$ là một tập con $S \subseteq M$ cùng với một tôpô và một cấu trúc trơn, không nhất thiết là tôpô không gian con, sao cho phép bao hàm $\iota \colon S \to M$ là một phép dìm trơn.
+Một **đa tạp con dìm** của $M$ là một tập con $S \subseteq M$ cùng với một tôpô và một cấu trúc trơn, không nhất thiết là tôpô con, sao cho phép bao hàm $\iota \colon S \to M$ là một phép dìm trơn.
 :::
 
 Mỗi đa tạp con nhúng là một đa tạp con dìm. Nếu $F \colon P \to M$ là một phép dìm đơn ánh thì ảnh $F(P)$ của nó là một đa tạp con dìm: cho $F(P)$ tôpô và cấu trúc trơn làm cho song ánh $F \colon P \to F(P)$ là một vi phôi. Khi đó phép bao hàm của $F(P)$ là $F \circ F^{-1}$, một phép dìm. Ngược lại, mỗi đa tạp con dìm là ảnh của phép dìm đơn ánh $\iota$. Vậy các đa tạp con dìm chính là ảnh của các phép dìm đơn ánh, với cấu trúc được chuyển sang.
 
 Cấu trúc không được xác định bởi tập con. Cho $E$ là hình số tám, ảnh của $\beta(t) = (\sin 2t, \sin t)$ trên $(-\pi, \pi)$. Ánh xạ $\tilde\beta(t) = \beta(t + \pi) = (\sin 2t, -\sin t)$ trên $(-\pi, \pi)$ cũng là một phép dìm đơn ánh có ảnh $E$. Nó đi qua gốc tọa độ tại $t = 0$, như $\beta$, nhưng theo nhánh kia:
 $$ \beta'(0) = (2, 1) , \qquad \tilde\beta'(0) = (2, -1) . $$
-Vậy $E$ có hai cấu trúc $E_\beta$ và $E_{\tilde\beta}$ của đa tạp con dìm, với hai đường tiếp tuyến $T_{(0,0)}E$ khác nhau. Trong $E_\beta$, một cung nhỏ quanh gốc tọa độ là cung có hệ số góc $1/2$. Trong $E_{\tilde\beta}$, đó là cung có hệ số góc $-1/2$. Không cấu trúc nào có tôpô không gian con, vì theo @prop:sie-figure-eight không ánh xạ nào trong hai ánh xạ là một đồng phôi lên $E$ với tôpô đó.
+Vậy $E$ có hai cấu trúc $E_\beta$ và $E_{\tilde\beta}$ của đa tạp con dìm, với hai đường tiếp tuyến $T_{(0,0)}E$ khác nhau. Trong $E_\beta$, một cung nhỏ quanh gốc tọa độ là cung có hệ số góc $1/2$. Trong $E_{\tilde\beta}$, đó là cung có hệ số góc $-1/2$. Không cấu trúc nào có tôpô con, vì theo @prop:sie-figure-eight không ánh xạ nào trong hai ánh xạ là một đồng phôi lên $E$ với tôpô đó.
 
-Đường thẳng trù mật $\gamma(\mathbb{R}) \subseteq T^2$ của @prop:sie-dense-line là một đa tạp con dìm có số chiều $1$. Tôpô của nó là tôpô của $\mathbb{R}$, và nó khác xa tôpô không gian con: mỗi đĩa mở nhỏ của $T^2$ cắt $\gamma(\mathbb{R})$ theo vô hạn khoảng rời nhau của đường thẳng.
+Đường thẳng trù mật $\gamma(\mathbb{R}) \subseteq T^2$ của @prop:sie-dense-line là một đa tạp con dìm có số chiều $1$. Tôpô của nó là tôpô của $\mathbb{R}$, và nó khác xa tôpô con: mỗi đĩa mở nhỏ của $T^2$ cắt $\gamma(\mathbb{R})$ theo vô hạn khoảng rời nhau của đường thẳng.
 
 ## Ánh xạ vào đa tạp con
 
@@ -38,7 +38,7 @@ Cho $S \subseteq M$ là một đa tạp con dìm và $G \colon P \to M$ là mộ
 $$ \varphi_0 \circ G = \pi \circ \psi \circ G , $$
 và vế phải trơn, vì $G$ trơn khi xem là ánh xạ vào $M$. Vậy $G$ trơn khi xem là ánh xạ vào $S$ gần $p$.
 
-*Phần 2.* Nếu $S$ có tôpô không gian con thì một ánh xạ vào $S$ liên tục khi và chỉ khi nó liên tục khi xem là ánh xạ vào $M$, và $G$ có tính chất này.
+*Phần 2.* Nếu $S$ có tôpô con thì một ánh xạ vào $S$ liên tục khi và chỉ khi nó liên tục khi xem là ánh xạ vào $M$, và $G$ có tính chất này.
 :::
 
 Tính liên tục trong phần 1 có thể không thỏa mãn. Lấy $S = E_\beta$ và ánh xạ trơn $\tilde\beta \colon (-\pi, \pi) \to \mathbb{R}^2$, có giá trị trong $E$. Khi xem là ánh xạ vào $E_\beta$, nó là $\beta \circ \tau$, trong đó $\tau = \beta^{-1} \circ \tilde\beta$ là

@@ -55,7 +55,7 @@ Cho $\boldsymbol{\beta}$ là một đường oval có độ dài $L$ và độ c
 ::: exercise exr:gpc-curvature-bound {level=2}
 1. Một đường cong đóng trong không gian có $\kappa \le 1/R$ ở mọi nơi. Chứng tỏ rằng độ dài của nó ít nhất là $2\pi R$.
 2. Một đường cong phẳng đóng thuộc lớp $C^2$ có chỉ số quay $n \ne 0$ và $\lvert \kappa_s \rvert \le 1/R$. Chứng tỏ rằng độ dài của nó ít nhất là $2\pi R\lvert n \rvert$.
-3. Chứng tỏ rằng cả hai chặn đều đạt được.
+3. Chứng tỏ rằng cả hai cận đều đạt được.
 :::
 
 ::: exercise exr:gpc-epicycle-proof {level=3}

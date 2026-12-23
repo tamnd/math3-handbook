@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.06pt" height="151.37pt" viewBox="0 0 187.06 151.37">
 <!-- figure s16-cir-tangent-chord from figs/S16/s16-cir-figs.py, function tangent_chord; fig:cir-tangent-chord -->
-<metadata id="m3-figure">{"name": "s16-cir-tangent-chord", "source": "figs/S16/s16-cir-figs.py", "function": "tangent_chord", "labels": ["fig:cir-tangent-chord"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-tangent-chord", "source": "figs/S16/s16-cir-figs.py", "function": "tangent_chord", "labels": ["fig:cir-tangent-chord"], "sha256": "daa010fb641088867b0abba7d405004cc6e8e43eb875195849efc1960ae77b29", "alt": "Đường tròn tâm O, A ở đáy, tiếp tuyến nằm ngang tại A, T bên phải. Tam giác nội tiếp ABC, B bên phải, C ở trên bên trái; OA, OB nét đứt. Cung tại góc TAB và tại C; góc OAB ghi z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

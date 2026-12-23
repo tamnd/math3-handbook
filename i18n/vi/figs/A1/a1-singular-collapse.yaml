@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-singular-collapse.py in Vietnamese.
 (a)~three points: (a)~ba điểm
 (b)~all of the plane on one line: (b)~cả mặt phẳng vào một đường thẳng
+alt:
+  a1-singular-collapse: (a) Một lưới với các chấm tại (âm 2, 2), (0, 1) và (2, 0) trên một đường nét đứt ghi x + 2y = 2. (b) Một đường thẳng qua gốc tọa độ, mũi tên a1 trên đó tới (1, 2), và một chấm lớn tại (2, 4).

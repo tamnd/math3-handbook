@@ -65,7 +65,7 @@ func (o Order) Divide(f Poly, fs []Poly) (q []Poly, r Poly) {
 ```
 :::
 
-Phần dư phụ thuộc vào thứ tự của các đa thức chia, như @eq:grob-first và @eq:grob-second cho thấy. Nó cũng không phải là một phép kiểm tra tính thuộc iđêan: $x - y$ nằm trong $(xy - 1, y^2 - 1)$ và là phần dư của chính nó. Chỉ một chiều là đúng. Nếu phần dư bằng $0$, thì @eq:grob-division cho thấy $f$ nằm trong $(f_1, \dots, f_s)$. Nó thậm chí còn cho nhiều hơn, đó là một chặn cho các tích.
+Phần dư phụ thuộc vào thứ tự của các đa thức chia, như @eq:grob-first và @eq:grob-second cho thấy. Nó cũng không phải là một phép kiểm tra tính thuộc iđêan: $x - y$ nằm trong $(xy - 1, y^2 - 1)$ và là phần dư của chính nó. Chỉ một chiều là đúng. Nếu phần dư bằng $0$, thì @eq:grob-division cho thấy $f$ nằm trong $(f_1, \dots, f_s)$. Nó thậm chí còn cho nhiều hơn, đó là một cận cho các tích.
 
 Một *biểu diễn chuẩn* của $f \ne 0$ theo các $g_1, \dots, g_s$ khác không là một đẳng thức $f = h_1 g_1 + \dots + h_s g_s$ với $\mathrm{LM}(h_i g_i) \le \mathrm{LM}(f)$ mỗi khi $h_i \ne 0$. Với $f = 0$, ta lấy mọi $h_i = 0$. Vậy phần dư $0$ cho một biểu diễn chuẩn. Trong @eq:grob-hidden, các tích có đơn thức cao nhất $xy^2 > x$, nên đẳng thức đó không phải là một biểu diễn chuẩn của $x - y$.
 

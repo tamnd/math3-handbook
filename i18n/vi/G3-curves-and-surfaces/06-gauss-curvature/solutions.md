@@ -99,7 +99,7 @@ reviewed_by: ""
 ::: solution exr:gcv-local-shape-proof
 1. $f_u = \langle \mathbf{x}_u, \mathbf{N}(\mathbf{p}) \rangle$ và $f_v = \langle \mathbf{x}_v, \mathbf{N}(\mathbf{p}) \rangle$ bằng $0$ tại $(u_0, v_0)$. Các đạo hàm cấp hai là $\langle \mathbf{x}_{uu}, \mathbf{N}(\mathbf{p}) \rangle$ và tương tự, tại $(u_0, v_0)$ chúng bằng $e$, $f$ và $g$.
 2. $\det B = \det M \det(M^{-1}B) = (EG - F^2)\,K(\mathbf{p})$. Nếu $K(\mathbf{p}) > 0$, thì $eg > f^2 \ge 0$, nên $B$ xác định dấu, dương khi $e > 0$ và âm khi $e < 0$. Các trị riêng của $M^{-1}B$ là các trị riêng của $M^{-1/2}BM^{-1/2}$, ma trận này xác định dấu cùng dấu với $B$. Vậy $2H = k_1 + k_2$ có dấu của $e$.
-3. Nếu $K(\mathbf{p}) > 0$ và $H(\mathbf{p}) > 0$, $f$ có một cực tiểu địa phương chặt theo @thm:second-derivative-test-rn. Vậy gần $(u_0, v_0)$, $f > 0$ trừ tại $(u_0, v_0)$, và các điểm này nằm về phía của $P$ mà $\mathbf{N}(\mathbf{p})$ hướng tới. Bản đồ ánh xạ một lân cận của $(u_0, v_0)$ lên một lân cận của $\mathbf{p}$ trong $S$. Trường hợp $H(\mathbf{p}) < 0$ tương tự với một cực đại. Nếu $K(\mathbf{p}) < 0$, $\det B < 0$, nên $(u_0, v_0)$ là một điểm yên ngựa của $f$, và $f$ nhận cả hai dấu gần điểm đó.
+3. Nếu $K(\mathbf{p}) > 0$ và $H(\mathbf{p}) > 0$, $f$ có một cực tiểu địa phương ngặt theo @thm:second-derivative-test-rn. Vậy gần $(u_0, v_0)$, $f > 0$ trừ tại $(u_0, v_0)$, và các điểm này nằm về phía của $P$ mà $\mathbf{N}(\mathbf{p})$ hướng tới. Bản đồ ánh xạ một lân cận của $(u_0, v_0)$ lên một lân cận của $\mathbf{p}$ trong $S$. Trường hợp $H(\mathbf{p}) < 0$ tương tự với một cực đại. Nếu $K(\mathbf{p}) < 0$, $\det B < 0$, nên $(u_0, v_0)$ là một điểm yên ngựa của $f$, và $f$ nhận cả hai dấu gần điểm đó.
 :::
 
 ::: solution exr:gcv-total-at-least

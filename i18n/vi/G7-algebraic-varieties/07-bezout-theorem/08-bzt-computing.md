@@ -19,7 +19,7 @@ Chứng minh của @thm:bzt-rules là một thuật toán, nhưng nó giả thi�
 3. Cho $r$ và $s$ là các bậc của $f(x, 0)$ và $g(x, 0)$, với $-1$ cho đa thức không. Nếu $r > s$, đổi chỗ $f$ và $g$.
 4. Nếu $r = s = -1$, trả về $\infty$.
 5. Nếu $r = -1$, cộng cấp của không điểm của $g(x, 0)$ tại $0$ vào $n$, và thay $f$ bằng $f/y$.
-6. Nếu $r \ge 0$, thay $g$ bằng $g - cx^{s - r}f$, trong đó $c$ làm triệt tiêu số hạng cao nhất của $g(x, 0)$. Nếu kết quả là $0$, trả về $\infty$.
+6. Nếu $r \ge 0$, thay $g$ bằng $g - cx^{s - r}f$, trong đó $c$ làm triệt tiêu hạng tử cao nhất của $g(x, 0)$. Nếu kết quả là $0$, trả về $\infty$.
 7. Nếu $n > de$, trả về $\infty$. Nếu không, quay lại bước 2.
 :::
 

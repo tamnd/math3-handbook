@@ -10,7 +10,7 @@ Năm 1772 Euler nhận xét rằng $x^2 - x + 41$ là một số nguyên tố v�
 
 ## Các số nguyên tố và các iđêan chính
 
-Giá trị $n^2 + n + q$ là chuẩn của $n + \omega$ với $\omega = (1 + \sqrt{1 - 4q})/2$. Nếu mọi giá trị cho tới một cận nào đó là số nguyên tố thì các số nguyên tố nhỏ không chia hết một chuẩn nào, nên chúng quán tính. Một trường không có iđêan nhỏ thì có ít lớp.
+Giá trị $n^2 + n + q$ là chuẩn của $n + \omega$ với $\omega = (1 + \sqrt{1 - 4q})/2$. Nếu mọi giá trị cho tới một cận nào đó là số nguyên tố thì các số nguyên tố nhỏ không chia hết một chuẩn nào, nên chúng trơ. Một trường không có iđêan nhỏ thì có ít lớp.
 
 ::: theorem thm:qfld-rabinowitsch (Rabinowitsch)
 Cho $q \geq 2$ là một số nguyên mà $d = 1 - 4q$ là một biệt thức cơ bản. Khi đó $n^2 + n + q$ là một số nguyên tố với mọi số nguyên $0 \leq n \leq q - 2$ khi và chỉ khi $h(d) = 1$.
@@ -21,7 +21,7 @@ Với $\omega = (1 + \sqrt d)/2$ ta có $\operatorname{N}(x + y\omega) = x^2 + x
 
 *Cho $h(d) = 1$.* Giả sử $v = n^2 + n + q$ không phải số nguyên tố với một $0 \leq n \leq q - 2$ nào đó. Khi đó $1 < v \leq (q - 2)(q - 1) + q = q^2 - 2q + 2 < q^2$ với $q > 1$. Vậy $v$ có một ước nguyên tố $p < q$. Tích của $n + \omega$ và liên hợp của nó chia hết cho $p$, nhưng không thừa số nào trong hai thừa số như vậy. Vậy $p\mathcal{O}_K$ không phải một iđêan nguyên tố, và có một iđêan có chuẩn $p$. Nó là iđêan chính, nên $p = x^2 + xy + qy^2$ với các số nguyên $x, y$, hay $4p = (2x + y)^2 + (4q - 1)y^2$. Ở đây $y \neq 0$, vì $p$ không phải một bình phương. Do đó $4p \geq 4q - 1$, nên $p \geq q$. Đây là một mâu thuẫn.
 
-*Cho mọi giá trị là số nguyên tố.* Giả sử $h(d) > 1$. Theo @prop:idfn-class-bound, mọi lớp chứa một iđêan của $\mathcal{O}_K$ có chuẩn nhiều nhất là $\sqrt{\lvert d \rvert/3}$. Vậy một iđêan nguyên tố nào đó có chuẩn không quá cận này không phải iđêan chính. Một nguyên tố quán tính là iđêan chính, nên iđêan này có chuẩn là một số nguyên tố $p$, và theo @prop:idfn-quadratic-ideals nó là $\mathbb{Z}p + \mathbb{Z}(b + \omega)$ với $0 \leq b \leq p - 1$ và $p \mid \operatorname{N}(b + \omega) = b^2 + b + q$. Ta có
+*Cho mọi giá trị là số nguyên tố.* Giả sử $h(d) > 1$. Theo @prop:idfn-class-bound, mọi lớp chứa một iđêan của $\mathcal{O}_K$ có chuẩn nhiều nhất là $\sqrt{\lvert d \rvert/3}$. Vậy một iđêan nguyên tố nào đó có chuẩn không quá cận này không phải iđêan chính. Một nguyên tố trơ là iđêan chính, nên iđêan này có chuẩn là một số nguyên tố $p$, và theo @prop:idfn-quadratic-ideals nó là $\mathbb{Z}p + \mathbb{Z}(b + \omega)$ với $0 \leq b \leq p - 1$ và $p \mid \operatorname{N}(b + \omega) = b^2 + b + q$. Ta có
 $$ p \leq \sqrt{\frac{4q - 1}{3}} < q, \qquad \text{vì } 3q^2 - 4q + 1 = (3q - 1)(q - 1) > 0 . $$
 Vậy $b \leq q - 2$, và $b^2 + b + q$ là một số nguyên tố theo giả thiết. Nó chia hết cho $p$, nên nó bằng $p$. Nhưng $b^2 + b + q \geq q > p$. Đây là một mâu thuẫn.
 :::

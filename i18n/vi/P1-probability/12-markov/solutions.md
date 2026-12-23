@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P1-probability/12-markov/solutions.md
-source_hash: "5993924a"
+source_hash: "c501ed59"
 translator: agent
 reviewed_by: ""
 ---
@@ -173,7 +173,7 @@ Ví dụ thứ hai nói rằng $P^k$ là một ma trận chuyển, như đã ch�
 Phép kiểm thử `TestPageRankDamping` của gói Go cho các kết quả sau.
 
 | $d$ | số bước | PageRank của các trang 0 đến 5 |
-| --- | --- | --- |
+| --- | --- | ------ |
 | $0.5$ | 25 | $0.2389, 0.1532, 0.2502, 0.1220, 0.1138, 0.1220$ |
 | $0.85$ | 52 | $0.3347, 0.1747, 0.3381, 0.0526, 0.0473, 0.0526$ |
 | $0.99$ | 73 | $0.3949, 0.1978, 0.3951, 0.0042, 0.0038, 0.0042$ |

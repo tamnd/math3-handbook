@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.66pt" height="81.09pt" viewBox="0 0 376.66 81.09">
 <!-- figure s8-fsh-game from figs/S8/s8-fsh-use.py, function game; fig:fsh-game -->
-<metadata id="m3-figure">{"name": "s8-fsh-game", "source": "figs/S8/s8-fsh-use.py", "function": "game", "labels": ["fig:fsh-game"], "sha256": "181f71f7486c91773a4b7700f9d40891e590bd20c6fc5ce444a69aa9f3435552"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-game", "source": "figs/S8/s8-fsh-use.py", "function": "game", "labels": ["fig:fsh-game"], "sha256": "07815963ec3d8de14dd96338d2ea2bc13fea4692b1a5a7af9cdd5e6d76253515", "alt": "Bên trái: một con xúc xắc ra 6, ghi số đích. Ở giữa: năm thẻ xếp thành hàng, 2, 9, 5, 10 và 4, ghi thẻ trên tay: chọn 3 thẻ; các thẻ 9, 5 và 4 được khoanh. Bên phải: (9 + 5 + 4) chia 3 = 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

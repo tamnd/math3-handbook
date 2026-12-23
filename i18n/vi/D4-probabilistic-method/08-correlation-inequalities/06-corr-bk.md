@@ -40,7 +40,7 @@ Hai tác giả đã hỏi liệu @eq:corr-bk có đúng với mọi họ, không
 
 P3 mở mỗi cạnh của một lưới $L \times L$ điểm với xác suất $p$ và hỏi xem có một đường mở nào băng qua từ cạnh trái sang cạnh phải hay không (@ex:indep-percolation). Với hạt giống $8$ và $400$ mẫu, nó tìm được tỉ lệ băng qua $0.527$ với $p = 1/2$ và $L = 10$.
 
-Gọi $H$ là biến cố có một đường mở băng qua. Biến cố này tăng theo tập các cạnh mở, và $H \square H$ là biến cố có hai đường băng qua không có cạnh chung. Theo @thm:corr-bk, xác suất có hai đường mở băng qua không chung cạnh nhiều nhất là $\mathbb{P}(H)^2$. Để vẽ @fig:corr-bk, một chương trình tìm số lớn nhất các đường mở băng qua đôi một không chung cạnh như một luồng cực đại, bằng các đường tăng luồng với khả năng thông qua $1$ trên mỗi cạnh mở.
+Gọi $H$ là biến cố có một đường mở băng qua. Biến cố này tăng theo tập các cạnh mở, và $H \square H$ là biến cố có hai đường băng qua không có cạnh chung. Theo @thm:corr-bk, xác suất có hai đường mở băng qua không chung cạnh nhiều nhất là $\mathbb{P}(H)^2$. Để vẽ @fig:corr-bk, một chương trình tìm số lớn nhất các đường mở băng qua đôi một không chung cạnh như một luồng cực đại, bằng các đường tăng với khả năng thông qua $1$ trên mỗi cạnh mở.
 
 ::: figure fig:corr-bk {fig=d4-corr-bk width=1}
 Một mẫu của mô hình thấm cạnh trên lưới $10 \times 10$ điểm với $p = 1/2$ (hạt giống 13); các cạnh mở có màu xám. Hai đường mở băng qua từ cạnh trái sang cạnh phải, vẽ bằng hai màu, không có cạnh chung. Trong $1000$ mẫu (hạt giống 5), có $541$ mẫu có một đường mở băng qua và $111$ mẫu có hai đường như vậy không chung cạnh, và $0.111 \le 0.541^2 \approx 0.293$, đúng như @thm:corr-bk khẳng định.

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong cuốn Cours d'analyse năm 1821, Augustin-Louis Cauchy phát biểu rằng tổng của một chuỗi hội tụ các hàm liên tục là hàm liên tục [@bradley2009]. Năm 1826, Niels Henrik Abel chỉ ra rằng một chuỗi các hàm sin trong công trình của Fourier là một phản ví dụ, vì tổng của nó có bước nhảy. Bradley và Sandifer bàn về định lý này và lời phản bác trong phần chú thích của bản dịch [@bradley2009]. Giả thiết còn thiếu là sự hội tụ đều. Karl Weierstrass nghiên cứu nó và biến nó thành một công cụ chuẩn trong các bài giảng của ông ở Berlin từ năm 1856 [@oconnor1998w]; tiêu chuẩn M mang tên ông.
 
-Ulisse Dini chứng minh định lý @prop:fs-dini trong cuốn sách năm 1878 của ông về cơ sở của lý thuyết hàm biến thực [@oconnor2000u].
+Ulisse Dini chứng minh định lý (@prop:fs-dini) trong cuốn sách năm 1878 của ông về cơ sở của lý thuyết hàm biến thực [@oconnor2000u].
 
 Weierstrass trình bày hàm liên tục không có đạo hàm của mình trước Viện Hàn lâm Berlin năm 1872. Paul du Bois-Reymond công bố nó năm 1875 [@duboisreymond1875]. Weierstrass cần $b$ là một số nguyên lẻ và $ab > 1 + 3\pi/2$; năm 1916, G. H. Hardy chứng minh rằng $0 < a < 1$ và $ab \ge 1$ là đủ [@hardy1916]. Teiji Takagi công bố hàm đơn giản hơn của @sec:fs-nowhere-differentiable năm 1903, và về sau nó được tìm lại vài lần; Allaart và Kawamura tổng quan lịch sử và các tính chất của nó [@allaart2012].
 

@@ -48,12 +48,12 @@ Các nghiệm $u$ (nét liền, $u(0) = 0$, $u'(0) = 1$) và $v$ (nét đứt, $
 
 ## Khoảng cách giữa các không điểm
 
-So sánh với phương trình hệ số hằng $y'' + c y = 0$, có các nghiệm $\sin\big( \sqrt{c} \, (t - t_1) \big)$ với các không điểm cách nhau $\pi / \sqrt{c}$, ta được các chặn cho khoảng cách.
+So sánh với phương trình hệ số hằng $y'' + c y = 0$, có các nghiệm $\sin\big( \sqrt{c} \, (t - t_1) \big)$ với các không điểm cách nhau $\pi / \sqrt{c}$, ta được các cận cho khoảng cách.
 
-::: example ex:strm-spacing (Các chặn cho khoảng cách)
+::: example ex:strm-spacing (Các cận cho khoảng cách)
 Cho $u \ne 0$ là nghiệm của $u'' + Q u = 0$ với $0 < m \le Q \le M$ trên $J$, và cho $t_1 < t_2$ là hai không điểm liên tiếp của $u$. Khi đó
 $$ \frac{\pi}{\sqrt{M}} \le t_2 - t_1 \le \frac{\pi}{\sqrt{m}} . $$
-Với chặn dưới, áp dụng @thm:strm-comparison cho $u$ và cho $v = \sin\big( \sqrt{M} (t - t_1) \big)$, là nghiệm của $v'' + M v = 0$. Định lý cho một không điểm của $v$ trong $(t_1, t_2)$, hoặc $v$ là một bội của $u$ và $t_2$ là một không điểm của $v$. Không điểm đầu tiên của $v$ sau $t_1$ là $t_1 + \pi / \sqrt{M}$, nên $t_1 + \pi / \sqrt{M} \le t_2$. Với chặn trên, $\sin\big( \sqrt{m} (t - t_1) \big)$ có hai không điểm liên tiếp $t_1$ và $t_1 + \pi / \sqrt{m}$, và định lý với vai trò đổi cho nhau cho một không điểm của $u$ trong $(t_1, t_1 + \pi/\sqrt{m}]$. Không điểm đầu tiên như vậy là $t_2$.
+Với cận dưới, áp dụng @thm:strm-comparison cho $u$ và cho $v = \sin\big( \sqrt{M} (t - t_1) \big)$, là nghiệm của $v'' + M v = 0$. Định lý cho một không điểm của $v$ trong $(t_1, t_2)$, hoặc $v$ là một bội của $u$ và $t_2$ là một không điểm của $v$. Không điểm đầu tiên của $v$ sau $t_1$ là $t_1 + \pi / \sqrt{M}$, nên $t_1 + \pi / \sqrt{M} \le t_2$. Với cận trên, $\sin\big( \sqrt{m} (t - t_1) \big)$ có hai không điểm liên tiếp $t_1$ và $t_1 + \pi / \sqrt{m}$, và định lý với vai trò đổi cho nhau cho một không điểm của $u$ trong $(t_1, t_1 + \pi/\sqrt{m}]$. Không điểm đầu tiên như vậy là $t_2$.
 :::
 
 Trên một khoảng ngắn quanh một điểm $t$, hệ số $1 + t$ của @fig:strm-interlace gần với một hằng số, và các khoảng cách ở đó gần với $\pi / \sqrt{1 + t}$. Trên toàn bộ $[0, 10]$, ví dụ cho $\pi / \sqrt{11} = 0.947 \le t_2 - t_1 \le \pi$, và các khoảng cách $2.16, 1.58, 1.35, \dots, 0.99$ nằm trong phạm vi này.

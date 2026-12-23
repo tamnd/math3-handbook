@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="110.57pt" height="120.66pt" viewBox="0 0 110.57 120.66">
 <!-- figure s2-carry-columns from figs/S2/s2-carry-columns.py, function written; fig:carry-columns -->
-<metadata id="m3-figure">{"name": "s2-carry-columns", "source": "figs/S2/s2-carry-columns.py", "function": "written", "labels": ["fig:carry-columns"], "sha256": "7775d0b644728cb4ab8aad1c754a73358851e226b943b85e3df60d0f48e32400"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-columns", "source": "figs/S2/s2-carry-columns.py", "function": "written", "labels": ["fig:carry-columns"], "sha256": "223a509288ae48db05fce5283dc73895d7f1bfb3b2e703fcaaa7070386d71854", "alt": "243 plus 152 written in columns, with the letters h, t and o over the three columns, and the answer 395 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

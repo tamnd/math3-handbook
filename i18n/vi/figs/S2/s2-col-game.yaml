@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-col-game.py in Vietnamese.
 "(a)~Lan's cards": '(a)~các thẻ của Lan'
 "(b)~Lan's sum": '(b)~phép cộng của Lan'
+alt:
+  s2-col-game: '(a) Các thẻ của Lan: sáu thẻ chữ số xếp thành hai hàng, 2, 3, 4 và 5, 6, 8. (b) Phép cộng của Lan: 538 cộng 462 theo cột, có các số 1 nhớ nhỏ ở trên hàng chục, hàng trăm và hàng nghìn, dưới gạch ngang là 1000.'

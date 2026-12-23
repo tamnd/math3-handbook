@@ -72,7 +72,7 @@ Giả sử $(a + b\sqrt 6)^2 = 2$ với $a$ và $b$ hữu tỉ. Khi đó $a^2 + 
 :::
 
 ::: solution exr:fext-pi-ring
-Giả sử $1/\pi = f(\pi)$. Khi đó $\pi f(\pi) - 1 = 0$, nên $\pi$ là một nghiệm của $xf(x) - 1$. Đa thức này khác không, vì số hạng tự do của nó là $-1$. Điều đó mâu thuẫn với tính siêu việt của $\pi$. Vậy $1/\pi \in \mathbb{Q}(\pi)$ không nằm trong $\mathbb{Q}[\pi]$.
+Giả sử $1/\pi = f(\pi)$. Khi đó $\pi f(\pi) - 1 = 0$, nên $\pi$ là một nghiệm của $xf(x) - 1$. Đa thức này khác không, vì hạng tử tự do của nó là $-1$. Điều đó mâu thuẫn với tính siêu việt của $\pi$. Vậy $1/\pi \in \mathbb{Q}(\pi)$ không nằm trong $\mathbb{Q}[\pi]$.
 :::
 
 ::: solution exr:fext-sqrt23-minpoly
@@ -100,7 +100,7 @@ Với $1 + \theta$, giá trị này là $1 + 2 = 3$, và với $1 + \theta + \th
 
 ::: solution exr:fext-norm-conjugates
 1. Ghép các nhân tử thành cặp: $(x - \sqrt 2 - \sqrt 3)(x + \sqrt 2 + \sqrt 3) = x^2 - 5 - 2\sqrt 6$, và $(x - \sqrt 2 + \sqrt 3)(x + \sqrt 2 - \sqrt 3) = x^2 - 5 + 2\sqrt 6$. Tích của chúng là $(x^2 - 5)^2 - 24 = x^4 - 10x^2 + 1$.
-2. Trên $\mathbb{C}$, $m_\alpha = \prod (x - \alpha_i)$. Số hạng tự do của nó là $(-1)^n\alpha_1 \cdots \alpha_n$, và hệ số của $x^{n-1}$ của nó là $-(\alpha_1 + \dots + \alpha_n)$. Quy tắc 4 của @prop:fext-norm-multiplicative cho cả hai công thức.
+2. Trên $\mathbb{C}$, $m_\alpha = \prod (x - \alpha_i)$. Hạng tử tự do của nó là $(-1)^n\alpha_1 \cdots \alpha_n$, và hệ số của $x^{n-1}$ của nó là $-(\alpha_1 + \dots + \alpha_n)$. Quy tắc 4 của @prop:fext-norm-multiplicative cho cả hai công thức.
 3. Phần tử $1 + \theta$ với $\theta = \sqrt 2 + \sqrt 3$ sinh ra $\mathbb{Q}(\sqrt 2, \sqrt 3)$, và đa thức tối tiểu của nó là $m_\theta(x - 1)$, với các nghiệm $1 \pm \sqrt 2 \pm \sqrt 3$. Theo 2, chuẩn của nó là tích của các nghiệm này, và tích đó là $m_\theta(-1) = 1 - 10 + 1 = -8$.
 :::
 

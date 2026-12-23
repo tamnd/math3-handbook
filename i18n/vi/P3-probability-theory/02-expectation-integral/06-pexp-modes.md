@@ -131,7 +131,7 @@ Hội tụ theo xác suất không kéo theo hội tụ hầu chắc chắn, nh�
 ::: proof
 1. Chọn $n_k > n_{k - 1}$ với $\mathbb{P}(|X_{n_k} - X| > 2^{-k}) < 2^{-k}$. Tổng các xác suất này hữu hạn, nên theo bổ đề Borel và Cantelli, hầu chắc chắn chỉ có hữu hạn biến cố trong số đó xảy ra. Trên biến cố có xác suất $1$ này, $|X_{n_k} - X| \le 2^{-k}$ với mọi $k$ đủ lớn, nên $X_{n_k} \to X$.
 
-2. Nếu $X_n \to X$ theo xác suất thì mọi dãy con cũng vậy, và phần 1 áp dụng được cho dãy con đó. Ngược lại, giả sử $X_n$ không tiến tới $X$ theo xác suất. Khi đó có $\varepsilon > 0$, $\eta > 0$ và một dãy con với $\mathbb{P}(|X_{n_j} - X| > \varepsilon) \ge \eta$ với mọi $j$. Một dãy con của dãy con này hội tụ hầu chắc chắn, do đó hội tụ theo xác suất theo phần 1 của @thm:pexp-modes, và điều này mâu thuẫn với chặn $\eta$.
+2. Nếu $X_n \to X$ theo xác suất thì mọi dãy con cũng vậy, và phần 1 áp dụng được cho dãy con đó. Ngược lại, giả sử $X_n$ không tiến tới $X$ theo xác suất. Khi đó có $\varepsilon > 0$, $\eta > 0$ và một dãy con với $\mathbb{P}(|X_{n_j} - X| > \varepsilon) \ge \eta$ với mọi $j$. Một dãy con của dãy con này hội tụ hầu chắc chắn, do đó hội tụ theo xác suất theo phần 1 của @thm:pexp-modes, và điều này mâu thuẫn với cận $\eta$.
 :::
 
 Với dãy máy chữ, dãy con $n_k = 2^k$ cho các khoảng $[0, 2^{-k})$, và $X_{2^k}(\omega) = 0$ ngay khi $2^{-k} \le \omega$. Vậy $X_{2^k} \to 0$ tại mọi $\omega > 0$.

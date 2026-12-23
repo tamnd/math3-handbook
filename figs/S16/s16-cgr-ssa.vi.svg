@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.63pt" height="96.94pt" viewBox="0 0 183.63 96.94">
 <!-- figure s16-cgr-ssa from figs/S16/s16-cgr-tests.py, function ssa; fig:cgr-ssa -->
-<metadata id="m3-figure">{"name": "s16-cgr-ssa", "source": "figs/S16/s16-cgr-tests.py", "function": "ssa", "labels": ["fig:cgr-ssa"], "sha256": "94c152ef3882b5e826dff85c964153910ad8e24ee3925f960540e1a399715d2f"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-ssa", "source": "figs/S16/s16-cgr-tests.py", "function": "ssa", "labels": ["fig:cgr-ssa"], "sha256": "88bf8b4adf787e4f48347dd424f4053592b74c20c35ca5364da76614228535bb", "alt": "Tam giác tô màu ABC, đáy AC nằm ngang, B ở trên bên phải, một cung tại A. Đoạn BC' đi tới C' nằm giữa A và C; BC' và BC mỗi đoạn có một vạch. Một cung nét đứt tâm B đi qua C' và C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

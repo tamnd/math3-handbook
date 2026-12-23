@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="97.28pt" viewBox="0 0 377.34 97.28">
 <!-- figure s2-break-ten-steps from figs/S2/s2-break-ten-steps.py, function steps; fig:break-ten-steps -->
-<metadata id="m3-figure">{"name": "s2-break-ten-steps", "source": "figs/S2/s2-break-ten-steps.py", "function": "steps", "labels": ["fig:break-ten-steps"], "sha256": "d095458e8d05e4c2a3a9e0089028de0748039671be765a875b30011cb2c40efa"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-ten-steps", "source": "figs/S2/s2-break-ten-steps.py", "function": "steps", "labels": ["fig:break-ten-steps"], "sha256": "5524c9a0909298e606687f24af50ba43ea95527e8fb561e5396593afdf8984ec", "alt": "Three groups of blocks side by side. (a) 52: 5 rods and 2 small cubes. (b) 4 tens, 12 ones: 4 rods and 12 small cubes, 10 of them white. (c) Take away 17: the same blocks with 1 rod and 7 small cubes crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

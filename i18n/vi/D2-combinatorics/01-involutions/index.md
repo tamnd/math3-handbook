@@ -20,7 +20,7 @@ Học xong chương này, bạn có thể:
 
 - chứng minh một đẳng thức của các hàm sinh bằng một song ánh bảo toàn trọng số;
 - tính một tổng đan dấu bằng một phép đối hợp đổi dấu, và kiểm tra bằng chương trình rằng một ánh xạ là một phép như vậy;
-- chứng minh nguyên lý bao hàm và loại trừ, công thức số hoán vị không điểm cố định và phép nghịch đảo nhị thức bằng một phép đối hợp;
+- chứng minh nguyên lý bao hàm và loại trừ, công thức số hoán vị không điểm bất động và phép nghịch đảo nhị thức bằng một phép đối hợp;
 - chứng minh công thức định thức Vandermonde bằng phép đối hợp của Gessel trên các giải đấu;
 - chạy nguyên lý đối hợp và giải thích vì sao nó cho một song ánh;
 - chuyển qua lại giữa đường Dyck, cây phẳng, cây nhị phân, phép tam giác phân và phân hoạch không cắt nhau;
@@ -28,4 +28,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ D1 bạn cần các [[bijective-proof|chứng minh song ánh]] và [[vandermonde-identity|đẳng thức Vandermonde]] (Chương 3), [[inclusion-exclusion|nguyên lý bao hàm và loại trừ]] và các [[derangement|hoán vị không điểm cố định]] (Chương 5), và các [[catalan-number|số Catalan]] cùng các họ của chúng (Chương 7, Mục 4). Từ A1 bạn cần [[determinant|định thức]] như một tổng có dấu trên các hoán vị (Chương 7, Mục 4). Từ F1 bạn cần [[bijective|song ánh]] và phép quy nạp.
+Từ D1 bạn cần các [[bijective-proof|chứng minh song ánh]] và [[vandermonde-identity|đẳng thức Vandermonde]] (Chương 3), [[inclusion-exclusion|nguyên lý bao hàm và loại trừ]] và các [[derangement|hoán vị không điểm bất động]] (Chương 5), và các [[catalan-number|số Catalan]] cùng các họ của chúng (Chương 7, Mục 4). Từ A1 bạn cần [[determinant|định thức]] như một tổng có dấu trên các hoán vị (Chương 7, Mục 4). Từ F1 bạn cần [[bijective|song ánh]] và phép quy nạp.

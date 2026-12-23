@@ -89,7 +89,7 @@ với $q$ là ánh xạ thương. Hình vuông giao hoán, vì $\Phi_\alpha$ là
 Với phần 2, $\partial_1(e_\alpha) = \varphi_{\alpha *}([1] - [-1]) = [\varphi_\alpha(1)] - [\varphi_\alpha(-1)]$ trong $H_0(X^0)$, và $j_0$ là ánh xạ đồng nhất của $H_0(X^0)$.
 :::
 
-Số nguyên $d_{\alpha \beta}$ thường được tìm nhờ @lem:cell-local-sum. Chọn một điểm $y$ trong ô mở $e_\beta$ có tạo ảnh qua $\varphi_\alpha$ là hữu hạn. Giả sử $q_\beta \circ \varphi_\alpha$ ánh xạ một lân cận $U$ của mỗi tạo ảnh $x$ đồng phôi lên một lân cận $V$ của $y$. Khi đó nó ánh xạ nhóm địa phương $H_{k-1}(U, U \setminus x)$ đẳng cấu lên $H_{k-1}(V, V \setminus y)$, nên mỗi tạo ảnh đóng góp $+1$ hoặc $-1$. Với một ô $2$ chiều được dán dọc theo một từ, các tạo ảnh của một điểm bên trong cạnh $x$ là những chỗ mà từ đọc là $x$ hoặc $x^{-1}$. Mỗi $x$ đóng góp $+1$ và mỗi $x^{-1}$ đóng góp $-1$, và đây là phép đếm của @sec:cell-examples.
+Số nguyên $d_{\alpha \beta}$ thường được tìm nhờ @lem:cell-local-sum. Chọn một điểm $y$ trong ô mở $e_\beta$ có nghịch ảnh qua $\varphi_\alpha$ là hữu hạn. Giả sử $q_\beta \circ \varphi_\alpha$ ánh xạ một lân cận $U$ của mỗi nghịch ảnh $x$ đồng phôi lên một lân cận $V$ của $y$. Khi đó nó ánh xạ nhóm địa phương $H_{k-1}(U, U \setminus x)$ đẳng cấu lên $H_{k-1}(V, V \setminus y)$, nên mỗi nghịch ảnh đóng góp $+1$ hoặc $-1$. Với một ô $2$ chiều được dán dọc theo một từ, các nghịch ảnh của một điểm bên trong cạnh $x$ là những chỗ mà từ đọc là $x$ hoặc $x^{-1}$. Mỗi $x$ đóng góp $+1$ và mỗi $x^{-1}$ đóng góp $-1$, và đây là phép đếm của @sec:cell-examples.
 
 ::: check chk:cell-cellular
 1. Hãy chứng tỏ rằng một phức CW có mọi ô đều có số chiều lẻ không nhỏ hơn $3$, cùng với một ô $0$ chiều, có mọi biên tế bào bằng $0$.

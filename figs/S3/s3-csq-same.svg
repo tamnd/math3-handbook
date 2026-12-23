@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.16pt" height="90.03pt" viewBox="0 0 369.16 90.03">
 <!-- figure s3-csq-same from figs/S3/s3-csq-same.py, function same; fig:csq-same -->
-<metadata id="m3-figure">{"name": "s3-csq-same", "source": "figs/S3/s3-csq-same.py", "function": "same", "labels": ["fig:csq-same"], "sha256": "d51139f3e813707fe16fe99341f238c51e4a5a63bd37ffaf741b8a48f086b8d0"}</metadata>
+<metadata id="m3-figure">{"name": "s3-csq-same", "source": "figs/S3/s3-csq-same.py", "function": "same", "labels": ["fig:csq-same"], "sha256": "38561eaf168e8d68ce7723b86094ede2c246d31a6d7886a2714e08fae6bc8160", "alt": "Four shapes of equal squares in a row. (a) One row of 6. (b) 2 rows of 3. (c) An L: a column of 4 with 2 more squares to the right of its bottom square. (d) A step: three pairs of squares, each pair one square lower and one square to the right of the pair above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,7 +10,7 @@ Mục này xây dựng vốn đa tạp trơn mà phần còn lại của cuốn 
 
 ## Tập con mở và không gian vectơ
 
-Không gian $\mathbb{R}^n$ có tập bản đồ chỉ gồm một bản đồ $(\mathbb{R}^n, \mathrm{id})$. Tập bản đồ cực đại của nó là cấu trúc trơn chuẩn của $\mathbb{R}^n$. Một bản đồ của $\mathbb{R}^n$ nằm trong cấu trúc này khi và chỉ khi nó là một vi phôi từ một tập mở của $\mathbb{R}^n$ lên một tập mở của $\mathbb{R}^n$.
+Không gian $\mathbb{R}^n$ có tập bản đồ chỉ gồm một bản đồ $(\mathbb{R}^n, \mathrm{id})$. Tập bản đồ tối đại của nó là cấu trúc trơn chuẩn của $\mathbb{R}^n$. Một bản đồ của $\mathbb{R}^n$ nằm trong cấu trúc này khi và chỉ khi nó là một vi phôi từ một tập mở của $\mathbb{R}^n$ lên một tập mở của $\mathbb{R}^n$.
 
 ::: proposition prop:smf-open-subset (Tập con mở)
 Cho $M$ là một $n$-đa tạp trơn và $W \subseteq M$ là một tập mở. Các bản đồ $(U \cap W, \varphi|_{U \cap W})$, với $(U, \varphi)$ chạy qua các bản đồ trơn của $M$, tạo thành một tập bản đồ trơn của $W$. Với cấu trúc này, $W$ là một $n$-đa tạp trơn, một đa tạp con mở của $M$.
@@ -27,7 +27,7 @@ Một không gian vectơ thực $V$ có số chiều $n$ không có tọa độ 
 ::: example ex:smf-gl (Các ma trận khả nghịch)
 Các ma trận khả nghịch cỡ $n \times n$ tạo thành tập
 $$ \mathrm{GL}_n(\mathbb{R}) = \{ A \in M(n \times n, \mathbb{R}) : \det A \ne 0 \} . $$
-Định thức là một đa thức theo $n^2$ phần tử, nên nó liên tục, và $\mathrm{GL}_n(\mathbb{R})$ là tạo ảnh của tập mở $\mathbb{R} \setminus \{ 0 \}$. Vậy nó mở trong $\mathbb{R}^{n^2}$, và @prop:smf-open-subset biến nó thành một đa tạp trơn có số chiều $n^2$. Với $n = 1$, nó là $\mathbb{R} \setminus \{ 0 \}$, hai nửa đường thẳng mở. Với mỗi $n$, các tập $\det A > 0$ và $\det A < 0$ rời nhau, mở và khác rỗng, và chúng phủ $\mathrm{GL}_n(\mathbb{R})$. Vậy nó không liên thông.
+Định thức là một đa thức theo $n^2$ phần tử, nên nó liên tục, và $\mathrm{GL}_n(\mathbb{R})$ là nghịch ảnh của tập mở $\mathbb{R} \setminus \{ 0 \}$. Vậy nó mở trong $\mathbb{R}^{n^2}$, và @prop:smf-open-subset biến nó thành một đa tạp trơn có số chiều $n^2$. Với $n = 1$, nó là $\mathbb{R} \setminus \{ 0 \}$, hai nửa đường thẳng mở. Với mỗi $n$, các tập $\det A > 0$ và $\det A < 0$ rời nhau, mở và khác rỗng, và chúng phủ $\mathrm{GL}_n(\mathbb{R})$. Vậy nó không liên thông.
 :::
 
 Nhóm $SO(3)$ nằm trong $\mathrm{GL}_3(\mathbb{R})$, nhưng nó không mở trong đó: thay đổi một chút một phần tử của một phép quay sẽ cho một ma trận không trực giao. Vậy @prop:smf-open-subset không áp dụng được cho nó. @sec:smf-rotations cho nó các bản đồ theo một cách khác.
@@ -95,7 +95,7 @@ Các bản đồ chiếu nổi và các bản đồ đồ thị của $S^n$ cùn
 :::
 
 ::: proof
-Ta kiểm tra các điều kiện của @lem:smf-ambient-charts. Công thức @eq:smf-stereo-n cho $\varphi_N$ có nghĩa trên tập mở $\{ x^{n+1} < 1 \}$ của $\mathbb{R}^{n+1}$, và nó trơn trên đó. Điều tương tự đúng cho $\varphi_S$ trên $\{ x^{n+1} > -1 \}$. Nghịch đảo $\varphi_N^{-1}$ là thương của các đa thức với mẫu ít nhất bằng $1$, nên nó trơn trên $\mathbb{R}^n$, và $\varphi_S^{-1}$ cũng vậy. Bản đồ $\gamma_i^\pm$ là thu hẹp của một ánh xạ tuyến tính của $\mathbb{R}^{n+1}$, ánh xạ bỏ đi một tọa độ. Nghịch đảo của nó trơn trên $B^n$, vì $1 - \lVert \mathbf{u} \rVert^2 > 0$ trên đó và căn bậc hai trơn trên $(0, \infty)$. Vậy hai bản đồ bất kỳ trong $2n + 4$ bản đồ là tương thích, và các bản đồ phủ $S^n$. Theo @thm:smf-maximal-atlas, tập bản đồ chiếu nổi, tập bản đồ đồ thị và hợp của chúng nằm trong cùng một tập bản đồ cực đại.
+Ta kiểm tra các điều kiện của @lem:smf-ambient-charts. Công thức @eq:smf-stereo-n cho $\varphi_N$ có nghĩa trên tập mở $\{ x^{n+1} < 1 \}$ của $\mathbb{R}^{n+1}$, và nó trơn trên đó. Điều tương tự đúng cho $\varphi_S$ trên $\{ x^{n+1} > -1 \}$. Nghịch đảo $\varphi_N^{-1}$ là thương của các đa thức với mẫu ít nhất bằng $1$, nên nó trơn trên $\mathbb{R}^n$, và $\varphi_S^{-1}$ cũng vậy. Bản đồ $\gamma_i^\pm$ là thu hẹp của một ánh xạ tuyến tính của $\mathbb{R}^{n+1}$, ánh xạ bỏ đi một tọa độ. Nghịch đảo của nó trơn trên $B^n$, vì $1 - \lVert \mathbf{u} \rVert^2 > 0$ trên đó và căn bậc hai trơn trên $(0, \infty)$. Vậy hai bản đồ bất kỳ trong $2n + 4$ bản đồ là tương thích, và các bản đồ phủ $S^n$. Theo @thm:smf-maximal-atlas, tập bản đồ chiếu nổi, tập bản đồ đồ thị và hợp của chúng nằm trong cùng một tập bản đồ tối đại.
 :::
 
 Chứng minh không hề viết ra một ánh xạ chuyển nào. Dù vậy, một phép tính trực tiếp vẫn có ích, để kiểm tra và để có số liệu. Lấy $n = 2$. Tọa độ thứ ba của $\varphi_N^{-1}(\mathbf{u})$ là $(\lVert \mathbf{u} \rVert^2 - 1)/(\lVert \mathbf{u} \rVert^2 + 1)$, dương khi và chỉ khi $\lVert \mathbf{u} \rVert > 1$. Vậy phần chung của $U_N$ và bán cầu trên $U_3^+$ là tập $\lVert \mathbf{u} \rVert > 1$ trong bản đồ bắc, không phải đĩa đơn vị, và trên đó $\gamma_3^+ \circ \varphi_N^{-1}(\mathbf{u}) = 2\mathbf{u}/(\lVert \mathbf{u} \rVert^2 + 1)$. Một phép thử bằng máy tính tìm ra những miền sai như vậy.

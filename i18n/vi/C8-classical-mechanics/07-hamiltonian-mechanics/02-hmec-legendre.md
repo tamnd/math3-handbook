@@ -12,7 +12,7 @@ Ta cố định một điểm $q$ và xem $L$ như một hàm chỉ của $v$. �
 
 Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^1$. Trong mục này ta giả thiết thêm hai tính chất:
 
-- $f$ là [[convex-function-rn|lồi]] chặt: $f((1 - s)v + sw) < (1 - s)f(v) + sf(w)$ với $v \ne w$ và $0 < s < 1$;
+- $f$ là [[convex-function-rn|lồi]] ngặt: $f((1 - s)v + sw) < (1 - s)f(v) + sf(w)$ với $v \ne w$ và $0 < s < 1$;
 - $f$ tăng nhanh hơn mọi hàm tuyến tính: $f(v)/\lvert v\rvert \to \infty$ khi $\lvert v\rvert \to \infty$.
 
 ::: definition def:hmec-legendre-transform (Biến đổi của một hàm lồi)
@@ -27,16 +27,16 @@ Biến đổi của $f(v) = \frac14v^4$ tại $p = 1.5$. Đường thẳng $pv$ 
 :::
 
 ::: proposition prop:hmec-legendre-involution (Biến đổi của biến đổi)
-Cho $f$ thuộc lớp $C^1$, lồi chặt, và tăng nhanh hơn mọi hàm tuyến tính. Cho $g$ là biến đổi Legendre của nó.
+Cho $f$ thuộc lớp $C^1$, lồi ngặt, và tăng nhanh hơn mọi hàm tuyến tính. Cho $g$ là biến đổi Legendre của nó.
 
 1. Với mỗi $p$ cận trên đúng đạt được tại đúng một điểm $v$, và đó là nghiệm duy nhất của $\nabla f(v) = p$. Vậy $\nabla f \colon \mathbb{R}^n \to \mathbb{R}^n$ là một song ánh, và $g(p) = p \cdot v - f(v)$ với $p = \nabla f(v)$.
 2. Hàm $g$ thuộc lớp $C^1$, và $\nabla g$ là ánh xạ ngược của $\nabla f$. Cả hai ánh xạ đều liên tục.
-3. Hàm $g$ lồi chặt và tăng nhanh hơn mọi hàm tuyến tính, và biến đổi Legendre của nó là $f$.
+3. Hàm $g$ lồi ngặt và tăng nhanh hơn mọi hàm tuyến tính, và biến đổi Legendre của nó là $f$.
 4. Nếu $f$ trơn và [[hessian-matrix|ma trận Hesse]] của nó xác định dương tại mọi điểm, thì $g$ trơn. Các ma trận Hesse của $f$ tại $v$ và của $g$ tại $p = \nabla f(v)$ là nghịch đảo của nhau.
 :::
 
 ::: proof
-1. Cố định $p$. Hàm $h(v) = f(v) - p \cdot v$ liên tục, và $h(v) \ge \lvert v\rvert\bigl( f(v)/\lvert v\rvert - \lvert p\rvert \bigr) \to \infty$. Theo @prop:ext-coercive-min nó có một cực tiểu toàn cục, tại một điểm có $\nabla f(v) = p$. Nếu $h$ đạt giá trị nhỏ nhất tại hai điểm, thì giá trị của nó ở chính giữa hai điểm này nhỏ hơn, vì $h$ lồi chặt. Cuối cùng, $h$ lồi, nên mỗi $v$ có $\nabla h(v) = 0$ là một điểm đạt giá trị nhỏ nhất theo @thm:convex-critical-global. Vậy $v$ này là duy nhất.
+1. Cố định $p$. Hàm $h(v) = f(v) - p \cdot v$ liên tục, và $h(v) \ge \lvert v\rvert\bigl( f(v)/\lvert v\rvert - \lvert p\rvert \bigr) \to \infty$. Theo @prop:ext-coercive-min nó có một cực tiểu toàn cục, tại một điểm có $\nabla f(v) = p$. Nếu $h$ đạt giá trị nhỏ nhất tại hai điểm, thì giá trị của nó ở chính giữa hai điểm này nhỏ hơn, vì $h$ lồi ngặt. Cuối cùng, $h$ lồi, nên mỗi $v$ có $\nabla h(v) = 0$ là một điểm đạt giá trị nhỏ nhất theo @thm:convex-critical-global. Vậy $v$ này là duy nhất.
 
 2. Viết $v(p)$ cho nghiệm của $\nabla f(v) = p$. Trước hết ta chứng tỏ rằng $v(p)$ liên tục. Cho $p_j \to p$ và $v_j = v(p_j)$. Vì $v_j$ là một điểm đạt giá trị nhỏ nhất, $f(v_j) - p_j \cdot v_j \le f(0)$. Do đó $f(v_j)/\lvert v_j\rvert \le \lvert p_j\rvert + f(0)/\lvert v_j\rvert$ khi $v_j \ne 0$. Nếu các $v_j$ không bị chặn, thì vế trái dần tới $\infty$ dọc theo một dãy con còn vế phải vẫn bị chặn. Vậy chúng bị chặn. Theo @thm:bolzano-weierstrass-rn mỗi dãy con có một dãy con với một giới hạn $w$. Khi đó $\nabla f(w) = p$ vì $\nabla f$ liên tục, nên $w = v(p)$. Do đó $v_j \to v(p)$.
 
@@ -123,5 +123,5 @@ Với hai biến, hàm `Legendre2` làm giảm $f(v) - p \cdot v$ bằng các b�
 ::: check chk:hmec-legendre
 1. Tìm biến đổi của $f(v) = \cosh v$ trên $\mathbb{R}$.
 2. Dùng @cor:hmec-young với $f = \frac14v^4$ để chứng tỏ $pv \le \frac14v^4 + \frac34\lvert p\rvert^{4/3}$. Khi nào dấu bằng xảy ra với $v = 2$?
-3. Hàm $f(v) = e^v$ lồi chặt. $\sup_v(pv - f(v))$ bằng bao nhiêu khi $p > 0$, $p = 0$ và $p < 0$? Giả thiết nào không thỏa mãn?
+3. Hàm $f(v) = e^v$ lồi ngặt. $\sup_v(pv - f(v))$ bằng bao nhiêu khi $p > 0$, $p = 0$ và $p < 0$? Giả thiết nào không thỏa mãn?
 :::

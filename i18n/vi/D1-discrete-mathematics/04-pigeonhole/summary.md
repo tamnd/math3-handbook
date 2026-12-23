@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Không có ánh xạ nào từ một tập $n + 1$ phần tử vào một tập $n$ phần tử là đơn ánh (@thm:pigeonhole). Chứng minh cộng số phần tử của các thớ theo quy tắc cộng. Nguyên lý chứng minh rằng có hai vật cùng một hộp mà không nói đó là những vật nào.
-- Khi $m$ vật được xếp vào $n$ hộp, có một hộp chứa ít nhất $\lceil m/n \rceil$ vật (@thm:pigeonhole-general), và chặn này là tốt nhất. Đây chính là sự kiện có một số không nhỏ hơn trung bình (@prop:pig-average), áp dụng cho các số nguyên.
+- Khi $m$ vật được xếp vào $n$ hộp, có một hộp chứa ít nhất $\lceil m/n \rceil$ vật (@thm:pigeonhole-general), và cận này là tốt nhất. Đây chính là sự kiện có một số không nhỏ hơn trung bình (@prop:pig-average), áp dụng cho các số nguyên.
 - Cái khéo nằm ở cách chọn hộp. Số dư cho một khối có tổng chia hết cho $n$ (@prop:pig-block-sum). Phần lẻ cho một cặp ước trong $n + 1$ số từ $\{1, \dots, 2n\}$ (@prop:divisor-pair). Các hình vuông nhỏ cho hai điểm gần nhau (@ex:pig-square-points).
 - Với mỗi số thực $\alpha$ và mỗi $n \ge 1$, có $1 \le q \le n$ và $p$ với $\lvert q\alpha - p \rvert \le 1/(n + 1)$ (@thm:dirichlet-approximation). Do đó một số vô tỉ có vô số phân số $p/q$ cách nó không quá $1/q^2$ (@cor:pig-dirichlet-infinite), còn một số hữu tỉ chỉ có hữu hạn phân số như vậy.
 - Mọi dãy gồm $rs + 1$ số đôi một khác nhau đều có một dãy con tăng độ dài $r + 1$ hoặc một dãy con giảm độ dài $s + 1$ (@thm:erdos-szekeres). Chứng minh gán cho mỗi số hạng một nhãn là một cặp độ dài, và các khối gồm những đoạn giảm cho thấy $rs$ số hạng là không đủ.

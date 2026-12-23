@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:baire-class-one
 1. Đặt $f_n(x) = \max(0, 1 - n|x|)$. Khi đó $f_n(0) = 1$ với mỗi $n$, và với $x \ne 0$, $f_n(x) = 0$ khi $n > 1/|x|$.
-2. Tập $\{ x : |f_m(x) - f_k(x)| \le \delta \}$ là tạo ảnh của tập đóng $[-\delta, \delta]$ qua hàm liên tục $f_m - f_k$, nên nó là tập đóng. Tập $F_N$ là giao của các tập này với mọi $m, k \ge N$, và một giao của các tập đóng là tập đóng.
+2. Tập $\{ x : |f_m(x) - f_k(x)| \le \delta \}$ là nghịch ảnh của tập đóng $[-\delta, \delta]$ qua hàm liên tục $f_m - f_k$, nên nó là tập đóng. Tập $F_N$ là giao của các tập này với mọi $m, k \ge N$, và một giao của các tập đóng là tập đóng.
 3. Không. Hàm nhận các giá trị $0$ và $1$ trên $[0, 1]$, nhưng không nhận giá trị $\tfrac12$. Theo @prop:darboux, một đạo hàm trên một khoảng nhận mọi giá trị nằm giữa hai giá trị của nó. Lưu ý rằng $\mathbf{1}_{\mathbb{Z}}$ thuộc lớp Baire một, vì $\mathbb{Z}$ là tập đóng (@ex:baire-class-one). Vậy @cor:baire-derivative không quyết định được câu hỏi này.
 :::
 
@@ -145,7 +145,7 @@ example {E F ι : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpa
 :::
 
 ::: solution exr:baire-smooth
-1. Hàm $f^{(n)}$ khả vi, nên nó liên tục, và $A_n$ là tạo ảnh của tập đóng $\{0\}$. Vậy $A_n$ là tập đóng. Theo giả thiết, mỗi $x$ nằm trong một $A_n$ nào đó.
+1. Hàm $f^{(n)}$ khả vi, nên nó liên tục, và $A_n$ là nghịch ảnh của tập đóng $\{0\}$. Vậy $A_n$ là tập đóng. Theo giả thiết, mỗi $x$ nằm trong một $A_n$ nào đó.
 2. Không gian $\mathbb{R}$ đầy đủ, nên theo phần 3 của @cor:baire-category có một $A_n$ có phần trong khác rỗng, phần trong này chứa một khoảng $(c, d)$ với $c < d$. Trên $(c, d)$, hàm $f^{(n)}$ bằng $0$. Một hàm có đạo hàm bằng $0$ trên một khoảng thì là hằng trên khoảng đó. Vậy $f^{(n-1)}$ là hằng trên $(c, d)$, và bằng quy nạp, $f$ là một đa thức bậc nhỏ hơn $n$ trên $(c, d)$.
 3. Theo phần 3 của @cor:baire-category, tập mở $\bigcup_n \operatorname{int} A_n$ trù mật trong $\mathbb{R}$. Vậy mỗi khoảng mở $J$ giao với một $\operatorname{int} A_n$ nào đó, và tập mở $J \cap \operatorname{int} A_n$ chứa một khoảng có độ dài dương. Trên khoảng này, $f$ là một đa thức theo phần 2.
 :::

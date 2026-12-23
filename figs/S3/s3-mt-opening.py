@@ -22,7 +22,11 @@ def table(c, x, y):
     return 4
 
 
-@figure("s3-mt-opening", size=(WIDE, 0.9))
+ALT = ("7 small tables in a row, each seen a little from above, with a coloured top and 4 legs: 2 long legs at the "
+       "front and 2 shorter legs at the back.")
+
+
+@figure("s3-mt-opening", size=(WIDE, 0.9), alt=ALT)
 def opening(c):
     kid(c)
     legs = sum(table(c, k * 1.05, 0.0) for k in range(TABLES))

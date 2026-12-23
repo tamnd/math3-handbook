@@ -1,7 +1,7 @@
 ---
 title: "Lớp cơ bản"
 source: content/G5-algebraic-topology/11-poincare-duality/03-pdual-fundamental-class.md
-source_hash: "61bbbf9e"
+source_hash: "eb0df290"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Phép quy nạp chạy trên các hợp của các tập đóng. Nó cần một
 
 ::: lemma lem:pdual-relative-mv (Mayer-Vietoris cho các cặp)
 Cho $A$ và $B$ là các tập con đóng của một không gian $X$. Có một dãy khớp dài
-$$ \cdots \to H_{k+1}(X \mid A \cap B) \to H_k(X \mid A \cup B) \xrightarrow{\Phi} H_k(X \mid A) \oplus H_k(X \mid B) \xrightarrow{\Psi} H_k(X \mid A \cap B) \to H_{k-1}(X \mid A \cup B) \to \cdots $$ {#eq:pdual-relative-mv}
+$$ \begin{gathered} \cdots \to H_{k+1}(X \mid A \cap B) \to H_k(X \mid A \cup B) \xrightarrow{\Phi} H_k(X \mid A) \oplus H_k(X \mid B) \\ \xrightarrow{\Psi} H_k(X \mid A \cap B) \to H_{k-1}(X \mid A \cup B) \to \cdots \end{gathered} $$ {#eq:pdual-relative-mv}
 với $\Phi(\alpha) = (\alpha|_A, \alpha|_B)$ và $\Psi(\beta, \gamma) = \beta|_{A \cap B} - \gamma|_{A \cap B}$, các ánh xạ đều là phép hạn chế. Điều tương tự đúng với hệ số trong $R$. Trong đối đồng điều có một dãy khớp dài
 $$ \cdots \to H^k(X \mid A \cap B; R) \to H^k(X \mid A; R) \oplus H^k(X \mid B; R) \to H^k(X \mid A \cup B; R) \xrightarrow{\delta} H^{k+1}(X \mid A \cap B; R) \to \cdots $$
 với các ánh xạ $\varphi \mapsto (\varphi, \varphi)$ và $(\varphi, \psi) \mapsto \varphi - \psi$ trên các đối xích, trong đó $H^k(X \mid A; R) = H^k(X, X \setminus A; R)$.

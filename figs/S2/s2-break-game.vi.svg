@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.79pt" height="85.92pt" viewBox="0 0 294.79 85.92">
 <!-- figure s2-break-game from figs/S2/s2-break-game.py, function game; fig:break-game -->
-<metadata id="m3-figure">{"name": "s2-break-game", "source": "figs/S2/s2-break-game.py", "function": "game", "labels": ["fig:break-game"], "sha256": "e35e7a9ae62b0dd482423787f904c7d7a47c6ad675b718b3f0fde62f4fff4938"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-game", "source": "figs/S2/s2-break-game.py", "function": "game", "labels": ["fig:break-game"], "sha256": "080432d2f19df3591f303e5b330ade580c157382c8ea64b3e8b82e1039e3a5d2", "alt": "(a) 4 thanh và 3 khối nhỏ, bên cạnh là một con xúc xắc có 5 chấm; dòng chữ ghi 43, xúc xắc ra 5. (b) 3 thanh và 13 khối nhỏ, trong đó 10 khối màu trắng, và 5 khối nhỏ bị gạch chéo; dòng chữ ghi tách một chục, lấy đi 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

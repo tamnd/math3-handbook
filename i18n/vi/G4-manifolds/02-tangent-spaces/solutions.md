@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:tgt-inverse
 1. Định thức Jacobi là $e^{2x} > 0$, nên $F$ là một vi phôi địa phương tại mọi điểm của $\mathbb{R}^2$ theo @thm:tgt-inverse-function. Nó không là đơn ánh, vì $F(x, y + 2\pi) = F(x, y)$. Vậy nó không phải là một vi phôi lên ảnh $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ của nó.
-2. Trong một bản đồ góc ở nguồn và một bản đồ góc thích hợp ở đích, ánh xạ là $\theta \mapsto 2\theta$, với đạo hàm $2 \ne 0$. Vậy nó là một vi phôi địa phương. Mỗi điểm $e^{i\alpha}$ có hai tạo ảnh $e^{i\alpha/2}$ và $-e^{i\alpha/2}$.
+2. Trong một bản đồ góc ở nguồn và một bản đồ góc thích hợp ở đích, ánh xạ là $\theta \mapsto 2\theta$, với đạo hàm $2 \ne 0$. Vậy nó là một vi phôi địa phương. Mỗi điểm $e^{i\alpha}$ có hai nghịch ảnh $e^{i\alpha/2}$ và $-e^{i\alpha/2}$.
 3. Một phép đồng phôi có thể không có đạo hàm tại bất kỳ điểm nào, nên quy tắc dây chuyền không nói gì về nó. Khẳng định cho phép đồng phôi là định lý bất biến của số chiều của Brouwer [@brouwer1911b], và chứng minh của nó cần tôpô đại số.
 :::
 

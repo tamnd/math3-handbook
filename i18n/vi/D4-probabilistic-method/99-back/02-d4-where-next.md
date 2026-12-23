@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ bạn có thể chứng minh rằng một đối tượng tồn tại bằng cách chọn nó một cách ngẫu nhiên, với mômen bậc nhất và bậc hai, phép xóa, bổ đề địa phương và chọn ngẫu nhiên phụ thuộc. Bạn có thể tìm các ngưỡng của các đồ thị con nhỏ và của tính liên thông trong $G(n, p)$, và kích thước của thành phần khổng lồ của nó. Bạn có thể chỉ ra rằng một hàm của nhiều lựa chọn độc lập gần trung bình của nó, và bạn có thể chặn xác suất để không biến cố nào của một họ xảy ra bằng các bất đẳng thức Harris và Janson. Bạn có thể tô màu một họ tập hợp với độ chênh lệch thấp, và biến một chứng minh ngẫu nhiên thành một thuật toán tất định. Bạn đã đọc chứng minh định lý Park và Pham về ngưỡng. Các kỹ năng này mở ra nhiều con đường.
+Bây giờ bạn có thể chứng minh rằng một đối tượng tồn tại bằng cách chọn nó một cách ngẫu nhiên, với mômen bậc nhất và bậc hai, phép xóa, bổ đề địa phương và chọn ngẫu nhiên phụ thuộc. Bạn có thể tìm các ngưỡng của các đồ thị con nhỏ và của tính liên thông trong $G(n, p)$, và kích thước của thành phần khổng lồ của nó. Bạn có thể chỉ ra rằng một hàm của nhiều lựa chọn độc lập gần trung bình của nó, và bạn có thể chặn xác suất để không biến cố nào của một họ xảy ra bằng các bất đẳng thức Harris và Janson. Bạn có thể tô màu một họ tập hợp với độ lệch thấp, và biến một chứng minh ngẫu nhiên thành một thuật toán tất định. Bạn đã đọc chứng minh định lý Park và Pham về ngưỡng. Các kỹ năng này mở ra nhiều con đường.
 
 ## D7 Tổ hợp cực trị
 
@@ -18,7 +18,7 @@ Chương 12 đã nêu tên ngưỡng sắc và định lý Friedgut. D9 nghiên 
 
 ## D14 Độ phức tạp tính toán và D15 Thuật toán ngẫu nhiên
 
-Chương 5 và 11 đã biến các chứng minh ngẫu nhiên thành thuật toán. D14 hỏi tính ngẫu nhiên thêm được gì cho việc tính toán. Nó định nghĩa các lớp ngẫu nhiên BPP, RP và ZPP bên cạnh P và NP, và cột mốc của nó là định lý PCP, chứng minh bằng phép khuếch đại khoảng cách của Dinur. Nó cũng cần F5 Tính toán được và D12 Thuật toán. D15 xây dựng các thuật toán ngẫu nhiên: lát cắt nhỏ nhất bằng phép co cạnh, bỏ bi vào hộp, băm, kiểm tra đồng nhất thức đa thức, bước đi ngẫu nhiên và xử lý luồng dữ liệu. Chương 8 của nó trở lại thuật toán của Moser và Tardos ở Mục 5.6. Nó kết thúc với Monte Carlo xích Markov và phép xấp xỉ permanent của Jerrum, Sinclair và Vigoda. Nó cũng cần D12 và P4 Quá trình ngẫu nhiên.
+Chương 5 và 11 đã biến các chứng minh ngẫu nhiên thành thuật toán. D14 hỏi tính ngẫu nhiên thêm được gì cho việc tính toán. Nó định nghĩa các lớp ngẫu nhiên BPP, RP và ZPP bên cạnh P và NP, và cột mốc của nó là định lý PCP, chứng minh bằng phép khuếch đại khoảng cách của Dinur. Nó cũng cần F5 Tính toán được và D12 Thuật toán. D15 xây dựng các thuật toán ngẫu nhiên: lát cắt nhỏ nhất bằng phép co cạnh, bỏ bi vào hộp, băm, kiểm tra đồng nhất thức đa thức, bước ngẫu nhiên và xử lý luồng dữ liệu. Chương 8 của nó trở lại thuật toán của Moser và Tardos ở Mục 5.6. Nó kết thúc với Monte Carlo xích Markov và phép xấp xỉ permanent của Jerrum, Sinclair và Vigoda. Nó cũng cần D12 và P4 Quá trình ngẫu nhiên.
 
 ## D18 Đồ thị ngẫu nhiên
 

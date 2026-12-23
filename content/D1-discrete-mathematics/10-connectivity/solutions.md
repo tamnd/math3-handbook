@@ -112,7 +112,9 @@ For a split of the vertices into two sides, count the edges between the sides. A
 :::
 
 ::: solution exr:conn-hierholzer-compute
-1. With the order of edges of `Complete(7).Edges()`, `Circuit` gives $(0, 6, 5, 4, 6, 3, 5, 2, 4, 3, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 0)$. The 21 pairs of neighbours are the 21 edges of $K_7$, each once.
+1. With the order of edges of `Complete(7).Edges()`, `Circuit` gives
+$$ (0, 6, 5, 4, 6, 3, 5, 2, 4, 3, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 0) . $$
+The 21 pairs of neighbours are the 21 edges of $K_7$, each once.
 2. One ring is $(0, 6, 6, 5, 5, 4, 4, 6, 3, 5, 2, 4, 3, 3, 2, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 1, 0, 0)$: the pieces are $06, 66, 65, \dots, 10, 00$.
 3. In Königsberg all four degrees are odd, so `Trail` returns `nil`. A new bridge between $C$ and $D$ leaves $A$ and $B$ odd, and `Trail` returns a trail from one to the other.
 :::

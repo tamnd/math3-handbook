@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.87pt" height="140.33pt" viewBox="0 0 375.87 140.33">
 <!-- figure s2-count-guess-game from figs/S2/s2-count-guess-game.py, function game; fig:count-guess-game -->
-<metadata id="m3-figure">{"name": "s2-count-guess-game", "source": "figs/S2/s2-count-guess-game.py", "function": "game", "labels": ["fig:count-guess-game"], "sha256": "c685757db3c7d082d0e718c9f9e1370059458505358fbf70156e8d8567722d0b"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-guess-game", "source": "figs/S2/s2-count-guess-game.py", "function": "game", "labels": ["fig:count-guess-game"], "sha256": "8a4d9478ce298286d74486a946ef3d6064abdceaf32b6f0de4ec8217ff1e7722", "alt": "Bảy tia số từ 0 đến 1000, xếp từ trên xuống, mỗi tia có một vạch ở mỗi trăm. Mỗi tia có một chấm ở số được đoán và một phần tô màu ngắn dần qua từng tia: 1. bé hơn ở 500, 2. lớn hơn ở 250, 3. bé hơn ở 380, 4. lớn hơn ở 320, 5. bé hơn ở 350, 6. lớn hơn ở 335, và 7. đúng rồi ở 340."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

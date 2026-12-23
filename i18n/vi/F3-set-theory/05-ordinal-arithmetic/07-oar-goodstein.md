@@ -80,7 +80,7 @@ Vậy các số thứ tự giảm ngặt chừng nào các số hạng còn dư�
 Phép nâng làm các số lớn lên, nhưng nó không thay đổi cây. Phép trừ sau đó hạ cây xuống một chút, và các cây được sắp thứ tự tốt. Với $n = 4$ các số lớn lên trong một thời gian dài: số hạng đầu tiên bằng $0$ là $g_k$ với $k = 3 \cdot 2^{402653211} - 3$ [@oeisa056193]. @fig:oar-goodstein-growth cho thấy phần đầu.
 
 ::: figure fig:oar-goodstein-growth {fig=f3-oar-goodstein-growth width=0.9}
-40 số hạng đầu tiên của dãy Goodstein của 4, trên thang logarit. Các số hạng tăng ở mỗi bước trong số này. Dãy đạt đỉnh ở rất xa bên ngoài hình, và chỉ sau đó mới giảm về $0$.
+40 số hạng đầu tiên của dãy Goodstein của 4, trên thang lôgarit. Các số hạng tăng ở mỗi bước trong số này. Dãy đạt đỉnh ở rất xa bên ngoài hình, và chỉ sau đó mới giảm về $0$.
 :::
 
 ::: algorithm alg:oar-goodstein (Một bước Goodstein)

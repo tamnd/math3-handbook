@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.71pt" height="118.61pt" viewBox="0 0 319.71 118.61">
 <!-- figure s2-col-practice from figs/S2/s2-col-practice.py, function practice; fig:col-practice -->
-<metadata id="m3-figure">{"name": "s2-col-practice", "source": "figs/S2/s2-col-practice.py", "function": "practice", "labels": ["fig:col-practice"], "sha256": "7487aeec6b61913e90f3d1143112c2c7165ba5773aeed0a5e88c34e06a068b5d"}</metadata>
+<metadata id="m3-figure">{"name": "s2-col-practice", "source": "figs/S2/s2-col-practice.py", "function": "practice", "labels": ["fig:col-practice"], "sha256": "69176b9e7f8406094549bf25e35ac9d37ac7fbb8d1c394b482e78dff5e8d4399", "alt": "Three sums in columns, side by side. (a) 503 minus 247, with the 5 crossed out to 4, the 0 to 10 and the 3 to 13, and 266 under the line. (b) 635 plus 287, with small carried 1s over the hundreds and the tens, and 922 under the line. (c) 700 minus 352, with 452 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

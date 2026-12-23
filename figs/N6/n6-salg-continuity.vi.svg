@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.74pt" height="141.93pt" viewBox="0 0 359.74 141.93">
 <!-- figure n6-salg-continuity from figs/N6/n6-salg-continuity.py, function continuity; fig:salg-continuity -->
-<metadata id="m3-figure">{"name": "n6-salg-continuity", "source": "figs/N6/n6-salg-continuity.py", "function": "continuity", "labels": ["fig:salg-continuity"], "sha256": "2a70872df61d7318f32db6992d59f1da7d61e31f83b2d71b12b7d02817919ad5", "alt": "Left: five stacked intervals that start at 0 and get longer, 1/2, 3/4, 7/8, 15/16, 31/32, above the interval [0, 1). Right: four rows of dots on the natural numbers, starting at 1, 2, 3 and 4, each row going on without end, each with measure infinity."}</metadata>
+<metadata id="m3-figure">{"name": "n6-salg-continuity", "source": "figs/N6/n6-salg-continuity.py", "function": "continuity", "labels": ["fig:salg-continuity"], "sha256": "9afd3cb405800ef6e962d9fb3b7a0686e790c50993c706e4de91e9d5d139392d", "alt": "(a) Năm thanh từ 0 có độ dài 1/2, 3/4, 7/8, 15/16 và 31/32, ghi m(A1) đến m(A5), phía dưới là thanh đậm m(hợp các An) = 1, trên thang 0 đến 1. (b) Các hàng A1 đến A4 gồm các chấm trên 1 đến 8, mỗi hàng bắt đầu muộn hơn một chỗ và kéo dài mãi. Bên dưới: mu(An) = vô cùng, giao bằng rỗng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

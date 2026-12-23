@@ -56,7 +56,7 @@ Cho $s \geq 1$. Nếu $g \geq 1$ hoặc $s \geq 3$ thì $\frac{A}{2 \pi} \geq 1$
 
 ## Lại cận Hurwitz
 
-Mục 2.7 đã chứng minh rằng một nhóm hữu hạn các tự đẳng cấu của một mặt Riemann compact có giống $g \geq 2$ có không quá $84(g - 1)$ phần tử. Bây giờ ta chứng tỏ rằng cả nhóm tự đẳng cấu luôn hữu hạn, nên chặn này áp dụng được cho nó.
+Mục 2.7 đã chứng minh rằng một nhóm hữu hạn các tự đẳng cấu của một mặt Riemann compact có giống $g \geq 2$ có không quá $84(g - 1)$ phần tử. Bây giờ ta chứng tỏ rằng cả nhóm tự đẳng cấu luôn hữu hạn, nên cận này áp dụng được cho nó.
 
 ::: proposition prop:fuch-hurwitz-area (Tự đẳng cấu của một mặt hyperbolic compact) {lean="none: chứng minh dùng cận Hurwitz và diện tích của một nhóm Fuchs, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact có giống $g \geq 2$. Khi đó $\operatorname{Aut}(X)$ hữu hạn, với nhiều nhất $84(g - 1)$ phần tử.

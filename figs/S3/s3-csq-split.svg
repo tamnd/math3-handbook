@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.42pt" height="111.63pt" viewBox="0 0 336.42 111.63">
 <!-- figure s3-csq-split from figs/S3/s3-csq-split.py, function split; fig:csq-split -->
-<metadata id="m3-figure">{"name": "s3-csq-split", "source": "figs/S3/s3-csq-split.py", "function": "split", "labels": ["fig:csq-split"], "sha256": "97f3e39eb754770d39234c228962c2dd0fcf08216e38b5253d29d739405eef38"}</metadata>
+<metadata id="m3-figure">{"name": "s3-csq-split", "source": "figs/S3/s3-csq-split.py", "function": "split", "labels": ["fig:csq-split"], "sha256": "48021f585f72d00e07ffb6a5b5e421f40264d736b31ba83cb76d8b84b6b74b57", "alt": "(a) An L of squares: 2 rows of 3 standing on 2 rows of 6, lined up at the left. (b) The same L, with a thick line between the top part and the bottom part; the top part is lighter and has a tag 6, and the bottom part has a tag 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

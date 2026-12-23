@@ -125,7 +125,7 @@ For each edge $e$ of $X$ with the map $\chi_e \colon I \to X$, and each of the $
 :::
 
 ::: solution exr:covr-hall-compute
-The program gives $s_n = 1, 3, 13, 71, 461, 3447, 29093, 273343, 2829325, 31998903$ for $n = 1, \dots, 10$, and $t_n = 1, 3, 26, 426, 11064$ and $c_n = 1, 3, 7, 26, 97$ for $n \le 5$. The products $(n - 1)! \, s_n$ agree with $t_n$. Each conjugacy class holds at least one subgroup, so $c_n \le s_n$. For $n = 2$ all three subgroups are normal and $c_2 = s_2 = 3$. For $n = 3$ the classes of @exr:covr-seven-covers hold $1, 1, 1, 1, 3, 3, 3$ subgroups. For $n = 4$, $26$ classes hold $71$ subgroups.
+The program gives $s_n = 1$, $3$, $13$, $71$, $461$, $3447$, $29093$, $273343$, $2829325$, $31998903$ for $n = 1, \dots, 10$, and $t_n = 1, 3, 26, 426, 11064$ and $c_n = 1, 3, 7, 26, 97$ for $n \le 5$. The products $(n - 1)! \, s_n$ agree with $t_n$. Each conjugacy class holds at least one subgroup, so $c_n \le s_n$. For $n = 2$ all three subgroups are normal and $c_2 = s_2 = 3$. For $n = 3$ the classes of @exr:covr-seven-covers hold $1, 1, 1, 1, 3, 3, 3$ subgroups. For $n = 4$, $26$ classes hold $71$ subgroups.
 :::
 
 ::: solution exr:covr-fold-compute

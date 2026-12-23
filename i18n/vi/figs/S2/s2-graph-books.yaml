@@ -5,3 +5,5 @@
 'Thursday': 'Thứ Năm'
 'Friday': 'Thứ Sáu'
 'Books we read this week': 'Sách chúng mình đọc tuần này'
+alt:
+  s2-graph-books: 'Một biểu đồ tranh có tiêu đề Sách chúng mình đọc tuần này, mỗi ngày một hàng, mỗi quyển sách là một hình quyển sách nhỏ: Thứ Hai 4 quyển, Thứ Ba 6, Thứ Tư 3, Thứ Năm 7 và Thứ Sáu 5.'

@@ -14,7 +14,7 @@ Aleksandr Lyapunov bảo vệ luận án tiến sĩ về bài toán tổng quát
 
 Định lý của Mục 10.7 mang tên Nikolai Chetaev, người đã thay điều kiện của Lyapunov trên toàn bộ lân cận điểm cân bằng bằng một điều kiện trên một miền $G$. @cor:lyap-lasalle-asymptotic thường được gọi theo tên Evgenii Barbashin và Nikolai Krasovskii. Krasovskii cũng tìm ra hàm $\lVert \mathbf{f} \rVert^2$ của @exr:lyap-krasovskii.
 
-Joseph LaSalle công bố nguyên lý bất biến vào năm 1960 [@lasalle1960]. Ông dùng nó để ước lượng các miền hút. Nguyên lý này loại bỏ việc phải có một hàm Lyapunov chặt trong nhiều bài toán của cơ học và kỹ thuật, nơi ma sát chỉ tác động lên một số biến, như ở con lắc tắt dần. @exr:lyap-lasalle-paper đọc bài báo của ông.
+Joseph LaSalle công bố nguyên lý bất biến vào năm 1960 [@lasalle1960]. Ông dùng nó để ước lượng các miền hút. Nguyên lý này loại bỏ việc phải có một hàm Lyapunov ngặt trong nhiều bài toán của cơ học và kỹ thuật, nơi ma sát chỉ tác động lên một số biến, như ở con lắc tắt dần. @exr:lyap-lasalle-paper đọc bài báo của ông.
 
 ## Đi tiếp từ đây
 

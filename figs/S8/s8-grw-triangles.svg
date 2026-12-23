@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.57pt" height="134.98pt" viewBox="0 0 376.57 134.98">
 <!-- figure s8-grw-triangles from figs/S8/s8-grw-dotpats.py, function triangles; fig:grw-triangles -->
-<metadata id="m3-figure">{"name": "s8-grw-triangles", "source": "figs/S8/s8-grw-dotpats.py", "function": "triangles", "labels": ["fig:grw-triangles"], "sha256": "03861d813700c575ce78f7bd10ed7450218b53f77782c5020fb2042c090658a2"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-triangles", "source": "figs/S8/s8-grw-dotpats.py", "function": "triangles", "labels": ["fig:grw-triangles"], "sha256": "7c9ec2028afc9df141318b7584f4345b2b236bfb5bdbacb6e757874cb0b287bf", "alt": "(a) Staircases of dots labelled 1, 3, 6 and 10, with 1, 2, 3 and 4 rows; the bottom row of each is white, the rest black. (b) A rectangle of 4 rows of 5 dots, with braces 5 and 4: a black staircase of 1, 2, 3, 4 dots at the left and a white one fills the rest. Label: 5 times 4 = 20, and 20 divided by 2 = 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

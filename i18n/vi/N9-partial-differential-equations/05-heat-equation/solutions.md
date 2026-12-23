@@ -17,13 +17,13 @@ reviewed_by: ""
 ::: answer chk:pht-cauchy
 1. Ta có $u(x, t) = 3 + e^{-4t} \cos 2x$, theo tính tuyến tính và @ex:pht-gaussian.
 2. Ở đây $a = \frac18$, nên với $0 < t < T_a = 2$.
-3. Chặn trong @eq:pht-envelope có thừa số $(4\pi\tau_0)^{-n/2}$, và $p(z, \frac1t)$ chỉ bị chặn khi $\frac1t \le \frac{1}{\tau_0}$.
+3. Cận trong @eq:pht-envelope có thừa số $(4\pi\tau_0)^{-n/2}$, và $p(z, \frac1t)$ chỉ bị chặn khi $\frac1t \le \frac{1}{\tau_0}$.
 4. Ta có $u(x, t) = \int_{-\infty}^x K_t(z) \, dz = \frac12 \big( 1 + \operatorname{erf}\big( \frac{x}{\sqrt{4t}} \big) \big)$. Với $x$ cố định, đại lượng này dần tới $\frac12$.
 :::
 
 ::: answer chk:pht-duhamel
 1. Giá trị ban đầu $e^{-s} \cos x$ tại thời điểm $s$ trở thành $e^{-(t-s)} e^{-s} \cos x = e^{-t} \cos x$. Vậy $u = t e^{-t} \cos x$. Kiểm tra: $u_t = e^{-t} \cos x - u$ và $u_{xx} = -u$.
-2. Trong Bước 2, cho các chặn của $h_{x_i}$ và $h_{x_i x_j}$, là những chặn cho phép lấy đạo hàm dưới dấu tích phân. Trong Bước 3, cho chặn khả tích, và trong Bước 4, cho độ lớn của phần bị cắt bỏ.
+2. Trong Bước 2, cho các cận của $h_{x_i}$ và $h_{x_i x_j}$, là những cận cho phép lấy đạo hàm dưới dấu tích phân. Trong Bước 3, cho cận khả tích, và trong Bước 4, cho độ lớn của phần bị cắt bỏ.
 3. Chỉ có số hạng đầu, $h(x, t, t - \varepsilon) = 1$. Ở đây $h = 1$ và $\Delta h = 0$.
 :::
 
@@ -41,13 +41,13 @@ reviewed_by: ""
 
 ::: answer chk:pht-growth
 1. Đặt $\sigma = S - t$, khi đó $\Phi_S = \sigma^{-1/2} e^{x^2/(4\sigma)}$. Ta có $\partial_t \Phi_S = \big( \frac{1}{2\sigma} + \frac{x^2}{4\sigma^2} \big) \Phi_S$. Ngoài ra $\partial_x \Phi_S = \frac{x}{2\sigma} \Phi_S$, và $\partial_x^2 \Phi_S = \big( \frac{1}{2\sigma} + \frac{x^2}{4\sigma^2} \big) \Phi_S$.
-2. Cần chặn dưới $u \ge -Ae^{a|x|^2}$, tức là chặn trên cho $-u$. Chặn này đúng vì $u$ bị chặn.
-3. Có. Chọn $a > 0$ với $4aT < 1$. Có một số $A$ sao cho $|x| \le Ae^{ax^2}$ với mọi $x$. Vậy cả $u$ và dữ kiện đều thỏa mãn các chặn, và @cor:pht-well-posed áp dụng được.
+2. Cần cận dưới $u \ge -Ae^{a|x|^2}$, tức là cận trên cho $-u$. Cận này đúng vì $u$ bị chặn.
+3. Có. Chọn $a > 0$ với $4aT < 1$. Có một số $A$ sao cho $|x| \le Ae^{ax^2}$ với mọi $x$. Vậy cả $u$ và dữ kiện đều thỏa mãn các cận, và @cor:pht-well-posed áp dụng được.
 :::
 
 ::: answer chk:pht-tychonoff
 1. Ở đây $\varphi' = 2t$, $\varphi'' = 2$ và các đạo hàm cấp cao hơn bằng $0$. Vậy $u = t^2 + tx^2 + \frac{x^4}{12}$, và $u_t = 2t + x^2 = u_{xx}$.
-2. Cho sự hội tụ đều ở Bước 1 gần $t = 0$. Chặn thứ nhất, chứa $\frac8t$, chỉ cho hội tụ đều khi $t \ge \tau_0 > 0$.
+2. Cho sự hội tụ đều ở Bước 1 gần $t = 0$. Cận thứ nhất, chứa $\frac8t$, chỉ cho hội tụ đều khi $t \ge \tau_0 > 0$.
 3. Mọi số hạng của $u_x$ đều chứa lũy thừa lẻ của $x$, nên $v(0, t) = 0$. Nhưng $v$ khác $0$. Nếu không thì $u(x, t) = \varphi(t)$ với mọi $x$, và khi đó $u_{xx} = 0$ không bằng $u_t = \varphi'(t)$.
 :::
 
@@ -60,7 +60,7 @@ reviewed_by: ""
 ::: answer chk:pht-schemes
 1. Với $\tau \le 5 \cdot 10^{-5}$. Vậy cần ít nhất $20000$ bước.
 2. Với $\lambda = \frac12$, các giá trị là $0, \frac12, 0, \frac12, 0$. Với $\lambda = 1$, chúng là $0, 1, -1, 1, 0$.
-3. Nếu $W_i$ lớn nhất nằm ở một đầu thì nó bằng $0$, và điều này cho số $0$ trong chặn thứ nhất của @eq:pht-implicit-maximum. Với sai số, ta dùng $E_0^k = E_N^k = 0$.
+3. Nếu $W_i$ lớn nhất nằm ở một đầu thì nó bằng $0$, và điều này cho số $0$ trong cận thứ nhất của @eq:pht-implicit-maximum. Với sai số, ta dùng $E_0^k = E_N^k = 0$.
 :::
 
 ::: answer chk:pht-p4-link
@@ -117,10 +117,10 @@ Nếu $v_t = v_{xx}$ và $u(x, t) = v(x + bt, t)$ thì $u_t = bv_x + v_t = bu_x 
 :::
 
 ::: solution exr:pht-explicit
-1. Cho $\lambda \le \frac12$, và cho mọi $U_j^k$ nằm trong $[a, b]$ với $a \le 0 \le b$. Với $0 < j < N$, giá trị $U_j^{k+1}$ là một trung bình của ba giá trị trong số đó với các trọng số $\ge 0$ có tổng bằng $1$. Vậy nó cũng nằm trong $[a, b]$, và hai giá trị $0$ ở hai đầu cũng vậy. Quy nạp cho phần 1. Tương tự, $\max_j |E_j^{k+1}| \le \max_j |E_j^k| + r$, và quy nạp cho chặn với $kr$.
+1. Cho $\lambda \le \frac12$, và cho mọi $U_j^k$ nằm trong $[a, b]$ với $a \le 0 \le b$. Với $0 < j < N$, giá trị $U_j^{k+1}$ là một trung bình của ba giá trị trong số đó với các trọng số $\ge 0$ có tổng bằng $1$. Vậy nó cũng nằm trong $[a, b]$, và hai giá trị $0$ ở hai đầu cũng vậy. Quy nạp cho phần 1. Tương tự, $\max_j |E_j^{k+1}| \le \max_j |E_j^k| + r$, và quy nạp cho cận với $kr$.
 2. Đặt $u_j^k = u(jh, t_k)$. Công thức Taylor theo $t$ cho $\frac{u_j^{k+1} - u_j^k}{\tau} = u_t(jh, t_k) + \frac\tau2 u_{tt}(jh, \xi)$ với một thời điểm $\xi$ nằm giữa $t_k$ và $t_{k+1}$. Công thức Taylor theo $x$ đến cấp $4$, cho $u_{j+1}^k$ và $u_{j-1}^k$, cho một sai phân cấp hai sai khác $u_{xx}(jh, t_k)$ không quá $\frac{h^2}{12} M$. Vì $u_t = u_{xx}$ (tại $t = 0$ thì theo tính liên tục),
 $$ u_j^{k+1} = \lambda u_{j-1}^k + (1 - 2\lambda) u_j^k + \lambda u_{j+1}^k + \tau\varrho_j^k , \qquad |\varrho_j^k| \le M \Big( \frac\tau2 + \frac{h^2}{12} \Big) . $$
-Sai số $E_j^k = U_j^k - u_j^k$ bằng $0$ tại hai đầu và khi $k = 0$. Vậy bước 1 với $r = \tau M \big( \frac\tau2 + \frac{h^2}{12} \big)$ cho chặn cần tìm, vì $k\tau = t_k$.
+Sai số $E_j^k = U_j^k - u_j^k$ bằng $0$ tại hai đầu và khi $k = 0$. Vậy bước 1 với $r = \tau M \big( \frac\tau2 + \frac{h^2}{12} \big)$ cho cận cần tìm, vì $k\tau = t_k$.
 3. Nếu $U_j^k = q(-1)^j$ thì $U_j^{k+1} = q(-1)^j(-\lambda + 1 - 2\lambda - \lambda) = (1 - 4\lambda) q (-1)^j$. Với $\lambda > \frac12$ ta có $1 - 4\lambda < -1$, nên các lũy thừa không bị chặn.
 :::
 
@@ -141,7 +141,7 @@ Ta có $\int_{\mathbb{R}} K_t = \sum_j \int_0^1 K_t(z + j + s) \, ds$. Với $0 
 $$ |P(z) - 1| \le \int_{\mathbb{R}} |K_t'| = 2K_t(0) = \frac{1}{\sqrt{\pi t}} . $$
 Vậy $|u - m| = \big| \int_0^1 (P(x - y) - 1) g(y) \, dy \big| \le \frac{1}{\sqrt{\pi t}} \max |g|$.
 
-Chặn này không sắc. Hàm $u(\cdot, s) - m$ tuần hoàn với trung bình $0$. Nếu ta xuất phát từ nó, chặn cho biết sau khoảng thời gian $\frac4\pi$, giá trị lớn nhất của nó giảm ít nhất một nửa. Lặp lại điều này, ta thấy $\max |u(\cdot, t) - m|$ giảm theo hàm mũ. Giá trị ban đầu $\cos 2\pi x$ cho tốc độ thực sự $e^{-4\pi^2 t}$.
+Cận này không sắc. Hàm $u(\cdot, s) - m$ tuần hoàn với trung bình $0$. Nếu ta xuất phát từ nó, cận cho biết sau khoảng thời gian $\frac4\pi$, giá trị lớn nhất của nó giảm ít nhất một nửa. Lặp lại điều này, ta thấy $\max |u(\cdot, t) - m|$ giảm theo hàm mũ. Giá trị ban đầu $\cos 2\pi x$ cho tốc độ thực sự $e^{-4\pi^2 t}$.
 :::
 
 ::: solution exr:pht-mean-value
@@ -149,7 +149,7 @@ Chặn này không sắc. Hàm $u(\cdot, s) - m$ tuần hoàn với trung bình 
 2. Vì $K_t$ giải phương trình truyền nhiệt nên $k_s = -\Delta k$. Vậy $w_s + \Delta w = \frac{k_s}{k} + \frac{\Delta k}{k} - \frac{|\nabla k|^2}{k^2} = -|\nabla w|^2$. Từ $w = -\frac n2 \log(4\pi\sigma) - \frac{|y|^2}{4\sigma}$ ta được $\nabla w = -\frac{y}{2\sigma}$.
 3. Hàm $\psi$ dương trong $E(r)$ và bằng $0$ trên mép của mỗi lát cắt, và $\nabla\psi = \nabla w$, $\psi_s = w_s$. Trên mỗi lát cắt, ta lấy tích phân từng phần, trước hết với $\psi$ rồi với $\frac{\psi^2}{2}$:
 $$ \int u |\nabla w|^2 \, dy = -\int \psi (\nabla u \cdot \nabla w + u \Delta w) \, dy = \int \Big( \frac{\psi^2}{2} \Delta u + u \psi w_s + u \psi |\nabla w|^2 \Big) \, dy . $$
-Ở đây ta đã dùng $-\int \psi \nabla\psi \cdot \nabla u = \int \frac{\psi^2}{2} \Delta u$ và phần 2. Ta có $u\psi w_s = u \big( \frac{\psi^2}{2} \big)_s$. Ta lấy tích phân trên $s < -\varepsilon$, và lấy tích phân từng phần theo $s$, với $\frac{\psi^2}{2}$ được thác triển bằng $0$ bên ngoài $E(r)$; hàm thác triển này có đạo hàm liên tục. Kết quả là $-\iint u_s \frac{\psi^2}{2}$ cộng với số hạng $\int u \frac{\psi^2}{2} \, dy$ tại $s = -\varepsilon$. Ở đó $\psi \le \frac n2 \log\frac{r^2}{4\pi\varepsilon}$, và thể tích của lát cắt bằng một hằng số nhân với $\big( \varepsilon \log\frac{r^2}{4\pi\varepsilon} \big)^{n/2}$, nên số hạng này dần tới $0$. Vì $u_s = \Delta u$ nên các số hạng chứa $\frac{\psi^2}{2}$ triệt tiêu nhau. Mọi tích phân đều hội tụ: trên lát cắt, $|\nabla w|^2 \le \frac{n}{2\sigma} \log\frac{r^2}{4\pi\sigma}$, nên tích phân của nó không vượt quá một lũy thừa của logarit nhân với $\sigma^{n/2 - 1}$.
+Ở đây ta đã dùng $-\int \psi \nabla\psi \cdot \nabla u = \int \frac{\psi^2}{2} \Delta u$ và phần 2. Ta có $u\psi w_s = u \big( \frac{\psi^2}{2} \big)_s$. Ta lấy tích phân trên $s < -\varepsilon$, và lấy tích phân từng phần theo $s$, với $\frac{\psi^2}{2}$ được thác triển bằng $0$ bên ngoài $E(r)$; hàm thác triển này có đạo hàm liên tục. Kết quả là $-\iint u_s \frac{\psi^2}{2}$ cộng với số hạng $\int u \frac{\psi^2}{2} \, dy$ tại $s = -\varepsilon$. Ở đó $\psi \le \frac n2 \log\frac{r^2}{4\pi\varepsilon}$, và thể tích của lát cắt bằng một hằng số nhân với $\big( \varepsilon \log\frac{r^2}{4\pi\varepsilon} \big)^{n/2}$, nên số hạng này dần tới $0$. Vì $u_s = \Delta u$ nên các số hạng chứa $\frac{\psi^2}{2}$ triệt tiêu nhau. Mọi tích phân đều hội tụ: trên lát cắt, $|\nabla w|^2 \le \frac{n}{2\sigma} \log\frac{r^2}{4\pi\sigma}$, nên tích phân của nó không vượt quá một lũy thừa của lôgarit nhân với $\sigma^{n/2 - 1}$.
 4. Đặt $\psi_+ = \max(\psi, 0)$. Theo phần 3, $I(r) = \iint u |\nabla w|^2 \psi_+ \, dy \, ds$ trên mọi $(y, s)$ với $s < 0$. Xem như hàm của $r$, $\psi_+$ bằng $0$ hoặc bằng $w + n\log r$, với đạo hàm bằng $0$ hoặc $\frac nr$, trừ trên tập $\psi = 0$, là tập có độ đo $0$. Theo định lý hội tụ bị trội, $I'(r) = \frac nr \iint_{E(r)} u |\nabla w|^2 = \frac nr I(r)$. Vậy $r^{-n} I(r)$ là hằng số.
 
 Còn lại phải cho $r \to 0$. Gọi $c$ là giá trị của $r^{-n} I(r)$ khi $u = 1$. Vì $E(r)$ co về gốc tọa độ và $u$ liên tục tại đó, $r^{-n} I(r) \to c \, u(0, 0)$, nên $r^{-n} I(r) = c \, u(0, 0)$ với mọi $r$ nhỏ. Để tính $c$, ta dùng $\int_{|y| < \rho} |y|^2 \, dy = \frac{n\omega_n}{n + 2} \rho^{n+2}$ và biến $l = \log\frac{r^2}{4\pi\sigma}$, với $\rho^2 = 2n\sigma l$ và $d\sigma = -\sigma \, dl$:
@@ -161,13 +161,13 @@ Tích phân cuối bằng $\big( \frac2n \big)^{n/2+2} \Gamma\big( \frac n2 + 2 
 1. Thay $y$ bằng $\sqrt t \, y$ trong $\int K_t(y) g(y) \, dy$. Vì $\sqrt t \, K_t(\sqrt t \, y) = K_1(y)$, ta được điều cần chứng minh.
 2. Cho $y \ne 0$, và đặt $p = \sqrt{\log(1 + ty^2)}$ và $q = \sqrt{\log(1 + t)}$. Khi đó
 $$ p - q = \frac{1}{p + q} \log\frac{1 + ty^2}{1 + t} \to 0 \qquad (t \to \infty) , $$
-vì logarit dần tới $\log y^2$ và $p + q \to \infty$. Vậy $g(\sqrt t \, y) - g(\sqrt t) \to 0$ với mỗi $y \ne 0$. Hàm dưới dấu tích phân $K_1(y) \big( g(\sqrt t \, y) - g(\sqrt t) \big)$ không vượt quá $2K_1(y)$, nên @thm:mct-dominated cho $u(0, t) - g(\sqrt t) \to 0$. Số $q$ tăng liên tục đến $\infty$, nên $g(\sqrt t) = \cos q$ nhận các giá trị $1$ và $-1$ tại những thời điểm lớn tùy ý. Do đó $u(0, t)$ đến gần $1$ và gần $-1$ hết lần này đến lần khác.
+vì lôgarit dần tới $\log y^2$ và $p + q \to \infty$. Vậy $g(\sqrt t \, y) - g(\sqrt t) \to 0$ với mỗi $y \ne 0$. Hàm dưới dấu tích phân $K_1(y) \big( g(\sqrt t \, y) - g(\sqrt t) \big)$ không vượt quá $2K_1(y)$, nên @thm:mct-dominated cho $u(0, t) - g(\sqrt t) \to 0$. Số $q$ tăng liên tục đến $\infty$, nên $g(\sqrt t) = \cos q$ nhận các giá trị $1$ và $-1$ tại những thời điểm lớn tùy ý. Do đó $u(0, t)$ đến gần $1$ và gần $-1$ hết lần này đến lần khác.
 3. Dữ kiện không khả tích và cũng không tuần hoàn.
 :::
 
 ::: solution exr:pht-widder
 1. Cố định $t$, và cho $S \le T - t$. Cho $\chi$ liên tục với $0 \le \chi \le 1$, $\chi = 1$ khi $|y| \le R$ và $\chi = 0$ khi $|y| \ge R + 1$. Đặt $v(x, s) = \int K_s(x - y) \chi(y) u(y, t) \, dy$. Dữ kiện $\chi u(\cdot, t)$ liên tục và không vượt quá một số $M$ nào đó, nên $v$ là một nghiệm, liên tục khi $s \ge 0$. Với $|x| \ge r > R + 1$ và $0 < s \le S$, phần 2 của @prop:pht-kernel cho $v(x, s) \le M \int_{|z| \ge r - R - 1} K_s(z) \, dz \le \frac{2SM}{(r - R - 1)^2}$. Khi $r$ lớn, đại lượng này không vượt quá một số $\varepsilon > 0$ cho trước. Trên hình trụ trên $(-r, r)$, nghiệm $v - \varepsilon$ không vượt quá $u(x, t + s)$ trên biên parabolic: tại $s = 0$ vì $\chi \le 1$, và tại $|x| = r$ vì $u \ge 0$. Theo @thm:pht-maximum, điều này đúng ở bên trong. Cho $r \to \infty$ và $\varepsilon \to 0$. Vậy $v \le u(\cdot, t + \cdot)$. Cho $R \to \infty$. Theo định lý hội tụ đơn điệu, ta được điều cần chứng minh.
-2. Đặt $g = u(\cdot, 0)$. Theo phần 1, $\int K_T(y) g(y) \, dy \le u(0, T)$ hữu hạn, nên $G(y) = g(y) e^{-y^2/(4T)}$ khả tích. Chứng minh của @thm:pht-cauchy vẫn đúng với $a = \frac{1}{4T}$ và chặn $g = G e^{ay^2}$, trong đó hàm khả tích $G$ thay cho hằng số $A$. Ở Bước 1, hàm dưới dấu tích phân có thêm thừa số $G(y)$. Ở Bước 3, chặn khi $|z| > \delta$ và $|x| \le R$ là
+2. Đặt $g = u(\cdot, 0)$. Theo phần 1, $\int K_T(y) g(y) \, dy \le u(0, T)$ hữu hạn, nên $G(y) = g(y) e^{-y^2/(4T)}$ khả tích. Chứng minh của @thm:pht-cauchy vẫn đúng với $a = \frac{1}{4T}$ và cận $g = G e^{ay^2}$, trong đó hàm khả tích $G$ thay cho hằng số $A$. Ở Bước 1, hàm dưới dấu tích phân có thêm thừa số $G(y)$. Ở Bước 3, cận khi $|z| > \delta$ và $|x| \le R$ là
 $$ K_t(z) \, e^{|x - z|^2/(4T)} \le e^{R^2/(2T)} \, (4\pi t)^{-1/2} \, e^{-\delta^2/(8t)} \qquad \Big( t \le \frac T4 \Big) , $$
 và đại lượng này dần tới $0$. Vậy $K_t * g$ là một nghiệm khi $0 < t < T$, liên tục khi $t \ge 0$ với giá trị ban đầu $g$. Theo phần 1, nó không vượt quá $u$. Vậy hiệu là một nghiệm $\ge 0$ trên $[0, T)$ với giá trị ban đầu $0$.
 3. Hàm $u$ liên tục, nên $w$ có đạo hàm liên tục $w_t = u$. Với $\varepsilon > 0$, đặt $w_\varepsilon(x, t) = \int_\varepsilon^t u \, ds$. Ta được lấy đạo hàm dưới dấu tích phân, nên $\partial_x^2 w_\varepsilon = \int_\varepsilon^t u_s \, ds = u(x, t) - u(x, \varepsilon)$. Do đó, với các số $\alpha_\varepsilon, \beta_\varepsilon$,
@@ -175,13 +175,13 @@ $$ w_\varepsilon(x, t) = \alpha_\varepsilon + \beta_\varepsilon x + \int_0^x (x 
 Cho $\varepsilon \to 0$. Vế trái dần tới $w$, và $u(y, \varepsilon) \to 0$ đều trên các tập bị chặn. Vậy $\alpha_\varepsilon$ và $\beta_\varepsilon$ cũng hội tụ, và $w = \alpha + \beta x + \int_0^x (x - y) u(y, t) \, dy$. Vậy $w_{xx} = u = w_t \ge 0$, và $w$ lồi theo $x$.
 4. Theo tính lồi, $w(x, t) \le \frac12 \big( w(x + z, t) + w(x - z, t) \big)$. Lấy trung bình theo $0 \le z \le 1$, ta được $w(x, t) \le \frac12 \int_{x-1}^{x+1} w(y, t) \, dy$. Trên khoảng này, $K_s(y) \ge (4\pi s)^{-1/2} e^{-(|x| + 1)^2/(4s)}$. Hàm $w$ thỏa mãn các giả thiết của phần 1. Nó tăng theo $t$, vì $w_t = u \ge 0$. Vậy với $t \le T - s$
 $$ w(x, t) \le \sqrt{\pi s} \, e^{(|x| + 1)^2/(4s)} \int_{\mathbb{R}} K_s(y) w(y, t) \, dy \le \sqrt{\pi s} \, e^{(|x| + 1)^2/(4s)} \, w(0, T) . $$
-Vì $(|x| + 1)^2 \le 2x^2 + 2$, đây là một chặn dạng @eq:pht-growth-solution. Theo @thm:pht-growth, $w \le 0$ trên $[0, T - s]$. Vậy $w = 0$ và $u = w_t = 0$ ở đó. Số $s > 0$ là tùy ý, và $u$ liên tục, nên $u = 0$ trên $[0, T]$. Trong phần 2, khoảng là $[0, T)$. Ta dùng kết quả trên $[0, T']$ với mỗi $T' < T$.
+Vì $(|x| + 1)^2 \le 2x^2 + 2$, đây là một cận dạng @eq:pht-growth-solution. Theo @thm:pht-growth, $w \le 0$ trên $[0, T - s]$. Vậy $w = 0$ và $u = w_t = 0$ ở đó. Số $s > 0$ là tùy ý, và $u$ liên tục, nên $u = 0$ trên $[0, T]$. Trong phần 2, khoảng là $[0, T)$. Ta dùng kết quả trên $[0, T']$ với mỗi $T' < T$.
 5. Nghiệm đó nhận giá trị âm trong $\mathbb{R} \times (0, T]$ với mỗi $T > 0$, dù nhỏ đến đâu.
 :::
 
 ::: solution exr:pht-tychonoff-1935
-1. Trên $\operatorname{Re} z > 0$, hàm $z^{-p}$ chỉnh hình với nhánh chính của logarit. Hàm $(1 + w)^{-p}$ liên tục tại $w = 0$ với giá trị $1$, nên có một $\theta \in (0, 1)$ sao cho $\operatorname{Re} (1 + w)^{-p} \ge \frac12$ khi $|w| \le \theta$. Trên đường tròn $|z - t| = \theta t$ ta có $z = t(1 + w)$ và $|e^{-1/z^p}| \le e^{-1/(2t^p)}$. Ước lượng Cauchy (@thm:cif-estimates) cho điều cần chứng minh.
-2. Đặt $s = \frac1t$. Giá trị lớn nhất của $s^k e^{-s^p/2}$ đạt tại $s^p = \frac{2k}{p}$, nên $|\varphi_p^{(k)}| \le k! \, C_1^k \, k^{k/p}$ với một hằng số $C_1$. Điều này cũng đúng khi $t \le 0$, nơi mọi đạo hàm bằng $0$. Các chặn của các số hạng ở Bước 1 trong chứng minh của @thm:pht-tychonoff giờ có tỉ số cỡ $k^{1 + 1/p}/k^2$. Các tỉ số này dần tới $0$ vì $p > 1$. Vậy chuỗi hội tụ như trước. Như trong phần 3 ở đó, $|u| \le \exp\big( \frac{x^2 s}{\theta} - \frac{s^p}{2} \big)$. Với $x \ne 0$, đặt $s = |x|^{2/(p-1)} \sigma$. Số mũ bằng $|x|^{2p/(p-1)} \big( \frac\sigma\theta - \frac{\sigma^p}{2} \big)$, và biểu thức trong ngoặc có cực đại hữu hạn $C$ trên $\sigma > 0$.
+1. Trên $\operatorname{Re} z > 0$, hàm $z^{-p}$ chỉnh hình với nhánh chính của lôgarit. Hàm $(1 + w)^{-p}$ liên tục tại $w = 0$ với giá trị $1$, nên có một $\theta \in (0, 1)$ sao cho $\operatorname{Re} (1 + w)^{-p} \ge \frac12$ khi $|w| \le \theta$. Trên đường tròn $|z - t| = \theta t$ ta có $z = t(1 + w)$ và $|e^{-1/z^p}| \le e^{-1/(2t^p)}$. Ước lượng Cauchy (@thm:cif-estimates) cho điều cần chứng minh.
+2. Đặt $s = \frac1t$. Giá trị lớn nhất của $s^k e^{-s^p/2}$ đạt tại $s^p = \frac{2k}{p}$, nên $|\varphi_p^{(k)}| \le k! \, C_1^k \, k^{k/p}$ với một hằng số $C_1$. Điều này cũng đúng khi $t \le 0$, nơi mọi đạo hàm bằng $0$. Các cận của các số hạng ở Bước 1 trong chứng minh của @thm:pht-tychonoff giờ có tỉ số cỡ $k^{1 + 1/p}/k^2$. Các tỉ số này dần tới $0$ vì $p > 1$. Vậy chuỗi hội tụ như trước. Như trong phần 3 ở đó, $|u| \le \exp\big( \frac{x^2 s}{\theta} - \frac{s^p}{2} \big)$. Với $x \ne 0$, đặt $s = |x|^{2/(p-1)} \sigma$. Số mũ bằng $|x|^{2p/(p-1)} \big( \frac\sigma\theta - \frac{\sigma^p}{2} \big)$, và biểu thức trong ngoặc có cực đại hữu hạn $C$ trên $\sigma > 0$.
 3. Lấy $p \ge 1 + \frac2\varepsilon$. Khi đó $\frac{2p}{p-1} = 2 + \frac{2}{p-1} \le 2 + \varepsilon$. Vì $|x|^q \le 1 + |x|^{2+\varepsilon}$ khi $q \le 2 + \varepsilon$, nghiệm trong phần 2 nằm trong lớp này, và nghiệm $0$ cũng vậy. Cả hai đều có giá trị ban đầu $0$.
 4. Lặp lại Bước 1 của chứng minh @thm:pht-growth trên khoảng $U = (0, r)$ thay cho hình cầu, với $v = u - \mu\Phi_S$. Trên mặt đáy và tại $x = 0$ ta có $v \le 0$, và tại $x = r$ ta có $v \le 0$ khi $r$ lớn. Vậy $v \le 0$, và cho $\mu \to 0$ ta được $u \le 0$ khi $t \le \frac{1}{8a}$. Điều tương tự đúng với $-u$. Sau đó tiếp tục theo từng bước.
 :::
@@ -196,7 +196,7 @@ Vì $(|x| + 1)^2 \le 2x^2 + 2$, đây là một chặn dạng @eq:pht-growth-sol
 | $64$ | $2.61 \cdot 10^{-5}$ | $8.22 \cdot 10^{-10}$ | $6.33 \cdot 10^{-5}$ | $6.79 \cdot 10^{-3}$ |
 | $128$ | $6.51 \cdot 10^{-6}$ | $5.14 \cdot 10^{-11}$ | $1.58 \cdot 10^{-5}$ | $3.48 \cdot 10^{-3}$ |
 
-Logarit cơ số $2$ của các thương cho các cấp chính xác $2$, $4$, $2$ và, một cách chậm chạp, $1$.
+Lôgarit cơ số $2$ của các thương cho các cấp chính xác $2$, $4$, $2$ và, một cách chậm chạp, $1$.
 
 2. Các hệ số giờ là $\frac{2}{m\pi} \big( \cos \frac{m\pi}{4} - \cos \frac{3m\pi}{4} \big)$. Với giá trị $1$ tại các bước nhảy, sai số với $\lambda = 0.4$ là $2.33 \cdot 10^{-2}$ khi $N = 16$ và $3.18 \cdot 10^{-3}$ khi $N = 128$, và cấp chính xác chỉ là $1$. Giá trị ban đầu trên lưới là một khối rộng quá khoảng $h$. Với giá trị $\frac12$ tại đó, các sai số là $2.30 \cdot 10^{-3}$ và $3.59 \cdot 10^{-5}$, và cấp chính xác lại là $2$. Với $\lambda = \frac16$, cấp chính xác cũng là $1$ hoặc $2$, và không còn là $4$. Phép thử `TestOrdersAtJump` của gói lặp lại phần 2.
 :::

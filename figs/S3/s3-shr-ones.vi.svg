@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.98pt" height="82.98pt" viewBox="0 0 353.98 82.98">
 <!-- figure s3-shr-ones from figs/S3/s3-shr-ones.py, function ones; fig:shr-ones -->
-<metadata id="m3-figure">{"name": "s3-shr-ones", "source": "figs/S3/s3-shr-ones.py", "function": "ones", "labels": ["fig:shr-ones"], "sha256": "f99ada44aeb4155d21eccbd1924cc11e3e9300f685502f5ca591f1c37fd28bcd"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-ones", "source": "figs/S3/s3-shr-ones.py", "function": "ones", "labels": ["fig:shr-ones"], "sha256": "22f27f99bf961a3e5cef5111a5c71a047ca4a0ca905eae4d645b12b5a98fc172", "alt": "(a) 1 đĩa: một cái đĩa lớn có 5 quả táo, 3 quả ở trên, 2 quả ở dưới. (b) 5 đĩa: 5 cái đĩa nhỏ hơn xếp thành hàng, mỗi đĩa 1 quả táo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -90,7 +90,7 @@ Hãy đọc Mục 5 và 6 của luận án Buchberger. Các mục này đi từ 
 
 ::: exercise exr:grob-mayr-meyer {level=4 source=mayrmeyer1982}
 1. Với $n \ge 2$ và $d \ge 2$, cho $I = (x_1 - x_2^d,\ x_2 - x_3^d,\ \dots,\ x_{n - 1} - x_n^d)$. Tìm các cơ sở Gröbner rút gọn theo lex và theo grevlex, và bậc lớn nhất trong mỗi cơ sở.
-2. Bậc trong phần 1 là hàm mũ theo $n$. Hãy đọc xem Mayr và Meyer buộc các bậc phải là hàm mũ kép theo $n$ như thế nào. So sánh chặn dưới của họ với chặn trên @eq:nlst-hermann.
+2. Bậc trong phần 1 là hàm mũ theo $n$. Hãy đọc xem Mayr và Meyer buộc các bậc phải là hàm mũ kép theo $n$ như thế nào. So sánh cận dưới của họ với cận trên @eq:nlst-hermann.
 :::
 
 ::: exercise exr:grob-compute {level=2 compute=true}

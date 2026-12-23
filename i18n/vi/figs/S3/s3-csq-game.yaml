@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-csq-game.py in Vietnamese.
 'Lan': 'Lan'
 'Ben': 'Ben'
+alt:
+  s3-csq-game: 'Một lưới 10 nhân 10 ô vuông có bốn hình chữ nhật, diện tích mỗi hình ghi trên một nhãn trắng; chú thích bên phải: màu sẫm là Lan, màu nhạt là Ben. Màu sẫm: 3 hàng, mỗi hàng 4 ở góc trên bên trái, nhãn 12, và 2 hàng, mỗi hàng 5 ở phía dưới bên trái, nhãn 10. Màu nhạt: một cột 6 ô ở mép phải, nhãn 6, và một hình vuông 4 nhân 4 gần giữa, nhãn 16.'

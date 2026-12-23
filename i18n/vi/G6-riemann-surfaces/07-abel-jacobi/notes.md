@@ -16,7 +16,7 @@ Năm 1832, Jacobi đặt vấn đề nghịch đảo các tích phân siêu elip
 
 Chương 8 chứng minh rằng mỗi mặt Riemann compact là một đường cong đại số. Chương 9 chứng minh định lý đơn trị hóa, cho một chứng minh thứ hai rằng một mặt giống $1$ là một xuyến.
 
-Trong Mathlib [@mathlib2026], chúng tôi tìm thấy lưới của hai chu kỳ dưới tên `PeriodPair.lattice`, hàm `PeriodPair.weierstrassP` và phương trình vi phân của nó. Chúng tôi không tìm thấy ở đó ma trận chu kỳ của một mặt, đa tạp Jacobi, định lý Abel hay định lý nghịch đảo.
+Trong Mathlib [@mathlib2026], chúng tôi tìm thấy dàn của hai chu kỳ dưới tên `PeriodPair.lattice`, hàm `PeriodPair.weierstrassP` và phương trình vi phân của nó. Chúng tôi không tìm thấy ở đó ma trận chu kỳ của một mặt, đa tạp Jacobi, định lý Abel hay định lý nghịch đảo.
 
 ## Sách khác
 
