@@ -136,7 +136,7 @@ In general $A \preceq B + \eta I$ for $\eta > 0$, and this matrix is positive de
 $$ \mathbb{E} I_j I_k = \Big( 1 - \frac2n \Big)^N \le \Big( 1 - \frac1n \Big)^{2N} = \mathbb{E} I_j \, \mathbb{E} I_k . $$
 So the covariances are at most $0$, and $\operatorname{Var} Z \le \sum_j \operatorname{Var} I_j \le \mathbb{E} Z$. For $n \ge 2$ we have $\log(1 - \frac1n) \ge -\frac1n - \frac{1}{n^2}$. So
 $$ \mathbb{E} Z = n \Big( 1 - \frac1n \Big)^N \ge n \exp\Big( - (1 - \eta) \Big( 1 + \frac1n \Big) \log n \Big) = n^{\eta - (1 - \eta)/n} \to \infty . $$
-By Chebyshev's inequality $\mathbb{P}(Z = 0) \le \operatorname{Var} Z/(\mathbb{E} Z)^2 \le 1/\mathbb{E} Z \to 0$.
+By Chebyshev's inequality (@thm:chebyshev-inequality) $\mathbb{P}(Z = 0) \le \operatorname{Var} Z/(\mathbb{E} Z)^2 \le 1/\mathbb{E} Z \to 0$.
 
 2. Suppose that the second line holds with a constant $C$ in the place of $n$. Take $\delta = \frac12$ and $N = \lfloor \frac12 n \log n \rfloor$. Then $\mu_-/M = N/n \to \infty$, and the base $e^{-1/2}/(1/2)^{1/2} = 0.858$ is less than $1$. So $\mathbb{P}(\lambda_{\min}(S) \le \frac{N}{2n}) \to 0$. But by part 1 with $\eta = \frac12$ the probability of $\lambda_{\min}(S) = 0$ tends to $1$. This is a contradiction.
 :::

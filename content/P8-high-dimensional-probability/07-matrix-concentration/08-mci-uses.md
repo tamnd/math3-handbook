@@ -16,7 +16,7 @@ So if $d \ge \frac{16}{3} \delta^{-2} \log n$, then $\lVert A - \mathbb{E} A \rV
 For $i < j$ let $B_{ij} = e_i e_j^{\mathsf T} + e_j e_i^{\mathsf T}$, and let $a_{ij}$ be the entries of $A$. The matrices $X_{ij} = (a_{ij} - p_{ij}) B_{ij}$ are independent with mean $0$, their sum is $A - \mathbb{E} A$, and $\lVert X_{ij} \rVert \le 1$. Since $B_{ij}^2 = e_i e_i^{\mathsf T} + e_j e_j^{\mathsf T}$, the matrix $\sum_{i<j} \mathbb{E} X_{ij}^2$ is diagonal with the entries $\sum_j p_{ij} (1 - p_{ij}) \le d$. So $\sigma^2 \le d$. For $\sigma = 0$ we have $A = \mathbb{E} A$ almost surely. Otherwise @thm:mci-bernstein with $t = \delta d$ has the exponent $-\frac{\delta^2 d}{2(1 + \delta/3)} \le -\frac38 \delta^2 d$.
 :::
 
-Some lower bound on $d$ is needed. By @prop:sgv-degrees, for a fixed $d$ and each integer $k$ some vertex $i$ of $G(n, p)$ has the degree $k$ with a probability that tends to $1$. Then $\lVert A \rVert \ge \lvert A e_i \rvert = \sqrt k$, although $\lVert \mathbb{E} A \rVert = d$. @fig:mci-graph shows a simulation.
+Some lower bound on $d$ is needed. By @prop:sgv-degrees, for a fixed $d$ and each integer $k$ some vertex $i$ of $G(n, p)$ has the degree $k$ with a probability that tends to $1$. Then $\lVert A \rVert \ge \lvert A e_i \rvert = \sqrt k$, although $\lVert \mathbb{E} A \rVert = d$. In the simulation of @fig:mci-graph the bound is between $2$ and $2.4$ times the mean.
 
 ::: figure fig:mci-graph {fig=p8-mci-graph width=0.85}
 The mean of $\lVert A - \mathbb{E} A \rVert / d$ for $20$ random graphs $G(400, p)$ each, against the expected degree $d$ on a logarithmic axis: the dots. The solid line is $2/\sqrt d$. The dashed line is the bound @eq:mci-expectation with $\sigma^2 = d$ and $M = 1$, divided by $d$.
@@ -48,7 +48,7 @@ Let $B$ have $100$ rows, $C = B^{\mathsf T}$, and let the effective rank of $BB^
 The error $\lVert P - BB^{\mathsf T} \rVert / \lVert B \rVert^2$ against $N$, both axes logarithmic, for a $100 \times 2{,}000$ matrix $B$ with the effective rank $5$. Dots: the mean of $20$ samples. Dashed: the bound @eq:mci-product.
 :::
 
-Both curves fall like $N^{-1/2}$ for large $N$, and the bound is larger by a factor between $4$ and $6$.
+The bound is larger than these means by a factor between $3.8$ and $4.4$.
 
 *A table with missing entries.* Let $A$ be an $m \times n$ matrix of the rank $r \ge 1$ with entries $\lvert a_{ij} \rvert \le a$. We see each entry with the probability $q$, independently of the others. Let $Y$ have the entry $a_{ij}/q$ at the seen places and $0$ at the others. Then $\mathbb{E} Y = A$. Let $\hat A$ be the sum of the first $r$ terms in the [[svd|singular value decomposition]] of $Y$.
 
@@ -58,7 +58,7 @@ $$ \mathbb{E} \lVert \hat A - A \rVert_F \le 2 \sqrt{2r} \, a \Big( \sqrt{\frac{
 :::
 
 ::: proof
-The matrices $X_{ij} = (y_{ij} - a_{ij}) e_i e_j^{\mathsf T}$ are independent with mean $0$ and the sum $Y - A$. Their norms are at most $a/q$. The mean of $(y_{ij} - a_{ij})^2$ is $a_{ij}^2 (\frac1q - 1) \le a^2/q$, so $\sum X_{ij} X_{ij}^{\mathsf T}$ and $\sum X_{ij}^{\mathsf T} X_{ij}$ have diagonal means with entries of at most $na^2/q$. By @cor:mci-rectangular $\mathbb{E} \lVert Y - A \rVert$ is at most the number $a(\cdots)$ in @eq:mci-completion. By @thm:eckart-young $\hat A$ is a nearest matrix to $Y$ of a rank of at most $r$, so $\lVert \hat A - A \rVert \le \lVert \hat A - Y \rVert + \lVert Y - A \rVert \le 2 \lVert Y - A \rVert$. The rank of $\hat A - A$ is at most $2r$, so its Frobenius norm is at most $\sqrt{2r}$ times its norm.
+The matrices $X_{ij} = (y_{ij} - a_{ij}) e_i e_j^{\mathsf T}$ are independent with mean $0$ and the sum $Y - A$. Their norms are at most $a/q$. The mean of $(y_{ij} - a_{ij})^2$ is $a_{ij}^2 (\frac1q - 1) \le a^2/q$, so $\sum X_{ij} X_{ij}^{\mathsf T}$ and $\sum X_{ij}^{\mathsf T} X_{ij}$ have diagonal means with entries of at most $na^2/q$. By @cor:mci-rectangular $\mathbb{E} \lVert Y - A \rVert$ is at most the number $a(\cdots)$ in @eq:mci-completion. By @thm:eckart-young $\hat A$ is a nearest matrix to $Y$ of a rank of at most $r$, so $\lVert \hat A - A \rVert \le \lVert \hat A - Y \rVert + \lVert Y - A \rVert \le 2 \lVert Y - A \rVert$. The matrix $Y$ has finitely many values, so $\hat A$ is random for any choice of the decomposition. The rank of $\hat A - A$ is at most $2r$, so its Frobenius norm is at most $\sqrt{2r}$ times its norm.
 :::
 
 For $m = n$ divide by $n$. For $nq \ge L$ the root of the mean square of the errors of the entries has a mean of at most $Ca \sqrt{rL/(nq)}$. This is small against $a$ when the mean number $qn^2$ of seen entries is large against $rn \log n$. A matrix of rank $r$ has about $2rn$ free parameters. The proposition does not find $A$ exactly. From a few entries no method can find $A = e_1 e_1^{\mathsf T}$, and exact results have hypotheses that exclude such a matrix [@candes2009].

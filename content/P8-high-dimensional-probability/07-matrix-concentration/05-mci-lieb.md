@@ -48,7 +48,7 @@ This is **Lieb's concavity theorem** in the form that we need.
 
 ::: proof
 The matrix $\mathbb{E} Y$ is positive definite, since $\langle x, (\mathbb{E} Y) x \rangle = \mathbb{E} \langle x, Yx \rangle > 0$ for $x \ne 0$. Let $T = e^{H + \log Y}$ be the point of the maximum in @eq:mci-variational for $A = Y$. The logarithm is continuous on the positive definite matrices, by @eq:mci-log-integral for matrices and dominated convergence (@thm:mct-dominated), so $T$ is a random matrix. By @thm:mci-golden-thompson and @eq:mci-trace-norm, $\operatorname{tr} T \le \operatorname{tr}(e^H Y) \le \lVert e^H \rVert \operatorname{tr} Y$. So the entries of $T$ are integrable, and
-$$ \mathbb{E} f(Y) = \operatorname{tr}(\mathbb{E} T \, H) + \operatorname{tr} \mathbb{E} Y - \mathbb{E} D(T \Vert Y) \le \operatorname{tr}(\mathbb{E} T \, H) + \operatorname{tr} \mathbb{E} Y - D(\mathbb{E} T \Vert \mathbb{E} Y) \le f(\mathbb{E} Y) . $$
+$$ \mathbb{E} f(Y) = \operatorname{tr}\big( (\mathbb{E} T) H \big) + \operatorname{tr} \mathbb{E} Y - \mathbb{E} D(T \Vert Y) \le \operatorname{tr}\big( (\mathbb{E} T) H \big) + \operatorname{tr} \mathbb{E} Y - D(\mathbb{E} T \Vert \mathbb{E} Y) \le f(\mathbb{E} Y) . $$
 The first inequality is @thm:mci-joint-convexity. The second one is @eq:mci-variational for $A = \mathbb{E} Y$, where $\mathbb{E} T$ is one of the matrices in the maximum. A matrix $Y$ with two values gives the concavity.
 :::
 

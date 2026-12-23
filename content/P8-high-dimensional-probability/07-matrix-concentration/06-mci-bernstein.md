@@ -20,7 +20,7 @@ So $e^{\lambda X_i} \preceq I + \lambda X_i + g X_i^2$. The order is defined by 
 $$ \mathbb{E} e^{\lambda X_i} \preceq I + g \, \mathbb{E} X_i^2 \preceq e^{g \mathbb{E} X_i^2} , \qquad \log \mathbb{E} e^{\lambda X_i} \preceq g \, \mathbb{E} X_i^2 , $$
 where the last step is @thm:mci-log-monotone. Let $V = \sum_i \mathbb{E} X_i^2$. We add over $i$ and use @prop:mci-trace-monotone in @thm:mci-master:
 $$ \mathbb{E} \operatorname{tr} e^{\lambda S} \le \operatorname{tr} e^{gV} \le n e^{g \sigma^2} . $$ {#eq:mci-bernstein-moment}
-Take $\lambda = t/(\sigma^2 + Mt/3)$ for $t > 0$. Then $1 - \lambda M/3 = \sigma^2/(\sigma^2 + Mt/3)$ and $g \sigma^2 = \lambda t/2$, so @prop:mci-laplace gives the bound $n e^{-\lambda t/2}$, which is @eq:mci-bernstein-one. The matrices $-X_i$ satisfy the same hypotheses, and the union bound gives @eq:mci-bernstein. For $t = 0$ both bounds are at least $1$.
+Take $\lambda = t/(\sigma^2 + Mt/3)$ for $t > 0$. Then $1 - \lambda M/3 = \sigma^2/(\sigma^2 + Mt/3)$ and $g \sigma^2 = \lambda t/2$, so @prop:mci-laplace gives the bound $n e^{-\lambda t/2}$, which is @eq:mci-bernstein-one. The matrices $-X_i$ satisfy the same hypotheses, and the union bound (@thm:union-bound) gives @eq:mci-bernstein. For $t = 0$ both bounds are at least $1$.
 :::
 
 Now $\sigma^2$ is the norm of the sum, not the sum of the norms. In @ex:mci-aw-loss it is $1$ and not $n$.

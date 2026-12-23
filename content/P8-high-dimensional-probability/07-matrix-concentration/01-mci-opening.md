@@ -6,7 +6,7 @@ Let $A_1, \ldots, A_N$ be fixed symmetric $n \times n$ matrices and $S = \sum_{i
 $$ \mathbb{E} e^{\lambda S} = \prod_i \mathbb{E} e^{\lambda \varepsilon_i A_i} \le \prod_i e^{\lambda^2 A_i^2/2} , $$
 and Markov's inequality does the rest. The second step has a good form for matrices.
 
-Let $A = Q \operatorname{diag}(\lambda_1, \ldots, \lambda_n) Q^{\mathsf T}$ be symmetric, with $Q$ orthogonal, and let $f$ be a real function on an interval that contains all $\lambda_i$. We put
+Let $A = Q \operatorname{diag}(\lambda_1, \ldots, \lambda_n) Q^{\mathsf T}$ be symmetric, with $Q$ orthogonal (@thm:spectral-real), and let $f$ be a real function on an interval that contains all $\lambda_i$. We put
 $$ f(A) = Q \operatorname{diag}(f(\lambda_1), \ldots, f(\lambda_n)) Q^{\mathsf T} . $$ {#eq:mci-function}
 If $p$ is a polynomial with $p(\lambda_i) = f(\lambda_i)$ for each $i$, then $f(A) = p(A)$, so the choice of $Q$ does not matter. For $f = \exp$ this is the [[matrix-exponential|matrix exponential]] (@thm:exp-diagonal). For $\log A$ and $A^{-1}$ the matrix $A$ must be [[positive-definite|positive definite]], and then $e^{\log A} = A$. The trace of $f(A)$ is $\sum_i f(\lambda_i)$.
 

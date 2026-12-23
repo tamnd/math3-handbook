@@ -59,7 +59,7 @@ $$ \log a = \int_0^\infty \Big( \frac{1}{1 + s} - \frac{1}{a + s} \Big) \, ds , 
 since the integral up to $R$ is $\log(1 + R) - \log(a + R) + \log a$. With $a$ replaced by the eigenvalues of $A$ this becomes $\log A = \int_0^\infty \big( (1 + s)^{-1} I - (A + sI)^{-1} \big) \, ds$, entry by entry. For each $s \ge 0$ we have $A + sI \preceq B + sI$, and the first part gives $-(A + sI)^{-1} \preceq -(B + sI)^{-1}$. So for each $x$ the integrand of $\langle x, (\log A) x \rangle$ is at most that of $\langle x, (\log B) x \rangle$.
 :::
 
-In panel (a) of @fig:mci-monotone the two curves go below $0$, although $P \preceq Q_s$. So the exponential function is not operator monotone. From $X \preceq Y$ we may pass to the logarithms, but to the exponentials only under a trace.
+In @fig:mci-monotone we have $P \preceq Q_s$, but in panel (a) both curves go below $0$. So the exponential function is not operator monotone. From $X \preceq Y$ we may pass to the logarithms, but to the exponentials only under a trace.
 
 ::: figure fig:mci-monotone {fig=p8-mci-monotone width=0.85 panels=2}
 The least eigenvalue of $f(Q_s) - f(P)$ against $s$, for $Q_s = P + s \operatorname{diag}(1, \frac1{20})$ and $P$ with the rows $(2, 1)$ and $(1, 1)$. (a) $f(x) = e^x$, solid, and $f(x) = x^2$, dashed. (b) $f(x) = \log x$, solid, and $f(x) = -1/x$, dashed.
