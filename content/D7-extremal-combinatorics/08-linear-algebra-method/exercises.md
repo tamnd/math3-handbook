@@ -121,7 +121,7 @@ Let $n \ge 2$, and let $(X_1, Y_1), \dots, (X_m, Y_m)$ be bicliques of $K_n$ suc
 :::
 
 ::: exercise exr:ldim-mod-six {level=4 source=grolmusz2000}
-@thm:ldim-frankl-wilson is false for the modulus 6. This guided reading builds families of $k$-sets with $k \equiv 0 \pmod 6$ in which no intersection of two members has a size divisible by 6, and which have more than $\binom{h}{5}$ members on a ground set of $h$ elements.
+@thm:ldim-frankl-wilson is false for the modulus 6. This guided reading builds families of $k$-sets with $k \equiv 0 \pmod 6$ in which no intersection of two members has a size divisible by 6. On a ground set of $h$ elements they have more than $\binom{h}{5}$ members.
 
 1. Where does the proof of @thm:ldim-frankl-wilson fail for $p = 6$ and $L = \{1, 2, 3, 4, 5\}$?
 2. For $j \ge 0$ show: $8 \mid j$ exactly when $\binom j1$, $\binom j2$, $\binom j4$ are all even, and $9 \mid j$ exactly when $\binom j1$ and $\binom j3$ are both divisible by 3.

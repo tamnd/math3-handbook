@@ -4,7 +4,7 @@ title: Few intersection sizes
 
 ## Two theorems with one proof {#sec:ldim-intersections}
 
-In @thm:ldim-fisher the intersections of two sets have one size. Now we allow $s$ sizes, and all members have the same size $k$. @thm:sset-ekr of Chapter 6 is of this type: there the size 0 is forbidden, and all sizes $1, \dots, k - 1$ are allowed. What does the number $s$ alone say about the family?
+In @thm:ldim-fisher the intersections of two sets have one size. Now we allow $s$ sizes, and all members have the same size $k$. @thm:sset-ekr of Chapter 6 is of this type: there the size 0 is forbidden, and all sizes $1, \dots, k - 1$ are allowed. What does the number $s$ say about the family, if we know nothing else?
 
 ::: theorem thm:ldim-ray-chaudhuri-wilson (Ray-Chaudhuri-Wilson)
 Let $0 \le k \le n$, let $L \subseteq \{0, 1, \dots, k - 1\}$ be a set of $s$ integers, and let $\mathcal{F}$ be a family of $k$-subsets of $[n]$ such that $\lvert A \cap B \rvert \in L$ for all $A \ne B$ in $\mathcal{F}$. Then $\lvert \mathcal{F} \rvert \le \binom{n}{s}$.

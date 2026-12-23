@@ -9883,6 +9883,8 @@ symbols:
     concept: canonical-embedding-bidual
     volume: N7
     local:
+      - scope: D7/08-linear-algebra-method
+        meaning: the matrix with all entries 1
       - meaning: the centring matrix I - (1/n) 1 1^T of a data matrix with n rows
         scope: C5
       - scope: C5/08-mixture-models
@@ -10133,6 +10135,8 @@ symbols:
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
     local:
+      - scope: D7/08-linear-algebra-method
+        meaning: the inclusion matrix N_i of the i-subsets of [n] and the members of a family
       - scope: C5/08-mixture-models
         meaning: the soft count N_j of component j, the sum of its responsibilities
       - scope: N11/09-de-giorgi-nash-moser
@@ -11161,6 +11165,8 @@ symbols:
     meaning: the number of vertices of a graph H, as v_H
     volume: D4
     local:
+      - scope: D7/08-linear-algebra-method
+        meaning: the incidence vector v_S of a set S, with an entry 1 for each element of S and an entry 0 for the others
       - scope: T5
         meaning: the discrete valuation of a field K with the value group Z, as v_K
       - scope: C8/10-liouville-arnold
@@ -12579,6 +12585,9 @@ symbols:
     meaning: Green's function of a Riemann surface with the pole p
     concept: green-function-surface
     volume: G6
+    local:
+      - scope: D7/08-linear-algebra-method
+        meaning: "the graph on the (p^2-1)-subsets of [p^3] with an edge if the size of the intersection is -1 modulo p"
   - latex: '\mathcal{F}_p'
     meaning: the Perron family whose envelope is Green's function G_p
     concept: green-function-surface
@@ -14811,6 +14820,10 @@ symbols:
   - latex: 'K_{.}^+(.)'
     meaning: 'the complete r-partite graph with parts of size t and one more edge inside one part, as K_r^+(t)'
     concept: color-critical-graph
+    volume: D7
+  # D7 Extremal Combinatorics, Chapter 8
+  - latex: 'x_A'
+    meaning: 'the sign vector of a subset A of [4p] with 2p elements, with an entry 1 for each element of A and an entry -1 for the others'
     volume: D7
   # N16 Ergodic Theory, Chapter 9
   - latex: '\widehat{\mathcal{B}}'

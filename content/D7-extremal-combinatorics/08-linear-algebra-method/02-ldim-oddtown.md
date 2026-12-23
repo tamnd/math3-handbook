@@ -20,7 +20,7 @@ Let $S_1, \dots, S_m$ be subsets of $[n]$. Suppose that each $\lvert S_i \rvert$
 Let $v_i \in \mathbb{F}_2^n$ be the incidence vector of $S_i$. By @eq:ldim-product we have $v_i \cdot v_i = 1$, and $v_i \cdot v_j = 0$ for $i \ne j$. Suppose that $c_1 v_1 + \dots + c_m v_m = 0$ with $c_i \in \mathbb{F}_2$. Take the scalar product of both sides with $v_j$. All terms but one vanish, and we get $c_j = 0$. This holds for each $j$, so $v_1, \dots, v_m$ are linearly independent. By @thm:exchange a space of dimension $n$ has at most $n$ independent vectors, so $m \le n$.
 :::
 
-The sets need not be called different in the theorem: if $S_i = S_j$ for $i \ne j$, then $\lvert S_i \cap S_j \rvert = \lvert S_i \rvert$ is odd. The bound is attained for each $n$ by the sets $\{1\}, \dots, \{n\}$. For even $n$ it is also attained by the $n$ sets with $n - 1$ elements, as in @fig:ldim-opening. This theorem is an exercise in A1 [@babai1992]. Here it is the model for the whole chapter: the rule makes the matrix of all products a diagonal matrix without zeros on the diagonal.
+The sets need not be called different in the theorem: if $S_i = S_j$ for $i \ne j$, then $\lvert S_i \cap S_j \rvert = \lvert S_i \rvert$ is odd. The bound is attained for each $n$ by the sets $\{1\}, \dots, \{n\}$. For even $n$ it is also attained by the $n$ sets with $n - 1$ elements, as in @fig:ldim-opening. In A1 it is an exercise (@exr:oddtown), taken from the notes of Babai and Frankl [@babai1992]. Here it is the model for the whole chapter: the rule makes the matrix of all products a diagonal matrix without zeros on the diagonal.
 
 ## Eventown
 

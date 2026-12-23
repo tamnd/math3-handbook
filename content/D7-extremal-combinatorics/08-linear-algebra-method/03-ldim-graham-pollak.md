@@ -9,7 +9,7 @@ Take all edges at vertex 1 of $K_n$. They form a [[complete-bipartite-graph|comp
 Here a *biclique* of $K_n$ is given by two disjoint nonempty sets $X$ and $Y$ of vertices, and it has all $\lvert X \rvert \lvert Y \rvert$ edges between them. A *decomposition* of $K_n$ into bicliques is a list $(X_1, Y_1), \dots, (X_m, Y_m)$ such that each edge of $K_n$ is in exactly one of them.
 
 ::: figure fig:ldim-graham-pollak {fig=d7-ldim-graham-pollak width=1}
-Two decompositions of $K_5$ into four bicliques. The edges of one biclique have one color, and each row of pictures shows one decomposition. Top: four stars with $4, 3, 2, 1$ edges. Bottom: $K_{2,3}$ between $\{1, 2\}$ and $\{3, 4, 5\}$, the edge $12$, the star from 3 to $\{4, 5\}$, and the edge $45$. The second one starts with a larger piece, but it does not save a piece.
+Two decompositions of $K_5$ into four bicliques. Each picture shows one biclique in color, and the four pictures of a row together have every edge once. Top: four stars with $4, 3, 2, 1$ edges. Bottom: $K_{2,3}$ between $\{1, 2\}$ and $\{3, 4, 5\}$, the edge $12$, the star from 3 to $\{4, 5\}$, and the edge $45$. The second one starts with a larger piece, but it does not save a piece.
 :::
 
 @fig:ldim-graham-pollak shows that there are different decompositions. A set $V$ with $n \ge 2$ vertices can be cut into two parts by one biclique, and then each part can be cut again. This always gives $n - 1$ pieces, because each cut raises the number of parts by one, from 1 to $n$. There are other decompositions too, that do not come from cuts.

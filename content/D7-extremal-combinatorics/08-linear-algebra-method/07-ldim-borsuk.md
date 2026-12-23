@@ -4,7 +4,7 @@ title: Two theorems on space
 
 ## Parts of smaller diameter {#sec:ldim-borsuk}
 
-The [[set-diameter|diameter]] of a set in $\mathbb{R}^d$ is the largest distance of two of its points, or the supremum of the distances. **Borsuk's problem** asks: is every bounded set $X$ in $\mathbb{R}^d$ with diameter $D > 0$ a union of $d + 1$ sets whose diameters are smaller than $D$? Borsuk asked this in 1933 [@borsuk1933]. Fewer parts are not enough in general. The $d + 1$ corners of a regular simplex have equal distances, so each part contains at most one corner.
+The [[set-diameter|diameter]] of a set in $\mathbb{R}^d$ is the supremum of the distances of two of its points. For a finite set it is the largest distance. Now let $X$ be a bounded set in $\mathbb{R}^d$ with diameter $D > 0$. **Borsuk's problem** asks if $X$ is always a union of $d + 1$ sets whose diameters are smaller than $D$. Borsuk asked this in 1933 [@borsuk1933]. Fewer parts are not enough in general. The $d + 1$ corners of a regular simplex have equal distances, so each part contains at most one corner.
 
 For $d = 2$ the answer is yes. Each plane set of diameter 1 lies in a regular hexagon whose opposite sides have the distance 1. The left part of @fig:ldim-borsuk cuts this hexagon into three parts of diameter $\frac12 \sqrt 3$. For $d = 3$ the answer is yes as well. We state both facts without proof [@aigner2018]. For $d \ge 4$ the question was open for sixty years. Then Kahn and Kalai used the theorem of Frankl and Wilson to show that it is no in high dimensions [@kahnkalai1993].
 

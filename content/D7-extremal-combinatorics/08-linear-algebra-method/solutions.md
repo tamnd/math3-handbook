@@ -108,7 +108,7 @@ The points $e_1, \dots, e_{n+1}$ of $\mathbb{R}^{n+1}$ have the distances $\sqrt
 ::: solution exr:ldim-lines
 1. Let $\Lambda$ be the set of all these lines, and for each point $x$ let $S_x \subseteq \Lambda$ be the set of the lines through $x$. Two different points $x, y$ are on exactly one common line, so $\lvert S_x \cap S_y \rvert = 1$. If $S_x = S_y$, then $S_x$ has only one line, and this line contains $x$ and each other point. That is not the case. So we have $n$ different subsets of $\Lambda$ with $\lambda = 1$, and @thm:ldim-fisher gives $n \le \lvert \Lambda \rvert$.
 2. Take $n - 1$ points on one line and one point outside. The lines are this line and the $n - 1$ lines through the point outside.
-3. We used only that two points are on exactly one common line, and that no line contains all points. So: let $P$ be a set with $n \ge 2$ elements, and let $\Lambda$ be a family of subsets of $P$, none of them equal to $P$, such that every two elements of $P$ are together in exactly one member. Then $\Lambda$ has at least $n$ members.
+3. We used only that two points are on exactly one common line, and that no line contains all points. So we have this theorem. Let $P$ be a set with $n \ge 2$ elements, and let $\Lambda$ be a family of subsets of $P$, none of them equal to $P$. Suppose that every two elements of $P$ are together in exactly one member. Then $\Lambda$ has at least $n$ members.
 :::
 
 ::: solution exr:ldim-two-sizes
