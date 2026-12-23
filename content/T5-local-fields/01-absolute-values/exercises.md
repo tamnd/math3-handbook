@@ -59,8 +59,8 @@ Let $K$ be a nonarchimedean valued field with the residue field $k$, and let $r 
 :::
 
 ::: exercise exr:labs-exponents {level=3}
-1. For each place $v$ of $\mathbb{Q}$ let $s_v$ be a real number, such that $\prod_v \lvert x \rvert_v^{s_v} = 1$ for all $x \in \mathbb{Q}^\times$. Show that all $s_v$ are equal.
-2. Let $K$ be any field, $S$ a finite nonempty set of places of $K$, and $s_v \neq 0$ a real number for each $v \in S$. Show that $\prod_{v \in S} \lvert x \rvert_v^{s_v} = 1$ does not hold for all $x \in K^\times$.
+1. We use $\lvert p \rvert_p = \frac1p$ and the usual absolute value at $\infty$. For each place $v$ of $\mathbb{Q}$ let $s_v$ be a real number, such that $\prod_v \lvert x \rvert_v^{s_v} = 1$ for all $x \in \mathbb{Q}^\times$. Show that all $s_v$ are equal.
+2. Let $K$ be any field, $S$ a finite nonempty set of places of $K$, and $s_v \neq 0$ a real number for each $v \in S$. Show that there is an $x \in K^\times$ with $\prod_{v \in S} \lvert x \rvert_v^{s_v} \neq 1$.
 :::
 
 ::: exercise exr:labs-sqrt-two {level=3}

@@ -57,7 +57,7 @@ A polynomial of degree $2$ or $3$ over $\mathbb{F}_2$ is irreducible exactly whe
 The six places of $\mathbb{F}_2(t)$ of degree at most $3$. The height is the degree. A place of degree $d$ stands for $d$ conjugate points over an algebraic closure of $\mathbb{F}_2$, drawn as small dots.
 :::
 
-Why do several points give one place? Let $\alpha$ and $\alpha + 1$ be the zeros of $t^2 + t + 1$ in $\mathbb{F}_4$. A function $f \in \mathbb{F}_2(t)$ with a zero at $\alpha$ also has a zero at $\alpha + 1$, because the automorphism of $\mathbb{F}_4$ exchanges them and does not change the coefficients of $f$. Functions over $\mathbb{F}_2$ cannot separate the two points. So they form one place, and it counts twice in the sum of the orders.
+Why do several points give one place? Let $\alpha$ and $\alpha + 1$ be the zeros of $t^2 + t + 1$ in $\mathbb{F}_4$. A function $f \in \mathbb{F}_2(t)$ with a zero at $\alpha$ also has a zero at $\alpha + 1$, because the nontrivial automorphism of $\mathbb{F}_4$ exchanges them and does not change the coefficients of $f$. Functions over $\mathbb{F}_2$ cannot separate the two points. So they form one place, and it counts twice in the sum of the orders.
 
 ## The product formula
 
