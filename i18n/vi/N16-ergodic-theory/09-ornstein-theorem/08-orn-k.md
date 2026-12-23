@@ -68,7 +68,7 @@ Ta phát biểu các kết quả sau đây không chứng minh.
 - Mỗi phép dịch Markov hai phía, trộn, có hữu hạn trạng thái đều đẳng cấu với một phép dịch Bernoulli (Friedman và Ornstein [@friedmanornstein1970]).
 - Mỗi tự đẳng cấu ergodic của xuyến $\mathbb{T}^d$ đều đẳng cấu với một phép dịch Bernoulli (Katznelson [@katznelson1971]). Vậy ánh xạ con mèo và phép dịch của một phân phối bất kỳ có entropy $\log \frac{3 + \sqrt 5}{2}$ là cùng một hệ.
 - Hai phép dịch Bernoulli có hữu hạn ký hiệu và có cùng entropy luôn có một đẳng cấu là finitary theo cả hai chiều (Keane và Smorodinsky [@keanesmorodinsky1979]). Trong @exr:orn-finitary ta định nghĩa từ này.
-- Một K-tự đẳng cấu không nhất thiết là Bernoulli. Lấy một đồng xu cân đối $x$ và một đồng xu cân đối độc lập $z$ mang các dấu, và đặt $R(z, x) = (\sigma z, \sigma^{z_0}x)$. Vậy một người đi bộ với các bước $z_i$ đọc khung cảnh $x$. Tích lệch này là một K-tự đẳng cấu [@denhollandersteif2006, Theorem 2.1] và không đẳng cấu với một phép dịch Bernoulli nào (Kalikow [@kalikow1982]).
+- Một K-tự đẳng cấu không nhất thiết là Bernoulli. Lấy một đồng xu cân đối $x$ và một đồng xu cân đối $z$ độc lập với nó, trong đó $z$ nhận giá trị là các dấu. Đặt $R(z, x) = (\sigma z, \sigma^{z_0}x)$. Vậy một người đi bộ với các bước $z_i$ đọc khung cảnh $x$. Tích lệch này là một K-tự đẳng cấu [@denhollandersteif2006, Theorem 2.1] và không đẳng cấu với một phép dịch Bernoulli nào (Kalikow [@kalikow1982]).
 
 Các lớp này được vẽ trong @fig:orn-hierarchy, với một hệ trong mỗi khoảng hở.
 

@@ -18,7 +18,7 @@ Cho $p = (\frac14, \frac14, \frac14, \frac14)$ và $q = (\frac12, \frac18, \frac
 
 ## Khả năng còn lại
 
-Từ điển phải nhìn xa tùy ý, nhưng chỉ hiếm khi. Nó cũng có thể thất bại trên một tập văn bản có độ đo không, chẳng hạn các văn bản hằng. Vậy trước hết @sec:orn-isomorphism nói rõ thế nào là hai hệ giống nhau, sai khác các tập có độ đo không. Sau đó mã của @sec:orn-meshalkin đọc các dấu ngoặc, và một dấu ngoặc tìm được ngoặc bạn của nó sau một thời gian hữu hạn nhưng không bị chặn.
+Từ điển phải nhìn xa tùy ý, nhưng chỉ hiếm khi phải làm vậy. Nó cũng có thể thất bại trên một tập văn bản có độ đo không, chẳng hạn các văn bản hằng. Vậy trước hết @sec:orn-isomorphism nói rõ thế nào là hai hệ giống nhau, sai khác các tập có độ đo không. Sau đó mã của @sec:orn-meshalkin đọc các dấu ngoặc, và một dấu ngoặc tìm được ngoặc bạn của nó sau một thời gian hữu hạn nhưng không bị chặn.
 
 Các cặp phân phối khác có cùng entropy không cho gợi ý nào như các dấu ngoặc. Phân phối $(\frac12, \frac12)$ có entropy là $1$ bit. Phân phối $(s, \frac{1-s}{2}, \frac{1-s}{2})$ cũng vậy với $s = 0.77290780\ldots$, nghiệm của $H(s, 1 - s) = s \log 2$. Theo @thm:orn-ornstein có một từ điển cho hai nguồn này.
 

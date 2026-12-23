@@ -51,7 +51,7 @@ Chứng minh phần 2 của @prop:orn-measure-algebra, theo cả hai chiều.
 :::
 
 ::: exercise exr:orn-rotations {level=3}
-Cho $\gamma$ là số vô tỉ. Tìm một phép nối của các phép quay theo $2\gamma$ và theo $3\gamma$ là ergodic, không là tích, và không nằm trên đồ thị của một ánh xạ theo chiều nào cả.
+Cho $\gamma$ là số vô tỉ. Tìm một phép nối ergodic của các phép quay theo $2\gamma$ và theo $3\gamma$ mà không là tích, và không nằm trên đồ thị của một ánh xạ theo chiều nào cả.
 :::
 
 ::: exercise exr:orn-positive {level=3}
@@ -83,7 +83,7 @@ Mã hóa $10^6$ ký hiệu ngẫu nhiên bằng chương trình của @sec:orn-c
 :::
 
 ::: exercise exr:orn-trans {level=2 lean=true}
-Định nghĩa trong Lean rằng hai hệ là đẳng cấu qua hai ánh xạ là ngược của nhau hầu khắp nơi. Chứng minh rằng quan hệ này có tính bắc cầu.
+Định nghĩa trong Lean rằng hai hệ đẳng cấu qua hai ánh xạ mà mỗi ánh xạ là ngược của ánh xạ kia hầu khắp nơi. Chứng minh rằng quan hệ này có tính bắc cầu.
 :::
 
 ## Cùng trao đổi

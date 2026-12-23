@@ -130,13 +130,13 @@ Nếu $\sigma x' = x$, thì $\sigma\varphi(x') = \varphi(x) = y$. Vậy $\varphi
 ::: solution exr:orn-rotations
 Đặt $\theta(t) = (2t, 3t)$ từ đường tròn $\mathbb{T}$ đến $\mathbb{T}^2$, và đặt $\lambda = \theta_*m$. Ta có $\theta(t + \gamma) = \theta(t) + (2\gamma, 3\gamma)$. Vậy $\theta$ là một ánh xạ nhân tử từ phép quay theo $\gamma$ đến $\mathbb{T}^2$ với $\lambda$ và tích của hai phép quay. Các ánh xạ $t \mapsto 2t$ và $t \mapsto 3t$ bảo toàn $m$, nên $\lambda$ là một phép nối. Một nhân tử của một hệ ergodic là ergodic, và do đó $\lambda$ là ergodic.
 
-Phép nối này không là tích: tích phân của $e^{2\pi i(3u - 2v)}$ là $1$ với $\lambda$, vì $3 \cdot 2t = 2 \cdot 3t$, và là $0$ với tích. Nó không nằm trên một đồ thị trên $u$. Các điểm $t$ và $t + \frac12$ cho cùng $u = 2t$ và hai giá trị khác nhau $v = 3t$ và $3t + \frac12$. Nếu $v = \varphi(u)$ đúng với hầu mọi $t$, thì với hầu mọi $t$ nó đúng với $t$ và $t + \frac12$ cùng một lúc, mâu thuẫn. Với một đồ thị trên $v$, hãy dùng $t$ và $t + \frac13$ theo cùng cách đó.
+Phép nối này không là tích: tích phân của $e^{2\pi i(3u - 2v)}$ là $1$ với $\lambda$, vì $3 \cdot 2t = 2 \cdot 3t$, và là $0$ với tích. Nó không nằm trên đồ thị của một hàm theo $u$. Các điểm $t$ và $t + \frac12$ cho cùng $u = 2t$ và hai giá trị khác nhau $v = 3t$ và $3t + \frac12$. Nếu $v = \varphi(u)$ đúng với hầu mọi $t$, thì với hầu mọi $t$ nó đúng với $t$ và $t + \frac12$ cùng một lúc, mâu thuẫn. Với đồ thị của một hàm theo $v$, hãy dùng $t$ và $t + \frac13$ theo cùng cách đó.
 :::
 
 ::: solution exr:orn-positive
 Trước hết, $T$ ergodic. Nếu $E$ bất biến, thì với $\xi = \{E, E^c\}$ mọi phân hoạch mịn chung $\xi_0^{n-1}$ là $\xi$, nên $h_\mu(T, \xi) = 0$. Do đó $H(\xi) = 0$ và $\mu(E)$ là $0$ hoặc $1$.
 
-Giả sử $T$ không trộn yếu. Theo @thm:wmx-eigenfunctions có một hàm riêng $f$ không là hằng, với $f \circ T = cf$. Vì $T$ bảo toàn $\mu$, ta có $\lvert c \rvert = 1$. Hàm $\lvert f \rvert$ bất biến, nên nó là hằng, và ta có thể lấy $\lvert f \rvert = 1$. Đặt $\nu = f_*\mu$, một độ đo trên đường tròn đơn vị bất biến dưới $R(w) = cw$. Vậy $f$ là một ánh xạ nhân tử đến hệ của $R$ và $\nu$.
+Giả sử $T$ không trộn yếu. Theo @thm:wmx-eigenfunctions có một hàm riêng $f$ không là hằng, với $f \circ T = cf$. Vì $T$ bảo toàn $\mu$, ta có $\lvert c \rvert = 1$. Hàm $\lvert f \rvert$ bất biến, nên nó là hằng, và ta có thể lấy $\lvert f \rvert = 1$. Đặt $\nu = f_*\mu$, một độ đo trên đường tròn đơn vị, và độ đo này bất biến dưới $R(w) = cw$. Vậy $f$ là một ánh xạ nhân tử đến hệ của $R$ và $\nu$.
 
 Nhân tử này có entropy $0$. Nếu $c$ không là một căn của đơn vị, $R$ là một phép quay vô tỉ. Nó chỉ có một độ đo xác suất bất biến, là độ đo đều, nên entropy bằng $0$ theo @ex:kse-rotation. Nếu $c^k = 1$, thì $f^k$ bất biến, nên nó là hằng và $f$ có không quá $k$ giá trị. Khi đó $R$ hoán vị hữu hạn điểm, và entropy bằng $0$ theo @exr:kse-permutation.
 
@@ -148,7 +148,7 @@ Với khẳng định cuối, cho $\varphi$ là một ánh xạ nhân tử đế
 ::: solution exr:orn-two-coins
 Viết các ký hiệu của phép dịch thứ hai thành các cặp bit $(a, b)$. Ánh xạ cho các bit thứ nhất là một ánh xạ nhân tử đến phép dịch của $(\frac12, \frac12)$. Chiều kia không thể có, vì một nhân tử của phép dịch của $(\frac12, \frac12)$ có entropy không quá $\log 2 < \log 4$ (@prop:kse-invariant).
 
-Với $k \in \mathbb{Z}$ đặt $\varphi_k(a, b)_i = a_i + b_{i+k} \bmod 2$. Ánh xạ này giao hoán với phép dịch. Khi cho trước văn bản $b$, ảnh là văn bản $a$ với một số bit bị đổi theo một quy tắc cố định, nên nó là một dãy các bit độc lập và cân đối. Vậy $\varphi_k$ là một ánh xạ nhân tử đến phép dịch của $(\frac12, \frac12)$. Cho $k \ne l$. Ta chứng minh rằng $\varphi_k(a, b)$ và $\varphi_l(a, b)$ độc lập. Các bit $a_i + b_{i+k}$ và $a_i + b_{i+l}$ với $\lvert i \rvert \le n$ là các tổng của các bit độc lập và cân đối. Không có tập khác rỗng nào của chúng có tổng bằng $0$ trong mọi trường hợp. Thật vậy, cho $i$ chạy qua các vị trí mà tại đó một trong hai bit thuộc tập này. Tổng không được chứa một bit $a_i$ nào, nên cả hai bit thuộc tập này với mỗi $i$ như vậy. Khi đó tổng là tổng của các $b_{i+k} + b_{i+l}$. Với $i$ lớn nhất như vậy, bit $b_{i + \max(k, l)}$ chỉ xuất hiện một lần, nên tổng không là hằng. Do đó mỗi tổng khác rỗng của các bit này là cân đối. Vậy mọi đặc trưng của phân phối trên hữu hạn bit này đều bằng $0$, trừ đặc trưng tầm thường. Vậy phân phối này là phân phối đều, và các bit độc lập. Nếu các σ-đại số ứng với $k$ và $l$ là một, sai khác các tập có độ đo không, thì mỗi tập của chúng độc lập với chính nó. Khi đó mỗi tập như vậy có độ đo $0$ hoặc $1$. Điều này sai với tập mà trên đó ảnh có bit $0$ ở vị trí $0$.
+Với $k \in \mathbb{Z}$ đặt $\varphi_k(a, b)_i = a_i + b_{i+k} \bmod 2$. Ánh xạ này giao hoán với phép dịch. Khi cho trước văn bản $b$, ảnh là văn bản $a$ với một số bit bị đổi theo một quy tắc cố định, nên nó là một dãy các bit độc lập và cân đối. Vậy $\varphi_k$ là một ánh xạ nhân tử đến phép dịch của $(\frac12, \frac12)$. Cho $k \ne l$. Ta chứng minh rằng $\varphi_k(a, b)$ và $\varphi_l(a, b)$ độc lập. Các bit $a_i + b_{i+k}$ và $a_i + b_{i+l}$ với $\lvert i \rvert \le n$ là các tổng của các bit độc lập và cân đối. Không có tập khác rỗng nào của chúng có tổng bằng $0$ trong mọi trường hợp. Thật vậy, cho $i$ chạy qua các vị trí mà tại đó ít nhất một trong hai bit thuộc tập này. Tổng không được chứa một bit $a_i$ nào, nên cả hai bit thuộc tập này với mỗi $i$ như vậy. Khi đó tổng là tổng của các $b_{i+k} + b_{i+l}$. Với $i$ lớn nhất như vậy, bit $b_{i + \max(k, l)}$ chỉ xuất hiện một lần, nên tổng không là hằng. Do đó mỗi tổng khác rỗng của các bit này là cân đối. Vậy mọi đặc trưng của phân phối trên hữu hạn bit này đều bằng $0$, trừ đặc trưng tầm thường. Vậy phân phối này là phân phối đều, và các bit độc lập. Nếu các σ-đại số ứng với $k$ và $l$ là một, sai khác các tập có độ đo không, thì mỗi tập của chúng độc lập với chính nó. Khi đó mỗi tập như vậy có độ đo $0$ hoặc $1$. Điều này sai với tập mà trên đó ảnh có bit $0$ ở vị trí $0$.
 :::
 
 ::: solution exr:orn-k-order
@@ -156,7 +156,7 @@ Ta dùng quy nạp theo $k$. Với $k = 1$ không có gì để chứng minh, v�
 
 Cho $n_2 < n_3 < \dots < n_k$ với $n_2 \ge m$, và đặt $C = T^{-n_2}A_2 \cap \dots \cap T^{-n_k}A_k$. Vì $T^{-1}\mathcal{K} \subseteq \mathcal{K}$, mỗi tập trong các tập này nằm trong $T^{m - n_2}\mathcal{K} = \mathcal{G}_{n_2 - m}$, và $C$ cũng vậy. Như trong @eq:orn-k-bound,
 $$ \lvert \mu(A_1 \cap C) - \mu(A_1)\mu(C) \rvert \le \lVert \mathbb{E}[1_{A_1} \mid \mathcal{G}_{n_2 - m}] - \mu(A_1) \rVert_1 , $$
-và số này dần tới $0$ khi $n_2 \to \infty$. Vì $T$ bảo toàn $\mu$, ta có $\mu(C) = \mu(A_2 \cap T^{-(n_3 - n_2)}A_3 \cap \dots \cap T^{-(n_k - n_2)}A_k)$. Các khoảng cách giữa các thời điểm này là các khoảng cách giữa các thời điểm ban đầu, nên theo quy nạp $\mu(C) \to \mu(A_2) \cdots \mu(A_k)$. Điều này cho khẳng định.
+và số này dần tới $0$ khi $n_2 \to \infty$. Vì $T$ bảo toàn $\mu$, ta có $\mu(C) = \mu(A_2 \cap T^{-(n_3 - n_2)}A_3 \cap \dots \cap T^{-(n_k - n_2)}A_k)$. Các khoảng hở của các thời điểm này là các khoảng hở của các thời điểm ban đầu, nên theo quy nạp $\mu(C) \to \mu(A_2) \cdots \mu(A_k)$. Điều này cho khẳng định.
 :::
 
 ::: solution exr:orn-roots
@@ -174,7 +174,7 @@ Gọi $X$ là không gian các văn bản của $r$. Theo @exr:orn-square hệ $
 :::
 
 ::: solution exr:orn-million
-Hàm kiểm thử `TestFrequencies` của gói làm điều này với hạt giống cố định $1$. Trong $998526$ của $999998$ từ có độ dài $3$, mọi bit đều đã biết. Hiệu lớn nhất giữa một tần suất và xác suất của nó là $0.00036$. Từ $ooo$ có tần suất $0.12479$, và xác suất của nó là $0.125$.
+Hàm kiểm thử `TestFrequencies` của gói làm điều này với hạt giống cố định $1$. Trong $998526$ từ trên tổng số $999998$ từ có độ dài $3$, mọi bit đều đã biết. Hiệu lớn nhất giữa một tần suất và xác suất của nó là $0.00036$. Từ $ooo$ có tần suất $0.12479$, và xác suất của nó là $0.125$.
 
 Đây có phải là một độ lớn bình thường không? Hai từ $ooo$ gối lên nhau ở khoảng cách $1$ với xác suất $\frac1{16}$, và ở khoảng cách $2$ với xác suất $\frac1{32}$. Vậy phương sai của số các từ này vào khoảng $\frac18 \cdot \frac78 + 2(\frac1{16} - \frac1{64}) + 2(\frac1{32} - \frac1{64}) = \frac{15}{64}$ cho mỗi vị trí. Với $10^6$ vị trí, tần suất có độ lệch chuẩn $\sqrt{15/64} \cdot 10^{-3}$, khoảng $0.00048$. Hiệu $0.00021$ nhỏ hơn một nửa của số này.
 :::
