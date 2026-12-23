@@ -1,7 +1,7 @@
 ---
 title: "Tính ổn định của các thành phần chính"
 source: content/C5-data-analysis/03-pca/05-eym-stability.md
-source_hash: "f5f1b986"
+source_hash: "80cabe58"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các trị riêng thì ổn định. Theo định lý Weyl (@cor:man-weyl), $\lv
 
 C3 đo khoảng cách giữa hai không gian con cùng số chiều bằng [[canonical-angles|các góc chính tắc]] $\theta_1, \dots, \theta_k$ của chúng (@def:ept-canonical-angles). Ma trận $\sin \Theta$ là ma trận chéo với các phần tử $\sin \theta_i$, và $\lVert \sin \Theta(\Gamma_k, V_k) \rVert_2 = \sin \theta_{\max}$ (@eq:ept-sin-theta). Với $k = 1$ góc này là góc giữa các đường thẳng của $\gamma_1$ và $v_1$, nằm trong $[0, \pi/2]$. Ta so sánh các đường thẳng chứ không so sánh các vectơ, vì dấu của một vectơ tải là tùy ý.
 
-::: theorem thm:eym-direction-stability (Tính ổn định của không gian con chính)
+::: theorem thm:eym-direction-stability (Tính ổn định của không gian con chính) {lean="none: Mathlib has the eigenvalues of a Hermitian matrix, but not the canonical angles between two subspaces or the Davis-Kahan bound"}
 Cho $\Sigma$ và $S$ là các ma trận đối xứng $p \times p$, $1 \le k < p$, và
 $$ \delta = \lambda_k(S) - \lambda_{k+1}(\Sigma) > 0 . $$
 Khi đó

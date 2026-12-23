@@ -48,7 +48,7 @@ Non-example: SOR with $\omega = 2$ is not a convergent method for any symmetric 
 
 ## Which parameters can work
 
-::: proposition prop:itm-kahan-bound (Kahan's bound)
+::: proposition prop:itm-kahan-bound (Kahan's bound) {lean="none: the proof needs the determinant of the SOR matrix as the product of its eigenvalues with multiplicity, and it is long"}
 For every $A$ with a nonzero diagonal and every $\omega$, $\rho(G_\omega) \ge \lvert \omega - 1 \rvert$. So SOR can converge for every start only if $0 < \omega < 2$.
 :::
 
@@ -60,7 +60,7 @@ The determinant is the product of the $n$ eigenvalues, so at least one of them h
 
 For symmetric positive definite matrices, the condition is also enough. The proof is the one of @prop:itm-gauss-seidel-spd with one more parameter.
 
-::: theorem thm:itm-ostrowski-reich (Ostrowski-Reich theorem)
+::: theorem thm:itm-ostrowski-reich (Ostrowski-Reich theorem) {lean="none: the proof needs the energy norm of a positive definite matrix and the spectral radius of a matrix, and it is long"}
 If $A$ is real symmetric positive definite and $0 < \omega < 2$, then $\rho(G_\omega) < 1$, and SOR converges for every start.
 :::
 
@@ -80,7 +80,7 @@ The theorem is due to Reich for $\omega = 1$ and to Ostrowski for all $\omega$ i
 
 For the model problem, the level argument of @prop:itm-model-rates gives an exact relation between the eigenvalues of SOR and of Jacobi.
 
-::: proposition prop:itm-optimal-omega (Young's relation and the optimal parameter)
+::: proposition prop:itm-optimal-omega (Young's relation and the optimal parameter) {lean="none: the proof needs all the eigenvalues of the model problem and Young's relation for consistently ordered matrices, and it is long"}
 Consider the model problem in the row by row order, and let $0 < \omega < 2$, $\omega \ne 1$.
 
 1. A number $\lambda \ne 0$ is an eigenvalue of $G_\omega$ exactly when $(\lambda + \omega - 1)^{2} = \lambda \omega^{2} \mu^{2}$ for an eigenvalue $\mu$ of $G_J$.

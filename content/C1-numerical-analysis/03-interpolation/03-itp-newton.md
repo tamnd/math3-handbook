@@ -33,7 +33,7 @@ is in $\mathcal{P}_k$. It takes the value $f(x_0)$ at $x_0$ and $f(x_k)$ at $x_k
 
 ## Newton's form
 
-::: proposition prop:itp-newton (Newton's form)
+::: proposition prop:itp-newton (Newton's form) {lean="none: Mathlib has Lagrange interpolation, but not divided differences"}
 The polynomial $p_n \in \mathcal{P}_n$ that interpolates $f$ at the distinct nodes $x_0, \dots, x_n$ is
 $$ p_n(x) = \sum_{k = 0}^{n} f[x_0, \dots, x_k] \prod_{i = 0}^{k - 1} (x - x_i) . $$ {#eq:itp-newton}
 This expression is the **Newton form** of $p_n$.
@@ -81,7 +81,7 @@ The test of the package checks that this value agrees with the barycentric formu
 
 ## Divided differences and derivatives
 
-::: theorem thm:itp-divided-mean (Divided differences and derivatives)
+::: theorem thm:itp-divided-mean (Divided differences and derivatives) {lean="none: Mathlib has no divided differences, and the proof needs Rolle's theorem n times"}
 Let $f \in C^{n}[a, b]$ and let $x_0, \dots, x_n$ be distinct points of $[a, b]$. Then there is a $\xi$ between the least and the largest node with
 $$ f[x_0, \dots, x_n] = \frac{f^{(n)}(\xi)}{n!} . $$
 :::

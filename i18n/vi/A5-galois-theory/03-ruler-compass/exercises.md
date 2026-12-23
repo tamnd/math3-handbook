@@ -19,7 +19,7 @@ Chứng minh rằng $\cos 22.5^\circ = \frac12\sqrt{2 + \sqrt 2}$, và góc $22.
 :::
 
 ::: exercise exr:rcc-golden {level=1}
-Đường chéo của một ngũ giác đều cạnh 1 là tỉ lệ vàng $\phi = \frac{1 + \sqrt 5}{2}$. Chứng minh rằng $\phi = 1 + 2\cos 72^\circ$ và $\phi^2 = \phi + 1$. Cho tháp mở rộng bậc hai có độ dài 1 chứa $\phi$.
+Đường chéo của một ngũ giác đều cạnh 1 là tỉ số vàng $\phi = \frac{1 + \sqrt 5}{2}$. Chứng minh rằng $\phi = 1 + 2\cos 72^\circ$ và $\phi^2 = \phi + 1$. Cho tháp mở rộng bậc hai có độ dài 1 chứa $\phi$.
 :::
 
 ::: exercise exr:rcc-first-step {level=1}

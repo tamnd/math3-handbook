@@ -1,7 +1,7 @@
 ---
 title: Tính ổn định ngược
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/02-nla-stability.md
-source_hash: "3bd505da"
+source_hash: "b09df988"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một thuật toán tính một ánh xạ $f$ từ dữ liệu sang đáp số, 
 Ánh xạ chính xác $f$ đưa $x$ tới $y$, còn thuật toán trả về $\hat{y}$. Nếu $\hat{y} = f(\hat{x})$ thì khoảng cách từ $x$ tới $\hat{x}$ là một sai số ngược, và khoảng cách từ $y$ tới $\hat{y}$ là sai số tiến.
 :::
 
-::: definition def:nla-backward-stable (Thuật toán ổn định ngược) {lean="none: the rounding model is an assumption about the hardware; the proofs of backward stability are in C3"}
+::: definition def:nla-backward-stable (Thuật toán ổn định ngược) {lean="none: mô hình làm tròn là một giả thiết về phần cứng; các chứng minh về tính ổn định ngược nằm trong C3"}
 Một thuật toán cho $f$ là **ổn định ngược** nếu với mỗi đầu vào $x$, đầu ra $\hat{y}$ của nó theo @eq:nla-model bằng $f(\hat{x})$ với một $\hat{x}$ nào đó thỏa $\lVert \hat{x} - x \rVert \le c \, u \lVert x \rVert$. Ở đây $c$ phụ thuộc vào cỡ của bài toán nhưng không phụ thuộc vào $x$ hay $u$.
 :::
 
@@ -26,7 +26,7 @@ Không phải thuật toán chính xác nào cũng ổn định ngược. Tích 
 
 Hai phép phân tích của A1 hành xử khác nhau. QR Householder (@alg:householder-qr) nhân với các phép phản xạ, vốn trực giao, và một ánh xạ trực giao không khuếch đại sai số theo chuẩn 2.
 
-::: proposition prop:nla-householder-stable (QR Householder là ổn định ngược) {lean="none: the rounding model is an assumption about the hardware; the proofs of backward stability are in C3"}
+::: proposition prop:nla-householder-stable (QR Householder là ổn định ngược) {lean="none: mô hình làm tròn là một giả thiết về phần cứng; các chứng minh về tính ổn định ngược nằm trong C3"}
 Cho $\hat{R}$ là nhân tử tam giác mà @alg:householder-qr tính được cho một ma trận $A$ cỡ $m \times n$ theo @eq:nla-model. Tồn tại một ma trận trực giao $Q$ với $A + \Delta A = Q \hat{R}$, và mỗi cột thỏa $\lVert \Delta a_j \rVert_2 \le c_{mn} u \lVert a_j \rVert_2$ với $c_{mn}$ là một bội vừa phải của $mn$.
 :::
 
@@ -34,7 +34,7 @@ Ta không chứng minh điều này; [@higham2002], Chapter 19, chứng minh nó
 $$ \rho_n = \frac{\max_{i, j} \lvert u_{ij} \rvert}{\max_{i, j} \lvert a_{ij} \rvert} , $$
 trong đó giá trị lớn nhất ở tử số được lấy trên mọi ma trận trung gian của phép khử. Phân tích sai số của Wilkinson [@wilkinson1961], dưới dạng trong [@higham2002], Chapter 9, cho thấy các nhân tử tính được $\hat{L}$ và $\hat{U}$ thỏa $\hat{L} \hat{U} = PA + \Delta A$ với $\lvert \Delta A \rvert \le \gamma_n \lvert \hat{L} \rvert \lvert \hat{U} \rvert$ theo từng phần tử. Cùng với $\lvert \hat{l}_{ij} \rvert \le 1$, điều này cho $\lvert \Delta a_{ij} \rvert \le \gamma_n \, n \rho_n \max \lvert a_{ij} \rvert$. Vậy phép khử với chọn trụ một phần là ổn định ngược khi $\rho_n$ nhỏ.
 
-::: proposition prop:nla-growth (Hệ số tăng trưởng)
+::: proposition prop:nla-growth (Hệ số tăng trưởng) {lean="none: chứng minh theo dõi các phần tử qua mỗi bước khử với phép chọn trụ một phần, và nó dài"}
 Phép khử với chọn trụ một phần trên một ma trận khả nghịch cỡ $n \times n$ có $\rho_n \le 2^{n - 1}$. Cận này đạt được tại ma trận $W_n$ có 1 trên đường chéo và ở cột cuối, $-1$ dưới đường chéo và 0 ở những chỗ còn lại.
 :::
 

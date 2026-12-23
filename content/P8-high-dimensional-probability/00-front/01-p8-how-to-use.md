@@ -6,7 +6,7 @@ Take a vector $g$ of 1,000 independent standard Gaussian numbers. For each unit 
 
 The answer depends on the set. If $T$ is the whole sphere, then the largest product is the length of $g$. Its mean is 31.6, and in most draws it is within 1.5 of this mean. If $T$ has only the 1,000 vectors of the standard basis, then the largest product is the largest coordinate, and its mean is 3.24. Next, make the vectors of the basis a little shorter, and let the $k$-th one have the length $1/\sqrt{1 + \log k}$. The largest product then has a mean below 2 in every dimension, for 1,000 coordinates and for $10^{100}$ coordinates.
 
-So the number of points does not decide the size, and neither do their lengths. Each of the three cases also shows a second fact. The largest product is a function of 1,000 independent variables, and it is almost constant.
+So the number of points does not decide the size, and neither do their lengths. The three cases also show a second fact. The largest product is a function of 1,000 independent variables, but it is mostly within about 1 of its mean, and this is true in every dimension. So a largest product with a large mean is almost constant.
 
 The milestone of this book is a theorem of Talagrand on this question. It says that the mean of the largest product is given, up to two constant factors, by the geometry of $T$ and nothing else. One number $\gamma_2(T)$ measures how well finite sets with 1, 4, 16, 256 points and so on can come near to all points of $T$ at the same time. The constants are the same for every set in every dimension.
 

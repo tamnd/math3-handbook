@@ -56,7 +56,7 @@ $$ \sum_{i = 0}^{n} p^i\,\tau(x_i^{1/p^n})^{p^{n - i}} = \sum_{i = 0}^{n} p^i\,\
 *Part 3.* Let $x \neq 0$. By part 2 of @thm:lwit-perfect $x = p^my$ with $y_0 \neq 0$. Then $H(y) \notin pB$, since $h(y_0) \neq 0$. In particular $H(y) \neq 0$, and $H(x) = p^mH(y) \neq 0$ since $p$ is not a zero divisor in $B$. So $H$ is injective. Let $b \in B$. Since $h$ is surjective, there is $x^{(0)} \in W(A)$ with $b - H(x^{(0)}) = pb_1$, then $x^{(1)}$ with $b_1 - H(x^{(1)}) = pb_2$, and so on. By part 3 of @thm:lwit-perfect there is $x \in W(A)$ with $x \equiv \sum_{i \leq n} p^ix^{(i)}$ modulo $p^{n + 1}$ for all $n$. Then $H(x) \equiv b$ modulo $p^{n + 1}B$ for all $n$, and $H(x) = b$.
 :::
 
-The theorem has two uses. For $B = W(A')$ with a perfect ring $A'$ it says that each homomorphism $A \to A'$ has exactly one lift $W(A) \to W(A')$, and this is $W(h)$. @fig:lwit-perfect shows the square. For a strict $p$-ring $B$ it says that $B \cong W(B/pB)$. In particular $W(A)$ is the only strict $p$-ring with the residue ring $A$, up to exactly one isomorphism that is the identity on $A$.
+The theorem has two uses. For $B = W(A')$ with a perfect ring $A'$ it says that each homomorphism $A \to A'$ has exactly one lift $W(A) \to W(A')$, and this is $W(h)$. @fig:lwit-perfect shows the square. For a strict $p$-ring $B$ it says that $B \cong W(B/pB)$. In particular $W(A)$ is the only strict $p$-ring with the residue ring $A$, up to exactly one isomorphism that induces the identity on $A$.
 
 ::: figure fig:lwit-perfect {fig=t5-lwit-perfect width=0.8}
 A homomorphism $h$ of perfect rings of characteristic $p$ and its lift $H = W(h)$. The vertical maps are the reductions modulo $p$, $x \mapsto x_0$. The dashed arrow is the only ring homomorphism that makes the square commute.
@@ -78,7 +78,7 @@ Over $\mathbb{F}_4$ digits and components are different. By @ex:lwit-first-carri
 :::
 
 ::: corollary cor:lwit-dvr (Perfect fields)
-Let $k$ be a perfect field of characteristic $p$. Then $W(k)$ is a complete [[discrete-valuation-ring|discrete valuation ring]] of characteristic $0$ with the uniformizer $p$ and the residue field $k$. Each other such ring $B$ is isomorphic to $W(k)$ by exactly one isomorphism that is the identity on $k$.
+Let $k$ be a perfect field of characteristic $p$. Then $W(k)$ is a complete [[discrete-valuation-ring|discrete valuation ring]] of characteristic $0$ with the uniformizer $p$ and the residue field $k$. Each other such ring $B$ is isomorphic to $W(k)$ by exactly one isomorphism that induces the identity on $k$.
 :::
 
 ::: proof

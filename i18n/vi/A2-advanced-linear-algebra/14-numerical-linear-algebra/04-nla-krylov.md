@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp Krylov
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/04-nla-krylov.md
-source_hash: "5c1827ab"
+source_hash: "32a13931"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ for k := 1; k <= maxSteps && math.Sqrt(rr) > stop; k++ {
 }
 ```
 
-::: theorem thm:nla-cg-optimal (Gradient liên hợp cực tiểu hóa sai số)
+::: theorem thm:nla-cg-optimal (Gradient liên hợp cực tiểu hóa sai số) {lean="none: chứng minh cần tính trực giao của các phần dư của phương pháp gradient liên hợp bằng quy nạp trên các bước, và nó dài"}
 Nếu $r_0, \dots, r_{k - 1} \neq 0$ thì $x_k$ là vectơ duy nhất của $\mathcal{K}_k(A, b)$ cực tiểu hóa $\lVert x - y \rVert_A$ trên $y \in \mathcal{K}_k(A, b)$. Các phần dư $r_0, \dots, r_k$ trực giao với nhau, nên $r_k = 0$ với một $k \le n$ nào đó và khi đó $x_k = x$.
 :::
 

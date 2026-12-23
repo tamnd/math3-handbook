@@ -1,7 +1,7 @@
 ---
 title: Bài toán bình phương tối thiểu
 source: content/C1-numerical-analysis/07-direct-methods/07-dls-least-squares.md
-source_hash: "9b4399a9"
+source_hash: "8d99ff4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Chi phí là $2mn^{2} - \frac{2}{3} n^{3}$ flop, khoảng gấp đôi chi phí c
 
 Với một ma trận hạng đầy đủ, ta dùng $\kappa_2(A) = \sigma_1 / \sigma_n$, tỉ số giữa [[singular-value|giá trị kỳ dị]] lớn nhất và nhỏ nhất. Với một ma trận vuông, đây là [[condition-number|số điều kiện]] theo chuẩn 2.
 
-::: proposition prop:dls-normal-equations-condition (Điều kiện của hệ phương trình chuẩn)
+::: proposition prop:dls-normal-equations-condition (Điều kiện của hệ phương trình chuẩn) {lean="none: Mathlib không có giá trị kỳ dị của một ma trận chữ nhật, nên không có số điều kiện kappa_2"}
 Nếu $A$ là ma trận $m \times n$ với hạng $n$, thì $\kappa_2(A^{\mathsf T} A) = \kappa_2(A)^{2}$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Taylor
 source: content/C1-numerical-analysis/10-one-step-methods/03-osm-taylor.md
-source_hash: "f95a1ae3"
+source_hash: "1a09fe3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \Phi(t, y; h) = \sum_{k = 1}^{p} \frac{h^{k - 1}}{k!} f^{[k - 1]}(t, y) , \qq
 ::: lean def:osm-taylor
 :::
 
-::: proposition prop:osm-taylor-order (Bậc của phương pháp Taylor)
+::: proposition prop:osm-taylor-order (Bậc của phương pháp Taylor) {lean="none: chứng minh cần các đạo hàm toàn phần của f dọc theo một nghiệm đến bậc p, mà Mathlib không có ở dạng này"}
 Nếu $f$ có các đạo hàm riêng liên tục mọi cấp đến $p$ trên $[t_0, T] \times \mathbb{R}^{n}$, thì phương pháp Taylor bậc $p$ có bậc $p$.
 :::
 

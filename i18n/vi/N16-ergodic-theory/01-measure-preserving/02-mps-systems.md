@@ -51,7 +51,7 @@ Khoảng $[0, 1)$ và xuyến là chuẩn. Đường thẳng $\mathbb{R}$ với 
 - Có một họ đếm được các hình cầu mở sinh ra $\mathcal{B}$, và họ này tách các điểm: với $x \ne y$ có một hình cầu của họ chứa đúng một trong hai điểm đó. Hãy lấy các bán kính hữu tỉ và các tâm trong một tập trù mật đếm được.
 - Độ đo $E \mapsto \mu(E \cap X)$ trên $K$ là một độ đo Radon. Vậy mỗi $B \in \mathcal{B}$ chứa các tập compact có độ đo gần $\mu(B)$ bao nhiêu tùy ý (@thm:rmk-regular).
 
-σ-đại số của ta không được làm đầy đủ. Một tập con của một tập không có thể không thuộc $\mathcal{B}$.
+σ-đại số của ta không được làm đầy đủ. Có những tập con của một tập không mà không thuộc $\mathcal{B}$.
 
 ## Các hệ khả nghịch
 

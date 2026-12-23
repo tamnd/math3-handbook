@@ -27,7 +27,7 @@ $xI - B = S(xI - A)S^{-1}$. By A1, @thm:invertible-elementary, the invertible ma
 
 The converse is the main theorem of the next section. Before it, we find the invariant factors of the blocks that the theorem uses.
 
-::: lemma lem:rcf-companion-smith (The Smith form of a companion matrix)
+::: lemma lem:rcf-companion-smith (The Smith form of a companion matrix) {lean="none: Mathlib has no companion matrix of a polynomial"}
 For monic $p$ of degree $d$, $xI - C(p) \approx \operatorname{diag}(1, \dots, 1, p)$. So $C(p)$ has one invariant factor, $p$.
 :::
 
@@ -37,7 +37,7 @@ Delete row $1$ and column $d$ of $xI - C(p)$. What remains has $-1$ on its diago
 
 For a block diagonal matrix, the characteristic matrix is block diagonal too, and the operations on one block do not touch the others. The next proposition uses this.
 
-::: proposition prop:rcf-block-companion (Invariant factors of a block companion matrix)
+::: proposition prop:rcf-block-companion (Invariant factors of a block companion matrix) {lean="none: Mathlib has no companion matrix of a polynomial"}
 Let $d_1 \mid d_2 \mid \dots \mid d_s$ be monic of degree at least $1$. Then the invariant factors of $C(d_1) \oplus \dots \oplus C(d_s)$ are $d_1, \dots, d_s$.
 :::
 

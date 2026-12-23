@@ -83,11 +83,11 @@ $$ \tfrac{1}{2} X^2 + XY + \tfrac{1}{2} Y^2 - \tfrac{1}{2} (X^2 + XY + YX + Y^2)
 :::
 
 ::: solution exr:gexp-heisenberg
-Một tích của ba ma trận $3 \times 3$ tam giác trên chặt bằng $0$. Vậy $e^M = I + M + \frac{1}{2} M^2$, và
+Một tích của ba ma trận $3 \times 3$ tam giác trên ngặt bằng $0$. Vậy $e^M = I + M + \frac{1}{2} M^2$, và
 $$ e^X e^Y = I + X + Y + \tfrac{1}{2} X^2 + XY + \tfrac{1}{2} Y^2 . $$
 Cho $W = X + Y + \frac{1}{2} [X, Y]$. Khi đó $W^2 = (X + Y)^2$, vì mọi tích khác có ít nhất ba thừa số. Vậy
 $$ e^W = I + X + Y + \tfrac{1}{2} (XY - YX) + \tfrac{1}{2} (X^2 + XY + YX + Y^2) = e^X e^Y . $$
-Cho $g = I + u$ nằm trong $\mathrm{Heis}$, nên $u$ là tam giác trên chặt. Nếu $e^M = g$ thì $u = M + \frac{1}{2} M^2$ và $u^2 = M^2$, nên $M = u - \frac{1}{2} u^2$. Đảo lại, $M$ này có $M^2 = u^2$ và $e^M = I + u$. Vậy mỗi $g$ có đúng một lôgarit.
+Cho $g = I + u$ nằm trong $\mathrm{Heis}$, nên $u$ là tam giác trên ngặt. Nếu $e^M = g$ thì $u = M + \frac{1}{2} M^2$ và $u^2 = M^2$, nên $M = u - \frac{1}{2} u^2$. Đảo lại, $M$ này có $M^2 = u^2$ và $e^M = I + u$. Vậy mỗi $g$ có đúng một lôgarit.
 :::
 
 ::: solution exr:gexp-unitary
@@ -156,7 +156,7 @@ $$ -\tfrac{1}{24} [X, [X, Y]] - \tfrac{1}{12} [Y, [X, Y]] . $$
 :::
 
 ::: solution exr:gexp-unipotent
-Đại số Lie $\mathfrak{n}$ gồm các ma trận tam giác trên chặt, và một tích của $n$ ma trận trong chúng bằng $0$. Vậy với $M \in \mathfrak{n}$ và $u = g - I$ có $g \in N$,
+Đại số Lie $\mathfrak{n}$ gồm các ma trận tam giác trên ngặt, và một tích của $n$ ma trận trong chúng bằng $0$. Vậy với $M \in \mathfrak{n}$ và $u = g - I$ có $g \in N$,
 $$ \exp M = \sum_{k = 0}^{n - 1} \frac{M^k}{k!} , \qquad \log g = \sum_{k = 1}^{n - 1} \frac{(-1)^{k - 1}}{k} u^k . $$
 Cả hai là các ánh xạ đa thức, từ $\mathfrak{n}$ đến $N$ và từ $N$ đến $\mathfrak{n}$. Các chuỗi lũy thừa hình thức của $e^z - 1$ và $\log(1 + w)$ là nghịch đảo của nhau. Vậy $\log \exp M = M$ và $\exp \log g = g$, vì mọi số hạng từ lũy thừa $n$ trở đi bằng $0$. Các ánh xạ đa thức trơn, nên $\exp$ là một vi phôi.
 

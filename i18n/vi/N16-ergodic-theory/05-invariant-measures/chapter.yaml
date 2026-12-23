@@ -1,0 +1,9 @@
+title: "Độ đo bất biến của các ánh xạ liên tục và tính ergodic duy nhất"
+budget: 25
+concepts: [generic-point-of-measure, group-rotation, odometer, substitution-on-words, substitution-system, thue-morse-sequence]
+figures: [n16-uqe-opening, n16-uqe-simplex, n16-uqe-generic, n16-uqe-odometer, n16-uqe-skew, n16-uqe-weyl, n16-uqe-substitution, n16-uqe-perron, n16-uqe-words]
+sources: [einsiedler2011, walters1982, furstenberg1981, queffelec2010, kuipers1974, krylov1937, oxtoby1952, weyl1916, furstenberg1961, morse1938, michel1976, allouche1999, mathlib2026]
+source: content/N16-ergodic-theory/05-invariant-measures/chapter.yaml
+source_hash: "4dcc8fad"
+translator: agent
+reviewed_by: ""

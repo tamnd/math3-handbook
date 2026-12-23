@@ -1,7 +1,7 @@
 ---
 title: Hệ xác định dương, hệ băng và hệ ba đường chéo
 source: content/C1-numerical-analysis/07-direct-methods/05-dls-band.md
-source_hash: "c3bf9040"
+source_hash: "ceaab5c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Ví dụ: ma trận của @eq:itp-spline-system là ma trận ba đường chéo
 
 Phản ví dụ: một ma trận có hàng cuối và cột cuối đầy đủ và là ma trận đường chéo ở những chỗ khác (một mũi tên chỉ xuống dưới và sang phải) có độ rộng băng $n - 1$, mặc dù nó chỉ có $3n - 2$ phần tử khác không. Độ rộng băng phụ thuộc vào thứ tự của các ẩn.
 
-::: proposition prop:dls-band-lu (LU của một ma trận băng)
+::: proposition prop:dls-band-lu (LU của một ma trận băng) {lean="none: chứng minh dài: quy nạp trên các bước khử, theo dõi các phần tử bằng 0"}
 Cho $A$ có độ rộng băng dưới $p$ và độ rộng băng trên $q$.
 1. Nếu phép khử không chọn trụ chạy đến cùng, thì $L$ có độ rộng băng dưới $p$, $U$ có độ rộng băng trên $q$, và phép phân tích tốn không quá $n(2pq + p)$ flop.
 2. Với chọn trụ một phần, $U$ có độ rộng băng trên không quá $p + q$, và mỗi cột của $L$ có không quá $p$ phần tử khác không dưới đường chéo.
@@ -65,7 +65,7 @@ for j := 0; j < n; j++ {
 
 Không cần chọn trụ vì các phần tử không thể tăng lên. Hàng $i$ của $L L^{\mathsf T} = A$ cho $\sum_{k \le i} l_{ik}^{2} = a_{ii}$, nên $\lvert l_{ik} \rvert \le \sqrt{a_{ii}}$ với mọi $k$. Các sai số làm tròn bị chặn theo cùng cách.
 
-::: theorem thm:dls-cholesky-stable (Sai số ngược của Cholesky)
+::: theorem thm:dls-cholesky-stable (Sai số ngược của Cholesky) {lean="none: chứng minh dài: quy nạp trên các cột trong mô hình chuẩn của thư viện này"}
 Cho $A$ là ma trận đối xứng xác định dương cấp $n$ với $(n + 1) u < 1$, và giả sử phép phân tích Cholesky trong dấu phẩy động chạy đến cùng với nhân tử được tính $\hat{L}$. Khi đó $\hat{L} \hat{L}^{\mathsf T} = A + \Delta A$ với
 $$ \lvert \Delta a_{ij} \rvert \le \frac{\gamma_{n + 1}}{1 - \gamma_{n + 1}} \sqrt{a_{ii} a_{jj}} \quad \text{với mọi } i, j . $$
 :::

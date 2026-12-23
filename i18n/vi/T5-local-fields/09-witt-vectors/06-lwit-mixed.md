@@ -1,7 +1,7 @@
 ---
 title: "Các vành đầy đủ có đặc số hỗn hợp"
 source: content/T5-local-fields/09-witt-vectors/06-lwit-mixed.md
-source_hash: "b6d7eaf5"
+source_hash: "6c52f2e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Cho $K$ là một trường đặc số $0$, đầy đủ với một định gi
 *Phần 3.* Gọi $\Pi$ là một nghiệm của $g(x)$ trong một bao đóng đại số của $K_0$, trường các thương của $W(k)$. Theo phần 1 của @thm:lunr-eisenstein, trường $K = K_0(\Pi)$ phân nhánh hoàn toàn bậc $e$ trên $K_0$, và vành các số nguyên của nó là $W(k)[\Pi] \cong W(k)[x]/(g(x))$. Vành này đầy đủ theo @thm:lext-extension, và trường thặng dư của nó là $k$. Vì $p$ là một phần tử đơn trị hóa của $K_0$, ta có $v_K(p) = e$.
 :::
 
-Khi $e_K = 1$, phần 2 nói rằng $\mathcal{O}_K = W(k)$. Do đó với mỗi $k$ có đúng một trường, và trường này phụ thuộc vào $k$ theo kiểu hàm tử. @fig:lwit-mixed cho thấy trường hợp tổng quát. Toàn bộ sự phân nhánh của $K$ trên $K_0$ nằm ở bước phía trên, và một đa thức mô tả bước này.
+Khi $e_K = 1$, phần 2 nói rằng $\mathcal{O}_K = W(k)$. Do đó với mỗi $k$ có đúng một trường như vậy, sai khác một đẳng cấu, và trường này phụ thuộc vào $k$ theo kiểu hàm tử. @fig:lwit-mixed cho thấy trường hợp tổng quát. Toàn bộ sự phân nhánh của $K$ trên $K_0$ nằm ở bước phía trên, và một đa thức mô tả bước này.
 
 ::: figure fig:lwit-mixed {fig=t5-lwit-mixed width=0.85}
 Một trường $K$ như trong @thm:lwit-mixed, trường các thương $K_0$ của $W(k)$, và $\mathbb{Q}_p$. Cột giữa gồm các vành các số nguyên, và cột bên phải gồm các trường thặng dư. Bước phía trên phân nhánh hoàn toàn bậc $e_K$. Trong bước phía dưới, $p$ vẫn là một phần tử đơn trị hóa và chỉ có trường thặng dư lớn lên. Bậc của bước này là vô hạn nếu $k/\mathbb{F}_p$ là vô hạn.

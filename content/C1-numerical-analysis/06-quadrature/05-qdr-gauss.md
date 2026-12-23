@@ -45,7 +45,7 @@ A second example: for $\omega(x) = (1 - x^{2})^{-1/2}$ on $[-1, 1]$ the orthogon
 
 ## Error and convergence
 
-::: theorem thm:qdr-gauss-error (Error of Gauss rules)
+::: theorem thm:qdr-gauss-error (Error of Gauss rules) {lean="none: the proof needs Hermite interpolation and its error, which Mathlib does not have"}
 Let $f \in C^{2n}[a, b]$ and let $\ell(x) = \prod_{j = 1}^{n} (x - x_j)$. There is a $\xi \in [a, b]$ with
 $$ I(f) - Q_n(f) = \frac{f^{(2n)}(\xi)}{(2n)!} \int_a^b \omega(x) \, \ell(x)^{2} \, dx . $$ {#eq:qdr-gauss-error}
 :::
@@ -58,7 +58,7 @@ For Gauss-Legendre, $\int_{-1}^{1} \ell^{2} = \frac{2^{2n + 1} (n!)^{4}}{(2n + 1
 
 The error formula needs $2n$ derivatives. Positivity gives convergence with none.
 
-::: theorem thm:qdr-gauss-convergence (Convergence of Gauss rules)
+::: theorem thm:qdr-gauss-convergence (Convergence of Gauss rules) {lean="none: the proof needs the best uniform approximation by polynomials, which Mathlib does not have"}
 Let $[a, b]$ be bounded and $f$ continuous on it. Then
 $$ \lvert I(f) - Q_n(f) \rvert \le 2 \Bigl( \int_a^b \omega \Bigr) E_{2n - 1}(f) , $$ {#eq:qdr-gauss-convergence}
 where $E_{2n - 1}(f)$ is the error of the best uniform approximation by polynomials of degree at most $2n - 1$. So $Q_n(f) \to I(f)$ as $n \to \infty$.
@@ -111,7 +111,7 @@ return x, w
 
 The Go test checks the nodes for $n = 5$ against tables to $10^{-15}$. For general weights the three-term recurrence gives a cleaner method.
 
-::: proposition prop:qdr-golub-welsch (Golub-Welsch)
+::: proposition prop:qdr-golub-welsch (Golub-Welsch) {lean="none: Mathlib has no orthogonal polynomials for a general weight and no Gauss rules"}
 Let the monic orthogonal polynomials satisfy @eq:bap-three-term with the numbers $\alpha_k$ and $\beta_k > 0$, and let $J_n$ be the symmetric tridiagonal matrix with diagonal $\alpha_0, \dots, \alpha_{n - 1}$ and off-diagonal $\sqrt{\beta_1}, \dots, \sqrt{\beta_{n - 1}}$. Then the nodes of the Gauss rule with $n$ nodes are the eigenvalues of $J_n$. If $v^{(j)}$ is a unit eigenvector for $x_j$, the weight is $w_j = \bigl( \int \omega \bigr) (v^{(j)}_1)^{2}$.
 :::
 

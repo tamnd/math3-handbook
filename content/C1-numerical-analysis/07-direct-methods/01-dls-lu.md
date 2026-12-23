@@ -82,7 +82,7 @@ The time of the Go function `Factor` with partial pivoting against $n$, on scale
 
 Each line of forward substitution is an inner product followed by a division, so the rounding errors of Chapter 1 apply.
 
-::: theorem thm:dls-triangular-backward (Backward error of a triangular solve)
+::: theorem thm:dls-triangular-backward (Backward error of a triangular solve) {lean="none: the proof is long: an induction on the rows in the standard model of this library"}
 Let $L$ be lower triangular of order $n$ with $nu < 1$, and let $\hat{y}$ be computed by forward substitution in floating point. Then
 $$ (L + \Delta L) \hat{y} = b , \qquad \lvert \Delta l_{ij} \rvert \le \gamma_n \lvert l_{ij} \rvert \ \text{for all } i, j . $$ {#eq:dls-triangular-backward}
 The same holds for back substitution with an upper triangular matrix.
