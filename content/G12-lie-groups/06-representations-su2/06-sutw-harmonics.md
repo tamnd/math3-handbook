@@ -3,7 +3,7 @@ title: Functions on the sphere
 ---
 
 $SO(3)$ acts on the functions on $\mathbb{R}^3$ and on the unit sphere $S^2$ by $(gf)(v) = f(g^{-1}v)$. We begin with polynomials with complex coefficients. Let $\mathcal{P}_l$ be the space of the homogeneous polynomials of degree $l$ on $\mathbb{R}^3$, together with $0$. Its dimension is $\frac12(l + 1)(l + 2)$. We write
-$$ L = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2} , \qquad r^2 = x^2 + y^2 + z^2 . $$
+$$ L = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2} , \qquad |v|^2 = x^2 + y^2 + z^2 \quad \text{for } v = (x, y, z) . $$
 $L$ is the [[laplacian|Laplacian]]. For an orthogonal matrix $g$ the chain rule gives $L(gf) = g(Lf)$.
 
 ::: definition def:sutw-harmonic-polynomial (Harmonic polynomial)
@@ -21,30 +21,30 @@ Harmonic polynomials on the sphere, one row for each degree $l = 0, 1, 2, 3$. Th
 ## The decomposition
 
 ::: theorem thm:sutw-harmonics (Harmonic polynomials)
-1. $\mathcal{P}_l = \mathcal{H}_l \oplus r^2\mathcal{H}_{l-2} \oplus r^4\mathcal{H}_{l-4} \oplus \cdots$, where the last term is $r^l\mathcal{H}_0$ or $r^{l-1}\mathcal{H}_1$.
+1. $\mathcal{P}_l = \mathcal{H}_l \oplus |v|^2\mathcal{H}_{l-2} \oplus |v|^4\mathcal{H}_{l-4} \oplus \cdots$, where the last term is $|v|^l\mathcal{H}_0$ or $|v|^{l-1}\mathcal{H}_1$.
 2. $\dim\mathcal{H}_l = 2l + 1$, and $\mathcal{H}_l$ is irreducible under $SO(3)$ and isomorphic to $V_{2l}$.
 3. The restriction of $\mathcal{H}_l$ to $S^2$ is injective. For $k \ne l$ the restrictions of $\mathcal{H}_k$ and $\mathcal{H}_l$ are orthogonal in $L^2(S^2)$. Their sum over all $l$ is dense, so each $f \in L^2(S^2)$ has a unique expansion $f = \sum_l f_l$ with $f_l \in \mathcal{H}_l$, which converges in $L^2$.
 :::
 
 ::: proof
-*Part 1.* For $p, q \in \mathcal{P}_l$ let $\langle p, q \rangle = \bar p(\partial)q$: replace $x, y, z$ in $\bar p$ by the partial derivatives and apply the operator to $q$. For monomials $\langle x^ay^bz^c, x^ay^bz^c \rangle = a!\,b!\,c!$, and different monomials of the same degree give $0$. So this is a scalar product. The factor $r^2$ becomes the operator $L$, hence
-$$ \langle r^2p, q \rangle = \langle p, Lq \rangle \qquad \text{for } p \in \mathcal{P}_{l-2} , \; q \in \mathcal{P}_l . $$ {#eq:sutw-adjoint}
-So $Lq = 0$ holds exactly if $q$ is orthogonal to $r^2\mathcal{P}_{l-2}$. This means $\mathcal{P}_l = \mathcal{H}_l \oplus r^2\mathcal{P}_{l-2}$. Repeat this for $\mathcal{P}_{l-2}$.
+*Part 1.* For $p, q \in \mathcal{P}_l$ let $\langle p, q \rangle = \bar p(\partial)q$: replace $x, y, z$ in $\bar p$ by the partial derivatives and apply the operator to $q$. For monomials $\langle x^ay^bz^c, x^ay^bz^c \rangle = a!\,b!\,c!$, and different monomials of the same degree give $0$. So this is a scalar product. The factor $|v|^2$ becomes the operator $L$, hence
+$$ \langle |v|^2p, q \rangle = \langle p, Lq \rangle \qquad \text{for } p \in \mathcal{P}_{l-2} , \; q \in \mathcal{P}_l . $$ {#eq:sutw-adjoint}
+So $Lq = 0$ holds exactly if $q$ is orthogonal to $|v|^2\mathcal{P}_{l-2}$. This means $\mathcal{P}_l = \mathcal{H}_l \oplus |v|^2\mathcal{P}_{l-2}$. Repeat this for $\mathcal{P}_{l-2}$.
 
-*Part 2.* Multiplication by $r^2$ is injective. So
+*Part 2.* Multiplication by $|v|^2$ is injective. So
 $$ \dim\mathcal{H}_l = \tfrac12(l + 1)(l + 2) - \tfrac12(l - 1)l = 2l + 1 . $$
 The polynomial $(x - iy)^l$ is harmonic, because its second derivatives in $x$ and in $y$ have the sum $l(l - 1)(1 + i^2)(x - iy)^{l-2} = 0$. The turn by $\theta = 2t$ about the $z$-axis takes $x - iy$ to $e^{i\theta}(x - iy)$ (@ex:sutw-small). So as a representation of $SU(2)$ the space $\mathcal{H}_l$ has a vector of the weight $2l$. It is a sum of spaces $V_m$, and one of them has the weight $2l$. This one has $m \ge 2l$ and dimension at least $2l + 1 = \dim\mathcal{H}_l$. So $\mathcal{H}_l \cong V_{2l}$.
 
 *Part 3.* If $p \in \mathcal{H}_l$ is $0$ on $S^2$, then $p(v) = |v|^lp(v/|v|) = 0$ for all $v \ne 0$. The surface measure of $S^2$ is invariant under rotations (@thm:cvar-polar), so the scalar product of $L^2(S^2)$ is invariant. The restrictions of $\mathcal{H}_k$ and $\mathcal{H}_l$ are irreducible, and they have different dimensions. So they are orthogonal by @lem:sutw-orthogonal.
 
-On $S^2$ we have $r^2 = 1$. By part 1 the restriction of each polynomial is a sum of harmonic ones. The polynomials with complex coefficients form an algebra of continuous functions on the compact set $S^2$. It contains the constants and the complex conjugate of each of its elements, and it separates points. So it is dense in $C(S^2)$ for the maximum norm (@thm:sw-complex). The continuous functions are dense in $L^2(S^2)$ (@thm:rmk-cc-dense), and the maximum norm times $\sqrt{4\pi}$ bounds the norm of $L^2$. So the sum of the $\mathcal{H}_l$ is dense. Let $f_l$ be the orthogonal projection of $f$ on $\mathcal{H}_l$. Then $f_0 + \dots + f_n$ is the best approximation of $f$ in $\mathcal{H}_0 \oplus \dots \oplus \mathcal{H}_n$, so it converges to $f$.
+On $S^2$ we have $|v|^2 = 1$. By part 1 the restriction of each polynomial is a sum of harmonic ones. The polynomials with complex coefficients form an algebra of continuous functions on the compact set $S^2$. It contains the constants and the complex conjugate of each of its elements, and it separates points. So it is dense in $C(S^2)$ for the maximum norm (@thm:sw-complex). The continuous functions are dense in $L^2(S^2)$ (@thm:rmk-cc-dense), and the maximum norm times $\sqrt{4\pi}$ bounds the norm of $L^2$. So the sum of the $\mathcal{H}_l$ is dense. Let $f_l$ be the orthogonal projection of $f$ on $\mathcal{H}_l$. Then $f_0 + \dots + f_n$ is the best approximation of $f$ in $\mathcal{H}_0 \oplus \dots \oplus \mathcal{H}_n$, so it converges to $f$.
 :::
 
 The group acts on $L^2(S^2)$ by unitary maps, and this is a representation in the sense of @def:sutw-representation. For a continuous $f$ the functions $gf$ converge to $f$ uniformly as $g \to e$, because $f$ is uniformly continuous. For $f \in L^2(S^2)$ choose a continuous $f'$ with $\|f - f'\| < \varepsilon$. Then $\|gf - f\| \le 2\varepsilon + \|gf' - f'\|$, which is less than $3\varepsilon$ for $g$ near $e$.
 
 ::: example ex:sutw-cubic (Cubic forms)
-For degree $3$ part 1 is $\mathcal{P}_3 = \mathcal{H}_3 \oplus r^2\mathcal{H}_1$, so $10 = 7 + 3$. How do we find the parts of $p$? Write $p = h + r^2q$ with $q \in \mathcal{H}_1$. As $L(r^2q) = 6q + 4q = 10q$, we get $q = \frac{1}{10}Lp$. For $p = x^3$ this is $q = \frac35x$, and
-$$ x^3 = \big( x^3 - \tfrac35xr^2 \big) + \tfrac35xr^2 . $$
+For degree $3$ part 1 is $\mathcal{P}_3 = \mathcal{H}_3 \oplus |v|^2\mathcal{H}_1$, so $10 = 7 + 3$. How do we find the parts of $p$? Write $p = h + |v|^2q$ with $q \in \mathcal{H}_1$. As $L(|v|^2q) = 6q + 4q = 10q$, we get $q = \frac{1}{10}Lp$. For $p = x^3$ this is $q = \frac35x$, and
+$$ x^3 = \big( x^3 - \tfrac35x|v|^2 \big) + \tfrac35x|v|^2 . $$
 :::
 
 ::: example ex:sutw-sum (Partial sums for $|z|$)
@@ -82,6 +82,6 @@ Other books use other invariant forms, and then the number changes by a factor. 
 
 ::: check chk:sutw-harmonics
 1. Find the dimension of the space of the homogeneous polynomials of degree $4$ on $\mathbb{R}^3$ and of its irreducible parts.
-2. Write $x^2$ as a harmonic polynomial plus a multiple of $r^2$.
+2. Write $x^2$ as a harmonic polynomial plus a multiple of $|v|^2$.
 3. Is there a harmonic polynomial of degree $4$ that all turns about the $z$-axis keep? How many up to a factor?
 :::
