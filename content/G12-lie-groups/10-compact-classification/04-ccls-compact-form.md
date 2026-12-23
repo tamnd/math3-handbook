@@ -2,7 +2,7 @@
 title: Isomorphisms and the compact real form
 ---
 
-The complex Lie algebra $\mathfrak{sl}(2, \mathbb{C})$ is the complexification of $\mathfrak{su}(2)$, and also of $\mathfrak{sl}(2, \mathbb{R})$. The first real algebra belongs to a compact group, the second one does not. Does each semisimple complex Lie algebra come from a compact group? It does, by @cor:ccls-compact-group in Section 10.6. Here we construct the compact form from the roots, with a map that sends root vectors to negative root vectors. To define this map we need a theorem that turns an isomorphism of root systems into an isomorphism of algebras.
+The complex Lie algebra $\mathfrak{sl}(2, \mathbb{C})$ is the complexification of $\mathfrak{su}(2)$, and also of $\mathfrak{sl}(2, \mathbb{R})$. The first real algebra belongs to a compact group, the second one does not. Does each semisimple complex Lie algebra come from a compact group? It does, by @cor:ccls-compact-group in Section 10.6. Here we construct the compact form from the roots, with a map that takes a root vector of each root to minus a root vector of the opposite root. To define this map we need a theorem that turns an isomorphism of root systems into an isomorphism of algebras.
 
 In this section $L$ is a semisimple complex Lie algebra with a maximal toral subalgebra $H$, the root system $\Phi$ and a base $\{\alpha_1, \dots, \alpha_\ell\}$. We choose $e_i \in L_{\alpha_i}$ and $f_i \in L_{-\alpha_i}$ with $[e_i, f_i] = h_i$, where $h_i$ is the [[coroot|coroot]] of $\alpha_i$ (@thm:rtsp-sl2-of-root).
 

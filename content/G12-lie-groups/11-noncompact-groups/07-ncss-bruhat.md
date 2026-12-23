@@ -7,7 +7,7 @@ We simplify a matrix by operations that add a row to a higher row and a column t
 Let $M = Z_K(\mathfrak{a})$ and $B = MAN$. For $SL(n, \mathbb{R})$ the group $M$ consists of the diagonal matrices with entries $\pm1$, and $B$ is the group of all upper triangular matrices of determinant $1$.
 
 ::: definition def:ncss-parabolic (Standard parabolic subgroups)
-Let $I$ be a subset of the base $\{\alpha_1, \dots, \alpha_\ell\}$, and let $\Phi_I$ be the set of the restricted roots in the span of $I$. Let
+Let $I$ be a subset of the base $\{\alpha_1, \dots, \alpha_r\}$, and let $\Phi_I$ be the set of the restricted roots in the span of $I$. Let
 $$ \mathfrak{q}_I = \mathfrak{g}_0 \oplus \bigoplus_{\alpha \in \Phi^+ \cup \Phi_I} \mathfrak{g}_\alpha , \qquad P_I = \{ g \in G : \operatorname{Ad}(g)\mathfrak{q}_I = \mathfrak{q}_I \} . $$ {#eq:ncss-parabolic}
 The groups $P_I$ are the **standard parabolic subgroups** of $G$.
 :::
@@ -71,5 +71,5 @@ For a general $G$ the same theorem holds with the Weyl group of the restricted r
 ::: check chk:ncss-bruhat
 1. For $n = 2$ describe the two sets $BwB$ by an entry of the matrix.
 2. Which $P_I$ of $SL(3, \mathbb{R})$ fixes the point $p_0$, and which one the line $L_0$?
-3. Compute the corner ranks of $\begin{pmatrix} 1 & 2 & 0 \\ 1 & 2 & 1 \\ 0 & 1 & 1 \end{pmatrix}$ and its $w$.
+3. Compute the corner ranks of $\begin{pmatrix} 1 & 2 & 0 \\ 1 & 2 & -1 \\ 0 & 1 & 1 \end{pmatrix}$ and its $w$.
 :::

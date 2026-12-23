@@ -102,7 +102,7 @@ $SU(3)$ is simply connected. So its datum is $(P, \Phi, \mathbb{Z}\Phi^\vee, \Ph
 :::
 
 ::: solution exr:ccls-small
-A semisimple root system has a dimension $\ell + |\Phi|$ that is a sum of numbers from @prop:ccls-table. The smallest are $3$ for $A_1$, $8$ for $A_2$ and $10$ for $B_2$. So up to dimension $6$ the algebra $\mathfrak{s}$ is $0$, $\mathfrak{su}(2)$ or $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$. For $\mathfrak{s} = \mathfrak{su}(2)$ we use @prop:ccls-one-root with $k = \dim G - 3$, and for the third case @prop:ccls-four-groups.
+The dimension $\ell + |\Phi|$ of a semisimple group is a sum of numbers from @prop:ccls-table. The smallest are $3$ for $A_1$, $8$ for $A_2$ and $10$ for $B_2$. So up to dimension $6$ the algebra $\mathfrak{s}$ is $0$, $\mathfrak{su}(2)$ or $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$. For $\mathfrak{s} = \mathfrak{su}(2)$ we use @prop:ccls-one-root with $k = \dim G - 3$, and for the third case @prop:ccls-four-groups.
 
 | $\dim G$ | Groups | Number |
 | --- | --- | --- |

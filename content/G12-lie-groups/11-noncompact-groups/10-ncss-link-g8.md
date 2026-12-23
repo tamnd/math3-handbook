@@ -6,13 +6,13 @@ This section connects the chapter with the symmetric spaces of G8. Let $\mathfra
 
 ## The space $G/K$ {#sec:ncss-link-g8-space link=G8}
 
-By @thm:ncss-cartan $G/K = \operatorname{Ad}(G)/K_1$ with the compact group $K_1 = \operatorname{Ad}(K)$, also if $K$ is not compact. So $(\operatorname{Ad}(G), K_1)$ is a symmetric pair (@def:rsym-pair). We identify $\mathfrak{p}$ with the tangent space at $o = eK$. The Killing form is an inner product on $\mathfrak{p}$ that $K$ keeps, so it gives a metric on $G/K$ that $G$ keeps, and $G/K$ is a symmetric space (@thm:rsym-pair).
+By @thm:ncss-cartan $G/K = \operatorname{Ad}(G)/K_1$ with the compact group $K_1 = \operatorname{Ad}(K)$, also if $K$ is not compact. So $(\operatorname{Ad}(G), K_1)$ is a symmetric pair (@def:rsym-pair). The $U \in \mathfrak{k}$ with $[U, \mathfrak{p}] = 0$ form an ideal of $\mathfrak{g}$ inside $\mathfrak{k}$. It is a compact ideal, so $U = 0$, and the pair is effective. We identify $\mathfrak{p}$ with the tangent space at $o = eK$. The Killing form is an inner product on $\mathfrak{p}$ that $K$ keeps, so it gives a metric on $G/K$ that $G$ keeps, and $G/K$ is a symmetric space (@thm:rsym-pair).
 
-For orthonormal $X, Y \in \mathfrak{p}$ the formula for the sectional curvature (@thm:rsym-curvature) and the invariance of $\kappa$ give
-$$ K(X, Y) = -\kappa([[X, Y], Y], X) = \kappa([X, Y], [X, Y]) \le 0 . $$ {#eq:ncss-curvature}
+For orthonormal $X, Y \in \mathfrak{p}$ let $\operatorname{sec}(X, Y)$ be the sectional curvature of their plane, which G8 writes as $K(X, Y)$. By @thm:rsym-curvature and the invariance of $\kappa$
+$$ \operatorname{sec}(X, Y) = -\kappa([[X, Y], Y], X) = \kappa([X, Y], [X, Y]) \le 0 . $$ {#eq:ncss-curvature}
 The sign is right because $[X, Y] \in \mathfrak{k}$, where $\kappa$ is negative. For $SL(2, \mathbb{R})$ take $X = \operatorname{diag}(1, -1)/\sqrt8$ and $Y = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}/\sqrt8$. Then $[X, Y] = \frac14\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$, and @eq:ncss-kappa-sl2 gives the curvature $-\frac12$. So $G/K$ is the half-plane with another scale: $\kappa$ is twice the usual metric.
 
-The space $G/K$ is of noncompact type (@thm:rsym-types). The geodesics through $o$ are $\exp(tX)o$ with $X \in \mathfrak{p}$. So the diffeomorphism $\mathfrak{p} \to G/K$ of the Cartan decomposition is the exponential map of Riemannian geometry. The curves $p_t$ in the proof of @thm:ncss-maximal-compact are geodesics.
+By @eq:rsym-ricci the Ricci curvature is $-\frac12\kappa$ on $\mathfrak{p}$, which is negative definite. So $G/K$ is of noncompact type (@def:rsym-types), and @thm:rsym-types applies. The geodesics through $o$ are $\exp(tX)o$ with $X \in \mathfrak{p}$. So the diffeomorphism $\mathfrak{p} \to G/K$ of the Cartan decomposition is the exponential map of Riemannian geometry. The curves $p_t$ in the proof of @thm:ncss-maximal-compact are geodesics.
 
 ## Flats and polar coordinates {#sec:ncss-link-g8-flats link=G8}
 
