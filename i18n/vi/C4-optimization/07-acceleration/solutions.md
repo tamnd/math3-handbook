@@ -39,7 +39,7 @@ Trên $[1, 4]$ nó nhận các giá trị $\frac{9}{41}$ tại $\lambda = 1$, $-
 ::: solution exr:nest-t-values
 Từ $t_{k+1} = (1 + \sqrt{1 + 4t_k^2})/2$:
 $$ t_1 = 1.6180 , \quad t_2 = 2.1935 , \quad t_3 = 2.7498 , \quad t_4 = 3.2949 , \quad t_5 = 3.8326 . $$
-Giá trị $t_1 = (1 + \sqrt5)/2$ là tỉ lệ vàng. Các động lượng $(t_k - 1)/t_{k+1}$ với $k = 0, \dots, 4$ là $0$, $0.2818$, $0.4340$, $0.5311$ và $0.5988$, so với $k/(k + 3) = 0$, $0.25$, $0.4$, $0.5$ và $0.5714$. Các giá trị $(k + 2)/2$ với $k = 1, \dots, 5$ là $1.5$, $2$, $2.5$, $3$ và $3.5$, thấp hơn các $t_k$ một chút, và hiệu số tăng chậm. Vì động lượng tại $k = 0$ bằng $0$, ta có $y_1 = x_1$. Vậy $x_1$ và $x_2$ là các bước của phương pháp hạ gradient với cỡ bước $1/L$ từ $x_0$ và $x_1$. Từ $x_3$ trở đi, động lượng có tác dụng.
+Giá trị $t_1 = (1 + \sqrt5)/2$ là tỉ số vàng. Các động lượng $(t_k - 1)/t_{k+1}$ với $k = 0, \dots, 4$ là $0$, $0.2818$, $0.4340$, $0.5311$ và $0.5988$, so với $k/(k + 3) = 0$, $0.25$, $0.4$, $0.5$ và $0.5714$. Các giá trị $(k + 2)/2$ với $k = 1, \dots, 5$ là $1.5$, $2$, $2.5$, $3$ và $3.5$, thấp hơn các $t_k$ một chút, và hiệu số tăng chậm. Vì động lượng tại $k = 0$ bằng $0$, ta có $y_1 = x_1$. Vậy $x_1$ và $x_2$ là các bước của phương pháp hạ gradient với cỡ bước $1/L$ từ $x_0$ và $x_1$. Từ $x_3$ trở đi, động lượng có tác dụng.
 :::
 
 ::: solution exr:nest-t-lower

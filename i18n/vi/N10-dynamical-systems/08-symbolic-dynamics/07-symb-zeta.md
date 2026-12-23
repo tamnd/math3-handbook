@@ -37,9 +37,9 @@ $$ \sum_{n \ge 1} \frac{\operatorname{tr} A^n}{n} t^n = \sum_{k = 1}^{N} \sum_{n
 với nhánh chính của lôgarit, vì $|\lambda_k t| < 1$. Lấy hàm mũ ta được $\prod_k (1 - \lambda_k t)^{-1} = 1/\det(I - tA)$. Hai chuỗi lũy thừa trùng nhau trên một đĩa tâm $0$ có cùng các hệ số, nên đẳng thức cũng đúng cho các chuỗi hình thức.
 :::
 
-Với phép dịch tỉ lệ vàng, $\det(I - tA) = 1 - t - t^2$, và
+Với phép dịch tỉ số vàng, $\det(I - tA) = 1 - t - t^2$, và
 $$ \zeta(t) = \frac{1}{1 - t - t^2} = 1 + t + 2t^2 + 3t^3 + 5t^4 + 8t^5 + \cdots , $$
-với các số Fibonacci là các hệ số. Theo @eq:symb-euler, các hệ số cũng đếm số cách viết $n$ thành tổng độ dài của các quỹ đạo tuần hoàn, có lặp lại. Phép dịch tỉ lệ vàng có một quỹ đạo độ dài $1$, một quỹ đạo độ dài $2$ và một quỹ đạo độ dài $3$, và $3 = 1 + 1 + 1 = 1 + 2 = 3$ theo ba cách. Với ma trận $B$ của @eq:symb-matrix-b, $\det(I - tB) = 1 - t - t^3$, và các hệ số của $1/(1 - t - t^3)$ là $1, 1, 1, 2, 3, 4, 6, 9, \ldots$. @fig:symb-zeta so sánh các số đếm với các vết.
+với các số Fibonacci là các hệ số. Theo @eq:symb-euler, các hệ số cũng đếm số cách viết $n$ thành tổng độ dài của các quỹ đạo tuần hoàn, có lặp lại. Phép dịch tỉ số vàng có một quỹ đạo độ dài $1$, một quỹ đạo độ dài $2$ và một quỹ đạo độ dài $3$, và $3 = 1 + 1 + 1 = 1 + 2 = 3$ theo ba cách. Với ma trận $B$ của @eq:symb-matrix-b, $\det(I - tB) = 1 - t - t^3$, và các hệ số của $1/(1 - t - t^3)$ là $1, 1, 1, 2, 3, 4, 6, 9, \ldots$. @fig:symb-zeta so sánh các số đếm với các vết.
 
 ::: figure fig:symb-zeta {fig=n10-symb-zeta panels=1 width=0.8}
 Số $N_n$ các điểm với $\sigma^n(s) = s$ trong phép dịch của ma trận $B$ của @eq:symb-matrix-b, với $n = 1, \ldots, 12$. Các cột là $\operatorname{tr} B^n = 1, 1, 4, 5, 6, 10, 15, 21, 31, 46, 67, 98$, và các chấm rỗng là các số đếm của một phép tìm kiếm trên mọi từ trong $3^n$ từ. Chúng thỏa mãn $N_n = N_{n-1} + N_{n-3}$, và $\exp(\sum N_n t^n/n) = 1/(1 - t - t^3)$ tới $t^{12}$, trong số học chính xác. Đường cong nét đứt là $\lambda^n$ với $\lambda = 1.4656$.

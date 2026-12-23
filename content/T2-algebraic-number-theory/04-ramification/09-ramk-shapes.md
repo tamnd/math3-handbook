@@ -24,7 +24,7 @@ The shares of the three shapes in $\mathbb{Q}(\sqrt[3]{2})$ among the primes fro
 
 For a quadratic field the shape of $p$ depends only on $p$ modulo $\lvert d_K \rvert$, as Chapter 8 proves. For $K = \mathbb{Q}(\sqrt[3]{2})$ there is no such number.
 
-::: proposition prop:ramk-no-congruence (Complete splitting is not a congruence in a nonabelian field)
+::: proposition prop:ramk-no-congruence (Complete splitting is not a congruence in a nonabelian field) {lean="none: the proof uses the density theorem of Chebotarev, which Mathlib does not have"}
 Let $K$ be a number field, let $L$ be its Galois closure over $\mathbb{Q}$, and suppose that $\operatorname{Gal}(L/\mathbb{Q})$ is not abelian. Then for every $m \geq 1$ there are infinitely many primes $p \equiv 1 \pmod m$ that split completely in $K$, and infinitely many primes $p \equiv 1 \pmod m$ that do not.
 :::
 

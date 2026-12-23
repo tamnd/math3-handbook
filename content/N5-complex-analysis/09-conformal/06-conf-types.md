@@ -22,7 +22,7 @@ The trace finds the multiplier without the fixed points. The map $w \mapsto k w$
 $$ \tau^2 = \Big( \sqrt k + \frac{1}{\sqrt k} \Big)^2 = k + 2 + \frac1k . $$ {#eq:conf-trace-multiplier}
 The two solutions of this equation for $k$ are $k$ and $\frac1k$, the multipliers at $p$ and at $q$.
 
-::: theorem thm:conf-types (Types of Möbius maps)
+::: theorem thm:conf-types (Types of Möbius maps) {lean="none: Mathlib has the types of matrices but not the normal forms up to conjugation"}
 Let $T$ be a Möbius map other than the identity, with a matrix of determinant $1$ and trace $\tau$. Then $T$ is of exactly one of the following types.
 
 1. Parabolic: $\tau^2 = 4$. Then $T$ has one fixed point, and it is conjugate to a translation.

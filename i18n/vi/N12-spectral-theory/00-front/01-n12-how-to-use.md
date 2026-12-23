@@ -91,7 +91,7 @@ Một vài toán tử trở lại trong nhiều chương. Hãy thử mỗi đị
 
 ## Ký hiệu
 
-$\mathcal{H}$ là một không gian Hilbert phức khả ly, và tích trong $\langle x, y \rangle$ của nó tuyến tính theo $y$ và tuyến tính liên hợp theo $x$, như trong N7. Một toán tử $A$ đi cùng miền xác định $D(A)$ của nó, một không gian con của $\mathcal{H}$; $\operatorname{ran} A$ là ảnh của nó và $\ker A$ là hạt nhân của nó. $A \subset B$ nói rằng $B$ mở rộng $A$. $\bar{A}$ là bao đóng và $A^*$ là toán tử liên hợp. $T$ là một toán tử bị chặn, như trong N7.
+$\mathcal{H}$ là một không gian Hilbert phức khả li, và tích trong $\langle x, y \rangle$ của nó tuyến tính theo $y$ và tuyến tính liên hợp theo $x$, như trong N7. Một toán tử $A$ đi cùng miền xác định $D(A)$ của nó, một không gian con của $\mathcal{H}$; $\operatorname{ran} A$ là ảnh của nó và $\ker A$ là hạt nhân của nó. $A \subset B$ nói rằng $B$ mở rộng $A$. $\bar{A}$ là bao đóng và $A^*$ là toán tử liên hợp. $T$ là một toán tử bị chặn, như trong N7.
 
 Phổ là $\sigma(A)$ và tập giải là $\rho(A)$. Giải thức là $R(z) = (z - A)^{-1}$, với dấu của N7. Phổ điểm, phổ rời rạc và phổ cốt yếu là $\sigma_p(A)$, $\sigma_d(A)$ và $\sigma_{ess}(A)$. Độ đo giá trị phép chiếu của một toán tử tự liên hợp $A$ là $E$, nên $A = \int \lambda \, dE(\lambda)$, và độ đo phổ của một vectơ $x$ là $\mu_x(\Omega) = \langle x, E(\Omega)x \rangle$. Nhóm unita với toán tử sinh $A$ là $U(t) = e^{itA}$. Nhóm Schrödinger của một năng lượng $H$ là $e^{-itH}$.
 

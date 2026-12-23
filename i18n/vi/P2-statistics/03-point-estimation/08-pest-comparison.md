@@ -1,7 +1,7 @@
 ---
 title: So sánh các ước lượng
 source: content/P2-statistics/03-point-estimation/08-pest-comparison.md
-source_hash: "aded3b27"
+source_hash: "fb86adf1"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Nó có một ý nghĩa trực tiếp. $T_1$ với $n$ quan sát có phương sa
 
 Trường hợp kinh điển là trung bình so với trung vị cho một phân phối đối xứng quanh $\theta$. Cả hai đều ước lượng tâm $\theta$. Trung bình có phương sai $\frac{\sigma^2}{n}$. [[median|Trung vị]] cần một định lý giới hạn. Ta dùng sự hội tụ theo phân phối của P1 (@def:convergence-in-distribution).
 
-::: proposition prop:pest-median-efficiency (Trung vị so với trung bình)
+::: proposition prop:pest-median-efficiency (Trung vị so với trung bình) {lean="none: rests on prop:sdist-quantile-asymptotic"}
 Cho $X_1, X_2, \dots$ độc lập với hàm phân phối $F(x - \theta)$, trong đó $F$ có một hàm mật độ $f$ liên tục và dương tại 0, và $F(0) = \frac12$. Cho $\operatorname{Med}_n$ là trung vị mẫu với $n$ lẻ. Khi đó
 $$ \sqrt n (\operatorname{Med}_n - \theta) \to \mathcal{N}\Big( 0, \frac{1}{4 f(0)^2} \Big) \quad \text{theo phân phối.} $$
 Nếu phân phối còn có phương sai $\sigma^2$ thì hiệu quả tương đối của trung vị so với trung bình là $4 f(0)^2 \sigma^2$. Nó bằng $\frac2\pi \approx 0.64$ với phân phối chuẩn và 2 với phân phối Laplace có hàm mật độ $\frac{1}{2b} e^{-|x|/b}$.

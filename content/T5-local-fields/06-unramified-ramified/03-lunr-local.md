@@ -60,7 +60,7 @@ An element $x \in K^\times$ is a norm from $L^\times$ if and only if $n$ divides
 :::
 
 ::: proof
-We look at the norm on the quotients of the filtration. The number $\pi$ is a uniformizer of both fields. The norm is the product of the conjugates $\varphi^j(y)$ for $0 \leq j < n$, and it maps $U_L^{(i)}$ to $U_K^{(i)}$.
+We look at the norm on the quotients of the filtration. The element $\pi$ is a uniformizer of both fields. The norm is the product of the conjugates $\varphi^j(y)$ for $0 \leq j < n$, and it maps $U_L^{(i)}$ to $U_K^{(i)}$.
 
 *Level 0.* For $y \in U_L$ in the class $\alpha$ the class of $N_{L/K}(y)$ is $\alpha^{1 + q + \dots + q^{n - 1}} = \alpha^{(q^n - 1)/(q - 1)}$. The group $\mathbb{F}_{q^n}^\times$ is cyclic of order $q^n - 1$. So the image of this power map has $q - 1$ elements, and it is $\mathbb{F}_q^\times$.
 
@@ -84,7 +84,7 @@ In $\mathbb{Q}_2(\sqrt5)$ with $\omega = \frac{1 + \sqrt5}2$ the norm of $a + b\
 :::
 
 ::: check chk:lunr-local
-1. Let $K = \mathbb{Q}_2$. Find the smallest $n$ such that $K_n$ contains a root of unity of order $7$, of order $11$, and of order $15$.
+1. Let $K = \mathbb{Q}_2$. For each of the orders $7$, $11$ and $15$ find the smallest $n$ such that $K_n$ contains a root of unity of this order.
 2. Is the subgroup of the norms from $\mathbb{Q}_5(\sqrt2)$ in $\mathbb{Q}_5^\times$ larger than the group of squares?
 3. Show that $\varphi(x) = x^q$ is false for $x = 1 + \pi$.
 :::

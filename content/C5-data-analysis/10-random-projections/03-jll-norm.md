@@ -13,7 +13,7 @@ By @prop:sdist-chi-squared-mgf, $Q$ has the mean $k$ and the variance $2k$, so $
 
 ## The tail of the chi-squared mean
 
-::: theorem thm:jll-chi-squared (Tails of the chi-squared mean)
+::: theorem thm:jll-chi-squared (Tails of the chi-squared mean) {lean="none: Mathlib has moment generating functions and Chernoff bounds, but not the chi-squared law or the moment generating function of the square of a normal variable"}
 Let $Q \sim \chi^2(k)$ and $0 < \varepsilon < 1$. Then
 $$ P\big( Q \ge (1 + \varepsilon) k \big) \le e^{-k (\varepsilon^2/2 - \varepsilon^3/3)/2} , \qquad P\big( Q \le (1 - \varepsilon) k \big) \le e^{-k (\varepsilon^2/2 - \varepsilon^3/3)/2} , $$
 and so
@@ -62,7 +62,7 @@ The bound is too large by a factor that grows with $k$, but it falls at a rate c
 
 Let $R$ be a $k \times d$ matrix of independent random signs. For a row $r$ of $R$, $(r^{\mathsf T} x)^2 = \sum_j x_j^2 + \sum_{j \ne l} r_j r_l x_j x_l$, and the cross terms have the mean 0, so $\operatorname{E} \lVert Rx \rVert^2 = k \lVert x \rVert^2$. D. Achlioptas proved that the moment generating function of $(r^{\mathsf T} x)^2$ is at most the Gaussian one, which gives the same upper tail [@achlioptas2003]. The lower tail needs a separate argument (@exr:jll-achlioptas, parts 3 and 4).
 
-::: proposition prop:jll-signs (Sign matrices)
+::: proposition prop:jll-signs (Sign matrices) {lean="none: Mathlib has sub-Gaussian sums, but not the bound on the moments of the squared norm of R x for sign entries by those of a chi-squared variable"}
 Let $x_1, \dots, x_n \in \mathbb{R}^d$, $0 < \varepsilon < 1$ and $\beta > 0$, and let
 $$ k \ge \frac{(4 + 2\beta) \ln n}{\varepsilon^2/2 - \varepsilon^3/3} . $$
 Let $R$ be a $k \times d$ matrix of independent entries. Either each entry is a random sign, or each entry is $\sqrt{3}$ times a variable that takes the values $1$, $0$ and $-1$ with the probabilities $\frac16$, $\frac23$ and $\frac16$. Then with probability at least $1 - n^{-\beta}$ the map $x \mapsto Rx/\sqrt{k}$ satisfies @eq:jll-keep for all $i$ and $j$.

@@ -68,7 +68,7 @@ $$ \max_{j \notin S} \big\lVert (X_S^{\mathsf T} X_S)^{-1} X_S^{\mathsf T} x_j \
 
 The vector $(X_S^{\mathsf T} X_S)^{-1} X_S^{\mathsf T} x_j$ holds the least squares coefficients of the column $j$ on the columns of $S$. The condition asks that each of them have a 1-norm below 1.
 
-::: theorem thm:rgl-support (Support recovery)
+::: theorem thm:rgl-support (Support recovery) {lean="none: Mathlib has sub-Gaussian tails, but not the lasso, its optimality conditions or the primal-dual witness argument of the proof"}
 Let $y = X\beta^* + \varepsilon$ with $\varepsilon \sim N(0, \sigma^2 I)$ and $\lVert x_j \rVert^2 \le n$ for each $j$. Let the smallest eigenvalue of $X_S^{\mathsf T} X_S / n$ be at least $c > 0$, and let $X$ satisfy the irrepresentable condition on $S$ with the constant $\gamma$. Let $\lambda \ge (8\sigma/\gamma) \sqrt{\ln p / n}$. There are constants $c_1, c_2 > 0$ such that, with probability at least $1 - c_1 e^{-c_2 n \lambda^2}$, the lasso has a unique minimizer, its support lies in $S$, and
 $$ \max_{j \in S} \lvert \hat\beta_{\lambda, j} - \beta^*_j \rvert \le \lambda \Big( \frac{4\sigma}{\sqrt{c}} + \big\lVert (X_S^{\mathsf T} X_S / n)^{-1} \big\rVert_\infty \Big) . $$
 If every $\lvert \beta^*_j \rvert$ with $j \in S$ is larger than this bound, the support of $\hat\beta_\lambda$ is $S$, with the signs of $\beta^*$.

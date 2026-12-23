@@ -1,14 +1,14 @@
 ---
 title: "Các bộ lọc Daubechies"
 source: content/C6-signal-processing/07-wavelets/07-wvlt-daubechies.md
-source_hash: "e439b35f"
+source_hash: "47a76727"
 translator: agent
 reviewed_by: ""
 ---
 
 Những bộ lọc nào cho một sóng con có $p$ mômen triệt tiêu? Theo @prop:wvlt-strang-fix, thừa số $\big( \frac{1 + e^{-i\omega}}{2} \big)^p$ phải chia hết $m_0$. Phần còn lại là một câu hỏi về một đa thức. Ingrid Daubechies trả lời nó năm 1988.
 
-::: theorem thm:wvlt-daubechies (Daubechies)
+::: theorem thm:wvlt-daubechies (Daubechies) {lean="none: Daubechies's theorem needs the Bezout identity for the polynomials of the filter, spectral factorization and the infinite product of Cohen, which Mathlib does not have"}
 Cho $p \ge 1$.
 
 1. Cho $h$ là một bộ lọc gương liên hợp thực có hữu hạn hệ số và có tổng $\sqrt2$, và cho $m_0$ có một không điểm cấp ít nhất $p$ tại $\pi$. Nếu $h[N_1]$ và $h[N_2]$ là hệ số khác không đầu tiên và cuối cùng thì $N_2 - N_1 + 1 \ge 2p$.

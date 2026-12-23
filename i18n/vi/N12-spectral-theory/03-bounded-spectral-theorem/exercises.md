@@ -43,7 +43,7 @@ Chứng minh rằng $M_x$ trên $L^2[0, 1]$ có vectơ cyclic $1$. Chứng minh 
 :::
 
 ::: exercise exr:spbd-spectrum-supports {level=3}
-Chứng minh rằng $\sigma(A)$ là bao đóng của hợp các giá của các độ đo $\mu_x$, $x \in \mathcal{H}$. Chứng minh rằng nếu $\mathcal{H}$ khả ly, thì có một $x$ mà giá là toàn bộ $\sigma(A)$, và cho một ví dụ trong đó không $x$ nào là cyclic.
+Chứng minh rằng $\sigma(A)$ là bao đóng của hợp các giá của các độ đo $\mu_x$, $x \in \mathcal{H}$. Chứng minh rằng nếu $\mathcal{H}$ khả li, thì có một $x$ mà giá là toàn bộ $\sigma(A)$, và cho một ví dụ trong đó không $x$ nào là cyclic.
 :::
 
 ::: exercise exr:spbd-cantor-singular {level=3}

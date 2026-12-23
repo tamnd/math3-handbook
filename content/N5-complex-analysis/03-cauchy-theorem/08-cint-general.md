@@ -10,7 +10,7 @@ A cycle is a formal sum $\Gamma = \gamma_1 + \dots + \gamma_m$ of closed piecewi
 $$ \oint_\Gamma f(z) \, dz = \sum_{k = 1}^{m} \oint_{\gamma_k} f(z) \, dz , \qquad n(\Gamma, a) = \sum_{k = 1}^{m} n(\gamma_k, a) \quad (a \notin \Gamma^*) . $$ {#eq:cint-cycle}
 A cycle lies in $U$ if its trace does. By @thm:cint-index-integer, the index $n(\Gamma, a)$ is an integer, constant on each component of $\mathbb{C} \setminus \Gamma^*$, and $0$ on the unbounded one.
 
-::: theorem thm:cint-general (Cauchy's theorem, general form)
+::: theorem thm:cint-general (Cauchy's theorem, general form) {lean="none: Mathlib has no cycles and no winding numbers in the plane, and no homology form of the theorem of Cauchy"}
 Let $U$ be open and $f$ holomorphic on $U$. Let $\Gamma$ be a cycle in $U$ with $n(\Gamma, a) = 0$ for every point $a \notin U$. Then
 $$ \oint_\Gamma f(z) \, dz = 0 . $$ {#eq:cint-general}
 :::

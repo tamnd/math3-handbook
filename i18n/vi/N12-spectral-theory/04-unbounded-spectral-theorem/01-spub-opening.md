@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cho $A = -\frac{d^2}{dx^2}$ trên $H^2(\mathbb{R})$. Theo @prop:fpde-laplacian-multiplier, biến đổi của $-u''$ là $4\pi^2 \xi^2 \hat u$, và phép chứng minh của @prop:sadj-laplacian cho thấy
 $$ A = \mathcal{F}^{-1} M_{4\pi^2 \xi^2} \mathcal{F} , $$ {#eq:spub-laplacian-line}
-với $M_{4\pi^2 \xi^2}$ trên miền xác định cực đại của nó trong $L^2(\mathbb{R})$. Vậy $A$ tự liên hợp với phổ $[0, \infty)$, miền giá trị cốt yếu của $4\pi^2 \xi^2$ (@thm:ubd-multiplication-spectrum). Nó không có trị riêng, vì mỗi tập mức của $4\pi^2 \xi^2$ có nhiều nhất hai điểm. Nó không bị chặn: với $u_a(x) = e^{-\pi a^2 x^2}$, $\lVert A u_a \rVert / \lVert u_a \rVert$ tăng như $a^2$.
+với $M_{4\pi^2 \xi^2}$ trên miền xác định tối đại của nó trong $L^2(\mathbb{R})$. Vậy $A$ tự liên hợp với phổ $[0, \infty)$, miền giá trị cốt yếu của $4\pi^2 \xi^2$ (@thm:ubd-multiplication-spectrum). Nó không có trị riêng, vì mỗi tập mức của $4\pi^2 \xi^2$ có nhiều nhất hai điểm. Nó không bị chặn: với $u_a(x) = e^{-\pi a^2 x^2}$, $\lVert A u_a \rVert / \lVert u_a \rVert$ tăng như $a^2$.
 
 @eq:spub-laplacian-line gợi ý định lý phổ phải nói gì. Với một tập Borel $\Omega \subseteq \mathbb{R}$, nhân tử $\chi_\Omega(4\pi^2 \xi^2)$ là một phép chiếu trực giao, và
 $$ E(\Omega) = \mathcal{F}^{-1} M_{\chi_\Omega(4\pi^2 \xi^2)} \mathcal{F} $$ {#eq:spub-laplacian-projections}

@@ -21,7 +21,7 @@ If the circle is the natural boundary, no continuation of $(f, D)$ along a path 
 
 ## A series with gaps
 
-::: proposition prop:gz-lacunary (A series that cannot be continued)
+::: proposition prop:gz-lacunary (A series that cannot be continued) {lean="none: needs the growth of the series on the radii to all roots of unity of order a power of 2; the proof is long"}
 The series $f(z) = \sum_{n \ge 0} z^{2^n}$ has the radius $1$, and the unit circle is its natural boundary.
 :::
 
@@ -39,7 +39,7 @@ The modulus of $f(z) = \sum z^{2^n}$ along the radii $rw$, $0 \le r < 1$, to the
 
 The proof uses only the large gaps between the exponents. Hadamard proved that large gaps are always enough [@hadamard1892].
 
-::: theorem thm:gz-gap (Hadamard's gap theorem)
+::: theorem thm:gz-gap (Hadamard's gap theorem) {lean="none: the gap theorem of Hadamard is not in Mathlib; the proof is long"}
 Let $f(z) = \sum_{k \ge 0} a_k z^{n_k}$ have the radius $1$, where the exponents satisfy $n_{k+1} \ge \lambda n_k$ for all $k$, with a fixed $\lambda > 1$. Then the unit circle is the natural boundary of $f$.
 :::
 

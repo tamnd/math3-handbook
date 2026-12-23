@@ -1,7 +1,7 @@
 ---
 title: "Số nguyên có độ lớn bị chặn"
 source: content/T2-algebraic-number-theory/01-number-fields/06-nfld-house.md
-source_hash: "573f2d2a"
+source_hash: "03c3d2f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Mọi giả thiết đều cần thiết. Các số $\sqrt[k]{2}$ đều có nh�
 
 Chứng minh là một thuật toán, nếu ta có thể quyết định các nghiệm của một đa thức có nằm trong một hình tròn hay không. Một phép tính các nghiệm với sai số làm tròn thất bại khi một nghiệm nằm trên đường tròn. Phép thử sau đây chỉ dùng các số hữu tỉ.
 
-::: proposition prop:nfld-disc-test (Một phép thử chính xác cho một hình tròn)
+::: proposition prop:nfld-disc-test (Một phép thử chính xác cho một hình tròn) {lean="none: chứng minh đếm chính xác các nghiệm trong một hình tròn của đa thức có nghiệm là tích của các cặp nghiệm, và Mathlib không có các kết thức kiểu này và không có phép đếm nghiệm theo cách của Sturm"}
 Cho $f \in \mathbb{Q}[x]$ là monic với các nghiệm phức $\alpha_1, \dots, \alpha_d$, kể cả bội, và cho $B \geq 0$. Đặt
 $$ P(y) = \prod_{i=1}^{d}\prod_{j=1}^{d} (y - \alpha_i\alpha_j) . $$ {#eq:nfld-products}
 Mọi $\alpha_i$ thỏa mãn $\lvert \alpha_i \rvert \leq B$ khi và chỉ khi mọi hệ số của $P(y + B^2)$ đều ít nhất là $0$.
@@ -65,7 +65,7 @@ Cho $h > B$. Khi đó $h^2 - B^2$ là một nghiệm dương của $P(y + B^2)$.
 
 Các hệ số của $P$ đến từ các hệ số của $f$ mà không cần các nghiệm. Nếu $s_k = \sum_i \alpha_i^k$, thì tổng lũy thừa thứ $k$ của $d^2$ tích $\alpha_i\alpha_j$ là $s_k^2$. Các [[newton-identities|hằng đẳng thức Newton]] (A5, @prop:splf-newton-identities) dẫn từ các hệ số của $f$ đến các $s_k$, và từ các số $s_k^2$ trở lại các hệ số của $P$.
 
-::: algorithm alg:nfld-bounded (Mọi số nguyên có bậc không quá $n$ và nhà không quá $B$)
+::: algorithm alg:nfld-bounded (Mọi số nguyên có bậc không quá $n$ và nhà không quá $B$) {lean="none: thuật toán giữ một đa thức nhờ phép thử chính xác cho một hình tròn, mà chứng minh của phép thử cần một phép đếm nghiệm mà Mathlib không có"}
 Đầu vào: $n \geq 1$ và một số hữu tỉ $B \geq 0$.
 
 1. với $d = 1, \dots, n$, liệt kê mọi đa thức monic $f = x^d + a_1x^{d-1} + \dots + a_d$ trong $\mathbb{Z}[x]$ với $\lvert a_k \rvert \leq \binom{d}{k}B^k$ với mọi $k$

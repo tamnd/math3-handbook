@@ -10,7 +10,7 @@ We keep the notation: $f(x)$ is the minimal polynomial of $a \in \mathcal{O}_K$,
 $$ f(x) = h_1(x)^{e_1} \cdots h_r(x)^{e_r} + p\,u(x) , $$ {#eq:ramk-criterion-setup}
 where the $h_i(x)$ are monic with integer coefficients and their reductions $\bar h_i(x)$ are irreducible and different.
 
-::: theorem thm:ramk-criterion (Dedekind's criterion)
+::: theorem thm:ramk-criterion (Dedekind's criterion) {lean="none: Mathlib does not have the criterion of Dedekind in this form, and the proof is a long computation with polynomials over the field with p elements"}
 The prime $p$ divides the index $[\mathcal{O}_K : \mathbb{Z}[a]]$ exactly when for some $i$ both $e_i \geq 2$ and $\bar h_i(x)$ divides $\bar u(x)$ in $\mathbb{F}_p[x]$.
 :::
 
@@ -45,7 +45,7 @@ Let $a$ be a root of $x^3 - x^2 - 2x - 8$ and $K = \mathbb{Q}(a)$. By @ex:nrmd-d
 $$ x^3 - x^2 - 2x - 8 = x^2(x + 1) + 2(-x^2 - x - 4) , $$
 where $x$ divides $x^2 + x$. So we cannot factor $2$ with $a$. We compute in $\mathcal{O}_K$ directly.
 
-::: proposition prop:ramk-no-power-basis (Dedekind's cubic field)
+::: proposition prop:ramk-no-power-basis (Dedekind's cubic field) {lean="none: the cubic field of Dedekind needs explicit computations of its integers and of the splitting of 2, which Mathlib does not have"}
 Let $K$ be the field above.
 
 1. The prime $2$ splits completely in $K$.

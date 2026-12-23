@@ -14,7 +14,7 @@ Các số $i$, $\sqrt 2$ và $\omega = e^{2\pi i/3}$ không phải là số nguy
 Một số phức $\alpha$ là một **số nguyên đại số** nếu $f(\alpha) = 0$ với một đa thức monic $f = x^n + a_{n-1}x^{n-1} + \dots + a_0$ nào đó, trong đó $n \ge 1$ và $a_0, \dots, a_{n-1} \in \mathbb{Z}$.
 :::
 
-Mỗi số nguyên $m$ là một số nguyên đại số, là nghiệm của $x - m$. Mỗi căn của đơn vị $\varepsilon$ với $\varepsilon^n = 1$ là một số nguyên đại số, là nghiệm của $x^n - 1$. Tỉ lệ vàng $\varphi = \frac{1 + \sqrt 5}{2}$ là một số nguyên đại số, là nghiệm của $x^2 - x - 1$. Mỗi số nguyên đại số là một [[algebraic-number|số đại số]], nhưng không phải mỗi số đại số đều là số nguyên đại số.
+Mỗi số nguyên $m$ là một số nguyên đại số, là nghiệm của $x - m$. Mỗi căn của đơn vị $\varepsilon$ với $\varepsilon^n = 1$ là một số nguyên đại số, là nghiệm của $x^n - 1$. Tỉ số vàng $\varphi = \frac{1 + \sqrt 5}{2}$ là một số nguyên đại số, là nghiệm của $x^2 - x - 1$. Mỗi số nguyên đại số là một [[algebraic-number|số đại số]], nhưng không phải mỗi số đại số đều là số nguyên đại số.
 
 Với $\alpha \in \mathbb{C}$, gọi $\mathbb{Z}[\alpha]$ là tập các số $f(\alpha)$ với $f \in \mathbb{Z}[x]$. Nó là vành con nhỏ nhất của $\mathbb{C}$ chứa $\alpha$. Vì $\omega^2 = -1 - \omega$, mỗi lũy thừa của $\omega$ có dạng $a + b\omega$ với $a, b \in \mathbb{Z}$. Vậy $\mathbb{Z}[\omega]$ là tập các số này, một dàn trong mặt phẳng (@fig:bpq-lattice). Tích của hai điểm dàn lại là một điểm dàn. Chẳng hạn,
 $$ (2 + \omega)(1 - \omega) = 2 - \omega - \omega^2 = 3 . $$

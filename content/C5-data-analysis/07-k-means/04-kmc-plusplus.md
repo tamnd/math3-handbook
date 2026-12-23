@@ -54,7 +54,7 @@ for len(M) < k {
 
 ## The guarantee
 
-::: theorem thm:kmc-plusplus (Arthur and Vassilvitskii)
+::: theorem thm:kmc-plusplus (Arthur and Vassilvitskii) {lean="none: Mathlib has no model of the k-means++ seeding as a random sequence of centres, over which the proof runs its induction; lem:kmc-uncovered-cluster is stated for one step"}
 Let $M$ be the $k$ centres of k-means++ seeding. Then
 $$ E \, \varphi(M) \le 8 (\ln k + 2) \, W_k . $$
 :::

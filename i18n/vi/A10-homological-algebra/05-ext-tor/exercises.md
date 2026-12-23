@@ -75,7 +75,7 @@ Whitehead hỏi liệu mỗi nhóm abel $A$ với $\operatorname{Ext}^1(A, \math
 :::
 
 ::: exercise exr:exto-monomial {level=4 source=andre2018}
-Cho $R$ là một vành địa phương Noether giao hoán có chiều $d$, và cho $x_1, \dots, x_d$ sinh ra một iđêan chứa một lũy thừa của iđêan cực đại. Giả thuyết đơn thức của Hochster nói rằng $(x_1 \cdots x_d)^t \notin (x_1^{t+1}, \dots, x_d^{t+1})$ với mọi $t \geq 0$. Chứng minh nó khi $x_1, \dots, x_d$ là một dãy chính quy. Bạn có thể dùng điều sau: khi đó các lũy thừa của các $x_i$ lập thành một dãy chính quy theo mọi thứ tự. Sau đó tìm hiểu một môđun Cohen-Macaulay lớn cho trường hợp tổng quát như thế nào, và André đã chứng minh điều gì.
+Cho $R$ là một vành địa phương Noether giao hoán có chiều $d$, và cho $x_1, \dots, x_d$ sinh ra một iđêan chứa một lũy thừa của iđêan tối đại. Giả thuyết đơn thức của Hochster nói rằng $(x_1 \cdots x_d)^t \notin (x_1^{t+1}, \dots, x_d^{t+1})$ với mọi $t \geq 0$. Chứng minh nó khi $x_1, \dots, x_d$ là một dãy chính quy. Bạn có thể dùng điều sau: khi đó các lũy thừa của các $x_i$ lập thành một dãy chính quy theo mọi thứ tự. Sau đó tìm hiểu một môđun Cohen-Macaulay lớn cho trường hợp tổng quát như thế nào, và André đã chứng minh điều gì.
 :::
 
 ::: exercise exr:exto-cycles {level=2 compute=true}

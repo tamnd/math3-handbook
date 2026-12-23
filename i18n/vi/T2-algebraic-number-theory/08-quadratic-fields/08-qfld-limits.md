@@ -1,7 +1,7 @@
 ---
 title: "Nơi các đồng dư dừng lại"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/08-qfld-limits.md
-source_hash: "fe369417"
+source_hash: "3351eb7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với $n = 5$, các số nguyên tố $x^2 + ny^2$ được cho bởi một đ�
 
 ## Cùng các thặng dư
 
-::: proposition prop:qfld-same-residues (Các dạng cùng giống nhận cùng các thặng dư)
+::: proposition prop:qfld-same-residues (Các dạng cùng giống nhận cùng các thặng dư) {lean="none: mệnh đề dùng các giống của các dạng toàn phương nhị phân, mà Mathlib không có"}
 Cho $f$ và $g$ là các dạng trong cùng một giống, và cho $N \geq 1$. Với mỗi giá trị $f(x, y)$ có một giá trị $g(x_1, y_1) \equiv f(x, y) \pmod N$.
 :::
 
