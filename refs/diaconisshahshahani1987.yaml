@@ -1,0 +1,12 @@
+key: diaconisshahshahani1987
+type: article
+authors: [Persi Diaconis, Mehrdad Shahshahani]
+title: The subgroup algorithm for generating uniform random variables
+journal: Probability in the Engineering and Informational Sciences
+volume: 1
+number: 1
+year: 1987
+pages: 15-32
+doi: 10.1017/s0269964800000255
+open: false
+note: Generates uniform elements of a compact group along a chain of subgroups. The examples include permutations, orthogonal, unitary and symplectic matrices, and matrices over a finite field.

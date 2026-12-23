@@ -1,0 +1,12 @@
+key: estermann1948
+type: article
+authors: [T. Estermann]
+title: On Dirichlet's L Functions
+journal: Journal of the London Mathematical Society
+volume: s1-23
+number: 4
+year: 1948
+pages: 275-279
+doi: 10.1112/jlms/s1-23.4.275
+open: false
+note: Gives a new proof of Siegel's theorem on L(1, chi). Tatuzawa (1951) starts from its method.

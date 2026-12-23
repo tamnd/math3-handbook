@@ -58,7 +58,7 @@ Let $K$ be complete, and let $m \geq 1$ be an integer that is not $0$ in $K$. If
 We have $\lvert m \rvert \leq 1$, so $u \in \mathcal{O}$. Apply @prop:lhen-newton to $f(x) = x^m - u$ and $a = 1$, with $f(1) = 1 - u$ and $f'(1) = m$. If $y = z^m \neq 0$, then the disc of all $yu$ with $\lvert u - 1 \rvert < \lvert m \rvert^2$ contains only $m$-th powers.
 :::
 
-If $p$ does not divide $m$, then $\lvert m \rvert = 1$, and every element of $1 + \mathfrak{m}$ is an $m$-th power. @fig:lhen-powers shows two cases where $p$ divides $m$. If the characteristic of $K$ divides $m$, the claim can be false: in $\mathbb{F}_p((t))$ the $p$-th powers are the series in $t^p$, and $1 + t^n$ is no $p$-th power if $p$ does not divide $n$.
+If $p$ does not divide $m$, then $\lvert m \rvert = 1$, and every element of $1 + \mathfrak{m}$ is an $m$-th power. @fig:lhen-powers shows two cases where $p$ divides $m$. If the characteristic of $K$ divides $m$, the claim can be false. In $\mathbb{F}_p((t))$ the $p$-th powers are the series in $t^p$, and $1 + t^n$ is no $p$-th power if $p$ does not divide $n$.
 
 ::: figure fig:lhen-powers {fig=t5-lhen-powers width=0.95}
 The units of $\mathbb{Z}_2$ modulo $16$ and the units of $\mathbb{Z}_3$ modulo $27$. Filled cells are squares in $\mathbb{Z}_2$ and cubes in $\mathbb{Z}_3$. The heavy frames are the discs $\lvert u - 1 \rvert < \lvert 2 \rvert_2^2$ and $\lvert u - 1 \rvert < \lvert 3 \rvert_3^2$, where @prop:lhen-powers finds a root.

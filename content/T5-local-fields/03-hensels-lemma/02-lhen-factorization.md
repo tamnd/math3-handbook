@@ -75,7 +75,7 @@ This finishes the proof of @thm:lhen-factorization. The corollary needs no compl
 ::: example ex:lhen-cubic-first (The first step for the cubic)
 Over $\mathbb{Z}_2$ the polynomial $P(x)$ of @eq:lhen-cubic has the reduction $x^2 \cdot (x + 1)$ with coprime factors. So $P(x) = Q(x)(x - \xi)$ with $\xi \equiv 1 \pmod 2$ and a monic $Q(x) \equiv x^2$. By @eq:lhen-cubic-split and @cor:lhen-unique-factors, applied to $\mathbb{Z}/8$, we have
 $$ Q(x) \equiv x(x + 2) , \qquad \xi \equiv 1 \pmod 8 . $$ {#eq:lhen-cubic-q}
-More steps give $Q(x) \equiv x^2 + 170x + 56$ and $\xi \equiv 169 \pmod{256}$. The theorem says nothing about the factors of $Q(x)$, since $x^2$ is not a product of coprime polynomials. The two roots of $Q(x)$ need @sec:lhen-several.
+More steps give $Q(x) \equiv x^2 + 170x + 56$ and $\xi \equiv 169 \pmod{256}$. The theorem says nothing about the factors of $Q(x)$, since $x^2$ is not a product of nonconstant coprime polynomials. The two roots of $Q(x)$ need @sec:lhen-several.
 :::
 
 ::: pitfall pit:lhen-degree (The other factor can grow)

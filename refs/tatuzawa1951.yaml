@@ -1,0 +1,11 @@
+key: tatuzawa1951
+type: article
+authors: [Tikao Tatuzawa]
+title: On a Theorem of Siegel
+journal: Japanese Journal of Mathematics
+volume: 21
+year: 1951
+pages: 163-178
+doi: 10.4099/jjm1924.21.0_163
+open: true
+note: Proves Siegel's lower bound for L(1, chi) with an explicit constant for all real primitive characters with at most one exception.
