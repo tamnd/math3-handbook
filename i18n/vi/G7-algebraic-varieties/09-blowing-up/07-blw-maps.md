@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ hữu tỉ và phép nổ"
 source: content/G7-algebraic-varieties/09-blowing-up/07-blw-maps.md
-source_hash: "fbab6cd0"
+source_hash: "0cf73d5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Ta có thể nổ nhiều điểm của một mặt, lần lượt từng điểm một. Mỗi phép nổ chỉ làm thay đổi mặt trên điểm của chính nó, nên thứ tự không quan trọng.
 
-::: proposition prop:blw-cremona (Phép biến đổi Cremona qua các phép nổ)
+::: proposition prop:blw-cremona (Phép biến đổi Cremona qua các phép nổ) {lean="none: Mathlib has no blow-up of P^2 at points, so the Cremona transformation by blow-ups has no statement there"}
 Đặt
 $$ G = \{ ([x : y : z], [x' : y' : z']) \in \mathbb{P}^2 \times \mathbb{P}^2 : xx' = yy' = zz' \} , $$ {#eq:blw-cremona}
 với hai phép chiếu $\sigma, \tau : G \to \mathbb{P}^2$.
@@ -40,7 +40,7 @@ Tam giác gồm các đường thẳng tọa độ, lục giác trên mặt ph�
 
 Phép chiếu một mặt bậc hai trơn từ một điểm của nó là một ánh xạ song hữu tỉ đến mặt phẳng. Ta dùng mô hình $\mathbb{P}^1 \times \mathbb{P}^1$ của @prop:mrat-segre với các tọa độ $[a : b]$ và $[c : d]$.
 
-::: proposition prop:blw-quadric (Một mặt bậc hai và một mặt phẳng)
+::: proposition prop:blw-quadric (Một mặt bậc hai và một mặt phẳng) {lean="none: Mathlib has no blow-ups of P^2 and of P^1 x P^1 at points, so this statement is not there"}
 Đặt
 $$ B_2 = \{ ([X : Y : Z], [a : b], [c : d]) \in \mathbb{P}^2 \times \mathbb{P}^1 \times \mathbb{P}^1 : Xb = Za , \ Xd = Yc \} . $$ {#eq:blw-quadric}
 Phép chiếu lên nhân tử thứ nhất là phép nổ $\mathbb{P}^2$ tại các điểm $p_2 = [0 : 1 : 0]$ và $p_3 = [0 : 0 : 1]$. Phép chiếu lên hai nhân tử còn lại là phép nổ $\mathbb{P}^1 \times \mathbb{P}^1$ tại điểm $o = ([0 : 1], [0 : 1])$. Đường cong ngoại lệ của nó là biến đổi ngặt của đường thẳng $X = 0$ đi qua $p_2$ và $p_3$. Các biến đổi ngặt của hai đường thẳng $a = 0$ và $c = 0$ của mặt bậc hai đi qua $o$ là các đường cong ngoại lệ trên $p_3$ và $p_2$.

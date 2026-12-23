@@ -6,7 +6,7 @@ title: Noether's theorem
 
 Let $F$ and $G$ be two curves without a common component. Every form $AF + BG$ vanishes at their common points. Which forms $H$ can be written in this way? It is not enough that $H$ vanishes at the common points: for $F = y$ and $G = x^2 - yz$ the form $x$ does so, but $x \notin (F, G)$. The condition must see the multiplicities. The next result is **Noether's fundamental theorem**.
 
-::: theorem thm:bzt-noether (Max Noether)
+::: theorem thm:bzt-noether (Max Noether) {lean="none: Mathlib has no local conditions of Max Noether with the local rings at the common points of two curves, so this theorem has no statement there"}
 Let $F, G \in k[x, y, z]$ be forms of degrees $d, e \ge 1$ without a common factor, and let $H$ be a nonzero form of degree $h$. Repeated factors are allowed, and the characteristic is arbitrary. The following are equivalent.
 
 1. $H = AF + BG$, where each of $A$ and $B$ is $0$ or a form, of degree $h - d$ and $h - e$.
@@ -23,7 +23,7 @@ Let 2 hold. As in the proof of @thm:bzt-bezout choose coordinates such that no c
 
 If every common point is smooth on $F$, the condition is an inequality of numbers. The curve $G$ may be singular there.
 
-::: corollary cor:bzt-noether-smooth (Noether's theorem at smooth points)
+::: corollary cor:bzt-noether-smooth (Noether's theorem at smooth points) {lean="none: Mathlib has no Max Noether theorem and no local rings of plane curves at smooth points, so this corollary has no statement there"}
 Let $F, G$ be forms of degrees $d, e \ge 1$ without a common factor, and let every common point of $F$ and $G$ be a smooth point of $F$. Let $H$ be a nonzero form of degree $h$ with
 $$ i_p(F, H) \ge i_p(F, G) \quad \text{at every common point } p \text{ of } F \text{ and } G . $$
 Then $H = AF + BG$, where each of $A$ and $B$ is $0$ or a form, of degree $h - d$ and $h - e$.
@@ -41,7 +41,7 @@ If $F$ is a smooth curve, the condition on the common points holds for every $G$
 
 In @ex:pcrv-grid the cubics through nine points of a grid form a pencil, although we expect only one cubic. The following statement is the **Cayley-Bacharach theorem for cubics**.
 
-::: theorem thm:bzt-cayley-bacharach (Cayley and Bacharach)
+::: theorem thm:bzt-cayley-bacharach (Cayley and Bacharach) {lean="none: Mathlib has no Bezout's theorem and no Max Noether theorem, which the theorem of Cayley and Bacharach needs"}
 Let $F$ and $G$ be cubics that meet in exactly nine different points $p_1, \dots, p_9$. Then every cubic $H$ through $p_1, \dots, p_8$ is $H = aF + bG$ with $a, b \in k$. In particular it passes through $p_9$.
 :::
 
@@ -69,7 +69,7 @@ The nine points must be different. Otherwise a cubic through all common points b
 
 A theorem that Pascal printed in 1640 is a special case (@fig:bzt-pascal). In it the two cubics are products of lines.
 
-::: corollary cor:bzt-pascal (Pascal's theorem)
+::: corollary cor:bzt-pascal (Pascal's theorem) {lean="none: Mathlib has no Cayley-Bacharach theorem for cubics, and the lines and points of P^2 in Pascal's configuration are not there either"}
 Let $Q$ be a smooth conic and let $q_1, \dots, q_6$ be six different points of $Q$. Let $L_i$ be the line through $q_i$ and $q_{i + 1}$, with $q_7 = q_1$. Then the three intersection points
 $$ r_1 = L_1 \cap L_4 , \qquad r_2 = L_2 \cap L_5 , \qquad r_3 = L_3 \cap L_6 $$
 are different, do not lie on $Q$, and lie on one line.

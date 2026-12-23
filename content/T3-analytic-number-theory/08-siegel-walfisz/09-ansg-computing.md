@@ -34,7 +34,7 @@ for a := 1; 3*a*a <= X; a++ {
 return h
 ```
 
-The loop takes about $X^{3/2}$ steps. For $X = 10^6$ there are $303\,968$ fundamental discriminants. The command `go test -v ./T3/siegel -args -long` in the folder `examples` runs the full list. On a busy server this took $15$ seconds. The usual tests stop at $X = 10^5$.
+The loop takes about $X^{3/2}$ steps. For $X = 10^6$ there are $303\,968$ fundamental discriminants. The command `go test -v ./T3/siegel -args -long` in the folder `examples` runs the full list. This takes about $10$ seconds of processor time. The usual tests stop at $X = 10^5$.
 
 After $-163$ the first smaller value is $L(1, \chi_{-85507}) = 0.2364$, with $h = 22$. The least value up to $10^6$ is $L(1, \chi_{-991027}) = 0.1988$, with $h = 63$. @fig:ansg-l-one shows small $|D|$.
 
@@ -42,7 +42,7 @@ After $-163$ the first smaller value is $L(1, \chi_{-85507}) = 0.2364$, with $h 
 The values $L(1, \chi_D)$ for the fundamental discriminants with $|D| \le 1000$, $D < 0$ on the left and $D > 0$ on the right. The circles mark the least value on each side, at $D = -163$ and at $D = 437$.
 :::
 
-The value at $-991027$ is still larger than $\frac{1}{2 \log \log |D|}$. Siegel's theorem would allow much smaller values, like $|D|^{-0.01}$ for large $|D|$. @exr:ansg-compute looks at this scale. The class numbers $1, 2, 3, 4, 5$ occur in the list for the last time at $D = -163$, $-427$, $-907$, $-1555$ and $-2683$.
+The value at $-991027$ is still larger than $\frac{1}{2 \log \log |D|}$. Siegel's theorem would allow much smaller values for large $|D|$, like $e^{-\sqrt{\log |D|}}$. @exr:ansg-compute looks at this scale. The class numbers $1, 2, 3, 4, 5$ occur in the list for the last time at $D = -163$, $-427$, $-907$, $-1555$ and $-2683$.
 
 ## Counting representations
 

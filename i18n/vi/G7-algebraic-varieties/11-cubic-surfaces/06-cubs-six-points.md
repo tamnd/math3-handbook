@@ -1,7 +1,7 @@
 ---
 title: "Sáu điểm của mặt phẳng"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/06-cubs-six-points.md
-source_hash: "236d5a85"
+source_hash: "96da164a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Ta vẫn dùng hai đường thẳng chéo nhau $l$ và $m$ của $S$, các tọa độ của @sec:cubs-rational và các dạng $P$ và $R$. Cấu xạ $\varphi : S \to \mathbb{P}^1 \times \mathbb{P}^1$ chuyển mỗi đường cắt chung $n_i$ của $l$ và $m$ thành một điểm $q_i$. Nó không co đường cong nào khác thành điểm.
 
-::: proposition prop:cubs-contraction (Ánh xạ đến mặt bậc hai là một phép nổ)
+::: proposition prop:cubs-contraction (Ánh xạ đến mặt bậc hai là một phép nổ) {lean="none: Mathlib has no blow-up of P^1 x P^1 at points, so the map from the cubic surface to the quadric has no statement there"}
 1. Các điểm $q_1, \dots, q_5$ là các không điểm chung của $P$ và $R$. Không bao giờ có hai điểm trong số đó có cùng thành phần thứ nhất hoặc cùng thành phần thứ hai.
 2. Gần mỗi $q_i$, trong các tọa độ afin của hai nhân tử, $P$ và $R$ là các tham số địa phương tại $q_i$.
 3. Cấu xạ $\varphi$ là phép nổ $\mathbb{P}^1 \times \mathbb{P}^1$ tại $q_1, \dots, q_5$, với các đường cong ngoại lệ $n_1, \dots, n_5$.
@@ -40,7 +40,7 @@ Cho sáu điểm khác nhau của $\mathbb{P}^2$. Ta gọi chúng là **sáu đi
 
 Trong @fig:cubs-six-points có một ví dụ. Các dạng bậc ba theo $u_0, u_1, u_2$ có $10$ hệ số. Mỗi điểm cho một điều kiện tuyến tính.
 
-::: lemma lem:cubs-dimension (Các đường bậc ba đi qua sáu điểm)
+::: lemma lem:cubs-dimension (Các đường bậc ba đi qua sáu điểm) {lean="none: Mathlib does not count the conditions that six points in general position put on cubic forms, which needs the linear algebra of the space of cubic forms in three variables"}
 Cho $p_1, \dots, p_6$ là sáu điểm ở vị trí tổng quát đối với đường bậc ba. Các dạng bậc ba triệt tiêu tại cả sáu điểm lập thành một không gian vectơ $W$ có số chiều $4$.
 :::
 
@@ -50,7 +50,7 @@ Cho $p_1, \dots, p_6$ là sáu điểm ở vị trí tổng quát đối với �
 
 Một cơ sở $G_0, \dots, G_3$ của $W$ cho một ánh xạ hữu tỉ $\mathbb{P}^2 \dashrightarrow \mathbb{P}^3$, $u \mapsto [G_0(u) : \dots : G_3(u)]$. Một cơ sở khác thay đổi nó bằng một ánh xạ xạ ảnh của $\mathbb{P}^3$.
 
-::: theorem thm:cubs-six-points (Mặt bậc ba và sáu điểm)
+::: theorem thm:cubs-six-points (Mặt bậc ba và sáu điểm) {lean="none: Mathlib has no blow-up of P^2 at six points and no rational maps given by cubics, so this theorem has no statement there"}
 1. Cho $S$ là một mặt bậc ba trơn. Có sáu điểm của $\mathbb{P}^2$ ở vị trí tổng quát đối với đường bậc ba sao cho $S$ đẳng cấu với mặt phẳng $\mathbb{P}^2$ được nổ tại các điểm này. Ánh xạ hữu tỉ $\mathbb{P}^2 \dashrightarrow S$ được cho bởi một cơ sở của không gian $W$ gồm các dạng bậc ba triệt tiêu tại chúng.
 2. Ngược lại, cho $p_1, \dots, p_6$ là sáu điểm ở vị trí tổng quát đối với đường bậc ba. Khi đó một cơ sở của $W$ xác định một đẳng cấu từ mặt phẳng $\mathbb{P}^2$ được nổ tại $p_1, \dots, p_6$ đến một mặt bậc ba trơn.
 3. Cả $27$ đường thẳng đều là ảnh của ba loại đường cong. Có $6$ đường cong ngoại lệ $a_i$ trên $p_i$, và các biến đổi ngặt $c_{ij}$ của $15$ đường thẳng đi qua $p_i$ và $p_j$. Và có các biến đổi ngặt $b_j$ của $6$ đường conic đi qua năm điểm $p_i$ với $i \ne j$.

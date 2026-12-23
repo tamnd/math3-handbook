@@ -6,7 +6,7 @@ title: The theorem
 
 Now the number $27$ is a short count. It is enough to look at one plane (@fig:cubs-count).
 
-::: theorem thm:cubs-27 (The 27 lines)
+::: theorem thm:cubs-27 (The 27 lines) {lean="none: Mathlib has no lines on smooth cubic surfaces with their count; the Lean files only check the configuration of the 27 lines"}
 Every smooth cubic surface in $\mathbb{P}^3$ over an algebraically closed field contains exactly $27$ lines. This holds in every characteristic.
 :::
 
@@ -27,7 +27,7 @@ The proof did not find the equations of the lines, but it gives a way to compute
 
 The surface must be smooth. The surface $xyz = w^3$ has three lines (@ex:grsm-three-lines), and the surface of Cayley in @sec:cubs-real has nine. A cone over a cubic curve contains infinitely many. The field must be algebraically closed: over $\mathbb{R}$ the Fermat surface has three lines.
 
-::: corollary cor:cubs-skew (Skew lines)
+::: corollary cor:cubs-skew (Skew lines) {lean="none: the Lean files state the configuration of the 27 lines, but its identification with the lines of a smooth cubic surface needs the 27 lines theorem, which is not there"}
 Let $l$ be a line on a smooth cubic surface $S$. Exactly $16$ lines of $S$ do not meet $l$. In particular $S$ contains two skew lines.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Phép đổi tọa độ và các mặt bậc hai"
 source: content/G7-algebraic-varieties/02-projective-varieties/06-pvar-quadrics.md
-source_hash: "793de9a6"
+source_hash: "89befd87"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một ma trận khả nghịch $A$ cỡ $n + 1$ đưa các đường thẳng đi qua $0$ đến các đường thẳng đi qua $0$. Vậy nó cho một song ánh $[a] \mapsto [Aa]$ của $\mathbb{P}^n$, mà ta gọi là một *ánh xạ xạ ảnh* hoặc một *phép đổi tọa độ*.
 
-::: lemma lem:pvar-pgl (Các ánh xạ xạ ảnh bằng nhau)
+::: lemma lem:pvar-pgl (Các ánh xạ xạ ảnh bằng nhau) {lean="none: Mathlib has the projective linear group as a quotient of GL by the scalars, but not the action of a matrix on Projectivization with this criterion"}
 Hai ma trận khả nghịch $A$ và $B$ cho cùng một ánh xạ xạ ảnh của $\mathbb{P}^n$ khi và chỉ khi $B = \lambda A$ với một $\lambda \ne 0$ nào đó trong $k$.
 :::
 
@@ -28,7 +28,7 @@ Vậy nhóm các ánh xạ xạ ảnh là $\mathrm{PGL}_{n + 1}(k)$, tức là n
 
 Cho $\operatorname{char} k \ne 2$. Một dạng $Q$ bậc $2$ theo $x_0, \dots, x_n$ là $Q(x) = x^{\mathsf T}Mx$ với đúng một ma trận đối xứng $M$: phần tử $m_{ii}$ là hệ số của $x_i^2$, và $m_{ij}$ là một nửa hệ số của $x_ix_j$ (A2, @thm:form-polarization). *Hạng* của $Q$ là hạng của $M$. Một phép đổi tọa độ thay $M$ bằng một [[congruent-matrices|ma trận tương đẳng]] $P^{\mathsf T}MP$, nên nó không làm đổi hạng.
 
-::: theorem thm:pvar-quadrics (Các mặt bậc hai theo hạng)
+::: theorem thm:pvar-quadrics (Các mặt bậc hai theo hạng) {lean="none: Mathlib has the diagonalization of quadratic forms, but not the normal form x_0^2 + ... + x_(r-1)^2 over an algebraically closed field with the classes of quadrics in P^n"}
 Cho $k$ đóng đại số với $\operatorname{char} k \ne 2$. Cho $n \ge 1$, và cho $Q$ là một dạng khác không bậc $2$ trên $\mathbb{P}^n$, có hạng $r$.
 
 1. Có một ma trận khả nghịch $P$ với $Q(Px) = x_0^2 + x_1^2 + \dots + x_{r - 1}^2$.
@@ -58,7 +58,7 @@ Cho $Q = x^2 + 2xy + 4yz - 4z^2$. Bổ sung thành bình phương: $Q = (x + y)^
 
 Theo @thm:pvar-quadrics mọi đường conic hạng $3$ tương đương xạ ảnh với nhau khi $\operatorname{char} k \ne 2$. Điều này trả lời câu hỏi của Mục 1. Các bao đóng của một elip, một parabol và một hypebol trên $\mathbb{C}$ là một đường cong, nhìn trong ba mảnh. Một phương trình tốt cho nó là $xz = y^2$, vì phương trình này đi kèm một danh sách mọi điểm của nó.
 
-::: proposition prop:pvar-conic-line (Đường conic như một đường thẳng)
+::: proposition prop:pvar-conic-line (Đường conic như một đường thẳng) {lean="none: the bijection from P^1 to the conic xz = y^2 is a computation with representatives in Projectivization that Mathlib does not give as a short proof"}
 Ánh xạ $[s : t] \mapsto [s^2 : st : t^2]$ là một song ánh từ $\mathbb{P}^1$ đến đường conic $V(xz - y^2)$ trong $\mathbb{P}^2$. Điều này đúng trên mọi trường.
 :::
 
