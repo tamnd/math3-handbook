@@ -277,3 +277,21 @@ func TestExamples(t *testing.T) {
 		}
 	}
 }
+
+// The exercise with 1000 random forms of rank 3 over Q_2.
+func TestRandomForms(t *testing.T) {
+	r := rand.New(rand.NewSource(11))
+	count, zeros := map[[2]int64]int{}, 0
+	for i := 0; i < 1000; i++ {
+		a := []int64{nonzero(r, 1000), nonzero(r, 1000), nonzero(r, 1000)}
+		d, eps := Invariants(a, 2)
+		count[[2]int64{d, int64(eps)}]++
+		if Isotropic(a, 2) {
+			zeros++
+		}
+	}
+	t.Logf("isotropic: %d, classes: %v", zeros, count)
+	if len(count) != 16 || zeros != 583 {
+		t.Errorf("%d classes, %d isotropic forms", len(count), zeros)
+	}
+}

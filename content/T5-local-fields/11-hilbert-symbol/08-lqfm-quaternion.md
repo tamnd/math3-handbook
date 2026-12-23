@@ -74,7 +74,7 @@ The basis $1, i, j, ij$ of the division algebra $\mathsf A_{5, 2}$ over $\mathbb
 In $\mathsf A_{5, 2}$ the norms of $1, i, j, ij$ are $1, -5, -2, 10$. So their levels are $0, 0, 1, 1$, as in @fig:lqfm-quaternion. The levels in an orthogonal basis do not show all of $\mathcal{O}_D$. The element $1 + i$ has the norm $1 - 5 = -4$ and the level $2$, although $1$ and $i$ have the level $0$. So $\frac{1 + i}2$ has the level $0$ and is in $\mathcal{O}_D$. This is the element $\frac{1 + \sqrt5}2$ of $\mathcal{O}_L$, with $x^2 = x + 1$. Its residue class generates the field with $4$ elements.
 :::
 
-In the language of Chapter 6, $D$ has the residue degree $2$ and the ramification index $2$ over $K$, and $2 \cdot 2 = 4$ is its dimension. But no commutative field of degree $4$ has this shape for the reason we see here. Conjugation by $j$ acts on the residue field as the Frobenius map $c \mapsto c^q$.
+In the language of Chapter 6, $D$ has the residue degree $2$ and the ramification index $2$ over $K$, and $2 \cdot 2 = 4$ is its dimension. There are fields of degree $4$ with the same two numbers. What is new in $D$ is the relation $j\alpha = \bar\alpha j$: conjugation by $j$ acts on the residue field as the Frobenius map $c \mapsto c^q$. In a field it would be the identity.
 
 ::: corollary cor:lqfm-quaternion-fields (All quadratic extensions in one algebra)
 Let $K$ be a local field of characteristic not $2$, let $D$ be its quaternion division algebra, and let $c \in K^\times$ be not a square. Then there is a $u \in D$ with $u^2 = c$. So $D$ contains a copy of each quadratic extension of $K$.

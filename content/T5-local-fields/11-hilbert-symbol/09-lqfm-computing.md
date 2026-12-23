@@ -162,5 +162,5 @@ The zero $(\sqrt{-23}, 1, 2)$ of $x^2 + 3y^2 + 5z^2$ has whole numbers as approx
 ::: check chk:lqfm-computing
 1. How many Legendre symbols does @alg:lqfm-hilbert need for $(2 \cdot 3^4 \cdot 7, 3^2 \cdot 5)$ at $p = 3$, at $p = 5$ and at $p = 7$? Find the three values.
 2. Find a zero of $x^2 + y^2 + 3z^2$ over $\mathbb{Q}_7$ to the precision $7^2$.
-3. Show with an example that $m = 5$ cannot be replaced by $m = 4$ in @prop:lqfm-lifting for $p = 2$.
+3. Show with the form $\langle 2, 6 \rangle$ that @prop:lqfm-lifting is false for $p = 2$ if we replace $m = 5$ by $m = 3$.
 :::

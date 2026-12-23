@@ -3197,3 +3197,63 @@
     vi: công thức Hilbert cho iđêan sai phân
   home: T5/08-different-discriminant/04-ldif-hilbert
   prerequisites: [different-extension, ramification-group]
+- id: isotropic-form
+  term:
+    en: isotropic form
+    vi: dạng đẳng hướng
+  forms:
+    en: [isotropic forms]
+    vi: [các dạng đẳng hướng]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field]
+- id: universal-form
+  term:
+    en: universal form
+    vi: dạng phổ dụng
+  forms:
+    en: [universal forms]
+    vi: [các dạng phổ dụng]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field]
+- id: hyperbolic-form
+  term:
+    en: hyperbolic form
+    vi: dạng hyperbolic
+  forms:
+    en: [hyperbolic forms]
+    vi: [các dạng hyperbolic]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [isotropic-form]
+- id: witt-cancellation-theorem
+  term:
+    en: Witt's cancellation theorem
+    vi: định lý giản ước Witt
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field, bilinear-form]
+- id: witt-index
+  term:
+    en: Witt index
+    vi: chỉ số Witt
+  forms:
+    en: [Witt indices]
+    vi: [các chỉ số Witt]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [hyperbolic-form, witt-cancellation-theorem]
+- id: hilbert-symbol
+  term:
+    en: Hilbert symbol
+    vi: ký hiệu Hilbert
+  forms:
+    en: [Hilbert symbols]
+    vi: [các ký hiệu Hilbert]
+  home: T5/11-hilbert-symbol/04-lqfm-symbol
+  prerequisites: [local-field, isotropic-form]
+- id: hasse-invariant
+  term:
+    en: Hasse invariant
+    vi: bất biến Hasse
+  forms:
+    en: [Hasse invariants]
+    vi: [các bất biến Hasse]
+  home: T5/11-hilbert-symbol/06-lqfm-hasse
+  prerequisites: [hilbert-symbol, quadratic-form-field]
