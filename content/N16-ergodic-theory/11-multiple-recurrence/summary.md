@@ -24,6 +24,7 @@ title: Summary
 | $\mathcal{K}$ | Kronecker factor | @sec:fmr-roth |
 | $\mathcal{Y}$ | invariant σ-algebra in $\mathcal{B}$ | @sec:fmr-chains |
 | $\mathcal{Z}$ | invariant σ-algebra that contains $\mathcal{Y}$ | @sec:fmr-dichotomy |
+| $\mathfrak{S}$ | set of all SZ σ-algebras | @sec:fmr-dichotomy |
 | $\lambda = \mu \times_{\mathcal{Y}} \mu$ | relatively independent joining | @sec:fmr-weak-mixing-extensions |
 | $\lVert \cdot \rVert_x$ | norm of $L^2(\mu_x)$ | @sec:fmr-compact-extensions |
 | $W(r, k)$ | van der Waerden number | @sec:fmr-compact-extensions |

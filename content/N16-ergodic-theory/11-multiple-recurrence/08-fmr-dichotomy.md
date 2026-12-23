@@ -41,7 +41,7 @@ Suppose that $X$ is not a weakly mixing extension of $\mathcal{Y}$. By @thm:fmr-
 Every step in @fig:fmr-proof has a proof in this volume or in a volume before it.
 
 ::: figure fig:fmr-proof {fig=n16-fmr-proof width=0.95}
-The proof of @thm:fmr-multiple-recurrence and @thm:fmr-szemeredi. Each box is a step of the plan in @sec:fmr-extremes, with the chapters of this volume that it uses.
+The proof of @thm:fmr-multiple-recurrence and @thm:fmr-szemeredi. The numbered boxes are the steps of the plan in @sec:fmr-extremes. The gray lines name the chapters of this volume that are used.
 :::
 
 ## Szemerédi's theorem

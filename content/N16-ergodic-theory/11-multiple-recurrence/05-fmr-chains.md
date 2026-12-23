@@ -2,7 +2,7 @@
 title: Chains of factors
 ---
 
-From here to @sec:fmr-dichotomy the system $(X, \mathcal{B}, \mu, T)$ is standard, invertible and ergodic. Each σ-algebra $\mathcal{Y} \subseteq \mathcal{B}$ contains all null sets of $\mathcal{B}$. As in @sec:edc-factors it is invariant if $T^{-1}\mathcal{Y} = \mathcal{Y}$. If a result needs less, we say so.
+From here to @sec:fmr-dichotomy the system $(X, \mathcal{B}, \mu, T)$ is standard, invertible and ergodic. Each σ-algebra $\mathcal{Y} \subseteq \mathcal{B}$ contains all null sets of $\mathcal{B}$. As in @sec:edc-factors it is invariant if $T^{-1}\mathcal{Y} = \mathcal{Y}$ modulo null sets. We also read $TC$ for a set $C$ modulo null sets. If a result needs less, we say so.
 
 ::: definition def:fmr-sz (SZ σ-algebra)
 An invariant σ-algebra $\mathcal{Y} \subseteq \mathcal{B}$ is an *SZ σ-algebra* if @eq:fmr-positive holds for each $A \in \mathcal{Y}$ with $\mu(A) > 0$ and each $k \ge 1$.

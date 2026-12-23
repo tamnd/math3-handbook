@@ -119,7 +119,7 @@ We state these theorems without proof. No proof in this volume uses them.
 Szemerédi's own proof uses combinatorics. Gowers found a proof by Fourier analysis, with an explicit bound.
 
 ::: theorem thm:fmr-gowers (Gowers, stated)
-Let $0 < \delta \le \frac12$ and $k \ge 1$, let $c = 2^{2^{k+9}}$, and let $\log_2 \log_2 N \ge \delta^{-c}$. Then each subset of $\{1, \dots, N\}$ with at least $\delta N$ elements contains a progression of $k$ terms [@gowers2001, Theorem 18.6].
+Let $0 < \delta \le \frac12$ and $k \ge 1$, let $c = 2^{2^{k+9}}$, and let $\log_2 \log_2 N \ge \delta^{-c}$. Then each subset of $\{1, \dots, N\}$ with at least $\delta N$ elements contains a progression of $k$ terms [@gowers2001, Theorem 18.2].
 :::
 
 For three terms the bound of Kelley and Meka has the same form as the one of Behrend.

@@ -17,7 +17,7 @@ $$ T^m \omega \in T^{-n}A \iff \omega_{m + n} = 1 \iff m + n \in E \iff m \in E 
 
 *The measure.* By @eq:fmr-banach-density there are intervals $I_i = [M_i, M_i + N_i)$ with $N_i \to \infty$ and $\frac{1}{N_i} \lvert E \cap I_i \rvert \to d^*(E)$. Let
 $$ \mu_i = \frac{1}{N_i} \sum_{m \in I_i} \delta_{T^m \omega} . $$
-Each $\mu_i$ is a probability measure on $X$. The space $C(X)$ is separable (@thm:rmk-cc-dense). So a subsequence of the functionals $f \mapsto \int f \, d\mu_i$ converges at each $f \in C(X)$, by @prop:wtop-sequential. We keep the notation $\mu_i$ for the subsequence. The limit is a positive functional with the value $1$ at the function $1$. By @thm:rmk-riesz it is $f \mapsto \int f \, d\mu$ for a Borel probability measure $\mu$ on $X$.
+Each $\mu_i$ is a probability measure on $X$. The space $C(X)$ is separable (@cor:sw-separable). So a subsequence of the functionals $f \mapsto \int f \, d\mu_i$ converges at each $f \in C(X)$, by @prop:wtop-sequential. We keep the notation $\mu_i$ for the subsequence. The limit is a positive functional with the value $1$ at the function $1$. By @thm:rmk-riesz it is $f \mapsto \int f \, d\mu$ for a Borel probability measure $\mu$ on $X$.
 
 *Invariance.* For $f \in C(X)$ the sums of $f(T^{m+1}\omega)$ and of $f(T^m \omega)$ over $m \in I_i$ differ in two terms. So $\int f \circ T \, d\mu_i - \int f \, d\mu_i$ is at most $\frac{2}{N_i} \max \lvert f \rvert$ in absolute value. Hence $\int f \circ T \, d\mu = \int f \, d\mu$ for each $f \in C(X)$, and $T$ keeps $\mu$ by the uniqueness in @thm:rmk-riesz. So $(X, \mathcal{B}, \mu, T)$ is a standard invertible system.
 

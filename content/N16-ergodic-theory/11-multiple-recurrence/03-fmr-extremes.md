@@ -27,7 +27,7 @@ Let $T$ be weakly mixing. Then @eq:wmx-szemeredi says that the means in @eq:fmr-
 
 ## The compact case
 
-At the other end are functions whose orbit almost returns to its start. Then all the sets $T^{-jn}A$ are near $A$ for one good time $n$. We compare products with the following bound, here and in three later proofs.
+At the other end are functions whose orbit almost returns to its start. Then all the sets $T^{-jn}A$ are near $A$ for one good time $n$. We compare products with the following bound, here and in the proof of @thm:fmr-weak-mixing-extension.
 
 ::: lemma lem:fmr-telescope (Products of near functions)
 Let $\rho$ be a probability measure, and let $f_1, \dots, f_k, g_1, \dots, g_k$ be measurable functions with $\lvert f_j \rvert \le 1$ and $\lvert g_j \rvert \le 1$. Then in the norm of $L^2(\rho)$

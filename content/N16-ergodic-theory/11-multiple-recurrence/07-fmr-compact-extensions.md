@@ -57,7 +57,7 @@ Let $(X, \mathcal{B}, \mu, T)$ be standard, invertible and ergodic. Let $\mathca
 :::
 
 ::: proof
-Let $A \in \mathcal{Z}$ with $\mu(A) > 0$, and let $k \ge 2$. The means in @eq:fmr-positive do not grow if we take a smaller set. So by @lem:fmr-smaller-set we may suppose that $1_A$ is conditionally almost periodic.
+Let $A \in \mathcal{Z}$ with $\mu(A) > 0$, and let $k \ge 2$. For $k = 1$ there is nothing to prove. The means in @eq:fmr-positive do not grow if we take a smaller set. So by @lem:fmr-smaller-set we may suppose that $1_A$ is conditionally almost periodic.
 
 *The choices.* Let $\delta = \mu(A)$, and choose $\varepsilon > 0$ with $16(k-1)\varepsilon^2 \le \delta$. Let $g_1, \dots, g_r$ be a net for $1_A$ with the error $\varepsilon$. Let $K = W(r, k)$ be the number of van der Waerden (@cor:prc-vdw-finite): for each coloring of $\{0, 1, \dots, K - 1\}$ with $r$ colors there are $a \ge 0$ and $d \ge 1$ such that $a, a + d, \dots, a + (k-1)d$ are less than $K$ and have one color. Let $B = \{ \mathbb{E}[1_A \mid \mathcal{Y}] > \frac\delta2 \}$. This is a set of $\mathcal{Y}$. Since $\delta = \int \mathbb{E}[1_A \mid \mathcal{Y}] \, d\mu \le \mu(B) + \frac\delta2$, we have $\mu(B) > 0$.
 
@@ -66,7 +66,7 @@ $$ \mu_x\big( T^{-an}A \mathbin{\triangle} T^{-(a+sd)n}A \big) = \lVert U^{an} 1
 We take away from $T^{-an}A$ the points that are not in one of the other $k - 1$ sets. This gives
 $$ \mu_x\Big( \bigcap_{s<k} T^{-(a+sd)n}A \Big) \ge \frac\delta2 - 4(k-1)\varepsilon^2 \ge \frac\delta4 . $$ {#eq:fmr-one-fiber}
 
-*All fibers.* The pair $(a, d)$ depends on $x$. So we take the sum over all pairs with $a \ge 0$, $d \ge 1$ and $a + (k-1)d < K$. For almost every $x \in V_n$ the sum of the left sides of @eq:fmr-one-fiber is at least $\frac\delta4$. We integrate over $x$. Let $p(m) = \mu(A \cap T^{-m}A \cap \dots \cap T^{-(k-1)m}A)$. Since $T^{an}$ keeps $\mu$, the integral of the term of $(a, d)$ is $p(dn)$. There are at most $K$ numbers $a$ for each $d$, so
+*All fibers.* The pair $(a, d)$ depends on $x$. So we take the sum over all pairs with $a \ge 0$, $d \ge 1$ and $a + (k-1)d < K$. For almost every $x \in V_n$ the sum of the left sides of @eq:fmr-one-fiber is at least $\frac\delta4$. We integrate over $V_n$. Let $p(m) = \mu(A \cap T^{-m}A \cap \dots \cap T^{-(k-1)m}A)$. Since $T^{an}$ keeps $\mu$, the integral of the term of $(a, d)$ is at most $p(dn)$. There are at most $K$ numbers $a$ for each $d$, so
 $$ K \sum_{d=1}^{K-1} p(dn) \ge \frac\delta4 \, \mu(V_n) . $$ {#eq:fmr-all-fibers}
 
 *The means.* Add this for $n = 1, \dots, N$. Each integer $m \le KN$ has the form $dn$ for at most $K$ pairs $(d, n)$ with $d < K$. So
