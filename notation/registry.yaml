@@ -12868,9 +12868,12 @@ symbols:
     volume: N12
   # T5 Local Fields, Chapter 9
   - latex: 'w_n'
-    meaning: the n-th Witt polynomial, and the n-th ghost component of a Witt vector
-    concept: witt-polynomial
-    volume: T5
+    meaning: 'the length of the levels of tower n of Chacon''s map'
+    concept: chacon-map
+    volume: N16
+    local:
+      - scope: T5/09-witt-vectors
+        meaning: the n-th Witt polynomial, and the n-th ghost component of a Witt vector
   - latex: '\wp'
     meaning: the map y -> F(y) - y on Witt vectors over a ring of characteristic p; for the length 1 it is y -> y^p - y
     volume: T5
