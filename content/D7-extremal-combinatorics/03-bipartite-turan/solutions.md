@@ -175,7 +175,7 @@ For part 1, write the condition for each of the nine rectangles as $M_{ij} + M_{
 
 ```lean
 import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Matrix.Notation
+import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.NormNum
 
 /-- A matrix of zeros and ones with 3 rows and 3 columns and without a rectangle has at most 6 ones. -/
