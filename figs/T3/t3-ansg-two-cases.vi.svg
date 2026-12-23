@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.56pt" height="212.04pt" viewBox="0 0 358.56 212.04">
 <!-- figure t3-ansg-two-cases from figs/T3/t3-ansg-two-cases.py, function two_cases; fig:ansg-two-cases -->
-<metadata id="m3-figure">{"name": "t3-ansg-two-cases", "source": "figs/T3/t3-ansg-two-cases.py", "function": "two_cases", "labels": ["fig:ansg-two-cases"], "sha256": "0ae690a3071e656eb8b2aa0ca3d1c28ba4a09057bd9ff2a2671f30677cff2c9a", "alt": "A tree of boxes. The top box asks whether some real L-function has a zero between one minus delta and 1. The left branch, no, leads to a lower bound for all characters, and then to a constant that depends only on delta. The right branch, yes, leads to a fixed character with a modulus and a zero, then to a constant that contains both. Its box has a dashed edge, since the two numbers are not known."}</metadata>
+<metadata id="m3-figure">{"name": "t3-ansg-two-cases", "source": "figs/T3/t3-ansg-two-cases.py", "function": "two_cases", "labels": ["fig:ansg-two-cases"], "sha256": "0ae690a3071e656eb8b2aa0ca3d1c28ba4a09057bd9ff2a2671f30677cff2c9a", "alt": "Một cây gồm các ô. Ô trên cùng hỏi có hàm L thực nào có một không điểm giữa 1 trừ delta và 1 hay không. Nhánh trái, “không”, dẫn đến một cận dưới cho mọi đặc trưng, rồi đến một hằng số chỉ phụ thuộc vào delta. Nhánh phải, “có”, dẫn đến một đặc trưng cố định cùng với một môđun và một không điểm, rồi đến một hằng số chứa cả hai số này. Ô của hằng số đó có viền nét đứt, vì người ta không biết hai số này."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

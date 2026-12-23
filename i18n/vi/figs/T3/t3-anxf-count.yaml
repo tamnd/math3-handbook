@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anxf-count.py in Vietnamese.
+alt:
+  t3-anxf-count: "Một đường bậc thang theo T từ 0 đến 100. Đường bậc thang bằng 0 cho đến T = 14, rồi tăng thêm 1 tại mỗi chỗ trong số 29 chỗ, và lên đến độ cao 29. Một đường cong trơn nét đứt đi qua khoảng giữa các bậc."

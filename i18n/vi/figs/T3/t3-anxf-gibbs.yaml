@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anxf-gibbs.py in Vietnamese.
+alt:
+  t3-anxf-gibbs: "Một đường mảnh có một bước nhảy tại x = 23, từ 19.3 lên 22.4. Ba đường cong cắt đường mảnh này ở gần điểm giữa của bước nhảy, được đánh dấu bằng một chấm. Đường cong chấm chấm thoải nhất, và đường cong nét liền dốc nhất. Mỗi đường cong lên cao hơn mức trên ở sau bước nhảy và xuống thấp hơn mức dưới ở trước bước nhảy, rồi dao động quanh mức ở phía đó."

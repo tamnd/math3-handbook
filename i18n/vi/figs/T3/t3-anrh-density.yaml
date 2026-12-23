@@ -4,3 +4,5 @@
 '$\text{Ingham}$': '$\text{Ingham}$'
 '$\text{Huxley}$': '$\text{Huxley}$'
 '$\text{Guth, Maynard}$': '$\text{Guth, Maynard}$'
+alt:
+  t3-anrh-density: "Các số mũ của T với sigma giữa một phần hai và 1, tất cả đều giảm về 0 tại sigma = 1. Đường cong của Carlson là đường cao nhất, trừ một đoạn ngắn ở gần sigma = 0.6, nơi đường cong của Guth và Maynard bắt đầu ở vị trí cao hơn. Đường cong của Ingham được vẽ đến 0.75, và đường cong của Huxley được vẽ từ đó trở đi. Hai đường cong này tạo thành một góc. Đường cong nét liền của Guth và Maynard đi qua phía dưới góc này, giữa 0.7 và 0.8. Đường thẳng chấm chấm của giả thuyết mật độ nằm dưới các đường cong đó cho đến 0.83."

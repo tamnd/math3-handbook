@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anpr-bias.py in Vietnamese.
+alt:
+  t3-anpr-bias: "Một đường cong lởm chởm trên một trục lôgarit với x từ 10 đến một triệu. Đường cong lên xuống quanh đường nét đứt ở độ cao 1, nằm giữa -0.1 và 2.4 khi x lớn hơn 100, và không có xu hướng tăng hay giảm. Đường cong chỉ xuống dưới trục hoành trong những khoảng ngắn."
