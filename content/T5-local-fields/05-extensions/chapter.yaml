@@ -1,0 +1,5 @@
+title: Extensions of local fields
+budget: 39
+concepts: [ramification-index-fields, residue-degree-fields, defect-of-extension, newton-polygon, krasner-lemma, p-adic-complex-numbers]
+figures: [t5-lext-opening, t5-lext-norms, t5-lext-ef, t5-lext-defect, t5-lext-newton-polygon, t5-lext-slopes, t5-lext-krasner, t5-lext-several, t5-lext-complex]
+sources: [neukirch1999, serre1979, cassels1986, koblitz1984, robert2000, dumas1906, kurschak1913, ostrowski1913, ore1928, ostrowski1935, krasner1946, guardia2012, mathlib2026]

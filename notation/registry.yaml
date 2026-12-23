@@ -142,6 +142,8 @@ symbols:
     concept: vector-length
     volume: A1
     local:
+      - scope: T5/05-extensions
+        meaning: a norm on a vector space over a valued field
       - scope: A1/13-svd
         meaning: the spectral norm of a matrix, its largest singular value
       - scope: N2
@@ -1616,6 +1618,8 @@ symbols:
     concept: function
     volume: F1
     local:
+      - scope: T5/05-extensions
+        meaning: the residue degree of an extension of valued fields, the degree of the residue fields, as f(L/K)
       - scope: C3/03-lu-cholesky
         meaning: the bound of Wilkinson for the growth factor of complete pivoting, as f(n)
       - scope: C5/08-mixture-models
@@ -1710,6 +1714,9 @@ symbols:
     meaning: a divides b
     concept: divides
     volume: F1
+    local:
+      - scope: T5/05-extensions
+        meaning: the place w of L extends the place v of K, as w | v
   - latex: '. \nmid .'
     meaning: a does not divide b
     concept: divides
@@ -4915,6 +4922,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: T5/05-extensions
+        meaning: the ramification index of an extension of valued fields, the index of the value group of K in that of L, as e(L/K)
       - meaning: the chosen leader of the coset with the syndrome s, as e(s)
         scope: D5/02-linear-codes
       - scope: A7/09-hilbert-samuel
@@ -6191,6 +6200,8 @@ symbols:
     concept: hyperbolic-line
     volume: G2
     local:
+      - scope: T5/05-extensions
+        meaning: the completion of a field L at the place w, as L_w
       - scope: G4/12-lie-groups
         meaning: the left translation h \mapsto gh of a Lie group, as L_g
       - scope: F5/12-kolmogorov-complexity
@@ -12844,3 +12855,11 @@ symbols:
   - latex: 'J_N'
     meaning: the N x N Jacobi matrix of N steps of the Lanczos process
     volume: N12
+  # T5 Local Fields, Chapter 5
+  - latex: 'D_w'
+    meaning: the decomposition group of the place w in a Galois extension, the stabilizer of w
+    volume: T5
+  - latex: '\mathbb{C}_p'
+    meaning: the p-adic complex numbers, the completion of an algebraic closure of Q_p
+    concept: p-adic-complex-numbers
+    volume: T5
