@@ -1,0 +1,12 @@
+key: weingarten1978
+type: article
+authors: [Don Weingarten]
+title: Asymptotic behavior of group integrals in the limit of infinite rank
+journal: Journal of Mathematical Physics
+volume: 19
+number: 5
+year: 1978
+pages: 999-1001
+doi: 10.1063/1.523807
+open: false
+note: Shows that integrals of products of matrix elements over SO(N), SU(N) and Sp(N) approach the moments of independent Gaussian variables as N grows. The application is to lattice gauge theory.

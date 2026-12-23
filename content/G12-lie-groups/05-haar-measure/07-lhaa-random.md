@@ -2,7 +2,7 @@
 title: Random matrices
 ---
 
-How do we choose a random element of $O(n)$ with the law $\mu_{O(n)}$? We cannot choose the $n^2$ entries one after the other without care, because they depend on each other. But we can start with a matrix that has no conditions.
+How do we choose a random element of $O(n)$ with the law $\mu_{O(n)}$? The $n^2$ entries depend on each other. But we can start with a matrix that has no conditions.
 
 A standard normal number has the density $\frac{1}{\sqrt{2\pi}}e^{-x^2/2}$ on $\mathbb{R}$. Let $M$ be a random real $n \times n$ matrix whose entries are independent standard normal numbers. The product of the densities is
 $$ (2\pi)^{-n^2/2} \, e^{-|M|^2/2} , \qquad |M|^2 = \sum_{i,j} m_{ij}^2 . $$ {#eq:lhaa-normal}
@@ -34,10 +34,10 @@ $$ \int_{O(n)} g_{11}^2 \, dg = \frac1n , \qquad \int_{O(n)} g_{11}^4 \, dg = \f
 For $n = 3, 4, 5$ the second number is $\frac15$, $\frac18$, $\frac{3}{35}$. If $n \ge 2$, the first column of a random element of $SO(n)$ is uniform too, with the same moments.
 :::
 
-@fig:lhaa-random shows the group $SO(3)$ again, with the two laws of Section 5.1.
+@fig:lhaa-random shows the two laws of Section 5.1 again.
 
 ::: figure fig:lhaa-random {fig=g12-lhaa-random width=1.0}
-500 random rotations as vectors $\theta\mathbf{n}$ in the ball of radius $\pi$, seen from one side. (a) With a uniform axis and a uniform angle the points crowd at the center. (b) With Haar measure they do not. The density of the points falls from the center to the boundary only as in @fig:lhaa-exp.
+500 random rotations as vectors $\theta\mathbf{n}$ in the ball of radius $\pi$, seen from one side. (a) With a uniform axis and a uniform angle the points crowd at the center. (b) With Haar measure they do not. Their density in the ball is that of @fig:lhaa-exp.
 :::
 
 ::: check chk:lhaa-random

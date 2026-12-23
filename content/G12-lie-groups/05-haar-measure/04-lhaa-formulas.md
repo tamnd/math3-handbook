@@ -4,7 +4,7 @@ title: Formulas in coordinates
 
 Let $\Phi \colon V \to G$ be a diffeomorphism from an open set $V \subseteq \mathbb{R}^n$ onto an open set of $G$. The [left velocity]{.idx} of the $i$-th coordinate curve is $\Phi^{-1}\partial_i\Phi = d(L_{\Phi^{-1}})\partial_i\Phi \in \mathfrak{g}$. For a matrix group it is a product of matrices. Let $\omega$ be a left-invariant $n$-form whose value on a fixed basis of $\mathfrak{g}$ is $1$. Then $\omega(\partial_1\Phi, \dots, \partial_n\Phi) = \det(\Phi^{-1}\partial_1\Phi, \dots, \Phi^{-1}\partial_n\Phi)$ in this basis. So by @lem:lhaa-density
 $$ \int_{\Phi(V)} f \, d|\omega| = \int_V f(\Phi(t)) \, \big| \det(\Phi^{-1}\partial_1\Phi, \dots, \Phi^{-1}\partial_n\Phi) \big| \, dt . $$ {#eq:lhaa-velocities}
-This finds the left Haar measure in all coordinates. Sometimes no computation is necessary.
+Sometimes no computation is necessary.
 
 ::: example ex:lhaa-three-groups (Three groups without a computation)
 **Invertible matrices.** On $GL(n, \mathbb{R})$ the measure $|\det x|^{-n} \, dx$ is a left and a right Haar measure (@prop:rmk-haar-examples). The group is open in $\mathbb{R}^{n^2}$, and the map $x \mapsto gx$ acts on each of the $n$ columns by $g$. So its determinant is $(\det g)^n$, and the rows give the same for $x \mapsto xg$.
@@ -19,7 +19,7 @@ Write rotations as $\Phi(\alpha, \beta, \gamma) = R_z(\alpha)R_y(\beta)R_z(\gamm
 
 The map $\Phi$ is injective here. It misses only the products with $\beta \in \{0, \pi\}$ or $\alpha = 0$ or $\gamma = 0$, which are images of surfaces and curves and have measure zero. The integral of $\sin\beta$ is $2\pi \cdot 2 \cdot 2\pi = 8\pi^2$. Hence
 $$ d\mu_{SO(3)} = \frac{\sin\beta}{8\pi^2} \, d\alpha \, d\beta \, d\gamma . $$ {#eq:lhaa-euler}
-So $\alpha$ and $\gamma$ are uniform, but $\beta$ is not. The number $\cos\beta$ is uniform on $[-1, 1]$ (@fig:lhaa-euler).
+So $\alpha$, $\gamma$ and $\cos\beta$ are uniform, but $\beta$ is not (@fig:lhaa-euler).
 :::
 
 ::: figure fig:lhaa-euler {fig=g12-lhaa-euler width=1.0}
@@ -28,7 +28,7 @@ Haar measure of $SO(3)$ in Euler angles. (a) The density $\frac12\sin\beta$ of t
 
 ## Coordinates of the first kind
 
-The exponential map gives coordinates on every Lie group. Choose a basis of $\mathfrak{g}$, let $dX$ be Lebesgue measure in its coordinates, and let $\omega$ be the left-invariant $n$-form with the value $1$ on this basis.
+Choose a basis of $\mathfrak{g}$, let $dX$ be Lebesgue measure in its coordinates, and let $\omega$ be the left-invariant $n$-form with the value $1$ on this basis.
 
 ::: proposition prop:lhaa-exp-density (Haar measure in coordinates of the first kind)
 Let $V \subseteq \mathfrak{g}$ be an open set on which $\exp$ is injective, such that no eigenvalue of $\operatorname{ad} X$ for $X \in V$ is $2\pi ik$ with an integer $k \ne 0$. Then $\exp$ is a diffeomorphism from $V$ onto an open set, and for each Borel function $f \ge 0$
@@ -43,7 +43,7 @@ By @cor:gexp-regular $\exp$ is a local diffeomorphism at each point of $V$, and 
 By part 2 of @prop:lhaa-modular the right Haar measure has the density $\Delta_G(\exp X)^{-1}j(X)$. This is $|\det e^{\operatorname{ad} X}| \, j(X)$, and $e^z\beta(z) = \beta(-z)$, so it is $j(-X)$. For a connected unimodular group the sum of the $\lambda$ is $\operatorname{tr}\operatorname{ad} X = 0$, because $1 = \det\operatorname{Ad}(\exp tX) = e^{t\operatorname{tr}\operatorname{ad} X}$ for all $t$. So we can multiply the product by $\prod_\lambda e^{\lambda/2} = 1$.
 :::
 
-The formula holds only where $\exp$ is injective. The image $\exp V$ can miss a set of positive measure. In $SL(2, \mathbb{R})$ the map $\exp$ is not onto. If $\mathfrak{g}$ is nilpotent, all $\lambda$ are $0$ and $j = 1$. This agrees with the Heisenberg group.
+The image $\exp V$ can miss a set of positive measure, as in $SL(2, \mathbb{R})$. If $\mathfrak{g}$ is nilpotent, all $\lambda$ are $0$ and $j = 1$. This agrees with the Heisenberg group.
 
 ::: example ex:lhaa-so3-exp (The ball of rotation vectors)
 A vector $X = \theta\mathbf{n} \in \mathbb{R}^3 = \mathfrak{so}(3)$ gives the rotation $\exp X = R(\mathbf{n}, \theta)$. Let $V$ be the ball $\theta < \pi$. There $\exp$ is injective, and $\operatorname{ad} X$ is the map $\mathbf{y} \mapsto X \times \mathbf{y}$ with the eigenvalues $0$ and $\pm i\theta$. So

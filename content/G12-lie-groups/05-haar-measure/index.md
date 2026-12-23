@@ -8,9 +8,9 @@ A computer program must turn a ball in a random way, so that no position is pref
 The density of the angle $\theta$ of a random rotation, for two laws. The dashed line is the law with a uniform angle, with the mean $90^\circ$. The solid curve $(1 - \cos\theta)/\pi$ is the only law that prefers no rotation, and its mean is $126.48^\circ$.
 :::
 
-The fair choice is a measure on the group $SO(3)$ that does not change if we multiply by a fixed rotation. Each Lie group has such a measure, and it is unique up to a factor. With it we can take averages over a compact group. This is the tool for the next chapters: an average turns any scalar product into one that the group preserves, and any function into one that is constant on orbits.
+The fair choice is a measure on the group $SO(3)$ that does not change if we multiply by a fixed rotation. Each Lie group has such a measure, and it is unique up to a factor. With it we can take averages over a compact group. An average turns any scalar product into one that the group preserves. This is the tool for the next chapters.
 
-Section 5.1 studies the random rotation. Section 5.2 constructs the invariant measure from a differential form and proves that it is unique. Multiplication from the left and from the right can give two different measures, and Section 5.3 compares them by the modular function. Section 5.4 has formulas in coordinates. Section 5.5 carries the measure to the quotient $G/H$. Section 5.6 takes averages over a compact group, and it finds the Lie algebras of the compact groups. Section 5.7 makes random orthogonal matrices from normal numbers, and Section 5.8 computes.
+Sections 5.1 and 5.2 construct the invariant measure and prove that it is unique. Section 5.3 compares multiplication from the left and from the right, Section 5.4 has formulas in coordinates, and Section 5.5 carries the measure to $G/H$. Section 5.6 takes averages over a compact group. Sections 5.7 and 5.8 make random orthogonal matrices.
 
 ## Goals
 
@@ -18,10 +18,10 @@ After this chapter you can:
 
 - write down the left and the right Haar measure of a Lie group in coordinates;
 - compute the modular function, and decide if a group is unimodular;
-- decide if a quotient $G/H$ has an invariant measure, and integrate over $G$ in two steps;
-- make a scalar product invariant under a compact group, and split a representation;
+- decide if $G/H$ has an invariant measure, and integrate over $G$ in two steps;
+- make a scalar product invariant under a compact group;
 - decide if a Lie algebra belongs to a compact group;
-- generate a random orthogonal matrix with the invariant law, and test the program.
+- generate a random orthogonal matrix, and test the program.
 
 ## Prerequisites
 

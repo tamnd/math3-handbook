@@ -2,7 +2,7 @@
 title: Left Haar measure
 ---
 
-In this chapter $G$ is a Lie group of dimension $n$ with the Lie algebra $\mathfrak{g}$. It has a countable base, as each manifold in G4, but it may have infinitely many components. Each open set of $G$ is a countable union of compact sets. So a Borel measure on $G$ that is finite on compact sets is a [[radon-measure|Radon measure]] by @thm:rmk-regular, and it is σ-finite. We can use Fubini's theorem for such measures.
+In this chapter $G$ is a Lie group of dimension $n$ with the Lie algebra $\mathfrak{g}$. It has a countable base, as each manifold in G4, but it may have infinitely many components. Each open set of $G$ is a countable union of compact sets. So a Borel measure on $G$ that is finite on compact sets is a [[radon-measure|Radon measure]] by @thm:rmk-regular, and it is σ-finite, as Fubini's theorem needs.
 
 For $g \in G$ and $A \subseteq G$ let $gA = \{ ga : a \in A \}$ and $Ag = \{ ag : a \in A \}$.
 
@@ -41,8 +41,6 @@ It is a Radon measure, and each nonempty open set has a positive measure.
 2\. Both sides are measures in $A$. So it is enough to take $A$ in a chart $(U, x)$ such that $F(U)$ lies in a chart $(V, y)$, with $\omega = h \, dx^1 \wedge \cdots$ and $\omega = k \, dy^1 \wedge \cdots$. Let $\varphi = y \circ F \circ x^{-1}$. Then $F^*\omega = u\omega$ says that $(k \circ F \circ x^{-1})\det D\varphi = (uh) \circ x^{-1}$. The change of variables $\varphi$ gives the claim.
 :::
 
-If $M$ is oriented and $\omega$ is a positive volume form, then $\int_M f \, d|\omega| = \int_M f\omega$ for continuous $f$ with compact support (@def:stk-integral).
-
 ## Existence and uniqueness
 
 ::: theorem thm:lhaa-haar (Haar measure of a Lie group)
@@ -58,20 +56,16 @@ Let $G$ be a Lie group of dimension $n$.
 
 3\. Let $\mu$ be a left Haar measure and $U$ a nonempty open set with $\mu(U) = 0$. Finitely many translates $gU$ cover a given compact set, so each compact set has the measure $0$. As $G$ is a countable union of compact sets, $\mu = 0$, a contradiction. If $G$ is compact, then $\mu(G) < \infty$. If not, take a compact neighborhood $U$ of $e$ and choose $g_1, g_2, \dots$ such that $g_{k+1}$ is not in the compact set $\bigcup_{i \le k} g_iUU^{-1}$. Then the sets $g_iU$ are disjoint, and they have the same positive measure. So $\mu(G) = \infty$.
 
-2\. *Plan.* We write the integral of $f$ by $\mu$ as a product of an integral of a fixed function by $\mu$ and a number that contains only $\nu$. Let $f$ and $\varphi$ be continuous functions on $G$ with compact support and values in $[0, \infty)$, and let $\varphi \ne 0$. Let
-$$ D(x) = \int_G \varphi(yx) \, d\nu(y) . $$
-The function $y \mapsto \varphi(yx)$ is continuous with compact support and is positive on a nonempty open set. So $0 < D(x) < \infty$ by part 3. By @thm:fub-tonelli $D$ is a Borel function. The function $h(x, y) = f(x)\varphi(yx)/D(x)$ is a Borel function on $G \times G$ with values in $[0, \infty)$, and
-$$ \int_G\!\int_G h(x, y) \, d\nu(y) \, d\mu(x) = \int_G f(x) \, d\mu(x) . $$
-Now we change the left side in four steps. Exchange the integrals by @thm:fub-tonelli. Replace $x$ by $y^{-1}x$ in the integral by $\mu$. Exchange again. Replace $y$ by $xy$ in the integral by $\nu$. The left side becomes
+2\. *Plan.* We write the integral of $f$ by $\mu$ as a product of an integral of a fixed function by $\mu$ and a number that contains only $\nu$. Let $f$ and $\varphi$ be continuous functions on $G$ with compact support and values in $[0, \infty)$, and let $\varphi \ne 0$. Let $D(x) = \int_G \varphi(yx) \, d\nu(y)$. The function $y \mapsto \varphi(yx)$ is continuous with compact support and is positive on a nonempty open set. So $0 < D(x) < \infty$ by part 3. By @thm:fub-tonelli $D$ is a Borel function. The function $h(x, y) = f(x)\varphi(yx)/D(x)$ is a Borel function on $G \times G$ with values in $[0, \infty)$, and $\int_G\int_G h(x, y) \, d\nu(y) \, d\mu(x) = \int_G f(x) \, d\mu(x)$. Now we change the left side in four steps. Exchange the integrals by @thm:fub-tonelli. Replace $x$ by $y^{-1}x$ in the integral by $\mu$. Exchange again. Replace $y$ by $xy$ in the integral by $\nu$. The left side becomes
 $$ \int_G\!\int_G h\big( (xy)^{-1}x, \, xy \big) \, d\nu(y) \, d\mu(x) = \int_G\!\int_G h(y^{-1}, xy) \, d\nu(y) \, d\mu(x) . $$
 Here $h(y^{-1}, xy) = f(y^{-1})\varphi(x)/D(y^{-1})$. We get
 $$ \int_G f \, d\mu = \int_G \varphi \, d\mu \cdot \int_G \frac{f(y^{-1})}{D(y^{-1})} \, d\nu(y) . $$ {#eq:lhaa-ratio}
 The last factor does not contain $\mu$. The same formula holds with $\nu$ in place of $\mu$. Since $\int\varphi \, d\mu > 0$ and $\int\varphi \, d\nu > 0$, we have $\int f \, d\nu = c\int f \, d\mu$ with $c = \int\varphi \, d\nu/\int\varphi \, d\mu$ for all $f$. So $\nu = c\mu$ by the uniqueness in @thm:rmk-riesz.
 :::
 
-The proof of part 2 uses Fubini's theorem for two different measures, and the left invariance of each once. N6 states the same theorem for all locally compact groups (@thm:rmk-haar). For them the existence needs another construction, because there are no forms.
+N6 states the same theorem for all locally compact groups (@thm:rmk-haar). For them the existence needs another construction, because there are no forms.
 
-Why did no sign appear? The form is left-invariant, so the maps $L_g$ preserve the orientation that it defines. A right translation can reverse this orientation. In $O(2)$ the right translation by a reflection does it. But $|\omega|$ contains only absolute values, so such a map can only change the measure by a positive factor. Section 5.3 finds this factor.
+Why did no sign appear? The maps $L_g$ preserve $\omega$ and the orientation that it defines. A right translation can reverse this orientation, for example the one by a reflection in $O(2)$. But $|\omega|$ contains only absolute values, so such a map changes the measure by a positive factor. Section 5.3 finds this factor.
 
 From now on $\mu_G$ is a left Haar measure on $G$. If $G$ is compact, we choose the one with $\mu_G(G) = 1$. If $G$ is discrete and infinite, we take the number of the elements. In an integral over $G$ we also write $dg$ for $d\mu_G(g)$.
 

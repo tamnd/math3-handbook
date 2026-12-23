@@ -35,12 +35,10 @@ The last step is @eq:lhaa-right-translate for $g^{-1}$. The measure $\mu'(A) = \
 3\. $\Delta_G(K)$ is a compact subgroup of $(0, \infty)$. If it contained $t \ne 1$, it would contain all powers of $t$, which are not bounded or not bounded away from $0$. So it is $\{1\}$.
 :::
 
-So the inversion takes $\mu_G$ to the measure $\Delta_G^{-1}\mu_G$. In a unimodular group $\int f(x^{-1}) \, dx = \int f(x) \, dx$, and all four changes of variable $x \to gx$, $xg$, $gxg^{-1}$, $x^{-1}$ preserve the integral.
+So the inversion takes $\mu_G$ to the measure $\Delta_G^{-1}\mu_G$. In a unimodular group the changes of variable $x \to gx$, $xg$ and $x^{-1}$ all preserve the integral.
 
 ::: example ex:lhaa-axb-modular (A box and its translates)
-In the group of the maps $ax + b$ the matrix of $\operatorname{Ad}(a, b)$ has the determinant $a$ (@ex:gliea-ad-affine). So
-$$ \Delta_G(a, b) = \frac{1}{a} , \qquad \Delta_G^{-1} \cdot \frac{da \, db}{a^2} = \frac{da \, db}{a} , $$
-which agrees with @ex:lhaa-axb. Let $Q$ be the box $1 \le a \le 2$, $0 \le b \le 1$ and $g = (2, 1)$. The left translate $gQ$ is the box $2 \le a \le 4$, $1 \le b \le 3$, again with the left measure $\frac12$. The right translate $Qg$ consists of the points $(2a, a + b)$, a parallelogram with the corners $(2, 1)$, $(4, 2)$, $(4, 3)$, $(2, 2)$. Its left measure is $\int_2^4 a^{-2} \, da = \frac14$, which is $\Delta_G(2, 1) \cdot \frac12$ (@fig:lhaa-modular).
+In the group of the maps $ax + b$ the matrix of $\operatorname{Ad}(a, b)$ has the determinant $a$ (@ex:gliea-ad-affine). So $\Delta_G(a, b) = 1/a$, and $\Delta_G^{-1} \cdot \frac{da \, db}{a^2} = \frac{da \, db}{a}$, which agrees with @ex:lhaa-axb. Let $Q$ be the box $1 \le a \le 2$, $0 \le b \le 1$ and $g = (2, 1)$. The left translate $gQ$ is the box $2 \le a \le 4$, $1 \le b \le 3$, again with the left measure $\frac12$. The right translate $Qg$ consists of the points $(2a, a + b)$, a parallelogram with the corners $(2, 1)$, $(4, 2)$, $(4, 3)$, $(2, 2)$. Its left measure is $\int_2^4 a^{-2} \, da = \frac14$, which is $\Delta_G(2, 1) \cdot \frac12$ (@fig:lhaa-modular).
 :::
 
 ::: figure fig:lhaa-modular {fig=g12-lhaa-modular width=0.9}
@@ -49,7 +47,7 @@ The box $Q$ in the half-plane of the maps $ax + b$, its left translate $gQ$ and 
 
 ## Unimodular groups
 
-Commutative groups are unimodular, because left and right translations agree. There are four large classes more.
+Commutative groups are unimodular, because left and right translations agree.
 
 ::: proposition prop:lhaa-unimodular (Four classes of unimodular groups)
 A Lie group $G$ is unimodular in each of these cases:
@@ -73,7 +71,7 @@ A Lie group $G$ is unimodular in each of these cases:
 In part 2 the determinant of $\operatorname{Ad}(g)$ can be $-1$, as for a reflection $g$ in $O(4)$. Case 3 is false without the word "connected". Let $G$ be the group of the maps $x \mapsto 2^kx + b$ with $k \in \mathbb{Z}$ and $b \in \mathbb{R}$. Its Lie algebra is $\mathbb{R}$, which is commutative. The map $\operatorname{Ad}(2^k, b)$ is the multiplication by $2^k$, so $\Delta_G(2^k, b) = 2^{-k}$.
 
 ::: pitfall pit:lhaa-subgroup
-A closed subgroup of a unimodular group need not be unimodular. The matrices $\begin{pmatrix} a & b \\ 0 & 1/a \end{pmatrix}$ with $a > 0$ form a closed subgroup of the unimodular group $SL(2, \mathbb{R})$. They act by $x \mapsto a^2x + ab$, so this subgroup is isomorphic to the group of the maps $ax + b$. Also, the word "unimodular" for a matrix with determinant $\pm 1$ has another meaning. The matrices $\begin{pmatrix} a & b \\ 0 & 1/a \end{pmatrix}$ have determinant $1$.
+A closed subgroup of a unimodular group need not be unimodular. The matrices $\begin{pmatrix} a & b \\ 0 & 1/a \end{pmatrix}$ with $a > 0$ form a closed subgroup of the unimodular group $SL(2, \mathbb{R})$. They act by $x \mapsto a^2x + ab$, so this subgroup is isomorphic to the group of the maps $ax + b$. The word "unimodular" for a matrix with determinant $\pm 1$ has another meaning.
 :::
 
 ::: check chk:lhaa-modular

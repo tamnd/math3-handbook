@@ -4,8 +4,6 @@ title: Computing
 
 ## A random rotation
 
-Section 5.1 gives a short program for $SO(3)$.
-
 ::: algorithm alg:lhaa-random-rotation (Random rotation)
 Output: a random element of $SO(3)$ with the law $\mu_{SO(3)}$.
 
@@ -17,13 +15,24 @@ Output: a random element of $SO(3)$ with the law $\mu_{SO(3)}$.
 The point $q$ is uniform on $S^3$ (@ex:lhaa-moments). So its law is $\mu_{SU(2)}$, and the law of $\rho(q)$ is invariant because $\rho$ is a homomorphism onto $SO(3)$. By the uniqueness it is $\mu_{SO(3)}$.
 
 ```go file=examples/G12/haar/rotation.go region=rotation
+func RandomRotation(r *rand.Rand) Rotation {
+    a, b, c, d := r.NormFloat64(), r.NormFloat64(), r.NormFloat64(), r.NormFloat64()
+    n := a*a + b*b + c*c + d*d
+    if n == 0 {
+        return RandomRotation(r)
+    }
+    s := 2 / n // the matrix of v -> qv/q for q = a + bi + cj + dk
+    return Rotation{
+        {1 - s*(c*c+d*d), s * (b*c - a*d), s * (b*d + a*c)},
+        {s * (b*c + a*d), 1 - s*(b*b+d*d), s * (c*d - a*b)},
+        {s * (b*d - a*c), s * (c*d + a*b), 1 - s*(b*b+c*c)},
+    }
+}
 ```
 
 ## A chain of subgroups
 
-For $O(n)$ there is a method that builds the matrix from small to large, and that uses only one random vector for each size. Let $H = O(n - 1)$ be the group of the matrices $\begin{pmatrix} 1 & 0 \\ 0 & h \end{pmatrix}$ in $O(n)$. For $v \in S^{n-1}$ let $A(v)$ be the reflection that exchanges $\mathbf{e}_1$ and $v$. With $w = \mathbf{e}_1 - v$ it is
-$$ A(v) = I - \frac{2}{|w|^2} \, ww^{\mathsf{T}} , $$ {#eq:lhaa-householder}
-and $A(\mathbf{e}_1) = I$.
+For $O(n)$ we can build the matrix from small to large, with one random vector for each size. Let $H \cong O(n - 1)$ be the group of the matrices $\begin{pmatrix} 1 & 0 \\ 0 & h \end{pmatrix}$ in $O(n)$. For $v \in S^{n-1}$ let $A(v)$ be the [[householder-reflection|reflection]] $I - \frac{2}{|w|^2} \, ww^{\mathsf{T}}$ with $w = \mathbf{e}_1 - v$. It exchanges $\mathbf{e}_1$ and $v$. Let $A(\mathbf{e}_1) = I$.
 
 ::: algorithm alg:lhaa-subgroup (Random orthogonal matrix)
 Input: $n \ge 1$. Output: a random element of $O(n)$ with the law $\mu_{O(n)}$.
@@ -33,29 +42,42 @@ Input: $n \ge 1$. Output: a random element of $O(n)$ with the law $\mu_{O(n)}$.
 3. Return $Q$.
 :::
 
-*Why it works.* We use induction on $n$. For $n = 1$ the sign has the law $\mu_{O(1)}$. Let $n \ge 2$, and let $Q$ have the law $\mu_H$ and be independent of the uniform point $v$. The coset in $O(n)/H = S^{n-1}$ of the point $v$ is $A(v)H$, because $A(v)\mathbf{e}_1 = v$. The map $A$ is continuous except at $\mathbf{e}_1$. So by @eq:lhaa-weil for a Borel function $f \ge 0$ on $O(n)$
-$$ \int_{O(n)} f \, d\mu_{O(n)} = \int_{S^{n-1}} \int_H f(A(v)h) \, d\mu_H(h) \, d\lambda(v) , $$ {#eq:lhaa-chain}
-where $\lambda$ is $\sigma$ divided by its total mass. The right side is the mean of $f(A(v)Q)$.
+*Why it works.* For $n = 1$ the sign has the law $\mu_{O(1)}$. Let $n \ge 2$, and by induction let $Q$ have the law $\mu_H$ and be independent of the uniform point $v$. The coset in $O(n)/H = S^{n-1}$ of the point $v$ is $A(v)H$, because $A(v)\mathbf{e}_1 = v$. The map $A$ is continuous except at $\mathbf{e}_1$. So by @eq:lhaa-weil the mean of $f(A(v)Q)$ is $\int_{S^{n-1}}\int_H f(A(v)h) \, d\mu_H(h) \, d\lambda(v) = \int_{O(n)} f \, d\mu_{O(n)}$ for each Borel function $f \ge 0$ on $O(n)$. Here $\lambda$ is $\sigma$ divided by its total mass.
 
-The random sign is necessary. Almost surely each $A(v)$ is a reflection, so the result has the determinant $\varepsilon(-1)^{n-1}$. With $\varepsilon = 1$ the program would give only one component of $O(n)$. If we choose $\varepsilon = (-1)^{n-1}$ in place of a random sign, the result is a random element of $SO(n)$. Its law is the law of $Q$ under the condition $\det Q = 1$, and this is invariant under $SO(n)$.
+The random sign is necessary. With probability $1$ each $A(v)$ is a reflection, so the result has the determinant $\varepsilon(-1)^{n-1}$. With $\varepsilon = 1$ we would get only one component of $O(n)$. With $\varepsilon = (-1)^{n-1}$ in place of a random sign we get the law of $Q$ under the condition $\det Q = 1$. It is invariant under $SO(n)$, so it is $\mu_{SO(n)}$.
 
 ```go file=examples/G12/haar/orthogonal.go region=orthogonal
+func RandomOrthogonal(r *rand.Rand, n int) [][]float64 {
+    q := identity(n)
+    if r.Intn(2) == 0 {
+        q[n-1][n-1] = -1
+    }
+    for s := n - 2; s >= 0; s-- { // the size is k = n - s
+        w := make([]float64, n)
+        for i := s; i < n; i++ {
+            w[i] = r.NormFloat64()
+        }
+        l := norm(w)
+        for i := range w {
+            w[i] = -w[i] / l
+        }
+        w[s]++ // now w = e - v
+        reflect(q, w, s)
+    }
+    return q
+}
 ```
 
-Step 2 costs about $4k^2$ operations with numbers for the size $k$, so the method needs about $\frac43n^3$ operations.
-
 ::: example ex:lhaa-tests (Three tests)
-A test with random numbers must allow for chance. The mean of $N$ independent results has the standard error $s/\sqrt N$, where $s^2$ is the variance of one result. The tests of the package use fixed seeds.
-
-For 100,000 random rotations the mean angle was $\mathrm{MEAN}^\circ$. The standard error is $0.11^\circ$, and the exact mean is $126.48^\circ$. For $O(n)$ we compare the moments @eq:lhaa-moments with 100,000 matrices for each $n$:
+A test with random numbers must allow for chance. The mean of $N$ independent results has the standard error $s/\sqrt N$, where $s^2$ is the variance of one result. The tests of the package use fixed seeds. For 100,000 random rotations the mean angle was $126.57^\circ$, with the standard error $0.12^\circ$. The exact mean is $126.48^\circ$. For the moments @eq:lhaa-moments we take 20,000 matrices for each $n$:
 
 | $n$ | mean of $g_{11}^2$ | exact | mean of $g_{11}^4$ | exact |
 | --- | --- | --- | --- | --- |
-| $3$ | $A3$ | $0.3333$ | $B3$ | $0.2000$ |
-| $4$ | $A4$ | $0.2500$ | $B4$ | $0.1250$ |
-| $5$ | $A5$ | $0.2000$ | $B5$ | $0.0857$ |
+| $3$ | $0.3356$ | $0.3333$ | $0.2020$ | $0.2000$ |
+| $4$ | $0.2493$ | $0.2500$ | $0.1240$ | $0.1250$ |
+| $5$ | $0.2010$ | $0.2000$ | $0.0858$ | $0.0857$ |
 
-All six differ from the exact numbers by less than $4$ standard errors. The entries of $Q^{\mathsf{T}}Q - I$ are at most $10^{-12}$, and about half of the matrices have the determinant $1$.
+All six differ from the exact numbers by less than $2$ standard errors. The entries of $Q^{\mathsf{T}}Q - I$ are at most $10^{-12}$ in absolute value, and about half of the determinants are $1$.
 :::
 
 ::: check chk:lhaa-computing

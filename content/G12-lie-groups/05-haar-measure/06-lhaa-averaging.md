@@ -2,7 +2,7 @@
 title: Averages over a compact group
 ---
 
-A compact group has a Haar measure of total mass $1$, and it is invariant from both sides. So we can take the mean of a function over the group, and the group does not change the mean. For a finite group this is a finite sum divided by the number of elements.
+A compact group has a Haar measure of total mass $1$, and it is invariant from both sides. So we can take the mean of a function over the group. For a finite group this is a finite sum divided by the number of elements.
 
 Let $V$ be a real or complex vector space of finite dimension, and let $\rho \colon G \to GL(V)$ be a continuous homomorphism. By @thm:gexp-continuous-smooth it is smooth. We call it a representation of $G$ on $V$. A subspace $W$ is invariant if $\rho(g)W \subseteq W$ for all $g \in G$. The integral of a continuous function with values in $V$ is taken in each coordinate. In the complex case a scalar product is Hermitian.
 
@@ -14,8 +14,7 @@ $$ \langle \rho(g)v, \rho(g)w \rangle = \langle v, w \rangle \qquad \text{for al
 ::: proof
 Take any scalar product $(\ ,\ )$ on $V$ and put
 $$ \langle v, w \rangle = \int_G \big( \rho(x)v, \rho(x)w \big) \, dx . $$ {#eq:lhaa-average}
-The integrand is continuous on the compact set $G$. The integral is linear in the same places as $(\ ,\ )$, and for $v \ne 0$ the integrand of $\langle v, v \rangle$ is positive everywhere, so $\langle v, v \rangle > 0$. Since $\rho(x)\rho(g) = \rho(xg)$ and $\mu_G$ is right-invariant,
-$$ \langle \rho(g)v, \rho(g)w \rangle = \int_G \big( \rho(xg)v, \rho(xg)w \big) \, dx = \langle v, w \rangle . $$
+The integrand is continuous on the compact set $G$. The integral is linear in the same places as $(\ ,\ )$, and for $v \ne 0$ the integrand of $\langle v, v \rangle$ is positive everywhere, so $\langle v, v \rangle > 0$. If we replace $v, w$ by $\rho(g)v, \rho(g)w$, then $\rho(x)$ becomes $\rho(xg)$. The integral stays the same, because $\mu_G$ is right-invariant.
 :::
 
 ::: corollary cor:lhaa-complete-reducibility (Complete reducibility)
@@ -36,15 +35,13 @@ Let $K$ be a compact subgroup of $GL(n, \mathbb{R})$. Then there is an $A \in GL
 $K$ is closed, so it is a Lie group. An invariant scalar product on $\mathbb{R}^n$ has the form $\langle v, w \rangle = v^{\mathsf{T}}Sw$ with $S$ symmetric and positive definite. Write $S = A^{\mathsf{T}}A$ with $A$ invertible. Then $|Av|^2 = \langle v, v \rangle$, so for $k \in K$ we have $|AkA^{-1}v|^2 = \langle kA^{-1}v, kA^{-1}v \rangle = \langle A^{-1}v, A^{-1}v \rangle = |v|^2$. So $AkA^{-1}$ is orthogonal. The complex case is the same with $A^*$.
 :::
 
-@fig:lhaa-average shows the average for a group of three rotations. A scalar product on the plane is given by its unit ellipse $\langle v, v \rangle = 1$, and the invariant one has a circle.
+@fig:lhaa-average shows the average for a group of three rotations. We draw a scalar product by its unit ellipse $\langle v, v \rangle = 1$.
 
 ::: figure fig:lhaa-average {fig=g12-lhaa-average width=0.62}
 The unit ellipse of the scalar product $\frac14x_1y_1 + x_2y_2$ and its images under the rotations by $120^\circ$ and $240^\circ$. The mean of the three scalar products is $\frac58(x_1y_1 + x_2y_2)$. Its unit curve is the circle of radius $\sqrt{8/5} \approx 1.265$.
 :::
 
-We can average more than scalar products. For $v \in V$ let
-$$ Pv = \int_G \rho(x)v \, dx . $$ {#eq:lhaa-projection}
-Then $\rho(g)Pv = Pv$ by the left invariance, and $Pv = v$ if all $\rho(g)$ fix $v$. So $P$ is a projection of $V$ onto the subspace $V^G$ of the vectors that $G$ fixes. The trace of a projection is the dimension of its image, so
+We can average vectors too. For $v \in V$ let $Pv = \int_G \rho(x)v \, dx$. Then $\rho(g)Pv = Pv$ by the left invariance, and $Pv = v$ if all $\rho(g)$ fix $v$. So $P$ is a projection of $V$ onto the subspace $V^G$ of the vectors that $G$ fixes. The trace of a projection is the dimension of its image, so
 $$ \int_G \operatorname{tr}\rho(x) \, dx = \dim V^G . $$ {#eq:lhaa-trace}
 
 ::: example ex:lhaa-trace (The mean of the squared trace)
@@ -53,7 +50,7 @@ Let $SO(3)$ act on the real $3 \times 3$ matrices by $\rho(g)B = gBg^{-1}$. In t
 
 ## The Lie algebra of a compact group
 
-The adjoint representation of a compact group has an invariant scalar product. This gives a condition on the Lie algebra.
+The adjoint representation of a compact group has an invariant scalar product.
 
 ::: definition def:lhaa-compact-algebra (Compact Lie algebra)
 A real Lie algebra $\mathfrak{g}$ of finite dimension is a **compact Lie algebra** if it has a scalar product with
@@ -87,7 +84,7 @@ and this is $0$ only if $X$ is in the center. So $\kappa$ is negative definite o
 So $\mathfrak{u}(n)$ is compact, with the center $i\mathbb{R}I$ and $\mathfrak{s} = \mathfrak{su}(n)$. The algebra $\mathfrak{sl}(2, \mathbb{R})$ is not compact, because its Killing form has both signs.
 
 ::: pitfall pit:lhaa-compact-algebra
-A Lie group with a compact Lie algebra need not be compact. The group $\mathbb{R}$ has the same algebra as the circle. Condition 3 says only that *some* group with this algebra is compact.
+A Lie group with a compact Lie algebra need not be compact. The group $\mathbb{R}$ has the same algebra as the circle.
 :::
 
 ::: check chk:lhaa-averaging

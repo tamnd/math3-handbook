@@ -31,7 +31,7 @@ It is then unique up to a positive factor. With a suitable factor, for all $f \i
 $$ \int_G f \, d\mu_G = \int_{G/H} \Big( \int_H f(gh) \, d\mu_H(h) \Big) d\lambda(gH) . $$ {#eq:lhaa-weil}
 :::
 
-@eq:lhaa-weil is **Weil's integration formula**. It says that we can integrate over $G$ in two steps, first over the fibers $gH$ and then over the base $G/H$ (@fig:lhaa-fibres).
+@eq:lhaa-weil is **Weil's integration formula**: we integrate first over the fibers $gH$ and then over $G/H$ (@fig:lhaa-fibres).
 
 ::: proof
 *The condition is necessary.* Let $\lambda \ne 0$ be invariant. The functional $\Lambda(f) = \int f^H \, d\lambda$ on $C_c(G)$ is positive. It is not $0$ by @lem:lhaa-fiber. It does not change if $f$ is moved by a left translation. By @thm:rmk-riesz it is the integral of a Radon measure, which is a left Haar measure. So we can multiply $\lambda$ by a positive factor such that $\Lambda(f) = \int f \, d\mu_G$. This is @eq:lhaa-weil for $f \in C_c(G)$. It gives the value of $\int F \, d\lambda$ for all $F \in C_c(G/H)$, since $F = f^H$ for some $f$. So $\lambda$ is unique up to a factor.
@@ -40,9 +40,7 @@ Fix $k \in H$ and $f \in C_c(G)$ with $\int f \, d\mu_G \ne 0$, and let $f_1(g) 
 
 *The condition is sufficient.* We want to define $\int f^H \, d\lambda$ as $\int f \, d\mu_G$. For this we must show that $f^H = 0$ implies $\int f \, d\mu_G = 0$. Let $f^H = 0$ and $\varphi \in C_c(G)$. The function $\varphi(g)f(gh)$ on $G \times H$ is continuous with compact support, and the two measures are σ-finite. So we can exchange the integrals (@thm:fub-fubini):
 $$ 0 = \int_G \varphi(g)f^H(gH) \, dg = \int_H\!\int_G \varphi(g)f(gh) \, dg \, dh = \int_H \Delta_G(h)^{-1} \int_G \varphi(gh^{-1})f(g) \, dg \, dh . $$
-The last step is @eq:lhaa-right-translate. We exchange again. By the condition we can write $\Delta_H$ for $\Delta_G$, and by @eq:lhaa-inversion for $H$
-$$ \int_H \varphi(gh^{-1})\Delta_H(h)^{-1} \, dh = \int_H \varphi(gh) \, dh = \varphi^H(gH) . $$
-So $0 = \int_G f(g)\varphi^H(gH) \, dg$ for all $\varphi$. By @thm:rmk-urysohn-lch and @lem:lhaa-fiber there is a $\varphi$ with $\varphi^H = 1$ on the compact set $\pi(\operatorname{supp} f)$. Hence $\int f \, d\mu_G = 0$.
+The last step is @eq:lhaa-right-translate. We exchange again. By the condition we can write $\Delta_H$ for $\Delta_G$, and $\int_H \varphi(gh^{-1})\Delta_H(h)^{-1} \, dh = \varphi^H(gH)$ by @eq:lhaa-inversion for $H$. So $0 = \int_G f(g)\varphi^H(gH) \, dg$ for all $\varphi$. By @thm:rmk-urysohn-lch and @lem:lhaa-fiber there is a $\varphi$ with $\varphi^H = 1$ on the compact set $\pi(\operatorname{supp} f)$. Hence $\int f \, d\mu_G = 0$.
 
 So $f^H \mapsto \int f \, d\mu_G$ is a linear functional on $C_c(G/H)$. It is positive by @lem:lhaa-fiber, and $G$ preserves it. The measure $\lambda$ of @thm:rmk-riesz is invariant by the uniqueness there, and @eq:lhaa-weil holds for $f \in C_c(G)$.
 
@@ -56,7 +54,7 @@ Weil's formula for the maps $ax + b$ and the subgroup $H$ of the translations $x
 The condition holds if $H$ is compact, because then both sides are $1$ on $H$. It holds if $G$ and $H$ are unimodular.
 
 ::: example ex:lhaa-quotients (Two quotients of matrix groups)
-**A sphere.** $O(n)$ acts on $S^{n-1} = O(n)/O(n - 1)$, and the surface measure $\sigma$ is invariant. So it is the only invariant measure up to a factor. If $g$ is random in $O(n)$ with the law $\mu_{O(n)}$, then the first column $g\mathbf{e}_1$ is a uniform point on the sphere. Indeed, @eq:lhaa-weil for $f = F \circ \pi$ is $\int_{O(n)} F(g\mathbf{e}_1) \, dg = \int F \, d\lambda$.
+**A sphere.** $O(n)$ acts on $S^{n-1} = O(n)/O(n - 1)$, and the surface measure $\sigma$ is invariant. So it is the only invariant measure up to a factor. @eq:lhaa-weil for $f = F \circ \pi$ is $\int_{O(n)} F(g\mathbf{e}_1) \, dg = \int F \, d\lambda$. So if $g$ is random in $O(n)$ with the law $\mu_{O(n)}$, its first column $g\mathbf{e}_1$ is a uniform point on the sphere.
 
 **A line without a measure.** $SL(2, \mathbb{R})$ acts on the projective line, the set of the lines through $0$ in $\mathbb{R}^2$. The stabilizer $H$ of $\mathbb{R}\mathbf{e}_1$ consists of the matrices $h = \begin{pmatrix} a & b \\ 0 & 1/a \end{pmatrix}$ with $a \ne 0$. On $\mathfrak{h}$ with the basis $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$, $\begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ the map $\operatorname{Ad}(h)$ has the determinant $a^2$. So $\Delta_H(h) = a^{-2}$, but $\Delta_G = 1$ by @prop:lhaa-unimodular. There is no invariant Radon measure except $0$ on the projective line.
 :::
