@@ -70,7 +70,7 @@ The graph of @fig:esst-supersaturation has 8 vertices and 19 edges, so its densi
 :::
 
 ::: figure fig:esst-supersaturation {fig=d7-esst-supersaturation width=1}
-Rich sets of 4 vertices. (a) A graph with 8 vertices and 19 edges: $K_{4,4}$ with the edges $12$, $23$ and $56$. (b) One dot for each of the 70 sets of 4 vertices, in the column of its number of edges. The mean is $57/14 \approx 4.07$. The 20 sets with 5 or 6 edges are marked, and each of them contains a triangle.
+Rich sets of 4 vertices. (a) A graph with 8 vertices and 19 edges: $K_{4,4}$ with the parts $\{1, 2, 3, 4\}$ and $\{5, 6, 7, 8\}$, and the edges $12$, $23$ and $56$. (b) One dot for each of the 70 sets of 4 vertices, in the column of its number of edges. The mean is $57/14 \approx 4.07$. The 20 sets with 5 or 6 edges are marked, and each of them contains a triangle.
 :::
 
 The number $\delta$ of the proof is small. For the triangle, @prop:tur-triangle-count is much better, and @exr:esst-delta-triangle compares the two. What we need later is only that $\delta$ is positive.
