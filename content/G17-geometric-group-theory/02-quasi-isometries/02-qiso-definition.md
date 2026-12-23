@@ -74,7 +74,7 @@ $T_3$ has a perfect matching. If each of its edges shrinks to a point, then $T_3
 :::
 
 ::: proof
-Fix a vertex $o$. We choose edges in steps $n = 0, 1, 2, \dots$ such that after step $n$ the chosen edges have no common ends, each vertex with a distance of at most $n$ from $o$ is an end of one of them, and each chosen edge has such a vertex. In step $0$ choose one edge at $o$. In step $n \geq 1$ take each vertex $v$ at the distance $n$ that has no chosen edge yet, and choose an edge from $v$ to one of its two neighbours at the distance $n + 1$. Different $v$ have different neighbours there. All chosen edges together are a perfect matching.
+Fix a vertex $o$. We choose edges in steps $n = 0, 1, 2, \dots$ such that the chosen edges have no common ends. After step $n$ each vertex with a distance of at most $n$ from $o$ is an end of a chosen edge, and each chosen edge has such a vertex. In step $0$ choose one edge at $o$. In step $n \geq 1$ take each vertex $v$ at the distance $n$ that has no chosen edge yet, and choose an edge from $v$ to one of its two neighbours at the distance $n + 1$. Different $v$ have different neighbours there. All chosen edges together are a perfect matching.
 
 Let $Q$ be the graph that is left when the matching edges shrink. Its vertices are the matching edges, and its edges are the other edges of $T_3$. Each end of a matching edge has two other edges, so the valence in $Q$ is $3 + 3 - 2 = 4$. Since $T_3$ is connected, $Q$ is connected.
 
