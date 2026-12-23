@@ -16,10 +16,10 @@ So if $d \ge \frac{16}{3} \delta^{-2} \log n$, then $\lVert A - \mathbb{E} A \rV
 For $i < j$ let $B_{ij} = e_i e_j^{\mathsf T} + e_j e_i^{\mathsf T}$, and let $a_{ij}$ be the entries of $A$. The matrices $X_{ij} = (a_{ij} - p_{ij}) B_{ij}$ are independent with mean $0$, their sum is $A - \mathbb{E} A$, and $\lVert X_{ij} \rVert \le 1$. Since $B_{ij}^2 = e_i e_i^{\mathsf T} + e_j e_j^{\mathsf T}$, the matrix $\sum_{i<j} \mathbb{E} X_{ij}^2$ is diagonal with the entries $\sum_j p_{ij} (1 - p_{ij}) \le d$. So $\sigma^2 \le d$. For $\sigma = 0$ we have $A = \mathbb{E} A$ almost surely. Otherwise @thm:mci-bernstein with $t = \delta d$ has the exponent $-\frac{\delta^2 d}{2(1 + \delta/3)} \le -\frac38 \delta^2 d$.
 :::
 
-Some lower bound on $d$ is needed. By @prop:sgv-degrees, for a fixed $d$ and each integer $k$ some vertex $i$ of $G(n, p)$ has the degree $k$ with a probability that tends to $1$. Then $\lVert A \rVert \ge \lvert A e_i \rvert = \sqrt k$, although $\lVert \mathbb{E} A \rVert = d$. In the simulation of @fig:mci-graph the bound is between $2$ and $2.4$ times the mean.
+Some lower bound on $d$ is needed. By @prop:sgv-degrees, for a fixed $d$ and each integer $k$ some vertex $i$ of $G(n, p)$ has the degree $k$ with a probability that tends to $1$. Then $\lVert A \rVert \ge \lvert A e_i \rvert = \sqrt k$, although $\lVert \mathbb{E} A \rVert = d$. So $\lVert A - \mathbb{E} A \rVert \ge \sqrt k - d$, which is larger than $\delta d$ for a large $k$. In the simulation of @fig:mci-graph the bound is between $2$ and $2.4$ times the mean.
 
 ::: figure fig:mci-graph {fig=p8-mci-graph width=0.85}
-The mean of $\lVert A - \mathbb{E} A \rVert / d$ for $20$ random graphs $G(400, p)$ each, against the expected degree $d$ on a logarithmic axis: the dots. The solid line is $2/\sqrt d$. The dashed line is the bound @eq:mci-expectation with $\sigma^2 = d$ and $M = 1$, divided by $d$.
+The mean of $\lVert A - \mathbb{E} A \rVert / d$ for $20$ random graphs $G(400, p)$ each, against the expected degree $d$ on a logarithmic axis: the dots. The solid line is $2/\sqrt d$. The dashed line is the bound @eq:mci-expectation with $\sigma^2 = d$ and $M = 1$, divided by $d$. It is cut at the top.
 :::
 
 *A sampled product.* Let $B$ be an $m \times K$ matrix with the columns $b_k$ and $C$ a $K \times n$ matrix with the rows $c_k^{\mathsf T}$, both not $0$. Then $BC = \sum_k b_k c_k^{\mathsf T}$. For a large $K$ we take a random sample of the $K$ terms, where long vectors get a larger probability,
@@ -39,7 +39,7 @@ with a norm of at most $2r \lVert B \rVert^2 \lVert C \rVert^2$, and $\mathbb{E}
 So $N \ge C r \log(m + n)/\eta^2$ terms give a mean error of at most $\eta \lVert B \rVert \lVert C \rVert$ for $0 < \eta \le 1$. The number $K$ does not occur.
 
 ::: example ex:mci-columns (A sample of $1{,}000$ columns)
-Let $B$ have $100$ rows, $C = B^{\mathsf T}$, and let the effective rank of $BB^{\mathsf T}$ be $5$. For $N = 1{,}000$ and $L = \log 200$ the bound is $0.326 + 0.018 = 0.343$ times $\lVert B \rVert^2$.
+Let $B$ have $100$ rows, $C = B^{\mathsf T}$, and let the effective rank of $BB^{\mathsf T}$ be $5$. For $N = 1{,}000$ and $L = \log 200$ the bound is $0.3255 + 0.0177 = 0.3432$ times $\lVert B \rVert^2$.
 :::
 
 @fig:mci-product shows the error of such samples for growing $N$.
@@ -50,7 +50,7 @@ The error $\lVert P - BB^{\mathsf T} \rVert / \lVert B \rVert^2$ against $N$, bo
 
 The bound is larger than these means by a factor between $3.8$ and $4.4$.
 
-*A table with missing entries.* Let $A$ be an $m \times n$ matrix of the rank $r \ge 1$ with entries $\lvert a_{ij} \rvert \le a$. We see each entry with the probability $q$, independently of the others. Let $Y$ have the entry $a_{ij}/q$ at the seen places and $0$ at the others. Then $\mathbb{E} Y = A$. Let $\hat A$ be the sum of the first $r$ terms in the [[svd|singular value decomposition]] of $Y$.
+*A table with missing entries.* Let $A$ be an $m \times n$ matrix of the rank $r \ge 1$ with entries $\lvert a_{ij} \rvert \le a$. Here $r$ is the rank and not the effective rank. We see each entry with the probability $q$, independently of the others. Let $Y$ have the entry $a_{ij}/q$ at the seen places and $0$ at the others. Then $\mathbb{E} Y = A$. Let $\hat A$ be the sum of the first $r$ terms in the [[svd|singular value decomposition]] of $Y$.
 
 ::: proposition prop:mci-completion (A low-rank matrix from some entries) {lean="none: rests on the matrix Bernstein inequality"}
 Let $0 < q \le 1$, $L = \log(m + n)$, and let $n \ge m$. Then

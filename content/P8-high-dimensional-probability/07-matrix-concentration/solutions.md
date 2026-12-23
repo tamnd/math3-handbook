@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:mci-logarithm
 1. $r(I) = n$. For a projection of rank $k \ge 1$ it is $k$. For the third matrix it is $1 + \frac12 + \frac14 + \frac18 = 1.875$.
 2. What stays is the matrix $D$. So $\sigma$ falls from $\sqrt n$ to $1$, and the mean of the norm from the order $\sqrt n$ to the order $\sqrt{\log n}$. The ratio of the two grows from a constant to $\sqrt{2 \log n}$.
-3. In both cases $\lVert V \rVert = \sigma^2$, so the exponents are equal. For $\sigma^2 I$ the factor is $8n$, which is worse than $2n$. For $\sum_i \mathbb{E} X_i^2$ it is better than $2n$ if the effective rank is less than $n/4$.
+3. In both cases $\lVert V \rVert = \sigma^2$, so the exponents are equal. For $\sigma^2 I$ the factor is $8n$, which is worse than $2n$. For $\sum_i \mathbb{E} X_i^2$ it is better than $2n$ if the effective rank is less than $n/4$, but the bound holds only for $t \ge \sigma + \frac M3$.
 :::
 
 ::: answer chk:mci-uses
@@ -173,7 +173,7 @@ For $p = 1$ part 2 is the claim. For $p > 1$ take $T = S^{2p-2}$, so $T^{p'} = S
 
 4. Since $\lVert S \rVert^{2p} \le \operatorname{tr} S^{2p}$ and $\operatorname{tr} V^p \le n \sigma^{2p}$, we get $\mathbb{E} \lVert S \rVert \le m^{1/(2p)} \le \sqrt{2p - 1} \; n^{1/(2p)} \sigma$. For $p = \max(1, \lceil \log n \rceil)$ we have $n^{1/(2p)} \le \sqrt e$ and $2p - 1 \le 1 + 2 \log n$. So $\mathbb{E} \lVert S \rVert \le \sqrt{e(1 + 2 \log n)} \, \sigma$.
 
-Buchholz proved that $(2p - 1)^p$ can be replaced by $(2p - 1)!! = 1 \cdot 3 \cdots (2p - 1)$, and that this is the best constant [@buchholz2001]. For $n = 1$ it is the moment of order $2p$ of an $N(0, 1)$ variable.
+Buchholz proved that $(2p - 1)^p$ can be replaced by $(2p - 1)!! = 1 \cdot 3 \cdots (2p - 1)$, for Gaussian variables [@buchholz2001] and for signs [@buchholz2005]. No smaller constant holds for all $N$. Take $n = 1$ and $A_i = N^{-1/2}$. As $N \to \infty$, the left side tends to the moment of order $2p$ of an $N(0, 1)$ variable, which is $(2p - 1)!!$.
 :::
 
 ::: solution exr:mci-families
@@ -185,7 +185,7 @@ The test of the package takes $100$ draws. For the Toeplitz family $\sigma = 3.3
 | $16$ | $1$ | $1.67$ | $1.78$ | $2.63$ |
 | $32$ | $1$ | $1.80$ | $1.85$ | $2.88$ |
 
-For the diagonal family the norm is $\sigma$ in every draw. So this family needs no logarithm for signs, though it needs one for Gaussian variables (@ex:mci-gaussian-diagonal). For the full family the ratio is bounded, by the proof of @ex:mci-gaussian-full with signs. The numbers for the Toeplitz family are close to those of the full family, and they cannot tell us if this ratio is bounded for large $n$.
+For the diagonal family the norm is $\sigma$ in every draw. So this family needs no logarithm for signs, though it needs one for Gaussian variables (@ex:mci-gaussian-diagonal). For the full family the ratio is bounded, by the proof of @ex:mci-gaussian-full with signs. The numbers for the Toeplitz family are close to those of the full family, and they cannot tell us if this ratio is bounded for large $n$. It is not. The mean of the norm is of the order $\sqrt{n \log n}$ by a theorem of Mark Meckes [@meckes2007], and $\sigma \le \sqrt{2n}$.
 :::
 
 ::: solution exr:mci-lean-congruence

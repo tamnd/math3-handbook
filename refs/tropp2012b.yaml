@@ -1,0 +1,13 @@
+key: tropp2012b
+type: article
+authors: [Joel A. Tropp]
+title: From joint convexity of quantum relative entropy to a concavity theorem of Lieb
+journal: Proceedings of the American Mathematical Society
+volume: 140
+number: 5
+year: 2012
+pages: 1757-1760
+doi: 10.1090/s0002-9939-2011-11141-9
+url: https://arxiv.org/abs/1101.1070
+open: true
+note: Source of the proof of Lieb's concavity theorem from the joint convexity of the relative entropy and a variational formula.

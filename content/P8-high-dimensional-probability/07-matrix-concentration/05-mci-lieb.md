@@ -28,7 +28,7 @@ So $D(A \Vert B) \ge 0$. If $D(A \Vert B) = 0$, then all numbers $\langle u_i, (
 $$ q_s(A, B) = \max_R \, \ell_{s,R}(A, B) , \qquad \ell_{s,R}(A, B) = 2 \operatorname{tr}\big( R^{\mathsf T} (A - B) \big) - s \operatorname{tr}(R^{\mathsf T} A R) - \operatorname{tr}(R B R^{\mathsf T}) . $$
 For fixed $s$ and $R$ the function $\ell_{s,R}$ is linear in $(A, B)$.
 
-*Step 4: the mean.* By linearity $\ell_{s,R}(\mathbb{E} T, \mathbb{E} Y) = \mathbb{E} \, \ell_{s,R}(T, Y) \le \mathbb{E} \, q_s(T, Y)$ for each $R$. Take the maximum over $R$ on the left, and then the integral over $s$. All functions are at least $0$, so Tonelli's theorem (@thm:fub-tonelli) gives @eq:mci-joint-convexity. The function $q_s$ is measurable, because the maximum over the $R$ with rational entries has the same value. A pair with two values, of the probabilities $\theta$ and $1 - \theta$, gives the convexity.
+*Step 4: the mean.* The matrix $\mathbb{E} Y$ is positive definite, since $\langle x, (\mathbb{E} Y) x \rangle = \mathbb{E} \langle x, Yx \rangle > 0$ for $x \ne 0$. The same holds for $\mathbb{E} T$. By linearity $\ell_{s,R}(\mathbb{E} T, \mathbb{E} Y) = \mathbb{E} \, \ell_{s,R}(T, Y) \le \mathbb{E} \, q_s(T, Y)$ for each $R$. Take the maximum over $R$ on the left, and then the integral over $s$. All functions are at least $0$, so Tonelli's theorem (@thm:fub-tonelli) gives @eq:mci-joint-convexity. The function $q_s(T, Y)$ is measurable in $s$ and the outcome together, because the maximum over the $R$ with rational entries has the same value. A pair with two values, of the probabilities $\theta$ and $1 - \theta$, gives the convexity.
 :::
 
 ::: lemma lem:mci-variational (Variational formula) {lean="none: not in Mathlib"}
@@ -47,7 +47,7 @@ $$ \mathbb{E} \operatorname{tr} e^{H + \log Y} \le \operatorname{tr} e^{H + \log
 This is **Lieb's concavity theorem** in the form that we need.
 
 ::: proof
-The matrix $\mathbb{E} Y$ is positive definite, since $\langle x, (\mathbb{E} Y) x \rangle = \mathbb{E} \langle x, Yx \rangle > 0$ for $x \ne 0$. Let $T = e^{H + \log Y}$ be the point of the maximum in @eq:mci-variational for $A = Y$. The logarithm is continuous on the positive definite matrices, by @eq:mci-log-integral for matrices and dominated convergence (@thm:mct-dominated), so $T$ is a random matrix. By @thm:mci-golden-thompson and @eq:mci-trace-norm, $\operatorname{tr} T \le \operatorname{tr}(e^H Y) \le \lVert e^H \rVert \operatorname{tr} Y$. So the entries of $T$ are integrable, and
+As in the proof of @thm:mci-joint-convexity, $\mathbb{E} Y$ is positive definite. Let $T = e^{H + \log Y}$ be the point of the maximum in @eq:mci-variational for $A = Y$. The logarithm is continuous on the positive definite matrices, by @eq:mci-log-integral for matrices and dominated convergence (@thm:mct-dominated), so $T$ is a random matrix. By @thm:mci-golden-thompson and @eq:mci-trace-norm, $\operatorname{tr} T \le \operatorname{tr}(e^H Y) \le \lVert e^H \rVert \operatorname{tr} Y$. So the entries of $T$ are integrable, and
 $$ \mathbb{E} f(Y) = \operatorname{tr}\big( (\mathbb{E} T) H \big) + \operatorname{tr} \mathbb{E} Y - \mathbb{E} D(T \Vert Y) \le \operatorname{tr}\big( (\mathbb{E} T) H \big) + \operatorname{tr} \mathbb{E} Y - D(\mathbb{E} T \Vert \mathbb{E} Y) \le f(\mathbb{E} Y) . $$
 The first inequality is @thm:mci-joint-convexity. The second one is @eq:mci-variational for $A = \mathbb{E} Y$, where $\mathbb{E} T$ is one of the matrices in the maximum. A matrix $Y$ with two values gives the concavity.
 :::
@@ -55,7 +55,7 @@ The first inequality is @thm:mci-joint-convexity. The second one is @eq:mci-vari
 @fig:mci-lieb shows $f$ on a segment of matrices.
 
 ::: figure fig:mci-lieb {fig=p8-mci-lieb width=0.85}
-The function $f$ of @thm:mci-lieb on the segment $(1 - s) A_0 + s A_1$, solid, and its chord, dashed. Here $A_0 = \operatorname{diag}(4, \frac1{10})$, $A_1 = \operatorname{diag}(\frac1{10}, 4)$, and $H$ has the rows $(0, 1)$ and $(1, 0)$.
+The function $f$ of @thm:mci-lieb on the segment $(1 - s) A_0 + s A_1$, solid, and its chord, dashed. Here $A_0 = \operatorname{diag}(4, \frac1{10})$, $A_1 = \operatorname{diag}(\frac1{10}, 4)$, and $H$ has the rows $(0, 1)$ and $(1, 0)$. The vertical axis starts at $4$.
 :::
 
 ::: theorem thm:mci-master (Master inequality) {lean="none: rests on Lieb's concavity theorem"}

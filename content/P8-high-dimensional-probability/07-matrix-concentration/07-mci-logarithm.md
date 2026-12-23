@@ -9,7 +9,7 @@ Let $D = \sum_{i \le n} g_i e_i e_i^{\mathsf T}$ with independent $N(0, 1)$ vari
 :::
 
 ::: example ex:mci-gaussian-full (A full matrix)
-Let $G$ be a symmetric $n \times n$ matrix with independent $N(0, 1)$ entries on and above the diagonal. Then $G = \sum_{i \le j} g_{ij} A_{ij}$, where $A_{ij}$ has the entry $1$ at the places $(i, j)$ and $(j, i)$. The square $A_{ij}^2$ is $e_i e_i^{\mathsf T} + e_j e_j^{\mathsf T}$ for $i \ne j$, so $\sum A_{ij}^2 = nI$ and $\sigma = \sqrt n$. The bound is $\sqrt{2n \log(2n)}$. But the parts of $G$ above and below the diagonal are matrices with independent entries of mean $0$, some of them $0$. So @thm:rmn-upper with @exr:rmn-mean-norm gives $\mathbb{E} \lVert G \rVert \le C \sqrt n = C \sigma$, with no logarithm.
+Let $G$ be a symmetric $n \times n$ matrix with independent $N(0, 1)$ entries on and above the diagonal. Then $G = \sum_{i \le j} g_{ij} A_{ij}$, where $A_{ij}$ has the entry $1$ at the places $(i, j)$ and $(j, i)$. The square $A_{ij}^2$ is $e_i e_i^{\mathsf T} + e_j e_j^{\mathsf T}$ for $i \ne j$, so $\sum A_{ij}^2 = nI$ and $\sigma = \sqrt n$. The bound is $\sqrt{2n \log(2n)}$. But the part of $G$ on and above the diagonal, and the part below it, are matrices with independent entries of mean $0$, some of them $0$. So @thm:rmn-upper with @exr:rmn-mean-norm gives $\mathbb{E} \lVert G \rVert \le C \sqrt n = C \sigma$, with no logarithm.
 :::
 
 @fig:mci-diagonal shows both matrices. In the diagonal family each eigenvalue is an independent chance for a large value. In the full family the matrices $A_{ij}$ share no basis of eigenvectors, and a direction that is good for one of them is of no use to most others.
@@ -27,14 +27,14 @@ $$ r(V) = \frac{\operatorname{tr} V}{\lVert V \rVert} $$ {#eq:mci-effective-rank
 is the **effective rank** of $V$. It is between $1$ and the rank of $V$. For the eigenvalues $1, \frac14, \frac19, \ldots, \frac1{n^2}$ it is below $\pi^2/6 < 1.65$ for each $n$.
 
 ::: theorem thm:mci-intrinsic (Bernstein with the effective rank) {lean="none: rests on Lieb's concavity theorem"}
-Let $X_1, \ldots, X_N$ and $S$ be as in @thm:mci-bernstein, and let $V \ne 0$ be a matrix with $\sum_i \mathbb{E} X_i^2 \preceq V$. Put $\sigma^2 = \lVert V \rVert$. Then for every $t \ge \sigma + \frac M3$
+Let $X_1, \ldots, X_N$ and $S$ be as in @thm:mci-bernstein, where $\sum_i \mathbb{E} X_i^2 = 0$ is allowed. Let $V \ne 0$ be a matrix with $\sum_i \mathbb{E} X_i^2 \preceq V$, and now put $\sigma^2 = \lVert V \rVert$. Then for every $t \ge \sigma + \frac M3$
 $$ \mathbb{P}\big( \lVert S \rVert \ge t \big) \le 8 \, r(V) \exp\Big( - \frac{t^2}{2(\sigma^2 + Mt/3)} \Big) . $$ {#eq:mci-intrinsic}
 :::
 
 The factor $n$ came from the trace of $e^{gV}$, where each small eigenvalue of $V$ adds nearly $1$. The proof takes these ones away before it applies Markov's inequality.
 
 ::: proof
-Let $\lambda = t/(\sigma^2 + Mt/3)$ and $g$ as in the proof of @thm:mci-bernstein, so $g \sigma^2 = \lambda t/2$. Let $\psi(x) = e^{\lambda x} - \lambda x - 1$. This function is at least $0$, and it is increasing for $x \ge 0$. If $\lambda_{\max}(S) \ge t$, then $\psi(t) \le \psi(\lambda_{\max}(S)) \le \operatorname{tr} \psi(S)$. Since $\mathbb{E} S = 0$, @eq:mci-bernstein-moment and @prop:mci-trace-monotone give
+If $M = 0$, then $S = 0$ and there is nothing to prove. The proof of @eq:mci-bernstein-moment holds for this $V$ too, by @prop:mci-trace-monotone. Let $\lambda = t/(\sigma^2 + Mt/3)$ and $g$ as in the proof of @thm:mci-bernstein, so $g \sigma^2 = \lambda t/2$. Let $\psi(x) = e^{\lambda x} - \lambda x - 1$. This function is at least $0$, and it is increasing for $x \ge 0$. If $\lambda_{\max}(S) \ge t$, then $\psi(t) \le \psi(\lambda_{\max}(S)) \le \operatorname{tr} \psi(S)$. Since $\mathbb{E} S = 0$, @eq:mci-bernstein-moment gives
 $$ \mathbb{P}\big( \lambda_{\max}(S) \ge t \big) \le \frac{\mathbb{E} \operatorname{tr} \psi(S)}{\psi(t)} = \frac{\mathbb{E} \operatorname{tr} e^{\lambda S} - n}{\psi(t)} \le \frac{\operatorname{tr}(e^{gV} - I)}{\psi(t)} . $$
 The function $e^{gx} - 1$ is convex and $0$ at $x = 0$. So on $[0, \sigma^2]$ it is at most $\frac{x}{\sigma^2} (e^{g\sigma^2} - 1)$. The sum over the eigenvalues of $V$ is at most $r(V) e^{g \sigma^2}$.
 

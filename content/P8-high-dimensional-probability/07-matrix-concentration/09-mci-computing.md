@@ -37,7 +37,7 @@ The eigenvalues also give the norm. We take the sum of @fig:mci-bernstein with $
 | $20$ | $11.7$ | $18.4$ |
 | $40$ | $12.2$ | $20.2$ |
 
-The bound grows like $\sqrt{\log n}$. The simulated means stay below $2\sigma = 12.6$, the first term of @eq:mci-free.
+The bound grows like $\sqrt{\log n}$. The simulated means stay below $2\sigma = 12.6$. For Gaussian sums this is the first term of @eq:mci-free.
 
 ::: check chk:mci-computing
 1. Do one step of @alg:mci-function for the matrix with the rows $(2, 1)$ and $(1, 2)$.

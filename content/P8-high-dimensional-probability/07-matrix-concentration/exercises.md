@@ -71,7 +71,7 @@ Prove @thm:mci-khinchin, for signs and for Gaussian variables.
 Let $S = \sum_i \varepsilon_i A_i$ and $\sigma^2 = \lVert \sum_i A_i^2 \rVert$. Show that $\mathbb{E} \lvert Sx \rvert^4 \le 3 \big( \mathbb{E} \lvert Sx \rvert^2 \big)^2$ for each $x \in \mathbb{R}^n$, and conclude that $\mathbb{E} \lVert S \rVert \ge \sigma/\sqrt3$.
 :::
 
-::: exercise exr:mci-schatten {level=4 source=buchholz2001}
+::: exercise exr:mci-schatten {level=4 source=buchholz2005}
 Let $S = \sum_i \varepsilon_i A_i$, $V = \sum_i A_i^2$ and $p \ge 1$ an integer. Prove that
 $$ \mathbb{E} \operatorname{tr} S^{2p} \le (2p - 1)^p \operatorname{tr} V^p . $$
 
