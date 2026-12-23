@@ -1,0 +1,12 @@
+key: claborn1966
+type: article
+authors: [Luther Claborn]
+title: Every abelian group is a class group
+journal: Pacific Journal of Mathematics
+volume: 18
+number: 2
+year: 1966
+pages: 219-222
+doi: 10.2140/pjm.1966.18.219
+open: true
+note: Constructs a Dedekind domain whose class group is a given abelian group.

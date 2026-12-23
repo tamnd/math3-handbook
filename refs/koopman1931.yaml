@@ -1,0 +1,11 @@
+key: koopman1931
+type: article
+authors: [Bernard O. Koopman]
+title: Hamiltonian Systems and Transformation in Hilbert Space
+journal: Proceedings of the National Academy of Sciences
+volume: 17
+year: 1931
+pages: 315-318
+doi: 10.1073/pnas.17.5.315
+open: true
+note: Applies the linear transformations of Hilbert space to the flows of Hamiltonian mechanics.
