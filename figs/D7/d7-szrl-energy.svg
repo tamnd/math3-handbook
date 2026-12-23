@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="126.76pt" viewBox="0 0 373.66 126.76">
 <!-- figure d7-szrl-energy from figs/D7/d7-szrl-energy.py, function draw; fig:szrl-energy -->
-<metadata id="m3-figure">{"name": "d7-szrl-energy", "source": "figs/D7/d7-szrl-energy.py", "function": "draw", "labels": ["fig:szrl-energy"], "sha256": "47988cf65d3aebe28b40b9616dfe7b283d73ea182d023a5edf5854e840b2ae75", "alt": "Three plots over the interval from 0 to 1, with heights from 0 to 1. Left: one bar of height one quarter over the whole interval. Middle: four bars of equal width with the heights 0.64, 0.36, 0.16 and 0.04. Right: two bars of height 1 over the left half and nothing over the right half. A dashed line has the height one quarter."}</metadata>
+<metadata id="m3-figure">{"name": "d7-szrl-energy", "source": "figs/D7/d7-szrl-energy.py", "function": "draw", "labels": ["fig:szrl-energy"], "sha256": "a4a11db7d9a5ff2178a146c15493d80f7965f41dce52368e6b04444ccedc516e", "alt": "Three plots over the interval from 0 to 1, with heights from 0 to 1. Left: one bar of height one quarter over the whole interval. Middle: four bars of equal width with the heights 0.64, 0.36, 0.16 and 0.04. Right: two bars of height 1 over the left half and nothing over the right half. A dashed line has the height one quarter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

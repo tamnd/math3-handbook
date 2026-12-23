@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.05pt" height="161.85pt" viewBox="0 0 297.05 161.85">
 <!-- figure d7-szrl-iteration from figs/D7/d7-szrl-iteration.py, function draw; fig:szrl-iteration -->
-<metadata id="m3-figure">{"name": "d7-szrl-iteration", "source": "figs/D7/d7-szrl-iteration.py", "function": "draw", "labels": ["fig:szrl-iteration"], "sha256": "7df1700d217645699fc381be9967b7db2eb914401cccf3bd65260f38cb4adac9", "alt": "A plot of the energy against the steps 0 to 6. Seven dots joined by lines rise from 0.22 to 0.26 and 0.31 and then stay almost level. A dashed line at 0.311 runs through the last dots, a dotted line lies at 0.470, and a solid line far above lies at 1."}</metadata>
+<metadata id="m3-figure">{"name": "d7-szrl-iteration", "source": "figs/D7/d7-szrl-iteration.py", "function": "draw", "labels": ["fig:szrl-iteration"], "sha256": "a36d8f761f269f90a49c381edb066badaf5cec389b5c5c001858525c5ea4a449", "alt": "A plot of the energy against the steps 0 to 6. Seven dots joined by lines rise from 0.22 to 0.26 and 0.31 and then stay almost level. A dashed line at 0.311 runs through the last dots, a dotted line lies at 0.470, and a solid line far above lies at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
