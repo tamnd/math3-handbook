@@ -270,6 +270,8 @@ symbols:
         meaning: parallel transport along a curve c for a connection on a vector bundle, as P_c
       - scope: A10/03-resolutions
         meaning: 'the term of degree -n of a projective resolution, as P_n'
+      - scope: G13/11-flat-morphisms
+        meaning: 'the Hilbert polynomial of a closed subscheme Z of a projective space, as P_Z'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -1202,6 +1204,8 @@ symbols:
         scope: A4/07-chinese-remainder-rings
       - scope: P4/03-harmonic-drift
         meaning: the i-th unit vector of the lattice
+      - scope: G13/11-flat-morphisms
+        meaning: the map that inserts a 1 after i factors of B, in the Amitsur complex
       - scope: D5/09-reed-muller
         meaning: the point of F_2^m with a single 1 in place i
 
@@ -3290,6 +3294,8 @@ symbols:
         meaning: the map of a curve to a projective space given by a basis of L(D), as \varphi_D
       - scope: N11/08-eigenvalue-problems
         meaning: an eigenfunction for the eigenvalue number k, as \varphi_k
+      - scope: G13/11-flat-morphisms
+        meaning: 'the pullbacks of a descent datum \varphi to the triple tensor product, as \varphi_{12}, \varphi_{23} and \varphi_{13}'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -6418,6 +6424,9 @@ symbols:
     meaning: Spearman's rank correlation, the correlation of the ranks of the two coordinates
     concept: spearman-rank-correlation
     volume: P2
+    local:
+      - scope: G13/11-flat-morphisms
+        meaning: the action of s in the Galois group G on Y_L
   - latex: 'D_{m,n}'
     meaning: the two-sample Kolmogorov-Smirnov statistic, the largest distance between two empirical distribution functions
     concept: kolmogorov-smirnov-test
@@ -7170,6 +7179,8 @@ symbols:
         meaning: 'the ideal quotient (I : x), the a with ax in I'
       - scope: G13/07-proj
         meaning: 'the ideal of the F with x_i^N F in I for some N, as (I : x_i^\infty)'
+      - scope: G13/11-flat-morphisms
+        meaning: 'the ideal of the F with \pi^N F in I for some N, as (I : \pi^\infty)'
   # F7 Type Theory, Chapter 10
   - latex: '\triangle'
     meaning: 'the third sort of the system λU⁻ of Hurkens, with the axiom □ : △'
@@ -7838,6 +7849,8 @@ symbols:
         meaning: 'the time-dependent vector field of the Moser argument, as Z_t'
       - scope: P4/09-gaussian-processes
         meaning: the k-th coefficient of the Karhunen-Loève expansion
+      - scope: G13/11-flat-morphisms
+        meaning: 'the fibre of a flat family Z over a point, and over the special point o the flat limit, as Z_o'
   - latex: '\operatorname{lev}_{.}'
     meaning: 'the level of fill of position $(i, j)$'
     concept: level-of-fill
@@ -9958,6 +9971,9 @@ symbols:
     meaning: the invariant vectors of a representation V of G
     concept: invariant-vectors
     volume: A8
+    local:
+      - scope: G13/11-flat-morphisms
+        meaning: the vectors fixed by G, for a semilinear action of a Galois group
   # C5 Data Analysis, Chapter 2
   - latex: 'w_i'
     meaning: the weight min(1, c/|r_i|) of observation i in a step of iteratively reweighted least squares
@@ -13298,3 +13314,7 @@ symbols:
     meaning: the inverse transform of a measure \mu
     concept: extension-operator-fourier
     volume: N13
+  # G13 Schemes, Chapter 11
+  - latex: 'Z^\ast'
+    meaning: the part of a family over C \setminus \{o\}, for a point o of a curve C
+    volume: G13
