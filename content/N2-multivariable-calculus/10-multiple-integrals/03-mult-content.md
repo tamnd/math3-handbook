@@ -21,7 +21,7 @@ Curves in the plane are the main examples. @fig:mult-content-zero shows how to c
 The graph of $f(x) = x^2$ on $[0, 1]$, covered by 8 rectangles. Over the piece $[\frac{k-1}{8}, \frac{k}{8}]$ the rectangle runs from the smallest to the largest value of $f$ on the piece. The heights add up to $f(1) - f(0) = 1$, so the total area is $\frac18$. With $n$ pieces the total area is $\frac1n$.
 :::
 
-::: proposition prop:content-zero-graph (Graphs have content zero)
+::: proposition prop:content-zero-graph (Graphs have content zero) {lean="none: the proof needs a partition of the box into small boxes, and it is long"}
 Let $K$ be a box in $\mathbb{R}^{n-1}$ and let $\varphi \colon K \to \mathbb{R}$ be continuous. Then the graph
 $$ \Gamma = \{ (\mathbf{x}, \varphi(\mathbf{x})) : \mathbf{x} \in K \} \subseteq \mathbb{R}^n $$
 has content zero.
@@ -37,7 +37,7 @@ The same holds for graphs over the other coordinates, such as $x = \psi(y)$ in t
 
 ## Integrable functions with jumps
 
-::: theorem thm:mult-integrable-content-zero (Discontinuities on a set of content zero)
+::: theorem thm:mult-integrable-content-zero (Discontinuities on a set of content zero) {lean="none: the statement uses integrability by lower and upper sums, which this library has not defined yet"}
 Let $Q$ be a box and let $f \colon Q \to \mathbb{R}$ be bounded. Suppose that the points of $Q$ where $f$ is not continuous form a set $Z$ of content zero. Then $f$ is integrable on $Q$.
 :::
 
