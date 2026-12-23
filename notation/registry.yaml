@@ -148,6 +148,8 @@ symbols:
         meaning: the Euclidean norm of a vector of R^n, and the operator norm of a linear map or a matrix
       - scope: G6/04-hodge-decomposition
         meaning: the norm of a square integrable 1-form
+      - scope: T3/09-exponential-sums
+        meaning: the distance from a real number x to the nearest integer
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -2143,6 +2145,8 @@ symbols:
         meaning: the part of the newborn that reaches the age a, as S(a)
       - scope: D5/11-assmus-mattson
         meaning: a Steiner system, as S(t, k, v)
+      - scope: T3/09-exponential-sums
+        meaning: the Kloosterman sum, as S(a, b; q)
       - scope: A7/13-groebner-bases
         meaning: the S-polynomial of two nonzero polynomials f and g, as S(f, g)
       - scope: A10/05-ext-tor
@@ -5012,6 +5016,8 @@ symbols:
         meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
       - scope: T3/02-zeta-critical-strip
         meaning: the exponential e^{2 pi i x}, as e(x)
+      - scope: T3/09-exponential-sums
+        meaning: the exponential e^{2 pi i x}, as e(x)
       - scope: A10/12-derived-categories
         meaning: 'the class of a complex X whose cohomology is in two degrees, as e(X)'
       - scope: N11/12-elliptic-systems
@@ -5771,6 +5777,8 @@ symbols:
         scope: P2/06-hypothesis-tests
       - scope: C3
         meaning: the epsilon-pseudospectrum Lambda_epsilon(A), the set of z with ||(zI - A)^(-1)|| > 1/epsilon
+      - scope: T3/09-exponential-sums
+        meaning: 'the parts of the von Mangoldt function up to U and above U, as \Lambda_{\le U} and \Lambda_{> U}'
   # P2 Statistics, Chapter 4
   - latex: 'L_n(.)'
     meaning: the likelihood of a sample of size n, the joint density or mass function of the data as a function of the parameter
@@ -6239,6 +6247,8 @@ symbols:
     local:
       - scope: A8
         meaning: the Fourier coefficient of a function f on G at a representation rho, the sum of f(g) rho(g), as \hat{f}(\rho)
+      - scope: T3/09-exponential-sums
+        meaning: the finite Fourier transform of a function g of period q, the sum of g(n) e(hn/q), as \hat g(h)
       - scope: N8
         meaning: the n-th Fourier coefficient of f on the circle, as \hat f(n)
       - scope: N8/05-fourier-transform
@@ -13276,3 +13286,6 @@ symbols:
     meaning: the coefficients of a product of four L-functions, as b(n)
     concept: siegel-theorem-l-functions
     volume: T3
+    local:
+      - scope: T3/09-exponential-sums
+        meaning: 'the sawtooth function, the fractional part of x minus 1/2'

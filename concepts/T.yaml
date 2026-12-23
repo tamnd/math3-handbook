@@ -2761,3 +2761,85 @@
     vi: [định lý Siegel và Walfisz]
   home: T3/08-siegel-walfisz/06-ansg-siegel-walfisz
   prerequisites: [siegel-theorem-l-functions, exceptional-zero, riemann-explicit-formula]
+# T3 Chapter 9 Exponential sums
+- id: exponential-sum
+  term:
+    en: exponential sum
+    vi: tổng mũ
+  forms:
+    en: [exponential sums]
+    vi: [các tổng mũ]
+  home: T3/09-exponential-sums/01-anex-opening
+  prerequisites: [complex-exponential]
+- id: kusmin-landau-inequality
+  term:
+    en: Kusmin-Landau inequality
+    vi: bất đẳng thức Kusmin-Landau
+  forms:
+    en: [inequality of Kusmin and Landau]
+    vi: [bất đẳng thức của Kusmin và Landau]
+  home: T3/09-exponential-sums/02-anex-slow
+  prerequisites: [exponential-sum, derivative]
+- id: weyl-differencing
+  term:
+    en: Weyl differencing
+    vi: phép lấy hiệu Weyl
+  forms:
+    en: [method of Weyl]
+    vi: [phương pháp Weyl]
+  home: T3/09-exponential-sums/03-anex-weyl
+  prerequisites: [exponential-sum]
+- id: weyl-inequality-sums
+  term:
+    en: Weyl's inequality for exponential sums
+    vi: bất đẳng thức Weyl cho tổng mũ
+  forms:
+    en: [Weyl inequality for exponential sums]
+    vi: [bất đẳng thức của Weyl cho tổng mũ]
+  home: T3/09-exponential-sums/03-anex-weyl
+  prerequisites: [weyl-differencing]
+- id: van-der-corput-inequality
+  term:
+    en: van der Corput's inequality
+    vi: bất đẳng thức van der Corput
+  forms:
+    en: [van der Corput inequality]
+    vi: [bất đẳng thức của van der Corput]
+  home: T3/09-exponential-sums/04-anex-van-der-corput
+  prerequisites: [weyl-differencing]
+- id: vaughan-identity
+  term:
+    en: Vaughan's identity
+    vi: đồng nhất thức Vaughan
+  forms:
+    en: [Vaughan identity, identity of Vaughan]
+    vi: [đồng nhất thức của Vaughan]
+  home: T3/09-exponential-sums/06-anex-vaughan
+  prerequisites: [von-mangoldt-function, dirichlet-convolution]
+- id: type-i-sum
+  term:
+    en: type I sum
+    vi: tổng loại I
+  forms:
+    en: [type I sums, sum of type I, sums of type I]
+    vi: [các tổng loại I]
+  home: T3/09-exponential-sums/06-anex-vaughan
+  prerequisites: [exponential-sum, vaughan-identity]
+- id: type-ii-sum
+  term:
+    en: type II sum
+    vi: tổng loại II
+  forms:
+    en: [type II sums, sum of type II, sums of type II]
+    vi: [các tổng loại II]
+  home: T3/09-exponential-sums/06-anex-vaughan
+  prerequisites: [exponential-sum, vaughan-identity]
+- id: kloosterman-sum
+  term:
+    en: Kloosterman sum
+    vi: tổng Kloosterman
+  forms:
+    en: [Kloosterman sums]
+    vi: [các tổng Kloosterman]
+  home: T3/09-exponential-sums/08-anex-complete
+  prerequisites: [exponential-sum, modular-inverse]
