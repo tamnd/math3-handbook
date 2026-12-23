@@ -5,7 +5,7 @@ title: The different and the discriminant
 The discriminant of a number field is one whole number. It tells which primes are ramified, and it measures how large the ring of integers is. For the field $\mathbb{Q}(\sqrt[3]{10})$ it is $-300 = -2^2 \cdot 3 \cdot 5^2$. The three prime powers in this number come from three local fields, as @fig:ldif-opening shows. If we know the extensions of $\mathbb{Q}_2$, $\mathbb{Q}_3$ and $\mathbb{Q}_5$ that belong to the field, we know the number, and we need no integral basis.
 
 ::: figure fig:ldif-opening {fig=t5-ldif-opening width=0.95}
-The discriminant $-2700$ of the polynomial $x^3 - 10$ and the discriminant $-300$ of the field $\mathbb{Q}(\sqrt[3]{10})$. Each square is one prime factor. The two factors $3$ that are missing in the field come from the fact that $x^3 - 10$ is reducible over $\mathbb{Q}_3$.
+The discriminant $-2700$ of the polynomial $x^3 - 10$ and the discriminant $-300$ of the field $\mathbb{Q}(\sqrt[3]{10})$. Each box is one prime factor. The two factors $3$ that are missing in the field come from the fact that $x^3 - 10$ is reducible over $\mathbb{Q}_3$.
 :::
 
 The local number behind each prime power is the exponent of the different. The different is an ideal of the larger field, and it asks how large a set can be if all its traces are integral. In T2 it was defined for number fields. Here we compute it for a complete field, and there the computation is easy: one derivative is enough. For a Galois extension the exponent is a sum over the ramification groups of Chapter 7. This is a formula of Hilbert.
