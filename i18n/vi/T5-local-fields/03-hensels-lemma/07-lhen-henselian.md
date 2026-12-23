@@ -1,7 +1,7 @@
 ---
 title: "Vành Hensel"
 source: content/T5-local-fields/03-hensels-lemma/07-lhen-henselian.md
-source_hash: "86eb8849"
+source_hash: "82cdc3db"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Nghiệm được nâng là duy nhất trong mọi vành địa phương. Nếu 
 
 Mọi vành địa phương đầy đủ là vành Hensel theo @prop:acmp-hensel của A7. Vành định giá của một trường đầy đủ là vành Hensel theo @prop:lhen-newton, kể cả khi nhóm giá trị trù mật. Vành $\mathbb{Z}_{(p)}$ không phải là vành Hensel. Đa thức $x^2 + x + p$ có các nghiệm đơn $0$ và $-1$ modulo $p$. Nó không có nghiệm hữu tỉ, vì biệt thức $1 - 4p$ của nó là số âm.
 
-::: theorem thm:lhen-henselian (Các dạng của tính chất Hensel)
+::: theorem thm:lhen-henselian (Các dạng của tính chất Hensel) {lean="none: Mathlib có vành địa phương Hensel với dạng cho nghiệm đơn, nhưng không có các dạng khác của định lý"}
 Cho $K$ là một trường với một giá trị tuyệt đối phi Archimedes và với vành định giá $\mathcal{O}$. Các điều kiện sau tương đương với nhau.
 
 1. $\mathcal{O}$ là vành Hensel.
@@ -57,7 +57,7 @@ Vậy mọi kết quả của chương này suy ra từ điều kiện của New
 
 ## Một vành Hensel không đầy đủ
 
-::: proposition prop:lhen-algebraic (Các số nguyên $p$-adic đại số)
+::: proposition prop:lhen-algebraic (Các số nguyên $p$-adic đại số) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Gọi $A$ là tập tất cả các phần tử của $\mathbb{Z}_p$ đại số trên $\mathbb{Q}$. Khi đó $A$ là một vành định giá rời rạc và là vành Hensel, với iđêan tối đại $pA$ và trường thặng dư $\mathbb{F}_p$, và $A$ không đầy đủ.
 :::
 

@@ -4,7 +4,7 @@ title: The index of the powers
 
 T2 showed that $\mathbb{Q}_p^\times$ modulo the squares has $4$ elements for odd $p$ and $8$ for $p = 2$ (@prop:padl-squares). With the structure of $K^\times$ we can count the classes modulo $m$-th powers for every $m$. Let $\mu_m(K)$ be the group of all $x \in K$ with $x^m = 1$. We use the [[normalized-absolute-value|normalized absolute value]] $\lvert x \rvert_K = q^{-v_K(x)}$.
 
-::: theorem thm:lcdv-power-index (The index of the $m$-th powers)
+::: theorem thm:lcdv-power-index (The index of the $m$-th powers) {lean="none: the proof needs the structure of the units of a local field, which this library has not stated yet"}
 Let $K$ be a local field, and let $m \geq 1$ be an integer that is not divisible by the characteristic of $K$. Then
 $$ [K^\times : K^{\times m}] = \frac{m \cdot \lvert \mu_m(K) \rvert}{\lvert m \rvert_K} , \qquad [U_K : U_K^m] = \frac{\lvert \mu_m(K) \rvert}{\lvert m \rvert_K} . $$ {#eq:lcdv-power-index}
 Here $U_K^m$ is the group of $m$-th powers of units. If $K$ has characteristic $p$ and $p$ divides $m$, then the index of $K^{\times m}$ is infinite.
@@ -26,7 +26,7 @@ The group $K^\times[m]$ is $\mu_m(K)$, which is contained in $U_K$. This gives b
 **Characteristic $p$, with $p \mid m$.** Then $K^{\times m} \subseteq K^{\times p}$. The field $K$ is isomorphic to $\mathbb{F}_q((t))$ by @thm:lcdv-equal-characteristic, so @thm:lcdv-units-p applies. The quotient of $U_K^{(1)}$ by the $p$-th powers is a product of infinitely many copies of $\mathbb{Z}_p/p\mathbb{Z}_p$. So the $p$-th powers have infinite index in $U_K^{(1)}$. By @eq:lcdv-three-parts the group $K^\times/K^{\times p}$ is infinite too.
 :::
 
-::: corollary cor:lcdv-square-classes (Square classes)
+::: corollary cor:lcdv-square-classes (Square classes) {lean="none: the proof needs the index of the m-th powers, which this library has not stated yet"}
 Let $K$ be a local field with $q$ elements in the residue field.
 
 1. If $q$ is odd, then $K^\times/K^{\times 2}$ has $4$ elements. They are the classes of $1, \varepsilon, \pi, \varepsilon\pi$, where $\varepsilon$ is a unit whose class in $k$ is not a square.
@@ -54,7 +54,7 @@ $$ 1, 2, 4, \quad 3, 6, 12, \quad 9, 18, 36 . $$
 For $K = \mathbb{Q}_3(\sqrt{-3})$ we have $\mu_3(K)$ with three elements and $\lvert 3 \rvert_K = \frac19$, so the index is $3 \cdot 3 \cdot 9 = 81$.
 :::
 
-::: corollary cor:lcdv-power-open (When the $m$-th powers are open)
+::: corollary cor:lcdv-power-open (When the $m$-th powers are open) {lean="none: the proof needs the index of the m-th powers, which this library has not stated yet"}
 Let $K$ be a local field and $m \geq 1$. Then $K^{\times m}$ is open in $K^\times$ if and only if the characteristic of $K$ does not divide $m$. In this case it has finite index.
 :::
 

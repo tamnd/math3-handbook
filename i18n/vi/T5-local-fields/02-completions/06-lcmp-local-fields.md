@@ -1,7 +1,7 @@
 ---
 title: "Trường địa phương"
 source: content/T5-local-fields/02-completions/06-lcmp-local-fields.md
-source_hash: "dbd76e93"
+source_hash: "77a12f0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Với giá trị tuyệt đối tầm thường, $\mathbb{Q}$ là một không g
 
 Tính compact biến vô hạn phương trình đồng dư thành một phương trình.
 
-::: corollary cor:lcmp-congruences (Nghiệm modulo mọi lũy thừa)
+::: corollary cor:lcmp-congruences (Nghiệm modulo mọi lũy thừa) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K$ là một trường địa phương và cho $g_1, \ldots, g_r$ là các đa thức $m$ biến có các hệ số trong $\mathcal{O}_K$. Chúng có một nghiệm chung trong $\mathcal{O}_K^m$ khi và chỉ khi với mỗi $n \geq 1$, chúng có một nghiệm chung trong $(\mathcal{O}_K/\pi^n\mathcal{O}_K)^m$.
 :::
 

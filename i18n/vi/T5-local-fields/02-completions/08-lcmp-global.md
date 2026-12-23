@@ -1,7 +1,7 @@
 ---
 title: "Các trường địa phương đến từ đâu"
 source: content/T5-local-fields/02-completions/08-lcmp-global.md
-source_hash: "15b72c27"
+source_hash: "73e792e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $L$ là một mở rộng hữu hạn bậc $n$ của $K$ với một giá trị tuyệt đối phi Archimedes, và xét trên $K$ hạn chế của giá trị tuyệt đối đó. Ta so sánh hai trường bằng hai số. Số thứ nhất là $e$, chỉ số của $\lvert K^\times \rvert$ trong $\lvert L^\times \rvert$. Trường thặng dư $k$ của $K$ là một trường con của trường thặng dư $\ell$ của $L$, và số thứ hai là $f$, bậc của $\ell$ trên $k$. Tới lúc này, cả hai số đều có thể là vô hạn.
 
-::: lemma lem:lcmp-ef-bound (Cận $ef \leq n$)
+::: lemma lem:lcmp-ef-bound (Cận $ef \leq n$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $L$ là một mở rộng hữu hạn bậc $n$ của $K$, với một giá trị tuyệt đối phi Archimedes, và cho $e$ và $f$ như trên. Khi đó $ef \leq n$. Nói riêng, $e$ và $f$ hữu hạn.
 :::
 
@@ -24,7 +24,7 @@ Bây giờ, đặt $z = \sum_j \bigl( \sum_i a_{ij}x_i \bigr) y_j$ với các $a
 
 Với $K = \mathbb{Q}$ và $L$ là một trường số, $e$ và $f$ là [[ramification-index-prime|chỉ số phân nhánh]] và [[residue-degree|bậc thặng dư]] của một iđêan nguyên tố. Bất đẳng thức có thể là ngặt: với $\mathbb{Q}(i)$ và một chỗ nằm trên 5, ta có $e = f = 1$ và $n = 2$. Hai chỗ nằm trên 5 chia nhau bậc của mở rộng. Chương 5 chứng tỏ rằng $L$ luôn có ít nhất một giá trị tuyệt đối thác triển giá trị tuyệt đối của $K$, và đếm các giá trị tuyệt đối đó.
 
-::: corollary cor:lcmp-discrete-extension (Định giá rời rạc và trường thặng dư hữu hạn)
+::: corollary cor:lcmp-discrete-extension (Định giá rời rạc và trường thặng dư hữu hạn) {lean="none: chứng minh cần chặn ef không vượt quá n, mà thư viện này chưa phát biểu"}
 Cho $L$ và $K$ như trong bổ đề. Nếu $K$ có định giá rời rạc thì $L$ cũng vậy. Nếu trường thặng dư của $K$ hữu hạn thì trường thặng dư của $L$ cũng vậy.
 :::
 
@@ -38,7 +38,7 @@ Cho $c < 1$ sinh ra $\lvert K^\times \rvert$. Với $y \in L^\times$, lũy thừ
 Một **trường toàn cục** là một trường số hoặc một mở rộng hữu hạn của trường $\mathbb{F}_q(t)$ với $\mathbb{F}_q$ là một trường hữu hạn.
 :::
 
-::: proposition prop:lcmp-global (Các bổ sung đầy đủ của trường toàn cục)
+::: proposition prop:lcmp-global (Các bổ sung đầy đủ của trường toàn cục) {lean="none: chứng minh cần tính hữu hạn của các trường thặng dư của một trường toàn cục, mà thư viện này chưa phát biểu"}
 Cho $F$ là một trường toàn cục với một giá trị tuyệt đối phi Archimedes không tầm thường. Khi đó bổ sung đầy đủ của $F$ là một trường địa phương.
 :::
 

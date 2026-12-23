@@ -10,7 +10,7 @@ This is a homomorphism of additive groups. For $n = 1$ it is $y \mapsto y^p - y$
 
 ## The additive form of Hilbert's Theorem 90
 
-::: lemma lem:lwit-hilbert90 (Hilbert 90 for Witt vectors)
+::: lemma lem:lwit-hilbert90 (Hilbert 90 for Witt vectors) {lean="none: Mathlib has Hilbert 90 for the multiplicative group, but not for Witt vectors"}
 Let $L/K$ be a Galois extension of fields of characteristic $p$, whose group is cyclic of order $m$ with the generator $\sigma$. For $y \in W_n(L)$ let $\operatorname{Tr}(y) = \sum_{j = 0}^{m - 1} \sigma^j(y)$.
 
 1. $\operatorname{Tr}$ maps $W_n(L)$ onto $W_n(K)$.
@@ -27,7 +27,7 @@ So $z = -z'$ has the property.
 
 ## The theorem
 
-::: theorem thm:lwit-artin-schreier (Cyclic extensions of degree $p^n$)
+::: theorem thm:lwit-artin-schreier (Cyclic extensions of degree $p^n$) {lean="none: Mathlib has no Artin-Schreier-Witt theory"}
 Let $K$ be a field of characteristic $p$, $n \geq 1$ and $a \in W_n(K)$.
 
 1. The equation $\wp(y) = a$ has a solution $y \in W_n(K_s)$. All solutions are $y + u$ with $u \in \mathbb{Z}/p^n$. The field $K(y) = K(y_0, \dots, y_{n - 1})$ is Galois over $K$ and does not depend on the choice of $y$. The map $\sigma \mapsto \sigma(y) - y$ is an injective homomorphism $\operatorname{Gal}(K(y)/K) \to \mathbb{Z}/p^n$. So $K(y)/K$ is cyclic of a degree that divides $p^n$.

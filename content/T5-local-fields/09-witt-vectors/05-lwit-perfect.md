@@ -4,7 +4,7 @@ title: Perfect rings
 
 A ring $A$ of characteristic $p$ is *perfect* if the Frobenius map $a \mapsto a^p$ is bijective on $A$. Then each $a \in A$ has exactly one $p^n$-th root in $A$, written $a^{1/p^n}$. Perfect fields of characteristic $p$ are perfect in this sense. So is the ring of all polynomials over $\mathbb{F}_p$ in $t$, $t^{1/p}$, $t^{1/p^2}, \ldots$ For such rings $W(A)$ is a ring that we know well.
 
-::: theorem thm:lwit-perfect (Witt vectors of a perfect ring)
+::: theorem thm:lwit-perfect (Witt vectors of a perfect ring) {lean="none: Mathlib has the Witt vectors of a perfect field as a discrete valuation ring, but not the case of a perfect ring"}
 Let $A$ be a perfect ring of characteristic $p$.
 
 1. $p$ is not a zero divisor in $W(A)$.
@@ -22,13 +22,13 @@ For part 4 let $b = x_i^{1/p^i}$. Then $V^i[x_i] = V^iF^i([b]) = p^i[b]$, and @e
 
 In the limit $x = \sum_{i \geq 0} [x_i^{1/p^i}]p^i$. These are the coordinates of @eq:lwit-coordinates. The three properties of $W(A)$ get a name.
 
-::: definition def:lwit-strict (Strict p-ring)
+::: definition def:lwit-strict (Strict p-ring) {lean="none: this library has no strict p-rings yet"}
 A ring $B$ is a **strict p-ring** if $p$ is not a zero divisor in $B$, the map $B \to \varprojlim B/p^nB$ is bijective, and $B/pB$ is a perfect ring of characteristic $p$.
 :::
 
 So $W(A)$ is a strict $p$-ring for each perfect ring $A$ of characteristic $p$. We will show that there are no others, and that maps lift. For later use we allow a target ring with a more general filtration.
 
-::: theorem thm:lwit-universal (Maps lift to Witt vectors)
+::: theorem thm:lwit-universal (Maps lift to Witt vectors) {lean="none: Mathlib has no universal property of the Witt vectors of a perfect ring"}
 Let $A$ be a perfect ring of characteristic $p$. Let $B$ be a ring with an ideal $J$ such that $p \in J$ and the map $B \to \varprojlim B/J^n$ is bijective. Let $h: A \to B/J$ be a ring homomorphism.
 
 1. There is exactly one ring homomorphism $H: W(A) \to B$ such that $H(x)$ lies in the class $h(x_0)$ modulo $J$ for all $x \in W(A)$.

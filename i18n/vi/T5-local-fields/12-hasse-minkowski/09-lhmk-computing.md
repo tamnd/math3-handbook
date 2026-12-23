@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/T5-local-fields/12-hasse-minkowski/09-lhmk-computing.md
-source_hash: "431f7788"
+source_hash: "be36574c"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ với các số nguyên $a$ và $b$ không có nhân tử bình phương, như t
 6. Trả về $x = z_1 + tx_1$, $y = b_1my_1$, $z = tz_1 + ax_1$.
 :::
 
-::: proposition prop:lhmk-conic (Phép xuống thang là đúng)
+::: proposition prop:lhmk-conic (Phép xuống thang là đúng) {lean="none: thư viện này chưa có phép xuống thang trên các đường cônic"}
 @alg:lhmk-conic dừng sau hữu hạn bước. Nếu nó trả về một bộ ba thì đó là một nghiệm của $z^2 = ax^2 + by^2$. Nếu nó trả về “không có” thì có một chỗ $v$ với $(a, b)_v = -1$.
 :::
 
@@ -138,7 +138,7 @@ Thuật toán cần các số không có nhân tử bình phương. Cho $a = 3$ 
 
 Định lý Hasse-Minkowski đúng với nhiều trường hơn. Một *trường số* là một mở rộng hữu hạn của $\mathbb{Q}$. Các chỗ của nó là các lớp của các giá trị tuyệt đối trên nó, như trong @def:labs-place, và mỗi chỗ có một bổ sung đầy đủ.
 
-::: theorem thm:lhmk-global-fields (Hasse)
+::: theorem thm:lhmk-global-fields (Hasse) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Cho $K$ là một trường số, hoặc một mở rộng hữu hạn của $\mathbb{F}_q(t)$ với $q$ lẻ. Một dạng toàn phương trên $K$ có nghiệm trên $K$ khi và chỉ khi nó có nghiệm trên bổ sung đầy đủ $K_v$ với mỗi chỗ $v$ của $K$.
 :::
 

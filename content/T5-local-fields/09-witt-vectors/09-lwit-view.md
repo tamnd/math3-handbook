@@ -6,7 +6,7 @@ $W$ leads from characteristic $p$ to characteristic $0$. There is also a way bac
 $$ x = (x^{(0)}, x^{(1)}, x^{(2)}, \ldots) , \qquad x^{(m)} \in \mathcal{O} , \quad (x^{(m + 1)})^p = x^{(m)} . $$ {#eq:lwit-tilt}
 So $x$ is an element $x^{(0)}$ with a choice of a $p$-th root, a $p$-th root of this root, and so on.
 
-::: proposition prop:lwit-tilt (A perfect ring from $\mathbb{C}_p$)
+::: proposition prop:lwit-tilt (A perfect ring from $\mathbb{C}_p$) {lean="none: Mathlib has the tilt of a ring with its valuation, but not its identification with the ring of the book for the complex p-adic numbers"}
 With the operations
 $$ (xy)^{(m)} = x^{(m)}y^{(m)} , \qquad (x + y)^{(m)} = \lim_{j \to \infty} (x^{(m + j)} + y^{(m + j)})^{p^j} $$ {#eq:lwit-tilt-sum}
 $R$ is an integral domain and a perfect ring of characteristic $p$. The function $\lvert x \rvert = \lvert x^{(0)} \rvert$ satisfies $\lvert xy \rvert = \lvert x \rvert\lvert y \rvert$ and $\lvert x + y \rvert \leq \max(\lvert x \rvert, \lvert y \rvert)$. The map $R \to \mathcal{O}/p\mathcal{O}$, $x \mapsto x^{(0)} + p\mathcal{O}$, is a surjective ring homomorphism.

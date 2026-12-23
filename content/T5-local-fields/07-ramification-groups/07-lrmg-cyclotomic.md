@@ -6,7 +6,7 @@ Let $p$ be a prime, $\zeta$ a root of unity of order $p^n$ with $n \geq 1$, and 
 $$ G(m) = \{a \in (\mathbb{Z}/p^n)^\times : a \equiv 1 \pmod{p^m}\} . $$ {#eq:lrmg-congruence-group}
 So $G(0) = G$ and $G(n) = 1$. For $m > n$ we also put $G(m) = 1$.
 
-::: proposition prop:lrmg-cyclotomic (Ramification groups of the cyclotomic fields)
+::: proposition prop:lrmg-cyclotomic (Ramification groups of the cyclotomic fields) {lean="none: Mathlib has no p-adic cyclotomic fields"}
 1. Let $a \not\equiv 1 \pmod{p^n}$, and let $p^m$ be the largest power of $p$ that divides $a - 1$. Then $i_G(\sigma_a) = p^m$.
 2. We have $G_u = G$ for $-1 \leq u \leq 0$. For $1 \leq m \leq n$ and $p^{m - 1} - 1 < u \leq p^m - 1$ we have $G_u = G(m)$.
 3. $\varphi_{L/\mathbb{Q}_p}(p^m - 1) = m$ for $0 \leq m \leq n$.

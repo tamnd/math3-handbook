@@ -40,7 +40,7 @@ The element $[a]$ is called the **Teichmüller representative** of $a$. We have 
 $$ x = \sum_{i \geq 0} [a_i]\pi^i , \qquad a_i \in k , $$ {#eq:lcdv-teichmuller-digits}
 with exactly one sequence $a_0, a_1, a_2, \ldots$
 
-::: corollary cor:lcdv-teichmuller-finite (Finite residue fields)
+::: corollary cor:lcdv-teichmuller-finite (Finite residue fields) {lean="none: the proof needs the limit of the powers x to the q to the n, which this library has not stated yet"}
 Let $k$ be a finite field with $q$ elements. Then the $[a]$ with $a \neq 0$ are the $q - 1$ roots of unity in $K$ of order prime to $p$. For each $x \in \mathcal{O}_K$ in the class $a$ we have $[a] = \lim x^{q^n}$.
 :::
 

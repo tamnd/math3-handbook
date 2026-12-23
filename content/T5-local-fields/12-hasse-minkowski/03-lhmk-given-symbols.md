@@ -4,7 +4,7 @@ title: A number with given symbols
 
 In the proof of the theorem for four variables we will need a rational number $x$ that has a given symbol with some fixed numbers at every place. The local field $\mathbb{Q}_v$ says which signs we want at $v$. Is there one $x$ for all places at once? The product formula is an obstruction. It turns out that it is the only one.
 
-::: theorem thm:lhmk-given-symbols (Given symbols)
+::: theorem thm:lhmk-given-symbols (Given symbols) {lean="none: the proof needs the product formula for the Hilbert symbol, which this library has not stated yet"}
 Let $a_1, \dots, a_m \in \mathbb{Q}^\times$, and for each $i = 1, \dots, m$ and each place $v$ let $s_{i,v} \in \{1, -1\}$ be a sign. There is an $x \in \mathbb{Q}^\times$ with
 $$ (a_i, x)_v = s_{i,v} \qquad \text{for all } i \text{ and all } v $$ {#eq:lhmk-given-symbols}
 if and only if the following three conditions hold:
@@ -46,7 +46,7 @@ The first idea is $x = 35$. But then $(3, 35)_2 = -1$ and $(3, 35)_3 = \left(\fr
 So $3X^2 + 385Y^2 = Z^2$ has a zero in all fields $\mathbb{Q}_v$ except $\mathbb{Q}_5$ and $\mathbb{Q}_7$.
 :::
 
-::: corollary cor:lhmk-even-sets (Each even set occurs)
+::: corollary cor:lhmk-even-sets (Each even set occurs) {lean="none: the proof needs the theorem on given symbols, which this library has not stated yet"}
 Let $B$ be a finite set of places of $\mathbb{Q}$ with an even number of elements. There is a form of rank $3$ over $\mathbb{Q}$ that has no zero in $\mathbb{Q}_v$ for $v \in B$ and has one for all other $v$.
 :::
 

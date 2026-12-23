@@ -9,7 +9,7 @@ Emil Artin expected that $\mathbb{Q}_p$ is a $C_2$ field. The evidence was good.
 We begin with a form of degree $4$ in three variables:
 $$ h(x, y, z) = x^2yz + xy^2z + xyz^2 + x^2y^2 + y^2z^2 + z^2x^2 - x^4 - y^4 - z^4 . $$ {#eq:lpos-terjanian-block}
 
-::: lemma lem:lpos-terjanian (Residues of the block)
+::: lemma lem:lpos-terjanian (Residues of the block) {lean="none: the proof is long and is left to a later pass"}
 Let $x, y, z \in \mathbb{Z}_2$. If at least one of them is odd, then $h(x, y, z) \equiv 3 \pmod 4$. If all three are even, then $h(x, y, z) \equiv 0 \pmod{16}$.
 :::
 
@@ -24,7 +24,7 @@ The second statement is clear from the degree $4$. For the first we write $h = x
 Three blocks give a form in nine variables, and two copies of it with the factors $1$ and $4$ give $18$ variables (@fig:lpos-terjanian):
 $$ \begin{aligned} f(x_1, \dots, x_9) &= h(x_1, x_2, x_3) + h(x_4, x_5, x_6) + h(x_7, x_8, x_9) , \\ F(x_1, \dots, x_{18}) &= f(x_1, \dots, x_9) + 4f(x_{10}, \dots, x_{18}) . \end{aligned} $$ {#eq:lpos-terjanian}
 
-::: theorem thm:lpos-terjanian (Terjanian's form)
+::: theorem thm:lpos-terjanian (Terjanian's form) {lean="none: the proof needs the lemma on the residues of the block, which this library has not stated yet"}
 The form $F$ of degree $4$ in $18$ variables has only the trivial zero in $\mathbb{Q}_2$. So $\mathbb{Q}_2$ is not a $C_2$ field.
 :::
 
@@ -48,7 +48,7 @@ With four blocks $f$ would have the value $4 \cdot 3 \equiv 0 \pmod 4$ at a poin
 
 The conjecture of Artin is false, but it is not far from the truth.
 
-::: theorem thm:lpos-ax-kochen (Theorem of Ax and Kochen, stated without proof)
+::: theorem thm:lpos-ax-kochen (Theorem of Ax and Kochen, stated without proof) {lean="none: the book states this result without a proof"}
 For each $d \geq 1$ there is a finite set $S_d$ of prime numbers with the following property. If $p \notin S_d$, then each form of degree $d$ over $\mathbb{Q}_p$ in more than $d^2$ variables has a nontrivial zero in $\mathbb{Q}_p$.
 :::
 
@@ -70,7 +70,7 @@ So the two rings are isomorphic. For $n = 0$ this says only that the residue fie
 
 In the limit the common part determines all finite extensions.
 
-::: theorem thm:lpos-fontaine-wintenberger (Theorem of Fontaine and Wintenberger, stated without proof)
+::: theorem thm:lpos-fontaine-wintenberger (Theorem of Fontaine and Wintenberger, stated without proof) {lean="none: the book states this result without a proof"}
 The absolute Galois groups of $K_\infty$ and of $E_\infty$ are isomorphic as topological groups.
 :::
 

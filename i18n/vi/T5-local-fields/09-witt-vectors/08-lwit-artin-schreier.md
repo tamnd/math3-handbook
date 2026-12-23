@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng cyclic bậc p^n"
 source: content/T5-local-fields/09-witt-vectors/08-lwit-artin-schreier.md
-source_hash: "3feb34c6"
+source_hash: "5a91946a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ \wp: W_n(A) \to W_n(A) , \qquad \wp(y) = F(y) - y . $$ {#eq:lwit-wp}
 
 ## Dạng cộng tính của Định lý 90 của Hilbert
 
-::: lemma lem:lwit-hilbert90 (Định lý 90 của Hilbert cho các vectơ Witt)
+::: lemma lem:lwit-hilbert90 (Định lý 90 của Hilbert cho các vectơ Witt) {lean="none: Mathlib có định lý Hilbert 90 cho nhóm nhân, nhưng không có cho vectơ Witt"}
 Cho $L/K$ là một mở rộng Galois giữa các trường có đặc số $p$, với nhóm Galois cyclic cấp $m$ và phần tử sinh $\sigma$. Với $y \in W_n(L)$, đặt $\operatorname{Tr}(y) = \sum_{j = 0}^{m - 1} \sigma^j(y)$.
 
 1. Ánh xạ $\operatorname{Tr}$ là một toàn ánh từ $W_n(L)$ lên $W_n(K)$.
@@ -31,7 +31,7 @@ Vậy $z = -z'$ có tính chất cần tìm.
 
 ## Định lý
 
-::: theorem thm:lwit-artin-schreier (Các mở rộng cyclic bậc $p^n$)
+::: theorem thm:lwit-artin-schreier (Các mở rộng cyclic bậc $p^n$) {lean="none: Mathlib không có lý thuyết Artin-Schreier-Witt"}
 Cho $K$ là một trường có đặc số $p$, $n \geq 1$ và $a \in W_n(K)$.
 
 1. Phương trình $\wp(y) = a$ có một nghiệm $y \in W_n(K_s)$. Tất cả các nghiệm là các vectơ $y + u$ với $u \in \mathbb{Z}/p^n$. Trường $K(y) = K(y_0, \dots, y_{n - 1})$ là mở rộng Galois của $K$ và không phụ thuộc vào cách chọn $y$. Ánh xạ $\sigma \mapsto \sigma(y) - y$ là một đồng cấu đơn ánh $\operatorname{Gal}(K(y)/K) \to \mathbb{Z}/p^n$. Do đó $K(y)/K$ là mở rộng cyclic có bậc là một ước của $p^n$.

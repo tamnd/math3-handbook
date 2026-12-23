@@ -12,7 +12,7 @@ If $K$ has characteristic $p > 0$, then $p = 0$ in $\mathcal{O}_K$ and in $k$. S
 
 In mixed characteristic no field $k_0 \subset \mathcal{O}_K$ can represent $k$. The field $k_0$ would contain $\mathbb{Q}$, but $\frac1p \notin \mathcal{O}_K$. In equal characteristic such a field exists.
 
-::: theorem thm:lcdv-equal-characteristic (Equal characteristic)
+::: theorem thm:lcdv-equal-characteristic (Equal characteristic) {lean="none: Mathlib has no coefficient fields of complete discrete valuation rings"}
 Let $K$ and $k$ have the same characteristic, and let $k$ be perfect.
 
 1. The ring $\mathcal{O}_K$ contains a field $k_0$ that is mapped isomorphically to $k$ by the reduction.

@@ -1,7 +1,7 @@
 ---
 title: "Khai triển theo một phần tử đơn trị hóa"
 source: content/T5-local-fields/02-completions/04-lcmp-expansion.md
-source_hash: "cbe7432b"
+source_hash: "74279921"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $K$ có định giá rời rạc với phần tử đơn trị hóa $\pi$. Một *hệ đại diện* là một tập $S \subseteq \mathcal{O}_K$ chứa đúng một phần tử của mỗi lớp thặng dư trong $k = \mathcal{O}_K/\mathfrak{m}_K$. Ta luôn lấy $0 \in S$. Với $\mathbb{Q}_p$, lựa chọn thông thường là $S = \{0, 1, \ldots, p - 1\}$. Các chữ số $-2, -1, 0, 1, 2$ với $p = 5$ cũng được phép.
 
-::: theorem thm:lcmp-expansion (Khai triển theo một phần tử đơn trị hóa)
+::: theorem thm:lcmp-expansion (Khai triển theo một phần tử đơn trị hóa) {lean="none: Mathlib không có khai triển theo phần tử đơn trị hóa cho một trường đầy đủ với định giá rời rạc"}
 Cho $K$ đầy đủ với định giá rời rạc, cho $\pi$ là một phần tử đơn trị hóa, và cho $S$ là một hệ đại diện với $0 \in S$.
 
 1. Với mỗi $m \in \mathbb{Z}$ và mọi $s_i \in S$, chuỗi $\sum_{i \geq m} s_i\pi^i$ hội tụ trong $K$.
@@ -56,7 +56,7 @@ Tập chữ số này không đóng với phép nhân, vì $t \cdot t = -1 + P$.
 
 Biết $n$ chữ số đầu của $x \in \mathcal{O}_K$ thì biết lớp của $x$ modulo $\pi^n$, và ngược lại. Vậy một phần tử của $\mathcal{O}_K$ cũng chính là một dãy các lớp khớp với nhau. [[inverse-limit|Giới hạn ngược]] của các vành $\mathcal{O}_K/\pi^n\mathcal{O}_K$ diễn đạt chính xác điều này. Các phần tử của nó là các dãy $(x_n)$ với $x_n \in \mathcal{O}_K/\pi^n\mathcal{O}_K$ và $x_{n + 1} \mapsto x_n$. Tôpô của nó là tôpô thô nhất sao cho mỗi phép chiếu lên một vành $\mathcal{O}_K/\pi^n\mathcal{O}_K$ với tôpô rời rạc là liên tục.
 
-::: proposition prop:lcmp-limit ($\mathcal{O}_K$ là một giới hạn ngược)
+::: proposition prop:lcmp-limit ($\mathcal{O}_K$ là một giới hạn ngược) {lean="none: Mathlib có bổ sung đầy đủ adic của một vành, nhưng không có liên hệ của nó với tôpô của giá trị tuyệt đối"}
 Cho $K$ có định giá rời rạc với phần tử đơn trị hóa $\pi$.
 
 1. Nếu $K$ đầy đủ thì

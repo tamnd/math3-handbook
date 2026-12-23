@@ -4,7 +4,7 @@ title: One generator for the integers
 
 In the opening it was enough to look at one element, because $\mathcal{O}_L = \mathbb{Z}_2[\Pi]$. We now show that one element is enough in general.
 
-::: theorem thm:lrmg-monogenic (One generator)
+::: theorem thm:lrmg-monogenic (One generator) {lean="none: the proof needs the largest unramified subfield and Eisenstein generators, which Mathlib does not have"}
 Let $K$ be complete with a discrete valuation, and let $L/K$ be a finite extension with a separable residue extension $\ell/k$. Then there is an element $x \in \mathcal{O}_L$ with $\mathcal{O}_L = \mathcal{O}_K[x]$.
 :::
 
@@ -42,7 +42,7 @@ For a local field the residue field is finite, and each finite extension of it i
 
 From now on we use one generator to measure automorphisms.
 
-::: lemma lem:lrmg-one-element (One element measures)
+::: lemma lem:lrmg-one-element (One element measures) {lean="none: the proof is long and is left to a later pass"}
 Let $L/K$ be a finite Galois extension with the group $G$, and let $\mathcal{O}_L = \mathcal{O}_K[x]$. Then for $\sigma \in G$ and $y \in \mathcal{O}_L$
 $$ v_L(\sigma(y) - y) \geq v_L(\sigma(x) - x) . $$ {#eq:lrmg-one-element}
 :::

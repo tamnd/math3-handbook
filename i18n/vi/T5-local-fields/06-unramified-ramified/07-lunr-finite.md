@@ -1,14 +1,14 @@
 ---
 title: "Có bao nhiêu mở rộng?"
 source: content/T5-local-fields/06-unramified-ramified/07-lunr-finite.md
-source_hash: "f6e7e121"
+source_hash: "11171d6c"
 translator: agent
 reviewed_by: ""
 ---
 
 Trường $\mathbb{Q}$ có vô số mở rộng bậc hai, còn $\mathbb{Q}_2$ có bảy. Trong mục này, ta chứng tỏ rằng số mở rộng là hữu hạn với mỗi bậc không chia hết cho đặc số, và ta gán trọng số cho các mở rộng.
 
-::: theorem thm:lunr-finitely-many (Chỉ có hữu hạn mở rộng với bậc cho trước)
+::: theorem thm:lunr-finitely-many (Chỉ có hữu hạn mở rộng với bậc cho trước) {lean="none: chứng minh cần bổ đề Krasner cho các họ đa thức Eisenstein và tính compact của các hệ số của chúng, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương, và cho $n \geq 1$ không chia hết cho đặc số của $K$. Khi đó $\bar K$ chỉ chứa hữu hạn mở rộng của $K$ có bậc $n$.
 :::
 
@@ -28,7 +28,7 @@ Vành $\mathcal{O}_K$ là compact (@thm:lcmp-locally-compact), và $\mathfrak{m}
 
 Với $n = 2$, ta biết số các mở rộng.
 
-::: proposition prop:lunr-quadratic (Các mở rộng bậc hai)
+::: proposition prop:lunr-quadratic (Các mở rộng bậc hai) {lean="none: chứng minh cần các lớp bình phương của một trường địa phương, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương mà trường thặng dư có $q$ phần tử, và giả sử đặc số khác $2$.
 
 1. Nếu $q$ lẻ thì $K$ có ba mở rộng bậc hai. Mở rộng $K(\sqrt\varepsilon)$ không phân nhánh, trong đó $\varepsilon$ là một phần tử khả nghịch có lớp không phải là một bình phương. Các mở rộng $K(\sqrt\pi)$ và $K(\sqrt{\varepsilon\pi})$ phân nhánh.
@@ -45,7 +45,7 @@ Một cách đếm tinh hơn gán cho mỗi trường một trọng số. Cách 
 $$ d(L) = v_K(\operatorname{disc} g) = v_L(g'(\Pi)) . $$ {#eq:lunr-d}
 Hai giá trị này bằng nhau, vì $\operatorname{disc} g = \pm N_{L/K}(g'(\Pi))$ và $f(L/K) = 1$ (@thm:lext-ef).
 
-::: lemma lem:lunr-discriminant (Số $d(L)$ chỉ phụ thuộc vào $L$)
+::: lemma lem:lunr-discriminant (Số $d(L)$ chỉ phụ thuộc vào $L$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Số $d(L)$ là như nhau với mọi phần tử đơn trị hóa $\Pi$ của $L$. Nếu $g(x)$ có các hệ số $a_i$, với $a_n = 1$, thì
 $$ d(L) = \min_{1 \leq i \leq n} \bigl( n\,v_K(ia_i) + i - 1 \bigr) . $$ {#eq:lunr-d-formula}
 Do đó $d(L) \geq n - 1$, và đẳng thức xảy ra khi và chỉ khi $L/K$ là hiền.
@@ -83,7 +83,7 @@ Ta không chứng minh điều này. Ý tưởng như sau. Ta ánh xạ mỗi ph
 
 Lớp của $L$ gồm $n/\lvert \operatorname{Aut}(L/K) \rvert$ trường con của $\bar K$. Tổng của mọi tỉ lệ là $1$. Do đó tổng của $q^{-(d(L) - n + 1)}$ lấy theo tất cả các trường con $L$ này của $\bar K$ là $n$.
 
-::: theorem thm:lunr-mass (Công thức khối lượng Serre, phát biểu không chứng minh)
+::: theorem thm:lunr-mass (Công thức khối lượng Serre, phát biểu không chứng minh) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Cho $K$ là một trường địa phương mà trường thặng dư có $q$ phần tử, và cho $n \geq 1$. Khi đó
 $$ \sum_{L} q^{-(d(L) - n + 1)} = n , $$ {#eq:lunr-mass}
 trong đó $L$ chạy qua các mở rộng tách được phân nhánh hoàn toàn của $K$ có bậc $n$ trong $\bar K$.

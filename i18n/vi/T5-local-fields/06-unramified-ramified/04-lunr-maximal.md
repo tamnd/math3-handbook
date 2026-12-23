@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng không phân nhánh cực đại"
 source: content/T5-local-fields/06-unramified-ramified/04-lunr-maximal.md
-source_hash: "0865b157"
+source_hash: "62e0e026"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Cho $K$ là một trường đầy đủ với một định giá rời rạc, v
 
 Do đó trong một trường cho trước, có một mở rộng không phân nhánh lớn nhất.
 
-::: corollary cor:lunr-inertia-field (Phần không phân nhánh lớn nhất)
+::: corollary cor:lunr-inertia-field (Phần không phân nhánh lớn nhất) {lean="none: Mathlib có nhóm quán tính của một iđêan nguyên tố, nhưng không có trường con không phân nhánh lớn nhất của một mở rộng của các trường đầy đủ"}
 Cho $L/K$ là một mở rộng hữu hạn có mở rộng thặng dư $\ell/k$ tách được. Có một trường $L_0$ với $K \subseteq L_0 \subseteq L$ sao cho $L_0$ không phân nhánh trên $K$ và chứa mọi mở rộng không phân nhánh của $K$ trong $L$. Trường thặng dư của $L_0$ là $\ell$, và
 $$ [L_0 : K] = f(L/K) , \qquad [L : L_0] = e(L/K) = e(L/L_0) , \qquad f(L/L_0) = 1 . $$ {#eq:lunr-two-steps}
 :::
@@ -39,13 +39,13 @@ Cho $E \subseteq L$ là một mở rộng không phân nhánh của $K$. Khi đ�
 Đặt $L = \mathbb{Q}_2(\sqrt2, \sqrt{10})$. Trường này chứa $\sqrt5$, nên $L_0 = \mathbb{Q}_2(\sqrt5)$, với $e = f = 2$. Các trường $\mathbb{Q}_2(\sqrt2)$ và $\mathbb{Q}_2(\sqrt{10})$ có $e = 2$ và $f = 1$, vậy mà trường hợp thành của chúng có $f = 2$. Do đó phần 3 của mệnh đề không có điều tương tự cho $f = 1$. Cũng không có trường con lớn nhất với $f = 1$, và $L$ là trường hợp thành của $L_0$ với mỗi trường trong hai trường này.
 :::
 
-::: definition def:lunr-maximal (Mở rộng không phân nhánh cực đại)
+::: definition def:lunr-maximal (Mở rộng không phân nhánh cực đại) {lean="none: định nghĩa dùng các mở rộng không phân nhánh của một trường đầy đủ trong một bao đóng đại số, mà thư viện này chưa phát biểu"}
 **Mở rộng không phân nhánh cực đại** $K^{ur}$ của $K$ là hợp của mọi mở rộng không phân nhánh hữu hạn của $K$ trong $\bar K$.
 :::
 
 Theo phần 3 của mệnh đề, hai phần tử bất kỳ của $K^{ur}$ nằm trong cùng một mở rộng không phân nhánh hữu hạn. Do đó $K^{ur}$ là một trường, và một mở rộng của $K$ trong $\bar K$ không phân nhánh khi và chỉ khi nó nằm trong $K^{ur}$.
 
-::: theorem thm:lunr-maximal (Trường thặng dư và nhóm Galois)
+::: theorem thm:lunr-maximal (Trường thặng dư và nhóm Galois) {lean="none: phát biểu dùng mở rộng không phân nhánh cực đại, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường đầy đủ với một định giá rời rạc. Gọi $\bar k$ là trường thặng dư của $\bar K$, và gọi $k_s$ là tập các phần tử của $\bar k$ tách được trên $k$.
 
 1. Mở rộng $K^{ur}/K$ là mở rộng Galois. Nhóm giá trị của $K^{ur}$ là nhóm giá trị của $K$, và trường thặng dư của nó là $k_s$.

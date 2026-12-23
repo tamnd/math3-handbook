@@ -1,7 +1,7 @@
 ---
 title: "Đa giác Newton"
 source: content/T5-local-fields/05-extensions/05-lext-newton-polygon.md
-source_hash: "bda5ec70"
+source_hash: "8b141b27"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ta có thể đọc được độ lớn của các nghiệm của $g(x)$ từ �
 
 Các hệ số góc tăng từ trái sang phải, và tổng các độ dài bằng $n$. Các đầu mút của các cạnh được gọi là các *đỉnh*. Mỗi đỉnh là một trong các điểm $(i, v(a_i))$.
 
-::: theorem thm:lext-newton-polygon (Các cạnh và các nghiệm)
+::: theorem thm:lext-newton-polygon (Các cạnh và các nghiệm) {lean="none: chứng minh cần các hệ số góc của đa giác Newton, mà Mathlib không có"}
 Cho $L$ là một mở rộng của $K$ mà trong đó $g(x)$ là tích của các nhân tử bậc nhất, với một giá trị tuyệt đối thác triển giá trị tuyệt đối của $K$. Nếu đa giác Newton của $g(x)$ có một cạnh với hệ số góc $-m$ và độ dài $l$ thì đúng $l$ nghiệm của $g(x)$ trong $L$ có định giá $m$, kể cả bội. Mọi nghiệm đều có định giá thuộc loại này.
 :::
 
@@ -30,7 +30,7 @@ Gọi $h$ là hàm trên $[0, n]$ với $h(n - i) = s_i$ và tuyến tính giữ
 
 Định lý này không cần một trường đầy đủ. Nếu $K$ đầy đủ thì đa giác còn cho biết $g(x)$ phân tích trên $K$ như thế nào.
 
-::: corollary cor:lext-slopes (Một nhân tử cho mỗi hệ số góc)
+::: corollary cor:lext-slopes (Một nhân tử cho mỗi hệ số góc) {lean="none: chứng minh cần định lý về các cạnh và các nghiệm, mà thư viện này chưa phát biểu"}
 Cho $K$ đầy đủ, và cho đa giác của $g(x)$ có các cạnh với các hệ số góc $-m_1, \dots, -m_r$ và các độ dài $l_1, \dots, l_r$. Khi đó $g = a_n g_1 \cdots g_r$ với các đa thức $g_j \in K[x]$ có bậc $l_j$ và có hệ số cao nhất 1, và mọi nghiệm của $g_j(x)$ đều có định giá $m_j$. Nói riêng, đa giác của một đa thức bất khả quy chỉ có một cạnh.
 :::
 
@@ -50,7 +50,7 @@ Xét $g(x) = x^3 + 2x^2 + 2x + 8$ trên $\mathbb{Q}_2$. Các điểm là $(0, 3)
 Đa giác của $x^2 - 1$ trên $\mathbb{Q}_p$ có một cạnh với hệ số góc $0$, và đa thức này khả quy. Đa giác chỉ nhận ra định giá của các nghiệm. Mệnh đề tiếp theo xét cả các lớp thặng dư của chúng.
 :::
 
-::: corollary cor:lext-product (Đa giác của một tích)
+::: corollary cor:lext-product (Đa giác của một tích) {lean="none: phát biểu dùng các cạnh của đa giác Newton, mà Mathlib không có"}
 Cho $g, h \in K[x]$ với $g(0)h(0) \neq 0$. Các cạnh của đa giác Newton của $g(x)h(x)$ là các cạnh của hai đa giác, xếp theo thứ tự của các hệ số góc. Hai cạnh có cùng hệ số góc được nối thành một cạnh.
 :::
 
@@ -75,7 +75,7 @@ Cho định giá của $K$ là rời rạc với $v = v_K$, và cho $S$ là mộ
 $$ r(y) = \sum_{j = 0}^{l/e} \overline{\pi^{jh - v(a_{i_0})}a_{i_0 + je}} \; y^j \in k[y] . $$ {#eq:lext-residual}
 Lớp của $\pi^{jh - v(a_{i_0})}a_{i_0 + je}$ khác $0$ khi và chỉ khi điểm ứng với $a_{i_0 + je}$ nằm trên $S$. Vậy $r(y)$ có bậc $l/e$, và $r(0) \neq 0$.
 
-::: proposition prop:lext-residual (Các nghiệm trên một cạnh)
+::: proposition prop:lext-residual (Các nghiệm trên một cạnh) {lean="none: phát biểu dùng các cạnh của đa giác Newton, mà Mathlib không có"}
 Cho $K$ đầy đủ với một định giá rời rạc, và gọi $\alpha_1, \dots, \alpha_l$ là các nghiệm của $g(x)$ có định giá $m = \frac he$. Gọi $\beta_i \in \bar k$ là lớp của $\alpha_i^e/\pi^h$ trong trường thặng dư của $\bar K$.
 
 1. Ta có $\prod_{i = 1}^{l}(y - \beta_i) = c\,r(y)^e$ với một hằng số $c \in k^\times$.

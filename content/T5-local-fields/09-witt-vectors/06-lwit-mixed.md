@@ -4,7 +4,7 @@ title: Complete rings of mixed characteristic
 
 In equal characteristic $K \cong k((t))$ by @thm:lcdv-equal-characteristic: the ring $\mathcal{O}_K$ contains a copy of $k$. In mixed characteristic it cannot contain $k$, because $p \neq 0$ in $\mathcal{O}_K$. But it contains a copy of $W(k)$, and this is the best replacement. As before, $e_K = v_K(p)$ is the absolute ramification index.
 
-::: theorem thm:lwit-mixed (Mixed characteristic with a perfect residue field)
+::: theorem thm:lwit-mixed (Mixed characteristic with a perfect residue field) {lean="none: the proof needs the universal property of the Witt vectors, which Mathlib does not have"}
 Let $K$ be a field of characteristic $0$, complete for a discrete valuation, with a perfect residue field $k$ of characteristic $p$. Let $e = e_K$.
 
 1. There is exactly one ring homomorphism $\iota: W(k) \to \mathcal{O}_K$ such that $\iota(x)$ lies in the class $x_0$ for all $x \in W(k)$. It is injective, and $\iota(x) = \sum_{i \geq 0} [x_i^{1/p^i}]\,p^i$ with the Teichmüller representatives in $\mathcal{O}_K$.

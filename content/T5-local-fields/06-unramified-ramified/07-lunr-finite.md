@@ -4,7 +4,7 @@ title: How many extensions?
 
 $\mathbb{Q}$ has infinitely many quadratic extensions, and $\mathbb{Q}_2$ has seven. In this section we show that such a number is finite for each degree that is not divisible by the characteristic, and we weigh the extensions.
 
-::: theorem thm:lunr-finitely-many (Finitely many extensions of a given degree)
+::: theorem thm:lunr-finitely-many (Finitely many extensions of a given degree) {lean="none: the proof needs Krasner's lemma for families of Eisenstein polynomials and the compactness of their coefficients, which this library has not stated yet"}
 Let $K$ be a local field, and let $n \geq 1$ be not divisible by the characteristic of $K$. Then $\bar K$ contains only finitely many extensions of $K$ of degree $n$.
 :::
 
@@ -24,7 +24,7 @@ The condition on $n$ is necessary. In characteristic $p$ there are infinitely ma
 
 For $n = 2$ we know the number.
 
-::: proposition prop:lunr-quadratic (Quadratic extensions)
+::: proposition prop:lunr-quadratic (Quadratic extensions) {lean="none: the proof needs the square classes of a local field, which this library has not stated yet"}
 Let $K$ be a local field with $q$ elements in the residue field, and suppose that the characteristic is not $2$.
 
 1. If $q$ is odd, then $K$ has three quadratic extensions. $K(\sqrt\varepsilon)$ is unramified, where $\varepsilon$ is a unit whose class is not a square. $K(\sqrt\pi)$ and $K(\sqrt{\varepsilon\pi})$ are ramified.
@@ -41,7 +41,7 @@ A finer count gives each field a weight. It uses one number that measures how mu
 $$ d(L) = v_K(\operatorname{disc} g) = v_L(g'(\Pi)) . $$ {#eq:lunr-d}
 The two values are equal, because $\operatorname{disc} g = \pm N_{L/K}(g'(\Pi))$ and $f(L/K) = 1$ (@thm:lext-ef).
 
-::: lemma lem:lunr-discriminant (The number $d(L)$ depends only on $L$)
+::: lemma lem:lunr-discriminant (The number $d(L)$ depends only on $L$) {lean="none: the proof is long and is left to a later pass"}
 The number $d(L)$ is the same for all uniformizers $\Pi$ of $L$. If $g(x)$ has the coefficients $a_i$, with $a_n = 1$, then
 $$ d(L) = \min_{1 \leq i \leq n} \bigl( n\,v_K(ia_i) + i - 1 \bigr) . $$ {#eq:lunr-d-formula}
 So $d(L) \geq n - 1$, with equality if and only if $L/K$ is tame.
@@ -79,7 +79,7 @@ We do not prove this. The idea is as follows. Map each uniformizer of $L$ to its
 
 The class of $L$ consists of $n/\lvert \operatorname{Aut}(L/K) \rvert$ subfields of $\bar K$. The sum of all shares is $1$. So the sum of $q^{-(d(L) - n + 1)}$ over all these subfields $L$ of $\bar K$ is $n$.
 
-::: theorem thm:lunr-mass (Serre's mass formula, stated without proof)
+::: theorem thm:lunr-mass (Serre's mass formula, stated without proof) {lean="none: the book states this result without a proof"}
 Let $K$ be a local field with $q$ elements in the residue field, and $n \geq 1$. Then
 $$ \sum_{L} q^{-(d(L) - n + 1)} = n , $$ {#eq:lunr-mass}
 where $L$ runs through the totally ramified separable extensions of $K$ of degree $n$ in $\bar K$.
