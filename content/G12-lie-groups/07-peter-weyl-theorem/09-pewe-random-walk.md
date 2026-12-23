@@ -60,8 +60,8 @@ If $\mu$ sits on finitely many rotations, then so does each $\mu_n$, and $d_{TV}
 ::: algorithm alg:pewe-walk (Bound and simulation)
 **Input:** the angle $\alpha \in (0, \pi]$ of one turn, the number $n$ of turns, a degree $L$. **Output:** a bound for the distance ($n \ge 2$), and one random angle after $n$ turns.
 
-1. Add $(2l + 1)^2r_l^{2n}$ for $1 \le l \le L$, and take half the square root.
-2. Since $|(2l + 1)r_l| \le 1/\sin\frac\alpha2$, the terms with $l > L$ add at most $\dfrac{(2L + 1)^{3 - 2n}}{2(2n - 3)\sin^{2n}\frac\alpha2}$ to the sum $B_n$.
+1. Add $(2l + 1)^2r_l^{2n}$ for $1 \le l \le L$.
+2. Since $|(2l + 1)r_l| \le 1/\sin\frac\alpha2$, the terms with $l > L$ add at most $\dfrac{(2L + 1)^{3 - 2n}}{2(2n - 3)\sin^{2n}\frac\alpha2}$ to the sum $B_n$. Add this number too, and take half the square root.
 3. For the simulation begin with the quaternion $1$. In each step choose a uniform axis $\mathbf{n}$, and multiply from the left by $\cos\frac\alpha2 + \sin\frac\alpha2\,\mathbf{n}$.
 :::
 
