@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="169.27pt" viewBox="0 0 359 169.27">
 <!-- figure t5-lunr-finite from figs/T5/t5-lunr-finite.py, function plot; fig:lunr-finite -->
-<metadata id="m3-figure">{"name": "t5-lunr-finite", "source": "figs/T5/t5-lunr-finite.py", "function": "plot", "labels": ["fig:lunr-finite"], "sha256": "bc836ba42d5c629c34215af877e95a0c013ffdb435daed4f48ae199a3586105d", "alt": "A table with four columns for a = 2, 6, 0, 4 modulo 8 and four rows for b = 2, 6, 10, 14 modulo 16. In the columns 2 and 6 the entries are 7, 3, 7, 3. In the column 0 they are 14, 10, 6, 2, and in the column 4 they are 2, 14, 10, 6. The first two columns are shaded and have v(a) = 1. The others have v(a) at least 2."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lunr-finite", "source": "figs/T5/t5-lunr-finite.py", "function": "plot", "labels": ["fig:lunr-finite"], "sha256": "836b406e6f0e6f42102676cd727f88295a7d1ad13fe9cd2f125dc3ce7598f598", "alt": "A table with four columns for a = 2, 6, 0, 4 modulo 8 and four rows for b = 2, 6, 10, 14 modulo 16. In the columns 2 and 6 the entries are 7, 3, 7, 3. In the column 0 they are 14, 10, 6, 2, and in the column 4 they are 2, 14, 10, 6. The first two columns are shaded and have v(a) = 1. The others have v(a) at least 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -38,6 +38,9 @@
 <path d="M 3.41 -1.73 L 2.75 -1.73 L 2.75 -4.06 C 2.75 -4.45 2.75 -4.77 2.77 -4.83 L 2.75 -4.84 L 2.5 -4.84 C 2.44 -4.84 2.41 -4.8 2.38 -4.75 C 1.88 -4.14 0.95 -2.83 0.22 -1.7 C 0.25 -1.58 0.3 -1.36 0.53 -1.36 L 2.16 -1.36 L 2.16 -0.64 C 2.16 -0.27 1.84 -0.27 1.52 -0.25 C 1.45 -0.2 1.45 -0.03 1.52 0.02 C 1.77 0.02 2.08 0 2.44 0 C 2.75 0 3.06 0.02 3.31 0.02 C 3.36 -0.03 3.36 -0.2 3.31 -0.25 C 2.92 -0.28 2.75 -0.27 2.75 -0.64 L 2.75 -1.36 L 3.3 -1.36 C 3.41 -1.36 3.53 -1.52 3.53 -1.61 C 3.53 -1.69 3.5 -1.73 3.41 -1.73 Z M 2.16 -4.03 L 2.16 -1.73 L 0.64 -1.73 C 1.05 -2.39 1.61 -3.28 2.16 -4.03 Z M 2.16 -4.03 "/>
 </g>
 <g id="glyph-0-11">
+<path d="M 3.12 -3.84 C 3.12 -4.42 2.67 -4.84 1.89 -4.84 C 1.09 -4.84 0.56 -4.36 0.56 -3.75 C 0.56 -3.3 0.78 -2.97 1.27 -2.67 L 1.47 -2.55 C 1.23 -2.42 1.03 -2.28 0.83 -2.11 C 0.5 -1.83 0.36 -1.47 0.36 -1.16 C 0.36 -0.34 0.94 0.08 1.78 0.08 C 2.81 0.08 3.33 -0.69 3.33 -1.28 C 3.33 -1.75 3.12 -2.16 2.7 -2.41 L 2.14 -2.75 C 2.52 -2.92 3.12 -3.34 3.12 -3.84 Z M 1.8 -0.2 C 1.44 -0.2 0.89 -0.44 0.89 -1.16 C 0.89 -1.39 1 -1.95 1.69 -2.41 L 2.06 -2.19 C 2.55 -1.88 2.75 -1.52 2.75 -1.12 C 2.75 -0.33 2.16 -0.2 1.8 -0.2 Z M 1.86 -4.56 C 2.38 -4.56 2.56 -4.22 2.56 -3.86 C 2.56 -3.42 2.14 -3.08 1.92 -2.91 L 1.69 -3.06 C 1.19 -3.39 1.12 -3.66 1.12 -3.89 C 1.12 -4.27 1.38 -4.56 1.86 -4.56 Z M 1.86 -4.56 "/>
+</g>
+<g id="glyph-0-12">
 <path d="M 1.64 -4.62 C 1.75 -5.14 1.84 -5.47 1.84 -5.47 C 1.84 -5.52 1.81 -5.55 1.75 -5.55 C 1.53 -5.47 0.95 -5.36 0.64 -5.33 L 0.61 -5.14 C 0.61 -5.12 0.62 -5.11 0.66 -5.11 L 0.89 -5.09 C 1 -5.09 1.06 -5.05 1.06 -4.86 C 1.06 -4.78 1.05 -4.64 1.02 -4.47 L 0.19 -0.84 C 0.08 -0.34 0.28 0.08 1 0.08 C 1.25 0.08 1.56 -0.03 1.83 -0.22 C 2.56 -0.72 3.28 -1.73 3.28 -2.55 C 3.28 -3.08 3.17 -3.48 2.45 -3.48 C 1.91 -3.48 1.5 -2.98 1.22 -2.66 L 1.2 -2.67 Z M 2.64 -2.39 C 2.64 -1.23 1.64 -0.2 1.05 -0.2 C 0.75 -0.2 0.7 -0.52 0.83 -1.05 L 1.11 -2.19 C 1.47 -2.62 1.83 -3.11 2.22 -3.11 C 2.45 -3.11 2.64 -2.92 2.64 -2.39 Z M 2.64 -2.39 "/>
 </g>
 <g id="glyph-1-0">
@@ -201,10 +204,18 @@
 <use xlink:href="#glyph-0-10" x="67.926" y="149.188"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="66.125" y="44.638"/>
+<use xlink:href="#glyph-0-2" x="28.514" y="45.653"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="26.748" y="108.285"/>
+<use xlink:href="#glyph-2-0" x="34.322" y="45.653"/>
+<use xlink:href="#glyph-2-1" x="40.591" y="45.653"/>
+<use xlink:href="#glyph-2-2" x="44.591" y="45.653"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-11" x="50.811" y="45.653"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-12" x="26.748" y="108.285"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="32.397" y="108.285"/>
