@@ -15,6 +15,26 @@ Input: the values $f(x)$ for the $2^n$ vertices $x$ of the cube.
 The algorithm needs about $n 2^n$ operations. In Go the change of the bit $i$ is the operation `x^(1<<i)`.
 
 ```go file=examples/P8/entropy/entropy.go region=cube
+// Cube takes the table of a function f on {-1, 1}^n. The bit i of an index x
+// is 1 if the sign i is +1, so f has 2^n entries. It returns the variance of
+// f, the entropy Ent(f^2), and the sum over i of the means of
+// (f(x) - f(x with the sign i flipped))^2, all for the uniform law.
+func Cube(f []float64) (variance, ent, energy float64) {
+    size := float64(len(f))
+    n := bits.Len(uint(len(f))) - 1
+    var m1, m2, mlog float64
+    for x, y := range f {
+        m1 += y
+        m2 += y * y
+        mlog += XLogX(y * y)
+        for i := 0; i < n; i++ {
+            d := y - f[x^(1<<i)]
+            energy += d * d
+        }
+    }
+    m1, m2 = m1/size, m2/size
+    return m2 - m1*m1, mlog/size - XLogX(m2), energy / size
+}
 ```
 
 The tests check @eq:lsi-cube-poincare and @eq:lsi-cube for $600$ random functions on $\{-1, 1\}^8$. The next table has $n = 10$. The last row is the indicator of one vertex, multiplied by $32$.

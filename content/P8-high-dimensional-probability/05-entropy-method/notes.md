@@ -14,7 +14,7 @@ Katalin Marton used couplings and relative entropy for concentration in 1986 [@m
 
 ## Where it goes
 
-Chapter 8 uses @thm:lsi-herbst for suprema of Gaussian processes.
+Chapter 8 uses @thm:lsi-herbst for suprema of Gaussian processes. P5 uses the inequality of @exr:lsi-subadditivity for the entropy of sources. Logarithmic Sobolev inequalities also bound the mixing times of Markov chains, the subject of P14. N21 treats transportation cost.
 
 ## Other books
 

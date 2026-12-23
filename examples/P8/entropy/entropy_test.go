@@ -267,6 +267,7 @@ func TestBestConstant(t *testing.T) {
 		t.Errorf("best quotient %g", best)
 	}
 	near(t, "corner", quotient([]float64{1, 0, 0, 0}), math.Log(4)/4, 1e-12)
+	near(t, "corner", math.Log(4)/4, 0.347, 5e-4)
 	want := map[float64]float64{0.5: 0.389, 0.1: 0.496, 0.01: 0.49996}
 	for _, s := range []float64{0.5, 0.1, 0.01} {
 		q := quotient([]float64{1 + 2*s, 1, 1, 1 - 2*s})
@@ -373,6 +374,8 @@ func TestWindows(t *testing.T) {
 	both, half := math.Log(40), math.Log(80)
 	near(t, "signs, bounded differences", math.Sqrt(2*both), 2.72, 5e-3)
 	near(t, "signs, convex distance", 4*math.Sqrt(half), 8.37, 5e-3)
+	near(t, "exponent of thm:cms-gauss", 2/(math.Pi*math.Pi), 0.203, 5e-4)
+	near(t, "chk:lsi-herbst", math.Sqrt(2*math.Log(100)), 3.03, 5e-3)
 	near(t, "maximum, rotation", math.Pi*math.Sqrt(both/2), 4.27, 5e-3)
 	near(t, "chain, bounded differences", math.Sqrt(1e4*both/2), 136, 0.5)
 	near(t, "matrix, bounded differences", math.Sqrt(4*5050*both/2), 193, 0.5)
