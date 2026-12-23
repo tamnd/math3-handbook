@@ -11943,16 +11943,6 @@
   home: N13/10-oscillatory-integrals/04-hos-stationary-phase
   prerequisites: [oscillatory-integral, nonstationary-phase]
   mathlib: none
-- id: gauss-circle-problem
-  term:
-    en: Gauss circle problem
-    vi: bài toán hình tròn Gauss
-  forms:
-    en: [circle problem]
-    vi: [bài toán hình tròn]
-  home: N13/10-oscillatory-integrals/07-hos-lattice
-  prerequisites: [poisson-summation-formula]
-  mathlib: none
 - id: spherical-maximal-function
   term:
     en: spherical maximal function
