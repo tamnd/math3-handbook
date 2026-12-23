@@ -66,7 +66,7 @@ By part 2, commensurable groups are quasi-isometric (@def:wmet-commensurable). A
 A perfect matching of a graph is a set of edges such that each vertex is an end of exactly one of them (@fig:qiso-trees).
 
 ::: figure fig:qiso-trees {fig=g17-qiso-trees width=1.0}
-(a) The tree $T_3$ to the distance $5$ from the middle of the edge at the centre, with a perfect matching in thick lines. (b) Each thick edge has become a point. The result is a part of $T_4$. The two dark vertices of (a) go to the dark vertex of (b).
+(a) The tree $T_3$ to the distance $5$ from the middle of the edge at the centre, with a perfect matching in thick lines. (b) Each thick edge has become a point. The result is a part of $T_4$. The two large vertices of (a) go to the large vertex of (b).
 :::
 
 ::: proposition prop:qiso-trees (The trees with valence 3 and 4)

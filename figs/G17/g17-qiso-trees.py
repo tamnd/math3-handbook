@@ -2,7 +2,8 @@
 
 Left: the tree with valence 3 to the distance 5 from the middle of its central edge, with the perfect matching of the
 proof that starts with this edge. The vertices have the distances 1/2, 3/2, ..., 9/2, and the last half edges end at the
-distance 5. Right: the tree that is left when each matching edge shrinks to a point.
+distance 5. Right: the tree that is left when each matching edge shrinks to a point, to the distance 2 from the point
+of the central edge, with half of each edge that leaves this ball.
 
 The program checks that each vertex is an end of exactly one matching edge, and that each vertex on the right whose
 matching edge has both ends on the left and is not at the border has the valence 4.
@@ -68,37 +69,36 @@ assert seen == shown and len(KIDS[node(ROOT[0])]) == 4
 assert all(len(KIDS[q]) == 3 for q in KIDS if q != node(ROOT[0]) and max(len(v[1]) for v in q) < DEPTH)
 
 
-def leaves(q):
-    return 1 if not KIDS[q] else sum(leaves(k) for k in KIDS[q])
-
-
-POS, LEVEL = {}, {}
+# the ball of radius 2 around the large vertex, with half of each edge that leaves it
+POS, STUBS, INNER = {}, [], []
 
 
 def layout(q, lo, hi, depth):
     t = math.radians((lo + hi) / 2)
-    r = [0, 1.75, 3.2, 4.3, 5.0][depth]
-    POS[q], LEVEL[q] = (r * math.cos(t), r * math.sin(t)), depth
-    if depth == 0:
-        for i, k in enumerate(KIDS[q]):
-            layout(k, -90 + 90 * i, 90 * i, 1)
+    r = [0, 1.9, 3.8][depth]
+    POS[q] = (r * math.cos(t), r * math.sin(t))
+    n = 4 if depth == 0 else 3
+    parts = [(lo + (hi - lo) * i / n, lo + (hi - lo) * (i + 1) / n) for i in range(n)]
+    if depth == 2:
+        STUBS.extend((POS[q], (5 * math.cos(math.radians((u + v) / 2)), 5 * math.sin(math.radians((u + v) / 2))))
+                     for u, v in parts)
         return
-    total, at = leaves(q), lo
-    for k in KIDS[q]:
-        step = (hi - lo) * leaves(k) / total
-        layout(k, at, at + step, depth + 1)
-        at += step
+    assert len(KIDS[q]) == n
+    for k, (u, v) in zip(KIDS[q], parts):
+        INNER.append((q, k))
+        layout(k, u, v, depth + 1)
 
 
 layout(node(ROOT[0]), 0, 360, 0)
+assert len(POS) == 1 + 4 + 12 and len(INNER) == 16 and len(STUBS) == 36
 ALT = ("Two trees. In the left tree three edges meet at each vertex, and one of the three is a thick coloured line. "
        "In the right tree four edges meet at each inner vertex. The two ends of the thick edge in the middle of the "
-       "left tree are dark, and so is the vertex in the middle of the right tree.")
+       "left tree are large dots, and so is the vertex in the middle of the right tree.")
 
 
 @figure("g17-qiso-trees", size=(FULL, 2.75), panels=2, share=False, alt=ALT)
 def trees(a, b):
-    # the ends of the central edge are dark, all other vertices grey
+    # the ends of the central edge are large, all other vertices small and grey
     a.view(-5.1, 5.1, -5.1, 5.1)
     b.view(-5.1, 5.1, -5.1, 5.1)
     for v in VERTS:
@@ -115,7 +115,7 @@ def trees(a, b):
                 thick = MATCH[v] == w
                 a.path([p, q], color="accent" if thick else "ink", width=2.2 if thick else 0.6)
         a.point(p, color="muted" if v[1] else "ink", r=1.4 if v[1] else 2.8)
-    for q, kids in KIDS.items():
-        for k in kids:
-            b.path([POS[q], POS[k]], color="ink", width=0.6)
-        b.point(POS[q], color="ink" if LEVEL[q] == 0 else "muted", r=2.8 if LEVEL[q] == 0 else 1.4)
+    for p, q in [(POS[u], POS[v]) for u, v in INNER] + STUBS:
+        b.path([p, q], color="ink", width=0.6)
+    for i, p in enumerate(POS.values()):
+        b.point(p, color="muted" if i else "ink", r=1.4 if i else 2.8)

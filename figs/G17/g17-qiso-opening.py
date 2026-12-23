@@ -10,7 +10,7 @@ import numpy as np
 from mhb.figlib import FULL, figure
 
 ALT = ("Three squares of the same size with grids of dots of one size. The first has 7 dots in a row, the second 19, "
-       "and the third 55, so that its dots almost touch and it looks like a full grey square.")
+       "and the third 55, so that its dots almost touch and it looks like a full square.")
 
 
 @figure("g17-qiso-opening", size=(FULL, 1.95), panels=3, alt=ALT)

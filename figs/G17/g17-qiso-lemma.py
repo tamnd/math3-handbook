@@ -35,13 +35,13 @@ def lemma(a):
         p, q = np.array(ORBIT[i], float), np.array(ORBIT[i + 1], float)
         u = (q - p) / np.linalg.norm(q - p)
         a.arrow(p + 0.06 * u, q - 0.06 * u, color="accent", width=1.3)
-        off = {0: (0.5, -0.17), 1: (0.66, 0.36), 2: (0.5, -0.17), 3: (0.66, 0.36), 4: (0.5, -0.17), 5: (-0.18, 0.5),
+        off = {0: (0.5, -0.17), 1: (0.66, 0.36), 2: (0.5, -0.17), 3: (0.66, 0.36), 4: (0.5, -0.17), 5: (-0.18, 0.72),
                6: (0.5, 0.17)}[i]
         a.label(p + np.array(off), f"s_{i + 1}", pos="center", gap=0, color="accent")
     for i in range(1, N):
         a.path([P[i], ORBIT[i]], color="muted", width=0.7, dash="dashed")
         a.point(P[i], r=1.7, hollow=True)
-        a.label(P[i], f"p_{i}", pos=117, size="footnotesize")
+        a.label(P[i], f"p_{i}", pos=117 if i < 6 else -63, size="footnotesize")
     for q in ORBIT:
         a.point(q, color="accent", r=2.2)
     a.label((0, 0), "x_0", pos="left")

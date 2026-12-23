@@ -9,7 +9,7 @@ A **quasi-geodesic** in a metric space $X$ is a quasi-isometric embedding $\gamm
 A quasi-isometric embedding maps geodesics to quasi-geodesics, which can have jumps. A quasi-geodesic need not stay near a geodesic (@fig:qiso-spiral).
 
 ::: figure fig:qiso-spiral {fig=g17-qiso-spiral width=1.0}
-The spiral $\gamma(t) = t(\cos \log t, \sin \log t)$ for $1 \leq t \leq T$ with $T = e^{2\pi}$, and the segment from $\gamma(1)$ to $\gamma(T)$. (a) The whole curve. The dark point is $\gamma(Te^{-\pi/2})$, at the distance $0.2079 \, T$ below the segment. (b) The part near $0$, enlarged by the factor $e^{\pi} = 23.14$. It is the same curve, turned by $\pi$.
+The spiral $\gamma(t) = t(\cos \log t, \sin \log t)$ for $1 \leq t \leq T$ with $T = e^{2\pi}$, and the segment from $\gamma(1)$ to $\gamma(T)$. (a) The whole curve. The end of the dashed line is $\gamma(Te^{-\pi/2})$, at the distance $0.2079 \, T$ below the segment. (b) The part near $0$, enlarged by the factor $e^{\pi} = 23.14$. It is the same curve, turned by $\pi$.
 :::
 
 ::: proposition prop:qiso-spiral (The logarithmic spiral)
