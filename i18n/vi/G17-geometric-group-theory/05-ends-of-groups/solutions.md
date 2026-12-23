@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G17-geometric-group-theory/05-ends-of-groups/solutions.md
-source_hash: "d74f9a19"
+source_hash: "7a40b9a5"
 translator: agent
 reviewed_by: ""
 ---

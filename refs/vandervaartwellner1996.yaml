@@ -1,0 +1,10 @@
+key: vandervaartwellner1996
+type: book
+authors: [Aad W. van der Vaart, Jon A. Wellner]
+title: Weak Convergence and Empirical Processes
+publisher: Springer
+year: 1996
+doi: 10.1007/978-1-4757-2545-2
+isbn: 978-1-4757-2547-6
+open: false
+note: Part 2 treats uniform laws of large numbers and central limit theorems over classes of sets and functions, with symmetrization, VC classes and covering numbers.

@@ -1,0 +1,12 @@
+key: vapnik1971
+type: article
+authors: [V. N. Vapnik, A. Ya. Chervonenkis]
+title: "On the uniform convergence of relative frequencies of events to their probabilities"
+journal: Theory of Probability and Its Applications
+volume: 16
+number: 2
+year: 1971
+pages: 264-280
+doi: 10.1137/1116025
+open: false
+note: Uses the number of traces of a family of events on a finite sample.
