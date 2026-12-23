@@ -3438,7 +3438,7 @@ symbols:
       - scope: N9/11-fourier-fundamental
         meaning: the differential operator with the constant coefficients of the polynomial P
       - scope: N20
-        meaning: 'the perimeter of a set E in R^n, as P(E)'
+        meaning: 'the perimeter of a set E in R^n, as P(E), or in an open set U, as P(E; U)'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -14604,9 +14604,6 @@ symbols:
     volume: N20
   - latex: 'D_\mu\nu'
     meaning: 'the derivative of a Radon measure \nu by a Radon measure \mu, the limit of \nu(B(x, r))/\mu(B(x, r)) for r to 0'
-    volume: N20
-  - latex: 'P(.; .)'
-    meaning: 'the perimeter of a set E in an open set U, as P(E; U)'
     volume: N20
   - latex: '\partial^* .'
     meaning: 'the reduced boundary of a set E of locally finite perimeter, as \partial^* E'
