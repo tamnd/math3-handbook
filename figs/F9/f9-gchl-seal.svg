@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.14pt" height="133.79pt" viewBox="0 0 353.14 133.79">
-<!-- figure f9-gchl-seal from figs/F9/f9-gchl-seal.py, function seal; no label -->
-<metadata id="m3-figure">{"name": "f9-gchl-seal", "source": "figs/F9/f9-gchl-seal.py", "function": "seal", "labels": [], "sha256": "99f149bd94583adacc5bbb7b8f250adfa285e2f6ad6bd06cc22666adaad1096f"}</metadata>
+<!-- figure f9-gchl-seal from figs/F9/f9-gchl-seal.py, function seal; fig:gchl-seal -->
+<metadata id="m3-figure">{"name": "f9-gchl-seal", "source": "figs/F9/f9-gchl-seal.py", "function": "seal", "labels": ["fig:gchl-seal"], "sha256": "09e6640474a85f7d583daa39149f8727ddcc975e328f912c5eeee630e7242231", "alt": "A tree below a horizontal line with the label T_alpha. Three thick paths go from the root up to this line, and each of them passes one node with a ring. The rings are at different heights. A node x is below its ring, a node x' is above its ring, and a node x'' is a ring. At the top of each path there is a new node on the line, and short lines lead from it to later nodes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,7 +75,7 @@
 <path clip-rule="nonzero" d="M 268 0.06 L 297 0.06 L 297 36 L 268 36 Z M 268 0.06 "/>
 </clipPath>
 </defs>
-<path fill="#f4eaf4" d="M 148.76 131.54 L 170.73 131.54 L 313.48 27.22 L 9.66 27.22 Z M 148.76 131.54 "/>
+<path fill="#f4eaf4" d="M 141.43 131.54 L 178.05 131.54 L 243.91 111.4 L 276.86 83.95 L 302.48 52.84 L 313.48 27.22 L 9.66 27.22 L 20.66 52.84 L 42.61 83.95 L 75.55 111.4 Z M 141.43 131.54 "/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 4.31 -23.84 L 323.55 -23.84 " transform="matrix(0.998, 0, 0, -0.998, -1.962, 3.438)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 103.38 -100.89 L 114.41 -78.89 " transform="matrix(0.998, 0, 0, -0.998, -1.962, 3.438)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 74.04 -78.89 L 96.04 -56.86 " transform="matrix(0.998, 0, 0, -0.998, -1.962, 3.438)"/>
@@ -148,28 +148,28 @@
 <use xlink:href="#glyph-1-0" x="330.052" y="30.634"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="303.767" y="70.222"/>
-<use xlink:href="#glyph-2-1" x="306.28" y="70.222"/>
-<use xlink:href="#glyph-2-2" x="310.557" y="70.222"/>
+<use xlink:href="#glyph-2-0" x="303.767" y="84.87"/>
+<use xlink:href="#glyph-2-1" x="306.28" y="84.87"/>
+<use xlink:href="#glyph-2-2" x="310.557" y="84.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="316.099" y="70.222"/>
-<use xlink:href="#glyph-2-3" x="318.611" y="70.222"/>
+<use xlink:href="#glyph-2-0" x="316.099" y="84.87"/>
+<use xlink:href="#glyph-2-3" x="318.611" y="84.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="321.513" y="70.222"/>
+<use xlink:href="#glyph-2-2" x="321.513" y="84.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="325.115" y="70.222"/>
+<use xlink:href="#glyph-2-2" x="325.115" y="84.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="330.657" y="70.222"/>
-<use xlink:href="#glyph-2-5" x="333.757" y="70.222"/>
+<use xlink:href="#glyph-2-4" x="330.657" y="84.87"/>
+<use xlink:href="#glyph-2-5" x="333.757" y="84.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="339.752" y="70.222"/>
-<use xlink:href="#glyph-2-7" x="342.217" y="70.222"/>
-<use xlink:href="#glyph-2-3" x="345.85" y="70.222"/>
+<use xlink:href="#glyph-2-6" x="339.752" y="84.87"/>
+<use xlink:href="#glyph-2-7" x="342.217" y="84.87"/>
+<use xlink:href="#glyph-2-3" x="345.85" y="84.87"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="88.22" y="105.784"/>

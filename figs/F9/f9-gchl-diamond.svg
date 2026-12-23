@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.74pt" height="115.72pt" viewBox="0 0 359.74 115.72">
-<!-- figure f9-gchl-diamond from figs/F9/f9-gchl-diamond.py, function diamond; no label -->
-<metadata id="m3-figure">{"name": "f9-gchl-diamond", "source": "figs/F9/f9-gchl-diamond.py", "function": "diamond", "labels": [], "sha256": "994fcb0cf7f67c1f40f4dc4c68e8b0f08bfe8046f7bb118a1f667c832b569c5f", "alt": "The upper line runs from 0 to omega_1, and its thick parts are the set A. Three dashed vertical lines mark the places alpha_1, alpha_2 and alpha_3. Below, three shorter lines end at these places and show the guesses. The first and the third have the same thick parts as A below the place. The second has other thick parts."}</metadata>
+<!-- figure f9-gchl-diamond from figs/F9/f9-gchl-diamond.py, function diamond; fig:gchl-diamond -->
+<metadata id="m3-figure">{"name": "f9-gchl-diamond", "source": "figs/F9/f9-gchl-diamond.py", "function": "diamond", "labels": ["fig:gchl-diamond"], "sha256": "994fcb0cf7f67c1f40f4dc4c68e8b0f08bfe8046f7bb118a1f667c832b569c5f"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

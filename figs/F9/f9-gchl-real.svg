@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.26pt" height="129.28pt" viewBox="0 0 359.26 129.28">
-<!-- figure f9-gchl-real from figs/F9/f9-gchl-real.py, function real; no label -->
-<metadata id="m3-figure">{"name": "f9-gchl-real", "source": "figs/F9/f9-gchl-real.py", "function": "real", "labels": [], "sha256": "f97dfc3cdd8a22873e7676c9bc3495d40a1c80172a2726fd4c20d380cc7f1a54", "alt": "Left, a tall cone L_delta. Its height is above omega_1. A submodel X is shaded: all of the cone up to a height alpha above omega, and three thin slabs at omega_1 and higher. A dot x lies just above omega. Right, a low cone L_beta that ends below the dashed line of omega_1, with the same dot x at the same height. A horizontal arrow leads from x to x."}</metadata>
+<!-- figure f9-gchl-real from figs/F9/f9-gchl-real.py, function real; fig:gchl-real -->
+<metadata id="m3-figure">{"name": "f9-gchl-real", "source": "figs/F9/f9-gchl-real.py", "function": "real", "labels": ["fig:gchl-real"], "sha256": "f97dfc3cdd8a22873e7676c9bc3495d40a1c80172a2726fd4c20d380cc7f1a54"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

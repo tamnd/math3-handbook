@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.82pt" height="113.09pt" viewBox="0 0 361.82 113.09">
-<!-- figure f9-gchl-line-tree from figs/F9/f9-gchl-line-tree.py, function line_tree; no label -->
-<metadata id="m3-figure">{"name": "f9-gchl-line-tree", "source": "figs/F9/f9-gchl-line-tree.py", "function": "line_tree", "labels": [], "sha256": "7fd04e89c4c601de4f4c47cb1c981cba2668f0b43ef2db0561037386c4a2f600", "alt": "Left, a horizontal line K at the bottom. Above it are six bars for closed intervals: two in the lowest row, three in the next row, each inside one of the two, and one in the third row, inside one of the three. Lines join each bar to the next larger one. Right, a tree with a node x that has two successors y and y'. Two thick paths go through them, up to the points b and b' of a horizontal line at the top, with b on the left."}</metadata>
+<!-- figure f9-gchl-line-tree from figs/F9/f9-gchl-line-tree.py, function line_tree; fig:gchl-line-tree -->
+<metadata id="m3-figure">{"name": "f9-gchl-line-tree", "source": "figs/F9/f9-gchl-line-tree.py", "function": "line_tree", "labels": ["fig:gchl-line-tree"], "sha256": "322c9343c6a4d855019550f29693dd3de6dd93064d5df267184f888110b6f675", "alt": "Left, a horizontal line K at the bottom. Above it are six bars for closed intervals: two in the lowest row, three in the next row, each inside one of the two, and one in the third row, inside one of the three. Lines join each bar to the next larger one. Right, a tree with a node x that has two successors y and y'. Two thick paths go through them, up to the points b and b' of a horizontal line at the top, with b on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -65,10 +65,10 @@
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 58.57 -107.55 L 58.57 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 45.3 -57.8 L 45.3 -82.66 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
 <path fill="none" stroke-width="2.79" stroke="#962c8d" stroke-miterlimit="10" d="M 32.03 -57.8 L 58.57 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 68.52 -107.55 L 68.52 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 91.73 -107.55 L 91.73 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 80.11 -57.8 L 80.11 -82.66 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
-<path fill="none" stroke-width="2.79" stroke="#962c8d" stroke-miterlimit="10" d="M 68.52 -57.8 L 91.73 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 75.15 -107.55 L 75.15 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 95.05 -107.55 L 95.05 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 85.1 -57.8 L 85.1 -82.66 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
+<path fill="none" stroke-width="2.79" stroke="#962c8d" stroke-miterlimit="10" d="M 75.15 -57.8 L 95.05 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 124.9 -107.55 L 124.9 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 148.08 -107.55 L 148.08 -57.8 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 136.49 -57.8 L 136.49 -82.66 " transform="matrix(0.992, 0, 0, -0.992, 1.008, -0.526)"/>
@@ -128,10 +128,10 @@
 <use xlink:href="#glyph-2-2" x="25.331" y="59.772"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="59.578" y="58.299"/>
+<use xlink:href="#glyph-1-0" x="66.158" y="58.299"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="61.522" y="59.752"/>
+<use xlink:href="#glyph-2-3" x="68.102" y="59.752"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="115.51" y="58.319"/>

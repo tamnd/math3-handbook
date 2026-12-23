@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.08pt" height="144.6pt" viewBox="0 0 347.08 144.6">
-<!-- figure f9-gchl-order from figs/F9/f9-gchl-order.py, function order; no label -->
-<metadata id="m3-figure">{"name": "f9-gchl-order", "source": "figs/F9/f9-gchl-order.py", "function": "order", "labels": [], "sha256": "4f275ee32c408ba3de0d474048c8ff2dbed27be31377c737e50d19e84ce1b807", "alt": "Three panels with the titles 1 stage, 2 formula, 3 parameters. In the first, three nested boxes stand for stages. The dot x is in the second box, and the dot y is only in the third. In the second panel x and y are new in the same stage. Arrows lead from them to a list of formulas, x to an earlier one than y. In the third panel both have the same formula, and the parameters are p, q, s for x and p, r, q for y. The second entries are framed, since they are the first ones that differ."}</metadata>
+<!-- figure f9-gchl-order from figs/F9/f9-gchl-order.py, function order; fig:gchl-order -->
+<metadata id="m3-figure">{"name": "f9-gchl-order", "source": "figs/F9/f9-gchl-order.py", "function": "order", "labels": ["fig:gchl-order"], "sha256": "4f275ee32c408ba3de0d474048c8ff2dbed27be31377c737e50d19e84ce1b807"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

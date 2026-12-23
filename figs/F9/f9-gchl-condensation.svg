@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.08pt" height="145.69pt" viewBox="0 0 343.08 145.69">
-<!-- figure f9-gchl-condensation from figs/F9/f9-gchl-condensation.py, function condensation; no label -->
-<metadata id="m3-figure">{"name": "f9-gchl-condensation", "source": "figs/F9/f9-gchl-condensation.py", "function": "condensation", "labels": [], "sha256": "73663773810e01d12302dc249caa294c752a7fffe942d0b6c3a7488066e043f6", "alt": "Left, a tall cone with the label L_delta. Four shaded slabs with gaps between them form X. The lowest slab starts at the bottom and has the label T. Right, a lower cone with the label L_beta, made of the same four slabs without gaps. Dashed arrows with the label pi lead from the slabs on the left to their places on the right. The slab T is at the same height on both sides."}</metadata>
+<!-- figure f9-gchl-condensation from figs/F9/f9-gchl-condensation.py, function condensation; fig:gchl-condensation -->
+<metadata id="m3-figure">{"name": "f9-gchl-condensation", "source": "figs/F9/f9-gchl-condensation.py", "function": "condensation", "labels": ["fig:gchl-condensation"], "sha256": "73663773810e01d12302dc249caa294c752a7fffe942d0b6c3a7488066e043f6"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
