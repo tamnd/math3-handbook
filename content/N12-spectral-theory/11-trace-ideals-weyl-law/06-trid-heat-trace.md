@@ -22,7 +22,7 @@ $p_I(t, 0, 0) = (4\pi t)^{-1/2} \sum_{j \in \mathbb{Z}} (-1)^j e^{-j^2 r^2/t}$, 
 :::
 
 ::: proof
-Since $\varphi_k(0)^2$ is $1/r$ for odd $k$ and $0$ for even $k$, $p_I(t, 0, 0) = \frac{1}{2r} \sum_{k \text{ odd}} e^{-ak^2}$ with $a = \pi^2 t/(4r^2)$, the sum over all odd $k \in \mathbb{Z}$. This sum is $\vartheta(a/\pi) - \vartheta(4a/\pi)$ for $\vartheta(s) = \sum_{m \in \mathbb{Z}} e^{-\pi m^2 s}$. Apply @thm:psum-theta to both terms. Since $\pi/a = 4r^2/t$,
+Since $\varphi_k(0)^2$ is $1/r$ for odd $k$ and $0$ for even $k$, $p_I(t, 0, 0) = \frac{1}{2r} \sum_{k \text{ odd}} e^{-ak^2}$ with $a = \pi^2 t/(4r^2)$, the sum over all odd $k \in \mathbb{Z}$. This sum is $\vartheta(a/\pi) - \vartheta(4a/\pi)$ for $\vartheta(s) = \sum_{m \in \mathbb{Z}} e^{-\pi m^2 s}$. Apply @thm:psum-theta to both terms. Since $\pi^2/a = 4r^2/t$,
 $$ \sum_{k \text{ odd}} e^{-ak^2} = \sqrt{\frac{\pi}{a}} \Big( \sum_{m} e^{-4m^2 r^2/t} - \frac12 \sum_{j} e^{-j^2 r^2/t} \Big) = \frac{r}{\sqrt{\pi t}} \sum_{j} (-1)^j e^{-j^2 r^2/t} , $$
 because the first sum is the part of the second over even $j$. This is the formula. The sum is $1 - 2e^{-r^2/t} + 2(e^{-4r^2/t} - e^{-9r^2/t}) + \cdots$ with decreasing terms, so it is at least $1 - 2e^{-r^2/t}$. Bernoulli's inequality $(1 - s)^n \ge 1 - ns$ for $s \le 1$ bounds $p_Q(t, 0, 0) = p_I(t, 0, 0)^n$; for $s > 1$ the bound is negative, so it holds.
 :::
