@@ -73,7 +73,7 @@ def opening(a, b, c):
         canvas.view(-N - 0.6, N + 0.6, -N - 0.6, N + 0.6)
         for v, w in edges:
             if min(length[v], length[w]) > 1:
-                canvas.path([pos[v], pos[w]], color="accent", width=1.0 if length[w] < 4 else 0.7)
+                canvas.path([pos[v], pos[w]], color="accent", width=1.0 if canvas is not c or length[w] < 4 else 0.7)
             else:
                 canvas.path([pos[v], pos[w]], color="muted", width=0.5, dash="dashed")
         for v, p in pos.items():

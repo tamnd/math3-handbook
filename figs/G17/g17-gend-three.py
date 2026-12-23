@@ -17,7 +17,7 @@ def on(c, r, deg):
     return (c[0] + r * math.cos(math.radians(deg)), c[1] + r * math.sin(math.radians(deg)))
 
 
-def part(canvas, c, deg, color, k, r1=2.6):
+def part(canvas, c, deg, color, k, r1=4.8):
     """A component that begins at the disc around c and goes to infinity in the direction deg."""
     inner = [on(c, R + 0.07, deg + s * 38) for s in (-1, -0.5, 0, 0.5, 1)]
     canvas.path(inner + [on(c, r1, deg + OPEN), on(c, r1, deg - OPEN)], color=None, closed=True, fill=tint(color, k))
@@ -32,10 +32,10 @@ def disc(canvas, c, name):
 
 ALT = ("Left: a disc K with three wedges that go outwards, C to the right and two others to the left. Right: the same disc "
        "K with its two wedges on the left. To its right a band leads to a second disc gK, and from gK two coloured wedges "
-       "D1 and D2 go outwards. A dashed curve around the band, gK, D1 and D2 has the name C.")
+       "D1 and D2 go outwards. A dashed curve goes around the band, gK, D1 and D2. All that lies to its right is in C.")
 
 
-@figure("g17-gend-three", size=(FULL, 2.3), panels=2, share=True, ratios=(0.42, 0.58), alt=ALT)
+@figure("g17-gend-three", size=(FULL, 2.3), panels=2, share=True, ratios=(0.41, 0.59), alt=ALT)
 def three(a, b):
     o, g = (0.0, 0.0), (AT, 0.0)
     a.view(-2.0, 2.75, -2.45, 2.45)
@@ -58,7 +58,6 @@ def three(a, b):
         b.label(on(g, 1.75, deg), name, pos="center")
     disc(b, o, "K")
     disc(b, g, "gK")
-    edge = [(4.75, -2.4), (2.15, -2.4), (1.75, -1.0), (0.85, -0.62), (0.62, 0), (0.85, 0.62), (1.75, 1.0), (2.15, 2.4),
-            (4.75, 2.4)]
+    edge = [(2.35, -2.6), (1.95, -1.25), (0.95, -0.62), (0.62, 0), (0.95, 0.62), (1.95, 1.25), (2.35, 2.6)]
     b.path(edge, color="muted", width=0.8, dash="dashed", smooth=True)
     b.label((1.42, 0.98), "C", pos="above left", color="muted", gap=1)

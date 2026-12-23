@@ -94,4 +94,7 @@ def components(a):
         a.path(pts, color=color, width=1.1, dash=dash)
         for p in pts:
             a.point(p, color=color, r=1.9)
-        a.label(pts[-1], name, pos="right", color=color, gap=6)
+        if key == "Z2":     # the letter of the axis is on the right of this line
+            a.label((3.5, 0), name, pos="above", color=color, gap=3)
+        else:
+            a.label(pts[-1], name, pos="right", color=color, gap=6)

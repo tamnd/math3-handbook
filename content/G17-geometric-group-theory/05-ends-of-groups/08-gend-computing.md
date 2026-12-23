@@ -89,7 +89,7 @@ A group with at most two ends is accessible. $F_2$ and $\mathbb{Z}/2 * \mathbb{Z
 So the group in part 2 has no finite presentation. For each $n$ its Cayley graph has two ends that no cut with at most $n$ edges separates.
 
 ::: pitfall
-A narrow cut separates some ends, but not all. In a free product of two copies of $\mathbb{Z} \times \mathbb{Z}/2$ the graph has cuts with one edge, but the two ends of one ladder need two.
+A narrow cut separates some ends, but not all. The graph of $(\mathbb{Z} \times \mathbb{Z}/2) * \mathbb{Z}/2$ consists of ladders that are joined by single edges. It has cuts with one edge, but the two ends of one ladder need two.
 :::
 
 ::: check chk:gend-computing

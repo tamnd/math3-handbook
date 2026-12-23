@@ -43,7 +43,7 @@ def corners(a, b):
         for e in (p, q):
             a.point(e, color="accent", r=1.7)
     for p, k, pos in (((0.32, 1.05), 1, "above"), ((1.25, 0.3), 2, "right"), ((0.32, -1.05), 3, "below"),
-                      ((-1.25, 0.3), 4, "left"), ((0.42, 0.28), 5, "below right"), ((-0.42, 0.28), 6, "below left")):
+                      ((-1.25, 0.3), 4, "left"), ((0.75, 0.5), 5, "above"), ((-0.75, 0.5), 6, "above")):
         a.label(p, str(k), pos=pos, size="footnotesize", gap=2.5)
     for s in (1, -1):
         x0, x1 = sorted((s * 0.14, s * 1.86))

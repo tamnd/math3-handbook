@@ -37,11 +37,11 @@ def tree(a, b):
         a.label(polar((R + foot) / 2 + 0.02, deg), name + "^*", pos="center")
         far = polar(1.45, deg)
         b.arrow(far, polar(0.12, deg), color="accent", width=1.4)
-        b.label(polar(0.8, deg), name, pos=deg + 90 if deg != 90 else 0, color="accent", gap=4)
+        b.label(polar(0.75, deg), name, pos={90: 0, 210: 120, 330: 60}[deg], color="accent", gap=4)
         for s in (-38, 38):
             b.path([far, (far[0] + 0.55 * math.cos(math.radians(deg + s)), far[1] + 0.55 * math.sin(math.radians(deg + s)))],
                    color="muted", width=0.8)
         b.point(far, color="ink", r=2.0)
         b.label(far, f"[{name}^*]", pos={90: 0, 210: 100, 330: 80}[deg], gap=5)
     b.point((0, 0), color="ink", r=2.4)
-    b.label((0, 0), "[C] = [D] = [E]", pos="below", gap=9)
+    b.label((0, -0.9), "[C] = [D] = [E]", pos="center")
