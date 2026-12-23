@@ -1,7 +1,7 @@
 ---
 title: "Không phương pháp ổn định nào cần ít hơn nhiều"
 source: content/C6-signal-processing/10-compressed-sensing/07-cpsr-lower.md
-source_hash: "7d2af151"
+source_hash: "0ec9b286"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các ma trận ngẫu nhiên cần khoảng $k \log \frac Nk$ hàng. Một ma tr
 
 Ý tưởng là tìm nhiều vectơ thưa cách xa nhau theo chuẩn 1. Khi đó các ảnh của chúng cũng phải cách xa nhau, theo một chuẩn thích hợp trên $\mathbb{R}^m$. Nhưng trong $\mathbb{R}^m$ chỉ có chỗ cho $3^m$ điểm như vậy. Chứng minh theo [@foucartrauhut2013, Chapter 10].
 
-::: lemma lem:cpsr-packing (Nhiều tập có giao nhỏ)
+::: lemma lem:cpsr-packing (Nhiều tập có giao nhỏ) {lean="none: the packing of k-sets with small intersections needs a counting argument with binomial coefficients and a greedy choice, which has no short proof from Mathlib"}
 Cho $1 \le k \le \frac N2$. Có ít nhất $\big( \frac{N}{4k} \big)^{k/2}$ tập gồm $k$ chỉ số từ $\{1, \dots, N\}$ sao cho hai tập bất kỳ trong số đó có ít hơn $\frac k2$ chỉ số chung.
 :::
 
@@ -24,7 +24,7 @@ $$ \frac{\binom Nk}{2^k \binom{N-k}{p}} = \frac{1}{2^k} \cdot \frac{N (N-1) \cdo
 Trong bất đẳng thức thứ nhất, $p$ thừa số cuối của tử số không nhỏ hơn $p$ thừa số của mẫu số. Vì $q \ge \frac k2$, kết quả ít nhất là $\big( \frac{N}{4k} \big)^{k/2}$.
 :::
 
-::: theorem thm:cpsr-lower-bound (Một cận dưới cho số phép đo)
+::: theorem thm:cpsr-lower-bound (Một cận dưới cho số phép đo) {lean="none: the lower bound for the measurements needs the packing lemma and a volume argument for the images of the 1-balls, which Mathlib does not give in this form"}
 Cho $A$ là một ma trận thực $m \times N$ với $2k \le N$, và giả sử mọi vectơ $2k$-thưa $x \in \mathbb{R}^N$ là một nghiệm của theo đuổi cơ sở đối với $y = Ax$. Khi đó
 $$ m \ge \frac{1}{\log 9} \, k \log \frac{N}{4k} . $$ {#eq:cpsr-lower}
 :::
@@ -46,7 +46,7 @@ Vậy không thể cải thiện cỡ $k \log \frac Nk$ trong @thm:cpsr-gaussian
 
 Năm 1795 Prony nghiên cứu áp suất của các chất hơi và muốn viết các giá trị đo được thành tổng của các hàm mũ [@prony1795]. **Phương pháp Prony** giải bài toán của ta với $2k$ số.
 
-::: proposition prop:cpsr-prony (Vectơ thưa từ $2k$ số)
+::: proposition prop:cpsr-prony (Vectơ thưa từ $2k$ số) {lean="none: Prony's method needs the Hankel matrices of the power sums as products of Vandermonde matrices with their ranks and the polynomial with the given zeros, which has no short proof from Mathlib"}
 Cho $t_1, \dots, t_N \in \mathbb{K}$ khác nhau từng đôi, cho $x \in \mathbb{K}^N$ là $k$-thưa với $2k \le N$, và cho
 $$ y_j = \sum_{i=1}^{N} x_i t_i^{\,j} , \qquad j = 0, 1, \dots, 2k - 1 . $$ {#eq:cpsr-powers}
 Với $1 \le n \le k$, cho $H_n$ là ma trận $n \times n$ có các phần tử $y_{i+j}$, $0 \le i, j < n$. Cho $r = \lVert x \rVert_0 \ge 1$.

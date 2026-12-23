@@ -28,7 +28,7 @@ The inverse transform of each row gives back the piece. Now add the pieces at th
 
 We allow a second window $v$ for the way back, as in @thm:tfrq-orthogonality.
 
-::: proposition prop:tfrq-overlap-add (Overlap-add)
+::: proposition prop:tfrq-overlap-add (Overlap-add) {lean="none: the overlap-add reconstruction is a bookkeeping of finite sums of windowed records with no short proof from Mathlib"}
 Let $w$ and $v$ be windows of length $N$, continued by zeros, and let $x_m[n] = \frac1N \sum_{k=0}^{N-1} X_m[k] \, e^{2\pi i k n/N}$ for $0 \le n < N$, continued by zeros. If there is a constant $C \ne 0$ with
 $$ \sum_{m \in \mathbb{Z}} w[n - mH] \, v[n - mH] = C \quad \text{for all } n \in \mathbb{Z} , $$ {#eq:tfrq-cola}
 then $x[n] = \frac1C \sum_{m \in \mathbb{Z}} v[n - mH] \, x_m[n - mH]$ for all $n$.
@@ -91,7 +91,7 @@ for i := 0; ; i++ {
 }
 ```
 
-::: proposition prop:tfrq-griffin-lim (The error never grows)
+::: proposition prop:tfrq-griffin-lim (The error never grows) {lean="none: the monotone error of the Griffin-Lim algorithm needs the projections onto the consistent spectrograms and the set of given magnitudes, which is not a convex set, and has no short proof from Mathlib"}
 Let $x_0, x_1, x_2, \dots$ be the records of @alg:tfrq-griffin-lim, and let $Y_i = \Phi x_i$. Then $d(x_{i+1}) \le d(x_i)$ for all $i$, and $\sum_{i \ge 0} \lVert Y_{i+1} - Y_i \rVert^2 \le d(x_0)^2$.
 :::
 

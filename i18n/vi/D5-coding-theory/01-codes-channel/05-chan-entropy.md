@@ -1,7 +1,7 @@
 ---
 title: "Hàm entropy và thể tích của một quả cầu"
 source: content/D5-coding-theory/01-codes-channel/05-chan-entropy.md
-source_hash: "42cc245f"
+source_hash: "57815352"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Các hàm entropy $h_2 = h$, $h_3$ và $h_4$ trên $[0, 1]$. Mỗi hàm tăng đ
 
 ## Thể tích của một quả cầu
 
-::: theorem thm:chan-ball-entropy (Quả cầu và entropy)
+::: theorem thm:chan-ball-entropy (Quả cầu và entropy) {lean="none: Mathlib has no estimate of the sums of binomial coefficients by the entropy function; the proof is long"}
 Cho $q \ge 2$ và $n \ge 1$, và cho $r$ là một số nguyên với $0 \le r \le (1 - 1/q) n$. Đặt $x = r/n$. Khi đó
 $$ \frac{1}{n + 1} \, q^{h_q(x) n} \le V_q(n, r) \le q^{h_q(x) n} . $$ {#eq:chan-ball-entropy}
 :::

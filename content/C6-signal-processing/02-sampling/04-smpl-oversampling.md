@@ -14,7 +14,7 @@ Let $f$ be band-limited to $[-\frac W2, \frac W2]$. To sample $f$ at a rate $F =
 
 For $\lambda > 1$ there are gaps of width $F - W$ between the copies of the spectrum. The box that cuts out one copy may then have sloping sides inside the gaps, and its kernel decays faster.
 
-::: proposition prop:smpl-fast-kernel (Fast kernels)
+::: proposition prop:smpl-fast-kernel (Fast kernels) {lean="none: the formula with a fast kernel needs the sampling theorem with oversampling and Fourier inversion for the kernel, which Mathlib does not give in this form"}
 Let $f$ be continuous and band-limited to $[-\frac W2, \frac W2]$, and let $F = \lambda W$ with $\lambda > 1$. Let $\hat g$ be a bounded measurable function that is $1$ for $|\xi| \le \frac W2$ and $0$ for $|\xi| \ge F - \frac W2$, and let $g(t) = \int \hat g(\xi)\, e^{2\pi i t\xi} \, d\xi$.
 
 1. For every real $t$
@@ -46,7 +46,7 @@ At $\lambda = 2$ the error constant is at most $\sqrt2$, against $\infty$ at the
 
 Let the samples $f(\frac nF)$ be known for all $n$ except those in a finite set $E$. At the Nyquist rate they can be anything. For $\lambda > 1$ they cannot.
 
-::: theorem thm:smpl-missing (Lost samples)
+::: theorem thm:smpl-missing (Lost samples) {lean="none: the linear system for lost samples needs the oversampled sampling formula and the invertibility of an operator on band-limited functions, which Mathlib does not have"}
 Let $f$ be continuous and band-limited to $[-\frac W2, \frac W2]$, let $F = \lambda W$ with $\lambda > 1$, and let $E \subset \mathbb{Z}$ be finite. Then the numbers $f(\frac nF)$ with $n \notin E$ determine all the others. The numbers $v_m = f(\frac mF)$, $m \in E$, are the only solution of the linear system
 $$ v_m - \frac1\lambda \sum_{n \in E} \operatorname{sinc}\Big( \frac{m - n}{\lambda} \Big) v_n = \frac1\lambda \sum_{n \notin E} \operatorname{sinc}\Big( \frac{m - n}{\lambda} \Big) f(n/F) \qquad (m \in E) , $$ {#eq:smpl-missing}
 and its matrix is symmetric and positive definite.

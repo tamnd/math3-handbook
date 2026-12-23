@@ -1,7 +1,7 @@
 ---
 title: "Các ma trận ngẫu nhiên làm được điều đó"
 source: content/C6-signal-processing/10-compressed-sensing/06-cpsr-random.md
-source_hash: "dd6304d0"
+source_hash: "eba32ca1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong mục này $A$ là một ma trận thực $m \times N$ có các phần t�
 
 Cố định $x \in \mathbb{R}^N$ với $\lVert x \rVert = 1$. Mỗi thành phần của $Ax$ là một tổng $\sum_j a_{ij} x_j$ của các biến chuẩn độc lập, nên nó có phân phối chuẩn với kỳ vọng $0$ và phương sai $\frac1m \sum_j x_j^2 = \frac1m$. Do đó $\lVert Ax \rVert^2$ là trung bình của $m$ bình phương độc lập của các biến chuẩn tắc, và kỳ vọng của nó là $1$.
 
-::: lemma lem:cpsr-concentration (Sự tập trung)
+::: lemma lem:cpsr-concentration (Sự tập trung) {lean="none: the concentration of the norm of a Gaussian vector needs the moment generating function of the chi-squared law and a Chernoff bound, which Mathlib does not combine"}
 Cho $\lVert x \rVert = 1$ và $0 < t < 1$. Khi đó
 $$ \mathbb{P}\big( \big| \lVert Ax \rVert^2 - 1 \big| \ge t \big) \le 2 \exp\Big( -m \Big( \frac{t^2}{4} - \frac{t^3}{6} \Big) \Big) . $$ {#eq:cpsr-concentration}
 :::
@@ -31,7 +31,7 @@ Tại $t = 0.4$ tỉ lệ là $0.026$ và cận là $0.306$. Cận không sát, 
 
 Với một tập $S$ gồm $s$ cột, ta phải kiểm soát cùng một lúc mọi vectơ đơn vị có giá trong $S$, và có vô số vectơ như vậy. Nhưng $\lVert Ax \rVert$ thay đổi ít khi $x$ thay đổi ít. Vậy một lưới hữu hạn là đủ.
 
-::: lemma lem:cpsr-net (Lưới trên mặt cầu)
+::: lemma lem:cpsr-net (Lưới trên mặt cầu) {lean="none: the net on the sphere needs a volume comparison of balls in R^s for a maximal separated set, which Mathlib does not give in this form"}
 Cho $0 < \rho \le 1$. Có một tập $Q$ gồm nhiều nhất $\big( 1 + \frac2\rho \big)^s$ điểm của mặt cầu đơn vị trong $\mathbb{R}^s$, sao cho mỗi điểm của mặt cầu cách một điểm nào đó của $Q$ một khoảng nhỏ hơn $\rho$.
 :::
 
@@ -41,7 +41,7 @@ Tập $Q$ là một lưới theo nghĩa của @def:cpt-epsilon-net. Để chứn
 Một lưới với $\rho = \frac12$ trên đường tròn đơn vị. $12$ điểm của nó cách nhau ít nhất $\rho$, nên các hình tròn bán kính $\frac\rho2$ quanh chúng không chồng lên nhau. Tất cả các hình tròn này nằm trong đường tròn nét đứt bán kính $1 + \frac\rho2$. Bổ đề cho phép $25$ điểm.
 :::
 
-::: lemma lem:cpsr-subspace (Từ lưới đến không gian con)
+::: lemma lem:cpsr-subspace (Từ lưới đến không gian con) {lean="none: the bound on the operator norm from the values on a net needs the spectral theorem for a symmetric matrix and a nearest net point, which has no short proof from Mathlib"}
 Cho $B$ là một ma trận đối xứng $s \times s$, và cho $Q$ là một lưới như trong @lem:cpsr-net với $\rho = \frac14$. Nếu $|\langle q, Bq \rangle| \le \frac\delta2$ với mọi $q \in Q$, thì $\lVert B \rVert \le \delta$.
 :::
 
@@ -53,7 +53,7 @@ nên $\lVert B \rVert \le \frac\delta2 + 2 \cdot \frac14 \lVert B \rVert$. Do đ
 
 ## Mọi tập cột
 
-::: theorem thm:cpsr-gaussian (Các ma trận chuẩn ngẫu nhiên có hằng số đẳng cự nhỏ)
+::: theorem thm:cpsr-gaussian (Các ma trận chuẩn ngẫu nhiên có hằng số đẳng cự nhỏ) {lean="none: the isometry constants of Gaussian matrices need the concentration lemma, the nets and a union bound over all supports, which the Lean files do not state"}
 Cho $1 \le s \le N$, $0 < \delta < 1$ và $0 < \eta < 1$. Nếu
 $$ m \ge \frac{24}{\delta^2} \Big( s \log \frac{9eN}{s} + \log \frac2\eta \Big) , $$ {#eq:cpsr-rows}
 thì $\delta_s \le \delta$ với xác suất ít nhất $1 - \eta$.
@@ -97,7 +97,7 @@ Có ba lý do cho sự chênh lệch lớn này. Cận với lưới và cận h
 
 Các biến chuẩn không phải là điều cốt yếu. Một máy có hai trạng thái có thể dùng các dấu ngẫu nhiên.
 
-::: proposition prop:cpsr-signs (Dấu ngẫu nhiên)
+::: proposition prop:cpsr-signs (Dấu ngẫu nhiên) {lean="none: the concentration for random signs needs a bound on the moment generating function of a Rademacher chaos, which Mathlib does not have"}
 Cho các phần tử của $A$ là độc lập, với các giá trị $\frac{1}{\sqrt m}$ và $-\frac{1}{\sqrt m}$, mỗi giá trị có xác suất $\frac12$. Cho $\lVert x \rVert = 1$ và $0 < t \le \frac12$. Khi đó
 $$ \mathbb{P}\big( \big| \lVert Ax \rVert^2 - 1 \big| \ge t \big) \le 2 \exp\Big( - \frac{m t^2}{6} \Big) . $$ {#eq:cpsr-signs}
 Do đó @thm:cpsr-gaussian cũng đúng với các ma trận này, với cùng điều kiện @eq:cpsr-rows.

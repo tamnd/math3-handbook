@@ -6,7 +6,7 @@ A class of forms takes many values, and a congruence cannot see them all. This s
 
 ## Legendre's theorem
 
-::: theorem thm:qfld-legendre (Legendre's conditions suffice)
+::: theorem thm:qfld-legendre (Legendre's conditions suffice) {lean="none: the theorem of Legendre on ternary quadratic equations needs a lattice argument of Minkowski with many congruences, which Mathlib does not have"}
 Let $a$, $b$, $c$ be nonzero integers, squarefree and pairwise coprime, that do not all have the same sign. Suppose that $-bc$ is a square modulo $\lvert a \rvert$, $-ca$ is a square modulo $\lvert b \rvert$, and $-ab$ is a square modulo $\lvert c \rvert$. Then $ax^2 + by^2 + cz^2 = 0$ has a solution in integers, not all zero.
 :::
 
@@ -35,7 +35,7 @@ The right side is $0$. If $z^2 + ab \neq 0$, this is a solution. If $z^2 = -ab$,
 
 Let $d = d_1 \cdots d_t$ be a fundamental discriminant with its prime discriminants. The next lemma is the reason for the congruences.
 
-::: lemma lem:qfld-norm-character (Norms of elements)
+::: lemma lem:qfld-norm-character (Norms of elements) {lean="none: the lemma is stated through prime discriminants, which Mathlib does not have"}
 Let $\gamma \in \mathcal{O}_K$ have a norm $n > 0$ that is prime to $d$. Then $\chi_{d_i}(n) = 1$ for all $i$.
 :::
 
@@ -49,11 +49,11 @@ Let $C$ be a narrow class, and let $n$ be such a value of the form of $C$. We de
 $$ \psi_i(C) = \chi_{d_i}(n), \qquad i = 1, \dots, t . $$ {#eq:qfld-genus-characters}
 By @lem:qfld-values the values $n$ are the norms of the ideals of $\mathcal{O}_K$ in $C$. If $\mathfrak{a}$ and $\mathfrak{b}$ are two such ideals, then $\mathfrak{a}\mathfrak{b}' = (\gamma)$ with $\operatorname{N}(\gamma) = \operatorname{N}\mathfrak{a}\operatorname{N}\mathfrak{b} > 0$. So $\chi_{d_i}(\operatorname{N}\mathfrak{a}) = \chi_{d_i}(\operatorname{N}\mathfrak{b})$ by the lemma, and $\psi_i$ is well defined. It is a homomorphism from $\operatorname{Cl}^+(K)$ to $\{1, -1\}$. The product of all $\psi_i(C)$ is $\chi_d(\operatorname{N}\mathfrak{a})$. This is $1$, since $\operatorname{N}\mathfrak{a}$ is a product of primes $p$ that split and squares of primes that are inert.
 
-::: definition def:qfld-genus (Genus)
+::: definition def:qfld-genus (Genus) {lean="none: the genus characters act on the classes of binary quadratic forms, which Mathlib does not have"}
 Two classes of forms of discriminant $d$ are in the same genus if all $\psi_i$ have the same values on them. The **genus of a form** is the set of the classes that are in the same genus as its class. The **principal genus** is the genus of the principal form, that is, the group of the classes with $\psi_i(C) = 1$ for all $i$. An **ambiguous class** is a narrow class $C$ with $C^2 = 1$.
 :::
 
-::: theorem thm:qfld-genus (Gauss's theorem on genera)
+::: theorem thm:qfld-genus (Gauss's theorem on genera) {lean="none: the proof uses the genus characters of forms and the theorem of Legendre, and Mathlib has neither"}
 Let $d$ be a fundamental discriminant and let $t$ be the number of primes that divide $d$.
 
 1. The principal genus is the group of the squares $C^2$ in $\operatorname{Cl}^+(K)$.
@@ -83,7 +83,7 @@ It has a second element besides $0$. For $d < 0$ let $\beta = \sqrt d$, and for 
 
 ## Primes in a genus
 
-::: corollary cor:qfld-genus-primes (What a congruence decides)
+::: corollary cor:qfld-genus-primes (What a congruence decides) {lean="none: the proof uses the theorem of Gauss on genera, which Mathlib does not have"}
 Let $p$ be a prime that does not divide $d$. If $\chi_d(p) = -1$, no form of discriminant $d$ takes the value $p$. If $\chi_d(p) = 1$, then $p$ is a value of a form of exactly one genus. It is the genus with $\psi_i = \chi_{d_i}(p)$ for all $i$.
 :::
 
@@ -91,7 +91,7 @@ Let $p$ be a prime that does not divide $d$. If $\chi_d(p) = -1$, no form of dis
 If $p$ is inert, there is no ideal of norm $p$. If $p$ splits, then $p = \operatorname{N}\mathfrak{p}$, and @lem:qfld-values gives a form with the value $p$. For each such form $\psi_i(C) = \chi_{d_i}(p)$ by definition.
 :::
 
-::: corollary cor:qfld-five (Primes $x^2 + 5y^2$)
+::: corollary cor:qfld-five (Primes $x^2 + 5y^2$) {lean="none: the proof uses the theorem of Gauss on genera, which Mathlib does not have"}
 Let $p$ be a prime that does not divide $20$. Then $p = x^2 + 5y^2$ has a solution exactly when $p \equiv 1$ or $9 \pmod{20}$, and $p = 2x^2 + 2xy + 3y^2$ has a solution exactly when $p \equiv 3$ or $7 \pmod{20}$.
 :::
 

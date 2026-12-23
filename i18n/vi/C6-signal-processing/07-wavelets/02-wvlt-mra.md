@@ -1,14 +1,14 @@
 ---
 title: "Các không gian chi tiết"
 source: content/C6-signal-processing/07-wavelets/02-wvlt-mra.md
-source_hash: "a7c9ab2b"
+source_hash: "03a35268"
 translator: agent
 reviewed_by: ""
 ---
 
 Cho $V_j$ là không gian các hàm trong $L^2(\mathbb{R})$ là hằng trên mỗi khoảng $[k 2^{-j}, (k + 1) 2^{-j})$. Phép chiếu trực giao lên $V_j$ lấy giá trị trung bình trên các khoảng này. Khi $j$ tăng thêm $1$, không gian lớn lên, và bước từ $V_j$ đến $V_{j + 1}$ thêm vào các chi tiết của một tỉ lệ (@fig:wvlt-spaces). Mallat và Meyer nhận ra rằng chỉ vài tính chất của các không gian này là đủ cho một lý thuyết.
 
-::: definition def:wvlt-mra (Giải tích đa phân giải)
+::: definition def:wvlt-mra (Giải tích đa phân giải) {lean="none: Mathlib has no dilation and translation operators on L^2 of the line as maps on the closed subspaces, so a multiresolution analysis has no short definition there"}
 Một **giải tích đa phân giải** là một họ các không gian con đóng $V_j \subseteq L^2(\mathbb{R})$, $j \in \mathbb{Z}$, có bốn tính chất sau.
 
 1. $V_j \subseteq V_{j + 1}$ với mọi $j$.
@@ -39,7 +39,7 @@ $$ m_0(\omega) = \frac{1}{\sqrt2} \, \hat h(\omega) = \frac{1}{\sqrt2} \sum_n h[
 Biến đổi của $\varphi(2x - n)$ là $\frac12 e^{-i\pi n \xi} \hat\varphi(\frac\xi2)$ theo các quy tắc cho phép dời và phép đổi tỉ lệ (@prop:ftr-rules). Chúng cũng đúng trên $L^2(\mathbb{R})$, vì cả hai vế phụ thuộc liên tục vào $\varphi$ trong $L^2$, như với @eq:plch-rules. Vậy @eq:wvlt-refinement trở thành một tích:
 $$ \hat\varphi(\xi) = m_0(\pi\xi) \, \hat\varphi\big( \tfrac\xi2 \big) . $$ {#eq:wvlt-refinement-hat}
 
-::: proposition prop:wvlt-refinement (Các bản dời trực chuẩn)
+::: proposition prop:wvlt-refinement (Các bản dời trực chuẩn) {lean="none: the orthonormal translates and the refinement equation need the periodization of the Fourier transform on L^2 and the dilation operator, which Mathlib does not have"}
 Cho $\varphi \in L^2(\mathbb{R})$.
 
 1. Các bản dời $\varphi(x - k)$, $k \in \mathbb{Z}$, là trực chuẩn khi và chỉ khi

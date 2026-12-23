@@ -13,7 +13,7 @@ $$ C|_{\mathbb{F}_q} = C \cap \mathbb{F}_q^n . $$
 
 This is a linear code over $\mathbb{F}_q$. If it is not $\{0\}$, its minimum distance is at least that of $C$. How large is it?
 
-::: proposition prop:rsb-subfield-dimension (The dimension of a subfield subcode)
+::: proposition prop:rsb-subfield-dimension (The dimension of a subfield subcode) {lean="none: needs a check matrix that is expanded over the subfield and a rank bound over two fields; the proof is long"}
 Let $C$ be an $[n, k]$ code over $\mathbb{F}_{q^m}$. Then
 $$ n - m(n - k) \le \dim_{\mathbb{F}_q} C|_{\mathbb{F}_q} \le k . $$ {#eq:rsb-subfield-dimension}
 :::
@@ -24,7 +24,7 @@ Let $H$ be a parity check matrix of $C$, with $n - k$ rows, and let $\beta_1, \d
 For the upper bound take words in $\mathbb{F}_q^n$ that are independent over $\mathbb{F}_q$. Some square submatrix of full size has a nonzero determinant, and this does not change in the larger field. So the words are independent in $C$, and there are at most $k$ of them.
 :::
 
-::: proposition prop:rsb-bch-subfield (BCH codes inside Reed-Solomon codes)
+::: proposition prop:rsb-bch-subfield (BCH codes inside Reed-Solomon codes) {lean="none: rests on thm:rsb-cyclic-rs"}
 Let $n = q^m - 1 \ge 2$, let $\alpha$ generate $\mathbb{F}_{q^m}^\times$, and let $2 \le \delta \le n$. The BCH code of length $n$ over $\mathbb{F}_q$ with designed distance $\delta$ is the subfield subcode of $\operatorname{RS}_{q^m}[n, n - \delta + 1]$ with the points $1, \alpha, \dots, \alpha^{n-1}$.
 :::
 
@@ -44,7 +44,7 @@ For $k = 11$ we have $\delta = 5$, and the binary subcode is the $[15, 7, 5]$ co
 
 For a word $y = (y_1, \dots, y_n)$ over $\mathbb{F}_{q^m}$ let $\operatorname{Tr}(y) = (\operatorname{Tr}(y_1), \dots, \operatorname{Tr}(y_n))$, with the trace from $\mathbb{F}_{q^m}$ to $\mathbb{F}_q$ of @eq:ffc-trace. For a linear code $D$ over $\mathbb{F}_{q^m}$ the set $\operatorname{Tr}(D) = \{\operatorname{Tr}(y) : y \in D\}$ is a linear code over $\mathbb{F}_q$.
 
-::: theorem thm:rsb-delsarte (Theorem of Delsarte)
+::: theorem thm:rsb-delsarte (Theorem of Delsarte) {lean="none: needs the trace form between the two fields and a dual space argument over both fields; the proof is long"}
 Let $C$ be a linear code of length $n$ over $\mathbb{F}_{q^m}$. Then
 $$ \bigl( C|_{\mathbb{F}_q} \bigr)^{\perp} = \operatorname{Tr}(C^{\perp}) . $$ {#eq:rsb-delsarte}
 The dual on the left is taken in $\mathbb{F}_q^n$, and the dual on the right in $\mathbb{F}_{q^m}^n$.

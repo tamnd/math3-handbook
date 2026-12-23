@@ -20,7 +20,7 @@ The proof is @exr:idfn-extension. For an arbitrary extension of rings the lemma 
 Let $\mathfrak{a}$ be a nonzero ideal of $\mathcal{O}_K$. An **ideal number** for $\mathfrak{a}$ is an integer $\beta$ of a number field $L$ that contains $K$, such that $\mathfrak{a}\mathcal{O}_L = \beta\mathcal{O}_L$.
 :::
 
-::: theorem thm:idfn-ideal-numbers (Ideals become numbers)
+::: theorem thm:idfn-ideal-numbers (Ideals become numbers) {lean="none: the proof adjoins an m-th root of an element, bounds the degree of the extension and factors the ideal in the larger ring of integers, a long argument that Mathlib does not have"}
 Let $\mathfrak{a}$ be a nonzero ideal of $\mathcal{O}_K$ and let $\mathfrak{a}^m = \alpha\mathcal{O}_K$ with $m \geq 1$. Let $\beta$ be a root of $x^m - \alpha$ in an extension of $K$, and let $L = K(\beta)$. Then $[L : K] \leq m$, and $\beta$ is an ideal number for $\mathfrak{a}$. Moreover
 $$ \mathfrak{a} = \{x \in \mathcal{O}_K : \beta \text{ divides } x \text{ in } \mathcal{O}_L\} . $$ {#eq:idfn-divisible}
 :::

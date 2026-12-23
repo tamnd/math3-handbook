@@ -166,7 +166,7 @@ Here $v_K(2/\pi^j) = e - j \geq 1$. So this is an Eisenstein polynomial, and $d(
 
 *Level $2e$.* All elements of $U_K^{(2e + 1)}$ are squares by @prop:lhen-powers, so $G_{2e + 1}$ is trivial. Let $2 = \pi^e\eta$. The square of $1 + \pi^ex$ is $1 + \pi^{2e}(x^2 + \eta x)$. The map $x \mapsto x^2 + \eta x$ on $k$ is additive with a kernel of $2$ elements, so its image has the index $2$. By the last step a square in $U_K^{(2e)}$ has $a \geq e$. So $G_{2e}$ has two elements.
 
-*The count.* So $G_{2j + 1}$ has $2q^{e - j}$ elements, and $2q^{e - j} - 2q^{e - j - 1} = 2q^{e - j - 1}(q - 1)$ classes lie in $G_{2j + 1}$ and not in $G_{2j + 2}$. By part 2 they give totally ramified fields with $d(L) = 2(e - j)$. All classes of units are $2q^e$ in number. So there are also $2q^e$ classes $\pi u$, with $d(L) = 2e + 1$. The class in $G_{2e}$ that is not trivial must be the unramified extension, because one class is unramified. The sum of all $q^{-(d(L) - 1)}$ is
+*The count.* So $G_{2j + 1}$ has $2q^{e - j}$ elements, and $2q^{e - j} - 2q^{e - j - 1} = 2q^{e - j - 1}(q - 1)$ classes lie in $G_{2j + 1}$ and not in $G_{2j + 2}$. By part 2 they give totally ramified fields with $d(L) = 2(e - j)$. All classes of units are $2q^e$ in number. So there are also $2q^e$ classes $\pi u$, with $d(L) = 2e + 1$. The class in $G_{2e}$ that is not trivial must be the unramified extension, because exactly one class gives an unramified extension. The sum of all $q^{-(d(L) - 1)}$ is
 $$ 2q^e \cdot q^{-2e} + \sum_{j = 0}^{e - 1} 2q^{e - j - 1}(q - 1) \cdot q^{1 - 2(e - j)} = 2q^{-e} + 2(q - 1)\sum_{s = 1}^{e} q^{-s} = 2q^{-e} + 2(1 - q^{-e}) = 2 . $$
 :::
 

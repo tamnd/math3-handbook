@@ -22,7 +22,7 @@ Let $h$ have type I, let $\hat x = 0$ outside the passband, and let $\lvert A - 
 $$ \lVert h * x - S^{M/2} x \rVert_2 \le \delta_p\, \lVert x \rVert_2 . $$ {#eq:fltr-delay-error}
 The output is the input, $\frac M2$ steps later, with a relative error of at most $\delta_p$.
 
-::: proposition prop:fltr-four-types (The four types and their zeros)
+::: proposition prop:fltr-four-types (The four types and their zeros) {lean="none: the four types of linear-phase filters with their polynomials in cos and their forced zeros need trigonometric identities and the Chebyshev polynomials in a form that Mathlib does not give as a short proof"}
 Let $h$ be a linear-phase filter with $M + 1$ taps and the amplitude $A$. There is a real polynomial $p$ with the following properties.
 
 (a) Type I: $A(\omega) = p(\cos \omega)$ with $\deg p \le \frac M2$. Every such $p$ occurs.

@@ -1,7 +1,7 @@
 ---
 title: "Tính nhóm lớp bằng tay"
 source: content/T2-algebraic-number-theory/06-class-group/03-fcls-by-hand.md
-source_hash: "ee516363"
+source_hash: "2ee0871d"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Các iđêan có chuẩn nhiều nhất là $M_K$ đại diện cho mọi lớp.
 
 ## Phần tử sinh và quan hệ
 
-::: proposition prop:fcls-generators (Các phần tử sinh của nhóm lớp)
+::: proposition prop:fcls-generators (Các phần tử sinh của nhóm lớp) {lean="none: các phần tử sinh và các quan hệ của nhóm lớp từ các nguyên tố có chuẩn nhỏ cần sự phân tích các iđêan nhỏ và một phép rút gọn dàn các quan hệ, mà Mathlib không có"}
 Cho $\mathfrak{p}_1, \dots, \mathfrak{p}_k$ là các iđêan nguyên tố của $K$ có chuẩn nhiều nhất là $M_K$.
 
 1. Các lớp $[\mathfrak{p}_1], \dots, [\mathfrak{p}_k]$ sinh ra $\operatorname{Cl}(K)$.

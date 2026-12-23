@@ -6,7 +6,7 @@ title: Local and global
 
 If an equation over $\mathbb{Q}$ has a solution in $\mathbb{Q}$, then it has one in $\mathbb{R}$ and in every $\mathbb{Q}_p$, since these fields contain $\mathbb{Q}$. We call the solutions in the completions *local* and those in $\mathbb{Q}$ *global*. The local question is easier, since signs and congruences decide it. For conics the local answers together give the global one.
 
-::: theorem thm:padl-ternary (Conics)
+::: theorem thm:padl-ternary (Conics) {lean="none: the proof uses the theorem of Legendre on ternary quadratic equations, which Mathlib does not have"}
 Let $a$, $b$, $c$ be nonzero rational numbers. The equation
 $$ ax^2 + by^2 + cz^2 = 0 $$ {#eq:padl-conic}
 has a solution in $\mathbb{Q}$, not all of $x, y, z$ zero, exactly when it has such a solution in $\mathbb{R}$ and in $\mathbb{Q}_p$ for every prime $p$.
@@ -31,7 +31,7 @@ Suppose that $p$ divides $z$. Then it divides $y$, so $p^2$ divides $ax^2 = -by^
 
 The proof uses the solutions in $\mathbb{R}$ and in $\mathbb{Q}_p$ for the primes $p$ that divide the reduced product $abc$. For $p = 2$ the condition is empty, because every integer is a square modulo $2$. So the test needs only $\mathbb{R}$ and the odd primes that divide $abc$.
 
-::: algorithm alg:padl-legendre (The places where a conic has no point)
+::: algorithm alg:padl-legendre (The places where a conic has no point) {lean="none: the specification of the algorithm is the local criterion for conics, whose proof uses the theorem of Legendre that Mathlib does not have"}
 Input: nonzero integers $a$, $b$, $c$, squarefree and pairwise coprime. Output: the odd primes $p$ for which @eq:padl-conic has only the zero solution in $\mathbb{Q}_p$, and $0$ if this holds in $\mathbb{R}$. The equation has a nonzero rational solution exactly when the list is empty.
 
 ```go file=examples/T2/padic/padic.go region=legendre
@@ -63,7 +63,7 @@ For example $3x^2 + 5y^2 - 7z^2 = 0$ has the list $3, 7$. Modulo $3$ we need tha
 
 The idea that solutions at all places should give a global solution is the *local-global principle*, also called the *Hasse principle*. For quadratic forms it is true in any number of variables.
 
-::: theorem thm:padl-hasse-minkowski (Hasse and Minkowski, stated)
+::: theorem thm:padl-hasse-minkowski (Hasse and Minkowski, stated) {lean="none: the theorem of Hasse and Minkowski needs the theory of quadratic forms over the p-adic numbers, which Mathlib does not have"}
 Let $Q(x_1, \dots, x_n) = \sum_{i, j} a_{ij}x_ix_j$ with $a_{ij} = a_{ji} \in \mathbb{Q}$. The equation $Q(x_1, \dots, x_n) = 0$ has a nonzero solution in $\mathbb{Q}^n$ exactly when it has one in $\mathbb{R}^n$ and in $\mathbb{Q}_p^n$ for every prime $p$.
 :::
 

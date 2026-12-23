@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế bằng cửa sổ"
 source: content/C6-signal-processing/04-filters/04-fltr-window.md
-source_hash: "33a8aaa5"
+source_hash: "81365179"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các gợn sóng của một bộ lọc bị cắt sinh ra từ chỗ kết thú
 
 ## Cửa sổ làm nhòe đáp ứng
 
-::: proposition prop:fltr-window (Đáp ứng của một bộ lọc nhân với một cửa sổ)
+::: proposition prop:fltr-window (Đáp ứng của một bộ lọc nhân với một cửa sổ) {lean="none: the response of a windowed filter as a convolution on the circle needs the identification of l^2 signals with L^2 of the circle and a convolution there, which the Lean files do not develop"}
 Cho $h \in \ell^2$, và cho $w$ là một tín hiệu hữu hạn. Bộ lọc $g[n] = w[n]\, h[n]$ có đáp ứng
 $$ \hat g(\omega) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \hat h(\nu)\, \hat w(\omega - \nu)\, d\nu . $$ {#eq:fltr-window}
 :::

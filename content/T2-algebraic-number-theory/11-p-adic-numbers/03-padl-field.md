@@ -50,7 +50,7 @@ The space $\mathbb{Q}_p$ is complete and $\mathbb{Z}_p$ is closed in it. For eve
 
 ## Digits
 
-::: theorem thm:padl-expansion (The p-adic expansion)
+::: theorem thm:padl-expansion (The p-adic expansion) {lean="none: Mathlib has no bijection between the digit sequences and the p-adic integers, and it needs a construction by limits"}
 Every sequence of digits $a_0, a_1, a_2, \dots$ in $\{0, 1, \dots, p - 1\}$ gives an element
 $$ x = a_0 + a_1p + a_2p^2 + \cdots $$ {#eq:padl-expansion}
 of $\mathbb{Z}_p$. Every element of $\mathbb{Z}_p$ has exactly one such expansion. Two elements $x, y \in \mathbb{Z}_p$ satisfy $\lvert x - y \rvert_p \leq p^{-k}$ exactly when their first $k$ digits agree.
@@ -72,7 +72,7 @@ To find the digits of $x \in \mathbb{Z}_p$, take $a_0 \equiv x \pmod p$, replace
 - The limit $\xi$ of @sec:padl-opening is in $\mathbb{Q}_7$ and has the digits $3, 1, 2, 6, 1, 2, \dots$ from the lowest place on.
 :::
 
-::: proposition prop:padl-periodic (Rational numbers)
+::: proposition prop:padl-periodic (Rational numbers) {lean="none: the proposition is stated through the p-adic digits, and Mathlib has no p-adic expansion"}
 An element of $\mathbb{Z}_p$ is a rational number exactly when its sequence of digits is periodic from some place on.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Theo đuổi cơ sở"
 source: content/C6-signal-processing/09-sparse-representations/08-sprs-basis-pursuit.md
-source_hash: "3d611da0"
+source_hash: "4b28e47c"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Trong một nghiệm, $u_j$ và $v_j$ không cùng dương, vì nếu không ta 
 
 Làm sao chứng minh rằng một $x$ cho trước là nghiệm của theo đuổi cơ sở? Một vectơ $\nu \in \mathbb{R}^m$ là đủ. Với $x$ thực, cho $\operatorname{sign}(x_S)$ là vectơ gồm dấu của các thành phần có chỉ số trong $S$.
 
-::: proposition prop:sprs-dual-certificate (Chứng chỉ đối ngẫu)
+::: proposition prop:sprs-dual-certificate (Chứng chỉ đối ngẫu) {lean="none: the dual certificate needs the optimality conditions of basis pursuit as a linear program with the subgradient of the 1-norm, which Mathlib does not have"}
 Cho $\mathbb{K} = \mathbb{R}$, $y = Ax$ và $S = \operatorname{supp} x$. Giả sử các cột của $A_S$ độc lập tuyến tính, và có một vectơ $\nu \in \mathbb{R}^m$ với
 $$ A_S^{\mathsf T} \nu = \operatorname{sign}(x_S) \quad \text{và} \quad |\langle a_j, \nu \rangle| < 1 \ \text{ với } j \notin S . $$ {#eq:sprs-certificate}
 Khi đó $x$ là nghiệm duy nhất của theo đuổi cơ sở đối với $y$.
@@ -45,7 +45,7 @@ Vậy các dấu cũng quan trọng, không chỉ có giá.
 
 ## Khôi phục nhờ độ kết hợp
 
-::: theorem thm:sprs-basis-pursuit (Khôi phục chính xác bằng theo đuổi cơ sở)
+::: theorem thm:sprs-basis-pursuit (Khôi phục chính xác bằng theo đuổi cơ sở) {lean="none: the exact recovery by basis pursuit with the coherence needs the null space property from the bound on null vectors, which the Lean files state only in part"}
 Cho $A$ là một từ điển trên $\mathbb{R}$ hoặc $\mathbb{C}$ có độ kết hợp $\mu > 0$, và cho $k = \lVert x \rVert_0 < \frac12 \big( 1 + \frac1\mu \big)$. Khi đó $x$ là nghiệm duy nhất của theo đuổi cơ sở đối với $y = Ax$. Nó cũng là biểu diễn thưa nhất duy nhất của $y$.
 :::
 

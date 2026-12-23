@@ -1,7 +1,7 @@
 ---
 title: "Biệt thức của một đa thức"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/04-nrmd-polynomial.md
-source_hash: "dafb02eb"
+source_hash: "d0fb8c1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Tính toán cuối cùng dùng một sự kiện giúp tiết kiệm công sức
 $$ \operatorname{N}(u - va) = \prod_i (u - va_i) = v^n f(u/v) . $$ {#eq:nrmd-norm-linear}
 Vậy chuẩn của các biểu thức bậc nhất theo $a$ là các giá trị của $f(x)$. Cùng phương pháp đó cho biệt thức của mọi tam thức có dạng sau.
 
-::: proposition prop:nrmd-trinomial (Biệt thức của một tam thức)
+::: proposition prop:nrmd-trinomial (Biệt thức của một tam thức) {lean="none: Mathlib không có công thức đóng cho biệt thức của một tam thức, và chứng minh qua chuẩn của đạo hàm tại một nghiệm thì dài"}
 Với $n \ge 2$,
 $$ \operatorname{disc}(x^n + ax + b) = (-1)^{n(n-1)/2}\bigl( n^n b^{n-1} + (-1)^{n-1}(n-1)^{n-1}a^n \bigr) . $$ {#eq:nrmd-trinomial}
 :::

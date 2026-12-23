@@ -17,7 +17,7 @@ $$ D = Y X^{\mathsf T} (X X^{\mathsf T})^{-1} . $$ {#eq:sprs-update}
 
 The formula of step 2 comes from the normal equations. The row $i$ of $Y - DX$ contains only the row $i$ of $D$, so the problem splits into $m$ least squares problems with the matrix $X^{\mathsf T}$. If $XX^{\mathsf T}$ is not invertible, some columns of $D$ are not determined, for example a column that no code uses. The program keeps the old values of these columns and solves for the others.
 
-::: proposition prop:sprs-dictionary-learning (The error never grows)
+::: proposition prop:sprs-dictionary-learning (The error never grows) {lean="none: the method of dictionary learning is an algorithm with sparse coding and a least squares update in each round, which the Lean files do not model"}
 Let $E_t = \lVert Y - DX \rVert_F$ after round $t$ of the method. Then $E_1 \ge E_2 \ge \dots \ge 0$, so the sequence $E_t$ converges.
 :::
 

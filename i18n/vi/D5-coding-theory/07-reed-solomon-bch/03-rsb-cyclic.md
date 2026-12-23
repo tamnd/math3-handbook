@@ -1,14 +1,14 @@
 ---
 title: "Mã Reed-Solomon như mã cyclic"
 source: content/D5-coding-theory/07-reed-solomon-bch/03-rsb-cyclic.md
-source_hash: "bd7cdb05"
+source_hash: "fdba8e82"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong mục này, $q \ge 3$, $n = q - 1$, và $\alpha$ là một phần tử sinh của $\mathbb{F}_q^\times$. Các điểm là $\alpha_i = \alpha^{i-1}$, nên mọi phần tử khác không đều xuất hiện. Như trong Chương 6, ta đánh số các vị trí từ 0, và một thông điệp $f$ có từ mã $c_i = f(\alpha^i)$ với $0 \le i < n$. Đây là phép biến đổi của chính $f$ (@def:ffc-fourier). Một phép biến đổi thứ hai trả lại các hệ số theo thứ tự ngược.
 
-::: theorem thm:rsb-cyclic-rs (Mã Reed-Solomon là mã cyclic)
+::: theorem thm:rsb-cyclic-rs (Mã Reed-Solomon là mã cyclic) {lean="none: needs the zeros of the codeword polynomials at the powers of a primitive element and a count of dimensions; the proof is long"}
 Cho $q \ge 3$, $n = q - 1$ và $1 \le k < n$. Mã $\operatorname{RS}_q[n, k]$ với các điểm $1, \alpha, \dots, \alpha^{n-1}$ là mã cyclic có đa thức sinh
 $$ g(x) = \prod_{j=1}^{n-k} (x - \alpha^j) . $$ {#eq:rsb-cyclic-g}
 :::

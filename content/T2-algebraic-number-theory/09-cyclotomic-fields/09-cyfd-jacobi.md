@@ -35,7 +35,7 @@ Let $p \equiv 1 \pmod 3$, and let $\chi$ be a character of order $3$. The number
 $$ \chi_0(a) + \chi(a) + \bar\chi(a) . $$ {#eq:cyfd-cube-count}
 For $a = 0$ this is $1$. For $a \neq 0$ it is $3$ or $0$. If $a$ is a cube, then all three terms are $1$, and there are three cube roots because $\mathbb{F}_p$ contains three cube roots of unity. If $a$ is not a cube, then $\chi(a)$ is $\omega$ or $\omega^2$, and the sum is $1 + \omega + \omega^2 = 0$.
 
-::: theorem thm:cyfd-cubic-count (Points of a cubic curve)
+::: theorem thm:cyfd-cubic-count (Points of a cubic curve) {lean="none: the count of the points modulo p through the form of 4p as A squared plus 27 times B squared is a long computation with cubic characters that Mathlib does not have"}
 Let $p \equiv 1 \pmod 3$ be a prime. There are integers $A$ and $B$ with
 $$ 4p = A^2 + 27B^2 \quad \text{and} \quad A \equiv 1 \pmod 3 . $$ {#eq:cyfd-four-p}
 They determine $A$ and $\lvert B \rvert$ uniquely. The number of pairs $(x, y) \in \mathbb{F}_p^2$ with $x^3 + y^3 = 1$ is $p - 2 + A$.
@@ -76,7 +76,7 @@ From $4p = A^2 + 27B^2$ we get $\lvert A \rvert < 2\sqrt p$. So the number of po
 The number of points of $x^3 + y^3 = 1$ minus $p - 2$, for the primes $p \equiv 1 \pmod 3$ below $200$. This number is $A$. The curves are $\pm2\sqrt p$.
 :::
 
-::: algorithm alg:cyfd-jacobi (Jacobi sums and points)
+::: algorithm alg:cyfd-jacobi (Jacobi sums and points) {lean="none: the output of the algorithm rests on the count of points through a Jacobi sum, which Mathlib does not have"}
 Input: a prime $p \equiv 1 \pmod 3$. Output: the integers $a, b$ with $J(\chi, \chi) = a + b\omega$ for the character with $\chi(h) = \omega$ at the smallest primitive root $h$. From them we get the number of points, $A$ and $B$.
 
 ```go file=examples/T2/cyclotomic/cyclotomic.go region=jacobi
@@ -112,7 +112,7 @@ A direct count of all pairs needs $p^2$ steps, and this program needs about $p$.
 
 The count has a symmetry, and it answers a question from Chapter 4 (@sec:ramk-shapes).
 
-::: corollary cor:cyfd-two-cube (The cubic character of $2$)
+::: corollary cor:cyfd-two-cube (The cubic character of $2$) {lean="none: the proof uses the count of points through a Jacobi sum, which Mathlib does not have"}
 Let $p \equiv 1 \pmod 3$. Then $2$ is a cube modulo $p$ exactly when $p = c^2 + 27d^2$ with integers $c$ and $d$.
 :::
 
@@ -127,7 +127,7 @@ The first such primes are $31 = 2^2 + 27$, $43 = 4^2 + 27$, $109 = 1 + 27 \cdot 
 The number $J = J(\chi, \chi)$ has the norm $p$, so $(J)$ is one of the two primes over $p$. Which one is it? The character decides. For a prime $\mathfrak{p}$ over $p$ the residue field $\mathbb{Z}[\omega]/\mathfrak{p}$ is $\mathbb{F}_p$, and $1, \omega, \omega^2$ are different in it. For $a \not\equiv 0$ the power $a^{(p-1)/3}$ is a cube root of $1$ in $\mathbb{F}_p$. So there is exactly one character with
 $$ \chi(a) \equiv a^{(p-1)/3} \pmod{\mathfrak{p}} \quad \text{for all } a \in \mathbb{F}_p . $$ {#eq:cyfd-cubic-symbol}
 
-::: proposition prop:cyfd-jacobi-prime (The factor for exponent 3)
+::: proposition prop:cyfd-jacobi-prime (The factor for exponent 3) {lean="none: the factorization of the Jacobi sum in the Eisenstein integers needs the factorization of p there together with a cubic character, a long argument that Mathlib does not have"}
 For the character of @eq:cyfd-cubic-symbol we have $(J(\chi, \chi)) = \mathfrak{p}$.
 :::
 

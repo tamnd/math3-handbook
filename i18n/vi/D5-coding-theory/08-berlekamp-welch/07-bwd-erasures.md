@@ -1,7 +1,7 @@
 ---
 title: "Lỗi xóa và giới hạn của giải mã duy nhất"
 source: content/D5-coding-theory/08-berlekamp-welch/07-bwd-erasures.md
-source_hash: "cbfcb72f"
+source_hash: "ea7d79ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Mã ngắn hơn nói chung không phải là mã cyclic. Để giữ lại các 
 
 Các không điểm của một mã BCH trên $\mathbb{F}_q$ nằm trong một trường mở rộng, và các hội chứng của nó cũng vậy.
 
-::: proposition prop:bwd-bch-decode (Giải mã mã BCH)
+::: proposition prop:bwd-bch-decode (Giải mã mã BCH) {lean="none: rests on thm:bwd-pgz, thm:bwd-sugiyama and thm:bwd-massey"}
 Cho $C$ là mã BCH độ dài $n$ trên $\mathbb{F}_q$ với khoảng cách thiết kế $\delta \ge 3$ và số mũ đầu $b = 1$. Cho $\alpha$ là phần tử cấp $n$ trong định nghĩa của nó, và đặt $t = \lfloor (\delta - 1)/2 \rfloor$. Nếu $y = c + e$ với $c \in C$ và $\operatorname{wt}(e) \le t$ thì các bộ giải mã của các Mục 8.4 đến 8.6 tìm được $e$ từ $S_j = y(\alpha^j)$, $1 \le j \le 2t$.
 :::
 

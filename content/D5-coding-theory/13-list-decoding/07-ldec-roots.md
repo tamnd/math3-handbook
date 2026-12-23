@@ -34,7 +34,7 @@ visit(q, nil)
 
 Here `divideX` is step 4, `atZero` returns $P(0, y)$, `substitute` returns $P(x, xy + \gamma)$, and `nodes` counts the calls.
 
-::: theorem thm:ldec-roth-ruckenstein (Roth and Ruckenstein)
+::: theorem thm:ldec-roth-ruckenstein (Roth and Ruckenstein) {lean="none: needs an invariant of the recursion over the coefficients of the roots and a count of its calls; the proof is long"}
 Let $Q \in \mathbb{F}_q[x, y]$ with $Q \ne 0$, and let $k \ge 1$. @alg:ldec-roth-ruckenstein returns exactly the polynomials $f$ with $\deg f < k$ for which $y - f(x)$ divides $Q$, each once. For each $s$ with $1 \le s \le k$ there are at most $\deg_y Q$ calls with $s$ coefficients.
 :::
 
@@ -64,7 +64,7 @@ In @fig:ldec-roots, $Q(0, y) = (y - 1)^2(y - 4)(y - 5)y^2$ has the roots 1, 4, 5
 
 ## The cost
 
-::: proposition prop:ldec-cost (The cost of the Guruswami-Sudan algorithm)
+::: proposition prop:ldec-cost (The cost of the Guruswami-Sudan algorithm) {lean="none: the count of the operations of the algorithm; the module has no model of its cost"}
 Let $2 \le k \le n \le q$, let $r \ge 1$, let $D$ be the number from @alg:ldec-parameters and $\ell = \lfloor D/(k - 1) \rfloor$. The algorithm needs $O(n^3 r^6)$ operations in $\mathbb{F}_q$ for the interpolation, $O(k\ell^2(\ell D + q))$ for the search for factors and $O(\ell n k)$ for the last test. Here $D < rn$, so for $r \le n(k - 1)$ the sum is at most a polynomial in $n$ and $q$.
 :::
 

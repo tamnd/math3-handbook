@@ -14,7 +14,7 @@ where $\mathfrak{a}$ runs through the nonzero ideals of $\mathcal{O}_K$ and $a_m
 
 By @thm:dzet-ideal-count we have $a_1 + \dots + a_m = I_K(m) \leq C'm$ for some constant $C'$. So the series converges for $\operatorname{Re} s > 1$, and it converges absolutely, because $a_m \geq 0$. For $K = \mathbb{Q}$ it is the zeta function $\zeta(s)$.
 
-::: proposition prop:dzet-euler (Euler product)
+::: proposition prop:dzet-euler (Euler product) {lean="none: Mathlib has no Euler product over the prime ideals for the Dedekind zeta function, and the proof is long"}
 For $\operatorname{Re} s > 1$
 $$ \zeta_K(s) = \prod_{\mathfrak{p}} \frac{1}{1 - (\operatorname{N}\mathfrak{p})^{-s}} , $$
 where $\mathfrak{p}$ runs through the nonzero prime ideals of $\mathcal{O}_K$. The product converges absolutely, and $\zeta_K(s) \neq 0$.

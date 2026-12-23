@@ -12,7 +12,7 @@ For $\delta > \theta$ the root does not exist. There the Plotkin bound (@thm:cbd
 The ball around $y$ has a radius larger than half the minimum distance. It holds several codewords, which are far from each other. The small circles have radius $d/2$.
 :::
 
-::: theorem thm:ldec-johnson (Johnson bound)
+::: theorem thm:ldec-johnson (Johnson bound) {lean="none: needs the embedding of the words in a real space and a bound for the sum of the inner products; the proof is long"}
 Let $C \subseteq A^n$, and suppose that any two different words of $C$ have distance at least $d$, with $1 \le d \le \theta n$. Let $e \ge 0$ be an integer with $e/n < J_q(d/n)$. Then for every $y \in A^n$
 $$ |C \cap B(y, e)| \le \frac{d}{d - 2e + e^2/(\theta n)} \le qdn . $$ {#eq:ldec-johnson}
 :::
@@ -57,7 +57,7 @@ So a list of at most $qdn$ codewords always covers more errors than half the dis
 The relative radius $J_2(\delta)$ of the Johnson bound for binary codes. It lies between $\delta/2$ and $\delta$.
 :::
 
-::: proposition prop:ldec-rs-johnson (The radius for Reed-Solomon codes)
+::: proposition prop:ldec-rs-johnson (The radius for Reed-Solomon codes) {lean="none: rests on thm:ldec-johnson"}
 1. If $0 \le \delta \le \theta$, then $1 - \sqrt{1 - \delta} \le J_q(\delta)$.
 2. Let $k \ge 2$. For every $e < n - \sqrt{n(k - 1)}$, each ball of radius $e$ holds at most $qdn$ codewords of $\operatorname{RS}_q[n, k]$, where $d = n - k + 1$.
 :::
@@ -74,7 +74,7 @@ The form $1 - \sqrt{1 - \delta}$ does not depend on $q$. For a Reed-Solomon code
 
 If a code is large, some ball holds many codewords, and by @thm:ldec-johnson this cannot be. So we can prove @prop:cbd-elias from Chapter 4.
 
-::: proposition prop:ldec-elias-bassalygo (Elias-Bassalygo bound, proved)
+::: proposition prop:ldec-elias-bassalygo (Elias-Bassalygo bound, proved) {lean="none: rests on thm:ldec-johnson"}
 Let $q \ge 2$ and $0 < \delta < \theta$. Then $\alpha_q(\delta) \le 1 - h_q(J_q(\delta))$, with $\alpha_q(\delta)$ from @eq:cbd-alpha.
 :::
 

@@ -17,7 +17,7 @@ is the **F distribution** with $m$ and $n$ degrees of freedom. We write $F \sim 
 
 The order of $m$ and $n$ matters: $m$ belongs to the numerator and $n$ to the denominator. Each of $\frac Um$ and $\frac Vn$ has the mean 1, so $F$ is near 1 when $m$ and $n$ are large.
 
-::: proposition prop:sdist-f-density (The density of the $F$ law and its link with the beta law)
+::: proposition prop:sdist-f-density (The density of the $F$ law and its link with the beta law) {lean="none: Mathlib has no F law and no density of a quotient of independent variables; the proof is long"}
 Let $F \sim F(m, n)$. Then $F$ has the density
 $$ f_{m,n}(x) = \frac{(m/n)^{m/2}}{\mathrm{B}(\frac m2, \frac n2)} \, x^{m/2 - 1} \Big(1 + \frac{m}{n}x\Big)^{-(m+n)/2} , \qquad x > 0 , $$ {#eq:sdist-f-density}
 and the variable $Y = \frac{mF}{mF + n}$ has the law $\operatorname{Beta}(\frac m2, \frac n2)$.

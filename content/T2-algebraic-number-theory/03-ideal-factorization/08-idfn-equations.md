@@ -4,7 +4,7 @@ title: The two equations
 
 We return to the equations of @sec:idfn-opening. The proof now has the right form: factor ideals, take a cube root there, and ask for its class.
 
-::: proposition prop:idfn-two-equations (Two equations)
+::: proposition prop:idfn-two-equations (Two equations) {lean="none: the two Diophantine equations need the class groups of the quadratic fields for -5 and -26, which Mathlib does not compute"}
 1. The equation $y^2 + 5 = x^3$ has no solution in integers.
 2. Let $x, y$ be integers with $y^2 + 26 = x^3$. Then $(y + \sqrt{-26}) = \mathfrak{a}^3$ for an ideal $\mathfrak{a}$ of $\mathbb{Z}[\sqrt{-26}]$ of norm $x$, and $\mathfrak{a}$ is in the class of $(1)$, $\mathfrak{q}$ or $\mathfrak{q}'$. The solutions for which $\mathfrak{a}$ is principal are $(35, 207)$ and $(35, -207)$. For $(3, 1)$ and $(3, -1)$ the ideal $\mathfrak{a}$ is $\mathfrak{q}$ and $\mathfrak{q}'$.
 :::

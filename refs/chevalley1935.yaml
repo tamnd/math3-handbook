@@ -1,0 +1,11 @@
+key: chevalley1935
+type: article
+authors: [Claude Chevalley]
+title: 'Démonstration d''une hypothèse de M. Artin'
+journal: Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg
+volume: 11
+year: 1935
+pages: 73-75
+doi: 10.1007/BF02940714
+open: false
+note: In French. Proves that a form over a finite field with more variables than its degree has a nontrivial zero.

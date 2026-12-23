@@ -1,7 +1,7 @@
 ---
 title: "Mã cyclic là iđêan"
 source: content/D5-coding-theory/06-cyclic-codes/02-cycc-ideals.md
-source_hash: "8056db7b"
+source_hash: "6b2f87bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Cho $C$ là một mã cyclic độ dài $n$ với đa thức sinh $g$. **Đa th�
 
 Đa thức này monic và có bậc $n - \deg g = \dim C$. Một từ $c$ thuộc $C$ đúng khi $c(x) h(x) = 0$ trong $R_n$. Thật vậy, đẳng thức này nói rằng $gh$ chia hết $ch$ trong $\mathbb{F}_q[x]$, tức là $g$ chia hết $c$.
 
-::: theorem thm:cycc-dual (Mã đối ngẫu của một mã cyclic)
+::: theorem thm:cycc-dual (Mã đối ngẫu của một mã cyclic) {lean="none: needs the reversed check polynomial and the products of its shifts with all codewords; the proof is long"}
 Cho $C$ là một mã cyclic độ dài $n$ và số chiều $k$ với đa thức kiểm tra $h = h_0 + h_1 x + \dots + h_k x^k$. Đặt
 $$ h^*(x) = x^k h(1/x) = h_k + h_{k-1} x + \dots + h_0 x^k . $$
 Khi đó $h_0 \ne 0$, và mã đối ngẫu $C^{\perp}$ là mã cyclic với đa thức sinh $h_0^{-1} h^*(x)$. Với $k < n$, các từ $h^*, x h^*, \dots, x^{n-k-1} h^*$ là các hàng của một ma trận kiểm tra chẵn lẻ của $C$.
@@ -81,7 +81,7 @@ Với $g = 1 + x + x^3$, ta có $h = (x + 1)(x^3 + x^2 + 1) = 1 + x + x^2 + x^4$
 
 ## Mọi mã cyclic có cùng một độ dài
 
-::: proposition prop:cycc-count (Số các mã cyclic)
+::: proposition prop:cycc-count (Số các mã cyclic) {lean="none: rests on thm:ffc-xn-factor"}
 Cho $\gcd(n, q) = 1$, và gọi $s$ là số lớp kề chia đường tròn của $q$ modulo $n$. Khi đó có $2^s$ mã cyclic độ dài $n$ trên $\mathbb{F}_q$.
 :::
 

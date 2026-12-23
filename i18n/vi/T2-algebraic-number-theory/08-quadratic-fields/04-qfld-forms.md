@@ -1,7 +1,7 @@
 ---
 title: "Iđêan và dạng"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/04-qfld-forms.md
-source_hash: "11f048bb"
+source_hash: "169d796f"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Ta gọi **nhóm lớp hẹp** $\operatorname{Cl}^+(K)$ là nhóm các iđêan p
 
 Với $d < 0$, chuẩn của mọi phần tử khác không đều dương, nên $\operatorname{Cl}^+(K) = \operatorname{Cl}(K)$. Với $d > 0$, nhóm $\operatorname{Cl}(K)$ là một nhóm thương của $\operatorname{Cl}^+(K)$. Ta so sánh hai nhóm trong @prop:qfld-narrow. Trong cả hai trường hợp, $[\mathfrak{a}']^+$ là nghịch đảo của $[\mathfrak{a}]^+$, vì $\mathfrak{a}\mathfrak{a}' = (\operatorname{N}\mathfrak{a})$ (@lem:idfn-conjugate) và $\operatorname{N}(\operatorname{N}\mathfrak{a}) > 0$.
 
-::: theorem thm:qfld-forms (Các lớp hẹp của iđêan là các lớp dạng)
+::: theorem thm:qfld-forms (Các lớp hẹp của iđêan là các lớp dạng) {lean="none: Mathlib không có các dạng toàn phương nhị phân cùng các lớp của chúng dưới các phép đổi biến có định thức 1"}
 Cho $d$ là một biệt thức cơ bản. Ánh xạ $\mathfrak{a} \mapsto f_{\mathfrak{a}}$ cho một song ánh từ $\operatorname{Cl}^+(K)$ lên các lớp dạng có biệt thức $d$, trong đó với $d < 0$ ta chỉ lấy các dạng xác định dương.
 :::
 
@@ -63,7 +63,7 @@ và $\delta/\gamma$ là cùng một số đó. Do đó $\mathfrak{b} = \gamma(\m
 
 Lớp của $\mathfrak{a}'$ ứng với $[a, -b, c]$, vì $\alpha', -\beta'$ là một cơ sở định hướng của $\mathfrak{a}'$. Dạng này là dạng *đối* của $[a, b, c]$, và nó nhận cùng các giá trị. Bổ đề tiếp theo nói các giá trị có nghĩa gì.
 
-::: lemma lem:qfld-values (Các giá trị của một dạng là chuẩn của các iđêan)
+::: lemma lem:qfld-values (Các giá trị của một dạng là chuẩn của các iđêan) {lean="none: bổ đề dùng các dạng toàn phương nhị phân gắn với các iđêan, mà Mathlib không có"}
 Cho $n$ là một số nguyên dương. Dạng $f_{\mathfrak{a}}$ nhận giá trị $n$ khi và chỉ khi lớp hẹp của $\mathfrak{a}$ chứa một iđêan của $\mathcal{O}_K$ có chuẩn $n$.
 :::
 
@@ -77,7 +77,7 @@ Với một số nguyên tố $p$, điều này rất chính xác. Nếu $p$ tr�
 
 Cho $d < 0$. Bây giờ ta chọn một dạng trong mỗi lớp.
 
-::: theorem thm:qfld-reduced (Các dạng rút gọn có biệt thức âm)
+::: theorem thm:qfld-reduced (Các dạng rút gọn có biệt thức âm) {lean="none: Mathlib không có lý thuyết rút gọn của các dạng toàn phương nhị phân xác định dương"}
 Cho $d < 0$ là một biệt thức cơ bản. Mỗi lớp các dạng xác định dương có biệt thức $d$ chứa đúng một dạng $[a, b, c]$ với
 $$ \lvert b \rvert \leq a \leq c, \qquad \text{và } b \geq 0 \text{ nếu } \lvert b \rvert = a \text{ hoặc } a = c . $$ {#eq:qfld-reduced}
 Dạng đó thỏa mãn $a \leq \sqrt{\lvert d \rvert/3}$. Vậy số lớp $h(d)$ là hữu hạn, và nó là số các *dạng rút gọn* này.
@@ -103,7 +103,7 @@ Chứng minh sự tồn tại là một thuật toán. Dịch $b$ vào $-a < b \
 Các nghiệm $\tau = (-b + \sqrt d)/(2a)$ của các dạng trên đường đi từ $[31, 45, 17]$ tới $[3, -1, 7]$. Một phép dịch chuyển $\tau$ vào dải $\lvert \operatorname{Re}\tau \rvert \leq \frac12$, và một phép đổi chỗ là ánh xạ $\tau \mapsto -1/\tau$, ánh xạ nâng một điểm nằm dưới đường tròn đơn vị lên. Quá trình dừng trong miền tô bóng.
 :::
 
-::: algorithm alg:qfld-class-number (Số lớp của một biệt thức âm)
+::: algorithm alg:qfld-class-number (Số lớp của một biệt thức âm) {lean="none: thuật toán đếm các dạng rút gọn, và Mathlib không có lý thuyết rút gọn của các dạng toàn phương nhị phân"}
 Đầu vào: một biệt thức cơ bản $d < 0$, hoặc đối với hàm thứ nhất là một dạng xác định dương. Đầu ra: dạng rút gọn trong lớp của dạng đã cho; danh sách mọi dạng rút gọn, có độ dài là $h(d)$.
 
 ```go file=examples/T2/quadratic/quadratic.go region=classnumber

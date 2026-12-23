@@ -1,7 +1,7 @@
 ---
 title: "Dàn"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/02-geon-lattices.md
-source_hash: "e60ce1f7"
+source_hash: "ba6466b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ là một **dàn Euclid**, nói gọn là một dàn trong $\mathbb{R}^n$. Các 
 
 Cho $B$ là ma trận có các cột $v_1, \dots, v_n$. Khi đó $\det B \neq 0$ và $\Lambda = B\mathbb{Z}^n$. Vậy mọi dàn là ảnh của dàn chuẩn $\mathbb{Z}^n$ qua một ánh xạ tuyến tính khả nghịch. Một dàn có nhiều cơ sở.
 
-::: proposition prop:geon-bases (Hai cơ sở của một dàn)
+::: proposition prop:geon-bases (Hai cơ sở của một dàn) {lean="none: Mathlib không có bổ đề rằng hai cơ sở cho cùng một dàn khi và chỉ khi chúng sai khác một ma trận nguyên có định thức 1 hoặc -1"}
 Cho $B$ và $B'$ là các ma trận thực $n \times n$ khả nghịch. Khi đó $B\mathbb{Z}^n = B'\mathbb{Z}^n$ khi và chỉ khi $B' = BU$ với một ma trận nguyên $U$ có $\det U = \pm1$. Vậy $\lvert\det B\rvert$ là cùng một số đối với mọi cơ sở của một dàn.
 :::
 
@@ -62,7 +62,7 @@ Nhóm $\mathbb{Z} + \mathbb{Z}\sqrt2$ trong $\mathbb{R}$ được sinh bởi hai
 
 ## Các dàn con
 
-::: proposition prop:geon-index (Đối thể tích của một dàn con)
+::: proposition prop:geon-index (Đối thể tích của một dàn con) {lean="none: Mathlib không có bổ đề rằng đối thể tích của một dàn con bằng chỉ số nhân với đối thể tích của dàn, và chứng minh qua một phép đổi cơ sở thì dài"}
 Cho $\Lambda$ là một dàn trong $\mathbb{R}^n$ và cho $\Lambda'$ là một nhóm con của $\Lambda$ có chỉ số hữu hạn $m$. Khi đó $\Lambda'$ là một dàn, và
 $$ \operatorname{covol}(\Lambda') = m \operatorname{covol}(\Lambda) . $$
 Ngược lại, nếu $\Lambda' \subseteq \Lambda$ là các dàn thì chỉ số là hữu hạn.

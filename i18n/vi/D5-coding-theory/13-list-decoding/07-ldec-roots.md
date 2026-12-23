@@ -1,7 +1,7 @@
 ---
 title: "Tìm các nhân tử"
 source: content/D5-coding-theory/13-list-decoding/07-ldec-roots.md
-source_hash: "1c198163"
+source_hash: "479d026e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ visit(q, nil)
 
 Ở đây `divideX` là bước 4, `atZero` trả về $P(0, y)$, `substitute` trả về $P(x, xy + \gamma)$, và `nodes` đếm số lần gọi.
 
-::: theorem thm:ldec-roth-ruckenstein (Roth và Ruckenstein)
+::: theorem thm:ldec-roth-ruckenstein (Roth và Ruckenstein) {lean="none: needs an invariant of the recursion over the coefficients of the roots and a count of its calls; the proof is long"}
 Cho $Q \in \mathbb{F}_q[x, y]$ với $Q \ne 0$, và cho $k \ge 1$. @alg:ldec-roth-ruckenstein trả về đúng các đa thức $f$ với $\deg f < k$ mà $y - f(x)$ là ước của $Q$, mỗi đa thức một lần. Với mỗi $s$ mà $1 \le s \le k$, có nhiều nhất $\deg_y Q$ lần gọi với $s$ hệ số.
 :::
 
@@ -68,7 +68,7 @@ Trong @fig:ldec-roots, đa thức $Q(0, y) = (y - 1)^2(y - 4)(y - 5)y^2$ có cá
 
 ## Chi phí
 
-::: proposition prop:ldec-cost (Chi phí của thuật toán Guruswami-Sudan)
+::: proposition prop:ldec-cost (Chi phí của thuật toán Guruswami-Sudan) {lean="none: the count of the operations of the algorithm; the module has no model of its cost"}
 Cho $2 \le k \le n \le q$, cho $r \ge 1$, cho $D$ là số lấy từ @alg:ldec-parameters và $\ell = \lfloor D/(k - 1) \rfloor$. Thuật toán cần $O(n^3 r^6)$ phép toán trong $\mathbb{F}_q$ cho phép nội suy, $O(k\ell^2(\ell D + q))$ cho việc tìm các nhân tử và $O(\ell n k)$ cho phép thử cuối. Ở đây $D < rn$, nên với $r \le n(k - 1)$, tổng không quá một đa thức theo $n$ và $q$.
 :::
 
