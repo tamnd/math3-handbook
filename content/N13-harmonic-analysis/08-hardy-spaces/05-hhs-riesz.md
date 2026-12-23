@@ -60,7 +60,7 @@ The Hilbert transform maps $H^1(\mathbb{R})$ onto itself, and $H(Hf) = -f$ for $
 :::
 
 ::: proof
-Let $f_m \to f$ in $H^1$, where the $f_m$ are finite sums of atoms. Then $Hf_m \to Hf$ in $L^1$ by @thm:hhs-singular, so $H(Hf_m) \to H(Hf)$ in measure. As $f_m \in L^2$, we have $H(Hf_m) = -f_m$. So $H(Hf) = -f$. Now $Hf$ and $H(Hf)$ are in $L^1$, and @thm:hhs-riesz gives $Hf \in H^1$.
+Let $f_m \to f$ in $H^1$, where the $f_m$ are finite sums of multiples of atoms. Then $Hf_m \to Hf$ in $L^1$ by @thm:hhs-singular, so $H(Hf_m) \to H(Hf)$ in measure. As $f_m \in L^2$, we have $H(Hf_m) = -f_m$. So $H(Hf) = -f$. Now $Hf$ and $H(Hf)$ are in $L^1$, and @thm:hhs-riesz gives $Hf \in H^1$.
 :::
 
 In particular $\int f = \int Hf = 0$ if $f$ and $Hf$ are in $L^1(\mathbb{R})$.
