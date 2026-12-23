@@ -10965,21 +10965,21 @@
   mathlib: none
 - id: real-parabolic-subgroup
   term:
-    en: standard parabolic subgroup of a semisimple Lie group
-    vi: nhóm con parabolic chuẩn của một nhóm Lie nửa đơn
+    en: standard real parabolic subgroup
+    vi: nhóm con parabolic thực chuẩn
   forms:
-    en: [standard parabolic subgroups of a semisimple Lie group]
-    vi: [các nhóm con parabolic chuẩn của một nhóm Lie nửa đơn]
+    en: [standard real parabolic subgroups]
+    vi: [các nhóm con parabolic thực chuẩn]
   home: G12/11-noncompact-groups/07-ncss-bruhat
   prerequisites: [iwasawa-decomposition]
   mathlib: none
 - id: bruhat-decomposition-real
   term:
-    en: Bruhat decomposition of a real semisimple group
-    vi: phân tích Bruhat của một nhóm nửa đơn thực
+    en: Bruhat decomposition of a real group
+    vi: phân tích Bruhat của một nhóm thực
   forms:
-    en: [Bruhat decompositions of a real semisimple group]
-    vi: [các phân tích Bruhat của một nhóm nửa đơn thực]
+    en: [Bruhat decompositions of a real group]
+    vi: [các phân tích Bruhat của một nhóm thực]
   home: G12/11-noncompact-groups/07-ncss-bruhat
   prerequisites: [real-parabolic-subgroup]
   mathlib: none
