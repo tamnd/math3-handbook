@@ -179,9 +179,11 @@ If $a$ or $b$ is odd, then $a + 1$ or $b + 1$ is even. If both are even, then $a
 
 ```lean
 import Mathlib.Algebra.Group.Nat.Even
+import Mathlib.Tactic.Tauto
 
 example (a b : ℕ) : Even ((a + 1) * (b + 1) * (a + b + 2)) := by
-  simp only [Nat.even_mul, Nat.even_add, Nat.not_even_one, even_two]
+  have h : Even 2 := ⟨1, rfl⟩
+  simp only [Nat.even_mul, Nat.even_add, Nat.not_even_one, h]
   tauto
 ```
 :::
