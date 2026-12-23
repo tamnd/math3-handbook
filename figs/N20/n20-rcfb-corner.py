@@ -52,4 +52,3 @@ def draw(c):
     a = M - 0.86 * h * E
     c.arrow(a, a + N / 2, both=True, width=0.6)
     c.label(a + 0.27 * N, r"\frac12 4^{-k}", pos="right", gap=3)
-    c.label(M + h * E, r"\Lambda", pos="right", gap=3)
