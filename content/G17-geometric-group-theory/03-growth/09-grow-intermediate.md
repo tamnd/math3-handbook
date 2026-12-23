@@ -114,7 +114,7 @@ func IsOne(w string) bool {
 }
 ```
 
-For the spheres of @alg:grow-spheres we need a name for each element in place of a normal form: a number for the triple of the parity of the letters $a$ and the names of the two parts. The first spheres have $1, 4, 6, 12, 17, 28, 40, 68, 95, 156$ elements.
+For the spheres of @alg:grow-spheres we need a name for each element in place of a normal form. The name is a number for a triple: the parity of the letters $a$ and the names of the two parts. The first spheres have $1, 4, 6, 12, 17, 28, 40, 68, 95, 156$ elements.
 
 ## What is known
 

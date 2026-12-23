@@ -67,7 +67,7 @@ SPHERES = [1, 4, 6, 12, 17, 28, 40, 68, 95, 156, 216, 356, 488, 772, 1054, 1660,
 assert B["G"] == [sum(SPHERES[:n + 1]) for n in range(17)]
 
 TOP = 5.35
-STYLE = [("F", "series5", "F_2", "left"), ("L", "series3", "L_2", "above"), ("H", "series2", r"H(\mathbb{Z})", "right"),
+STYLE = [("F", "series5", "F_2", "left"), ("L", "series3", "L_2", "above"), ("H", "series2", r"H(\mathbb{Z})", "above"),
          ("G", "series4", r"\mathfrak{G}", "right"), ("Z2", "series1", r"\mathbb{Z}^2", "right")]
 ALT = ("Five rows of dots over the radius n from 1 to 32, with logarithmic scales. The dots of Z2 follow a dashed line "
        "of slope 2, and those of the Heisenberg group a dashed line of slope 4. The dots of the free group, the "
@@ -84,7 +84,7 @@ def opening(a):
     for c, d, n0, n1 in ((0.6, 2, 2, 32), (0.2, 4, 7, 27)):
         p, q = ((math.log10(n), math.log10(c * n ** d)) for n in (n0, n1))
         a.path([p, q], color="muted", width=0.9, dash="dashed")
-        a.text(q, f"slope {d}", pos="below right" if d == 4 else "below", size="footnotesize", color="muted", gap=4)
+        a.text((math.log10(22), math.log10(c * 22 ** d)), f"slope {d}", pos="below right", size="footnotesize", color="muted", gap=4)
     for key, color, name, pos in STYLE:
         pts = [(math.log10(n), math.log10(b)) for n, b in enumerate(B[key]) if n >= 1 and math.log10(b) <= TOP]
         a.scatter(pts, color=color, r=1.7)

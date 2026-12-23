@@ -14,7 +14,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $b(n)$ | the number of elements of length at most $n$ | @sec:grow-functions |
+| $b(n)$ | the number of elements of the ball $B(n)$ of a group | @sec:grow-functions |
 | $f \lesssim g$ | $f(n) \leq C g(Cn)$ for some $C$ and all $n \geq 1$ | @sec:grow-functions |
 | $\omega$ | the limit of $b(n)^{1/n}$ | @sec:grow-functions |
 | $\operatorname{Lip}(f)$ | the least Lipschitz constant of $f$ | @sec:grow-harmonic |

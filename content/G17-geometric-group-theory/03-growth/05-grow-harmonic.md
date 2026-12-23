@@ -91,7 +91,7 @@ On a ball we can compute. Choose any values on the sphere of radius $n$. There i
 *Input:* the elements of $B(n)$ with their neighbours, and values $f(x)$ for $|x| = n$. *Output:* the harmonic function on $B(n)$ with these values.
 
 1. Choose start values for $|x| < n$. Compute $r(x) = \sum_s (f(xs) - f(x))$ for these $x$, and let $p = r$.
-2. While $\|r\|$ is larger than a given bound, move $f$ in the direction $p$ to the place where $E$ is least, compute the new $r$, and take a new direction $p$ by the rule of the [[conjugate-gradient|conjugate gradients]].
+2. While $\|r\|$ is larger than a given bound, move $f$ in the direction $p$ to the place where $E$ is least, and compute the new $r$. Then take a new direction $p$ by the rule of the [[conjugate-gradient|conjugate gradients]].
 :::
 
 One round of step 2 needs about $|S| \, b(n - 1)$ operations.
