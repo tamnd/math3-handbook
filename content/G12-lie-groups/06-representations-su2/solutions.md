@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:sutw-wigner
 1. For $m = 2$ and $j = k = 1$ the root is $1$. The terms are $s = 0$ with $\cos^2\frac\beta2$ and $s = 1$ with $-\sin^2\frac\beta2$. The sum is $\cos\beta = P_1(\cos\beta)$.
 2. At $\beta = 0$ the matrix is the unit matrix. At $\beta = \pi$ we have $\cos\frac\beta2 = 0$, so only a term with $m - k + j = 2s$ is left. As $s \le j$ and $s \le m - k$, this needs $s = j = m - k$. So the entries with $j + k = m$ are not $0$, and they are $(-1)^k$.
-3. It is the trace $\sum_j D^m_{jj}(g)$. For $m = 2$ the trace of the first matrix in @eq:sutw-ninety is $\frac12 + 0 + \frac12 = 1$, and $1 + 2\cos 90^\circ = 1$.
+3. It is the trace $\sum_j D^m_{jj}(g)$. For $m = 4$ the trace of the matrix in @eq:sutw-ninety is $\frac14 - \frac12 - \frac12 - \frac12 + \frac14 = -1$, and $1 + 2\cos 90^\circ + 2\cos 180^\circ = -1$.
 :::
 
 ::: answer chk:sutw-types

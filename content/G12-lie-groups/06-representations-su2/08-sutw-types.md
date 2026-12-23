@@ -2,7 +2,7 @@
 title: Real and quaternionic representations
 ---
 
-The rotations of $\mathbb{R}^3$ are real matrices. Can we choose a basis of $\mathbb{C}^2$ in which all elements of $SU(2)$ are real matrices too? No: a compact group of real $2 \times 2$ matrices is conjugate into $O(2)$, which has the dimension $1$, and $SU(2)$ has the dimension $3$. For other representations we need a better test. It uses bilinear forms.
+The rotations of $\mathbb{R}^3$ are real matrices. Can we choose a basis of $\mathbb{C}^2$ in which all elements of $SU(2)$ are real matrices too? No: a compact group of real $2 \times 2$ matrices is conjugate into $O(2)$, which has the dimension $1$, and $SU(2)$ has the dimension $3$. For other representations we use bilinear forms.
 
 ::: definition def:sutw-type (Type)
 Let $V$ be an irreducible complex representation of a group $G$ of finite dimension. The **type of a self-dual representation** $V$ is
@@ -13,7 +13,7 @@ Let $V$ be an irreducible complex representation of a group $G$ of finite dimens
 If there is no invariant bilinear form $b \ne 0$, then $V$ is not self-dual, and it has the *complex* type.
 :::
 
-Here $b$ is invariant if $b(gv, gw) = b(v, w)$. Each $V$ has exactly one type. An invariant $b$ is the same as a $G$-map $V \to V^*$, $v \mapsto b(v, \cdot)$. The dual $V^*$ is irreducible too. By @prop:sutw-schur a map $b \ne 0$ is bijective, so $V \cong V^*$ is [self-dual]{.idx}, and $b$ is unique up to a factor. The form $b'(v, w) = b(w, v)$ is invariant too, so $b' = cb$, and $b'' = b$ gives $c = \pm1$.
+Here $b$ is invariant if $b(gv, gw) = b(v, w)$. An invariant $b$ is the same as a $G$-map $V \to V^*$, $v \mapsto b(v, \cdot)$. The dual $V^*$ is irreducible too. By @prop:sutw-schur a map $b \ne 0$ is bijective, so $V \cong V^*$ is [self-dual]{.idx}, and $b$ is unique up to a factor. The form $b'(v, w) = b(w, v)$ is invariant too, so $b' = cb$, and $b'' = b$ gives $c = \pm1$. Hence each $V$ has exactly one type.
 
 ::: proposition prop:sutw-structure (What the types mean)
 Let $G$ be a compact Lie group and $V$ irreducible.
@@ -32,7 +32,7 @@ If $\varepsilon = 1$, then $V_{\mathbb{R}} = \{v : Jv = v\}$ is a real space tha
 If $\varepsilon = -1$, then $J$ is the map of part 2. Conversely, from $J$ with $J^2 = -1$ we get the invariant form $b(v, w) = \langle Jv, w \rangle \ne 0$. It is symmetric or alternating, and @eq:sutw-structure gives $\varepsilon = -1$. A nondegenerate alternating form exists only in even dimension.
 :::
 
-With $J$ as the multiplication by the quaternion $j$, the space $V$ in part 2 is a vector space over the quaternions. This explains the name.
+In part 2 $V$ is a vector space over the quaternions, with $J$ as the multiplication by $j$.
 
 ::: proposition prop:sutw-types ($SU(2)$ and $SO(3)$)
 $V_m$ has the real type if $m$ is even, and the quaternionic type if $m$ is odd. So all irreducible representations of $SO(3)$ have the real type.
@@ -42,7 +42,7 @@ $V_m$ has the real type if $m$ is even, and the quaternionic type if $m$ is odd.
 By @thm:sutw-clebsch-gordan the form $b(p, q) = \Omega^m\big( p(z)q(w) \big)$ on $V_m$ is invariant and not $0$. The exchange of $z$ and $w$ changes the sign of $\Omega$. So $b(q, p) = (-1)^mb(p, q)$.
 :::
 
-For $m = 1$ the form $b$ is the determinant of two vectors in $\mathbb{C}^2$. For $m = 2l$ the space $V_{2l}$ is $\mathcal{H}_l$, and the real harmonic polynomials are the real form.
+For $m = 2l$ the space $V_{2l}$ is $\mathcal{H}_l$, and the real harmonic polynomials are the real form.
 
 ## The indicator
 
@@ -55,7 +55,7 @@ $$ \int_G \chi_V(g^2) \, dg = \begin{cases} 1 & \text{for the real type,} \\ 0 &
 By @eq:sutw-squares $\chi_V(g^2) = \chi_{\operatorname{Sym}^2 V}(g) - \chi_{\Lambda^2 V}(g)$. By @eq:lhaa-trace the integral of the character of a representation is the dimension of the space of its invariant vectors. So the integral is $s - a$ with $s = \dim(\operatorname{Sym}^2 V)^G$ and $a = \dim(\Lambda^2 V)^G$. This is a real number. As $\chi_{V^*} = \overline{\chi_V}$, the integral for $V^*$ is the same. The elements of $\operatorname{Sym}^2 V^*$ and $\Lambda^2 V^*$ are the symmetric and the alternating bilinear forms on $V$. As $b$ is unique up to a factor, the pair $(s, a)$ for $V^*$ is $(1, 0)$, $(0, 0)$ or $(0, 1)$.
 :::
 
-The theorem includes finite groups, for which the integral is a mean value. For $V_m$ we can compute the integral directly. The character $\chi_m(g^2)$ on $d(t)$ is $\chi_m(d(2t)) = \sum_j e^{2i(m-2j)t}$, and @eq:sutw-integration with $\sin^2 t = \frac12(1 - \cos 2t)$ gives $(-1)^m$.
+The theorem includes finite groups, for which the integral is a mean value. For $V_m$ we have $\chi_m(d(t)^2) = \sum_j e^{2i(m-2j)t}$, and @eq:sutw-integration with $\sin^2 t = \frac12(1 - \cos 2t)$ gives $(-1)^m$, as it must be.
 
 ::: example ex:sutw-types (The value $0$)
 All $V_m$ are self-dual, so the value $0$ needs another group. For $G = U(1)$ and $V = \mathbb{C}$ with the action of $e^{it}$ the integral is $\frac{1}{2\pi}\int_0^{2\pi} e^{2it}dt = 0$. For $G = SU(3)$ and $V = \mathbb{C}^3$ the scalar $\omega = e^{2\pi i/3}$ is in $G$. It multiplies each bilinear form by $\omega^2 \ne 1$, so no form $b \ne 0$ is invariant. @fig:sutw-types collects the three cases.

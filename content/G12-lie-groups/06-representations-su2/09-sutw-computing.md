@@ -4,7 +4,7 @@ title: Computing
 
 ## Wigner matrices
 
-The finite sum @eq:sutw-wigner-turn has terms of both signs, and for large $m$ they are much larger than the result. For $m = 40$ and $\beta = 90^\circ$ the middle entry is $P_{20}(0) \approx 0.176$, but the largest term of its sum is $\binom{20}{10}^2/2^{20} \approx 32553$. So digits are lost. A recursion in the degree avoids this.
+In @eq:sutw-wigner-formula the terms have both signs, and for large $m$ they are much larger than the sum. For $m = 40$ and $\beta = 90^\circ$ the middle entry is $P_{20}(0) \approx 0.176$, but the largest term of its sum is $\binom{20}{10}^2/2^{20} \approx 32553$. So digits are lost. A recursion in the degree avoids this.
 
 ::: proposition prop:sutw-recursion (From degree $m - 1$ to degree $m$)
 For $m \ge 1$ the linear map $W \colon V_m \to V_{m-1} \otimes V_1$ with
@@ -56,7 +56,7 @@ The number of operations is of the order $m^3$. The maps $W$, $W^*$ and $D^{n-1}
 
 ## Coefficients of a tensor product
 
-Let $M = a + b - 2r$ with $0 \le r \le \min(a, b)$. The subspace $V_M$ of $V_a \otimes V_b$ has an orthonormal basis $q_0, \dots, q_M$ that $E$ and $F$ move as in @eq:sutw-ladder. How do we write $q_j$ in the products $p_i \otimes p_k$? By the weights only products with $i + k = j + r$ occur. The vector $q_0 = \sum_i c_i \, p_i \otimes p_{r-i}$ has $Eq_0 = 0$, and by @eq:sutw-ladder this means
+Let $M = a + b - 2r$ with $0 \le r \le \min(a, b)$. The subspace $V_M$ of $V_a \otimes V_b$ has an orthonormal basis $q_0, \dots, q_M$ that $E$ and $F$ move as in @eq:sutw-ladder. By the weights only products $p_i \otimes p_k$ with $i + k = j + r$ occur in $q_j$. The vector $q_0 = \sum_i c_i \, p_i \otimes p_{r-i}$ has $Eq_0 = 0$, and by @eq:sutw-ladder this means
 $$ \sqrt{(i+1)(a-i)} \; c_{i+1} = -\sqrt{(r-i)(b-r+i+1)} \; c_i , \qquad 0 \le i < r . $$ {#eq:sutw-highest}
 So $q_0$ is unique up to a factor. We choose $c_0 > 0$.
 
@@ -103,7 +103,7 @@ func Couple(a, b, r int) [][]float64 {
 }
 ```
 
-For $a = b = 1$ this gives $1$ and $\frac{1}{\sqrt2}$ as in @ex:sutw-one-one. For $a = 2$, $b = 1$, $r = 1$ we get $q_0 = \sqrt{\frac23}\,p_0 \otimes p_1 - \frac{1}{\sqrt3}\,p_1 \otimes p_0$. For $a, b \le 6$ the vectors $q_j$ are orthonormal up to $10^{-14}$. But the ladder does lose digits when it is long: for $a = b = 20$ the error is about $10^{-9}$. @exr:sutw-coefficients has a closed formula.
+For $a = b = 1$ this gives $1$ and $\frac{1}{\sqrt2}$ as in @ex:sutw-one-one. For $a = 2$, $b = 1$, $r = 1$ we get $q_0 = \sqrt{\frac23}\,p_0 \otimes p_1 - \frac{1}{\sqrt3}\,p_1 \otimes p_0$. For $a, b \le 6$ the vectors $q_j$ are orthonormal up to $10^{-14}$. A long ladder loses digits: for $a = b = 20$ the error is about $10^{-9}$. @exr:sutw-coefficients has a closed formula.
 
 ::: check chk:sutw-computing
 1. Do step 2 of @alg:sutw-wigner-d for $n = 1$. What is $D^1(g)$?
