@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.92pt" height="180.07pt" viewBox="0 0 368.92 180.07">
 <!-- figure t5-lqfm-table from figs/T5/t5-lqfm-table.py, function plot; fig:lqfm-table -->
-<metadata id="m3-figure">{"name": "t5-lqfm-table", "source": "figs/T5/t5-lqfm-table.py", "function": "plot", "labels": ["fig:lqfm-table"], "sha256": "e194a35df54e45735980183266e9bf8b1708876b2a6bb3999c02d69fd193b40d", "alt": "Three tables of the Hilbert symbol. The table for Q_2 has 8 rows and 8 columns with the classes 1, 3, 5, 7, 2, 6, 10, 14. The tables for Q_3, with 1, -1, 3, -3, and for Q_5, with 1, 2, 5, 10, have 4 rows and 4 columns. In each row but the first one half of the boxes are filled."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lqfm-table", "source": "figs/T5/t5-lqfm-table.py", "function": "plot", "labels": ["fig:lqfm-table"], "sha256": "d39dbe0aecdde0d2613991a145579b96381370d64ccbc0f3d4a45ab25ba07b94", "alt": "Three tables of the Hilbert symbol. The table for Q_2 has 8 rows and 8 columns with the classes 1, 3, 5, 7, 2, 6, 10, 14. The tables for Q_3, with 1, -1, 3, -3, and for Q_5, with 1, 2, 5, 10, have 4 rows and 4 columns. The first row is empty, and in each other row half of the boxes are filled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
