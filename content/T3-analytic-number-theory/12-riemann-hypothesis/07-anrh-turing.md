@@ -6,7 +6,7 @@ A program finds 649 sign changes of $Z(t)$ up to the height 1 000. How do we pro
 
 ## Gram points
 
-The function $\vartheta$ is increasing for $t \ge 7$. For $n \ge -1$ the [[gram-point|**Gram point**]] $g_n$ is the number $t \ge 7$ with $\vartheta(t) = \pi n$. Then $\zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n)$. Gram observed in 1903 that this number is usually positive [@gram1903]. If it is positive at $g_n$ and $g_{n+1}$, there is a zero between them. This rule is called *Gram's law*, but it first fails at $n = 126$.
+The function $\vartheta$ is increasing for $t \ge 7$. For $n \ge -1$ the [[gram-point|**Gram point**]] $g_n$ is the number $t \ge 7$ with $\vartheta(t) = \pi n$. Then $\zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n)$. Gram observed in 1903 that this number is usually positive [@gram1903]. If it is positive at $g_n$ and $g_{n+1}$, there is a zero between them. The rule $(-1)^n Z(g_n) > 0$ is called *Gram's law*, but it first fails at $n = 126$.
 
 | $n$ | 0 | 1 | 125 | 126 | 127 | 128 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ If the list had missed zeros below $x_0$, then $S(t)$ would be larger by a whole
 
 1. Choose $x_0 = T < x_1 < \dots < x_m$ such that error bounds prove alternating signs of $Z(x_j)$.
 2. Compute the right side $U$ of @eq:anrh-turing-method.
-3. If $U < K + 1$, return "complete". If not, add more points $x_j$ above $x_m$ and go to step 2.
+3. If $U < K + 1$, return "complete". If not, add more points $x_j$ above $x_m$ and go to step 2. If the list misses a zero, this never ends.
 
 **Output:** "complete" proves that $N(T) = K$, that all zeros with $0 < \gamma_\rho \le T$ lie on the critical line, and that they are simple.
 :::

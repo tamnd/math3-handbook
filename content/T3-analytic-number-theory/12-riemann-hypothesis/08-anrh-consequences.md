@@ -36,9 +36,9 @@ If the generalized Riemann hypothesis holds, then the least quadratic nonresidue
 Take $\chi(n) = \big( \frac np \big)$ and $q = p$. The prime $\ell$ of the theorem has $\chi(\ell) = -1$.
 :::
 
-The least nonresidue is always a prime, because a product of residues is a residue. Let $n_p$ be this prime. Among the primes $100 < p \le 10^6$ the quotient $\frac{n_p}{\log^2 p}$ is largest for $p = 479$. There $n_p = 13$, and the quotient is $0.3413$. Without a hypothesis we know only that exceptions to a bound $p^\varepsilon$ are rare (@thm:anls-linnik).
+The least nonresidue is always a prime, because a product of residues is a residue. Let $n_p$ be this prime. Among the primes $100 < p \le 10^6$ the quotient $\frac{n_p}{\log^2 p}$ is largest for $p = 479$. There $n_p = 13$, and the quotient is $0.3413$. By @thm:anls-linnik exceptions to a bound $p^\varepsilon$ are rare, without a hypothesis.
 
-- *Constants.* Ankeny proved his theorem in 1952 [@ankeny1952]. In 1990 Bach made it explicit under the generalized Riemann hypothesis [@bach1990]: every proper subgroup of $(\mathbb{Z}/q\mathbb{Z})^\times$ misses a prime $\ell < 2 \log^2 q$, and one with $\ell \nmid q$ and $\ell < 3 \log^2 q$. In 2015 Lamzouri, Li and Soundararajan had $n_p < \log^2 p$ for all primes $p \ge 5$ [@lamzourietal2015].
+- *Constants.* Ankeny proved his theorem in 1952 [@ankeny1952]. In 1990 Bach made it explicit under the generalized Riemann hypothesis [@bach1990]: every proper subgroup of $(\mathbb{Z}/q\mathbb{Z})^\times$ misses a prime $\ell < 2 \log^2 q$, and one with $\ell \nmid q$ and $\ell < 3 \log^2 q$. In 2015 Lamzouri, Li and Soundararajan had, under the same hypothesis, $n_p < \log^2 p$ for all primes $p \ge 5$ [@lamzourietal2015].
 - *Miller's test.* If $n$ is odd and composite, the bases for which $n$ passes the [[miller-rabin-test|Miller-Rabin test]] lie in a proper subgroup modulo $n$. By Bach's theorem some base $b < 2 \log^2 n$ then proves that $n$ is composite. So the generalized hypothesis for the characters modulo $n$ gives a test without chance in polynomial time [@miller1976].
 
 ## Distances between zeros

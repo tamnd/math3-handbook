@@ -119,7 +119,7 @@ Here $\log x = O\big( (1 + \log C) \log q \big)$. So the quotient of the error a
 :::
 
 ::: solution exr:anrh-moments
-Let $\eta = \min(\sigma - \frac12, \frac12)$ and $1 \le t \le T$. By Mellin inversion $e^{-u} = \frac{1}{2\pi i} \int \Gamma(w) u^{-w} \, dw$ over $\operatorname{Re} w = 2$. So
+Let $0 < \eta \le \min(\sigma - \frac12, \frac12)$ with $\sigma - \eta \neq 1$, and let $1 \le t \le T$. By Mellin inversion $e^{-u} = \frac{1}{2\pi i} \int \Gamma(w) u^{-w} \, dw$ over $\operatorname{Re} w = 2$. So
 $$ D(s) = \sum_{n = 1}^\infty \frac{d_k(n)}{n^s} \, e^{-n/N} = \frac{1}{2\pi i} \int_{2 - i\infty}^{2 + i\infty} \Gamma(w) \, \zeta(s + w)^k N^w \, dw . $$
 Move the line to $\operatorname{Re} w = -\eta$, where $\operatorname{Re}(s + w) \ge \frac12$. The pole at $w = 0$ gives $\zeta(s)^k$. The pole of $\zeta^k$ at $w = 1 - s$ gives $O(N e^{-t})$, because $\Gamma$ decays like $e^{-\pi |\operatorname{Im} w|/2}$ up to a power. On the new line $\zeta(s + w) = O_\varepsilon((t + |w| + 1)^\varepsilon)$ by the Lindelöf hypothesis and @prop:anrh-growth-exponent. So $\zeta(s)^k = D(s) + E(s)$ with $E(s) = O_\varepsilon(N^{-\eta} T^\varepsilon + N e^{-t})$.
 

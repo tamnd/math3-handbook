@@ -68,7 +68,7 @@ Let $N_0(T)$ be the number of zeros with $\beta_\rho = \frac12$ and $0 < \gamma_
 | 1989 | $N_0(T) \ge \frac25 N(T)$ | Conrey [@conrey1989] |
 | 2020 | $N_0(T) > \frac{5}{12} N(T)$ | Pratt, Robles, Zaharescu, Zeindler [@prattetal2020] |
 
-These proofs multiply $\zeta$ by a short Dirichlet polynomial that is close to $\frac1\zeta$. The next section uses this idea for zeros that are not on the line. Even a share of 100 percent would not prove the hypothesis, because a limit does not see single zeros.
+From Levinson on, the proofs multiply $\zeta$ by a short Dirichlet polynomial that is close to $\frac1\zeta$. The next section uses this idea for zeros that are not on the line. Even a share of 100 percent would not prove the hypothesis, because a limit does not see single zeros.
 
 ::: check chk:anrh-hardy
 1. Compute $\int_{100}^{120} |Z(t)| \, dt$ from @fig:anrh-hardy. Why does it follow that $Z$ has a sign change there?

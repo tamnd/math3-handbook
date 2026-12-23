@@ -30,7 +30,7 @@ $$ M_2 \le M_1^{1 - \lambda} M_3^\lambda , \qquad \lambda = \frac{\log(r_2 / r_1
 We may suppose that $a = 0$ and that $f$ is not the zero function. Let $p$ and $q > 0$ be integers. The function $z^p f(z)^q$ is holomorphic for $r_1 \le |z| \le r_3$, and it takes its largest modulus on the boundary (@cor:cif-maximum-boundary). On the circle $|z| = r_j$ the largest modulus is $r_j^p M_j^q$. With $\alpha = \frac pq$ this gives $r_2^\alpha M_2 \le \max( r_1^\alpha M_1 , \, r_3^\alpha M_3 )$. Both sides are continuous in $\alpha$, so this holds for every real $\alpha$. Choose $\alpha$ with $r_1^\alpha M_1 = r_3^\alpha M_3$. Then $\big( \frac{r_3}{r_1} \big)^\alpha = \frac{M_1}{M_3}$, and $M_2 \le M_1 \big( \frac{r_2}{r_1} \big)^{-\alpha} = M_1 \big( \frac{r_3}{r_1} \big)^{-\alpha\lambda} = M_1^{1 - \lambda} M_3^\lambda$.
 :::
 
-Under the Riemann hypothesis $\zeta$ has no zero and no pole for $\sigma > \frac12$, $t > 0$. So $\log \zeta(s)$ has a holomorphic branch there (@cor:cint-log-simply-connected). We take the branch with @eq:ands-log-zeta for $\sigma > 1$.
+Under the Riemann hypothesis $\zeta$ has no zero and no pole for $\sigma > \frac12$, $t > 0$. So $\log \zeta(s)$ has a holomorphic branch there (@cor:cint-log-simply-connected). We take the branch with @eq:gz-log-zeta for $\sigma > 1$.
 
 ::: lemma lem:anrh-log-zeta (The logarithm of zeta under the hypothesis)
 Assume the Riemann hypothesis, and let $0 < \delta \le \frac14$. There are constants $C_\delta$ and $t_\delta$ such that for $\sigma \ge \frac12 + 2\delta$ and $t \ge t_\delta$

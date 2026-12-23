@@ -45,7 +45,7 @@ return area / (b - a)
 
 ## All zeros up to 1 000
 
-The program finds 649 zeros up to 1 000. A point between each two neighbors has a proved sign, so there are at least 649 zeros on the line. With zeros above 1 000 we compute the bound $U$ for $N(1000)$:
+The program finds 649 zeros up to 1 000. Points between neighbors and at both ends have proved signs, so there are at least 649 zeros on the line. With zeros above 1 000 we compute the bound $U$ for $N(1000)$:
 
 | $x_m$ | 1005 | 1010 | 1020 | 1030 |
 | --- | --- | --- | --- | --- |

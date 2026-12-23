@@ -39,7 +39,7 @@ Assume the zero-free region @eq:anzr-vinogradov-korobov of Vinogradov and Korobo
 Choose $a$ with $1 - \theta < a < \frac14$. Steps 1 and 2 do not change. Now $\eta \ge c' (\log T)^{-2/3} (\log\log T)^{-1/3}$ with a constant $c' > 0$, so $x^{-(1 - 4a)\eta}$ is at most $\exp(-c'' (\log T)^{1/3} (\log\log T)^{-1/3})$ with $c'' > 0$. This is smaller than each power of $\frac{1}{\log T}$. For the gaps take $x = p_n$ and $h = p_n^\theta$: the interval contains a prime if $n$ is large.
 :::
 
-The number $\frac34$ is $1 - \frac1A$ with $A = 4$ from Carlson's exponent. In general a bound $N(\sigma, T) = O(T^{A(1 - \sigma)} \log^B T)$ gives every $\theta > 1 - \frac1A$ (@exr:anrh-density-exponent). The density hypothesis would give $\theta > \frac12$, as the Riemann hypothesis does.
+The number $\frac34$ is $1 - \frac1A$ with $A = 4$ from Carlson's exponent. With the same region a bound $N(\sigma, T) = O(T^{A(1 - \sigma)} \log^B T)$ gives every $\theta > 1 - \frac1A$ (@exr:anrh-density-exponent). The density hypothesis would give $\theta > \frac12$, as the Riemann hypothesis does.
 
 | Year | $\theta$ larger than | Source | $h = \lfloor x^\theta \rfloor$ | Primes | Quotient |
 | --- | --- | --- | --- | --- | --- |

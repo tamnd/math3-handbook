@@ -76,7 +76,7 @@ We write a density estimate as $N(\sigma, T) = O_\varepsilon(T^{A(\sigma)(1 - \s
 | 2026 | $\frac{15}{3 + 5\sigma}$ | 1.000 | 0.692 | 0.429 | 0.200 | Guth and Maynard [@guthmaynard2026] |
 |  | $2$ | 0.800 | 0.600 | 0.400 | 0.200 | not proved for all $\sigma$ |
 
-Ingham's bound is the best one for $\sigma \le \frac{7}{10}$, the new bound for $\frac{7}{10} \le \sigma \le \frac45$, and Huxley's bound from there on (@fig:anrh-density).
+Of these, Ingham's bound is the best for $\sigma \le \frac{7}{10}$, the new bound for $\frac{7}{10} \le \sigma \le \frac45$, and Huxley's bound from there on (@fig:anrh-density).
 
 ::: figure fig:anrh-density {fig=t3-anrh-density width=0.95}
 The exponents of $T$. From top to bottom at $\sigma = \frac34$: Carlson (short dashes), Ingham and Huxley (long dashes, they meet there), Guth and Maynard (solid), the density hypothesis (dotted).
