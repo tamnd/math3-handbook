@@ -288,6 +288,8 @@ symbols:
         meaning: the polynomial over Z for the n-th component of a product of Witt vectors, as P_n
       - scope: G12/06-representations-su2
         meaning: 'the Legendre polynomial of degree l, as P_l'
+      - scope: N16/07-spectral-theory
+        meaning: 'the orthogonal projection onto the eigenfunctions with the eigenvalue e^{2\pi ia}, as P_a'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -724,6 +726,8 @@ symbols:
         meaning: a bound for the norms of the coefficients of an operator in a Hölder space
       - scope: N11/07-lp-estimates
         meaning: a bound for the coefficients of lower order of an operator
+      - scope: N16/07-spectral-theory
+        meaning: 'the group of the eigenvalues of an ergodic system'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -964,6 +968,8 @@ symbols:
         meaning: 'a condition on lines in space in the Schubert calculus, as \sigma_1 for "meets a given line"'
       - scope: N12
         meaning: the pure point, absolutely continuous and singular continuous spectra, as sigma_pp, sigma_ac, sigma_sc
+      - scope: N16/07-spectral-theory
+        meaning: 'the spectral measure of a function f on the circle, as \sigma_f'
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -2439,6 +2445,8 @@ symbols:
         meaning: 'the Hankel matrix of the syndromes S_1, ..., S_{2 nu - 1}'
       - scope: C6/10-compressed-sensing
         meaning: the n by n matrix of the numbers y_{i+j} in Prony's method, as H_n
+      - scope: N16/07-spectral-theory
+        meaning: 'the closed span of the eigenfunctions of a system, as H_d, and its orthogonal complement, as H_c'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -4369,6 +4377,8 @@ symbols:
         meaning: 'the center of a group G, the elements that commute with every element'
       - scope: G13/09-line-bundles-and-divisors
         meaning: the zero scheme of a section s of an invertible sheaf
+      - scope: N16/07-spectral-theory
+        meaning: 'the closed linear span of the images U^n f of a vector f under a unitary operator U, as Z(f)'
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -5117,6 +5127,8 @@ symbols:
         scope: P2/05-interval-estimation
       - scope: D4/02-alterations
         meaning: the domination number of a graph G, the least size of a dominating set, as gamma(G)
+      - scope: N16/07-spectral-theory
+        meaning: 'the correlation of a sequence at the distance n, as \gamma(n)'
   - latex: 'H(.)'
     meaning: the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g)
     concept: heawood-number
@@ -5924,6 +5936,8 @@ symbols:
         scope: A8/06-mackey-theory
       - scope: T2/10-dedekind-zeta
         meaning: the number of the ideals of norm at most X, in the ring of integers of K as I_K(X), or in an ideal class C as I_C(X)
+      - scope: N16/07-spectral-theory
+        meaning: 'the periodogram of the first N terms of a sequence, as I_N(x)'
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -8344,6 +8358,9 @@ symbols:
     meaning: the space of the symmetric n x n matrices, as S^n
     concept: symmetric-matrix
     volume: C4
+    local:
+      - scope: N16/07-spectral-theory
+        meaning: 'the group of the complex numbers of modulus 1, as \mathbb{S}^1'
   - latex: '\mathbb{S}^{.}_+'
     meaning: the cone of the positive semidefinite symmetric n x n matrices, as S^n_+
     concept: positive-semidefinite
@@ -8704,6 +8721,8 @@ symbols:
         meaning: the mean \hat m_y and the covariance \hat K of a process given its noisy values
       - scope: T5/02-completions
         meaning: the completion of a field K with an absolute value, as \hat K
+      - scope: N16/07-spectral-theory
+        meaning: 'the Fourier coefficient of a measure \sigma on the circle, the integral of e^{2\pi inx} d\sigma, as \hat\sigma(n)'
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -9455,6 +9474,9 @@ symbols:
   - latex: 'L^2_{.}'
     meaning: the space L^2[a, b] with the weight w, with the inner product the integral of conj(f) g w
     volume: N7
+    local:
+      - scope: N16/07-spectral-theory
+        meaning: 'the subspace of the functions with the integral 0, as L^2_0(\mu)'
   - latex: '\mu_{.}^{+}'
     meaning: the positive eigenvalues of a compact self-adjoint operator in decreasing order, as mu_n^+
     concept: min-max-principle-compact
@@ -10249,6 +10271,8 @@ symbols:
     local:
       - scope: G13/09-line-bundles-and-divisors
         meaning: the constant sheaf of the function field of an integral scheme
+      - scope: N16/07-spectral-theory
+        meaning: 'the σ-algebra of the Kronecker factor of a system'
   - latex: 'f_\sharp'
     meaning: the chain map on singular chains induced by a map f
     concept: chain-map
@@ -13844,4 +13868,9 @@ symbols:
   - latex: '\lvert w \rvert_u'
     meaning: 'the number of places at which the word u occurs in the word w'
     concept: substitution-on-words
+    volume: N16
+  # N16 Ergodic Theory, Chapter 7
+  - latex: 'G_\Lambda'
+    meaning: 'the compact group of the homomorphisms of a countable group \Lambda of eigenvalues to the circle'
+    concept: discrete-spectrum-system
     volume: N16

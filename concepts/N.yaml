@@ -12765,3 +12765,73 @@
   home: N12/06-quadratic-forms/07-qfrm-extensions
   prerequisites: [friedrichs-extension, semibounded-operator]
   mathlib: none
+- id: spectral-isomorphism
+  term:
+    en: spectral isomorphism
+    vi: đẳng cấu phổ
+  forms:
+    en: [spectrally isomorphic]
+    vi: [đẳng cấu phổ với nhau]
+  home: N16/07-spectral-theory/02-kpm-koopman
+  prerequisites: [koopman-operator]
+  mathlib: none
+- id: spectral-measure-of-function
+  term:
+    en: spectral measure of a function
+    vi: độ đo phổ của một hàm
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/03-kpm-herglotz
+  prerequisites: [koopman-operator]
+  mathlib: none
+- id: cyclic-subspace-unitary
+  term:
+    en: cyclic subspace of a unitary operator
+    vi: không gian con xyclic của toán tử unita
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/04-kpm-cyclic
+  prerequisites: [spectral-measure-of-function]
+  mathlib: none
+- id: maximal-spectral-type
+  term:
+    en: maximal spectral type
+    vi: kiểu phổ cực đại
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/04-kpm-cyclic
+  prerequisites: [cyclic-subspace-unitary]
+  mathlib: none
+- id: discrete-spectrum-system
+  term:
+    en: discrete spectrum
+    vi: phổ rời rạc
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/06-kpm-discrete
+  prerequisites: [eigenfunction-of-system, group-rotation]
+  mathlib: none
+- id: kronecker-factor
+  term:
+    en: Kronecker factor
+    vi: nhân tử Kronecker
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/07-kpm-kronecker
+  prerequisites: [discrete-spectrum-system, factor-of-system]
+  mathlib: none
+- id: countable-lebesgue-spectrum
+  term:
+    en: countable Lebesgue spectrum
+    vi: phổ Lebesgue đếm được
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/08-kpm-lebesgue
+  prerequisites: [cyclic-subspace-unitary]
+  mathlib: none
