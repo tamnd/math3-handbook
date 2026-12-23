@@ -6500,6 +6500,8 @@ symbols:
     concept: elementary-symmetric-polynomial
     volume: A5
     local:
+      - scope: N16
+        meaning: the wave e^(2 pi i k.x) on the torus, for an integer vector k, as e_k
       - scope: T4/09-isogenies
         meaning: the Weil pairing e_n on E[n], with values in the n-th roots of 1
       - scope: A8
@@ -10077,6 +10079,8 @@ symbols:
     concept: column-orthogonality
     volume: A8
     local:
+      - scope: N16
+        meaning: the Koopman operator of a map T, which sends f to the composite of f and T, as U_T
       - scope: N9/05-heat-equation
         meaning: the space-time cylinder U x (0, T] over an open set U, as U_T
   # A8 Representations of Finite Groups, Chapter 5
@@ -12649,9 +12653,6 @@ symbols:
   - latex: 'R_\alpha'
     meaning: the rotation of the circle by alpha, or the translation of the torus by the vector alpha
     volume: N16
-  - latex: 'e_k'
-    meaning: the wave e^(2 pi i k.x) on the torus, for an integer vector k
-    volume: N16
   - latex: '\Sigma_k'
     meaning: the space of the one-sided sequences of k symbols
     volume: N16
@@ -12664,10 +12665,6 @@ symbols:
   - latex: '\widehat{T}'
     meaning: the map of the natural extension of a system with the map T
     concept: natural-extension
-    volume: N16
-  - latex: 'U_T'
-    meaning: the Koopman operator of a map T, which sends f to the composite of f and T
-    concept: koopman-operator
     volume: N16
   # G8 Riemannian Geometry, Chapter 5
   - latex: 'R_\gamma'
