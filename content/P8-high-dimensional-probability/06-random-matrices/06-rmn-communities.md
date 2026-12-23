@@ -27,11 +27,11 @@ $$ \lvert (S - \lambda_k) y \rvert \le \lvert (S - T) y \rvert + \lvert (T - \la
 Write $y = \langle y, x \rangle x + h$ with $h$ orthogonal to $x$. Then $\lvert \langle y, x \rangle \rvert = \cos \alpha$ and $\lvert h \rvert = \sin \alpha$. The vector $h$ is a combination of eigenvectors of $S$ for the other eigenvalues (@thm:spectral-real), so $\lvert (S - \lambda_k) y \rvert = \lvert (S - \lambda_k) h \rvert \ge \gamma \lvert h \rvert$. This is the first bound. For the sign $s$ with $s \langle x, y \rangle = \cos \alpha$, $\lvert x - s y \rvert^2 = 2 - 2 \cos \alpha \le 2 (1 - \cos^2 \alpha) = 2 \sin^2 \alpha$.
 :::
 
-::: figure fig:rmn-angle {fig=p8-rmn-angle width=0.85 panels=2}
-(a) The unit eigenvectors $x$ of $S = \operatorname{diag}(2, 1)$ and $y$ of $T = S + E$ for the largest eigenvalue, where $E$ has zeros on the diagonal and $0.3$ beside it. The angle is $\alpha = 15.5$ degrees. (b) The sine of the angle for the same $S$ and the entry $r$ of $E$ in place of $0.3$, so that $\lVert E \rVert = r$ and $\gamma = 1$: the solid line. The dashed line is the bound $2r$.
-:::
+The gap is necessary. For $\gamma = 0$ the eigenvector $x$ itself is not determined, and a small change of $S$ can turn it by any angle. @fig:rmn-angle has an example with $\gamma = 1$.
 
-The gap is necessary. For $\gamma = 0$ the eigenvector $x$ itself is not determined, and a small change of $S$ can turn it by any angle.
+::: figure fig:rmn-angle {fig=p8-rmn-angle width=0.85 panels=2}
+(a) The unit eigenvectors $x$ of $S = \operatorname{diag}(2, 1)$ and $y$ of $T = S + E$ for the largest eigenvalue, where $E$ has zeros on the diagonal and $0.3$ beside it. The angle is $\alpha = 15.5$ degrees. (b) The solid line is $\sin \alpha$ if the entry of $E$ is $r$ in place of $0.3$, so that $\lVert E \rVert = r$. The dashed line is the bound $2r$.
+:::
 
 ::: theorem thm:rmn-communities (Finding two groups) {lean="none: rests on thm:rmn-upper"}
 Let $A$ be the table of @def:rmn-block-model, and let $\mu = \min(q, p - q)$. Let $w$ be a unit eigenvector of $A$ for the second largest eigenvalue. With a probability of at least $1 - 2e^{-n}$ the following holds for one of the two signs $s$: the number of people $i$ for which $s w_i$ does not have the sign of $v_i$ is at most $C / \mu^2$. The constant $C = 1{,}152$ is enough.

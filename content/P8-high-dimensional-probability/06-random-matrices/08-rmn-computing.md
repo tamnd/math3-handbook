@@ -45,7 +45,7 @@ All distances are at least $\varepsilon$, so by @prop:rmn-volume the program sto
 
 
 
-With $\varepsilon = \frac14$ and $R = 2{,}000$ one run gave $@@net2$ points in the plane, $@@net3$ in $\mathbb{R}^3$ and $@@net4$ in $\mathbb{R}^4$. The bounds $9^n$ are $81$, $729$ and $6{,}561$. For the $250$ columns of @ex:rmn-signs no computer can list a net. The nets of this chapter are tools of proof, and @alg:rmn-singular finds the norm without them.
+With $\varepsilon = \frac14$ and $R = 10{,}000$ one run gave $18$ points in the plane, $136$ in $\mathbb{R}^3$ and $808$ in $\mathbb{R}^4$. The bounds $9^n$ are $81$, $729$ and $6{,}561$. Of $10{,}000$ further random points, the first two lists covered all, and the third one left out $4$. For the $250$ columns of @ex:rmn-signs no computer can list a net. The nets of this chapter are tools of proof, and @alg:rmn-singular finds the norm without them.
 
 ::: check chk:rmn-computing
 1. What does @alg:rmn-singular return as $\lvert Ax \rvert$ if $A$ is the identity matrix?

@@ -13,7 +13,7 @@ $$ \sup_{x \in \mathcal N, \, y \in \mathcal M} \lvert \langle Ax, y \rangle \rv
 $$ \sup_{x \in \mathcal N} \lvert \langle Sx, x \rangle \rvert \le \lVert S \rVert \le \frac{1}{1 - 2 \varepsilon} \sup_{x \in \mathcal N} \lvert \langle Sx, x \rangle \rvert . $$ {#eq:rmn-net-symmetric}
 :::
 
-The idea: a unit vector where the maximum is attained has a point of the net within $\varepsilon$, and the change of each of the two vectors changes the form by at most $\varepsilon \lVert A \rVert$. @exr:rmn-net-norm asks for the proof. Part 2 is false for matrices that are not symmetric. The rotation of the plane by $90$ degrees has the norm $1$, and $\langle Sx, x \rangle = 0$ for every $x$.
+The idea: a unit vector where the maximum is attained has a point of the net within $\varepsilon$, and the change of each of the two vectors changes the form by at most $\varepsilon \lVert A \rVert$. @exr:rmn-net-norm asks for the proof. Part 2 is false for matrices that are not symmetric. The rotation of the plane by $90$ degrees has the norm $1$, and $\langle Sx, x \rangle = 0$ for every $x$. @fig:rmn-net-norm shows part 2 for the circle.
 
 ::: figure fig:rmn-net-norm {fig=p8-rmn-net-norm width=0.85}
 The form $\langle Sx, x \rangle$ on the unit circle, for $x = (\cos \varphi, \sin \varphi)$ and the symmetric matrix $S$ with the rows $(2, 0.8)$ and $(0.8, -1)$. The dots are its values on a net with $\varepsilon = \frac14$. The upper dashed line is at $\lVert S \rVert = 2.2$, the lower one at the largest value on the net, $2.06$. The factor $2$ of the lemma is far from needed here.

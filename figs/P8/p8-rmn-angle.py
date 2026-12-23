@@ -33,7 +33,7 @@ def angles(a, b):
     a.curve([(math.cos(t), math.sin(t)) for t in np.linspace(-0.08, 0.6, 41)], color="light", width=0.8)
     y = (math.cos(ALPHA), math.sin(ALPHA))
     a.vector((0, 0), (1, 0), color="accent")
-    a.vector((0, 0), y, color="series1")
+    a.vector((0, 0), y, color="ink")
     a.angle((0, 0), (1, 0), y, r"\alpha", r=34)
     a.label((1, 0), "x", pos="below left")
     a.label(y, "y", pos="above left")

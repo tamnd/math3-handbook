@@ -4,6 +4,12 @@ title: Random matrices and epsilon-nets
 
 A matrix is a map of a whole space, and its norm is a maximum over a sphere. The inequalities of Chapters 1 to 4 bound one random number at a time. In this chapter they bound the maximum over all directions, for matrices with random entries, random rows or random edges. The first tool is a finite set of points that comes close to every point of the sphere. @fig:rmn-net shows such a set for the disc.
 
+@fig:rmn-opening compares fixed directions with all directions for a random $m \times n$ matrix $A$.
+
+::: figure fig:rmn-opening {fig=p8-rmn-opening width=1.0 panels=2}
+One matrix $A$ of $1{,}000 \times 250$ random signs. (a) A histogram of the lengths $\lvert Ax \rvert$ for $250$ independent random unit vectors $x$. (b) A histogram of the $250$ singular values. The dashed lines are at $\sqrt m - \sqrt n$ and $\sqrt m + \sqrt n$, the solid line in each panel is at $\sqrt m$.
+:::
+
 The results are of the same form. A large random $m \times n$ matrix with independent light-tailed entries of variance $1$ has its singular values near the interval from $\sqrt m - \sqrt n$ to $\sqrt m + \sqrt n$. This makes tall random matrices good coordinates for a space of low dimension. It also makes noise in a table small against a signal, so that the eigenvectors of the table show the signal.
 
 ## Goals

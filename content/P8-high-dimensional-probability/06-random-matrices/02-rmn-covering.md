@@ -38,11 +38,13 @@ $$ N(T, \varepsilon) \le P(T, \varepsilon) \le \Big( 1 + \frac2\varepsilon \Big)
 Let $v$ be the volume of $B$, so that a ball of radius $r$ has the volume $r^n v$. Let $x_1, \ldots, x_k \in T$ have distances of at least $\varepsilon$. The open balls of radius $\varepsilon/2$ around them are disjoint and lie in the ball of radius $1 + \varepsilon/2$ around $0$. So $k (\varepsilon/2)^n v \le (1 + \varepsilon/2)^n v$, and this is part 1. If $k$ balls of radius $\varepsilon$ cover $B$, then $k \varepsilon^n v \ge v$, and this is part 2.
 :::
 
+The two bounds differ by a factor $(2 + \varepsilon)^n$. @fig:rmn-volume shows them for $n = 2$.
+
 ::: figure fig:rmn-volume {fig=p8-rmn-volume width=0.72}
 The bounds of @prop:rmn-volume for the unit disc: $(1 + 2/\varepsilon)^2$ above, $\varepsilon^{-2}$ below. The dots are the sizes of sets with distances of at least $\varepsilon$ from a greedy choice. Both axes are logarithmic.
 :::
 
-The two bounds differ by a factor $(2 + \varepsilon)^n$, as @fig:rmn-volume shows for $n = 2$. The logarithm of the number of points is of the order $n \log(1/\varepsilon)$ for $\varepsilon \le \frac12$. For the sphere and $\varepsilon = \frac14$ there is a net with at most $9^n$ points, and this net is enough for the whole chapter.
+The logarithm of the number of points is of the order $n \log(1/\varepsilon)$ for $\varepsilon \le \frac12$. For the sphere and $\varepsilon = \frac14$ there is a net with at most $9^n$ points, and this net is enough for the whole chapter.
 
 The same counting works for the cube of signs $\{-1, 1\}^n$ with the Hamming distance $d_H$, the number of places where two points differ. The points within the distance $r$ of a fixed point are $V(n, r) = \sum_{j \le r} \binom nj$ in number.
 

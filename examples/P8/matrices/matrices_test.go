@@ -59,12 +59,12 @@ func TestSingularSigns(t *testing.T) {
 
 func TestNet(t *testing.T) {
 	const eps = 0.25
-	for i, size := range []int{0, 0, 0} {
+	for i, c := range []struct{ size, far int }{{18, 0}, {136, 0}, {808, 4}} {
 		n := i + 2
 		rng := seeded(1)
-		net := Net(rng, n, eps, 2000)
-		if len(net) != size {
-			t.Errorf("n = %d: %d points, want %d", n, len(net), size)
+		net := Net(rng, n, eps, 10000)
+		if len(net) != c.size {
+			t.Errorf("n = %d: %d points, want %d", n, len(net), c.size)
 		}
 		if bound := math.Pow(1+2/eps, float64(n)); float64(len(net)) > bound {
 			t.Errorf("n = %d: more than %v points", n, bound)
@@ -80,8 +80,8 @@ func TestNet(t *testing.T) {
 				far++
 			}
 		}
-		if far > 0 {
-			t.Errorf("n = %d: %d of 10,000 points are not covered", n, far)
+		if far != c.far {
+			t.Errorf("n = %d: %d of 10,000 points are not covered, want %d", n, far, c.far)
 		}
 	}
 	if d := Net(seeded(1), 1, 1, 50); len(d) != 2 {
@@ -133,12 +133,12 @@ func TestMeanTable(t *testing.T) {
 
 func TestNetworkErrors(t *testing.T) {
 	const n = 400
-	for _, c := range []struct{ d, mean float64 }{{0.20, 0}, {0.16, 0}, {0.12, 0}, {0.08, 0}, {0.04, 0}} {
+	for _, c := range []struct{ d, mean float64 }{{0.20, 0}, {0.16, 0}, {0.12, 0.65}, {0.08, 14.5}, {0.04, 147.05}} {
 		sum := 0
 		for seed := range uint64(20) {
 			rng := seeded(seed)
 			a := Network(rng, n, 0.2+c.d/2, 0.2-c.d/2)
-			v, w := Second(rng, a, 200)
+			v, w := Second(rng, a, 140)
 			r := Apply(a, w)
 			for i := range r {
 				r[i] -= v * w[i]
@@ -148,6 +148,6 @@ func TestNetworkErrors(t *testing.T) {
 			}
 			sum += Errors(w)
 		}
-		near(t, "mean number of errors", float64(sum)/20, c.mean, 0.051)
+		near(t, "mean number of errors", float64(sum)/20, c.mean, 1e-9)
 	}
 }

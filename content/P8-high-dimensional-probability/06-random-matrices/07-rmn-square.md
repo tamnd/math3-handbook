@@ -27,7 +27,7 @@ $$ \frac{1}{\lvert G^{-1} e_1 \rvert} = \lvert \langle G_1, \nu \rangle \rvert =
 The vector $\nu$ is independent of $G_1$. So $\langle G_1, \nu \rangle$ has the law $N(0, 1)$ for each value of $\nu$, and also without the condition. Its density is at most $1/\sqrt{2\pi}$, and the interval $[-\frac1r, \frac1r]$ has the length $\frac2r$.
 :::
 
-::: proof of thm:rmn-smallest
+::: proof (Proof of @thm:rmn-smallest)
 Let $\theta$ be uniform on $S^{n-1}$ and independent of $G$. First fix an invertible $G$. There is a unit vector $y$ with $\lvert (G^{-1})^{\mathsf T} y \rvert = \lVert G^{-1} \rVert$, and we write $(G^{-1})^{\mathsf T} y = \lVert G^{-1} \rVert z$ with a unit vector $z$. Then
 $$ \lvert G^{-1} \theta \rvert \ge \lvert \langle G^{-1} \theta, y \rangle \rvert = \lvert \langle \theta, (G^{-1})^{\mathsf T} y \rangle \rvert = \lVert G^{-1} \rVert \, \lvert \langle \theta, z \rangle \rvert . $$
 With a probability of at least $\frac12$ over $\theta$, $\lvert \langle \theta, z \rangle \rvert \ge \frac{1}{2 \sqrt n}$. For $n \ge 3$ the density of $\sqrt n \langle \theta, z \rangle$ is below $0.4$ (@eq:rvd-density-bound), so the other case has a probability of at most $0.4$. For $n = 2$ it has the probability $\frac2\pi \arcsin \frac{1}{2 \sqrt2} < 0.24$, and for $n = 1$ the probability $0$.
@@ -39,7 +39,7 @@ For each fixed value of $\theta$, @lem:rmn-inverse bounds the left side by $\sqr
 
 The factor $\sqrt n$ comes from the random direction: a fixed vector sees only a part of the order $1/\sqrt n$ of the largest singular direction of $G^{-1}$. With @thm:rmn-upper the ratio $s_1(G)/s_n(G)$, the condition number of $G$, is at most of the order $n/\varepsilon$ with a probability of at least $1 - C\varepsilon - 2e^{-n}$. Edelman found the limit law [@edelman1988]:
 $$ \lim_{n \to \infty} \mathbb{P}\big( \sqrt n \, s_n(G) \le \varepsilon \big) = 1 - e^{-\varepsilon - \varepsilon^2/2} . $$ {#eq:rmn-edelman}
-For small $\varepsilon$ this is about $\varepsilon$, so the order in @eq:rmn-smallest is right.
+For small $\varepsilon$ this is about $\varepsilon$, so the order in @eq:rmn-smallest is right. @fig:rmn-smallest compares the limit with samples.
 
 ::: figure fig:rmn-smallest {fig=p8-rmn-smallest width=0.85}
 The distribution function of $\sqrt n \, s_n(G)$ from $2{,}000$ samples each for $n = 2$ (dotted), $n = 10$ (dashed) and $n = 100$ (solid). The thick grey line is the limit @eq:rmn-edelman. The straight line on the left is the bound $4 \sqrt{2/\pi} \, \varepsilon$.

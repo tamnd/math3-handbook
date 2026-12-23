@@ -12,10 +12,6 @@ Let $m = 1{,}000$ and $n = 250$, and let the entries of $A$ be independent rando
 The ends of the interval are near $\sqrt m - \sqrt n = 15.8$ and $\sqrt m + \sqrt n = 47.4$. In $100$ samples $s_1(A)$ was between $46.4$ and $48.0$, and $s_{250}(A)$ between $15.5$ and $16.4$.
 :::
 
-::: figure fig:rmn-opening {fig=p8-rmn-opening width=1.0 panels=2}
-One matrix of $1{,}000 \times 250$ random signs. (a) A histogram of the lengths $\lvert Ax \rvert$ for $250$ independent random unit vectors $x$. (b) A histogram of the $250$ singular values. The dashed lines are at $\sqrt m - \sqrt n$ and $\sqrt m + \sqrt n$, the solid line in each panel is at $\sqrt m$.
-:::
-
 A direction that does not depend on $A$ sees the length $\sqrt m$. The maximum in @eq:rmn-extreme is over all directions, also over those that depend on $A$, and it is larger by $\sqrt n$. A concentration inequality bounds $\lvert Ax \rvert$ for one $x$, and the union bound treats finitely many. The sphere has infinitely many points. How can a bound for one direction give a bound for all of them?
 
 The answer has two parts. A finite set of about $e^{Cn}$ points comes close to every point of the sphere, and $\lvert Ax \rvert$ changes little between near points. The tail for one direction must then beat the number $e^{Cn}$. A Gaussian tail $e^{-t^2}$ does this for $t = C \sqrt n$, and this is the size of the deviation in @fig:rmn-opening.

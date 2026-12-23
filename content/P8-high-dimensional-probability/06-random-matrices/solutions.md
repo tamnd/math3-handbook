@@ -166,7 +166,7 @@ $$ \mathbb{P}(A \text{ is singular}) \le 2^{-L} + \frac{n}{20} \, 2^{L - 0.37n} 
 
 | $p - q$ | $0.20$ | $0.16$ | $0.12$ | $0.08$ | $0.04$ |
 | --- | --- | --- | --- | --- | --- |
-| mean number of errors | $@@e1$ | $@@e2$ | $@@e3$ | $@@e4$ | $@@e5$ |
+| mean number of errors | $0$ | $0$ | $0.65$ | $14.5$ | $147.05$ |
 | $n(p - q)/2$ | $40$ | $32$ | $24$ | $16$ | $8$ |
 
 2. Without information the number is near $\frac n2 = 200$, a little below, because we take the better of two names. The errors grow fast when $n(p-q)/2$ comes near the norm $16$ of the noise. For $p - q = 0.08$ the two numbers are equal, and at $0.04$ the second eigenvector tells almost nothing about the groups.

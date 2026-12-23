@@ -17,7 +17,8 @@ title: Summary
 | $s_k(A)$ | the singular values of $A$, $s_1(A) \ge \cdots \ge s_n(A)$ | @sec:rmn-opening |
 | $N(T, d, \varepsilon)$ | the covering number of $T$, with open balls and centres in $T$ | @sec:rmn-covering |
 | $P(T, d, \varepsilon)$ | the packing number of $T$ | @sec:rmn-covering |
-| $d_H$, $V(n, r)$ | the Hamming distance, and the number of points in a ball | @sec:rmn-covering |
+| $d_H(u, v)$ | the Hamming distance, the number of places where $u$ and $v$ differ | @sec:rmn-covering |
+| $V(n, r)$ | the number of points in a Hamming ball of radius $r$ | @sec:rmn-covering |
 | $\bar A$ | the mean of the table $A$ of a network | @sec:rmn-communities |
 | $\gamma$ | the distance of an eigenvalue from the others | @sec:rmn-communities |
 | $G$ | a square matrix of independent $N(0, 1)$ entries | @sec:rmn-square |
