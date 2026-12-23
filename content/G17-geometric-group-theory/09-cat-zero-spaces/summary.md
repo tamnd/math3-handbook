@@ -18,4 +18,4 @@ title: Summary
 | $E^n$ | $\mathbb{R}^n$ with the usual distance | @sec:catz-opening |
 | $c_Y$, $r_Y$ | the circumcentre and the circumradius of $Y$ | @sec:catz-centres |
 | $\ell(g)$ | the translation length of $g$ | @sec:catz-isometries |
-| $\operatorname{Min}(g)$ | the points that $g$ moves by $\ell(g)$ | @sec:catz-isometries |
+| $\operatorname{Min}(g)$ | the set of the points $x$ at which $d(x, gx)$ has its smallest value, for an isometry $g$ | @sec:catz-isometries |
