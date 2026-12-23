@@ -4085,7 +4085,7 @@
     en: [symmetrization inequalities]
     vi: []
   home: P8/09-vc-dimension/02-vcu-symmetrization
-  prerequisites: [empirical-measure, rademacher-variable]
+  prerequisites: [empirical-measure, independent-random-variables]
 - id: rademacher-complexity
   term:
     en: Rademacher complexity
@@ -4094,7 +4094,7 @@
     en: []
     vi: []
   home: P8/09-vc-dimension/02-vcu-symmetrization
-  prerequisites: [rademacher-variable]
+  prerequisites: [independent-random-variables]
 - id: shattered-set
   term:
     en: shattered set

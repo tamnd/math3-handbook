@@ -47,7 +47,7 @@ def margin(a, b):
         a.segment(*chord(h), color="accent", width=0.8, dash="dashed")
     for x, y in zip(X, Y):
         a.point(tuple(map(float, x)), color="ink", r=1.5, hollow=y < 0)
-    a.arrow((0, 0), tuple(map(float, 0.62 * W)), color="ink", width=0.9, label="w", pos="right")
+    a.arrow((0, 0), tuple(map(float, 0.62 * W)), color="ink", width=0.9, label="w", pos="left")
     a.caption = "a line with a margin"
     b.axes(-0.7, 1.1, 0, 0.8, xlabel="u", ylabel="", xticks=[0, 0.4], xticklabels=["0", r"\gamma"], yticks=[],
            origin=(-0.7, 0), over=0.08)

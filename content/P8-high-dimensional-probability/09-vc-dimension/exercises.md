@@ -109,6 +109,6 @@ example :
 
 ## Talk about it
 
-- **Teach a classmate.** Explain with the class of all finite sets why a rule with no error on the sample can be useless for new points, and what the VC dimension has to do with it.
+- **Teach a classmate.** Explain with the class of all finite sets why a rule with no error on the sample can be useless for new points. What does the VC dimension have to do with it?
 - **Discuss.** A company tries $1{,}000$ rules on the same test data and reports the error of the best one. How far can this number be from the truth, and which result of this chapter would you use to correct it?
 - **Project.** Write a program that finds the VC dimension of the triangles, or of the squares with sides parallel to the axes, by a search over random points. Which part of the answer can a search never prove?
