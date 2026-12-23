@@ -1,0 +1,9 @@
+title: "Phương pháp Bochner: dạng điều hòa và trường Killing"
+budget: 29
+concepts: [codifferential, hodge-laplacian, harmonic-form-riemannian, rough-laplacian, weitzenbock-formula, bochner-formula, bochner-vanishing-theorem, lichnerowicz-estimate, obata-theorem]
+figures: [g8-boch-opening, g8-boch-shortest, g8-boch-signs, g8-boch-bochner, g8-boch-killing, g8-boch-obata, g8-boch-ratio, g8-boch-eigenvalue, g8-boch-torus-form]
+sources: [demailly2012, hodge1941, bochner1946, bochner1948, yanobochner1953, lichnerowicz1958, obata1962, meyer1971, gallotmeyer1975, petersenwink2021, petersen2016, gallot2004, mathlib2026]
+source: content/G8-riemannian-geometry/12-bochner-method/chapter.yaml
+source_hash: "8649c832"
+translator: agent
+reviewed_by: ""

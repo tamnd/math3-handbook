@@ -19,7 +19,7 @@ for i := range x {
 
 The work per step is one product with $A$, so the method suits large sparse matrices. For an angle between lines we write $\angle(x, v) \in [0, \pi/2]$, with $\cos \angle(x, v) = \lvert x^{*} v \rvert / (\lVert x \rVert \lVert v \rVert)$.
 
-::: theorem thm:evc-power-rate (Rate of the power method)
+::: theorem thm:evc-power-rate (Rate of the power method) {lean="none: the proof needs the expansion of the iterates in a basis of eigenvectors and bounds of the angles, and it is long"}
 Let $A$ be diagonalizable with a dominant eigenvalue $\lambda_1$ and eigenvector $v_1$, and let $x_0$ have a nonzero component $c_1$ along $v_1$ in the eigenvector basis. Then the iterates $x_k$ of the power method satisfy $\sin \angle(x_k, v_1) \le C \lvert \lambda_2 / \lambda_1 \rvert^{k}$ for a constant $C$ that depends on $A$ and $x_0$. If $A$ is real symmetric, then
 $$ \tan \angle(x_k, v_1) \le \Bigl\lvert \frac{\lambda_2}{\lambda_1} \Bigr\rvert^{k} \tan \angle(x_0, v_1) . $$ {#eq:evc-power-tan}
 :::

@@ -8,7 +8,7 @@ Solve $H_8 x = b$, where $H_8$ is the Hilbert matrix of order 8 with entries $1/
 
 We use the [[backward-error|backward error]] of Chapter 1 in the componentwise form of @thm:dls-triangular-backward. Write $\lvert M \rvert$ for the matrix of the absolute values of the entries of $M$, and read inequalities between matrices entry by entry.
 
-::: theorem thm:dls-wilkinson (Backward error of Gaussian elimination)
+::: theorem thm:dls-wilkinson (Backward error of Gaussian elimination) {lean="none: the proof is long: an induction on the steps of elimination in the standard model of this library"}
 Let $A$ be an $n \times n$ matrix with $3nu < 1$, and suppose that elimination in floating point with the row exchanges $P$ runs to the end with computed factors $\hat{L}$ and $\hat{U}$. Then
 $$ \hat{L} \hat{U} = PA + \Delta A_1 , \qquad \lvert \Delta A_1 \rvert \le \gamma_n \lvert \hat{L} \rvert \lvert \hat{U} \rvert . $$
 If $\hat{x}$ is computed from $\hat{L}$ and $\hat{U}$ by forward and back substitution, then
@@ -29,7 +29,7 @@ since cross-multiplying gives $3t - 11t^{2} + 6t^{3} \le 3t - 6t^{2} + 3t^{3}$, 
 
 The bound is in terms of the computed factors, so it is a statement about the size of their entries. If $\lvert \hat{L} \rvert \lvert \hat{U} \rvert$ is of the size of $\lvert A \rvert$, elimination is backward stable in the strongest sense. If the entries grew, the bound grows with them. This is the growth factor of @sec:dls-pivoting.
 
-::: corollary cor:dls-normwise (Normwise backward error)
+::: corollary cor:dls-normwise (Normwise backward error) {lean="none: the proof needs the backward error of Gaussian elimination, which this library has not stated yet"}
 Under partial pivoting the solution of @thm:dls-wilkinson satisfies $(A + \Delta A) \hat{x} = b$ with
 $$ \lVert \Delta A \rVert_\infty \le \gamma_{3n} \, n^{2} \rho_n \lVert A \rVert_\infty , $$
 where $\rho_n$ is the growth factor of the computed elimination.

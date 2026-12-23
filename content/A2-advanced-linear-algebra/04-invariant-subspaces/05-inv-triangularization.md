@@ -4,7 +4,7 @@ title: Triangularization
 
 Not every operator has a basis of eigenvectors. But over the complex numbers, every operator has an upper triangular matrix, and the eigenvalues appear on its diagonal. An upper triangular matrix comes from a chain of invariant subspaces, one of each dimension.
 
-::: definition def:inv-flag (Flag)
+::: definition def:inv-flag (Flag) {lean="none: Mathlib has flags only as maximal chains of an order, without the condition that V_j has dimension j"}
 Let $\dim V = n$. A **flag** in $V$ is a chain of subspaces $\{0\} = V_0 \subset V_1 \subset \dots \subset V_n = V$ with $\dim V_j = j$ for each $j$.
 :::
 
@@ -14,7 +14,7 @@ A basis $v_1, \dots, v_n$ gives the flag $V_j = \operatorname{span}(v_1, \dots, 
 A flag in $\mathbb{R}^3$: the point $0$, the line $V_1$ through $v_1$, the plane $V_2$ through $v_1$ and $v_2$, and the space $V_3 = \mathbb{R}^3$. When each $V_j$ is invariant under $T$, the matrix of $T$ in the basis $v_1, v_2, v_3$ is upper triangular.
 :::
 
-::: proposition prop:inv-triangular-flag (Triangular matrices and flags)
+::: proposition prop:inv-triangular-flag (Triangular matrices and flags) {lean="none: the statement uses flags with the condition that V_j has dimension j, which Mathlib does not have"}
 Let $\mathcal{B} = (v_1, \dots, v_n)$ be a basis of $V$. The matrix $[T]_{\mathcal{B}}$ is upper triangular exactly when each subspace $V_j = \operatorname{span}(v_1, \dots, v_j)$ is invariant under $T$.
 :::
 
@@ -22,13 +22,13 @@ Let $\mathcal{B} = (v_1, \dots, v_n)$ be a basis of $V$. The matrix $[T]_{\mathc
 Column $j$ of $[T]_{\mathcal{B}}$ has zeros below the diagonal exactly when $Tv_j$ is in $V_j$. If each $V_j$ is invariant, then $Tv_j$ is in $V_j$. If each $Tv_i$ is in $V_i$, then for $i \leq j$ it is in $V_i \subseteq V_j$, so $V_j$ is invariant.
 :::
 
-::: definition def:inv-triangularizable (Triangularizable)
+::: definition def:inv-triangularizable (Triangularizable) {lean="none: Mathlib has no triangularizable operators in the sense of a basis with an upper triangular matrix"}
 An operator $T$ on a finite-dimensional space is **triangularizable** when some basis gives it an upper triangular matrix. A square matrix is triangularizable when it is similar to an upper triangular matrix.
 :::
 
 A polynomial splits over $F$ when it is a product of factors $x - \lambda$ with all $\lambda$ in $F$. A field is algebraically closed when each polynomial of degree at least $1$ over it has a root in it. Over such a field each polynomial splits: take off one factor $x - \lambda$ for a root $\lambda$, and repeat. The field $\mathbb{C}$ is algebraically closed by the fundamental theorem of algebra. The field $\mathbb{R}$ is not, because $x^2 + 1$ has no real root.
 
-::: theorem thm:inv-triangularization (Triangularization)
+::: theorem thm:inv-triangularization (Triangularization) {lean="none: Mathlib has the generalized eigenspaces that span V when the characteristic polynomial splits, but not a basis with an upper triangular matrix"}
 Let $T$ be an operator on a vector space $V$ over $F$ with $1 \leq \dim V < \infty$. Then $T$ is triangularizable exactly when its characteristic polynomial splits over $F$. The diagonal of a triangular matrix of $T$ holds the eigenvalues of $T$, each one as often as its algebraic multiplicity. Over $\mathbb{C}$, or any algebraically closed field, every operator is triangularizable.
 :::
 
@@ -95,7 +95,7 @@ The tests run the algorithm on random real and complex matrices of sizes $2$ to 
 
 Over $\mathbb{R}$, the theorem says that a real matrix is triangularizable over $\mathbb{R}$ exactly when all its eigenvalues are real. A rotation of the plane is not. But each real operator still has a small invariant subspace.
 
-::: proposition prop:inv-real-invariant (Real operators)
+::: proposition prop:inv-real-invariant (Real operators) {lean="none: the proof needs a complex eigenvalue of the complexification of T and its real and imaginary parts, and it is long"}
 Each operator $T$ on a real vector space $V$ with $1 \leq \dim V < \infty$ has an invariant subspace of dimension $1$ or $2$.
 :::
 

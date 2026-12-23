@@ -17,7 +17,7 @@ Example: the matrix of @eq:itp-spline-system is tridiagonal. The matrix of the s
 
 Non-example: a matrix with a full last row and last column and a diagonal elsewhere (an arrow pointing down and right) has bandwidth $n - 1$, although it has only $3n - 2$ nonzero entries. Bandwidth depends on the order of the unknowns.
 
-::: proposition prop:dls-band-lu (LU of a band matrix)
+::: proposition prop:dls-band-lu (LU of a band matrix) {lean="none: the proof is long: an induction on the steps of elimination that follows the zero entries"}
 Let $A$ have lower bandwidth $p$ and upper bandwidth $q$.
 
 1. If elimination without pivoting runs to the end, then $L$ has lower bandwidth $p$, $U$ has upper bandwidth $q$, and the factorization costs at most $n(2pq + p)$ flops.
@@ -62,7 +62,7 @@ for j := 0; j < n; j++ {
 
 No pivoting is needed because the entries cannot grow. Row $i$ of $L L^{\mathsf T} = A$ gives $\sum_{k \le i} l_{ik}^{2} = a_{ii}$, so $\lvert l_{ik} \rvert \le \sqrt{a_{ii}}$ for every $k$. The rounding errors are bounded in the same way.
 
-::: theorem thm:dls-cholesky-stable (Backward error of Cholesky)
+::: theorem thm:dls-cholesky-stable (Backward error of Cholesky) {lean="none: the proof is long: an induction on the columns in the standard model of this library"}
 Let $A$ be symmetric positive definite of order $n$ with $(n + 1) u < 1$, and suppose that the Cholesky factorization in floating point runs to the end with computed factor $\hat{L}$. Then $\hat{L} \hat{L}^{\mathsf T} = A + \Delta A$ with
 $$ \lvert \Delta a_{ij} \rvert \le \frac{\gamma_{n + 1}}{1 - \gamma_{n + 1}} \sqrt{a_{ii} a_{jj}} \quad \text{for all } i, j . $$
 :::

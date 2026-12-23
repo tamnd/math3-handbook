@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất và sự đồng dạng
 source: content/A2-advanced-linear-algebra/06-jordan-form/05-jor-uniqueness.md
-source_hash: "8787ebb1"
+source_hash: "c18ba1ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Với $N_1$ và $N_2$ ở phần mở đầu chương, hạng của các lũy th
 
 Vì các ma trận đồng dạng có cùng các hạng, chúng có cùng dạng Jordan. Điều ngược lại cũng đúng, vì một ma trận đồng dạng với mỗi dạng Jordan của nó. Điều này trả lời câu hỏi về sự đồng dạng ở phần mở đầu.
 
-::: theorem thm:jor-similarity (Phép kiểm tra đồng dạng)
+::: theorem thm:jor-similarity (Phép kiểm tra đồng dạng) {lean="none: chứng minh cần dạng Jordan của cả hai ma trận và một cầu nối từ hạng của ma trận sang hạng của toán tử, và nó dài"}
 Cho $A$ và $B$ là các ma trận cỡ $n \times n$ trên $F$ có đa thức đặc trưng tách thành các nhân tử bậc nhất trên $F$. Các điều sau tương đương.
 
 1. $A$ và $B$ đồng dạng.
@@ -74,7 +74,7 @@ $$ A \sim J_3(1) \oplus J_1(1) \oplus J_1(1) \oplus J_2(-3), \qquad m_A = (x - 1
 
 Với các ma trận lũy linh, định lý đếm các lớp đồng dạng. Một ma trận lũy linh cỡ $n \times n$ có một trị riêng duy nhất là $0$, và các khối của nó có cỡ $k_1 \geq k_2 \geq \dots$ với tổng bằng $n$: một [phân hoạch]{.idx} của $n$. Mỗi phân hoạch đều xuất hiện, làm các cỡ khối của một ma trận Jordan, và các phân hoạch khác nhau cho các ma trận không đồng dạng.
 
-::: corollary cor:jor-nilpotent-classes (Các lớp lũy linh và các phân hoạch)
+::: corollary cor:jor-nilpotent-classes (Các lớp lũy linh và các phân hoạch) {lean="none: Mathlib có các phân hoạch của n, nhưng không có liên hệ của chúng với các lớp đồng dạng của ma trận lũy linh"}
 Các lớp đồng dạng của các ma trận lũy linh cỡ $n \times n$ trên một trường $F$ tương ứng một một với các phân hoạch của $n$. Số lớp là $p(n)$, số phân hoạch của $n$, và nó không phụ thuộc vào $F$.
 :::
 

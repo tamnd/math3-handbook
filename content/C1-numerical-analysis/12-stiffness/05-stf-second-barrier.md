@@ -4,7 +4,7 @@ title: The second Dahlquist barrier
 
 The trapezoidal method is an A-stable linear multistep method of order 2, and BDF2 is another. @fig:stf-bdf-regions suggests that BDF methods of higher order lose A-stability, and @fig:stf-adams-regions shows the same for the Adams methods. Dahlquist proved in 1963 that this is no accident [@dahlquist1963]. The result is the **second Dahlquist barrier**.
 
-::: theorem thm:stf-second-barrier (Second Dahlquist barrier)
+::: theorem thm:stf-second-barrier (Second Dahlquist barrier) {lean="none: the proof needs the order star argument or a map of the left half plane by a rational function, and it is long"}
 Let a consistent linear multistep method be A-stable, and let $\rho$ and $\sigma$ have no common root. Then its order is at most 2. If its order is 2, its error constant $C = C_3/\sigma(1)$ satisfies
 $$ C \le -\frac{1}{12} . $$ {#eq:stf-barrier-constant}
 The trapezoidal method has order 2 and $C = -\frac{1}{12}$.

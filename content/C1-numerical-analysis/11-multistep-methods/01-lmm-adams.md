@@ -62,7 +62,7 @@ The equation for $y_{n + k}$ has the form $z = g + h \beta_k f(t_{n + k}, z)$ wi
 
 The error of one step comes from the error of the interpolant. Suppose that the values $y_n, \dots, y_{n + k - 1}$ are exact, $y_{n + j} = y(t_{n + j})$. Then the values of $f$ are the values of $y'$, and the error of the new value is the integral of the interpolation error of $y'$.
 
-::: proposition prop:lmm-adams-coefficients (The error of the Adams methods)
+::: proposition prop:lmm-adams-coefficients (The error of the Adams methods) {lean="none: the proof needs the error of polynomial interpolation, which this library has not stated yet"}
 Let $y$ be a scalar solution, and let the values $y_n, \dots, y_{n + k - 1}$ be exact. If $y \in C^{k + 1}$, the Adams-Bashforth method @eq:lmm-ab gives
 $$ y(t_{n + k}) - y_{n + k} = \gamma_k h^{k + 1} y^{(k + 1)}(\xi) , \qquad \gamma_k = \frac{1}{k!} \int_{k - 1}^{k} s (s - 1) \cdots (s - k + 1) \, ds , $$
 for some $\xi \in (t_n, t_{n + k})$. If $y \in C^{k + 2}$ and $y_{n + k}$ solves @eq:lmm-am, then $y(t_{n + k}) - y_{n + k} - h \beta_k (f(t_{n + k}, y(t_{n + k})) - f_{n + k}) = \gamma_{k + 1}^{*} h^{k + 2} y^{(k + 2)}(\xi)$ with $\gamma_{k + 1}^{*} = \frac{1}{(k + 1)!} \int_{k - 1}^{k} s (s - 1) \cdots (s - k) \, ds$. In particular the Adams-Bashforth method is exact when $y$ is a polynomial of degree at most $k$, and the Adams-Moulton method when $y$ has degree at most $k + 1$.

@@ -1,7 +1,7 @@
 ---
 title: Số chiều
 source: content/A2-advanced-linear-algebra/01-vector-spaces/05-fld-dimension.md
-source_hash: "08ae7e6a"
+source_hash: "755fafa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Các số $a + b\sqrt{2}$ trong $[0, 1]$ với $a$ và $b$ nguyên và $|b| \le 
 
 Trên một trường $\mathbb{F}_q$ có $q$ phần tử, không gian $\mathbb{F}_q^n$ là hữu hạn, với $q^n$ vectơ, và ta có thể đếm các không gian con của nó. Các đường thẳng của mặt phẳng trên $\mathbb{F}_3$ là trường hợp đầu tiên: $\mathbb{F}_3^2$ có 4 không gian con có số chiều 1.
 
-::: proposition prop:fld-count-subspaces (Số không gian con)
+::: proposition prop:fld-count-subspaces (Số không gian con) {lean="none: Mathlib không có phép đếm các không gian con có số chiều cho trước của một không gian vectơ hữu hạn, tức hệ số nhị thức Gauss"}
 Gọi $q$ là số phần tử của một trường hữu hạn $F$. Số không gian con có số chiều $k$ trong $F^n$ là
 $$ \binom{n}{k}_{q} = \frac{(q^n - 1)(q^n - q) \cdots (q^n - q^{k - 1})}{(q^k - 1)(q^k - q) \cdots (q^k - q^{k - 1})} . $$ {#eq:fld-gaussian-binomial}
 :::

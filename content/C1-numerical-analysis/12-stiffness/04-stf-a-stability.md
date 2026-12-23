@@ -45,7 +45,7 @@ For an explicit multistep method, $\beta_k = 0$ and $\alpha_k = 1$, so $\rho - z
 
 To check A-stability of a rational $R$ we need not test every point of the half plane. The boundary is enough.
 
-::: proposition prop:stf-maximum-principle (Test on the imaginary axis)
+::: proposition prop:stf-maximum-principle (Test on the imaginary axis) {lean="none: the proof needs the maximum modulus principle for a rational function on the left half plane, and it is long"}
 A Runge-Kutta method with the stability function $R$ is A-stable if and only if $R$ has no pole in $\mathbb{C}^{-}$ and $\lvert R(i y) \rvert \le 1$ for all real $y$.
 :::
 

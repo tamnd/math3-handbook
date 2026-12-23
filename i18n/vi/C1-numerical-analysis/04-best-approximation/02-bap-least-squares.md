@@ -1,7 +1,7 @@
 ---
 title: Bình phương tối thiểu và đa thức trực giao
 source: content/C1-numerical-analysis/04-best-approximation/02-bap-least-squares.md
-source_hash: "0066af3e"
+source_hash: "1f98e44c"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Không cần giải ma trận nào, và việc tăng bậc thêm một số hạ
 
 Gram-Schmidt tốn $O(n^2)$ tích trong và có thể mất tính trực giao trong số học dấu phẩy động. Có một con đường ngắn hơn nhiều.
 
-::: theorem thm:bap-three-term (Hệ thức truy hồi ba số hạng)
+::: theorem thm:bap-three-term (Hệ thức truy hồi ba số hạng) {lean="none: Mathlib không có đa thức trực giao cho một hàm trọng tổng quát"}
 Các đa thức trực giao monic với một hàm trọng $w$ thỏa mãn $p_0 = 1$, $p_1 = x - \alpha_0$ và **hệ thức truy hồi ba số hạng**
 $$ p_{k + 1}(x) = (x - \alpha_k) \, p_k(x) - \beta_k \, p_{k - 1}(x) \qquad (k \ge 1) , $$ {#eq:bap-three-term}
 với
@@ -86,7 +86,7 @@ Với $e^{x}$ trên $[-1, 1]$, @eq:bap-ls-orth cùng $\langle e^{x}, 1 \rangle =
 
 Các không điểm của $P_k$ trong @fig:bap-legendre là thực, đơn và nằm bên trong khoảng. Điều này đúng với mọi hàm trọng, và Chương 6 dùng các không điểm này làm các nút của cầu phương Gauss.
 
-::: proposition prop:bap-zeros-real (Không điểm của đa thức trực giao)
+::: proposition prop:bap-zeros-real (Không điểm của đa thức trực giao) {lean="none: Mathlib không có đa thức trực giao cho một hàm trọng tổng quát"}
 Với $k \ge 1$, đa thức trực giao $p_k$ với một hàm trọng $w$ trên $(a, b)$ có $k$ không điểm thực phân biệt, tất cả nằm trong $(a, b)$.
 :::
 

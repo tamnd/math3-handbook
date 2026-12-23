@@ -34,7 +34,7 @@ Regula falsi on $x^3 - 2x - 5$ from $[2, 3]$. The function is convex, so every c
 
 The fixed end makes regula falsi linear, as the next proposition shows.
 
-::: proposition prop:nle-regula-falsi-linear (Regula falsi is linear)
+::: proposition prop:nle-regula-falsi-linear (Regula falsi is linear) {lean="none: the proof needs the mean value theorem at each step and a limit of the error ratios, and it is long"}
 Let $f$ be twice continuously differentiable on $[a, b]$ with $f'' > 0$ and $f(a) < 0 < f(b)$. Then $f$ has exactly one root $p$ in $(a, b)$. Regula falsi from $[a, b]$ keeps the end $b$, its points increase to $p$, and their errors $e_n = x_n - p$ satisfy
 $$ \frac{e_{n + 1}}{e_n} \to 1 - \frac{f'(p) (b - p)}{f(b)} \in (0, 1) . $$ {#eq:nle-falsi-rate}
 :::
