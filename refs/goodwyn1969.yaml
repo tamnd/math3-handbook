@@ -1,0 +1,12 @@
+key: goodwyn1969
+type: article
+authors: [L. Wayne Goodwyn]
+title: Topological entropy bounds measure-theoretic entropy
+journal: Proceedings of the American Mathematical Society
+volume: 23
+number: 3
+year: 1969
+pages: 679-688
+doi: 10.1090/s0002-9939-1969-0247030-3
+open: true
+note: Proves that no invariant measure of a continuous map of a compact space has more entropy than the topological entropy.
