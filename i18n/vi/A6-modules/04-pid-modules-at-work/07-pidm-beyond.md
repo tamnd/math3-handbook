@@ -1,7 +1,7 @@
 ---
 title: Vượt ra ngoài miền iđêan chính
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "fe76153a"
+source_hash: "5e4a7674"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cho $R = k[x, y]$ và $\mathfrak{m} = (x, y)$.
 3. Theo phần 2, một tổng trực tiếp các môđun cyclic bằng $\mathfrak{m}$ chỉ có một hạng tử khác không, nên $\mathfrak{m}$ sẽ là cyclic, $\mathfrak{m} = Rc$. Phần 1 đã chỉ ra rằng điều này không xảy ra.
 :::
 
-Chứng minh chỉ dùng việc $R$ là một miền nguyên và iđêan không phải là iđêan chính. Vậy mọi iđêan không chính của một miền nguyên đều không phân tích được và không tự do. Iđêan $I = (2, 1 + \sqrt{-5})$ của $\mathbb{Z}[\sqrt{-5}]$ là một ví dụ, và @thm:proj-ideal-not-free đã chỉ ra rằng nó xạ ảnh. Iđêan $\mathfrak{m}$ thậm chí không xạ ảnh (@exr:proj-not-projective-m).
+Chứng minh chỉ dùng việc $R$ là một miền nguyên và iđêan không phải là iđêan chính. Vậy mọi iđêan không chính của một miền nguyên đều không phân tích được và không tự do. Iđêan $I = (2, 1 + \sqrt{-5})$ của $\mathbb{Z}[\sqrt{-5}]$ là một ví dụ, và @thm:proj-ideal-not-free đã chỉ ra rằng nó xạ ảnh. Iđêan $\mathfrak{m}$ thậm chí không xạ ảnh (@exr:proj-not-projective-m). @fig:pidm-xy cho thấy vì sao hai phần tử sinh $x$ và $y$ của $\mathfrak{m}$ không lập thành một cơ sở.
 
 ::: figure fig:pidm-xy {fig=a6-pidm-xy width=0.8}
 Các đơn thức $x^iy^j$ với $i, j \leq 4$, vẽ thành các điểm. Iđêan $(x, y)$ chứa tất cả chúng trừ $1$. Các bội của $x$ lấp đầy các cột $i \geq 1$, các bội của $y$ lấp đầy các hàng $j \geq 1$, và hai vùng chồng lên nhau ở các bội của $xy$. Phần chồng lên nhau này chính là quan hệ $y \cdot x - x \cdot y = 0$, và nó là lý do hai phần tử sinh không lập thành một cơ sở.

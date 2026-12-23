@@ -1,7 +1,7 @@
 ---
 title: "Phép co giãn đa chiều cổ điển"
 source: content/C5-data-analysis/03-pca/06-eym-mds.md
-source_hash: "5adbe296"
+source_hash: "fcfde2fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $$ Y_k = Q_k \Lambda_k^{1/2} \in \mathbb{R}^{n \times k} . $$ {#eq:eym-mds}
 
 Phương pháp này cũng được gọi là co giãn cổ điển hay MDS cổ điển. Tính tối ưu của nó là một trường hợp của @thm:eym-mirsky-approximation cho ma trận $B$.
 
-::: theorem thm:eym-mds-optimal (Co giãn cổ điển là tối ưu)
+::: theorem thm:eym-mds-optimal (Co giãn cổ điển là tối ưu) {lean="none: Mathlib has no Eckart-Young theorem for the best approximation of low rank in the Frobenius norm, on which classical scaling rests"}
 Trong bối cảnh của @def:eym-classical-mds, trong mọi ma trận đối xứng nửa xác định dương $n \times n$ $G$ có hạng không vượt quá $k$, ma trận $G = Y_k Y_k^{\mathsf T}$ làm cho $\lVert B - G \rVert_F$ nhỏ nhất, và
 $$ \min_G \lVert B - G \rVert_F^2 = \sum_{j > k} \lambda_j^2 . $$ {#eq:eym-mds-optimal}
 Nếu $D$ chứa bình phương khoảng cách giữa các hàng của một ma trận dữ liệu $X$, thì $B = X_c X_c^{\mathsf T}$, và $Y_k$ cho các điểm thành phần chính $U_k \Sigma_k = X_c V_k$. Nếu $\sigma_1 > \dots > \sigma_k > \sigma_{k+1}$, hai thứ này trùng nhau sai khác dấu của các cột.

@@ -1,7 +1,7 @@
 ---
 title: Định lý portmanteau
 source: content/P3-probability-theory/05-weak-convergence/02-wconv-portmanteau.md
-source_hash: "65b4fba9"
+source_hash: "c8f5dea8"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,8 @@ Lấy tập đóng $F = [0, 1]$ và tập mở $G = (0, 1)$. Cả hai đều nh�
 $$ \lim_{s \to 0} \mu_s(F) = \tfrac12 < 1 = \delta_0(F) , \qquad \lim_{s \to 0} \mu_s(G) = \tfrac12 > 0 = \delta_0(G) . $$
 :::
 
+@fig:wconv-portmanteau vẽ các hàm mật độ của $\mu_s$ cùng với hai tập $F$ và $G$.
+
 ::: figure fig:wconv-portmanteau {fig=p3-wconv-portmanteau width=1.0 panels=2}
 Các mật độ của $N(0, s^2)$ với $s = 0.5$, $0.2$ và $0.08$, bị cắt ở độ cao $2$. Giới hạn $\delta_0$ nằm tại $0$. (a) Tập đóng $F = [0, 1]$, với các đầu mút tô đặc, chứa $0$: khối lượng của nó nhảy lên trong giới hạn. (b) Tập mở $G = (0, 1)$, với các đầu mút rỗng, không chứa $0$: khối lượng của nó tụt xuống trong giới hạn.
 :::
@@ -24,6 +26,8 @@ Các mật độ của $N(0, s^2)$ với $s = 0.5$, $0.2$ và $0.08$, bị cắt
 ::: example ex:wconv-point-masses (Các khối lượng điểm di chuyển)
 Cho $x_n \to x$ trong một không gian mêtric. Khi đó $\delta_{x_n} \Rightarrow \delta_x$, vì $\int f \, d\delta_{x_n} = f(x_n) \to f(x)$ với mỗi hàm liên tục bị chặn $f$. Lấy $x_n = 1/n$ và $x = 0$ trên đường thẳng, và tập $A = (0, 1]$. Khi đó $\delta_{1/n}(A) = 1$ với mỗi $n$, nhưng $\delta_0(A) = 0$. Biên của $A$ là $\{0, 1\}$, và giới hạn đặt toàn bộ khối lượng của nó lên biên này.
 :::
+
+@fig:wconv-boundary vẽ các khối lượng điểm, tập $A$ và các giá trị $\delta_{1/n}(A)$.
 
 ::: figure fig:wconv-boundary {fig=p3-wconv-boundary width=1.0 panels=2}
 (a) Các nguyên tử $1/n$ của các phân phối $\delta_{1/n}$, tập $A = (0, 1]$, mở tại $0$, và nguyên tử của giới hạn $\delta_0$ tại điểm biên $0$. (b) Các giá trị $\delta_{1/n}(A) = 1$ (tô đặc), không hội tụ đến $\delta_0(A) = 0$ (nét đứt), và các giá trị $f(1/n)$ của hàm liên tục $f(x) = \max(0, 1 - 2x)$ (rỗng), hội tụ đến $f(0) = 1$.

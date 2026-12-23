@@ -42,7 +42,7 @@ Trong phần 2 độ đo $\rho \, dm$ có thể vô hạn. Nếu $\int \rho \, d
 Cách thứ hai giải thích công thức. [[tent-map|Ánh xạ lều]] $x \mapsto 1 - \lvert 1 - 2x \rvert$ bảo toàn $m$, vì nghịch ảnh của mỗi khoảng gồm hai khoảng có độ dài bằng một nửa. Theo @prop:orb-tent-logistic hàm $\psi(x) = \sin^2(\pi x / 2)$ thỏa mãn $\psi \circ \text{lều} = T \circ \psi$. Vậy $T$ bảo toàn $\psi_* m$. Mật độ của $\psi_* m$ là đạo hàm của $\psi^{-1}(t) = \frac{2}{\pi} \arcsin \sqrt t$, và đạo hàm này là $\rho(t)$. Xem thêm @prop:erg-logistic-density.
 :::
 
-::: example ex:mps-gauss (Ánh xạ Gauss)
+::: example ex:mps-gauss (Phép biến đổi Gauss)
 Đặt $Gx = \frac1x - \lfloor \frac1x \rfloor$ trên $(0, 1)$, với $Gx = 0$ được thay bởi một giá trị khác bất kỳ. Nhánh trên $(\frac{1}{n+1}, \frac1n)$ cho nghịch ảnh $x = \frac{1}{n + y}$ của $y$ với $n = 1, 2, \dots$, và $\lvert G'(x) \rvert = x^{-2} = (n + y)^2$. Lấy $\rho(x) = \frac{1}{\ln 2} \cdot \frac{1}{1 + x}$. Khi đó
 $$ \mathcal{L} \rho(y) = \frac{1}{\ln 2} \sum_{n \ge 1} \frac{1}{(n + y)^2} \cdot \frac{n + y}{n + y + 1} = \frac{1}{\ln 2} \sum_{n \ge 1} \left( \frac{1}{n + y} - \frac{1}{n + y + 1} \right) = \frac{1}{\ln 2} \cdot \frac{1}{1 + y} . $$
 Vậy $\rho$ bất biến, và $\int_0^1 \rho \, dm = 1$. Chương 6 dùng mật độ này để đếm các chữ số của liên phân số.
@@ -54,10 +54,10 @@ $$ a = \frac{5 + 3 \sqrt 5}{10} = 1.1708\ldots , \qquad b = \frac{5 + \sqrt 5}{1
 Khoảng thứ nhất có độ đo $\frac{a}{\varphi} = b = 0.7236\ldots$. Độ dài của nó chỉ là $\frac1\varphi = 0.6180\ldots$.
 :::
 
-@fig:mps-densities cho thấy rằng biểu đồ tần suất của một quỹ đạo đi theo mật độ bất biến. Với một hệ ergodic, Chương 3 chứng minh điều này cho hầu mọi quỹ đạo. Chương đó áp dụng điều này cho ánh xạ logistic, và Chương 6 cho thấy ánh xạ Gauss là ergodic. Ánh xạ vàng là ergodic theo một định lý của Rényi [@renyi1957], mà ta không chứng minh ở đây. Ánh xạ Boole $Tx = x - \frac1x$ trên đường thẳng bảo toàn độ đo Lebesgue $m$, vì $\mathcal{L} 1 = 1$ (@exr:mps-boole).
+@fig:mps-densities cho thấy rằng biểu đồ tần suất của một quỹ đạo đi theo mật độ bất biến. Với một hệ ergodic, Chương 3 chứng minh điều này cho hầu mọi quỹ đạo. Chương đó áp dụng điều này cho ánh xạ logistic, và Chương 6 cho thấy phép biến đổi Gauss là ergodic. Ánh xạ vàng là ergodic theo một định lý của Rényi [@renyi1957], mà ta không chứng minh ở đây. Ánh xạ Boole $Tx = x - \frac1x$ trên đường thẳng bảo toàn độ đo Lebesgue $m$, vì $\mathcal{L} 1 = 1$ (@exr:mps-boole).
 
 ::: figure fig:mps-densities {fig=n16-mps-densities width=1.0}
-Ba mật độ bất biến (các đường cong) và biểu đồ tần suất của một quỹ đạo gồm $2 \cdot 10^5$ điểm cho mỗi ánh xạ. Trái: ánh xạ logistic. Giữa: ánh xạ Gauss. Phải: ánh xạ vàng.
+Ba mật độ bất biến (các đường cong) và biểu đồ tần suất của một quỹ đạo gồm $2 \cdot 10^5$ điểm cho mỗi ánh xạ. Trái: ánh xạ logistic. Giữa: phép biến đổi Gauss. Phải: ánh xạ vàng.
 :::
 
 ::: check chk:mps-density

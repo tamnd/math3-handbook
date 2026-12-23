@@ -1,7 +1,7 @@
 ---
 title: Tính chặt và định lý Prokhorov
 source: content/P3-probability-theory/05-weak-convergence/05-wconv-prokhorov.md
-source_hash: "64ab8304"
+source_hash: "042b85a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,8 @@ Cho $\Pi$ là họ các phân phối chuẩn $N(m, s^2)$ với $|m| \le 1$ và $
 
 Các phân phối $N(n, 1)$, $n \ge 0$, lập thành một họ không chặt. Với mỗi $a$, phân phối $N(n, 1)$ với $n > a + 2$ gán cho $[-a, a]$ khối lượng nhỏ hơn $\Phi(-2) = 0.0228$.
 :::
+
+@fig:wconv-tight cho thấy một số phân phối của họ chặt và một số phân phối của họ không chặt.
 
 ::: figure fig:wconv-tight {fig=p3-wconv-tight width=1.0 panels=2}
 (a) Hàm mật độ của chín phân phối chuẩn $N(m, s^2)$ với $\lvert m \rvert \le 1$ và $s \le 1.5$, và khoảng $K = [-3.94, 3.94]$ (tô bóng), chứa ít nhất $0.95$ khối lượng của mỗi phân phối. (b) Hàm mật độ của $N(n, 1)$ với $n = 0, \ldots, 4$: không có khoảng cố định nào chứa phần lớn khối lượng của tất cả các phân phối này.

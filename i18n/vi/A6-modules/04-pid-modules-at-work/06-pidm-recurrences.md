@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi và phương trình vi phân
 source: content/A6-modules/04-pid-modules-at-work/06-pidm-recurrences.md
-source_hash: "9c0192de"
+source_hash: "333e5ce2"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,8 @@ nhờ tổng $\sum_{l < n} \binom{l}{j} = \binom{n}{j + 1}$. Vậy $b_n = p(n)$ 
 ::: example ex:pidm-recurrence (Một nghiệm kép)
 Hệ thức truy hồi $a_{n+2} = 4a_{n+1} - 4a_n$ của @ex:eig-repeated-root có $f = x^2 - 4x + 4 = (x - 2)^2$. Theo định lý, các nghiệm của nó là $a_n = (c_0 + c_1n)2^n$. Điều kiện ban đầu $a_0 = 1$, $a_1 = 4$ cho $c_0 = 1$ và $2(1 + c_1) = 4$, nên $a_n = (1 + n)2^n$: $1, 4, 12, 32, 80, \dots$ Điều kiện ban đầu $a_0 = 0$, $a_1 = 2$ cho $a_n = n2^n$, gấp đôi nghiệm $n2^{n-1}$ tìm được ở đó.
 :::
+
+@fig:pidm-recurrence vẽ cả hai nghiệm sau khi chia cho $2^n$.
 
 ::: figure fig:pidm-recurrence {fig=a6-pidm-recurrence width=0.9}
 Các số hạng của $a_{n+2} = 4a_{n+1} - 4a_n$ với $n = 0, \dots, 8$, chia cho $2^n$, ứng với các điều kiện ban đầu $(1, 4)$ và $(0, 2)$. Các thương $1 + n$ và $n$ nằm trên các đường thẳng: trong $a_n = p(n)2^n$, đa thức $p$ có bậc nhỏ hơn $2$, số mũ của nghiệm $2$.
