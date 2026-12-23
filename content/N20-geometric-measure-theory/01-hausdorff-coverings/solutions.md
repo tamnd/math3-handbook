@@ -228,6 +228,7 @@ So the limit $D'(x) = \lim_{r \to 0} \nu(Q(x, r)) / \mu(Q(x, r))$ exists for $\m
 
 ::: solution exr:hcov-lean
 ```lean
+import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup
 import Mathlib.MeasureTheory.Measure.Hausdorff
 
 open MeasureTheory Measure

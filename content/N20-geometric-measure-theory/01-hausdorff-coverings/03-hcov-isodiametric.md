@@ -53,7 +53,7 @@ Suppose that the maximum is $b - c$. The points $x + be$ and $y + ce$ belong to 
 
 ::: theorem thm:hcov-isodiametric (Isodiametric inequality)
 For every set $A \subset \mathbb{R}^n$,
-$$ |A| \le \omega_n \Big( \frac{\operatorname{diam} A}{2} \Big)^n , $$ {#eq:hcov-isodiametric}
+$$ |A| \le \omega_n \Big( \frac{\operatorname{diam} A}{2} \Big)^n , $$
 where $|A|$ is the outer Lebesgue measure and $\operatorname{diam} \varnothing = 0$.
 :::
 

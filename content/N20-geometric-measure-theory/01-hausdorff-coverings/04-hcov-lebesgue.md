@@ -39,7 +39,7 @@ $$ \mathcal{H}^n_\delta(A) = \mathcal{H}^n(A) = \mathcal{S}^n(A) = |A| . $$ {#eq
 *Null sets.* Let $|Z| = 0$. Then $Z$ lies in a Borel set of Lebesgue measure $0$, and $\mathcal{H}^n(Z) = 0$ by part 2 of @prop:haus-lebesgue-line. So $\mathcal{S}^n(Z) \le 2^n \mathcal{H}^n(Z) = 0$.
 
 *Upper bound.* We can assume $|A| < \infty$. Let $\varepsilon > 0$, and let $U \supset A$ be open with $|U| \le |A| + \varepsilon$. For $\delta > 0$ take the balls $\overline{B}_j$ with radii $r_j$ from @lem:hcov-fill, and let $Z$ be the rest of $U$. Then
-$$ \mathcal{S}^n_\delta(A) \le \mathcal{S}^n_\delta(Z) + \sum_j \omega_n r_j^n = \sum_j |\overline{B}_j| \le |U| \le |A| + \varepsilon . $$ {#eq:hcov-upper}
+$$ \mathcal{S}^n_\delta(A) \le \mathcal{S}^n_\delta(Z) + \sum_j \omega_n r_j^n = \sum_j |\overline{B}_j| \le |U| \le |A| + \varepsilon . $$
 Let $\delta \to 0$ and then $\varepsilon \to 0$ to get $\mathcal{S}^n(A) \le |A|$.
 :::
 

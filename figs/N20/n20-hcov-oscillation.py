@@ -34,7 +34,7 @@ for J in (2, 8):
     assert math.isclose(size(J, PI), 2)
 
 ALT = ("(a) Two waves between -1 and 1 over the interval from 0 to pi, one with a single period and one with four short "
-       "periods. (b) Two curves that rise to 2 along a dashed line, one with two wide steps and one with eight small "
+       "periods. Dashed vertical lines mark the middle and the end. (b) Two curves that rise to 2 along a dashed line, one with two wide steps and one with eight small "
        "steps, and two curves near the axis, one with a hump of height 1 and one with four humps of height one quarter.")
 TICKS = {"xticks": [PI / 2, PI], "xticklabels": [r"$\frac{\pi}{2}$", r"$\pi$"]}
 
@@ -43,7 +43,10 @@ TICKS = {"xticks": [PI / 2, PI], "xticklabels": [r"$\frac{\pi}{2}$", r"$\pi$"]}
 def draw(one, two):
     xs = np.linspace(0, PI, 321)
     colors = {2: "ink", 8: "accent"}
-    one.axes(0, PI, -1.1, 1.1, xlabel="", ylabel="", yticks=[-1, 1], zero="", over=0.12, **TICKS)
+    one.axes(0, PI, -1.1, 1.1, xlabel="", ylabel="", yticks=[-1, 1], xticks=[], zero="", over=0.12)
+    for x, name in ((PI / 2, r"\frac{\pi}{2}"), (PI, r"\pi")):
+        one.segment((x, -1.1), (x, 1.1), color="muted", width=0.5, dash="dashed")
+        one.label((x, -1.1), name, pos="below", gap=3)
     two.axes(0, PI, 0, 2, xlabel="x", ylabel="", yticks=[1, 2], over=0.12, **TICKS)
     for j, color in colors.items():
         one.path([(x, math.sin(j * x)) for x in xs], color=color, width=1.1)
@@ -51,7 +54,7 @@ def draw(one, two):
         two.path([(x, size(j, x)) for x in xs], color=color, width=1.1)
     two.segment((0, 0), (PI, 2), color="muted", width=0.8, dash="dashed")
     one.label((PI / 4, 1), "j = 2", pos="above", gap=3)
-    one.label((PI * 15 / 16, -1), "j = 8", pos="below", color="accent", gap=3)
+    one.label((PI * 13 / 16, 1), "j = 8", pos="above", color="accent", gap=3)
     two.label((1.2, size(2, 1.2)), r"\lvert \nu_2 \rvert", pos="above left")
     two.label((2.55, size(8, 2.55)), r"\lvert \nu_8 \rvert", pos="below right", color="accent", gap=4)
     two.label((2.1, nu(2, 2.1)), r"\nu_2", pos="above right")

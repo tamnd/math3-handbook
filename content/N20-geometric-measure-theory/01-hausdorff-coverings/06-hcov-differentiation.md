@@ -71,7 +71,7 @@ For $q \in \mathbb{Q}^N$ the measure $\nu_q = |f - q|^p \mu$ is a Radon measure 
 :::
 
 For $f = 1_E$ with a Borel set $E \subset \Omega$ we get
-$$ \lim_{r \to 0} \frac{\mu(E \cap \overline{B}(x, r))}{\mu(\overline{B}(x, r))} = 1_E(x) \qquad \text{for } \mu\text{-almost every } x \in \Omega . $$ {#eq:hcov-density-points}
+$$ \lim_{r \to 0} \frac{\mu(E \cap \overline{B}(x, r))}{\mu(\overline{B}(x, r))} = 1_E(x) \qquad \text{for } \mu\text{-almost every } x \in \Omega . $$
 
 ::: check chk:hcov-differentiation
 1. Let $\mu = \delta_0$ and let $\nu$ be Lebesgue measure on the line. Find $\operatorname{supp} \mu$, $D_\mu \nu$ and $S$.
