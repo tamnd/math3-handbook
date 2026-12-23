@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N13-harmonic-analysis/09-weights/solutions.md
-source_hash: "24bf89ad"
+source_hash: "9f3f0c01"
 translator: agent
 reviewed_by: ""
 ---
@@ -216,7 +216,7 @@ Tổng kép $\sum_{i,j} \frac{(w_i - w_j)^2}{w_i w_j}$ là $2 \big( \sum_i w_i \
 ```lean
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic
 
 theorem one_le_mean_mul_mean_inv {ι : Type*} {s : Finset ι} (hs : s.Nonempty)
