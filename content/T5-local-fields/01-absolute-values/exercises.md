@@ -102,3 +102,5 @@ example {X : Type*} [PseudoMetricSpace X] [IsUltrametricDist X] (x y z : X)
 
 - The tree of @fig:labs-tree is the same for $\mathbb{Q}_3$ and $\mathbb{F}_3((t))$. Which questions about the two fields can the tree answer, and which not?
 - The product formula makes $\infty$ a place like the primes. In which statements of this chapter does the place $\infty$ of $\mathbb{Q}$ still need its own proof?
+- Teach it: explain to a friend, with the tree of @fig:labs-tree, why every triangle in $\mathbb{Q}_3$ has two equal sides.
+- A small project: draw the tree of $\mathbb{Z}_5$ down to the radius $\frac1{25}$. Mark the paths of $\frac12$, $\frac13$ and $\frac23$, and read their distances from the picture.

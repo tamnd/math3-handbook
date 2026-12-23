@@ -9,7 +9,7 @@ $$ \lvert x - a_i \rvert_{p_i} \leq p_i^{-k_i} \quad \text{for all } i , \qquad 
 
 1. *Clear the denominators.* Let $d$ be the product of the powers of the $p_i$ in the denominators of the $a_i$. Then $da_i$ is integral at $p_i$. We look for $y = dx$ with $\lvert y - da_i \rvert_{p_i} \leq p_i^{-e_i}$, where $e_i = k_i + v_{p_i}(d)$.
 2. *Solve the congruences.* Let $M = \prod_i p_i^{e_i}$. The Chinese remainder theorem gives $n$ with $n \equiv da_i \pmod{p_i^{e_i}}$ for all $i$.
-3. *Choose a denominator.* Let $e = 1 + jM$ with $j \geq \frac{1}{2\varepsilon d}$. If $l \equiv n \pmod M$, then $y = \frac le$ satisfies all conditions at the primes, because $e \equiv 1 \pmod M$.
+3. *Choose a denominator.* Let $e = 1 + jM$ with an integer $j \geq \frac{1}{2\varepsilon d}$. If $l \equiv n \pmod M$, then $y = \frac le$ satisfies all conditions at the primes, because $e \equiv 1 \pmod M$.
 4. *Go near $a$.* These fractions have the distance $\frac Me < 2\varepsilon d$ from one to the next. The one nearest to $da$ is at most $\varepsilon d$ away, and $x = \frac yd$ is at most $\varepsilon$ away from $a$.
 
 ::: algorithm alg:labs-approximate (Approximation at several places of $\mathbb{Q}$)
@@ -56,7 +56,7 @@ func Approximate(conds []Cond, a, eps *big.Rat) *big.Rat {
 The function `order` returns the exponent of a prime in an integer, `inverse` an inverse modulo $q$, and `nearest` the nearest integer.
 
 ::: example ex:labs-approximate (A smaller denominator)
-For the conditions in @eq:labs-three-wishes we have $d = 1$, $M = 72$, $n = 65$ and $\varepsilon = \frac{1}{100}$. So $j = 50$ and $e = 1 + 50 \cdot 72 = 3601$. We need $l \equiv 65 \pmod{72}$ near $1800.5$, and $l = 65 + 24 \cdot 72 = 1793$. The answer is $\frac{1793}{3601} = 0.4979\dots$, and it is shorter than $\frac{2657}{5329}$.
+For the conditions in @eq:labs-three-wishes we have $d = 1$, $M = 72$, $n = 65$ and $\varepsilon = \frac{1}{100}$. So $j = 50$ and $e = 1 + 50 \cdot 72 = 3601$. We need $l \equiv 65 \pmod{72}$ near $1800.5$, and $l = 65 + 24 \cdot 72 = 1793$. The answer is $\frac{1793}{3601} = 0.4979\dots$, and its denominator is smaller than the $5329$ of @ex:labs-2657.
 :::
 
 The denominator is about $\frac{M}{2\varepsilon}$. So each digit of accuracy costs one digit in the answer.

@@ -20,7 +20,7 @@ At $r = \frac12$ the terms $2$ and $x$ are equally large, and at $r = 2$ the ter
 The Gauss norm of $2x^2 + x + 2$ over $\mathbb{Q}_2$. Horizontal: $\log_2 r$. Vertical: $\log_2$ of the size of each term, $-1$, $\log_2 r$ and $2\log_2 r - 1$. The norm is the thick upper edge, with corners at $r = \frac12$ and $r = 2$.
 :::
 
-The two corners have a meaning. Let $\xi$ be a zero of $g$ in $\mathbb{Q}_2$ or in a larger valued field. Three terms with the sum $0$ cannot have exactly one largest term. So $\lvert \xi \rvert$ is $\frac12$ or $2$. Both occur: the discriminant $-15$ is $1$ modulo $8$, so it is a square in $\mathbb{Q}_2$ (@prop:padl-squares). The two zeros have the product $1$ and the sum $-\frac12$ of size $2$, so their sizes are $2$ and $\frac12$. Chapter 3 turns this into a method, the Newton polygon.
+The two corners have a meaning. Let $\xi$ be a zero of $g$ in $\mathbb{Q}_2$ or in a larger valued field. Three terms with the sum $0$ cannot have exactly one largest term. So $\lvert \xi \rvert$ is $\frac12$ or $2$. Both occur: the discriminant $-15$ is $1$ modulo $8$, so it is a square in $\mathbb{Q}_2$ (@prop:padl-squares). The two zeros have the product $1$ and the sum $-\frac12$ of size $2$, so their sizes are $2$ and $\frac12$. Chapter 5 turns this into a method, the Newton polygon.
 
 ## The norm is multiplicative
 

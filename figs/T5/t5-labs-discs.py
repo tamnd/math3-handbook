@@ -46,6 +46,4 @@ def plot(c):
         c.point(centre(b, 3), color="ink", r=1.1)
     for a in range(9):
         x, y = centre(a, 2)
-        u, v = centre(a, 1)
-        d = math.dist((x, y), (u, v))
-        c.label((x + 0.0 * (x - u) / d, y), str(a), pos="center", size="scriptsize")
+        c.label((x, y), str(a), pos="center", size="scriptsize")

@@ -47,7 +47,7 @@ Let $K$ be a nonarchimedean valued field.
 4. Let $a, a' \in A$ and $b \in B$, and let $r$ be the radius of $A$. Since $a$ is a center of $A$ and $b \notin A$, we have $\lvert a - a' \rvert < \lvert a - b \rvert$ in both cases, for a closed and for an open disc. So $\lvert a' - b \rvert = \lvert (a' - a) + (a - b) \rvert = \lvert a - b \rvert$. In the same way we can move $b$ in $B$.
 :::
 
-The words "open" and "closed" in the names say which inequality we take. In the topology both kinds are open and closed, so a disc has no boundary. The gaps in @fig:labs-discs are real, by part 4.
+The words "open" and "closed" in the names say which inequality we take. In the topology both kinds are open and closed. The gaps in @fig:labs-discs are real, by part 4.
 
 ::: figure fig:labs-discs {fig=t5-labs-discs width=0.6}
 The discs in $\mathbb{Z}_3$ of radius $1$, $\frac13$, $\frac19$ and $\frac{1}{27}$. Each disc contains three discs of the next radius. The $27$ smallest ones are drawn as dots, and the numbers name the classes modulo $9$. Two discs are nested or disjoint.
@@ -71,7 +71,7 @@ In $\mathbb{Q}_3$ the discs $D(0, 1)$, $D(7, 1)$ and $D(0, 2)$ are the same set,
 
 We take the discs of $\mathbb{Z}_3$ with the radii $1, \frac13, \frac19, \dots$. The disc with radius $3^{-n}$ and center $a$ is the class $a + 3^n\mathbb{Z}_3$. It splits into the three classes of $a$, $a + 3^n$ and $a + 2 \cdot 3^n$ modulo $3^{n + 1}$. So below each node there are three nodes (@fig:labs-tree).
 
-A number $x \in \mathbb{Z}_3$ belongs to one disc of each radius. These discs form a path that goes down from the top, and $x$ is the only common point of all of them. The digits of $x$ say which of the three branches the path takes. So the points of $\mathbb{Z}_3$ are the infinite paths.
+A number $x \in \mathbb{Z}_3$ belongs to one disc of each radius. These discs form a path that goes down from the top, and $x$ is the only common point of all of them. The digits of $x$ say which of the three branches the path takes. So the points of $\mathbb{Z}_3$ are the infinite paths (@thm:padl-expansion).
 
 ::: figure fig:labs-tree {fig=t5-labs-tree width=0.95}
 The discs of $\mathbb{Z}_3$ down to radius $\frac{1}{27}$. The labels on the branches are digits, and at the last step only the digit of the thick path is written. The path belongs to $x = \frac14$, and it passes through the classes of $1$ modulo $3$, of $7$ modulo $9$ and of $7$ modulo $27$.
@@ -90,7 +90,7 @@ Take $1$, $4$, $10$ and $28$. The differences are $28 - 1 = 27$, then $10 - 1 = 
 
 For the whole field $\mathbb{Q}_3$ the tree also goes up. The disc $\mathbb{Z}_3$ is one of three discs in $\frac13\mathbb{Z}_3$, that one is one of three in $\frac19\mathbb{Z}_3$, and so on. Every node then has one neighbor above it and three below it.
 
-The field $\mathbb{F}_3((t))$ gives the same tree. Its discs are the sets $f + t^n\mathbb{F}_3[[t]]$, where $\mathbb{F}_3[[t]]$ is the ring of the power series, and a series $a_0 + a_1t + a_2t^2 + \cdots$ is the path with the digits $a_0, a_1, a_2, \dots$. So the tree cannot tell $\mathbb{Q}_3$ from $\mathbb{F}_3((t))$. The difference is in the addition. In $\mathbb{F}_3((t))$ the digits are added one by one modulo $3$, and in $\mathbb{Q}_3$ there is a carry. As metric spaces the two are isometric.
+The field $\mathbb{F}_3((t))$ gives the same tree. Its discs are the sets $f + t^n\mathbb{F}_3[[t]]$, where $\mathbb{F}_3[[t]]$ is the ring of the power series, and a series $a_0 + a_1t + a_2t^2 + \cdots$ is the path with the digits $a_0, a_1, a_2, \dots$. So the tree cannot tell $\mathbb{Q}_3$ from $\mathbb{F}_3((t))$. The difference is in the addition. In $\mathbb{F}_3((t))$ the digits are added one by one modulo $3$, and in $\mathbb{Q}_3$ there is a carry. With $c = 3$ the two are isometric as metric spaces.
 
 ::: check chk:labs-geometry
 1. Which of the discs $D(1, \frac19)$, $D(10, \frac19)$, $D(4, \frac13)$ and $D(5, \frac13)$ of $\mathbb{Q}_3$ are equal, nested or disjoint?

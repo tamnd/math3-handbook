@@ -61,7 +61,7 @@ For $n \to \infty$ the right side converges to $1$. So $f(z_1) \leq m$, a contra
 *Step 4: the end.* By Step 3 every element of $K$ is algebraic over $\mathbb{R}$. By @thm:aclo-uniqueness there is a homomorphism $\sigma \colon K \to \mathbb{C}$ that is the identity on $\mathbb{R}$. Its image is a field between $\mathbb{R}$ and $\mathbb{C}$, so it is $\mathbb{R}$ or $\mathbb{C}$. If it is $\mathbb{R}$, we are done. If it is $\mathbb{C}$, let $i \in K$ be the element with $\sigma(i) = i$, and let $\xi = a + bi$ with $a, b \in \mathbb{R}$. From $i^4 = 1$ we get $\lvert i \rvert = 1$, so $\lvert \xi \rvert \leq \lvert a \rvert_\infty + \lvert b \rvert_\infty \leq 2\lvert \sigma(\xi) \rvert_\infty$. We apply this to $\xi^n$, take the $n$-th root and let $n \to \infty$. The result is $\lvert \xi \rvert \leq \lvert \sigma(\xi) \rvert_\infty$. For $\xi \neq 0$ the same holds for $\xi^{-1}$, so we have equality.
 :::
 
-So a complete archimedean field cannot be larger than $\mathbb{C}$. For example, $\mathbb{C}(t)$ is not complete for any absolute value that extends the usual one of $\mathbb{C}$.
+So a complete archimedean field cannot be larger than $\mathbb{C}$. For example, no absolute value on $\mathbb{C}(t)$ extends the usual one of $\mathbb{C}$. By Step 3 its completion would be algebraic over $\mathbb{R}$, but $t$ is transcendental.
 
 ::: corollary cor:labs-archimedean-embedding (Archimedean places are embeddings)
 Let $\lvert x \rvert$ be an archimedean absolute value on a field $K$. Then there are an embedding $\sigma \colon K \to \mathbb{C}$ and $s$ with $0 < s \leq 1$ such that $\lvert x \rvert = \lvert \sigma(x) \rvert_\infty^s$ for all $x \in K$.

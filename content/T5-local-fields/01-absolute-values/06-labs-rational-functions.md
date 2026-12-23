@@ -39,8 +39,10 @@ If $k$ is finite, or algebraic over a finite field, then every absolute value is
 
 ## The places over the field with two elements
 
+The degree of a place of $k(t)$ is the degree of its residue field over $k$. For $P$ this is $\deg P$, and for $\infty$ it is $1$.
+
 ::: example ex:labs-places-f2 (The places of $\mathbb{F}_2(t)$ of small degree)
-The degree of a place is the degree of its residue field over $k$. For $P$ this is $\deg P$, and for $\infty$ it is $1$. A polynomial of degree $2$ or $3$ over $\mathbb{F}_2$ is irreducible exactly when it has no zero. No zero at $0$ means that the constant term is $1$, and no zero at $1$ means that the number of terms is odd. This leaves the following list.
+A polynomial of degree $2$ or $3$ over $\mathbb{F}_2$ is irreducible exactly when it has no zero. No zero at $0$ means that the constant term is $1$, and no zero at $1$ means that the number of terms is odd. This leaves the following list.
 
 | degree | places | residue field |
 | --- | --- | --- |
@@ -73,12 +75,12 @@ By unique factorization $f = a\prod_P P^{n_P}$ with $a \in k^\times$ and $n_P = 
 Let $f = \frac{t^4 + t}{t^3 + t + 1}$ over $\mathbb{F}_2$. The numerator is $t(t^3 + 1) = t(t + 1)(t^2 + t + 1)$. The orders are $1$ at $t$, at $t + 1$ and at $t^2 + t + 1$, they are $-1$ at $t^3 + t + 1$, and $\operatorname{ord}_\infty(f) = 3 - 4 = -1$. The sum with the degrees as weights is $1 + 1 + 2 - 3 - 1 = 0$. Without the weights it is $1$. With $c = 2$ the sizes are $\frac12, \frac12, \frac14, 8, 2$, and their product is $1$.
 :::
 
-The product formula has a first use at once. A function with no pole at any place has no zero either, and it is a constant (@exr:labs-no-pole). In the same way a rational number with $\lvert x \rvert_v \leq 1$ at all places is $0$, $1$ or $-1$.
+The product formula has a first use at once. A nonzero function with no pole at any place has no zero either (@exr:labs-no-pole).
 
 The completion of $k(t)$ at the place $t$ is $k((t))$, and at the place $\infty$ it is $k((\frac 1t))$. Chapter 2 describes the completion at every place.
 
 ::: check chk:labs-rational-functions
 1. Find all orders of $\frac{t^2 + 1}{t^3 + t^2 + 1}$ over $\mathbb{F}_2$, and check the product formula.
 2. How many places of degree $1$ and of degree $2$ does $\mathbb{F}_3(t)$ have?
-3. Over $\mathbb{R}$, what are the degrees of the places of $\mathbb{R}(t)$, and what are their residue fields?
+3. What are the degrees of the places of $\mathbb{R}(t)$ that are trivial on $\mathbb{R}$, and what are their residue fields?
 :::

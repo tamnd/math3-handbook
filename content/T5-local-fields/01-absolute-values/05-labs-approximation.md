@@ -69,7 +69,7 @@ Let $v_1, \dots, v_n$ be different places of $K$, with the completions $K_1, \do
 Let $(y_1, \dots, y_n)$ be in the product and $\varepsilon > 0$. Since $K$ is dense in $K_i$, there are $a_i \in K$ with $\lvert y_i - a_i \rvert_i < \frac{\varepsilon}{2}$. The theorem gives $x \in K$ with $\lvert x - a_i \rvert_i < \frac{\varepsilon}{2}$ for all $i$, and then $\lvert x - y_i \rvert_i < \varepsilon$.
 :::
 
-For $\mathbb{Q}$ this is @exr:padl-density, proved there with congruences. The corollary answers the second question of @sec:labs-opening: finitely many places are independent. The product formula is no contradiction. It speaks about all places, and the places that we do not control pay the bill. In our example, $73$ is such a place: $\lvert \frac{2657}{5329} \rvert_{73} = 73^2$.
+For $\mathbb{Q}$ this is @exr:padl-density, proved there with congruences. The corollary answers the second question of @sec:labs-opening: finitely many places are independent. The product formula is no contradiction. It speaks about all places, and the sizes at the places that we do not control make the product $1$. In our example, $73$ is such a place: $\lvert \frac{2657}{5329} \rvert_{73} = 73^2$.
 
 ::: pitfall pit:labs-infinitely-many (Only finitely many places, and all different)
 For infinitely many places the theorem is false. No rational number $x$ has $\lvert x - \frac 1p \rvert_p < 1$ for all primes $p$, because $x$ has only finitely many primes in its denominator. It is also false for two equivalent absolute values: nothing is near $0$ for $\lvert x \rvert_5$ and near $1$ for $\lvert x \rvert_5^2$.
@@ -79,7 +79,7 @@ For infinitely many places the theorem is false. No rational number $x$ has $\lv
 
 Let $A$ be a Dedekind domain, for example $\mathbb{Z}$ or $k[t]$, with the field of fractions $K$. Each nonzero prime $\mathfrak{p}$ of $A$ gives a place of $K$, with the valuation $v_{\mathfrak{p}}$. For given $a_i \in A$, @prop:dede-crt finds $x \in A$ with $x \equiv a_i \pmod{\mathfrak{p}_i^{n_i}}$. Since $x$ lies in $A$, it is also integral at all primes that are not in the list. Weak approximation does not promise this. On the other hand it allows places that do not come from $A$, like the real place of $\mathbb{Q}$.
 
-The word "weak" points to this difference. Strong approximation asks for a solution that is integral at all places outside of the list except one place that we may choose. For the numbers $\frac{2657}{73^2}$ the free place is $73$. T6 proves such a theorem for number fields.
+The word "weak" points to this difference. Strong approximation asks for a solution that is integral at all places outside of the list except one place that we may choose. For the numbers $\frac{2657}{73^2}$ the free place is $73$. It belongs to the adeles, which T6 studies.
 
 ::: check chk:labs-approximation
 1. Find $a \in \mathbb{Q}$ with $\lvert a \rvert_3 > 1$, $\lvert a \rvert_2 < 1$, $\lvert a \rvert_5 < 1$ and $\lvert a \rvert_\infty < 1$.

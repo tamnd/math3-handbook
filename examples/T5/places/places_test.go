@@ -46,8 +46,9 @@ func TestFivePlaces(t *testing.T) {
 	if !holds(conds, a, eps, x) {
 		t.Errorf("x = %v", x)
 	}
-	f, _ := x.Float64()
-	t.Logf("x = %v = %.9f", x, f)
+	if want, _ := new(big.Rat).SetString("113158624684208131/80015200030080003"); x.Cmp(want) != 0 {
+		t.Errorf("x = %v, want %v", x, want)
+	}
 }
 
 func TestRandom(t *testing.T) {

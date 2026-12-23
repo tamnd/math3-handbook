@@ -1,7 +1,6 @@
 """T5, Chapter 1, fig:labs-archimedean. The levels of f(z) = |xi^2 - (z + z')xi + z z'| for xi = 1 + i, with z' conjugate.
 
-The curve of a level is found by the distance from the zeros: on each ray from the real axis the program solves the
-equation by bisection. It checks the identity f(z) = |z - xi||z - xi'| and the two zeros.
+The curve of a level is w^2 = -1 + level e^{iu} with w = z - 1, and the program follows one square root. It checks the identity f(z) = |z - xi||z - xi'| and the two zeros.
 """
 
 import math

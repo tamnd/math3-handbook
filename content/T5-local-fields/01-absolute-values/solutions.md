@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:labs-approximation
 1. For example $a = \frac{10}{21}$. Its sizes are $3$, $\frac12$, $\frac15$ and $\frac{10}{21}$.
 2. Yes. We take $a_1 = \frac18$, $a_2 = 9$, $a_\infty = 100$ and $\varepsilon = 10^{-6}$ in @thm:labs-weak-approximation. Then $\lvert x - \frac18 \rvert_2 < 8 = \lvert \frac18 \rvert_2$, so $\lvert x \rvert_2 = 8$ by @eq:padl-isosceles. In the same way $\lvert x - 9 \rvert_3 < \frac19$ gives $\lvert x \rvert_3 = \frac19$.
-3. For $n = 1$, where we need an element of size larger than $1$. And in @prop:padl-equivalent, which we use for $n = 2$. That proposition is false if one of the two is trivial.
+3. For $n = 1$, where we need an element of size larger than $1$. And in @prop:padl-equivalent, which we use for $n = 2$. That proposition is false if the first absolute value is trivial and the second is not, because then part 3 holds and part 1 does not.
 :::
 
 ::: answer chk:labs-rational-functions
@@ -144,9 +144,9 @@ We need $a + b\sqrt 2 \approx 1$ and $a - b\sqrt 2 \approx 0$, so $a = \frac12$ 
 :::
 
 ::: solution exr:labs-s-units
-Let $P_1, \dots, P_n$ be the monic irreducible polynomials in $S$. A function $f \in U_S$ has no other irreducible factors, so $f = cP_1^{n_1} \cdots P_n^{n_n}$ with $c \in k^\times$ and $n_i \in \mathbb{Z}$. The map $f \mapsto (n_1, \dots, n_n)$ is a homomorphism $U_S \to \mathbb{Z}^n$ with the kernel $k^\times$. So $U_S/k^\times$ is a subgroup of $\mathbb{Z}^n$, and such a subgroup is free and finitely generated.
+Let $P_1, \dots, P_n$ be the monic irreducible polynomials in $S$. A function $f \in U_S$ has no other irreducible factors, so $f = cP_1^{e_1} \cdots P_n^{e_n}$ with $c \in k^\times$ and $e_i \in \mathbb{Z}$. The map $f \mapsto (e_1, \dots, e_n)$ is a homomorphism $U_S \to \mathbb{Z}^n$ with the kernel $k^\times$. So $U_S/k^\times$ is a subgroup of $\mathbb{Z}^n$, and such a subgroup is free and finitely generated.
 
-If $\infty \in S$, every vector in $\mathbb{Z}^n$ occurs, and the rank is $n = \lvert S \rvert - 1$. If $\infty \notin S$, then $n = \lvert S \rvert$, and we also need $\operatorname{ord}_\infty(f) = 0$. By the product formula this is $n_1\deg P_1 + \dots + n_n\deg P_n = 0$. The solutions are the kernel of a nonzero map $\mathbb{Z}^n \to \mathbb{Z}$, so the rank is $n - 1$. In both cases the rank is $\lvert S \rvert - 1$.
+If $\infty \in S$, every vector in $\mathbb{Z}^n$ occurs, and the rank is $n = \lvert S \rvert - 1$. If $\infty \notin S$, then $n = \lvert S \rvert$, and we also need $\operatorname{ord}_\infty(f) = 0$. By the product formula this is $e_1\deg P_1 + \dots + e_n\deg P_n = 0$. The solutions are the kernel of a nonzero map $\mathbb{Z}^n \to \mathbb{Z}$, so the rank is $n - 1$. In both cases the rank is $\lvert S \rvert - 1$.
 :::
 
 ::: solution exr:labs-rank-two
