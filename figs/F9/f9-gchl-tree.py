@@ -30,7 +30,7 @@ assert sorted(NODES[n][1] for n in ANTI) == [1, 2, 3] and not set(ANTI) & set(PA
 
 ALT = ("A tree that grows upward from one root on the level T_0, with three nodes on T_1, six on T_2 in a shaded row, and "
        "nine on T_3, and dashed lines that go on upward. A thick path goes from the root through one node of each "
-       "level. Three nodes with rings, on the levels 1, 2 and 3, form an antichain.")
+       "level. Three larger white nodes, on the levels 1, 2 and 3, form an antichain.")
 
 
 def at(n):

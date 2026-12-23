@@ -71,7 +71,7 @@ Let $S \subseteq \omega_1$ be stationary. The principle $\Diamond_S$ says that t
 :::
 
 ::: exercise exr:gchl-rigid-suslin {level=3}
-A tree is *rigid* if the identity is its only automorphism. Change the proof of @thm:gchl-suslin-tree and construct from $\Diamond$ a rigid Suslin tree. Let the sequence guess functions as well as antichains. At a limit step at which the guess is an automorphism $f$ of $T \restriction \alpha$ that is not the identity, choose the branches so that some branch $b$ gets a node and its image $f[b]$ gets none.
+A tree is *rigid* if the identity is its only automorphism. Change the proof of @thm:gchl-suslin-tree and construct from $\Diamond$ a rigid Suslin tree. Let the sequence guess functions as well as antichains. At a limit step the guess may be an automorphism $f$ of $T \restriction \alpha$ that is not the identity. Then choose the branches so that some branch $b$ gets a node and its image $f[b]$ gets none.
 :::
 
 ::: exercise exr:gchl-kurepa {level=4 source=jech2003}

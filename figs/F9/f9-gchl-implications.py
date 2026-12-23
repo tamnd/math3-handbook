@@ -6,7 +6,7 @@ from mhb.figlib import FULL, figure, tint
 NODES = {
     "VL": (0.7, 1.5, 0.7, r"\mathbf{V} = \mathbf{L}", True),
     "GCH": (3.6, 2.6, 0.6, "GCH", False),
-    "D": (3.6, 0.4, 0.45, r"\Diamond", True),
+    "D": (3.6, 0.4, 0.45, None, None),             # the diamond sign is drawn
     "CH": (6.2, 1.5, 0.5, "CH", False),
     "P": (9.3, 1.5, 0.95, r"2^{\aleph_0} < 2^{\aleph_1}", True),
     "S": (9.1, 0.1, 1.15, "a Suslin tree", False),
@@ -34,6 +34,9 @@ def implications(c):
     for name, (x, y, w, s, is_math) in NODES.items():
         c.polygon([(x - w, y - H), (x + w, y - H), (x + w, y + H), (x - w, y + H)], width=0.8,
                   color="accent" if name == "VL" else "ink", fill=tint("accent", 0.85) if name == "VL" else None)
+        if s is None:
+            c.polygon([(x - 0.13, y), (x, y - 0.17), (x + 0.13, y), (x, y + 0.17)], width=0.7)
+            continue
         (c.label if is_math else c.text)((x, y), s, pos="center", size="footnotesize")
     for a, b, where, pos in ARROWS:
         p, q = leave(a, b), leave(b, a)
