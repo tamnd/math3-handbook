@@ -60,6 +60,9 @@ Step 4 uses that the mean of $R$ over a period is $r_0$, and that of $|H(e^{i\om
 A finite filter $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ with $h_0 \ne 0$ has **minimum phase** if all its zeros lie in the closed unit disc $|z| \le 1$.
 :::
 
+::: lean def:ztrf-minimum-phase
+:::
+
 By the theorem each gain of a finite filter belongs to exactly one filter of minimum phase, up to a constant of modulus $1$. If no zero lies on the circle, the poles of $\frac1H$ are inside, so $H$ has a causal and stable inverse. The echo $1 + az^{-D}$ has minimum phase for $|a| \le 1$.
 
 ::: proposition prop:ztrf-energy-delay (The earliest energy) {lean="none: the partial energies of a minimum-phase filter need the all-pass factors of the zeros outside the disc and their effect on partial sums, which have no short proof from Mathlib"}

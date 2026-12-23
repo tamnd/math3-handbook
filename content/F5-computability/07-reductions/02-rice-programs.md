@@ -16,6 +16,9 @@ The set $\mathrm{Tot} = \{ e : \varphi_e \text{ is total} \}$ satisfies $K \le_1
 By @eq:rice-g, $\varphi_{g(e)}$ is total if $e \in K$ and defined nowhere if $e \notin K$. So $e \in K \iff g(e) \in \mathrm{Tot}$, and $g$ is a one-one reduction. @prop:rice-down and @thm:halt-halting finish the proof.
 :::
 
+::: lean prop:rice-totality
+:::
+
 This answers @exr:halt-total-set. Chapter 8 shows that $\mathrm{Tot}$ is harder than $K$: no reduction goes from $\mathrm{Tot}$ to $K$.
 
 ::: proposition prop:rice-equivalence (Equivalence is undecidable)
@@ -24,6 +27,9 @@ The set $\mathrm{Eq} = \{ \pi(a, b) : \varphi_a = \varphi_b \}$ of pairs of prog
 
 ::: proof
 The empty program $P_0$ halts at once with $R_0 = 0$, so $\varphi_0$ is the constant $0$. By @eq:rice-g, $\varphi_{g(e)} = \varphi_0$ exactly when $e \in K$. So $e \mapsto \pi(g(e), 0)$ reduces $K$ to $\mathrm{Eq}$, and it is injective since $g$ and $\pi$ are.
+:::
+
+::: lean prop:rice-equivalence
 :::
 
 The program $P_0$ in this proof is trivial, so even the test "does this program compute the constant $0$?" cannot exist. A test of equivalence would answer it with one argument fixed to $0$.

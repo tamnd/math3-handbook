@@ -10,6 +10,9 @@ $$OP \cdot OP' = r^2.$$
 We write $\iota_C$, or $\iota_{a,r}$ when $C$ has the centre $a$ and the radius $r$.
 :::
 
+::: lean def:pdh-inversion
+:::
+
 A point of $C$ is fixed, a point inside $C$ goes outside, and a point near $O$ goes far away. Since $OP' \cdot OP = r^2$ as well, $\iota_C(P') = P$, so $\iota_C \circ \iota_C$ is the identity. The centre has no image. We add one point $\infty$ to the plane and put $\iota_C(O) = \infty$ and $\iota_C(\infty) = O$. Then $\iota_C$ is a bijection of $\mathbb{C} \cup \{ \infty \}$.
 
 ## The formula
@@ -25,6 +28,9 @@ $$\iota_{a,r}(z) = a + \frac{r^2}{\overline{z} - \overline{a}}.$$
 The image is $a + t(z - a)$ with $t > 0$ and $t |z - a|^2 = r^2$. So $t = r^2 / |z - a|^2$. By @prop:cx-conj-rules, $|z - a|^2 = (z - a)(\overline{z} - \overline{a})$, so $t(z - a) = r^2 / (\overline{z} - \overline{a})$.
 :::
 
+::: lean prop:pdh-inversion-complex
+:::
+
 For the unit circle the formula is $\iota_{0,1}(z) = 1 / \overline{z}$. The map $s(z) = a + rz$ is a similarity (@prop:ipl-complex-form), and
 $$\iota_{a,r} = s \circ \iota_{0,1} \circ s^{-1},$$
 since $s(1 / \overline{w})$ with $w = (z - a)/r$ is $a + r^2 / (\overline{z} - \overline{a})$.
@@ -37,6 +43,9 @@ A line through $O$ goes to itself under $\iota_C$. A line that misses $O$ goes t
 A **generalized circle** is the set of points $z$ of the plane with
 $$A |z|^2 + \overline{B} z + B \overline{z} + C = 0,$$
 where $A$ and $C$ are real, $B$ is complex and $|B|^2 > AC$. We add the point $\infty$ when $A = 0$.
+:::
+
+::: lean def:pdh-generalized-circle
 :::
 
 The triple $(A, B, C)$ is fixed by the set up to a real factor other than $0$. If $A \ne 0$, divide by $A$. With $|z + B/A|^2 = |z|^2 + (\overline{B} z + B \overline{z})/A + |B|^2/A^2$ the equation becomes
@@ -85,6 +94,9 @@ The proof also shows how much the inversion stretches. Near $x$ it multiplies sh
 
 ::: definition def:pdh-orthogonal-circles (Orthogonal circles)
 Two circles that meet at a point $P$ are **orthogonal circles** if their tangents at $P$ are perpendicular. A line and a circle are orthogonal if the line passes through the centre of the circle.
+:::
+
+::: lean def:pdh-orthogonal-circles
 :::
 
 ::: lemma lem:pdh-power-of-point (Orthogonal circles and the power of a point) {lean="none: this library has not stated it yet"}

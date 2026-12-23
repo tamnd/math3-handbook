@@ -1,7 +1,7 @@
 ---
 title: "Đếm các iđêan"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/04-dzet-ideals.md
-source_hash: "c6ab0db6"
+source_hash: "4157e1c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $$ v(F_\eta) = v(\Phi_\eta(W)) = \int_W \pi^{r_2}nR_K\rho^{n-1} = \pi^{r_2}R_K .
 Có $2^{r_1}$ cách chọn các dấu.
 :::
 
+::: lean lem:dzet-cone
+:::
+
 Tập $F_1$ đến gần $0$, nơi lôgarit không phải là một ánh xạ Lipschitz. Tọa độ $\rho$ tránh được điều đó, vì $\Phi_\eta$ trơn cả tại $\rho = 0$.
 
 ::: example ex:dzet-cones (Ba nón)
@@ -65,6 +68,9 @@ Nón $F$ cho $\mathbb{Q}(\sqrt2)$ và dàn $j_K(\mathbb{Z}[\sqrt2])$. Phần đ�
 
 ::: definition def:dzet-counting-function (Hàm đếm iđêan)
 Với một trường số $K$ và một số thực $X > 0$, cho $I_K(X)$ là số các iđêan khác không $\mathfrak{a}$ của $\mathcal{O}_K$ với $\operatorname{N}\mathfrak{a} \leq X$. Hàm $I_K$ là **hàm đếm iđêan** của $K$. Với một lớp iđêan $C$, cho $I_C(X)$ là số các iđêan như vậy nằm trong $C$.
+:::
+
+::: lean def:dzet-counting-function
 :::
 
 Các số này hữu hạn theo @prop:idfn-finite. Ta đặt
@@ -84,6 +90,9 @@ $$ w_K\,I_C(X) = \#\{ \alpha \in \mathfrak{b} : j_K(\alpha) \in F \text{ và } \
 Cho $t = (X\operatorname{N}\mathfrak{b})^{1/n}$. Khi đó $t \geq 1$. Vì $\mathcal{N}(tx) = t^n\mathcal{N}(x)$ và $tF = F$ nên tập ở vế phải là $j_K(\mathfrak{b}) \cap tF_1$. Bây giờ @thm:dzet-lattice-count áp dụng cho $F_1$ và cho dàn $j_K(\mathfrak{b})$, có đối thể tích là $2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}$ (@thm:geon-covolume). Số hạng chính là
 $$ \frac{2^{r_1}\pi^{r_2}R_K}{2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}} \cdot X\operatorname{N}\mathfrak{b} = w_K\kappa_KX . $$
 Sai số nhiều nhất là một hằng số nhân $t^{n-1} = (X\operatorname{N}\mathfrak{b})^{1-1/n}$. Ta chia cho $w_K$. Có hữu hạn lớp (@thm:fcls-finite), nên một hằng số $A$ là đủ cho tất cả. Khẳng định cuối là tổng theo $h_K$ lớp.
+:::
+
+::: lean thm:dzet-ideal-count
 :::
 
 Số hạng chính không phụ thuộc vào lớp. Vậy trong giới hạn, mỗi lớp trong $h_K$ lớp chứa cùng một phần các iđêan.

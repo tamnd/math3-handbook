@@ -1,7 +1,7 @@
 ---
 title: Phép phối cảnh và phép xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/04-pmap-perspectivities.md
-source_hash: "264c5015"
+source_hash: "42b48c69"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một họa sĩ vẽ một hàng cọc rào chiếu chúng từ mắt lên mặt
 
 ::: definition def:pmap-perspectivity (Phép phối cảnh)
 Cho $\ell$ và $m$ là hai đường thẳng phân biệt của một mặt phẳng xạ ảnh, và $O$ là một điểm không nằm trên đường thẳng nào trong hai đường thẳng đó. **Phép phối cảnh** từ $\ell$ đến $m$ với tâm $O$ biến mỗi điểm $X$ của $\ell$ thành điểm $OX \cap m$.
+:::
+
+::: lean def:pmap-perspectivity
 :::
 
 Phép phối cảnh là một song ánh, và nghịch đảo của nó là phép phối cảnh từ $m$ đến $\ell$ với cùng tâm. Nó giữ cố định điểm $\ell \cap m$.
@@ -30,6 +33,9 @@ Bốn đường thẳng qua $O$ cắt đường thẳng $\ell$ tại $A$, $B$, $
 
 ::: definition def:pmap-projectivity (Phép xạ ảnh)
 Một **phép xạ ảnh** từ một đường thẳng $\ell$ đến một đường thẳng $m$ là một tích của hữu hạn phép phối cảnh $\ell = \ell_0 \to \ell_1 \to \dots \to \ell_k = m$.
+:::
+
+::: lean def:pmap-projectivity
 :::
 
 Theo @prop:pmap-perspectivity-projective, mỗi phép xạ ảnh là một ánh xạ xạ ảnh giữa các đường thẳng. Điều ngược lại đến sau định lý tiếp theo, chính là @thm:pmap-frame cho một đường thẳng.

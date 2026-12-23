@@ -1,7 +1,7 @@
 ---
 title: Định lý Morera và giới hạn
 source: content/N5-complex-analysis/04-integral-formula/04-cif-morera.md
-source_hash: "32e5785a"
+source_hash: "ab33d37d"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,6 +94,9 @@ chỉnh hình trên $U$.
 Trên một đĩa đóng $\bar D \subseteq U$, hàm $\varphi$ liên tục đều trên tập compact $[\alpha, \beta] \times \bar D$ (@thm:mcont-heine-cantor), nên $F$ liên tục trên $\bar D$, và do đó trên $U$. Cho $T \subseteq U$ là một tam giác đóng. Mỗi cạnh của $\partial T$ là một đoạn thẳng $z(s)$, $0 \le s \le 1$, và trên hình vuông $[\alpha, \beta] \times [0, 1]$ hàm $\varphi(t, z(s)) z'(s)$ liên tục. Theo định lý Fubini (@thm:fubini-box), áp dụng cho phần thực và phần ảo của nó, có thể đổi thứ tự các tích phân:
 $$ \oint_{\partial T} F(z) \, dz = \int_\alpha^\beta \oint_{\partial T} \varphi(t, z) \, dz \, dt = 0 , $$
 theo @thm:cint-goursat với mỗi $t$. Vậy $F$ chỉnh hình theo @thm:cif-morera.
+:::
+
+::: lean prop:cif-integral-holomorphic
 :::
 
 Chẳng hạn, $F(z) = \int_0^1 e^{tz} \, dt$ là hàm nguyên. Với $z \neq 0$ nó bằng $(e^z - 1)/z$, nên thương này mở rộng thành một hàm nguyên có giá trị $1$ tại $0$.

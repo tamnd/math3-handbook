@@ -1,7 +1,7 @@
 ---
 title: Quá trình điểm
 source: content/P4-stochastic-processes/05-poisson-processes/02-ppp-point-processes.md
-source_hash: "87d49eed"
+source_hash: "0c3809d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một danh sách các điểm có một thứ tự, và thứ tự đó không c
 Cho $S$ là một không gian Ba Lan khác rỗng với các tập Borel $\mathcal{B}(S)$. Cho $\kappa$ là một biến ngẫu nhiên nhận giá trị trong $\{0, 1, 2, \ldots\} \cup \{\infty\}$, và cho $X_1, X_2, \ldots$ là các phần tử ngẫu nhiên của $S$ trên cùng một không gian xác suất. Đặt
 $$ N(A) = \sum_{i=1}^{\kappa} \mathbf{1}_A(X_i) , \qquad A \in \mathcal{B}(S) . $$ {#eq:ppp-counts}
 Giả sử có các tập Borel $S_1 \subseteq S_2 \subseteq \cdots$ với $\bigcup_n S_n = S$ và $N(S_n) < \infty$ hầu chắc chắn với mỗi $n$. Khi đó họ $N = (N(A))_{A \in \mathcal{B}(S)}$ là một **quá trình điểm** trên $S$, và $X_1, \ldots, X_\kappa$ là các điểm của nó.
+:::
+
+::: lean def:ppp-point-process
 :::
 
 Với mỗi $\omega$, ánh xạ $A \mapsto N(A)$ là một tổng các khối lượng điểm đơn vị $\sum_{i \le \kappa} \delta_{X_i}$, nên nó là một độ đo. Một quá trình điểm là một độ đo đếm ngẫu nhiên. Với một hàm đo được $f \colon S \to [0, \infty]$, tích phân là tổng lấy trên các điểm,
@@ -48,6 +51,9 @@ với tổng lấy trên các $n_j$ hữu hạn, vì $s_j^\infty = 0$. Một chu
 
 ::: definition def:ppp-intensity (Độ đo cường độ)
 **Độ đo cường độ** của một quá trình điểm $N$ trên $S$ là $\Lambda(A) = \mathbb{E}[N(A)] \in [0, \infty]$, với $A \in \mathcal{B}(S)$.
+:::
+
+::: lean def:ppp-intensity
 :::
 
 Nó là một độ đo: với các tập rời nhau $A_1, A_2, \ldots$ ta có $N(\bigcup_j A_j) = \sum_j N(A_j)$ với mỗi $\omega$, và kỳ vọng của một tổng các biến không âm là tổng các kỳ vọng. Khi $S = \mathbb{R}^d$ và $\Lambda$ có một hàm mật độ $\lambda(x)$, giá trị $\lambda(x) \, dx$ là số điểm trung bình trong một ô nhỏ $dx$ tại $x$. Các ô vuông của Clarke gợi ý mật độ hằng $537/144 \approx 3.73$ lần trúng trên mỗi kilômét vuông.

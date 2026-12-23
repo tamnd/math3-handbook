@@ -24,6 +24,9 @@ $$ \boldsymbol{\gamma}(t) = \big( \mathbf{b} + t \mathbf{p}, \; \boldsymbol{\var
 This curve is $C^1$, lies in $S$, and passes through $\mathbf{a}$ at $t = 0$. Its velocity at 0 is $(\mathbf{p}, D\boldsymbol{\varphi}(\mathbf{b}) \mathbf{p}) = (\mathbf{p}, \mathbf{q}) = \mathbf{v}$.
 :::
 
+::: lean lem:lag-tangent-curves
+:::
+
 ## The theorem
 
 ::: theorem thm:lagrange-several-constraints (Lagrange, several constraints)

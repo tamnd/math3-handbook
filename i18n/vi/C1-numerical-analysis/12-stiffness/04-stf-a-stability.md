@@ -1,7 +1,7 @@
 ---
 title: "Tính A-ổn định và tính L-ổn định"
 source: content/C1-numerical-analysis/12-stiffness/04-stf-a-stability.md
-source_hash: "5ef22ab1"
+source_hash: "a0b38fd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Miền ổn định tuyệt đối của một phương pháp Runge-Kutta hiện
 Với một phương pháp Runge-Kutta hiện, $R$ là một đa thức theo @thm:stf-stability-function, và $R(z) = 1 + z + O(z^{2})$ vì phương pháp có bậc ít nhất 1. Vậy $R$ khác hằng, và $\lvert R(z) \rvert \to \infty$ khi $\lvert z \rvert \to \infty$. Khi đó $\lvert R(z) \rvert > 1$ bên ngoài một hình tròn nào đó, và $\mathcal{S}$ nằm trong hình tròn này.
 
 Với một phương pháp đa bước hiện, $\beta_k = 0$ và $\alpha_k = 1$, nên $\rho - z \sigma$ có bậc $k$ và hệ số cao nhất 1 với mọi $z$. Tính nhất quán cho $\sigma(1) = \rho'(1)$, và tính ổn định không làm nghiệm 1 của $\rho$ là nghiệm đơn, nên $\sigma(1) \ne 0$. Cho $\beta_m \ne 0$ là hệ số khác không của $\sigma$ có chỉ số $m$ lớn nhất; khi đó $m < k$. Hệ số của $\zeta^{m}$ trong $\rho - z \sigma$ là $\alpha_m - z \beta_m$. Theo các công thức Viète, nó bằng, sai khác một dấu, tổng các tích của $k - m$ trong $k$ nghiệm. Nếu mọi nghiệm nằm trong hình tròn đơn vị đóng thì tổng này có độ lớn không quá $\binom{k}{m}$. Nhưng $\lvert \alpha_m - z \beta_m \rvert \to \infty$ khi $\lvert z \rvert \to \infty$. Vậy với $\lvert z \rvert$ lớn, có một nghiệm nằm ngoài hình tròn, và $z \notin \mathcal{S}$.
+:::
+
+::: lean thm:stf-explicit-not-a-stable
 :::
 
 ## Phép thử bằng nguyên lý cực đại

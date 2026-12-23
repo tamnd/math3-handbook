@@ -1,7 +1,7 @@
 ---
 title: "Dàn"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/02-geon-lattices.md
-source_hash: "ba6466b5"
+source_hash: "bc769158"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \Lambda = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_n = \{ a_1v_1 + \dots + a_nv_n 
 là một **dàn Euclid**, nói gọn là một dàn trong $\mathbb{R}^n$. Các vectơ $v_1, \dots, v_n$ là một *cơ sở của dàn* $\Lambda$.
 :::
 
+::: lean def:geon-lattice
+:::
+
 Cho $B$ là ma trận có các cột $v_1, \dots, v_n$. Khi đó $\det B \neq 0$ và $\Lambda = B\mathbb{Z}^n$. Vậy mọi dàn là ảnh của dàn chuẩn $\mathbb{Z}^n$ qua một ánh xạ tuyến tính khả nghịch. Một dàn có nhiều cơ sở.
 
 ::: proposition prop:geon-bases (Hai cơ sở của một dàn) {lean="none: Mathlib không có bổ đề rằng hai cơ sở cho cùng một dàn khi và chỉ khi chúng sai khác một ma trận nguyên có định thức 1 hoặc -1"}
@@ -24,6 +27,9 @@ Chứng minh là @exr:geon-bases. Theo mệnh đề, định nghĩa tiếp theo 
 
 ::: definition def:geon-covolume (Đối thể tích)
 Ta gọi **đối thể tích của dàn** $\Lambda = B\mathbb{Z}^n$ là số $\operatorname{covol}(\Lambda) = \lvert\det B\rvert$.
+:::
+
+::: lean def:geon-covolume
 :::
 
 Đối thể tích có một ý nghĩa hình học. *Ô* của một cơ sở $v_1, \dots, v_n$ là hình hộp
@@ -54,6 +60,9 @@ với các số thực $t_i$ và $s$. Xét các $\gamma \in \Gamma$ với $0 \le
 Các vectơ $v_1, \dots, v_r$ độc lập, vì $s_0 \neq 0$. Ta chứng tỏ chúng sinh ra $\Gamma$. Cho $\gamma \in \Gamma$ như trong @eq:geon-discrete-coordinates, và trừ đi $\lfloor s/s_0 \rfloor v_r$. Tọa độ cuối mới nằm trong $[0, s_0)$. Sau đó trừ đi các bội nguyên của $v_1, \dots, v_{r-1}$ để các tọa độ khác rơi vào $[0, 1)$. Kết quả $\gamma'$ nằm trong $\Gamma$. Tọa độ cuối của nó là $0$, vì một tọa độ cuối dương sẽ mâu thuẫn với cách chọn $s_0$. Vậy $\gamma' \in \Gamma \cap V$ nằm trong $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_{r-1}$, và $\gamma$ nằm trong $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_r$.
 
 Với câu cuối, $r = n$ xảy ra khi và chỉ khi $\Gamma$ sinh ra $\mathbb{R}^n$.
+:::
+
+::: lean thm:geon-discrete
 :::
 
 ::: example ex:geon-not-discrete (Một nhóm trù mật)

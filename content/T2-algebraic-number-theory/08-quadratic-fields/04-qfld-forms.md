@@ -39,6 +39,9 @@ Which ideals give equivalent forms? An element $\lambda$ of negative norm change
 The **narrow class group** $\operatorname{Cl}^+(K)$ is the group of nonzero fractional ideals of $\mathcal{O}_K$ modulo the group of the principal ideals $\lambda\mathcal{O}_K$ with $\operatorname{N}(\lambda) > 0$. Its order is $h^+(d)$, and the order of $\operatorname{Cl}(K)$ is $h(d)$, the class number.
 :::
 
+::: lean def:qfld-narrow
+:::
+
 For $d < 0$ every norm of a nonzero element is positive, so $\operatorname{Cl}^+(K) = \operatorname{Cl}(K)$. For $d > 0$ the group $\operatorname{Cl}(K)$ is a quotient of $\operatorname{Cl}^+(K)$. We compare them in @prop:qfld-narrow. In both cases $[\mathfrak{a}']^+$ is the inverse of $[\mathfrak{a}]^+$, because $\mathfrak{a}\mathfrak{a}' = (\operatorname{N}\mathfrak{a})$ (@lem:idfn-conjugate) and $\operatorname{N}(\operatorname{N}\mathfrak{a}) > 0$.
 
 ::: theorem thm:qfld-forms (Narrow classes of ideals are classes of forms) {lean="none: Mathlib has no binary quadratic forms with their classes under the changes of variables of determinant 1"}

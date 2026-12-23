@@ -12,6 +12,9 @@ $$ S_0(\gamma) = \int_a^b \sum_i p_i \, (q^i)' \, dt = \int_\gamma \sum_i p_i \,
 with $p_i$ taken at $(\gamma, \gamma')$.
 :::
 
+::: lean def:varp-reduced-action
+:::
+
 The number $\sum_i p_i v^i$ is the derivative of $L$ at $v$ in the direction $v$ of the fiber, so it does not depend on the chart. With the energy function (@def:lagm-energy-function), written here as $H_L = \sum_i p_i v^i - L$, it is $L + H_L$. For a natural system it is $\lvert v \rvert_g^2$, twice the kinetic energy.
 
 ::: theorem thm:varp-maupertuis (Maupertuis's principle)
@@ -43,6 +46,9 @@ Fermat's principle says that light takes the path of least time. It gives the la
 ::: proposition prop:varp-snell (The law of refraction)
 Let $A = (0, a)$ and $B = (d, -b)$ with $a, b, d > 0$. Among the paths of two segments from $A$ over a point $(x, 0)$ to $B$, exactly one has the least time. It has $0 < x < d$, and its angles $\alpha_1$, $\alpha_2$ with the vertical satisfy
 $$ \frac{\sin\alpha_1}{v_1} = \frac{\sin\alpha_2}{v_2} . $$ {#eq:varp-snell}
+:::
+
+::: lean prop:varp-snell
 :::
 
 The proof is @exr:varp-snell. For $a = b = 1$, $d = 2$, $v_1 = 1$ and $v_2 = 0.75$ the light crosses at $x = 1.270505$ (@fig:varp-refraction). The sines are $0.785794$ and $0.589345$, with the quotient $4/3$. The time is $3.267251$, against $3.299832$ on the straight line.

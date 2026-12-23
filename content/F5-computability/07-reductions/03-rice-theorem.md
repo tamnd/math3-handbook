@@ -8,6 +8,9 @@ The sets of @sec:rice-programs ask about the function a program computes, not ab
 A set $A \subseteq \mathbb{N}$ is an **index set** if for all $a$ and $b$, $a \in A$ and $\varphi_a = \varphi_b$ imply $b \in A$. Equivalently, $A = \{ e : \varphi_e \in \mathcal{C} \}$ for a set $\mathcal{C}$ of partial computable functions of one argument. The index set is *trivial* if it is $\emptyset$ or $\mathbb{N}$.
 :::
 
+::: lean def:rice-index-set
+:::
+
 $\mathrm{Tot}$, $E$ and $\{ e : \varphi_e(0) \downarrow \}$ are index sets. The set of programs with at most $10$ instructions is not one: by the padding lemma (@prop:halt-padding), a program with $10$ instructions has the same function as one with $11$.
 
 ::: theorem thm:rice-rice (Rice's theorem)
@@ -22,6 +25,9 @@ So $\varphi_{h(x)} = \varphi_a$ if $x \in K$, and $\varphi_{h(x)} = \varphi_u$ i
 If $u \in A$, then $u \notin \mathbb{N} \setminus A$. The complement is also an index set, and it is not empty since $A \neq \mathbb{N}$. The first case applied to it gives $K \le_1 \mathbb{N} \setminus A$.
 
 In either case @prop:rice-transitive and @prop:rice-down show that $A$ is not decidable, since $K$ is not.
+:::
+
+::: lean thm:rice-rice
 :::
 
 @fig:rice-rice draws the two programs. The proof uses nothing about $A$ but one index inside and one outside, so it settles every question about the function at once. Whether $\varphi_e$ is total, is constant, has a finite domain, takes the value $7$, is a polynomial, or equals one given function: none of these can be decided from $e$.

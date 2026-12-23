@@ -76,3 +76,6 @@ Use the Go package `examples/F5/priority`.
 ::: exercise exr:tdeg-lean {level=2 lean=true}
 In Lean with Mathlib, prove that two partial recursive functions $f, g \colon \mathbb{N} \rightharpoonup \mathbb{N}$ are Turing equivalent, `f ≡ᵀ g`, using `partrec_iff_forall_turingReducible`. What does this say about the `TuringDegree` of a partial recursive function?
 :::
+
+::: lean exr:tdeg-lean
+:::

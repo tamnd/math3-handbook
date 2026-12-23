@@ -50,6 +50,9 @@ All weights of $\mathcal{G}_{12}$ are divisible by 3, and each row of $G$ has we
 Each case is a contradiction, so $d = 6$. The first row $(1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1)$ of $G$ has weight 6 and is nonzero at position 12. So $\mathcal{G}_{11}$ is an $[11, 6, 5]_3$ code by @prop:hgol-modify. By @eq:hgol-ball-11, $3^6 \cdot V_3(11, 2) = 3^6 \cdot 3^5 = 3^{11}$, which is @eq:hgol-perfect-count with $t = 2$.
 :::
 
+::: lean thm:hgol-ternary-perfect
+:::
+
 ## The weights
 
 @alg:hgol-weights with $p = 3$ runs through the $3^6 = 729$ words of each code. The counts are the result of the program here, and Chapter 10 proves them.

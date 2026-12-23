@@ -9,6 +9,9 @@ An $m \times N$ matrix $A$ has the **null space property** of order $k$ if every
 $$ \lVert h_S \rVert_1 < \tfrac12 \lVert h \rVert_1 \quad \text{for every set } S \text{ of at most } k \text{ indices.} $$ {#eq:cpsr-nsp}
 :::
 
+::: lean def:cpsr-null-space-property
+:::
+
 It is enough to look at the set $S$ of the $k$ largest entries of $h$. So the property says that a nonzero vector of the null space never has half of its 1-norm in $k$ entries. Since $\lVert h \rVert_1 = \lVert h_S \rVert_1 + \lVert h_{S^c} \rVert_1$, an equivalent form is $\lVert h_S \rVert_1 < \lVert h_{S^c} \rVert_1$.
 
 ::: theorem thm:cpsr-null-space (Recovery and the null space)
@@ -23,6 +26,9 @@ From 1 to 2. Let $x$ be $k$-sparse with the support $S$, and let $Az = Ax$ with 
 $$ \lVert z \rVert_1 \ge \lVert x \rVert_1 + \lVert h \rVert_1 - 2 \lVert h_S \rVert_1 > \lVert x \rVert_1 . $$
 
 From 2 to 1. Let $Ah = 0$ with $h \ne 0$, and let $S$ have at most $k$ elements. The vector $h_S$ is $k$-sparse, and $A h_S = A(-h_{S^c})$, because $h_S + h_{S^c} = h$. Also $h_S \ne -h_{S^c}$, since the difference of the two sides is $h$. By 2, $h_S$ is the only solution of basis pursuit for its data. So $\lVert h_S \rVert_1 < \lVert h_{S^c} \rVert_1$.
+:::
+
+::: lean thm:cpsr-null-space
 :::
 
 So the property is the exact answer, for all $k$-sparse vectors at once. It depends only on the null space. We may change the rows of $A$ to other rows that span the same space, and basis pursuit recovers the same vectors.

@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm ẩn tổng quát
 source: content/N2-multivariable-calculus/08-inverse-implicit/05-inv-implicit.md
-source_hash: "16e4b090"
+source_hash: "5b6a0297"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \{ \mathbf{x} \in W : \mathbf{F}(\mathbf{x}) = \mathbf{c} \} = \{ (\mathbf{u}
 Với mỗi $\mathbf{u}$ thuộc $V$, khối $B(\mathbf{u}, \boldsymbol{\varphi}(\mathbf{u}))$ khả nghịch, và
 $$ D\boldsymbol{\varphi}(\mathbf{u}) = -B\big(\mathbf{u}, \boldsymbol{\varphi}(\mathbf{u})\big)^{-1} A\big(\mathbf{u}, \boldsymbol{\varphi}(\mathbf{u})\big) , \qquad \text{đặc biệt} \qquad D\boldsymbol{\varphi}(\mathbf{b}) = -B^{-1} A . $$ {#eq:inv-implicit-jacobian}
 Nếu $\mathbf{F}$ thuộc lớp $C^k$ thì $\boldsymbol{\varphi}$ thuộc lớp $C^k$.
+:::
+
+::: lean thm:implicit-function
 :::
 
 Ý tưởng của chứng minh là thêm $n - m$ phương trình vào hệ, để số phương trình bằng số ẩn, rồi dùng định lý hàm ngược. Các phương trình thêm vào nói rằng $\mathbf{u}$ giữ nguyên.

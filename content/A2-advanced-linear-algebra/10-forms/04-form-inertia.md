@@ -25,6 +25,9 @@ $$ \dim W \le n - \dim N = p . $$
 This proves the claim for $n_+$. Apply it to $-Q$ to get $n_-$. In an orthogonal basis the radical is spanned by the $v_k$ with $d_k = 0$, so $n_0 = \dim \operatorname{rad} B$.
 :::
 
+::: lean thm:form-sylvester
+:::
+
 @fig:form-sylvester shows two orthogonal bases for $x^2 - y^2$. Each has one vector with $Q > 0$ and one with $Q < 0$.
 
 ::: figure fig:form-sylvester {fig=a2-form-sylvester width=0.6}

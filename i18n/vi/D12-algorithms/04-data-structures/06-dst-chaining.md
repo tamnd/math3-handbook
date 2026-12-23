@@ -1,7 +1,7 @@
 ---
 title: "Băm với nối chuỗi"
 source: content/D12-algorithms/04-data-structures/06-dst-chaining.md
-source_hash: "919eeb4a"
+source_hash: "aafe457c"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Họ gồm $p(p - 1)$ hàm $h_{a,b}$ là phổ quát.
 Cố định $x \ne y$ trong $U$, và đặt $r = (ax + b) \bmod p$ và $s = (ay + b) \bmod p$. Khi đó $r - s \equiv a(x - y) \pmod p$, và $p$ không chia hết cả $a$ lẫn $x - y$. Vì $p$ là số nguyên tố, nó không chia hết tích của chúng, nên $r \ne s$. Ánh xạ $(a, b) \mapsto (r, s)$ là một song ánh từ $p(p - 1)$ cặp $(a, b)$ tới $p(p - 1)$ cặp $(r, s)$ với $r \ne s$. Ánh xạ ngược của nó là $a = (r - s)(x - y)^{-1} \bmod p$ và $b = (r - ax) \bmod p$, dùng nghịch đảo của $x - y$ theo môđun số nguyên tố $p$. Vậy với $(a, b)$ ngẫu nhiên, cặp $(r, s)$ phân phối đều trên các cặp có $r \ne s$.
 
 Các khóa xung đột đúng khi $r \equiv s \pmod m$. Với một $r$ cố định, số giá trị $s \ne r$ trong $\{0, \dots, p - 1\}$ với $s \equiv r \pmod m$ nhiều nhất là $\lceil p/m \rceil - 1 \le (p + m - 1)/m - 1 = (p - 1)/m$. Mỗi $r$ đi với $p - 1$ giá trị của $s$, tất cả đồng khả năng, nên xác suất xung đột nhiều nhất là $((p - 1)/m)/(p - 1) = 1/m$.
+:::
+
+::: lean thm:dst-universal
 :::
 
 Kiểu Go `Universal` dùng số nguyên tố $P = 2^{61} - 1$, nên các khóa là các số nguyên nhỏ hơn $2^{61}$. Nó tính tích 128 bit $ax$ bằng `math/bits` và rút gọn nó theo môđun $P$ bằng các phép dịch và vài phép trừ, vì $2^{61} \equiv 1 \pmod P$. Bảng rút một cặp $(a, b)$ mới mỗi lần nó gấp đôi. Phép thử của nó chạy 300000 thao tác ngẫu nhiên đối chiếu với một map của Go, và một phép thử thứ hai kiểm tra cận của @thm:dst-universal bằng cách đếm cả $p(p - 1)$ hàm với $p = 13$ và $m = 4$.

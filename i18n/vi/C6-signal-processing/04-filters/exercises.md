@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/04-filters/exercises.md
-source_hash: "e65b947e"
+source_hash: "78d6f0b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,6 +104,9 @@ Viết một chương trình cho @alg:fltr-exchange. Thiết kế các bộ lọ
 
 ::: exercise exr:fltr-lean {level=2 lean=true}
 Bộ lọc $y[n] = x[n] + a\, y[n-1]$ có các hệ số $a^n$ với $n \ge 0$. Đáp ứng của nó tại $\omega = 0$ là tổng của chúng. Phát biểu và chứng minh trong Lean rằng với một số thực $x$ có $\lvert x \rvert < 1$, chuỗi $\sum_n x^n$ hội tụ và có tổng $\frac{1}{1 - x}$.
+:::
+
+::: lean exr:fltr-lean
 :::
 
 ## Cùng trao đổi

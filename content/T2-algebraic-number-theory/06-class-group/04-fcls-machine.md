@@ -14,6 +14,9 @@ is a surjective homomorphism. Let $\Lambda$ be its kernel. The elements of $\Lam
 A **relation matrix of a class group** $\operatorname{Cl}(K)$ is an integer matrix with $k$ columns whose rows generate the group $\Lambda$ of all relations among generators $[\mathfrak{p}_1], \dots, [\mathfrak{p}_k]$.
 :::
 
+::: lean def:fcls-relation-matrix
+:::
+
 Volume A3 computes the quotient of $\mathbb{Z}^k$ by the rows of a matrix. If $D$ is the Smith form of the matrix with the diagonal entries $d_1 \mid d_2 \mid \dots \mid d_k$, then the quotient is $\mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_k$ (@thm:fab-smith, @alg:fab-structure). For $\mathbb{Q}(\sqrt{-30})$ with the primes $\mathfrak{p}_2$, $\mathfrak{p}_3$, $\mathfrak{p}_5$, the relations of @ex:fcls-minus-30 give
 $$ A = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 2 \\ 1 & 1 & 1 \end{pmatrix}, \qquad D = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix}, $$
 and the group is $\mathbb{Z}/2 \times \mathbb{Z}/2$, as in @fig:fcls-relations.

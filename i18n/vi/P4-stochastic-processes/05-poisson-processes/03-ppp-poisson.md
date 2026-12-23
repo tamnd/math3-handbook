@@ -1,7 +1,7 @@
 ---
 title: Quá trình điểm Poisson
 source: content/P4-stochastic-processes/05-poisson-processes/03-ppp-poisson.md
-source_hash: "02cdc9cd"
+source_hash: "b16d2144"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\Lambda$ là một độ đo σ-hữu hạn trên các tập Borel của m�
 2. các số đếm $N(A_1), \ldots, N(A_k)$ độc lập với mọi tập rời nhau $A_1, \ldots, A_k \in \mathcal{B}(S)$.
 :::
 
+::: lean def:ppp-poisson
+:::
+
 Trung bình của $\operatorname{Poisson}(m)$ là $m$, nên $\Lambda$ là độ đo cường độ của $N$. Trên $\mathbb{R}^d$, quá trình với $\Lambda = \lambda \cdot \text{độ đo Lebesgue}$ là quá trình Poisson thuần nhất cường độ $\lambda$.
 
 ::: lemma lem:ppp-poisson-sum (Tổng các biến Poisson độc lập)
@@ -23,6 +26,9 @@ Cho $Z_1, Z_2, \ldots$ độc lập với $Z_j \sim \operatorname{Poisson}(m_j)$
 
 ::: proof
 Nếu có một $m_j = \infty$ thì cả hai vế đều vô hạn. Vậy giả sử mọi $m_j$ hữu hạn, và đặt $T_n = Z_1 + \cdots + Z_n$ và $M_n = m_1 + \cdots + m_n$. Theo @prop:chf-sum và @prop:chf-table, $T_n$ có hàm đặc trưng $\prod_{j \le n} \exp(m_j(e^{it} - 1)) = \exp(M_n(e^{it} - 1))$. Đây là hàm đặc trưng của $\operatorname{Poisson}(M_n)$, nên $T_n \sim \operatorname{Poisson}(M_n)$ theo @thm:chf-uniqueness. Các biến cố $\{T_n \le k\}$ giảm về $\{\sum_j Z_j \le k\}$, nên $\mathbb{P}(\sum_j Z_j \le k) = \lim_n \sum_{i=0}^{k} e^{-M_n} M_n^i / i!$. Đặt $M = \lim M_n$. Nếu $M < \infty$ thì giới hạn là tổng với $M$ thay cho $M_n$. Nếu $M = \infty$ thì giới hạn bằng $0$ với mỗi $k$, nên $\sum_j Z_j = \infty$ hầu chắc chắn.
+:::
+
+::: lean lem:ppp-poisson-sum
 :::
 
 ## Sự tồn tại và tính duy nhất

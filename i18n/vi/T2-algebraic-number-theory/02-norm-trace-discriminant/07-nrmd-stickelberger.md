@@ -1,7 +1,7 @@
 ---
 title: "Dấu và thặng dư của biệt thức"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/07-nrmd-stickelberger.md
-source_hash: "29341ffc"
+source_hash: "c200dfa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $r_1$ là số phép nhúng thực của $K$ và $r_2$ là số cặp phép 
 
 ::: proposition prop:nrmd-sign (Dấu của biệt thức)
 Với mọi cơ sở $w_1, \dots, w_n$ của $K$ trên $\mathbb{Q}$, dấu của $\operatorname{disc}(w_1, \dots, w_n)$ là $(-1)^{r_2}$. Nói riêng, đây là dấu của $d_K$.
+:::
+
+::: lean prop:nrmd-sign
 :::
 
 @exr:nrmd-sign yêu cầu chứng minh điều này. Ý tưởng nằm trong @prop:nrmd-square: phép liên hợp phức hoán vị các hàng của ma trận $(\sigma_i(w_j))$, và nó đổi chỗ hai hàng của mỗi cặp phức.

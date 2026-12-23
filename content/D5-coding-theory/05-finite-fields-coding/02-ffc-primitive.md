@@ -23,6 +23,9 @@ There are $\varphi(q^m - 1)/m$ primitive polynomials of degree $m$ over $\mathbb
 Let $g$ be a generator. By @eq:ffc-minpoly the roots of its minimal polynomial are its $m$ distinct conjugates $g^{q^i}$. Since $\gcd(q^i, q^m - 1) = 1$, each of them is a generator. So the $\varphi(q^m - 1)$ generators fall into classes of $m$ conjugates, one class for each primitive polynomial of degree $m$.
 :::
 
+::: lean thm:ffc-primitive-count
+:::
+
 For $q = 2$ and $m = 1$ the only primitive polynomial is $x + 1$. For bytes, $\varphi(255) = 2 \cdot 4 \cdot 16 = 128$, so 16 of the 30 irreducible polynomials of degree 8 over $\mathbb{F}_2$ are primitive (@fig:ffc-primitive).
 
 ::: figure fig:ffc-primitive {fig=d5-ffc-primitive width=1}
@@ -40,6 +43,9 @@ Let $f \in \mathbb{F}_q[x]$ be monic of degree $m \ge 1$, and let $N = q^m - 1$.
 If $f$ is primitive, the class of $x$ in $\mathbb{F}_q[x]/(f)$ is a generator, of order $N$, and both conditions hold.
 
 Conversely, let the conditions hold, and let $R = \mathbb{F}_q[x]/(f)$. The class of $x$ is a unit of $R$ whose order divides $N$ but divides no $N/\ell$. So the order is $N$, and $1, x, \dots, x^{N-1}$ are $N$ distinct units. Since $R$ has $q^m = N + 1$ elements, every nonzero element of $R$ is a unit. So $R$ is a field with $q^m$ elements, $f$ is irreducible, and $f$ is the minimal polynomial of the generator $x$.
+:::
+
+::: lean prop:ffc-primitive-test
 :::
 
 The test does not assume that $f$ is irreducible. It proves it. Condition 1 fails when $f(0) = 0$, because then $x$ is not a unit modulo $f$.

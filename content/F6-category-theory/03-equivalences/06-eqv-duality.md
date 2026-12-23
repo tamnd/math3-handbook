@@ -69,6 +69,9 @@ With subsets written as bit masks, the inverse image is a short loop. Bit $i$ of
 3. | | if $f(i) \in S$, put $i$ in $f^{-1}(S)$
 :::
 
+::: lean alg:eqv-boolean
+:::
+
 ```go file=examples/F6/equiv/equiv.go region=boolean
 out := make([]int, 1<<n)
 for S := range out {

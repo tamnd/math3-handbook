@@ -50,6 +50,9 @@ Let $g$ be continuous on $(0, \infty)$, let $h$ be an antiderivative of $g$, and
 The function $r(\mathbf{x}) = \lVert \mathbf{x} \rVert = \sqrt{x_1^2 + \dots + x_n^2}$ is of class $C^1$ on $\mathbb{R}^n \setminus \{\mathbf{0}\}$ with $\partial r / \partial x_i = x_i / r$, so $\nabla r = \mathbf{x} / \lVert \mathbf{x} \rVert$. By the chain rule $\nabla (h \circ r) = h'(r) \, \nabla r = g(\lVert \mathbf{x} \rVert) \, \mathbf{x} / \lVert \mathbf{x} \rVert = \mathbf{F}$. This gradient is continuous, so $f$ is of class $C^1$, and @thm:gradient-theorem gives the work.
 :::
 
+::: lean prop:li-central
+:::
+
 For gravity, $g(r) = -GMm/r^2$ and $h(r) = GMm/r$. A body of mass $m$ that moves from the distance $r_1$ to the distance $r_2$ from the centre of the Earth receives the work $GMm(1/r_2 - 1/r_1)$, along any path. If $r_2 < r_1$ the work is positive: the body falls and gains speed. The function $-h(r) = -GMm/r$ is the potential energy of physics.
 
 ::: remark rem:li-energy (Conservation of energy)

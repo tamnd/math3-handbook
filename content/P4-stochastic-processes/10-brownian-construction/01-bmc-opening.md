@@ -20,6 +20,9 @@ func WalkPath(rng *rand.Rand, n int) []float64 {
 ```
 :::
 
+::: lean alg:bmc-random-walk
+:::
+
 This program makes no error at the grid times, but it says nothing about the times between them. So we ask: does a process with the finite-dimensional laws of Brownian motion have continuous paths?
 
 @fig:bmc-opening gives some hope. The largest step between neighbours is $0.723$ on the grid with $16$ steps, $0.153$ with $256$ steps and $0.0179$ with $65\,536$ steps. One step over the time $2^{-n}$ has the standard deviation $2^{-n/2}$, and the largest of $2^n$ steps is larger by a factor of the order $\sqrt n$. Both effects together still tend to $0$.

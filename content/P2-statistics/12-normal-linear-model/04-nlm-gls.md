@@ -49,6 +49,9 @@ since $V^{-1/2}V^{-1/2} = V^{-1}$. It minimizes $\lVert \mathbf{y}^* - X^*\mathb
 4. If $\boldsymbol{\varepsilon}$ is normal, so is $\boldsymbol{\varepsilon}^* = V^{-1/2}\boldsymbol{\varepsilon}$ (@thm:sdist-mvn-affine), with the covariance $\sigma^2 I_n$. Apply @thm:ols-normal-inference to the whitened model.
 :::
 
+::: lean thm:nlm-aitken
+:::
+
 Any invertible $L$ with $LL^{\mathsf T} = V$ whitens as well: $L^{-1}\boldsymbol{\varepsilon}$ has the covariance $\sigma^2 L^{-1}VL^{-\mathsf T} = \sigma^2 I_n$, and the proof goes through. A program uses the [[cholesky-factorization|Cholesky factor]] of @thm:cholesky, which is triangular and cheap, rather than the symmetric square root.
 
 ::: example ex:nlm-spring-wls (The spring with a spread that grows with the load)

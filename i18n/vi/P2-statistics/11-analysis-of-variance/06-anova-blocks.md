@@ -1,7 +1,7 @@
 ---
 title: "Các khối"
 source: content/P2-statistics/11-analysis-of-variance/06-anova-blocks.md
-source_hash: "9429d850"
+source_hash: "0df0e31c"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ $$ F = \Big(\frac{\overline{d}}{s_d/\sqrt b}\Big)^2 . $$
 Với $k = 2$, $\overline{Y}_{1\cdot} - \overline{Y} = \frac{\overline{d}}{2}$ và $\overline{Y}_{2\cdot} - \overline{Y} = -\frac{\overline{d}}{2}$, nên $\operatorname{SS}_{\text{tr}} = 2b\frac{\overline{d}^2}{4} = \frac{b\overline{d}^2}{2}$. Phần dư của đơn vị $(1, j)$ là
 $$ Y_{1j} - \tfrac12(Y_{1j} + Y_{2j}) - \overline{Y}_{1\cdot} + \overline{Y} = \tfrac12 d_j - \tfrac12\overline{d} , $$
 và phần dư của $(2, j)$ là số đối của nó. Vậy $\operatorname{SSE} = \frac12\sum_j (d_j - \overline{d})^2 = \frac{(b - 1)s_d^2}{2}$ với $b - 1$ bậc tự do. Khi đó $F = \frac{b\overline{d}^2/2}{s_d^2/2} = \frac{b\overline{d}^2}{s_d^2}$.
+:::
+
+::: lean prop:anova-paired-as-block
 :::
 
 ::: example ex:anova-sleep-blocks (Dữ liệu giấc ngủ của Student)

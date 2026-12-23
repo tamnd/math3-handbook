@@ -12,12 +12,18 @@ Let $K \subseteq L$ be number fields. An ideal $\mathfrak{a}$ of $\mathcal{O}_K$
 Let $K \subseteq L$ be number fields and $\mathfrak{a}$ a nonzero fractional ideal of $\mathcal{O}_K$. Then $\mathfrak{a}\mathcal{O}_L \cap K = \mathfrak{a}$. So different ideals of $\mathcal{O}_K$ generate different ideals of $\mathcal{O}_L$.
 :::
 
+::: lean lem:idfn-extension
+:::
+
 The proof is @exr:idfn-extension. For an arbitrary extension of rings the lemma is false: every nonzero ideal of $\mathbb{Z}$ generates the whole ring $\mathbb{Q}$.
 
 ## A number for each ideal
 
 ::: definition def:idfn-ideal-number (Ideal number)
 Let $\mathfrak{a}$ be a nonzero ideal of $\mathcal{O}_K$. An **ideal number** for $\mathfrak{a}$ is an integer $\beta$ of a number field $L$ that contains $K$, such that $\mathfrak{a}\mathcal{O}_L = \beta\mathcal{O}_L$.
+:::
+
+::: lean def:idfn-ideal-number
 :::
 
 ::: theorem thm:idfn-ideal-numbers (Ideals become numbers) {lean="none: the proof adjoins an m-th root of an element, bounds the degree of the extension and factors the ideal in the larger ring of integers, a long argument that Mathlib does not have"}

@@ -14,6 +14,9 @@ For $d < 0$ the units are few. A unit has norm $1$, so it lies on the unit circl
 A quadratic field $K$ is a **norm-Euclidean field** if for all $\alpha, \beta \in \mathcal{O}_K$ with $\beta \neq 0$ there are $\kappa, \rho \in \mathcal{O}_K$ with $\alpha = \kappa\beta + \rho$ and $\lvert \operatorname{N}(\rho) \rvert < \lvert \operatorname{N}(\beta) \rvert$.
 :::
 
+::: lean def:qfld-norm-euclidean
+:::
+
 Divide by $\beta$. The condition says that every $\xi \in K$ has an integer $\kappa$ with $\lvert \operatorname{N}(\xi - \kappa) \rvert < 1$. In a norm-Euclidean field every ideal is principal, since a nonzero element of least $\lvert \operatorname{N} \rvert$ in the ideal divides the other elements.
 
 Let $d < 0$. Then $\operatorname{N}(\xi - \kappa) = \lvert \xi - \kappa \rvert^2$ is the square of a distance in the plane. So $K$ is norm-Euclidean exactly when the open unit discs around the integers cover all points of $K$. @fig:qfld-euclidean shows a field for which they do and one for which they do not.

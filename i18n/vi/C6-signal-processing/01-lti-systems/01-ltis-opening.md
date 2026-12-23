@@ -1,7 +1,7 @@
 ---
 title: "Làm trơn một bản ghi có nhiễu"
 source: content/C6-signal-processing/01-lti-systems/01-ltis-opening.md
-source_hash: "bf07b29f"
+source_hash: "eebeed2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:ltis-signal (Tín hiệu theo thời gian rời rạc)
 Một [tín hiệu]{.idx} theo thời gian rời rạc là một hàm $x \colon \mathbb{Z} \to \mathbb{C}$. Ta viết các giá trị của nó với dấu ngoặc vuông, $x[n]$, và gọi $n$ là thời điểm, $x[n]$ là một mẫu. Một tín hiệu là [hữu hạn]{.idx} nếu chỉ có hữu hạn mẫu khác $0$. [Năng lượng]{.idx} của $x$ là $\sum_n \lvert x[n] \rvert^2$, một số hoặc $\infty$. Với $1 \le p < \infty$, $\ell^p$ là không gian các tín hiệu mà $\lVert x \rVert_p = \big( \sum_n \lvert x[n] \rvert^p \big)^{1/p}$ hữu hạn. Không gian $\ell^\infty$ gồm các tín hiệu bị chặn, với $\lVert x \rVert_\infty = \sup_n \lvert x[n] \rvert$. Phép dời $S$ làm trễ một tín hiệu một bước: $(Sx)[n] = x[n-1]$.
+:::
+
+::: lean def:ltis-signal
 :::
 
 Trong cuốn sách này $\ell^p$ nghĩa là $\ell^p(\mathbb{Z})$ với giá trị phức, trừ khi một chương nói khác. Đó là không gian $L^p$ của độ đo đếm trên $\mathbb{Z}$. Vậy các bất đẳng thức Hölder và Minkowski đúng, và $\ell^p$ là một [[banach-space]]. Các tín hiệu có năng lượng hữu hạn là các tín hiệu trong $\ell^2$, một không gian Hilbert với $\langle x, y \rangle = \sum_n \overline{x[n]}\, y[n]$.
@@ -42,6 +45,9 @@ Bản ghi của @fig:ltis-smoothers là $x[n] = \cos \frac{2\pi n}{100} + w[n]$.
 
 ::: definition def:ltis-lti (Hệ tuyến tính bất biến theo thời gian)
 Cho $V$ là một không gian vectơ các tín hiệu với $S(V) = V$. Một [hệ]{.idx} trên $V$ là một ánh xạ $T$ từ $V$ vào tập các tín hiệu. Một **hệ tuyến tính bất biến theo thời gian** là một ánh xạ tuyến tính $T$ với $T(Sx) = S(Tx)$ với mọi $x \in V$.
+:::
+
+::: lean def:ltis-lti
 :::
 
 Tuyến tính nghĩa là ta được tách một đầu vào thành nhiều phần rồi cộng các đầu ra. Bất biến theo thời gian nghĩa là khi đầu vào bị trễ thì đầu ra trễ đúng chừng ấy và không thay đổi gì khác. Ta viết LTI, từ cụm từ tiếng Anh *linear time-invariant*, thay cho *tuyến tính bất biến theo thời gian*.

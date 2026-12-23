@@ -1,7 +1,7 @@
 ---
 title: Các tập không tách được
 source: content/F5-computability/08-computably-enumerable/07-cenum-inseparable.md
-source_hash: "b8746b61"
+source_hash: "6702bb33"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hai tập c.e. rời nhau $A$ và $B$ cho hai chương trình, một chương tr
 
 ::: definition def:cenum-inseparable (Không tách được bằng tập quyết định được)
 Một tập quyết định được $C$ *tách* các tập rời nhau $A, B \subseteq \mathbb{N}$ nếu $A \subseteq C$ và $B \cap C = \emptyset$. Các tập $A$ và $B$ là **không tách được bằng tập quyết định được** nếu không tập quyết định được nào tách chúng.
+:::
+
+::: lean def:cenum-inseparable
 :::
 
 Nếu $A$ không quyết định được, thì $A$ và $\overline{A}$ không tách được bằng tập quyết định được, vì tập duy nhất tách chúng là $A$. Trường hợp đáng chú ý là hai tập c.e. có hợp bỏ sót vô hạn số.
@@ -22,6 +25,9 @@ là c.e., rời nhau và không tách được bằng tập quyết định đư
 
 ::: proof
 $A$ là miền xác định của hàm chạy $P_e$ trên $e$ và dừng nếu đầu ra là $0$, và lặp mãi trong trường hợp ngược lại. Vậy $A$ là c.e., và $B$ là c.e. theo cùng cách. Chúng rời nhau, vì $\varphi_e(e)$ có nhiều nhất một giá trị. Giả sử một tập quyết định được $C$ tách chúng. Hàm $\chi_C$ toàn phần và tính được; cho $c$ là một chỉ số của nó. Nếu $c \in C$, thì $\varphi_c(c) = 1$, nên $c \in B$, tập này rời với $C$. Nếu $c \notin C$, thì $\varphi_c(c) = 0$, nên $c \in A \subseteq C$. Cả hai trường hợp đều không thể xảy ra.
+:::
+
+::: lean thm:cenum-inseparable
 :::
 
 Chứng minh là lập luận đường chéo của @thm:halt-halting với một điểm xoay. Chương trình $c$ được hỏi về chính nó, và tập tách dự đoán điều ngược lại với điều $c$ làm. @fig:cenum-inseparable vẽ lập luận này. Cả $A$ lẫn $B$ đều không quyết định được: một tập $A$ quyết định được sẽ tách chúng, và phần bù của một tập $B$ quyết định được cũng vậy.

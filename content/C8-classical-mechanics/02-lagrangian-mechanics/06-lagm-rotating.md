@@ -22,6 +22,9 @@ $$ m(\mathbf{y}'' + \boldsymbol{\Omega} \times \mathbf{y}') = -m\,\boldsymbol{\O
 which is @eq:lagm-frame-equation.
 :::
 
+::: lean prop:lagm-rotating-frame
+:::
+
 The second term on the right is the **Coriolis force** $-2m\,\boldsymbol{\Omega} \times \mathbf{y}'$ [@coriolis1835]. It acts only on a point that moves in the turning frame, and it is orthogonal to the velocity, so it does no work. The third term is the centrifugal force. It points away from the axis, has the size $m\Omega^2$ times the distance from the axis, and equals $\nabla\bigl( \frac12 m\lvert\boldsymbol{\Omega} \times \mathbf{y}\rvert^2 \bigr)$. The energy function is
 $$ E = \tfrac12 m\lvert\mathbf{y}'\rvert^2 + U(\mathbf{y}) - \tfrac12 m\lvert\boldsymbol{\Omega} \times \mathbf{y}\rvert^2 , $$ {#eq:lagm-frame-energy}
 so the centrifugal force has a potential, and the Coriolis force does not occur in $E$.
@@ -38,6 +41,9 @@ $$ V(q) = -\frac{g}{R}\cos q - \frac{\Omega^2}{2}\sin^2 q . $$ {#eq:lagm-hoop-po
 ::: proposition prop:lagm-hoop (The equilibria of the bead)
 1. If $\Omega^2 \le g/R$, the equilibria in $(-\pi, \pi]$ are $0$ and $\pi$. The lowest point $0$ is stable, and $\pi$ is unstable.
 2. If $\Omega^2 > g/R$, there are two more equilibria $\pm q_*$ with $\cos q_* = g/(R\Omega^2)$. They are stable, and $0$ and $\pi$ are unstable. Small oscillations about $\pm q_*$ have the frequency $\Omega\sin q_*$.
+:::
+
+::: lean prop:lagm-hoop
 :::
 
 You prove this in @exr:lagm-hoop. So the lowest point loses its stability when the speed passes $\sqrt{g/R}$, and two new stable points leave it. This is the [[pitchfork-bifurcation|pitchfork bifurcation]] of N4 in a mechanical system. @fig:lagm-hoop shows the equilibria for all speeds.

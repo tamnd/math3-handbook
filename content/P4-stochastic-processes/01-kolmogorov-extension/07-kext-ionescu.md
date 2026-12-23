@@ -33,6 +33,9 @@ This is part 2.
 *Step 4: chains.* With $P_n(x, \cdot) = P(x_n, \cdot)$, @eq:kext-it-fdd is @eq:mkv-fdd, and part 2 gives @eq:mkv-chain.
 :::
 
+::: lean thm:kext-ionescu-tulcea
+:::
+
 Ionescu-Tulcea proved the theorem with no condition on $E$ [@ionescutulcea1949], by integrating over one coordinate at a time in place of compact sets. P3 stated this general form. The Polish case covers the countable sets of Chapter 2, the line and $\mathbb{R}^d$. Conversely, for $S = \mathbb{R}$ and $T = \mathbb{N}$ the theorem gives the extension theorem, since each $\lambda_{n+1}$ splits as $\lambda_n$ and a kernel $P_n$ by @thm:cexp-regular-exists (@exr:kext-extension-from-it). This split holds on each Polish space, but P3 does not prove it.
 
 ::: example ex:kext-polya-kernels (Pólya's urn by kernels)

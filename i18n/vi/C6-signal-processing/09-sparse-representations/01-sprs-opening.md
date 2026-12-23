@@ -1,7 +1,7 @@
 ---
 title: "Vectơ thưa và xấp xỉ tốt nhất"
 source: content/C6-signal-processing/09-sparse-representations/01-sprs-opening.md
-source_hash: "7244e508"
+source_hash: "b7c5862b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một âm thuần cần một số hạng trong cơ sở Fourier và cần mọi
 Cho $x \in \mathbb{K}^N$. Giá của nó là $\operatorname{supp} x = \{ j : x_j \ne 0 \}$, và $\lVert x \rVert_0$ là số phần tử của giá. Vectơ $x$ là một **vectơ thưa** với nhiều nhất $k$ thành phần khác không, hay **k-thưa**, nếu $\lVert x \rVert_0 \le k$. Một **xấp xỉ k số hạng tốt nhất** của $x$ là một vectơ $k$-thưa $z$ có sai số $\lVert x - z \rVert$ nhỏ nhất. Sai số này là
 $$ \sigma_k(x) = \min \{ \lVert x - z \rVert : \lVert z \rVert_0 \le k \} . $$ {#eq:sprs-sigma}
 Với sai số theo chuẩn 1 ta viết $\sigma_k(x)_1 = \min \{ \lVert x - z \rVert_1 : \lVert z \rVert_0 \le k \}$.
+:::
+
+::: lean def:sprs-sparse
 :::
 
 Số $\lVert x \rVert_0$ không phải là một chuẩn, dù nó được viết giống một chuẩn: $\lVert 2x \rVert_0 = \lVert x \rVert_0$. Nhưng $\lVert x + z \rVert_0 \le \lVert x \rVert_0 + \lVert z \rVert_0$.

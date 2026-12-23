@@ -1,7 +1,7 @@
 ---
 title: Hàm ẩn một biến
 source: content/N2-multivariable-calculus/08-inverse-implicit/04-inv-implicit-two.md
-source_hash: "f8f5738f"
+source_hash: "4f6bffb3"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Khi đó có các khoảng mở $I$ với $a \in I$ và $J$ với $b \in J$, v�
 $$ F(x, y) = 0 \iff y = \varphi(x) . $$
 Đạo hàm của $\varphi$ là
 $$ \varphi'(x) = -\frac{F_x\big(x, \varphi(x)\big)}{F_y\big(x, \varphi(x)\big)} \quad \text{với mọi } x \in I . $$ {#eq:inv-implicit-derivative}
+:::
+
+::: lean thm:implicit-function-two-variables
 :::
 
 ::: figure fig:inv-implicit-curve {fig=n2-implicit-curve width=0.95}

@@ -14,6 +14,9 @@ The factor $(\lvert x \rvert + \lvert y \rvert)/\lvert x - y \rvert$ is large wh
 The subtraction of two approximate numbers $\hat{x}$ and $\hat{y}$ of the same sign with $\lvert x - y \rvert \ll \lvert x \rvert + \lvert y \rvert$ is a **catastrophic cancellation** when the errors of $\hat{x}$ and $\hat{y}$ are large compared with $x - y$. Then the leading digits of $\hat{x}$ and $\hat{y}$ agree and cancel, and the digits that remain are mostly the old errors.
 :::
 
+::: lean def:flp-cancellation
+:::
+
 In the example, $\operatorname{fl}(\cos x)$ has the error $3.9 \cdot 10^{-17}$ and $1 - \cos x \approx 7.2 \cdot 10^{-17}$, so @eq:flp-cancel allows a relative error near 1.
 
 A non-example: if $x$ and $y$ are exact numbers of $F$, then $\varepsilon = 0$, and by @lem:flp-sterbenz their difference is exact when they are within a factor 2. This benign cancellation loses nothing. But $1.000001 - 1$ is wrong in about the tenth digit, because the input $1.000001$ was rounded when it was read.
@@ -56,6 +59,9 @@ $$ \hat{x}_i = x_i (1 + \rho_i) , \qquad \lvert \rho_i \rvert \le \frac{\epsilon
 The computed square root is $\sqrt{d (1 + \epsilon)} \, (1 + \delta_1) = \sqrt{d} \, (1 + \eta)$ with $\lvert \eta \rvert \le \epsilon_d/2 + u + O(u^2 + \epsilon_d^2)$, since $\sqrt{1 + \epsilon} = 1 + \epsilon/2 + O(\epsilon^2)$. The numbers $b$ and $\operatorname{sign}(b) \sqrt{d}$ have the same sign, so the sum in @eq:flp-q has the size $\lvert b \rvert + \sqrt{d}$, and the computed sum is
 $$ \bigl( \lvert b \rvert + \sqrt{d} (1 + \eta) \bigr)(1 + \delta_2) = \bigl( \lvert b \rvert + \sqrt{d} \bigr) \Bigl( 1 + \frac{\sqrt{d}}{\lvert b \rvert + \sqrt{d}} \, \eta \Bigr) (1 + \delta_2) $$
 up to its sign. The fraction is at most 1. The division by 2 is exact, so $\hat{q} = q(1 + \rho)$ with $\lvert \rho \rvert \le \epsilon_d/2 + 2u + O(u^2 + \epsilon_d^2)$. Then $\hat{x}_1 = (q/a)(1 + \rho)(1 + \delta_3)$ and $\hat{x}_2 = (c/q)(1 + \delta_4)/(1 + \rho)$, and both relative errors are at most $\epsilon_d/2 + 3u$ to first order.
+:::
+
+::: lean prop:flp-quadratic-stable
 :::
 
 When $ac \le 0$ the discriminant adds two nonnegative terms and $\epsilon_d \le 2u + u^2$. When $0 < 4ac \le b^2/2$, @eq:flp-cancel gives $\epsilon_d \le 4u$ to first order. So the roots have relative errors of at most about $5u$. Only when $b^2 \approx 4ac$ does the discriminant cancel; the roots are then near a double root, where every method loses digits (@sec:flp-conditioning). @fig:flp-quadratic shows both formulas for $x^2 + bx + 1$.

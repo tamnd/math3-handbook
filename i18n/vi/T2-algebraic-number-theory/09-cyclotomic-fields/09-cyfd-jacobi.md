@@ -1,7 +1,7 @@
 ---
 title: "Tổng Jacobi và một đường cong bậc ba"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/09-cyfd-jacobi.md
-source_hash: "4643d29d"
+source_hash: "2fe005ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Ta gọi **tổng Jacobi** của hai đặc trưng $\chi$ và $\psi$ của $\mat
 $$ J(\chi, \psi) = \sum_{t \in \mathbb{F}_p}\chi(t)\psi(1 - t) . $$ {#eq:cyfd-jacobi}
 :::
 
+::: lean def:cyfd-jacobi
+:::
+
 Nếu các giá trị của $\chi$ và $\psi$ là các căn bậc $n$ của đơn vị thì $J(\chi, \psi)$ là một số nguyên chia đường tròn trong $\mathbb{Z}[\zeta_n]$. Giá trị tuyệt đối của nó được biết trong mọi trường hợp.
 
 ::: proposition prop:cyfd-jacobi (Các giá trị của tổng Jacobi)
@@ -29,6 +32,9 @@ Cho $\chi$ và $\psi$ là các đặc trưng không tầm thường của $\math
 (c) $g(\chi)g(\bar\chi) = \chi(-1)p$ và $\lvert g(\chi) \rvert = \sqrt p$.
 
 (d) Nếu $\chi\psi \neq \chi_0$ thì $g(\chi)g(\psi) = J(\chi, \psi)\,g(\chi\psi)$ và $\lvert J(\chi, \psi) \rvert = \sqrt p$.
+:::
+
+::: lean prop:cyfd-jacobi
 :::
 
 @exr:cyfd-jacobi yêu cầu chứng minh này. Mọi phần là các phép đổi thứ tự lấy tổng. @fig:cyfd-jacobi cho thấy phần (d) với các đặc trưng cấp $3$.

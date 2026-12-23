@@ -93,6 +93,9 @@ func Embed(rng *rand.Rand, u, v, h float64) (t, level float64) {
 ```
 :::
 
+::: lean alg:dnsk-embed
+:::
+
 In $20000$ runs with the time step $0.01$ and seed $3$, the values $-1, 0, 2$ come with the fractions 0.4013, 0.4009 and 0.1977, and the mean of $\tau$ is 1.199. The program gives the end of the time step as $\tau$, which is a little too late.
 
 ## The embedded walk is close to the path

@@ -8,6 +8,9 @@ The four-point model of @sec:hax-incidence satisfies the incidence axioms and Pl
 An affine plane is an incidence geometry in which, for each line $\ell$ and each point $P$ not on $\ell$, exactly one line through $P$ is parallel to $\ell$. A **finite affine plane** is an affine plane with finitely many points.
 :::
 
+::: lean def:hax-affine-plane
+:::
+
 ## The plane over a field
 
 Let $K$ be a [[field]] with $q$ elements. The affine plane over $K$ has the points $(x, y)$ with $x, y \in K$, and two kinds of lines: for each $m, b \in K$ the line $y = mx + b$, and for each $c \in K$ the line $x = c$.

@@ -68,6 +68,9 @@ The projection of $\mathbf{y}$ onto $V_T$ is the vector $\mathbf{m}$ of the grou
 2. Under $H_0$, $\boldsymbol{\mu} = \mu\mathbf{1}$ lies in $V_0$, so $(P_T - P_0)\mathbf{Y} = \sigma(P_T - P_0)\mathbf{Z}$. The same theorem with the projection onto $L$ gives $\frac{\operatorname{SSB}}{\sigma^2} \sim \chi^2(k - 1)$. It is a function of the group means, so it is independent of $\operatorname{SSW}$ by part 1. Then $F = \frac{(\operatorname{SSB}/\sigma^2)/(k - 1)}{(\operatorname{SSW}/\sigma^2)/(N - k)}$ is the ratio of @def:sdist-f, and $\sigma$ cancels.
 :::
 
+::: lean thm:anova-f-null
+:::
+
 The **F test** rejects $H_0$ at the level $\alpha$ when $F > F_{k-1,N-k,\alpha}$, and its p-value is $\mathbb{P}(F' \ge F)$ for $F' \sim F(k - 1, N - k)$. The test is one-sided: differences between the means make $\operatorname{SSB}$ large, and nothing makes it small. @fig:anova-f-null compares simulated values of $F$ with the density.
 
 ::: figure fig:anova-f-null {fig=p2-anova-f-null width=0.8}

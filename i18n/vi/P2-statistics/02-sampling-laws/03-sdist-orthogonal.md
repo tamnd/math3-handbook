@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ trực giao của vectơ chuẩn
 source: content/P2-statistics/02-sampling-laws/03-sdist-orthogonal.md
-source_hash: "adc87af1"
+source_hash: "2c4ed915"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Cho $\mathbf{Z}$ là một vectơ chuẩn tắc trong $\mathbb{R}^n$ và cho $P_
 
 ::: proof
 Xếp chồng các vectơ thành một vectơ $B\mathbf{Z}$ có độ dài $mn$, trong đó $B$ là ma trận cỡ $mn \times n$ gồm các khối $P_1, \ldots, P_m$ đặt chồng lên nhau. Theo @thm:sdist-mvn-affine, $B\mathbf{Z}$ có phân phối chuẩn với ma trận hiệp phương sai $BB^{\mathsf T}$, có khối $(i, j)$ là $P_iP_j^{\mathsf T} = P_iP_j$. Với $i \ne j$, khối này bằng 0, nên các khối $P_j\mathbf{Z}$ độc lập theo @thm:sdist-mvn-independence. Khối $(j, j)$ là $P_j^2 = P_j$.
+:::
+
+::: lean cor:sdist-independent-projections
 :::
 
 Với dữ liệu chuẩn, các phần không tương quan của dữ liệu mang thông tin độc lập. Với một mẫu có kỳ vọng $\mu\mathbf{1}$, hình chiếu lên đường thẳng của $\mathbf{1} = (1, \ldots, 1)^{\mathsf T}$ chứa $\overline{X}$, và hình chiếu lên phần bù trực giao của nó chứa các độ lệch $X_i - \overline{X}$. @sec:sdist-normal-sample dùng đúng cách tách này.

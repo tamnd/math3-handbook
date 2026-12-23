@@ -12,12 +12,18 @@ $$ S(q) = \int_a^b L(q(t), q'(t), t) \, dt . $$ {#eq:varp-functional}
 We call $S$ the [functional]{.idx} of the Lagrangian $L$, and we call these curves admissible.
 :::
 
+::: lean def:varp-functional
+:::
+
 We write $L_q = (L_{q^1}, \dots, L_{q^n})$ and $L_v = (L_{v^1}, \dots, L_{v^n})$, and $L_q \cdot h = \sum_i L_{q^i} h^i$. As in Chapter 2, $q$ and $v$ are independent variables of $L$. We take the partial derivatives first and put $v = q'(t)$ after that.
 
 The set $W$ matters. For the length of a curve in the plane, $L = \lvert v \rvert$. This function is not differentiable at $v = 0$, so $W$ is the set $v \ne 0$, and the admissible curves are the regular ones. For the time of descent $W$ also needs $y > 0$, so the start of the bead is outside of it. We must treat that point separately.
 
 ::: definition def:varp-variation (Variation with fixed ends)
 Let $q \colon [a, b] \to \mathbb{R}^n$ be a $C^1$ curve. A variation of $q$ is a family of curves $q_s$, for $\lvert s \rvert < \varepsilon$, with $q_0 = q$, for which $Q(s, t) = q_s(t)$ has continuous partial derivatives $\partial_s Q$, $\partial_t Q$ and $\partial_s\partial_t Q$. Its variation field is $h(t) = \partial_s Q(0, t)$. It is a **variation with fixed ends** if $q_s(a) = q(a)$ and $q_s(b) = q(b)$ for all $s$. Then $h(a) = h(b) = 0$.
+:::
+
+::: lean def:varp-variation
 :::
 
 In @fig:varp-variation the curves of a variation share both ends.
@@ -45,10 +51,16 @@ $$ \partial_s \varphi = L_q \cdot \partial_s Q + L_v \cdot \partial_s\partial_t 
 Put $t = a + (b - a)\tau$ and use @lem:li-differentiate-under on $0 \le \tau \le 1$. So $S(q_s)$ is differentiable, with the derivative $\int_a^b \partial_s\varphi \, dt$. At $s = 0$ we have $\partial_s Q = h$ and $\partial_s\partial_t Q = h'$, which is @eq:varp-first-variation. When $L_v$ is $C^1$ along $q$, integrate $L_v \cdot h'$ by parts (@thm:integration-by-parts).
 :::
 
+::: lean thm:varp-first-variation
+:::
+
 The derivative depends on the family only through $h$. It is linear in $h$, and we call it the first variation of $S$ at $q$.
 
 ::: definition def:varp-stationary (Stationary curve)
 An admissible curve $q$ is a **stationary curve** of $S$ if $\delta S(q)[h] = 0$ for each $C^1$ field $h$ with $h(a) = h(b) = 0$. Equivalently, the derivative of $S(q_s)$ at $s = 0$ is $0$ for each variation with fixed ends.
+:::
+
+::: lean def:varp-stationary
 :::
 
 An older name is extremal. If $S(q)$ is the least value of $S$ among the admissible curves with the ends of $q$, then $S(q_s)$ has a minimum at $s = 0$, and $q$ is stationary. The converse is false, as @sec:varp-hamilton shows.
@@ -69,6 +81,9 @@ A stationary curve gives $\int (L_q - \frac{d}{dt}L_v) \cdot h \, dt = 0$ for ma
 
 ::: lemma lem:varp-fundamental (Fundamental lemma)
 Let $f \colon [a, b] \to \mathbb{R}^n$ be continuous, with $\int_a^b f \cdot h \, dt = 0$ for each smooth $h \colon [a, b] \to \mathbb{R}^n$ that vanishes near $a$ and near $b$. Then $f = 0$.
+:::
+
+::: lean lem:varp-fundamental
 :::
 
 The idea is to choose $h$ as a bump near one point, as in @fig:varp-bump.

@@ -10,6 +10,9 @@ The register machine has the simplest memory one can imagine: a row of boxes, ea
 A **register machine** has infinitely many registers $R_0, R_1, R_2, \dots$. Each register holds a natural number, and at each moment all but finitely many registers hold $0$. The machine runs a program, and it keeps the number of the next instruction of the program, which we call $\ell$.
 :::
 
+::: lean def:rgm-machine
+:::
+
 We write $R_r$ both for the register and for the number in it. The registers have no bound: a register can hold $10^{100}$ as well as $3$, and a program can use as many registers as it names. This is the absence of a bound fixed in advance that @sec:rgm-algorithms asks of an algorithm. A program names only finitely many registers, so each run uses finitely many.
 
 ::: definition def:rgm-program (Program)
@@ -20,6 +23,9 @@ An instruction is one of the following, where $r$ and $k$ are natural numbers:
 3. $\mathrm{halt}$: stop.
 
 A **program** is a finite list $I_1, I_2, \dots, I_n$ of instructions, with $n \ge 0$. The number $j$ of $I_j$ is its place in the list, and the next instruction after $I_j$ is $I_{j + 1}$.
+:::
+
+::: lean def:rgm-program
 :::
 
 @fig:rgm-instructions draws the three instructions as boxes. An increment has one exit and a decrement has two: the test "is $R_r$ zero?" chooses between them. A program in this sense is also called a register program, when the context has other kinds of program.
@@ -40,6 +46,9 @@ Let $P = I_1, \dots, I_n$ be a program.
 3. If the configuration $c$ is not halting, one *step* carries out $I_\ell$ as in @def:rgm-program and gives the next configuration $c'$. A halting configuration has no next configuration.
 4. The *run* of $P$ on the input $x_1, \dots, x_k$ starts from the configuration $c_0 = (1; 0, x_1, \dots, x_k, 0, \dots, 0)$, with the input in $R_1, \dots, R_k$ and $0$ in every other register, and takes steps $c_0, c_1, c_2, \dots$ as long as it can. The run *halts* after $t$ steps if $c_t$ is halting. Otherwise the run is infinite.
 5. The **trace of a computation** is the list $c_0, c_1, \dots$ of the configurations of a run, finite when the run halts and infinite when it does not.
+:::
+
+::: lean def:rgm-configuration
 :::
 
 A run is fixed by the program and the input: each configuration that is not halting has exactly one next configuration. This is the requirement of @sec:rgm-algorithms that each step be fixed by the instructions and the current data. A jump to a number that is not the number of an instruction is allowed, and it halts the run, like $\mathrm{halt}$. In particular the empty program, with $n = 0$, halts at once on every input.
@@ -88,6 +97,9 @@ On every input $x, y$, the program Add of @eq:rgm-add halts after $3x + 3y + 2$ 
 
 ::: proof
 We count the steps of the first loop by induction. If the configuration is $(1; a, b, y, 0)$ with $b > 0$, three steps lead to $(1; a + 1, b - 1, y, 0)$: instruction 1 subtracts, instruction 2 adds and instruction 3 jumps back. From $(1; 0, x, y, 0)$, after $3x$ steps the configuration is $(1; x, 0, y, 0)$, and one more step jumps to $(4; x, 0, y, 0)$. In the same way, $3y$ steps lead from there to $(4; x + y, 0, 0, 0)$, and one more step jumps to $(7; x + y, 0, 0, 0)$, which is halting. The run takes $3x + 1 + 3y + 1$ steps.
+:::
+
+::: lean prop:rgm-add
 :::
 
 On the input $3, 2$ the run takes $3 \cdot 3 + 3 \cdot 2 + 2 = 17$ steps, as @fig:rgm-opening shows. The test `ExampleWriteTrace` of the package prints the same trace, row by row, and checks it.

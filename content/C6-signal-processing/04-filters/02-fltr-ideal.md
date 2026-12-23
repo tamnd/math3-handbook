@@ -8,6 +8,9 @@ title: The ideal low-pass filter
 Let $0 < \omega_c < \pi$. The **ideal low-pass filter** with the cutoff $\omega_c$ is the bounded system on $\ell^2$ that multiplies $\hat x$ by the function $m$ of period $2\pi$ with $m(\omega) = 1$ for $\lvert \omega \rvert \le \omega_c$ and $m(\omega) = 0$ for $\omega_c < \lvert \omega \rvert \le \pi$.
 :::
 
+::: lean def:fltr-ideal
+:::
+
 This is one of the systems of @thm:ltis-multiplier. Its impulse response has the Fourier coefficients of $m$ as samples:
 $$ h[n] = \frac{1}{2\pi} \int_{-\omega_c}^{\omega_c} e^{in\omega}\, d\omega = \frac{\sin \omega_c n}{\pi n} \quad (n \ne 0), \qquad h[0] = \frac{\omega_c}{\pi} . $$ {#eq:fltr-ideal-taps}
 For $\omega_c = \frac{\pi}{2}$ the taps are $\frac12$ at $0$, then $\frac1\pi, 0, -\frac{1}{3\pi}, 0, \frac{1}{5\pi}, \dots$ on both sides.

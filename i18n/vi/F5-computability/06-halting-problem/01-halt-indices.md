@@ -1,7 +1,7 @@
 ---
 title: Chương trình như những con số
 source: content/F5-computability/06-halting-problem/01-halt-indices.md
-source_hash: "5a4ba783"
+source_hash: "d3eb22cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 1 đã gán cho mọi chương trình thanh ghi một số, và cho m�
 Cho $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ tính được. Một số $e$ với $\varphi^{(k)}_e = f$ là một **chỉ số** của $f$. Miền xác định của $\varphi_e$ là
 $$ W_e = \{ x \in \mathbb{N} : \varphi_e(x) \downarrow \}, $$
 tập các đầu vào mà $P_e$ dừng trên đó.
+:::
+
+::: lean def:halt-index
 :::
 
 @fig:halt-numbering liệt kê hai mươi chương trình đầu tiên. Phần lớn chúng dừng ngay. $P_2$ là $\mathrm{inc}(0)$ và tính hằng số $1$, nên $W_2 = \mathbb{N}$. Xa hơn, $P_{22} = \mathrm{dec}(0, 1)$ lặp mãi trên mọi đầu vào, nên $W_{22} = \emptyset$. $P_{56} = \mathrm{dec}(1, 1)$ lặp mãi đúng khi $x = 0$, nên $W_{56} = \{ x : x \ge 1 \}$, và $P_{3566} = \mathrm{dec}(1, 0), \mathrm{dec}(0, 2)$ chỉ dừng trên $0$, nên $W_{3566} = \{ 0 \}$. Các số tăng nhanh theo độ dài của chương trình: chương trình Add của Chương 1 có bảy lệnh và một số có $99$ chữ số.
@@ -30,6 +33,9 @@ Có một hàm đệ quy nguyên thủy $\operatorname{pad}$ với $\varphi^{(k)
 Gọi $\operatorname{pad}(e)$ là số của $P_e$ theo sau bởi một lệnh $\mathrm{halt}$. Nếu $P_e$ có $n$ lệnh thì chương trình mới có $\mathrm{halt}$ làm lệnh thứ $n + 1$. Một lần chạy của $P_e$ dừng tại một lệnh $\mathrm{halt}$ hoặc tại một số thứ tự lệnh nằm ngoài $1, \dots, n$, và chương trình mới cũng dừng tại mỗi chỗ đó, vì lệnh thứ $n + 1$ là $\mathrm{halt}$. Vậy các lần chạy trùng nhau từng bước một.
 
 Trên các mã, $\operatorname{pad}$ thay số $0$ trong cùng của $e = 1 + \pi(a_1, 1 + \pi(a_2, \dots 1 + \pi(a_n, 0)))$ bằng $\operatorname{code}(0) = 1$. Vì $\pi(m, n)$ tăng theo $n$, mỗi tầng lồng nhau đều tăng, và $\operatorname{pad}(e) > e$. Hàm này đệ quy nguyên thủy theo @prop:prec-coding: nó giải mã $e$, nối thêm $0$ và mã hóa lại, với các vòng lặp bị chặn bởi độ dài của $e$.
+:::
+
+::: lean prop:halt-padding
 :::
 
 Chương 1 đã yêu cầu vô hạn chỉ số trong @exr:rgm-padding; **bổ đề độn** nói thêm rằng một hàm đệ quy nguyên thủy tạo ra chúng, và hàm đó tăng. Chương 8 dùng dạng này trong định lý đệ quy.

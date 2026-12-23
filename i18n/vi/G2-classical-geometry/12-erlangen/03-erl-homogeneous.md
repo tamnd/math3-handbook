@@ -1,7 +1,7 @@
 ---
 title: Không gian thuần nhất
 source: content/G2-classical-geometry/12-erlangen/03-erl-homogeneous.md
-source_hash: "0dbc12c2"
+source_hash: "5026214c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong một hình học Klein, nhóm là đối tượng chính, và tập các 
 
 ::: definition def:erl-homogeneous-space (Không gian thuần nhất)
 Một **không gian thuần nhất** của một nhóm $G$ là một tập $X$ cùng với một tác động bắc cầu của $G$. Với một nhóm con $H$ của $G$, nhóm tác động lên tập $G / H$ các lớp kề trái của $H$ theo $g \cdot (g' H) = (g g') H$.
+:::
+
+::: lean def:erl-homogeneous-space
 :::
 
 Vậy một hình học Klein là một không gian thuần nhất cùng với một cái tên cho các hình của nó.
@@ -26,6 +29,9 @@ Cho $G$ tác động bắc cầu lên $X$, cho $x$ thuộc $X$, và cho $H = G_x
 1. Theo @thm:act-orbit-stabilizer, $\varphi$ xác định tốt và là một song ánh lên quỹ đạo của $x$, mà quỹ đạo này là $X$ vì tác động là bắc cầu. Hơn nữa $\varphi(g' g H) = (g' g) \cdot x = g' \cdot (g \cdot x)$.
 2. Một phần tử $k$ giữ cố định $g \cdot x$ khi và chỉ khi $g^{-1} k g$ giữ cố định $x$, tức là khi $k$ thuộc $g H g^{-1}$.
 3. Lớp kề $g K$ là $g \cdot K$, nên quỹ đạo của $K$ là toàn bộ $G / K$. Hơn nữa $g K = K$ khi và chỉ khi $g$ thuộc $K$.
+:::
+
+::: lean thm:erl-homogeneous
 :::
 
 Theo phần 2, các nhóm con ổn định của mọi điểm liên hợp với nhau, nên một nhóm con $H$ mô tả tất cả chúng. Với ba mặt phẳng mêtric của tập này, ta lấy điểm gốc $o$: gốc tọa độ của $\mathbb{R}^2$, và điểm $e_3 = (0, 0, 1)$ của $S^2$ và của $\mathbf{H}^2$.

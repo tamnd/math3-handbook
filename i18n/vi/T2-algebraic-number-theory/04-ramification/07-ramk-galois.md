@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng Galois"
 source: content/T2-algebraic-number-theory/04-ramification/07-ramk-galois.md
-source_hash: "9997fb33"
+source_hash: "c7a5b5a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Giả sử $\mathfrak{P}'$ không phải là nguyên tố nào trong các $\sigm
 Bây giờ cho $\sigma\mathfrak{P} = \mathfrak{P}'$. Ta áp dụng $\sigma$ vào phân tích của $\mathfrak{p}\mathcal{O}_L$. Iđêan $\mathfrak{p}\mathcal{O}_L$ không đổi, nên $\mathfrak{P}$ và $\mathfrak{P}'$ có cùng số mũ. Hơn nữa $\sigma$ cảm sinh một đẳng cấu $\mathcal{O}_L/\mathfrak{P} \cong \mathcal{O}_L/\mathfrak{P}'$ cố định $\mathcal{O}_K/\mathfrak{p}$. Vậy các bậc thặng dư bằng nhau. Khi đó @eq:ramk-fundamental là $gef = [L : K]$.
 :::
 
+::: lean thm:ramk-transitive
+:::
+
 Vậy một nguyên tố trên $5$ với $f = 1$ bên cạnh một nguyên tố với $f = 2$ chứng minh rằng $\mathbb{Q}(\sqrt[3]{2})$ không phải là Galois trên $\mathbb{Q}$.
 
 ## Phân rã và quán tính
@@ -32,6 +35,9 @@ Cho $L/K$ là Galois với nhóm $G$, và cho $\mathfrak{P}$ là một nguyên t
 $$ D(\mathfrak{P}) = \{\sigma \in G : \sigma\mathfrak{P} = \mathfrak{P}\} . $$
 Ta gọi **nhóm quán tính của một số nguyên tố** $\mathfrak{P}$ là
 $$ I(\mathfrak{P}) = \{\sigma \in G : \sigma(x) \equiv x \pmod{\mathfrak{P}} \text{ với mọi } x \in \mathcal{O}_L\} . $$
+:::
+
+::: lean def:ramk-decomposition
 :::
 
 Một phần tử của $I(\mathfrak{P})$ gửi $\mathfrak{P}$ tới $\mathfrak{P}$, nên $I(\mathfrak{P}) \subseteq D(\mathfrak{P})$. Theo @thm:ramk-transitive quỹ đạo của $\mathfrak{P}$ có $g$ phần tử, nên $\lvert D(\mathfrak{P}) \rvert = \lvert G \rvert/g = ef$. Với $\tau \in G$ các định nghĩa cho
@@ -46,6 +52,9 @@ Cho $D = D(\mathfrak{P})$ và $I = I(\mathfrak{P})$, và cho $e$ và $f$ là cá
 1. Đồng cấu $D \to \operatorname{Gal}(\ell/k)$ là toàn ánh. Vậy $\lvert D \rvert = ef$, $\lvert I \rvert = e$, và $D/I$ là cyclic cấp $f$.
 2. Nguyên tố $\mathfrak{P} \cap L^D$ có chỉ số phân nhánh $1$ và bậc thặng dư $1$ trên $\mathfrak{p}$, và $\mathfrak{P}$ là nguyên tố duy nhất của $L$ trên nó.
 3. Nguyên tố $\mathfrak{P} \cap L^D$ trơ trong $L^I$, với bậc thặng dư $f$, và $\mathfrak{P} \cap L^I$ phân nhánh hoàn toàn trong $L$, với chỉ số phân nhánh $e$.
+:::
+
+::: lean prop:ramk-decomposition
 :::
 
 Chứng minh là @exr:ramk-decomposition, với lời giải đầy đủ. @fig:ramk-tower cho thấy kết quả. Trên đường đi lên từ $K$ tới $L$, nguyên tố $\mathfrak{P}$ nhận ba số của nó lần lượt từng số một. Trước hết là số các nguyên tố, sau đó là bậc thặng dư, rồi đến sự phân nhánh.

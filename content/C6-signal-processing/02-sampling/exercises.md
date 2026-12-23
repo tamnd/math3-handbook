@@ -108,6 +108,9 @@ Write a program for @alg:smpl-sigma-delta. Take the function $f$ of @fig:smpl-si
 Mathlib's `Real.sinc x` is $\frac{\sin x}{x}$ with the value $1$ at $0$. State and prove in Lean that $|\operatorname{sinc} x| \le 1$ for all $x$, that the value at $0$ is $1$, and that `Real.sinc (π * n)` is $0$ for each integer $n \ne 0$.
 :::
 
+::: lean exr:smpl-lean
+:::
+
 ## Talk about it
 
 - A friend says: "I record at $8000$ samples per second and clean up the high tones later with a program." Explain what goes wrong.

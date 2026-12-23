@@ -1,7 +1,7 @@
 ---
 title: Kiểm định từ tính đối xứng
 source: content/P2-statistics/08-rank-permutation-tests/01-perm-symmetry.md
-source_hash: "90feb9f9"
+source_hash: "5b7e5f15"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ P(R = r) = P(R \circ \sigma = r) = P(R = r \circ \sigma^{-1}) . $$
 Khi $\sigma$ chạy qua mọi hoán vị, $r \circ \sigma^{-1}$ cũng chạy qua mọi hoán vị. Vậy cả $N!$ giá trị của $R$ có cùng xác suất, bằng $\frac{1}{N!}$.
 
 Với một mẫu i.i.d. từ một phân phối liên tục $F$, mẫu hoán đổi được, và với $i \ne j$, tính độc lập cho $P(Z_i = Z_j) = \int P(Z_j = x) \, dF(x) = 0$, vì $F$ không có nguyên tử.
+:::
+
+::: lean thm:perm-ranks-uniform
 :::
 
 Vậy mỗi hạng $R_i$ có phân phối đều trên $\{1, \dots, N\}$, với trung bình $\frac{N+1}{2}$ và phương sai $\frac{N^2 - 1}{12}$. Phân phối của một thống kê hạng dưới giả thuyết là như nhau với mọi phân phối liên tục: nó là một phép đếm trên các hoán vị. Vì lý do này, các kiểm định xây dựng trên hạng được gọi là không phụ thuộc phân phối.

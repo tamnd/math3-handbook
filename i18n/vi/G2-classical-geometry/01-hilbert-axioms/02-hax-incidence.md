@@ -1,7 +1,7 @@
 ---
 title: Liên thuộc
 source: content/G2-classical-geometry/01-hilbert-axioms/02-hax-incidence.md
-source_hash: "9d417ed3"
+source_hash: "e313cd1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một **hình học liên thuộc** là một tập mà các phần tử của n
 - I3: có ba điểm không thẳng hàng.
 :::
 
+::: lean def:hax-incidence-geometry
+:::
+
 Khi $A \ne B$, ta gọi đường thẳng đi qua $A$ và $B$ là đường thẳng $AB$. Theo I1, hai đường thẳng phân biệt có nhiều nhất một điểm chung (@exr:hax-two-lines). Hai đường thẳng song song, $\ell \parallel m$, khi chúng không có điểm chung.
 
 ## Các mô hình
@@ -24,6 +27,9 @@ Các tiên đề là những phát biểu về các khái niệm không định 
 
 ::: definition def:hax-model (Mô hình)
 Một **mô hình của một hệ tiên đề** là một cách chọn nghĩa cho mỗi khái niệm không định nghĩa sao cho mỗi tiên đề trở thành một phát biểu đúng.
+:::
+
+::: lean def:hax-model
 :::
 
 Mặt phẳng $\mathbb{R}^2$ với các đường thẳng thông thường của nó là một mô hình của I1 đến I3, và @sec:hax-cartesian chứng minh rằng nó là một mô hình của mọi tiên đề của Hilbert. Các mô hình nhỏ của @fig:hax-models và @fig:hax-fano hữu ích hơn cho các câu hỏi đầu tiên của ta.
@@ -56,6 +62,9 @@ Trong mặt phẳng Fano, hai đường thẳng bất kỳ đều gặp nhau.
 Danh sách cho thấy mỗi điểm nằm trên đúng ba đường thẳng. Cho $\ell$ là một đường thẳng và $P$ là một điểm không nằm trên $\ell$. Với mỗi điểm $Q$ trong ba điểm của $\ell$, I1 cho đường thẳng $PQ$ đi qua $P$ và $Q$. Ba đường thẳng này phân biệt: nếu một đường thẳng chứa $P$ và hai điểm của $\ell$, thì theo I1 nó là $\ell$, mà $P$ không nằm trên $\ell$. Vậy cả ba đường thẳng đi qua $P$ đều gặp $\ell$, và không đường thẳng nào đi qua $P$ song song với $\ell$. Hai đường thẳng phân biệt $\ell$ và $m$ luôn cho một cặp như vậy, với $P$ là một điểm của $m$ không nằm trên $\ell$, nên $m$ gặp $\ell$.
 :::
 
+::: lean prop:hax-fano-no-parallels
+:::
+
 ## Tính phi mâu thuẫn và tính độc lập
 
 Một mô hình trả lời hai câu hỏi về một hệ tiên đề. Câu hỏi thứ nhất là tính phi mâu thuẫn. Nếu trong các hệ quả của các tiên đề có một mâu thuẫn, thì mâu thuẫn đó sẽ đúng trong mỗi mô hình, điều này không thể xảy ra. Vậy một hệ tiên đề có một mô hình thì phi mâu thuẫn, miễn là phần toán học mà trong đó ta dựng mô hình là phi mâu thuẫn. Mô hình ba điểm là một tập hữu hạn, nên các tiên đề liên thuộc phi mâu thuẫn nếu số học của các tập hữu hạn phi mâu thuẫn.
@@ -68,6 +77,9 @@ Mỗi phát biểu trong ba phát biểu sau độc lập với I1, I2 và I3. (
 
 ::: proof
 Mỗi phát biểu đúng trong một số mô hình ở trên và sai trong các mô hình khác. Phát biểu (a) đúng trong mô hình ba điểm và mặt phẳng Fano, (b) đúng trong mô hình bốn điểm, và (c) đúng trong mô hình năm điểm.
+:::
+
+::: lean prop:hax-parallels-independent
 :::
 
 Vậy các tiên đề liên thuộc để ngỏ câu hỏi về đường song song. Mặt phẳng của Euclid, mặt cầu của Chương 7 với các điểm xuyên tâm đối được đồng nhất, và đĩa của Chương 11 đều thỏa mãn I1 đến I3, với một, không và nhiều đường song song.

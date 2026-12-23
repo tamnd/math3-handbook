@@ -1,7 +1,7 @@
 ---
 title: Đại lượng trục
 source: content/P2-statistics/05-interval-estimation/02-cint-pivots.md
-source_hash: "1405cde4"
+source_hash: "59fc67e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ là một khoảng tin cậy cho $\mu$ với mức chính xác $1 - \alpha$.
 Đại lượng trục $T = \frac{\sqrt n(\bar X_n - \mu)}{S_n}$ có phân phối $t(n - 1)$ với mọi $(\mu, \sigma)$ (@cor:sdist-t-normal-sample), và hàm phân phối của nó liên tục. Lấy $a = -t_{n-1,\alpha/2}$ và $b = t_{n-1,\alpha/2}$; phân phối đối xứng, nên mỗi đuôi có khối lượng $\frac\alpha2$. Ánh xạ $\mu \mapsto T$ giảm ngặt, và $-t_{n-1,\alpha/2} \le T \le t_{n-1,\alpha/2}$ tương đương với $\bar X_n - t_{n-1,\alpha/2} \frac{S_n}{\sqrt n} \le \mu \le \bar X_n + t_{n-1,\alpha/2} \frac{S_n}{\sqrt n}$. @thm:cint-pivot-interval cho mức.
 :::
 
+::: lean thm:cint-t-interval
+:::
+
 Đây là **khoảng t**. Điểm $t_{n-1, \alpha/2}$ lớn hơn $z_{\alpha/2}$, và phần rộng thêm là cái giá cho việc ước lượng $\sigma$. Với $\alpha = 0.05$, $t_{9, 0.025} = 2.262$, $t_{29, 0.025} = 2.045$, và giới hạn là $z_{0.025} = 1.960$.
 
 ::: example ex:cint-drug-one (Loại thuốc thứ nhất)
@@ -66,6 +69,9 @@ là một khoảng tin cậy cho $\sigma^2$ với mức chính xác $1 - \alpha$
 
 ::: proof
 Theo @thm:sdist-normal-sample, $Q = \frac{(n-1) S_n^2}{\sigma^2}$ có phân phối $\chi^2(n - 1)$ với mọi $(\mu, \sigma)$, nên nó là một đại lượng trục có hàm phân phối liên tục. Nó giảm theo $\sigma^2$, và $\chi^2_{n-1,1-\alpha/2} \le Q \le \chi^2_{n-1,\alpha/2}$ cho khoảng. Ánh xạ $\sigma^2 \mapsto \sigma$ tăng, nên các biến cố cho $\sigma^2$ và cho $\sigma$ là một.
+:::
+
+::: lean prop:cint-variance-interval
 :::
 
 ::: example ex:cint-sleep-variance (Độ phân tán của số giờ ngủ thêm)

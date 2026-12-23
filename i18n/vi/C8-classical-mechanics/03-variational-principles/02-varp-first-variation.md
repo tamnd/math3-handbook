@@ -1,7 +1,7 @@
 ---
 title: "Biến phân"
 source: content/C8-classical-mechanics/03-variational-principles/02-varp-first-variation.md
-source_hash: "2b112cfe"
+source_hash: "12aca439"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $$ S(q) = \int_a^b L(q(t), q'(t), t) \, dt . $$ {#eq:varp-functional}
 Ta gọi $S$ là [phiếm hàm]{.idx} của Lagrangian $L$, và ta gọi các đường cong này là chấp nhận được.
 :::
 
+::: lean def:varp-functional
+:::
+
 Ta viết $L_q = (L_{q^1}, \dots, L_{q^n})$ và $L_v = (L_{v^1}, \dots, L_{v^n})$, và $L_q \cdot h = \sum_i L_{q^i} h^i$. Như trong Chương 2, $q$ và $v$ là các biến độc lập của $L$. Ta lấy các đạo hàm riêng trước, rồi sau đó mới đặt $v = q'(t)$.
 
 Tập $W$ là quan trọng. Với độ dài của một đường cong trong mặt phẳng, $L = \lvert v \rvert$. Hàm này không khả vi tại $v = 0$, nên $W$ là tập $v \ne 0$, và các đường cong chấp nhận được là các đường cong chính quy. Với thời gian đi xuống, $W$ còn cần $y > 0$, nên điểm xuất phát của hạt cườm nằm ngoài nó. Ta phải xét riêng điểm đó.
 
 ::: definition def:varp-variation (Biến phân với hai đầu cố định)
 Cho $q \colon [a, b] \to \mathbb{R}^n$ là một đường cong $C^1$. Một biến phân của $q$ là một họ các đường cong $q_s$, với $\lvert s \rvert < \varepsilon$, có $q_0 = q$, mà $Q(s, t) = q_s(t)$ có các đạo hàm riêng $\partial_s Q$, $\partial_t Q$ và $\partial_s\partial_t Q$ liên tục. Trường biến phân của nó là $h(t) = \partial_s Q(0, t)$. Nó là một **biến phân với hai đầu cố định** nếu $q_s(a) = q(a)$ và $q_s(b) = q(b)$ với mọi $s$. Khi đó $h(a) = h(b) = 0$.
+:::
+
+::: lean def:varp-variation
 :::
 
 Trong @fig:varp-variation các đường cong của một biến phân có chung cả hai đầu.
@@ -49,10 +55,16 @@ $$ \partial_s \varphi = L_q \cdot \partial_s Q + L_v \cdot \partial_s\partial_t 
 Đặt $t = a + (b - a)\tau$ và dùng @lem:li-differentiate-under trên $0 \le \tau \le 1$. Vậy $S(q_s)$ khả vi, với đạo hàm $\int_a^b \partial_s\varphi \, dt$. Tại $s = 0$ ta có $\partial_s Q = h$ và $\partial_s\partial_t Q = h'$, đó là @eq:varp-first-variation. Khi $L_v$ là $C^1$ dọc theo $q$, lấy tích phân từng phần (@thm:integration-by-parts) với $L_v \cdot h'$.
 :::
 
+::: lean thm:varp-first-variation
+:::
+
 Đạo hàm này chỉ phụ thuộc vào họ thông qua $h$. Nó tuyến tính theo $h$, và ta gọi nó là biến phân thứ nhất của $S$ tại $q$.
 
 ::: definition def:varp-stationary (Đường cong dừng)
 Một đường cong chấp nhận được $q$ là một **đường cong dừng** của $S$ nếu $\delta S(q)[h] = 0$ với mỗi trường $C^1$ $h$ có $h(a) = h(b) = 0$. Một cách tương đương, đạo hàm của $S(q_s)$ tại $s = 0$ bằng $0$ với mỗi biến phân với hai đầu cố định.
+:::
+
+::: lean def:varp-stationary
 :::
 
 Một tên cũ hơn là đường cực trị. Nếu $S(q)$ là giá trị nhỏ nhất của $S$ trong các đường cong chấp nhận được có hai đầu của $q$, thì $S(q_s)$ có một cực tiểu tại $s = 0$, và $q$ là dừng. Điều ngược lại sai, như @sec:varp-hamilton cho thấy.
@@ -73,6 +85,9 @@ Một đường cong dừng cho $\int (L_q - \frac{d}{dt}L_v) \cdot h \, dt = 0$
 
 ::: lemma lem:varp-fundamental (Bổ đề cơ bản)
 Cho $f \colon [a, b] \to \mathbb{R}^n$ liên tục, với $\int_a^b f \cdot h \, dt = 0$ với mỗi hàm trơn $h \colon [a, b] \to \mathbb{R}^n$ triệt tiêu gần $a$ và gần $b$. Khi đó $f = 0$.
+:::
+
+::: lean lem:varp-fundamental
 :::
 
 Ý tưởng là chọn $h$ là một cái bướu gần một điểm, như trong @fig:varp-bump.

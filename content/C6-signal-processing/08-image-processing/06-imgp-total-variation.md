@@ -11,6 +11,9 @@ The first one is $0$ in the last column and the second one is $0$ in the last ro
 $$ \operatorname{TV}(u) = \sum_{i=0}^{M-1} \sum_{j=0}^{N-1} |(Du)[i, j]| . $$ {#eq:imgp-tv}
 :::
 
+::: lean def:imgp-total-variation
+:::
+
 For one row this is the sum of the $|u[j+1] - u[j]|$, as in @def:bv-variation. A step of height $h$ has the variation $h$, and so has every monotone ramp between the same ends. So this measure does not favor the ramp. A sum of squares would favor it: a ramp of $n$ equal parts has $n \cdot (\frac hn)^2 = \frac{h^2}{n}$.
 
 **Total variation denoising** of $f$ with the parameter $\lambda > 0$ is the problem

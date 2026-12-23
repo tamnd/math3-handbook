@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn và vết qua các phép nhúng"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/02-nrmd-norm.md
-source_hash: "f329b880"
+source_hash: "2638703e"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Cho $m(x)$ là đa thức tối tiểu của $\alpha$ trên $K$, có bậc $d$, 
 *Phần 3.* Mỗi $\sigma_i(\alpha)$ là một nghiệm của cùng đa thức monic có hệ số nguyên như $\alpha$. Các tổng và các tích của những số như vậy là nguyên trên $\mathbb{Z}$ (A7, @prop:intx-tower). Vậy $\tau(\operatorname{N}_{L/K}(\alpha))$ nguyên trên $\mathbb{Z}$, và vì $\tau$ là đơn ánh, $\operatorname{N}_{L/K}(\alpha)$, một phần tử của $K$, cũng vậy. Điều tương tự đúng với vết.
 :::
 
+::: lean prop:nrmd-embeddings
+:::
+
 Với $K$ có bậc $n$ trên $\mathbb{Q}$ và các phép nhúng $\sigma_1, \dots, \sigma_n$, điều này nói rằng
 $$ \operatorname{N}(\alpha) = \prod_{i=1}^n \sigma_i(\alpha) , \qquad \operatorname{Tr}(\alpha) = \sum_{i=1}^n \sigma_i(\alpha) , $$ {#eq:nrmd-absolute}
 và *các số nguyên của $K$ có chuẩn và vết trong $\mathbb{Z}$*, vì $\mathcal{O}_K \cap \mathbb{Q} = \mathbb{Z}$.
@@ -58,6 +61,9 @@ Cho $\alpha$ là một phần tử khác không của $\mathcal{O}_K$.
 
 1. Số $\operatorname{N}(\alpha)/\alpha$ nằm trong $\mathcal{O}_K$. Vậy $\alpha$ chia hết $\operatorname{N}(\alpha)$ trong $\mathcal{O}_K$.
 2. $\alpha$ là một phần tử khả nghịch của $\mathcal{O}_K$ khi và chỉ khi $\operatorname{N}(\alpha)$ là $1$ hoặc $-1$.
+:::
+
+::: lean prop:nrmd-units
 :::
 
 Chứng minh là @exr:nrmd-units. Với $\alpha = 1 + \sqrt 2$ chuẩn là $-1$, và nghịch đảo là $-(1 - \sqrt 2) = \sqrt 2 - 1$. Trong $\mathbb{Q}(\sqrt[3]{2})$ với $\theta = \sqrt[3]{2}$, A5, @exr:fext-norm-cubic, cho chuẩn

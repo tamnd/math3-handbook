@@ -98,3 +98,6 @@ Use the Go package `examples/F5/prec`, with `go test ./F5/prec` from `examples`,
 ::: exercise exr:prec-lean {level=2 lean=true}
 Mathlib defines the Ackermann-Péter function as `ack`, with the lemmas `ack_one`, `ack_two` and `ack_three` for the first rows, and proves `exists_lt_ack_of_nat_primrec`, the form of @thm:prec-ackermann-dominates for unary functions. Prove `ack 3 2 = 29` in Lean from `ack_three`. Read the statement of `exists_lt_ack_of_nat_primrec` and compare it with @thm:prec-ackermann-dominates.
 :::
+
+::: lean exr:prec-lean
+:::

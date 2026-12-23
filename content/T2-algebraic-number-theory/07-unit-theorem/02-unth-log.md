@@ -10,6 +10,9 @@ $$ \operatorname{Log}_K(\alpha) = \bigl( e_1\log\lvert\sigma_1(\alpha)\rvert, \d
 where $e_i = 1$ for a real embedding $\sigma_i$ and $e_i = 2$ for a complex one.
 :::
 
+::: lean def:unth-log
+:::
+
 The map turns products into sums: $\operatorname{Log}_K(\alpha\beta) = \operatorname{Log}_K(\alpha) + \operatorname{Log}_K(\beta)$. It does not depend on the choice in each pair, because $\lvert\bar z\rvert = \lvert z\rvert$. The name "embedding" is traditional, but the map is not injective: $\alpha$ and $-\alpha$ have the same image. By @eq:geon-norm the sum of the coordinates of $\operatorname{Log}_K(\alpha)$ is $\log\lvert\operatorname{N}(\alpha)\rvert$. For a unit this is $0$. So the units go into
 $$ H = \{ (x_1, \dots, x_{r_1+r_2}) \in \mathbb{R}^{r_1+r_2} : x_1 + \dots + x_{r_1+r_2} = 0 \} , $$ {#eq:unth-hyperplane}
 a real vector space of dimension $r = r_1 + r_2 - 1$. This is the reason for the number $r$.
@@ -36,6 +39,9 @@ Let $\Lambda_K = \operatorname{Log}_K(\mathcal{O}_K^{\times})$.
 1. If the coordinates of $\operatorname{Log}_K(u)$ are at most $B$, then $\lvert\sigma(u)\rvert \leq e^B$ for every embedding $\sigma$ of $K$. The conjugates of $u$ are among the $\sigma(u)$. By @thm:nfld-bounded there are only finitely many such $u$.
 2. A root of unity has absolute value $1$ at each embedding, so its image is $0$. If $\operatorname{Log}_K(u) = 0$, then all conjugates of $u$ have absolute value $1$, and $u$ is a root of unity by Kronecker's theorem (@thm:nfld-kronecker).
 3. $\operatorname{Log}_K$ is a homomorphism on $\mathcal{O}_K^{\times}$, and its values are in $H$. So $\Lambda_K$ is a subgroup of $H$. By part 1 every bounded set contains finitely many of its elements, so it is discrete. @thm:geon-discrete gives the vectors $v_1, \dots, v_s$ of $\Lambda_K \subseteq H$. They are linearly independent, so $s \leq \dim H = r$.
+:::
+
+::: lean prop:unth-discrete
 :::
 
 The group $\Lambda_K$ is the **unit lattice** of $K$. At this point the name is a promise. We know that $\Lambda_K$ has at most $r$ independent directions, but it could have fewer.

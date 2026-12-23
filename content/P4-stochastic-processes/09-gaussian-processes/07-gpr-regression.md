@@ -55,6 +55,9 @@ func (p *Posterior) At(s float64) (mean, variance float64) {
 ```
 :::
 
+::: lean alg:gpr-posterior
+:::
+
 ::: example ex:gpr-toy (Five observations)
 Take $m = 0$, $K(s, t) = e^{-(s - t)^2/2}$ and $\sigma = 0.1$. The invented data are the values $0.6$, $1.1$, $0.2$, $-0.7$, $-0.5$ at the times $0.5$, $1.2$, $2.5$, $3.2$, $4$ (@fig:gpr-posterior). At the data point $1.2$ the mean is $1.09$ and the standard deviation $0.10$. Between two points, at $1.85$, they are $1.00$ and $0.17$. At the time $6$, far from the data, they are $0.08$ and $0.98$, almost the values $0$ and $1$ of the process without data.
 :::
@@ -84,6 +87,9 @@ The log likelihood can have several local maxima, so the function searches from 
         }
     }
 ```
+:::
+
+::: lean alg:gpr-fit
 :::
 
 ## The record of Mauna Loa

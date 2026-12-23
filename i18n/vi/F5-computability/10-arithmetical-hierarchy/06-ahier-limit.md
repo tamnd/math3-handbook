@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề giới hạn"
 source: content/F5-computability/10-arithmetical-hierarchy/06-ahier-limit.md
-source_hash: "4f1674d4"
+source_hash: "2ccc16eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một mô tả thứ hai cho các tập $\Delta_2$ không cần lời sấm: m�
 
 ::: definition def:ahier-limit-computable (Tính được theo giới hạn)
 Một hàm toàn phần $f \colon \mathbb{N} \to \mathbb{N}$ là **tính được theo giới hạn** nếu có một hàm toàn phần tính được $g \colon \mathbb{N}^2 \to \mathbb{N}$ với $f(x) = \lim_{s \to \infty} g(x, s)$ với mọi $x$. Một tập là tính được theo giới hạn nếu hàm chỉ thị của nó là như vậy.
+:::
+
+::: lean def:ahier-limit-computable
 :::
 
 Tập dừng là tính được theo giới hạn. Đặt $g(e, s) = 1$ nếu $P_e$ dừng trên $e$ trong vòng $s$ bước, và $g(e, s) = 0$ trong trường hợp ngược lại. Dự đoán đổi nhiều nhất một lần, và giới hạn của nó là $\chi_K(e)$.

@@ -12,6 +12,9 @@ $$L(\gamma) = \int_a^b \frac{|\gamma'(t)|}{\operatorname{Im} \gamma(t)} \, dt.$$
 In $\mathbb{D}$ the length element is $2 |dz| / (1 - |z|^2)$.
 :::
 
+::: lean def:pdh-length
+:::
+
 The two elements agree under the Cayley map. From @prop:pdh-cayley-map, $\psi'(z) = 2i/(1 - z)^2$, so
 $$\frac{|\psi'(z)|}{\operatorname{Im} \psi(z)} = \frac{2}{|1 - z|^2} \cdot \frac{|1 - z|^2}{1 - |z|^2} = \frac{2}{1 - |z|^2}.$$
 An isometry $T$ of the first kind has $|T'(z)| = (ad - bc)/|cz + d|^2 = \operatorname{Im} T(z) / \operatorname{Im} z$ by the proof of @thm:pdh-half-plane-isometries, and the reflection $z \mapsto -\overline{z}$ keeps $|dz|$ and $\operatorname{Im} z$. So the isometries keep the length of each curve.
@@ -34,6 +37,9 @@ So the lines of the hyperbolic plane are its geodesics, as the great circles are
 The **hyperbolic area** of a region $R$ of $\mathbb{U}$ is
 $$\operatorname{area}(R) = \iint_R \frac{dx \, dy}{y^2}.$$
 In $\mathbb{D}$ it is $\iint 4 \, dx \, dy / (1 - |z|^2)^2$.
+:::
+
+::: lean def:pdh-area
 :::
 
 A Möbius map $T$ multiplies small areas by $|T'(z)|^2$, since its derivative is a rotation and a dilation by $|T'(z)|$. With $|T'(z)| = \operatorname{Im} T(z) / \operatorname{Im} z$, the isometries keep the area. The Cayley map changes the weight of $\mathbb{D}$ into the weight of $\mathbb{U}$ by the same computation as for the length.
