@@ -32,13 +32,13 @@ def on(angle, r=RADIUS):
     return (r * math.cos(math.radians(angle)), r * math.sin(math.radians(angle)))
 
 
-@figure("t5-lpos-carlitz", size=(FULL * 0.8, 2.5), aspect="equal", alt=ALT)
+@figure("t5-lpos-carlitz", size=(FULL * 0.8, 2.7), aspect="equal", alt=ALT)
 def plot(c):
-    c.view(-2.1, 2.1, -0.95, 1.4)
+    c.view(-2.1, 2.1, -1.3, 1.3)
     for a, b in zip(ANGLES, [210, 330, 450]):
         c.arc((0, 0), RADIUS, a + 9, b - 14, color="accent", width=1.0)
         c.arrow(on(b - 15), on(b - 8), color="accent")
-        c.label(on((a + b) / 2, 1.14), "t", pos="center", size="footnotesize", color="accent", gap=0)
+        c.label(on((a + b) / 2, 1.15), "t", pos="center", size="footnotesize", color="accent", gap=0)
     for b, angle, pos in zip(ORBIT, ANGLES, ("above", "left", "right")):
         c.point(on(angle), color="ink", r=2.2)
         c.label(on(angle), NAMES[b], pos=pos, size="footnotesize", gap=4)
