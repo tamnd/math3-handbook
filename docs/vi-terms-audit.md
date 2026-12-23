@@ -3797,7 +3797,7 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | Jones factorization; Rubio de Francia algorithm; extrapolation | phân tích Jones; thuật toán Rubio de Francia; ngoại suy |
 | oscillatory integral; phase; amplitude | tích phân dao động; pha; biên độ |
 | nonstationary phase; stationary phase | pha không dừng; pha dừng |
-| spherical maximal function; Gauss circle problem | hàm cực đại mặt cầu; bài toán đường tròn Gauss |
+| spherical maximal function; Gauss circle problem | hàm cực đại mặt cầu; bài toán hình tròn Gauss |
 | restriction problem; extension operator of a surface; TT* method | bài toán hạn chế; toán tử thác triển của một mặt; phương pháp TT* |
 | Knapp example; Bochner-Riesz mean | ví dụ Knapp; trung bình Bochner-Riesz |
 | Kakeya needle problem; Besicovitch set; Perron tree; Kakeya set conjecture | bài toán cái kim Kakeya; tập Besicovitch; cây Perron; giả thuyết tập Kakeya |
