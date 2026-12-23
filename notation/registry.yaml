@@ -14020,7 +14020,7 @@ symbols:
     volume: T3
   # T3 Chapter 12 The Riemann hypothesis: what is known
   - latex: 'N(. , .)'
-    meaning: 'the number of zeros of zeta with a real part larger than sigma and a height in (0, T], as N(\sigma, T)'
+    meaning: 'the number of zeros of zeta with a real part at least sigma and a height in (0, T], as N(\sigma, T)'
     concept: zero-density-estimate
     volume: T3
   - latex: 'N_0(.)'
