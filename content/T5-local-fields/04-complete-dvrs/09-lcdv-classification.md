@@ -160,7 +160,7 @@ func Exp(x *big.Int, p int64, n int) *big.Int {
 By @eq:lcdv-denominators we have $l_n \leq \frac{n - 1}{p - 1}$, so the terms with $n > T$ are divisible by $p^N$, and step 2 keeps enough digits. For $\mathbb{Q}_5$, $x = 5$ and $N = 100$ we get $T = 131$ and $33$ extra digits, where the logarithm needs $2$. The test of the package computes $\exp(\log u)$ and finds $u$ again to $40$ digits.
 
 ::: pitfall pit:lcdv-precision (Digits that are not there)
-If $u$ is known only modulo $p^N$, then $\log u$ is known only modulo $p^N$, by part 2 of @thm:lcdv-log-exp for $p$ odd. No larger working precision can give more. The extra digits in step 2 are for the powers $x^n$ of one fixed integer $x$, and not for unknown digits of $u$.
+If $u$ is known only modulo $p^N$, then $\log u$ is known only modulo $p^N$, by part 2 of @thm:lcdv-log-exp. For $p = 2$ this needs $N \geq 2$. No larger working precision can give more. The extra digits in step 2 are for the powers $x^n$ of one fixed integer $x$, and not for unknown digits of $u$.
 :::
 
 ::: check chk:lcdv-classification
