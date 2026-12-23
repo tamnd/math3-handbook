@@ -1,7 +1,7 @@
 ---
 title: "Cận quy hoạch tuyến tính"
 source: content/D5-coding-theory/10-macwilliams/06-macw-lp.md
-source_hash: "640ee96c"
+source_hash: "06a550d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $(A_i)$ là phân bố khoảng cách của một mã khác rỗng độ dà
 ::: proof
 Đặt tên các chữ cái là $0, 1, \dots, q - 1$, và tính toán với chúng theo modulo $q$. Các khoảng cách không đổi, và $q$ không cần là lũy thừa của một số nguyên tố. Đặt $\omega = e^{2\pi i/q}$. Với $a \not\equiv 0$, tổng cấp số nhân $\sum_{b=0}^{q-1} \omega^{ab}$ bằng 0. Chứng minh của @eq:macw-word-transform không dùng gì khác, nên $\sum_{\operatorname{wt}(v) = k} \omega^{u \cdot v} = K_k(\operatorname{wt}(u))$. Vậy
 $$ |C| \sum_{i} A_i K_k(i) = \sum_{u, u' \in C} \; \sum_{\operatorname{wt}(v) = k} \omega^{(u - u') \cdot v} = \sum_{\operatorname{wt}(v) = k} \Bigl| \sum_{u \in C} \omega^{u \cdot v} \Bigr|^2 \ge 0 . $$ {#eq:macw-square}
+:::
+
+::: lean prop:macw-lp-nonnegative
 :::
 
 Như vậy các số chưa biết $A_d, \dots, A_n$ thỏa các bất đẳng thức tuyến tính. Một bài toán quy hoạch tuyến tính cực đại hóa một hàm tuyến tính, ở đây là tổng của chúng, dưới các ràng buộc là bất đẳng thức tuyến tính.

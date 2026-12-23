@@ -14,6 +14,9 @@ machines with $n$ states: $64$ for $n = 1$, $20\,736$ for $n = 2$ and $16\,777\,
 Let $n \ge 1$. Consider the machines with $n$ states above that halt when started in $A$ on the blank tape. Among them, $\Sigma(n)$ is the largest number of $1$s left on the tape at the halt, and $S(n)$ is the largest number of steps before the halt. The function $n \mapsto \Sigma(n)$ is the **busy beaver function**. The letter $\Sigma$ here is a function of $n$, not the input alphabet $\Sigma$ of @def:turm-machine.
 :::
 
+::: lean def:turm-busy-beaver
+:::
+
 Both are defined for every $n$: the machine whose first row goes to $H$ halts after $1$ step, and there are finitely many machines, so each maximum is over a finite nonempty set. A machine that leaves $\Sigma(n)$ ones writes each of them in a step of its own, so $\Sigma(n) \le S(n)$. With one state, the machine $A, \sqcup \mapsto 1, \mathrm{R}, H$ gives $\Sigma(1) = S(1) = 1$; a machine with one state whose first row does not go to $H$ comes back to $A$ for ever, since it only meets blanks.
 
 ## A search

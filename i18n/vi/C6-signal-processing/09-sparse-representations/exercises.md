@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/09-sparse-representations/exercises.md
-source_hash: "5a595f8b"
+source_hash: "b79fb517"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,6 +88,9 @@ Làm lại thí nghiệm của @fig:sprs-recovery với $k = 1, \dots, 30$. In r
 
 ::: exercise exr:sprs-lean {level=2 lean=true}
 Chứng minh trong Lean rằng $\big( \sum_{i=1}^n x_i \big)^2 \le n \sum_{i=1}^n x_i^2$ với các số thực. Chương này dùng bất đẳng thức đó ở đâu?
+:::
+
+::: lean exr:sprs-lean
 :::
 
 ## Cùng trao đổi

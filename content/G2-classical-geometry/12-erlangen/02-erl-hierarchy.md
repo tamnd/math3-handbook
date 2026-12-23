@@ -32,6 +32,9 @@ Let a group $G$ act on a set $\mathcal{F}$ of figures, and let $P$ be an invaria
 Let $F$ lie in $\mathcal{F}$. Its orbit contains a figure $F_0$ for which $P$ holds, so $F = g \cdot F_0$ for some $g$. Since $P$ is invariant, $P(F) = P(g \cdot F_0) = P(F_0)$, which is true.
 :::
 
+::: lean prop:erl-transfer
+:::
+
 The larger the group, the fewer the orbits, and the fewer the special cases to prove. So we choose the largest group that keeps the property.
 
 ::: example ex:erl-medians (The medians meet)

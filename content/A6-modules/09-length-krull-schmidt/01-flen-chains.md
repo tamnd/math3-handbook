@@ -25,7 +25,7 @@ $$ \mathbb{Z} \supset 2\mathbb{Z} \supset 4\mathbb{Z} \supset 8\mathbb{Z} \supse
 does not stop.
 4. The Prüfer group $\mathbb{Z}(p^\infty)$ of @def:injf-prufer-group turns this around.
 
-::: proposition prop:flen-prufer (The Prüfer group)
+::: proposition prop:flen-prufer (The Prüfer group) {lean="none: the proof needs the chain of subgroups of the Prüfer group, which is not in Lean yet"}
 Let $p$ be a prime. The $\mathbb{Z}$-module $\mathbb{Z}(p^\infty)$ is Artinian and not Noetherian.
 :::
 

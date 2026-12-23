@@ -125,6 +125,9 @@ The changes are easier to count in a picture. Write $x$ above $y$, letter by let
 The *edit distance* $d(x, y)$ of two words $x$ and $y$ is the least cost of an alignment of $x$ and $y$.
 :::
 
+::: lean def:dyp-edit-distance
+:::
+
 Each alignment of cost $k$ gives a list of $k$ changes that turns $x$ into $y$. Wagner and Fischer showed the converse: the least number of changes that turns $x$ into $y$ is the least cost of an alignment [@wagner1974]. So $d(x, y)$ is the least number of insertions, deletions and substitutions that turns $x$ into $y$. This is the distance that Levenshtein used for codes that correct such errors [@levenshtein1966]. For example $d(\text{kitten}, \text{sitting}) = 3$: substitute k by s and e by i, and insert g.
 
 ::: theorem thm:dyp-edit-distance (The recurrence for edit distance)
@@ -137,6 +140,9 @@ where $[x_i \ne y_j]$ is 1 if the letters differ and 0 if they are equal.
 
 ::: proof
 An alignment of $x_{\le i}$ with the empty word has $i$ columns $(a, -)$, so $d(i, 0) = i$, and in the same way $d(0, j) = j$. Let $i, j \ge 1$. The last column of an alignment of $x_{\le i}$ and $y_{\le j}$ is $(x_i, -)$, $(-, y_j)$ or $(x_i, y_j)$. When it is removed, the rest is an alignment of $x_{\le i-1}$ and $y_{\le j}$, of $x_{\le i}$ and $y_{\le j-1}$, or of $x_{\le i-1}$ and $y_{\le j-1}$. The cost of the last column is 1, 1 or $[x_i \ne y_j]$. So the cost of an optimal alignment is at least the minimum. Conversely, each of the three cases, with an optimal alignment of the smaller prefixes, gives an alignment of $x_{\le i}$ and $y_{\le j}$ with that cost. So $d(i, j)$ is at most the minimum.
+:::
+
+::: lean thm:dyp-edit-distance
 :::
 
 ::: algorithm alg:dyp-edit-distance (Edit distance)

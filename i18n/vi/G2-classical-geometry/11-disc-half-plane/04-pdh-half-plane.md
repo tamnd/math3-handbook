@@ -1,7 +1,7 @@
 ---
 title: Nửa mặt phẳng
 source: content/G2-classical-geometry/11-disc-half-plane/04-pdh-half-plane.md
-source_hash: "599829cc"
+source_hash: "07777048"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một ánh xạ Möbius biến đường tròn đơn vị thành một đường
 
 ::: definition def:pdh-half-plane (Mô hình nửa mặt phẳng)
 Đặt $\mathbb{U} = \{ z \in \mathbb{C} : \operatorname{Im} z > 0 \}$ và đặt $\psi(z) = i (1 + z)/(1 - z)$. **Mô hình nửa mặt phẳng** là $\mathbb{U}$ với khoảng cách $d(\psi z, \psi w) = d(z, w)$ của $\mathbb{D}$ và với ảnh của các đường thẳng của $\mathbb{D}$ làm các đường thẳng của nó.
+:::
+
+::: lean def:pdh-half-plane
 :::
 
 Ta gọi $\psi$ là ánh xạ Cayley. Các điểm lý tưởng của $\mathbb{U}$ là các số thực và điểm $\infty$.

@@ -1,7 +1,7 @@
 ---
 title: "Các hàm λ-định nghĩa được"
 source: content/F5-computability/05-lambda-calculus/06-lcalc-equivalence.md
-source_hash: "03b1902b"
+source_hash: "b8b40d42"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ là **
 
 1. nếu $f(n) = m$ thì $F c_n =_\beta c_m$;
 2. nếu $f(n)$ không xác định thì $F c_n$ không có dạng chuẩn β.
+:::
+
+::: lean def:lcalc-definable
 :::
 
 *Redex đầu* của $\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ là $(\lambda u.\, M) N$. Nó là redex trái nhất ngoài nhất, và một bước trên một redex khác vẫn để nó là redex đầu.

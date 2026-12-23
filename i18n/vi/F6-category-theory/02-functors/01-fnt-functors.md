@@ -1,7 +1,7 @@
 ---
 title: Hàm tử
 source: content/F6-category-theory/02-functors/01-fnt-functors.md
-source_hash: "ff1274e6"
+source_hash: "e83a5285"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ Với các phạm trù hữu hạn, các luật là một phép kiểm tra hữu
 5. với mỗi cặp $g, f$ mà $g \circ f$ xác định
 6. | nếu $F(g \circ f) \neq F(g) \circ F(f)$, trả về “không”
 7. trả về “là một hàm tử”
+:::
+
+::: lean alg:fnt-check
 :::
 
 ```go file=examples/F6/functors/functors.go region=fcheck

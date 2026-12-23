@@ -37,6 +37,9 @@ $$ E\hat V = G\Big(\sum_{i=1}^n E(e_i^2)\,\mathbf{x}_i\mathbf{x}_i^{\mathsf T}\B
 2. The matrix $\hat V$ is linear in the numbers $e_i^2$, with fixed matrix coefficients. Take the mean of each term.
 :::
 
+::: lean prop:nlm-sandwich
+:::
+
 When all the $h_{ij}$ are small, $E\,e_i^2$ is close to $\sigma_i^2$, and $\hat V$ is close to the truth on average. Under the conditions of @prop:nlm-large-sample with unequal but bounded variances, the intervals $\hat\beta_j \pm z_{\alpha/2}\sqrt{\hat V_{jj}}$ have the coverage close to $1 - \alpha$ for large $n$, whatever the pattern of the variances. Halbert White proved a result of this kind in 1980 and gave with it a test for unequal variances [@white1980].
 
 ::: example ex:nlm-spring-sandwich (Sandwich standard errors for the spring)

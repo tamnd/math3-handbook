@@ -98,6 +98,9 @@ $$ e_{k+1} \le \lVert M^{-1} \rVert \, \gamma e_k^2 \le \beta\gamma e_k^2 = K e_
 Since $e_k \le \rho \le 1/(2K)$, this gives $e_{k+1} \le (K e_k) e_k \le \tfrac12 e_k$, so $\mathbf{x}_{k+1}$ lies in $\bar B(\mathbf{p}, \rho)$ too. By induction all the iterates lie in this ball, @eq:inv-newton-quadratic holds for all $k$, and $e_k \le 2^{-k} e_0 \to 0$.
 :::
 
+::: lean thm:newton-rn
+:::
+
 If $\mathbf{F}$ is of class $C^2$ and $D\mathbf{F}(\mathbf{p})$ is invertible, then numbers $r$, $\beta$ and $\gamma$ as in the theorem exist. The second derivatives are bounded on a small closed ball, which gives $\gamma$ by the mean value inequality applied to the entries of $D\mathbf{F}$. The bound $\beta$ comes from the argument of Step 4 in the proof of @thm:inverse-function: where $\lVert D\mathbf{F}(\mathbf{p})^{-1} \rVert \, \lVert D\mathbf{F}(\mathbf{x}) - D\mathbf{F}(\mathbf{p}) \rVert \le \tfrac12$, the matrix $D\mathbf{F}(\mathbf{x})$ is invertible, and $\lVert D\mathbf{F}(\mathbf{x})^{-1} \rVert \le 2 \lVert D\mathbf{F}(\mathbf{p})^{-1} \rVert$ (@exr:inv-perturbation). So Newton's method converges quadratically from every start close enough to a solution where the Jacobian matrix is invertible. In N1, @thm:newton-quadratic says the same for one equation.
 
 The theorem does not say how close is close enough, because it assumes that you know $\mathbf{p}$. The theorem of Kantorovich in @exr:inv-kantorovich uses only quantities at the start $\mathbf{x}_0$, and it proves that a solution exists.

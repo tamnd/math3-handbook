@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề móng ngựa"
 source: content/A10-homological-algebra/03-resolutions/04-resl-horseshoe.md
-source_hash: "56521c51"
+source_hash: "b3f3b967"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Lấy dãy khớp $0 \to \mathbb{Z}/2 \xrightarrow{2} \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$, và lấy giải thức của cả hai đầu bằng $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$. Ta có thể dựng một giải thức của số hạng giữa từ hai giải thức đó không? Tổng của hai phức là sai: nó là giải thức của $\mathbb{Z}/2 \oplus \mathbb{Z}/2$. Ma trận cần thêm một phần tử nữa, đi từ bên phải sang bên trái.
 
-::: theorem thm:resl-horseshoe (Bổ đề móng ngựa)
+::: theorem thm:resl-horseshoe (Bổ đề móng ngựa) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $0 \to A' \xrightarrow{i} A \xrightarrow{p} A'' \to 0$ là khớp trong một phạm trù abel.
 
 1. Cho $\varepsilon'\colon P' \to A'$ và $\varepsilon''\colon P'' \to A''$ là các giải thức xạ ảnh. Khi đó $A$ có một giải thức xạ ảnh $\varepsilon\colon P \to A$ với $P_n = P'_n \oplus P''_n$ và

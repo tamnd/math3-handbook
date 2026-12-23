@@ -111,6 +111,9 @@ func Functionals(w []float64) (top, positive, last float64) {
 ```
 :::
 
+::: lean alg:dnsk-functionals
+:::
+
 For walks with the steps $E - 1$, $20000$ runs for each $n$ with seed $2$ give the following fractions and means.
 
 | | mean of $\max_k S_k / \sqrt n$ | $N_n / n \le \frac1{10}$ | $g(\widetilde{W}_n) \le \frac1{10}$ |

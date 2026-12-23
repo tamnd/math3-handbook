@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/07-wavelets/exercises.md
-source_hash: "b82a88f7"
+source_hash: "f2dbc8b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ Tính các bộ lọc của @thm:wvlt-daubechies với $p = 2, \dots, 10$ từ c
 
 ::: exercise exr:wvlt-lean {level=1 lean=true}
 Phát biểu và chứng minh trong Lean 4 với Mathlib rằng $\big( \frac{a + b}{\sqrt2} \big)^2 + \big( \frac{a - b}{\sqrt2} \big)^2 = a^2 + b^2$ với $a$, $b$ thực. Các bổ đề `div_pow` và `Real.sq_sqrt` cùng tactic `ring` là đủ.
+:::
+
+::: lean exr:wvlt-lean
 :::
 
 ## Cùng trao đổi

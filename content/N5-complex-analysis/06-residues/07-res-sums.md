@@ -20,6 +20,9 @@ For each $N \ge 1$ and $z \in C_N^*$, $|\cot \pi z| \le \coth \frac{\pi}{2} < 2$
 On the vertical sides $z = \pm (N + \frac12) + iy$. The cotangent has the period $\pi$ and $\cot(w + \frac{\pi}{2}) = -\tan w$, so $\cot \pi z = -\tan(i\pi y) = -i \tanh \pi y$, whose modulus is less than $1$. On the horizontal sides $z = x + iy$ with $|y| = N + \frac12 \ge \frac12$. With $q = e^{2\pi i z}$ we have $\cot \pi z = i \frac{q + 1}{q - 1}$ and $|q| = e^{-2\pi y}$. For $y \ge \frac12$, $|q| \le e^{-\pi}$ and $|\cot \pi z| \le \frac{1 + e^{-\pi}}{1 - e^{-\pi}} = \coth \frac{\pi}{2}$. For $y \le -\frac12$ the same bound follows with $1/q$ in place of $q$.
 :::
 
+::: lean lem:res-cot-bound
+:::
+
 ## Sums of rational functions
 
 ::: theorem thm:res-series-sum (Sums by residues) {lean="none: rests on thm:res-residue-theorem"}

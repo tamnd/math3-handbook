@@ -1,7 +1,7 @@
 ---
 title: "Định lý so sánh"
 source: content/A10-homological-algebra/03-resolutions/03-resl-comparison.md
-source_hash: "b88a2d50"
+source_hash: "3099a245"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Cho $P$ và $P'$ là các giải thức xạ ảnh của $M$. Có một tương 
 
 ## Điều mà mọi giải thức có chung
 
-::: proposition prop:resl-invariant (Không phụ thuộc vào lựa chọn)
+::: proposition prop:resl-invariant (Không phụ thuộc vào lựa chọn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $F\colon \mathcal{A} \to \mathcal{B}$ là một hàm tử cộng tính giữa các phạm trù abel, và cho $P$ và $P'$ là các giải thức xạ ảnh của $M$. Khi đó $H^i(F(P)) \cong H^i(F(P'))$ với mọi $i$. Nếu $H^{-n}(F(P)) \neq 0$, thì mọi giải thức xạ ảnh của $M$ có một số hạng khác không ở bậc $-n$. Điều tương tự đúng với các giải thức nội xạ và bậc $n$.
 :::
 

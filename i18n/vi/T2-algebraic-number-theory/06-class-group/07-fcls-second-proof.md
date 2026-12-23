@@ -1,7 +1,7 @@
 ---
 title: "Một chứng minh không dùng thể tích"
 source: content/T2-algebraic-number-theory/06-class-group/07-fcls-second-proof.md
-source_hash: "1ec500c8"
+source_hash: "87e7edc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong một vành có phép chia có dư, với $a$ và $b \neq 0$ ta tìm đư�
 ::: lemma lem:fcls-hurwitz (Bổ đề chia của Hurwitz)
 Cho $K$ là một trường số. Có một số nguyên dương $T$ sao cho với mọi $a, b \in \mathcal{O}_K$ có $b \neq 0$, có một số nguyên $t$ với $1 \leq t \leq T$ và một $w \in \mathcal{O}_K$ với
 $$ \lvert\operatorname{N}(ta - wb)\rvert < \lvert\operatorname{N}(b)\rvert . $$
+:::
+
+::: lean lem:fcls-hurwitz
 :::
 
 Đây là **bổ đề chia của Hurwitz**. Với $T = 1$, nó là một phép chia có dư theo chuẩn. Ý tưởng như sau. Cho $\gamma = a/b$, và viết các bội $0, \gamma, 2\gamma, \dots$ theo các tọa độ của một cơ sở nguyên $\omega_1, \dots, \omega_n$. Các phần lẻ của chúng là các điểm của khối lập phương đơn vị. Ta cắt khối lập phương thành $m^n$ khối nhỏ bằng nhau. Trong $m^n + 1$ bội, có hai bội nằm trong cùng một khối nhỏ, và hiệu của hai bội này là một bội $t\gamma$ với $1 \leq t \leq m^n$ ở gần một số nguyên $w$. @exr:fcls-hurwitz thực hiện điều này và cho giá trị
@@ -44,6 +47,9 @@ $$ T!\,\mathfrak{a} \subseteq (b) . $$
 Giờ đặt $\mathfrak{c} = T!\,b^{-1}\mathfrak{a}$. Theo bao hàm thức, $\mathfrak{c} \subseteq \mathcal{O}_K$, và $\mathfrak{c}$ là một iđêan của $\mathcal{O}_K$. Nó là $\mathfrak{a}$ nhân với một phần tử của $K^\times$, nên nó nằm trong lớp của $\mathfrak{a}$. Vì $b \in \mathfrak{a}$, ta có $T! \in \mathfrak{c}$. Vậy $(T!) \subseteq \mathfrak{c}$, và $\mathfrak{c}$ chia hết $(T!)$ (@prop:idfn-divides).
 
 Theo tính phân tích duy nhất của các iđêan, $(T!)$ chỉ có hữu hạn ước. Vậy chỉ có hữu hạn lớp.
+:::
+
+::: lean prop:fcls-divisors
 :::
 
 Chứng minh không dùng thể tích và không dùng biệt thức. Nó chỉ cần một cơ sở hữu hạn của $\mathcal{O}_K$, chuẩn với các giá trị nguyên của nó, và tính phân tích duy nhất của các iđêan. Cùng lập luận đó cũng dùng được cho các vành tọa độ của các đường cong afin trơn trên các trường hữu hạn.

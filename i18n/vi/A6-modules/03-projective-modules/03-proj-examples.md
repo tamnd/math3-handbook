@@ -1,7 +1,7 @@
 ---
 title: Các môđun xạ ảnh không tự do
 source: content/A6-modules/03-projective-modules/03-proj-examples.md
-source_hash: "2c492b3c"
+source_hash: "0237201c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Trong $R$, ta có $3^2 = 9 = 3$, $4^2 = 16 = 4$, $3 + 4 = 1$ và $3 \cdot 4 = 0$
 
 Cho $S = M_n(k)$ với $k$ là một trường và $n \geq 2$, và cho $e_{ii}$ là các ma trận đơn vị cơ sở trên đường chéo. Chúng là các lũy đẳng với $e_{11} + \cdots + e_{nn} = 1$ và $e_{ii}e_{jj} = 0$ khi $i \neq j$. Với một ma trận $a$, tích $ae_{jj}$ giữ lại cột $j$ của $a$ và biến các cột khác thành $0$.
 
-::: proposition prop:proj-columns (Các cột của một vành ma trận)
+::: proposition prop:proj-columns (Các cột của một vành ma trận) {lean="none: chứng minh cần một phép đếm hạng cho các môđun trên một vành ma trận, một lập luận dài mà Lean chưa có"}
 $S$-môđun trái $V = k^n$ gồm các cột là xạ ảnh và không tự do trên $S = M_n(k)$, và $S \cong V^n$.
 :::
 

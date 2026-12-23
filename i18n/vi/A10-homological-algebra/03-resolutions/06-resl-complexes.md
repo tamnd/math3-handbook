@@ -1,7 +1,7 @@
 ---
 title: "Giải thức của một phức"
 source: content/A10-homological-algebra/03-resolutions/06-resl-complexes.md
-source_hash: "7d5b2f51"
+source_hash: "21570784"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một giải thức nội xạ $\eta\colon M \to I$ là một tựa đẳng cấu từ một phức có một số hạng. Bây giờ ta làm điều tương tự cho một phức $C$ có nhiều số hạng. Nếu ta nhúng mỗi $C^i$ vào một vật nội xạ, các số hạng mới mang theo đối đồng điều mới. Vậy chứng minh thêm từng số hạng một, và một đối tích thớ tạo ra số hạng đúng (@fig:resl-complex).
 
-::: lemma lem:resl-pushout (Đối tích thớ của một đơn cấu)
+::: lemma lem:resl-pushout (Đối tích thớ của một đơn cấu) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Trong một phạm trù abel, cho $v\colon Y \to X$ là đơn cấu và $e\colon Y \to C$ là một cấu xạ. Cho $S$ là đối hạt nhân của $(v, -e)\colon Y \to X \oplus C$, với các cấu xạ $j_X\colon X \to S$ và $j_C\colon C \to S$. Khi đó
 
 1. $j_Xv = j_Ce$, và $j_C$ là đơn cấu;
@@ -22,7 +22,7 @@ Trong một phạm trù abel, cho $v\colon Y \to X$ là đơn cấu và $e\colon
 Phương trình ở phần 1 là định nghĩa của $S$. Ta săn bằng phủ (@prop:chcx-covers). Cho $(x, c)$ là một cặp với $j_Xx + j_Cc = 0$. Sau một phủ nó là $(vy, -ey)$ với $y$ nào đó, vì $Y \to X \oplus C \to S$ là khớp tại $X \oplus C$. Nếu $x = 0$ thì $y = 0$, vì $v$ là đơn cấu, và $c = 0$. Vậy $j_C$ là đơn cấu. Nếu $c = 0$ thì $ey = 0$ và $x = vy$. Vậy $\ker e \to \ker j_X$ là toàn cấu, và nó là đơn cấu vì $v$ là đơn cấu. Với phần 3, cả $S/\operatorname{im} j_X$ và $C/\operatorname{im} e$ đều là thương của $X \oplus C$ theo $X$ và ảnh của $(v, -e)$.
 :::
 
-::: theorem thm:resl-complex-injective (Giải thức nội xạ của một phức)
+::: theorem thm:resl-complex-injective (Giải thức nội xạ của một phức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathcal{A}$ là một phạm trù abel có đủ vật nội xạ, và cho $C$ là một phức với $C^i = 0$ với mọi $i < m$. Có một phức $I$ các vật nội xạ với $I^i = 0$ với $i < m$, và một tựa đẳng cấu $u\colon C \to I$ là đơn cấu ở từng bậc.
 :::
 
@@ -45,7 +45,7 @@ Khi đó $d^nd^{n-1} = 0$, và $u^{n+1}$ là đơn cấu. Từ $j_Xv = j_Ce$ ta 
 
 Giữa các phức bị chặn dưới các vật nội xạ, một tựa đẳng cấu là một tương đương đồng luân. Lý do là một dạng thứ hai của định lý so sánh.
 
-::: lemma lem:resl-acyclic-maps (Ánh xạ từ một phức acyclic)
+::: lemma lem:resl-acyclic-maps (Ánh xạ từ một phức acyclic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A$ là một phức acyclic, và cho $I$ là một phức bị chặn dưới các vật nội xạ. Khi đó mỗi cấu xạ $f\colon A \to I$ đồng luân với $0$.
 :::
 
@@ -53,7 +53,7 @@ Cho $A$ là một phức acyclic, và cho $I$ là một phức bị chặn dư�
 Ta dựng $s^i\colon A^i \to I^{i-1}$ với $f^i = ds^i + s^{i+1}d$ với mọi $i$. Với $i$ đủ nhỏ ta có $I^i = 0$ và $I^{i-1} = 0$, và ta lấy $s^i = 0$. Giả sử $s^i$ đã có với $i \leq n$, với phương trình đúng với $i < n$. Cho $g = f^n - ds^n\colon A^n \to I^n$. Khi đó $gd = df^{n-1} - ds^nd = df^{n-1} - d(f^{n-1} - ds^{n-1}) = 0$. Vậy $g$ xác định trên $A^n/B^n(A) = A^n/Z^n(A)$, một vật con của $A^{n+1}$ qua $d$. Vì $I^n$ là nội xạ, $g$ mở rộng được thành $s^{n+1}\colon A^{n+1} \to I^n$ với $s^{n+1}d = g$.
 :::
 
-::: theorem thm:resl-injective-qis (Tựa đẳng cấu giữa các phức nội xạ)
+::: theorem thm:resl-injective-qis (Tựa đẳng cấu giữa các phức nội xạ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $I$ và $J$ là các phức bị chặn dưới các vật nội xạ. Khi đó mỗi tựa đẳng cấu $f\colon I \to J$ là một tương đương đồng luân.
 :::
 
@@ -61,7 +61,7 @@ Cho $I$ và $J$ là các phức bị chặn dưới các vật nội xạ. Khi �
 Nón $E$ của $f$ có các số hạng $I^{i+1} \oplus J^i$. Chúng là nội xạ, và $E$ bị chặn dưới. Theo @cor:lexh-cone-qis $E$ là acyclic, nên đồng nhất của nó đồng luân với $0$ theo @lem:resl-acyclic-maps. Do đó $E$ co rút được, và $f$ là một tương đương đồng luân (@thm:lexh-cone-contractible).
 :::
 
-::: proposition prop:resl-qis-hom (Ánh xạ vào một phức các vật nội xạ)
+::: proposition prop:resl-qis-hom (Ánh xạ vào một phức các vật nội xạ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $s\colon A \to B$ là một tựa đẳng cấu giữa các phức, và cho $I$ là một phức bị chặn dưới các vật nội xạ. Khi đó ánh xạ $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(B, I) \to \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(A, I)$ với $g \mapsto gs$ là song ánh.
 :::
 
@@ -85,7 +85,7 @@ Kết quả là $\mathbb{Q} \to \mathbb{Q} \oplus \mathbb{Q}/\mathbb{Z} \to \mat
 
 Trong $\mathcal{A}^{\mathrm{op}}$ các khẳng định của mục này nói như sau.
 
-::: corollary cor:resl-complex-projective (Giải thức xạ ảnh của một phức)
+::: corollary cor:resl-complex-projective (Giải thức xạ ảnh của một phức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathcal{A}$ là một phạm trù abel.
 
 1. Nếu $\mathcal{A}$ có đủ vật xạ ảnh và $C^i = 0$ với mọi $i > m$, có một phức $P$ các vật xạ ảnh với $P^i = 0$ với $i > m$, và một tựa đẳng cấu $P \to C$ là toàn cấu ở từng bậc.

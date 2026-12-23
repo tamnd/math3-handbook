@@ -1,7 +1,7 @@
 ---
 title: "Tổ hợp tử"
 source: content/F5-computability/05-lambda-calculus/07-lcalc-combinators.md
-source_hash: "ef0a2173"
+source_hash: "9f122601"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Khi đó $x$ không xuất hiện trong $[x]\, c$, và $([x]\, c)\, a$ rút gọ
 
 ::: proof
 Bằng quy nạp theo $c$: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, a \to \mathsf{K}\, a\, (\mathsf{K}\, a) \to a$, và $\mathsf{K}\, c\, a \to c = c[a/x]$ khi $x$ không có trong $c$. Với $c\, d$ chứa $x$: $\mathsf{S}\, ([x]\, c)\, ([x]\, d)\, a \to ([x]\, c)\, a\, (([x]\, d)\, a)$, và hạng thức này rút gọn về $c[a/x]\, d[a/x] = (c\, d)[a/x]$ theo giả thiết quy nạp.
+:::
+
+::: lean thm:lcalc-bracket
 :::
 
 Vậy $[x]$ làm công việc của $\lambda x$, và một λ-hạng thức được dịch từ trong ra ngoài bằng @alg:lcalc-ski. Khi đọc như một λ-hạng thức, bản dịch β-bằng hạng thức ban đầu (@exr:lcalc-bracket-beta). Vậy mọi hàm λ-định nghĩa được đều được định nghĩa bởi một hạng thức dựng từ $\mathsf{S}$ và $\mathsf{K}$ bằng phép áp dụng.

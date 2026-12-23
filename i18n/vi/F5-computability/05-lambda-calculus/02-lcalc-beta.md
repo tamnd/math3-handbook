@@ -1,7 +1,7 @@
 ---
 title: "Phép β-rút gọn"
 source: content/F5-computability/05-lambda-calculus/02-lcalc-beta.md
-source_hash: "a19d9552"
+source_hash: "4853c0a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một hạng thức tính toán bằng cách áp dụng các phép trừu tượ
 
 ::: definition def:lcalc-beta (Phép β-rút gọn)
 Một **β-redex** là một hạng thức có dạng $(\lambda x.\, M) N$, và contractum của nó là $M[N/x]$. Một hạng thức $P$ rút gọn về $Q$ trong một bước, viết là $P \to_\beta Q$, khi $Q$ là $P$ với một redex trong nó được thay bằng contractum của redex đó. **Phép β-rút gọn** $P \twoheadrightarrow_\beta Q$ là bao đóng phản xạ và bắc cầu của $\to_\beta$: đi từ $P$ tới $Q$ trong không hoặc nhiều bước. Phép chuyển đổi β $P =_\beta Q$ là quan hệ tương đương nhỏ nhất chứa $\to_\beta$.
+:::
+
+::: lean def:lcalc-beta
 :::
 
 Redex có thể nằm ở bất kỳ đâu trong $P$, kể cả dưới một $\lambda$. Vậy $(\lambda x.\, x x) a \to_\beta a a$, và $(\lambda x y.\, x) a b \to_\beta (\lambda y.\, a) b \to_\beta a$ trong $2$ bước.
@@ -24,6 +27,9 @@ Bên trái: đồ thị rút gọn của $(\lambda x.\, x x)((\lambda y.\, y) z)
 
 ::: definition def:lcalc-normal-form (Dạng chuẩn β)
 Một hạng thức ở **dạng chuẩn β** khi nó không chứa redex nào. Một hạng thức $M$ có dạng chuẩn $N$ khi $M \twoheadrightarrow_\beta N$ và $N$ ở dạng chuẩn β.
+:::
+
+::: lean def:lcalc-normal-form
 :::
 
 Một hạng thức ở dạng chuẩn là một kết quả đã xong, như $\lambda f x.\, f (f x)$ hoặc $x (\lambda y.\, y)$. Không phải hạng thức nào cũng có dạng chuẩn. Hạng thức

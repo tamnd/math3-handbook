@@ -19,6 +19,9 @@ The embeddings are given by $\sigma_i(a) = a_i$ (@prop:nfld-embeddings). So the 
 For the last equality, $f(x) = \prod_j (x - a_j)$ gives $f'(a_i) = \prod_{j \ne i}(a_i - a_j)$. By @eq:nrmd-absolute, $\operatorname{N}(f'(a)) = \prod_i f'(a_i)$ is the product of $a_i - a_j$ over all ordered pairs $i \neq j$. The two orders of one pair give $-(a_i - a_j)^2$, and there are $n(n-1)/2$ pairs.
 :::
 
+::: lean prop:nrmd-power-basis
+:::
+
 For $n = 2$ and $f(x) = x^2 + bx + c$ the discriminant is the known $b^2 - 4c$. For $n = 3$ and $x^3 + ax^2 + bx + c$, A5, @prop:cgal-cubic-formula, gives $a^2b^2 - 4b^3 - 4a^3c - 27c^2 + 18abc$.
 
 ::: example ex:nrmd-minus-23 (Differences of three roots)
@@ -67,6 +70,9 @@ for i := range w {
 }
 return Det(m)
 ```
+:::
+
+::: lean alg:nrmd-discriminant
 :::
 
 The trace of an element $c_0 + c_1a + \dots + c_{n-1}a^{n-1}$ is $\sum_i c_i\operatorname{Tr}(a^i)$, so the program computes the $n$ traces of powers one time. The tests give $-23$, $2869$ and the other discriminants of this chapter.

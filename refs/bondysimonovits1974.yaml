@@ -1,0 +1,12 @@
+key: bondysimonovits1974
+type: article
+authors: [J. A. Bondy, M. Simonovits]
+title: Cycles of even length in graphs
+journal: Journal of Combinatorial Theory, Series B
+volume: 16
+number: 2
+year: 1974
+pages: 97-105
+doi: 10.1016/0095-8956(74)90052-5
+open: true
+note: Proves that a graph with n vertices and more than a constant times n^{1+1/k} edges contains cycles of the length 2k.

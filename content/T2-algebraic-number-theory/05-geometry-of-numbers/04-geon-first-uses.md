@@ -24,6 +24,9 @@ $$ z^2 + w^2 \equiv (rx + sy)^2 + (sx - ry)^2 = (r^2 + s^2)(x^2 + y^2) \equiv -(
 so $p$ divides $x^2 + y^2 + z^2 + w^2$. The ball of radius $R$ in $\mathbb{R}^4$ has the volume $\frac{\pi^2}{2}R^4$ (N2, @thm:volume-ball). For the open ball with $R^2 = 2p$ this is $2\pi^2p^2 = 19.7\ldots p^2$, and it is more than $2^4\operatorname{covol}(\Lambda) = 16p^2$. So the ball contains a point of $\Lambda$ other than $0$. The sum of its four squares is a multiple of $p$ between $0$ and $2p$, so it is $p$.
 :::
 
+::: lean prop:geon-squares
+:::
+
 ::: example ex:geon-seven (The four-square lattice for $p = 7$)
 Take $r = 2$ and $s = 3$, since $4 + 9 + 1 = 14$. The lattice is given by $z \equiv 2x + 3y$ and $w \equiv 3x - 2y \pmod 7$, and its covolume is $49$. The ball with $R^2 = 14$ has the volume $98\pi^2 = 967.2\ldots$, and $16 \cdot 49 = 784$. For $x = y = 1$ we get $z \equiv 5 \equiv -2$ and $w \equiv 1$. The point $(1, 1, -2, 1)$ gives $7 = 1 + 1 + 4 + 1$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Nhiễu trong một phổ"
 source: content/C6-signal-processing/03-discrete-fourier-transform/08-fftp-periodogram.md
-source_hash: "1290c868"
+source_hash: "9a1b93b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $$ I[k] = \frac{1}{N} \lvert X[k] \rvert^2 , \qquad 0 \le k \le \tfrac N2 . $$
 Các số $I[k]$ là các [tung độ]{.idx} của nó.
 :::
 
+::: lean def:fftp-periodogram
+:::
+
 Với thừa số $\frac1N$, độ lớn của $I[k]$ với nhiễu không phụ thuộc vào $N$. Cho các $x[n]$ là nhiễu trắng có phương sai $\sigma^2$. Khi đó $\mathbb{E}\, \lvert X[k] \rvert^2 = \sum_{n, m} \mathbb{E}(x[n]\, x[m])\, e^{-2\pi i k(n - m)/N} = N\sigma^2$, vì chỉ các số hạng có $n = m$ còn lại. Vậy $\mathbb{E}\, I[k] = \sigma^2$ tại mọi ngăn. Để biết phân phối của $I[k]$, ta cần nhiều hơn phương sai. Ta lấy [nhiễu trắng Gauss]{.idx}: các $x[n]$ độc lập và có phân phối $\mathcal{N}(0, \sigma^2)$.
 
 ::: lemma lem:fftp-rotation (Quay các vectơ chuẩn)
 Cho $Z = (Z_1, \dots, Z_N)$ có các phần tử độc lập với phân phối chuẩn tắc, và cho $Q$ là một ma trận trực giao $N \times N$. Khi đó các phần tử của $QZ$ cũng độc lập và có phân phối chuẩn tắc.
+:::
+
+::: lean lem:fftp-rotation
 :::
 
 Bạn chứng minh điều này trong @exr:fftp-rotation. Lý do là mật độ đồng thời chỉ phụ thuộc vào khoảng cách đến gốc tọa độ.

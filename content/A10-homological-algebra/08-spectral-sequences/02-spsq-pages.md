@@ -31,7 +31,7 @@ Many sequences start at $a = 1$ or $a = 2$. For homology one writes the pages as
 
 The definition replaces $E_r$ again and again by a subquotient. All of these subquotients can be seen inside the first page.
 
-::: proposition prop:spsq-cycles-boundaries (All pages inside the first one)
+::: proposition prop:spsq-cycles-boundaries (All pages inside the first one) {lean="none: the proof is long and is left to a later pass"}
 At each place $(p, q)$ there are subobjects
 $$ 0 = B_a \subseteq B_{a+1} \subseteq B_{a+2} \subseteq \cdots \subseteq Z_{a+2} \subseteq Z_{a+1} \subseteq Z_a = E_a^{p,q} $$ {#eq:spsq-chain}
 with $E_r^{p,q} = Z_r^{p,q}/B_r^{p,q}$ for all $r \geq a$. The differential $d_r$ induces an isomorphism
@@ -54,7 +54,7 @@ Suppose that at the place $(p, q)$ all differentials $d_r$ that leave or arrive 
 
 A *first quadrant* spectral sequence has $E_a^{p,q} = 0$ for $p < 0$ and for $q < 0$. Then this holds on all pages.
 
-::: proposition prop:spsq-first-quadrant (The limit in the first quadrant)
+::: proposition prop:spsq-first-quadrant (The limit in the first quadrant) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 In a first quadrant spectral sequence $E_\infty^{p,q} = E_r^{p,q}$ for all $r \geq a$ with $r > \max(p, q + 1)$.
 :::
 

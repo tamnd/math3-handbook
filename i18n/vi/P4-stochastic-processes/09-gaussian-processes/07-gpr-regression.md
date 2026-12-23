@@ -1,7 +1,7 @@
 ---
 title: Lấy điều kiện và hồi quy
 source: content/P4-stochastic-processes/09-gaussian-processes/07-gpr-regression.md
-source_hash: "a8dcd14b"
+source_hash: "3e2a8d1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ func (p *Posterior) At(s float64) (mean, variance float64) {
 ```
 :::
 
+::: lean alg:gpr-posterior
+:::
+
 ::: example ex:gpr-toy (Năm quan sát)
 Lấy $m = 0$, $K(s, t) = e^{-(s - t)^2/2}$ và $\sigma = 0.1$. Dữ liệu bịa ra là các giá trị $0.6$, $1.1$, $0.2$, $-0.7$, $-0.5$ tại các thời điểm $0.5$, $1.2$, $2.5$, $3.2$, $4$ (@fig:gpr-posterior). Tại điểm dữ liệu $1.2$, kỳ vọng là $1.09$ và độ lệch chuẩn là $0.10$. Giữa hai điểm, tại $1.85$, chúng là $1.00$ và $0.17$. Tại thời điểm $6$, xa dữ liệu, chúng là $0.08$ và $0.98$, gần bằng các giá trị $0$ và $1$ của quá trình khi không có dữ liệu.
 :::
@@ -88,6 +91,9 @@ Hàm log hợp lý có thể có nhiều cực đại địa phương, nên hàm
         }
     }
 ```
+:::
+
+::: lean alg:gpr-fit
 :::
 
 ## Chuỗi số liệu Mauna Loa

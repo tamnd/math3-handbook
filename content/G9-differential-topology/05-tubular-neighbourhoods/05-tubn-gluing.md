@@ -81,11 +81,11 @@ The smooth structure itself depends on the collars, and only its class up to dif
 If we cut a manifold into two pieces, gluing gives it back.
 
 ::: corollary cor:tubn-cut (Cutting and gluing back) {lean="none: Mathlib has no gluing of manifolds along a boundary"}
-Let $M$ be an $n$-manifold without boundary that is the union of two closed subsets $X_1$ and $X_2$. Let both be $n$-dimensional submanifolds with the same boundary $B = X_1 \cap X_2$, and let $B$ be compact. Then $M$ is diffeomorphic to $X_1 \cup_{\mathrm{id}} X_2$, by a map that sends each piece to itself and is the identity outside a given neighbourhood of $B$.
+Let $M$ be an $n$-manifold without boundary that is the union of two closed subsets $X_1$ and $X_2$. Let both be $n$-dimensional submanifolds with the same boundary $B = X_1 \cap X_2$, and let $B$ be compact. Then $M$ is diffeomorphic to $X_1 \cup_{\mathrm{id}} X_2$, by a map that sends each piece to itself and is the identity outside a given neighbourhood of $B$. If $M$ is oriented, the map preserves the orientation, where $X_1$ and $X_2$ have the orientations from $M$.
 :::
 
 ::: proof
-At each point of $B$ the vectors that point into $X_2$ form a convex set. So a partition of unity gives a vector field along $B$ that points into $X_2$ everywhere, and it trivializes the normal bundle of $B$. By @thm:tubn-tubular there is a tube $e \colon B \times (-1, 1) \to M$ whose curves $s \mapsto e(y, s)$ enter $X_2$ at $s = 0$. They do not meet $B$ again, so $e(y, s)$ lies in $X_2$ exactly for $s \geq 0$, and in $X_1$ exactly for $s \leq 0$. Hence $\kappa_1(y, s) = e(y, -s)$ and $\kappa_2(y, s) = e(y, s)$ are collars. For these collars $\kappa = e$ in @eq:tubn-bicollar, and the identity is a diffeomorphism from $M$ to $X_1 \cup_{\mathrm{id}} X_2$. For other collars add the map $\Theta$ of @prop:tubn-gluing.
+At each point of $B$ the vectors that point into $X_2$ form a convex set. So a partition of unity gives a vector field along $B$ that points into $X_2$ everywhere, and it trivializes the normal bundle of $B$. By @thm:tubn-tubular there is a tube $e \colon B \times (-1, 1) \to M$ whose curves $s \mapsto e(y, s)$ enter $X_2$ at $s = 0$. They do not meet $B$ again, so $e(y, s)$ lies in $X_2$ exactly for $s \geq 0$, and in $X_1$ exactly for $s \leq 0$. Hence $\kappa_1(y, s) = e(y, -s)$ and $\kappa_2(y, s) = e(y, s)$ are collars. For these collars $\kappa = e$ in @eq:tubn-bicollar, and the identity is a diffeomorphism from $M$ to $X_1 \cup_{\mathrm{id}} X_2$. For other collars add the map $\Theta$ of @prop:tubn-gluing. The identity and $\Theta$ preserve the orientation.
 :::
 
 If $M$ has a boundary that does not meet $B$, the same proof works in $M \setminus \partial M$.

@@ -1,7 +1,7 @@
 ---
 title: "Các phép nhúng"
 source: content/T2-algebraic-number-theory/01-number-fields/04-nfld-embeddings.md
-source_hash: "c2786b00"
+source_hash: "3377101f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \prod_{i=1}^{n} (x - \sigma_i(\alpha)) = m_\alpha(x)^{n/d} . $$ {#eq:nfld-cha
 ::: proof
 1. Đa thức $f$ bất khả quy trên một trường có đặc số $0$, nên nó không có nghiệm bội (A5, @thm:sepn-char-zero), và nó có $n$ nghiệm phân biệt trong $\mathbb{C}$. Với mỗi $i$ ánh xạ $u(x) \mapsto u(\theta_i)$ trên $\mathbb{Q}[x]$ đưa $f$ đến $0$. Theo @eq:nfld-presentation nó cho một đồng cấu $\sigma_i \colon K \to \mathbb{C}$ với $\sigma_i(\theta) = \theta_i$. Một phép nhúng $\sigma$ được biết khi $\sigma(\theta)$ được biết, vì $\sigma(u(\theta)) = u(\sigma(\theta))$ với $u \in \mathbb{Q}[x]$. Vì $f(\sigma(\theta)) = \sigma(f(\theta)) = 0$, giá trị $\sigma(\theta)$ là một trong các $\theta_i$.
 2. Gọi $P(x)$ là tích ở vế trái. Viết $\alpha = u(\theta)$ với $u \in \mathbb{Q}[x]$. Khi đó $P(x) = \prod_i (x - u(\theta_i))$ đối xứng theo các nghiệm của $f$, nên các hệ số của nó thuộc $\mathbb{Q}$ (A5, @cor:splf-symmetric-roots). Mỗi nghiệm $\sigma_i(\alpha)$ của $P$ là một nghiệm của $m_\alpha$, vì $m_\alpha(\sigma_i(\alpha)) = \sigma_i(m_\alpha(\alpha)) = 0$. Cho $g$ là một nhân tử monic bất khả quy của $P$ trong $\mathbb{Q}[x]$. Nó có một nghiệm chung với $m_\alpha$, và cả hai đều bất khả quy, nên $g = m_\alpha$. Khi đó $P$ là một lũy thừa của $m_\alpha$, và các bậc cho số mũ $n/d$.
+:::
+
+::: lean prop:nfld-embeddings
 :::
 
 Các nghiệm của $m_\alpha$ trong $\mathbb{C}$ là các *liên hợp* của $\alpha$. Theo phần 2, các số $\sigma_1(\alpha), \dots, \sigma_n(\alpha)$ là các liên hợp của $\alpha$, mỗi liên hợp $n/d$ lần. Nói riêng, $K = \mathbb{Q}(\alpha)$ khi và chỉ khi các số $\sigma_i(\alpha)$ đều khác nhau. Đa thức trong @eq:nfld-char-poly cũng là đa thức đặc trưng của phép nhân với $\alpha$ trên $K$. Để thấy điều đó, hãy chọn một cơ sở của $K$ trên $\mathbb{Q}(\alpha)$. Khi đó $K$ là một tổng trực tiếp của $n/d$ bản sao của $\mathbb{Q}(\alpha)$, và trên mỗi bản sao đa thức đặc trưng là $m_\alpha$ (A5, @prop:fext-operator-minpoly). Vậy vết và chuẩn của $\alpha$ là
@@ -41,6 +44,9 @@ Nếu $\sigma$ là một phép nhúng của $K$, thì $\overline{\sigma}$ cũng 
 Gọi $r_1$ là số phép nhúng thực của $K$, và gọi $r_2$ là số cặp phép nhúng phức. Cặp $(r_1, r_2)$ là **ký số của trường số** $K$, và
 $$ r_1 + 2r_2 = n . $$ {#eq:nfld-signature}
 Một **trường hoàn toàn thực** là một trường số với $r_2 = 0$, và một *trường hoàn toàn phức* là một trường số với $r_1 = 0$.
+:::
+
+::: lean def:nfld-signature
 :::
 
 Định nghĩa không dùng phần tử nguyên thủy nào. Nhưng ta có thể đọc ký số từ một phần tử như vậy: $\sigma_i$ là thực khi và chỉ khi $\theta_i$ thực, vì $\sigma_i(K) = \mathbb{Q}(\theta_i)$. Vậy $r_1$ là số nghiệm thực của $f$, với mọi cách chọn $\theta$. @fig:nfld-signature cho thấy cách đọc nó từ một đồ thị.

@@ -82,6 +82,9 @@ Round the recursion coefficients of the filter of order 8 of Section 5.8 to $3$,
 Prove in Lean that $5 + 4\cos x = |2 + e^{ix}|^2$ for real $x$. Use `Complex.sq_norm` and `Complex.normSq_apply`.
 :::
 
+::: lean exr:ztrf-lean
+:::
+
 ## Talk about it
 
 - A friend says: "The filter has a pole at $2$, but the zero at $2$ cancels it. So it is safe." What do you answer?

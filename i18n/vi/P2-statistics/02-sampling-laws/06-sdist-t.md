@@ -1,7 +1,7 @@
 ---
 title: Phân phối t của Student
 source: content/P2-statistics/02-sampling-laws/06-sdist-t.md
-source_hash: "e751d722"
+source_hash: "765a930c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ là **phân phối t** với $k$ bậc tự do, còn gọi là phân phối $t$ 
 
 Mẫu số $\sqrt{V/k}$ có trung bình bình phương $\mathbb{E}[\frac{V}{k}] = 1$, và nó gần 1 khi $k$ lớn. Khi $k$ nhỏ, nó thường nhỏ, và khi đó $T$ lớn.
 
-::: proposition prop:sdist-t-density (Mật độ của phân phối $t$) {lean="none: Mathlib has no Student law and no density of a quotient of independent variables; the proof is long"}
+::: proposition prop:sdist-t-density (Mật độ của phân phối $t$) {lean="none: Mathlib không có phân phối Student, cũng không có mật độ của thương hai biến độc lập; chứng minh dài"}
 Phân phối $t(k)$ có mật độ
 $$ f_k(t) = \frac{\Gamma\big(\frac{k + 1}{2}\big)}{\sqrt{k\pi} \, \Gamma\big(\frac{k}{2}\big)} \Big(1 + \frac{t^2}{k}\Big)^{-(k+1)/2} , \qquad t \in \mathbb{R} . $$ {#eq:sdist-t-density}
 :::
@@ -46,6 +46,9 @@ $$ |\mathbb{P}(T_k \le x) - \Phi(x)| \le \varepsilon + \mathbb{P}\Big(\Big|\frac
 và vế phải nhỏ hơn $2\varepsilon$ với mọi $k$ đủ lớn.
 :::
 
+::: lean cor:sdist-t-limit
+:::
+
 @fig:sdist-t-densities so sánh các mật độ. Ở phần giữa, các đường cong gần nhau khi $k \ge 10$. Ở các đuôi, chúng khác nhau những thừa số lớn, như thang lôgarit của khung bên phải cho thấy. Đuôi $\mathbb{P}(T > 3)$ bằng 0.102 khi $k = 1$, 0.0288 khi $k = 3$, 0.0067 khi $k = 10$ và 0.00135 với phân phối chuẩn.
 
 ::: figure fig:sdist-t-densities {fig=p2-sdist-t-densities width=1}
@@ -62,6 +65,9 @@ $$ \frac{\sqrt n \, (\overline{X} - \mu)}{S} \sim t(n - 1) . $$ {#eq:sdist-stude
 ::: proof
 Đặt $Z = \frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ và $V = \frac{(n - 1)S^2}{\sigma^2}$. Theo @thm:sdist-normal-sample, $Z \sim \mathcal{N}(0, 1)$ và $V \sim \chi^2(n - 1)$, và chúng độc lập, vì $Z$ là một hàm của $\overline{X}$ còn $V$ là một hàm của $S^2$. Vậy $\frac{Z}{\sqrt{V/(n-1)}} \sim t(n - 1)$. Trong tỉ số này, $\sigma$ triệt tiêu:
 $$ \frac{Z}{\sqrt{V/(n - 1)}} = \frac{\sqrt n(\overline{X} - \mu)/\sigma}{S/\sigma} = \frac{\sqrt n(\overline{X} - \mu)}{S} . $$
+:::
+
+::: lean cor:sdist-t-normal-sample
 :::
 
 Đại lượng trong @eq:sdist-studentized là **trung bình chuẩn hóa Student**: sai số của trung bình chia cho sai số chuẩn ước lượng $\frac{S}{\sqrt n}$ của nó. Phân phối của nó không phụ thuộc vào $\mu$ hay $\sigma$, nên nó là đại lượng trục của Chương 5 và 6. Với điểm trên $t_{k,\alpha}$, định nghĩa bởi $\mathbb{P}(T > t_{k,\alpha}) = \alpha$ cho $T \sim t(k)$, và tính đối xứng của phân phối,

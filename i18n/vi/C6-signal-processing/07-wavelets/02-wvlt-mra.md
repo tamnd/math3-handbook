@@ -1,7 +1,7 @@
 ---
 title: "Các không gian chi tiết"
 source: content/C6-signal-processing/07-wavelets/02-wvlt-mra.md
-source_hash: "03a35268"
+source_hash: "5b6392a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ Cả hai lớp hàm trong phần 3 đều trù mật trong $L^2(\mathbb{R})$. Ph
 
 ::: definition def:wvlt-conjugate-mirror (Bộ lọc gương liên hợp)
 Một dãy $h \in \ell^2(\mathbb{Z})$ là một **bộ lọc gương liên hợp** nếu $m_0 = \frac{1}{\sqrt2} \hat h$ thỏa mãn @eq:wvlt-cmf.
+:::
+
+::: lean def:wvlt-conjugate-mirror
 :::
 
 Viết theo các hệ số của bộ lọc, @eq:wvlt-cmf nói rằng $h$ trực giao với các bản dời của nó theo những số chẵn:

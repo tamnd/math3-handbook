@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N11-elliptic-equations/00-front/01-n11-how-to-use.md
-source_hash: "99e94059"
+source_hash: "d466e609"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất của chương trình sau đại học đã học xong N9 Phương trình đạo hàm riêng. Sách cũng dành cho người lớn tự học. N17 Phép tính biến phân, N19 Giải tích vi địa phương, N22 Phương trình tiến hóa, C10 Phương trình đạo hàm riêng số, C18 Cơ học môi trường liên tục và trường và G15 Hình học phức bắt đầu từ cuốn sách này.
+Cuốn sách dành cho sinh viên năm thứ nhất của chương trình sau đại học đã học xong N9 Phương trình đạo hàm riêng. Sách cũng dành cho người lớn tự học. N17 Phép tính biến phân, N19 Giải tích vi địa phương, N20 Lý thuyết độ đo hình học, N22 Phương trình tiến hóa, C10 Phương trình đạo hàm riêng số, C18 Cơ học môi trường liên tục và trường và G15 Hình học phức bắt đầu từ cuốn sách này.
 
 Bạn không cần đa tạp, phép tính biến phân hay tích phân kỳ dị. Bạn cần những phần sau của các cuốn sách trước.
 

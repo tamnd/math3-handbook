@@ -15,6 +15,9 @@ The axioms of congruence are these six statements.
 - C6 ([SAS]{.idx}): if $AB \cong DE$, $AC \cong DF$ and $\angle BAC \cong \angle EDF$, then also $BC \cong EF$, $\angle ABC \cong \angle DEF$ and $\angle ACB \cong \angle DFE$.
 :::
 
+::: lean def:hax-congruence
+:::
+
 C1 and C4 say that we can lay off a segment on a ray and an angle at a ray, and that the result is unique. C3 adds segments. Two triangles $ABC$ and $DEF$ are congruent, $ABC \cong DEF$, when their three pairs of sides and their three pairs of angles are congruent in this order. So C6 says that two sides and the angle between them decide a triangle up to congruence, as in @fig:hax-sas.
 
 ::: figure fig:hax-sas {fig=g2-hax-sas width=1}
@@ -27,6 +30,9 @@ Euclid proves SAS by moving one triangle onto the other. Hilbert takes it as an 
 A **Hilbert plane** is an incidence geometry with a relation of betweenness and two relations of congruence that satisfy the axioms I1 to I3, B1 to B4 and C1 to C6.
 :::
 
+::: lean def:hax-hilbert-plane
+:::
+
 In a Hilbert plane many facts of school geometry need a proof, and some of these proofs are long. We use the following ones and refer to [@hartshorne2000, Chapter 2] for their proofs. Angles can be added and compared, much as segments can. The angle $\angle \alpha$ is smaller than $\angle BAC$ when $\angle \alpha \cong \angle BAD$ for a point $D$ in the interior of $\angle BAC$. Of two angles, exactly one is smaller or they are congruent. Two angles that form a straight line, as $\angle ABD$ and $\angle DBC$ with $B$ between $A$ and $C$, are supplements; supplements of congruent angles are congruent, and vertical angles are congruent. A right angle is an angle that is congruent to its supplement. Each segment has a midpoint, and from each point there is a line perpendicular to a given line [@hartshorne2000, Section 10].
 
 ## Congruence tests
@@ -37,6 +43,9 @@ In a triangle $ABC$ with $AB \cong AC$, the angles at $B$ and $C$ are congruent.
 
 ::: proof
 Apply SAS to the triangle $ABC$ and the same triangle read as $ACB$. We have $AB \cong AC$, $AC \cong AB$, and $\angle BAC$ is the same angle as $\angle CAB$. So SAS gives $\angle ABC \cong \angle ACB$.
+:::
+
+::: lean thm:hax-isosceles
 :::
 
 Euclid's proof of this theorem, Proposition I.5, needs extra lines and more triangles. The proof above compares the triangle with itself.

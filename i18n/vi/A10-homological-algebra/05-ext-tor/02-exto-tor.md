@@ -1,7 +1,7 @@
 ---
 title: "Tor"
 source: content/A10-homological-algebra/05-ext-tor/02-exto-tor.md
-source_hash: "0c175bff"
+source_hash: "f5f0bb5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ \cdots \to \operatorname{Tor}_1^R(M, N) \to \operatorname{Tor}_1^R(M'', N) \x
 
 Ta cũng có thể lấy giải thức của $M$. Định lý tiếp theo nói rằng kết quả là như nhau, và rằng các môđun phẳng là đủ. Một *giải thức phẳng* của $N$ là một phức $Q$ các môđun phẳng với $Q_n = 0$ với $n < 0$ và một tựa đẳng cấu $Q \to N$. Một hàm tử của hai biến có thể lấy dẫn xuất theo mỗi biến, với cùng một kết quả, là một **song hàm tử cân bằng**.
 
-::: theorem thm:exto-tor-balance (Tính cân bằng của Tor)
+::: theorem thm:exto-tor-balance (Tính cân bằng của Tor) {lean="none: Mathlib có Tor qua một giải thức xạ ảnh của một trong hai biến, nhưng không có sự cân bằng của hai cách ở dạng này"}
 Cho $P \to M$ là một giải thức phẳng của môđun phải $M$, và $Q \to N$ là một giải thức phẳng của môđun trái $N$. Khi đó các cấu xạ
 $$ P \otimes_R N \leftarrow P \otimes_R Q \to M \otimes_R Q $$ {#eq:exto-tor-balance}
 là các tựa đẳng cấu. Vậy $\operatorname{Tor}_i^R(M, N) \cong H_i(P \otimes_R N) \cong H_i(M \otimes_R Q)$ với mọi $i$. Với $P$ cố định, đẳng cấu thứ nhất tự nhiên theo $N$, và với $Q$ cố định, hợp thành tự nhiên theo $M$. Một cấu xạ nâng của một đồng cấu lên các giải thức cũng cho một hình vuông giao hoán.
@@ -76,7 +76,7 @@ A6 có bài kiểm tra bằng các môđun đặc trưng trên một vành giao 
 
 ## Tor trên các số nguyên và trên Z/4
 
-::: proposition prop:exto-tor-z (Tor của các nhóm abel)
+::: proposition prop:exto-tor-z (Tor của các nhóm abel) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A$ và $B$ là các nhóm abel.
 
 1. $\operatorname{Tor}_i^{\mathbb{Z}}(A, B) = 0$ với $i \geq 2$.

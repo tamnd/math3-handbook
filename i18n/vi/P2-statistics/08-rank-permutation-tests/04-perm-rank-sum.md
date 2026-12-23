@@ -1,7 +1,7 @@
 ---
 title: Kiểm định tổng hạng
 source: content/P2-statistics/08-rank-permutation-tests/04-perm-rank-sum.md
-source_hash: "bc6c15bc"
+source_hash: "a1713031"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Theo @thm:perm-ranks-uniform, mỗi hạng $R_i$ có phân phối đều trên $
 $$ 0 = \operatorname{Var} \sum_{i=1}^N R_i = N \frac{N^2 - 1}{12} + N(N-1) c , $$
 và $c = -\frac{N+1}{12}$. Bây giờ $W$ là tổng của $n$ hạng, nên $E W = \frac{n(N+1)}{2}$ và
 $$ \operatorname{Var} W = n \frac{N^2-1}{12} - n(n-1) \frac{N+1}{12} = \frac{n(N+1)}{12} \bigl((N - 1) - (n - 1)\bigr) = \frac{mn(N+1)}{12} . $$
+:::
+
+::: lean prop:perm-rank-sum-moments
 :::
 
 ## Phân phối chính xác dưới giả thuyết không

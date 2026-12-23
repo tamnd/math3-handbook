@@ -1,7 +1,7 @@
 ---
 title: Họ mũ
 source: content/P2-statistics/03-point-estimation/06-pest-exponential-families.md
-source_hash: "8b04abe8"
+source_hash: "c73d371d"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ $$ E_\eta T = A'(\eta) , \qquad \operatorname{Var}_\eta T = A''(\eta) . $$
 Ta viết chứng minh cho các hàm mật độ; với các hàm khối xác suất, thay các tích phân bằng các tổng. Với $s$ đủ nhỏ để $\eta + s$ nằm trong không gian tham số tự nhiên,
 $$ E_\eta e^{sT} = \int h(x) \, e^{(\eta + s) T(x) - A(\eta)} \, dx = e^{A(\eta + s) - A(\eta)} \int h(x) \, e^{(\eta + s) T(x) - A(\eta + s)} \, dx = e^{A(\eta + s) - A(\eta)} , $$
 vì tích phân cuối cùng là tổng khối lượng của phân phối với tham số $\eta + s$. Vậy hàm sinh mômen $M(s) = e^{A(\eta + s) - A(\eta)}$ của $T$ hữu hạn gần $s = 0$ (@def:mgf). Khi đó $M$ có đạo hàm mọi cấp tại 0, và $A(\eta + s) = A(\eta) + \ln M(s)$ cũng vậy. Theo @thm:mgf-moments, $E_\eta T = M'(0) = A'(\eta)$ và $E_\eta T^2 = M''(0) = A''(\eta) + A'(\eta)^2$. Vậy $\operatorname{Var}_\eta T = A''(\eta) \ge 0$, và $A$ lồi.
+:::
+
+::: lean prop:pest-expfam-moments
 :::
 
 ::: figure fig:pest-expfam {fig=p2-pest-expfam width=0.75}

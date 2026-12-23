@@ -8,6 +8,9 @@ In a Klein geometry the group is the main object, and the set of points can be r
 A **homogeneous space** of a group $G$ is a set $X$ with a transitive action of $G$. For a subgroup $H$ of $G$, the group acts on the set $G / H$ of the left cosets of $H$ by $g \cdot (g' H) = (g g') H$.
 :::
 
+::: lean def:erl-homogeneous-space
+:::
+
 So a Klein geometry is a homogeneous space with a name for its figures.
 
 ::: theorem thm:erl-homogeneous (A homogeneous space is a set of cosets)
@@ -22,6 +25,9 @@ Let $G$ act transitively on $X$, let $x$ lie in $X$, and let $H = G_x$ be its st
 1. By @thm:act-orbit-stabilizer, $\varphi$ is well defined and is a bijection onto the orbit of $x$, which is $X$ since the action is transitive. Further $\varphi(g' g H) = (g' g) \cdot x = g' \cdot (g \cdot x)$.
 2. An element $k$ fixes $g \cdot x$ exactly when $g^{-1} k g$ fixes $x$, that is, when $k$ lies in $g H g^{-1}$.
 3. The coset $g K$ is $g \cdot K$, so the orbit of $K$ is all of $G / K$. Further $g K = K$ exactly when $g$ lies in $K$.
+:::
+
+::: lean thm:erl-homogeneous
 :::
 
 By part 2 the stabilizers of all points are conjugate, so one subgroup $H$ describes them all. For the three metric planes of this volume we take the base point $o$: the origin of $\mathbb{R}^2$, and the point $e_3 = (0, 0, 1)$ of $S^2$ and of $\mathbf{H}^2$.

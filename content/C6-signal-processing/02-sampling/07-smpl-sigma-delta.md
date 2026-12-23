@@ -13,6 +13,9 @@ Let $x$ be a real signal with $|x[n]| \le 1$. **Sigma-delta modulation** produce
 $$ q[n] = \begin{cases} 1 & \text{if } u[n-1] + x[n] \ge 0 , \\ -1 & \text{if } u[n-1] + x[n] < 0 , \end{cases} \qquad u[n] = u[n-1] + x[n] - q[n] . $$ {#eq:smpl-sigma-delta}
 :::
 
+::: lean def:smpl-sigma-delta
+:::
+
 ::: example ex:smpl-sigma-delta-constant (The constant 0.4)
 Let $x[n] = 0.4$ for all $n$, with the state $u[0] = 0$. The first ten steps are
 
@@ -31,6 +34,9 @@ Let $|x[n]| \le 1$ for all integers $n$, and let $|u[0]| \le 1$.
 
 1. The rule @eq:smpl-sigma-delta for $n = 1, 2, 3, \dots$ gives $|u[n]| \le 1$ for all $n \ge 0$.
 2. There are bits $q[n]$ and states $u[n]$ for all $n \le 0$ too, with $|u[n]| \le 1$ and $u[n] = u[n-1] + x[n] - q[n]$.
+:::
+
+::: lean lem:smpl-sigma-delta-state
 :::
 
 If $0 \le u[n-1] + x[n] \le 2$, we subtract $1$, and if $-2 \le u[n-1] + x[n] < 0$, we add $1$. Both land in $[-1, 1]$. For part 2 we run the rule backward in time. @exr:smpl-sigma-delta-state asks for the proof.

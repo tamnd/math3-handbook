@@ -42,10 +42,16 @@ If $e'$ has the same property, then $e = e' e$, because $e \in C$, and $e e' = e
 With $c = e$ we get $e^2 = e$. Each $c \in C$ is $ec$, so $C$ lies in the ideal of $e$, and this ideal lies in $C$. If $ec = c$, then $c \in C$ as a multiple of $e$. Last, let $f$ be an idempotent that generates $C$. Each $c \in C$ is $uf$ for some $u$, so $fc = uf^2 = uf = c$. By the uniqueness, $f = e$.
 :::
 
+::: lean thm:cycc-idempotent
+:::
+
 For the zero code $e = 0$, and for the full space $e = 1$.
 
 ::: definition def:cycc-idempotent (Generating idempotent)
 Let $\gcd(n, q) = 1$. The **generating idempotent** of a cyclic code $C$ is the idempotent $e$ of @thm:cycc-idempotent.
+:::
+
+::: lean def:cycc-idempotent
 :::
 
 ::: algorithm alg:cycc-idempotent (Generating idempotent)

@@ -15,6 +15,9 @@ Let $X_1, X_2, \ldots$ be i.i.d. with the distribution function $F$, and let $F_
 $$ \sup_{x \in \mathbb{R}} \lvert F_n(x) - F(x) \rvert \to 0 \quad \text{almost surely.} $$
 :::
 
+::: lean thm:desc-glivenko-cantelli
+:::
+
 The statement is the **Glivenko-Cantelli theorem**. The proof needs one idea: a distribution function cannot change much between two points of a fine grid on its vertical axis. So it is enough to control $F_n$ at finitely many points, and @thm:desc-ecdf-pointwise does that. @fig:desc-glivenko-grid shows the grid.
 
 ::: figure fig:desc-glivenko-grid {fig=p2-desc-glivenko-grid width=1}

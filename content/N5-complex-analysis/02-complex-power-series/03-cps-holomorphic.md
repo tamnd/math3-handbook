@@ -50,6 +50,9 @@ The sum $f$ of a power series with radius $R > 0$ has complex derivatives of all
 $$ f^{(k)}(z) = \sum_{n=k}^{\infty} n(n - 1) \cdots (n - k + 1) \, a_n (z - c)^{n-k} . $$
 :::
 
+::: lean cor:cps-smooth
+:::
+
 The coefficients are the values of these derivatives at the centre, divided by factorials, and so the sum determines its coefficients.
 
 ::: proposition prop:cps-coefficients (The coefficients)

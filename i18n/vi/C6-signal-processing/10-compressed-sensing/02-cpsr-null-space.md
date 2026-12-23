@@ -1,7 +1,7 @@
 ---
 title: "Tính chất không gian null"
 source: content/C6-signal-processing/10-compressed-sensing/02-cpsr-null-space.md
-source_hash: "84bc9c1f"
+source_hash: "b9ebed54"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Hai vectơ có cùng dữ liệu khi và chỉ khi hiệu của chúng nằm tro
 ::: definition def:cpsr-null-space-property (Tính chất không gian null)
 Một ma trận $A$ cỡ $m \times N$ có **tính chất không gian null** cấp $k$ nếu mọi vectơ $h \ne 0$ với $Ah = 0$ thỏa mãn
 $$ \lVert h_S \rVert_1 < \tfrac12 \lVert h \rVert_1 \quad \text{với mọi tập } S \text{ gồm nhiều nhất } k \text{ chỉ số.} $$ {#eq:cpsr-nsp}
+:::
+
+::: lean def:cpsr-null-space-property
 :::
 
 Chỉ cần xét tập $S$ gồm $k$ thành phần lớn nhất của $h$. Vậy tính chất này nói rằng một vectơ khác không của không gian null không bao giờ có đến một nửa chuẩn 1 của nó nằm trong $k$ thành phần. Vì $\lVert h \rVert_1 = \lVert h_S \rVert_1 + \lVert h_{S^c} \rVert_1$, một dạng tương đương là $\lVert h_S \rVert_1 < \lVert h_{S^c} \rVert_1$.
@@ -27,6 +30,9 @@ Từ 1 suy ra 2. Cho $x$ là $k$-thưa với giá $S$, và cho $Az = Ax$ với $
 $$ \lVert z \rVert_1 \ge \lVert x \rVert_1 + \lVert h \rVert_1 - 2 \lVert h_S \rVert_1 > \lVert x \rVert_1 . $$
 
 Từ 2 suy ra 1. Cho $Ah = 0$ với $h \ne 0$, và cho $S$ có nhiều nhất $k$ phần tử. Vectơ $h_S$ là $k$-thưa, và $A h_S = A(-h_{S^c})$, vì $h_S + h_{S^c} = h$. Ngoài ra $h_S \ne -h_{S^c}$, vì hiệu của hai vế là $h$. Theo 2, $h_S$ là nghiệm duy nhất của theo đuổi cơ sở đối với dữ liệu của nó. Vậy $\lVert h_S \rVert_1 < \lVert h_{S^c} \rVert_1$.
+:::
+
+::: lean thm:cpsr-null-space
 :::
 
 Vậy tính chất này là câu trả lời chính xác, cho mọi vectơ $k$-thưa cùng một lúc. Nó chỉ phụ thuộc vào không gian null. Ta có thể thay các hàng của $A$ bằng các hàng khác sinh ra cùng không gian đó, và theo đuổi cơ sở vẫn khôi phục đúng những vectơ ấy.

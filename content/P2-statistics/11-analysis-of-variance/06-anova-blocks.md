@@ -62,6 +62,9 @@ $$ Y_{1j} - \tfrac12(Y_{1j} + Y_{2j}) - \overline{Y}_{1\cdot} + \overline{Y} = \
 and the residual of $(2, j)$ is its negative. So $\operatorname{SSE} = \frac12\sum_j (d_j - \overline{d})^2 = \frac{(b - 1)s_d^2}{2}$ with $b - 1$ degrees of freedom. Then $F = \frac{b\overline{d}^2/2}{s_d^2/2} = \frac{b\overline{d}^2}{s_d^2}$.
 :::
 
+::: lean prop:anova-paired-as-block
+:::
+
 ::: example ex:anova-sleep-blocks (Student's sleep data)
 The ten patients of @ex:desc-sleep-pairs each took two drugs. Each patient is a block of two.
 

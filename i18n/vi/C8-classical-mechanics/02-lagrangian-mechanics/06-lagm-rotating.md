@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quy chiếu quay"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/06-lagm-rotating.md
-source_hash: "dc69d491"
+source_hash: "b196e416"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ m(\mathbf{y}'' + \boldsymbol{\Omega} \times \mathbf{y}') = -m\,\boldsymbol{\O
 tức là @eq:lagm-frame-equation.
 :::
 
+::: lean prop:lagm-rotating-frame
+:::
+
 Số hạng thứ hai ở vế phải là **lực Coriolis** $-2m\,\boldsymbol{\Omega} \times \mathbf{y}'$ [@coriolis1835]. Nó chỉ tác động lên một điểm chuyển động trong hệ quy chiếu quay, và nó trực giao với vận tốc, nên nó không sinh công. Số hạng thứ ba là lực ly tâm. Nó hướng ra xa trục, có độ lớn $m\Omega^2$ nhân với khoảng cách đến trục, và bằng $\nabla\bigl( \frac12 m\lvert\boldsymbol{\Omega} \times \mathbf{y}\rvert^2 \bigr)$. Hàm năng lượng là
 $$ E = \tfrac12 m\lvert\mathbf{y}'\rvert^2 + U(\mathbf{y}) - \tfrac12 m\lvert\boldsymbol{\Omega} \times \mathbf{y}\rvert^2 , $$ {#eq:lagm-frame-energy}
 nên lực ly tâm có một thế năng, và lực Coriolis không xuất hiện trong $E$.
@@ -42,6 +45,9 @@ $$ V(q) = -\frac{g}{R}\cos q - \frac{\Omega^2}{2}\sin^2 q . $$ {#eq:lagm-hoop-po
 ::: proposition prop:lagm-hoop (Các vị trí cân bằng của hạt cườm)
 1. Nếu $\Omega^2 \le g/R$, các vị trí cân bằng trong $(-\pi, \pi]$ là $0$ và $\pi$. Điểm thấp nhất $0$ ổn định, và $\pi$ không ổn định.
 2. Nếu $\Omega^2 > g/R$, có thêm hai vị trí cân bằng $\pm q_*$ với $\cos q_* = g/(R\Omega^2)$. Chúng ổn định, còn $0$ và $\pi$ không ổn định. Các dao động nhỏ quanh $\pm q_*$ có tần số $\Omega\sin q_*$.
+:::
+
+::: lean prop:lagm-hoop
 :::
 
 Bạn chứng minh điều này trong @exr:lagm-hoop. Vậy điểm thấp nhất mất tính ổn định khi tốc độ quay vượt qua $\sqrt{g/R}$, và hai điểm ổn định mới rời khỏi nó. Đây là [[pitchfork-bifurcation|rẽ nhánh chĩa ba]] của N4 trong một hệ cơ học. @fig:lagm-hoop cho thấy các vị trí cân bằng với mọi tốc độ quay.

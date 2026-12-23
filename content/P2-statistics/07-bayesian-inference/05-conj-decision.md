@@ -46,6 +46,9 @@ The proof gives a general recipe. To minimize the Bayes risk, minimize the poste
 If $E|\theta| < \infty$, then $\rho(a \mid x) = E(|\theta - a| \mid x)$ is smallest when $a$ is a median of the posterior. So a posterior median is a Bayes estimator for the absolute loss.
 :::
 
+::: lean prop:conj-posterior-median
+:::
+
 The proof is @exr:conj-median. For the loss $L(\theta, a) = 1$ when $|\theta - a| > \varepsilon$, and 0 otherwise, the Bayes estimate tends to the posterior mode as $\varepsilon \to 0$. So the three summaries of @sec:conj-summaries are the answers to three losses.
 
 ::: example ex:conj-loss (Two losses for a skewed posterior)

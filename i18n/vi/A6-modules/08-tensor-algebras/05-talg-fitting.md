@@ -1,7 +1,7 @@
 ---
 title: Các iđêan Fitting
 source: content/A6-modules/08-tensor-algebras/05-talg-fitting.md
-source_hash: "c4455b4e"
+source_hash: "ad9a3c0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \operatorname{Fitt}_0(M) \subseteq \operatorname{Fitt}_1(M) \subseteq \operat
 
 Trong thực tế, ta dùng một ma trận trình bày, ký hiệu là $A$ (@def:modh-presentation), các cột của nó sinh ra $K$.
 
-::: lemma lem:talg-fitting-matrix (Định thức con của một ma trận trình bày)
+::: lemma lem:talg-fitting-matrix (Định thức con của một ma trận trình bày) {lean="none: Mathlib không có iđêan Fitting, và một phép đổi ma trận trình bày cần một lập luận dài về các định thức con"}
 Giả sử các cột của một ma trận $A$ cỡ $n \times k$ sinh ra các quan hệ $K$ của $m_1, \dots, m_n$. Khi đó $\operatorname{Fitt}_j(M) = I_{n-j}(A)$ với $0 \leq j < n$. Với các ma trận $B$ và $C$, $I_r(BC) \subseteq I_r(B)$, và $I_r(PB) = I_r(B)$ với mỗi ma trận khả nghịch $P$.
 :::
 
@@ -29,7 +29,7 @@ Mỗi cột của một ma trận con cỡ $r \times r$ của $BC$ là một t�
 
 ## Các iđêan không phụ thuộc vào các phần tử sinh
 
-::: theorem thm:talg-fitting-invariant (Iđêan Fitting là bất biến)
+::: theorem thm:talg-fitting-invariant (Iđêan Fitting là bất biến) {lean="none: chứng minh dựa vào bổ đề về các định thức con của một ma trận trình bày, mà Lean chưa có"}
 Cho $M$ là một môđun hữu hạn sinh. Các iđêan $\operatorname{Fitt}_j(M)$ không phụ thuộc vào việc chọn các phần tử sinh. Các môđun đẳng cấu có cùng các iđêan Fitting.
 :::
 
@@ -43,7 +43,7 @@ Với hai tập phần tử sinh, thêm tập thứ hai vào tập thứ nhất 
 
 Nếu $M$ có $j$ phần tử sinh, thì $\operatorname{Fitt}_j(M) = R$. Vậy $\operatorname{Fitt}_j(M) \neq R$ nghĩa là $M$ cần nhiều hơn $j$ phần tử sinh. Đặt $\operatorname{Ann}(M) = \{r \in R : rM = 0\}$.
 
-::: proposition prop:talg-fitting-annihilator (Iđêan $\operatorname{Fitt}_0$ linh hóa môđun)
+::: proposition prop:talg-fitting-annihilator (Iđêan $\operatorname{Fitt}_0$ linh hóa môđun) {lean="none: chứng minh dựa vào bổ đề về các định thức con của một ma trận trình bày, mà Lean chưa có"}
 Với mỗi môđun hữu hạn sinh $M$, $\operatorname{Fitt}_0(M) \subseteq \operatorname{Ann}(M)$.
 :::
 
@@ -73,7 +73,7 @@ Vì $\operatorname{Fitt}_1(I) \neq R$, $I$ không là iđêan chính: điều n�
 
 ## Tính toán trên các số nguyên
 
-::: algorithm alg:talg-fitting (Iđêan Fitting trên các số nguyên)
+::: algorithm alg:talg-fitting (Iđêan Fitting trên các số nguyên) {lean="none: chứng minh rằng phương pháp đúng dựa vào bổ đề về các định thức con của một ma trận trình bày, mà Lean chưa có"}
 Đầu vào: một ma trận nguyên $A$ cỡ $n \times k$. Đầu ra: các số nguyên $g_0, \dots, g_n \geq 0$ với $\operatorname{Fitt}_j(\mathbb{Z}^n / A\mathbb{Z}^k) = (g_j)$.
 
 1. với $j = 0, 1, \dots, n$:

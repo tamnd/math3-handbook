@@ -1,7 +1,7 @@
 ---
 title: "Hàm đệ quy bộ phận"
 source: content/F5-computability/04-partial-recursive/02-murec-partial.md
-source_hash: "f93949cb"
+source_hash: "afe8ccac"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,16 +21,25 @@ Cho $f$, $g$, $f_1, \dots, f_l$ là các hàm bộ phận với số đối số
 Phần 1 là ý nghĩa của $\simeq$ cho một hàm hợp. Với phần 2, quy nạp theo $y$: $h(x, 0) \simeq f(x)$ xác định khi $f(x)$ xác định, và $h(x, y + 1)$ xác định khi $h(x, y)$ xác định và $g$ xác định tại $(x, y, h(x, y))$. Phần 3 là @def:murec-minimization.
 :::
 
+::: lean prop:murec-composition-partial
+:::
+
 Trong phần 1, hàm hợp không xác định khi một $f_i(x)$ nào đó không xác định, ngay cả khi $g$ không dùng đối số đó: $\operatorname{zero}(f(x))$ không xác định ở nơi $f$ không xác định. Đây là quy tắc mà một chương trình tuân theo. Nó tính mọi đối số trước khi gọi $g$, như macro của @prop:rgm-macro làm.
 
 ::: definition def:murec-partial-recursive (Hàm đệ quy bộ phận)
 Các **hàm đệ quy bộ phận** là các hàm bộ phận $\mathbb{N}^k \rightharpoonup \mathbb{N}$, với $k \ge 1$, thuộc lớp nhỏ nhất chứa các hàm ban đầu $\operatorname{zero}$, $\operatorname{succ}$ và $\operatorname{proj}^k_i$ của @def:prec-initial và đóng dưới phép hợp, phép đệ quy nguyên thủy và phép cực tiểu hóa. Các miền xác định là các miền của @prop:murec-composition-partial.
 :::
 
+::: lean def:murec-partial-recursive
+:::
+
 Như ở Chương 3, một hàm là đệ quy bộ phận khi và chỉ khi có một hạng thức biểu thị nó. Các hạng thức là các hạng thức của Chương 3 cùng với một quy tắc nữa, $\operatorname{Mu}(f)$, cho $\mu y \, [\, f(x, y) = 0 \,]$, trong đó $f$ có $k + 1 \ge 2$ đối số. Phép đệ quy hằng $\operatorname{Rec}(a, g)$ của Chương 3 là không cần thiết. Vì $\operatorname{zero}$ và các phép chiếu nhận ít nhất một đối số, một phép đệ quy theo một đối số có thể mang thêm một đối số thứ nhất giả, như hạng thức cho $\operatorname{pred}$ trong gói `mu` làm.
 
 ::: definition def:murec-total-recursive (Hàm đệ quy toàn phần)
 Một **hàm đệ quy toàn phần** là một hàm đệ quy bộ phận toàn phần. Một vị từ là *đệ quy* khi hàm chỉ thị của nó là đệ quy toàn phần.
+:::
+
+::: lean def:murec-total-recursive
 :::
 
 Nhiều sách nói *hàm đệ quy* thay cho hàm đệ quy toàn phần, và *tập đệ quy* cho một tập có hàm chỉ thị đệ quy. Mọi hàm đệ quy nguyên thủy đều là đệ quy toàn phần, vì các quy tắc của Chương 3 nằm trong các quy tắc ở đây. Hàm Ackermann-Péter là đệ quy toàn phần nhờ phép tìm kiếm ở cuối @sec:murec-minimization, và không đệ quy nguyên thủy. Vậy các hàm đệ quy toàn phần tạo thành một lớp lớn hơn.
@@ -47,6 +56,9 @@ Cho $f \colon \mathbb{N} \to \mathbb{N}$ là đệ quy toàn phần và tăng ng
 ::: proof
 1. Hàm $(y, x) \mapsto |f(x) - y|$ là đệ quy toàn phần, và $f^{-1}$ là phép cực tiểu hóa của nó. Một hàm $f$ tăng ngặt là đơn ánh, nên $f^{-1}(y)$ là số $x$ duy nhất với $f(x) = y$ khi có số đó, và không xác định trong trường hợp ngược lại.
 2. Một hàm $f$ tăng ngặt thỏa mãn $f(x) \ge x$, bằng quy nạp theo $x$. Vậy $f(x) \ge y$ với $x = y$, và phép tìm kiếm $g(y) = \mu x \, [\, f(x) \ge y \,]$ dừng tại một $x \le y$ nào đó. Khi đó $y$ thuộc tập giá trị của $f$ khi và chỉ khi $f(g(y)) = y$, vì $f(x) < y$ với $x < g(y)$ và $f(x) > f(g(y))$ với $x > g(y)$. Phép tìm kiếm bị chặn bởi $y$, nên với $f$ đệ quy nguyên thủy nó là cực tiểu hóa bị chặn của @def:prec-bounded-minimization, và phép thử là đệ quy nguyên thủy.
+:::
+
+::: lean prop:murec-inverse
 :::
 
 Với $f(x) = x^2$ điều này cho căn bậc hai chính xác trên các số chính phương. Với $f(n) = p_n$, số nguyên tố thứ $n$ của @prop:prec-nth-prime, nó cho chỉ số của một số nguyên tố, $\mu n \, [\, p_n = y \,]$, xác định trên các số nguyên tố.

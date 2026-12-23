@@ -1,7 +1,7 @@
 ---
 title: Một tỉ lệ
 source: content/P2-statistics/05-interval-estimation/04-cint-proportion.md
-source_hash: "2a64833f"
+source_hash: "55fd265f"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ q(p) = \Bigl(1 + \frac{z^2}{n}\Bigr) p^2 - \Bigl(2\hat p + \frac{z^2}{n}\Bigr
 Tam thức bậc hai $q$ có bề lõm hướng lên, nên tập là khoảng nằm giữa hai nghiệm của nó, và theo công thức nghiệm, hai nghiệm này là $c \pm h$. Một phép tính ngắn cho biệt thức $\frac{4z^2}{n}\bigl(\hat p(1 - \hat p) + \frac{z^2}{4n}\bigr) > 0$, nên hai nghiệm khác nhau. Cuối cùng, $q(0) = \hat p^2 \ge 0$ và $q(1) = (1 - \hat p)^2 \ge 0$, và đỉnh nằm tại $c \in (0, 1)$, nên cả hai nghiệm nằm trong $[0, 1]$.
 :::
 
+::: lean prop:cint-wilson-solves
+:::
+
 Tâm $c$ là $\hat p$ bị kéo về phía $\frac12$. Với hạt giống của Minh, $z^2 = 3.841$, nên $c = \frac{0.35 + 0.096}{1.192} = 0.374$, và khoảng là $[0.181, 0.567]$ (@fig:cint-wilson). Với $X = 0$ trong $n = 10$ phép thử, khoảng là $[0, 0.278]$, trong khi khoảng Wald là $\{0\}$.
 
 ::: figure fig:cint-wilson {fig=p2-cint-wilson width=1}
@@ -77,6 +80,9 @@ Với mọi $p \in [0, 1]$, $P_p\bigl(p_L(X) \le p \le p_U(X)\bigr) \ge 1 - \alp
 3. Cố định $p$. Theo phần 2, tập các $k$ với $p_L(k) > p$ hoặc rỗng hoặc là $\{k^*, \ldots, n\}$ với một $k^* \ge 1$ nào đó. Trong trường hợp thứ hai, $g_{k^*}(p) < g_{k^*}(p_L(k^*)) = \frac\alpha2$, nên
 $$ P_p\bigl(p_L(X) > p\bigr) = P_p(X \ge k^*) = g_{k^*}(p) < \frac\alpha2 . $$
 Trong trường hợp thứ nhất, xác suất này bằng 0. Cùng lập luận đó với $P_p(X \le k)$, hàm giảm theo $p$, cho $P_p(p_U(X) < p) \le \frac\alpha2$. Theo cận hợp (@thm:union-bound), khoảng bỏ lỡ $p$ với xác suất nhiều nhất là $\alpha$.
+:::
+
+::: lean thm:cint-clopper-pearson-coverage
 :::
 
 Với hạt giống của Minh, khoảng là $[0.154, 0.592]$, rộng hơn hai khoảng kia. Với 0 trên 10, khoảng là $[0, 0.3085]$, vì $(1 - p)^{10} = 0.025$ tại $p = 0.3085$.

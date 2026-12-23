@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng không gian con"
 source: content/C5-data-analysis/10-random-projections/05-jll-subspace.md
-source_hash: "f8fe3256"
+source_hash: "b2ebc8bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \lvert T \rvert \, c_d \Big( \frac{\rho}{2} \Big)^d \le c_d \Big( 1 + \frac{\
 Thêm lần lượt từng điểm của mặt cầu trong khi tập vẫn tách rời. Theo cận này, quá trình này dừng, với một tập tách rời $T$ mà không thể thêm điểm nào vào. Khi đó mỗi $y \in S^{d-1}$ có $\lVert y - t \rVert < \rho$ với một $t \in T$ nào đó, nên $T$ là một $\rho$-lưới.
 :::
 
+::: lean thm:jll-net
+:::
+
 @fig:jll-net cho thấy một lưới của đường tròn.
 
 ::: figure fig:jll-net {fig=c5-jll-net width=0.9}
@@ -56,6 +59,9 @@ $$ \lVert A \rVert \le 2 \max_{t \in T} \lvert t^{\mathsf T} A t \rvert . $$
 Theo @thm:rayleigh, $\lVert A \rVert = \lvert y^{\mathsf T} A y \rvert$ với một vectơ đơn vị $y$ nào đó. Lấy $t \in T$ với $\lVert y - t \rVert < \frac14$. Khi đó
 $$ y^{\mathsf T} A y - t^{\mathsf T} A t = (y - t)^{\mathsf T} A y + t^{\mathsf T} A (y - t) , $$
 và mỗi số hạng có giá trị tuyệt đối không quá $\lVert y - t \rVert \, \lVert A \rVert \le \frac14 \lVert A \rVert$. Vậy $\lVert A \rVert = \lvert y^{\mathsf T} A y \rvert \le \lvert t^{\mathsf T} A t \rvert + \frac12 \lVert A \rVert$, và từ đó ta có cận cần chứng minh.
+:::
+
+::: lean lem:jll-net-norm
 :::
 
 ## Ma trận ngẫu nhiên nhúng các không gian con

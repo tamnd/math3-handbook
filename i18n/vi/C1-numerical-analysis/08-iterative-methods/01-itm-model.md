@@ -1,7 +1,7 @@
 ---
 title: Bài toán mẫu
 source: content/C1-numerical-analysis/08-iterative-methods/01-itm-model.md
-source_hash: "737f4872"
+source_hash: "7b7dcaef"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Với $j = 1$, số hạng đầu là $\sin 0 = 0$, và với $j = m$, số hạ
 2. Công thức năm điểm là tổng của công thức một chiều theo $j$ (dọc một hàng của lưới) và theo $i$ (dọc một cột): $(A_2 u)_{ij} = h^{-2}(2u_{ij} - u_{i, j - 1} - u_{i, j + 1}) + h^{-2}(2u_{ij} - u_{i - 1, j} - u_{i + 1, j})$. Với $u = v_{kl}$, phần thứ nhất là $\lambda_k v_{kl}$ theo mục 1 áp dụng theo $j$ với $i$ cố định, và phần thứ hai là $\lambda_l v_{kl}$. $m^{2}$ vectơ $v_{kl}$ trực giao với nhau, vì các $v_k$ là các vectơ riêng của ma trận đối xứng $A_1$ ứng với các trị riêng phân biệt, và $v_{kl}$ là tích của $v_k$ theo $j$ và $v_l$ theo $i$. Vậy chúng là một cơ sở của $\mathbb{R}^{n}$, và không có trị riêng nào khác.
 
 3. Cả hai ma trận đối xứng với các trị riêng dương, nên chúng xác định dương, và $\kappa_2$ là trị riêng lớn nhất chia cho trị riêng nhỏ nhất. Với $A_1$, thương này là $\sin^{2}(m\pi h/2) / \sin^{2}(\pi h/2)$. Vì $m\pi h/2 = \pi/2 - \pi h/2$, tử số là $\cos^{2}(\pi h/2)$, và thương là $\cot^{2}(\pi h/2)$. Với $A_2$, thương là $2\lambda_m / 2\lambda_1$, cùng một số. Cuối cùng, $\cot x \approx 1/x$ với $x$ nhỏ.
+:::
+
+::: lean prop:itm-laplacian-eigen
 :::
 
 @fig:itm-eigenvectors cho thấy ba vectơ riêng với $m = 7$. Theo ngôn ngữ của Chương 5, các vectơ riêng là các sóng sin rời rạc, và chỉ số $k$ là một tần số.

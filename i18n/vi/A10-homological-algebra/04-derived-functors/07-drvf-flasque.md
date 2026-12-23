@@ -1,7 +1,7 @@
 ---
 title: "Bó nhão và phép dán"
 source: content/A10-homological-algebra/04-derived-functors/07-drvf-flasque.md
-source_hash: "fa12008b"
+source_hash: "188d8d55"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $0 \to \mathcal{F} \to \mathcal{G} \xrightarrow{p} \mathcal{H} \to 0$ là m�
 Mở rộng một lát cắt nâng trong hai bước. Trái: lát cắt nâng $g$ trên $V$ và lát cắt nâng địa phương $g'$ trên $W$ khác nhau trên $V \cap W$ bởi một lát cắt của $\mathcal{F}$. Giữa: lát cắt này mở rộng thành $e$ trên $W$. Phải: $g$ và $g' + e$ trùng nhau trên $V \cap W$, và chúng dán lại được.
 :::
 
-::: theorem thm:drvf-flasque (Các bó nhão là acyclic)
+::: theorem thm:drvf-flasque (Các bó nhão là acyclic) {lean="none: phát biểu dùng đối đồng điều bó của một không gian tôpô như các hàm tử dẫn xuất của các nhát cắt toàn cục, mà Mathlib không có"}
 1. Nếu $\mathcal{F}$ là nhão, thì $H^i(X, \mathcal{F}) = 0$ với mọi $i > 0$.
 2. Cho $\mathcal{F} \to \mathcal{G}$ là một giải thức gồm các bó nhão $\mathcal{G}^n$. Khi đó $H^i(U, \mathcal{F}) \cong H^i(\mathcal{G}(U))$ với mọi tập mở $U$ và mọi $i$. Với các tập mở $U \subseteq V$, phép thu hẹp các lát cắt của $\mathcal{G}$ cảm sinh ánh xạ $\alpha \mapsto \alpha|_U$ từ $H^i(V, \mathcal{F})$ đến $H^i(U, \mathcal{F})$.
 :::
@@ -73,7 +73,7 @@ và $H^i(X, A) = 0$ với $i \geq 2$. Vậy $H^0(X, A) \cong A$ và $H^1(X, A) \
 
 Cho $i\colon Z \to X$ là phép nhúng của một tập con đóng. Ảnh trực tiếp $i_\ast\mathcal{G}$ của một bó trên $Z$ có thớ $\mathcal{G}_x$ tại $x \in Z$. Tại $x \notin Z$, thớ là $0$, vì tập mở $X \setminus Z$ không giao với $Z$. Vậy $i_\ast$ là khớp.
 
-::: proposition prop:drvf-closed (Đối đồng điều của một tập con đóng)
+::: proposition prop:drvf-closed (Đối đồng điều của một tập con đóng) {lean="none: phát biểu dùng đối đồng điều bó của một không gian tôpô như các hàm tử dẫn xuất của các nhát cắt toàn cục, mà Mathlib không có"}
 Cho $i\colon Z \to X$ là phép nhúng của một tập con đóng. Với các bó $\mathcal{G}$ trên $Z$, có các đẳng cấu tự nhiên $H^n(X, i_\ast\mathcal{G}) \cong H^n(Z, \mathcal{G})$. Với một bó $\mathcal{F}$ trên $X$, hợp thành $H^n(X, \mathcal{F}) \to H^n(X, i_\ast(\mathcal{F}|_Z)) \cong H^n(Z, \mathcal{F})$ là ánh xạ $\alpha \mapsto \alpha|_Z$.
 :::
 
@@ -81,7 +81,7 @@ Cho $i\colon Z \to X$ là phép nhúng của một tập con đóng. Với các 
 Nếu $\mathcal{G}$ là nhão, thì $i_\ast\mathcal{G}$ cũng vậy, vì $i_\ast\mathcal{G}(U) = \mathcal{G}(U \cap Z)$. Vậy $i_\ast$ là khớp và gửi các bó nội xạ đến các bó acyclic, và $\Gamma(X, i_\ast\mathcal{G}) = \Gamma(Z, \mathcal{G})$. Bây giờ @prop:drvf-exact-composite cho các đẳng cấu, và chúng giao hoán với $\delta$. Hợp thành là tự nhiên theo $\mathcal{F}$ và giao hoán với $\delta$, vì $\mathcal{F} \mapsto i_\ast(\mathcal{F}|_Z)$ là khớp. Ở bậc $0$, nó là phép thu hẹp các lát cắt. Theo @prop:drvf-pullback, nó là $\alpha \mapsto \alpha|_Z$.
 :::
 
-::: proposition prop:drvf-mayer-vietoris-closed (Mayer-Vietoris cho hai tập đóng)
+::: proposition prop:drvf-mayer-vietoris-closed (Mayer-Vietoris cho hai tập đóng) {lean="none: phát biểu dùng đối đồng điều bó của một không gian tôpô như các hàm tử dẫn xuất của các nhát cắt toàn cục, mà Mathlib không có"}
 Cho $X = Z_1 \cup Z_2$ với $Z_1$ và $Z_2$ đóng. Với mọi bó $\mathcal{F}$ các nhóm abel trên $X$ có một dãy khớp dài
 $$ \cdots \to H^i(X, \mathcal{F}) \to H^i(Z_1, \mathcal{F}) \oplus H^i(Z_2, \mathcal{F}) \to H^i(Z_1 \cap Z_2, \mathcal{F}) \xrightarrow{\ \delta\ } H^{i+1}(X, \mathcal{F}) \to \cdots $$ {#eq:drvf-mayer-vietoris-closed}
 với cùng các công thức cho các ánh xạ như trong @thm:drvf-mayer-vietoris.
@@ -100,7 +100,7 @@ $$ C^n(X, \mathcal{F}) = \prod_{x_0 > x_1 > \cdots > x_n} \mathcal{F}_{x_n} , $$
 $$ (dc)(x_0 > \cdots > x_{n+1}) = \sum_{j=0}^{n} (-1)^j c(\cdots > \widehat{x_j} > \cdots) + (-1)^{n+1} c(x_0 > \cdots > x_n)|_{x_{n+1}} , $$
 trong đó dấu mũ bỏ đi một điểm.
 
-::: proposition prop:drvf-finite-space (Đối đồng điều của một không gian hữu hạn)
+::: proposition prop:drvf-finite-space (Đối đồng điều của một không gian hữu hạn) {lean="none: phát biểu dùng đối đồng điều bó của một không gian tôpô như các hàm tử dẫn xuất của các nhát cắt toàn cục, mà Mathlib không có"}
 Cho $X$ là một không gian hữu hạn như trên. Khi đó $H^n(X, \mathcal{F}) \cong H^n(C(X, \mathcal{F}))$ với mọi bó $\mathcal{F}$ các nhóm abel và mọi $n$.
 :::
 

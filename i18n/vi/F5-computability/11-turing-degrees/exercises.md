@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F5-computability/11-turing-degrees/exercises.md
-source_hash: "045b2800"
+source_hash: "26e22e55"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,4 +79,7 @@ Hãy dùng gói Go `examples/F5/priority`.
 
 ::: exercise exr:tdeg-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh rằng hai hàm đệ quy bộ phận $f, g \colon \mathbb{N} \rightharpoonup \mathbb{N}$ là tương đương Turing, `f ≡ᵀ g`, bằng cách dùng `partrec_iff_forall_turingReducible`. Điều này nói gì về `TuringDegree` của một hàm đệ quy bộ phận?
+:::
+
+::: lean exr:tdeg-lean
 :::

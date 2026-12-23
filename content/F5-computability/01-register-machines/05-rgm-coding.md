@@ -95,6 +95,9 @@ Let $b \ge 1$.
 3. The functions of part 2 use $\bmod$, division, subtraction, multiplication and addition, which are computable by @prop:rgm-div and the programs before it, and @prop:rgm-macro composes them. The length counts how often one can remove the last letter before reaching $0$. The concatenation of $u$ and $v$ has the code $\operatorname{str}_b(u) \cdot b^{|v|} + \operatorname{str}_b(v)$, a product, a power and a sum.
 :::
 
+::: lean prop:rgm-strings
+:::
+
 So a function from strings to strings is computable, by definition, when the matching function on the codes is. The choice of code does not matter, by part 3: a change between two such codes is itself computable. For $b = 1$ the code of a string is its length, and the string $1^x$ is the unary numeral of $x$, the input of the Turing machines of Chapter 2.
 
 ::: check chk:rgm-coding

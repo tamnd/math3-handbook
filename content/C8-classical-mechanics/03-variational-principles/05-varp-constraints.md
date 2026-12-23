@@ -22,6 +22,9 @@ $$ 0 = \delta S(q)[h] - \delta G(q)[h] \, \delta S(q)[h_1] . $$
 With $\lambda = \delta S(q)[h_1]$ this says that $q$ is stationary for $S - \lambda G$, the functional of $L - \lambda K$. Now use @thm:varp-euler-lagrange. If $\lambda'$ also works, then $(\lambda' - \lambda) \, \delta G(q)[h_1] = 0$, so $\lambda' = \lambda$.
 :::
 
+::: lean prop:varp-isoperimetric
+:::
+
 ::: pitfall pit:varp-abnormal (A constraint that is itself stationary)
 Let $G$ be the length, and let its value be the distance of the ends. Only the straight segment satisfies the constraint, up to its parameter. So the segment is stationary under the constraint for every $S$ that does not depend on the parameter. But it need not solve an equation for $L - \lambda K$. The segment is stationary for $G$, and the proposition does not apply.
 :::

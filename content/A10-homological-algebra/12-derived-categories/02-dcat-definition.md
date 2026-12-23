@@ -54,7 +54,7 @@ The truncations send quasi-isomorphisms to quasi-isomorphisms, so they are funct
 
 For modules we also need infinite sums.
 
-::: lemma lem:dcat-coproducts (Direct sums)
+::: lemma lem:dcat-coproducts (Direct sums) {lean="none: the proof is long and is left to a later pass"}
 The direct sum of a family of complexes of $R$-modules is the coproduct in $\mathsf{D}(R)$, and the product of complexes is the product there.
 :::
 

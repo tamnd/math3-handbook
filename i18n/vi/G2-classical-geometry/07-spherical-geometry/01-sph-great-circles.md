@@ -1,7 +1,7 @@
 ---
 title: Đường tròn lớn và khoảng cách
 source: content/G2-classical-geometry/07-spherical-geometry/01-sph-great-circles.md
-source_hash: "fb669acb"
+source_hash: "aa936f2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ Một mặt phẳng đi qua $0$ cắt mặt cầu theo một đường tròn bá
 Một **đường tròn lớn** là giao của $S^2$ với một mặt phẳng đi qua $0$. Với một vectơ đơn vị $n$, đường tròn lớn có cực $n$ là tập $C_n = \{ x \in S^2 : \langle n, x \rangle = 0 \}$.
 :::
 
+::: lean def:sph-great-circle
+:::
+
 Các vectơ $n$ và $-n$ cho cùng một đường tròn lớn, nên mỗi đường tròn lớn có hai cực. Xích đạo là đường tròn lớn có các cực $(0, 0, \pm 1)$, và các kinh tuyến là các đường tròn lớn đi qua hai cực này. Các vĩ tuyến khác không phải là đường tròn lớn.
 
 ::: definition def:sph-antipodal (Điểm xuyên tâm đối)
 Các điểm $x$ và $-x$ của $S^2$ là các **điểm xuyên tâm đối**. Điểm $-x$ là điểm xuyên tâm đối của $x$, và ánh xạ $x \mapsto -x$ là ánh xạ xuyên tâm đối.
+:::
+
+::: lean def:sph-antipodal
 :::
 
 Nếu $x$ nằm trên một đường tròn lớn, thì $-x$ cũng nằm trên nó, vì $\langle n, -x \rangle = -\langle n, x \rangle$. Vậy mỗi đường tròn lớn là một hợp của các cặp điểm xuyên tâm đối.
@@ -50,6 +56,9 @@ Theo phần (1), hai đường thẳng luôn gặp nhau, nên không có đườ
 **Khoảng cách cầu** của hai điểm $x$ và $y$ của $S^2$ là $d(x, y) = \arccos \langle x, y \rangle$, một số trong $[0, \pi]$.
 :::
 
+::: lean def:sph-distance
+:::
+
 Khoảng cách bằng $0$ đúng khi $x = y$, và bằng $\pi$ đúng khi $y = -x$. Nó cũng là một độ dài. Cho $y \ne \pm x$, và cho $u$ là vectơ đơn vị theo hướng của $y - \langle x, y \rangle x$, phần của $y$ trực giao với $x$. Với $d = d(x, y)$, ta được $y = \cos d \, x + \sin d \, u$. Đường cong
 
 $$\gamma(t) = \cos t \, x + \sin t \, u, \quad 0 \le t \le d,$$
@@ -72,6 +81,9 @@ $$\langle x, z \rangle = \cos a \cos b + \sin a \sin b \, \langle u, v \rangle \
 vì $\langle u, v \rangle \ge -1$ và $\sin a \sin b > 0$. Hàm arccos giảm trên $[-1, 1]$, nên $d(x, z) \le a + b$.
 
 Đẳng thức xảy ra đúng khi $\langle u, v \rangle = -1$, tức là khi $v = -u$. Khi đó $x$, $y$ và $z$ nằm trên đường tròn lớn đi qua $y$ trong mặt phẳng của $y$ và $u$. Điểm $x$ ở góc $a$ về một phía của $y$ và $z$ ở góc $b$ về phía kia, nên $y$ nằm trên cung $xz$.
+:::
+
+::: lean thm:sph-triangle-inequality
 :::
 
 Vậy $(S^2, d)$ là một không gian mêtric, và các cung của đường tròn lớn là các đường ngắn nhất của nó. Chúng đóng vai trò của các đoạn thẳng trong mặt phẳng.

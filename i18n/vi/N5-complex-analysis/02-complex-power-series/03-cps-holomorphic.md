@@ -1,7 +1,7 @@
 ---
 title: Chuỗi lũy thừa là hàm chỉnh hình
 source: content/N5-complex-analysis/02-complex-power-series/03-cps-holomorphic.md
-source_hash: "5fe55a2e"
+source_hash: "603f8898"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Chuỗi đạo hàm lại là một chuỗi lũy thừa với bán kính $R$. V�
 ::: corollary cor:cps-smooth (Mọi đạo hàm)
 Tổng $f$ của một chuỗi lũy thừa với bán kính $R > 0$ có đạo hàm phức mọi cấp trên $D(c, R)$, và
 $$ f^{(k)}(z) = \sum_{n=k}^{\infty} n(n - 1) \cdots (n - k + 1) \, a_n (z - c)^{n-k} . $$
+:::
+
+::: lean cor:cps-smooth
 :::
 
 Các hệ số là giá trị của các đạo hàm này tại tâm, chia cho các giai thừa, nên tổng xác định các hệ số của nó.

@@ -22,10 +22,16 @@ Let $c$ be a class. Every class contains an ideal of $\mathcal{O}_K$, because $m
 So every class contains one of the ideals of norm at most $M_K$. There are only finitely many such ideals (@prop:idfn-finite), and each of them lies in one class. So there are only finitely many classes.
 :::
 
+::: lean thm:fcls-finite
+:::
+
 This result is the **finiteness of the class group**. It keeps the promise of Chapter 3, which proved it for imaginary quadratic fields only (@prop:idfn-class-bound). The proof also gives a way to compute. The ideals of norm at most $M_K$ form a finite list, and every class has a member in the list. What the theorem does not say is which ideals of the list lie in the same class. That is the work of the next two sections.
 
 ::: definition def:fcls-class-number (Class number)
 The order of $\operatorname{Cl}(K)$ is the **class number** of $K$, written $h_K$.
+:::
+
+::: lean def:fcls-class-number
 :::
 
 So $h_K = 1$ exactly when every ideal of $\mathcal{O}_K$ is principal, and then $\mathcal{O}_K$ has unique factorization (@prop:dede-class-trivial). For a real quadratic field, $h_K$ is the order of the class group of Chapter 3, and not the order of the narrow class group of Chapter 8.

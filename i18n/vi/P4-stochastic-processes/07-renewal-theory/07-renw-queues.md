@@ -1,7 +1,7 @@
 ---
 title: Định luật Little và hàng đợi M/G/1
 source: content/P4-stochastic-processes/07-renewal-theory/07-renw-queues.md
-source_hash: "d45536f1"
+source_hash: "dae51883"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ func MG1(rng *rand.Rand, lambda float64, service Law, n int) (L, W float64) {
     return area / arrival, W / float64(n)
 }
 ```
+:::
+
+::: lean alg:renw-mg1
 :::
 
 Với các lần phục vụ có trung bình 1 và cường độ đến $\lambda = 0.8$, một lần chạy với một triệu khách từ hạt giống 4 cho

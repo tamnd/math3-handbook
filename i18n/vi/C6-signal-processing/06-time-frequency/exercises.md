@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/06-time-frequency/exercises.md
-source_hash: "42ac3648"
+source_hash: "3488d238"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Chạy @alg:tfrq-griffin-lim cho các môđun của $x[n] = \cos \frac{\pi n^2}{
 
 ::: exercise exr:tfrq-lean {level=2 lean=true}
 Phát biểu và chứng minh trong Lean 4 với Mathlib rằng các bình phương của ba tích trong của $(x, y)$ với các vectơ @eq:tfrq-mercedes cộng lại bằng $\frac32 (x^2 + y^2)$. Bổ đề `Real.sq_sqrt` có ích ở đây.
+:::
+
+::: lean exr:tfrq-lean
 :::
 
 ## Cùng trao đổi

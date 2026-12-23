@@ -23,6 +23,9 @@ $$ y(t + jh) = y(t) + jh \, y'(t) + \int_0^{jh} \big( y'(t + s) - y'(t) \big) \,
 where the integral has the size at most $jh \, \omega(kh)$ and $\lvert r_j \rvert \le \omega(kh)$. Put this into @eq:lmm-operator. The terms with $y(t)$ and $h y'(t)$ have the factors $C_0 = 0$ and $C_1 = 0$, and what is left is at most $\sum_j (j \lvert \alpha_j \rvert h + \lvert \beta_j \rvert h) \, \omega(kh)$. Finally $y'$ is continuous on the closed interval, so it is [[uniform-continuity|uniformly continuous]], and $\omega(\delta) \to 0$ as $\delta \to 0$.
 :::
 
+::: lean prop:lmm-consistency
+:::
+
 Part 2 asks only for $y \in C^{1}$, and this holds whenever $f$ is continuous. It is the form we use in the proof of convergence: the local errors are $o(h)$, so their sum over $(T - t_0)/h$ steps tends to 0.
 
 ## A method that solves the wrong equation

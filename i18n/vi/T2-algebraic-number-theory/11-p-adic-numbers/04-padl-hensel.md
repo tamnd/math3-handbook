@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Hensel"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/04-padl-hensel.md
-source_hash: "3ae917f0"
+source_hash: "4c3d2dc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \lvert f(a) \rvert_p < \lvert f'(a) \rvert_p^2 . $$ {#eq:padl-hensel}
 Khi đó có đúng một nghiệm $\xi \in \mathbb{Z}_p$ của $f(x)$ với $\lvert \xi - a \rvert_p < \lvert f'(a) \rvert_p$. Nó thỏa mãn $\lvert \xi - a \rvert_p = \lvert f(a)/f'(a) \rvert_p$ và $\lvert f'(\xi) \rvert_p = \lvert f'(a) \rvert_p$. Cho $t = \lvert f(a) \rvert_p/\lvert f'(a) \rvert_p^2 < 1$. Dãy
 $$ a_0 = a , \qquad a_{n + 1} = a_n - \frac{f(a_n)}{f'(a_n)} $$ {#eq:padl-newton}
 được xác định, và $\lvert \xi - a_n \rvert_p \leq \lvert f'(a) \rvert_p\, t^{2^n}$ với mọi $n$.
+:::
+
+::: lean thm:padl-hensel
 :::
 
 Đây là **bổ đề Hensel cho số nguyên p-adic**. Trường hợp thường gặp nhất là $\lvert f'(a) \rvert_p = 1$. Khi đó giả thiết nói rằng $a$ là một nghiệm modulo $p$ và $f'(a) \not\equiv 0 \pmod p$ (N3, @exr:cmpl-hensel-lemma).

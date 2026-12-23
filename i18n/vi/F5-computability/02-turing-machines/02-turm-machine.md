@@ -1,7 +1,7 @@
 ---
 title: Máy
 source: content/F5-computability/02-turing-machines/02-turm-machine.md
-source_hash: "ca0d5107"
+source_hash: "edf39ff2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một **máy Turing** $M$ được cho bởi
 Bảng chữ cái đầu vào là một tập $\Sigma \subseteq \Gamma \setminus \{ \sqcup \}$. Máy có một băng gồm các ô được đánh số bởi các số nguyên, mỗi ô chứa một ký hiệu của $\Gamma$, và một đầu đọc ở trên một ô. Nếu $\delta(q, a) = (b, D, p)$, thì ở trạng thái $q$ với $a$ dưới đầu đọc, máy viết $b$ vào ô đó, dịch đầu đọc một ô sang trái ($D = \mathrm{L}$) hoặc sang phải ($D = \mathrm{R}$), và chuyển sang trạng thái $p$. Tại chỗ $\delta(q, a)$ không xác định, máy dừng.
 :::
 
+::: lean def:turm-machine
+:::
+
 Ta viết một phép chuyển $\delta(q, a) = (b, D, p)$ thành một hàng $q, a \mapsto b, D, p$, và bảng của một máy là danh sách các hàng của nó. Phần lớn các máy có một trạng thái $h$ không có hàng nào. Chuyển sang $h$ làm máy dừng, bất kể ký hiệu dưới đầu đọc là gì, nên $h$ đóng vai trò trạng thái dừng. Một máy với $n$ trạng thái và $m$ ký hiệu có nhiều nhất $nm$ hàng, nên một máy là một đối tượng hữu hạn, giống như một chương trình thanh ghi.
 
 Băng không có điểm cuối theo cả hai hướng, nhưng tại mọi thời điểm chỉ có hữu hạn ô chứa một ký hiệu khác $\sqcup$. Đây là bộ nhớ không bị chặn mà một máy thanh ghi có trong các thanh ghi của nó. Ở đây bộ nhớ là một hàng ô với các ký hiệu lấy từ một tập hữu hạn cố định, chứ không phải vài ô với các số có độ lớn bất kỳ.
@@ -34,6 +37,9 @@ Cho $M$ là một máy Turing.
 1. Một **cấu hình của máy Turing** là một bộ ba $(q, \tau, i)$: trạng thái $q$, băng $\tau$ và ô $i$ dưới đầu đọc.
 2. Cấu hình là *cấu hình dừng* nếu $\delta(q, \tau(i))$ không xác định. Trong trường hợp ngược lại, với $\delta(q, \tau(i)) = (b, D, p)$, một *bước* dẫn tới $(p, \tau', i \pm 1)$, trong đó $\tau'$ là $\tau$ với $b$ trong ô $i$, và dấu là $-$ với $\mathrm{L}$ và $+$ với $\mathrm{R}$.
 3. *Lần chạy* của $M$ trên từ $w = a_0 a_1 \cdots a_{n - 1}$ trên $\Sigma \cup \{ \sqcup \}$ bắt đầu từ $(q_0, \tau_w, 0)$, trong đó $\tau_w(j) = a_j$ với $0 \le j < n$ và $\tau_w(j) = \sqcup$ ở mọi chỗ khác. Nó thực hiện các bước chừng nào còn có thể, và nó dừng sau $t$ bước nếu cấu hình sau $t$ bước là cấu hình dừng. Danh sách các cấu hình của nó là vết của nó.
+:::
+
+::: lean def:turm-configuration
 :::
 
 Một cấu hình được viết thành một từ $u\,q\,v$. Ở đây $q$ là trạng thái, và $v$ là nội dung của băng từ đầu đọc tới ô cuối cùng không trống. Từ $u$ là nội dung từ ô đầu tiên không trống tới ô bên trái đầu đọc. Vậy lúc bắt đầu trên $1011$ là $q_0\,1011$, và $10\,q\,11$ nói rằng đầu đọc ở trên ký hiệu thứ ba. Từ $v$ bắt đầu bằng ký hiệu dưới đầu đọc, kể cả khi ký hiệu đó là ký hiệu trống. Một cấu hình được xác định bởi từ của nó, sai khác một phép dịch băng, và phép dịch này không thay đổi gì trong lần chạy.
@@ -79,6 +85,9 @@ Cho $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ là một hàm bộ phậ
 2. khi đó dừng với $1^{f(x_1, \dots, x_k)}$ trên băng từ đầu đọc tới ký hiệu trống đầu tiên bên phải nó, và với mọi ô khác trống.
 
 Hàm $f$ là **tính được bằng máy Turing** nếu có một máy Turing nào đó tính nó. Tương tự, $M$ tính một hàm bộ phận $g \colon \Sigma^* \rightharpoonup \Sigma^*$ nếu lần chạy của nó trên $w$ dừng đúng khi $g(w) \downarrow$, và khi đó dừng với $g(w)$ từ đầu đọc tới ký hiệu trống đầu tiên và mọi ô khác trống.
+:::
+
+::: lean def:turm-computable
 :::
 
 Vậy Add tính hàm $(x, y) \mapsto x + y$, và hàm này tính được bằng máy Turing. Điều kiện rằng mọi ô khác phải trống ngăn một máy để lại phần nháp bên cạnh câu trả lời của nó. Nó làm cho các máy dễ ghép với nhau hơn: một máy tính $g$ có thể được khởi động trên đầu ra của một máy tính $f$, và hai máy cùng nhau tính $g \circ f$. Điều kiện này tốn ít, vì một máy có thể đánh dấu các ô nó đã dùng và xóa chúng trước khi dừng. Gói này kiểm tra nó trong hàm `Output`.

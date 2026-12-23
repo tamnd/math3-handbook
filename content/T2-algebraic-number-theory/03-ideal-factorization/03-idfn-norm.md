@@ -10,6 +10,9 @@ The norm $\operatorname{N}(\alpha)$ measures the size of a number and is multipl
 The **norm of an ideal** $\mathfrak{a} \neq 0$ of $\mathcal{O}_K$ is the number $\operatorname{N}\mathfrak{a}$ of elements of $\mathcal{O}_K/\mathfrak{a}$.
 :::
 
+::: lean def:idfn-norm
+:::
+
 It is finite by @cor:nfld-ideal-rank. For example $\operatorname{N}\mathfrak{p} = p^f$ in @prop:idfn-primes, and $\operatorname{N}\mathfrak{a} = 1$ only for $\mathfrak{a} = \mathcal{O}_K$. @fig:idfn-norm shows an ideal of norm $6$.
 
 ::: figure fig:idfn-norm {fig=t2-idfn-norm width=0.75}
@@ -28,6 +31,9 @@ Moreover there are an integral basis $\eta_1, \dots, \eta_n$ and positive intege
 In the coordinates of the basis $\omega_j$, the ideal $\mathfrak{a}$ is the subgroup of $\mathbb{Z}^n$ that the rows of the matrix span. It has finite index, so the determinant is not $0$. By A3, @prop:fab-index-det, the index is the absolute value of the determinant. The second part is A4, @prop:snf-stacked and @cor:snf-quotient-of-stacked, with $r = n$, because $\mathfrak{a}$ has rank $n$ (@cor:nfld-ideal-rank).
 :::
 
+::: lean prop:idfn-norm-determinant
+:::
+
 ::: proposition prop:idfn-norm-principal (The norm of a principal ideal)
 For every nonzero $\alpha \in \mathcal{O}_K$, $\operatorname{N}(\alpha\mathcal{O}_K) = \lvert \operatorname{N}(\alpha) \rvert$.
 :::
@@ -36,12 +42,18 @@ For every nonzero $\alpha \in \mathcal{O}_K$, $\operatorname{N}(\alpha\mathcal{O
 The numbers $\alpha\omega_1, \dots, \alpha\omega_n$ are a basis of $\alpha\mathcal{O}_K$. Their coordinates form the matrix of the map $x \mapsto \alpha x$ in the basis $\omega_1, \dots, \omega_n$, or its transpose. Its determinant is $\operatorname{N}(\alpha)$ by A5, @def:fext-norm-trace. Now use @prop:idfn-norm-determinant.
 :::
 
+::: lean prop:idfn-norm-principal
+:::
+
 So the norm of ideals extends the absolute value of the norm of numbers, as A5 announced. In particular $\operatorname{N}(m\mathcal{O}_K) = m^n$ for a positive integer $m$. A generator of $\mathfrak{a}$ is an element of $\mathfrak{a}$ with norm $\pm\operatorname{N}\mathfrak{a}$, and the converse holds too. If $\alpha \in \mathfrak{a}$ has such a norm, then $\alpha\mathcal{O}_K \subseteq \mathfrak{a}$ have the same index in $\mathcal{O}_K$, so they are equal. We use this test many times. In $\mathbb{Z}[\sqrt{-26}]$ the ideal $\mathfrak{q}$ has norm $3$ by A7, @prop:dede-quadratic-primes. And $a^2 + 26b^2 = 3$ has no solution, so $\mathfrak{q}$ is not principal.
 
 ## The norm is multiplicative
 
 ::: theorem thm:idfn-norm-multiplicative (The norm is multiplicative)
 For all nonzero ideals $\mathfrak{a}$ and $\mathfrak{b}$ of $\mathcal{O}_K$, $\operatorname{N}(\mathfrak{a}\mathfrak{b}) = \operatorname{N}\mathfrak{a} \cdot \operatorname{N}\mathfrak{b}$.
+:::
+
+::: lean thm:idfn-norm-multiplicative
 :::
 
 A7, @lem:dede-norm, has a proof with one prime factor at a time. The following proof compares the two quotients by one map.
@@ -64,6 +76,9 @@ The norm of $(\alpha, \beta)$ divides $\operatorname{N}(\alpha)$ and $\operatorn
 
 ::: proposition prop:idfn-finite (Finitely many ideals of bounded norm)
 For every $X > 0$ only finitely many ideals $\mathfrak{a}$ of $\mathcal{O}_K$ have $\operatorname{N}\mathfrak{a} \leq X$.
+:::
+
+::: lean prop:idfn-finite
 :::
 
 The proof is @exr:idfn-finite. Its reason is that $\mathfrak{a}$ contains the number $\operatorname{N}\mathfrak{a}$ (@exr:idfn-norm-inside). For numbers the same statement fails: $\mathbb{Z}[\sqrt 2]$ has infinitely many units, all of norm $\pm 1$.

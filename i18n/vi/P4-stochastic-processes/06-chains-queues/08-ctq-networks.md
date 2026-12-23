@@ -1,7 +1,7 @@
 ---
 title: Đảo thời gian và các mạng
 source: content/P4-stochastic-processes/06-chains-queues/08-ctq-networks.md
-source_hash: "bbbe693e"
+source_hash: "eaffc4d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \hat q(x, y) = \frac{\pi(y) \, q(y, x)}{\pi(x)} \quad (x, y \in S) . $$
 Cho $X_0 \sim \pi$ và $T > 0$. **Đảo thời gian của xích** trên $[0, T]$ là quá trình $\hat X_t = \lim_{s \uparrow T - t} X_s$ với $0 \le t < T$, và $\hat X_T = X_0$.
 :::
 
+::: lean def:ctq-reversal
+:::
+
 Các giới hạn trái làm cho quỹ đạo của $\hat X$ liên tục phải. Tại một thời điểm cố định $t$, chúng không thay đổi gì, vì xác suất có một bước nhảy tại một thời điểm cố định bằng $0$.
 
 ::: proposition prop:ctq-reversal (Xích đảo thời gian)
@@ -28,6 +31,9 @@ Phương trình cân bằng @eq:ctq-balance cho $\sum_{y \ne x} \hat q(x, y) = \
 Lấy các trạng thái $y_0, \ldots, y_n$ và các thời điểm $0 = t_0 < t_1 < \cdots < t_n < t_{n+1} = T$. Như trong @eq:ctq-path-weight, quỹ đạo của $X$ thăm các trạng thái này và nhảy tại $t_1, \ldots, t_n$ có mật độ
 $$ \pi(y_0) \prod_{k=1}^{n} q(y_{k-1}, y_k) \, \exp\Big( -\sum_{k=0}^{n} q(y_k) (t_{k+1} - t_k) \Big) . $$
 Khi đó quỹ đạo của $\hat X$ thăm $y_n, \ldots, y_0$ với các bước nhảy tại $T - t_n < \cdots < T - t_1$. Xích với ma trận $\hat Q$ xuất phát từ phân phối $\pi$ gán cho quỹ đạo đảo ngược này mật độ có $\pi(y_n) \prod_k \hat q(y_k, y_{k-1})$ thay cho $\pi(y_0) \prod_k q(y_{k-1}, y_k)$ và cùng thừa số mũ, vì $\hat q(x) = q(x)$. Theo định nghĩa, $\pi(y_k) \hat q(y_k, y_{k-1}) = \pi(y_{k-1}) q(y_{k-1}, y_k)$. Ta dùng đẳng thức này với $k = n, n - 1, \ldots, 1$, và hai mật độ bằng nhau. Vậy $\hat X$ và xích với ma trận $\hat Q$ gán cùng một xác suất cho mỗi biến cố có hữu hạn bước nhảy cho đến $T$. Với $\hat X$, các xác suất này có tổng bằng $1$, vì $X$ không bùng nổ. Vậy chúng có tổng bằng $1$ đối với xích kia, và xích này không bùng nổ trước $T$ khi xuất phát từ phân phối $\pi$. Ở đây $\pi > 0$ và $T$ tùy ý, nên $\hat Q$ không bùng nổ.
+:::
+
+::: lean prop:ctq-reversal
 :::
 
 Một xích sinh tử có phân phối dừng thì thỏa mãn cân bằng chi tiết (@eq:mkv-detailed-balance). Vậy một hàng đợi M/M/c dừng trông giống nhau theo cả hai chiều thời gian. @fig:ctq-reversal cho thấy điều này với một người phục vụ.
@@ -68,6 +74,9 @@ Trong một mạng (@fig:ctq-jackson), khách hàng cũng có thể quay lại m
 
 ::: definition def:ctq-jackson (Mạng Jackson)
 Một **mạng Jackson** có các trạm $1, \ldots, N$. Trạm $i$ có $c_i$ người phục vụ với tốc độ phục vụ $\mu_i$, và nhận khách hàng từ bên ngoài theo một quá trình Poisson cường độ $\alpha_i \ge 0$. Một khách hàng đã xong ở $i$ đi đến trạm $j \ne i$ với xác suất $r_{ij}$, và rời khỏi mạng với xác suất $r_{i0} = 1 - \sum_j r_{ij}$. Mọi lần đến, lần phục vụ và lộ trình đều độc lập. Mạng là mạng mở nếu từ mỗi trạm, một khách hàng có thể rời khỏi mạng, có thể sau vài lần di chuyển.
+:::
+
+::: lean def:ctq-jackson
 :::
 
 Trạng thái là $x = (x_1, \ldots, x_N)$, số khách hàng ở các trạm. Ta đặt $r_{ii} = 0$ và viết $\mu_i(k) = \mu_i \min(k, c_i)$, và $e_i$ cho vectơ đơn vị thứ $i$. Các tốc độ là

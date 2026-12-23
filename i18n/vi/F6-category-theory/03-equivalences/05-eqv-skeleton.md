@@ -1,7 +1,7 @@
 ---
 title: Khung
 source: content/F6-category-theory/03-equivalences/05-eqv-skeleton.md
-source_hash: "0726c2dd"
+source_hash: "c667066d"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ Với một phạm trù hữu hạn, @thm:eqv-skeleton là một thuật toán. 
 3. | nếu cả nguồn và đích của nó đều được giữ lại, giữ lại $f$ và cho nó một số mới
 4. các cấu xạ đồng nhất của các vật được giữ lại là các cấu xạ được giữ lại
 5. hợp thành của hai cấu xạ được giữ lại là số mới của hợp thành của chúng trong $\mathcal{C}$
+:::
+
+::: lean alg:eqv-skeleton
 :::
 
 ```go file=examples/F6/equiv/equiv.go region=skeleton

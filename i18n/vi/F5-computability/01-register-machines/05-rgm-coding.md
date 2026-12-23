@@ -1,7 +1,7 @@
 ---
 title: Mã hóa
 source: content/F5-computability/01-register-machines/05-rgm-coding.md
-source_hash: "3d1cf414"
+source_hash: "4cfa18a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,6 +97,9 @@ Cho $b \ge 1$.
 ::: proof
 1 và 2. Với $z > 0$, chữ cái cuối $c$ của một xâu có mã $z$ thỏa mãn $c \equiv z \pmod b$ và $1 \le c \le b$, và chỉ có $c = ((z - 1) \bmod b) + 1$ thỏa mãn điều đó. Phần còn lại có mã $(z - c)/b < z$. Quy nạp mạnh theo $z$, như trong @thm:rgm-sequence-coding, cho đúng một xâu với mỗi mã. Việc thêm $c$ vào cuối nhân giá trị của các chữ số phía trước với $b$ và cộng thêm $c$.
 3. Các hàm của phần 2 dùng $\bmod$, phép chia, phép trừ, phép nhân và phép cộng, các phép này tính được theo @prop:rgm-div và các chương trình trước nó, và @prop:rgm-macro hợp chúng lại. Độ dài đếm số lần có thể bỏ chữ cái cuối trước khi tới $0$. Phép ghép nối của $u$ và $v$ có mã $\operatorname{str}_b(u) \cdot b^{|v|} + \operatorname{str}_b(v)$, một tích, một lũy thừa và một tổng.
+:::
+
+::: lean prop:rgm-strings
 :::
 
 Vậy, theo định nghĩa, một hàm từ các xâu tới các xâu là tính được khi hàm tương ứng trên các mã là tính được. Theo phần 3, việc chọn mã không quan trọng: việc chuyển giữa hai mã như vậy tự nó là tính được. Với $b = 1$, mã của một xâu là độ dài của nó, và xâu $1^x$ là biểu diễn một ngôi của $x$, đầu vào của các máy Turing ở Chương 2.

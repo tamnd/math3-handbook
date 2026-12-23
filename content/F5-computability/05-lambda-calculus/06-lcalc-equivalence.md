@@ -11,6 +11,9 @@ A partial function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ is **λ-de
 2. if $f(n)$ is undefined, then $F c_n$ has no β-normal form.
 :::
 
+::: lean def:lcalc-definable
+:::
+
 The *head redex* of $\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ is $(\lambda u.\, M) N$. It is the leftmost outermost redex, and a step on another redex leaves it a head redex.
 
 ::: lemma lem:lcalc-head (Head steps) {lean="none: the proof is long and is left to a later pass"}

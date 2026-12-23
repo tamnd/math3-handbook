@@ -9,6 +9,9 @@ The **halting set** is $K = \{ e \in \mathbb{N} : \varphi_e(e) \downarrow \}$, t
 $$ K_0 = \{ \pi(e, x) : \varphi_e(x) \downarrow \}. $$
 :::
 
+::: lean def:halt-halting-set
+:::
+
 $K_0$ is the halting problem as stated above, coded as a set of numbers. $K$ is its diagonal, where the input is the number of the program itself. From the examples of @sec:halt-indices, $2 \in K$ and $56 \in K$, while $22 \notin K$ and $3566 \notin K$.
 
 ::: theorem thm:halt-halting (Unsolvability of the halting problem)
@@ -23,6 +26,9 @@ Suppose that $K$ is decidable, so that its characteristic function $\chi_K$ is c
 $D$ is a program, so $D = P_d$ for some $d$, and $P_d$ halts on $e$ exactly when $e \notin K$. Take $e = d$: $P_d$ halts on $d$ exactly when $d \notin K$, that is, when $P_d$ does not halt on $d$. This is a contradiction, so $K$ is not decidable.
 :::
 
+::: lean thm:halt-halting
+:::
+
 @fig:halt-diagonal draws $D$ and its run on its own number. The proof is the diagonal argument of @thm:rgm-uncomputable-exists, run on the table of @fig:halt-opening. $D$ turns the diagonal of the table into its own row, with every cell changed, so its row is not in the table. What is new is that $D$ would be a program, if $K$ were decidable. So the contradiction falls on the decider and not on $D$.
 
 ::: figure fig:halt-diagonal {fig=f5-halt-diagonal width=1.0}
@@ -35,6 +41,9 @@ $K_0$ is not decidable. So no program decides, for all $e$ and $x$, whether $P_e
 
 ::: proof
 $e \in K$ exactly when $\pi(e, e) \in K_0$. If $\chi_{K_0}$ were computable, so would be $\chi_K(e) = \chi_{K_0}(\pi(e, e))$, by @thm:rgm-pairing-computable and composition. This contradicts @thm:halt-halting.
+:::
+
+::: lean prop:halt-pairs
 :::
 
 This is the first reduction of the volume: a computable map turns a question about $K$ into one about $K_0$. Chapter 7 makes this into the theory of reductions.

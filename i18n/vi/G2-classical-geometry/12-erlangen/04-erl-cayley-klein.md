@@ -1,7 +1,7 @@
 ---
 title: Các hình học Cayley-Klein
 source: content/G2-classical-geometry/12-erlangen/04-erl-cayley-klein.md
-source_hash: "47401556"
+source_hash: "fc7ccdda"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong suốt mục này, $\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3$ l�
 
 ::: definition def:erl-klein-model (Mô hình Klein)
 **Mô hình Klein** của mặt phẳng hyperbolic là đĩa đơn vị mở $D = \{[x] \in \mathbb{RP}^2 : \langle x, x \rangle < 0\}$, tức là $\{u \in \mathbb{R}^2 : |u| < 1\}$ trong bản đồ. Các đường thẳng của nó là các dây cung, tức là các tập khác rỗng $D \cap \ell$ với $\ell$ là đường thẳng của $\mathbb{RP}^2$. Các chuyển động của nó là các phép biến đổi xạ ảnh của $\mathbb{RP}^2$ biến $C$ lên chính nó.
+:::
+
+::: lean def:erl-klein-model
 :::
 
 Một đường thẳng qua một điểm $P$ của $D$ cắt đường tròn $C$ tại đúng hai điểm, là hai đầu mút của nó. Khoảng cách của hai điểm dùng hai đầu mút của dây cung qua chúng, như trong @fig:erl-klein-model.

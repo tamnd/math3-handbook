@@ -12,12 +12,18 @@ We write $\mathbf{x} \in \mathbb{R}^d$ for all positions together, and $m$ for t
 Let $Q \subseteq \mathbb{R}^d$ be the configuration space of a system. A **virtual displacement** at the position $\mathbf{x} \in Q$ is a [[tangent-vector-manifold|tangent vector]] $\mathbf{w} \in T_{\mathbf{x}}Q$.
 :::
 
+::: lean def:lagm-virtual-displacement
+:::
+
 A virtual displacement is the velocity of a curve in $Q$ through $\mathbf{x}$ (@prop:sie-tangent-subspace). It need not be the velocity of the motion. It says how the system could move if it moved now, and older books write $\delta\mathbf{x}$ for it.
 
 ::: definition def:lagm-ideal-constraint (Ideal constraint)
 Let $\mathbf{x}(t)$ be a smooth curve in $Q$. The **constraint force** along it is
 $$ \mathbf{R}(t) = m\mathbf{x}''(t) - \mathbf{F}(\mathbf{x}(t), \mathbf{x}'(t), t) . $$ {#eq:lagm-constraint-force}
 The constraint is an ideal constraint along the curve when $\mathbf{R}(t)$ does no work on virtual displacements: $\mathbf{R}(t) \cdot \mathbf{w} = 0$ for all $t$ and all $\mathbf{w} \in T_{\mathbf{x}(t)}Q$. Then the curve is a motion of the system with the ideal constraint.
+:::
+
+::: lean def:lagm-ideal-constraint
 :::
 
 The force $\mathbf{R}$ is what must be added to $\mathbf{F}$ so that Newton's equations $m\mathbf{x}'' = \mathbf{F} + \mathbf{R}$ hold. A rod with free joints and a smooth rail are ideal. A rail with friction is not, since friction points against the velocity, which is tangent to $Q$. A constraint can also be made by strong springs that hold the system near $Q$. In the limit of infinitely strong springs, a motion that starts on $Q$ with a velocity tangent to $Q$ obeys an ideal constraint [@arnold1989, §17].
@@ -37,6 +43,9 @@ $$ (m\mathbf{x}'' - \mathbf{F}) \cdot \mathbf{w} = 0 \qquad \text{for every virt
 Let the curve satisfy 1. By @eq:lagm-constraint-force, $m\mathbf{x}'' - \mathbf{F} = \mathbf{R}$, and $\mathbf{R} \cdot \mathbf{w} = 0$ for each $\mathbf{w} \in T_{\mathbf{x}(t)}Q$ by @def:lagm-ideal-constraint. This is 2. Conversely, let 2 hold, and set $\mathbf{R} = m\mathbf{x}'' - \mathbf{F}$. Then Newton's equations hold with the force $\mathbf{F} + \mathbf{R}$, and $\mathbf{R}$ does no work on virtual displacements. This is 1.
 
 The vectors $\partial\mathbf{X}/\partial q^i$ lie in $T_{\mathbf{x}(t)}Q$, so 2 gives 3. They form a basis by @def:lagm-generalized-coordinates, and the left side of @eq:lagm-dalembert is linear in $\mathbf{w}$. So 3 gives 2.
+:::
+
+::: lean thm:lagm-dalembert
 :::
 
 Part 2 of the theorem is **d'Alembert's principle**. It has no unknown force. In the picture of @fig:lagm-dalembert, $\mathbf{F}$ and $m\mathbf{x}''$ need not be tangent to $Q$ or normal to it, but their difference is normal. For $m\mathbf{x}'' = \mathbf{0}$ the principle describes equilibrium: the known forces do no work on any virtual displacement.
@@ -63,6 +72,9 @@ $$ f(\mathbf{y}) = \mathbf{R} \cdot (\mathbf{y} - \mathbf{a}) - (K + 1)\lvert \m
 has a local maximum on $Q$ at $\mathbf{a}$, and $\nabla f(\mathbf{a}) = \mathbf{R}$. By @thm:lagrange-several-constraints, $\mathbf{R} = \sum_j \lambda_j \nabla g_j(\mathbf{a})$ with unique $\lambda_j$.
 
 Differentiate $g_i(\mathbf{x}(t)) = c_i$ twice: $\nabla g_i \cdot \mathbf{x}'' + \mathbf{x}' \cdot D^2 g_i \, \mathbf{x}' = 0$. Put $\mathbf{x}'' = m^{-1}(\mathbf{F} + \sum_j \lambda_j \nabla g_j)$. This is @eq:lagm-multiplier-system. For numbers $z_i$, not all $0$, let $\mathbf{n} = \sum_i z_i \nabla g_i \ne \mathbf{0}$. Then $\sum_{i,j} z_i z_j \nabla g_i \cdot m^{-1}\nabla g_j = \mathbf{n} \cdot m^{-1}\mathbf{n} > 0$, so the matrix is positive definite.
+:::
+
+::: lean prop:lagm-constraint-force
 :::
 
 ::: example ex:lagm-tension (The tension of a pendulum)

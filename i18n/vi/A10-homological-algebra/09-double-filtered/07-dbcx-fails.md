@@ -1,7 +1,7 @@
 ---
 title: "Khi sự hội tụ hỏng"
 source: content/A10-homological-algebra/09-double-filtered/07-dbcx-fails.md
-source_hash: "e8576978"
+source_hash: "4eb9d70c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các trang của một phức có lọc tồn tại mà không cần giả thiết nào, nhưng sự hội tụ cần một giả thiết. Phức kép tiếp theo có mọi hàng khớp và nằm trong nửa mặt phẳng $q \geq 0$.
 
-::: proposition prop:dbcx-half-plane (Một nửa mặt phẳng các $\mathbb{Z}/4$)
+::: proposition prop:dbcx-half-plane (Một nửa mặt phẳng các $\mathbb{Z}/4$) {lean="none: phát biểu dùng hai dãy phổ của một phức kép, mà Mathlib không có"}
 Cho $C^{p,q} = \mathbb{Z}/4$ với mọi $p \in \mathbb{Z}$ và $q \geq 0$, và $C^{p,q} = 0$ với $q < 0$. Cho $d_I$ và $d_{II}$ là phép nhân với $2$. Khi đó mọi hàng là khớp, và
 
 1. $H^n(\operatorname{Tot}^{\oplus}(C)) \cong \mathbb{Z}/2$ với mọi $n$;

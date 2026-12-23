@@ -11,7 +11,7 @@ the **enveloping algebra of an associative algebra**, here of $A$. A bimodule is
 For the bimodule $M$ let $C^n(A, M) = \operatorname{Hom}_k(A^{\otimes n}, M)$ be the space of $n$-linear maps, and put
 $$ \begin{aligned} (bf)(a_1, \dots, a_{n+1}) = {} & a_1 f(a_2, \dots, a_{n+1}) + \sum_{i=1}^{n} (-1)^i f(\dots, a_ia_{i+1}, \dots) \\ & + (-1)^{n+1} f(a_1, \dots, a_n)\,a_{n+1} . \end{aligned} $$ {#eq:lieh-b}
 
-::: definition def:lieh-hochschild (Hochschild cohomology)
+::: definition def:lieh-hochschild (Hochschild cohomology) {lean="none: Mathlib has no Hochschild cohomology"}
 The **Hochschild complex** of $A$ with values in $M$ is $C^\bullet(A, M)$ with the differential $b$. Its cohomology is the **Hochschild cohomology** $HH^n(A, M)$. We write $HH^n(A)$ for $HH^n(A, A)$.
 :::
 
@@ -19,7 +19,7 @@ The formula for $n = 0$ is $(bm)(a) = am - ma$. For $n = 1$ and $n = 2$ we have
 $$ \begin{aligned} (bf)(a_1, a_2) &= a_1f(a_2) - f(a_1a_2) + f(a_1)a_2 , \\ (bf)(a_1, a_2, a_3) &= a_1f(a_2, a_3) - f(a_1a_2, a_3) + f(a_1, a_2a_3) - f(a_1, a_2)a_3 . \end{aligned} $$ {#eq:lieh-b-low}
 The second line is the condition @eq:lieh-opening-cocycle of the opening.
 
-::: theorem thm:lieh-ext (Hochschild cohomology is Ext)
+::: theorem thm:lieh-ext (Hochschild cohomology is Ext) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 We have $b^2 = 0$, and $HH^n(A, M) \cong \operatorname{Ext}^n_{A^e}(A, M)$ for all $n$.
 :::
 
@@ -39,11 +39,11 @@ The coboundaries $a \mapsto am - ma$ are the inner derivations. So $HH^1(A, M)$ 
 
 ## Separable algebras
 
-::: definition def:lieh-separable (Separable algebra)
+::: definition def:lieh-separable (Separable algebra) {lean="none: the definition is left to a later pass, with the results that use it"}
 The algebra $A$ is a **separable algebra** over $k$ if $A$ is a projective $A^e$-module. We also say that $A$ is separable.
 :::
 
-::: theorem thm:lieh-separable (Separable algebras)
+::: theorem thm:lieh-separable (Separable algebras) {lean="none: the statement uses separable algebras, which Mathlib does not have"}
 The following conditions are equivalent.
 
 1. $A$ is separable.
@@ -69,7 +69,7 @@ Let $\mu\colon A \otimes_k A \to A$ be the product. It is a surjective homomorph
 4. Let $k$ have characteristic $p$, and let $t \in k$ have no root of degree $p$ in $k$. Then $K = k[x]/(x^p - t)$ is a field. The derivative $d/dx$ takes $x^p - t$ to $0$, so it is a derivation of $K$. It is not $0$, hence not inner. So $K$ is not separable.
 :::
 
-::: proposition prop:lieh-separable-semisimple (Separable algebras are semisimple)
+::: proposition prop:lieh-separable-semisimple (Separable algebras are semisimple) {lean="none: the statement uses separable algebras, which Mathlib does not have"}
 A separable algebra is a semisimple ring. If $k$ is algebraically closed, then every semisimple algebra of finite dimension is separable.
 :::
 

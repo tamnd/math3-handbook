@@ -10,6 +10,9 @@ $$\mathbf{H}^2 = \{ x \in \mathbb{R}^3 : \langle x, x \rangle = -1, \ x_3 > 0 \}
 with the distance of @def:hyb-distance and the lines of @def:hyb-line.
 :::
 
+::: lean def:hyb-hyperboloid
+:::
+
 Above each point $(x_1, x_2)$ of the plane lies exactly one point $(x_1, x_2, \sqrt{1 + x_1^2 + x_2^2})$ of $\mathbf{H}^2$. The lowest point $e_3 = (0, 0, 1)$ plays the part of the origin.
 
 ## Distance
@@ -19,6 +22,9 @@ Let $x$ and $y$ lie in $\mathbf{H}^2$. By @thm:hyb-reverse-cauchy-schwarz, $\lan
 ::: definition def:hyb-distance (Distance)
 The distance of two points $x$ and $y$ of $\mathbf{H}^2$ is the number $d(x, y) \ge 0$ with
 $$\cosh d(x, y) = -\langle x, y \rangle.$$
+:::
+
+::: lean def:hyb-distance
 :::
 
 The distance is $0$ exactly when equality holds in @thm:hyb-reverse-cauchy-schwarz. Then $y = a x$, and $\langle y, y \rangle = -1$ and $y_3 > 0$ force $a = 1$. The triangle inequality is @thm:hyb-triangle-inequality below.
@@ -35,6 +41,9 @@ On the sphere a great circle is cut out by a plane through $0$. We take the same
 
 ::: definition def:hyb-line (Hyperbolic line)
 A **hyperbolic line** is a nonempty set $\mathbf{H}^2 \cap W$, where $W$ is a plane through $0$.
+:::
+
+::: lean def:hyb-line
 :::
 
 A plane through $0$ is $\{ x : a \cdot x = 0 \}$ for some $a \ne 0$. With $n = J a$ it is $n^{\perp}$, and we call $n$ a normal of the line $\mathbf{H}^2 \cap n^{\perp}$.
@@ -73,6 +82,9 @@ for a unit vector $u$ of $y^{\perp}$, the direction from $y$ to $x$. On $y^{\per
 
 ::: definition def:hyb-angle (Angle)
 Let $x$ and $z$ be points other than $y$, with the directions $u$ and $v$ from $y$. The angle at $y$ between the segments to $x$ and to $z$ is the number $\theta$ in $[0, \pi]$ with $\cos \theta = \langle u, v \rangle$.
+:::
+
+::: lean def:hyb-angle
 :::
 
 ::: theorem thm:hyb-triangle-inequality (Triangle inequality) {lean="none: the proof is long and is left to a later pass"}

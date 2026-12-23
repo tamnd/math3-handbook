@@ -1,7 +1,7 @@
 ---
 title: "Một tháp các trường"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/08-grss-fields.md
-source_hash: "d63599f2"
+source_hash: "bb018412"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $k \subseteq L \subseteq M$ là các trường, và cho $M/k$ và $L/k$ là các mở rộng Galois hữu hạn. Đặt $G = \operatorname{Gal}(M/k)$ và $N = \operatorname{Gal}(M/L)$. Khi đó $N$ là chuẩn tắc trong $G$, và $Q = G/N$ là $\operatorname{Gal}(L/k)$. Nhóm $G$ tác động lên $A = M^\times$, và $A^N = L^\times$. Theo @thm:grco-hilbert-90, nhóm $H^1(N, M^\times)$ bằng $0$. Đây là hàng $q = 1$ của trang, nên ta ở trong tình huống của @cor:grss-inflation-restriction với $n = 2$. Nhắc lại rằng $\operatorname{Br}(L/k)$ là nhóm con của nhóm Brauer $\operatorname{Br}(k)$ gồm các lớp trở thành tầm thường trên $L$, và nó là $H^2(Q, L^\times)$ theo @thm:grco-brauer.
 
-::: proposition prop:grss-brauer (Các nhóm Brauer trong một tháp)
+::: proposition prop:grss-brauer (Các nhóm Brauer trong một tháp) {lean="none: phát biểu dùng dãy phổ Lyndon Hochschild Serre, mà Mathlib không có"}
 Có một dãy khớp
 $$ 0 \to \operatorname{Br}(L/k) \to \operatorname{Br}(M/k) \to \operatorname{Br}(M/L)^Q \xrightarrow{\ d_3\ } H^3(Q, L^\times) \to H^3(G, M^\times) . $$ {#eq:grss-brauer}
 Ánh xạ thứ nhất là phép nhúng, và ánh xạ thứ hai gửi lớp của $B$ đến lớp của $B \otimes_k L$. Một phần tử $x \in Q$ tác động lên $\operatorname{Br}(M/L)$ như sau: nó gửi lớp của $B$ đến lớp của cùng vành $B$, trong đó $a \in L$ bây giờ tác động như $x^{-1}(a)$ đã tác động.

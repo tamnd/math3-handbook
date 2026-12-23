@@ -6,7 +6,7 @@ title: Hopf's formula
 
 Every group $G$ is a quotient $F/R$ of a free group $F$. The first homology group is $F/R[F, F]$, by @prop:grco-h1-homology. The second one also has a formula in terms of $F$ and $R$. Let $[F, R]$ be the subgroup that all commutators $[x, r]$ with $x \in F$ and $r \in R$ generate. It is normal, and it lies in $R \cap [F, F]$.
 
-::: theorem thm:grss-hopf (Hopf's formula)
+::: theorem thm:grss-hopf (Hopf's formula) {lean="none: the proof needs Hopf's formula for the second homology of a group, which Mathlib does not have"}
 Let $G = F/R$ with a free group $F$ and a normal subgroup $R$. Then
 $$ H_2(G, \mathbb{Z}) \cong (R \cap [F, F]) / [F, R] . $$ {#eq:grss-hopf}
 :::

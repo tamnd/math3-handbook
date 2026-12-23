@@ -77,3 +77,6 @@ Use the Go package `examples/F5/kolm`.
 ::: exercise exr:kolm-lean {level=2 lean=true}
 In Lean with Mathlib, prove `∑ k ∈ Finset.range n, 2 ^ k < 2 ^ n` for every natural number `n`, using `Nat.geomSum_eq`. Which step of @thm:kolm-incompressible does this check?
 :::
+
+::: lean exr:kolm-lean
+:::

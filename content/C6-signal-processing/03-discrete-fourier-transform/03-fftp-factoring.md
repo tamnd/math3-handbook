@@ -20,6 +20,9 @@ $$ nk = (n_1 + N_1 n_2)(k_2 + N_2 k_1) = n_1 k_2 + N_2 n_1 k_1 + N_1 n_2 k_2 + N
 Divide by $N$. The last term becomes an integer and contributes the factor 1. The other three give $\frac{n_1 k_2}{N}$, $\frac{n_1 k_1}{N_1}$ and $\frac{n_2 k_2}{N_2}$. Insert this in @eq:fftp-dft and sum over $n_2$ first. For each $n_1$ the inner sum is a transform of length $N_2$ in $k_2$. For each $k_2$ the outer sum is a transform of length $N_1$ in $k_1$.
 :::
 
+::: lean thm:fftp-cooley-tukey
+:::
+
 The factors $e^{-2\pi i n_1 k_2/N}$ are the [twiddle factors]{.idx}. The theorem does not ask that $N_1$ and $N_2$ have no common divisor, so it splits $1024$ and $9$ as well as $12$. Forget the twiddle factors, and you get two sets of transforms with no relation between them: the result is wrong for all $N_1, N_2 \ge 2$. @thm:fagr-fft is the case $N_1 = 2$. @fig:fftp-factoring shows the two orders for $N = 12$.
 
 ::: figure fig:fftp-factoring {fig=c6-fftp-factoring width=0.95}

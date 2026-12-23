@@ -1,7 +1,7 @@
 ---
 title: "Iđêan sai phân"
 source: content/T2-algebraic-number-theory/04-ramification/06-ramk-different.md
-source_hash: "4803d2f9"
+source_hash: "560899d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,8 +22,14 @@ Tập $\mathcal{O}_L^{\vee}$ là một iđêan phân của $\mathcal{O}_L$ chứ
 Định nghĩa cho thấy tập này đóng với phép cộng và với phép nhân với các phần tử của $\mathcal{O}_L$. Ta cần một mẫu số chung. Cho $w_1, \dots, w_r$ là một cơ sở của $L$ trên $K$ với mọi $w_i$ thuộc $\mathcal{O}_L$, và cho $D = \det(\operatorname{Tr}_{L/K}(w_iw_j))$. Khi đó $D \in \mathcal{O}_K$, và $D \neq 0$ theo A7, @lem:intx-trace-form. Cho $x = \sum_j x_jw_j$ thuộc đối ngẫu, với $x_j \in K$. Các số $\operatorname{Tr}_{L/K}(xw_i) = \sum_j x_j\operatorname{Tr}_{L/K}(w_jw_i)$ thuộc $\mathcal{O}_K$. Theo quy tắc Cramer, $Dx_j \in \mathcal{O}_K$ với mọi $j$. Vậy $Dx \in \mathcal{O}_L$, và $D\mathcal{O}_L^{\vee} \subseteq \mathcal{O}_L$.
 :::
 
+::: lean lem:ramk-dual
+:::
+
 ::: definition def:ramk-different (Iđêan sai phân)
 *Iđêan sai phân* của $L$ trên $K$ là iđêan $\mathfrak{D}_{L/K} = (\mathcal{O}_L^{\vee})^{-1}$ của $\mathcal{O}_L$. Với $K = \mathbb{Q}$ nó là **iđêan sai phân của một trường số** $L$, và ta viết $\mathfrak{D}_L$.
+:::
+
+::: lean def:ramk-different
 :::
 
 Nó nằm trong $\mathcal{O}_L$, vì đối ngẫu chứa $\mathcal{O}_L$. Tên gọi đến từ hiệu của các nghiệm. Nếu $\mathcal{O}_K = \mathbb{Z}[a]$ thì iđêan sai phân được sinh bởi $f'(a) = \prod_{j > 1}(a - a_j)$, tích các hiệu của $a = a_1$ và các liên hợp của nó.
@@ -38,6 +44,9 @@ $$ \operatorname{Tr}\Bigl(\frac{a^k}{f'(a)}\Bigr) = \sum_{i=1}^{n} \frac{a_i^k}{
 và các số nguyên với $k \geq n$. Cho $v_j = a^j/f'(a)$ với $0 \leq j < n$. Các $v_j$ sinh ra nhóm $f'(a)^{-1}\mathcal{O}_K$, và chúng thuộc đối ngẫu. Ma trận với các phần tử $\operatorname{Tr}(a^iv_j)$ chỉ có $0$ ở phía trên đường chéo phụ và chỉ có $1$ trên đường chéo này, nên định thức của nó là $\pm 1$. Cho $x = \sum_j x_jv_j$ thuộc đối ngẫu, với $x_j \in \mathbb{Q}$. Cả $n$ số $\operatorname{Tr}(a^ix)$ là số nguyên, và nghịch đảo của ma trận có các phần tử nguyên. Vậy các $x_j$ là số nguyên. Do đó đối ngẫu là $f'(a)^{-1}\mathcal{O}_K$.
 :::
 
+::: lean prop:ramk-different-derivative
+:::
+
 ## Chuẩn của iđêan sai phân
 
 ::: theorem thm:ramk-different-norm (Chuẩn của iđêan sai phân)
@@ -50,6 +59,9 @@ $$ \omega_i = \sum_{j=1}^{n} \operatorname{Tr}(\omega_i\omega_j)\,\omega_j^\vee 
 Vậy ma trận các vết biểu diễn một cơ sở của $\mathcal{O}_K$ theo một cơ sở của $\mathcal{O}_K^\vee$, và chỉ số $[\mathcal{O}_K^\vee : \mathcal{O}_K]$ là giá trị tuyệt đối của định thức $d_K$ của nó.
 
 Chỉ số này cũng là một chuẩn. Chọn một số nguyên dương $m$ với $m\mathcal{O}_K^\vee \subseteq \mathcal{O}_K$. Phép nhân với $m$ cho thấy $[\mathcal{O}_K^\vee : \mathcal{O}_K]$ là chỉ số của $m\mathcal{O}_K$ trong $m\mathcal{O}_K^\vee$. Chỉ số đó là $\operatorname{N}(m\mathcal{O}_K)/\operatorname{N}(m\mathcal{O}_K^\vee)$. Vì $m\mathcal{O}_K = m\mathcal{O}_K^\vee \cdot \mathfrak{D}_K$ và chuẩn có tính nhân, thương là $\operatorname{N}\mathfrak{D}_K$.
+:::
+
+::: lean thm:ramk-different-norm
 :::
 
 ::: example ex:ramk-different (Iđêan sai phân của hai trường)
@@ -84,6 +96,9 @@ $$ \operatorname{Tr}_{L/K}(x) \bmod \mathfrak{p} = e \cdot \operatorname{Tr}_{\e
 Vì $\mathfrak{q}$ và $\mathfrak{P}$ nguyên tố cùng nhau, $\bar x$ nhận mọi giá trị trong $\ell$. Mở rộng $\ell$ của trường hữu hạn $k$ là tách được, nên $\operatorname{Tr}_{\ell/k}$ không phải là ánh xạ không. Vậy $\operatorname{Tr}_{L/K}(\mathfrak{q}) \subseteq \mathfrak{p}$ đúng khi và chỉ khi $e = 0$ trong $k$. Theo @eq:ramk-trace-criterion, $\mathfrak{P}^e$ chia hết $\mathfrak{D}_{L/K}$ khi và chỉ khi đặc số của $k$ chia hết $e$.
 :::
 
+::: lean thm:ramk-different-exponent
+:::
+
 Với $e = 1$ định lý nói rằng $\mathfrak{P}$ không chia hết $\mathfrak{D}_{L/K}$. Với $e \geq 2$ thì nó chia hết. Vậy *các nhân tử nguyên tố của $\mathfrak{D}_{L/K}$ là các nguyên tố $\mathfrak{P}$ với $e(\mathfrak{P}/\mathfrak{p}) \geq 2$*, và chỉ có hữu hạn nguyên tố của $K$ phân nhánh trong $L$. Với $K = \mathbb{Q}$, chuẩn lại cho ta @thm:ramk-discriminant, và còn hơn thế: nếu $p$ không chia hết số $e_i$ nào thì số mũ của $p$ trong $d_K$ là $\sum (e_i - 1)f_i$. Với $p = 503$ trong trường của Dedekind, số này là $1$. Sự phân nhánh với $e$ nguyên tố cùng nhau với đặc số được gọi là thuần, và nếu không thì nó là hoang dại. Số nguyên tố $2$ phân nhánh hoang dại trong $\mathbb{Q}(\sqrt{-5})$ và phân nhánh thuần trong $\mathbb{Q}(\sqrt[3]{2})$.
 
 ## Tháp
@@ -92,6 +107,9 @@ Với $e = 1$ định lý nói rằng $\mathfrak{P}$ không chia hết $\mathfra
 Cho $F \subseteq K \subseteq L$ là các trường số. Khi đó
 $$ \mathfrak{D}_{L/F} = \mathfrak{D}_{L/K} \cdot \mathfrak{D}_{K/F}\mathcal{O}_L , \qquad \lvert d_L \rvert = \lvert d_K \rvert^{[L : K]} \cdot \operatorname{N}\mathfrak{D}_{L/K} . $$ {#eq:ramk-tower}
 Vậy $d_K^{[L : K]}$ chia hết $d_L$.
+:::
+
+::: lean cor:ramk-tower
 :::
 
 Chứng minh là @exr:ramk-tower. Đây là công thức mà Chương 2 đã báo trước sau @ex:nrmd-i-sqrt5. Với $L = \mathbb{Q}(i, \sqrt5)$ ta có $d_L = 400$, và ba trường con bậc hai cho

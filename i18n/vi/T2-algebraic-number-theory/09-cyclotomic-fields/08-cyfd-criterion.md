@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Kummer và các số nguyên tố không chính quy"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/08-cyfd-criterion.md
-source_hash: "298fa9fe"
+source_hash: "c5bf1df1"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ func Irregular(p int64) []int64 {
     return ks
 }
 ```
+:::
+
+::: lean alg:cyfd-irregular
 :::
 
 Thời gian tỉ lệ với $p^2$. Điều này đủ tốt cho mọi $p$ tới vài nghìn.

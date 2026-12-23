@@ -52,6 +52,9 @@ First, the power function. The constant test $\phi \equiv \alpha'$ has the size 
 Next, the UMP property. Let $\psi$ be a test of the level $\alpha$ for $H_0$, and let $\theta_1 > \theta_0$. Then $E_{\theta_0} \psi \le \alpha$, and part 2 of the lemma for the pair $\theta_0$, $\theta_1$ gives $E_{\theta_1} \phi^* \ge E_{\theta_1} \psi$.
 :::
 
+::: lean thm:hyt-karlin-rubin
+:::
+
 Samuel Karlin and Herman Rubin studied families with a monotone likelihood ratio in 1956, and the theorem carries their names [@karlin1956]. The assumption that $g$ is finite at $c$ excludes only edge cases, such as the uniform family, which @exr:hyt-uniform-ump treats directly.
 
 In an exponential family, the theorem gives the UMP test of a one-sided hypothesis: reject when the sufficient statistic is large. For the normal mean with known $\sigma$, it is the z test of @prop:hyt-power-normal, now known to be best.
@@ -78,6 +81,9 @@ $$ E_1 \phi^+ - E_1 \phi - k\,(\alpha - E_0 \phi) \le 0 , $$
 since $E_1 \phi \ge E_1 \phi^+$ and $E_0 \phi \le \alpha$. So $D = 0$ almost everywhere. The set $\{f_1 = k f_0\}$ is a hyperplane $\{\bar x = c\}$, of measure 0, so $\phi = \phi^+$ almost everywhere.
 
 Now compare at $\mu = -1$. The power of $\phi^+$ there is $\Phi(-\sqrt n - z_\alpha) < \alpha$. The test $\phi^-$ that rejects when $\sqrt n \bar X_n < -z_\alpha$ has the size $\alpha$ and the power $\Phi(\sqrt n - z_\alpha) > \alpha$ at $\mu = -1$. So $\phi = \phi^+$ is not best at $\mu = -1$, and $\phi$ is not a UMP test.
+:::
+
+::: lean prop:hyt-no-two-sided-ump
 :::
 
 The usual two-sided z test rejects when $\sqrt n |\bar X_n| > z_{\alpha/2}$. @fig:hyt-two-sided compares it with the two one-sided tests. At $\delta = \sqrt n \mu = 2.5$ the upper test has the power $\Phi(2.5 - 1.645) = 0.804$, and the two-sided test has $\Phi(2.5 - 1.960) + \Phi(-2.5 - 1.960) = 0.705$. The two-sided test pays at each alternative for the protection on the other side.

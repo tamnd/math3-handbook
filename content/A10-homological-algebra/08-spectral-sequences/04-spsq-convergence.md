@@ -6,7 +6,7 @@ title: Convergence
 
 A decreasing *filtration* of an object $H$ of $\mathcal{A}$ is a chain of subobjects $\cdots \supseteq F^pH \supseteq F^{p+1}H \supseteq \cdots$. It is *finite* if $F^sH = H$ and $F^tH = 0$ for some $s \leq t$. The quotients $F^pH/F^{p+1}H$ are its *layers*. The cohomology of a filtered complex $C$ has such a filtration: $F^pH^n(C)$ is the image of $H^n(F^pC)$.
 
-::: definition def:spsq-convergence (Convergence)
+::: definition def:spsq-convergence (Convergence) {lean="none: Mathlib has no the convergence of a spectral sequence to a filtered limit"}
 Let $H^n$, for $n \in \mathbb{Z}$, be objects with finite filtrations. A spectral sequence $E$ **converges** to $H$ if its limit page exists and there are isomorphisms
 $$ E_\infty^{p,q} \cong F^pH^{p+q} / F^{p+1}H^{p+q} $$ {#eq:spsq-convergence}
 for all $p$ and $q$. We write $E_a^{p,q} \Rightarrow H^{p+q}$, where $E_a$ is the first page or another page that we want to name.
@@ -28,7 +28,7 @@ So $H^n = 0$ for $n < 0$, and $H^0 = E_\infty^{0,0}$.
 
 The column $p = 0$ and the row $q = 0$ bound the first quadrant. From page $2$ on, no nonzero differential arrives at the column, and none leaves the row. So $E_\infty^{0,n}$ is a subobject of $E_2^{0,n}$, and $E_\infty^{n,0}$ is a quotient of $E_2^{n,0}$.
 
-::: proposition prop:spsq-edge (Edge morphisms)
+::: proposition prop:spsq-edge (Edge morphisms) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 Let $E_2^{p,q} \Rightarrow H^{p+q}$ be in the first quadrant. There are morphisms
 $$ E_2^{n,0} \to H^n \to E_2^{0,n} . $$ {#eq:spsq-edge}
 The first one has the image $F^nH^n$ and the kernel $B_\infty^{n,0}$. The second one has the kernel $F^1H^n$ and the image $Z_\infty^{0,n}$. Here $Z_\infty$ and $B_\infty$ belong to the sequence that starts with the page $E_2$.
@@ -46,7 +46,7 @@ If $E_2^{p,q} = 0$ for all $q > 0$, then every $H^n$ has one layer, and $E_2^{n,
 
 Let $E$ converge to $H$ and $E'$ to $H'$. A morphism $f\colon E \to E'$ and morphisms $h^n\colon H^n \to H'^n$ are *compatible* if $h^n$ maps $F^pH^n$ into $F^pH'^n$ for all $p$, and the morphisms of the layers are those that $f$ induces on the limit pages.
 
-::: theorem thm:spsq-mapping (Comparison of spectral sequences)
+::: theorem thm:spsq-mapping (Comparison of spectral sequences) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 Let $f$ and $h$ be compatible, where $E$ and $E'$ converge to $H$ and $H'$.
 
 1. If $f_\infty$ is mono (epi) at all places of total degree $n$, then $h^n$ is mono (epi).

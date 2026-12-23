@@ -1,7 +1,7 @@
 ---
 title: "Phức hoàn hảo"
 source: content/A10-homological-algebra/12-derived-categories/08-dcat-perfect.md
-source_hash: "6a7bd246"
+source_hash: "bd591537"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Các vật của $\mathsf{D}(R)$ có thể rất lớn. Vật nào trong số chúng là hữu hạn? Có hai câu trả lời, một câu dùng các môđun và một câu chỉ dùng các cấu xạ.
 
-::: definition def:dcat-perfect (Phức hoàn hảo)
+::: definition def:dcat-perfect (Phức hoàn hảo) {lean="none: Mathlib không có các phức hoàn hảo"}
 Một **phức hoàn hảo** là một vật của $\mathsf{D}(R)$ đẳng cấu với một phức bị chặn gồm các $R$-môđun xạ ảnh hữu hạn sinh.
 :::
 
 Câu trả lời dùng các cấu xạ là vật compact của @def:tria-compact. Nó không nhắc đến môđun, nên mọi tương đương $\mathsf{D}(R) \to \mathsf{D}(S)$ đều bảo toàn nó. Ta sẽ thấy hai câu trả lời trùng nhau (@thm:dcat-perfect). Hai bổ đề chuẩn bị cho nửa khó hơn.
 
-::: lemma lem:dcat-cells (Các ô)
+::: lemma lem:dcat-cells (Các ô) {lean="none: phát biểu dùng các phức hoàn hảo, mà Mathlib không có"}
 Mọi $X$ trong $\mathsf{D}(R)$ đẳng cấu với một phức $P$ gồm các môđun tự do có các phức con $0 = F_0 \subseteq F_1 \subseteq F_2 \subseteq \cdots$ với hợp là $P$, sao cho mỗi $F_n/F_{n-1}$ là một phức môđun tự do có vi phân bằng không.
 :::
 
@@ -26,7 +26,7 @@ Ta dựng $F_n$ cùng với các cấu xạ phức $f_n\colon F_n \to X$, trong 
 
 Các phần tử cơ sở $e_c$ là các *ô* của $P$. Vì $de$ là một tổ hợp của hữu hạn ô thuộc các tầng thấp hơn, quy nạp theo tầng cho thấy mỗi ô nằm trong một phức con được sinh bởi hữu hạn ô. Ta gọi một phức con như vậy là hữu hạn. Nó là một phức bị chặn gồm các môđun tự do hữu hạn sinh.
 
-::: lemma lem:dcat-summand (Hạng tử trực tiếp)
+::: lemma lem:dcat-summand (Hạng tử trực tiếp) {lean="none: phát biểu dùng các phức hoàn hảo, mà Mathlib không có"}
 Một hạng tử trực tiếp của một phức hoàn hảo trong $\mathsf{D}(R)$ là hoàn hảo.
 :::
 
@@ -38,7 +38,7 @@ $$ P^a \to \cdots \to P^{m-2} \to P^{m-1} \oplus R^{s+t} \to P^m , $$
 và ánh xạ cuối của nó là toàn ánh. Vậy ánh xạ này chẻ ra, và hạt nhân $K$ của nó là hữu hạn sinh và xạ ảnh. Nón tựa đẳng cấu với $P^a \to \cdots \to P^{m-2} \to K$, phức này kết thúc ở bậc $m - 1$. Theo giả thiết quy nạp $X_1$ là hoàn hảo. Bây giờ $X$ là vật thứ ba của một cấu xạ $X_1[-1] \to R^s[-m]$ giữa các phức hoàn hảo. Theo @prop:dcat-hom đây là một cấu xạ phức gồm các môđun xạ ảnh, và nón của nó là hoàn hảo.
 :::
 
-::: theorem thm:dcat-perfect (Hoàn hảo nghĩa là compact)
+::: theorem thm:dcat-perfect (Hoàn hảo nghĩa là compact) {lean="none: phát biểu dùng các phức hoàn hảo, mà Mathlib không có"}
 Một phức $X$ là hoàn hảo đúng khi nó là một vật compact của $\mathsf{D}(R)$.
 :::
 
@@ -64,7 +64,7 @@ Trên $\mathbb{Z}$ môđun $\mathbb{Z}/2$ là hoàn hảo, vì nó đẳng cấu
 
 Trên một vành Noether trái, một ví dụ như vậy cần chiều toàn cục vô hạn.
 
-::: proposition prop:dcat-perfect-finite (Các vành có chiều toàn cục hữu hạn)
+::: proposition prop:dcat-perfect-finite (Các vành có chiều toàn cục hữu hạn) {lean="none: phát biểu dùng các phức hoàn hảo, mà Mathlib không có"}
 Cho $R$ là vành Noether trái có chiều toàn cục hữu hạn. Một phức $X$ là hoàn hảo đúng khi $\bigoplus_i H^i(X)$ là hữu hạn sinh.
 :::
 

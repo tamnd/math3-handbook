@@ -43,6 +43,9 @@ $$ \lambda(u) = \mathbf{n}\big( \mathbf{c}(u) \big) \cdot \frac{\mathbf{N}(u, 0)
 Then $\lambda(u)$ is $1$ or $-1$ for each $u$, and $\lambda$ is continuous, since $\mathbf{n}$, $\mathbf{c}$ and $\mathbf{N}$ are. By the intermediate value theorem a continuous function on an interval with the values $\pm 1$ only is constant. But $\mathbf{n}(\mathbf{c}(2\pi)) = \mathbf{n}(\mathbf{c}(0))$ and $\mathbf{N}(2\pi, 0) = -\mathbf{N}(0, 0)$, so $\lambda(2\pi) = -\lambda(0)$. This is a contradiction.
 :::
 
+::: lean prop:mobius-not-orientable
+:::
+
 @fig:surf-mobius shows the proof: carry a normal vector once around the centre circle, keeping it continuous, and it comes back pointing to the other side. The band has only one side. An ant that walks along the centre circle returns to its starting point upside down: it stands on the paper at the same place, but on the face that was under it at the start.
 
 ::: figure fig:surf-mobius {fig=n2-mobius width=0.75}

@@ -1,7 +1,7 @@
 ---
 title: "Các tổng bình phương và kiểm định F"
 source: content/P2-statistics/11-analysis-of-variance/02-anova-sums-of-squares.md
-source_hash: "e5a64a24"
+source_hash: "84913801"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Hình chiếu của $\mathbf{y}$ lên $V_T$ là vectơ $\mathbf{m}$ của các t
 
 1. Kỳ vọng $\boldsymbol{\mu}$ nằm trong $V_T$, nên $(I - P_T)\mathbf{Y} = \sigma(I - P_T)\mathbf{Z}$. Theo @thm:sdist-projection-chi-squared với $P = P_T$, $\frac{\operatorname{SSW}}{\sigma^2} = \lVert (I - P_T)\mathbf{Z} \rVert^2 \sim \chi^2(N - k)$, và nó độc lập với $P_T\mathbf{Z}$. Các trung bình nhóm là các thành phần của $P_T\mathbf{Y} = \boldsymbol{\mu} + \sigma P_T\mathbf{Z}$.
 2. Dưới $H_0$, $\boldsymbol{\mu} = \mu\mathbf{1}$ nằm trong $V_0$, nên $(P_T - P_0)\mathbf{Y} = \sigma(P_T - P_0)\mathbf{Z}$. Cùng định lý đó với phép chiếu lên $L$ cho $\frac{\operatorname{SSB}}{\sigma^2} \sim \chi^2(k - 1)$. Nó là một hàm của các trung bình nhóm, nên độc lập với $\operatorname{SSW}$ theo phần 1. Khi đó $F = \frac{(\operatorname{SSB}/\sigma^2)/(k - 1)}{(\operatorname{SSW}/\sigma^2)/(N - k)}$ là tỉ số của @def:sdist-f, và $\sigma$ triệt tiêu.
+:::
+
+::: lean thm:anova-f-null
 :::
 
 **Kiểm định F** bác bỏ $H_0$ ở mức $\alpha$ khi $F > F_{k-1,N-k,\alpha}$, và giá trị p của nó là $\mathbb{P}(F' \ge F)$ với $F' \sim F(k - 1, N - k)$. Kiểm định là một phía: các khác biệt giữa các trung bình làm $\operatorname{SSB}$ lớn, và không có gì làm nó nhỏ. @fig:anova-f-null so sánh các giá trị mô phỏng của $F$ với hàm mật độ.

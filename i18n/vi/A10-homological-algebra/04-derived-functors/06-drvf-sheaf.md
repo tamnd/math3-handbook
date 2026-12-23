@@ -1,7 +1,7 @@
 ---
 title: "Đối đồng điều của một bó"
 source: content/A10-homological-algebra/04-derived-functors/06-drvf-sheaf.md
-source_hash: "89ba9db7"
+source_hash: "3a6d8daf"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Trái: đường tròn đơn vị, được cắt thành bốn cung. Phải: ph�
 
 Một ánh xạ liên tục $f\colon Y \to X$ kéo lùi các lát cắt: $s \in \mathcal{F}(X)$ cho lát cắt toàn cục của $f^{-1}\mathcal{F}$ (@def:shv-images) có mầm $s_{f(y)}$ tại điểm $y$, theo ký hiệu của @eq:shv-inverse-stalk. Tính phổ dụng đưa điều này lên mọi bậc.
 
-::: proposition prop:drvf-pullback (Kéo lùi các lớp)
+::: proposition prop:drvf-pullback (Kéo lùi các lớp) {lean="none: phát biểu dùng đối đồng điều bó của một không gian tôpô như các hàm tử dẫn xuất của các nhát cắt toàn cục, mà Mathlib không có"}
 Cho $f\colon Y \to X$ là liên tục. Có đúng một họ các đồng cấu $f^\ast\colon H^i(X, \mathcal{F}) \to H^i(Y, f^{-1}\mathcal{F})$ tự nhiên theo $\mathcal{F}$, giao hoán với $\delta$, và là phép kéo lùi các lát cắt với $i = 0$. Với $g\colon W \to Y$, ta có $(fg)^\ast = g^\ast f^\ast$.
 :::
 
@@ -49,7 +49,7 @@ Theo @eq:shv-inverse-stalk, hàm tử $f^{-1}$ giữ các thớ. Vậy nó là k
 
 Với phép nhúng của một không gian con $Y \subseteq X$, ta viết $\mathcal{F}|_Y$ cho $f^{-1}\mathcal{F}$, $\alpha|_Y$ cho $f^\ast\alpha$, và $H^i(Y, \mathcal{F})$ cho $H^i(Y, \mathcal{F}|_Y)$. Với một tập mở $U$, bó $\mathcal{F}|_U$ là thu hẹp trên các tập con mở của $U$. Ảnh ngược của một bó hằng là bó hằng, nên cũng có $f^\ast\colon H^i(X, A) \to H^i(Y, A)$.
 
-::: proposition prop:drvf-locally-zero (Các lớp bậc dương bằng không địa phương)
+::: proposition prop:drvf-locally-zero (Các lớp bậc dương bằng không địa phương) {lean="none: phát biểu dùng đối đồng điều bó của một không gian tôpô như các hàm tử dẫn xuất của các nhát cắt toàn cục, mà Mathlib không có"}
 Cho $i > 0$ và $\alpha \in H^i(X, \mathcal{F})$. Mỗi điểm của $X$ có một lân cận mở $U$ với $\alpha|_U = 0$.
 :::
 

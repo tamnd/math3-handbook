@@ -1,7 +1,7 @@
 ---
 title: "Bao nội xạ"
 source: content/A10-homological-algebra/03-resolutions/08-resl-hulls.md
-source_hash: "a3fa7019"
+source_hash: "93dd3c4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 
 Ta tìm môđun nội xạ nhỏ nhất chứa một môđun $M$ đã cho. Cho $R$ là một vành. Mọi môđun đều là $R$-môđun trái.
 
-::: definition def:resl-essential (Mở rộng cốt yếu, bao nội xạ)
+::: definition def:resl-essential (Mở rộng cốt yếu, bao nội xạ) {lean="none: Mathlib không có bao nội xạ của các môđun"}
 Cho $M$ là một môđun con của $E$. Môđun $E$ là một **mở rộng cốt yếu** của $M$ khi $X \cap M \neq 0$ với mọi môđun con $X \neq 0$ của $E$. Một **bao nội xạ** của $M$ là một mở rộng cốt yếu của $M$ đồng thời là một môđun nội xạ.
 :::
 
-::: lemma lem:resl-essential (Ba dạng)
+::: lemma lem:resl-essential (Ba dạng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $M \subseteq E$ là các môđun. Các khẳng định sau tương đương.
 
 1. $E$ là một mở rộng cốt yếu của $M$.
@@ -32,7 +32,7 @@ Ví dụ, $\mathbb{Q}$ là một mở rộng cốt yếu của $\mathbb{Z}$, vì
 
 ## Bao
 
-::: theorem thm:resl-hull (Sự tồn tại và tính duy nhất của bao nội xạ)
+::: theorem thm:resl-hull (Sự tồn tại và tính duy nhất của bao nội xạ) {lean="none: chứng minh cần bao nội xạ của các môđun, mà Mathlib không có"}
 Cho $M$ là một môđun.
 
 1. $M$ có một bao nội xạ.
@@ -68,7 +68,7 @@ Bao nội xạ của $\mathbb{Z}/2$ dưới dạng một xích các nhóm cyclic
 
 Một giải thức nội xạ $I$ của $M$ là một *giải thức nội xạ tối tiểu* khi $I^0$ là một bao nội xạ của $M$ và mỗi $I^n$ với $n \geq 1$ là một bao nội xạ của ảnh của $I^{n-1} \to I^n$. Ta được một giải thức như vậy bằng $I^0 = E(M)$, $I^1 = E(I^0/M)$, và cứ thế.
 
-::: proposition prop:resl-minimal-injective (Mỗi giải thức chứa giải thức tối tiểu)
+::: proposition prop:resl-minimal-injective (Mỗi giải thức chứa giải thức tối tiểu) {lean="none: phát biểu dùng bao nội xạ của các môđun, mà Mathlib không có"}
 Cho $I$ là một giải thức nội xạ tối tiểu của $M$, và cho $J$ là một giải thức nội xạ bất kỳ của $M$. Khi đó $J \cong I \oplus T$ với một phức co rút được $T$ các môđun nội xạ. Nói riêng, hai giải thức nội xạ tối tiểu của $M$ đẳng cấu với nhau, và độ dài của $I$ là $\operatorname{id} M$.
 :::
 

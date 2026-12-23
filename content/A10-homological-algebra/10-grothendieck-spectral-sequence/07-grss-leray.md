@@ -6,7 +6,7 @@ title: Continuous maps and open covers
 
 Let $f\colon X \to Y$ be a continuous map. The direct image $f_\ast\mathcal{F}$ of a sheaf $\mathcal{F}$ on $X$ has $f_\ast\mathcal{F}(V) = \mathcal{F}(f^{-1}(V))$. For $V = Y$ this says $\Gamma(Y, f_\ast\mathcal{F}) = \Gamma(X, \mathcal{F})$. So again a functor is a composite.
 
-::: theorem thm:grss-leray (Leray spectral sequence)
+::: theorem thm:grss-leray (Leray spectral sequence) {lean="none: the statement uses the derived direct image of sheaves, which Mathlib does not have"}
 Let $\mathcal{F}$ be a sheaf of abelian groups on $X$. There is a natural first quadrant spectral sequence
 $$ E_2^{p,q} = H^p(Y, R^qf_\ast\mathcal{F}) \Rightarrow H^{p+q}(X, \mathcal{F}) , $$ {#eq:grss-leray}
 and $R^qf_\ast\mathcal{F}$ is the sheaf associated with the presheaf $V \mapsto H^q(f^{-1}(V), \mathcal{F})$.
@@ -37,7 +37,7 @@ Now let $\mathcal{U} = (U_i)_{i \in S}$ be an open cover of $X$ with a totally o
 $$ \check{C}^p(\mathcal{U}, \mathcal{G}) = \prod_{i_0 < \dots < i_p} \mathcal{G}(U_{i_0 \dots i_p}) , \qquad (dc)_{i_0 \dots i_{p+1}} = \sum_{k=0}^{p+1} (-1)^k \, c_{i_0 \dots \widehat{i_k} \dots i_{p+1}} \big|_{U_{i_0 \dots i_{p+1}}} . $$ {#eq:grss-cech}
 The hat means that the index is left out. The cohomology of this complex is $\check{H}^p(\mathcal{U}, \mathcal{G})$. For a sheaf $\mathcal{F}$ the axiom of gluing says $\check{H}^0(\mathcal{U}, \mathcal{F}) = \mathcal{F}(X)$. Let $\mathcal{H}^q(\mathcal{F})$ be the presheaf $V \mapsto H^q(V, \mathcal{F})$.
 
-::: theorem thm:grss-cech (From Čech to derived functors)
+::: theorem thm:grss-cech (From Čech to derived functors) {lean="none: Mathlib has no the comparison of Čech cohomology with sheaf cohomology"}
 Let $\mathcal{F}$ be a sheaf of abelian groups on $X$ and $\mathcal{U}$ an open cover.
 
 1. If $\mathcal{F}$ is flasque, then $\check{H}^p(\mathcal{U}, \mathcal{F}) = 0$ for $p > 0$.
@@ -57,7 +57,7 @@ By @thm:drvf-flasque the complex $\mathcal{C}(X)$ has the cohomology $H^p(X, \ma
 
 This is the **Čech-to-derived spectral sequence**. Its best case is a cover by sets without cohomology.
 
-::: corollary cor:grss-leray-cover (Covers without cohomology)
+::: corollary cor:grss-leray-cover (Covers without cohomology) {lean="none: the statement uses the comparison of Čech cohomology with sheaf cohomology, which Mathlib does not have"}
 Let $H^q(U_{i_0 \dots i_p}, \mathcal{F}) = 0$ for all $q > 0$ and all $i_0 < \dots < i_p$. Then $\check{H}^p(\mathcal{U}, \mathcal{F}) \cong H^p(X, \mathcal{F})$ for all $p$.
 :::
 
@@ -115,7 +115,7 @@ The Čech groups of one cover can be too small. For a sheaf $\mathcal{F}$ the fi
 $$ 0 \to \check{H}^1(\mathcal{U}, \mathcal{F}) \to H^1(X, \mathcal{F}) \to \check{H}^0(\mathcal{U}, \mathcal{H}^1(\mathcal{F})) \subseteq \prod_i H^1(U_i, \mathcal{F}) . $$ {#eq:grss-cech-h1}
 So $\check{H}^1(\mathcal{U}, \mathcal{F})$ consists of the classes that become $0$ on each $U_i$.
 
-::: proposition prop:grss-cech-h1 (Čech classes in degree one)
+::: proposition prop:grss-cech-h1 (Čech classes in degree one) {lean="none: the statement uses the comparison of Čech cohomology with sheaf cohomology, which Mathlib does not have"}
 $H^1(X, \mathcal{F})$ is the union of the subgroups $\check{H}^1(\mathcal{U}, \mathcal{F})$ over all open covers $\mathcal{U}$. It is the direct limit of these groups under refinement of covers.
 :::
 

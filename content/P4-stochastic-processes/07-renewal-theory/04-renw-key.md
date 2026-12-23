@@ -8,6 +8,9 @@ Far from the start a window $(t, t + h]$ should hold $h / \mu$ renewals on avera
 The law of $X > 0$ is an *arithmetic law* if $\mathbb{P}(X \in \{d, 2d, 3d, \ldots\}) = 1$ for some $d > 0$. The largest such $d$ is the *span* of the law. Otherwise the law is *non-arithmetic*.
 :::
 
+::: lean def:renw-arithmetic
+:::
+
 The largest $d$ exists: if $\mathbb{P}(X = x_0) > 0$, then each such $d$ is one of the numbers $x_0, \frac{x_0}{2}, \frac{x_0}{3}, \ldots$, and only finitely many of them are at least a given positive number. A law with a density is non-arithmetic.
 
 ::: theorem thm:renw-blackwell (Blackwell's renewal theorem) {lean="none: Blackwell's renewal theorem is not in Mathlib and needs a long coupling proof"}
@@ -44,6 +47,9 @@ For $z : [0, \infty) \to \mathbb{R}$ and $\delta > 0$ let $\overline z_k$ and $\
 $$ \delta \sum_{k=0}^{\infty} (\overline z_k - \underline z_k) \to 0 \quad \text{as } \delta \to 0 . $$ {#eq:renw-dri}
 :::
 
+::: lean def:renw-dri
+:::
+
 The upper sum $\delta \sum_k \overline z_k$ and the lower sum $\delta \sum_k \underline z_k$ then have the same limit $\int_0^\infty z(s) \, ds$. Sums and multiples of such functions are directly Riemann integrable. This is stricter than a finite integral: a function with the value $1$ on $[n, n + 4^{-n})$ for each whole $n \ge 1$, and $0$ elsewhere, has the integral $\frac13$, but each upper sum is infinite.
 
 ::: lemma lem:renw-dri-monotone (Decreasing functions)
@@ -52,6 +58,9 @@ Let $z \ge 0$ be decreasing with $z(0) < \infty$ and $\int_0^\infty z(s) \, ds <
 
 ::: proof
 Here $\overline z_k = z(k \delta)$ and $\underline z_k \ge z((k + 1) \delta)$. Since $\delta \, z((k+1) \delta) \le \int_{k \delta}^{(k+1) \delta} z(s) \, ds$, the sum $\delta \sum_k \overline z_k$ is at most $\delta z(0) + \int_0^\infty z(s) \, ds < \infty$. The differences telescope: $\delta \sum_k (\overline z_k - \underline z_k) \le \delta \sum_k \big( z(k \delta) - z((k+1) \delta) \big) \le \delta z(0) \to 0$.
+:::
+
+::: lean lem:renw-dri-monotone
 :::
 
 ## The key renewal theorem

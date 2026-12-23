@@ -41,6 +41,9 @@ If the sets $T_\lambda$ were disjoint, their union would be a subset of $P$ with
 2. For $k \geq 1$ the set $(1 + \frac1k)S$ satisfies condition 1, by rule 3. So there are $x_k, y_k \in S$ with $\lambda_k = (1 + \frac1k)(x_k - y_k) \in \Lambda$ and $\lambda_k \neq 0$. All $\lambda_k$ lie in a bounded set, so they have finitely many values, and one value $\lambda$ occurs for infinitely many $k$. For these $k$ the points $x_k$ have a subsequence with a limit $x \in S$, because $S$ is compact. Then $y_k = x_k - \lambda/(1 + \frac1k)$ tends to $y = x - \lambda$ along the subsequence, and $y \in S$.
 :::
 
+::: lean lem:geon-blichfeldt
+:::
+
 ::: figure fig:geon-blichfeldt {fig=t2-geon-blichfeldt width=0.85}
 A disc of area $1.33$ and the lattice $\mathbb{Z}^2$. On the left, the cells cut the disc into pieces. On the right, all pieces are moved into one cell. Their total area is more than $1$, so some of them overlap, in the dark region. A point there comes from two points of the disc whose difference is in $\mathbb{Z}^2$.
 :::
@@ -59,6 +62,9 @@ Then $C$ contains a point of $\Lambda$ other than $0$.
 The set $\frac12C$ has the volume $2^{-n}v(C) > \operatorname{covol}(\Lambda)$. By @lem:geon-blichfeldt there are different $x, y \in \frac12C$ with $x - y \in \Lambda$. The points $2x$ and $2y$ are in $C$. By the symmetry $-2y$ is in $C$. The middle of $2x$ and $-2y$ is $x - y$, and it is in $C$ because $C$ is convex.
 :::
 
+::: lean thm:geon-minkowski
+:::
+
 This is **Minkowski's convex body theorem**, and the lemma is called **Blichfeldt's lemma**. The set $\frac12C$ is the disc of radius $\rho$ of @sec:geon-opening. A translate of $\frac12C$ around each lattice point is the picture with the overlapping discs. In @fig:geon-minkowski the set is an ellipse.
 
 ::: figure fig:geon-minkowski {fig=t2-geon-minkowski width=0.72}
@@ -71,6 +77,9 @@ If $C$ is compact, convex and symmetric, then $v(C) \geq 2^n\operatorname{covol}
 
 ::: proof
 The set $\frac12C$ is compact, so part 2 of @lem:geon-blichfeldt applies, and the rest of the proof is the same.
+:::
+
+::: lean cor:geon-compact
 :::
 
 In @exr:geon-compact you deduce the corollary from the theorem itself.

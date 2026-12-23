@@ -1,7 +1,7 @@
 ---
 title: "Tính nhóm lớp bằng máy"
 source: content/T2-algebraic-number-theory/06-class-group/04-fcls-machine.md
-source_hash: "0869e595"
+source_hash: "64c5f0a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ là một đồng cấu toàn ánh. Gọi $\Lambda$ là hạt nhân của nó. C
 
 ::: definition def:fcls-relation-matrix (Ma trận quan hệ)
 Một **ma trận quan hệ của nhóm lớp** $\operatorname{Cl}(K)$ là một ma trận nguyên có $k$ cột mà các hàng của nó sinh ra nhóm $\Lambda$ của mọi quan hệ giữa các phần tử sinh $[\mathfrak{p}_1], \dots, [\mathfrak{p}_k]$.
+:::
+
+::: lean def:fcls-relation-matrix
 :::
 
 Tập A3 tính thương của $\mathbb{Z}^k$ theo các hàng của một ma trận. Nếu $D$ là dạng chuẩn Smith của ma trận đó với các phần tử trên đường chéo $d_1 \mid d_2 \mid \dots \mid d_k$, thì thương là $\mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_k$ (@thm:fab-smith, @alg:fab-structure). Với $\mathbb{Q}(\sqrt{-30})$ và các iđêan nguyên tố $\mathfrak{p}_2$, $\mathfrak{p}_3$, $\mathfrak{p}_5$, các quan hệ của @ex:fcls-minus-30 cho

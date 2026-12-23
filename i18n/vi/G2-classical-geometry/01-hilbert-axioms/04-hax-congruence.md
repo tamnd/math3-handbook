@@ -1,7 +1,7 @@
 ---
 title: Sự bằng nhau
 source: content/G2-classical-geometry/01-hilbert-axioms/04-hax-congruence.md
-source_hash: "a1fa9af4"
+source_hash: "1305f6a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Các tiên đề về sự bằng nhau là sáu phát biểu sau.
 - C6 ([c.g.c]{.idx}): nếu $AB \cong DE$, $AC \cong DF$ và $\angle BAC \cong \angle EDF$, thì cũng có $BC \cong EF$, $\angle ABC \cong \angle DEF$ và $\angle ACB \cong \angle DFE$.
 :::
 
+::: lean def:hax-congruence
+:::
+
 C1 và C4 nói rằng ta có thể đặt một đoạn thẳng lên một tia và đặt một góc tại một tia, và kết quả là duy nhất. C3 cộng các đoạn thẳng. Hai tam giác $ABC$ và $DEF$ bằng nhau, $ABC \cong DEF$, khi ba cặp cạnh và ba cặp góc của chúng bằng nhau theo thứ tự này. Vậy C6 nói rằng hai cạnh và góc xen giữa chúng xác định một tam giác sai khác sự bằng nhau, như trong @fig:hax-sas.
 
 ::: figure fig:hax-sas {fig=g2-hax-sas width=1}
@@ -31,6 +34,9 @@ Euclid chứng minh c.g.c bằng cách dời một tam giác lên tam giác kia.
 Một **mặt phẳng Hilbert** là một hình học liên thuộc với một quan hệ nằm giữa và hai quan hệ bằng nhau thỏa mãn các tiên đề I1 đến I3, B1 đến B4 và C1 đến C6.
 :::
 
+::: lean def:hax-hilbert-plane
+:::
+
 Trong một mặt phẳng Hilbert, nhiều sự kiện của hình học phổ thông cần một chứng minh, và một số chứng minh này dài. Ta dùng các sự kiện sau và dẫn đến [@hartshorne2000, Chapter 2] cho các chứng minh của chúng. Các góc có thể được cộng và so sánh, gần giống như các đoạn thẳng. Góc $\angle \alpha$ nhỏ hơn $\angle BAC$ khi $\angle \alpha \cong \angle BAD$ với một điểm $D$ nằm trong miền trong của $\angle BAC$. Với hai góc, có đúng một góc nhỏ hơn hoặc chúng bằng nhau. Hai góc tạo thành một đường thẳng, như $\angle ABD$ và $\angle DBC$ với $B$ nằm giữa $A$ và $C$, là hai góc bù nhau; các góc bù của các góc bằng nhau thì bằng nhau, và các góc đối đỉnh thì bằng nhau. Một góc vuông là một góc bằng góc bù của nó. Mỗi đoạn thẳng có một trung điểm, và từ mỗi điểm có một đường thẳng vuông góc với một đường thẳng cho trước [@hartshorne2000, Section 10].
 
 ## Các trường hợp bằng nhau
@@ -41,6 +47,9 @@ Trong một tam giác $ABC$ với $AB \cong AC$, các góc tại $B$ và $C$ b�
 
 ::: proof
 Áp dụng c.g.c cho tam giác $ABC$ và cùng tam giác đó đọc thành $ACB$. Ta có $AB \cong AC$, $AC \cong AB$, và $\angle BAC$ là cùng một góc với $\angle CAB$. Vậy c.g.c cho $\angle ABC \cong \angle ACB$.
+:::
+
+::: lean thm:hax-isosceles
 :::
 
 Chứng minh của Euclid cho định lý này, Mệnh đề I.5, cần thêm các đường phụ và nhiều tam giác hơn. Chứng minh ở trên so sánh tam giác với chính nó.

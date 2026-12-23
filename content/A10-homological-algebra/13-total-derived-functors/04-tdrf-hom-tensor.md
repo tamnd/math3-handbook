@@ -6,11 +6,11 @@ title: RHom and the derived tensor product
 
 Let $R$ be a ring. Write $\mathsf{K}(R)$ and $\mathsf{D}(R)$ for the categories of complexes of left $R$-modules. For a complex $A$ the functor $\operatorname{Hom}^\bullet_R(A, -)$ keeps shifts and cones without a sign, so it is a triangulated functor $\mathsf{K}(R) \to \mathsf{D}(\mathbb{Z})$.
 
-::: definition def:tdrf-rhom (Derived Hom)
+::: definition def:tdrf-rhom (Derived Hom) {lean="none: Mathlib has no the derived Hom of complexes of modules"}
 The **derived Hom** $\mathbf{R}\operatorname{Hom}_R(A, B)$ is the value at $B$ of the total derived functor of $\operatorname{Hom}^\bullet_R(A, -)$ on the right. So it is $\operatorname{Hom}^\bullet_R(A, I)$, where $B \to I$ is a quasi-isomorphism to a K-injective complex.
 :::
 
-::: proposition prop:tdrf-rhom (Two ways to compute)
+::: proposition prop:tdrf-rhom (Two ways to compute) {lean="none: the statement uses the derived Hom of complexes of modules, which Mathlib does not have"}
 1. $H^n(\mathbf{R}\operatorname{Hom}_R(A, B)) \cong \operatorname{Hom}_{\mathsf{D}(R)}(A, B[n])$. For modules this is $\operatorname{Ext}^n_R(A, B)$.
 2. Let $P \to A$ be a quasi-isomorphism with $P$ K-projective. Then $\mathbf{R}\operatorname{Hom}_R(A, B) \cong \operatorname{Hom}^\bullet_R(P, B)$. So $\mathbf{R}\operatorname{Hom}_R$ is a functor of both variables on $\mathsf{D}(R)$.
 :::
@@ -24,7 +24,7 @@ The **derived Hom** $\mathbf{R}\operatorname{Hom}_R(A, B)$ is the value at $B$ o
 
 Let $A$ be a complex of right $R$-modules and $B$ a complex of left $R$-modules.
 
-::: lemma lem:tdrf-flat (K-projective complexes are flat)
+::: lemma lem:tdrf-flat (K-projective complexes are flat) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 Let $P$ be a K-projective complex of right $R$-modules, and let $X$ be an acyclic complex of left $R$-modules. Then $P \otimes_R X$ is acyclic. The same holds with left and right exchanged.
 :::
 
@@ -34,7 +34,7 @@ $$ (P \otimes_R X)^+ \cong \operatorname{Hom}^\bullet_R(P, X^+) . $$
 Here $X^+$ is an acyclic complex of right $R$-modules and $P$ is K-projective, so the right side is acyclic. For a complex $P$ of left $R$-modules use part 2.
 :::
 
-::: definition def:tdrf-tensor (Derived tensor product)
+::: definition def:tdrf-tensor (Derived tensor product) {lean="none: Mathlib has no the derived tensor product of complexes of modules"}
 The **derived tensor product** $A \otimes^{\mathbf{L}}_R B$ is $P \otimes_R B$, where $P \to A$ is a quasi-isomorphism from a K-projective complex of right $R$-modules. It is the value at $A$ of the total derived functor of $- \otimes_R B$ on the left.
 :::
 
@@ -65,7 +65,7 @@ To get a finitely generated group into the input, take its free resolution with 
 
 ## The adjunction
 
-::: theorem thm:tdrf-adjunction (Derived adjunction)
+::: theorem thm:tdrf-adjunction (Derived adjunction) {lean="none: the statement uses the derived tensor product of complexes of modules, which Mathlib does not have"}
 Let $R$ and $S$ be rings, $M$ a complex of $(S, R)$-bimodules, $N$ a complex of left $R$-modules and $P$ a complex of left $S$-modules. There is a natural isomorphism in $\mathsf{D}(\mathbb{Z})$
 $$ \mathbf{R}\operatorname{Hom}_S(M \otimes^{\mathbf{L}}_R N, P) \cong \mathbf{R}\operatorname{Hom}_R(N, \mathbf{R}\operatorname{Hom}_S(M, P)) . $$ {#eq:tdrf-adjunction}
 So $M \otimes^{\mathbf{L}}_R -\colon \mathsf{D}(R) \to \mathsf{D}(S)$ is left adjoint to $\mathbf{R}\operatorname{Hom}_S(M, -)$.
@@ -85,7 +85,7 @@ The adjunction. The bimodule $M$ stands between the two rings. A morphism out of
 
 The same argument gives a rule for all adjoint pairs.
 
-::: proposition prop:tdrf-adjoint-pair (Derived adjoint pairs)
+::: proposition prop:tdrf-adjoint-pair (Derived adjoint pairs) {lean="none: Mathlib has the adjunction of absolute derived functors, but not derived functors on the bounded above and bounded below derived categories of this form"}
 Let $F\colon \mathcal{A} \to \mathcal{B}$ be left adjoint to $G$. Let $\mathcal{A}$ have enough projectives and $\mathcal{B}$ enough injectives. For $A$ in $\mathsf{D}^-(\mathcal{A})$ and $B$ in $\mathsf{D}^+(\mathcal{B})$ there is a natural isomorphism
 $$ \operatorname{Hom}_{\mathsf{D}(\mathcal{B})}(\mathbf{L}F(A), B) \cong \operatorname{Hom}_{\mathsf{D}(\mathcal{A})}(A, \mathbf{R}G(B)) . $$ {#eq:tdrf-adjoint-pair}
 :::

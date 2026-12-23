@@ -1,7 +1,7 @@
 ---
 title: Chọn trụ
 source: content/C1-numerical-analysis/07-direct-methods/02-dls-pivoting.md
-source_hash: "b87f03d0"
+source_hash: "bfba709d"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Phép khử với chọn trụ một phần trên một ma trận khả nghịch
 
 ::: proof
 Đây là @prop:nla-growth của A2, và chứng minh ngắn. Một bước thay $a_{ij}$ bởi $a_{ij} - l_{ik} a_{kj}$ với $\lvert l_{ik} \rvert \le 1$, nên phần tử lớn nhất tăng nhiều nhất gấp đôi, và có $n - 1$ bước. Với $W_n$, mọi ứng viên cho phần tử trụ đều có độ lớn 1, nên không hàng nào bị đổi chỗ, và bước $k$ nhân đôi cột cuối bên dưới hàng $k$. Cột cuối của $U$ là $(1, 2, 4, \dots, 2^{n - 1})^{\mathsf T}$.
+:::
+
+::: lean prop:dls-growth-bound
 :::
 
 Với $n = 60$, cận $2^{59} \approx 5.8 \cdot 10^{17}$ nhân với $u$ lớn hơn 1, nên nó không hứa hẹn gì cả. Thế nhưng chọn trụ một phần là phương pháp của mọi thư viện. @fig:dls-growth cho thấy lý do: với các ma trận ngẫu nhiên, sự tăng trưởng nhỏ, và nó tăng chậm theo $n$. Các ma trận có tăng trưởng lớn có tồn tại, và một số xuất hiện trong thực tế, nhưng chúng hiếm [@trefethenbau1997, Lecture 22].

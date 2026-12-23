@@ -1,0 +1,12 @@
+key: morse1925
+type: article
+authors: [Marston Morse]
+title: Relations between the critical points of a real function of n independent variables
+journal: Transactions of the American Mathematical Society
+volume: 27
+number: 3
+year: 1925
+pages: 345-396
+doi: 10.1090/S0002-9947-1925-1501318-X
+open: true
+note: The first paper of Morse theory. It relates the numbers of critical points of each index of a function to the connectivity numbers of its domain.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.44pt" height="158.01pt" viewBox="0 0 297.44 158.01">
-<!-- figure n16-gkm-opening from figs/N16/n16-gkm-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "n16-gkm-opening", "source": "figs/N16/n16-gkm-opening.py", "function": "opening", "labels": [], "sha256": "a6047f7aa8e94c13520fef65d77001dd43fc772cd98ba80155fcd7c314de55d8"}</metadata>
+<!-- figure n16-gkm-opening from figs/N16/n16-gkm-opening.py, function opening; fig:gkm-opening -->
+<metadata id="m3-figure">{"name": "n16-gkm-opening", "source": "figs/N16/n16-gkm-opening.py", "function": "opening", "labels": ["fig:gkm-opening"], "sha256": "a6047f7aa8e94c13520fef65d77001dd43fc772cd98ba80155fcd7c314de55d8", "alt": "A bar chart of the shares of the digits 1 to 10. The bars fall from 0.413 for the digit 1 and 0.178 for the digit 2 to about 0.01 for the digit 10. A dot for the law of Gauss is near the top of each bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

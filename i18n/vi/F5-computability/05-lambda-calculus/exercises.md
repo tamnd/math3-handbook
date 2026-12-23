@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/05-lambda-calculus/exercises.md
-source_hash: "b9244014"
+source_hash: "761ae281"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,7 @@ Hãy dùng gói Go `examples/F5/lambda`, với `go test ./F5/lambda` chạy từ
 
 ::: exercise exr:lcalc-lean {level=2 lean=true}
 Trong Lean, với `Church α := (α → α) → α → α`, hãy định nghĩa tích của hai số Church và kiểm tra $2 \cdot 3 = 6$ bằng `rfl`. Định nghĩa ánh xạ `ofNat` từ `ℕ` vào `Church α`, và chứng minh rằng `Church.add (ofNat m) (ofNat n) = ofNat (m + n)`.
+:::
+
+::: lean exr:lcalc-lean
 :::
