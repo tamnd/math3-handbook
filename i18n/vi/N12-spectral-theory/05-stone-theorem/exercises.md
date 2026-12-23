@@ -35,7 +35,7 @@ Chứng minh @prop:ston-fractional. Với $x \in D(A)$, chứng minh rằng $\lV
 :::
 
 ::: exercise exr:ston-weak-continuity {level=2}
-Cho $U$ thỏa mãn các điều kiện của @def:ston-unitary-group, chỉ khác là $t \mapsto \langle y, U(t) x \rangle$ được giả thiết liên tục với mọi $x$ và $y$. Chứng minh rằng $\lVert U(t) x - x \rVert^2 = 2 \lVert x \rVert^2 - 2 \operatorname{Re} \langle x, U(t) x \rangle$, và suy ra rằng $U$ liên tục mạnh. Lập luận đó có áp dụng được cho một họ các phép co không?
+Cho $U$ thỏa mãn các điều kiện của @def:ston-unitary-group, chỉ khác là $t \mapsto \langle y, U(t) x \rangle$ chỉ được giả thiết liên tục với mọi $x$ và $y$. Chứng minh rằng $\lVert U(t) x - x \rVert^2 = 2 \lVert x \rVert^2 - 2 \operatorname{Re} \langle x, U(t) x \rangle$, và suy ra rằng $U$ liên tục mạnh. Lập luận đó có áp dụng được cho một họ các phép co không?
 :::
 
 ::: exercise exr:ston-ac-decay {level=2}
