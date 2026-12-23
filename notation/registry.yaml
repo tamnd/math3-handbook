@@ -142,6 +142,8 @@ symbols:
     concept: vector-length
     volume: A1
     local:
+      - scope: T5/01-absolute-values
+        meaning: the Gauss norm of a polynomial for the radius 1, the largest size of a coefficient
       - scope: A1/13-svd
         meaning: the spectral norm of a matrix, its largest singular value
       - scope: N2
@@ -1354,6 +1356,8 @@ symbols:
     concept: modulus
     volume: S23
     local:
+      - scope: T5
+        meaning: the absolute value of an element x of a valued field
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
         scope: F1
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
@@ -3559,6 +3563,8 @@ symbols:
     concept: box
     volume: N2
     local:
+      - scope: T5/01-absolute-values
+        meaning: the valuation of an element x of a nonarchimedean valued field, minus the logarithm of its size
       - scope: A7/10-valuations-dedekind
         meaning: the value of a nonzero element of a field under a valuation v, with v(0) = \infty
   - latex: '\int_{.} .'
@@ -4326,6 +4332,8 @@ symbols:
     concept: multiplicative-order
     volume: T1
     local:
+      - scope: T5/01-absolute-values
+        meaning: the exponent of an irreducible polynomial P in a rational function f, as ord_P(f), and the order of f at infinity
       - scope: G7/06-plane-curves
         meaning: the order of a function or a form G at a smooth point p of a curve, as ord_p(G)
       - scope: G7/07-bezout-theorem
@@ -5828,6 +5836,8 @@ symbols:
     concept: kullback-leibler-divergence
     volume: P2
     local:
+      - scope: T5/01-absolute-values
+        meaning: the closed disc with center a and radius r in a valued field, as D(a, r)
       - scope: F7/12-lean-kernel
         meaning: the axioms of a declaration d of Lean, the axioms that its closure under dependencies uses
       - scope: C5/07-k-means
@@ -8954,6 +8964,8 @@ symbols:
     concept: imaginary-quadratic-order
     volume: T4
     local:
+      - scope: T5
+        meaning: the valuation ring of a nonarchimedean valued field K, the elements of size at most 1, as \mathcal{O}_K
       - scope: T2/11-p-adic-numbers
         meaning: the closed unit ball of the completion of a number field K at a prime p, the integral closure of Z_p in it
       - scope: G13
@@ -10307,6 +10319,8 @@ symbols:
     meaning: the number of vertices of a graph H, as v_H
     volume: D4
     local:
+      - scope: T5
+        meaning: the discrete valuation of a field K with the value group Z, as v_K
       - scope: C8/10-liouville-arnold
         meaning: a basis vector v_j of the stabilizer, a discrete subgroup of R^n
       - scope: A9
@@ -10358,6 +10372,8 @@ symbols:
     concept: positive-definite-kernel
     volume: C5
     local:
+      - scope: T5/01-absolute-values
+        meaning: the field of the Laurent series over a field k with finitely many negative exponents, as k((t))
       - scope: A7/02-localization
         meaning: the residue field of a prime p, A_p/pA_p
       - scope: A7/12-flatness
@@ -10623,6 +10639,8 @@ symbols:
     local:
       - scope: C8/05-symmetry-noether
         meaning: the degree of a homogeneous potential energy; also the constant of the Kepler potential
+      - scope: T5
+        meaning: 'the residue field \mathcal{O}_K/\mathfrak{m}_K of a valued field K'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -11448,6 +11466,9 @@ symbols:
     meaning: the supremum norm of a holomorphic vector or matrix function on the polydisc of radius r
     concept: cauchy-kovalevskaya-theorem
     volume: N9
+    local:
+      - scope: T5/01-absolute-values
+        meaning: the Gauss norm for the radius r, the largest size of a term of a polynomial when x has the size r
   # N9 Partial Differential Equations, Chapter 2
   - latex: 'J_t'
     meaning: the Jacobian determinant det D phi_t of the flow of a vector field
@@ -11549,6 +11570,14 @@ symbols:
     meaning: the size-biased law k p_k / m of the offspring distribution
     concept: size-biased-law
     volume: P4
+  # T5 Local Fields, Chapter 1
+  - latex: 'D^{-}(., .)'
+    meaning: the open disc with center a and radius r in a valued field, as D^-(a, r)
+    volume: T5
+  - latex: '\mathfrak{m}_K'
+    meaning: the maximal ideal of the valuation ring of a nonarchimedean valued field K, the elements of size less than 1
+    concept: valued-field
+    volume: T5
   # A7 Commutative Algebra, Chapter 10
   - latex: 'v_{\mathfrak{p}}(.)'
     meaning: the exponent of a nonzero prime p of a Dedekind domain in a nonzero element or fractional ideal, the discrete valuation with the ring A_p
@@ -12534,6 +12563,51 @@ symbols:
   - latex: '\delta_\varphi'
     meaning: the displacement x -> d(x, phi(x)) of an isometry phi
     concept: axial-isometry
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 9
+  - latex: 'M_k^2'
+    meaning: the model plane of curvature k, the complete simply connected surface with constant curvature k
+    concept: geodesic-hinge
+    volume: G8
+  - latex: 'D_k'
+    meaning: the diameter of the model plane of curvature k, pi/sqrt(k) for k > 0 and infinity otherwise
+    concept: geodesic-hinge
+    volume: G8
+  - latex: '\mathrm{cs}_k'
+    meaning: the derivative of the function sn_k
+    concept: hessian-comparison-theorem
+    volume: G8
+  - latex: '\mathrm{md}_k'
+    meaning: the integral of the function sn_k from 0
+    concept: hessian-comparison-theorem
+    volume: G8
+  - latex: '\operatorname{side}_k(a, b, \alpha)'
+    meaning: the distance of the ends of a hinge in the model plane of curvature k with the sides a and b and the angle \alpha
+    concept: geodesic-hinge
+    volume: G8
+  - latex: '\angle_k(a, b, c)'
+    meaning: the angle opposite the side c in the triangle of the model plane of curvature k with the sides a, b, c
+    concept: toponogov-theorem
+    volume: G8
+  - latex: '\Gamma_x'
+    meaning: the initial vectors of the shortest geodesics from the point x to a fixed point
+    concept: critical-point-distance-function
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 10
+  - latex: 'M_k^n'
+    meaning: 'the model space of dimension n and constant curvature k'
+    concept: space-form
+    volume: G8
+  - latex: 'T_q'
+    meaning: 'the generator (z_1, z_2) -> (\zeta z_1, \zeta^q z_2) of the group of the lens space L(p, q)'
+    concept: lens-space
+    volume: G8
+  - latex: '\mathcal{I}^*'
+    meaning: 'the group of 120 unit quaternions over the 60 rotations of the icosahedron'
+    concept: poincare-sphere
+    volume: G8
+  - latex: 'K_{a,b}'
+    meaning: 'the flat Klein bottle whose double cover is the rectangular torus with the sides a and b'
     volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
