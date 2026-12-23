@@ -302,6 +302,9 @@ symbols:
     meaning: the vector space of the functions from a set S to the real numbers
     concept: vector-space
     volume: A1
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the twist of a sheaf of modules on a closed subscheme of projective space, its tensor product with the twisting sheaf, as \mathcal{F}(m)'
   - latex: 'C(.)'
     meaning: the column space of a matrix, the span of its columns
     concept: column-space
@@ -724,6 +727,8 @@ symbols:
         meaning: the curvature tensor as a 4-linear form, R(X, Y, Z, W) = <R(X, Y)Z, W>, and the operator R(X, Y) of the Levi-Civita connection
       - scope: N12
         meaning: the resolvent (z - A)^{-1}
+      - scope: N13/07-bmo
+        meaning: the diagonal part R(b, f) of a product, the sum of the products of the pieces with nearly equal frequencies
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -911,6 +916,8 @@ symbols:
         meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
       - scope: G7/10-grassmannians
         meaning: 'a condition on lines in space in the Schubert calculus, as \sigma_1 for "meets a given line"'
+      - scope: N12
+        meaning: the pure point, absolutely continuous and singular continuous spectra, as sigma_pp, sigma_ac, sigma_sc
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1630,6 +1637,8 @@ symbols:
         scope: N7/11-banach-algebras
       - scope: T2/04-ramification
         meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
+      - scope: N12
+        meaning: the Borel functional calculus of a normal or self-adjoint operator A applied to f
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -2620,6 +2629,8 @@ symbols:
         meaning: 'the number of the round trips that are complete by the time t, as K_t'
       - scope: T2/11-p-adic-numbers
         meaning: the completion of a number field K at a prime p of K, a finite extension of Q_p
+      - scope: N12/02-self-adjointness
+        meaning: the deficiency subspaces K_+ = ker(A* - i) and K_- = ker(A* + i) of a symmetric operator A
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -2654,6 +2665,8 @@ symbols:
         meaning: the set of the common zeros of an ideal J of polynomials or of polynomial functions on a variety, as V(J)
       - scope: N9/07-separation-eigenfunctions
         meaning: the energy space of the open set U, as V(U)
+      - scope: N13/06-multipliers
+        meaning: the variation of m over the line
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -2685,6 +2698,8 @@ symbols:
         meaning: the energy of the Allen-Cahn equation, as E(u)
       - scope: N11/12-elliptic-systems
         meaning: the scaled energy r^(2-n) times the integral of |grad u|^2 over the ball B_r(x), as E(x, r)
+      - scope: N12
+        meaning: the spectral projection E(Omega) of a Borel set Omega
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3711,6 +3726,9 @@ symbols:
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
     volume: A2
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the tensor product of two modules over a ring, or of two sheaves of modules over the structure sheaf'
   - latex: '\operatorname{vec} .'
     meaning: the column obtained from a matrix by stacking its columns, the first on top
     concept: kronecker-product
@@ -3836,6 +3854,9 @@ symbols:
     meaning: the signature of a real quadratic form, the numbers of positive and of negative squares
     concept: signature
     volume: A2
+    local:
+      - scope: N12/02-self-adjointness
+        meaning: the deficiency indices of a symmetric operator, the dimensions of ker(A* - i) and ker(A* + i)
   - latex: 'J_m'
     meaning: the matrix of the standard alternating form on F^{2m}, with the blocks I_m and -I_m
     concept: symplectic-basis
@@ -4478,6 +4499,8 @@ symbols:
         meaning: the creation operator x - (1/(2 pi)) d/dx of the harmonic oscillator
       - scope: G7/08-divisors-riemann-roch
         meaning: a smooth projective curve
+      - scope: N12/02-self-adjointness
+        meaning: a conjugation, a conjugate linear isometry with C^2 = 1
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -4784,6 +4807,8 @@ symbols:
         meaning: the graded module M with the degrees moved by a, as M(-a)
       - scope: T3
         meaning: the sum of the Möbius function mu(n) over n at most x
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the graded module M with the degrees moved by e, as M(e)'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -4858,6 +4883,8 @@ symbols:
         meaning: 'the weights of Lagrange''s formula on the reference, one over the product of the differences'
       - scope: N11/08-eigenvalue-problems
         meaning: the Neumann eigenvalue number k, in increasing order with repetition, as \mu_k
+      - scope: N12
+        meaning: the spectral measure of the vector x, as mu_x
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5161,6 +5188,9 @@ symbols:
     meaning: the annihilator of an element or a module, the scalars r with r m = 0
     concept: torsion-element
     volume: A4
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the annihilator of a sheaf of modules, a sheaf of ideals'
   - latex: '._{\mathrm{tors}}'
     meaning: the torsion submodule of a module M over a domain, the set of its torsion elements
     concept: torsion-element
@@ -7043,6 +7073,8 @@ symbols:
         meaning: the ideal of the x with xa in P, for an ideal P and a ring element a
       - scope: A7/04-primary-decomposition
         meaning: 'the ideal quotient (I : x), the a with ax in I'
+      - scope: G13/07-proj
+        meaning: 'the ideal of the F with x_i^N F in I for some N, as (I : x_i^\infty)'
   # F7 Type Theory, Chapter 10
   - latex: '\triangle'
     meaning: 'the third sort of the system λU⁻ of Hurkens, with the axiom □ : △'
@@ -7415,10 +7447,16 @@ symbols:
     meaning: the direct image of subsets under a map f
     concept: set-image
     volume: F6
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the direct image of a sheaf of modules under a morphism f'
   - latex: 'f^\ast'
     meaning: the inverse image of subsets under a map f
     concept: preimage
     volume: F6
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the pullback of a sheaf of modules under a morphism f'
   # F6 Category Theory, Chapter 7
   - latex: '(X \downarrow G)'
     meaning: the comma category of the morphisms from X to the values of a functor G
@@ -7838,6 +7876,9 @@ symbols:
     meaning: the orientation double cover of a manifold M
     concept: orientation-double-cover
     volume: G4
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the sheaf associated with a module M on the spectrum of a ring, or with a graded module M on projective space'
   - latex: 'dV_g'
     meaning: the Riemannian volume form of an oriented Riemannian manifold
     concept: riemannian-volume-form
@@ -8826,6 +8867,9 @@ symbols:
     meaning: the quadratic twist dy^2 = x^3 + ax + b of an elliptic curve E by d, as E^{(d)}
     concept: quadratic-twist
     volume: T4
+    local:
+      - scope: G13/07-proj
+        meaning: 'the graded ring with the part of degree nd of S in degree n, as S_\bullet^{(d)}'
   # T4 Elliptic Curves, Chapter 12
   - latex: 'N'
     meaning: the conductor of an elliptic curve over Q
@@ -8972,6 +9016,8 @@ symbols:
         meaning: the averaged potential of the shaken pendulum
       - scope: P4/13-donsker
         meaning: 'the upper random level of a Skorokhod embedding'
+      - scope: N12/02-self-adjointness
+        meaning: the Cayley transform (A - i)(A + i)^(-1) of a symmetric operator A
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -9002,6 +9048,8 @@ symbols:
         meaning: the momentum of the slow angle at a resonance
       - scope: G8/05-jacobi-fields
         meaning: a Jacobi field along a geodesic
+      - scope: N12/02-self-adjointness
+        meaning: the unitary map (x, y) to (-y, x) on the direct sum of two copies of a Hilbert space
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -9099,6 +9147,9 @@ symbols:
     meaning: the space of test functions on an open set Omega
     concept: test-function-space
     volume: N7
+    local:
+      - scope: N13/07-bmo
+        meaning: the family of the dyadic cubes of a cube Q, as D(Q), with Q, its children, their children and so on
   - latex: "\\mathcal{D}'(\\Omega)"
     meaning: the space of the distributions on an open set Omega
     concept: schwartz-distribution
@@ -9607,6 +9658,8 @@ symbols:
         meaning: the exponent of the Diophantine condition
       - scope: A10
         meaning: 'a truncation of a complex, as tau^{<= n} C or tau^{>= n} C, that keeps the cohomology on one side of a degree'
+      - scope: N12/02-self-adjointness
+        meaning: the differential expression -u'' + q u of a Sturm-Liouville operator
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -10188,6 +10241,8 @@ symbols:
     local:
       - scope: N9/07-separation-eigenfunctions
         meaning: the harmonic homogeneous polynomials of degree l on R^3, as \mathcal{H}_l
+      - scope: N12
+        meaning: the cyclic subspace of x, as H_x, and the pure point, absolutely continuous and singular continuous subspaces, as H_pp, H_ac, H_sc
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
@@ -10399,6 +10454,9 @@ symbols:
     meaning: the support of a module M, the primes p with M_p nonzero
     concept: module-support
     volume: A7
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the support of a sheaf of modules, the points with a nonzero stalk'
   # C8 Classical Mechanics, Chapter 1
   - latex: '\mathbf{M}'
     meaning: the angular momentum m x x x' of a point about the origin
@@ -11119,6 +11177,9 @@ symbols:
     meaning: the space T(D) of the Laurent tail divisors for a divisor D on a compact Riemann surface
     concept: laurent-tail-divisor
     volume: G6
+    local:
+      - scope: N13/07-bmo
+        meaning: the tent over an open set O, the points (y, t) of the half-space whose ball of radius t around y lies in O
   - latex: 'h^{.}(.)'
     meaning: the dimension h^1(D) of the first cohomology H^1(D) of a divisor D
     concept: first-cohomology-divisor
@@ -11229,10 +11290,16 @@ symbols:
     meaning: the number of positive eigenvalues of the matrix of a principal symbol of order 2, with multiplicity
     concept: principal-symbol
     volume: N9
+    local:
+      - scope: N12/02-self-adjointness
+        meaning: the deficiency index dim ker(A* - i) of a symmetric operator A
   - latex: 'n_-'
     meaning: the number of negative eigenvalues of the matrix of a principal symbol of order 2, with multiplicity
     concept: principal-symbol
     volume: N9
+    local:
+      - scope: N12/02-self-adjointness
+        meaning: the deficiency index dim ker(A* + i) of a symmetric operator A
   - latex: 'n_0'
     meaning: the multiplicity of the eigenvalue 0 of the matrix of a principal symbol of order 2
     concept: principal-symbol
@@ -12065,6 +12132,9 @@ symbols:
     meaning: the line bundle O(d) on projective space whose sections are the forms of degree d, and the line bundle O(D) of a divisor D on a curve
     concept: algebraic-line-bundle
     volume: G7
+    local:
+      - scope: G13/08-quasi-coherent-sheaves
+        meaning: 'the twisting sheaf on projective space over any ring'
   - latex: '\operatorname{Pic}(.)'
     meaning: the Picard group of a variety, the classes of its line bundles
     concept: picard-group-variety
@@ -12411,6 +12481,65 @@ symbols:
   - latex: 'X_R'
     meaning: the base change of a scheme X over S to the spectrum of a valuation ring R
     volume: G13
+  # G13 Schemes, Chapter 8
+  - latex: '\mathcal{H}om(., .)'
+    meaning: the sheaf of homomorphisms of two sheaves of modules
+    concept: sheaf-hom
+    volume: G13
+  - latex: '\mathcal{I}_Z'
+    meaning: the sheaf of ideals of a closed subscheme Z
+    concept: sheaf-of-ideals
+    volume: G13
+  - latex: '\operatorname{Spec}_X \mathcal{A}'
+    meaning: the relative spectrum of a quasi-coherent sheaf of algebras on X
+    concept: relative-spectrum
+    volume: G13
+  - latex: '\operatorname{rk}_x \mathcal{F}'
+    meaning: the rank of a sheaf of modules at x, the dimension of its fibre over the residue field
+    concept: fibre-of-sheaf
+    volume: G13
+  - latex: 'M_{(x_i)}'
+    meaning: the part of degree 0 of the localization of a graded module at x_i
+    volume: G13
+  - latex: '\Gamma_\ast(\mathcal{F})'
+    meaning: the direct sum of the global sections of all twists of a sheaf on projective space
+    volume: G13
+  # G13 Schemes, Chapter 7
+  - latex: 'S_\bullet'
+    meaning: a graded ring with the parts S_n in the degrees n >= 0
+    volume: G13
+  - latex: 'S_{(f)}'
+    meaning: the part of degree 0 of the localization of a graded ring at a homogeneous element f
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: 'D_+(f)'
+    meaning: the set of the points of Proj whose homogeneous prime does not contain f
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: 'V_+(I)'
+    meaning: the closed subset, or the closed subscheme, of Proj of a homogeneous ideal I
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: '\operatorname{Proj} S_\bullet'
+    meaning: the scheme of the homogeneous primes of a graded ring S that do not contain the irrelevant ideal
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: '\mathbb{P}_A(a_0, \dots, a_n)'
+    meaning: the weighted projective space over a ring A, Proj of a polynomial ring with the degrees a_0, ..., a_n
+    concept: weighted-projective-space
+    volume: G13
+  - latex: 'I^{\mathrm{sat}}'
+    meaning: the saturation of a homogeneous ideal I
+    concept: saturation-of-ideal
+    volume: G13
+  - latex: '\operatorname{Bl}_Z X'
+    meaning: the blow-up of a scheme X in a closed subscheme Z
+    concept: blow-up-of-subscheme
+    volume: G13
+  - latex: 'A[I/f]'
+    meaning: the subring of A_f that A and the fractions a/f with a in I generate
+    concept: blow-up-of-subscheme
+    volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
     meaning: the Lorentz space
@@ -12707,6 +12836,9 @@ symbols:
     meaning: the mean of f over the cube Q
     concept: stopping-cubes
     volume: N11
+    local:
+      - scope: N13/07-bmo
+        meaning: the mean of f over the cube Q, as f_Q
   # N11 Elliptic Equations, Chapter 8
   - latex: '\langle ., . \rangle_\rho'
     meaning: the integral of the product of two functions with the density rho
@@ -12775,3 +12907,70 @@ symbols:
     meaning: the number of the primitive characters modulo q
     concept: primitive-dirichlet-character
     volume: T3
+  # N13 Harmonic Analysis, Chapter 6
+  - latex: '\mathcal{M}_p'
+    meaning: the space of the multipliers on L^p, with their norm
+    concept: lp-multiplier
+    volume: N13
+  - latex: 'J_s'
+    meaning: the operator with the symbol (1 + abs(xi)^2)^{s/2}
+    concept: bessel-potential-space
+    volume: N13
+  - latex: 'H^{s,p}'
+    meaning: the Bessel potential space of the u with J_s u in L^p
+    concept: bessel-potential-space
+    volume: N13
+  - latex: 'W^{k,p}'
+    meaning: the functions with derivatives up to the order k in L^p
+    concept: bessel-potential-space
+    volume: N13
+  - latex: '\tilde T_m'
+    meaning: the operator on the torus with the multipliers m(k)
+    concept: transference-multipliers
+    volume: N13
+  # N13 Harmonic Analysis, Chapter 7
+  - latex: '\mathrm{BMO}'
+    meaning: the space of the functions of bounded mean oscillation
+    concept: bmo-space
+    volume: N13
+  - latex: '\mathrm{VMO}'
+    meaning: the closure of the test functions in BMO
+    concept: vmo-space
+    volume: N13
+  - latex: 'f^\#'
+    meaning: the sharp maximal function of f
+    concept: sharp-maximal-function
+    volume: N13
+  - latex: '\Pi_b f'
+    meaning: the paraproduct of b with f
+    concept: paraproduct
+    volume: N13
+  - latex: 'Q^*'
+    meaning: the cube with the center of the cube Q and 2 sqrt(n) times its side
+    concept: bmo-space
+    volume: N13
+  - latex: 'NF'
+    meaning: the nontangential maximal function of a function F on the half-space
+    concept: carleson-measure
+    volume: N13
+  # N12 Spectral Theory, Chapter 3
+  - latex: '\int . \, dE'
+    meaning: the integral of a bounded Borel function against a projection-valued measure E
+    concept: projection-valued-measure
+    volume: N12
+  - latex: 'J_N'
+    meaning: the N x N Jacobi matrix of N steps of the Lanczos process
+    volume: N12
+  # N12 Spectral Theory, Chapter 4
+  - latex: 'D_f'
+    meaning: the domain of the integral of a Borel function f against a projection-valued measure
+    volume: N12
+  - latex: 'A_D^{+}'
+    meaning: the Dirichlet operator -d^2/dx^2 on the half-line, with u(0) = 0
+    volume: N12
+  - latex: '\Delta_{\mathrm{per}}'
+    meaning: the periodic Laplacian d^2/dx^2 on [0, 1]
+    volume: N12
+  - latex: 'A_L'
+    meaning: the operator -d^2/dx^2 on a periodic box of length L
+    volume: N12

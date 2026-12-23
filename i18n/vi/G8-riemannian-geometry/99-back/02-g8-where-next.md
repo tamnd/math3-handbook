@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G8-riemannian-geometry/99-back/02-g8-where-next.md
-source_hash: "a285fe66"
+source_hash: "407ff50f"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Mục 10.8 dán một khối mười hai mặt và được một đa tạp hype
 
 ## G12 Nhóm Lie
 
-Các nhóm có một mêtric song bất biến và các cặp đối xứng của Chương 11 đòi hỏi một danh sách mọi nhóm Lie compact. G12 đưa ra danh sách đó bằng các hệ nghiệm, cùng với công thức đặc trưng của Weyl cho các biểu diễn của chúng. Hạng trong Mục 11.8 trở thành số chiều của một hình xuyến tối đại. G12 cần G4 và A9 Đại số Lie.
+Các nhóm có một mêtric song bất biến và các cặp đối xứng của Chương 11 đòi hỏi một danh sách mọi nhóm Lie compact. G12 đưa ra danh sách đó bằng các hệ nghiệm, cùng với công thức đặc trưng của Weyl cho các biểu diễn của chúng. Hạng trong Mục 11.8 trở thành số chiều của một hình xuyến tối đại. G12 cần G4, G5, A9 Đại số Lie và N7 Giải tích hàm.
 
 ## G15 Hình học phức
 

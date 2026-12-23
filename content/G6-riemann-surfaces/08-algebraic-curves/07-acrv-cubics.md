@@ -4,7 +4,7 @@ title: Smooth cubics
 
 In genus $1$ a compact surface is a torus, a plane cubic and an abelian group.
 
-::: proposition prop:acrv-cubic (Genus 1 and smooth cubics)
+::: proposition prop:acrv-cubic (Genus 1 and smooth cubics) {lean="none: the proof uses the theorem that a surface of genus 1 is a torus and the cubic model from the Riemann-Roch theorem, which Mathlib does not have"}
 A compact Riemann surface has genus $1$ if and only if it is biholomorphic to a smooth projective plane curve of degree $3$. In that case it is biholomorphic to a torus $\mathbb{C}/\Lambda$.
 :::
 
@@ -18,7 +18,7 @@ So a smooth plane cubic $C$ has no parametrization by rational functions. A holo
 
 Let $C$ be a smooth plane cubic. By @prop:acrv-plane-genus the divisor of a line on $C$ has degree $3$. We say that a line meets $C$ in $P, Q, R$ if its divisor is $P + Q + R$. Two of the points are equal if the line is a tangent. A *flex* is a point $O$ such that $3O$ is the divisor of a line.
 
-::: proposition prop:acrv-group-law (Three points on a line)
+::: proposition prop:acrv-group-law (Three points on a line) {lean="none: the proof uses the theorem of Abel and the theorem that a surface of genus 1 is a torus, which Mathlib does not have"}
 Let $C$ be a smooth plane cubic, let $O \in C$, and let $A \colon C \to \mathbb{C}/\Lambda$ be the biholomorphic map of @thm:ajac-genus-one with the base point $O$. There is an $s \in \mathbb{C}/\Lambda$ such that for all $P, Q, R \in C$
 $$ P + Q + R \text{ is the divisor of a line} \iff A(P) + A(Q) + A(R) = s . $$ {#eq:acrv-group-law}
 We have $s = 0$ if and only if $O$ is a flex. The cubic $C$ has exactly $9$ flexes.
