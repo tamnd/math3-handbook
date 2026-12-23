@@ -120,6 +120,5 @@ example {n : ℕ} (x : Fin n → ℝ) (β M : ℝ) (hβ : 0 < β)
 
 ## Talk about it
 
-- **Teach a classmate.** Explain with two sets of three points why a set that is more spread out has a larger mean of the maximum.
-- **Discuss.** A sensor measures $m$ random linear functions of a signal in $\mathbb{R}^n$. What does @thm:gcp-escape say about the signals that the sensor cannot see, and which signals should be in $T$?
+- **Discuss.** A sensor measures $m$ random linear functions of a signal in $\mathbb{R}^n$. What does @thm:gcp-escape say about the signals that the sensor cannot see?
 - **Project.** Draw random points in a square, and compare for each $\varepsilon$ the bound of @eq:gcp-separated with the width from @alg:gcp-width. Which $\varepsilon$ gives the best bound? Repeat this in $\mathbb{R}^{10}$.

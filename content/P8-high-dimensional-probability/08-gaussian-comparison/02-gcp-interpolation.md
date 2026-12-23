@@ -2,9 +2,9 @@
 title: A path between two Gaussian vectors
 ---
 
-We want to compare $\mathbb{E} f(X)$ and $\mathbb{E} f(Y)$ for two centred Gaussian vectors in $\mathbb{R}^n$. The idea of this chapter is to join them by a path of Gaussian vectors and to compute the derivative of the mean along the path. The functions and their derivatives must not grow too fast. We say that $f : \mathbb{R}^n \to \mathbb{R}$ has **moderate growth** if $\lvert f(x) \rvert \le a e^{b \lvert x \rvert}$ for all $x$, with constants $a$ and $b$. Then $f(X)$ is integrable for every Gaussian vector $X$, since $e^{b \lvert X \rvert} \le \prod_i (e^{b X_i} + e^{-b X_i})$ has a finite mean.
+We want to compare $\mathbb{E} f(X)$ and $\mathbb{E} f(Y)$ for two centred Gaussian vectors in $\mathbb{R}^n$. We join them by a path of Gaussian vectors and compute the derivative of the mean along it. The functions and their derivatives must not grow too fast. We say that $f : \mathbb{R}^n \to \mathbb{R}$ has *moderate growth* if $\lvert f(x) \rvert \le a e^{b \lvert x \rvert}$ for all $x$, with constants $a$ and $b$. Then $f(X)$ is integrable for every Gaussian vector $X$, since $e^{b \lvert X \rvert} \le \prod_i (e^{b X_i} + e^{-b X_i})$ has a finite mean.
 
-The first tool replaces a factor $X_i$ by derivatives. It is called **Gaussian integration by parts**.
+The first tool, **Gaussian integration by parts**, replaces a factor $X_i$ by derivatives.
 
 ::: lemma lem:gcp-parts (Gaussian integration by parts) {lean="none: Mathlib has integration by parts on the line, but not this formula for a Gaussian vector"}
 Let $X$ be a centred Gaussian vector in $\mathbb{R}^n$ with the covariance matrix $\Sigma$. Let $f : \mathbb{R}^n \to \mathbb{R}$ be continuously differentiable, and let $f$ and its first partial derivatives have moderate growth. Then for each $i$
@@ -38,11 +38,7 @@ $$ \mathbb{E} X_i \, \partial_i f(Z_u) = \sqrt u \sum_j \Sigma^X_{ij} \, \mathbb
 Insert this in the mean of @eq:gcp-chain. The roots cancel, and @eq:gcp-interpolation follows.
 :::
 
-The formula turns a comparison into a question about signs. If for each pair $(i, j)$ the numbers $\Sigma^X_{ij} - \Sigma^Y_{ij}$ and $\partial_i \partial_j f$ have the same sign, then $\phi$ increases and $\mathbb{E} f(Y) \le \mathbb{E} f(X)$ (@thm:mean-value-theorem). The next three sections choose $f$.
-
-::: example ex:gcp-square (A quadratic function)
-For $f(x) = x_i x_j$ with $i \ne j$ the only second derivatives that are not zero are $\partial_i \partial_j f = \partial_j \partial_i f = 1$. The formula gives $\phi'(u) = \Sigma^X_{ij} - \Sigma^Y_{ij}$. This agrees with the direct computation $\mathbb{E} f(Z_u) = u \Sigma^X_{ij} + (1 - u) \Sigma^Y_{ij}$.
-:::
+The formula turns a comparison into a question about signs. If for each pair $(i, j)$ the numbers $\Sigma^X_{ij} - \Sigma^Y_{ij}$ and $\partial_i \partial_j f$ have the same sign, then $\phi$ increases and $\mathbb{E} f(Y) \le \mathbb{E} f(X)$ (@thm:mean-value). The next three sections choose $f$.
 
 ::: check chk:gcp-interpolation
 1. Compute $\mathbb{E} g^4$ for $g \sim N(0, 1)$ with @eq:gcp-parts.

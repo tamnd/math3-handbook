@@ -38,11 +38,11 @@ Let $E$ and $F$ grow as before. For each matrix $G$ the function $(x, y) \mapsto
 For the tails we use $\lvert s_i(G) - s_i(G') \rvert \le \lVert G - G' \rVert \le \lVert G - G' \rVert_F$ (@lem:weyl-singular). So $s_1$ and $s_n$ are $1$-Lipschitz functions of the $mn$ entries, and @thm:lsi-herbst bounds $\mathbb{P}(s_1 \ge \mathbb{E} s_1 + t)$ and $\mathbb{P}(s_n \le \mathbb{E} s_n - t)$ by $e^{-t^2/2}$.
 :::
 
+@fig:gcp-matrices shows the singular values near the two bounds. For $m = 1{,}000$ and $n = 100$ the interval from $21.6$ to $41.6$ widened by $3$ on each side holds all singular values with a probability of at least $1 - 2 e^{-9/2} \ge 0.97$.
+
 ::: figure fig:gcp-matrices {fig=p8-gcp-matrices width=0.85}
 The extreme singular values of one Gaussian $m \times 100$ matrix for each of $13$ values of $m$ from $100$ to $1{,}300$. The solid curves are $\sqrt m + \sqrt{100}$ and $\sqrt m - \sqrt{100}$, the dashed curve is $\sqrt m$.
 :::
-
-@fig:gcp-matrices shows the singular values near the two bounds. For $m = 1{,}000$ and $n = 100$ the interval from $21.6$ to $41.6$ widened by $3$ on each side holds all singular values with a probability of at least $1 - 2 e^{-9/2} \ge 0.97$.
 
 ## Chevet's inequality {#sec:gcp-chevet}
 
@@ -53,15 +53,13 @@ Let $T \subseteq \mathbb{R}^n$ and $S \subseteq \mathbb{R}^m$ be bounded and non
 $$ \mathbb{E} \sup_{x \in T, \, y \in S} \langle Gx, y \rangle \le r(S) \, \mathbb{E} \sup_{x \in T} \langle g, x \rangle + r(T) \, \mathbb{E} \sup_{y \in S} \langle h, y \rangle . $$ {#eq:gcp-chevet}
 :::
 
-This is **Chevet's inequality**. For unit spheres it is the bound for $\mathbb{E} s_1(G)$. For the unit balls of two norms it bounds the mean norm of a random linear map.
+This is **Chevet's inequality**. For the unit balls of two norms it bounds the mean norm of a random linear map.
 
 ::: proof
 For finite sets $E \subseteq T$ and $F \subseteq S$ let $M = \max_{E \times F} \langle Gx, y \rangle$ and let $(x^*, y^*)$ be the first pair of a fixed list of $E \times F$ that reaches it. This pair is a function of $G$ and so independent of $\gamma$. Hence $\mathbb{E} \lvert x^* \rvert \lvert y^* \rvert \gamma = 0$ and
 $$ \mathbb{E} M = \mathbb{E} \big( \langle G x^*, y^* \rangle + \lvert x^* \rvert \lvert y^* \rvert \gamma \big) \le \mathbb{E} \max_{E \times F} A_{xy} \le \mathbb{E} \max_{E \times F} B_{xy} $$
 by @lem:gcp-product and @thm:gcp-slepian. Next, $B_{xy} \le \lvert y \rvert \sup_T \langle g, x \rangle + \lvert x \rvert \sup_S \langle h, y \rangle$. If $0 \in T$ and $0 \in S$, then both suprema are at least $0$, and this is at most $r(S) \sup_T \langle g, x \rangle + r(T) \sup_S \langle h, y \rangle$. If the sets lie on spheres, then $\lvert x \rvert = r(T)$ and $\lvert y \rvert = r(S)$, and the same bound holds. Take the means and then the supremum over $E$ and $F$ (@eq:gcp-sup-finite).
 :::
-
-For a set without the point $0$ we can add this point. The suprema on the right are then replaced by their positive parts.
 
 ::: check chk:gcp-matrices
 1. Which sets $T$ and $S$ in @thm:gcp-chevet give the mean of the largest entry of $G$, and which bound follows?

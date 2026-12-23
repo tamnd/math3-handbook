@@ -189,3 +189,50 @@ func TestSudakovFernique(t *testing.T) {
 		}
 	}
 }
+
+// The other numbers that the text prints, from the mean length of a standard
+// Gaussian vector and from the formulas beside them.
+func TestPrintedNumbers(t *testing.T) {
+	mean := func(k float64) float64 {
+		a, _ := math.Lgamma((k + 1) / 2)
+		b, _ := math.Lgamma(k / 2)
+		return math.Sqrt2 * math.Exp(a-b)
+	}
+	near(t, "gap 1", 1-mean(1), 0.202, 5e-4)
+	near(t, "gap 2", math.Sqrt2-mean(2), 0.161, 5e-4)
+	near(t, "gap 3", math.Sqrt(3)-mean(3), 0.136, 5e-4)
+
+	width := (1-1/math.Sqrt2)/math.Sqrt(2*math.Pi) + mean(99)/math.Sqrt2
+	near(t, "cap", width, 7.13, 5e-3)
+	near(t, "codimension 98", mean(98), 9.87, 5e-3)
+	d := mean(98) - width
+	near(t, "difference", d, 2.74, 5e-3)
+	if p := math.Exp(-d * d / 2); p > 0.024 {
+		t.Errorf("the cap is met with the bound %v", p)
+	}
+
+	need := math.Sqrt(2 * math.Log(100))
+	near(t, "need", need, 3.035, 5e-4)
+	near(t, "codimension 65", mean(65), 8.031, 5e-4)
+	near(t, "codimension 66", mean(66), 8.093, 5e-4)
+	if mean(65)-5 >= need || mean(66)-5 < need {
+		t.Error("the least codimension is not 66")
+	}
+	near(t, "samples", math.Ceil(2*math.Log(200)*1e4), 105967, 0)
+
+	base := 4 * math.Sqrt(math.E*math.Log(1e6)/1000)
+	near(t, "base", base, 0.775, 5e-4)
+	if 1000*math.Log10(base) >= -110 {
+		t.Error("the power is too large")
+	}
+	near(t, "singular values", math.Sqrt(1000), 31.6, 5e-2)
+	if 1-2*math.Exp(-4.5) < 0.97 {
+		t.Error("the probability is too small")
+	}
+	for i, r := range []float64{-1. / 9, 0, 0.25, 0.5, 0.75, 1} {
+		want := []float64{1.622, 1.539, 1.333, 1.088, 0.769, 0}[i]
+		near(t, "correlation", math.Sqrt(1-r)*MeanMax(10), want, 6e-4)
+	}
+	near(t, "Brownian motion", math.Sqrt(2/math.Pi), 0.798, 5e-4)
+	near(t, "straight paths", 1/math.Sqrt(2*math.Pi), 0.399, 5e-4)
+}

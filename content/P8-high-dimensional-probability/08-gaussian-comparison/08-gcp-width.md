@@ -44,7 +44,7 @@ The proof is @exr:gcp-width-rules. Rule 5 is the inequality of Sudakov and Ferni
 5. By rule 2 we may take the centre of the ball as $0$. Then $\langle g, t \rangle \sim N(0, \lvert t \rvert^2)$ with $\lvert t \rvert \le r$, and @prop:sgv-maximum applies.
 :::
 
-The cube and the ball $\sqrt n B$ around it have widths of the same order $n$. The ball of $\ell^1$ and the largest ball $\frac1{\sqrt n} B$ in it have the widths of the order $\sqrt{\log n}$ and $1$. So for the width the ball of $\ell^1$ is small, although its diameter is $2$.
+For the width the ball of $\ell^1$ is small. Its width has the order $\sqrt{\log n}$, although its diameter is $2$.
 
 ## Random subspaces that miss a set {#sec:gcp-escape}
 
@@ -76,7 +76,7 @@ If $T$ is not closed, use the theorem for its closure, which has the same width.
 ::: example ex:gcp-cap (A plane that misses a cap in $\mathbb{R}^{100}$)
 Let $T$ be the cap of all $x \in S^{99}$ with the angle at most $45^\circ$ to $e_1$. A point of $T$ is $x = x_1 e_1 + x'$ with $x_1 \in [\frac{1}{\sqrt2}, 1]$ and $\lvert x' \rvert \le \frac1{\sqrt2}$. So with $g = g_1 e_1 + g'$
 $$ w(T) \le \mathbb{E} \max\big( g_1, \tfrac{1}{\sqrt2} g_1 \big) + \tfrac1{\sqrt2} \, \mathbb{E} \lvert g' \rvert = \Big( 1 - \frac1{\sqrt2} \Big) \frac1{\sqrt{2\pi}} + \frac{a_{99}}{\sqrt2} = 7.13 . $$
-A random plane is the kernel of a $98 \times 100$ matrix, and $a_{98} = 9.87$. So it meets the cap with a probability of at most $e^{-2.74^2/2} \le 0.024$. The true probability is $2^{-49}$, because the squared length of the projection of $e_1$ to the plane is larger than $\frac12$ with this probability. The theorem uses only the width, and it holds for sets where no direct computation is possible.
+A random plane is the kernel of a $98 \times 100$ matrix, and $a_{98} = 9.87$. So it meets the cap with a probability of at most $e^{-2.74^2/2} \le 0.024$. The true probability is $2^{-49}$, because the squared length of the projection of $e_1$ to the plane is larger than $\frac12$ with this probability.
 :::
 
 ::: check chk:gcp-width

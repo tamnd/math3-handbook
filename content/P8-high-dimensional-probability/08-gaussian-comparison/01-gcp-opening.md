@@ -19,12 +19,11 @@ The triangle inequality of $L^2$ gives the triangle inequality of $d$. Two diffe
 
 The mean of the maximum depends only on $d$. For a fixed $t_0 \in T$ we have $\mathbb{E} \max_t X_t = \mathbb{E} \max_t (X_t - X_{t_0})$ since $\mathbb{E} X_{t_0} = 0$. The covariances of the differences are functions of $d$:
 $$ \mathbb{E} (X_s - X_{t_0})(X_t - X_{t_0}) = \tfrac12 \big( d(s, t_0)^2 + d(t, t_0)^2 - d(s, t)^2 \big) . $$ {#eq:gcp-polar}
-@fig:gcp-opening on the first page of the chapter shows the points and the variables for $N = 3$.
 
 ::: example ex:gcp-four-points (The same distances in another order)
 The square with the corners $(\pm\frac12, \pm\frac12)$ has four distances $1$ and two distances $\sqrt2$. Here $\max_t \langle g, t \rangle = \frac12 ( \lvert g_1 \rvert + \lvert g_2 \rvert )$, and its mean is $\sqrt{2/\pi} = 0.798$.
 
-The four points $0$, $e_1$, $\frac12 e_1 + \frac{\sqrt3}2 e_2$ and $e_3$ of $\mathbb{R}^3$ also have four distances $1$ and two distances $\sqrt2$. But a numerical integration gives $0.829$ for the mean of their maximum. So the list of the distances is not enough. We have to know which pair has which distance.
+The four points $0$, $e_1$, $\frac12 e_1 + \frac{\sqrt3}2 e_2$ and $e_3$ of $\mathbb{R}^3$ also have four distances $1$ and two distances $\sqrt2$. But a numerical integration gives $0.829$ for the mean of their maximum. So the list of the distances is not enough, and we have to know which pair has which distance.
 :::
 
 ## Suprema of infinite families {#sec:gcp-suprema}
@@ -47,7 +46,7 @@ Let $(X_t)_{t \in T}$ be a centred Gaussian process such that $T$ has a countabl
 
 From now on $\sup_{t \in T} X_t$ is the variable of part 1. For $T \subseteq \mathbb{R}^n$ and $X_t = \langle g, t \rangle$ it is the usual supremum, since $t \mapsto \langle g, t \rangle$ is continuous. For this process $d$ is the Euclidean distance by @eq:gcp-isometry.
 
-We can now state the question of this chapter. Two processes on the same set have the canonical metrics $d_X$ and $d_Y$, and $d_X \le d_Y$ for all pairs. Is the supremum of $X$ smaller than the supremum of $Y$?
+Now let two processes $X$ and $Y$ on the same set have the canonical metrics $d_X \le d_Y$. Is the supremum of $X$ smaller than the supremum of $Y$?
 
 ::: check chk:gcp-opening
 1. What is $\mathbb{E} \max(X_1, X_2)$ for a centred Gaussian vector with $\lVert X_1 - X_2 \rVert_{L^2} = a$?

@@ -39,7 +39,7 @@ From $X$ to $Y$ the entries of a row move apart and nothing changes between rows
 :::
 
 ::: pitfall pit:gcp-rows (The direction of the hypotheses)
-The direction in hypothesis 3 is opposite to the one in hypothesis 2. If all distances of $X$ are at most those of $Y$, then nothing follows for the minimum of the maxima. In @ex:gcp-table the distances of $X$ are at most those of $Y$, and the distances of $W$ are too. But the number for $X$ is smaller than the one for $Y$, and the number for $W$ is larger.
+The direction in hypothesis 3 is opposite to the one in hypothesis 2. If all distances of $X$ are at most those of $Y$, then nothing follows for the minimum of the maxima. In @ex:gcp-table all distances of $X$ and of $W$ are at most those of $Y$. But the number for $X$ is smaller than the one for $Y$, and the number for $W$ is larger.
 :::
 
 ::: check chk:gcp-gordon

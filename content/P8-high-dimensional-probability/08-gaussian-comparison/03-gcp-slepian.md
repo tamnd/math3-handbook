@@ -2,7 +2,7 @@
 title: Slepian's inequality
 ---
 
-The strongest comparison of two random maxima is a comparison of their laws. For random variables $U$ and $V$, with $\infty$ allowed as a value, we say that $U$ is **below** $V$ **in law** if
+The strongest comparison of two random maxima is a comparison of their laws. For random variables $U$ and $V$, with $\infty$ allowed as a value, we say that $U$ is *below $V$ in law* if
 $$ \mathbb{P}(U > \tau) \le \mathbb{P}(V > \tau) \qquad \text{for all } \tau \in \mathbb{R} . $$ {#eq:gcp-below}
 If both means exist, then $\mathbb{E} U \le \mathbb{E} V$. Indeed $\mathbb{E} U^+ = \int_0^\infty \mathbb{P}(U > \tau) \, d\tau$ (@prop:fub-layer-cake), and $\mathbb{E} U^- = \int_0^\infty \mathbb{P}(U < -\tau) \, d\tau$ is at least $\mathbb{E} V^-$.
 

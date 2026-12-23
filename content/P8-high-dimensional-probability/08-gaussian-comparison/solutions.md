@@ -16,7 +16,7 @@ title: Solutions
 
 ::: answer chk:gcp-slepian
 1. The hypotheses of @thm:gcp-slepian hold, so the probability is at least $\mathbb{P}(Y_i \le \tau \text{ for all } i) = \Phi(\tau)^n$.
-2. We can exchange $X$ and $Y$, so @eq:gcp-slepian holds with equality for all $\tau_i$. The laws agree. This is no news, since equal variances and equal distances give equal covariance matrices.
+2. We can exchange $X$ and $Y$, so @eq:gcp-slepian holds with equality for all $\tau_i$. The laws agree, as they must, since the covariance matrices are equal.
 :::
 
 ::: answer chk:gcp-sudakov-fernique
@@ -46,13 +46,13 @@ title: Solutions
 
 ::: answer chk:gcp-computing
 1. $K \ge 2 \log(200) \cdot 10^4$, so $K = 105{,}967$ samples.
-2. The mean is still $w(T)$, since $\mathbb{E} \langle g, c \rangle = 0$. But the error bar then needs $\max_i \lvert t_i \rvert$ in place of $r$. For points far from $0$ the common term $\langle g, c \rangle$ gives an error of the order $\lvert c \rvert / \sqrt K$.
+2. The mean is still $w(T)$, since $\mathbb{E} \langle g, y \rangle = 0$. But the error bar then needs $\max_i \lvert t_i \rvert$ in place of $r$. For points far from $0$ the common term $\langle g, y \rangle$ gives an error of the order $\lvert y \rvert / \sqrt K$.
 :::
 
 ## Exercises
 
 ::: solution exr:gcp-segment
-A linear function on a segment has its maximum at an end point. So both sets have the width $\mathbb{E} \max(\langle g, x \rangle, \langle g, y \rangle) = \lvert x - y \rvert/\sqrt{2\pi}$, by the first answer above. Nothing changes.
+A linear function on a segment has its maximum at an end point. So both sets have the width $\mathbb{E} \max(\langle g, x \rangle, \langle g, y \rangle) = \lvert x - y \rvert/\sqrt{2\pi}$, by the first answer above.
 :::
 
 ::: solution exr:gcp-opposite
@@ -69,8 +69,7 @@ For $a \ge b$ the right side is $\frac12(a + b) + \frac12(a - b) = a$, and it is
 :::
 
 ::: solution exr:gcp-parts
-1. The products of $f$ and $f'$ with $\varphi$ and with $x \varphi$ are integrable, and $f(x) \varphi(x) \to 0$ for $x \to \pm\infty$, since $f$ and $f'$ have moderate growth. So
-$$ \int x f(x) \varphi(x) \, dx = - \int f(x) \varphi'(x) \, dx = \int f'(x) \varphi(x) \, dx . $$
+1. The products of $f$ and $f'$ with $\varphi$ and with $x \varphi$ are integrable, and $f(x) \varphi(x) \to 0$ for $x \to \pm\infty$, since $f$ and $f'$ have moderate growth. So $\int x f(x) \varphi(x) \, dx = - \int f(x) \varphi'(x) \, dx = \int f'(x) \varphi(x) \, dx$.
 2. Fix all coordinates of $g$ but the one with the number $i$. Part 1 holds for the function of this coordinate. Integrate over the other coordinates. All integrals converge absolutely, since the functions have moderate growth, so Fubini's theorem (@thm:fub-fubini) gives the claim.
 3. Let $A = \Sigma^{1/2}$ and $h(z) = f(Az)$. Since $\lvert Az \rvert \le \lVert A \rVert \lvert z \rvert$, the function $h$ and its derivatives $\partial_l h(z) = \sum_j A_{jl} \, \partial_j f(Az)$ have moderate growth. The vector $X$ has the law of $Ag$ (@prop:lind-gaussian-linear). By part 2
 $$ \mathbb{E} X_i f(X) = \sum_l A_{il} \, \mathbb{E} g_l h(g) = \sum_l \sum_j A_{il} A_{jl} \, \mathbb{E} \, \partial_j f(Ag) = \sum_j \Sigma_{ij} \, \mathbb{E} \, \partial_j f(X) , $$
@@ -95,8 +94,7 @@ So $q_k q_{k+1} = k^2/(b_k b_{k+1}) = \big( 1 + \frac9{k^2(64k^2 - 16)} \big)^{-
 
 ::: solution exr:gcp-sparse
 1. For a fixed $J$ the supremum of $\langle g, x \rangle$ over the unit vectors that are $0$ outside $J$ is $\lvert g_J \rvert$. A vector with fewer coordinates that are not zero belongs to some $J$ too.
-2. For $0 < q \le 1$ the binomial formula gives $\binom ns q^s \le (1 + q)^n \le e^{nq}$. Put $q = s/n$. This is the bound. The function $g \mapsto \lvert g_J \rvert$ is $1$-Lipschitz with the mean $a_s \le \sqrt s$. By @thm:lsi-herbst the variables $\lvert g_J \rvert - a_s$ satisfy the hypothesis of @prop:sgv-maximum with $\sigma = 1$. So
-$$ w(T_s) \le a_s + \sqrt{2 \log \tbinom ns} \le \sqrt s + \sqrt{2 s \log(en/s)} . $$
+2. For $0 < q \le 1$ the binomial formula gives $\binom ns q^s \le (1 + q)^n \le e^{nq}$. Put $q = s/n$. This is the bound. The function $g \mapsto \lvert g_J \rvert$ is $1$-Lipschitz with the mean $a_s \le \sqrt s$. By @thm:lsi-herbst the variables $\lvert g_J \rvert - a_s$ satisfy the hypothesis of @prop:sgv-maximum with $\sigma = 1$. So $w(T_s) \le a_s + \sqrt{2 \log \tbinom ns} \le \sqrt s + \sqrt{2 s \log(en/s)}$.
 3. Since $s \le n$, we have $\log(en/s) \ge 1$ and $\sqrt s \le \sqrt{s \log(en/s)}$. So $C = 1 + \sqrt2$ is enough.
 :::
 
@@ -127,8 +125,7 @@ So for some choice of the vertices the mean of $k$ of them has a distance smalle
 ::: solution exr:gcp-chevet-norms
 1. Take the unit spheres $T = S^{n-1}$ and $S = S^{m-1}$. Then $r(T) = r(S) = 1$, and the right side is $a_n + a_m \le \sqrt n + \sqrt m$.
 2. The column $j$ is $G e_j$, and its length is $\max_{\lvert y \rvert \le 1} \langle G e_j, y \rangle$. Let $T$ be the ball of $\ell^1$ in $\mathbb{R}^n$ and $S$ the unit ball of $\mathbb{R}^m$. Both hold $0$, and $r(T) = r(S) = 1$. The right side is $\mathbb{E} \max_j \lvert g_j \rvert + a_m \le \sqrt{2 \log(2n)} + \sqrt m$. The supremum on the left is at least the largest length of a column, since $e_j \in T$.
-3. Both sets are cubes, with $r(T) = \sqrt n$ and $r(S) = \sqrt m$. The bound is
-$$ \sqrt m \, n \sqrt{2/\pi} + \sqrt n \, m \sqrt{2/\pi} = \sqrt{2/\pi} \, \sqrt{mn} \, (\sqrt n + \sqrt m) . $$
+3. Both sets are cubes, with $r(T) = \sqrt n$ and $r(S) = \sqrt m$. The bound is $\sqrt m \, n \sqrt{2/\pi} + \sqrt n \, m \sqrt{2/\pi} = \sqrt{2/\pi} \, \sqrt{mn} \, (\sqrt n + \sqrt m)$.
 :::
 
 ::: solution exr:gcp-polytope-volume
