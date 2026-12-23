@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:hos-opening
-1. Với $|x^2 - 1| \le \frac1\lambda$, tức là trên hai khoảng có độ dài cỡ $\frac1\lambda$ tại $x = \pm 1$. Độ dài này ngắn hơn $\lambda^{-1/2}$ rất nhiều, vì ở đó pha có đạo hàm $\pm 2$.
+1. Với $|x^2 - 1| \le \frac1\lambda$, tức là trên hai khoảng có độ dài cỡ $\frac1\lambda$ tại $x = \pm 1$. Độ dài này nhỏ hơn $\lambda^{-1/2}$ rất nhiều, vì ở đó pha có đạo hàm $\pm 2$.
 2. Vì $x^2 + 2x = (x + 1)^2 - 1$, tích phân là $e^{-i\lambda} \sqrt{\pi/\lambda} \, e^{i\pi/4}$.
 3. Với $\lambda < 1$ cận $\frac2\lambda$ lớn hơn $2$, mà $|I(\lambda)| \le 2$ luôn đúng.
 :::
@@ -54,7 +54,7 @@ reviewed_by: ""
 ::: answer chk:hos-operators
 1. Với $(x - y)^2$ nó là $-2$, và định lý áp dụng được cho mọi $a$. Với $(x + y)^3$ nó là $6(x + y)$, và định lý áp dụng được nếu $x + y \ne 0$ trên $\operatorname{supp} a$.
 2. Sau phép chia, gradient ít nhất là $c$ và các đạo hàm có các cận chung, kể cả khi $y'$ gần $y$. Vậy cùng một hằng số dùng được cho mọi cặp $y, y'$.
-3. Nếu $|x - x_0| \le \varepsilon$, thì $\varphi(x, y) - \varphi(x_0, y)$ thay đổi trên hình cầu $|y - y_0| \le \frac\varepsilon\lambda$ không quá $C\varepsilon \cdot \frac\varepsilon\lambda$. Vậy với $\varepsilon$ nhỏ và $\lambda$ lớn không có gì triệt tiêu, và $|T_\lambda f(x)| \ge c \, (\frac\varepsilon\lambda)^n$. Vì $\lVert f \rVert_2 = C (\frac\varepsilon\lambda)^{n/2}$, chuẩn của $T_\lambda$ ít nhất là $c_\varepsilon \lambda^{-n/2}$.
+3. Nếu $|x - x_0| \le \varepsilon$, thì $\varphi(x, y) - \varphi(x_0, y)$ thay đổi trên hình cầu $|y - y_0| \le \frac\varepsilon\lambda$ không quá $C\varepsilon \cdot \frac\varepsilon\lambda$. Vậy với $\varepsilon$ nhỏ và $\lambda$ lớn không có phần nào triệt tiêu nhau, và $|T_\lambda f(x)| \ge c \, (\frac\varepsilon\lambda)^n$. Vì $\lVert f \rVert_2 = C (\frac\varepsilon\lambda)^{n/2}$, chuẩn của $T_\lambda$ ít nhất là $c_\varepsilon \lambda^{-n/2}$.
 :::
 
 ::: answer chk:hos-spherical
@@ -164,7 +164,7 @@ Một cận yếu cũng sai. Hàm $f$ của @ex:hos-spherical thuộc $L^p$ vớ
 :::
 
 ::: solution exr:hos-huxley
-Ta dùng sự triệt tiêu trong tổng theo $k$ mà chứng minh của @thm:hos-lattice bỏ qua. Như với @eq:hos-sphere, @thm:hos-stationary-phase cho $\hat\chi_1(\xi) = |\xi|^{-3/2} \operatorname{Re}(c \, e^{2\pi i|\xi|}) + O(|\xi|^{-5/2})$ với một số $c$. Số hạng sai số đóng góp không quá $C r^{-1/2} \sum |k|^{-5/2}$ vào $N_\delta(r)$, và đại lượng này bị chặn. Vậy ta cần một cận cho các tổng của $e^{2\pi i r|k|}$ trên các $k = (t, m)$ với $M \le m < 2M$ và $|t| \le m$. Các phần khác suy ra nhờ tính đối xứng.
+Ta dùng sự triệt tiêu nhau trong tổng theo $k$, điều mà chứng minh của @thm:hos-lattice bỏ qua. Như với @eq:hos-sphere, @thm:hos-stationary-phase cho $\hat\chi_1(\xi) = |\xi|^{-3/2} \operatorname{Re}(c \, e^{2\pi i|\xi|}) + O(|\xi|^{-5/2})$ với một số $c$. Số hạng sai số đóng góp không quá $C r^{-1/2} \sum |k|^{-5/2}$ vào $N_\delta(r)$, và đại lượng này bị chặn. Vậy ta cần một cận cho các tổng của $e^{2\pi i r|k|}$ trên các $k = (t, m)$ với $M \le m < 2M$ và $|t| \le m$. Các phần khác suy ra nhờ tính đối xứng.
 
 *Điều ta trích dẫn.* Cho $g$ là hàm thực với $\Lambda \le |g^{(5)}| \le h\Lambda$ trên một khoảng có độ dài $L \ge 1$. Khi đó $|\sum_t e^{2\pi i g(t)}| \le C (h^{1/8} \Lambda^{1/30} L + \Lambda^{-1/30} L^{7/8})$. Đây là phương pháp van der Corput cho các tổng với năm đạo hàm [@titchmarsh1986, Theorem 5.13].
 
@@ -182,7 +182,7 @@ Phần 1 cho các đa thức có bậc không quá $2$ suy ra $|m(\xi)| \le C_2$
 :::
 
 ::: solution exr:hos-best-constant
-Cho $\varphi'' = \pm 2\gamma$ với $\gamma \ge \frac12$. Ta hoàn thành bình phương và đặt $t = \sqrt{\lambda\gamma} \, (x - x_0)$. Sai khác một thừa số có môđun $1$ và một phép liên hợp phức, tích phân là $(\lambda\gamma)^{-1/2} (F(v) - F(u))$, trong đó $u < v$ tùy ý. Trường hợp xấu nhất là $\gamma = \frac12$, và $C = \sqrt2 \sup |F(v) - F(u)|$.
+Cho $\varphi'' = \pm 2\gamma$ với $\gamma \ge \frac12$. Ta đưa pha về dạng bình phương đủ và đặt $t = \sqrt{\lambda\gamma} \, (x - x_0)$. Sai khác một thừa số có môđun $1$ và một phép liên hợp phức, tích phân là $(\lambda\gamma)^{-1/2} (F(v) - F(u))$, trong đó $u < v$ tùy ý. Trường hợp xấu nhất là $\gamma = \frac12$, và $C = \sqrt2 \sup |F(v) - F(u)|$.
 
 Đây là khoảng cách lớn nhất giữa hai điểm của đường xoắn ốc trong @fig:hos-opening. Ta tính $F$ trên một lưới, từ chuỗi lũy thừa của nó và, khi $u$ lớn, từ khai triển của nó ở vô cực. Việc tìm kiếm này không phải là một chứng minh. Khoảng cách lớn nhất trên lưới là $2.379$, với $v = -u = 1.516$. Điều này cho $C = 3.364$, nhỏ hơn một nửa của $c_2 = 8$. Bài kiểm thử của gói `examples/N13/oscillatory` chứa việc tìm kiếm này.
 :::
