@@ -11949,7 +11949,7 @@
 - id: link-condition
   term:
     en: link condition
-    vi: điều kiện về link
+    vi: điều kiện về đồ thị liên kết
   home: G17/09-cat-zero-spaces/04-catz-link
   prerequisites: [cat-zero-space]
   mathlib: none
