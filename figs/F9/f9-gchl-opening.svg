@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.66pt" height="93.5pt" viewBox="0 0 358.66 93.5">
 <!-- figure f9-gchl-opening from figs/F9/f9-gchl-opening.py, function opening; fig:gchl-opening -->
-<metadata id="m3-figure">{"name": "f9-gchl-opening", "source": "figs/F9/f9-gchl-opening.py", "function": "opening", "labels": ["fig:gchl-opening"], "sha256": "5875e1fdcd4af8589697785d14a3203f026a32dabbb59d158ea0cf147d9a9d22"}</metadata>
+<metadata id="m3-figure">{"name": "f9-gchl-opening", "source": "figs/F9/f9-gchl-opening.py", "function": "opening", "labels": ["fig:gchl-opening"], "sha256": "5875e1fdcd4af8589697785d14a3203f026a32dabbb59d158ea0cf147d9a9d22", "alt": "A cone that opens to the right. Vertical cuts mark the stages omega, alpha, omega_1 and omega_2. The part up to alpha is shaded and has the label L_alpha. Dots along the middle stand for new reals. They come in groups, before alpha and after alpha, up to omega_1. To the right of omega_1 there is no dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

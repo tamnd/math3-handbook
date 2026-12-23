@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.66pt" height="114.57pt" viewBox="0 0 358.66 114.57">
 <!-- figure f9-gchl-implications from figs/F9/f9-gchl-implications.py, function implications; fig:gchl-implications -->
-<metadata id="m3-figure">{"name": "f9-gchl-implications", "source": "figs/F9/f9-gchl-implications.py", "function": "implications", "labels": ["fig:gchl-implications"], "sha256": "959c68922bb2d58c13267eae399d31d3238a51f6d3707701faf58d97e61c5a5c"}</metadata>
+<metadata id="m3-figure">{"name": "f9-gchl-implications", "source": "figs/F9/f9-gchl-implications.py", "function": "implications", "labels": ["fig:gchl-implications"], "sha256": "959c68922bb2d58c13267eae399d31d3238a51f6d3707701faf58d97e61c5a5c", "alt": "Six boxes joined by arrows from left to right. V = L leads to GCH and to the diamond principle, both lead to CH, and CH leads to the statement that 2 to the aleph_0 is less than 2 to the aleph_1. The diamond principle also leads to a Suslin tree. Each arrow has the number of a section: 3.4 from V = L to GCH and from GCH to CH, 3.7 to the Suslin tree, and 3.6 for the other three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

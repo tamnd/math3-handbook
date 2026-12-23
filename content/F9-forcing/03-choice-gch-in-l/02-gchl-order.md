@@ -86,7 +86,7 @@ We check that the step of the recursion is absolute. From $\alpha$ and $<_\alpha
 So by @thm:absm-recursion the function $\alpha \mapsto {<_\alpha}$ is absolute for each transitive class in which ZF without the power set axiom is true, and its values for $\alpha \in M$ are in $M$. As in @rem:absm-finite-list, the proof uses only finitely many axioms.
 :::
 
-*The sentence $\sigma$ from now on.* The sentence $\sigma$ of @eq:cstr-sigma is the conjunction of a finite list $\Lambda_\sigma$ of axioms and of $\mathbf{V} = \mathbf{L}$. If the finite list of @prop:gchl-order-absolute is not a part of $\Lambda_\sigma$, we add it. The power set axiom is not in the list, so the proofs of @thm:cstr-recognition and @prop:cstr-l-kappa stay the same for the longer sentence. From now on $\sigma$ is this sentence.
+*The order and the sentence $\sigma$.* The sentence $\sigma$ of @eq:cstr-sigma is the conjunction of a finite list $\Lambda_\sigma$ of axioms and of $\mathbf{V} = \mathbf{L}$. In Section 2.6 we put into this list the axioms that @prop:gchl-order-absolute needs. This was possible, since the recursion for the order uses no power set axiom. So the proposition holds for each transitive set $M$ in which $\sigma$ is true.
 
 Let $\sigma$ be true in $L_\delta$. Then $\delta$ is a limit ordinal, and by @eq:gchl-theta the formula $\vartheta$ defines the order $<_\delta$ in $(L_\delta, \in)$, without parameters. This is what we mean when we say that *the order is definable over $L_\delta$*. The formula is the same for all these $\delta$. We do not need to know how many quantifiers it has. By @prop:cstr-l-kappa there are such $\delta$ above each ordinal, and each regular uncountable cardinal is one of them.
 
