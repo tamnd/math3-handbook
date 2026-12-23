@@ -18,5 +18,5 @@ title: Summary
 | $N(\sigma, T)$ | number of zeros with $\beta_\rho \ge \sigma$ and $0 < \gamma_\rho \le T$ | @sec:anrh-density |
 | $\mu_\zeta(\sigma)$ | the growth exponent of $\zeta(\sigma + it)$ | @sec:anrh-lindelof |
 | $g_n$ | the Gram point with $\vartheta(g_n) = \pi n$ | @sec:anrh-turing |
-| $F(\alpha, T)$ | Montgomery's sum over pairs of zeros | @sec:anrh-consequences |
+| $F(\alpha, T)$ | the pair correlation function of Montgomery for the zeros up to $T$ | @sec:anrh-consequences |
 | $\delta_n$ | the normalized spacing of two zeros | @sec:anrh-computing |
