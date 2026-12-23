@@ -250,6 +250,7 @@ So by the bound the distance is at most $0.05$ after $9$ turns. With turns by $9
 The sum $s = \sum_g \rho(g)v$ is fixed by each $h \in G$, because $hg$ runs over all elements of $G$ with $g$. So $s = 0$, and $\sum_g f(\rho(g)v) = f(s) = 0$. For $V$ irreducible and nontrivial and $f(w) = \langle u, w \rangle$ this says that the mean of the matrix coefficient $\langle u, gv \rangle$ is $0$.
 
 ```lean
+import Mathlib.Basic.Complex.Basic
 import Mathlib.RepresentationTheory.Basic
 
 example {G V : Type*} [Group G] [Fintype G] [AddCommGroup V] [Module ℂ V]

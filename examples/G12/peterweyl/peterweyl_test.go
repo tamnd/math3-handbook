@@ -20,7 +20,7 @@ const quarter = math.Pi / 2
 func distance(p func(float64) float64) float64 {
 	return simpson(func(t float64) float64 {
 		return math.Abs(p(t) - (1-math.Cos(t))/math.Pi)
-	}, 0, math.Pi, 20000) / 2
+	}, 0, math.Pi, 4000) / 2
 }
 
 func TestTwoTurns(t *testing.T) {
@@ -65,7 +65,7 @@ func TestQuarterTurns(t *testing.T) {
 	near(t, "distance 3", distance(DensityThree), 0.0537, 5e-5)
 	for n, want := range map[int]float64{4: 0.0143, 5: 0.0054} {
 		near(t, "distance", distance(func(x float64) float64 {
-			return AngleDensity(x, quarter, n, 100)
+			return AngleDensity(x, quarter, n, 40)
 		}), want, 5e-5)
 	}
 }

@@ -6,15 +6,12 @@ import (
 )
 
 // Factor returns the number by which one turn by the angle a about a random
-// axis multiplies the space of dimension 2l+1.
+// axis multiplies the space of dimension 2l+1. The angle is in (0, pi].
 //
 // region bound
 func Factor(l int, a float64) float64 {
-	s := 1.0
-	for j := 1; j <= l; j++ {
-		s += 2 * math.Cos(float64(j)*a)
-	}
-	return s / float64(2*l+1)
+	d := float64(2*l + 1)
+	return math.Sin(d*a/2) / (d * math.Sin(a/2))
 }
 
 // Bound returns half the square root of the sum over l from 1 to L, and a
