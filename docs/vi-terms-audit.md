@@ -3786,9 +3786,9 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | sparse family; sparse sequence | họ thưa; dãy thưa, as in N6 and P4 |
 | Lᵖ multiplier; ball multiplier; transference of multipliers | nhân tử Lᵖ; nhân tử hình cầu; phép chuyển các nhân tử |
 | Bessel potential space; Riesz potential | không gian thế vị Bessel; thế vị Riesz |
-| oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình tiêu biến (VMO) |
+| oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình triệt tiêu (VMO) |
 | sharp maximal function; good lambda inequality | hàm cực đại sharp (dấu $\sharp$); bất đẳng thức lambda tốt |
-| Carleson measure; paraproduct | độ đo Carleson; paraproduct (explained at the first use as một phần của tích $fg$) |
+| Carleson measure; paraproduct | độ đo Carleson; tích para (một phần của tích $fg$) |
 | commutator with a function | giao hoán tử với một hàm; hoán tử stays for groups |
 | H¹ atom; atomic decomposition; real Hardy space | nguyên tử H¹; phân tích nguyên tử; không gian Hardy thực |
 | grand maximal function; duality of H¹ and BMO; div-curl theorem | hàm cực đại lớn; đối ngẫu giữa H¹ và BMO; định lý div-curl |

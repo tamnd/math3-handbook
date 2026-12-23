@@ -35,7 +35,7 @@ The measure $\rho \, dm$ may be infinite in part 2. If $\int \rho \, dm = 1$, we
 ::: example ex:mps-logistic (The logistic map, in two ways)
 Let $Tx = 4x(1 - x)$ on $(0, 1)$ and $0 < y < 1$. The preimages of $y$ are $x = \frac12 (1 \pm \sqrt{1 - y})$, and at both $\lvert T'(x) \rvert = 4 \lvert 1 - 2x \rvert = 4 \sqrt{1 - y}$ and $x(1 - x) = \frac{y}{4}$. Let $\rho(x) = \frac{1}{\pi \sqrt{x(1 - x)}}$. Then $\rho(x) = \frac{2}{\pi \sqrt{y}}$ at both preimages. So $\mathcal{L}\rho(y) = 2 \cdot \frac{2}{\pi \sqrt y} \cdot \frac{1}{4 \sqrt{1 - y}} = \rho(y)$.
 
-The second way explains the formula. The [[tent-map|tent map]] $x \mapsto 1 - \lvert 1 - 2x \rvert$ keeps $m$, since each interval has two preimages of half its length. By @prop:orb-tent-logistic the function $\psi(x) = \sin^2(\pi x / 2)$ satisfies $\psi \circ \text{tent} = T \circ \psi$. So $T$ keeps $\psi_* m$. The density of $\psi_* m$ is the derivative of $\psi^{-1}(t) = \frac{2}{\pi} \arcsin \sqrt t$, and this is $\rho(t)$. See also @prop:erg-logistic-density.
+The second way explains the formula. The [[tent-map|tent map]] $x \mapsto 1 - \lvert 1 - 2x \rvert$ keeps $m$, since the preimage of each interval consists of two intervals of half its length. By @prop:orb-tent-logistic the function $\psi(x) = \sin^2(\pi x / 2)$ satisfies $\psi \circ \text{tent} = T \circ \psi$. So $T$ keeps $\psi_* m$. The density of $\psi_* m$ is the derivative of $\psi^{-1}(t) = \frac{2}{\pi} \arcsin \sqrt t$, and this is $\rho(t)$. See also @prop:erg-logistic-density.
 :::
 
 ::: example ex:mps-gauss (The Gauss map)
@@ -59,5 +59,5 @@ Three invariant densities (curves) and the histograms of one orbit of $2 \cdot 1
 ::: check chk:mps-density
 1. Find $\mathcal{L}1$ for the doubling map and for $x \mapsto x^2$ on $(0, 1)$.
 2. Show that $\mathcal{L}\big( (f \circ T) \, g \big) = f \, \mathcal{L}g$.
-3. The formula for $\mathcal{L}\rho = \rho$ has the solution $\rho = 0$ for each map. What does this say?
+3. The equation $\mathcal{L}\rho = \rho$ has the solution $\rho = 0$ for each map. What does this say?
 :::

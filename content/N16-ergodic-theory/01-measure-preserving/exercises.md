@@ -55,7 +55,7 @@ Prove @prop:mps-baker.
 :::
 
 ::: exercise exr:mps-piecewise-linear {level=3}
-Let $0 = t_0 < t_1 < \dots < t_n = 1$ and $I_i = (t_{i-1}, t_i)$. On each $I_i$ let $T$ be linear with the slope $s_i \ne 0$, and let $T$ send $I_i$ onto a union of some of these intervals, up to finitely many points. Prove that $T$ keeps a probability with a density that is constant on each $I_i$.
+Let $0 = t_0 < t_1 < \dots < t_n = 1$ and $I_i = (t_{i-1}, t_i)$. On each $I_i$ let $T$ be affine with the slope $s_i \ne 0$, and let $T$ send $I_i$ onto a union of some of these intervals, up to finitely many points. Prove that $T$ keeps a probability with a density that is constant on each $I_i$.
 :::
 
 ::: exercise exr:mps-boole-ergodic {level=4 source=adlerweiss1973}
@@ -63,7 +63,7 @@ Let $T$ be Boole's map of @exr:mps-boole. Prove that a Borel set $A \subseteq \m
 :::
 
 ::: exercise exr:mps-ulam-converges {level=4 source=li1976}
-Let $0 = t_0 < \dots < t_r = 1$, and let $T$ be a map of $[0, 1]$ that is $C^2$ on each $[t_{i-1}, t_i]$, after a change of its values at the ends, with $\lvert T' \rvert \ge \lambda > 2$. Suppose that $T$ keeps exactly one probability with a density $\rho$. Let $\rho_n \ge 0$ be a density that is constant on the $n$ cells of Ulam's method and is fixed by one step of the method. Prove that $\rho_n$ exists and that $\lVert \rho_n - \rho \rVert_1 \to 0$.
+Let $0 = t_0 < \dots < t_r = 1$, and let $T$ be a map of $[0, 1]$ that is $C^2$ on each $[t_{i-1}, t_i]$, after a change of its values at the ends, with $\lvert T' \rvert \ge \lambda > 2$. Suppose that exactly one probability with a density is kept by $T$, and let $\rho$ be its density. Let $\rho_n \ge 0$ be a density that is constant on the $n$ cells of Ulam's method and is fixed by one step of the method. Prove that $\rho_n$ exists and that $\lVert \rho_n - \rho \rVert_1 \to 0$.
 :::
 
 ::: exercise exr:mps-beta {level=2 compute=true}
