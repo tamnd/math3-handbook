@@ -4,7 +4,7 @@ title: Isomorphisms and the compact real form
 
 The complex Lie algebra $\mathfrak{sl}(2, \mathbb{C})$ is the complexification of $\mathfrak{su}(2)$, and also of $\mathfrak{sl}(2, \mathbb{R})$. The first real algebra belongs to a compact group, the second one does not. Does each semisimple complex Lie algebra come from a compact group? It does. We construct the compact form from the roots, with a map that sends root vectors to negative root vectors. To define this map we need a theorem that turns an isomorphism of root systems into an isomorphism of algebras.
 
-In this section $L$ is a semisimple complex Lie algebra with a maximal toral subalgebra $H$, the root system $\Phi$ and a base $\{\alpha_1, \dots, \alpha_\ell\}$. We choose $e_i \in L_{\alpha_i}$ and $f_i \in L_{-\alpha_i}$ with $[e_i, f_i] = h_i$, where $h_i$ is the [[coroot-of-lie-algebra|coroot]] of $\alpha_i$ (@thm:rtsp-sl2-of-root).
+In this section $L$ is a semisimple complex Lie algebra with a maximal toral subalgebra $H$, the root system $\Phi$ and a base $\{\alpha_1, \dots, \alpha_\ell\}$. We choose $e_i \in L_{\alpha_i}$ and $f_i \in L_{-\alpha_i}$ with $[e_i, f_i] = h_i$, where $h_i$ is the [[coroot|coroot]] of $\alpha_i$ (@thm:rtsp-sl2-of-root).
 
 ## The isomorphism theorem
 
@@ -23,21 +23,19 @@ The plan is this. The pairs $(e_i, e'_i)$ and $(f_i, f'_i)$ generate a subalgebr
 $$ \bar x = (x, x') , \quad \bar e_i = (e_i, e'_i) , \quad \bar f_i = (f_i, f'_i) , \quad \bar h_i = [\bar e_i, \bar f_i] = (h_i, h'_i) , $$
 and let $D$ be the subalgebra that the $\bar e_i$ and $\bar f_i$ generate. We first show that $D \ne M$. Let $V$ be the span of all elements
 $$ y = \operatorname{ad}\bar f_{i_1} \cdots \operatorname{ad}\bar f_{i_k}\,\bar x , \qquad k \ge 0 . $$
-The algebra $D$ maps $V$ to itself. For the $\bar f_i$ this holds by definition. The element $\bar h_j$ multiplies $y$ by $(\theta - \alpha_{i_1} - \dots - \alpha_{i_k})(h_j)$, and the factor is the same in both components. For the $\bar e_j$ we use induction on $k$. We have $[\bar e_j, \bar x] = 0$, because $\theta + \alpha_j$ is not a root. And $[\bar e_j, \bar f_i] = \delta_{ij}\bar h_i$, because $\alpha_j - \alpha_i$ is not a root for $i \ne j$. So
-$$ [\bar e_j, [\bar f_i, y]] = \delta_{ij}[\bar h_i, y] + [\bar f_i, [\bar e_j, y]] $$
-is in $V$ if $[\bar e_j, y]$ is.
+The algebra $D$ maps $V$ to itself. For the $\bar f_i$ this holds by definition. The element $\bar h_j$ multiplies $y$ by $(\theta - \alpha_{i_1} - \dots - \alpha_{i_k})(h_j)$, and the factor is the same in both components. For the $\bar e_j$ we use induction on $k$. We have $[\bar e_j, \bar x] = 0$, because $\theta + \alpha_j$ is not a root. And $[\bar e_j, \bar f_i] = \delta_{ij}\bar h_i$, because $\alpha_j - \alpha_i$ is not a root for $i \ne j$. So $[\bar e_j, [\bar f_i, y]] = \delta_{ij}[\bar h_i, y] + [\bar f_i, [\bar e_j, y]]$ is in $V$ if $[\bar e_j, y]$ is.
 
 For $k \ge 1$ the element $y$ lies in $L_\beta \oplus L'_{\varphi(\beta)}$ with a $\beta \ne \theta$. So $V$ meets the plane $L_\theta \oplus L'_{\theta'}$ only in the line of $\bar x$, and $V \ne M$. If $D$ were $M$, then $V$ would be an ideal of $M$. The ideals of $M$ are $0$, $L$, $L'$ and $M$ (@cor:kill-ideals). But $V \ne M$ contains $\bar x$, which is in neither $L$ nor $L'$. So $D \ne M$.
 
 The projections of $D$ to $L$ and to $L'$ are onto, because the images contain generators. Let $y \in D \cap L$ and $z \in L$. There is a pair $(z, z') \in D$, and $[(z, z'), y] = [z, y]$. So $D \cap L$ is an ideal of $L$. If it were $L$, then $D$ would contain $L$ and, as it projects onto $L'$, all of $M$. So $D \cap L = 0$, and in the same way $D \cap L' = 0$. So $D$ is the graph of a bijective linear map $g \colon L \to L'$. As $D$ is a subalgebra, $g$ is an isomorphism of Lie algebras.
 
-*Existence in general.* Let $\Phi_1, \dots, \Phi_m$ be the irreducible parts of $\Phi$ (@prop:rsys-decomposition), and let $L_j$ be the span of all $h_\beta$ and $L_\beta$ with $\beta \in \Phi_j$. Let $\beta$ and $\gamma$ be in different parts. Then $\gamma(h_\beta) = 0$. Also $\beta + \gamma$ is not $0$ and not a root, because it is orthogonal to no part that contains $\beta$ or $\gamma$. So $[L_j, L_k] = 0$ for $j \ne k$, and $L$ is the direct sum of the ideals $L_j$. Each $L_j$ is semisimple with the irreducible root system $\Phi_j$, so it is simple. The map $\varphi$ takes the parts of $\Phi$ to the parts of $\Phi'$. We get $g$ from the isomorphisms of the simple parts.
+*Existence in general.* Let $\Phi_1, \dots, \Phi_m$ be the irreducible parts of $\Phi$ (@prop:rsys-decomposition), and let $L_j$ be the span of all $h_\beta$ and $L_\beta$ with $\beta \in \Phi_j$. Let $\beta$ and $\gamma$ be in different parts. Then $\gamma(h_\beta) = 0$. Also $\beta + \gamma$ is not $0$ and not a root, because it is orthogonal to neither $\beta$ nor $\gamma$, and a root lies in one part only. So $[L_j, L_k] = 0$ for $j \ne k$, and $L$ is the direct sum of the ideals $L_j$. Each $L_j$ is semisimple with the irreducible root system $\Phi_j$, so it is simple. The map $\varphi$ takes the parts of $\Phi$ to the parts of $\Phi'$. We get $g$ from the isomorphisms of the simple parts.
 :::
 
 ## The compact form
 
 ::: definition def:ccls-compact-form (Compact real form)
-Let $L$ be a complex Lie algebra of finite dimension. A **compact real form** of $L$ is a [[real-form-lie|real form]] of $L$ that is a compact Lie algebra (@def:lhaa-compact-algebra).
+Let $L$ be a complex Lie algebra of finite dimension. A **compact real form** of $L$ is a [[real-form|real form]] of $L$ that is a compact Lie algebra (@def:lhaa-compact-algebra).
 :::
 
 So $\mathfrak{su}(n)$ is a compact real form of $\mathfrak{sl}(n, \mathbb{C})$. In it the map $\sigma X = -X^*$ is the identity. On $\mathfrak{sl}(n, \mathbb{C})$ this map is conjugate-linear, it is an automorphism of the real Lie algebra, and it takes the root vector $E_{jk}$ to $-E_{kj}$. We look for such a map in general.
@@ -59,10 +57,7 @@ The plan is this. Part 1 is the isomorphism theorem for $L$ and its complex conj
 
 *Part 2.* As $\operatorname{ad}(\sigma x) = \sigma\operatorname{ad}(x)\sigma^{-1}$ and $\sigma$ is conjugate-linear, $\kappa(\sigma x, \sigma y) = \overline{\kappa(x, y)}$. So $(x, y) = -\kappa(x, \sigma y)$ is Hermitian. The spaces $H$ and $L_\beta$ with $\beta \in \Phi$ are orthogonal to each other in this form, by $\sigma(L_\beta) = L_{-\beta}$ and @prop:rtsp-orthogonality. So we can check each of them.
 
-For $x \in H$ and $\beta \in \Phi$ we have $\beta(\sigma x) = -\overline{\beta(x)}$, because $\beta(h_i)$ is real. By @prop:rtsp-form-sum
-$$ -\kappa(x, \sigma x) = \sum_{\beta \in \Phi}|\beta(x)|^2 , $$
-which is positive for $x \ne 0$, because the roots span $H^*$. For the root vector $e_i$ we get
-$$ -\kappa(e_i, \sigma e_i) = \kappa(e_i, f_i) = \tfrac{1}{2}\kappa([h_i, e_i], f_i) = \tfrac{1}{2}\kappa(h_i, [e_i, f_i]) = \tfrac{1}{2}\kappa(h_i, h_i) > 0 . $$
+For $x \in H$ and $\beta \in \Phi$ we have $\beta(\sigma x) = -\overline{\beta(x)}$, because $\beta(h_i)$ is real. By @prop:rtsp-form-sum $-\kappa(x, \sigma x) = \sum_{\beta \in \Phi}|\beta(x)|^2$, which is positive for $x \ne 0$, because the roots span $H^*$. For the root vector $e_i$ we get $-\kappa(e_i, \sigma e_i) = \kappa(e_i, f_i) = \tfrac{1}{2}\kappa([h_i, e_i], f_i) = \tfrac{1}{2}\kappa(h_i, [e_i, f_i]) = \tfrac{1}{2}\kappa(h_i, h_i) > 0$.
 
 Now let $\tau_i = \exp(\operatorname{ad}e_i)\exp(-\operatorname{ad}f_i)\exp(\operatorname{ad}e_i)$. This is an automorphism of $L$. On the span of $e_i, h_i, f_i$, which is a copy of $\mathfrak{sl}(2, \mathbb{C})$, it is the conjugation with the matrix
 $$ \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 \\ -1 & 1 \end{pmatrix}\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} . $$
@@ -99,5 +94,4 @@ The form $\mathfrak{u}$ depends on the choice of $H$ and of the $e_i$. Chapter 1
 1. In the proof of @thm:ccls-isomorphism, where do we use that $L$ is simple?
 2. Give a basis of the compact real form of $\mathfrak{sl}(2, \mathbb{C})$ in terms of $e, f, h$.
 3. What is $\dim_{\mathbb{R}}\mathfrak{u}$ if $L$ has the type $G_2$?
-4. Why is $\kappa$ itself not a Hermitian form on $L$?
 :::

@@ -49,9 +49,7 @@ Let $\Gamma \subseteq \widetilde G$ be the kernel of the covering $\widetilde G 
 Fix a maximal abelian subalgebra $\mathfrak{t}$ of $\mathfrak{g}$. By @prop:mtor-maximal it is the Lie algebra of a maximal torus in each $G_m$. The roots, the coroots and $P$ depend only on $\mathfrak{t} \subseteq \mathfrak{g}$, so the number $[P : \mathbb{Z}\Phi]$ is the same for all $m$. By @lem:ccls-center-bound we get $m \le [P : \mathbb{Z}\Phi]$ for all $m$. This is a contradiction. So $\Gamma$ is finite, and $\widetilde G$ is compact because it covers $G$ with $|\Gamma|$ sheets. The center of $G$ is finite by @lem:ccls-center-bound.
 :::
 
-::: pitfall pit:ccls-center-needed (The center must be $0$)
-The circle $U(1)$ is compact, and its universal covering group $\mathbb{R}$ is not. The same happens for each compact connected group whose Lie algebra has a center $\mathfrak{z} \ne 0$: its fundamental group is infinite (@cor:ccls-semisimple).
-:::
+For $U(1)$ the theorem fails: its universal covering group is $\mathbb{R}$. So the center must be $0$.
 
 ## The structure theorem
 
@@ -83,9 +81,7 @@ If $\mathfrak{z} = 0$, then the center and $\pi_1(G)$ are finite by @thm:ccls-we
 With this convention the trivial group is semisimple.
 
 ::: example ex:ccls-unitary-structure (The unitary groups)
-For $G = U(n)$ we have $\mathfrak{z} = i\mathbb{R}I$ and $\mathfrak{s} = \mathfrak{su}(n)$. So $A$ is the group of the scalars, and $\widetilde S = SU(n)$. The kernel of $m(z, k) = zk$ consists of the pairs $(\zeta^{-1}, \zeta I)$ with $\zeta^n = 1$. So
-$$ U(n) \cong (U(1) \times SU(n))/(\mathbb{Z}/n) . $$
-For $n = 2$ we see the covering in the lattices of @fig:ccls-structure. In $i\mathfrak{t}$ we write $(x, y)$ for $\operatorname{diag}(x, y)$. The cocharacters of $U(2)$ are the points of $\mathbb{Z}^2$. The cocharacters of $U(1) \times SU(2)$ are the integer combinations of $(1, 1)$ and $(1, -1)$. They form a sublattice of index $2$, and $2$ is the order of the kernel.
+For $G = U(n)$ we have $\mathfrak{z} = i\mathbb{R}I$ and $\mathfrak{s} = \mathfrak{su}(n)$. So $A$ is the group of the scalars, and $\widetilde S = SU(n)$. The kernel of $m(z, k) = zk$ consists of the pairs $(\zeta^{-1}, \zeta I)$ with $\zeta^n = 1$. So $U(n) \cong (U(1) \times SU(n))/(\mathbb{Z}/n)$. For $n = 2$ we see the covering in the lattices of @fig:ccls-structure. In $i\mathfrak{t}$ we write $(x, y)$ for $\operatorname{diag}(x, y)$. The cocharacters of $U(2)$ are the points of $\mathbb{Z}^2$. The cocharacters of $U(1) \times SU(2)$ are the integer combinations of $(1, 1)$ and $(1, -1)$. They form a sublattice of index $2$, and $2$ is the order of the kernel.
 :::
 
 ::: figure fig:ccls-structure {fig=g12-ccls-structure width=1.0}
@@ -96,5 +92,4 @@ Cocharacters in the plane $i\mathfrak{t}$ of $U(2)$. Left: the universal coverin
 1. Write $SO(4)$ in the form of @eq:ccls-structure. What are $A$, $\widetilde S$ and $\Gamma$?
 2. Why does @lem:ccls-pi1-generated need that $M$ is compact? Give a connected surface whose fundamental group is not finitely generated.
 3. What is $[G, G]$ for $G = U(n)$?
-4. The center of a compact connected group $G$ is a circle. Can $G = [G, G]$ hold?
 :::

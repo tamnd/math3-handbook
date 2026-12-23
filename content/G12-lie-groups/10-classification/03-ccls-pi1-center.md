@@ -17,12 +17,8 @@ Let $\widetilde S$ be a compact simply connected Lie group with a maximal torus 
 :::
 
 ::: proof
-The group is semisimple by @cor:ccls-semisimple. So $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ is a basis of $i\mathfrak{t}$. All coroots are in $X_*(T)$ by @thm:mtor-su2-root. Let $H \in X_*(T)$. The [[fundamental-weight|fundamental weights]] $\omega_1, \dots, \omega_\ell$ satisfy $\omega_i(\alpha_j^\vee) = \delta_{ij}$, so $H = \sum_i \omega_i(H)\alpha_i^\vee$. We show that $\omega_i(H)$ is an integer. The weight $\omega_i$ is dominant, so there is an irreducible module of finite dimension of $\mathfrak{s}_{\mathbb{C}}$ with the highest weight $\omega_i$ (@cor:hwm-finite-classification). As $\widetilde S$ is simply connected, this module is the derivative of a representation $\rho$ of $\widetilde S$ (@thm:lcor-integrate). For a vector $v \ne 0$ of the weight $\omega_i$
-$$ v = \rho(e)v = \rho(\exp(2\pi iH))v = e^{2\pi i\omega_i(H)}v . $$
-So $\omega_i(H) \in \mathbb{Z}$.
+The group is semisimple by @cor:ccls-semisimple. So $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ is a basis of $i\mathfrak{t}$. All coroots are in $X_*(T)$ by @thm:mtor-su2-root. Let $H \in X_*(T)$. The [[fundamental-weight|fundamental weights]] $\omega_1, \dots, \omega_\ell$ satisfy $\omega_i(\alpha_j^\vee) = \delta_{ij}$, so $H = \sum_i \omega_i(H)\alpha_i^\vee$. We show that $\omega_i(H)$ is an integer. The weight $\omega_i$ is dominant, so there is an irreducible module of finite dimension of $\mathfrak{s}_{\mathbb{C}}$ with the highest weight $\omega_i$ (@cor:hwm-finite-classification). As $\widetilde S$ is simply connected, this module is the derivative of a representation $\rho$ of $\widetilde S$ (@thm:lcor-integrate). For a vector $v \ne 0$ of the weight $\omega_i$ $v = \rho(e)v = \rho(\exp(2\pi iH))v = e^{2\pi i\omega_i(H)}v$. So $\omega_i(H) \in \mathbb{Z}$.
 :::
-
-The proof uses the theorem of the highest weight from A9, and no theorem on the topology of $G$ except the integration of homomorphisms.
 
 ## The fundamental group
 
@@ -34,9 +30,7 @@ $$ \pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee . $$ {#eq:ccls-pi1}
 ::: proof
 Let $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$, and let $p \colon \widetilde S \to G$ be as in @thm:ccls-structure. The group $\widehat G = \mathfrak{z} \times \widetilde S$ is simply connected, and $q(Z, k) = \exp(Z)p(k)$ is a homomorphism to $G$ with a bijective derivative. So $q$ is the universal covering of $G$, and we can use the Lie algebra $\mathfrak{g}$ for $\widehat G$. Let $\widehat{\exp}$ be the exponential map of $\widehat G$. Let $\mathfrak{t}_{\mathfrak{s}} = \mathfrak{t} \cap \mathfrak{s}$, and let $T_S$ be the maximal torus of $\widetilde S$ with this Lie algebra.
 
-*The lift of $\ell_H$.* The path $s \mapsto \widehat{\exp}(isH)$ is the lift of $\ell_H$ that starts at $e$. By @thm:lcor-universal-cover-group the map that takes a class of loops to the end of the lift is an isomorphism from $\pi_1(G, e)$ to $\ker q$. So we must study the map
-$$ X_*(T) \to \ker q , \qquad H \mapsto \widehat{\exp}(2\pi iH) . $$
-It is a homomorphism, because $\mathfrak{t}$ is abelian.
+*The lift of $\ell_H$.* The path $s \mapsto \widehat{\exp}(isH)$ is the lift of $\ell_H$ that starts at $e$. By @thm:lcor-universal-cover-group the map that takes a class of loops to the end of the lift is an isomorphism from $\pi_1(G, e)$ to $\ker q$. So we must study the map $X_*(T) \to \ker q , \qquad H \mapsto \widehat{\exp}(2\pi iH)$. It is a homomorphism, because $\mathfrak{t}$ is abelian.
 
 *The kernel.* Write $H = H_1 + H_2$ with $H_1 \in i\mathfrak{z}$ and $H_2 \in i\mathfrak{t}_{\mathfrak{s}}$. Then $\widehat{\exp}(2\pi iH)$ is the pair of $2\pi iH_1$ and $\exp(2\pi iH_2) \in \widetilde S$. It is the neutral element exactly if $H_1 = 0$ and $H_2 \in X_*(T_S)$. By @lem:ccls-simply-connected-lattice this means that $H \in \mathbb{Z}\Phi^\vee$.
 
@@ -52,7 +46,7 @@ The first statement is @eq:ccls-pi1. If $X_*(T) = \mathbb{Z}\Phi^\vee$, then the
 :::
 
 ::: example ex:ccls-classical-pi1 (The classical groups)
-We use the coordinates of @ex:mtor-classical-tori, so $X_*(T) = \mathbb{Z}^n$ for $U(n)$, $SO(2n)$, $SO(2n + 1)$ and $Sp(n)$. Let $\mathbf{e}_1, \dots, \mathbf{e}_n$ be the standard basis. If a root is $\alpha$ in the dual coordinates, then $\alpha^\vee = 2\alpha/(\alpha, \alpha)$ for the standard scalar product.
+We use the coordinates of @ex:mtor-classical-tori, so $X_*(T) = \mathbb{Z}^n$ for $U(n)$, $SO(2n)$, $SO(2n + 1)$ and $Sp(n)$. Let $\mathbf{e}_1, \dots, \mathbf{e}_n$ be the standard basis. If a root is $\alpha$ in the dual coordinates, then $\alpha^\vee = 2\alpha/(\alpha, \alpha)$ for the standard scalar product, which $W$ keeps.
 
 - $U(n)$: the coroots are $\mathbf{e}_j - \mathbf{e}_k$. They generate the integer vectors with the sum $0$. So $\pi_1(U(n)) \cong \mathbb{Z}$, by the sum of the coordinates.
 - $SU(n)$: here $X_*(T)$ consists of the integer vectors with the sum $0$. So $\pi_1(SU(n)) = 0$.
@@ -100,6 +94,5 @@ Here $P/\mathbb{Z}\Phi$ is cyclic of order $4$, so it has three subgroups. They 
 ::: check chk:ccls-pi1
 1. What are the coroots and $X_*(T)$ for $SO(3)$, in the coordinate for which $X_*(T) = \mathbb{Z}$?
 2. Why is the loop of a coroot in $T$ contractible in $G$, but usually not in $T$?
-3. The type $E_6$ has $\det = 3$. How many connected groups with the Lie algebra of the compact group of this type are there, up to isomorphism?
-4. What does @thm:ccls-center say about $Z(G)$ if $G$ is a torus?
+3. What does @thm:ccls-center say about $Z(G)$ if $G$ is a torus?
 :::
