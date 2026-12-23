@@ -24,7 +24,7 @@ def def_step(c):
     c.rounded_rect(0.35, 0.2, 2.35, 1.05, 0.3, color="accent", width=1.0, fill=tint("accent", 0.92))
     for k in A:
         c.point(POS[k], r=2.2, color="accent" if k in PICKED else "ink")
-        c.label(POS[k], NAMES[k], pos="right", size="footnotesize", gap=4)
+        c.label(POS[k], NAMES[k], pos="right", size="footnotesize", gap=8 if k == PARAMETER else 4)
     c.circle(POS[PARAMETER], 0.16, color="accent", width=0.9)
     c.label((POS[PARAMETER][0], POS[PARAMETER][1] + 0.12), "y", pos="above", size="footnotesize", color="accent", gap=3)
     c.arrow((2.95, 1.35), (6.35, 1.35), color="accent", width=0.9)
@@ -37,4 +37,4 @@ def def_step(c):
         c.point((x, y), r=2.0, color="accent" if s == CODE else "ink")
         if s == CODE:
             c.circle((x, y), 0.16, color="accent", width=0.9)
-            c.label((x, y), r"\{0, 1\}", pos="right", size="footnotesize", color="accent", gap=5)
+            c.label((x, y), r"\{0, 1\}", pos="right", size="footnotesize", color="accent", gap=8)

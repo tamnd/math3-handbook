@@ -17,13 +17,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{Def}(A)$ | the definable subsets of A | @sec:cstr-definable |
-| $L_\alpha$ | the stage α of the constructible hierarchy | @sec:cstr-levels |
+| $\operatorname{Def}(A)$ | the definable subsets of $A$ | @sec:cstr-definable |
+| $L_\alpha$ | the stage $\alpha$ of the constructible hierarchy | @sec:cstr-levels |
 | $\mathbf{L}$ | the class of the constructible sets | @sec:cstr-levels |
 | $\mathrm{Tr}$ | the Gödel numbers of the true sentences of arithmetic | @sec:cstr-levels |
 | $\mathbf{V} = \mathbf{L}$ | the axiom of constructibility | @sec:cstr-minimal |
 | $\sigma$ | the sentence that recognizes the stages | @sec:cstr-recognition |
-| $\mathbf{L}[A]$ | the constructible sets with A as a predicate | @sec:cstr-relative |
-| $\mathbf{L}(A)$ | the smallest inner model with A as an element | @sec:cstr-relative |
+| $\mathbf{L}[A]$ | the smallest inner model $N$ with $A \cap N \in N$; $A$ is a predicate | @sec:cstr-relative |
+| $\mathbf{L}(A)$ | the smallest inner model $N$ with $A \in N$ | @sec:cstr-relative |
 | $\mathrm{OD}$ | the class of the ordinal definable sets | @sec:cstr-hod |
 | $\mathbf{HOD}$ | the class of the hereditarily ordinal definable sets | @sec:cstr-hod |

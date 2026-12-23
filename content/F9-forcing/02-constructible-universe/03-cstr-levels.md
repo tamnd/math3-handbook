@@ -48,7 +48,7 @@ Let $\kappa = |\alpha|$. Fix a bijection $g$ from $\kappa$ onto $\alpha$. By @th
 :::
 
 ::: figure fig:cstr-sizes {fig=f9-cstr-sizes width=0.95}
-The sizes of the stages near $\omega$. The upper row is $V_\alpha$, and the lower row is $L_\alpha$. They are equal up to $\omega$. After that each $L_\alpha$ with countable $\alpha$ is countable, and $V_{\omega + 1}$ already has $2^{\aleph_0}$ elements. The first stage $L_\alpha$ that is not countable is $L_{\omega_1}$.
+The sizes of the stages near $\omega$. The upper row is $V_\alpha$, and the lower row is $L_\alpha$. They are equal up to $\omega$. After that each $L_\alpha$ with countable $\alpha$ is countable, and $V_{\omega + 1}$ already has $2^{\aleph_0}$ elements. The number $\beth_{\omega_1}$ (@def:crd-beth) comes from $\aleph_0$ by $\omega_1$ steps of the power set. The first stage $L_\alpha$ that is not countable is $L_{\omega_1}$.
 :::
 
 Part 4 shows more than a number. If $x \in \mathbf{L}$, then $x \subseteq L_\alpha$ for some infinite $\alpha$, and a bijection from an ordinal onto $L_\alpha$ gives a well-order of $x$. So in ZF each constructible set can be well-ordered. We use this in Section 2.5.
