@@ -69,14 +69,13 @@ Let $c = \lceil 32 \, \varepsilon^{-5} \rceil$. Define $k_0 = m_0$ and $k_{s+1} 
 
 If $n \le M$, take the partition into single vertices. It has $k = n \ge m_0$ parts, and all pairs are $\varepsilon$-regular.
 
-Let $n > M$. Start with an equitable partition $\mathcal{P}_0$ with $k_0 = m_0$ parts. Suppose that $\mathcal{P}_s$ is an equitable partition with exactly $k = k_s$ parts, where $s \le S$. If at most $\varepsilon k^2$ of its ordered pairs are not $\varepsilon$-regular, we stop. Otherwise each part has at least $\lfloor n/k \rfloor \ge \frac{n}{2k}$ vertices, because $n \ge k$. So the irregular pairs have a total weight of more than $\varepsilon k^2 \cdot \frac{1}{4k^2} = \frac{\varepsilon}{4}$.
-By @eq:szrl-boost there is a refinement $\mathcal{Q}$ of $\mathcal{P}_s$ with at most $\ell = k \, 2^{k+1}$ parts and $q(\mathcal{Q}) > q(\mathcal{P}_s) + \frac{\varepsilon^5}{4}$. If $s < S$, we apply @lem:szrl-equalize with $K = k_{s+1} = c \ell \le M < n$ and get an equitable partition $\mathcal{P}_{s+1}$ with $k_{s+1}$ parts and
+Let $n > M$. Start with an equitable partition $\mathcal{P}_0$ with $k_0 = m_0$ parts. Suppose that $\mathcal{P}_s$ is an equitable partition with exactly $k = k_s$ parts, where $s \le S$. If at most $\varepsilon k^2$ of its ordered pairs are not $\varepsilon$-regular, we stop. Otherwise each part has at least $\lfloor n/k \rfloor \ge \frac{n}{2k}$ vertices, because $n \ge k$. So the irregular pairs have a total weight of more than $\varepsilon k^2 \cdot \frac{1}{4k^2} = \frac{\varepsilon}{4}$. By @eq:szrl-boost there is a refinement $\mathcal{Q}$ of $\mathcal{P}_s$ with at most $\ell = k \, 2^{k+1}$ parts and $q(\mathcal{Q}) > q(\mathcal{P}_s) + \frac{\varepsilon^5}{4}$. If $s < S$, we apply @lem:szrl-equalize with $K = k_{s+1} = c \ell \le M < n$ and get an equitable partition $\mathcal{P}_{s+1}$ with $k_{s+1}$ parts and
 $$ q(\mathcal{P}_{s+1}) \ge q(\mathcal{Q}) - \frac{4}{c} > q(\mathcal{P}_s) + \frac{\varepsilon^5}{4} - \frac{\varepsilon^5}{8} = q(\mathcal{P}_s) + \frac{\varepsilon^5}{8} . $$
 
 Suppose that the process does not stop for any $s \le S$. Then $\mathcal{P}_S$ has a refinement with an energy of more than $S \frac{\varepsilon^5}{8} + \frac{\varepsilon^5}{4} > (S + 1) \frac{\varepsilon^5}{8} > 1$. This contradicts @eq:szrl-energy-range. So the process stops at some $s \le S$, and the partition has $k_s$ parts with $m_0 \le k_s \le M$.
 :::
 
-The lower bound $m_0$ is useful: the $k$ pairs $(V_i, V_i)$ are a share of at most $\frac{1}{m_0}$ of all pairs, so for large $m_0$ the edges inside the parts do not matter. If at most $\frac{\varepsilon}{4} k^2$ ordered pairs of an equitable partition with $k \le n$ parts are irregular, then the partition is $\varepsilon$-regular in the sense of @def:szrl-regular-partition, because no pair has a weight of more than $\left( \frac{2}{k} \right)^2$.
+The lower bound $m_0$ is useful: the $k$ pairs $(V_i, V_i)$ are a share of at most $\frac{1}{m_0}$ of all pairs, so for large $m_0$ the edges inside the parts do not matter. If at most $\frac{\varepsilon}{4} k^2$ ordered pairs of an equitable partition with $k \le n$ parts are irregular, then it is $\varepsilon$-regular in the sense of @def:szrl-regular-partition. The reason is that no pair has a weight of more than $\left( \frac{2}{k} \right)^2$.
 
 ## The reduced graph
 

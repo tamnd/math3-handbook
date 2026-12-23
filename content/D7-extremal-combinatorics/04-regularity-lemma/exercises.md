@@ -98,7 +98,7 @@ Let $G_1, \dots, G_r$ be graphs on the same vertex set $V$. Let $0 < \varepsilon
 :::
 
 ::: exercise exr:szrl-equitable-refinement {level=3}
-Let $0 < \varepsilon \le 1$ and $m_0 \ge 1$. Prove that there is $M = M(\varepsilon, m_0)$ with the following property. Let $G$ be a graph with $n \ge M$ vertices, and let $\mathcal{A}$ be a partition of $V$ with at most $m_0$ parts. Then there is an equitable partition with $k \le M$ parts such that at most $\varepsilon k^2$ ordered pairs of parts are not $\varepsilon$-regular, and all but at most $\varepsilon k$ of its parts lie inside parts of $\mathcal{A}$.
+Let $0 < \varepsilon \le 1$ and $m_0 \ge 1$. Prove that there is $M = M(\varepsilon, m_0)$ with the following property. Let $G$ be a graph with $n \ge M$ vertices, and let $\mathcal{A}$ be a partition of $V$ with at most $m_0$ parts. Then there is an equitable partition with $k \le M$ parts such that at most $\varepsilon k^2$ ordered pairs of parts are not $\varepsilon$-regular. Also, all but at most $\varepsilon k$ of its parts lie inside parts of $\mathcal{A}$.
 
 1. Find an equitable partition with exactly $k_0 = m_0 \lceil \frac{1}{\varepsilon} \rceil$ parts of which fewer than $m_0$ do not lie inside parts of $\mathcal{A}$.
 2. In each step of the proof of @thm:szrl-equitable replace $\mathcal{Q}$ by its common refinement with $\mathcal{A}$. What happens to the energy and to the number of parts?

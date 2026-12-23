@@ -59,7 +59,7 @@ For the last claim apply this to each pair of parts of $\mathcal{P}$, with the p
 In the example the last sum is $4 \cdot \frac{1}{4} \cdot \left( \frac{1}{2} \right)^2 = \frac{1}{4}$, the growth of the energy. If a pair is not regular, its witness shows where to cut, as in @fig:szrl-boost.
 
 ::: figure fig:szrl-boost {fig=d7-szrl-boost width=0.95}
-An irregular pair and its witness. (a) A block of 32 rows and 32 columns with the density $d = 0.408$, in a random order. (b) The rows of $X$ and the columns of $Y$ come first, 12 of each. The frame shows this pair. (c) The densities of the four blocks. If the area of the block is 1, its energy is 0.167 before the cut and 0.195 after it.
+An irregular pair and its witness. (a) A pair $(A, B)$ with 32 and 32 vertices and the density $d = 0.408$, in a random order. (b) The rows of $X$ and the columns of $Y$ come first, 12 of each. The frame shows this pair. (c) The densities of the four blocks. If the area of the block is 1, its energy is 0.167 before the cut and 0.195 after it.
 :::
 
 Suppose that $(A, B)$ is not $\varepsilon$-regular, with the witness $(X, Y)$. We split $A$ into $X$ and $A \setminus X$ and $B$ into $Y$ and $B \setminus Y$, and leave out empty sets. The term of $(X, Y)$ in the last sum of @eq:szrl-energy-pair is

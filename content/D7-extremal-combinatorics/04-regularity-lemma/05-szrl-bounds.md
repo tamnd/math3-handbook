@@ -51,7 +51,7 @@ Let $0 < \varepsilon < \frac{1}{8}$, let $k \ge 1$, and let $n \ge \frac{2k}{1 -
 :::
 
 ::: proof
-Plan: we look for a number $x$ that cuts the $a$-vertices of a part $P$ and the $b$-vertices of a part $Q$, such that many of them are on each side of the cut. Then $(P, Q)$ contains a black block and a white block, and both are large.
+Plan: we look for a number $x$ that cuts the $a$-vertices of a part $P$ and the $b$-vertices of a part $Q$. Many of them should be on each side of the cut. Then $(P, Q)$ contains a black block and a white block, and both are large.
 
 For a part $P$ let $I_P$ be the set of all $x$ with $a_x \in P$ such that $P$ contains at least $\varepsilon \lvert P \rvert$ vertices $a_i$ with $i \le x$, and at least $\varepsilon \lvert P \rvert$ vertices $a_i$ with $i > x$. List the numbers $x$ with $a_x \in P$ in increasing order. The first condition fails for fewer than $\varepsilon \lvert P \rvert$ of them, the first ones. The second one fails for fewer than $\varepsilon \lvert P \rvert + 1$ of them, the last ones. The sets $I_P$ of different parts are disjoint. The parts have $2n$ vertices together, so the union $I$ of all $I_P$ has more than $n - 2 \varepsilon \cdot 2n - k$ elements.
 

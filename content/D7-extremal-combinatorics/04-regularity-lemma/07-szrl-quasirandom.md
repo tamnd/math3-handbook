@@ -9,10 +9,10 @@ A random graph with edge probability $p$ has many typical properties: large sets
 These are statements about graphs that grow. For the whole section let $0 \le p \le 1$ be fixed, let $S$ be an infinite set of positive integers, and for each $n \in S$ let $G_n$ be a graph with $n$ vertices and $e(G_n)$ edges, where $2 e(G_n) = p n^2 + o(n^2)$. So the density $d(V, V)$ has the limit $p$. A symbol $o(f(n))$ stands for an error that is smaller than $\eta f(n)$ for each fixed $\eta > 0$ and all large $n \in S$.
 
 ::: definition def:szrl-quasirandom (Quasirandom graphs)
-The sequence of the graphs $G_n$ is **quasirandom** with the density $p$ if the largest value of $\big\lvert e(X, Y) - p \, \lvert X \rvert \, \lvert Y \rvert \big\rvert$ over all sets $X, Y \subseteq V(G_n)$ is $o(n^2)$.
+The sequence of the graphs $G_n$ is *quasirandom* with the density $p$, and each $G_n$ is called a **quasirandom graph**, if the largest value of $\big\lvert e(X, Y) - p \, \lvert X \rvert \, \lvert Y \rvert \big\rvert$ over all sets $X, Y \subseteq V(G_n)$ is $o(n^2)$.
 :::
 
-One also calls a single large graph $G_n$ a quasirandom graph if the largest value above is a small part of $n^2$. Then the partition with one part describes the graph in the sense of @thm:szrl-weak.
+Then the partition with one part describes a large graph $G_n$ in the sense of @thm:szrl-weak.
 
 Let $v(H)$ and $e(H)$ be the numbers of vertices and edges of a graph $H$. Let $\hom(H, G)$ be the number of maps from the vertices of $H$ to the vertices of $G$ that take each edge of $H$ to an edge of $G$. The images of two vertices may be equal if they are not adjacent. For example, $\hom(C_4, G)$ counts the closed walks $u, x, v, y, u$ of length 4. For fixed $u$ and $v$ there are $\lvert N(u) \cap N(v) \rvert$ choices for each of $x$ and $y$. So
 $$ \hom(C_4, G) = \sum_{u, v \in V} \lvert N(u) \cap N(v) \rvert^2 = \lambda_1^4 + \dots + \lambda_n^4 , $$ {#eq:szrl-hom-c4}

@@ -45,6 +45,8 @@ def draw(a, b, c):
                     color="white" if F[i][j] > 0.6 else "ink")
     for p in (a, b, c):
         frame(p, 0, 32, 0, 32)
+    a.label((16, 32), "B", pos="above")
+    a.label((0, 16), "A", pos="left")
     for p in (b, c):
         frame(p, 0, 12, 20, 32, color="accent", width=2.0)
         p.label((6, 32), "Y", pos="above", color="accent")
