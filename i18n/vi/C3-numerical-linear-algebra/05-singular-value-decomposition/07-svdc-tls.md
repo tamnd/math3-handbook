@@ -1,7 +1,7 @@
 ---
 title: Bình phương tối thiểu toàn phần
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/07-svdc-tls.md
-source_hash: "00578794"
+source_hash: "efcd1d48"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,11 +43,11 @@ Nếu @eq:svdc-tls-cond không thỏa, bài toán có thể không có nghiệm 
 
 Chi phí là chi phí của hai SVD, của $A$ và của $C$, ít nhất gấp bốn lần chi phí của bình phương tối thiểu bằng QR. Khi $m$ lớn hơn $n$ nhiều, một phân tích QR của $C$ làm trước sẽ đưa cả hai về các ma trận cấp $n + 1$, vì khối đầu của nhân tử $R$ của nó chính là nhân tử tương ứng của $A$. Phương trình $(A^{\mathsf T} A - \sigma^{2} I) x = A^{\mathsf T} b$ giúp so sánh các phương pháp. Bình phương tối thiểu giải nó với $\sigma = 0$, còn Tikhonov cộng thêm $\lambda^{2} I$. Bình phương tối thiểu toàn phần trừ đi $\sigma^{2} I$, làm ma trận gần suy biến hơn. Vậy $\lVert x_{\mathrm{TLS}} \rVert \ge \lVert x_{\mathrm{LS}} \rVert$, và bài toán có điều kiện xấu hơn bình phương tối thiểu.
 
+Với một đường thẳng $y = \eta t$ đi qua gốc tọa độ, $A = t$ và $b = y$ là các cột, và $z = (\eta, -1)$. Thương $\lVert C z \rVert^{2} / \lVert z \rVert^{2} = \sum (\eta t_i - y_i)^{2} / (1 + \eta^{2})$ là tổng bình phương các khoảng cách vuông góc tới đường thẳng. Vậy bình phương tối thiểu toàn phần là phép khớp vuông góc, và giá trị nhỏ nhất là $\sigma_2(C)^{2}$. Trong @fig:svdc-tls tổng này bằng $5.42$, so với $5.81$ của đường bình phương tối thiểu. Bình phương tối thiểu làm độ dốc thoải hơn, vì các sai số trong $t$ tác động như độ phân tán thêm trong dữ liệu. Bình phương tối thiểu toàn phần giả thiết rằng các sai số trong mọi cột là độc lập và có cùng độ lớn. Nếu không, cần điều chỉnh tỉ lệ các cột trước.
+
 ::: figure fig:svdc-tls {fig=c3-svdc-tls width=0.95}
 Một đường thẳng $y = \eta t$ được khớp với 12 điểm đã quy tâm, có sai số ở cả hai tọa độ. Trái: bình phương tối thiểu, với độ dốc 0.67, cực tiểu hóa tổng bình phương các khoảng cách theo phương thẳng đứng (các đoạn xám). Phải: bình phương tối thiểu toàn phần, với độ dốc 0.82, cực tiểu hóa tổng bình phương các khoảng cách vuông góc.
 :::
-
-Với một đường thẳng đi qua gốc tọa độ, $A = t$ và $b = y$ là các cột, và $z = (\eta, -1)$. Thương $\lVert C z \rVert^{2} / \lVert z \rVert^{2} = \sum (\eta t_i - y_i)^{2} / (1 + \eta^{2})$ là tổng bình phương các khoảng cách vuông góc tới đường thẳng. Vậy bình phương tối thiểu toàn phần là phép khớp vuông góc, và giá trị nhỏ nhất là $\sigma_2(C)^{2}$. Trong @fig:svdc-tls tổng này bằng $5.42$, so với $5.81$ của đường bình phương tối thiểu. Bình phương tối thiểu làm độ dốc thoải hơn, vì các sai số trong $t$ tác động như độ phân tán thêm trong dữ liệu. Bình phương tối thiểu toàn phần giả thiết rằng các sai số trong mọi cột là độc lập và có cùng độ lớn. Nếu không, cần điều chỉnh tỉ lệ các cột trước.
 
 ::: check chk:svdc-tls
 1. $x_{\mathrm{TLS}}$ bằng bao nhiêu khi $b$ nằm trong không gian cột của $A$?

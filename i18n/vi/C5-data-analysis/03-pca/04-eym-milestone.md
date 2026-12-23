@@ -1,7 +1,7 @@
 ---
 title: Định lý Eckart-Young-Mirsky
 source: content/C5-data-analysis/03-pca/04-eym-milestone.md
-source_hash: "510721c4"
+source_hash: "e5483a1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Kết quả nhiễu loạn của Mirsky, @thm:svdc-mirsky, cho cận này trong 
 
 ## Hai hệ quả
 
-::: corollary cor:eym-ky-fan (Các chuẩn Ky Fan)
+::: corollary cor:eym-ky-fan (Các chuẩn Ky Fan) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no Ky Fan norms and no Eckart-Young theorem"}
 Với $1 \le j \le \nu$ và $0 \le k < \nu$,
 $$ \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_{(j)} = \sigma_{k+1} + \sigma_{k+2} + \dots + \sigma_{k+j} , $$
 trong đó $\sigma_i = 0$ khi $i > \nu$.
@@ -96,7 +96,7 @@ trong đó $\sigma_i = 0$ khi $i > \nu$.
 Chuẩn Ky Fan $j$ là $\Phi(\sigma(A))$ với $\Phi(x)$ là tổng của $j$ giá trị $\lvert x_i \rvert$ lớn nhất. Hàm $\Phi$ này là một hàm cỡ đối xứng, và @thm:eym-mirsky-approximation áp dụng được. $j$ phần tử lớn nhất của $(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$ là $\sigma_{k+1}, \dots, \sigma_{k+j}$.
 :::
 
-::: corollary cor:eym-nuclear (Chuẩn hạt nhân và các chuẩn Schatten)
+::: corollary cor:eym-nuclear (Chuẩn hạt nhân và các chuẩn Schatten) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear or Schatten norms"}
 Với $0 \le k < \nu$ và $1 \le p < \infty$,
 $$ \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_* = \sum_{j > k} \sigma_j , \qquad \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_{S_p} = \Bigl( \sum_{j > k} \sigma_j^p \Bigr)^{1/p} . $$ {#eq:eym-nuclear}
 :::
@@ -109,7 +109,7 @@ Chuẩn Schatten $p$ là chuẩn $p$ của $\sigma(A)$, một hàm cỡ đối x
 
 Điểm cực tiểu không nhất thiết duy nhất. Với $A = \operatorname{diag}(2, 1)$ và $k = 1$, mọi $B = \operatorname{diag}(b, 0)$ với $1 \le b \le 3$ đều có $\lVert A - B \rVert_2 = 1$, giá trị nhỏ nhất (@exr:eym-two-norm-unique). Nếu $\sigma_k = \sigma_{k+1}$, bản thân SVD cắt cụt không duy nhất. Theo chuẩn Frobenius, đây là những trường hợp thất bại duy nhất.
 
-::: theorem thm:eym-frobenius-unique (Tính duy nhất theo chuẩn Frobenius)
+::: theorem thm:eym-frobenius-unique (Tính duy nhất theo chuẩn Frobenius) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no truncation A_k and no Eckart-Young theorem"}
 Cho $1 \le k < \nu$ và $\sigma_k > \sigma_{k+1}$. Nếu $\operatorname{rank} B \le k$ và $\lVert A - B \rVert_F = \lVert A - A_k \rVert_F$, thì $B = A_k$.
 :::
 

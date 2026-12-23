@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn hạt nhân"
 source: content/C5-data-analysis/12-matrix-completion/02-mcp-nuclear.md
-source_hash: "6bc71309"
+source_hash: "e54ef7d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ và chuẩn hạt nhân là chuẩn đối ngẫu (@def:cond-dual-norm) của ch
 
 Kết quả tiếp theo nói rằng trên quả cầu đơn vị của chuẩn phổ, không có hàm lồi nào nằm dưới hạng lại lớn hơn chuẩn hạt nhân. Ta phát biểu nó mà không chứng minh.
 
-::: proposition prop:mcp-fazel (Bao lồi của hạng)
+::: proposition prop:mcp-fazel (Bao lồi của hạng) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear norm and no spectral norm"}
 Cho $\mathcal{B} = \{ A \in \mathbb{R}^{m \times n} : \lVert A \rVert_2 \le 1 \}$. Nếu $g \colon \mathcal{B} \to \mathbb{R}$ lồi và $g(A) \le \operatorname{rank} A$ với mọi $A \in \mathcal{B}$, thì $g(A) \le \lVert A \rVert_*$ với mọi $A \in \mathcal{B}$ [@fazel2002].
 :::
 
@@ -42,7 +42,7 @@ Các quả cầu đơn vị của chuẩn hạt nhân (tô bóng), chuẩn Frobe
 
 Chuẩn hạt nhân không khả vi tại một ma trận hạng thấp, cũng như $|x|$ tại 0. Dưới vi phân (@def:cvxf-subgradient) của nó là một tập hợp.
 
-::: theorem thm:mcp-subdifferential (Dưới vi phân của chuẩn hạt nhân)
+::: theorem thm:mcp-subdifferential (Dưới vi phân của chuẩn hạt nhân) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear and spectral norms, from which the subdifferential is built"}
 Cho $A \in \mathbb{R}^{m \times n}$ có hạng $r$ và SVD rút gọn $A = U_r \Sigma_r V_r^{\mathsf T}$, với $U_r \in \mathbb{R}^{m \times r}$ và $V_r \in \mathbb{R}^{n \times r}$. Khi đó
 $$ \partial \lVert A \rVert_* = \{ G : \lVert G \rVert_2 \le 1 , \ \langle G, A \rangle = \lVert A \rVert_* \} = \{ U_r V_r^{\mathsf T} + W : U_r^{\mathsf T} W = 0 , \ W V_r = 0 , \ \lVert W \rVert_2 \le 1 \} . $$
 :::
@@ -61,7 +61,7 @@ Tại $A = 0$ dưới vi phân là quả cầu đơn vị của chuẩn phổ. V
 
 Một ma trận hạng không quá $k$ là một tích $U V^{\mathsf T}$ với $k$ cột trong mỗi nhân tử. Chuẩn hạt nhân là chi phí nhỏ nhất của một tích như vậy.
 
-::: theorem thm:mcp-variational (Dạng biến phân của chuẩn hạt nhân)
+::: theorem thm:mcp-variational (Dạng biến phân của chuẩn hạt nhân) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear norm"}
 Cho $Z \in \mathbb{R}^{m \times n}$ và $k \ge \operatorname{rank} Z$. Khi đó
 $$ \lVert Z \rVert_* = \min \Big\{ \tfrac12 \big( \lVert U \rVert_F^2 + \lVert V \rVert_F^2 \big) : U \in \mathbb{R}^{m \times k} , \ V \in \mathbb{R}^{n \times k} , \ U V^{\mathsf T} = Z \Big\} . $$ {#eq:mcp-variational}
 :::
