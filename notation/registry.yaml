@@ -2905,8 +2905,6 @@ symbols:
         meaning: 'the line of the points [sa : ta] with a fixed vector a, a common transversal of three lines, as T_a'
       - scope: N16/02-recurrence
         meaning: the induced transformation of T on A, as T_A
-      - scope: G12/06-representations-su2
-        meaning: 'the map from V_m \otimes V_n to V_{m+n-2r} that applies \Omega r times and puts w = z, as T_r'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -3234,6 +3232,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: G12/06-representations-su2
+        meaning: 'the element of SU(2) over the turn by 2t about the z-axis, the diagonal matrix with the entries e^{it} and e^{-it}, as d(t)'
       - scope: P4/04-mixing-first-look
         meaning: 'the largest total variation distance d(t) of the law of X_t to the stationary law; \bar d(t) is that between two starts'
       - meaning: the distance between two vertices of a graph, the length of a shortest path
@@ -6169,6 +6169,8 @@ symbols:
     concept: bayes-risk
     volume: P2
     local:
+      - scope: G12/06-representations-su2
+        meaning: 'the element of SU(2) over the turn by \beta about the y-axis, as r(\beta)'
       - scope: N7
         meaning: the spectral radius of a bounded operator T, the largest |z| over the z in its spectrum, as r(T)
       - scope: D4/06-dependent-random-choice
@@ -11146,6 +11148,9 @@ symbols:
   - latex: 'T_r'
     meaning: the radial period of a bounded orbit in a central field
     volume: C8
+    local:
+      - scope: G12/06-representations-su2
+        meaning: 'the map from V_m \otimes V_n to V_{m+n-2r} that applies \Omega r times and puts w = z, as T_r'
   - latex: '\Delta\theta'
     meaning: the growth of the angle in one radial period
     volume: C8
@@ -13244,12 +13249,6 @@ symbols:
     meaning: 'the density of a left Haar measure in coordinates of the first kind, as j(X)'
     volume: G12
   # G12 Lie Groups, Chapter 6
-  - latex: 'd(t)'
-    meaning: 'the diagonal matrix with the entries e^{it} and e^{-it} in SU(2), which goes to the turn by 2t about the z-axis'
-    volume: G12
-  - latex: 'r(\beta)'
-    meaning: 'the element of SU(2) that goes to the turn by \beta about the y-axis'
-    volume: G12
   - latex: 'D^{.}(.)'
     meaning: 'the Wigner matrix of g in SU(2) on V_m, as D^m(g)'
     concept: wigner-matrix

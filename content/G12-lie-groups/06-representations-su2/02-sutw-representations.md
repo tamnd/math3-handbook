@@ -7,7 +7,7 @@ In this chapter $dg$ is the Haar measure of a compact group $G$ with total mass 
 ::: definition def:sutw-representation (Continuous representation)
 Let $G$ be a Lie group and $V$ a real or complex vector space of finite dimension. A **continuous representation** of $G$ on $V$ is a continuous homomorphism from $G$ to $GL(V)$. We write $gv$ for the image of $v \in V$ under $g \in G$.
 
-If $V$ is a Hilbert space of infinite dimension, then each $g$ must act by a bounded linear map, with $(gh)v = g(hv)$ and $ev = v$, and the map $g \mapsto gv$ from $G$ to $V$ must be continuous for each $v \in V$.
+If $V$ is a Hilbert space of infinite dimension, then each $g$ must act by a bounded linear map, with $(gh)v = g(hv)$ and $ev = v$. The map $g \mapsto gv$ from $G$ to $V$ must be continuous for each $v \in V$.
 :::
 
 In finite dimension the condition for each $v$ is the same as the first one: apply it to the vectors of a basis. In this chapter each representation has finite dimension, except for the spaces of functions in Section 6.6.

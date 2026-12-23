@@ -139,7 +139,7 @@ Let $V$ be irreducible of finite dimension. The first factor $SU(2) \times 1$ ha
 
 *Part 2.* The kernel of the map onto $SO(4)$ is $\{\pm(1, 1)\}$, and $(-1, -1)$ acts on $V_m \otimes V_n$ by $(-1)^{m+n}$. So the condition is that $m + n$ is even. On $\mathbb{R}^4$, the space of the quaternions, $(p, q)$ acts by $x \mapsto px\bar q$. Here $(-1, 1)$ and $(1, -1)$ act by $-1$. So in each irreducible part of $\mathbb{C}^4$ both $m$ and $n$ are odd, and its dimension is at least $4$. Hence $\mathbb{C}^4 \cong V_1 \otimes V_1$.
 
-*Part 3.* The exchange of the two factors of $(V_1 \otimes V_1) \otimes (V_1 \otimes V_1)$ is the product of the exchange $s$ of the two spaces $V_1$ of the first group and the exchange $s'$ of those of the second one. It is $-1$ exactly where $s = 1$, $s' = -1$ or $s = -1$, $s' = 1$. So
+*Part 3.* The exchange of the two factors of $(V_1 \otimes V_1) \otimes (V_1 \otimes V_1)$ is the product $ss'$. Here $s$ exchanges the two spaces $V_1$ of the first group, and $s'$ those of the second one. The product is $-1$ exactly where one of $s$, $s'$ is $1$ and the other is $-1$. So
 $$ \Lambda^2(V_1 \otimes V_1) = (\operatorname{Sym}^2 V_1 \otimes \Lambda^2 V_1) \oplus (\Lambda^2 V_1 \otimes \operatorname{Sym}^2 V_1) = (V_2 \otimes V_0) \oplus (V_0 \otimes V_2) . $$
 Both parts have the dimension $3$, and they are not isomorphic.
 :::

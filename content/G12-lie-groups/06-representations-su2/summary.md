@@ -17,7 +17,8 @@ title: Summary
 | --- | --- | --- |
 | $\chi_V$, $\chi_m$ | the characters of $V$ and of $V_m$ | @sec:sutw-representations |
 | $V_m$, $p_j$ | the polynomials of degree $m$ in $z_1, z_2$, and their basis | @sec:sutw-irreducible |
-| $d(t)$, $r(\beta)$ | the elements over the turns by $2t$ about the $z$-axis and by $\beta$ about the $y$-axis | @sec:sutw-irreducible |
+| $d(t)$ | the element of $SU(2)$ over the turn by $2t$ about the $z$-axis | @sec:sutw-irreducible |
+| $r(\beta)$ | the element of $SU(2)$ over the turn by $\beta$ about the $y$-axis | @sec:sutw-irreducible |
 | $\Omega$, $T_r$ | the operator on polynomials in $z, w$, and the maps $V_m \otimes V_n \to V_{m+n-2r}$ | @sec:sutw-clebsch-gordan |
 | $L$, $L_S$ | the Laplacian of $\mathbb{R}^3$ and the Laplace-Beltrami operator of $S^2$ | @sec:sutw-harmonics |
 | $\mathcal{P}_l$, $\mathcal{H}_l$ | the homogeneous and the harmonic polynomials of degree $l$ | @sec:sutw-harmonics |
