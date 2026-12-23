@@ -6,9 +6,9 @@ title: CAT(0) groups
 A group $G$ is a **CAT(0) group** if it acts geometrically on some CAT(0) space.
 :::
 
-By @thm:qiso-svarc-milnor such a group is finitely generated. It has only finitely many conjugacy classes of finite subgroups (@cor:catz-finite-subgroups), and for a subgroup $\mathbb{Z}^n$ the space contains a flat $E^n$ (@cor:catz-flat-planes). If $G$ acts geometrically on $X$ and $H$ on $Y$, then $G \times H$ acts geometrically on $X \times Y$. So $G \times H$ is a CAT(0) group too, and so is each subgroup of finite index in $G$.
+By @lem:catz-proper and @thm:qiso-svarc-milnor such a group is finitely generated. It has only finitely many conjugacy classes of finite subgroups (@cor:catz-finite-subgroups), and for a subgroup $\mathbb{Z}^n$ the space contains a flat $E^n$ (@cor:catz-flat-planes). If $G$ acts geometrically on $X$ and $H$ on $Y$, then $G \times H$ acts geometrically on $X \times Y$. So $G \times H$ is a CAT(0) group too, and so is each subgroup of finite index in $G$.
 
-The property is not a quasi-isometry invariant. The fundamental group of the unit tangent bundle of a closed surface of genus $g \geq 2$ is quasi-isometric to $\pi_1(M_g) \times \mathbb{Z}$, which is a CAT(0) group. But it is not one itself [@bridsonhaefliger1999, Section III.$\Gamma$.4]. It is an open question whether each hyperbolic group is a CAT(0) group.
+The property is not a quasi-isometry invariant. The fundamental group of the unit tangent bundle of a closed surface of genus $g \geq 2$ is quasi-isometric to $\pi_1(M_g) \times \mathbb{Z}$, which is a CAT(0) group. But it is not one itself [@bridsonhaefliger1999, Section III.$\Gamma$.4]. Is each hyperbolic group a CAT(0) group? This was an open question for a long time. A preprint of 2026 answers it with no [@openai2026f]. We have not checked the proof.
 
 ## Obstacles
 
@@ -33,7 +33,7 @@ Let $G$ be a CAT(0) group with a finite generating set $S$.
 *The group $BS(1, 2)$.* Suppose that $a, t \in G$ satisfy $tat^{-1} = a^2$. By @eq:catz-conjugate and @prop:catz-axis $\ell(a) = \ell(tat^{-1}) = \ell(a^2) = 2\ell(a)$. So $\ell(a) = 0$, and $a$ has finite order by @prop:catz-geometric. But in $BS(1, 2)$ the element $a$ has infinite order (@prop:wmet-bs-normal).
 :::
 
-The second argument works for each relation $ta^pt^{-1} = a^q$ with $|p| \neq |q|$. So a CAT(0) group has no distorted cyclic subgroup (@def:wmet-distortion).
+The second argument works for each relation $ta^pt^{-1} = a^q$ with $|p| \neq |q|$. By @cor:catz-undistorted a CAT(0) group has no distorted cyclic subgroup (@def:wmet-distortion).
 
 Flat planes give another obstacle, which needs no distortion.
 
@@ -55,7 +55,7 @@ The conjugations by elements of $F$ and the powers of $\varphi$ generate a copy 
 | $\pi_1(M_g)$, $g \geq 2$ | yes | $\mathbb{H}^2$ (@thm:qiso-octagon) |
 | $F_2 \times F_2$ | yes | a product of two trees (@exr:catz-two-trees) |
 | braid group $B_3$ | yes | a tree times a line (@exr:catz-braids) |
-| braid groups $B_n$, $n \leq 6$ | yes | [@haettelkielakschwer2016] |
+| braid groups $B_n$, $n \leq 7$ | yes | [@haettelkielakschwer2016; @jeong2023] |
 | $H$, $BS(1, 2)$ | no | @prop:catz-not-groups |
 | $SL(n, \mathbb{Z})$, $n \geq 3$ | no | contains $H$ |
 | $\operatorname{Aut}(F_2)$ | yes | [@piggottruanewalsh2010] |

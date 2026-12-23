@@ -8,7 +8,7 @@ Take a triangle with equal sides, and go from a corner to the middle of the oppo
 Three triangles with equal sides (top), and the triangle in the plane with the same sides (bottom). The coloured line goes to the midpoint $m$ of a side. In a tree with sides $2$ its length is $1$ instead of $1.732$, and on the unit sphere with sides $\frac\pi2$ it is $1.571$ instead of $1.360$.
 :::
 
-In this chapter a space has nonpositive curvature if no triangle in it is thicker than the plane triangle with the same sides. This condition uses only distances, so it makes sense for trees and for complexes made of polygons. A group that acts on such a space inherits strong properties: finite subgroups fix points, elements of infinite order move along lines, and commuting elements produce flat planes.
+In this chapter a space is called CAT(0) if no triangle in it is thicker than the plane triangle with the same sides. This condition uses only distances, so it makes sense for trees and for complexes made of polygons. A group that acts on such a space inherits strong properties: finite subgroups fix points, elements of infinite order move along lines, and commuting elements produce flat planes.
 
 ## Goals
 

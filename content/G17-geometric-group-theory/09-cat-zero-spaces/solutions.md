@@ -30,7 +30,7 @@ title: Solutions
 :::
 
 ::: answer chk:catz-strips
-1. Let $c'$ be parallel to $c$. By @eq:catz-strip and the strip, the second coordinate of $c'(t)$ is an affine function of $t$. It is bounded, so it is constant. The first coordinate is then a line in $T$ that stays near $c$. Two parallel lines in a tree have the same image. So the parallel lines are the sets $c \times \{ s \}$ with $s \in \mathbb{R}$, and $X_c$ is the plane $c \times \mathbb{R}$.
+1. Let $c'$ be parallel to $c$. Geodesics in $T \times \mathbb{R}$ are unique, so both coordinates of a line have constant speed (@prop:catz-examples, @prop:catz-geodesics). So the second coordinate of $c'(t)$ is an affine function of $t$. It is bounded, so it is constant. The first coordinate is then a line in $T$ that stays near $c$. Two parallel lines in a tree have the same image. So the parallel lines are the sets $c \times \{ s \}$ with $s \in \mathbb{R}$, and $X_c$ is the plane $c \times \mathbb{R}$.
 2. For $g = h$ the set $\operatorname{Min}(h)$ is one line. So $Y$ is a point, $h' = \mathrm{id}$ and $\tau(h) = 1$. The square $h^2$ is the translation by $2$, so $\operatorname{Min}(h^2)$ is the whole plane and $Y = \mathbb{R}$. Here $h'(y) = -y$ and $\tau(h) = 1$.
 :::
 
@@ -108,6 +108,8 @@ $$ aba^{-1}b^{-1}cdc^{-1}d^{-1} . $$
 By @prop:svk-surfaces this is the surface of genus $2$, and all corners of the octagon become one point. The four ends of $p$ and $q$ are corners of the octagon too, so the surface has one vertex. The three squares have $12$ corners there. So the link is one loop of the length $12 \cdot \frac\pi2 = 6\pi$.
 
 Let a closed surface of genus $g$ have $F$ squares, $V$ vertices and $E = 2F$ edges. Then $V - E + F = V - F = 2 - 2g$. If at least five squares meet at each vertex, then $4F \geq 5V$. So $4(V + 2g - 2) \geq 5V$, that is $V \leq 8(g - 1)$. For genus $2$ there are at most $8$ vertices.
+
+The number is attained. For genus $2$ glue ten squares along the words $abcd$, $AeCf$, $ghij$, $kHIl$, $mnop$, $FLqr$, $RMNs$, $OtGD$, $PEJT$ and $KBSQ$, where a capital letter is the inverse of the small one. There are $8$ vertices with five squares at each. A connected covering with $g - 1$ sheets is a surface of genus $g$ with $8(g - 1)$ vertices.
 :::
 
 ::: solution exr:catz-two-trees
@@ -173,7 +175,7 @@ The file `centre.go` in `examples/G17/catzero` has both spaces, and the test `Te
 | random tree | $15$ | $15$ |
 | $\mathbb{H}^2$ | $2.998$ | $2.996$ |
 
-In the tree the two numbers are equal, as shown in Section 9.9. In $\mathbb{H}^2$ the point $x$ comes from @alg:catz-centre with $10{,}000$ steps for the points near the rim, and $R(x) = 2.9981$. The radius is at least half of the largest distance, which is $2.9963$. So the circumradius lies between these two numbers.
+In the tree the two numbers are equal, as shown in Section 9.9. In $\mathbb{H}^2$ the point $x$ comes from @alg:catz-centre with $10{,}000$ steps for the points near the rim, and $R(x) = 2.9981$. The radius is at least half of the largest distance, which is $2.9963$. So the circumradius lies between these two numbers. With $10^6$ steps $R(x) = 2.9979$.
 :::
 
 ::: solution exr:catz-lean-cn
