@@ -17,7 +17,7 @@ assert all(len(u & v) <= 1 for u, v in combinations(LINES.values(), 2))
 ALT = ("Three panels, each with the nine points of a 3 by 3 grid and three lines in three styles. In the first the lines are "
        "horizontal. In the second they rise with slope 1, and in the third they fall with slope 1, and a line that leaves "
        "the square comes back on the opposite side.")
-STYLE = {0: ("accent", "solid"), 1: ("series2", "dashed"), 2: ("series3", "dotted")}
+STYLE = {0: ("series1", "solid"), 1: ("series2", "dashed"), 2: ("series3", "dotted")}
 
 
 def pieces(z, s):

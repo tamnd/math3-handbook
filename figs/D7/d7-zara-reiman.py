@@ -36,7 +36,7 @@ def reiman(c):
     for n, z in enumerate(Z, 1):
         c.point((n, z), color="ink", r=1.7)
         if n in RING:
-            c.point((n, z), color="accent", r=3.6, hollow=True)
+            c.point((n, z), color="series1", r=3.6, hollow=True)
             c.point((n, z), color="ink", r=1.7)
     c.label((17.2, bound(17.2)), r"\frac{n}{2}\left(1 + \sqrt{4n - 3}\right)", pos="above left", size="footnotesize",
             color="series2")

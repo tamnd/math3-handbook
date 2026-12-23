@@ -24,7 +24,7 @@ ALT = ("A board with 3 by 3 cells for x and y from 0 to 2. The cell (0, 0) has t
 def norm_field(c):
     for (x, y), v in N.items():
         if v:
-            c.region(cell(x, y, 1.0), color="accent" if v == 1 else "series2", k=0.72)
+            c.region(cell(x, y, 1.0), color="series1" if v == 1 else "series2", k=0.72)
         c.label((x, y), str(v), pos="center")
     for i in range(4):
         c.segment((i - 0.5, -0.5), (i - 0.5, 2.5), color="ink", width=0.6)

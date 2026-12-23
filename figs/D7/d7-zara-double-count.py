@@ -23,7 +23,7 @@ ALT = ("Three panels. First, a board with 4 rows and 5 columns, whose columns ha
 
 @figure("d7-zara-double-count", size=(FULL, 1.75), panels=3, aspect="equal", alt=ALT)
 def double_count(a, b, c):
-    board(a, COLS, 4)
+    board(a, COLS, 4, color="series1")
     for j, col in enumerate(COLS, 1):
         for i in range(1, 5):
             b.point((j, 5 - i), r=2.0, hollow=i not in col, color="ink" if i in col else "muted")
@@ -31,7 +31,7 @@ def double_count(a, b, c):
             y0, y1 = 5 - u, 5 - v
             bulge = 0.34 if v - u == 1 else 0.62
             pts = [(j + 4 * bulge * t * (1 - t), y0 + (y1 - y0) * t) for t in [i / 24 for i in range(25)]]
-            b.curve(pts, color="accent" if (u, v) == (1, 2) else "series2", width=1.2)
+            b.curve(pts, color="series1" if (u, v) == (1, 2) else "series2", width=1.2)
         b.label((j, 5.0), str(j), pos="center", size="footnotesize", color="muted")
     for i in range(1, 5):
         b.label((0.4, 5 - i), str(i), pos="center", size="footnotesize", color="muted")
@@ -39,6 +39,6 @@ def double_count(a, b, c):
         y = 4.4 - 0.76 * k
         c.label((0.3, y), f"{p[0]}{p[1]}", pos="center", size="footnotesize")
         for t in range(COUNT[p]):
-            col = "accent" if p == (1, 2) else "series2"
+            col = "series1" if p == (1, 2) else "series2"
             c.region(cell(1.1 + 0.75 * t, y, 0.56), color=col, k=0.35)
         c.label((3.2, y), str(COUNT[p]), pos="center", size="footnotesize")

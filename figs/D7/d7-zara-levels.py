@@ -58,12 +58,12 @@ def levels(a, b):
     for u, v in TREE:
         a.segment(pos[u], pos[v], color="series2", width=1.6 if (u, v) in UP else 0.8)
     for u, v in zip(PATH, PATH[1:]):
-        a.segment(pos[u], pos[v], color="accent", width=2.2)
+        a.segment(pos[u], pos[v], color="series1", width=2.2)
     for v, p in pos.items():
         a.point(p, r=2.2)
     for v, where in (("x", "below"), ("y", "below"), ("z", "above"), ("a", "below"), ("b", "below")):
         a.label(pos[v], v, pos=where, size="footnotesize")
-    a.label((4.05, 1.0), "P", pos="right", size="footnotesize", color="accent")
+    a.label((4.05, 1.0), "P", pos="right", size="footnotesize", color="series1")
 
     def lg(t):
         return math.log10(t)
@@ -71,9 +71,9 @@ def levels(a, b):
     b.axes(0, 6.6, 0, 2.5, xlabel="i", ylabel=r"\lvert V_i \rvert", xticks=[1, 2, 3, 4, 5, 6], yticks=[0, 1, 2],
            yticklabels=["1", "10", "100"], zero="0")
     b.segment((1, lg(5)), (3.9, lg(5) + 2.9 * lg(4)), color="series2", dash="dashed", width=0.9)
-    b.curve([(i, lg(s)) for i, s in enumerate(SIZE)], color="accent", width=0.8)
+    b.curve([(i, lg(s)) for i, s in enumerate(SIZE)], color="series1", width=0.8)
     for i, s in enumerate(SIZE):
-        b.point((i, lg(s)), color="accent", r=2.0)
+        b.point((i, lg(s)), color="series1", r=2.0)
         if i:
             b.label((i, lg(s)), str(s), pos={1: "below right", 2: "below right", 3: "below right", 4: "above right"}.get(
                 i, "above right"), size="scriptsize")
