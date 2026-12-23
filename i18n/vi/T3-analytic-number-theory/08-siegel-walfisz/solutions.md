@@ -105,7 +105,7 @@ Nếu ta tính được $C$, thì ta cũng tính được hằng số này.
 Đặt $L = \log x$. Với $L < 2^{A + 1} + 2$, cả hai vế bị chặn bởi một hằng số phụ thuộc vào $A$. Vậy cho $L \ge 2^{A + 1} + 2$ và $q \le L^A$. Phép lấy tổng từng phần cho
 $$ \pi(x; q, a) = \frac{\theta(x; q, a)}{\log x} + \int_2^x \frac{\theta(t; q, a)}{t \log^2 t} \, dt . $$
 
-*Phạm vi của $t$.* Với $\sqrt x \le t \le x$, ta có $\log t \ge \frac L2 \ge 2^A$. Vậy $q \le L^A \le 2^A (\log t)^A \le (\log t)^{A + 1}$. Công thức cho $\theta$ với $A + 1$ thay cho $A$ cho $\theta(t; q, a) = \frac{t}{\varphi(q)} + O_A\big( t e^{-\kappa \sqrt{\log t}} \big)$. Hằng số $\kappa$ là như nhau với $A$ và $A + 1$.
+*Phạm vi của $t$.* Với $\sqrt x \le t \le x$, ta có $\log t \ge \frac L2 \ge 2^A$. Vậy $q \le L^A \le 2^A (\log t)^A \le (\log t)^{A + 1}$. Theo công thức của $\theta$ với $A + 1$ thay cho $A$, ta có $\theta(t; q, a) = \frac{t}{\varphi(q)} + O_A\big( t e^{-\kappa \sqrt{\log t}} \big)$. Hằng số $\kappa$ là như nhau với $A$ và $A + 1$.
 
 *Khi $t$ nhỏ.* Với $2 \le t \le \sqrt x$, cả $\theta(t; q, a)$ và $\frac{t}{\varphi(q)}$ đều là $O(t)$. Vậy phần này của tích phân, với hàm nào trong hai hàm đó cũng vậy, là $O\big( \int_2^{\sqrt x} \frac{dt}{\log^2 t} \big) = O(\sqrt x)$.
 
@@ -269,7 +269,7 @@ Bước cuối chỉ giữ lại $n = 1$. Bây giờ cho $f$ chỉnh hình với
 
 *Trường hợp 1.* Giả sử không $L(s, \chi)$ nào với $\chi$ nguyên thủy thực có một không điểm trong $[1 - \delta, 1)$. Lấy $f = \zeta(s) L(s, \chi)$ và $\beta = 1 - \delta$. Khi đó $f(\beta) < 0$. Theo @prop:anch-convexity và @thm:anzf-convexity, $f(i\tau) = O\big( q^{3/4} (|\tau| + 2)^{3/2} \big)$. Mẫu số ít nhất là $c_\delta (|\tau| + 1)^5$ trên đường thẳng mới. Vậy tích phân mới là $O_\delta(q^{3/4} x^{-7/8})$. Với $x = Bq$ và một $B$ lớn phụ thuộc vào $\delta$, nó nhỏ hơn $\frac{1}{768}$. Vậy ta còn lại $\frac{\lambda x^\delta}{\delta} \ge \frac{1}{768}$. Do đó $L(1, \chi) \ge c(\varepsilon) q^{-\delta}$, với một hằng số mà ta tính được.
 
-*Trường hợp 2.* Giả sử $L(\beta, \chi_1) = 0$ với một đặc trưng nguyên thủy thực $\chi_1$ modulo $q_1$ và một $\beta \in [1 - \delta, 1)$. Ta cố định $\chi_1$ và $\beta$. Với một đặc trưng nguyên thủy thực $\chi \neq \chi_1$ modulo $q$, cho $f = F$ là tích của bốn hàm. Theo @lem:ansg-four-factors, nó có các tính chất mà ta cần, và $F(\beta) = 0$. Đặc trưng $\chi_1 \chi$ được cảm sinh từ một đặc trưng nguyên thủy với môđun không vượt quá $q_1 q$. Các thừa số thêm vào tại các số nguyên tố $p \mid q_1 q$ không vượt quá $2$ mỗi thừa số trên đường thẳng $\sigma = 0$, tổng cộng là $O\big( (q_1 q)^{1/12} \big)$. Vậy các cận theo tính lồi với $\frac{1}{12}$ thay cho $\varepsilon$ cho $F(i\tau) = O_{q_1}\big( q^{5/4} (|\tau| + 2)^{7/3} \big)$. Tích phân mới là $O_{q_1, \beta}(q^{5/4} x^{-7/8})$. Với $x = Bq^2$ và một $B$ lớn phụ thuộc vào $q_1$ và $\beta$, nó nhỏ hơn $\frac{1}{768}$. Do đó
+*Trường hợp 2.* Giả sử $L(\beta, \chi_1) = 0$ với một đặc trưng nguyên thủy thực $\chi_1$ modulo $q_1$ và một $\beta \in [1 - \delta, 1)$. Ta cố định $\chi_1$ và $\beta$. Với một đặc trưng nguyên thủy thực $\chi \neq \chi_1$ modulo $q$, cho $f = F$ là tích của bốn hàm. Theo @lem:ansg-four-factors, nó có các tính chất mà ta cần, và $F(\beta) = 0$. Đặc trưng $\chi_1 \chi$ được cảm sinh từ một đặc trưng nguyên thủy với môđun không vượt quá $q_1 q$. Trên đường thẳng $\sigma = 0$, mỗi thừa số thêm vào tại một số nguyên tố $p \mid q_1 q$ không vượt quá $2$, và tích của chúng là $O\big( (q_1 q)^{1/12} \big)$. Vậy các cận theo tính lồi với $\frac{1}{12}$ thay cho $\varepsilon$ cho $F(i\tau) = O_{q_1}\big( q^{5/4} (|\tau| + 2)^{7/3} \big)$. Tích phân mới là $O_{q_1, \beta}(q^{5/4} x^{-7/8})$. Với $x = Bq^2$ và một $B$ lớn phụ thuộc vào $q_1$ và $\beta$, nó nhỏ hơn $\frac{1}{768}$. Do đó
 $$ L(1, \chi_1) \, L(1, \chi) \, L(1, \chi_1 \chi) = \lambda \ge \frac{1 - \beta}{768} \, (B q^2)^{-\delta} . $$
 Ta chia cho $L(1, \chi_1) L(1, \chi_1 \chi) = O_{q_1}(\log 2q)$, và $q^{-2\delta} \ge q^{-\varepsilon/2}$. Vậy $L(1, \chi) \ge C q^{-\varepsilon}$. Đặc trưng $\chi_1$ chỉ cần một hằng số nhỏ hơn.
 :::
@@ -290,7 +290,7 @@ Lệnh `go test -v ./T3/siegel -args -long` trong `examples` tính mọi số l�
 | $-166147$ | $29$ | $0.22351$ | $0.5558$ |
 | $-546067$ | $51$ | $0.21682$ | $0.5596$ |
 
-Số $-163$ thấp hơn mọi số khác rất nhiều. Các giá trị tiếp theo trải khắp phạm vi này, nằm giữa $0.52$ và $0.56$, và chúng không giảm khi $|D|$ tăng. Điều này phù hợp với một cận dưới có độ lớn $\frac{1}{\log \log |D|}$. Một bảng tới $10^6$ không chứng minh được một cận như vậy, và $\log \log 10^6$ chỉ là $2.63$.
+Giá trị tại $-163$ thấp hơn mọi giá trị khác rất nhiều. Các giá trị tiếp theo rải khắp phạm vi tìm kiếm, nằm giữa $0.52$ và $0.56$, và chúng không giảm khi $|D|$ tăng. Điều này phù hợp với một cận dưới có độ lớn $\frac{1}{\log \log |D|}$. Một bảng tới $10^6$ không chứng minh được một cận như vậy, và $\log \log 10^6$ chỉ là $2.63$.
 :::
 
 ::: solution exr:ansg-lean

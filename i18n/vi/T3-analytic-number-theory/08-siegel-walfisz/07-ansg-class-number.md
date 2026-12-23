@@ -22,7 +22,7 @@ Từ $4ac = b^2 + |D| \le a^2 + |D|$ và $c \ge a$, ta được $a \le \sqrt{|D|
 
 Công thức giải tích cho số lớp của Dirichlet nối phép đếm này với một giá trị của hàm L. Với mọi biệt thức cơ bản $D < -4$
 $$ L(1, \chi_D) = \frac{\pi \, h(D)}{\sqrt{|D|}} . $$ {#eq:ansg-class-formula}
-Với $D = -3$ và $D = -4$, ta có $h(D) = 1$, và phải chia vế phải cho $3$ và cho $2$. Ta trích dẫn công thức này. Với $D = -163$, nó cho $\frac{\pi}{\sqrt{163}} = 0.246069\dots$, và với $D = -23$, nó cho $\frac{3 \pi}{\sqrt{23}} = 1.965202\dots$ Gói Go so sánh hai vế với mười chữ số.
+Với $D = -3$ và $D = -4$, ta có $h(D) = 1$, và phải chia vế phải lần lượt cho $3$ và cho $2$. Ta trích dẫn công thức này. Với $D = -163$, nó cho $\frac{\pi}{\sqrt{163}} = 0.246069\dots$, và với $D = -23$, nó cho $\frac{3 \pi}{\sqrt{23}} = 1.965202\dots$ Gói Go so sánh hai vế với mười chữ số.
 
 ## Số lớp tiến ra vô cùng
 
@@ -36,7 +36,7 @@ Vậy $h(D) \to \infty$ khi $D \to -\infty$, và mỗi số $h$ là số lớp c
 Theo @eq:ansg-class-formula, $h(D) \ge \frac{\sqrt{|D|}}{\pi} L(1, \chi_D)$ với mọi $D < 0$, và dấu bằng xảy ra khi $D < -4$. Đặc trưng $\chi_D$ là thực và nguyên thủy modulo $|D|$. Vậy @thm:ansg-siegel cho khẳng định.
 :::
 
-Theo chiều kia, @exr:ansg-upper-l-one cho $h(D) \le \frac{\sqrt{|D|}}{\pi} (\log |D| + 2)$ với $D < -4$. Vậy $\log h(D) \sim \frac12 \log |D|$. @fig:ansg-class-number cho thấy sự tăng này.
+Theo chiều ngược lại, @exr:ansg-upper-l-one cho $h(D) \le \frac{\sqrt{|D|}}{\pi} (\log |D| + 2)$ với $D < -4$. Vậy $\log h(D) \sim \frac12 \log |D|$. @fig:ansg-class-number cho thấy sự tăng này.
 
 ::: figure fig:ansg-class-number {fig=t3-ansg-class-number width=0.95}
 Số lớp $h(D)$ với các biệt thức cơ bản $-2000 \le D < 0$ (các chấm) và đường cong $\frac{\sqrt{|D|}}{\pi}$ (nét đứt). Một chấm nằm trên đường cong nếu $L(1, \chi_D) = 1$. Các vòng tròn đánh dấu chín biệt thức với $h(D) = 1$.
@@ -56,7 +56,7 @@ $$ h(D) \ge \frac1C \, \log |D| \, \prod_{\substack{p \mid D \\ p \neq P}} \Big(
 trong đó $P$ là ước nguyên tố lớn nhất của $D$. Ta có thể lấy $C = 7000$.
 :::
 
-Ta không chứng minh định lý này. Phát biểu và hằng số có trong [@oesterle1985, Théorème 1 và Mục 5.1]. Cận này nhỏ hơn cận của Siegel rất nhiều: nó là một lôgarit thay cho gần bằng $\sqrt{|D|}$. Nhưng nó để lại một phép tìm kiếm hữu hạn. Với một cận như vậy và một số ý tưởng khác, M. Watkins tìm được mọi $D$ với $h(D) \le 100$ [@watkins2004].
+Ta không chứng minh định lý này. Phát biểu và hằng số có trong [@oesterle1985, Théorème 1 và Mục 5.1]. Cận này nhỏ hơn cận của Siegel rất nhiều: nó chỉ là một lôgarit, còn cận của Siegel gần bằng $\sqrt{|D|}$. Nhưng với nó, ta chỉ còn phải tìm trong một phạm vi hữu hạn. Với một cận như vậy và một số ý tưởng khác, M. Watkins tìm được mọi $D$ với $h(D) \le 100$ [@watkins2004].
 
 ::: check chk:ansg-class-number
 1. Tìm mọi dạng rút gọn với $D = -15$.

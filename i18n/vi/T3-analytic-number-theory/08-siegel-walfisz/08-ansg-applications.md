@@ -64,7 +64,7 @@ $$ \theta(x; q, a) \ge \frac{x}{\varphi(q)} - K_1 x e^{-\kappa \sqrt{\log x}} \g
 Dấu ngoặc cuối cùng tiến tới $1$ khi $q \to \infty$. Vậy có một $q_0(\varepsilon)$ sao cho $\theta(x; q, a) > 0$ với mọi $q \ge q_0(\varepsilon)$, và lớp này chứa một số nguyên tố $p \le x$. Với hữu hạn lớp có $q < q_0(\varepsilon)$, ta dùng @thm:anpr-dirichlet và lấy $K(\varepsilon)$ đủ lớn.
 :::
 
-Kết quả này còn rất xa sự thật. Với $q = 100$, số lớn nhất trong $40$ số nguyên tố nhỏ nhất là $487$. Với $q = 163$, số đó là $4451$, lớn hơn $q \log^2 q = 4229.2$ một chút. @fig:ansg-least-prime cho thấy điều này với mọi $q \le 300$.
+Kết quả này còn rất xa sự thật. Với $q = 100$, có $40$ lớp, và số lớn nhất trong các số nguyên tố nhỏ nhất của các lớp này là $487$. Với $q = 163$, số đó là $4451$, lớn hơn $q \log^2 q = 4229.2$ một chút. @fig:ansg-least-prime cho thấy điều này với mọi $q \le 300$.
 
 ::: figure fig:ansg-least-prime {fig=t3-ansg-least-prime width=0.95}
 Với mỗi $q$ từ $3$ đến $300$: số lớn nhất trong các số nguyên tố nhỏ nhất của các lớp nguyên tố cùng nhau với $q$ (các chấm), và hàm $q \log^2 q$ (nét đứt). Có $18$ trong $298$ chấm nằm phía trên đường cong.

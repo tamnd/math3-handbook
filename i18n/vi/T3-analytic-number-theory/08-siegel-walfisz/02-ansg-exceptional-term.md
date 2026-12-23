@@ -53,7 +53,7 @@ Tổng cộng, các không điểm này đóng góp $O\big( L x e^{-\frac c3 \sq
 *Không điểm ngoại lệ.* Theo @thm:anzr-characters, nhiều nhất một trong các đặc trưng modulo $q$ có không điểm ngoại lệ, và không điểm này là đơn. Nó lớn hơn $\frac12$, nên nó nằm trong tổng ứng với đặc trưng $\chi_1$ của nó. Ở đó nó cho $-\frac{x^{\beta_1}}{\beta_1}$. Trong @eq:ansg-average, số hạng này được nhân với thừa số $\frac{\overline{\chi_1(a)}}{\varphi(q)} = \frac{\chi_1(a)}{\varphi(q)}$, vì $\chi_1$ là thực.
 :::
 
-Sai số không chứa thừa số $\frac{1}{\varphi(q)}$. Vậy định lý chỉ có nội dung khi $\varphi(q)$ nhỏ hơn $e^{\kappa \sqrt{\log x}}$. Với $\kappa \le \frac{c}{8} < \frac{1}{32000}$, đây là một phạm vi nhỏ với mọi $x$ mà bạn sẽ có lúc viết ra.
+Sai số không chứa thừa số $\frac{1}{\varphi(q)}$. Vậy định lý chỉ có nội dung khi $\varphi(q)$ nhỏ hơn $e^{\kappa \sqrt{\log x}}$. Với $\kappa \le \frac{c}{8} < \frac{1}{32000}$, đây là một phạm vi nhỏ với mọi $x$ mà bạn có thể sẽ viết ra.
 
 ## Chỉ một họ môđun là xấu
 

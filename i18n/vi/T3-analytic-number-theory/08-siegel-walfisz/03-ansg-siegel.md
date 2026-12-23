@@ -10,7 +10,7 @@ Một không điểm của $L(s, \chi)$ gần $1$ luôn đi cùng với một gi
 
 ## Tích của bốn chuỗi
 
-Trong Mục 6.6, hai đặc trưng thực đã cho sự đẩy của các không điểm. Ta lại lấy bốn hàm đó, nhưng lần này là chính các hàm chứ không phải đạo hàm lôgarit của chúng. Với $D = -3$ và $D = -4$, tích này bắt đầu bằng
+Trong Mục 6.6, hai đặc trưng thực đã cho sự đẩy giữa các không điểm. Ta lại lấy bốn hàm đó, nhưng lần này là chính các hàm chứ không phải đạo hàm lôgarit của chúng. Với $D = -3$ và $D = -4$, tích này bắt đầu bằng
 $$ \zeta(s) \, L(s, \chi_{-3}) \, L(s, \chi_{-4}) \, L(s, \chi_{-3} \chi_{-4}) = 1 + \frac{1}{4^s} + \frac{1}{9^s} + \frac{4}{13^s} + \frac{1}{16^s} + \frac{2}{25^s} + \cdots $$
 Mỗi số nguyên tố $p \equiv 1 \pmod{12}$ có hệ số $4$, và mọi số nguyên tố khác có hệ số $0$ (@fig:ansg-four-factors).
 

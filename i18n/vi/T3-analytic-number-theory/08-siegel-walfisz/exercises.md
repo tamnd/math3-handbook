@@ -75,11 +75,11 @@ Hãy tìm mười giá trị nhỏ nhất của $L(1, \chi_D) \log \log |D|$ v�
 :::
 
 ::: exercise exr:ansg-lean {level=2 lean=true}
-Cho $f(i) > 0$ với mọi $i$ trong một tập $I$, và cho $A$ là một mệnh đề. Nếu $A$ đúng, thì có một $C > 0$ với $f(i) \ge C$ với mọi $i$. Nếu $A$ sai, thì có một $C$ như vậy cho mọi $i$ trừ một $i_0$. Hãy chứng minh trong Lean rằng có một $C > 0$ với $f(i) \ge C$ với mọi $i$. Chứng minh dùng ở chỗ nào việc $A$ hoặc đúng hoặc sai?
+Cho $f(i) > 0$ với mọi $i$ trong một tập $I$, và cho $A$ là một mệnh đề. Nếu $A$ đúng, thì có một $C > 0$ sao cho $f(i) \ge C$ với mọi $i$. Nếu $A$ sai, thì có một $C$ như vậy cho mọi $i$ trừ một $i_0$. Hãy chứng minh trong Lean rằng có một $C > 0$ sao cho $f(i) \ge C$ với mọi $i$. Chứng minh dùng ở chỗ nào việc $A$ hoặc đúng hoặc sai?
 :::
 
 ## Thảo luận
 
 - Bạn biết những định lý nào khác nói rằng “có một hằng số” hoặc “chỉ có hữu hạn”? Chứng minh của chúng có cho một con số không?
 - Giả sử một máy tính kiểm tra mọi đặc trưng thực $\chi$ modulo $q \le 10^{10}$ và không tìm thấy không điểm nào của $L(s, \chi)$ trong $[0.99, 1)$. Những khẳng định nào của chương này trở nên tốt hơn?
-- *Dự án:* sửa chương trình Go để nó đếm số cách viết $n$ thành tổng của một số nguyên tố và một tích của một số chính phương với một số nguyên tố. Hãy đoán một số hạng chính, và thử nó.
+- *Dự án:* sửa chương trình Go để nó đếm số cách viết $n$ thành tổng của một số nguyên tố và một tích của một số chính phương với một số nguyên tố. Hãy đoán một số hạng chính, và kiểm tra nó.

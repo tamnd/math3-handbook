@@ -43,7 +43,7 @@ Trường hợp xấu là một không điểm có thể tồn tại mà không 
 
 ## Nhiều nhất một ngoại lệ
 
-Điều chưa biết có thể xấu đến mức nào? Nếu hai đặc trưng cùng vi phạm một cận với một hằng số tốt, thì đặc trưng thứ nhất sẽ lộ ra trước đặc trưng thứ hai. Ý tưởng này của Tatuzawa làm cho hằng số trở thành tường minh, với cái giá là một ngoại lệ.
+Điều chưa biết có thể xấu đến mức nào? Nếu hai đặc trưng cùng vi phạm một cận với một hằng số tốt, thì đặc trưng thứ nhất sẽ để đặc trưng thứ hai nhìn thấy mình. Ý tưởng này của Tatuzawa làm cho hằng số trở thành tường minh, với cái giá là một ngoại lệ.
 
 ::: theorem thm:ansg-tatuzawa (Tatuzawa)
 Cho $0 < \varepsilon \le 1$. Khi đó, với mọi đặc trưng nguyên thủy thực $\chi$ có môđun $q > 1$, trừ nhiều nhất một ngoại lệ,
