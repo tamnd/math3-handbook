@@ -1,7 +1,7 @@
 ---
 title: Hai ví dụ chi tiết
 source: content/A5-galois-theory/06-galois-fundamental-theorem/05-ftgt-worked.md
-source_hash: "6c9a45ad"
+source_hash: "b6d13736"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một tổng quỹ đạo có thể thất bại vì nằm trong một trường
 
 ## Trường của √2 và √3
 
-::: proposition prop:ftgt-v4 (Các trường của Q(√2, √3))
+::: proposition prop:ftgt-v4 (Các trường của Q(√2, √3)) {lean="none: phát biểu liệt kê các trường trung gian của một mở rộng cụ thể của Q, một phép tính mà Mathlib không thực hiện"}
 Cho $L = \mathbb{Q}(\sqrt 2, \sqrt 3)$ với nhóm $V_4 = \{1, \sigma, \tau, \sigma\tau\}$, trong đó $\sigma$ đổi dấu $\sqrt 2$ và $\tau$ đổi dấu $\sqrt 3$. Các trường trung gian của nó đúng là năm trường
 $$ L = \mathbb{Q}(\sqrt 2 + \sqrt 3), \quad \mathbb{Q}(\sqrt 3) = L^{\langle\sigma\rangle}, \quad \mathbb{Q}(\sqrt 2) = L^{\langle\tau\rangle}, \quad \mathbb{Q}(\sqrt 6) = L^{\langle\sigma\tau\rangle}, \quad \mathbb{Q} . $$
 Cả năm trường đều Galois trên $\mathbb{Q}$.
@@ -58,7 +58,7 @@ Mệnh đề chứng minh điều mà @fig:fext-sqrt2-sqrt3-lattice của Chươ
 
 ## Trường của căn bậc ba của 2
 
-::: proposition prop:ftgt-s3 (Các trường của Q(∛2, ω))
+::: proposition prop:ftgt-s3 (Các trường của Q(∛2, ω)) {lean="none: phát biểu liệt kê các trường trung gian của một mở rộng cụ thể của Q, một phép tính mà Mathlib không thực hiện"}
 Cho $\theta = \sqrt[3]{2}$ và $L = \mathbb{Q}(\theta, \omega)$ với nhóm $S_3 = \langle\rho, \kappa\rangle$ như trong @ex:ftgt-four-groups. Sáu nhóm con và các trường cố định của chúng là
 $$ \{1\} \leftrightarrow L, \quad \langle\kappa\rangle \leftrightarrow \mathbb{Q}(\theta), \quad \langle\rho\kappa\rangle \leftrightarrow \mathbb{Q}(\omega^2\theta), \quad \langle\rho^2\kappa\rangle \leftrightarrow \mathbb{Q}(\omega\theta), \quad \langle\rho\rangle \leftrightarrow \mathbb{Q}(\omega), \quad S_3 \leftrightarrow \mathbb{Q} . $$
 Các trường $\mathbb{Q}$, $\mathbb{Q}(\omega)$ và $L$ là Galois trên $\mathbb{Q}$, còn ba trường bậc ba thì không.

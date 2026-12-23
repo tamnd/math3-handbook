@@ -14,7 +14,7 @@ of degree $m = [S_n : H]$.
 
 Any $\sigma \in S_n$ permutes the cosets $\tau_kH$ by left multiplication. So the coefficients of $R_F$ are symmetric polynomials in the $\alpha_i$, and they lie in $K$ by @cor:splf-symmetric-roots. For $F = \delta = \prod_{i<j}(x_i - x_j)$ the stabilizer is $A_n$, the cosets give $\pm\delta$, and $R_F = y^2 - \delta^2$, which is $y^2 - \Delta$ for monic $f$. For $F = x_1x_2 + x_3x_4$ the stabilizer is the $D_4$ of @sec:cgal-quartics, and $R_F$ is the resolvent cubic.
 
-::: proposition prop:cgal-resolvent-root (What a rational root of a resolvent says)
+::: proposition prop:cgal-resolvent-root (What a rational root of a resolvent says) {lean="none: the statement needs the action of the group of f on the roots in a fixed order, and the proof is left to a later pass"}
 In @def:cgal-resolvent, let $G \leq S_n$ be the group of $f$, acting by $\sigma(\alpha_i) = \alpha_{\sigma(i)}$.
 
 1. If $G \subseteq \tau H\tau^{-1}$ for some $\tau \in S_n$, then $(\tau F)(\alpha)$ is a root of $R_F$ in $K$.
@@ -34,7 +34,7 @@ The second part needs a simple root. If $R_F$ has a repeated root, one changes t
 
 Number the roots of a quintic by $\mathbb{Z}/5$, as $\alpha_0, \dots, \alpha_4$. Chapter 8 met the group $F_{20}$ of the maps $k \mapsto ak + b$ of $\mathbb{Z}/5$ with $a \neq 0$, as the group of $x^5 - 2$ (@prop:kumm-x5-minus-2). It is solvable: the translations $k \mapsto k + b$ form a normal subgroup $C_5$ with quotient $(\mathbb{Z}/5)^\times \cong C_4$. Its subgroup $D_5$ of the maps $k \mapsto \pm k + b$ has order 10.
 
-::: proposition prop:cgal-quintic-f20 (The solvable transitive groups of degree 5)
+::: proposition prop:cgal-quintic-f20 (The solvable transitive groups of degree 5) {lean="none: the statement needs the transitive subgroups of S_5 and Galois's criterion in both directions, which are not in Mathlib"}
 A transitive subgroup of $S_5$ other than $A_5$ and $S_5$ lies in a conjugate of $F_{20}$. In particular, an irreducible quintic over a field of characteristic 0 is solvable by radicals exactly when its group lies in a conjugate of $F_{20}$.
 :::
 
@@ -50,7 +50,7 @@ A resolvent detects $F_{20}$. Let
 $$ s_1 = \sum_{k \in \mathbb{Z}/5} x_kx_{k+1}, \qquad s_2 = \sum_{k \in \mathbb{Z}/5} x_kx_{k+2}, \qquad F = (s_1 - s_2)^2 . $$
 A map $k \mapsto ak + b$ with $a = \pm 1$ keeps the pairs at distance 1, so it fixes $s_1$ and $s_2$. With $a = \pm 2$ it swaps distance 1 and distance 2, so it swaps $s_1$ and $s_2$. So $F_{20}$ fixes $F$. The stabilizer of $F$ is then $F_{20}$ or $S_5$, since no subgroup lies strictly between them. Such a subgroup would have order 40 or 60, and the proof above excludes 40, while the only subgroup of order 60 is $A_5$, which does not contain the 4-cycle $k \mapsto 2k$. And $F$ is not symmetric: it is $25$ at $(1, 2, 3, 0, 0)$ and $1$ at $(1, 0, 3, 2, 0)$. So the stabilizer is $F_{20}$, and $R_F$ has degree 6.
 
-::: proposition prop:cgal-sextic-resolvent (The sextic resolvent of a quintic)
+::: proposition prop:cgal-sextic-resolvent (The sextic resolvent of a quintic) {lean="none: the statement rests on the transitive subgroups of S_5 and on Galois's criterion in both directions, which are not in Mathlib"}
 Let $f \in K[x]$ be an irreducible quintic over a field of characteristic 0, and let $R_F$ be its resolvent for the $F$ above, the *sextic resolvent*. If $f$ is solvable by radicals, then $R_F$ has a root in $K$. If $R_F$ has a simple root in $K$, then $f$ is solvable by radicals.
 :::
 

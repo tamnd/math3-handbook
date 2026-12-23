@@ -1,7 +1,7 @@
 ---
 title: Nhóm Galois
 source: content/A5-galois-theory/07-cyclotomic/04-cycl-galois.md
-source_hash: "7afb936f"
+source_hash: "00a26c50"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Vậy $\mathbb{Q}(\zeta_8)$ có ba trường con bậc hai $\mathbb{Q}(\sqrt 2)$
 
 Các trường chia đường tròn với các cấp khác nhau khớp với nhau theo ước chung lớn nhất và bội chung nhỏ nhất.
 
-::: proposition prop:cycl-compositum (Trường hợp thành và giao của các trường chia đường tròn)
+::: proposition prop:cycl-compositum (Trường hợp thành và giao của các trường chia đường tròn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $m, n \geq 1$, $d = \gcd(m, n)$ và $l = \operatorname{lcm}(m, n)$. Khi đó $\mathbb{Q}(\zeta_m)\mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_l)$ và $\mathbb{Q}(\zeta_m) \cap \mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_d)$.
 :::
 

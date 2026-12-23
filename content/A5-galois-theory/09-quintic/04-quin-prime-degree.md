@@ -20,7 +20,7 @@ The hypothesis on the roots cannot be weakened to "some nonreal roots". With fou
 
 For every prime $p \ge 5$ there is an irreducible polynomial of degree $p$ with exactly $p - 2$ real roots. The construction starts from a polynomial whose real roots are known exactly and then moves it down a little.
 
-::: proposition prop:quin-build-prime (Polynomials with group $S_p$)
+::: proposition prop:quin-build-prime (Polynomials with group $S_p$) {lean="none: the proof is long and is left to a later pass"}
 Let $p \ge 5$ be prime and $m = (p - 3)/2$. Put
 $$
 g(x) = (x^2 + 2)\, x\, (x^2 - 2^2)(x^2 - 4^2) \cdots (x^2 - (2m)^2),

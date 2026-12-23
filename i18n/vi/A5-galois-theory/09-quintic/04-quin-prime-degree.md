@@ -1,7 +1,7 @@
 ---
 title: Bậc nguyên tố với hai nghiệm không thực
 source: content/A5-galois-theory/09-quintic/04-quin-prime-degree.md
-source_hash: "af707322"
+source_hash: "041b7bd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Giả thiết về các nghiệm không thể làm yếu thành “có một s�
 
 Với mọi số nguyên tố $p \ge 5$, có một đa thức bất khả quy bậc $p$ với đúng $p - 2$ nghiệm thực. Phép dựng bắt đầu từ một đa thức có các nghiệm thực được biết chính xác rồi dịch nó xuống một chút.
 
-::: proposition prop:quin-build-prime (Các đa thức có nhóm $S_p$)
+::: proposition prop:quin-build-prime (Các đa thức có nhóm $S_p$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $p \ge 5$ là số nguyên tố và $m = (p - 3)/2$. Đặt
 $$
 g(x) = (x^2 + 2)\, x\, (x^2 - 2^2)(x^2 - 4^2) \cdots (x^2 - (2m)^2),

@@ -8,7 +8,7 @@ A circle of radius 1 has area $\pi$. A square with the same area has side $\sqrt
 
 If $\sqrt\pi$ were constructible, then so would be its square $\pi$, by @prop:rcc-field. By @thm:rcc-wantzel, $\pi$ would then be algebraic over $\mathbb{Q}$. In 1882 Ferdinand von Lindemann proved that it is not [@lindemann1882].
 
-::: proposition prop:rcc-squaring (The circle cannot be squared)
+::: proposition prop:rcc-squaring (The circle cannot be squared) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 The number $\pi$ is transcendental over $\mathbb{Q}$ (Lindemann, @thm:cns-lindemann). So $\sqrt\pi$ is not constructible, and the circle cannot be squared with ruler and compass.
 :::
 

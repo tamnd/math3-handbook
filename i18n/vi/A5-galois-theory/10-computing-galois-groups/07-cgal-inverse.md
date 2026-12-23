@@ -1,7 +1,7 @@
 ---
 title: Bài toán ngược
 source: content/A5-galois-theory/10-computing-galois-groups/07-cgal-inverse.md
-source_hash: "7f63fb96"
+source_hash: "be17a85e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các mục trước bắt đầu với một đa thức và tìm nhóm của nó
 
 Các trường chia đường tròn có nhóm abel, và các trường con của chúng cho mọi nhóm abel.
 
-::: theorem thm:cgal-abelian-inverse (Mọi nhóm abel hữu hạn đều xuất hiện trên Q)
+::: theorem thm:cgal-abelian-inverse (Mọi nhóm abel hữu hạn đều xuất hiện trên Q) {lean="none: chứng minh cần số nguyên tố trong cấp số cộng, và được để lại cho một lượt sau"}
 Cho $A$ là một nhóm abel hữu hạn. Khi đó có một mở rộng Galois $E/\mathbb{Q}$, nằm trong một trường chia đường tròn, với $\operatorname{Gal}(E/\mathbb{Q}) \cong A$.
 :::
 
@@ -35,7 +35,7 @@ vì mỗi $(\mathbb{Z}/p_j)^\times$ là cyclic (@prop:fab-field-cyclic). Vì $n_
 
 Với các nhóm không abel, không có một nguồn trường đồng loạt như vậy. Công cụ chính là một định lý của Hilbert. Một đa thức $f \in \mathbb{Q}(t)[x]$ có một nhóm Galois trên trường $\mathbb{Q}(t)$ các hàm hữu tỉ. Hilbert chứng tỏ rằng phần lớn các giá trị của $t$ giữ nguyên nhóm đó.
 
-::: proposition prop:cgal-hilbert-irreducibility (Định lý bất khả quy Hilbert)
+::: proposition prop:cgal-hilbert-irreducibility (Định lý bất khả quy Hilbert) {lean="none: định lý bất khả quy Hilbert không có trong Mathlib, và chứng minh của nó vượt ra ngoài tập này"}
 Cho $f \in \mathbb{Q}[t_1, \dots, t_k][x]$ bất khả quy và tách được trên trường $\mathbb{Q}(t_1, \dots, t_k)$, với nhóm $G$. Khi đó có vô hạn $c \in \mathbb{Q}^k$ sao cho $f(c, x)$ bất khả quy trên $\mathbb{Q}$ với nhóm $G$.
 :::
 
