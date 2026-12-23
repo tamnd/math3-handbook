@@ -16,7 +16,7 @@ title: Summary
 | $f(A)$ | the matrix with the eigenvectors of $A$ and the eigenvalues $f(\lambda_i)$ | @sec:mci-opening |
 | $A \preceq B$ | $B - A$ is positive semidefinite | @sec:mci-order |
 | $D(A \Vert B)$ | the relative entropy of matrices | @sec:mci-lieb |
-| $\sigma^2$ | the norm of $\sum_i \mathbb{E} X_i^2$, or of $\sum_i A_i^2$ for signs | @sec:mci-bernstein |
+| $\sigma$ | the square root of the norm of $\sum_i \mathbb{E} X_i^2$, or of $\sum_i A_i^2$ for signs | @sec:mci-bernstein |
 | $M$ | a bound for all norms $\lVert X_i \rVert$ | @sec:mci-bernstein |
 | $\mu_+$, $\mu_-$ | the largest and the smallest eigenvalue of $\mathbb{E} S$ | @sec:mci-bernstein |
 | $r(V)$ | the effective rank $\operatorname{tr} V/\lVert V \rVert$ | @sec:mci-logarithm |

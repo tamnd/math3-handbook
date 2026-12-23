@@ -1752,6 +1752,8 @@ symbols:
         meaning: the penalized objective of soft-impute
       - scope: N7/10-compact-spectral-theorem
         meaning: a function f(T) of a compact self-adjoint operator T, which acts on the eigenvalues
+      - scope: P8/07-matrix-concentration
+        meaning: 'the matrix f(A) with the eigenvectors of a symmetric matrix A and the eigenvalues f(\lambda_i)'
       - meaning: the continuous functional calculus of a normal operator T applied to f
         scope: N7/11-banach-algebras
       - scope: T2/04-ramification
@@ -1981,6 +1983,8 @@ symbols:
         meaning: a chain of reflections, shifted by rho, leads from lambda down to mu, as mu \preceq lambda
       - scope: G17/01-cayley-graphs
         meaning: 'f is at most g, up to constants and a linear term'
+      - scope: P8/07-matrix-concentration
+        meaning: 'B - A is positive semidefinite, for symmetric matrices A and B'
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
@@ -3256,6 +3260,8 @@ symbols:
         meaning: the surface measure on a hypersurface
       - scope: G12/10-compact-classification
         meaning: 'the conjugation of a complex semisimple Lie algebra over its compact real form'
+      - scope: P8/07-matrix-concentration
+        meaning: 'the square root of the norm of the sum of the mean squares of random matrices'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -6280,6 +6286,8 @@ symbols:
     concept: kullback-leibler-divergence
     volume: P2
     local:
+      - scope: P8/07-matrix-concentration
+        meaning: 'the relative entropy of the positive definite matrices A and B, as D(A \Vert B)'
       - scope: T5/01-absolute-values
         meaning: the closed disc with center a and radius r in a valued field, as D(a, r)
       - scope: F7/12-lean-kernel
@@ -6642,6 +6650,8 @@ symbols:
         meaning: the sum of a real character over the divisors of n, as r(n)
       - scope: G12/06-representations-su2
         meaning: 'the element of SU(2) over the turn by \beta about the y-axis, as r(\beta)'
+      - scope: P8/07-matrix-concentration
+        meaning: 'the effective rank of a positive semidefinite matrix V, its trace over its norm, as r(V)'
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -8341,6 +8351,8 @@ symbols:
         meaning: a finitely generated field of transcendence degree 1 over k
       - scope: N11/07-lp-estimates
         meaning: a bound for a mean oscillation or the constant of a reverse Hölder inequality
+      - scope: P8/07-matrix-concentration
+        meaning: 'a bound for the norms of the random matrices'
       - scope: N11/10-krylov-safonov
         meaning: the largest value of the barrier, the height in the measure estimate
       - scope: T3/06-zero-free-regions

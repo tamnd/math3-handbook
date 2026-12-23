@@ -42,13 +42,15 @@ So $N \ge C r \log(m + n)/\eta^2$ terms give a mean error of at most $\eta \lVer
 Let $B$ have $100$ rows, $C = B^{\mathsf T}$, and let the effective rank of $BB^{\mathsf T}$ be $5$. For $N = 1{,}000$ and $L = \log 200$ the bound is $0.326 + 0.018 = 0.343$ times $\lVert B \rVert^2$.
 :::
 
+@fig:mci-product shows the error of such samples for growing $N$.
+
 ::: figure fig:mci-product {fig=p8-mci-product width=0.85}
 The error $\lVert P - BB^{\mathsf T} \rVert / \lVert B \rVert^2$ against $N$, both axes logarithmic, for a $100 \times 2{,}000$ matrix $B$ with the effective rank $5$. Dots: the mean of $20$ samples. Dashed: the bound @eq:mci-product.
 :::
 
-In @fig:mci-product both curves fall like $N^{-1/2}$ for large $N$, and the bound is larger by a factor between $4$ and $6$.
+Both curves fall like $N^{-1/2}$ for large $N$, and the bound is larger by a factor between $4$ and $6$.
 
-*A table with missing entries.* Let $A$ be an $m \times n$ matrix of the rank $r \ge 1$ with entries $\lvert a_{ij} \rvert \le a$. We see each entry with the probability $q$, independently of the others. Let $Y$ have the entry $a_{ij}/q$ at the seen places and $0$ at the others. Then $\mathbb{E} Y = A$. Let $\hat A$ be the sum of the first $r$ terms in the [[singular-value-decomposition|singular value decomposition]] of $Y$.
+*A table with missing entries.* Let $A$ be an $m \times n$ matrix of the rank $r \ge 1$ with entries $\lvert a_{ij} \rvert \le a$. We see each entry with the probability $q$, independently of the others. Let $Y$ have the entry $a_{ij}/q$ at the seen places and $0$ at the others. Then $\mathbb{E} Y = A$. Let $\hat A$ be the sum of the first $r$ terms in the [[svd|singular value decomposition]] of $Y$.
 
 ::: proposition prop:mci-completion (A low-rank matrix from some entries) {lean="none: rests on the matrix Bernstein inequality"}
 Let $0 < q \le 1$, $L = \log(m + n)$, and let $n \ge m$. Then
