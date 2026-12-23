@@ -262,6 +262,8 @@ symbols:
     concept: elementary-matrix
     volume: A1
     local:
+      - scope: P8/09-vc-dimension
+        meaning: 'the empirical measure of the sample X_1, \dots, X_N, as P_N'
       - meaning: the path graph with n vertices, as P_n
         scope: D1
       - meaning: the parabolic isometry P_s of the hyperboloid model that fixes the lightlike vector (1, 0, 1)
@@ -3073,6 +3075,8 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: P8/09-vc-dimension
+        meaning: 'the number of subsets that half-planes cut out of N points in general position, as c(N)'
       - scope: N12/07-perturbation-theory
         meaning: the norm of B (A - i mu)^(-1) for a relatively bounded B, as c(mu)
       - scope: G8/07-second-variation
@@ -3153,6 +3157,8 @@ symbols:
     concept: taylor-remainder
     volume: N1
     local:
+      - scope: P8/09-vc-dimension
+        meaning: 'the Rademacher complexity of a class of functions for samples of N points, as R_N(F)'
       - meaning: the least n such that every colouring of the edges of K_n with r colours has a triangle with three edges of one colour, as R_r(3)
         scope: D11
       - meaning: the rotation by the angle theta about the axis e_3 in the Lorentz group, as R_theta
@@ -6688,6 +6694,8 @@ symbols:
     concept: bayes-risk
     volume: P2
     local:
+      - scope: P8/09-vc-dimension
+        meaning: 'the Rademacher average of the set T, with the factor 1/N, as r(T)'
       - scope: N7
         meaning: the spectral radius of a bounded operator T, the largest |z| over the z in its spectrum, as r(T)
       - scope: D4/06-dependent-random-choice
@@ -6879,6 +6887,8 @@ symbols:
     concept: angle-of-parallelism
     volume: G2
     local:
+      - scope: P8/09-vc-dimension
+        meaning: 'the growth function, the largest number of patterns of the class on N points'
       - scope: G6/07-abel-jacobi
         meaning: the vector of the integrals of \omega_1, \dots, \omega_g over c
       - scope: T3/05-primes-in-progressions
@@ -10392,6 +10402,8 @@ symbols:
     meaning: the function x \mapsto \int f(y) \, P(x, dy)
     volume: P3
     local:
+      - scope: P8/09-vc-dimension
+        meaning: 'the integral of f with respect to the law P'
       - scope: P4/03-harmonic-drift
         meaning: the mean of a function after one step of a chain
   - latex: '\mu P'
@@ -11726,6 +11738,9 @@ symbols:
     meaning: the function that gives the i-th entry of a diagonal matrix, a weight of the diagonal matrices
     concept: weight-of-module
     volume: A9
+    local:
+      - scope: P8/09-vc-dimension
+        meaning: 'independent random signs, independent of the sample'
   # C8 Classical Mechanics, Chapter 2
   - latex: '\boldsymbol{\Omega}'
     meaning: the vector Omega n of a turning frame, with the axis n and the rate Omega
@@ -14892,3 +14907,7 @@ symbols:
   - latex: '\hom(., .)'
     meaning: 'the number of maps from the vertices of a graph H to the vertices of a graph G that send edges to edges, as \hom(H, G)'
     volume: D7
+  # P8 High-Dimensional Probability, Chapter 9
+  - latex: 'd_P(., .)'
+    meaning: 'the distance of two sets in L^2(P), the root of the probability of their symmetric difference'
+    volume: P8

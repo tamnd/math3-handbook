@@ -16,10 +16,6 @@ Let $P$ be a law on $\mathbb{R}$ with a density.
 *Finite sets.* The set $A = \{X_1, \ldots, X_N\}$ has $P_N(A) = 1$ and $P(A) = 0$. So the largest error over all finite sets is $1$ for every sample and every $N$.
 :::
 
-::: figure fig:vcu-opening {fig=p8-vcu-opening width=1.0 panels=2}
-Points with the uniform law on $[0, 1]$. (a) The function $F_N$ of a sample of $N = 20$ points (marks on the axis), and $F(t) = t$ (thin line). The error is largest at the thick vertical line. (b) The largest error over all half-lines for the first $N$ points of one long sample (dots), the line $1/\sqrt N$ (dashed), and the largest error over all finite sets (solid line at $1$). Both axes are logarithmic.
-:::
-
 The family of the centred and scaled errors $\sqrt N (P_N f - Pf)$, where $f$ goes through a class of functions, is an **empirical process**. A class of sets is a class of functions too: take the indicators $\mathbf{1}_A$.
 
 ## The rule for suprema

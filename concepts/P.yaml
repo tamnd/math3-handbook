@@ -4059,3 +4059,93 @@
     vi: [mô hình khối]
   home: P8/06-random-matrices/06-rmn-communities
   prerequisites: [independent-random-variables]
+- id: empirical-measure
+  term:
+    en: empirical measure
+    vi: độ đo thực nghiệm
+  forms:
+    en: [empirical measures]
+    vi: []
+  home: P8/09-vc-dimension/01-vcu-opening
+  prerequisites: [probability-measure]
+- id: empirical-process
+  term:
+    en: empirical process
+    vi: quá trình thực nghiệm
+  forms:
+    en: [empirical processes]
+    vi: []
+  home: P8/09-vc-dimension/01-vcu-opening
+  prerequisites: [empirical-measure, stochastic-process]
+- id: symmetrization-inequality
+  term:
+    en: symmetrization inequality
+    vi: bất đẳng thức đối xứng hóa
+  forms:
+    en: [symmetrization inequalities]
+    vi: []
+  home: P8/09-vc-dimension/02-vcu-symmetrization
+  prerequisites: [empirical-measure, rademacher-variable]
+- id: rademacher-complexity
+  term:
+    en: Rademacher complexity
+    vi: độ phức tạp Rademacher
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/02-vcu-symmetrization
+  prerequisites: [rademacher-variable]
+- id: shattered-set
+  term:
+    en: shattered set
+    vi: tập bị phân mảnh
+  forms:
+    en: [shattered sets]
+    vi: []
+  home: P8/09-vc-dimension/03-vcu-dimension
+  prerequisites: [power-set]
+- id: growth-function-class
+  term:
+    en: growth function of a class
+    vi: hàm tăng trưởng của một lớp
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/03-vcu-dimension
+  prerequisites: [shattered-set]
+- id: vc-dimension
+  term:
+    en: VC dimension
+    vi: chiều VC
+  forms:
+    en: [VC dimensions]
+    vi: []
+  home: P8/09-vc-dimension/03-vcu-dimension
+  prerequisites: [shattered-set]
+- id: sauer-shelah-lemma
+  term:
+    en: Sauer-Shelah lemma
+    vi: bổ đề Sauer-Shelah
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/04-vcu-sauer
+  prerequisites: [vc-dimension, growth-function-class]
+- id: uniform-law-of-large-numbers
+  term:
+    en: uniform law of large numbers
+    vi: luật số lớn đều
+  forms:
+    en: [uniform laws of large numbers]
+    vi: []
+  home: P8/09-vc-dimension/05-vcu-uniform
+  prerequisites: [empirical-measure]
+- id: rademacher-contraction
+  term:
+    en: contraction principle for Rademacher averages
+    vi: nguyên lý co cho trung bình Rademacher
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/07-vcu-functions
+  prerequisites: [rademacher-complexity]

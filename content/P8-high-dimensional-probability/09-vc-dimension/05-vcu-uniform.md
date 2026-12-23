@@ -23,7 +23,7 @@ $$ R_N(\mathcal{A}) \le \sqrt{\frac{2 \log \Pi(N)}{N}} , $$ {#eq:vcu-one-sided}
 where $R_N(\mathcal{A})$ is the Rademacher complexity of the indicators.
 
 ::: example ex:vcu-ten-thousand (Half-planes and 10,000 points)
-Let $P$ be a law on $\mathbb{R}^2$ with a density, and $N = 10{,}000$. The sum in @eq:vcu-sauer with $d = 3$ is $1.67 \cdot 10^{11}$, and @eq:vcu-uniform gives $0.146$. With probability $1$ the sample is in general position. So in the proof we can use $c(N) = 99{,}990{,}002$ from @eq:vcu-count in place of $\Pi(N)$, and the bound becomes $0.124$. For the standard Gaussian law and $N = 1{,}000$ the bound with $c(N)$ is $0.341$. The mean over @@DR@@ simulated samples is @@M1000@@, about @@RATIO@@ times less. The order $\sqrt{(\log N)/N}$ is not far from the truth, but the constant is.
+Let $P$ be a law on $\mathbb{R}^2$ with a density, and $N = 10{,}000$. The sum in @eq:vcu-sauer with $d = 3$ is $1.67 \cdot 10^{11}$, and @eq:vcu-uniform gives $0.146$. With probability $1$ the sample is in general position. So in the proof we can use $c(N) = 99{,}990{,}002$ from @eq:vcu-count in place of $\Pi(N)$, and the bound becomes $0.124$. For the standard Gaussian law and $N = 1{,}000$ the bound with $c(N)$ is $0.341$. The mean over $20$ simulated samples is $0.0425$, eight times less. The order $\sqrt{(\log N)/N}$ is not far from the truth, but the constant is.
 :::
 
 By @prop:vcu-tail the same bound plus $\sqrt{2 \log(1/\delta)/N}$ holds for the error itself with a probability of at least $1 - \delta$. With $\delta = N^{-2}$ the first lemma of Borel and Cantelli (@thm:borel-cantelli-first) shows that the error tends to $0$ almost surely, for each class with a finite VC dimension. For half-lines this is the theorem of Glivenko and Cantelli again.

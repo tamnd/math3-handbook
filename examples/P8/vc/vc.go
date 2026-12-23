@@ -123,6 +123,8 @@ func Gaussian(rng *rand.Rand, n int) []Point {
 	return ps
 }
 
+// region halfline
+
 // HalfLineError returns the supremum over t of |F_n(t) - t|, where F_n(t) is
 // the share of the points xs of [0, 1] in (-infinity, t]. It sorts xs.
 func HalfLineError(xs []float64) float64 {
@@ -133,6 +135,8 @@ func HalfLineError(xs []float64) float64 {
 	}
 	return worst
 }
+
+// endregion
 
 // sweep visits half-planes {x : <u, x> > t} with a point or two points on the
 // boundary line, for points in general position. For each point p it takes the
