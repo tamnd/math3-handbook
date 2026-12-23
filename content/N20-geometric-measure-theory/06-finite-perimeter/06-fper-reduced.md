@@ -50,7 +50,7 @@ For these $r$ we have $P(E \cap B_r) = P(E; B_r) + \mathcal{H}^{n-1}(E \cap \par
 :::
 
 ::: proof
-Let $x = 0$. For a continuous field $X$ on $\overline{B}(0, R)$ and $0 < \rho < R$ let $G_X(\rho) = \int_{E \cap \partial B_\rho} X \cdot \frac y\rho \, d\mathcal{H}^{n-1}$. By @eq:arco-polar this is a measurable and bounded function of $\rho$.
+Let $x = 0$. For a continuous field $X$ on $\overline{B}(0, R)$ and $0 < \rho < R$ let $G_X(\rho) = \int_{E \cap \partial B_\rho} X \cdot \frac y\rho \, d\mathcal{H}^{n-1}$. By @cor:arco-coarea-change with the function $|y|$ this is a measurable and bounded function of $\rho$.
 
 *The null set of radii.* Let $\mathcal{P}$ be the countable set of the fields whose components are polynomials with rational coefficients. We use the radii $r$ with
 $$ \lim_{\delta \to 0} \frac1\delta \int_{r - \delta}^r G_X(\rho) \, d\rho = G_X(r) $$ {#eq:fper-good-radius}
@@ -88,7 +88,9 @@ The set $U \setminus E$ has the normal $-\nu$ at $x$, and $x \in \partial^*(U \s
 *The lower bound.* By @thm:fper-relative $C(n) P(E; B_r) \ge \big( \frac{2r}{3 \sqrt n} \big)^{n-1}$.
 :::
 
-The radius $r_0$ depends on the point. At a point near a corner of a square, $r_0$ is of the size of the distance to the corner. The cusp of @ex:fper-corner has $|E \cap B_r| \le \frac23 r^3$, which is much less than $c \, r^2$. By @prop:fper-line a point of $\partial^*E$ for $n = 1$ is an end point of an interval of $E$. There $|E \cap B(x, r)| = r$ and $P(E; B(x, r)) = 1$ for small $r$.
+The radius $r_0$ depends on the point. Take the set $E$ with the cusp of @ex:fper-corner and its boundary point $x = (d, d^2)$ with a small $d > 0$. For $r \le d$ we have $|E \cap B(x, r)| \le 2r \cdot 2 (d + r)^2 \le 16 d^2 r$. This is less than $c \, r^2$ for $r > \frac{16 d^2}{c}$. So $r_0$ is at most $\frac{16 d^2}{c}$, much less than the distance $d$ to the cusp. At the cusp $0$ itself $|E \cap B(0, r)| \le \frac23 r^3$, and no $r_0 > 0$ works.
+
+By @prop:fper-line a point of $\partial^*E$ for $n = 1$ is an end point of an interval of $E$. There $|E \cap B(x, r)| = r$ and $P(E; B(x, r)) = 1$ for small $r$.
 
 ::: check chk:fper-reduced
 1. Find the length of the mean normal at the corner of a polygon with the interior angle $\beta$.

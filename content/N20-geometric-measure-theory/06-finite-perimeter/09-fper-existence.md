@@ -35,7 +35,7 @@ Let $A$ be the open unit disc and $0 < \alpha < 90°$. The data are the double c
 - $E_1$ is $\{ |x| > c \}$ in $A$. Its boundary in $\overline{A}$ is two vertical chords, with the total length $4s$.
 - $E_2$ is $\{ |y| < s \}$ in $A$. Its boundary in $\overline{A}$ is two horizontal chords, with the total length $4c$.
 
-The data themselves have the length $4$ in $\overline{A}$. We show that every $E \in \mathcal{A}$ has $P(E; \overline{A}) \ge 4 \min(s, c)$. So $E_1$ is a set of least perimeter for $\alpha \le 45°$, and $E_2$ for $\alpha \ge 45°$. For $\alpha = 45°$ there are two.
+The data themselves have the length $4$ in $\overline{A}$. We show that every $E \in \mathcal{A}$ has $P(E; \overline{A}) \ge 4 \min(s, c)$. So $E_1$ is a set of least perimeter for $\alpha \le 45°$, and $E_2$ for $\alpha \ge 45°$. For $\alpha = 45°$ both are sets of least perimeter.
 
 *A field that proves it.* Let $\alpha \le 45°$, so $s \le c$. Give the points $(c, s)$ and $(-c, -s)$ the value $s$, and the points $(c, -s)$ and $(-c, s)$ the value $-s$. Two of the points with different values have at least the distance $2s$. So this function on four points has the Lipschitz constant $1$, and it extends to a function $\psi \colon \mathbb{R}^2 \to \mathbb{R}$ with the Lipschitz constant $1$ by McShane's formula $\psi(z) = \min_p \big( \psi(p) + |z - p| \big)$. Let $\psi_\varepsilon = \psi * \rho_\varepsilon$ and
 $$ X = (-\partial_y \psi_\varepsilon, \ \partial_x \psi_\varepsilon) , \qquad \operatorname{div} X = 0 , \qquad |X| \le 1 . $$

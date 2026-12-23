@@ -39,7 +39,7 @@ Put @eq:fper-structure into @eq:fper-normal, which holds for Lipschitz fields as
 
 This is the **Gauss-Green formula** for all sets of finite perimeter. The field $X(x) = x$ gives $n |E| = \int_{\partial^*E} x \cdot \nu_E \, d\mathcal{H}^{n-1}$ for a bounded set $E$.
 
-There is a converse, which we state without a proof: if $\mathcal{H}^{n-1}(K \cap \partial^eE) < \infty$ for every compact $K \subset U$, then $E$ has locally finite perimeter in $U$. So the density of a set decides if its perimeter is finite. Proofs are in [@federer1969] and [@evansgariepy2015].
+There is a converse, which we state without a proof: if $\mathcal{H}^{n-1}(K \cap \partial^eE) < \infty$ for every compact $K \subset U$, then $E$ has locally finite perimeter in $U$. So the density of a set decides if its perimeter is finite. Federer proved it for sets in $\mathbb{R}^n$ [@federer1969]. The form in $U$ follows: for a ball $B$ with closure in $U$ use it for $E \cap B$, since $\partial^e(E \cap B) \subset (\overline{B} \cap \partial^eE) \cup \partial B$.
 
 ## Union and intersection
 

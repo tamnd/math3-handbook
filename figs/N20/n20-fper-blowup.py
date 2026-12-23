@@ -47,8 +47,24 @@ def draw(*cs):
         panel.path(curve, color="accent", width=1.2)
         if rho:
             for h, r in DISCS:
-                if (h + r) / rho < 1 and r / rho > 2e-3:
-                    panel.circle((0, h / rho), r / rho, color="accent", width=0.8, fill=tint("accent", 0.85))
+                c, q = h / rho, r / rho
+                if q <= 2e-3 or c - q >= 1:
+                    continue
+                if c + q < 1:
+                    panel.circle((0, c), q, color="accent", width=0.8, fill=tint("accent", 0.85))
+                    continue
+                # the disc crosses the unit circle at the points (+-a, b): draw the part inside
+                b = (1 + c * c - q * q) / (2 * c)
+                a = math.sqrt(1 - b * b)
+                assert math.isclose(math.hypot(a, b - c), q)
+                low = math.atan2(b - c, a)
+                t = np.linspace(low, -math.pi - low, 61)
+                arc = np.stack([q * np.cos(t), c + q * np.sin(t)], axis=1)
+                assert np.all(np.hypot(arc[:, 0], arc[:, 1]) < 1 + 1e-9)
+                t = np.linspace(math.atan2(b, -a), math.atan2(b, a), 21)
+                panel.path(np.vstack([arc, np.stack([np.cos(t), np.sin(t)], axis=1)]), closed=True, color=None, width=0,
+                           fill=tint("accent", 0.85), layer=1)
+                panel.path(arc, color="accent", width=0.8)
         panel.circle((0, 0), 1, color="muted", width=0.7)
         panel.point((0, 0))
         panel.caption = "half-plane" if k is None else rf"$r = {'1' if k == 1 else '1/' + str(k)}$"

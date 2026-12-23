@@ -2,7 +2,7 @@
 title: The coarea formula again
 ---
 
-A function has many superlevel sets $\{u > t\} = \{ x \in U : u(x) > t \}$. For a Lipschitz function, @prop:arco-level-sets says that the integral of the areas of the level sets is $\int |\nabla u|$. For a BV function the level sets can be bad, but the perimeters of the superlevel sets still have the right integral.
+A function has many superlevel sets $\{u > t\} = \{ x \in U : u(x) > t \}$. For a Lipschitz function, @thm:arco-coarea says that the integral of the areas of the level sets is $\int |\nabla u|$. For a BV function the level sets can be bad, but the perimeters of the superlevel sets still have the right integral.
 
 Take the cone $u(x) = \max(1 - |x|, 0)$ on $\mathbb{R}^2$. Its gradient has the length $1$ on the unit disc, so $|Du|(\mathbb{R}^2) = \pi$. The set $\{u > t\}$ is a disc of radius $1 - t$ for $0 \le t < 1$, and it is empty for $t \ge 1$ and the plane for $t < 0$. So $\int_{-\infty}^\infty P(\{u > t\}) \, dt = \int_0^1 2\pi (1 - t) \, dt = \pi$. @fig:fper-coarea shows another function with four of its superlevel sets.
 
@@ -28,7 +28,7 @@ Let $E_t = \{u > t\}$.
 $$ \int_U u \operatorname{div} X \, dx = \int_{-\infty}^\infty \int_{E_t} \operatorname{div} X \, dx \, dt \le \int_{-\infty}^\infty P(E_t; U) \, dt . $$
 It applies because $\int |u| |\operatorname{div} X| < \infty$. Take the supremum over $X$. If $|Du|(U) = \infty$, then the right side is $\infty$ too, and @eq:fper-coarea holds.
 
-*Step 3: smooth functions.* Let $u \in C^\infty(U)$. By the theorem of Sard (@thm:pou-sard) for almost every $t$ there is no point with $u(x) = t$ and $\nabla u(x) = 0$. For such a $t$ the implicit function theorem (@thm:bder-implicit-function) shows that near each point of $\{u = t\}$ the open set $E_t$ is one side of a smooth graph. Also $U \cap \partial E_t = \{u = t\}$. So $P(E_t; U) = \mathcal{H}^{n-1}(\{u = t\})$ by @prop:fper-lipschitz. For a compact set $K \subset U$ let $\chi \in C_c^\infty(U)$ be $1$ on $K$, and apply @prop:arco-level-sets to $\chi u$ on $K$. Let $K$ increase to $U$. We get
+*Step 3: smooth functions.* Let $u \in C^\infty(U)$. By the theorem of Sard (@thm:pou-sard) for almost every $t$ there is no point with $u(x) = t$ and $\nabla u(x) = 0$. For such a $t$ the implicit function theorem (@thm:bder-implicit-function) shows that near each point of $\{u = t\}$ the open set $E_t$ is one side of a smooth graph. Also $U \cap \partial E_t = \{u = t\}$. So $P(E_t; U) = \mathcal{H}^{n-1}(\{u = t\})$ by @prop:fper-lipschitz. For a compact set $K \subset U$ let $\chi \in C_c^\infty(U)$ be $1$ on $K$, and apply @thm:arco-coarea to $\chi u$ on $K$. Let $K$ increase to $U$. We get
 $$ \int_U |\nabla u| \, dx = \int_{-\infty}^\infty \mathcal{H}^{n-1}(\{u = t\}) \, dt = \int_{-\infty}^\infty P(E_t; U) \, dt . $$
 
 *Step 4: $\ge$.* Let $|Du|(U) < \infty$, and let $u_h$ be as in @thm:fper-approximation. For fixed $x$ the numbers $t$ for which exactly one of $u_h(x) > t$ and $u(x) > t$ holds form an interval of length $|u_h(x) - u(x)|$. So

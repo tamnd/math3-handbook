@@ -18,7 +18,7 @@ If $r$ is a multiple of $h$, the length is $8r$ exactly. The table is for $r = 1
 
 The area is right in the limit. In fact $E_h$ and $D$ differ only at points whose distance from the circle is at most $\frac{h}{\sqrt2}$, half the diagonal of a pixel. So $|E_h \Delta D| \to 0$. But the length stays at $8r$, and the circle has the length $2\pi r$. The quotient is $\frac{8r}{2\pi r} = \frac4\pi = 1.273$. A finer screen does not help.
 
-*Can the error go in the other direction?* Could sets that tend to the disc have a boundary that is much shorter than $2\pi r$? Take a smooth vector field $X$ on the plane with $|X| \le 1$ everywhere. For a set $E$ with a piecewise smooth boundary and the outer unit normal $\nu$, the divergence theorem gives
+*Can the error go in the other direction?* Could sets that tend to the disc have a boundary that is much shorter than $2\pi r$? Take a smooth vector field $X$ on the plane with $|X| \le 1$ everywhere. For a bounded set $E$ with a piecewise smooth boundary and the outer unit normal $\nu$, the divergence theorem gives
 $$ \int_E \operatorname{div} X \, dx = \int_{\partial E} X \cdot \nu \, d\mathcal{H}^1 \le \mathcal{H}^1(\partial E) . $$ {#eq:fper-field-bound}
 The left side sees only the area measure. If $|E_h \Delta D| \to 0$, then it tends to $\int_D \operatorname{div} X$. So the lower limit of the lengths is at least $\int_D \operatorname{div} X$. Now choose $X$ equal to the outer normal $\frac{x}{|x|}$ near the circle, and smaller near the center. Then $\int_D \operatorname{div} X = 2\pi r$. A limit can lose length, as here it loses $8r - 2\pi r$. It can never gain length.
 

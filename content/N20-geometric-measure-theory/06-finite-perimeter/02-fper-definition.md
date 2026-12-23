@@ -59,7 +59,7 @@ The measure $\mu = \mathcal{H}^{n-1} \llcorner (U \cap \partial E)$ is finite on
 For example, a ball of radius $r$ has the perimeter $n \omega_n r^{n-1}$, and the half-space $\{ x \cdot \nu < 0 \}$ has the perimeter $\omega_{n-1} r^{n-1}$ in the ball $B(0, r)$. A polygon is a Lipschitz set, except when a corner touches another side. The square shows how one field sees the whole length.
 
 ::: example ex:fper-square (A field for the square)
-Let $Q = (-1, 1)^2$ and $0 < \delta < 1$. By @eq:fper-field-bound no field with $|X| \le 1$ gives more than $8$. At a corner a continuous field cannot be equal to two normals. Let $f$ be the odd function that is $0$ on $[0, 1 - \delta]$, grows linearly to $1$ at $1$, and falls linearly to $0$ at $1 + \delta$, with $f = 0$ after that. Let $g$ be the even function that is $1$ on $[0, 1 - \delta]$, falls linearly to $0$ at $1$, and is $0$ after that. The field
+Let $Q = (-1, 1)^2$ and $0 < \delta < 1$. By @prop:fper-lipschitz its perimeter is $8$, so no field with $|X| \le 1$ gives more than $8$. At a corner a continuous field cannot be equal to two normals. Let $f$ be the odd function that is $0$ on $[0, 1 - \delta]$, grows linearly to $1$ at $1$, and falls linearly to $0$ at $1 + \delta$, with $f = 0$ after that. Let $g$ be the even function that is $1$ on $[0, 1 - \delta]$, falls linearly to $0$ at $1$, and is $0$ after that. The field
 $$ X(x, y) = \big( f(x) g(y), \ f(y) g(x) \big) $$
 is Lipschitz with compact support. For $s = |f(x)|$ and $t = |f(y)|$ with $|x|, |y| \le 1$ we have $g(x) = 1 - s$ and $g(y) = 1 - t$. So $|X| \le s(1 - t) + t(1 - s) \le 1$, and outside $Q$ the bound is not harder. On the side $x = 1$ we have $X \cdot \nu = g(y)$, and $\int_{-1}^1 g = 2 - \delta$. Hence
 $$ \int_Q \operatorname{div} X \, dx = 4(2 - \delta) = 8 - 4\delta . $$
@@ -73,7 +73,7 @@ This tends to $8 = P(Q)$. @fig:fper-field shows the field for $\delta = 0.3$.
 On the line there are no other sets than the expected ones.
 
 ::: proposition prop:fper-line (The case of the line)
-Let $I$ be an open interval. A set $E \subset I$ has locally finite perimeter in $I$ if and only if, up to a null set, it is a union of intervals of the following kind. Each compact subset of $I$ contains only finitely many of their end points. For disjoint intervals that have no common end points, $P(E; I)$ is the number of the end points in $I$.
+Let $I$ be an open interval. A set $E \subset I$ has locally finite perimeter in $I$ if and only if, up to a null set, it is a union of intervals of positive length of the following kind. Each compact subset of $I$ contains only finitely many of their end points. For disjoint intervals that have no common end points, $P(E; I)$ is the number of the end points in $I$.
 :::
 
 ::: proof
