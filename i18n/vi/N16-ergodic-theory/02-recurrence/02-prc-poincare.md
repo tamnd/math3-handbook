@@ -26,7 +26,7 @@ Tập $B = A \setminus \bigcup_{n \ge 1} T^{-n}A$ đo được, và nó gồm c�
 Bây giờ cho $x \in A$ chỉ quay lại hữu hạn lần. Cho $n \ge 0$ là thời điểm cuối cùng có $T^n x \in A$. Khi đó $T^n x \in B$. Vậy $x$ nằm trong $Z = \bigcup_{n \ge 0} T^{-n}B$, một tập không.
 :::
 
-Ánh xạ $T$ không cần khả nghịch, hệ không cần ergodic, và không gian không cần chuẩn. N10 có một dạng đầu tiên cho các ánh xạ bảo toàn diện tích của một miền phẳng (@thm:apm-recurrence).
+Ánh xạ $T$ không cần khả nghịch, hệ không cần ergodic, và không gian không cần chuẩn. N10 có một dạng đầu tiên cho các ánh xạ của một miền phẳng bảo toàn diện tích (@thm:apm-recurrence).
 
 Không thể bỏ tập không đi. Dưới ánh xạ nhân đôi $x \mapsto 2x \bmod 1$, điểm $\frac12$ của $A = [\frac14, \frac34]$ đi tới $0$ và ở lại đó, nên nó không bao giờ quay lại.
 
@@ -50,7 +50,7 @@ Các điểm của $A$ quay lại tại những thời điểm khác nhau. Vì v
 
 ## Một chất khí trong hộp
 
-Cho $x$ mô tả vị trí và vận tốc của mọi phân tử của một chất khí trong một hộp kín. Các luật chuyển động bảo toàn một độ đo hữu hạn trên các trạng thái có năng lượng cho trước. Vậy hầu mọi chất khí bắt đầu với tất cả các phân tử ở nửa trái của hộp sẽ có lúc lại như thế. Năm 1896 Zermelo dùng điều này để phản bác lý thuyết nhiệt của Boltzmann, trong đó một chất khí đi tới trạng thái cân bằng [@zermelo1896]. Câu trả lời của Boltzmann là độ dài của thời gian ấy [@boltzmann1896]. Mục sau làm cho câu trả lời này trở nên chính xác.
+Cho $x$ mô tả vị trí và vận tốc của mọi phân tử của một chất khí trong một hộp kín. Các định luật chuyển động bảo toàn một độ đo hữu hạn trên các trạng thái có năng lượng cho trước. Vậy hầu mọi chất khí bắt đầu với tất cả các phân tử ở nửa trái của hộp sẽ có lúc lại như thế. Năm 1896 Zermelo dùng điều này để phản bác lý thuyết nhiệt của Boltzmann, trong đó một chất khí đi tới trạng thái cân bằng [@zermelo1896]. Câu trả lời của Boltzmann là độ dài của thời gian ấy [@boltzmann1896]. Mục sau làm cho câu trả lời này trở nên chính xác.
 
 ::: check chk:prc-poincare
 1. Trong chứng minh, chỗ nào dùng đến việc $\mu(X)$ hữu hạn?

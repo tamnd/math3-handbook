@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong mục này $\mu$ là một độ đo σ-hữu hạn (@def:salg-measure), có thể với $\mu(X) = \infty$, và $T \colon X \to X$ đo được với $\mu(T^{-1}A) = \mu(A)$ với mỗi $A \in \mathcal{B}$. Bây giờ không gian có thể chứa vô hạn tập rời nhau có cùng độ đo.
+Trong mục này $\mu$ là một độ đo σ-hữu hạn (@def:salg-measure), có thể với $\mu(X) = \infty$, và $T \colon X \to X$ đo được và thỏa mãn $\mu(T^{-1}A) = \mu(A)$ với mỗi $A \in \mathcal{B}$. Bây giờ không gian có thể chứa vô hạn tập rời nhau có cùng độ đo.
 
 ::: definition def:prc-wandering (Tập lang thang và ánh xạ không tiêu tán)
 Một **tập lang thang** là một tập $W \in \mathcal{B}$ mà $W, T^{-1}W, T^{-2}W, \dots$ đôi một rời nhau. Ánh xạ $T$ là một **ánh xạ không tiêu tán** (tiếng Anh: conservative) nếu mỗi tập lang thang là một tập không.

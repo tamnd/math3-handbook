@@ -47,7 +47,7 @@ Cho $A$ là một ma trận nguyên cỡ $d \times d$ với $\det A \ne 0$. Ch�
 :::
 
 ::: exercise exr:mps-interval-exchange {level=3}
-Hãy cắt $[0, 1)$ thành ba khoảng có độ dài $a, b, c > 0$, theo thứ tự này từ trái sang, rồi đặt chúng lại theo một thứ tự khác bằng các phép tịnh tiến. Chứng minh rằng ánh xạ này bảo toàn $m$. Tìm một thứ tự khác với thứ tự cũ mà với nó ánh xạ không ergodic, ngay cả khi $a, b, c$ độc lập tuyến tính trên $\mathbb{Q}$.
+Hãy cắt $[0, 1)$ thành ba khoảng có độ dài $a, b, c > 0$, theo thứ tự này từ trái sang phải, rồi đặt chúng lại theo một thứ tự khác bằng các phép tịnh tiến. Chứng minh rằng ánh xạ này bảo toàn $m$. Tìm một thứ tự khác với thứ tự cũ mà với nó ánh xạ không ergodic, ngay cả khi $a, b, c$ độc lập tuyến tính trên $\mathbb{Q}$.
 :::
 
 ::: exercise exr:mps-extension-ergodic {level=3}

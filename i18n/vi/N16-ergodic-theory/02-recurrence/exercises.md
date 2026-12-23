@@ -23,7 +23,7 @@ Cho $T(x) = x + 1$ trên $\mathbb{Z}$ với độ đo đếm. Bước nào trong
 :::
 
 ::: exercise exr:prc-soon-sharp {level=2}
-Với mỗi $N \ge 1$ hãy tìm một hệ và một tập $A$ với $\mu(A) = \frac1N$ và $\mu(A \cap T^{-n}A) = 0$ với $1 \le n < N$.
+Với mỗi $N \ge 1$ hãy tìm một hệ và một tập $A$ sao cho $\mu(A) = \frac1N$ và $\mu(A \cap T^{-n}A) = 0$ với $1 \le n < N$.
 :::
 
 ::: exercise exr:prc-induced-ergodic {level=2}
@@ -47,7 +47,7 @@ Cho hệ là ergodic, khả nghịch hay không, và $\mu(A) > 0$. Chứng minh 
 :::
 
 ::: exercise exr:prc-aperiodic {level=3}
-Cho $(X, \mathcal{B}, \mu, T)$ là một hệ chuẩn mà hầu như không có điểm nào tuần hoàn. Chứng minh kết luận của @thm:prc-rokhlin. Trước hết hãy phủ hầu hết $X$ bằng đếm được tập $F_i$ mà $F_i, T^{-1}F_i, \dots, T^{-(N-1)}F_i$ đôi một rời nhau.
+Cho $(X, \mathcal{B}, \mu, T)$ là một hệ chuẩn mà hầu mọi điểm đều không tuần hoàn. Chứng minh kết luận của @thm:prc-rokhlin. Trước hết hãy phủ hầu hết $X$ bằng đếm được tập $F_i$ mà $F_i, T^{-1}F_i, \dots, T^{-(N-1)}F_i$ đôi một rời nhau.
 :::
 
 ::: exercise exr:prc-conservative {level=3}
@@ -58,7 +58,7 @@ Cho $T$ bảo toàn một độ đo σ-hữu hạn $\mu$.
 :::
 
 ::: exercise exr:prc-divergence {level=3}
-Cho $T$ bảo toàn một độ đo σ-hữu hạn $\mu$, và cho $f > 0$ khả tích với $\sum_{n \ge 0} f(T^n x) = \infty$ với hầu mọi $x$. Chứng minh rằng $T$ không tiêu tán.
+Cho $T$ bảo toàn một độ đo σ-hữu hạn $\mu$, và cho $f > 0$ khả tích sao cho $\sum_{n \ge 0} f(T^n x) = \infty$ với hầu mọi $x$. Chứng minh rằng $T$ không tiêu tán.
 :::
 
 ::: exercise exr:prc-cat-period {level=3}
@@ -66,11 +66,11 @@ Chương trình thấy rằng chu kỳ của ánh xạ con mèo trên lưới kh
 :::
 
 ::: exercise exr:prc-boshernitzan {level=4 source=boshernitzan1993}
-Cho $X$ là một không gian mêtric với $\mathcal{H}^\beta(X) < \infty$ với một $\beta > 0$ nào đó (@def:haus-measure), và cho $T$ bảo toàn một độ đo xác suất trên các tập Borel của nó. Chứng minh rằng $\liminf_{n \to \infty} n^{1/\beta} d(T^n x, x) < \infty$ với hầu mọi $x$. Hãy dùng định lý Kac cho các mảnh của một phủ.
+Cho $X$ là một không gian mêtric có $\mathcal{H}^\beta(X) < \infty$ với một $\beta > 0$ nào đó (@def:haus-measure), và cho $T$ bảo toàn một độ đo xác suất trên các tập Borel của nó. Chứng minh rằng $\liminf_{n \to \infty} n^{1/\beta} d(T^n x, x) < \infty$ với hầu mọi $x$. Hãy dùng định lý Kac cho các mảnh của một phủ.
 :::
 
 ::: exercise exr:prc-gallai {level=4 source=furstenbergweiss1978}
-1. Cho $T_1, \dots, T_l$ là các phép đồng phôi giao hoán với nhau của một không gian mêtric compact khác rỗng $X$, và $\varepsilon > 0$. Chứng minh rằng có $x \in X$ và $n \ge 1$ với $d(T_j^n x, x) < \varepsilon$ với $1 \le j \le l$.
+1. Cho $T_1, \dots, T_l$ là các phép đồng phôi giao hoán với nhau của một không gian mêtric compact khác rỗng $X$, và $\varepsilon > 0$. Chứng minh rằng có $x \in X$ và $n \ge 1$ sao cho $d(T_j^n x, x) < \varepsilon$ với $1 \le j \le l$.
 2. Suy ra định lý Gallai. Cho $F \subset \mathbb{Z}^d$ hữu hạn, và tô $\mathbb{Z}^d$ bằng $r$ màu. Khi đó có $a \in \mathbb{Z}^d$ và $n \ge 1$ sao cho $a + nF$ chỉ có một màu.
 :::
 

@@ -20,7 +20,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:prc-return
-1. Ánh xạ $T^4$ là ánh xạ đồng nhất, và $A$ rời với $T^{-n}A$ với $n = 1, 2, 3$. Vậy $r_A = 4$ trên $A$, và tích phân là $4 \cdot \frac18 = \frac12$. Các điểm có lúc đi vào $A$ là các điểm của bốn khoảng $[\frac j4, \frac j4 + \frac18)$, với độ đo $\frac12$.
+1. Ánh xạ $T^4$ là ánh xạ đồng nhất, và $A$ rời với $T^{-n}A$ khi $n = 1, 2, 3$. Vậy $r_A = 4$ trên $A$, và tích phân là $4 \cdot \frac18 = \frac12$. Các điểm có lúc đi vào $A$ là các điểm của bốn khoảng $[\frac j4, \frac j4 + \frac18)$, với độ đo $\frac12$.
 2. Với $00$ ta có $e_0 = 1 + \frac12 e_1 + \frac12 e_0$ và $e_1 = 1 + \frac12 e_0$, nên $e_0 = 6$. Với $01$ ta chờ trung bình $2$ lần tung tới số $0$ đầu tiên, rồi $2$ lần tới số $1$ đầu tiên, tổng cộng $4$. Thời gian quay lại trung bình là $4$ cho cả hai từ.
 3. Theo định lý Kac, $\int_A \big( \frac{1}{\mu(A)} - r_A \big) \, d\mu = 1 - 1 = 0$. Hàm dưới dấu tích phân không âm, nên nó bằng $0$ hầu khắp nơi trên $A$.
 :::
@@ -32,7 +32,7 @@ reviewed_by: ""
 
 ::: answer chk:prc-return-bounds
 1. Không. Các số có $2j + 1$ chữ số, gồm $9 \cdot 10^{2j}$ số, là một khối không chứa phần tử nào của tập, và $j$ lớn tùy ý.
-2. Với ánh xạ nhân đôi, $\mu(A \cap T^{-n}A) = \frac14$ với mỗi $n \ge 1$, vì tập này được cho bởi hai chữ số nhị phân. Vậy $R_A$ chứa mọi $n \ge 1$. Trong trường hợp thứ hai, $T^{-n}A = A$ với $n$ chẵn, và $T^{-n}A$ rời với $A$ với $n$ lẻ. Vậy $R_A$ gồm các số chẵn.
+2. Với ánh xạ nhân đôi, $\mu(A \cap T^{-n}A) = \frac14$ với mỗi $n \ge 1$, vì tập này được cho bởi hai chữ số nhị phân. Vậy $R_A$ chứa mọi $n \ge 1$. Trong trường hợp thứ hai, $T^{-n}A = A$ với $n$ chẵn, và $T^{-n}A$ rời với $A$ khi $n$ lẻ. Vậy $R_A$ gồm các số chẵn.
 :::
 
 ::: answer chk:prc-vdw
@@ -75,7 +75,7 @@ Với $(x, y) \in S$ ta có $2x + y < \frac34$ và $x + y < \frac12$, nên khôn
 :::
 
 ::: solution exr:prc-soon-sharp
-Cho $X = \mathbb{Z}/N$, cho mỗi điểm độ đo $\frac1N$, và cho $Tx = x + 1$ và $A = \{0\}$. Khi đó $T^{-n}A = \{-n\}$, và tập này rời với $A$ với $1 \le n < N$. Vậy số $n$ đầu tiên trong @prop:prc-soon có thể lớn bằng $1/\mu(A)$.
+Cho $X = \mathbb{Z}/N$, cho mỗi điểm độ đo $\frac1N$, và cho $Tx = x + 1$ và $A = \{0\}$. Khi đó $T^{-n}A = \{-n\}$, và tập này rời với $A$ khi $1 \le n < N$. Vậy số $n$ đầu tiên trong @prop:prc-soon có thể lớn bằng $1/\mu(A)$.
 :::
 
 ::: solution exr:prc-induced-ergodic
@@ -170,13 +170,13 @@ Cho $U \subseteq M$ mở trong $M$ và khác rỗng. Mỗi quỹ đạo gặp $U
 
 *Khẳng định.* Với $l \ge 0$, với $R_1, \dots, R_l \in G$ và với mỗi tập mở khác rỗng $U \subseteq M$, có một $n \ge 1$ sao cho $U \cap R_1^{-n}U \cap \dots \cap R_l^{-n}U$ khác rỗng.
 
-Ta quy nạp theo $l$, và với $l = 0$ không có gì phải chứng minh. Cho $l \ge 1$, và cho $S_j = R_j R_l^{-1}$ với $1 \le j < l$. Ta dựng các tập mở khác rỗng $V_s$, các số $n_s \ge 1$ và $a_s \in \{ g_1, \dots, g_q \}$ với $V_s \subseteq a_s^{-1}U$ với $s \ge 0$, và $R_j^{n_s}V_s \subseteq V_{s-1}$ với $s \ge 1$ và $1 \le j \le l$. Cho $V_0 = g_1^{-1}U$ và $a_0 = g_1$. Nếu đã có $V_{s-1}$, khẳng định cho $S_1, \dots, S_{l-1}$ cho một $n_s \ge 1$ sao cho
+Ta quy nạp theo $l$, và với $l = 0$ không có gì phải chứng minh. Cho $l \ge 1$, và cho $S_j = R_j R_l^{-1}$ với $1 \le j < l$. Ta dựng các tập mở khác rỗng $V_s$, các số $n_s \ge 1$ và $a_s \in \{ g_1, \dots, g_q \}$ sao cho $V_s \subseteq a_s^{-1}U$ với $s \ge 0$, và $R_j^{n_s}V_s \subseteq V_{s-1}$ với $s \ge 1$ và $1 \le j \le l$. Cho $V_0 = g_1^{-1}U$ và $a_0 = g_1$. Nếu đã có $V_{s-1}$, khẳng định cho $S_1, \dots, S_{l-1}$ cho một $n_s \ge 1$ sao cho
 $$ W = V_{s-1} \cap S_1^{-n_s}V_{s-1} \cap \dots \cap S_{l-1}^{-n_s}V_{s-1} $$
 khác rỗng. Tập mở $R_l^{-n_s}W$ gặp một $a_s^{-1}U$ nào đó. Cho $V_s$ là giao của chúng. Với $y \in V_s$, điểm $w = R_l^{n_s}y$ thuộc $W \subseteq V_{s-1}$, và $R_j^{n_s}y = S_j^{n_s}w$ thuộc $V_{s-1}$ với $j < l$.
 
 Trong $a_0, \dots, a_q$ có hai phần tử bằng nhau, chẳng hạn $a_s = a_t = a$ với $s < t$. Cho $n = n_{s+1} + \dots + n_t$ và $y \in V_t$. Khi đó $R_j^n y \in V_s \subseteq a^{-1}U$ với $1 \le j \le l$, và $y \in a^{-1}U$. Vậy $z = ay$ thuộc $U$, và $R_j^n z = a R_j^n y$ thuộc $U$ với mọi $j$. Điều này chứng minh khẳng định.
 
-Bây giờ cho $U$ là một hình cầu trong $M$ có bán kính $\frac\varepsilon2$. Khẳng định cho $T_1, \dots, T_l$ cho một $x \in U$ và một $n \ge 1$ với $T_j^n x \in U$ với mọi $j$. Vậy $d(T_j^n x, x) < \varepsilon$.
+Bây giờ cho $U$ là một hình cầu trong $M$ có bán kính $\frac\varepsilon2$. Khẳng định cho $T_1, \dots, T_l$ cho một $x \in U$ và một $n \ge 1$ sao cho $T_j^n x \in U$ với mọi $j$. Vậy $d(T_j^n x, x) < \varepsilon$.
 
 *Phần 2.* Cho $F = \{ f_1, \dots, f_l \}$. Một cách tô màu là một điểm $c$ của không gian $\Sigma$ gồm mọi hàm từ $\mathbb{Z}^d$ vào một tập gồm $r$ ký hiệu. Với $s \ne s'$ trong $\Sigma$ đặt $d(s, s') = 2^{-m}$, trong đó $m$ là giá trị nhỏ nhất của $\max_i |v_i|$ trên các điểm $v$ có $s(v) \ne s'(v)$. Đây là một mêtric mà trong đó sự hội tụ nghĩa là ký hiệu tại mỗi vị trí không đổi kể từ một lúc nào đó. Bằng một dãy đường chéo ta thấy $\Sigma$ compact. Hơn nữa $d(s, s') < 1$ khi và chỉ khi $s(0) = s'(0)$.
 

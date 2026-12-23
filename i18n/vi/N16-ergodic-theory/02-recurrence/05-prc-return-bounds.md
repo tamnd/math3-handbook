@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Khi nào những điểm đầu tiên của $A$ trở lại? Ta xét các số $n$ có $\mu(A \cap T^{-n}A) > 0$: tại một thời điểm như vậy, một phần của $A$ có độ đo dương lại ở trong $A$. Cho $(X, \mathcal{B}, \mu, T)$ là một hệ và $\mu(A) > 0$.
+Khi nào những điểm đầu tiên của $A$ trở lại? Ta xét các số $n$ có $\mu(A \cap T^{-n}A) > 0$: tại một thời điểm như vậy, một phần có độ đo dương của $A$ lại ở trong $A$. Cho $(X, \mathcal{B}, \mu, T)$ là một hệ và $\mu(A) > 0$.
 
 ::: proposition prop:prc-soon (Quay lại sớm)
 Có một $n$ với $1 \le n \le \frac{1}{\mu(A)}$ và $\mu(A \cap T^{-n}A) > 0$.

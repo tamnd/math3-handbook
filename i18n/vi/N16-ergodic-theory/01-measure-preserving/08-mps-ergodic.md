@@ -25,7 +25,7 @@ Với mỗi hệ, khả nghịch hay không và chuẩn hay không, các điều
 :::
 
 ::: proof
-*Từ 1 tới 2.* Các tập $T^{-j}A \mathbin{\triangle} T^{-j-1}A = T^{-j}(A \mathbin{\triangle} T^{-1}A)$ là các tập không, nên $A \mathbin{\triangle} T^{-n}A$ là một tập không với mọi $n$. Gọi $A^* = \bigcap_{N} \bigcup_{n \ge N} T^{-n}A$ là tập các điểm ghé thăm $A$ vô hạn lần. Do đó tập này bằng $A$, sai khác một tập không. Nhưng $T^{-1}A^* = A^*$, nên $\mu(A) = \mu(A^*)$ là $0$ hoặc $1$.
+*Từ 1 tới 2.* Các tập $T^{-j}A \mathbin{\triangle} T^{-j-1}A = T^{-j}(A \mathbin{\triangle} T^{-1}A)$ là các tập không, nên $A \mathbin{\triangle} T^{-n}A$ là một tập không với mọi $n$. Do đó tập $A^* = \bigcap_{N} \bigcup_{n \ge N} T^{-n}A$ gồm các điểm ghé thăm $A$ vô hạn lần bằng $A$, sai khác một tập không. Nhưng $T^{-1}A^* = A^*$, nên $\mu(A) = \mu(A^*)$ là $0$ hoặc $1$.
 
 *Từ 2 tới 3.* Đặt $B = \bigcup_{n \ge 1} T^{-n}A$. Khi đó $T^{-1}B \subseteq B$ và $\mu(T^{-1}B) = \mu(B)$, nên $\mu(B \mathbin{\triangle} T^{-1}B) = 0$. Vì $\mu(B) \ge \mu(T^{-1}A) > 0$, ta được $\mu(B) = 1$.
 

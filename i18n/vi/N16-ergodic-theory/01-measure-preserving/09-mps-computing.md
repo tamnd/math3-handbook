@@ -12,7 +12,7 @@ Chương trình của @ex:mps-tenth cần các phân số chính xác. Ta lấy 
 Đầu vào: một điểm $x \in [0, 1)$, một độ dài $N$ và một số lẻ lớn $q < 2^{63}$.
 
 1. Gọi $a$ là số nguyên gần $qx$ nhất, rút gọn modulo $q$.
-2. Xuất ra $\frac aq$. Thay $a$ bởi $2a$, và trừ đi $q$ nếu kết quả ít nhất là $q$.
+2. Xuất ra $\frac aq$. Thay $a$ bởi $2a$, và trừ đi $q$ nếu kết quả không nhỏ hơn $q$.
 3. Lặp lại bước 2 cho tới khi có $N$ điểm.
 :::
 
@@ -32,9 +32,9 @@ func ExactOrbit(a, q uint64, n int) []uint64 {
 }
 ```
 
-Đầu ra là quỹ đạo chính xác của một điểm cách $x$ nhiều nhất $\frac{1}{2q}$. Sau $n$ bước, khoảng cách tới quỹ đạo của $x$ có thể là $\frac{2^n}{2q}$, nên với $q \approx 2^{62}$ hai quỹ đạo tách ra sau khoảng $60$ bước. Nhưng quỹ đạo không kết thúc tại $0$. Nó tuần hoàn, và chu kỳ của nó là cấp của $2$ modulo $q$ nếu $a$ và $q$ không có ước chung nào.
+Đầu ra là quỹ đạo chính xác của một điểm cách $x$ nhiều nhất $\frac{1}{2q}$. Sau $n$ bước, khoảng cách tới quỹ đạo của $x$ có thể là $\frac{2^n}{2q}$, nên với $q \approx 2^{62}$ hai quỹ đạo tách ra sau khoảng $60$ bước. Nhưng quỹ đạo không kết thúc tại $0$. Nó tuần hoàn, và chu kỳ của nó là cấp của $2$ modulo $q$ nếu $a$ và $q$ không có ước chung nào lớn hơn một.
 
-Hãy lấy một số nguyên tố $q = 2p + 1$ với $p$ nguyên tố. Theo @thm:fermat-little cấp này chia hết $2p$, và nó không phải là $1$ hay $2$ nếu $q > 3$. Vậy nó ít nhất là $p$. Số $q = 2^{62} - 10565 = 4611686018427377339$ là một số nguyên tố như vậy, và chu kỳ lớn hơn $2 \cdot 10^{18}$. Với $x = 0.1$, tỉ lệ của $10^6$ điểm đầu tiên trong bốn phần tư của $[0, 1)$ là $0.2504$, $0.2500$, $0.2500$ và $0.2496$.
+Hãy lấy một số nguyên tố $q = 2p + 1$ với $p$ nguyên tố. Theo @thm:fermat-little cấp này là ước của $2p$, và nó không phải là $1$ hay $2$ nếu $q > 3$. Vậy nó ít nhất là $p$. Số $q = 2^{62} - 10565 = 4611686018427377339$ là một số nguyên tố như vậy, và chu kỳ lớn hơn $2 \cdot 10^{18}$. Với $x = 0.1$, tỉ lệ của $10^6$ điểm đầu tiên trong bốn phần tư của $[0, 1)$ là $0.2504$, $0.2500$, $0.2500$ và $0.2496$.
 
 ::: pitfall pit:mps-modulus (Một số nguyên tố lớn có chu kỳ ngắn)
 Số $q = 2^{61} - 1$ cũng là một số nguyên tố lớn. Nhưng $2^{61} \equiv 1 \pmod q$, nên mỗi quỹ đạo có một chu kỳ là ước của $61$.

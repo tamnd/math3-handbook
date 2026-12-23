@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:mps-koopman
 1. Ta có $\mathcal{L}e_n(y) = \frac12 \left( e^{\pi i n y} + e^{\pi i n (y + 1)} \right) = \frac{1 + (-1)^n}{2} e^{\pi i n y}$. Đây là $e_{n/2}$ với $n$ chẵn, và là $0$ với $n$ lẻ.
 2. Ta có $(fg)(Tx) = f(Tx) g(Tx)$. Toán tử $-U_T$ đưa hằng số $1$ tới $-1$, nhưng mọi toán tử Koopman đưa hằng số $1$ tới chính nó. Vậy nó không phải là một toán tử Koopman.
-3. Phép dịch hai phía khả nghịch, nên $U_\sigma$ là unita. Phép dịch một phía sống trên một không gian chuẩn, và nó không khả nghịch nếu có hai số $p_j$ dương. Khi đó $U_\sigma$ không unita, theo @prop:mps-koopman.
+3. Phép dịch hai phía khả nghịch, nên $U_\sigma$ là unita. Phép dịch một phía được xét trên một không gian chuẩn, và nó không khả nghịch nếu có hai số $p_j$ dương. Khi đó $U_\sigma$ không unita, theo @prop:mps-koopman.
 :::
 
 ::: answer chk:mps-ergodic
@@ -87,7 +87,7 @@ Hàm $g = \arctan f$ bị chặn, và $g \circ T \ge g$ hầu khắp nơi, vì $
 ::: solution exr:mps-factor-ergodic
 Cho $\varphi : X' \to Y$ là một ánh xạ nhân tử và $S^{-1}A = A$ trong $Y$. Đặt $C = \varphi^{-1}(A) \subseteq X'$, nên $\mu(C) = \nu(A)$. Với $x \in X'$ ta có $Tx \in X'$, và $Tx \in C$ đúng khi và chỉ khi $S\varphi(x) = \varphi(Tx) \in A$, tức là khi và chỉ khi $\varphi(x) \in A$, tức là khi và chỉ khi $x \in C$. Vậy $C \mathbin{\triangle} T^{-1}C$ nằm trong tập không $X \setminus X'$. Theo dạng 2 của @thm:mps-ergodic-forms, $\nu(A) = \mu(C)$ là $0$ hoặc $1$.
 
-Một mở rộng của một hệ ergodic không nhất thiết là ergodic. Hệ có một điểm là ergodic, và nó là một nhân tử của mọi hệ.
+Một mở rộng của một hệ ergodic không nhất thiết là ergodic. Hệ chỉ gồm một điểm là ergodic, và nó là một nhân tử của mọi hệ.
 :::
 
 ::: solution exr:mps-square-not-ergodic
@@ -109,9 +109,9 @@ Giả sử chúng phụ thuộc. Sau khi nhân với một mẫu số chung, có
 :::
 
 ::: solution exr:mps-det-preimages
-Gọi $N(y)$ là số các $x \in \mathbb{T}^d$ với $Tx = y$. Ánh xạ $T$ là một đồng cấu nhóm. Nó là toàn ánh, vì $A$ biến $\mathbb{R}^d$ lên $\mathbb{R}^d$. Vậy tập các nghịch ảnh của $y$ là một tịnh tiến của hạt nhân, và $N(y) = N$ không phụ thuộc vào $y$.
+Gọi $N(y)$ là số các $x \in \mathbb{T}^d$ với $Tx = y$. Ánh xạ $T$ là một đồng cấu nhóm. Nó là toàn ánh, vì $A$ biến $\mathbb{R}^d$ lên $\mathbb{R}^d$. Vậy tập các nghịch ảnh của $y$ là một tập tịnh tiến của hạt nhân, và $N(y) = N$ không phụ thuộc vào $y$.
 
-Hãy lấy các điểm của xuyến trong hình lập phương $Q = [0, 1)^d$. Với $y \in Q$ các nghiệm $x \in Q$ của $Tx = y$ là các điểm với $Ax = y + k$ với một $k \in \mathbb{Z}^d$ nào đó. Vì $A$ là đơn ánh, $N(y)$ là số các $k$ với $y + k \in AQ$. Do đó
+Hãy lấy các điểm của xuyến trong hình lập phương $Q = [0, 1)^d$. Với $y \in Q$ các nghiệm $x \in Q$ của $Tx = y$ là các điểm thỏa mãn $Ax = y + k$ với một $k \in \mathbb{Z}^d$ nào đó. Vì $A$ là đơn ánh, $N(y)$ là số các $k$ với $y + k \in AQ$. Do đó
 $$ N = \int_Q N(y) \, dy = \sum_{k \in \mathbb{Z}^d} m \big( (AQ - k) \cap Q \big) = \sum_{k \in \mathbb{Z}^d} m \big( AQ \cap (Q + k) \big) = m(AQ) = \lvert \det A \rvert . $$
 Bước cuối là @thm:cvar-change-of-variables, dùng cho phần trong của $Q$.
 :::
@@ -121,7 +121,7 @@ Gọi $J_1, J_2, J_3$ là các khoảng, và cho $T$ là một phép tịnh ti�
 $$ m(T^{-1}E) = \sum_i m(J_i \cap T^{-1}E) = \sum_i m(TJ_i \cap E) = m(E) , $$
 vì một phép tịnh tiến biến $J_i \cap T^{-1}E$ lên $TJ_i \cap E$.
 
-Hãy đặt các mảnh lại theo thứ tự $J_2, J_1, J_3$. Hai mảnh đầu đổi chỗ cho nhau, và $J_3$ ở yên tại chỗ. Vậy $J_3$ bất biến với độ đo $c$, và $0 < c < 1$. Ánh xạ không ergodic, dù các độ dài là gì. Điều tương tự đúng với thứ tự $J_1, J_3, J_2$.
+Hãy đặt các mảnh lại theo thứ tự $J_2, J_1, J_3$. Hai mảnh đầu đổi chỗ cho nhau, và $J_3$ ở yên tại chỗ. Vậy $J_3$ bất biến với độ đo $c$, và $0 < c < 1$. Ánh xạ không ergodic, dù các độ dài là gì. Điều tương tự cũng đúng với thứ tự $J_1, J_3, J_2$.
 :::
 
 ::: solution exr:mps-extension-ergodic
@@ -129,7 +129,7 @@ Hệ là một nhân tử của mở rộng tự nhiên của nó. Vậy nó là
 
 Ngược lại, cho hệ là ergodic và cho $E \subseteq \widehat{X}$ với $\widehat{T}^{-1}E = E$. Các σ-đại số $\mathcal{F}_n$ gồm các tập $\{ x_n \in B \}$ tăng theo $n$, vì $x_n = T x_{n+1}$, và cùng nhau chúng sinh ra các tập Borel của $\widehat{X}$. Cho $j \ge 1$. Theo @lem:indep-approximation có $n$ và $B_j \in \mathcal{B}$ sao cho $E$ và $\{ x_n \in B_j \} = \widehat{T}^n \varphi^{-1}(B_j)$ chỉ khác nhau ở một tập có độ đo nhỏ hơn $2^{-j}$. Hãy áp dụng $\widehat{T}^{-n}$, ánh xạ này bảo toàn $\widehat{\mu}$ và biến $E$ lên chính nó. Vậy
 $$ \widehat{\mu} \big( E \mathbin{\triangle} \varphi^{-1}(B_j) \big) < 2^{-j} . $$
-Theo @prop:mct-borel-cantelli hầu mọi điểm chỉ nằm trong hữu hạn hiệu này. Vậy với $B = \bigcap_i \bigcup_{j \ge i} B_j$ các tập $E$ và $\varphi^{-1}(B)$ bằng nhau, sai khác một tập không. Từ $\varphi \circ \widehat{T} = T \circ \varphi$ ta được
+Theo @prop:mct-borel-cantelli hầu mọi điểm chỉ nằm trong hữu hạn hiệu đối xứng này. Vậy với $B = \bigcap_i \bigcup_{j \ge i} B_j$ các tập $E$ và $\varphi^{-1}(B)$ bằng nhau, sai khác một tập không. Từ $\varphi \circ \widehat{T} = T \circ \varphi$ ta được
 $$ \mu(B \mathbin{\triangle} T^{-1}B) = \widehat{\mu} \big( \varphi^{-1}(B) \mathbin{\triangle} \widehat{T}^{-1} \varphi^{-1}(B) \big) = \widehat{\mu}(E \mathbin{\triangle} \widehat{T}^{-1}E) = 0 . $$
 Theo dạng 2 của @thm:mps-ergodic-forms, $\widehat{\mu}(E) = \mu(B)$ là $0$ hoặc $1$.
 :::
@@ -137,13 +137,13 @@ Theo dạng 2 của @thm:mps-ergodic-forms, $\widehat{\mu}(E) = \mu(B)$ là $0$ 
 ::: solution exr:mps-baker
 Cho $T$ là ánh xạ nhân đôi.
 
-*Một song ánh bảo toàn $m$.* Ánh xạ ngược là $(u, v) \mapsto \left( \frac{u + \lfloor 2v \rfloor}{2}, 2v \bmod 1 \right)$. Thật vậy, cho $(u, v) = B(x, y)$ và $e = \lfloor 2x \rfloor \in \{0, 1\}$. Khi đó $2v = y + e$, nên $\lfloor 2v \rfloor = e$ và $2v \bmod 1 = y$, và $u = 2x - e$ cho $x = \frac{u + e}{2}$. Hợp thành theo thứ tự kia được tính theo cùng cách. Trên mỗi nửa $x < \frac12$ và $x \ge \frac12$ ánh xạ $B$ là affine với định thức $2 \cdot \frac12 = 1$. Vậy $m(BE) = m(E)$ với mọi tập Borel $E$, và với $E = B^{-1}C$ ta được $m(B^{-1}C) = m(C)$.
+*Một song ánh bảo toàn $m$.* Ánh xạ ngược là $(u, v) \mapsto \left( \frac{u + \lfloor 2v \rfloor}{2}, 2v \bmod 1 \right)$. Thật vậy, cho $(u, v) = B(x, y)$ và $e = \lfloor 2x \rfloor \in \{0, 1\}$. Khi đó $2v = y + e$, nên $\lfloor 2v \rfloor = e$ và $2v \bmod 1 = y$, và $u = 2x - e$ cho $x = \frac{u + e}{2}$. Hợp thành theo thứ tự kia được tính theo cùng cách. Trên mỗi nửa $x < \frac12$ và $x \ge \frac12$ ánh xạ $B$ là afin với định thức $2 \cdot \frac12 = 1$. Vậy $m(BE) = m(E)$ với mọi tập Borel $E$, và với $E = B^{-1}C$ ta được $m(B^{-1}C) = m(C)$.
 
 *Một ánh xạ nhân tử.* Tọa độ thứ nhất của $Bw$ là ảnh qua $T$ của tọa độ thứ nhất của $w$. Với $w = B^{-n-1}z$ điều này cho $T \Phi(z)_{n+1} = \Phi(z)_n$. Vậy $\Phi(z)$ là một lịch sử, và $\Phi(Bz) = \widehat{T}\Phi(z)$. Ánh xạ $\Phi$ đo được. Tọa độ thứ nhất của một điểm có phân phối $m$ trên hình vuông có phân phối $m$ trên $[0, 1)$, và $B^{-n}$ bảo toàn $m$. Vậy $\Phi_* m$ cho tập $\{ x_n \in C \}$ độ đo $m(C)$, và theo phần 1 của @thm:mps-natural-extension nó là $\widehat{\mu}$.
 
 *Đơn ánh.* Cho $z = (x, y)$, và cho $\varepsilon_1, \varepsilon_2, \dots$ là các chữ số nhị phân của $y$, với $\varepsilon_1 = \lfloor 2y \rfloor$ và cứ thế tiếp tục. Công thức cho $B^{-1}$ xóa chữ số đầu tiên của tọa độ thứ hai và đặt nó lên trước tọa độ thứ nhất. Vậy các tọa độ $x_n = \Phi(z)_n$ thỏa mãn $x_0 = x$ và $x_n = \frac{x_{n-1} + \varepsilon_n}{2}$, và $\varepsilon_n = \lfloor 2 x_n \rfloor$. Do đó $\Phi(z)$ xác định $x$ và mọi chữ số của $y$.
 
-*Ảnh.* Các chữ số $\lfloor 2y \rfloor, \dots$ của một số $y \in [0, 1)$ không phải đều là $1$ từ một vị trí nào đó trở đi, và mỗi dãy chữ số khác thuộc về đúng một $y$. Vậy ảnh của $\Phi$ là tập Borel các lịch sử mà với chúng các chữ số $\lfloor 2 x_n \rfloor$ không phải đều là $1$ từ một vị trí nào đó trở đi. Nó có độ đo $\widehat{\mu}(\Phi[0,1)^2) = m([0, 1)^2) = 1$. Ánh xạ ngược, cho bởi $x_0$ và $y = \sum_{n \ge 1} \lfloor 2 x_n \rfloor 2^{-n}$, là đo được.
+*Ảnh.* Các chữ số $\lfloor 2y \rfloor, \dots$ của một số $y \in [0, 1)$ không phải đều là $1$ từ một vị trí nào đó trở đi, và mỗi dãy chữ số còn lại ứng với đúng một $y$. Vậy ảnh của $\Phi$ là tập Borel các lịch sử mà với chúng các chữ số $\lfloor 2 x_n \rfloor$ không phải đều là $1$ từ một vị trí nào đó trở đi. Nó có độ đo $\widehat{\mu}(\Phi[0,1)^2) = m([0, 1)^2) = 1$. Ánh xạ ngược, cho bởi $x_0$ và $y = \sum_{n \ge 1} \lfloor 2 x_n \rfloor 2^{-n}$, là đo được.
 :::
 
 ::: solution exr:mps-piecewise-linear
@@ -182,7 +182,7 @@ Nhưng $u(x + iy) = c$. Vậy $1_A = c$ hầu khắp nơi trên $[-\frac R2, \fr
 :::
 
 ::: solution exr:mps-ulam-converges
-Đặt $I_i = (t_{i-1}, t_i)$ và $g = \frac{1}{\lvert T' \rvert}$, nên $g \le \frac1\lambda < \frac12$. Trên mỗi $\overline{I_i}$ hàm $g$ thuộc lớp $C^1$. Gọi $K$ là giá trị lớn nhất của $\lvert g' \rvert$ trên mọi mảnh. Cho $f$ là một hàm trên $(0, 1)$, xác định bên ngoài một tập hữu hạn. Gọi $V(f)$ là cận trên đúng của các tổng $\sum_k \lvert f(u_k) - f(u_{k-1}) \rvert$ trên các dãy hữu hạn $u_0 < u_1 < \dots$ các điểm mà tại đó $f$ xác định. Gọi $V_i(f)$ là số tương tự cho $I_i$.
+Đặt $I_i = (t_{i-1}, t_i)$ và $g = \frac{1}{\lvert T' \rvert}$, nên $g \le \frac1\lambda < \frac12$. Trên mỗi $\overline{I_i}$ hàm $g$ thuộc lớp $C^1$. Gọi $K$ là giá trị lớn nhất của $\lvert g' \rvert$ trên mọi mảnh. Cho $f$ là một hàm trên $(0, 1)$, xác định bên ngoài một tập hữu hạn. Gọi $V(f)$ là cận trên đúng của các tổng $\sum_k \lvert f(u_k) - f(u_{k-1}) \rvert$ trên các dãy hữu hạn $u_0 < u_1 < \dots$ gồm các điểm mà tại đó $f$ xác định. Gọi $V_i(f)$ là số tương tự cho $I_i$.
 
 *Bước 1. Đặt $\alpha = \frac2\lambda < 1$. Có một $\beta$ sao cho $V(\mathcal{L}f) \le \alpha V(f) + \beta \lVert f \rVert_1$ với mọi $f$ có $V(f) < \infty$.* Ta có $\mathcal{L}f = \sum_i h_i$, trong đó $h_i$ là hàm $fg$ được $T$ chuyển từ $I_i$ sang khoảng $T(I_i)$. Bên ngoài $T(I_i)$ hàm này bằng $0$. Ánh xạ $T$ đơn điệu trên $I_i$, nên
 $$ V(h_i) \le V_i(fg) + \frac1\lambda \big( \lvert f(t_{i-1}+) \rvert + \lvert f(t_i-) \rvert \big) , $$

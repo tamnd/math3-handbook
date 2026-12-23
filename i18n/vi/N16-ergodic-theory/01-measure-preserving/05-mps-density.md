@@ -30,7 +30,7 @@ Cho $f, g, \rho$ là các hàm đo được trên $I$ nhận giá trị trong $[
 ::: proof
 1. Ánh xạ $T : I_j \to T(I_j)$ là một vi phôi lớp $C^1$ giữa hai khoảng mở. Theo @thm:cvar-change-of-variables với $y = Tx$,
 $$ \int_{I_j} f(Tx) \, g(x) \, dx = \int_{T(I_j)} f(y) \, \frac{g(x_j(y))}{\lvert T'(x_j(y)) \rvert} \, dy , $$
-trong đó $x_j(y)$ là nghịch ảnh của $y$ trong $I_j$. Hãy cộng các phương trình này lại. Mọi số hạng đều $\ge 0$, nên theo @thm:mct-monotone tổng và tích phân ở vế phải đổi chỗ được cho nhau. Đây là công thức cần tìm. Với $f = 1_E$ nó nói rằng $\int_{T^{-1}E} g \, dm = \int_E \mathcal{L} g \, dm$. Nếu $g$ khả tích, thì $\int \mathcal{L} \lvert g \rvert \, dm = \int \lvert g \rvert \, dm$ hữu hạn. Vậy tổng trong @eq:mps-transfer hội tụ tuyệt đối với hầu mọi $y$, và $\lvert \mathcal{L} g \rvert \le \mathcal{L} \lvert g \rvert$.
+trong đó $x_j(y)$ là nghịch ảnh của $y$ trong $I_j$. Hãy cộng các phương trình này lại. Mọi số hạng đều $\ge 0$, nên theo @thm:mct-monotone tổng và tích phân ở vế phải đổi chỗ được cho nhau. Đây là công thức cần chứng minh. Với $f = 1_E$ nó nói rằng $\int_{T^{-1}E} g \, dm = \int_E \mathcal{L} g \, dm$. Nếu $g$ khả tích, thì $\int \mathcal{L} \lvert g \rvert \, dm = \int \lvert g \rvert \, dm$ hữu hạn. Vậy tổng trong @eq:mps-transfer hội tụ tuyệt đối với hầu mọi $y$, và $\lvert \mathcal{L} g \rvert \le \mathcal{L} \lvert g \rvert$.
 2. Theo phần 1, $T$ bảo toàn $\rho \, dm$ khi và chỉ khi $\int_E \mathcal{L} \rho \, dm = \int_E \rho \, dm$ với mọi tập Borel $E \subseteq I$. Điều này đúng nếu $\mathcal{L} \rho = \rho$ hầu khắp nơi. Ngược lại, giả sử nó đúng với mọi $E$, và lấy $E = \{ y : \mathcal{L}\rho(y) > \rho(y), \ \rho(y) \le n, \ \lvert y \rvert \le n \}$. Vế phải hữu hạn, nên $\int_E (\mathcal{L} \rho - \rho) \, dm = 0$, và $E$ là một tập không. Điều tương tự cũng đúng nếu thay $>$ bởi $<$. Hãy cho $n$ tăng.
 :::
 
@@ -63,5 +63,5 @@ Ba mật độ bất biến (các đường cong) và biểu đồ tần suất 
 ::: check chk:mps-density
 1. Tìm $\mathcal{L}1$ với ánh xạ nhân đôi và với $x \mapsto x^2$ trên $(0, 1)$.
 2. Chứng minh rằng $\mathcal{L}\big( (f \circ T) \, g \big) = f \, \mathcal{L}g$.
-3. Phương trình $\mathcal{L}\rho = \rho$ có nghiệm $\rho = 0$ với mọi ánh xạ. Điều này nói lên gì?
+3. Phương trình $\mathcal{L}\rho = \rho$ có nghiệm $\rho = 0$ với mọi ánh xạ. Điều này nói lên điều gì?
 :::

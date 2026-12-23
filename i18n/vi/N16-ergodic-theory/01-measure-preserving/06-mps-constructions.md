@@ -43,9 +43,9 @@ Nếu $Y$ là chuẩn và $\varphi$ đo được trên $X$ với $\varphi_*\mu =
 Sau một bước của ánh xạ nhân đôi, chữ số đầu tiên của $x$ bị mất. Ta có thể giữ lại quá khứ nếu thay điểm $x$ bởi cả một lịch sử gồm các điểm.
 
 ::: theorem thm:mps-natural-extension (Mở rộng tự nhiên)
-Cho $(X, \mathcal{B}, \mu, T)$ là một hệ chuẩn. Gọi $\widehat{X}$ là tập các lịch sử $\widehat{x} = (x_0, x_1, x_2, \dots) \in X^{\mathbb{N}}$ với $T x_{i+1} = x_i$ với mọi $i \ge 0$. Đặt $\widehat{T}(x_0, x_1, \dots) = (T x_0, x_0, x_1, \dots)$ và $\varphi(\widehat{x}) = x_0$.
+Cho $(X, \mathcal{B}, \mu, T)$ là một hệ chuẩn. Gọi $\widehat{X}$ là tập các lịch sử $\widehat{x} = (x_0, x_1, x_2, \dots) \in X^{\mathbb{N}}$ thỏa mãn $T x_{i+1} = x_i$ với mọi $i \ge 0$. Đặt $\widehat{T}(x_0, x_1, \dots) = (T x_0, x_0, x_1, \dots)$ và $\varphi(\widehat{x}) = x_0$.
 
-1. Có đúng một độ đo xác suất $\widehat{\mu}$ trên các tập Borel của $\widehat{X}$ với $\widehat{\mu} \{ \widehat{x} : x_n \in B \} = \mu(B)$ với mọi $n \ge 0$ và mọi $B \in \mathcal{B}$.
+1. Có đúng một độ đo xác suất $\widehat{\mu}$ trên các tập Borel của $\widehat{X}$ sao cho $\widehat{\mu} \{ \widehat{x} : x_n \in B \} = \mu(B)$ với mọi $n \ge 0$ và mọi $B \in \mathcal{B}$.
 2. Hệ $(\widehat{X}, \widehat{\mu}, \widehat{T})$ là chuẩn và khả nghịch, và $\varphi$ là một ánh xạ nhân tử tới $X$.
 3. Các tập $\widehat{T}^n \varphi^{-1}(B)$ với $n \ge 0$ và $B \in \mathcal{B}$ tạo thành một π-hệ sinh ra các tập Borel của $\widehat{X}$.
 4. Cho $\psi$ là một ánh xạ nhân tử từ một hệ khả nghịch $(Z, \lambda, S)$ tới $X$. Khi đó có một ánh xạ nhân tử $\Psi$ từ $Z$ tới $\widehat{X}$ với $\varphi \circ \Psi = \psi$ hầu khắp nơi.

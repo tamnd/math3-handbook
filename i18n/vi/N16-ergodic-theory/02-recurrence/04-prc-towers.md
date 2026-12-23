@@ -37,7 +37,7 @@ Với $T$ khả nghịch, ta cũng có thể cắt các cột của @fig:prc-kac
 Một tháp có chiều cao $6$ cho phép quay vàng. (a) Các cột trên $A = [0, 0.1)$, cắt thành các khối gồm sáu tầng. Các tầng màu xám bị thừa ra. (b) Các khối đặt cạnh nhau: sáu tầng có độ đo $0.1361$, và tập sai số $E$ có độ đo $0.1836$.
 :::
 
-Chương 8 dùng các tháp cho entropy, và Chương 9 dùng chúng để làm cho hai hệ đẳng cấu. @exr:prc-aperiodic chứng minh bổ đề Rokhlin cho mỗi hệ chuẩn mà hầu như không có điểm nào tuần hoàn, dù ergodic hay không.
+Chương 8 dùng các tháp cho entropy, và Chương 9 dùng chúng để làm cho hai hệ đẳng cấu. @exr:prc-aperiodic chứng minh bổ đề Rokhlin cho mỗi hệ chuẩn mà hầu mọi điểm đều không tuần hoàn, dù ergodic hay không.
 
 ::: check chk:prc-towers
 1. Hãy cho một tháp Rokhlin có chiều cao $2$ cho phép quay theo $\frac14$ trên đường tròn, với tập sai số rỗng. Vì sao định lý không áp dụng được?

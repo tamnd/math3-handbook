@@ -60,7 +60,7 @@ Ba cách tô màu $1, \dots, 8$ không có ba màu bằng nhau lập thành cấ
 :::
 
 ::: pitfall pit:prc-vdw (Dài, nhưng không vô hạn)
-Định lý cho các cấp số cộng có mỗi độ dài hữu hạn, chứ không cho một cấp số cộng vô hạn. Tô các khối $[2^m, 2^{m+1})$ màu đỏ với $m$ chẵn và màu xanh với $m$ lẻ. Một cấp số cộng với công sai $n$ gặp mỗi khối dài, nên nó có cả hai màu.
+Định lý cho các cấp số cộng có độ dài hữu hạn tùy ý, chứ không cho một cấp số cộng vô hạn. Tô các khối $[2^m, 2^{m+1})$ màu đỏ với $m$ chẵn và màu xanh với $m$ lẻ. Một cấp số cộng với công sai $n$ gặp mỗi khối dài, nên nó có cả hai màu.
 :::
 
 Chứng minh không cho cận nào của $W(r, k)$. @exr:prc-gallai mở rộng nó cho nhiều ánh xạ giao hoán với nhau, và cho các hình mẫu trong mặt phẳng.

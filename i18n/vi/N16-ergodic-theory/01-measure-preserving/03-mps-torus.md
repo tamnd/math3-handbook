@@ -15,7 +15,7 @@ Với $\alpha \in \mathbb{R}^d$, ánh xạ $R_\alpha x = x + \alpha \bmod 1$ tr�
 Một ma trận có thể gấp xuyến nhiều lần lên chính nó, và khi đó lập luận này không đủ. Ta dùng các hệ số Fourier. Với $k \in \mathbb{Z}^d$ đặt $e_k(x) = e^{2 \pi i \, k \cdot x}$ trên $\mathbb{T}^d$. Ta gọi các hàm này là các sóng. Với $k \ne 0$ ta có $\int e_k \, dm = 0$, vì tích phân theo một tọa độ $x_j$ với $k_j \ne 0$ bằng $0$.
 
 ::: lemma lem:mps-fourier (Các hệ số Fourier xác định một độ đo)
-Cho $\nu$ là một độ đo xác suất trên các tập Borel của $\mathbb{T}^d$ với $\int e_k \, d\nu = 0$ với mọi $k \in \mathbb{Z}^d$ mà $k \ne 0$. Khi đó $\nu = m$. Các sóng $e_k$ tạo thành một cơ sở trực chuẩn của $L^2(\mathbb{T}^d, m)$.
+Cho $\nu$ là một độ đo xác suất trên các tập Borel của $\mathbb{T}^d$ sao cho $\int e_k \, d\nu = 0$ với mọi $k \in \mathbb{Z}^d$ mà $k \ne 0$. Khi đó $\nu = m$. Các sóng $e_k$ tạo thành một cơ sở trực chuẩn của $L^2(\mathbb{T}^d, m)$.
 :::
 
 ::: proof

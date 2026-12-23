@@ -17,7 +17,7 @@ Ta cũng nói rằng $T$ *bảo toàn* $\mu$ và rằng $\mu$ *bất biến* dư
 Không ai có thể kiểm tra @eq:mps-keep cho mọi tập đo được. Một [[pi-system|π-hệ]] là đủ.
 
 ::: proposition prop:mps-pi-system (Kiểm tra một vài tập)
-Cho $\mu(X) = \nu(Y) < \infty$, và cho $\mathcal{P}$ là một π-hệ trên $Y$ sinh ra $\mathcal{C}$. Cho $T : X \to Y$ là một ánh xạ với $T^{-1}C \in \mathcal{B}$ và $\mu(T^{-1}C) = \nu(C)$ với mọi $C \in \mathcal{P}$. Khi đó $T$ là một ánh xạ bảo toàn độ đo.
+Cho $\mu(X) = \nu(Y) < \infty$, và cho $\mathcal{P}$ là một π-hệ trên $Y$ sinh ra $\mathcal{C}$. Cho $T : X \to Y$ là một ánh xạ sao cho $T^{-1}C \in \mathcal{B}$ và $\mu(T^{-1}C) = \nu(C)$ với mọi $C \in \mathcal{P}$. Khi đó $T$ là một ánh xạ bảo toàn độ đo.
 :::
 
 ::: proof
