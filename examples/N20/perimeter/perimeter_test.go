@@ -156,9 +156,9 @@ func TestHalfPlanes(t *testing.T) {
 	}{
 		{0, []float64{2, 2, 2}, []float64{2.0732, 2.0366, 2.0183}},
 		{22.5, []float64{2.7500, 2.6250, 2.6250}, []float64{2.2374, 2.2222, 2.1673}},
-		{45, []float64{3.0000, 2.8750, 2.8750}, []float64{2.1213, 2.0146, 2.0329}},
+		{45, []float64{3.0000, 2.8750, 2.8750}, []float64{2.0847, 2.0146, 2.0238}},
 		{slope(1. / 2), []float64{2.7500, 2.7500, 2.7500}, []float64{2.2374, 2.2008, 2.2008}},
-		{slope(1. / 3), []float64{2.7500, 2.5000, 2.5625}, []float64{2.3106, 2.1705, 2.1781}},
+		{slope(1. / 3), []float64{2.7500, 2.5000, 2.5625}, []float64{2.3106, 2.1705, 2.1872}},
 	} {
 		for k, m := range sizes() {
 			t.Run(fmt.Sprintf("%.1f/%d", c.angle, m), func(t *testing.T) {
@@ -172,16 +172,12 @@ func TestHalfPlanes(t *testing.T) {
 					length, small, large := p.Solve()
 					near(t, "cost", length, want, 4)
 					one := slices.Equal(small, large)
-					t.Logf("cost %.4f, one minimum cut: %v", length, one)
-					if c.angle != 0 {
-						if m == 32 && one || c.angle != 22.5 && c.angle != 45 && one {
-							t.Error("the chapter has more than one minimum cut")
-						}
-						continue
+					if want := c.angle == 0 || c.angle == 45 && w == Eight; one != want {
+						t.Errorf("one minimum cut: %v, the chapter has %v", one, want)
 					}
 					for v := range small {
-						if _, y := p.Center(v); !one || small[v] != (y < 0) {
-							t.Fatal("the chapter has only the data as the minimum cut")
+						if _, y := p.Center(v); c.angle == 0 && small[v] != (y < 0) {
+							t.Fatal("the minimum cut is not the half-plane")
 						}
 					}
 				}

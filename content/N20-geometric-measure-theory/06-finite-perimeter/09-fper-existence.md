@@ -161,9 +161,9 @@ For a half-plane as data, whose edge goes through the center and makes the angle
 | --- | --- | --- | --- | --- |
 | $0°$ | $2.0000$ | $2.0000$ | $2.0183$ | $2.0000$ |
 | $22.5°$ | $2.6250$ | $2.6131$ | $2.1673$ | $2.1648$ |
-| $45°$ | $2.8750$ | $2.8284$ | $2.0329$ | $2.0000$ |
+| $45°$ | $2.8750$ | $2.8284$ | $2.0238$ | $2.0000$ |
 
-For $\theta = 0$ the program finds that the minimum cut is unique and is the half-plane of the data. For the other two angles the smallest and the largest minimum cut are different. So on the grid the data do not determine one set of least cost.
+For $\theta = 0$ the program finds that the minimum cut is unique and is the half-plane of the data. It is unique for $\theta = 45°$ with eight neighbors too. In the other three cases the smallest and the largest minimum cut are different. So on the grid the data need not determine one set of least cost.
 :::
 
 ::: check chk:fper-existence
