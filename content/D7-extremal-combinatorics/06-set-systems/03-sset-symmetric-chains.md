@@ -35,7 +35,7 @@ These are $5 + 3 + 3 + 3 + 1 + 1 = 16$ sets. @fig:sset-chains shows the six chai
 :::
 
 ::: figure fig:sset-chains {fig=d7-sset-chains width=1}
-The six symmetric chains of $\mathcal{P}([4])$ from @ex:sset-six-chains, on the same picture of the 16 subsets as @fig:sset-opening. A Sperner family has at most one member on each chain, so at most 6 members.
+The six symmetric chains of $\mathcal{P}([4])$ from @ex:sset-six-chains are the thick vertical lines. The thin lines are the other inclusions of @fig:sset-opening, and the pairs are marked. In each level the sets have a new order, so that no two chains cross. A Sperner family has at most one member on each chain, so at most 6 members.
 :::
 
 How many chains of each length are there? In a decomposition for $n$ every set of size $r \le n/2$ is in a chain that starts at size $r$ or before. So exactly

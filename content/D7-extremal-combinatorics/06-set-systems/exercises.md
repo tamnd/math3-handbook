@@ -36,7 +36,7 @@ A set of divisors of a positive integer $N$ is *free* if no member divides anoth
 :::
 
 ::: exercise exr:sset-half {level=2}
-Let $k \ge 1$ and $n = 2k$. Show that exactly $2^{\binom{2k-1}{k-1}}$ intersecting families of $k$-sets in $[2k]$ have the largest size $\binom{2k-1}{k-1}$. How many of them are stars? Compare your answer with @tab:sset-search.
+Let $k \ge 1$ and $n = 2k$. Show that exactly $2^{\binom{2k-1}{k-1}}$ intersecting families of $k$-sets in $[2k]$ have the largest size $\binom{2k-1}{k-1}$. How many of them are stars? Compare your answer with the table in @sec:sset-computing.
 :::
 
 ::: exercise exr:sset-any-size {level=2}

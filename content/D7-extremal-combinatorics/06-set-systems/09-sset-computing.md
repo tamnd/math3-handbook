@@ -73,9 +73,8 @@ The induction of @thm:sset-symmetric-chains is a loop over the elements. For $n 
 
 ## All intersecting families
 
-For small $n$ a computer can find every maximal intersecting family of $k$-sets. Here *maximal* means that no other $k$-set can be added. Join two $k$-sets if they meet. Then we need all maximal complete subgraphs of this graph. The function `MaximalIntersecting` uses the algorithm of Bron and Kerbosch for this task: it extends a list of chosen sets, and it keeps the sets that can still be added and the sets that were already tried. @tab:sset-search shows some results.
+For small $n$ a computer can find every maximal intersecting family of $k$-sets. Here *maximal* means that no other $k$-set can be added. Join two $k$-sets if they meet. Then we need all maximal complete subgraphs of this graph. The function `MaximalIntersecting` uses the algorithm of Bron and Kerbosch for this task: it extends a list of chosen sets, and it keeps the sets that can still be added and the sets that were already tried. The next table shows, for each $n$ and $k$, the largest size of an intersecting family of $k$-sets in $[n]$.
 
-::: table tab:sset-search (Largest intersecting families of $k$-sets in $[n]$)
 | $n$ | $k$ | largest size | number of families of this size | stars among them |
 |---|---|---|---|---|
 | 4 | 2 | 3 | 8 | 4 |
@@ -83,7 +82,6 @@ For small $n$ a computer can find every maximal intersecting family of $k$-sets.
 | 6 | 2 | 5 | 6 | 6 |
 | 6 | 3 | 10 | 1024 | 6 |
 | 7 | 3 | 15 | 7 | 7 |
-:::
 
 The rows with $n > 2k$ agree with the case of equality in @thm:sset-ekr. For $n = 7$ and $k = 3$ the program also lists the maximal families without a common element. The largest ones have 13 members, as @thm:sset-hilton-milner says, and there are 175 of them. Of these, 140 have the form $\mathcal{M}$, and 35 have the second form of @ex:sset-hm-numbers. The smallest maximal families have 7 members. There are 30 of them, and each one consists of the lines of a Fano plane.
 
