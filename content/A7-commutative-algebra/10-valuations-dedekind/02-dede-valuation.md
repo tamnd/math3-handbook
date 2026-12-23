@@ -8,6 +8,9 @@ In $\mathbb{Q}$ fix a prime $p$. Each nonzero fraction can be written $p^n a/b$ 
 Let $K$ be a field. A subring $V$ of $K$ is a **valuation ring** of $K$ when for each nonzero $\alpha \in K$ at least one of $\alpha$, $\alpha^{-1}$ lies in $V$.
 :::
 
+::: lean def:dede-valuation-ring
+:::
+
 Then $K$ is the field of fractions of $V$, as $\alpha = \alpha/1$ or $\alpha = 1/\alpha^{-1}$. So we call a domain a valuation ring when it is a valuation ring of its field of fractions. The field $K$ is a valuation ring of itself. The ring $\mathbb{Z}$ is not one, since it contains neither $2/3$ nor $3/2$.
 
 ::: proposition prop:dede-valuation-local (First properties)
@@ -26,6 +29,9 @@ Let $V$ be a valuation ring of $K$.
 4. Let $\alpha \in K$ satisfy $\alpha^n + c_1\alpha^{n-1} + \dots + c_n = 0$ with $c_i \in V$ and $n \ge 1$. If $\alpha \notin V$, then $\alpha^{-1} \in V$. Multiplying the equation by $\alpha^{-(n-1)}$ gives $\alpha = -(c_1 + c_2\alpha^{-1} + \dots + c_n\alpha^{-(n-1)}) \in V$, a contradiction.
 :::
 
+::: lean prop:dede-valuation-local
+:::
+
 ## Valuations
 
 The exponent $n$ of $p^n a/b$ becomes, in general, an element of an ordered group. An *ordered abelian group* is an abelian group $\Gamma$ with a total order such that $\gamma \le \delta$ implies $\gamma + \varepsilon \le \delta + \varepsilon$. Examples are $\mathbb{Z}$, $\mathbb{Q}$ and $\mathbb{R}$, and $\mathbb{Z}^2$ with the lexicographic order: $(i, j) < (i', j')$ when $i < i'$, or $i = i'$ and $j < j'$. In such a group $n\gamma = 0$ with $n \ge 1$ forces $\gamma = 0$, since $\gamma > 0$ gives $n\gamma > 0$.
@@ -37,6 +43,9 @@ Let $K$ be a field and $\Gamma$ an ordered abelian group. A valuation on $K$ wit
 2. $v(\alpha + \beta) \ge \min(v(\alpha), v(\beta))$ if $\alpha + \beta \ne 0$.
 
 The subgroup $v(K^\times)$ of $\Gamma$ is the **value group** of $v$. A **discrete valuation** is a valuation with value group $\mathbb{Z}$. We put $v(0) = \infty$, larger than every element of $\Gamma$.
+:::
+
+::: lean def:dede-valuation
 :::
 
 We have $v(1) = 0$ and $2v(-1) = v(1) = 0$, so $v(-1) = 0$ and $v(-\alpha) = v(\alpha)$. In rule 2 there is equality when the two values differ:
@@ -61,6 +70,9 @@ The $2$-adic valuation on $\mathbb{Q}$. Each number stands above its value in th
 1. The two rules and $v(-1) = 0$ show that $V$ is a subring. Since $v(\alpha^{-1}) = -v(\alpha)$, one of $\alpha$, $\alpha^{-1}$ lies in $V$, and both do exactly when $v(\alpha) = 0$. The maximal ideal of a local ring is the set of its non-units.
 2. The relation does not depend on the representatives. It is transitive since $V$ is closed under products, and antisymmetric since $\beta/\alpha$ and $\alpha/\beta$ in $V$ are units. It is total since $V$ is a valuation ring, and it is compatible with multiplication. For rule 2 let $v(\alpha) \le v(\beta)$. Then $(\alpha + \beta)/\alpha = 1 + \beta/\alpha \in V$, so $v(\alpha + \beta) \ge v(\alpha)$. The elements of value at least $v(1)$ are those of $V$.
 3. By part 1 both maps have kernel $V^\times$, so both value groups are $K^\times/V^\times$ as groups. In both, $v(\alpha) \le v(\beta)$ means $\beta/\alpha \in V$.
+:::
+
+::: lean prop:dede-value-group
 :::
 
 So we may speak of the value group of $V$. It is $0$ exactly when $V = K$. The next example has a value group that is not a subgroup of $\mathbb{R}$.
@@ -99,6 +111,9 @@ Substitute this in the term $a_r\alpha^r$ of the first equation. The result is a
 *The maximal ring is a valuation ring.* Exchanging $\alpha$ and $\alpha^{-1}$ if necessary, let $\mathfrak{m}V[\alpha] \ne V[\alpha]$. Choose a maximal ideal $\mathfrak{n}$ of $V[\alpha]$ that contains $\mathfrak{m}V[\alpha]$. Then the localization $V[\alpha]_{\mathfrak{n}} \subseteq K$ is a local ring whose maximal ideal contains $\mathfrak{m}$, so it dominates $V$. By maximality it equals $V$. So $\alpha \in V$.
 :::
 
+::: lean thm:dede-existence
+:::
+
 If $\mathfrak{p}$ is a prime of any subring $A$ of $K$, the theorem for $A_{\mathfrak{p}}$ gives a valuation ring $V \supseteq A$ of $K$ whose maximal ideal meets $A$ in $\mathfrak{p}$.
 
 ::: corollary cor:dede-intersection (Integral closure as an intersection)
@@ -107,6 +122,9 @@ Let $A$ be a subring of a field $K$. The integral closure of $A$ in $K$ is the i
 
 ::: proof
 If $\alpha \in K$ is integral over $A$ and $V \supseteq A$ is a valuation ring of $K$, then $\alpha$ is integral over $V$, so $\alpha \in V$ by @prop:dede-valuation-local. For the converse, let $\alpha$ be not integral over $A$. @exr:dede-intersection finds a valuation ring of $K$ that contains $A[\alpha^{-1}]$ and has $\alpha^{-1}$ in its maximal ideal. It does not contain $\alpha$.
+:::
+
+::: lean cor:dede-intersection
 :::
 
 For $A = \mathbb{Z}$ and $K = \mathbb{Q}$ the valuation rings are $\mathbb{Q}$ and the rings $\mathbb{Z}_{(p)}$. To see this, let $V \ne \mathbb{Q}$ have maximal ideal $\mathfrak{m}$. It contains $\mathbb{Z}$, and $\mathfrak{m} \cap \mathbb{Z}$ is a prime ideal. It is not $0$, since otherwise all nonzero integers would be units of $V$. So it is $(p)$ for a prime $p$, and $\mathbb{Z}_{(p)} \subseteq V$. If $V$ were larger, it would contain some $p^{-n}u$ with $n \ge 1$ and $u$ a unit of $\mathbb{Z}_{(p)}$, so $p^{-1} \in V$, against $p \in \mathfrak{m}$. The corollary then says that a fraction whose denominator no prime divides is an integer.

@@ -8,6 +8,9 @@ A subspace is known when we know a basis. We write the basis vectors as the rows
 A **generator matrix** of an $[n, k]_q$ code $C$ with $k \ge 1$ is a $k \times n$ matrix $G$ over $\mathbb{F}_q$ whose rows form a basis of $C$.
 :::
 
+::: lean def:lcod-generator
+:::
+
 So $C$ is the [[row-space|row space]] of $G$ (@def:row-space), and $G$ has rank $k$. A message is a row $m \in \mathbb{F}_q^k$, and the encoder computes $mG$, the combination of the rows with the coefficients $m_1, \dots, m_k$. The map is a linear bijection from $\mathbb{F}_q^k$ to $C$, since the rows are a basis.
 
 A binary $[400, 200]$ code has $2^{200}$ codewords, but its generator matrix has $200 \cdot 400 = 80\,000$ bits, which is 10 kilobytes. To encode a message we add at most 200 rows.
@@ -59,6 +62,9 @@ For a set $I$ of positions, let $G_I$ be the matrix of the columns of $G$ with i
 Let $C$ be an $[n, k]_q$ code with the generator matrix $G$. A set $I$ of $k$ positions is an **information set** of $C$ when $G_I$ is invertible.
 :::
 
+::: lean def:lcod-information-set
+:::
+
 The choice of $G$ does not matter, since another generator matrix is $BG$ with $B$ invertible, and $(BG)_I = B G_I$. When $I$ is an information set, the letters of a codeword at $I$ determine it: from $c_I = m G_I$ we get $m = c_I G_I^{-1}$ and $c = mG$. So each choice of $k$ letters at $I$ belongs to exactly one codeword. When $G_I$ is singular, some $m \ne 0$ has $m G_I = 0$, and the nonzero codeword $mG$ is zero on all of $I$.
 
 ::: example ex:lcod-information-sets (Information sets of the Hamming code)
@@ -73,10 +79,16 @@ By @thm:lcod-systematic every code with $k \ge 1$ has an information set.
 Two linear codes $C$ and $C'$ of length $n$ over $\mathbb{F}_q$ are **equivalent codes** when $C'$ is the set of the words $(a_1 c_{\pi(1)}, \dots, a_n c_{\pi(n)})$ with $c \in C$. Here $\pi$ is one fixed permutation of $\{1, \dots, n\}$, and $a_1, \dots, a_n \in \mathbb{F}_q$ are fixed and nonzero.
 :::
 
+::: lean def:lcod-equivalent
+:::
+
 For $q = 2$ the scalars are all 1, so equivalence is a permutation of the positions. Equivalent codes have the same $n$, $k$ and $d$, and the same number of codewords of each weight.
 
 ::: definition def:lcod-automorphism (Automorphism group)
 The **automorphism group of a code** $C$ over $\mathbb{F}_2$ of length $n$ is the group $\operatorname{Aut}(C)$ of the permutations of the $n$ positions that map $C$ onto itself.
+:::
+
+::: lean def:lcod-automorphism
 :::
 
 To test a permutation it is enough to look at the rows of $G$, because the image of $C$ is spanned by the permuted rows and has the size of $C$.
@@ -87,6 +99,9 @@ Input: a generator matrix $G$ and a parity check matrix $H$ of a binary code of 
 1. for each permutation $\pi$ of the $n$ positions
 2. | for each row $g$ of $G$, let $g'$ be $g$ with its entries moved by $\pi$
 3. | if $H g'^{\mathsf T} = 0$ for all rows, output $\pi$
+:::
+
+::: lean alg:lcod-automorphisms
 :::
 
 The matrix $H$ tests membership in $C$, as @sec:lcod-parity explains.

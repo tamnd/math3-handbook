@@ -16,7 +16,7 @@ A locally free sheaf is quasi-coherent, with $J = \varnothing$. On $\operatornam
 
 Is there anything else on an affine scheme? First a case where the presentation is given on the whole space.
 
-::: lemma lem:qcoh-presented (A global presentation)
+::: lemma lem:qcoh-presented (A global presentation) {lean="none: the proof is long and is left to a later pass"}
 Let $X = \operatorname{Spec} A$, and let $\mathcal{O}_X^{(J)} \to \mathcal{O}_X^{(I)} \to \mathcal{F} \to 0$ be exact. Then $\mathcal{F} \cong \widetilde{M}$ for an $A$-module $M$.
 :::
 
@@ -26,7 +26,7 @@ The sheaf $\mathcal{O}_X^{(I)}$ is associated with the module $A^{(I)}$. So by @
 
 The definition gives such a presentation only near each point. The next lemma passes to the whole space.
 
-::: lemma lem:qcoh-affine-extension (Sections over a basic open set)
+::: lemma lem:qcoh-affine-extension (Sections over a basic open set) {lean="none: the proof is long and is left to a later pass"}
 Let $X = \operatorname{Spec} A$, let $\mathcal{F}$ be a quasi-coherent sheaf on $X$, and $f \in A$.
 
 1. Let $s \in \Gamma(X, \mathcal{F})$ with $s|_{D(f)} = 0$. Then $f^n s = 0$ for some $n \ge 0$.
@@ -54,7 +54,7 @@ Each point has a neighbourhood $D(g)$ inside a set $U$ as in @eq:qcoh-presentati
 
 So a property that we know for modules is a property of quasi-coherent sheaves on affine schemes. The first use is that global sections are exact there.
 
-::: corollary cor:qcoh-sections-exact (Sections over an affine open set)
+::: corollary cor:qcoh-sections-exact (Sections over an affine open set) {lean="none: the proof is long and is left to a later pass"}
 Let $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ be an exact sequence of quasi-coherent sheaves on a scheme $X$, and $U$ an affine open set. Then
 $$ 0 \to \Gamma(U, \mathcal{F}') \to \Gamma(U, \mathcal{F}) \to \Gamma(U, \mathcal{F}'') \to 0 $$ {#eq:qcoh-sections-exact}
 is exact.

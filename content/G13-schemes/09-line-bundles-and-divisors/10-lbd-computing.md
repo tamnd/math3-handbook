@@ -56,7 +56,7 @@ The line at infinity of $\mathbb{P}^2$ needs no program: there $f/g$ has the ord
 
 ## The class group from a matrix
 
-::: proposition prop:lbd-class-open (Generators and relations)
+::: proposition prop:lbd-class-open (Generators and relations) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 Let $X$ be a Noetherian integral normal scheme and $U$ a nonempty open subset with $\operatorname{Cl}(U) = 0$. Let $Z_1, \dots, Z_r$ be the irreducible components of codimension $1$ of $X \setminus U$. Then $\operatorname{Cl}(X)$ is the quotient of $\bigoplus_i \mathbb{Z}Z_i$ by the subgroup of the divisors $\operatorname{div} f$ with $f \in \mathcal{O}_X(U)^\times$.
 :::
 

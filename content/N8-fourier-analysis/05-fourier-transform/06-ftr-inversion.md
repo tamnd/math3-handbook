@@ -9,6 +9,9 @@ Let $g \in L^1(\mathbb{R}^n)$. Its inverse transform is the function
 $$ \check g(x) = \int_{\mathbb{R}^n} g(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi , \qquad x \in \mathbb{R}^n . $$
 :::
 
+::: lean def:ftr-inverse
+:::
+
 So $\check g(x) = \hat g(-x)$, and everything proved for $\hat g$ holds for $\check g$.
 
 ::: theorem thm:ftr-multiplication (The multiplication formula)
@@ -18,6 +21,9 @@ $$ \int_{\mathbb{R}^n} \hat f(y) \, g(y) \, dy = \int_{\mathbb{R}^n} f(x) \, \ha
 
 ::: proof
 Both integrals converge, since $\hat f$ and $\hat g$ are bounded. The function $f(x) g(y) e^{-2\pi i x \cdot y}$ is integrable on $\mathbb{R}^n \times \mathbb{R}^n$, with the integral of its modulus equal to $\lVert f \rVert_1 \lVert g \rVert_1$. Integrating it in $x$ first gives the left side, and in $y$ first gives the right side, by @thm:fub-fubini.
+:::
+
+::: lean thm:ftr-multiplication
 :::
 
 This identity is the **multiplication formula**. Chapter 6 uses it to prove Plancherel's theorem on $\mathcal{S}(\mathbb{R}^n)$. Chapter 8 uses it to define the transform of a tempered distribution $T$ by $\hat T(\varphi) = T(\hat \varphi)$.
@@ -31,6 +37,9 @@ These are the properties 1 to 3 of @def:fejr-good-kernel, with $\mathbb{R}^n$ fo
 ::: theorem thm:ftr-inversion (Fourier inversion)
 1. Let $f \in \mathcal{S}(\mathbb{R}^n)$. Then $f(x) = \int_{\mathbb{R}^n} \hat f(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi$ for every $x$. The Fourier transform is a bijection of $\mathcal{S}(\mathbb{R}^n)$ onto itself, with the inverse $g \mapsto \check g$, and both maps are continuous.
 2. Let $f \in L^1(\mathbb{R}^n)$ with $\hat f \in L^1(\mathbb{R}^n)$. Then $f(x) = \int_{\mathbb{R}^n} \hat f(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi$ for almost every $x$, and at every $x$ where $f$ is continuous.
+:::
+
+::: lean thm:ftr-inversion
 :::
 
 The formula $f = (\hat f)^\vee$ is the **Fourier inversion formula**. It says that $f$ is a superposition of the waves $e^{2\pi i x \cdot \xi}$ with the amplitudes $\hat f(\xi)$.

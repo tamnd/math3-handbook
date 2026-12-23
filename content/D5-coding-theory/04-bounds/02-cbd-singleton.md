@@ -14,6 +14,9 @@ So every $[n, k, d]_q$ code with $k \ge 1$ has $k + d \le n + 1$. This is the **
 Let $C$ be a code of length $n$ in which any two words have distance at least $d$. Delete the last $d - 1$ coordinates of every codeword (@fig:cbd-singleton). If two different codewords became equal, they would differ only in the $d - 1$ deleted coordinates, and their distance would be less than $d$. So the shortened words are distinct words of length $n - d + 1$, and there are at most $q^{n - d + 1}$ of them. A linear code has $q^k$ words, so $k \le n - d + 1$.
 :::
 
+::: lean thm:cbd-singleton
+:::
+
 ::: figure fig:cbd-singleton {fig=d5-cbd-singleton width=1}
 The nine words of the tetracode, a $[4, 2, 3]_3$ code, as columns. After we delete $d - 1 = 2$ coordinates, the words are still distinct. Here every pair over $\mathbb{F}_3$ appears once, so the code meets the bound.
 :::
@@ -24,6 +27,9 @@ The Hamming code of A1 has $k + d = 4 + 3 = 7$, and the bound allows 8. For bina
 
 ::: definition def:cbd-mds (MDS code)
 An $(n, M, d)_q$ code with $M = q^{n - d + 1}$ is a **maximum distance separable code**, or MDS code. A linear $[n, k, d]_q$ code with $k \ge 1$ is MDS exactly when $d = n - k + 1$.
+:::
+
+::: lean def:cbd-mds
 :::
 
 The whole space $\mathbb{F}_q^n$ with $d = 1$ is MDS. So is the repetition code $[n, 1, n]_q$. For $n \ge 2$ the words with coordinate sum 0 form an MDS code $[n, n - 1, 2]_q$. These three families exist for every $q$, and we call them the trivial MDS codes. The tetracode is another example. In Chapter 7 the Reed-Solomon codes give MDS codes of length up to $q$ for every dimension.

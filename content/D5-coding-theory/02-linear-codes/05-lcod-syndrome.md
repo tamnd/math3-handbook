@@ -10,6 +10,9 @@ A codeword $c$ is sent, and $y = c + e$ arrives. The receiver knows $y$ and want
 Let $H$ be a parity check matrix of an $[n, k]_q$ code $C$. The **syndrome** of a word $y \in \mathbb{F}_q^n$ is the column $s(y) = H y^{\mathsf T}$ in $\mathbb{F}_q^{n-k}$.
 :::
 
+::: lean def:lcod-syndrome
+:::
+
 In running text we write a syndrome as a row, read from the top down. For $y = c + e$ with $c \in C$,
 $$ s(y) = H c^{\mathsf T} + H e^{\mathsf T} = s(e) . $$ {#eq:lcod-syndrome-error}
 The errors that explain $y$ are the words $e = y - c$ with $c \in C$, and these are the elements of the [[coset]] $y + C$, since $-c$ runs through $C$ when $c$ does (@def:quo-coset). All of them have the same syndrome, and no other word has it: $s(y) = s(y')$ means $H (y - y')^{\mathsf T} = 0$, that is, $y - y' \in C$. So the syndromes name the cosets.
@@ -24,6 +27,9 @@ Nearest codeword decoding picks an error of least weight in the coset.
 
 ::: definition def:lcod-coset-leader (Coset leader)
 A **coset leader** of a coset of $C$ is a word of least weight in the coset. When a coset has several words of least weight, we choose one of them and keep the choice fixed. The leader of $C$ itself is $0$.
+:::
+
+::: lean def:lcod-coset-leader
 :::
 
 The **standard array** of $C$ is the table with one row for each coset. The first row lists the codewords, with $0$ in front. Every other row starts with the leader $e$ of its coset, and has the entry $e + c$ in the column of the codeword $c$. Each word of $\mathbb{F}_q^n$ appears exactly once. To decode $y$, find it in the array and go up to the codeword at the top of its column: $y = e + c$ is decoded to $c$.
@@ -56,6 +62,9 @@ For part 2, the syndrome of $c + e$ is $s(e)$ by @eq:lcod-syndrome-error. So $D(
 For part 3, let $\operatorname{wt}(e) \le t$, and let $e' \neq e$ be in the coset of $e$. Then $e - e'$ is a nonzero codeword, so $d \le \operatorname{wt}(e - e') \le \operatorname{wt}(e) + \operatorname{wt}(e')$. So $\operatorname{wt}(e') \ge d - t \ge t + 1 > \operatorname{wt}(e)$, and $e$ is the only word of least weight. Part 2 finishes the proof.
 :::
 
+::: lean thm:lcod-syndrome-decoding
+:::
+
 ::: algorithm alg:lcod-syndrome-table (Table of leaders)
 Input: a parity check matrix $H$ of an $[n, k]_q$ code. Output: a leader $e(s)$ for each syndrome $s$.
 
@@ -65,6 +74,9 @@ Input: a parity check matrix $H$ of an $[n, k]_q$ code. Output: a leader $e(s)$ 
 4. | | compute $s = H e^{\mathsf T}$
 5. | | if $s$ is empty, set $e(s) \leftarrow e$ and mark $s$ as filled
 6. return the table
+:::
+
+::: lean alg:lcod-syndrome-table
 :::
 
 The words come in the order of their weights, so the first word with the syndrome $s$ has the least weight in its coset. In `examples/D5/linear` this is `SyndromeTable`.

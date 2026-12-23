@@ -1,7 +1,7 @@
 ---
 title: Quy tắc dây chuyền cho đạo hàm toàn phần
 source: content/N2-multivariable-calculus/05-chain-rule/01-chain-total.md
-source_hash: "5d8ca7b2"
+source_hash: "860f2e1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ $$ \nabla(f + g)(\mathbf{a}) = \nabla f(\mathbf{a}) + \nabla g(\mathbf{a}), \qqu
 
 ::: proof
 Ánh xạ $\mathbf{F} = (f, g) \colon U \to \mathbb{R}^2$ khả vi tại $\mathbf{a}$, vì các thành phần của nó khả vi, và ma trận Jacobi của nó có các hàng $\nabla f(\mathbf{a})^{\mathsf T}$ và $\nabla g(\mathbf{a})^{\mathsf T}$. Bây giờ $f + g = s \circ \mathbf{F}$ và $fg = p \circ \mathbf{F}$, và @thm:chain-rule-rn cho hai công thức: hàng của $s$ là $(1, 1)$ và hàng của $p$ tại $(f(\mathbf{a}), g(\mathbf{a}))$ là $(g(\mathbf{a}), f(\mathbf{a}))$.
+:::
+
+::: lean prop:chain-sum-product
 :::
 
 ::: check chk:chain-rule

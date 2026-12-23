@@ -1,7 +1,7 @@
 ---
 title: "Ước và bậc"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/03-cdiv-degree.md
-source_hash: "263d543c"
+source_hash: "17b1faaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ta viết mọi không điểm và cực điểm của một hàm trong một t�
 Một **ước trên đường cong** $C$ là một tổng hình thức hữu hạn $D = \sum_p n_p \, p$ các điểm của $C$ với các số nguyên $n_p$. *Bậc* của $D$ là $\deg D = \sum_p n_p$. Ước $D$ là *hữu hiệu* nếu mọi $n_p \ge 0$. Ta viết $D \ge E$ nếu $D - E$ hữu hiệu. *Ước của một hàm* $f \in k(C)$, $f \ne 0$, là
 $$ \operatorname{div} f = \sum_{p \in C} (\operatorname{ord}_p f) \, p . $$ {#eq:cdiv-div}
 Một ước có dạng này gọi là *ước chính*.
+:::
+
+::: lean def:cdiv-divisor
 :::
 
 Tổng trong @eq:cdiv-div hữu hạn theo @lem:cdiv-finite. Các ước lập thành một nhóm abel tự do với các điểm là một cơ sở, và bậc là một đồng cấu vào $\mathbb{Z}$. Ta viết $n_p(D)$ cho hệ số của $p$ trong $D$. Với các điểm của $\mathbb{P}^1$ được cho bởi các số, ta dùng dấu ngoặc vuông: $2[0] - [\infty]$ là một ước trên đường thẳng, không phải là một số. Theo @eq:cdiv-order-rules
@@ -100,6 +103,9 @@ $$ \operatorname{div} \lambda = p + q + r - 3 \, O . $$ {#eq:cdiv-three-points}
 
 ::: definition def:cdiv-class-group (Tương đương tuyến tính, nhóm lớp)
 Hai ước $D$ và $E$ trên $C$ được gọi là *tương đương tuyến tính*, viết $D \sim E$, nếu $D - E$ là ước chính. **Nhóm lớp ước của đường cong** $C$ là nhóm $\operatorname{Cl}(C)$ gồm mọi ước modulo các ước chính. Các lớp bậc $0$ lập thành nhóm con $\operatorname{Cl}^0(C)$.
+:::
+
+::: lean def:cdiv-class-group
 :::
 
 Theo @cor:cdiv-degree-zero các ước tương đương có cùng bậc. Vậy bậc là một đồng cấu toàn ánh $\operatorname{Cl}(C) \to \mathbb{Z}$ với hạt nhân $\operatorname{Cl}^0(C)$. Theo @eq:cdiv-form-quotient mọi thiết diện siêu phẳng của $C \subseteq \mathbb{P}^n$ cùng nằm trong một lớp, và $\operatorname{div} G \sim eH$ với mọi dạng bậc $e$.

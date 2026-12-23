@@ -19,12 +19,18 @@ A **repartition** on $C$ is a family $r = (r_p)_{p \in C}$ of functions $r_p \in
 $$ \mathcal{R}(D) = \{ r \in \mathcal{R} : \operatorname{ord}_p r_p \ge -n_p(D) \ \text{for all } p \in C \} . $$ {#eq:cdiv-repartition-space}
 :::
 
+::: lean def:cdiv-repartition
+:::
+
 We add repartitions and multiply them point by point. A function $f \in k(C)$ has only finitely many poles, so the constant family $r_p = f$ is a repartition. In this way $k(C) \subseteq \mathcal{R}$, and $\mathcal{R}$ is a vector space over $k(C)$. We have $\mathcal{R}(D) \cap k(C) = L(D)$.
 
 Take $D = 0$. Two repartitions have the same polar parts if they differ by an element of $\mathcal{R}(0)$. So the polar parts of $r$ belong to a function if and only if $r \in \mathcal{R}(0) + k(C)$. The quotient $\mathcal{R}/(\mathcal{R}(0) + k(C))$ measures how far the answer to our question is from yes.
 
 ::: definition def:cdiv-index (Index of speciality)
 Let $C$ have genus $g$. The **index of speciality** of a divisor $D$ is $i(D) = l(D) - \deg D - 1 + g$.
+:::
+
+::: lean def:cdiv-index
 :::
 
 By Riemann's theorem $i(D) \ge 0$ for all $D$, and $i(D) = 0$ if $\deg D$ is large. A divisor with $i(D) > 0$ is called *special*.

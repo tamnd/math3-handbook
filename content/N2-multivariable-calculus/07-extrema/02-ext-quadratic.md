@@ -30,6 +30,9 @@ The unit sphere $S = \{\mathbf{u} : \lVert \mathbf{u} \rVert = 1\}$ is closed an
 For the last claim, use @eq:ext-form-eigen. Since $\lVert \mathbf{h} \rVert^2 = c_1^2 + \dots + c_n^2$, the form is at least $\lambda_{\min} \lVert \mathbf{h} \rVert^2$, with equality at an eigenvector of $\lambda_{\min}$. So no larger $m$ works.
 :::
 
+::: lean lem:ext-definite-bound
+:::
+
 ## Two by two matrices
 
 In two variables the kind of a symmetric matrix follows from its determinant and one entry. Write

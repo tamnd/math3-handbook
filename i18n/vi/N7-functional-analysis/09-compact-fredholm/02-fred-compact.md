@@ -1,7 +1,7 @@
 ---
 title: Toán tử compact
 source: content/N7-functional-analysis/09-compact-fredholm/02-fred-compact.md
-source_hash: "addf79a3"
+source_hash: "95b04ec0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Trái: hình cầu đơn vị của $\mathbb{R}^3$. Phải: ảnh của nó qua 
 Cho $X$ và $Y$ là các không gian định chuẩn. Một toán tử bị chặn $F \in B(X, Y)$ là một **toán tử hạng hữu hạn** nếu ảnh của nó hữu hạn chiều. Số chiều này là hạng của $F$.
 :::
 
+::: lean def:fred-finite-rank
+:::
+
 Một toán tử hạng hữu hạn là compact (@ex:asc-compact-operators). Cho $y_1, \dots, y_m$ là một cơ sở của ảnh của $F$, và viết $F x = \sum_i f_i(x) \, y_i$. Các tọa độ của một vectơ theo cơ sở là liên tục trên ảnh, vì mọi chuẩn trên một không gian hữu hạn chiều đều tương đương. Vậy mỗi $f_i$ là một phiếm hàm bị chặn. Ngược lại, mỗi ánh xạ $x \mapsto \sum_i f_i(x) \, y_i$ với $f_i \in X^*$ và $y_i \in Y$ là một toán tử hạng hữu hạn. Toán tử $A$ của Mục 9.1 là $f \mapsto \langle x, f \rangle \, x$, có hạng $1$.
 
 ::: proposition prop:fred-ideal (Các toán tử compact tạo thành một iđêan đóng)
@@ -34,6 +37,9 @@ Nói riêng, các toán tử compact trên $X$ tạo thành một iđêan hai ph
 ::: proof
 1. Cho $T_1$ và $T_2$ compact, cho $c \in \mathbb{K}$, và cho $(x_n)$ bị chặn. Lấy một dãy con dọc theo đó $T_1 x_n$ hội tụ, rồi một dãy con nữa dọc theo đó $T_2 x_n$ hội tụ. Dọc theo dãy con này, $(T_1 + c T_2) x_n$ hội tụ. Tập này đóng theo @prop:asc-compact-limit.
 2. Cho $(w_n)$ bị chặn trong $W$. Khi đó $(R w_n)$ bị chặn trong $X$, nên $(T R w_n)$ có một dãy con hội tụ. Cho $(x_n)$ bị chặn trong $X$, và cho $T x_{n_k} \to y$. Khi đó $Q T x_{n_k} \to Q y$, vì $Q$ liên tục.
+:::
+
+::: lean prop:fred-ideal
 :::
 
 ## Toán tử tích phân trên L2
@@ -60,6 +66,9 @@ Cho $X$ và $Y$ là các không gian định chuẩn, và cho $T \colon X \to Y$
 Với $g \in Y^*$, phiếm hàm $g \circ T$ bị chặn trên $X$, nên $g(T x_n) \to g(T x)$. Vậy $T x_n \rightharpoonup T x$. Giả sử $\lVert T x_n - T x \rVert$ không dần về $0$. Khi đó có một $\varepsilon > 0$ và một dãy con với $\lVert T x_{n_k} - T x \rVert \ge \varepsilon$ với mỗi $k$. Dãy $(x_n)$ bị chặn theo @prop:wtop-bounded, nên một dãy con nữa có $T x_{n_{k_j}} \to y$ theo chuẩn. Một giới hạn theo chuẩn cũng là một giới hạn yếu, và giới hạn yếu là duy nhất theo @cor:hahn-separates-points. Vậy $y = T x$, mâu thuẫn với $\lVert T x_{n_k} - T x \rVert \ge \varepsilon$.
 :::
 
+::: lean prop:fred-weak-to-norm
+:::
+
 Phép dịch phải $S$ trên $\ell^p$ không compact, vì $S e_n = e_{n+1}$ và $\lVert e_{n+1} - e_{m+1} \rVert_p = 2^{1/p}$ với $n \ne m$, nên $(S e_n)$ không có dãy con hội tụ nào. Điều này cũng đúng với $p = \infty$, với khoảng cách $1$. Toán tử nhân $M$ cũng không compact, và @prop:fred-weak-to-norm chứng minh điều đó. Các hàm $u_n(x) = \sqrt2 \sin(n \pi x)$ tạo thành một dãy trực chuẩn trong $L^2[0, 1]$, nên $u_n \rightharpoonup 0$ theo @prop:wtop-orthonormal. Một phép lấy tích phân từng phần cho
 $$ \lVert M u_n \rVert^2 = \int_0^1 x^2 \big( 1 - \cos(2 n \pi x) \big) \, dx = \frac13 - \frac{1}{2 n^2 \pi^2} , $$
 dần về $\frac13$ chứ không dần về $0$.
@@ -74,6 +83,9 @@ Cho $X$ là một không gian định chuẩn, cho $H$ là một không gian Hil
 
 ::: proof
 Cho $B$ là hình cầu đơn vị đóng của $X$. Tập $T(B)$ là compact tương đối, nên nó hoàn toàn bị chặn. Lấy $x_1, \dots, x_m \in B$ sao cho mỗi điểm của $T(B)$ có khoảng cách nhỏ hơn $\varepsilon$ tới một $T x_i$ nào đó. Cho $P$ là phép chiếu trực giao lên bao tuyến tính $E$ của $T x_1, \dots, T x_m$, một không gian con đóng vì nó hữu hạn chiều. Đặt $F = P T$, có hạng hữu hạn. Với $x \in B$, điểm $P T x$ là điểm của $E$ gần $T x$ nhất (@thm:lsp-projection). Chọn $i$ với $\lVert T x - T x_i \rVert < \varepsilon$. Vì $T x_i \in E$, ta có $\lVert T x - P T x \rVert \le \lVert T x - T x_i \rVert < \varepsilon$. Vậy $\lVert T - F \rVert \le \varepsilon$.
+:::
+
+::: lean prop:fred-finite-rank-limit
 :::
 
 Chứng minh chỉ cần các phép chiếu có chuẩn $1$ lên các không gian con hữu hạn chiều ở gần tập compact $T(B)$. Trong nhiều không gian Banach, như $\ell^p$ và $c_0$, các phép chiếu tọa độ làm được cùng việc đó. Điều này sai trong trường hợp tổng quát. Năm 1973, Enflo dựng một không gian Banach khả li $Y$ và một toán tử compact vào $Y$ không là giới hạn của các toán tử hạng hữu hạn [@enflo1973]. Không gian $Y$ chính là không gian không có tính chất xấp xỉ của Mục 1.6.

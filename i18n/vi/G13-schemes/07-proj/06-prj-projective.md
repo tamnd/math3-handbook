@@ -1,14 +1,14 @@
 ---
 title: "Các cấu xạ xạ ảnh"
 source: content/G13-schemes/07-proj/06-prj-projective.md
-source_hash: "43ece3f9"
+source_hash: "fca97051"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Định nghĩa và cột mốc
 
-::: definition def:prj-projective (Cấu xạ xạ ảnh)
+::: definition def:prj-projective (Cấu xạ xạ ảnh) {lean="none: định nghĩa dùng không gian xạ ảnh trên một vành như một lược đồ, mà Mathlib không có"}
 Một cấu xạ $f : X \to S$ là một **cấu xạ xạ ảnh** nếu với một $n \ge 0$ nào đó, nó là một hợp thành
 $$ X \xrightarrow{\ i\ } \mathbb{P}^n_S \xrightarrow{\ \pi\ } S $$ {#eq:prj-factor}
 với một phép nhúng đóng $i$ và phép chiếu $\pi$. Khi đó ta nói rằng $X$ là *xạ ảnh trên* $S$. Với $S = \operatorname{Spec} A$ ta nói “xạ ảnh trên $A$”.
@@ -20,7 +20,7 @@ Như @fig:prj-factor cho thấy, $i$ cho các tọa độ trên $X$. Định ngh
 Một cấu xạ xạ ảnh. Lược đồ $X$ là một phần đóng của $\mathbb{P}^n_S$, và $f$ là phép chiếu. Thớ của $X$ trên một điểm $s$ là một lược đồ con đóng của không gian xạ ảnh trên $\kappa(s)$.
 :::
 
-::: theorem thm:prj-projective-proper (Các cấu xạ xạ ảnh là riêng)
+::: theorem thm:prj-projective-proper (Các cấu xạ xạ ảnh là riêng) {lean="none: phát biểu dùng các cấu xạ xạ ảnh, mà thư viện này chưa phát biểu"}
 Mọi cấu xạ xạ ảnh đều là riêng.
 :::
 
@@ -30,7 +30,7 @@ Phép nhúng đóng $i$ là riêng (@prop:vlc-finite-proper), và $\pi$ là riê
 
 Đây là kết quả chính của nửa đầu cuốn sách này. Nó cho nhiều cấu xạ riêng, và phép thử là tìm các phương trình thuần nhất. Theo @prop:vlc-image, mỗi cấu xạ từ một lược đồ xạ ảnh trên $S$ đến một lược đồ tách trên $S$ có ảnh đóng.
 
-::: corollary cor:prj-projective-affine (Các lược đồ xạ ảnh trên một vành)
+::: corollary cor:prj-projective-affine (Các lược đồ xạ ảnh trên một vành) {lean="none: phát biểu dùng các cấu xạ xạ ảnh, mà thư viện này chưa phát biểu"}
 Xét các $A$-đại số phân bậc $S_\bullet$ được sinh trên $S_0$ bởi hữu hạn phần tử bậc $1$ và có $A \to S_0$ là toàn ánh. Một lược đồ $X$ trên $A$ là xạ ảnh trên $A$ khi và chỉ khi $X \cong \operatorname{Proj} S_\bullet$ với một trong các đại số đó.
 :::
 
@@ -46,7 +46,7 @@ Thay cho $\mathbb{P}^n_S$, Grothendieck cho phép các phân thớ xạ ảnh c�
 
 Một tích của hai không gian xạ ảnh không phải là một không gian xạ ảnh. Nhưng nó là một lược đồ con đóng của một không gian xạ ảnh lớn hơn. Đặt $N = (m + 1)(n + 1) - 1$, và gọi $z_{ij}$ với $0 \le i \le m$ và $0 \le j \le n$ là các tọa độ trên $\mathbb{P}^N$.
 
-::: proposition prop:prj-segre (Phép nhúng Segre và các quy tắc cho cấu xạ xạ ảnh)
+::: proposition prop:prj-segre (Phép nhúng Segre và các quy tắc cho cấu xạ xạ ảnh) {lean="none: phát biểu dùng các cấu xạ xạ ảnh, mà thư viện này chưa phát biểu"}
 Cho $S$ là một lược đồ.
 
 1. Quy tắc $\big( (x_i), (y_j) \big) \mapsto (x_iy_j)$ xác định một phép nhúng đóng $\sigma : \mathbb{P}^m_S \times_S \mathbb{P}^n_S \to \mathbb{P}^N_S$. Ảnh của nó là lược đồ con đóng với các phương trình

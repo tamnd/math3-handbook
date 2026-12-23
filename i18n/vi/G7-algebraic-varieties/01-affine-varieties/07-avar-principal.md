@@ -1,7 +1,7 @@
 ---
 title: "Các tập mở chính"
 source: content/G7-algebraic-varieties/01-affine-varieties/07-avar-principal.md
-source_hash: "e3ad8147"
+source_hash: "211fdb09"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:avar-principal (Tập mở chính)
 Cho $X$ là một đa tạp afin và $f \in k[X]$. Tập $D(f) = \{ p \in X : f(p) \neq 0 \} = X \setminus V(f)$ là **tập mở chính** của $f$.
+:::
+
+::: lean def:avar-principal
 :::
 
 A7 dùng cùng ký hiệu đó cho tập iđêan nguyên tố tương ứng, và các điểm của $D(f)$ của ta là các điểm đóng của tập ấy. Ta có $D(f) \cap D(g) = D(fg)$. Mọi tập mở $X \setminus V(f_1, \dots, f_r)$ là hợp của các tập $D(f_1), \dots, D(f_r)$. Vậy các tập mở chính tạo thành một cơ sở của tôpô, và với mỗi tập mở chỉ cần hữu hạn tập trong số đó.

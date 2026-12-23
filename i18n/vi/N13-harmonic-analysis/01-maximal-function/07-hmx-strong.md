@@ -1,7 +1,7 @@
 ---
 title: "Các hình chữ nhật"
 source: content/N13-harmonic-analysis/01-maximal-function/07-hmx-strong.md
-source_hash: "03f2c933"
+source_hash: "9118cc6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Ta lấy trung bình trước theo $y_1$, rồi theo $y_2$, và cứ thế tiế
 $$ M^{(i)} g(x) = \sup_{a < x_i < b} \frac{1}{b - a} \int_a^b g(x_1, \dots, x_{i-1}, t, x_{i+1}, \dots, x_n) \, dt . $$ {#eq:hmx-coordinate}
 Đây là hàm cực đại không tâm trên mỗi đường thẳng song song với trục thứ $i$.
 
-::: theorem thm:hmx-strong (Định lý cực đại mạnh)
+::: theorem thm:hmx-strong (Định lý cực đại mạnh) {lean="none: Mathlib không có hàm cực đại mạnh"}
 Cho $1 < p < \infty$ và $f \in L^p(\mathbb{R}^n)$. Khi đó
 $$ \lVert M_s f \rVert_p \le C_p^n \, \lVert f \rVert_p , \qquad C_p = 2 (2p')^{1/p} . $$ {#eq:hmx-strong-bound}
 :::
@@ -33,7 +33,7 @@ $$ M_s f \le M^{(n)} \cdots M^{(1)} |f| , $$ {#eq:hmx-iterate}
 và $n$ cận với hằng số $C_p$ cho định lý. Hàm $M_s f$ là hàm Borel, vì $\{M_s f > \alpha\}$ là một hợp các hình chữ nhật mở.
 :::
 
-::: corollary cor:hmx-strong-differentiation (Lấy đạo hàm bằng các hình chữ nhật)
+::: corollary cor:hmx-strong-differentiation (Lấy đạo hàm bằng các hình chữ nhật) {lean="none: chứng minh cần định lý cực đại mạnh, mà thư viện này chưa phát biểu"}
 Cho $1 < p \le \infty$ và cho $f$ là một hàm đo được trên $\mathbb{R}^n$ sao cho $f \in L^p(K)$ với mỗi tập compact $K$. Với hầu khắp $x$, các trung bình của $f$ trên các hình chữ nhật mở $R \ni x$ có cạnh song song với các trục hội tụ tới $f(x)$ khi đường kính của $R$ tiến tới $0$.
 :::
 
@@ -57,7 +57,7 @@ Jessen, Marcinkiewicz và Zygmund đã chứng minh rằng các trung bình trê
 
 Nếu các hình chữ nhật cũng được phép xoay thì sao? Với $f \in L^1_{\mathrm{loc}}(\mathbb{R}^2)$ cho $M_a f(x)$ là cận trên đúng của các trung bình của $|f|$ trên mọi hình chữ nhật mở trong mặt phẳng chứa $x$, với các cạnh theo hướng bất kỳ.
 
-::: proposition prop:hmx-all-directions (Các hình chữ nhật theo mọi hướng)
+::: proposition prop:hmx-all-directions (Các hình chữ nhật theo mọi hướng) {lean="none: Mathlib không có hàm cực đại trên các hình chữ nhật theo mọi hướng"}
 Với $1 \le p \le 2$ không có hằng số $C$ nào sao cho $\lVert M_a f \rVert_p \le C \lVert f \rVert_p$ với mọi $f \in L^p(\mathbb{R}^2)$. Thật ra $\lVert M_a f \rVert_p = \infty$ nếu $f$ là hàm chỉ thị của hình tròn đơn vị.
 :::
 

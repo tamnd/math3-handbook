@@ -1,7 +1,7 @@
 ---
 title: "Các đồng nhất thức Green và hàm Green"
 source: content/N9-partial-differential-equations/04-green-poisson/02-pgn-representation.md
-source_hash: "0c5f95bd"
+source_hash: "c3b4339e"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Với $u$ điều hòa, công thức cần cả $u$ lẫn $\partial_\nu u$ trên
 ::: definition def:pgn-green (Hàm Green của toán tử Laplace)
 Cho $U$ là một tập mở bị chặn. Giả sử với mỗi $x \in U$ có một hàm $h_x$ liên tục trên $\bar U$, điều hòa trên $U$, và bằng $\Phi(y - x)$ với $y \in \partial U$. Khi đó **hàm Green của toán tử Laplace** cho $U$ là
 $$ G(x, y) = \Phi(y - x) - h_x(y) , \qquad x \in U , \ y \in \bar U , \ y \ne x . $$ {#eq:pgn-green}
+:::
+
+::: lean def:pgn-green
 :::
 
 Nói chính xác, đây là hàm Green của $-\Delta$ với giá trị $0$ trên biên. Nó là nhiệt độ tại $y$ do một nguồn đơn vị tại $x$ gây ra, khi biên được giữ ở nhiệt độ $0$. Trong điện học, $\partial U$ là một vật dẫn có thế điện $0$, và $-h_x$ là thế của điện tích mà $x$ hút lên vật dẫn đó. Với mỗi $x$, hàm $h_x$ giải một bài toán Dirichlet với dữ kiện liên tục. Vậy $U$ có hàm Green ngay khi bài toán Dirichlet trên $U$ giải được với mọi dữ kiện liên tục. Ta tìm $G$ cho một hình cầu trong @sec:pgn-ball. @sec:pgn-perron xét các tập tổng quát, và @cor:pgn-green-exists cho điều kiện ở đó.

@@ -1,7 +1,7 @@
 ---
 title: "Tích chập trên đường tròn"
 source: content/N8-fourier-analysis/01-fourier-series/06-fser-convolution.md
-source_hash: "2b6f3d26"
+source_hash: "8097d7b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ N6 đã định nghĩa [[convolution-of-functions|tích chập của các hàm k
 Cho $f, g \in L^1(\mathbb{T})$. Khi đó **tích chập trên đường tròn** của $f$ và $g$ là
 $$ (f * g)(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta - \varphi) \, g(\varphi) \, d\varphi $$ {#eq:fser-convolution}
 tại mỗi $\theta$ mà ở đó tích phân hội tụ tuyệt đối.
+:::
+
+::: lean def:fser-convolution
 :::
 
 Theo @eq:fser-shift, $f * g$ có chu kỳ $2\pi$, và tích phân có thể lấy trên một khoảng bất kỳ có độ dài $2\pi$.

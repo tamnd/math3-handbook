@@ -1,7 +1,7 @@
 ---
 title: "Phép nổ tại một điểm của mặt phẳng"
 source: content/G7-algebraic-varieties/09-blowing-up/02-blw-point.md
-source_hash: "e262ce51"
+source_hash: "ac3c1908"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ta viết $[u : v]$ cho đường thẳng đi qua gốc tọa độ của $\math
 **Phép nổ tại một điểm**, ở đây là tại gốc tọa độ $0$ của $\mathbb{A}^2$, là tập hợp
 $$ B = \{ ((x, y), [u : v]) \in \mathbb{A}^2 \times \mathbb{P}^1 : xv = yu \} $$ {#eq:blw-plane}
 cùng với cấu xạ $\sigma : B \to \mathbb{A}^2$, $((x, y), [u : v]) \mapsto (x, y)$. Tập $E = \sigma^{-1}(0) = \{ 0 \} \times \mathbb{P}^1$ là **đường cong ngoại lệ** của phép nổ.
+:::
+
+::: lean def:blw-plane
 :::
 
 Theo @prop:mrat-product, $B$ đóng trong $\mathbb{A}^2 \times \mathbb{P}^1$. Các tập mở $u \ne 0$ và $v \ne 0$ phủ nó. Trong tập thứ nhất ta có thể lấy $u = 1$. Khi đó $y = xv$, còn $x$ và $v = y/x$ là tự do. Ta viết $y_1 = v$. Trong tập thứ hai, $v = 1$ và $x = yu$, và ta viết $x_1 = u$. Vậy $B$ là hợp của hai tập mở đẳng cấu với $\mathbb{A}^2$ (@fig:blw-charts). Trên hai tập đó $\sigma$ là
@@ -32,6 +35,9 @@ Mặt phẳng và hai bản đồ của phép nổ của nó. Đường cong $E$
 
 ::: proof
 Hai bản đồ đẳng cấu với $\mathbb{A}^2$, nên $B$ trơn và có số chiều $2$. Chúng là các tập mở bất khả quy có điểm chung, vì vậy hợp $B$ của chúng bất khả quy. Nếu $(x, y) \ne 0$ thì $[x : y]$ là phần tử $[u : v]$ duy nhất với $xv = yu$. Ánh xạ ngược của $\sigma$ trên $\mathbb{A}^2 \setminus \{ 0 \}$ là cấu xạ $q \mapsto (q, [x(q) : y(q)])$. Điều này cho phần 2, vì $\sigma(E) = \{ 0 \}$. Một tập con mở khác rỗng của không gian bất khả quy $B$ là trù mật trong nó, và $B$ là đóng.
+:::
+
+::: lean prop:blw-plane
 :::
 
 Trên $\mathbb{R}$ ta có thể vẽ $B$. Hãy quay một đường thẳng quanh gốc tọa độ của một mặt phẳng nằm ngang, và đồng thời nâng nó lên. Các đường thẳng quét thành một mặt xoắn (@fig:blw-surface). Sau nửa vòng quay ta gặp lại chính đường thẳng ban đầu, nên cạnh trên và cạnh dưới của hình phải được dán lại với nhau. Gần $E$ ta được một dải Möbius.

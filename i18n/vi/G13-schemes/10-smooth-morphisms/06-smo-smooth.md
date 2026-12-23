@@ -1,7 +1,7 @@
 ---
 title: "Các cấu xạ trơn"
 source: content/G13-schemes/10-smooth-morphisms/06-smo-smooth.md
-source_hash: "4e943b55"
+source_hash: "9ab98553"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ trong đó $f_i^D$ có các hệ số của $f_i$ sau khi áp dụng $D$. Ma tr�
 
 Chỉ cần một định thức con khác $0$ tại một điểm là đủ, vì ta có thể làm cho nó khả nghịch.
 
-::: lemma lem:smo-minor (Một định thức con tại một điểm)
+::: lemma lem:smo-minor (Một định thức con tại một điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $B = A[x_1, \dots, x_n]/(f_1, \dots, f_r)$ và $x \in \operatorname{Spec} B$. Giả sử một định thức con cỡ $r \times r$ nào đó của ma trận $(\partial f_i/\partial x_j)$ khác $0$ trong $\kappa(x)$. Khi đó $\operatorname{Spec} B \to \operatorname{Spec} A$ là trơn tại $x$ với số chiều tương đối $n - r$. Nếu $B$ là trơn chuẩn trên $A$ và $b \in B$ thì $B_b$ là trơn chuẩn trên $A$.
 :::
 

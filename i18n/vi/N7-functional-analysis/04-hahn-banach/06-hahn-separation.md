@@ -1,7 +1,7 @@
 ---
 title: Tách các tập lồi
 source: content/N7-functional-analysis/04-hahn-banach/06-hahn-separation.md
-source_hash: "1ca35bb6"
+source_hash: "42435267"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Chọn $c_0 \in C$. Khẳng định cho $C - c_0$ và $x_0 - c_0$ cho khẳng đ
 Bây giờ $x_0 \ne 0$, vì $0 \in C$. Đặt $M = \mathbb{R} x_0$ và $g(t x_0) = t$. Vì $x_0 \notin C$ nên $p(x_0) \ge 1$. Với $t > 0$ điều này cho $g(t x_0) = t \le t \, p(x_0) = p(t x_0)$. Với $t \le 0$ ta có $g(t x_0) = t \le 0 \le p(t x_0)$. Vậy $g \le p$ trên $M$. Theo @thm:hahn-dominated, có một $f$ tuyến tính trên $X$ với $f = g$ trên $M$ và $f \le p$. Khi đó $f(x) \le \lVert x \rVert/r$ và $-f(x) = f(-x) \le \lVert x \rVert/r$, nên $f \in X^*$. Với $x \in C$ ta được $f(x) \le p(x) < 1 = f(x_0)$.
 :::
 
+::: lean lem:hahn-point-open
+:::
+
 ## Hai tập lồi
 
 ::: theorem thm:hahn-separation-open (Tách, khi một tập mở)
@@ -31,6 +34,9 @@ $$ f(a) < c \le f(b) \qquad \text{với mọi } a \in A , \ b \in B . $$
 Đặt $C = A - B = \{ a - b : a \in A, \ b \in B \}$. Tập này lồi, vì $A$ và $B$ lồi. Nó mở, vì nó là hợp của các tập mở $A - b$ theo $b \in B$. Nó khác rỗng, và $0 \notin C$, vì $A \cap B = \emptyset$. Theo @lem:hahn-point-open với $x_0 = 0$, có một $f \in X^*$ với $f(a - b) < 0$, tức là $f(a) < f(b)$, với mọi $a \in A$ và $b \in B$.
 
 Đặt $c = \sup_A f$. Khi đó $c$ hữu hạn, và $f(a) \le c \le f(b)$. Ngoài ra $f \ne 0$, nên $f(z) = 1$ với một $z$ nào đó. Với $a \in A$, điểm $a + s z$ nằm trong $A$ với một $s > 0$ nào đó, vì $A$ mở. Vậy $f(a) < f(a) + s = f(a + s z) \le c$.
+:::
+
+::: lean thm:hahn-separation-open
 :::
 
 @thm:hahn-separation-open là **định lý tách Hahn-Banach**. @fig:hahn-separation minh họa nó trong mặt phẳng.
@@ -53,6 +59,9 @@ Hàm $d(x) = \operatorname{dist}(x, A)$ có $|d(x) - d(y)| \le \lVert x - y \rVe
 Đặt $U = A + B(0, \delta)$ là tập các điểm $a + u$ với $a \in A$ và $\lVert u \rVert < \delta$. Tập này mở, vì là hợp của các hình cầu mở. Nó lồi, vì là tổng của hai tập lồi. Nó rời $B$, vì mỗi điểm của $U$ có khoảng cách $< \delta$ tới $A$. Theo @thm:hahn-separation-open, có $f \in X^*$ và $c$ với $f(a) + f(u) < c \le f(b)$ với mọi $a \in A$, $\lVert u \rVert < \delta$ và $b \in B$. Như trong chứng minh đó, $f \ne 0$. Cận trên đúng của $f(u)$ trên $\lVert u \rVert < \delta$ là $\delta \lVert f \rVert$. Vậy $\sup_A f \le c - \delta \lVert f \rVert < c \le \inf_B f$.
 :::
 
+::: lean thm:hahn-separation-strict
+:::
+
 Cả hai điều kiện của định lý đều quan trọng. @fig:hahn-strict cho thấy một trường hợp mà chúng thỏa, và một trường hợp hai tập đóng mà không đường thẳng nào tách ngặt được.
 
 ::: figure fig:hahn-strict {fig=n7-hahn-strict width=0.95}
@@ -67,6 +76,9 @@ Cho $A$ là một tập con lồi đóng khác rỗng của một không gian đ
 
 ::: proof
 Áp dụng @thm:hahn-separation-strict cho $A$ và tập compact $B = \{ x_0 \}$. Mỗi nửa không gian đóng chứa $A$ đều chứa giao đó. Ngược lại, một điểm $x_0 \notin A$ nằm ngoài nửa không gian $\{ f \le \sup_A f \}$, vốn chứa $A$.
+:::
+
+::: lean cor:hahn-closed-convex
 :::
 
 ## Khi phép tách thất bại

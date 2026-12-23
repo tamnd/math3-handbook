@@ -8,6 +8,9 @@ title: Homomorphisms
 Let $L$ and $L'$ be Lie algebras over $k$. A **homomorphism of Lie algebras** is a linear map $\varphi : L \to L'$ with $\varphi([x, y]) = [\varphi(x), \varphi(y)]$ for all $x, y \in L$. An isomorphism of Lie algebras is a bijective homomorphism.
 :::
 
+::: lean def:lalg-homomorphism
+:::
+
 We write $L \cong L'$ when an isomorphism exists. Inclusions of subalgebras and quotient maps are homomorphisms. So is the trace $\mathfrak{gl}_n \to k$, with $k$ abelian, since $\operatorname{tr}[x, y] = 0$. By @prop:lalg-so3-cross, $\mathbf{v} \mapsto \hat{\mathbf{v}}$ is an isomorphism from $\mathbb{R}^3$ with the cross product onto $\mathfrak{so}_3$.
 
 The kernel of a homomorphism is an ideal, since $\varphi(y) = 0$ gives $\varphi([x, y]) = [\varphi(x), 0] = 0$. The image is a Lie subalgebra.
@@ -33,6 +36,9 @@ For part 2, $x + I \mapsto x + J$ is a well defined homomorphism $L/I \to L/J$ o
 For part 3, take $a, b \in I$ and $x, y \in K$. Then $[a + x, b + y] = ([a, b] + [a, y] + [x, b]) + [x, y]$, where the first three terms lie in $I$ and the last in $K$. So $I + K$ is a Lie subalgebra. The homomorphism $K \to (I + K)/I$, $x \mapsto x + I$, is onto with kernel $I \cap K$, and part 1 finishes the proof.
 
 For part 4, let $q : L \to L/I$ be the quotient map. By @thm:quo-correspondence, $J \mapsto q(J) = J/I$ and $S \mapsto q^{-1}(S)$ are inverse bijections between the subspaces of $L$ that contain $I$ and the subspaces of $L/I$, and they keep inclusion. Since $q([x, y]) = [q(x), q(y)]$ and $q$ is onto, they take ideals to ideals.
+:::
+
+::: lean thm:lalg-isomorphism
 :::
 
 ::: example ex:lalg-gl-mod-sl

@@ -29,6 +29,9 @@ $$ \Big( \sum_{k \le K} \Big| \sum_{N < n \le L} x^{(n)}_k \Big|^p \Big)^{1/p} \
 N3 proved that $c_0$ is closed in $\ell^\infty$ (@exr:nsp-c0-closed). For $c$, let $x^{(n)} \in c$ converge to $x$ in $\ell^\infty$. The bound $|x_j - x_k| \le 2 \lVert x - x^{(n)} \rVert_\infty + |x^{(n)}_j - x^{(n)}_k|$ shows that $x$ is a Cauchy sequence of numbers. A closed subspace of a Banach space is complete (@thm:cmpl-closed-subspace).
 :::
 
+::: lean thm:bsp-ellp-complete
+:::
+
 The space $\ell^p$ is $L^p$ of counting measure on $\mathbb{N}$, so @thm:bsp-ellp-complete is also a case of the Riesz-Fischer theorem (@thm:lsp-riesz-fischer). That theorem makes every $L^p(\mu)$ with $1 \le p \le \infty$ a Banach space, as N3, Chapter 13 promised. The space $c_{00}$ is not closed in $\ell^\infty$: its closure is $c_0$ (@exr:nsp-c0-closed).
 
 ## The completion
@@ -37,6 +40,9 @@ A normed space that is not complete sits densely in a Banach space, as $\mathbb{
 
 ::: theorem thm:bsp-completion (The completion of a normed space)
 Let $X$ be a normed space. There are a Banach space $\widehat{X}$ and a linear map $\iota \colon X \to \widehat{X}$ with $\lVert \iota x \rVert = \lVert x \rVert$ for all $x$ and with $\iota(X)$ dense in $\widehat{X}$. If $(Y, j)$ is a second such pair, there is exactly one linear bijection $\varphi \colon \widehat{X} \to Y$ with $\lVert \varphi z \rVert = \lVert z \rVert$ and $\varphi \circ \iota = j$.
+:::
+
+::: lean thm:bsp-completion
 :::
 
 The proof starts from the metric completion of @thm:cmpl-completion-exists, whose points are the classes of Cauchy sequences of $X$. Sums and multiples are taken term by term, as $(x_n) + (y_n) = (x_n + y_n)$, and the norm of the class of $(x_n)$ is $\lim \lVert x_n \rVert$. The work is to show that these operations do not depend on the choice in a class, and that the uniqueness map of @thm:cmpl-completion-exists is linear. @exr:bsp-completion-proof asks for the details.

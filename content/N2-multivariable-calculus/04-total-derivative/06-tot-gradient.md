@@ -11,6 +11,9 @@ Let $f \colon U \to \mathbb{R}$ have all its partial derivatives at $\mathbf{a} 
 $$ \nabla f(\mathbf{a}) = \big( \partial_1 f(\mathbf{a}), \dots, \partial_n f(\mathbf{a}) \big) \in \mathbb{R}^n . $$ {#eq:tot-gradient}
 :::
 
+::: lean def:gradient
+:::
+
 The symbol $\nabla$ is read "nabla" or "del". When $f$ is differentiable at $\mathbf{a}$, @thm:jacobian-represents-derivative gives $Df(\mathbf{a})\mathbf{h} = \nabla f(\mathbf{a}) \cdot \mathbf{h}$, and @eq:tot-remainder becomes
 $$ f(\mathbf{a} + \mathbf{h}) = f(\mathbf{a}) + \nabla f(\mathbf{a}) \cdot \mathbf{h} + \lVert \mathbf{h} \rVert \, \varepsilon(\mathbf{h}) , \qquad \varepsilon(\mathbf{h}) \to 0 . $$
 
@@ -21,6 +24,9 @@ $$ D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = \sum_{
 
 ::: proof
 By @prop:tot-directional-linear and @thm:jacobian-represents-derivative, $D_{\mathbf{u}} f(\mathbf{a}) = Df(\mathbf{a})\mathbf{u} = J_f(\mathbf{a})\mathbf{u}$. The product of the row $J_f(\mathbf{a})$ with the column $\mathbf{u}$ is the sum on the right.
+:::
+
+::: lean prop:directional-from-gradient
 :::
 
 For $f(x, y) = xy^2$ of @ex:tot-directional-example, the gradient is $(y^2, 2xy)$, which is $(4, 4)$ at $(1, 2)$. The function is a polynomial, so it is differentiable by @thm:c1-implies-differentiable. Then @eq:tot-directional-gradient gives $D_{\mathbf{u}} f(1, 2) = 4 \cdot \tfrac{3}{5} + 4 \cdot \tfrac{4}{5} = \tfrac{28}{5}$, the number we found from the definition. The proposition needs the differentiability of $f$. For the function $g$ of @ex:tot-all-directions the gradient at the origin is $(0, 0)$, while $D_{(1, 1)} g(0, 0) = 1$.
@@ -65,6 +71,9 @@ In N1 the tangent line of the graph of $f$ at $a$ is the graph of the linear app
 ::: definition def:tangent-plane (Tangent plane)
 Let $f \colon U \to \mathbb{R}$, with $U \subseteq \mathbb{R}^2$, be differentiable at $(a, b)$. The **tangent plane** of the graph $z = f(x, y)$ at the point $(a, b, f(a, b))$ is the plane
 $$ z = f(a, b) + f_x(a, b)(x - a) + f_y(a, b)(y - b) . $$ {#eq:tot-tangent-plane}
+:::
+
+::: lean def:tangent-plane
 :::
 
 The plane contains the point $(a, b, f(a, b))$ of the graph and has the normal vector $(f_x(a, b), \, f_y(a, b), \, -1)$. It contains the tangent lines of the two cut curves of @fig:tot-partial-slices, since its slopes in the directions $x$ and $y$ are $f_x$ and $f_y$. More generally its slope in each direction $\mathbf{u}$ is $D_{\mathbf{u}} f(a, b)$, by @prop:directional-from-gradient. By @def:total-derivative, the vertical distance from the graph to the plane is small compared with the distance $\lVert (x - a, y - b) \rVert$. By @thm:total-derivative-unique, no other plane through the point has this property. @fig:tot-tangent-plane shows a tangent plane.

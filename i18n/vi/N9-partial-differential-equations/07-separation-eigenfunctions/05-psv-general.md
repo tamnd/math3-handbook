@@ -1,7 +1,7 @@
 ---
 title: "Một tập mở bị chặn bất kỳ"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/05-psv-general.md
-source_hash: "7a8eefc6"
+source_hash: "db79d1a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với một tấm hình chữ L, hay một tấm có viền gồ ghề, không c
 
 ::: definition def:psv-energy (Không gian năng lượng)
 **Không gian năng lượng** $V(U)$ là tập mọi $u \in L^2(U)$ sao cho có các hàm $v_j \in C_c^\infty(U)$ với $v_j \to u$ trong $L^2(U)$ và mỗi dãy $\partial_i v_j$, $1 \le i \le n$, hội tụ trong $L^2(U)$. Các giới hạn lập thành vectơ $\nabla u$. Với $u, v \in V(U)$, đặt $D(u, v) = \int_U \nabla u \cdot \nabla v \, dx$.
+:::
+
+::: lean def:psv-energy
 :::
 
 Vectơ $\nabla u$ không phụ thuộc vào dãy. Cho $F_i$ là giới hạn của $\partial_i v_j$, và cho $\psi \in C_c^\infty(U)$. Tích phân từng phần cho $v_j$ và chuyển qua giới hạn $j \to \infty$, điều được phép nhờ bất đẳng thức Cauchy-Schwarz, cho
@@ -32,6 +35,9 @@ và $V(U)$ với tích trong $D$ là một không gian Hilbert.
 Một số $\lambda$ là một **trị riêng Dirichlet** của $U$ nếu có một $u \in V(U)$, $u \ne 0$, với
 $$ D(u, v) = \lambda \int_U u v \, dx \qquad \text{với mọi } v \in V(U) . $$ {#eq:psv-weak-eigen}
 Một $u$ như vậy là một hàm riêng ứng với $\lambda$.
+:::
+
+::: lean def:psv-eigenvalue
 :::
 
 Chọn $v = u$ ta được $\lambda > 0$. Nếu $u$ và $v$ là các hàm riêng ứng với $\lambda \ne \mu$ thì $\lambda \langle u, v \rangle = D(u, v) = \mu \langle u, v \rangle$, nên chúng trực giao trong $L^2(U)$.

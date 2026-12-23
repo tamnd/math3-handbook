@@ -1,7 +1,7 @@
 ---
 title: "Thứ tự đơn thức"
 source: content/A7-commutative-algebra/13-groebner-bases/02-grob-orders.md
-source_hash: "2e07e2be"
+source_hash: "cf6a1df3"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một **thứ tự đơn thức** trên $P$ là một thứ tự toàn phần tr
 
 1. Nếu $x^\alpha > x^\beta$, thì $x^\alpha x^\gamma > x^\beta x^\gamma$ với mọi đơn thức $x^\gamma$.
 2. Ta có $x^\alpha \ge 1$ với mọi đơn thức $x^\alpha$.
+:::
+
+::: lean def:grob-monomial-order
 :::
 
 Nếu $x^\beta$ chia hết $x^\alpha$, thì $x^\alpha \ge x^\beta$: hãy nhân $x^{\alpha - \beta} \ge 1$ với $x^\beta$. Với $n = 1$ chỉ có một thứ tự đơn thức, $1 < x < x^2 < \cdots$. Với $n \ge 2$ ta dùng ba thứ tự. Cho $\alpha \ne \beta$, và gọi $|\alpha| = \alpha_1 + \dots + \alpha_n$ là bậc của $x^\alpha$.
@@ -37,6 +40,9 @@ Cố định một thứ tự đơn thức trên $P$. Mọi tập khác rỗng c
 Cho $M$ là một tập khác rỗng các đơn thức. Theo bổ đề Dickson (A4, @thm:noeth-dickson), có hữu hạn phần tử $m_1, \dots, m_s$ của $M$ sinh ra iđêan $(M)$. Mọi $m \in M$ là bội của một $m_i$ nào đó (A4, @lem:noeth-monomial-membership), nên $m \ge m_i$. Do đó phần tử nhỏ nhất trong $m_1, \dots, m_s$ là phần tử nhỏ nhất của $M$. Một dãy giảm vô hạn sẽ là một tập không có phần tử nhỏ nhất.
 :::
 
+::: lean prop:grob-well-ordered
+:::
+
 Theo lex trên $k[x, y]$, có vô hạn đơn thức nhỏ hơn $x$, đó là mọi lũy thừa của $y$. Mệnh đề vẫn nói rằng mọi dãy giảm đều dừng, nhưng nó không cho cận nào cho số bước. Tính chất 2 là cần thiết: nếu $1 > x$, thì $1 > x > x^2 > \cdots$ không bao giờ kết thúc.
 
 ## Hạng tử cao nhất
@@ -45,12 +51,18 @@ Theo lex trên $k[x, y]$, có vô hạn đơn thức nhỏ hơn $x$, đó là m�
 Cố định một thứ tự đơn thức, và cho $f \in P$ khác không. **Hạng tử cao nhất của đa thức** $f$ là hạng tử của nó có đơn thức lớn nhất. Ta viết nó là $\mathrm{LT}(f) = \mathrm{LC}(f)\,\mathrm{LM}(f)$, trong đó *đơn thức cao nhất* $\mathrm{LM}(f)$ có hệ số $1$ và *hệ số cao nhất* $\mathrm{LC}(f) \in k$ khác không.
 :::
 
+::: lean def:grob-leading-term
+:::
+
 Vậy $\mathrm{LT}(f)$ bao gồm cả hệ số. Đa thức không thì không có hạng tử cao nhất. Với $f = 2xz - 3y^2$, hạng tử cao nhất là $2xz$ theo lex và grlex, và là $-3y^2$ theo grevlex.
 
 Với $f, g$ khác không, tính chất 1 cho $\mathrm{LT}(fg) = \mathrm{LT}(f)\,\mathrm{LT}(g)$: tích của hai đơn thức lớn nhất lớn hơn mọi tích khác. Nếu $f + g \ne 0$, thì $\mathrm{LM}(f + g)$ không vượt quá đơn thức lớn hơn trong $\mathrm{LM}(f)$ và $\mathrm{LM}(g)$. Nó nhỏ hơn thực sự đúng khi các hạng tử cao nhất triệt tiêu nhau.
 
 ::: definition def:grob-initial-ideal (Iđêan khởi đầu)
 Cố định một thứ tự đơn thức, và cho $I$ là một iđêan của $P$. **Iđêan khởi đầu** $\operatorname{in}(I)$ là iđêan đơn thức sinh bởi các đơn thức $\mathrm{LM}(f)$ với $f \in I$ khác không.
+:::
+
+::: lean def:grob-initial-ideal
 :::
 
 A4 viết $\mathrm{LM}(I)$ cho iđêan khởi đầu theo lex. Iđêan khởi đầu phụ thuộc vào thứ tự. Ta có $\operatorname{in}((0)) = (0)$, và $\operatorname{in}(I) = P$ đúng khi $I = P$. Mọi đơn thức $m \in \operatorname{in}(I)$ là đơn thức cao nhất của một phần tử của $I$. Thật vậy, có một $\mathrm{LM}(f)$ chia hết $m$, và $m = \mathrm{LM}((m/\mathrm{LM}(f))\, f)$.

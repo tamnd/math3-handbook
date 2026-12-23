@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/03-curves/exercises.md
-source_hash: "160832b5"
+source_hash: "ba1061ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Một đường cong ở [dạng cực]{.idx} là $\boldsymbol{\gamma}(\theta) =
 
 ::: exercise exr:cur-circle-lean {level=2 lean=true}
 Trong Mathlib, `HasDerivAt f f' t` nói rằng hàm `f` của một biến thực có đạo hàm `f'` tại `t`, và mặt phẳng có thể là kiểu tích `ℝ × ℝ`. Hãy chứng minh trong Lean rằng đường cong $t \mapsto (\cos t, \sin t)$ trong `ℝ × ℝ` có đạo hàm $(-\sin t, \cos t)$ tại mỗi $t$. Sau đó chứng minh rằng $(-\sin t)^2 + (\cos t)^2 = 1$, để tốc độ Euclid bằng 1.
+:::
+
+::: lean exr:cur-circle-lean
 :::
 
 ::: exercise exr:cur-lipschitz-rectifiable {level=3}

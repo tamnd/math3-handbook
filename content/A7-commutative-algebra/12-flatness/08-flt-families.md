@@ -16,6 +16,9 @@ Let $A$ be a principal ideal domain and $M$ an $A$-module.
 2. A finitely generated module without torsion is free (A4, @cor:snf-torsion-free), and free modules are flat.
 :::
 
+::: lean prop:flt-pid
+:::
+
 The simplest module that is not flat over $k[t]$ is $k[t]/(t)$. It is a point over $t = 0$, with nothing over the rest of the line (@fig:flt-torsion). Torsion is a part of the family that sits over single points of the base and does not spread.
 
 ::: figure fig:flt-torsion {fig=a7-flt-torsion width=0.85}
@@ -129,10 +132,16 @@ The degree $n$ part $S_n$ is a finitely generated $A$-module, spanned by the mon
 2. $S_n$ is a direct sum of a free module $A^r$ and finitely many modules $A/(d_i)$ with $d_i$ neither $0$ nor a unit. If there is a $d_1$, the fibre over a prime $\mathfrak{p}$ that contains $d_1$ has larger dimension than the fibre over $(0)$, which has dimension $r$. So there is none, and $S_n$ is free.
 :::
 
+::: lean prop:flt-hilbert
+:::
+
 The geometric statement asks less. The projective family $X$ of $S$ is flat over $A$ when, for each $i$, the elements of degree $0$ in the localization $S_{x_i}$ form a flat $A$-module. The following theorem is [@hartshorne1977, Theorem III.9.9]. We state it without proof, for use in G13.
 
 ::: theorem thm:flt-hilbert-polynomial (Hilbert polynomials in flat families)
 Let $A$ be a Noetherian domain and $S = A[x_0, \dots, x_m]/J$ with $J$ homogeneous. The projective family of $S$ is flat over $A$ if and only if the Hilbert polynomials $P_{\mathfrak{p}}$ of the fibres are the same for all primes $\mathfrak{p}$ of $A$.
+:::
+
+::: lean thm:flt-hilbert-polynomial
 :::
 
 We check it on two families over $A = k[t]$. The first is $S = k[t][x, y, z]/(xy - tz^2)$, the projective form of $xy = t$. Every fibre ring is a polynomial ring in three variables modulo a nonzero form of degree $2$, whatever the value of $t$. By @eq:hsam-hypersurface-series its Hilbert series is $(1 + T)/(1 - T)^2$, so $P_{\mathfrak{p}}(n) = 2n + 1$ for every $\mathfrak{p}$. By @prop:flt-hilbert, $S$ is flat, so the family is flat too. For $t \ne 0$ the fibre is a smooth conic, for $t = 0$ a pair of lines, and both have the same polynomial.

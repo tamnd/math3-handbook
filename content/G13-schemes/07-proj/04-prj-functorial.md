@@ -30,7 +30,7 @@ The set $U$ can be smaller than the set on which a morphism exists. For $x \maps
 
 A ring homomorphism $A \to S_0$ makes $S_\bullet$ a graded $A$-algebra. Each $S_n$ is then an $A$-module. The ring $S_0$ may be different from $A$.
 
-::: proposition prop:prj-base-change (Proj commutes with base change)
+::: proposition prop:prj-base-change (Proj commutes with base change) {lean="none: the proof is long and is left to a later pass"}
 Let $S_\bullet$ be a graded $A$-algebra and let $A \to B$ be a homomorphism of rings. Give $S_\bullet \otimes_A B$ the part $S_n \otimes_A B$ in degree $n$. Then
 $$ \operatorname{Proj}(S_\bullet \otimes_A B) \cong \operatorname{Proj} S_\bullet \times_{\operatorname{Spec} A} \operatorname{Spec} B , $$ {#eq:prj-base-change}
 and $D_+(f \otimes 1)$ is the preimage of $D_+(f)$ for each homogeneous $f$ of positive degree.

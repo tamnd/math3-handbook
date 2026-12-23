@@ -10,6 +10,9 @@ Let $p$ be a smooth point of a surface $S$, and let $\sigma : \widetilde{S} \to 
 Let $C \subseteq S$ be a closed set of pure dimension $1$. The **total transform** of $C$ is $\sigma^{-1}(C)$. The **strict transform** $\widetilde{C}$ of $C$ is the closure of $\sigma^{-1}(C \setminus \{ p \})$ in $\widetilde{S}$.
 :::
 
+::: lean def:blw-transforms
+:::
+
 If $p \in C$, the total transform is $\widetilde{C} \cup E$. The strict transform is also the blow-up of the variety $C$ at $p$, since both are the closure of the same graph.
 
 For a curve in the plane we find the strict transform by a division. Let $f \in k[x, y]$ have multiplicity $m$ at the origin, $f = f_m + f_{m + 1} + \cdots$ with forms $f_j$ of degree $j$. A form satisfies $f_j(x, xy_1) = x^jf_j(1, y_1)$, so
@@ -50,6 +53,9 @@ A variety in $\mathbb{A}^n$ has many equations, and we use the lowest parts of a
 Let $X \subseteq \mathbb{A}^n$ be closed with $0 \in X$. The **tangent cone to a variety** $X$ at $0$ is the set
 $$ C_0X = \{ v \in \mathbb{A}^n : f_*(v) = 0 \text{ for all } f \in I(X), \ f \ne 0 \} . $$
 For another point $p \in X$ we translate $p$ to the origin.
+:::
+
+::: lean def:blw-tangent-cone
 :::
 
 The set $C_0X$ contains $0$, and with $v$ all multiples of $v$. It lies in the tangent space $T_0X$, because $f_* = d_0f$ if $d_0f \ne 0$. For a plane curve $f$ without repeated factors, all elements of $I(X)$ are products $gf$, and $(gf)_* = g_*f_*$. So $C_0X$ is the union of the tangent lines of $f$ at the origin.

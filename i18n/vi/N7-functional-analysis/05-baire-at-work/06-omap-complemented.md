@@ -1,7 +1,7 @@
 ---
 title: Không gian con có bù
 source: content/N7-functional-analysis/05-baire-at-work/06-omap-complemented.md
-source_hash: "9d30338f"
+source_hash: "b3c7c598"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $X$ là một không gian Banach.
 ::: proof
 1. Gọi $M$ là ảnh và $N$ là hạt nhân của $P$. Mỗi $x$ bằng $P x + (x - P x)$ với $P x \in M$ và $x - P x \in N$. Cho $x_k \to x$ và $P x_k \to y$. Khi đó $y \in M$, vì $M$ đóng, và $x_k - P x_k \to x - y$ nằm trong $N$, vì $N$ đóng. Vậy $P x = P y + P(x - y) = y$. Đồ thị của $P$ đóng, và @thm:omap-closed-graph cho thấy $P$ bị chặn.
 2. Chương 1 đã chứng minh rằng ảnh của một phép chiếu bị chặn là có bù. Ngược lại, cho $X = M + N$ với $N$ đóng và $M \cap N = \{0\}$. Mỗi $x$ viết được thành $m + n$ theo đúng một cách, và $P(m + n) = m$ là một phép chiếu tuyến tính có ảnh $M$ và hạt nhân $N$. Theo phần 1, nó bị chặn.
+:::
+
+::: lean thm:omap-complemented
 :::
 
 Phần 1 cần hạt nhân đóng. Cho $X$ là một không gian Banach vô hạn chiều, cho $\varphi$ là một phiếm hàm tuyến tính không bị chặn trên $X$ như trong @exr:bop-unbounded-functional, và chọn $x_0$ với $\varphi(x_0) = 1$. Khi đó $P x = \varphi(x) x_0$ có $P^2 x = \varphi(x) \varphi(x_0) x_0 = P x$, và ảnh của nó là đường thẳng đóng đi qua $x_0$. Hạt nhân của nó là hạt nhân của $\varphi$, vốn không đóng. Và $P$ không bị chặn, vì $\lVert P x \rVert = |\varphi(x)| \, \lVert x_0 \rVert$.

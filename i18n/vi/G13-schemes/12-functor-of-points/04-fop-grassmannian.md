@@ -1,7 +1,7 @@
 ---
 title: "Không gian xạ ảnh và lược đồ Grassmann"
 source: content/G13-schemes/12-functor-of-points/04-fop-grassmannian.md
-source_hash: "be8ea700"
+source_hash: "93c6bd07"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Theo tính đối ngẫu ở trên, $\mathbb{P}^n = \operatorname{Gr}(1, n + 1)$
 
 Với một tập $I \subseteq \{ 1, \dots, n \}$ có $r$ phần tử, gọi $\pi_I : \mathcal{O}_T^n \to \mathcal{O}_T^I$ là phép chiếu lên các tọa độ trong $I$. Cho $w_1, \dots, w_r$ là một cơ sở địa phương của $\mathcal{W}$, được viết thành các cột của một ma trận cỡ $n \times r$. Khi đó $p_I(\mathcal{W})$ ký hiệu định thức của $r$ hàng trong $I$. Đây là các *tọa độ Plücker*. Một cơ sở khác nhân tất cả chúng với cùng một phần tử khả nghịch.
 
-::: theorem thm:fop-grassmannian (Lược đồ Grassmann là một lược đồ)
+::: theorem thm:fop-grassmannian (Lược đồ Grassmann là một lược đồ) {lean="none: Mathlib không có Grassmannian như một lược đồ"}
 Cho $0 \le r \le n$.
 
 1. Hàm tử $\operatorname{Gr}(r, n)$ được biểu diễn bởi một lược đồ trên $\mathbb{Z}$. Lược đồ này có một phủ mở gồm $\binom{n}{r}$ tập $U_I \cong \mathbb{A}^{r(n - r)}_{\mathbb{Z}}$, mỗi $I$ một tập.
@@ -72,7 +72,7 @@ Sáu bản đồ của $\operatorname{Gr}(2, 4)$. Trên $\mathbb{F}_2$, mỗi b�
 
 Một họ các không gian vectơ trên $S$ là một bó tự do địa phương $\mathcal{E}$. Ta có thể lập không gian xạ ảnh của mọi thớ cùng một lúc.
 
-::: definition def:fop-projective-bundle (Phân thớ xạ ảnh)
+::: definition def:fop-projective-bundle (Phân thớ xạ ảnh) {lean="none: Mathlib không có các phân thớ xạ ảnh"}
 Cho $\mathcal{E}$ là một bó tự do địa phương hạng hữu hạn trên $S$. **Phân thớ xạ ảnh** $\mathbb{P}(\mathcal{E})$ là $S$-lược đồ biểu diễn hàm tử
 $$ (t : T \to S) \mapsto \{ \text{các thương } t^\ast\mathcal{E} \to \mathcal{L} \text{ với } \mathcal{L} \text{ khả nghịch} \} . $$ {#eq:fop-projective-bundle}
 :::

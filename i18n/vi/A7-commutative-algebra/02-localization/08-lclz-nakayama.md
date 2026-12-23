@@ -1,7 +1,7 @@
 ---
 title: Vành địa phương và bổ đề Nakayama
 source: content/A7-commutative-algebra/02-localization/08-lclz-nakayama.md
-source_hash: "5b58f534"
+source_hash: "86f54d23"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Không gian vectơ này cũng là $M \otimes_A k(\mathfrak{p})$. Thật vậy, $
 
 ::: proposition prop:lclz-fitting-generators (Iđêan Fitting đếm số phần tử sinh địa phương)
 Cho $M$ là một $A$-môđun hữu hạn sinh, $\mathfrak{p}$ là một iđêan nguyên tố và $j \ge 0$. Khi đó $M_{\mathfrak{p}}$ được sinh bởi $j$ phần tử đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$.
+:::
+
+::: lean prop:lclz-fitting-generators
 :::
 
 Chứng minh là @exr:lclz-fitting-generators. Nó có hai bước. Phép địa phương hóa bảo toàn một trình bày, nên $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$, và theo @lem:lclz-ideals iđêan này bằng $A_{\mathfrak{p}}$ đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$. Trên một vành địa phương, ta trình bày $M$ trên một hệ phần tử sinh tối tiểu. Khi đó mọi quan hệ đều có hệ số trong $\mathfrak{m}$, nên các iđêan Fitting có chỉ số nhỏ hơn số phần tử sinh ít nhất đều nằm trong $\mathfrak{m}$.

@@ -24,6 +24,9 @@ $$ \hat g_k(n) = \Big[ \frac{B_k(x) e^{-2\pi i n x}}{-2\pi i n} \Big]_0^1 + \fra
 For $k = 1$ the bracket is $\frac{-1}{2\pi i n}$ and $\hat g_0(n) = 0$, so $\hat g_1(n) = -\frac{1}{2\pi i n}$. For $k \ge 2$ the bracket vanishes since $B_k(1) = B_k(0)$, and $\hat g_k(n) = \frac{k}{2\pi i n} \hat g_{k-1}(n)$. Induction gives the formula. For $k \ge 2$, $g_k$ is continuous and $\sum_n |\hat g_k(n)| < \infty$, so @thm:fser-absolute-convergence gives @eq:ltwo-bernoulli-series.
 :::
 
+::: lean prop:ltwo-bernoulli
+:::
+
 Put $x = 0$ in @eq:ltwo-bernoulli-series. For odd $k \ge 3$ the terms $n$ and $-n$ cancel, so $B_k = 0$, as in part 3 of @prop:laur-bernoulli. For $k = 2m$, $(2\pi i n)^{2m} = (-1)^m (2\pi n)^{2m}$, and the terms $\pm n$ are equal. So
 $$ B_{2m} = (-1)^{m+1} \frac{2 \, (2m)!}{(2\pi)^{2m}} \, \zeta(2m) , \qquad \zeta(2m) = (-1)^{m+1} \frac{2^{2m-1} \pi^{2m}}{(2m)!} \, B_{2m} . $$
 This is @eq:gz-zeta-even, which N5 obtained from the partial fractions of $\pi \cot \pi z$. There @prop:gz-zeta-bernoulli also gives the values $\zeta(-n) = (-1)^n B_{n+1} / (n+1)$. Here the even values come from the Fourier series of a polynomial. @fig:ltwo-bernoulli shows the functions $g_k$. For $k \ge 2$ they are continuous and have small coefficients, and $g_1$ is a sawtooth with a jump.

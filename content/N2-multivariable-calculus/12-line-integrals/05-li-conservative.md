@@ -10,6 +10,9 @@ This section asks which fields are gradients. Each gradient passes a test with p
 Let $U \subseteq \mathbb{R}^n$ be open and let $\mathbf{F} \colon U \to \mathbb{R}^n$ be continuous. The field $\mathbf{F}$ is a **conservative field** if there is a function $f \colon U \to \mathbb{R}$ of class $C^1$ with $\nabla f = \mathbf{F}$ on $U$. Such a function $f$ is a **potential function** of $\mathbf{F}$, or a potential for short. We also say that $\mathbf{F}$ is a gradient field.
 :::
 
+::: lean def:conservative-field
+:::
+
 If $f$ is a potential, so is $f + c$ for each constant $c$. On a path-connected open set there are no others. If $f$ and $g$ are potentials, then $\nabla(f - g) = \mathbf{0}$, and by @thm:gradient-theorem $f - g$ has the same value at the two ends of each piecewise smooth curve in $U$. The next lemma gives such a curve between each two points.
 
 ::: lemma lem:li-polygonal (Polygonal paths)
@@ -73,6 +76,9 @@ $$ \frac{\partial F_i}{\partial x_j} = \frac{\partial F_j}{\partial x_i} \quad \
 In the plane, with $\mathbf{F} = (P, Q)$, the condition is $\partial P / \partial y = \partial Q / \partial x$.
 :::
 
+::: lean def:closed-field
+:::
+
 ::: proposition prop:li-conservative-closed (Conservative fields are closed)
 A conservative field of class $C^1$ is closed.
 :::
@@ -95,6 +101,9 @@ The converse of @prop:li-conservative-closed holds on sets without holes. The si
 
 ::: definition def:star-shaped (Star-shaped set)
 A set $U \subseteq \mathbb{R}^n$ is **star-shaped** with respect to a point $\mathbf{c} \in U$ if the segment from $\mathbf{c}$ to $\mathbf{x}$ lies in $U$ for each $\mathbf{x} \in U$.
+:::
+
+::: lean def:star-shaped
 :::
 
 A [[convex-set|convex set]] is star-shaped with respect to each of its points. So balls, boxes and $\mathbb{R}^n$ are star-shaped. The plane without a half line, such as $\mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$, is star-shaped with respect to $(1, 0)$ but not convex. A ring is not star-shaped (@fig:li-star-shaped).

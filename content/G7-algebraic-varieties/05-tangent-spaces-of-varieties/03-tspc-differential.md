@@ -10,6 +10,9 @@ Let $\varphi : X \to Y$ be a morphism of quasi-projective varieties with $\varph
 The **differential of a morphism** $\varphi : X \to Y$ at $p$ is the linear map $d_p\varphi : T_pX \to T_{\varphi(p)}Y$ that is dual to the map $\mathfrak{m}_{\varphi(p)}/\mathfrak{m}_{\varphi(p)}^2 \to \mathfrak{m}_p/\mathfrak{m}_p^2$ of $\varphi^*$. For derivations it is $D \mapsto D \circ \varphi^*$.
 :::
 
+::: lean def:tspc-differential
+:::
+
 In coordinates we get the usual matrix. Let $X \subseteq \mathbb{A}^m$ and $Y \subseteq \mathbb{A}^n$ be affine, and let $\varphi = (\varphi_1, \dots, \varphi_n)$ with polynomials $\varphi_j$. The derivation $D_v$ takes the pullback $\varphi_j$ of the coordinate $y_j$ to $d_p\varphi_j(v)$. So
 $$ d_p\varphi(v) = \big( d_p\varphi_1(v), \dots, d_p\varphi_n(v) \big) = \left( \frac{\partial \varphi_j}{\partial x_i}(p) \right) v . $$ {#eq:tspc-jacobian}
 The definition shows that this vector lies in $T_{\varphi(p)}Y$, and that another choice of the polynomials $\varphi_j$ gives the same map on $T_pX$. For $Y = \mathbb{A}^1$ and a polynomial $f$ we get $d_pf$ from @eq:tspc-linear-part again.

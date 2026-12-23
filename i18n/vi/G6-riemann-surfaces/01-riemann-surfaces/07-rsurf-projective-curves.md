@@ -1,7 +1,7 @@
 ---
 title: Đường cong phẳng xạ ảnh trơn
 source: content/G6-riemann-surfaces/01-riemann-surfaces/07-rsurf-projective-curves.md
-source_hash: "b4c02682"
+source_hash: "b50d6786"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ x F_x + y F_y + z F_z = d \, F . $$ {#eq:rsurf-euler}
 
 ::: definition def:rsurf-projective-curve (Đường cong phẳng xạ ảnh trơn)
 Cho $F(x, y, z)$ là một đa thức thuần nhất bậc $d \ge 1$, và cho $C$ là tập không điểm của nó trong $\mathbb{P}^2$. Tập $C$ là một **đường cong phẳng xạ ảnh trơn** nếu $F_x$, $F_y$ và $F_z$ không có không điểm chung trong $\mathbb{C}^3 \setminus \{ 0 \}$.
+:::
+
+::: lean def:rsurf-projective-curve
 :::
 
 Theo @eq:rsurf-euler, một không điểm chung của ba đạo hàm riêng là một không điểm của $F$. Vậy điều kiện nói rằng $C$ không có điểm kỳ dị.
@@ -50,6 +53,9 @@ $$ F_x = 3 x^2 y + z^3 , \qquad F_y = x^3 + 3 y^2 z , \qquad F_z = y^3 + 3 z^2 x
 Cho $(x, y, z)$ là một không điểm chung. Nếu $x = 0$ thì $F_x = z^3$ cho $z = 0$, rồi $F_z = y^3$ cho $y = 0$. Các phương trình bất biến qua phép dịch vòng $x \mapsto y \mapsto z \mapsto x$, nên $y = 0$ hoặc $z = 0$ cũng dẫn tới $0$ theo cùng cách. Nếu $xyz \neq 0$ thì $z^3 = -3 x^2 y$, $x^3 = -3 y^2 z$ và $y^3 = -3 z^2 x$. Nhân lại cho $(xyz)^3 = -27 (xyz)^3$, nên $28 (xyz)^3 = 0$, mâu thuẫn.
 :::
 
+::: lean prop:rsurf-fermat-klein-smooth
+:::
+
 Trên trường $\mathbb{F}_p$ có $p$ phần tử, cùng chứng minh đó đúng khi $28 \neq 0$, nghĩa là khi $p \neq 2, 7$. Với $p = 7$ chứng minh không còn đúng, và đường bậc bốn Klein có điểm kỳ dị $(1 : 2 : 4)$ trên $\mathbb{F}_7$: tại đó $F = 98$, $F_x = 70$, $F_y = 49$ và $F_z = 56$, tất cả đều chia hết cho $7$. Vì $\mathbb{P}^2(\mathbb{F}_p)$ có $p^2 + p + 1$ điểm, máy tính tìm được những điểm như vậy bằng cách duyệt.
 
 ::: algorithm alg:rsurf-singular (Điểm và điểm kỳ dị trên một trường hữu hạn)
@@ -58,6 +64,9 @@ Trên trường $\mathbb{F}_p$ có $p$ phần tử, cùng chứng minh đó đú
 3. Với mỗi điểm, tính $F$, $F_x$, $F_y$ và $F_z$ modulo $p$.
 4. Giữ lại các điểm có $F = 0$, và trong số đó các điểm mà tại đó ba đạo hàm riêng triệt tiêu.
 5. trả về số điểm của $C$ trên $\mathbb{F}_p$ và danh sách các điểm kỳ dị.
+:::
+
+::: lean alg:rsurf-singular
 :::
 
 Gói Go `continuation` thực hiện @alg:rsurf-singular. Với đường bậc bốn Klein, nó tìm được $3$, $4$, $6$ và $8$ điểm trên $\mathbb{F}_2$, $\mathbb{F}_3$, $\mathbb{F}_5$ và $\mathbb{F}_7$. Nó không tìm thấy điểm kỳ dị nào trên $\mathbb{F}_2$, $\mathbb{F}_3$ và $\mathbb{F}_5$, và tìm được một điểm kỳ dị duy nhất $(1 : 2 : 4)$ trên $\mathbb{F}_7$. @fig:rsurf-fermat và @fig:rsurf-klein vẽ các điểm thực của các đường cong trong bản đồ $z = 1$.

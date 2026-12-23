@@ -1,7 +1,7 @@
 ---
 title: "Trở lại phép nổ"
 source: content/G13-schemes/09-line-bundles-and-divisors/09-lbd-blow-up.md
-source_hash: "c7c5ee2f"
+source_hash: "c915d1ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $Z$ là một lược đồ con đóng của $X$ với bó iđêan $\mathcal{I}$, và cho $f : T \to X$ là một cấu xạ. Ta viết $\mathcal{I}\mathcal{O}_T$ cho bó iđêan của lược đồ con đóng $f^{-1}(Z) = Z \times_X T$. Trên các tập afin, đó là iđêan $IC$ với $A \to C$ và $I \subseteq A$. Nó là ảnh của $f^\ast\mathcal{I} \to \mathcal{O}_T$. Hai bó này có thể khác nhau, như ví dụ dưới đây cho thấy.
 
-::: theorem thm:lbd-blow-up (Tính chất phổ dụng của phép nổ)
+::: theorem thm:lbd-blow-up (Tính chất phổ dụng của phép nổ) {lean="none: phát biểu dùng các phép nổ, mà Mathlib không có"}
 Cho $X$ là một lược đồ Noether, $Z$ là một lược đồ con đóng với bó iđêan $\mathcal{I}$, và $b : \operatorname{Bl}_Z X \to X$ là phép nổ.
 
 1. Ước ngoại lệ $b^{-1}(Z)$ là một ước Cartier hữu hiệu trên $\operatorname{Bl}_Z X$.

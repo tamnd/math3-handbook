@@ -17,6 +17,9 @@ $$ \langle r, \omega \rangle = \sum_{p \in X} \operatorname{Res}_p(r_p \, \omega
 The *residue pairing* of $H^1(D)$ and $\Omega(D)$ is the bilinear map that sends the class of $r$ and $\omega \in \Omega(D)$ to $\langle r, \omega \rangle$.
 :::
 
+::: lean def:rroc-residue-pairing
+:::
+
 The sum is finite, since both $r_p$ and $\omega$ are holomorphic at all but finitely many points. The pairing is well defined on classes. Let $\omega \in \Omega(D)$. If $r \in \mathcal{R}(D)$, then $r_p \omega$ has order at least $- D(p) + D(p) = 0$ at $p$, so it has no residue. If $r = f \in \mathcal{M}(X)$, then $\langle f, \omega \rangle$ is the sum of all residues of the meromorphic differential $f \omega$, which is $0$ by @thm:sdf-residue-theorem.
 
 One family is used again and again. Let $\omega \neq 0$, let $k = \operatorname{ord}_p \omega$, and let $z$ be a chart centred at $p$. The *test family* of $\omega$ at $p$ has the germ $z^{-k - 1}$ at $p$ and $0$ elsewhere. Since $\omega = (a z^k + \cdots) \, dz$ with $a \neq 0$, its pairing with $\omega$ is $a \neq 0$.

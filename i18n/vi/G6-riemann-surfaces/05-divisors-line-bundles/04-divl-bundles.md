@@ -1,7 +1,7 @@
 ---
 title: "Phân thớ đường chỉnh hình"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/04-divl-bundles.md
-source_hash: "0df16ffe"
+source_hash: "28f6c399"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ G4 đã định nghĩa các phân thớ vectơ thực với các hàm chuyển t
 Một **phân thớ đường chỉnh hình** trên một mặt Riemann $X$ là một tập $L$ cùng một ánh xạ $\pi \colon L \to X$ sao cho mỗi thớ $L_p = \pi^{-1}(p)$ là một không gian vectơ phức có số chiều $1$. Ngoài ra, tập đó đi kèm một phủ mở $(U_i)$ của $X$ và các song ánh $\Phi_i \colon \pi^{-1}(U_i) \to U_i \times \mathbb{C}$. Mỗi $\Phi_i$ ánh xạ $L_p$ một cách tuyến tính lên $\{ p \} \times \mathbb{C}$, và
 $$ \Phi_i \circ \Phi_j^{-1}(p, v) = (p, g_{ij}(p) \, v) , \qquad p \in U_i \cap U_j , $$ {#eq:divl-transition}
 với các hàm chỉnh hình $g_{ij} \colon U_i \cap U_j \to \mathbb{C} \setminus \{ 0 \}$, gọi là các hàm chuyển.
+:::
+
+::: lean def:divl-line-bundle
 :::
 
 Đây là quy ước của @def:vbd-transition: $g_{ij}$ đi từ tọa độ trên $U_j$ sang tọa độ trên $U_i$ (@fig:divl-transition). Các hàm chuyển thỏa mãn

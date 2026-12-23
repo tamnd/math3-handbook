@@ -9,6 +9,9 @@ The **heat kernel** on $\mathbb{R}^n$ is the family of functions
 $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad \text{with } \hat K_t(\xi) = e^{-4\pi^2 t |\xi|^2} . $$ {#eq:fpde-heat-kernel}
 :::
 
+::: lean def:fpde-heat-kernel
+:::
+
 ::: proposition prop:fpde-heat-good-kernel (The heat kernel is a good kernel)
 1. $K_t > 0$ and $\int_{\mathbb{R}^n} K_t = 1$ for each $t > 0$.
 2. For each $\delta > 0$, $\int_{|x| \ge \delta} K_t(x) \, dx \to 0$ as $t \to 0$.
@@ -18,6 +21,9 @@ $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad 
 
 ::: proof
 The integral is $\hat K_t(0) = 1$. In part 2 the substitution $x = \sqrt t \, z$ gives $\int_{|z| \ge \delta/\sqrt t} K_1(z) \, dz$, the tail of an integrable function. For part 3, both sides have the transform $e^{-4\pi^2 (s + t) |\xi|^2}$ by @thm:ftr-convolution, and both sides are continuous, so @cor:ftr-injective gives equality everywhere. For part 4, $\partial_j^2 K_t = \big( \frac{x_j^2}{4t^2} - \frac{1}{2t} \big) K_t$, and the sum over $j$ is $\big( \frac{|x|^2}{4t^2} - \frac{n}{2t} \big) K_t = \partial_t K_t$.
+:::
+
+::: lean prop:fpde-heat-good-kernel
 :::
 
 @fig:fpde-heat shows the kernel on the line. The width grows like $\sqrt t$.

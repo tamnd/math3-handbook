@@ -6,7 +6,7 @@ title: The reduced structure and the image
 
 To define a closed subscheme of a scheme $X$ we give an ideal for each affine open set. The ideals must agree on smaller sets.
 
-::: lemma lem:fpr-ideals (Closed subschemes from ideals)
+::: lemma lem:fpr-ideals (Closed subschemes from ideals) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme. For each affine open set $U$ let $I_U$ be an ideal of $\mathcal{O}_X(U)$ such that $I_{U_f} = I_U\,\mathcal{O}_X(U)_f$ for each $f \in \mathcal{O}_X(U)$.
 
 1. There is exactly one closed subscheme $i : Z \to X$ with $i^{-1}(U) = \operatorname{Spec}\mathcal{O}_X(U)/I_U$ for each affine open set $U$.
@@ -24,7 +24,7 @@ By @cor:fpr-closed-pieces each closed subscheme comes from such a family of idea
 
 ## The reduced structure
 
-::: proposition prop:fpr-reduced (The reduced structure on a closed set)
+::: proposition prop:fpr-reduced (The reduced structure on a closed set) {lean="none: the proof is long and is left to a later pass"}
 Let $Z$ be a closed subset of a scheme $X$. There is exactly one reduced closed subscheme of $X$ with the underlying set $Z$. On an affine open set $U$ its ideal is
 $$ I_U = \{ a \in \mathcal{O}_X(U) : a(x) = 0 \text{ for all } x \in Z \cap U \} . $$ {#eq:fpr-vanishing}
 Let $T$ be a reduced scheme and $g : T \to X$ a morphism with $g(T) \subseteq Z$. Then $g$ factors through this closed subscheme in exactly one way.
@@ -53,7 +53,7 @@ Now we can compare the two orders in the definition of an immersion. Let $i : Z 
 
 The image of a morphism is a set. We look for a closed subscheme that contains the image and that is as small as possible. We call a morphism $g : T \to X$ *quasi-compact* if $g^{-1}(U)$ is quasi-compact for each affine open set $U$ of $X$. Chapter 5 studies these morphisms. If $T$ and $X$ are affine, then $g^{-1}(U) = T \times_X U$ is affine by @lem:fpr-affine, so $g$ is quasi-compact.
 
-::: proposition prop:fpr-image (The scheme-theoretic image)
+::: proposition prop:fpr-image (The scheme-theoretic image) {lean="none: the proof is long and is left to a later pass"}
 Let $g : T \to X$ be a quasi-compact morphism. The ideals $I_U = \ker\big(\mathcal{O}_X(U) \to \Gamma(g^{-1}(U), \mathcal{O}_T)\big)$ define a closed subscheme $Z$ of $X$.
 
 1. The morphism $g$ factors through $Z$. If $g$ factors through a closed subscheme $Z'$, then $Z \to X$ factors through $Z'$.

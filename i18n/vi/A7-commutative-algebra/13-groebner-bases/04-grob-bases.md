@@ -1,7 +1,7 @@
 ---
 title: "Cơ sở Gröbner"
 source: content/A7-commutative-algebra/13-groebner-bases/04-grob-bases.md
-source_hash: "c1e6a880"
+source_hash: "c61fe8ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phép chia cho $xy - 1$ và $y^2 - 1$ bỏ sót $x - y$, vì $x$ không phải l
 
 ::: definition def:grob-basis (Cơ sở Gröbner)
 Cố định một thứ tự đơn thức, và cho $I$ là một iđêan của $P$. Một **cơ sở Gröbner** của $I$ là một tập hữu hạn $G$ các phần tử khác không của $I$ mà các đơn thức cao nhất của chúng sinh ra $\operatorname{in}(I)$.
+:::
+
+::: lean def:grob-basis
 :::
 
 Theo A4, @lem:noeth-monomial-membership, điều kiện này nói rằng với mọi $f \in I$ khác không, có một $\mathrm{LM}(g)$ với $g \in G$ chia hết $\mathrm{LM}(f)$. Tập rỗng là cơ sở Gröbner của $(0)$, và $\{1\}$ là một cơ sở Gröbner của $P$. Một iđêan chính khác không $(g)$ có cơ sở Gröbner $\{g\}$, vì $\mathrm{LM}(hg) = \mathrm{LM}(h)\,\mathrm{LM}(g)$. Tập $\{xy - 1, y^2 - 1\}$ không phải là một cơ sở Gröbner của iđêan mà nó sinh ra. Định nghĩa này phụ thuộc vào thứ tự.
@@ -27,6 +30,9 @@ Cố định một thứ tự đơn thức, và cho $I$ là một iđêan của 
 *Phần 2.* Cho $f \in I$, và chia $f$ cho các phần tử của cơ sở Gröbner $G$, với phần dư $r$. Khi đó $r = f - \sum_i q_i g_i$ nằm trong $I$. Nếu $r \ne 0$, thì $\mathrm{LM}(r) \in \operatorname{in}(I)$ chia hết cho một $\mathrm{LM}(g_i)$ nào đó, trái với tính chất 1 của @thm:grob-division. Vậy $r = 0$, và $f$ nằm trong iđêan sinh bởi $G$.
 :::
 
+::: lean prop:grob-exists
+:::
+
 A4 dùng lập luận này với thứ tự lex để chứng minh định lý cơ sở Hilbert (@prop:noeth-leading-terms). Nó không cho phương pháp nào để tìm $G$, vì $\operatorname{in}(I)$ liên quan đến mọi phần tử của $I$.
 
 ::: proposition prop:grob-unique-remainder (Phần dư là duy nhất)
@@ -42,6 +48,9 @@ Chia $f$ cho $G$, với phần dư $r$. Khi đó $f - r \in I$ theo @eq:grob-div
 Giả sử $r'$ cũng có hai tính chất ấy. Khi đó $r - r' = (f - r') - (f - r)$ nằm trong $I$. Nếu nó khác $0$, đơn thức cao nhất của nó nằm trong $\operatorname{in}(I)$. Nhưng đơn thức này xuất hiện trong $r$ hoặc trong $r'$, mâu thuẫn. Vậy $r = r'$. Điều này chứng minh phần 1. Phần dư có hai tính chất ấy với mọi thứ tự của $G$, và điều đó chứng minh phần 2.
 :::
 
+::: lean prop:grob-unique-remainder
+:::
+
 Phần 1 không nhắc đến $G$. Vậy $r$ chỉ phụ thuộc vào $f$, $I$ và thứ tự đơn thức, và ta gọi nó là *phần dư của $f$ modulo $I$*.
 
 ::: corollary cor:grob-membership (Tính thuộc iđêan)
@@ -50,6 +59,9 @@ Cho $G$ là một cơ sở Gröbner của $I$, và cho $f, f' \in P$. Khi đó $
 
 ::: proof
 Cho $r, r'$ là hai phần dư. Nếu $r = r'$, thì $f - f' = (f - r) - (f' - r')$ nằm trong $I$. Nếu $f - f' \in I$, thì $f - r'$ cũng nằm trong $I$, nên $r'$ có cả hai tính chất của phần dư của $f$, và $r' = r$. Với $f' = 0$ ta có $r' = 0$, và đó là khẳng định thứ nhất.
+:::
+
+::: lean cor:grob-membership
 :::
 
 ## Một cầu thang

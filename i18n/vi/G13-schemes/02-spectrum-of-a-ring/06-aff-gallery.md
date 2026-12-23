@@ -1,7 +1,7 @@
 ---
 title: "Một phòng trưng bày"
 source: content/G13-schemes/02-spectrum-of-a-ring/06-aff-gallery.md
-source_hash: "0a9cc81f"
+source_hash: "6aaa2084"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Mỗi tập mở cơ bản $D(f)$ là một lược đồ afin. Trên đường 
 Mặt phẳng bỏ đi gốc tọa độ như hợp của hai tập mở cơ bản. Trên $D(x)$ các hàm có thể có mẫu số là một lũy thừa của $x$, và trên $D(y)$ là một lũy thừa của $y$. Một hàm trên hợp nằm trong cả hai vành, và khi đó nó không có mẫu số.
 :::
 
-::: proposition prop:aff-punctured (Mặt phẳng bỏ đi một điểm không phải là afin)
+::: proposition prop:aff-punctured (Mặt phẳng bỏ đi một điểm không phải là afin) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $k$ là một trường, cho $X = \operatorname{Spec} k[x, y]$, cho $o$ là điểm $(x, y)$, và cho $U = X \setminus \{o\}$ với bó $\mathcal{O}_U = \mathcal{O}_X|_U$.
 
 1. Phép thu hẹp $k[x, y] = \Gamma(X, \mathcal{O}_X) \to \Gamma(U, \mathcal{O}_U)$ là một đẳng cấu.

@@ -22,10 +22,16 @@ So each ball $B_d(x, \varepsilon)$ contains a basic set at $x$. Conversely, let 
 Part 3. The same two estimates, with $x_i$ and $x_j$ in place of $x$ and $y$, show that $d(x_i, x_j) \to 0$ exactly when each $p_k(x_i - x_j) \to 0$.
 :::
 
+::: lean thm:lcvx-frechet-metric
+:::
+
 The metric is not a norm, since $d \le 1$ on all of $X$. Replacing $p_k$ by $\max_{j \le k} p_j$ gives the same topology and an increasing family.
 
 ::: definition def:lcvx-frechet (Fréchet space)
 A **Fréchet space** is a locally convex space whose topology comes from a sequence $p_1, p_2, \ldots$ of seminorms, and which is complete: each sequence $(x_j)$ with $p_k(x_i - x_j) \to 0$ as $i, j \to \infty$ for each $k$ converges in $X$.
+:::
+
+::: lean def:lcvx-frechet
 :::
 
 By @thm:lcvx-frechet-metric, a Fréchet space is a complete metric space with the invariant metric @eq:lcvx-metric.
@@ -46,6 +52,9 @@ Let $X$ and $Y$ be Fréchet spaces with the families $(p_k)$ and $(q_l)$.
 
 1. A continuous linear map $T$ of $X$ onto $Y$ maps open sets to open sets. So a continuous linear bijection $T : X \to Y$ has a continuous inverse.
 2. Let $T_j : X \to Y$ be continuous linear maps such that $T_j x$ converges for each $x \in X$. Then $T x = \lim_j T_j x$ is a continuous linear map. For each $l$ there are a $C$ and a $k$ with $q_l(T_j x) \le C \max_{i \le k} p_i(x)$ for all $j$ and $x$.
+:::
+
+::: lean thm:lcvx-frechet-baire
 :::
 
 The proofs of Chapter 5 go through with basic sets in place of balls, and we do not repeat them. In the proof of @thm:omap-open-mapping, step 1 applies the theorem of Baire in $Y$ to the closures of the sets $n \, T(V)$, for a convex balanced basic set $V$ at $0$. Step 2 uses only the completeness of $X$. For part 2, the sets

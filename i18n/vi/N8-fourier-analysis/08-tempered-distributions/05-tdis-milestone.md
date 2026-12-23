@@ -1,7 +1,7 @@
 ---
 title: "Cột mốc"
 source: content/N8-fourier-analysis/08-tempered-distributions/05-tdis-milestone.md
-source_hash: "0ee1227b"
+source_hash: "34ff5fa3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Trong Chương 5, phép biến đổi ánh xạ $L^1(\mathbb{R}^n)$ vào các h�
 3. Nếu $T$ là một hàm trong $L^1(\mathbb{R}^n)$, thì $\hat T$ là hàm $\hat T(\xi) = \int T(x) e^{-2\pi i x \cdot \xi} \, dx$.
 :::
 
+::: lean thm:tdis-isomorphism
+:::
+
 ::: theorem thm:tdis-l2-restriction (Hạn chế trên $L^2$)
 Cho $T \in \mathcal{S}'(\mathbb{R}^n)$. Khi đó $T \in L^2(\mathbb{R}^n)$ khi và chỉ khi $\hat T \in L^2(\mathbb{R}^n)$. Hạn chế của $T \mapsto \hat T$ trên $L^2(\mathbb{R}^n)$ là toán tử unita $\mathcal{F}$ của @thm:plch-plancherel, và $\langle \hat T, \hat S \rangle = \langle T, S \rangle$ với $T, S \in L^2(\mathbb{R}^n)$.
+:::
+
+::: lean thm:tdis-l2-restriction
 :::
 
 Chứng minh của cả hai định lý có năm bước.

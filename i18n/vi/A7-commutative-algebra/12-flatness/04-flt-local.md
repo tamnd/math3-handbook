@@ -1,7 +1,7 @@
 ---
 title: "Phẳng và tự do địa phương"
 source: content/A7-commutative-algebra/12-flatness/04-flt-local.md
-source_hash: "5ccdc965"
+source_hash: "df2bf2c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Với một $A$-môđun $M$, các điều sau tương đương.
 3. Môđun $M_{\mathfrak{m}}$ phẳng trên $A_{\mathfrak{m}}$ với mọi iđêan tối đại $\mathfrak{m}$.
 :::
 
+::: lean prop:flt-local
+:::
+
 Chứng minh là @exr:flt-local. Nó dựa trên hai sự kiện. Một $A_{\mathfrak{p}}$-môđun $N$ có $N \otimes_{A_{\mathfrak{p}}} M_{\mathfrak{p}} \cong N \otimes_A M$, và một ánh xạ là đơn ánh ngay khi nó là đơn ánh tại mọi iđêan tối đại (@prop:lclz-exact-local).
 
 ## Các môđun phẳng trên một vành địa phương
@@ -32,6 +35,9 @@ Cho $(A, \mathfrak{m})$ là một vành địa phương và $M$ là một $A$-m�
 Cho $x_1, \dots, x_n$ là một tập sinh tối tiểu. Theo A6, @prop:jrad-minimal-generators, ảnh của nó là một cơ sở của $M/\mathfrak{m}M$ trên $A/\mathfrak{m}$. Cho $\sum_i a_i x_i = 0$. Theo @thm:flt-equational hệ thức này là tầm thường, nên dưới dạng ma trận $x = By$ với $aB = 0$. Các $x_i$ sinh ra $M$, nên $y = Cx$ với một ma trận $C$ trên $A$, và $x = BCx$. Theo môđun $\mathfrak{m}$, các phần tử của $x$ độc lập tuyến tính, nên $BC$ rút gọn thành ma trận đơn vị. Do đó $\det(BC) \equiv 1 \pmod{\mathfrak{m}}$ là phần tử khả nghịch, và $BC$ khả nghịch. Từ $a(BC) = (aB)C = 0$ ta có $a = 0$. Vậy các $x_i$ độc lập tuyến tính, và chúng tạo thành một cơ sở.
 :::
 
+::: lean thm:flt-local-free
+:::
+
 Môđun phải là hữu hạn sinh. Trên $\mathbb{Z}_{(p)}$, môđun $\mathbb{Q}$ là phẳng mà không tự do: hai phần tử bất kỳ của nó phụ thuộc tuyến tính, và nó không được sinh bởi một phần tử.
 
 ## Các môđun phẳng có trình bày hữu hạn
@@ -40,6 +46,9 @@ Một môđun $M$ có trình bày hữu hạn khi có một dãy khớp $A^m \to
 
 ::: definition def:flt-locally-free (Môđun tự do địa phương)
 Một $A$-môđun $M$ là một **môđun tự do địa phương** khi $M_{\mathfrak{p}}$ là một $A_{\mathfrak{p}}$-môđun tự do với mọi iđêan nguyên tố $\mathfrak{p}$. Nó là tự do địa phương có hạng $r$ khi $M_{\mathfrak{p}} \cong A_{\mathfrak{p}}^r$ với mọi iđêan nguyên tố $\mathfrak{p}$.
+:::
+
+::: lean def:flt-locally-free
 :::
 
 Chỉ cần biết rằng $M_{\mathfrak{m}}$ tự do với các iđêan tối đại $\mathfrak{m}$ là đủ, vì $M_{\mathfrak{p}}$ là một địa phương hóa của $M_{\mathfrak{m}}$ khi $\mathfrak{p} \subseteq \mathfrak{m}$.
@@ -64,6 +73,9 @@ Cho $r \ge 0$, và đặt $\operatorname{Fitt}_{-1}(M) = 0$. Một $A$-môđun h
 *Các iđêan Fitting.* Chúng không phụ thuộc vào các phần tử sinh (A6, @thm:talg-fitting-invariant), và $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$, vì phép địa phương hóa bảo toàn các hệ thức (@sec:lclz-nakayama). Nếu $M_{\mathfrak{p}} \cong A_{\mathfrak{p}}^r$ với mọi $\mathfrak{p}$, thì không có hệ thức nào trên một cơ sở. Vậy $\operatorname{Fitt}_{r - 1}(M)A_{\mathfrak{p}} = 0$ và $\operatorname{Fitt}_r(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$ với mọi $\mathfrak{p}$. Theo @prop:lclz-exact-local, $\operatorname{Fitt}_{r - 1}(M) = 0$. Iđêan $\operatorname{Fitt}_r(M)$ không nằm trong iđêan nguyên tố nào, nên nó là $A$.
 
 Ngược lại, cho $\operatorname{Fitt}_r(M) = A$ và $\operatorname{Fitt}_{r - 1}(M) = 0$. Theo @prop:lclz-fitting-generators, $M_{\mathfrak{p}}$ được sinh bởi $r$ phần tử. Với $r = 0$ nó bằng không. Với $r \ge 1$, iđêan $\operatorname{Fitt}_{r - 1}(M_{\mathfrak{p}}) = 0$ được sinh bởi các hệ số của mọi hệ thức giữa $r$ phần tử này. Vậy không có hệ thức nào ngoài hệ thức không, và $M_{\mathfrak{p}} \cong A_{\mathfrak{p}}^r$.
+:::
+
+::: lean prop:flt-projective
 :::
 
 Cho $M$ có trình bày hữu hạn và phẳng. Khi đó $M$ có một cơ sở không chỉ tại mỗi iđêan nguyên tố $\mathfrak{p}$ mà cả ở gần nó. Cho $x_1, \dots, x_r \in M$ cho một cơ sở của $M_{\mathfrak{p}}$. Đối hạt nhân $C$ của $A^r \to M$, $e_i \mapsto x_i$, là hữu hạn sinh, và $C_{\mathfrak{p}} = 0$. Vậy một $f \notin \mathfrak{p}$ nào đó linh hóa $C$, và $A_f^r \to M_f$ là toàn ánh. Môđun $M_f$ là xạ ảnh, nên ánh xạ này chẻ ra. Do đó hạt nhân $K$ của nó là hữu hạn sinh, và $K_{\mathfrak{p}} = 0$. Vậy một $g \notin \mathfrak{p}$ nào đó linh hóa $K$, và $M_{fg} \cong A_{fg}^r$. Nhiều sách định nghĩa tự do địa phương bằng một cơ sở trên một tập mở $D(h)$ quanh mỗi điểm. Với các môđun có trình bày hữu hạn, hai định nghĩa trùng nhau.

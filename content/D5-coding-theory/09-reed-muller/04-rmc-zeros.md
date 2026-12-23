@@ -34,6 +34,9 @@ with polynomials $h_j$ in $x_1, \dots, x_{m-1}$. Then $\deg h_t \le d - t$.
 Fix a point $x' \in \mathbb{F}_q^{m-1}$ and count the zeros $(x', x_m)$. If $h_t(x') = 0$, there are at most $q$ of them. By the induction hypothesis this happens for at most $(d - t) q^{m-2}$ points $x'$. If $h_t(x') \ne 0$, then $f(x', x_m)$ is a polynomial of degree $t$ in $x_m$, so it has at most $t$ zeros. There are at most $q^{m-1}$ such points. In all, there are at most $(d - t) q^{m-2} \cdot q + t q^{m-1} = d q^{m-1}$ zeros.
 :::
 
+::: lean prop:rmc-zeros-q
+:::
+
 For $d \le q$ the bound is sharp. Take $d$ different elements $\alpha_1, \dots, \alpha_d$ of $\mathbb{F}_q$ and the polynomial $(x_1 - \alpha_1) \cdots (x_1 - \alpha_d)$. For $d \ge q$ the bound says nothing, since there are only $q^m$ points. And a nonzero polynomial can then vanish everywhere: $x_1^q - x_1$ does.
 
 ::: example ex:rmc-two-bounds (The two bounds side by side)

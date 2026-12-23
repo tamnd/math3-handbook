@@ -4,7 +4,7 @@ title: Projective morphisms
 
 ## Definition and the milestone
 
-::: definition def:prj-projective (Projective morphism)
+::: definition def:prj-projective (Projective morphism) {lean="none: the definition uses projective space over a ring as a scheme, which Mathlib does not have"}
 A morphism $f : X \to S$ is a **projective morphism** if for some $n \ge 0$ it is a composite
 $$ X \xrightarrow{\ i\ } \mathbb{P}^n_S \xrightarrow{\ \pi\ } S $$ {#eq:prj-factor}
 with a closed immersion $i$ and the projection $\pi$. We then say that $X$ is *projective over* $S$. For $S = \operatorname{Spec} A$ we say "projective over $A$".
@@ -16,7 +16,7 @@ As @fig:prj-factor shows, $i$ gives coordinates on $X$. The definition asks only
 A projective morphism. The scheme $X$ is a closed part of $\mathbb{P}^n_S$, and $f$ is the projection. The fibre of $X$ over a point $s$ is a closed subscheme of the projective space over $\kappa(s)$.
 :::
 
-::: theorem thm:prj-projective-proper (Projective morphisms are proper)
+::: theorem thm:prj-projective-proper (Projective morphisms are proper) {lean="none: the statement uses projective morphisms, which this library has not stated yet"}
 Every projective morphism is proper.
 :::
 
@@ -26,7 +26,7 @@ The closed immersion $i$ is proper (@prop:vlc-finite-proper), and $\pi$ is prope
 
 This is the main result of the first half of the volume. It gives many proper morphisms, and the test is to find homogeneous equations. By @prop:vlc-image each morphism from a projective scheme over $S$ to a separated scheme over $S$ has a closed image.
 
-::: corollary cor:prj-projective-affine (Projective schemes over a ring)
+::: corollary cor:prj-projective-affine (Projective schemes over a ring) {lean="none: the statement uses projective morphisms, which this library has not stated yet"}
 Consider the graded $A$-algebras $S_\bullet$ that finitely many elements of degree $1$ generate over $S_0$ and for which $A \to S_0$ is surjective. A scheme $X$ over $A$ is projective over $A$ if and only if $X \cong \operatorname{Proj} S_\bullet$ for one of them.
 :::
 
@@ -42,7 +42,7 @@ In place of $\mathbb{P}^n_S$, Grothendieck allows projective bundles of quasi-co
 
 A product of two projective spaces is not a projective space. But it is a closed subscheme of a larger one. Let $N = (m + 1)(n + 1) - 1$, and let $z_{ij}$ with $0 \le i \le m$ and $0 \le j \le n$ be the coordinates on $\mathbb{P}^N$.
 
-::: proposition prop:prj-segre (Segre embedding and rules for projective morphisms)
+::: proposition prop:prj-segre (Segre embedding and rules for projective morphisms) {lean="none: the statement uses projective morphisms, which this library has not stated yet"}
 Let $S$ be a scheme.
 
 1. The rule $\big( (x_i), (y_j) \big) \mapsto (x_iy_j)$ defines a closed immersion $\sigma : \mathbb{P}^m_S \times_S \mathbb{P}^n_S \to \mathbb{P}^N_S$. Its image is the closed subscheme with the equations

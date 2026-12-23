@@ -1,7 +1,7 @@
 ---
 title: "Trọng và không gian trọng"
 source: content/A9-lie-algebras/06-root-space-decomposition/03-rtsp-weights.md
-source_hash: "21ebb3d8"
+source_hash: "8c2bb08d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ $$ V_\mu = \{v \in V : h v = \mu(h)v \ \text{ với mọi } h \in H\} . $$
 Hàm $\mu$ là một **trọng của môđun** $V$ đối với $H$ khi $V_\mu \neq 0$.
 :::
 
+::: lean def:rtsp-weight
+:::
+
 ::: definition def:rtsp-weight-space (Không gian trọng)
 Nếu $\mu$ là một trọng của $V$ đối với $H$, thì $V_\mu$ là **không gian trọng** của $\mu$. Số $\dim V_\mu$ là bội của trọng $\mu$.
+:::
+
+::: lean def:rtsp-weight-space
 :::
 
 Vậy một trọng ghi lại các trị riêng của mọi $h \in H$ trên một vectơ riêng chung. Với $L = \mathfrak{sl}_2$ và $H = \mathbb{C}h$, ta biết một hàm $\mu$ khi biết số $\mu(h)$, và $V_\mu$ là không gian riêng của $h$ ứng với số này. Đây là không gian trọng của @def:sltw-weight.
@@ -65,6 +71,9 @@ Nếu $\alpha \neq 0$ và $x \in L_\alpha$, thì $x$ tác động lên $V$ như 
 Cho $x \in L_\alpha$, $v \in V_\mu$ và $h \in H$. Khi đó $h(xv) = [h, x]v + x(hv) = \alpha(h)xv + \mu(h)xv = (\mu + \alpha)(h)\,xv$. Vậy $xv \in V_{\mu + \alpha}$. Bao hàm thứ hai là bao hàm thứ nhất cho môđun phụ hợp.
 
 Cho $\alpha \neq 0$. Theo quy nạp $x^kV_\mu \subseteq V_{\mu + k\alpha}$. Các hàm $\mu, \mu + \alpha, \mu + 2\alpha, \dots$ đều khác nhau, và $V$ có hữu hạn trọng. Vậy $x^kV_\mu = 0$ với $k$ lớn. Một $k$ dùng được cho mọi trọng $\mu$, và $V$ là tổng của các không gian trọng của nó. Vậy $x^k = 0$ trên $V$.
+:::
+
+::: lean prop:rtsp-additive
 :::
 
 @fig:rtsp-additivity cho thấy bao hàm thứ nhất cho $\alpha = \varepsilon_1 - \varepsilon_2$ trên $\mathbb{C}^3 \otimes \mathbb{C}^3$. Không gian $L_\alpha$ là đường thẳng của $E_{12}$, và $E_{12}$ đưa $e_2 \otimes e_2$ đến $e_1 \otimes e_2 + e_2 \otimes e_1$, có trọng $2\varepsilon_2 + \alpha = \varepsilon_1 + \varepsilon_2$.
@@ -137,6 +146,9 @@ Vậy $(\alpha + \beta)(h)\,\kappa(x, y) = 0$, và $\kappa(x, y) = 0$.
 2. Cho $x \in L_\alpha$ với $\kappa(x, y) = 0$ với mọi $y \in L_{-\alpha}$. Theo phần 1, $\kappa(x, L_\beta) = 0$ với mọi $\beta \neq -\alpha$. Vì $L$ là tổng của các không gian trọng của nó, $\kappa(x, L) = 0$. Dạng Killing của một đại số nửa đơn không suy biến (@thm:kill-cartan-semisimple), nên $x = 0$. Điều này chỉ ra rằng $x \mapsto \kappa(x, \,\cdot\,)$ là một ánh xạ đơn ánh $L_\alpha \to (L_{-\alpha})^*$, và $\dim L_\alpha \leq \dim L_{-\alpha}$. Cùng lập luận đó cho $-\alpha$ cho bất đẳng thức còn lại.
 
 3. Đây là phần 2 với $\alpha = 0$.
+:::
+
+::: lean prop:rtsp-orthogonality
 :::
 
 ::: check chk:rtsp-weights

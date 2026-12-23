@@ -1,7 +1,7 @@
 ---
 title: "Mã hóa bằng phép chia"
 source: content/D5-coding-theory/06-cyclic-codes/03-cycc-encoding.md
-source_hash: "81f952ec"
+source_hash: "acad764c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ là từ mã duy nhất có $k$ chữ cái cuối là $m_0, \dots, m_{k-1}$.
 
 ::: proof
 Đặt $\rho = x^r m \bmod g$ (@thm:pring-division). Khi đó $g$ chia hết $x^r m - \rho$, một đa thức có bậc nhỏ hơn $n$, nên $c$ là một từ mã. Đa thức $\rho$ bằng 0 hoặc có bậc nhỏ hơn $r$. Vậy các vị trí $r, \dots, n - 1$ chứa thông điệp. Hiệu của hai từ mã có cùng $k$ chữ cái cuối có bậc nhỏ hơn $r$ hoặc bằng 0. Vì $g$ chia hết hiệu đó, nó bằng 0.
+:::
+
+::: lean prop:cycc-encoding
 :::
 
 ::: example ex:cycc-encode (Một thông điệp bốn bit)
@@ -61,13 +64,16 @@ Một vết xước trên đĩa làm thay đổi các chữ cái nằm gần nha
 Cho $e \ne 0$ là một từ độ dài $n$, với các vị trí xếp trên một đường tròn. Độ dài của $e$ xem như một **cụm lỗi** là số $b$ nhỏ nhất sao cho có $b$ vị trí liên tiếp $i, i + 1, \dots, i + b - 1$, đọc theo modulo $n$, chứa mọi chữ cái khác không của $e$.
 :::
 
+::: lean def:cycc-burst
+:::
+
 Khi các vị trí đi qua chỗ từ $n - 1$ sang 0, ta còn gọi nó là một cụm lỗi cyclic (@fig:cycc-burst).
 
 ::: figure fig:cycc-burst {fig=d5-cycc-burst width=0.6}
 Một từ độ dài 15 có các chữ cái khác không tại các vị trí 13, 14 và 2. Nó là một cụm lỗi độ dài 5, trên các vị trí 13, 14, 0, 1, 2. Mã nhị phân với $g = 1 + x + x^4$ phát hiện mọi cụm lỗi có độ dài nhiều nhất là 4.
 :::
 
-::: proposition prop:cycc-burst (Mã cyclic phát hiện cụm lỗi) {lean="none: needs the cyclic shifts that move a burst to the front together with the degree of the generator polynomial; the proof is long"}
+::: proposition prop:cycc-burst (Mã cyclic phát hiện cụm lỗi) {lean="none: chứng minh cần các phép dịch vòng đưa một cụm lỗi lên đầu, cùng với bậc của đa thức sinh; chứng minh dài"}
 Cho $C$ là một mã cyclic $[n, k]_q$. Không có từ mã khác không nào là một cụm lỗi độ dài nhiều nhất $n - k$. Vậy $C$ phát hiện mọi cụm lỗi có độ dài nhiều nhất là $n - k$. Nếu $1 \le k < n$ thì có một từ mã là cụm lỗi độ dài $n - k + 1$.
 :::
 

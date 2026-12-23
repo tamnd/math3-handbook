@@ -6,7 +6,7 @@ title: Points
 
 In G7 a point is where a function gets a value in $k$. In a scheme the value $f(x)$ lies in the residue field $\kappa(x)$, which depends on $x$. We turn this into a morphism from the one-point scheme $\operatorname{Spec}\kappa(x)$. The local ring $\mathcal{O}_{X,x}$ gives a second, larger test scheme.
 
-::: proposition prop:schm-points (The two canonical maps of a point)
+::: proposition prop:schm-points (The two canonical maps of a point) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme and $x \in X$. Let $U = \operatorname{Spec} A$ be an affine open set that contains $x$, and let $\mathfrak{p} \subseteq A$ be the prime ideal of $x$.
 
 1. The homomorphism $A \to A_{\mathfrak{p}} = \mathcal{O}_{X,x}$ gives a morphism $j_x : \operatorname{Spec}\mathcal{O}_{X,x} \to X$. It does not depend on $U$. It is a homeomorphism onto the set of the points $y \in X$ with $x \in \overline{\{y\}}$, with the topology of a subset, and it is an isomorphism on stalks.

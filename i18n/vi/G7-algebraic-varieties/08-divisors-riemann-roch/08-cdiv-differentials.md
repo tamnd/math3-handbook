@@ -1,7 +1,7 @@
 ---
 title: "Vi phân"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/08-cdiv-differentials.md
-source_hash: "5a171f2f"
+source_hash: "b7092e9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Ngược lại, với $a \in k(x)[Y]$ đặt $\delta(a(x, y)) = a_x(x, y) - a_Y(
 
 ::: definition def:cdiv-differential (Vi phân hữu tỉ)
 Một **vi phân hữu tỉ** trên $C$ là một ánh xạ $k(C)$-tuyến tính từ không gian các phép đạo hàm của $k(C)$ vào $k(C)$. Với $f \in k(C)$ vi phân $df$ là ánh xạ $\delta \mapsto \delta(f)$.
+:::
+
+::: lean def:cdiv-differential
 :::
 
 Theo bổ đề, các vi phân hữu tỉ lập thành một không gian vectơ có số chiều $1$ trên $k(C)$. Ta có $d(fg) = f \, dg + g \, df$, và $dc = 0$ với $c \in k$. Nếu $dx \ne 0$ thì mọi vi phân hữu tỉ là $f \, dx$ với đúng một $f \in k(C)$. Trong đặc số $0$ ta có $dx \ne 0$ với mọi $x$ khác hằng, vì $k(C)$ tách được trên $k(x)$. Trong đặc số $p > 0$ ta có $d(x^p) = px^{p - 1}dx = 0$.
@@ -57,6 +60,9 @@ Cho $\omega = h \, dt$ tại $p$. Nếu $h$ có một cực điểm cấp $N$ t�
 
 ::: definition def:cdiv-residue (Thặng dư)
 Cho $\operatorname{char} k = 0$. **Thặng dư của vi phân hữu tỉ** $\omega = h \, dt$ tại $p$ là $\operatorname{Res}_p\omega = a_{-1}$, hệ số của $t^{-1}$ trong chuỗi Laurent của $h$ theo một phần tử đơn trị hóa $t$ tại $p$.
+:::
+
+::: lean def:cdiv-residue
 :::
 
 ::: lemma lem:cdiv-residue (Thặng dư không phụ thuộc vào $t$) {lean="none: Mathlib has Laurent series, but not the invariance of the residue under a change of the variable s = c_1 t + c_2 t^2 + ..."}

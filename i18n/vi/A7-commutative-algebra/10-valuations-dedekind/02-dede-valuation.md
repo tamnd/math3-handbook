@@ -1,7 +1,7 @@
 ---
 title: "Vành định giá"
 source: content/A7-commutative-algebra/10-valuations-dedekind/02-dede-valuation.md
-source_hash: "31996cd0"
+source_hash: "a86cf602"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong $\mathbb{Q}$, cố định một số nguyên tố $p$. Mỗi phân số k
 
 ::: definition def:dede-valuation-ring (Vành định giá)
 Cho $K$ là một trường. Một vành con $V$ của $K$ là một **vành định giá** của $K$ khi với mỗi $\alpha \in K$ khác không, ít nhất một trong hai phần tử $\alpha$, $\alpha^{-1}$ nằm trong $V$.
+:::
+
+::: lean def:dede-valuation-ring
 :::
 
 Khi đó $K$ là trường các thương của $V$, vì $\alpha = \alpha/1$ hoặc $\alpha = 1/\alpha^{-1}$. Vì vậy ta nói một miền nguyên là vành định giá khi nó là một vành định giá của trường các thương của nó. Trường $K$ là một vành định giá của chính nó. Vành $\mathbb{Z}$ thì không phải, vì nó không chứa $2/3$ và cũng không chứa $3/2$.
@@ -30,6 +33,9 @@ Cho $V$ là một vành định giá của $K$.
 4. Cho $\alpha \in K$ thỏa $\alpha^n + c_1\alpha^{n-1} + \dots + c_n = 0$ với $c_i \in V$ và $n \ge 1$. Nếu $\alpha \notin V$, thì $\alpha^{-1} \in V$. Nhân đẳng thức với $\alpha^{-(n-1)}$, ta được $\alpha = -(c_1 + c_2\alpha^{-1} + \dots + c_n\alpha^{-(n-1)}) \in V$, mâu thuẫn.
 :::
 
+::: lean prop:dede-valuation-local
+:::
+
 ## Định giá
 
 Trong trường hợp tổng quát, số mũ $n$ của $p^n a/b$ trở thành một phần tử của một nhóm có thứ tự. Một *nhóm abel sắp thứ tự* là một nhóm abel $\Gamma$ cùng một thứ tự toàn phần sao cho $\gamma \le \delta$ kéo theo $\gamma + \varepsilon \le \delta + \varepsilon$. Các ví dụ là $\mathbb{Z}$, $\mathbb{Q}$ và $\mathbb{R}$, cùng $\mathbb{Z}^2$ với thứ tự từ điển: $(i, j) < (i', j')$ khi $i < i'$, hoặc khi $i = i'$ và $j < j'$. Trong một nhóm như vậy, $n\gamma = 0$ với $n \ge 1$ buộc $\gamma = 0$, vì $\gamma > 0$ cho $n\gamma > 0$.
@@ -41,6 +47,9 @@ Cho $K$ là một trường và $\Gamma$ là một nhóm abel sắp thứ tự. 
 2. $v(\alpha + \beta) \ge \min(v(\alpha), v(\beta))$ nếu $\alpha + \beta \ne 0$.
 
 Nhóm con $v(K^\times)$ của $\Gamma$ là **nhóm giá trị** của $v$. Một **định giá rời rạc** là một định giá có nhóm giá trị $\mathbb{Z}$. Ta đặt $v(0) = \infty$, lớn hơn mọi phần tử của $\Gamma$.
+:::
+
+::: lean def:dede-valuation
 :::
 
 Ta có $v(1) = 0$ và $2v(-1) = v(1) = 0$, nên $v(-1) = 0$ và $v(-\alpha) = v(\alpha)$. Trong quy tắc 2, đẳng thức xảy ra khi hai giá trị khác nhau:
@@ -65,6 +74,9 @@ Mệnh đề tiếp theo nói rằng vành định giá và định giá là cù
 1. Hai quy tắc và $v(-1) = 0$ chỉ ra rằng $V$ là một vành con. Vì $v(\alpha^{-1}) = -v(\alpha)$, một trong hai phần tử $\alpha$, $\alpha^{-1}$ nằm trong $V$, và cả hai cùng nằm trong đó đúng khi $v(\alpha) = 0$. Iđêan tối đại của một vành địa phương là tập các phần tử không khả nghịch của nó.
 2. Quan hệ này không phụ thuộc vào các phần tử đại diện. Nó bắc cầu vì $V$ đóng với phép nhân, và phản đối xứng vì nếu $\beta/\alpha$ và $\alpha/\beta$ nằm trong $V$ thì chúng khả nghịch. Nó là toàn phần vì $V$ là một vành định giá, và nó tương thích với phép nhân. Với quy tắc 2, cho $v(\alpha) \le v(\beta)$. Khi đó $(\alpha + \beta)/\alpha = 1 + \beta/\alpha \in V$, nên $v(\alpha + \beta) \ge v(\alpha)$. Các phần tử có giá trị ít nhất là $v(1)$ là các phần tử của $V$.
 3. Theo phần 1, cả hai ánh xạ đều có hạt nhân $V^\times$, nên cả hai nhóm giá trị đều là $K^\times/V^\times$ khi xét như nhóm. Trong cả hai, $v(\alpha) \le v(\beta)$ nghĩa là $\beta/\alpha \in V$.
+:::
+
+::: lean prop:dede-value-group
 :::
 
 Vì vậy ta có thể nói đến nhóm giá trị của $V$. Nó là $0$ đúng khi $V = K$. Ví dụ tiếp theo có một nhóm giá trị không phải là nhóm con của $\mathbb{R}$.
@@ -103,6 +115,9 @@ Thế điều này vào hạng tử $a_r\alpha^r$ của đẳng thức thứ nh�
 *Vành tối đại là một vành định giá.* Đổi chỗ $\alpha$ và $\alpha^{-1}$ nếu cần, cho $\mathfrak{m}V[\alpha] \ne V[\alpha]$. Chọn một iđêan tối đại $\mathfrak{n}$ của $V[\alpha]$ chứa $\mathfrak{m}V[\alpha]$. Khi đó địa phương hóa $V[\alpha]_{\mathfrak{n}} \subseteq K$ là một vành địa phương mà iđêan tối đại chứa $\mathfrak{m}$, nên nó trội hơn $V$. Do tính tối đại, nó bằng $V$. Vậy $\alpha \in V$.
 :::
 
+::: lean thm:dede-existence
+:::
+
 Nếu $\mathfrak{p}$ là một iđêan nguyên tố của một vành con $A$ bất kỳ của $K$, định lý cho $A_{\mathfrak{p}}$ cho một vành định giá $V \supseteq A$ của $K$ mà iđêan tối đại giao với $A$ theo $\mathfrak{p}$.
 
 ::: corollary cor:dede-intersection (Bao đóng nguyên dưới dạng một giao)
@@ -111,6 +126,9 @@ Cho $A$ là một vành con của một trường $K$. Bao đóng nguyên của 
 
 ::: proof
 Nếu $\alpha \in K$ nguyên trên $A$ và $V \supseteq A$ là một vành định giá của $K$, thì $\alpha$ nguyên trên $V$, nên $\alpha \in V$ theo @prop:dede-valuation-local. Với chiều ngược lại, cho $\alpha$ không nguyên trên $A$. @exr:dede-intersection tìm được một vành định giá của $K$ chứa $A[\alpha^{-1}]$ và có $\alpha^{-1}$ trong iđêan tối đại của nó. Vành này không chứa $\alpha$.
+:::
+
+::: lean cor:dede-intersection
 :::
 
 Với $A = \mathbb{Z}$ và $K = \mathbb{Q}$, các vành định giá là $\mathbb{Q}$ và các vành $\mathbb{Z}_{(p)}$. Để thấy điều này, cho $V \ne \mathbb{Q}$ có iđêan tối đại $\mathfrak{m}$. Vành này chứa $\mathbb{Z}$, và $\mathfrak{m} \cap \mathbb{Z}$ là một iđêan nguyên tố. Nó khác $0$, vì nếu không thì mọi số nguyên khác không sẽ khả nghịch trong $V$. Vậy nó là $(p)$ với một số nguyên tố $p$, và $\mathbb{Z}_{(p)} \subseteq V$. Nếu $V$ lớn hơn, nó sẽ chứa một $p^{-n}u$ nào đó với $n \ge 1$ và $u$ khả nghịch trong $\mathbb{Z}_{(p)}$. Khi đó $p^{-1} \in V$, trái với $p \in \mathfrak{m}$. Hệ quả trên khi ấy nói rằng một phân số mà mẫu số không chia hết cho số nguyên tố nào là một số nguyên.

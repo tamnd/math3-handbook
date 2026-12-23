@@ -10,6 +10,9 @@ $$ p(x + y) \le p(x) + p(y) \quad \text{and} \quad p(\lambda x) = |\lambda| \, p
 A family $\mathcal{P}$ of seminorms on $X$ is separating if for each $x \ne 0$ there is a $p \in \mathcal{P}$ with $p(x) \ne 0$.
 :::
 
+::: lean def:lcvx-seminorm
+:::
+
 Section 4.2 met seminorms in the complex Hahn-Banach theorem. Each seminorm has $p(0) = 0$ and $|p(x) - p(y)| \le p(x - y)$, and its kernel $\{ x : p(x) = 0 \}$ is a subspace. A maximum of finitely many seminorms is a seminorm.
 
 ## The topology of a family of seminorms
@@ -26,6 +29,9 @@ Left: the strip where $|x_1| < 1$. Middle: the square where $\frac12 (|x_1| + |x
 
 ::: definition def:lcvx-locally-convex (Locally convex space)
 A **topological vector space** is a complex (or real) vector space with a Hausdorff topology in which the addition $X \times X \to X$ and the multiplication by scalars $\mathbb{C} \times X \to X$ (or $\mathbb{R} \times X \to X$) are continuous. A **locally convex space** is a complex (or real) vector space $X$ with a separating family $\mathcal{P}$ of seminorms and the topology of $\mathcal{P}$.
+:::
+
+::: lean def:lcvx-locally-convex
 :::
 
 A locally convex space is a topological vector space. For $x \ne y$ choose $p \in \mathcal{P}$ with $p(x - y) > 0$. Then $U(x; p; r)$ and $U(y; p; r)$ with $r = \frac12 p(x - y)$ are disjoint. The operations are continuous, since
@@ -58,6 +64,9 @@ Part 1 gives part 2. Assume part 2, and let $q \in \mathcal{Q}$. The preimage of
 Assume part 3, and let $U(T x; q_1, \dots, q_l; r)$ be a basic set. Write the bounds @eq:lcvx-bound for $q_1, \dots, q_l$ with one constant $C > 0$ and one list $p_1, \dots, p_k$. If $\max_i p_i(y - x) < r/C$, then $q_j(T y - T x) < r$ for each $j$. So $T$ is continuous at $x$.
 :::
 
+::: lean prop:lcvx-continuity
+:::
+
 So a linear functional $f$ on $X$ is continuous exactly when $|f(x)| \le C \max_{i \le k} p_i(x)$ for some $C$ and $p_i \in \mathcal{P}$. The same argument shows that a seminorm $q$ on $X$ is continuous exactly when $q \le C \max_{i \le k} p_i$. The continuous linear functionals on $X$ form the dual $X'$.
 
 ## The Hahn-Banach theorem
@@ -82,6 +91,9 @@ Now let $A$ be closed, and translate so that $0 \in A$. There are $p_1, \dots, p
 Part 3. Choose $p \in \mathcal{P}$ with $p(x) > 0$, and apply part 1 to $M = \mathbb{C} x$ and $g(t x) = t \, p(x)$, which has $|g(t x)| = p(t x)$.
 :::
 
+::: lean thm:lcvx-hahn-banach
+:::
+
 ## A space with no continuous norm
 
 ::: corollary cor:lcvx-no-norm (A space with no continuous norm)
@@ -90,6 +102,9 @@ No norm on $\mathbb{R}^{\mathbb{N}}$ is continuous for the product topology. So 
 
 ::: proof
 Let $\lVert \cdot \rVert$ be a continuous norm. By the remark after @prop:lcvx-continuity, $\lVert x \rVert \le C \max_{n \le N} |x_n|$ for some $C$ and $N$. The unit vector $e_{N + 1}$ has $\max_{n \le N} |(e_{N + 1})_n| = 0$, so $\lVert e_{N + 1} \rVert = 0$, which is false for a norm. A norm that gives the topology is continuous for it, so no norm gives it.
+:::
+
+::: lean cor:lcvx-no-norm
 :::
 
 The same proof works for $C(\mathbb{R})$, with a nonzero $g$ that vanishes on $[-k, k]$. The space $C^\infty[0, 1]$ has continuous norms, the $q_k$, but still no norm gives its topology (@exr:lcvx-smooth-no-norm).

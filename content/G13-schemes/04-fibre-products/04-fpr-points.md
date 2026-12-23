@@ -6,7 +6,7 @@ title: The points of a fibre product
 
 A point $z$ of $X \times_S Y$ gives the pair $(p(z), q(z))$. Both points have the same image in $S$. Is $z$ determined by the pair? For points with values in a fixed ring the answer is yes, by the definition. For points of the space it is no. The next proposition says how many points lie over a pair.
 
-::: proposition prop:fpr-points (The points over a pair)
+::: proposition prop:fpr-points (The points over a pair) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to S$ and $g : Y \to S$ be morphisms, and let $x \in X$ and $y \in Y$ with $f(x) = g(y) = s$. The morphisms $i_x : \operatorname{Spec}\kappa(x) \to X$ and $i_y : \operatorname{Spec}\kappa(y) \to Y$ of @prop:schm-points give a morphism
 $$ \operatorname{Spec}\big( \kappa(x) \otimes_{\kappa(s)} \kappa(y) \big) \to X \times_S Y . $$ {#eq:fpr-points}
 

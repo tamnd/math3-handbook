@@ -13,6 +13,9 @@ Let $L = \sum_{|\alpha| \le m} a_\alpha(x) D^\alpha$ be a linear operator of ord
 $$ \sigma(x, \xi) = \sum_{|\alpha| = m} a_\alpha(x) \xi^\alpha , \qquad x \in U , \ \xi \in \mathbb{R}^n , \quad \xi^\alpha = \xi_1^{\alpha_1} \cdots \xi_n^{\alpha_n} . $$
 :::
 
+::: lean def:pcl-symbol
+:::
+
 The symbol replaces $\partial_{x_j}$ by the number $\xi_j$ in the terms of the highest order. Some books use $i \xi_j$, which multiplies $\sigma$ by $i^m$. For @eq:pcl-linear-n the symbol is the quadratic form $\sigma(x, \xi) = \sum a_{ij}(x) \xi_i \xi_j$ with the matrix $M(x) = (a_{ij}(x))$. Since $M(x)$ is real and symmetric, its eigenvalues are real.
 
 ::: definition def:pcl-types-n (Types in $n$ variables)
@@ -21,6 +24,9 @@ Let $n \ge 2$. At a point $x$ let $n_+$, $n_-$ and $n_0$ be the numbers of posit
 1. elliptic at $x$ if $n_+ = n$ or $n_- = n$;
 2. hyperbolic at $x$ if $n_0 = 0$ and one of $n_+$ and $n_-$ is $1$ and the other is $n - 1$;
 3. parabolic at $x$ if $n_0 = 1$ and the other $n - 1$ eigenvalues have the same sign.
+:::
+
+::: lean def:pcl-types-n
 :::
 
 For $n = 2$ the product of the two eigenvalues is $\det M = ac - b^2$, so the definition agrees with @def:pcl-types. For $n \ge 3$ there are equations of none of the three types, for example with the signs $(+, +, -, -)$. An operator of any order $m$ is called elliptic at $x$ if $\sigma(x, \xi) \ne 0$ for all real $\xi \ne 0$. For $m = 2$ and $n \ge 2$ this is again part 1, since a quadratic form without real zeros except $0$ has one sign.
@@ -56,6 +62,9 @@ Let $S = \{ x \in U : \varphi(x) = 0 \}$ with $\varphi \in C^2(U)$ and $\nabla \
 
 ::: definition def:pcl-characteristic-surface (Characteristic surface)
 Let $L$ be a linear operator of order $m$ with the principal symbol $\sigma$. The surface $S$ is characteristic for $L$ at a point $x \in S$ if $\sigma(x, \nabla \varphi(x)) = 0$. It is a **characteristic surface** if this holds at every point of $S$, and noncharacteristic if it holds at no point.
+:::
+
+::: lean def:pcl-characteristic-surface
 :::
 
 Since $\sigma(x, s\xi) = s^m \sigma(x, \xi)$, only the direction of the normal matters, and not the function $\varphi$.

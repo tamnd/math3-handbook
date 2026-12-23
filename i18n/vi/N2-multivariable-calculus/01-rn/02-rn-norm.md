@@ -1,7 +1,7 @@
 ---
 title: Chuẩn và khoảng cách
 source: content/N2-multivariable-calculus/01-rn/02-rn-norm.md
-source_hash: "154ec733"
+source_hash: "fa8c4907"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:euclidean-norm (Chuẩn Euclid)
 **Chuẩn Euclid** của một vectơ $\mathbf{x}$ trong $\mathbb{R}^n$ là số
 $$ \lVert \mathbf{x} \rVert = \sqrt{\mathbf{x} \cdot \mathbf{x}} = \sqrt{x_1^2 + x_2^2 + \dots + x_n^2} . $$
+:::
+
+::: lean def:euclidean-norm
 :::
 
 Đây là độ dài của A1 (@def:length) dưới một tên thứ hai. Ta dùng từ chuẩn vì @sec:rn-other-norms gặp những chuẩn khác, và chuẩn Euclid là chuẩn sinh ra từ tích vô hướng. Với $n = 1$ nó là $\sqrt{x^2} = |x|$, giá trị tuyệt đối của N1. Theo @prop:length-rules, $\lVert \mathbf{x} \rVert \ge 0$, dấu bằng chỉ xảy ra khi $\mathbf{x} = \mathbf{0}$, và $\lVert c\mathbf{x} \rVert = |c| \, \lVert \mathbf{x} \rVert$ với mọi số $c$.
@@ -56,6 +59,9 @@ nên $\lVert \mathbf{x} + \mathbf{y} \rVert \le \lVert \mathbf{x} \rVert + \lVer
 $$ d(\mathbf{x}, \mathbf{y}) = \lVert \mathbf{x} - \mathbf{y} \rVert = \sqrt{(x_1 - y_1)^2 + \dots + (x_n - y_n)^2} . $$
 :::
 
+::: lean def:distance-rn
+:::
+
 Với $n = 1$ đây là $|x - y|$, khoảng cách của N1. Với các điểm $(1, 2, 3, 4)$ và $(2, 0, 3, 6)$ của $\mathbb{R}^4$, khoảng cách là $\sqrt{1 + 4 + 0 + 4} = 3$.
 
 ::: proposition prop:rn-distance-rules (Các quy tắc của khoảng cách)
@@ -68,6 +74,9 @@ Với mọi điểm $\mathbf{x}$, $\mathbf{y}$ và $\mathbf{z}$ của $\mathbb{R
 
 ::: proof
 Phần 1 và 2 suy ra từ các quy tắc của chuẩn, với $\lVert -\mathbf{v} \rVert = \lVert \mathbf{v} \rVert$. Với phần 3, áp dụng bất đẳng thức tam giác cho $\mathbf{x} - \mathbf{z} = (\mathbf{x} - \mathbf{y}) + (\mathbf{y} - \mathbf{z})$.
+:::
+
+::: lean prop:rn-distance-rules
 :::
 
 Phần 3 cũng được gọi là bất đẳng thức tam giác: một đường vòng qua $\mathbf{y}$ không bao giờ ngắn hơn đường đi thẳng. Một hàm trên các cặp điểm có ba tính chất của @prop:rn-distance-rules là một [mêtric]{.idx}. Các tập sau nghiên cứu các không gian có mêtric, và phần lớn Chương 2 đúng trong mỗi không gian như vậy.

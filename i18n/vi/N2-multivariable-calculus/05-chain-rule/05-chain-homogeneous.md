@@ -1,7 +1,7 @@
 ---
 title: Hàm thuần nhất và đồng nhất thức Euler
 source: content/N2-multivariable-calculus/05-chain-rule/05-chain-homogeneous.md
-source_hash: "e30f1cd1"
+source_hash: "45be78d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một tập $C \subseteq \mathbb{R}^n$ là một nón nếu $t\mathbf{x} \in C$ 
 ::: definition def:homogeneous-function (Hàm thuần nhất)
 Cho $C \subseteq \mathbb{R}^n$ là một nón và $k$ là một số thực. Một hàm $f \colon C \to \mathbb{R}$ là **thuần nhất** bậc $k$ nếu
 $$ f(t\mathbf{x}) = t^k f(\mathbf{x}) \quad \text{với mọi } \mathbf{x} \in C \text{ và } t > 0 . $$
+:::
+
+::: lean def:homogeneous-function
 :::
 
 Trên mỗi tia $\{t\mathbf{x} : t > 0\}$, một hàm thuần nhất bậc $k$ là một bội của $t^k$. Vậy các giá trị của nó trên mặt cầu đơn vị xác định nó ở mọi nơi: $f(\mathbf{x}) = \lVert \mathbf{x} \rVert^k f(\mathbf{x} / \lVert \mathbf{x} \rVert)$ với $\mathbf{x} \ne \mathbf{0}$.

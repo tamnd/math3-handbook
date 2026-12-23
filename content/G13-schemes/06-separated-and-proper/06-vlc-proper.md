@@ -43,7 +43,7 @@ A finite morphism has finite fibres, and $\mathbb{P}^1_k \to \operatorname{Spec}
 2. By @prop:vlc-graph the morphism $u$ is a closed immersion followed by a base change of $X \to S$. Both are proper.
 :::
 
-::: proposition prop:vlc-image (Images of proper schemes)
+::: proposition prop:vlc-image (Images of proper schemes) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be proper over $S$, let $Y$ be separated over $S$, and let $u : X \to Y$ be an $S$-morphism. Then $u(X)$ is closed in $Y$. If $Y$ is of finite type over $S$, then $u(X)$ with its reduced structure is proper over $S$.
 :::
 
@@ -57,7 +57,7 @@ So a proper scheme over $k$ is closed in each separated scheme that contains it.
 
 On a compact connected Riemann surface every holomorphic function is constant. The reason is that $|f|$ has a maximum. For schemes the point $\infty$ of the projective line takes the place of the maximum.
 
-::: proposition prop:vlc-constants (Regular functions are constant)
+::: proposition prop:vlc-constants (Regular functions are constant) {lean="none: the proof is long and is left to a later pass"}
 Let $k$ be a field, and let $X$ be a nonempty scheme that is proper over $k$, geometrically connected and geometrically reduced. Then $k \to \Gamma(X, \mathcal{O}_X)$ is an isomorphism.
 :::
 

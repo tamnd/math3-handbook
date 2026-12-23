@@ -8,7 +8,7 @@ A point of $\mathbb{P}^n$ over a field is a nonzero vector up to a factor. Over 
 
 A vector $a = (a_0, \dots, a_n) \in B^{n+1}$ over a ring $B$ is *unimodular* if the ideal $(a_0, \dots, a_n)$ is $B$. Equivalently, for each prime $\mathfrak{p}$ of $B$ some $a_i$ is not in $\mathfrak{p}$. So $a$ is unimodular exactly when $\operatorname{Spec} B = D(a_0) \cup \dots \cup D(a_n)$.
 
-::: lemma lem:schm-vector-map (The morphism of a unimodular vector)
+::: lemma lem:schm-vector-map (The morphism of a unimodular vector) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 Let $B$ be a ring.
 
 1. For a unimodular vector $a \in B^{n+1}$ there is exactly one morphism $[a] : \operatorname{Spec} B \to \mathbb{P}^n_{\mathbb{Z}}$ that maps $D(a_i)$ to $U_i$ by the homomorphism $x_j/x_i \mapsto a_j/a_i$, for all $i$. The preimage of $U_i$ is $D(a_i)$.
@@ -24,7 +24,7 @@ Let $B$ be a ring.
 
 ## Points with values in a local ring
 
-::: theorem thm:schm-local-points (Points of projective space over a local ring)
+::: theorem thm:schm-local-points (Points of projective space over a local ring) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 Let $R$ be a local ring. The map $a \mapsto [a]$ induces a bijection
 $$ \{ \text{unimodular vectors in } R^{n+1} \} / R^\times \ \longrightarrow \ \mathbb{P}^n_{\mathbb{Z}}(R) , $$ {#eq:schm-local-points}
 and a vector is unimodular exactly when at least one of its entries is a unit. If $B = R_1 \times \dots \times R_m$ is a finite product of local rings, then the map of unimodular vectors in $B^{n+1}$ up to units to $\mathbb{P}^n_{\mathbb{Z}}(B)$ is a bijection too, and
@@ -51,7 +51,7 @@ So each rational point of $\mathbb{P}^n$ is a path over all of $\operatorname{Sp
 
 ## Counts over finite rings
 
-::: proposition prop:schm-counts (Points over a finite ring)
+::: proposition prop:schm-counts (Points over a finite ring) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 For a prime number $p$ and $e \ge 1$,
 $$ |\mathbb{P}^n_{\mathbb{Z}}(\mathbb{Z}/p^e)| = p^{(e-1)n} (1 + p + \dots + p^n) . $$ {#eq:schm-count}
 For $m \ge 1$ the number $|\mathbb{P}^n_{\mathbb{Z}}(\mathbb{Z}/m)|$ is the product of these numbers over the prime powers in $m$.

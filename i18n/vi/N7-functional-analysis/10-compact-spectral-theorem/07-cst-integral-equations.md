@@ -1,7 +1,7 @@
 ---
 title: "Phương trình tích phân và luật Weyl"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/07-cst-integral-equations.md
-source_hash: "1d2c8325"
+source_hash: "d1f61e34"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Với $t \ge 0$, $N(t) = \lfloor \sqrt{t} / \pi \rfloor$. Nói riêng, $N(t) / \
 
 ::: proof
 Các trị riêng là $n^2 \pi^2$ với $n \ge 1$, và $n^2 \pi^2 \le t$ khi và chỉ khi $n \le \sqrt{t}/\pi$. Khi đó $\sqrt t/\pi - 1 < N(t) \le \sqrt t/\pi$.
+:::
+
+::: lean prop:cst-weyl-string
 :::
 
 @fig:cst-weyl vẽ hàm đếm như một bậc thang nằm dưới đường $\sqrt t/\pi$.

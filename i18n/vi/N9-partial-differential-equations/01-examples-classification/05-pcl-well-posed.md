@@ -1,7 +1,7 @@
 ---
 title: Dữ kiện và bài toán đặt chỉnh
 source: content/N9-partial-differential-equations/01-examples-classification/05-pcl-well-posed.md
-source_hash: "671a9f23"
+source_hash: "da0066c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Một bài toán gồm một phương trình, một tập $X$ các dữ kiện v
 1. với mỗi $g \in X$ có một nghiệm $u \in Y$;
 2. với mỗi $g \in X$ có nhiều nhất một nghiệm trong $Y$;
 3. nghiệm phụ thuộc liên tục vào dữ kiện: nếu $g_n \to g$ trong $X$ thì các nghiệm thỏa mãn $u_n \to u$ trong $Y$.
+:::
+
+::: lean def:pcl-well-posed
 :::
 
 Hadamard đòi hỏi hai tính chất đầu năm 1902 [@hadamard1902], và các bài giảng của ông bàn đến tính chất thứ ba [@hadamard1923]. Dữ kiện đo được có sai số, và một chương trình làm tròn các số. Không có tính chất thứ ba, nghiệm tính được có thể chẳng liên quan gì đến nghiệm đúng. Một khẳng định rằng một bài toán đặt chỉnh phải nêu rõ $X$ và $Y$.
@@ -61,6 +64,9 @@ $$ \sup_x |u_n(x, y)| = \frac{e^{-\sqrt n}}{n} \sinh n|y| = \frac{e^{n|y| - \sqr
 Với $y \ne 0$ cố định, số mũ $n|y| - \sqrt n$ ít nhất bằng $n|y|/2$ khi $n$ lớn, và $e^{n|y|/2}/n \to \infty$.
 
 Với khẳng định cuối, giả sử bài toán đặt chỉnh. Theo tính duy nhất, $u_n$ là nghiệm ứng với $g_n$, và $0$ là nghiệm ứng với $g = 0$. Theo phần 2, $g_n \to 0$ trong $X$. Vậy $u_n \to 0$ đều trên đường thẳng $y = y_0$, mâu thuẫn với phần 3.
+:::
+
+::: lean prop:pcl-hadamard
 :::
 
 ::: example ex:pcl-hadamard-numbers (Dữ kiện Hadamard với $n = 100$)

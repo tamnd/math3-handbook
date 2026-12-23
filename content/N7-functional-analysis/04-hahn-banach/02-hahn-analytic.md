@@ -12,6 +12,9 @@ $$ p(x + y) \le p(x) + p(y) \quad \text{and} \quad p(t x) = t \, p(x) $$
 for all $x, y \in X$ and all real $t \ge 0$.
 :::
 
+::: lean def:hahn-sublinear
+:::
+
 A seminorm on $X$ is a map $p \colon X \to [0, \infty)$ with $p(x + y) \le p(x) + p(y)$ and $p(t x) = |t| \, p(x)$. It is like a norm, but $p(x) = 0$ is allowed for $x \ne 0$. Each seminorm is sublinear, so each norm is sublinear. Each linear functional is sublinear. On $\mathbb{R}^n$ the map $p(x) = \max(x_1, \dots, x_n)$ is sublinear, and it takes negative values. On $\ell^\infty$ the map $p(x) = \limsup_k x_k$ is sublinear, since the upper limit of a sum is at most the sum of the upper limits. A sum of two sublinear functionals is sublinear, and so is their maximum.
 
 Each sublinear $p$ has $p(0) = 0$, by $t = 0$. From $0 = p(x - x) \le p(x) + p(-x)$ we get $-p(-x) \le p(x)$. A linear $F$ with $F \le p$ also has $F(x) = -F(-x) \ge -p(-x)$. So
@@ -38,6 +41,9 @@ $$ f(y) + f(z) = f(y + z) \le p(y + z) = p\big( (y - x_0) + (z + x_0) \big) \le 
 So $f(y) - p(y - x_0) \le p(z + x_0) - f(z)$. The left side does not depend on $z$, and the right side does not depend on $y$. Take the supremum over $y$ and the infimum over $z$. Each side is bounded by a real value of the other, so $a$ and $b$ are real, and $a \le b$.
 
 Each vector of $M + \mathbb{R} x_0$ has exactly one form $m + t x_0$ with $m \in M$, since $x_0 \notin M$. So $F$ is well defined and linear. The condition $F \le p$ says that $f(m) + t c \le p(m + t x_0)$ for all $m \in M$ and all real $t$. For $t = 0$ this is $f \le p$ on $M$, which holds. For $t > 0$, divide by $t$ and let $z = m/t$. The condition becomes $f(z) + c \le p(z + x_0)$ for all $z \in M$, that is, $c \le b$. For $t < 0$, divide by $s = -t > 0$ and let $y = m/s$. The condition becomes $f(y) - c \le p(y - x_0)$ for all $y \in M$, that is, $c \ge a$. So $F \le p$ exactly when $a \le c \le b$.
+:::
+
+::: lean prop:hahn-one-step
 :::
 
 For the opening example, take $X = \mathbb{R}^2$, $M$ the first axis, $f(t, 0) = t$, $x_0 = (0, 1)$ and $p$ the norm. With $z = y = (t, 0)$ the two bounds are
@@ -118,6 +124,9 @@ Let $\mathcal{C}$ be a chain in $\mathcal{P}$. If $\mathcal{C}$ is empty, $(M, f
 By Zorn's lemma, $\mathcal{P}$ has a maximal element $(N, g)$. Suppose $N \ne X$, and let $x_0 \in X$ with $x_0 \notin N$. @prop:hahn-one-step extends $g$ to $N + \mathbb{R} x_0$ below $p$. This gives a larger element of $\mathcal{P}$, which contradicts the maximality. So $N = X$, and $F = g$ is the functional we want.
 :::
 
+::: lean thm:hahn-dominated
+:::
+
 @thm:hahn-dominated is the **Hahn-Banach theorem** in its analytic form. The proof gives no formula for $F$, and in general $F$ is not unique.
 
 ## Separable spaces
@@ -132,6 +141,9 @@ Let $X$ be a separable normed space, let $M$ be a subspace, and let $f \in M^*$.
 Let $p(x) = \lVert f \rVert \lVert x \rVert$. Then $p$ is sublinear and $f \le p$ on $M$. Let $(x_n)_{n \ge 1}$ be a dense sequence in $X$. Let $M_0 = M$ and $f_0 = f$, and let $M_n = M_{n-1} + \mathbb{R} x_n$. If $x_n \in M_{n-1}$, let $f_n = f_{n-1}$. Otherwise let $f_n$ be the extension of @prop:hahn-one-step with $c = b$, the upper end of the interval. Then $f_n \le p$ on $M_n$, and $f_n = f_{n-1}$ on $M_{n-1}$.
 
 The union $D$ of the subspaces $M_n$ is a subspace, and the $f_n$ define one linear functional $F_0$ on $D$ with $F_0 \le p$. So $|F_0(x)| \le \lVert f \rVert \lVert x \rVert$ on $D$. The subspace $D$ contains each $x_n$, so it is dense in $X$. By Section 4.1, $F_0$ has an extension $F \in X^*$ with $\lVert F \rVert = \lVert F_0 \rVert \le \lVert f \rVert$. Also $\lVert F \rVert \ge \lVert f \rVert$, since $F$ extends $f$. Each step uses a rule, not a choice, so no form of the axiom of choice enters.
+:::
+
+::: lean prop:hahn-separable-case
 :::
 
 ## Complex spaces
@@ -150,6 +162,9 @@ The map $F$ is additive and real homogeneous, since $U$ is. Also $F(i x) = U(i x
 
 Let $x \in X$, and write $F(x) = |F(x)| e^{i \theta}$ with real $\theta$. Then $F(e^{-i \theta} x) = |F(x)|$ is real, so it is equal to its real part $U(e^{-i \theta} x)$. Hence
 $$ |F(x)| = U(e^{-i \theta} x) \le p(e^{-i \theta} x) = p(x) . $$
+:::
+
+::: lean thm:hahn-complex
 :::
 
 All the results of the next sections have complex forms, with the same proofs and this theorem in place of @thm:hahn-dominated. We keep to real scalars.

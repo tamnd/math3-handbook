@@ -14,7 +14,7 @@ A valuative diagram as a square, and its meaning. Left: the morphisms $a$, $b$, 
 
 If $R = K$, then $j$ is the identity, and $c = a$ is the only lift. In general we count lifts. The next lemma says that the count does not change when we change the base.
 
-::: lemma lem:vlc-lifts (Lifts and base change)
+::: lemma lem:vlc-lifts (Lifts and base change) {lean="none: the proof is long and is left to a later pass"}
 Let $f' : X' \to S'$ be the base change of $f : X \to S$ along $g : S' \to S$, and let $p : X' \to X$ be the projection. Let $(a', b')$ be a valuative diagram for $f'$. Then $(p \circ a', g \circ b')$ is a valuative diagram for $f$, and $c' \mapsto p \circ c'$ is a bijection from the lifts of the first diagram to the lifts of the second.
 :::
 

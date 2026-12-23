@@ -10,8 +10,14 @@ From here to the end of the chapter, $H$ is a fixed maximal toral subalgebra of 
 A **root of the Lie algebra** $L$ with respect to $H$ is a nonzero weight of the adjoint module with respect to $H$. So $\alpha \in H^*$ is a root exactly when $\alpha \neq 0$ and $L_\alpha \neq 0$. The set of all roots is $\Phi$.
 :::
 
+::: lean def:rtsp-root
+:::
+
 ::: definition def:rtsp-root-space (Root spaces)
 For $\alpha \in \Phi$ the weight space $L_\alpha = \{x \in L : [h, x] = \alpha(h)x \text{ for all } h \in H\}$ is the **root space** of $\alpha$. Its nonzero elements are root vectors for $\alpha$.
+:::
+
+::: lean def:rtsp-root-space
 :::
 
 The function $0$ is a weight of the adjoint module, but it is not a root. Its weight space has another role: it is $H$.
@@ -28,6 +34,9 @@ This is the **root space decomposition** of $L$. The summands satisfy:
 
 ::: proof
 By @prop:rtsp-weight-decomposition, $L$ is the direct sum of finitely many weight spaces of the adjoint module. The nonzero weights are the roots, and $L_0 = C_L(H) = H$ by @thm:rtsp-centralizer. Part 1 is @prop:rtsp-toral-abelian and the definition of $L_\alpha$. Part 2 is @prop:rtsp-additive with $L_0 = H$, where $L_{\alpha + \beta} = 0$ when $\alpha + \beta$ is not a weight. Part 3 is @prop:rtsp-orthogonality.
+:::
+
+::: lean prop:rtsp-decomposition
 :::
 
 ::: example ex:rtsp-sln-roots (The roots of $\mathfrak{sl}_n$)
@@ -54,6 +63,9 @@ $$ \kappa(h, h') = \sum_{\alpha \in \Phi} \dim(L_\alpha)\,\alpha(h)\alpha(h') . 
 
 ::: proof
 The operator $\operatorname{ad} h \operatorname{ad} h'$ is $0$ on $H$ and multiplies $L_\alpha$ by $\alpha(h)\alpha(h')$. Its trace is the sum on the right.
+:::
+
+::: lean prop:rtsp-form-sum
 :::
 
 ::: example ex:rtsp-form-sum (A check in $\mathfrak{sl}_3$)

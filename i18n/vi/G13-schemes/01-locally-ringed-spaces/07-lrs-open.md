@@ -1,7 +1,7 @@
 ---
 title: "Các mảnh mở và phép dán các không gian"
 source: content/G13-schemes/01-locally-ringed-spaces/07-lrs-open.md
-source_hash: "b8b63211"
+source_hash: "0125a56b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $X$ là một không gian vành địa phương và $U \subseteq X$ là mộ
 
 Một cấu xạ $f : X \to Y$ với $f(X)$ nằm trong một tập mở $V \subseteq Y$ cũng chính là một cấu xạ $X \to V$. Thật vậy, $f^{-1}(W) = f^{-1}(W \cap V)$ với mỗi tập mở $W \subseteq Y$, nên $f^\flat_W$ là phép thu hẹp lên $W \cap V$ rồi tiếp theo là $f^\flat_{W \cap V}$.
 
-::: proposition prop:lrs-glue-morphisms (Các cấu xạ giữa các không gian dán được với nhau)
+::: proposition prop:lrs-glue-morphisms (Các cấu xạ giữa các không gian dán được với nhau) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X = \bigcup_i U_i$ là một phủ mở của một không gian vành địa phương, và cho $Y$ là một không gian vành địa phương. Cho $f_i : U_i \to Y$ là các cấu xạ sao cho $f_i = f_j$ trên $U_i \cap U_j$ với mọi $i, j$. Khi đó có đúng một cấu xạ $f : X \to Y$ sao cho $f|_{U_i} = f_i$ với mọi $i$.
 :::
 
@@ -34,7 +34,7 @@ sao cho với mọi $i, j, l \in I$
 $$ \varphi_{ij}(U_{ij} \cap U_{il}) = U_{ji} \cap U_{jl} \quad \text{và} \quad \varphi_{il} = \varphi_{jl} \circ \varphi_{ij} \ \text{ trên } U_{ij} \cap U_{il} . $$ {#eq:lrs-space-cocycle}
 Cũng như đối với các bó, điều kiện thứ hai cho $\varphi_{ii} = \mathrm{id}$ và $\varphi_{ji} = \varphi_{ij}^{-1}$. Điều kiện thứ nhất làm cho cấu xạ hợp thành ở vế phải được xác định.
 
-::: theorem thm:lrs-glue-spaces (Phép dán các không gian vành địa phương)
+::: theorem thm:lrs-glue-spaces (Phép dán các không gian vành địa phương) {lean="none: phát biểu dùng phép dán các không gian vành địa phương, mà thư viện này chưa phát biểu"}
 Cho $(X_i, U_{ij}, \varphi_{ij})$ là một dữ liệu dán, trong đó @eq:lrs-space-cocycle đúng.
 
 1. Có một không gian vành địa phương $X$ và các cấu xạ $\psi_i : X_i \to X$ với các tính chất sau. Mỗi $\psi_i$ là một đẳng cấu từ $X_i$ đến một không gian con mở của $X$, các tập $\psi_i(X_i)$ phủ $X$, $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$, và $\psi_i = \psi_j \circ \varphi_{ij}$ trên $U_{ij}$.

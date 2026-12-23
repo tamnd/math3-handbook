@@ -1,7 +1,7 @@
 ---
 title: "Đa thức Krawtchouk"
 source: content/D5-coding-theory/10-macwilliams/04-macw-krawtchouk.md
-source_hash: "97cb9ef5"
+source_hash: "e17924e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các hệ số của đồng nhất thức MacWilliams cho một phương trình
 Cho $n \ge 1$, $q \ge 2$ và $0 \le k \le n$ là các số nguyên. **Đa thức Krawtchouk** bậc $k$ là
 $$ K_k(X) = \sum_{j=0}^{k} (-1)^j (q - 1)^{k-j} \binom{X}{j} \binom{n - X}{k - j} , $$ {#eq:macw-krawtchouk}
 trong đó $\binom{X}{j} = X(X - 1) \cdots (X - j + 1)/j!$.
+:::
+
+::: lean def:macw-krawtchouk
 :::
 
 Ký hiệu này không ghi $n$ và $q$. Hệ số cao nhất của $K_k$ là $(-q)^k/k!$. Với một số nguyên $i$ thỏa $0 \le i \le n$, định lý nhị thức cho
@@ -42,7 +45,10 @@ Ta có $K_0 = 1$, $K_1(X) = (q - 1)n - qX$ và $K_k(0) = \binom{n}{k} (q - 1)^k$
 Với $k = 1$, định nghĩa cho $(q - 1)(n - X) - X$. Với $X = 0$, chỉ có số hạng $j = 0$ là khác 0.
 :::
 
-::: proposition prop:macw-orthogonality (Hệ thức trực giao và hệ thức truy hồi) {lean="none: needs the generating function of the Krawtchouk polynomials in two variables; the proof is long"}
+::: lean prop:macw-k1
+:::
+
+::: proposition prop:macw-orthogonality (Hệ thức trực giao và hệ thức truy hồi) {lean="none: chứng minh cần hàm sinh của các đa thức Krawtchouk theo hai biến; chứng minh dài"}
 1. Với $0 \le k, l \le n$,
 $$ \sum_{i=0}^{n} \binom{n}{i} (q - 1)^i K_k(i) K_l(i) = \begin{cases} q^n \binom{n}{k} (q - 1)^k & \text{nếu } k = l , \\ 0 & \text{nếu } k \ne l . \end{cases} $$ {#eq:macw-orthogonality}
 2. Với $1 \le k \le n - 1$ và $0 \le i \le n$,
@@ -93,7 +99,7 @@ Mục 3.7 đã dùng một đa thức của S. P. Lloyd để loại trừ các 
 
 Các tham số $n$, $k$ và $q$ xác định mọi trọng số của một mã MDS.
 
-::: theorem thm:macw-mds-weights (Các trọng số của một mã MDS) {lean="none: needs the number of codewords that vanish on each set of positions and an inversion of the binomial sums; the proof is long"}
+::: theorem thm:macw-mds-weights (Các trọng số của một mã MDS) {lean="none: chứng minh cần số từ mã bằng 0 trên mỗi tập vị trí và một phép đảo các tổng nhị thức; chứng minh dài"}
 Cho $C$ là một mã MDS tuyến tính độ dài $n$ và số chiều $k \ge 1$ trên $\mathbb{F}_q$, và đặt $d = n - k + 1$. Với $d \le w \le n$,
 $$ A_w = \binom{n}{w} \sum_{j=0}^{w-d} (-1)^j \binom{w}{j} \bigl( q^{w-d+1-j} - 1 \bigr) . $$ {#eq:macw-mds}
 :::
@@ -120,7 +126,7 @@ Phân bố trọng số của $\operatorname{RS}_{16}[15, 5]$. Các điểm cho 
 
 Với $r$ nhỏ, tổng $\sum_i i^r A_i$ chỉ phụ thuộc vào một vài từ của mã đối ngẫu.
 
-::: proposition prop:macw-pless (Các mômen lũy thừa) {lean="none: needs an exchange of binomial sums of both weight distributions; the proof is long"}
+::: proposition prop:macw-pless (Các mômen lũy thừa) {lean="none: chứng minh cần đổi thứ tự các tổng nhị thức của cả hai phân bố trọng số; chứng minh dài"}
 Với $C$, $(A_i)$ và $(A'_j)$ như trong @thm:macw-krawtchouk, và với $0 \le r \le n$,
 $$ \sum_{i=0}^{n} \binom{i}{r} A_i = \frac{|C|}{q^r} \sum_{j=0}^{r} (-1)^j \binom{n - j}{r - j} (q - 1)^{r-j} A'_j . $$ {#eq:macw-binomial-moments}
 Đặc biệt, với $n \ge 2$,

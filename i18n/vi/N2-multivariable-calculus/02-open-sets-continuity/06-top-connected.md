@@ -1,7 +1,7 @@
 ---
 title: Tập liên thông đường
 source: content/N2-multivariable-calculus/02-open-sets-continuity/06-top-connected.md
-source_hash: "c994e7ee"
+source_hash: "52d954cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:path-connected (Đường đi và tập liên thông đường)
 Một **đường đi** trong một tập $A \subseteq \mathbb{R}^n$ là một ánh xạ liên tục $\boldsymbol{\gamma} \colon [0, 1] \to A$. Nó nối điểm đầu $\boldsymbol{\gamma}(0)$ với điểm cuối $\boldsymbol{\gamma}(1)$ của nó. Tập $A$ là **liên thông đường** nếu mỗi hai điểm của $A$ được nối bởi một đường đi trong $A$.
+:::
+
+::: lean def:path-connected
 :::
 
 Đoạn thẳng từ $\mathbf{a}$ tới $\mathbf{b}$ là đường đi $\boldsymbol{\gamma}(t) = (1 - t)\mathbf{a} + t\mathbf{b}$, liên tục theo @prop:top-continuity-rules. Một tập $A$ là một **tập lồi** nếu nó chứa đoạn thẳng nối mỗi hai điểm của nó. Các tập lồi là liên thông đường. Mỗi hình cầu là lồi: nếu $\mathbf{a}, \mathbf{b} \in B(\mathbf{c}, r)$ và $0 \le t \le 1$, thì

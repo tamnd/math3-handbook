@@ -20,6 +20,9 @@ We keep this flag fixed. For $W \in \mathrm{Gr}(r, n)$ the numbers $\dim (W \cap
 Let $0 < r < n$, and let $I \subset \{ 0, \dots, n - 1 \}$ have $r$ elements. The **Schubert cell** $C_I$ is the set of all $W \in \mathrm{Gr}(r, n)$ for which the numbers $i$ with $W \cap E_i \ne W \cap E_{i + 1}$ are the elements of $I$. The closure $X_I$ of $C_I$ in $\mathrm{Gr}(r, n)$ is a **Schubert variety**.
 :::
 
+::: lean def:grsm-schubert
+:::
+
 ::: theorem thm:grsm-cells (Cells of the Grassmannian) {lean="none: Mathlib has no reduced echelon form of subspaces and no Grassmannian as a variety, so the cells and their dimensions have no statement there"}
 Let $0 < r < n$, and let $I = \{ i_1 < \dots < i_r \}$ be a subset of $\{ 0, \dots, n - 1 \}$.
 

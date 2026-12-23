@@ -1,7 +1,7 @@
 ---
 title: "Định lý Poincaré-Birkhoff-Witt"
 source: content/A9-lie-algebras/10-enveloping-pbw/04-pbw-theorem.md
-source_hash: "4b138f65"
+source_hash: "ff44c08a"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ Với phần 1, ta phải chứng tỏ rằng $\varphi$ là đơn ánh trên m�
 
 ::: definition def:pbw-basis (Cơ sở PBW)
 Một **cơ sở PBW** của $U(L)$ là cơ sở gồm các đơn thức có thứ tự @eq:pbw-ordered ứng với một cơ sở của $L$ có thứ tự toàn phần.
+:::
+
+::: lean def:pbw-basis
 :::
 
 ## Các hệ quả đầu tiên

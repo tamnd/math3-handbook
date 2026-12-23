@@ -1,7 +1,7 @@
 ---
 title: "Hình cầu"
 source: content/N9-partial-differential-equations/04-green-poisson/04-pgn-ball.md
-source_hash: "ea666010"
+source_hash: "5251eb7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ vì $\lambda |y - \tilde x| = |y - x|$ và $\lambda^2 \tilde x = x$. Tử số b
 ::: definition def:pgn-poisson-ball (Nhân Poisson của hình cầu)
 **Nhân Poisson của hình cầu** $B(0, r)$ là
 $$ K(x, y) = \frac{r^2 - |x|^2}{n\omega_n r \, |x - y|^n} , \qquad |x| < r , \ |y| = r . $$ {#eq:pgn-kernel}
+:::
+
+::: lean def:pgn-poisson-ball
 :::
 
 Với $n = 2$ và $r = 1$, nhân này bằng $\frac{1}{2\pi} \, \frac{1 - |x|^2}{|x - y|^2}$, tức là [[poisson-kernel|nhân Poisson]] của hình tròn. Với $x = 0$, nhân bằng $\frac{1}{n\omega_n r^{n-1}}$, và khi đó tích phân là trung bình trên mặt cầu. Khi $x$ tiến gần mặt cầu, nhân dồn khối lượng của nó về gần điểm $\frac{r}{|x|} x$ (@fig:pgn-kernel).

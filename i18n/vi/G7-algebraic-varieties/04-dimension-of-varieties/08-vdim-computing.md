@@ -1,7 +1,7 @@
 ---
 title: "Giao đầy đủ và phép đếm"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/08-vdim-computing.md
-source_hash: "a39e4f1b"
+source_hash: "63f5aeb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh khác rỗng có s
 
 1. $X$ là một **giao đầy đủ** nếu iđêan $I(X)$ của nó được sinh bởi $n - r$ dạng.
 2. $X$ là một *giao đầy đủ theo nghĩa tập hợp* nếu $X = V(F_1, \dots, F_{n - r})$ với các dạng $F_1, \dots, F_{n - r}$ nào đó.
+:::
+
+::: lean def:vdim-complete-intersection
 :::
 
 Tính chất thứ nhất kéo theo tính chất thứ hai. Một giao đầy đủ theo nghĩa tập hợp có số chiều thuần $r$, theo @cor:vdim-many-equations. Đường bậc ba xoắn cho thấy hai tính chất này khác nhau (@fig:vdim-twisted).

@@ -6,7 +6,7 @@ title: The blow-up again
 
 Let $Z$ be a closed subscheme of $X$ with the ideal sheaf $\mathcal{I}$, and let $f : T \to X$ be a morphism. We write $\mathcal{I}\mathcal{O}_T$ for the ideal sheaf of the closed subscheme $f^{-1}(Z) = Z \times_X T$. On affine sets it is the ideal $IC$ for $A \to C$ and $I \subseteq A$. It is the image of $f^\ast\mathcal{I} \to \mathcal{O}_T$. The two sheaves can differ, as the example below shows.
 
-::: theorem thm:lbd-blow-up (Universal property of the blow-up)
+::: theorem thm:lbd-blow-up (Universal property of the blow-up) {lean="none: the statement uses blow-ups, which Mathlib does not have"}
 Let $X$ be a Noetherian scheme, $Z$ a closed subscheme with the ideal sheaf $\mathcal{I}$, and $b : \operatorname{Bl}_Z X \to X$ the blow-up.
 
 1. The exceptional divisor $b^{-1}(Z)$ is an effective Cartier divisor on $\operatorname{Bl}_Z X$.

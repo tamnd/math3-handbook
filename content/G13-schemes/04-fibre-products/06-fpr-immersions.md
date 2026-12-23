@@ -26,7 +26,7 @@ A closed immersion need not be surjective on global functions. Let $Z$ be the un
 
 ## Closed subschemes of an affine scheme
 
-::: theorem thm:fpr-closed-affine (Closed subschemes of an affine scheme)
+::: theorem thm:fpr-closed-affine (Closed subschemes of an affine scheme) {lean="none: the proof is long and is left to a later pass"}
 Let $X = \operatorname{Spec} A$.
 
 1. For each ideal $I$ of $A$ the morphism $\operatorname{Spec} A/I \to X$ is a closed immersion with the image $V(I)$.
@@ -56,7 +56,7 @@ The ideal $I = A$ belongs to the empty scheme, and $I = (0)$ belongs to $X$.
 Closed subschemes of the line $\operatorname{Spec} k[x]$ and their ideals. A larger ideal gives a smaller subscheme. A disc around a point stands for a multiplicity.
 :::
 
-::: corollary cor:fpr-closed-pieces (Closed subschemes on affine pieces)
+::: corollary cor:fpr-closed-pieces (Closed subschemes on affine pieces) {lean="none: the proof is long and is left to a later pass"}
 Let $i : Z \to X$ be a closed immersion and $U = \operatorname{Spec} A$ an affine open set of $X$. Then $i^{-1}(U) = \operatorname{Spec} A/I$ for an ideal $I$ of $A$. In particular $i^{-1}(U)$ is affine. A morphism $g : T \to X$ factors through $i$ in at most one way.
 :::
 
@@ -86,7 +86,7 @@ The order in the definition of an immersion matters. By part 3 the other order g
 
 ## Intersections
 
-::: definition def:fpr-intersection (Intersection of closed subschemes)
+::: definition def:fpr-intersection (Intersection of closed subschemes) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $Z$ and $Z'$ be closed subschemes of $X$. Their **scheme-theoretic intersection** is $Z \cap Z' = Z \times_X Z'$.
 :::
 

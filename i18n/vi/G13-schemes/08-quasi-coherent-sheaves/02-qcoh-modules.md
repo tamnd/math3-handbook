@@ -1,7 +1,7 @@
 ---
 title: "Các bó môđun"
 source: content/G13-schemes/08-quasi-coherent-sheaves/02-qcoh-modules.md
-source_hash: "09696eb9"
+source_hash: "c39fe584"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Một lát cắt $s \in \Gamma(X, \mathcal{F})$ cũng chính là một cấu x�
 
 ## Tích tensor và bó các đồng cấu
 
-::: definition def:qcoh-tensor (Tích tensor và bó các đồng cấu)
+::: definition def:qcoh-tensor (Tích tensor và bó các đồng cấu) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $\mathcal{F}$ và $\mathcal{G}$ là các $\mathcal{O}_X$-môđun.
 
 1. Tích $\mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{G}$, gọi là **tích tensor của các bó môđun**, là bó hóa của tiền bó $U \mapsto \mathcal{F}(U) \otimes_{\mathcal{O}_X(U)} \mathcal{G}(U)$.
@@ -47,7 +47,7 @@ Thật vậy, phép bó hóa không làm thay đổi các thớ. Quy tắc $s_x 
 
 ## Các bó tự do địa phương
 
-::: definition def:qcoh-locally-free (Bó tự do địa phương)
+::: definition def:qcoh-locally-free (Bó tự do địa phương) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Một $\mathcal{O}_X$-môđun là *tự do* nếu nó đẳng cấu với $\mathcal{O}_X^{(I)}$ với một tập $I$. Nó là một **bó tự do địa phương** nếu $X$ có một phủ mở gồm các tập $U$ sao cho mỗi $\mathcal{F}|_U$ là tự do. Nó là *tự do địa phương hạng* $r$ nếu mỗi $\mathcal{F}|_U$ đẳng cấu với $\mathcal{O}_U^r$ với các tập $U$ của một phủ mở.
 :::
 

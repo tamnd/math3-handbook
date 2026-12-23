@@ -1,7 +1,7 @@
 ---
 title: "Các giá trị của một hàm"
 source: content/G13-schemes/01-locally-ringed-spaces/08-lrs-values.md
-source_hash: "014696b8"
+source_hash: "07427682"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Trái: một hàm liên tục $f$ trên một đường thẳng với ba không 
 
 Tập hữu hạn có hai điểm có vành $k \times k$ với [[idempotent-element|phần tử lũy đẳng]] $e = (1, 0)$, tức là $e^2 = e$. Nó bằng $1$ trên một mảnh mở và bằng $0$ trên mảnh kia. Trên một không gian vành địa phương, mọi phần tử lũy đẳng đều có dạng này.
 
-::: proposition prop:lrs-idempotents (Các phần tử lũy đẳng là các tập vừa mở vừa đóng)
+::: proposition prop:lrs-idempotents (Các phần tử lũy đẳng là các tập vừa mở vừa đóng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một không gian vành địa phương. Ánh xạ $e \mapsto X_e$ là một song ánh từ các phần tử lũy đẳng của $\Gamma(X, \mathcal{O}_X)$ đến các tập con vừa mở vừa đóng của $X$. Ánh xạ ngược gửi $U$ đến hàm bằng $1$ trên $U$ và bằng $0$ trên $X \setminus U$.
 
 Vậy $X$ liên thông và khác rỗng khi và chỉ khi $\Gamma(X, \mathcal{O}_X)$ có đúng hai phần tử lũy đẳng, $0$ và $1$, với $0 \ne 1$.

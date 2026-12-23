@@ -18,12 +18,18 @@ If $w \le t$, the system @eq:bwd-welch has a solution.
 Let $I$ be the set of the $w$ wrong positions. Take $E = x^{t-w} \prod_{i \in I} (x - \alpha_i)$ and $N = fE$. Then $E$ is monic of degree $t$, and $\deg N < k + t$. The equations hold as above.
 :::
 
+::: lean prop:bwd-welch-solvable
+:::
+
 ::: theorem thm:bwd-welch (Berlekamp and Welch)
 Let $1 \le k \le n$ and $t = \lfloor (n - k)/2 \rfloor$. Let $\deg f < k$, and suppose that $y_i \ne f(\alpha_i)$ for at most $t$ indices $i$. Then every solution $(E, N)$ of @eq:bwd-welch satisfies $N = fE$. So $f = N/E$.
 :::
 
 ::: proof
 Let $P = N - fE$. Its degree is less than $t + k$. At each of the $n - w$ correct points $P(\alpha_i) = y_i E(\alpha_i) - f(\alpha_i) E(\alpha_i) = 0$. We have $n - w \ge n - t \ge t + k$, since $2t \le n - k$. So $P$ has more roots than its degree allows, and $P = 0$ by @thm:pring-roots.
+:::
+
+::: lean thm:bwd-welch
 :::
 
 ::: proposition prop:bwd-welch-locator (The zeros of E)
@@ -34,6 +40,9 @@ So $E$ is zero at every wrong point, and there are $q^{t-w}$ solutions.
 
 ::: proof
 Let $(E, N)$ be a solution. At a wrong point $y_i E(\alpha_i) = N(\alpha_i) = f(\alpha_i) E(\alpha_i)$ with $y_i \ne f(\alpha_i)$, so $E(\alpha_i) = 0$. So $E$ is divisible by the product (@thm:pring-roots), and the quotient is monic of degree $t - w$. Conversely, each such $E$ gives a solution, as in the proof of @prop:bwd-welch-solvable.
+:::
+
+::: lean prop:bwd-welch-locator
 :::
 
 For $w = t$ the solution is unique, and the zeros of $E$ are the wrong points (@fig:bwd-welch). For $w < t$ the factor $E_1$ is arbitrary, so a zero of $E$ does not prove an error.
@@ -49,6 +58,9 @@ The word of @fig:bwd-opening, with $f = x^2 + 5x + 3$. The polynomial $E = (x - 
 4. divide $N$ by $E$; if the remainder is not 0 or $\deg(N/E) \ge k$, report a failure
 5. $c \leftarrow$ the values of $N/E$; if $d(y, c) > t$, report a failure
 6. output: $N/E$ and $c$
+:::
+
+::: lean alg:bwd-welch
 :::
 
 The tests in the steps 3, 4 and 5 matter when $w > t$. Then the system may have no solution, $E$ may not divide $N$, or $N/E$ may belong to another codeword. With the tests, the algorithm is a bounded distance decoder: if some codeword has distance at most $t$ from $y$, the theorem applies to it. Any solution of the system will do.

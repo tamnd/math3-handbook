@@ -1,7 +1,7 @@
 ---
 title: "Bó chính tắc"
 source: content/G13-schemes/10-smooth-morphisms/10-smo-canonical.md
-source_hash: "1872cfec"
+source_hash: "679e12b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trên một đường cong trơn, bó các vi phân có hạng $1$. Khi số chi
 
 Cho $\mathcal{E}$ là một bó tự do địa phương hạng $r$ trên một lược đồ $X$. *Định thức* $\det\mathcal{E} = \Lambda^r\mathcal{E}$ là bó được cho bởi $\Lambda^r\mathcal{E}(U)$ trên các tập mở afin $U$ mà trên đó $\mathcal{E}$ là tự do. Với một $U'$ nhỏ hơn, một cơ sở đi đến một cơ sở, nên các bó này trùng nhau trên các phần giao và dán lại được. Bó $\det\mathcal{E}$ là tự do địa phương hạng $1$. Chương 9 gọi nó là một bó khả nghịch (@def:lbd-invertible). Đối ngẫu của một bó khả nghịch là $\mathcal{L}^\vee = \mathcal{H}om(\mathcal{L}, \mathcal{O}_X)$.
 
-::: lemma lem:smo-det (Định thức trong một dãy khớp)
+::: lemma lem:smo-det (Định thức trong một dãy khớp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $0 \to \mathcal{E}' \to \mathcal{E} \to \mathcal{E}'' \to 0$ là một dãy khớp của các bó tự do địa phương có hạng $a$, $a + b$ và $b$. Khi đó $\det\mathcal{E}' \otimes \det\mathcal{E}'' \cong \det\mathcal{E}$.
 :::
 
@@ -22,7 +22,7 @@ $$ (e_1 \wedge \dots \wedge e_a) \otimes (\bar{e}_{a + 1} \wedge \dots \wedge \b
 Các phép nâng khác nhau một phần tử của $\mathcal{E}'(U)$, và $e_1 \wedge \dots \wedge e_a \wedge e' = 0$ với $e' \in \mathcal{E}'(U)$. Vậy kết quả không phụ thuộc vào các phép nâng. Các cơ sở khác nhân cả hai vế với cùng hai định thức. Vậy các ánh xạ cho tất cả các $U$ trùng nhau trên các phần giao, và chúng dán lại thành một đẳng cấu.
 :::
 
-::: definition def:smo-canonical (Bó chính tắc)
+::: definition def:smo-canonical (Bó chính tắc) {lean="none: định nghĩa dùng bó vi phân của một cấu xạ lược đồ, mà Mathlib không có"}
 Cho $X \to S$ là trơn với số chiều tương đối $d$. **Bó chính tắc** của $X$ trên $S$ là $\omega_{X/S} = \det\Omega_{X/S} = \Lambda^d\Omega_{X/S}$. Nếu $X$ trơn trên một trường $k$, ta viết $\omega_X$ thay cho $\omega_{X/\operatorname{Spec} k}$.
 :::
 
@@ -40,7 +40,7 @@ Cho $Y$ là một đường cong trơn trên một mặt trơn $X$. Tại một 
 Một đường cong trơn $Y$ trên một mặt trơn $X$, với một vectơ tiếp xúc và một vectơ pháp tuyến tại một điểm. Phương trình địa phương $f$ của $Y$ không thay đổi ở cấp một dọc theo vectơ tiếp xúc, và nó thay đổi dọc theo vectơ pháp tuyến.
 :::
 
-::: theorem thm:smo-adjunction (Công thức liên hợp)
+::: theorem thm:smo-adjunction (Công thức liên hợp) {lean="none: phát biểu dùng bó chính tắc, mà thư viện này chưa phát biểu"}
 Cho $X$ trơn với số chiều tương đối $d \ge 1$ trên một trường $k$. Cho $i : Y \to X$ là một lược đồ con đóng mà iđêan $\mathcal{I}$ của nó về mặt địa phương được sinh bởi một phần tử không phải là ước của không. Cho $Y$ trơn trên $k$. Khi đó $Y$ có số chiều tương đối $d - 1$, dãy
 $$ 0 \to \mathcal{I}/\mathcal{I}^2 \to i^\ast\Omega_{X/k} \to \Omega_{Y/k} \to 0 $$ {#eq:smo-conormal-exact}
 là khớp, và
@@ -57,7 +57,7 @@ Theo @lem:smo-det, $i^\ast\omega_X \cong i^\ast\mathcal{I} \otimes \omega_Y$. L�
 
 Đẳng cấu @eq:smo-adjunction là **công thức liên hợp cho các lược đồ**. Giả thiết rằng $Y$ trơn là cần thiết. Nếu $Y$ không trơn trên $k$ thì $df$ bằng $0$ trong thớ thặng dư tại một điểm nào đó, và $\Omega_{Y/k}$ không tự do địa phương hạng $d - 1$. Nếu $X$ là nguyên thì $\mathcal{I}^\vee = \mathcal{O}_X(Y)$ theo ký hiệu của Chương 9 (@def:lbd-cartier), và công thức trở thành $K_Y = (K_X + Y)|_Y$ cho các lớp ước.
 
-::: corollary cor:smo-hypersurface (Siêu mặt)
+::: corollary cor:smo-hypersurface (Siêu mặt) {lean="none: phát biểu dùng bó chính tắc, mà thư viện này chưa phát biểu"}
 Cho $n \ge 2$, cho $k$ là một trường và $F \in k[x_0, \dots, x_n]$ là một dạng khác không có bậc $d \ge 1$. Giả sử $Y = V_+(F) \subset \mathbb{P}^n_k$ trơn trên $k$. Khi đó $\omega_Y \cong \mathcal{O}(d - n - 1)|_Y$.
 :::
 

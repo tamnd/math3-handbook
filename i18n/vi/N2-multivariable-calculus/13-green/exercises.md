@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/13-green/exercises.md
-source_hash: "4451dcb5"
+source_hash: "0ea7674b"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,6 +111,9 @@ Mô phỏng một máy đo diện tích tuyến tính, như trong @sec:green-are
 
 ::: exercise exr:green-rectangle-lean {level=3 lean=true}
 Mathlib chứng minh dạng thông lượng của định lý Green trên một hình chữ nhật dưới tên `MeasureTheory.integral2_divergence_prod_of_hasFDerivAt` [@mathlib2026]. Trong phát biểu này, `ℝ × ℝ` là mặt phẳng và `f g : ℝ × ℝ → E` là cặp hàm cho trường. Tích phân kép được viết thành tích phân lặp `∫ x in a₁..b₁, ∫ y in a₂..b₂, _` còn số hạng biên là tổng của bốn tích phân trên các cạnh. Hãy áp dụng nó cho $f = Q$ và $g = -P$ để phát biểu và chứng minh @thm:green-rectangle trong Lean, cho các hàm thực $P$ và $Q$ khả vi tại mỗi điểm của $\mathbb{R}^2$ và có đạo hàm liên tục.
+:::
+
+::: lean exr:green-rectangle-lean
 :::
 
 ::: exercise exr:green-pick {level=4 source=pick1899}

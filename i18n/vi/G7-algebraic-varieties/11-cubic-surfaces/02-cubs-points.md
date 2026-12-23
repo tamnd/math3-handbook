@@ -1,7 +1,7 @@
 ---
 title: "Các đường thẳng đi qua một điểm"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/02-cubs-points.md
-source_hash: "9339f6d4"
+source_hash: "8a0c3d2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:cubs-surface (Mặt bậc ba)
 Một **mặt bậc ba** là một đa tạp $S = V(F) \subset \mathbb{P}^3$ với một dạng $F \ne 0$ bậc $3$ theo bốn biến. Nó là một *mặt bậc ba trơn* nếu $F$ là một dạng trơn, tức là nếu $F$ và bốn đạo hàm riêng của nó không có không điểm chung nào trong $\mathbb{P}^3$.
+:::
+
+::: lean def:cubs-surface
 :::
 
 Theo @prop:tspc-smooth-form, khi đó đa tạp $S$ trơn, có số chiều $2$, và $I(S) = (F)$. Vậy mặt phẳng tiếp xúc $\mathbb{T}_pS$ tại một điểm $p = [a]$ của $S$ có phương trình $\sum_j \frac{\partial F}{\partial x_j}(a) \, x_j = 0$. Mặt phẳng $x^3 = 0$ cho thấy nên đòi hỏi một dạng trơn, chứ không chỉ một đa tạp trơn.
@@ -59,6 +62,9 @@ Ba đường thẳng đi qua cùng một điểm là một ngoại lệ, và nh�
 
 ::: definition def:cubs-eckardt (Điểm Eckardt)
 Một điểm $p$ của một mặt bậc ba trơn $S$ là một **điểm Eckardt** của $S$ nếu có ba đường thẳng của $S$ đi qua $p$.
+:::
+
+::: lean def:cubs-eckardt
 :::
 
 ::: example ex:cubs-eckardt-fermat (Các điểm Eckardt của mặt Fermat)

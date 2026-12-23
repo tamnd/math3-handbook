@@ -1,7 +1,7 @@
 ---
 title: "Đại số con xuyến"
 source: content/A9-lie-algebras/06-root-space-decomposition/02-rtsp-toral.md
-source_hash: "c70ad73e"
+source_hash: "9f67a003"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các ma trận đường chéo trong $\mathfrak{sl}_3$ giao hoán với nhau, v�
 
 ::: definition def:rtsp-toral (Đại số con xuyến)
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$. Một **đại số con xuyến** của $L$ là một đại số con $T$ sao cho mọi phần tử của $T$ là một [[semisimple-element-lie|phần tử nửa đơn]] của $L$. Một đại số con xuyến tối đại là một đại số con xuyến không nằm trong đại số con xuyến nào lớn hơn.
+:::
+
+::: lean def:rtsp-toral
 :::
 
 Vậy $\operatorname{ad} x : L \to L$ chéo hóa được với mọi $x \in T$. Tên gọi đến từ các nhóm ma trận, ở đó tập các ma trận đường chéo khả nghịch được gọi là một xuyến.

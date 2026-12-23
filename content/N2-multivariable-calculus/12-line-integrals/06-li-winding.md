@@ -53,6 +53,9 @@ Let $\boldsymbol{\gamma}$ be a closed piecewise smooth curve in $\mathbb{R}^2$ a
 $$ w(\boldsymbol{\gamma}, \mathbf{p}) = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \mathbf{A}_{\mathbf{p}} \cdot d\mathbf{r} = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \frac{-(y - p_2) \, dx + (x - p_1) \, dy}{(x - p_1)^2 + (y - p_2)^2} . $$ {#eq:li-winding}
 :::
 
+::: lean def:winding-number
+:::
+
 By @eq:li-angle-circle the circle about $\mathbf{p}$, run once counterclockwise, has the winding number 1 around $\mathbf{p}$. Run $n$ times, it has the winding number $n$. Run clockwise, it has $-1$, by @thm:line-integral-reparametrization. @fig:li-winding-number shows a curve with three different winding numbers.
 
 ::: figure fig:li-winding-number {fig=n2-winding-number width=0.7}

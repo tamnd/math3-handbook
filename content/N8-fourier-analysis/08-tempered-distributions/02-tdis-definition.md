@@ -17,6 +17,9 @@ $$ |T(\varphi)| \le C \, q_N(\varphi) \qquad \text{for all } \varphi \in \mathca
 The tempered distributions on $\mathbb{R}^n$ form the vector space $\mathcal{S}'(\mathbb{R}^n)$.
 :::
 
+::: lean def:tdis-tempered
+:::
+
 The bound is the same as continuity: a linear functional $T$ on $\mathcal{S}(\mathbb{R}^n)$ is tempered exactly when $\varphi_k \to \varphi$ in $\mathcal{S}(\mathbb{R}^n)$ implies $T(\varphi_k) \to T(\varphi)$. If @eq:tdis-bound holds, then $|T(\varphi_k) - T(\varphi)| \le C q_N(\varphi_k - \varphi) \to 0$. If it fails for every pair $C = N = k$, there are $\varphi_k$ with $|T(\varphi_k)| > k \, q_k(\varphi_k)$. Then $q_k(\varphi_k) > 0$, and $\theta_k = \varphi_k / (k \, q_k(\varphi_k))$ has $q_N(\theta_k) \le \frac1k$ for $k \ge N$. So $\theta_k \to 0$, while $|T(\theta_k)| > 1$.
 
 ## Tempered distributions are distributions
@@ -58,11 +61,17 @@ Let $T_{g_1} = T_{g_2}$ and $g = g_1 - g_2$. Then $g$ is integrable on each ball
 Part 3. The two integrals over $x \ge \varepsilon$ and $x \le -\varepsilon$ add up to $\int_\varepsilon^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$. By the mean value theorem, applied to the real and imaginary parts, the integrand is at most $4 \sup |\varphi'|$ in absolute value. For $x \ge 1$ it is at most $\frac{2}{x^2} \sup |y \varphi(y)|$. So the limit exists, and its absolute value is at most $4 \sup |\varphi'| + 2 \sup |y \varphi(y)| \le 4 q_1(\varphi)$.
 :::
 
+::: lean prop:tdis-examples
+:::
+
 By part 1 we may write $g$ for $T_g$, and we do so from now on. The function $\frac1x$ is not integrable near $0$, so the principal value takes its place.
 
 ::: definition def:tdis-temperate-growth (Temperate growth)
 A **function of temperate growth** on $\mathbb{R}^n$ is a function $g : \mathbb{R}^n \to \mathbb{C}$ with derivatives of all orders such that for each multi-index $\beta$ there are $C$ and $m$ with
 $$ |\partial^\beta g(x)| \le C \, (1 + |x|^2)^m \qquad \text{for all } x . $$ {#eq:tdis-temperate}
+:::
+
+::: lean def:tdis-temperate-growth
 :::
 
 The numbers $C$ and $m$ may depend on $\beta$. Polynomials are of temperate growth, and so are $e^{2\pi i a \cdot x}$ and $(1 + |x|^2)^{s/2}$ for real $s$. So is $e^{i\pi |x|^2}$, although its derivatives of order $k$ grow like $|x|^k$. The function $\sin(e^x)$ on $\mathbb{R}$ is smooth and bounded, but its derivative $e^x \cos(e^x)$ is not bounded by a polynomial. So it is not of temperate growth. Each function of temperate growth is a tempered distribution, by part 1 of @prop:tdis-examples.

@@ -26,7 +26,7 @@ The second proof does not use valuation rings. It shows directly that images of 
 
 Let $A$ be a ring, $S_\bullet = A[x_0, \dots, x_n]$ and $I$ a homogeneous ideal. For $m \ge 0$ let $N_m$ be the number of monomials of degree $m$, so $S_m$ is a free $A$-module of rank $N_m$. Choose homogeneous generators $F_\lambda$ of $I$, finitely or infinitely many. The products $x^\alpha F_\lambda$ of degree $m$ with monomials $x^\alpha$ generate the $A$-module $I \cap S_m$. Their coefficients are the columns of a matrix $M_m$ with $N_m$ rows. Let $J_m \subseteq A$ be the ideal that the minors of $M_m$ of size $N_m$ generate.
 
-::: theorem thm:prj-elimination (The image of a closed set)
+::: theorem thm:prj-elimination (The image of a closed set) {lean="none: the proof is long and is left to a later pass"}
 Let $\pi : \mathbb{P}^n_A \to \operatorname{Spec} A$ be the projection. The image of $V_+(I)$ is closed, and
 $$ \pi(V_+(I)) = V\Big( \sum_m J_m \Big) = V(I^{\mathrm{sat}} \cap A) . $$ {#eq:prj-image}
 :::

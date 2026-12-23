@@ -1,7 +1,7 @@
 ---
 title: "Số chiều của thớ"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/05-vdim-fibres.md
-source_hash: "30660c63"
+source_hash: "ed66942a"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Hãy theo dõi phần 2 với ánh xạ $(x, y) \mapsto (x, xy)$. Ở đây $A =
 
 ::: definition def:vdim-constructible (Tập xây dựng được)
 Một tập con $C$ của một đa tạp tựa xạ ảnh $X$ là một **tập xây dựng được** nếu nó là một hợp hữu hạn của các tập $U \cap Z$ với $U$ mở và $Z$ đóng trong $X$.
+:::
+
+::: lean def:vdim-constructible
 :::
 
 Ảnh trong @ex:vdim-crush là xây dựng được: nó là hợp của tập mở $a \ne 0$ và tập đóng $\{ (0, 0) \}$. Kết quả tiếp theo nói rằng không ảnh nào có thể xấu hơn.

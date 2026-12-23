@@ -1,7 +1,7 @@
 ---
 title: "Các nhân và giá trị biên"
 source: content/N13-harmonic-analysis/01-maximal-function/08-hmx-kernels.md
-source_hash: "b6a65138"
+source_hash: "6e57b9f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một trung bình của $f$ trên hình cầu là một tích chập với $\fra
 
 Với một hàm $k$ trên $\mathbb{R}^n$ và $t > 0$ cho $k_t(x) = t^{-n} k(x/t)$. Phép này không làm đổi tích phân. Một hàm $\psi$ là một **hàm trội xuyên tâm** của $k$ nếu $|k(x)| \le \psi(x)$ và $\psi(x) = \psi_0(|x|)$ với mọi $x \ne 0$, với một hàm giảm $\psi_0 : (0, \infty) \to [0, \infty)$.
 
-::: theorem thm:hmx-majorant (Tích chập và hàm cực đại)
+::: theorem thm:hmx-majorant (Tích chập và hàm cực đại) {lean="none: Mathlib không có hàm cực đại Hardy-Littlewood"}
 Cho $k$ là một hàm đo được trên $\mathbb{R}^n$ với một hàm trội xuyên tâm $\psi \in L^1(\mathbb{R}^n)$. Với mỗi $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ và mỗi $x$
 $$ \sup_{t > 0} \int |k_t(y)| \, |f(x - y)| \, dy \le \lVert \psi \rVert_1 \, Mf(x) . $$ {#eq:hmx-majorant}
 Nói riêng $\sup_{t > 0} |f * k_t| \le \lVert \psi \rVert_1 \, Mf$ ở mọi chỗ mà $Mf$ hữu hạn.
@@ -57,7 +57,7 @@ Với $1 \le p \le \infty$ và $f \in L^p(\mathbb{R}^n)$, mở rộng Poisson c�
 
 Hàm $u$ có trở về $f$ ở biên không? Với hầu khắp $x$ ta muốn có giới hạn $f(x)$ dọc theo mỗi đường đi tới $(x, 0)$ mà không đến quá gần biên. Với $\beta > 0$ tập $\{(y, t) : |y - x| < \beta t\}$ là một hình nón có đỉnh tại $(x, 0)$. Một hàm $u$ trên nửa không gian có **giới hạn không tiếp tuyến** $L$ tại $x$ nếu, với mỗi $\beta > 0$, $u(y, t) \to L$ khi $(y, t) \to (x, 0)$ bên trong hình nón này.
 
-::: theorem thm:hmx-fatou (Các giới hạn không tiếp tuyến)
+::: theorem thm:hmx-fatou (Các giới hạn không tiếp tuyến) {lean="none: chứng minh cần cận của mở rộng Poisson bởi hàm cực đại, mà thư viện này chưa phát biểu"}
 Cho $1 \le p \le \infty$, $f \in L^p(\mathbb{R}^n)$, và cho $u$ là mở rộng Poisson của nó.
 
 1. Với mỗi $\beta > 0$ và mỗi $x$

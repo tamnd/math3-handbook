@@ -6,6 +6,9 @@ title: The codes RM(r, m)
 Let $0 \le r \le m$. The **Reed-Muller code** $\operatorname{RM}(r, m)$ of order $r$ is the set of all words of length $2^m$ whose reduced polynomial has degree at most $r$. We also put $\operatorname{RM}(-1, m) = \{0\}$.
 :::
 
+::: lean def:rmc-rm
+:::
+
 A sum of two reduced polynomials of degree at most $r$ is a reduced polynomial of degree at most $r$, so this is a linear code. (The zero polynomial counts here for every $r$.) The order of the points is @eq:rmc-order. Another order gives an equivalent code (@def:lcod-equivalent). In this chapter, "is the code" for a code from another chapter means equal up to the order of the positions.
 
 ::: theorem thm:rmc-dimension (Dimension)
@@ -15,6 +18,9 @@ $$ k = \sum_{i=0}^{r} \binom{m}{i} . $$ {#eq:rmc-dimension}
 
 ::: proof
 The words of the monomials $x_S$ with $|S| \le r$ span the code. By the uniqueness in @prop:rmc-polynomials no nontrivial sum of them is the zero word, so they are independent. There are $\binom{m}{i}$ sets $S$ with $|S| = i$.
+:::
+
+::: lean thm:rmc-dimension
 :::
 
 So $\operatorname{RM}(1, 5)$ has dimension $1 + 5 = 6$. It is the code of the opening.
@@ -30,6 +36,9 @@ $$ \sum_{x \in \mathbb{F}_2^m} c(x) = a_{\{1, \dots, m\}} . $$ {#eq:rmc-sum}
 
 ::: proof
 The word of $x_S$ has $2^{m - |S|}$ letters 1. This number is odd only for $|S| = m$. So in $\mathbb{F}_2$ only the monomial $x_1 x_2 \cdots x_m$ adds to the sum.
+:::
+
+::: lean lem:rmc-sum
 :::
 
 A word has even weight exactly when the sum of its letters is 0. So for $m \ge 1$ the code $\operatorname{RM}(m - 1, m)$ is the even weight code.

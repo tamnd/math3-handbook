@@ -58,6 +58,9 @@ For $a(u) = u$ part 3 says that the most negative slope of $u$ is $-\frac{1}{T -
 Let $u$ be a $C^1$ solution on $\mathbb{R} \times [0, T)$ with $T < \infty$. It has a **gradient catastrophe** at the time $T$ if $u$ is bounded, and $u_x$ is unbounded on $\mathbb{R} \times [t_0, T)$ for every $t_0 < T$.
 :::
 
+::: lean def:pfo-catastrophe
+:::
+
 If $T$ is finite and positive and $g$ is bounded, the solution of @thm:pfo-breaking has a gradient catastrophe at $T$. Indeed $\frac{\partial}{\partial x} a(u) = a'(u)u_x$, and $a'$ is bounded on the bounded range of $g$. So $u_x$ is unbounded, by @eq:pfo-slope.
 
 ::: example ex:pfo-breaking-bump (A bump breaks)

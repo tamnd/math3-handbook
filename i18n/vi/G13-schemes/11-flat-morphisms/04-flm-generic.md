@@ -1,7 +1,7 @@
 ---
 title: "Tính tự do tổng quát và các ánh xạ mở"
 source: content/G13-schemes/11-flat-morphisms/04-flm-generic.md
-source_hash: "f2bf6a0f"
+source_hash: "fd19071f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một họ có thể xấu tại những điểm đặc biệt. Định lý tiếp theo nói rằng các điểm xấu nằm trong một tập con đóng thực sự, nếu đáy là nguyên.
 
-::: theorem thm:flm-generic-freeness (Tính tự do tổng quát)
+::: theorem thm:flm-generic-freeness (Tính tự do tổng quát) {lean="none: Mathlib không có định lý tự do tổng quát"}
 Cho $A$ là một miền nguyên Noether, $B$ là một $A$-đại số kiểu hữu hạn và $M$ là một $B$-môđun hữu hạn sinh. Khi đó có một phần tử khác không $a \in A$ sao cho $M_a$ là một $A_a$-môđun tự do.
 :::
 
@@ -30,7 +30,7 @@ là đơn ánh. Gọi $Q$ là đối hạt nhân của nó. Đó là một $P$-m
 Xét một $\mathfrak{p}_j$. Nếu $\mathfrak{p}_j \cap A \neq 0$ thì $(P/\mathfrak{p}_j)_a = 0$ với một phần tử khác không $a \in A$ nào đó. Nếu $\mathfrak{p}_j \cap A = 0$ thì các ảnh của $t_1, \dots, t_e$ trong $P/\mathfrak{p}_j$ thỏa mãn một đa thức khác không trên $K$. Vậy bậc siêu việt của $P/\mathfrak{p}_j$ trên $K$ nhỏ hơn $e$, và giả thiết quy nạp áp dụng được. Với $e = 0$ ta có $P = A$, và chỉ trường hợp thứ nhất xảy ra. Vậy có một phần tử khác không $a$ sao cho mọi $(P/\mathfrak{p}_j)_a$ đều tự do trên $A_a$, và khi đó $Q_a$ là tự do. Dãy $0 \to P_a^r \to B_a \to Q_a \to 0$ chẻ ra, và $P_a^r$ tự do trên $A_a$. Vậy $B_a$ là tự do.
 :::
 
-::: corollary cor:flm-generic-flat (Tính phẳng tổng quát)
+::: corollary cor:flm-generic-flat (Tính phẳng tổng quát) {lean="none: chứng minh cần định lý tự do tổng quát, mà Mathlib không có"}
 Cho $S$ là một lược đồ Noether nguyên và $X \to S$ là một cấu xạ kiểu hữu hạn. Khi đó có một tập mở khác rỗng $V \subseteq S$ sao cho $X_V \to V$ là phẳng.
 :::
 

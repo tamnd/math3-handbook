@@ -16,6 +16,9 @@ Left: the unit ball of $\mathbb{R}^3$. Right: its image under the diagonal map w
 Let $X$ and $Y$ be normed spaces. A bounded operator $F \in B(X, Y)$ is a **finite rank operator** if its range has finite dimension. This dimension is the rank of $F$.
 :::
 
+::: lean def:fred-finite-rank
+:::
+
 A finite rank operator is compact (@ex:asc-compact-operators). Let $y_1, \dots, y_m$ be a basis of the range of $F$, and write $F x = \sum_i f_i(x) \, y_i$. The coordinates of a vector in the basis are continuous on the range, since all norms on a space of finite dimension are equivalent. So each $f_i$ is a bounded functional. Conversely, each map $x \mapsto \sum_i f_i(x) \, y_i$ with $f_i \in X^*$ and $y_i \in Y$ is a finite rank operator. The operator $A$ of Section 9.1 is $f \mapsto \langle x, f \rangle \, x$, of rank $1$.
 
 ::: proposition prop:fred-ideal (The compact operators form a closed ideal)
@@ -30,6 +33,9 @@ In particular the compact operators on $X$ form a closed two-sided ideal of $B(X
 ::: proof
 1. Let $T_1$ and $T_2$ be compact, let $c \in \mathbb{K}$, and let $(x_n)$ be bounded. Take a subsequence along which $T_1 x_n$ converges, and a further one along which $T_2 x_n$ converges. Along it, $(T_1 + c T_2) x_n$ converges. The set is closed by @prop:asc-compact-limit.
 2. Let $(w_n)$ be bounded in $W$. Then $(R w_n)$ is bounded in $X$, so $(T R w_n)$ has a convergent subsequence. Let $(x_n)$ be bounded in $X$, and let $T x_{n_k} \to y$. Then $Q T x_{n_k} \to Q y$, since $Q$ is continuous.
+:::
+
+::: lean prop:fred-ideal
 :::
 
 ## Integral operators on L2
@@ -56,6 +62,9 @@ Let $X$ and $Y$ be normed spaces, and let $T \colon X \to Y$ be compact. If $x_n
 For $g \in Y^*$, the functional $g \circ T$ is bounded on $X$, so $g(T x_n) \to g(T x)$. Thus $T x_n \rightharpoonup T x$. Suppose that $\lVert T x_n - T x \rVert$ does not tend to $0$. Then there are an $\varepsilon > 0$ and a subsequence with $\lVert T x_{n_k} - T x \rVert \ge \varepsilon$ for each $k$. The sequence $(x_n)$ is bounded by @prop:wtop-bounded, so a further subsequence has $T x_{n_{k_j}} \to y$ in norm. A limit in norm is also a weak limit, and weak limits are unique by @cor:hahn-separates-points. So $y = T x$, which contradicts $\lVert T x_{n_k} - T x \rVert \ge \varepsilon$.
 :::
 
+::: lean prop:fred-weak-to-norm
+:::
+
 The right shift $S$ on $\ell^p$ is not compact, since $S e_n = e_{n+1}$ and $\lVert e_{n+1} - e_{m+1} \rVert_p = 2^{1/p}$ for $n \ne m$, so $(S e_n)$ has no convergent subsequence. The same holds for $p = \infty$ with the distance $1$. The multiplication operator $M$ is not compact either, and @prop:fred-weak-to-norm proves it. The functions $u_n(x) = \sqrt2 \sin(n \pi x)$ form an orthonormal sequence in $L^2[0, 1]$, so $u_n \rightharpoonup 0$ by @prop:wtop-orthonormal. An integration by parts gives
 $$ \lVert M u_n \rVert^2 = \int_0^1 x^2 \big( 1 - \cos(2 n \pi x) \big) \, dx = \frac13 - \frac{1}{2 n^2 \pi^2} , $$
 which tends to $\frac13$ and not to $0$.
@@ -70,6 +79,9 @@ Let $X$ be a normed space, let $H$ be a Hilbert space, and let $T \colon X \to H
 
 ::: proof
 Let $B$ be the closed unit ball of $X$. The set $T(B)$ is relatively compact, so it is totally bounded. Take $x_1, \dots, x_m \in B$ such that each point of $T(B)$ has a distance less than $\varepsilon$ from some $T x_i$. Let $P$ be the orthogonal projection onto the span $E$ of $T x_1, \dots, T x_m$, which is closed since it has finite dimension. Put $F = P T$, of finite rank. For $x \in B$, the point $P T x$ is the point of $E$ nearest to $T x$ (@thm:lsp-projection). Choose $i$ with $\lVert T x - T x_i \rVert < \varepsilon$. Since $T x_i \in E$, $\lVert T x - P T x \rVert \le \lVert T x - T x_i \rVert < \varepsilon$. So $\lVert T - F \rVert \le \varepsilon$.
+:::
+
+::: lean prop:fred-finite-rank-limit
 :::
 
 The proof needs only projections of norm $1$ onto finite-dimensional subspaces near the compact set $T(B)$. In many Banach spaces, such as $\ell^p$ and $c_0$, the coordinate projections do the same job. This fails in general. Enflo built in 1973 a separable Banach space $Y$ and a compact operator into $Y$ that is not a limit of finite rank operators [@enflo1973]. The space $Y$ is the space of Section 1.6 without the approximation property.

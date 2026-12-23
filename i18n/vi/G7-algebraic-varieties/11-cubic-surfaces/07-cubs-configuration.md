@@ -1,7 +1,7 @@
 ---
 title: "Những đường nào cắt nhau"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/07-cubs-configuration.md
-source_hash: "de9b50be"
+source_hash: "91762b9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ a_i = (0; -e_i) , \qquad b_j = (2; e - e_j) , \qquad c_{ij} = (1; e_i + e_j) 
 trong đó $e_1, \dots, e_6$ là cơ sở chính tắc của $\mathbb{Z}^6$ và $e$ là tổng các vectơ của cơ sở này. Tích @eq:blw-form cho $a_i \cdot a_j = 0$, và $a_i \cdot b_j$ là thành phần của $e - e_j$ ở vị trí $i$. Tương tự, $a_i \cdot c_{jk}$ là thành phần của $e_j + e_k$ ở vị trí $i$. Với $i \ne j$ ta có $b_i \cdot b_j = 4 - 4 = 0$. Cuối cùng, $b_i \cdot c_{jk}$ bằng $2 - 2 = 0$ nếu $i \notin \{j, k\}$, và bằng $2 - 1 = 1$ nếu không. Và $c_{ij} \cdot c_{kl} = 1 - |\{i, j\} \cap \{k, l\}|$. Hai đường thẳng cắt nhau khi và chỉ khi tích này bằng $1$.
 :::
 
+::: lean prop:cubs-meeting
+:::
+
 ::: figure fig:cubs-incidence {fig=g7-cubs-incidence width=0.72}
 Bảng của $27$ đường thẳng. Một ô được tô nếu đường thẳng của hàng và đường thẳng của cột cắt nhau. Mỗi hàng có mười ô được tô. Bảng này như nhau với mọi mặt bậc ba trơn.
 :::
@@ -36,6 +39,9 @@ Một mặt bậc ba trơn có $45$ mặt phẳng tiếp xúc tại ba điểm v
 
 ::: proof
 Mỗi đường thẳng nằm trong $5$ mặt phẳng tiếp xúc tại ba điểm, và mỗi mặt phẳng này chứa $3$ đường thẳng. Vậy có $27 \cdot 5/3 = 45$ mặt phẳng. Mỗi đường thẳng chéo với $16$ đường khác, nên có $27 \cdot 16/2 = 216$ cặp. Con số $72$ là một phần của chứng minh của @thm:cubs-group.
+:::
+
+::: lean prop:cubs-numbers
 :::
 
 Một *bộ sáu* là một tập gồm sáu đường thẳng của $S$ đôi một chéo nhau. Các đường thẳng $a_1, \dots, a_6$ là một ví dụ, và $b_1, \dots, b_6$ là một ví dụ khác.
@@ -73,6 +79,9 @@ $$ 27 \cdot 16 \cdot 10 \cdot 6 \cdot 2 = 51840 . $$ {#eq:cubs-order}
 Theo phần 2 đây là số các phép đối xứng. Mỗi bộ sáu có $6! = 720$ thứ tự, và $51840/720 = 72$.
 :::
 
+::: lean thm:cubs-group
+:::
+
 Theo chứng minh này, các hoán vị của các số và $s$ sinh ra cả nhóm. Trong A9 nhóm này lại xuất hiện, với tư cách nhóm Weyl của hệ nghiệm $E_6$. Ánh xạ $s$ có một ý nghĩa hình học: nó đến từ ánh xạ bậc hai của @prop:mrat-cremona với các điểm $p_1, p_2, p_3$.
 
 Mỗi bộ sáu có thứ tự cũng đến từ hình học: nó gồm các đường thẳng $a_1, \dots, a_6$ của một ánh xạ thích hợp như trong @thm:cubs-six-points (phần 1 của @exr:cubs-monodromy). Vậy với mỗi bộ sáu có một cấu xạ $S \to \mathbb{P}^2$ co các đường thẳng của nó thành điểm.
@@ -83,6 +92,9 @@ Theo phần 2 của định lý, điều gì đúng với bộ sáu $a_1, \dots,
 
 ::: definition def:cubs-double-six (Bộ sáu kép)
 Một **bộ sáu kép** là một cặp bộ sáu $\{l_1, \dots, l_6\}$, $\{l_1', \dots, l_6'\}$ sao cho $l_i$ cắt $l_j'$ khi và chỉ khi $i \ne j$.
+:::
+
+::: lean def:cubs-double-six
 :::
 
 Mỗi bộ sáu thuộc về đúng một bộ sáu kép. Vậy có $72/2 = 36$ bộ sáu kép (@fig:cubs-double-six).

@@ -16,6 +16,9 @@ $$ i_p(F, G) = \dim_k \mathcal{O}_p/(F, G)_p , $$
 an integer $\ge 0$ or $\infty$. For nonzero polynomials $f, g \in k[x, y]$ and $p \in \mathbb{A}^2$ we put $i_p(f, g) = \dim_k \mathcal{O}_{\mathbb{A}^2, p}/(f, g)$.
 :::
 
+::: lean def:bzt-number
+:::
+
 The two versions agree. If $p = [a : b : 1]$, take $L = z$. Then $\mathcal{O}_p$ is the localization of $k[x, y]$ at the maximal ideal of $(a, b)$ (@prop:mrat-local-ring), and $F/z^d$ is the dehomogenization $f = F(x, y, 1)$. So $i_p(F, G) = i_{(a, b)}(f, g)$, and the same holds in the other affine parts. A change of coordinates $T$ of $\mathbb{P}^2$ gives an isomorphism $\mathcal{O}_{T(p)} \to \mathcal{O}_p$, $u \mapsto u \circ T$. It carries $(F, G)_{T(p)}$ to $(F \circ T, G \circ T)_p$. So the number does not depend on coordinates.
 
 For a line we know the number already. Let $f = y$ and $p = (a, 0)$. Then $\mathcal{O}_p/(y, g)$ is the quotient of $k[x]_{(x - a)}$ by $g(x, 0)$, and therefore

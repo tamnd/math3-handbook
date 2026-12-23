@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức giá trị trung bình
 source: content/N2-multivariable-calculus/05-chain-rule/04-chain-mvt.md
-source_hash: "f6d37e54"
+source_hash: "d4d8816c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ f(\mathbf{b}) - f(\mathbf{a}) = \nabla f(\mathbf{c}) \cdot (\mathbf{b} - \mat
 
 ::: proof
 Đặt $\varphi(t) = f(\mathbf{a} + t(\mathbf{b} - \mathbf{a}))$ với $t \in [0, 1]$. Ánh xạ $t \mapsto \mathbf{a} + t(\mathbf{b} - \mathbf{a})$ là ánh xạ afin với vận tốc $\mathbf{b} - \mathbf{a}$, nên theo @eq:chain-along-curve $\varphi$ khả vi với $\varphi'(t) = \nabla f(\mathbf{a} + t(\mathbf{b} - \mathbf{a})) \cdot (\mathbf{b} - \mathbf{a})$. Theo @thm:mean-value có một $\tau \in (0, 1)$ với $\varphi(1) - \varphi(0) = \varphi'(\tau)$. Lấy $\mathbf{c} = \mathbf{a} + \tau(\mathbf{b} - \mathbf{a})$.
+:::
+
+::: lean prop:chain-mvt-scalar
 :::
 
 @fig:chain-mvt-segment cho thấy đoạn thẳng trong một tập lồi. Với một ánh xạ $\mathbf{f}$ nhận giá trị trong $\mathbb{R}^m$, ta có thể áp dụng mệnh đề cho từng thành phần, nhưng mỗi thành phần sẽ có điểm $\mathbf{c}_i$ riêng của nó. Nói chung không tồn tại một điểm chung cho mọi thành phần.
@@ -55,6 +58,9 @@ Nếu $U$ lồi thì mỗi đoạn thẳng nối hai điểm của $U$ nằm tro
 Cho $U \subseteq \mathbb{R}^n$ mở và lồi, và cho $\mathbf{f} \colon U \to \mathbb{R}^m$ khả vi với $\lVert D\mathbf{f}(\mathbf{x}) \rVert \le M$ với mọi $\mathbf{x} \in U$. Khi đó $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{y}) \rVert \le M \lVert \mathbf{x} - \mathbf{y} \rVert$ với mọi $\mathbf{x}, \mathbf{y} \in U$.
 :::
 
+::: lean cor:chain-convex-lipschitz
+:::
+
 Tính lồi là quan trọng. @fig:chain-mvt-failure cho thấy một tập mở không lồi và một hàm trên đó có đạo hàm nhỏ nhưng có bước nhảy lớn.
 
 ::: example ex:chain-angle-jump (Góc trên một hình vành khăn có khe cắt)
@@ -77,6 +83,9 @@ Cho $U \subseteq \mathbb{R}^n$ mở và liên thông đường, và cho $\mathbf
 Trước hết, $\mathbf{f}$ không đổi trên mỗi hình cầu $B \subseteq U$: một hình cầu là tập lồi, và @cor:chain-convex-lipschitz với $M = 0$ cho $\mathbf{f}(\mathbf{x}) = \mathbf{f}(\mathbf{y})$ với $\mathbf{x}, \mathbf{y} \in B$.
 
 Bây giờ cho $\mathbf{a}, \mathbf{b} \in U$, và cho $\boldsymbol{\gamma} \colon [0, 1] \to U$ là một đường đi liên tục với $\boldsymbol{\gamma}(0) = \mathbf{a}$ và $\boldsymbol{\gamma}(1) = \mathbf{b}$. Gọi $T$ là tập các $t \in [0, 1]$ sao cho $\mathbf{f}(\boldsymbol{\gamma}(u)) = \mathbf{f}(\mathbf{a})$ với mọi $u \in [0, t]$, và đặt $s = \sup T$; tập $T$ chứa 0. Chọn một hình cầu $B = B(\boldsymbol{\gamma}(s), r) \subseteq U$. Vì $\boldsymbol{\gamma}$ liên tục tại $s$, có $\delta > 0$ sao cho $\boldsymbol{\gamma}(u) \in B$ với mọi $u \in [0, 1]$ thỏa $|u - s| < \delta$. Theo định nghĩa của $s$, có một $t \in T$ với $t > s - \delta$, và $\boldsymbol{\gamma}(t) \in B$. Trên $B$ ánh xạ $\mathbf{f}$ chỉ có một giá trị, và tại $\boldsymbol{\gamma}(t)$ giá trị này là $\mathbf{f}(\mathbf{a})$. Vậy $\mathbf{f}(\boldsymbol{\gamma}(u)) = \mathbf{f}(\mathbf{a})$ với mọi $u \in [0, 1]$ thỏa $u < s + \delta$. Do đó $\min(s + \delta/2, 1) \in T$. Mỗi số trong $T$ không lớn hơn $s$, nên giá trị nhỏ nhất này không phải là $s + \delta/2$. Vậy nó bằng 1, và $1 \in T$, điều này cho $\mathbf{f}(\mathbf{b}) = \mathbf{f}(\mathbf{a})$.
+:::
+
+::: lean prop:zero-derivative-constant-rn
 :::
 
 Tập phải liên thông đường. Trên hợp của hai hình tròn mở rời nhau, hàm bằng 0 trên hình tròn này và bằng 1 trên hình tròn kia có đạo hàm bằng không ở mọi nơi nhưng không phải hàm hằng.

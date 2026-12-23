@@ -1,7 +1,7 @@
 ---
 title: "Các điểm của một tích thớ"
 source: content/G13-schemes/04-fibre-products/04-fpr-points.md
-source_hash: "e7ea4a32"
+source_hash: "42ab38b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một điểm $z$ của $X \times_S Y$ cho cặp $(p(z), q(z))$. Hai điểm này có cùng ảnh trong $S$. Cặp ấy có xác định $z$ không? Với các điểm có giá trị trong một vành cố định thì câu trả lời là có, theo định nghĩa. Với các điểm của không gian thì câu trả lời là không. Mệnh đề tiếp theo cho biết có bao nhiêu điểm nằm trên một cặp.
 
-::: proposition prop:fpr-points (Các điểm trên một cặp)
+::: proposition prop:fpr-points (Các điểm trên một cặp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to S$ và $g : Y \to S$ là các cấu xạ, và cho $x \in X$ và $y \in Y$ với $f(x) = g(y) = s$. Các cấu xạ $i_x : \operatorname{Spec}\kappa(x) \to X$ và $i_y : \operatorname{Spec}\kappa(y) \to Y$ của @prop:schm-points cho một cấu xạ
 $$ \operatorname{Spec}\big( \kappa(x) \otimes_{\kappa(s)} \kappa(y) \big) \to X \times_S Y . $$ {#eq:fpr-points}
 

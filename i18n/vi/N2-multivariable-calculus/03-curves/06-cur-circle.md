@@ -1,7 +1,7 @@
 ---
 title: Độ dài của đường tròn
 source: content/N2-multivariable-calculus/03-curves/06-cur-circle.md
-source_hash: "61773cba"
+source_hash: "78f9f3c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Với $0 \le \theta \le 2\pi$, cung của đường tròn đơn vị $\mathbf{c}
 
 ::: proof
 Theo @thm:sin-cos-derivatives vận tốc là $\mathbf{c}'(t) = (-\sin t, \cos t)$, và theo @prop:sin-sq-add-cos-sq chuẩn của nó là $\sqrt{\sin^2 t + \cos^2 t} = 1$. Đường cong thuộc lớp $C^1$, nên @thm:arc-length-integral cho độ dài $\int_0^\theta 1 \, dt = \theta$. Theo @prop:elem-circle ánh xạ $t \mapsto \mathbf{c}(t)$ trên $[0, 2\pi)$ đi qua mỗi điểm của đường tròn đơn vị đúng một lần. Vậy với $\theta = 2\pi$ đường cong chạy một vòng quanh đường tròn, và độ dài $2\pi$ của nó là chu vi.
+:::
+
+::: lean prop:circle-arc-length
 :::
 
 Vậy đường cong $(\cos t, \sin t)$ đã có tốc độ đơn vị: tham số $t$ là độ dài cung tính từ $(1, 0)$. Số $t$ của @prop:elem-circle là góc tính bằng radian theo nghĩa ở trường phổ thông, độ dài của cung mà nó cắt ra từ đường tròn đơn vị, như trong @fig:cur-circle-arc (a). Đường tròn bán kính $r$, $(r\cos t, r\sin t)$, có tốc độ $r$, nên cung của nó ứng với góc $\theta$ có độ dài $r\theta$ và chu vi của nó là $2\pi r$. Tỉ số giữa chu vi và đường kính bằng $\pi$ với mọi đường tròn.

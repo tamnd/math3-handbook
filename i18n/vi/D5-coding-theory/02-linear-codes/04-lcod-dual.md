@@ -1,7 +1,7 @@
 ---
 title: "Mã đối ngẫu"
 source: content/D5-coding-theory/02-linear-codes/04-lcod-dual.md
-source_hash: "0a0b180c"
+source_hash: "4984086d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Với $x, y \in \mathbb{F}_q^n$, gọi $x \cdot y = x_1 y_1 + \dots + x_n y_n \i
 **Mã đối ngẫu** của một mã tuyến tính $C \subseteq \mathbb{F}_q^n$ là tập $C^{\perp}$ gồm mọi $x \in \mathbb{F}_q^n$ có $x \cdot c = 0$ với mọi $c \in C$.
 :::
 
+::: lean def:lcod-dual
+:::
+
 Nó là một không gian con, vì $x \cdot c$ tuyến tính theo $x$. Do tính tuyến tính theo $c$, chỉ cần kiểm tra các hàng $g_1, \dots, g_k$ của một ma trận sinh. Vậy $C^{\perp}$ là không gian null của $G$: một ma trận sinh của $C$ là một danh sách các phép kiểm tra chẵn lẻ cho $C^{\perp}$.
 
 ::: theorem thm:lcod-dual-dimension (Số chiều của mã đối ngẫu)
@@ -28,12 +31,18 @@ Cho $x \in \mathbb{F}_q^n$ ứng với phiếm hàm $\varphi_x$ có $\varphi_x(y
 Cho $G$ là một ma trận sinh của $C$. Nó có hạng $k = n - (n - k)$ và có không gian null $C^{\perp}$, nên nó là một ma trận kiểm tra chẵn lẻ của $C^{\perp}$. Cho $H$ là một ma trận kiểm tra chẵn lẻ của $C$. Mỗi hàng của nó trực giao với mọi từ mã, nên thuộc $C^{\perp}$. $n - k$ hàng này độc lập, và $\dim C^{\perp} = n - k$. Vậy chúng tạo thành một cơ sở.
 :::
 
+::: lean thm:lcod-dual-dimension
+:::
+
 ::: proposition prop:lcod-double-dual (Đối ngẫu của đối ngẫu)
 Cho $C$ là một mã tuyến tính. Khi đó $(C^{\perp})^{\perp} = C$.
 :::
 
 ::: proof
 Mỗi $c \in C$ trực giao với mọi từ của $C^{\perp}$, theo định nghĩa của $C^{\perp}$. Vậy $C \subseteq (C^{\perp})^{\perp}$. Theo @thm:lcod-dual-dimension, dùng hai lần, không gian ở vế phải có số chiều $n - (n - k) = k = \dim C$. Vậy hai không gian bằng nhau.
+:::
+
+::: lean prop:lcod-double-dual
 :::
 
 ::: example ex:lcod-dual-pairs (Các cặp mã đối ngẫu)
@@ -53,6 +62,9 @@ Trong $\mathbb{R}^n$, một không gian con $W$ và [[orthogonal-complement|ph�
 
 ::: definition def:lcod-self-dual (Mã tự trực giao và mã tự đối ngẫu)
 Một mã tuyến tính $C$ là một **mã tự trực giao** khi $C \subseteq C^{\perp}$, tức là khi $c \cdot c' = 0$ với mọi $c, c' \in C$. Nó là một **mã tự đối ngẫu** khi $C = C^{\perp}$.
+:::
+
+::: lean def:lcod-self-dual
 :::
 
 Theo @thm:lcod-dual-dimension, một mã $[n, k]_q$ tự trực giao có $k \le n - k$, nên $k \le n/2$. Nó tự đối ngẫu khi và chỉ khi $k = n/2$. Mã là tự trực giao khi và chỉ khi $G G^{\mathsf T} = 0$, vì các phần tử của tích này là các tích của các cặp hàng.
@@ -84,6 +96,9 @@ Cho $C$ là một mã nhị phân tự trực giao.
 Với phần 1, một từ nhị phân có $c \cdot c = \operatorname{wt}(c)$ theo môđun 2, vì $c_i^2 = c_i$. Mã là tự trực giao, nên $c \cdot c = 0$ và trọng số là chẵn.
 
 Với phần 2, mọi từ mã là một tổng các hàng của $G$. Ta quy nạp theo số hàng trong tổng. Tổng rỗng có trọng số 0. Cho $x$ là một tổng các hàng với $\operatorname{wt}(x)$ chia hết cho 4, và cho $g$ là một hàng tiếp theo. Khi đó $x \cdot g = 0$, nên $\operatorname{wt}(x \wedge g)$ chẵn, và $2 \operatorname{wt}(x \wedge g)$ chia hết cho 4. Theo @eq:lcod-weight-sum, $\operatorname{wt}(x + g)$ cũng vậy.
+:::
+
+::: lean prop:lcod-even-weights
 :::
 
 Một mã nhị phân có mọi trọng số chia hết cho 4 được gọi là chẵn kép. Một mã như vậy luôn tự trực giao, theo @eq:lcod-weight-sum. Chiều ngược lại sai, như $\{00, 11\}$ cho thấy.

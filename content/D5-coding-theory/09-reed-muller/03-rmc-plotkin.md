@@ -9,6 +9,9 @@ Let $C_1$ and $C_2$ be linear codes of length $n$ over $\mathbb{F}_q$. The **(u 
 $$ \{ (u, u + v) : u \in C_1, \ v \in C_2 \} . $$ {#eq:rmc-uuv}
 :::
 
+::: lean def:rmc-uuv
+:::
+
 ::: theorem thm:rmc-uuv (Parameters of the (u | u + v) construction)
 Let $C_1$ be an $[n, k_1, d_1]_q$ code and $C_2$ an $[n, k_2, d_2]_q$ code with $k_1, k_2 \ge 1$. Then the code @eq:rmc-uuv is a $[2n, \, k_1 + k_2, \, \min(2 d_1, d_2)]_q$ code.
 :::
@@ -19,6 +22,9 @@ The map $(u, v) \mapsto (u, u + v)$ is linear. It is one to one, since the first
 Take a nonzero word $(u, u + v)$. If $v = 0$, then $u \ne 0$ and the weight is $2 \operatorname{wt}(u) \ge 2 d_1$. Let $v \ne 0$. At a position with $v_i \ne 0$, the letters $u_i$ and $u_i + v_i$ are different, so at least one of them is nonzero. So the weight is at least $\operatorname{wt}(v) \ge d_2$.
 
 Both bounds are reached: by $(u, u)$ with $\operatorname{wt}(u) = d_1$, and by $(0, v)$ with $\operatorname{wt}(v) = d_2$.
+:::
+
+::: lean thm:rmc-uuv
 :::
 
 If one code is $\{0\}$, its distance has no meaning. For $C_2 = \{0\}$ and $C_1 \ne \{0\}$ the new code has distance $2 d_1$, and for $C_1 = \{0\}$ and $C_2 \ne \{0\}$ it has distance $d_2$.
@@ -61,6 +67,9 @@ For $0 \le r \le m$ the dual code of $\operatorname{RM}(r, m)$ is $\operatorname
 Let $f$ and $g$ be reduced polynomials with $\deg f \le r$ and $\deg g \le m - r - 1$. Multiply them and replace every $x_i^2$ by $x_i$. This does not change the values, and it does not raise the degree. So the function $fg$ has degree at most $m - 1$. By @lem:rmc-sum the sum of all its values is 0. This sum is the dot product of the words of $f$ and $g$. So $\operatorname{RM}(m - r - 1, m)$ lies in the dual code.
 
 The dual code has dimension $2^m - \sum_{i \le r} \binom{m}{i} = \sum_{i \ge r+1} \binom{m}{i}$ by @thm:lcod-dual-dimension. Replace $i$ by $m - i$: this is $\sum_{i \le m - r - 1} \binom{m}{i}$, the dimension of $\operatorname{RM}(m - r - 1, m)$. So the two codes are equal.
+:::
+
+::: lean thm:rmc-dual
 :::
 
 For $m = 2r + 1$ we have $m - r - 1 = r$, so the code $\operatorname{RM}(r, 2r + 1)$ is self-dual (@def:lcod-self-dual). Examples are $\operatorname{RM}(1, 3)$ and $\operatorname{RM}(2, 5)$.

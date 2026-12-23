@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm riêng và đạo hàm theo hướng
 source: content/N2-multivariable-calculus/04-total-derivative/01-tot-partial.md
-source_hash: "c48d98aa"
+source_hash: "4eb3166c"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Các trục tọa độ không có gì đặc biệt. Ta có thể di chuyển t
 Cho $f \colon U \to \mathbb{R}$, cho $\mathbf{a} \in U$ và cho $\mathbf{u} \in \mathbb{R}^n$. **Đạo hàm theo hướng** của $f$ tại $\mathbf{a}$ dọc theo $\mathbf{u}$ là
 $$ D_{\mathbf{u}} f(\mathbf{a}) = \lim_{t \to 0} \frac{f(\mathbf{a} + t\mathbf{u}) - f(\mathbf{a})}{t} , $$ {#eq:tot-directional}
 khi giới hạn tồn tại.
+:::
+
+::: lean def:directional-derivative
 :::
 
 Các đạo hàm riêng là các đạo hàm theo hướng dọc theo các vectơ cơ sở chính tắc: $\partial_i f(\mathbf{a}) = D_{\mathbf{e}_i} f(\mathbf{a})$. Khi $\mathbf{u}$ là một vectơ đơn vị, $D_{\mathbf{u}} f(\mathbf{a})$ là tốc độ thay đổi của $f$ trên một đơn vị khoảng cách theo hướng $\mathbf{u}$. Trên đồ thị của một hàm hai biến, nó là hệ số góc của đường cong mà mặt phẳng thẳng đứng qua $\mathbf{a}$ theo hướng $\mathbf{u}$ cắt ra từ đồ thị, như trong @fig:tot-directional.

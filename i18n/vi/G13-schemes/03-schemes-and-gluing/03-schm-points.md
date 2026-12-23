@@ -1,7 +1,7 @@
 ---
 title: "Các điểm"
 source: content/G13-schemes/03-schemes-and-gluing/03-schm-points.md
-source_hash: "7c2edecb"
+source_hash: "85561527"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong G7, một điểm là nơi một hàm nhận một giá trị trong $k$. Trong một lược đồ, giá trị $f(x)$ nằm trong trường thặng dư $\kappa(x)$, và trường này phụ thuộc vào $x$. Ta biến điều này thành một cấu xạ từ lược đồ một điểm $\operatorname{Spec}\kappa(x)$. Vành địa phương $\mathcal{O}_{X,x}$ cho một lược đồ thử thứ hai, lớn hơn.
 
-::: proposition prop:schm-points (Hai ánh xạ chính tắc của một điểm)
+::: proposition prop:schm-points (Hai ánh xạ chính tắc của một điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ và $x \in X$. Cho $U = \operatorname{Spec} A$ là một tập mở afin chứa $x$, và cho $\mathfrak{p} \subseteq A$ là iđêan nguyên tố của $x$.
 
 1. Đồng cấu $A \to A_{\mathfrak{p}} = \mathcal{O}_{X,x}$ cho một cấu xạ $j_x : \operatorname{Spec}\mathcal{O}_{X,x} \to X$. Nó không phụ thuộc vào $U$. Nó là một phép đồng phôi lên tập các điểm $y \in X$ với $x \in \overline{\{y\}}$, với tôpô con, và nó là một đẳng cấu trên các thớ của bó.

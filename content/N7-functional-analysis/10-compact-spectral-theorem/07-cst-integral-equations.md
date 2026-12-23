@@ -43,6 +43,9 @@ For $t \ge 0$, $N(t) = \lfloor \sqrt{t} / \pi \rfloor$. In particular $N(t) / \s
 The eigenvalues are $n^2 \pi^2$ for $n \ge 1$, and $n^2 \pi^2 \le t$ exactly when $n \le \sqrt{t}/\pi$. Then $\sqrt t/\pi - 1 < N(t) \le \sqrt t/\pi$.
 :::
 
+::: lean prop:cst-weyl-string
+:::
+
 @fig:cst-weyl shows the counting function as a staircase under the line $\sqrt t/\pi$.
 
 ::: figure fig:cst-weyl {fig=n7-cst-weyl width=0.6}

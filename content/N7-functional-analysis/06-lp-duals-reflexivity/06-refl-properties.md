@@ -8,6 +8,9 @@ New reflexive spaces come from old ones. This section shows that reflexivity pas
 Let $X$ be a reflexive space, and let $M$ be a closed subspace of $X$. Then $M$ is reflexive.
 :::
 
+::: lean thm:refl-subspace
+:::
+
 @exr:refl-subspace proves the theorem with @thm:hahn-norming.
 
 ## Isomorphic spaces
@@ -20,6 +23,9 @@ Let $X$ be a reflexive space, and let $T \colon X \to Y$ be an isomorphism of no
 Let $J_X$ and $J_Y$ be the canonical embeddings, and let $\Psi \in Y^{**}$. For $f \in X^*$ the functional $f \circ T^{-1}$ is bounded on $Y$. So $\Phi(f) = \Psi(f \circ T^{-1})$ defines a $\Phi \in X^{**}$, and $\Phi = J_X x$ for some $x \in X$. For $g \in Y^*$ we get
 $$ \Psi(g) = \Psi \big( (g \circ T) \circ T^{-1} \big) = \Phi(g \circ T) = g(T x) . $$
 So $\Psi = J_Y (T x)$.
+:::
+
+::: lean prop:refl-isomorphic
 :::
 
 So reflexivity does not depend on the choice of an equivalent norm. The spaces $c_0$ and $\ell^1$ are not isomorphic to any reflexive space, and no equivalent norm makes them reflexive. @exr:refl-strict-not-enough gives $c_0$ an equivalent norm that is strictly convex. The space stays non-reflexive, so the Milman-Pettis theorem needs uniform convexity.
@@ -58,6 +64,9 @@ Hence $\xi$ is the image of $f$ under the canonical embedding of $X^*$, and $X^*
 Conversely, let $X^*$ be reflexive, and suppose $J(X) \ne X^{**}$. The subspace $J(X)$ is closed, since $X$ is complete. By @prop:hahn-distance there is a $\xi \in X^{***}$ with $\xi = 0$ on $J(X)$ and $\xi \ne 0$. Since $X^*$ is reflexive, $\xi(\Phi) = \Phi(f)$ for some $f \in X^*$ and all $\Phi \in X^{**}$. For each $x \in X$, $0 = \xi(J x) = f(x)$. So $f = 0$ and $\xi = 0$, a contradiction.
 :::
 
+::: lean thm:refl-dual-reflexive
+:::
+
 The dual of $\ell^1$ is $\ell^\infty$, and $\ell^1$ is not reflexive. By the theorem and @prop:refl-isomorphic, $\ell^\infty$ is not reflexive. In the same way $L^\infty[0, 1]$, which is isometric to $L^1[0, 1]^*$ by @thm:refl-l1-dual, is not reflexive. This completes the list of the spaces in the introduction. For $\ell^\infty$ there is a second proof: it contains $c_0$ as a closed subspace.
 
 ## Quotients
@@ -70,6 +79,9 @@ Let $X$ be a reflexive space, and let $M$ be a closed subspace. Then $X/M$ is re
 Let $\pi \colon X \to X/M$ be the quotient map. For $g \in (X/M)^*$ the functional $g \circ \pi$ lies in the annihilator $M^0$, and $\lVert g \circ \pi \rVert \le \lVert g \rVert$, since $\lVert \pi x \rVert \le \lVert x \rVert$. If $\lVert \pi x \rVert < 1$, then $\lVert x - m \rVert < 1$ for some $m \in M$, and $|g(\pi x)| = |(g \circ \pi)(x - m)| \le \lVert g \circ \pi \rVert$. So $\lVert g \rVert = \lVert g \circ \pi \rVert$. Each $f \in M^0$ is $g \circ \pi$ for $g(\pi x) = f(x)$, and $g$ is bounded by the same estimate. So $g \mapsto g \circ \pi$ is an isometric isomorphism of $(X/M)^*$ onto $M^0$.
 
 The annihilator $M^0$ is a closed subspace of $X^*$. The dual $X^*$ is reflexive by @thm:refl-dual-reflexive, so $M^0$ is reflexive by @thm:refl-subspace. By @prop:refl-isomorphic, $(X/M)^*$ is reflexive. The space $X/M$ is complete (@thm:bsp-quotient-banach), so $X/M$ is reflexive by @thm:refl-dual-reflexive.
+:::
+
+::: lean cor:refl-quotient
 :::
 
 ::: check chk:refl-properties

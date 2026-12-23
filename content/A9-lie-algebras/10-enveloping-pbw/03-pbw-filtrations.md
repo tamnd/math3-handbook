@@ -10,6 +10,9 @@ The tensor algebra has a degree: $T(L)$ is the direct sum of the parts $T^p(L)$.
 A **filtered algebra** is an algebra $A$ with subspaces $A_0 \subseteq A_1 \subseteq A_2 \subseteq \cdots$ such that $1 \in A_0$, $\bigcup_p A_p = A$ and $A_pA_q \subseteq A_{p+q}$ for all $p, q \ge 0$. We put $A_{-1} = 0$.
 :::
 
+::: lean def:pbw-filtered
+:::
+
 The polynomials in $n$ variables are filtered by the degree. The Weyl algebra $A_1(k)$ (@def:lmod-weyl-algebra) is filtered by the order of a differential operator, the largest power of $\partial$ in it. For $U(L)$ we take
 $$ U_p(L) = \text{the span of the products } \iota(x_1) \cdots \iota(x_q) \text{ with } q \le p \text{ and } x_i \in L . $$ {#eq:pbw-filtration}
 This is the image of $T^0(L) \oplus \dots \oplus T^p(L)$, and the empty product is $1$. The product of $T(L)$ adds degrees, so the conditions of the definition hold. We have $U_0(L) = k$ and $U_1(L) = k + \iota(L)$.

@@ -1,7 +1,7 @@
 ---
 title: "Cận Gilbert-Varshamov"
 source: content/D5-coding-theory/04-bounds/05-cbd-gv.md
-source_hash: "fa6b1836"
+source_hash: "4120ca17"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ A_q(n, d) \ge \frac{q^n}{V_q(n, d - 1)} . $$ {#eq:cbd-gv}
 Chọn các từ $c_1, c_2, \dots$ sao cho mỗi từ mới có khoảng cách ít nhất $d$ đến mọi từ đã chọn trước đó, chừng nào còn một từ như vậy. Không gian là hữu hạn, nên việc chọn dừng lại với một tập $M$ từ. Khi đó mọi từ của không gian có khoảng cách nhiều nhất $d - 1$ đến một $c_i$ nào đó. Vậy $M$ quả cầu bán kính $d - 1$ phủ không gian (@fig:cbd-greedy). Mỗi quả cầu có $V_q(n, d - 1)$ từ, nên $M \, V_q(n, d - 1) \ge q^n$.
 :::
 
+::: lean thm:cbd-gv
+:::
+
 ::: figure fig:cbd-greedy {fig=d5-cbd-greedy width=1}
 Cách chọn tham lam, vẽ trong mặt phẳng. Mỗi từ mã chặn quả cầu bán kính $d - 1$ quanh nó. Các quả cầu có thể chồng lên nhau, và việc chọn chỉ dừng khi chúng phủ mọi từ.
 :::
@@ -31,6 +34,9 @@ Chứng minh không phụ thuộc vào thứ tự mà ta xét các từ. Nếu t
 2. Với $x = 0, 1, \dots, 2^n - 1$, đọc như các từ độ dài $n$ trong cơ số hai:
    | nếu $d(x, c) \ge d$ với mọi $c$ trong $C$, thêm $x$ vào $C$.
 3. Trả về $C$.
+:::
+
+::: lean alg:cbd-lexicode
 :::
 
 ```go file=examples/D5/bounds/bounds.go region=lexicode
@@ -60,7 +66,7 @@ Với $n = 10$ và $d = 5$, ta có $V_2(10, 4) = 386$, nên cận dưới là $1
 
 Nói chung mã tham lam trong chứng minh không tuyến tính. Phương pháp của Varshamov cho một mã tuyến tính. Nó chọn các cột của một ma trận kiểm tra, và @thm:lcod-columns cho biết những cách chọn nào được phép.
 
-::: theorem thm:cbd-varshamov (Cận Varshamov) {lean="none: a construction column by column with a count of the sums of few columns; the proof is long"}
+::: theorem thm:cbd-varshamov (Cận Varshamov) {lean="none: chứng minh dựng ma trận từng cột một và đếm các tổng của một số ít cột; chứng minh dài"}
 Cho $q$ là một lũy thừa của số nguyên tố, $1 \le k \le n - 1$ và $2 \le d \le n$. Nếu
 $$ V_q(n - 1, d - 2) < q^{n - k} , $$ {#eq:cbd-varshamov}
 thì có một mã $[n, k]_q$ với khoảng cách tối thiểu ít nhất là $d$.
@@ -95,7 +101,7 @@ Bảng có $p^r$ ô, và mỗi cột mới tốn khoảng $p^{r+1}$ bước. V�
 
 Chứng minh thứ ba lấy một mã ngẫu nhiên. Nó cho kết quả kém hơn cận Varshamov một chút, nhưng cho thấy phần lớn các mã tuyến tính đều tốt như vậy.
 
-::: proposition prop:cbd-random-linear (Các mã tuyến tính ngẫu nhiên) {lean="none: rests on prop:lcod-random-contains"}
+::: proposition prop:cbd-random-linear (Các mã tuyến tính ngẫu nhiên) {lean="none: dựa trên prop:lcod-random-contains"}
 Cho $q$ là một lũy thừa của số nguyên tố, $1 \le k \le n$ và $1 \le d_0 \le n$, và cho $C$ là một mã $[n, k]_q$ ngẫu nhiên phân phối đều. Khi đó
 $$ \mathbb{P}(C \text{ có khoảng cách tối thiểu nhỏ hơn } d_0) \le \frac{(q^k - 1)(V_q(n, d_0 - 1) - 1)}{q^n - 1} . $$ {#eq:cbd-random-linear}
 Vậy nếu $(q^k - 1)(V_q(n, d_0 - 1) - 1) < q^n - 1$ thì có một mã $[n, k]_q$ với khoảng cách tối thiểu ít nhất là $d_0$.

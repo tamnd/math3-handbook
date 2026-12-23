@@ -9,6 +9,9 @@ A set $Z \subseteq \mathbb{R}^n$ has **content zero** if for each $\varepsilon >
 $$ Z \subseteq B_1 \cup \dots \cup B_k \qquad \text{and} \qquad v(B_1) + \dots + v(B_k) < \varepsilon . $$
 :::
 
+::: lean def:content-zero
+:::
+
 A point of $\mathbb{R}^n$ has content zero: it lies in a cube of side $s$, and $s^n < \varepsilon$ when $s$ is small. So each finite set has content zero. A subset of a set of content zero has content zero. A finite union of sets of content zero has content zero: cover the $j$-th set by boxes of total volume less than $\varepsilon/m$, where $m$ is the number of sets. A segment of a line in $\mathbb{R}^2$ that is parallel to an axis has content zero, since it lies in one thin rectangle. In the same way each face of a box has content zero, so the boundary of a box has content zero.
 
 In the definition we may ask that $Z$ lies in the union of the interiors of the boxes. Indeed, replace each $B_j$ by a box with the same centre whose sides are a little longer, with a volume less than $2 v(B_j)$. The new boxes have total volume less than $2\varepsilon$, and their interiors cover $Z$.
@@ -57,12 +60,18 @@ The same partition proves one more fact that we need. If $f$ is bounded and $f =
 A bounded set $D \subseteq \mathbb{R}^n$ is **Jordan measurable** if its boundary $\partial D$ (@def:boundary) has content zero.
 :::
 
+::: lean def:jordan-measurable
+:::
+
 A disc, a triangle, a polygon, and a region between two graphs of continuous functions are Jordan measurable, by @prop:content-zero-graph.
 
 ::: definition def:integral-over-region (Integral over a region)
 Let $D \subseteq \mathbb{R}^n$ be Jordan measurable and let $f \colon D \to \mathbb{R}$ be bounded. Choose a box $Q$ that contains $D$, and let $f_D \colon Q \to \mathbb{R}$ be $f$ on $D$ and 0 on $Q \setminus D$. If $f_D$ is integrable on $Q$, then $f$ is integrable on $D$ and
 $$ \int_D f = \int_Q f_D . $$
 The volume of $D$ is $v(D) = \int_D 1$. In $\mathbb{R}^2$ we also call it the area of $D$.
+:::
+
+::: lean def:integral-over-region
 :::
 
 The integral does not depend on the box. If $Q \subseteq Q'$ are two boxes that contain $D$, take a partition of $Q'$ that has $Q$ as one sub-box. The function $f_D$ is 0 on all other sub-boxes, so part 5 of @thm:mult-integral-properties gives the same integral over $Q$ and over $Q'$. For two boxes in general, compare both with a box that contains them both.

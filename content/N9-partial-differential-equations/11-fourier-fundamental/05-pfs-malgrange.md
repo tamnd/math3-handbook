@@ -16,6 +16,9 @@ Let $\lambda_0, \dots, \lambda_m$ be different real numbers and $a_j = \prod_{l 
 Let $Q$ be a polynomial of degree at most $m$. Then $Q(\lambda) = \sum_j Q(\lambda_j) \prod_{l \ne j} \frac{\lambda - \lambda_l}{\lambda_j - \lambda_l}$, because both sides have degree at most $m$ and agree at $m + 1$ points. The coefficient of $\lambda^m$ on the right is $\sum_j a_j Q(\lambda_j)$. Take $Q(\lambda) = \lambda^q$.
 :::
 
+::: lean lem:pfs-weights
+:::
+
 ## The theorem
 
 ::: theorem thm:pfs-malgrange (Malgrange-Ehrenpreis theorem) {lean="none: Mathlib has no Malgrange-Ehrenpreis theorem and no operator P(D) on distributions"}

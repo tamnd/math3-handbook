@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp Schubert"
 source: content/G7-algebraic-varieties/10-grassmannians/06-grsm-schubert.md
-source_hash: "dd226817"
+source_hash: "65872804"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Ta cố định cờ này. Với $W \in \mathrm{Gr}(r, n)$ các số $\dim (W \c
 
 ::: definition def:grsm-schubert (Ô Schubert)
 Cho $0 < r < n$, và cho $I \subset \{ 0, \dots, n - 1 \}$ có $r$ phần tử. **Ô Schubert** $C_I$ là tập mọi $W \in \mathrm{Gr}(r, n)$ mà các số $i$ với $W \cap E_i \ne W \cap E_{i + 1}$ là các phần tử của $I$. Bao đóng $X_I$ của $C_I$ trong $\mathrm{Gr}(r, n)$ là một **đa tạp Schubert**.
+:::
+
+::: lean def:grsm-schubert
 :::
 
 ::: theorem thm:grsm-cells (Các ô của đa tạp Grassmann) {lean="none: Mathlib has no reduced echelon form of subspaces and no Grassmannian as a variety, so the cells and their dimensions have no statement there"}

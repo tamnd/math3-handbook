@@ -24,7 +24,7 @@ If a property is kept under composition and base change, then it is kept under p
 
 Many properties of $f : X \to Y$ are conditions on the sets $f^{-1}(V)$ for all affine open sets $V$ of $Y$. We want to test them on one affine cover. For rings this is @lem:schm-communication. The same argument works for a condition on open sets.
 
-::: lemma lem:mph-communication (Communication on the target)
+::: lemma lem:mph-communication (Communication on the target) {lean="none: the proof is long and is left to a later pass"}
 Let $Y$ be a scheme and $\mathbf{Q}$ a condition on affine open sets of $Y$ with two properties.
 
 1. *Down.* If $V$ satisfies $\mathbf{Q}$, then $V_a$ satisfies $\mathbf{Q}$ for every $a \in \mathcal{O}_Y(V)$.
@@ -60,7 +60,7 @@ Each morphism $\operatorname{Spec} B \to \operatorname{Spec} A$ is affine, becau
 
 The inclusion of the plane without the origin into the plane is not affine. The preimage of the whole plane is the plane without the origin, and it is not affine (@prop:aff-punctured).
 
-::: theorem thm:mph-affine-local (One affine cover is enough)
+::: theorem thm:mph-affine-local (One affine cover is enough) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to Y$ be a morphism and $Y = \bigcup_i V_i$ a cover by affine open sets.
 
 1. If all $f^{-1}(V_i)$ are quasi-compact, then $f$ is quasi-compact. If all $f^{-1}(V_i)$ are quasi-separated, then $f$ is quasi-separated.

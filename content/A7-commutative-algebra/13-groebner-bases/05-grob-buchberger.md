@@ -11,6 +11,9 @@ Fix a monomial order. Let $f, g \in P$ be nonzero, and let $L$ be the least comm
 $$ S(f, g) = \frac{L}{\mathrm{LT}(f)}\, f - \frac{L}{\mathrm{LT}(g)}\, g . $$ {#eq:grob-s-polynomial}
 :::
 
+::: lean def:grob-s-polynomial
+:::
+
 Both products have the leading term $L$, with coefficient $1$. So $S(f, g)$ is $0$, or its leading monomial is smaller than $L$. It lies in $(f, g)$, and $S(g, f) = -S(f, g)$. For $f = x^3 - y^2$ and $g = xy^2 - x$ in grlex we have $L = x^3y^2$ and
 $$ S(f, g) = y^2(x^3 - y^2) - x^2(xy^2 - x) = x^3 - y^4 , $$
 as in @fig:grob-s-polynomial.
@@ -32,6 +35,9 @@ $$ \sum_{j < e} d_j\, S(p_j, p_e) = \sum_{j < e} c_j p_j - \Bigl(\sum_{j < e} d_
 
 *Part 2.* The monomial $x^\delta$ is a common multiple of $\mathrm{LM}(f)$ and $\mathrm{LM}(g)$, so $L$ divides it. Since $\mathrm{LT}(uf) = u\,\mathrm{LT}(f)$ and $\mathrm{LT}(vg) = v\,\mathrm{LT}(g)$,
 $$ S(uf, vg) = \frac{x^\delta}{\mathrm{LT}(f)}\, f - \frac{x^\delta}{\mathrm{LT}(g)}\, g = \frac{x^\delta}{L}\, S(f, g) . $$
+:::
+
+::: lean lem:grob-cancellation
 :::
 
 ## The criterion
@@ -62,6 +68,9 @@ $$ \mathrm{LM}(v_j a_{jl} g_l) \le v_j\,\mathrm{LM}\bigl(S(g_j, g_e)\bigr) = \ma
 Replace the first sum in @eq:grob-split by $\sum_j \sum_l b_j v_j a_{jl}\, g_l$, and collect the multiples of each $g_l$. The result is an equation of the form @eq:grob-representation in which every product is $0$ or has a leading monomial smaller than $x^\delta$. This contradicts the choice of $x^\delta$.
 :::
 
+::: lean thm:grob-criterion
+:::
+
 We call this theorem **Buchberger's criterion**. It turns an infinite test into a finite one. Condition 3 is easier to use in proofs, because a standard representation remains one when the list grows.
 
 As a first use, we prove the claim about the staircase. Let $g_1 = x^3 - y^2$, $g_2 = xy^2 - x$ and $g_3 = y^4 - y^2$, in grlex. Then
@@ -86,6 +95,9 @@ Fix a monomial order, and let $f_1, \dots, f_s \in P$. Let $G$ be the list of th
 *It is correct.* Every S-polynomial and every remainder lies in $I = (f_1, \dots, f_s)$, so $G$ generates $I$ all the time. Let $g, g'$ be a pair in the final list. When it was treated, the division gave $S(g, g') = \sum_i q_i g_i + r$ with elements $g_i$ of the list at that time. If $r = 0$, this is a standard representation. If $r \ne 0$, then $r$ is in the final list and $\mathrm{LM}(r) \le \mathrm{LM}(S(g, g'))$, so it is one too. By @thm:grob-criterion, $G$ is a Gröbner basis of $I$.
 :::
 
+::: lean thm:grob-algorithm
+:::
+
 **Buchberger's algorithm** in this form treats every pair. Some pairs can be skipped, for example when $\mathrm{LM}(g)$ and $\mathrm{LM}(g')$ have no common variable (@exr:grob-buchberger-thesis).
 
 ## Reduced bases
@@ -94,6 +106,9 @@ A Gröbner basis is not unique, since any further nonzero element of $I$ may be 
 
 ::: definition def:grob-reduced (Reduced Gröbner basis)
 A Gröbner basis $G$ is a **reduced Gröbner basis** when $\mathrm{LC}(g) = 1$ for every $g \in G$, and no term of $g$ is divisible by $\mathrm{LM}(g')$ for any $g' \in G$ with $g' \ne g$.
+:::
+
+::: lean def:grob-reduced
 :::
 
 ::: theorem thm:grob-reduced (Existence and uniqueness of the reduced basis)
@@ -106,6 +121,9 @@ Let $M$ be the set of monomials in $\operatorname{in}(I)$ that no other monomial
 *Existence.* Let $r_i$ be the remainder of $m_i$ modulo $I$, and let $g_i = m_i - r_i \in I$. No term of $r_i$ lies in $\operatorname{in}(I)$, but $m_i$ does. So $m_i$ occurs in $g_i$ with coefficient $1$, and $g_i \ne 0$. The leading monomial of $g_i$ lies in $\operatorname{in}(I)$, and $m_i$ is the only monomial of $g_i$ there. So $\mathrm{LT}(g_i) = m_i$, and $\{g_1, \dots, g_s\}$ is a Gröbner basis. It is reduced, because no $m_j$ divides a term of $r_i$, and no $m_j$ with $j \ne i$ divides $m_i$.
 
 *Uniqueness.* Let $G$ be a reduced Gröbner basis of $I$. Its leading monomials generate $\operatorname{in}(I)$, so they include $m_1, \dots, m_s$. Every leading monomial of $G$ is a multiple of some $m_i$. By the definition no $\mathrm{LM}(g)$ is divisible by $\mathrm{LM}(g')$ for a different $g' \in G$. So $G$ has exactly $s$ elements, with the leading terms $m_1, \dots, m_s$. Let $g \in G$ have the leading term $m_i$, and write $g = m_i - r$. The terms of $r$ are smaller than $m_i$, so $m_i$ divides none of them. The other $m_j$ divide none of them, because $G$ is reduced. So no term of $r$ lies in $\operatorname{in}(I)$, and $m_i - r = g \in I$. By @prop:grob-unique-remainder, $r = r_i$ and $g = g_i$.
+:::
+
+::: lean thm:grob-reduced
 :::
 
 So two ideals are equal exactly when their reduced Gröbner bases in one order are equal. In particular $I = P$ exactly when the reduced basis is $\{1\}$.

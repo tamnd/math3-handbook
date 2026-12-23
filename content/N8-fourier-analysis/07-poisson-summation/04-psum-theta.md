@@ -14,6 +14,9 @@ $$ \vartheta\Big( \frac1t \Big) = \sqrt t \; \vartheta(t) . $$ {#eq:psum-theta}
 Let $f(x) = e^{-\pi x^2/t}$, a Schwartz function. By @thm:ftr-gaussian with $\delta = \frac1t$, $\hat f(\xi) = \sqrt t \, e^{-\pi t \xi^2}$. The formula @eq:psum-poisson-zero says that $\sum_n e^{-\pi n^2/t} = \sqrt t \, \sum_k e^{-\pi t k^2}$.
 :::
 
+::: lean thm:psum-theta
+:::
+
 This proves @prop:gz-theta. The proof in @exr:gz-theta-proof was this argument for one function.
 
 For $t \to \infty$, $\vartheta(t) \to 1$ exponentially fast. For small $t$ the law gives $\vartheta(t) = t^{-1/2} \vartheta(\frac1t)$, so $\vartheta(t) - t^{-1/2}$ is about $2 t^{-1/2} e^{-\pi/t}$. At $t = 0.1$ this difference is $1.4 \cdot 10^{-13}$. @fig:psum-theta shows both ends.
@@ -73,6 +76,9 @@ Fix a real $x$. Both sides are holomorphic in $z$ on the half-plane $\operatorna
 Now fix $z$. Both sides are entire functions of $x$, and they agree for real $x$. By the identity theorem they agree for all $x \in \mathbb{C}$.
 
 The right side of @eq:psum-theta-shift is $z^{-1/2} \vartheta(x, \frac1z)$. On the left, $(x + n)^2 = x^2 + 2nx + n^2$, and $-2\pi z n x = 2\pi i n (izx)$. So the left side is $e^{-\pi z x^2} \vartheta(izx, z)$.
+:::
+
+::: lean prop:psum-theta-two
 :::
 
 For real $x$ and $z = \frac{\pi}{t}$, @eq:psum-theta-shift is @eq:psum-heat again. The function has the period $1$ in $x$. A shift by $iz$ gives $\vartheta(x + iz, z) = e^{\pi z - 2\pi i x} \vartheta(x, z)$, since $-\pi n^2 z - 2\pi n z = -\pi (n + 1)^2 z + \pi z$. Jacobi built the elliptic functions of N5 Chapter 13 from such functions.

@@ -4,7 +4,7 @@ title: Fibres and their rank
 
 ## Fibre and support
 
-::: definition def:qcoh-fibre (Fibre and rank)
+::: definition def:qcoh-fibre (Fibre and rank) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $\mathcal{F}$ be an $\mathcal{O}_X$-module on a scheme $X$, and $x \in X$. The **fibre of a sheaf of modules** $\mathcal{F}$ at $x$ is the vector space
 $$ \mathcal{F} \otimes \kappa(x) = \mathcal{F}_x \otimes_{\mathcal{O}_{X, x}} \kappa(x) = \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x $$ {#eq:qcoh-fibre}
 over the residue field $\kappa(x)$. Its dimension is the *rank* of $\mathcal{F}$ at $x$, written $\operatorname{rk}_x\mathcal{F}$.
@@ -20,7 +20,7 @@ For $\widetilde{M}$ this is the support of the module $M$ (@def:lclz-support).
 
 ## Generators of the fibre
 
-::: proposition prop:qcoh-nakayama (Generators spread out)
+::: proposition prop:qcoh-nakayama (Generators spread out) {lean="none: the statement uses the fibre and the rank of a sheaf of modules, which this library has not stated yet"}
 Let $\mathcal{F}$ be a quasi-coherent sheaf of finite type on a scheme $X$, let $x \in X$, and let $s_1, \dots, s_n$ be sections of $\mathcal{F}$ over an open neighbourhood of $x$. If the values $s_1(x), \dots, s_n(x)$ generate the fibre $\mathcal{F} \otimes \kappa(x)$, then $s_1, \dots, s_n$ generate $\mathcal{F}|_V$ for an open neighbourhood $V$ of $x$.
 :::
 
@@ -30,7 +30,7 @@ We may take $X = \operatorname{Spec} A$, $\mathcal{F} = \widetilde{M}$ with $M$ 
 
 In particular, if the fibre of such a sheaf $\mathcal{F}$ at $x$ is $0$, then $\mathcal{F} = 0$ near $x$.
 
-::: theorem thm:qcoh-semicontinuous (The rank jumps up on closed sets)
+::: theorem thm:qcoh-semicontinuous (The rank jumps up on closed sets) {lean="none: the statement uses the fibre and the rank of a sheaf of modules, which this library has not stated yet"}
 Let $\mathcal{F}$ be a quasi-coherent sheaf of finite type on a scheme $X$.
 
 1. For each $n$ the set $\{x \in X : \operatorname{rk}_x\mathcal{F} \ge n\}$ is closed. In other words, the rank is upper semicontinuous.
@@ -52,7 +52,7 @@ The support is a closed set. Is it a closed subscheme? The *annihilator* $\opera
 
 A locally free sheaf of rank $r$ has the rank $r$ at each point. When is the converse true?
 
-::: theorem thm:qcoh-constant-rank (Constant rank)
+::: theorem thm:qcoh-constant-rank (Constant rank) {lean="none: the statement uses the fibre and the rank of a sheaf of modules, which this library has not stated yet"}
 Let $X$ be a reduced scheme, and $\mathcal{F}$ a quasi-coherent sheaf of finite type on $X$ with $\operatorname{rk}_x\mathcal{F} = r$ for all $x \in X$. Then $\mathcal{F}$ is locally free of rank $r$.
 :::
 
@@ -73,7 +73,7 @@ Two families over a line. Left: the fibre is a line at each point, and the famil
 2. *Finite type.* Let $A$ be a discrete valuation ring with the residue field $k$ and the field of fractions $K$, and $M = K \oplus k$. At the generic point the fibre is $K$. At the closed point it is $(K \otimes_A k) \oplus k = k$, because the uniformizer acts on $K$ as a bijection. So the rank is $1$ everywhere. But $M$ is not free, because $k \subset M$ is killed by the uniformizer.
 :::
 
-::: corollary cor:qcoh-generic-free (Free on an open set)
+::: corollary cor:qcoh-generic-free (Free on an open set) {lean="none: the statement uses the fibre and the rank of a sheaf of modules, which this library has not stated yet"}
 Let $X$ be an integral scheme with the generic point $\eta$, and $\mathcal{F}$ a quasi-coherent sheaf of finite type. The rank at each point is at least $r = \operatorname{rk}_\eta\mathcal{F}$. The points with rank $r$ form a nonempty open set $U$, and $U$ is the largest open set on which $\mathcal{F}$ is locally free.
 :::
 

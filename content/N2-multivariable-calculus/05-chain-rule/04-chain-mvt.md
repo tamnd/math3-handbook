@@ -15,6 +15,9 @@ $$ f(\mathbf{b}) - f(\mathbf{a}) = \nabla f(\mathbf{c}) \cdot (\mathbf{b} - \mat
 Let $\varphi(t) = f(\mathbf{a} + t(\mathbf{b} - \mathbf{a}))$ for $t \in [0, 1]$. The map $t \mapsto \mathbf{a} + t(\mathbf{b} - \mathbf{a})$ is affine with velocity $\mathbf{b} - \mathbf{a}$, so by @eq:chain-along-curve $\varphi$ is differentiable with $\varphi'(t) = \nabla f(\mathbf{a} + t(\mathbf{b} - \mathbf{a})) \cdot (\mathbf{b} - \mathbf{a})$. By @thm:mean-value there is a $\tau \in (0, 1)$ with $\varphi(1) - \varphi(0) = \varphi'(\tau)$. Take $\mathbf{c} = \mathbf{a} + \tau(\mathbf{b} - \mathbf{a})$.
 :::
 
+::: lean prop:chain-mvt-scalar
+:::
+
 @fig:chain-mvt-segment shows the segment in a convex set. For a map $\mathbf{f}$ with values in $\mathbb{R}^m$ we could apply the proposition to each component, but each component would get its own point $\mathbf{c}_i$. One point for all components does not exist in general.
 
 ::: figure fig:chain-mvt-segment {fig=n2-mvt-segment width=0.55}
@@ -51,6 +54,9 @@ If $U$ is convex, each segment between two points of $U$ lies in $U$, and the th
 Let $U \subseteq \mathbb{R}^n$ be open and convex, and let $\mathbf{f} \colon U \to \mathbb{R}^m$ be differentiable with $\lVert D\mathbf{f}(\mathbf{x}) \rVert \le M$ for all $\mathbf{x} \in U$. Then $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{y}) \rVert \le M \lVert \mathbf{x} - \mathbf{y} \rVert$ for all $\mathbf{x}, \mathbf{y} \in U$.
 :::
 
+::: lean cor:chain-convex-lipschitz
+:::
+
 The convexity matters. @fig:chain-mvt-failure shows an open set that is not convex and a function on it with a small derivative and a large jump.
 
 ::: example ex:chain-angle-jump (The angle on a slit annulus)
@@ -73,6 +79,9 @@ Let $U \subseteq \mathbb{R}^n$ be open and path-connected, and let $\mathbf{f} \
 First, $\mathbf{f}$ is constant on each ball $B \subseteq U$: a ball is convex, and @cor:chain-convex-lipschitz with $M = 0$ gives $\mathbf{f}(\mathbf{x}) = \mathbf{f}(\mathbf{y})$ for $\mathbf{x}, \mathbf{y} \in B$.
 
 Now let $\mathbf{a}, \mathbf{b} \in U$, and let $\boldsymbol{\gamma} \colon [0, 1] \to U$ be a continuous path with $\boldsymbol{\gamma}(0) = \mathbf{a}$ and $\boldsymbol{\gamma}(1) = \mathbf{b}$. Let $T$ be the set of the $t \in [0, 1]$ such that $\mathbf{f}(\boldsymbol{\gamma}(u)) = \mathbf{f}(\mathbf{a})$ for all $u \in [0, t]$, and let $s = \sup T$; the set $T$ contains 0. Choose a ball $B = B(\boldsymbol{\gamma}(s), r) \subseteq U$. Since $\boldsymbol{\gamma}$ is continuous at $s$, there is a $\delta > 0$ with $\boldsymbol{\gamma}(u) \in B$ for all $u \in [0, 1]$ with $|u - s| < \delta$. By the definition of $s$ there is a $t \in T$ with $t > s - \delta$, and $\boldsymbol{\gamma}(t) \in B$. On $B$ the map $\mathbf{f}$ has one value, and at $\boldsymbol{\gamma}(t)$ this value is $\mathbf{f}(\mathbf{a})$. So $\mathbf{f}(\boldsymbol{\gamma}(u)) = \mathbf{f}(\mathbf{a})$ for all $u \in [0, 1]$ with $u < s + \delta$. Thus $\min(s + \delta/2, 1) \in T$. Each number of $T$ is at most $s$, so this minimum is not $s + \delta/2$. Hence it is 1, and $1 \in T$, which gives $\mathbf{f}(\mathbf{b}) = \mathbf{f}(\mathbf{a})$.
+:::
+
+::: lean prop:zero-derivative-constant-rn
 :::
 
 The set must be path-connected. On the union of two disjoint open discs, the function that is 0 on one disc and 1 on the other has zero derivative everywhere and is not constant.

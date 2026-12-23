@@ -1,7 +1,7 @@
 ---
 title: "Hàm thử"
 source: content/N7-functional-analysis/12-schwartz-distributions/04-lcvx-test-functions.md
-source_hash: "bda67007"
+source_hash: "77862952"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Phần 1. Đặt $P_0 = 1$ và $P_{k+1}(s) = s^2 \big( P_k(s) - P_k'(s) \big)$. 
 Phần 2 suy ra từ quy tắc dây chuyền, và từ việc $h(t) > 0$ khi và chỉ khi $t > 0$.
 :::
 
+::: lean prop:lcvx-bump
+:::
+
 Trên $\mathbb{R}$, $\psi(x) = e^{-1/(1 - x^2)}$ với $|x| < 1$. Gần $0$, $\psi(x) = e^{-1} e^{-x^2 - x^4 - \cdots}$, nên $\psi'(0) = 0$ và $\psi''(0) = -2/e$. @fig:lcvx-bump cho thấy $\psi$ và hai đạo hàm đầu của nó.
 
 ::: figure fig:lcvx-bump {fig=n7-lcvx-bump width=0.95}
@@ -41,6 +44,9 @@ Giá $\operatorname{supp} f$ của một hàm liên tục $f$ trên $\Omega$ là
 Một **hàm trơn có giá compact** trên $\Omega$ là một hàm $\varphi \in C^\infty(\Omega)$ có giá là một tập con compact của $\Omega$. Các hàm này lập thành không gian $C_c^\infty(\Omega)$. Với một tập compact $K \subseteq \Omega$, $\mathcal{D}_K$ là không gian con gồm các $\varphi$ với $\operatorname{supp} \varphi \subseteq K$, với các chuẩn
 $$ p_m(\varphi) = \max_{|\alpha| \le m} \sup_{x \in \Omega} |\partial^\alpha \varphi(x)| \qquad (m = 0, 1, 2, \ldots) . $$ {#eq:lcvx-pm}
 Ta gọi là **không gian các hàm thử** $\mathcal{D}(\Omega)$ không gian $C_c^\infty(\Omega)$ với sự hội tụ sau. Một dãy $\varphi_j \to \varphi$ trong $\mathcal{D}(\Omega)$ nếu có một tập compact $K \subseteq \Omega$ với $\operatorname{supp} \varphi_j \subseteq K$ với mọi $j$, và $\partial^\alpha \varphi_j \to \partial^\alpha \varphi$ đều với mỗi đa chỉ số $\alpha$.
+:::
+
+::: lean def:lcvx-test-function
 :::
 
 Vậy $\varphi_j \to \varphi$ trong $\mathcal{D}(\Omega)$ khi và chỉ khi mọi $\varphi_j$ và $\varphi$ nằm trong cùng một $\mathcal{D}_K$ và hội tụ theo tôpô của nó. Mỗi $\mathcal{D}_K$ là một không gian Fréchet, theo chứng minh của @exr:lcvx-smooth-complete với các đạo hàm riêng.
@@ -73,6 +79,9 @@ $$ |\varphi * \rho_\varepsilon(x) - \varphi(x)| \le \int |\varphi(x - y) - \varp
 và nó tiến tới $0$ vì $\varphi$ liên tục đều. Với $\varphi$ trơn, lấy đạo hàm của $\int \varphi(x - y) \, \rho_\varepsilon(y) \, dy$ cho $\partial^\alpha (\varphi * \rho_\varepsilon) = (\partial^\alpha \varphi) * \rho_\varepsilon \to \partial^\alpha \varphi$ đều. Với $\varepsilon \le 1$, mọi giá nằm trong $(\operatorname{supp} \varphi)_1$.
 
 Phần 3. N6 đã chứng minh tính trù mật với $\Omega = \mathbb{R}^n$ bằng @thm:lsp-dense. Với $\Omega$ tổng quát, cho $K_j$ là tập các $x \in \Omega$ với $|x| \le j$ và khoảng cách ít nhất $1/j$ đến $\mathbb{R}^n \setminus \Omega$; với $\Omega = \mathbb{R}^n$, $K_j$ là hình cầu $|x| \le j$. Các $K_j$ là compact, chúng tăng, và hợp của chúng là $\Omega$. Cho $f \in L^p(\Omega)$ và $\eta > 0$. Theo hội tụ bị trội, $g = f \mathbf{1}_{K_j}$ có $\lVert f - g \rVert_p < \eta$ với một $j$ nào đó. Theo phần 1 và @prop:lsp-mollify, với $\varepsilon < 1/(2 j)$ đủ nhỏ, hàm $g * \rho_\varepsilon$ trơn với giá nằm trong $(K_j)_\varepsilon \subseteq \Omega$, và $\lVert g * \rho_\varepsilon - g \rVert_p < \eta$. Với $\varphi$ liên tục có giá compact $K \subseteq \Omega$, lấy $\varepsilon$ nhỏ hơn một nửa khoảng cách từ $K$ đến $\mathbb{R}^n \setminus \Omega$ ($\varepsilon$ tùy ý nếu $\Omega = \mathbb{R}^n$), và dùng phần 2.
+:::
+
+::: lean thm:lcvx-mollifier-density
 :::
 
 @fig:lcvx-mollifier minh họa phần 1 cho một hàm bậc thang với ba bước nhảy. Mỗi hàm được làm trơn chỉ khác hàm bậc thang trong phạm vi $\varepsilon$ quanh các bước nhảy.
