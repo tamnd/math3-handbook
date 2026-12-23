@@ -1,2 +1,5 @@
 # The labels of figs/N12/n12-qfrm-extensions.py in Vietnamese.
 '(b)~Krein, eigenvalue $0$': '(b)~Krein, trị riêng $0$'
+'$\text{Dirichlet}$': '$\text{Dirichlet}$'
+'$\text{Neumann}$': '$\text{Neumann}$'
+'(a)~Dirichlet, Robin, Neumann': '(a)~Dirichlet, Robin, Neumann'

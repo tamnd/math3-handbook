@@ -67,6 +67,9 @@ symbols:
     meaning: the opposite of a number a, the number at the same distance from 0 on the other side, as -5 for 5 and -(-5) = 5
     concept: opposite-number
     volume: S10
+    local:
+      - scope: G9/04-oriented-intersection
+        meaning: the oriented manifold M with the opposite orientation, as -M
   # S11 Expressions and Equations
   - latex: \cdot
     macro: \cdot
@@ -2406,6 +2409,8 @@ symbols:
         meaning: the degree of a projective variety X, as deg X
       - scope: G13/09-line-bundles-and-divisors
         meaning: the degree of a divisor on a curve, the sum of its coefficients times the degrees of the residue fields
+      - scope: G9/04-oriented-intersection
+        meaning: the degree of a continuous map from a compact oriented manifold to a connected oriented manifold, the number of preimages of a point with signs
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -4606,6 +4611,9 @@ symbols:
     meaning: the index of a unit to the base of a primitive root, its discrete logarithm
     concept: discrete-logarithm
     volume: T1
+    local:
+      - scope: G9/04-oriented-intersection
+        meaning: the index of an isolated zero p of a vector field V, as ind_p(V)
   - latex: '\lambda_C(.)'
     meaning: the Carmichael function, the largest order of a unit modulo n
     concept: carmichael-function
@@ -5362,6 +5370,8 @@ symbols:
         meaning: the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)
       - scope: D7/01-turan-stability
         meaning: 'the number of edges of a graph G, as e(G), and of edges inside a vertex set, as e(V_i)'
+      - scope: G9/04-oriented-intersection
+        meaning: the Euler number of an oriented vector bundle E, the self-intersection of its zero section, as e(E)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -6210,6 +6220,8 @@ symbols:
         meaning: 'the interval of the numbers with the first digits w, as I(w)'
       - scope: N16/08-entropy
         meaning: 'the information function of a partition, with a bar given a σ-algebra, as I(\xi \mid \mathcal{A})'
+      - scope: G9/04-oriented-intersection
+        meaning: the oriented intersection number of a map f with a submanifold Z, or of two maps f and g, as I(f, Z) and I(f, g)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -9810,6 +9822,8 @@ symbols:
     local:
       - scope: G9/03-intersection-mod-2
         meaning: the intersection number modulo 2 of two submanifolds, as S . Z
+      - scope: G9/04-oriented-intersection
+        meaning: the oriented intersection number of two submanifolds, as S . T
   - latex: '\bar{f}'
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
@@ -14488,6 +14502,15 @@ symbols:
   - latex: 'X \times_Y X'
     meaning: 'the pairs of points of X on the same fiber of a factor map to Y'
     volume: N16
+  # G9 Differential Topology, Chapter 4
+  - latex: '\operatorname{lk}(K, L)'
+    meaning: the linking number of two disjoint oriented manifolds K and L in the space of the dimension dim K + dim L + 1
+    concept: linking-number
+    volume: G9
+  - latex: '\eta_S'
+    meaning: a dual form of a submanifold S, a closed form near S whose integral across S is 1
+    concept: poincare-dual-form
+    volume: G9
   # G17 Geometric Group Theory, Chapter 1
   - latex: '\mathrm{Cay}(., .)'
     meaning: the Cayley graph of a group G and a set S of generators, with edges of length 1
