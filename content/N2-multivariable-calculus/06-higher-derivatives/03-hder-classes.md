@@ -41,7 +41,7 @@ Here $\partial_q g_l$ is of class $C^{k-1}$ on $V$ and $\mathbf{f}$ is of class 
 
 For functions of class $C^k$ the order of differentiation does not matter, in any order up to $k$.
 
-::: proposition prop:hder-order-free (The order of the partial derivatives)
+::: proposition prop:hder-order-free (The order of the partial derivatives) {lean="none: Mathlib has the symmetry of second derivatives, but not the result for partial derivatives of higher order"}
 Let $f$ be of class $C^k$ on an open set $U \subseteq \mathbb{R}^n$, with $k \ge 2$. Then a partial derivative $\partial_{i_m} \cdots \partial_{i_1} f$ of order $m \le k$ depends only on how many times each index $1, \dots, n$ occurs among $i_1, \dots, i_m$, and not on their order.
 :::
 

@@ -65,7 +65,7 @@ title: Solutions
 
 ::: solution exr:rvd-diagonal
 1. $\cos \alpha = \langle d, e_1 \rangle / \lvert d \rvert = 1/\sqrt n = 0.01$, so $\alpha = 89.43$ degrees.
-2. For a unit vector $x$ the cosines are $x_1, \ldots, x_n$, with $\sum x_i^2 = 1$. If all $\lvert x_i \rvert < 1/\sqrt n$, the sum is less than $1$. So the diagonals are the vectors for which the largest cosine is as small as possible.
+2. For a unit vector $x$ the cosines are $x_1, \ldots, x_n$, with $\sum x_i^2 = 1$. If all $\lvert x_i \rvert < 1/\sqrt n$, the sum is less than $1$. So the diagonals are the vectors for which the largest absolute value of a cosine is as small as possible.
 :::
 
 ::: solution exr:rvd-three-points
@@ -129,7 +129,7 @@ Part 2 and $\mathbb{E}[a] = 1$ give $\mathbb{E} \sqrt a = 1 - \frac{1}{4n} + \rh
 2. The event is $\sum X_i^2 \le t^2 n$. Markov's inequality for $\exp(-\lambda \sum X_i^2)$ and independence give
 $$ \mathbb{P}(\lvert X \rvert \le t \sqrt n) \le e^{\lambda t^2 n} \prod_{i=1}^n \mathbb{E} e^{-\lambda X_i^2} \le \big( e^{\lambda t^2} M \sqrt{\pi/\lambda} \big)^n . $$
 With $\lambda = \frac{1}{2 t^2}$ the bracket is $\sqrt e \, M \sqrt{2 \pi} \, t$. For the Gaussian vector $M = 1/\sqrt{2\pi}$, and $t = 0.1$ gives $(0.1 \sqrt e)^n = 0.165^n$. In @eq:rvd-norm-tail the deviation is $0.9 \sqrt n$ and $K^4 = \frac{64}{9}$, so the bound is only $2 e^{-0.0046 n}$. For small $t$ the new bound tends to $0$, and the old one does not.
-3. In @ex:rvd-sparse $\mathbb{P}(\lvert X \rvert = 0) = (1 - p)^n > 0$, so for small $t$ the probability is not below $(C M t)^n$ for any $M$.
+3. In @ex:rvd-sparse $\mathbb{P}(\lvert X \rvert = 0) = (1 - p)^n > 0$. So for every $M$ the probability is above $(C M t)^n$ if $t$ is small enough.
 :::
 
 ::: solution exr:rvd-ball

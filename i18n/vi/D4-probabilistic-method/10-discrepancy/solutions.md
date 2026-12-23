@@ -166,7 +166,7 @@ Chạy chứng minh của @thm:dsc-beck-fiala từ $x = w$. Các điểm với $
 
 Lấy một tập $S$ và thời điểm đầu tiên mà nó không hoạt động. Tại thời điểm đó $x(S) = w(S)$. Từ đó trở đi chỉ có các điểm nổi, không quá $t$ điểm, của $S$ thay đổi, mỗi điểm ít hơn 2. Vậy $\lvert \sum_{j \in S} (x_j - w_j) \rvert < 2t$. Điều này đúng với mọi $w$, và cực đại trong @eq:dsc-lindisc đạt được, nên $\operatorname{lindisc}(\mathcal{S}) < 2t$.
 
-Mỗi hạn chế $\mathcal{S}|_J$ có mọi điểm nằm trong không quá $t$ tập. Vậy @thm:dsc-beck-fiala cho $\operatorname{herdisc}(\mathcal{S}) \le 2t - 1$, và @thm:dsc-lindisc cho $\operatorname{lindisc}(\mathcal{S}) \le 4t - 2$. Cận trực tiếp tốt hơn: $2t < 4t - 2$ với $t \ge 2$, và với $t = 1$ cận trực tiếp là bất đẳng thức thực sự.
+Mỗi thu hẹp $\mathcal{S}|_J$ có mọi điểm nằm trong không quá $t$ tập. Vậy @thm:dsc-beck-fiala cho $\operatorname{herdisc}(\mathcal{S}) \le 2t - 1$, và @thm:dsc-lindisc cho $\operatorname{lindisc}(\mathcal{S}) \le 4t - 2$. Cận trực tiếp tốt hơn: $2t < 4t - 2$ với $t \ge 2$, và với $t = 1$ cận trực tiếp là bất đẳng thức thực sự.
 :::
 
 ::: solution exr:dsc-intervals

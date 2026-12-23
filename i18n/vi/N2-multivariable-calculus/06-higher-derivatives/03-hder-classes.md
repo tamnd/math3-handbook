@@ -1,7 +1,7 @@
 ---
 title: Các lớp $C^k$ và $C^\infty$
 source: content/N2-multivariable-calculus/06-higher-derivatives/03-hder-classes.md
-source_hash: "8b44d7a7"
+source_hash: "af77162e"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ \partial_i (g_l \circ \mathbf{f}) = \sum_{q=1}^{m} \big( (\partial_q g_l) \ci
 
 Với các hàm thuộc lớp $C^k$, thứ tự lấy đạo hàm không quan trọng, với mọi thứ tự đến cấp $k$.
 
-::: proposition prop:hder-order-free (Thứ tự của các đạo hàm riêng)
+::: proposition prop:hder-order-free (Thứ tự của các đạo hàm riêng) {lean="none: Mathlib có tính đối xứng của đạo hàm cấp hai, nhưng không có kết quả cho các đạo hàm riêng cấp cao hơn"}
 Cho $f$ thuộc lớp $C^k$ trên một tập mở $U \subseteq \mathbb{R}^n$, với $k \ge 2$. Khi đó một đạo hàm riêng $\partial_{i_m} \cdots \partial_{i_1} f$ cấp $m \le k$ chỉ phụ thuộc vào số lần mỗi chỉ số $1, \dots, n$ xuất hiện trong $i_1, \dots, i_m$, chứ không phụ thuộc vào thứ tự của chúng.
 :::
 

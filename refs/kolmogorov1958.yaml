@@ -1,0 +1,11 @@
+key: kolmogorov1958
+type: article
+authors: [Andrei N. Kolmogorov]
+title: A new metric invariant of transient dynamical systems and automorphisms in Lebesgue spaces
+journal: Doklady Akademii Nauk SSSR
+volume: 119
+year: 1958
+pages: 861-864
+url: https://zbmath.org/0083.10602
+open: false
+note: In Russian. Introduces the entropy of a dynamical system as an invariant.

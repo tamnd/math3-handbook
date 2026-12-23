@@ -1,0 +1,12 @@
+key: norton1986
+type: article
+authors: [Alec Norton]
+title: A critical set with nonnull image has large Hausdorff dimension
+journal: Transactions of the American Mathematical Society
+volume: 296
+number: 1
+year: 1986
+pages: 367-376
+doi: 10.1090/S0002-9947-1986-0837817-2
+open: false
+note: Proves the decomposition lemma of A. P. Morse with Hölder conditions, and shows that a critical set whose image does not have measure zero has a large Hausdorff dimension. Whitney's example shows that the bound is sharp.

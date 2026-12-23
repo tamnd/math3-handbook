@@ -12766,3 +12766,173 @@
   home: N12/06-quadratic-forms/07-qfrm-extensions
   prerequisites: [friedrichs-extension, semibounded-operator]
   mathlib: none
+- id: spectral-isomorphism
+  term:
+    en: spectral isomorphism
+    vi: đẳng cấu phổ
+  forms:
+    en: [spectrally isomorphic]
+    vi: [đẳng cấu phổ với nhau]
+  home: N16/07-spectral-theory/02-kpm-koopman
+  prerequisites: [koopman-operator]
+  mathlib: none
+- id: spectral-measure-of-function
+  term:
+    en: spectral measure of a function
+    vi: độ đo phổ của một hàm
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/03-kpm-herglotz
+  prerequisites: [koopman-operator]
+  mathlib: none
+- id: cyclic-subspace-unitary
+  term:
+    en: cyclic subspace of a unitary operator
+    vi: không gian con cyclic của toán tử unita
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/04-kpm-cyclic
+  prerequisites: [spectral-measure-of-function]
+  mathlib: none
+- id: maximal-spectral-type
+  term:
+    en: maximal spectral type
+    vi: kiểu phổ tối đại
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/04-kpm-cyclic
+  prerequisites: [cyclic-subspace-unitary]
+  mathlib: none
+- id: discrete-spectrum-system
+  term:
+    en: discrete spectrum
+    vi: phổ rời rạc
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/06-kpm-discrete
+  prerequisites: [eigenfunction-of-system, group-rotation]
+  mathlib: none
+- id: kronecker-factor
+  term:
+    en: Kronecker factor
+    vi: nhân tử Kronecker
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/07-kpm-kronecker
+  prerequisites: [discrete-spectrum-system, factor-of-system]
+  mathlib: none
+- id: countable-lebesgue-spectrum
+  term:
+    en: countable Lebesgue spectrum
+    vi: phổ Lebesgue đếm được
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/08-kpm-lebesgue
+  prerequisites: [cyclic-subspace-unitary]
+  mathlib: none
+- id: join-of-partitions
+  term:
+    en: join of partitions
+    vi: phân hoạch mịn chung
+  forms:
+    en: [joins of partitions, join of two partitions]
+    vi: [phân hoạch mịn chung của hai phân hoạch]
+  home: N16/08-entropy/02-kse-partitions
+  prerequisites: [partition, sigma-algebra]
+  mathlib: none
+- id: information-function
+  term:
+    en: information function
+    vi: hàm thông tin
+  forms:
+    en: [information of a partition]
+    vi: [thông tin của phân hoạch]
+  home: N16/08-entropy/02-kse-partitions
+  prerequisites: [partition, conditional-expectation]
+  mathlib: none
+- id: entropy-of-partition
+  term:
+    en: entropy of a partition
+    vi: entropy của phân hoạch
+  forms:
+    en: [entropy of a probability vector]
+    vi: [entropy của vectơ xác suất]
+  home: N16/08-entropy/02-kse-partitions
+  prerequisites: [information-function]
+  mathlib: Real.negMulLog
+- id: conditional-entropy
+  term:
+    en: conditional entropy
+    vi: entropy có điều kiện
+  forms:
+    en: [conditional entropies]
+    vi: [các entropy có điều kiện]
+  home: N16/08-entropy/02-kse-partitions
+  prerequisites: [entropy-of-partition, conditional-expectation]
+  mathlib: none
+- id: measure-entropy
+  term:
+    en: entropy of a system
+    vi: entropy của hệ
+  forms:
+    en: [Kolmogorov-Sinai entropy, metric entropy]
+    vi: [entropy Kolmogorov-Sinai, entropy metric]
+  home: N16/08-entropy/03-kse-entropy
+  prerequisites: [measure-preserving-system, entropy-of-partition, join-of-partitions]
+  mathlib: none
+- id: generating-partition
+  term:
+    en: generating partition
+    vi: phân hoạch sinh
+  forms:
+    en: [generator of a system, two-sided generator]
+    vi: [phần tử sinh của hệ, phân hoạch sinh hai phía]
+  home: N16/08-entropy/04-kse-generators
+  prerequisites: [measure-entropy]
+  mathlib: none
+- id: shannon-mcmillan-breiman-theorem
+  term:
+    en: Shannon-McMillan-Breiman theorem
+    vi: định lý Shannon-McMillan-Breiman
+  forms:
+    en: [theorem of Shannon, McMillan and Breiman]
+    vi: [định lý của Shannon, McMillan và Breiman]
+  home: N16/08-entropy/06-kse-smb
+  prerequisites: [measure-entropy, information-function, pointwise-ergodic-theorem]
+  mathlib: none
+- id: variational-principle-entropy
+  term:
+    en: variational principle for entropy
+    vi: nguyên lý biến phân cho entropy
+  forms:
+    en: [variational principle of entropy]
+    vi: [nguyên lý biến phân của entropy]
+  home: N16/08-entropy/09-kse-variational
+  prerequisites: [topological-entropy, measure-entropy]
+  mathlib: none
+- id: measure-of-maximal-entropy
+  term:
+    en: measure of maximal entropy
+    vi: độ đo có entropy cực đại
+  forms:
+    en: [measures of maximal entropy]
+    vi: [các độ đo có entropy cực đại]
+  home: N16/08-entropy/09-kse-variational
+  prerequisites: [variational-principle-entropy]
+  mathlib: none
+- id: parry-measure
+  term:
+    en: Parry measure
+    vi: độ đo Parry
+  forms:
+    en: [Parry measures]
+    vi: [các độ đo Parry]
+  home: N16/08-entropy/09-kse-variational
+  prerequisites: [markov-shift, subshift-of-finite-type, measure-of-maximal-entropy]
+  mathlib: none

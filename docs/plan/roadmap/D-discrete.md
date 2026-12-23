@@ -242,7 +242,7 @@ level: graduate
 prereqs: [D4]
 pages: 400
 msc: [05D, 05C]
-status: planned
+status: writing
 ```
 
 **Why read it.** How many edges can a graph have with no triangle? How large can a family of sets be if any two meet? Extremal combinatorics answers such questions, and its methods (regularity, removal, linear algebra, polynomials, containers) are the toolkit of modern combinatorics that the research volumes of this shelf use.

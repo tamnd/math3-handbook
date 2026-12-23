@@ -1,7 +1,7 @@
 ---
 title: Độ cong
 source: content/N2-multivariable-calculus/03-curves/04-cur-curvature.md
-source_hash: "8a436e89"
+source_hash: "9468156c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Hai tham số hóa tốc độ đơn vị sai khác nhau bởi $s \mapsto \pm s 
 
 Tham số độ dài cung hiếm khi tường minh (@pit:cur-arc-length-explicit), nên ta cần độ cong theo tham số đã cho. Trong $\mathbb{R}^3$ tích có hướng cho một công thức, và một đường cong phẳng là một đường cong trong không gian có tọa độ thứ ba bằng 0.
 
-::: proposition prop:curvature-plane-formula (Độ cong theo mọi tham số)
+::: proposition prop:curvature-plane-formula (Độ cong theo mọi tham số) {lean="none: chứng minh cần phép tham số hóa lại theo độ dài cung, mà thư viện này chưa phát biểu"}
 Cho $\boldsymbol{\gamma}$ là một đường cong chính quy lớp $C^2$ trong $\mathbb{R}^3$. Độ cong của nó là
 $$ \kappa = \frac{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert}{\lVert \boldsymbol{\gamma}' \rVert^3} . $$ {#eq:cur-curvature-space}
 Với một đường cong phẳng $\boldsymbol{\gamma}(t) = (x(t), y(t))$ công thức này là
