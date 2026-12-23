@@ -111,7 +111,7 @@ Với $3x^3 - x^2 + 3x - 1$ các ứng viên là $\pm 1, \pm \tfrac13$, và nghi
 :::
 
 ::: solution exr:pring-gauss-proof
-Hệ số của $x^{i + j}$ trong $fg$ là $\sum_k a_k b_{i + j - k}$. Với $k < i$, $p \mid a_k$. Với $k > i$, chỉ số $i + j - k$ nhỏ hơn $j$, nên $p \mid b_{i + j - k}$. Số hạng còn lại là $a_i b_j$, và $p \nmid a_i b_j$ theo bổ đề Euclid, vì $p$ nguyên tố. Vậy $p$ không chia hết tổng. Chứng minh dùng tính chất $p$ là một phần tử nguyên tố. Chứng minh trong @sec:pring-gauss-lemma dùng cùng tính chất đó dưới dạng $\mathbb{Z}/(p)$ là một miền nguyên. Lập luận trên chính là chứng minh rằng $(\mathbb{Z}/(p))[x]$ là một miền nguyên, đọc với các số hạng thấp nhất thay cho các số hạng cao nhất.
+Hệ số của $x^{i + j}$ trong $fg$ là $\sum_k a_k b_{i + j - k}$. Với $k < i$, $p \mid a_k$. Với $k > i$, chỉ số $i + j - k$ nhỏ hơn $j$, nên $p \mid b_{i + j - k}$. Số hạng còn lại là $a_i b_j$, và $p \nmid a_i b_j$ theo bổ đề Euclid, vì $p$ nguyên tố. Vậy $p$ không chia hết tổng. Chứng minh dùng tính chất $p$ là một phần tử nguyên tố. Chứng minh trong @sec:pring-gauss-lemma dùng cùng tính chất đó dưới dạng $\mathbb{Z}/(p)$ là một miền nguyên. Lập luận trên chính là chứng minh rằng $(\mathbb{Z}/(p))[x]$ là một miền nguyên, đọc với các hạng tử thấp nhất thay cho các hạng tử cao nhất.
 :::
 
 ::: solution exr:pring-ufd-proof

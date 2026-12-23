@@ -29,13 +29,13 @@ Vì $|K|$ không có điểm cơ sở, $\varphi_K$ là một phép nhúng khi v�
 ::: proposition prop:acrv-hyperelliptic-canonical (Trường hợp siêu eliptic) {lean="none: chứng minh dùng định lý về ánh xạ chính tắc, điều này dựa trên định lý Riemann-Roch mà Mathlib không có"}
 Cho $X$ siêu eliptic, có giống $g \geq 2$, và cho $f$ là một hàm bậc $2$ trên $X$. Trong một cơ sở thích hợp của $\Omega(X)$,
 $$ \varphi_K = (1 : f : f^2 : \dots : f^{g - 1}) . $$ {#eq:acrv-hyperelliptic-canonical}
-Vậy $\varphi_K$ là $f$ hợp với phép nhúng $\mathbb{P}^1$ thành đường cong chuẩn tắc hữu tỉ bậc $g - 1$. Mọi hàm bậc $2$ khác trên $X$ đều có dạng $(af + b)/(cf + e)$ với $ae - bc \neq 0$.
+Vậy $\varphi_K$ là $f$ hợp với phép nhúng $\mathbb{P}^1$ thành đường cong hữu tỉ chuẩn tắc bậc $g - 1$. Mọi hàm bậc $2$ khác trên $X$ đều có dạng $(af + b)/(cf + e)$ với $ae - bc \neq 0$.
 :::
 
 ::: proof
 Gọi $E$ là ước các cực điểm của $f$, có bậc $2$. Các hàm $1, f, \dots, f^{g - 1}$ nằm trong $L((g - 1) E)$ và độc lập, nên $l((g - 1) E) \geq g$. Theo @thm:rroc-riemann-roch, $l(K - (g - 1) E) = l((g - 1) E) - 2(g - 1) - 1 + g \geq 1$. Ước $K - (g - 1) E$ có bậc $0$, và một hàm khác không trong không gian $L$ của nó cho thấy ước này tương đương với một ước hữu hiệu bậc $0$. Vậy $K \sim (g - 1) E$, và $l((g - 1) E) = l(K) = g$. Như vậy $g$ hàm trên là một cơ sở của $L((g - 1) E)$. Hai ước tương đương cho cùng một ánh xạ, sai khác một ánh xạ tuyến tính, vì $L(D') = u L(D)$ với một hàm $u$. Điều này cho @eq:acrv-hyperelliptic-canonical, và khẳng định thứ hai là @ex:divl-rational-normal-curve.
 
-Cho $f'$ là một hàm bậc $2$ khác. Các thớ của $f$ và của $f'$ đều là các thớ của $\varphi_K$, nên $f' = m \circ f$ với một song ánh $m$ của $\mathbb{P}^1$. Gần một điểm của $\mathbb{P}^1$ không là điểm rẽ nhánh của $f$, ánh xạ $m$ là $f'$ hợp với một nghịch đảo địa phương của $f$, nên nó chỉnh hình. Nó là một đồng phôi, vì $f$ và $f'$ mở và liên tục. Vậy các điểm bất thường còn lại của nó là khử được, và $m$ là một tự đẳng cấu của $\mathbb{P}^1$ (@thm:rsurf-automorphisms).
+Cho $f'$ là một hàm bậc $2$ khác. Các thớ của $f$ và của $f'$ đều là các thớ của $\varphi_K$, nên $f' = m \circ f$ với một song ánh $m$ của $\mathbb{P}^1$. Gần một điểm của $\mathbb{P}^1$ không là điểm rẽ nhánh của $f$, ánh xạ $m$ là $f'$ hợp với một nghịch đảo địa phương của $f$, nên nó chỉnh hình. Nó là một đồng phôi, vì $f$ và $f'$ mở và liên tục. Vậy các điểm kỳ dị còn lại của nó là khử được, và $m$ là một tự đẳng cấu của $\mathbb{P}^1$ (@thm:rsurf-automorphisms).
 :::
 
 Với $g = 2$, không gian đích là $\mathbb{P}^1$, và $\varphi_K$ là một hàm bậc $2$. Vậy mỗi mặt giống $2$ đều siêu eliptic, như trong @prop:rroc-genus-two. Với $y^2 = h(x)$, cơ sở là $x^j \, dx/y$ với $0 \leq j \leq g - 1$ (@prop:sdf-hyperelliptic-differentials). Với $g = 3$, ảnh là một đường cônic, được phủ hai lần (@fig:acrv-canonical-hyperelliptic).
@@ -96,7 +96,7 @@ Cho $F$ là một đa thức thuần nhất bất khả quy bậc $d$ theo $x, y
 ::: proof
 Trên $X$ ta có $F(x, y, 1) = 0$, nên $\nu(X) \subseteq C$. Cho $G$ là một đa thức thuần nhất triệt tiêu trên $\nu(X)$. Theo @thm:acrv-primitive, $f$ chia hết $G(x, y, 1)$. Vì $z$ không chia hết $F$, $F$ chia hết $G$. Vậy $G$ triệt tiêu trên $C$. Theo phần 1 của @thm:acrv-algebraic, $C \subseteq \nu(X)$. Ngoài hữu hạn điểm của $X$, một điểm được xác định bởi các giá trị $(x, y)$ của nó.
 
-Gần một điểm $q$ không kỳ dị, $C$ là một mặt Riemann theo @thm:rsurf-affine-curve, áp dụng trong một bản đồ afin. Gần một điểm $p$ nằm trên $q$, ánh xạ $\nu$ chỉnh hình vào mặt đó và không là hằng, nên ảnh của nó chứa một lân cận của $q$. Nếu có hai điểm nằm trên $q$, hoặc nếu $\nu$ có bội ít nhất $2$ tại $p$, thì vô số điểm của $C$ sẽ có hai tạo ảnh.
+Gần một điểm $q$ không kỳ dị, $C$ là một mặt Riemann theo @thm:rsurf-affine-curve, áp dụng trong một bản đồ afin. Gần một điểm $p$ nằm trên $q$, ánh xạ $\nu$ chỉnh hình vào mặt đó và không là hằng, nên ảnh của nó chứa một lân cận của $q$. Nếu có hai điểm nằm trên $q$, hoặc nếu $\nu$ có bội ít nhất $2$ tại $p$, thì vô số điểm của $C$ sẽ có hai nghịch ảnh.
 :::
 
 Trường $\mathcal{M}(X)$ được sinh bởi các thương của các tọa độ, nên theo @thm:acrv-equivalence, các tọa độ khác cho một mặt song chỉnh hình. Bao đóng của một đường cong $y^2 = h(x)$ cho thấy các điểm kỳ dị có thể làm giống giảm xuống dưới $(d - 1)(d - 2)/2$. Để đo phần mất đi, ta so sánh hai vành hàm gần một điểm kỳ dị.

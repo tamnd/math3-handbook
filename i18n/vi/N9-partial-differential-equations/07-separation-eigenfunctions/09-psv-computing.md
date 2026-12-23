@@ -69,7 +69,7 @@ Với hình tròn, lưới thay đường tròn bằng một đường bậc tha
 Sai số $|\lambda_1^h - \lambda_1|$ theo bước lưới $h$ trên thang lôgarit, với ba miền. Tại $h = \frac{1}{10}$, từ trên xuống dưới, chúng là hình tròn đơn vị, hình vuông đơn vị và miền hình chữ L. Các đường nét đứt, theo thứ tự đó, có hệ số góc $1$, $2$ và $\frac43$.
 :::
 
-Fox, Henrici và Moler đã tính các trị riêng đầu tiên của miền hình chữ L đến nhiều chữ số [@foxhenricimoler1967]. Ý tưởng của họ gần với chương này. Họ lấy các tổ hợp của các tích giữa hàm Bessel và sin quanh góc lõm. Mỗi tổ hợp như vậy giải đúng $-\Delta u = \lambda u$, nên chỉ còn phải khớp các giá trị biên. Ta chưa chứng minh $\lambda_1^h \to \lambda_1$ cho một miền tổng quát. Dù vậy, các chặn của chương này vẫn cho một phép kiểm tra: theo @cor:psv-monotone, miền hình chữ L có $4.93 \le \lambda_1 \le 12.34$.
+Fox, Henrici và Moler đã tính các trị riêng đầu tiên của miền hình chữ L đến nhiều chữ số [@foxhenricimoler1967]. Ý tưởng của họ gần với chương này. Họ lấy các tổ hợp của các tích giữa hàm Bessel và sin quanh góc lõm. Mỗi tổ hợp như vậy giải đúng $-\Delta u = \lambda u$, nên chỉ còn phải khớp các giá trị biên. Ta chưa chứng minh $\lambda_1^h \to \lambda_1$ cho một miền tổng quát. Dù vậy, các cận của chương này vẫn cho một phép kiểm tra: theo @cor:psv-monotone, miền hình chữ L có $4.93 \le \lambda_1 \le 12.34$.
 
 ::: check chk:psv-computing
 1. Cần bao nhiêu bước lặp nghịch đảo để giảm sai số của thương Rayleigh cho hình vuông theo thừa số $10^{-6}$?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.32pt" height="208.37pt" viewBox="0 0 242.32 208.37">
 <!-- figure s8-pog-between from figs/S8/s8-pog-shapes.py, function between; fig:pog-between -->
-<metadata id="m3-figure">{"name": "s8-pog-between", "source": "figs/S8/s8-pog-shapes.py", "function": "between", "labels": ["fig:pog-between"], "sha256": "5cca7606838404bc33962434355373f3e3268fb9e8be975ba30e7982f71c8d68"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-between", "source": "figs/S8/s8-pog-shapes.py", "function": "between", "labels": ["fig:pog-between"], "sha256": "ff956160fc9cac4ca5b1abf2c041569e5c3b93b40da00c3ffea14ea6406df32b", "alt": "Một lưới ô vuông, ngang từ 0 đến 6 và lên từ 0 đến 5. Chấm A nằm giữa 2 và 3 theo chiều ngang, ở lên 1. B ở ngang 1, giữa 3 và 4 theo chiều lên. C nằm giữa 4 và 5 theo chiều ngang và giữa 2 và 3 theo chiều lên. Các đường nét đứt đi từ A, B và C tới các trục. Một đường nét đứt nối hai chấm đen ở (1, 4) và (5, 4), trên đó có M ở (3, 4)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

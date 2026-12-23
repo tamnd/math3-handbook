@@ -1726,7 +1726,7 @@ volumes:
     budget: 400
     prerequisites: [T2, G1]
     msc: ["11S", "12J"]
-    status: planned
+    status: writing
   - code: T6
     title: Class Field Theory
     slug: class-field-theory

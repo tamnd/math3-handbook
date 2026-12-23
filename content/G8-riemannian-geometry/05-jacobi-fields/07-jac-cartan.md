@@ -43,7 +43,7 @@ By @eq:rcur-constant $R(X, Y)Z = k(\langle Y, Z \rangle X - \langle X, Z \rangle
 So a manifold of constant curvature $1$, $0$ or $-1$ is locally isometric to $S^n$, $\mathbb{R}^n$ or $\mathbb{H}^n$. For $k = 0$ this is @thm:rcur-flat, and for $n = 2$ it is @thm:ccs-minding. Chapter 10 finds all complete manifolds of this kind.
 
 ::: example ex:jac-cartan-product (Which $L$ are allowed?)
-Let $M = \bar{M} = S^2 \times \mathbb{R}$ and $p = \bar{p}$. The covariant derivative of $R$ is $0$, since the tensor is a sum of the tensors of the factors, and both have constant curvature. So parallel transport carries $R$ at $p$ to $R$ at $q$, and @eq:jac-cartan holds for all $q$ as soon as it holds at $p$. The vectors $X \in T_pM$ with $R(X, \cdot) = 0$ are the multiples of $\partial_z$. So a linear isometry $L$ with @eq:jac-cartan at $p$ satisfies $L\partial_z = \pm\partial_z$, and each such $L$ is allowed. Each other $L$, for example a rotation that moves $\partial_z$, gives a map $\varphi$ that is not an isometry.
+Let $M = \bar{M} = S^2 \times \mathbb{R}$ and $p = \bar{p}$. The covariant derivative of $R$ is $0$, since the tensor is a sum of the tensors of the factors, and both have constant curvature. So parallel transport carries $R$ at $p$ to $R$ at $q$, and @eq:jac-cartan holds for all $q$ as soon as it holds at $p$. The vectors $X \in T_pM$ with $R(X, \cdot) = 0$ are the multiples of $\partial_z$. So a linear isometry $L$ with @eq:jac-cartan at $p$ satisfies $L\partial_z = \pm\partial_z$, and each such $L$ is allowed. Each other $L$, for example a rotation that changes the line of $\partial_z$, gives a map $\varphi$ that is not an isometry.
 :::
 
 ::: pitfall pit:jac-cartan (Equal numbers are not enough)

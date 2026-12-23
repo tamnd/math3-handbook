@@ -14,7 +14,7 @@ Các bảng của @sec:ecff-counting cho thấy hai đường cong có đúng $p
 Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$, $q = p^k$, với vết Frobenius $a$. Khi đó $E$ là một **đường cong eliptic siêu kỳ dị** khi $p \mid a$, và là một **đường cong eliptic thường** trong trường hợp còn lại.
 :::
 
-Với số nguyên tố $q = p \ge 5$, chặn Hasse cho $|a_p| \le 2\sqrt{p} < p$, vì $p > 4$. Vậy $p \mid a_p$ chỉ khi $a_p = 0$: đường cong là siêu kỳ dị đúng khi $\#E(\mathbb{F}_p) = p + 1$. Với $p = 2$ và $p = 3$, các giá trị $a_p = \pm p$ cũng được phép. Đường cong $y^2 + y = x^3 - x$ có $a_3 = -3$, nên nó siêu kỳ dị tại 3, dù số điểm $7$ của nó khác $4$.
+Với số nguyên tố $q = p \ge 5$, cận Hasse cho $|a_p| \le 2\sqrt{p} < p$, vì $p > 4$. Vậy $p \mid a_p$ chỉ khi $a_p = 0$: đường cong là siêu kỳ dị đúng khi $\#E(\mathbb{F}_p) = p + 1$. Với $p = 2$ và $p = 3$, các giá trị $a_p = \pm p$ cũng được phép. Đường cong $y^2 + y = x^3 - x$ có $a_3 = -3$, nên nó siêu kỳ dị tại 3, dù số điểm $7$ của nó khác $4$.
 
 Còn có những cách mô tả khác. Viết $E[p]$ cho nhóm các điểm $P \in E(\overline{\mathbb{F}}_q)$ với $pP = O$. Khi đó $E$ là siêu kỳ dị đúng khi $E[p] = \{O\}$, và là thường đúng khi $E[p] \cong \mathbb{Z}/p$ [@silverman2009, Theorem V.3.1 and Exercise 5.10]. Chương 9 cho thấy các tự đồng cấu của một đường cong siêu kỳ dị có thể tạo thành một vành không giao hoán.
 
@@ -48,7 +48,7 @@ Vết $a_p = p + 1 - \#E(\mathbb{F}_p)$ của $y^2 = x^3 - x$ với 45 số nguy
 
 ## Mọi giá trị đều xuất hiện
 
-Chặn Hasse chừa chỗ cho $2\lfloor 2\sqrt{p} \rfloor + 1$ số điểm trên $\mathbb{F}_p$. Deuring đã chứng minh rằng chặn này là ràng buộc duy nhất.
+Cận Hasse chừa chỗ cho $2\lfloor 2\sqrt{p} \rfloor + 1$ số điểm trên $\mathbb{F}_p$. Deuring đã chứng minh rằng cận này là ràng buộc duy nhất.
 
 ::: theorem thm:ecff-deuring (Định lý Deuring)
 Cho $p$ là một số nguyên tố và $m$ là một số nguyên với $|m| \le 2\sqrt{p}$. Khi đó có một đường cong eliptic trên $\mathbb{F}_p$ có đúng $p + 1 - m$ điểm, tức là $a_p = m$.
@@ -56,7 +56,7 @@ Cho $p$ là một số nguyên tố và $m$ là một số nguyên với $|m| \l
 
 Deuring chứng minh định lý này bằng cách nâng các đường cong lên đặc số 0 và đếm các đường cong có phép nhân phức [@deuring1941]. Ta không chứng minh nó. Với $p = 101$, khoảng này là $[82, 122]$, và các đường cong $y^2 = x^3 + ax + b$ với $a, b \in \mathbb{F}_{101}$ cho đủ cả 41 số điểm (@fig:ecff-hasse-interval). Hai đầu mút xuất hiện ít nhất, mỗi đầu 25 lần, và số điểm ở giữa là 102 xuất hiện nhiều nhất. Năm 1969, William Waterhouse đã tìm ra những vết nào xuất hiện trên $\mathbb{F}_q$ với mọi lũy thừa nguyên tố $q$.
 
-Trên $\mathbb{F}_5$, chặn này cho phép chín số điểm $2, \dots, 10$. 20 cặp $(a, b) \in \mathbb{F}_5^2$ với $4a^3 + 27b^2 \ne 0$ cho đủ tất cả các số đó.
+Trên $\mathbb{F}_5$, cận này cho phép chín số điểm $2, \dots, 10$. 20 cặp $(a, b) \in \mathbb{F}_5^2$ với $4a^3 + 27b^2 \ne 0$ cho đủ tất cả các số đó.
 
 | $\#E(\mathbb{F}_5)$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|

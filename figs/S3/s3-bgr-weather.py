@@ -10,7 +10,11 @@ from s3kit import bar_graph, check
 DAYS = [14, 9, 7]
 
 
-@figure("s3-bgr-weather", size=(WIDE, 2.2))
+ALT = ("A bar graph titled The weather in June. The scale on the left goes from 0 to 16 in twos. The sunny bar "
+       "reaches 14, the rainy bar ends half way between 8 and 10, and the cloudy bar half way between 6 and 8.")
+
+
+@figure("s3-bgr-weather", size=(WIDE, 2.2), alt=ALT)
 def weather(c):
     kid(c)
     bar_graph(c, DAYS, ["sunny", "rainy", "cloudy"], 2, 16, sh=0.33, w=0.7, gap=0.55, title="The weather in June")

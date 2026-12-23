@@ -1,0 +1,9 @@
+title: "Không gian Hardy và phân tích nguyên tử"
+budget: 30
+concepts: [h1-atom, real-hardy-space, atomic-decomposition, grand-maximal-function, h1-bmo-duality, div-curl-hardy]
+figures: [n13-hhs-opening, n13-hhs-growth, n13-hhs-atoms, n13-hhs-telescoping, n13-hhs-levels, n13-hhs-subharmonic, n13-hhs-div-curl, n13-hhs-chart]
+sources: [stein1993, grafakos2014b, fefferman1971b, feffermanstein1972, coifman1974, latter1978, murat1978, coifmanlions1993, bownik2005, mathlib2026]
+source: content/N13-harmonic-analysis/08-hardy-spaces/chapter.yaml
+source_hash: "9d079c1c"
+translator: agent
+reviewed_by: ""

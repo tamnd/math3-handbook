@@ -59,7 +59,7 @@ Cho $U = -k/r + c/r^2$ với $k > 0$, và $M^2 + 2mc > 0$. Hãy chỉ ra rằng 
 :::
 
 ::: exercise exr:nwtn-kepler-contraction {level=3}
-Cho $0 \le e < 1$ và $\varphi(u) = \ell + e\sin u$. Hãy chỉ ra rằng $\lvert \varphi(u) - \varphi(v) \rvert \le e\lvert u - v \rvert$, và rằng $u_{j+1} = \varphi(u_j)$ hội tụ đến nghiệm $u^*$ của phương trình Kepler từ mỗi $u_0$. Với $u_0 = \ell$, hãy chỉ ra $\lvert u_j - u^* \rvert \le e^{j+1}$. Chặn này cần bao nhiêu bước để đạt $10^{-12}$ khi $e = 0.44$?
+Cho $0 \le e < 1$ và $\varphi(u) = \ell + e\sin u$. Hãy chỉ ra rằng $\lvert \varphi(u) - \varphi(v) \rvert \le e\lvert u - v \rvert$, và rằng $u_{j+1} = \varphi(u_j)$ hội tụ đến nghiệm $u^*$ của phương trình Kepler từ mỗi $u_0$. Với $u_0 = \ell$, hãy chỉ ra $\lvert u_j - u^* \rvert \le e^{j+1}$. Cận này cần bao nhiêu bước để đạt $10^{-12}$ khi $e = 0.44$?
 :::
 
 ::: exercise exr:nwtn-bertrand {level=4 source=bertrand1873}

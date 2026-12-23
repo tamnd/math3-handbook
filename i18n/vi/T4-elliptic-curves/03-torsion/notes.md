@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trygve Nagell chứng minh năm 1935 rằng một điểm hữu tỉ có cấp hữu hạn trên $y^2 = x^3 + ax + b$, với $a$ và $b$ nguyên, có tọa độ nguyên. Ông cũng chứng minh rằng $y = 0$ hoặc $y^2$ chia hết $4a^3 + 27b^2$ [@nagell1935]. Élisabeth Lutz chứng minh cùng định lý đó năm 1937 bằng cách làm việc trên các số $p$-adic [@lutz1937]. Phép lọc của bà theo độ lớn của các mẫu số là @thm:tors-filtration, và @exr:tors-lutz đi theo con đường của bà.
 
-Carl Ludwig Siegel chứng minh năm 1929 rằng một đường cong có giống ít nhất 1 chỉ có hữu hạn điểm nguyên [@siegel1929]. Chứng minh của ông không cho chặn nào về độ lớn của chúng. Các điểm nguyên của $y^2 = x^3 + 17$ là một trường hợp kiểm tra cổ điển cho các phương pháp tìm mọi điểm nguyên.
+Carl Ludwig Siegel chứng minh năm 1929 rằng một đường cong có giống ít nhất 1 chỉ có hữu hạn điểm nguyên [@siegel1929]. Chứng minh của ông không cho cận nào về độ lớn của chúng. Các điểm nguyên của $y^2 = x^3 + 17$ là một trường hợp kiểm tra cổ điển cho các phương pháp tìm mọi điểm nguyên.
 
 Daniel Kubert viết ra, từ dạng chuẩn Tate, các họ đường cong cho mỗi nhóm trong mười lăm nhóm của @thm:tors-mazur [@kubert1976]. Barry Mazur chứng minh năm 1977 rằng không có nhóm nào khác xuất hiện [@mazur1977]. Chứng minh của ông nghiên cứu các điểm hữu tỉ của các đường cong modular $X_1(N)$, các đường cong tham số hóa những đường cong có một điểm cấp $N$.
 
@@ -18,7 +18,7 @@ Daniel Kubert viết ra, từ dạng chuẩn Tate, các họ đường cong cho 
 
 Chương 4 chứng minh định lý Mordell rằng $E(\mathbb{Q})$ hữu hạn sinh, nên $E(\mathbb{Q}) \cong E(\mathbb{Q})_{\mathrm{tors}} \times \mathbb{Z}^r$, và chương này tính thừa số thứ nhất. Các độ cao của Chương 4 làm chính xác lý do mẫu số của $nP$ tăng, như trong @fig:tors-filtration.
 
-Chương 6 chứng minh chặn Hasse $|\#\tilde{E}(\mathbb{F}_p) - p - 1| \leq 2\sqrt{p}$ cho các nhóm được dùng trong @sec:tors-reduction. Chương 8 chỉ ra rằng mọi đường cong trên $\mathbb{C}$ đều đến từ một dàn, điều này hoàn tất phép đếm $\#E[n] = n^2$ của @sec:tors-division. Chương 9 đặt cặp ghép Weil lên $E[n]$ và nghiên cứu tác động Galois trên nó.
+Chương 6 chứng minh cận Hasse $|\#\tilde{E}(\mathbb{F}_p) - p - 1| \leq 2\sqrt{p}$ cho các nhóm được dùng trong @sec:tors-reduction. Chương 8 chỉ ra rằng mọi đường cong trên $\mathbb{C}$ đều đến từ một dàn, điều này hoàn tất phép đếm $\#E[n] = n^2$ của @sec:tors-division. Chương 9 đặt cặp ghép Weil lên $E[n]$ và nghiên cứu tác động Galois trên nó.
 
 ## Sách khác
 

@@ -33,16 +33,16 @@ $$ R_n(x)\, G'(\xi) = \big(G(x) - G(a)\big) \frac{f^{(n+1)}(\xi)}{n!} (x - \xi)^
 Với @thm:taylor-lagrange, lấy $G(t) = (x - t)^{n+1}$. Khi đó $G'(\xi) = -(n + 1)(x - \xi)^n \ne 0$ và $G(x) - G(a) = -(x - a)^{n+1}$. Chia cho $G'(\xi)$ ta được @eq:tay-lagrange. Với @thm:taylor-cauchy, lấy $G(t) = t$. Khi đó $G' = 1$ và $G(x) - G(a) = x - a$, và ta được @eq:tay-cauchy.
 :::
 
-Hai dạng này là hai cách viết cùng một số $R_n(x)$, với các điểm $\xi$ khác nhau. Dạng Lagrange được dùng nhiều nhất. Dạng Cauchy cho chặn tốt hơn trong một số trường hợp, như trong @exr:tay-log-series. Với $n = 0$, cả hai đều là định lý giá trị trung bình.
+Hai dạng này là hai cách viết cùng một số $R_n(x)$, với các điểm $\xi$ khác nhau. Dạng Lagrange được dùng nhiều nhất. Dạng Cauchy cho cận tốt hơn trong một số trường hợp, như trong @exr:tay-log-series. Với $n = 0$, cả hai đều là định lý giá trị trung bình.
 
-Định lý không cho biết $\xi$ ở đâu, nên trong thực hành ta dùng một chặn của $f^{(n+1)}$ giữa $a$ và $x$.
+Định lý không cho biết $\xi$ ở đâu, nên trong thực hành ta dùng một cận của $f^{(n+1)}$ giữa $a$ và $x$.
 
-::: corollary cor:tay-bound (Chặn sai số)
+::: corollary cor:tay-bound (Cận sai số)
 Với các giả thiết của @thm:taylor-lagrange, giả sử $|f^{(n+1)}(t)| \le M$ với mọi $t$ giữa $a$ và $x$. Khi đó
 $$ |f(x) - T_n(x)| \le \frac{M}{(n+1)!} |x - a|^{n+1} . $$ {#eq:tay-bound}
 :::
 
-Chặn này có hai thừa số làm cho nó nhỏ: lũy thừa $|x - a|^{n+1}$ khi $x$ gần $a$, và giai thừa $(n+1)!$ khi $n$ lớn. Chặn $M$ có thể tăng theo $n$, và khi đó giai thừa phải thắng.
+Cận này có hai thừa số làm cho nó nhỏ: lũy thừa $|x - a|^{n+1}$ khi $x$ gần $a$, và giai thừa $(n+1)!$ khi $n$ lớn. Cận $M$ có thể tăng theo $n$, và khi đó giai thừa phải thắng.
 
 ::: example ex:tay-exp-remainder (Phần dư của hàm mũ)
 Với $\exp$ tại 0, @thm:taylor-lagrange cho

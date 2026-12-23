@@ -22,18 +22,18 @@ $$ m(H) = \max \Big\{ \frac{e_{H'}}{v_{H'}} : H' \subseteq H, \ v_{H'} \ge 1 \Bi
 
 Vậy $m(H) \ge d(H)$, và $m(H)$ là giá trị lớn nhất của $e_H(S)/\lvert S \rvert$ trên các tập đỉnh khác rỗng $S$, trong đó $e_H(S)$ là số cạnh nằm trong $S$.
 
-::: definition def:gnp-balanced (Đồ thị cân bằng và đồ thị cân bằng chặt)
+::: definition def:gnp-balanced (Đồ thị cân bằng và đồ thị cân bằng ngặt)
 Cho $H$ là một đồ thị có ít nhất một cạnh.
 
 1. $H$ là một **đồ thị cân bằng** nếu $m(H) = d(H)$, tức là không có đồ thị con nào đặc hơn $H$.
-2. $H$ là một **đồ thị cân bằng chặt** nếu $d(H') < d(H)$ với mọi đồ thị con $H' \ne H$ có $v_{H'} \ge 1$.
+2. $H$ là một **đồ thị cân bằng ngặt** nếu $d(H') < d(H)$ với mọi đồ thị con $H' \ne H$ có $v_{H'} \ge 1$.
 :::
 
 ::: lean def:gnp-balanced
 :::
 
 ::: example ex:gnp-balanced-families (Cây, chu trình và đồ thị đầy đủ)
-Cả ba họ sau đều cân bằng chặt.
+Cả ba họ sau đều cân bằng ngặt.
 
 1. Một cây $T$ có $k \ge 2$ đỉnh có $d(T) = (k - 1)/k$. Một đồ thị con thực sự có $j < k$ đỉnh có nhiều nhất $j - 1$ cạnh, và $(j - 1)/j < (k - 1)/k$; với $j = k$, nó có ít cạnh hơn.
 2. Một chu trình $C_k$ có $d(C_k) = 1$. Một đồ thị con thực sự có $j$ đỉnh là một rừng, có mật độ nhiều nhất là $(j - 1)/j < 1$.
@@ -89,13 +89,13 @@ $\mathbb{E} X \to \infty$ không kéo theo $\mathbb{P}(X > 0) \to 1$: một bi�
 ## Tại ngưỡng
 
 ::: remark rem:gnp-poisson-copies (Giới hạn Poisson tại ngưỡng)
-Cho $H$ cân bằng chặt, với $v = v_H$ và $e = e_H$, và cho $p = c \, n^{-v/e}$ với một hằng số $c > 0$. Khi đó $\mathbb{E} X_H \to \lambda = c^e / a_H$, và $X_H$ hội tụ theo phân phối tới phân phối Poisson với trung bình $\lambda$. Chứng minh dùng @prop:gnp-factorial-moments, như @prop:gnp-cycles-poisson đã làm với các chu trình; ta không trình bày nó ở đây. Nếu $H$ không cân bằng chặt thì giới hạn không nhất thiết là phân phối Poisson.
+Cho $H$ cân bằng ngặt, với $v = v_H$ và $e = e_H$, và cho $p = c \, n^{-v/e}$ với một hằng số $c > 0$. Khi đó $\mathbb{E} X_H \to \lambda = c^e / a_H$, và $X_H$ hội tụ theo phân phối tới phân phối Poisson với trung bình $\lambda$. Chứng minh dùng @prop:gnp-factorial-moments, như @prop:gnp-cycles-poisson đã làm với các chu trình; ta không trình bày nó ở đây. Nếu $H$ không cân bằng ngặt thì giới hạn không nhất thiết là phân phối Poisson.
 :::
 
-Với một $H$ cân bằng chặt, các bản sao chồng lên nhau rất hiếm, nên các bản sao hành xử như những biến cố hiếm độc lập.
+Với một $H$ cân bằng ngặt, các bản sao chồng lên nhau rất hiếm, nên các bản sao hành xử như những biến cố hiếm độc lập.
 
 ::: check chk:gnp-subgraphs
 1. Tìm $m(H)$ và ngưỡng của đường đi $P_4$ có 4 đỉnh và 3 cạnh.
-2. $K_{2,3}$ có cân bằng chặt không? Tìm ngưỡng xuất hiện của nó.
+2. $K_{2,3}$ có cân bằng ngặt không? Tìm ngưỡng xuất hiện của nó.
 3. Tại $p = n^{-1/2}$, $G(n, p)$ có chứa một $K_4$ whp không? Nó có chứa một $K_5$ không?
 :::

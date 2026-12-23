@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.94pt" height="169pt" viewBox="0 0 358.94 169">
 <!-- figure a1-two-bases-one-map from figs/A1/a1-two-bases-one-map.py, function two_bases; fig:two-bases-one-map -->
-<metadata id="m3-figure">{"name": "a1-two-bases-one-map", "source": "figs/A1/a1-two-bases-one-map.py", "function": "two_bases", "labels": ["fig:two-bases-one-map"], "sha256": "47a937148c13e2f057861b236d9336ff5bdcb7bb4c829bbabf3f1c2619366b67"}</metadata>
+<metadata id="m3-figure">{"name": "a1-two-bases-one-map", "source": "figs/A1/a1-two-bases-one-map.py", "function": "two_bases", "labels": ["fig:two-bases-one-map"], "sha256": "e4ed39289713e0a46c4879f36b817f12bb7c50961ec955ac484bb217175009e8", "alt": "(a) Lưới ô vuông, hình vuông đơn vị nét đứt và hình bình hành tô màu dựng trên các mũi tên A e1, A e2. (b) Lưới chéo, hình vuông nét đứt dựng trên v1, chếch lên bên phải, và v2, chếch xuống bên phải, và hình chữ nhật tô màu dựng trên A v1 = 3 v1 và A v2 = v2. Các nhãn ghi hai ma trận."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

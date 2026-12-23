@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:omap-open-mapping
 1. Không. Tập $x y = 1$ đóng, còn ảnh $\mathbb{R} \setminus \{0\}$ của nó không đóng.
 2. $\lVert x \rVert \le \sum_k \lVert x_k \rVert$, và tổng này nhỏ hơn $\sum_k 2^{1-k} = 2$, vì mỗi số hạng nhỏ hơn $2^{1-k}$.
-3. $T(B_X)$ là hình elip mở $a^2 + (b/0.5)^2 < 1$. Nó chứa $B(0, 0.5)$ và không chứa hình cầu nào lớn hơn, nên $\delta = 0.5$ và $c = 4/\delta = 8$. Mỗi $y$ có đúng một tạo ảnh $T^{-1} y$, và $\lVert T^{-1} \rVert = 2$. Vậy $c$ nhỏ nhất là $2$, và chứng minh mất một thừa số $4$.
+3. $T(B_X)$ là hình elip mở $a^2 + (b/0.5)^2 < 1$. Nó chứa $B(0, 0.5)$ và không chứa hình cầu nào lớn hơn, nên $\delta = 0.5$ và $c = 4/\delta = 8$. Mỗi $y$ có đúng một nghịch ảnh $T^{-1} y$, và $\lVert T^{-1} \rVert = 2$. Vậy $c$ nhỏ nhất là $2$, và chứng minh mất một thừa số $4$.
 :::
 
 ::: answer chk:omap-bounded-inverse

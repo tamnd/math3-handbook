@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-break-pitfall.py in Vietnamese.
 "(a)~Ben's answer": '(a)~kết quả của Ben'
 '(b)~add back': '(b)~cộng ngược lại'
+alt:
+  s2-break-pitfall: '(a) Kết quả của Ben: 52 trừ 17 theo cột, dưới gạch ngang là 45. (b) Cộng ngược lại: 45 cộng 17 theo cột, có số 1 nhớ nhỏ ở trên hàng chục, dưới gạch ngang là 62.'

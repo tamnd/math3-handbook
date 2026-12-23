@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.1pt" height="122.91pt" viewBox="0 0 274.1 122.91">
 <!-- figure s2-col-game from figs/S2/s2-col-game.py, function game; fig:col-game -->
-<metadata id="m3-figure">{"name": "s2-col-game", "source": "figs/S2/s2-col-game.py", "function": "game", "labels": ["fig:col-game"], "sha256": "be692651a0f173bd3f0b7c9ed49330e3a8e873ece08e901805c09283fedef14f"}</metadata>
+<metadata id="m3-figure">{"name": "s2-col-game", "source": "figs/S2/s2-col-game.py", "function": "game", "labels": ["fig:col-game"], "sha256": "addffe03cb8e5f991c89c7944cc2fc642b5a5d0bbb6ad49b870b648dbd753e67", "alt": "(a) Các thẻ của Lan: sáu thẻ chữ số xếp thành hai hàng, 2, 3, 4 và 5, 6, 8. (b) Phép cộng của Lan: 538 cộng 462 theo cột, có các số 1 nhớ nhỏ ở trên hàng chục, hàng trăm và hàng nghìn, dưới gạch ngang là 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

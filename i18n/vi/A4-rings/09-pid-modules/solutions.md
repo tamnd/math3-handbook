@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:snf-two-forms
-1. $xI - A = \operatorname{diag}(x - 2, x - 2)$ đã ở dạng chuẩn Smith, vì $x - 2$ chia hết $x - 2$. Nó biểu diễn $\mathbb{Q}[x]/(x - 2) \oplus \mathbb{Q}[x]/(x - 2)$, tức là $\mathbb{Q}^2$ với $x$ tác động như phép nhân với $2$, chính là môđun $V_A$.
+1. $xI - A = \operatorname{diag}(x - 2, x - 2)$ đã ở dạng chuẩn Smith, vì $x - 2$ chia hết $x - 2$. Nó trình bày $\mathbb{Q}[x]/(x - 2) \oplus \mathbb{Q}[x]/(x - 2)$, tức là $\mathbb{Q}^2$ với $x$ tác động như phép nhân với $2$, chính là môđun $V_A$.
 2. Ước chung lớn nhất của các phần tử là $2$ và định thức là $36 - 16 = 20$, nên dạng là $\operatorname{diag}(2, 10)$. Nhóm là $\mathbb{Z}/2 \oplus \mathbb{Z}/10$, có cấp $20$.
 3. Trừ hàng $2$ cho $3$ lần hàng $1$, ta được $\begin{pmatrix} 1 & 2 \\ 0 & -2 \end{pmatrix}$. Trừ cột $2$ cho $2$ lần cột $1$, và nhân hàng $2$ với $-1$. Ta được $\operatorname{diag}(1, 2)$. Trên $\mathbb{Q}$ cả hai ma trận đều khả nghịch, và một ma trận khả nghịch $B$ thỏa $B^{-1} B I = I$. Trên $\mathbb{Z}$, các ma trận tương đương có định thức sai khác một phần tử khả nghịch $\pm 1$. Các định thức $-2$ và $2$ không phải $\pm 1$, nên không ma trận nào tương đương với $I$.
 :::
@@ -24,7 +24,7 @@ reviewed_by: ""
 1. Ở đây $g = 2 = 1 \cdot 10 + (-2) \cdot 4$, nên $s = 1$, $t = -2$, và $U = \begin{pmatrix} 1 & -2 \\ -2 & 5 \end{pmatrix}$. Khi đó $\det U = 5 - 4 = 1$, và $U(10, 4) = (10 - 8, -20 + 20) = (2, 0)$.
 2. Phần tử ở góc $2$ chia hết phần còn lại của hàng đầu và cột đầu, đều là $0$, nhưng không chia hết phần tử $3$. Bước 4 của chứng minh cộng hàng $2$ vào hàng $1$, ta được $\begin{pmatrix} 2 & 3 \\ 0 & 3 \end{pmatrix}$. Một bước Bézout trên các cột đưa ước chung lớn nhất $1$ vào góc. Kết quả là $\operatorname{diag}(1, 6)$, vì định thức vẫn là $6$, sai khác dấu.
 3. Các phần tử có ước chung lớn nhất $\Delta_1 = 1$. Các định thức con cỡ $2 \times 2$ là $60$, $90$ và $60$, có ước chung lớn nhất $\Delta_2 = 30$. Vậy dạng là $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 30 & 0 \end{pmatrix}$.
-4. Định thức của $xI - A$ là đa thức đặc trưng $\chi_A$, đơn khởi bậc $n$ nên khác $0$. Tích các phần tử trên đường chéo của dạng chuẩn Smith là $\det(P(xI - A)Q)$, bằng $\chi_A$ nhân một phần tử khả nghịch. Vậy không phần tử nào trên đường chéo bằng $0$.
+4. Định thức của $xI - A$ là đa thức đặc trưng $\chi_A$, monic bậc $n$ nên khác $0$. Tích các phần tử trên đường chéo của dạng chuẩn Smith là $\det(P(xI - A)Q)$, bằng $\chi_A$ nhân một phần tử khả nghịch. Vậy không phần tử nào trên đường chéo bằng $0$.
 :::
 
 ::: answer chk:snf-stacked
@@ -59,7 +59,7 @@ reviewed_by: ""
 
 ::: answer chk:snf-abelian
 1. $72 = 2^3 \cdot 3^2$. Có $3$ cách chọn phần cấp $8$ và $2$ cách cho phần cấp $9$, nên có $6$ nhóm.
-2. $\sigma(6) = 1 + 2 + 3 + 6 = 12$. Mọi thương đều cyclic, vì $6$ không có nhân tử chính phương.
+2. $\sigma(6) = 1 + 2 + 3 + 6 = 12$. Mọi thương đều cyclic, vì $6$ không có ước chính phương.
 3. Có, với $a = 2$, $b = 2$ và $d = 4$, vì $0 \leq 2 < 4$. Ở đây $\gcd(2, 2, 4) = 2$, nên $d_1 = 2$ và $d_2 = 8/2 = 4$. Thương là $\mathbb{Z}/2 \oplus \mathbb{Z}/4$.
 :::
 
@@ -147,7 +147,7 @@ Smith làm việc với định thức của các ma trận con vuông mỗi c�
 :::
 
 ::: solution exr:snf-frobenius1879
-Frobenius gọi các thương $d_k = \Delta_k / \Delta_{k-1}$ là các ước sơ cấp (Elementartheiler) của ma trận. Trong chương này chúng là các nhân tử bất biến, còn các ước sơ cấp là các phần lũy thừa nguyên tố của chúng, như trong công trình của Weierstrass về ma trận đa thức. Frobenius chỉ ra rằng các $\Delta_k$ không đổi qua các phép đổi hàng và cột khả nghịch, nên các ma trận tương đương có cùng các nhân tử bất biến, và rằng dạng đường chéo cho chiều ngược lại. Chứng minh của @thm:snf-uniqueness thay vào đó gắn các bất biến với môđun $R^n / \operatorname{im} A$, cách này cũng bao quát các biểu diễn có cỡ khác nhau.
+Frobenius gọi các thương $d_k = \Delta_k / \Delta_{k-1}$ là các ước sơ cấp (Elementartheiler) của ma trận. Trong chương này chúng là các nhân tử bất biến, còn các ước sơ cấp là các phần lũy thừa nguyên tố của chúng, như trong công trình của Weierstrass về ma trận đa thức. Frobenius chỉ ra rằng các $\Delta_k$ không đổi qua các phép đổi hàng và cột khả nghịch, nên các ma trận tương đương có cùng các nhân tử bất biến, và rằng dạng đường chéo cho chiều ngược lại. Chứng minh của @thm:snf-uniqueness thay vào đó gắn các bất biến với môđun $R^n / \operatorname{im} A$, cách này cũng bao quát các trình bày có cỡ khác nhau.
 :::
 
 ::: solution exr:snf-kaplansky1949

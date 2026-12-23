@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.77pt" height="65.52pt" viewBox="0 0 377.77 65.52">
 <!-- figure s2-money-count from figs/S2/s2-money-count.py, function count; fig:money-count -->
-<metadata id="m3-figure">{"name": "s2-money-count", "source": "figs/S2/s2-money-count.py", "function": "count", "labels": ["fig:money-count"], "sha256": "70f68d295ccb6352c9d40a23b22541fc948b559e4ae15ba572b2d8c711670a17"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-count", "source": "figs/S2/s2-money-count.py", "function": "count", "labels": ["fig:money-count"], "sha256": "e5bdee3e92831fd83275e30062ca8e01d00bf6cb0fd106f25af3294a144a2195", "alt": "A row of money from the biggest piece to the smallest: a 50 note, a 20 note, and the coins 10, 10, 5, 2 and 1. Under them, the running totals read 50, 70, 80, 90, 95, 97 and 98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

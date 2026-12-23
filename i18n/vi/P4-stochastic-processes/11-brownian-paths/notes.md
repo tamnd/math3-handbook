@@ -8,11 +8,11 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Alexander Khinchin tìm ra luật logarit lặp cho phép tung đồng xu năm 1924 [@khinchin1924]. Mörters và Peres ghi công môđun liên tục chính xác cho cuốn sách năm 1937 của Paul Lévy [@levy1937; @morters2010], và cuốn sách năm 1948 của ông bàn về chuyển động Brown [@levy1948]. Raymond Paley, Norbert Wiener và Antoni Zygmund chứng minh năm 1933 rằng hầu như không quỹ đạo nào có đạo hàm [@paley1933b]. Aryeh Dvoretzky, Paul Erdős và Shizuo Kakutani công bố định lý về các điểm tăng năm 1961 [@dvoretzky1961]. Luật 0-1 của Mục 11.2 mang tên Robert Blumenthal [@blumenthal1957].
+Alexander Khinchin tìm ra luật lôgarit lặp cho phép tung đồng xu năm 1924 [@khinchin1924]. Mörters và Peres ghi công môđun liên tục chính xác cho cuốn sách năm 1937 của Paul Lévy [@levy1937; @morters2010], và cuốn sách năm 1948 của ông bàn về chuyển động Brown [@levy1948]. Raymond Paley, Norbert Wiener và Antoni Zygmund chứng minh năm 1933 rằng hầu như không quỹ đạo nào có đạo hàm [@paley1933b]. Aryeh Dvoretzky, Paul Erdős và Shizuo Kakutani công bố định lý về các điểm tăng năm 1961 [@dvoretzky1961]. Luật 0-1 của Mục 11.2 mang tên Robert Blumenthal [@blumenthal1957].
 
 ## Đi tiếp từ đây
 
-Chương 12 mở rộng tính Markov cho các thời điểm dừng. Chương đó tìm phân phối của giá trị lớn nhất và chứng minh rằng hầu chắc chắn không có không điểm nào cô lập. Chương 13 chuyển luật logarit lặp sang tổng các biến i.i.d. P6 xây dựng tích phân theo $B$.
+Chương 12 mở rộng tính Markov cho các thời điểm dừng. Chương đó tìm phân phối của giá trị lớn nhất và chứng minh rằng hầu chắc chắn không có không điểm nào cô lập. Chương 13 chuyển luật lôgarit lặp sang tổng các biến i.i.d. P6 xây dựng tích phân theo $B$.
 
 ## Sách khác
 

@@ -33,7 +33,7 @@ Ta viết $w \nVdash A$ nếu $w$ không cưỡng bức $A$, và $w \Vdash \Gamm
 ::: lean def:cuho-forcing
 :::
 
-Chỉ mệnh đề 4 nhìn sang các thế giới khác. Nó đọc mệnh đề BHK cho phép kéo theo theo ngôn ngữ của hiểu biết: $A \to B$ được xác lập tại $w$ khi tại mỗi giai đoạn sau mà $A$ được xác lập thì $B$ cũng vậy. Với một phủ định, $w \Vdash \neg A$ nếu không thế giới nào ở trên $w$ cưỡng bức $A$: $\neg A$ được xác lập khi $A$ không bao giờ có thể được xác lập. Một mô hình có một thế giới là một phép gán giá trị của F2, và trong nó quan hệ cưỡng bức là chân lý.
+Chỉ mục 4 nhìn sang các thế giới khác. Nó đọc mục BHK cho phép kéo theo theo ngôn ngữ của hiểu biết: $A \to B$ được xác lập tại $w$ khi tại mỗi giai đoạn sau mà $A$ được xác lập thì $B$ cũng vậy. Với một phủ định, $w \Vdash \neg A$ nếu không thế giới nào ở trên $w$ cưỡng bức $A$: $\neg A$ được xác lập khi $A$ không bao giờ có thể được xác lập. Một mô hình có một thế giới là một phép gán giá trị của F2, và trong nó quan hệ cưỡng bức là chân lý.
 
 ::: lemma lem:cuho-persistence (Tính bền vững)
 Nếu $w \Vdash A$ và $w \leq v$, thì $v \Vdash A$.
@@ -61,7 +61,7 @@ Nếu $\Gamma \vdash_{\mathrm{i}} A$, thì trong mọi mô hình Kripke mọi th
 :::
 
 ::: proof
-Bằng quy nạp theo một phép suy dẫn trực giác của $A$ có các giả thiết mở nằm trong $\Gamma$, cho mọi $\Gamma$ và $w$ cùng một lúc. Một giả thiết nằm trong $\Gamma$, nên $w$ cưỡng bức nó. Các quy tắc cho $\wedge$ và ${\vee}\mathrm{I}$ suy ra từ các mệnh đề 2 và 3. Với ${\to}\mathrm{E}$, $w \Vdash B \to A$ và $w \Vdash B$ cho $w \Vdash A$, với $v = w$ trong mệnh đề 4. Với ${\to}\mathrm{I}$, với kết luận $A = B \to C$, phép suy dẫn của $C$ có các giả thiết mở nằm trong $\Gamma \cup \{B\}$; lấy $v \geq w$ với $v \Vdash B$. Theo tính bền vững $v \Vdash \Gamma$, nên giả thiết quy nạp tại $v$ cho $v \Vdash C$, và vì thế $w \Vdash B \to C$. Với ${\vee}\mathrm{E}$, $w \Vdash B \vee C$ cho $w \Vdash B$ hoặc $w \Vdash C$, và giả thiết quy nạp cho phép suy dẫn của nhánh tương ứng, với $\Gamma \cup \{B\}$ hoặc $\Gamma \cup \{C\}$, cho $w \Vdash A$. Với ${\bot}\mathrm{E}$, tiền đề sẽ cho $w \Vdash \bot$, điều không bao giờ đúng, nên trường hợp này không xảy ra.
+Bằng quy nạp theo một phép suy dẫn trực giác của $A$ có các giả thiết mở nằm trong $\Gamma$, cho mọi $\Gamma$ và $w$ cùng một lúc. Một giả thiết nằm trong $\Gamma$, nên $w$ cưỡng bức nó. Các quy tắc cho $\wedge$ và ${\vee}\mathrm{I}$ suy ra từ các mục 2 và 3. Với ${\to}\mathrm{E}$, $w \Vdash B \to A$ và $w \Vdash B$ cho $w \Vdash A$, với $v = w$ trong mục 4. Với ${\to}\mathrm{I}$, với kết luận $A = B \to C$, phép suy dẫn của $C$ có các giả thiết mở nằm trong $\Gamma \cup \{B\}$; lấy $v \geq w$ với $v \Vdash B$. Theo tính bền vững $v \Vdash \Gamma$, nên giả thiết quy nạp tại $v$ cho $v \Vdash C$, và vì thế $w \Vdash B \to C$. Với ${\vee}\mathrm{E}$, $w \Vdash B \vee C$ cho $w \Vdash B$ hoặc $w \Vdash C$, và giả thiết quy nạp cho phép suy dẫn của nhánh tương ứng, với $\Gamma \cup \{B\}$ hoặc $\Gamma \cup \{C\}$, cho $w \Vdash A$. Với ${\bot}\mathrm{E}$, tiền đề sẽ cho $w \Vdash \bot$, điều không bao giờ đúng, nên trường hợp này không xảy ra.
 :::
 
 ::: lean prop:cuho-kripke-sound

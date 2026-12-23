@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="73.86pt" viewBox="0 0 302.16 73.86">
 <!-- figure s3-shr-opening from figs/S3/s3-shr-opening.py, function opening; fig:shr-opening -->
-<metadata id="m3-figure">{"name": "s3-shr-opening", "source": "figs/S3/s3-shr-opening.py", "function": "opening", "labels": ["fig:shr-opening"], "sha256": "faf5b19e9183a65f83fadf4e3ad0c7af937d2859b244545555a15733142b9c04"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-opening", "source": "figs/S3/s3-shr-opening.py", "function": "opening", "labels": ["fig:shr-opening"], "sha256": "8527cb12d16e4fb5a16c5814e854f9fe6d570127c03364f2a0ce1e3ffd181d9e", "alt": "On the left, a box of 12 strawberries in 3 rows of 4. On the right, 3 empty plates in a row."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0 0.03 L 103 0.03 L 103 73.69 L 0 73.69 Z M 0 0.03 "/>

@@ -10,7 +10,12 @@ from s2kit import check, columns, hop, line_with_ticks
 SCALE = 0.0036
 
 
-@figure("s2-est-opening", size=(FULL, 1.9), panels=2, ratios=(0.6, 1.4))
+ALT = ("(a) Ben's work: 286 plus 315 in columns, with no carries and 5911 under the line. (b) Lan's estimate: a "
+       "number line from 0 to 1000 with a tick at each hundred, and two hops of +300, from 0 to 300 and from 300 to "
+       "a dot at 600.")
+
+
+@figure("s2-est-opening", size=(FULL, 1.9), panels=2, ratios=(0.6, 1.4), alt=ALT)
 def opening(a, b):
     kid(a)
     kid(b)

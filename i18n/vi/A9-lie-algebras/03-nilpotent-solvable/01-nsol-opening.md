@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong suốt chương này $k$ là một trường, mọi đại số Lie là một đại số Lie hữu hạn chiều trên $k$, và $V$ là một không gian vectơ hữu hạn chiều trên $k$. Ta viết $E_{ij}$ cho ma trận có phần tử $1$ ở hàng $i$ và cột $j$ và $0$ ở mọi chỗ khác. Như ở Chương 1, $\mathfrak{b}_n$ là đại số Lie các ma trận $n \times n$ tam giác trên và $\mathfrak{n}_n$ là đại số Lie các ma trận tam giác trên chặt, nên $\dim \mathfrak{b}_n = n(n + 1)/2$ và $\dim \mathfrak{n}_n = n(n - 1)/2$.
+Trong suốt chương này $k$ là một trường, mọi đại số Lie là một đại số Lie hữu hạn chiều trên $k$, và $V$ là một không gian vectơ hữu hạn chiều trên $k$. Ta viết $E_{ij}$ cho ma trận có phần tử $1$ ở hàng $i$ và cột $j$ và $0$ ở mọi chỗ khác. Như ở Chương 1, $\mathfrak{b}_n$ là đại số Lie các ma trận $n \times n$ tam giác trên và $\mathfrak{n}_n$ là đại số Lie các ma trận tam giác trên ngặt, nên $\dim \mathfrak{b}_n = n(n + 1)/2$ và $\dim \mathfrak{n}_n = n(n - 1)/2$.
 
 Ta bắt đầu với hai ma trận của $\mathfrak{b}_3$ trên $\mathbb{Q}$:
 
@@ -22,7 +22,7 @@ $$
 [E_{ij}, E_{kl}] = \delta_{jk} E_{il} - \delta_{li} E_{kj},
 $$
 
-trong đó $\delta_{jk}$ là $1$ khi $j = k$ và là $0$ trong trường hợp còn lại. Gọi $j - i$ là mức của $E_{ij}$, để đường chéo có mức $0$ và các đơn vị ma trận tam giác trên chặt có mức ít nhất $1$. Tích của hai đơn vị ma trận có mức $a$ và $b$ là $0$ hoặc là một đơn vị ma trận có mức $a + b$. Với $a \ge 0$ gọi $N_a$ là không gian sinh bởi các đơn vị ma trận có mức ít nhất $a$. Khi đó $N_a N_b \subseteq N_{a + b}$, và do đó $[N_a, N_b] \subseteq N_{a + b}$. Ở đây $N_0 = \mathfrak{b}_n$ và $N_1 = \mathfrak{n}_n$.
+trong đó $\delta_{jk}$ là $1$ khi $j = k$ và là $0$ trong trường hợp còn lại. Gọi $j - i$ là mức của $E_{ij}$, để đường chéo có mức $0$ và các đơn vị ma trận tam giác trên ngặt có mức ít nhất $1$. Tích của hai đơn vị ma trận có mức $a$ và $b$ là $0$ hoặc là một đơn vị ma trận có mức $a + b$. Với $a \ge 0$ gọi $N_a$ là không gian sinh bởi các đơn vị ma trận có mức ít nhất $a$. Khi đó $N_a N_b \subseteq N_{a + b}$, và do đó $[N_a, N_b] \subseteq N_{a + b}$. Ở đây $N_0 = \mathfrak{b}_n$ và $N_1 = \mathfrak{n}_n$.
 
 ::: example ex:nsol-b3-derived (Các đại số dẫn xuất của $\mathfrak{b}_3$)
 Lấy $L = \mathfrak{b}_3$, có số chiều $6$. Theo quy tắc trên, $[L, L] \subseteq N_1 = \mathfrak{n}_3$. Đẳng thức xảy ra, vì $E_{12} = [E_{11}, E_{12}]$, $E_{23} = [E_{22}, E_{23}]$ và $E_{13} = [E_{12}, E_{23}]$. Vậy $[L, L] = \mathfrak{n}_3$ có số chiều $3$.

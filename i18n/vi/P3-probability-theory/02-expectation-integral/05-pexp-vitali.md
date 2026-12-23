@@ -11,13 +11,13 @@ Tính khả tích đều chính là điều kiện biến hội tụ theo xác s
 ::: example ex:pexp-coin-mean (Tỉ lệ mặt ngửa, xét theo trung bình)
 Cho $\bar X_n$ là tỉ lệ mặt ngửa trong $n$ lần tung một đồng xu cân đối. Luật yếu số lớn của P1 nói rằng $\bar X_n \to \frac12$ theo xác suất. Các biến bị chặn bởi $1$, nên họ này khả tích đều. Khoảng cách theo trung bình $\mathbb{E}|\bar X_n - \frac12|$, tính bằng cách lấy tổng theo phân phối nhị thức, là
 
-| $n$ | $\mathbb{E}\lvert \bar X_n - \frac12\rvert$ | chặn $\frac{1}{2\sqrt{n}}$ | $\sqrt{n} \, \mathbb{E}\lvert \bar X_n - \frac12\rvert$ |
+| $n$ | $\mathbb{E}\lvert \bar X_n - \frac12\rvert$ | cận $\frac{1}{2\sqrt{n}}$ | $\sqrt{n} \, \mathbb{E}\lvert \bar X_n - \frac12\rvert$ |
 | --- | --- | --- | --- |
 | $10$ | $0.1230$ | $0.1581$ | $0.3891$ |
 | $100$ | $0.0398$ | $0.0500$ | $0.3979$ |
 | $1000$ | $0.0126$ | $0.0158$ | $0.3988$ |
 
-Chặn trên đến từ bất đẳng thức Lyapunov, $\mathbb{E}|\bar X_n - \frac12| \le \sqrt{\operatorname{Var}(\bar X_n)} = \frac{1}{2\sqrt{n}}$. Cột cuối tiến tới $\frac12 \sqrt{2/\pi} \approx 0.3989$, kỳ vọng của $\frac12 |Z|$ với $Z$ chuẩn tắc. Ở đây ta thấy định lý giới hạn trung tâm của Chương 7 đang vận hành.
+Cận trên đến từ bất đẳng thức Lyapunov, $\mathbb{E}|\bar X_n - \frac12| \le \sqrt{\operatorname{Var}(\bar X_n)} = \frac{1}{2\sqrt{n}}$. Cột cuối tiến tới $\frac12 \sqrt{2/\pi} \approx 0.3989$, kỳ vọng của $\frac12 |Z|$ với $Z$ chuẩn tắc. Ở đây ta thấy định lý giới hạn trung tâm của Chương 7 đang vận hành.
 :::
 
 ## Định lý Vitali
@@ -62,7 +62,7 @@ $$ \sup_{A} |P_n(A) - P(A)| = \frac12 \int |f_n - f| \, d\mu \to 0 . $$ {#eq:pex
 ::: proof
 1. Vì $|x| = 2x^+ - x$ nên $|X - X_n| = 2(X - X_n)^+ - (X - X_n)$. Biến $(X - X_n)^+$ tiến tới $0$ hầu chắc chắn và nằm giữa $0$ và $X$, một biến khả tích. Theo định lý hội tụ bị trội, $\mathbb{E}[(X - X_n)^+] \to 0$. Ngoài ra $\mathbb{E}[X - X_n] \to 0$ theo giả thiết. Vậy $\mathbb{E}|X - X_n| \to 0$.
 
-2. Khẳng định thứ nhất là phần 1 trên không gian đo $(S, \mu)$, với $\int f_n \, d\mu = \int f \, d\mu = 1$; chứng minh trên không dùng $\mu(S) = 1$, mà chỉ dùng việc $f$ khả tích. Với một biến cố $A$, $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$. Đại lượng này lớn nhất khi $A = \{f_n > f\}$, và khi đó nó bằng $\int (f_n - f)^+ \, d\mu$. Vì $\int (f_n - f) \, d\mu = 0$, phần dương và phần âm có tích phân bằng nhau, mỗi tích phân bằng $\frac12 \int |f_n - f| \, d\mu$. Chặn tương tự cũng đúng cho $P(A) - P_n(A)$.
+2. Khẳng định thứ nhất là phần 1 trên không gian đo $(S, \mu)$, với $\int f_n \, d\mu = \int f \, d\mu = 1$; chứng minh trên không dùng $\mu(S) = 1$, mà chỉ dùng việc $f$ khả tích. Với một biến cố $A$, $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$. Đại lượng này lớn nhất khi $A = \{f_n > f\}$, và khi đó nó bằng $\int (f_n - f)^+ \, d\mu$. Vì $\int (f_n - f) \, d\mu = 0$, phần dương và phần âm có tích phân bằng nhau, mỗi tích phân bằng $\frac12 \int |f_n - f| \, d\mu$. Cận tương tự cũng đúng cho $P(A) - P_n(A)$.
 :::
 
 Vế trái của @eq:pexp-total-variation là [[total-variation-distance]] giữa $P_n$ và $P$, như trong P1, Chương 12. Nó kiểm soát xác suất của mọi biến cố cùng một lúc, nên nó mạnh hơn nhiều so với hội tụ theo phân phối, và hội tụ theo phân phối là tất cả những gì định lý giới hạn trung tâm cho ta.

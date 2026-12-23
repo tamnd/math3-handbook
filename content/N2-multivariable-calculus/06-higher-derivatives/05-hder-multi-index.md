@@ -49,7 +49,7 @@ $$ f(\mathbf{a} + \mathbf{h}) = \sum_{|\alpha| \le k} \frac{\partial^\alpha f(\m
 1. The function $\varphi(t) = f(\mathbf{a} + t\mathbf{h})$ is $k + 1$ times differentiable on an open interval that contains $[0, 1]$. By @thm:taylor-lagrange there is a $\tau \in (0, 1)$ with
 $$ \varphi(1) = \sum_{m=0}^{k} \frac{\varphi^{(m)}(0)}{m!} + \frac{\varphi^{(k+1)}(\tau)}{(k+1)!} . $$
 Replace each term by @eq:hder-phi-m, and let $\mathbf{c} = \mathbf{a} + \tau\mathbf{h}$.
-2. Take a ball $B(\mathbf{a}, r) \subseteq U$ and $\lVert \mathbf{h} \rVert < r$. Part 1 with $k - 1$ in place of $k$ (for $k = 1$ this is the mean value theorem @prop:chain-mvt-scalar) gives a point $\mathbf{c}$ on the segment with
+2. Take a ball $B(\mathbf{a}, r) \subseteq U$ and $\lVert \mathbf{h} \rVert < r$. Part 1 with $k - 1$ in place of $k$ (for $k = 1$ this is the mean value theorem, @prop:chain-mvt-scalar) gives a point $\mathbf{c}$ on the segment with
 $$ f(\mathbf{a} + \mathbf{h}) = \sum_{|\alpha| \le k} \frac{\partial^\alpha f(\mathbf{a})}{\alpha!} \, \mathbf{h}^\alpha + \sum_{|\alpha| = k} \frac{\partial^\alpha f(\mathbf{c}) - \partial^\alpha f(\mathbf{a})}{\alpha!} \, \mathbf{h}^\alpha . $$
 Each coordinate satisfies $|h_i| \le \lVert \mathbf{h} \rVert$, so $|\mathbf{h}^\alpha| \le \lVert \mathbf{h} \rVert^k$ for $|\alpha| = k$. Since $\alpha! \ge 1$, the last sum is at most $\lVert \mathbf{h} \rVert^k$ times $\sum_{|\alpha| = k} |\partial^\alpha f(\mathbf{c}) - \partial^\alpha f(\mathbf{a})|$, and this sum of finitely many terms tends to 0 as $\mathbf{h} \to \mathbf{0}$, by the continuity of the derivatives of order $k$ at $\mathbf{a}$.
 :::

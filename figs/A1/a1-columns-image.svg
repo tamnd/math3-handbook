@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.25pt" height="176.81pt" viewBox="0 0 323.25 176.81">
 <!-- figure a1-columns-image from figs/A1/a1-columns-image.py, function columns_image; fig:columns-image -->
-<metadata id="m3-figure">{"name": "a1-columns-image", "source": "figs/A1/a1-columns-image.py", "function": "columns_image", "labels": ["fig:columns-image"], "sha256": "c05c68151d28f79ab671e17453d623a67846b37efbf7d556f0c0ac676ef9d6d0"}</metadata>
+<metadata id="m3-figure">{"name": "a1-columns-image", "source": "figs/A1/a1-columns-image.py", "function": "columns_image", "labels": ["fig:columns-image"], "sha256": "430841019d94a2ad7c6e21d15409c115f705ad03bfcad295f2a04371223a3253", "alt": "(a) Square grid: arrows e1, e2 and x from the origin 0, x reaching (1, 2), a dashed line from the tip of e1 up to it. (b) Slanted grid: arrows a1, a2 and a long arrow to Ax = (5, 5), a dashed line from the tip of a1 parallel to a2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

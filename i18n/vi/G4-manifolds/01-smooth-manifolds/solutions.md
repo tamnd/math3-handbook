@@ -17,13 +17,13 @@ reviewed_by: ""
 ::: answer chk:smf-charts
 1. Ở đây $1 - z = 0.2$ và $1 + z = 1.8$. Vậy $\varphi_N(0, 0.6, 0.8) = (0, 3)$ và $\varphi_S(0, 0.6, 0.8) = (0, 1/3)$. Điểm thứ nhất có bình phương độ dài là $9$, và $(0, 3)/9 = (0, 1/3)$.
 2. Theo @eq:smf-stereo-inverse với $\lVert \mathbf{u} \rVert^2 = 1$, $\varphi_N^{-1}(1, 0) = (2, 0, 0)/2 = (1, 0, 0)$, một điểm của xích đạo. Với $\mathbf{u} = \mathbf{0}$, $\varphi_N^{-1}(0, 0) = (0, 0, -1)$, cực nam.
-3. Không. Giả sử một lân cận của gốc tọa độ đồng phôi với một tập mở của $\mathbb{R}$. Tạo ảnh của khoảng quanh ảnh của gốc là một lân cận $U$ đồng phôi với một khoảng mở. Vậy $U$ bỏ đi gốc có đúng hai thành phần liên thông. Nhưng $U$ chứa một đoạn ngắn của mỗi nửa trục trong bốn nửa trục, nên $U$ bỏ đi gốc tách thành ít nhất bốn mảnh mở rời nhau.
+3. Không. Giả sử một lân cận của gốc tọa độ đồng phôi với một tập mở của $\mathbb{R}$. Nghịch ảnh của khoảng quanh ảnh của gốc là một lân cận $U$ đồng phôi với một khoảng mở. Vậy $U$ bỏ đi gốc có đúng hai thành phần liên thông. Nhưng $U$ chứa một đoạn ngắn của mỗi nửa trục trong bốn nửa trục, nên $U$ bỏ đi gốc tách thành ít nhất bốn mảnh mở rời nhau.
 :::
 
 ::: answer chk:smf-atlases
 1. Theo @eq:smf-inversion, $\varphi_S \circ \varphi_N^{-1}(3, 4) = (3, 4)/25 = (0.12, 0.16)$. Định thức Jacobi là $-1/\lVert \mathbf{u} \rVert^4 = -1/625$.
 2. Có. Ánh xạ $\psi$ trơn, và $\psi'(t) = 3t^2 + 1 > 0$. Vậy $\psi$ là một song ánh từ $\mathbb{R}$ lên $\mathbb{R}$, và nghịch đảo của nó trơn theo định lý hàm ngược một biến. Cả hai ánh xạ chuyển $\psi \circ \mathrm{id}^{-1} = \psi$ và $\mathrm{id} \circ \psi^{-1} = \psi^{-1}$ đều trơn.
-3. Có. Các ánh xạ chuyển với bản đồ đồng nhất là $\log$ trên $(0, \infty)$ và $\exp$ trên $\mathbb{R}$, và cả hai đều trơn. Một bản đồ tương thích với mỗi bản đồ của $\mathcal{A}$ thì nằm trong tập bản đồ cực đại.
+3. Có. Các ánh xạ chuyển với bản đồ đồng nhất là $\log$ trên $(0, \infty)$ và $\exp$ trên $\mathbb{R}$, và cả hai đều trơn. Một bản đồ tương thích với mỗi bản đồ của $\mathcal{A}$ thì nằm trong tập bản đồ tối đại.
 :::
 
 ::: answer chk:smf-examples
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:smf-rotations
-1. Ma trận đưa $\mathbf{e}_1 \mapsto \mathbf{e}_2 \mapsto \mathbf{e}_3 \mapsto \mathbf{e}_1$, nên nó giữ nguyên $(1, 1, 1)$. Vết của nó là $0 = 1 + 2\cos\theta$, nên $\theta = 2\pi/3$. Phần phản xứng $(A - A^{\mathsf T})/2$ là $\sin\theta \, K$ với $K$ là ma trận mũ của $\mathbf{n} = (1, 1, 1)/\sqrt{3}$. Vậy $A$ là phép quay một góc $2\pi/3$ quanh $(1, 1, 1)/\sqrt{3}$.
+1. Ma trận đưa $\mathbf{e}_1 \mapsto \mathbf{e}_2 \mapsto \mathbf{e}_3 \mapsto \mathbf{e}_1$, nên nó giữ nguyên $(1, 1, 1)$. Vết của nó là $0 = 1 + 2\cos\theta$, nên $\theta = 2\pi/3$. Phần phản đối xứng $(A - A^{\mathsf T})/2$ là $\sin\theta \, K$ với $K$ là ma trận mũ của $\mathbf{n} = (1, 1, 1)/\sqrt{3}$. Vậy $A$ là phép quay một góc $2\pi/3$ quanh $(1, 1, 1)/\sqrt{3}$.
 2. Nó là phép quay một góc $\pi$ quanh $\mathbf{e}_3$. Trong quả cầu, nó là cặp điểm đối nhau $\pm \pi \mathbf{e}_3$ của mặt cầu biên, mà thương dán lại với nhau. @alg:smf-axis-angle trả về $\pi \mathbf{e}_3$.
 3. Theo @eq:smf-cayley với $\theta = \pi/2$ và $\mathbf{n} = \mathbf{e}_1$, vectơ Cayley là $-\tan(\pi/4) \, \mathbf{e}_1 = (-1, 0, 0)$.
 :::
@@ -78,7 +78,7 @@ Số chiều của $\mathrm{Gr}(k, \mathbb{R}^n)$ là $k(n - k)$, và có một 
 ::: solution exr:smf-odd-powers
 Nghịch đảo của $\psi_k$ là căn bậc $k$ thực, $t \mapsto t^{1/k}$, với dấu của $t$. Vậy $\psi_m \circ \psi_k^{-1}(t) = t^{m/k}$, hiểu với dấu của $t$. Nếu $m/k$ không phải là số nguyên, ánh xạ này không trơn tại $0$: một đạo hàm nào đó có cấp không quá $\lceil m/k \rceil$ không bị chặn gần $0$. Nếu $m/k$ là một số nguyên lớn hơn $1$, ánh xạ trơn, nhưng nghịch đảo $t^{k/m}$ của nó thì không. Vậy $\psi_k$ và $\psi_m$ tương thích khi và chỉ khi $k = m$.
 
-Vậy các bản đồ cho vô hạn cấu trúc trơn, một tập bản đồ cực đại cho mỗi $k$ lẻ, và chúng đều khác nhau. Chương 2 chứng minh rằng mỗi cấu trúc trong số đó vi phôi với cấu trúc chuẩn của $\mathbb{R}$, qua ánh xạ $\psi_k$.
+Vậy các bản đồ cho vô hạn cấu trúc trơn, một tập bản đồ tối đại cho mỗi $k$ lẻ, và chúng đều khác nhau. Chương 2 chứng minh rằng mỗi cấu trúc trong số đó vi phôi với cấu trúc chuẩn của $\mathbb{R}$, qua ánh xạ $\psi_k$.
 :::
 
 ::: solution exr:smf-stereo-sn
@@ -145,7 +145,7 @@ Theo @prop:smf-so3-ball, $F$ liên tục và đơn ánh trên $B$. Một phép q
 $$ h(\mathbf{v}) = c \circ F(\mathbf{v}) = -\tan(\lVert \mathbf{v} \rVert/2) \, \frac{\mathbf{v}}{\lVert \mathbf{v} \rVert} , \qquad h(\mathbf{0}) = \mathbf{0} . $$
 Hàm $r \mapsto \tan(r/2)$ tăng từ $0$ tới $\infty$ trên $[0, \pi)$. Vậy $h$ là một song ánh từ $B$ lên $\mathbb{R}^3$, với nghịch đảo $\mathbf{w} \mapsto -2\arctan(\lVert \mathbf{w} \rVert) \, \mathbf{w}/\lVert \mathbf{w} \rVert$. Ngoài $\mathbf{0}$, cả hai ánh xạ đều trơn. Tại $\mathbf{0}$, viết $h(\mathbf{v}) = -g(\lVert \mathbf{v} \rVert^2) \, \mathbf{v}$, trong đó $g(r^2) = \tan(r/2)/r$. Chuỗi lũy thừa của $\tan(r/2)/r$ chỉ có các lũy thừa chẵn của $r$, nên $g$ trơn gần $0$, và $h$ trơn. Nghịch đảo trơn tại $\mathbf{0}$ theo cùng cách, vì $\arctan(r)/r$ cũng chỉ có các lũy thừa chẵn.
 
-Vậy $h$ là một vi phôi từ $B$ lên $\mathbb{R}^3$. Vì $c$ là một phép đồng phôi từ $V$ lên $\mathbb{R}^3$ theo @prop:smf-cayley, $F = c^{-1} \circ h$ là một phép đồng phôi từ $B$ lên $V$. Các ánh xạ chuyển của $(V, F^{-1})$ với bản đồ Cayley $(V, c)$ là $h$ và $h^{-1}$, vốn trơn. Với một bản đồ Cayley thứ hai $c_B$, ánh xạ chuyển là $(c_B \circ c^{-1}) \circ h$, trơn theo @thm:smf-so3, và nghịch đảo của nó cũng vậy. Vậy $(V, F^{-1})$ tương thích với tập bản đồ của @thm:smf-so3, và nó nằm trong tập bản đồ cực đại.
+Vậy $h$ là một vi phôi từ $B$ lên $\mathbb{R}^3$. Vì $c$ là một phép đồng phôi từ $V$ lên $\mathbb{R}^3$ theo @prop:smf-cayley, $F = c^{-1} \circ h$ là một phép đồng phôi từ $B$ lên $V$. Các ánh xạ chuyển của $(V, F^{-1})$ với bản đồ Cayley $(V, c)$ là $h$ và $h^{-1}$, vốn trơn. Với một bản đồ Cayley thứ hai $c_B$, ánh xạ chuyển là $(c_B \circ c^{-1}) \circ h$, trơn theo @thm:smf-so3, và nghịch đảo của nó cũng vậy. Vậy $(V, F^{-1})$ tương thích với tập bản đồ của @thm:smf-so3, và nó nằm trong tập bản đồ tối đại.
 :::
 
 ::: solution exr:smf-product-boundary

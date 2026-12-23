@@ -53,7 +53,7 @@ Phần tử $(A^2)_{11} = 3$ đếm các đường đi $1, l, 1$ ứng với ba 
 
 Hai đỉnh $i$ và $j$ được nối bởi một đường đi khi và chỉ khi phần tử $(i, j)$ của $A + A^2 + \dots + A^{n-1}$ dương. Một đường đi ngắn nhất không bao giờ qua một đỉnh hai lần, nên nó có độ dài không quá $n - 1$. [Khoảng cách]{.idx} từ $i$ tới $j$ là số $k$ nhỏ nhất sao cho $(A^k)_{ij} > 0$.
 
-Các tích đó cũng đếm được trong một [đồ thị có hướng]{.idx}, ở đó mỗi cạnh có một hướng, như một phố một chiều hay một liên kết từ trang web này sang trang web khác. Khi đó $a_{ij} = 1$ khi có một cạnh từ $i$ tới $j$, ma trận không nhất thiết đối xứng, và chứng minh của @thm:walks giữ nguyên. Chương 9 thay các số 1 bằng các xác suất, và khi đó các lũy thừa của ma trận cho ta các xác suất của một bước đi ngẫu nhiên.
+Các tích đó cũng đếm được trong một [đồ thị có hướng]{.idx}, ở đó mỗi cạnh có một hướng, như một phố một chiều hay một liên kết từ trang web này sang trang web khác. Khi đó $a_{ij} = 1$ khi có một cạnh từ $i$ tới $j$, ma trận không nhất thiết đối xứng, và chứng minh của @thm:walks giữ nguyên. Chương 9 thay các số 1 bằng các xác suất, và khi đó các lũy thừa của ma trận cho ta các xác suất của một bước ngẫu nhiên.
 
 ::: pitfall pit:walk-not-path
 Đường đi không phải là đường đi sơ cấp: nó có thể lặp lại đỉnh và cạnh. $(A^k)_{ij}$ đếm mọi đường đi, còn số đường đi sơ cấp, tức là không lặp lại đỉnh nào, nói chung nhỏ hơn. Với đồ thị trong @ex:graph-walks, $(A^3)_{11} = 4$, nhưng không có đường đi sơ cấp độ dài 3 nào bắt đầu và kết thúc tại đỉnh 1.

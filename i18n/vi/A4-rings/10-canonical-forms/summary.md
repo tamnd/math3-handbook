@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Một toán tử $T$ trên một không gian $V$ có số chiều hữu hạn biến $V$ thành một môđun xoắn hữu hạn sinh $V_T$ trên $F[x]$ (@def:canf-module-of-operator). Các môđun con của nó là các không gian con $T$-bất biến, các môđun con cyclic của nó là các không gian con cyclic, và linh hóa tử của nó là $(m_T)$ (@prop:canf-submodules-invariant, @prop:canf-annihilator-minpoly).
-- Với mọi trường, $0 \to F[x]^n \to F[x]^n \to V_A \to 0$ với ánh xạ thứ nhất là $xI - A$ là khớp, nên $xI - A$ biểu diễn $V_A$ (@thm:canf-presentation).
+- Với mọi trường, $0 \to F[x]^n \to F[x]^n \to V_A \to 0$ với ánh xạ thứ nhất là $xI - A$ là khớp, nên $xI - A$ trình bày $V_A$ (@thm:canf-presentation).
 - Dạng chuẩn Smith của $xI - A$ là $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$. Định lý cấu trúc cho $V_A \cong \bigoplus F[x]/(d_i)$, và cơ sở $1, x, \dots$ của mỗi hạng tử cho dạng chính tắc hữu tỉ $C(d_1) \oplus \dots \oplus C(d_s)$, là duy nhất (@thm:canf-rational, @alg:canf-rational).
 - $A$ và $B$ đồng dạng khi và chỉ khi $V_A \cong V_B$, khi và chỉ khi $xI - A$ và $xI - B$ có cùng dạng chuẩn Smith. Các nhân tử bất biến là một danh sách đầy đủ các bất biến đồng dạng, và chúng không đổi khi trường lớn lên (@thm:canf-similarity, @prop:canf-field-extension).
 - Khi $\chi_A$ tách, mỗi ước sơ cấp $(x - \lambda)^e$ cho một khối Jordan $J_e(\lambda)$, và dạng Jordan tồn tại và duy nhất (@thm:canf-jordan). Số các khối cho $\lambda$ có cỡ ít nhất $k$ là $\operatorname{rank}(A - \lambda I)^{k-1} - \operatorname{rank}(A - \lambda I)^k$ (@prop:canf-block-count, @alg:canf-jordan).

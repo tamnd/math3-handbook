@@ -27,4 +27,4 @@ reviewed_by: ""
 | $\sigma_{A, B}$ | phép bện của một phạm trù monoidal bện, từ $A \otimes B$ tới $B \otimes A$ | @sec:mcc-braided |
 | $[A, B]$ | hom trong của hai vật A và B của một phạm trù monoidal đóng | @sec:mcc-closed |
 | $B^{A}$ | vật lũy thừa của A và B trong một phạm trù đóng Descartes | @sec:mcc-closed |
-| $\operatorname{ev}$ | cấu xạ thế giá trị của một hom trong hoặc của một vật lũy thừa | @sec:mcc-closed |
+| $\operatorname{ev}$ | cấu xạ lấy giá trị của một hom trong hoặc của một vật lũy thừa | @sec:mcc-closed |

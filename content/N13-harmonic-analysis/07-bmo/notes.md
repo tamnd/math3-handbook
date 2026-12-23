@@ -10,7 +10,7 @@ Sarason introduced the functions of vanishing mean oscillation in 1975 [@sarason
 
 ## Where it goes
 
-Chapter 8 proves the duality of $H^1$ and BMO, with @cor:hbm-lp-norms and Carleson measures as tools. In Chapter 9 the logarithm of an $A_2$ weight is in BMO, and a small multiple of each real function of BMO is the logarithm of an $A_2$ weight.
+Chapter 8 proves the duality of $H^1$ and BMO with the cuts of a function of BMO. In Chapter 9 the logarithm of an $A_2$ weight is in BMO, and a small multiple of each real function of BMO is the logarithm of an $A_2$ weight.
 
 ## Other books
 

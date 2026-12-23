@@ -16,7 +16,7 @@ These are $3 \cdot 3 = 9$ lines. The other two pairings give $9$ lines each (@fi
 The three ways to pair the four variables, and the nine lines for each. A cell stands for the line with the given $\omega$ and $\omega'$, where $\zeta$ is a cube root of $1$ other than $1$. The three marked cells are the real lines.
 :::
 
-::: proposition prop:cubs-fermat (The lines of the Fermat cubic)
+::: proposition prop:cubs-fermat (The lines of the Fermat cubic) {lean="none: the 27 lines of the Fermat cubic need the solution of the equations of a line in the surface over k with char k not 3, a computation that Mathlib does not give as a short proof"}
 Let $\operatorname{char} k \ne 3$. The surface $x^3 + y^3 + z^3 + w^3 = 0$ contains exactly $27$ lines: the lines @eq:cubs-fermat-lines and those of the other two pairings.
 :::
 

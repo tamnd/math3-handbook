@@ -41,9 +41,9 @@ Cho $U$ và $U'$ bị chặn, mở và khác rỗng.
 (a) Hình vuông đơn vị nằm giữa hình tròn nội tiếp bán kính $\frac12$ và hình tròn ngoại tiếp bán kính $\frac{1}{\sqrt2}$ của nó. (b) Bốn trị riêng đầu tiên của ba tập, từ trên xuống dưới là của hình tròn nội tiếp, hình vuông và hình tròn ngoại tiếp. Ở mỗi vị trí $k$, tập lớn nhất có giá trị thấp nhất.
 :::
 
-## Chặn trên từ các hàm thử nghiệm
+## Cận trên từ các hàm thử nghiệm
 
-Mỗi $u \in V(U)$ cho $\lambda_1 \le \frac{D(u, u)}{\lVert u \rVert^2}$. Một phỏng đoán tốt cho một chặn tốt.
+Mỗi $u \in V(U)$ cho $\lambda_1 \le \frac{D(u, u)}{\lVert u \rVert^2}$. Một phỏng đoán tốt cho một cận tốt.
 
 ::: example ex:psv-trial (Cái trống không cần hàm Bessel)
 Trên hình tròn đơn vị, đặt $u = 1 - r^2$. Hàm này thuộc $V(B)$ theo @prop:psv-classical. Khi đó $|\nabla u|^2 = 4r^2$, nên
@@ -52,7 +52,7 @@ Vậy $\lambda_1 \le 6$. Giá trị đúng là $j_{0,1}^2 = 5.7832$, thấp hơn
 :::
 
 ::: check chk:psv-minmax
-1. Miền hình chữ L của @fig:psv-general nằm giữa một hình vuông cạnh $2$ và một hình chữ nhật $(0, 2) \times (0, 1)$. Từ đó suy ra những chặn nào cho $\lambda_1$?
+1. Miền hình chữ L của @fig:psv-general nằm giữa một hình vuông cạnh $2$ và một hình chữ nhật $(0, 2) \times (0, 1)$. Từ đó suy ra những cận nào cho $\lambda_1$?
 2. Vì sao @eq:psv-minmax sai nếu “min” và “max” đổi chỗ cho nhau?
-3. Một hàm thử nghiệm có thể cho một chặn dưới của $\lambda_1$ không?
+3. Một hàm thử nghiệm có thể cho một cận dưới của $\lambda_1$ không?
 :::

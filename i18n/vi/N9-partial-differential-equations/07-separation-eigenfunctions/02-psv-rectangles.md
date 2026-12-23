@@ -21,7 +21,7 @@ Tích phân của tích hai hàm trong số này là tích của $n$ tích phân
 
 *Một biến.* Cho $f \in L^2(0, a)$ trực giao với mọi hàm sin. Thác triển lẻ của nó lên $(-a, a)$ trực giao với mọi hàm côsin vì nó lẻ, và trực giao với mọi hàm sin theo giả thiết. Vậy mọi hệ số Fourier của nó bằng $0$, và $f = 0$ hầu khắp nơi theo @thm:hilb-trig-complete, sau khi đổi thang từ $[-\pi, \pi]$ sang $[-a, a]$. Với các hàm côsin, ta dùng thác triển chẵn.
 
-*Từ $n - 1$ sang $n$ biến.* Viết $x = (x', x_n)$. Cho $f$ trực giao với mọi tích $p(x') q(x_n)$. Với mỗi $p$, đặt $F_p(x_n) = \int f(x', x_n) p(x') \, dx'$. Theo định lý Fubini và bất đẳng thức Cauchy-Schwarz, $F_p$ xác định với hầu hết $x_n$ và nằm trong $L^2(0, a_n)$. Hàm này trực giao với mọi $q$, nên $F_p = 0$ hầu khắp nơi theo trường hợp một biến. Chỉ có đếm được các $p$. Vậy với hầu hết $x_n$, mọi số $F_p(x_n)$ đều bằng $0$ và $f(\cdot, x_n)$ khả tích bình phương. Theo trường hợp $n - 1$ biến, $f(\cdot, x_n) = 0$ hầu khắp nơi. Do đó $f = 0$ hầu khắp nơi trên $Q$.
+*Từ $n - 1$ sang $n$ biến.* Viết $x = (x', x_n)$. Cho $f$ trực giao với mọi tích $p(x') q(x_n)$. Với mỗi $p$, đặt $F_p(x_n) = \int f(x', x_n) p(x') \, dx'$. Theo định lý Fubini và bất đẳng thức Cauchy-Schwarz, $F_p$ xác định với hầu hết $x_n$ và nằm trong $L^2(0, a_n)$. Hàm này trực giao với mọi $q$, nên $F_p = 0$ hầu khắp nơi theo trường hợp một biến. Chỉ có đếm được các $p$. Vậy với hầu hết $x_n$, mọi số $F_p(x_n)$ đều bằng $0$ và $f(\cdot, x_n)$ bình phương khả tích. Theo trường hợp $n - 1$ biến, $f(\cdot, x_n) = 0$ hầu khắp nơi. Do đó $f = 0$ hầu khắp nơi trên $Q$.
 :::
 
 Khi dùng hàm sin cho mọi biến, mỗi tích triệt tiêu trên $\partial Q$. Khi dùng hàm côsin cho mọi biến, đạo hàm theo hướng pháp tuyến bằng $0$ trên mỗi mặt bên.

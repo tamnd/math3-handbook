@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.8pt" height="72.38pt" viewBox="0 0 373.8 72.38">
 <!-- figure s8-nxt-gaps from figs/S8/s8-nxt-lists.py, function gaps; fig:nxt-gaps -->
-<metadata id="m3-figure">{"name": "s8-nxt-gaps", "source": "figs/S8/s8-nxt-lists.py", "function": "gaps", "labels": ["fig:nxt-gaps"], "sha256": "3ffff1aec1d6fea2119fe69eb5f3558af96f86777ffe6a47bb626fd93d03c7ea"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-gaps", "source": "figs/S8/s8-nxt-lists.py", "function": "gaps", "labels": ["fig:nxt-gaps"], "sha256": "c3d3449383d1bcc9dddee5159e5396e074324e879602f8e45cb376eed74dfa93", "alt": "Numbers on cards in two rows, with curved links under each pair of neighbours. (a) Equal gaps: 12, 19, 26, 33, with +7, +7, +7 under the links. (b) Gaps that grow: 1, 3, 6, 10, 15, with +2, +3, +4, +5 under the links."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

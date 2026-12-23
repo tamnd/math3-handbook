@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.86pt" height="165.98pt" viewBox="0 0 320.86 165.98">
 <!-- figure s16-cgr-all-isosceles from figs/S16/s16-cgr-uses.py, function all_isosceles; fig:cgr-all-isosceles -->
-<metadata id="m3-figure">{"name": "s16-cgr-all-isosceles", "source": "figs/S16/s16-cgr-uses.py", "function": "all_isosceles", "labels": ["fig:cgr-all-isosceles"], "sha256": "5c92cc92e4627e21343e8de8538f5d46157bcd4f31ad5a60d2bd501087c1eaca"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-all-isosceles", "source": "figs/S16/s16-cgr-uses.py", "function": "all_isosceles", "labels": ["fig:cgr-all-isosceles"], "sha256": "f6da56bc62c7fd1001557937c1d07e767e53a5a58d7a26cc30465b10aadbd673", "alt": "Mỗi hình: tam giác tô màu ABC, A ở trên; AP được vẽ; PD vuông góc với BC tại D; PB và PC; các đường vuông góc từ P có chân E và F. (a) E trên AB, F trên AC. (b) AB được kéo dài nét đứt qua B đến E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

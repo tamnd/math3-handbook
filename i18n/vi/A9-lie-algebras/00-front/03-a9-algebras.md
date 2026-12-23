@@ -31,7 +31,7 @@ $\mathfrak{b}_2$ là đại số các ma trận $2 \times 2$ tam giác trên, v�
 
 ## Đại số Heisenberg
 
-Đại số Heisenberg $\mathfrak{n}_3$ là đại số các ma trận $3 \times 3$ tam giác trên chặt. Với $x = E_{12}$, $y = E_{23}$ và $z = E_{13}$, móc duy nhất của nó là $[x, y] = z$. Tâm và đại số dẫn xuất của nó đều là đường thẳng của $z$. Nó lũy linh, và dạng Killing của nó bằng 0. Các phép suy dẫn của nó tạo thành một không gian có số chiều 6, và các phép suy dẫn trong tạo thành một không gian con có số chiều 2. Các Chương 1, 3, 4 và 6 dùng nó.
+Đại số Heisenberg $\mathfrak{n}_3$ là đại số các ma trận $3 \times 3$ tam giác trên ngặt. Với $x = E_{12}$, $y = E_{23}$ và $z = E_{13}$, móc duy nhất của nó là $[x, y] = z$. Tâm và đại số dẫn xuất của nó đều là đường thẳng của $z$. Nó lũy linh, và dạng Killing của nó bằng 0. Các phép suy dẫn của nó tạo thành một không gian có số chiều 6, và các phép suy dẫn trong tạo thành một không gian con có số chiều 2. Các Chương 1, 3, 4 và 6 dùng nó.
 
 ## Đại số $\mathfrak{so}_3$ và tích có hướng
 

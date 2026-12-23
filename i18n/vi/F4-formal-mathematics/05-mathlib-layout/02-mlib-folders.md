@@ -18,7 +18,7 @@ Bảng cho mười hai thư mục cấp trên cùng lớn nhất theo số tệp
 | `CategoryTheory` | 1140 | 278 033 | phạm trù, hàm tử, giới hạn, phạm trù abel |
 | `Analysis` | 817 | 256 242 | không gian định chuẩn, đạo hàm, hàm đặc biệt, không gian tích trong |
 | `RingTheory` | 735 | 193 835 | ideal, đa thức trên vành, địa phương hóa, vành Noether |
-| `Topology` | 707 | 201 318 | không gian tôpô, không gian metric, tính compact, tính liên tục |
+| `Topology` | 707 | 201 318 | không gian tôpô, không gian mêtric, tính compact, tính liên tục |
 | `Data` | 663 | 143 584 | các loại số, danh sách, tập hữu hạn, ma trận, đa thức |
 | `Tactic` | 420 | 84 922 | các tactic của Mathlib, như `ring`, `linarith` và `positivity` |
 | `LinearAlgebra` | 391 | 115 088 | bao tuyến tính, cơ sở, số chiều, ma trận như ánh xạ, trị riêng |

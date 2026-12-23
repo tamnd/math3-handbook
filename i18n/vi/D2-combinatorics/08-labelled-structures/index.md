@@ -14,7 +14,7 @@ Một đồ thị trên các đỉnh 1, 2, 3, 4 là một tập các đồ thị
 
 Chương này dựng lại từ điển của Chương 7 cho các đối tượng gán nhãn. Tích của hai đối tượng gán nhãn chia các nhãn cho nhau, và phép toán của nó là tích các hàm sinh mũ mà D1 đã tìm ra. Phép dựng tập hợp trở thành hàm mũ, và phép dựng chu trình trở thành lôgarit, không cần các hiệu chỉnh nào mà Chương 7 cần cho các đối tượng lặp lại. Khi đó công thức mũ nói rằng một đối tượng gồm các phần liên thông có chuỗi $\exp C(x)$.
 
-Với từ điển này, các hoán vị, phân hoạch tập hợp, phép đối hợp, hoán vị không điểm cố định, cây có gốc gán nhãn và ánh xạ của một tập hữu hạn đều có một chuỗi viết trên một dòng. Các số Stirling của cả hai loại đến từ một chuỗi hai biến, và công thức Dobiński cho các số Bell, mà D1 để lại làm bài tập, được suy ra. Chương kết thúc với các hoán vị luân phiên, có chuỗi là $\sec x + \tan x$, như D. André đã tìm ra năm 1879.
+Với từ điển này, các hoán vị, phân hoạch tập hợp, phép đối hợp, hoán vị không điểm bất động, cây có gốc gán nhãn và ánh xạ của một tập hữu hạn đều có một chuỗi viết trên một dòng. Các số Stirling của cả hai loại đến từ một chuỗi hai biến, và công thức Dobiński cho các số Bell, mà D1 để lại làm bài tập, được suy ra. Chương kết thúc với các hoán vị luân phiên, có chuỗi là $\sec x + \tan x$, như D. André đã tìm ra năm 1879.
 
 ## Mục tiêu
 

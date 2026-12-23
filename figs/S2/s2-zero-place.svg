@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="102.79pt" viewBox="0 0 377.74 102.79">
 <!-- figure s2-zero-place from figs/S2/s2-zero-place.py, function zero; fig:zero-place -->
-<metadata id="m3-figure">{"name": "s2-zero-place", "source": "figs/S2/s2-zero-place.py", "function": "zero", "labels": ["fig:zero-place"], "sha256": "ff66364f161407904f9ac0259472e86fe657af151b19d608593a2bab02440572"}</metadata>
+<metadata id="m3-figure">{"name": "s2-zero-place", "source": "figs/S2/s2-zero-place.py", "function": "zero", "labels": ["fig:zero-place"], "sha256": "6d140e6ca9392ce20d5e03278fd962ecddcc6375c69165a6253ba3d154bb7293", "alt": "Three place value charts with the columns hundreds, tens and ones. (a) 305: 3 flats, an empty tens column and 5 small cubes, with 3, 0 and 5 under the columns. (b) 350: 3 flats, 5 rods and an empty ones column, with 3, 5 and 0 under it. (c) 35: an empty hundreds column, 3 rods and 5 small cubes, with only 3 and 5 under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

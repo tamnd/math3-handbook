@@ -21,8 +21,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dbc-weights
-1. Hoán vị đồng nhất có 4 điểm cố định. Một hoán vị có đúng 3 điểm cố định sẽ phải giữ cố định cả số thứ tư, nên $p_4(3) = 0$. 6 phép chuyển vị có 2 điểm cố định. 8 chu trình độ dài 3 có 1 điểm. 9 hoán vị còn lại, gồm 3 tích của hai phép chuyển vị và 6 chu trình độ dài 4, không có điểm nào. Vậy các giá trị là $9, 8, 6, 0, 1$, với tổng 24, và $\sum_k k \, p_4(k) = 8 + 12 + 0 + 4 = 24 = 4!$.
-2. $p_4(2) = \binom{4}{2} D_2 = 6 \cdot 1 = 6$, vì hoán vị không điểm cố định duy nhất của hai số là đổi chỗ chúng.
+1. Hoán vị đồng nhất có 4 điểm bất động. Một hoán vị có đúng 3 điểm bất động sẽ phải giữ cố định cả số thứ tư, nên $p_4(3) = 0$. 6 phép chuyển vị có 2 điểm bất động. 8 chu trình độ dài 3 có 1 điểm. 9 hoán vị còn lại, gồm 3 tích của hai phép chuyển vị và 6 chu trình độ dài 4, không có điểm nào. Vậy các giá trị là $9, 8, 6, 0, 1$, với tổng 24, và $\sum_k k \, p_4(k) = 8 + 12 + 0 + 4 = 24 = 4!$.
+2. $p_4(2) = \binom{4}{2} D_2 = 6 \cdot 1 = 6$, vì hoán vị không điểm bất động duy nhất của hai số là đổi chỗ chúng.
 3. Một thứ tự vòng của $\{1, 2, 3\}$ theo $2! = 2$ cách, và một hoán vị bất kỳ của $\{4, 5, 6\}$ theo $3! = 6$ cách, nên có $12$ hoán vị.
 :::
 
@@ -73,7 +73,7 @@ reviewed_by: ""
 ::: solution exr:dbc-chains-between
 (a) Xích thêm 1 trước, rồi 2 và 3 theo một thứ tự nào đó, rồi 4 và 5 theo một thứ tự nào đó. Điều đó cho $1! \cdot 2! \cdot 2! = 4$ xích.
 
-(b) Một xích cực đại là một thứ tự của $n$ phần tử. Nó đi qua $A$ và $B$ đúng khi các phần tử của $A$ đến trước, rồi các phần tử của $B \setminus A$, rồi phần còn lại. Ba khối có thể sắp theo $\lvert A \rvert!$, $(\lvert B \rvert - \lvert A \rvert)!$ và $(n - \lvert B \rvert)!$ cách.
+(b) Một xích tối đại là một thứ tự của $n$ phần tử. Nó đi qua $A$ và $B$ đúng khi các phần tử của $A$ đến trước, rồi các phần tử của $B \setminus A$, rồi phần còn lại. Ba khối có thể sắp theo $\lvert A \rvert!$, $(\lvert B \rvert - \lvert A \rvert)!$ và $(n - \lvert B \rvert)!$ cách.
 :::
 
 ::: solution exr:dbc-cycles-four
@@ -81,7 +81,7 @@ Hoán vị đồng nhất có 4 chu trình. 6 phép chuyển vị có mỗi phé
 :::
 
 ::: solution exr:dbc-second-moment
-(a) Theo hoán vị, một hoán vị có $k$ điểm cố định cho $k(k - 1)$ cặp có thứ tự $(i, j)$ gồm hai điểm cố định khác nhau. Theo cặp, các hoán vị giữ cố định cả $i$ lẫn $j$ là $(n - 2)!$ hoán vị của các số còn lại, và có $n(n - 1)$ cặp có thứ tự. Vậy số đếm là $n(n - 1)(n - 2)! = n!$.
+(a) Theo hoán vị, một hoán vị có $k$ điểm bất động cho $k(k - 1)$ cặp có thứ tự $(i, j)$ gồm hai điểm bất động khác nhau. Theo cặp, các hoán vị giữ cố định cả $i$ lẫn $j$ là $(n - 2)!$ hoán vị của các số còn lại, và có $n(n - 1)$ cặp có thứ tự. Vậy số đếm là $n(n - 1)(n - 2)! = n!$.
 
 (b) $\sum_k k^2 p_n(k) = \sum_k k(k - 1) p_n(k) + \sum_k k \, p_n(k) = n! + n! = 2 \cdot n!$, theo (a) và @prop:dbc-fixed-points. Chia cho $n!$: $\mathbb{E}[X^2] = 2$ và $\mathbb{E}[X] = 1$, nên phương sai là $2 - 1 = 1$.
 :::

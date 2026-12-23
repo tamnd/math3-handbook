@@ -1,0 +1,11 @@
+key: vaughan1980
+type: article
+authors: [Robert C. Vaughan]
+title: "An elementary method in prime number theory"
+journal: Acta Arithmetica
+volume: 37
+year: 1980
+pages: 111-115
+doi: 10.4064/aa-37-1-111-115
+open: false
+note: Uses the identity for the function of von Mangoldt to give a short proof of a theorem of Bombieri and Vinogradov type.

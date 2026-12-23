@@ -1,7 +1,7 @@
 ---
 title: Độ dài, góc và tích vô hướng
 source: content/A1-linear-algebra/01-vectors/04-dot-length-angle.md
-source_hash: "5946ea50"
+source_hash: "d6c21dcc"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Mũi tên $(3, 4)$ dài bao nhiêu? Nó là cạnh huyền của một tam giác vuông có hai cạnh góc vuông là 3 và 4, nên theo định lý Pythagore, độ dài của nó là $\sqrt{3^2 + 4^2} = 5$. Trong không gian, ta dùng định lý này hai lần. Mũi tên $\mathbf{a} = (1, 2, 2)$ trên @fig:arrow-in-space là đường chéo của một hình hộp có các cạnh 1, 2 và 2. Đường chéo của mặt đáy hình hộp có bình phương bằng $1^2 + 2^2 = 5$, và nó vuông góc với cạnh thẳng đứng. Vậy độ dài của $\mathbf{a}$ là $\sqrt{5 + 2^2} = 3$.
 
 ::: figure fig:arrow-in-space {fig=a1-arrow-in-space width=0.6}
-Mũi tên $\mathbf{a} = (1, 2, 2)$ là đường chéo của một hình hộp có các cạnh 1, 2 và 2. Dùng định lý Pythagore hai lần, ta được độ dài của nó bằng 3.
+Mũi tên $\mathbf{a} = (1, 2, 2)$ là đường chéo của một hình hộp có các cạnh 1, 2 và 2. Các nét đứt cho thấy mặt đáy của hình hộp, một hình chữ nhật có các cạnh 1 và 2, đường chéo của mặt đáy, và cạnh thẳng đứng 2 đi lên tới đầu mũi tên $\mathbf{a}$. Dùng định lý Pythagore hai lần, ta được độ dài của nó bằng 3.
 :::
 
 Trong cả hai trường hợp, bình phương độ dài bằng tổng bình phương các thành phần. Tổng đó là trường hợp $\mathbf{u} = \mathbf{v}$ của một phép nhân hai vectơ, chủ đề của mục này.
@@ -104,7 +104,7 @@ Nhân với $\lVert \mathbf{u} \rVert^2$ rồi lấy căn bậc hai, ta được
 @fig:cauchy-schwarz vẽ cả hai trường hợp của chứng minh. Khi $\mathbf{v}$ nằm ngoài đường thẳng chứa $\mathbf{u}$, phần bị cắt bỏ $\mathbf{r}$ khác không và bóng ngắn hơn $\mathbf{v}$. Khi $\mathbf{v}$ nằm trên đường thẳng đó, bóng chính là $\mathbf{v}$.
 
 ::: figure fig:cauchy-schwarz {fig=a1-cauchy-schwarz width=0.9}
-Hai trường hợp của bất đẳng thức Cauchy-Schwarz với $\mathbf{u} = (3, 1)$. Ở (a), $\mathbf{v}$ nằm ngoài đường thẳng chứa $\mathbf{u}$, và hình chiếu $\mathbf{p}$ (đoạn được tô màu) ngắn hơn $\mathbf{v}$: bất đẳng thức là chặt. Ở (b), $\mathbf{v}$ nằm trên đường thẳng chứa $\mathbf{u}$, nên $\mathbf{p} = \mathbf{v}$ và đẳng thức xảy ra.
+Hai trường hợp của bất đẳng thức Cauchy-Schwarz với $\mathbf{u} = (3, 1)$. Ở (a), $\mathbf{v}$ nằm ngoài đường thẳng chứa $\mathbf{u}$, và hình chiếu $\mathbf{p}$ (đoạn được tô màu) ngắn hơn $\mathbf{v}$: bất đẳng thức là ngặt. Ở (b), $\mathbf{v}$ nằm trên đường thẳng chứa $\mathbf{u}$, nên $\mathbf{p} = \mathbf{v}$ và đẳng thức xảy ra.
 :::
 
 Lean kiểm tra định lý này trong thư viện math3-lean, và khung dưới đây ghi phát biểu mà nó kiểm tra. Đây là khung đầu tiên như vậy trong tập sách. Phụ lục “Cách đọc Lean” giải thích cách đọc khung này; bạn có thể bỏ qua mọi khung như vậy mà không ảnh hưởng đến phần còn lại của sách.

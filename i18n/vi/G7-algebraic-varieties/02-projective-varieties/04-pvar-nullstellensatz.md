@@ -1,7 +1,7 @@
 ---
 title: "Nullstellensatz xạ ảnh"
 source: content/G7-algebraic-varieties/02-projective-varieties/04-pvar-nullstellensatz.md
-source_hash: "b85f3f74"
+source_hash: "df2ebca9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong không gian afin trên trường đóng đại số $k$, một hệ phương trình không có nghiệm chỉ khi iđêan chứa $1$. Trong $\mathbb{P}^1$ các dạng $x^2$ và $y^2$ không có không điểm chung, và $(x^2, y^2)$ không chứa $1$. Không điểm chung duy nhất của chúng trong không gian afin là gốc tọa độ, và nó không là điểm nào của $\mathbb{P}^1$. Định lý tiếp theo nói rằng đây là cách mới duy nhất để không có nghiệm.
 
-::: theorem thm:pvar-nullstellensatz (Nullstellensatz xạ ảnh)
+::: theorem thm:pvar-nullstellensatz (Nullstellensatz xạ ảnh) {lean="none: Mathlib has the affine Nullstellensatz, but not the projective form with the irrelevant ideal and homogeneous ideals"}
 Cho $J$ là một iđêan thuần nhất của $S = k[x_0, \dots, x_n]$, với $k$ đóng đại số.
 
 1. $V(J) = \emptyset$ khi và chỉ khi $S_d \subseteq J$ với một $d \ge 0$ nào đó. Khi đó $S_e \subseteq J$ với mọi $e \ge d$.
@@ -26,7 +26,7 @@ Nếu $J = S$ thì $V(J) = \emptyset$ và $S_0 \subseteq J$, nên cho $J \ne S$.
 
 Định lý này là **định lý không điểm xạ ảnh**, và ta cũng gọi nó là Nullstellensatz xạ ảnh. Iđêan $\mathfrak{m} = (x_0, \dots, x_n)$ có tập không điểm $\emptyset$, và không có đa tạp xạ ảnh $X$ nào có $I(X) = \mathfrak{m}$, vì $I(\emptyset) = S$. Vì lý do này một số sách gọi $\mathfrak{m}$ là *iđêan không thích hợp*.
 
-::: corollary cor:pvar-dictionary (Đa tạp xạ ảnh và iđêan)
+::: corollary cor:pvar-dictionary (Đa tạp xạ ảnh và iđêan) {lean="none: Mathlib has the affine Nullstellensatz, but not the projective form with the irrelevant ideal, so the bijection with homogeneous radical ideals is not there"}
 Các ánh xạ $X \mapsto I(X)$ và $J \mapsto V(J)$ là các song ánh ngược nhau giữa các đa tạp xạ ảnh trong $\mathbb{P}^n$ và các iđêan căn thuần nhất của $S$ khác $\mathfrak{m}$. Chúng đảo chiều các bao hàm, và các đa tạp bất khả quy tương ứng với các iđêan nguyên tố trong số này.
 :::
 
@@ -40,7 +40,7 @@ Trường phải đóng đại số. Trên $\mathbb{R}$ dạng $x^2 + y^2 + z^2$
 
 Đây là định lý cơ bản của đại số ở dạng xạ ảnh. Với các điểm ở vô cực nó không có ngoại lệ.
 
-::: proposition prop:pvar-line-hypersurface (Đường thẳng gặp siêu mặt)
+::: proposition prop:pvar-line-hypersurface (Đường thẳng gặp siêu mặt) {lean="none: Mathlib has no factorization of a binary form over an algebraically closed field into linear forms, nor the zeros of a form on a line of P^n"}
 1. Một dạng khác không $F(s, t)$ bậc $d \ge 1$ theo hai biến trên $k$ là một tích của $d$ dạng tuyến tính. Vậy $F$ có ít nhất một và nhiều nhất $d$ không điểm trong $\mathbb{P}^1$, và có đúng $d$ không điểm khi ta đếm mỗi nhân tử tuyến tính.
 2. Cho $F$ là một dạng bậc $d \ge 1$ trên $\mathbb{P}^n$, và cho $L$ là một đường thẳng trong $\mathbb{P}^n$. Khi đó $L \subseteq V(F)$, hoặc $L$ gặp $V(F)$ tại ít nhất một và nhiều nhất $d$ điểm.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.01pt" height="168.8pt" viewBox="0 0 361.01 168.8">
 <!-- figure s8-drw-opening from figs/S8/s8-drw-graphs.py, function opening; fig:drw-opening -->
-<metadata id="m3-figure">{"name": "s8-drw-opening", "source": "figs/S8/s8-drw-graphs.py", "function": "opening", "labels": ["fig:drw-opening"], "sha256": "ef7fb3e43999e1f77127a6ec38947e6201f6f94dac546477e785c2c939f34214"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-opening", "source": "figs/S8/s8-drw-graphs.py", "function": "opening", "labels": ["fig:drw-opening"], "sha256": "9968e835de0edbf11b7ce4a3442c44b8d9991b1680210a600b79ee7d23e72714", "alt": "(a) Các hàng hình vuông xếp bằng que, ghi 1 hình vuông: 4 que, 2 hình vuông: 7 que, 3 hình vuông: 10 que. (b) Một lưới ô vuông, trục ngang là hình vuông từ 0 đến 5, trục đứng là que từ 0 đến 18, mỗi bước 2. Năm chấm ở các mức 4, 7, 10, 13 và 16 phía trên 1 đến 5, và một cái thước nằm dọc theo chúng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

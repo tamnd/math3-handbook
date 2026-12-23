@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.85pt" height="217.52pt" viewBox="0 0 374.85 217.52">
 <!-- figure s8-grw-practice from figs/S8/s8-grw-play.py, function practice; fig:grw-practice -->
-<metadata id="m3-figure">{"name": "s8-grw-practice", "source": "figs/S8/s8-grw-play.py", "function": "practice", "labels": ["fig:grw-practice"], "sha256": "2d3b9d3311431a99c643cab440cfe3c45fe51d345344d0ba720443e1b5601911"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-practice", "source": "figs/S8/s8-grw-play.py", "function": "practice", "labels": ["fig:grw-practice"], "sha256": "46c41e058db493f9edd7e324fc03d206cd2cbec6c03df696897cc032b97b1f63", "alt": "(a) Steps 1 to 3: square frames of tiles round an empty hole. The hole is 1, then 2 by 2, then 3 by 3 tiles, and the frame is one tile wide. (b) Steps 1 to 3: rows of 1, 2 and 3 houses of matchsticks, each a square with a triangle roof; neighbouring houses share a wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

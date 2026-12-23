@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.43pt" height="183.04pt" viewBox="0 0 278.43 183.04">
 <!-- figure s8-drw-two from figs/S8/s8-drw-reading.py, function two; fig:drw-two -->
-<metadata id="m3-figure">{"name": "s8-drw-two", "source": "figs/S8/s8-drw-reading.py", "function": "two", "labels": ["fig:drw-two"], "sha256": "c183082a95024c878fa87f722f5f43a8344a4868c8b2762fa76f9387a44f1d4a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-two", "source": "figs/S8/s8-drw-reading.py", "function": "two", "labels": ["fig:drw-two"], "sha256": "9a675a226d3ad352b122d514a2e98755f7505c0ffcf3eece0511a40874b57c82", "alt": "Two lines on one grid, km 0 to 5 across and fare 0 to 16 up. Line A, k + 5, has rings from 5 to 10 and rises slowly. Line B, 3k + 1, has filled dots from 1 to 16 and rises steeply. They cross at the point labelled (2, 7)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

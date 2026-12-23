@@ -3,3 +3,5 @@
 'cakes': 'bánh'
 '(a)~roll': '(a)~lần gieo'
 '(b)~plates and cakes': '(b)~đĩa và bánh'
+alt:
+  s3-eqg-game: '(a) lần gieo: hai con xúc xắc, một con ra 5 chấm, dưới ghi đĩa, một con ra 2 chấm, dưới ghi bánh. (b) đĩa và bánh: 5 cái đĩa xếp thành hàng, mỗi đĩa 2 cái bánh, bên dưới ghi 5 nhân 2 bằng 10.'

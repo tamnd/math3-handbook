@@ -33,7 +33,7 @@ Three surfaces and their singular loci: the vertex of the cone $xz = y^2$, the c
 
 At a point where two components cross, there are too many directions. This is a theorem (@fig:tspc-singular, middle).
 
-::: proposition prop:tspc-one-component (One component)
+::: proposition prop:tspc-one-component (One component) {lean="none: Mathlib has no regular local rings of varieties at points and no components through a point, so this statement is not there"}
 A smooth point of $X$ lies on only one component of $X$.
 :::
 
@@ -45,7 +45,7 @@ The converse fails. The cusp $y^2 = x^3$ is irreducible, and its origin is singu
 
 ## Most points are smooth
 
-::: theorem thm:tspc-smooth-dense (Smooth points are dense)
+::: theorem thm:tspc-smooth-dense (Smooth points are dense) {lean="none: Mathlib has no Jacobian criterion over a variety, so the openness and density of the smooth points have no statement there"}
 Let $X$ be a nonempty quasi-projective variety. The set of the smooth points of $X$ is open and dense in $X$. In particular $\operatorname{Sing} X$ is a closed set.
 :::
 

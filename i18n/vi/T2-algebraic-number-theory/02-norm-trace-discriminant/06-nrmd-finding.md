@@ -93,10 +93,10 @@ Không có số nguyên tố nào khác chia hết số này. Vậy chỉ số b
 
 ## Các trường bậc ba thuần túy
 
-Ta gọi một trường $\mathbb{Q}(\sqrt[3]{m})$ với một số nguyên $m$ không phải là lập phương là một **trường bậc ba thuần túy**. Các nhân tử lập phương của $m$ và dấu của nó không làm thay đổi trường, nên cho $m > 1$ không có nhân tử lập phương. Khi đó $m = hk^2$ với các số nguyên dương $h$ và $k$ nguyên tố cùng nhau và không có nhân tử bình phương: các số nguyên tố của $k$ là những số chia hết $m$ hai lần. Cho $\theta = \sqrt[3]{m}$ và $\theta' = \theta^2/k$. Khi đó $\theta'^3 = h^2k$, nên $\theta'$ cũng là một số nguyên của trường.
+Ta gọi một trường $\mathbb{Q}(\sqrt[3]{m})$ với một số nguyên $m$ không phải là lập phương là một **trường bậc ba thuần túy**. Các ước lập phương của $m$ và dấu của nó không làm thay đổi trường, nên cho $m > 1$ không có ước lập phương. Khi đó $m = hk^2$ với các số nguyên dương $h$ và $k$ nguyên tố cùng nhau và không có ước chính phương: các số nguyên tố của $k$ là những số chia hết $m$ hai lần. Cho $\theta = \sqrt[3]{m}$ và $\theta' = \theta^2/k$. Khi đó $\theta'^3 = h^2k$, nên $\theta'$ cũng là một số nguyên của trường.
 
 ::: proposition prop:nrmd-pure-cubic (Cơ sở nguyên của các trường bậc ba thuần túy)
-Cho $m = hk^2 > 1$ không có nhân tử lập phương như ở trên, và $K = \mathbb{Q}(\theta)$ với $\theta = \sqrt[3]{m}$.
+Cho $m = hk^2 > 1$ không có ước lập phương như ở trên, và $K = \mathbb{Q}(\theta)$ với $\theta = \sqrt[3]{m}$.
 
 1. Nếu $m \not\equiv 1, 8 \pmod 9$, thì $1, \theta, \theta^2/k$ là một cơ sở nguyên, và $d_K = -27h^2k^2$.
 2. Nếu $m \equiv \varepsilon \pmod 9$ với $\varepsilon = 1$ hoặc $\varepsilon = -1$, thì $1, \theta, (k + \varepsilon k\theta + \theta^2/k)/3$ là một cơ sở nguyên, và $d_K = -3h^2k^2$.
@@ -104,10 +104,10 @@ Cho $m = hk^2 > 1$ không có nhân tử lập phương như ở trên, và $K =
 
 @exr:nrmd-pure-cubic yêu cầu chứng minh điều này. Các số nguyên tố chia hết $hk$ được quyết định bằng bổ đề, còn $3$ được quyết định bằng một phép tịnh tiến. Với $m = 10$ ta có $h = 10$, $k = 1$ và $\varepsilon = 1$, và điều này lại cho cơ sở $1, \theta, b$ và $d_K = -300$. Với $m = 28 = 7 \cdot 2^2$ chỉ số của $\theta$ là $6$: cơ sở là $1, \theta, (4 + 4\theta + \theta^2)/6$, và $d_K = -3 \cdot 14^2 = -588$.
 
-Trong @fig:nrmd-pure-cubic mỗi trường hợp có đường thẳng riêng. Các điểm với $m$ không có nhân tử bình phương nằm trên đường thẳng của trường hợp của chúng, và các điểm với $k > 1$ nằm bên dưới nó. Các trường với $m = hk^2$ và $m = h^2k$ là một, vì $\theta'$ sinh ra $K$. Chẳng hạn, $\mathbb{Q}(\sqrt[3]{12}) = \mathbb{Q}(\sqrt[3]{18})$.
+Trong @fig:nrmd-pure-cubic mỗi trường hợp có đường thẳng riêng. Các điểm với $m$ không có ước chính phương nằm trên đường thẳng của trường hợp của chúng, và các điểm với $k > 1$ nằm bên dưới nó. Các trường với $m = hk^2$ và $m = h^2k$ là một, vì $\theta'$ sinh ra $K$. Chẳng hạn, $\mathbb{Q}(\sqrt[3]{12}) = \mathbb{Q}(\sqrt[3]{18})$.
 
 ::: figure fig:nrmd-pure-cubic {fig=t2-nrmd-pure-cubic width=0.88}
-Biệt thức của $\mathbb{Q}(\sqrt[3]{m})$ với $m \le 50$ không có nhân tử lập phương. Chiều cao là $\sqrt{\lvert d_K\rvert/3}$, bằng $3hk$ trong trường hợp 1 và $hk$ trong trường hợp 2. Hai đường thẳng là $y = 3m$ và $y = m$.
+Biệt thức của $\mathbb{Q}(\sqrt[3]{m})$ với $m \le 50$ không có ước lập phương. Chiều cao là $\sqrt{\lvert d_K\rvert/3}$, bằng $3hk$ trong trường hợp 1 và $hk$ trong trường hợp 2. Hai đường thẳng là $y = 3m$ và $y = m$.
 :::
 
 Biệt thức không xác định trường. Hai trường $\mathbb{Q}(\sqrt[3]{6})$ và $\mathbb{Q}(\sqrt[3]{12})$ đều có $hk = 6$ và biệt thức $-972$. Chúng không đẳng cấu. Với $\theta = \sqrt[3]{6}$, một phần tử $r + s\theta + t\theta^2$ có lập phương bằng $12$ thì có vết $0$, nên $r = 0$. Lập phương của $s\theta + t\theta^2$ là $6s^3 + 36t^3 + 18st(s\theta + t\theta^2)$. Vậy $st = 0$, và khi đó $12 = 6s^3$ hoặc $12 = 36t^3$. Không phương trình nào có nghiệm trong $\mathbb{Q}$.
@@ -116,5 +116,5 @@ Biệt thức không xác định trường. Hai trường $\mathbb{Q}(\sqrt[3]{
 1. Phải kiểm tra bao nhiêu số với một trường bậc 4 tại $p = 3$, khi hệ số khác không cuối cùng là $1$?
 2. Dùng một phép tịnh tiến để chứng tỏ rằng $\mathbb{Z}[a] = \mathcal{O}_K$ với một nghiệm $a$ của $x^3 - 3x + 1$, có biệt thức $81$.
 3. Cho một cơ sở nguyên và biệt thức của $\mathbb{Q}(\sqrt[3]{17})$.
-4. Với những $m > 1$ nào không có nhân tử lập phương thì chỉ số của $\sqrt[3]{m}$ bằng $1$?
+4. Với những $m > 1$ nào không có ước lập phương thì chỉ số của $\sqrt[3]{m}$ bằng $1$?
 :::

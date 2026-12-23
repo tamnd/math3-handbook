@@ -14,7 +14,7 @@ and $[x : y : s]$ are coordinates in $H_{[\lambda : \mu]}$, with $l$ as the line
 $$ F(x, y, \lambda s, \mu s) = s \, (ax^2 + bxy + cy^2 + dxs + eys + fs^2) , $$ {#eq:cubs-section}
 where $a, \dots, f$ now stand for the values at $(\lambda, \mu)$. The factor in the brackets is the *residual conic* of $H_{[\lambda : \mu]}$.
 
-::: lemma lem:cubs-conic (When a conic is a pair of lines)
+::: lemma lem:cubs-conic (When a conic is a pair of lines) {lean="none: Mathlib does not have the criterion that a ternary quadratic form is a product of two linear forms exactly when this determinant vanishes, in every characteristic"}
 Let $q = ax^2 + bxy + cy^2 + dxs + eys + fs^2$ be a form with coefficients in $k$, and let
 $$ \Delta(q) = 4acf + bde - ae^2 - cd^2 - fb^2 . $$ {#eq:cubs-delta}
 Then $\Delta(q) = 0$ if and only if $q$ is a product of two linear forms. This holds in every characteristic.
@@ -44,7 +44,7 @@ A **tritangent plane** of a smooth cubic surface $S$ is a plane that cuts $S$ in
 
 If the three lines do not pass through one point, then the plane is the tangent plane at the three points where two of them meet. This is the reason for the name.
 
-::: theorem thm:cubs-five-planes (Five planes through a line)
+::: theorem thm:cubs-five-planes (Five planes through a line) {lean="none: Mathlib has no tritangent planes of a smooth cubic surface with their parameters as zeros of a quintic, so this theorem has no statement there"}
 Let $l$ be a line on a smooth cubic surface $S$.
 
 1. Exactly five tritangent planes $H_1, \dots, H_5$ contain $l$. Their parameters are the zeros of $\Delta$, and each zero is simple.

@@ -16,7 +16,7 @@ Mục 3.3 làm điều này chính xác bằng các dạng của G4. Thừa số
 
 ## Xuyến và mặt cầu
 
-Cho $\Lambda \subset \mathbb{C}$ là một lưới. Các bản đồ của $\mathbb{C}/\Lambda$ là các nghịch đảo địa phương của ánh xạ thương, và hai bản đồ như vậy sai khác nhau một hằng số $\lambda \in \Lambda$ trên mỗi thành phần liên thông của phần giao (@ex:rsurf-torus). Vì $d(z + \lambda) = dz$, biểu thức $dz$ là như nhau trong mọi bản đồ này.
+Cho $\Lambda \subset \mathbb{C}$ là một dàn. Các bản đồ của $\mathbb{C}/\Lambda$ là các nghịch đảo địa phương của ánh xạ thương, và hai bản đồ như vậy sai khác nhau một hằng số $\lambda \in \Lambda$ trên mỗi thành phần liên thông của phần giao (@ex:rsurf-torus). Vì $d(z + \lambda) = dz$, biểu thức $dz$ là như nhau trong mọi bản đồ này.
 
 ::: proposition prop:sdf-torus-dz (Vi phân $dz$ trên xuyến)
 Vi phân $dz$ trên $\mathbb{C}$ cảm sinh một vi phân trên $\mathbb{C}/\Lambda$ không có không điểm và không có cực điểm. Mỗi vi phân trên $\mathbb{C}/\Lambda$ không có cực điểm đều có dạng $c \, dz$ với một hằng số $c \in \mathbb{C}$.

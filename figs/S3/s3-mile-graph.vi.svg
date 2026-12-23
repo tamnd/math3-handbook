@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.35pt" height="153pt" viewBox="0 0 277.35 153">
 <!-- figure s3-mile-graph from figs/S3/s3-mile-graph.py, function graph; fig:s3-mile-graph -->
-<metadata id="m3-figure">{"name": "s3-mile-graph", "source": "figs/S3/s3-mile-graph.py", "function": "graph", "labels": ["fig:s3-mile-graph"], "sha256": "526febcd1bff9fbd44da16e8245b7f58f8d4e84c8f0da66e89d5b4738f9909b9"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mile-graph", "source": "figs/S3/s3-mile-graph.py", "function": "graph", "labels": ["fig:s3-mile-graph"], "sha256": "1a183c24b763bb21b4c58edb7fe7a92dff6a92e04e554c20d2e370d5b40dc277", "alt": "Một biểu đồ cột có tiêu đề Môn thể thao của chúng mình. Thang chia bên trái từ 0 đến 35, bước 5, mỗi vạch có một đường kẻ ngang. Các cột từ trái sang phải: bóng đá dừng ở đường 30, bơi ở 15, chạy ở 20 và quần vợt ở 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Không gian tiếp xúc"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/02-tspc-tangent.md
-source_hash: "04219a16"
+source_hash: "713aaa24"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Các đường mức gần $p$ trên một đường cong $X$ trong mặt phẳn
 
 Một *phép đạo hàm tại $p$* là một ánh xạ $k$-tuyến tính $D : \mathcal{O}_{X,p} \to k$ với $D(fg) = f(p)D(g) + g(p)D(f)$. Các phép đạo hàm tại $p$ lập thành một không gian vectơ. Một ví dụ là đạo hàm theo một hướng $v$.
 
-::: theorem thm:tspc-cotangent (Vectơ tiếp xúc không cần tọa độ)
+::: theorem thm:tspc-cotangent (Vectơ tiếp xúc không cần tọa độ) {lean="none: Mathlib has the cotangent space of a local ring, but no local ring of a variety at a point to compare with the tangent space of the Lean files"}
 Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin, $p \in X$, và cho $\mathfrak{m}_p$ là iđêan tối đại của $\mathcal{O}_{X,p}$.
 
 1. Các phần tuyến tính xác định một đẳng cấu $\mathfrak{m}_p/\mathfrak{m}_p^2 \to (T_pX)^*$, $g/h \mapsto d_pg/h(p)$. Nói riêng $\dim T_pX = \dim \mathfrak{m}_p/\mathfrak{m}_p^2$, chiều nhúng $\operatorname{edim} \mathcal{O}_{X,p}$ của A7 (@def:rlr-edim).
@@ -59,7 +59,7 @@ Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin, $p \in X$, và cho $\ma
 
 *Phần 1, toàn ánh.* Hàm $x_i - p_i$ biến thành tọa độ thứ $i$ của $k^n$, thu hẹp trên $T_pX$. Mỗi dạng tuyến tính trên không gian con $T_pX$ là một tổ hợp của các dạng này.
 
-*Phần 1, đơn ánh.* Cho $g/h$ biến thành $0$. Khi đó $d_pg$ triệt tiêu trên $T_pX$. Một dạng tuyến tính triệt tiêu trên các không điểm chung của $W$ thì nằm trong $W$ (A2, @prop:dual-annihilator-match). Vậy $d_pg = d_pf$ với một $f \in I(X)$ nào đó. Đa thức $g - f$ không có số hạng hằng và không có số hạng tuyến tính tại $p$. Vậy nó là một tổng các tích của hai đa thức triệt tiêu tại $p$. Vì $f = 0$ trong $\mathcal{O}_{X,p}$, ta được $g/h \in \mathfrak{m}_p^2$.
+*Phần 1, đơn ánh.* Cho $g/h$ biến thành $0$. Khi đó $d_pg$ triệt tiêu trên $T_pX$. Một dạng tuyến tính triệt tiêu trên các không điểm chung của $W$ thì nằm trong $W$ (A2, @prop:dual-annihilator-match). Vậy $d_pg = d_pf$ với một $f \in I(X)$ nào đó. Đa thức $g - f$ không có hạng tử tự do và không có số hạng tuyến tính tại $p$. Vậy nó là một tổng các tích của hai đa thức triệt tiêu tại $p$. Vì $f = 0$ trong $\mathcal{O}_{X,p}$, ta được $g/h \in \mathfrak{m}_p^2$.
 
 *Phần 2.* Công thức của $D_v$ là quy tắc thương. Một cách viết khác là $D_v(\varphi) = \ell_v(\varphi - \varphi(p))$ với $\varphi \in \mathcal{O}_{X,p}$, trong đó $\ell_v$ là giá trị của dạng tuyến tính ở phần 1 tại $v$. Vậy $D_v$ được xác định đúng đắn và tuyến tính. Viết $\varphi = \varphi(p) + \alpha$ và $\psi = \psi(p) + \beta$ với $\alpha, \beta \in \mathfrak{m}_p$. Khi đó $\varphi\psi - \varphi(p)\psi(p) = \varphi(p)\beta + \psi(p)\alpha + \alpha\beta$, và $\ell_v(\alpha\beta) = 0$. Đó là quy tắc của một phép đạo hàm.
 

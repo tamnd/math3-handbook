@@ -101,7 +101,7 @@ Xét $r' = r (1 - r)^2$, $\theta' = 1$.
 Giả sử nghiệm của $\boldsymbol{\xi}$ tồn tại với mọi $t \ge 0$.
 
 1. Hãy chứng minh @eq:pbt-omega-intersection.
-2. Suy ra rằng $\omega(\boldsymbol{\xi})$ đóng, mà không cần một chặn nào cho nghiệm.
+2. Suy ra rằng $\omega(\boldsymbol{\xi})$ đóng, mà không cần một cận nào cho nghiệm.
 3. Chứng tỏ rằng $\omega(\varphi_s(\boldsymbol{\xi})) = \omega(\boldsymbol{\xi})$ với $s \ge 0$.
 4. Giả sử nghiệm của $\boldsymbol{\xi}$ nằm trong một tập compact $K \subseteq W$ với mọi $t \le 0$. Hãy phát biểu và chứng minh kết quả tương tự @thm:pbt-limit-set cho $\alpha(\boldsymbol{\xi})$, dùng trường $-\mathbf{f}$.
 :::

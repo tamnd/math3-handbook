@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Cho $U$ bị chặn, mở và khác rỗng, với các $\lambda_k$ và $\varphi_k$ của @thm:psv-eigenfunctions. Ta đặt $U$ vào nước đá: $u_t = \Delta u$ trong $U$ khi $t > 0$, với $u = 0$ trên $\partial U$ và giá trị ban đầu $g \in L^2(U)$. Các tích là $e^{-\lambda_k t} \varphi_k(x)$, và chuỗi là
 $$ u(x, t) = \sum_{k=1}^\infty c_k \, e^{-\lambda_k t} \varphi_k(x) , \qquad c_k = \langle g, \varphi_k \rangle . $$ {#eq:psv-heat-series}
-Ta cần một chặn cho các đạo hàm của các $\varphi_k$ bên trong $U$. Bước chuyển sang $U \times \mathbb{R}$ cho ta chặn đó.
+Ta cần một cận cho các đạo hàm của các $\varphi_k$ bên trong $U$. Bước chuyển sang $U \times \mathbb{R}$ cho ta cận đó.
 
-::: lemma lem:psv-interior (Chặn bên trong) {lean="none: Mathlib has no interior elliptic regularity for weak eigenfunctions"}
+::: lemma lem:psv-interior (Cận bên trong) {lean="none: Mathlib has no interior elliptic regularity for weak eigenfunctions"}
 Cho $K \subset U$ compact, $0 < \varepsilon < \mathrm{dist}(K, \partial U)$, và cho $\partial^\alpha$ là một đạo hàm theo $x$. Có một hằng số $C$ sao cho với mọi tổng hữu hạn $f = \sum b_k \varphi_k$
 $$ \max_K |\partial^\alpha f| \le C \Big( \sum b_k^2 \, e^{2\varepsilon\sqrt{\lambda_k}} \Big)^{1/2} . $$
 :::
@@ -33,7 +33,7 @@ Vậy giá trị biên bằng không được nhận theo nghĩa của $V(U)$, v
 ::: proof
 *Phần 1.* Một đạo hàm $\partial_t^j \partial^\alpha$ của các số hạng với $N < k \le M$ là $\partial^\alpha$ của một tổng hữu hạn với $b_k = c_k (-\lambda_k)^j e^{-\lambda_k t}$. Khi $t \ge \tau > 0$, bổ đề chặn nó trên $K$ bởi
 $$ C \Big( \sum_{k > N} c_k^2 \, \lambda_k^{2j} e^{-2\lambda_k \tau + 2\varepsilon\sqrt{\lambda_k}} \Big)^{1/2} . $$
-Các thừa số đứng sau $c_k^2$ bị chặn, vì $\lambda_k \to \infty$, và $\sum c_k^2 < \infty$. Vậy chặn này tiến tới $0$ khi $N \to \infty$, và được phép lấy đạo hàm từng số hạng.
+Các thừa số đứng sau $c_k^2$ bị chặn, vì $\lambda_k \to \infty$, và $\sum c_k^2 < \infty$. Vậy cận này tiến tới $0$ khi $N \to \infty$, và được phép lấy đạo hàm từng số hạng.
 
 *Phần 2 và 3.* Ta có $\lambda e^{-2\lambda t} \le \frac{1}{2et}$ với mọi $\lambda > 0$. Vậy $\sum \lambda_k c_k^2 e^{-2\lambda_k t} \le \frac{1}{2et} \sum c_k^2$, và phần 3 của @thm:psv-eigenfunctions áp dụng được. Tiếp theo, $\lVert u(\cdot, t) - g \rVert^2 = \sum c_k^2 (1 - e^{-\lambda_k t})^2$. Mỗi số hạng tiến tới $0$ và không vượt quá $c_k^2$, nên tổng tiến tới $0$. Cuối cùng, $\sum c_k^2 e^{-2\lambda_k t} \le e^{-2\lambda_1 t} \sum c_k^2$.
 

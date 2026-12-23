@@ -19,7 +19,13 @@ TRI = [(1, 1), (3, 1), (1, 4)]
 SLIDE = (4, 1)
 
 
-@figure("s8-pog-shapes", size=(5.3, 2.4), panels=2)
+ALT_POG_SHAPES = ("Two grids, 0 to 6 across and 0 to 4 up. (a) A shaded rectangle with corners at (1, 1), (5, 1), "
+                  "(5, 3) and (1, 3); its bottom side is marked 4 and its left side 2. (b) Dots at (2, 1), (4, 1) "
+                  "and (4, 3), joined by solid sides. Dashed sides lead to a dashed ring with a question mark, "
+                  "above (2, 1) and level with (4, 3).")
+
+
+@figure("s8-pog-shapes", size=(5.3, 2.4), panels=2, alt=ALT_POG_SHAPES)
 def shapes(a, b):
     kid(a)
     board(a, 6, 4)
@@ -46,7 +52,12 @@ def shapes(a, b):
     b.caption = "three corners of a square"
 
 
-@figure("s8-pog-move", size=(4.4, 3.0))
+ALT_POG_MOVE = ("A grid 0 to 8 across and 0 to 6 up. A grey triangle has corners (1, 1), (3, 1) and (1, 4). Three "
+                "dashed arrows, all the same, go from its corners to the corners (5, 2), (7, 2) and (5, 5) of a "
+                "purple triangle of the same shape.")
+
+
+@figure("s8-pog-move", size=(4.4, 3.0), alt=ALT_POG_MOVE)
 def move(c):
     kid(c)
     board(c, 8, 6)
@@ -63,7 +74,13 @@ def move(c):
         spot(c, p, f"({p[0]}, {p[1]})", pos=pos, size="footnotesize", r=1.8)
 
 
-@figure("s8-pog-between", size=(3.8, 3.0))
+ALT_POG_BETWEEN = ("A grid 0 to 6 across and 0 to 5 up. Dot A is between 2 and 3 across, at 1 up. B is at 1 across, "
+                   "between 3 and 4 up. C is between 4 and 5 across and between 2 and 3 up. Dashed lines lead from "
+                   "A, B and C to the axes. A dashed line joins black dots at (1, 4) and (5, 4), with M on it at "
+                   "(3, 4).")
+
+
+@figure("s8-pog-between", size=(3.8, 3.0), alt=ALT_POG_BETWEEN)
 def between(c):
     kid(c)
     board(c, 6, 5)
@@ -89,7 +106,12 @@ HITS = [(4, 2), (4, 3)]
 MISSES = [(1, 1), (2, 5), (5, 5), (3, 3), (5, 2)]
 
 
-@figure("s8-pog-ships", size=(5.3, 2.6), panels=2)
+ALT_POG_SHIPS = ("Two grids, 0 to 6 each way. (a) Kim's ships, shaded: a ship of 3 points at (1, 5), (2, 5), (3, "
+                 "5); a ship of 1 point at (2, 2); a ship of 2 points at (5, 1) and (5, 2). (b) Kim's shots: "
+                 "crosses at (4, 2) and (4, 3), and rings at (1, 1), (2, 5), (3, 3), (5, 2) and (5, 5).")
+
+
+@figure("s8-pog-ships", size=(5.3, 2.6), panels=2, alt=ALT_POG_SHIPS)
 def ships(a, b):
     kid(a)
     board(a, 6, 6)
@@ -114,7 +136,12 @@ def ships(a, b):
     b.caption = "Kim's shots"
 
 
-@figure("s8-pog-practice", size=(4.4, 3.0))
+ALT_POG_PRACTICE = ("A grid 0 to 8 across and 0 to 6 up with six lettered dots. A is at 2 across, 5 up. B is at 5 "
+                    "across, 2 up. C is on the up axis at 4. D is on the bottom axis at 6. E is halfway between 3 "
+                    "and 4 across, at 3 up. F is at 7 across, 6 up.")
+
+
+@figure("s8-pog-practice", size=(4.4, 3.0), alt=ALT_POG_PRACTICE)
 def practice(c):
     kid(c)
     board(c, 8, 6)

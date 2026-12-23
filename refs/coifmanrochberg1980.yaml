@@ -1,0 +1,12 @@
+key: coifmanrochberg1980
+type: article
+authors: [Ronald R. Coifman, Richard Rochberg]
+title: Another characterization of BMO
+journal: Proceedings of the American Mathematical Society
+volume: 79
+number: 2
+year: 1980
+pages: 249-254
+doi: 10.1090/S0002-9939-1980-0565349-8
+open: false
+note: Powers of maximal functions are A_1 weights, and BMO is described with their logarithms.

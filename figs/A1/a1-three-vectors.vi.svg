@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.44pt" height="146.64pt" viewBox="0 0 255.44 146.64">
 <!-- figure a1-three-vectors from figs/A1/a1-three-vectors.py, function third; fig:three-vectors -->
-<metadata id="m3-figure">{"name": "a1-three-vectors", "source": "figs/A1/a1-three-vectors.py", "function": "third", "labels": ["fig:three-vectors"], "sha256": "f1f2861c410339290e862cc733af124b1d90368a72f2b19eacba3486ca5293f4"}</metadata>
+<metadata id="m3-figure">{"name": "a1-three-vectors", "source": "figs/A1/a1-three-vectors.py", "function": "third", "labels": ["fig:three-vectors"], "sha256": "8443e2838f923d382bca337408ea5ace029d23cbd00a35c93fd300717debad98", "alt": "Cả hai hình có các trục x, y, z và một mặt phẳng nghiêng tô màu với các mũi tên w1 và w2. (a) Một mũi tên đậm w3 tới góc xa của hình bình hành nét đứt dựng trên w1 và w2. (b) Một mũi tên đậm e3 dọc trục z, với một đoạn nét đứt từ ngọn của nó tới một chấm trên mặt phẳng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

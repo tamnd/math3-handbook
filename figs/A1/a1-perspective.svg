@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.21pt" height="96.52pt" viewBox="0 0 376.21 96.52">
 <!-- figure a1-perspective from figs/A1/a1-perspective.py, function perspective_fig; fig:perspective -->
-<metadata id="m3-figure">{"name": "a1-perspective", "source": "figs/A1/a1-perspective.py", "function": "perspective_fig", "labels": ["fig:perspective"], "sha256": "d67620a23b857647ec7d023d690ae1f166a6a83d3e60ca97a722658ebfb3fc9e"}</metadata>
+<metadata id="m3-figure">{"name": "a1-perspective", "source": "figs/A1/a1-perspective.py", "function": "perspective_fig", "labels": ["fig:perspective"], "sha256": "55b572bfb9bec7124c03ecb71ae272ef1bf03608543b12da1cac75bf7bc1e76d", "alt": "(a) The eye at the left of an axis minus z, a screen line d, and equal bars at 2 and 4; rays from the eye to their tops cross the screen at dots 0.6 and 0.3. (b) Floor lines converge to a dot labelled vanishing point on a dashed horizon, the cross lines crowding toward it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

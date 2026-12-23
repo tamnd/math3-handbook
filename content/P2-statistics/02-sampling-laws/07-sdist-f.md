@@ -29,7 +29,7 @@ $$ f_{m,n}(x) = \frac{(m/n)^{m/2} x^{m/2 - 1}}{2^{(m+n)/2} \Gamma(\frac m2)\Gamm
 The gamma integral gives $\Gamma(\frac{m+n}{2}) \, 2^{(m+n)/2} (1 + \frac mn x)^{-(m+n)/2}$, and $\mathrm{B}(a, b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a + b)}$ (@eq:cl-beta-gamma) gives @eq:sdist-f-density.
 
 For the beta law, note that $Y = \frac{mF}{mF + n} = \frac{U}{U + V}$. The map $x \mapsto y = \frac{mx}{mx + n}$ is increasing from $(0, \infty)$ onto $(0, 1)$, with the inverse $x = \frac nm \frac{y}{1 - y}$ and $\frac{dx}{dy} = \frac nm \frac{1}{(1 - y)^2}$. Also $1 + \frac mn x = \frac{1}{1 - y}$. So $Y$ has the density
-$$ f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} = \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} = \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , $$
+$$ \begin{aligned} f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} &= \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} \\ &= \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , \end{aligned} $$
 which is the density of $\operatorname{Beta}(\frac m2, \frac n2)$ (@def:beta-law).
 :::
 

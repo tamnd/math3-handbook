@@ -16,7 +16,7 @@ $$ r_{i-1} = Q_i r_i + r_{i+1} , \qquad s_{i+1} = s_{i-1} - Q_i s_i , \qquad t_{
 
 ::: algorithm alg:ffc-poly (Phép chia và thuật toán Euclid)
 1. chia $a$ cho $b \ne 0$: $r \leftarrow a$, $Q \leftarrow 0$
-2. | trong khi $r \ne 0$ và $\deg r \ge \deg b$: trừ đi bội $c x^e b$ khử số hạng cao nhất của $r$, và cộng $c x^e$ vào $Q$
+2. | trong khi $r \ne 0$ và $\deg r \ge \deg b$: trừ đi bội $c x^e b$ khử hạng tử cao nhất của $r$, và cộng $c x^e$ vào $Q$
 3. | trả về $Q$ và $r$
 4. Euclid: viết các hàng $(a, 1, 0)$ và $(b, 0, 1)$
 5. | trong khi hàng cuối $(r, s, t)$ có $r \ne 0$: chia $r$ của hàng trước nó cho $r$, và thêm vào cuối hàng trước nó trừ $Q$ lần hàng cuối
@@ -31,7 +31,7 @@ $$ \deg t_i + \deg r_{i-1} = \deg a \qquad \text{với } 1 \le i \le h + 1 . $$
 ::: proof
 Khẳng định thứ nhất đúng với $i = 0, 1$, và @eq:ffc-euclid chuyển nó từ $i - 1$ và $i$ sang $i + 1$.
 
-Với khẳng định thứ hai, trường hợp $i = 1$ là rõ ràng, vì $t_1 = 1$ và $r_0 = a$. So sánh các số hạng cao nhất trong phép chia cho $\deg Q_i = \deg r_{i-1} - \deg r_i$. Ta khẳng định rằng $\deg t_{i+1} = \deg t_i + \deg Q_i$ với $1 \le i \le h$. Với $i = 1$ điều này đúng, vì $t_2 = -Q_1$. Cho $i \ge 2$. Khi đó $\deg Q_i \ge 1$, và theo quy nạp $\deg t_{i-1} \le \deg t_i$. Vậy $Q_i t_i$ có bậc lớn hơn $t_{i-1}$, và nó quyết định bậc của $t_{i+1}$. Do đó $\deg t_{i+1} + \deg r_i = \deg t_i + \deg r_{i-1}$, và mọi tổng này đều bằng $\deg a$.
+Với khẳng định thứ hai, trường hợp $i = 1$ là rõ ràng, vì $t_1 = 1$ và $r_0 = a$. So sánh các hạng tử cao nhất trong phép chia cho $\deg Q_i = \deg r_{i-1} - \deg r_i$. Ta khẳng định rằng $\deg t_{i+1} = \deg t_i + \deg Q_i$ với $1 \le i \le h$. Với $i = 1$ điều này đúng, vì $t_2 = -Q_1$. Cho $i \ge 2$. Khi đó $\deg Q_i \ge 1$, và theo quy nạp $\deg t_{i-1} \le \deg t_i$. Vậy $Q_i t_i$ có bậc lớn hơn $t_{i-1}$, và nó quyết định bậc của $t_{i+1}$. Do đó $\deg t_{i+1} + \deg r_i = \deg t_i + \deg r_{i-1}$, và mọi tổng này đều bằng $\deg a$.
 :::
 
 Nếu $\deg b > \deg a$ với $a \ne 0$, bước đầu tiên chỉ đổi chỗ $a$ và $b$. Khi đó $t_2 = 0$, và đẳng thức sai với $i = 2$.

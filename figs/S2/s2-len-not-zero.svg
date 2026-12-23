@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="70.7pt" viewBox="0 0 302.16 70.7">
 <!-- figure s2-len-not-zero from figs/S2/s2-len-not-zero.py, function not_zero; fig:len-not-zero -->
-<metadata id="m3-figure">{"name": "s2-len-not-zero", "source": "figs/S2/s2-len-not-zero.py", "function": "not_zero", "labels": ["fig:len-not-zero"], "sha256": "a1b75279efc382993c27ead769845bf928d027abf131b57f502392826fbdd9b0"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-not-zero", "source": "figs/S2/s2-len-not-zero.py", "function": "not_zero", "labels": ["fig:len-not-zero"], "sha256": "dfa69767382360aba0e4f66fe4cc7639d6d2dd03f85f41c75e53458bc89a15d5", "alt": "A ruler from 0 to 10 with a short pencil on it; the pencil's end is at the 3 and its tip at the 8. Above the pencil, 5 small hops numbered 1 to 5 go from one centimetre to the next, from 3 to 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

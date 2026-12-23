@@ -81,7 +81,7 @@ Trung bình là $t / \mu = 43.8$, và độ lệch chuẩn là $\sqrt{t/4} = \sq
 :::
 
 ::: solution exr:renw-finite-zero
-1. Vì $X \ge 0$ và $\mathbb{P}(X = 0) < 1$ nên $e^{-X} \le 1$, với bất đẳng thức chặt xảy ra với xác suất dương, do đó $q < 1$. Phần còn lại của chứng minh không dùng $X > 0$.
+1. Vì $X \ge 0$ và $\mathbb{P}(X = 0) < 1$ nên $e^{-X} \le 1$, với bất đẳng thức ngặt xảy ra với xác suất dương, do đó $q < 1$. Phần còn lại của chứng minh không dùng $X > 0$.
 2. Bất đẳng thức $N_0 \ge n$ có nghĩa là $S_n = 0$, tức là $X_1 = \cdots = X_n = 0$, với xác suất $r^n$. Vậy $U(0) = \sum_{n \ge 1} r^n = \frac{r}{1 - r}$.
 :::
 

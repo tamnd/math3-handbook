@@ -45,7 +45,7 @@ Chương 6 sẽ vẽ một hình thứ hai bên cạnh các trường con: các 
 
 ## Điểm bất động của một lũy thừa của một ánh xạ
 
-Trường con $\mathbb{F}_{p^m}$ là tập các điểm cố định bởi ánh xạ $a \mapsto a^{p^m}$. Tập các điểm bất động có nghĩa với mọi $m$, không chỉ với các ước của $n$.
+Trường con $\mathbb{F}_{p^m}$ là tập các điểm bất động của ánh xạ $a \mapsto a^{p^m}$. Tập các điểm bất động có nghĩa với mọi $m$, không chỉ với các ước của $n$.
 
 ::: example ex:ffld-fixed-points (Các điểm bất động của a ↦ a^(2^m) trong trường có 4096 phần tử)
 Trong $\mathbb{F}_{2^{12}}$, các nghiệm của $a^{2^5} = a$ là các nghiệm của $x^{32} - x$ nằm trong trường. Chúng là các điểm bất động của đồng cấu $\operatorname{Fr}^5$, nên chúng tạo thành một trường con $E$. Cả $\operatorname{Fr}^5$ và $\operatorname{Fr}^{12}$ đều là ánh xạ đồng nhất trên $E$, và $1 = 5 \cdot 5 - 2 \cdot 12$. Vậy $\operatorname{Fr} = (\operatorname{Fr}^5)^5 \circ (\operatorname{Fr}^{12})^{-2}$ cũng là ánh xạ đồng nhất trên $E$. Do đó $E = \mathbb{F}_2$, và chỉ có $0$ và $1$ thỏa $a^{32} = a$. Tổng quát, các nghiệm của $a^{2^m} = a$ trong $\mathbb{F}_{2^{12}}$ tạo thành $\mathbb{F}_{2^{\gcd(m, 12)}}$. Gói `gf` đếm chúng với $m = 1, 2, 3, 4, 5, 6, 8$ và $12$.

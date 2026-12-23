@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="146.16pt" viewBox="0 0 378.1 146.16">
 <!-- figure a1-volume-scaling from figs/A1/a1-volume-scaling.py, function scaling; fig:volume-scaling -->
-<metadata id="m3-figure">{"name": "a1-volume-scaling", "source": "figs/A1/a1-volume-scaling.py", "function": "scaling", "labels": ["fig:volume-scaling"], "sha256": "d689dd2de6d0d9ac286873c259e82d5c332bdd46b52f59104834d7910d14fcff"}</metadata>
+<metadata id="m3-figure">{"name": "a1-volume-scaling", "source": "figs/A1/a1-volume-scaling.py", "function": "scaling", "labels": ["fig:volume-scaling"], "sha256": "cf09ef0391535d6038a60668d94e1a7c323f02cbe2fc13d36f6375e4cc1e0f51", "alt": "(a) A square grid, the shaded unit disk at the origin, and a grey unit square marked 1 in its upper right quarter. (b) A slanted grid, a shaded tilted ellipse at the origin, and a grey parallelogram marked 2.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.84pt" height="130pt" viewBox="0 0 315.84 130">
 <!-- figure s16-cns-perp-parallel from figs/S16/s16-cns-figs.py, function perp_parallel; fig:cns-perp-parallel -->
-<metadata id="m3-figure">{"name": "s16-cns-perp-parallel", "source": "figs/S16/s16-cns-figs.py", "function": "perp_parallel", "labels": ["fig:cns-perp-parallel"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-perp-parallel", "source": "figs/S16/s16-cns-figs.py", "function": "perp_parallel", "labels": ["fig:cns-perp-parallel"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "(a) Đường thẳng l, P ở trên; một cung tâm P cắt l tại A và B, các cung nhỏ cắt nhau tại Q ở dưới, PQ vuông góc với l tại F. (b) Hai đường thẳng l và n, n qua P; m vuông góc với l tại F và với n tại P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

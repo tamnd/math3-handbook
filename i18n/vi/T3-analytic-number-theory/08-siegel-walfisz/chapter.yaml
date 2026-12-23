@@ -1,0 +1,9 @@
+title: "Định lý Siegel và định lý Siegel-Walfisz"
+budget: 26
+concepts: [siegel-theorem-l-functions, ineffective-constant, siegel-walfisz-theorem]
+figures: [t3-ansg-opening, t3-ansg-ranges, t3-ansg-bad-term, t3-ansg-four-factors, t3-ansg-two-cases, t3-ansg-class-number, t3-ansg-prime-squarefree, t3-ansg-least-prime, t3-ansg-l-one]
+sources: [davenport2000, montgomeryvaughan2007, iwanieckowalski2004, siegel1935, walfisz1936, estermann1948, tatuzawa1951, goldfeld1976]
+source: content/T3-analytic-number-theory/08-siegel-walfisz/chapter.yaml
+source_hash: "18967eda"
+translator: agent
+reviewed_by: ""

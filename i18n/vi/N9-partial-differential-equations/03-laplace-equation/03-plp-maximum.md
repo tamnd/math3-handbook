@@ -85,7 +85,7 @@ $$ w(x) \le w_\varepsilon(x) \le \max_{\partial U} w_\varepsilon \le \max_{\part
 Cho $\varepsilon \to 0$.
 :::
 
-::: proposition prop:plp-bound (So sánh, và một chặn bằng hàm bậc hai) {lean="none: needs the weak maximum principle for the Laplacian on R^n, which Mathlib does not have"}
+::: proposition prop:plp-bound (So sánh, và một cận bằng hàm bậc hai) {lean="none: needs the weak maximum principle for the Laplacian on R^n, which Mathlib does not have"}
 Cho $U$ bị chặn, mở và khác rỗng. Cho $u$ và $v$ lớp $C^2$ trên $U$ và liên tục trên $\bar U$.
 
 1. Nếu $-\Delta u \le -\Delta v$ trên $U$ và $u \le v$ trên $\partial U$ thì $u \le v$ trên $U$.

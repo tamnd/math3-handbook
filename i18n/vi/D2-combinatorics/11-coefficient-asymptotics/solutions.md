@@ -27,9 +27,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:acf-saddle-bound
-1. $a(r) = 2nr/(1 + r) = n$ cho $r = 1$, và chặn là $4^n$. Khi $n = 5$ chặn bằng 1024, so với $\binom{10}{5} = 252$.
-2. $a(r) = r/(1 - r)$, và điểm yên ngựa là $r = n/(n + 1)$. Chặn là $(n + 1)(1 + 1/n)^n < e(n + 1)$, cho giá trị thật 1.
-3. $r_3 \approx 1.05$, và chặn là $6 \, e^{3/r_3 - 1}/r_3^3 \approx 33.2$, so với $B_3 = 5$.
+1. $a(r) = 2nr/(1 + r) = n$ cho $r = 1$, và cận là $4^n$. Khi $n = 5$ cận bằng 1024, so với $\binom{10}{5} = 252$.
+2. $a(r) = r/(1 - r)$, và điểm yên ngựa là $r = n/(n + 1)$. Cận là $(n + 1)(1 + 1/n)^n < e(n + 1)$, cho giá trị thật 1.
+3. $r_3 \approx 1.05$, và cận là $6 \, e^{3/r_3 - 1}/r_3^3 \approx 33.2$, so với $B_3 = 5$.
 :::
 
 ::: answer chk:acf-saddle-point-link
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:acf-partitions
-1. Chặn trên là $e^{\pi\sqrt{20/3}} \approx 3333$, và chặn dưới $e^{2\sqrt{10} - 2\log 10 - 6} \approx 0.014$ là tầm thường. Cả hai đều đúng với $p(10) = 42$.
+1. Cận trên là $e^{\pi\sqrt{20/3}} \approx 3333$, và cận dưới $e^{2\sqrt{10} - 2\log 10 - 6} \approx 0.014$ là tầm thường. Cả hai đều đúng với $p(10) = 42$.
 2. Công thức cho $e^{\pi\sqrt{10/3}}/(20\sqrt3) \approx 8.94$, nên tỉ số khoảng $1.28$.
 3. Công thức cho khoảng $2.44 \cdot 10^{31}$, nên $p(1000)$ có 32 chữ số.
 :::
@@ -66,8 +66,8 @@ reviewed_by: ""
 :::
 
 ::: solution exr:acf-factorial-bound
-1. Khi $n = 10$, ba chặn là $e^5/5^{10} \approx 1.5 \cdot 10^{-5}$, $e^{10}/10^{10} \approx 2.2 \cdot 10^{-6}$ và $e^{20}/20^{10} \approx 4.7 \cdot 10^{-5}$, so với $1/10! \approx 2.8 \cdot 10^{-7}$. Điểm yên ngựa $r = n$ là tốt nhất.
-2. $2^n/n! \le e^{2r}/r^n$, và $a(r) = 2r = n$ cho $r = n/2$ và chặn $(2e/n)^n$.
+1. Khi $n = 10$, ba cận là $e^5/5^{10} \approx 1.5 \cdot 10^{-5}$, $e^{10}/10^{10} \approx 2.2 \cdot 10^{-6}$ và $e^{20}/20^{10} \approx 4.7 \cdot 10^{-5}$, so với $1/10! \approx 2.8 \cdot 10^{-7}$. Điểm yên ngựa $r = n$ là tốt nhất.
+2. $2^n/n! \le e^{2r}/r^n$, và $a(r) = 2r = n$ cho $r = n/2$ và cận $(2e/n)^n$.
 3. $\binom{m}{n} \le (1 + r)^m / r^n \le e^{mr}/r^n$, và $r = n/m$ cho $e^n (m/n)^n$.
 :::
 
@@ -92,13 +92,13 @@ reviewed_by: ""
 ::: solution exr:acf-bell-bound
 1. Với $r = \log n$, $e^{e^r - 1} = e^{n - 1}$, và $r^n = (\log n)^n$.
 2. $n! \le e \, n^{n+1} e^{-n}$, nên $B_n \le e \, n^{n+1} e^{-n} e^{n - 1}/(\log n)^n = n(n/\log n)^n$.
-3. Khi $n = 10$ chặn khoảng $2.4 \cdot 10^7$, so với $115975$, và chặn tại điểm yên ngựa khoảng $1.6 \cdot 10^6$.
+3. Khi $n = 10$ cận khoảng $2.4 \cdot 10^7$, so với $115975$, và cận tại điểm yên ngựa khoảng $1.6 \cdot 10^6$.
 :::
 
 ::: solution exr:acf-motzkin-growth
 1. Số các từ độ dài $n$ trên $U$, $F$ và $D$ là $3^n$.
 2. Theo @ex:acf-catalan-growth, $C_k \ge 4^k/\bigl((k + 1)(2k + 1)\bigr) \ge 4^k/(n + 1)^2$ với $2k \le n$. Vậy $M_n \ge \sum_k \binom{n}{2k} 4^k/(n + 1)^2 = \bigl(3^n + (-1)^n\bigr)/\bigl(2(n + 1)^2\bigr)$. Đồng nhất thức là $\bigl((1 + 2)^n + (1 - 2)^n\bigr)/2$.
-3. Căn bậc $n$ của cả hai chặn đều dần tới 3. @ex:acf-motzkin tìm ra thừa số $n^{-3/2}$ mà các chặn để ngỏ.
+3. Căn bậc $n$ của cả hai cận đều dần tới 3. @ex:acf-motzkin tìm ra thừa số $n^{-3/2}$ mà các cận để ngỏ.
 :::
 
 ::: hint exr:acf-saddle-variance

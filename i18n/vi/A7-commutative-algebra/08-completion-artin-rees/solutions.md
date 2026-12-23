@@ -63,7 +63,7 @@ Modulo $5$ các nghiệm là $2$ và $3$, modulo $25$ là $7$ và $18$, và modu
 :::
 
 ::: solution exr:acmp-geometric
-Trong $(1 - x)(1 + x + x^2 + \cdots)$, hạng tử hằng là $1$, và với $n \ge 1$ hệ số của $x^n$ là $1 - 1 = 0$. Vậy nghịch đảo là $\sum x^n$. Tương tự, $(1 - 2x)\sum 2^nx^n = 1$, vì hệ số của $x^n$ là $2^n - 2 \cdot 2^{n-1} = 0$.
+Trong $(1 - x)(1 + x + x^2 + \cdots)$, hạng tử tự do là $1$, và với $n \ge 1$ hệ số của $x^n$ là $1 - 1 = 0$. Vậy nghịch đảo là $\sum x^n$. Tương tự, $(1 - 2x)\sum 2^nx^n = 1$, vì hệ số của $x^n$ là $2^n - 2 \cdot 2^{n-1} = 0$.
 :::
 
 ::: solution exr:acmp-six
@@ -106,7 +106,7 @@ Giả sử $I^m = 0$. Với $n \ge m$ ta có $M/I^nM = M$, và các ánh xạ gi
 Ánh xạ $\varphi$ gửi $\sum a_nx^n$ đến tổng hội tụ $\sum a_np^n$.
 
 1. Một số nguyên $p$-adic với các chữ số $c_n$ là $\varphi(\sum c_nx^n)$.
-2. Đặt $S_n = a_0 + a_1p + \dots + a_np^n$. Khi đó $S_n \equiv \varphi(f) = 0$ modulo $p^{n+1}\mathbb{Z}_p$. Một số nguyên có lớp trong $\mathbb{Z}/p^{n+1}$ bằng $0$ thì chia hết cho $p^{n+1}$, nên $g_n = -S_n/p^{n+1}$ là một số nguyên. Đặt $g = \sum g_nx^n$. Hạng tử hằng của $(x - p)g$ là $-pg_0 = S_0 = a_0$. Với $n \ge 1$, hệ số của $x^n$ là
+2. Đặt $S_n = a_0 + a_1p + \dots + a_np^n$. Khi đó $S_n \equiv \varphi(f) = 0$ modulo $p^{n+1}\mathbb{Z}_p$. Một số nguyên có lớp trong $\mathbb{Z}/p^{n+1}$ bằng $0$ thì chia hết cho $p^{n+1}$, nên $g_n = -S_n/p^{n+1}$ là một số nguyên. Đặt $g = \sum g_nx^n$. Hạng tử tự do của $(x - p)g$ là $-pg_0 = S_0 = a_0$. Với $n \ge 1$, hệ số của $x^n$ là
 $$ g_{n-1} - pg_n = \frac{-S_{n-1} + S_n}{p^n} = a_n . $$
 Vậy $f = (x - p)g$. Hạt nhân của $\varphi$ là $(x - p)$, và $\varphi$ là toàn ánh.
 :::
@@ -140,7 +140,7 @@ Vậy $f = (x - p)g$. Hạt nhân của $\varphi$ là $(x - p)$, và $\varphi$ l
 ::: solution exr:acmp-cohen
 1. Một số nguyên khác không có ảnh khác không trong $k$, nên nó nằm ngoài $\mathfrak{m}$ và khả nghịch trong $A$. Vậy $\mathbb{Q} \subseteq A$. Hợp của một dây chuyền các trường con là một trường con, nên theo bổ đề Zorn có một trường con tối đại $K$. Ánh xạ $K \to k$ là đơn ánh. Gọi $\bar{K}$ là ảnh của nó.
 2. Giả sử $\bar{u} \in k$ siêu việt trên $\bar{K}$, và gọi $u \in A$ là một phần tử nâng của nó. Với một $P \in K[X]$ khác không, ảnh của $P(u)$ trong $k$ là $\bar{P}(\bar{u}) \neq 0$, nên $P(u)$ khả nghịch trong $A$. Khi đó $A$ chứa trường các thương của $K[u]$, một trường con lớn hơn $K$. Điều này mâu thuẫn với cách chọn $K$.
-3. Cho $\bar{u} \in k$. Theo bước 2, nó có một đa thức tối tiểu $\bar{f}$ trên $\bar{K}$. Gọi $f \in K[X]$ là đa thức đơn khởi tương ứng với nó. Trong đặc số $0$, đa thức bất khả quy $\bar{f}$ là tách được, nên $\bar{f}'(\bar{u}) \neq 0$. Với một phần tử nâng $u$ của $\bar{u}$, điều này nghĩa là $f(u) \in \mathfrak{m}$ và $f'(u) \notin \mathfrak{m}$. Theo @prop:acmp-hensel, có một $b \in A$ với $f(b) = 0$ và $b \equiv u \pmod{\mathfrak{m}}$. Vì $f$ bất khả quy trên $K$, $K[X]/(f)$ là một trường, và nó ánh xạ đẳng cấu lên $K[b]$. Vậy $K[b]$ là một trường con của $A$ chứa $K$, và $K[b] = K$ theo tính tối đại. Khi đó $b \in K$ có ảnh là $\bar{u}$. Vậy $K \to k$ là một đẳng cấu.
+3. Cho $\bar{u} \in k$. Theo bước 2, nó có một đa thức tối tiểu $\bar{f}$ trên $\bar{K}$. Gọi $f \in K[X]$ là đa thức monic tương ứng với nó. Trong đặc số $0$, đa thức bất khả quy $\bar{f}$ là tách được, nên $\bar{f}'(\bar{u}) \neq 0$. Với một phần tử nâng $u$ của $\bar{u}$, điều này nghĩa là $f(u) \in \mathfrak{m}$ và $f'(u) \notin \mathfrak{m}$. Theo @prop:acmp-hensel, có một $b \in A$ với $f(b) = 0$ và $b \equiv u \pmod{\mathfrak{m}}$. Vì $f$ bất khả quy trên $K$, $K[X]/(f)$ là một trường, và nó ánh xạ đẳng cấu lên $K[b]$. Vậy $K[b]$ là một trường con của $A$ chứa $K$, và $K[b] = K$ theo tính tối đại. Khi đó $b \in K$ có ảnh là $\bar{u}$. Vậy $K \to k$ là một đẳng cấu.
 4. Cho $F = \sum c_\alpha x^\alpha$ với $c_\alpha \in K$. Phần bậc $m$ nhận giá trị trong $\mathfrak{m}^m$ tại $x_i = a_i$, nên tổng của các giá trị này tồn tại trong vành đầy đủ $A$. Theo modulo $\mathfrak{m}^m$, chỉ các hạng tử bậc nhỏ hơn $m$ là đáng kể, nên ánh xạ bảo toàn tổng và tích. Về tính toàn ánh, cho $a \in A$. Vì $K \to A/\mathfrak{m}$ là toàn ánh, $A = K + \mathfrak{m}$. Một phần tử của $\mathfrak{m}^m$ là một tổng các tích $b\,a_1^{\alpha_1} \cdots a_n^{\alpha_n}$ với $b \in A$ và $\alpha_1 + \dots + \alpha_n = m$. Viết $b \in K + \mathfrak{m}$, ta thấy rằng phần tử đó bằng $G_m(a_1, \dots, a_n)$ modulo $\mathfrak{m}^{m+1}$ với một dạng $G_m$ bậc $m$ trên $K$. Bắt đầu với $a$, lần lượt chọn $G_0, G_1, \dots$ sao cho $a - \sum_{j \le m} G_j(a_1, \dots, a_n) \in \mathfrak{m}^{m+1}$. Khi đó $\sum G_j$ có ảnh là $a$, vì $\bigcap \mathfrak{m}^m = 0$. Với $J$ là hạt nhân và $K \cong k$, ta được $A \cong k[[x_1, \dots, x_n]]/J$.
 :::
 

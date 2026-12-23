@@ -64,7 +64,7 @@ Cho $m \colon X \to Y$ là đơn ánh, và giả sử $m \circ g = m \circ h$. K
 
 1. trong $\mathsf{Set}$ và $\mathsf{Top}$, $T$ là một tập hay một không gian một điểm, và $g$, $h$ là các ánh xạ hằng với giá trị $x$, $x'$;
 2. trong $\mathsf{Grp}$ và $\mathsf{Ab}$, $T = \mathbb{Z}$, với $g(n) = x^n$ và $h(n) = x'^n$, viết là $nx$ và $nx'$ trong ký hiệu cộng;
-3. trong $\mathsf{Ring}$, $T = \mathbb{Z}[t]$, với $g$ và $h$ là các phép thế giá trị tại $x$ và tại $x'$ (A4, @prop:pring-universal; chứng minh vẫn đúng khi đích không giao hoán, vì ảnh của $\mathbb{Z}$ giao hoán với mọi phần tử);
+3. trong $\mathsf{Ring}$, $T = \mathbb{Z}[t]$, với $g$ và $h$ là các phép lấy giá trị tại $x$ và tại $x'$ (A4, @prop:pring-universal; chứng minh vẫn đúng khi đích không giao hoán, vì ảnh của $\mathbb{Z}$ giao hoán với mọi phần tử);
 4. trong $\mathsf{Vect}_K$ và $\mathsf{Mod}_R$, $T$ là $K$ hoặc $R$, với $g(\lambda) = \lambda x$ và $h(\lambda) = \lambda x'$.
 
 Khi đó $g \neq h$, nên $m \circ g \neq m \circ h$. Hai ánh xạ này biến phần tử sinh của $T$ thành $m(x)$ và $m(x')$, và chúng được xác định bởi giá trị đó. Vậy $m(x) \neq m(x')$.

@@ -58,13 +58,13 @@ Vậy $f$ dần tới 0 dọc mỗi đường thẳng qua gốc tọa độ. Tuy
 Các giá trị của $f(x, y) = x y^2 / (x^2 + y^4)$ tại các điểm $(t, mt)$ của ba đường thẳng, với $m = 1/2, 1, 2$, như các hàm của $t$. Mỗi đường cong dần tới 0 khi $t \to 0$, và mỗi đường có giá trị lớn nhất $1/2$. Tại các điểm $(t^2, t)$ của parabol $x = y^2$, giá trị bằng $1/2$ với mỗi $t \ne 0$.
 :::
 
-Để chứng minh một giới hạn tồn tại, hãy chặn hàm bởi một biểu thức dần tới 0. Với $g(x, y) = x^2 y / (x^2 + y^2)$ ta có $x^2 \le x^2 + y^2$, nên $|g(x, y)| \le |y| \le \lVert (x, y) \rVert$. Do đó $\lim_{(x, y) \to (0, 0)} g(x, y) = 0$, với $\delta = \varepsilon$. Tọa độ cực $x = r\cos\theta$, $y = r\sin\theta$ thường cho một chặn như vậy: ở đây $g = r \cos^2\theta \sin\theta$, và $|g| \le r$.
+Để chứng minh một giới hạn tồn tại, hãy chặn hàm bởi một biểu thức dần tới 0. Với $g(x, y) = x^2 y / (x^2 + y^2)$ ta có $x^2 \le x^2 + y^2$, nên $|g(x, y)| \le |y| \le \lVert (x, y) \rVert$. Do đó $\lim_{(x, y) \to (0, 0)} g(x, y) = 0$, với $\delta = \varepsilon$. Tọa độ cực $x = r\cos\theta$, $y = r\sin\theta$ thường cho một cận như vậy: ở đây $g = r \cos^2\theta \sin\theta$, và $|g| \le r$.
 
 ## Tập mở và hàm liên tục
 
 Các hàm liên tục cho một cách nhanh để chứng minh một tập là mở hoặc đóng.
 
-::: proposition prop:top-preimages (Tạo ảnh của tập mở và tập đóng)
+::: proposition prop:top-preimages (Nghịch ảnh của tập mở và tập đóng)
 Cho $\mathbf{f} \colon \mathbb{R}^n \to \mathbb{R}^m$ liên tục. Nếu $U \subseteq \mathbb{R}^m$ là mở, thì $\mathbf{f}^{-1}(U) = \{\mathbf{x} : \mathbf{f}(\mathbf{x}) \in U\}$ là mở. Nếu $F \subseteq \mathbb{R}^m$ là đóng, thì $\mathbf{f}^{-1}(F)$ là đóng.
 :::
 

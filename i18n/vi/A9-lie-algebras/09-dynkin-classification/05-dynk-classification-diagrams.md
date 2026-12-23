@@ -42,7 +42,7 @@ Nếu không có chỗ nào, mọi đỉnh có nhiều nhất hai đỉnh kề v
 $$ u = \sum_{i=1}^{p} iu_i, \qquad v = \sum_{i=1}^{q} iv_i . $$
 Vì $2(u_i, u_{i+1}) = -1$, ta có
 $$ (u, u) = \sum_{i=1}^{p} i^2 - \sum_{i=1}^{p-1} i(i + 1) = p^2 - \sum_{i=1}^{p-1} i = \frac{p(p + 1)}{2} . $$ {#eq:dynk-arm-length}
-Cũng như vậy $(v, v) = q(q + 1)/2$. Chỉ $u_p$ và $v_q$ được nối, với $(u_p, v_q)^2 = \tfrac12$. Vậy $(u, v)^2 = p^2q^2/2$. Các vectơ $u$ và $v$ độc lập tuyến tính, nên bất đẳng thức Cauchy-Schwarz (@thm:orth-cauchy-schwarz) là chặt:
+Cũng như vậy $(v, v) = q(q + 1)/2$. Chỉ $u_p$ và $v_q$ được nối, với $(u_p, v_q)^2 = \tfrac12$. Vậy $(u, v)^2 = p^2q^2/2$. Các vectơ $u$ và $v$ độc lập tuyến tính, nên bất đẳng thức Cauchy-Schwarz (@thm:orth-cauchy-schwarz) là ngặt:
 $$ \frac{p^2q^2}{2} < \frac{p(p + 1)}{2} \cdot \frac{q(q + 1)}{2} . $$
 Ta chia cho $pq/4$ và được $2pq < (p + 1)(q + 1)$. Điều này tương đương với $(p - 1)(q - 1) < 2$. Vậy $p = 1$, hoặc $q = 1$, hoặc $p = q = 2$. Trong hai trường hợp đầu cạnh kép nằm ở một đầu của xích, như trong $B_n$ và $C_n$. Trong trường hợp cuối đồ thị là đồ thị của $F_4$.
 

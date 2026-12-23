@@ -23,7 +23,11 @@ def sticks(c, bundles, loose, new=0):
     return n
 
 
-@figure("s2-carry-opening", size=(FULL, 1.7), panels=2, ratios=(1.25, 1))
+ALT = ("(a) 6 bundles of ten sticks, each tied with a band, and 13 loose sticks. (b) 7 bundles, the last one white, "
+       "and 3 loose sticks.")
+
+
+@figure("s2-carry-opening", size=(FULL, 1.7), panels=2, ratios=(1.25, 1), alt=ALT)
 def opening(a, b):
     kid(a)
     kid(b)

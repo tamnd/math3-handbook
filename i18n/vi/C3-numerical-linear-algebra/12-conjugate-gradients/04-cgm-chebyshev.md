@@ -68,9 +68,9 @@ Với $y > 1$, dấu của $\ell_j(y) = \prod_{i \ne j} (y - y_i)/(y_j - y_i)$ l
 
 Bất đẳng thức $P(y) \le T_k(y)$ với $y \ge 1$ là trường hợp đạo hàm cấp không của một định lý trong Mathlib về đạo hàm của các đa thức bị chặn. @exr:cgm-lean suy ra nó trong Lean.
 
-## Chặn cho CG
+## Cận cho CG
 
-::: corollary cor:cgm-kappa-bound (Chặn Chebyshev cho CG)
+::: corollary cor:cgm-kappa-bound (Cận Chebyshev cho CG)
 Cho $A$ đối xứng xác định dương với các trị riêng biên $\lambda_1$ và $\lambda_n$, $\kappa = \lambda_n / \lambda_1 > 1$, và $\sigma$ như trong @eq:cgm-sigma. Khi đó
 $$ \lVert e_k \rVert_A \le \frac{2}{\sigma^{k} + \sigma^{-k}} \lVert e_0 \rVert_A \le 2 \sigma^{k} \lVert e_0 \rVert_A . $$ {#eq:cgm-bound}
 :::
@@ -79,11 +79,11 @@ $$ \lVert e_k \rVert_A \le \frac{2}{\sigma^{k} + \sigma^{-k}} \lVert e_0 \rVert_
 Áp dụng @eq:cgm-ek với $[a, b] = [\lambda_1, \lambda_n]$ và @thm:cgm-chebyshev-minmax. Bất đẳng thức thứ hai bỏ $\sigma^{k}$ khỏi mẫu số.
 :::
 
-Đây là @thm:itm-cg-chebyshev của C1 với hằng số tốt nhất của nó. Theo @thm:cgm-chebyshev-minmax, không lập luận nào chỉ dùng khoảng $[\lambda_1, \lambda_n]$ có thể cho một chặn nhỏ hơn. Dạng thứ nhất nhỏ hơn $2\sigma^{k}$ một thừa số $1 + \sigma^{2k}$, điều chỉ có ý nghĩa ở những bước đầu.
+Đây là @thm:itm-cg-chebyshev của C1 với hằng số tốt nhất của nó. Theo @thm:cgm-chebyshev-minmax, không lập luận nào chỉ dùng khoảng $[\lambda_1, \lambda_n]$ có thể cho một cận nhỏ hơn. Dạng thứ nhất nhỏ hơn $2\sigma^{k}$ một thừa số $1 + \sigma^{2k}$, điều chỉ có ý nghĩa ở những bước đầu.
 
 ## Đếm số bước
 
-Cần bao nhiêu bước để đưa chặn xuống dưới một sai số cho phép $\varepsilon$?
+Cần bao nhiêu bước để đưa cận xuống dưới một sai số cho phép $\varepsilon$?
 
 ::: proposition prop:cgm-steps (Số bước cho một sai số cho phép)
 Nếu $k \ge \tfrac12 (\sqrt{\kappa} + 1) \ln(2 / \varepsilon)$ thì $2 \sigma^{k} \le \varepsilon$.
@@ -93,18 +93,18 @@ Nếu $k \ge \tfrac12 (\sqrt{\kappa} + 1) \ln(2 / \varepsilon)$ thì $2 \sigma^{
 Viết $\sigma = 1 - t$ với $t = 2/(\sqrt{\kappa} + 1)$. Vì $\ln(1 - t) \le -t$, ta được $\sigma^{k} \le e^{-k t} \le \varepsilon / 2$.
 :::
 
-Với $\kappa = 100$ và $\varepsilon = 10^{-6}$, ta có $\sigma = 9/11$ và quy tắc đòi 80 bước. Bản thân chặn $2\sigma^{k}$ đã nằm dưới $10^{-6}$ từ bước 73, vì $\ln(11/9) = 0.2007$ lớn hơn $t = 2/11$. Quy tắc này đơn giản và an toàn, và thông điệp của nó là số bước tăng như $\sqrt{\kappa}$.
+Với $\kappa = 100$ và $\varepsilon = 10^{-6}$, ta có $\sigma = 9/11$ và quy tắc đòi 80 bước. Bản thân cận $2\sigma^{k}$ đã nằm dưới $10^{-6}$ từ bước 73, vì $\ln(11/9) = 0.2007$ lớn hơn $t = 2/11$. Quy tắc này đơn giản và an toàn, và thông điệp của nó là số bước tăng như $\sqrt{\kappa}$.
 
-::: algorithm alg:cgm-chebyshev-bound (Chặn Chebyshev và số bước)
+::: algorithm alg:cgm-chebyshev-bound (Cận Chebyshev và số bước)
 1. $\sigma \leftarrow (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$, $\ s \leftarrow \sigma^{k}$
-2. chặn $\leftarrow 2 s / (1 + s^{2})$
+2. cận $\leftarrow 2 s / (1 + s^{2})$
 3. số bước $\leftarrow \lceil \tfrac12 (\sqrt{\kappa} + 1) \ln(2/\varepsilon) \rceil$
 :::
 
 Các hàm Go `ChebyshevBound` và `Steps` tính các đại lượng này, và `BoundSteps` tìm $k$ đầu tiên với $2\sigma^{k} \le \varepsilon$. Phương pháp đường dốc nhất giảm chuẩn năng lượng theo thừa số $(\kappa - 1)/(\kappa + 1)$ mỗi bước trong trường hợp xấu nhất (@sec:itm-descent), nên số bước của nó tăng như $\kappa$. @fig:cgm-rate so sánh hai phương pháp.
 
 ::: figure fig:cgm-rate {fig=c3-cgm-rate width=0.85}
-(a) Các tốc độ $\sigma$ của CG và $(\kappa - 1)/(\kappa + 1)$ của phương pháp đường dốc nhất theo $\kappa$. (b) Số bước để đạt $10^{-6}$ cho bởi @prop:cgm-steps với CG và cho bởi chặn với phương pháp đường dốc nhất: 80 với CG và 691 với phương pháp đường dốc nhất khi $\kappa = 100$, và 733 và 69078 khi $\kappa = 10^{4}$.
+(a) Các tốc độ $\sigma$ của CG và $(\kappa - 1)/(\kappa + 1)$ của phương pháp đường dốc nhất theo $\kappa$. (b) Số bước để đạt $10^{-6}$ cho bởi @prop:cgm-steps với CG và cho bởi cận với phương pháp đường dốc nhất: 80 với CG và 691 với phương pháp đường dốc nhất khi $\kappa = 100$, và 733 và 69078 khi $\kappa = 10^{4}$.
 :::
 
 ## Đa thức Chebyshev trong N3 {#sec:cgm-link-n3 link=N3}

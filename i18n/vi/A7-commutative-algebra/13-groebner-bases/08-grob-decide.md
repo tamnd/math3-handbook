@@ -26,7 +26,7 @@ Mệnh đề này đúng trên mọi trường. Nó quyết định $f$ có tri�
 $$ S(f_1, f_2) = y f_1 + x f_2 = x , \qquad S(x, f_2) = y \cdot x + f_2 = 1 . $$
 Thế đẳng thức thứ nhất vào đẳng thức thứ hai:
 $$ 1 = y^2 f_1 + (1 + xy) f_2 . $$
-Đây là chứng chỉ của @ex:nlst-degree với $d = 2$. Ta không cần chặn nào cho bậc, nên phương pháp này thay thế việc tìm kiếm của @alg:nlst-certificate. Hãy xem $y$ là biến mới $t$. Khi đó cùng tính toán ấy cho thấy $x \in \operatorname{rad}((x^2))$.
+Đây là chứng chỉ của @ex:nlst-degree với $d = 2$. Ta không cần cận nào cho bậc, nên phương pháp này thay thế việc tìm kiếm của @alg:nlst-certificate. Hãy xem $y$ là biến mới $t$. Khi đó cùng tính toán ấy cho thấy $x \in \operatorname{rad}((x^2))$.
 
 ## Giao và thương
 
@@ -46,7 +46,7 @@ Vậy $(x) \cap (x^2, y) = (x^2, xy)$, một phân tích nguyên sơ của Chư�
 
 ## Chi phí
 
-Khẳng định của @thm:grob-algorithm không cho chặn nào cho số bước, và cơ sở có thể lớn hơn nhiều so với dữ liệu vào. Theo lex, @exr:grob-mayr-meyer có các phần tử sinh bậc $d$ mà cơ sở của chúng có một phần tử bậc $d^{n - 1}$. Chặn tổng quát của Hermann cho tính thuộc iđêan là hàm mũ kép theo $n$. Ta đã thấy nó cho các chứng chỉ trong @eq:nlst-hermann.
+Khẳng định của @thm:grob-algorithm không cho cận nào cho số bước, và cơ sở có thể lớn hơn nhiều so với dữ liệu vào. Theo lex, @exr:grob-mayr-meyer có các phần tử sinh bậc $d$ mà cơ sở của chúng có một phần tử bậc $d^{n - 1}$. Cận tổng quát của Hermann cho tính thuộc iđêan là hàm mũ kép theo $n$. Ta đã thấy nó cho các chứng chỉ trong @eq:nlst-hermann.
 
 Một phương pháp tốt hơn có thể tránh được điều này không? Mayr và Meyer được ghi nhận là những người đưa ra câu trả lời phủ định [@mayrmeyer1982]. Với các số nguyên $n, d \ge 2$, họ đưa ra một iđêan có các phần tử sinh bậc không quá $cd$ với không quá $cn$ biến, trong đó $c$ là một hằng số. Có một phần tử của iđêan mà mọi cách viết nó thành tổ hợp của các phần tử sinh đều cần hệ số có bậc là hàm mũ kép theo $n$. Ta phát biểu điều này như [@swanson2003] thuật lại, và không chứng minh nó. Vậy tính thuộc iđêan quyết định được, nhưng không có thuật toán nhanh nào viết ra được các hệ số trong mọi trường hợp. Nhiều iđêan dùng trong thực tế còn xa trường hợp xấu nhất này. Chọn thứ tự tốt sẽ có ích, và grevlex thường cho các cơ sở nhỏ.
 

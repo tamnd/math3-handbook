@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.24pt" height="151.15pt" viewBox="0 0 377.24 151.15">
 <!-- figure g8-rgeo-shooting from figs/G8/g8-rgeo-shooting.py, function picture; fig:rgeo-shooting -->
-<metadata id="m3-figure">{"name": "g8-rgeo-shooting", "source": "figs/G8/g8-rgeo-shooting.py", "function": "picture", "labels": ["fig:rgeo-shooting"], "sha256": "fb6d405585418837926aeb09cfc8a285e360de2b3bc163df6337766f70d3c49e", "alt": "On the left an ellipsoid with four curves from a point p. The first ends far from the point q, the others end closer and closer, and the last one ends at q. On the right the same curves in the coordinates."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rgeo-shooting", "source": "figs/G8/g8-rgeo-shooting.py", "function": "picture", "labels": ["fig:rgeo-shooting"], "sha256": "457d381f0b9b888ea82f35c82a73c6b25a329ea0864df299112af7f5abafb8ca", "alt": "On the left an ellipsoid with four curves from a point p. The first ends far from the point q, the others end closer and closer, and the last one ends at q. On the right the same curves in the coordinates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

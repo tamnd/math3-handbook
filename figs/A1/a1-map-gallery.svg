@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="60.37pt" viewBox="0 0 378.1 60.37">
 <!-- figure a1-map-gallery from figs/A1/a1-map-gallery.py, function gallery; fig:map-gallery -->
-<metadata id="m3-figure">{"name": "a1-map-gallery", "source": "figs/A1/a1-map-gallery.py", "function": "gallery", "labels": ["fig:map-gallery"], "sha256": "f20dc76f2eef9af177f9865d1bdba5f35ef954536044a1a998c6c64199315c67"}</metadata>
+<metadata id="m3-figure">{"name": "a1-map-gallery", "source": "figs/A1/a1-map-gallery.py", "function": "gallery", "labels": ["fig:map-gallery"], "sha256": "04a38a2ef1d27edf391bd2c4ee006489bc2d3f3ff4e488847f939bfa3f716560", "alt": "Five small grids, each with the house dashed and its image shaded: (a) on its side, roof to the left; (b) on its side, roof to the right; (c) slanted to the right; (d) twice as wide; (e) just a short segment on the x axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
