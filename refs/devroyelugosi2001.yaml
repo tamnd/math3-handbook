@@ -1,0 +1,10 @@
+key: devroyelugosi2001
+type: book
+authors: [Luc Devroye, Gábor Lugosi]
+title: Combinatorial Methods in Density Estimation
+publisher: Springer
+year: 2001
+doi: 10.1007/978-1-4613-0125-7
+isbn: 978-1-4612-6527-6
+open: false
+note: Chapters 3 and 4 give the tools for uniform deviations, shatter coefficients and the VC dimension, for use in density estimation.

@@ -1,0 +1,12 @@
+key: hausslerwelzl1987
+type: article
+authors: [David Haussler, Emo Welzl]
+title: Epsilon-nets and simplex range queries
+journal: Discrete and Computational Geometry
+volume: 2
+number: 2
+year: 1987
+pages: 127-151
+doi: 10.1007/bf02187876
+open: true
+note: A class of finite VC dimension has small sets of points that meet each large member, found by a random choice, with uses for data structures in geometry.
