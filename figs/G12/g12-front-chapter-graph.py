@@ -16,8 +16,8 @@ TITLES = {1: "Lie groups", 2: "Exponential", 3: "Subgroups", 4: "Correspondence"
 PARTS = {"I": [1, 2, 3, 4], "II": [5, 6, 7], "III": [8, 9, 10], "IV": [11, 12]}
 MILESTONE = set(range(1, 11))   # the chapters that hold the proof of the milestone
 # The chapters that each chapter uses, from docs/plan/67_g12.md, Section 4.
-USES = {2: [1], 3: [1, 2], 4: [1, 3], 5: [1, 2, 3], 6: [1, 2, 4, 5], 7: [1, 2, 3, 5, 6], 8: [1, 2, 3, 4, 5, 6],
-        9: [5, 7, 8], 10: [1, 3, 4, 5, 8, 9], 11: [1, 2, 3, 4, 5, 10], 12: [1, 3, 5, 11]}
+USES = {2: [1], 3: [1, 2], 4: [1, 2, 3], 5: [1, 2, 3], 6: [1, 2, 4, 5], 7: [1, 2, 3, 5, 6], 8: [1, 2, 3, 4, 5, 6],
+        9: [5, 7, 8], 10: [1, 3, 4, 5, 8, 9], 11: [1, 2, 3, 4, 5, 8, 10], 12: [1, 2, 3, 5]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
 
@@ -32,8 +32,8 @@ def reach(edges):
 USED = {(u, c) for c, us in USES.items() for u in us}
 FULL_REACH = reach(USED)
 ARROWS = sorted((a, b) for a, b in USED if not any((a, m) in FULL_REACH and (m, b) in FULL_REACH for m in TITLES))
-assert ARROWS == [(1, 2), (2, 3), (3, 4), (3, 5), (4, 6), (5, 6), (6, 7), (6, 8), (7, 9), (8, 9), (9, 10), (10, 11),
-                  (11, 12)]
+assert ARROWS == [(1, 2), (2, 3), (3, 4), (3, 5), (4, 6), (5, 6), (5, 12), (6, 7), (6, 8), (7, 9), (8, 9), (9, 10),
+                  (10, 11)]
 assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 
 # The sections of each chapter, and the sections that a section uses. A section that the list does not name uses the
@@ -41,16 +41,16 @@ assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 SECTIONS = {1: 8, 2: 8, 3: 9, 4: 9, 5: 8, 6: 10, 7: 9, 8: 9, 9: 9, 10: 9, 11: 10, 12: 10}
 SEC_USES = {
     (1, 4): [(1, 2)], (1, 6): [(1, 3), (1, 4), (1, 5)], (1, 7): [(1, 2), (1, 6)], (1, 8): [(1, 2), (1, 6)],
-    (2, 1): [(1, 1)], (2, 2): [(1, 3), (1, 6)], (2, 3): [(1, 6)], (2, 4): [(2, 1), (2, 3)], (2, 5): [(2, 3), (2, 4)],
+    (2, 1): [(1, 1)], (2, 2): [(1, 3), (1, 6)], (2, 3): [(1, 6), (2, 2)], (2, 4): [(2, 1), (2, 3)], (2, 5): [(2, 3), (2, 4)],
     (2, 8): [(2, 4)],
     (3, 1): [(2, 2)], (3, 2): [(3, 1), (1, 6), (2, 4), (2, 5)], (3, 4): [(3, 2), (1, 4)], (3, 5): [(3, 4), (1, 2)],
     (3, 6): [(3, 4), (3, 5), (1, 3)], (3, 7): [(3, 6), (1, 2)], (3, 8): [(3, 2), (1, 2)], (3, 9): [(3, 5), (3, 8)],
-    (4, 1): [(1, 2), (1, 4)], (4, 2): [(4, 1), (3, 3)], (4, 3): [(4, 1), (1, 3), (1, 4)],
-    (4, 4): [(4, 2), (4, 3), (1, 4)], (4, 5): [(4, 4), (1, 5), (1, 6)],
+    (4, 1): [(1, 2), (1, 4)], (4, 2): [(4, 1), (3, 3)], (4, 3): [(4, 1), (1, 3), (1, 4), (3, 7)],
+    (4, 4): [(4, 2), (4, 3), (1, 4), (3, 7), (3, 8)], (4, 5): [(4, 4), (1, 5), (1, 6), (3, 4)],
     (4, 6): [(4, 3), (4, 4), (3, 7), (3, 8), (1, 2)],
-    (4, 7): [(4, 4), (3, 8), (1, 7)], (4, 8): [(4, 4), (1, 7), (3, 7), (3, 8)], (4, 9): [(4, 3), (4, 6), (3, 8)],
+    (4, 7): [(4, 4), (3, 8), (1, 7), (2, 6)], (4, 8): [(4, 4), (1, 7), (2, 6), (3, 7), (3, 8)], (4, 9): [(4, 3), (4, 6), (3, 8)],
     (5, 2): [(5, 1), (1, 6)], (5, 3): [(5, 2), (1, 5), (1, 6)], (5, 4): [(5, 2), (5, 3), (2, 3), (1, 2)],
-    (5, 5): [(5, 3), (3, 4)], (5, 6): [(5, 2), (5, 3), (3, 2), (1, 6)], (5, 7): [(5, 2), (5, 5), (3, 5)],
+    (5, 5): [(5, 3), (3, 4), (3, 6)], (5, 6): [(5, 2), (5, 3), (3, 2), (1, 6), (2, 6)], (5, 7): [(5, 2), (5, 5), (3, 5)],
     (5, 8): [(5, 4), (5, 7)],
     (6, 2): [(6, 1), (5, 6)], (6, 3): [(6, 2), (4, 4), (4, 8), (1, 7), (2, 6)], (6, 4): [(6, 3), (5, 4)],
     (6, 5): [(6, 3), (6, 4)],
@@ -58,22 +58,24 @@ SEC_USES = {
     (6, 10): [(6, 4), (6, 6)],
     (7, 1): [(5, 1)], (7, 2): [(6, 2), (5, 6)], (7, 3): [(7, 2), (5, 2)], (7, 4): [(7, 2), (7, 3)],
     (7, 5): [(7, 4), (3, 2), (2, 7), (1, 4)], (7, 6): [(7, 2), (7, 4), (5, 6)], (7, 7): [(7, 4)],
-    (7, 8): [(7, 6), (6, 6), (5, 5), (3, 6)], (7, 9): [(7, 1), (7, 6), (6, 4)],
-    (8, 1): [(1, 2)], (8, 2): [(8, 1), (2, 2), (3, 2)], (8, 3): [(8, 2), (1, 6)],
+    (7, 8): [(7, 6), (7, 7), (6, 6), (6, 7), (5, 5), (3, 6)], (7, 9): [(7, 1), (7, 6), (6, 4)],
+    (8, 1): [(1, 2)], (8, 2): [(8, 1), (2, 2), (2, 6), (3, 2), (3, 4), (5, 2)], (8, 3): [(8, 2), (1, 6), (5, 6)],
     (8, 4): [(8, 3), (5, 6), (3, 4), (1, 6)], (8, 6): [(8, 4), (5, 6), (1, 7), (4, 4), (6, 2), (6, 3)],
     (8, 7): [(8, 5), (8, 6)], (8, 8): [(8, 7), (1, 2)], (8, 9): [(8, 5), (8, 6)],
-    (9, 1): [(5, 1)], (9, 2): [(9, 1), (8, 4), (8, 6), (8, 8), (5, 5)], (9, 3): [(8, 6), (8, 7)],
+    (9, 1): [(5, 1), (8, 7)], (9, 2): [(9, 1), (8, 4), (8, 6), (8, 8), (5, 5)], (9, 3): [(9, 2), (8, 6), (8, 7)],
     (9, 4): [(9, 2), (9, 3), (7, 2)], (9, 5): [(9, 4), (7, 6)], (9, 6): [(9, 4)], (9, 7): [(9, 5), (9, 6), (8, 8)],
     (9, 8): [(9, 5), (9, 6), (7, 8)], (9, 9): [(9, 6), (9, 7)],
-    (10, 1): [(4, 5)], (10, 2): [(10, 1), (9, 3), (8, 5), (5, 6), (4, 3)],
+    (10, 1): [(4, 5), (4, 6), (8, 6), (9, 3)], (10, 2): [(10, 1), (9, 3), (8, 5), (5, 6), (4, 3)],
     (10, 3): [(10, 2), (9, 3), (9, 5), (8, 6), (4, 4), (4, 6)], (10, 4): [(5, 6), (1, 7)],
     (10, 5): [(10, 3), (9, 3), (8, 8)], (10, 6): [(10, 2), (10, 3), (10, 4), (10, 5), (8, 7), (4, 4)],
-    (10, 7): [(10, 6), (8, 8), (4, 6)], (10, 8): [(10, 7), (3, 5), (3, 6), (3, 7)], (10, 9): [(10, 3), (10, 5)],
-    (11, 1): [(3, 8)], (11, 2): [(11, 1), (10, 4), (5, 6), (1, 7)], (11, 3): [(11, 2), (4, 3), (3, 8), (2, 3)],
-    (11, 5): [(11, 4), (3, 2), (2, 4)], (11, 6): [(11, 5), (5, 3), (5, 5)], (11, 7): [(11, 5), (3, 5)],
-    (11, 8): [(11, 4), (5, 6), (1, 2), (2, 6)], (11, 9): [(11, 4), (11, 5)], (11, 10): [(11, 3), (11, 4)],
-    (12, 1): [(5, 5)], (12, 2): [(12, 1), (5, 3), (5, 5), (1, 5)], (12, 3): [(12, 2), (11, 5), (11, 6)],
-    (12, 4): [(12, 3), (11, 5), (11, 6)], (12, 6): [(12, 4), (5, 5)], (12, 7): [(12, 5), (3, 5)], (12, 8): [(12, 5)],
+    (10, 7): [(10, 6), (8, 8), (4, 6)], (10, 8): [(10, 7), (3, 5), (3, 6), (3, 7)], (10, 9): [(10, 3), (10, 5), (10, 6), (10, 8)],
+    (11, 1): [(3, 8)], (11, 2): [(11, 1), (10, 4), (5, 6), (1, 7)], (11, 3): [(11, 2), (4, 2), (4, 3), (4, 4), (3, 8), (2, 3)],
+    (11, 4): [(11, 3), (8, 5)],
+    (11, 5): [(11, 4), (3, 2), (2, 4)], (11, 6): [(11, 5), (5, 3), (5, 4), (5, 5)], (11, 7): [(11, 5), (3, 5)],
+    (11, 8): [(11, 4), (5, 6), (1, 2), (2, 6)], (11, 9): [(11, 4), (11, 5), (11, 7)],
+    (11, 10): [(11, 3), (11, 4), (11, 5), (11, 6)],
+    (12, 1): [(5, 5)], (12, 2): [(12, 1), (5, 3), (5, 4), (5, 5), (1, 5)], (12, 3): [(12, 2), (2, 2)],
+    (12, 4): [(12, 3), (2, 2)], (12, 6): [(12, 4), (5, 5)], (12, 7): [(12, 5), (3, 5)], (12, 8): [(12, 5)],
     (12, 9): [(12, 5), (12, 6)], (12, 10): [(12, 7)],
 }
 LINKS = {(6, 10), (11, 10), (12, 10)}
@@ -90,9 +92,12 @@ def sec_uses(c, s):
     return set(SEC_USES.get((c, s), [(c, s - 1)] if s > 1 else []))
 
 
-# Chapters 11 and 12 use only Section 10.4 of Chapters 6 to 10, and Section 10.4 uses none of Chapters 6 to 9.
-assert {x for y in SEC_USES if y[0] > 10 for x in SEC_USES[y] if 6 <= x[0] <= 10} == {(10, 4)}
-assert all(x[0] < 6 for x in SEC_USES[10, 4])
+# Of Chapters 6 to 10, Chapter 11 uses only Sections 8.5 and 10.4. These need Sections 8.1 to 8.5 and none of Chapters
+# 6, 7 and 9. Chapter 12 uses nothing of Chapters 6 to 11.
+assert {x for y in SEC_USES if y[0] == 11 for x in SEC_USES[y] if 6 <= x[0] <= 10} == {(8, 5), (10, 4)}
+assert max(USES[12]) == 5
+assert all(x[0] < 6 or x[0] == 8 and x[1] < 6 for y in [(8, 1), (8, 2), (8, 3), (8, 4), (8, 5), (10, 4)]
+           for x in SEC_USES.get(y, []))
 
 # The sections of a chapter use exactly the chapters that the chapter uses.
 for c in SECTIONS:
@@ -113,29 +118,29 @@ PATHS = {
                           (7, 1, 4), (7, 6, 6), (8, 1, 8), (9, 1, 6), (10, 1, 7)),
     "compact groups": sections((1, 1, 7), (2, 1, 7), (3, 1, 8), (4, 1, 4), (4, 8, 8), (5, 1, 4), (5, 6, 6), (6, 1, 4),
                                (7, 1, 6), (7, 9, 9)),
-    "N26": sections((1, 1, 7), (2, 1, 6), (3, 1, 8), (4, 1, 4), (4, 8, 8), (5, 1, 6), (6, 1, 4), (6, 6, 6), (7, 1, 4),
-                    (7, 6, 8), (10, 4, 4), (11, 1, 6)),
-    "X8 and G30": sections((1, 1, 7), (2, 1, 5), (3, 1, 2), (3, 4, 5), (3, 8, 8), (4, 1, 1), (4, 3, 3), (5, 1, 3),
-                           (5, 5, 6), (10, 4, 4), (11, 1, 7), (12, 1, 8)),
-    "T11": sections(1, 2, 3, 4, 5, 6, 7, (10, 4, 4), 11, 12),
+    "N26": sections((1, 1, 7), (2, 1, 6), (3, 1, 8), (4, 1, 4), (4, 8, 8), (5, 1, 6), (6, 1, 4), (6, 6, 7), (7, 1, 4),
+                    (7, 6, 8), (8, 1, 5), (10, 4, 4), (11, 1, 6)),
+    "X8 and G30": sections((1, 1, 7), (2, 1, 6), (3, 1, 8), (4, 1, 4), (5, 1, 6), (8, 1, 5),
+                           (10, 4, 4), (11, 1, 7), (12, 1, 8)),
+    "T11": sections(1, 2, 3, 4, 5, 6, 7, (8, 1, 5), (10, 4, 4), 11, 12),
     "C16": sections(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, (11, 1, 4), (11, 8, 8)),
     "N42": sections((1, 1, 6), (2, 1, 5), (3, 1, 2), (3, 4, 6), (5, 1, 3), (5, 5, 5)),
     "one semester": sections((1, 1, 8), (2, 1, 6), (3, 1, 8), (4, 1, 4), (4, 8, 8), (5, 1, 6), (6, 1, 4), (7, 1, 4),
                              (7, 6, 6), (8, 1, 8), (9, 1, 6)),
-    "Chapters 1 to 5, then Part IV": sections(1, 2, 3, 4, 5, (10, 4, 4), 11, 12),
+    "Chapters 1 to 5, then Part IV": sections(1, 2, 3, 4, 5, (8, 1, 5), (10, 4, 4), 11, 12),
 }
 for name, path in PATHS.items():
     missing = set().union(*(sec_uses(*x) for x in path)) - path
     assert not missing, (name, missing)
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. Parts I and II are the two upper rows,
-# Part III has the two lower rows on the right, and Part IV the lowest row on the left. The path of the arrows starts at
-# Chapter 1 at the top left, goes to the right to Chapter 6, and comes back to the left below.
+# Part III has the two lower rows on the right, and Part IV the lowest row on the left. The arrows go up from Chapter 3
+# to Chapter 4 and from Chapter 5 to Chapter 6, so that Chapter 5 has a free way down to Chapter 12.
 W, H = 5.0, 1.0
-XS = [2.75, 8.9, 15.0, 20.8]
+XS = [2.75, 8.9, 15.0, 20.4]
 YS = [0.8, 3.6, 6.8, 8.6]
-AT = {1: (XS[0], YS[3]), 2: (XS[0], YS[2]), 3: (XS[1], YS[3]), 4: (XS[1], YS[2]), 5: (XS[2], YS[3]),
-      6: (XS[3], YS[3]), 7: (XS[2], YS[2]), 8: (XS[3], YS[1]), 9: (XS[2], YS[1]), 10: (XS[2], YS[0]),
+AT = {1: (XS[0], YS[3]), 2: (XS[0], YS[2]), 3: (XS[1], YS[2]), 4: (XS[1], YS[3]), 5: (XS[2], YS[2]),
+      6: (XS[3], YS[3]), 7: (XS[3], YS[2]), 8: (XS[3], YS[1]), 9: (XS[2], YS[1]), 10: (XS[2], YS[0]),
       11: (XS[1], YS[0]), 12: (XS[0], YS[0])}
 BOX = {n: (x - W / 2, y - H / 2, x + W / 2, y + H / 2) for n, (x, y) in AT.items()}
 for a in BOX:   # no two boxes overlap
@@ -151,14 +156,16 @@ for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
 
 # The path of each arrow, from the edge of one box to the edge of the other, a gap g away.
 g = 0.08
-MID = (YS[2] + YS[3]) / 2                             # the height between the two upper rows
-LEFT, RIGHT = (XS[0] + XS[1]) / 2, (11.65 + 12.3) / 2   # the free columns in Part I and between Parts I and II
-X6, Y7 = AT[6][0], AT[7][1]
-ROUTE = {(2, 3): [(BOX[2][2] + g, AT[2][1]), (LEFT, AT[2][1]), (LEFT, AT[3][1]), (BOX[3][0] - g, AT[3][1])],
-         (4, 6): [(BOX[4][2] + g, AT[4][1]), (RIGHT, AT[4][1]), (RIGHT, MID), (X6 - 1.2, MID),
-                  (X6 - 1.2, BOX[6][1] - g)],
-         (6, 7): [(X6, BOX[6][1] - g), (X6, Y7), (BOX[7][2] + g, Y7)],
-         (6, 8): [(X6 + 1.2, BOX[6][1] - g), (X6 + 1.2, BOX[8][3] + g)]}
+LOW = 5.45                                            # the free height between Part III and the two upper rows
+SIDE = 23.2                                           # the free column on the right of Chapters 6 and 7
+SHIFT = 0.25                                          # how far the two arrows into Chapter 6 are from its middle
+X5, X7, X9 = AT[5][0] - 1.4, AT[7][0], AT[9][0]
+X8, X12 = AT[8][0] + 1.5, AT[12][0] + 1.0
+ROUTE = {(4, 6): [(BOX[4][2] + g, YS[3] + SHIFT), (BOX[6][0] - g, YS[3] + SHIFT)],
+         (5, 6): [(AT[5][0], BOX[5][3] + g), (AT[5][0], YS[3] - SHIFT), (BOX[6][0] - g, YS[3] - SHIFT)],
+         (5, 12): [(X5, BOX[5][1] - g), (X5, LOW), (X12, LOW), (X12, BOX[12][3] + g)],
+         (6, 8): [(BOX[6][2] + g, YS[3]), (SIDE, YS[3]), (SIDE, LOW), (X8, LOW), (X8, BOX[8][3] + g)],
+         (7, 9): [(X7, BOX[7][1] - g), (X7, LOW), (X9, LOW), (X9, BOX[9][3] + g)]}
 for a, b in ARROWS:
     if (a, b) in ROUTE:
         continue
@@ -194,13 +201,14 @@ assert not any(cross(*s, *t) for e in SEGS for f in SEGS if e < f for s in SEGS[
 
 ALT = ("Twelve small boxes, one for each chapter of the book, with its number and a short title, in four labeled "
        "frames for the four parts. The boxes of Chapters 1 to 10, which hold the proof of the milestone, are shaded. "
-       "Part I is at the top left. It has Chapter 1 above Chapter 2 on the left and Chapter 3 above Chapter 4 on the "
-       "right. Arrows go down from 1 to 2, up and right from 2 to 3, and down from 3 to 4. Part II is at the top "
-       "right. It has Chapter 5 above Chapter 7, and Chapter 6 to the right of 5. Arrows go right from 3 to 5 and from "
-       "5 to 6, from 4 around to 6, and from 6 down and left to 7. Part III is at the bottom right, with Chapter 8 to "
-       "the right of Chapter 9 and Chapter 10 below 9. Arrows go down from 6 to 8 and from 7 to 9, left from 8 to 9, "
-       "and down from 9 to 10. Part IV is at the bottom left, with Chapter 12 to the left of Chapter 11. An arrow goes "
-       "left from 10 to 11, and one goes left from 11 to 12.")
+       "Part I is at the top left. It has Chapter 1 above Chapter 2 on the left and Chapter 4 above Chapter 3 on the "
+       "right. Arrows go down from 1 to 2, right from 2 to 3, and up from 3 to 4. Part II is at the top right. It has "
+       "Chapter 5 at the lower left, Chapter 6 at the upper right and Chapter 7 below 6. Arrows go right from 3 to 5 "
+       "and from 4 to 6, up and right from 5 to 6, and down from 6 to 7. Part III is at the bottom right, with Chapter "
+       "8 to the right of Chapter 9 and Chapter 10 below 9. An arrow goes from 6 around Chapter 7 down to 8, and one "
+       "goes from 7 down and left to 9. Arrows go left from 8 to 9 and down from 9 to 10. Part IV is at the bottom "
+       "left, with Chapter 12 to the left of Chapter 11. An arrow goes left from 10 to 11, and one goes from 5 down "
+       "and far left to 12. No arrow joins 11 and 12.")
 
 
 @figure("g12-front-chapter-graph", size=(FULL, 2.75), alt=ALT)

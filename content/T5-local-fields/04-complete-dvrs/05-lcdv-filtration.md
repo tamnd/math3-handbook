@@ -35,7 +35,7 @@ The chain $U_K \supset U_K^{(1)} \supset U_K^{(2)} \supset \cdots$ with its quot
 
 Let $k$ have characteristic $p$. All quotients of $U_K^{(1)}$ by higher unit groups are built from copies of $k$, where $p$ is $0$. So $u \mapsto u^p$ must raise the level of each principal unit. How far?
 
-::: lemma lem:lcdv-p-power (The $p$-th power on the levels)
+::: lemma lem:lcdv-p-power (The $p$-th power on the levels) {lean="none: the proof is long and is left to a later pass"}
 Let $k$ have characteristic $p > 0$, let $e = e_K$, and let $n \geq 1$ be an integer.
 
 1. If $u \in U_K$ has the level $n$, then $v_K(u^p - 1) \geq \min(pn, n + e)$, with equality if $pn \neq n + e$.
@@ -62,7 +62,7 @@ by the first term of @eq:lcdv-p-power, and this is a bijection $k \to k$ for eac
 The level of $u^p$ against the level $n$ of $u$ for $p = 3$ and $e_K = 4$. The dots are $\min(3n, n + 4)$. The two lines meet at the critical level $n = e_K/(p - 1) = 2$. There the level of $u^3$ can be larger than $6$, and the arrow marks this.
 :::
 
-::: corollary cor:lcdv-p-roots (Roots of unity of order $p$)
+::: corollary cor:lcdv-p-roots (Roots of unity of order $p$) {lean="none: the proof needs the rule for the p-th power on the levels, which this library has not stated yet"}
 Let $K$ have mixed characteristic with $k$ of characteristic $p$, and let $e = e_K$.
 
 1. An element $\zeta \in K$ of order $p$ in $K^\times$ has the level $\frac e{p - 1}$. For $n > \frac e{p - 1}$ the group $U_K^{(n)}$ has no element of finite order except $1$.

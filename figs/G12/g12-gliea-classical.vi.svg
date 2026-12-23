@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="170.25pt" viewBox="0 0 377.47 170.25">
 <!-- figure g12-gliea-classical from figs/G12/g12-gliea-classical.py, function classical; fig:gliea-classical -->
-<metadata id="m3-figure">{"name": "g12-gliea-classical", "source": "figs/G12/g12-gliea-classical.py", "function": "classical", "labels": ["fig:gliea-classical"], "sha256": "81989438bb587cce600ff8588d1bcb53ff100329bf42527b68f8ca62574bd0e5"}</metadata>
+<metadata id="m3-figure">{"name": "g12-gliea-classical", "source": "figs/G12/g12-gliea-classical.py", "function": "classical", "labels": ["fig:gliea-classical"], "sha256": "81989438bb587cce600ff8588d1bcb53ff100329bf42527b68f8ca62574bd0e5", "alt": "A table with the rows R, C and H and the columns symmetric, Hermitian and alternating. The shaded boxes are O(n), U(n) and Sp(n). The other boxes are O(p, q), O(n, C), U(p, q), Sp(2n, R) and Sp(2n, C), each with its dimension."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

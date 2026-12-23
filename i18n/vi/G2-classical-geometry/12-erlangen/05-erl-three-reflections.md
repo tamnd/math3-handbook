@@ -1,7 +1,7 @@
 ---
 title: Ba phép phản xạ trong ba hình học
 source: content/G2-classical-geometry/12-erlangen/05-erl-three-reflections.md
-source_hash: "6bf8bf4a"
+source_hash: "92d0e225"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $x$ và $y$ là các vectơ với $B(x, x) = B(y, y)$ và $B(x - y, x - y) \
 
 ## Chứng minh chung
 
-::: theorem thm:erl-three-reflections (Ba phép phản xạ trong ba hình học)
+::: theorem thm:erl-three-reflections (Ba phép phản xạ trong ba hình học) {lean="none: chứng minh cần định lý Cartan và Dieudonné, mà Mathlib không có"}
 Cho $B$ là một dạng song tuyến tính đối xứng không suy biến trên $\mathbb{R}^3$ có ký số $(3, 0)$ hoặc $(2, 1)$. Mỗi phần tử của $\mathrm{O}(B)$ là tích của nhiều nhất ba phép phản xạ của $B$.
 :::
 

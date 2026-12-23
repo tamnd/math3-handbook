@@ -4,7 +4,7 @@ title: The fundamental theorem
 
 An affine bijection maps lines onto lines. Over $\mathbb{R}$, in dimension at least $2$, the converse holds.
 
-::: theorem thm:afg-fundamental (Fundamental theorem of affine geometry)
+::: theorem thm:afg-fundamental (Fundamental theorem of affine geometry) {lean="none: the proof is long and is left to a later pass"}
 Let $n \ge 2$, and let $f \colon \mathbb{R}^n \to \mathbb{R}^n$ be a bijection that maps each line onto a line. Then $f$ is affine.
 :::
 

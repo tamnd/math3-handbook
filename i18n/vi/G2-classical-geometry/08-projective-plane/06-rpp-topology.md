@@ -1,7 +1,7 @@
 ---
 title: Tôpô của mặt phẳng xạ ảnh thực
 source: content/G2-classical-geometry/08-projective-plane/06-rpp-topology.md
-source_hash: "e49abe60"
+source_hash: "c57e486f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Trong hình này, đường thẳng $z = 0$ là đường tròn biên, trong đ�
 
 Trong $\mathbb{R}^2$, một đường thẳng chia mặt phẳng thành hai phía. Trong $\mathbb{RP}^2$ thì không.
 
-::: proposition prop:rpp-line-not-separating (Một đường thẳng không chia cắt mặt phẳng xạ ảnh)
+::: proposition prop:rpp-line-not-separating (Một đường thẳng không chia cắt mặt phẳng xạ ảnh) {lean="none: chứng minh cần các đường đi trong mặt phẳng xạ ảnh thực, và chứng minh này dài"}
 Cho $\ell$ là một đường thẳng của $\mathbb{RP}^2$. Hai điểm bất kỳ không nằm trên $\ell$ được nối bởi một đường đi trong $\mathbb{RP}^2$ không gặp $\ell$.
 :::
 

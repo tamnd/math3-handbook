@@ -21,7 +21,7 @@ To check this, note that the vector on the right has length $1$, since $4r^2 + (
 
 A circle on the sphere is the intersection of $S^2$ with a plane $\alpha x_1 + \beta x_2 + \gamma x_3 = h$, where $\alpha^2 + \beta^2 + \gamma^2 = 1$ and $|h| < 1$. It is a great circle when $h = 0$. It passes through $N$ exactly when $\gamma = h$.
 
-::: theorem thm:sph-stereographic-circles (Stereographic projection and circles)
+::: theorem thm:sph-stereographic-circles (Stereographic projection and circles) {lean="none: Mathlib has stereographic projection, but not its action on circles"}
 Let $C$ be the circle of $S^2$ in the plane $\alpha x_1 + \beta x_2 + \gamma x_3 = h$, as above.
 
 1. If $C$ passes through $N$, then $s$ maps $C \setminus \{ N \}$ onto the line $\alpha u + \beta v = h$.
@@ -44,7 +44,7 @@ The image of a great circle is a line through $0$ or a circle that meets the uni
 
 The angle between two curves at a common point is the angle between their tangent vectors. A map is conformal when it keeps these angles.
 
-::: theorem thm:sph-stereographic-conformal (Stereographic projection keeps angles)
+::: theorem thm:sph-stereographic-conformal (Stereographic projection keeps angles) {lean="none: Mathlib has stereographic projection, but not the fact that it keeps angles"}
 If two curves on $S^2 \setminus \{ N \}$ meet at the angle $\theta$, their images under $s$ meet at the angle $\theta$.
 :::
 

@@ -4,7 +4,7 @@ title: The index of the norm group
 
 Let $L/K$ be a finite extension of local fields. The norms of the elements of $L^\times$ form a subgroup $N_{L/K}(L^\times)$ of $K^\times$, the norm group. How large is it? For an unramified extension of degree $n$ the index is $n$ (@prop:lunr-norm-units). The proof went through the levels of the units. We now do this for all cyclic extensions of prime degree.
 
-::: theorem thm:lrmg-norm-index (The norm index in prime degree)
+::: theorem thm:lrmg-norm-index (The norm index in prime degree) {lean="none: the proof is long and is left to a later pass"}
 Let $L/K$ be a Galois extension of local fields of prime degree $r$. Then
 $$ [K^\times : N_{L/K}(L^\times)] = r . $$ {#eq:lrmg-norm-index}
 If $L/K$ is totally ramified with the break $t \geq 0$, then $N_{L/K}(L^\times)$ contains $U_K^{(t + 1)}$ and does not contain $U_K^{(t)}$.
@@ -19,7 +19,7 @@ $$ [K^\times : N(L^\times)] = [U_K : N(U_L)] . $$ {#eq:lrmg-units-index}
 
 Now let $r = p$. The group $G$ is a $p$-group, so $G = G_1$ and $t \geq 1$. All $\sigma \neq 1$ have $i_G(\sigma) = t + 1$. We need to know how large the trace is.
 
-::: lemma lem:lrmg-trace (The trace of $\Pi^m\mathcal{O}_L$)
+::: lemma lem:lrmg-trace (The trace of $\Pi^m\mathcal{O}_L$) {lean="none: the proof needs the different of a totally ramified extension of degree p, which this library has not stated yet"}
 For $m \geq 0$ we have $\operatorname{Tr}(\Pi^m\mathcal{O}_L) = \pi^{s(m)}\mathcal{O}_K$ with
 $$ s(m) = \Bigl\lfloor \frac{m + (p - 1)(t + 1)}p \Bigr\rfloor = t + \Bigl\lceil \frac{m - t}p \Bigr\rceil . $$ {#eq:lrmg-trace}
 :::
@@ -40,7 +40,7 @@ The values that we need are $s(m) > m$ for $m < t$, then $s(t) = t$, and $s(t + 
 Let $\psi = \psi_{L/K}$. The function $\varphi_{L/K}$ has the slope $1$ up to $t$ and then the slope $\frac1p$. So for whole numbers $m$
 $$ \psi(m) = m \quad (0 \leq m \leq t) , \qquad \psi(m) = t + p(m - t) \quad (m \geq t) . $$ {#eq:lrmg-psi-prime}
 
-::: lemma lem:lrmg-norm-filtration (The norm on the levels)
+::: lemma lem:lrmg-norm-filtration (The norm on the levels) {lean="none: the proof needs the trace of the powers of the maximal ideal, which this library has not stated yet"}
 Let $L/K$ be totally ramified and cyclic of degree $p$ with the break $t$, and $\pi = N(\Pi)$. For each $m \geq 0$ the norm maps $U_L^{(\psi(m))}$ into $U_K^{(m)}$ and $U_L^{(\psi(m) + 1)}$ into $U_K^{(m + 1)}$. So it gives a homomorphism $N_m$ of the quotients. For $m = 0$ it is the map $x \mapsto x^p$ on $k^\times$. For $m \geq 1$ we identify the class of $1 + a\Pi^{\psi(m)}$ and the class of $1 + a\pi^m$ with $\bar a \in k$. Then
 $$ N_m(x) = \begin{cases} x^p & \text{for } 1 \leq m < t , \\ x^p - \beta x & \text{for } m = t , \\ \beta_mx & \text{for } m > t , \end{cases} $$ {#eq:lrmg-norm-levels}
 with $\beta, \beta_m \in k^\times$. The map $N_m$ is bijective for $m \neq t$. For $m = t$ its kernel and its cokernel have $p$ elements.

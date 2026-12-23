@@ -1,14 +1,14 @@
 ---
 title: "Nghiệm và lớp"
 source: content/T5-local-fields/11-hilbert-symbol/07-lqfm-classification.md
-source_hash: "5afcb7e3"
+source_hash: "620ea63f"
 translator: agent
 reviewed_by: ""
 ---
 
 Hạng, biệt thức và bất biến Hasse quyết định xem một dạng có nghiệm hay không, và chúng quyết định lớp của dạng đó. Ta bắt đầu với các giá trị của một dạng hạng $2$.
 
-::: lemma lem:lqfm-binary-values (Các giá trị của một dạng hai biến)
+::: lemma lem:lqfm-binary-values (Các giá trị của một dạng hai biến) {lean="none: chứng minh cần ký hiệu như một điều kiện chuẩn, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương có đặc số khác $2$, cho $Q$ là một dạng không suy biến hạng $2$ trên $K$ và $x \in K^\times$. Khi đó
 $$ Q \text{ biểu diễn } x \quad \text{khi và chỉ khi} \quad \bigl( x, -d(Q) \bigr) = \varepsilon(Q) . $$ {#eq:lqfm-binary-values}
 Nếu $d(Q) \neq -1$ thì các số $x$ mà $Q$ biểu diễn lập thành hợp của đúng một nửa số lớp bình phương.
@@ -18,7 +18,7 @@ Nếu $d(Q) \neq -1$ thì các số $x$ mà $Q$ biểu diễn lập thành hợp
 Cho $Q = \langle a, b \rangle$. Phương trình $ax_1^2 + bx_2^2 = x$ có nghiệm khi và chỉ khi $\langle xa, xb \rangle$ biểu diễn $x^2$, hay nói cách khác, biểu diễn $1$. Vậy điều kiện là $(xa, xb) = 1$. Theo các quy tắc cho ký hiệu, ta có $(xa, xb) = (x, x)(x, ab)(a, b) = (x, -ab)(a, b)$. Điều này chứng minh khẳng định thứ nhất. Nếu $-ab$ không phải là một bình phương thì trên $K^\times/K^{\times 2}$, ánh xạ $x \mapsto (x, -ab)$ nhận hai giá trị với số lần bằng nhau theo @thm:lqfm-symbol.
 :::
 
-::: theorem thm:lqfm-isotropy (Khi nào một dạng có nghiệm?)
+::: theorem thm:lqfm-isotropy (Khi nào một dạng có nghiệm?) {lean="none: chứng minh cần các giá trị của dạng nhị phân và định lý giản ước Witt, mà thư viện này chưa phát biểu"}
 Cho $Q$ là một dạng toàn phương không suy biến hạng $n \geq 1$ trên một trường địa phương $K$ có đặc số khác $2$, với $d = d(Q)$ và $\varepsilon = \varepsilon(Q)$. Khi đó $Q$ đẳng hướng khi và chỉ khi xảy ra một trong các trường hợp sau:
 
 - hạng $n = 2$ và $d = -1$;
@@ -65,7 +65,7 @@ Cho $Q_n = x_1^2 + \dots + x_n^2$ trên $\mathbb{Q}_p$. Khi đó $d = 1$ và $\v
 Trên $\mathbb{R}$, không dạng $Q_n$ nào có nghiệm. Vậy trường hợp cuối cùng của định lý sai đối với $\mathbb{R}$.
 :::
 
-::: corollary cor:lqfm-values (Những số nào được biểu diễn?)
+::: corollary cor:lqfm-values (Những số nào được biểu diễn?) {lean="none: chứng minh cần định lý về tính đẳng hướng, mà thư viện này chưa phát biểu"}
 Cho $Q$ như trong định lý, và $a \in K^\times$. Khi đó $Q$ biểu diễn $a$ khi và chỉ khi xảy ra một trong các trường hợp sau:
 
 - hạng $n = 1$ và $a = d$;
@@ -92,7 +92,7 @@ Các lớp bình phương $a$ tại các chỗ $2, 3, 5, 7$ và $\infty$. Một 
 
 ## Sự phân loại
 
-::: theorem thm:lqfm-classification (Hạng, biệt thức và bất biến Hasse)
+::: theorem thm:lqfm-classification (Hạng, biệt thức và bất biến Hasse) {lean="none: chứng minh cần định lý về tính đẳng hướng, mà thư viện này chưa phát biểu"}
 Cho hai dạng toàn phương không suy biến trên một trường địa phương $K$ có đặc số khác $2$. Chúng tương đương với nhau khi và chỉ khi chúng có cùng hạng, cùng biệt thức và cùng bất biến Hasse.
 :::
 
@@ -102,7 +102,7 @@ Các dạng tương đương có cùng các bất biến, theo @def:form-congrue
 Giả sử $n \geq 2$. Theo @cor:lqfm-values, các số mà một dạng biểu diễn chỉ phụ thuộc vào $n$, $d$ và $\varepsilon$. Vậy có một $a \in K^\times$ mà cả hai dạng đều biểu diễn. Theo @eq:lqfm-split, ta có $Q \cong \langle a \rangle \perp Q_1$ và $Q' \cong \langle a \rangle \perp Q_1'$. Cả $Q_1$ và $Q_1'$ đều có hạng $n - 1$ và biệt thức $ad$. Theo @eq:lqfm-remove-one, chúng có cùng bất biến Hasse $\varepsilon \cdot (a, ad)$. Theo giả thiết quy nạp, ta có $Q_1 \cong Q_1'$. Vậy $Q \cong Q'$.
 :::
 
-::: proposition prop:lqfm-existence (Những bất biến nào xuất hiện)
+::: proposition prop:lqfm-existence (Những bất biến nào xuất hiện) {lean="none: chứng minh cần định lý về tính đẳng hướng, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương có đặc số khác $2$. Với $n \geq 1$, $d \in K^\times/K^{\times 2}$ và $\varepsilon \in \{1, -1\}$, luôn có một dạng hạng $n$ với các bất biến này, trừ hai trường hợp:
 
 - hạng $n = 1$ và $\varepsilon = -1$;
@@ -131,7 +131,7 @@ Với $p$ lẻ, ta có $N = 4$. Vậy có $4$, $7$, $8$ và $8$ lớp với hạ
 Các lớp dạng toàn phương trên $\mathbb{Q}_5$ theo hạng, biệt thức $d$ và bất biến Hasse $\varepsilon$, với một dạng chéo cho mỗi lớp. Các ô được tô đậm là các lớp không đẳng hướng. Các ô gạch chéo là những giá trị không xuất hiện. Khi hạng bằng $1$, đó là $\varepsilon = -1$, và khi hạng bằng $2$, đó là $d = -1 = 1$ với $\varepsilon = -1$.
 :::
 
-::: corollary cor:lqfm-anisotropic (Các dạng không đẳng hướng)
+::: corollary cor:lqfm-anisotropic (Các dạng không đẳng hướng) {lean="none: chứng minh cần sự phân loại theo hạng, biệt thức và bất biến Hasse, mà thư viện này chưa phát biểu"}
 Cho $K$ như trên, và cho $K^\times/K^{\times 2}$ có $N$ phần tử. Sai khác một phép tương đương, có $N$ dạng không đẳng hướng hạng $1$, $2(N - 1)$ dạng hạng $2$, $N$ dạng hạng $3$, và đúng một dạng hạng $4$. Không có dạng nào có hạng từ $5$ trở lên. Dạng hạng $4$ có $d = 1$ và $\varepsilon = -(-1, -1)$.
 :::
 

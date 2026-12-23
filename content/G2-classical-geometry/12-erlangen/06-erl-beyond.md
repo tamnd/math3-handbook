@@ -4,7 +4,7 @@ title: Beyond the plane
 
 The proof of @thm:erl-three-reflections used two facts about the form: each vector $w \ne e_3$ with $B(w, w) = B(e_3, e_3)$ gives an anisotropic $w - e_3$, and $B$ is definite on $e_3^{\perp}$. Both fail for general forms. The form $x_1 y_1 + x_2 y_2 - x_3 y_3 - x_4 y_4$ has isotropic planes, and a vector $w$ can have $w - e_4$ isotropic. The **theorem of Cartan and Dieudonné** holds for all nondegenerate forms all the same.
 
-::: theorem thm:erl-cartan-dieudonne (Cartan and Dieudonné)
+::: theorem thm:erl-cartan-dieudonne (Cartan and Dieudonné) {lean="none: Mathlib has no theorem of Cartan and Dieudonné"}
 Let $B$ be a nondegenerate symmetric bilinear form on a real vector space $V$ of dimension $n$. Each element of $\mathrm{O}(B)$ is a product of at most $n$ reflections of $B$.
 :::
 

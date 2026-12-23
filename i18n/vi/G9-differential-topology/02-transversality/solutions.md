@@ -83,7 +83,7 @@ Với $f(x) = x^2 + c$, một điểm xấu có $2x = 1$ và $x = x^2 + c$, nên
 ::: solution exr:trnv-subspaces
 Không gian tiếp xúc của một không gian con tuyến tính tại mỗi điểm của nó là chính không gian con đó. Điểm $\mathbf{0}$ là điểm chung của $V$ và $W$, nên tính hoành kéo theo $V + W = \mathbb{R}^n$. Ngược lại, nếu $V + W = \mathbb{R}^n$ thì điều kiện đúng tại mỗi điểm chung.
 
-Hai không gian con affine có điểm chung khi và chỉ khi $\mathbf{q} - \mathbf{p} \in V + W$. Vậy chúng hoành với nhau khi và chỉ khi $V + W = \mathbb{R}^n$ hoặc $\mathbf{q} - \mathbf{p} \notin V + W$. Trong trường hợp thứ hai, chúng rời nhau.
+Hai không gian con afin có điểm chung khi và chỉ khi $\mathbf{q} - \mathbf{p} \in V + W$. Vậy chúng hoành với nhau khi và chỉ khi $V + W = \mathbb{R}^n$ hoặc $\mathbf{q} - \mathbf{p} \notin V + W$. Trong trường hợp thứ hai, chúng rời nhau.
 :::
 
 ::: solution exr:trnv-sphere-hyperboloid
@@ -197,7 +197,7 @@ Chọn các phép nâng $F$ và $G$ gần nhau. Khi đó $F(p_i) = G(q_i)$, vì 
 ::: solution exr:trnv-triple-points
 *Họ ánh xạ.* Cho $j \colon S \to \mathbb{R}^a$ là một phép nhúng, và cho $\mathcal{P}$ là không gian các ánh xạ đa thức $\mathbb{R}^a \to \mathbb{R}^3$ có bậc không vượt quá $3$. Đặt $g_p = f + p \circ j$. Theo @thm:trnv-stability, khi $p$ đủ nhỏ, đây là một phép dìm ở gần $f$ theo mọi khoảng cách $d_q$.
 
-*Các giá trị tại những điểm khác nhau.* Cho $u_1, \dots, u_4 \in \mathbb{R}^a$ đôi một khác nhau. Với mỗi $i$, có một đa thức bậc không vượt quá $3$ bằng $1$ tại $u_i$ và bằng $0$ tại ba điểm còn lại. Đa thức này là tích của ba hàm affine. Mỗi hàm bằng $1$ tại $u_i$ và bằng $0$ tại một điểm khác. Vậy $p \mapsto (p(u_1), \dots, p(u_4))$ là toàn ánh lên $(\mathbb{R}^3)^4$. Điều này cũng đúng với hai và với ba điểm.
+*Các giá trị tại những điểm khác nhau.* Cho $u_1, \dots, u_4 \in \mathbb{R}^a$ đôi một khác nhau. Với mỗi $i$, có một đa thức bậc không vượt quá $3$ bằng $1$ tại $u_i$ và bằng $0$ tại ba điểm còn lại. Đa thức này là tích của ba hàm afin. Mỗi hàm bằng $1$ tại $u_i$ và bằng $0$ tại một điểm khác. Vậy $p \mapsto (p(u_1), \dots, p(u_4))$ là toàn ánh lên $(\mathbb{R}^3)^4$. Điều này cũng đúng với hai và với ba điểm.
 
 *Tính hoành.* Gọi $S^{(k)}$ là đa tạp các bộ $k$ điểm đôi một khác nhau của $S$, có số chiều $2k$. Ánh xạ $(x_1, \dots, x_k, p) \mapsto (g_p(x_1), \dots, g_p(x_k))$ từ $S^{(k)} \times \mathcal{P}$ vào $(\mathbb{R}^3)^k$ là một phép ngập khi $k \leq 4$. Vậy theo @thm:trnv-parametric, với hầu hết mọi $p$, ánh xạ $S^{(k)} \to (\mathbb{R}^3)^k$ hoành với $\Delta_k = \{ (y, \dots, y) \}$ với $k = 2, 3, 4$. Đối chiều của $\Delta_k$ là $3(k - 1)$. Cố định một $p$ nhỏ như vậy và đặt $g = g_p$.
 

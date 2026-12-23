@@ -1,7 +1,7 @@
 ---
 title: Các nhóm hữu hạn gồm các phép quay
 source: content/G2-classical-geometry/03-space-isometries/05-isp-finite-subgroups.md
-source_hash: "048feedf"
+source_hash: "2a2eb5f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $G$ là một nhóm con hữu hạn của $SO(3)$. Một **cực** của $G$
 
 Theo @thm:isp-euler, mỗi $g \ne I$ thuộc $G$ có đúng hai cực, là hai vectơ đơn vị trên trục của nó. Với một cực $p$, nhóm con ổn định $G_p$ gồm các phép quay thuộc $G$ quanh trục đi qua $p$, cùng với $I$. Nó tác động trung thành lên mặt phẳng $p^\perp$ bằng các phép quay, nên nó là nhóm cyclic theo @thm:ipl-leonardo. Đặt $n_p = |G_p| \ge 2$. Một phép quay $g$ thuộc $G$ biến cực thành cực: nếu $hp = p$ thì $(ghg^{-1})(gp) = gp$. Vậy $G$ tác động lên tập các cực, và $n_p$ như nhau với các cực trong cùng một quỹ đạo.
 
-::: proposition prop:isp-pole-counting (Phương trình cực)
+::: proposition prop:isp-pole-counting (Phương trình cực) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $G \ne \{I\}$ là một nhóm con hữu hạn cấp $N$ của $SO(3)$, và giả sử các cực của nó tạo thành $k$ quỹ đạo, với cấp của các nhóm con ổn định là $n_1, \ldots, n_k$. Khi đó
 $$2 \Bigl( 1 - \frac{1}{N} \Bigr) = \sum_{i = 1}^{k} \Bigl( 1 - \frac{1}{n_i} \Bigr).$$
 :::
@@ -52,7 +52,7 @@ $62$ cực của nhóm hai mươi mặt trên mặt cầu đơn vị, cùng vớ
 
 ## Phân loại
 
-::: theorem thm:isp-finite-so3 (Các nhóm con hữu hạn của SO(3))
+::: theorem thm:isp-finite-so3 (Các nhóm con hữu hạn của SO(3)) {lean="none: chứng minh cần phương trình cực, mà thư viện này chưa phát biểu"}
 Một nhóm con hữu hạn $G$ của $SO(3)$ là một nhóm cyclic $C_n$ gồm các phép quay quanh một trục hoặc một nhóm nhị diện $D_n$ cấp $2n$. Nếu không, nó là nhóm quay của một khối tứ diện đều, một khối bát diện đều hoặc một khối hai mươi mặt đều có tâm $0$.
 :::
 

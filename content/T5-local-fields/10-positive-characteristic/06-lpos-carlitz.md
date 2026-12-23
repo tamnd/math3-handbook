@@ -11,7 +11,7 @@ Carlitz found such an action in 1935. The group is now the additive group of $\b
 We set $C_t(x) = tx + x^q$. For $a = a_0 + a_1t + \dots + a_nt^n$ in $A$ let
 $$ C_a(x) = a_0x + a_1C_t(x) + a_2C_t(C_t(x)) + \dots + a_n\underbrace{C_t(\cdots C_t}_{n}(x)\cdots) . $$ {#eq:lpos-carlitz-definition}
 
-::: lemma lem:lpos-carlitz (Rules for $C_a$)
+::: lemma lem:lpos-carlitz (Rules for $C_a$) {lean="none: Mathlib has no Carlitz module"}
 Let $a, b \in A$ and $c \in \mathbb{F}_q$.
 
 1. $C_{a + b} = C_a + C_b$, $C_{ab}(x) = C_a(C_b(x))$ and $C_c(x) = cx$.
@@ -45,7 +45,7 @@ The zeros of $C_P(x)$ for $q = 2$ and $P = t^2 + t + 1$. The element $t$ fixes $
 
 ## The field of the zeros
 
-::: theorem thm:lpos-carlitz (The extensions of Carlitz)
+::: theorem thm:lpos-carlitz (The extensions of Carlitz) {lean="none: Mathlib has no Carlitz module"}
 Let $P$ be monic and irreducible of degree $d$, and let $\Lambda_P \subseteq \bar F$ be the set of the zeros of $C_P(x)$.
 
 1. $\Lambda_P$ is a vector space of dimension $1$ over the field $A/(P)$.

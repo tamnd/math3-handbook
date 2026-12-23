@@ -1,0 +1,12 @@
+key: kalikow1982
+type: article
+authors: [Steven Arthur Kalikow]
+title: 'T, T^{-1} transformation is not loosely Bernoulli'
+journal: Annals of Mathematics
+volume: 115
+number: 2
+year: 1982
+pages: 393-409
+doi: 10.2307/1971397
+open: false
+note: Proves that the walk in a random scenery on the line, a K-automorphism, is not loosely Bernoulli. So it is not isomorphic to a Bernoulli shift.

@@ -1,7 +1,7 @@
 ---
 title: "Các căn của đơn vị"
 source: content/T5-local-fields/06-unramified-ramified/08-lunr-cyclotomic.md
-source_hash: "2289ab4c"
+source_hash: "28e6fa3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Trường $L$ chứa mọi lũy thừa của $\zeta$, nên $L/\mathbb{Q}_p$ là 
 
 Trên $\mathbb{Q}$, ta đã cần tính bất khả quy của mọi đa thức chia đường tròn (A5, @thm:cycl-irreducible). Trên $\mathbb{Q}_p$, đa thức $\Phi_m(x)$ chỉ bất khả quy với những số $m$ đặc biệt. Hệ quả sau cho biết bậc của các nhân tử của nó.
 
-::: corollary cor:lunr-cyclotomic (Mọi căn của đơn vị)
+::: corollary cor:lunr-cyclotomic (Mọi căn của đơn vị) {lean="none: Mathlib không có các trường chia đường tròn p-adic với chỉ số phân nhánh và bậc thặng dư của chúng"}
 Cho $m = p^nm'$ với $p \nmid m'$ và $n \geq 0$, và cho $\zeta_m \in \bar{\mathbb{Q}}_p$ là một căn của đơn vị có cấp $m$. Gọi $r$ là cấp của $p$ trong $(\mathbb{Z}/m')^\times$. Khi đó $L = \mathbb{Q}_p(\zeta_m)$ có
 $$ e(L/\mathbb{Q}_p) = \varphi(p^n) , \qquad f(L/\mathbb{Q}_p) = r , \qquad \mathcal{O}_L = \mathbb{Z}_p[\zeta_m] . $$ {#eq:lunr-cyclotomic}
 Trường này là trường hợp thành của trường không phân nhánh $\mathbb{Q}_p(\zeta_{m'})$ và trường phân nhánh hoàn toàn $\mathbb{Q}_p(\zeta_{p^n})$.
@@ -64,7 +64,7 @@ Mỗi hàng ứng với một trường $\mathbb{Q}(\zeta_m)$ bậc $\varphi(m)$
 
 Trường sinh bởi các căn bậc $p$ của đơn vị là hiền, có bậc $p - 1$. Do đó theo @thm:lunr-tame, nó được sinh bởi một căn của một phần tử đơn trị hóa của $\mathbb{Q}_p$. Đó là phần tử đơn trị hóa nào?
 
-::: proposition prop:lunr-zeta-p (Trường sinh bởi các căn bậc $p$ của đơn vị)
+::: proposition prop:lunr-zeta-p (Trường sinh bởi các căn bậc $p$ của đơn vị) {lean="none: Mathlib không có các trường chia đường tròn p-adic"}
 Cho $\zeta$ là một căn của đơn vị có cấp $p$. Khi đó
 $$ \mathbb{Q}_p(\zeta) = \mathbb{Q}_p(\sqrt[p - 1]{-p}) . $$ {#eq:lunr-zeta-p}
 :::

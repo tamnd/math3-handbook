@@ -183,7 +183,7 @@ Let $q = a + bi + cj + dk$ with $a^2 + b^2 + c^2 + d^2 = 1$. The coefficient of 
 
 ```lean
 import Mathlib.Algebra.Quaternion
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open Quaternion
 

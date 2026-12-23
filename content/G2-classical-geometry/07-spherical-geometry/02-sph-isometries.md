@@ -34,7 +34,7 @@ We have $\langle x, x - y \rangle = 1 - \langle x, y \rangle$ and $|x - y|^2 = 2
 
 Each orthogonal matrix $A \in \mathrm{O}(3)$ keeps inner products, so it maps the sphere to itself and is an isometry. The converse is the main theorem of this section.
 
-::: theorem thm:sph-isometries (The isometries of the sphere)
+::: theorem thm:sph-isometries (The isometries of the sphere) {lean="none: the proof is long and is left to a later pass"}
 Each isometry of $S^2$ is the restriction of a unique orthogonal matrix. So the isometries of the sphere form a group, which is $\mathrm{O}(3)$.
 :::
 
@@ -52,7 +52,7 @@ The proof shows more: an isometry that fixes three points not on one great circl
 
 Chapter 2 proves that each isometry of the plane is a product of at most three reflections in lines. The same holds on the sphere, with great circles in place of lines. @fig:sph-reflections follows the proof.
 
-::: theorem thm:sph-three-reflections (Three reflections)
+::: theorem thm:sph-three-reflections (Three reflections) {lean="none: the proof needs the isometries of the sphere as orthogonal matrices, which this library has not stated yet"}
 Each isometry of $S^2$ is a product of at most three reflections in great circles.
 :::
 

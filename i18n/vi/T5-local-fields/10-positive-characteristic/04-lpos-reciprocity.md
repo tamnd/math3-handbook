@@ -1,7 +1,7 @@
 ---
 title: "Luật thuận nghịch cho đa thức"
 source: content/T5-local-fields/10-positive-characteristic/04-lpos-reciprocity.md
-source_hash: "cc09fbf2"
+source_hash: "1c35801e"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ trước hết với $b = P$, rồi với mọi đa thức monic $b$. Mỗi hằ
 
 ## Luật thuận nghịch
 
-::: theorem thm:lpos-reciprocity (Luật thuận nghịch cho đa thức)
+::: theorem thm:lpos-reciprocity (Luật thuận nghịch cho đa thức) {lean="none: Mathlib chỉ có luật thuận nghịch bậc hai cho các số nguyên"}
 Cho $q$ lẻ, và cho $P$ và $Q$ là hai đa thức bất khả quy monic khác nhau trong $\mathbb{F}_q[t]$. Khi đó
 $$ \left(\frac PQ\right)\left(\frac QP\right) = (-1)^{\frac{q - 1}2\deg P\deg Q} . $$ {#eq:lpos-reciprocity}
 :::
@@ -42,7 +42,7 @@ Vậy hai ký hiệu sai khác nhau một thừa số $(-1)^{\frac{q - 1}2\deg P
 
 Ta gọi kết quả này là **luật thuận nghịch cho đa thức**. Trong $\mathbb{Z}$, dấu là $(-1)^{\frac{p - 1}2 \cdot \frac{\ell - 1}2}$ (@thm:rcp-reciprocity). Số $\frac{p - 1}2$ được thay bằng $\frac{q - 1}2\deg P$, và modulo $2$ số này bằng $\frac{\lvert P \rvert - 1}2$. Vậy hai luật có cùng một dạng, nhưng không có chứng minh nào cho $\mathbb{Z}$ ngắn như vậy.
 
-::: corollary cor:lpos-jacobi (Luật thuận nghịch cho mọi đa thức monic)
+::: corollary cor:lpos-jacobi (Luật thuận nghịch cho mọi đa thức monic) {lean="none: chứng minh cần luật thuận nghịch cho đa thức, mà thư viện này chưa phát biểu"}
 Cho $a, b \in A$ là hai đa thức monic không có nhân tử chung. Khi đó $\left(\frac ab\right)\left(\frac ba\right) = (-1)^{\frac{q - 1}2\deg a\deg b}$.
 :::
 

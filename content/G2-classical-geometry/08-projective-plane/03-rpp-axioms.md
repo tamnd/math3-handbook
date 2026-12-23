@@ -46,7 +46,7 @@ The **order of a projective plane** with finitely many points is the number $n$ 
 
 For a field $\mathbb{F}_q$ with $q$ elements, a line of $\mathbf{P}^2(\mathbb{F}_q)$ is a subspace of dimension $2$. It has $q^2 - 1$ nonzero vectors, and each point has $q - 1$ of them, so the line has $q + 1$ points. So $\mathbf{P}^2(\mathbb{F}_q)$ has the order $q$ and $q^2 + q + 1$ points.
 
-::: proposition prop:rpp-fano (The Fano plane)
+::: proposition prop:rpp-fano (The Fano plane) {lean="none: the proof is long and is left to a later pass"}
 The plane $\mathbf{P}^2(\mathbb{F}_2)$ has seven points and seven lines. Its lines are the triples $\{ u, v, u + v \}$ of nonzero vectors of $\mathbb{F}_2^3$, and it is isomorphic to the **Fano plane** of @fig:hax-fano. Each projective plane of order $2$ is isomorphic to it.
 :::
 
@@ -64,7 +64,7 @@ Which numbers are orders of projective planes? Each prime power $q$ is one, by $
 
 The extended plane of @def:rpp-point-at-infinity links the two kinds of planes.
 
-::: theorem thm:rpp-affine-completion (Affine and projective planes)
+::: theorem thm:rpp-affine-completion (Affine and projective planes) {lean="none: the proof is long and is left to a later pass"}
 1. For each affine plane $A$, the extended plane $\bar{A}$ is a projective plane. If $A$ has the order $n$, then $\bar{A}$ has the order $n$.
 2. Let $\ell$ be a line of a projective plane $\Pi$. The points not on $\ell$, with the lines $m \ne \ell$ cut down to these points, form an affine plane, and its extended plane is isomorphic to $\Pi$.
 :::

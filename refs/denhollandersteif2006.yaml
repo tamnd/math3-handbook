@@ -1,0 +1,13 @@
+key: denhollandersteif2006
+type: incollection
+authors: [Frank den Hollander, Jeffrey E. Steif]
+title: 'Random walk in random scenery: A survey of some recent results'
+booktitle: 'Dynamics & Stochastics'
+series: IMS Lecture Notes-Monograph Series
+volume: 48
+publisher: Institute of Mathematical Statistics
+year: 2006
+pages: 53-65
+doi: 10.1214/lnms/1196285808
+open: true
+note: A survey of the mixing properties of a walk that reads a random scenery. Theorem 2.1 says that it is a K-automorphism, and Theorem 2.2 is the result of Kalikow.

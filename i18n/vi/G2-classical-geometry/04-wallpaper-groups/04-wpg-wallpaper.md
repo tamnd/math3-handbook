@@ -1,7 +1,7 @@
 ---
 title: Các nhóm hình nền và nhóm điểm của chúng
 source: content/G2-classical-geometry/04-wallpaper-groups/04-wpg-wallpaper.md
-source_hash: "6c68a5a7"
+source_hash: "cc0a8dcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một **nhóm hình nền** là một nhóm con rời rạc $G$ của $E(2)$ có
 
 Cho $G$ là một nhóm hình nền. Quỹ đạo của $O$ dưới tác động của $T$ là tập $\Lambda$, nên mỗi hình tròn chỉ chứa hữu hạn vectơ của $\Lambda$. Theo @lem:wpg-discrete-translations, $\Lambda$ là một lưới phẳng, gọi là lưới của $G$. Nhóm của bàn cờ trong @ex:wpg-chessboard là một nhóm hình nền. Một nhóm diềm thì không, vì các vectơ của nó nằm trên một đường thẳng. Các nhóm hữu hạn của @thm:ipl-leonardo cũng không phải là nhóm hình nền.
 
-::: theorem thm:wpg-ten-point-groups (Mười nhóm điểm)
+::: theorem thm:wpg-ten-point-groups (Mười nhóm điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $G$ là một nhóm hình nền với lưới $\Lambda$.
 
 1. Nhóm điểm $G_0$ là hữu hạn. Nó là nhóm cyclic $C_n$ hoặc một nhóm nhị diện $D_n$ cấp $2n$, với $n \in \{1, 2, 3, 4, 6\}$.

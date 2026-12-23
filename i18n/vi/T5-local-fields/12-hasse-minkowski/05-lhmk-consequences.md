@@ -1,14 +1,14 @@
 ---
 title: "Các hệ quả"
 source: content/T5-local-fields/12-hasse-minkowski/05-lhmk-consequences.md
-source_hash: "6bd3c471"
+source_hash: "22424d14"
 translator: agent
 reviewed_by: ""
 ---
 
 Một định lý về nghiệm cũng là một định lý về giá trị và về sự tương đương. Bây giờ ta rút ra các kết luận này cho $\mathbb{Q}$. Trong mục này, mọi dạng đều không suy biến.
 
-::: corollary cor:lhmk-meyer (Định lý Meyer)
+::: corollary cor:lhmk-meyer (Định lý Meyer) {lean="none: chứng minh cần định lý Hasse-Minkowski, mà Mathlib không có"}
 Cho $Q$ là một dạng toàn phương hạng $n \geq 5$ trên $\mathbb{Q}$ nhận cả giá trị dương và giá trị âm. Khi đó $Q$ có nghiệm trên $\mathbb{Q}$.
 :::
 
@@ -18,7 +18,7 @@ Trên $\mathbb{R}$ có nghiệm vì $Q$ không xác định. Trên mỗi $\mathb
 
 **Định lý Meyer** đã được biết trước định lý Hasse-Minkowski. Nó nói rằng từ năm biến trở đi, các chỗ hữu hạn không gây trở ngại nào. Cận $5$ là tốt nhất: dạng $x^2 + y^2 + z^2 - 7w^2$ không xác định và không có nghiệm, theo @ex:lhmk-one-bad-place.
 
-::: corollary cor:lhmk-represents (Giá trị)
+::: corollary cor:lhmk-represents (Giá trị) {lean="none: chứng minh cần định lý Hasse-Minkowski, mà Mathlib không có"}
 Cho $Q$ là một dạng trên $\mathbb{Q}$ và $a \in \mathbb{Q}^\times$. Khi đó $Q$ biểu diễn $a$ trên $\mathbb{Q}$ khi và chỉ khi $Q$ biểu diễn $a$ trên $\mathbb{Q}_v$ với mỗi chỗ $v$.
 :::
 
@@ -28,7 +28,7 @@ Theo @cor:lqfm-represents, đây là một khẳng định về các nghiệm c�
 
 ## Sự tương đương
 
-::: theorem thm:lhmk-equivalence (Tương đương tại mọi chỗ)
+::: theorem thm:lhmk-equivalence (Tương đương tại mọi chỗ) {lean="none: chứng minh cần định lý Hasse-Minkowski, mà Mathlib không có"}
 Cho $Q$ và $Q'$ là các dạng có cùng hạng trên $\mathbb{Q}$. Chúng tương đương trên $\mathbb{Q}$ khi và chỉ khi chúng tương đương trên $\mathbb{Q}_v$ với mỗi chỗ $v$.
 :::
 
@@ -51,7 +51,7 @@ Chỉ cần biết $d(Q)$ trong $\mathbb{Q}^\times/\mathbb{Q}^{\times 2}$, vì n
 
 Giữa các bất biến có những hệ thức. Các dấu $\varepsilon_v$ có tích bằng $1$, vì chúng là tích của các ký hiệu. Định lý sau nói rằng đây là hệ thức duy nhất giữa các chỗ khác nhau.
 
-::: theorem thm:lhmk-existence (Dạng với các bất biến cho trước)
+::: theorem thm:lhmk-existence (Dạng với các bất biến cho trước) {lean="none: chứng minh cần định lý Hasse-Minkowski, mà Mathlib không có"}
 Cho $n \geq 1$, $d \in \mathbb{Q}^\times$, $r, s \geq 0$ với $r + s = n$, và cho $\varepsilon_v \in \{1, -1\}$ với mỗi chỗ $v$. Có một dạng trên $\mathbb{Q}$ hạng $n$ với biệt thức $d$, ký số $(r, s)$ và các bất biến Hasse $\varepsilon_v$ khi và chỉ khi các điều kiện sau đúng:
 
 1. hầu hết các $\varepsilon_v$ bằng $1$, và $\prod_v \varepsilon_v = 1$;

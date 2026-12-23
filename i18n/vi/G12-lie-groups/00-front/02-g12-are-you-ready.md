@@ -1,14 +1,14 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/G12-lie-groups/00-front/02-g12-are-you-ready.md
-source_hash: "3a9f96b3"
+source_hash: "810daee0"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ G4 Đa tạp, G5 Tôpô đại số, A9 Đại số Lie, N6 Độ đo và N7 Giải tích hàm. Bài có 16 câu hỏi. Hãy làm với một cây bút chì và không dùng máy tính. Phần lớn mọi người cần khoảng 70 phút. Đáp án ở cuối sách, trong @sec:g12-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi bạn đến chương của cuốn sách này cần nó. Các câu 1 và 2 cần cho Chương 1, và câu 3 cho Chương 2. Các câu 4 và 8 cần cho Chương 3, và các câu 5, 6 và 7 cho Chương 4. Các câu 13 và 14 cần cho Chương 5, câu 9 cho Chương 6, và các câu 15 và 16 cho Chương 7. Các câu 10 và 11 cần cho Chương 8, và câu 12 cho Chương 9.
+Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi bạn đến chương của cuốn sách này cần nó. Các câu 1, 2 và 5 cùng dạng Killing trong câu 9 cần cho Chương 1, và câu 3 cho Chương 2. Các câu 4 và 8 cần cho Chương 3, và các câu 6 và 7 cùng các mặt trong câu 5 cho Chương 4. Các câu 13 và 14 cần cho Chương 5, tích tensor trong câu 9 cho Chương 6, và các câu 15 và 16 cho Chương 7. Các câu 10 và 11 cần cho Chương 8, và câu 12 cho Chương 9.
 
 ## Đa tạp và nhóm Lie
 

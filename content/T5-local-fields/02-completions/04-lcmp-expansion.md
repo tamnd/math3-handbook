@@ -6,7 +6,7 @@ title: Expansions in a uniformizer
 
 Let $K$ have a discrete valuation with the uniformizer $\pi$. A *set of representatives* is a set $S \subseteq \mathcal{O}_K$ that contains exactly one element of each residue class in $k = \mathcal{O}_K/\mathfrak{m}_K$. We always take $0 \in S$. For $\mathbb{Q}_p$ the usual choice is $S = \{0, 1, \ldots, p - 1\}$. The digits $-2, -1, 0, 1, 2$ for $p = 5$ are allowed too.
 
-::: theorem thm:lcmp-expansion (Expansion in a uniformizer)
+::: theorem thm:lcmp-expansion (Expansion in a uniformizer) {lean="none: Mathlib has no expansion in a uniformizer for a complete field with a discrete valuation"}
 Let $K$ be complete with a discrete valuation, let $\pi$ be a uniformizer, and let $S$ be a set of representatives with $0 \in S$.
 
 1. For each $m \in \mathbb{Z}$ and all $s_i \in S$ the series $\sum_{i \geq m} s_i\pi^i$ converges in $K$.
@@ -52,7 +52,7 @@ These digits are not closed under multiplication, since $t \cdot t = -1 + P$. As
 
 The first $n$ digits of $x \in \mathcal{O}_K$ determine its class modulo $\pi^n$, and conversely. So an element of $\mathcal{O}_K$ is the same as a sequence of classes that fit together. The [[inverse-limit]] of the rings $\mathcal{O}_K/\pi^n\mathcal{O}_K$ makes this exact. Its elements are the sequences $(x_n)$ with $x_n \in \mathcal{O}_K/\pi^n\mathcal{O}_K$ and $x_{n + 1} \mapsto x_n$. Its topology is the coarsest one for which each projection to a ring $\mathcal{O}_K/\pi^n\mathcal{O}_K$ with the discrete topology is continuous.
 
-::: proposition prop:lcmp-limit ($\mathcal{O}_K$ as an inverse limit)
+::: proposition prop:lcmp-limit ($\mathcal{O}_K$ as an inverse limit) {lean="none: Mathlib has the adic completion of a ring, but not its link with the topology of the absolute value"}
 Let $K$ have a discrete valuation with the uniformizer $\pi$.
 
 1. If $K$ is complete, then

@@ -1,7 +1,7 @@
 ---
 title: "Đọc các điểm nhảy từ một đa thức"
 source: content/T5-local-fields/07-ramification-groups/09-lrmg-computing.md
-source_hash: "757e4c20"
+source_hash: "83341cb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $L/K$ phân nhánh hoàn toàn và có bậc $n$, và gọi $g(x) = \sum_i a
 $$ h(x) = \frac{g(\Pi x + \Pi)}{\Pi^n} = \sum_{j = 1}^n c_jx^j . $$ {#eq:lrmg-shifted}
 Các nghiệm của nó là các số $\frac{\Pi'}\Pi - 1$, trong đó $\Pi'$ là các phần tử liên hợp của $\Pi$. Vậy $0$ là một nghiệm, và là nghiệm đơn nếu $L/K$ tách được. Đa giác Newton của các điểm $(j, v_L(c_j))$ với $1 \leq j \leq n$ được gọi là *đa giác phân nhánh* của $g(x)$.
 
-::: proposition prop:lrmg-ramification-polygon (Đa giác phân nhánh)
+::: proposition prop:lrmg-ramification-polygon (Đa giác phân nhánh) {lean="none: phát biểu dùng đa giác phân nhánh, mà thư viện này chưa phát biểu"}
 Cho $L/K$ là một mở rộng tách được, phân nhánh hoàn toàn, có bậc $n$.
 
 1. Với $1 \leq j \leq n$, ta có

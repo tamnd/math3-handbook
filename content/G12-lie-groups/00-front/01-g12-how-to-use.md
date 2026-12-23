@@ -11,7 +11,7 @@ The answer is a picture that you can draw with a pencil. Each compact connected 
 The same picture lists all the ways in which the group acts by matrices on a complex vector space. For $SU(2)$ there is one irreducible action in each dimension $d = 1, 2, 3, \dots$. An element with the eigenvalues $e^{it}$ and $e^{-it}$ acts there with the trace $\sin(dt)/\sin t$. Hermann Weyl found the formula that replaces these fractions for each compact connected group. The classification and Weyl's formula are the milestone of this book. @fig:g12-chapter-graph shows the twelve chapters of the book in four parts and how they depend on each other.
 
 ::: figure fig:g12-chapter-graph {fig=g12-front-chapter-graph width=0.95}
-The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 10 hold the proof of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Chapter 11 uses only Section 10.4 of Chapter 10, and that section uses nothing of Chapters 6 to 9. So you can go from Chapter 5 to Part IV.
+The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 10 hold the proof of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Of Chapters 6 to 10, Chapter 11 uses only Sections 8.1 to 8.5 and 10.4, and these use nothing of Chapters 6, 7 and 9. So you can go from Chapter 5 through these six sections to Chapter 11. Chapter 12 uses only Chapters 1, 2, 3 and 5.
 :::
 
 ## Why read it
@@ -44,9 +44,9 @@ The book is for students in the first year of a graduate program who know manifo
 
 You do not need Riemannian geometry, algebraic geometry or the representations of finite groups. You need these parts of earlier books.
 
-- From G4 Manifolds: Chapters 1 to 5, 8, 9, 11 and 12, and Section 10.6 on the degree of a map. Chapter 12, on Lie groups, is used most.
+- From G4 Manifolds: Chapters 1 to 5, 8, 9, 11 and 12, and Sections 10.5 and 10.6 on the degree of a map. Chapter 12, on Lie groups, is used most.
 - From G5 Algebraic Topology: Chapters 1, 2 and 4. They give the fundamental group, coverings and the universal cover.
-- From A9 Lie Algebras: its path toward this book. Chapters 1 to 6 are used from the start, and Chapters 7 to 12 from Chapter 8 of this book on. This book does not prove again what A9 proves about roots.
+- From A9 Lie Algebras: all twelve chapters. Chapters 1 to 6 are used from the start, and Chapters 7 to 12 from Chapter 8 of this book on. This book does not prove again what A9 proves about roots.
 - From N6 Measure: Chapters 1 to 8, 11 and 12, with Fubini's theorem, the change of variables and Radon measures.
 - From N7 Functional Analysis: Chapters 2, 3, 9 and 10, with the spectral theorem for compact self-adjoint operators.
 - From N3 Real Analysis: Ascoli's theorem and the theorem of Stone and Weierstrass.
@@ -69,7 +69,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need other tools. The theorem of Gleason and Yamabe on groups with no small subgroups is one of them. The theorem of Borel and Weil is another, and here you find the proof for $SU(2)$. The text marks each of them and says where to find its proof. Three chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are A8 Representations of Finite Groups, G8 Riemannian Geometry and G30 Lattices and Rigidity. No later section of this book uses a Link section.
+Some theorems are stated without proof, because their proofs need other tools. The theorem of Gleason and Yamabe on groups with no small subgroups is one of them. The theorem of Borel and Weil is another in its usual form with holomorphic sections. Section 9.8 proves a form of it that speaks only of functions on the group. Siegel's mean value theorem in Section 12.6 is stated for all $n$ and proved for $n = 2$. The classification in Section 10.6 uses Serre's theorem for four exceptional types, and A9 states that theorem without proof. The text marks each of them and says where to find its proof. The last sections of Chapters 6 and 11 show where the chapter meets a book outside the closure. These books are A8 Representations of Finite Groups and G8 Riemannian Geometry. Section 12.10 looks ahead in the same way to G30 Lattices and Rigidity. No other section of this book uses one of these three books.
 
 ## How to read
 
@@ -84,8 +84,8 @@ Third, is the group compact? For a compact group you can take averages, and the 
 A few groups come back in many chapters. Test each new theorem on them.
 
 - The circle $U(1)$ and the torus $T^n$, where the book becomes the theory of Fourier series and lattices.
-- $SU(2)$ and $SO(3)$, the smallest compact groups that are not abelian.
-- $SU(3)$ with its six roots, the first group for which the picture has dimension 2.
+- $SU(2)$ and $SO(3)$, the smallest compact connected groups that are not abelian.
+- $SU(3)$ with its six roots, the smallest simple group for which the picture has dimension 2.
 - The group of the maps $x \mapsto ax + b$ with $a > 0$, whose left and right Haar measures differ.
 - The Heisenberg group of the triangular $3 \times 3$ matrices with ones on the diagonal, for which the series of brackets stops after one bracket.
 - $SL(2, \mathbb{R})$, which moves the hyperbolic plane, and its subgroup $SL(2, \mathbb{Z})$.
@@ -112,17 +112,17 @@ Part II, Chapters 5 to 7, is about integration and representations. Chapter 5 bu
 
 Part III, Chapters 8 to 10, proves the milestone. Chapter 8 shows that all maximal tori of a compact connected group are conjugate, and it finds the roots and the Weyl group. Chapter 9 computes the integral over the group by an integral over the torus, and Weyl's character formula follows. Chapter 10 classifies the groups by their root data, and it builds the group $G_2$ from the octonions.
 
-Part IV, Chapters 11 and 12, leaves the compact groups. Chapter 11 factors a semisimple group into a compact group, a group of diagonal matrices and a group of triangular ones. Chapter 12 studies discrete subgroups with a quotient of finite volume. Its main example is $SL(n, \mathbb{Z})$, and Mahler's criterion says which sets of lattices are compact.
+Part IV, Chapters 11 and 12, leaves the compact groups. Chapter 11 factors a semisimple group into a compact group, a group of diagonal matrices and a group of triangular ones. Chapter 12 studies discrete subgroups with a quotient of finite volume. Its main example is $SL(n, \mathbb{Z})$, and Mahler's criterion says which sets of lattices have a compact closure.
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:g12-chapter-graph checks this section by section.
+You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:g12-chapter-graph checks this section by section. Two proofs also use the result of an exercise. The proof in Section 3.7 uses @exr:gliea-un-quotient, and the one in Section 12.7 uses @exr:mahl-cocompact.
 
 - The milestone. For Parts I and II read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.6 and 4.8. Go on with Sections 5.1 to 5.3, 5.5, 5.6, 6.1 to 6.3, 7.1 to 7.4 and 7.6. For Part III read Sections 8.1 to 8.8, 9.1 to 9.6 and 10.1 to 10.7.
 - Harmonic analysis on compact groups, with no roots. Read Sections 1.1 to 1.7, 2.1 to 2.7, 3.1 to 3.8, 4.1 to 4.4 and 4.8. Then read Sections 5.1 to 5.4, 5.6, 6.1 to 6.4, 7.1 to 7.6 and 7.9.
-- The path to N26 Abstract Harmonic Analysis. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.4, 4.8 and 5.1 to 5.6. Then read Sections 6.1 to 6.4, 6.6, 7.1 to 7.4, 7.6 to 7.8, 10.4 and 11.1 to 11.6.
-- The path to X8 Homogeneous Dynamics and G30 Lattices and Rigidity. Read Sections 1.1 to 1.7, 2.1 to 2.5, 3.1, 3.2, 3.4, 3.5, 3.8, 4.1 and 4.3. Then read Sections 5.1 to 5.3, 5.5, 5.6, 10.4, 11.1 to 11.7 and 12.1 to 12.8.
-- The path to T11 Automorphic Forms: Chapters 1 to 7, Section 10.4, and Chapters 11 and 12.
+- The path to N26 Abstract Harmonic Analysis. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.4, 4.8 and 5.1 to 5.6. Then read Sections 6.1 to 6.4, 6.6, 6.7, 7.1 to 7.4, 7.6 to 7.8, 8.1 to 8.5, 10.4 and 11.1 to 11.6.
+- The path to X8 Homogeneous Dynamics and G30 Lattices and Rigidity. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8 and 4.1 to 4.4. Then read Sections 5.1 to 5.6, 8.1 to 8.5, 10.4, 11.1 to 11.7 and 12.1 to 12.8.
+- The path to T11 Automorphic Forms: Chapters 1 to 7, Sections 8.1 to 8.5 and 10.4, and Chapters 11 and 12.
 - The path to C16 Quantum Field Theory: Chapters 1 to 10, and Sections 11.1 to 11.4 and 11.8.
 - The path to N42 Smooth Ergodic Theory and Rigidity. Read Sections 1.1 to 1.6, 2.1 to 2.5, 3.1, 3.2 and 3.4 to 3.6. Then read Sections 5.1 to 5.3 and 5.5.
 - A course of one semester. Start with Sections 1.1 to 1.8, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.4 and 4.8. Then come Sections 5.1 to 5.6, 6.1 to 6.4, 7.1 to 7.4, 7.6, 8.1 to 8.8 and 9.1 to 9.6.

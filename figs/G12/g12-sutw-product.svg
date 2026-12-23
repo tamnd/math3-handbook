@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.05pt" height="177.65pt" viewBox="0 0 255.05 177.65">
 <!-- figure g12-sutw-product from figs/G12/g12-sutw-product.py, function picture; fig:sutw-product -->
-<metadata id="m3-figure">{"name": "g12-sutw-product", "source": "figs/G12/g12-sutw-product.py", "function": "picture", "labels": ["fig:sutw-product"], "sha256": "7c47437bc0bb69b9067fb88abafd108ec73252acf7251156aa30ce5aa7971aab"}</metadata>
+<metadata id="m3-figure">{"name": "g12-sutw-product", "source": "figs/G12/g12-sutw-product.py", "function": "picture", "labels": ["fig:sutw-product"], "sha256": "7c47437bc0bb69b9067fb88abafd108ec73252acf7251156aa30ce5aa7971aab", "alt": "Four columns and three rows of dots with their sums as numbers. The first string goes along the top row and down the left column, the second one fits inside it, and the last one has two dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

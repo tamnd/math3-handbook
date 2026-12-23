@@ -1,14 +1,14 @@
 ---
 title: "Từ địa phương đến toàn cục"
 source: content/T5-local-fields/08-different-discriminant/06-ldif-local-global.md
-source_hash: "330c514b"
+source_hash: "e055fe67"
 translator: agent
 reviewed_by: ""
 ---
 
 Bây giờ cho $E/F$ là một mở rộng các trường số. Với một iđêan nguyên tố $\mathfrak{P}$ của $E$ nằm trên iđêan nguyên tố $\mathfrak{p}$ của $F$, gọi $E_\mathfrak{P}$ và $F_\mathfrak{p}$ là các bổ sung đầy đủ, với các vành số nguyên $\mathcal{O}_\mathfrak{P}$ và $\mathcal{O}_\mathfrak{p}$. T2 định nghĩa iđêan sai phân $\mathfrak{D}_{E/F}$ bằng các vết của $E/F$ (@def:ramk-different). Ta chứng tỏ rằng số mũ của nó tại $\mathfrak{P}$ chỉ phụ thuộc vào mở rộng $E_\mathfrak{P}/F_\mathfrak{p}$.
 
-::: theorem thm:ldif-local-global (Iđêan sai phân có tính địa phương)
+::: theorem thm:ldif-local-global (Iđêan sai phân có tính địa phương) {lean="none: Mathlib có iđêan sai phân, nhưng không có tính tương thích của nó với phép bổ sung đầy đủ"}
 1. Với mọi iđêan nguyên tố $\mathfrak{P}$ của $E$, số mũ của $\mathfrak{P}$ trong $\mathfrak{D}_{E/F}$ là $d(E_\mathfrak{P}/F_\mathfrak{p})$. Tức là, $\mathfrak{D}_{E/F}\mathcal{O}_\mathfrak{P} = \mathfrak{D}_{E_\mathfrak{P}/F_\mathfrak{p}}$.
 2. Khi $F = \mathbb{Q}$, ta có
 $$ \lvert d_E \rvert = \prod_p p^{s_p} , \qquad s_p = \sum_{\mathfrak{P} \mid p} f(\mathfrak{P}/p)\,d(E_\mathfrak{P}/\mathbb{Q}_p) = \sum_{\mathfrak{P} \mid p} v_p(\mathfrak{d}_{E_\mathfrak{P}/\mathbb{Q}_p}) . $$ {#eq:ldif-local-global}
@@ -30,7 +30,7 @@ Mọi hạng tử ở vế phải đều thuộc $\mathcal{O}_\mathfrak{p}$, tro
 
 Để dùng định lý, ta cần các bổ sung đầy đủ. Nếu $E = \mathbb{Q}(a)$ và $h(x)$ là đa thức tối tiểu của $a$ thì các bổ sung đầy đủ đến từ các nhân tử của $h(x)$ trên $\mathbb{Q}_p$. Đa thức này cũng cho ta một cận trên của số mũ.
 
-::: corollary cor:ldif-factors (Các nhân tử của đa thức)
+::: corollary cor:ldif-factors (Các nhân tử của đa thức) {lean="none: chứng minh cần dạng địa phương của iđêan sai phân, mà Mathlib không có"}
 Cho $a \in \mathcal{O}_E$ với $E = \mathbb{Q}(a)$, và gọi $h = h_1 \cdots h_g$ là phân tích của đa thức tối tiểu của $a$ thành tích các đa thức bất khả quy trên $\mathbb{Q}_p$ có hệ số cao nhất 1. Đặt $L_j = \mathbb{Q}_p[x]/(h_j)$. Khi đó
 $$ v_p(d_E) = \sum_{j = 1}^g v_p(\mathfrak{d}_{L_j/\mathbb{Q}_p}) , \qquad v_p(\operatorname{disc}h) = \sum_{j = 1}^g v_p(\operatorname{disc}h_j) + 2\sum_{i < j} v_p(\operatorname{Res}(h_i, h_j)) . $$ {#eq:ldif-factors}
 Ở đây $\operatorname{Res}(h_i, h_j)$ là [[resultant|kết thức]] của hai đa thức.

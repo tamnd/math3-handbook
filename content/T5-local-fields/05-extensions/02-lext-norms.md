@@ -34,7 +34,7 @@ $$ \lVert (x, y) \rVert' = \max(\lvert x \rvert, 3\lvert x - y \rvert) , \qquad 
 The square $\frac13\mathbb{Z}_3 \times \frac13\mathbb{Z}_3$, cut in $81$ squares by the classes modulo $3$. The unit ball of the maximum norm is $\mathbb{Z}_3 \times \mathbb{Z}_3$ and has $9$ squares. The unit ball of $\lVert (x, y) \rVert'$ has the $3$ squares with $x \in \mathbb{Z}_3$ and $x \equiv y \pmod 3$. It contains the ball $3\mathbb{Z}_3 \times 3\mathbb{Z}_3$ (the lower left square) of the maximum norm.
 :::
 
-::: corollary cor:lext-unique (At most one extension)
+::: corollary cor:lext-unique (At most one extension) {lean="none: Mathlib has the uniqueness of the spectral norm among power-multiplicative norms, but not the form of the corollary for absolute values on any extension"}
 Let $K$ be a complete valued field, and let $L$ be a finite extension of $K$.
 
 1. There is at most one absolute value on $L$ that extends the one of $K$, and $L$ is complete for it.

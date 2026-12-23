@@ -32,7 +32,7 @@ Let $\Pi$ be a plane, $P$ a point of $\Pi$ and $\mathbf{n}$ a unit normal vector
 $$\sigma_\Pi(x) = x - 2 \big( (x - P) \cdot \mathbf{n} \big) \mathbf{n}.$$
 Its linear part is the Householder matrix $I - 2 \mathbf{n} \mathbf{n}^{\mathsf{T}}$ of A1 (@def:householder-reflection), with determinant $-1$. The proof of @prop:ipl-reflection-facts works word for word. The map $\sigma_\Pi$ is an opposite isometry, it fixes exactly the points of $\Pi$, and $\sigma_\Pi \sigma_\Pi = \mathrm{id}$. If $P \ne Q$, the points with $|xP| = |xQ|$ form a plane, the perpendicular bisector plane of $PQ$, and the reflection in it swaps $P$ and $Q$.
 
-::: theorem thm:isp-four-reflections (Four reflections theorem)
+::: theorem thm:isp-four-reflections (Four reflections theorem) {lean="none: the proof is long and is left to a later pass"}
 Each isometry of space is a product of at most four reflections in planes.
 :::
 

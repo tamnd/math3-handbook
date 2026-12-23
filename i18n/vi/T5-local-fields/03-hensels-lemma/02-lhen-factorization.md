@@ -1,7 +1,7 @@
 ---
 title: "Nâng một phép phân tích nhân tử"
 source: content/T5-local-fields/03-hensels-lemma/02-lhen-factorization.md
-source_hash: "0abef4bd"
+source_hash: "7a4edbec"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các hạng tử tự do của hai nhân tử của $x^4 + 1$ trên $\mathbb{Z}_
 
 Nếu nhóm giá trị của $K$ trù mật thì không có phần tử đơn trị hóa và không có chữ số tiếp theo. Chứng minh dưới đây thay $\pi$ bằng một hệ số của sai số đầu tiên. Nhờ ý tưởng này, ta không cần giả thiết rằng nhóm giá trị rời rạc.
 
-::: theorem thm:lhen-factorization (Bổ đề Hensel cho phân tích nhân tử)
+::: theorem thm:lhen-factorization (Bổ đề Hensel cho phân tích nhân tử) {lean="none: Mathlib có bổ đề Hensel cho nghiệm, nhưng không có cho phân tích nhân tử"}
 Cho $K$ là trường đầy đủ, và cho $f \in \mathcal{O}[x]$ với $\bar f \neq 0$. Giả sử $\bar f = g_1h_1$ trong $k[x]$ với các đa thức nguyên tố cùng nhau $g_1, h_1$. Khi đó có $g, h \in \mathcal{O}[x]$ với
 $$ f = gh , \qquad \bar g = g_1 , \qquad \bar h = h_1 , \qquad \deg g = \deg g_1 . $$ {#eq:lhen-factorization}
 Nếu $g_1$ có hệ số cao nhất 1 thì có đúng một cặp như vậy với $g$ có hệ số cao nhất 1.
@@ -58,7 +58,7 @@ Các nhân tử trong định lý không chỉ nguyên tố cùng nhau trên $K$
 $$ \operatorname{Res}(g, h) = \det\bigl( A[x]/(g) \to A[x]/(g) , \; r \mapsto hr \bigr) . $$ {#eq:lhen-resultant}
 Với $A = K$ và $g = \prod(x - \alpha_i)$ trên một bao đóng đại số, định thức này bằng $\prod h(\alpha_i)$, vì các $h(\alpha_i)$ là các giá trị riêng của ánh xạ, kể cả bội. Vậy nó trùng với @def:splf-resultant. Định thức bằng $1$ khi $m = 0$.
 
-::: lemma lem:lhen-coprime (Các rút gọn nguyên tố cùng nhau)
+::: lemma lem:lhen-coprime (Các rút gọn nguyên tố cùng nhau) {lean="none: Mathlib có kết thức, nhưng không có liên hệ của nó với các rút gọn nguyên tố cùng nhau trên một vành địa phương"}
 Cho $A$ là một vành địa phương giao hoán với iđêan tối đại $\mathfrak{m}$ và trường thặng dư $k$. Cho $g, h \in A[x]$, với $g$ có hệ số cao nhất 1. Các rút gọn $\bar g, \bar h$ nguyên tố cùng nhau trong $k[x]$ khi và chỉ khi $\operatorname{Res}(g, h)$ là một phần tử khả nghịch của $A$. Trong trường hợp này có $a, b \in A[x]$ với $ag + bh = 1$.
 :::
 
@@ -66,7 +66,7 @@ Cho $A$ là một vành địa phương giao hoán với iđêan tối đại $\
 Rút gọn của $\operatorname{Res}(g, h)$ là $\operatorname{Res}(\bar g, \bar h)$. Định thức này khác $0$ khi và chỉ khi phép nhân với $\bar h$ là song ánh trên $k[x]/(\bar g)$, tức là khi $\bar h$ khả nghịch modulo $\bar g$. Một phần tử của $A$ khả nghịch khi và chỉ khi rút gọn của nó khác $0$. Nếu định thức khả nghịch thì phép nhân với $h$ trên $A[x]/(g)$ là song ánh, nên $bh = 1$ trong vành này với một $b$ nào đó.
 :::
 
-::: corollary cor:lhen-unique-factors (Chỉ có một cách nâng)
+::: corollary cor:lhen-unique-factors (Chỉ có một cách nâng) {lean="none: chứng minh cần bổ đề về các rút gọn nguyên tố cùng nhau, mà thư viện này chưa phát biểu"}
 Cho $A$ là một vành địa phương giao hoán, và cho $f = gh = g'h'$ trong $A[x]$ với $g, g'$ có hệ số cao nhất 1. Nếu $\bar g = \bar g'$ và $\bar h = \bar h'$, và $\bar g, \bar h$ nguyên tố cùng nhau, thì $g = g'$ và $h = h'$.
 :::
 

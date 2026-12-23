@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A9-lie-algebras/00-front/01-a9-how-to-use.md
-source_hash: "f18ca31c"
+source_hash: "9a0ee554"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Phần lõi, cho mọi bạn đọc: các Chương 1 đến 6.
 - Lộ trình đến cột mốc, và đến A11 Nhóm đại số và A19 Biểu diễn quiver: phần lõi, rồi các Chương 7, 8 và 9. Mục 9.7 phát biểu thế nào là một đại số Lie cho bởi phần tử sinh và hệ thức, và Mục 10.6 dựng đại số Lie tự do đứng sau nó.
-- Lộ trình đến G12 Nhóm Lie: phần lõi, rồi các Chương 7, 8, 10, 11 và 12. Mục 12.7 dùng năm kiểu ngoại lệ và cách đánh số các nghiệm đơn của chúng trong Chương 9. Hình đầu tiên của Chương 9 cho thấy cả hai.
+- Lộ trình đến G12 Nhóm Lie: phần lõi, rồi các Chương 7 đến 12. G12 dùng danh sách mọi kiểu trong Chương 9 để phân loại các nhóm compact.
 - Lộ trình đến A20 Đại số Kac-Moody, F25 Phạm trù tensor, A28 Hạng tensor và C14 Cơ học lượng tử: các Chương 1 đến 12, theo thứ tự.
 - Lộ trình cho bạn đọc muốn học lý thuyết của $\mathfrak{sl}_2$ trước: các Chương 1 và 2, rồi các Mục 10.1 đến 10.5 về đại số bao phổ dụng của $\mathfrak{sl}_2$.
 - Một khóa học một học kỳ: các Chương 1 đến 7.

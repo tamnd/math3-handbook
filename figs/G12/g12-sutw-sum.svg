@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.91pt" height="162.99pt" viewBox="0 0 376.91 162.99">
 <!-- figure g12-sutw-sum from figs/G12/g12-sutw-sum.py, function picture; fig:sutw-sum -->
-<metadata id="m3-figure">{"name": "g12-sutw-sum", "source": "figs/G12/g12-sutw-sum.py", "function": "picture", "labels": ["fig:sutw-sum"], "sha256": "883a9d4d927aa90eab43d4b80cab06fda8c119c56a2e4e4538c13f4c78cf7973"}</metadata>
+<metadata id="m3-figure">{"name": "g12-sutw-sum", "source": "figs/G12/g12-sutw-sum.py", "function": "picture", "labels": ["fig:sutw-sum"], "sha256": "883a9d4d927aa90eab43d4b80cab06fda8c119c56a2e4e4538c13f4c78cf7973", "alt": "Four spheres. The first is light at the equator and dark at the poles, the second has one tone, and the third and the fourth come nearer to the first. Four graphs below them compare the sums with the dashed graph of the absolute value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

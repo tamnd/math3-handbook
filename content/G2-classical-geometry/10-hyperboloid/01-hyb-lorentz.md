@@ -43,7 +43,7 @@ So on the plane $x^{\perp}$ the Lorentz form is an inner product, with lengths a
 
 ## The reversed inequality
 
-::: theorem thm:hyb-reverse-cauchy-schwarz (Reversed Cauchy-Schwarz inequality)
+::: theorem thm:hyb-reverse-cauchy-schwarz (Reversed Cauchy-Schwarz inequality) {lean="none: this library has not stated it yet"}
 Let $x$ be timelike and $y$ any vector.
 
 1. $\langle x, y \rangle^2 \ge \langle x, x \rangle \langle y, y \rangle$, with equality exactly when $y$ is a multiple of $x$.
