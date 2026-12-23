@@ -1,7 +1,7 @@
 ---
 title: "Môđun Carlitz"
 source: content/T5-local-fields/10-positive-characteristic/06-lpos-carlitz.md
-source_hash: "4610ecef"
+source_hash: "348d8c05"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Carlitz đã tìm ra một tác động như vậy năm 1935. Bây giờ nhóm l
 Ta đặt $C_t(x) = tx + x^q$. Với $a = a_0 + a_1t + \dots + a_nt^n$ trong $A$, đặt
 $$ C_a(x) = a_0x + a_1C_t(x) + a_2C_t(C_t(x)) + \dots + a_n\underbrace{C_t(\cdots C_t}_{n}(x)\cdots) . $$ {#eq:lpos-carlitz-definition}
 
-::: lemma lem:lpos-carlitz (Các quy tắc cho $C_a$)
+::: lemma lem:lpos-carlitz (Các quy tắc cho $C_a$) {lean="none: Mathlib không có môđun Carlitz"}
 Cho $a, b \in A$ và $c \in \mathbb{F}_q$.
 
 1. Ta có $C_{a + b} = C_a + C_b$, $C_{ab}(x) = C_a(C_b(x))$ và $C_c(x) = cx$.
@@ -49,7 +49,7 @@ Các nghiệm của $C_P(x)$ với $q = 2$ và $P = t^2 + t + 1$. Phần tử $t
 
 ## Trường sinh bởi các nghiệm
 
-::: theorem thm:lpos-carlitz (Các mở rộng Carlitz)
+::: theorem thm:lpos-carlitz (Các mở rộng Carlitz) {lean="none: Mathlib không có môđun Carlitz"}
 Cho $P$ là một đa thức bất khả quy monic bậc $d$, và cho $\Lambda_P \subseteq \bar F$ là tập các nghiệm của $C_P(x)$.
 
 1. Tập $\Lambda_P$ là một không gian vectơ có số chiều $1$ trên trường $A/(P)$.

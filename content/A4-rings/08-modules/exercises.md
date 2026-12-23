@@ -118,6 +118,6 @@ Use the package `examples/A4/zmodule`.
 ## Talk about it
 
 - A vector space has a basis, and its subspaces have complements. A module over $\mathbb{Z}$ may have neither. Discuss with a friend which proofs of A1 use division by a nonzero scalar, and which still work over $\mathbb{Z}$.
-- The rank theorem passes from $R$ to a field $R/\mathfrak{m}$. Explain to a friend why the same idea cannot tell $\mathbb{Z}/4$ from $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ modulo $2\mathbb{Z}$, and what other tool can.
+- The rank theorem passes from $R$ to a field $R/\mathfrak{m}$. Explain to a friend why the same idea cannot tell $\mathbb{Z}/4$ from $\mathbb{Z}/2$ modulo $2\mathbb{Z}$, and what other tool can.
 - Similar matrices give isomorphic modules $V_A \cong V_B$. Talk about how this changes the question "are $A$ and $B$ similar?" into a question about modules.
 - A small project: for each $n$ up to $30$, count the submodules of $\mathbb{Z}/n \oplus \mathbb{Z}/n$ by a search, and compare the counts with the number of divisors of $n$.

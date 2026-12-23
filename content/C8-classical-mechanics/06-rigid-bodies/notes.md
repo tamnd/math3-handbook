@@ -8,7 +8,7 @@ Euler's book of 1765 treats the motion of rigid bodies [@euler1765], and the equ
 
 ## Where it goes
 
-The tools came from G4, Chapters 1 and 12, from A1, Chapters 1 and 12, from N2, Chapter 10, and from N4, Chapters 1, 3, 10 and 11. Noether's theorem (@thm:symn-noether) gives the reason for the constants $\mathbf{M}_s$, $M_3$ and $M_z$. The equation $\mathbf{M}' = \mathbf{M} \times \boldsymbol{\Omega}$ contains neither $R$ nor a coordinate of $R$. It is a system on the dual of the Lie algebra $\mathfrak{so}(3)$, and the same construction works for each Lie group. Chapter 8 studies systems with a full set of integrals, and the free body and the Lagrange top are examples. Chapter 10 studies what happens to such systems under a small change.
+The tools came from G4, Chapters 1 and 12, from A1, Chapters 1 and 12, from N2, Chapter 10, and from N4, Chapters 1, 3, 10 and 11. Noether's theorem (@thm:symn-noether) gives the reason for the constants $\mathbf{M}_s$, $M_3$ and $M_z$. The equation $\mathbf{M}' = \mathbf{M} \times \boldsymbol{\Omega}$ contains neither $R$ nor a coordinate of $R$. It is a system on the dual of the Lie algebra $\mathfrak{so}(3)$, and the same construction works for each Lie group. Chapter 10 studies systems with a full set of integrals, and the free body and the Lagrange top are examples. Chapter 11 studies what happens to such systems under a small change.
 
 ## Other books
 

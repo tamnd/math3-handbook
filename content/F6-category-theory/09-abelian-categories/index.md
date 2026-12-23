@@ -21,7 +21,7 @@ After this chapter you can:
 - define zero objects and zero morphisms, and find them in pointed sets, groups and modules;
 - define preadditive and additive categories and biproducts, and compute with morphisms between biproducts as matrices;
 - define kernels and cokernels by universal properties, compute them for integer matrices by the Smith normal form, and test monomorphisms by kernels;
-- define abelian categories, prove that a category with kernels and cokernels is abelian exactly when coimages and images agree, and show that some additive categories are not abelian;
+- define abelian categories, prove that an additive category with kernels and cokernels is abelian exactly when coimages and images agree, and show that some additive categories are not abelian;
 - define left exact, right exact and exact functors, and prove that hom-functors are left exact and that adjoints keep exactness on one side;
 - prove the five lemma, the snake lemma and the three by three lemma by diagram chases;
 - state the Freyd-Mitchell embedding theorem, and explain why the chases in modules prove the lemmas in every abelian category.

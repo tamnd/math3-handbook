@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/T5-local-fields/11-hilbert-symbol/09-lqfm-computing.md
-source_hash: "ddfd3998"
+source_hash: "b7eea727"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ Cũng chính hai số này quyết định xem hai dạng có tương đương h
 
 Một nghiệm trong $\mathbb{Q}_p$ có vô hạn chữ số, nên ta hỏi các chữ số đầu tiên. Khi nào thì một nghiệm của một đồng dư là đủ tốt?
 
-::: proposition prop:lqfm-lifting (Từ một đồng dư đến một nghiệm)
+::: proposition prop:lqfm-lifting (Từ một đồng dư đến một nghiệm) {lean="none: chứng minh cần bổ đề Hensel cho nhiều ẩn, mà Mathlib không có"}
 Cho $a_1, \dots, a_n \in \mathbb{Z}_p$ có định giá $0$ hoặc $1$, cho $Q = \langle a_1, \dots, a_n \rangle$, và đặt $m = 3$ nếu $p$ lẻ và $m = 5$ nếu $p = 2$. Cho $x \in \mathbb{Z}_p^n$ với $Q(x) \equiv 0 \pmod{p^m}$, và giả sử $x_j$ khả nghịch. Khi đó có một $\xi \in \mathbb{Z}_p$ với $\xi \equiv x_j \pmod{p^{m - 2}}$ sao cho $Q$ bằng $0$ nếu ta thay $x_j$ bằng $\xi$.
 
 Vậy $Q$ đẳng hướng trên $\mathbb{Q}_p$ khi và chỉ khi đồng dư $Q(x) \equiv 0 \pmod{p^m}$ có một nghiệm với một tọa độ khả nghịch.

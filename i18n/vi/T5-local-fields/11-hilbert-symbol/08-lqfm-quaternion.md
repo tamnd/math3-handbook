@@ -1,7 +1,7 @@
 ---
 title: "Các đại số quaternion"
 source: content/T5-local-fields/11-hilbert-symbol/08-lqfm-quaternion.md
-source_hash: "413d8a56"
+source_hash: "0fc7fa24"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chuẩn này có tính nhân, tức là $N(xy) = N(x)N(y)$ (@prop:csa-quaternion
 
 Một quaternion $x_0 + v$ với $v = x_1i + x_2j + x_3ij$ có *phần thuần ảo* $v$. Một quaternion là *thuần ảo* nếu $x_0 = 0$. Với $v$ thuần ảo, ta có $N(v) = -v^2$.
 
-::: lemma lem:lqfm-quaternion-norm (Chuẩn quyết định đại số)
+::: lemma lem:lqfm-quaternion-norm (Chuẩn quyết định đại số) {lean="none: Mathlib có đại số quaternion, nhưng không có liên hệ giữa đẳng cấu của chúng và các dạng chuẩn của chúng"}
 Cho $K$ là một trường có đặc số khác $2$. Hai đại số quaternion trên $K$ đẳng cấu với nhau khi và chỉ khi các chuẩn của chúng là các dạng toàn phương tương đương.
 :::
 
@@ -22,7 +22,7 @@ Cho $K$ là một trường có đặc số khác $2$. Hai đại số quaternio
 *Từ chuẩn đến đại số.* Giả sử $\mathsf A = \mathsf A_{a, b}$ và $\mathsf A'$ có các chuẩn tương đương. Gọi $N_0$ và $N_0'$ là các chuẩn trên các không gian $V$ và $V'$ gồm các quaternion thuần ảo. Khi đó $N \cong \langle 1 \rangle \perp N_0$ và $N' \cong \langle 1 \rangle \perp N_0'$. Theo @thm:lqfm-cancellation, ta có $N_0 \cong N_0'$. Vậy có một song ánh tuyến tính $f : V \to V'$ với $N_0'(f(v)) = N_0(v)$. Đặt $u = f(i)$ và $w = f(j)$. Khi đó $u^2 = -N_0'(u) = -N_0(i) = a$, và tương tự $w^2 = b$. Mặt khác, $i$ và $j$ trực giao đối với $N_0$, nên $u$ và $w$ trực giao đối với $N_0'$. Vậy $N_0'(u + w) = N_0'(u) + N_0'(w)$, tức là $(u + w)^2 = u^2 + w^2$. Điều này có nghĩa là $uw + wu = 0$. Theo @lem:csa-quaternion-maps, có một đồng cấu $\varphi : \mathsf A_{a, b} \to \mathsf A'$ với $\varphi(i) = u$ và $\varphi(j) = w$. Hạt nhân của nó là một iđêan và không chứa $1$. Vì $\mathsf A_{a, b}$ là đại số đơn nên $\varphi$ là đơn ánh. Cả hai đại số đều có số chiều $4$, nên $\varphi$ là một đẳng cấu.
 :::
 
-::: theorem thm:lqfm-quaternion (Các đại số quaternion trên một trường địa phương)
+::: theorem thm:lqfm-quaternion (Các đại số quaternion trên một trường địa phương) {lean="none: chứng minh cần ký hiệu Hilbert như một điều kiện chuẩn và các dạng chuẩn của đại số quaternion, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương có đặc số khác $2$.
 
 1. Với $a, b \in K^\times$, ta có $\mathsf A_{a, b} \cong M_2(K)$ khi và chỉ khi $(a, b) = 1$.
@@ -53,7 +53,7 @@ Trên $\mathbb{Q}_2$, ta cũng có $(5, 2) = -1$. Vậy $\mathsf A_{5, 2} \cong 
 Đại số chia $D$ có một định giá, giống như một mở rộng trường bậc $4$. Để thấy nó, ta lấy một cơ sở tốt. Cho $L = K(\sqrt\eta)$ là mở rộng bậc hai không phân nhánh, với một phần tử khả nghịch $\eta$ thích hợp. Với $K = \mathbb{Q}_2$, ta lấy $\eta = 5$. Theo @prop:lunr-norm-units, ta có $(\eta, \pi) = -1$. Vậy $D \cong \mathsf A_{\eta, \pi}$. Các phần tử $x_0 + x_1i$ lập thành một bản sao của $L$, và mỗi $x \in D$ là $x = \alpha + \beta j$ với $\alpha, \beta \in L$. Ở đây $j\alpha = \bar\alpha j$, trong đó $\bar\alpha$ là phần tử liên hợp, và $j^2 = \pi$. Khi đó @eq:lqfm-quaternion-norm trở thành
 $$ N(\alpha + \beta j) = N_{L/K}(\alpha) - \pi N_{L/K}(\beta) . $$ {#eq:lqfm-norm-pair}
 
-::: proposition prop:lqfm-quaternion-valuation (Định giá của đại số chia)
+::: proposition prop:lqfm-quaternion-valuation (Định giá của đại số chia) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $D = \mathsf A_{\eta, \pi}$ như trên, và đặt $w(x) = v_K(N(x))$ với $x \in D$, trong đó $w(0) = \infty$. Khi đó
 $$ w(\alpha + \beta j) = \min\bigl( 2v_L(\alpha),\ 2v_L(\beta) + 1 \bigr) , $$ {#eq:lqfm-quaternion-valuation}
 và $w(xy) = w(x) + w(y)$ và $w(x + y) \geq \min( w(x), w(y) )$ với mọi $x, y \in D$. Tập hợp $\mathcal{O}_D = \{ x : w(x) \geq 0 \}$ là vành $\mathcal{O}_L \oplus \mathcal{O}_Lj$. Các phần tử với $w(x) \geq 1$ lập thành iđêan $j\mathcal{O}_D$, và $\mathcal{O}_D/j\mathcal{O}_D$ là trường có $q^2$ phần tử.
@@ -77,7 +77,7 @@ Trong $\mathsf A_{5, 2}$, chuẩn của $1, i, j, ij$ lần lượt là $1, -5, 
 
 Theo ngôn ngữ của Chương 6, $D$ có bậc thặng dư $2$ và chỉ số phân nhánh $2$ trên $K$, và $2 \cdot 2 = 4$ là số chiều của nó. Điều mới trong $D$ là hệ thức $j\alpha = \bar\alpha j$: phép liên hợp bởi $j$ tác động lên trường thặng dư như ánh xạ Frobenius $c \mapsto c^q$. Trong một trường, phép liên hợp là ánh xạ đồng nhất.
 
-::: corollary cor:lqfm-quaternion-fields (Mọi mở rộng bậc hai trong một đại số)
+::: corollary cor:lqfm-quaternion-fields (Mọi mở rộng bậc hai trong một đại số) {lean="none: chứng minh cần tính duy nhất của đại số chia quaternion, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương có đặc số khác $2$, cho $D$ là đại số quaternion chia của nó, và cho $c \in K^\times$ không phải là một bình phương. Khi đó có một $u \in D$ với $u^2 = c$. Vậy $D$ chứa một bản sao của mỗi mở rộng bậc hai của $K$.
 :::
 

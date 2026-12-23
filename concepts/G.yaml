@@ -10913,6 +10913,76 @@
   home: G12/12-lattices/05-mahl-criterion
   prerequisites: [space-of-lattices, siegel-set]
   mathlib: none
+- id: cartan-involution
+  term:
+    en: Cartan involution
+    vi: phép đối hợp Cartan
+  forms:
+    en: [Cartan involutions]
+    vi: [các phép đối hợp Cartan]
+  home: G12/11-noncompact-groups/02-ncss-involution
+  prerequisites: [killing-form]
+  mathlib: none
+- id: cartan-decomposition
+  term:
+    en: Cartan decomposition
+    vi: phân tích Cartan
+  forms:
+    en: [Cartan decompositions]
+    vi: [các phân tích Cartan]
+  home: G12/11-noncompact-groups/03-ncss-cartan
+  prerequisites: [cartan-involution]
+  mathlib: none
+- id: restricted-root
+  term:
+    en: restricted root
+    vi: nghiệm hạn chế
+  forms:
+    en: [restricted roots]
+    vi: [các nghiệm hạn chế]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [cartan-involution, root-system]
+  mathlib: none
+- id: real-rank
+  term:
+    en: real rank
+    vi: hạng thực
+  forms:
+    en: [real ranks]
+    vi: [các hạng thực]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [restricted-root]
+  mathlib: none
+- id: iwasawa-decomposition
+  term:
+    en: Iwasawa decomposition
+    vi: phân tích Iwasawa
+  forms:
+    en: [Iwasawa decompositions]
+    vi: [các phân tích Iwasawa]
+  home: G12/11-noncompact-groups/05-ncss-iwasawa
+  prerequisites: [cartan-decomposition, restricted-root]
+  mathlib: none
+- id: real-parabolic-subgroup
+  term:
+    en: standard real parabolic subgroup
+    vi: nhóm con parabolic thực chuẩn
+  forms:
+    en: [standard real parabolic subgroups]
+    vi: [các nhóm con parabolic thực chuẩn]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [iwasawa-decomposition]
+  mathlib: none
+- id: bruhat-decomposition-real
+  term:
+    en: Bruhat decomposition of a real group
+    vi: phân tích Bruhat của một nhóm thực
+  forms:
+    en: [Bruhat decompositions of a real group]
+    vi: [các phân tích Bruhat của một nhóm thực]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [real-parabolic-subgroup]
+  mathlib: none
 - id: compact-real-form
   term:
     en: compact real form
@@ -11052,3 +11122,36 @@
     vi: [các điểm lùi]
   home: G9/02-transversality/08-trnv-generic
   prerequisites: [fold-point]
+- id: mod-2-intersection-number
+  term:
+    en: intersection number modulo 2
+    vi: số giao modulo 2
+  forms:
+    en: [intersection numbers modulo 2]
+    vi: [các số giao modulo 2]
+  home: G9/03-intersection-mod-2/02-mint-number
+  prerequisites: [transverse-maps, smooth-homotopy, mod-2-degree]
+- id: one-sided-curve
+  term:
+    en: one-sided curve
+    vi: đường cong một phía
+  forms:
+    en: [one-sided curves]
+    vi: [các đường cong một phía]
+  home: G9/03-intersection-mod-2/04-mint-self
+  prerequisites: [mod-2-intersection-number, normal-bundle]
+- id: mod-2-winding-number
+  term:
+    en: winding number modulo 2
+    vi: số vòng quấn modulo 2
+  forms:
+    en: [winding numbers modulo 2]
+    vi: [các số vòng quấn modulo 2]
+  home: G9/03-intersection-mod-2/05-mint-separation
+  prerequisites: [mod-2-intersection-number, mod-2-degree]
+- id: separation-theorem-for-hypersurfaces
+  term:
+    en: separation theorem for hypersurfaces
+    vi: định lý tách cho siêu mặt
+  home: G9/03-intersection-mod-2/05-mint-separation
+  prerequisites: [mod-2-intersection-number, jordan-brouwer-separation, simply-connected-space]

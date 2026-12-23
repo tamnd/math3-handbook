@@ -4,7 +4,7 @@ title: Where the principle fails
 
 For quadratic forms zeros at all places give a rational zero. Is this true for other equations? One more step in the degree is too much. The first example was found by Lind in 1940 and by Reichardt in 1942.
 
-::: theorem thm:lhmk-lind-reichardt (Lind and Reichardt)
+::: theorem thm:lhmk-lind-reichardt (Lind and Reichardt) {lean="none: the proof is long and is left to a later pass"}
 The equation
 $$ 2y^2 = x^4 - 17z^4 $$ {#eq:lhmk-lind}
 has a solution other than $(0, 0, 0)$ in $\mathbb{R}$ and in $\mathbb{Q}_p$ for each prime $p$. It has no such solution in $\mathbb{Q}$.

@@ -1,7 +1,7 @@
 ---
 title: "Tối ưu không lồi: điều gì có thể được bảo đảm"
 source: content/C4-optimization/12-nonconvex/index.md
-source_hash: "1847b3e6"
+source_hash: "d4ff2cd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4$. Gradient $(x, y^3 - y)$
 Phương pháp hạ gradient với bước $\frac18$ trên $f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4$ từ mười hai điểm xuất phát ngẫu nhiên trong $[-1, 1]^2$, với hạt giống $12$. Các đường mảnh là các đường mức của $f$ tại $-0.2$, $-0.1$, $0$, $0.25$ và $0.6$. Đường mức $0$ đi qua điểm yên ngựa ngặt tại gốc tọa độ. Mỗi đường đi kết thúc tại điểm cực tiểu $(0, 1)$ hoặc $(0, -1)$ ở cùng phía với điểm xuất phát của nó, và các đường đi xuất phát gần đường thẳng $y = 0$ đi qua gần điểm yên ngựa trước.
 :::
 
-Hàm này không lồi, và không điều gì trong các Chương 6 đến 10 áp dụng được cho nó ở dạng hiện có. Phần lớn các bài toán của thống kê, xử lý tín hiệu và học máy thuộc loại này. Chương này hỏi những gì vẫn còn chứng minh được. Một số bảo đảm còn nguyên vẹn: phương pháp hạ gradient tìm được một điểm có gradient nhỏ với tốc độ của Chương 6, và dưới một bất đẳng thức, yếu hơn tính lồi, nó hội tụ tuyến tính tới một điểm cực tiểu toàn cục. Một số còn lại ở dạng yếu hơn: từ một điểm xuất phát ngẫu nhiên, phương pháp hạ gradient tránh được các điểm yên ngựa ngặt, và một phiên bản có nhiễu loạn thoát khỏi chúng trong một thời gian bị chặn. Và một số mất hẳn: quyết định một điểm có phải là điểm cực tiểu địa phương hay không là NP-khó, và việc tìm một cực tiểu toàn cục của một hàm Lipschitz theo $n$ biến cần một số lần tính giá trị tăng theo hàm mũ của $n$.
+Hàm này không lồi, và không điều gì trong các Chương 6 đến 10 áp dụng được cho nó ở dạng hiện có. Phần lớn các bài toán của thống kê, xử lý tín hiệu và học máy thuộc loại này. Chương này hỏi những gì vẫn còn chứng minh được. Một số bảo đảm còn nguyên vẹn: phương pháp hạ gradient tìm được một điểm có gradient nhỏ với tốc độ của Chương 6, và dưới một bất đẳng thức, yếu hơn tính lồi mạnh, nó hội tụ tuyến tính tới một điểm cực tiểu toàn cục. Một số còn lại ở dạng yếu hơn: từ một điểm xuất phát ngẫu nhiên, phương pháp hạ gradient tránh được các điểm yên ngựa ngặt, và một phiên bản có nhiễu loạn thoát khỏi chúng trong một thời gian bị chặn. Và một số mất hẳn: quyết định một điểm có phải là điểm cực tiểu địa phương hay không là NP-khó, và việc tìm một cực tiểu toàn cục của một hàm Lipschitz theo $n$ biến cần một số lần tính giá trị tăng theo hàm mũ của $n$.
 
 @sec:ncvx-stationary và @sec:ncvx-pl đưa ra các tốc độ, @sec:ncvx-saddles và @sec:ncvx-escape xét các điểm yên ngựa, @sec:ncvx-hard đưa ra các cận dưới và hai phương pháp toàn cục, và @sec:ncvx-benign xét các bài toán lành tính. Các chương trình nằm trong `examples/C4/nonconvex/`.
 

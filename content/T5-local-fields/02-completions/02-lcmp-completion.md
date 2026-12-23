@@ -8,7 +8,7 @@ Let $K$ be a field with an absolute value, and let $\hat K$ be its [[completion]
 
 A completion can change much. The value group of $\mathbb{Q}$ with the usual absolute value is the countable group of positive rational numbers, and the one of its completion $\mathbb{R}$ is the group of all positive numbers. In the nonarchimedean case no new value appears, and no new residue class.
 
-::: proposition prop:lcmp-invariants (Value group and residue field of the completion)
+::: proposition prop:lcmp-invariants (Value group and residue field of the completion) {lean="none: Mathlib has the completion of a valued field, but not its value group and its residue field"}
 Let the absolute value of $K$ be nonarchimedean.
 
 1. $\hat K$ has the same value group as $K$: for each $x \in \hat K$ with $x \neq 0$ and each $a \in K$ with $\lvert x - a \rvert < \lvert x \rvert$ we have $\lvert a \rvert = \lvert x \rvert$.
@@ -50,7 +50,7 @@ Let $a_n \to x$ and $b_n \to y$. Then $a_n + b_n \to x + y$ and $a_nb_n \to xy$,
 The image lies in the closure of $\sigma(K)$ by construction. Since $\hat\sigma$ keeps distances, the image is a complete space, so it is closed in $L$. It contains $\sigma(K)$, so it is the whole closure.
 :::
 
-::: corollary cor:lcmp-recognize (How to recognize a completion)
+::: corollary cor:lcmp-recognize (How to recognize a completion) {lean="none: the proof is long and is left to a later pass"}
 Let $L$ be a complete field and $K$ a dense subfield, with the absolute value of $L$. Then the inclusion extends to an isomorphism $\hat K \cong L$ that keeps the absolute value.
 :::
 

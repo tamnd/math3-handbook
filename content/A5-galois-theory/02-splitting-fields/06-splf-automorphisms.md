@@ -47,7 +47,7 @@ The four automorphisms of $\mathbb{Q}(\sqrt 2, \sqrt 3)$ over $\mathbb{Q}$ in a 
 :::
 
 ::: example ex:splf-cbrt2-trivial (A field with no automorphisms but the identity)
-Let $L = \mathbb{Q}(\theta)$ with $\theta = \sqrt[3]{2}$. A $\mathbb{Q}$-automorphism sends $\theta$ to a cube root of 2 in $L$. The field $L$ lies in $\mathbb{R}$, and $\theta$ is the only real cube root of 2. So $\sigma(\theta) = \theta$, and $\operatorname{Aut}(L/\mathbb{Q})$ is trivial, though $[L : \mathbb{Q}] = 3$. The bound of @thm:splf-aut-bound fails here because $L$ is not a splitting field.
+Let $L = \mathbb{Q}(\theta)$ with $\theta = \sqrt[3]{2}$. A $\mathbb{Q}$-automorphism sends $\theta$ to a cube root of 2 in $L$. The field $L$ lies in $\mathbb{R}$, and $\theta$ is the only real cube root of 2. So $\sigma(\theta) = \theta$, and $\operatorname{Aut}(L/\mathbb{Q})$ is trivial, though $[L : \mathbb{Q}] = 3$. The equality of @thm:splf-aut-bound fails here, because $L$ is not a splitting field.
 :::
 
 ::: proposition prop:splf-cbrt2-s3 (The automorphisms of Q(∛2, ω))

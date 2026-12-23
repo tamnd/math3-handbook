@@ -4,7 +4,7 @@ title: The algebraic closure is not complete
 
 The absolute value of $\mathbb{Q}_p$ extends to $\bar{\mathbb{Q}}_p$ in exactly one way. Each finite extension in $\bar{\mathbb{Q}}_p$ is complete. Their union is not.
 
-::: proposition prop:lext-not-complete (A series without a limit)
+::: proposition prop:lext-not-complete (A series without a limit) {lean="none: the proof needs the roots of unity of order prime to p in finite extensions of the p-adic numbers, which this library has not stated yet"}
 For $n \geq 1$ let $a_n \in \bar{\mathbb{Q}}_p$ be a root of unity of order $p^{n!} - 1$. The series $\sum_{n \geq 1} a_np^n$ has no limit in $\bar{\mathbb{Q}}_p$. So $\bar{\mathbb{Q}}_p$ is not complete.
 :::
 

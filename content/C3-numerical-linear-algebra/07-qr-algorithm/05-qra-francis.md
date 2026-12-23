@@ -70,7 +70,7 @@ The shifts can cycle. The cyclic shift matrix, with ones on the subdiagonal and 
 
 If no entry has deflated after 10 or 20 steps on the current block, the **exceptional shift** breaks the cycle. With $w = \lvert h_{m, m - 1} \rvert + \lvert h_{m - 1, m - 2} \rvert$ and $h = h_{mm} + 0.75 w$, it takes
 $$ s = 2 h , \qquad t = h^{2} + 0.4375 \, w^{2} , $$ {#eq:qra-exceptional}
-the eigenvalues of the matrix with rows $(h, -0.4375 w)$ and $(w, h)$. The constants come from EISPACK and rest on experience. No proof of convergence is known even with them, but failures are rare.
+the trace and the determinant of the matrix with rows $(h, -0.4375 w)$ and $(w, h)$. The constants come from EISPACK and rest on experience. No proof of convergence is known even with them, but failures are rare.
 
 ## The algorithm
 

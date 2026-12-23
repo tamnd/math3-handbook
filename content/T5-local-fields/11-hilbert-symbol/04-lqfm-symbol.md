@@ -19,7 +19,7 @@ Over $\mathbb{C}$ the symbol is always $1$. Over $\mathbb{R}$ it is $-1$ if $a$ 
 
 If $a$ is not a square, then $z^2 - ax^2$ is the norm of $z + x\sqrt a$ from the field $K(\sqrt a)$.
 
-::: proposition prop:lqfm-norm (The symbol as a norm condition)
+::: proposition prop:lqfm-norm (The symbol as a norm condition) {lean="none: the proof is long and is left to a later pass"}
 Let $K$ be a field of characteristic not $2$, and let $a, b \in K^\times$. The equation $z^2 = ax^2 + by^2$ has a nontrivial solution in $K$ if and only if $b$ is the norm of an element of $K(\sqrt a)^\times$. If $a$ is a square, then $K(\sqrt a) = K$, the norm is the identity, and both statements are true for each $b$.
 :::
 
@@ -35,7 +35,7 @@ The last rule is the second one with $b = a$, because $-a^2$ and $-1$ are in the
 
 The group $N_a$ contains all squares $c^2 = N(c)$. For a local field $K$ its size is known.
 
-::: theorem thm:lqfm-symbol (The Hilbert symbol is bimultiplicative and nondegenerate)
+::: theorem thm:lqfm-symbol (The Hilbert symbol is bimultiplicative and nondegenerate) {lean="none: the proof needs the index of the squares and the norm groups of quadratic extensions, which this library has not stated yet"}
 Let $K$ be a local field of characteristic not $2$. For all $a, a', b, b' \in K^\times$ we have
 $$ (a, bb') = (a, b)(a, b') , \qquad (aa', b) = (a, b)(a', b) . $$ {#eq:lqfm-bimultiplicative}
 If $a$ is not a square, then there is a $b \in K^\times$ with $(a, b) = -1$. In this case $N_a$ is a subgroup of index $2$ in $K^\times$.
@@ -53,7 +53,7 @@ If we define a sign by @eq:lqfm-symbol over $\mathbb{Q}$, then it is not multipl
 
 The group $K^\times/K^{\times 2}$ is a vector space over $\mathbb{F}_2$. Its dimension is $2$ if $q$ is odd, and $d + 2$ if $K$ is an extension of $\mathbb{Q}_2$ of degree $d$ (@cor:lcdv-square-classes, and @prop:padl-squares for $\mathbb{Q}_p$). If we write the values $1$ and $-1$ as $0$ and $1$ in $\mathbb{F}_2$, then the symbol is a symmetric bilinear form on this space, and the theorem says that it is nondegenerate. Linear algebra then gives two facts that we use later.
 
-::: corollary cor:lqfm-duality (Prescribed symbols)
+::: corollary cor:lqfm-duality (Prescribed symbols) {lean="none: the proof needs the nondegeneracy of the Hilbert symbol, which this library has not stated yet"}
 Let $K$ be a local field of characteristic not $2$.
 
 1. Let $a, a' \in K^\times$ be such that $a$, $a'$ and $aa'$ are not squares. Then for all signs $s, s' \in \{1, -1\}$ there is an $x \in K^\times$ with $(a, x) = s$ and $(a', x) = s'$.

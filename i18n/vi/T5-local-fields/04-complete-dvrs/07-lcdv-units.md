@@ -1,7 +1,7 @@
 ---
 title: "Cấu trúc của nhóm các phần tử khả nghịch"
 source: content/T5-local-fields/04-complete-dvrs/07-lcdv-units.md
-source_hash: "a488013a"
+source_hash: "0c331fc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ trong đó $\pi^{\mathbb{Z}}$ là nhóm các lũy thừa của $\pi$ và $\mu_{q
 
 ## Lũy thừa với số mũ p-adic
 
-::: lemma lem:lcdv-zp-powers (Nhóm các phần tử khả nghịch chính là một $\mathbb{Z}_p$-môđun)
+::: lemma lem:lcdv-zp-powers (Nhóm các phần tử khả nghịch chính là một $\mathbb{Z}_p$-môđun) {lean="none: Mathlib không có lũy thừa của các đơn vị gần 1 với số mũ p-adic"}
 Cho $k$ có đặc số $p > 0$, cho $u \in U_K^{(1)}$ và $a \in \mathbb{Z}_p$. Nếu các số nguyên $a_j$ hội tụ tới $a$ trong $\mathbb{Z}_p$ thì $u^{a_j}$ hội tụ tới một phần tử $u^a \in U_K^{(1)}$ chỉ phụ thuộc vào $u$ và $a$. Với phép toán này, $U_K^{(1)}$ là một $\mathbb{Z}_p$-môđun, viết theo lối nhân, và mỗi $U_K^{(n)}$ là một môđun con. Nếu $K$ có đặc số $0$ thì $\log(u^a) = a\log u$.
 :::
 
@@ -26,7 +26,7 @@ Với $p$ lẻ và $u = 1 + p$ trong $\mathbb{Q}_p$, ánh xạ $a \mapsto (1 + p
 
 ## Đặc số 0
 
-::: theorem thm:lcdv-units-zero (Các phần tử khả nghịch trong đặc số 0)
+::: theorem thm:lcdv-units-zero (Các phần tử khả nghịch trong đặc số 0) {lean="none: chứng minh cần lôgarit p-adic, mà Mathlib không có"}
 Cho $K$ là một trường địa phương có đặc số $0$, có bậc $d$ trên $\mathbb{Q}_p$. Các căn của đơn vị trong $K$ có cấp là một lũy thừa của $p$ lập thành một nhóm cyclic hữu hạn $\mu_{p^r}$, và
 $$ U_K^{(1)} \cong \mu_{p^r} \times \mathbb{Z}_p^d , \qquad K^\times \cong \mathbb{Z} \times \mathbb{Z}/(q - 1) \times \mathbb{Z}/p^r \times \mathbb{Z}_p^d . $$ {#eq:lcdv-units-zero}
 Đẳng cấu thứ nhất là một đẳng cấu của các $\mathbb{Z}_p$-môđun, và cả hai là đẳng cấu của các nhóm tôpô.
@@ -40,7 +40,7 @@ Nhóm $U_K^{(1)}/U_K^{(n)}$ hữu hạn. Vậy $U_K^{(1)}$ là một $\mathbb{Z}
 Các phần tử của $T$ là các $u \in U_K^{(1)}$ mà $u^{p^N} = 1$ với một $N$ nào đó. Theo phần 3 của @thm:lcdv-log-exp, đó là các căn của đơn vị trong $K$ có cấp là lũy thừa của $p$. Một nhóm con hữu hạn của $K^\times$ là nhóm cyclic (@prop:fab-field-cyclic). Một ánh xạ $\mathbb{Z}_p$-tuyến tính $\mathbb{Z}_p^d \times T \to U_K^{(1)}$ thì liên tục, và một song ánh liên tục từ một không gian compact đến một không gian Hausdorff có ánh xạ ngược liên tục. Kết hợp với @eq:lcdv-three-parts, ta được khẳng định về $K^\times$.
 :::
 
-::: corollary cor:lcdv-units-qp (Các phần tử khả nghịch của $\mathbb{Q}_p$)
+::: corollary cor:lcdv-units-qp (Các phần tử khả nghịch của $\mathbb{Q}_p$) {lean="none: chứng minh cần lôgarit p-adic, mà Mathlib không có"}
 Với $p$ lẻ, ta có $\mathbb{Q}_p^\times \cong \mathbb{Z} \times \mathbb{Z}/(p - 1) \times \mathbb{Z}_p$, và mỗi phần tử khả nghịch của $\mathbb{Z}_p$ là $\zeta(1 + p)^a$ với một $\zeta \in \mu_{p - 1}$ duy nhất và một $a \in \mathbb{Z}_p$ duy nhất. Với $p = 2$, ta có $\mathbb{Q}_2^\times \cong \mathbb{Z} \times \mathbb{Z}/2 \times \mathbb{Z}_2$, và mỗi phần tử khả nghịch của $\mathbb{Z}_2$ là $\pm 5^a$ với một dấu duy nhất và một $a \in \mathbb{Z}_2$ duy nhất.
 :::
 
@@ -60,7 +60,7 @@ Viết $7 = [2] \cdot 6^a$, như trong @fig:lcdv-units. Modulo $25$, ta có $[2]
 
 ## Đặc số p
 
-::: theorem thm:lcdv-units-p (Các phần tử khả nghịch trong đặc số $p$)
+::: theorem thm:lcdv-units-p (Các phần tử khả nghịch trong đặc số $p$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K = \mathbb{F}_q((t))$ với $q = p^f$, và cho $w_1, \dots, w_f$ là một cơ sở của $\mathbb{F}_q$ trên $\mathbb{F}_p$. Gọi $I$ là tập các cặp $(n, i)$ với $n \geq 1$ nguyên tố cùng nhau với $p$ và $1 \leq i \leq f$. Ánh xạ
 $$ \prod_{(n, i) \in I} \mathbb{Z}_p \to U_K^{(1)} , \qquad (a_{n, i}) \mapsto \prod_{(n, i) \in I} (1 + w_it^n)^{a_{n, i}} , $$ {#eq:lcdv-units-p}
 là một đẳng cấu của các nhóm tôpô và của các $\mathbb{Z}_p$-môđun. Vậy $U_K^{(1)}$ là tích của một họ đếm được các bản sao của $\mathbb{Z}_p$.

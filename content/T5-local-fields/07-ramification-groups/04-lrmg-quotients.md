@@ -4,7 +4,7 @@ title: The quotients
 
 The chain of the ramification groups is a copy of a part of the filtration of the units of $L$. The map is $\sigma \mapsto \frac{\sigma(\Pi)}\Pi$. In @prop:lunr-tame-group we used it for tame extensions, and there it was enough to look at the class modulo $\Pi$. Now we go through all levels. Recall that $U_L^{(0)} = U_L$, that $U_L/U_L^{(1)} \cong \ell^\times$, and that $U_L^{(i)}/U_L^{(i + 1)} \cong \ell$ for $i \geq 1$ (@prop:lcdv-filtration).
 
-::: theorem thm:lrmg-quotients (The quotients of the chain)
+::: theorem thm:lrmg-quotients (The quotients of the chain) {lean="none: the proof is long and is left to a later pass"}
 For each $i \geq 0$ the map
 $$ \theta_i \colon G_i/G_{i + 1} \to U_L^{(i)}/U_L^{(i + 1)} , \qquad \sigma \mapsto \frac{\sigma(\Pi)}\Pi , $$ {#eq:lrmg-theta}
 is an injective homomorphism. It does not depend on the choice of the uniformizer $\Pi$. So $G_0/G_1$ is isomorphic to a subgroup of $\ell^\times$, and for $i \geq 1$ the group $G_i/G_{i + 1}$ is isomorphic to a subgroup of the additive group $\ell$.
@@ -24,7 +24,7 @@ The element $\tau(\Pi)$ is a uniformizer. So the first factor has the same class
 
 For $i \geq 1$ the isomorphism $U_L^{(i)}/U_L^{(i + 1)} \cong \ell$ sends the class of $1 + a\Pi^i$ to the class of $a$. This one depends on $\Pi$. When we write $\theta_i(\sigma) \in \ell$, we have chosen a uniformizer.
 
-::: corollary cor:lrmg-structure (Orders)
+::: corollary cor:lrmg-structure (Orders) {lean="none: the proof needs the injections of the quotients of the chain into the unit groups, which this library has not stated yet"}
 Let $p$ be the characteristic of $k$.
 
 1. If $p = 0$, then $G_1 = 1$, and $G_0$ is cyclic.
@@ -42,7 +42,7 @@ For part 3 the group $\ell^\times$ has $q^f - 1$ elements. Let $G$ be abelian, l
 
 The order of $G_0/G_1$ is therefore the part of $e$ that is prime to $p$, and the order of $G_1$ is the power of $p$ in $e$.
 
-::: corollary cor:lrmg-solvable (Galois groups over a local field are solvable)
+::: corollary cor:lrmg-solvable (Galois groups over a local field are solvable) {lean="none: the proof needs the structure of the ramification groups, which this library has not stated yet"}
 Let $K$ be a local field. Then the Galois group of each finite Galois extension of $K$ is a [[solvable-group]].
 :::
 

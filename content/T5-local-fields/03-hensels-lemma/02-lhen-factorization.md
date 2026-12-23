@@ -20,7 +20,7 @@ The constant terms of the two factors of $x^4 + 1$ over $\mathbb{Z}_5$, with the
 
 If the value group of $K$ is dense, there is no uniformizer and no next digit. The proof below uses in place of $\pi$ a coefficient of the first error. This idea makes discrete value groups unnecessary.
 
-::: theorem thm:lhen-factorization (Hensel's lemma for factorizations)
+::: theorem thm:lhen-factorization (Hensel's lemma for factorizations) {lean="none: Mathlib has Hensel's lemma for roots, but not for factorizations"}
 Let $K$ be complete, and let $f \in \mathcal{O}[x]$ with $\bar f \neq 0$. Let $\bar f = g_1h_1$ in $k[x]$ with coprime polynomials $g_1, h_1$. Then there are $g, h \in \mathcal{O}[x]$ with
 $$ f = gh , \qquad \bar g = g_1 , \qquad \bar h = h_1 , \qquad \deg g = \deg g_1 . $$ {#eq:lhen-factorization}
 If $g_1$ is monic, then there is exactly one such pair with $g$ monic.
@@ -54,7 +54,7 @@ The factors in the theorem are more than coprime over $K$. They generate the uni
 $$ \operatorname{Res}(g, h) = \det\bigl( A[x]/(g) \to A[x]/(g) , \; r \mapsto hr \bigr) . $$ {#eq:lhen-resultant}
 For $A = K$ and $g = \prod(x - \alpha_i)$ over an algebraic closure this is $\prod h(\alpha_i)$, because the $h(\alpha_i)$ are the eigenvalues of the map with their multiplicities. So it agrees with @def:splf-resultant. The determinant is $1$ for $m = 0$.
 
-::: lemma lem:lhen-coprime (Coprime reductions)
+::: lemma lem:lhen-coprime (Coprime reductions) {lean="none: Mathlib has the resultant, but not its link with coprime reductions over a local ring"}
 Let $A$ be a commutative local ring with maximal ideal $\mathfrak{m}$ and residue field $k$. Let $g, h \in A[x]$, with $g$ monic. The reductions $\bar g, \bar h$ are coprime in $k[x]$ exactly when $\operatorname{Res}(g, h)$ is a unit of $A$. In this case there are $a, b \in A[x]$ with $ag + bh = 1$.
 :::
 
@@ -62,7 +62,7 @@ Let $A$ be a commutative local ring with maximal ideal $\mathfrak{m}$ and residu
 The reduction of $\operatorname{Res}(g, h)$ is $\operatorname{Res}(\bar g, \bar h)$. This is not $0$ exactly when multiplication by $\bar h$ is bijective on $k[x]/(\bar g)$, that is, when $\bar h$ is a unit modulo $\bar g$. An element of $A$ is a unit exactly when its reduction is not $0$. If the determinant is a unit, multiplication by $h$ on $A[x]/(g)$ is bijective, so $bh = 1$ in this ring for some $b$.
 :::
 
-::: corollary cor:lhen-unique-factors (Only one lift)
+::: corollary cor:lhen-unique-factors (Only one lift) {lean="none: the proof needs the lemma on coprime reductions, which this library has not stated yet"}
 Let $A$ be a commutative local ring, and let $f = gh = g'h'$ in $A[x]$ with monic $g, g'$. If $\bar g = \bar g'$ and $\bar h = \bar h'$, and $\bar g, \bar h$ are coprime, then $g = g'$ and $h = h'$.
 :::
 

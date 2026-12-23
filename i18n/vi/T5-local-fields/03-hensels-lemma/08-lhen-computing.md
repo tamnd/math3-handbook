@@ -1,7 +1,7 @@
 ---
 title: "Phân tích nhân tử bằng máy tính"
 source: content/T5-local-fields/03-hensels-lemma/08-lhen-computing.md
-source_hash: "700dfe3b"
+source_hash: "f5a60f86"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Cho $f \in \mathbb{Z}[x]$ có hệ số cao nhất 1 và không có nhân tử b
 $$ f = g_1g_2 \cdots g_r \qquad \text{trong } \mathbb{Z}_p[x] , $$ {#eq:lhen-local-factors}
 trong đó mỗi $g_i$ bất khả quy. Do tính phân tích duy nhất trong $\mathbb{Q}_p[x]$, mỗi nhân tử có hệ số cao nhất 1 trên $\mathbb{Z}$ là tích của một số $g_i$. Ta biết các $g_i$ modulo $p^n$. Khi nào điều này đủ để biết một hệ số nguyên?
 
-::: lemma lem:lhen-coefficient-bound (Độ lớn các hệ số của một nhân tử)
+::: lemma lem:lhen-coefficient-bound (Độ lớn các hệ số của một nhân tử) {lean="none: chứng minh cần các chặn cho nghiệm của một đa thức, mà thư viện này chưa phát biểu"}
 Cho $f(x) = x^d + a_{d - 1}x^{d - 1} + \dots + a_0 \in \mathbb{Z}[x]$ và $M = \max \lvert a_i \rvert$. Khi đó mọi hệ số của mọi nhân tử có hệ số cao nhất 1 của $f$ trên $\mathbb{Z}$ có giá trị tuyệt đối nhỏ hơn $(M + 2)^d$, nếu nhân tử đó có bậc ít nhất là $1$.
 :::
 

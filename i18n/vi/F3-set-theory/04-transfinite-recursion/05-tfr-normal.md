@@ -1,7 +1,7 @@
 ---
 title: Hàm chuẩn tắc và điểm bất động
 source: content/F3-set-theory/04-transfinite-recursion/05-tfr-normal.md
-source_hash: "c25ebba6"
+source_hash: "9df2aa53"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Phần 2 của định lý cần cận trên nhỏ nhất của một tập các
 
 Đặt $f(\alpha) = \omega + \alpha$, một hàm chuẩn tắc theo @ex:tfr-normal-examples. Điểm bất động nhỏ nhất của nó là $\beta = \sup_n f^n(0)$, theo @thm:tfr-fixed-point. Các lần lặp là
 $$ 0 , \quad \omega , \quad \omega + \omega = \omega \cdot 2 , \quad \omega + \omega \cdot 2 = \omega \cdot 3 , \quad \dots $$
-Ở đây $\omega \cdot k$ là kiểu thứ tự của $k$ bản sao của $\omega$, bản này sau bản kia, như trong Chương 3, và $\omega + \omega \cdot k = \omega \cdot (k + 1)$ là thêm một bản sao ở phía trước. Vậy $\beta = \sup_k \omega \cdot k$. Trong hình mặt phẳng @fig:wo-lex-plane, $\omega \cdot k$ là tập các điểm của $k$ cột đầu tiên, và cận trên nhỏ nhất là toàn bộ $\omega \times \omega$ với thứ tự từ điển, tức là số thứ tự $\omega^2$.
+Ở đây $\omega \cdot k$ là kiểu thứ tự của $k$ bản sao của $\omega$, bản này sau bản kia, như trong Chương 3, và $\omega + \omega \cdot k = \omega \cdot (k + 1)$ là thêm một bản sao ở phía trước. Vậy $\beta = \sup_k \omega \cdot k$. Trong hình mặt phẳng @fig:wo-lex-plane, $\omega \cdot k$ là tập các điểm của $k$ hàng đầu tiên, và cận trên nhỏ nhất là toàn bộ $\omega \times \omega$ với thứ tự từ điển, tức là số thứ tự $\omega^2$.
 
 Vậy số thứ tự nhỏ nhất với $\omega + \beta = \beta$ là $\beta = \omega^2$. Không có số thứ tự nhỏ hơn nào là điểm bất động. Cho $\gamma < \omega^2$, và gọi $k$ là số nhỏ nhất với $\gamma < \omega \cdot (k + 1)$. Khi đó $\omega \cdot k \le \gamma$, và vì $f$ tăng, $f(\gamma) \ge f(\omega \cdot k) = \omega \cdot (k + 1) > \gamma$. Với số học của Chương 5 bạn có thể chứng tỏ rằng các điểm bất động của $f$ đúng là các số thứ tự $\beta \ge \omega^2$.
 

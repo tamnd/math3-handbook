@@ -4,7 +4,7 @@ title: Krasner's lemma
 
 A coefficient of a polynomial over $\mathbb{Q}_p$ is known only up to a small error. What happens to the roots, and to the field that a root generates, if we change the coefficients a little? For the roots the answer is an estimate. As in Chapter 3, $\lVert g \rVert$ is the largest absolute value of a coefficient of $g(x)$.
 
-::: lemma lem:lext-continuity (Roots depend continuously on the coefficients)
+::: lemma lem:lext-continuity (Roots depend continuously on the coefficients) {lean="none: the proof is long and is left to a later pass"}
 Let $M$ be a nonarchimedean valued field. Let $g, h \in M[x]$ be monic of degree $n$, and suppose that $h(x)$ is a product of linear factors over $M$. For each root $\alpha \in M$ of $g(x)$ there is a root $\beta$ of $h(x)$ with
 $$ \lvert \alpha - \beta \rvert \leq \bigl( \lVert g - h \rVert \cdot \max(1, \lvert \alpha \rvert)^{n - 1} \bigr)^{1/n} . $$ {#eq:lext-continuity}
 :::
@@ -37,7 +37,7 @@ Then $\lvert a'' - a \rvert \leq \max(\lvert a'' - b \rvert, \lvert b - a \rvert
 The conjugates $a$, $a'$, $a''$ of $a = \sqrt[3]2$ over $\mathbb{Q}_2$. Each two have the distance $2^{-1/3}$. The open disk around $a$ with this radius contains no other conjugate. For each algebraic $b$ in this disk the field $K(b)$ contains $K(a)$. The element $a$ is the only one of the three that $K(b)$ must contain.
 :::
 
-::: proposition prop:lext-near-polynomials (Near polynomials give the same fields)
+::: proposition prop:lext-near-polynomials (Near polynomials give the same fields) {lean="none: the proof needs the continuity of the roots, which this library has not stated yet"}
 Let $K$ be complete and nonarchimedean, and let $g \in K[x]$ be monic, irreducible and separable of degree $n \geq 2$. Let $a$ be a root of $g(x)$ in $\bar K$, let $\rho$ be the smallest distance of $a$ from another root, and $R = \max(1, \lvert a \rvert)$. Let $h \in K[x]$ be monic of degree $n$ with
 $$ \lVert g - h \rVert < \frac{\rho^n}{R^{n - 1}} . $$ {#eq:lext-krasner-bound}
 Then $h(x)$ is irreducible and separable, and it has a root $b$ with $\lvert a - b \rvert < \rho$ and $K(b) = K(a)$.
@@ -57,7 +57,7 @@ Let $g(x) = x^3 - 2$ over $\mathbb{Q}_2$. The roots are $a$, $a\zeta$ and $a\zet
 The bound is sufficient but not necessary. In @sec:lunr-tame we show that every cubic polynomial whose Newton polygon has only one side, of slope $-\frac13$, gives the same field, for example $x^3 + 2x + 2$.
 :::
 
-::: corollary cor:lext-number-field (Local fields come from number fields)
+::: corollary cor:lext-number-field (Local fields come from number fields) {lean="none: the proof needs the proposition on near polynomials, which this library has not stated yet"}
 Let $E$ be an extension of $\mathbb{Q}_p$ of finite degree $n$. There is a number field $F \subseteq E$ of degree $n$ over $\mathbb{Q}$ that is dense in $E$. So $E$ is the completion of $F$ at a place over $p$.
 :::
 

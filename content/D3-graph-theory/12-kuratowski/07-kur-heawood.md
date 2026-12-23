@@ -2,7 +2,7 @@
 title: Graphs on surfaces
 ---
 
-A graph that is not planar may still have a drawing without crossings on another surface, such as a torus. For colorings on such surfaces P. J. Heawood found a bound in 1890 [@heawood1890], and on every surface except the sphere his bound is the exact answer. This section describes drawings on surfaces by a combinatorial object, the rotation system. It needs no topology beyond the definitions.
+A graph that is not planar may still have a drawing without crossings on another surface, such as a torus. For colorings on such surfaces P. J. Heawood found a bound in 1890 [@heawood1890]. On every closed surface except the Klein bottle his bound is the exact answer; on the Klein bottle it gives 7, but 6 colors are enough. For the sphere the bound is the four color theorem, which his argument does not prove. This section describes drawings on surfaces by a combinatorial object, the rotation system. It needs no topology beyond the definitions.
 
 ## Rotation systems
 
@@ -96,7 +96,7 @@ $$ (h - 1)\, n \le 2m \le 6n - 12 + 12 g , \qquad \text{so} \qquad h - 7 \le \fr
 since $n \ge h$ and $12 g - 12 \ge 0$. Hence $h^2 - 7h + 12 \le 12 g$, that is, $(h - 3)(h - 4) \le 12 g$, and $h \le H(g)$.
 :::
 
-For $g = 0$ the last step fails, since $12 g - 12 < 0$, and the bound $H(0) = 4$ is the four color theorem. So the sphere is the one surface where Heawood's argument does not reach the truth.
+For $g = 0$ the last step fails, since $12 g - 12 < 0$, and the bound $H(0) = 4$ is the four color theorem. So among the spheres with $g$ handles, the case $g = 0$ is the only one where Heawood's argument does not reach the truth.
 
 ::: corollary cor:kur-k7-torus (Seven colors on the torus) {lean="none: needs graphs on the torus; the drawing of K_7 is explicit but long"}
 Graphs on the torus are 7-colorable, and $K_7$ lies on the torus.

@@ -8,7 +8,7 @@ The norm is multiplicative, $N(xy) = N(x)N(y)$ (@prop:csa-quaternion-norm). By @
 
 A quaternion $x_0 + v$ with $v = x_1i + x_2j + x_3ij$ has the *pure part* $v$. A quaternion is *pure* if $x_0 = 0$. For pure $v$ we have $N(v) = -v^2$.
 
-::: lemma lem:lqfm-quaternion-norm (The norm decides the algebra)
+::: lemma lem:lqfm-quaternion-norm (The norm decides the algebra) {lean="none: Mathlib has quaternion algebras, but not the link between their isomorphism and their norm forms"}
 Let $K$ be a field of characteristic not $2$. Two quaternion algebras over $K$ are isomorphic if and only if their norms are equivalent quadratic forms.
 :::
 
@@ -18,7 +18,7 @@ Let $K$ be a field of characteristic not $2$. Two quaternion algebras over $K$ a
 *From the norm to the algebra.* Let $\mathsf A = \mathsf A_{a, b}$ and $\mathsf A'$ have equivalent norms. Let $N_0$ and $N_0'$ be the norms on the spaces $V$ and $V'$ of pure quaternions. Then $N \cong \langle 1 \rangle \perp N_0$ and $N' \cong \langle 1 \rangle \perp N_0'$. By @thm:lqfm-cancellation $N_0 \cong N_0'$. So there is a linear bijection $f : V \to V'$ with $N_0'(f(v)) = N_0(v)$. Put $u = f(i)$ and $w = f(j)$. Then $u^2 = -N_0'(u) = -N_0(i) = a$, and in the same way $w^2 = b$. Now $i$ and $j$ are orthogonal for $N_0$, so $u$ and $w$ are orthogonal for $N_0'$. So $N_0'(u + w) = N_0'(u) + N_0'(w)$, that is, $(u + w)^2 = u^2 + w^2$. This says $uw + wu = 0$. By @lem:csa-quaternion-maps there is a homomorphism $\varphi : \mathsf A_{a, b} \to \mathsf A'$ with $\varphi(i) = u$ and $\varphi(j) = w$. Its kernel is an ideal and does not contain $1$. Since $\mathsf A_{a, b}$ is simple, $\varphi$ is injective. Both algebras have dimension $4$, so $\varphi$ is an isomorphism.
 :::
 
-::: theorem thm:lqfm-quaternion (Quaternion algebras over a local field)
+::: theorem thm:lqfm-quaternion (Quaternion algebras over a local field) {lean="none: the proof needs the Hilbert symbol as a norm condition and the norm forms of quaternion algebras, which this library has not stated yet"}
 Let $K$ be a local field of characteristic not $2$.
 
 1. For $a, b \in K^\times$ we have $\mathsf A_{a, b} \cong M_2(K)$ if and only if $(a, b) = 1$.
@@ -49,7 +49,7 @@ Over $\mathbb{Q}_2$ also $(5, 2) = -1$. So $\mathsf A_{5, 2} \cong \mathsf A_{-1
 The division algebra $D$ has a valuation, like a field extension of degree $4$. To see it we take a good basis. Let $L = K(\sqrt\eta)$ be the unramified quadratic extension, for a suitable unit $\eta$. For $K = \mathbb{Q}_2$ we take $\eta = 5$. By @prop:lunr-norm-units $(\eta, \pi) = -1$. So $D \cong \mathsf A_{\eta, \pi}$. The elements $x_0 + x_1i$ form a copy of $L$, and each $x \in D$ is $x = \alpha + \beta j$ with $\alpha, \beta \in L$. Here $j\alpha = \bar\alpha j$, where $\bar\alpha$ is the conjugate, and $j^2 = \pi$. Then @eq:lqfm-quaternion-norm reads
 $$ N(\alpha + \beta j) = N_{L/K}(\alpha) - \pi N_{L/K}(\beta) . $$ {#eq:lqfm-norm-pair}
 
-::: proposition prop:lqfm-quaternion-valuation (The valuation of the division algebra)
+::: proposition prop:lqfm-quaternion-valuation (The valuation of the division algebra) {lean="none: the proof is long and is left to a later pass"}
 Let $D = \mathsf A_{\eta, \pi}$ be as above, and let $w(x) = v_K(N(x))$ for $x \in D$, with $w(0) = \infty$. Then
 $$ w(\alpha + \beta j) = \min\bigl( 2v_L(\alpha),\ 2v_L(\beta) + 1 \bigr) , $$ {#eq:lqfm-quaternion-valuation}
 and $w(xy) = w(x) + w(y)$ and $w(x + y) \geq \min( w(x), w(y) )$ for all $x, y \in D$. The set $\mathcal{O}_D = \{ x : w(x) \geq 0 \}$ is the ring $\mathcal{O}_L \oplus \mathcal{O}_Lj$. The elements with $w(x) \geq 1$ are the ideal $j\mathcal{O}_D$, and $\mathcal{O}_D/j\mathcal{O}_D$ is the field with $q^2$ elements.
@@ -73,7 +73,7 @@ In $\mathsf A_{5, 2}$ the norms of $1, i, j, ij$ are $1, -5, -2, 10$. So their l
 
 In the language of Chapter 6, $D$ has the residue degree $2$ and the ramification index $2$ over $K$, and $2 \cdot 2 = 4$ is its dimension. What is new in $D$ is the relation $j\alpha = \bar\alpha j$: conjugation by $j$ acts on the residue field as the Frobenius map $c \mapsto c^q$. In a field it is the identity.
 
-::: corollary cor:lqfm-quaternion-fields (All quadratic extensions in one algebra)
+::: corollary cor:lqfm-quaternion-fields (All quadratic extensions in one algebra) {lean="none: the proof needs the uniqueness of the quaternion division algebra, which this library has not stated yet"}
 Let $K$ be a local field of characteristic not $2$, let $D$ be its quaternion division algebra, and let $c \in K^\times$ be not a square. Then there is a $u \in D$ with $u^2 = c$. So $D$ contains a copy of each quadratic extension of $K$.
 :::
 

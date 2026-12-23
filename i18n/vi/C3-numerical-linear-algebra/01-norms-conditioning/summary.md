@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/summary.md
-source_hash: "29f26a47"
+source_hash: "bcacd5e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Các chuẩn $p$ thỏa bất đẳng thức Hölder (@def:cond-p-norm, @thm:cond-holder). Mọi chuẩn có một chuẩn đối ngẫu, đối ngẫu của đối ngẫu là chính chuẩn đó, và mọi $x \ne 0$ có một vectơ đối ngẫu (@def:cond-dual-norm, @prop:cond-dual-dual). Một chuẩn là tuyệt đối khi và chỉ khi nó là đơn điệu (@prop:cond-absolute-monotone).
 - Các chuẩn toán tử là tương thích, và một ma trận hạng một có chuẩn $\lVert a \rVert \, \lVert b \rVert_D$ (@def:cond-consistent-norm, @lem:cond-rank-one). Chuẩn 2 bị chặn bởi chuẩn 1 và chuẩn $\infty$ (@prop:cond-two-norm-bound) và được tính bằng phương pháp lũy thừa (@alg:cond-norm-two). Các chuẩn Schatten và Ky Fan chỉ phụ thuộc vào các giá trị kỳ dị (@def:cond-unitarily-invariant, @def:cond-schatten).
 - Số điều kiện của $x \mapsto Ax$, $b \mapsto A^{-1} b$ và $A \mapsto A^{-1}$ không quá $\kappa(A)$, và số cuối bằng nó (@prop:cond-matvec, @prop:cond-inverse-condition). Với các thay đổi có cỡ tương đối $\varepsilon$ của $A$ và $b$, thay đổi tương đối của $x$ không quá $2 \varepsilon \kappa(A)/(1 - \varepsilon \kappa(A))$, và cận thứ nhất là sắc (@thm:cond-perturbation).
-- Khoảng cách tương đối từ $A$ tới các ma trận suy biến là $1/\kappa(A)$ với mọi chuẩn toán tử, và là $\sigma_n$ theo chuẩn 2 (@thm:cond-gastinel-kahan).
+- Khoảng cách tương đối từ $A$ tới các ma trận suy biến là $1/\kappa(A)$ với mọi chuẩn toán tử, còn chính khoảng cách đó theo chuẩn 2 là $\sigma_n$ (@thm:cond-gastinel-kahan).
 - Số điều kiện Skeel $\operatorname{cond}(A) = \lVert\, |A^{-1}| \, |A| \,\rVert_\infty$ không đổi khi các hàng được co giãn, và phép co giãn hàng tốt nhất làm $\kappa_\infty(DA)$ bằng nó (@def:cond-skeel, @thm:cond-bauer-scaling, @alg:cond-skeel).
 - Với các ma trận Hilbert, $\kappa_\infty(H_n)$ tăng khoảng 34 lần mỗi bước, và được tính chính xác trong số học hữu tỉ (@alg:cond-hilbert-exact). Các ma trận Vandermonde cũng tăng theo hàm mũ, chậm hơn tại các điểm Chebyshev (@fig:cond-vandermonde).
 

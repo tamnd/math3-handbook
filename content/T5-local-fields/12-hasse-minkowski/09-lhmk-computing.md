@@ -72,7 +72,7 @@ Input: squarefree integers $a$ and $b$, not $0$. Output: a zero $(x, y, z)$ of @
 6. Return $x = z_1 + tx_1$, $y = b_1my_1$, $z = tz_1 + ax_1$.
 :::
 
-::: proposition prop:lhmk-conic (The descent is correct)
+::: proposition prop:lhmk-conic (The descent is correct) {lean="none: this library has no descent on conics yet"}
 @alg:lhmk-conic stops after finitely many steps. If it returns a triple, then this is a zero of $z^2 = ax^2 + by^2$. If it returns "none", then there is a place $v$ with $(a, b)_v = -1$.
 :::
 
@@ -134,7 +134,7 @@ The algorithm needs squarefree numbers. Let $a = 3$ and $b = 9$. The equation $z
 
 The theorem of Hasse and Minkowski is true for more fields. A *number field* is a finite extension of $\mathbb{Q}$. Its places are the classes of its absolute values, as in @def:labs-place, and each place has a completion.
 
-::: theorem thm:lhmk-global-fields (Hasse)
+::: theorem thm:lhmk-global-fields (Hasse) {lean="none: the book states this result without a proof"}
 Let $K$ be a number field, or a finite extension of $\mathbb{F}_q(t)$ with odd $q$. A quadratic form over $K$ has a zero over $K$ if and only if it has a zero over the completion $K_v$ for each place $v$ of $K$.
 :::
 
