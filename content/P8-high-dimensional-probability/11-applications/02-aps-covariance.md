@@ -16,7 +16,7 @@ $$ \mathbb{E} \lVert \Sigma_N - \Sigma \rVert \le C K^2 \Big( \sqrt{\frac nN} + 
 ::: proof
 If $\Sigma = 0$, then $X = 0$ almost surely, and there is nothing to prove. Let $\Sigma \ne 0$, and let $E$ be its range, of the dimension $k \le n$.
 
-*Step 1: an isotropic vector.* For $x$ in a basis of $E^\perp$ we have $\mathbb{E} \langle X, x \rangle^2 = \langle \Sigma x, x \rangle = 0$. So $X \in E$ almost surely. On $E$ the matrix $\Sigma$ is invertible. Let $Z = \Sigma^{-1/2} X$ and $Z_i = \Sigma^{-1/2} X_i$ in $E$, and $S_N = \frac1N \sum_i Z_i Z_i^{\mathsf T}$. Then $\mathbb{E} \langle Z, x \rangle^2 = 1$ and $\lVert \langle Z, x \rangle \rVert_{\psi_2} \le K$ for unit vectors $x \in E$. Since $\Sigma_N - \Sigma = \Sigma^{1/2} (S_N - I) \Sigma^{1/2}$ on $E$,
+*Step 1: an isotropic vector.* For $x$ in a basis of $E^\perp$ we have $\mathbb{E} \langle X, x \rangle^2 = \langle \Sigma x, x \rangle = 0$. So $X \in E$ almost surely. On $E$ the matrix $\Sigma$ has only positive eigenvalues (@thm:spectral-real). Let $Z = \Sigma^{-1/2} X$ and $Z_i = \Sigma^{-1/2} X_i$ in $E$, and $S_N = \frac1N \sum_i Z_i Z_i^{\mathsf T}$. Then $\mathbb{E} \langle Z, x \rangle^2 = 1$ and $\lVert \langle Z, x \rangle \rVert_{\psi_2} \le K$ for unit vectors $x \in E$. Since $\Sigma_N - \Sigma = \Sigma^{1/2} (S_N - I) \Sigma^{1/2}$ on $E$,
 $$ \lVert \Sigma_N - \Sigma \rVert \le \lVert \Sigma \rVert \, \lVert S_N - I \rVert . $$ {#eq:aps-reduction}
 
 *Step 2: one direction.* Fix a unit vector $x \in E$. The variables $\langle Z_i, x \rangle^2$ have $\psi_1$ norms of at most $K^2$ (@lem:sgv-product) and the mean $1$. The centred variables have $\psi_1$ norms of at most $2K^2$ (@sec:sgv-psi1). By @eq:sgv-bernstein-weights with the weights $\frac1N$
