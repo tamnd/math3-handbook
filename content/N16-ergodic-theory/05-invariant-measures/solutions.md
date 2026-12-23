@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:uqe-substitutions
-1. No. The letter $0$ does not occur in $\zeta^n(1) = 1$. The language consists of the words $1^l$ and $01^l$. In a two-sided sequence a $0$ would have a letter before it, and no word of the language has a $0$ at a place after the first. So only the constant sequence $\dots 111 \dots$ has all its finite words in the language.
+1. No. The letter $0$ does not occur in $\zeta^n(1) = 1$. The words that occur are $1^l$ and $01^l$. In a two-sided sequence a $0$ would have a letter before it, and none of these words has a $0$ at a place after the first. So the constant sequence $\dots 111 \dots$ is the only one.
 2. Each $b$ is followed by $a$, so $\mu([ba]) = \mu([b]) = 1 - \frac1r = \frac{1}{r^2}$, and in the same way $\mu([ab]) = \frac{1}{r^2}$. The rest is $\mu([aa]) = \mu([a]) - \mu([ab]) = \frac1r - \frac{1}{r^2} = \frac{1}{r^3} = 0.2360\ldots$
 3. The word $0111$ does not occur, so each $011$ is followed by $0$. Hence $\mu([0110]) = \frac16$.
 :::
