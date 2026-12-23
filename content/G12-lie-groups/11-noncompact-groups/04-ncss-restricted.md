@@ -102,7 +102,7 @@ Let $SO(1, n)_0$ be the identity component of the group of the form $x_0^2 - x_1
 The restricted roots of $SL(3, \mathbb{R})$, $SU(2, 1)$ and $SU(3, 2)$, each with its multiplicity. One chamber $\mathfrak{a}^+$ is shaded. In the middle it is a half line.
 :::
 
-From here on we choose a chamber $\mathfrak{a}^+$ in $\mathfrak{a}$ (@fig:ncss-restricted). Let $\Phi^+$ be the set of the roots that are positive on it, and let $\{\alpha_1, \dots, \alpha_\ell\}$ be the base of $\Phi_0$ for this chamber. Then $\overline{\mathfrak{a}^+} = \{H : \alpha_i(H) \ge 0 \text{ for all } i\}$. Let $\mathfrak{n} = \bigoplus_{\alpha \in \Phi^+} \mathfrak{g}_\alpha$ and $\rho = \frac12\sum_{\alpha \in \Phi^+} m_\alpha\alpha$. So $2\rho(H)$ is the trace of $\operatorname{ad} H$ on $\mathfrak{n}$. If $\mathfrak{a} = 0$, then $\Phi$ is empty, $W = 1$, $\mathfrak{n} = 0$ and $\mathfrak{a}^+ = \{0\}$.
+From here on we choose a chamber $\mathfrak{a}^+$ in $\mathfrak{a}$ (@fig:ncss-restricted). Let $\Phi^+$ be the set of the roots that are positive on it, and let $\{\alpha_1, \dots, \alpha_r\}$ be the base of $\Phi_0$ for this chamber. Then $\overline{\mathfrak{a}^+} = \{H : \alpha_i(H) \ge 0 \text{ for all } i\}$. Let $\mathfrak{n} = \bigoplus_{\alpha \in \Phi^+} \mathfrak{g}_\alpha$ and $\rho = \frac12\sum_{\alpha \in \Phi^+} m_\alpha\alpha$. So $2\rho(H)$ is the trace of $\operatorname{ad} H$ on $\mathfrak{n}$. If $\mathfrak{a} = 0$, then $\Phi$ is empty, $W = 1$, $\mathfrak{n} = 0$ and $\mathfrak{a}^+ = \{0\}$.
 
 ::: check chk:ncss-restricted
 1. Find $\mathfrak{a}$, $W$ and $\rho$ for $SL(2, \mathbb{R})$ and for $SL(3, \mathbb{R})$.

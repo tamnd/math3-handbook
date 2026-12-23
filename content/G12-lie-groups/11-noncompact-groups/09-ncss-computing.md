@@ -41,7 +41,7 @@ The function `KAK` in the same file does steps 2 and 3. The tests repeat the num
 The permutation of @thm:ncss-bruhat is another kind of result. It jumps if an entry changes from $0$ to $10^{-16}$, so rounding is not allowed.
 
 ::: algorithm alg:ncss-bruhat (The permutation of a matrix)
-**Input:** an invertible matrix $g$ with rational entries. **Output:** the permutation $w$ with $g \in BwB$.
+**Input:** a matrix $g$ of determinant $1$ with rational entries. **Output:** the permutation $w$ with $g \in BwB$.
 
 1. Compute the ranks $r_{ij}$ of the lower left corners of $g$ by exact elimination.
 2. For each column $j$ let $w(j)$ be the row $i$ in which @eq:ncss-corners holds.

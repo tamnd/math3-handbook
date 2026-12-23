@@ -64,7 +64,7 @@ Let $g = k\exp X$ with $X \in \mathfrak{p}$. By @thm:ncss-a-conjugate $X = \oper
 Let $g = k_1\exp(H)k_2$. With $\Theta$ of @thm:ncss-cartan we get $\Theta(g)^{-1}g = k_2^{-1}\exp(2H)k_2 = \exp(2\operatorname{Ad}(k_2^{-1})H)$. So $g$ determines $\operatorname{Ad}(k_2^{-1})H \in \mathfrak{p}$. If $H'$ is another choice, then $H$ and $H'$ are conjugate under $\operatorname{Ad}(K)$, so they lie in one orbit of $W$ (@cor:ncss-orbits). This orbit has only one point in $\overline{\mathfrak{a}^+}$.
 :::
 
-The outer factors are not unique. If $m$ commutes with $\exp H$, then $k_1m$ and $m^{-1}k_2$ do as well. In the hyperbolic disk these are polar coordinates: $k_1$ is the direction and $H$ the distance from the center (@fig:ncss-kak). At the center there is no direction.
+The outer factors are not unique. If $m \in K$ commutes with $\exp H$, then $k_1m$ and $m^{-1}k_2$ do as well. In the hyperbolic disk these are polar coordinates: $k_1$ is the direction and $H$ the distance from the center (@fig:ncss-kak). At the center there is no direction.
 
 ::: figure fig:ncss-kak {fig=g12-ncss-kak width=0.6}
 Polar coordinates in the hyperbolic disk. The point $k\exp(H) \cdot 0$ for $H = \operatorname{diag}(t, -t)$ has the distance $2t$ from the center. The circles belong to $t = 0.25, 0.5, 0.75, \dots$.

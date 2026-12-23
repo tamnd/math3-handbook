@@ -8,7 +8,7 @@ The matrix $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ takes the unit circle 
 The image of the unit circle under $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, in three ways. Top: one stretch along the axes of the ellipse. Middle: turn, stretch along the coordinate axes, turn back. Bottom: shear, stretch, turn. The dots show where two points of the circle go.
 :::
 
-A compact group has a maximal torus, and all its elements are conjugate into it. In a group like $SL(n, \mathbb{R})$ this fails. The new idea is to compare the group with a largest compact subgroup $K$. We prove that $G$ is $K$ times a Euclidean space, and that this space is swept out by an abelian group $A$ of stretches. The roots of Chapter 8 come back as eigenvalues of these stretches.
+A compact group has a maximal torus, and all its elements are conjugate into it. In a group like $SL(n, \mathbb{R})$ this fails. The new idea is to compare the group with a subgroup $K$, which is a largest compact subgroup if the center is finite. We prove that $G$ is $K$ times a Euclidean space. An abelian group $A$ of stretches and its images under $K$ sweep out this space. The roots of Chapter 8 come back as eigenvalues of these stretches.
 
 Section 11.1 factors one matrix. Sections 11.2 and 11.3 construct $K$, and Section 11.4 has the restricted roots. Section 11.5 proves the Iwasawa decomposition, and Section 11.6 computes Haar measure in the factors. Section 11.7 decomposes $SL(n)$ into cells. Section 11.8 lists the classical groups, and Section 11.9 has the algorithms. Section 11.10 is an outlook on symmetric spaces.
 
@@ -17,7 +17,7 @@ Section 11.1 factors one matrix. Sections 11.2 and 11.3 construct $K$, and Secti
 After this chapter you can:
 
 - find a Cartan involution of a real semisimple Lie algebra and its two eigenspaces;
-- decide if a connected semisimple group has a compact maximal subgroup $K$, and conjugate a compact subgroup into $K$;
+- decide if the group $K$ of a connected semisimple group is compact, and conjugate a compact subgroup into $K$;
 - compute the restricted roots of a classical group with their multiplicities;
 - factor a matrix as $kan$ and as $k_1ak_2$, and say which factors are unique;
 - integrate over a semisimple group in these coordinates;

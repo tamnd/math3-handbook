@@ -31,7 +31,7 @@ The part in $\mathfrak{p}$ is $-\sinh\alpha(H)(E - \theta E) + H'$, and $V$ give
 :::
 
 ::: remark rem:ncss-other-orders (Other orders)
-With $n' = ana^{-1}$ we have $dn' = e^{2\rho(\log a)} \, dn$, so for $g = kna$ the density is $1$. The map $g \mapsto g^{-1}$ keeps $\mu_G$, so it is $e^{-2\rho(\log a)}$ for $g = nak$.
+With $n' = ana^{-1}$ we have $dn' = e^{2\rho(\log a)} \, dn$, so for $g = kna$ the density is $1$. The group $K$ is unimodular, because $\operatorname{Ad}(K)$ is compact. So $g \mapsto g^{-1}$ keeps $\mu_G$ and the measures $dk$, $da$ and $dn$. It takes $kan$ to $n^{-1}a^{-1}k^{-1}$, so for $g = nak$ the density is $e^{-2\rho(\log a)}$.
 :::
 
 ::: example ex:ncss-ball (Balls in $SL(2, \mathbb{R})$)
