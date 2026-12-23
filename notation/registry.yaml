@@ -4746,6 +4746,8 @@ symbols:
         scope: P3/05-weak-convergence
       - scope: P4/02-countable-chains
         meaning: the mean of a function under the stationary law
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the Turán density of a k-uniform hypergraph H, the limit of ex(n, H) / binom(n, k)
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -5178,6 +5180,8 @@ symbols:
     local:
       - scope: F5/03-primitive-recursion
         meaning: the exponent ex(p, x) of a prime p in x, the largest e such that p^e divides x
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the largest number of edges of a k-uniform hypergraph on n vertices with no copy of the hypergraph H
   - latex: 't_{.}(.)'
     meaning: the number t_r(n) of edges of the Turán graph T_r(n)
     concept: turan-graph
@@ -10704,6 +10708,9 @@ symbols:
     meaning: the space of the harmonic differentials of finite norm on a Riemann surface X, as \mathcal{H}(X)
     concept: harmonic-differential
     volume: G6
+    local:
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the blow-up of a hypergraph H, with each vertex replaced by t copies of itself, as \mathcal{H}(t)
   - latex: 'E^\star'
     meaning: the closure of the forms star df with f of compact support, in the square integrable 1-forms; E is the closure of the forms df
     concept: square-integrable-form
@@ -14416,6 +14423,18 @@ symbols:
   - latex: 'r_{ij}(.)'
     meaning: 'the rank of the corner of a matrix with the rows i, ..., n and the columns 1, ..., j'
     volume: G12
+  # D7 Extremal Combinatorics, Chapter 2
+  - latex: 'K_{.}^{(.)}'
+    meaning: 'the complete k-uniform hypergraph on s vertices, as K_s^{(k)}'
+    volume: D7
+  - latex: 'K_{.}(.)'
+    meaning: 'the complete multipartite graph with r + 1 parts of size t, as K_{r+1}(t)'
+    concept: complete-multipartite-graph
+    volume: D7
+  - latex: 'K^{(.)}(.)'
+    meaning: 'the complete k-partite k-uniform hypergraph with t vertices in each class, as K^{(k)}(t)'
+    concept: complete-partite-hypergraph
+    volume: D7
   # N16 Ergodic Theory, Chapter 9
   - latex: '\widehat{\mathcal{B}}'
     meaning: 'the measure algebra of a system, the classes [B] of the measurable sets up to null sets'
