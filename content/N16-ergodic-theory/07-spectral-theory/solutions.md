@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:kpm-lebesgue
-1. We may take $\sigma_{f_n} = m$ for all $n$. Each other choice gives measures with the same null sets as $m$.
+1. We may take $\sigma_{f_n} = m$ for all $n$. By the uniqueness of the classes [@queffelec2010] each other choice gives measures with the same null sets as $m$.
 2. Yes. The functions $f_j$ and $Uf_j$ together play the role of the $f_j$ for $U^2$.
 3. The greatest common divisor is the same for $k$, $Bk$ and $B^{-1}k$. So the set is a union of orbits. The proof of @thm:kpm-lebesgue uses this.
 :::
@@ -55,7 +55,7 @@ title: Solutions
 ::: answer chk:kpm-morse
 1. $\gamma(18) = \gamma(9) = \frac16$ and $\gamma(19) = -\frac12 \big( \gamma(9) + \gamma(10) \big) = -\frac1{12}$.
 2. $I_4(x) = 4 \sin^2(\pi x) \sin^2(2\pi x)$, so $I_4(\frac12) = 0$ and $I_4(\frac13) = \frac94$.
-3. The sum has $N$ terms of modulus $1$, so $I_N(x) \le \frac{N^2}{N}$. It is $N$ exactly if all terms $s_ke^{-2\pi i kx}$ are equal. As $s_k = \pm 1$, this means $x = 0$ with a constant sequence, or $x = \frac12$ with alternating signs.
+3. The sum has $N$ terms of modulus $1$, so $I_N(x) \le \frac{N^2}{N}$. It is $N$ exactly if all terms $s_ke^{-2\pi i kx}$ are equal. For $N \ge 2$ and $s_k = \pm 1$ this means $x = 0$ with a constant sequence, or $x = \frac12$ with alternating signs.
 :::
 
 ## Solutions
@@ -117,7 +117,7 @@ Let the systems be $(X, \mathcal{B}, \mu, T)$ and $(Y, \mathcal{C}, \nu, S)$.
 
 *A map of points.* Let $C_1, C_2, \dots$ be Borel sets that separate the points of $Y$. Let $\kappa(y) = (1_{C_i}(y))_i$ and $\psi(x) = (1_{\Phi(C_i)}(x))_i$, with values in $\{0, 1\}^{\mathbb{N}}$. The measures $\kappa_*\nu$ and $\psi_*\mu$ agree on the sets $\{ z : z_i = 1 \text{ for } i \in F \}$ with finite $F$, by the first step. These sets form a π-system that generates the Borel sets, so $\kappa_*\nu = \psi_*\mu$. The map $\kappa$ is one-to-one. By @lem:mps-inverse there is a Borel set $Y_1$ of measure $1$ such that $\kappa(Y_1)$ is a Borel set and $\kappa^{-1}$ is measurable on it. Let $\varphi = \kappa^{-1} \circ \psi$ on $\psi^{-1}(\kappa(Y_1))$, a set of measure $1$. Then $\varphi_*\mu = \nu$, and $1_{C_i} \circ \varphi = W1_{C_i}$ almost everywhere for each $i$.
 
-*$Wg = g \circ \varphi$ for all $g \in L^2(\nu)$.* This holds for products of the $1_{C_i}$. Finite unions of the sets of the σ-algebra that the $C_i$ generate are treated by linearity and limits, and on $Y_1$ this σ-algebra has all Borel sets, because $\kappa^{-1}$ is measurable. So the equation holds for all indicators, and by linearity and continuity for all $g$.
+*$Wg = g \circ \varphi$ for all $g \in L^2(\nu)$.* This holds for products of the $1_{C_i}$, so for the indicators of the finite intersections of the $C_i$. These sets form a π-system. The sets whose indicators satisfy the equation form a λ-system, by linearity and limits. So the equation holds for all sets of the σ-algebra that the $C_i$ generate (@thm:salg-pi-lambda). On $Y_1$ this σ-algebra has all Borel sets, because $\kappa^{-1}$ is measurable. So the equation holds for all indicators, and by linearity and continuity for all $g$.
 
 *The maps commute.* We have $1_{C_i} \circ \varphi \circ T = U_TW1_{C_i} = WU_S1_{C_i} = 1_{C_i} \circ S \circ \varphi$ almost everywhere for all $i$. The $C_i$ separate points, so $\varphi \circ T = S \circ \varphi$ almost everywhere.
 
@@ -153,7 +153,7 @@ We use $\sigma_f(\{a\}) = \lVert P_af \rVert^2$ from @prop:kpm-dictionary.
 2. If $\hat\sigma(n) \ne 0$ and $J$ is the last place with $\varepsilon_J \ne 0$, then $\lvert \hat\sigma(n) \rvert \le \frac{\lvert a_J \rvert}2$ and $\lvert n \rvert \le 3^{J+1}$. For $\lvert n \rvert \to \infty$ we have $J \to \infty$, so $\hat\sigma(n) \to 0$. By @thm:kpm-wiener $\sigma$ has no atoms.
 3. Let $u_j(x) = \cos 2\pi n_jx$. For $j \ne k$ part 1 gives $\int u_j \, d\sigma = \frac{a_j}2$ and $\int u_ju_k \, d\sigma = \frac{a_ja_k}4$. So the functions $v_j = u_j - \frac{a_j}2$ are pairwise orthogonal in $L^2(\sigma)$, with norms at most $1$. The $u_j$ are pairwise orthogonal in $L^2(m)$, with norms at most $1$.
 
-   We may assume $a_1 \ne 0$. Let $A_j = a_1^2 + \dots + a_j^2$ and $c_j = \frac{a_j}{A_j}$. Then $\sum c_j^2 < \infty$, because $c_j^2 \le \frac1{A_{j-1}} - \frac1{A_j}$ for $j \ge 2$. But $\sum c_ja_j = \infty$: for each $i$ the terms $\frac{a_j^2}{A_j}$ with $i < j \le J$ have at least the sum $\frac{A_J - A_i}{A_J}$, which tends to $1$.
+   We may assume $a_1 \ne 0$: else start all sums at the first $j$ with $a_j \ne 0$. Let $A_j = a_1^2 + \dots + a_j^2$ and $c_j = \frac{a_j}{A_j}$. Then $\sum c_j^2 < \infty$, because $c_j^2 \le \frac1{A_{j-1}} - \frac1{A_j}$ for $j \ge 2$. But $\sum c_ja_j = \infty$: for each $i$ the terms $\frac{a_j^2}{A_j}$ with $i < j \le J$ have at least the sum $\frac{A_J - A_i}{A_J}$, which tends to $1$.
 
    So $\sum c_ju_j$ converges in $L^2(m)$ and $\sum c_jv_j$ converges in $L^2(\sigma)$. There are $J_1 < J_2 < \cdots$ such that the partial sums up to $J_i$ of the first series converge almost everywhere for $m$, and those of the second almost everywhere for $\sigma$. Let $B$ be the set of the points where the first partial sums converge, so $m(\mathbb{T} \setminus B) = 0$. The difference of the two partial sums is $\frac12 \sum_{j \le J_i} c_ja_j \to \infty$. So the second ones converge at no point of $B$, and $\sigma(B) = 0$. Hence $\sigma \perp m$.
 4. Take $a_j = j^{-1/2}$. Let $U$ be the multiplication by $e_1$ on $L^2(\mathbb{T}, \sigma)$. We have $\langle U^n\varphi, \psi \rangle = \int e_n\varphi\overline{\psi} \, d\sigma$. For $\varphi = e_j$ and $\psi = e_k$ it is $\hat\sigma(n + j - k) \to 0$. These functions span a dense subspace, so $\langle U^n\varphi, \psi \rangle \to 0$ for all $\varphi$ and $\psi$. But $\sigma_\varphi$ has the density $\lvert \varphi \rvert^2$ with respect to $\sigma$, so it is singular to $m$ for each $\varphi$.

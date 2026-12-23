@@ -47,7 +47,7 @@ for p in DATA:
 assert abs(TOP[0] - 391.1) < 0.1 and abs(TOP[2] - 55.02) < 0.01
 
 ALT = ("Three graphs over x from 0 to 1/2. Left, one very high peak of the height 391 near 0.38 and a few low ones. "
-       "Middle, a dense comb of irregular lines up to about 10 over the whole interval. Right, groups of thin peaks, the "
+       "Middle, a dense comb of irregular lines up to about 6 over the whole interval. Right, groups of thin peaks, the "
        "highest of the height 55 near 1/3, with low gaps between the groups.")
 
 

@@ -46,13 +46,13 @@ Let a system be given, invertible or not, standard or not. For $a \in \mathbb{T}
 4. If $T$ is mixing, then $\langle U^n f, f \rangle \to 0$ by @prop:wmx-dense-family. Conversely, let $A \in \mathcal{B}$ and $f = 1_A - \mu(A)$. Then $\hat\sigma_f(n) = \mu(A \cap T^{-n}A) - \mu(A)^2 \to 0$ for each $A$, and $T$ is mixing by @prop:wmx-renyi.
 :::
 
-Part 3 and @thm:kpm-wiener give a second proof that $\langle U^n f, f \rangle \to 0$ in density, as in @eq:wmx-weak-functions, if there are no eigenfunctions. The proof of @thm:wmx-eigenfunctions used a compact operator. Here the mean ergodic theorem does the work.
+Part 1 and @thm:kpm-wiener give a second proof that $\langle U^n f, f \rangle \to 0$ in density, as in @eq:wmx-weak-functions, if each eigenfunction is constant and $\int f \, d\mu = 0$. The proof of @thm:wmx-eigenfunctions used a compact operator. Here the mean ergodic theorem does the work.
 
 ::: example ex:kpm-dictionary (Six systems)
 - *Irrational rotation.* For $f = e_1$ the measure is $\delta_\alpha$. It has no atom at $0$. The atom at $\alpha$ shows that the rotation is not weakly mixing.
-- *Doubling map, Bernoulli shifts and cat map.* By @ex:kpm-first-measures $\sigma_f = m$ for some functions $f$. @sec:kpm-lebesgue finds a density for each $f$ with $\int f \, d\mu = 0$.
+- *Doubling map, two-sided Bernoulli shifts and cat map.* By @ex:kpm-first-measures $\sigma_f = m$ for some functions $f$. @sec:kpm-lebesgue finds a density for each $f$ with $\int f \, d\mu = 0$.
 - *Markov shift.* The measure of @ex:kpm-markov has a density, and the shift is mixing.
-- *Chacon's map.* It is weakly mixing and not mixing (@thm:wmx-chacon). For a level $A$ of the first tower and $f = 1_A - m(A)$ the measure $\sigma_f$ has no atoms. But the proof of that theorem gives $\hat\sigma_f(h_n) \ge \frac{2}{27} - \frac{4}{81} = \frac{2}{81}$ at all heights $h_n$, so its coefficients do not tend to $0$.
+- *Chacon's map.* It is weakly mixing and not mixing (@thm:wmx-chacon). For a level $A$ of tower $1$ and $f = 1_A - m(A)$ the measure $\sigma_f$ has no atoms. But the proof of that theorem gives $\hat\sigma_f(h_n) \ge \frac{2}{27} - \frac{4}{81} = \frac{2}{81}$ at all heights $h_n$ with $n \ge 1$, so its coefficients do not tend to $0$.
 :::
 
 If $\sigma_f$ has a density, then $\hat\sigma_f(n) \to 0$ (@exr:kpm-riemann-lebesgue). So a system is mixing if $\sigma_f$ has a density for each $f$ with the integral $0$. For unitary operators in general the converse is false (@exr:kpm-wiener-wintner).

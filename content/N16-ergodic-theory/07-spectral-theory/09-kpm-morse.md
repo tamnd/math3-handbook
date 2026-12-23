@@ -88,7 +88,7 @@ func Transform(a []complex128) []complex128 {
 }
 ```
 
-The mean of the $K$ values is $\frac1N \sum s_k^2$. The table shows the three sequences of @fig:kpm-opening with $K = 2N$. The first number is the largest value. The second is the share of the sum in the largest one percent of the values. @fig:kpm-periodogram shows the periodograms for $N = 2^{10}$.
+The mean of the $K$ values is $\frac1N \sum s_k^2$. The table shows the three sequences of @fig:kpm-opening with $K = 2N$. The first number is the largest value. The second is the share of the sum in the largest one percent of the values, rounded down to a whole number of values. @fig:kpm-periodogram shows the periodograms for $N = 2^{10}$.
 
 | $N$ | rotation | coin | parity |
 | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ The mean of the $K$ values is $\frac1N \sum s_k^2$. The table shows the three se
 The periodograms of the three sequences for $N = 1024$ at the points $\frac{j}{2048}$ in $[0, \frac12]$. The scales of the heights are different.
 :::
 
-For the rotation the largest value grows like $N$, as for a point mass. For the coin it grows slowly, and the share stays small. Here the periodogram converges to the density $1$ in the integrals of @prop:kpm-periodogram, but not at the points. For the parity sequence the largest value grows more slowly than $N$, and the share grows. This agrees with @thm:kpm-morse. But a table of finitely many terms cannot exclude a small atom or a small density.
+For the rotation the largest value grows like $N$, as for a point mass. For the coin it grows slowly, and the share stays small. Here the periodogram converges to the density $1$ in the integrals of @prop:kpm-periodogram. At a point this can fail: for independent fair signs $I_N(0)$ has the mean $1$ and the second moment $3 - \frac2N$, so it does not tend to $1$ in mean square. For the parity sequence the largest value grows more slowly than $N$, and the share grows. This agrees with @thm:kpm-morse. But a table of finitely many terms cannot exclude a small atom or a small density.
 
 ## The systems of the chapter
 

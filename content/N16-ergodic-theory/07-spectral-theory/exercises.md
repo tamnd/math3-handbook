@@ -65,7 +65,7 @@ Let $n_j = 3^j$ and let $a_1, a_2, \dots$ be numbers in $[-1, 1]$. Let $\sigma_J
 1. Prove that $\sigma_J$ converges weakly to a probability measure $\sigma$, and find its coefficients.
 2. Let $a_j \to 0$. Prove that $\hat\sigma(n) \to 0$, so $\sigma$ has no atoms.
 3. Let $\sum a_j^2 = \infty$. Prove that $\sigma \perp m$.
-4. Conclude that a mixing operator can have singular measures.
+4. Find a unitary operator $U$ with $\langle U^n\varphi, \psi \rangle \to 0$ for all vectors $\varphi$ and $\psi$ such that $\sigma_\varphi \perp m$ for each $\varphi$.
 :::
 
 ::: exercise exr:kpm-every-group {level=4 source=halmosvonneumann1942}
