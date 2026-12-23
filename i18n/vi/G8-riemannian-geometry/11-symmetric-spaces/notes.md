@@ -14,7 +14,7 @@ Karcher [@karcher2014] kể lại lịch sử của khối tâm. Ông cho biết
 
 ## Đi tiếp từ đây
 
-Chương 12 tìm các dạng điều hòa và các trường Killing của một đa tạp compact, và các không gian đối xứng là các trường hợp thử của nó. Cuốn G30, hiện mới có trong kế hoạch, nghiên cứu các thương có thể tích hữu hạn của các không gian có kiểu không compact. G12 lấy từ đây các xuyến tối đại và hạng.
+Chương 12 tìm các dạng điều hòa và các trường Killing của một đa tạp compact, và các không gian đối xứng là các trường hợp thử của nó. Cuốn G30, đang được lên kế hoạch, sẽ nghiên cứu các thương có thể tích hữu hạn của các không gian có kiểu không compact. G12 lấy từ đây các xuyến tối đại và hạng.
 
 ## Sách khác
 
