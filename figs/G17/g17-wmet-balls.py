@@ -1,7 +1,8 @@
 """G17, Chapter 1, fig:wmet-balls.
 
 The balls of radius 3 about 1 in the plane group Z^2 and in the free group F_2, each drawn from the elements that a
-breadth-first search finds. In the tree the k-th step has the length 2^(-k), so no two edges meet.
+breadth-first search finds. In the tree each step is half as long as the step before
+it, so no two edges meet.
 """
 
 from mhb.figlib import FULL, figure, tint
@@ -19,10 +20,13 @@ def free_ball(n):
     return ball
 
 
+FIRST = R / (2 - 2.0 ** (1 - R))   # the length of the first step in the tree: both pictures are 2R wide
+
+
 def place(w):
     x = y = 0.0
     for k, s in enumerate(w):
-        x, y = x + STEPS[s][0] * 2.0 ** -k, y + STEPS[s][1] * 2.0 ** -k
+        x, y = x + STEPS[s][0] * FIRST * 2.0 ** -k, y + STEPS[s][1] * FIRST * 2.0 ** -k
     return x, y
 
 
@@ -31,7 +35,7 @@ TREE = free_ball(R)
 assert len(PLANE) == 2 * R * R + 2 * R + 1 == 25
 assert len(TREE) == 2 * 3 ** R - 1 == 53
 assert len({place(w) for w in TREE}) == len(TREE)
-SHADE = [0.0, 0.2, 0.45, 0.68]
+SHADE = [0.0, 0.15, 0.35, 0.55]
 
 ALT = ("Two panels of dots joined by lines. On the left, a square grid cut to a diamond with 25 dots. On the right, a "
        "cross whose four arms branch into smaller crosses twice, with 53 dots. In both the middle dot is large, and "
@@ -55,7 +59,7 @@ def balls(a, b):
     b.label((0, 0), "1", pos=45, size="footnotesize", gap=4.5)
     a.label((1, 0), "(1, 0)", pos=45, size="scriptsize", gap=3.0)
     a.label((0, 1), "(0, 1)", pos=45, size="scriptsize", gap=3.0)
-    b.label((1, 0), "a", pos=45, size="footnotesize", gap=3.0)
-    b.label((0, 1), "b", pos=45, size="footnotesize", gap=3.0)
+    b.label((FIRST, 0), "a", pos=45, size="footnotesize", gap=3.0)
+    b.label((0, FIRST), "b", pos=45, size="footnotesize", gap=3.0)
     a.caption = r"$\mathbb{Z}^2$, radius $3$"
     b.caption = "$F_2$, radius $3$"
