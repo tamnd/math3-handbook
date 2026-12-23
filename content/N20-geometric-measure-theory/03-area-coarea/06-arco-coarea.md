@@ -2,7 +2,7 @@
 title: The coarea formula
 ---
 
-Let $f$ map $\mathbb{R}^n$ to a space of smaller dimension $k$. The *slices* $f^{-1}(y)$ fill $\mathbb{R}^n$, and in general they have dimension $n - k$. For the projection $f(x) = (x_1, \dots, x_k)$ Fubini's theorem says that the volume of $A$ is the integral of the measures of its slices. If $f$ is any Lipschitz map, the slices are curved, and they lie close together where $f$ changes slowly. The Jacobian measures this density of the slices.
+Let $f$ map $\mathbb{R}^n$ to a space of smaller dimension $k$. The *slices* $f^{-1}(y)$ fill $\mathbb{R}^n$, and in general they have dimension $n - k$. For the projection $f(x) = (x_1, \dots, x_k)$ Fubini's theorem says that the volume of $A$ is the integral of the measures of its slices. If $f$ is any Lipschitz map, the slices are curved, and they lie close together where $f$ changes quickly. The Jacobian measures this density of the slices.
 
 ## Slices of a measurable set
 

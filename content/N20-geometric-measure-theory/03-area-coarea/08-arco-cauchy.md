@@ -28,7 +28,7 @@ $$ J(\pi_e \circ \Phi) = |\nu \cdot e| \, J\Phi \qquad \text{almost everywhere o
 The area formula for $\pi_e \circ \Phi$ on $P$ says that the integral of the left side is the integral of $\mathcal{H}^0(\Phi(P) \cap \pi_e^{-1}(q))$ over $q \in e^\perp$. By @eq:arco-change-injective for $\Phi$ the integral of the right side is the integral of $|\nu \cdot e|$ over $\Phi(P)$. Add over the parts of $\partial K$ and use @eq:arco-two-points.
 :::
 
-The factor $|\nu \cdot e|$ is the cosine of the angle between the normal and the direction of the light. A tilted piece of a surface has a smaller shadow by this factor.
+The factor $|\nu \cdot e|$ is the absolute value of the cosine of the angle between the normal and the direction of the light. A tilted piece of a surface has a smaller shadow by this factor.
 
 ## The mean over all directions
 
@@ -66,7 +66,7 @@ For every $e$ we have $\pi_e(K) \subset \pi_e(K')$. Integrate over $e$ and use @
 
 The inner body must be convex. A star with many thin spikes in the unit disc can have a boundary as long as you like. The proof fails at @eq:arco-two-points: a line can meet the boundary in more than two points.
 
-The outer set need not be convex. Let $K'$ be any compact set that contains the convex body $K$. Let $\pi$ send each point to the nearest point of $K$. Part 2 of @thm:lsp-projection for two points $x$ and $x'$, added, give $|\pi x - \pi x'|^2 \le (x - x') \cdot (\pi x - \pi x')$. So $\pi$ has the constant $1$. For $x \in \partial K$ take a hyperplane through $x$ that has $K$ on one side, and the ray from $x$ orthogonal to it on the other side. All points of this ray have the nearest point $x$. It leaves $K'$ at a point of $\partial K'$. So $\pi$ maps $\partial K'$ onto $\partial K$, and @prop:haus-lipschitz gives the inequality.
+The outer set need not be convex. Let $K'$ be any compact set that contains the convex body $K$. Let $\pi$ send each point to the nearest point of $K$. The inequalities of part 2 of @thm:lsp-projection for the two points $x$ and $x'$, added, give $|\pi x - \pi x'|^2 \le (x - x') \cdot (\pi x - \pi x')$. So $\pi$ has the constant $1$. For $x \in \partial K$ take a hyperplane through $x$ that has $K$ on one side, and the ray from $x$ orthogonal to it on the other side. All points of this ray have the nearest point $x$. It leaves $K'$ at a point of $\partial K'$. So $\pi$ maps $\partial K'$ onto $\partial K$, and @prop:haus-lipschitz gives the inequality.
 
 ::: check chk:arco-cauchy
 1. What does Cauchy's formula say in the plane for a disc of radius $r$, and for the lengths of the shadows of a convex polygon?

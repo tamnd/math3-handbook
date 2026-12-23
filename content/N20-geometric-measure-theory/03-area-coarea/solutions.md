@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:arco-coarea
 1. Fubini's theorem for the indicator function of $A$, since $Jf = 1$.
-2. For the constant functions. If the right side is $0$ for $A = \mathbb{R}^n$, then $Df = 0$ almost everywhere. A Lipschitz function is absolutely continuous on each line, and on almost all lines parallel to an axis its derivative is $0$ almost everywhere. So it is constant on these lines, and by continuity on all of them.
+2. For the constant functions. If the right side is $0$ for $A = \mathbb{R}^n$, then $Df = 0$ almost everywhere. A Lipschitz function is absolutely continuous on each line, and on almost all lines parallel to an axis its derivative is $0$ almost everywhere. So it is constant on these lines, and by continuity on all lines parallel to an axis.
 3. Yes. The constant is multiplied by $\varepsilon$, and $\varepsilon \to 0$.
 :::
 
@@ -134,7 +134,7 @@ So critical values can fill an interval. Part 1 says only that most level lines 
 *One segment.* Let $S$ be a segment of length $\ell$ with the unit vector $\tau$ along it. The projection $\pi_e$ sends it to a segment of length $\ell |\tau \cdot \tau_e|$, where $\tau_e$ is a unit vector of $e^\perp$. If $\tau$ is not parallel to $e$, then $\pi_e$ is injective on $S$. So the inner integral is the length of the shadow. If $\tau$ is parallel to $e$, both are $0$, because the shadow is a point. When $e$ turns once around the circle, $\tau_e$ does too, and
 $$ \int_{S^1} \mathcal{H}^1(\pi_e(S)) \, d\sigma(e) = \ell \int_0^{2\pi} |\cos \theta| \, d\theta = 4 \ell . $$
 
-*The union.* Let $S_1, \dots, S_q$ be the segments. Outside the finite set of the common points the number of points of $\Gamma$ above $q$ is the sum of the numbers for the $S_i$. The finite set has a shadow of measure $0$ for each $e$. Add the equations for the $S_i$.
+*The union.* Let $S_1, \dots, S_j$ be the segments. Outside the finite set of the common points the number of points of $\Gamma$ above $q$ is the sum of the numbers for the $S_i$. The finite set has a shadow of measure $0$ for each $e$. Add the equations for the $S_i$.
 
 *Convex polygons.* If $\Gamma$ is the boundary of a convex polygon $K$ with inner points, the inner number is $2$ for almost every $q$ in the shadow. So $2 \int_{S^1} \mathcal{H}^1(\pi_e(K)) \, d\sigma(e) = 4\ell$. This is @eq:arco-cauchy for $n = 2$, where $\omega_1 = 2$. For other sets $\Gamma$ the integral of the shadows can be smaller, and the number of points is needed.
 :::
