@@ -10,7 +10,7 @@ Fix a prime $p$, and let $\zeta_{p^k} = e^{2\pi i/p^k}$. Then $\zeta_{p^{k+1}}^p
 
 In the same way let $\mathbb{Q}^{\mathrm{ab}}$ be the field generated over $\mathbb{Q}$ by all roots of unity, the union of all $\mathbb{Q}(\zeta_n)$. Both fields are Galois over $\mathbb{Q}$: each element lies in some $\mathbb{Q}(\zeta_n)$, which is Galois. Both are countable, so @thm:igal-fundamental applies.
 
-::: theorem thm:igal-cyclotomic (Galois groups of cyclotomic towers)
+::: theorem thm:igal-cyclotomic (Galois groups of cyclotomic towers) {lean="none: Mathlib has no maximal abelian extension of Q and no Galois groups of infinite cyclotomic towers"}
 1. For $\sigma \in \operatorname{Gal}(\mathbb{Q}^{\mathrm{ab}}/\mathbb{Q})$ let $a_n \in (\mathbb{Z}/n)^\times$ be the class with $\sigma(\zeta_n) = \zeta_n^{a_n}$. Then $\sigma \mapsto (a_n)_n$ is an isomorphism
 $$ \operatorname{Gal}(\mathbb{Q}^{\mathrm{ab}}/\mathbb{Q}) \to \widehat{\mathbb{Z}}^\times = \varprojlim (\mathbb{Z}/n)^\times . $$
 2. In the same way, $\sigma \mapsto (a_{p^k})_k$ is an isomorphism $\operatorname{Gal}(\mathbb{Q}(\zeta_{p^\infty})/\mathbb{Q}) \to \mathbb{Z}_p^\times$.

@@ -15,7 +15,7 @@ $$ \eta_a = \sum_{h \in H} \zeta^{ah} . $$
 
 The period $\eta_a$ depends only on the coset $aH$. With a generator $g$ modulo $p$ and $e = (p - 1)/f$, the subgroup is $H = \langle g^e\rangle$, and the cosets are $g^iH$ for $0 \leq i < e$. So there are $e$ periods of length $f$, and their sum is $\zeta + \zeta^2 + \dots + \zeta^{p-1} = -1$. For $p = 7$ and $f = 3$ the two periods are $\eta$ and $\eta'$ of @sec:cycl-galois, and for $f = 2$ they are the three numbers $2\cos(2\pi k/7)$.
 
-::: proposition prop:cycl-periods-fixed (Periods generate the subfields)
+::: proposition prop:cycl-periods-fixed (Periods generate the subfields) {lean="none: the statement needs the action of the Galois group on the Gauss periods, which is long and left to a later pass"}
 Let $f \mid p - 1$ and $e = (p - 1)/f$, and let $H$ be the subgroup of order $f$.
 
 1. The $e$ periods of length $f$ are distinct, and $\sigma_b(\eta_a) = \eta_{ab}$.
@@ -103,7 +103,7 @@ The subgroup of order 2 is $\{1, 16\}$, with periods $\zeta^a + \zeta^{-a} = 2\c
 The sixteen roots $\zeta^a$, $\zeta = e^{2\pi i/17}$, coloured by the periods that contain them. Left: two periods of length 8, the squares and the others. Middle: four periods of length 4. Right: eight periods of length 2, the pairs $\zeta^a, \zeta^{-a}$. Each grouping refines the one before.
 :::
 
-::: proposition prop:cycl-periods-17 (The periods of 17 by quadratic steps)
+::: proposition prop:cycl-periods-17 (The periods of 17 by quadratic steps) {lean="none: the statement is a computation with the Gauss periods of 17, which is left to a later pass"}
 With the names above:
 
 1. $\eta_0$ and $\eta_1$ are the roots of $x^2 + x - 4$;
@@ -141,7 +141,7 @@ The 17-gon from the quadratics. Left: the circle with diameter from $(0, 1)$ to 
 
 The 17-gon is constructible because the group of $\mathbb{Q}(\zeta_{17})$ has order 16, a power of 2. The same holds for any $n$.
 
-::: theorem thm:cycl-gauss-wantzel (Gauss-Wantzel theorem)
+::: theorem thm:cycl-gauss-wantzel (Gauss-Wantzel theorem) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 Let $n \geq 3$. The regular $n$-gon is constructible with ruler and compass exactly when $\varphi(n)$ is a power of 2. This holds exactly when $n = 2^kp_1 \cdots p_r$ with $k \geq 0$ and distinct Fermat primes $p_1, \dots, p_r$.
 :::
 
