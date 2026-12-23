@@ -1,7 +1,7 @@
 ---
 title: "Tính ổn định"
 source: content/D3-graph-theory/08-turan/04-tur-stability.md
-source_hash: "97e5c7b5"
+source_hash: "fefb5a84"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ \delta(G) > \frac{3r - 4}{3r - 1}\, n $$
 thì $r$-tô màu được. Với $r = 2$ hằng số là $2/5$. Lấy đồ thị thổi phồng của $C_5$ với các phần kích thước $a$ và đồ thị $T_{r-2}(3a(r-2))$, và nối mỗi đỉnh của đồ thị này với mỗi đỉnh của đồ thị kia. Đồ thị thu được là chính quy bậc $(3r-4)a$ trên $(3r-1)a$ đỉnh, không có $K_{r+1}$, và cần $r + 1$ màu. Vậy hằng số là chặt.
 :::
 
-Một kiểu ổn định thứ hai đếm cạnh, không đếm bậc. Erdős và Simonovits đã chứng minh rằng một đồ thị không có $K_{r+1}$ và có $t_r(n) - o(n^2)$ cạnh có thể biến thành $T_r(n)$ bằng cách thêm và bỏ $o(n^2)$ cạnh. Vậy các đồ thị gần cực trị thì gần đồ thị cực trị. D7 Tổ hợp cực trị chứng minh điều này bằng bổ đề chính quy.
+Một kiểu ổn định thứ hai đếm cạnh, không đếm bậc. Erdős và Simonovits đã chứng minh rằng một đồ thị không có $K_{r+1}$ và có $t_r(n) - o(n^2)$ cạnh có thể biến thành $T_r(n)$ bằng cách thêm và bỏ $o(n^2)$ cạnh. Vậy các đồ thị gần cực trị thì gần đồ thị cực trị. D7 Tổ hợp cực trị, Chương 1 chứng minh điều này với một cận cụ thể cho số thay đổi.
 
 ::: check chk:tur-stability
 1. Vì sao chứng minh của @thm:tur-andrasfai cần một chu trình lẻ ngắn nhất, chứ không phải một chu trình lẻ bất kỳ?
