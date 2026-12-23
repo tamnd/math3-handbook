@@ -29,7 +29,7 @@ Let $X$ be a random variable. For $K > 0$ consider the statements
 Here (3) gives (1) with $K$, (1) gives (2) with $2K$, (2) gives (3) with $2eK$, and (1) gives (3) with $3K$. If $\mathbb{E}[X] = 0$, then (3) gives (4) with $K$. If (4) holds with $K$, then $\mathbb{E}[X] = 0$ and (1) holds with $\frac{5}{2}K$.
 :::
 
-The steps between (1), (2) and (3) are those of @thm:sgv-equivalence with $t$ in the place of $t^2$, and @exr:sgv-psi1-proof asks for them. The step from (3) to (4) has a different proof. We give it here, because Bernstein's inequality rests on it.
+The steps between (1), (2) and (3) are those of @thm:sgv-equivalence with $t$ in the place of $t^2$. The step from (3) to (4) has a different proof, and Bernstein's inequality rests on it.
 
 ::: proof
 (3) gives (4) if $\mathbb{E}[X] = 0$. Let $u = |X|/K$ and $\tau = |\lambda|K \le 1$. In the exponential series the powers $\tau^k$ with $k \ge 2$ are at most $\tau^2$, so
@@ -39,7 +39,7 @@ Take the mean. The term $\lambda X$ has the mean 0, and $\mathbb{E}[e^u - 1] \le
 The other steps are in the solution of @exr:sgv-psi1-proof.
 :::
 
-So a sub-exponential variable has the same bound $e^{K^2\lambda^2}$ as a sub-Gaussian one, but only on the interval $|\lambda| \le \frac{1}{K}$. This one difference produces the two regimes of the sum of waiting times in @sec:sgv-opening.
+So a sub-exponential variable has the same bound as a sub-Gaussian one, but only for $|\lambda| \le \frac{1}{K}$. This produces the two regimes of @sec:sgv-opening.
 
 ## Squares and products
 
@@ -54,12 +54,11 @@ The first claim is the definition: $\mathbb{E}\exp(X^2/s^2) \le 2$ says that $s$
 $$ \mathbb{E}\exp\Big(\frac{|XY|}{ab}\Big) \le \mathbb{E}\Big[e^{X^2/(2a^2)}\,e^{Y^2/(2b^2)}\Big] \le \Big(\mathbb{E}\,e^{X^2/a^2}\Big)^{1/2}\Big(\mathbb{E}\,e^{Y^2/b^2}\Big)^{1/2} \le \sqrt{2}\,\sqrt{2} = 2 . $$
 :::
 
-The lemma needs no independence. For example, $\lVert g^2 \rVert_{\psi_1} = \frac{8}{3}$, and $\lVert g^2 - 1 \rVert_{\psi_1} \le \frac{16}{3}$ by centring. Also $\lVert \varepsilon g \rVert_{\psi_1} \le \sqrt{8/3}/\sqrt{\log 2}$ for a random sign $\varepsilon$. The product $\varepsilon g$ is a Gaussian variable, so it is even sub-Gaussian. The lemma only gives an upper bound.
+The lemma needs no independence. For example, $\lVert g^2 \rVert_{\psi_1} = \frac{8}{3}$, and $\lVert g^2 - 1 \rVert_{\psi_1} \le \frac{16}{3}$ by centring.
 
-Every sub-Gaussian variable is sub-exponential, since $\lVert X \rVert_{\psi_1} = \lVert X \cdot 1 \rVert_{\psi_1} \le \lVert X \rVert_{\psi_2}/\sqrt{\log 2}$. The converse is false for the exponential law. Variables such as $g^3$ are not even sub-exponential, and this chapter has no exponential bound for them.
+Every sub-Gaussian variable is sub-exponential, since $\lVert X \rVert_{\psi_1} = \lVert X \cdot 1 \rVert_{\psi_1} \le \lVert X \rVert_{\psi_2}/\sqrt{\log 2}$. The converse is false for the exponential law. Variables such as $g^3$ are not even sub-exponential.
 
 ::: check chk:sgv-psi1
 1. Let $X$ have the exponential law with mean $\mu$. Find $\lVert X \rVert_{\psi_1}$ and $\lVert \sqrt{X} \rVert_{\psi_2}$.
-2. Where does the proof of "(3) gives (4)" use $|\lambda| \le \frac{1}{K}$?
-3. Let $g$ and $h$ be independent standard Gaussian variables. Bound $\lVert gh \rVert_{\psi_1}$ and $\mathbb{P}(|gh| \ge t)$.
+2. Let $g$ and $h$ be independent standard Gaussian variables. Bound $\lVert gh \rVert_{\psi_1}$ and $\mathbb{P}(|gh| \ge t)$.
 :::

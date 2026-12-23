@@ -2,7 +2,7 @@
 title: Bernstein's inequality
 ---
 
-The sum of 1,000 waiting times had a Gaussian tail near its mean and an exponential tail far away. The bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$ for $|\lambda| \le \frac{1}{K}$ explains this. Chernoff's method wants $\lambda$ proportional to the deviation $t$. For small $t$ this $\lambda$ is allowed, and the result is $e^{-ct^2}$. For large $t$ it is too large. Then the best allowed value is the end of the interval, which does not depend on $t$, and the result is $e^{-ct}$.
+The bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$ for $|\lambda| \le \frac{1}{K}$ explains the two regimes. Chernoff's method wants $\lambda$ proportional to the deviation $t$. For small $t$ this $\lambda$ is allowed, and the result is $e^{-ct^2}$. For large $t$ the best allowed value is the end of the interval, which does not depend on $t$, and the result is $e^{-ct}$.
 
 ## Sub-exponential terms
 
@@ -23,7 +23,7 @@ If $t \le 2V/M$, then $\lambda = t/(2V)$ is allowed, and the exponent is $-t^2/(
 For the second bound apply the first one to the variables $a_iX_i$ with $a_i \ne 0$ and to $-a_iX_i$, whose norms are at most $|a_i|K$.
 :::
 
-The two terms are equal at $t = 2V/M$. For $n$ terms with the same norm $K$ this is $2nK$. So the bell reaches out to deviations of the order $n$, which is $\sqrt{n}$ standard deviations. The proof uses only the bounds $\mathbb{E}[e^{\lambda X_i}] \le e^{K_i^2\lambda^2}$ for $0 \le \lambda \le \frac{1}{M}$. If the moment generating function is known, a direct estimate gives better constants.
+The two terms are equal at $t = 2V/M$. For $n$ terms with the same norm $K$ this is $2nK$. So the bell reaches out to deviations of the order $n$, which is $\sqrt{n}$ standard deviations. If the moment generating function is known, a direct estimate gives better constants.
 
 ::: example ex:sgv-chi-squared (The chi-squared law)
 Let $Y = g_1^2 + \cdots + g_n^2$ with independent standard Gaussian variables. Then $Y$ has the chi-squared law with $n$ degrees of freedom (@def:cl-chi-squared), with the mean $n$ and the variance $2n$. For $0 \le \lambda \le \frac{1}{4}$
@@ -32,7 +32,7 @@ The same upper bound holds for $-\frac{1}{4} \le \lambda < 0$, since there the s
 $$ \mathbb{P}(|Y - n| \ge t) \le 2\exp\Big(-\min\Big(\frac{t^2}{8n}, \frac{t}{8}\Big)\Big) . $$ {#eq:sgv-chi-squared}
 In particular $\mathbb{P}(|Y - n| \ge \delta n) \le 2e^{-\delta^2n/8}$ for $0 \le \delta \le 1$: the mean of $n$ squares is within $\delta$ of 1, except with an exponentially small probability.
 
-The exact tail for $n = 100$ shows both regimes. For $t = 10$ it is $0.232$, and the Gaussian tail with the variance 200 is $0.240$. For $t = 100$ the two numbers are $1.2 \cdot 10^{-8}$ and $7.7 \cdot 10^{-13}$, and for $t = 300$ they are $1.7 \cdot 10^{-37}$ and $3.6 \cdot 10^{-100}$. @fig:sgv-two-regimes draws them.
+For $n = 100$ and $t = 10$ the exact tail $0.232$ is close to the Gaussian tail $0.240$ with the variance 200. For $t = 100$ the two numbers are $1.2 \cdot 10^{-8}$ and $7.7 \cdot 10^{-13}$. @fig:sgv-two-regimes shows both regimes.
 :::
 
 ::: figure fig:sgv-two-regimes {fig=p8-sgv-two-regimes width=1.0 panels=2}
@@ -41,7 +41,7 @@ Two regimes. (a) The exponent $\min(t^2/(4V), t/(2M))$ of Bernstein's inequality
 
 ## Bounded terms with a small variance
 
-Hoeffding's inequality for bounded variables does not use the variance. For a coin with $p = \frac{1}{2}$ nothing is lost, because its variance $\frac{1}{4}$ is the largest that is possible in $[0, 1]$. For a rare event much is lost. The second theorem of Bernstein uses the variance near the mean, and the bound for the terms only far away.
+Hoeffding's inequality for bounded variables does not use the variance. For a rare event much is lost. The second theorem of Bernstein uses the variance near the mean, and the bound for the terms only far away.
 
 ::: theorem thm:sgv-bernstein-bounded (Bernstein's inequality for bounded terms)
 Let $X_1, \ldots, X_n$ be independent with mean 0 and $|X_i| \le M$ almost surely, and let $\sigma^2 = \sum_i \mathbb{E}[X_i^2] > 0$. Then for each $t \ge 0$
@@ -59,6 +59,5 @@ For $t$ much smaller than $\sigma^2/M$ the bound is close to $e^{-t^2/(2\sigma^2
 
 ::: check chk:sgv-bernstein
 1. Let $X_i = \xi_i - 1$ for $n$ independent exponential variables $\xi_i$ with mean 1. For which $t$ does @eq:sgv-bernstein with $\lVert X_i \rVert_{\psi_1} \le 4$ use the term $t/(2M)$?
-2. Let $a = (1, 1, \ldots, 1)/\sqrt{n}$ in @eq:sgv-bernstein-weights. Up to which $t$ is the bound Gaussian?
-3. A sum of 10,000 independent variables with mean 0, values in $[-1, 1]$ and variance $0.01$ each: compare the bounds of Hoeffding and Bernstein for $t = 50$.
+2. A sum of 10,000 independent variables with mean 0, values in $[-1, 1]$ and variance $0.01$ each: compare the bounds of Hoeffding and Bernstein for $t = 50$.
 :::

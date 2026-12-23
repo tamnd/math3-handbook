@@ -50,7 +50,7 @@ func LogBinomialTail(n, k int, p float64) float64 {
 ```
 :::
 
-The program takes $n - k + 1$ steps. The rounding error is governed by the size of the logarithms: an error of $10^{-13}$ in $l_j$ is a relative error of $10^{-13}$ in the probability. The test compares the result $1.3642 \cdot 10^{-10}$ for 600 heads with a sum of exact integers. The Poisson tail uses the same function, and its infinite sum stops when the terms are smaller than $e^{-45}$ times the largest one. The tail of the chi-squared law for an even number $n$ of degrees of freedom is a finite Poisson sum, because half of that variable is a sum of $\frac{n}{2}$ independent exponential variables with mean 1.
+An error of $10^{-13}$ in $l_j$ is a relative error of $10^{-13}$ in the probability. The test compares the result $1.3642 \cdot 10^{-10}$ for 600 heads with a sum of exact integers. The Poisson tail uses the same function, and its infinite sum stops when the terms are smaller than $e^{-45}$ times the largest one. The tail of the chi-squared law with an even number of degrees of freedom is a finite Poisson sum.
 
 | law and event | exact | Bennett | Bernstein | Hoeffding |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ The program takes $n - k + 1$ steps. The rounding error is governed by the size 
 | 600 dice, at least 140 sixes | $1.7 \cdot 10^{-5}$ | $2.0 \cdot 10^{-4}$ | $2.1 \cdot 10^{-4}$ | $4.8 \cdot 10^{-3}$ |
 | Poisson with mean 100, at least 150 | $1.9 \cdot 10^{-6}$ | $2.0 \cdot 10^{-5}$ | $2.2 \cdot 10^{-5}$ | none |
 
-For fair coins Hoeffding's inequality is the best of the three. For dice the variance $\frac{5}{36}$ is smaller than the largest possible value $\frac{1}{4}$, and the bounds that use it win by a factor of about 20.
+For fair coins Hoeffding's inequality is the best. For dice the variance $\frac{5}{36}$ is smaller than $\frac{1}{4}$, and the bounds that use it win by a factor of about 20.
 
 ## A norm by bisection
 
@@ -108,10 +108,9 @@ func orlicz(x, p []float64, e func(float64) float64) float64 {
 ```
 :::
 
-For small $s$ the exponential overflows to infinity. This does no harm, because infinity is larger than 2. The error after 60 steps is $2m \cdot 2^{-60}$, which is below the rounding error. For a random sign the program returns $1/\sqrt{\log 2}$, and for the three-point law it agrees with @eq:sgv-three-points. A law with a density can be replaced by a law on many points: 2,000 points give the norm $0.7727$ of the uniform law on $[-1, 1]$.
+For small $s$ the exponential overflows to infinity. This does no harm, because infinity is larger than 2. For a random sign the program returns $1/\sqrt{\log 2}$, and for the three-point law it agrees with @eq:sgv-three-points. A law with a density can be replaced by a law on many points: 2,000 points give the norm $0.7727$ of the uniform law on $[-1, 1]$.
 
 ::: check chk:sgv-computing
 1. Why does the program not compute $1 - \mathbb{P}(H \le 599)$ with floating-point numbers?
 2. Find the norm $\lVert \cdot \rVert_{\psi_2}$ of a variable with the values $-1, 0, 1$, each with probability $\frac{1}{3}$, by hand.
-3. How many steps of bisection give six correct decimals for a law on $[-1, 1]$?
 :::

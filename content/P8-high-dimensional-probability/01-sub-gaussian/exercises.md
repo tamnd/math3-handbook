@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:sgv-constant {level=1}
-Let $X = a$ with probability 1. Find $\lVert X \rVert_{\psi_2}$, $\lVert X \rVert_{\psi_1}$ and $\lVert X \rVert_{L^p}$. What is $\lVert X - \mathbb{E}[X] \rVert_{\psi_2}$?
+Let $X = a$ with probability 1. Find $\lVert X \rVert_{\psi_2}$ and $\lVert X \rVert_{\psi_1}$. What is $\lVert X - \mathbb{E}[X] \rVert_{\psi_2}$?
 :::
 
 ::: exercise exr:sgv-sixes {level=1}
@@ -68,10 +68,7 @@ A randomized program answers a question with yes or no. Its answer is right with
 :::
 
 ::: exercise exr:sgv-sparse-degrees {level=3}
-Let $\mu > 0$ be fixed, and consider $G(n, p)$ with $p = \mu/(n - 1)$ and $n \to \infty$.
-
-1. Prove part 2 of @prop:sgv-degrees. Compute the variance of the number $Y$ of vertices with degree $k$, and split the event $D_1 = D_2 = k$ by the edge between the vertices 1 and 2.
-2. Show that with a probability that tends to 1 no degree is larger than $2\log n/\log\log n$.
+Prove part 2 of @prop:sgv-degrees. Compute the variance of the number $Y$ of vertices with degree $k$, and split the event $D_1 = D_2 = k$ by the edge between the vertices 1 and 2.
 :::
 
 ::: exercise exr:sgv-kearns-saul {level=3}

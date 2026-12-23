@@ -12,7 +12,7 @@ $$ \lVert X \rVert_{\psi_2} = \frac{a}{\sqrt{\log(1 + \frac{1}{2q})}} . $$ {#eq:
 4. Let $X$ be uniform on $[-1, 1]$. The equation $\int_0^1 e^{x^2/s^2}\,dx = 2$ has no solution in closed form. The program of @sec:sgv-computing gives $0.7727$, and @exr:sgv-uniform solves the equation with a series.
 :::
 
-Look at the third law for a small $q$. Its standard deviation is $a\sqrt{2q}$, which is much smaller than its norm: for $a = 1$ and $q = 0.05$ the two numbers are $0.316$ and $0.646$. The sub-Gaussian norm sees rare large values, and the variance hardly sees them. This gap is the reason for the inequalities of Bernstein and Bennett later in this chapter. @fig:sgv-psi2 shows the first, the second and the fourth law.
+Look at the third law for a small $q$. Its standard deviation is $a\sqrt{2q}$, which is much smaller than its norm: for $a = 1$ and $q = 0.05$ the two numbers are $0.316$ and $0.646$. The norm sees rare large values, and the variance hardly sees them. For $a = 1/\sqrt{2q}$ the variance is 1 for every $q$, but the norm tends to infinity as $q \to 0$. So a theorem whose constant depends on the norm needs more than a bound for the variance. The inequalities of Bernstein and Bennett later in this chapter use both. @fig:sgv-psi2 shows the first, the second and the fourth law.
 
 ::: figure fig:sgv-psi2 {fig=p8-sgv-psi2 width=0.8}
 The function $s \mapsto \mathbb{E}\exp(X^2/s^2)$ for the uniform law on $[-1, 1]$ (left curve), a random sign (middle) and a standard Gaussian variable (right). Each curve passes the level 2 (dashed) at the sub-Gaussian norm: $0.773$, $1.201$ and $1.633$. The Gaussian curve goes to infinity at $s = \sqrt{2}$.
@@ -36,18 +36,13 @@ By @eq:sgv-attained the mean of the right side is at most 2, so $\lVert X + Y \r
 4. Let $K = \lVert X \rVert_{\psi_2} > 0$ and $m = \mathbb{E}[X]$. Jensen's inequality for the convex function $x \mapsto e^{x^2/K^2}$ gives $e^{m^2/K^2} \le 2$. So the constant variable $m$ has a norm of at most $K$, and the triangle inequality gives $\lVert X - m \rVert_{\psi_2} \le 2K$.
 :::
 
-Part 4 lets us subtract the mean from a variable at the price of a factor 2. This step is called centring, and it comes before every use of the bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$. The bound is false without it. @fig:sgv-centring shows both cases for a coin. The variable $1 + \varepsilon$ has the values 0 and 2, the mean 1 and the norm $K = 2/\sqrt{\log 3} \approx 1.908$. Near $\lambda = 0$ its moment generating function is $1 + \lambda + O(\lambda^2)$, and $e^{K^2\lambda^2}$ is only $1 + O(\lambda^2)$.
+Part 4 lets us subtract the mean from a variable at the price of a factor 2. This step is called centring. The bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$ is false without it, as @fig:sgv-centring shows for a coin. The variable $1 + \varepsilon$ has the values 0 and 2, the mean 1 and the norm $K = 2/\sqrt{\log 3} \approx 1.908$. Near $\lambda = 0$ its moment generating function is $1 + \lambda + O(\lambda^2)$, and $e^{K^2\lambda^2}$ is only $1 + O(\lambda^2)$.
 
 ::: figure fig:sgv-centring {fig=p8-sgv-centring width=1.0 panels=2}
 Centring. (a) For a random sign, $\mathbb{E}[e^{\lambda\varepsilon}] = \cosh\lambda$ (solid) lies below $e^{\lambda^2/2}$ (dashed), and far below $e^{K^2\lambda^2}$ with $K^2 = 1/\log 2$ (dotted). (b) For the variable $1 + \varepsilon$ with the mean 1, the function $\frac{1}{2}(1 + e^{2\lambda})$ (solid) is above $e^{K^2\lambda^2}$ (dotted) for $0 < \lambda < 0.317$, although $K = 1.908$ is its norm.
 :::
 
-::: pitfall pit:sgv-variance-norm (The norm is not the standard deviation)
-Part 3 has no converse. For the three-point law with $a = 1/\sqrt{2q}$ the variance is 1 for every $q$, but by @eq:sgv-three-points the norm tends to infinity as $q \to 0$. A theorem whose constant depends on $K$ needs a bound for $K$, and a bound for the variance does not give one.
-:::
-
 ::: check chk:sgv-examples
 1. Find $\lVert X \rVert_{\psi_2}$ for $X$ with the values 1 and 0, each with probability $\frac{1}{2}$, and for $X - \frac{1}{2}$.
 2. A Gaussian variable has the mean 3 and the variance 4. Bound its sub-Gaussian norm.
-3. Why is $\mathbb{E}\exp(X^2/s^2)$ a decreasing function of $s$, and what is its limit for $s \to \infty$ if $X$ is sub-Gaussian?
 :::

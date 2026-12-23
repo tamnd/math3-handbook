@@ -17,7 +17,7 @@ $$ \mathbb{E}[e^{\lambda S}] = \prod_{i=1}^n \mathbb{E}[e^{\lambda X_i}] \le \pr
 This is statement (4) for $S$ with the constant $\sqrt{V}$. The same theorem gives (3) for $S$ with $\frac{4}{\sqrt{3}}\sqrt{V}$.
 :::
 
-So squares of norms add up, as variances do, but with a factor $\frac{16}{3}$ in front. The factor appears once, and not again for each new term. The two properties that give this are the product rule for independent variables and the form $e^{V\lambda^2}$, whose exponents add.
+So squares of norms add up, as variances do. The factor $\frac{16}{3}$ appears once, and not again for each new term.
 
 ## The tail of a sum
 
@@ -32,7 +32,7 @@ $$ \mathbb{P}\Big(\Big|\sum_{i=1}^n a_iX_i\Big| \ge t\Big) \le 2\exp\Big(-\frac{
 Let $V = \sum_i K_i^2$. By Chernoff's bound and @eq:sgv-sum-mgf, $\mathbb{P}(S \ge t) \le e^{V\lambda^2 - \lambda t}$ for each $\lambda \ge 0$. The exponent is smallest at $\lambda = t/(2V)$, where it equals $-t^2/(4V)$. The variables $-X_i$ satisfy the same hypotheses, and the two tails add up to the second bound. For the third bound, $a_iX_i$ has mean 0 and a norm of at most $|a_i|K$, and $\sum_i a_i^2K^2 = K^2|a|^2$.
 :::
 
-How good is the constant? For the coins of @sec:sgv-opening, $2H - 1000$ is a sum of 1,000 random signs with $K^2 = 1/\log 2$. The bound for $\mathbb{P}(2H - 1000 \ge 200)$ is $e^{-10\log 2} = 2^{-10} \approx 9.8 \cdot 10^{-4}$. The exponent $6.9$ is smaller than the exponent 20 of P1 by the factor $\frac{2}{\log 2} \approx 2.9$. The norm gives the right form of a bound, with all its parameters, for a large class of variables. When the constant in the exponent matters, compute the moment generating function of the given variable and minimize again.
+How good is the constant? For the coins of @sec:sgv-opening, $2H - 1000$ is a sum of 1,000 random signs with $K^2 = 1/\log 2$. The bound for $\mathbb{P}(2H - 1000 \ge 200)$ is $e^{-10\log 2} = 2^{-10} \approx 9.8 \cdot 10^{-4}$. The exponent is smaller than the exponent 20 of P1 by the factor $\frac{2}{\log 2} \approx 2.9$. When this matters, use the moment generating function of the given variable.
 
 For a random sign $\mathbb{E}[e^{\lambda\varepsilon}] = \cosh\lambda \le e^{\lambda^2/2}$, because $(2k)! \ge 2^k\,k!$ in the exponential series. So (4) holds with $K^2 = \frac{1}{2}$, and the proof gives the best exponent:
 $$ \mathbb{P}\Big(\Big|\sum_i a_i\varepsilon_i\Big| \ge t\Big) \le 2e^{-t^2/(2|a|^2)} , \qquad \Big\lVert \sum_i a_i\varepsilon_i \Big\rVert_{\psi_2} \le \sqrt{\tfrac{8}{3}}\,|a| . $$ {#eq:sgv-signs}
@@ -40,7 +40,7 @@ The number $\sqrt{8/3}$ cannot be smaller here. For $a = (1, \ldots, 1)/\sqrt{n}
 
 ## The moments of a sum
 
-For a Gaussian variable all norms $\lVert \cdot \rVert_{L^p}$ are comparable. The next theorem says that this is so for every sum of independent sub-Gaussian variables, uniformly in the number of terms and in the coefficients.
+For a Gaussian variable all norms $\lVert \cdot \rVert_{L^p}$ are comparable. This is so for every sum of independent sub-Gaussian variables, uniformly in the number of terms and in the coefficients.
 
 ::: theorem thm:sgv-khinchin (Khinchin's inequality for sub-Gaussian sums)
 Let $X_1, \ldots, X_n$ be independent with $\mathbb{E}[X_i] = 0$, $\mathbb{E}[X_i^2] = 1$ and $\lVert X_i \rVert_{\psi_2} \le K$. Let $a \in \mathbb{R}^n$ and $S = \sum_i a_iX_i$. Then
@@ -59,20 +59,15 @@ $$ |a| = \lVert S \rVert_{L^2} \le \lVert S \rVert_{L^p}^\theta\,\lVert S \rVert
 In the last step we used the first part with $p = 4$. Solve for $\lVert S \rVert_{L^p}$. Since $\frac{1 - \theta}{\theta} = \frac{4}{p} - 2$, this gives $\lVert S \rVert_{L^p} \ge (4K)^{-(4/p - 2)}\,|a|$.
 :::
 
-By part 3 of @prop:sgv-norm we have $K \ge 1$, so the lower constant is less than 1, as it must be. It depends on $K$ and on $p$, and it does not depend on $n$ or $a$. The dependence on $K$ cannot be avoided (@exr:sgv-khinchin-l1). For random signs and $p = 1$ the best lower constant is $1/\sqrt{2}$, and @exr:sgv-best-constant proves it.
+The lower constant depends on $K$ and $p$, but not on $n$ or $a$. The dependence on $K$ cannot be avoided (@exr:sgv-khinchin-l1). For random signs and $p = 1$ the best constant is $1/\sqrt{2}$, and @exr:sgv-best-constant proves it.
 
-@fig:sgv-sums shows the growth of the moments. For a sum of many signs the $L^p$ norm follows that of a Gaussian variable, which is close to $\sqrt{p/e}$ for large $p$. A sum of $n$ signs is at most $n$, so for a fixed $n$ the growth stops at last.
+@fig:sgv-sums shows the growth of the moments. For a sum of many signs the $L^p$ norm follows that of a Gaussian variable, which is close to $\sqrt{p/e}$ for large $p$.
 
 ::: figure fig:sgv-sums {fig=p8-sgv-sums width=0.8}
 The norm $\lVert S_n \rVert_{L^p}/\sqrt{n}$ for a sum $S_n$ of $n$ random signs against $\sqrt{p}$, for $n = 10$ (lower dots) and $n = 100$ (upper dots). The solid curve is $\lVert g \rVert_{L^p}$ for a standard Gaussian variable $g$. The dashed line is $\sqrt{p}$, the order in the theorem.
 :::
 
-::: example ex:sgv-random-walk (A walk with unequal steps)
-A walk makes the steps $\pm\frac{1}{k}$ for $k = 1, \ldots, n$, with independent signs. Then $|a|^2 = \sum_k \frac{1}{k^2} < \frac{\pi^2}{6}$ for every $n$. By @eq:sgv-signs the position $S$ after $n$ steps satisfies $\mathbb{P}(|S| \ge t) \le 2e^{-3t^2/\pi^2}$ for all $n$ at once. The largest possible position is $\sum_k \frac{1}{k}$, which tends to infinity. For $t = 5$ the bound is $1.0 \cdot 10^{-3}$. Hoeffding's inequality needs only $|a|$, the length of the vector of the steps, and not their number.
-:::
-
 ::: check chk:sgv-sums
 1. Let $g_1, \ldots, g_n$ be independent standard Gaussian variables. Compare $\lVert \sum_i g_i \rVert_{\psi_2}$ with the bound of @prop:sgv-sum. By which factor is the bound too large?
 2. Where does the proof of @prop:sgv-sum use independence? Give two dependent variables with mean 0 for which the inequality is false with 1 in the place of $\frac{16}{3}$.
-3. In @thm:sgv-khinchin let $p = 1$ and let the $X_i$ be random signs, with $K = 1/\sqrt{\log 2}$. Which lower bound for $\mathbb{E}|S|$ does the theorem give?
 :::

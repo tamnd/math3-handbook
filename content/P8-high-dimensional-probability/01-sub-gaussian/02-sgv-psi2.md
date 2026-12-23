@@ -2,7 +2,7 @@
 title: Four ways to say it
 ---
 
-A light tail can be described in four ways: by the tail itself, by the growth of the moments, by the mean of $\exp(X^2/s^2)$, and by the moment generating function. Each is the best tool for some purpose. The tail goes into a union bound, the moments go into an estimate for the size of a sum, and the moment generating function turns a sum into a product. This section shows that the four say the same, up to constants that we write down.
+A light tail can be described in four ways: by the tail itself, by the growth of the moments, by the mean of $\exp(X^2/s^2)$, and by the moment generating function. The tail goes into a union bound, the moments measure the size of a sum, and the moment generating function turns a sum into a product. This section shows that the four say the same, up to constants that we write down.
 
 ## The norm
 
@@ -35,7 +35,7 @@ Let $X$ be a random variable. For $K > 0$ consider the statements
 If one of the first three holds with $K$, then the next one holds with a constant times $K$: (3) gives (1) with $K$, (1) gives (2) with $\sqrt{2}\,K$, and (2) gives (3) with $2\sqrt{e}\,K$. Also, (1) gives (3) with $\sqrt{3}\,K$. If $\mathbb{E}[X] = 0$, then (3) gives (4) with $K$. If (4) holds with $K$, then $\mathbb{E}[X] = 0$, and (1) holds with $2K$ and (3) with $\frac{4}{\sqrt{3}}K$.
 :::
 
-The proof goes around the circle (3), (1), (2), (3), and it then connects (4) with (3). Each step is short. The step from (3) to (4) is the one that needs $\mathbb{E}[X] = 0$. There the linear term of the exponential series must vanish, and an inequality that replaces $e^x$ by $x + e^{x^2}$ makes this visible.
+The proof goes around the circle (3), (1), (2), (3), and it then connects (4) with (3). Only the step from (3) to (4) needs $\mathbb{E}[X] = 0$. There the linear term of the exponential series must vanish, and the inequality $e^x \le x + e^{x^2}$ makes this visible.
 
 ::: proof
 (3) gives (1). Markov's inequality for $\exp(X^2/K^2)$ gives $\mathbb{P}(|X| \ge t) \le e^{-t^2/K^2}\,\mathbb{E}\exp(X^2/K^2) \le 2e^{-t^2/K^2}$.
@@ -49,7 +49,7 @@ $$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \sum_{k \ge 1} \frac{\mathbb{E}
 $$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \int_0^\infty \frac{2u}{s^2}\,e^{u^2/s^2}\,\mathbb{P}(|X| \ge u)\,du \le 1 + \frac{2}{s^2}\int_0^\infty 2u\,e^{-u^2(1/K^2 - 1/s^2)}\,du = 1 + \frac{2K^2}{s^2 - K^2} . $$
 For $s = \sqrt{3}\,K$ the right side is 2.
 
-(3) gives (4) if $\mathbb{E}[X] = 0$. First, $e^x \le x + e^{x^2}$ for all real $x$. For $|x| \le 1$ the exponential series gives $e^x - 1 - x \le x^2 \sum_{k \ge 2} \frac{1}{k!} \le x^2 \le e^{x^2} - 1$. For $x > 1$ we have $e^x \le e^{x^2}$. For $x < -1$ we have $x + e^{x^2} \ge x + 1 + x^2 > 1 > e^x$.
+(3) gives (4) if $\mathbb{E}[X] = 0$. We show first that $e^x \le x + e^{x^2}$ for all real $x$. For $|x| \le 1$ the exponential series gives $e^x - 1 - x \le x^2 \sum_{k \ge 2} \frac{1}{k!} \le x^2 \le e^{x^2} - 1$. For $x > 1$ we have $e^x \le e^{x^2}$. For $x < -1$ we have $x + e^{x^2} \ge x + 1 + x^2 > 1 > e^x$.
 
 Let $|\lambda| K \le 1$. The function $u \mapsto u^{\lambda^2K^2}$ is concave on $(0, \infty)$, so Jensen's inequality (@prop:lsp-jensen) gives
 $$ \mathbb{E}[e^{\lambda X}] \le \lambda\,\mathbb{E}[X] + \mathbb{E}\big[e^{\lambda^2X^2}\big] = \mathbb{E}\Big[\big(e^{X^2/K^2}\big)^{\lambda^2K^2}\Big] \le 2^{\lambda^2K^2} \le e^{K^2\lambda^2} . $$
@@ -79,5 +79,4 @@ Let $X$ have the Poisson law with mean 1. Then $\mathbb{E}[e^{\lambda X}] = \exp
 ::: check chk:sgv-psi2
 1. Let $\mathbb{P}(|X| \ge t) \le 2e^{-5t^2}$ for all $t \ge 0$. Bound $\lVert X \rVert_{\psi_2}$ and $\mathbb{E}[X^4]$.
 2. Statement (4) fails for the variable $X = 1$. Where does the proof of "(3) gives (4)" break?
-3. Is a product of a bounded variable and a sub-Gaussian variable sub-Gaussian? Is $g^3$?
 :::
