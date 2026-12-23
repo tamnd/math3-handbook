@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G17-geometric-group-theory/09-cat-zero-spaces/summary.md
-source_hash: "192158f4"
+source_hash: "5956ef9d"
 translator: agent
 reviewed_by: ""
 ---
