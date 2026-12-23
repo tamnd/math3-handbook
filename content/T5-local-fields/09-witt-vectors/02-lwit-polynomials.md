@@ -44,7 +44,7 @@ By @eq:lwit-dwork-step the right side is congruent to $u_n - \varphi(u_{n - 1})$
 
 ## Whole coefficients
 
-::: theorem thm:lwit-integral (Every polynomial passes through the $w_n$)
+::: theorem thm:lwit-integral (Existence of the polynomials $\Phi_n$)
 Let $\Phi \in \mathbb{Z}[X, Y]$. There is exactly one sequence of polynomials $\Phi_n \in \mathbb{Z}[X_0, \dots, X_n, Y_0, \dots, Y_n]$, $n = 0, 1, 2, \ldots$, with
 $$ w_n(\Phi_0, \dots, \Phi_n) = \Phi\big(w_n(X_0, \dots, X_n), \, w_n(Y_0, \dots, Y_n)\big) \qquad \text{for all } n \geq 0 . $$ {#eq:lwit-integral}
 The same holds for $\Phi$ in one unknown or in more than two unknowns.

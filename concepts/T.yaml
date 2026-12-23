@@ -3338,3 +3338,87 @@
   home: T5/10-positive-characteristic/07-lpos-c2
   prerequisites: [finite-field, multivariate-polynomial-ring]
   mathlib: char_dvd_card_solutions_of_sum_lt
+- id: isotropic-form
+  term:
+    en: isotropic form
+    vi: dạng đẳng hướng
+  forms:
+    en: [isotropic forms]
+    vi: [các dạng đẳng hướng]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field]
+- id: universal-form
+  term:
+    en: universal form
+    vi: dạng phổ dụng
+  forms:
+    en: [universal forms]
+    vi: [các dạng phổ dụng]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field]
+- id: hyperbolic-form
+  term:
+    en: hyperbolic form
+    vi: dạng hyperbolic
+  forms:
+    en: [hyperbolic forms]
+    vi: [các dạng hyperbolic]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [isotropic-form]
+- id: witt-cancellation-theorem
+  term:
+    en: Witt's cancellation theorem
+    vi: định lý giản ước Witt
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field, bilinear-form]
+- id: witt-index
+  term:
+    en: Witt index
+    vi: chỉ số Witt
+  forms:
+    en: [Witt indices]
+    vi: [các chỉ số Witt]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [hyperbolic-form, witt-cancellation-theorem]
+- id: hilbert-symbol
+  term:
+    en: Hilbert symbol
+    vi: ký hiệu Hilbert
+  forms:
+    en: [Hilbert symbols]
+    vi: [các ký hiệu Hilbert]
+  home: T5/11-hilbert-symbol/04-lqfm-symbol
+  prerequisites: [local-field, isotropic-form]
+- id: hasse-invariant
+  term:
+    en: Hasse invariant
+    vi: bất biến Hasse
+  forms:
+    en: [Hasse invariants]
+    vi: [các bất biến Hasse]
+  home: T5/11-hilbert-symbol/06-lqfm-hasse
+  prerequisites: [hilbert-symbol, quadratic-form-field]
+- id: hilbert-product-formula
+  term:
+    en: product formula for the Hilbert symbol
+    vi: công thức tích cho ký hiệu Hilbert
+  home: T5/12-hasse-minkowski/02-lhmk-product-formula
+  prerequisites: [hilbert-symbol, quadratic-reciprocity]
+- id: meyer-theorem
+  term:
+    en: Meyer's theorem
+    vi: định lý Meyer
+  home: T5/12-hasse-minkowski/05-lhmk-consequences
+  prerequisites: [hasse-minkowski-theorem, isotropic-form]
+- id: davenport-cassels-lemma
+  term:
+    en: Davenport-Cassels lemma
+    vi: bổ đề Davenport-Cassels
+  home: T5/12-hasse-minkowski/06-lhmk-three-squares
+  prerequisites: [quadratic-form-field]
+- id: lind-reichardt-equation
+  term:
+    en: equation of Lind and Reichardt
+    vi: phương trình Lind-Reichardt
+  home: T5/12-hasse-minkowski/07-lhmk-failure
+  prerequisites: [hasse-minkowski-theorem, quadratic-reciprocity]
