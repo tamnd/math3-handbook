@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:bsth-amalgam
 1. The group is $B$. The vertex $B$ is joined to one vertex $bA$ for each coset, and these have valence $1$. So the tree is a star with $[B : A]$ edges.
-2. The conjugate $s \langle u \rangle s^{-1} = \{ 1, sus, su^2s \}$.
+2. The elements of the conjugate $s \langle u \rangle s^{-1} = \{ 1, sus, su^2s \}$.
 3. $bab^{-1}a^{-1} = b \cdot a \cdot b^2z^{-1} \cdot az^{-1} = bab^2a \, z^{-2}$. The normal form is $(b, a, b^2, a; z^{-2})$.
 :::
 
@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:bsth-stallings
-1. Over $\{ \pm I \} \cong \mathbb{Z}/2$. It contains $F_2$ with finite index, so it has infinitely many ends.
+1. Over $\{ \pm I \} \cong \mathbb{Z}/2$. The group contains $F_2$ with finite index, so it has infinitely many ends.
 2. $\mathbb{Z}^2$ has one end (@prop:gend-product), so by @thm:bsth-stallings it does not split over a finite group. It is an HNN extension of $\langle a \rangle \cong \mathbb{Z}$ with $C = D = \langle a \rangle$. So it splits over $\mathbb{Z}$.
 3. The finite group over which $G$ splits is trivial only because $G$ is torsion-free. $SL(2, \mathbb{Z})$ splits over $\{ \pm I \}$. It is not a free product of two nontrivial groups, since such a product has trivial centre by @exr:bsth-centre, but $-I$ is central. So @thm:bsth-kurosh does not apply.
 :::
