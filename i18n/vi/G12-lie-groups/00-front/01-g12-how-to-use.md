@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G12-lie-groups/00-front/01-g12-how-to-use.md
-source_hash: "ec7f8e8b"
+source_hash: "37f4a810"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Câu trả lời là một hình mà bạn có thể vẽ bằng bút chì. Mỗ
 Cũng hình đó liệt kê mọi cách mà nhóm tác động bằng các ma trận lên một không gian vectơ phức. Với $SU(2)$, có một tác động bất khả quy trong mỗi số chiều $d = 1, 2, 3, \dots$. Một phần tử có các trị riêng $e^{it}$ và $e^{-it}$ tác động ở đó với vết $\sin(dt)/\sin t$. Hermann Weyl đã tìm ra công thức thay thế các phân số này cho mỗi nhóm compact liên thông. Phép phân loại và công thức Weyl là cột mốc của cuốn sách này. @fig:g12-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:g12-chapter-graph {fig=g12-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 10 được tô nền, và chúng chứa chứng minh của cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng các chương mà từ đó có một đường mũi tên đến nó. Hình chỉ vẽ các mũi tên mà không đường mũi tên nào khác cho được. Trong các Chương 6 đến 10, Phần IV chỉ dùng các Mục 8.1 đến 8.5 và 10.4, và các mục này không dùng gì của các Chương 6, 7 và 9. Vậy bạn có thể đi từ Chương 5 qua sáu mục này đến Phần IV.
+Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 10 được tô nền, và chúng chứa chứng minh của cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng các chương mà từ đó có một đường mũi tên đến nó. Hình chỉ vẽ các mũi tên mà không đường mũi tên nào khác cho được. Trong các Chương 6 đến 10, Chương 11 chỉ dùng các Mục 8.1 đến 8.5 và 10.4, và các mục này không dùng gì của các Chương 6, 7 và 9. Vậy bạn có thể đi từ Chương 5 qua sáu mục này đến Chương 11. Chương 12 chỉ dùng các Chương 1, 2, 3 và 5.
 :::
 
 ## Vì sao nên đọc
@@ -48,9 +48,9 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã biết đa t�
 
 Bạn không cần hình học Riemann, hình học đại số hay các biểu diễn của nhóm hữu hạn. Bạn cần các phần sau của những cuốn trước.
 
-- Từ G4 Đa tạp: các Chương 1 đến 5, 8, 9, 11 và 12, và Mục 10.6 về bậc của ánh xạ. Được dùng nhiều nhất là Chương 12, về các nhóm Lie.
+- Từ G4 Đa tạp: các Chương 1 đến 5, 8, 9, 11 và 12, và các Mục 10.5 và 10.6 về bậc của ánh xạ. Được dùng nhiều nhất là Chương 12, về các nhóm Lie.
 - Từ G5 Tôpô đại số: các Chương 1, 2 và 4. Chúng cho nhóm cơ bản, các phủ và phủ phổ dụng.
-- Từ A9 Đại số Lie: lộ trình của nó hướng tới cuốn sách này. Các Chương 1 đến 6 được dùng ngay từ đầu, và các Chương 7 đến 12 được dùng từ Chương 8 của cuốn sách này trở đi. Cuốn sách này không chứng minh lại những gì A9 chứng minh về các nghiệm.
+- Từ A9 Đại số Lie: cả mười hai chương. Các Chương 1 đến 6 được dùng ngay từ đầu, và các Chương 7 đến 12 được dùng từ Chương 8 của cuốn sách này trở đi. Cuốn sách này không chứng minh lại những gì A9 chứng minh về các nghiệm.
 - Từ N6 Độ đo: các Chương 1 đến 8, 11 và 12, với định lý Fubini, phép đổi biến và các độ đo Radon.
 - Từ N7 Giải tích hàm: các Chương 2, 3, 9 và 10, với định lý phổ cho các toán tử compact tự liên hợp.
 - Từ N3 Giải tích thực: định lý Ascoli và định lý Stone-Weierstrass.
@@ -73,7 +73,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác. Định lý Gleason và Yamabe về các nhóm không có nhóm con nhỏ là một định lý như vậy. Định lý Borel-Weil, ở dạng thường gặp với các lát cắt chỉnh hình, là một định lý khác. Mục 9.8 chứng minh một dạng của nó chỉ nói về các hàm trên nhóm. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Các mục cuối của các Chương 6 và 11 cho thấy chỗ chương đó gặp một cuốn sách ngoài bao đóng. Các cuốn đó là A8 Biểu diễn của nhóm hữu hạn và G8 Hình học Riemann. Mục 12.10 cũng nhìn trước như vậy đến G30 Dàn và tính cứng. Không mục nào khác của cuốn sách này dùng một trong ba mục đó.
+Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác. Định lý Gleason và Yamabe về các nhóm không có nhóm con nhỏ là một định lý như vậy. Định lý Borel-Weil, ở dạng thường gặp với các lát cắt chỉnh hình, là một định lý khác. Mục 9.8 chứng minh một dạng của nó chỉ nói về các hàm trên nhóm. Định lý giá trị trung bình của Siegel trong Mục 12.6 được phát biểu cho mọi $n$ và được chứng minh cho $n = 2$. Phép phân loại trong Mục 10.6 dùng định lý Serre cho bốn kiểu ngoại lệ, và A9 phát biểu định lý đó không kèm chứng minh. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Các mục cuối của các Chương 6 và 11 cho thấy chỗ chương đó gặp một cuốn sách ngoài bao đóng. Các cuốn đó là A8 Biểu diễn của nhóm hữu hạn và G8 Hình học Riemann. Mục 12.10 cũng nhìn trước như vậy đến G30 Dàn và tính cứng. Không mục nào khác của cuốn sách này dùng một trong ba cuốn đó.
 
 ## Cách đọc
 
@@ -89,7 +89,7 @@ Một vài nhóm trở lại trong nhiều chương. Hãy thử mỗi định l�
 
 - Đường tròn $U(1)$ và xuyến $T^n$, nơi cuốn sách trở thành lý thuyết về chuỗi Fourier và về dàn.
 - $SU(2)$ và $SO(3)$, các nhóm compact liên thông không abel nhỏ nhất.
-- $SU(3)$ với sáu nghiệm, nhóm đầu tiên có hình vẽ hai chiều.
+- $SU(3)$ với sáu nghiệm, nhóm đơn nhỏ nhất có hình vẽ hai chiều.
 - Nhóm các ánh xạ $x \mapsto ax + b$ với $a > 0$, có các độ đo Haar trái và phải khác nhau.
 - Nhóm Heisenberg gồm các ma trận tam giác $3 \times 3$ có các số một trên đường chéo, nơi chuỗi các móc dừng lại sau một móc.
 - $SL(2, \mathbb{R})$, nhóm di chuyển mặt phẳng hyperbolic, và nhóm con $SL(2, \mathbb{Z})$ của nó.
@@ -116,11 +116,11 @@ Phần II, các Chương 5 đến 7, là về tích phân và biểu diễn. Ch�
 
 Phần III, các Chương 8 đến 10, chứng minh cột mốc. Chương 8 cho thấy mọi xuyến tối đại của một nhóm compact liên thông đều liên hợp với nhau, và nó tìm các nghiệm và nhóm Weyl. Chương 9 tính tích phân trên nhóm bằng một tích phân trên xuyến, và từ đó suy ra công thức đặc trưng Weyl. Chương 10 phân loại các nhóm theo dữ liệu nghiệm của chúng, và dựng nhóm $G_2$ từ các octonion.
 
-Phần IV, các Chương 11 và 12, rời khỏi các nhóm compact. Chương 11 phân tích một nhóm nửa đơn thành một nhóm compact, một nhóm ma trận đường chéo và một nhóm ma trận tam giác. Chương 12 nghiên cứu các nhóm con rời rạc có thương với thể tích hữu hạn. Ví dụ chính của nó là $SL(n, \mathbb{Z})$, và tiêu chuẩn Mahler nói những tập dàn nào là compact.
+Phần IV, các Chương 11 và 12, rời khỏi các nhóm compact. Chương 11 phân tích một nhóm nửa đơn thành một nhóm compact, một nhóm ma trận đường chéo và một nhóm ma trận tam giác. Chương 12 nghiên cứu các nhóm con rời rạc có thương với thể tích hữu hạn. Ví dụ chính của nó là $SL(n, \mathbb{Z})$, và tiêu chuẩn Mahler nói những tập dàn nào có bao đóng compact.
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng, và chương trình của @fig:g12-chapter-graph kiểm tra điều này theo từng mục.
+Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng, và chương trình của @fig:g12-chapter-graph kiểm tra điều này theo từng mục. Hai chứng minh còn dùng kết quả của một bài tập. Chứng minh trong Mục 3.7 dùng @exr:gliea-un-quotient, và chứng minh trong Mục 12.7 dùng @exr:mahl-cocompact.
 
 - Cột mốc. Cho các Phần I và II, hãy đọc các Mục 1.1 đến 1.7, 2.1 đến 2.6, 3.1 đến 3.8, 4.1 đến 4.6 và 4.8. Tiếp tục với các Mục 5.1 đến 5.3, 5.5, 5.6, 6.1 đến 6.3, 7.1 đến 7.4 và 7.6. Cho Phần III, hãy đọc các Mục 8.1 đến 8.8, 9.1 đến 9.6 và 10.1 đến 10.7.
 - Giải tích điều hòa trên các nhóm compact, không có nghiệm. Hãy đọc các Mục 1.1 đến 1.7, 2.1 đến 2.7, 3.1 đến 3.8, 4.1 đến 4.4 và 4.8. Sau đó đọc các Mục 5.1 đến 5.4, 5.6, 6.1 đến 6.4, 7.1 đến 7.6 và 7.9.

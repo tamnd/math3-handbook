@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from G4 Manifolds, G5 Algebraic Topology, A9 Lie Algebras, N6 Measure and N7 Functional Analysis. It has 16 questions. Do them with a pencil and no computer. Most people need about 70 minutes. The answers are at the back of the book, in @sec:g12-answers, and each answer names the section that teaches the skill.
 
-If you get 13 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 and 2 are needed for Chapter 1, and Question 3 for Chapter 2. Questions 4 and 8 are needed for Chapter 3, and Questions 5, 6 and 7 for Chapter 4. Questions 13 and 14 are needed for Chapter 5, Question 9 for Chapter 6, and Questions 15 and 16 for Chapter 7. Questions 10 and 11 are needed for Chapter 8, and Question 12 for Chapter 9.
+If you get 13 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2 and 5 and the Killing form in Question 9 are needed for Chapter 1, and Question 3 for Chapter 2. Questions 4 and 8 are needed for Chapter 3, and Questions 6 and 7 and the surfaces in Question 5 for Chapter 4. Questions 13 and 14 are needed for Chapter 5, the tensor product in Question 9 for Chapter 6, and Questions 15 and 16 for Chapter 7. Questions 10 and 11 are needed for Chapter 8, and Question 12 for Chapter 9.
 
 ## Manifolds and Lie groups
 

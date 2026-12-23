@@ -96,7 +96,7 @@ You can read the book in order. The paths below are shorter, and each one leads 
 
 - The core, for every reader: Chapters 1 to 6.
 - The path to the milestone, and to A11 Algebraic Groups and A19 Quiver Representations: the core, then Chapters 7, 8 and 9. Section 9.7 states what a Lie algebra with generators and relations is, and Section 10.6 builds the free Lie algebra behind it.
-- The path to G12 Lie Groups: the core, then Chapters 7, 8, 10, 11 and 12. Section 12.7 uses the five exceptional types and the numbering of their simple roots from Chapter 9. The first figure of Chapter 9 shows both.
+- The path to G12 Lie Groups: the core, then Chapters 7 to 12. G12 uses the list of all types in Chapter 9 to classify the compact groups.
 - The path to A20 Kac-Moody Algebras, F25 Tensor Categories, A28 Tensor Rank and C14 Quantum Mechanics: Chapters 1 to 12, in order.
 - The path for a reader who wants the theory of $\mathfrak{sl}_2$ first: Chapters 1 and 2, then Sections 10.1 to 10.5 on the universal enveloping algebra of $\mathfrak{sl}_2$.
 - A course of one semester: Chapters 1 to 7.
