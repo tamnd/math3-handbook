@@ -11,7 +11,11 @@ from s2money import money_row
 PURSES = (("(a)", (10, 10, 10, 5, 1), 36), ("(b)", (50, 20, 2, 2, 2), 76), ("(c)", (100, 50, 20, 10, 5, 5), 190))
 
 
-@figure("s2-money-practice", size=(FULL, 2.4))
+ALT = ("Three rows of money. (a) The coins 10, 10, 10, 5 and 1. (b) A 50 note, a 20 note and the coins 2, 2 and 2. "
+       "(c) The notes 100, 50 and 20 and the coins 10, 5 and 5.")
+
+
+@figure("s2-money-practice", size=(FULL, 2.4), alt=ALT)
 def practice(c):
     kid(c)
     for i, (name, row, total) in enumerate(PURSES):

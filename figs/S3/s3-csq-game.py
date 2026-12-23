@@ -13,7 +13,12 @@ TURNS = [(0, 0, 3, 4, "Lan"), (5, 0, 2, 5, "Lan"), (0, 9, 6, 1, "Ben"), (4, 5, 4
 FILLS = {"Lan": FILL, "Ben": LIGHT}
 
 
-@figure("s3-csq-game", size=(WIDE, 2.4))
+ALT = ("A 10 by 10 grid with four rectangles, each with its area on a white tag; a key at the right shows dark for "
+       "Lan and light for Ben. Dark: 3 rows of 4 at the top left, tag 12, and 2 rows of 5 lower on the left, tag "
+       "10. Light: a column of 6 at the right edge, tag 6, and a 4 by 4 square near the middle, tag 16.")
+
+
+@figure("s3-csq-game", size=(WIDE, 2.4), alt=ALT)
 def game(c):
     kid(c, "normalsize")
     squares(c, 10, 10, u=U, fill="white")

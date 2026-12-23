@@ -10,3 +10,5 @@
 '$3$ days': '$3$ ngày'
 'today': 'hôm nay'
 'birthday': 'sinh nhật'
+alt:
+  s2-time-week: Một dải 14 ô cho hai tuần, từ T2 đến CN hai lần. Ô T3 đầu tiên được tô màu và ghi hôm nay; một bước nhảy 7 ngày đi từ ô đó đến T3 tuần sau, rồi một bước nhảy 3 ngày đến T6, có ghi sinh nhật.

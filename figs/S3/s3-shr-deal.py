@@ -18,7 +18,11 @@ def scene(c, rounds):
     check(f"strawberries after {rounds} rounds", left + on_plates, 12)
 
 
-@figure("s3-shr-deal", size=(FULL, 1.2), panels=2)
+ALT = ("(a) after 2 rounds: a box with 6 strawberries in 2 rows of 3, and 3 plates with 2 strawberries each. (b) at "
+       "the end: the box is empty, and the 3 plates have 4 strawberries each.")
+
+
+@figure("s3-shr-deal", size=(FULL, 1.2), panels=2, alt=ALT)
 def deal(a, b):
     kid(a)
     kid(b)

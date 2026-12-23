@@ -1,7 +1,7 @@
 ---
 title: Mọi nghiệm
 source: content/T1-elementary-number-theory/08-pell/04-pell-all.md
-source_hash: "7d700734"
+source_hash: "bd43da7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Các nghiệm dương được sắp theo độ lớn, nên có một nghiệm n
 Theo @lem:pell-sizes, $\varepsilon$ là số nhỏ nhất lớn hơn 1 trong $\mathbb{Z}[\sqrt d]$ có chuẩn 1. Theo @thm:pell-from-cf, $(x_1, y_1) = (p_{k-1}, q_{k-1})$ nếu độ dài chu kỳ $k$ chẵn, và $(p_{2k-1}, q_{2k-1})$ nếu $k$ lẻ. Bảng liệt kê một vài nghiệm.
 
 | $d$ | $\sqrt d$ | $k$ | $(x_1, y_1)$ |
-| --- | --- | --- | --- |
+| --- | ------ | --- | ------ |
 | 2 | $[1; \overline{2}]$ | 1 | $(3, 2)$ |
 | 3 | $[1; \overline{1, 2}]$ | 2 | $(2, 1)$ |
 | 7 | $[2; \overline{1, 1, 1, 4}]$ | 4 | $(8, 3)$ |

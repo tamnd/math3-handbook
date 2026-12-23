@@ -1,0 +1,12 @@
+key: hazewinkel2009
+type: chapter
+authors: [Michiel Hazewinkel]
+title: "Witt vectors. Part 1"
+booktitle: "Handbook of Algebra, Volume 6"
+editors: [Michiel Hazewinkel]
+publisher: Elsevier
+year: 2009
+pages: 319-472
+doi: 10.1016/s1570-7954(08)00207-6
+open: false
+note: A long survey of the rings of Witt vectors and of their operations.

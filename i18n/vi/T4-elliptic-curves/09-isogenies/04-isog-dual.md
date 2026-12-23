@@ -86,11 +86,11 @@ Cho $E$ và $E'$ là các đường cong eliptic trên $K$. Với $\phi, \psi \i
 
 Chứng minh đi theo @lem:ecff-quadratic, với @thm:isog-dual thay cho các sự kiện được tạm thừa nhận; đó là @exr:isog-deg-quadratic.
 
-## Chặn Hasse với đối ngẫu của Frobenius
+## Cận Hasse với đối ngẫu của Frobenius
 
-Chương 6 đã chứng minh chặn Hasse (@thm:ecff-hasse) từ @prop:ecff-degree. Các phần của mệnh đề đó giờ đây được suy ra: (a) theo @lem:isog-field-degree và @prop:isog-deg-n, (b) theo @thm:isog-kernel-degree và @lem:isog-differential, (c) theo @thm:isog-dual, và (d) theo @prop:isog-deg-n. Vì $\varphi$ không tách được, đối ngẫu của nó tồn tại theo [@silverman2009, Theorem III.6.1] đã trích dẫn. Khi đó @lem:ecff-char-poly cho $\hat{\varphi} = a - \varphi$, trong đó $a$ là vết. Với $y^2 = x^3 + x + 1$ trên $\mathbb{F}_5$, với $a = -3$, điều này là $\hat{\varphi} = -3 - \varphi$. Thật vậy, $\varphi^2 + 3\varphi + 5 = 0$ cho $(-3 - \varphi)\varphi = 5$.
+Chương 6 đã chứng minh cận Hasse (@thm:ecff-hasse) từ @prop:ecff-degree. Các phần của mệnh đề đó giờ đây được suy ra: (a) theo @lem:isog-field-degree và @prop:isog-deg-n, (b) theo @thm:isog-kernel-degree và @lem:isog-differential, (c) theo @thm:isog-dual, và (d) theo @prop:isog-deg-n. Vì $\varphi$ không tách được, đối ngẫu của nó tồn tại theo [@silverman2009, Theorem III.6.1] đã trích dẫn. Khi đó @lem:ecff-char-poly cho $\hat{\varphi} = a - \varphi$, trong đó $a$ là vết. Với $y^2 = x^3 + x + 1$ trên $\mathbb{F}_5$, với $a = -3$, điều này là $\hat{\varphi} = -3 - \varphi$. Thật vậy, $\varphi^2 + 3\varphi + 5 = 0$ cho $(-3 - \varphi)\varphi = 5$.
 
-Các chứng minh này dựa trên ba sự kiện được trích dẫn. Đó là đối ngẫu của $\varphi$ không tách được, quy tắc tổng của các đối ngẫu, và tính hằng cùng quy tắc tổng của $c_\phi$. Quy tắc tổng của các đối ngẫu cho $\deg[n] = n^2$ và tính song tuyến tính của $B$. Các Mục 9.1 đến 9.3 cũng trích dẫn việc mở rộng các ánh xạ hữu tỉ, @thm:isog-homomorphism và công thức Vélu. Vậy chương này hoàn tất chặn Hasse $|a| \leq 2\sqrt{q}$ dựa trên các sự kiện được trích dẫn, chứ không phải từ các nguyên lý cơ bản.
+Các chứng minh này dựa trên ba sự kiện được trích dẫn. Đó là đối ngẫu của $\varphi$ không tách được, quy tắc tổng của các đối ngẫu, và tính hằng cùng quy tắc tổng của $c_\phi$. Quy tắc tổng của các đối ngẫu cho $\deg[n] = n^2$ và tính song tuyến tính của $B$. Các Mục 9.1 đến 9.3 cũng trích dẫn việc mở rộng các ánh xạ hữu tỉ, @thm:isog-homomorphism và công thức Vélu. Vậy chương này hoàn tất cận Hasse $|a| \leq 2\sqrt{q}$ dựa trên các sự kiện được trích dẫn, chứ không phải từ các nguyên lý cơ bản.
 
 ::: check chk:isog-dual
 1. Đối ngẫu của $[i]$ trên $y^2 = x^3 - x$ là gì?

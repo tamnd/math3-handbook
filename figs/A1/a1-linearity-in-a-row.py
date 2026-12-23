@@ -19,7 +19,12 @@ def add(p, q):
     return (p[0] + q[0], p[1] + q[1])
 
 
-@figure("a1-linearity-in-a-row", size=(FULL, 1.9), panels=2)
+ALT = ("(a) Arrow u on a base line, v from its start, w from the tip of v. A grey parallelogram on u, v is marked "
+       "3; a tinted one on u, w above it, 4.5. A side scale shows heights 1 and 1.5. (b) One parallelogram on u and "
+       "v + w, marked 7.5, same scale.")
+
+
+@figure("a1-linearity-in-a-row", size=(FULL, 1.9), panels=2, alt=ALT)
 def linearity(a, b):
     for c in (a, b):
         c.view(-0.4, 5.2, -0.4, 2.9)

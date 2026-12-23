@@ -55,7 +55,7 @@ với $D_i = \operatorname{End}_R(S_i)$. Chương 11 biến điều này thành 
 2. Cho $R = R_1 \times \dots \times R_r$, và cho $e_i$ là phần tử có $1$ ở vị trí $i$ và $0$ ở các vị trí khác. Khi đó $R = Re_1 \oplus \dots \oplus Re_r$ như một môđun trái, và $Re_i = 0 \times \dots \times R_i \times \dots \times 0$. Vành $R$ tác động lên $Re_i$ qua nhân tử $R_i$ của nó, nên các $R$-môđun con của $Re_i$ là các iđêan trái của $R_i$. Vậy $Re_i$ là một tổng các $R$-môđun đơn, vì $R_i$ nửa đơn, và $R$ cũng vậy.
 :::
 
-Vậy mỗi tích hữu hạn $\prod M_{n_i}(D_i)$ đều nửa đơn. Các trường là nửa đơn, và $\mathbb{Q}[C_n]$ với mọi $n$, cùng với $\mathbb{Z}/n$ khi $n$ không có nhân tử bình phương, cũng vậy, vì chúng là tích của các trường. Theo @thm:ssm-ring-modules, mọi môđun trên các vành này đều nửa đơn. Vành $\mathbb{Z}/4$ không nửa đơn (@fig:ssm-simple), và $\mathbb{F}_2[C_2]$ cũng không (@prop:ssm-f2-c2).
+Vậy mỗi tích hữu hạn $\prod M_{n_i}(D_i)$ đều nửa đơn. Các trường là nửa đơn, và $\mathbb{Q}[C_n]$ với mọi $n$, cùng với $\mathbb{Z}/n$ khi $n$ không có ước chính phương, cũng vậy, vì chúng là tích của các trường. Theo @thm:ssm-ring-modules, mọi môđun trên các vành này đều nửa đơn. Vành $\mathbb{Z}/4$ không nửa đơn (@fig:ssm-simple), và $\mathbb{F}_2[C_2]$ cũng không (@prop:ssm-f2-c2).
 
 Vành $\mathbb{Z}$ không nửa đơn: các iđêan khác không $n\mathbb{Z}$ của nó đều đẳng cấu với $\mathbb{Z}$, nên nó không có môđun con đơn nào. Theo dạng thứ ba của định lý, môđun $\mathbb{Z}/2$ không xạ ảnh trên $\mathbb{Z}$, vì nó không tự do (@thm:proj-pid-free). Vì cùng các lý do đó, $k[x]$ không nửa đơn. Một vành nửa đơn có độ dài hữu hạn (@cor:ssm-ring-finite), còn các vành này có những dây chuyền iđêan vô hạn.
 

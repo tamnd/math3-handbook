@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.73pt" height="96.94pt" viewBox="0 0 182.73 96.94">
 <!-- figure s3-csq-rows from figs/S3/s3-csq-rows.py, function rows; fig:csq-rows -->
-<metadata id="m3-figure">{"name": "s3-csq-rows", "source": "figs/S3/s3-csq-rows.py", "function": "rows", "labels": ["fig:csq-rows"], "sha256": "5e1539b721c8997c6800416fdd5b858a0bb004163fcd699d48de728476b0423c"}</metadata>
+<metadata id="m3-figure">{"name": "s3-csq-rows", "source": "figs/S3/s3-csq-rows.py", "function": "rows", "labels": ["fig:csq-rows"], "sha256": "36c0a5d304774f6b752c0f8e349bb184220ab0362d2d4ddf23841d92f8e376a0", "alt": "A rectangle of 3 rows of 5 equal squares, with the number 5 at the right end of each row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

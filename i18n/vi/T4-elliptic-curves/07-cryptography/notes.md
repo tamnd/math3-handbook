@@ -16,11 +16,11 @@ Goldwasser và Kilian công bố các chứng minh tính nguyên tố của họ
 
 ## Đi tiếp từ đây
 
-Chương 10 xây dựng các đường cong có phép nhân phức mà Atkin và Morain dùng, từ các đa thức lớp. Chương 12 quay lại các hàm $L$, vốn không liên quan gì tới $L_x[\alpha, c]$ của chương này. C9 phát triển mật mã học một cách đầy đủ: các chứng minh an toàn, các cặp ghép, và các tấn công bằng máy tính lượng tử. Thuật toán Shor giải bài toán logarit rời rạc trên một đường cong trong thời gian đa thức trên máy tính lượng tử, nên các đường cong, cũng như RSA, đang được thay bằng các lược đồ dựa trên lưới.
+Chương 10 xây dựng các đường cong có phép nhân phức mà Atkin và Morain dùng, từ các đa thức lớp. Chương 12 quay lại các hàm $L$, vốn không liên quan gì tới $L_x[\alpha, c]$ của chương này. C9 phát triển mật mã học một cách đầy đủ: các chứng minh an toàn, các cặp ghép, và các tấn công bằng máy tính lượng tử. Thuật toán Shor giải bài toán lôgarit rời rạc trên một đường cong trong thời gian đa thức trên máy tính lượng tử, nên các đường cong, cũng như RSA, đang được thay bằng các lược đồ dựa trên dàn.
 
 ## Sách khác
 
-[@washington2008, Chapters 5 to 7] trình bày logarit rời rạc trên đường cong, các tấn công vào nó bằng cặp ghép Weil, ECM và ECPP, ở mức độ của chương này. [@crandall2005, Chapter 7] trình bày ECM, ECPP và số học nhanh từ phía tính toán, với nhiều chi tiết cài đặt. [@knuth1997, Section 3.1] phân tích các ánh xạ ngẫu nhiên, và do đó phương pháp rho.
+[@washington2008, Chapters 5 to 7] trình bày lôgarit rời rạc trên đường cong, các tấn công vào nó bằng cặp ghép Weil, ECM và ECPP, ở mức độ của chương này. [@crandall2005, Chapter 7] trình bày ECM, ECPP và số học nhanh từ phía tính toán, với nhiều chi tiết cài đặt. [@knuth1997, Section 3.1] phân tích các ánh xạ ngẫu nhiên, và do đó phương pháp rho.
 
 Trong Mathlib [@mathlib2026], các điểm của một đường cong tạo thành `WeierstrassCurve.Affine.Point`, một `AddCommGroup`, nên $nP$ là `n • P` với `nsmul`. Tọa độ Jacobi là `WeierstrassCurve.Jacobian.Point`. Các định lý về ECM và ECPP của chương này chưa có trong Mathlib.
 

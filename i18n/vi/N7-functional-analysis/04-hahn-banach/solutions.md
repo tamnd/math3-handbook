@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:hahn-analytic
 1. $|x| + 2|y|$ là một chuẩn, nên nó dưới tuyến tính. $\max(x, 0)$ dưới tuyến tính, vì là cực đại của hai ánh xạ tuyến tính. $x^2 + y^2$ thì không, vì nhân đôi $(x, y)$ làm nó nhân lên $4$ lần. $|x - y| - x$ dưới tuyến tính, vì là tổng của một nửa chuẩn và một ánh xạ tuyến tính.
-2. $p(t, 0) = \max(t, 0)$. Chặn $\varphi t \le \max(t, 0)$ với $t > 0$ cho $\varphi \le 1$, và với $t < 0$ cho $\varphi \ge 0$. Vậy $0 \le \varphi \le 1$. Với $\varphi = \frac12$, $b = \inf_t (\max(t, 1) - \frac{t}{2}) = \frac12$, đạt tại $t = 1$, và $a = \sup_t (\frac{t}{2} - \max(t, -1)) = \frac12$, đạt tại $t = -1$. Vậy $c = \frac12$ là giá trị duy nhất, và $F(x, y) = \frac12 (x + y)$.
+2. $p(t, 0) = \max(t, 0)$. Cận $\varphi t \le \max(t, 0)$ với $t > 0$ cho $\varphi \le 1$, và với $t < 0$ cho $\varphi \ge 0$. Vậy $0 \le \varphi \le 1$. Với $\varphi = \frac12$, $b = \inf_t (\max(t, 1) - \frac{t}{2}) = \frac12$, đạt tại $t = 1$, và $a = \sup_t (\frac{t}{2} - \max(t, -1)) = \frac12$, đạt tại $t = -1$. Vậy $c = \frac12$ là giá trị duy nhất, và $F(x, y) = \frac12 (x + y)$.
 3. Để chứng tỏ hợp $N_1$ là một không gian con và $g_1$ xác định tốt. Hai cặp của một xích so sánh được với nhau, nên hai vectơ của $N_1$ nằm trong cùng một không gian con của xích, và hai cặp cho cùng một giá trị tại một điểm chung.
 :::
 
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:hahn-separation
 1. Trên đĩa đơn vị mở, $2 x + y < \sqrt5$, và $\sqrt5$ là cận trên đúng. Tại $(2, 1)$ giá trị là $5$. Vậy đường thẳng tách khi $\sqrt5 \le c \le 5$.
-2. Các tập con lồi đóng khác rỗng của $\mathbb{R}$ là các khoảng đóng. Nếu $A$ và $B$ rời nhau thì một tập nằm bên trái tập kia, chẳng hạn $A \subseteq (-\infty, \alpha]$ và $B \subseteq [\beta, \infty)$ với $\alpha = \sup A$ và $\beta = \inf B$. Khi đó $\alpha \in A$ và $\beta \in B$, nên $\alpha < \beta$, và $c = \frac12 (\alpha + \beta)$ tách chặt. Trong $\mathbb{R}^2$, hai tập ở hình bên phải của @fig:hahn-strict không tách chặt được: tập các điểm có $x y \ge 1$ và $x > 0$, và nửa mặt phẳng $y \le 0$.
+2. Các tập con lồi đóng khác rỗng của $\mathbb{R}$ là các khoảng đóng. Nếu $A$ và $B$ rời nhau thì một tập nằm bên trái tập kia, chẳng hạn $A \subseteq (-\infty, \alpha]$ và $B \subseteq [\beta, \infty)$ với $\alpha = \sup A$ và $\beta = \inf B$. Khi đó $\alpha \in A$ và $\beta \in B$, nên $\alpha < \beta$, và $c = \frac12 (\alpha + \beta)$ tách ngặt. Trong $\mathbb{R}^2$, hai tập ở hình bên phải của @fig:hahn-strict không tách ngặt được: tập các điểm có $x y \ge 1$ và $x > 0$, và nửa mặt phẳng $y \le 0$.
 3. Để tìm một giá trị nhỏ nhất $2 \delta > 0$ của khoảng cách tới $A$ trên $B$. Không có tính compact thì cận dưới đúng có thể bằng $0$, như ở hình bên phải của @fig:hahn-strict.
 :::
 
@@ -105,8 +105,8 @@ $x + S^* x = \mathbf{1}$, nên $L(x) + L(S^* x) = 1$, và $L(S^* x) = L(x)$ cho 
 :::
 
 ::: solution exr:hahn-unique-strictly-convex
-1. Cho $f$ là một phiếm hàm bị chặn trên một không gian con $M$. Nếu $f = 0$, mở rộng duy nhất có chuẩn $0$ là $0$. Ngược lại, ta có thể giả sử $\lVert f \rVert = 1$. Cho $F_1 \ne F_2$ là các mở rộng có chuẩn $1$. Khi đó $G = \frac12 (F_1 + F_2)$ mở rộng $f$, nên $\lVert G \rVert \ge 1$. Nhưng $X^*$ lồi chặt, nên $\lVert G \rVert < 1$. Đây là một mâu thuẫn.
-2. $(\ell^p)^*$ đẳng cự với $\ell^q$ với $1 < q < \infty$ (@thm:bop-dual-ellp). Theo @prop:bsp-clarkson, $\ell^q$ lồi đều, nên nó lồi chặt. Phần 1 áp dụng được.
+1. Cho $f$ là một phiếm hàm bị chặn trên một không gian con $M$. Nếu $f = 0$, mở rộng duy nhất có chuẩn $0$ là $0$. Ngược lại, ta có thể giả sử $\lVert f \rVert = 1$. Cho $F_1 \ne F_2$ là các mở rộng có chuẩn $1$. Khi đó $G = \frac12 (F_1 + F_2)$ mở rộng $f$, nên $\lVert G \rVert \ge 1$. Nhưng $X^*$ lồi ngặt, nên $\lVert G \rVert < 1$. Đây là một mâu thuẫn.
+2. $(\ell^p)^*$ đẳng cự với $\ell^q$ với $1 < q < \infty$ (@thm:bop-dual-ellp). Theo @prop:bsp-clarkson, $\ell^q$ lồi đều, nên nó lồi ngặt. Phần 1 áp dụng được.
 3. Các mở rộng là $\varphi_b$ với $b \in \ell^\infty$, $b_1 = 1$ và $|b_k| \le 1$ với $k \ge 2$, vì $\lVert \varphi_b \rVert = \lVert b \rVert_\infty$ (@thm:bop-dual-ell1). Có vô hạn mở rộng như vậy.
 :::
 

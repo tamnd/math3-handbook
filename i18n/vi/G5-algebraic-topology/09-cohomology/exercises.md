@@ -77,7 +77,7 @@ Hãy chứng minh @prop:coh-h1-hom với $G = \mathbb{Z}$ mà không dùng đị
 :::
 
 ::: exercise exr:coh-circle-graphs {level=3}
-Cho $X$ là một đồ thị hữu hạn liên thông với $V$ đỉnh và $E$ cạnh. Hãy chọn một cây cực đại $T$ và các vòng $\gamma_e$ của @thm:svk-graph-free, mỗi vòng cho một trong $E - V + 1$ cạnh $e$ nằm ngoài $T$. Hãy chứng minh trực tiếp rằng $f \mapsto (\deg (f \circ \gamma_e))_e$ là một đẳng cấu $[X, S^1] \to \mathbb{Z}^{E - V + 1}$. Hãy so sánh với @thm:coh-circle-maps và với $H^1(X)$ tính từ các đối xích của đồ thị.
+Cho $X$ là một đồ thị hữu hạn liên thông với $V$ đỉnh và $E$ cạnh. Hãy chọn một cây tối đại $T$ và các vòng $\gamma_e$ của @thm:svk-graph-free, mỗi vòng cho một trong $E - V + 1$ cạnh $e$ nằm ngoài $T$. Hãy chứng minh trực tiếp rằng $f \mapsto (\deg (f \circ \gamma_e))_e$ là một đẳng cấu $[X, S^1] \to \mathbb{Z}^{E - V + 1}$. Hãy so sánh với @thm:coh-circle-maps và với $H^1(X)$ tính từ các đối xích của đồ thị.
 :::
 
 ::: exercise exr:coh-alexander {level=4 source=alexander1936}

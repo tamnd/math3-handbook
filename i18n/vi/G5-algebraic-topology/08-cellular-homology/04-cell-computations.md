@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Công thức biên biến mỗi phép tính thành một phép đếm các tạo ảnh có dấu. Một công cụ làm phần lớn công việc. Cho $f \colon S^n \to S^n$, và cho $g$ là một phép đồng phôi của $S^n$ với $f \circ g = f$. Nếu $x$ là một tạo ảnh cô lập của một điểm thì $g(x)$ cũng vậy. Gần $g(x)$, ánh xạ $f$ bằng $f \circ g^{-1}$, và $g^{-1}$ biến nhóm địa phương tại $g(x)$ thành nhóm địa phương tại $x$ theo bậc địa phương của nó. Bậc địa phương này là $\deg g^{-1} = \deg g$, theo @lem:cell-local-sum, vì một phép đồng phôi phủ mỗi điểm đúng một lần. Vậy
+Công thức biên biến mỗi phép tính thành một phép đếm các nghịch ảnh có dấu. Một công cụ làm phần lớn công việc. Cho $f \colon S^n \to S^n$, và cho $g$ là một phép đồng phôi của $S^n$ với $f \circ g = f$. Nếu $x$ là một nghịch ảnh cô lập của một điểm thì $g(x)$ cũng vậy. Gần $g(x)$, ánh xạ $f$ bằng $f \circ g^{-1}$, và $g^{-1}$ biến nhóm địa phương tại $g(x)$ thành nhóm địa phương tại $x$ theo bậc địa phương của nó. Bậc địa phương này là $\deg g^{-1} = \deg g$, theo @lem:cell-local-sum, vì một phép đồng phôi phủ mỗi điểm đúng một lần. Vậy
 $$ \deg f |_{g(x)} = \deg g \cdot \deg f |_{x} . $$ {#eq:cell-symmetric}
 Nói bằng lời, một phép đối xứng bậc $1$ sao chép bậc địa phương, còn một phép đối xứng bậc $-1$ đổi dấu nó.
 
@@ -20,7 +20,7 @@ $$ H_k(\mathbb{R}P^n) \cong \begin{cases} \mathbb{Z} & k = 0, \text{ or } k = n 
 :::
 
 ::: proof
-Với $k = 1$, ô $1$ chiều là một vòng tại đỉnh duy nhất, nên $d_1 = 0$ theo phần 2 của @thm:cell-boundary-formula. Cho $k \ge 2$, và đặt $f = q \circ \varphi \colon S^{k-1} \to \mathbb{R}P^{k-1} / \mathbb{R}P^{k-2} \cong S^{k-1}$. Ánh xạ $\varphi$ gửi $x$ và $-x$ tới cùng một đường thẳng, nên $f \circ a = f$ với ánh xạ xuyên tâm đối $a$ của $S^{k-1}$. Một điểm $y$ của ô mở $e_{k-1}$ có hai tạo ảnh $x$ và $-x$, mỗi cái nằm trong một bán cầu mở $x_{k-1} > 0$ và $x_{k-1} < 0$.
+Với $k = 1$, ô $1$ chiều là một vòng tại đỉnh duy nhất, nên $d_1 = 0$ theo phần 2 của @thm:cell-boundary-formula. Cho $k \ge 2$, và đặt $f = q \circ \varphi \colon S^{k-1} \to \mathbb{R}P^{k-1} / \mathbb{R}P^{k-2} \cong S^{k-1}$. Ánh xạ $\varphi$ gửi $x$ và $-x$ tới cùng một đường thẳng, nên $f \circ a = f$ với ánh xạ xuyên tâm đối $a$ của $S^{k-1}$. Một điểm $y$ của ô mở $e_{k-1}$ có hai nghịch ảnh $x$ và $-x$, mỗi cái nằm trong một bán cầu mở $x_{k-1} > 0$ và $x_{k-1} < 0$.
 
 Trên bán cầu trên mở, $\varphi$ là một phép đồng phôi lên ô mở $e_{k-1}$, theo chứng minh của @prop:cw-projective. Và $q$ biến ô mở một cách đồng phôi lên mặt cầu bỏ đi điểm bị co lại. Vậy $f$ biến một lân cận của $x$ một cách đồng phôi lên một lân cận của $y$, và $\deg f |_x = \varepsilon = \pm 1$. Theo @eq:cell-symmetric và phần 1 của @prop:cell-antipodal, $\deg f |_{-x} = \deg a \cdot \varepsilon = (-1)^k \varepsilon$. Vậy $d_k = \deg f = \varepsilon (1 + (-1)^k)$ theo @lem:cell-local-sum và @thm:cell-boundary-formula. Với $k \ge 3$ lẻ có một cách ngắn hơn: $d_{k-1} d_k = 0$ và $d_{k-1} = \pm 2$ là đơn ánh, nên $d_k = 0$.
 
@@ -29,7 +29,7 @@ $$ 0 \to \mathbb{Z} \xrightarrow{d_n} \cdots \xrightarrow{0} \mathbb{Z} \xrighta
 với $d_k = 0$ khi $k$ lẻ. Với $0 < k < n$ lẻ, $\ker d_k = \mathbb{Z}$ và $\operatorname{im} d_{k+1} = 2 \mathbb{Z}$, điều này cho $\mathbb{Z}/2$. Với $0 < k \le n$ chẵn, $\ker d_k = 0$. Với $k = n$ lẻ, $\ker d_n = \mathbb{Z}$ và không có gì đến từ bậc trên. Và $H_0 = \mathbb{Z}$, vì $d_1 = 0$. @thm:cell-cellular-singular cho các nhóm kỳ dị.
 :::
 
-@fig:cell-rpn-boundary cho thấy hai tạo ảnh khi $k = 2$ và $k = 3$. Khi $k = 3$, ánh xạ xuyên tâm đối của $S^2$ có bậc $-1$, nên hai bán cầu phủ ô $e_2$ với dấu ngược nhau và triệt tiêu nhau. Khi $k = 2$, ánh xạ xuyên tâm đối của $S^1$ là một phép quay, và đường tròn biên của đĩa chạy hai lần quanh $\mathbb{R}P^1$ theo cùng một chiều. Đây là từ $a a$ của @fig:cw-rp2.
+@fig:cell-rpn-boundary cho thấy hai nghịch ảnh khi $k = 2$ và $k = 3$. Khi $k = 3$, ánh xạ xuyên tâm đối của $S^2$ có bậc $-1$, nên hai bán cầu phủ ô $e_2$ với dấu ngược nhau và triệt tiêu nhau. Khi $k = 2$, ánh xạ xuyên tâm đối của $S^1$ là một phép quay, và đường tròn biên của đĩa chạy hai lần quanh $\mathbb{R}P^1$ theo cùng một chiều. Đây là từ $a a$ của @fig:cw-rp2.
 
 ::: figure fig:cell-rpn-boundary {fig=g5-cell-rpn-boundary width=0.9}
 Ánh xạ dán của ô $k$ chiều của $\mathbb{R}P^n$ nhìn qua hai bán cầu. (a) Khi $k = 2$, cả hai nửa của đường tròn $S^1$ đi một lần quanh $\mathbb{R}P^1$ theo cùng một chiều, và $d_2 = 2$. (b) Khi $k = 3$, hai bán cầu của $S^2$ ánh xạ lên ô $2$ chiều, và ánh xạ xuyên tâm đối, có bậc $-1$, ghép chúng với nhau theo các hướng ngược nhau, nên $d_3 = 1 - 1 = 0$.
@@ -62,7 +62,7 @@ Cho $L$ là không gian thấu kính của @prop:cw-lens, không gian quỹ đ�
 
 Vậy ô mở $(2k - 1)$ chiều là $\pi(W)$, trong đó $W$ là tập các điểm của $S^{2k-1}$ với $0 < \arg z_k < 2 \pi / m$. Hai điểm của $W$ cùng nằm trong một quỹ đạo thì sai khác nhau một $g^j$ với $j r_k \equiv 0 \pmod m$, nên $g^j$ là ánh xạ đồng nhất. Do đó $\pi$ biến $W$ một cách đồng phôi lên ô mở, và $g^0 W, \ldots, g^{m-1} W$ rời nhau.
 
-Ô $2k$ chiều được dán bởi ánh xạ quỹ đạo $\pi \colon S^{2k-1} \to \pi(S^{2k-1})$ (@prop:cw-lens). Co phần bù của ô mở $(2k - 1)$ chiều lại, và gọi ánh xạ hợp là $f$. Một điểm $y$ của ô mở có $m$ tạo ảnh, mỗi cái trong một tập $g^j W$. Mỗi ánh xạ $g^j$ đồng luân với ánh xạ đồng nhất, bởi $t \mapsto (e^{2 \pi i t j r_1 / m} z_1, \ldots, e^{2 \pi i t j r_k / m} z_k)$, nên $\deg g^j = 1$. Ánh xạ $f$ biến $W$ một cách đồng phôi lên mặt cầu bỏ đi điểm bị co lại, nên bậc địa phương của nó tại tạo ảnh trong $W$ là một $\varepsilon = \pm 1$ nào đó. Vì $f \circ g = f$, @eq:cell-symmetric cho thấy cả $m$ bậc địa phương đều bằng $\varepsilon$. Vậy $d_{2k} = \pm m$ với $1 \le k \le n - 1$.
+Ô $2k$ chiều được dán bởi ánh xạ quỹ đạo $\pi \colon S^{2k-1} \to \pi(S^{2k-1})$ (@prop:cw-lens). Co phần bù của ô mở $(2k - 1)$ chiều lại, và gọi ánh xạ hợp là $f$. Một điểm $y$ của ô mở có $m$ nghịch ảnh, mỗi cái trong một tập $g^j W$. Mỗi ánh xạ $g^j$ đồng luân với ánh xạ đồng nhất, bởi $t \mapsto (e^{2 \pi i t j r_1 / m} z_1, \ldots, e^{2 \pi i t j r_k / m} z_k)$, nên $\deg g^j = 1$. Ánh xạ $f$ biến $W$ một cách đồng phôi lên mặt cầu bỏ đi điểm bị co lại, nên bậc địa phương của nó tại nghịch ảnh trong $W$ là một $\varepsilon = \pm 1$ nào đó. Vì $f \circ g = f$, @eq:cell-symmetric cho thấy cả $m$ bậc địa phương đều bằng $\varepsilon$. Vậy $d_{2k} = \pm m$ với $1 \le k \le n - 1$.
 
 Các biên lẻ $d_{2k-1}$ bằng $0$. Với $k = 1$ đây là phần 2 của @thm:cell-boundary-formula, vì $L$ có một đỉnh. Với $k \ge 2$, $d_{2k-2} d_{2k-1} = 0$ và $d_{2k-2} = \pm m$ là đơn ánh, nên $d_{2k-1} = 0$. @exr:cell-lens tìm ra cùng kết quả từ hai bán cầu của phần 3 của @prop:cw-lens. Vậy phức tế bào của $L$ là
 $$ 0 \to \mathbb{Z} \xrightarrow{0} \mathbb{Z} \xrightarrow{\pm m} \mathbb{Z} \xrightarrow{0} \cdots \xrightarrow{\pm m} \mathbb{Z} \xrightarrow{0} \mathbb{Z} \to 0 , $$
@@ -83,7 +83,7 @@ Nói riêng, $H_*(S^2) = (\mathbb{Z}, 0, \mathbb{Z})$, $H_*(M_g) = (\mathbb{Z}, 
 :::
 
 ::: proof
-Với phần 1, áp dụng @thm:cell-boundary-formula với các bậc địa phương của @sec:cell-cellular. Một điểm bên trong cạnh $x$ có một tạo ảnh trên mỗi cạnh trong hai cạnh của đa giác được gán nhãn $x$. Gần mỗi tạo ảnh, ánh xạ dán chạy dọc theo cạnh, xuôi chiều với chữ cái $x$ và ngược chiều với $x^{-1}$. Điều này cho các bậc địa phương $+1$ và $-1$, nên hệ số của $x$ là tổng của hai số mũ. Hệ số đó là $2$ với một chữ cái xuất hiện dưới dạng $x \ldots x$, là $-2$ với một chữ cái xuất hiện dưới dạng $x^{-1} \ldots x^{-1}$, và là $0$ với một chữ cái không xoắn.
+Với phần 1, áp dụng @thm:cell-boundary-formula với các bậc địa phương của @sec:cell-cellular. Một điểm bên trong cạnh $x$ có một nghịch ảnh trên mỗi cạnh trong hai cạnh của đa giác được gán nhãn $x$. Gần mỗi nghịch ảnh, ánh xạ dán chạy dọc theo cạnh, xuôi chiều với chữ cái $x$ và ngược chiều với $x^{-1}$. Điều này cho các bậc địa phương $+1$ và $-1$, nên hệ số của $x$ là tổng của hai số mũ. Hệ số đó là $2$ với một chữ cái xuất hiện dưới dạng $x \ldots x$, là $-2$ với một chữ cái xuất hiện dưới dạng $x^{-1} \ldots x^{-1}$, và là $0$ với một chữ cái không xoắn.
 
 Khung $1$ chiều là một đồ thị liên thông, vì biên của đa giác là một đường đi khép kín qua mọi đỉnh và mọi cạnh. Vậy $H_0 \cong \mathbb{Z}$, và $d_1$ có hạng $V - 1$. Hạt nhân $K$ của nó có hạng $E - V + 1$. Nó là một hạng tử trực tiếp của $\mathbb{Z}^E$, vì $\mathbb{Z}^E / K$ nhúng vào nhóm abel tự do $\mathbb{Z}^V$.
 
@@ -108,7 +108,7 @@ gửi $[X]$ tới $e$ rồi tới phần tử sinh. Vậy $c$ có bậc $1$. Cũ
 
 Với các phức CW hữu hạn $X$ và $Y$, các tích ô $e_\alpha \times e_\beta$ là các ô của một cấu trúc CW trên $X \times Y$ [@hatcher2002, Theorem A.6]. Các ánh xạ đặc trưng của nó là $\Phi_\alpha \times \Phi_\beta$ trên $D^p \times D^q \cong D^{p+q}$. Mặt cầu $S^n$ có các ô $e^0$ và $e^n$, nên $S^n \times S^m$ có bốn ô $e^0$, $e^n \times e^0$, $e^0 \times e^m$ và $e^n \times e^m$.
 
-Với $n, m \ge 1$, mọi biên tế bào của $S^n \times S^m$ đều bằng $0$. Ô $e^n \times e^0$ được dán bởi một ánh xạ hằng vào đỉnh, điều này cho bậc $0$, hoặc $d_1 = 0$ khi $n = 1$. Điều tương tự đúng với $e^0 \times e^m$. Ô trên cùng chỉ có thể gặp một ô có số chiều thấp hơn một khi $m = 1$ hoặc $n = 1$. Cho $m = 1$, và cho $f$ là ánh xạ dán của nó trên $\partial (D^n \times D^1)$, theo sau bởi phép co lên mặt cầu $e^n \times e^0$. Một điểm của ô mở này có hai tạo ảnh $(x, -1)$ và $(x, 1)$. Phép đối xứng $r(x, t) = (x, -t)$ của mặt cầu biên hoán đổi chúng, có bậc $-1$ và thỏa mãn $f \circ r = f$. Vậy hai bậc địa phương triệt tiêu nhau theo @eq:cell-symmetric. Do đó
+Với $n, m \ge 1$, mọi biên tế bào của $S^n \times S^m$ đều bằng $0$. Ô $e^n \times e^0$ được dán bởi một ánh xạ hằng vào đỉnh, điều này cho bậc $0$, hoặc $d_1 = 0$ khi $n = 1$. Điều tương tự đúng với $e^0 \times e^m$. Ô trên cùng chỉ có thể gặp một ô có số chiều thấp hơn một khi $m = 1$ hoặc $n = 1$. Cho $m = 1$, và cho $f$ là ánh xạ dán của nó trên $\partial (D^n \times D^1)$, theo sau bởi phép co lên mặt cầu $e^n \times e^0$. Một điểm của ô mở này có hai nghịch ảnh $(x, -1)$ và $(x, 1)$. Phép đối xứng $r(x, t) = (x, -t)$ của mặt cầu biên hoán đổi chúng, có bậc $-1$ và thỏa mãn $f \circ r = f$. Vậy hai bậc địa phương triệt tiêu nhau theo @eq:cell-symmetric. Do đó
 $$ H_k(S^n \times S^m) \cong \mathbb{Z}^{\#\{ i : k_i = k \}}, \qquad (k_1, k_2, k_3, k_4) = (0, n, m, n + m) , $$ {#eq:cell-sphere-product}
 nhóm tự do trên các ô có số chiều $k$. Chẳng hạn $S^2 \times S^2$ có $\mathbb{Z}$, $0$, $\mathbb{Z}^2$, $0$, $\mathbb{Z}$, còn $S^2 \times S^1$ là @exr:cell-s2-s1.
 

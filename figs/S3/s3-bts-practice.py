@@ -41,7 +41,12 @@ def grid(c, side, tens, ones):
     return side * (tens + ones)
 
 
-@figure("s3-bts-practice", size=(FULL, 2.6), panels=4, cols=2)
+ALT = ("Four panels in two rows. (a) 2 frames, each with 3 rods and 4 small cubes. (b) 3 frames, each with 2 rods "
+       "and 1 small cube. (c) A rectangle with 5 at its left side, split into a wide part with 10 over it and a "
+       "narrow part with 4 over it; both parts are empty. (d) 4 frames, each with 3 rods.")
+
+
+@figure("s3-bts-practice", size=(FULL, 2.6), panels=4, cols=2, alt=ALT)
 def practice(a, b, c, d):
     for p in (a, b, c, d):
         kid(p)

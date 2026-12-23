@@ -32,7 +32,7 @@ $$ H(y) = \sup \{ H(a) : a \in A, \ a \le y \} . $$
 Khi đó $H$ không giảm, và $H(y + 1) = H(y) + 1$, vì $A + 1 = A$. Giả sử $H$ có bước nhảy tại một điểm $y$, với $H(y^-) < H(y^+)$. Khoảng mở giữa hai giá trị này chứa vô hạn điểm của $B$, và do đó chứa một điểm $b = H(a) \ne H(y)$. Nếu $a < y$ thì $b \le H(y^-)$, và nếu $a > y$ thì $b \ge H(y^+)$; cả hai đều sai. Vậy $H$ liên tục. Vì $F(A) = A$ và $H(F(a)) = H(a) + \rho$ với $a \in A$,
 $$ H(F(y)) = \sup \{ H(F(a)) : a \in A, \ F(a) \le F(y) \} = \sup \{ H(a) : a \le y \} + \rho = H(y) + \rho . $$
 Vậy $H \circ F = H + \rho$, và $H$ là phép nâng của một ánh xạ $h$ với $h \circ f = R_\rho \circ h$, theo lập luận của @lem:rotn-lift.
-2. Nếu quỹ đạo của $\pi(x)$ trù mật, thì $A$ trù mật trong $\mathbb{R}$. Với $y < y'$ có $a < a'$ trong $A$ nằm giữa chúng, và $H(y) \le H(a) < H(a') \le H(y')$. Vậy $H$ tăng chặt, và $h$ là một phép đồng phôi. Nếu một quỹ đạo khác, của $\pi(x')$, trù mật, thì cùng chứng minh đó áp dụng được với $x'$ thay cho $x$.
+2. Nếu quỹ đạo của $\pi(x)$ trù mật, thì $A$ trù mật trong $\mathbb{R}$. Với $y < y'$ có $a < a'$ trong $A$ nằm giữa chúng, và $H(y) \le H(a) < H(a') \le H(y')$. Vậy $H$ tăng ngặt, và $h$ là một phép đồng phôi. Nếu một quỹ đạo khác, của $\pi(x')$, trù mật, thì cùng chứng minh đó áp dụng được với $x'$ thay cho $x$.
 3. Chứng minh được phác thảo trong @exr:rotn-poincare-limit, cùng với khái niệm khoảng lang thang ở dưới.
 :::
 
@@ -57,7 +57,7 @@ Với mọi số vô tỉ $\alpha$ có một đồng phôi đường tròn $f$ v
 ::: proof
 Với $\theta \in [0, 1)$ đặt
 $$ g(\theta) = (1 - L) \theta + \sum \{ \ell_n : 0 \le \{ n\alpha \} < \theta \} , $$
-trong đó $\{ \cdot \}$ là phần lẻ. Hàm $g$ tăng chặt, và nó nhảy một đoạn $\ell_n$ tại $\theta = \{ n\alpha \}$, từ $g(\theta^-)$ tới giá trị $g(\theta^-) + \ell_n$ đạt được từ bên phải. Gọi $I_n$ là khoảng mở giữa hai giá trị này. Các cung $I_n$ rời nhau, và tổng độ dài của chúng là $L$. Định nghĩa $f$ trên bao đóng $C$ của ảnh của $g$ bởi $f(g(\theta)) = g(\theta + \alpha)$, với các đối số lấy theo modulo $1$, và trên mỗi $I_n$ là ánh xạ afin tăng lên $I_{n+1}$. Ánh xạ $f$ tăng và là toàn ánh, nên nó là một đồng phôi đường tròn. Mỗi $I_n$ là một khoảng lang thang, vì $f^k(I_n) = I_{n+k}$.
+trong đó $\{ \cdot \}$ là phần lẻ. Hàm $g$ tăng ngặt, và nó nhảy một đoạn $\ell_n$ tại $\theta = \{ n\alpha \}$, từ $g(\theta^-)$ tới giá trị $g(\theta^-) + \ell_n$ đạt được từ bên phải. Gọi $I_n$ là khoảng mở giữa hai giá trị này. Các cung $I_n$ rời nhau, và tổng độ dài của chúng là $L$. Định nghĩa $f$ trên bao đóng $C$ của ảnh của $g$ bởi $f(g(\theta)) = g(\theta + \alpha)$, với các đối số lấy theo modulo $1$, và trên mỗi $I_n$ là ánh xạ afin tăng lên $I_{n+1}$. Ánh xạ $f$ tăng và là toàn ánh, nên nó là một đồng phôi đường tròn. Mỗi $I_n$ là một khoảng lang thang, vì $f^k(I_n) = I_{n+k}$.
 
 Ánh xạ $\theta \mapsto g(\theta)$ có ánh xạ ngược là một ánh xạ liên tục không giảm $h$, hằng trên mỗi $\overline{I_n}$, và $h \circ f = R_\alpha \circ h$. Vậy $\rho(f) = \rho(R_\alpha) = \alpha$, theo lập luận của @prop:rotn-conjugacy cho một ánh xạ bậc $1$ chỉ đơn điệu (@exr:rotn-semiconjugate-rho). Tập $\Omega$ là phần bù của hợp các $I_n$, và nó có phần trong rỗng vì quỹ đạo của $0$ dưới $R_\alpha$ trù mật. Với phiên bản $C^1$, ta thay các ánh xạ afin trên $I_n$ bằng các vi phôi có đạo hàm bằng $1$ tại cả hai đầu mút và gần $\ell_{n+1}/\ell_n$ ở bên trong. Điều kiện $\ell_{n+1}/\ell_n \to 1$ làm cho đạo hàm liên tục tại các điểm của $\Omega$. Ta bỏ qua các chi tiết, có trong [@denjoy1932].
 :::

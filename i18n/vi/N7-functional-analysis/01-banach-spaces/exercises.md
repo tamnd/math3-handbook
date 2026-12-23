@@ -85,10 +85,10 @@ Luận án của Banach [@banach1922] lấy làm tiên đề các quy tắc củ
 :::
 
 ::: exercise exr:bsp-clarkson-1936 {level=4 source=clarkson1936}
-Clarkson [@clarkson1936] định nghĩa các không gian lồi đều và chứng minh rằng $L^p$ là một không gian như vậy với $1 < p < \infty$. Bài tập này chỉ ra rằng điều kiện đó mạnh hơn tính lồi chặt.
+Clarkson [@clarkson1936] định nghĩa các không gian lồi đều và chứng minh rằng $L^p$ là một không gian như vậy với $1 < p < \infty$. Bài tập này chỉ ra rằng điều kiện đó mạnh hơn tính lồi ngặt.
 
-1. Chứng minh rằng một không gian định chuẩn lồi chặt hữu hạn chiều là lồi đều.
-2. Trên $\ell^1$, đặt $N(x) = \lVert x \rVert_1 + \lVert x \rVert_2$. Chứng minh rằng $N$ là một chuẩn tương đương với $\lVert \cdot \rVert_1$, và rằng nó lồi chặt.
+1. Chứng minh rằng một không gian định chuẩn lồi ngặt hữu hạn chiều là lồi đều.
+2. Trên $\ell^1$, đặt $N(x) = \lVert x \rVert_1 + \lVert x \rVert_2$. Chứng minh rằng $N$ là một chuẩn tương đương với $\lVert \cdot \rVert_1$, và rằng nó lồi ngặt.
 3. Chứng minh rằng $\ell^1$ với $N$ không lồi đều. Dùng $x = \frac1n (e_1 + \dots + e_n)$ và $y = \frac1n (e_{n+1} + \dots + e_{2n})$.
 :::
 

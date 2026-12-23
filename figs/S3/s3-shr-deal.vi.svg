@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="62.26pt" viewBox="0 0 377.74 62.26">
 <!-- figure s3-shr-deal from figs/S3/s3-shr-deal.py, function deal; fig:shr-deal -->
-<metadata id="m3-figure">{"name": "s3-shr-deal", "source": "figs/S3/s3-shr-deal.py", "function": "deal", "labels": ["fig:shr-deal"], "sha256": "11d46f2daa2b18e48a3b1ea4b41f2ed464279d21b224d4d13ebd5064efc7c40e"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-deal", "source": "figs/S3/s3-shr-deal.py", "function": "deal", "labels": ["fig:shr-deal"], "sha256": "d2e34b5c858980e12e7f637f5b9bdf701d23234064e4793e04c428f205be78e7", "alt": "(a) sau 2 lượt: một cái hộp có 6 quả dâu tây xếp 2 hàng, mỗi hàng 3, và 3 cái đĩa, mỗi đĩa 2 quả. (b) lúc kết thúc: cái hộp trống, còn 3 cái đĩa mỗi đĩa có 4 quả."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

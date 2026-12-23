@@ -195,7 +195,7 @@ Vì $\varphi_{\varepsilon, i} \ge 0$ với tích phân bằng $1$, tích phân k
 | chính xác | 0.10132118 | 0.02533030 | 0.01125791 | 0.1666667 |
 
 Các sai số đều dương, và $n^2$ nhân với sai số bằng $0.08375$, $0.08334$ và $0.08333$ với $j = 1$. Vậy sai số gần bằng $1/(12 n^2)$.
-2. Tổng của mọi trị riêng là vết của ma trận, $\frac1n \sum_{i=1}^{n-1} x_i (1 - x_i) = \frac16 - \frac{1}{6 n^2}$. Đây là quy tắc hình thang cho $\int_0^1 x (1 - x) \, dx$, với sai số $-\frac{1}{6 n^2}$.
+2. Tổng của mọi trị riêng là vết của ma trận, $\frac1n \sum_{i=1}^{n-1} x_i (1 - x_i) = \frac16 - \frac{1}{6 n^2}$. Đây là công thức hình thang cho $\int_0^1 x (1 - x) \, dx$, với sai số $-\frac{1}{6 n^2}$.
 3. Tại các nút ở hai đầu, nhân bằng $0$. Với các nút bên trong, $a_{ij} = \frac1n k(x_i, x_j) = \frac{1}{n^3} \min(i, j) (n - \max(i, j))$. Ma trận sai phân cấp hai $D$ cỡ $n - 1$, với $2$ trên đường chéo và $-1$ ở hai bên đường chéo, có nghịch đảo $\min(i, j)(n - \max(i, j))/n$. Vậy $a = (n^2 D)^{-1}$. Ma trận $D$ có các trị riêng $4 \sin^2(j \pi/(2 n))$, nên
 $$ \nu_j = \frac{1}{4 n^2 \sin^2(j \pi / (2 n))} = \frac{1}{j^2 \pi^2} + \frac{1}{12 n^2} + O\Big( \frac{j^2}{n^4} \Big) . $$
 Điều này giải thích phần 1: mỗi trị riêng ở đầu dãy lớn hơn giá trị đúng khoảng $1/(12 n^2)$. Các trị riêng lớn nhất của $D$ gần $4$, nên các $\nu_j$ ở cuối dãy gần $1/(4 n^2)$, thấp hơn nhiều so với $1/(j^2 \pi^2)$. Chính chúng làm tổng nhỏ hơn $\frac16$.

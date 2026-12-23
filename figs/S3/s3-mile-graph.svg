@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.35pt" height="152.21pt" viewBox="0 0 277.35 152.21">
 <!-- figure s3-mile-graph from figs/S3/s3-mile-graph.py, function graph; fig:s3-mile-graph -->
-<metadata id="m3-figure">{"name": "s3-mile-graph", "source": "figs/S3/s3-mile-graph.py", "function": "graph", "labels": ["fig:s3-mile-graph"], "sha256": "526febcd1bff9fbd44da16e8245b7f58f8d4e84c8f0da66e89d5b4738f9909b9"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mile-graph", "source": "figs/S3/s3-mile-graph.py", "function": "graph", "labels": ["fig:s3-mile-graph"], "sha256": "1a183c24b763bb21b4c58edb7fe7a92dff6a92e04e554c20d2e370d5b40dc277", "alt": "A bar graph titled Our sports. The scale on the left goes from 0 to 35 in fives, with a line across at each mark. The bars, from left to right: football ends at the line for 30, swimming at 15, running at 20 and tennis at 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -84,7 +84,7 @@ Cho $h : C[0, 1] \to \mathbb{R}$ là hàm Borel và liên tục tại $B$ hầu 
 :::
 
 ::: example ex:dnsk-integral (Diện tích dưới một bước ngẫu nhiên)
-Phiếm hàm $x \mapsto \int_0^1 x(t) \, dt$ liên tục. Vậy $\int_0^1 \widetilde{W}_n(t) \, dt \Rightarrow \int_0^1 B_t \, dt$. Giới hạn này là giới hạn của các tổng của những biến có phân phối chuẩn đồng thời, nên nó có phân phối chuẩn. Trung bình của nó là $0$ và phương sai của nó là $\int_0^1 \int_0^1 \min(s, t) \, ds \, dt = \frac13$. Theo quy tắc hình thang, tích phân ở vế trái là
+Phiếm hàm $x \mapsto \int_0^1 x(t) \, dt$ liên tục. Vậy $\int_0^1 \widetilde{W}_n(t) \, dt \Rightarrow \int_0^1 B_t \, dt$. Giới hạn này là giới hạn của các tổng của những biến có phân phối chuẩn đồng thời, nên nó có phân phối chuẩn. Trung bình của nó là $0$ và phương sai của nó là $\int_0^1 \int_0^1 \min(s, t) \, ds \, dt = \frac13$. Theo công thức hình thang, tích phân ở vế trái là
 $$ \frac{1}{\sigma n^{3/2}} \Big( S_1 + S_2 + \cdots + S_{n-1} + \tfrac12 S_n \Big) , $$
 nên $n^{-3/2} (S_1 + \cdots + S_n) \Rightarrow N(0, \frac{\sigma^2}{3})$, vì $S_n / n^{3/2} \to 0$ theo xác suất.
 :::

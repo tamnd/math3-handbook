@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C4-optimization/08-newton-quasi-newton/solutions.md
-source_hash: "4ca84fd2"
+source_hash: "fdcab9a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Cố định một bước $k$ và viết $x = x_k$, $g = \nabla f(x)$, $H = \na
 $$ \frac{\lVert g \rVert^2}{M} \le \lambda^2 \le \frac{\lVert g \rVert^2}{\mu} , \qquad \lVert p \rVert \le \frac{\lVert g \rVert}{\mu} , \qquad \lVert p \rVert^2 \le \frac{p^{\mathsf T} H p}{\mu} = \frac{\lambda^2}{\mu} . $$
 Nếu $g = 0$, thì $p = 0$, phép thử chấp nhận $t = 1$, và cả hai phần đều đúng. Vậy giả sử $g \ne 0$.
 
-Phần 1. Cận $\nabla^2 f \preceq M I$ cho, như trong bổ đề giảm @thm:cvxf-descent-lemma,
+Phần 1. Cận $\nabla^2 f \preceq M I$ cho, như trong bổ đề giảm (@thm:cvxf-descent-lemma),
 $$ f(x + t p) \le f(x) + t g^{\mathsf T} p + \frac{M}{2} t^2 \lVert p \rVert^2 \le f(x) - t \lambda^2 + \frac{M}{2\mu} t^2 \lambda^2 . $$
 Vế phải không quá $f(x) - \alpha t \lambda^2$ khi $t \le 2 (1 - \alpha) \mu / M$. Vì $\alpha < \frac12$, điều này đúng với mọi $t \le \mu / M$. Vậy phép tìm kiếm theo đường dừng. Nếu nó chấp nhận $t = 1$, thì $t \ge \beta \mu / M$. Nếu không, bước bị loại cuối cùng $t / \beta$ lớn hơn $\mu / M$, nên lại có $t > \beta \mu / M$. Bước được chấp nhận cho
 $$ f(x_{k+1}) \le f(x) - \alpha t \lambda^2 \le f(x) - \alpha \beta \frac{\mu}{M} \cdot \frac{\lVert g \rVert^2}{M} \le f(x) - \alpha \beta \eta^2 \frac{\mu}{M^2} = f(x) - \gamma $$
@@ -139,7 +139,7 @@ Bước 2. Theo định lý giá trị trung bình có $t'' \in (0, t')$ với
 $$ \varphi'(t'') = \frac{\varphi(t') - \varphi(0)}{t'} = \frac{\ell(t') - \varphi(0)}{t'} = c_1 \varphi'(0) . $$
 Vì $c_1 < c_2$ và $\varphi'(0) < 0$, ta được $c_2 \varphi'(0) < \varphi'(t'') < 0$, nên $\lvert \varphi'(t'') \rvert < c_2 \lvert \varphi'(0) \rvert$.
 
-Bước 3. Tại $t''$ cả hai điều kiện Wolfe mạnh đều đúng chặt: $h(t'') < 0$ theo Bước 1, và $\lvert \varphi'(t'') \rvert < c_2 \lvert \varphi'(0) \rvert$ theo Bước 2. Các hàm $h$ và $\lvert \varphi' \rvert$ liên tục, nên có $\varepsilon > 0$ sao cho cả hai bất đẳng thức chặt đúng trên $(t'' - \varepsilon, t'' + \varepsilon) \subset (0, t')$. Mỗi $t$ như vậy cũng thỏa mãn các điều kiện Wolfe, vì $\varphi'(t) \ge -\lvert \varphi'(t) \rvert \ge -c_2 \lvert \varphi'(0) \rvert = c_2 \varphi'(0)$.
+Bước 3. Tại $t''$ cả hai điều kiện Wolfe mạnh đều đúng ngặt: $h(t'') < 0$ theo Bước 1, và $\lvert \varphi'(t'') \rvert < c_2 \lvert \varphi'(0) \rvert$ theo Bước 2. Các hàm $h$ và $\lvert \varphi' \rvert$ liên tục, nên có $\varepsilon > 0$ sao cho cả hai bất đẳng thức ngặt đúng trên $(t'' - \varepsilon, t'' + \varepsilon) \subset (0, t')$. Mỗi $t$ như vậy cũng thỏa mãn các điều kiện Wolfe, vì $\varphi'(t) \ge -\lvert \varphi'(t) \rvert \ge -c_2 \lvert \varphi'(0) \rvert = c_2 \varphi'(0)$.
 :::
 
 ::: solution exr:qnwt-two-loop-proof

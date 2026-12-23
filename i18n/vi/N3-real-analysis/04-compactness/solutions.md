@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N3-real-analysis/04-compactness/solutions.md
-source_hash: "39be6b84"
+source_hash: "504572a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -171,6 +171,6 @@ và cả hai cận đều tiến tới $\log 2 / \log 3$ khi $n \to \infty$.
 
 ::: solution exr:cpt-box-count
 1. Viết mỗi đầu mút trái dưới dạng $a / 3^m$ với một số nguyên $a$, và tính hộp cạnh $3^{-n}$ là thương nguyên của $a$ cho $3^{m-n}$. Phép chia nguyên tránh được sai số làm tròn của số dấu phẩy động tại các đầu mút của các hộp. Thương có $n$ chữ số tam phân đầu tiên của $a / 3^m$, các chữ số này là $0$ hoặc $2$. Vậy các số đếm được là $1, 2, 4, \dots, 1024$ với $n = 0, \dots, 10$.
-2. Các số đếm được với $n = 4, \dots, 20$ là $10, 16, 28, 42, 70, 102, 154, 240, 362, 570, 887, 1334, 2145, 3258, 4952, 7686, 11281$. Hệ số góc bình phương tối thiểu là $0.6295$, và $\log 2 / \log 3 \approx 0.6309$.
+2. Các số đếm được với $n = 4, \dots, 20$ là $10$, $16$, $28$, $42$, $70$, $102$, $154$, $240$, $362$, $570$, $887$, $1334$, $2145$, $3258$, $4952$, $7686$, $11281$. Hệ số góc bình phương tối thiểu là $0.6295$, và $\log 2 / \log 3 \approx 0.6309$.
 3. Một hộp cạnh $2^{-2k}$ cố định $k$ chữ số đầu tiên trong cơ số 4. Một hộp cạnh $2^{-2k-1}$ còn cố định chữ số nhị phân đầu tiên của chữ số tiếp theo, chữ số này phân biệt $0$ với $3$. Vậy các số đếm được là $2^{\lceil n/2 \rceil}$, tức là $4, 8, 8, 16, 16, \dots, 1024, 1024$. Hệ số góc trên $n = 4, \dots, 20$ là $0.5$, vì các nửa thêm vào tại các $n$ lẻ nằm đối xứng quanh điểm giữa của khoảng.
 :::

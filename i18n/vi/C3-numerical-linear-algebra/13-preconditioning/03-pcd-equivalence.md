@@ -60,7 +60,7 @@ Một $\kappa$ nhỏ sau khi chia tỉ lệ không có nghĩa là bài toán có
 :::
 
 ::: check chk:pcd-equivalence
-1. Nếu $0.5 \, x^{\mathsf T} M x \le x^{\mathsf T} A x \le 4 \, x^{\mathsf T} M x$, ta suy ra được chặn nào trên $\kappa(M^{-1} A)$?
+1. Nếu $0.5 \, x^{\mathsf T} M x \le x^{\mathsf T} A x \le 4 \, x^{\mathsf T} M x$, ta suy ra được cận nào cho $\kappa(M^{-1} A)$?
 2. Vì sao mọi phần tử ngoài đường chéo của $D^{-1/2} A D^{-1/2}$ có giá trị tuyệt đối nhỏ hơn 1?
 3. Vì sao phép chia tỉ lệ Jacobi trả về cùng một ma trận cho $T$ và cho $S T S$?
 :::

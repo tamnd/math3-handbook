@@ -19,7 +19,7 @@ Chương này nói an toàn nghĩa là gì, trước khi cuốn sách dựng m�
 Sau chương này, bạn có thể:
 
 - mô tả một hệ mã bằng ba thuật toán của nó, và phá các hệ mã dịch chuyển, thay thế và Vigenère bằng cách đếm chữ cái;
-- chứng minh rằng đệm dùng một lần có độ mật hoàn hảo, và chứng minh chặn của Shannon cho số khóa của nó;
+- chứng minh rằng đệm dùng một lần có độ mật hoàn hảo, và chứng minh cận của Shannon cho số khóa của nó;
 - viết một định nghĩa an toàn dưới dạng một trò chơi, và tính lợi thế của một kẻ tấn công;
 - tính lợi thế tốt nhất giữa hai phân phối dưới dạng một khoảng cách biến phân toàn phần, và chia nhỏ một lợi thế bằng lập luận lai;
 - quyết định xem một hàm có không đáng kể hay không, và dùng tính không phân biệt được về mặt tính toán;

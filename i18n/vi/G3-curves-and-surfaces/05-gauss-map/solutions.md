@@ -120,7 +120,7 @@ reviewed_by: ""
 
 ::: solution exr:gmap-meusnier1785
 1. Mặt phẳng xiên chứa $\mathbf{T}$ và $\mathbf{n}$. Góc của nó với mặt phẳng tiếp xúc là góc giữa $\mathbf{n}$ và đường thẳng của $T_{\mathbf{p}}S$ trực giao với $\mathbf{T}$, tức $\pi/2 - \theta$ hoặc $\theta - \pi/2$. Vậy $\sin\omega = \lvert\cos\theta\rvert$. Theo @thm:gmap-meusnier, $\lvert k_n \rvert = \kappa\lvert\cos\theta\rvert$, tức là $1/R' = \sin\omega/R$, hay $R = R'\sin\omega$.
-2. Mặt phẳng pháp tuyến theo phương của vĩ tuyến nằm ngang, và thiết diện có bán trục nhỏ $r$ dọc theo các đường nằm ngang của mặt phẳng xiên. Mặt phẳng xiên lập với mặt phẳng nằm ngang góc $\pi/2 - \omega$, nên bán trục lớn là $r/\cos(\pi/2 - \omega) = r/\sin\omega$. Điểm $\mathbf{p}$ là một đầu mút của trục lớn, vì tiếp tuyến tại đó song song với trục nhỏ. Một đường elip với các bán trục $\alpha > \beta$ có độ cong $\alpha/\beta^2$ tại đầu mút trục lớn, nên $R = \beta^2/\alpha = r\sin\omega$. Thiết diện pháp tuyến là đường tròn bán kính $R' = r$, và $R = R'\sin\omega$.
+2. Mặt phẳng pháp theo phương của vĩ tuyến nằm ngang, và thiết diện có bán trục nhỏ $r$ dọc theo các đường nằm ngang của mặt phẳng xiên. Mặt phẳng xiên lập với mặt phẳng nằm ngang góc $\pi/2 - \omega$, nên bán trục lớn là $r/\cos(\pi/2 - \omega) = r/\sin\omega$. Điểm $\mathbf{p}$ là một đầu mút của trục lớn, vì tiếp tuyến tại đó song song với trục nhỏ. Một đường elip với các bán trục $\alpha > \beta$ có độ cong $\alpha/\beta^2$ tại đầu mút trục lớn, nên $R = \beta^2/\alpha = r\sin\omega$. Thiết diện pháp tuyến là đường tròn bán kính $R' = r$, và $R = R'\sin\omega$.
 3. Đây là @thm:gmap-umbilical. Phát biểu bỏ sót mặt phẳng, nơi cả hai bán kính đều vô hạn.
 :::
 

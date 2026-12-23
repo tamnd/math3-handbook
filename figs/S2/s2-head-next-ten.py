@@ -12,7 +12,11 @@ W = 8.0
 SUMS = ((38, 5, (38, 40, 43)), (196, 7, (196, 200, 203)))
 
 
-@figure("s2-head-next-ten", size=(FULL, 1.15), panels=2)
+ALT = ("Two empty number lines, side by side. (a) A hop +2 from 38 to 40, then a hop +3 from 40 to 43. (b) A hop +4 "
+       "from 196 to 200, then a hop +3 from 200 to 203.")
+
+
+@figure("s2-head-next-ten", size=(FULL, 1.15), panels=2, alt=ALT)
 def nextten(a, b):
     for p, (n, k, stops) in zip((a, b), SUMS):
         kid(p)

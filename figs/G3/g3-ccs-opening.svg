@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.75pt" height="183.73pt" viewBox="0 0 366.75 183.73">
 <!-- figure g3-ccs-opening from figs/G3/g3-ccs-opening.py, function opening; fig:ccs-opening -->
-<metadata id="m3-figure">{"name": "g3-ccs-opening", "source": "figs/G3/g3-ccs-opening.py", "function": "opening", "labels": ["fig:ccs-opening"], "sha256": "7186e7c6dd3d15ad32c5ff288e6b0e82336f3382dee88aac563e3bc5e2ab171d", "alt": "Two panels. Left: a pseudosphere, a horn that is widest at its flat bottom rim and narrows upward to a thin spike, with three curves that rise from the rim, turn and fall back to it, and two meridians that run straight up. Right: a horizontal strip of the half-plane above the line v = 1 with three half-circle arcs that start and end on that line and two vertical lines; these are the same curves."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ccs-opening", "source": "figs/G3/g3-ccs-opening.py", "function": "opening", "labels": ["fig:ccs-opening"], "sha256": "41046b4f091160ebe2e0ac68d401c154f0e66ec7ddc6eed93f9046af2f79a5a5", "alt": "Two panels. Left: a pseudosphere, a horn that is widest at its flat bottom rim and narrows upward to a thin spike, with three curves that rise from the rim, turn and fall back to it, and two meridians that run straight up. Right: a horizontal strip of the half-plane above the line v = 1 with three half-circle arcs that start and end on that line and two vertical lines; these are the same curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -721,8 +721,8 @@
 </g>
 <g fill="none" stroke-width="0.996">
 <g stroke="#0d9488">
-<path d="M 48.96 -88.33 L 48.78 -87.62 "/>
 <path d="M 107.46 -87.62 L 107.29 -88.33 "/>
+<path d="M 48.96 -88.33 L 48.78 -87.62 "/>
 </g>
 <path stroke="#b45309" d="M 125.8 -108.34 L 125.75 -108.4 "/>
 </g>

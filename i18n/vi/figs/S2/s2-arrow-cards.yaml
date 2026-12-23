@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-arrow-cards.py in Vietnamese.
 '(a)~three cards': '(a)~ba tấm thẻ'
 '(b)~on top of each other': '(b)~xếp chồng lên nhau'
+alt:
+  s2-arrow-cards: (a) Ba tấm thẻ xếp thành hàng, ghi 200, 40 và 6. (b) Cũng ba tấm thẻ đó xếp chồng lên nhau, mép phải thẳng hàng, nên các chữ số còn nhìn thấy là 2, 4, 6.

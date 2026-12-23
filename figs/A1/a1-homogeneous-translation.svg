@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.8pt" height="131.65pt" viewBox="0 0 255.8 131.65">
 <!-- figure a1-homogeneous-translation from figs/A1/a1-homogeneous-translation.py, function homogeneous; fig:homogeneous-translation -->
-<metadata id="m3-figure">{"name": "a1-homogeneous-translation", "source": "figs/A1/a1-homogeneous-translation.py", "function": "homogeneous", "labels": ["fig:homogeneous-translation"], "sha256": "827d4dcdfd41a34b1a8f1141e54414c4b3088cd782dab108920feecd71253f04"}</metadata>
+<metadata id="m3-figure">{"name": "a1-homogeneous-translation", "source": "figs/A1/a1-homogeneous-translation.py", "function": "homogeneous", "labels": ["fig:homogeneous-translation"], "sha256": "7e471fea74df0fad4dd67257ac48563c82ca07ea4f73e478623d8445fc50e99f", "alt": "Two level planes, z = 0 with the axes below and z = 1 above. On z = 1, a dashed unit square sits above the origin and a solid copy is moved; an arrow labelled (a, b) joins matching corners. A dashed line from the origin passes through a dot at the moved corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -51,7 +51,7 @@
 <path clip-rule="nonzero" d="M 0.24 40 L 163 40 L 163 83 L 0.24 83 Z M 0.24 40 "/>
 </clipPath>
 <clipPath id="clip-4">
-<path clip-rule="nonzero" d="M 0.24 0 L 81 0 L 81 53 L 0.24 53 Z M 0.24 0 "/>
+<path clip-rule="nonzero" d="M 0.24 0 L 81 0 L 81 52 L 0.24 52 Z M 0.24 0 "/>
 </clipPath>
 </defs>
 <path fill="#f0f1f2" fill-opacity="0.6" d="M 2.43 98.67 L 156.68 129.12 L 229.02 86.26 L 74.8 55.81 Z M 2.43 98.67 "/>

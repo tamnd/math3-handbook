@@ -67,7 +67,7 @@ reviewed_by: ""
 ::: solution exr:man-cond-compute
 1. $\det A = -1$ và $A^{-1} = \begin{bmatrix} -7 & 10 \\ 5 & -7 \end{bmatrix}$. Cả hai đều có tổng hàng lớn nhất là $17$, nên $\kappa_\infty(A) = 289$.
 2. $x = (0, 0.1)$ và $x' = (-0.17, 0.22)$.
-3. Thay đổi của $x$ là $(-0.17, 0.12)$, có chuẩn max $0.17$, và thay đổi tương đối là $0.17 / 0.1 = 1.7$. Thay đổi tương đối của $b$ là $0.01$. Tỉ số $170$ nhỏ hơn $\kappa_\infty(A) = 289$, và chặn $2.89$ được thỏa.
+3. Thay đổi của $x$ là $(-0.17, 0.12)$, có chuẩn max $0.17$, và thay đổi tương đối là $0.17 / 0.1 = 1.7$. Thay đổi tương đối của $b$ là $0.01$. Tỉ số $170$ nhỏ hơn $\kappa_\infty(A) = 289$, và cận $2.89$ được thỏa.
 :::
 
 ::: solution exr:man-interlacing-check
@@ -87,7 +87,7 @@ Ma trận thứ nhất có các cạnh $2 \to 1$, $3 \to 2$ và $1 \to 3$, một
 :::
 
 ::: solution exr:man-one-norm
-Với mọi $x$, $\lVert Ax \rVert_1 = \sum_i |\sum_j a_{ij} x_j| \le \sum_j |x_j| \sum_i |a_{ij}|$, không vượt quá tổng cột lớn nhất nhân với $\lVert x \rVert_1$. Nếu cột $j$ có tổng lớn nhất, thì $x = e_j$ đạt chặn. Các tổng cột của các $|a_{ji}|$, các phần tử của $A^*$, là các tổng hàng của các $|a_{ij}|$, nên $\lVert A^* \rVert_1 = \lVert A \rVert_\infty$.
+Với mọi $x$, $\lVert Ax \rVert_1 = \sum_i |\sum_j a_{ij} x_j| \le \sum_j |x_j| \sum_i |a_{ij}|$, không vượt quá tổng cột lớn nhất nhân với $\lVert x \rVert_1$. Nếu cột $j$ có tổng lớn nhất, thì $x = e_j$ đạt cận. Các tổng cột của các $|a_{ji}|$, các phần tử của $A^*$, là các tổng hàng của các $|a_{ij}|$, nên $\lVert A^* \rVert_1 = \lVert A \rVert_\infty$.
 :::
 
 ::: solution exr:man-frobenius
@@ -123,7 +123,7 @@ Các trị riêng là thực theo @thm:cip-self-adjoint-real. Theo @thm:man-gers
 :::
 
 ::: solution exr:man-hilbert-digits
-Trên một máy thử, các ước lượng là $2.84 \times 10^4$, $3.39 \times 10^{10}$ và $3.9 \times 10^{16}$. Các sai số lớn nhất là $5 \times 10^{-13}$, $7 \times 10^{-7}$ và $2.5 \times 10^{-2}$, so với $\kappa_1 u \approx 3 \times 10^{-12}$, $4 \times 10^{-6}$ và $4$. Vậy $y$ có khoảng 12, 6 và 1 chữ số đúng. Với $n = 12$ chặn không hứa hẹn gì cả, và kết quả vẫn tốt hơn chặn một chút, như trong @fig:man-error-bound. Các chữ số cuối có thể khác trên một máy khác.
+Trên một máy thử, các ước lượng là $2.84 \times 10^4$, $3.39 \times 10^{10}$ và $3.9 \times 10^{16}$. Các sai số lớn nhất là $5 \times 10^{-13}$, $7 \times 10^{-7}$ và $2.5 \times 10^{-2}$, so với $\kappa_1 u \approx 3 \times 10^{-12}$, $4 \times 10^{-6}$ và $4$. Vậy $y$ có khoảng 12, 6 và 1 chữ số đúng. Với $n = 12$ cận không hứa hẹn gì cả, và kết quả vẫn tốt hơn cận một chút, như trong @fig:man-error-bound. Các chữ số cuối có thể khác trên một máy khác.
 :::
 
 ::: hint exr:man-weyl-general
@@ -131,7 +131,7 @@ Lấy bao tuyến tính của các vectơ riêng của $A$ ứng với $\lambda_
 :::
 
 ::: hint exr:man-jordan-split
-Vectơ $(1, \lambda, \dots, \lambda^{n-1})$ là một vectơ riêng với mỗi căn bậc $n$ (gọi là $\lambda$) của $\varepsilon$. Vậy $V = DF$ với $D = \operatorname{diag}(1, \delta, \dots, \delta^{n-1})$, $\delta = |\varepsilon|^{1/n}$, và $F$ có các cột trực giao cùng độ dài. Trong phần 2 chặn là $\kappa_2(V) |\varepsilon|$.
+Vectơ $(1, \lambda, \dots, \lambda^{n-1})$ là một vectơ riêng với mỗi căn bậc $n$ (gọi là $\lambda$) của $\varepsilon$. Vậy $V = DF$ với $D = \operatorname{diag}(1, \delta, \dots, \delta^{n-1})$, $\delta = |\varepsilon|^{1/n}$, và $F$ có các cột trực giao cùng độ dài. Trong phần 2 cận là $\kappa_2(V) |\varepsilon|$.
 :::
 
 ::: hint exr:man-periodic

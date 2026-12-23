@@ -11,7 +11,11 @@ from s2kit import check
 PARTS = (((34, 54, 59), ["34", "A", "B"]), ((72, 42, 38), ["72", "C", "D"]))
 
 
-@figure("s2-head-practice", size=(FULL, 1.35), panels=2)
+ALT = ("Two empty number lines, side by side. (a) From 34, a hop +20 to a dashed box A, then a hop +5 to a dashed "
+       "box B. (b) From 72, a hop −30 to the left to a dashed box C, then a hop −4 to a dashed box D.")
+
+
+@figure("s2-head-practice", size=(FULL, 1.35), panels=2, alt=ALT)
 def practice(a, b):
     check("hidden", [s for st, _ in PARTS for s in st[1:]], [54, 59, 42, 38])
     for p, (stops, names) in zip((a, b), PARTS):

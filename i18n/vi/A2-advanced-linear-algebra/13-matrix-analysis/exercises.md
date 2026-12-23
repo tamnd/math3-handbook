@@ -27,7 +27,7 @@ Cho $A = \begin{bmatrix} 7 & 10 \\ 5 & 7 \end{bmatrix}$.
 
 1. Tìm $A^{-1}$ và $\kappa_\infty(A)$.
 2. Giải $Ax = b$ với $b = (1, 0.7)$ và với $b = (1.01, 0.69)$.
-3. So sánh thay đổi tương đối của nghiệm trong chuẩn max với chặn $\kappa_\infty(A) \lVert e \rVert_\infty / \lVert b \rVert_\infty$.
+3. So sánh thay đổi tương đối của nghiệm trong chuẩn max với cận $\kappa_\infty(A) \lVert e \rVert_\infty / \lVert b \rVert_\infty$.
 :::
 
 ::: exercise exr:man-interlacing-check {level=1}
@@ -94,7 +94,7 @@ Cho $A \ge 0$ bất khả quy.
 Cho $P$ là một ma trận ngẫu nhiên bất khả quy.
 
 1. Dùng @thm:man-perron-frobenius để chứng minh rằng $P$ có đúng một trạng thái dừng, và nó dương.
-2. Tìm trạng thái dừng của bước đi ngẫu nhiên đơn giản trên một chu trình 4 trạng thái, và chứng minh rằng $P^k e_1$ không hội tụ.
+2. Tìm trạng thái dừng của bước ngẫu nhiên đơn giản trên một chu trình 4 trạng thái, và chứng minh rằng $P^k e_1$ không hội tụ.
 :::
 
 ::: exercise exr:man-hilbert-digits {level=2 compute=true}
@@ -113,7 +113,7 @@ Cho $A$ và $B$ là các ma trận Hermite cỡ $n \times n$. Chứng minh rằn
 Cho $A = J_n(0) + \varepsilon E$, trong đó $E$ có phần tử $1$ tại $(n, 1)$ và $0$ ở những chỗ khác, như trong @prop:jor-perturbation.
 
 1. Tìm một $V$ với $A = V \Lambda V^{-1}$, và chứng minh rằng $\kappa_2(V)$ tăng như $|\varepsilon|^{-(n-1)/n}$ khi $\varepsilon \to 0$.
-2. Áp dụng @prop:man-bauer-fike cho $A$ và thay đổi $-\varepsilon E$, cho ta $J_n(0)$. So sánh chặn với thay đổi thực sự của các trị riêng.
+2. Áp dụng @prop:man-bauer-fike cho $A$ và thay đổi $-\varepsilon E$, cho ta $J_n(0)$. So sánh cận với thay đổi thực sự của các trị riêng.
 :::
 
 ::: exercise exr:man-periodic {level=3}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="99.11pt" viewBox="0 0 377.37 99.11">
 <!-- figure s2-practice-blocks from figs/S2/s2-practice-blocks.py, function practice; fig:practice-blocks -->
-<metadata id="m3-figure">{"name": "s2-practice-blocks", "source": "figs/S2/s2-practice-blocks.py", "function": "practice", "labels": ["fig:practice-blocks"], "sha256": "903c671071ba4ddbae0b4aa5df2bc414cfdd5be97e9e851ad8ed882df9f7e820"}</metadata>
+<metadata id="m3-figure">{"name": "s2-practice-blocks", "source": "figs/S2/s2-practice-blocks.py", "function": "practice", "labels": ["fig:practice-blocks"], "sha256": "0257b3c5584d8544a3985195877b63f645c600a5dc7ac764c97a730feff882ae", "alt": "Four groups of base ten blocks in two rows. (a) 1 flat, 3 rods and 2 small cubes. (b) 4 flats and 7 small cubes. (c) 2 flats and 5 rods. (d) 3 flats, 12 rods and 4 small cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

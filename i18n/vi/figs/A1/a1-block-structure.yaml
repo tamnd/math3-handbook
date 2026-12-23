@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-block-structure.py in Vietnamese.
 (a)~the cuts match: (a)~cách cắt khớp nhau
 (b)~one block of the product: (b)~một khối của tích
+alt:
+  a1-block-structure: (a) Lưới A, 5 x 4, cắt sau hàng 2 và cột 3, phía trên ghi 3 và 1; lưới B, 4 x 4, cắt sau hàng 3 và cột 3, bên trái ghi 3 và 1; lưới AB cắt như A. Các khối góc trên bên trái A11, B11 và (AB)11 được tô màu. (b) (AB)11 tô màu, 2 x 3, = A11, 2 x 3, nhân B11, 3 x 3, + A12, 2 x 1, nhân B21, 1 x 3.

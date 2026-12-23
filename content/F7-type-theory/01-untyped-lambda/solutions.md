@@ -116,7 +116,7 @@ $$ (\lambda y.\lambda z.K z(y z))K \to_\beta (\lambda y.\lambda z.(\lambda y.z)(
 Both take $4$ steps. Row 13, normal order:
 $$ (\lambda x.x x)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda y.(\lambda z.z)y)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda z.z)(\lambda y.(\lambda z.z)y) \to_\beta \lambda y.(\lambda z.z)y \to_\beta \lambda y.y, $$
 in $4$ steps. Applicative order reduces the argument first: $(\lambda x.x x)(\lambda y.y) \to_\beta (\lambda y.y)(\lambda y.y) \to_\beta \lambda y.y$, in $3$ steps. Row 19 has one redex at each step, so the two strategies agree:
-$$ (\lambda n.\lambda f.\lambda x.f(n f x))(\lambda f.\lambda x.f x) \to_\beta \lambda f.\lambda x.f((\lambda f.\lambda x.f x)f x) \to_\beta \lambda f.\lambda x.f((\lambda x.f x)x) \to_\beta \lambda f.\lambda x.f(f x), $$
+$$ \begin{aligned} (\lambda n.\lambda f.\lambda x.f(n f x))(\lambda f.\lambda x.f x) &\to_\beta \lambda f.\lambda x.f((\lambda f.\lambda x.f x)f x) \\ &\to_\beta \lambda f.\lambda x.f((\lambda x.f x)x) \to_\beta \lambda f.\lambda x.f(f x), \end{aligned} $$
 in $3$ steps. The commands `go run ./F7/ulc/cmd/ulc 'S K K'` and `go run ./F7/ulc/cmd/ulc -a 'S K K'`, run in `examples`, print these traces, and so do the commands for the other two rows.
 :::
 
@@ -185,7 +185,7 @@ Now fix $N \Rightarrow N'$ and induct on the rules of $M \Rightarrow M'$. By the
 1. $M = M'$ is a variable. If it is $x$, then $M[x := N] = N \Rightarrow N' = M'[x := N']$. Otherwise both sides are the variable, and rule 1 applies.
 2. $M = \lambda y.P \Rightarrow \lambda y.P'$. Then $M[x := N] = \lambda y.P[x := N]$, and the induction hypothesis and rule 2 give $\lambda y.P[x := N] \Rightarrow \lambda y.P'[x := N'] = M'[x := N']$.
 3. $M = P Q \Rightarrow P' Q'$. The induction hypothesis for both parts and rule 3.
-4. $M = (\lambda y.P) Q \Rightarrow P'[y := Q']$, with $P \Rightarrow P'$ and $Q \Rightarrow Q'$. Then $M[x := N] = (\lambda y.P[x := N])\, Q[x := N]$, and rule 4 with the induction hypotheses gives $M[x := N] \Rightarrow P'[x := N'][y := Q'[x := N']]$. The substitution lemma @thm:ulc-substitution-lemma, with the variables $y \neq x$ and the condition $y \notin \operatorname{FV}(N')$, says that this term is $P'[y := Q'][x := N'] = M'[x := N']$.
+4. $M = (\lambda y.P) Q \Rightarrow P'[y := Q']$, with $P \Rightarrow P'$ and $Q \Rightarrow Q'$. Then $M[x := N] = (\lambda y.P[x := N])\, Q[x := N]$, and rule 4 with the induction hypotheses gives $M[x := N] \Rightarrow P'[x := N'][y := Q'[x := N']]$. The substitution lemma (@thm:ulc-substitution-lemma), with the variables $y \neq x$ and the condition $y \notin \operatorname{FV}(N')$, says that this term is $P'[y := Q'][x := N'] = M'[x := N']$.
 :::
 
 ::: solution exr:ulc-church-rosser-proof

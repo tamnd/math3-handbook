@@ -10,7 +10,12 @@ from s3kit import check
 STEPS = (2, 5, 10)
 
 
-@figure("s3-tab-chart", size=(FULL, 2.2), panels=3)
+ALT = ("Three hundred charts side by side, each 10 rows of 10 squares numbered 1 to 100. (a) steps of 2: the "
+       "columns of 2, 4, 6, 8 and 10 are coloured, every second column. (b) steps of 5: the columns of 5 and 10 are "
+       "coloured. (c) steps of 10: only the last column, 10 to 100, is coloured.")
+
+
+@figure("s3-tab-chart", size=(FULL, 2.2), panels=3, alt=ALT)
 def chart(*panels):
     for p, s in zip(panels, STEPS):
         kid(p, "normalsize")

@@ -82,7 +82,7 @@ Ba tầng đầu tiên của cây các bộ ba Pythagore nguyên thủy. Các á
 :::
 
 ::: algorithm alg:dio-triples (Các bộ ba nguyên thủy theo cây)
-1. cho một chặn $M$
+1. cho một cận $M$
 2. đặt $(3, 4, 5)$ vào một ngăn xếp
 3. khi ngăn xếp chưa rỗng
 4. | lấy một bộ ba $(a, b, c)$ ra khỏi ngăn xếp

@@ -78,7 +78,7 @@ Các phép thử so sánh $s_0, \ldots, s_7$ với các giá trị đã công b�
 Các tỉ số ổn định tại $4.6692$, như @fig:logi-feigenbaum cho thấy. Nếu các khoảng cách co lại theo hệ số $\delta$ từ một điểm nào đó trở đi, thì tổng các khoảng cách còn lại sau $s_n$ là $(s_n - s_{n-1})/(\delta - 1)$. Với $n = 9$ điều này cho $\mu_\infty \approx 3.56994567$, phù hợp với @eq:logi-mu-infinity.
 
 ::: figure fig:logi-feigenbaum {fig=n10-logi-feigenbaum panels=2 width=1.0}
-Các tham số siêu ổn định. (a) Các khoảng cách $s_n - s_{n-1}$ với $n = 1, \ldots, 9$ trên thang logarit. Chúng nằm trên một đường thẳng có độ dốc $-\log_{10} \delta$. (b) Các tỉ số $\delta_n$ của các khoảng cách liên tiếp, chúng chững lại tại $\delta = 4.6692$ (nét đứt).
+Các tham số siêu ổn định. (a) Các khoảng cách $s_n - s_{n-1}$ với $n = 1, \ldots, 9$ trên thang lôgarit. Chúng nằm trên một đường thẳng có độ dốc $-\log_{10} \delta$. (b) Các tỉ số $\delta_n$ của các khoảng cách liên tiếp, chúng chững lại tại $\delta = 4.6692$ (nét đứt).
 :::
 
 ## Định lý Feigenbaum

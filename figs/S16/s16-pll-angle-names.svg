@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.49pt" height="118.38pt" viewBox="0 0 330.49 118.38">
 <!-- figure s16-pll-angle-names from figs/S16/s16-pll-neutral.py, function angle_names; fig:pll-angle-names -->
-<metadata id="m3-figure">{"name": "s16-pll-angle-names", "source": "figs/S16/s16-pll-neutral.py", "function": "angle_names", "labels": ["fig:pll-angle-names"], "sha256": "e2dd07ea419bbc468bea0f6953f7213383932d031a5f2b2dca06312707aa4332"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-angle-names", "source": "figs/S16/s16-pll-neutral.py", "function": "angle_names", "labels": ["fig:pll-angle-names"], "sha256": "4b83c438fd440915083d9b1707f66897c1102ea133c513f80a488d8dd7869421", "alt": "Two panels, each with a horizontal line l, a line m above it, tilted slightly, and a transversal t crossing l at P and m at Q. At P, the angle above l on the right of t is shaded. At Q, (a) the angle below m on the left of t, (b) the angle above m on the right of t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

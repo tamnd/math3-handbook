@@ -9,7 +9,7 @@ reviewed_by: ""
 Chương 2 đã tìm nhóm của đường tròn bằng cách nâng mỗi vòng thành một đường trên đường thẳng thực. Đường thẳng nằm phía trên đường tròn dưới dạng một đường xoắn ốc, và phía trên mỗi cung ngắn của đường tròn nó là một chồng các bản sao của cung đó (@fig:covr-opening). Chương này nghiên cứu mọi ánh xạ thuộc loại này, các ánh xạ phủ, và nhận thấy rằng chúng là một bức tranh thứ hai của nhóm cơ bản.
 
 ::: figure fig:covr-opening {fig=g5-covr-opening width=0.85}
-Đường xoắn ốc phía trên đường tròn. Cung mở $U$ của đường tròn có tạo ảnh là một chồng các cung rời nhau, mỗi cung được ánh xạ đồng phôi lên $U$. Vòng $\omega_1$ tại $x_0$ nâng thành đường từ $0$ tới $1$ trên đường xoắn ốc, và các điểm nằm trên $x_0$ là các số nguyên.
+Đường xoắn ốc phía trên đường tròn. Cung mở $U$ của đường tròn có nghịch ảnh là một chồng các cung rời nhau, mỗi cung được ánh xạ đồng phôi lên $U$. Vòng $\omega_1$ tại $x_0$ nâng thành đường từ $0$ tới $1$ trên đường xoắn ốc, và các điểm nằm trên $x_0$ là các số nguyên.
 :::
 
 Các nhóm con của $\pi_1(X)$ và các không gian phủ của $X$ tương ứng với nhau. Một không gian phủ cho nhóm con gồm các vòng có phép nâng là vòng, và số lá là chỉ số của nhóm con này. Ngược lại, với một không gian không quá kỳ quặc, mỗi nhóm con đến từ một không gian phủ, và nhóm con tầm thường cho một không gian phủ đơn liên, phủ phổ dụng.

@@ -11,7 +11,11 @@ from s2kit import check
 APPLES, BANANAS = 5, 6
 
 
-@figure("s2-graph-uneven", size=(WIDE, 1.3))
+ALT = ("Two rows of fruit with no grid. The apple row has 5 apples spread far apart across the whole width. The "
+       "banana row below has 6 bananas packed close together, and it ends well before the apple row.")
+
+
+@figure("s2-graph-uneven", size=(WIDE, 1.3), alt=ALT)
 def uneven(c):
     kid(c)
     wa, wb = (APPLES - 1) * 0.7, (BANANAS - 1) * 0.4

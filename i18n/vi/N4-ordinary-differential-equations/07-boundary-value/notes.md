@@ -16,7 +16,7 @@ Năm 1836, tập đầu tiên của tạp chí mới của Liouville in hai côn
 
 Với các bài toán phi tuyến, Émile Picard dùng phép xấp xỉ liên tiếp với hàm Green vào cuối thế kỷ mười chín, như trong @thm:bvp-nonlinear. Năm 1914, G. Bratu [@bratu1914] giải $y'' + \lambda e^y = 0$ với các giá trị đầu mút bằng không nhờ một tích phân đầu. Ông tìm được hai nghiệm khi $\lambda$ nhỏ hơn một giá trị tới hạn, một nghiệm tại giá trị đó và không có nghiệm nào khi lớn hơn, với con số $1.8745$ của @exr:bvp-bratu-paper. Bài toán xuất hiện trở lại trong lý thuyết cháy, và là một phép thử chuẩn cho các phương pháp số.
 
-Sai phân hữu hạn cho bài toán biên có từ những ngày đầu của giải tích số, và chặn sai số của @thm:bvp-finite-difference qua một nguyên lý cực đại rời rạc trở thành khuôn mẫu cho nhiều chứng minh về sau.
+Sai phân hữu hạn cho bài toán biên có từ những ngày đầu của giải tích số, và cận sai số của @thm:bvp-finite-difference qua một nguyên lý cực đại rời rạc trở thành khuôn mẫu cho nhiều chứng minh về sau.
 
 ## Đi tiếp từ đây
 

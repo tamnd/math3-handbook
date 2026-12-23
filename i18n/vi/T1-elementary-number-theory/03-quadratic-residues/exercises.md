@@ -75,11 +75,11 @@ Khi lần đầu chứng minh rằng 2 là phi thặng dư modulo các số nguy
 :::
 
 ::: exercise exr:qres-burgess {level=4 source=burgess1957}
-Bài tập này giải thích ý tưởng đằng sau các chặn của Vinogradov và Burgess.
+Bài tập này giải thích ý tưởng đằng sau các cận của Vinogradov và Burgess.
 
 1. Cho $y < n_p$. Chứng minh rằng mọi số nhỏ hơn $p$ có mọi ước nguyên tố đều không vượt quá $y$ là thặng dư.
 2. Với $p = 366791$, mọi số nguyên tố không vượt quá 41 đều là thặng dư. Hãy đếm các số nhỏ hơn $p$ có mọi ước nguyên tố đều không vượt quá 41, và so sánh với $(p - 1)/2$ thặng dư.
-3. Giả sử hai sự kiện: $\bigl| \sum_{n \leq x} \left(\frac{n}{p}\right) \bigr| < \sqrt{p} \ln p$ (bất đẳng thức Pólya-Vinogradov), và số các $n \leq x$ có một ước nguyên tố trong $(x^{1/u}, x]$ xấp xỉ $x \ln u$ với $1 \leq u \leq 2$. Cho $n_p > x^{1/u}$ với $u < \sqrt{e}$. Chứng minh rằng $\sum_{n \leq x} \left(\frac{n}{p}\right)$ ít nhất xấp xỉ $(1 - 2 \ln u) x$. Suy ra chặn của Vinogradov: $n_p < p^{c}$ với mọi $c > 1/(2\sqrt{e})$ và $p$ đủ lớn.
+3. Giả sử hai sự kiện: $\bigl| \sum_{n \leq x} \left(\frac{n}{p}\right) \bigr| < \sqrt{p} \ln p$ (bất đẳng thức Pólya-Vinogradov), và số các $n \leq x$ có một ước nguyên tố trong $(x^{1/u}, x]$ xấp xỉ $x \ln u$ với $1 \leq u \leq 2$. Cho $n_p > x^{1/u}$ với $u < \sqrt{e}$. Chứng minh rằng $\sum_{n \leq x} \left(\frac{n}{p}\right)$ ít nhất xấp xỉ $(1 - 2 \ln u) x$. Suy ra cận của Vinogradov: $n_p < p^{c}$ với mọi $c > 1/(2\sqrt{e})$ và $p$ đủ lớn.
 :::
 
 ::: exercise exr:qres-least-nonresidue-compute {level=2 compute=true}

@@ -39,7 +39,7 @@ Cho $\mathcal{A}$ và $\mathcal{B}$ là các ma trận chu kỳ của một cơ 
 ::: exercise exr:ajac-torus-inverse {level=2}
 Cho $X$ có giống $1$, cho $\psi \colon \mathbb{C}/\Lambda \to X$ là song chỉnh hình với $\psi(0) = p_0$, và cho $\omega$ là vi phân với $\psi^* \omega = dz$.
 
-1. Chứng minh rằng $\Lambda$ là lưới chu kỳ của $\omega$ và ánh xạ Abel-Jacobi là $\psi^{-1}$.
+1. Chứng minh rằng $\Lambda$ là dàn chu kỳ của $\omega$ và ánh xạ Abel-Jacobi là $\psi^{-1}$.
 2. Trên $y^2 = 4x^3 - ax - b$ với các nghiệm phân biệt và $p_0 = \infty$, cho $p, q, r$ là các điểm của một đường thẳng $y = mx + c$, lặp lại theo bội của chúng. Chứng minh rằng $A(p) + A(q) + A(r) = 0$.
 :::
 

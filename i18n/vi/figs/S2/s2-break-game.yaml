@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-break-game.py in Vietnamese.
 '(a)~43, and the die shows 5': '(a)~43, xúc xắc ra 5'
 '(b)~break a ten, take 5': '(b)~tách một chục, lấy đi 5'
+alt:
+  s2-break-game: (a) 4 thanh và 3 khối nhỏ, bên cạnh là một con xúc xắc có 5 chấm; dòng chữ ghi 43, xúc xắc ra 5. (b) 3 thanh và 13 khối nhỏ, trong đó 10 khối màu trắng, và 5 khối nhỏ bị gạch chéo; dòng chữ ghi tách một chục, lấy đi 5.

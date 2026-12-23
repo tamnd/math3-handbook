@@ -70,14 +70,14 @@ $$ \sum_i a_i \mu(A_i) = \sum_{i, j} a_i \mu(A_i \cap B_j) = \sum_{i, j} b_j \mu
 :::
 
 ::: solution exr:lint-markov-square
-1. $\int_0^2 x^2 \, dx = \frac83$, và $m\{x^2 \ge t\} = m([\sqrt t, 2]) = 2 - \sqrt t$ với $0 \le t \le 4$. Tại $t = 1$ giá trị chính xác là $1$ và chặn là $\frac83$. Tại $t = 3$ giá trị chính xác là $2 - \sqrt3 \approx 0.268$ và chặn là $\frac89 \approx 0.889$.
+1. $\int_0^2 x^2 \, dx = \frac83$, và $m\{x^2 \ge t\} = m([\sqrt t, 2]) = 2 - \sqrt t$ với $0 \le t \le 4$. Tại $t = 1$ giá trị chính xác là $1$ và cận là $\frac83$. Tại $t = 3$ giá trị chính xác là $2 - \sqrt3 \approx 0.268$ và cận là $\frac89 \approx 0.889$.
 2. Đặt $h = g - t \mathbf{1}_{\{g \ge t\}} \ge 0$. Theo @thm:lint-additive, $\int g = \int h + t \mu\{g \ge t\}$, và mọi số hạng đều hữu hạn. Vậy đẳng thức xảy ra đúng khi $\int h = 0$, tức là $h = 0$ hầu khắp nơi theo @prop:lint-zero-ae. Mà $h = 0$ tại một điểm đúng khi $g = 0$ hoặc $g = t$ tại điểm đó.
 :::
 
 ::: solution exr:lint-inverse-sqrt
 Mỗi $s_n$ nhận hữu hạn giá trị, mỗi giá trị trên một hợp hữu hạn các khoảng và điểm, nên $s_n$ là hàm đơn giản. Các $s_n$ tăng tới $f$ tại mỗi điểm, với $f(0) = 0$. Trên $((k - 1)/2^n, k/2^n)$ giá trị là $(k/2^n)^{-1/2}$, nên với $N = 2^n$
 $$ \int s_n \, dm = \sum_{k=1}^N 2^{-n} (k/2^n)^{-1/2} = 2^{-n/2} \sum_{k=1}^N k^{-1/2} . $$
-Các chặn suy ra từ $\int_k^{k+1} x^{-1/2} \, dx \le k^{-1/2} \le \int_{k-1}^k x^{-1/2} \, dx$, bất đẳng thức thứ hai với $k \ge 2$. Chúng cho $2\sqrt{1 + 2^{-n}} - 2^{1 - n/2} \le \int s_n \le 2 - 2^{-n/2}$. Cả hai vế dần tới $2$, nên $\int f \, dm = 2$ theo @thm:lint-simple-increasing.
+Các cận suy ra từ $\int_k^{k+1} x^{-1/2} \, dx \le k^{-1/2} \le \int_{k-1}^k x^{-1/2} \, dx$, bất đẳng thức thứ hai với $k \ge 2$. Chúng cho $2\sqrt{1 + 2^{-n}} - 2^{1 - n/2} \le \int s_n \le 2 - 2^{-n/2}$. Cả hai vế dần tới $2$, nên $\int f \, dm = 2$ theo @thm:lint-simple-increasing.
 :::
 
 ::: solution exr:lint-dirichlet

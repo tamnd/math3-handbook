@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.79pt" height="85.67pt" viewBox="0 0 294.79 85.67">
 <!-- figure s2-break-game from figs/S2/s2-break-game.py, function game; fig:break-game -->
-<metadata id="m3-figure">{"name": "s2-break-game", "source": "figs/S2/s2-break-game.py", "function": "game", "labels": ["fig:break-game"], "sha256": "e35e7a9ae62b0dd482423787f904c7d7a47c6ad675b718b3f0fde62f4fff4938"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-game", "source": "figs/S2/s2-break-game.py", "function": "game", "labels": ["fig:break-game"], "sha256": "080432d2f19df3591f303e5b330ade580c157382c8ea64b3e8b82e1039e3a5d2", "alt": "(a) 4 rods and 3 small cubes, and a die showing 5 dots; the label says 43, and the die shows 5. (b) 3 rods and 13 small cubes, 10 of them white, with 5 small cubes crossed out; the label says break a ten, take 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

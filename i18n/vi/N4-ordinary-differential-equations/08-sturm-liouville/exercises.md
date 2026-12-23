@@ -58,7 +58,7 @@ Xét $y'' + (1 + t) y = 0$ trên $[0, 10]$, như trong @fig:strm-interlace.
 
 1. Chứng minh rằng các không điểm liên tiếp của một nghiệm $y \ne 0$ cách nhau một khoảng nằm giữa $\frac{\pi}{\sqrt{11}}$ và $\pi$.
 2. Suy ra rằng mọi nghiệm $y \ne 0$ có ít nhất $3$ và nhiều nhất $11$ không điểm trong $[0, 10]$.
-3. Chia $[0, 10]$ thành $[0, 5]$ và $[5, 10]$ và cải thiện cả hai chặn.
+3. Chia $[0, 10]$ thành $[0, 5]$ và $[5, 10]$ và cải thiện cả hai cận.
 4. Trên một khoảng ngắn gần $t$, các không điểm cách nhau khoảng $\pi / \sqrt{1 + t}$. Ước lượng số không điểm trong $(0, 10]$ bằng $\frac{1}{\pi} \int_0^{10} \sqrt{1 + t} \, dt$, và so sánh với $7$ không điểm của $u$ trong @fig:strm-interlace.
 :::
 
@@ -83,7 +83,7 @@ Cho $0 \le \alpha \le \frac{\pi}{2}$ và $\frac{\pi}{2} \le \beta \le \pi$ trong
 
 1. Nhân $L y = \lambda w y$ với $y$, lấy tích phân từng phần, và chứng minh rằng mọi trị riêng thỏa $\lambda \ge \min_{[a, b]} q / w$.
 2. Suy ra rằng mọi trị riêng đều dương khi $q \ge 0$ và bài toán không phải là bài toán Neumann với $q = 0$.
-3. Chứng minh bằng một ví dụ rằng chặn này không còn đúng khi $\beta < \frac{\pi}{2}$: tìm một trị riêng âm của $-y'' = \lambda y$ trên $[0, 1]$ với $y(0) = 0$ và $y'(1) = 2 y(1)$.
+3. Chứng minh bằng một ví dụ rằng cận này không còn đúng khi $\beta < \frac{\pi}{2}$: tìm một trị riêng âm của $-y'' = \lambda y$ trên $[0, 1]$ với $y(0) = 0$ và $y'(1) = 2 y(1)$.
 :::
 
 ::: exercise exr:strm-compute {level=2 compute=true}
@@ -117,7 +117,7 @@ Cho $p$ và $w$ thuộc lớp $C^2$ với $p, w > 0$ trên $[a, b]$. Đặt $s(t
 1. Chứng minh rằng $-(p y')' + q y = \lambda w y$ trở thành $-u_{ss} + \tilde q \, u = \lambda u$ trên $[0, \ell]$ với $\tilde q = \frac{q}{w} + \frac{1}{m} \frac{d^2 m}{d s^2}$, và các điều kiện Dirichlet vẫn là các điều kiện Dirichlet.
 2. Cho $|\tilde q| \le C$. Dùng @lem:strm-angle-comparison với các hệ số hằng $\lambda - C$ và $\lambda + C$ để chứng minh rằng với các điều kiện Dirichlet
 $$ \Big( \frac{k\pi}{\ell} \Big)^2 - C \le \lambda_k \le \Big( \frac{k\pi}{\ell} \Big)^2 + C . $$
-3. Suy ra @eq:strm-weyl, và kiểm tra các chặn cho sợi dây của @ex:strm-euler, trong đó $\tilde q$ là hằng số.
+3. Suy ra @eq:strm-weyl, và kiểm tra các cận cho sợi dây của @ex:strm-euler, trong đó $\tilde q$ là hằng số.
 :::
 
 ::: exercise exr:strm-green-sum {level=3}

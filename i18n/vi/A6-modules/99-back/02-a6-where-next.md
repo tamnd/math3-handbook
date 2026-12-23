@@ -18,7 +18,7 @@ Chương 7 đã địa phương hóa các môđun và Chương 12 đã chứng m
 
 ## A9 Đại số Lie
 
-Một đại số Lie tác động lên một môđun, và các môđun của nó là các môđun của một vành, đại số bao phổ dụng của nó, vốn là một thương của đại số tensor của Chương 8. A9 chứng minh định lý Weyl rằng mọi môđun hữu hạn chiều của một đại số Lie nửa đơn trên $\mathbb{C}$ đều nửa đơn, theo nghĩa của Chương 10. Nó chứng minh định lý của Poincaré, Birkhoff và Witt, định lý cho một cơ sở của đại số bao như Chương 8 đã cho một cơ sở của đại số đối xứng. Nó cũng phân loại các môđun đơn theo trọng số cao nhất của chúng.
+Một đại số Lie tác động lên một môđun, và các môđun của nó là các môđun của một vành, đại số bao phổ dụng của nó, vốn là một thương của đại số tensor của Chương 8. A9 chứng minh định lý Weyl rằng mọi môđun hữu hạn chiều của một đại số Lie nửa đơn trên $\mathbb{C}$ đều nửa đơn, theo nghĩa của Chương 10. Nó chứng minh định lý của Poincaré, Birkhoff và Witt, định lý cho một cơ sở của đại số bao như Chương 8 đã cho một cơ sở của đại số đối xứng. Nó cũng phân loại các môđun đơn theo trọng cao nhất của chúng.
 
 ## A10 Đại số đồng điều
 

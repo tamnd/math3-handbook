@@ -15,3 +15,10 @@
 'notebook': 'vở'
 'undo + 4': 'gỡ + 4'
 'undo $\times$ 3': 'gỡ $\times$ 3'
+alt:
+  s8-mbx-wrap: 'Bên trái: ba hình vuông lồng nhau. Hình trong cùng là một ô trống, lớp giữa ghi nhân 3, lớp ngoài ghi +4, bên cạnh ghi = 19. Bên phải: 19, mũi tên trừ 4 (gỡ + 4) tới 15, rồi mũi tên chia 3 (gỡ nhân 3) tới số 5 được tô màu.'
+  s8-mbx-guess: '(a) Một bảng có các cột số đoán và kết quả: 5, 30, quá nhỏ; 10, 110, quá lớn; 8, 72, quá nhỏ; 9, 90, đúng, ở hàng được tô màu. (b) Một tia số từ 3 đến 11, các số đoán đánh số 1 đến 4 ở trên 5, 10, 8 và 9, có mũi tên đi từ số đoán này sang số đoán kế tiếp; 9 là một chấm tô kín.'
+  s8-mbx-card: Ba hình chữ nhật vẽ trên lưới ô vuông 1 cm. (a) 4 cm và 7 cm, bên dưới ghi 4 nhân 7 = 28. (b) 6 cm và 9 cm, ghi 6 nhân 9 = 54. (c) 5 cm và 8 cm, tô màu đậm hơn, ghi 5 nhân 8 = 40.
+  s8-mbx-story: 'Một đoạn thẳng gồm bốn phần dưới dấu ngoặc ghi tất cả 11. Ba phần đầu là các phần ô trống nét đứt bằng nhau, mỗi phần ghi bút. Phần cuối ngắn hơn là 2, ghi vở. Bên phải: 3 nhân ô trống + 2 = 11.'
+  s8-mbx-game: 'Hàng trên, từ trái sang phải: Tớ nghĩ một số, một tấm thẻ có dấu chấm hỏi; Tớ nhân đôi nó, nhân 2; Tớ cộng 5, +5; Tớ được 31, một tấm thẻ 31. Hàng dưới, Ben làm ngược, từ phải sang trái: 31, mũi tên trừ 5 tới 26, mũi tên chia 2 tới 13.'
+  s8-mbx-practice: 'Ba cân đĩa thăng bằng, từ (a) đến (c), mỗi túi ghi dấu chấm hỏi. (a) Bên trái: 2 túi và 3 khối lập phương; bên phải: 11 khối lập phương. (b) Bên trái: 4 túi và 2 khối lập phương; bên phải: 1 túi và 17 khối lập phương. (c) Bên trái: 3 túi và 5 khối lập phương; bên phải: 2 túi và 11 khối lập phương.'

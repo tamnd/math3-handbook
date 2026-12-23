@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-carry-columns", size=(1.6, 2.4))
+ALT = ("243 plus 152 written in columns, with the letters h, t and o over the three columns, and the answer 395 "
+       "under the line.")
+
+
+@figure("s2-carry-columns", size=(1.6, 2.4), alt=ALT)
 def written(c):
     kid(c)
     for name, got, want in (("ones", 3 + 2, 5), ("tens", 4 + 5, 9), ("hundreds", 2 + 1, 3)):

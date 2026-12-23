@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trên các số thực, một đa thức bậc $d$ có nhiều nhất $d$ nghiệm. Modulo một số nguyên tố, cùng chặn đó vẫn đúng, và sự kiện đơn giản này có những hệ quả mạnh. Modulo một hợp số thì nó sai.
+Trên các số thực, một đa thức bậc $d$ có nhiều nhất $d$ nghiệm. Modulo một số nguyên tố, cùng cận đó vẫn đúng, và sự kiện đơn giản này có những hệ quả mạnh. Modulo một hợp số thì nó sai.
 
 ::: definition def:zn-polynomial-congruence (Phương trình đồng dư đa thức)
 Cho $n \geq 2$ và cho $f(x) = c_d x^d + \dots + c_1 x + c_0$ có hệ số nguyên. Một **phương trình đồng dư đa thức** là một đồng dư thức $f(x) \equiv 0 \pmod n$. Các nghiệm modulo $n$ của nó là các lớp $x$ của $\mathbb{Z}/n\mathbb{Z}$ với $f(x) = 0$. Bậc của $f$ modulo $n$ là số $k$ lớn nhất với $n \nmid c_k$.
@@ -46,7 +46,7 @@ Các số hạng $x^{p-1}$ triệt tiêu nhau, nên $h$ có bậc nhiều nhất
 
 ## Định lý Wilson
 
-So sánh các số hạng tự do trong @prop:zn-fermat-factor: $-1 \equiv (-1)^{p-1} (p - 1)! \pmod p$. Với $p$ lẻ, $(-1)^{p-1} = 1$, và với $p = 2$ cả hai vế đều lẻ. Điều này cho **định lý Wilson**, cùng với chiều đảo của nó.
+So sánh các hạng tử tự do trong @prop:zn-fermat-factor: $-1 \equiv (-1)^{p-1} (p - 1)! \pmod p$. Với $p$ lẻ, $(-1)^{p-1} = 1$, và với $p = 2$ cả hai vế đều lẻ. Điều này cho **định lý Wilson**, cùng với chiều đảo của nó.
 
 ::: theorem thm:zn-wilson (Định lý Wilson)
 Một số nguyên $n \geq 2$ là số nguyên tố khi và chỉ khi $(n - 1)! \equiv -1 \pmod n$.

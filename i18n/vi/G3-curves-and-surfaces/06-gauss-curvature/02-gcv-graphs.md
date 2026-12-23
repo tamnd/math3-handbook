@@ -47,7 +47,7 @@ Cho $\mathbf{p}$ là một điểm của $S$, và cho $P = \mathbf{p} + T_{\math
 ::: proof
 Chọn tọa độ như trong @prop:gmap-height, với $\mathbf{p} = \mathbf{0}$, $T_{\mathbf{p}}S$ là mặt phẳng $xy$ và $\mathbf{N}(\mathbf{p}) = (0, 0, 1)$. Gần $\mathbf{p}$ mặt là một đồ thị $z = h(x, y)$ với $h(0, 0) = 0$ và $\nabla h(0, 0) = \mathbf{0}$. Một điểm $(x, y, h(x, y))$ nằm về phía của $\mathbf{N}(\mathbf{p})$ khi $h(x, y) > 0$. Theo @prop:gcv-graph, ma trận Hesse $\operatorname{Hess} h(0, 0)$ có định thức $K(\mathbf{p})$ và vết $2H(\mathbf{p})$.
 
-Nếu $K(\mathbf{p}) > 0$, cả hai trị riêng của ma trận Hesse cùng dấu, là dấu của $H(\mathbf{p})$. Vậy ma trận Hesse xác định dương khi $H(\mathbf{p}) > 0$, và $h$ có một cực tiểu địa phương chặt bằng $0$ tại gốc tọa độ theo @thm:second-derivative-test-rn. Khi đó $h > 0$ gần gốc tọa độ, trừ tại gốc tọa độ. Khi $H(\mathbf{p}) < 0$ ma trận Hesse xác định âm, và tương tự $h < 0$ gần gốc tọa độ.
+Nếu $K(\mathbf{p}) > 0$, cả hai trị riêng của ma trận Hesse cùng dấu, là dấu của $H(\mathbf{p})$. Vậy ma trận Hesse xác định dương khi $H(\mathbf{p}) > 0$, và $h$ có một cực tiểu địa phương ngặt bằng $0$ tại gốc tọa độ theo @thm:second-derivative-test-rn. Khi đó $h > 0$ gần gốc tọa độ, trừ tại gốc tọa độ. Khi $H(\mathbf{p}) < 0$ ma trận Hesse xác định âm, và tương tự $h < 0$ gần gốc tọa độ.
 
 Nếu $K(\mathbf{p}) < 0$, các trị riêng trái dấu và ma trận Hesse không xác định dấu. Theo phần 3 của @thm:second-derivative-test-rn có những hướng theo đó $h > 0$ và những hướng theo đó $h < 0$, tại các điểm gần gốc tọa độ bao nhiêu tùy ý.
 :::

@@ -56,14 +56,14 @@ Một hàm tử monoidal lỏng $(F, \varphi, \varphi_0)$ gửi một vật vị
 
 ## Đơn tử là vật vị nhóm
 
-Các tự hàm tử $[\mathcal{C}, \mathcal{C}]$ với $F \otimes G = F \circ G$ lập thành một phạm trù monoidal chặt (@sec:mcc-monoidal). Một vật vị nhóm trong đó là một hàm tử $T \colon \mathcal{C} \to \mathcal{C}$ cùng các phép biến đổi tự nhiên $\mu \colon T \circ T \Rightarrow T$ và $\eta \colon 1_{\mathcal{C}} \Rightarrow T$.
+Các tự hàm tử $[\mathcal{C}, \mathcal{C}]$ với $F \otimes G = F \circ G$ lập thành một phạm trù monoidal ngặt (@sec:mcc-monoidal). Một vật vị nhóm trong đó là một hàm tử $T \colon \mathcal{C} \to \mathcal{C}$ cùng các phép biến đổi tự nhiên $\mu \colon T \circ T \Rightarrow T$ và $\eta \colon 1_{\mathcal{C}} \Rightarrow T$.
 
 ::: theorem thm:mcc-endofunctor-monads (Đơn tử là vật vị nhóm)
 Cho $\mathcal{C}$ là một phạm trù. Một bộ ba $(T, \eta, \mu)$ là một đơn tử trên $\mathcal{C}$ (@def:mnd-monad) đúng khi $(T, \mu, \eta)$ là một vật vị nhóm của $([\mathcal{C}, \mathcal{C}], \circ, 1_{\mathcal{C}})$.
 :::
 
 ::: proof
-Phạm trù monoidal này chặt, nên $\alpha$, $\lambda$ và $\rho$ là các cấu xạ đồng nhất. Tích của các cấu xạ là hợp thành ngang, với $(\theta \ast \psi)_X = F'(\psi_X) \circ \theta_{G(X)}$ cho $\theta \colon F \Rightarrow F'$ và $\psi \colon G \Rightarrow G'$ (@def:fnt-horizontal). Vậy
+Phạm trù monoidal này ngặt, nên $\alpha$, $\lambda$ và $\rho$ là các cấu xạ đồng nhất. Tích của các cấu xạ là hợp thành ngang, với $(\theta \ast \psi)_X = F'(\psi_X) \circ \theta_{G(X)}$ cho $\theta \colon F \Rightarrow F'$ và $\psi \colon G \Rightarrow G'$ (@def:fnt-horizontal). Vậy
 $$ (\mu \otimes 1_T)_X = T(1_{T(X)}) \circ \mu_{T(X)} = \mu_{T(X)} , \qquad (1_T \otimes \mu)_X = T(\mu_X) . $$
 Tương tự, $(\eta \otimes 1_T)_X = \eta_{T(X)}$ và $(1_T \otimes \eta)_X = T(\eta_X)$. Tại vật $X$, ba đẳng thức của @def:mcc-monoid-object trở thành
 $$ \mu_X \circ \mu_{T(X)} = \mu_X \circ T(\mu_X) , \qquad \mu_X \circ \eta_{T(X)} = 1_{T(X)} , \qquad \mu_X \circ T(\eta_X) = 1_{T(X)} , $$

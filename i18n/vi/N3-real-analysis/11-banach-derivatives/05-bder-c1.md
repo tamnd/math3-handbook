@@ -48,25 +48,25 @@ $$ \lVert f(a + h) - f(a) - G(a) h \rVert = \lVert \varphi(1) - \varphi(0) \rVer
 
 Điều này cho một phép thử thực hành. Để chứng minh một ánh xạ thuộc lớp $C^1$, hãy tính các đạo hàm theo hướng, kiểm tra rằng chúng tạo thành một ánh xạ tuyến tính bị chặn, và kiểm tra rằng ánh xạ này phụ thuộc liên tục vào điểm. Không cần chặn phần dư. Với các ánh xạ trên $\mathbb{R}^n$, một phép thử yếu hơn là đủ: N2 chứng minh rằng các đạo hàm riêng liên tục cho một ánh xạ lớp $C^1$.
 
-## Đạo hàm chặt
+## Đạo hàm ngặt
 
 Định lý hàm ngược dùng một hệ quả của $C^1$: ánh xạ tuyến tính $Df(a)$ xấp xỉ các hiệu $f(x) - f(x')$ với mọi cặp điểm gần $a$, không chỉ với các cặp có $x' = a$.
 
-::: definition def:bder-strict (Đạo hàm chặt)
-Một ánh xạ $f \colon U \to Y$ có **đạo hàm chặt** $A \in L(X, Y)$ tại $a \in U$ khi
+::: definition def:bder-strict (Đạo hàm ngặt)
+Một ánh xạ $f \colon U \to Y$ có **đạo hàm ngặt** $A \in L(X, Y)$ tại $a \in U$ khi
 $$ \lim_{\substack{x, x' \to a \\ x \ne x'}} \frac{\lVert f(x) - f(x') - A (x - x') \rVert}{\lVert x - x' \rVert} = 0 . $$ {#eq:bder-strict}
-Khi đó ta nói rằng $f$ khả vi chặt tại $a$.
+Khi đó ta nói rằng $f$ khả vi ngặt tại $a$.
 :::
 
 ::: lean def:bder-strict
 :::
 
-Với $x' = a$, @eq:bder-strict chính là @eq:bder-frechet, nên một đạo hàm chặt là một đạo hàm Fréchet. Chiều ngược lại không đúng. Hàm $f(x) = x^2 \sin(1/x)$ với $f(0) = 0$ có $f'(0) = 0$, vì $|f(x)| \le x^2$. Lấy $x_n = 1/(2\pi n)$ và $x_n' = 1/(2\pi n + \pi/2)$. Khi đó $f(x_n) = 0$ và $f(x_n') = x_n'^2$, và
+Với $x' = a$, @eq:bder-strict chính là @eq:bder-frechet, nên một đạo hàm ngặt là một đạo hàm Fréchet. Chiều ngược lại không đúng. Hàm $f(x) = x^2 \sin(1/x)$ với $f(0) = 0$ có $f'(0) = 0$, vì $|f(x)| \le x^2$. Lấy $x_n = 1/(2\pi n)$ và $x_n' = 1/(2\pi n + \pi/2)$. Khi đó $f(x_n) = 0$ và $f(x_n') = x_n'^2$, và
 $$ \frac{f(x_n) - f(x_n')}{x_n - x_n'} = -\frac{x_n'^2}{x_n - x_n'} = -\frac{2\pi n}{(2\pi n + \pi/2)(\pi/2)} \to -\frac{2}{\pi} . $$
-Các hệ số góc của cát tuyến gần $0$ không tiến tới $f'(0) = 0$, nên $f$ không khả vi chặt tại $0$. Một đạo hàm chặt có ý nghĩa đối với tính đơn ánh. Hàm $x + 2 x^2 \sin(1/x)$ có đạo hàm $1$ tại $0$, nhưng nó không là đơn ánh trên bất kỳ khoảng nào quanh $0$ (@exr:bder-strict-needed).
+Các hệ số góc của cát tuyến gần $0$ không tiến tới $f'(0) = 0$, nên $f$ không khả vi ngặt tại $0$. Một đạo hàm ngặt có ý nghĩa đối với tính đơn ánh. Hàm $x + 2 x^2 \sin(1/x)$ có đạo hàm $1$ tại $0$, nhưng nó không là đơn ánh trên bất kỳ khoảng nào quanh $0$ (@exr:bder-strict-needed).
 
-::: proposition prop:bder-c1-strict (Ánh xạ lớp $C^1$ khả vi chặt)
-Cho $f \colon U \to Y$ là một ánh xạ lớp $C^1$, và cho $a \in U$. Khi đó $f$ khả vi chặt tại $a$ với đạo hàm chặt $Df(a)$. Hơn nữa, với mỗi $\varepsilon > 0$ có $\delta > 0$ với
+::: proposition prop:bder-c1-strict (Ánh xạ lớp $C^1$ khả vi ngặt)
+Cho $f \colon U \to Y$ là một ánh xạ lớp $C^1$, và cho $a \in U$. Khi đó $f$ khả vi ngặt tại $a$ với đạo hàm ngặt $Df(a)$. Hơn nữa, với mỗi $\varepsilon > 0$ có $\delta > 0$ với
 $$ \lVert f(x) - f(x') \rVert \le (\lVert Df(a) \rVert + \varepsilon) \lVert x - x' \rVert \qquad \text{với } x, x' \in B(a, \delta) . $$
 :::
 
@@ -79,10 +79,10 @@ $$ \lVert f(x) - f(x') - Df(a)(x - x') \rVert \le \varepsilon \lVert x - x' \rVe
 ::: lean prop:bder-c1-strict
 :::
 
-Ước lượng trong chứng minh là dạng mà định lý hàm ngược dùng giả thiết. Mathlib phát biểu định lý hàm ngược của nó cho các ánh xạ có đạo hàm chặt, một giả thiết yếu hơn $C^1$.
+Ước lượng trong chứng minh là dạng mà định lý hàm ngược dùng giả thiết. Mathlib phát biểu định lý hàm ngược của nó cho các ánh xạ có đạo hàm ngặt, một giả thiết yếu hơn $C^1$.
 
 ::: check chk:bder-c1
-1. Chứng minh rằng $f(x) = x |x|$ thuộc lớp $C^1$ trên $\mathbb{R}$, và tìm đạo hàm chặt của nó tại $0$.
+1. Chứng minh rằng $f(x) = x |x|$ thuộc lớp $C^1$ trên $\mathbb{R}$, và tìm đạo hàm ngặt của nó tại $0$.
 2. Đặt $F(f) = \int_0^1 f^2$ trên $C[0, 1]$. Chứng minh rằng $\lVert DF(f) - DF(g) \rVert = 2 \lVert f - g \rVert_1$.
-3. Cho $f$ khả vi chặt tại $a$ với $Df(a) = 0$. Chứng minh rằng với mỗi $\varepsilon > 0$, ánh xạ $f$ là Lipschitz với hằng số $\varepsilon$ trên một hình cầu quanh $a$.
+3. Cho $f$ khả vi ngặt tại $a$ với $Df(a) = 0$. Chứng minh rằng với mỗi $\varepsilon > 0$, ánh xạ $f$ là Lipschitz với hằng số $\varepsilon$ trên một hình cầu quanh $a$.
 :::

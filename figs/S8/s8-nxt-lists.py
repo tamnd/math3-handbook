@@ -12,7 +12,11 @@ from mhb.figlib.school import jumps, kid
 from s8kit_nxt import DAYS, arc_label, check
 
 
-@figure("s8-nxt-week", size=(FULL, 1.0))
+ALT_NXT_WEEK = ("A strip of 15 days, Mon, Tue, Wed and so on, with numbers under them: today, then 1 to 14. The "
+                "three Mondays, at today, 7 and 14, are tinted.")
+
+
+@figure("s8-nxt-week", size=(FULL, 1.0), alt=ALT_NXT_WEEK)
 def week(c):
     kid(c)
     w, h = 0.66, 0.62
@@ -29,7 +33,11 @@ def week(c):
 LAN = [5 + 3 * k for k in range(5)]
 
 
-@figure("s8-nxt-hops", size=(FULL, 1.2))
+ALT_NXT_HOPS = ("A number line from 0 to 20. Four hops, each labelled +3, go from 5 to 8, 8 to 11, 11 to 14 and 14 "
+                "to 17, with dots at 5, 8, 11, 14 and 17.")
+
+
+@figure("s8-nxt-hops", size=(FULL, 1.2), alt=ALT_NXT_HOPS)
 def hops(c):
     kid(c)
     u = 0.5
@@ -53,7 +61,12 @@ def gap_row(c, nums, y, u=1.15):
     return [b - a for a, b in zip(nums, nums[1:])]
 
 
-@figure("s8-nxt-gaps", size=(FULL, 1.3), panels=2, ratios=(1, 1.2))
+ALT_NXT_GAPS = ("Numbers on cards in two rows, with curved links under each pair of neighbours. (a) Equal gaps: 12, "
+                "19, 26, 33, with +7, +7, +7 under the links. (b) Gaps that grow: 1, 3, 6, 10, 15, with +2, +3, +4, "
+                "+5 under the links.")
+
+
+@figure("s8-nxt-gaps", size=(FULL, 1.3), panels=2, ratios=(1, 1.2), alt=ALT_NXT_GAPS)
 def gaps(a, b):
     kid(a)
     check("equal gaps", gap_row(a, [12, 19, 26, 33], 0), [7, 7, 7])

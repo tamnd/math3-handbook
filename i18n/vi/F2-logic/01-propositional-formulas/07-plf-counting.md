@@ -25,10 +25,10 @@ Tập $\{0, 1\}^n$ có $2^n$ phần tử. Một hàm từ tập đó vào $\{0, 
 
 Với $n = 1$, có 4 hàm chân trị: các hằng 0 và 1, hàm đồng nhất, và phép phủ định. Chúng thuộc về $\bot$, $\neg \bot$, $p$ và $\neg p$. Với $n = 2$, có 16 hàm, trong đó có các hàm của $\wedge$, $\vee$, $\to$ và $\leftrightarrow$, và hàm “không phải cả hai”, mà F1 đã gặp dưới tên NAND. Chương 2 chứng minh rằng mọi hàm chân trị là hàm của một công thức nào đó, nên số lớp đúng bằng $2^{2^n}$.
 
-@fig:plf-truth-function-growth so sánh hai số đếm trên một thang logarit. Số dòng tăng như $2^n$, là một đường thẳng trên thang đó. Số hàm chân trị tăng như $2^{2^n}$, mà bản thân nó tăng theo hàm mũ trên thang đó: với $n = 5$, có hơn bốn tỷ hàm chân trị, mỗi hàm có một bảng chỉ gồm 32 dòng.
+@fig:plf-truth-function-growth so sánh hai số đếm trên một thang lôgarit. Số dòng tăng như $2^n$, là một đường thẳng trên thang đó. Số hàm chân trị tăng như $2^{2^n}$, mà bản thân nó tăng theo hàm mũ trên thang đó: với $n = 5$, có hơn bốn tỷ hàm chân trị, mỗi hàm có một bảng chỉ gồm 32 dòng.
 
 ::: figure fig:plf-truth-function-growth {fig=f2-plf-truth-function-growth width=0.5}
-Số dòng $2^n$ của một bảng chân trị, và số hàm chân trị $2^{2^n}$, với $n = 1, \dots, 5$, trên một thang logarit.
+Số dòng $2^n$ của một bảng chân trị, và số hàm chân trị $2^{2^n}$, với $n = 1, \dots, 5$, trên một thang lôgarit.
 :::
 
 ## Đếm công thức

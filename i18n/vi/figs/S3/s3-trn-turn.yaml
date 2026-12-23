@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-trn-turn.py in Vietnamese.
 '(a)~3 rows of 7': '(a)~3 hàng, mỗi hàng 7'
 '(b)~7 rows of 3': '(b)~7 hàng, mỗi hàng 3'
+alt:
+  s3-trn-turn: '(a) 3 hàng, mỗi hàng 7: một mảng vật để đếm nằm ngang trong khung. (b) 7 hàng, mỗi hàng 3: cũng các vật đó trong một khung đứng, cao và hẹp.'

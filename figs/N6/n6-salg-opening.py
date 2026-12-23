@@ -32,9 +32,9 @@ assert len(EDGES) == 12
 DOTS = {1: (0.0, 0.6), 2: (0.5, 1.0), 3: (0.3, 0.1), 4: (1.3, 0.8), 5: (1.6, 0.2), 6: (2.4, 1.0), 7: (2.9, 0.5),
         8: (2.5, 0.0)}
 BOX = {"A": (-0.35, -0.3, 0.85, 1.35), "B": (1.0, -0.15, 1.95, 1.15), "C": (2.1, -0.35, 3.25, 1.35)}
-ALT = ("Left: eight numbered dots in three shaded groups A, B and C. Right: a diagram of eight sets joined by "
-       "lines, from the empty set at the bottom through A, B, C and their unions in pairs to the whole set at the "
-       "top.")
+ALT = ("(a) Rounded boxes A with the points 1, 2, 3, B with 4, 5, and C with 6, 7, 8. (b) A cube-shaped diagram: "
+       "the empty set at the bottom, A, B, C above it, then A union B, A union C, B union C, and X at the top, "
+       "joined by lines.")
 
 
 OPTS = dict(size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="equal", ratios=(1.0, 1.0), alt=ALT)

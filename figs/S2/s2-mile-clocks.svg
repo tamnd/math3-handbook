@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.48pt" height="133.68pt" viewBox="0 0 276.48 133.68">
 <!-- figure s2-mile-clocks from figs/S2/s2-mile-clocks.py, function clocks; fig:s2-mile-clocks -->
-<metadata id="m3-figure">{"name": "s2-mile-clocks", "source": "figs/S2/s2-mile-clocks.py", "function": "clocks", "labels": ["fig:s2-mile-clocks"], "sha256": "2b5d5be3c2cf1dc4029af6f4e18eac6b8854104f1b97ab49899d2e8f0aa1a03d"}</metadata>
+<metadata id="m3-figure">{"name": "s2-mile-clocks", "source": "figs/S2/s2-mile-clocks.py", "function": "clocks", "labels": ["fig:s2-mile-clocks"], "sha256": "b4bd66c3bf03d07ce5b72667166e98af46d4d3c27d6b7e129935c52f1667dfee", "alt": "Two clock faces with the numbers 1 to 12. (a) The long hand points to the 9, and the short hand is three quarters of the way from the 3 to the 4. (b) The long hand points to the 2, and the short hand is just past the 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -48,7 +48,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 0.07 0 L 134 0 L 134 133.36 L 0.07 133.36 Z M 0.07 0 "/>
+<path clip-rule="nonzero" d="M 0.07 0 L 134 0 L 134 133 L 0.07 133 Z M 0.07 0 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 0.07 70 L 28 70 L 28 97 L 0.07 97 Z M 0.07 70 "/>
@@ -63,10 +63,10 @@
 <path clip-rule="nonzero" d="M 0.07 19 L 28 19 L 28 46 L 0.07 46 Z M 0.07 19 "/>
 </clipPath>
 <clipPath id="clip-5">
-<path clip-rule="nonzero" d="M 142 0 L 275.89 0 L 275.89 133.36 L 142 133.36 Z M 142 0 "/>
+<path clip-rule="nonzero" d="M 142 0 L 275.89 0 L 275.89 133 L 142 133 Z M 142 0 "/>
 </clipPath>
 <clipPath id="clip-6">
-<path clip-rule="nonzero" d="M 247 19 L 275.89 19 L 275.89 46 L 247 46 Z M 247 19 "/>
+<path clip-rule="nonzero" d="M 248 19 L 275.89 19 L 275.89 46 L 248 46 Z M 248 19 "/>
 </clipPath>
 <clipPath id="clip-7">
 <path clip-rule="nonzero" d="M 264 48 L 275.89 48 L 275.89 57 L 264 57 Z M 264 48 "/>
@@ -75,7 +75,7 @@
 <path clip-rule="nonzero" d="M 264 59 L 275.89 59 L 275.89 68 L 264 68 Z M 264 59 "/>
 </clipPath>
 <clipPath id="clip-9">
-<path clip-rule="nonzero" d="M 247 70 L 275.89 70 L 275.89 97 L 247 97 Z M 247 70 "/>
+<path clip-rule="nonzero" d="M 248 70 L 275.89 70 L 275.89 97 L 248 97 Z M 248 70 "/>
 </clipPath>
 </defs>
 <path fill="#ffffff" d="M 113.38 58 C 113.38 27.45 88.62 2.69 58.07 2.69 C 27.52 2.69 2.75 27.45 2.75 58 C 2.75 88.55 27.52 113.31 58.07 113.31 C 88.62 113.31 113.38 88.55 113.38 58 Z M 113.38 58 "/>

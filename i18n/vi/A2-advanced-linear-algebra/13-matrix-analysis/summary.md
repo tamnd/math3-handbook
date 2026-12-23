@@ -14,7 +14,7 @@ reviewed_by: ""
 - Các trị riêng nằm trong hợp của các đĩa Gershgorin, và một nhóm $k$ đĩa tách rời khỏi các đĩa khác chứa $k$ trị riêng (@thm:man-gershgorin). Một ma trận trội đường chéo ngặt là khả nghịch (@cor:man-diagonally-dominant).
 - Với $A = V \Lambda V^{-1}$, các trị riêng của $A + E$ nằm trong phạm vi $\kappa(V) \lVert E \rVert$ quanh các trị riêng của $A$ (@prop:man-bauer-fike). Một ma trận chuẩn tắc có $\kappa_2(V) = 1$.
 - Với một ma trận Hermite, $\lambda_k$ là một max-min của thương Rayleigh (@thm:man-courant-fischer). Vậy mỗi trị riêng di chuyển không quá $\lVert E \rVert_2$ (@cor:man-weyl), và các trị riêng của một ma trận con chính xen kẽ với các trị riêng của $A$ (@cor:man-interlacing).
-- Một ma trận không âm bất khả quy có một trị riêng đơn $r = \rho(A) > 0$, nghiệm Perron, với một vectơ riêng dương, và với một ma trận nguyên thủy, mọi trị riêng khác có độ lớn nhỏ hơn (@thm:man-perron-frobenius). Các chặn Collatz và Wielandt đặt $r$ giữa tổng hàng nhỏ nhất và tổng hàng lớn nhất (@cor:man-collatz-wielandt).
+- Một ma trận không âm bất khả quy có một trị riêng đơn $r = \rho(A) > 0$, nghiệm Perron, với một vectơ riêng dương, và với một ma trận nguyên thủy, mọi trị riêng khác có độ lớn nhỏ hơn (@thm:man-perron-frobenius). Các cận Collatz và Wielandt đặt $r$ giữa tổng hàng nhỏ nhất và tổng hàng lớn nhất (@cor:man-collatz-wielandt).
 - Một xích Markov nguyên thủy tiến tới trạng thái dừng của nó như $\gamma^k$, trong đó $\gamma$ là độ lớn lớn thứ hai của một trị riêng (@thm:man-markov-rate).
 
 ## Ký hiệu

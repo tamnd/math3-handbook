@@ -14,7 +14,11 @@ U = 0.12
 H = 0.6
 
 
-@figure("s2-bar-more-together", size=(WIDE, 1.6))
+ALT = ("Lan's bar shows 36. Under it, Ben's bar has a part just as long, also 36, and then a part 18. A brace on "
+       "the right goes round both bars and has a question mark.")
+
+
+@figure("s2-bar-more-together", size=(WIDE, 1.6), alt=ALT)
 def together(c):
     kid(c)
     check("Ben", BEN, 54)

@@ -18,7 +18,11 @@ def book(c, p, half, i):
     c.segment((x - 0.09, y - 0.2), (x - 0.09, y + 0.2), color="ink", width=0.3)
 
 
-@figure("s2-graph-books", size=(FULL, 2.6))
+ALT = ("A picture graph titled Books we read this week, with one row for each day and a small book picture for each "
+       "book: Monday 4 books, Tuesday 6, Wednesday 3, Thursday 7 and Friday 5.")
+
+
+@figure("s2-graph-books", size=(FULL, 2.6), alt=ALT)
 def books(c):
     kid(c)
     check("total", sum(k for _, k in ROWS), 25)

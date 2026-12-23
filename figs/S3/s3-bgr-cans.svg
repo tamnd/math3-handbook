@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="138.65pt" height="171.94pt" viewBox="0 0 138.65 171.94">
 <!-- figure s3-bgr-cans from figs/S3/s3-bgr-cans.py, function cans; fig:bgr-cans -->
-<metadata id="m3-figure">{"name": "s3-bgr-cans", "source": "figs/S3/s3-bgr-cans.py", "function": "cans", "labels": ["fig:bgr-cans"], "sha256": "ec88b6bc7c16351fb041e0f1ff8edc230316fbb21de6b3135b3e6610b044406e"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-cans", "source": "figs/S3/s3-bgr-cans.py", "function": "cans", "labels": ["fig:bgr-cans"], "sha256": "c9e2cacb546b17828f165148e68f27e0cfbbb8ee04868a7c65de03037e342c8c", "alt": "A bar graph on squared paper titled Cans we collected. The scale on the left goes from 0 to 50 in fives, one square for each 5. The bars for 3A, 3B, 3C and 3D reach 35, 50, 20 and 45, so they are 7, 10, 4 and 9 squares tall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

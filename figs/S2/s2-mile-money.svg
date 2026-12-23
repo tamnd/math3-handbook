@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="54.33pt" viewBox="0 0 377.76 54.33">
 <!-- figure s2-mile-money from figs/S2/s2-mile-money.py, function money; fig:s2-mile-money -->
-<metadata id="m3-figure">{"name": "s2-mile-money", "source": "figs/S2/s2-mile-money.py", "function": "money", "labels": ["fig:s2-mile-money"], "sha256": "21fcd75a17ca37feeca57002010d380e6303a38af0193040dcb0478dea22bda6"}</metadata>
+<metadata id="m3-figure">{"name": "s2-mile-money", "source": "figs/S2/s2-mile-money.py", "function": "money", "labels": ["fig:s2-mile-money"], "sha256": "c21b9f29a0b66e2dbd5ef7661a7c56cd496749c9ff05932fe9885af5b6ecbb1e", "alt": "A row of money from the biggest to the smallest: a 50 note, a 20 note, and the coins 10, 5, 2 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

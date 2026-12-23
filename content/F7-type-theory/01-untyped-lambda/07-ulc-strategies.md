@@ -80,7 +80,7 @@ We do not prove this theorem here. The usual proof goes through the standardizat
 `ExampleReduce_twenty` runs both strategies on twenty terms, with at most $50$ steps. The table gives the number of steps of normal order (NO) and of applicative order (AO), with a dash when there is no normal form within $50$ steps, and the normal form. Here $B = \lambda x.\lambda y.\lambda z.x(y z)$ and $Y = \lambda f.(\lambda x.f(x x))(\lambda x.f(x x))$, with $I$, $K$ and $S$ as in @sec:ulc-beta-eta.
 
 | | Term | NO | AO | Normal form |
-|---|---|---|---|---|
+|---|-----------|---|---|-----------|
 | 1 | $(\lambda x.x x)((\lambda y.y)z)$ | 3 | 2 | $z z$ |
 | 2 | $(\lambda x.x((\lambda y.y)x))((\lambda z.z)w)$ | 4 | 3 | $w w$ |
 | 3 | $(\lambda x.y)\,\Omega$ | 1 | - | $y$ |

@@ -10,13 +10,13 @@ Ta trở lại với thí nghiệm thứ hai của @sec:ramk-opening. Câu hỏi
 
 ## Một cách đếm
 
-Biệt thức của $x^3 - 2$ là $-108$, nên mọi số nguyên tố khác $2$ và $3$ không rẽ nhánh trong $L = \mathbb{Q}(\sqrt[3]{2}, \omega)$, và lớp Frobenius của nó là một trong ba lớp của $S_3$. Theo @prop:ramk-cycles, lớp này xác định dạng phân rã trong $K = \mathbb{Q}(\sqrt[3]{2})$. Có $1227$ số nguyên tố như thế nhỏ hơn $10000$, và @alg:ramk-frobenius đếm chúng.
+Biệt thức của $x^3 - 2$ là $-108$, nên mọi số nguyên tố khác $2$ và $3$ không phân nhánh trong $L = \mathbb{Q}(\sqrt[3]{2}, \omega)$, và lớp Frobenius của nó là một trong ba lớp của $S_3$. Theo @prop:ramk-cycles, lớp này xác định dạng phân rã trong $K = \mathbb{Q}(\sqrt[3]{2})$. Có $1227$ số nguyên tố như thế nhỏ hơn $10000$, và @alg:ramk-frobenius đếm chúng.
 
 | dạng trong $K$ | lớp Frobenius | số nguyên tố nhỏ hơn 10000 | tỉ lệ | cỡ của lớp chia cho 6 |
 | --- | --- | --- | --- | --- |
 | phân rã hoàn toàn | phần tử đơn vị | 200 | 0.1630 | 0.1667 |
 | các chuẩn $p$ và $p^2$ | 3 chuyển vị | 616 | 0.5020 | 0.5000 |
-| quán tính | 2 chu trình độ dài 3 | 411 | 0.3350 | 0.3333 |
+| trơ | 2 chu trình độ dài 3 | 411 | 0.3350 | 0.3333 |
 
 Các tỉ lệ gần với $\frac16$, $\frac12$ và $\frac13$ (@fig:ramk-shapes). Định lý Chebotarev, mà A5 phát biểu trong @thm:cgal-chebotarev, nói rằng đây là các giới hạn. Mọi phần tử của nhóm là phần tử Frobenius thường xuyên như nhau. Trong tập này định lý được phát biểu mà không chứng minh. Tỉ lệ $\frac12$ cần ít hơn thế. Nó là tỉ lệ của các số nguyên tố $p \equiv 2 \pmod 3$, và đây là một nửa của mọi số nguyên tố theo dạng mạnh của định lý Dirichlet.
 
@@ -33,7 +33,7 @@ Cho $K$ là một trường số, cho $L$ là bao đóng Galois của nó trên 
 :::
 
 ::: proof
-Ta dùng định lý Chebotarev. Cho $M = L(\zeta_m)$, một mở rộng Galois của $\mathbb{Q}$. Một số nguyên tố không rẽ nhánh trong $M$ và có phần tử Frobenius $1$ ở đó thì phân rã hoàn toàn trong $M$. Vậy nó phân rã hoàn toàn trong $K$ và trong $\mathbb{Q}(\zeta_m)$, và nó là $1$ modulo $m$ theo @thm:ramk-cyclotomic. Có vô hạn số nguyên tố như vậy. Ở đây và dưới đây ta bỏ qua hữu hạn số nguyên tố chia hết $m$.
+Ta dùng định lý Chebotarev. Cho $M = L(\zeta_m)$, một mở rộng Galois của $\mathbb{Q}$. Một số nguyên tố không phân nhánh trong $M$ và có phần tử Frobenius $1$ ở đó thì phân rã hoàn toàn trong $M$. Vậy nó phân rã hoàn toàn trong $K$ và trong $\mathbb{Q}(\zeta_m)$, và nó là $1$ modulo $m$ theo @thm:ramk-cyclotomic. Có vô hạn số nguyên tố như vậy. Ở đây và dưới đây ta bỏ qua hữu hạn số nguyên tố chia hết $m$.
 
 Trường $L$ không nằm trong $\mathbb{Q}(\zeta_m)$, vì nếu không thì $\operatorname{Gal}(L/\mathbb{Q})$ là một thương của một nhóm abel. Vậy $M \neq \mathbb{Q}(\zeta_m)$, và có $\sigma \neq 1$ trong $\operatorname{Gal}(M/\mathbb{Q}(\zeta_m))$. Vô hạn số nguyên tố $p$ có $\sigma$ trong lớp Frobenius của chúng. Lớp của $\sigma$ nằm trong nhóm con chuẩn tắc $\operatorname{Gal}(M/\mathbb{Q}(\zeta_m))$, nên $p \equiv 1 \pmod m$. Vì $\sigma \neq 1$ và $M = L(\zeta_m)$, thu hẹp của $\sigma$ lên $L$ khác $1$. Vậy $p$ không phân rã hoàn toàn trong $L$, và theo @prop:ramk-split-subfield nó không phân rã hoàn toàn trong $K$.
 :::
@@ -44,6 +44,6 @@ Có một quy tắc cho $\sqrt[3]{2}$, nhưng nó thuộc một kiểu khác. Ch
 
 ::: check chk:ramk-shapes
 1. Về lâu dài, một số nguyên tố phân rã hoàn toàn thường xuyên đến mức nào trong một trường $K$ bậc $n$ mà bao đóng Galois của nó có nhóm $S_n$?
-2. Trường của một nghiệm của $x^3 - 3x + 1$ là Galois trên $\mathbb{Q}$ và có $d_K = 81$. Những dạng nào xuất hiện với các số nguyên tố không rẽ nhánh, và với tỉ lệ nào?
+2. Trường của một nghiệm của $x^3 - 3x + 1$ là Galois trên $\mathbb{Q}$ và có $d_K = 81$. Những dạng nào xuất hiện với các số nguyên tố không phân nhánh, và với tỉ lệ nào?
 3. Viết $109$ và $127$ dưới dạng $a^2 + 27b^2$.
 :::

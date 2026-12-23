@@ -26,12 +26,12 @@ Mỗi máy đều là $M_e$ với một $e$ nào đó, nên $U$ chạy được 
 
 Máy $D$ có hai loại chương trình. Chương trình $1u$ in ra $u$. Chương trình $0 \, \hat{s} \, u$ in ra $u$ lặp lại $\mathrm{num}(s)$ lần. Các chương trình khác không có đầu ra. Trong Go, `RunD` là máy này, và `DescribeD` tìm một $D$-mô tả ngắn nhất: xâu nguyên văn $1x$, hoặc $u$ lặp lại, với mỗi khối $u$ mà $x = u^k$.
 
-::: algorithm alg:kolm-upper (Các chặn trên của $C$)
+::: algorithm alg:kolm-upper (Các cận trên của $C$)
 Đầu vào: một xâu $x$ độ dài $n$.
 
 1. Đặt $p = 1x$.
 2. Với mỗi ước $d$ của $n$ mà $x = u^{n/d}$ với $d$ bit đầu tiên $u$ của $x$: nếu $q = 0 \, \widehat{n/d} \, u$ ngắn hơn $p$ thì đặt $p \leftarrow q$.
-3. Trả về $p$, một $D$-mô tả ngắn nhất của $x$. Một chặn thứ hai là $8$ lần số byte mà `compress/flate` tạo ra từ $x$ (@sec:kolm-uses).
+3. Trả về $p$, một $D$-mô tả ngắn nhất của $x$. Một cận thứ hai là $8$ lần số byte mà `compress/flate` tạo ra từ $x$ (@sec:kolm-uses).
 :::
 
 Với mẫu lặp $(01)^{32}$ của @fig:kolm-opening, số lần lặp là $k = 32$, $\mathrm{str}(32) = 00001$ và $\widehat{32} = 11111000001$, nên chương trình $0 \, \widehat{32} \, 01$ có $1 + 11 + 2 = 14$ bit. Các chữ số của $\pi$ và các lần tung đồng xu không có dạng $u^k$ với $k \ge 2$, nên các $D$-mô tả ngắn nhất của chúng là các xâu nguyên văn, dài $65$ bit. $C_D$ tính được nhờ @alg:kolm-upper, nhưng nó chỉ nhìn thấy một loại mẫu lặp.
@@ -54,7 +54,7 @@ Với mỗi máy $M$ có một hằng số $c_M$ sao cho $C(x) \le C_M(x) + c_M$
 Chứng minh của định lý bất biến. Một mô tả $p$ của $x$ cho máy $M_e$ trở thành mô tả $\hat{e} \, p$ của $x$ cho $U$. Cái giá là $|\hat{e}|$ bit, như nhau với mọi $x$.
 :::
 
-::: proposition prop:kolm-upper (Các chặn trên)
+::: proposition prop:kolm-upper (Các cận trên)
 1. Có một hằng số $c$ với $C(x) \le |x| + c$ với mọi $x$.
 2. Với mỗi hàm tính được $f$ từ các xâu vào các xâu, có một hằng số $c_f$ với $C(f(x)) \le C(x) + c_f$ với mọi $x$.
 :::

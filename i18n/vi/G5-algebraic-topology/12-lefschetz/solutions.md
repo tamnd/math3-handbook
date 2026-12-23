@@ -102,7 +102,7 @@ reviewed_by: ""
 
 ::: solution exr:lef-surface-maps
 1. Các nhóm hữu tỉ là $H_0 \cong \mathbb{Q}$, $H_1 \cong \mathbb{Q}^{2g}$ và $H_2 \cong \mathbb{Q}$, và $f_*$ là ánh xạ đồng nhất trên $H_0$, vì $M_g$ liên thông đường. Vậy $L(f) = 1 - \operatorname{tr} B + d$.
-2. Phép quay bảo toàn định hướng của $\mathbb{R}^3$ và gửi pháp tuyến ngoài của $M_g$ tại mỗi điểm tới pháp tuyến ngoài tại ảnh, nên nó bảo toàn định hướng của $M_g$ và $d = 1$. Với $B = -I$, ta có $\operatorname{tr} B = -2g$ và $L(f) = 2g + 2$. Đây là số điểm bất động, là các điểm của $M_g$ nằm trên đường thẳng. Gần mỗi điểm đó, $f$ quay mặt phẳng tiếp xúc một góc $\pi$, và mỗi điểm được đếm với chỉ số $1$.
+2. Phép quay bảo toàn định hướng của $\mathbb{R}^3$ và gửi pháp tuyến hướng ra ngoài của $M_g$ tại mỗi điểm tới pháp tuyến hướng ra ngoài tại ảnh, nên nó bảo toàn định hướng của $M_g$ và $d = 1$. Với $B = -I$, ta có $\operatorname{tr} B = -2g$ và $L(f) = 2g + 2$. Đây là số điểm bất động, là các điểm của $M_g$ nằm trên đường thẳng. Gần mỗi điểm đó, $f$ quay mặt phẳng tiếp xúc một góc $\pi$, và mỗi điểm được đếm với chỉ số $1$.
 3. Khi đó $L(f) = 2 - 2g \neq 0$, và @thm:lef-lefschetz áp dụng được, vì $M_g$ là một phức CW hữu hạn.
 :::
 
@@ -120,7 +120,7 @@ reviewed_by: ""
 
 ::: solution exr:lef-approximation-proof
 1. $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$, và $x_v$ là một tọa độ. Bao đóng của một đơn hình mở là đơn hình đóng, và $\operatorname{St} v$ là một hợp hữu hạn các đơn hình mở.
-2. Các sao mở của $\mathcal{L}$ phủ $|\mathcal{L}|$, và chúng mở theo phần 1, nên các tạo ảnh của chúng lập thành một phủ mở. Không gian $|\mathcal{K}|$ là một không gian metric compact, nên @thm:cpt-lebesgue-number cho $\delta$, với mỗi hình cầu $B(x, \delta)$ nằm trong một tập của phủ. Một tập $A$ có đường kính nhỏ hơn $\delta$ và chứa một điểm $a$ thì nằm trong $B(a, \delta)$.
+2. Các sao mở của $\mathcal{L}$ phủ $|\mathcal{L}|$, và chúng mở theo phần 1, nên các nghịch ảnh của chúng lập thành một phủ mở. Không gian $|\mathcal{K}|$ là một không gian mêtric compact, nên @thm:cpt-lebesgue-number cho $\delta$, với mỗi hình cầu $B(x, \delta)$ nằm trong một tập của phủ. Một tập $A$ có đường kính nhỏ hơn $\delta$ và chứa một điểm $a$ thì nằm trong $B(a, \delta)$.
 3. Theo @lem:exc-diameter, $\operatorname{mesh} \operatorname{Sd}^r \mathcal{K} \le (\frac{n}{n+1})^r \operatorname{mesh} \mathcal{K}$, và vế phải dần tới $0$. Cùng bổ đề đó áp dụng cho $\operatorname{Sd}^r \mathcal{K}$ cho thấy cỡ lưới không tăng theo $r$.
 4. Nếu $x \in \operatorname{St} v$ thì $v$ là một đỉnh của giá của $x$, nên $x$ và $v$ nằm trong cùng một đơn hình đóng, và $|x - v| < \delta$. Vậy $\operatorname{St} v \subseteq B(v, \delta)$, tập này nằm trong một $f^{-1}(\operatorname{St} w)$ nào đó, và ta đặt $g(v) = w$. Khi đó @lem:lef-approximation-close cho thấy $g$ là ánh xạ đơn hình và đồng luân với $f$.
 5. Nếu $x_v > 0$ thì $|g|(x) = \sum_u x_u e_{g(u)}$ có tọa độ ít nhất bằng $x_v > 0$ tại $g(v)$.

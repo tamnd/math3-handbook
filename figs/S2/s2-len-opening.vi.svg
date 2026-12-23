@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.7pt" height="53.82pt" viewBox="0 0 385.7 53.82">
 <!-- figure s2-len-opening from figs/S2/s2-len-opening.py, function opening; fig:len-opening -->
-<metadata id="m3-figure">{"name": "s2-len-opening", "source": "figs/S2/s2-len-opening.py", "function": "opening", "labels": ["fig:len-opening"], "sha256": "9a25d8b570fcc47dc3fde0dd5c24488fe4b7e154348714eac36a7ed764d6dc2d"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-opening", "source": "figs/S2/s2-len-opening.py", "function": "opening", "labels": ["fig:len-opening"], "sha256": "9fb7f85cae3c2f27504c4bbebf3a89e7c8bb367aab61b09f96d39fcc00bb17cb", "alt": "Một thanh dài là mặt bàn. Ở trên, Lan: 6 gang tay, là 6 bước nhảy nhỏ bằng nhau từ đầu này đến đầu kia; ở dưới, Bố: 4 gang tay, là 4 bước nhảy lớn hơn bằng nhau từ đầu này đến đầu kia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -39,7 +39,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 320 0 L 384.91 0 L 384.91 31 L 320 31 Z M 320 0 "/>
+<path clip-rule="nonzero" d="M 321 0 L 384.91 0 L 384.91 31 L 321 31 Z M 321 0 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 366 1 L 384.91 1 L 384.91 28 L 366 28 Z M 366 1 "/>

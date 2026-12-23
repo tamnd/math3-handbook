@@ -10,7 +10,11 @@ from s3kit import check, group
 PLATES, EACH = 4, 3
 
 
-@figure("s3-eqg-times", size=(WIDE, 1.9))
+ALT = ("4 plates in a row with 3 cakes on each. Under each plate is a 3, with plus signs between them and equals 12 "
+       "at the end. Below that line: 4 times 3 equals 12.")
+
+
+@figure("s3-eqg-times", size=(WIDE, 1.9), alt=ALT)
 def times(c):
     kid(c)
     gap = 1.25

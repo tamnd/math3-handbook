@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.99pt" height="183.14pt" viewBox="0 0 180.99 183.14">
 <!-- figure s16-cir-all-isosceles from figs/S16/s16-cir-figs.py, function all_isosceles; fig:cir-all-isosceles -->
-<metadata id="m3-figure">{"name": "s16-cir-all-isosceles", "source": "figs/S16/s16-cir-figs.py", "function": "all_isosceles", "labels": ["fig:cir-all-isosceles"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-all-isosceles", "source": "figs/S16/s16-cir-figs.py", "function": "all_isosceles", "labels": ["fig:cir-all-isosceles"], "sha256": "daa010fb641088867b0abba7d405004cc6e8e43eb875195849efc1960ae77b29", "alt": "ABC in a circle, A on top; two equal arcs at A; the bisector runs to P on the circle. A dashed vertical through P is perpendicular to BC. PB, PC drawn; E on AB extended past B, F on AC."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

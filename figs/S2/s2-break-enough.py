@@ -11,7 +11,12 @@ from s2kit import blocks, check, columns
 U = 0.16
 
 
-@figure("s2-break-enough", size=(FULL, 1.6), panels=2, ratios=(1.6, 0.55))
+ALT = ("(a) Base ten blocks: 5 rods and 8 small cubes, with the last 2 rods and 3 of the small cubes crossed out; "
+       "the label says take away 2 tens and 3 ones. (b) The subtraction in columns: 58 minus 23, with the answer 35 "
+       "under the line.")
+
+
+@figure("s2-break-enough", size=(FULL, 1.6), panels=2, ratios=(1.6, 0.55), alt=ALT)
 def enough(a, b):
     kid(a)
     kid(b)

@@ -42,7 +42,7 @@ Với $x^2$ trên $[0, 1]$, giá trị trung bình là $\tfrac13$, và điểm c
 Cho $f = 0$ trên $[0, 1)$ và $f = 1$ trên $[1, 2]$. Theo tính cộng tính và @exr:ri-change-one-point, $\int_0^2 f = 0 + 1 = 1$, nên giá trị trung bình là $\tfrac12$. Hàm không bao giờ nhận giá trị $\tfrac12$, nên không có điểm $c$ nào. Tính liên tục là cần thiết.
 :::
 
-Dạng thứ hai đặt một hàm trọng vào trong tích phân. Chương 13 dùng dạng này cho các chặn sai số của tích phân số.
+Dạng thứ hai đặt một hàm trọng vào trong tích phân. Chương 13 dùng dạng này cho các cận sai số của tích phân số.
 
 ::: proposition prop:ri-weighted-mean-value (Định lý giá trị trung bình có trọng)
 Cho $f$ và $g$ liên tục trên $[a, b]$, với $g(x) \ge 0$ với mọi $x$. Khi đó có một điểm $c \in [a, b]$ với

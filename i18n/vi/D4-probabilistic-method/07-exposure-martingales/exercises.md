@@ -39,7 +39,7 @@ Hãy dùng @thm:expo-bounded-differences để tìm các cửa sổ cho số cli
 :::
 
 ::: exercise exr:expo-distinct-values {level=2}
-Cho $\xi_1, \dots, \xi_N$ độc lập và phân phối đều trên $[K]$, và gọi $X$ là số giá trị phân biệt trong chúng. Hãy chứng minh rằng $X$ là một hàm có chứng nhận và đổi một $\xi_i$ làm $X$ thay đổi không quá 1. @cor:expo-median cho gì với $X$?
+Cho $\xi_1, \dots, \xi_N$ độc lập và phân phối đều trên $[K]$, và gọi $X$ là số giá trị phân biệt trong chúng. Hãy chứng minh rằng $X$ là một hàm có chứng chỉ và đổi một $\xi_i$ làm $X$ thay đổi không quá 1. @cor:expo-median cho gì với $X$?
 :::
 
 ::: exercise exr:expo-lis-compute {level=2 compute=true}
@@ -67,7 +67,7 @@ Cho $r \ge 1$, và sửa @def:expo-certifiable sao cho tập $I$ có $|I| \le rs
 :::
 
 ::: exercise exr:expo-matching {level=3}
-Gọi $\nu$ là số lớn nhất các cạnh rời nhau trong $G(n, p)$. Hãy chứng minh rằng $\nu$, xem như một hàm của các biến chỉ báo của các cặp, là một hàm có chứng nhận và Lipschitz theo cạnh. Với $p = n^{-3/2}$, hãy so sánh cửa sổ của @cor:expo-median với cửa sổ của @cor:expo-graph-lipschitz.
+Gọi $\nu$ là số lớn nhất các cạnh rời nhau trong $G(n, p)$. Hãy chứng minh rằng $\nu$, xem như một hàm của các biến chỉ báo của các cặp, là một hàm có chứng chỉ và Lipschitz theo cạnh. Với $p = n^{-3/2}$, hãy so sánh cửa sổ của @cor:expo-median với cửa sổ của @cor:expo-graph-lipschitz.
 :::
 
 ::: exercise exr:expo-bounded-values {level=4 source=shamirspencer1987}

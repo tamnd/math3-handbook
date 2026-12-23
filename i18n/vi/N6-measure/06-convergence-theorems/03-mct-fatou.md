@@ -28,7 +28,7 @@ Bất đẳng thức này là **bổ đề Fatou**. Nó không cần hội tụ:
 $$ \int \liminf_n f_n = \lim_k \int g_k \le \lim_k \inf_{n \ge k} \int f_n = \liminf_n \int f_n . $$
 :::
 
-Nói bằng lời: trong giới hạn, khối lượng có thể bị mất nhưng không được thêm. Ba dãy của @sec:mct-escape cho bất đẳng thức chặt, $0 < 1$, và dãy của @fig:mct-fatou cũng vậy, dù nó thậm chí không hội tụ.
+Nói bằng lời: trong giới hạn, khối lượng có thể bị mất nhưng không được thêm. Ba dãy của @sec:mct-escape cho bất đẳng thức ngặt, $0 < 1$, và dãy của @fig:mct-fatou cũng vậy, dù nó thậm chí không hội tụ.
 
 ## Hai cách dùng
 

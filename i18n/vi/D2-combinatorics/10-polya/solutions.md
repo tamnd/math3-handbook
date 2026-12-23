@@ -112,7 +112,7 @@ Phần 1 cho 57 và 240. Ở phần 2, một phép quay một phần tư vòng v
 :::
 
 ::: hint exr:pol-alcohols
-Ba liên kết tự do của gốc cây tạo thành một đa tập gồm 3 đối tượng của $\mathcal{R}$, và nguyên tử hiđro là đối tượng cỡ 0. Các giá trị là $1, 1, 2, 4, 8, 17$. 8 gốc pentyl: 3 gốc từ mạch 5 nguyên tử, 4 gốc từ 2-metylbutan và 1 gốc từ neopentan. Ở phần 4, các nguyên tử cacbon tạo thành một mạch với liên kết tự do tại một trong các nguyên tử của nó, nên có $\lceil n/2 \rceil$ gốc như vậy.
+Ba liên kết tự do của gốc cây tạo thành một đa tập gồm 3 đối tượng của $\mathcal{R}$, và nguyên tử hiđrô là đối tượng cỡ 0. Các giá trị là $1, 1, 2, 4, 8, 17$. 8 gốc pentyl: 3 gốc từ mạch 5 nguyên tử, 4 gốc từ 2-metylbutan và 1 gốc từ neopentan. Ở phần 4, các nguyên tử cacbon tạo thành một mạch với liên kết tự do tại một trong các nguyên tử của nó, nên có $\lceil n/2 \rceil$ gốc như vậy.
 :::
 
 ::: hint exr:pol-frobenius

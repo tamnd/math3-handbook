@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:flt-local
 1. Ta có $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$, nên $\mathbb{Z}/2$ là một hạng tử trực tiếp của môđun tự do có hạng $1$. Nó xạ ảnh và phẳng. Nó không tự do, vì một môđun tự do hữu hạn khác không có ít nhất $6$ phần tử.
-2. Ma trận biểu diễn có một cột với các phần tử $1, 2$. Vậy $\operatorname{Fitt}_0 = 0$, vì không có định thức con cỡ $2 \times 2$ nào, và $\operatorname{Fitt}_1 = (1, 2) = \mathbb{Z}$. Theo @prop:flt-projective, môđun này tự do địa phương có hạng $1$, nên nó phẳng. Nó thậm chí còn tự do, với lớp của $(0, 1)$ là một cơ sở.
+2. Ma trận trình bày có một cột với các phần tử $1, 2$. Vậy $\operatorname{Fitt}_0 = 0$, vì không có định thức con cỡ $2 \times 2$ nào, và $\operatorname{Fitt}_1 = (1, 2) = \mathbb{Z}$. Theo @prop:flt-projective, môđun này tự do địa phương có hạng $1$, nên nó phẳng. Nó thậm chí còn tự do, với lớp của $(0, 1)$ là một cơ sở.
 3. Không. Giả sử $\mathfrak{m}_{\mathfrak{m}}$ tự do trên $A_{\mathfrak{m}}$, với $A = k[x, y]$. Nó cần hai phần tử sinh, vì $\mathfrak{m}/\mathfrak{m}^2$ có số chiều $2$, nên hạng của nó là $2$. Địa phương hóa tiếp tại $(0)$ cho trường $k(x, y)$, có số chiều $1$ trên chính nó, một mâu thuẫn.
 :::
 
@@ -119,7 +119,7 @@ Cho $\mathfrak{m}$ và $\mathfrak{n}$ là các iđêan tối đại của $A$ v�
 
 ::: solution exr:flt-cusp
 1. Mở rộng này là nguyên, vì $x$ là một nghiệm của $T^2 - x^2$, và cả hai vành đều là miền nguyên. Theo @cor:intx-dimension, $\dim A = \dim k[x] = 1$. Cho $\mathfrak{p}_0 \subseteq \mathfrak{p}_1$ là các iđêan nguyên tố của $A$ và $\mathfrak{q}_1$ là một iđêan nguyên tố của $B$ nằm trên $\mathfrak{p}_1$. Nếu $\mathfrak{p}_0 = \mathfrak{p}_1$, lấy $\mathfrak{q}_0 = \mathfrak{q}_1$. Nếu không, thì $\mathfrak{p}_0 = (0)$, và $\mathfrak{q}_0 = (0)$ nằm trên nó.
-2. Iđêan $\mathfrak{p}$ gồm các phần tử của $A$ có hạng tử hằng $0$, nên $\mathfrak{p} = (x^2, x^3)A$ và $\mathfrak{p}B = x^2B$. Vành thớ $k[x]/(x^2)$ có cơ sở $1, x$. Giả sử $B$ phẳng trên $A$. Khi đó $B_{\mathfrak{p}}$ phẳng trên $A_{\mathfrak{p}}$ theo @prop:flt-local. Nó hữu hạn sinh, vì $B = A + Ax$. Vậy nó tự do theo @thm:flt-local-free. Hạng của nó là số chiều của $B_{\mathfrak{p}}/\mathfrak{p}B_{\mathfrak{p}} = B/\mathfrak{p}B$, tức là $2$. Địa phương hóa tiếp tại $(0)$. Trường các thương của $A$ chứa $x = x^3/x^2$, nên nó là $k(x)$. Khi đó $B$ trở thành $k(x)$, có hạng $1$. Đây là một mâu thuẫn.
+2. Iđêan $\mathfrak{p}$ gồm các phần tử của $A$ có hạng tử tự do $0$, nên $\mathfrak{p} = (x^2, x^3)A$ và $\mathfrak{p}B = x^2B$. Vành thớ $k[x]/(x^2)$ có cơ sở $1, x$. Giả sử $B$ phẳng trên $A$. Khi đó $B_{\mathfrak{p}}$ phẳng trên $A_{\mathfrak{p}}$ theo @prop:flt-local. Nó hữu hạn sinh, vì $B = A + Ax$. Vậy nó tự do theo @thm:flt-local-free. Hạng của nó là số chiều của $B_{\mathfrak{p}}/\mathfrak{p}B_{\mathfrak{p}} = B/\mathfrak{p}B$, tức là $2$. Địa phương hóa tiếp tại $(0)$. Trường các thương của $A$ chứa $x = x^3/x^2$, nên nó là $k(x)$. Khi đó $B$ trở thành $k(x)$, có hạng $1$. Đây là một mâu thuẫn.
 :::
 
 ::: solution exr:flt-ideal-criterion
@@ -131,7 +131,7 @@ Cho $\mathfrak{m}$ và $\mathfrak{n}$ là các iđêan tối đại của $A$ v�
 ::: solution exr:flt-equational
 1. Với $m = 1$, phần 3 là phần 2. Cho $m \geq 2$ và $Px = 0$. Cho $p$ là hàng đầu của $P$ và $P'$ là ma trận gồm các hàng khác. Hệ thức $px = 0$ là tầm thường, nên $x = B_1 y_1$ với $pB_1 = 0$. Khi đó $(P'B_1)y_1 = P'x = 0$, và $P'B_1$ có $m - 1$ hàng. Theo quy nạp $y_1 = B_2 y$ với $P'B_1B_2 = 0$. Đặt $B = B_1B_2$. Khi đó $x = By$, $pB = (pB_1)B_2 = 0$ và $P'B = 0$, nên $PB = 0$.
 2. Cho $N$ có các phần tử sinh $e_1, \dots, e_n$, và cho các hàng của ma trận $P$ sinh ra các hệ thức giữa chúng. Cho $f : N \to M$ là tuyến tính và $x$ là cột gồm các $f(e_i)$. Khi đó $Px = 0$, nên $x = By$ với $PB = 0$ và $y \in M^q$. Các hàng của $B$ thỏa mãn các hệ thức của $N$, nên $e_i \mapsto (b_{i1}, \dots, b_{iq})$ xác định một ánh xạ tuyến tính $g : N \to A^q$. Cho $h : A^q \to M$ gửi vectơ cơ sở thứ $j$ thành $y_j$. Khi đó $hg(e_i) = \sum_j b_{ij}y_j = x_i = f(e_i)$, nên $f = hg$.
-3. Cho $\sum_i a_i x_i = 0$ trong $M$, và cho $N$ là $A^n$ chia cho môđun con sinh bởi $(a_1, \dots, a_n)$. Nó có biểu diễn hữu hạn, và $e_i \mapsto x_i$ xác định một ánh xạ tuyến tính $N \to M$. Viết ánh xạ này thành $N \xrightarrow{g} A^q \xrightarrow{h} M$. Cho $g(e_i) = (b_{i1}, \dots, b_{iq})$, và cho $y_j$ là ảnh của vectơ cơ sở thứ $j$ qua $h$. Khi đó $x_i = \sum_j b_{ij}y_j$. Áp dụng $g$ cho $\sum_i a_i e_i = 0$ cho $\sum_i a_ib_{ij} = 0$ với mọi $j$. Vậy hệ thức là tầm thường, và $M$ phẳng theo @thm:flt-equational.
+3. Cho $\sum_i a_i x_i = 0$ trong $M$, và cho $N$ là $A^n$ chia cho môđun con sinh bởi $(a_1, \dots, a_n)$. Nó có trình bày hữu hạn, và $e_i \mapsto x_i$ xác định một ánh xạ tuyến tính $N \to M$. Viết ánh xạ này thành $N \xrightarrow{g} A^q \xrightarrow{h} M$. Cho $g(e_i) = (b_{i1}, \dots, b_{iq})$, và cho $y_j$ là ảnh của vectơ cơ sở thứ $j$ qua $h$. Khi đó $x_i = \sum_j b_{ij}y_j$. Áp dụng $g$ cho $\sum_i a_i e_i = 0$ cho $\sum_i a_ib_{ij} = 0$ với mọi $j$. Vậy hệ thức là tầm thường, và $M$ phẳng theo @thm:flt-equational.
 :::
 
 ::: solution exr:flt-going-down
@@ -149,7 +149,7 @@ Cho $\mathfrak{m}$ và $\mathfrak{n}$ là các iđêan tối đại của $A$ v�
 :::
 
 ::: solution exr:flt-serre
-1. Cho $s \ge 1$. Một đa thức có hạng tử hằng khác không là khả nghịch theo môđun lũy thừa thứ $s$ của iđêan $(x_1, \dots, x_n)$ của $\mathbb{C}[x_1, \dots, x_n]$. Vậy $A/\mathfrak{m}^s$ là vành các đa thức theo môđun các hạng tử có bậc ít nhất $s$, với các đơn thức có bậc nhỏ hơn $s$ là một cơ sở.
+1. Cho $s \ge 1$. Một đa thức có hạng tử tự do khác không là khả nghịch theo môđun lũy thừa thứ $s$ của iđêan $(x_1, \dots, x_n)$ của $\mathbb{C}[x_1, \dots, x_n]$. Vậy $A/\mathfrak{m}^s$ là vành các đa thức theo môđun các hạng tử có bậc ít nhất $s$, với các đơn thức có bậc nhỏ hơn $s$ là một cơ sở.
 
    Cho $h \in H$. Khi đó $h = g + r$ với một đa thức $g$ có bậc nhỏ hơn $s$ và một chuỗi $r$ mà mọi hạng tử có bậc ít nhất $s$. Gán mỗi hạng tử của $r$ cho một đơn thức bậc $s$ chia hết nó. Khi đó $r = \sum_{\alpha} x^\alpha r_\alpha$ lấy trên các đơn thức $x^\alpha$ bậc $s$. Mỗi $x^\alpha r_\alpha$ là một phần của một chuỗi hội tụ tuyệt đối, nên $r_\alpha$ hội tụ ở gần $0$. Vậy $r \in \mathfrak{n}^s$. Ngược lại, mọi phần tử của $\mathfrak{n}^s$ chỉ có các hạng tử có bậc ít nhất $s$. Vậy $H/\mathfrak{n}^s$ có cùng cơ sở ấy, và $A/\mathfrak{m}^s \to H/\mathfrak{n}^s$ là một đẳng cấu. Các giới hạn ngược theo $s$ trùng nhau. Chúng là đầy đủ hóa của vành đa thức tại iđêan sinh bởi các biến, tức là $C$ theo @prop:acmp-power-series.
 2. Cho $N' \to N$ là một đồng cấu đơn ánh giữa các $A$-môđun, và cho $K$ là hạt nhân của $H \otimes_A N' \to H \otimes_A N$. Vì $C$ phẳng trên $H$, môđun $C \otimes_H K$ là hạt nhân của $C \otimes_H (H \otimes_A N') \to C \otimes_H (H \otimes_A N)$. Theo @eq:flt-cancel, đó là ánh xạ $C \otimes_A N' \to C \otimes_A N$, và nó là đơn ánh vì $C$ phẳng trên $A$. Vậy $C \otimes_H K = 0$. Vì $C$ phẳng trung thành trên $H$ nên $K = 0$. Vậy $H$ phẳng trên $A$.
@@ -166,7 +166,7 @@ Mọi tích tensor đều lấy trên $A$.
    Cho $z \in X' \otimes M$ đi đến $0$ trong $Y' \otimes M$, và cho $z_P$ là ảnh của nó trong $P \otimes M$. Dãy $X \otimes M \to P \otimes M \to Y' \otimes M$ là khớp, nên $z_P$ là ảnh của một $w \in X \otimes M$ nào đó. Ánh xạ hợp $X' \to P \to F$ là $0$, nên $z_P$ đi đến $0$ trong $F \otimes M$. Ánh xạ hợp $X \to P \to F$ là phép nhúng, nên $w$ đi đến $0$ trong $F \otimes M$. Theo giả thiết $w = 0$. Vậy $z_P = 0$ và $z = 0$. Do đó $N$ là tốt.
 
    Với $N = A/\mathfrak{m}$, dùng $0 \to \mathfrak{m} \to A \to A/\mathfrak{m} \to 0$. Giả thiết là $\mu_{\mathfrak{m}}$ là đơn ánh.
-2. Chọn một môđun tự do $F$ với một toàn ánh tuyến tính $F \to N$ và hạt nhân $X$. Cho $X_1$ là tạo ảnh của $N_1$ trong $F$. Khi đó $X \subseteq X_1 \subseteq F$ với $X_1/X \cong N_1$ và $F/X_1 \cong N/N_1$. Vì hai môđun này là tốt nên $X \otimes M \to X_1 \otimes M$ và $X_1 \otimes M \to F \otimes M$ là đơn ánh. Vậy ánh xạ hợp là đơn ánh, và $N$ là tốt theo phần 1. Môđun không là tốt. Một môđun có độ dài hữu hạn có một dãy hợp thành với các thương $A/\mathfrak{m}$, nên nó là tốt, bằng quy nạp theo độ dài.
+2. Chọn một môđun tự do $F$ với một toàn ánh tuyến tính $F \to N$ và hạt nhân $X$. Cho $X_1$ là nghịch ảnh của $N_1$ trong $F$. Khi đó $X \subseteq X_1 \subseteq F$ với $X_1/X \cong N_1$ và $F/X_1 \cong N/N_1$. Vì hai môđun này là tốt nên $X \otimes M \to X_1 \otimes M$ và $X_1 \otimes M \to F \otimes M$ là đơn ánh. Vậy ánh xạ hợp là đơn ánh, và $N$ là tốt theo phần 1. Môđun không là tốt. Một môđun có độ dài hữu hạn có một dãy hợp thành với các thương $A/\mathfrak{m}$, nên nó là tốt, bằng quy nạp theo độ dài.
 3. Cho $n \ge 1$ và $I_n = I \cap \mathfrak{m}^n$. Ánh xạ $I/I_n \to A/\mathfrak{m}^n$ là đơn ánh, và đối hạt nhân $A/(I + \mathfrak{m}^n)$ của nó có độ dài hữu hạn. Theo phần 2, $(I/I_n) \otimes M \to (A/\mathfrak{m}^n) \otimes M = M/\mathfrak{m}^nM$ là đơn ánh. Ảnh của $z$ trong $(I/I_n) \otimes M$ đi đến lớp của $\mu_I(z) = 0$. Vậy ảnh ấy là $0$, và $z$ nằm trong ảnh của $I_n \otimes M$ trong $I \otimes M$, theo tính khớp phải.
 
    Theo @thm:acmp-artin-rees, có một $c$ với $I_n = \mathfrak{m}^{n - c}I_c \subseteq \mathfrak{m}^{n - c}I$ với mọi $n \ge c$. Vậy $z \in \mathfrak{m}^{n - c}(I \otimes M) \subseteq \mathfrak{n}^{n - c}(I \otimes M)$ với mọi $n \geq c$. Ở đây $B$ tác động lên $I \otimes M$ qua $M$. Trên $B$, môđun $I \otimes M$ là hữu hạn sinh, bởi các tích của các phần tử sinh của $I$ và của $M$. Theo @thm:acmp-krull-intersection, giao của các $\mathfrak{n}^j(I \otimes M)$ là $0$. Vậy $z = 0$, và $\mu_I$ là đơn ánh với mọi iđêan $I$. Theo @thm:flt-ideal-criterion, $M$ phẳng trên $A$.
@@ -179,7 +179,7 @@ Với $(x, u) \mapsto (x^2, u^2)$, các phương trình trên $(a, b)$ là $x^2 
 :::
 
 ::: solution exr:flt-lean
-Bổ đề `Module.free_of_flat_of_isLocalRing` chỉ đòi hỏi một môđun hữu hạn sinh. Lean tự tìm ra rằng một môđun có biểu diễn hữu hạn là hữu hạn sinh.
+Bổ đề `Module.free_of_flat_of_isLocalRing` chỉ đòi hỏi một môđun hữu hạn sinh. Lean tự tìm ra rằng một môđun có trình bày hữu hạn là hữu hạn sinh.
 
 ```lean
 import Mathlib

@@ -20,7 +20,7 @@ In $\lambda C$ the sort $*$ plays the part of `Prop`, and data types such as $\m
 ```
 
 System F lives inside $\lambda C$ (@prop:dept-system-f), and so does higher-order logic. A predicate on $A$ is a term $P : A \to *$, by $(*, \square)$, a predicate on predicates has the kind $(A \to *) \to *$, by $(\square, \square)$, and a quantifier over predicates uses $(\square, *)$. The connectives have the encodings of System F (@sec:sysf-logic):
-$$ \bot := \Pi C{:}*.\,C, \qquad A \wedge B := \Pi C{:}*.\,(A \to B \to C) \to C, \qquad \exists x{:}A.\,P\,x := \Pi C{:}*.\,(\Pi x{:}A.\,P\,x \to C) \to C. $$ {#eq:dept-hol}
+$$ \begin{gathered} \bot := \Pi C{:}*.\,C, \qquad A \wedge B := \Pi C{:}*.\,(A \to B \to C) \to C, \\ \exists x{:}A.\,P\,x := \Pi C{:}*.\,(\Pi x{:}A.\,P\,x \to C) \to C. \end{gathered} $$ {#eq:dept-hol}
 
 Leibniz called two things equal when every property of one is a property of the other. In $\lambda C$ this is a definition:
 $$ \mathrm{Eq} := \lambda A{:}*.\,\lambda x{:}A.\,\lambda y{:}A.\,\Pi P{:}A \to *.\,P\,x \to P\,y, \qquad \mathrm{refl} := \lambda A{:}*.\,\lambda x{:}A.\,\lambda P{:}A \to *.\,\lambda h{:}P\,x.\,h. $$ {#eq:dept-leibniz}

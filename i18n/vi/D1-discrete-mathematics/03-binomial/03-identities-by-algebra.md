@@ -50,7 +50,7 @@ $$ \sum_{k=0}^{m} (-1)^k \binom{n}{k} = \sum_{k=0}^{m} (-1)^k \binom{n-1}{k} - \
 ::: lean prop:bin-partial-alternating
 :::
 
-Với $n = 6$ và $m = 2$: $1 - 6 + 15 = 10 = \binom{5}{2}$. Với $m \ge n$, vế phải bằng 0, và ta lại được @eq:bin-alternating. Các tổng loại này sẽ trở lại ở Chương 5, nơi các số hạng của nguyên lý bao hàm và loại trừ đan dấu, và các tổng riêng phần cho các chặn.
+Với $n = 6$ và $m = 2$: $1 - 6 + 15 = 10 = \binom{5}{2}$. Với $m \ge n$, vế phải bằng 0, và ta lại được @eq:bin-alternating. Các tổng loại này sẽ trở lại ở Chương 5, nơi các số hạng của nguyên lý bao hàm và loại trừ đan dấu, và các tổng riêng phần cho các cận.
 
 ## Đạo hàm
 

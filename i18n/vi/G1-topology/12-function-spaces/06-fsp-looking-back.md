@@ -10,7 +10,7 @@ Cuốn sách bắt đầu với một tập và một họ tập mở, và kết
 
 Phần I xây dựng ngôn ngữ: tập mở, cơ sở, ánh xạ liên tục và phép đồng phôi, cùng ba cách tạo không gian mới là không gian con, tích và thương. Phần II nghiên cứu các tính chất được phép đồng phôi giữ lại: tính liên thông, tính compact, tính đếm được và tính tách. Bổ đề Urysohn và định lý Tietze cho thấy một không gian chuẩn tắc có nhiều hàm liên tục. Phần III thay dãy bằng lưới và bộ lọc, những công cụ dùng được trong mọi không gian, và dùng siêu lọc để chứng minh định lý Tychonoff. Phần IV quay về với mêtric. Phần này hỏi không gian nào có mêtric, không gian nào có mêtric đầy đủ, và làm thế nào để cho một tập ánh xạ một tôpô.
 
-Các định lý của một phần chứng minh các định lý của phần sau. Định lý Tychonoff cho compact hóa Stone-Čech trong Chương 9, và trong chương này nó cho các tập compact của định lý Ascoli. Bổ đề ống của Chương 5 cho luật mũ, và tính compact địa phương cho cả định lý Baire của Chương 11 lẫn tính liên tục của phép định giá.
+Các định lý của một phần chứng minh các định lý của phần sau. Định lý Tychonoff cho compact hóa Stone-Čech trong Chương 9, và trong chương này nó cho các tập compact của định lý Ascoli. Bổ đề ống của Chương 5 cho luật mũ, và tính compact địa phương cho cả định lý Baire của Chương 11 lẫn tính liên tục của phép lấy giá trị.
 
 ::: figure fig:fsp-volume-map {fig=g1-fsp-volume-map width=0.95}
 Bản đồ của cuốn sách. Bốn phần của G1 theo thứ tự, cùng các chương của mỗi phần, và các mũi tên chỉ đến các cuốn sách dùng chúng. Đa tạp (G4) và tôpô đại số (G5) dùng Phần I, Phần II và các đồng luân của chương này. Độ đo (N6), giải tích hàm (N7) và hệ động lực (N10) dùng Phần II và Phần IV. Lý thuyết phạm trù (F6) và phương pháp forcing (F9) dùng Phần I và Phần III.
