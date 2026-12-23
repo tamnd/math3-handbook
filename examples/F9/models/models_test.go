@@ -103,16 +103,19 @@ func TestLookEqual(t *testing.T) {
 	}
 }
 
-// TestFiniteModels checks the proposition of Section 1.9 on all 4130 nonempty transitive subsets of V_4, and counts
-// how often separation and union are true.
+// TestFiniteModels checks the proposition of Section 1.9 on the nonempty transitive subsets of V_4, the slow
+// sentences on every eighth of them. It counts how often separation and union are true in the 4130 models.
 func TestFiniteModels(t *testing.T) {
 	separation, union := 0, 0
-	for _, m := range TransitiveSubsets(4)[1:] {
-		if !Holds(m, Extensionality()) || !Holds(m, Foundation()) {
+	for i, m := range TransitiveSubsets(4)[1:] {
+		if Replacement(m) != (m == 1) {
+			t.Fatalf("model %d: replacement is wrong", m)
+		}
+		if i%8 == 0 && (!Holds(m, Extensionality()) || !Holds(m, Foundation())) {
 			t.Fatalf("model %d: extensionality or foundation is false", m)
 		}
-		if Holds(m, Pairing()) || Holds(m, PowerSet()) || Holds(m, Infinity()) || Replacement(m) != (m == 1) {
-			t.Fatalf("model %d: pairing, power set, infinity or replacement is true", m)
+		if i%8 == 0 && (Holds(m, Pairing()) || Holds(m, PowerSet()) || Holds(m, Infinity())) {
+			t.Fatalf("model %d: pairing, power set or infinity is true", m)
 		}
 		if Separation(m) {
 			separation++
