@@ -23,7 +23,7 @@ Let $U \subset \mathbb{R}^n$ be open and $\delta > 0$. There are countably many 
 @fig:hcov-fill shows three rounds. The number $\theta$ is small, but it depends only on $n$.
 
 ::: figure fig:hcov-fill {fig=n20-hcov-fill width=0.95}
-An open L-shaped set of area $3$ after one, two and three rounds of disjoint discs. In each round every square of a grid that lies in the open rest gets its inscribed disc, and each round has a finer grid. The rest of the area gets smaller in each round.
+An open L-shaped set of area $3$ after one, two and three rounds of discs that do not overlap. In each round every square of a grid whose interior lies in the rest gets its inscribed disc, and each round has a finer grid. The rest of the area gets smaller in each round.
 :::
 
 ## The constant is 1
@@ -48,7 +48,7 @@ This proves what N6 stated: without the constant in front, $\mathcal{H}^n$ is $2
 ::: example ex:hcov-square-cover (Covering the unit square by discs)
 How do you cover the square $[0, 1]^2$ by discs whose areas add up to nearly $1$? Take a grid of small squares. The disc around a square with side $h$ has the area $\frac\pi2 h^2$, so covering all small squares costs $\frac\pi2 = 1.571$ in total.
 
-Now put the inscribed disc in each small square instead. These discs are disjoint, they fill the part $\frac\pi4$ of the area, and the area $1 - \frac\pi4 = 0.215$ is left. Lay a much finer grid over the rest, and do the same with the squares inside the rest. After $k$ rounds an area near $(1 - \frac\pi4)^k$ is left. Cover it with squares of a last grid and the discs around them. The discs of all rounds have the total area $1 + ( \frac\pi2 - 1 ) ( 1 - \frac\pi4 )^k$ up to an error that gets as small as we like with finer grids. For $k = 0, 1, 2, 3$ this is $1.571$, $1.122$, $1.026$ and $1.006$.
+Now put the inscribed disc in each small square instead. These discs do not overlap, they fill the part $\frac\pi4$ of the area, and the area $1 - \frac\pi4 = 0.215$ is left. Lay a much finer grid over the rest, and do the same with the squares inside the rest. After $k$ rounds an area near $(1 - \frac\pi4)^k$ is left. Cover it with squares of a last grid and the discs around them. The discs of all rounds have the total area $1 + ( \frac\pi2 - 1 ) ( 1 - \frac\pi4 )^k$ up to an error that gets as small as we like with finer grids. For $k = 0, 1, 2, 3$ this is $1.571$, $1.122$, $1.026$ and $1.006$.
 :::
 
 The theorem also holds inside a plane. Let $V \subset \mathbb{R}^n$ be a linear subspace of dimension $m$. An isometry of $V$ onto $\mathbb{R}^m$ keeps $\mathcal{H}^m$ by @prop:haus-lipschitz, since intersecting the sets of a cover with $V$ does not increase their diameters. So $\mathcal{H}^m$ on $V$ is Lebesgue measure of dimension $m$. For example, $\mathcal{H}^1$ of a segment in $\mathbb{R}^n$ is its length.
