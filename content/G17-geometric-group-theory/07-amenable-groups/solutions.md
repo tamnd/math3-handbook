@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:amen-isoperimetric
 1. They are equal, since $s = 1$ gives no edge that leaves a set. Only the number $|S|$ changes, so $h(G, S)/|S|$ becomes smaller.
 2. $F = \{ 0, 1, \dots, 2n - 1 \} \times \mathbb{Z}/2$ has $4n$ elements, and four edges leave it, two at each end.
-3. The set $f^{-1}(F)$ can be empty or very small, since $f$ need not reach the points of $F$. The set $E$ has at least $|F| / b_H(C)$ elements.
+3. The set $f^{-1}(F)$ can be empty or small, since $f$ need not reach the points of $F$. The set $E$ has at least $|F| / b_H(C)$ elements.
 :::
 
 ::: answer chk:amen-measures
@@ -146,7 +146,7 @@ A *section* of a group $G$ is a quotient $K/L$ of a subgroup $K$ of $G$. A secti
 
 *Subgroups and quotients.* Their sections are sections of the group.
 
-*Unions.* Let $G$ be the union of groups in $\mathcal{C}$ such that any two of them lie in a third one, and let $K/L$ be a finitely generated section in which each element has finite order. Choose finitely many elements of $K$ whose classes generate $K/L$, and let $K_0$ be the subgroup that they generate. Then $K_0$ lies in one group of the union, and $K_0/(K_0 \cap L) \cong K_0L/L = K/L$. So $K/L$ is a section of a group in $\mathcal{C}$, and it is finite.
+*Unions.* Let $G$ be the union of groups in $\mathcal{C}$ such that any two of them lie in a third one. Let $K/L$ be a finitely generated section in which each element has finite order. Choose finitely many elements of $K$ whose classes generate $K/L$, and let $K_0$ be the subgroup that they generate. Then $K_0$ lies in one group of the union, and $K_0/(K_0 \cap L) \cong K_0L/L = K/L$. So $K/L$ is a section of a group in $\mathcal{C}$, and it is finite.
 
 *Extensions.* Let $N$ be a normal subgroup of $G$ with $N$ and $G/N$ in $\mathcal{C}$. Let $Q = K/L$ be a finitely generated section of $G$ in which each element has finite order. Let $M$ be the image of $K \cap N$ in $Q$. It is a normal subgroup of $Q$.
 

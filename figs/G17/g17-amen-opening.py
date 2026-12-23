@@ -36,16 +36,16 @@ ALT = ("On the left a square of 25 points in a grid. Five short edges lead out o
 def opening(a, b):
     a.view(-1.1, N + 0.1, -1.1, N + 0.1)
     for p, q in IN:
-        a.path([p, q], color="accent", width=0.8)
+        a.path([p, q], color="series1", width=0.8)
     for p, q in OUT:
         a.path([p, q], color="series2", width=1.3)
     for p in SQUARE:
-        a.point(p, color="accent", r=2.0)
+        a.point(p, color="series1", r=2.0)
     size = max(x for x, _ in POS.values()) * 1.03
     b.view(-size, size, -size, size)
     for v, w in EDGES:
         out = (v, w) in LEAVE
-        b.path([POS[v], POS[w]], color="series2" if out else "accent", width=1.1 if out else 0.8)
+        b.path([POS[v], POS[w]], color="series2" if out else "series1", width=1.1 if out else 0.8)
     for w in BALL:
-        b.point(POS[w], color="accent", r=2.0 if len(w) < 2 else 1.7)
+        b.point(POS[w], color="series1", r=2.0 if len(w) < 2 else 1.7)
     a.caption, b.caption = r"$\mathbb{Z}^2$: $|F| = 25$, $|\partial F| = 20$", r"$F_2$: $|F| = 17$, $|\partial F| = 36$"

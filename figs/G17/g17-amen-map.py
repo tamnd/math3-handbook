@@ -28,10 +28,10 @@ def classes(c):
     c.view(-0.1, 6.45, -0.15, 2.35)
     for i in reversed(range(5)):
         x, y = RIGHT[i], TOP[i]
-        c.rounded_rect(0.06 * (4 - i), 0.06 * (4 - i), x, y, 0.08, color="accent", width=0.8)
+        c.rounded_rect(0.06 * (4 - i), 0.06 * (4 - i), x, y, 0.08, color="series1", width=0.8)
         c.label((0.06 * (4 - i) + 0.03, y - 0.19), CLASSES[i][0], pos="right", math=False, size="footnotesize")
         c.label(((x + RIGHT[i - 1]) / 2 if i else x / 2 + 0.12, 0.33 if i else 0.36 - 0.12), CLASSES[i][1], pos="center",
-                color="accent")
+                color="series1")
     c.path([(LINE, -0.1), (LINE, 2.3)], color="ink", width=1.6)
     for y0, y1, words, name in ((1.2, 2.2, "no free subgroup", "B(2, 665)"), (0.0, 1.0, "free subgroup", "F_2")):
         c.rounded_rect(LINE + 0.25, y0, 6.4, y1, 0.08, color="series2", width=0.8)

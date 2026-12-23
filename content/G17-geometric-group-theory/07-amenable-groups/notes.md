@@ -12,7 +12,7 @@ Følner characterized these groups by finite sets with a small boundary [@folner
 
 Chapter 8 treats groups with property (T), which are far from amenable: an amenable group with this property is finite. G30 uses both classes for lattices.
 
-N16 defines an amenable group as a countable group with finite sets $F_n$ such that $|gF_n \mathbin{\triangle} F_n| / |F_n| \to 0$ for each $g$, and there the group multiplies from the left. For a finitely generated group this is our definition for the sets $F_n^{-1}$: a generator changes a set by at most its boundary, and a product of $k$ generators by at most $k$ times as much. N51 treats locally compact groups, and P4 treats random walks.
+N16 defines an amenable group as a countable group with finite sets $F_n$ such that $|gF_n \mathbin{\triangle} F_n| / |F_n| \to 0$ for each $g$. There the group multiplies from the left. For a finitely generated group this is our definition for the sets $F_n^{-1}$. A generator changes a set by at most its boundary, and a product of $k$ generators by at most $k$ times as much. N51 treats locally compact groups, and P4 treats random walks.
 
 ## Other books
 

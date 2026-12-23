@@ -1,0 +1,11 @@
+key: openai2026g
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Thompson's group F is nonamenable"
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Thompsons-group-F-is-nonamenable-September-23-2026/paper.pdf
+open: true
+note: Claims that Thompson's group F is not amenable. Not refereed.

@@ -33,14 +33,14 @@ def lamplighter(c):
     for (on, p), (_, q) in STEPS:
         x, out = COL[on], ((on, p), (on, q)) in LEAVE
         lo, hi = (p, q) if not out else ((-0.55, 0) if p < 0 else (N - 1, N - 0.45))
-        c.path([(x, lo), (x, hi)], color="series2" if out else "accent", width=1.3 if out else 1.0,
+        c.path([(x, lo), (x, hi)], color="series2" if out else "series1", width=1.3 if out else 1.0,
                dash="dashed" if out else "solid")
     for (on, p), (off, _) in SWITCH:
         x, y = COL[on], COL[off]
         h = 0.2 + 0.05 * (y - x - 1)
         c.path([(x + (y - x) * t / 24, p + 4 * h * t / 24 * (1 - t / 24)) for t in range(25)], color="muted", width=0.8)
     for on, p in F:
-        c.point((COL[on], p), color="accent", r=2.0)
+        c.point((COL[on], p), color="series1", r=2.0)
     for on, x in COL.items():
         c.label((x, -0.6), name(on), pos="below", size="footnotesize")
     for p in range(N):

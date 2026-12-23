@@ -46,7 +46,7 @@ Otherwise $F_2$ would be amenable by part 1 of @thm:amen-closure, but $h = 2$ fo
 :::
 
 ::: example ex:amen-list (Groups that we know)
-The lamplighter group $L_2$ and $BS(1, 2)$ are solvable, so they are amenable. For $L_2$ we saw the sets, and for $BS(1, 2)$ you find them in @exr:amen-solvable-sets. These groups have exponential growth. The group $SL(2, \mathbb{Z})$ has a free subgroup of rank $2$ (@ex:hypg-sanov), so it is not amenable. The same holds for each hyperbolic group that is infinite and does not contain $\mathbb{Z}$ as a subgroup of finite index (@thm:hypg-free-subgroup), for example for the fundamental group of a closed surface of genus at least $2$.
+The lamplighter group $L_2$ and $BS(1, 2)$ are solvable, so they are amenable. For $L_2$ we saw the sets, and for $BS(1, 2)$ you find them in @exr:amen-solvable-sets. These groups have exponential growth. The group $SL(2, \mathbb{Z})$ has a free subgroup of rank $2$ (@ex:hypg-sanov), so it is not amenable. The same holds for each hyperbolic group that is infinite and does not contain $\mathbb{Z}$ as a subgroup of finite index (@thm:hypg-free-subgroup). An example is the fundamental group of a closed surface of genus at least $2$.
 :::
 
 ## The elementary groups
@@ -60,7 +60,7 @@ Call a class of groups closed if it contains, with its members, all isomorphic g
 The amenable groups form such a class, so each elementary amenable group is amenable. Solvable groups are elementary amenable. Is each amenable group elementary amenable? Day noted in 1957 that this was not known [@day1957]. The answer is no: Grigorchuk's group $\mathfrak{G}$ is amenable by its growth. But a finitely generated elementary amenable group in which each element has finite order is finite, and $\mathfrak{G}$ is an infinite group of this kind (@thm:grow-grigorchuk). @exr:amen-chou has the proof. @fig:amen-map puts the classes in order.
 
 ::: figure fig:amen-map {fig=g17-amen-map width=1.0}
-Classes of finitely generated groups, each inside the next one, with one example that is not in the class before. To the right of the line the groups are not amenable. Most of them that we know have a free subgroup of rank $2$, and Section 7.8 has some that do not.
+Classes of finitely generated groups, each inside the next one, with one example that is not in the class before. To the right of the line the groups are not amenable. Most of them that we know have a free subgroup of rank $2$, and Section 7.8 has some that do not. The group $A_5 \wr \mathbb{Z}$ is the lamplighter group with lamps in $A_5$ in place of $\mathbb{Z}/2$, and $B(2, 665)$ is a group of Adian from Section 7.8.
 :::
 
 ::: check chk:amen-closure

@@ -11917,3 +11917,71 @@
   home: G17/04-hyperbolic-groups/08-hypg-common
   prerequisites: [simplicial-complex, metric-space]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 7: Amenable groups.
+- id: isoperimetric-constant-group
+  term:
+    en: isoperimetric constant of a group
+    vi: hằng số đẳng chu của một nhóm
+  forms:
+    en: [isoperimetric constants of groups]
+    vi: [các hằng số đẳng chu của nhóm]
+  home: G17/07-amenable-groups/02-amen-isoperimetric
+  prerequisites: [cayley-graph]
+  mathlib: none
+- id: amenable-finitely-generated-group
+  term:
+    en: amenable finitely generated group
+    vi: nhóm hữu hạn sinh amenable
+  forms:
+    en: [amenable finitely generated groups]
+    vi: [các nhóm hữu hạn sinh amenable]
+  home: G17/07-amenable-groups/02-amen-isoperimetric
+  prerequisites: [isoperimetric-constant-group]
+  mathlib: none
+- id: invariant-finitely-additive-measure
+  term:
+    en: invariant finitely additive measure
+    vi: độ đo cộng tính hữu hạn bất biến
+  forms:
+    en: [invariant finitely additive measures]
+    vi: [các độ đo cộng tính hữu hạn bất biến]
+  home: G17/07-amenable-groups/03-amen-measures
+  prerequisites: [group-action]
+  mathlib: none
+- id: paradoxical-group
+  term:
+    en: paradoxical group
+    vi: nhóm nghịch lý
+  forms:
+    en: [paradoxical groups]
+    vi: [các nhóm nghịch lý]
+  home: G17/07-amenable-groups/04-amen-tarski
+  prerequisites: [group-action]
+  mathlib: none
+- id: elementary-amenable-group
+  term:
+    en: elementary amenable group
+    vi: nhóm amenable sơ cấp
+  forms:
+    en: [elementary amenable groups]
+    vi: [các nhóm amenable sơ cấp]
+  home: G17/07-amenable-groups/05-amen-closure
+  prerequisites: [amenable-finitely-generated-group]
+  mathlib: none
+- id: kesten-criterion
+  term:
+    en: Kesten's criterion
+    vi: tiêu chuẩn Kesten
+  home: G17/07-amenable-groups/06-amen-kesten
+  prerequisites: [amenable-finitely-generated-group]
+  mathlib: none
+- id: simple-random-walk-group
+  term:
+    en: simple random walk on a group
+    vi: bước ngẫu nhiên đơn giản trên một nhóm
+  forms:
+    en: [simple random walks on groups]
+    vi: [các bước ngẫu nhiên đơn giản trên nhóm]
+  home: G17/07-amenable-groups/07-amen-walks
+  prerequisites: [cayley-graph]
+  mathlib: none
