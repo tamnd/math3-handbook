@@ -38,7 +38,7 @@ Let $X$ be a compact metric space, let $\mu$ be a probability measure on its Bor
 The space is separable (@prop:cpt-separable), so it has a countable base $U_1, U_2, \dots$ of open sets (@thm:sax-second-countable). By @thm:prc-poincare there is a null set $Z_j$ such that each point of $U_j \setminus Z_j$ returns to $U_j$ infinitely often. Let $x$ be outside the null set $\bigcup_j Z_j$. For $i \ge 1$ choose a $U_j$ that contains $x$ and lies in the ball with center $x$ and radius $\frac1i$. Infinitely many $n$ have $T^n x \in U_j$, so we can take $n_i > n_{i-1}$ with $d(T^{n_i} x, x) < \frac1i$.
 :::
 
-The proof works in each separable metric space, and $T$ need not be continuous. N10 proves that a continuous map of a compact space has a recurrent point (@thm:erg-birkhoff-recurrence). This answers the question of @sec:prc-opening.
+The proof works in each separable metric space, and $T$ need not be continuous. N10 proves that a continuous map of a compact space has a recurrent point (@thm:erg-birkhoff-recurrence). @thm:prc-poincare answers the question of @sec:prc-opening.
 
 ::: pitfall pit:prc-poincare (What the theorem does not say)
 The points of $A$ return at different times, so there may be no single $n$ at which more than a small part of $A$ is back in $A$. The theorem also needs a finite measure: for $x \mapsto x + 1$ on the line no point returns to $[0, 1)$. @sec:prc-infinite treats this case.

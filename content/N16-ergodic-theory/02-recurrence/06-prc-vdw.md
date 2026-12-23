@@ -40,7 +40,7 @@ Let $r, k \ge 1$. If each positive integer has one of $r$ colors, there are $a, 
 :::
 
 ::: proof
-Let $k \ge 2$. A coloring $c$ is a point $s = (c(1), c(2), c(3), \dots)$ of the space $\Sigma_r$ of all sequences of $r$ symbols, and the shift $\sigma$ drops the first symbol (@def:symb-shift). The space is compact (@prop:symb-cantor), and two sequences with a distance below $1$ have the same first symbol (@prop:symb-cylinders). Let $X$ be the closure of the orbit $\{ \sigma^m s : m \ge 0 \}$. It is compact and $\sigma(X) \subseteq X$.
+For $k = 1$ there is nothing to prove. Let $k \ge 2$. A coloring $c$ is a point $s = (c(1), c(2), c(3), \dots)$ of the space $\Sigma_r$ of all sequences of $r$ symbols, and the shift $\sigma$ drops the first symbol (@def:symb-shift). The space is compact (@prop:symb-cantor), and two sequences with a distance below $1$ have the same first symbol (@prop:symb-cylinders). Let $X$ be the closure of the orbit $\{ \sigma^m s : m \ge 0 \}$. It is compact and $\sigma(X) \subseteq X$.
 
 By @thm:prc-multiple-recurrence for $k - 1$ and $\varepsilon = 1$ there are $x \in X$ and $n \ge 1$ such that $x, \sigma^n x, \dots, \sigma^{(k-1)n}x$ have the same first symbol. So $x$ has the same symbol at the places $0, n, \dots, (k-1)n$. The sequences that agree with $x$ at the first $(k-1)n + 1$ places form an open set around $x$, so it contains some $\sigma^m s$. The symbol of $\sigma^m s$ at the place $i$ is $c(m + 1 + i)$. So $a = m + 1$ and $n$ are the numbers that we need.
 :::
