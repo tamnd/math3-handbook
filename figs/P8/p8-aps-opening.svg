@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.95pt" height="93.81pt" viewBox="0 0 339.95 93.81">
 <!-- figure p8-aps-opening from figs/P8/p8-aps-opening.py, function opening; fig:aps-opening -->
-<metadata id="m3-figure">{"name": "p8-aps-opening", "source": "figs/P8/p8-aps-opening.py", "function": "opening", "labels": ["fig:aps-opening"], "sha256": "ee486bbf78f980f9b682f4b4f5f8f6a0d81cb519056c2a33b0d53465833b9692", "alt": "Three panels with dots, a dashed ellipse that rises to the right, and a solid ellipse. (a) With five dots the solid ellipse has a different size or direction. (b) With 20 dots the two are closer. (c) With 200 dots they nearly agree."}</metadata>
+<metadata id="m3-figure">{"name": "p8-aps-opening", "source": "figs/P8/p8-aps-opening.py", "function": "opening", "labels": ["fig:aps-opening"], "sha256": "1916d9799195aaf5985e078a66b69791c59a78b0034a3cc185e396c4dfd9184d", "alt": "Three panels with dots, a dashed ellipse that rises to the right, and a solid ellipse. (a) With five dots the solid ellipse is much thinner and longer. (b) With 20 dots the two are closer. (c) With 200 dots they nearly agree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
