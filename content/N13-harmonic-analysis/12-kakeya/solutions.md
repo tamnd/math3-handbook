@@ -223,3 +223,42 @@ So $|K| \ge \binom{q+n-1}{n} = \frac{q(q+1) \cdots (q + n - 1)}{n!} \ge \frac{q^
 ::: solution exr:hkk-search
 The function `Search` of `examples/N13/kakeya` halves its step from $0.02$ down to $0.001$. The area falls from $0.280 \, |T|$ to $0.250 \, |T|$, which is $\frac{2}{k+2}$ for $k = 6$. The ratios are then about $0.862$, $0.870$, $0.823$, $0.810$, $0.705$ and $0.710$. The ratios of @exr:hkk-best-ratio are $\frac78$, $\frac67$, $\frac56$, $\frac45$, $\frac34$ and $\frac23$. They are not far from each other, and near this point the area changes little. The search finds no smaller area. This is not a proof that $\frac{2}{k+2}$ is the least value for all slides of this kind.
 :::
+
+::: solution exr:hkk-lean
+The quotient $\frac{\log k}{k}$ tends to $0$. For $k \ge 1$ we have $0 \le 1 - \frac{\log k}{k}$ and $\big( 1 - \frac{\log k}{k} \big)^k \le e^{-\log k} = \frac1k$. So the first term is between $0$ and $\frac{1}{k^2}$.
+
+```lean
+import Mathlib.Analysis.Complex.Exponential
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Analysis.SpecificLimits.Basic
+
+open Filter Topology Real
+
+/-- For `α = 1 - log k / k`, the bound `α ^ (2k) + 2(1 - α)` of the tree tends to 0. -/
+theorem tree_bound_tendsto : Tendsto
+    (fun k : ℕ => (1 - log k / k) ^ (2 * k) + 2 * (1 - (1 - log k / k))) atTop (𝓝 0) := by
+  have h1 : Tendsto (fun k : ℕ => log k / k) atTop (𝓝 0) :=
+    isLittleO_log_id_atTop.tendsto_div_nhds_zero.comp tendsto_natCast_atTop_atTop
+  have h2 : Tendsto (fun k : ℕ => (1 / (k : ℝ)) ^ 2) atTop (𝓝 0) := by
+    simpa using (tendsto_one_div_atTop_nhds_zero_nat (𝕜 := ℝ)).pow 2
+  have h3 : Tendsto (fun k : ℕ => (1 - log k / k) ^ (2 * k)) atTop (𝓝 0) := by
+    refine squeeze_zero' (Eventually.of_forall fun k => ?_) ?_ h2
+    · rw [pow_mul]
+      positivity
+    · filter_upwards [eventually_ge_atTop 1] with k hk
+      have hk' : (0 : ℝ) < k := by exact_mod_cast hk
+      have hle : log k ≤ k := (log_le_sub_one_of_pos hk').trans (by linarith)
+      have hq : (0 : ℝ) ≤ 1 - log k / k := by
+        rw [sub_nonneg, div_le_one hk']
+        exact hle
+      have he : (1 - log k / k) ^ k ≤ 1 / k := by
+        calc (1 - log k / k) ^ k ≤ exp (-log k) := one_sub_div_pow_le_exp_neg hle
+          _ = 1 / k := by rw [exp_neg, exp_log hk', one_div]
+      calc (1 - log k / k) ^ (2 * k) = ((1 - log k / k) ^ k) ^ 2 := by rw [mul_comm, pow_mul]
+        _ ≤ (1 / (k : ℝ)) ^ 2 := pow_le_pow_left₀ (pow_nonneg hq k) he 2
+  simpa using h3.add (h1.const_mul 2)
+```
+
+The code was checked with Lean 4.36.0 and Mathlib.
+:::

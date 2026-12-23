@@ -78,7 +78,7 @@ $$ A \ge \sqrt{c_0} \, \Big( \frac{k+2}{2} \Big)^{\frac12 - \frac1p} , \qquad c_
 For $p = 4$ the power is $\frac14$. One half-plane already needs $A \ge 1$, and the right side is larger than $1$ only when $k$ is larger than about $1.95$ million. So the constant grows without a bound, but the lower bound grows only like a power of the logarithm of the number of directions. For $p$ near $2$ the power is near $0$, and for $p = 2$ nothing grows.
 :::
 
-The theorem has a consequence for Fourier series. For $f$ on the torus $\mathbb{T}^2$ the partial sums over the squares $|k_i| \le N$ converge to $f$ in $L^p$ for $1 < p < \infty$. The partial sums over the discs $|k| \le N$ do this for all $f \in L^p$ only if $p = 2$ (@exr:hkk-partial-sums). A smoother cut helps. Chapter 11 has the means of Bochner and Riesz, with the symbol $(1 - |\xi|^2)^a$ in the ball.
+The theorem has a consequence for Fourier series. For $f$ on the torus $\mathbb{T}^2$ the partial sums over the squares $|k_i| \le N$ converge to $f$ in $L^p$ for $1 < p < \infty$. The partial sums over the discs $|k| \le N$ do this for all $f \in L^p$ only if $p = 2$ (@exr:hkk-partial-sums). A smoother cut helps. The means of Bochner and Riesz have the symbol $(1 - |\xi|^2)^a$ in the ball, and @thm:hrs-bochner-riesz gives bounds for them.
 
 ::: check chk:hkk-ball
 1. Why does @thm:hkk-fefferman not contradict @prop:hml-polygon for a square?
