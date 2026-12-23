@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $J_L$ | the Jacobian of a linear map L, the root of the determinant of L^{\mathsf T} L or of L L^{\mathsf T} | @sec:arco-jacobian |
-| $Jf$ | the Jacobian of a Lipschitz map f, a function on its domain | @sec:arco-jacobian |
-| $\int^* g$ | the upper integral of a function that may not be measurable, as \int^* g | @sec:arco-eilenberg |
-| $\pi_e$ | the orthogonal projection onto the space orthogonal to the unit vector e, as \pi_e | @sec:arco-cauchy |
+| $J_L$ | the Jacobian of a linear map $L$, the root of the determinant of $L^{\mathsf T} L$ or of $L L^{\mathsf T}$ | @sec:arco-jacobian |
+| $Jf$ | the Jacobian of a Lipschitz map $f$, a function on its domain | @sec:arco-jacobian |
+| $\int^* g$ | the upper integral of a function that may not be measurable | @sec:arco-eilenberg |
+| $\pi_e$ | the orthogonal projection onto the space orthogonal to the unit vector $e$ | @sec:arco-cauchy |
