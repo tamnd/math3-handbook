@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Serre và định lý"
 source: content/G6-riemann-surfaces/06-riemann-roch/04-rroc-serre-duality.md
-source_hash: "7442630a"
+source_hash: "e91d2241"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Các số $\operatorname{Res}_\infty(v^{-n} \omega)$ trên $y^2 = x^5 - 1$ với
 
 ## Đối ngẫu Serre
 
-::: theorem thm:rroc-serre-duality (Đối ngẫu Serre)
+::: theorem thm:rroc-serre-duality (Đối ngẫu Serre) {lean="none: chứng minh cần định lý thặng dư trên một mặt compact cho cặp thặng dư, mà Mathlib không có"}
 Cho $D$ là một ước trên một mặt Riemann compact $X$. Phép ghép cặp thặng dư cho một đẳng cấu từ $\Omega(D)$ lên không gian đối ngẫu của $H^1(D)$. Đặc biệt
 $$ h^1(D) = l(K - D) . $$ {#eq:rroc-serre-dimension}
 :::
@@ -46,7 +46,7 @@ $$ h^1(D) = l(K - D) . $$ {#eq:rroc-serre-dimension}
 $$ (f \varphi)(r) = \varphi(f r) , \qquad r \in \mathcal{R} . $$
 Nếu $f \in L(A)$ và $r \in \mathcal{R}(D - A)$ thì $f r \in \mathcal{R}(D)$, vì $-A(p) - (D(p) - A(p)) = -D(p)$. Vậy $f \varphi$ bằng $0$ trên $\mathcal{R}(D - A)$ và trên $\mathcal{M}(X)$: nó là một phiếm hàm trên $H^1(D - A)$. Với phiếm hàm $\varphi_\omega(r) = \langle r, \omega \rangle$ của một vi phân, ta có $f \varphi_\omega = \varphi_{f \omega}$.
 
-::: lemma lem:rroc-functionals (Hai phiếm hàm sai khác một hàm)
+::: lemma lem:rroc-functionals (Hai phiếm hàm sai khác một hàm) {lean="none: chứng minh dùng dạng thứ nhất của định lý Riemann-Roch, mà Mathlib không có"}
 Cho $\varphi_1$ và $\varphi_2$ là các phiếm hàm khác không trên $H^1(D)$. Có các hàm khác không $f_1, f_2 \in \mathcal{M}(X)$ với $f_1 \varphi_1 = f_2 \varphi_2$.
 :::
 
@@ -75,7 +75,7 @@ Bước 1 là nửa dễ. Nó cho $l(K - D) \leq h^1(D)$. Nửa còn lại nói 
 
 ## Định lý
 
-::: theorem thm:rroc-riemann-roch (Định lý Riemann-Roch)
+::: theorem thm:rroc-riemann-roch (Định lý Riemann-Roch) {lean="none: Mathlib không có định lý Riemann-Roch cho các mặt Riemann compact"}
 Cho $D$ là một ước và $K$ là một ước chính tắc trên một mặt Riemann compact $X$ giống $g$. Khi đó
 $$ l(D) - l(K - D) = \deg D + 1 - g . $$ {#eq:rroc-riemann-roch}
 :::

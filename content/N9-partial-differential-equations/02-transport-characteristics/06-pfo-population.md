@@ -16,7 +16,7 @@ the part of the newborn that reaches the age $a$.
 Life lines in the $(a, t)$ plane. Below the diagonal $a = t$ they start from the initial population at $t = 0$. Above it they start from births at $a = 0$. Each line is the set of individuals with one time of birth $t - a$.
 :::
 
-::: proposition prop:pfo-population (Age and growth)
+::: proposition prop:pfo-population (Age and growth) {lean="none: Mathlib has no solution of the age-structured population model with the renewal equation"}
 Let $\mu, \beta \colon [0, \infty) \to [0, \infty)$, with $\mu$ continuous. Let $\beta$ be bounded and piecewise continuous, zero outside some $[0, A]$, with $\int \beta > 0$.
 
 1. Let $u$ be a $C^1$ solution of @eq:pfo-age on $[0, \infty) \times [0, \infty)$ with $u(a, 0) = g(a)$, and let $B(t) = u(0, t)$. Then

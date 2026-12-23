@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quả"
 source: content/G6-riemann-surfaces/06-riemann-roch/05-rroc-consequences.md
-source_hash: "a681a282"
+source_hash: "d30ccef3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Ước chính tắc và bậc lớn
 
-::: proposition prop:rroc-canonical (Ước chính tắc)
+::: proposition prop:rroc-canonical (Ước chính tắc) {lean="none: chứng minh dùng định lý Riemann-Roch, mà Mathlib không có"}
 Cho $K$ là một ước chính tắc trên $X$. Khi đó $l(K) = g$ và $\deg K = 2g - 2$. Nếu $g \geq 1$ thì $|K|$ không có điểm cơ sở. Vậy với mỗi $p \in X$, có một vi phân chỉnh hình khác $0$ tại $p$.
 :::
 
@@ -18,7 +18,7 @@ Cho $K$ là một ước chính tắc trên $X$. Khi đó $l(K) = g$ và $\deg K
 Khẳng định thứ nhất gom hai phép kiểm tra sau @thm:rroc-riemann-roch. Cho $g \geq 1$ và $p \in X$. Một hàm khác hằng trong $L(p)$ sẽ có đúng một cực điểm, cấp $1$, và khi đó $X$ sẽ là $\mathbb{P}^1$ theo @cor:brc-simple-pole. Vậy $l(p) = 1$. Định lý với $D = p$ cho $1 - l(K - p) = 2 - g$, nên $l(K - p) = g - 1 = l(K) - 1$. Đây là @eq:divl-base-point-free. Theo @eq:rroc-omega-dimension, nó nói rằng $\Omega(p) \neq \Omega(0)$.
 :::
 
-::: proposition prop:rroc-large-degree (Bậc lớn)
+::: proposition prop:rroc-large-degree (Bậc lớn) {lean="none: chứng minh dùng định lý Riemann-Roch, mà Mathlib không có"}
 Cho $D$ là một ước trên $X$.
 
 1. Nếu $\deg D > 2g - 2$ thì $l(D) = \deg D + 1 - g$.
@@ -36,7 +36,7 @@ Vậy dãy $l(np) - (n + 1 - g)$ của Mục 6.2 bằng $0$ với $n \geq 2g - 1
 
 ## Giống 0
 
-::: theorem thm:rroc-genus-zero (Các mặt giống 0)
+::: theorem thm:rroc-genus-zero (Các mặt giống 0) {lean="none: chứng minh dùng định lý Riemann-Roch và mặt cầu Riemann như một đa tạp phức, mà Mathlib không có"}
 Với một mặt Riemann compact $X$, các khẳng định sau tương đương.
 
 1. $X$ có giống $0$.
@@ -55,7 +55,7 @@ Vậy, sai khác các ánh xạ song chỉnh hình, mặt cầu chỉ có một 
 
 Trên một mặt giống $1$, phần 1 của @prop:rroc-large-degree nói rằng $l(D) = \deg D$ khi $\deg D \geq 1$, giống như trên một xuyến. Chừng đó đủ để tìm một phương trình bậc ba, không cần lưới và không cần hàm $\wp$.
 
-::: proposition prop:rroc-genus-one-cubic (Giống 1 và các đường bậc ba phẳng)
+::: proposition prop:rroc-genus-one-cubic (Giống 1 và các đường bậc ba phẳng) {lean="none: chứng minh dùng định lý Riemann-Roch và ánh xạ của một hệ tuyến tính vào không gian xạ ảnh, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $1$ và $p \in X$. Có $x \in L(2p)$ và $y \in L(3p)$ với cực điểm cấp $2$ và $3$ tại $p$, cùng các số $A, B \in \mathbb{C}$ sao cho
 $$ y^2 = x^3 + A x + B , $$ {#eq:rroc-cubic}
 trong đó đa thức ở vế phải có các nghiệm phân biệt. Các hàm $x, y, 1$ lập thành một cơ sở của $L(3p)$, và $\varphi = (x : y : 1)$ là một phép nhúng $X$ vào $\mathbb{P}^2$. Ảnh của nó là đường cong phẳng xạ ảnh trơn $C$ với phương trình $Y^2 Z = X^3 + A X Z^2 + B Z^3$, và $\varphi \colon X \to C$ là song chỉnh hình.
@@ -85,7 +85,7 @@ Hàm $y_2 = y_1 + \frac{1}{2}(c x_1 + e)$ khử số hạng thứ hai ở vế t
 
 ## Các đường cong phẳng
 
-::: proposition prop:rroc-cubic-genus (Các đường bậc ba phẳng không phải mặt cầu)
+::: proposition prop:rroc-cubic-genus (Các đường bậc ba phẳng không phải mặt cầu) {lean="none: chứng minh dùng mô tả các mặt giống 0, điều này dựa trên định lý Riemann-Roch mà Mathlib không có"}
 Mỗi đường bậc ba phẳng xạ ảnh trơn có giống $1$. Cho $C$ là một đường cong phẳng xạ ảnh trơn bậc $d \geq 3$. Khi đó $C$ không song chỉnh hình với $\mathbb{P}^1$, và mỗi ánh xạ chỉnh hình $\mathbb{P}^1 \to C$ đều là hằng.
 :::
 
@@ -93,7 +93,7 @@ Mỗi đường bậc ba phẳng xạ ảnh trơn có giống $1$. Cho $C$ là m
 Theo @prop:brc-plane-curve-genus, giống của $C$ là $g = (d - 1)(d - 2)/2$. Với $d = 3$ nó bằng $1$, và với $d \geq 3$ nó ít nhất bằng $1$. Giả sử $f \colon \mathbb{P}^1 \to C$ chỉnh hình và khác hằng, có bậc $n \geq 1$. Công thức Riemann-Hurwitz @eq:brc-riemann-hurwitz nói rằng $-2 = n(2g - 2) + b$ với $b \geq 0$. Vế phải ít nhất bằng $0$, mâu thuẫn. Một ánh xạ song chỉnh hình sẽ là một $f$ như vậy.
 :::
 
-::: proposition prop:rroc-plane-differentials (Mọi vi phân trên một đường cong phẳng)
+::: proposition prop:rroc-plane-differentials (Mọi vi phân trên một đường cong phẳng) {lean="none: chứng minh dùng các vi phân trên một đường cong phẳng trơn và định lý Riemann-Roch, mà Mathlib không có"}
 Cho $C$ là một đường cong phẳng xạ ảnh trơn bậc $d \geq 3$, với phương trình afin $f(x, y) = 0$. Mỗi vi phân chỉnh hình trên $C$ có dạng $P \, dx/f_y$ với đúng một đa thức $P(x, y)$ bậc nhiều nhất $d - 3$.
 :::
 
@@ -105,7 +105,7 @@ Theo @thm:sdf-plane-curve-differentials, các vi phân này lập thành một k
 
 Trong khoảng $0 \leq \deg D \leq 2g - 2$, cả hai số hạng $l(D)$ và $l(K - D)$ đều có thể dương. Định lý chỉ cho hiệu của chúng. Một cận cho từng số hạng đến từ tích của các hàm.
 
-::: lemma lem:rroc-products (Tích)
+::: lemma lem:rroc-products (Tích) {lean="none: chứng minh cần l(D) hữu hạn, điều này dựa trên bậc của một ánh xạ chỉnh hình mà Mathlib không có"}
 Cho $A$ và $B$ là các ước trên $X$ với $l(A) > 0$ và $l(B) > 0$. Khi đó $l(A) + l(B) \leq l(A + B) + 1$.
 :::
 
@@ -115,7 +115,7 @@ $$ a_1 + b_1 < a_1 + b_2 < \dots < a_1 + b_t < a_2 + b_t < \dots < a_s + b_t , $
 tức là $s + t - 1$ số khác nhau. Các hàm có cấp khác nhau thì độc lập, nên $l(A + B) \geq s + t - 1$.
 :::
 
-::: proposition prop:rroc-clifford (Định lý Clifford)
+::: proposition prop:rroc-clifford (Định lý Clifford) {lean="none: chứng minh dùng định lý Riemann-Roch, mà Mathlib không có"}
 Cho $D$ là một ước trên $X$ với $l(D) > 0$ và $l(K - D) > 0$. Khi đó
 $$ 2 (l(D) - 1) \leq \deg D . $$ {#eq:rroc-clifford}
 :::

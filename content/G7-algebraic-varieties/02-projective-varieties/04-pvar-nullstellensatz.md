@@ -6,7 +6,7 @@ title: The projective Nullstellensatz
 
 In affine space over the algebraically closed field $k$, a system of equations has no solution only when the ideal contains $1$. In $\mathbb{P}^1$ the forms $x^2$ and $y^2$ have no common zero, and $(x^2, y^2)$ does not contain $1$. Their only common zero in affine space is the origin, which is no point of $\mathbb{P}^1$. The next theorem says that this is the only new way to have no solution.
 
-::: theorem thm:pvar-nullstellensatz (Projective Nullstellensatz)
+::: theorem thm:pvar-nullstellensatz (Projective Nullstellensatz) {lean="none: Mathlib has the affine Nullstellensatz, but not the projective form with the irrelevant ideal and homogeneous ideals"}
 Let $J$ be a homogeneous ideal of $S = k[x_0, \dots, x_n]$, with $k$ algebraically closed.
 
 1. $V(J) = \emptyset$ if and only if $S_d \subseteq J$ for some $d \ge 0$. Then $S_e \subseteq J$ for all $e \ge d$.
@@ -22,7 +22,7 @@ If $J = S$, then $V(J) = \emptyset$ and $S_0 \subseteq J$, so let $J \ne S$. By 
 
 The theorem is the **projective Nullstellensatz**. The ideal $\mathfrak{m} = (x_0, \dots, x_n)$ has the zero set $\emptyset$, and no projective variety $X$ has $I(X) = \mathfrak{m}$, since $I(\emptyset) = S$. For this reason some books call $\mathfrak{m}$ the *irrelevant ideal*.
 
-::: corollary cor:pvar-dictionary (Projective varieties and ideals)
+::: corollary cor:pvar-dictionary (Projective varieties and ideals) {lean="none: Mathlib has the affine Nullstellensatz, but not the projective form with the irrelevant ideal, so the bijection with homogeneous radical ideals is not there"}
 The maps $X \mapsto I(X)$ and $J \mapsto V(J)$ are inverse bijections between the projective varieties in $\mathbb{P}^n$ and the homogeneous radical ideals of $S$ different from $\mathfrak{m}$. They reverse inclusions, and the irreducible varieties match the prime ideals among these.
 :::
 
@@ -36,7 +36,7 @@ The field must be algebraically closed. Over $\mathbb{R}$ the form $x^2 + y^2 + 
 
 Here is the fundamental theorem of algebra in projective form. With the points at infinity it has no exceptions.
 
-::: proposition prop:pvar-line-hypersurface (Lines meet hypersurfaces)
+::: proposition prop:pvar-line-hypersurface (Lines meet hypersurfaces) {lean="none: Mathlib has no factorization of a binary form over an algebraically closed field into linear forms, nor the zeros of a form on a line of P^n"}
 1. A nonzero form $F(s, t)$ of degree $d \ge 1$ in two variables over $k$ is a product of $d$ linear forms. So $F$ has at least one and at most $d$ zeros in $\mathbb{P}^1$, and exactly $d$ when we count each linear factor.
 2. Let $F$ be a form of degree $d \ge 1$ on $\mathbb{P}^n$, and let $L$ be a line in $\mathbb{P}^n$. Then $L \subseteq V(F)$, or $L$ meets $V(F)$ in at least one and at most $d$ points.
 :::

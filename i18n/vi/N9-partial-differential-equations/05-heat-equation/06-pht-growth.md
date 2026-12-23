@@ -1,7 +1,7 @@
 ---
 title: "Tính duy nhất trên toàn không gian"
 source: content/N9-partial-differential-equations/05-heat-equation/06-pht-growth.md
-source_hash: "1bd43b4f"
+source_hash: "a1f7490f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Sai khác một thừa số hằng, đây là nhân với $t - S$ thay cho $t$, 
 Chặn $A e^{ax^2}$ với $A = 1$ và $a = \frac14$ (nét đứt), và hàm so sánh $\mu \Phi_S(x, 0)$ với $n = 1$, $S = \frac12$ và $\mu = 0.1$, $0.01$, $0.001$ (nét liền). Thang dọc là thang logarit. Mỗi đường nét liền cắt đường nét đứt, và từ đó trở đi nó lớn hơn, tại mọi thời điểm $t \ge 0$. Khi $\mu$ giảm, giao điểm dịch ra xa.
 :::
 
-::: theorem thm:pht-growth (Nguyên lý cực đại với một chặn tăng trưởng)
+::: theorem thm:pht-growth (Nguyên lý cực đại với một chặn tăng trưởng) {lean="none: needs the weak maximum principle for the heat equation and the Gaussian comparison functions, which Mathlib does not have"}
 Cho $T > 0$, cho $u$ liên tục trên $\mathbb{R}^n \times [0, T]$, và cho $u_t$, $u_{x_i}$ và $u_{x_i x_j}$ liên tục trên $\mathbb{R}^n \times (0, T]$. Giả sử $u_t \le \Delta u$ trên tập đó và, với các hằng số $A, a > 0$,
 $$ u(x, t) \le A e^{a|x|^2} \qquad \text{với mọi } x \in \mathbb{R}^n , \; 0 \le t \le T . $$ {#eq:pht-growth-solution}
 Khi đó
@@ -51,7 +51,7 @@ Ta phải nói rõ với những dữ kiện nào và trong lớp nghiệm nào.
 
 *Nghiệm.* Gọi $\mathcal{E}_T$ là tập mọi hàm $u$ liên tục trên $\mathbb{R}^n \times [0, T]$, có các đạo hàm liên tục $u_t$, $u_{x_i}$, $u_{x_i x_j}$ trên $\mathbb{R}^n \times (0, T]$, và thỏa mãn một chặn $|u(x, t)| \le B e^{b|x|^2}$ trên $\mathbb{R}^n \times [0, T]$. Các hằng số $B$ và $b$ có thể phụ thuộc vào $u$.
 
-::: corollary cor:pht-well-posed (Bài toán Cauchy cho phương trình truyền nhiệt)
+::: corollary cor:pht-well-posed (Bài toán Cauchy cho phương trình truyền nhiệt) {lean="none: needs the solution formula and the maximum principle for the heat equation, which Mathlib does not have"}
 Với $g$ và $T$ như trên, bài toán
 $$ u_t = \Delta u \ \text{ trên } \mathbb{R}^n \times (0, T] , \qquad u(x, 0) = g(x) $$
 có đúng một nghiệm trong lớp $\mathcal{E}_T$, và @eq:pht-solution cho nghiệm đó khi $t > 0$. Nghiệm phụ thuộc liên tục vào dữ kiện: cho $u_1, u_2$ là các nghiệm ứng với $g_1$ và $g_2$.

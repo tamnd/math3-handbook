@@ -1,0 +1,11 @@
+key: duistermaatkolk2000
+type: book
+authors: [Johannes J. Duistermaat, Johan A. C. Kolk]
+title: Lie Groups
+series: Universitext
+publisher: Springer
+address: Berlin, Heidelberg
+year: 2000
+doi: 10.1007/978-3-642-56936-4
+open: false
+note: A graduate text on Lie groups. Chapter 1 treats the exponential map, its derivative and the product in logarithmic coordinates for a general Lie group.

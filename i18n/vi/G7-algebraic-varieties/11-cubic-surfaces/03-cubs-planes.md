@@ -1,7 +1,7 @@
 ---
 title: "Năm mặt phẳng"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/03-cubs-planes.md
-source_hash: "dec2b906"
+source_hash: "41ecbb87"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ và $[x : y : s]$ là các tọa độ trong $H_{[\lambda : \mu]}$, với $l$ l�
 $$ F(x, y, \lambda s, \mu s) = s \, (ax^2 + bxy + cy^2 + dxs + eys + fs^2) , $$ {#eq:cubs-section}
 trong đó $a, \dots, f$ bây giờ chỉ các giá trị tại $(\lambda, \mu)$. Nhân tử trong ngoặc là *đường conic còn lại* của $H_{[\lambda : \mu]}$.
 
-::: lemma lem:cubs-conic (Khi nào một đường conic là một cặp đường thẳng)
+::: lemma lem:cubs-conic (Khi nào một đường conic là một cặp đường thẳng) {lean="none: Mathlib does not have the criterion that a ternary quadratic form is a product of two linear forms exactly when this determinant vanishes, in every characteristic"}
 Cho $q = ax^2 + bxy + cy^2 + dxs + eys + fs^2$ là một dạng có các hệ số trong $k$, và đặt
 $$ \Delta(q) = 4acf + bde - ae^2 - cd^2 - fb^2 . $$ {#eq:cubs-delta}
 Khi đó $\Delta(q) = 0$ khi và chỉ khi $q$ là tích của hai dạng tuyến tính. Điều này đúng trong mọi đặc số.
@@ -48,7 +48,7 @@ Một **mặt phẳng tiếp xúc tại ba điểm** của một mặt bậc ba 
 
 Nếu ba đường thẳng không cùng đi qua một điểm, thì mặt phẳng này là mặt phẳng tiếp xúc tại ba điểm mà ở đó hai trong ba đường cắt nhau. Đây là lý do của tên gọi.
 
-::: theorem thm:cubs-five-planes (Năm mặt phẳng chứa một đường thẳng)
+::: theorem thm:cubs-five-planes (Năm mặt phẳng chứa một đường thẳng) {lean="none: Mathlib has no tritangent planes of a smooth cubic surface with their parameters as zeros of a quintic, so this theorem has no statement there"}
 Cho $l$ là một đường thẳng trên một mặt bậc ba trơn $S$.
 
 1. Có đúng năm mặt phẳng tiếp xúc tại ba điểm $H_1, \dots, H_5$ chứa $l$. Các tham số của chúng là các không điểm của $\Delta$, và mỗi không điểm đều đơn.

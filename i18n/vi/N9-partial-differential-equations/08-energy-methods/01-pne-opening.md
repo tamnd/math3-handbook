@@ -1,7 +1,7 @@
 ---
 title: "Một đồng nhất thức"
 source: content/N9-partial-differential-equations/08-energy-methods/01-pne-opening.md
-source_hash: "d339602f"
+source_hash: "f51aac6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Với phương trình truyền nhiệt, vế trái bằng $\int_U w \, w_t \, dx
 
 Các tích phân trên $\partial U$ bằng $0$ nếu $w = 0$ trên $\partial U$ với mọi $t$, và cũng triệt tiêu nếu $\partial_\nu w = 0$ ở đó. Phần còn lại có dấu xác định.
 
-::: definition def:pne-energy-method (Phương pháp năng lượng)
+::: definition def:pne-energy-method (Phương pháp năng lượng) {lean="none: an informal description of a method, not a definition to state"}
 Trong **phương pháp năng lượng**, ta nhân một phương trình vi phân với hàm chưa biết, với đạo hàm của nó theo $t$, hoặc với một biểu thức khác của hàm đó. Sau đó ta lấy tích phân từng phần và rút ra kết luận từ dấu của các tích phân còn lại.
 :::
 

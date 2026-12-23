@@ -1,0 +1,11 @@
+key: hartmanstampacchia1966
+type: article
+authors: [Philip Hartman, Guido Stampacchia]
+title: "On some non-linear elliptic differential-functional equations"
+journal: "Acta Mathematica"
+volume: 115
+year: 1966
+pages: 271-310
+doi: 10.1007/BF02392210
+open: false
+note: Solves the Dirichlet problem in the class of Lipschitz functions for boundary values with the bounded slope condition.

@@ -14,7 +14,7 @@ Let $x_1, \dots, x_n$ be the coordinates of $\mathbb{A}^n$ and $y_1, \dots, y_m$
 
 Which functions live on $X \times Y$? From $f \in k[X]$ and $g \in k[Y]$ we get the function $(p, q) \mapsto f(p)g(q)$. Sums of such functions give all polynomial functions, since a monomial in the $x_i$ and $y_j$ is a monomial in the $x_i$ times a monomial in the $y_j$. These sums form the tensor product.
 
-::: proposition prop:avar-product-ring (The coordinate ring of a product)
+::: proposition prop:avar-product-ring (The coordinate ring of a product) {lean="none: Mathlib has no coordinate ring of a product of affine varieties as sets of points, so the isomorphism with the tensor product has no statement there"}
 Let $X$ and $Y$ be affine varieties. There is an isomorphism of $k$-algebras
 $$ \tau : k[X] \otimes_k k[Y] \to k[X \times Y] , \qquad \tau(f \otimes g)(p, q) = f(p)\,g(q) . $$ {#eq:avar-product-ring}
 :::
@@ -27,7 +27,7 @@ Thus $k[X] \otimes_k k[Y]$ is a ring of functions, and it has no nilpotent eleme
 
 ## Irreducible products
 
-::: theorem thm:avar-product (Products of irreducible varieties)
+::: theorem thm:avar-product (Products of irreducible varieties) {lean="none: Mathlib has no irreducibility of a product of affine varieties in the Zariski topology of k^(n + m), which is not the product topology"}
 Let $X$ and $Y$ be irreducible affine varieties. Then $X \times Y$ is irreducible.
 :::
 
@@ -41,7 +41,7 @@ For fixed $p$ the map $Y \to X \times Y$, $q \mapsto (p, q)$, is continuous. So 
 3. *One kind is enough.* By step 1, $Y = Y_1 \cup Y_2$. As $Y$ is irreducible, $Y = Y_i$ for some $i$. Then $X \times Y \subseteq Z_i$.
 :::
 
-::: corollary cor:avar-tensor-domain (Tensor products of domains)
+::: corollary cor:avar-tensor-domain (Tensor products of domains) {lean="none: Mathlib does not have that the tensor product of two finitely generated domains over an algebraically closed field is a domain"}
 Let $A$ and $B$ be finitely generated $k$-algebras that are domains, with $k$ algebraically closed. Then $A \otimes_k B$ is a domain.
 :::
 
@@ -65,7 +65,7 @@ Left: the diagonal $x = y$ and a point $p$ outside it. Right: a basic open set o
 
 The diagonal is useful for every variety $X \subseteq \mathbb{A}^n$. The set $\Delta_X = \{(p, p)\} \subseteq X \times X$ is closed, with the equations $x_i = y_i$. A topological space is Hausdorff exactly when its diagonal is closed in the product topology (G1, @exr:spq-hausdorff-product). Here $X$ is rarely Hausdorff, but its diagonal is closed in the finer topology.
 
-::: proposition prop:avar-agree (Maps that agree on a dense set)
+::: proposition prop:avar-agree (Maps that agree on a dense set) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points with the Zariski topology, so the closed set where two maps agree has no statement there"}
 Let $\varphi, \psi : X \to Y$ be polynomial maps. The set of the points $p \in X$ with $\varphi(p) = \psi(p)$ is closed in $X$. So if $\varphi$ and $\psi$ agree on a dense subset of $X$, then $\varphi = \psi$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Điểm trơn"
 source: content/G7-algebraic-varieties/06-plane-curves/04-pcrv-order.md
-source_hash: "ffd8dcd6"
+source_hash: "0972e683"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 
 Xét đường tròn $x^2 + y^2 = 1$ gần điểm $(1, 0)$, với $\operatorname{char} k \ne 2$. Các hàm $y$ và $x - 1$ đều triệt tiêu ở đó. Trên đường tròn $(x - 1)(x + 1) = -y^2$. Vậy $x - 1$ là $y^2$ nhân với phần tử khả nghịch $-1/(x + 1)$ của vành địa phương, và tập không điểm của nó là tiếp tuyến. Tại một điểm trơn mọi hàm đều có thể được so sánh với một hàm theo cách này.
 
-::: theorem thm:pcrv-dvr (Vành địa phương tại một điểm trơn)
+::: theorem thm:pcrv-dvr (Vành địa phương tại một điểm trơn) {lean="none: Mathlib has discrete valuation rings, but no local ring of a plane curve at a smooth point to compare with them"}
 Cho $F$ là một dạng khác hằng trong $k[x, y, z]$, hoặc cho $f$ là một đa thức khác hằng trong $k[x, y]$, không có nhân tử bội. Cho $C$ là đa tạp $V(F)$ hoặc $V(f)$, và cho $p$ là một điểm trơn của $C$. Khi đó vành địa phương $\mathcal{O}_{C, p}$ là một vành định giá rời rạc. Phương trình của mọi đường thẳng đi qua $p$ khác tiếp tuyến là một phần tử đơn trị hóa.
 :::
 
@@ -25,7 +25,7 @@ Cho $\ell = \alpha x + \beta y$ là phương trình của một đường thẳn
 
 Cho $\operatorname{ord}_p$ là định giá của $\mathcal{O}_{C, p}$, và đặt $\operatorname{ord}_p(0) = \infty$. Nếu $t$ là một phần tử đơn trị hóa thì $\operatorname{ord}_p(g) = n$ nghĩa là $g = ut^n$ với $u(p) \ne 0$. Ta gọi $\operatorname{ord}_p(g)$ là *cấp* của $g$ tại $p$. Cấp của các tích cộng lại. Một dạng không phải là một hàm trên $C$, nhưng nó cũng có một cấp.
 
-::: definition def:pcrv-order (Cấp của một dạng)
+::: definition def:pcrv-order (Cấp của một dạng) {lean="none: Mathlib has no local ring of a plane curve at a smooth point as a discrete valuation ring, so the order of a form has no statement there"}
 Cho $F$ là một đường cong không có nhân tử bội và $p$ là một điểm trơn của $C = V(F)$. Cho $G \in k[x, y, z]$ là $0$ hoặc là một dạng bậc $e$. *Cấp* của $G$ tại $p$ là $\operatorname{ord}_p(G) = \operatorname{ord}_p(G/L^e)$, trong đó $L$ là một dạng tuyến tính với $L(p) \ne 0$.
 :::
 
@@ -41,7 +41,7 @@ Cho $\operatorname{char} k \ne 2$ và $F = y^2z - x^3 + xz^2$, đường cong c�
 
 Tại mọi điểm, kể cả một điểm kỳ dị, ta có thể hạn chế phương trình trên một đường thẳng.
 
-::: proposition prop:pcrv-lines (Các đường thẳng đi qua một điểm)
+::: proposition prop:pcrv-lines (Các đường thẳng đi qua một điểm) {lean="none: Mathlib has no restriction of a form to a line of P^2 with the order of its zero, so the comparison with the multiplicity has no statement there"}
 Cho $F$ là một đường cong bậc $d$, $p \in \mathbb{P}^2$, và $L$ là một đường thẳng đi qua $p$. Nếu $L$ không phải là một thành phần của $F$, đặt $r$ là cấp của không điểm của dạng $F|_L$ tại $p$, với $r = 0$ nếu $F(p) \neq 0$.
 
 1. Nếu $L$ không phải là một thành phần của $F$ thì $m_p(F) \le r \le d$. Ta có $r = m_p(F)$ khi và chỉ khi $L$ không phải là một tiếp tuyến của $F$ tại $p$.
