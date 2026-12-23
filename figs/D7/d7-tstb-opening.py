@@ -40,7 +40,6 @@ def opening(a, b):
     for i in range(5):
         a.point(up[i], r=R)
         a.point(down[i], r=R, hollow=True)
-    a.caption = "(a)"
 
     pos = {}
     for i, part in enumerate(PARTS):
@@ -53,4 +52,3 @@ def opening(a, b):
         b.segment(pos[u], pos[v], color="accent", width=1.6)
     for v in V:
         b.point(pos[v], r=R, hollow=v not in FILLED)
-    b.caption = "(b)"

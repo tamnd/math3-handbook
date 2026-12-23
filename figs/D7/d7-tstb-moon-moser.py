@@ -39,4 +39,3 @@ def moon_moser(*cs):
                       dash="solid" if i in nb else "dashed")
             c.point(POS[i], f"a_{i}", pos={1: "below left", 2: "below", 3: "below right"}[i], r=R)
         c.point(W, "w", pos="above", r=R)
-        c.caption = "(" + "abc"[k] + ")"

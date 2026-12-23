@@ -47,7 +47,6 @@ def minimum_degree(a, b):
         a.point(pos[v], f"c_{i + 1}", pos=["left", "below left", "below", "above", "above left"][i], r=R)
     for i, v in enumerate(Z):
         a.point(pos[v], f"z_{i + 1}", pos="right", r=R)
-    a.caption = "(a)"
 
     ring = [on_circle(i, 5, start=180) for i in range(5)]
     big = (2.6, 0.0)
@@ -60,4 +59,3 @@ def minimum_degree(a, b):
         b.label(p, "a", pos="center")
     b.circle(big, 0.42, color="ink", width=style.VECTOR, fill="white")
     b.label(big, "3a", pos="center")
-    b.caption = "(b)"

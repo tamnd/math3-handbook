@@ -65,4 +65,3 @@ def majorization(*cs):
             c.point(POS[v], r=3.8 if v == x else 2.0, color="accent" if v == x else "ink")
         c.label([(0, 1.27), POS["x2"], POS["x3"]][k], f"x_{k + 1}", pos=["above", "above left", "below left"][k],
                 gap=[1.0, 7.0, 7.0][k])
-        c.caption = "(" + "abc"[k] + ")"
