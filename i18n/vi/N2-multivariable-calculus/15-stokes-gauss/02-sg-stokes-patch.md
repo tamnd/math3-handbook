@@ -30,7 +30,7 @@ tọa độ thứ nhất của $\mathbf{c} \times \mathbf{w}$. Hai tọa độ c
 ::: lean lem:sg-curl-antisymmetric
 :::
 
-::: theorem thm:stokes-patch (Định lý Stokes cho một mảnh) {lean="none: chứng minh cần kéo tích phân đường về hình chữ nhật và tính đối xứng của các đạo hàm cấp hai của r, và chứng minh này dài"}
+::: theorem thm:stokes-patch (Định lý Stokes cho một mảnh) {lean="none: chứng minh cần chuyển tích phân đường về hình chữ nhật và tính đối xứng của các đạo hàm riêng cấp hai của r, và chứng minh này dài"}
 Cho $R = [a, b] \times [c, d]$, và cho $\mathbf{r}$ là một ánh xạ thuộc lớp $C^2$ từ một tập mở chứa $R$ vào $\mathbb{R}^3$. Cho $\mathbf{F}$ là một trường vectơ thuộc lớp $C^1$ trên một tập mở $U$ chứa $\mathbf{r}(R)$. Khi đó
 $$ \oint_{\mathbf{r}(\partial R)} \mathbf{F} \cdot d\mathbf{r} = \iint_R \operatorname{curl} \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \big( \mathbf{r}_u \times \mathbf{r}_v \big) \, du \, dv . $$ {#eq:sg-stokes-patch}
 Nếu $\mathbf{r}$ là một mảnh mặt chính quy trên $R$ với ảnh $S$, vế phải là thông lượng $\iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S}$ của @def:flux-integral.

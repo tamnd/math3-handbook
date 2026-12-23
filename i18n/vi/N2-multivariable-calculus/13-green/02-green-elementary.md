@@ -25,7 +25,7 @@ Một hình tròn, một tam giác, một hình chữ nhật và miền nằm gi
 Miền $D$ nằm giữa $y = x^2$ và $y = x$ với $0 \le x \le 1$, được mô tả theo hai cách. Ở bên trái, nó là miền nằm giữa đồ thị của $\varphi_1(x) = x^2$ và $\varphi_2(x) = x$, được cắt bởi các dải đứng. Ở bên phải, nó là miền nằm giữa đồ thị của $\psi_1(y) = y$ và $\psi_2(y) = \sqrt{y}$ trên trục $y$, được cắt bởi các dải ngang. Trong cả hai hình, biên chạy ngược chiều kim đồng hồ.
 :::
 
-::: theorem thm:green-elementary (Định lý Green cho miền sơ cấp) {lean="none: chứng minh cần tích phân đường trên các đồ thị bao quanh một miền sơ cấp, và chứng minh này dài"}
+::: theorem thm:green-elementary (Định lý Green cho miền sơ cấp) {lean="none: chứng minh cần tích phân đường trên các đồ thị tạo thành biên của một miền sơ cấp, và chứng minh này dài"}
 Cho $D$ là một miền sơ cấp, cho $U$ là một tập mở chứa $D$, và cho $\mathbf{F} = (P, Q)$ là một trường vectơ thuộc lớp $C^1$ trên $U$. Khi đó
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$
 :::

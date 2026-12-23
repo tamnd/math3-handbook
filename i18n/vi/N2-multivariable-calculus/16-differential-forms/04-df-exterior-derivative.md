@@ -30,7 +30,7 @@ Các dạng mỗi bậc trên $\mathbb{R}^3$, ở hàng trên, và các hàm và
 
 ## Hai quy tắc
 
-::: proposition prop:df-d-product (Quy tắc tích) {lean="none: phát biểu dùng tích ngoài của các dạng, mà thư viện này chưa định nghĩa"}
+::: proposition prop:df-d-product (Quy tắc tích) {lean="none: phát biểu dùng tích ngoài của các dạng vi phân, mà thư viện này chưa định nghĩa"}
 Cho $\alpha$ là một $k$-dạng và $\beta$ là một $l$-dạng thuộc lớp $C^1$ trên $U$. Khi đó
 $$ d(\alpha \wedge \beta) = d\alpha \wedge \beta + (-1)^k \, \alpha \wedge d\beta . $$ {#eq:df-d-product}
 :::
