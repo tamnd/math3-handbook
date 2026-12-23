@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Runge-Kutta
 source: content/C1-numerical-analysis/10-one-step-methods/04-osm-runge-kutta.md
-source_hash: "5ea04c8f"
+source_hash: "771bfa38"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Nếu $f$ Lipschitz với hằng số $L$, thì các hệ số góc của một 
 
 ## Các điều kiện bậc
 
-::: theorem thm:osm-order-conditions (Các điều kiện bậc)
+::: theorem thm:osm-order-conditions (Các điều kiện bậc) {lean="none: chứng minh so sánh các khai triển Taylor theo h của phương pháp và của nghiệm đến bậc 4, và nó dài"}
 Cho một phương pháp Runge-Kutta hiện thỏa $c_i = \sum_j a_{ij}$ với mọi $i$. Nó có bậc ít nhất 1, 2 hoặc 3 với mọi $f$ có đủ nhiều đạo hàm liên tục khi và chỉ khi các điều kiện trong một, hai hoặc bốn hàng đầu được thỏa:
 $$ \begin{aligned} &\textstyle \sum_i b_i = 1 , \\ &\textstyle \sum_i b_i c_i = \frac{1}{2} , \\ &\textstyle \sum_i b_i c_i^{2} = \frac{1}{3} , \qquad \sum_{i, j} b_i a_{ij} c_j = \frac{1}{6} , \\ &\textstyle \sum_i b_i c_i^{3} = \frac{1}{4} , \quad \sum_{i, j} b_i c_i a_{ij} c_j = \frac{1}{8} , \quad \sum_{i, j} b_i a_{ij} c_j^{2} = \frac{1}{12} , \quad \sum_{i, j, k} b_i a_{ij} a_{jk} c_k = \frac{1}{24} . \end{aligned} $$ {#eq:osm-order-conditions}
 Nó có bậc ít nhất 4 khi và chỉ khi cả tám điều kiện được thỏa.
@@ -101,7 +101,7 @@ Bốn điều kiện của bậc 4 đến từ bốn số hạng mới của $y'
 
 Ví dụ: phương pháp Heun bậc 3 có $c = (0, \frac{1}{3}, \frac{2}{3})$, $a_{21} = \frac{1}{3}$, $a_{32} = \frac{2}{3}$ và $b = (\frac{1}{4}, 0, \frac{3}{4})$. Các điều kiện được thỏa: $\frac{1}{4} + \frac{3}{4} = 1$, $\frac{3}{4} \cdot \frac{2}{3} = \frac{1}{2}$, $\frac{3}{4} \cdot \frac{4}{9} = \frac{1}{3}$ và $b_3 a_{32} c_2 = \frac{3}{4} \cdot \frac{2}{3} \cdot \frac{1}{3} = \frac{1}{6}$.
 
-::: theorem thm:osm-rk4-order (Phương pháp cổ điển có bậc 4)
+::: theorem thm:osm-rk4-order (Phương pháp cổ điển có bậc 4) {lean="none: chứng minh so sánh các khai triển Taylor theo h của phương pháp và của nghiệm đến bậc 4, và nó dài"}
 Phương pháp Runge-Kutta cổ điển @eq:osm-rk4 có bậc 4.
 :::
 
@@ -113,7 +113,7 @@ Cả tám điều kiện được thỏa, nên theo @thm:osm-order-conditions b�
 
 ## Cần bao nhiêu nấc
 
-::: proposition prop:osm-butcher-barrier (Các rào cản Butcher)
+::: proposition prop:osm-butcher-barrier (Các rào cản Butcher) {lean="none: chứng minh cần lý thuyết cây có gốc của Butcher cho các điều kiện bậc, mà Mathlib không có"}
 Một phương pháp Runge-Kutta hiện với $s$ nấc có bậc không quá $s$. Với $p \ge 5$, một phương pháp hiện bậc $p$ cần ít nhất $p + 1$ nấc [@butcher1964].
 :::
 

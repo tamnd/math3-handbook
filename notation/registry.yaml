@@ -411,6 +411,8 @@ symbols:
         meaning: 'the number of nontrivial zeros up to a height, as N(T) for zeta(s) and N(T, \chi) for L(s, \chi)'
       - scope: N13/10-oscillatory-integrals
         meaning: the number of integer points in the closed disc of radius R around 0, as N(R)
+      - scope: G12/08-maximal-tori
+        meaning: 'the normalizer of a subgroup, as N(T)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -688,6 +690,8 @@ symbols:
     local:
       - scope: A9/12-weyl-character-formula
         meaning: the basis element of the group ring of the weight lattice for the weight mu, as e^mu
+      - scope: G12/08-maximal-tori
+        meaning: 'the homomorphism T -> U(1) of the weight \lambda, as e^\lambda'
   - latex: '\bar{\mathbf{.}}'
     meaning: the complex conjugate of a vector, entry by entry
     concept: complex-conjugate
@@ -769,6 +773,8 @@ symbols:
         meaning: 'the number of representations of n as a prime plus a squarefree number, as R(n)'
       - scope: G12/05-haar-measure
         meaning: 'the turn R(n, theta) of R^3 about the unit vector n by the angle theta'
+      - scope: G12/08-maximal-tori
+        meaning: 'the rotation with the angles \theta_j in the coordinate planes, as R(\theta_1, ..., \theta_n)'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -973,6 +979,8 @@ symbols:
     concept: svd
     volume: A1
     local:
+      - scope: P8/02-random-vectors
+        meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
       - scope: P2
         meaning: the covariance matrix of a random vector
       - scope: N11/03-weak-solutions
@@ -2326,6 +2334,8 @@ symbols:
         meaning: \chi_0 is the principal character modulo q, and \chi_D is the real primitive character of the fundamental discriminant D
       - scope: G12/06-representations-su2
         meaning: 'the character of the representation V as \chi_V, and the character of V_m as \chi_m'
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the character of a representation V of a compact group, as chi_V'
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2767,6 +2777,8 @@ symbols:
         meaning: the unramified extension of degree n of a local field K, as K_n
       - scope: N16/06-continued-fraction-digits
         meaning: 'Khinchin''s constant 2.6854, as K_0'
+      - scope: G12/08-maximal-tori
+        meaning: 'the centralizer of the identity component of U_\alpha, as K_\alpha'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3009,6 +3021,8 @@ symbols:
         meaning: the induced transformation of T on A, as T_A
       - scope: N16/03-ergodic-theorems
         meaning: 'the map x -> bx mod 1 for an integer b >= 2, as T_b'
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the operator that sends h to k * h on the square integrable functions on a compact group, as T_k'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -3034,6 +3048,8 @@ symbols:
         meaning: 'the end of the round trip number n between two levels, as R_n'
       - scope: N16/02-recurrence
         meaning: the set of the times at which a part of A of positive measure is back in A, as R_A
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the translation of functions on a group, (R_a h)(g) = h(ga)'
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -3258,6 +3274,8 @@ symbols:
         meaning: 'the convolution of two sequences, the sum of x[k] h[n-k] over k'
       - scope: G12/02-exponential-map
         meaning: 'the element X * Y of a Lie algebra with exp(X * Y) = exp X exp Y, given by the series of Baker, Campbell and Hausdorff'
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the convolution of two functions on a compact group, as f * h'
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -3414,6 +3432,8 @@ symbols:
         meaning: an eigenfunction for the eigenvalue number k, as \varphi_k
       - scope: G13/11-flat-morphisms
         meaning: 'the pullbacks of a descent datum \varphi to the triple tensor product, as \varphi_{12}, \varphi_{23} and \varphi_{13}'
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the matrix coefficient g to <v, gw> of a representation, as varphi_{v,w}'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4701,6 +4721,8 @@ symbols:
     concept: cantor-set
     volume: N3
     local:
+      - scope: P8
+        meaning: a large universal constant, which can change from line to line
       - meaning: the Chernoff information of two laws
         scope: P3/08-large-deviations
       - meaning: the continuous paths
@@ -5129,6 +5151,8 @@ symbols:
         meaning: 'a left Haar measure mu_G on a Lie group G, with total mass 1 if G is compact'
       - scope: G13/12-functor-of-points
         meaning: the scheme of n-th roots of unity, as mu_n
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the law of a random walk on a compact group after n steps, as mu_n, or the Haar measure of total mass 1, as mu_G'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5444,6 +5468,8 @@ symbols:
         meaning: the intertwining maps from V to W, as Hom_G(V, W)
       - meaning: the coinduced G-set of an H-set X, the maps phi from G to X with phi(h g) = h phi(g)
         scope: F6/11-kan-extensions
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the space of the G-maps from V to H, as Hom_G(V, H)'
   - latex: '\operatorname{Ann}(.)'
     meaning: the annihilator of an element or a module, the scalars r with r m = 0
     concept: torsion-element
@@ -5659,11 +5685,15 @@ symbols:
         meaning: the operator that takes f to a second derivative of the solution u of -Laplace u = f
       - scope: N11/11-quasilinear-equations
         meaning: the map of the Leray-Schauder theorem, for the Dirichlet problem the solution with the coefficients a_ij(grad v), as Tv
+      - scope: G12/08-maximal-tori
+        meaning: 'a maximal torus of a compact Lie group'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
     volume: C3
     local:
+      - scope: P8
+        meaning: a small universal constant, which can change from line to line
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
       - scope: P4/03-harmonic-drift
@@ -5701,6 +5731,8 @@ symbols:
     concept: least-squares-solution
     volume: C3
     local:
+      - scope: P8/02-random-vectors
+        meaning: 'a random point of the sphere S^{n-1} with the uniform law'
       - scope: C4/12-nonconvex
         meaning: the exponent theta in [1/2, 1) of the Lojasiewicz inequality
       - scope: C4/09-interior-point
@@ -6543,6 +6575,8 @@ symbols:
         meaning: the completion of a field L at the place w, as L_w
       - scope: G12/06-representations-su2
         meaning: 'the Laplace-Beltrami operator of the unit sphere S^2, as L_S'
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the translation of functions on a group, (L_a h)(g) = h(a^{-1} g)'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -6562,6 +6596,8 @@ symbols:
         meaning: 'the matrix r_{xy} of the restriction from the smallest open set of x to that of y in a finite space'
       - scope: N16/02-recurrence
         meaning: the return time to the set A, as r_A
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the scalar by which one step of a random walk on a compact group acts on the representation V, as r_V'
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -7761,6 +7797,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: P8/01-sub-gaussian
+        meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
         meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group
@@ -8038,6 +8076,8 @@ symbols:
         meaning: the simple reflection s_i of the simple root alpha_i, or the reflection s_alpha of a root alpha
       - scope: T5/08-different-discriminant
         meaning: the exponent of the prime p in the discriminant of a number field E, as s_p
+      - scope: G12/08-maximal-tori
+        meaning: 'the reflection of a root \alpha on i\mathfrak{t}, as s_\alpha'
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -9647,6 +9687,8 @@ symbols:
         meaning: the infinite product, the transform of the scaling function
       - scope: N11/04-l2-regularity
         meaning: the map that flattens the boundary near one of its points
+      - scope: G12/08-maximal-tori
+        meaning: 'the set of the roots of a compact Lie group with respect to a maximal torus'
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -9836,6 +9878,8 @@ symbols:
         meaning: the Weyl curvature tensor
       - scope: N11/11-quasilinear-equations
         meaning: the number sqrt(1 + s^2) for a graph with the slope s, its area over a unit of area
+      - scope: G12/08-maximal-tori
+        meaning: 'the Weyl group N(T)/T of a maximal torus T'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -9873,6 +9917,8 @@ symbols:
         meaning: the growth rate of the leapfrog scheme, 1 for lambda at most 1 and (lambda + sqrt(lambda^2 - 1))^2 above 1
       - scope: P4/12-continuous-martingales
         meaning: the probability that the exit is at the upper end of the interval
+      - scope: G12/08-maximal-tori
+        meaning: 'the map (gT, t) -> g t g^{-1} from G/T x T to G'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -10220,6 +10266,9 @@ symbols:
     meaning: the attaching map of the cell e_alpha
     concept: attaching-map
     volume: G5
+    local:
+      - scope: G12/08-maximal-tori
+        meaning: 'the homomorphism from SU(2) to a compact Lie group that belongs to the root \alpha'
   - latex: '\mathbb{C}P^n'
     meaning: the complex projective space of the complex lines in C^(n+1)
     concept: complex-projective-space
@@ -10550,6 +10599,9 @@ symbols:
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
     volume: A8
+    local:
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the Fourier coefficient of a function f on a compact group at an irreducible representation V, a linear map of V, as hat f(V)'
   # A8 Representations of Finite Groups, Chapter 4
   - latex: '\tilde{\chi}'
     meaning: the lift psi composed with the quotient map G -> G/N of a character psi of G/N
@@ -10564,11 +10616,16 @@ symbols:
         meaning: the space-time cylinder U x (0, T] over an open set U, as U_T
       - scope: N16
         meaning: the Koopman operator of a map T, which sends f to the composite of f and T, as U_T
+      - scope: G12/08-maximal-tori
+        meaning: 'the kernel of e^\alpha in a maximal torus T, as U_\alpha'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
     concept: induced-character
     volume: A8
+    local:
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the induced representation of a compact group G from a representation E of a closed subgroup H, as Ind_H^G E'
   - latex: '\operatorname{Res}^G_H'
     meaning: restriction from G to a subgroup H, of a representation or of a class function
     concept: restricted-representation
@@ -11031,6 +11088,8 @@ symbols:
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
     local:
+      - scope: P8
+        meaning: a standard Gaussian variable, or a standard Gaussian vector in R^n
       - scope: C8/07-hamiltonian-mechanics
         meaning: the Legendre transform of a convex function f
       - scope: C8/09-hamilton-jacobi
@@ -11557,6 +11616,9 @@ symbols:
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
     concept: dual-root-system
     volume: A9
+    local:
+      - scope: G12/08-maximal-tori
+        meaning: 'the coroot of a root \alpha of a compact Lie group, an element of i\mathfrak{t}'
   - latex: '\Phi^\vee'
     meaning: the dual root system, the set of the coroots of the roots of Phi
     concept: dual-root-system
@@ -11633,6 +11695,9 @@ symbols:
     meaning: the field of the meromorphic functions on a compact Riemann surface X
     volume: G6
     concept: function-field-surface
+    local:
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the span of the matrix coefficients of a representation V of a compact group, as M(V)'
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
@@ -11649,6 +11714,8 @@ symbols:
         meaning: the repartitions in R(D), those whose poles the divisor D allows
       - scope: G8/12-bochner-method
         meaning: the curvature term of the formula of Weitzenböck for k-forms
+      - scope: G12/07-peter-weyl-theorem
+        meaning: 'the algebra of the representative functions of a compact group G, as R(G)'
   - latex: '\mathcal{T}(.)'
     meaning: the space T(D) of the Laurent tail divisors for a divisor D on a compact Riemann surface
     concept: laurent-tail-divisor
@@ -13966,3 +14033,27 @@ symbols:
   - latex: '\mathsf A_{a,b}'
     meaning: the quaternion algebra over K with i^2 = a and j^2 = b
     volume: T5
+  # G12 Lie Groups, Chapter 7
+  - latex: '\widehat{G}'
+    meaning: 'the set of the isomorphism classes of the irreducible representations of a compact group G'
+    volume: G12
+  - latex: 'd_V'
+    meaning: 'the dimension of a representation V of a compact group'
+    volume: G12
+  # G12 Lie Groups, Chapter 8
+  - latex: '\mathfrak{t}'
+    meaning: 'the Lie algebra of a maximal torus T'
+    volume: G12
+  - latex: 'X_*(.)'
+    meaning: 'the lattice of the cocharacters of a torus T, as X_*(T)'
+    volume: G12
+  - latex: 'X^*(.)'
+    meaning: 'the lattice of the integral weights of a torus T, as X^*(T)'
+    volume: G12
+  - latex: '\mathfrak{g}_\alpha'
+    meaning: 'the root space of a root \alpha of a compact Lie group, in the complexified Lie algebra'
+    concept: root-of-compact-group
+    volume: G12
+  - latex: 'n_\alpha'
+    meaning: 'the image of the matrix J = (0 1; -1 0) under \varphi_\alpha, an element of N(T)'
+    volume: G12

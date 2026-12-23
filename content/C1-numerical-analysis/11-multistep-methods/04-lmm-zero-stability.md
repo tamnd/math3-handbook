@@ -12,7 +12,7 @@ with $\alpha_k = 1$, for a sequence $x_0, x_1, \dots$ of complex numbers. Its ch
 $$ \sum_{j} \alpha_j (n + j) \zeta^{n + j} = \zeta^{n} \big( n \rho(\zeta) + \zeta \rho'(\zeta) \big) = 0 , $$
 so $x_n = n \zeta^{n}$ is a solution too. The theorem says that these are all.
 
-::: theorem thm:lmm-difference-equation (Solutions of a linear difference equation)
+::: theorem thm:lmm-difference-equation (Solutions of a linear difference equation) {lean="none: Mathlib has the geometric solutions of a linear recurrence, but not the general solution when the characteristic polynomial has repeated roots"}
 Let $\alpha_0 \ne 0$, and let $\rho$ have the distinct roots $\zeta_1, \dots, \zeta_r$ with the multiplicities $m_1, \dots, m_r$. A sequence solves @eq:lmm-difference if and only if
 $$ x_n = \sum_{i = 1}^{r} p_i(n) \, \zeta_i^{n} \qquad (n \ge 0) $$ {#eq:lmm-general-solution}
 with polynomials $p_i$ of degree less than $m_i$. The $k$ sequences $n^{l} \zeta_i^{n}$ with $0 \le l < m_i$ are a basis of the space of solutions.
@@ -87,7 +87,7 @@ An error of $10^{-16}$ in $y_1$ grows by the factor $5^{40}/6 \approx 1.5 \cdot 
 
 The proof of convergence needs zero-stability in a form that works for systems and for perturbed recursions. It is a statement about the matrix @eq:lmm-companion.
 
-::: lemma lem:lmm-companion-norm (The companion matrix and the root condition)
+::: lemma lem:lmm-companion-norm (The companion matrix and the root condition) {lean="none: the proof needs the Jordan form of the companion matrix, and it is long"}
 Let $A$ be the matrix @eq:lmm-companion of $\rho$. The following are equivalent:
 
 1. $\rho$ satisfies the root condition;

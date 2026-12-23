@@ -1,14 +1,14 @@
 ---
 title: Ước sơ cấp và dạng Jordan một lần nữa
 source: content/A2-advanced-linear-algebra/07-rational-form/06-rcf-elementary-divisors.md
-source_hash: "393b4a24"
+source_hash: "6cdcc347"
 translator: agent
 reviewed_by: ""
 ---
 
 Một khối đồng hành $C(d)$ có thể tách tiếp khi $d$ có các nhân tử nguyên tố cùng nhau. Cách tách này dùng sự phân tích $d$ thành các đa thức bất khả quy (@prop:minp-unique-factorization). Nó cho một dạng chính tắc thứ hai, và khi $\chi_A$ tách thành các nhân tử bậc nhất, nó cho dạng Jordan.
 
-::: proposition prop:rcf-companion-split (Một ma trận đồng hành tách theo các nhân tử nguyên tố cùng nhau)
+::: proposition prop:rcf-companion-split (Một ma trận đồng hành tách theo các nhân tử nguyên tố cùng nhau) {lean="none: Mathlib không có ma trận đồng hành của một đa thức"}
 Cho $p = q_1^{e_1} \cdots q_r^{e_r}$, với $q_1, \dots, q_r$ là các đa thức chuẩn hóa bất khả quy phân biệt. Khi đó
 $$ C(p) \sim C(q_1^{e_1}) \oplus \dots \oplus C(q_r^{e_r}). $$
 :::
@@ -26,7 +26,7 @@ Cho $A$ có các nhân tử bất biến $d_1, \dots, d_s$. Viết mỗi $d_i$ t
 ::: lean def:rcf-elementary-divisors
 :::
 
-::: theorem thm:rcf-elementary-form (Dạng ước sơ cấp)
+::: theorem thm:rcf-elementary-form (Dạng ước sơ cấp) {lean="none: Mathlib không có ma trận đồng hành của một đa thức, cũng không có các ước sơ cấp của một ma trận"}
 Mọi $A$ đồng dạng với tổng trực tiếp các ma trận đồng hành $C(q^e)$ của các ước sơ cấp của nó. Hai ma trận đồng dạng khi và chỉ khi chúng có cùng danh sách ước sơ cấp.
 :::
 
@@ -44,7 +44,7 @@ Số mũ của $x - 1$ và $x^2 + 1$ trong các nhân tử bất biến $d_1, d_
 
 Khi $q = x - \lambda$, khối $C((x - \lambda)^k)$ đồng dạng với khối Jordan của Chương 6.
 
-::: lemma lem:rcf-jordan-block (Một khối Jordan là một ma trận đồng hành)
+::: lemma lem:rcf-jordan-block (Một khối Jordan là một ma trận đồng hành) {lean="none: Mathlib không có ma trận đồng hành của một đa thức"}
 $J_k(\lambda) \sim C\big((x - \lambda)^k\big)$.
 :::
 
@@ -52,7 +52,7 @@ $J_k(\lambda) \sim C\big((x - \lambda)^k\big)$.
 Trong $xI - J_k(\lambda)$, xóa cột đầu và hàng cuối. Phần còn lại có $-1$ trên đường chéo và các số không bên trên, nên định thức con này là $(-1)^{k-1}$, và $D_{k-1} = 1$. Định thức là $(x - \lambda)^k$. Vậy $J_k(\lambda)$ có một nhân tử bất biến là $(x - \lambda)^k$, giống ma trận đồng hành (@lem:rcf-companion-smith), và @thm:rcf-similarity áp dụng được.
 :::
 
-::: corollary cor:rcf-jordan-again (Dạng Jordan từ các ước sơ cấp)
+::: corollary cor:rcf-jordan-again (Dạng Jordan từ các ước sơ cấp) {lean="none: chứng minh cần dạng ước sơ cấp, mà Mathlib không có"}
 Nếu $\chi_A$ tách thành các nhân tử bậc nhất trên $F$, thì mỗi ước sơ cấp của $A$ là $(x - \lambda)^k$ với một trị riêng $\lambda$, và
 $$ A \sim \bigoplus J_k(\lambda), $$
 với một khối cho mỗi ước sơ cấp $(x - \lambda)^k$. Dạng Jordan là duy nhất nếu không kể thứ tự các khối.

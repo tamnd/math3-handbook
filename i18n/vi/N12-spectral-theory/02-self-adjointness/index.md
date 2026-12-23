@@ -1,7 +1,7 @@
 ---
 title: "Toán tử liên hợp, tính tự liên hợp và chỉ số khuyết"
 source: content/N12-spectral-theory/02-self-adjointness/index.md
-source_hash: "b738b706"
+source_hash: "e8a66132"
 translator: agent
 reviewed_by: ""
 ---

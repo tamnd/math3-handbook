@@ -60,7 +60,7 @@ since both sides satisfy the recurrence with the same $T_0$ and $T_1$. So $T_n(1
 
 ## The minimal property
 
-::: theorem thm:bap-chebyshev-minimal (Minimal property of Chebyshev polynomials)
+::: theorem thm:bap-chebyshev-minimal (Minimal property of Chebyshev polynomials) {lean="none: Mathlib has the Chebyshev polynomials, but not their minimal property in the maximum norm"}
 Let $n \ge 1$. Every monic polynomial $p$ of degree $n$ satisfies
 $$ \max_{-1 \le x \le 1} \lvert p(x) \rvert \ge 2^{1 - n} , $$
 with equality for $p = 2^{1 - n} T_n$.

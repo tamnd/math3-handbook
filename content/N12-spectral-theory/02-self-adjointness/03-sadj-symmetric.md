@@ -17,7 +17,6 @@ $$ A \subset \bar A \subset A^* = (\bar A)^* , $$ {#eq:sadj-symmetric-chain}
 so $\bar A$ is symmetric too. The interesting operators lie between $\bar A$ and $A^*$.
 
 ::: definition def:sadj-essentially-self-adjoint (Essential self-adjointness)
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 A symmetric operator $A$ is **essentially self-adjoint** if its closure $\bar A$ is self-adjoint.
 :::
 
@@ -32,7 +31,6 @@ The proof is @exr:sadj-maximal: the first rule of @sec:sadj-adjoint squeezes $B$
 ::: example ex:sadj-momentum-theta (Momentum with a phase condition)
 Let $A_\theta$ be $-i \frac{d}{dx}$ on @eq:sadj-momentum-theta. Then $A_\theta$ is self-adjoint. From $A_c \subset A_\theta \subset A_{\max}$ and @ex:sadj-momentum-adjoint, $A_\theta^* \subset A_c^* = A_{\max}$. So every $v \in D(A_\theta^*)$ lies in $H^1(0, 1)$ with $A_\theta^* v = -i v'$, and for $u \in D(A_\theta)$ an integration by parts gives
 $$ 0 = \langle v, A_\theta u \rangle - \langle -i v', u \rangle = -i \big( \overline{v(1)} u(1) - \overline{v(0)} u(0) \big) = -i \, u(0) \big( \overline{v(1)} e^{i\theta} - \overline{v(0)} \big) . $$
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 The function $u(x) = 1 + (e^{i\theta} - 1) x$ lies in $D(A_\theta)$ and has $u(0) = 1$. Hence $\overline{v(1)} e^{i\theta} = \overline{v(0)}$, that is $v(1) = e^{i\theta} v(0)$, and $v \in D(A_\theta)$. The minimal operator $A_c$ is symmetric and not essentially self-adjoint. Its closure lies in every $A_\theta$, since $A_\theta$ is closed. If $\bar A_c$ were self-adjoint, @prop:sadj-maximal would give $\bar A_c = A_\theta$ for every $\theta$, but the operators $A_\theta$ have different eigenvalues.
 :::
 
@@ -65,7 +63,6 @@ For a closed symmetric $A$, the ranges of $A + i$ and of $A - i$ are closed subs
 :::
 
 ::: corollary cor:sadj-essential-criterion (The criterion for essential self-adjointness)
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 Let $A$ be symmetric. Then $A$ is essentially self-adjoint if and only if $\ker(A^* - i) = \ker(A^* + i) = 0$, if and only if $\operatorname{ran}(A + i)$ and $\operatorname{ran}(A - i)$ are dense. An essentially self-adjoint operator has exactly one self-adjoint extension, its closure.
 :::
 
@@ -75,7 +72,6 @@ Apply @thm:sadj-basic-criterion to the closed symmetric operator $\bar A$, whose
 If $B$ is a self-adjoint extension of $A$, then $B$ is closed, so $\bar A \subset B$, and $B = \bar A$ by @prop:sadj-maximal.
 :::
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 So to prove that an operator is essentially self-adjoint it is enough to show that the equations $A^* u = \pm i u$ have no solution $u \ne 0$. For $A_c$ on $(0, 1)$ both equations have solutions in $L^2(0, 1)$ (@ex:sadj-momentum-indices), and this is why $A_c$ has many extensions.
 
 ## The spectrum of a self-adjoint operator

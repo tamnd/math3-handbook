@@ -1,7 +1,7 @@
 ---
 title: Toán tử chuẩn tắc thực
 source: content/A2-advanced-linear-algebra/09-spectral/04-spec-real-normal.md
-source_hash: "87173943"
+source_hash: "c18d7b0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một số phức $a + ib$ tác động lên mặt phẳng $\mathbb{R}^2 = \math
 $$ \begin{pmatrix} a & -b \\ b & a \end{pmatrix} = r\begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}, \qquad a + ib = re^{i\theta} , $$ {#eq:spec-rotation-block}
 một phép quay góc $\theta$ rồi đến một phép kéo giãn theo hệ số $r$. Các trị riêng của nó là $a \pm ib$. Các khối này là những viên gạch dựng nên các toán tử chuẩn tắc thực.
 
-::: corollary cor:spec-real-normal-form (Dạng chuẩn thực)
+::: corollary cor:spec-real-normal-form (Dạng chuẩn thực) {lean="none: chứng minh cần phức hóa của một toán tử chuẩn tắc thực và các cặp trị riêng liên hợp của nó, và nó dài"}
 Cho $T$ là một toán tử chuẩn tắc trên một không gian tích trong thực hữu hạn chiều $V$. Khi đó $V$ có một cơ sở trực chuẩn trong đó ma trận của $T$ là chéo khối. Mỗi khối hoặc là một trị riêng thực cấp 1 hoặc là một khối @eq:spec-rotation-block với $b > 0$, trong đó $a \pm ib$ là các trị riêng của $T$.
 :::
 

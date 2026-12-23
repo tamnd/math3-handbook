@@ -1,0 +1,11 @@
+key: braverman2013
+type: article
+authors: [Mark Braverman, Konstantin Makarychev, Yury Makarychev, Assaf Naor]
+title: The Grothendieck constant is strictly smaller than Krivine's bound
+journal: Forum of Mathematics, Pi
+volume: 1
+year: 2013
+pages: e4
+doi: 10.1017/fmp.2013.4
+open: true
+note: Shows that Krivine's constant is not the best one, with a rounding of vectors in the plane by a partition that is not a pair of half-planes.

@@ -30,7 +30,7 @@ We do not prove this; [@higham2002], Chapter 19, does. Elimination is different,
 $$ \rho_n = \frac{\max_{i, j} \lvert u_{ij} \rvert}{\max_{i, j} \lvert a_{ij} \rvert} , $$
 where the maximum in the numerator runs over all the intermediate matrices of the elimination. The error analysis of Wilkinson [@wilkinson1961], in the form of [@higham2002], Chapter 9, shows that the computed $\hat{L}$ and $\hat{U}$ satisfy $\hat{L} \hat{U} = PA + \Delta A$ with $\lvert \Delta A \rvert \le \gamma_n \lvert \hat{L} \rvert \lvert \hat{U} \rvert$ entry by entry. With $\lvert \hat{l}_{ij} \rvert \le 1$ this gives $\lvert \Delta a_{ij} \rvert \le \gamma_n \, n \rho_n \max \lvert a_{ij} \rvert$. So elimination with partial pivoting is backward stable when $\rho_n$ is small.
 
-::: proposition prop:nla-growth (The growth factor)
+::: proposition prop:nla-growth (The growth factor) {lean="none: the proof follows the entries through each step of elimination with partial pivoting, and it is long"}
 Elimination with partial pivoting on an invertible $n \times n$ matrix has $\rho_n \le 2^{n - 1}$. The bound is attained by the matrix $W_n$ with 1 on the diagonal and in the last column, $-1$ below the diagonal and 0 elsewhere.
 :::
 

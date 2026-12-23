@@ -1,7 +1,7 @@
 ---
 title: "Phương trình thử và miền ổn định"
 source: content/C1-numerical-analysis/12-stiffness/02-stf-regions.md
-source_hash: "ad068f57"
+source_hash: "4bc58474"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Các miền ổn định tuyệt đối của phương pháp Euler hiện, phư�
 
 Các miền vô hướng quyết định tính ổn định của các hệ tuyến tính với một ma trận chéo hóa được. Ở đây $\kappa(V) = \lVert V \rVert_2 \lVert V^{-1} \rVert_2$ là [[condition-number|số điều kiện]] của $V$.
 
-::: proposition prop:stf-linear-system (Tính ổn định cho một hệ tuyến tính)
+::: proposition prop:stf-linear-system (Tính ổn định cho một hệ tuyến tính) {lean="none: chứng minh cần chuẩn phổ của ma trận V và số điều kiện của nó, và nó dài"}
 Cho $J = V \Lambda V^{-1}$ với $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_m)$, và áp dụng một phương pháp Runge-Kutta với bước $h$ cho $y' = J y$. Khi đó
 $$ \lVert y_n \rVert_2 \le \kappa(V) \, \max_i \lvert R(h \lambda_i) \rvert^{n} \, \lVert y_0 \rVert_2 . $$ {#eq:stf-system-bound}
 Đặc biệt, nếu $h \lambda_i \in \mathcal{S}$ với mọi $i$ thì $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ với mọi $n$.

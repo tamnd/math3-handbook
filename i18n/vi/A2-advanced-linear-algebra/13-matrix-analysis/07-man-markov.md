@@ -1,14 +1,14 @@
 ---
 title: Một xích Markov trộn nhanh đến đâu
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/07-man-markov.md
-source_hash: "dc878250"
+source_hash: "0e6868ef"
 translator: agent
 reviewed_by: ""
 ---
 
 A1 đã chứng minh rằng $P^k x \to q$ với một xích chính quy khi $P$ chéo hóa được. Giờ bán kính phổ cho tốc độ với mọi xích chính quy, không cần điều kiện nào trên $P$. Như trong A1, $P$ là ma trận ngẫu nhiên, các cột của nó là các vectơ xác suất, và $q$ là trạng thái dừng. Ta viết $\mathbf{1} = (1, \dots, 1)$, sao cho $\mathbf{1}^{\mathsf T} P = \mathbf{1}^{\mathsf T}$ và $\mathbf{1}^{\mathsf T} q = 1$.
 
-::: theorem thm:man-markov-rate (Tốc độ của một xích Markov)
+::: theorem thm:man-markov-rate (Tốc độ của một xích Markov) {lean="none: chứng minh cần định lý Perron-Frobenius cho ma trận nguyên thủy và công thức Gelfand cho ma trận Q, và nó dài"}
 Cho $P$ là một ma trận ngẫu nhiên nguyên thủy với trạng thái dừng $q$, và cho $\gamma$ là độ lớn lớn nhất của một trị riêng của $P$ khác trị riêng $1$, với $\gamma = 0$ khi $n = 1$. Khi đó $\gamma < 1$, và với $Q = P - q \mathbf{1}^{\mathsf T}$,
 $$ P^k x - q = Q^k x, \qquad \lim_{k \to \infty} \lVert Q^k \rVert^{1/k} = \gamma , $$
 với mọi vectơ xác suất $x$, mọi $k \ge 1$ và mọi chuẩn toán tử. Vậy $\lVert P^k x - q \rVert \le C_\varepsilon (\gamma + \varepsilon)^k$ với mỗi $\varepsilon > 0$, với một hằng số $C_\varepsilon$.

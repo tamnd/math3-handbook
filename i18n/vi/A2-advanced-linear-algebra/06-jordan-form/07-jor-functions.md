@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa, hàm mũ và tính ổn định
 source: content/A2-advanced-linear-algebra/06-jordan-form/07-jor-functions.md
-source_hash: "f5594def"
+source_hash: "1d4c2b5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A1 đã giải $x' = Ax$ và $u_{k+1} = Au_k$ với $A$ chéo hóa được, và
 
 Các ma trận $\lambda I$ và $N$ giao hoán, và $N^j$ có các số một ở các phần tử $(i, i + j)$ và các số không ở mọi chỗ khác, với $N^k = 0$. Vậy công thức nhị thức áp dụng được, và tổng của nó dừng sau $k$ số hạng.
 
-::: proposition prop:jor-power (Lũy thừa của một khối Jordan)
+::: proposition prop:jor-power (Lũy thừa của một khối Jordan) {lean="none: thư viện này chưa phát biểu kết quả này: chứng minh là định lý nhị thức cho hai ma trận giao hoán lambda I và N"}
 Với $m \geq 0$,
 $$ J_k(\lambda)^m = \sum_{j=0}^{k-1} \binom{m}{j} \lambda^{m-j} N^j . $$
 Vậy phần tử $(i, i + j)$ của $J_k(\lambda)^m$ là $\binom{m}{j} \lambda^{m-j}$, với $\binom{m}{j} = 0$ khi $j > m$, và các phần tử phía dưới đường chéo bằng $0$.
@@ -19,7 +19,7 @@ Vậy phần tử $(i, i + j)$ của $J_k(\lambda)^m$ là $\binom{m}{j} \lambda^
 Chẳng hạn,
 $$ J_3(\lambda)^m = \begin{bmatrix} \lambda^m & m \lambda^{m-1} & \binom{m}{2} \lambda^{m-2} \\ 0 & \lambda^m & m \lambda^{m-1} \\ 0 & 0 & \lambda^m \end{bmatrix}. $$
 
-::: theorem thm:jor-exp-block (Hàm mũ của một khối Jordan)
+::: theorem thm:jor-exp-block (Hàm mũ của một khối Jordan) {lean="none: Mathlib có hàm mũ ma trận, nhưng không có giá trị của nó trên một khối Jordan"}
 Với mọi số thực $t$,
 $$ e^{t J_k(\lambda)} = e^{\lambda t} \sum_{j=0}^{k-1} \frac{t^j}{j!} N^j = e^{\lambda t} \begin{bmatrix} 1 & t & \frac{t^2}{2!} & \cdots & \frac{t^{k-1}}{(k-1)!} \\ & 1 & t & \ddots & \vdots \\ & & \ddots & \ddots & \frac{t^2}{2!} \\ & & & 1 & t \\ & & & & 1 \end{bmatrix}. $$
 :::
@@ -69,7 +69,7 @@ Các nghiệm của $x' = J_2(-1)x$. Có một đường thẳng duy nhất gồ
 
 Các phần tử của $J^m$ và $e^{tJ}$ cho phép kiểm tra tính ổn định với mọi ma trận. A1 chỉ chứng minh nó cho các ma trận chéo hóa được (@prop:stability).
 
-::: corollary cor:jor-stability (Tính ổn định với mọi ma trận)
+::: corollary cor:jor-stability (Tính ổn định với mọi ma trận) {lean="none: chứng minh cần hàm mũ của một khối Jordan và dạng Jordan của A, và nó dài"}
 Cho $A$ là một ma trận thực hoặc phức cỡ $n \times n$.
 
 1. Hệ $x' = Ax$ ổn định đúng khi mọi trị riêng của $A$ có phần thực âm.
@@ -86,7 +86,7 @@ Phần 2. Giả sử mọi $|\lambda| < 1$. Một phần tử của $J^m$ là $0
 
 Dạng Jordan làm thay đổi tốc độ, không làm thay đổi giới hạn. Các nghiệm tắt dần như $t^{k-1} e^{t \operatorname{Re} \lambda}$, trong đó $k$ là cỡ của khối lớn nhất, và một khối lớn có thể làm một nghiệm tăng trong một thời gian dài trước khi tắt dần (@fig:jor-exp-entries). Với một trị riêng có $\operatorname{Re} \lambda = 0$, một khối cỡ $1$ cho các nghiệm bị chặn, còn một khối cỡ $2$ trở lên cho các nghiệm tăng như $t^{k-1}$.
 
-::: proposition prop:jor-det-exp (Định thức của một hàm mũ)
+::: proposition prop:jor-det-exp (Định thức của một hàm mũ) {lean="none: Mathlib có hàm mũ ma trận, nhưng không có công thức định thức của nó bằng hàm mũ của vết"}
 Với mọi ma trận phức $A$ cỡ $n \times n$, $\det e^A = e^{\operatorname{tr} A}$. Nói riêng $e^A$ khả nghịch.
 :::
 
@@ -105,7 +105,7 @@ Cho $a, b$ thực với $b \neq 0$, đặt $C = \begin{bmatrix} a & -b \\ b & a 
 ::: lean def:jor-real-form
 :::
 
-::: theorem thm:jor-real (Dạng Jordan thực)
+::: theorem thm:jor-real (Dạng Jordan thực) {lean="none: Mathlib không có dạng Jordan thực"}
 Mọi ma trận vuông thực $A$ đều đồng dạng, qua một ma trận thực khả nghịch, với một dạng Jordan thực. Mỗi cặp khối $J_k(a - bi)$ và $J_k(a + bi)$ trong dạng Jordan phức của $A$ trở thành một khối $C_k(a, b)$.
 :::
 

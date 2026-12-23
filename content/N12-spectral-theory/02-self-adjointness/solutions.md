@@ -25,7 +25,6 @@ title: Solutions
 :::
 
 ::: answer chk:sadj-deficiency
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 1. A self-adjoint operator has the indices $(0, 0)$ by @thm:sadj-basic-criterion. The operator $-\Delta$ on $C_c^\infty(\mathbb{R}^n)$ is essentially self-adjoint (@prop:sadj-laplacian), so its indices, which are those of its closure, are $(0, 0)$ as well.
 2. Take $u_+ = \frac{e}{e + 1} e^{-x} \in K_+$, $u_- = \frac{1}{e + 1} e^{x} \in K_-$ and $x = 1 - u_+ - u_-$. Then $x(0) = 1 - \frac{e}{e + 1} - \frac{1}{e + 1} = 0$ and $x(1) = 1 - \frac{1}{e + 1} - \frac{e}{e + 1} = 0$, so $x \in H^1_0(0, 1)$.
 :::
@@ -137,7 +136,6 @@ with the inner product of $\mathbb{C}^2$, and $u \mapsto (b_{\mathrm{in}}(u), b_
 :::
 
 ::: solution exr:sadj-punctured-laplacian
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 $|u|^2 = \frac{e^{-\sqrt 2 r}}{r^2}$, so $\int_{\mathbb{R}^3} |u|^2 = 4\pi \int_0^\infty e^{-\sqrt 2 r} \, dr = 2\sqrt 2 \, \pi < \infty$. For $r > 0$, $u$ is smooth and $\Delta u = \frac{f''(r)}{r}$ with $f = e^{-\omega r}$, $f'' = \omega^2 f = -i f$, so $-\Delta u = i u$ away from $0$. For $\phi \in C_c^\infty(\mathbb{R}^3 \setminus \{0\})$ the support of $\phi$ avoids a ball around $0$, and Green's formula there gives $\langle u, -\Delta \phi \rangle = \langle -\Delta u, \phi \rangle = \langle i u, \phi \rangle$. So $u \in D(A^*)$ and $A^* u = i u$, $u \ne 0$. By @cor:sadj-essential-criterion $A$ is not essentially self-adjoint. The test functions of $C_c^\infty(\mathbb{R}^3)$ can be nonzero at $0$, where $\Delta \frac{1}{r} = -4\pi \delta$, and they rule $u$ out of the adjoint.
 :::
 

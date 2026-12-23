@@ -1,7 +1,7 @@
 ---
 title: Phương pháp gradient liên hợp
 source: content/C1-numerical-analysis/08-iterative-methods/06-itm-cg.md
-source_hash: "33eff785"
+source_hash: "0d0e688c"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Sự kiện chính từ Tập A2 là @thm:nla-cg-optimal: $x_k$ là điểm củ
 $$ x^{*} - q(A) b = x^{*} - q(A) A x^{*} = p(A) x^{*} , \qquad p(t) = 1 - t q(t) . $$
 Các đa thức $p$ sinh ra theo cách này đúng là các đa thức bậc không quá $k$ với $p(0) = 1$. Gọi tập này là $\mathcal{P}_k$.
 
-::: proposition prop:itm-cg-polynomial (Phương pháp gradient liên hợp và các đa thức)
+::: proposition prop:itm-cg-polynomial (Phương pháp gradient liên hợp và các đa thức) {lean="none: chứng minh cần tính tối ưu của phương pháp gradient liên hợp trong không gian Krylov, và nó dài"}
 Cho $A$ đối xứng xác định dương với các trị riêng $\lambda_1, \dots, \lambda_n$, và $e_k = x^{*} - x_k$ là sai số của phương pháp gradient liên hợp, với $e_0 = x^{*}$. Khi đó
 $$ \lVert e_k \rVert_A = \min_{p \in \mathcal{P}_k} \lVert p(A) e_0 \rVert_A \le \Bigl( \min_{p \in \mathcal{P}_k} \max_{i} \lvert p(\lambda_i) \rvert \Bigr) \lVert e_0 \rVert_A . $$ {#eq:itm-cg-minmax}
 :::
@@ -48,7 +48,7 @@ $$ \lVert p(A) e_0 \rVert_A^{2} = \sum_i \lambda_i c_i^{2} p(\lambda_i)^{2} \le 
 
 Vậy phương pháp gradient liên hợp tốt bằng đa thức tốt nhất với $p(0) = 1$ nhỏ trên các trị riêng. Hệ quả đầu tiên là sự kết thúc sau hữu hạn bước.
 
-::: corollary cor:itm-cg-distinct (Ít trị riêng phân biệt)
+::: corollary cor:itm-cg-distinct (Ít trị riêng phân biệt) {lean="none: chứng minh cần cận đa thức của phương pháp gradient liên hợp, mà thư viện này chưa phát biểu"}
 Nếu $A$ chỉ có $d$ trị riêng phân biệt $\mu_1, \dots, \mu_d$ thì phương pháp gradient liên hợp cho $x_d = x^{*}$ trong số học chính xác.
 :::
 
@@ -64,7 +64,7 @@ Phản ví dụ: phương pháp gradient liên hợp không phải là một ph�
 
 Nếu ta chỉ biết trị riêng nhỏ nhất và lớn nhất, lựa chọn tốt nhất trong @eq:itm-cg-minmax là một đa thức Chebyshev được dời, đa thức của Chương 4 nhỏ nhất trên một khoảng.
 
-::: theorem thm:itm-cg-chebyshev (Cận sai số của phương pháp gradient liên hợp)
+::: theorem thm:itm-cg-chebyshev (Cận sai số của phương pháp gradient liên hợp) {lean="none: chứng minh cần cận đa thức của phương pháp gradient liên hợp và độ lớn của các đa thức Chebyshev ngoài khoảng, và nó dài"}
 Cho $A$ đối xứng xác định dương với số điều kiện $\kappa = \lambda_n/\lambda_1 > 1$. Khi đó
 $$ \lVert e_k \rVert_A \le 2 \left( \frac{\sqrt{\kappa} - 1}{\sqrt{\kappa} + 1} \right)^{k} \lVert e_0 \rVert_A . $$ {#eq:itm-cg-bound}
 :::
