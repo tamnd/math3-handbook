@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-The values of $z(n, n; 2, 2)$ in @fig:zara-reiman come from computer searches. A matrix with 8 rows and 8 columns has $2^{64}$ forms, so a search needs two ideas: use the symmetry, and stop early.
+A computer search can find the small values of $z(n, n; 2, 2)$ in @fig:zara-reiman. There are $2^{64}$ matrices of zeros and ones with 8 rows and 8 columns, so a search needs two ideas: use the symmetry, and stop early.
 
 ## The search
 
@@ -33,8 +33,8 @@ return sum
 Input: numbers $m, n \ge 1$. The state is a list of rows, the classes of equal columns, the number $P$ of free pairs and the number of ones. The best matrix is empty at the start.
 
 1. If the list has $m$ rows, record it as the best matrix and go back.
-2. For each row that has its ones at the start of the classes, shares at most one column of ones with each earlier row, and has at most as many ones as the last row:
-3. compute the bound for the remaining rows after this row.
+2. Go through the rows that share at most one column of ones with each earlier row. Take only rows with their ones at the start of the classes, and with at most as many ones as the last row. Do steps 3 and 4 for each of them, and then go back.
+3. Compute the bound for the rows that are still missing after this row.
 4. If the ones so far, the ones of this row and the bound together beat the best matrix, add the row, cut the classes, go to step 1, and remove the row afterwards.
 5. Return the best matrix.
 :::
@@ -68,7 +68,7 @@ The table shows the results. A node is a call of the function `place`.
 | bound of @thm:zara-reiman | 6 | 9 | 12 | 16 | 21 | 25 | 30 | 35 |
 | nodes | 7 | 10 | 14 | 27 | 43 | 322 | 486 | 12297 |
 
-For $n = 7$ the search finds a Fano plane, and the bound shows at once that nothing is better. For $n = 8, 9, 10$ the bound is one too large, and the search must refute a matrix with 25, 30 and 35 ones. This costs most of the time.
+For $n = 7$ the search finds a Fano plane, and the bound shows at once that nothing is better. For $n = 8, 9, 10$ the bound is one too large, so the search must also refute a matrix with 25, 30 and 35 ones. For $n = 8$ this takes most of the nodes, since the best matrix is node 59. For $n = 9$ and $n = 10$ most of the nodes come before the best matrix, which is node 467 and node 12292.
 :::
 
 Larger $n$ need better bounds and a better use of the symmetry. The values up to $n = 21$ in @fig:zara-reiman are the work of several authors, who also used the theory of designs [@oeisa072567].

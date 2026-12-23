@@ -5,7 +5,7 @@ title: The bound for matrices
 The count of pairs in a column works for all $s$ and $t$. We count sets of $s$ ones in a column. @fig:zara-double-count shows the case $s = 2$.
 
 ::: figure fig:zara-double-count {fig=d7-zara-double-count width=1}
-The double count for $s = 2$. (a) A matrix with 4 rows and 5 columns. The columns have 3, 2, 2, 2, 2 ones. (b) The pairs of ones in each column, as arcs between the rows. (c) The pairs of rows, and the number of columns that contain each pair. The two totals are both $3 + 1 + 1 + 1 + 1 = 7$. The pair 12 occurs twice, so there is a rectangle in the rows 1 and 2.
+The double count for $s = 2$. (a) A matrix with 4 rows and 5 columns. The columns have 3, 2, 2, 2, 2 ones. (b) The pairs of ones in each column, as arcs between the rows. (c) The pairs of rows, and the number of columns that contain each pair. The totals are $3 + 1 + 1 + 1 + 1 = 7$ in (b) and $2 + 1 + 1 + 1 + 1 + 1 = 7$ in (c). The pair 12 occurs twice, so there is a rectangle in the rows 1 and 2.
 :::
 
 ::: theorem thm:zara-kst-matrix (Kővári, Sós and Turán)

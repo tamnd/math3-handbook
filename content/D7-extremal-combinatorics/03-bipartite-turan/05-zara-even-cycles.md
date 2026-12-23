@@ -2,7 +2,7 @@
 title: Even cycles
 ---
 
-An odd cycle needs more than $\lfloor n^2/4 \rfloor$ edges, since a complete bipartite graph has no odd cycle. For an even cycle $C_{2k}$ the order is much smaller. The bound of this section has the exponent $1 + 1/k$, which tends to 1 when $k$ grows.
+To force an odd cycle we need more than $\lfloor n^2/4 \rfloor$ edges, since a complete bipartite graph has no odd cycle. For an even cycle $C_{2k}$ the order is much smaller. The bound of this section has the exponent $1 + 1/k$, which tends to 1 when $k$ grows.
 
 A graph with large degrees and *without any* cycle of length at most $2k$ is easy to bound. From a vertex we can walk $k$ steps, and all walks that do not turn back end at different vertices. So $\delta^k$ is about the number of vertices that we reach, where $\delta$ is the smallest degree. If only $C_{2k}$ is forbidden, then shorter cycles may bring the walks together again. We need a tool that turns a crowd of short cycles into one cycle of length $2k$.
 

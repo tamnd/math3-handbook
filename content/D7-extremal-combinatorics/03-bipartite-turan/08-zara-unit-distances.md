@@ -40,9 +40,9 @@ A proof that uses only the forbidden $K_{2,3}$ cannot give an exponent below $\f
 
 From below, Erdős used a square grid and a distance that occurs for many vectors, as in @ex:zara-unit-grid. He got $u(n) \ge n^{1 + c/\log\log n}$ for a constant $c > 0$ and all large $n$. The exponent tends to 1, and he conjectured that $u(n) \le n^{1 + o(1)}$. For eighty years no better lower bound was known.
 
-In 2026 several preprints changed the picture. None of them was refereed when this chapter was written, so we record them as claims, and no proof here uses them.
+In 2026 several preprints claimed new bounds. None of them was refereed when this chapter was written, so we record them as claims, and no proof here uses them.
 
-- On 20 May 2026 OpenAI announced a construction with more than $n^{1 + \delta}$ pairs at distance 1 for a fixed $\delta > 0$ and infinitely many $n$. This would show that the conjecture is false. A preprint of the same day by nine mathematicians explains and simplifies the construction [@alonbloom2026].
+- On 20 May 2026 OpenAI announced a construction with at least $n^{1 + \delta}$ pairs at distance 1 for a fixed $\delta > 0$ and infinitely many $n$ [@openai2026d]. This would show that the conjecture is false. A preprint of the same day by nine mathematicians explains and simplifies the construction [@alonbloom2026].
 - W. Sawin claims more than $n^{1.014}$ pairs for arbitrarily large $n$, also in a preprint of 20 May 2026 [@sawin2026].
 - On 23 September 2026 OpenAI published a preprint that claims the upper bound $u(n) \le c \, n^{4/3 - \varepsilon}$ for some fixed $\varepsilon > 0$ that it does not compute [@openai2026c].
 

@@ -33,7 +33,7 @@ For $n = 1, \dots, 7$ the right side of @eq:zara-reiman, rounded down, is $1, 3,
 The values of $z(n, n; 2, 2)$ for $1 \le n \le 21$ as dots, and the bound $\frac{n}{2}(1 + \sqrt{4n - 3})$ as a curve. The rings mark $n = 1, 3, 7, 13, 21$, where the value is on the curve. The values are 1, 3, 6, 9, 12, 16, 21, 24, 29, 34, 39, 45, 52, 56, 61, 67, 74, 81, 88, 96, 105 [@oeisa072567].
 :::
 
-For which $q$ is there a plane? If $q$ is a power of a prime, then the points and lines of the projective plane over the field with $q$ elements give one. We need this only for a prime $q = p$. No plane with another order is known, and it is open whether one exists. By a theorem of Bruck and Ryser there is no plane of order 6 [@bruck1949]. So the bound for $n = 43$, which is $43 \cdot 7 = 301$, is not met.
+For which $q$ is there a plane? If $q$ is a power of a prime, then the points and lines of the projective plane over the field with $q$ elements give one. We need this only for a prime $q = p$. No plane of another order $q \ge 2$ is known, and it is open whether one exists. By a theorem of Bruck and Ryser there is no plane of order 6 [@bruck1949]. So the bound for $n = 43$, which is $43 \cdot 7 = 301$, is not met.
 
 ## Graphs with no 4-cycle
 

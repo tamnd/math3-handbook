@@ -31,7 +31,7 @@ A matrix without a 1 by 2 block has at most one one in each row, so $z(2, 3; 1, 
 ::: example ex:zara-small (Seven values)
 For $n = 1, \dots, 7$ the values of $z(n, n; 2, 2)$ are
 $$ 1, \quad 3, \quad 6, \quad 9, \quad 12, \quad 16, \quad 21 . $$
-The lower bounds all come from the matrix with 21 ones. Remove $j$ rows and $j$ columns. Each row and each column has 3 ones, so $6j$ ones go, but the ones in both a removed row and a removed column are counted twice. If there are $r$ such ones, then $21 - 6j + r$ ones stay. To keep many ones we want many of them in the removed part, and this part has no rectangle either.
+For $n = 1$ take a single one, and for $n = 2$ take three ones. The other lower bounds all come from the matrix with 21 ones. Remove $j$ rows and $j$ columns. Each row and each column has 3 ones, so $6j$ ones go, but the ones in both a removed row and a removed column are counted twice. If there are $r$ such ones, then $21 - 6j + r$ ones stay. To keep many ones we want many of them in the removed part, and this part has no rectangle either.
 
 - For $j = 2$ take the points 1 and 2 and the lines 123 and 145. They hold $r = 3$ ones, and $21 - 12 + 3 = 12$ ones stay in 5 rows and 5 columns.
 - For $j = 3$ take the points 1, 2, 4 and the lines 123, 145, 246. They hold $r = 6$ ones, and $21 - 18 + 6 = 9$ ones stay in 4 rows and 4 columns.
