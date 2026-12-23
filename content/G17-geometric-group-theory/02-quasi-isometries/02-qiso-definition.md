@@ -70,7 +70,7 @@ A perfect matching of a graph is a set of edges such that each vertex is an end 
 :::
 
 ::: proposition prop:qiso-trees (The trees with valence 3 and 4)
-$T_3$ has a perfect matching. If each of its edges shrinks to a point, then $T_3$ becomes $T_4$. On the vertices, this map is a quasi-isometry with the constants $L = 2$ and $C = 1$.
+$T_3$ has a perfect matching. If each edge of the matching shrinks to a point, then $T_3$ becomes $T_4$. On the vertices, this map is a quasi-isometry with the constants $L = 2$ and $C = 1$.
 :::
 
 ::: proof

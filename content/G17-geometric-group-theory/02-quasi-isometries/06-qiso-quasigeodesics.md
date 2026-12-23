@@ -21,7 +21,7 @@ so $\gamma$ is a quasi-geodesic with $L = \sqrt2$ and $C = 0$. There is no const
 ::: proof
 Since $|\gamma(t)| = t$, the triangle inequality gives the lower bound. The derivative $\gamma'(t) = (\cos \log t, \sin \log t) + (-\sin \log t, \cos \log t)$ is the sum of two orthogonal unit vectors, so it has length $\sqrt2$. This gives the upper bound.
 
-Let $T = e^{2\pi k}$. Then $\gamma(1) = (1, 0)$ and $\gamma(T) = (T, 0)$. The point $\gamma(Te^{-\pi/2}) = (0, -Te^{-\pi/2})$ has a distance of at least $e^{-\pi/2} T > 0.2 \, T$ from the segment.
+Let $T = e^{2\pi k}$ with an integer $k \geq 1$. Then $\gamma(1) = (1, 0)$ and $\gamma(T) = (T, 0)$. The point $\gamma(Te^{-\pi/2}) = (0, -Te^{-\pi/2})$ has a distance of at least $e^{-\pi/2} T > 0.2 \, T$ from the segment.
 :::
 
 In the hyperbolic plane this cannot happen. Chapter 4 shows that a quasi-geodesic in $\mathbb{H}^2$ stays within a distance of the geodesic between its ends that depends only on $L$ and $C$.
