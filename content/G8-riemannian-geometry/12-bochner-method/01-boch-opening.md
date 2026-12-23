@@ -28,8 +28,6 @@ $$ (D \, df)(X, Y) = (\nabla_X df)(Y) - (\nabla_Y df)(X) = \operatorname{Hess} f
 By @thm:dfm-exterior-derivative these rules determine $d$.
 :::
 
-So $d$ takes the derivatives and wedges. The next operator takes the derivatives and contracts.
-
 ## The codifferential
 
 ::: definition def:boch-codifferential (Codifferential)
@@ -54,7 +52,7 @@ $$ \begin{aligned} \operatorname{div} X = \sum_i e_i \langle X, e_i \rangle &= \
 We used @lem:boch-d. The integral of $\operatorname{div} X$ is $0$ by part 2 of @prop:lcc-divergence.
 :::
 
-So $\delta\delta = 0$. Indeed $(\delta\delta\beta, \alpha) = (\beta, dd\alpha) = 0$ for all $\alpha$ with compact support.
+So $\delta\delta = 0$, since $(\delta\delta\beta, \alpha) = (\beta, dd\alpha) = 0$ for all $\alpha$ with compact support.
 
 If $M$ is oriented, there is also a formula with the Hodge star of @def:wedge-hodge-star. On $k$-forms
 $$ \delta = (-1)^{n(k+1)+1} \star d \, \star . $$ {#eq:boch-star}

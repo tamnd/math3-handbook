@@ -49,7 +49,7 @@ So $\nabla X = 0$. A parallel field is known from its value at one point.
 3. We use the fact that Section 6.8 states without a proof: $\operatorname{Iso}(M)$ is a Lie group that acts smoothly on $M$. A one-parameter subgroup of it is the flow of a field $X$ on $M$. This flow consists of isometries, so $X$ is a Killing field, and by 2 $X = 0$. So $\operatorname{Iso}(M)$ has no one-parameter subgroups except the trivial one, and its dimension is $0$. By @prop:hori-isometry-compact it is compact. A compact discrete space is finite.
 :::
 
-@fig:boch-killing shows a Killing field on three surfaces.
+See @fig:boch-killing.
 
 ::: figure fig:boch-killing {fig=g8-boch-killing width=1.0}
 Flow lines of Killing fields. (a) The sphere has a space of dimension $3$. Here is a rotation. It has two zeros, and its length changes. (b) A torus of revolution has dimension $1$. The length still changes. (c) The flat torus has dimension $2$. All Killing fields are parallel and have constant length.

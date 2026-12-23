@@ -11,6 +11,7 @@ import math
 
 import numpy as np
 
+from g8bochkit import on_surface
 from g8lcckit import Scene, grid, sphere
 from mhb.figlib import FULL, figure
 
@@ -37,13 +38,19 @@ ALT = ("Three panels. A sphere with circles of latitude and arrows along them, l
        "and arrows along them, longest on the outside. A square with parallel lines and equal arrows.")
 
 
-def flow(s, p, size, front):
-    """The circle through p with an arrow on its front side at the angle front."""
-    s.curve([orbit(p, t) for t in np.linspace(0, 2 * math.pi, 97)], color="accent", width=0.9)
+def torus_normal(p):
+    h = math.hypot(p[0], p[1])
+    return np.array([(1 - A / h) * p[0], (1 - A / h) * p[1], p[2]])
+
+
+def flow(s, p, size, front, normal, bias=None):
+    """The visible part of the circle through p, with an arrow at the angle front when this point is visible."""
+    on_surface(s, [orbit(p, t) for t in np.linspace(0, 2 * math.pi, 145)], normal, bias, color="accent", width=0.9)
     t0 = front - math.atan2(p[1], p[0])
     x = orbit(p, t0)
     v = (orbit(p, t0 + 1e-5) - orbit(p, t0 - 1e-5)) / 2e-5
-    s.arrow(x - size / 2 * v, x + size / 2 * v, bias=0.4, color="ink", width=1.0)
+    if normal(x) @ s.cam.eye > 0:
+        s.arrow(x - size / 2 * v, x + size / 2 * v, bias=200, color="ink", width=1.0)
 
 
 @figure("g8-boch-killing", size=(FULL, 1.9), panels=3, ratios=(0.85, 1.35, 0.8), share=False, view=(0, 32), alt=ALT)
@@ -51,13 +58,13 @@ def picture(a, b, c):
     s = Scene(a)
     s.surface(grid(sphere, 0, math.pi, 0, 2 * math.pi, 18, 36), color="light", width=0.05, k=(0.45, 0.9))
     for k in range(1, 6):
-        flow(s, sphere(k * math.pi / 6, 0), 0.55, 0.0)
-    s.dot((0, 0, 1), r=0.04)
+        flow(s, sphere(k * math.pi / 6, 0), 0.55, 0.0, lambda q: q)
+    s.dot((0, 0, 1), r=0.04, bias=200)
     s.draw()
     s = Scene(b)
     s.surface(grid(torus, 0, 2 * math.pi, 0, 2 * math.pi, 60, 20), color="light", width=0.05, k=(0.35, 0.9))
     for k in range(6):
-        flow(s, torus(0, (k + 0.5) * math.pi / 3), 0.5, 0.0)
+        flow(s, torus(0, (k + 0.5) * math.pi / 3), 0.5, 0.0, torus_normal, 0.3)
     s.draw()
     c.camera = None
     for k in range(1, 12):

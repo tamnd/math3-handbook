@@ -10,7 +10,7 @@ Hodge developed the theory of harmonic forms in his book [@hodge1941]. The formu
 
 This is the last chapter. You can now compute the curvature of a metric, and you have three ways to draw a conclusion about the whole manifold: Jacobi fields, the second variation, and Bochner's formula. The chapter *Where to go next* in the back matter lists the books that continue from here.
 
-The planned volume G15 proves the stated part of the theorem of Hodge, with the elliptic estimates of N11. It then uses Bochner's method on complex manifolds. The planned volume N19 studies the whole list of eigenvalues of $\Delta$ and what it says about $M$. For a positive curvature operator, @thm:boch-meyer finds the Betti numbers of a sphere. The planned volume G20 studies the flow of metrics by $\operatorname{Ric}$, which gives stronger results from positive curvature.
+The planned volume G15 proves the stated part of the theorem of Hodge, with the elliptic estimates of N11. It then uses Bochner's method on complex manifolds. The planned volume N19 studies the infinite list of eigenvalues of $\Delta$ and what it says about $M$. For a positive curvature operator, @thm:boch-meyer finds the Betti numbers of a sphere. The planned volume G20 studies the flow of metrics by $\operatorname{Ric}$, which gives stronger results from positive curvature.
 
 The topology of forms is in Chapter 10 of G4. The surfaces of @ex:boch-list are in Chapter 5 of G5.
 

@@ -29,8 +29,12 @@ ALT = ("Three curves over the interval from minus pi to pi. The first has a maxi
 
 @figure("g8-boch-signs", size=(WIDE, 2.3), alt=ALT)
 def picture(ax):
-    p = Plot(ax, (-math.pi, math.pi), (-2.2, 2.2), xlabel=r"\theta", W=4.4, H=2.4, origin=(-math.pi, 0),
-             xticks=[(-math.pi / 2, r"-\frac{\pi}{2}"), (math.pi / 2, r"\frac{\pi}{2}"), (math.pi, r"\pi")], yticks=[(-2, "-2"), (2, "2")])
+    p = Plot(ax, (-math.pi, math.pi), (-2.2, 2.2), W=4.4, H=2.4, origin=(-math.pi, 0),
+             xticks=[(-math.pi / 2, ""), (math.pi / 2, ""), (math.pi, "")], yticks=[(-2, "-2"), (2, "2")])
+    for t, text in ((-math.pi / 2, r"-\pi/2"), (math.pi / 2, r"\pi/2")):
+        p.label((t, 0), text, pos="above", gap=4)
+    p.label((math.pi, 0), r"\pi", pos="below", gap=4)
+    p.label((math.pi + 0.2, 0), r"\theta", pos="above", gap=4)
     p.path([(0, -2.2), (0, 2.2)], color="light", width=0.5)
     p.f(f, -math.pi, math.pi, n=120, color="ink", width=1.2)
     p.f(d2, -math.pi, math.pi, n=120, color="series1", width=1.4)
@@ -38,6 +42,6 @@ def picture(ax):
     p.dot((0, -2), color="series1")
     p.dot((0, 2), color="series2")
     p.dot((0, 1.25), color="ink")
-    p.label((-1.25, f(-1.25)), "f", pos="above left")
+    p.label((-2.9, f(-2.9)), "f", pos="below")
     p.label((0.45, d2(0.45)), r"\Delta f", pos="below right", color="series1")
     p.label((0.45, -d2(0.45)), r"\Delta_H f", pos="above right", color="series2")

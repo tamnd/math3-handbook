@@ -26,8 +26,8 @@ def picture(ax):
     p = Plot(ax, (0.4, 5.6), (0, 13), yticks=[(k, str(k)) for k in (2, 4, 6, 8, 10, 12)], W=4.6, H=2.4)
     for k, ((name, *_), (lam, nk)) in enumerate(zip(LIST, VALUES), 1):
         p.path([(k, nk), (k, lam)], color="muted", width=0.7)
+        p.dot((k, nk), color="accent", hollow=True, r=4 if lam == nk else 2.2)
         p.dot((k, lam), color="accent", r=2.2)
-        p.dot((k, nk), color="accent", hollow=True, r=3.4 if lam == nk else 2.2)
         ax.label((p.x(k), -0.26), name, pos="center", size="footnotesize")
     p.label((5, 12), r"\lambda_1", pos="right", gap=5)
     p.label((5, 8), "nk", pos="right", gap=5)

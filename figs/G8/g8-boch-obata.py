@@ -11,6 +11,7 @@ import math
 
 import numpy as np
 
+from g8bochkit import near_faces, on_surface
 from g8lcckit import Scene, east, grid, north, sphere
 from g8rcurkit import Plot
 from mhb.figlib import FULL, figure
@@ -29,16 +30,20 @@ ALT = ("Two panels. A sphere with seven horizontal circles and with meridians fr
 def picture(a, b):
     s = Scene(a)
     s.surface(grid(sphere, 0, math.pi, 0, 2 * math.pi, 18, 36), color="light", width=0.05, k=(0.45, 0.9), opacity=0.7)
+    near_faces(s, lambda x: x)
     for k in range(1, 8):
-        s.curve([sphere(k * math.pi / 8, t) for t in np.linspace(0, 2 * math.pi, 73)], color="series1", width=0.9)
+        on_surface(s, [sphere(k * math.pi / 8, t) for t in np.linspace(0, 2 * math.pi, 145)], lambda x: x, color="series1", width=0.9,
+                   hidden={"color": "series1", "width": 0.6})
     for j in range(12):
-        s.curve([sphere(t, j * math.pi / 6) for t in np.linspace(0, math.pi, 37)], color="ink", width=0.5)
+        on_surface(s, [sphere(t, j * math.pi / 6) for t in np.linspace(0, math.pi, 73)], lambda x: x, color="ink", width=0.5,
+                   hidden={"color": "ink", "width": 0.4})
     s.draw()
     a.point((0, 0, 1), "p", pos="above", r=1.7)
     a.point((0, 0, -1), "q", pos="below", r=1.7)
     b.camera = None
-    p = Plot(b, (0, math.pi), (-1.05, 1.15), xlabel="t", W=3.2, H=2.2, origin=(0, 0),
+    p = Plot(b, (0, math.pi), (-1.05, 1.15), W=3.2, H=2.2, origin=(0, 0),
              xticks=[(math.pi / 2, r"\frac{\pi}{2}"), (math.pi, r"\pi")], yticks=[(1, "1"), (-1, "-1")])
+    b.label((3.35, p.y(0)), "t", pos="above", size="footnotesize")
     p.f(math.cos, 0, math.pi, color="series1", width=1.4)
     p.f(math.sin, 0, math.pi, color="series2", width=1.4, dash="dashed")
     p.label((2.3, math.cos(2.3)), "f", pos="below left", color="series1")

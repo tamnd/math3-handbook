@@ -20,7 +20,7 @@ import itertools
 
 import numpy as np
 
-from g8bochkit import conjugate, grid_triangles, levels, thin
+from g8bochkit import conjugate, cut_out, grid_triangles, levels, thin
 from mhb.figlib import FULL, figure
 from mhb.figlib.tikz import tint
 
@@ -132,13 +132,15 @@ def opening(a, b):
         a.path(ends[:2], color="accent", width=0.9)
     a.path([(0, 0), (1, 0), (1, 1), (0, 1)], closed=True, color="ink", width=0.8)
     bands = 10
+    holes = [thin(line, 0.02) for line in levels(GP, GT, GQ, -R)]
+    assert len(holes) == 2
     for k in range(2 * bands):
         c = R * (1 - k / bands)
         shade = np.sqrt(max(0.0, 1 - (c / R * (1 - 0.5 / bands)) ** 2))
         for line in levels(GP, GT, GQ, c if abs(c) > 1e-9 else 1e-6):
-            b.path(thin(line, 0.02), closed=True, color=None, fill=tint("muted", 0.45 + 0.45 * shade))
-    for line in levels(GP, GT, GQ, -R):
-        b.path(thin(line, 0.02), closed=True, color="ink", width=0.8, fill="white")
+            b.path(cut_out(thin(line, 0.02), holes), closed=True, color=None, fill=tint("muted", 0.45 + 0.45 * shade))
+    for line in holes:
+        b.path(line, closed=True, color="ink", width=0.8)
     for line in levels(GP, GT, GQ, R):
         b.path(thin(line, 0.02), closed=True, color="ink", width=0.8)
     top = P[:, :2]

@@ -11,7 +11,7 @@ import math
 
 import numpy as np
 
-from g8bochkit import grid_triangles, levels, thin
+from g8bochkit import grid_triangles, levels, on_surface, thin
 from g8lcckit import Scene, grid
 from mhb.figlib import FULL, figure
 
@@ -61,7 +61,7 @@ def scene(ax, c, m, s, u, text):
         return float(np.interp(phi, s, u)) * (math.cos(t - 0.45) if m else 1)
 
     sc = Scene(ax)
-    na, nb = 16, 30
+    na, nb = 24, 44
     fa = [[f((i + 0.5) * math.pi / na, (j + 0.5) * 2 * math.pi / nb) for j in range(nb)] for i in range(na)]
     sc.surface(grid(x, 0, math.pi, 0, 2 * math.pi, na, nb), width=0.05, k=(0.5, 0.92),
                colors=lambda i, j: "series1" if fa[i][j] > 0 else "series2")
@@ -72,7 +72,7 @@ def scene(ax, c, m, s, u, text):
     F = np.array([f(p, t) for p in ps for t in ts])
     for k in range(-3, 4):
         for line in levels(P, grid_triangles(M, N), F, k / 4 if k else 1e-6):
-            sc.curve(thin(line, 0.09), color="ink", width=1.4 if k == 0 else 0.6, bias=0.05)
+            on_surface(sc, thin(line, 0.06), lambda p: p / np.array([1, 1, c * c]), color="ink", width=1.4 if k == 0 else 0.6)
     sc.draw()
     ax.caption = f"$c = {c:g}$: ${text}$"
 

@@ -88,8 +88,6 @@ In each case $nk$ is the bound of @thm:boch-lichnerowicz with the best $k$ (@fig
 The first eigenvalue $\lambda_1$ (full circles) and the bound $nk$ (open circles) for five spaces. They agree only for the round sphere.
 :::
 
-The planned volume N19 proves that every compact $M$ has infinitely many eigenvalues.
-
 ::: check chk:boch-eigenvalue
 1. Where does the proof of @thm:boch-lichnerowicz use $n \ge 2$? What happens on a circle?
 2. Let $M = S^1(R) \times S^2$, where the circle has radius $R$. Find $\lambda_1$. Why is there no positive lower bound for all $R$?

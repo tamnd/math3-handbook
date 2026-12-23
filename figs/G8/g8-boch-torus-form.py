@@ -59,8 +59,8 @@ for n, want in ((32, 1.00117), (64, 1.00030)):
     assert abs(dx - 1.06471) < 5e-6 and abs(eta - want) < 5e-6
 assert np.abs(F + np.roll(F[::-1], 1, axis=0)).max() < 1e-8 and np.abs(F[0]).max() < 1e-8
 print("largest |f|", round(float(np.abs(F).max()), 4))
-ALT = ("Two panels. On the left a square sheet with a round bump in the middle. On the right nine dashed vertical lines and nine full curves "
-       "that start and end on them and bend away from the middle.")
+ALT = ("Two panels. On the left a square sheet with a round bump in the middle. On the right nine dashed vertical lines and nine full lines. "
+       "These start and end near the dashed lines, and all but the middle one bend away from the middle.")
 
 
 @figure("g8-boch-torus-form", size=(FULL, 2.4), panels=2, ratios=(1.4, 1.0), share=False, view=(-62, 28), alt=ALT)
