@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/03-mrat-morphisms.md
-source_hash: "8c9f45de"
+source_hash: "a87c78e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $X$ và $Y$ là các đa tạp tựa xạ ảnh. Một **cấu xạ giữa c
 
 Nếu đích là một tập con đóng của $\mathbb{A}^m$ thì chỉ cần kiểm tra các tọa độ.
 
-::: proposition prop:mrat-to-affine (Ánh xạ đến một đa tạp afin)
+::: proposition prop:mrat-to-affine (Ánh xạ đến một đa tạp afin) {lean="none: the Lean files define morphisms of quasi-projective varieties, but Mathlib has no regular functions on them that would give the bijection with homomorphisms of rings"}
 Cho $X$ là một đa tạp tựa xạ ảnh, cho $Y \subseteq \mathbb{A}^m$ là đóng, và cho $\varphi : X \to Y$ là một ánh xạ với các tọa độ $\varphi_1, \dots, \varphi_m : X \to k$.
 
 1. $\varphi$ là một cấu xạ khi và chỉ khi mọi $\varphi_i$ là các hàm chính quy trên $X$.
@@ -29,7 +29,7 @@ Chứng minh là @exr:mrat-to-affine. Với $X$ afin ta có $\mathcal{O}_X(X) = 
 
 Tính chất “đóng trong một $\mathbb{A}^n$ nào đó” phụ thuộc vào phép nhúng. Từ nay ta gọi một đa tạp tựa xạ ảnh là *afin* nếu nó đẳng cấu với một tập con đóng của một $\mathbb{A}^n$ nào đó. Với $X$ như vậy ta viết $k[X] = \mathcal{O}_X(X)$.
 
-::: proposition prop:mrat-affine-basis (Tập mở afin)
+::: proposition prop:mrat-affine-basis (Tập mở afin) {lean="none: Mathlib has no affine open subsets of quasi-projective varieties, so the basis of the topology has no statement there"}
 1. Cho $X$ là afin và $f \in k[X]$. Khi đó tập mở $D(f)$ là afin.
 2. Trong mọi đa tạp tựa xạ ảnh các tập mở afin lập thành một cơ sở của tôpô.
 :::
@@ -41,7 +41,7 @@ Tính chất “đóng trong một $\mathbb{A}^n$ nào đó” phụ thuộc và
 
 ## Ánh xạ cho bởi các dạng
 
-::: proposition prop:mrat-forms (Cấu xạ đến không gian xạ ảnh)
+::: proposition prop:mrat-forms (Cấu xạ đến không gian xạ ảnh) {lean="none: Mathlib has no morphisms of quasi-projective varieties given by forms, so the local description of a morphism to P^m has no statement there"}
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp tựa xạ ảnh.
 
 1. Cho $F_0, \dots, F_m$ là các dạng cùng bậc không có không điểm chung trong $X$. Khi đó $p \mapsto [F_0(p) : \dots : F_m(p)]$ là một cấu xạ $X \to \mathbb{P}^m$.
@@ -69,7 +69,7 @@ Hai biểu thức bằng nhau trên $C$ ở nơi cả hai có nghĩa, vì $(x + 
 
 Phần bù của một điểm trong $\mathbb{A}^1$ là afin. Trong mặt phẳng điều này sai.
 
-::: proposition prop:mrat-punctured (Mặt phẳng bỏ đi một điểm)
+::: proposition prop:mrat-punctured (Mặt phẳng bỏ đi một điểm) {lean="none: the regular functions on the punctured plane need Hartogs-type extension over the ring k[x, y], which Mathlib does not have for varieties"}
 Cho $U = \mathbb{A}^2 \setminus \{ (0, 0) \}$. Mọi hàm chính quy trên $U$ là hạn chế của một đa thức trong $k[x, y]$. Đa tạp $U$ không là afin.
 :::
 

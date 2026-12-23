@@ -1,0 +1,11 @@
+key: schur1905b
+type: article
+authors: [Issai Schur]
+title: "Zur Theorie der vertauschbaren Matrizen"
+journal: Journal für die reine und angewandte Mathematik
+volume: 130
+year: 1905
+pages: 66-76
+doi: 10.1515/crll.1905.130.66
+open: false
+note: In German. The largest number of linearly independent complex matrices of order n that commute with each other is the integer part of n^2/4 plus 1.

@@ -6,13 +6,13 @@ title: The genus of a singular curve
 
 A smooth plane curve of degree $d$ has the genus $(d - 1)(d - 2)/2$ (@thm:cdiv-plane-genus).
 
-::: definition def:blw-genus (Geometric genus)
+::: definition def:blw-genus (Geometric genus) {lean="none: Mathlib has no smooth projective model of a plane curve with its genus, so the geometric genus has no statement there"}
 The **geometric genus of a plane curve** that is irreducible is the genus of its smooth projective model.
 :::
 
 Each singular point lowers the genus, by an amount that the infinitely near points determine.
 
-::: theorem thm:blw-genus (Genus of a singular plane curve)
+::: theorem thm:blw-genus (Genus of a singular plane curve) {lean="none: Mathlib has no geometric genus of a plane curve and no infinitely near points, so this genus formula has no statement there"}
 Let $\operatorname{char} k = 0$, and let $F$ be an irreducible curve of degree $d$ in $\mathbb{P}^2$. Its geometric genus is
 $$ g = \frac{(d - 1)(d - 2)}{2} - \sum_q \frac{m_q(m_q - 1)}{2} , $$ {#eq:blw-genus}
 where $q$ runs through the singular points of $F$ and their infinitely near points, and $m_q = m_q(F)$.

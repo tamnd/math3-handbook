@@ -22,7 +22,7 @@ Sums and products of regular functions are regular, so $\mathcal{O}_X(U)$ is a $
 
 On a subset of $\mathbb{A}^n = U_0$ we can use polynomials instead of forms. There $G/H$ has the value of the quotient $G(1, x_1, \dots, x_n)/H(1, x_1, \dots, x_n)$. Conversely, a quotient $g/h$ of polynomials becomes a quotient of forms of the same degree when we homogenize and multiply by a power of $x_0$. The same holds in the other pieces $U_i$.
 
-::: lemma lem:mrat-continuous (Zeros and equality of regular functions)
+::: lemma lem:mrat-continuous (Zeros and equality of regular functions) {lean="none: Mathlib has no regular functions on quasi-projective varieties, so their zero sets and their equality on dense sets have no statement there"}
 Let $X$ be a quasi-projective variety and $f, g \in \mathcal{O}_X(X)$. The zero set of $f$ is closed in $X$. If $f = g$ on a dense subset of $X$, then $f = g$.
 :::
 
@@ -34,7 +34,7 @@ A subset of $X$ is closed if its intersection with each set of an open cover is 
 
 For an affine variety $X$ we now have two kinds of functions: the polynomial functions of Chapter 1, which form $k[X]$, and the regular functions. The definition of a regular function allows many different quotients. The next theorem says that they add up to nothing new.
 
-::: theorem thm:mrat-affine-regular (Regular functions on an affine variety)
+::: theorem thm:mrat-affine-regular (Regular functions on an affine variety) {lean="none: Mathlib has no regular functions on a principal open set of an affine variety as sets of points, so their description by b/a^m is not there"}
 Let $X \subseteq \mathbb{A}^n$ be an affine variety and $a \in k[X]$. A function on the principal open set $D(a)$ is regular exactly when it has the form $b/a^m$ with $b \in k[X]$ and $m \ge 0$. So $\mathcal{O}_X(D(a)) = k[X]_a$, and in particular $\mathcal{O}_X(X) = k[X]$.
 :::
 
@@ -76,7 +76,7 @@ The function $f$ of @ex:mrat-two-formulas. On $D(y)$ it is $x/y$, on $D(w)$ it i
 
 Sometimes only the behaviour near one point matters. Two regular functions, each given on an open neighbourhood of $p$, are *equal near $p$* if they agree on some neighbourhood of $p$. The classes of functions near $p$ form a ring $\mathcal{O}_{X,p}$. The classes with value $0$ at $p$ form an ideal $\mathfrak{m}_p$. Every class outside $\mathfrak{m}_p$ is a unit, because $1/f$ is regular where $f \ne 0$. So $\mathcal{O}_{X,p}$ is a [[local-ring]] with the maximal ideal $\mathfrak{m}_p$, and evaluation at $p$ gives $\mathcal{O}_{X,p}/\mathfrak{m}_p \cong k$. We call it the *local ring* of $X$ at $p$. It does not change when we replace $X$ by an open neighbourhood of $p$.
 
-::: proposition prop:mrat-local-ring (The local ring of an affine variety)
+::: proposition prop:mrat-local-ring (The local ring of an affine variety) {lean="none: Mathlib has no local ring of a variety at a point as germs of regular functions, so its identification with the localization is not there"}
 Let $X$ be an affine variety, $p \in X$, and $M \subseteq k[X]$ the maximal ideal of the functions that vanish at $p$. Then $\mathcal{O}_{X,p}$ is the localization $k[X]_M$ of A7, @def:lclz-at-prime.
 :::
 

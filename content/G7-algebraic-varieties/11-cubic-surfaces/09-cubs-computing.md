@@ -47,7 +47,7 @@ func (F Cubic) Contains(f Field, L Line) bool {
 
 The table shows how the lines depend on the field. The Fermat surface needs the cube roots of $1$. They are in $\mathbb{F}_4$ and $\mathbb{F}_7$, but $\mathbb{F}_5$ contains only the root $1$. The Clebsch surface needs a root of $\rho^2 + \rho = 1$. It is in $\mathbb{F}_{11}$, where $\rho = 3$, but not in $\mathbb{F}_7$. In the rows with $27$ lines the number of points follows a rule.
 
-::: proposition prop:cubs-points (Points of a surface with 27 lines over the field)
+::: proposition prop:cubs-points (Points of a surface with 27 lines over the field) {lean="none: Mathlib has no lines over F_q on cubic surfaces and no count of the points of a blown-up plane, so this count has no statement there"}
 If all $27$ lines of $S$ are lines over $\mathbb{F}_q$, then $S$ has exactly $q^2 + 7q + 1$ points over $\mathbb{F}_q$.
 :::
 

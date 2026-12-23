@@ -6,7 +6,7 @@ A form of degree $d$ is not a function on $\mathbb{P}^n$, because $F(cx) = c^dF(
 
 ## Transition functions
 
-::: definition def:vspc-line-bundle (Line bundle)
+::: definition def:vspc-line-bundle (Line bundle) {lean="none: Mathlib has no varieties as spaces with functions with morphisms between them, so algebraic line bundles have no statement there"}
 Let $X$ be a variety. An **algebraic line bundle** on $X$ is a variety $\mathcal{L}$ with a morphism $\pi : \mathcal{L} \to X$ such that each fibre $\mathcal{L}_p = \pi^{-1}(p)$ is a vector space over $k$ of dimension $1$. In addition there must be a finite cover of $X$ by nonempty open sets $U_i$ and isomorphisms $\Phi_i : \pi^{-1}(U_i) \to U_i \times \mathbb{A}^1$ that map each $\mathcal{L}_p$ linearly onto $\{ p \} \times k$.
 
 A *section* of $\mathcal{L}$ is a morphism $s : X \to \mathcal{L}$ with $\pi \circ s = \mathrm{id}_X$. An isomorphism of line bundles on $X$ is an isomorphism of varieties that maps $\mathcal{L}_p$ linearly onto $\mathcal{L}'_p$ for each $p$.
@@ -20,7 +20,7 @@ A section $s$ is given on $U_i$ by a regular function $s_i$, with $\Phi_i(s(p)) 
 $$ s_i = g_{ij} \, s_j \quad \text{on } U_i \cap U_j . $$ {#eq:vspc-section}
 They form a vector space over $k$. The *trivial* bundle $X \times \mathbb{A}^1$ has all $g_{ij} = 1$, and its sections are the regular functions on $X$.
 
-::: proposition prop:vspc-transition (Bundles from transition functions)
+::: proposition prop:vspc-transition (Bundles from transition functions) {lean="none: Mathlib has no algebraic line bundles on varieties, so bundles from transition functions have no statement there"}
 Let $U_1, \dots, U_r$ be a cover of the variety $X$ by nonempty open sets.
 
 1. Regular functions $g_{ij}$ without zeros on $U_i \cap U_j$ with @eq:vspc-cocycle are the transition functions of a line bundle.
@@ -85,7 +85,7 @@ Let $C$ be a smooth projective curve and $D$ a divisor on $C$. Let $u$ be a unif
 $$ g_{ij} = \frac{f_i}{f_j} . $$ {#eq:vspc-divisor-bundle}
 Its sections are the space $L(D)$ of Chapter 8. Indeed, $s_i = g_{ij}s_j$ means that $f = s_i/f_i$ is the same element of $k(C)$ for all $i$, and $s_i = ff_i$ is regular on $U_i$ exactly when $\operatorname{div} f + D \ge 0$ on $U_i$.
 
-::: theorem thm:vspc-picard (Line bundles are divisor classes)
+::: theorem thm:vspc-picard (Line bundles are divisor classes) {lean="none: Mathlib has no algebraic line bundles on smooth projective curves and no map from divisors to them, so this isomorphism has no statement there"}
 Let $C$ be a smooth projective curve. The map $D \mapsto \mathcal{O}(D)$ induces an isomorphism of groups $\operatorname{Cl}(C) \to \operatorname{Pic}(C)$.
 :::
 
