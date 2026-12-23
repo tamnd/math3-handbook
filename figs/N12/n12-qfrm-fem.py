@@ -73,7 +73,7 @@ def fem(a, b):
     y2 = math.log10(ES[4]) - 0.35
     b.segment((x0, y2), (x1, y2 + 2 * (x1 - x0)), color="muted", dash="dashed")
     b.label((x1, y2 + 2 * (x1 - x0)), r"2", pos="right", size="scriptsize", color="muted", gap=2)
-    b.label((LX[0], math.log10(EL[0])), r"\text{L-shape}", pos="below", size="scriptsize", color="series1",
+    b.label((LX[0], math.log10(EL[0])), r"\text{L-shape}", pos="below right", size="scriptsize", color="series1",
             gap=3)
     b.label((LX[0], math.log10(ES[0])), r"\text{square}", pos="above left", size="scriptsize",
             color="series2", gap=2)
