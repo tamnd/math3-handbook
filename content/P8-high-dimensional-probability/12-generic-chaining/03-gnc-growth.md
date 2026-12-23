@@ -22,7 +22,7 @@ $$ F\Big( \bigcup_{l \le N} H_l \Big) \ge c \, a \sqrt{\log N} + \min_{l \le N} 
 :::
 
 ::: proof
-By @eq:gcp-separated and the lines after it there is a universal constant $c_2 > 0$ with $\mathbb{E} \max_{l \le N} X_{t_l} \ge c_2 a \sqrt{\log N}$. Here $c_2 \le 1$, because $\mathbb{E} \max_{l \le N} g_l \le \sqrt{2 \log N}$. We show @eq:gnc-growth with $r = 2\pi/c_2$ and $c = c_2/2$.
+By @eq:gcp-separated and the lines after it there is a universal constant $c_2 > 0$ with $\mathbb{E} \max_{l \le N} X_{t_l} \ge c_2 a \sqrt{\log N}$. We may take $c_2 \le 1$. We show @eq:gnc-growth with $r = 2\pi/c_2$ and $c = c_2/2$.
 
 *Finite sets.* Let all $H_l$ be finite, and let $Y_l = \max_{s \in H_l} (X_s - X_{t_l})$. Then $\mathbb{E} Y_l = F(H_l)$. For $s \in H_l$ we have $X_s = X_{t_l} + (X_s - X_{t_l})$, so
 $$ \max_{l} \max_{s \in H_l} X_s = \max_l (X_{t_l} + Y_l) \ge \max_l X_{t_l} + \min_l \mathbb{E} Y_l - \max_l \lvert Y_l - \mathbb{E} Y_l \rvert . $$ {#eq:gnc-growth-split}
@@ -32,7 +32,7 @@ $$ \mathbb{E} \max_l \lvert Y_l - \mathbb{E} Y_l \rvert \le \sigma \sqrt{2 \log(
 because $2N \le N^2$. Take the mean of @eq:gnc-growth-split:
 $$ F\Big( \bigcup_l H_l \Big) \ge \Big( c_2 - \frac{\pi}{r} \Big) a \sqrt{\log N} + \min_l F(H_l) = \frac{c_2}{2} \, a \sqrt{\log N} + \min_l F(H_l) . $$
 
-*General sets.* Let $M < \min_l F(H_l)$. Each $H_l$ has a finite subset $H_l'$ with $F(H_l') > M$. The finite case and the monotonicity of $F$ give $F(\bigcup_l H_l) \ge c a \sqrt{\log N} + M$. Now let $M$ increase to $\min_l F(H_l)$.
+*General sets.* Let $M < \min_l F(H_l)$. Each $H_l$ has a finite subset $H_l'$ with $F(H_l') > M$. So $F(\bigcup_l H_l) \ge c a \sqrt{\log N} + M$. Let $M$ increase to $\min_l F(H_l)$.
 :::
 
 The clusters need not be independent, because concentration makes all their maxima nearly constant at the same time. Numerically $\mathbb{E} \max_{l \le N} g_l / \sqrt{\log N}$ is least for $N = 2$, and this gives $c_2 = 0.479$ and $r \approx 13$.

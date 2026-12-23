@@ -25,9 +25,7 @@ Let $D_0 = A$ and $\eta = \frac12 c_0 a 2^{n/2}$. If $D_{l-1} \ne \emptyset$ and
 $$ F\big( D_{l-1} \cap B(t_l, a/r) \big) \ge \sup_{t \in D_{l-1}} F\big( D_{l-1} \cap B(t, a/r) \big) - \eta . $$ {#eq:gnc-greedy}
 This is possible, because the supremum is at most $F(A) \le F(T) < \infty$. The set $D_{l-1} \cap B(t_l, a)$ is a piece, and $D_l = D_{l-1} \setminus B(t_l, a)$. If some $D_l$ is empty, there is no rest. Otherwise the rest is $D = D_{N-1}$.
 
-Let $t \in D$ and put $t_N = t$. Each $t_m$ was not in the balls of the points before it, so $d(t_l, t_m) \ge a$ for $l < m \le N$. Put $H_l = D_{l-1} \cap B(t_l, a/r)$ for $l < N$ and $H_N = D \cap B(t, a/r)$. Since $t \in D \subseteq D_{l-1}$, the choice @eq:gnc-greedy gives
-$$ F(H_l) \ge F\big( D_{l-1} \cap B(t, a/r) \big) - \eta \ge F(H_N) - \eta . $$
-All $H_l$ lie in $A$. By @eq:gnc-growth-condition $F(A) \ge 2 \eta + \min_l F(H_l) \ge \eta + F(H_N)$, and this is @eq:gnc-cut.
+Let $t \in D$ and put $t_N = t$. Each $t_m$ was not in the balls of the points before it, so $d(t_l, t_m) \ge a$ for $l < m \le N$. Put $H_l = D_{l-1} \cap B(t_l, a/r)$ for $l < N$ and $H_N = D \cap B(t, a/r)$. Since $t \in D \subseteq D_{l-1}$, the choice @eq:gnc-greedy gives $F(H_l) \ge F( D_{l-1} \cap B(t, a/r) ) - \eta \ge F(H_N) - \eta$. All $H_l$ lie in $A$. By @eq:gnc-growth-condition $F(A) \ge 2 \eta + \min_l F(H_l) \ge \eta + F(H_N)$, and this is @eq:gnc-cut.
 :::
 
 @fig:gnc-cut shows such a cut. The rest can be large, and @eq:gnc-cut speaks only about small balls in it. So the gain is visible only two scales later.

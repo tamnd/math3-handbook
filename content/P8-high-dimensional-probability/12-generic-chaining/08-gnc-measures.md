@@ -14,7 +14,7 @@ $$ c \, \gamma_2(T, d) \le \inf_\mu \, \sup_{t \in T} \int_0^\infty \sqrt{\log \
 where the infimum is over all probability measures $\mu$ on $T$ that are concentrated on a countable set.
 :::
 
-A measure for which the supremum in @eq:gnc-measure is finite is called a **majorizing measure**. For the points $t_1, \ldots, t_n$ of Section 12.1 give $t_k$ with $k < n$ the mass $\frac{3}{\pi^2 k^2}$ and the rest to $t_n$. Then the supremum is less than $3.2$ for every $n$. For the right inequality spread the mass $2^{-n-1}$ evenly over $T_n$. For the left one collect points around which the measure is not too small (@exr:gnc-measure).
+A measure for which the supremum in @eq:gnc-measure is finite is called a **majorizing measure**. For the points $t_1, \ldots, t_n$ of Section 12.1 give $t_k$ with $k < n$ the mass $\frac{3}{\pi^2 k^2}$ and the rest to $t_n$. Then the supremum is less than $3.2$ for every $n$. The proof is @exr:gnc-measure.
 
 ## Ellipsoids
 

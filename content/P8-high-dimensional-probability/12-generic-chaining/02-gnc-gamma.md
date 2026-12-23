@@ -48,7 +48,7 @@ $$ G(u) = 2 \sum_{n=1}^\infty 2^{(3/2) 2^n} e^{-u^2 2^n} = 2 \sum_{n=1}^\infty \
 $$ \lvert X_{\pi_m(t)} - X_{t_0} \rvert \le \sum_{n=1}^m \lvert X_{\pi_n(t)} - X_{\pi_{n-1}(t)} \rvert \le u K \sum_{n=1}^m 2^{n/2} \big( d(t, T_n) + d(t, T_{n-1}) \big) \le (1 + \sqrt2) \, u K S , $$ {#eq:gnc-chain}
 because $2^{n/2} = \sqrt2 \cdot 2^{(n-1)/2}$. The right side does not depend on $t$ or $m$.
 
-*The limit.* We have $d(t, T_m) \le 2^{-m/2} S$. So $\mathbb{P}( \lvert X_t - X_{\pi_m(t)} \rvert > 2^{-m/4} K S ) \le 2 \exp(-2^{m/2})$, and the sum over $m$ is finite. By @thm:borel-cantelli-first $X_{\pi_m(t)} \to X_t$ almost surely, for each fixed $t$.
+*The limit.* As $d(t, T_m) \le 2^{-m/2} S$, we have $\mathbb{P}( \lvert X_t - X_{\pi_m(t)} \rvert > 2^{-m/4} K S ) \le 2 \exp(-2^{m/2})$. By @thm:borel-cantelli-first $X_{\pi_m(t)} \to X_t$ almost surely, for each fixed $t$.
 
 *The mean.* Let $F \subseteq T$ be finite and $Z = \max_{t \in F} \lvert X_t - X_{t_0} \rvert$. By the last two steps $\mathbb{P}(Z > (1 + \sqrt2) u K S) \le \min(1, G(u))$. A numerical integration gives
 $$ \mathbb{E} Z \le (1 + \sqrt2) K S \int_0^\infty \min(1, G(u)) \, du < 3.4 \, K S . $$
@@ -85,7 +85,7 @@ Let $T$ have $N \ge 2$ points, and let all distances between two of them be $a$.
 ::: example ex:gnc-tree (A tree with leaves of different depth)
 Let $h \ge 1$. A tree has the inner nodes $v_0, \ldots, v_h$, and $v_{k+1}$ is a child of $v_k$. In addition $v_k$ has $2^{2^k}$ leaves as children, and $v_h$ has one more leaf $x$. Let $T$ be the set of all leaves. The distance of two leaves is $2^{-k/2}$ if their paths from the root separate at $v_k$.
 
-Let $T_0 = \{x\}$, and for $n \ge 1$ let $T_n$ hold $x$ and the leaves of $v_0, \ldots, v_{n-1}$. Then $\lvert T_n \rvert \le 1 + 2^{2^0} + \cdots + 2^{2^{n-1}} \le 2^{2^n}$. A leaf of $v_k$ has the distance $2^{-k/2}$ from $x$, and it is in $T_n$ for $n > k$. So its sum is $\sum_{n \le k} 2^{n/2} \, 2^{-k/2} < 3.42$. Hence $\gamma_2(T, d) < 3.42$ for every $h$. By @eq:gnc-diameter it is at least $\frac12$, so no sequence is better by more than the factor $7$. The entropy integral grows with $h$: for $2^{-k/2} < \varepsilon \le 2^{-(k-1)/2}$ each leaf of $v_{k-1}$ needs its own ball, so $\sqrt{\log N(\varepsilon)} \ge \sqrt{\log 2} \cdot 2^{(k-1)/2}$, and each $k \le h$ adds at least $\sqrt{\log 2} \, (1 - 2^{-1/2}) = 0.24$.
+Let $T_0 = \{x\}$, and for $n \ge 1$ let $T_n$ hold $x$ and the leaves of $v_0, \ldots, v_{n-1}$. Then $\lvert T_n \rvert \le 1 + 2^{2^0} + \cdots + 2^{2^{n-1}} \le 2^{2^n}$. A leaf of $v_k$ has the distance $2^{-k/2}$ from $x$, and it is in $T_n$ for $n > k$. So its sum is $\sum_{n \le k} 2^{n/2} \, 2^{-k/2} < 3.42$. Hence $\gamma_2(T, d) < 3.42$ for every $h$. By @eq:gnc-diameter it is at least $\frac12$, so no sequence is better by more than the factor $7$. The entropy integral grows with $h$: for $2^{-k/2} < \varepsilon \le 2^{-(k-1)/2}$ each leaf of $v_{k-1}$ needs its own ball. So each $k \le h$ adds at least $\sqrt{\log 2} \, (1 - 2^{-1/2}) = 0.24$.
 :::
 
 @fig:gnc-two-sums shows the numbers $2^{n/2} d(t, T_n)$ of this example. The entropy bound adds the column maxima. Generic chaining takes the largest row sum.

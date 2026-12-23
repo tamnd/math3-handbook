@@ -40,9 +40,7 @@ because $\sqrt m > s/2$ and $K \ge 1$. The two probabilities add up to at most t
 For $q \ge 0$ we have $\min(1, 4e^{-q}) \le 2 e^{-q/2}$: the number $4e^{-q}$ is the square of $2e^{-q/2}$. So @eq:gnc-unit-tail gives the tail $2 \exp(-s^2/(800 K^4))$, and by @thm:sgv-equivalence
 $$ \lVert R_x - R_y \rVert_{\psi_2} \le \sqrt{2400} \, K^2 \delta \le 49 \, K^2 \lvert x - y \rvert . $$ {#eq:gnc-unit-vectors}
 
-*Different lengths.* If $y = 0$, then $R_y = 0$ and @eq:gnc-one-vector gives the claim, because $R_{\lambda x} = \lambda R_x$ for $\lambda \ge 0$. For the same reason we may now assume that $1 = \lvert x \rvert \le \lvert y \rvert$. Let $\hat y = y / \lvert y \rvert$ and $\lambda = \lvert y \rvert - 1 \ge 0$. Then $R_x - R_y = (R_x - R_{\hat y}) - \lambda R_{\hat y}$. Expand the squares to see that
-$$ \lvert x - y \rvert^2 = \lambda^2 + \lvert y \rvert \, \lvert x - \hat y \rvert^2 \ge \lambda^2 + \lvert x - \hat y \rvert^2 . $$
-By @eq:gnc-unit-vectors, @eq:gnc-one-vector and the inequality of Cauchy and Schwarz
+*Different lengths.* If $y = 0$, then $R_y = 0$ and @eq:gnc-one-vector gives the claim, because $R_{\lambda x} = \lambda R_x$ for $\lambda \ge 0$. For the same reason we may now assume that $1 = \lvert x \rvert \le \lvert y \rvert$. Let $\hat y = y / \lvert y \rvert$ and $\lambda = \lvert y \rvert - 1 \ge 0$. Then $R_x - R_y = (R_x - R_{\hat y}) - \lambda R_{\hat y}$. Expand the squares to see that $\lvert x - y \rvert^2 = \lambda^2 + \lvert y \rvert \, \lvert x - \hat y \rvert^2 \ge \lambda^2 + \lvert x - \hat y \rvert^2$. By @eq:gnc-unit-vectors, @eq:gnc-one-vector and the inequality of Cauchy and Schwarz
 $$ \lVert R_x - R_y \rVert_{\psi_2} \le 49 K^2 \lvert x - \hat y \rvert + 5 \sqrt3 \, K^2 \lambda \le \sqrt{49^2 + 75} \, K^2 \lvert x - y \rvert \le 50 K^2 \lvert x - y \rvert . $$
 :::
 
@@ -86,9 +84,7 @@ $$ \mathbb{E} \lVert \Sigma_N - \Sigma \rVert \le C K^4 \Big( \sqrt{\frac rN} + 
 *The set.* For a unit vector $x \in \mathbb{R}^n$ let $z = \Lambda^{1/2} U^{\mathsf T} x$. Then $\langle \Sigma_N x, x \rangle = \frac1N \lvert Az \rvert^2$ and $\langle \Sigma x, x \rangle = \lvert z \rvert^2 \le \lVert \Sigma \rVert$. Let $T$ be the set of these $z$, and let $D = \sup_{z \in T} \big\lvert \lvert Az \rvert - \sqrt N \lvert z \rvert \big\rvert$. From $\alpha^2 - \beta^2 = (\alpha - \beta)(\alpha - \beta + 2 \beta)$ with $\alpha = \lvert Az \rvert$ and $\beta = \sqrt N \lvert z \rvert$ we get
 $$ \lVert \Sigma_N - \Sigma \rVert = \sup_{\lvert x \rvert = 1} \big\lvert \langle (\Sigma_N - \Sigma) x, x \rangle \big\rvert \le \frac1N \big( D^2 + 2 \sqrt N \, \lVert \Sigma \rVert^{1/2} D \big) . $$
 
-*The width.* Let $g$ be a standard Gaussian vector in $\mathbb{R}^p$. Then
-$$ W = \mathbb{E} \sup_{\lvert x \rvert = 1} \lvert \langle U \Lambda^{1/2} g, x \rangle \rvert = \mathbb{E} \lvert U \Lambda^{1/2} g \rvert \le ( \operatorname{tr} \Sigma )^{1/2} = \big( r \, \lVert \Sigma \rVert \big)^{1/2} . $$
-By @thm:gnc-deviation $\mathbb{E} D^2 \le CK^4 r \lVert \Sigma \rVert$ and $\mathbb{E} D \le C K^2 (r \lVert \Sigma \rVert)^{1/2}$. Put this into the bound for the norm. The two terms are at most $CK^4 \frac rN \lVert \Sigma \rVert$ and $CK^2 \sqrt{\frac rN} \, \lVert \Sigma \rVert$, and $K \ge 1$.
+*The width.* Let $g$ be a standard Gaussian vector in $\mathbb{R}^p$. Then $W = \mathbb{E} \lvert U \Lambda^{1/2} g \rvert \le ( \operatorname{tr} \Sigma )^{1/2} = ( r \, \lVert \Sigma \rVert )^{1/2}$. By @thm:gnc-deviation $\mathbb{E} D^2 \le CK^4 r \lVert \Sigma \rVert$ and $\mathbb{E} D \le C K^2 (r \lVert \Sigma \rVert)^{1/2}$. Put this into the bound for the norm. The two terms are at most $CK^4 \frac rN \lVert \Sigma \rVert$ and $CK^2 \sqrt{\frac rN} \, \lVert \Sigma \rVert$, and $K \ge 1$.
 :::
 
 ::: check chk:gnc-deviation

@@ -13,17 +13,15 @@ If $(X_t)$ is not centred, then $\mathbb{E} \sup_{s, t \in T} \lvert X_s - X_t \
 :::
 
 ::: proof
-Let $d$ be the canonical metric of $(Y_t)$. By @eq:gnc-comparison-increments $(X_t)$ has sub-Gaussian increments for $d$ with the constant $K$. So @thm:gnc-upper and the lower bound of @thm:gnc-majorizing give
-$$ \mathbb{E} \sup_t X_t \le 3.5 \, K \, \gamma_2(T, d) \le \frac{3.5}{c} \, K \, \mathbb{E} \sup_t Y_t . $$
-For a process that is not centred use @eq:gnc-upper-pairs.
+Let $d$ be the canonical metric of $(Y_t)$. By @eq:gnc-comparison-increments $(X_t)$ has sub-Gaussian increments for $d$ with the constant $K$. So @thm:gnc-upper and the lower bound of @thm:gnc-majorizing give $\mathbb{E} \sup_t X_t \le 3.5 \, K \, \gamma_2(T, d) \le (3.5/c) \, K \, \mathbb{E} \sup_t Y_t$. For a process that is not centred use @eq:gnc-upper-pairs.
 :::
 
 For a Gaussian process $(X_t)$ the theorem of Sudakov and Fernique says the same with the constant $1$. The new point is that $(X_t)$ can be any sub-Gaussian process.
 
 ::: example ex:gnc-signs (Signs and Gaussian variables)
-Let $T \subseteq \mathbb{R}^n$ be bounded, let $\varepsilon_1, \ldots, \varepsilon_n$ be independent random signs, $X_t = \sum_i \varepsilon_i t_i$ and $Y_t = \sum_i g_i t_i$. By @prop:sgv-sum the increments satisfy @eq:gnc-comparison-increments with a universal $K$. So the process of signs is at most $C$ times the Gaussian one. How large is the loss?
+Let $T \subseteq \mathbb{R}^n$ be bounded, let $\varepsilon_1, \ldots, \varepsilon_n$ be independent random signs, $X_t = \sum_i \varepsilon_i t_i$ and $Y_t = \sum_i g_i t_i$. By @prop:sgv-sum the increments satisfy @eq:gnc-comparison-increments with a universal $K$. So @eq:gnc-comparison holds. How large is the loss?
 
-*Sphere.* For $T = S^{n-1}$ the suprema are the lengths of the two vectors. The signs give exactly $\sqrt n$, and the Gaussian vector gives a mean between $\sqrt{n - 1}$ and $\sqrt n$. There is no loss.
+*Sphere.* For $T = S^{n-1}$ the suprema are the lengths of the two vectors. The signs give $\sqrt n$, and the Gaussian mean is between $\sqrt{n - 1}$ and $\sqrt n$. There is no loss.
 
 *Coordinate vectors.* For $T = \{e_1, \ldots, e_n\}$ the maximum of the signs has the mean $1 - 2^{1-n} < 1$. The Gaussian maximum grows like $\sqrt{2 \log n}$. So @eq:gnc-comparison has no converse.
 :::
