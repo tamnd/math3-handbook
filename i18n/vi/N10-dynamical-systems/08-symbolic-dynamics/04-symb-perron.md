@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Phép dịch đầy đủ trên $N$ ký hiệu có $N^n$ từ độ dài $n$. Một dịch con kiểu hữu hạn có ít từ hơn, và các phép đếm của @sec:symb-sft cho biết có bao nhiêu: phép dịch tỉ lệ vàng có $F_{n+2}$ từ, số này tăng như $\varphi^n$. Mục này tìm tốc độ tăng với mọi ma trận bất khả quy, đó là nghiệm Perron (A2, @thm:man-perron-frobenius), và đọc ra từ ma trận liệu phép dịch có trộn các điểm của nó hay không.
+Phép dịch đầy đủ trên $N$ ký hiệu có $N^n$ từ độ dài $n$. Một dịch con kiểu hữu hạn có ít từ hơn, và các phép đếm của @sec:symb-sft cho biết có bao nhiêu: phép dịch tỉ số vàng có $F_{n+2}$ từ, số này tăng như $\varphi^n$. Mục này tìm tốc độ tăng với mọi ma trận bất khả quy, đó là nghiệm Perron (A2, @thm:man-perron-frobenius), và đọc ra từ ma trận liệu phép dịch có trộn các điểm của nó hay không.
 
 ## Tốc độ tăng
 
@@ -24,13 +24,13 @@ vì $W_n = \mathbf 1^{\mathsf T} A^{n-1} \mathbf 1$. Vậy @eq:symb-growth đún
 Nếu $A$ nguyên thủy, trị riêng $\lambda$ là đơn và các trị riêng khác $\lambda_2, \ldots, \lambda_N$ có $|\lambda_k| < \lambda$, theo @thm:man-perron-frobenius. Vết là tổng các trị riêng tính cả bội, nên $\operatorname{tr} A^n = \lambda^n + \sum_{k \ge 2} \lambda_k^n$, và tổng chia cho $\lambda^n$ dần tới $0$.
 :::
 
-Số $\log \lambda$ đo tốc độ nhân lên của các lựa chọn: sau $n$ ký hiệu có khoảng $\lambda^n$ cách tiếp tục có thể. Chương 10 gọi nó là entropy tôpô của phép dịch của $\Sigma_A$. Với phép dịch tỉ lệ vàng, $\lambda = \varphi$ và $W_n = F_{n+2}$, gần với $\varphi^{n+2}/\sqrt5$. Với ma trận $B$ của @eq:symb-matrix-b, $\lambda = 1.4656$, nghiệm thực của $t^3 - t^2 - 1$. @fig:symb-growth so sánh ba tốc độ.
+Số $\log \lambda$ đo tốc độ nhân lên của các lựa chọn: sau $n$ ký hiệu có khoảng $\lambda^n$ cách tiếp tục có thể. Chương 10 gọi nó là entropy tôpô của phép dịch của $\Sigma_A$. Với phép dịch tỉ số vàng, $\lambda = \varphi$ và $W_n = F_{n+2}$, gần với $\varphi^{n+2}/\sqrt5$. Với ma trận $B$ của @eq:symb-matrix-b, $\lambda = 1.4656$, nghiệm thực của $t^3 - t^2 - 1$. @fig:symb-growth so sánh ba tốc độ.
 
 ::: figure fig:symb-growth {fig=n10-symb-growth panels=1 width=0.8}
-Số $W_n$ các từ được phép độ dài $n$, với $n = 1, \ldots, 16$, trên thang lôgarit. Chúng được vẽ cho phép dịch đầy đủ trên hai ký hiệu ($W_n = 2^n$), phép dịch tỉ lệ vàng ($W_n = F_{n+2}$, với $W_{16} = 2584$) và phép dịch của ma trận $B$ ($W_{16} = 872$). Các đường nét đứt có hệ số góc $\log \lambda$ với $\lambda = 2$, $\varphi = 1.6180$ và $1.4656$, các nghiệm Perron. Các con số lấy từ @alg:symb-count và khớp với một phép tìm kiếm trên mọi từ với $n \le 10$.
+Số $W_n$ các từ được phép độ dài $n$, với $n = 1, \ldots, 16$, trên thang lôgarit. Chúng được vẽ cho phép dịch đầy đủ trên hai ký hiệu ($W_n = 2^n$), phép dịch tỉ số vàng ($W_n = F_{n+2}$, với $W_{16} = 2584$) và phép dịch của ma trận $B$ ($W_{16} = 872$). Các đường nét đứt có hệ số góc $\log \lambda$ với $\lambda = 2$, $\varphi = 1.6180$ và $1.4656$, các nghiệm Perron. Các con số lấy từ @alg:symb-count và khớp với một phép tìm kiếm trên mọi từ với $n \le 10$.
 :::
 
-Tốc độ tăng không thay đổi qua phép liên hợp. Nếu $h$ là một phép liên hợp từ phép dịch của $\Sigma_A$ tới phép dịch của $\Sigma_{A'}$, thì $h$ biến các điểm với $\sigma^n(s) = s$ một đối một lên các điểm như vậy của $\Sigma_{A'}$. Vậy $\operatorname{tr} A^n = \operatorname{tr} A'^n$ với mọi $n$, và với các ma trận nguyên thủy thì các nghiệm Perron bằng nhau. Vậy phép dịch đầy đủ trên hai ký hiệu, phép dịch tỉ lệ vàng và phép dịch của $B$ là ba hệ khác nhau.
+Tốc độ tăng không thay đổi qua phép liên hợp. Nếu $h$ là một phép liên hợp từ phép dịch của $\Sigma_A$ tới phép dịch của $\Sigma_{A'}$, thì $h$ biến các điểm với $\sigma^n(s) = s$ một đối một lên các điểm như vậy của $\Sigma_{A'}$. Vậy $\operatorname{tr} A^n = \operatorname{tr} A'^n$ với mọi $n$, và với các ma trận nguyên thủy thì các nghiệm Perron bằng nhau. Vậy phép dịch đầy đủ trên hai ký hiệu, phép dịch tỉ số vàng và phép dịch của $B$ là ba hệ khác nhau.
 
 ## Phép dịch bắc cầu và phép dịch trộn
 
@@ -62,5 +62,5 @@ Cả hai ví dụ của @fig:symb-graphs đều trộn. Ma trận $\begin{bmatri
 ::: check chk:symb-perron
 1. Tìm nghiệm Perron của $\begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$ và số từ độ dài $n$ của phép dịch của nó.
 2. Phép dịch của $\Sigma_A$ với $A = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ có bắc cầu không? Mô tả $\Sigma_A$.
-3. Phép dịch tỉ lệ vàng có $W_{20} = F_{22} = 17711$ từ độ dài $20$. Hãy ước lượng $W_{21}$ từ @thm:symb-growth.
+3. Phép dịch tỉ số vàng có $W_{20} = F_{22} = 17711$ từ độ dài $20$. Hãy ước lượng $W_{21}$ từ @thm:symb-growth.
 :::

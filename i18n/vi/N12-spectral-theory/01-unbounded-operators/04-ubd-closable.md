@@ -89,7 +89,7 @@ Mỗi số hạng dần tới $0$ trong $L^2$: số hạng thứ nhất theo h�
 @fig:ubd-core cho thấy bước thứ hai với $\varphi(x) = 1 / (1 + x^2)$, hàm này nằm trong $H^2(\mathbb{R})$ nhưng không nằm trong $\mathcal{S}(\mathbb{R})$. @exr:ubd-graph-norm-h2 tìm các hằng số tốt nhất $c$ và $C$ của chứng minh khi $n = 1$.
 
 ::: figure fig:ubd-core {fig=n12-ubd-core width=0.95}
-(a) $\varphi(x) = 1/(1 + x^2)$ và các bản cắt $\chi(x/R) \varphi$ của nó với $R = 1, 2$, trong đó $\chi$ bằng $1$ trên $[-1, 1]$ và bằng $0$ bên ngoài $[-2, 2]$. (b) Khoảng cách $\lVert \chi(\cdot / R) \varphi - \varphi \rVert$ theo chuẩn đồ thị của $-d^2/dx^2$, trên các thang logarit. Nó giảm như $R^{-3/2}$.
+(a) $\varphi(x) = 1/(1 + x^2)$ và các bản cắt $\chi(x/R) \varphi$ của nó với $R = 1, 2$, trong đó $\chi$ bằng $1$ trên $[-1, 1]$ và bằng $0$ bên ngoài $[-2, 2]$. (b) Khoảng cách $\lVert \chi(\cdot / R) \varphi - \varphi \rVert$ theo chuẩn đồ thị của $-d^2/dx^2$, trên các thang lôgarit. Nó giảm như $R^{-3/2}$.
 :::
 
 ::: pitfall

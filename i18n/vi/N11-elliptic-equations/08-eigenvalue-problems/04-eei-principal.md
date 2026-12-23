@@ -38,7 +38,7 @@ Các trị riêng trong mặt phẳng phức. (a) $-\Delta + \beta \partial_\the
 
 Trong mục này, giả sử $U$ bị chặn và liên thông với biên thuộc lớp $C^\infty$, và toán tử
 $$ Lu = -\sum_{i,j=1}^n a_{ij} \, \partial_{ij} u + b \cdot \nabla u + cu $$ {#eq:eei-operator}
-eliptic đều với $a_{ij} = a_{ji}$, $b_i$ và $c$ thuộc $C^{0,\gamma}(\bar U)$, $0 < \gamma < 1$. Dấu của $c$ là tùy ý. Một số phức $\lambda$ là một *trị riêng* của $L$ nếu có một hàm phức $u \ne 0$ thuộc lớp $C^2$ trên $\bar U$ với $Lu = \lambda u$ trong $U$ và $u = 0$ trên $\partial U$. Trường $\nu$ là pháp tuyến ngoài.
+eliptic đều với $a_{ij} = a_{ji}$, $b_i$ và $c$ thuộc $C^{0,\gamma}(\bar U)$, $0 < \gamma < 1$. Dấu của $c$ là tùy ý. Một số phức $\lambda$ là một *trị riêng* của $L$ nếu có một hàm phức $u \ne 0$ thuộc lớp $C^2$ trên $\bar U$ với $Lu = \lambda u$ trong $U$ và $u = 0$ trên $\partial U$. Trường $\nu$ là pháp tuyến hướng ra ngoài.
 
 Ta nói rằng một hàm $g$ thuộc lớp $C^1$ trên $\bar U$ là *dương ngặt* nếu $g > 0$ trong $U$, và $g = 0$ và $\partial_\nu g < 0$ trên $\partial U$. Theo @cor:emx-positive, một hàm $u$ thuộc lớp $C^2$ trên $\bar U$ với $u \ge 0$ và $Lu \ge 0$ trong $U$, $u = 0$ trên $\partial U$, thì bằng $0$ hoặc dương ngặt. Điều này đúng với mọi dấu của $c$. Bổ đề Hopf được dùng ở đây, và một lần nữa trong chứng minh của phần 3 dưới đây.
 

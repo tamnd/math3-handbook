@@ -23,7 +23,7 @@ reviewed_by: ""
 | --- | --- | --- |
 | $D(A)$ | miền xác định của một toán tử A | @sec:ubd-domains |
 | $\Gamma(A)$ | đồ thị của A, một không gian con của $\mathcal{H} \oplus \mathcal{H}$ | @sec:ubd-domains |
-| $M_g$ | phép nhân với g trên miền xác định cực đại của nó | @sec:ubd-domains |
+| $M_g$ | phép nhân với g trên miền xác định tối đại của nó | @sec:ubd-domains |
 | $\lVert x \rVert_A$ | chuẩn đồ thị của A | @sec:ubd-closed |
 | $\overline{A}$ | bao đóng của một toán tử đóng hóa được A | @sec:ubd-closable |
 | $\sigma(A)$ | phổ của một toán tử đóng A | @sec:ubd-spectrum |

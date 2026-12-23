@@ -1,7 +1,7 @@
 ---
 title: Mômen và đạo hàm
 source: content/P3-probability-theory/06-characteristic-functions/04-chf-moments.md
-source_hash: "bc903402"
+source_hash: "4cae775e"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Chương trình Go tính $\lvert R_n(x) \rvert$ với $n = 1$ và $2$, và so s�
 | $\lvert R_2(x) \rvert$ | $0.00017$ | $0.02074$ | $0.16357$ | $1.23714$ | $7.93117$ | $31.64094$ |
 | cận với $n = 2$ | $0.00017$ | $0.02083$ | $0.16667$ | $1.33333$ | $10.66667$ | $64$ |
 
-Gần $0$, cận thứ nhất gần như chính xác. Với $x$ lớn, cận thứ hai nhỏ hơn: nó tăng như $x^n$ chứ không như $x^{n+1}$, vì $e^{ix}$ luôn nằm trên đường tròn đơn vị trong khi đa thức tăng lên.
+Gần $0$, cận thứ nhất gần như chính xác. Với $x$ lớn, cận thứ hai nhỏ hơn: nó tăng như $x^n$ chứ không như $x^{n+1}$, vì $e^{ix}$ luôn nằm trên đường tròn đơn vị trong khi đa thức tăng lên. @fig:chf-taylor vẽ sai số và hai cận.
 
 ::: figure fig:chf-taylor {fig=p3-chf-taylor width=1.0 panels=2}
 Sai số $\lvert R_n(x) \rvert$ của đa thức Taylor của $e^{ix}$ (nét liền) với (a) $n = 1$ và (b) $n = 2$, so với các cận $x^{n+1}/(n + 1)!$ (nét đứt) và $2x^n/n!$ (nét chấm). Sai số luôn nằm dưới cận nhỏ hơn trong hai cận.

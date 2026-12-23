@@ -14,7 +14,7 @@ The eigenvalues are stable. By Weyl's theorem (@cor:man-weyl), $\lvert \lambda_j
 
 C3 measures the distance between two subspaces of the same dimension by their [[canonical-angles|canonical angles]] $\theta_1, \dots, \theta_k$ (@def:ept-canonical-angles). The matrix $\sin \Theta$ is diagonal with the entries $\sin \theta_i$, and $\lVert \sin \Theta(\Gamma_k, V_k) \rVert_2 = \sin \theta_{\max}$ (@eq:ept-sin-theta). For $k = 1$ the angle is the angle between the lines of $\gamma_1$ and $v_1$, in $[0, \pi/2]$. Lines and not vectors are compared, since the sign of a loading is arbitrary.
 
-::: theorem thm:eym-direction-stability (Stability of the principal subspace)
+::: theorem thm:eym-direction-stability (Stability of the principal subspace) {lean="none: Mathlib has the eigenvalues of a Hermitian matrix, but not the canonical angles between two subspaces or the Davis-Kahan bound"}
 Let $\Sigma$ and $S$ be symmetric $p \times p$ matrices, $1 \le k < p$, and
 $$ \delta = \lambda_k(S) - \lambda_{k+1}(\Sigma) > 0 . $$
 Then

@@ -24,8 +24,8 @@ Một ma trận được vẽ thành một đồ thị. Các đỉnh của nó l
 
 Ví dụ đơn giản nhất cấm một từ.
 
-::: example ex:symb-golden-mean (Phép dịch tỉ lệ vàng)
-**Phép dịch tỉ lệ vàng** là dịch con $\Sigma_A$ của $\Sigma_2$ với
+::: example ex:symb-golden-mean (Phép dịch tỉ số vàng)
+**Phép dịch tỉ số vàng** là dịch con $\Sigma_A$ của $\Sigma_2$ với
 $$ A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix} , $$
 tức là tập các dãy trong đó từ $11$ không xuất hiện. Đồ thị của nó có một khuyên tại $0$, một cạnh từ $0$ tới $1$ và một cạnh quay lại (@fig:symb-graphs). Đa thức đặc trưng của $A$ là $t^2 - t - 1$, với các nghiệm $\varphi = (1 + \sqrt5)/2$, tỉ số vàng, và $-1/\varphi$. Đây là nguồn gốc của tên gọi.
 :::
@@ -35,7 +35,7 @@ $$ B = \begin{bmatrix} 1 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \end{bmatrix} , $$ {#
 có đồ thị gồm một khuyên tại $0$ và chu trình $0 \to 1 \to 2 \to 0$. Trong $\Sigma_B$, sau $1$ luôn là $2$ và sau $2$ luôn là $0$. Đa thức đặc trưng của $B$ là $t^3 - t^2 - 1$.
 
 ::: figure fig:symb-graphs {fig=n10-symb-graphs panels=2 width=1.0}
-Đồ thị của hai dịch con kiểu hữu hạn. (a) Phép dịch tỉ lệ vàng với ma trận $A$ của @ex:symb-golden-mean: từ $11$ bị cấm. (b) Phép dịch của ma trận $B$ của @eq:symb-matrix-b. Mỗi đỉnh là một ký hiệu, và một cạnh từ $i$ tới $j$ có nghĩa là $j$ có thể đi sau $i$. Cả hai ma trận đều nguyên thủy: $A^2 > 0$ và $B^4 > 0$.
+Đồ thị của hai dịch con kiểu hữu hạn. (a) Phép dịch tỉ số vàng với ma trận $A$ của @ex:symb-golden-mean: từ $11$ bị cấm. (b) Phép dịch của ma trận $B$ của @eq:symb-matrix-b. Mỗi đỉnh là một ký hiệu, và một cạnh từ $i$ tới $j$ có nghĩa là $j$ có thể đi sau $i$. Cả hai ma trận đều nguyên thủy: $A^2 > 0$ và $B^4 > 0$.
 :::
 
 ## Đếm bằng ma trận
@@ -51,7 +51,7 @@ $$ N_n = \operatorname{tr} A^n . $$ {#eq:symb-trace}
 Một điểm với $\sigma^n(s) = s$ là $s = \overline{s_0 \ldots s_{n-1}}$, theo chứng minh của @thm:symb-shift. Nó nằm trong $\Sigma_A$ khi và chỉ khi mọi cặp liên tiếp của nó đều được phép: $A_{s_0 s_1} = \cdots = A_{s_{n-2} s_{n-1}} = 1$ và $A_{s_{n-1} s_0} = 1$. Đây là các đường đi khép kín $s_0 \to s_1 \to \cdots \to s_{n-1} \to s_0$ gồm $n$ cạnh. Số đường đi khép kín từ $i$ quay về $i$ là $(A^n)_{ii}$, và tổng theo $i$ là $\operatorname{tr} A^n$.
 :::
 
-Với phép dịch tỉ lệ vàng, vết của $A^n$ là $1, 3, 4, 7, 11, 18, 29$ với $n = 1, \ldots, 7$, tức là các số Lucas, và số các từ là các số Fibonacci $W_n = F_{n+2}$: $2, 3, 5, 8, 13, \ldots$. Điểm bất động là $\overline{0}$, và ba điểm có chu kỳ $2$ là $\overline{0}$, $\overline{01}$ và $\overline{10}$. Theo @eq:orb-divisor-sum có $P_n = \sum_{d \mid n} \mu_M(n/d) \operatorname{tr} A^d$ điểm có chu kỳ nguyên tố $n$.
+Với phép dịch tỉ số vàng, vết của $A^n$ là $1, 3, 4, 7, 11, 18, 29$ với $n = 1, \ldots, 7$, tức là các số Lucas, và số các từ là các số Fibonacci $W_n = F_{n+2}$: $2, 3, 5, 8, 13, \ldots$. Điểm bất động là $\overline{0}$, và ba điểm có chu kỳ $2$ là $\overline{0}$, $\overline{01}$ và $\overline{10}$. Theo @eq:orb-divisor-sum có $P_n = \sum_{d \mid n} \mu_M(n/d) \operatorname{tr} A^d$ điểm có chu kỳ nguyên tố $n$.
 
 Có thể kiểm tra các con số này bằng một phép tìm kiếm trực tiếp, liệt kê mọi từ trong $N^n$ từ và thử từng cặp. Phép tìm kiếm mất khoảng $n N^n$ bước. Các lũy thừa của $A$ mất $O(N^3 \log n)$ bước bằng cách bình phương liên tiếp, và đó là điều chương trình làm.
 

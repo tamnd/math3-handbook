@@ -20,7 +20,7 @@ Năm 1857 Boole tìm ra rằng $x \mapsto x - \frac1x$ không làm thay đổi t
 
 ## Đi tiếp đến đâu
 
-Chương 2 hỏi một điểm quay lại một tập thường xuyên tới mức nào, và Chương 3 chứng minh rằng các trung bình dọc theo một quỹ đạo hội tụ. Chương 4 cho thấy ánh xạ con mèo là ergodic và trộn. Ánh xạ Gauss và toán tử chuyển của nó trở lại trong Chương 6, và toán tử $U_T$ trong Chương 7. Chương 9 định nghĩa khi nào hai hệ là đẳng cấu.
+Chương 2 hỏi một điểm quay lại một tập thường xuyên tới mức nào, và Chương 3 chứng minh rằng các trung bình dọc theo một quỹ đạo hội tụ. Chương 4 cho thấy ánh xạ con mèo là ergodic và trộn. Phép biến đổi Gauss và toán tử chuyển của nó trở lại trong Chương 6, và toán tử $U_T$ trong Chương 7. Chương 9 định nghĩa khi nào hai hệ là đẳng cấu.
 
 ## Sách khác
 

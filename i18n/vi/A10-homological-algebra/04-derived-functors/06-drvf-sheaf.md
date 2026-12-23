@@ -25,14 +25,14 @@ $$ 0 \to \mathcal{F}(X) \to \mathcal{G}(X) \to \mathcal{H}(X) \xrightarrow{\ \de
 Giả sử $X$ có một điểm $x$ mà lân cận mở duy nhất là $X$. Khi đó $\mathcal{F}(X) = \mathcal{F}_x$ là một thớ, và đây là một hàm tử khớp theo $\mathcal{F}$. Vậy $H^i(X, \mathcal{F}) = 0$ với mọi $i > 0$ và mọi bó. Không gian một điểm và không gian Sierpiński, với $x = 0$, thuộc loại này.
 :::
 
-## Logarit
+## Lôgarit
 
 Cho $X = \mathbb{C} \setminus \{0\}$. Theo @prop:shv-exponential, dãy $0 \to \underline{2\pi i\mathbb{Z}} \to C(-, \mathbb{C}) \to C(-, \mathbb{C}^\times) \to 0$ với hàm mũ là khớp trên $X$. Cho $g\colon X \to \mathbb{C}^\times$ là liên tục. Theo @eq:drvf-sheaf-long,
 $$ \delta(g) \in H^1(X, 2\pi i\mathbb{Z}) \quad \text{là } 0 \text{ đúng khi } g = \exp \circ f \text{ với một hàm liên tục } f\colon X \to \mathbb{C} . $$
-Vậy $\delta(g)$ là cản trở đối với một logarit liên tục của $g$, và nó là một phần tử của một nhóm không biết gì về $g$. Với $g = z$ thì không có logarit. Nếu $z^k = \exp(f(z))$ trên $X$, thì $f(e^{it}) - ikt$ liên tục theo $t \in [0, 2\pi]$ với các giá trị trong $2\pi i\mathbb{Z}$. Vậy nó là hằng. Các giá trị của nó tại $0$ và $2\pi$ là $f(1)$ và $f(1) - 2\pi i k$, nên $k = 0$. Mà $\delta$ là một đồng cấu, và $\delta(z^k) = k\,\delta(z)$. Vậy $\delta(z)$ có cấp vô hạn, và $H^1(X, 2\pi i\mathbb{Z})$ chứa một bản sao của $\mathbb{Z}$. @fig:drvf-logarithm cho thấy các logarit địa phương không khớp với nhau ở đâu.
+Vậy $\delta(g)$ là cản trở đối với một lôgarit liên tục của $g$, và nó là một phần tử của một nhóm không biết gì về $g$. Với $g = z$ thì không có lôgarit. Nếu $z^k = \exp(f(z))$ trên $X$, thì $f(e^{it}) - ikt$ liên tục theo $t \in [0, 2\pi]$ với các giá trị trong $2\pi i\mathbb{Z}$. Vậy nó là hằng. Các giá trị của nó tại $0$ và $2\pi$ là $f(1)$ và $f(1) - 2\pi i k$, nên $k = 0$. Mà $\delta$ là một đồng cấu, và $\delta(z^k) = k\,\delta(z)$. Vậy $\delta(z)$ có cấp vô hạn, và $H^1(X, 2\pi i\mathbb{Z})$ chứa một bản sao của $\mathbb{Z}$. @fig:drvf-logarithm cho thấy các lôgarit địa phương không khớp với nhau ở đâu.
 
 ::: figure fig:drvf-logarithm {fig=a10-drvf-logarithm width=0.95}
-Trái: đường tròn đơn vị, được cắt thành bốn cung. Phải: phần ảo của một logarit của $z = e^{it}$. Ta bắt đầu tại $z = 1$ với giá trị $0$ và đi theo đường tròn một vòng. Mỗi cung có một logarit liên tục, nhưng ở cuối đường, giá trị là $2\pi$. Bước nhảy $2\pi i$ là điều mà lớp $\delta(z)$ ghi lại.
+Trái: đường tròn đơn vị, được cắt thành bốn cung. Phải: phần ảo của một lôgarit của $z = e^{it}$. Ta bắt đầu tại $z = 1$ với giá trị $0$ và đi theo đường tròn một vòng. Mỗi cung có một lôgarit liên tục, nhưng ở cuối đường, giá trị là $2\pi$. Bước nhảy $2\pi i$ là điều mà lớp $\delta(z)$ ghi lại.
 :::
 
 ## Kéo lùi

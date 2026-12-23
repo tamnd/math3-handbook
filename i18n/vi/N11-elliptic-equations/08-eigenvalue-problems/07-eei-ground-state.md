@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Cực tiểu trên một mặt cầu khác
 
-Hàm riêng đầu tiên làm cho $\lVert \nabla v \rVert^2$ nhỏ nhất trong các hàm có $\lVert v \rVert_{L^2} = 1$. Nếu thay vào đó ta cố định chuẩn của $L^p$ thì ta được gì? Phương trình trở thành phi tuyến, và nó mô tả các sóng đứng trong một môi trường làm hội tụ ánh sáng. Ta tìm các nghiệm dương của
+Hàm riêng đầu tiên làm cho $\lVert \nabla v \rVert^2$ nhỏ nhất trong các hàm có $\lVert v \rVert_{L^2} = 1$. Nếu thay vào đó ta cố định chuẩn của $L^p$ thì ta được gì? Phương trình trở thành phi tuyến, và nó mô tả các sóng dừng trong một môi trường làm hội tụ ánh sáng. Ta tìm các nghiệm dương của
 $$ -\Delta u = |u|^{p-2} u \ \text{ trong } U , \qquad u = 0 \ \text{ trên } \partial U . $$ {#eq:eei-power}
 
 Với $n \ge 3$, đặt $2^* = \frac{2n}{n-2}$, là số mũ Sobolev của @def:esm-sobolev-exponent với $p = 2$. Với $n \le 2$, ta viết $2^* = \infty$. *Năng lượng* của $w \in H_0^1(U)$ là

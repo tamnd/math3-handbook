@@ -1,7 +1,7 @@
 ---
 title: Vì sao cần một phép biến đổi mới
 source: content/P3-probability-theory/06-characteristic-functions/01-chf-why.md
-source_hash: "480f5888"
+source_hash: "a2ae89b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,8 @@ Rút $200$ giá trị $x_1, \ldots, x_{200}$ của phân phối mũ với kỳ v
 
 Với $t$ nhỏ, các điểm ở gần $1$, và trung bình ở gần đường tròn. Với $t$ lớn, các góc $t x_j$ trải khắp đường tròn, các điểm triệt tiêu lẫn nhau, và trung bình dịch về phía $0$. Cột cuối là kỳ vọng chính xác $\mathbb{E}[e^{itX}]$, được tính trong @prop:chf-table. Với $200$ giá trị, sai số vào khoảng $1/\sqrt{200} = 0.07$.
 :::
+
+@fig:chf-circle vẽ các điểm và trung bình của chúng với ba giá trị của $t$.
 
 ::: figure fig:chf-circle {fig=p3-chf-circle width=1.0 panels=3}
 Các điểm $e^{itx_j}$ với $200$ giá trị mũ $x_j$ trên đường tròn đơn vị, cùng trung bình của chúng (chấm lớn) và giá trị chính xác $1/(1 - it)$ (vòng tròn). (a) $t = 0.5$. (b) $t = 1$. (c) $t = 3$. Các giá trị đến từ bộ sinh của numpy với hạt giống $2$.

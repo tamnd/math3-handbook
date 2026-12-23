@@ -40,7 +40,7 @@ The step to degree 2 removes a fifth of the residual sum of squares, and later s
 The condition number of the polynomial design against the degree $d$, on a scale of powers of ten. The raw powers of the horsepower rise on a straight line, from 322 at $d = 1$ to $7.0 \cdot 10^{26}$ at $d = 10$, and pass $1/u = 2^{53} \approx 9.0 \cdot 10^{15}$ (dashed) between $d = 6$ and $d = 7$. With the horsepower mapped onto $[-1, 1]$, the condition number rises slowly, from 2.77 to about 4100.
 :::
 
-::: proposition prop:linm-vandermonde (The condition of a Vandermonde design)
+::: proposition prop:linm-vandermonde (The condition of a Vandermonde design) {lean="none: Mathlib has the Vandermonde determinant, but not the singular values or the condition number kappa_2 of a rectangular matrix"}
 Let $V \in \mathbb{R}^{n \times (d + 1)}$ have the entries $v_{ij} = x_i^{\,j}$ for $j = 0, \ldots, d$, at $n \ge d + 1$ distinct points $x_i$.
 
 1. If $\lvert x_i \rvert \ge m \ge 1$ for all $i$, then $\kappa_2(V) \ge m^d$.
@@ -71,7 +71,7 @@ Let $a < \xi_1 < \cdots < \xi_K < b$ be knots, put $\xi_0 = a$ and $\xi_{K+1} = 
 
 For $k = 3$ these are the [[cubic-spline|cubic splines]] of C1 (@def:itp-spline), which put a knot at each data point. A regression spline has few knots.
 
-::: proposition prop:linm-spline-dimension (The dimension of a spline space)
+::: proposition prop:linm-spline-dimension (The dimension of a spline space) {lean="none: Mathlib has no splines, the piecewise polynomials with k - 1 continuous derivatives at the knots, and no truncated power basis"}
 The splines of degree $k$ with the knots $\xi_1 < \cdots < \xi_K$ in $(a, b)$ form a vector space of dimension $k + 1 + K$. The functions
 $$ 1, \ x, \ \ldots, \ x^k, \ (x - \xi_1)_+^k, \ \ldots, \ (x - \xi_K)_+^k $$ {#eq:linm-truncated-power}
 are a basis, the truncated power basis.

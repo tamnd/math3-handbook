@@ -35,7 +35,7 @@ $$ e^{i\tau A} e^{i\tau B} - e^{i\tau (A + B)} = -\frac{\tau^2}{2} [A, B] + O(\t
 nên $n$ bước của phép tách Lie này có tổng sai số không quá khoảng $\frac{t^2}{2n} \lVert [A, B] \rVert$. Phép tách Strang $e^{i\tau A/2} e^{i\tau B} e^{i\tau A/2}$ trùng với $e^{i\tau(A + B)}$ sai khác $O(\tau^3)$, nên tổng sai số của nó là $O(1/n^2)$ (@exr:ston-strang-order). @fig:ston-trotter cho thấy cả hai tốc độ.
 
 ::: figure fig:ston-trotter {fig=n12-ston-trotter width=0.95}
-(a) Sai số của các phép tách Lie và Strang với các ma trận Pauli $A = \sigma_x$, $B = \sigma_z$ tại $t = 1$, trên các trục logarit, với $0.70/n$ và $0.27/n^2$ (nét đứt). (b) Tỉ số của sai số tại $n$ và sai số tại $2n$, dần tới $2$ và $4$.
+(a) Sai số của các phép tách Lie và Strang với các ma trận Pauli $A = \sigma_x$, $B = \sigma_z$ tại $t = 1$, trên các trục lôgarit, với $0.70/n$ và $0.27/n^2$ (nét đứt). (b) Tỉ số của sai số tại $n$ và sai số tại $2n$, dần tới $2$ và $4$.
 :::
 
 Giả thiết về $A + B$ đúng khi $B$ bị chặn, vì khi đó $(A + B)^* = A^* + B = A + B$ theo phần 3 của @prop:sadj-sum-product, và, theo định lý Kato-Rellich của Chương 7, khi $B$ nhỏ so với $A$. Kato chứng minh một phiên bản cho các nửa nhóm: với $A, B \ge 0$ có tổng dạng $A \dotplus B$ với miền xác định trù mật (Chương 6), $(e^{-tA/n} e^{-tB/n})^n \to e^{-t(A \dotplus B)}$ mạnh. Với $A = -\Delta$ và $B = V$, nó dẫn tới công thức Feynman-Kac của giá sách P.

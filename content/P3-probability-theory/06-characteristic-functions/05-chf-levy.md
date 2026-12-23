@@ -10,7 +10,7 @@ Let $X_n$ have the normal law $N(0, n)$. By @prop:chf-basic its characteristic f
 | $10$ | $0.9512$ | $0.6376$ | $0.0067$ |
 | $100$ | $0.6065$ | $0.0111$ | $0.0000$ |
 
-For each fixed $t \ne 0$, $\varphi_n(t) \to 0$, while $\varphi_n(0) = 1$ for all $n$. So the characteristic functions converge at every point, but the limit $g$, with $g(0) = 1$ and $g(t) = 0$ for $t \ne 0$, is not continuous at $0$. By part 3 of @prop:chf-basic, $g$ is not a characteristic function. In fact the laws $N(0, n)$ have no weakly convergent subsequence (@prop:wconv-escape): half of the mass escapes to $+\infty$ and half to $-\infty$.
+For each fixed $t \ne 0$, $\varphi_n(t) \to 0$, while $\varphi_n(0) = 1$ for all $n$. So the characteristic functions converge at every point, but the limit $g$, with $g(0) = 1$ and $g(t) = 0$ for $t \ne 0$, is not continuous at $0$. By part 3 of @prop:chf-basic, $g$ is not a characteristic function. In fact the laws $N(0, n)$ have no weakly convergent subsequence (@prop:wconv-escape): half of the mass escapes to $+\infty$ and half to $-\infty$. @fig:chf-not-continuous draws the functions $\varphi_n$ and the densities of the laws for three values of $n$.
 
 ::: figure fig:chf-not-continuous {fig=p3-chf-not-continuous width=1.0 panels=2}
 (a) The characteristic functions $e^{-nt^2/2}$ of $N(0, n)$ for $n = 1$, $10$ and $100$. They tend to $1$ at $t = 0$ (dot) and to $0$ elsewhere (dashed). (b) The densities of the same laws, which flatten out as the mass escapes.
@@ -42,7 +42,7 @@ The bound is crude, but it needs only the values of $\varphi$ on $[-u, u]$. For 
 | normal tail | $0.0000$ | $0.0001$ | $0.0455$ | $0.3173$ |
 | normal bound | $0.0033$ | $0.0803$ | $0.2888$ | $0.8037$ |
 
-The bound is about three times the Cauchy tail for small $u$. The normal tails fall much faster than the bound shows, but the bound still tends to $0$ as $u \to 0$, and that is all the next proof needs.
+The bound is about three times the Cauchy tail for small $u$. The normal tails fall much faster than the bound shows, but the bound still tends to $0$ as $u \to 0$, and that is all the next proof needs. @fig:chf-tail-bound shows the area that gives the bound, and compares the Cauchy tail with its bound.
 
 ::: figure fig:chf-tail-bound {fig=p3-chf-tail-bound width=1.0 panels=2}
 (a) The function $1 - e^{-\lvert t \rvert}$ for the standard Cauchy law, with the area over $[-1, 1]$ shaded. Divided by $u = 1$, the area is $2/e = 0.7358$. (b) The Cauchy tail $\mathbb{P}(\lvert X \rvert > 2/u)$ (solid) and its bound (dashed), for $0 < u \le 2$.

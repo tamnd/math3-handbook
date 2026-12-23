@@ -6,7 +6,7 @@ The bound @eq:jll-one-vector holds for one fixed vector. A set of $n$ points has
 
 ## The lemma
 
-::: theorem thm:jll-lemma (Johnson and Lindenstrauss)
+::: theorem thm:jll-lemma (Johnson and Lindenstrauss) {lean="none: the proof rests on the tail bound thm:jll-chi-squared, and Mathlib has no chi-squared law"}
 Let $0 < \varepsilon < 1$ and $n \ge 2$, let $x_1, \dots, x_n \in \mathbb{R}^d$, and let $k$ be an integer with
 $$ k \ge \frac{4 \ln n}{\varepsilon^2/2 - \varepsilon^3/3} . $$ {#eq:jll-bound}
 Let $f$ be a Gaussian random projection with $k$ rows. Then with probability at least $1/n$, the map $f$ satisfies @eq:jll-keep for all $i$ and $j$. In particular, some linear map from $\mathbb{R}^d$ to $\mathbb{R}^k$ keeps all the squared distances of the $n$ points within the factors $1 - \varepsilon$ and $1 + \varepsilon$.
@@ -36,7 +36,7 @@ The lemma promises the probability $1/n$, which is $1/1797$ for the bitmaps. To 
 
 Could a map that looks at the points, and need not be linear, use fewer rows? K. Larsen and J. Nelson proved that it cannot, up to a constant factor [@larsen2017].
 
-::: proposition prop:jll-lower-bound (Larsen and Nelson)
+::: proposition prop:jll-lower-bound (Larsen and Nelson) {lean="none: the proof of Larsen and Nelson is an encoding argument over a large family of point sets, and Mathlib has no lower bounds of this kind for embeddings"}
 There is a constant $c > 0$ with the following property. Let $n, d \ge 2$ be integers, and let $\min\{n, d\}^{-0.4999} < \varepsilon < 1$. Then some set of $n$ points in $\mathbb{R}^d$ has the property that every map $f$ from the set to $\mathbb{R}^m$ which satisfies @eq:jll-keep has $m \ge c \, \varepsilon^{-2} \ln n$.
 :::
 

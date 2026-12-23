@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/N2-multivariable-calculus/99-back/02-n2-where-next.md
-source_hash: "03cca619"
+source_hash: "02e8042e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Chương 10 đã lấy tích phân trên các hộp và trên các tập có bi�
 
 Cả hai cuốn sách đều cần A2 Đại số tuyến tính nâng cao bên cạnh cuốn sách này, và G4 cũng cần G1 Tôpô.
 
-G3 bắt đầu từ các đường cong của Chương 3, với hệ khung Frenet của Mục 3.5. Nó chứng minh định lý cơ bản của đường cong, mà cuốn sách này đã phát biểu trong một nhận xét, và định lý bốn đỉnh cho các đường cong lồi, mà cuốn sách này để lại cho một bài tập. Các mặt chính quy của G3 dùng định lý hàm ngược và định lý hàm ẩn của Mục 8.3 và 8.5, và định hướng của Mục 14.5. Nó dùng định lý Schwarz của Mục 6.2 trong chứng minh Theorema Egregium của Gauss. Cột mốc của G3 là định lý Gauss-Bonnet, định lý này dùng định lý Green và số vòng quấn. Từ cuốn sách này, G3 dùng Chương 2, 3, 6 đến 9 và 11 đến 14. G8 Hình học Riemann sẽ bắt đầu từ G3 và G4, và nó chưa được viết.
+G3 bắt đầu từ các đường cong của Chương 3, với hệ khung Frenet của Mục 3.5. Nó chứng minh định lý cơ bản của đường cong, mà cuốn sách này đã phát biểu trong một nhận xét, và định lý bốn đỉnh cho các đường cong lồi, mà cuốn sách này để lại cho một bài tập. Các mặt chính quy của G3 dùng định lý hàm ngược và định lý hàm ẩn của Mục 8.3 và 8.5, và định hướng của Mục 14.5. Nó dùng định lý Schwarz của Mục 6.2 trong chứng minh Theorema Egregium của Gauss. Cột mốc của G3 là định lý Gauss-Bonnet, định lý này dùng định lý Green và số vòng quấn. Từ cuốn sách này, G3 dùng Chương 2, 3, 6 đến 9 và 11 đến 14. G8 Hình học Riemann bắt đầu từ G3, G4 Đa tạp và G5 Tôpô đại số, và nó nghiên cứu các mêtric trên đa tạp có số chiều tùy ý.
 
 G4 làm giải tích của cuốn sách này trên các không gian cong. Một đa tạp trông giống một tập mở của $\mathbb{R}^n$ gần mỗi điểm, và định lý hàm ngược của Mục 8.3 cho các đa tạp con của nó. G4 định nghĩa các dạng và phép kéo lùi trên một đa tạp như ở Mục 16.3 đến 16.5. Nó mở rộng định lý Stokes cho các hình lập phương của Mục 16.6 tới mọi đa tạp compact định hướng có biên. Nó chứng minh bổ đề Poincaré của Mục 16.7 với mọi $k$, và tính đối đồng điều de Rham, thứ đo các dạng đóng không khớp. Từ cuốn sách này, G4 dùng Chương 4 đến 6, 8 và 10 đến 16. Mười một cuốn sách sẽ bắt đầu từ G4, như G9 Tôpô vi phân, G12 Nhóm Lie và G16 Hình học symplectic, và chưa cuốn nào trong số đó được viết.
 

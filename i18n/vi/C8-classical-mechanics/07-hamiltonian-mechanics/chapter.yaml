@@ -1,9 +1,9 @@
-title: "Cơ học Hamilton trên T*Q"
+title: "Cơ học Hamilton trên $T^*Q$"
 budget: 32
 concepts: [phase-space, conjugate-momentum, legendre-map, hyperregular-lagrangian, hamiltonian-function, hamilton-equations, liouville-volume, poincare-recurrence-theorem]
 figures: [c8-hmec-opening, c8-hmec-legendre-map, c8-hmec-legendre, c8-hmec-cotangent, c8-hmec-sphere, c8-hmec-liouville, c8-hmec-damped, c8-hmec-recurrence, c8-hmec-magnetic]
 sources: [hamilton1834, hamilton1835, liouville1838, poincare1890, arnold1989, marsdenratiu1999, josesaletan1998, landau1976]
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/chapter.yaml
-source_hash: "997f7f0a"
+source_hash: "a40901ea"
 translator: agent
 reviewed_by: ""

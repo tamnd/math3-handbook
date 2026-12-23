@@ -32,7 +32,7 @@ In this chapter $A = \mathbb{F}_q[t]$ and $F = \mathbb{F}_q(t)$.
 
 | Question | The field $\mathbb{Q}$ or $\mathbb{Q}_p$ | The field $\mathbb{F}_q(t)$ or $\mathbb{F}_q((t))$ |
 | --- | --- | --- |
-| extensions of degree $p$ | finitely many | infinitely many, and one is inseparable |
+| extensions of degree $p$ of the local field | finitely many | infinitely many, and one is inseparable |
 | breaks for degree $p$ | at most $\frac{p\,e_K}{p - 1}$ | all $m \geq 1$ with $p \nmid m$ |
 | extensions unramified at all primes | none of degree $n > 1$ | one by constants for each $n$ |
 | Riemann hypothesis | open | proved by Weil |
