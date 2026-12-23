@@ -1,7 +1,7 @@
 ---
 title: Định lý Stokes
 source: content/G4-manifolds/09-integration-stokes/05-stk-stokes.md
-source_hash: "3fb23e0f"
+source_hash: "01cf15f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 $$ \int_M df = \int_{\partial M} f . $$
 Định lý Stokes nói điều tương tự cho mọi số chiều.
 
-::: theorem thm:stk-stokes (Định lý Stokes)
+::: theorem thm:stk-stokes (Định lý Stokes) {lean="none: Mathlib không có định lý Stokes trên đa tạp"}
 Cho $M$ là một đa tạp có biên đã định hướng, có số chiều $n \ge 1$, và cho $\partial M$ mang định hướng biên. Với mỗi $(n - 1)$-dạng $\omega$ có giá compact trên $M$,
 $$ \int_M d\omega = \int_{\partial M} \omega . $$ {#eq:stk-stokes}
 Nếu $\partial M$ rỗng, vế phải bằng $0$.
@@ -40,7 +40,7 @@ Khối lập phương $[0, 1]^3$ và hình trụ đặc không phải là các �
 
 ## Các hệ quả đầu tiên
 
-::: proposition prop:stk-exact-zero (Dạng khớp có tích phân bằng không)
+::: proposition prop:stk-exact-zero (Dạng khớp có tích phân bằng không) {lean="none: phát biểu dùng tích phân của một dạng trên một đa tạp, mà thư viện này chưa định nghĩa"}
 Cho $M$ là một đa tạp compact đã định hướng không có biên, có số chiều $n$. Nếu $\omega = d\eta$ là một $n$-dạng khớp, thì $\int_M \omega = 0$. Nếu $M$ có biên và $\eta$ là một $(n - 1)$-dạng đóng trên $M$, thì $\int_{\partial M} \eta = 0$.
 :::
 
@@ -50,7 +50,7 @@ Cả hai đều là @eq:stk-stokes: trong trường hợp thứ nhất $\partial
 
 Dạng diện tích $\omega$ của $S^2$ là đóng (@prop:dfm-area-form-closed), và $\int_{S^2} \omega = 4\pi$ (@prop:stk-sphere-area). Vậy $\omega$ không khớp, như Chương 8 đã hứa. Tương tự, @eq:stk-angle-integral cho một chứng minh thứ hai rằng $d\theta$ trên $S^1$ không khớp, và $d\theta \wedge d\varphi$ trên $T^2$ không khớp vì tích phân của nó bằng $4\pi^2$. Tích phân của một $n$-dạng trên một đa tạp compact đã định hướng không có biên chỉ phụ thuộc vào dạng đó sai khác một dạng khớp. Chương 10 biến điều này thành một mệnh đề về đối đồng điều de Rham.
 
-::: proposition prop:stk-no-retraction (Không có phép co rút lên biên)
+::: proposition prop:stk-no-retraction (Không có phép co rút lên biên) {lean="none: chứng minh cần định lý Stokes trên đa tạp, mà Mathlib không có"}
 Cho $M$ là một đa tạp compact định hướng được có biên khác rỗng. Không có ánh xạ trơn $r \colon M \to \partial M$ nào với $r(p) = p$ với mỗi $p \in \partial M$.
 :::
 

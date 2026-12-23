@@ -1,7 +1,7 @@
 ---
 title: Trường đối vectơ
 source: content/G4-manifolds/07-tensors-lie-derivative/01-tlie-covectors.md
-source_hash: "93e376b4"
+source_hash: "d014ddc5"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Nếu $\gamma$ nằm trong một bản đồ, @eq:tlie-covector-components cho $
 
 Vậy tích phân đường của một vi phân dọc theo một đường cong đóng, tức đường cong có $\gamma(a) = \gamma(b)$, bằng $0$.
 
-::: proposition prop:tlie-angle-form (Dạng góc không phải là một vi phân)
+::: proposition prop:tlie-angle-form (Dạng góc không phải là một vi phân) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\omega = (-y \, dx + x \, dy)/(x^2 + y^2)$ trên $\mathbb{R}^2 \setminus \{0\}$, và cho $\iota \colon S^1 \to \mathbb{R}^2 \setminus \{0\}$ là phép bao hàm.
 
 1. $\omega$ thỏa @eq:tlie-closed, và $\omega = d\theta$ trên mỗi tập mở mà trên đó một hàm góc $\theta$ trơn.

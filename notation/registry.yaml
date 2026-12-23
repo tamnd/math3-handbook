@@ -724,6 +724,8 @@ symbols:
         meaning: 'the Laplacian of R^3'
       - scope: T3/10-large-sieve
         meaning: 'the sum of h(q) over the squarefree q up to Q'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the matrix with the rows (1, 0) and (1, 1)'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -951,6 +953,8 @@ symbols:
         meaning: 'the radius of the disc in the local formula'
       - scope: T5/09-witt-vectors
         meaning: the ring of the sequences of p-th roots in the valuation ring of C_p
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the matrix with the rows (1, 1) and (0, 1)'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1126,6 +1130,8 @@ symbols:
         meaning: the singular set of a weak solution, the points where the scaled energy does not go to 0
       - scope: T3/10-large-sieve
         meaning: 'the sum of a_n e(n \alpha) over an interval, as S(\alpha)'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the matrix of order 4 in SL(2, Z) with the rows (0, -1) and (1, 0)'
       - scope: T8
         meaning: 'a finite set of places of a number field that contains all infinite places'
 
@@ -2112,6 +2118,8 @@ symbols:
         meaning: the bracket [x, y] of two elements of a Lie algebra; for subspaces I and J, the span [I, J] of the brackets [x, y] with x in I and y in J
       - scope: A10/10-grothendieck-spectral-sequence
         meaning: 'the commutator of two elements of a group, and for two subgroups F and R the subgroup [F, R] that the commutators generate'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the reduced path between two vertices v and w of a tree, as [v, w]'
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -3621,6 +3629,8 @@ symbols:
         meaning: 'the word metric, |g^{-1}h|'
       - scope: D7/04-regularity-lemma
         meaning: 'the edge density of two sets A and B of vertices, the number of pairs (a, b) that are edges divided by |A| |B|, as d(A, B)'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the number of edges of the reduced path between two vertices v and w of a tree, as d(v, w)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -4561,6 +4571,8 @@ symbols:
         meaning: 'the length of the shortest tour through the points of x, as T(x)'
       - scope: G17/05-ends-of-groups
         meaning: the structure tree of a nested set of cuts, as T(\mathcal{E})
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the Bass-Serre tree of a graph of groups, as T(\mathcal{G})'
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -6321,6 +6333,8 @@ symbols:
         meaning: the element of H that represents a linear function lambda on H under the Killing form
       - scope: G12/12-lattices
         meaning: 'the quotients a_i/a_{i+1} of the diagonal entries of a in g = kan, as t_i'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the letter of an edge e of a graph of groups, as t_e'
   - latex: 'F(.)'
     meaning: the F distribution F(m, n) with m and n degrees of freedom
     concept: f-distribution
@@ -6344,6 +6358,8 @@ symbols:
         meaning: 'the product of four L-functions'
       - scope: G17
         meaning: 'the free group F(S) on a set S'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the path group of a graph of groups, as F(\mathcal{G})'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -10114,6 +10130,9 @@ symbols:
     meaning: the fundamental group pi_1(X, x_0) of a space X at a point x_0
     concept: fundamental-group
     volume: G5
+    local:
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the fundamental group of a graph of groups with the maximal tree Y_0, as \pi_1(\mathcal{G}, Y_0)'
   - latex: '\beta_h'
     meaning: the change of basepoint along a path h
     concept: basepoint-change
@@ -15024,6 +15043,23 @@ symbols:
   - latex: '\mathcal{M}'
     meaning: the set of the narrow cuts that the least number of narrow cuts cross
     concept: nested-cuts
+    volume: G17
+  # G17 Geometric Group Theory, Chapter 6
+  - latex: 'G \backslash T'
+    meaning: 'the quotient graph of a tree T by a group G, whose vertices and edges are the orbits'
+    concept: group-action-on-tree
+    volume: G17
+  - latex: '. *_\varphi'
+    meaning: 'the HNN extension of a group A by an isomorphism \varphi between two subgroups, as A *_\varphi'
+    concept: hnn-extension
+    volume: G17
+  - latex: '(\mathcal{G}, Y)'
+    meaning: a graph of groups with the graph Y
+    concept: graph-of-groups
+    volume: G17
+  - latex: '\omega_e'
+    meaning: 'the injective homomorphism from the group of an edge e to the group of its end; \alpha_e is the one to its start'
+    concept: graph-of-groups
     volume: G17
   # N20 Geometric Measure Theory, the letters of the whole volume
   - latex: '\mathcal{S}^{.}'

@@ -16,7 +16,7 @@ The orbit $G \cdot x$ and the stabilizer $G_x$ are those of the underlying group
 4. A Lie group acts on itself by left translations, and by conjugations $C_g$.
 5. $S^1$ acts on $S^3 \subset \mathbb{C}^2$ by $\lambda \cdot (z_1, z_2) = (\lambda z_1, \lambda z_2)$. The orbits are the circles of the Hopf map of @prop:sie-hopf-map, and all stabilizers are trivial.
 
-::: proposition prop:lgp-sphere-quotient (The sphere as a quotient)
+::: proposition prop:lgp-sphere-quotient (The sphere as a quotient) {lean="none: this library has not stated it yet"}
 The map $\pi \colon SO(3) \to S^2$, $\pi(A) = A e_3$, is a surjective submersion, and its fibre through $A$ is the coset $A \, SO(2)$, where $SO(2)$ is the group of rotations about the $z$-axis.
 :::
 
@@ -36,7 +36,7 @@ The pattern holds for every transitive action.
 A **smooth homogeneous space** of a Lie group $G$ is a manifold $M$ with a transitive smooth action of $G$. It is a homogeneous space in the sense of @def:erl-homogeneous-space with smoothness added.
 :::
 
-::: theorem thm:lgp-homogeneous (Homogeneous spaces are quotients)
+::: theorem thm:lgp-homogeneous (Homogeneous spaces are quotients) {lean="none: the proof needs the closed subgroup theorem, which Mathlib does not have"}
 Let $G$ act smoothly and transitively on $M$, let $x \in M$, and let $H = G_x$.
 
 1. $H$ is a closed subgroup of $G$, so a Lie group.

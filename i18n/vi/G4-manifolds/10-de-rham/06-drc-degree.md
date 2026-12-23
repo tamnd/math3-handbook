@@ -1,7 +1,7 @@
 ---
 title: Bậc của một ánh xạ
 source: content/G4-manifolds/10-de-rham/06-drc-degree.md
-source_hash: "d0a380d3"
+source_hash: "a0d29102"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một ánh xạ của đường tròn có bậc $2$. (a) Đồ thị của một
 
 Cho $M$ và $N$ là các đa tạp compact liên thông được định hướng có số chiều $n \ge 1$ và không có biên, và cho $F \colon M \to N$ trơn. Theo @thm:drc-top-cohomology, các tích phân đồng nhất $H^n(M)$ và $H^n(N)$ với $\mathbb{R}$. Khi đó $F^* \colon H^n(N) \to H^n(M)$ là một ánh xạ tuyến tính $\mathbb{R} \to \mathbb{R}$, tức là phép nhân với một số.
 
-::: definition def:drc-degree (Bậc)
+::: definition def:drc-degree (Bậc) {lean="none: định nghĩa dùng tích phân của một dạng trên một đa tạp, mà thư viện này chưa định nghĩa"}
 **Bậc của ánh xạ trơn** $F \colon M \to N$ như trên là số thực $\deg F$ thỏa
 $$ \int_M F^*\omega = \deg F \int_N \omega \quad \text{với mỗi } n\text{-dạng } \omega \text{ trên } N . $$ {#eq:drc-degree}
 :::
@@ -25,7 +25,7 @@ $$ \int_M F^*\omega = \deg F \int_N \omega \quad \text{với mỗi } n\text{-d�
 
 ## Phép đếm có dấu
 
-::: proposition prop:drc-degree-count (Bậc như một phép đếm)
+::: proposition prop:drc-degree-count (Bậc như một phép đếm) {lean="none: phát biểu dùng bậc của một ánh xạ trơn, mà thư viện này chưa định nghĩa"}
 Cho $q \in N$ là một giá trị chính quy của $F$. Khi đó $F^{-1}(q)$ hữu hạn, và
 $$ \deg F = \sum_{p \in F^{-1}(q)} \operatorname{sign} \det dF_p , $$ {#eq:drc-degree-count}
 trong đó dấu là $+1$ nếu $dF_p$ biến các cơ sở dương thành các cơ sở dương và là $-1$ trong trường hợp ngược lại. Đặc biệt, $\deg F$ là một số nguyên, và $\deg F = 0$ nếu $F$ không toàn ánh.
@@ -82,7 +82,7 @@ Cùng một bản đồ được dùng ở cả hai phía của $F$, nên dấu 
 
 ## Ánh xạ xuyên tâm đối và quả cầu lông
 
-::: proposition prop:drc-antipodal (Ánh xạ xuyên tâm đối)
+::: proposition prop:drc-antipodal (Ánh xạ xuyên tâm đối) {lean="none: phát biểu dùng bậc của một ánh xạ trơn, mà thư viện này chưa định nghĩa"}
 Ánh xạ xuyên tâm đối $a(x) = -x$ của $S^n$ có bậc $(-1)^{n+1}$.
 :::
 
@@ -90,7 +90,7 @@ Cùng một bản đồ được dùng ở cả hai phía của $F$, nên dấu 
 Phép phản xạ $r_i$ đổi dấu tọa độ $x^i$ là một vi phôi của $S^n$ đảo ngược định hướng. Lấy giá trị chính quy $q$ với $q^i > 0$ và nghịch ảnh duy nhất của nó là $r_i(q)$. Vậy $\deg r_i = -1$. Vì $a = r_1 \circ \dots \circ r_{n+1}$, quy tắc tích cho $\deg a = (-1)^{n+1}$.
 :::
 
-::: proposition prop:drc-hairy-ball (Định lý quả cầu lông)
+::: proposition prop:drc-hairy-ball (Định lý quả cầu lông) {lean="none: Mathlib không có định lý quả cầu lông"}
 Mặt cầu $S^n$ có một trường vectơ không có không điểm khi và chỉ khi $n$ lẻ.
 :::
 

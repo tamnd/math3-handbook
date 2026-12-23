@@ -1,7 +1,7 @@
 ---
 title: Nhóm các phép quay
 source: content/G4-manifolds/01-smooth-manifolds/06-smf-rotations.md
-source_hash: "a628ebda"
+source_hash: "ec6deb84"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mỗi ma trận phản đối xứng cỡ $3 \times 3$ là $\hat{\mathbf{w}}$ v�
 $$ R(\mathbf{n}, \theta) = I + \sin\theta \, K + (1 - \cos\theta) \, K^2 . $$ {#eq:smf-rodrigues}
 Đây là công thức Rodrigues. Ta kiểm tra rằng $R(\mathbf{n}, \theta)$ quay không gian một góc $\theta$ quanh $\mathbf{n}$. Vì $K\mathbf{n} = \mathbf{n} \times \mathbf{n} = \mathbf{0}$, nó giữ nguyên $\mathbf{n}$. Với một vectơ đơn vị $\mathbf{a} \perp \mathbf{n}$, cho $\mathbf{b} = \mathbf{n} \times \mathbf{a}$. Khi đó $K\mathbf{a} = \mathbf{b}$ và $K^2\mathbf{a} = \mathbf{n} \times \mathbf{b} = -\mathbf{a}$, nên $R(\mathbf{n}, \theta)\mathbf{a} = \cos\theta \, \mathbf{a} + \sin\theta \, \mathbf{b}$. Tương tự, $R(\mathbf{n}, \theta)\mathbf{b} = -\sin\theta \, \mathbf{a} + \cos\theta \, \mathbf{b}$. Trong cơ sở trực chuẩn $\mathbf{a}, \mathbf{b}, \mathbf{n}$, ma trận là phép quay một góc $\theta$ trong mặt phẳng của $\mathbf{a}$ và $\mathbf{b}$, với trục thứ ba đứng yên. Vậy $R(\mathbf{n}, \theta) \in SO(3)$, và vết của nó là $1 + 2\cos\theta$.
 
-::: lemma lem:smf-axis (Mỗi phép quay có một trục)
+::: lemma lem:smf-axis (Mỗi phép quay có một trục) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Mỗi $A \in SO(3)$ bằng $R(\mathbf{n}, \theta)$ với một vectơ đơn vị $\mathbf{n}$ và một góc $\theta \in [0, \pi]$. Góc được xác định bởi $\operatorname{tr} A = 1 + 2\cos\theta$. Với $0 < \theta < \pi$, trục $\mathbf{n}$ được xác định bởi $A - A^{\mathsf T} = 2\sin\theta \, \hat{\mathbf{n}}$. Với $\theta = \pi$, nó được xác định sai khác dấu bởi $A = 2\mathbf{n}\mathbf{n}^{\mathsf T} - I$, và với $\theta = 0$, $A = I$ với mọi $\mathbf{n}$.
 :::
 
@@ -30,7 +30,7 @@ Vết cho ta $\cos\theta$, và do đó cho $\theta \in [0, \pi]$. Từ @eq:smf-r
 
 ## Quả cầu bán kính $\pi$
 
-::: proposition prop:smf-so3-ball (Nhóm các phép quay như một quả cầu)
+::: proposition prop:smf-so3-ball (Nhóm các phép quay như một quả cầu) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\bar B$ là quả cầu đóng bán kính $\pi$ trong $\mathbb{R}^3$, và định nghĩa $F \colon \bar B \to SO(3)$ bởi $F(\mathbf{v}) = R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert)$ và $F(\mathbf{0}) = I$.
 
 1. $F$ liên tục và toàn ánh, và $F(\mathbf{v}) = F(\mathbf{w})$ với $\mathbf{v} \ne \mathbf{w}$ khi và chỉ khi $\lVert \mathbf{v} \rVert = \pi$ và $\mathbf{w} = -\mathbf{v}$.
@@ -58,7 +58,7 @@ Nhóm các phép quay như quả cầu đóng bán kính $\pi$. Tâm là phép �
 
 Một phép quay $A$ có góc $\pi$ khi và chỉ khi $-1$ là một trị riêng, tức là khi $\det(I + A) = 0$. Cho $V = \{ A \in SO(3) : \det(I + A) \ne 0 \}$, tập mở các phép quay có góc nhỏ hơn $\pi$.
 
-::: proposition prop:smf-cayley (Bản đồ Cayley)
+::: proposition prop:smf-cayley (Bản đồ Cayley) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ánh xạ $c(A) = \mathbf{w}$, trong đó $\hat{\mathbf{w}} = (I - A)(I + A)^{-1}$, là một phép đồng phôi từ $V$ lên $\mathbb{R}^3$, với nghịch đảo $\mathbf{w} \mapsto (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}$. Với phép quay một góc $\theta < \pi$ quanh $\mathbf{n}$,
 $$ c\big( R(\mathbf{n}, \theta) \big) = -\tan(\theta/2) \, \mathbf{n} . $$ {#eq:smf-cayley}
 :::
@@ -79,7 +79,7 @@ Bản đồ kéo giãn quả cầu mở bán kính $\pi$ ra toàn bộ $\mathbb{
 
 Để phủ toàn bộ $SO(3)$, ta dịch chuyển bản đồ bằng nhóm. Với $B \in SO(3)$, cho $V_B = \{ A : B^{\mathsf T} A \in V \}$ và $c_B(A) = c(B^{\mathsf T} A)$.
 
-::: theorem thm:smf-so3 (Nhóm các phép quay là một đa tạp trơn)
+::: theorem thm:smf-so3 (Nhóm các phép quay là một đa tạp trơn) {lean="none: Mathlib không có cấu trúc đa tạp trơn trên nhóm các phép quay"}
 Các bản đồ Cayley $(V_B, c_B)$, với $B \in SO(3)$, tạo thành một tập bản đồ trơn của $SO(3)$. Riêng bốn bản đồ với $B = I$ và $B = R(\mathbf{e}_i, \pi)$, $i = 1, 2, 3$, đã phủ $SO(3)$. Vậy $SO(3)$ là một đa tạp trơn compact có số chiều $3$.
 :::
 

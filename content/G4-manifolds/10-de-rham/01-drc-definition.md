@@ -8,7 +8,7 @@ On the punctured plane, the angle form $d\theta = (x \, dy - y \, dx)/(x^2 + y^2
 
 Let $M$ be a manifold of dimension $n$. The exterior derivative $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$ is linear. Its kernel is the space $Z^k(M)$ of the closed $k$-forms (@def:dfm-closed), and its image in degree $k$ is the space $B^k(M)$ of the exact $k$-forms (@def:dfm-exact). Since $d \circ d = 0$ (@thm:dfm-dd-zero), each exact form is closed, and $B^k(M) \subseteq Z^k(M)$. We put $\Omega^{-1}(M) = 0$, so $B^0(M) = 0$.
 
-::: definition def:drc-de-rham-group (De Rham group)
+::: definition def:drc-de-rham-group (De Rham group) {lean="none: Mathlib has no de Rham cohomology"}
 The **de Rham cohomology** group of degree $k$ of $M$ is the quotient vector space
 $$ H^k(M) = \frac{Z^k(M)}{B^k(M)} = \frac{\ker \big( d \colon \Omega^k(M) \to \Omega^{k+1}(M) \big)}{\operatorname{im} \big( d \colon \Omega^{k-1}(M) \to \Omega^k(M) \big)} . $$ {#eq:drc-de-rham-group}
 The coset $[\omega] = \omega + B^k(M)$ of a closed form $\omega$ is its **cohomology class**. Two closed forms are cohomologous when they have the same class, that is, when their difference is exact.
@@ -22,7 +22,7 @@ On $M = \mathbb{R}$ each $1$-form is $g(t) \, dt$, and $d$ of it is a $2$-form o
 
 The same argument on the disjoint union of two lines gives two constants, one on each line. In degree $0$ the de Rham group counts the pieces of $M$.
 
-::: proposition prop:drc-h0 (Degree zero)
+::: proposition prop:drc-h0 (Degree zero) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $H^0(M)$ is the space of the locally constant functions on $M$. If $M$ has $m$ components, with $m$ finite, then $H^0(M) \cong \mathbb{R}^m$.
 :::
 
@@ -42,7 +42,7 @@ is well defined. The direct sum $H^*(M) = \bigoplus_{k=0}^n H^k(M)$ is a ring wi
 
 Let $F \colon M \to N$ be a smooth map. The pullback commutes with $d$ (@thm:dfm-pullback-d). So $F^*$ maps closed forms to closed forms and exact forms to exact forms: $F^*(d\eta) = d(F^*\eta)$.
 
-::: definition def:drc-induced-map (Induced map)
+::: definition def:drc-induced-map (Induced map) {lean="none: the definition uses de Rham cohomology, which Mathlib does not have"}
 The **induced map** of a smooth map $F \colon M \to N$ in degree $k$ is the linear map
 $$ F^* \colon H^k(N) \to H^k(M), \qquad F^*[\omega] = [F^*\omega] . $$ {#eq:drc-induced-map}
 :::
@@ -53,7 +53,7 @@ Since $(G \circ F)^* = F^* \circ G^*$ on forms, the same holds on classes, and $
 
 Chapter 8 found all the closed forms of the circle. Each $1$-form $\eta$ on $S^1$ is $c \, d\theta + df$, with $c = \frac{1}{2\pi} \int_{S^1} \eta$ (@prop:dfm-angle-form). In the language of this section this is the first de Rham group of positive degree that we compute.
 
-::: proposition prop:drc-circle (The circle)
+::: proposition prop:drc-circle (The circle) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 The integral gives an isomorphism
 $$ H^1(S^1) \to \mathbb{R}, \qquad [\eta] \mapsto \int_{S^1} \eta , $$ {#eq:drc-circle}
 and $H^1(S^1)$ is spanned by $[d\theta]$. Also $H^0(S^1) \cong \mathbb{R}$, and $H^k(S^1) = 0$ for $k \ge 2$.

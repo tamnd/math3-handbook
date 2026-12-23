@@ -1,7 +1,7 @@
 ---
 title: Phép ngập và ánh xạ Hopf
 source: content/G4-manifolds/03-submersions-immersions/06-sie-submersions.md
-source_hash: "dcc61e82"
+source_hash: "c25d615d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một phép ngập $\pi \colon M \to N$ địa phương là một phép chiếu 
 
 ## Lát cắt địa phương
 
-::: theorem thm:sie-submersion-sections (Lát cắt địa phương)
+::: theorem thm:sie-submersion-sections (Lát cắt địa phương) {lean="none: chứng minh cần định lý hàm ngược cho đa tạp, mà Mathlib không có"}
 Một ánh xạ trơn $\pi \colon M \to N$ là một phép ngập khi và chỉ khi mỗi điểm $p \in M$ nằm trong ảnh của một lát cắt địa phương trơn của $\pi$. Một lát cắt như vậy là một ánh xạ trơn $\sigma \colon V \to M$ trên một tập mở $V \ni \pi(p)$ với $\pi \circ \sigma = \mathrm{id}_V$ và $\sigma(\pi(p)) = p$.
 :::
 
@@ -28,7 +28,7 @@ Ngược lại, cho $\sigma$ là một lát cắt địa phương với $\sigma(
 Một lát cắt địa phương. (a) Các đường mức $x + y^2/4 = c$ của phép ngập $F(x, y) = x + y^2/4$, và một đường cong $\sigma$ qua $p = (0.5, 1)$ cắt mỗi đường mức gần $p$ đúng một lần, với $F(\sigma(c)) = c$. (b) Miền xác định của $\sigma$, một khoảng quanh $F(p) = 0.75$.
 :::
 
-::: proposition prop:sie-open-map (Phép ngập là ánh xạ mở)
+::: proposition prop:sie-open-map (Phép ngập là ánh xạ mở) {lean="none: chứng minh cần định lý về các lát cắt địa phương của một phép ngập, mà thư viện này chưa phát biểu"}
 Một phép ngập $\pi \colon M \to N$ biến tập mở thành tập mở. Nếu $M$ compact, khác rỗng và $N$ liên thông thì một phép ngập $\pi \colon M \to N$ là toàn ánh, và $N$ compact.
 :::
 
@@ -42,7 +42,7 @@ Vậy không có phép ngập nào từ một đa tạp compact khác rỗng và
 
 Một phép ngập toàn ánh hoạt động giống một ánh xạ thương, và tính trơn của các ánh xạ đi ra từ đích của nó có thể kiểm tra ở tầng trên.
 
-::: corollary cor:sie-characteristic (Ánh xạ trơn qua một phép ngập)
+::: corollary cor:sie-characteristic (Ánh xạ trơn qua một phép ngập) {lean="none: chứng minh cần định lý về các lát cắt địa phương của một phép ngập, mà thư viện này chưa phát biểu"}
 Cho $\pi \colon M \to N$ là một phép ngập toàn ánh và $P$ là một đa tạp.
 
 1. Một ánh xạ $G \colon N \to P$ trơn khi và chỉ khi $G \circ \pi$ trơn.
@@ -63,7 +63,7 @@ Viết các điểm của $\mathbb{C}^2 = \mathbb{R}^4$ dưới dạng $(z_1, z_
 $$ H \colon S^3 \to S^2 , \qquad H(z_1, z_2) = \big( 2 z_1 \bar{z}_2, \; |z_1|^2 - |z_2|^2 \big) . $$ {#eq:sie-hopf}
 Nó là thu hẹp của một ánh xạ đa thức $\mathbb{R}^4 \to \mathbb{R}^3$, nên nó trơn trên $S^3$.
 
-::: proposition prop:sie-hopf-map (Ánh xạ Hopf)
+::: proposition prop:sie-hopf-map (Ánh xạ Hopf) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ánh xạ $H$ nhận giá trị trong $S^2$, nó là một phép ngập toàn ánh, và thớ qua $(z_1, z_2)$ là đường tròn $\{ (\lambda z_1, \lambda z_2) : |\lambda| = 1 \}$.
 :::
 

@@ -10,7 +10,7 @@ A **Lie group homomorphism** is a smooth map $F \colon G \to H$ between Lie grou
 
 A one-parameter subgroup is a Lie group homomorphism $\mathbb{R} \to G$. The map $\mathbb{R} \to S^1$, $t \mapsto e^{it}$, is a homomorphism onto $S^1$ with kernel $2\pi\mathbb{Z}$. For each $g \in G$ the conjugation $C_g(h) = g h g^{-1}$ is an isomorphism of $G$ onto itself.
 
-::: theorem thm:lgp-homomorphism (Homomorphisms and their derivatives)
+::: theorem thm:lgp-homomorphism (Homomorphisms and their derivatives) {lean="none: the statement uses the exponential map of a Lie group, which this library has not defined yet"}
 Let $F \colon G \to H$ be a Lie group homomorphism, and let $\varphi = dF_e \colon \mathfrak{g} \to \mathfrak{h}$.
 
 1. $F(\exp v) = \exp\big( \varphi(v) \big)$ for each $v \in \mathfrak{g}$.
@@ -30,7 +30,7 @@ Part 3 does not say that each Lie algebra homomorphism comes from a group homomo
 
 The first consequence is a formula that the homomorphism theorem gives at once.
 
-::: proposition prop:lgp-det-exp (Determinant and trace)
+::: proposition prop:lgp-det-exp (Determinant and trace) {lean="none: Mathlib has the matrix exponential, but not this formula"}
 For each $A \in M(n, \mathbb{R})$,
 $$ \det e^A = e^{\operatorname{tr} A} . $$ {#eq:lgp-det-exp}
 :::
@@ -47,7 +47,7 @@ Apply part 1 to the conjugation $C_g$ of a matrix group. Its derivative at $I$ i
 
 Each matrix group in @prop:lgp-dimensions is a closed subset of $\mathrm{GL}_n(\mathbb{R})$, cut out by equations, and each one is a submanifold. The next theorem says that the first property gives the second for free, with no equations to differentiate. It is due to von Neumann for matrix groups [@vonneumann1929] and to Cartan in general [@cartan1930].
 
-::: theorem thm:lgp-closed-subgroup (Closed subgroups of matrix groups)
+::: theorem thm:lgp-closed-subgroup (Closed subgroups of matrix groups) {lean="none: Mathlib has no closed subgroup theorem"}
 Let $H$ be a subgroup of $\mathrm{GL}_n(\mathbb{R})$ that is a closed subset. Then $H$ is an embedded submanifold, so a matrix Lie group, and its Lie algebra is
 $$ \mathfrak{h} = \{ X \in M(n, \mathbb{R}) : e^{tX} \in H \text{ for all } t \in \mathbb{R} \} . $$ {#eq:lgp-closed-algebra}
 :::
@@ -82,7 +82,7 @@ Two one-parameter subgroups of the torus $T^2$. (a) The slope $2/3$: the curve $
 
 A closed subgroup has a Lie subalgebra, and @thm:lgp-homomorphism part 2 says that the inclusion carries brackets to brackets. The converse goes through the Frobenius theorem of Chapter 11, which predicted it.
 
-::: proposition prop:lgp-subalgebra (Subalgebras give subgroups)
+::: proposition prop:lgp-subalgebra (Subalgebras give subgroups) {lean="none: the proof needs the Frobenius theorem, which Mathlib does not have"}
 Let $G$ be a Lie group and let $\mathfrak{h} \subseteq \mathfrak{g}$ be a Lie subalgebra. Then the leaf through $e$ of the distribution $D_g = \{ v^L(g) : v \in \mathfrak{h} \}$ is a subgroup $H$, and an immersed submanifold that is a Lie group with Lie algebra $\mathfrak{h}$.
 :::
 

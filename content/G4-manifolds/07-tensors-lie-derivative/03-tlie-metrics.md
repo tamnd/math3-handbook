@@ -20,7 +20,7 @@ with the symmetric products of @eq:tlie-symmetric-product. At each point the mat
 
 Most metrics in this chapter come from $\mathbb{R}^N$. A tangent vector of a submanifold of $\mathbb{R}^N$ is a vector of $\mathbb{R}^N$, so the dot product measures it. In general, a metric pulls back along each immersion (@def:sie-immersion).
 
-::: proposition prop:tlie-induced-metric (Induced metrics)
+::: proposition prop:tlie-induced-metric (Induced metrics) {lean="none: this library has not stated it yet"}
 Let $F \colon M \to N$ be an immersion and $h$ a Riemannian metric on $N$. Then $F^*h$ is a Riemannian metric on $M$. In particular, an embedded submanifold $M \subseteq \mathbb{R}^N$ has the metric $\iota^*\bar{g}$, with $\iota^*\bar{g}(v, w) = v \cdot w$ for $v, w \in T_pM \subseteq \mathbb{R}^N$. If $\psi$ is the inverse of a chart of $M$, its components are
 $$ g_{ij} = \frac{\partial \psi}{\partial u^i} \cdot \frac{\partial \psi}{\partial u^j} . $$ {#eq:tlie-induced-components}
 :::
@@ -31,7 +31,7 @@ The tensor field $F^*h$ is smooth and symmetric, by @eq:tlie-pullback-tensor. Fo
 
 The metric $\iota^*\bar{g}$ is the **induced metric** of the submanifold. The **round metric** of the sphere $S^n$ is the metric induced from $\mathbb{R}^{n + 1}$. In longitude and latitude $(\theta, \varphi)$ it is $\cos^2\varphi \, d\theta^2 + d\varphi^2$, by @eq:tlie-induced-components, which is @eq:ffm-sphere of G3. In the stereographic chart it has a simple form.
 
-::: proposition prop:tlie-round-metric (The round metric in the stereographic chart)
+::: proposition prop:tlie-round-metric (The round metric in the stereographic chart) {lean="none: this library has not stated it yet"}
 In the stereographic chart $\varphi_N$ of @eq:smf-stereographic, with the coordinates $(u, v)$, the round metric of $S^2$ is
 $$ g = \frac{4 \, (du^2 + dv^2)}{(1 + u^2 + v^2)^2} . $$ {#eq:tlie-round-metric}
 :::
@@ -62,7 +62,7 @@ Both are metrics on one manifold, the torus $T^2$, with the same angle charts. I
 
 Inner products on a vector space form a convex cone. If $g_1$ and $g_2$ are inner products and $s, t \ge 0$ are not both $0$, then $s g_1 + t g_2$ is an inner product, since $s g_1(v, v) + t g_2(v, v) > 0$ for $v \ne 0$. A partition of unity takes such sums of local metrics.
 
-::: theorem thm:tlie-metric-exists (Existence of Riemannian metrics)
+::: theorem thm:tlie-metric-exists (Existence of Riemannian metrics) {lean="none: this library has Riemannian metrics and smooth partitions of unity, but not this result"}
 Every smooth manifold $M$ has a Riemannian metric.
 :::
 
@@ -176,7 +176,7 @@ On $\mathbb{R}^n$ with $\bar{g}$, $d_g(p, q) = \lVert p - q \rVert$, since the s
 Two curves on the round $S^2$ between the points $p$ and $q$ of the latitude $45°$ whose longitudes differ by $90°$. (a) The arc of the circle of latitude, of length $\pi/(2\sqrt{2}) \approx 1.1107$, and the arc of the great circle through $p$ and $q$, of length $\pi/3 \approx 1.0472$. (b) The same curves in the stereographic chart, where the great circle is an arc of a circle and the circle of latitude is an arc about the origin. The great circle looks longer in the chart, but the metric @eq:tlie-round-metric weighs it less.
 :::
 
-::: theorem thm:tlie-distance-metrizes (The Riemannian distance gives the topology)
+::: theorem thm:tlie-distance-metrizes (The Riemannian distance gives the topology) {lean="none: the proof is long and is left to a later pass"}
 Let $(M, g)$ be a connected Riemannian manifold. Then $d_g$ is a [[metric-space|metric]] on $M$, and the open sets of the metric space $(M, d_g)$ are the open sets of $M$.
 :::
 

@@ -32,7 +32,7 @@ These words differ from the boundary and the interior of a subset in topology, w
 
 Could a point be both an interior point and a boundary point? Then a chart would map it into $x^n > 0$ and a second chart into $\partial \mathbb{H}^n$. The transition map would be a homeomorphism from an open set of $\mathbb{R}^n$ onto a neighbourhood of a point of $\partial \mathbb{H}^n$ in $\mathbb{H}^n$. This is impossible. For smooth manifolds Chapter 2 proves it with the inverse function theorem, and for topological manifolds G5 proves it with the tools of the invariance of dimension. We use it now.
 
-::: theorem thm:smf-boundary-manifold (The boundary is a manifold)
+::: theorem thm:smf-boundary-manifold (The boundary is a manifold) {lean="none: Mathlib has the interior and the boundary of a manifold, but not the smooth structure of the boundary"}
 Let $M$ be a smooth $n$-manifold with boundary, $n \ge 2$. Then $M = \operatorname{Int} M \cup \partial M$, a disjoint union. The interior $\operatorname{Int} M$ is open in $M$, and it is a smooth $n$-manifold. The boundary $\partial M$ is closed in $M$, and it is a smooth manifold of dimension $n - 1$ without boundary, with the charts
 $$ \big( U \cap \partial M, \ \varphi|_{U \cap \partial M} \big) $$
 for the charts $(U, \varphi)$ of $M$, where we read $\varphi(U \cap \partial M) \subseteq \partial \mathbb{H}^n = \mathbb{R}^{n-1}$.
