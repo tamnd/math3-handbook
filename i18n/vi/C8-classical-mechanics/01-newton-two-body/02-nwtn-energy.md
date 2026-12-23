@@ -1,7 +1,7 @@
 ---
 title: "Động lượng và năng lượng"
 source: content/C8-classical-mechanics/01-newton-two-body/02-nwtn-energy.md
-source_hash: "1862e0d3"
+source_hash: "df90958a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Nói chung ta không giải được các phương trình Newton ở dạng đó
 
 ::: definition def:nwtn-linear-momentum (Động lượng)
 Ta gọi $\mathbf{P} = \sum_i m_i \mathbf{x}_i'$ là **động lượng** của hệ. Khối tâm của hệ là $\mathbf{X} = \frac{1}{m} \sum_i m_i \mathbf{x}_i$.
+:::
+
+::: lean def:nwtn-linear-momentum
 :::
 
 Đây là [[centre-of-mass|khối tâm]] của @def:centre-of-mass với khối lượng đặt tại hữu hạn điểm thay cho một mật độ. Vì $m\mathbf{X}' = \mathbf{P}$, và $\mathbf{P}' = \sum_i \mathbf{F}_i$ theo các phương trình Newton, động lượng thay đổi với tốc độ bằng lực tổng cộng.
@@ -27,12 +30,18 @@ Cho $\mathbf{F}_1 + \dots + \mathbf{F}_N = \mathbf{0}$ tại mọi trạng thái
 Ta có $\mathbf{P}' = \sum_i \mathbf{F}_i = \mathbf{0}$, nên $\mathbf{P}$ và $\mathbf{X}' = \mathbf{P}/m$ không đổi. Trong trường hợp 1, các số hạng $\mathbf{F}_{ij}$ và $\mathbf{F}_{ji}$ của tổng triệt tiêu nhau. Trong trường hợp 2, hãy lấy đạo hàm đồng nhất thức của $U$ theo $\mathbf{b}$ tại $\mathbf{b} = \mathbf{0}$. Quy tắc dây chuyền cho $\sum_i \partial U / \partial \mathbf{x}_i = \mathbf{0}$.
 :::
 
+::: lean prop:nwtn-momentum
+:::
+
 Trường hợp 1 là định luật thứ ba của Newton. Nó không suy ra từ @prop:nwtn-galilean-invariance, nên nó là một định luật tự nhiên thêm vào. Với các lực có thế năng, trường hợp 2 rút nó ra từ tính bất biến của $U$ dưới các phép tịnh tiến.
 
 ## Động năng và các lực bảo toàn
 
 ::: definition def:nwtn-kinetic-energy (Động năng)
 Ta gọi $T = \frac12 \sum_i m_i \lvert \mathbf{x}_i' \rvert^2$ là **động năng** của hệ.
+:::
+
+::: lean def:nwtn-kinetic-energy
 :::
 
 Dọc theo một chuyển động, $T' = \sum_i m_i \mathbf{x}_i' \cdot \mathbf{x}_i'' = \sum_i \mathbf{F}_i \cdot \mathbf{x}_i'$. Khi các lực chỉ phụ thuộc vào các vị trí, phép tích phân cho công của $\mathbf{F} = (\mathbf{F}_1, \dots, \mathbf{F}_N)$ dọc theo đường đi $\boldsymbol{\gamma}$ của $\mathbf{x}$ trong $\mathbb{R}^{3N}$:
@@ -46,6 +55,9 @@ Cho hệ là bảo toàn với thế năng $U$ thuộc lớp $C^2$. Khi đó **n
 ::: proof
 Theo quy tắc dây chuyền và các phương trình Newton,
 $$ E' = \sum_i m_i \mathbf{x}_i' \cdot \mathbf{x}_i'' + \sum_i \frac{\partial U}{\partial \mathbf{x}_i} \cdot \mathbf{x}_i' = \sum_i \mathbf{x}_i' \cdot \Bigl( \mathbf{F}_i + \frac{\partial U}{\partial \mathbf{x}_i} \Bigr) = 0 . $$
+:::
+
+::: lean thm:nwtn-energy
 :::
 
 Với một điểm trên một đường thẳng, đây là @thm:phpl-energy. Lực ma sát phụ thuộc vào vận tốc và không có thế năng, và khi có ma sát thì năng lượng giảm.

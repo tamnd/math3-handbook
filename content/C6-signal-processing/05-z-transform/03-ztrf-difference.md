@@ -16,6 +16,9 @@ Its impulse response $h$ grows at most geometrically. Put $L = \max(1, \sum_j |a
 Let an LTI system have the impulse response $h$ with a nonempty region of convergence. Its **transfer function** is the z-transform $H(z) = \sum_n h[n]\, z^{-n}$ of $h$, together with the region of convergence.
 :::
 
+::: lean def:ztrf-transfer-function
+:::
+
 For the recursion, put $x = \delta$ in @eq:ztrf-recursion and take transforms. A delay by $j$ steps is a factor $z^{-j}$, so
 $$ H(z) = \frac{B(z)}{A(z)} , \qquad B(z) = \sum_{k=0}^{M} b_k\, z^{-k} , \qquad A(z) = 1 - \sum_{j=1}^{N} a_j\, z^{-j} . $$ {#eq:ztrf-quotient}
 The taps stand in the numerator, and the old outputs in the denominator with the opposite sign. On the unit circle it is @eq:ltis-rational. The recursion at the start of this section has $H(z) = \frac{1}{1 - 1/z + 1/(4z^2)} = \frac{1}{(1 - 0.5/z)^2}$, which explains the numbers.

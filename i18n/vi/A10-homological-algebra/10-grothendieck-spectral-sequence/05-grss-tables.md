@@ -1,14 +1,14 @@
 ---
 title: "Các bảng"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/05-grss-tables.md
-source_hash: "1c1469e3"
+source_hash: "0aba666b"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Cấp nguyên tố cùng nhau
 
-::: proposition prop:grss-coprime (Cấp nguyên tố cùng nhau)
+::: proposition prop:grss-coprime (Cấp nguyên tố cùng nhau) {lean="none: phát biểu dùng dãy phổ Lyndon Hochschild Serre, mà Mathlib không có"}
 Cho $N$ và $Q = G/N$ là các nhóm hữu hạn có cấp nguyên tố cùng nhau. Với mỗi $G$-môđun $A$ và mỗi $n \geq 1$ có một dãy khớp chẻ ra
 $$ 0 \to H^n(Q, A^N) \xrightarrow{\ \operatorname{inf}\ } H^n(G, A) \xrightarrow{\ \operatorname{res}\ } H^n(N, A)^Q \to 0 . $$ {#eq:grss-coprime}
 :::
@@ -29,7 +29,7 @@ Máy tính có thể lập các bảng như vậy cho một nhóm con chuẩn t�
 
 Nếu các cấp không nguyên tố cùng nhau, các vi phân trở nên quan trọng. Cho $N$ là abel. Khi đó $Q$ tác động lên $N$ bởi $xn = gng^{-1}$ với $g \in G$ nằm trên $x$, và $G$ là một mở rộng của $N$ bởi $Q$. Theo @thm:grco-extensions nó có một lớp $c \in H^2(Q, N)$. Một đồng cấu $\varphi\colon N \to A$ của các $Q$-môđun cho một lớp $\varphi_\ast c \in H^2(Q, A)$.
 
-::: proposition prop:grss-transgression (Ánh xạ vượt của một mở rộng)
+::: proposition prop:grss-transgression (Ánh xạ vượt của một mở rộng) {lean="none: phát biểu dùng dãy phổ Lyndon Hochschild Serre, mà Mathlib không có"}
 Cho $N$ là abel, và cho $A$ là một $Q$-môđun. Ánh xạ vượt $d_2\colon H^1(N, A)^Q \to H^2(Q, A)$ là ánh xạ
 $$ \operatorname{Hom}_Q(N, A) \to H^2(Q, A) , \qquad \varphi \mapsto -\varphi_\ast c . $$ {#eq:grss-transgression}
 :::

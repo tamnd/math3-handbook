@@ -105,6 +105,9 @@ Repeat the experiment of @fig:cpsr-experiment for $k = 4$, $8$ and $16$ with $N 
 Let $t_1, \dots, t_4$ be distinct real numbers. Prove in Lean that the $4 \times 4$ matrix with the entries $t_i^{\,j}$, $0 \le j \le 3$, has a nonzero determinant. What does this say about a matrix with the columns $(1, t_i, t_i^2, t_i^3)$ and $2$-sparse vectors?
 :::
 
+::: lean exr:cpsr-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why a photograph can be stored in few numbers, and why it is surprising that one can also measure it with few numbers.

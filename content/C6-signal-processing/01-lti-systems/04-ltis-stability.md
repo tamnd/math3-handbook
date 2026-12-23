@@ -12,6 +12,9 @@ The running sum $y[n] = y[n-1] + x[n]$ has the unit step $u$ as its impulse resp
 A filter with the impulse response $h$ is **bounded-input bounded-output stable**, for short stable, if for every bounded signal $x$ the convolution $x * h$ exists and is bounded.
 :::
 
+::: lean def:ltis-stable
+:::
+
 The definition does not ask for one constant that works for all inputs, but such a constant follows.
 
 ::: theorem thm:ltis-stability (Stability)
@@ -24,6 +27,9 @@ If $h \in \ell^1$, then by @prop:ltis-convolution-rules[(a)] with $p = \infty$ t
 For the converse, let the filter be stable. We choose the input that makes every product in the sum at the time $0$ positive:
 $$ x[k] = \frac{\overline{h[-k]}}{\lvert h[-k] \rvert} \quad \text{if } h[-k] \ne 0, \qquad x[k] = 0 \quad \text{otherwise}. $$ {#eq:ltis-worst-input}
 This signal is bounded by $1$, and $x[k]\, h[-k] = \lvert h[-k] \rvert$. Since $(x * h)[0]$ exists, $\sum_k \lvert h[-k] \rvert < \infty$, that is, $h \in \ell^1$. For $h \ne 0$ the same input has $\lVert x \rVert_\infty = 1$ and $(x * h)[0] = \lVert h \rVert_1$. So the norm is at least $\lVert h \rVert_1$.
+:::
+
+::: lean thm:ltis-stability
 :::
 
 See @fig:ltis-worst-input.

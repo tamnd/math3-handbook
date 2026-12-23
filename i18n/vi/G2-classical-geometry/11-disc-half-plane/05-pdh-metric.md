@@ -1,7 +1,7 @@
 ---
 title: Độ dài, diện tích và đường tròn
 source: content/G2-classical-geometry/11-disc-half-plane/05-pdh-metric.md
-source_hash: "7aeee320"
+source_hash: "ff3eab8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Khoảng cách của các mô hình đến từ hyperboloid. Bây giờ ta đo c
 Cho $\gamma \colon [a, b] \to \mathbb{U}$ là một đường cong có đạo hàm liên tục. Nó có **phần tử độ dài hyperbolic** là $|dz| / \operatorname{Im} z$, và độ dài của nó là
 $$L(\gamma) = \int_a^b \frac{|\gamma'(t)|}{\operatorname{Im} \gamma(t)} \, dt.$$
 Trong $\mathbb{D}$ phần tử độ dài là $2 |dz| / (1 - |z|^2)$.
+:::
+
+::: lean def:pdh-length
 :::
 
 Hai phần tử này khớp nhau qua ánh xạ Cayley. Theo @prop:pdh-cayley-map, $\psi'(z) = 2i/(1 - z)^2$, nên
@@ -38,6 +41,9 @@ Vậy các đường thẳng của mặt phẳng hyperbolic là các đường t
 Một miền $R$ của $\mathbb{U}$ có **diện tích hyperbolic** là
 $$\operatorname{area}(R) = \iint_R \frac{dx \, dy}{y^2}.$$
 Trong $\mathbb{D}$ nó là $\iint 4 \, dx \, dy / (1 - |z|^2)^2$.
+:::
+
+::: lean def:pdh-area
 :::
 
 Một ánh xạ Möbius $T$ nhân các diện tích nhỏ với $|T'(z)|^2$, vì đạo hàm của nó là một phép quay kèm một phép co giãn hệ số $|T'(z)|$. Với $|T'(z)| = \operatorname{Im} T(z) / \operatorname{Im} z$, các phép đẳng cự giữ nguyên diện tích. Ánh xạ Cayley biến trọng số của $\mathbb{D}$ thành trọng số của $\mathbb{U}$ bằng cùng phép tính như với độ dài.

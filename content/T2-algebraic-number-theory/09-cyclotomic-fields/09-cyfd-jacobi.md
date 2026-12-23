@@ -13,6 +13,9 @@ The **Jacobi sum** of two characters $\chi$ and $\psi$ of $\mathbb{F}_p^\times$ 
 $$ J(\chi, \psi) = \sum_{t \in \mathbb{F}_p}\chi(t)\psi(1 - t) . $$ {#eq:cyfd-jacobi}
 :::
 
+::: lean def:cyfd-jacobi
+:::
+
 If the values of $\chi$ and $\psi$ are $n$-th roots of unity, then $J(\chi, \psi)$ is a cyclotomic integer in $\mathbb{Z}[\zeta_n]$. Its absolute value is known in all cases.
 
 ::: proposition prop:cyfd-jacobi (Values of Jacobi sums)
@@ -25,6 +28,9 @@ Let $\chi$ and $\psi$ be nontrivial characters of $\mathbb{F}_p^\times$.
 (c) $g(\chi)g(\bar\chi) = \chi(-1)p$ and $\lvert g(\chi) \rvert = \sqrt p$.
 
 (d) If $\chi\psi \neq \chi_0$, then $g(\chi)g(\psi) = J(\chi, \psi)\,g(\chi\psi)$ and $\lvert J(\chi, \psi) \rvert = \sqrt p$.
+:::
+
+::: lean prop:cyfd-jacobi
 :::
 
 @exr:cyfd-jacobi asks for the proof. All parts are changes of the order of summation. @fig:cyfd-jacobi shows part (d) for the characters of order $3$.

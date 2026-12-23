@@ -10,6 +10,9 @@ $$ c_n = \lambda f x.\, f^n x, $$ {#eq:lcalc-numeral}
 where $f^0 x = x$ and $f^{n + 1} x = f (f^n x)$. So $c_0 = \lambda f x.\, x$, $c_1 = \lambda f x.\, f x$ and $c_2 = \lambda f x.\, f (f x)$.
 :::
 
+::: lean def:lcalc-church-numeral
+:::
+
 Numerals are normal forms, so by @thm:lcalc-unique-normal-form two different ones are not β-equal. Since $c_n F A \twoheadrightarrow_\beta F^n A$, the operations are
 $$ \begin{aligned} \mathsf{succ} &= \lambda n f x.\, f (n f x), & \mathsf{add} &= \lambda m n f x.\, m f (n f x), \\ \mathsf{mult} &= \lambda m n f.\, m (n f), & \mathsf{exp} &= \lambda m n.\, n m. \end{aligned} $$ {#eq:lcalc-arith}
 

@@ -1,7 +1,7 @@
 ---
 title: "Bức ảnh từ các bóng của nó"
 source: content/C6-signal-processing/08-image-processing/08-imgp-radon.md
-source_hash: "65a92134"
+source_hash: "e4b5206a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một tia X yếu đi khi đi qua một vật thể. Lôgarit của tỉ số gi
 Với một góc $\varphi$, cho $\theta = (\cos\varphi, \sin\varphi)$ và $\theta^\perp = (-\sin\varphi, \cos\varphi)$. **Biến đổi Radon** của $f \in L^1(\mathbb{R}^2)$ là
 $$ Rf(\varphi, s) = \int_{-\infty}^{\infty} f(s\theta + t\theta^\perp) \, dt . $$ {#eq:imgp-radon}
 Với $\varphi$ cố định, hàm $Rf(\varphi, \cdot)$ là *hình chiếu* của $f$ ở góc $\varphi$.
+:::
+
+::: lean def:imgp-radon
 :::
 
 Đường thẳng này gồm các điểm $x$ có $\langle x, \theta \rangle = s$. Theo @thm:fub-fubini, trong tọa độ $(s, t)$, tích phân tồn tại với mỗi $\varphi$ và hầu khắp $s$, và hình chiếu thuộc $L^1(\mathbb{R})$. Các góc $\varphi$ và $\varphi + \pi$ cho cùng các đường thẳng, nên $0 \le \varphi < \pi$ là đủ.

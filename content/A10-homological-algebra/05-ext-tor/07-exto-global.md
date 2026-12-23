@@ -6,7 +6,7 @@ title: Global dimension
 
 How long are the resolutions that a ring needs? By @prop:exto-dimension the two conditions "$\operatorname{pd} M \leq n$ for all $M$" and "$\operatorname{id} N \leq n$ for all $N$" both say that $\operatorname{Ext}_R^{n+1}$ is $0$ on all pairs of modules. So the two suprema in the next definition agree.
 
-::: definition def:exto-global-dimension (Global dimension)
+::: definition def:exto-global-dimension (Global dimension) {lean="none: Mathlib has no the global dimension of a ring"}
 The **global dimension** of a ring $R \neq 0$ is
 $$ \operatorname{gl.dim} R = \sup_M \operatorname{pd} M = \sup_N \operatorname{id} N \in \{0, 1, 2, \dots, \infty\} , $$ {#eq:exto-global-dimension}
 where $M$ and $N$ run through the left $R$-modules.
@@ -22,7 +22,7 @@ We use left modules in the whole section.
 
 Auslander proved that the cyclic modules are enough.
 
-::: theorem thm:exto-cyclic-test (Auslander's test)
+::: theorem thm:exto-cyclic-test (Auslander's test) {lean="none: the statement uses the global dimension of a ring, which Mathlib does not have"}
 $\operatorname{gl.dim} R = \sup_I \operatorname{pd}(R/I)$, where $I$ runs through the left ideals of $R$.
 :::
 
@@ -34,7 +34,7 @@ with injective $I^j$, and $C = N$ if $n = 0$. Dimension shifting gives $\operato
 
 ## Polynomial rings
 
-::: theorem thm:exto-polynomial-ring (Global dimension of a polynomial ring)
+::: theorem thm:exto-polynomial-ring (Global dimension of a polynomial ring) {lean="none: the statement uses the global dimension of a ring, which Mathlib does not have"}
 Let $R \neq 0$ be a ring. Then $\operatorname{gl.dim} R[x] = \operatorname{gl.dim} R + 1$, where $\infty + 1 = \infty$.
 :::
 
@@ -54,7 +54,7 @@ For $i = n$ we get $\operatorname{Ext}_{R[x]}^{n+1}(L, X) \neq 0$. If $\operator
 
 So $\operatorname{gl.dim} k[x_1, \dots, x_n] = n$ for a field $k$, and $\operatorname{gl.dim} \mathbb{Z}[x_1, \dots, x_n] = n + 1$.
 
-::: proposition prop:exto-morita (Morita invariance)
+::: proposition prop:exto-morita (Morita invariance) {lean="none: the statement uses Morita equivalence of rings, which Mathlib does not have"}
 Rings with equivalent categories of modules have the same global dimension. In particular $\operatorname{gl.dim} M_r(R) = \operatorname{gl.dim} R$ for $r \geq 1$.
 :::
 

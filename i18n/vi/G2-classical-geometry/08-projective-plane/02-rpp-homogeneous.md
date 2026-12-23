@@ -1,7 +1,7 @@
 ---
 title: Tọa độ thuần nhất
 source: content/G2-classical-geometry/08-projective-plane/02-rpp-homogeneous.md
-source_hash: "e1ab46be"
+source_hash: "50125ac1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mô hình các đường thẳng qua gốc dùng được cho mọi không gian 
 
 ::: definition def:rpp-projective-space (Không gian xạ ảnh)
 **Không gian xạ ảnh** $\mathbf{P}(V)$ là tập các không gian con có số chiều $1$ của $V$. Các điểm của nó là các không gian con này. Các đường thẳng của nó là các không gian con có số chiều $2$, và một điểm nằm trên một đường thẳng khi nó được chứa trong đường thẳng đó. Nếu $V$ có số chiều $n + 1$, thì $\mathbf{P}(V)$ có số chiều $n$, và $\mathbf{P}^n(F)$ là $\mathbf{P}(F^{n+1})$.
+:::
+
+::: lean def:rpp-projective-space
 :::
 
 Một điểm của $\mathbf{P}^2(F)$ là tập các bội $\lambda v$ của một vectơ khác không $v = (x, y, z)$. Ta viết nó là $[x : y : z]$. Đây là tọa độ thuần nhất của A1 (@def:homogeneous-coordinates), nay trên một trường bất kỳ. Chúng được xác định sai khác một thừa số chung: $[x : y : z] = [\lambda x : \lambda y : \lambda z]$ với mỗi $\lambda \ne 0$, và $[0 : 0 : 0]$ không phải là một điểm. Mặt phẳng xạ ảnh thực $\mathbb{RP}^2$ là $\mathbf{P}^2(\mathbb{R})$, mô hình của @sec:rpp-perspective.
@@ -50,6 +53,9 @@ Các điểm $[x : y : z]$ với $z \ne 0$ có một đại diện duy nhất v�
 
 ::: definition def:rpp-affine-chart (Bản đồ afin)
 **Bản đồ afin** $z \ne 0$ của $\mathbf{P}^2(F)$ là ánh xạ $F^2 \to \mathbf{P}^2(F)$, $(x, y) \mapsto [x : y : 1]$. Ảnh của nó là phần bù của đường thẳng $z = 0$, chính là đường thẳng ở vô cực của bản đồ. Các bản đồ $x \ne 0$ và $y \ne 0$ được định nghĩa tương tự.
+:::
+
+::: lean def:rpp-affine-chart
 :::
 
 Bản đồ biến đường thẳng $ax + by + c = 0$ của $F^2$ vào đường thẳng $[a : b : c]$, đường thẳng này có thêm một điểm $[b : -a : 0]$ trên đường thẳng ở vô cực. Các đường thẳng song song của $F^2$ có các $(a, b)$ tỉ lệ, nên chúng có chung điểm này. Vậy mặt phẳng $\mathbf{P}^2(F)$ là mặt phẳng mở rộng của $F^2$ theo @def:rpp-point-at-infinity. Ba bản đồ phủ $\mathbf{P}^2(F)$, vì một điểm có ít nhất một tọa độ khác không, nên không điểm nào của $\mathbf{P}^2(F)$ là đặc biệt.

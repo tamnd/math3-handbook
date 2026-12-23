@@ -13,6 +13,9 @@ Let $A$ be a dictionary and $y \in \mathbb{K}^m$. **Basis pursuit** is the probl
 $$ \text{minimize } \lVert x \rVert_1 \quad \text{subject to} \quad Ax = y . $$ {#eq:sprs-basis-pursuit}
 :::
 
+::: lean def:sprs-basis-pursuit
+:::
+
 It has a solution for every $y$: some representation $z$ exists, and the search can be limited to the compact set of the $x$ with $Ax = y$ and $\lVert x \rVert_1 \le \lVert z \rVert_1$. For $\mathbb{K} = \mathbb{R}$ it is a linear program. Write $x = u - v$ with $u, v \ge 0$ and solve
 $$ \text{minimize } \sum_j (u_j + v_j) \quad \text{subject to} \quad Au - Av = y , \ \ u, v \ge 0 . $$ {#eq:sprs-lp}
 In a solution $u_j$ and $v_j$ are not both positive, because we could subtract the smaller one from both. So $\sum_j (u_j + v_j) = \lVert x \rVert_1$ (@exr:sprs-lp). The simplex method ends at an extreme point, and there the columns that belong to positive entries are independent (@prop:lpsx-bfs-extreme). So it returns a solution $x$ with at most $m$ nonzero entries.

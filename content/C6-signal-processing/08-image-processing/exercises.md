@@ -92,6 +92,9 @@ Compute the projections of the ellipses `Phantom` in `examples/C6/imaging` at $8
 Prove in Lean that $e^{-x^2} e^{-y^2} = e^{-(x^2 + y^2)}$ for real $x$ and $y$. Does this belong to @thm:imgp-gaussian or to its converse?
 :::
 
+::: lean exr:imgp-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why the program that finds the disc first makes the picture less sharp.

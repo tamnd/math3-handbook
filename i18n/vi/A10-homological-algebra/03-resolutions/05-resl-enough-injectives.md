@@ -1,7 +1,7 @@
 ---
 title: "Đủ vật nội xạ"
 source: content/A10-homological-algebra/03-resolutions/05-resl-enough-injectives.md
-source_hash: "8e35ec9a"
+source_hash: "e42dbaff"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $x \in X$ và cho $E$ là một nhóm abel. Bó chọc trời $x_\ast E$ (@d
 $$ \operatorname{Hom}(\mathcal{F}, x_\ast E) \cong \operatorname{Hom}(\mathcal{F}_x, E) . $$ {#eq:resl-skyscraper-adjoint}
 Thật vậy, một cấu xạ $\mathcal{F} \to x_\ast E$ là một họ đồng cấu $\mathcal{F}(U) \to E$, mỗi tập mở $U \ni x$ một đồng cấu, tương thích với các phép hạn chế. Một họ như vậy là một đồng cấu từ thớ $\mathcal{F}_x$, theo tính chất phổ dụng của thớ (@def:shv-stalk). Vậy $x_\ast$ là liên hợp phải của hàm tử thớ, và hàm tử thớ là khớp (@thm:shv-abelian).
 
-::: theorem thm:resl-sheaves (Các bó có đủ vật nội xạ)
+::: theorem thm:resl-sheaves (Các bó có đủ vật nội xạ) {lean="none: phát biểu dùng phạm trù các bó nhóm abel trên một không gian như một phạm trù abel với các hàm tử dẫn xuất của nó, mà Mathlib không có"}
 Cho $X$ là một không gian tôpô. Mỗi bó nhóm abel trên $X$ có một đơn cấu vào một bó nội xạ có dạng $\prod_{x \in X} x_\ast E_x$ với các nhóm chia được $E_x$.
 :::
 
@@ -36,7 +36,7 @@ Chứng minh của @thm:resl-sheaves với $E_0 = E_1 = \mathbb{Q}$ cho bó lớ
 
 ## Quá ít vật xạ ảnh
 
-::: proposition prop:resl-no-projectives (Quá ít bó xạ ảnh)
+::: proposition prop:resl-no-projectives (Quá ít bó xạ ảnh) {lean="none: phát biểu dùng phạm trù các bó nhóm abel trên một không gian như một phạm trù abel với các hàm tử dẫn xuất của nó, mà Mathlib không có"}
 Bó hằng $\mathbb{Z}$ trên không gian $\mathbb{R}$ không là thương của một bó xạ ảnh nào. Vậy $\mathsf{Sh}(\mathbb{R}, \mathsf{Ab})$ không có đủ vật xạ ảnh.
 :::
 

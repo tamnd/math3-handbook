@@ -8,6 +8,9 @@ The axioms P1 and P2 differ only in the words "point" and "line". This symmetry 
 The dual of a projective plane $\Pi$ is the structure $\Pi^*$ whose points are the lines of $\Pi$ and whose lines are the points of $\Pi$. A point $\ell$ of $\Pi^*$ lies on a line $P$ of $\Pi^*$ when the point $P$ lies on the line $\ell$ in $\Pi$.
 :::
 
+::: lean def:rpp-dual-plane
+:::
+
 ::: theorem thm:rpp-duality (Principle of duality)
 The dual of a projective plane is a projective plane. So if a statement about points, lines and incidence follows from P1, P2 and P3, then its dual statement also follows from them. The dual statement exchanges the words point and line, "lies on" and "passes through", "collinear" and "concurrent".
 :::
@@ -16,6 +19,9 @@ The dual of a projective plane is a projective plane. So if a statement about po
 In $\Pi^*$, axiom P1 says that two distinct lines of $\Pi$ meet in exactly one point, which is P2 for $\Pi$. In the same way P2 for $\Pi^*$ is P1 for $\Pi$. For P3 we need four lines of $\Pi$, no three of which pass through one point. Let $A$, $B$, $C$, $D$ be the four points of P3 for $\Pi$, and take the lines $AB$, $BC$, $CD$, $DA$. Any three of them include two that meet at one of the four points, and the third line misses that point. For example $AB$ and $BC$ meet at $B$, and $B$ is not on $CD$ or on $DA$, because no three of the four points are collinear.
 
 Now let $S$ be a statement proved from the axioms. Its proof is valid in each projective plane, in particular in $\Pi^*$. Read in $\Pi^*$ with the words of $\Pi$, the statement $S$ for $\Pi^*$ is the dual statement for $\Pi$.
+:::
+
+::: lean thm:rpp-duality
 :::
 
 This is **projective duality**. A proof of a theorem proves its dual theorem at no cost.

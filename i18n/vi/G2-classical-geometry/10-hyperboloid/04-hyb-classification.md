@@ -1,7 +1,7 @@
 ---
 title: Ba loại chuyển động
 source: content/G2-classical-geometry/10-hyperboloid/04-hyb-classification.md
-source_hash: "e78113f7"
+source_hash: "2d24e1d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,21 @@ Vậy $\det(I - A) = 0$. Bây giờ giả sử các vectơ cố định tạo th
 Cho $A \ne I$ thuộc $\mathrm{O}^+(2,1)$ với $\det A = 1$. Phép đẳng cự $A$ là một **phép đẳng cự eliptic** nếu các vectơ cố định của nó có kiểu thời gian.
 :::
 
+::: lean def:hyb-elliptic
+:::
+
 ::: definition def:hyb-parabolic (Phép đẳng cự parabolic)
 Một phép đẳng cự $A$ như trong @def:hyb-elliptic là một **phép đẳng cự parabolic** nếu các vectơ cố định của nó có kiểu ánh sáng.
 :::
 
+::: lean def:hyb-parabolic
+:::
+
 ::: definition def:hyb-translation (Phép tịnh tiến hyperbolic)
 Một phép đẳng cự $A$ như trong @def:hyb-elliptic là một **phép tịnh tiến hyperbolic** nếu các vectơ cố định của nó có kiểu không gian.
+:::
+
+::: lean def:hyb-translation
 :::
 
 Một phép đẳng cự eliptic giữ cố định một điểm của $\mathbf{H}^2$, còn hai loại kia không giữ cố định điểm nào. Một phép tịnh tiến giữ cố định $m$ thì biến đường thẳng $L_m$, trục của nó, thành chính nó. Các ma trận mẫu là $R_\theta$, giữ cố định $e_3$, $B_t$, giữ cố định $e_2$ và dời trục $x_2 = 0$ của nó một đoạn $t$, và

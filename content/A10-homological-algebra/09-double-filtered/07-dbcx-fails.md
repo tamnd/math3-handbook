@@ -6,7 +6,7 @@ title: When it fails
 
 The pages of a filtered complex exist without any hypothesis, but the convergence needs one. The next double complex has all rows exact and lies in the half plane $q \geq 0$.
 
-::: proposition prop:dbcx-half-plane (A half plane of $\mathbb{Z}/4$)
+::: proposition prop:dbcx-half-plane (A half plane of $\mathbb{Z}/4$) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 Let $C^{p,q} = \mathbb{Z}/4$ for all $p \in \mathbb{Z}$ and $q \geq 0$, and $C^{p,q} = 0$ for $q < 0$. Let $d_I$ and $d_{II}$ be the multiplication by $2$. Then all rows are exact, and
 
 1. $H^n(\operatorname{Tot}^{\oplus}(C)) \cong \mathbb{Z}/2$ for all $n$;

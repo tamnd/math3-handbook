@@ -23,6 +23,9 @@ $$ \prod_{j=1}^n (1 - 2\lambda_j t) = (1 - 2t)^r $$
 for all $t$ in an interval around 0. Both sides are polynomials in $t$, and two polynomials that agree on an interval are equal. The right side has the single root $t = \frac12$, of multiplicity $r$, and degree $r$. The left side has a root $\frac{1}{2\lambda_j}$ for each $\lambda_j \ne 0$, and its degree is the number of nonzero $\lambda_j$. So exactly $r$ eigenvalues are nonzero, and each of them is 1. Then $\Lambda^2 = \Lambda$, so $A^2 = U\Lambda^2U^{\mathsf T} = A$, and $\operatorname{rank} A = r$.
 :::
 
+::: lean thm:nlm-idempotent-chi-squared
+:::
+
 A symmetric matrix with $A^2 = A$ is an orthogonal [[projection-matrix|projection matrix]] (@prop:orth-projection-matrix), so the theorem says: a quadratic form in a standard normal vector is chi-squared exactly when its matrix is a projection. Its degrees of freedom are then the rank, which equals the trace.
 
 @fig:nlm-quadratic-form shows the theorem in a simulation. The mean $\operatorname{tr} A$ does not fix the law by itself. A matrix with the right trace but with eigenvalues other than 0 and 1 gives a different shape.
@@ -41,6 +44,9 @@ Let $\mathbf{Z}$ be a standard normal vector in $\mathbb{R}^n$, and let $A$ and 
 Let $L_A$ and $L_B$ be the column spaces of $A$ and $B$, and $P_A$ and $P_B$ the projections onto them. Since $A$ is symmetric, its null space is the orthogonal complement of $L_A$. The condition $AB = 0$ says that every column of $B$ is in the null space of $A$, so $L_B$ is orthogonal to $L_A$. Also $A = P_AAP_A$, because $AP_A = A$ (the columns of $A$ lie in $L_A$) and $P_AA = (AP_A)^{\mathsf T} = A$. So
 $$ \mathbf{Z}^{\mathsf T}A\mathbf{Z} = (P_A\mathbf{Z})^{\mathsf T}A(P_A\mathbf{Z}) , \qquad \mathbf{Z}^{\mathsf T}B\mathbf{Z} = (P_B\mathbf{Z})^{\mathsf T}B(P_B\mathbf{Z}) . $$
 The first is a function of $P_A\mathbf{Z}$ and the second of $P_B\mathbf{Z}$. These two vectors are independent by @cor:sdist-independent-projections, so the two forms are independent. For the second statement, $A\mathbf{b} = \mathbf{0}$ puts $\mathbf{b}$ in the orthogonal complement of $L_A$, and $\mathbf{b}^{\mathsf T}\mathbf{Z} = \mathbf{b}^{\mathsf T}P\mathbf{Z}$, where $P$ is the projection onto the line of $\mathbf{b}$. The same argument applies.
+:::
+
+::: lean prop:nlm-craig
 :::
 
 For the linear model, take $A = I - H$ and $B = H$. Then $AB = H - H^2 = 0$, and the proposition gives again the independence of the residual sum of squares and the fit.
@@ -76,6 +82,9 @@ Multiply by $(1 - 2t)^{-(r-1)/2}$ for the other $r - 1$ terms.
 $$ \sum_{j=0}^\infty e^{-\lambda/2}\frac{(\lambda/2)^j}{j!}(1 - 2t)^{-r/2 - j} = (1 - 2t)^{-r/2}\exp\Big(-\frac\lambda2 + \frac{\lambda/2}{1 - 2t}\Big) , $$
 and $-\frac\lambda2 + \frac{\lambda/2}{1 - 2t} = \frac{\lambda t}{1 - 2t}$. The two functions agree for $t < \frac12$, so the laws agree by @thm:mgf-uniqueness.
 4. Write $A = \sum_{j=1}^r \mathbf{u}_j\mathbf{u}_j^{\mathsf T}$ with orthonormal $\mathbf{u}_j$, by @thm:spectral-real. Then $\mathbf{Y}^{\mathsf T}A\mathbf{Y} = \sum_{j=1}^r (\mathbf{u}_j^{\mathsf T}\mathbf{Y})^2$. The vector $(\mathbf{u}_1^{\mathsf T}\mathbf{Y}, \dots, \mathbf{u}_r^{\mathsf T}\mathbf{Y})$ is normal with the covariance $I_r$ and the mean $(\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})_j$, whose squared length is $\sum_j (\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})^2 = \boldsymbol{\mu}^{\mathsf T}A\boldsymbol{\mu}$.
+:::
+
+::: lean prop:nlm-noncentral-mean
 :::
 
 Part 3 gives a way to compute. The distribution function of $\chi^2(r, \lambda)$ is a Poisson average of the central ones, and the function `NoncentralChiSquaredCDF` of `linmodel` sums this series. Part 1 shows that the noncentrality moves the mean to the right by $\lambda$ and widens the law.

@@ -1,7 +1,7 @@
 ---
 title: Không gian afin
 source: content/G2-classical-geometry/05-affine-geometry/01-afg-spaces.md
-source_hash: "e43ffdb4"
+source_hash: "3c433b82"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $V$ là một không gian vectơ trên một trường $F$. Một **không g
 3. Với hai điểm bất kỳ $P$ và $Q$, có đúng một $v \in V$ với $P + v = Q$. Ta viết $v = Q - P$.
 
 Các phần tử của $\mathcal{A}$ là các điểm, không gian $V$ là phương của $\mathcal{A}$, và số chiều của $\mathcal{A}$ là $\dim V$.
+:::
+
+::: lean def:afg-affine-space
 :::
 
 Nhiều sách viết $\overrightarrow{PQ}$ thay cho $Q - P$.
@@ -40,6 +43,9 @@ $$ \lambda_1 P_1 + \dots + \lambda_k P_k = O + \lambda_1 (P_1 - O) + \dots + \la
 với một điểm $O$ bất kỳ.
 :::
 
+::: lean def:afg-affine-combination
+:::
+
 ::: proposition prop:afg-combination-origin (Tổ hợp afin không phụ thuộc vào gốc)
 Nếu $\lambda_1 + \dots + \lambda_k = 1$, thì điểm $O + \sum_i \lambda_i (P_i - O)$ là như nhau với mọi cách chọn $O$. Nếu $\lambda_1 + \dots + \lambda_k = 0$, thì vectơ $\sum_i \lambda_i (P_i - O)$ là như nhau với mọi cách chọn $O$.
 :::
@@ -48,6 +54,9 @@ Nếu $\lambda_1 + \dots + \lambda_k = 1$, thì điểm $O + \sum_i \lambda_i (P
 Cho $O'$ là một điểm thứ hai và $u = O - O'$. Theo hệ thức Chasles, $P_i - O' = (P_i - O) + u$. Vậy
 $$ O' + \sum_i \lambda_i (P_i - O') = O' + \Bigl( \sum_i \lambda_i \Bigr) u + \sum_i \lambda_i (P_i - O) . $$
 Nếu các trọng số có tổng bằng $1$, vế phải là $O' + u + \sum_i \lambda_i (P_i - O) = O + \sum_i \lambda_i (P_i - O)$. Nếu chúng có tổng bằng $0$, số hạng chứa $u$ bằng không, và phần vectơ là như nhau với $O$ và $O'$.
+:::
+
+::: lean prop:afg-combination-origin
 :::
 
 Vậy một tổng các điểm với các trọng số có tổng $0$ là một vectơ, chẳng hạn $Q - P$, và ta cũng viết nó là $\sum_i \lambda_i P_i$. Các tổng có trọng số khác cần một gốc.
@@ -70,8 +79,14 @@ Cho $P_0, \dots, P_n$ là một cơ sở afin của $\mathcal{A}$. Mỗi điểm
 Lấy $O = P_0$. Khi đó $X = \sum_i \lambda_i P_i$ với $\sum_i \lambda_i = 1$ nghĩa là $X - P_0 = \sum_{i \ge 1} \lambda_i (P_i - P_0)$ và $\lambda_0 = 1 - \lambda_1 - \dots - \lambda_n$. Các vectơ $P_i - P_0$ tạo thành một cơ sở, nên $X - P_0$ có đúng một danh sách tọa độ $\lambda_1, \dots, \lambda_n$ trong cơ sở đó, và $\lambda_0$ được suy ra.
 :::
 
+::: lean thm:afg-barycentric-unique
+:::
+
 ::: definition def:afg-barycentric (Tọa độ trọng tâm)
 Các trọng số $(\lambda_0, \dots, \lambda_n)$ của @thm:afg-barycentric-unique là **tọa độ trọng tâm** của $X$ đối với cơ sở afin $P_0, \dots, P_n$.
+:::
+
+::: lean def:afg-barycentric
 :::
 
 Trong một tam giác $ABC$, các điểm có một tọa độ bằng $0$ tạo thành các đường thẳng chứa cạnh, và các điểm có mọi tọa độ dương tạo thành phần bên trong, như trong @fig:afg-opening.

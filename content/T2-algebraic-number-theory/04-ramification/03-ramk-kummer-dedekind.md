@@ -11,6 +11,9 @@ Let $R$ be an order in the number field $K$. The **conductor of an order** $R$ i
 $$ \mathfrak{f} = \{x \in \mathcal{O}_K : x\mathcal{O}_K \subseteq R\} . $$ {#eq:ramk-conductor}
 :::
 
+::: lean def:ramk-conductor
+:::
+
 The conductor is an ideal of $\mathcal{O}_K$ and it is contained in $R$, because $1 \in \mathcal{O}_K$. Every ideal of $\mathcal{O}_K$ that is contained in $R$ is contained in $\mathfrak{f}$. So $\mathfrak{f}$ is the largest one. It contains the index $[\mathcal{O}_K : R]$, so it is not $0$. For $R = \mathbb{Z} + m\mathcal{O}_K$ in a quadratic field the conductor is $m\mathcal{O}_K$. The conductor collects the primes at which $R$ and $\mathcal{O}_K$ differ, as the next lemma says.
 
 ::: lemma lem:ramk-conductor (Away from the conductor) {lean="none: the equivalence for the primes away from the conductor needs a localization argument that Mathlib does not have"}
@@ -39,6 +42,9 @@ Suppose that $p$ does not divide the index $[\mathcal{O}_K : \mathbb{Z}[a]]$. Th
 $$ \mathfrak{p}_i = (p, h_i(a)) , \qquad i = 1, \dots, r , $$ {#eq:ramk-kd-primes}
 are the primes of $K$ over $p$, and they are different. The ramification index of $\mathfrak{p}_i$ is $e_i$, and its residue degree is the degree of $h_i(x)$. So
 $$ p\mathcal{O}_K = \mathfrak{p}_1^{e_1} \cdots \mathfrak{p}_r^{e_r} , \qquad \operatorname{N}\mathfrak{p}_i = p^{\deg h_i} . $$ {#eq:ramk-kd}
+:::
+
+::: lean thm:ramk-kummer-dedekind
 :::
 
 This is the **Kummer-Dedekind theorem**. The proof reads the primes from one isomorphism and the exponents from a count.

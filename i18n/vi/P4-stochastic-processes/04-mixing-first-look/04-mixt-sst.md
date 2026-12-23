@@ -1,7 +1,7 @@
 ---
 title: Thời điểm đạt phân phối dừng mạnh
 source: content/P4-stochastic-processes/04-mixing-first-look/04-mixt-sst.md
-source_hash: "c2904713"
+source_hash: "5a58cf0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,11 +17,17 @@ Cho $(X_t)$ là một xích đối với $(\mathcal{F}_t)$ xuất phát từ $x$
 $$ \mathbb{P}_x(\tau = t, \, X_t = y) = \mathbb{P}_x(\tau = t) \, \pi(y) \qquad \text{với mọi } t \ge 0 \text{ và } y \in S . $$ {#eq:mixt-sst}
 :::
 
+::: lean def:mixt-sst
+:::
+
 Điều kiện này nói hai điều: trạng thái $X_\tau$ có phân phối $\pi$, và nó độc lập với $\tau$. Cả hai đều cần thiết. Cận nhận được có dạng mạnh hơn so với cận cho ghép cặp, với một khoảng cách mới.
 
 ::: definition def:mixt-separation (Khoảng cách tách)
 **Khoảng cách tách** của xích tại thời điểm $t$ là
 $$ s(t) = \max_{x, y \in S} \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big) . $$
+:::
+
+::: lean def:mixt-separation
 :::
 
 Vậy $s(t) \le \varepsilon$ có nghĩa là $P^t(x, y) \ge (1 - \varepsilon) \pi(y)$ với mọi $x$ và $y$. Không trạng thái nào nhận ít hơn nhiều so với phần của nó. Khoảng cách tách là một thước đo khắt khe hơn biến phân toàn phần: nếu một trạng thái không thể tới được trong $t$ bước thì $s(t) = 1$, dù $d(t)$ có thể nhỏ.
@@ -41,6 +47,9 @@ Chia cho $\pi(y)$. Khi đó $1 - P^t(x, y)/\pi(y) \le \mathbb{P}_x(\tau > t)$.
 *Bất đẳng thức thứ nhất.* Theo @eq:mixt-tv,
 $$ d_{TV}(P^t(x, \cdot), \pi) = \sum_y \pi(y) \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big)^+ \le s(t) , $$
 vì $s(t) \ge 0$: các số $P^t(x, y)$ và $\pi(y)$ có cùng tổng theo $y$, nên có một tỉ số không vượt quá 1.
+:::
+
+::: lean thm:mixt-sst-bound
 :::
 
 ::: example ex:mixt-cube-sst (Lại là siêu lập phương)

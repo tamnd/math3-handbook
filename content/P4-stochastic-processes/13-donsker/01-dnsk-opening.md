@@ -12,6 +12,9 @@ $$ \widetilde{W}_n\big(\tfrac kn\big) = \frac{S_k}{\sigma \sqrt n} , \qquad k = 
 that is linear on each interval $[\frac{k-1}{n}, \frac kn]$. We call $\xi_k$ the steps and $S$ the walk.
 :::
 
+::: lean def:dnsk-rescaled-walk
+:::
+
 The time shrinks by the factor $n$ and the height by $\sigma \sqrt n$. So $\widetilde{W}_n(1)$ has the variance $1$ for every $n$, and the central limit theorem says that its law tends to $N(0, 1)$.
 
 ::: algorithm alg:dnsk-rescale (Rescaling a walk)
@@ -29,6 +32,9 @@ func Rescale(steps []float64, sigma float64) []float64 {
     return w
 }
 ```
+:::
+
+::: lean alg:dnsk-rescale
 :::
 
 ## Two questions about the path

@@ -52,6 +52,9 @@ Write $a = k - 1$. The integer $t^2 - na$ is at least 1, so $1 \le r \le na$. Fr
 $$ N_k(D) > \frac{(rt)^2}{2a} \ge \frac{r \cdot na(r + 1)}{2a} = \frac{nr(r + 1)}{2} . $$
 :::
 
+::: lean prop:ldec-parameters
+:::
+
 ::: theorem thm:ldec-guruswami-sudan (Guruswami and Sudan) {lean="none: rests on prop:ldec-hasse-conditions"}
 Let $2 \le k \le n \le q$.
 

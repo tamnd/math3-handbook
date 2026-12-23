@@ -86,6 +86,9 @@ that is, if the mean of $T$ under $\hat\eta$ equals the sample mean of $T$.
 Up to a constant, $\ell_n(\eta) = \eta \sum_i T(x_i) - n A(\eta)$. By @prop:pest-expfam-moments, $A''(\eta) = \operatorname{Var}_\eta T \ge 0$, so $\ell_n'' = -nA'' \le 0$ and $\ell_n$ is concave. A concave differentiable function on an open interval has a maximum at $\hat\eta$ exactly when its derivative is 0 there, and $\ell_n'(\eta) = \sum_i T(x_i) - nA'(\eta)$. By @prop:pest-expfam-moments again, $A'(\eta) = E_\eta T$.
 :::
 
+::: lean prop:mle-expfam
+:::
+
 The equation $E_{\hat\eta} T = \bar T$ is the equation of the [[method-of-moments|method of moments]] for the statistic $T$. So in an exponential family, the MLE and the moment estimator based on $T$ agree. For the Poisson law, $T(x) = x$ and the equation is $\lambda = \bar x$. The equation may have no solution, as the next pitfall shows.
 
 ::: pitfall pit:mle-may-not-exist (The maximum may not exist)

@@ -1,7 +1,7 @@
 ---
 title: "Máy có lời sấm"
 source: content/F5-computability/10-arithmetical-hierarchy/03-ahier-oracles.md
-source_hash: "6d4ad49b"
+source_hash: "b4361b37"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Một phép quy dẫn nhiều-một hỏi một câu hỏi và trả về câu t
 Một **máy có lời sấm** là một máy thanh ghi với các lệnh của @def:rgm-program và thêm một lệnh nữa, $\mathrm{ask}(r, k)$. Các chương trình của nó là các chương trình có lời sấm. Mỗi lần chạy có một lời sấm, là một tập $A \subseteq \mathbb{N}$: $\mathrm{ask}(r, k)$ đi tới lệnh tiếp theo nếu $R_r \in A$, và nhảy tới lệnh $k$ nếu $R_r \notin A$.
 :::
 
+::: lean def:ahier-oracle
+:::
+
 Các chương trình có lời sấm được đánh số theo cách của @prop:rgm-numbering, với các số lệnh mới là $0$ cho halt, $3r + 1$ cho $\mathrm{inc}(r)$, $3 \pi(r, k) + 2$ cho $\mathrm{dec}(r, k)$ và $3 \pi(r, k) + 3$ cho $\mathrm{ask}(r, k)$. Chương trình có lời sấm $e$ với lời sấm $A$ tính một hàm bộ phận $\varphi^A_e$, có miền xác định $W^A_e$. Một tập là tính được trong $A$ nếu hàm chỉ thị của nó là một $\varphi^A_e$ nào đó, và c.e. trong $A$ nếu nó là một $W^A_e$ nào đó.
 
 ::: definition def:ahier-turing-reducible (Phép quy Turing)
 Một tập $B$ là **khả quy Turing** về $A$, viết $B \le_T A$, nếu $B$ tính được trong $A$. Một chương trình có lời sấm tính $\chi_B$ với lời sấm $A$ là một **phép quy Turing**. Ta viết $A \equiv_T B$ nếu $A \le_T B$ và $B \le_T A$, và $A <_T B$ nếu $A \le_T B$ nhưng không có $B \le_T A$.
+:::
+
+::: lean def:ahier-turing-reducible
 :::
 
 Chương trình `NextIn` là $\mathrm{ask}(1, 5), \mathrm{dec}(1, 7), \mathrm{inc}(0), \mathrm{dec}(2, 2), \mathrm{inc}(1), \mathrm{dec}(2, 1)$. Thanh ghi $2$ luôn bằng $0$, nên $\mathrm{dec}(2, k)$ là một lệnh nhảy tới $k$. Các lệnh $1$, $5$ và $6$ tăng $x$ lên cho tới khi lời sấm trả lời có, và các lệnh $2$ tới $4$ chuyển $R_1$ vào $R_0$. Vậy `NextIn` cho đầu ra là số $y \ge x$ nhỏ nhất thuộc tập lời sấm (@fig:ahier-oracle).
@@ -66,6 +72,9 @@ Lấy $\sigma$ dài hơn mọi số được hỏi trong lần chạy. Với ph�
 1. Chương trình $\mathrm{ask}(1, 3)$, $\mathrm{inc}(0)$, halt tính $\chi_A$ với lời sấm $A$. Với tính bắc cầu, cho $P$ tính $\chi_A$ với lời sấm $B$, và $Q$ tính $\chi_B$ với lời sấm $C$. Trong $P$, thay mỗi $\mathrm{ask}(r, k)$ bằng một lời gọi $Q$ trên $R_r$: với đầu ra $1$ thì đi tiếp, với $0$ thì nhảy tới $k$. Các macro (@prop:rgm-macro) được khai triển như trước.
 2. Tính $f(x)$ rồi hỏi về nó; một tập quyết định được không cần câu hỏi nào; với $\overline{A}$, đổi chỗ các câu trả lời.
 3. Như ở phần 1, với $P$ dừng đúng trên $A$.
+:::
+
+::: lean prop:ahier-preorder
 :::
 
 ## Tương đối hóa

@@ -10,6 +10,9 @@ $$ \sum_{x \in S} \lambda(x) \, P(x, y) = \lambda(y) \quad \text{for each } y \i
 In the row form this is $\lambda P = \lambda$.
 :::
 
+::: lean def:cmc-invariant-measure
+:::
+
 The sum in @eq:cmc-invariant has terms in $[0, \infty)$, so it has a value in $[0, \infty]$ for each $\lambda$, and the condition asks that the value is $\lambda(y)$. An invariant measure with $\sum_x \lambda(x) = 1$ is a stationary law (@def:stationary-distribution). If $\sum_x \lambda(x)$ is finite, then $\lambda / \sum_x \lambda(x)$ is a stationary law. If the sum is infinite, no multiple of $\lambda$ is a law. Induction on $n$ gives $\lambda P^n = \lambda$ for each $n$.
 
 Fix a state $x$, and let $\tau_x^+$ be its first return time (@def:cmc-return-time). The excursion measure of $x$ counts the visits to each state in the first excursion from $x$:
@@ -82,6 +85,9 @@ Let $0 < p < 1$ with $p \ne \frac12$, and let $q = 1 - p$. The walk on $\mathbb{
 
 ::: proof
 Write $X_n = X_0 + \xi_1 + \cdots + \xi_n$ with i.i.d. steps $\xi_k = \pm 1$ of the mean $p - q \ne 0$. By the strong law (@thm:slaw-kolmogorov), $X_n / n \to p - q$ almost surely. So $\lvert X_n \rvert \to \infty$, and the walk visits $0$ finitely often. By @prop:markov-returns-geometric, the state $0$ is transient, and so is each state. At $y$ the sum in @eq:cmc-invariant is $\lambda(y - 1) p + \lambda(y + 1) q$. For $\lambda_1$ it is $p + q = 1$. For $\lambda_2$ it is $(p/q)^{y} (q + p) = (p/q)^y$. The ratio $\lambda_2 / \lambda_1$ is not constant, since $p \ne q$.
+:::
+
+::: lean prop:cmc-transient-invariant
 :::
 
 For $p = \frac12$ the two measures agree, and the walk is recurrent (@thm:polya-recurrence). By @thm:cmc-invariant-measure the counting measure is then its only invariant measure up to a factor, and $\mu_0(y) = 1$ for each $y$. An excursion of the simple random walk from $0$ visits each state $y$ once on average, however far $y$ is.

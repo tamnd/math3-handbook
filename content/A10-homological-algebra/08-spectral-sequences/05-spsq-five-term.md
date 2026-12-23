@@ -8,7 +8,7 @@ of a differential $d_r$, if from page $r$ on no other differential at its two en
 
 ## Five terms
 
-::: theorem thm:spsq-five-term (Five-term exact sequence)
+::: theorem thm:spsq-five-term (Five-term exact sequence) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 Let $E_2^{p,q} \Rightarrow H^{p+q}$ be in the first quadrant. The sequence
 $$ 0 \to E_2^{1,0} \to H^1 \to E_2^{0,1} \xrightarrow{\ d_2\ } E_2^{2,0} \to H^2 $$ {#eq:spsq-five-term}
 is exact. The morphisms other than $d_2$ are edge morphisms.
@@ -28,7 +28,7 @@ The low corner of page $2$. The total degree $1$ has two places, and $d_2$ is th
 
 ## Two rows
 
-::: proposition prop:spsq-two-rows (Two rows)
+::: proposition prop:spsq-two-rows (Two rows) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 Let $E_2^{p,q} \Rightarrow H^{p+q}$ be in the first quadrant, and let $s \geq 1$ be such that $E_2^{p,q} = 0$ for $q \notin \{0, s\}$. Then there is a long exact sequence
 $$ \cdots \to E_2^{n,0} \to H^n \to E_2^{n-s,s} \xrightarrow{\ d_{s+1}\ } E_2^{n+1,0} \to H^{n+1} \to \cdots . $$ {#eq:spsq-two-rows}
 :::
@@ -57,7 +57,7 @@ So a known limit, here $0$ in all positive degrees, forces the differentials.
 
 ## Two columns, and a count
 
-::: proposition prop:spsq-two-columns (Two columns)
+::: proposition prop:spsq-two-columns (Two columns) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 Let $E_2^{p,q} \Rightarrow H^{p+q}$ be a spectral sequence with $E_2^{p,q} = 0$ for $p \notin \{0, 1\}$. For all $n$ there is an exact sequence
 $$ 0 \to E_2^{1,n-1} \to H^n \to E_2^{0,n} \to 0 . $$ {#eq:spsq-two-columns}
 :::

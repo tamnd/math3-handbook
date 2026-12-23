@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Newton trong $\mathbb{R}^n$
 source: content/N2-multivariable-calculus/08-inverse-implicit/07-inv-newton.md
-source_hash: "100fb4fe"
+source_hash: "99d9d44f"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,6 +100,9 @@ $$ \mathbf{x}_{k+1} - \mathbf{p} = \mathbf{x}_k - \mathbf{p} - M^{-1}\big(\mathb
 Để chặn dấu ngoặc lớn, đặt $\mathbf{G}(\mathbf{x}) = \mathbf{F}(\mathbf{x}) - M\mathbf{x}$. Dấu ngoặc bằng $-\big(\mathbf{G}(\mathbf{x}_k) - \mathbf{G}(\mathbf{p})\big)$. Ma trận Jacobi của $\mathbf{G}$ là $D\mathbf{F}(\mathbf{x}) - D\mathbf{F}(\mathbf{x}_k)$. Trên đoạn $[\mathbf{p}, \mathbf{x}_k]$, đoạn này nằm trong quả cầu, chuẩn của nó không quá $\gamma \lVert \mathbf{x} - \mathbf{x}_k \rVert \le \gamma e_k$. Bất đẳng thức giá trị trung bình (@thm:mean-value-inequality) cho $\lVert \mathbf{G}(\mathbf{x}_k) - \mathbf{G}(\mathbf{p}) \rVert \le \gamma e_k \cdot e_k$. Vậy
 $$ e_{k+1} \le \lVert M^{-1} \rVert \, \gamma e_k^2 \le \beta\gamma e_k^2 = K e_k^2 . $$
 Vì $e_k \le \rho \le 1/(2K)$, điều này cho $e_{k+1} \le (K e_k) e_k \le \tfrac12 e_k$, nên $\mathbf{x}_{k+1}$ cũng nằm trong $\bar B(\mathbf{p}, \rho)$. Theo quy nạp, mọi điểm lặp đều nằm trong quả cầu này, @eq:inv-newton-quadratic đúng với mọi $k$, và $e_k \le 2^{-k} e_0 \to 0$.
+:::
+
+::: lean thm:newton-rn
 :::
 
 Nếu $\mathbf{F}$ thuộc lớp $C^2$ và $D\mathbf{F}(\mathbf{p})$ khả nghịch, thì có các số $r$, $\beta$ và $\gamma$ như trong định lý. Các đạo hàm cấp hai bị chặn trên một quả cầu đóng nhỏ, điều này cho $\gamma$ theo bất đẳng thức giá trị trung bình áp dụng cho các phần tử của $D\mathbf{F}$. Cận $\beta$ đến từ lập luận của Bước 4 trong chứng minh của @thm:inverse-function: ở nơi $\lVert D\mathbf{F}(\mathbf{p})^{-1} \rVert \, \lVert D\mathbf{F}(\mathbf{x}) - D\mathbf{F}(\mathbf{p}) \rVert \le \tfrac12$, ma trận $D\mathbf{F}(\mathbf{x})$ khả nghịch, và $\lVert D\mathbf{F}(\mathbf{x})^{-1} \rVert \le 2 \lVert D\mathbf{F}(\mathbf{p})^{-1} \rVert$ (@exr:inv-perturbation). Vậy phương pháp Newton hội tụ bậc hai từ mọi điểm xuất phát đủ gần một nghiệm mà tại đó ma trận Jacobi khả nghịch. Trong N1, @thm:newton-quadratic nói điều tương tự cho một phương trình.

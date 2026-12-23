@@ -3,8 +3,8 @@
 
 # The formal source: the commit of math3-lean that lean/book.json comes from.
 lean_repo: tamnd/math3-lean
-lean_commit: bbf27695119a6eed4859c53e9ff367edeb9c89b6  # a full commit hash of main of math3-lean
-lean_tag: v0.2.26                # the tag of math3-lean at that commit, when there is one
+lean_commit: b1bdb5d1cb4cc7af08705ffe59adedfb0350bb3f  # a full commit hash of main of math3-lean
+lean_tag: v0.2.27                # the tag of math3-lean at that commit, when there is one
 mathlib_tag: v4.36.0
 lean_toolchain: leanprover/lean4:v4.36.0
 

@@ -85,6 +85,9 @@ For finite categories the laws are a finite test. The package `functors` stores 
 7. return "a functor"
 :::
 
+::: lean alg:fnt-check
+:::
+
 ```go file=examples/F6/functors/functors.go region=fcheck
 for f := range C.Src {
     if D.Src[F.Mor[f]] != F.Ob[C.Src[f]] || D.Tgt[F.Mor[f]] != F.Ob[C.Tgt[f]] {

@@ -8,6 +8,9 @@ A compiler, an optimizer and a program that inserts a counter into a program are
 For every total computable $f \colon \mathbb{N} \to \mathbb{N}$ there is an $e$ with $\varphi_{f(e)} = \varphi_e$.
 :::
 
+::: lean thm:cenum-recursion
+:::
+
 Such an $e$ is a *fixed point* of $f$. It is a fixed point of functions, not of numbers: $f(e) = e + 1$ has no fixed number, but each of its fixed points $e$ has $P_e$ and $P_{e + 1}$ with the same function.
 
 ::: proof
@@ -64,6 +67,9 @@ For every total computable $f \colon \mathbb{N}^2 \to \mathbb{N}$ there is a tot
 
 ::: proof
 Let $P_b$ on $(y, x)$ output $f(d(x), y)$, and let $v(y) = s^1_1(b, y)$. Then $v(y)$ is an index of $x \mapsto f(d(x), y)$. Let $n(y) = d(v(y))$. By @eq:cenum-d, $\varphi_{n(y)} = \varphi_{\varphi_{v(y)}(v(y))} = \varphi_{f(n(y), y)}$.
+:::
+
+::: lean prop:cenum-parameters
 :::
 
 Kleene's paper has another form: for every partial computable $\psi(z, x)$ there is an $e$ with $\varphi_e(x) \simeq \psi(e, x)$ (@exr:cenum-kleene1938). Mathlib has it as `Nat.Partrec.Code.fixed_point₂`. It lets a program refer to its own index. To define a program, one may write "on $x$, let $e$ be my own number, and then ..." and the theorem supplies the $e$.

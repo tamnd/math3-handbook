@@ -1,7 +1,7 @@
 ---
 title: "Một bộ lọc phải làm gì"
 source: content/C6-signal-processing/04-filters/01-fltr-opening.md
-source_hash: "65a58be9"
+source_hash: "43b87390"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Không có bộ lọc nào với hữu hạn hệ số có độ lợi $1$ trên
 Cho $0 < \omega_p < \omega_s < \pi$ và $\delta_p, \delta_s > 0$. Một bộ lọc với đáp ứng xung thực $h \in \ell^1$ đáp ứng yêu cầu này nếu
 $$ \big\lvert \lvert \hat h(\omega) \rvert - 1 \big\rvert \le \delta_p \ \text{ với } 0 \le \omega \le \omega_p , \qquad \lvert \hat h(\omega) \rvert \le \delta_s \ \text{ với } \omega_s \le \omega \le \pi . $$ {#eq:fltr-specification}
 Khoảng $[0, \omega_p]$ là **dải thông**, $[\omega_s, \pi]$ là [dải chắn]{.idx}, và $(\omega_p, \omega_s)$ là [dải chuyển tiếp]{.idx}. Một bộ lọc cho các tần số thấp đi qua và chặn các tần số cao là một **bộ lọc thông thấp**.
+:::
+
+::: lean def:fltr-specification
 :::
 
 Với $h$ thực, độ lợi là hàm chẵn, nên khoảng $[0, \pi]$ nói lên tất cả. Trong dải chuyển tiếp ta không đòi hỏi gì (@fig:fltr-specification).

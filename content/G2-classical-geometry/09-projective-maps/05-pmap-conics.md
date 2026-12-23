@@ -8,6 +8,9 @@ In the affine plane, the ellipse, the parabola and the hyperbola are three kinds
 Let $S$ be an invertible symmetric $3 \times 3$ matrix over $F$. The set $C_S = \{[x] \in \mathbf{P}^2(F) : x^{\mathsf T} S x = 0\}$ is a **projective conic** if it is not empty. We call $S$ a matrix of the conic.
 :::
 
+::: lean def:pmap-projective-conic
+:::
+
 The condition $x^{\mathsf T} S x = 0$ does not depend on the choice of $x$ in its class, because $(\lambda x)^{\mathsf T} S (\lambda x) = \lambda^2 x^{\mathsf T} S x$. The matrices $S$ and $\lambda S$ give the same conic. The real matrix $\operatorname{diag}(1, 1, -1)$ gives the circle $x^2 + y^2 = z^2$, which in the chart $z = 1$ is the unit circle.
 
 A projective transformation $[A]$ maps $C_S$ to a conic. Indeed $y = Ax$ gives $x^{\mathsf T} S x = y^{\mathsf T} S' y$ with $S' = A^{-\mathsf T} S A^{-1}$, so $[A](C_S) = C_{S'}$. The matrix $S'$ is again symmetric and invertible.

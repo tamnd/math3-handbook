@@ -1,7 +1,7 @@
 ---
 title: "Tổn thất và ước lượng Bayes"
 source: content/P2-statistics/07-bayesian-inference/05-conj-decision.md
-source_hash: "ceaf212f"
+source_hash: "cceba06a"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Chứng minh cho một cách làm chung. Để cực tiểu hóa rủi ro Bayes,
 
 ::: proposition prop:conj-posterior-median (Trung vị hậu nghiệm cho tổn thất tuyệt đối)
 Nếu $E|\theta| < \infty$, thì $\rho(a \mid x) = E(|\theta - a| \mid x)$ nhỏ nhất khi $a$ là một trung vị của hậu nghiệm. Vậy một trung vị hậu nghiệm là một ước lượng Bayes cho tổn thất tuyệt đối.
+:::
+
+::: lean prop:conj-posterior-median
 :::
 
 Chứng minh là @exr:conj-median. Với tổn thất $L(\theta, a) = 1$ khi $|\theta - a| > \varepsilon$, và bằng 0 trong trường hợp còn lại, giá trị ước lượng Bayes dần về mốt hậu nghiệm khi $\varepsilon \to 0$. Vậy ba đại lượng tóm tắt của @sec:conj-summaries là các câu trả lời cho ba hàm tổn thất.

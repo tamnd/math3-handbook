@@ -4,7 +4,7 @@ title: The derived functors of a composite
 
 ## The theorem
 
-::: theorem thm:grss-grothendieck (Grothendieck spectral sequence)
+::: theorem thm:grss-grothendieck (Grothendieck spectral sequence) {lean="none: Mathlib has no the Grothendieck spectral sequence"}
 Let $F\colon \mathcal{A} \to \mathcal{B}$ and $G\colon \mathcal{B} \to \mathcal{C}$ be left exact functors between abelian categories, and let $\mathcal{A}$ and $\mathcal{B}$ have enough injectives. Suppose that $F$ sends injective objects to $G$-acyclic objects. For each object $A$ of $\mathcal{A}$ there is a first quadrant spectral sequence
 $$ E_2^{p,q} = (R^pG)(R^qF(A)) \Rightarrow R^{p+q}(GF)(A) , $$ {#eq:grss-grothendieck}
 which is natural in $A$ from page $2$ on.
@@ -32,7 +32,7 @@ If $F$ is exact, only the row $q = 0$ is there, and $R^n(GF)(A) \cong (R^nG)(F(A
 
 ## Edges and five terms
 
-::: proposition prop:grss-edges (The low corner)
+::: proposition prop:grss-edges (The low corner) {lean="none: the statement uses the Grothendieck spectral sequence, which Mathlib does not have"}
 In the situation of @thm:grss-grothendieck let $F$ send injective objects to injective objects.
 
 1. The edge morphism $R^n(GF)(A) \to G(R^nF(A))$ is the map $H^n(GF(I)) \to G(H^n(F(I)))$ that sends the class of a cocycle $z \in G(Z^n(F(I)))$ to its image under $Z^n(F(I)) \to H^n(F(I))$.

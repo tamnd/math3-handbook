@@ -71,6 +71,9 @@ For a functor between finite categories, both properties are finite tests. Full 
 5. $F$ is an equivalence exactly when it is fully faithful and the search succeeds for every $y$
 :::
 
+::: lean alg:eqv-check
+:::
+
 ```go file=examples/F6/equiv/equiv.go region=check
 faithful, full := functors.FullFaithful(F)
 fullyFaithful = faithful && full

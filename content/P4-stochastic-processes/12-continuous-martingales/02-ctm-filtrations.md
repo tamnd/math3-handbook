@@ -10,16 +10,25 @@ Fix a probability space $(\Omega, \mathcal{F}, \mathbb{P})$. A filtration in con
 Put $\mathcal{F}_{t+} = \bigcap_{s > t} \mathcal{F}_s$. The filtration is a **right-continuous filtration** if $\mathcal{F}_{t+} = \mathcal{F}_t$ for all $t \ge 0$.
 :::
 
+::: lean def:ctm-right-continuous
+:::
+
 The family $(\mathcal{F}_{t+})$ is always right-continuous, since $\bigcap_{s > t} \mathcal{F}_{s+} = \mathcal{F}_{t+}$. The natural filtration $\mathcal{F}_t = \sigma(B_u : u \le t)$ of a Brownian motion is not. On the space of continuous paths take the event that $B$ is above $B_t$ at some time in each interval $(t, t + \varepsilon)$. It is in $\mathcal{F}_{t+}$, but the path up to $t$ does not decide it. Chapter 11 has the details.
 
 ::: definition def:ctm-usual-conditions (Usual conditions)
 Let $\mathcal{F}$ be complete. The filtration satisfies the **usual conditions** if it is right-continuous and $\mathcal{F}_0$ contains every subset of every event of probability $0$.
 :::
 
+::: lean def:ctm-usual-conditions
+:::
+
 Each filtration can be enlarged to one with the usual conditions. Complete $\mathcal{F}$, and let $\bar{\mathcal{F}}_t$ be the class of the sets that differ from a set of $\mathcal{F}_{t+}$ by a null set. If $A \in \bar{\mathcal{F}}_{t + 1/n}$ for all $n$, choose $A_n \in \mathcal{F}_{(t + 1/n)+}$ that differs from $A$ by a null set. Then $A$ differs by a null set from $\limsup_n A_n$, which is in $\mathcal{F}_{t+}$. So $\bar{\mathcal{F}}$ is right-continuous.
 
 ::: definition def:ctm-stopping-time (Stopping time in continuous time)
 A map $\tau \colon \Omega \to [0, \infty]$ is a stopping time for $(\mathcal{F}_t)$ if $\{\tau \le t\} \in \mathcal{F}_t$ for all $t \ge 0$. Its past $\mathcal{F}_\tau$ is the σ-algebra of the $A \in \mathcal{F}$ with $A \cap \{\tau \le t\} \in \mathcal{F}_t$ for all $t \ge 0$. For a stopping time $\tau$ of $(\mathcal{F}_{t+})$, its past in this larger filtration is written $\mathcal{F}_{\tau+}$.
+:::
+
+::: lean def:ctm-stopping-time
 :::
 
 Each stopping time for $(\mathcal{F}_t)$ is one for $(\mathcal{F}_{t+})$. The larger class has a simple test: $\tau$ is a stopping time for $(\mathcal{F}_{t+})$ if and only if $\{\tau < t\} \in \mathcal{F}_t$ for all $t > 0$. One direction is $\{\tau < t\} = \bigcup_n \{\tau \le t - \frac1n\}$, and the other is $\{\tau \le t\} = \bigcap_{n \ge m} \{\tau < t + \frac1n\}$ for each $m$. In the same way, $A \in \mathcal{F}_{\tau+}$ if and only if $A \cap \{\tau < t\} \in \mathcal{F}_t$ for all $t > 0$. As in discrete time, $\sigma \wedge \tau$ is a stopping time, and $\sigma \le \tau$ implies $\mathcal{F}_\sigma \subseteq \mathcal{F}_\tau$ and $\mathcal{F}_{\sigma+} \subseteq \mathcal{F}_{\tau+}$.
@@ -50,6 +59,9 @@ Let $\tau$ be a stopping time for $(\mathcal{F}_{t+})$. Let $\tau_n = 2^{-n} \bi
 Let $k = \lfloor 2^n t \rfloor$ and $r = k 2^{-n} \le t$. Then $\{\tau_n \le t\} = \{\tau < r\} \in \mathcal{F}_r$. For $A \in \mathcal{F}_{\tau+}$ also $A \cap \{\tau_n \le t\} = A \cap \{\tau < r\} \in \mathcal{F}_r$, so $A \in \mathcal{F}_{\tau_n}$. The bounds are clear, and a finer grid gives a smaller $\tau_n$. If $A$ is in all $\mathcal{F}_{\tau_n}$, then $A \cap \{\tau < t\} = \bigcup_n (A \cap \{\tau_n < t\}) \in \mathcal{F}_t$, so $A \in \mathcal{F}_{\tau+}$.
 :::
 
+::: lean lem:ctm-dyadic
+:::
+
 ::: figure fig:ctm-dyadic {fig=p4-ctm-dyadic width=1.0}
 A simulated path from numpy seed $89$, with the first time $\tau$ at the level $\frac12$ and the grid times $\tau_1 > \tau_2 > \tau_3 > \tau_4$ after it. At $\tau_n$ we know that $\tau$ is over. The last grid time before $\tau$ would need knowledge of the future.
 :::
@@ -60,10 +72,16 @@ If $X$ is adapted, all its paths are right-continuous and $\tau < \infty$, then 
 An adapted process $(M_t)_{t \ge 0}$ of integrable variables is a **martingale in continuous time** if $\mathbb{E}[M_t \mid \mathcal{F}_s] = M_s$ almost surely for all $s < t$. With $\ge$ in the place of $=$ it is a submartingale, and with $\le$ a supermartingale.
 :::
 
+::: lean def:ctm-martingale
+:::
+
 For the natural filtration of $B$ the processes $B_t$, $B_t^2 - t$ and $e^{\theta B_t - \theta^2 t/2}$ are martingales by @prop:brown-martingales. If $N_t$ counts the points of a Poisson process of rate $\lambda$ in $[0, t]$, then $N_t - \lambda t$ is a martingale for its natural filtration, since the increments are independent with the mean $0$. Its paths jump.
 
 ::: definition def:ctm-cadlag (Càdlàg path)
 A function on $[0, \infty)$ is a **càdlàg path** if it is right-continuous at each $t \ge 0$ and has a finite limit from the left at each $t > 0$.
+:::
+
+::: lean def:ctm-cadlag
 :::
 
 The word abbreviates the French "continue à droite, limite à gauche". The definition of a martingale says nothing about the paths, and this matters.

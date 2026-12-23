@@ -18,6 +18,9 @@ Let $\eta > 0$ be a unit, and let $\varepsilon^k \leq \eta < \varepsilon^{k + 1}
 By @eq:qfld-integers the units $> 1$ are the numbers $(x + y\sqrt d)/2$ with $x, y \geq 1$ and $x^2 - dy^2 = \pm 4$. The parity condition holds, since $x^2 \equiv dy^2 \pmod 4$. Let $\varepsilon^k = (x_k + y_k\sqrt d)/2$. Then $y_{k+1} = (x_1y_k + y_1x_k)/2$. For $x_1 \geq 2$ this gives $y_{k+1} > y_k$, so $\varepsilon$ has the least $y$. If $x_1 = 1$, then $dy_1^2 = 5$, so $d = 5$ and $\varepsilon = (1 + \sqrt 5)/2$. If $dy^2 + 4$ and $dy^2 - 4$ are both squares, they differ by $8$, so they are $9$ and $1$, and $d = 5$ again.
 :::
 
+::: lean prop:qfld-units
+:::
+
 This is more than @thm:pell-all-solutions, which treats only the norm $1$ and only $\mathbb{Z}[\sqrt d]$. We call $\varepsilon$ the *fundamental unit* of $K$. For $d = 5, 8, 12, 13$ it is
 $$ \frac{1 + \sqrt 5}{2}, \qquad 1 + \sqrt 2, \qquad 2 + \sqrt 3, \qquad \frac{3 + \sqrt{13}}{2}, $$
 with the norms $-1, -1, 1, -1$. For $d = 40$ it is $3 + \sqrt{10}$ with norm $-1$. For $d = 61$ it is $\varepsilon = (39 + 5\sqrt{61})/2$ with norm $-1$. Here $\varepsilon^3 = 29718 + 3805\sqrt{61}$ is the first power in $\mathbb{Z}[\sqrt{61}]$.

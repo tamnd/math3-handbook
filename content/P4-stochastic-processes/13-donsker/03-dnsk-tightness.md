@@ -21,6 +21,9 @@ Let $\mu_1, \mu_2, \ldots$ be laws on $C[0, 1]$. They have a uniformly small mod
 $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \mu_n\{x : \omega_x(\delta) \ge \varepsilon\} = 0 . $$ {#eq:dnsk-small-modulus}
 :::
 
+::: lean def:dnsk-modulus-tight
+:::
+
 ::: theorem thm:dnsk-tightness (Tightness in $C[0, 1]$) {lean="none: the proof joins the Arzelà-Ascoli theorem with a long estimate on the modulus of continuity, which is not in Lean yet"}
 A sequence $(\mu_n)$ of laws on $C[0, 1]$ is [[tight-family|tight]] if and only if
 
@@ -54,6 +57,9 @@ $$ \omega_x(\delta) \le 3 \max_{1 \le j \le r} \ \max_{t_{j-1} \le s \le t_j} \l
 ::: proof
 Let $m$ be the double maximum, and let $s < t \le s + \delta$. If $s$ and $t$ lie in one block, then $\lvert x(s) - x(t) \rvert \le 2m$. If not, they lie in neighbouring blocks, $t_{j-1} \le s \le t_j \le t$, since a whole block strictly between them would have at least the length $\delta$. Then
 $$ \lvert x(s) - x(t) \rvert \le \lvert x(s) - x(t_{j-1}) \rvert + \lvert x(t_{j-1}) - x(t_j) \rvert + \lvert x(t_j) - x(t) \rvert \le 3m . $$
+:::
+
+::: lean lem:dnsk-blocks
 :::
 
 The last block may be shorter than $\delta$. For laws, the lemma and the union bound give

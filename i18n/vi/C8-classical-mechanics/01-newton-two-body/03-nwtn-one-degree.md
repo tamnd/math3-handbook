@@ -1,7 +1,7 @@
 ---
 title: "Một bậc tự do"
 source: content/C8-classical-mechanics/01-newton-two-body/03-nwtn-one-degree.md
-source_hash: "a48b52ff"
+source_hash: "be147ab2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ T = \sqrt{2m} \int_a^b \frac{dx}{\sqrt{E - U(x)}} . $$ {#eq:nwtn-period}
 ::: proof
 Với $V = U/m$ và $e = E/m$, các giả thiết của @prop:phpl-period đúng. Vậy chuyển động tuần hoàn với chu kỳ
 $$ T = 2 \int_a^b \frac{dx}{\sqrt{2(e - V(x))}} = 2 \int_a^b \frac{\sqrt{m} \, dx}{\sqrt{2(E - U(x))}} = \sqrt{2m} \int_a^b \frac{dx}{\sqrt{E - U(x)}} . $$
+:::
+
+::: lean prop:nwtn-period
 :::
 
 ## Con lắc
@@ -46,6 +49,9 @@ Dao động của @eq:nwtn-pendulum với biên độ $0 < A < \pi$ có chu kỳ
 Dao động có $E = -\cos A$, quay lại tại $\pm A$, và $U'(\pm A) = \pm\sin A \ne 0$. Theo @prop:nwtn-period với $m = 1$ và tính đối xứng của $U$,
 $$ T(A) = 2\sqrt{2} \int_0^A \frac{dq}{\sqrt{\cos q - \cos A}} . $$
 Đặt $k = \sin(A/2)$. Khi đó $\cos q - \cos A = 2(k^2 - \sin^2(q/2))$. Đổi biến $\sin(q/2) = k \sin\varphi$ với $0 \le \varphi \le \pi/2$. Khi đó $\cos q - \cos A = 2k^2 \cos^2\varphi$ và $\frac12 \cos(q/2) \, dq = k \cos\varphi \, d\varphi$, với $\cos(q/2) = \sqrt{1 - k^2 \sin^2 \varphi}$. Vậy biểu thức dưới dấu tích phân trở thành $\sqrt2 \, d\varphi / \sqrt{1 - k^2\sin^2\varphi}$, và $T(A) = 4K(k)$. Các con số đến từ đoạn văn tiếp theo.
+:::
+
+::: lean prop:nwtn-pendulum-period
 :::
 
 Đây là @eq:phpl-pendulum-period của N4. Các con số đến từ công thức hình thang cho @eq:nwtn-k với $400$ bước bằng nhau, và $200$ bước cho cùng các chữ số được in. Một phương pháp nhanh hơn dùng trung bình cộng-nhân $M$: $K(\sin(A/2)) = \pi / (2 M(1, \cos(A/2)))$. Đây là một định lý của Gauss, và một phép kiểm thử của gói Go so sánh hai phương pháp. Với mỗi biên độ đến $3$, năm bước lấy trung bình cho đủ độ chính xác kép. Hàm Go `PendulumPeriod` tính $T$ theo cách này.

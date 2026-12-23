@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/01-lti-systems/exercises.md
-source_hash: "552644b1"
+source_hash: "206384f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,6 +96,9 @@ import Mathlib
 theorem ltis_energy_half : ∑' n : ℕ, ((1 / 2 : ℝ) ^ n) ^ 2 = 4 / 3 := by
   sorry
 ```
+:::
+
+::: lean exr:ltis-lean-energy
 :::
 
 ## Cùng trao đổi

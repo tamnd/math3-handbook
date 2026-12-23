@@ -1,7 +1,7 @@
 ---
 title: "Không phải hàm Lipschitz nào cũng tập trung"
 source: content/P8-high-dimensional-probability/04-convex-distance/01-tcd-opening.md
-source_hash: "32ffb8ec"
+source_hash: "a744d2cd"
 translator: agent
 reviewed_by: ""
 ---

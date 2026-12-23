@@ -1,7 +1,7 @@
 ---
 title: "Tích chập của dãy"
 source: content/C6-signal-processing/01-lti-systems/03-ltis-convolution.md
-source_hash: "d390edef"
+source_hash: "4d67edbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Cho $x$ và $h$ là các tín hiệu sao cho $\sum_k \lvert x[k]\, h[n-k] \rvert < \infty$ với mọi $n \in \mathbb{Z}$. **Tích chập của dãy** $x$ và dãy $h$ là tín hiệu
 $$ (x * h)[n] = \sum_{k \in \mathbb{Z}} x[k]\, h[n-k] . $$ {#eq:ltis-convolution}
 Nếu điều kiện không đúng với một $n$ nào đó, ta nói $x * h$ không tồn tại.
+:::
+
+::: lean def:ltis-convolution
 :::
 
 Một hệ có dạng $x \mapsto x * h$ gọi là một [bộ lọc]{.idx}, và $h$ là đáp ứng xung của nó. Một bộ lọc là LTI trên mọi không gian tín hiệu mà trên đó các tổng hội tụ.
@@ -46,6 +49,9 @@ Cho $1 \le p \le \infty$, $g, h \in \ell^1$ và $x \in \ell^p$.
 (d) Theo (a) với $p = 1$, $g * h \in \ell^1$. Với mỗi $n$, cả hai vế là tổng kép $\sum_{j, k} g[j]\, h[k]\, x[n-j-k]$, cộng theo hai thứ tự khác nhau. Tổng các giá trị tuyệt đối không quá $\lVert g \rVert_1 \lVert h \rVert_1 \lVert x \rVert_\infty$. Vậy @thm:fub-fubini cho độ đo đếm cho phép dùng cả hai thứ tự.
 :::
 
+::: lean prop:ltis-convolution-rules
+:::
+
 Phần (a) là @prop:lsp-young-convolution viết cho tổng. Theo (d), hai bộ lọc nối tiếp nhau là một bộ lọc với đáp ứng xung $g * h$, và theo (b) thứ tự của chúng không quan trọng.
 
 ::: pitfall pit:ltis-associativity (Ba tín hiệu không có tính kết hợp)
@@ -58,6 +64,9 @@ Trung bình cộng của ba số kề nhau cần mẫu $x[n+1]$ tại thời đi
 
 ::: definition def:ltis-causal (Hệ nhân quả, đáp ứng hữu hạn và vô hạn)
 Một **hệ nhân quả** là một hệ $T$ sao cho với mỗi $n$, $(Tx)[n] = (Tz)[n]$ mỗi khi $x[k] = z[k]$ với mọi $k \le n$. Một bộ lọc có **đáp ứng xung hữu hạn** (FIR) nếu $h$ của nó là một tín hiệu hữu hạn, và có **đáp ứng xung vô hạn** (IIR) trong trường hợp còn lại. Các số $h[k]$ của một bộ lọc FIR là các [hệ số]{.idx} của nó.
+:::
+
+::: lean def:ltis-causal
 :::
 
 Một bộ lọc là nhân quả khi và chỉ khi $h[n] = 0$ với mọi $n < 0$. Khi đó chỉ các $k \le n$ góp phần vào @eq:ltis-convolution. Ngược lại, với $n < 0$ các tín hiệu $\delta$ và $0$ trùng nhau tại mọi thời điểm $k \le n$, nên một hệ nhân quả có $h[n] = 0$. Một bộ lọc FIR nhân quả [bậc]{.idx} $M$ có $M + 1$ hệ số $h[0], \dots, h[M]$. Mọi bộ lọc FIR trở thành nhân quả khi ta làm trễ nó đủ nhiều: $\frac13(x[n] + x[n-1] + x[n-2])$ là trung bình cộng của ba số, muộn hơn một bước.

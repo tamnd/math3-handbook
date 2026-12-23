@@ -39,6 +39,9 @@ Two lines are parallel when they have no common point. The fifth postulate speak
 **Playfair's axiom** states: for each line $\ell$ and each point $P$ not on $\ell$, there is at most one line through $P$ that is parallel to $\ell$.
 :::
 
+::: lean def:hax-playfair
+:::
+
 The axiom asks for at most one parallel. Euclid proves in Proposition I.31, without the fifth postulate, that at least one parallel exists. We prove this from Hilbert's axioms in @prop:hax-alternate-angles. So in Euclid's plane there is exactly one parallel through $P$. In @sec:hax-neutral we prove that, when the other axioms hold, Playfair's axiom is equivalent to the statement that the angle sum of each triangle is $180^\circ$. The fifth postulate is equivalent to Playfair's axiom in the same setting [@hartshorne2000, Chapter 2].
 
 ::: check chk:hax-euclid

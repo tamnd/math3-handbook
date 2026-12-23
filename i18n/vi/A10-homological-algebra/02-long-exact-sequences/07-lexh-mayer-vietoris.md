@@ -1,7 +1,7 @@
 ---
 title: "Mayer-Vietoris và các giới hạn"
 source: content/A10-homological-algebra/02-long-exact-sequences/07-lexh-mayer-vietoris.md
-source_hash: "c695502e"
+source_hash: "ec473c4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 Cho $f\colon B \to D$ và $g\colon C \to D$ là hai cấu xạ phức, và xét tích thớ $P$ với $p\colon P \to B$ và $q\colon P \to C$ (@def:lim-pullback). Nó được tính ở từng bậc, là hạt nhân của
 $$ (f, -g)\colon B \oplus C \to D, \qquad (b, c) \mapsto fb - gc . $$ {#eq:lexh-difference}
 
-::: proposition prop:lexh-mayer-vietoris (Dãy Mayer-Vietoris)
+::: proposition prop:lexh-mayer-vietoris (Dãy Mayer-Vietoris) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho hình vuông với $p\colon P \to B$, $q\colon P \to C$, $f\colon B \to D$ và $g\colon C \to D$ là một hình vuông tích thớ các phức trong một phạm trù abel, và cho @eq:lexh-difference là toàn cấu.
 
 1. Có một dãy khớp dài
@@ -42,7 +42,7 @@ Hạt nhân của ánh xạ ở giữa được sinh bởi $v_2 - v_0$, nên $H_
 
 Hai đơn cấu phức $A \to B \to C$ có ba thương. Vậy ta có bốn dãy khớp ngắn và bốn dãy khớp dài. Mỗi họ trong sáu họ nhóm xuất hiện trong hai dãy.
 
-::: proposition prop:lexh-triple (Dãy của một bộ ba)
+::: proposition prop:lexh-triple (Dãy của một bộ ba) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A \to B \to C$ là các đơn cấu phức trong một phạm trù abel.
 
 1. Dãy $0 \to B/A \to C/A \to C/B \to 0$ là khớp. Cấu xạ nối $H^i(C/B) \to H^{i+1}(B/A)$ của nó là hợp thành của cấu xạ nối $H^i(C/B) \to H^{i+1}(B)$ và cấu xạ $H^{i+1}(B) \to H^{i+1}(B/A)$.
@@ -61,7 +61,7 @@ Bện trở lại trong Chương 11 dưới dạng tiên đề bát diện, tron
 
 Cho $J$ là một [[filtered-category|phạm trù lọc]] nhỏ (@def:lim-filtered) và cho $j \mapsto C_j$ là một hàm tử từ $J$ đến các phức các môđun trên một vành $R$. Đối giới hạn được lấy ở từng bậc.
 
-::: proposition prop:lexh-filtered (Đối đồng điều và đối giới hạn lọc)
+::: proposition prop:lexh-filtered (Đối đồng điều và đối giới hạn lọc) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $J$ là một phạm trù lọc nhỏ và $R$ là một vành.
 
 1. Nếu $A_j \to B_j \to C_j$ là một dãy khớp các $R$-môđun với mọi $j$, tự nhiên theo $j$, thì $\operatorname{colim} A_j \to \operatorname{colim} B_j \to \operatorname{colim} C_j$ là khớp.

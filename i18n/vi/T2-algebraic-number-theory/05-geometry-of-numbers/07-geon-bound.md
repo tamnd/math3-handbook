@@ -1,7 +1,7 @@
 ---
 title: "Cận Minkowski"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/07-geon-bound.md
-source_hash: "2f91c879"
+source_hash: "007bec12"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ t^n = n!\,\Bigl( \frac4\pi \Bigr)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operat
 Vật này compact, lồi và đối xứng. Theo @cor:geon-compact, nó chứa $j_K(\alpha)$ với một $\alpha \neq 0$ nào đó trong $\mathfrak{a}$. Theo @eq:geon-norm và phần 2 của @lem:geon-volume, $\lvert\operatorname{N}(\alpha)\rvert \leq (t/n)^n = t^n/n^n$, và đây là $M_K\operatorname{N}\mathfrak{a}$.
 :::
 
+::: lean thm:geon-small-element
+:::
+
 Thương $\lvert\operatorname{N}(\alpha)\rvert/\operatorname{N}\mathfrak{a}$ là một số nguyên dương. Vậy định lý nói rằng ta có thể làm cho số nguyên này nhiều nhất là $\lfloor M_K \rfloor$, với một cận cho mọi iđêan của $K$. Đây là điều Chương 6 cần cho nhóm lớp.
 
 ::: algorithm alg:geon-bound (Cận Minkowski)
@@ -44,6 +47,9 @@ func Bound(n, r2 int, d int64) float64 {
     return m
 }
 ```
+:::
+
+::: lean alg:geon-bound
 :::
 
 | $K$ | $n$ | $r_2$ | $d_K$ | $M_K$ |
@@ -76,6 +82,9 @@ Cho $v, w$ là một cơ sở của một dàn $\Lambda$ trong $\mathbb{C} = \ma
 Cho $a, b$ là các số nguyên, không đồng thời bằng $0$. Khi đó
 $$ \lvert av + bw \rvert^2 = a^2\lvert v \rvert^2 + 2ab\operatorname{Re}(v\bar w) + b^2\lvert w \rvert^2 \geq (a^2 - \lvert ab \rvert + b^2)\lvert v \rvert^2 , $$
 và $a^2 - \lvert ab \rvert + b^2$ là một số nguyên dương, vì nó ít nhất là $\frac12(a^2 + b^2) > 0$.
+:::
+
+::: lean lem:geon-reduced
 :::
 
 ::: algorithm alg:geon-short (Một phần tử ngắn nhất của một iđêan) {lean="none: đầu vào là dạng chuẩn Hermite của một iđêan, mà Mathlib không có"}
@@ -128,6 +137,9 @@ $$ \frac{a_{n+1}}{a_n} = \frac\pi4\Bigl( 1 + \frac1n \Bigr)^{2n} \geq \frac\pi4 
 vì $(1 + \frac1n)^n \geq 1 + n \cdot \frac1n = 2$. Vậy $a_n \geq \frac\pi4\pi^{n-1} = \frac{\pi^n}{4}$.
 
 Với $n \geq 2$, số này ít nhất là $\frac{\pi^2}{4} = 2.46\ldots > 1$. Vậy $d_K \neq \pm1$, và một số nguyên tố $p$ nào đó chia hết $d_K$. Theo @thm:ramk-discriminant, nó phân nhánh trong $K$.
+:::
+
+::: lean thm:geon-ramified-prime
 :::
 
 Vậy $\mathbb{Q}$ không có mở rộng không phân nhánh nào ngoài chính nó. Lý do là hình học. Nếu $\lvert d_K \rvert$ bằng $1$ với một $n \geq 2$ nào đó thì dàn $j_K(\mathcal{O}_K)$ sẽ có đối thể tích nhỏ đến mức một số nguyên của $K$ khác $0$ có chuẩn nằm giữa $-1$ và $1$.

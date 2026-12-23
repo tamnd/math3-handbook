@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi của một bản ghi"
 source: content/C6-signal-processing/06-time-frequency/03-tfrq-discrete.md
-source_hash: "4144cc50"
+source_hash: "d61fda35"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một máy tính có một bản ghi $x[n]$ gồm các số, và nó cắt ra c�
 ::: definition def:tfrq-discrete-stft (Biến đổi thời gian ngắn của một bản ghi)
 Cho $w[0], \dots, w[N-1]$ là một cửa sổ, và cho $1 \le H \le N$. Biến đổi thời gian ngắn của $x$ với bước dịch $H$ là bảng
 $$ X_m[k] = \sum_{n = 0}^{N - 1} x[n + mH] \, w[n] \, e^{-2\pi i k n / N} , \qquad m \in \mathbb{Z}, \quad 0 \le k < N . $$ {#eq:tfrq-discrete-stft}
+:::
+
+::: lean def:tfrq-discrete-stft
 :::
 
 Các số $x[n + mH] \, w[n]$, $0 \le n < N$, là đoạn thứ $m$. Hàng $X_m$ là biến đổi rời rạc của đoạn này. Một biến đổi nhanh cho mỗi đoạn tính được bảng với số phép tính là một bội của $N \log_2 N$ cho mỗi bước dịch.

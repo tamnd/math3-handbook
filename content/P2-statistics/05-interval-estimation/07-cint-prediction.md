@@ -26,6 +26,9 @@ $$ \frac{X_{n+1} - \bar X_n}{S_n \sqrt{1 + 1/n}} \sim t(n - 1) , $$
 for every $\mu$ and $\sigma$. The event $|\,\cdot\,| \le t_{n-1,\alpha/2}$ is the event in the statement, and its probability is $1 - \alpha$.
 :::
 
+::: lean prop:cint-prediction
+:::
+
 ::: example ex:cint-sleep-prediction (A new patient)
 For the sleep differences, $\bar x = 1.58$, $s = 1.230$, and $t_{9,0.025} = 2.262$. The 95 percent prediction interval for the gain of a new patient is
 $$ 1.58 \pm 2.262 \cdot 1.230 \cdot \sqrt{1.1} = 1.58 \pm 2.918 = [-1.34, 4.50] \text{ hours} . $$

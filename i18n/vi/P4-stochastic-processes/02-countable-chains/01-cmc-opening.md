@@ -1,7 +1,7 @@
 ---
 title: Mưa mùa đông ở Los Angeles
 source: content/P4-stochastic-processes/02-countable-chains/01-cmc-opening.md
-source_hash: "7141a20d"
+source_hash: "ed2f7006"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ func Simulate(rng *rand.Rand, step Step, x0, n int) []int {
     return x
 }
 ```
+:::
+
+::: lean alg:cmc-simulate
 :::
 
 @fig:cmc-reflected-walk cho thấy các quỹ đạo với ba giá trị của $p$. Với $p = 0.6$, độ trôi hướng lên, và quỹ đạo rời $0$ mãi mãi. Với $p = 0.4$, độ trôi hướng xuống, và quỹ đạo ở gần $0$. Với $p = \frac12$, quỹ đạo quay lại $0$, nhưng các lần thăm ngày càng thưa. Trên một tập hữu hạn, mỗi xích tối giản thăm mỗi trạng thái trong một tỉ lệ thời gian dương. Trên $\mathbb{N}$ có ba trường hợp, và chương này chứng minh rằng chỉ có ba trường hợp đó. Với $p = 0.4$ phân phối dừng là $\pi(k) = \frac13 (\frac23)^k$, và một quỹ đạo mô phỏng gồm $10^6$ bước có trung bình theo thời gian $1.980$, gần với kỳ vọng $2$ của phân phối này.

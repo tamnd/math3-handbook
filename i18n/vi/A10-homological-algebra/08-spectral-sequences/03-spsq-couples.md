@@ -1,7 +1,7 @@
 ---
 title: "Cặp khớp"
 source: content/A10-homological-algebra/08-spectral-sequences/03-spsq-couples.md
-source_hash: "7910bb89"
+source_hash: "86d20a30"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $C$ là một phức các môđun với một chuỗi các phức con $F^pC 
 $$ D^{p,q} = H^{p+q}(F^pC) , \qquad E^{p,q} = H^{p+q}(F^pC/F^{p+1}C) . $$ {#eq:spsq-filtered-couple}
 Khi đó mọi dãy này ghép lại thành một tam giác các môđun song phân bậc.
 
-::: definition def:spsq-exact-couple (Cặp khớp)
+::: definition def:spsq-exact-couple (Cặp khớp) {lean="none: Mathlib không có các cặp khớp"}
 Một **cặp khớp** gồm hai môđun $D$ và $E$ và ba đồng cấu
 $$ D \xrightarrow{\ i\ } D \xrightarrow{\ j\ } E \xrightarrow{\ k\ } D \xrightarrow{\ i\ } D $$ {#eq:spsq-couple}
 sao cho $\operatorname{im} i = \ker j$, $\operatorname{im} j = \ker k$ và $\operatorname{im} k = \ker i$. *Vi phân* của nó là $d = jk\colon E \to E$.
@@ -20,7 +20,7 @@ sao cho $\operatorname{im} i = \ker j$, $\operatorname{im} j = \ker k$ và $\ope
 
 Vì $kj = 0$, ta có $dd = j(kj)k = 0$. Với @eq:spsq-filtered-couple, $i$ được cảm sinh bởi các phép nhúng, $j$ bởi các phép chiếu, và $k$ là cấu xạ nối. *Song bậc* của một đồng cấu là cặp số mà nó làm thay đổi $(p, q)$. Ở đây song bậc là $(-1, 1)$ với $i$, $(0, 0)$ với $j$ và $(1, 0)$ với $k$. Vậy $d$ có song bậc $(1, 0)$, đúng như $d_1$ phải có.
 
-::: theorem thm:spsq-derived-couple (Cặp dẫn xuất)
+::: theorem thm:spsq-derived-couple (Cặp dẫn xuất) {lean="none: phát biểu dùng các cặp khớp, mà Mathlib không có"}
 Cho $(D, E, i, j, k)$ là một cặp khớp. Đặt $D' = iD$, và cho $E' = \ker d/\operatorname{im} d$. Khi đó
 $$ i'(y) = i(y), \qquad j'(ix) = [jx], \qquad k'[e] = ke $$ {#eq:spsq-derived}
 là các đồng cấu được định nghĩa tốt, và $(D', E', i', j', k')$ lại là một cặp khớp.
@@ -48,7 +48,7 @@ Xét song bậc, $j'$ đi từ vị trí của $ix$ trở lại vị trí của 
 
 ## Các trang trong một bước
 
-::: proposition prop:spsq-explicit (Các trang ở dạng tường minh)
+::: proposition prop:spsq-explicit (Các trang ở dạng tường minh) {lean="none: phát biểu dùng các cặp khớp, mà Mathlib không có"}
 Cho $i^{r-1}$ là hợp thành $(r-1)$ lần của $i$. Cặp thứ $r$ là $D_r = i^{r-1}D$ và
 $$ E_r = k^{-1}(i^{r-1}D) \,/\, j(\ker i^{r-1}) . $$ {#eq:spsq-explicit}
 Vi phân $d_r[e]$ được tìm như sau: viết $ke = i^{r-1}x$, và lấy $[jx]$.
@@ -72,7 +72,7 @@ Vậy đồng cấu Bockstein không nhìn thấy nhóm $\mathbb{Z}/4$, nhưng t
 
 Trên một trường, ta có thể nói nhiều hơn. Cho $C$ là một phức các không gian vectơ có tổng số chiều hữu hạn, với các phức con $C = F^sC \supseteq F^{s+1}C \supseteq \cdots \supseteq F^tC = 0$. *Tầng* của một phần tử $c \neq 0$ là số $p$ lớn nhất với $c \in F^pC$. Một cơ sở của $C$ là *thích hợp* nếu mỗi $F^pC$ được sinh bởi các phần tử cơ sở nằm trong nó, và nếu mỗi phần tử của cơ sở nằm trong một $C^n$ nào đó.
 
-::: proposition prop:spsq-adapted (Một phức có lọc trên một trường)
+::: proposition prop:spsq-adapted (Một phức có lọc trên một trường) {lean="none: phát biểu dùng dãy phổ của một phức có lọc trong một phạm trù abel, mà Mathlib không có"}
 Phức $C$ có một cơ sở thích hợp sao cho $d$ gửi mỗi phần tử của nó đến $0$ hoặc đến một phần tử khác của nó, và gửi các phần tử khác nhau không đi đến $0$ đến các phần tử khác nhau. Với $r \geq 1$, số chiều của $E_r^{p,q}$ là số phần tử cơ sở của tầng $p$ ở bậc $p + q$ không thuộc một cặp $x \mapsto y$ nào có hai tầng chênh nhau ít hơn $r$.
 :::
 

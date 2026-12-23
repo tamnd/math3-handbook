@@ -34,7 +34,7 @@ The elements of $Z_r^{p,q}$ are not cocycles, but their differential falls by $r
 Elements whose differential falls by $r$ layers. The element $x$ lies in $Z_2^{p,q}$, since $dx$ is two layers further. The element $z$ starts $r - 1 = 1$ layer earlier, and $dz$ lies in $F^pC$. On page $2$ the class of $dz$ is $0$.
 :::
 
-::: theorem thm:dbcx-filtered (The spectral sequence of a filtered complex)
+::: theorem thm:dbcx-filtered (The spectral sequence of a filtered complex) {lean="none: Mathlib has the spectral sequence of a spectral object, but not the spectral sequence of a filtered complex with its pages"}
 Let $C$ be a filtered complex. For $r \geq 0$ put
 $$ E_r^{p,q} = Z_r^{p,q} \,\big/\, \big( Z_{r-1}^{p+1,q-1} + d Z_{r-1}^{p-r+1,\,q+r-2} \big) . $$ {#eq:dbcx-page}
 Then $d$ induces homomorphisms $d_r\colon E_r^{p,q} \to E_r^{p+r,\,q-r+1}$, and these are the pages of a spectral sequence that starts at $0$. Its first two pages are
@@ -60,12 +60,12 @@ A morphism $f$ of filtered complexes maps the $Z_r^p$ and the $N_r^p$ of $C$ to 
 
 So a class on page $r$ has a representative $x$ with $dx \in F^{p+r}C$, and $d_r$ sends it to the class of $dx$. An $x$ whose differential falls by one layer only may have a better representative, which differs from it by an element of a later layer.
 
-::: proposition prop:dbcx-first-differential (The first differential)
+::: proposition prop:dbcx-first-differential (The first differential) {lean="none: the statement uses the spectral sequence of a filtered complex in an abelian category, which Mathlib does not have"}
 The map $d_1\colon H^{p+q}(F^pC/F^{p+1}C) \to H^{p+q+1}(F^{p+1}C/F^{p+2}C)$ is the connecting morphism of
 $$ 0 \to F^{p+1}C/F^{p+2}C \to F^pC/F^{p+2}C \to F^pC/F^{p+1}C \to 0 . $$ {#eq:dbcx-two-layers}
 :::
 
-::: proposition prop:dbcx-couple-agrees (Agreement with the couple)
+::: proposition prop:dbcx-couple-agrees (Agreement with the couple) {lean="none: the statement uses exact couples, which Mathlib does not have"}
 The spectral sequence of the exact couple @eq:spsq-filtered-couple has the pages @eq:dbcx-page for $r \geq 1$, with the same differentials.
 :::
 
@@ -81,7 +81,7 @@ For $m = 4$ we have $d(2^p) = 2^{p+2}$. So $d_1 = 0$, and $d_2$ is an isomorphis
 
 ## Convergence
 
-::: theorem thm:dbcx-convergence (Bounded filtrations)
+::: theorem thm:dbcx-convergence (Bounded filtrations) {lean="none: the statement uses the spectral sequence of a filtered complex in an abelian category, which Mathlib does not have"}
 Let $C$ be a complex with a bounded filtration. Then for each place $(p, q)$ the pages $E_r^{p,q}$ are the same for all large $r$, and
 $$ E_\infty^{p,q} \cong F^pH^{p+q}(C)/F^{p+1}H^{p+q}(C) . $$ {#eq:dbcx-limit}
 The filtration of each $H^n(C)$ is finite. So $E_1^{p,q} = H^{p+q}(F^pC/F^{p+1}C) \Rightarrow H^{p+q}(C)$, and this is natural in the filtered complex $C$.
@@ -97,7 +97,7 @@ Since $Z \cap F^{p+1}C \subseteq Z \cap F^pC$, the intersection is $(Z \cap F^{p
 
 If $C^n$ is the direct sum of infinitely many layers, the filtration is not bounded. The next theorem needs a bound on one side only.
 
-::: theorem thm:dbcx-bounded-below (Exhaustive filtrations that are bounded below)
+::: theorem thm:dbcx-bounded-below (Exhaustive filtrations that are bounded below) {lean="none: the statement uses the spectral sequence of a filtered complex in an abelian category, which Mathlib does not have"}
 Let the filtration of $C$ be exhaustive and bounded below. For each place $(p, q)$ the differentials $d_r$ that leave are $0$ for all large $r$, and $E_\infty^{p,q}$ is the colimit of the epimorphisms $E_r^{p,q} \to E_{r+1}^{p,q}$. The isomorphism @eq:dbcx-limit holds. For each $n$ we have $F^tH^n(C) = 0$ for some $t$, and $\bigcup_p F^pH^n(C) = H^n(C)$.
 :::
 
@@ -107,7 +107,7 @@ As before, the elements of $Z_r^p$ and $Z_{r-1}^{p+1}$ are cocycles for $r > t -
 
 We write $E_1^{p,q} \Rightarrow H^{p+q}(C)$ in this case as well, although the limit page can have infinitely many places in one total degree.
 
-::: proposition prop:dbcx-comparison (Comparison of filtered complexes)
+::: proposition prop:dbcx-comparison (Comparison of filtered complexes) {lean="none: the statement uses the spectral sequence of a filtered complex in an abelian category, which Mathlib does not have"}
 Let $f\colon C \to C'$ be a morphism of filtered complexes whose filtrations are exhaustive and bounded below. If $f$ induces an isomorphism on $E_r$ for one $r \geq 0$, then $f$ is a quasi-isomorphism.
 :::
 

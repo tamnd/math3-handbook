@@ -1,7 +1,7 @@
 ---
 title: "Đối đồng điều Hochschild"
 source: content/A10-homological-algebra/07-lie-hochschild/06-lieh-hochschild.md
-source_hash: "96416b3b"
+source_hash: "909559a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ A^e = A \otimes_k A^{\mathrm{op}} , $$ {#eq:lieh-enveloping-algebra}
 Với song môđun $M$, cho $C^n(A, M) = \operatorname{Hom}_k(A^{\otimes n}, M)$ là không gian các ánh xạ $n$-tuyến tính, và đặt
 $$ \begin{aligned} (bf)(a_1, \dots, a_{n+1}) = {} & a_1 f(a_2, \dots, a_{n+1}) + \sum_{i=1}^{n} (-1)^i f(\dots, a_ia_{i+1}, \dots) \\ & + (-1)^{n+1} f(a_1, \dots, a_n)\,a_{n+1} . \end{aligned} $$ {#eq:lieh-b}
 
-::: definition def:lieh-hochschild (Đối đồng điều Hochschild)
+::: definition def:lieh-hochschild (Đối đồng điều Hochschild) {lean="none: Mathlib không có đối đồng điều Hochschild"}
 **Phức Hochschild** của $A$ với giá trị trong $M$ là $C^\bullet(A, M)$ với vi phân $b$. Đối đồng điều của nó là **đối đồng điều Hochschild** $HH^n(A, M)$. Ta viết $HH^n(A)$ cho $HH^n(A, A)$.
 :::
 
@@ -23,7 +23,7 @@ Công thức với $n = 0$ là $(bm)(a) = am - ma$. Với $n = 1$ và $n = 2$, t
 $$ \begin{aligned} (bf)(a_1, a_2) &= a_1f(a_2) - f(a_1a_2) + f(a_1)a_2 , \\ (bf)(a_1, a_2, a_3) &= a_1f(a_2, a_3) - f(a_1a_2, a_3) + f(a_1, a_2a_3) - f(a_1, a_2)a_3 . \end{aligned} $$ {#eq:lieh-b-low}
 Dòng thứ hai là điều kiện @eq:lieh-opening-cocycle của phần mở đầu.
 
-::: theorem thm:lieh-ext (Đối đồng điều Hochschild là Ext)
+::: theorem thm:lieh-ext (Đối đồng điều Hochschild là Ext) {lean="none: phát biểu dùng đối đồng điều Hochschild, mà Mathlib không có"}
 Ta có $b^2 = 0$, và $HH^n(A, M) \cong \operatorname{Ext}^n_{A^e}(A, M)$ với mọi $n$.
 :::
 
@@ -43,11 +43,11 @@ Các đối bờ $a \mapsto am - ma$ là các phép suy dẫn trong. Vậy $HH^1
 
 ## Đại số tách được
 
-::: definition def:lieh-separable (Đại số tách được)
+::: definition def:lieh-separable (Đại số tách được) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Đại số $A$ là một **đại số tách được** trên $k$ nếu $A$ là một $A^e$-môđun xạ ảnh. Ta cũng nói rằng $A$ là tách được.
 :::
 
-::: theorem thm:lieh-separable (Các đại số tách được)
+::: theorem thm:lieh-separable (Các đại số tách được) {lean="none: phát biểu dùng các đại số tách được, mà Mathlib không có"}
 Các điều kiện sau tương đương.
 
 1. $A$ là tách được.
@@ -73,7 +73,7 @@ Cho $\mu\colon A \otimes_k A \to A$ là phép nhân. Nó là một đồng cấu
 4. Cho $k$ có đặc số $p$, và cho $t \in k$ không có căn bậc $p$ trong $k$. Khi đó $K = k[x]/(x^p - t)$ là một trường. Đạo hàm $d/dx$ đưa $x^p - t$ đến $0$, nên nó là một phép suy dẫn của $K$. Nó khác $0$, do đó không là phép suy dẫn trong. Vậy $K$ không tách được.
 :::
 
-::: proposition prop:lieh-separable-semisimple (Các đại số tách được là nửa đơn)
+::: proposition prop:lieh-separable-semisimple (Các đại số tách được là nửa đơn) {lean="none: phát biểu dùng các đại số tách được, mà Mathlib không có"}
 Một đại số tách được là một vành nửa đơn. Nếu $k$ đóng đại số, thì mọi đại số nửa đơn có số chiều hữu hạn là tách được.
 :::
 

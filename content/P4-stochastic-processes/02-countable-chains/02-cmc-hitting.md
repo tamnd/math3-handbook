@@ -14,12 +14,18 @@ $$ \tau_A = \inf\{n \ge 0 : X_n \in A\} , $$
 with $\inf \emptyset = \infty$. We write $\tau_x = \tau_{\{x\}}$.
 :::
 
+::: lean def:cmc-hitting-time
+:::
+
 The time $\tau_A$ is a stopping time (@def:mart-stopping-time), since $\{\tau_A \le n\} = \bigcup_{k \le n} \{X_k \in A\}$ lies in $\mathcal{F}_n$. The hitting probability of P1 is $h_x = \mathbb{P}_x(\tau_A < \infty)$.
 
 ::: definition def:cmc-return-time (Return times)
 Let $x \in S$. The **first return time** to $x$ is
 $$ \tau_x^+ = \inf\{n \ge 1 : X_n = x\} , $$
 and $m_x = \mathbb{E}_x[\tau_x^+]$, a number in $[1, \infty]$, is the mean return time to $x$. Let $\tau_x^{(0)} = 0$ and $\tau_x^{(k)} = \inf\{n > \tau_x^{(k-1)} : X_n = x\}$ for $k \ge 1$.
+:::
+
+::: lean def:cmc-return-time
 :::
 
 The only difference between $\tau_x$ and $\tau_x^+$ is the time $0$. Under $\mathbb{P}_x$ we have $\tau_x = 0$, while $\tau_x^+ = 1 + \tau_x \circ \theta_1$ is the time of the first visit after the start. So $\tau_x^{(1)} = \tau_x^+$, and $\tau_x^{(k)}$ is the time of the $k$-th visit to $x$ after the time $0$. Each $\tau_x^{(k)}$ is a stopping time, and $\tau_x^{(k)} = \tau_x^{(k-1)} + \tau_x^+ \circ \theta_{\tau_x^{(k-1)}}$ on $\{\tau_x^{(k-1)} < \infty\}$. P3 wrote $T_y$ for $\tau_y^+$ and $T_y^{(k)}$ for $\tau_y^{(k)}$.

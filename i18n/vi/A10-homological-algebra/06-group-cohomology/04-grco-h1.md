@@ -1,7 +1,7 @@
 ---
 title: "Nhóm thứ nhất và các phần bù"
 source: content/A10-homological-algebra/06-group-cohomology/04-grco-h1.md
-source_hash: "15c8f093"
+source_hash: "1cdfe285"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $A$ là một $G$-môđun. Tích nửa trực tiếp $E = A \rtimes G$ là t
 $$ (a, g)(b, h) = (a + gb, \, gh) . $$ {#eq:grco-semidirect}
 Nó chứa $A$ như nhóm con chuẩn tắc gồm các $(a, 1)$, và các phần tử $(0, g)$ tạo thành một phần bù của $A$. Có bao nhiêu phần bù khác?
 
-::: theorem thm:grco-complements (Phần bù và nhóm đối đồng điều thứ nhất)
+::: theorem thm:grco-complements (Phần bù và nhóm đối đồng điều thứ nhất) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $E = A \rtimes G$. Ánh xạ
 $$ f \mapsto H_f = \{ (f(g), g) : g \in G \} $$
 là một song ánh từ các đồng cấu chéo $G \to A$ đến các phần bù của $A$ trong $E$. Hai phần bù $H_f$ và $H_{f'}$ liên hợp trong $E$ đúng khi $f$ và $f'$ có cùng lớp. Vậy $H^1(G, A)$ tương ứng song ánh với tập các lớp liên hợp của các phần bù.

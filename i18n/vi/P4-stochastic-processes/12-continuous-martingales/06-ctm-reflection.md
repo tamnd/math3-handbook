@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý phản xạ"
 source: content/P4-stochastic-processes/12-continuous-martingales/06-ctm-reflection.md
-source_hash: "70c2bd36"
+source_hash: "f586d414"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ func Passage(rng *rand.Rand, a, h float64, n int, bridge bool) int {
 ```
 :::
 
+::: lean alg:ctm-passage
+:::
+
 Với $10^5$ quỹ đạo và hạt giống $3$, tỉ lệ các quỹ đạo có $M_1 \ge 1$ là $0.3163$ khi dùng $50$ bước. Không có bước cầu, tỉ lệ này là $0.2821$. Với chỉ một bước, nó là $0.3157$ khi có bước cầu và $0.1598$ khi không có.
 
 ## Các thời điểm chạm mức
@@ -145,6 +148,9 @@ func LastZero(rng *rand.Rand, n int) (last int) {
     return last
 }
 ```
+:::
+
+::: lean alg:ctm-last-zero
 :::
 
 ::: check chk:ctm-reflection

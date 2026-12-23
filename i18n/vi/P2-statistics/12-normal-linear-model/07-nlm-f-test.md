@@ -1,7 +1,7 @@
 ---
 title: "Kiểm định F cho một giả thuyết tuyến tính"
 source: content/P2-statistics/12-normal-linear-model/07-nlm-f-test.md
-source_hash: "687136d3"
+source_hash: "7d2a4a2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ nên cực tiểu đạt tại $\mathbf{b} = \tilde{\boldsymbol{\beta}}$, và gi
 3. Dưới $H_0$, $C\boldsymbol{\beta} = \mathbf{0}$, nên $\lambda = 0$. Phần còn lại suy ra từ phần 2.
 :::
 
+::: lean thm:nlm-f-test
+:::
+
 Phần 1 tính kiểm định từ một phép khớp: tử số đo $C\hat{\boldsymbol{\beta}}$ cách $\mathbf{0}$ bao xa, theo mêtric của chính ma trận hiệp phương sai $\sigma^2 M$ của nó. Dạng này là thống kê Wald. Phần 2 cho cùng con số đó dưới dạng hiệu của hai phép khớp. Trong hình vẽ của @fig:nlm-opening, tử số là bình phương cạnh góc vuông $\lVert\hat{\mathbf{y}} - \hat{\mathbf{y}}_0\rVert^2$ và mẫu số đến từ bình phương phần dư $\lVert\mathbf{y} - \hat{\mathbf{y}}\rVert^2$.
 
 ## Ba trường hợp đặc biệt
@@ -55,6 +58,9 @@ Với $H_0 : \beta_j = 0$, thống kê @eq:nlm-f bằng $T_j^2$, trong đó $T_j
 Với $C = \mathbf{e}_j^{\mathsf T}$, $M = c_{jj}$, phần tử $(j, j)$ của $G$. Phần 1 của @thm:nlm-f-test cho $\operatorname{RSS}_0 - \operatorname{RSS} = \frac{\hat\beta_j^2}{c_{jj}}$, nên $F = \frac{\hat\beta_j^2}{s^2c_{jj}} = T_j^2$. Vì $F_{1, n-p, \alpha} = t_{n-p, \alpha/2}^2$ (@prop:sdist-t-squared-f), các miền bác bỏ trùng nhau.
 :::
 
+::: lean cor:nlm-t-test
+:::
+
 ::: corollary cor:nlm-anova-f (Kiểm định F tổng thể và bố trí một nhân tố)
 1. Nếu cột đầu tiên của $X$ là $\mathbf{1}$, kiểm định $\beta_2 = \dots = \beta_p = 0$ có $\operatorname{RSS}_0 = \operatorname{TSS}$ và
 $$ F = \frac{(\operatorname{TSS} - \operatorname{RSS})/(p - 1)}{\operatorname{RSS}/(n - p)} = \frac{R^2/(p - 1)}{(1 - R^2)/(n - p)} \sim F(p - 1, n - p) \text{ dưới } H_0 . $$
@@ -65,6 +71,9 @@ $$ F = \frac{\sum_i n_i(\bar{Y}_i - \bar{Y})^2/(k - 1)}{\sum_{i,j}(Y_{ij} - \bar
 ::: proof
 1. Mô hình rút gọn có cột duy nhất $\mathbf{1}$, phép khớp của nó là $\bar y\mathbf{1}$, và tổng bình phương phần dư của nó là $\operatorname{TSS}$. Chia tử số và mẫu số cho $\operatorname{TSS}$ và dùng $R^2 = 1 - \frac{\operatorname{RSS}}{\operatorname{TSS}}$.
 2. Mô hình rút gọn là $L_0 = \operatorname{span}\{\mathbf{1}\}$ và mô hình đầy đủ là không gian sinh bởi các cột chỉ thị nhóm, nên $p = k$ và $q = k - 1$. Các tổng bình phương và tham số không trung tâm là những đại lượng của @ex:nlm-one-way-cochran.
+:::
+
+::: lean cor:nlm-anova-f
 :::
 
 Phần 2 là [[f-test|kiểm định F]] của phân tích phương sai trong Chương 11 (@thm:anova-f-null), giờ đây cùng với phân phối của nó dưới mọi giả thuyết đối. @fig:nlm-cochran cho thấy ba phần của nó.
@@ -99,6 +108,9 @@ Vậy $F$ là một hàm giảm của $\Lambda$, và kiểm định $F$ mức $\
 
 ::: proof
 Theo @prop:nlm-mle, lôgarit hàm hợp lý lớn nhất của mô hình đầy đủ là $-\frac n2(\ln(2\pi\frac{\operatorname{RSS}}{n}) + 1)$. Mô hình rút gọn là một mô hình tuyến tính chuẩn với thiết kế của $L_0$, nên lôgarit hàm hợp lý lớn nhất của nó là cùng biểu thức đó với $\operatorname{RSS}_0$. Hiệu cho $\ln\Lambda = -\frac n2\ln\frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Khi đó $\Lambda^{-2/n} = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$, và $F = \frac{n - p}{q}(\frac{\operatorname{RSS}_0}{\operatorname{RSS}} - 1)$ theo @eq:nlm-f.
+:::
+
+::: lean prop:nlm-f-lrt
 :::
 
 Chương 6 đã dùng [[wilks-theorem|định lý Wilks]] để cho kiểm định tỉ số hợp lý một phân phối khi bình phương xấp xỉ. Trong mô hình tuyến tính chuẩn, phân phối là chính xác. Với $n$ lớn, $-2\ln\Lambda = n\ln(1 + \frac{qF}{n - p})$ gần với $qF$, và $qF(q, n - p)$ gần với $\chi^2(q)$, nên hai câu trả lời khớp nhau.

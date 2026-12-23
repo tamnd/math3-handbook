@@ -7,6 +7,9 @@ Let $X_1, X_2, \ldots$ be i.i.d. random variables with $\mathbb{P}(X_1 > 0) = 1$
 $$ N_t = \max\{n \ge 0 : S_n \le t\} \quad (t \ge 0) . $$ {#eq:renw-count}
 :::
 
+::: lean def:renw-process
+:::
+
 In this chapter $(S_n)$ is always such a process, $X$ is a variable with the law of the gaps, and $1/\infty = 0$. The times and the counts are tied by
 $$ \{N_t \ge n\} = \{S_n \le t\} . $$ {#eq:renw-inverse}
 By the strong law $S_n \to \infty$ almost surely, so $N_t$ is finite for all $t$ at once. For exponential gaps the counting process is the Poisson process.
@@ -25,6 +28,9 @@ The ratio $N_t / t$ for five simulated lamps with the gamma lifetimes of Section
 The **renewal function** is $U(t) = \mathbb{E}[N_t]$ for $t \ge 0$.
 :::
 
+::: lean def:renw-function
+:::
+
 The start at the time $0$ is not counted. Books that count it have the function $1 + U$. By @eq:renw-inverse and the tail formula,
 $$ U(t) = \sum_{n=1}^{\infty} \mathbb{P}(S_n \le t) . $$ {#eq:renw-series}
 
@@ -39,6 +45,9 @@ $$ U(s + h) - U(s) \le 1 + U(h) . $$ {#eq:renw-window}
 Since $X > 0$ almost surely, $e^{-X} < 1$ almost surely, and $q < 1$. By Markov's inequality and independence, $\mathbb{P}(N_t \ge n) = \mathbb{P}(e^{-S_n} \ge e^{-t}) \le e^t \, \mathbb{E}[e^{-S_n}] = e^t q^n$. Sum over $n \ge 1$ to bound $U(t)$. The tail of $N_t$ is geometric, so all moments are finite.
 
 For @eq:renw-window let $M = N_s + 1$, so that $S_M$ is the first renewal time after $s$. If $S_M > s + h$, there is no renewal in $(s, s + h]$. If $S_M \le s + h$, the renewals in $(s, s + h]$ are $S_M$ itself and some of the $S_{M + k}$ with $S_{M+k} - S_M \le h$. For each $m$ the event $\{M = m\}$ is decided by $X_1, \ldots, X_m$, so given $M = m$ the gaps $X_{m+1}, X_{m+2}, \ldots$ are again i.i.d. with the law of $X$. So the mean number of these $k \ge 1$ is $U(h)$, and the total is at most $1 + U(h)$.
+:::
+
+::: lean prop:renw-finite
 :::
 
 By @eq:renw-window no window of a given length can expect too many renewals, wherever it lies. Section 7.4 needs this bound.
