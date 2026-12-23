@@ -12,7 +12,7 @@ Adler, Konheim and McAndrew defined the topological entropy in 1965 [@adler1965]
 
 ## Where it goes
 
-Chapter 9 asks when equal entropy is enough for an isomorphism. In Chapter 12 the geodesic flow of a surface has positive entropy. N27 weights the orbits with a function, and its pressure takes the place of the entropy.
+Chapter 9 asks when equal entropy is enough for an isomorphism. Chapter 12 mentions the entropy of the actions of amenable groups. N27 weights the orbits with a function, and its pressure takes the place of the entropy.
 
 ## Other books
 

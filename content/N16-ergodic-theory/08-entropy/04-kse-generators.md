@@ -50,9 +50,9 @@ The pair $(x_j, x_{j+1})$ has the law $\pi_i P_{ij}$. The integral is $H(\xi_0^{
 So the rate is the mean of the entropies of the rows of $P$, with the weights $\pi_i$. For the matrix of @ex:kse-rate it is $\frac56 H(0.9, 0.1) + \frac16 \log 2 = 0.3864$, or $0.5575$ bits. Independent symbols with the same frequencies $(\frac56, \frac16)$ would give $0.6500$ bits. The memory of one step costs $0.0925$ bits per symbol.
 
 ::: example ex:kse-rotation (Rotations have entropy zero)
-Let $R_\alpha x = x + \alpha$ on the circle, with $m$. Take the partition $\xi = \{ [0, 1 - \alpha), [1 - \alpha, 1) \}$ for $0 < \alpha < 1$. Its ends are $0$ and $-\alpha$ modulo $1$. So the ends of the arcs of $\xi_0^{n-1}$ are the points $0, -\alpha, -2\alpha, \dots, -n\alpha$.
+Let $R_\alpha x = x + \alpha$ on the circle, with $m$. Take the partition $\xi = \{ [0, 1 - \alpha), [1 - \alpha, 1) \}$ for $0 < \alpha < 1$. Its ends are $0$ and $-\alpha$ modulo $1$. So the ends of the cells of $\xi_0^{n-1}$ are the points $0, -\alpha, -2\alpha, \dots, -n\alpha$.
 
-If $\alpha$ is irrational, these are $n + 1$ points, and $\xi_0^{n-1}$ has $n + 1$ cells. So there are only $n + 1$ words of length $n$. The points $-j\alpha$ are dense, so $\xi$ is a generator, and
+If $\alpha$ is irrational, these are $n + 1$ points. Each cell is an arc, by induction: the ends of $T^{-n}\xi$ are $-n\alpha$, which is an end already, and $-(n + 1)\alpha$. So only the arc with the new end inside is cut, into two arcs. Hence $\xi_0^{n-1}$ has $n + 1$ cells. So there are only $n + 1$ words of length $n$. The points $-j\alpha$ are dense, so $\xi$ is a generator, and
 $$ h_m(R_\alpha) = \lim_{n \to \infty} \frac1n H(\xi_0^{n-1}) \le \lim_{n \to \infty} \frac{\log(n + 1)}{n} = 0 . $$
 If $\alpha = \frac pq$, then $R_\alpha^q$ is the identity. So $\eta_0^{n-1} = \eta_0^{q-1}$ for each finite partition $\eta$ and $n \ge q$, and the entropy is $0$ again.
 :::

@@ -41,7 +41,7 @@ The first sum on the right tends to $\int G_N \, d\mu$ almost everywhere. The se
 @fig:kse-smb shows the limit for a Markov shift. If $T$ is not ergodic, the same proof gives the limit $\mathbb{E}[g \mid \mathcal{I}]$, where $\mathcal{I}$ is the [[invariant-sigma-algebra|invariant σ-algebra]]. It may depend on $x$.
 
 ::: figure fig:kse-smb {fig=n16-kse-smb width=0.85}
-The information per symbol, $-\frac1n \log_2 \mu(\xi_0^{n-1}(x))$, along ten random sequences of the Markov shift of @ex:kse-rate. The level line is the entropy, $0.5575$ bits.
+The information per symbol, $-\frac1n \log_2 \mu(\xi_0^{n-1}(x))$, for $n \ge 32$, along ten random sequences of the Markov shift of @ex:kse-rate. One of the ten curves is thick. The level line is the entropy, $0.5575$ bits.
 :::
 
 ::: corollary cor:kse-typical (Typical words)

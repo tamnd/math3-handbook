@@ -58,7 +58,7 @@ Let $(Y, \mathcal{C}, \nu, S)$ be a [[factor-of-system|factor]] of $(X, \mathcal
 Let $\varphi : X \to Y$ be the factor map, and let $\eta$ be a finite partition of $Y$. Then $\xi = \varphi^{-1}\eta$ is a partition of $X$. Up to null sets $T^{-j}\varphi^{-1}B = \varphi^{-1}S^{-j}B$, so $\xi_0^{n-1} = \varphi^{-1}(\eta_0^{n-1})$. Since $\varphi$ carries $\mu$ to $\nu$, both joins have the same entropy, and $h_\nu(S, \eta) = h_\mu(T, \xi) \le h_\mu(T)$. Isomorphic systems are factors of each other.
 :::
 
-The converse holds for Bernoulli shifts. This is the theorem of Ornstein in Chapter 9.
+The converse holds for two-sided Bernoulli shifts with finitely many symbols. This is the theorem of Ornstein in Chapter 9. It fails for one-sided shifts: the weights $(\frac14, \frac14, \frac14, \frac14)$ and $(\frac12, \frac18, \frac18, \frac18, \frac18)$ both give $2$ bits, but a point has $4$ preimages in the first shift and $5$ in the second.
 
 ::: check chk:kse-entropy
 1. What is the entropy of the identity map?

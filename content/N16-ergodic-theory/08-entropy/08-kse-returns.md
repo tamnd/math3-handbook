@@ -113,11 +113,11 @@ We draw $N = 10^6$ symbols of the Markov shift of @ex:kse-rate, whose entropy is
 | $16$ | $0.5606$ | $0.5445$ | $0.4979$ |
 | $24$ | $0.5419$ | $0.4611$ | $0.4671$ |
 
-The differences are best for small $n$. For $n = 24$ the sequence is too short: all three numbers fall, and $12$ percent of the starts have no return. The return times give low values for each $n$. Indeed, by Kac's theorem and Jensen's inequality the mean of $\log R_n$ is at most $H(\xi_0^{n-1})$. A difference helps here too: the mean of $\log_2 R_{16}$ minus the mean of $\log_2 R_8$, divided by $8$, is $0.5158$. The phrases of the first $10^3, 10^4, 10^5, 10^6$ symbols give $0.7459$, $0.7328$, $0.6851$ and $0.6556$ bits.
+The differences are best for small $n$. For $n = 24$ the sequence is too short: all three numbers fall, and $12$ percent of the starts have no return. The return times give low values for each $n$. Indeed, by Kac's theorem and Jensen's inequality the mean of $\log R_n$ is at most $H(\xi_0^{n-1})$. In this sequence the mean of $\log_2 R_n$ is below $H(\xi_0^{n-1}) / \log 2$ by $0.71$ bits for $n = 8$ and by $1.05$ bits for $n = 16$. So at $n = 16$ the plain mean is still $0.06$ bits below the entropy, though $\frac1{16}H(\xi_0^{15})$ is above it. A difference helps here too: the mean of $\log_2 R_{16}$ minus the mean of $\log_2 R_8$, divided by $8$, is $0.5158$. The phrases of the first $10^3, 10^4, 10^5, 10^6$ symbols give $0.7459$, $0.7328$, $0.6851$ and $0.6556$ bits.
 :::
 
 ::: figure fig:kse-returns {fig=n16-kse-returns width=0.85}
-The numbers $\frac1n \log_2 R_n(x)$ for five starting places $x$ of a random sequence of the Markov shift, and their mean over many starting places. The level line is the entropy, $0.5575$ bits. A curve is at $0$ while $x_0 = x_1 = \dots = x_n$, because then $R_n = 1$.
+The numbers $\frac1n \log_2 R_n$ for the starting places $0, 1000, 2000, 3000, 4000$ of one random sequence of the Markov shift, and their mean over the places $0, 100, \dots, 499900$ (thick). The level line is the entropy, $0.5575$ bits. A curve is at $0$ while the first $n + 1$ symbols from its place are equal, because then $R_n = 1$.
 :::
 
 ::: check chk:kse-returns
