@@ -2,7 +2,7 @@
 title: Random vectors in high dimensions
 ---
 
-Draw $1{,}000$ independent standard normal numbers and write them as one vector $g$. Its length is the root of a sum of $1{,}000$ random squares, but it is almost constant. It is between $28$ and $36$ with a probability above $0.99999$, and its standard deviation is $0.71$. A second vector, drawn in the same way, is almost orthogonal to the first. @fig:rvd-opening compares the lengths in three dimensions.
+Draw $1{,}000$ independent standard normal numbers and write them as one vector $g$. Its length is the root of a sum of $1{,}000$ random squares, but it is almost constant. It is between $28$ and $36$ with a probability above $0.99999$, and its standard deviation is $0.71$. A second vector, drawn in the same way, is almost orthogonal to the first. @fig:rvd-opening compares the lengths for three values of the dimension.
 
 ::: figure fig:rvd-opening {fig=p8-rvd-opening width=1.0 panels=2}
 The length $\lvert g \rvert$ of $150$ standard Gaussian vectors in each of the dimensions $n = 2$, $20$ and $1{,}000$. (a) The lengths, with short lines at the means $1.25$, $4.42$ and $31.6$. (b) The same lengths and means, divided by $\sqrt n$. For $n = 1{,}000$ they are all close to $1$.

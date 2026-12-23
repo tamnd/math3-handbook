@@ -10,7 +10,7 @@ Let $D \subseteq S$. A function $f : S \to \mathbb{R}$ is superharmonic on $D$ i
 
 For each $A \subseteq S$ the hitting probability $h(x) = \mathbb{P}_x(\tau_A < \infty)$ is superharmonic: it is harmonic off $A$, and on $A$ we have $Ph \le 1 = h$.
 
-::: lemma lem:drift-supermartingale (Superharmonic functions along a path)
+::: lemma lem:drift-supermartingale (Superharmonic functions along a path) {lean="none: the proof needs the Markov property of the path law of a chain in a usable form, which Mathlib does not have"}
 Let $F \subseteq S$, and let $V : S \to [0, \infty)$ be superharmonic on $S \setminus F$. Under each $\mathbb{P}_x$, the process $V(X_{n \wedge \tau_F})$ is a nonnegative supermartingale. It converges almost surely to a finite limit, and
 $$ \mathbb{E}_x\big[ V(X_{\tau_F}) \mathbf{1}_{\{\tau_F < \infty\}} \big] \le V(x) . $$ {#eq:drift-stopped}
 :::
@@ -21,7 +21,7 @@ Let $M_n = V(X_{n \wedge \tau_F})$. On $\{\tau_F \le n\}$ we have $M_{n+1} = M_n
 
 With $F = \emptyset$ the lemma says that $V(X_n)$ converges for each nonnegative superharmonic function $V$ of the chain. The proof in P3 rests on Doob's convergence theorem (@thm:mconv-doob). A recurrent chain visits each state again and again, and this leaves $V$ no choice.
 
-::: theorem thm:drift-recurrence-superharmonic (Recurrence and superharmonic functions)
+::: theorem thm:drift-recurrence-superharmonic (Recurrence and superharmonic functions) {lean="none: the proof rests on superharmonic functions along a path and on recurrence theory for chains, which are not in Lean yet"}
 Let $P$ be irreducible. Then $P$ is recurrent if and only if every nonnegative superharmonic function of $P$ is constant.
 :::
 
@@ -35,7 +35,7 @@ For the simple random walk on $\mathbb{Z}$, which is recurrent, this says that a
 
 ## Bounded harmonic functions
 
-::: proposition prop:drift-liouville (Bounded harmonic functions of a recurrent chain)
+::: proposition prop:drift-liouville (Bounded harmonic functions of a recurrent chain) {lean="none: the proof rests on the link between recurrence and superharmonic functions, which is not in Lean yet"}
 Let $P$ be irreducible and recurrent. Then every bounded harmonic function of $P$ is constant.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Luận đề Church-Turing"
 source: content/F5-computability/04-partial-recursive/06-murec-church-turing.md
-source_hash: "397ef26e"
+source_hash: "d54ee57e"
 translator: agent
 reviewed_by: ""
 ---
 
 Chương 1 bắt đầu với các thuật toán theo nghĩa không hình thức: các danh sách hữu hạn các chỉ dẫn mà một người có thể thực hiện bằng bút chì và giấy, từng bước một, không cần sáng kiến và không cần may mắn. Rồi nó định nghĩa các hàm tính được bằng một cái máy. Câu hỏi còn bỏ ngỏ là định nghĩa đó có nắm bắt được mọi thuật toán hay không.
 
-::: definition def:murec-church-turing (Luận đề Church-Turing)
+::: definition def:murec-church-turing (Luận đề Church-Turing) {lean="none: đây là một luận đề, không phải một phát biểu toán học"}
 **Luận đề Church-Turing** nói rằng một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ có thể được tính bởi một thuật toán khi và chỉ khi nó tính được, nghĩa là đệ quy bộ phận, hoặc tính được bằng máy Turing, hoặc tính được bằng một chương trình thanh ghi.
 :::
 

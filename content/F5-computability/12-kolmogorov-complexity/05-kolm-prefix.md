@@ -14,7 +14,7 @@ A **prefix-free machine** is a machine whose domain is prefix-free. For such a m
 
 A prefix-free set other than $\{ \varepsilon \}$ is a prefix code in the sense of D12, and the Kraft inequality there (@prop:grd-kraft) bounds its finite parts. It passes to infinite sets.
 
-::: proposition prop:kolm-kraft (Kraft's inequality)
+::: proposition prop:kolm-kraft (Kraft's inequality) {lean="none: the proof is long and is left to a later pass"}
 If $S$ is a prefix-free set of strings, then $\sum_{p \in S} 2^{-|p|} \le 1$.
 :::
 
@@ -44,7 +44,7 @@ Feed $M$ a program bit by bit from fair coin flips, and let it ask for a new bit
 
 Let $\Omega_{M, s}$ be the sum of $2^{-|p|}$ over the $p$ with $|p| < s$ on which $M$ halts within $s$ steps. These rational numbers are computable from $s$, they do not decrease, and their limit is $\Omega_M$. So $\Omega_M$ is approximated from below, like $C$ from above in @prop:kolm-from-above. For $H$ the algorithm below orders the stages in another way, with the same properties. A real number $\alpha$ is *computable* if a program computes from $n$ a rational $q_n$ with $|\alpha - q_n| \le 2^{-n}$. For $\Omega$ the approximations from below never come with such a bound.
 
-::: theorem thm:kolm-omega-halting ($\Omega$ decides halting)
+::: theorem thm:kolm-omega-halting ($\Omega$ decides halting) {lean="none: the statement uses a universal prefix-free machine, which this library has not stated yet"}
 Let $M$ be a prefix-free machine with an undecidable domain.
 
 1. If a rational $r$ satisfies $\Omega_M - 2^{-n} \le r < \Omega_M$, then a program that knows $r$ decides for every $p$ with $|p| \le n$ whether $M$ halts on $p$.

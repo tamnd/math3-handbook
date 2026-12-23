@@ -1,7 +1,7 @@
 ---
 title: Bài toán tương ứng Post
 source: content/F5-computability/07-reductions/04-rice-pcp.md
-source_hash: "a80b162e"
+source_hash: "b9b78661"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ for _, a := range g {
 inst = append(inst, Domino{s(h, '#', '#'), "#"})
 ```
 
-::: lemma lem:rice-pcp-run (Các lời giải ghép thành lần chạy)
+::: lemma lem:rice-pcp-run (Các lời giải ghép thành lần chạy) {lean="none: chứng minh cần phép mã hóa các lần chạy của máy bằng domino, và chứng minh này dài"}
 $D_{M, w}$ có một lời giải bắt đầu bằng quân domino đầu tiên của nó đúng khi lần chạy của $M$ trên $w$ đi vào $h$.
 :::
 
@@ -100,7 +100,7 @@ Thể hiện $D_{M, w}$ cho hải ly bận rộn có hai trạng thái, $A$ và 
 
 Vì không từ nào rỗng, quân domino mới đầu tiên là quân duy nhất có hai từ bắt đầu bằng cùng một chữ, nên mọi lời giải đều bắt đầu bằng nó. Quân cuối cùng là quân duy nhất có hai từ kết thúc bằng cùng một chữ. Một lời giải của thể hiện cũ bắt đầu từ quân domino $1$ cho một lời giải của thể hiện mới, bắt đầu bằng quân domino mới đầu tiên và kết thúc bằng quân cuối cùng. Ngược lại, cắt một lời giải của thể hiện mới sau chữ $\$$ đầu tiên của nó và xóa các chữ $\star$ và $\$$. Phần còn lại là một lời giải của thể hiện cũ bắt đầu bằng quân domino $1$. Hàm Go `ToPCP` dựng thể hiện mới. Các từ của $D_{M, w}$ đều khác rỗng. Với $\mathrm{BB}_2$, thể hiện mới có $20$ quân domino, và `Search` tìm ra một lời giải gồm $36$ quân domino và $102$ chữ sau $14\,133$ trạng thái.
 
-::: theorem thm:rice-pcp (Post)
+::: theorem thm:rice-pcp (Post) {lean="none: chứng minh cần phép mã hóa các lần chạy của máy bằng domino, mà thư viện này chưa phát biểu"}
 $K \le_m \mathrm{PCP}$, trong đó $\mathrm{PCP}$ là tập các mã của những thể hiện có lời giải. Vậy bài toán tương ứng Post là không quyết định được, và bài toán cải biên cũng vậy.
 :::
 

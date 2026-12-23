@@ -69,7 +69,7 @@ for _, a := range g {
 inst = append(inst, Domino{s(h, '#', '#'), "#"})
 ```
 
-::: lemma lem:rice-pcp-run (Matches spell runs)
+::: lemma lem:rice-pcp-run (Matches spell runs) {lean="none: the proof needs the coding of machine runs by dominoes, and it is long"}
 $D_{M, w}$ has a match that starts with its first domino exactly when the run of $M$ on $w$ enters $h$.
 :::
 
@@ -96,7 +96,7 @@ To leave the modified problem, add a letter $\star$ between the letters. For a w
 
 Since no word is empty, the first new domino is the only one whose two words start with the same letter, so every match starts with it. The last is the only one whose two words end with the same letter. A match of the old instance from domino $1$ gives a match of the new one, which starts with the first new domino and ends with the last. Conversely, cut a match of the new instance after its first $\$$ and delete the letters $\star$ and $\$$. What is left is a match of the old instance that starts with domino $1$. The Go function `ToPCP` builds the new instance. The words of $D_{M, w}$ are nonempty. For $\mathrm{BB}_2$ the new instance has $20$ dominoes, and `Search` finds a match of $36$ dominoes and $102$ letters after $14\,133$ states.
 
-::: theorem thm:rice-pcp (Post)
+::: theorem thm:rice-pcp (Post) {lean="none: the proof needs the coding of machine runs by dominoes, which this library has not stated yet"}
 $K \le_m \mathrm{PCP}$, where $\mathrm{PCP}$ is the set of codes of instances that have a match. So the Post correspondence problem is not decidable, and neither is the modified problem.
 :::
 

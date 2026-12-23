@@ -1,7 +1,7 @@
 ---
 title: Định lý ergodic trong thời gian liên tục
 source: content/P4-stochastic-processes/06-chains-queues/06-ctq-ergodic.md
-source_hash: "cc8787ed"
+source_hash: "e8b63c1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ P3 đã thấy phân phối dừng của hàng đợi M/M/1 dưới dạng các 
 
 Với một tập $A$ gồm các cặp $(x, y)$ với $x \ne y$, gọi $N_T(A)$ là số bước nhảy cho đến $T$ đi từ một $x$ nào đó đến một $y$ nào đó với $(x, y) \in A$. Gọi $d_{TV}$ là [[total-variation-distance|khoảng cách biến phân toàn phần]].
 
-::: theorem thm:ctq-ergodic (Định lý ergodic trong thời gian liên tục)
+::: theorem thm:ctq-ergodic (Định lý ergodic trong thời gian liên tục) {lean="none: chứng minh dựa vào định lý ergodic cho xích Markov, mà Lean chưa có"}
 Cho $Q$ tối giản, và cho xích hồi quy dương với phân phối dừng $\pi$. Khi đó với mỗi phân phối ban đầu $\mu$, các khẳng định sau đúng.
 
 1. Nếu $\sum_x \pi(x) |f(x)| < \infty$, thì $\frac1T \int_0^T f(X_s) \, ds \to \sum_x \pi(x) f(x)$ hầu chắc chắn khi $T \to \infty$. Nói riêng, tỉ lệ thời gian ở tại $x$ tiến tới $\pi(x)$.

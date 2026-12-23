@@ -1,14 +1,14 @@
 ---
 title: "Công thức Dynkin và tính hồi quy"
 source: content/P4-stochastic-processes/12-continuous-martingales/07-ctm-dynkin.md
-source_hash: "c51a61ff"
+source_hash: "a9cca030"
 translator: agent
 reviewed_by: ""
 ---
 
 Xét một xích thời gian liên tục với ma trận Q ký hiệu là $Q$, và một hàm $f$ bằng $1$ tại một trạng thái và bằng $0$ ở mọi trạng thái khác. Khi đó trung bình của $f(X_t)$ có đạo hàm $\mathbb{E}[(Qf)(X_t)]$. Đây là phương trình tiến của Chương 6. Với chuyển động Brown, toán tử $\frac12 \Delta$ đóng vai trò của $Q$, trong đó $\Delta f = \sum_i \partial_i^2 f$. P6 trình bày lý thuyết tổng quát. Ở đây ta chỉ cần một công thức.
 
-::: theorem thm:ctm-dynkin (Công thức Dynkin)
+::: theorem thm:ctm-dynkin (Công thức Dynkin) {lean="none: chứng minh cần nửa nhóm nhiệt và martingale trong thời gian liên tục, mà Lean chưa có"}
 Cho $f \in C^2(\mathbb{R}^d)$ có giá compact, và cho $B$ xuất phát từ $x$. Khi đó
 $$ N_t = f(B_t) - \int_0^t \tfrac12 \Delta f(B_s) \, ds $$ {#eq:ctm-dynkin-martingale}
 là một martingale đối với $(\mathcal{F}_t)$. Nếu $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$ với $\mathbb{E}_x[\tau] < \infty$, thì **công thức Dynkin** đúng:
@@ -31,7 +31,7 @@ $$ \mathbb{E}_x[f(B_t)] = f(x) + \int_0^t \mathbb{E}_x\big[\tfrac12 \Delta f(B_s
 Nếu $\Delta f = 0$ cho đến thời điểm $\tau$, thì $f(B_\tau)$ có trung bình $f(x)$. Ta dùng điều này giữa hai mặt cầu. Một hàm của $\rho = \lvert y \rvert$ có $\Delta h = h'' + \frac{d-1}{\rho} h'$ với $y \ne 0$, nên các hàm sau có $\Delta h = 0$ ở ngoài $0$:
 $$ h(y) = \lvert y \rvert \;\; (d = 1) , \qquad h(y) = \ln \lvert y \rvert \;\; (d = 2) , \qquad h(y) = \lvert y \rvert^{2 - d} \;\; (d \ge 3) . $$ {#eq:ctm-radial}
 
-::: proposition prop:ctm-recurrence (Tính hồi quy và tính tạm thời)
+::: proposition prop:ctm-recurrence (Tính hồi quy và tính tạm thời) {lean="none: chứng minh dựa vào công thức Dynkin, mà Lean chưa có"}
 Đặt $S_\rho = \inf\{t \ge 0 : \lvert B_t \rvert = \rho\}$, và cho $0 < r < \lvert x \rvert < R$.
 
 1. Với $h$ từ @eq:ctm-radial, viết như một hàm của $\lvert y \rvert$, ta có $\displaystyle \mathbb{P}_x(S_r < S_R) = \frac{h(R) - h(\lvert x \rvert)}{h(R) - h(r)}$.

@@ -4,11 +4,11 @@ title: Undecidable theories
 
 @thm:ginc-undecidable is about theories that contain $\mathsf{Q}$. This section carries undecidability further: to theories that are merely consistent with $\mathsf{Q}$, and through interpretations to the integers and the rationals.
 
-::: definition def:ginc-essentially-undecidable (Undecidable theory)
+::: definition def:ginc-essentially-undecidable (Undecidable theory) {lean="none: Mathlib has no proof system for first order logic"}
 A theory $T$ is **undecidable** when the set of its theorems is not decidable. A consistent theory $T$ is **essentially undecidable** when every consistent theory $T' \supseteq T$ in the same language is undecidable.
 :::
 
-::: proposition prop:ginc-q-essentially ($\mathsf{Q}$ is essentially undecidable)
+::: proposition prop:ginc-q-essentially ($\mathsf{Q}$ is essentially undecidable) {lean="none: Mathlib has no proof system for first order logic"}
 $\mathsf{Q}$ is essentially undecidable. Moreover, every theory $T$ in $\mathcal{L}_A$ such that $T \cup \mathsf{Q}$ is consistent is undecidable. In particular the set of valid sentences of $\mathcal{L}_A$ is undecidable.
 :::
 
@@ -22,7 +22,7 @@ The last claim is Church's theorem (@thm:rice-church) for the language $\mathcal
 
 An interpretation of $\mathfrak{N}$ in a structure $\mathfrak{A}$ (@def:dfn-interpretation) translates each sentence $\sigma$ of $\mathcal{L}_A$ into a sentence $\sigma^*$ about $\mathfrak{A}$, and the translation is computable. @prop:dfn-interpretation-transfer says $\mathfrak{N} \models \sigma$ exactly when $\mathfrak{A} \models \sigma^*$.
 
-::: proposition prop:ginc-interpretation (Interpretations carry undecidability)
+::: proposition prop:ginc-interpretation (Interpretations carry undecidability) {lean="none: Mathlib has no proof system for first order logic and no interpretations of one theory in another"}
 Let $\mathfrak{N}$ be interpretable in $\mathfrak{A}$. Then every theory $T$ with $\mathfrak{A} \models T$ is undecidable. In particular $\operatorname{Th}(\mathfrak{A})$ is undecidable.
 :::
 
@@ -35,7 +35,7 @@ By Lagrange's four-square theorem, the natural numbers are the integers $a^2 + b
 - $\operatorname{Th}(\mathbb{Z}, +, \cdot)$ is undecidable.
 - The theory of commutative rings is undecidable, since $\mathbb{Z}$ is a model of it.
 
-::: proposition prop:ginc-robinson-q (J. Robinson, stated)
+::: proposition prop:ginc-robinson-q (J. Robinson, stated) {lean="none: the book states this result without a proof"}
 The set $\mathbb{Z}$ is definable in the field $(\mathbb{Q}, +, \cdot)$. Hence $\operatorname{Th}(\mathbb{Q}, +, \cdot)$ and the theory of fields are undecidable [@robinson1949].
 :::
 

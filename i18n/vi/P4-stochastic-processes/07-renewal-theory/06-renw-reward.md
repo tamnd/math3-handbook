@@ -1,7 +1,7 @@
 ---
 title: Đổi mới có thưởng và các quá trình tái sinh
 source: content/P4-stochastic-processes/07-renewal-theory/06-renw-reward.md
-source_hash: "b206c0c9"
+source_hash: "059e5311"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chiếc đèn tốn bao nhiêu mỗi năm? Câu trả lời chỉ cần hai giá
 
 ## Phần thưởng
 
-::: theorem thm:renw-reward (Định lý đổi mới có thưởng)
+::: theorem thm:renw-reward (Định lý đổi mới có thưởng) {lean="none: chứng minh cần giới hạn hầu chắc chắn của số lần đổi mới chia cho thời gian và đẳng thức Wald cho phần kỳ vọng, mà Lean chưa có"}
 Cho $(X_n, Y_n)$, $n \ge 1$, là các cặp i.i.d., trong đó các $X_n > 0$ là các khoảng cách của một quá trình đổi mới với $\mu < \infty$, và $\mathbb{E}|Y_1| < \infty$. Gọi $C_t = \sum_{n \le N_t} Y_n$ là phần thưởng của các chu kỳ đã hoàn tất tới thời điểm $t$. Khi đó
 $$ \frac{C_t}{t} \to \frac{\mathbb{E}[Y_1]}{\mu} \quad \text{hầu chắc chắn, và} \quad \frac{\mathbb{E}[C_t]}{t} \to \frac{\mathbb{E}[Y_1]}{\mu} . $$ {#eq:renw-reward}
 Đây là **định lý đổi mới có thưởng**.
@@ -44,7 +44,7 @@ là i.i.d. Các thời điểm $S_n$ là các *thời điểm tái sinh* của n
 
 Tuổi $A_t$ và thời gian còn lại $R_t$ là các quá trình tái sinh. Một xích hồi quy dương xuất phát từ $x$, vẽ như một hàm bậc thang của thời gian, cũng vậy: các chu kỳ là các chuyến đi của nó (@prop:cmc-excursions-iid).
 
-::: proposition prop:renw-regenerative (Tỉ lệ thời gian về lâu dài)
+::: proposition prop:renw-regenerative (Tỉ lệ thời gian về lâu dài) {lean="none: chứng minh dựa vào định lý đổi mới có thưởng, mà Lean chưa có"}
 Cho $(Q_t)$ là quá trình tái sinh với $\mu < \infty$, và cho $g : E \to \mathbb{R}$ đo được với $\mathbb{E}\big[\int_0^{X_1} |g(Q_s)| \, ds\big] < \infty$. Khi đó
 $$ \frac1t \int_0^t g(Q_s) \, ds \to \frac1\mu \, \mathbb{E}\Big[ \int_0^{X_1} g(Q_s) \, ds \Big] \quad \text{hầu chắc chắn} . $$ {#eq:renw-regenerative}
 Với $g = \mathbf{1}_B$, tỉ lệ thời gian ở trong $B$ tiến tới thời gian trung bình ở trong $B$ trong một chu kỳ chia cho $\mu$.

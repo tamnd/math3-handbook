@@ -1,14 +1,14 @@
 ---
 title: "Định lý Church-Rosser"
 source: content/F5-computability/05-lambda-calculus/03-lcalc-church-rosser.md
-source_hash: "9c0d011e"
+source_hash: "586b8af7"
 translator: agent
 reviewed_by: ""
 ---
 
 Một hạng thức có hai redex có thể được rút gọn theo hai cách. Nếu hai cách đó có thể kết thúc ở hai dạng chuẩn khác nhau thì một hạng thức sẽ không có một giá trị duy nhất. Mục này chứng minh rằng điều đó không thể xảy ra.
 
-::: theorem thm:lcalc-church-rosser (Định lý Church-Rosser)
+::: theorem thm:lcalc-church-rosser (Định lý Church-Rosser) {lean="none: chứng minh cần phép rút gọn song song, và chứng minh này dài"}
 Nếu $M \twoheadrightarrow_\beta N_1$ và $M \twoheadrightarrow_\beta N_2$ thì có một hạng thức $P$ với $N_1 \twoheadrightarrow_\beta P$ và $N_2 \twoheadrightarrow_\beta P$.
 :::
 
@@ -35,7 +35,7 @@ Bên trái: một β-bước ở mỗi bên không khép kín hình thoi, vì b�
 4. *Lát kín.* Theo bước 3, hai bước song song từ $M$ gặp nhau tại $M^*$. Cho $M = A_0 \Rightarrow A_1 \Rightarrow \dots \Rightarrow A_m = N_1$ và $M = B_0 \Rightarrow \dots \Rightarrow B_n = N_2$, ta lấp đầy hình chữ nhật của @fig:lcalc-diamond bằng $m n$ hình thoi. Góc xa của nó, $P$, đi tới được từ $N_1$ và từ $N_2$, và bước 1 cho định lý.
 :::
 
-::: theorem thm:lcalc-unique-normal-form (Hệ quả của tính hợp lưu)
+::: theorem thm:lcalc-unique-normal-form (Hệ quả của tính hợp lưu) {lean="none: chứng minh cần định lý Church-Rosser, mà thư viện này chưa phát biểu"}
 1. Nếu $M =_\beta N$ thì $M$ và $N$ có một kết quả rút gọn chung: $M \twoheadrightarrow_\beta P$ và $N \twoheadrightarrow_\beta P$ với một $P$ nào đó.
 2. Một hạng thức có nhiều nhất một dạng chuẩn β, sai khác tương đương α.
 3. Nếu $M =_\beta N$ và $N$ ở dạng chuẩn β thì $M \twoheadrightarrow_\beta N$.
@@ -55,7 +55,7 @@ Phần 4 làm cho phép tính phi mâu thuẫn: $\lambda x y.\, x \ne_\beta \lam
 
 Tính hợp lưu không nói rằng mọi phép rút gọn đều tìm ra dạng chuẩn: trên $(\lambda x.\, y)\, \Omega$, thứ tự áp dụng không bao giờ tìm ra. Có một chiến lược luôn tìm ra.
 
-::: theorem thm:lcalc-standardization (Chuẩn hóa)
+::: theorem thm:lcalc-standardization (Chuẩn hóa) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Nếu $M$ có một dạng chuẩn β $N$ thì thứ tự chuẩn đi từ $M$ tới $N$ trong hữu hạn bước.
 :::
 

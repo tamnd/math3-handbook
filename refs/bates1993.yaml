@@ -1,0 +1,12 @@
+key: bates1993
+type: article
+authors: [S. M. Bates]
+title: Toward a precise smoothness hypothesis in Sard's theorem
+journal: Proceedings of the American Mathematical Society
+volume: 117
+number: 1
+year: 1993
+pages: 279-283
+doi: 10.1090/S0002-9939-1993-1112486-4
+open: false
+note: Shows that for m > n Sard's theorem holds for maps from R^m to R^n of class C^(m-n) whose derivatives of order m - n are locally Lipschitz.

@@ -4,7 +4,7 @@ title: Complexity is not computable
 
 Berry's paradox asks for "the least integer not nameable in fewer than nineteen syllables". That phrase has eighteen syllables, so it names the integer in fewer than nineteen. Russell printed the paradox in 1908 and credited it to G. G. Berry of the Bodleian Library at Oxford [@russell1908]. "Nameable" is too vague for a proof, but "printed by a program of length $\ell$" is not, and the paradox becomes a theorem.
 
-::: theorem thm:kolm-uncomputable ($C$ is not computable)
+::: theorem thm:kolm-uncomputable ($C$ is not computable) {lean="none: the proof needs a machine that searches for strings of high complexity, and it is long"}
 Let $g$ be a total computable function from strings to $\mathbb{N}$ with $g(x) \le C(x)$ for every $x$. Then $g$ is bounded. In particular, $C$ is not computable.
 :::
 
@@ -22,7 +22,7 @@ Left: the program that searches for the first string $x$ with $g(x) > L$, made o
 
 So no program computes a lower bound of $C$ that grows. Upper bounds are another matter. Run $U$ on all short programs at once; whenever one halts with output $x$, its length is an upper bound for $C(x)$.
 
-::: proposition prop:kolm-from-above ($C$ is computable from above)
+::: proposition prop:kolm-from-above ($C$ is computable from above) {lean="none: the proof is long and is left to a later pass"}
 Let $c$ be the constant of @prop:kolm-upper, and let $C_s(x)$ be the least $|p|$ over the $p$ with $|p| \le |x| + c$ on which $U$ halts with output $x$ within $s$ steps, or $|x| + c$ if there is none. Then $C_s(x)$ is computable in $s$ and $x$, it does not increase with $s$, and $C(x) = \lim_{s \to \infty} C_s(x)$. Hence:
 
 1. $C$ is limit computable as a function of $\mathrm{num}(x)$ (@def:ahier-limit-computable);

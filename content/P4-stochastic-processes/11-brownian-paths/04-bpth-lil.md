@@ -6,7 +6,7 @@ Now fix the starting point and let the time grow. Put
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:bpth-psi}
 For one fixed time $t$ the probability that $B_t$ exceeds $\psi(t)$ is small, but the path has many chances. P3 states the answer for sums of i.i.d. variables without a proof (@prop:slaw-lil). We prove it for Brownian motion. First we need the maximum over an interval of time.
 
-::: lemma lem:bpth-maximal (Lévy's inequality for the path)
+::: lemma lem:bpth-maximal (Lévy's inequality for the path) {lean="none: the proof needs the reflection principle or Doob's inequality in continuous time, which are not in Lean yet"}
 For $T > 0$ and $\lambda > 0$,
 $$ \mathbb{P}\Big( \sup_{0 \le s \le T} B_s \ge \lambda \Big) \le 2 \, \mathbb{P}(B_T \ge \lambda) . $$
 :::
@@ -17,7 +17,7 @@ $$ \mathbb{P}\Big( \sup_{s \le T} B_s \ge \lambda \Big) \le \mathbb{P}\Big( \sup
 and the right side tends to $2 \, \mathbb{P}(B_T \ge \lambda)$ as $\mu \uparrow \lambda$.
 :::
 
-::: theorem thm:bpth-lil (Law of the iterated logarithm for Brownian motion)
+::: theorem thm:bpth-lil (Law of the iterated logarithm for Brownian motion) {lean="none: the law of the iterated logarithm for Brownian motion has a long proof that is not in Lean yet"}
 Almost surely
 $$ \limsup_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = 1 \qquad \text{and} \qquad \liminf_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = -1 . $$
 :::
@@ -36,7 +36,7 @@ Almost surely this holds for every whole $q \ge 2$, and the bracket tends to $1$
 
 The times $q^n$ are far apart. This makes the increments $D_n$ almost as large as the values $B_{q^n}$, so the values behave like independent trials. At the time $q^n$ there have been $n$ trials, and $\log n$ is about $\log \log q^n$. This is where the double logarithm comes from.
 
-::: corollary cor:bpth-local-lil (The law at time 0)
+::: corollary cor:bpth-local-lil (The law at time 0) {lean="none: the proof rests on the law of the iterated logarithm for Brownian motion, which is not in Lean yet"}
 Let $s \ge 0$. Almost surely
 $$ \limsup_{h \downarrow 0} \frac{B_{s+h} - B_s}{\sqrt{2 h \log \log(1/h)}} = 1 \qquad \text{and} \qquad \liminf_{h \downarrow 0} \frac{B_{s+h} - B_s}{\sqrt{2 h \log \log(1/h)}} = -1 . $$
 :::

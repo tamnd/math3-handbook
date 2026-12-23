@@ -1,7 +1,7 @@
 ---
 title: Lấy điều kiện và hồi quy
 source: content/P4-stochastic-processes/09-gaussian-processes/07-gpr-regression.md
-source_hash: "0ea4255e"
+source_hash: "a8dcd14b"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ $$ Y_i = X_{t_i} + \varepsilon_i , \qquad i = 1, \ldots, n , $$ {#eq:gpr-observa
 trong đó các $\varepsilon_i$ độc lập, có phân phối chuẩn với kỳ vọng $0$ và phương sai $\sigma^2 \ge 0$, và độc lập với $X$. Viết $Y = (Y_1, \ldots, Y_n)$, $m_n = (m(t_i))_i$, $k(s) = (K(s, t_i))_i$ và
 $$ A = \big( K(t_i, t_j) \big)_{i, j} + \sigma^2 I . $$
 
-::: theorem thm:gpr-posterior (Quá trình Gauss khi biết các giá trị có nhiễu)
+::: theorem thm:gpr-posterior (Quá trình Gauss khi biết các giá trị có nhiễu) {lean="none: phân phối có điều kiện và công thức mật độ Gauss là dài và Lean chưa có"}
 Cho $A$ khả nghịch. Điều này đúng nếu $\sigma^2 > 0$. Với $y \in \mathbb{R}^n$ và $s, t \in T$, đặt
 $$ \hat m_y(s) = m(s) + \langle k(s), A^{-1} (y - m_n) \rangle , \qquad \hat K(s, t) = K(s, t) - \langle k(s), A^{-1} k(t) \rangle . $$ {#eq:gpr-posterior}
 

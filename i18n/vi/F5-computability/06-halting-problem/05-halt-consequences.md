@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả
 source: content/F5-computability/06-halting-problem/05-halt-consequences.md
-source_hash: "5b3c92f8"
+source_hash: "89007239"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bản thân thời gian chạy của $P_e$ trên $e$ là bộ phận tính đư�
 
 Chương 2 đã định nghĩa hàm $\Sigma(n)$ của Radó, số lớn nhất các chữ số $1$ mà một máy với $n$ trạng thái để lại trên băng trống khi nó dừng (@def:turm-busy-beaver). Phép tìm kiếm của Chương 2 chỉ cho các cận dưới, và Lin đã chứng minh chúng là chính xác với $n = 3$. Một phép tìm kiếm không thể làm hơn, vì nó không thể phân biệt một máy dừng muộn với một máy không bao giờ dừng. Định lý tiếp theo nói rằng không phương pháp nào làm được.
 
-::: theorem thm:halt-busy-beaver (Radó)
+::: theorem thm:halt-busy-beaver (Radó) {lean="none: thư viện này chưa có hàm hải ly bận rộn"}
 Với mọi hàm toàn phần tính được $f \colon \mathbb{N} \to \mathbb{N}$ có một $n_0$ với $\Sigma(n) > f(n)$ với mọi $n \ge n_0$. Nói riêng, $\Sigma$ không tính được, và $S$ cũng vậy.
 :::
 

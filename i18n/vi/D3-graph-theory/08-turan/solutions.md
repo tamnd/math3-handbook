@@ -59,7 +59,7 @@ Hai đầu mút có bậc 1 và $n - 2$ đỉnh còn lại có bậc 2, nên c�
 :::
 
 ::: solution exr:tur-triangle-count
-Cho cạnh mới là $uv$ nằm trong phía $A$. Một tam giác phải dùng $uv$, vì phần còn lại của đồ thị là hai phía. Đỉnh thứ ba của nó là một láng giềng chung của $u$ và $v$, và đó là $n/2$ đỉnh của phía kia. @prop:tur-triangle-count cho $(n^2 + 4)/(3n)$, khoảng $n/3$.
+Cho cạnh mới là $uv$ nằm trong phía $A$. Một tam giác phải dùng $uv$, vì phần còn lại của đồ thị là hai phía. Đỉnh thứ ba của nó là một đỉnh kề chung của $u$ và $v$, và đó là $n/2$ đỉnh của phía kia. @prop:tur-triangle-count cho $(n^2 + 4)/(3n)$, khoảng $n/3$.
 :::
 
 ::: solution exr:tur-path-p4
@@ -94,7 +94,7 @@ $$ 2 e(\operatorname{ER}_p) = (p + 1)\, p + p^2 (p + 1) = p (p + 1)^2 . $$
 :::
 
 ::: solution exr:tur-reiman
-Tổng $\sum_v \binom{\deg v}{2}$ đếm các cặp $\{a, b\}$ có một láng giềng chung $v$, mỗi lần cho một $v$ như vậy. Khi không có $C_4$, một cặp có nhiều nhất một láng giềng chung, nên tổng nhiều nhất là $\binom{n}{2}$. Theo @eq:tur-cs-degrees, $\sum_v (\deg v)^2 \ge 4m^2/n$, nên $4m^2/n - 2m \le n(n-1)$. Bất đẳng thức bậc hai theo $m$ này cho $m \le \frac{n}{4}(1 + \sqrt{4n - 3})$. Với $n = p^2 + p + 1$ ta có $4n - 3 = (2p + 1)^2$, nên cận là $\frac{1}{2}(p+1)(p^2 + p + 1)$. Đồ thị $\operatorname{ER}_p$ chỉ thiếu $\frac{p+1}{2}$ so với cận này.
+Tổng $\sum_v \binom{\deg v}{2}$ đếm các cặp $\{a, b\}$ có một đỉnh kề chung $v$, mỗi lần cho một $v$ như vậy. Khi không có $C_4$, một cặp có nhiều nhất một đỉnh kề chung, nên tổng nhiều nhất là $\binom{n}{2}$. Theo @eq:tur-cs-degrees, $\sum_v (\deg v)^2 \ge 4m^2/n$, nên $4m^2/n - 2m \le n(n-1)$. Bất đẳng thức bậc hai theo $m$ này cho $m \le \frac{n}{4}(1 + \sqrt{4n - 3})$. Với $n = p^2 + p + 1$ ta có $4n - 3 = (2p + 1)^2$, nên cận là $\frac{1}{2}(p+1)(p^2 + p + 1)$. Đồ thị $\operatorname{ER}_p$ chỉ thiếu $\frac{p+1}{2}$ so với cận này.
 :::
 
 ::: solution exr:tur-erdos-stone-paper

@@ -8,7 +8,7 @@ A1 showed that a square matrix $A$ multiplies volumes by $|\det A|$ (@thm:det-vo
 
 The first question is whether $A(D)$ has a volume at all. Its boundary must have content zero. The next lemma shows that maps which do not stretch distances too much keep sets of content zero thin.
 
-::: lemma lem:cov-lipschitz-content-zero (Images of sets of content zero)
+::: lemma lem:cov-lipschitz-content-zero (Images of sets of content zero) {lean="none: the proof needs a cover of a set of content zero by small cubes, and it is long"}
 1. Let $Z \subseteq \mathbb{R}^n$ have content zero, and let $\mathbf{g} \colon Z \to \mathbb{R}^n$ satisfy $\lVert \mathbf{g}(\mathbf{x}) - \mathbf{g}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ for all $\mathbf{x}, \mathbf{y}$ in $Z$. Then $\mathbf{g}(Z)$ has content zero.
 2. Let $U \subseteq \mathbb{R}^n$ be open, let $\mathbf{g} \colon U \to \mathbb{R}^n$ be of class $C^1$, and let $Z$ be a set of content zero whose closure is a compact subset of $U$. Then $\mathbf{g}(Z)$ has content zero.
 :::

@@ -1,0 +1,12 @@
+key: zivlempel1978
+type: article
+authors: [Jacob Ziv, Abraham Lempel]
+title: Compression of individual sequences via variable-rate coding
+journal: IEEE Transactions on Information Theory
+volume: 24
+number: 5
+year: 1978
+pages: 530-536
+doi: 10.1109/TIT.1978.1055934
+open: false
+note: Introduces the parsing of a sequence into new phrases and the compression method that uses it.

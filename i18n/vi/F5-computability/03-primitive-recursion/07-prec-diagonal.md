@@ -1,7 +1,7 @@
 ---
 title: "Một lập luận đường chéo"
 source: content/F5-computability/03-primitive-recursion/07-prec-diagonal.md
-source_hash: "06276df5"
+source_hash: "b86c5528"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ theo sau là $150$, $297$ và $462$ cho $\operatorname{succ} \circ \operatorname
 
 Cho $f_0, f_1, f_2, \dots$ là các hạng thức có số ngôi $1$ theo thứ tự các mã của chúng, và cũng viết $f_e$ cho hàm của hạng thức đó. Mọi hàm đệ quy nguyên thủy một biến là $f_e$ với một $e$ nào đó, thực ra với vô hạn $e$. Nó có một hạng thức $t$ có số ngôi $1$ theo @def:prec-primitive-recursive, và $\operatorname{proj}^1_1 \circ t$, $\operatorname{proj}^1_1 \circ (\operatorname{proj}^1_1 \circ t)$, $\dots$ là các hạng thức khác cho cùng một hàm.
 
-::: theorem thm:prec-diagonal (Hàm đường chéo)
+::: theorem thm:prec-diagonal (Hàm đường chéo) {lean="none: phát biểu dùng một cách đánh số các định nghĩa đệ quy nguyên thủy, mà Mathlib không có"}
 Hàm $d(e) = f_e(e) + 1$ là toàn phần và tính được, và nó không là đệ quy nguyên thủy.
 :::
 

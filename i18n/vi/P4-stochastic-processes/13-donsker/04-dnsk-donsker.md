@@ -1,7 +1,7 @@
 ---
 title: "Định lý Donsker"
 source: content/P4-stochastic-processes/13-donsker/04-dnsk-donsker.md
-source_hash: "748598db"
+source_hash: "6e5d2989"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bây giờ cho $\xi_1, \xi_2, \ldots$ độc lập cùng phân phối với trun
 
 ## Hữu hạn thời điểm
 
-::: lemma lem:dnsk-fdd (Sự hội tụ tại hữu hạn thời điểm)
+::: lemma lem:dnsk-fdd (Sự hội tụ tại hữu hạn thời điểm) {lean="none: chứng minh cần định lý giới hạn trung tâm nhiều chiều với các số gia độc lập, mà Lean chưa có"}
 1. Ta có $\max_{k \le n} \lvert \xi_k \rvert / (\sigma \sqrt n) \to 0$ theo xác suất.
 2. Với $t_1, \ldots, t_m \in [0, 1]$ ta có $(\widetilde{W}_n(t_1), \ldots, \widetilde{W}_n(t_m)) \Rightarrow (B_{t_1}, \ldots, B_{t_m})$.
 :::
@@ -36,7 +36,7 @@ Cặp $(\widetilde{W}_n(\frac12), \widetilde{W}_n(1))$ trong $500$ bước ngẫ
 
 Để có tính chặt, ta cần cực đại của $\lvert S_k \rvert$ trong một khối bước. Bất đẳng thức Kolmogorov (@thm:slaw-maximal) cho $\mathbb{P}(\max_{k \le n} \lvert S_k \rvert \ge L \sigma \sqrt n) \le L^{-2}$. Như thế là chưa đủ. Một khối có độ dài $\delta$ cần $L$ cỡ $\varepsilon / \sqrt\delta$, nên cận của nó cỡ $\delta / \varepsilon^2$, và tổng trên $\frac1\delta$ khối không tiến tới $0$. Bổ đề tiếp theo tốt hơn, vì nó dùng định lý giới hạn trung tâm ở cuối khối.
 
-::: lemma lem:dnsk-maximal (Cực đại của một khối)
+::: lemma lem:dnsk-maximal (Cực đại của một khối) {lean="none: bất đẳng thức cực đại cho bước ngẫu nhiên có một chứng minh dài mà Lean chưa có"}
 Cho các bước có phương sai $1$.
 
 1. Nếu $\lambda^2 \ge 2n$, thì $\mathbb{P}\big(\max_{k \le n} \lvert S_k \rvert \ge 2 \lambda\big) \le 2 \, \mathbb{P}(\lvert S_n \rvert \ge \lambda)$.
@@ -57,7 +57,7 @@ Mỗi bước chỉ có mômen bậc hai, vậy mà ở giới hạn cực đạ
 
 ## Định lý
 
-::: theorem thm:dnsk-donsker (Nguyên lý bất biến Donsker)
+::: theorem thm:dnsk-donsker (Nguyên lý bất biến Donsker) {lean="none: chứng minh dựa vào tính chặt trong không gian hàm liên tục và sự hội tụ tại hữu hạn thời điểm, mà Lean chưa có"}
 Cho $\xi_1, \xi_2, \ldots$ độc lập cùng phân phối với trung bình $0$ và phương sai $\sigma^2 \in (0, \infty)$, cho $\widetilde{W}_n$ là bước ngẫu nhiên co giãn, và cho $B$ là một chuyển động Brown. Khi đó
 $$ \widetilde{W}_n \Rightarrow B \qquad \text{trên } C[0, 1] . $$
 Đây là **nguyên lý bất biến Donsker**, còn được gọi là định lý giới hạn trung tâm phiếm hàm.
@@ -75,7 +75,7 @@ Khi $\delta \to 0$ thì $L \to \infty$, và vế phải tiến tới $0$ theo ph
 
 Điều này chứng minh @prop:brown-donsker. Trước đó @exr:bmc-chentsov1956 đã chứng minh nó dưới điều kiện mạnh hơn $\mathbb{E}[\xi_1^4] < \infty$, bằng các mômen của các số gia. Từ “bất biến” nói rằng giới hạn không đổi nếu ta thay đổi phân phối của các bước.
 
-::: corollary cor:dnsk-functionals (Giới hạn của các phiếm hàm)
+::: corollary cor:dnsk-functionals (Giới hạn của các phiếm hàm) {lean="none: chứng minh dựa vào nguyên lý bất biến Donsker, mà Lean chưa có"}
 Cho $h : C[0, 1] \to \mathbb{R}$ là hàm Borel và liên tục tại $B$ hầu chắc chắn, tức là $\mathbb{P}(B \in D_h) = 0$. Khi đó $h(\widetilde{W}_n) \Rightarrow h(B)$, với mọi phân phối của các bước có trung bình $0$ và phương sai trong $(0, \infty)$.
 :::
 

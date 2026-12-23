@@ -1,7 +1,7 @@
 ---
 title: Máy Turing và máy thanh ghi
 source: content/F5-computability/02-turing-machines/05-turm-equivalence.md
-source_hash: "c8d74781"
+source_hash: "c603c542"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Các thanh ghi $R_0 = 3$, $R_1 = 2$, $R_2 = 0$ và $R_3 = 1$ trên một băng, 
 5. $\mathrm{halt}$, hoặc một số nằm ngoài $1, \dots, n$: xóa mọi khối trừ khối của $R_0$, xóa $\$$ và các dấu phân cách, và dừng trên số $1$ đầu tiên của $R_0$
 :::
 
-::: theorem thm:turm-simulates-regm (Một máy Turing mô phỏng một máy thanh ghi)
+::: theorem thm:turm-simulates-regm (Một máy Turing mô phỏng một máy thanh ghi) {lean="none: chứng minh dựng một phép mô phỏng máy này bằng máy khác, và chứng minh này dài"}
 Với mọi chương trình $P$ và mọi $k$, máy $M_P$ của @alg:turm-from-regm tính hàm bộ phận $\varphi^{(k)}_P$ của $k$ biến mà $P$ tính. Vậy mọi hàm bộ phận tính được đều tính được bằng máy Turing.
 :::
 
@@ -52,7 +52,7 @@ $$ \text{sang phải:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}
 Băng dưới dạng hai số trong cơ số $3$, với ký hiệu trống là chữ số $0$. Ở trên, các ô $1, 2$ bên trái đầu đọc cho $L = 2 + 1 \cdot 3 = 5$, và các ô $1, 0, 2$ từ đầu đọc trở đi cho $R = 1 + 0 \cdot 3 + 2 \cdot 9 = 19$, và đầu đọc đọc $19 \bmod 3 = 1$. Máy viết $2$ và dịch sang phải. Ở dưới, $L' = 3 \cdot 5 + 2 = 17$ và $R' = (19 - 1 + 2) \operatorname{div} 3 = 6$.
 :::
 
-::: theorem thm:turm-regm-simulates (Một máy thanh ghi mô phỏng một máy Turing)
+::: theorem thm:turm-regm-simulates (Một máy thanh ghi mô phỏng một máy Turing) {lean="none: chứng minh dựng một phép mô phỏng máy này bằng máy khác, và chứng minh này dài"}
 Với mọi máy Turing $M$ tính một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$, có một chương trình thanh ghi tính $f$. Vậy mọi hàm bộ phận tính được bằng máy Turing đều tính được.
 :::
 
@@ -66,7 +66,7 @@ Ta viết một chương trình macro, mà @prop:rgm-macro biến thành một c
 Xét lúc chương trình đi vào khối của một trạng thái lần thứ $(t+1)$ tính trên toàn bộ lần chạy. Bằng quy nạp theo $t$, khi đó $L$ và $R$ là hai nửa của băng của $M$ sau $t$ bước, và trạng thái đó là trạng thái của $M$. Vậy chương trình dừng đúng khi $M$ dừng, với $f(x_1, \dots, x_k)$ trong $R_0$.
 :::
 
-::: theorem thm:turm-equivalence (Máy Turing và máy thanh ghi trùng khớp)
+::: theorem thm:turm-equivalence (Máy Turing và máy thanh ghi trùng khớp) {lean="none: chứng minh cần hai phép mô phỏng, mà thư viện này chưa phát biểu"}
 Một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ là tính được bằng máy Turing khi và chỉ khi nó tính được theo nghĩa của @def:rgm-computable.
 :::
 
@@ -80,7 +80,7 @@ Một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ là t�
 
 Chương trình của @thm:turm-regm-simulates dùng một số cố định các thanh ghi, bất kể đầu vào. Minsky đã chỉ ra rằng hai thanh ghi là đủ, nếu đầu vào và đầu ra được mã hóa [@minsky1961].
 
-::: proposition prop:turm-two-counters (Hai thanh ghi là đủ)
+::: proposition prop:turm-two-counters (Hai thanh ghi là đủ) {lean="none: chứng minh mã hóa các thanh ghi vào một số và mô phỏng máy, và chứng minh này dài"}
 Với mọi hàm bộ phận tính được $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$, có một chương trình có tính chất sau. Nó chỉ nêu tên $R_0$, $R_1$ và một thanh ghi $z$ cho goto mà nó không bao giờ tăng, và lần chạy của nó trên đầu vào $2^x$ dừng đúng khi $f(x) \downarrow$, khi đó với $2^{f(x)}$ trong $R_0$.
 :::
 

@@ -6,7 +6,7 @@ How far from $0$ does one walk go, if we follow it forever? The central limit th
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:dnsk-psi}
 By @thm:bpth-lil this is the right size for a Brownian motion. The embedding carries the result to walks. It is the statement @prop:slaw-lil, which was left without a proof there.
 
-::: theorem thm:dnsk-hartman-wintner (Law of the iterated logarithm, Hartman and Wintner)
+::: theorem thm:dnsk-hartman-wintner (Law of the iterated logarithm, Hartman and Wintner) {lean="none: the proof rests on the Skorokhod embedding and on the law of the iterated logarithm for Brownian motion, which are not in Lean yet"}
 Let $\xi_1, \xi_2, \ldots$ be i.i.d. with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$, and let $S_n = \xi_1 + \cdots + \xi_n$. Then almost surely
 $$ \limsup_{n \to \infty} \frac{S_n}{\sigma \, \psi(n)} = 1 \qquad \text{and} \qquad \liminf_{n \to \infty} \frac{S_n}{\sigma \, \psi(n)} = -1 . $$
 :::

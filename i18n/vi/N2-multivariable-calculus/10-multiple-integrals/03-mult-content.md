@@ -1,7 +1,7 @@
 ---
 title: Tập có thể tích không
 source: content/N2-multivariable-calculus/10-multiple-integrals/03-mult-content.md
-source_hash: "90e4761b"
+source_hash: "d037f8d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Các đường cong trong mặt phẳng là các ví dụ chính. @fig:mult-cont
 Đồ thị của $f(x) = x^2$ trên $[0, 1]$, được phủ bởi 8 hình chữ nhật. Trên đoạn $[\frac{k-1}{8}, \frac{k}{8}]$, hình chữ nhật chạy từ giá trị nhỏ nhất đến giá trị lớn nhất của $f$ trên đoạn đó. Tổng các chiều cao bằng $f(1) - f(0) = 1$, nên tổng diện tích là $\frac18$. Với $n$ đoạn, tổng diện tích là $\frac1n$.
 :::
 
-::: proposition prop:content-zero-graph (Đồ thị có thể tích không)
+::: proposition prop:content-zero-graph (Đồ thị có thể tích không) {lean="none: chứng minh cần một phân hoạch của hộp thành các hộp nhỏ, và chứng minh này dài"}
 Cho $K$ là một hộp trong $\mathbb{R}^{n-1}$ và $\varphi \colon K \to \mathbb{R}$ liên tục. Khi đó đồ thị
 $$ \Gamma = \{ (\mathbf{x}, \varphi(\mathbf{x})) : \mathbf{x} \in K \} \subseteq \mathbb{R}^n $$
 có thể tích không.
@@ -41,7 +41,7 @@ có thể tích $\big( M_S(\varphi) - m_S(\varphi) \big) v(S)$. Nếu $m_S(\varp
 
 ## Hàm khả tích có bước nhảy
 
-::: theorem thm:mult-integrable-content-zero (Gián đoạn trên một tập có thể tích không)
+::: theorem thm:mult-integrable-content-zero (Gián đoạn trên một tập có thể tích không) {lean="none: phát biểu dùng tính khả tích theo tổng dưới và tổng trên, mà thư viện này chưa định nghĩa"}
 Cho $Q$ là một hộp và $f \colon Q \to \mathbb{R}$ bị chặn. Giả sử các điểm của $Q$ tại đó $f$ không liên tục lập thành một tập $Z$ có thể tích không. Khi đó $f$ khả tích trên $Q$.
 :::
 

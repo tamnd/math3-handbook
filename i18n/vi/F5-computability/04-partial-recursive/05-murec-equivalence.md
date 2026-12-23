@@ -1,14 +1,14 @@
 ---
 title: "Sự tương đương của các mô hình"
 source: content/F5-computability/04-partial-recursive/05-murec-equivalence.md
-source_hash: "61bef5fe"
+source_hash: "8a7befa5"
 translator: agent
 reviewed_by: ""
 ---
 
 Giờ ta có ba định nghĩa của một hàm tính được: bằng các chương trình thanh ghi (@def:rgm-computable), bằng các máy Turing (@def:turm-computable) và bằng các hạng thức đệ quy (@def:murec-partial-recursive). Chúng được xây dựng theo những cách khác nhau, với những thành phần cơ bản khác nhau, và chúng trùng nhau.
 
-::: theorem thm:murec-equivalence (Sự tương đương của các mô hình)
+::: theorem thm:murec-equivalence (Sự tương đương của các mô hình) {lean="none: chứng minh cần dạng chuẩn và các chương trình cho các hàm đệ quy bộ phận, mà thư viện này chưa phát biểu"}
 Với một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ với $k \ge 1$, các điều sau là tương đương:
 
 1. $f$ tính được bằng một chương trình thanh ghi;
@@ -30,7 +30,7 @@ Vì ba lớp này trùng nhau, tập sách dùng các từ *tính được*, *đ
 
 Các mô hình tính trên các số, và các mã của Chương 1 đưa các phép tính tới các đối tượng hữu hạn khác. Một hàm trên các xâu, trên các số nguyên hay trên các danh sách là tính được khi hàm mà nó cảm sinh trên các mã là tính được. Với các số nguyên ta dùng mã $\zeta(n) = 2n$ với $n \ge 0$ và $\zeta(n) = -2n - 1$ với $n < 0$, mã liệt kê $0, -1, 1, -2, 2, \dots$ thành $0, 1, 2, 3, 4, \dots$. Các danh sách số tự nhiên có các mã của @thm:rgm-sequence-coding, và các xâu trên $\{1, \dots, b\}$ có các mã $\operatorname{str}_b$ của @prop:rgm-strings.
 
-::: proposition prop:murec-strings (Tính toán trên các mã)
+::: proposition prop:murec-strings (Tính toán trên các mã) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các hàm sau của các mã là đệ quy nguyên thủy.
 
 1. Với các xâu trên $\{1, \dots, b\}$: chữ cái cuối, phần còn lại khi bỏ chữ cái cuối, việc thêm một chữ cái vào cuối, độ dài và phép nối.

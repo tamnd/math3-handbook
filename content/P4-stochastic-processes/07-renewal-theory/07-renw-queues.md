@@ -12,7 +12,7 @@ Customer $i$ arrives at the time $a_i$, with $0 \le a_1 \le a_2 \le \cdots$, and
 
 We call such a system a *queue with regeneration*. The number of servers and the order of service are free.
 
-::: theorem thm:renw-little (Little's law)
+::: theorem thm:renw-little (Little's law) {lean="none: the proof rests on the renewal reward theorem, which is not in Lean yet"}
 In a queue with regeneration the following limits exist almost surely:
 $$ \lambda = \lim_{t \to \infty} \frac{A(t)}{t} = \frac{\mathbb{E}[\nu_1]}{\mu} , \qquad W = \lim_{n \to \infty} \frac1n \sum_{i=1}^n W_i = \frac{\mathbb{E}[V_1]}{\mathbb{E}[\nu_1]} , \qquad L = \lim_{t \to \infty} \frac1t \int_0^t Q_s \, ds = \frac{\mathbb{E}[V_1]}{\mu} . $$ {#eq:renw-little}
 So $L = \lambda W$. This is **Little's law**.
@@ -43,7 +43,7 @@ $$ D_{n+1} = \max(D_n - 1, 0) + J_{n+1} , \qquad D_0 = 0 . $$ {#eq:renw-departur
 The $J_n$ are i.i.d., since they count arrivals in disjoint service periods. Given $B = b$, the number $J$ is Poisson with the mean $\lambda b$. So $(D_n)$ is a Markov chain on $\mathbb{N}$, the *embedded chain*. Chapter 3 studied it for Poisson $J$, the case of a constant service time. Here
 $$ \mathbb{E}[J] = \rho , \qquad \mathbb{E}[J(J - 1)] = \lambda^2 \, \mathbb{E}[B^2] . $$ {#eq:renw-arrival-moments}
 
-::: proposition prop:renw-pollaczek-khinchine (Pollaczek-Khinchine formula)
+::: proposition prop:renw-pollaczek-khinchine (Pollaczek-Khinchine formula) {lean="none: the proof rests on the ergodic theory of Markov chains, which is not in Lean yet"}
 Let $\rho < 1$ and $\mathbb{E}[B^2] < \infty$. The embedded chain is irreducible, aperiodic and positive recurrent. Its stationary law $\pi$ has $\pi(0) = 1 - \rho$ and the mean
 $$ \sum_{j \ge 0} j \, \pi(j) = \rho + \frac{\lambda^2 \, \mathbb{E}[B^2]}{2 (1 - \rho)} . $$ {#eq:renw-pk}
 This mean is also the long-run mean number $L$ in the system.

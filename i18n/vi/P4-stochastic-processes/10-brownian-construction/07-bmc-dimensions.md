@@ -1,7 +1,7 @@
 ---
 title: Nhiều chiều và không gian quỹ đạo
 source: content/P4-stochastic-processes/10-brownian-construction/07-bmc-dimensions.md
-source_hash: "d708d113"
+source_hash: "4dd4802d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một quá trình $B = (B^1, \ldots, B^d)$ nhận giá trị trong $\mathbb{R}^d
 
 Chuyển động này tồn tại: lấy các tọa độ của một tích của $d$ không gian xác suất, mỗi không gian mang một chuyển động Brown. Với $s < t$, số gia $B_t - B_s$ có hàm mật độ $(2 \pi (t - s))^{-d/2} e^{-\lvert x \rvert^2 / (2 (t - s))}$. Hàm mật độ này chỉ phụ thuộc vào độ dài $\lvert x \rvert$, và tính đối xứng này đúng cho cả quỹ đạo.
 
-::: proposition prop:bmc-rotation (Các phép quay)
+::: proposition prop:bmc-rotation (Các phép quay) {lean="none: chứng minh cần tính Gauss đồng thời của các quá trình Gauss độc lập, mà Mathlib không có"}
 Cho $B$ là một chuyển động Brown $d$ chiều và $Q$ là một ma trận trực giao cỡ $d \times d$. Khi đó $(Q B_t)_{t \ge 0}$ là một chuyển động Brown $d$ chiều. Đặc biệt, $\langle u, B_t \rangle$ là một chuyển động Brown thực với mỗi vectơ đơn vị $u$.
 :::
 
@@ -42,7 +42,7 @@ Cho $C = C[0, \infty)$ là tập các hàm liên tục $w \colon [0, \infty) \to
 $$ \rho(v, w) = \sum_{n=1}^\infty 2^{-n} \min\Big(1, \max_{0 \le t \le n} \lvert v(t) - w(t) \rvert\Big) . $$ {#eq:bmc-path-metric}
 Khi đó $\rho(w_k, w) \to 0$ khi và chỉ khi $w_k \to w$ đều trên $[0, n]$ với mỗi $n$, tức là trên mỗi tập compact. Cho $\mathcal{C}$ là σ-đại số trên $C$ sinh bởi các tọa độ $w \mapsto w(t)$, $t \ge 0$, như trong P3.
 
-::: proposition prop:bmc-borel-cylinder (Các tập Borel của không gian quỹ đạo)
+::: proposition prop:bmc-borel-cylinder (Các tập Borel của không gian quỹ đạo) {lean="none: metric Polish trên không gian các quỹ đạo liên tục trên nửa đường thẳng và sự trùng nhau của σ-đại số Borel với σ-đại số trụ là dài và Lean chưa có"}
 Không gian mêtric $(C, \rho)$ đầy đủ và khả li, nên $C$ là một không gian Ba Lan. σ-đại số Borel của nó là $\mathcal{C}$.
 :::
 

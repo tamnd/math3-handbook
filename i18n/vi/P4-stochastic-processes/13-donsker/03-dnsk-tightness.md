@@ -1,7 +1,7 @@
 ---
 title: "Tính chặt trong không gian các quỹ đạo"
 source: content/P4-stochastic-processes/13-donsker/03-dnsk-tightness.md
-source_hash: "744a5a94"
+source_hash: "42e02963"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Cho $\mu_1, \mu_2, \ldots$ là các phân phối trên $C[0, 1]$. Chúng có mô
 $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \mu_n\{x : \omega_x(\delta) \ge \varepsilon\} = 0 . $$ {#eq:dnsk-small-modulus}
 :::
 
-::: theorem thm:dnsk-tightness (Tính chặt trong $C[0, 1]$)
+::: theorem thm:dnsk-tightness (Tính chặt trong $C[0, 1]$) {lean="none: chứng minh kết hợp định lý Arzelà-Ascoli với một ước lượng dài cho môđun liên tục, mà Lean chưa có"}
 Một dãy $(\mu_n)$ các phân phối trên $C[0, 1]$ là [[tight-family|chặt]] khi và chỉ khi
 
 1. với mỗi $\eta > 0$ có một $a$ sao cho $\mu_n\{x : \lvert x(0) \rvert > a\} \le \eta$ với mọi $n$, và
@@ -70,7 +70,7 @@ Trung vị của $\omega_x(\delta)$ trên $400$ quỹ đạo mô phỏng từ h�
 
 ## Từ các điểm đến quỹ đạo
 
-::: proposition prop:dnsk-fdd-tight (Phân phối hữu hạn chiều và tính chặt)
+::: proposition prop:dnsk-fdd-tight (Phân phối hữu hạn chiều và tính chặt) {lean="none: chứng minh cần định lý Prokhorov qua isCompact_closure_of_isTightMeasureSet và sự kiện các phân phối hữu hạn chiều xác định một phân phối trên không gian các hàm liên tục trên đoạn đơn vị, mà Lean chưa có"}
 Cho $(\mu_n)$ là một dãy chặt các phân phối trên $C[0, 1]$. Giả sử với mọi $t_1, \ldots, t_m \in [0, 1]$, các ảnh của $\mu_n$ qua $x \mapsto (x(t_1), \ldots, x(t_m))$ hội tụ yếu tới một phân phối trên $\mathbb{R}^m$. Khi đó có một phân phối $\mu$ trên $C[0, 1]$ nhận các giới hạn này làm các phân phối hữu hạn chiều, và $\mu_n \Rightarrow \mu$.
 :::
 

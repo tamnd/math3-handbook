@@ -1,7 +1,7 @@
 ---
 title: "Định lý đẳng cấu Myhill"
 source: content/F5-computability/11-turing-degrees/03-tdeg-myhill.md
-source_hash: "2da18c0a"
+source_hash: "65d0cad9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hai tập tương đương $1$ chỉ khác nhau ở một cách đặt lại tê
 
 Một *đẳng cấu tính được* từ $A$ tới $B$ là một song ánh tính được $h \colon \mathbb{N} \to \mathbb{N}$ với $x \in A \iff h(x) \in B$ với mọi $x$. Nghịch đảo của nó cũng tính được: để tìm $h^{-1}(y)$, hãy tìm $x$ với $h(x) = y$.
 
-::: theorem thm:tdeg-myhill-isomorphism (Định lý đẳng cấu Myhill)
+::: theorem thm:tdeg-myhill-isomorphism (Định lý đẳng cấu Myhill) {lean="none: chứng minh dựng phép đẳng cấu bằng một cách dựng qua lại, và chứng minh này dài"}
 Nếu $A \le_1 B$ và $B \le_1 A$, thì có một đẳng cấu tính được từ $A$ tới $B$.
 :::
 
@@ -45,7 +45,7 @@ Cho $A$ là tập các số chẵn và $B$ là tập các bội của $3$. Các 
 $10$ bước đầu của `BackForth` cho các số chẵn (ở trên, tô đậm) và các bội của $3$ (ở dưới, tô đậm). Các đường liền là các bước đi tới, các đường nét đứt là các bước đi lui, và mỗi đường mang số thứ tự bước của nó. Bước $3$ đi theo chuỗi $f(1) = 1 = h(3)$, $f(3) = 4$.
 :::
 
-::: proposition prop:tdeg-creative-iso (Mọi tập sáng tạo đều là bản sao của $K$)
+::: proposition prop:tdeg-creative-iso (Mọi tập sáng tạo đều là bản sao của $K$) {lean="none: chứng minh cần các định lý của Myhill, mà thư viện này chưa phát biểu"}
 Mọi tập sáng tạo đều đẳng cấu tính được với $K$. Nói riêng, điều này đúng với $K_0$ và với $\mathrm{Thm}_T$ của @prop:tdeg-theory-creative.
 :::
 
