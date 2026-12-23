@@ -1,7 +1,7 @@
 ---
 title: Công thức nghịch đảo và tính duy nhất
 source: content/P3-probability-theory/06-characteristic-functions/03-chf-inversion.md
-source_hash: "ffffa90d"
+source_hash: "e9019006"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $U_1$ và $U_2$ độc lập và có phân phối đều trên $[0, 1]$. T�
 $$ \varphi(t) = \Big( \frac{e^{it} - 1}{it} \Big)^2 . $$
 Ta có lấy lại được hình tam giác từ $\varphi$ không? Hãy thử tích phân cắt cụt
 $$ f_T(x) = \frac{1}{2\pi} \int_{-T}^{T} e^{-itx} \varphi(t) \, dt . $$
-Chương trình Go tính nó bằng công thức hình thang và so sánh nó với hình tam giác trên $[-0.5, 2.5]$. Sai lệch lớn nhất là $0.10449$ với $T = 5$, $0.03320$ với $T = 20$ và $0.00633$ với $T = 100$. Điểm tệ nhất là đỉnh $x = 1$, tại đó $f_{100}(1) = 0.99367$. Tại $x = 0.5$ và $x = 1.5$, giá trị bằng $0.5$ tới năm chữ số thập phân.
+Chương trình Go tính nó bằng công thức hình thang và so sánh nó với hình tam giác trên $[-0.5, 2.5]$. Sai lệch lớn nhất là $0.10449$ với $T = 5$, $0.03320$ với $T = 20$ và $0.00633$ với $T = 100$. Điểm tệ nhất là đỉnh $x = 1$, tại đó $f_{100}(1) = 0.99367$. Tại $x = 0.5$ và $x = 1.5$, giá trị bằng $0.5$ tới năm chữ số thập phân. @fig:chf-inversion vẽ hình tam giác và ba trong số các hàm $f_T$.
 
 ::: figure fig:chf-inversion {fig=p3-chf-inversion width=0.8}
 Mật độ tam giác của $U_1 + U_2$ (nét đứt) và các tích phân nghịch đảo cắt cụt $f_T$ với $T = 2$, $5$ và $20$. Khi $T$ tăng, $f_T$ tiến tới hình tam giác. Các gợn sóng nhỏ còn lại gần ba góc, nơi mật độ không trơn.

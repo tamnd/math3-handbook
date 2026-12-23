@@ -1,7 +1,7 @@
 ---
 title: SVD dưới nhiễu
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/02-svdc-perturbation.md
-source_hash: "5bfe0746"
+source_hash: "35a43ab8"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,11 +31,13 @@ Giả sử $m \ge n$; nếu không thì chuyển vị. Ánh xạ $J$ của @eq:s
 
 Cận này là tuyệt đối: nó cho phép mọi giá trị kỳ dị dịch đi cùng một lượng. Các giá trị kỳ dị lớn được xác định với độ chính xác tương đối cao, còn một giá trị kỳ dị nằm dưới $\lVert E \rVert_2$ có thể bằng không. Một SVD ổn định ngược tính SVD chính xác của $A + E$ với $\lVert E \rVert_2$ là một bội vừa phải của $u \lVert A \rVert_2$. Vậy nó tìm mỗi $\sigma_i$ với sai số khoảng $u \sigma_1$, và đây chính là mức mà tại đó các giá trị trong @fig:svdc-opening chững lại.
 
+@fig:svdc-perturbation cho thấy một trường hợp điển hình: cận đúng với nhiều khoảng trống.
+
 ::: figure fig:svdc-perturbation {fig=c3-svdc-perturbation width=0.9}
 Các giá trị kỳ dị của một ma trận $A$ cỡ $8 \times 6$ với $\sigma(A) = (4, 3.2, 3, 1.5, 0.8, 0.3)$ (các chấm đen) và của $A + E$ với một $E$ ngẫu nhiên có chuẩn $\lVert E \rVert_2 = 0.25$ (các chấm màu nhấn). Mỗi $\sigma_i(A + E)$ nằm trong khoảng $\sigma_i(A) \pm 0.25$ (xám) của @thm:svdc-perturbation. Thay đổi lớn nhất là 0.095.
 :::
 
-@fig:svdc-perturbation cho thấy một trường hợp điển hình: cận đúng với nhiều khoảng trống. Với nhiều mục đích, một cận cho mọi thay đổi gộp lại thì tốt hơn. Nhắc lại rằng một chuẩn là [[unitarily-invariant-norm|bất biến unita]] khi $\lVert Q A Z \rVert = \lVert A \rVert$ với mọi ma trận trực giao $Q$ và $Z$.
+Với nhiều mục đích, một cận cho mọi thay đổi gộp lại thì tốt hơn. Nhắc lại rằng một chuẩn là [[unitarily-invariant-norm|bất biến unita]] khi $\lVert Q A Z \rVert = \lVert A \rVert$ với mọi ma trận trực giao $Q$ và $Z$.
 
 ::: theorem thm:svdc-mirsky (Mirsky)
 Cho $\Sigma(A)$ là ma trận cỡ $m \times n$ có $\sigma_1(A), \dots, \sigma_p(A)$ trên đường chéo, $p = \min(m, n)$. Với mọi chuẩn bất biến unita, $\lVert \Sigma(A + E) - \Sigma(A) \rVert \le \lVert E \rVert$. Với chuẩn Frobenius,

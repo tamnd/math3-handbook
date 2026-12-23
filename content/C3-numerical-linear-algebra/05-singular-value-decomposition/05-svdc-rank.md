@@ -32,11 +32,11 @@ and no matrix of rank at most $k$ is closer to $A$ in either norm.
 The difference $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ has orthonormal $u_j$ and $v_j$, so this sum is an SVD of it, with the singular values $\sigma_{k + 1} \ge \sigma_{k + 2} \ge \dots$. By @thm:norm-sigma its 2-norm is the largest, $\sigma_{k + 1}$, and its Frobenius norm is the root of the sum of squares. That no matrix of rank at most $k$ does better is @thm:eckart-young.
 :::
 
+@fig:svdc-image shows the truncated SVD of a picture. The picture has rank 25, and its singular values fall fast at first: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ and $\sigma_{21} / \sigma_1 = 0.027$. Rank 5 shows the disc and the square, but the diagonal bar, which is far from a product of a column profile and a row profile, is smeared, with ripples around it. Rank 20 is close to the picture.
+
 ::: figure fig:svdc-image {fig=c3-svdc-image width=0.95}
 A $48 \times 48$ picture drawn by the program, a disc, a diagonal bar and a square on a shaded background, and its truncated SVD of ranks 1, 5 and 20. The relative errors $\lVert A - A_k \rVert_F / \lVert A \rVert_F$ are 0.50, 0.23 and 0.039, each equal to the root of the tail sum in @eq:svdc-ak-error divided by $\lVert A \rVert_F$.
 :::
-
-@fig:svdc-image shows the truncated SVD of a picture. The picture has rank 25, and its singular values fall fast at first: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ and $\sigma_{21} / \sigma_1 = 0.027$. Rank 5 shows the disc and the square, but the diagonal bar, which is far from a product of a column profile and a row profile, is smeared, with ripples around it. Rank 20 is close to the picture.
 
 ## The randomized SVD
 

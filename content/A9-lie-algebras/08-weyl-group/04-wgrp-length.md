@@ -96,11 +96,11 @@ for _, b := range pos {
 
 In $A_n$ the formula is about permutations. The positive roots are $\varepsilon_i - \varepsilon_j$ with $i < j$, and $w(\varepsilon_i - \varepsilon_j) = \varepsilon_{w(i)} - \varepsilon_{w(j)}$. So $\ell(w)$ is the number of pairs $i < j$ with $w(i) > w(j)$, the inversions of the permutation. For the permutation $3142$ the pairs of values in the wrong order are $31$, $32$ and $42$, so the length is $3$.
 
+@fig:wgrp-length-a3 shows the numbers $1, 3, 5, 6, 5, 3, 1$ of elements of each length. To count them in another type, run @alg:wgrp-orbit from the point with $p_j = 1$ for all $j$. The next section shows that this orbit has one point for each element of $W$. The number of steps to the point $wv$ is $\ell(w)$.
+
 ::: figure fig:wgrp-length-a3 {fig=a9-wgrp-length-a3 width=1}
 The $24$ elements of $W(A_3) = S_4$ in rows by length, each written as the list $w(1)w(2)w(3)w(4)$. The length is on the left, and the number of elements of this length is on the right. The $36$ lines join $w$ and $ws_i$, which exchanges two neighboring places of the list.
 :::
-
-@fig:wgrp-length-a3 shows the numbers $1, 3, 5, 6, 5, 3, 1$ of elements of each length. To count them in another type, run @alg:wgrp-orbit from the point with $p_j = 1$ for all $j$. The next section shows that this orbit has one point for each element of $W$. The number of steps to the point $wv$ is $\ell(w)$.
 
 ::: check chk:wgrp-length
 1. Find the length of $s_1s_2s_1s_2s_1$ in $W(B_2)$ and in $W(A_2)$.
