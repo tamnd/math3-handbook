@@ -18,7 +18,7 @@ $$ \Big( \int_{\mathbb{R}} \int_{\mathbb{R}^n} |u(x, t)|^q \, dx \, dt \Big)^{1/
 For each fixed $t$ we have $\lVert u(\cdot, t) \rVert_2 = \lVert f \rVert_2$, so $u$ does not get smaller in $L^2$. The theorem says that in $L^q$ it is small for most times. The solution spreads (@fig:hrs-schrodinger).
 
 ::: figure fig:hrs-schrodinger {fig=n13-hrs-schrodinger width=0.95}
-The modulus $|u(x, t)|$ for $n = 1$. Left: $f(x) = e^{-x^2/2}$. Right: two packets $e^{-(x \pm 6)^2/2} \, e^{\pm 3ix/2}$ that move towards each other with the speed $3$. They meet at $t = 2$, where $|u(0, 2)| = 2 \cdot 17^{-1/4} = 0.985$.
+The modulus $|u(x, t)|$ for $n = 1$, darker where it is larger. Left: $f(x) = e^{-x^2/2}$. Right: two packets $e^{-(x \pm 6)^2/2} \, e^{\pm 3ix/2}$ that move towards each other with the speed $3$. They meet at $t = 2$ and interfere in stripes. In the middle $|u(0, 2)| = 2 \cdot 17^{-1/4} = 0.985$.
 :::
 
 The proof is the $TT^*$ method. The time is the variable along which we cut, and @prop:fpde-dispersion replaces the decay of $\check\mu$.
