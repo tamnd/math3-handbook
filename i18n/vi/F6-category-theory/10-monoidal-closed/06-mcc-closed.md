@@ -1,7 +1,7 @@
 ---
 title: Phạm trù đóng
 source: content/F6-category-theory/10-monoidal-closed/06-mcc-closed.md
-source_hash: "a5bb821d"
+source_hash: "4c05f0d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -114,7 +114,7 @@ Với $\mathcal{C}$ có một vật và một cấu xạ, ta lại được $\ma
 
 Phạm trù $\mathsf{Top}$ không đóng Descartes. Chứng minh dùng ánh xạ thương $q \colon \mathbb{R} \to \mathbb{R}/\mathbb{Z}$ co các số nguyên lại thành một điểm $\ast$. Nó là bộ đối cân bằng của phép nhúng $\mathbb{Z} \to \mathbb{R}$ và ánh xạ hằng $0$ (@ex:lim-coequalizers).
 
-::: proposition prop:mcc-top-not-ccc (Không gian tôpô không đóng Descartes)
+::: proposition prop:mcc-top-not-ccc (Không gian tôpô không đóng Descartes) {lean="none: chứng minh rằng tích của ánh xạ thương với ánh xạ đồng nhất của tập số hữu tỉ không phải là ánh xạ thương phải dựng một tập mở tường minh là hợp của các thớ, một việc dài"}
 Hàm tử $- \times \mathbb{Q} \colon \mathsf{Top} \to \mathsf{Top}$ không có liên hợp phải, vì $q \times 1_{\mathbb{Q}}$ không phải là một ánh xạ thương.
 :::
 

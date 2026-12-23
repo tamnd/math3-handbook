@@ -36,7 +36,7 @@ On a finite space, $F_x = F(U_x)$. A continuous section $\sigma$ over $U$ equals
 $$ F^{\#}(U) = \{ (g_x)_{x \in U} : g_x \in F(U_x), \ g_x|_{U_y} = g_y \text{ for all } x \in U, \ y \in U_x \} , \qquad \eta_U(s) = (s|_{U_x})_{x \in U} . $$ {#eq:shv-finite-sheafify}
 This is the sheaf of @prop:shv-finite with the values $F(U_x)$. The function `Sheafify` lists these families one point at a time, and also returns the map $\eta$.
 
-::: algorithm alg:shv-sheafify (Sheafification on a finite space)
+::: algorithm alg:shv-sheafify (Sheafification on a finite space) {lean="none: its spec is the description of sheaves on a finite space by families on the least open sets, which has no Lean form yet"}
 1. for each open set $U$
 2. | for the points $x$ of $X$ in order, set $g_x = -1$ outside $U$, and try each $g_x \in F(U_x)$ inside $U$
 3. | keep $g_x$ when $g_x|_{U_y} = g_y$ or $g_y|_{U_x} = g_x$ holds for each earlier point $y \in U$ that it applies to
@@ -82,7 +82,7 @@ The constant presheaf on the span space and its sheafification. Left: the consta
 
 The first two instances are cases of a fact that holds on every space.
 
-::: proposition prop:shv-constant (The sheaf of the constant presheaf)
+::: proposition prop:shv-constant (The sheaf of the constant presheaf) {lean="none: identifying the sheafification of the constant presheaf with the sheaf of locally constant maps needs the universal property of sheafification for this pair, which is long"}
 For each set $A$, the sheafification of the constant presheaf $P_A$ is the constant sheaf $\underline{A}$. If $U$ has $n$ components and each is open, then $\underline{A}(U) \cong A^n$.
 :::
 
@@ -132,7 +132,7 @@ Let $\varphi$ be a monomorphism, so that its kernel is $0$. The canonical morphi
 
 The cokernel needs the sheafification: the presheaf quotient need not be a sheaf, even when every stalk map is onto.
 
-::: proposition prop:shv-exponential (The exponential is onto only locally)
+::: proposition prop:shv-exponential (The exponential is onto only locally) {lean="none: local logarithms give exactness on stalks, but the proof that the identity of the punctured complex plane has no continuous logarithm needs a winding argument, which is long"}
 On $X = \mathbb{C} \setminus \{0\}$, the sequence of sheaves of abelian groups $0 \to \underline{2 \pi i \mathbb{Z}} \to C(-, \mathbb{C}) \to C(-, \mathbb{C}^\times) \to 0$, with the inclusion and $f \mapsto \exp \circ f$, is exact. The map $C(X, \mathbb{C}) \to C(X, \mathbb{C}^\times)$ is not onto.
 :::
 

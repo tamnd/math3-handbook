@@ -1515,6 +1515,8 @@ symbols:
         meaning: the modulus of continuity of the leading coefficients
       - scope: N11/12-elliptic-systems
         meaning: the direction x/|x| of a point x
+      - scope: G17/03-growth
+        meaning: 'the rate of growth of a group, the limit of b(n)^{1/n}'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2088,6 +2090,8 @@ symbols:
         meaning: the inner product of two forms in L^2, the integral of their inner product at each point
       - scope: T5/11-hilbert-symbol
         meaning: the Hilbert symbol of two nonzero elements of a local field, 1 or -1, as (a, b)
+      - scope: G17/03-growth
+        meaning: 'the element of the first level stabilizer of Grigorchuk''s group with the parts g_0 and g_1'
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -2877,6 +2881,8 @@ symbols:
         meaning: the part Q_E of the configuration space where U < E
       - scope: N11/10-krylov-safonov
         meaning: the closed cube with center 0 and side l, as Q_l
+      - scope: G17/03-growth
+        meaning: 'the quadratic form Q_R(f), the sum of f(x)^2 over the ball B(R) of a group'
       - scope: N16/12-amenable-groups
         meaning: 'the cube [0, n)^d in Z^d, as Q_n'
   - latex: 'V(.)'
@@ -2947,6 +2953,8 @@ symbols:
         meaning: 'the group of the isometries of R^n, as E(n)'
       - scope: T3/11-bombieri-vinogradov
         meaning: 'the error in one class, \psi(y; q, a) minus y/\varphi(q), as E(y; q, a)'
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the group of all x with xg^mx^{-1} = g^n for some integers m, n that are not 0, as E(g)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3428,6 +3436,8 @@ symbols:
         meaning: the resolvent set of A
       - scope: G12/12-lattices
         meaning: 'the density of Haar measure of SL(n, R) in the coordinates KAN, rho(a), the product of a_i/a_j over i < j'
+      - scope: G17/03-growth
+        meaning: 'the right translation of functions on a group, (\rho(g)f)(x) = f(xg)'
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -3710,6 +3720,8 @@ symbols:
         meaning: 'the length of a shortest nonzero vector of a lattice, as ell(Lambda)'
       - scope: G12/11-noncompact-groups
         meaning: 'the number of the inversions of a permutation w'
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the number of letters of a word w'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3819,6 +3831,8 @@ symbols:
         meaning: 'the form of degree 5 whose zeros are the tritangent planes through a line of a cubic surface'
       - scope: T3/10-large-sieve
         meaning: 'a constant in the large sieve inequality, the best one or a bound for it'
+      - scope: G17/03-growth
+        meaning: 'the operator 1 - A for the mean A of the right translations by the generators of a group'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -5671,6 +5685,8 @@ symbols:
         meaning: the normalizer of a subalgebra K of a Lie algebra L
       - scope: G12/03-closed-subgroups
         meaning: 'the normalizer of a subgroup H in a group G, as N_G(H)'
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the set of the points at distance at most r from a set A, as N_r(A)'
       - scope: N12/09-min-max
         meaning: the sums of the Dirichlet and of the Neumann counting functions of the boxes, as N_D(lambda) and N_N(lambda)
   # A4 Rings, Chapter 11
@@ -7234,6 +7250,8 @@ symbols:
         meaning: the codifferential of forms on a Riemannian manifold, the adjoint of d
       - scope: T3/10-large-sieve
         meaning: 'the least distance of the points on the circle'
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the constant of a hyperbolic space'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -10839,6 +10857,8 @@ symbols:
     local:
       - scope: N20
         meaning: 'the boundary of a current T, the current \omega -> T(d\omega), as \partial T'
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the Gromov boundary of a hyperbolic space X or a hyperbolic group, as \partial X; for a quasi-isometry f, its map of the boundaries'
   - latex: '\bar{\partial} .'
     meaning: "the Dolbeault operator on a Riemann surface: for a function f, the part of type (0, 1) of df; for a 1-form omega, d of its part of type (1, 0)"
     concept: dolbeault-operator
@@ -14694,6 +14714,19 @@ symbols:
     meaning: the limit of a bounded sequence of real numbers along an ultrafilter \omega, as \lim_\omega a_n
     concept: set-ultrafilter
     volume: G17
+  # G17 Geometric Group Theory, Chapter 3
+  - latex: '. \lesssim .'
+    meaning: 'the comparison of growth functions, f(n) \leq C g(Cn) for some C and all n \geq 1'
+    concept: growth-function-group
+    volume: G17
+  - latex: '\lvert \nabla . \rvert^2(.)'
+    meaning: the sum of the squares of f(xs) - f(x) over the generators s of a group, as \lvert \nabla f \rvert^2(x)
+    concept: harmonic-function-group
+    volume: G17
+  - latex: '\mathfrak{G}'
+    meaning: Grigorchuk's group of automorphisms of the binary tree
+    concept: grigorchuk-group
+    volume: G17
   # G9 Differential Topology, Chapter 5
   - latex: '\overline{D}_c\nu_S'
     meaning: the set of the vectors of length at most c in the normal bundle of a submanifold S
@@ -14805,6 +14838,15 @@ symbols:
   - latex: '\delta V'
     meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
     volume: N20
+  # G17 Geometric Group Theory, Chapter 4
+  - latex: '(. \mid .)_.'
+    meaning: the Gromov product of the points y and z of a metric space at the point o, as (y \mid z)_o
+    concept: gromov-product
+    volume: G17
+  - latex: 'P_r(.)'
+    meaning: the Rips complex of a metric space Y, whose simplices are the finite sets of diameter at most r, as P_r(Y)
+    concept: rips-complex
+    volume: G17
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'
     meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
