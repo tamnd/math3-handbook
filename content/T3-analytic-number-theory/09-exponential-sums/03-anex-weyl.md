@@ -12,7 +12,7 @@ Let $S = \sum_{n \le N} e(n^2\alpha)$. In $|S|^2 = S \bar S$ write $n + h$ for t
 The pairs $(n, n + h)$ in a square with $N = 9$. Each diagonal has one value of $h$, and on it the phase is linear in $n$. The dots of the diagonal $h = 3$ are black.
 :::
 
-This step is **Weyl differencing**: the square of the sum is a sum over $h$ of sums whose phase $f(n + h) - f(n)$ is simpler than $f(n)$. If $f$ is a polynomial of degree $k$, then the difference has degree $k - 1$. After $k - 1$ steps the phase is linear.
+This step is **Weyl differencing**: the square of the sum is a sum over $h$ of sums with the phases $f(n + h) - f(n)$. If $f$ is a polynomial of degree $k$, then the difference has degree $k - 1$. After $k - 1$ steps the phase is linear.
 
 ::: lemma lem:anex-differencing (Repeated differencing)
 Let $k \ge 1$, $K = 2^{k - 1}$ and $N \ge 1$. Let $f$ be a real polynomial of degree at most $k$, let $\alpha$ be its coefficient at $x^k$, and let $I$ be an interval with at most $N$ integers. For all integers $h_1, \dots, h_{k - 1}$ with $|h_i| < N$ there are intervals $I(h)$, possibly empty, each a part of $I$, such that
@@ -40,12 +40,9 @@ Let $K = 2^{k - 1}$. If $q > N^k$, the bracket is larger than 1, and the trivial
 
 *Step 1: linear sums.* By @lem:anex-differencing and @lem:anex-geometric $|S|^K$ is at most $(2N)^{K - k}$ times the sum of $\min(N, \frac12 \lVert k! \, h_1 \cdots h_{k - 1} \alpha \rVert^{-1})$ over the $h_i$.
 
-*Step 2: one variable.* If the product of the $h_i$ is 0, then one of them is 0. There are at most $(k - 1) (2N)^{k - 2}$ such choices, and each gives $N$. In the other terms put $m = k! \, |h_1 \cdots h_{k - 1}|$, so $1 \le m \le k! \, N^{k - 1}$. A given $m$ comes from at most $2^{k - 1} \tau(m)^{k - 1}$ choices, since each $|h_i|$ divides $m$. This is $O_{k, \varepsilon}(N^\varepsilon)$ by the *divisor bound* $\tau(m) = O_\varepsilon(m^\varepsilon)$ for each $\varepsilon > 0$. (Proof: $\tau(m) m^{-\varepsilon}$ is the product of the numbers $\frac{j + 1}{p^{j\varepsilon}}$ over the prime powers $p^j$ in $m$. If $p^\varepsilon \ge 2$, such a number is at most $\frac{j + 1}{2^j} \le 1$. For each of the finitely many other primes it is bounded.) Hence
-$$ |S|^K = O_{k, \varepsilon}\Big( N^{K - k + \varepsilon} \Big( N^{k - 1} + \sum_{m \le k! N^{k - 1}} \min\Big( N, \frac{1}{2 \lVert m\alpha \rVert} \Big) \Big) \Big) . $$
+*Step 2: one variable.* If the product of the $h_i$ is 0, then one of them is 0. There are at most $(k - 1) (2N)^{k - 2}$ such choices, and each gives $N$. In the other terms put $m = k! \, |h_1 \cdots h_{k - 1}|$, so $1 \le m \le k! \, N^{k - 1}$. A given $m$ comes from at most $2^{k - 1} \tau(m)^{k - 1}$ choices, since each $|h_i|$ divides $m$. This is $O_{k, \varepsilon}(N^\varepsilon)$ by the *divisor bound* $\tau(m) = O_\varepsilon(m^\varepsilon)$ for each $\varepsilon > 0$. (Proof: $\tau(m) m^{-\varepsilon}$ is the product of the numbers $\frac{j + 1}{p^{j\varepsilon}}$ over the prime powers $p^j$ in $m$. If $p^\varepsilon \ge 2$, such a number is at most $\frac{j + 1}{2^j} \le 1$. For each of the finitely many other primes it is bounded.) Hence $|S|^K = O_{k, \varepsilon}(N^{K - k + \varepsilon} (N^{k - 1} + \sum_m \min(N, \frac{1}{2 \lVert m\alpha \rVert})))$ with the sum over $m \le k! \, N^{k - 1}$.
 
-*Step 3: the sum of the minima.* By @lem:anex-sum-minima (a) the sum over $m$ is at most
-$$ \Big( \frac{k! \, N^{k - 1}}{q} + 1 \Big) (3N + q \log 8q) = O_{k, \varepsilon}\Big( N^\varepsilon \Big( \frac{N^k}{q} + N^{k - 1} + N + q \Big) \Big) , $$
-because $\log 8q = O_{k, \varepsilon}(N^\varepsilon)$ for $q \le N^k$ and $N \ge 2$. (For $N = 1$ the theorem says nothing.) Since $k \ge 2$, the term $N$ is at most $N^{k - 1}$. Together
+*Step 3: the sum of the minima.* By @lem:anex-sum-minima (a) the sum over $m$ is at most $(k! \, N^{k - 1} q^{-1} + 1) (3N + q \log 8q)$. This is $O_{k, \varepsilon}(N^\varepsilon (N^k q^{-1} + N^{k - 1} + N + q))$, because $\log 8q = O_{k, \varepsilon}(N^\varepsilon)$ for $q \le N^k$ and $N \ge 2$. (For $N = 1$ the theorem says nothing.) Since $k \ge 2$, the term $N$ is at most $N^{k - 1}$. Together
 $$ |S|^K = O_{k, \varepsilon}\Big( N^{K + 2\varepsilon} \Big( \frac1q + \frac1N + \frac{q}{N^k} \Big) \Big) . $$
 Take the root of order $K$. The exponent of $N$ becomes $1 + \frac{2\varepsilon}{K} \le 1 + \varepsilon$.
 :::
@@ -70,8 +67,7 @@ The size of $\sum_{n \le 60} e(n^2\alpha)$ for $0 \le \alpha \le 1$. The dashed 
 
 ## Longer sums of powers
 
-For large $k$ Vinogradov's method is better. It uses the number $J_{s, k}(N)$ of solutions of the $k$ equations $x_1^i + \dots + x_s^i = x_{s + 1}^i + \dots + x_{2s}^i$ with $1 \le i \le k$ and all $x_j \le N$. As in @prop:anex-mean-square, this is the mean of $|\sum_{n \le N} e(\alpha_1 n + \dots + \alpha_k n^k)|^{2s}$ over all coefficients. Bourgain, Demeter and Guth proved [@bourgaindemeterguth2016] for $s \ge 1$ and $k \ge 2$ that $J_{s, k}(N) = O_{s, k, \varepsilon}(N^{s + \varepsilon} + N^{2s - k(k + 1)/2 + \varepsilon})$.
-We state this without proof. In results such as @thm:anex-weyl it replaces $2^{1 - k}$ by about $\frac{1}{k(k - 1)}$, which is better for $k \ge 6$.
+For large $k$ Vinogradov's method is better. It uses the number $J_{s, k}(N)$ of solutions of the $k$ equations $x_1^i + \dots + x_s^i = x_{s + 1}^i + \dots + x_{2s}^i$ with $1 \le i \le k$ and all $x_j \le N$. As in @prop:anex-mean-square, this is the mean of $|\sum_{n \le N} e(\alpha_1 n + \dots + \alpha_k n^k)|^{2s}$ over all coefficients. Bourgain, Demeter and Guth proved [@bourgaindemeterguth2016] for $s \ge 1$ and $k \ge 2$ that $J_{s, k}(N) = O_{s, k, \varepsilon}(N^{s + \varepsilon} + N^{2s - k(k + 1)/2 + \varepsilon})$. We state this without proof. In results such as @thm:anex-weyl it replaces $2^{1 - k}$ by about $\frac{1}{k(k - 1)}$, which is better for $k \ge 6$.
 
 ::: check chk:anex-weyl
 1. What does @thm:anex-weyl give for $k = 2$, $\alpha = \sqrt 2$ and $N = 985$, if we take $q = 985$ and ignore $\varepsilon$ and the constant?

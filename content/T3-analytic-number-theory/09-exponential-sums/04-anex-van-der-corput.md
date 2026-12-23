@@ -16,15 +16,14 @@ If $\lambda \ge \frac14$, the first term is at least $\frac32 N$, and the trivia
 
 Put $\delta = \sqrt{\lambda / \pi}$, so $\delta < \frac12$. For an integer $k$ the points with $|f'(x) - k| < \delta$ form an interval, if there are any. Its length is at most $\frac{2\delta}{\lambda}$, since $f'' \ge \lambda$. So it has at most $\frac{2\delta}{\lambda} + 1$ integers, and we use the trivial bound there. At most $L + 1 + 2\delta \le L + 2$ integers $k$ occur.
 
-The other points lie in at most $L + 2$ intervals, in which $k + \delta \le f'(x) \le k + 1 - \delta$ for some $k$. On each of them @thm:anex-kusmin-landau gives at most $\frac{2}{\pi\delta}$. With our $\delta$ both $\frac{2\delta}{\lambda}$ and $\frac{2}{\pi\delta}$ are equal to $\frac{2}{\sqrt{\pi\lambda}}$. Since $1 < \frac{1}{2\sqrt\lambda}$, the sum is at most
-$$ (R \lambda N + 2) \Big( \frac{4}{\sqrt{\pi\lambda}} + 1 \Big) \le (R\lambda N + 2) \, \frac{2.8}{\sqrt\lambda} \le 3 R N \sqrt\lambda + \frac{6}{\sqrt\lambda} . $$
+The other points lie in at most $L + 2$ intervals, in which $k + \delta \le f'(x) \le k + 1 - \delta$ for some $k$. On each of them @thm:anex-kusmin-landau gives at most $\frac{2}{\pi\delta}$. With our $\delta$ both $\frac{2\delta}{\lambda}$ and $\frac{2}{\pi\delta}$ are equal to $\frac{2}{\sqrt{\pi\lambda}}$. Since $1 < \frac{1}{2\sqrt\lambda}$, the sum is at most $(R \lambda N + 2) (\frac{4}{\sqrt{\pi\lambda}} + 1) \le (R\lambda N + 2) \frac{2.8}{\sqrt\lambda}$. This proves the bound.
 :::
 
 The first term counts the integers $k$ that $f'$ meets, about $\lambda N$ of them. Each gives about $\frac{1}{\sqrt\lambda}$ terms with nearly the same direction.
 
 ## Van der Corput's inequality
 
-In the square $|S|^2 = \sum_n \sum_m z_n \bar z_m$ of a sum all differences $h = n - m$ up to $N$ occur. Van der Corput's inequality uses only the small differences $|h| < H$, and we may choose $H$.
+In the square $|S|^2 = \sum_n \sum_m z_n \bar z_m$ all differences $h = n - m$ up to $N$ occur. Van der Corput's inequality uses only those with $|h| < H$, and we may choose $H$.
 
 ::: lemma lem:anex-van-der-corput (Van der Corput's inequality)
 Let $1 \le H \le N$ be integers. Let $z_n$ be a complex number for each integer $n$, with $z_n = 0$ outside a set of $N$ consecutive integers. Then
@@ -51,8 +50,7 @@ $$ \Big|\sum_{n = a}^b e(f(n)) \Big| \le 6 R^{2/K} N \lambda^{\frac{1}{2K - 2}} 
 The constants 6 and 8 do not depend on $k$. The next section needs this. For $k = 3$ the constants are a little better.
 
 ::: theorem thm:anex-third-derivative (Third derivative test)
-Let $k = 3$ in @thm:anex-kth-derivative, so $\lambda \le f''' \le R\lambda$ or $\lambda \le -f''' \le R\lambda$ on $[a, b]$. Then
-$$ \Big|\sum_{n = a}^b e(f(n)) \Big| \le 5 \sqrt R \, N \lambda^{1/6} + 7 \sqrt N \, \lambda^{-1/6} . $$ {#eq:anex-third-derivative}
+Let $k = 3$ in @thm:anex-kth-derivative, so $\lambda \le f''' \le R\lambda$ or $\lambda \le -f''' \le R\lambda$ on $[a, b]$. Then the sum of $e(f(n))$ over $a \le n \le b$ is at most $5 \sqrt R \, N \lambda^{1/6} + 7 \sqrt N \, \lambda^{-1/6}$.
 :::
 
 ::: proof
@@ -62,11 +60,9 @@ Let $k \ge 3$, so $K \ge 4$, and suppose that the bound holds for $k - 1$ with c
 
 *Step 1: easy cases.* If $\lambda \ge 1$, the first term is at least $N$. Let $\lambda < 1$ and put $H = \lceil \lambda^{-1/(K - 1)} \rceil$. If $H > N$, then $\lambda^{-1/(K - 1)} > N$, and the second term is at least $N^{1 - 2/K} N^{1/2} \ge N$. So let $H \le N$. Note that $\lambda^{-1/(K - 1)} \le H \le 2 \lambda^{-1/(K - 1)}$.
 
-*Step 2: the differences.* For $1 \le h < H$ the function $f(x + h) - f(x)$ on $[a, b - h]$ has a derivative of order $k - 1$ between $h\lambda$ and $R h\lambda$. For $k - 1$ the number $K$ is replaced by $\frac K2$, and $2 \cdot \frac K2 - 2 = K - 2$. So the inner sum in @eq:anex-difference-step is at most
-$$ C_1 R^{4/K} N (h\lambda)^{\frac{1}{K - 2}} + C_2 N^{1 - \frac 4K} (h\lambda)^{- \frac{1}{K - 2}} . $$
+*Step 2: the differences.* For $1 \le h < H$ the function $f(x + h) - f(x)$ on $[a, b - h]$ has a derivative of order $k - 1$ between $h\lambda$ and $R h\lambda$. For $k - 1$ the number $K$ is replaced by $\frac K2$, and $2 \cdot \frac K2 - 2 = K - 2$. So the inner sum in @eq:anex-difference-step is at most $C_1 R^{4/K} N (h\lambda)^c + C_2 N^{1 - 4/K} (h\lambda)^{-c}$ with $c = \frac{1}{K - 2} \le \frac12$.
 
-*Step 3: the sum over $h$.* Let $c = \frac{1}{K - 2} \le \frac12$. Then $\sum_{h < H} h^c \le H^{1 + c}$ and $\sum_{h < H} h^{-c} \le 2 H^{1 - c}$. So @eq:anex-difference-step gives
-$$ |S|^2 \le \frac{2N^2}{H} + 4 C_1 R^{4/K} N^2 (H\lambda)^c + 8 C_2 N^{2 - \frac 4K} (H\lambda)^{-c} . $$
+*Step 3: the sum over $h$.* We have $\sum_{h < H} h^c \le H^{1 + c}$ and $\sum_{h < H} h^{-c} \le 2 H^{1 - c}$. So @eq:anex-difference-step gives $|S|^2 \le \frac{2N^2}{H} + 4 C_1 R^{4/K} N^2 (H\lambda)^c + 8 C_2 N^{2 - 4/K} (H\lambda)^{-c}$.
 
 *Step 4: the choice of $H$.* By Step 1 the number $H\lambda$ lies between $\lambda^{(K - 2)/(K - 1)}$ and twice this number. So $(H\lambda)^{-c} \le \lambda^{-1/(K - 1)}$ and $(H\lambda)^c \le \sqrt2 \, \lambda^{1/(K - 1)}$. Also $\frac1H \le \lambda^{1/(K - 1)}$. Together
 $$ |S|^2 \le (2 + 4 \sqrt2 \, C_1) R^{4/K} N^2 \lambda^{\frac{1}{K - 1}} + 8 C_2 N^{2 - \frac 4K} \lambda^{- \frac{1}{K - 1}} . $$

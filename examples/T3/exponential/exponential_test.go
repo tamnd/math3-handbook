@@ -128,15 +128,39 @@ func TestLattice(t *testing.T) {
 	}
 }
 
-// The smooth sawtooth stays within the room of the lemma.
+// The two polynomials of the sawtooth lemma lie below and above b(x), and
+// their coefficients have the bounds of the lemma.
 func TestSawtooth(t *testing.T) {
-	for _, K := range []int{1, 2, 4, 11} {
-		j := Jackson(K)
+	for _, c := range [][2]int{{1, 1}, {5, 5}, {10, 20}, {7, 100}, {30, 4}} {
+		K, D := float64(c[0]), float64(c[1])
+		below, above := SawtoothBounds(c[0], c[1])
 		for i := range 5000 {
 			x := float64(i) / 5000
-			if d := math.Abs(Smooth(x, j) - Sawtooth(x)); d > Room(x, K) {
-				t.Errorf("K=%d x=%g: %g", K, x, d)
+			if b := Sawtooth(x); TrigValue(below, x) > b || TrigValue(above, x) < b {
+				t.Errorf("K=%g D=%g x=%g", K, D, x)
 			}
+		}
+		near(t, "constant", real(above[0]), 1/(2*K)+K/(math.Pi*math.Pi*D), 1e-12)
+		for k := 1; k < len(above); k++ {
+			x := float64(k)
+			m := math.Min(1/(2*math.Pi*x), K/(2*math.Pi*math.Pi*x*x)) + 1e-12
+			if cmplx.Abs(below[k]) > m || cmplx.Abs(above[k]) > m {
+				t.Errorf("K=%g D=%g: coefficient %d is too large", K, D, k)
+			}
+		}
+	}
+}
+
+// The sums of the examples in Sections 9.2 and 9.4.
+func TestExamples(t *testing.T) {
+	near(t, "t = 1000", cmplx.Abs(PowerBlock(999, 2000, 1000)), 3.0106, 1e-3)
+	near(t, "t = 10^6", cmplx.Abs(PowerBlock(10000, 20000, 1e6)), 54.0464, 1e-3)
+	near(t, "second test", SecondBound(1e4, 1e6/(8*math.Pi*1e8), 4), 2694, 1)
+	// The bound for the squares with an explicit constant.
+	for _, q := range []float64{1, 2, 5, 34, 610} {
+		n := 1000.0
+		if s := cmplx.Abs(Quadratic(1000, Golden())); s*s > 12*(n*n/q+n+q)*math.Log(8*q) {
+			t.Errorf("q=%g: %g", q, s)
 		}
 	}
 }

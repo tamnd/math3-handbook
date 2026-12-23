@@ -23,16 +23,14 @@ $$ |S(a, b; p)| < 2^{1/4} \, p^{3/4} . $$ {#eq:anex-kloosterman}
 ::: proof
 If $p$ divides one of $a$ and $b$, then $S(a, b; p)$ is the sum of $e(\frac xp)$ over $x \not\equiv 0$, and this is $-1$. For $p = 2$ there is only one term. Let $p$ be odd and $p \nmid ab$. Putting $ux$ in place of $x$ gives $S(a, b; p) = S(ua, \bar u b; p)$ for $p \nmid u$. So $S(a, b; p) = S(1, ab; p)$, and each value $S(1, c; p)$ comes from $p - 1$ pairs $(a, b)$.
 
-*Step 1: counting.* Expand $|S|^4 = S S \bar S \bar S$ and add over all $a$ and $b$ modulo $p$. The sum over $a$ is $p$ or 0, and so is the sum over $b$. So
-$$ \sum_{a, b \bmod p} |S(a, b; p)|^4 = p^2 A , $$
-where $A$ is the number of $(x_1, x_2, x_3, x_4)$ with all $x_i \not\equiv 0$, $x_1 + x_2 \equiv x_3 + x_4$ and $\bar x_1 + \bar x_2 \equiv \bar x_3 + \bar x_4$. Let $s \equiv x_1 + x_2$. If $s \equiv 0$, then $x_2 \equiv -x_1$ and $x_4 \equiv -x_3$, and both equations hold. These are $(p - 1)^2$ solutions. If $s \not\equiv 0$, the second equation says $\frac{s}{x_1 x_2} \equiv \frac{s}{x_3 x_4}$, so $x_1 x_2 \equiv x_3 x_4$. Then $x_3, x_4$ are the zeros of the same quadratic polynomial as $x_1, x_2$, so they are $x_1, x_2$ in one of the two orders. There are $p - 1$ pairs with $x_1 = x_2$, each with one solution, and $(p - 1)(p - 3)$ other pairs, each with two. Together $A = 3 (p - 1)(p - 2)$.
+*Step 1: counting.* Expand $|S|^4 = S S \bar S \bar S$ and add over all $a$ and $b$ modulo $p$. The sum over $a$ is $p$ or 0, and so is the sum over $b$. The result is $p^2 A$, where $A$ is the number of $(x_1, x_2, x_3, x_4)$ with all $x_i \not\equiv 0$, $x_1 + x_2 \equiv x_3 + x_4$ and $\bar x_1 + \bar x_2 \equiv \bar x_3 + \bar x_4$. Let $s \equiv x_1 + x_2$. If $s \equiv 0$, then $x_2 \equiv -x_1$ and $x_4 \equiv -x_3$, and both equations hold. These are $(p - 1)^2$ solutions. If $s \not\equiv 0$, the second equation says $\frac{s}{x_1 x_2} \equiv \frac{s}{x_3 x_4}$, so $x_1 x_2 \equiv x_3 x_4$. Then $x_3, x_4$ are the zeros of the same quadratic polynomial as $x_1, x_2$, so they are $x_1, x_2$ in one of the two orders. There are $p - 1$ pairs with $x_1 = x_2$, each with one solution, and $(p - 1)(p - 3)$ other pairs, each with two. Together $A = 3 (p - 1)(p - 2)$.
 
 *Step 2: one sum.* In the sum over $a$ and $b$ the pair $a = b = 0$ gives $(p - 1)^4$. The $2(p - 1)$ pairs with one zero give 1 each. The other pairs give $(p - 1) \sum_c S(1, c; p)^4$. So
 $$ \sum_{c = 1}^{p - 1} |S(1, c; p)|^4 = 3p^2 (p - 2) - (p - 1)^3 - 2 = 2p^3 - 3p^2 - 3p - 1 < 2p^3 . $$ {#eq:anex-fourth-moment}
 Each term is less than $2p^3$.
 :::
 
-Weil proved $|S(a, b; p)| \le 2\sqrt p$ for $p \nmid ab$ [@weil1948]. We state this without proof. The fourth moment shows that the exponent $\frac12$ is the best possible. For $p = 1009$ the largest value is $62.92$, and $2 \sqrt p = 63.53$ (@fig:anex-kloosterman).
+Weil proved $|S(a, b; p)| \le 2\sqrt p$ for $p \nmid ab$ [@weil1948]. We state this without proof. The fourth moment shows that the exponent $\frac12$ is the best possible. For $p = 7$ the bound is $2 \sqrt 7 = 5.2915$. For $p = 1009$ the largest value is $62.92$, and $2 \sqrt p = 63.53$ (@fig:anex-kloosterman).
 
 ::: figure fig:anex-kloosterman {fig=t3-anex-kloosterman width=0.8}
 The numbers $\frac{S(1, b; p)}{2 \sqrt p}$ for $p = 1009$ and $b = 1, \dots, 1008$ as a histogram. They lie between $-1$ and 1, and the histogram is close to a half ellipse (dashed).
@@ -53,9 +51,7 @@ We have $g(n) = \frac1q \sum_{h \bmod q} \hat g(h) e(-\frac{hn}{q})$. Add over $
 Let $p \nmid b$, and let $g(n) = e(\frac{b \bar n}{p})$ for $p \nmid n$ and $g(n) = 0$ for $p \mid n$. Then $\hat g(h) = S(h, b; p)$ and $\hat g(0) = -1$. For $N \le p$ we get $\sum_{n \in I, \, p \nmid n} e(\frac{b \bar n}{p}) = O(p^{3/4} \log p)$. With Weil's bound the exponent is $\frac12$.
 :::
 
-For a character $g = \chi$ the lemma gives the inequality of Pólya and Vinogradov (@thm:anch-polya-vinogradov) again. Burgess found bounds for shorter sums [@burgess1962]. For a prime $p$, a character $\chi \neq \chi_0$ modulo $p$, an integer $r \ge 1$ and $\varepsilon > 0$
-$$ \sum_{M < n \le M + N} \chi(n) = O_{\varepsilon, r}\Big( N^{1 - \frac1r} \, p^{\frac{r + 1}{4r^2} + \varepsilon} \Big) . $$ {#eq:anex-burgess}
-We state this without proof. For $N = p^{1/4 + \delta}$ and large $r$ it is better than the trivial bound.
+For a character $g = \chi$ the lemma gives the inequality of Pólya and Vinogradov (@thm:anch-polya-vinogradov) again. Burgess found bounds for shorter sums [@burgess1962]. For a prime $p$, a character $\chi \neq \chi_0$ modulo $p$, an integer $r \ge 1$ and $\varepsilon > 0$ the sum of $\chi(n)$ over $N$ consecutive integers $n$ is $O_{\varepsilon, r}(N^{1 - \frac1r} \, p^{\frac{r + 1}{4r^2} + \varepsilon})$. We state this without proof. For $N = p^{1/4 + \delta}$ and large $r$ it is better than the trivial bound.
 
 ::: check chk:anex-complete
 1. Compute $S(1, 1; 5)$ from the definition.

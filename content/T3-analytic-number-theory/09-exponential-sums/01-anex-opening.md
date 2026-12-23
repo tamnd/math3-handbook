@@ -18,7 +18,7 @@ The table continues the three walks of @fig:anex-opening for $\alpha = \frac{\sq
 
 The first sum stays bounded. For the second the quotient by $\sqrt N$ is 1.038, 0.460 and 0.197. The third is larger, but it is still small beside $N$. Now replace $\alpha$ by $\frac13$. One block of three terms gives $1 + 2e(\frac13) = i\sqrt3$. All blocks point in the same direction, and for $N = 10^4$ the sum has the size $5774 = 0.577 N$.
 
-So a sum of $N$ numbers of absolute value 1 can have the size $N$, or $\sqrt N$, or 1. In this chapter a sum is large only if there is a reason, and the reason is a fraction with a small denominator.
+In this chapter a sum is large only if there is a reason, and the reason is a fraction with a small denominator.
 
 ## The usual size is the square root
 
@@ -33,11 +33,11 @@ $$ \int_0^1 \Big|\sum_{n = 1}^N a_n \, e(m_n \alpha) \Big|^2 d\alpha = \sum_{n =
 The square is $\sum_{n, k} a_n \overline{a_k} \, e((m_n - m_k) \alpha)$. The integral of $e(m\alpha)$ over $[0, 1]$ is 1 for $m = 0$ and 0 for every other integer $m$. Only the terms with $n = k$ stay.
 :::
 
-With $m_n = n^2$ and $a_n = 1$ the mean of $|S|^2$ is $N$. For the primes with weights $\log p$ it is $\sum_{p \le N} \log^2 p$, which is about $N \log N$. So we cannot hope for a bound below $\sqrt N$ that holds for all $\alpha$. In most problems a bound near $\sqrt N$ is only a conjecture.
+With $m_n = n^2$ and $a_n = 1$ the mean of $|S|^2$ is $N$. For the primes with weights $\log p$ it is $\sum_{p \le N} \log^2 p$, which is about $N \log N$. So we cannot hope for a bound below $\sqrt N$ that holds for all $\alpha$. A bound near $\sqrt N$ is often only a conjecture.
 
 ## A small saving is enough
 
-A bound such as $|S| \le N^{0.99}$ looks weak beside $\sqrt N$. It already proves theorems, because in many problems the sum is an error and the main term has the size $N$. Here are three examples from this chapter.
+A bound such as $|S| \le N^{0.99}$ looks weak beside $\sqrt N$. It already proves theorems, because in many problems the sum is an error and the main term has the size $N$.
 
 - The numbers $x_1, x_2, \dots$ are spread evenly modulo 1 if $\frac1N \sum_{n \le N} e(h x_n) \to 0$ for each integer $h \neq 0$ (@lem:anex-weyl-criterion). Any bound $o(N)$ is enough.
 - By @thm:ands-divisor the error in the sum of $\tau(n)$ for $n \le x$ is $O(\sqrt x)$. It is a sum of about $\sqrt x$ terms $\{\frac xn\} - \frac12$. We reach the exponent $\frac13$.

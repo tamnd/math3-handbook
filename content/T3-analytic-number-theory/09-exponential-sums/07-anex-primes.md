@@ -19,18 +19,11 @@ Take $U = V = \lfloor N^{2/5} \rfloor$ in @thm:anex-vaughan and let $S_1, S_2, S
 
 *Step 1: the short sum.* $|S_1| \le \sum_{n \le U} \Lambda(n) = O(N^{2/5})$.
 
-*Step 2: type I.* In $S_2$ we have $a_d = \mu(d)$, $D = V$ and the weight $\log m$. In $S_3$ write $r = md$. Then $a_r = - \sum \Lambda(m) \mu(d)$ over the pairs with $md = r$, $m \le U$ and $d \le V$. So $|a_r| \le \sum_{m \mid r} \Lambda(m) = \log r$, and $D = UV \le N^{4/5}$. By @lem:anex-type-one
-$$ |S_2| + |S_3| = O\Big( \Big( \frac Nq + N^{4/5} + q \Big) \ell^2 \Big) . $$
-Since $1 \le q \le N$, we have $\frac Nq \le \frac{N}{\sqrt q}$ and $q \le \sqrt{Nq}$.
+*Step 2: type I.* In $S_2$ we have $a_d = \mu(d)$, $D = V$ and the weight $\log m$. In $S_3$ write $r = md$. Then $a_r = - \sum \Lambda(m) \mu(d)$ over the pairs with $md = r$, $m \le U$ and $d \le V$. So $|a_r| \le \sum_{m \mid r} \Lambda(m) = \log r$, and $D = UV \le N^{4/5}$. By @lem:anex-type-one $S_2$ and $S_3$ are $O((\frac Nq + N^{4/5} + q) \ell^2)$. Since $1 \le q \le N$, we have $\frac Nq \le \frac{N}{\sqrt q}$ and $q \le \sqrt{Nq}$.
 
-*Step 3: the coefficients of type II.* In $S_4$ we have $a_m = \Lambda(m)$ for $m > U$ and $b_k = \sum_{d \mid k, \, d > V} \mu(d)$, which is 0 for $k \le V$. Then $\sum_{M < m \le 2M} \Lambda(m)^2 \le \log(2M) \sum_{m \le 2M} \Lambda(m) = O(M \log 2M)$. Moreover $|b_k| \le \tau(k)$. Let $\tau_4(k)$ be the number of ways to write $k$ as a product of four factors in order. For $k = p^j$ it is $\frac{(j + 1)(j + 2)(j + 3)}{6} \ge (j + 1)^2$ for $j \ge 1$, because $(j + 2)(j + 3) - 6(j + 1) = j(j - 1)$. Both functions are multiplicative, so $\tau(k)^2 \le \tau_4(k)$. For $x \ge 1$
-$$ \sum_{k \le x} \tau(k)^2 \le \sum_{k \le x} \tau_4(k) \le \sum_{k_1, k_2, k_3 \le x} \frac{x}{k_1 k_2 k_3} \le x (1 + \log x)^3 . $$
+*Step 3: the coefficients of type II.* In $S_4$ we have $a_m = \Lambda(m)$ for $m > U$ and $b_k = \sum_{d \mid k, \, d > V} \mu(d)$, which is 0 for $k \le V$. Then $\sum_{M < m \le 2M} \Lambda(m)^2 \le \log(2M) \sum_{m \le 2M} \Lambda(m) = O(M \log 2M)$. Moreover $|b_k| \le \tau(k)$. Let $\tau_4(k)$ be the number of ways to write $k$ as a product of four factors in order. For $k = p^j$ it is $\frac{(j + 1)(j + 2)(j + 3)}{6} \ge (j + 1)^2$ for $j \ge 1$, because $(j + 2)(j + 3) - 6(j + 1) = j(j - 1)$. Both functions are multiplicative, so $\tau(k)^2 \le \tau_4(k)$. So $\sum_{k \le x} \tau(k)^2 \le \sum_{k_1, k_2, k_3 \le x} \frac{x}{k_1 k_2 k_3} \le x (1 + \log x)^3$ for $x \ge 1$.
 
-*Step 4: type II.* In $S_4$ we have $U < m \le \frac NV$. Cut this into $O(\log N)$ blocks $M < m \le 2M$ with $M = 2^i U$ and $M < \frac NV$. In the last block put $a_m = 0$ for $m > \frac NV$. By @lem:anex-type-two and Step 3 the square of a block is
-$$ O\Big( M \ell \cdot \frac NM \, \ell^3 \cdot \Big( \frac Nq + M + \frac NM + q \Big) \ell \Big) . $$
-Here $M$ and $\frac NM$ are $O(N^{3/5})$, since $M \ge U$ and $M < \frac NV$. So the block is
-$$ O\Big( \sqrt N \Big( \sqrt{\frac Nq} + N^{3/10} + \sqrt q \Big) \ell^{5/2} \Big) = O\Big( \Big( \frac{N}{\sqrt q} + N^{4/5} + \sqrt{Nq} \Big) \ell^{5/2} \Big) . $$
-The sum of the blocks is $O(\log N)$ times as large. So $S_4$ has the factor $\ell^{7/2}$, and this is at most $\ell^4$.
+*Step 4: type II.* In $S_4$ we have $U < m \le \frac NV$. Cut this into $O(\log N)$ blocks $M < m \le 2M$ with $M = 2^i U$ and $M < \frac NV$. In the last block put $a_m = 0$ for $m > \frac NV$. By @lem:anex-type-two and Step 3 the square of a block is $O( M \ell \cdot \frac NM \, \ell^3 \cdot (\frac Nq + M + \frac NM + q) \ell)$. Here $M$ and $\frac NM$ are $O(N^{3/5})$, since $M \ge U$ and $M < \frac NV$. So the block is $O((\frac{N}{\sqrt q} + N^{4/5} + \sqrt{Nq}) \ell^{5/2})$. The sum of the blocks is $O(\log N)$ times as large. So $S_4$ has the factor $\ell^{7/2}$, and this is at most $\ell^4$.
 :::
 
 The exponent $\frac45$ comes from the balance of two terms. For $U = V = N^c$ type I costs $N^{2c}$ and type II costs $N^{1 - c/2}$. They are equal for $c = \frac25$.

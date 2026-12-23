@@ -16,7 +16,7 @@ If $\alpha$ is an integer, the minimum is $N$.
 The bound $N$ is the trivial bound. Let $\alpha$ be no integer, and let $a, a + 1, \dots, a + M - 1$ be the integers of $I$. The sum is $e(a\alpha) \frac{e(M\alpha) - 1}{e(\alpha) - 1}$. We have $|e(\alpha) - 1| = 2 |\sin \pi\alpha| = 2 \sin(\pi \lVert \alpha \rVert)$ and $|e(M\alpha) - 1| \le 2$. So the sum is at most $\frac{1}{\sin \pi \lVert \alpha \rVert}$. For $0 \le y \le \frac12$ the sine is concave, so $\sin \pi y \ge 2y$.
 :::
 
-Most sums of this chapter are turned into many linear sums with the phases $m\alpha$, and we have to add the bounds @eq:anex-geometric. How often is $m\alpha$ close to an integer? If $\alpha$ is near a fraction $\frac aq$, then $q$ consecutive points are near the $q$ different fractions with denominator $q$. @fig:anex-minima shows this.
+Most proofs of this chapter lead to many linear sums with the phases $m\alpha$. How often is $m\alpha$ close to an integer? If $\alpha$ is near a fraction $\frac aq$, then $q$ consecutive points are near the $q$ different fractions with denominator $q$. @fig:anex-minima shows this.
 
 ::: figure fig:anex-minima {fig=t3-anex-minima width=0.9}
 The points $n\alpha$ modulo 1 for $n = 1, \dots, 13$ and $\alpha = \frac{\sqrt 5 - 1}{2}$, with the number $n$ above each point. The ticks are the multiples of $\frac{1}{13}$. The fraction $\frac{8}{13}$ is a convergent of $\alpha$, and each point is within $\frac{1}{13}$ of its own tick. So only a few points can be close to the integers 0 and 1.

@@ -20,12 +20,12 @@ $$ \zeta(\tfrac12 + it) = O(t^{1/6} \log t) . $$ {#eq:anex-zeta-half}
 At $t = 10^5$ we have $|\zeta(\frac12 + it)| = 5.880$ and $t^{1/6} = 6.813$. Bourgain proved $O_\varepsilon(t^{13/84 + \varepsilon})$ for each $\varepsilon > 0$ [@bourgain2017]. The Lindelöf hypothesis says that every exponent $\varepsilon > 0$ is possible (@fig:anex-exponents).
 
 ::: figure fig:anex-exponents {fig=t3-anex-exponents width=0.9}
-Exponents $\mu$ with $\zeta(\frac12 + it) = O_\varepsilon(t^{\mu + \varepsilon})$: from convexity, from @thm:anex-zeta-half, and Bourgain's exponent $\frac{13}{84} = 0.1548$.
+Exponents $\mu$ with $\zeta(\frac12 + it) = O_\varepsilon(t^{\mu + \varepsilon})$: $\frac14$ from convexity, $\frac16$ from @thm:anex-zeta-half, and Bourgain's $\frac{13}{84} = 0.1548$. The Lindelöf hypothesis is the point 0.
 :::
 
 ## A wider region without zeros
 
-Near the line $\sigma = 1$ the short blocks count as much as the long ones. For $N = t^{1/u}$ with a large $u$ we need a derivative test of a large order $k$, with constants that do not depend on $k$.
+Near the line $\sigma = 1$ the short blocks count as much as the long ones. For $N = t^{1/u}$ with a large $u$ we need a derivative test of a large order $k$.
 
 ::: lemma lem:anex-dyadic-power (Short blocks)
 Let $2 \le N \le t$ and $N < N' \le 2N$ with integers $N$ and $N'$. Put $u = \frac{\log t}{\log N}$, so $u \ge 1$. Then
@@ -44,11 +44,7 @@ $$ \sigma \ge 1 - c \, \frac{\log\log t}{\log t} . $$ {#eq:anex-littlewood}
 ::: proof
 Write $L = \log t$, $v = \log\log t$ and $\theta(t) = \frac{v^2}{L}$.
 
-*Step 1: $\zeta(s) = O(\log^2 t)$ for $\sigma \ge 1 - \theta(t)$ and large $t$.* For $\sigma \ge 2$ we have $|\zeta(s)| \le \zeta(2)$. Let $1 - \theta(t) \le \sigma \le 2$. As in the last proof, @lem:anzf-approximation with $x = t$ gives $\zeta(s) = \sum_{n \le t} n^{-s} + O(1)$, and there are $O(L)$ blocks. The block $N = 1$ is $O(1)$. For $2 \le N \le t$ partial summation and @lem:anex-dyadic-power bound a block by
-$$ 52 \, N^{1 - \sigma - 2^{-u - 2}} = 52 \exp\Big( \frac Lu (1 - \sigma - 2^{-u - 2}) \Big) \le 52 \exp\Big( \frac Lu (\theta(t) - 2^{-u - 2}) \Big) . $$
-If $2^{-u - 2} \ge \theta(t)$, this is at most 52. If not, then $2^{u + 2} > \frac{L}{v^2}$, so
-$$ u > \frac{v - 2 \log v}{\log 2} - 2 \ge v \qquad (v \ge 30) , $$
-because $\frac{1}{\log 2} > 1.44$. Then the block is at most $52 \exp(\frac{L\theta}{u}) \le 52 \, e^v = 52 \log t$. The sum of $O(\log t)$ blocks is $O(\log^2 t)$.
+*Step 1: $\zeta(s) = O(\log^2 t)$ for $\sigma \ge 1 - \theta(t)$ and large $t$.* For $\sigma \ge 2$ we have $|\zeta(s)| \le \zeta(2)$. Let $1 - \theta(t) \le \sigma \le 2$. As in the last proof, @lem:anzf-approximation with $x = t$ gives $\zeta(s) = \sum_{n \le t} n^{-s} + O(1)$, and there are $O(L)$ blocks. The block $N = 1$ is $O(1)$. For $2 \le N \le t$ partial summation and @lem:anex-dyadic-power bound a block by $52 \, N^{1 - \sigma - 2^{-u - 2}} \le 52 \exp(\frac Lu (\theta(t) - 2^{-u - 2}))$. If $2^{-u - 2} \ge \theta(t)$, this is at most 52. If not, then $2^{u + 2} > \frac{L}{v^2}$, so $u > \frac{v - 2 \log v}{\log 2} - 2 \ge v$ for $v \ge 30$, because $\frac{1}{\log 2} > 1.44$. Then the block is at most $52 \exp(\frac{L\theta}{u}) \le 52 \, e^v = 52 \log t$. The sum of $O(\log t)$ blocks is $O(\log^2 t)$.
 
 *Step 2: the hypotheses of @thm:anzr-general-region.* By Step 1 there is a constant $C \ge 1$ such that $|\zeta(\sigma + it)| \le e^{\varphi(t)}$ with $\varphi(t) = 2v + C$, for $t \ge t_0$ and $\sigma \ge 1 - \theta(t)$. We take $t_0 \ge t_1$ so large that $v \ge 30$ for $t \ge t_0$. Then $\varphi$ grows and $\varphi \ge 1$. The function $\theta = v^2 e^{-v}$ falls for $v \ge 2$, and $\theta \le \frac12$. Also $\log\frac1\theta = v - 2 \log v \le \varphi$.
 
@@ -62,7 +58,7 @@ The constant $c$ is effective, but it is very small. The region is wider than th
 Let $\{x\} = x - \lfloor x \rfloor$ and $b(x) = \{x\} - \frac12$. When we replace $\lfloor x \rfloor$ by $x - \frac12$, the error is $b(x)$. Its Fourier series does not converge uniformly, so we use trigonometric polynomials below and above $b(x)$, as in @fig:anex-sawtooth.
 
 ::: figure fig:anex-sawtooth {fig=t3-anex-sawtooth width=0.95}
-The function $b(x)$ and the polynomials $A^-$ and $A^+$ of @lem:anex-sawtooth, with the degree 5 and $K = 5$ on the left, and with the degree 20 and $K = 10$ on the right.
+The function $b(x)$ and the polynomials $A^-$ (dashed) and $A^+$ of @lem:anex-sawtooth, with the degree 5 and $K = 5$ on the left, and with the degree 20 and $K = 10$ on the right.
 :::
 
 ::: lemma lem:anex-sawtooth (Sawtooth function)
@@ -86,9 +82,7 @@ $$ \sum_{n = l}^m b(g(n)) = O_R(N \lambda^{1/3} + \lambda^{-1/2}) . $$ {#eq:anex
 :::
 
 ::: proof
-For $\lambda \ge 1$ the bound is trivial. Let $\lambda < 1$ and $K = \lceil \lambda^{-1/3} \rceil$. By @thm:anex-second-derivative $\sum_n e(k g(n)) = O_R(N (k\lambda)^{1/2} + (k\lambda)^{-1/2})$. Put this into @eq:anex-sawtooth-sum. Since
-$$ \sum_{k \ge 1} \min\Big( \frac1k , \frac{K}{k^2} \Big) k^{1/2} \le \sum_{k \le K} k^{-1/2} + K \sum_{k > K} k^{-3/2} = O(K^{1/2}) $$
-and $\sum k^{-3/2}$ converges, we get $O_R(\frac NK + N (K\lambda)^{1/2} + \lambda^{-1/2})$. Here $\frac1K \le \lambda^{1/3}$ and $K\lambda \le 2\lambda^{2/3}$.
+For $\lambda \ge 1$ the bound is trivial. Let $\lambda < 1$ and $K = \lceil \lambda^{-1/3} \rceil$. By @thm:anex-second-derivative $\sum_n e(k g(n)) = O_R(N (k\lambda)^{1/2} + (k\lambda)^{-1/2})$. Put this into @eq:anex-sawtooth-sum. Since $\sum_{k \le K} k^{-1/2} + K \sum_{k > K} k^{-3/2} = O(K^{1/2})$ and $\sum k^{-3/2}$ converges, we get $O_R(\frac NK + N (K\lambda)^{1/2} + \lambda^{-1/2})$. Here $\frac1K \le \lambda^{1/3}$ and $K\lambda \le 2\lambda^{2/3}$.
 :::
 
 ## The divisor problem and the circle problem
@@ -101,17 +95,13 @@ $$ \sum_{n \le x} \tau(n) = x \log x + (2\gamma - 1) x + O(x^{1/3} \log x) , \qq
 ::: proof
 *Step 1: divisors.* Let $w = \sqrt x$. The hyperbola method (@lem:ands-hyperbola) and $\lfloor y \rfloor = y - \frac12 - b(y)$ give
 $$ \sum_{n \le x} \tau(n) = 2 \sum_{n \le w} \Big\lfloor \frac xn \Big\rfloor - \lfloor w \rfloor^2 = 2x \sum_{n \le w} \frac1n - 2 \sum_{n \le w} b\Big( \frac xn \Big) - \lfloor w \rfloor - \lfloor w \rfloor^2 . $$
-By @thm:anzf-euler-maclaurin $\sum_{n \le w} \frac1n = \log w + \gamma - \frac{b(w)}{w} + O(w^{-2})$. Also $\lfloor w \rfloor + \lfloor w \rfloor^2 = (\lfloor w \rfloor + \frac12)^2 - \frac14 = (w - b(w))^2 - \frac14$. The terms $2w \, b(w)$ cancel, and
-$$ \sum_{n \le x} \tau(n) = x \log x + (2\gamma - 1) x - 2 \sum_{n \le w} b\Big( \frac xn \Big) + O(1) . $$ {#eq:anex-divisor-sawtooth}
-The $n \le x^{1/3}$ give at most $x^{1/3}$ in the last sum. The other $n$ lie in $O(\log x)$ blocks from $N$ to $\min(2N, w)$. There $g(u) = \frac xu$ has $\frac{x}{4N^3} \le g''(u) \le \frac{2x}{N^3}$. By @lem:anex-fractional-sum with $\lambda = \frac{x}{4N^3}$ and $R = 8$ a block is $O(x^{1/3} + (N^3 / x)^{1/2})$. The second term is at most $x^{1/4}$ because $N \le \sqrt x$.
+By @thm:anzf-euler-maclaurin $\sum_{n \le w} \frac1n = \log w + \gamma - \frac{b(w)}{w} + O(w^{-2})$. Also $\lfloor w \rfloor + \lfloor w \rfloor^2 = (\lfloor w \rfloor + \frac12)^2 - \frac14 = (w - b(w))^2 - \frac14$. The terms $2w \, b(w)$ cancel, and the error in the divisor problem is $-2 \sum_{n \le w} b(\frac xn) + O(1)$. The $n \le x^{1/3}$ give at most $x^{1/3}$ in the last sum. The other $n$ lie in $O(\log x)$ blocks from $N$ to $\min(2N, w)$. There $g(u) = \frac xu$ has $\frac{x}{4N^3} \le g''(u) \le \frac{2x}{N^3}$. By @lem:anex-fractional-sum with $\lambda = \frac{x}{4N^3}$ and $R = 8$ a block is $O(x^{1/3} + (N^3 / x)^{1/2})$. The second term is at most $x^{1/4}$ because $N \le \sqrt x$.
 
 *Step 2: the circle.* The sum counts the points of $\mathbb{Z}^2$ in the disc of radius $w$. There are $1 + 4 \lfloor w \rfloor$ points on the axes and $4Q$ others, where $Q$ counts the points with $m, n \ge 1$. Let $v = \frac{w}{\sqrt2}$ and $g(u) = \sqrt{x - u^2}$. One of the two coordinates is at most $v$, so
 $$ Q = 2 \sum_{1 \le n \le v} \lfloor g(n) \rfloor - \lfloor v \rfloor^2 = 2 \sum_{1 \le n \le v} g(n) - 2 \sum_{1 \le n \le v} b(g(n)) - \lfloor v \rfloor - \lfloor v \rfloor^2 . $$
 On $[0, v]$ the derivative $g'$ is monotone and bounded by 1. Partial summation gives
 $$ \sum_{1 \le n \le v} g(n) = \int_0^v g(u) \, du - b(v) g(v) + b(0) g(0) + \int_0^v b(u) g'(u) \, du = \frac{\pi x}{8} + \frac{v^2}{2} - v \, b(v) - \frac w2 + O(1) . $$
-Here the first integral is the area of a sector and a triangle, and the second is $O(1)$ by a partial integration. As in Step 1, $\lfloor v \rfloor + \lfloor v \rfloor^2 = v^2 - 2v \, b(v) + O(1)$. So $Q = \frac{\pi x}{4} - w - 2 \sum b(g(n)) + O(1)$, and
-$$ \sum_{0 \le n \le x} r_2(n) = 1 + 4 \lfloor w \rfloor + 4Q = \pi x - 8 \sum_{1 \le n \le v} b(\sqrt{x - n^2}) + O(1) . $$ {#eq:anex-circle-sawtooth}
-Since $-g''(u) = x (x - u^2)^{-3/2}$ lies between $\frac1w$ and $\frac{3}{w}$, @lem:anex-fractional-sum with $\lambda = \frac1w$ and $N \le w$ gives $O(w^{2/3} + w^{1/2}) = O(x^{1/3})$.
+Here the first integral is the area of a sector and a triangle, and the second is $O(1)$ by a partial integration. As in Step 1, $\lfloor v \rfloor + \lfloor v \rfloor^2 = v^2 - 2v \, b(v) + O(1)$. So $Q = \frac{\pi x}{4} - w - 2 \sum b(g(n)) + O(1)$, and the number of points is $1 + 4 \lfloor w \rfloor + 4Q = \pi x - 8 \sum b(g(n)) + O(1)$. Since $-g''(u) = x (x - u^2)^{-3/2}$ lies between $\frac1w$ and $\frac{3}{w}$, @lem:anex-fractional-sum with $\lambda = \frac1w$ and $N \le w$ gives $O(w^{2/3} + w^{1/2}) = O(x^{1/3})$.
 :::
 
 For $x = 10^{10}$ the divisor error is 622.6 and the circle error is $-1078.9$, while $x^{1/3} = 2154.4$ and $x^{1/4} = 316.2$.

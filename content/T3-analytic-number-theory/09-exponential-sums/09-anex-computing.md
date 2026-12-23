@@ -43,7 +43,7 @@ Here are the sizes of the four sums of @alg:anex-vaughan-split for $\alpha = \fr
 | 251 | 36.8 | 771.9 | 1447.7 | 1616.5 |
 | 1000 | 63.3 | 3778.9 | 4120.4 | 0.0 |
 
-Here $251 = \lfloor N^{2/5} \rfloor$ is the choice in the proof of @thm:anex-vinogradov. For $U = V = 1000$ the type II sum is empty, because $mk > UV = N$. Then the two type I sums are longer, and they nearly cancel. In all rows the parts are far smaller than the bounds that we can prove.
+Here $251 = \lfloor N^{2/5} \rfloor$ is the choice in the proof of @thm:anex-vinogradov. For $U = V = 1000$ the type II sum is empty, because $mk > UV = N$. Then the two type I sums are longer, and they nearly cancel.
 
 ::: check chk:anex-computing
 1. How large is the error of $n^2 A$ for $n = 10^8$? Is the method still good enough?

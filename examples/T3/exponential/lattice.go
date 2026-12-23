@@ -26,52 +26,36 @@ func CircleError(x int) float64 {
 // Sawtooth returns {x} - 1/2.
 func Sawtooth(x float64) float64 { return x - math.Floor(x) - 0.5 }
 
-// region jackson
+// region sawtooth
 
-// Jackson returns the coefficients j_0, ..., j_{2K-2} of the kernel
-// J(u) = c (sin(pi K u)/sin(pi u))^4 = j_0 + 2 (j_1 cos 2 pi u + ...), j_0 = 1.
-func Jackson(K int) []float64 {
-	j := make([]float64, 2*K-1)
-	for k := 1 - K; k < K; k++ {
-		for l := 1 - K; l < K; l++ {
-			if k+l >= 0 {
-				j[k+l] += float64((K - abs(k)) * (K - abs(l)))
-			}
-		}
+// SawtoothBounds returns the coefficients c_0, ..., c_D of two real
+// trigonometric polynomials below and above Sawtooth. The other coefficients
+// are the complex conjugates. Each polynomial is a mean of the sawtooth over an
+// interval of length 1/K, cut at the degree D and moved down or up.
+func SawtoothBounds(K, D int) (below, above []complex128) {
+	k := float64(K)
+	room := 1/(2*k) + k/(math.Pi*math.Pi*float64(D))
+	below, above = []complex128{complex(-room, 0)}, []complex128{complex(room, 0)}
+	for j := 1; j <= D; j++ {
+		x := float64(j)
+		w := complex(k/(4*math.Pi*math.Pi*x*x), 0)
+		z := cmplx.Rect(1, 2*math.Pi*float64(j%K)/k)
+		below = append(below, w*(z-1))
+		above = append(above, w*(1-cmplx.Conj(z)))
 	}
-	for k := len(j) - 1; k >= 0; k-- {
-		j[k] /= j[0]
-	}
-	return j
-}
-
-// Smooth returns the value at x of the sawtooth folded with J.
-func Smooth(x float64, j []float64) float64 {
-	s := 0.0
-	for k := 1; k < len(j); k++ {
-		s -= j[k] * math.Sin(2*math.Pi*float64(k)*x) / (math.Pi * float64(k))
-	}
-	return s
-}
-
-// Room returns the bound (5/K)(F(x) + F(x + 1/(2K))) for |Smooth - Sawtooth|,
-// where F is the Fejér kernel with K terms on each side.
-func Room(x float64, K int) float64 {
-	return 5 / float64(K) * (fejer(x, K) + fejer(x+0.5/float64(K), K))
+	return below, above
 }
 
 // endregion
 
-func fejer(x float64, K int) float64 {
-	x -= math.Round(x)
-	if math.Abs(x) < 1e-9 {
-		return float64(K)
+// TrigValue returns c_0 + 2 Re(c_1 e(x) + c_2 e(2x) + ...).
+func TrigValue(c []complex128, x float64) float64 {
+	s := real(c[0])
+	for k := 1; k < len(c); k++ {
+		s += 2 * real(c[k]*cmplx.Rect(1, 2*math.Pi*float64(k)*x))
 	}
-	r := math.Sin(math.Pi*float64(K)*x) / math.Sin(math.Pi*x)
-	return r * r / float64(K)
+	return s
 }
-
-func abs(k int) int { return max(k, -k) }
 
 func logs(m int) float64 { return math.Log(float64(m)) }
 
