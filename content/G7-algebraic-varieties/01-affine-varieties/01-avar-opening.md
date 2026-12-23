@@ -28,7 +28,7 @@ Over $\mathbb{C}$ the value $t = i$ gives the point $(-2, -2i)$, which the real 
 
 A polynomial $f \in k[x, y]$ gives a function $C \to k$. Which polynomials give the function $0$? The multiples of $F = y^2 - x^3 - x^2$ do. We show that there are no others, and we find the ring of all these functions.
 
-::: proposition prop:avar-node-ring (The functions on the nodal cubic)
+::: proposition prop:avar-node-ring (The functions on the nodal cubic) {lean="none: the ideal of the nodal cubic and the image ring k[t^2 - 1, t^3 - t] need a computation with polynomial ideals and subrings that Mathlib does not give as a short proof"}
 1. The ideal of all polynomials that vanish on $C$ is $(F)$.
 2. The map $f \mapsto f(t^2 - 1, t^3 - t)$ induces an isomorphism from $k[x, y]/(F)$ to the subring $R = k[t^2 - 1, \, t^3 - t]$ of $k[t]$.
 3. $R$ consists of the polynomials $u(t^2) + t\,w(t^2)$ with $u, w \in k[z]$ and $w(1) = 0$.

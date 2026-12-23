@@ -6,7 +6,7 @@ title: The theorem
 
 The numbers $i_p(F, G)$ come from local rings. Their sum comes from one ring for the whole plane, the graded ring $S/(F, G)$ with $S = k[x, y, z]$. We write $S_m$ for the forms of degree $m$ together with $0$, and $S_m = 0$ for $m < 0$.
 
-::: lemma lem:bzt-graded (The graded ring of two curves)
+::: lemma lem:bzt-graded (The graded ring of two curves) {lean="none: the dimensions of the graded pieces of S/(F, G) need the Koszul exact sequence of two forms without a common factor, which Mathlib does not give for graded pieces"}
 Let $F, G \in S$ be forms of degrees $d, e \ge 1$ without a common factor, and $A = S/(F, G)$.
 
 1. $\dim_k A_m = de$ for all $m \ge d + e - 2$.
@@ -31,7 +31,7 @@ For two cubics $\dim A_m$ is $1, 3, 6, 8, 9, 9, 9, \dots$ for $m = 0, 1, 2, \dot
 
 The main result of this chapter is **Bézout's theorem for projective plane curves**.
 
-::: theorem thm:bzt-bezout (Bézout)
+::: theorem thm:bzt-bezout (Bézout) {lean="none: Mathlib has no intersection numbers of plane curves with their sum over the points of P^2, so Bezout's theorem has no statement there"}
 Let $F, G \in k[x, y, z]$ be forms of degrees $d, e \ge 1$ without a common factor. Repeated factors are allowed, and the characteristic is arbitrary. Then $F$ and $G$ have only finitely many common points in $\mathbb{P}^2$, and
 $$ \sum_{p \in \mathbb{P}^2} i_p(F, G) = de . $$
 :::
@@ -66,7 +66,7 @@ The older proofs eliminate a variable, and they show how to find the points. Let
 $$ F = \alpha y^d + a_1y^{d - 1} + \dots + a_d , \qquad G = \beta y^e + b_1y^{e - 1} + \dots + b_e , $$
 with $\alpha, \beta \in k$ not $0$ and forms $a_i, b_i \in k[x, z]$ of degree $i$ or $0$. Let $R(x, z) = \operatorname{Res}_y(F, G)$ be the resultant with respect to $y$ (A5, @def:splf-resultant). It is the determinant of the Sylvester matrix (A5, @exr:splf-sylvester), and so a polynomial in the coefficients $a_i$ and $b_i$. The lines through $[0 : 1 : 0]$ are the lines $cx = az$ with $[a : c] \in \mathbb{P}^1$.
 
-::: proposition prop:bzt-resultant (The roots of the resultant)
+::: proposition prop:bzt-resultant (The roots of the resultant) {lean="none: Mathlib has the resultant of two polynomials, but not its homogeneous form in two variables with the orders of its zeros as sums of intersection numbers"}
 Let $F, G \in k[x, y, z]$ be forms of degrees $d, e \ge 1$ without a common factor, and let $[0 : 1 : 0]$ lie on neither. Then $R = \operatorname{Res}_y(F, G)$ is a nonzero form of degree $de$ in $x$ and $z$. The order of its zero at $[a : c]$ is $\sum_p i_p(F, G)$, where $p$ runs through the points of the line $cx = az$.
 :::
 

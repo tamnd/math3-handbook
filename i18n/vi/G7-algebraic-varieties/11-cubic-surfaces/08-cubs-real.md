@@ -1,7 +1,7 @@
 ---
 title: "Các đường thẳng thực và các mặt đặc biệt"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/08-cubs-real.md
-source_hash: "7985059e"
+source_hash: "8fd57ab6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $F$ là một dạng bậc $3$ có các hệ số thực và trơn trên $\mathbb{C}$. Mặt này có $27$ đường thẳng phức. Bao nhiêu đường trong số đó có các phương trình thực?
 
-::: theorem thm:cubs-real (Các đường thẳng thực)
+::: theorem thm:cubs-real (Các đường thẳng thực) {lean="none: Mathlib has no real lines on real cubic surfaces with the topology of the space of these surfaces, so this count has no statement there"}
 Một mặt bậc ba trơn có các hệ số thực có $27$, $15$, $7$ hoặc $3$ đường thẳng thực. Mỗi con số trong bốn con số này đều xảy ra.
 :::
 
@@ -38,7 +38,7 @@ $$ x_0 + x_1 + x_2 + x_3 + x_4 = 0 , \qquad x_0^3 + x_1^3 + x_2^3 + x_3^3 + x_4^
 
 Phương trình thứ nhất mô tả một $\mathbb{P}^3$, nên đây là một mặt bậc ba. Nó trơn: tại một điểm kỳ dị các đạo hàm $3x_i^2$ của phương trình thứ hai đều bằng nhau, nên $x_i = \pm 1$ sau khi đổi tỉ lệ. Tổng của năm dấu là $\pm 1$, $\pm 3$ hoặc $\pm 5$, và nó khác $0$ trong $k$. Trong đặc số $5$ điểm $[1 : 1 : 1 : 1 : 1]$ là điểm kỳ dị, và trong đặc số $3$ phương trình thứ hai là lập phương của phương trình thứ nhất.
 
-::: proposition prop:cubs-clebsch (Các đường thẳng của mặt Clebsch)
+::: proposition prop:cubs-clebsch (Các đường thẳng của mặt Clebsch) {lean="none: the 27 lines of the Clebsch surface need the solution of the equations of a line in the surface, a computation that Mathlib does not give as a short proof"}
 Cho $\rho \in k$ với $\rho^2 + \rho = 1$. Các đường thẳng của mặt chéo Clebsch, $27$ đường tất cả, là
 
 - $15$ đường thẳng $x_i + x_j = x_k + x_l = x_m = 0$, trong đó $i, j, k, l, m$ là năm chỉ số theo một thứ tự nào đó;
@@ -55,7 +55,7 @@ Một hoán vị xếp năm chỉ số lên một đường tròn theo một th�
 
 ## Các điểm Eckardt
 
-::: proposition prop:cubs-eckardt (Các điểm Eckardt của hai mặt)
+::: proposition prop:cubs-eckardt (Các điểm Eckardt của hai mặt) {lean="none: the Eckardt points of the Fermat and the Clebsch surfaces need all lines of these surfaces, a computation that Mathlib does not give as a short proof"}
 Mặt Fermat có $18$ điểm Eckardt nếu $\operatorname{char} k \ne 2, 3$, và có $45$ điểm nếu $\operatorname{char} k = 2$. Mặt chéo Clebsch có $10$ điểm nếu $\operatorname{char} k \ne 2, 3, 5$: đó là các điểm có các tọa độ $1, -1, 0, 0, 0$ theo một thứ tự nào đó.
 :::
 

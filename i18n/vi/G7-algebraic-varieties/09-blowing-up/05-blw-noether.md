@@ -1,14 +1,14 @@
 ---
 title: "Các điểm vô cùng gần"
 source: content/G7-algebraic-varieties/09-blowing-up/05-blw-noether.md
-source_hash: "bc7450a7"
+source_hash: "e3399e58"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các điểm nằm trên một điểm
 
-::: definition def:blw-near (Các điểm vô cùng gần)
+::: definition def:blw-near (Các điểm vô cùng gần) {lean="none: Mathlib has no blow-ups of surfaces at points with their exceptional curves, so infinitely near points have no statement there"}
 Cho $p$ là một điểm trơn của một mặt $S$. Một **điểm vô cùng gần** của $p$ là một điểm $q_n$, $n \ge 1$, ở cuối một xích $q_0 = p, q_1, \dots, q_n$. Ở đây $S_0 = S$, mặt $S_{i + 1}$ là phép nổ $S_i$ tại $q_i$, và $q_{i + 1}$ là một điểm của đường cong ngoại lệ của phép nổ này.
 :::
 
@@ -18,7 +18,7 @@ Cho $F$ là một dạng khác không, có thể có nhân tử bội. Ta mang p
 
 Theo @prop:bzt-multiplicities, $i_p(F, G)$ ít nhất là $m_p(F)m_p(G)$. Các điểm vô cùng gần cho chính xác phần chênh lệch.
 
-::: theorem thm:blw-noether (Công thức Noether)
+::: theorem thm:blw-noether (Công thức Noether) {lean="none: Mathlib has no infinitely near points and no Bezout's theorem, so Noether's formula has no statement there"}
 Cho $F$ và $G$ là các dạng khác không trong $k[x, y, z]$, và cho $p \in \mathbb{P}^2$ là một điểm mà chúng không có thành phần chung nào đi qua. Khi đó
 $$ i_p(F, G) = \sum_q m_q(F)\,m_q(G) , $$ {#eq:blw-noether}
 trong đó $q$ chạy qua $p$ và các điểm vô cùng gần của nó. Chỉ có hữu hạn số hạng khác $0$.

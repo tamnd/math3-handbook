@@ -1,0 +1,5 @@
+title: Closed subgroups and homogeneous spaces
+budget: 31
+concepts: [lie-subgroup, quotient-manifold-lie, principal-bundle, stiefel-manifold, flag-manifold, polar-decomposition-group]
+figures: [g12-gsub-opening, g12-gsub-limit, g12-gsub-chart, g12-gsub-slice, g12-gsub-orbits, g12-gsub-flag, g12-gsub-bundle, g12-gsub-chain, g12-gsub-polar]
+sources: [vonneumann1929, cartan1930, stiefel1935, hurewicz1935, montgomerysamelson1943, chevalley1946, yamabe1950, steenrod1951, broeckertomdieck1985, higham1986, lee2013, hall2015, knapp2023, mathlib2026]

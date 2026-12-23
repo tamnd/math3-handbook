@@ -1,7 +1,7 @@
 ---
 title: "Một đường cong và các hàm trên nó"
 source: content/G7-algebraic-varieties/01-affine-varieties/01-avar-opening.md
-source_hash: "96fcc928"
+source_hash: "48857319"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Trên $\mathbb{C}$ giá trị $t = i$ cho điểm $(-2, -2i)$, mà hình vẽ th
 
 Một đa thức $f \in k[x, y]$ cho một hàm $C \to k$. Những đa thức nào cho hàm $0$? Các bội của $F = y^2 - x^3 - x^2$ thì có. Ta chứng tỏ rằng không còn đa thức nào khác, và ta tìm vành của mọi hàm này.
 
-::: proposition prop:avar-node-ring (Các hàm trên đường bậc ba có điểm nút)
+::: proposition prop:avar-node-ring (Các hàm trên đường bậc ba có điểm nút) {lean="none: the ideal of the nodal cubic and the image ring k[t^2 - 1, t^3 - t] need a computation with polynomial ideals and subrings that Mathlib does not give as a short proof"}
 1. Iđêan của mọi đa thức triệt tiêu trên $C$ là $(F)$.
 2. Ánh xạ $f \mapsto f(t^2 - 1, t^3 - t)$ cảm sinh một đẳng cấu từ $k[x, y]/(F)$ đến vành con $R = k[t^2 - 1, \, t^3 - t]$ của $k[t]$.
 3. $R$ gồm các đa thức $u(t^2) + t\,w(t^2)$ với $u, w \in k[z]$ và $w(1) = 0$.
