@@ -35,13 +35,13 @@ print("means", np.round(MEANS, 3), "2/sqrt d", np.round([2 / math.sqrt(d) for d 
 assert all(2 * m < bound(d) < 2.4 * m for m, d in zip(MEANS, DEG))
 
 ALT = ("Seven dots over the degrees 2 to 128 on a logarithmic axis fall from about 1.6 to 0.15. A solid curve, 2 over "
-       "the root of d, runs close to the dots from d = 8 on. A dashed curve, the bound, is above them and leaves the "
+       "the root of d, runs close to the dots. A dashed curve, the bound, is above them and leaves the "
        "picture on the left.")
 
 
 @figure("p8-mci-graph", size=(0.85 * FULL, 1.8), aspect="auto", alt=ALT)
 def graph(c):
-    top = 3.0
+    top = 3.3
     c.axes(0.7, 7.2, 0, top, xlabel="$d$", ylabel="", xticks=list(range(1, 8)), xticklabels=[str(d) for d in DEG],
            yticks=[1, 2, 3], origin=(0.7, 0), over=0.12, zero="")
     x = np.linspace(0.9, 7.1, 125)
