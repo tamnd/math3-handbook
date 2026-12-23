@@ -47,6 +47,16 @@ func TestOrder(t *testing.T) {
 	}
 }
 
+// TestContains checks the last part of an exercise: with "x1 in x0" in front of the short list the first new set of L_3
+// has the code 2 and the first new set of L_4 has the code 10.
+func TestContains(t *testing.T) {
+	contains := Formula{"x1 in x0", 1, false, func(b uint64, a []uint64) bool { return hfset.In(a[0], b) }}
+	list := func(size int) []Formula { return append([]Formula{contains}, Short(size)...) }
+	if got := fmt.Sprint(Stage(3, list), Stage(4, list)[4]); got != "[0 1 2 3] 10" {
+		t.Error(got)
+	}
+}
+
 // TestPlaces checks the table of Section 3.9: the places of some sets among the first 65536.
 func TestPlaces(t *testing.T) {
 	want := []struct {
