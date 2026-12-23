@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G8-riemannian-geometry/99-back/02-g8-where-next.md
-source_hash: "69f75070"
+source_hash: "3ad128f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Mục 5.6 so sánh các thể tích khi độ cong Ricci có một cận, và Ch
 
 ## G17 Lý thuyết nhóm hình học
 
-Chương 8 tìm ra các tính chất của nhóm cơ bản của một đa tạp compact có $K \le 0$ từ các tam giác trong phủ phổ dụng của nó. G17 lấy chính các tam giác làm định nghĩa. Một nhóm là một không gian có khoảng cách, và các nhóm hyperbolic là các nhóm có các tam giác mảnh. Cột mốc của nó là định lý Gromov về các nhóm có độ tăng đa thức. G17 cần N7 cùng với G3 và G5, nên hãy đọc N7 trước nếu bạn chưa biết các không gian Hilbert.
+Chương 8 tìm ra các tính chất của nhóm cơ bản của một đa tạp compact có $K \le 0$ từ các tam giác trong phủ phổ dụng của nó. G17 lấy chính các tam giác làm định nghĩa. Một nhóm là một không gian có khoảng cách, và các nhóm hyperbolic là các nhóm có các tam giác mỏng. Cột mốc của nó là định lý Gromov về các nhóm có tăng trưởng đa thức. G17 cần N7 cùng với G3 và G5, nên hãy đọc N7 trước nếu bạn chưa biết các không gian Hilbert.
 
 ## G30 Dàn và tính cứng
 
