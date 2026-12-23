@@ -36,7 +36,7 @@ Now let the end of the side $b$ move. For fixed $a$ and $\alpha$ the function $\
 $$ \hat{y}(t) = \mathrm{md}_k(a - t) + \mathrm{sn}_k(a) (1 - \cos\alpha) \, \mathrm{sn}_k(t) . $$ {#eq:rtop-model-side}
 By @eq:rtop-cs it is the solution of
 $$ \hat{y}'' + k \hat{y} = 1 , \qquad \hat{y}(0) = \mathrm{md}_k(a) , \qquad \hat{y}'(0) = -\mathrm{sn}_k(a) \cos\alpha . $$ {#eq:rtop-model-ode}
-So in the model plane the distance from a point, measured by $\mathrm{md}_k$ along a geodesic, satisfies a linear equation with constant coefficients. The proof of Toponogov's theorem compares with this equation.
+So in the model plane the distance from a point, measured by $\mathrm{md}_k$ along a geodesic, satisfies a linear equation with constant coefficients.
 
 ## A program for all $k$
 
@@ -53,7 +53,7 @@ Input: $k$, and two sides $a$, $b$ with the angle $\alpha$, or three sides $a$, 
 
 ```go file=examples/G8/comparison/model.go region=model
 
-// Sn returns sn_k(t): sin(rt)/r for k = r^2, sinh(rt)/r for k = -r^2, and t for k = 0.
+// Sn returns sn_k(t).
 func Sn(k, t float64) float64 {
     switch r := math.Sqrt(math.Abs(k)); {
     case k > 0:
@@ -64,8 +64,7 @@ func Sn(k, t float64) float64 {
     return t
 }
 
-// Side returns the distance of the ends of the hinge with the sides a, b and the angle g in the plane of curvature k.
-// For k > 0 the sides are at most pi/sqrt(k).
+// Side returns side_k(a, b, g) for sides a, b of at most D_k.
 func Side(k, a, b, g float64) float64 {
     u, v := Sn(k, (a-b)/2), math.Sin(g/2)
     s := math.Sqrt(u*u + Sn(k, a)*Sn(k, b)*v*v) // s = Sn(k, c/2)
@@ -78,7 +77,7 @@ func Side(k, a, b, g float64) float64 {
     return 2 * s
 }
 
-// Angle returns the angle opposite the side c of the triangle with the sides a, b, c in the plane of curvature k.
+// Angle returns the angle opposite c in the model triangle with the sides a, b, c.
 func Angle(k, a, b, c float64) float64 {
     q := Sn(k, (c+a-b)/2) * Sn(k, (c-a+b)/2) / (Sn(k, a) * Sn(k, b))
     return 2 * math.Asin(math.Sqrt(max(0, min(1, q))))
@@ -89,7 +88,7 @@ func Angle(k, a, b, c float64) float64 {
 The program gives the end distances $0.86851$, $1$ and $1.11633$ for $k = 1, 0, -1$, as in @fig:rtop-opening. For the triangle with three sides $1$ it gives the angles $69.465°$, $60°$ and $52.643°$. So positive curvature brings the ends of a hinge together, and makes the angles of a triangle large.
 :::
 
-Suppose now that we know only that $K \ge k$ on a manifold. Is the end distance of each hinge at most the one in $M_k^2$? For short sides this is a statement about Jacobi fields. For long sides it is not clear, because Jacobi fields know nothing of cut points. We begin with near geodesics.
+Let now only $K \ge k$ be known on a manifold. Is the end distance of each hinge at most the one in $M_k^2$? Jacobi fields know nothing of cut points, so this is not clear for long sides. We begin with near geodesics.
 
 ::: check chk:rtop-opening
 1. Find $\operatorname{side}_1(\frac{\pi}{2}, \frac{\pi}{2}, \alpha)$ and $\operatorname{side}_1(\pi, t, \alpha)$.

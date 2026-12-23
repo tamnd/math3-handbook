@@ -55,7 +55,7 @@ title: Solutions
 ::: answer chk:rtop-computing
 1. The function $j$ is the length of a Jacobi field along the geodesic. By @cor:rtop-conjugate-distance it has no zero in $(0, 2.5133)$, since $K \le 1.5625$. The geodesic that we look for has a length of at most $a + b$.
 2. Two sides have the length $1$. In a plane $M_k^2$ a reflection exchanges them. On the ellipsoid there is no such isometry.
-3. The ends can be conjugate or almost conjugate along the geodesic. Then $j$ is near $0$, and the correction of $v$ is very large or not defined. Also the method can find a geodesic that is not shortest.
+3. The ends can be conjugate or almost conjugate along the geodesic. Then $j$ is near $0$, and the correction of $v$ is large or not defined. Also the method can find a geodesic that is not shortest.
 :::
 
 ## Exercises
@@ -88,7 +88,7 @@ Let $\xi(\theta) = \cos\theta \, e_1 + \sin\theta \, e_2$ with an orthonormal ba
 ::: solution exr:rtop-equivalent
 We need $|a - b| \le d \le \min(a + b, 2D_k - a - b)$. This follows from the hypotheses. So by @prop:rtop-cosines the angle $\alpha_0 = \angle_k(a, b, d)$ is defined, and $d = \operatorname{side}_k(a, b, \alpha_0)$. The function $\operatorname{side}_k(a, b, \cdot)$ increases strictly on $[0, \pi]$. So $\operatorname{side}_k(a, b, \alpha_0) \le \operatorname{side}_k(a, b, \alpha)$ holds exactly for $\alpha_0 \le \alpha$.
 
-This gives also part 1 from part 2 for a hinge with two shortest sides $a, b < D_k$ and an end distance $d$ with $0 < d$ and $a + b + d < 2D_k$: join the ends by a shortest geodesic, and part 2 gives $\alpha \ge \angle_k(a, b, d)$.
+This gives also part 1 from part 2 for a hinge with two shortest sides $a, b < D_k$. Let its end distance $d > 0$ satisfy $a + b + d < 2D_k$. Join the ends by a shortest geodesic. Then part 2 gives $\alpha \ge \angle_k(a, b, d)$.
 :::
 
 ::: solution exr:rtop-long-sides

@@ -25,7 +25,7 @@ For large $j$ we have $d(p, c(t_j)) \le d(p, q)$, so $\cos\theta_j \le Ct_j$. In
 :::
 
 ::: example ex:rtop-torus-critical (The square torus)
-On $\mathbb{R}^2/\mathbb{Z}^2$ let $p = 0$. A point outside of the cut locus has only one $u$, so it is regular. On the cut locus (@ex:svar-cut-examples) a point $(\frac12, y)$ with $0 < |y| < \frac12$ has two vectors $u$, both with a part in the direction of $-y$. So it is regular. For $y = 0$ the two vectors are opposite, and the point is critical. The point $(\frac12, \frac12)$ with four vectors is critical too. So there are four critical points: $0$, $(\frac12, 0)$, $(0, \frac12)$ and $(\frac12, \frac12)$. A height function on the torus in $\mathbb{R}^3$ also has four.
+On $\mathbb{R}^2/\mathbb{Z}^2$ let $p = 0$. A point outside of the cut locus has only one $u$, so it is regular. On the cut locus (@ex:svar-cut-examples) a point $(\frac12, y)$ with $0 < |y| < \frac12$ has two vectors $u$, both with a part in the direction of $-y$. So it is regular. For $y = 0$ the two vectors are opposite, and the point is critical. The point $(\frac12, \frac12)$ with four vectors is critical too. So there are four critical points: $0$, $(\frac12, 0)$, $(0, \frac12)$ and $(\frac12, \frac12)$.
 :::
 
 ::: figure fig:rtop-critical {fig=g8-rtop-critical width=1.0}
@@ -41,7 +41,7 @@ Let $M$ be a complete connected Riemannian manifold of dimension $n \ge 2$ with 
 :::
 
 ::: proof
-*Plan: take two points $p$ and $q$ with the largest distance. By Toponogov's theorem no other point is critical. So there is a vector field on $M \setminus \{p, q\}$ whose flow goes from $p$ to $q$.*
+*Plan: take two points $p$ and $q$ with the largest distance. By Toponogov's theorem no other point is critical. So there is a vector field on $M \setminus \{p, q\}$ whose flow goes from $p$ to $q$ (@fig:rtop-sphere).*
 
 By @thm:svar-bonnet-myers $M$ is compact. Let $D = \operatorname{diam} M = d(p, q) > \frac{\pi}{2}$.
 
@@ -71,7 +71,7 @@ It is continuous: near $s = 0$ we have $d(p, \Psi(\omega, s)) = s \, T(\omega)$,
 :::
 
 ::: figure fig:rtop-sphere {fig=g8-rtop-sphere width=1.0}
-The ellipsoid with the half axes $0.7$, $0.85$, $1$, where $K \ge 1.3841$. (a) The poles $p$ and $q$ have the distance $2.6777$. The thick lines are flow lines of a field $X$ as in the proof. (b) The distance from $p$ along these flow lines increases.
+The ellipsoid with the half axes $0.7$, $0.75$, $0.9$, where $K \ge 1.0754$. (a) The poles $p$ and $q$ have the distance $2.5188$. The thick lines are flow lines of the field $X = -\operatorname{grad} z$, which satisfies @eq:rtop-field. (b) The distance from $p$ along three of these lines increases.
 :::
 
 ::: example ex:rtop-half-pi (The limit $\frac{\pi}{2}$)
@@ -93,7 +93,7 @@ The set of planes of a compact manifold is compact, so $K$ has a smallest value 
 The metric of $\mathbb{C}P^n$ with $\frac14 \le K \le 1$ shows that $\frac14$ cannot be included. On $\mathbb{R}P^n$ we have $K = 1$, so "simply connected" is needed.
 
 ::: example ex:rtop-spheroid-pinching (Spheroids)
-On the spheroid with the half axes $1, 1, c$, $c \ge 1$, the curvature is $\frac{c^2}{w^4}$ with $1 \le w \le c$ (@ex:rcur-spheroid). So it goes from $c^{-2}$ to $c^2$, and the pinching is $c^{-4}$. It is more than $\frac14$ for $c < \sqrt2$. For $c > \sqrt2$ the theorem says nothing, although the surface is a sphere.
+On the spheroid with the half axes $1, 1, c$, $c \ge 1$, the curvature is $\frac{c^2}{w^4}$ with $1 \le w \le c$ (@ex:rcur-spheroid). So it goes from $c^{-2}$ to $c^2$, and the pinching is $c^{-4}$. It is more than $\frac14$ for $c < \sqrt2$.
 :::
 
 ::: check chk:rtop-sphere

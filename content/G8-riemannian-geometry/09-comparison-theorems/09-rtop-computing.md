@@ -14,8 +14,7 @@ Input: a surface $F = 0$ in $\mathbb{R}^3$, a point $p$, a direction $u$, the si
 
 ```go file=examples/G8/comparison/hinge.go region=hinge
 
-// Shoot looks for a geodesic from x to y by Newton's method, from the unit vector v at x and the length t. The
-// derivative of the end is the velocity for t, and j times the normal vector for the angle of v.
+// Shoot looks for a geodesic from x to y by Newton's method, from the unit vector v at x and the length t.
 func (s Surface) Shoot(x, y, v [3]float64, t, h float64) (float64, [3]float64, bool) {
     for range 30 {
         q := s.flow(x, v, t, h)
@@ -31,8 +30,8 @@ func (s Surface) Shoot(x, y, v [3]float64, t, h float64) (float64, [3]float64, b
     return 0, v, false
 }
 
-// Hinge returns the ends x and y of the geodesics from p with the lengths a, b. The first has the direction u, and
-// the angle at p is g. The last result is the length of a geodesic from x to y, which starts near the chord.
+// Hinge returns the ends x and y of the hinge at p with the sides a, b and the angle g, and the length d of a geodesic
+// from x to y. The first side has the direction u.
 func (s Surface) Hinge(p, u [3]float64, a, b, g, h float64) (x, y [3]float64, d float64, ok bool) {
     u = s.tangent(p, u)
     w := add(add([3]float64{}, math.Cos(g), u), math.Sin(g), s.turn(p, u))

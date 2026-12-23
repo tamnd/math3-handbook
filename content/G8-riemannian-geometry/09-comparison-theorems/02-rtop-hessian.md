@@ -62,11 +62,9 @@ $$ \frac{\mathrm{cs}_k}{\mathrm{sn}_k} \le \frac{|J|'}{|J|} = \frac{\langle UJ, 
 At $t_0$ this is the claim. In both parts the last sentence of @lem:rtop-sturm gives the strict inequality.
 :::
 
-The two proofs are different for a reason. The quotient $\frac{|J|'}{|J|}$ of a Jacobi field satisfies an inequality only in one direction. For the other one we need a parallel field.
-
 The function $\mathrm{md}_k \circ r$ is better than $r$, because it treats all directions in the same way. By @eq:rtop-md its Hessian is $\mathrm{sn}_k(r) \operatorname{Hess} r + \mathrm{cs}_k(r) \, dr^2$. So for $K \ge k$, on $M \setminus \operatorname{Cut}(p)$,
 $$ \operatorname{Hess}(\mathrm{md}_k \circ r) \le \mathrm{cs}_k(r) \, g . $$ {#eq:rtop-md-hessian}
-At $p$ it holds by continuity, since $r^2$ is smooth there and $\mathrm{md}_k(r)$ is a smooth function of $r^2$. For $K \le k$ and $r < D_k$ the opposite inequality holds. For $k = 0$ and $K \le 0$ it says that $\frac12 r^2$ is at least as convex as in $\mathbb{R}^n$.
+At $p$ it holds by continuity, since $r^2$ is smooth there and $\mathrm{md}_k(r)$ is a smooth function of $r^2$. For $K \le k$ and $r < D_k$ the opposite inequality holds.
 
 ::: example ex:rtop-paraboloid-circle (A circle on a paraboloid)
 On $z = \frac12 (x^2 + y^2)$ let $p$ be the lowest point. The curve $z = \frac12$ is the circle of radius $1$ around the axis, and its points have the distance $r = \frac12(\sqrt2 + \operatorname{arsinh} 1) = 1.14779$ from $p$ (@ex:svar-paraboloid). In a metric $dr^2 + f(r)^2 d\theta^2$ the Jacobi fields from the centre are $f(r)$ times a parallel field, so $\operatorname{Hess} r = \frac{f'}{f}$ on the tangent of a circle. Here $f$ is the distance from the axis, and $\frac{f'}{f} = \frac{1}{\sqrt2} = 0.70711$. Since $0 < K \le 1$, it must lie between $\cot r = 0.45018$ and $\frac1r = 0.87124$.

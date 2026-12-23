@@ -19,7 +19,7 @@ Let $M$ be a complete connected Riemannian manifold of dimension $n \ge 2$ with 
 $$ |g_j|^2 \le |g_i|^2 + |g_j|^2 - 2|g_i| |g_j| \cos\alpha . $$ {#eq:rtop-sixty}
 So $\cos\alpha \le \frac{|g_i|}{2|g_j|} \le \frac12$ and $|v_i - v_j|^2 = 2 - 2\cos\alpha \ge 1$.
 
-*The count.* Let $m$ elements be chosen. The open balls of radius $\frac12$ around $v_1, \dots, v_m$ in $T_{\tilde{p}}\tilde{M}$ are disjoint, and all lie in the ball of radius $\frac32$ around $0$. Compare the volumes: $m \, (\frac12)^n \le (\frac32)^n$, so $m \le 3^n$. So the choice stops, and then the $g_j$ generate $\Gamma$.
+*The count.* Let $m$ elements be chosen. The open balls of radius $\frac12$ around $v_1, \dots, v_m$ in $T_{\tilde{p}}\tilde{M}$ are disjoint, and all lie in the ball of radius $\frac32$ around $0$ (@fig:rtop-generators). Compare the volumes: $m \, (\frac12)^n \le (\frac32)^n$, so $m \le 3^n$. So the choice stops, and then the $g_j$ generate $\Gamma$.
 :::
 
 ::: figure fig:rtop-generators {fig=g8-rtop-generators width=1.0}
@@ -36,9 +36,9 @@ There can be more than $n$ short generators. In $\mathbb{R}^4$ let $\Lambda$ be 
 
 *The soul.* Cheeger and Gromoll proved the following [@cheegergromoll1972]. Let $M$ be complete, connected and not compact with $K \ge 0$. Then $M$ has a compact totally geodesic submanifold $S$ without boundary, the *soul*, and $M$ is diffeomorphic to the normal bundle of $S$. On a flat cylinder each closed geodesic $S^1 \times \{s\}$ is a soul. Perelman showed that $S$ is a point, and so $M$ is diffeomorphic to $\mathbb{R}^n$, if $K > 0$ for all planes at one point of $M$ [@wilking2006, Section 3]. The first step of the proof of the theorem is @exr:rtop-horoball.
 
-*Betti numbers.* Gromov proved that there is a number $C(n)$ with this property: for each complete connected $M$ of dimension $n$ with $K \ge 0$ and each field $F$ the sum of the dimensions of all $H_i(M; F)$ is at most $C(n)$ [@gromov1981]. So a connected sum of too many copies of $\mathbb{C}P^2$ has no metric with $K \ge 0$. The proof uses critical points of distance functions and Toponogov's theorem.
+*Betti numbers.* Let $M$ be complete and connected of dimension $n$ with $K \ge 0$, and let $F$ be a field. Gromov proved that the sum of the dimensions of all $H_i(M; F)$ is at most a number $C(n)$ [@gromov1981]. So a connected sum of too many copies of $\mathbb{C}P^2$ has no metric with $K \ge 0$. The proof uses critical points of distance functions and Toponogov's theorem.
 
-*Ricci curvature.* Let $M$ be complete with only $\operatorname{Ric} \ge 0$. Milnor conjectured that $\pi_1(M)$ is finitely generated. Bruè, Naber and Semola found a complete manifold of dimension $7$ with $\operatorname{Ric} \ge 0$ and $\pi_1(M) = \mathbb{Q}/\mathbb{Z}$ [@bruenabersemola2025]. This group is not finitely generated. So in @thm:rtop-gromov-generators we cannot replace $K$ by $\operatorname{Ric}$.
+*Ricci curvature.* Let $M$ be complete with only $\operatorname{Ric} \ge 0$. Milnor conjectured that $\pi_1(M)$ is finitely generated. Bruè, Naber and Semola found a complete manifold of dimension $7$ with $\operatorname{Ric} \ge 0$ and $\pi_1(M) = \mathbb{Q}/\mathbb{Z}$ [@bruenabersemola2025]. This group is not finitely generated, so @thm:rtop-gromov-generators fails for $\operatorname{Ric}$.
 
 ::: check chk:rtop-nonnegative
 1. Let $M$ be complete, connected and flat of dimension $2$. How many short generators can $\pi_1(M)$ have for the plane, the cylinder and a torus?

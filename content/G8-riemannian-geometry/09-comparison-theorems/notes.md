@@ -10,12 +10,12 @@ Grove and Shiohama replaced the pinching by the diameter, and introduced critica
 
 ## Where it goes
 
-Chapter 10 of this volume treats the spaces with constant curvature, where all comparisons of this chapter are equalities. The planned volume G41 has the comparison theorems for $\operatorname{Ric}$, and G20 has the Ricci flow.
+Chapter 10 of this volume treats the spaces with constant curvature, where all comparisons of this chapter are equalities.
 
 Chapter 8 treats $K \le 0$. There the opposite inequality holds for all triangles in a complete simply connected manifold, because there are no cut points.
 
 ## Other books
 
-[@cheegerebin1975] is the classical book on the subject of this chapter. [@petersen2016] and [@docarmo1992] treat the comparison theorems and the sphere theorem too.
+[@cheegerebin1975] is the classical book on the subject of this chapter. [@petersen2016] and [@docarmo1992] treat it too.
 
 Mathlib does not yet have Jacobi fields, Rauch's theorem or Toponogov's theorem [@mathlib2026].

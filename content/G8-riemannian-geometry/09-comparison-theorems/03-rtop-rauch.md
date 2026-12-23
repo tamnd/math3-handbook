@@ -39,7 +39,7 @@ Let $n \ge 2$, and let $\gamma \colon [0, T] \to M$ be a geodesic of unit speed.
 2. Suppose that there is no conjugate point for $0 < t < D_a$. Compare a geodesic of the sphere of curvature $a$, in the role of the first manifold, with $\gamma$. A normal Jacobi field $\tilde{J}$ along $\gamma$ with $|\tilde{J}'(0)| = 1$ satisfies $|\tilde{J}| \le \mathrm{sn}_a$ on $(0, D_a)$. So $\tilde{J}(D_a) = 0$.
 :::
 
-In dimension $1$ there are no normal fields and no conjugate points, so part 2 needs $n \ge 2$. On the ellipsoid with the half axes $1$, $1.2$, $1.5$ we have $0.30864 \le K \le 1.5625$. So each first conjugate point has a distance between $\frac{\pi}{1.25} = 2.5133$ and $1.8 \, \pi = 5.6549$.
+In dimension $1$ there are no normal fields and no conjugate points, so part 2 needs $n \ge 2$.
 
 ## Lengths of curves
 

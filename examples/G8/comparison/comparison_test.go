@@ -156,3 +156,31 @@ func TestShortGenerators(t *testing.T) {
 	near(t, "five generators", LeastAngle([][]float64{
 		{1, 0, 0, 0}, {0, 1, 0, 0}, {0, 0, 1, 0}, {0, 0, 0, 1}, {half, half, half, half}}), 60, 1e-9)
 }
+
+// TestExamples holds the other numbers of the text, on surfaces of revolution and on spheres.
+func TestExamples(t *testing.T) {
+	// a point of the paraboloid at the distance f from the axis has the distance arc(f) from the lowest point
+	arc := func(f float64) float64 { return (f*math.Sqrt(1+f*f) + math.Asinh(f)) / 2 }
+	near(t, "distance of the circle", arc(1), 1.14779, 5e-6)
+	near(t, "cot", 1/math.Tan(arc(1)), 0.45018, 5e-6)
+	near(t, "1/r", 1/arc(1), 0.87124, 5e-6)
+	near(t, "Hess r", (arc(1+1e-5)-arc(1-1e-5))/2e-5, math.Sqrt2, 1e-8) // 1/f'
+	x := Paraboloid.flow([3]float64{}, [3]float64{1, 0, 0}, 1.2, 0.01).x
+	near(t, "arc on the paraboloid", 1.2*x[0], 1.2439, 5e-5)
+	near(t, "arc on the sphere", 1.2*math.Sin(1.2), 1.1184, 5e-5)
+	near(t, "right angle, k = 1", Side(1, 0.3, 0.4, 90*degree), 0.49510, 5e-6)
+	near(t, "sum of the angles", math.Floor(300*Angle(1, 1, 1, 1)/degree)/100, 208.39, 1e-9)
+	near(t, "lattice", math.Atan2(1.1, 0.3)/degree, 74.74, 1e-2)
+	// the spheroid with the half axes 1, 1, 0.6
+	s := Ellipsoid(1, 1, 0.6)
+	x = s.flow([3]float64{1, 0, 0}, [3]float64{0, 0, 1}, 0.4, 0.01).x
+	near(t, "curve at the distance 0.4", 2*math.Pi*x[0], 5.153, 5e-4)
+	near(t, "lower bound", 2*math.Pi*math.Cos(0.4/0.6), 4.938, 5e-4)
+	near(t, "upper bound", 2*math.Pi*math.Cos(0.6*0.4), 6.103, 5e-4)
+	near(t, "half meridian", s.flow([3]float64{1, 0, 0}, [3]float64{0, 0, 1}, 2.55266, 0.005).x[2], 0, 1e-4)
+	for _, c := range []struct{ c, want float64 }{{1.2, 0.48225}, {0.8, 0.4096}} {
+		s := Ellipsoid(1, 1, c.c)
+		u, v := s.Curvature([3]float64{1, 0, 0}), s.Curvature([3]float64{0, 0, c.c})
+		near(t, "pinching", min(u, v)/max(u, v), c.want, 5e-6)
+	}
+}

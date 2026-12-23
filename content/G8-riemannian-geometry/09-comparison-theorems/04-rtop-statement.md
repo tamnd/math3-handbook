@@ -12,7 +12,7 @@ $$ d(p, c(b)) \le \operatorname{side}_k(a, b, \alpha) . $$ {#eq:rtop-toponogov}
 2. *Triangles.* Let three different points of $M$ be joined by three shortest geodesics, with a perimeter less than $2D_k$. Then there is a triangle in $M_k^2$ with the same sides, and each angle of the triangle in $M$ is at least the angle of the triangle in $M_k^2$ at the same place.
 :::
 
-This is **Toponogov's theorem**. If $k \le 0$, then $D_k = \infty$, and the conditions $b \le D_k$ and on the perimeter are empty. In part 1 we have $a \le D_k$ by @thm:svar-bonnet-myers, so $\operatorname{side}_k(a, b, \alpha)$ is defined.
+This is **Toponogov's theorem** (@fig:rtop-toponogov). If $k \le 0$, then $D_k = \infty$, and the conditions $b \le D_k$ and on the perimeter are empty. In part 1 we have $a \le D_k$ by @thm:svar-bonnet-myers, so $\operatorname{side}_k(a, b, \alpha)$ is defined.
 
 In part 2 the triangle in $M_k^2$ exists: each side is at most the sum of the other two, so it is at most half of the perimeter and less than $D_k$. Then @prop:rtop-cosines gives the angles.
 
@@ -21,7 +21,7 @@ Let $0 < a, b < D_k$, and let $d > 0$ satisfy $|a - b| \le d \le a + b$ and $a +
 $$ d \le \operatorname{side}_k(a, b, \alpha) \quad \Longleftrightarrow \quad \alpha \ge \angle_k(a, b, d) . $$ {#eq:rtop-equivalent}
 :::
 
-The reason is that $\operatorname{side}_k(a, b, \cdot)$ increases strictly. The details are @exr:rtop-equivalent. Let part 1 hold. Take two sides of a triangle as in part 2, with the lengths $a$ and $b$ and the angle $\alpha$ between them, and let $d$ be the length of the third. By part 1 $d \le \operatorname{side}_k(a, b, \alpha)$, so $\alpha \ge \angle_k(a, b, d)$. This proves part 2. So in the next section only part 1 is left.
+The proof is @exr:rtop-equivalent. Let part 1 hold. Take two sides of a triangle as in part 2, with the lengths $a$ and $b$ and the angle $\alpha$ between them, and let $d$ be the length of the third. By part 1 $d \le \operatorname{side}_k(a, b, \alpha)$, so $\alpha \ge \angle_k(a, b, d)$. This proves part 2. So in the next section only part 1 is left.
 
 ## What the hypotheses do
 
@@ -38,7 +38,7 @@ The reason is that $\operatorname{side}_k(a, b, \cdot)$ increases strictly. The 
 ## Examples
 
 ::: example ex:rtop-paraboloid-hinge (A hinge on a paraboloid)
-Take the paraboloid $z = \frac12(x^2 + y^2)$, its lowest point $q$, and the hinge with the sides $1$, $1$ and the angle $60°$. The sides are meridians, which are shortest. The curvature is $1$ at $q$ and positive everywhere. So $k = 0$ gives $d \le 1$. A program (@sec:rtop-computing) finds $d = 0.910548$. This is also more than $0.86851$, the value for the curvature $1$. The curvature at the ends of the sides is only $0.30972$, so the true value is in the middle.
+Take the paraboloid $z = \frac12(x^2 + y^2)$, its lowest point $q$, and the hinge with the sides $1$, $1$ and the angle $60°$. The sides are meridians, which are shortest. The curvature is $1$ at $q$ and positive everywhere. So $k = 0$ gives $d \le 1$. A program (@sec:rtop-computing) finds $d = 0.910548$. This is also more than $0.86851$, the value for the curvature $1$.
 :::
 
 ::: figure fig:rtop-toponogov {fig=g8-rtop-toponogov width=1.0}

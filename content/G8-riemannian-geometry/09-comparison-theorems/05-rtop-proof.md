@@ -68,7 +68,7 @@ $$ \mathrm{md}_{k_1}(\ell(b)) \le \mathrm{md}_{k_1}(a - b) + \mathrm{sn}_{k_1}(a
 Both sides are continuous in $k_1$. For $k_1 \to k$ we get $\mathrm{md}_k(\ell(b)) \le \mathrm{md}_k(\operatorname{side}_k(a, b, \alpha))$, and the claim follows as before.
 :::
 
-The proof uses that $\gamma$ is shortest only in @eq:rtop-initial, for $\ell(0) = a$. On the sphere of radius $\frac23$ with $a = \pi$ we have $\ell(0) = \frac{\pi}{3} < a$. Then $\gamma$ says nothing about the slope of $\ell$ at $0$.
+The proof uses that $\gamma$ is shortest only in @eq:rtop-initial, for $\ell(0) = a$.
 
 ::: check chk:rtop-proof
 1. Where does the proof use $n \ge 2$?
