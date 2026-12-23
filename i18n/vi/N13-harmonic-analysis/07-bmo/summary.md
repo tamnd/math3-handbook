@@ -14,7 +14,7 @@ reviewed_by: ""
 - Cho $1 < p < \infty$. Một độ đo trên nửa không gian thỏa mãn $\int |u|^p \, d\mu \le C \lVert f \rVert_p^p$ với mọi mở rộng Poisson khi và chỉ khi nó là một độ đo Carleson (@thm:hbm-carleson). Với $b \in \mathrm{BMO}$ độ đo $|\nabla u|^2 \, t \, dx \, dt$ là một độ đo như vậy (@thm:hbm-bmo-carleson).
 - Tích para $\Pi_b$ bị chặn trên $L^2$ với $b \in \mathrm{BMO}$ (@thm:hbm-paraproduct). Tích $bf$ là $\Pi_b f + \Pi_f b + R(b, f)$ (@prop:hbm-product).
 - Giao hoán tử $[b, T]$ bị chặn trên $L^p$ với $1 < p < \infty$ và $b \in \mathrm{BMO}$ (@thm:hbm-commutator), và với $T = H$ trên $L^2$ thì chỉ khi đó (@prop:hbm-commutator-converse). Với $b \in \mathrm{VMO}$ nó là compact (@cor:hbm-compact).
-- Thuật toán @alg:hbm-seminorm tính nửa chuẩn nhị phân của một bảng, và @alg:hbm-paraproduct tính ba phần của một tích.
+- @alg:hbm-seminorm tính nửa chuẩn nhị phân của một bảng, và @alg:hbm-paraproduct tính ba phần của một tích.
 
 ## Ký hiệu
 

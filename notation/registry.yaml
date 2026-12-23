@@ -7866,6 +7866,8 @@ symbols:
         meaning: 'the cohomology of degree i: of a cochain complex as H^i(C), of a space with values in a sheaf, and of a group with values in a module'
       - scope: N11
         meaning: the Sobolev space W^{k,2}(U) of an open set U
+      - scope: N13
+        meaning: the real Hardy space H^1(R^n), which consists of the sums of atoms
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -12849,6 +12851,23 @@ symbols:
   - latex: 'J_N'
     meaning: the N x N Jacobi matrix of N steps of the Lanczos process
     volume: N12
+  # N13 Harmonic Analysis, Chapter 8
+  - latex: '\lVert f \rVert_{H^1}'
+    meaning: the infimum of the sums of the coefficients over all atomic decompositions of f
+    concept: real-hardy-space
+    volume: N13
+  - latex: '\mathcal{G} f'
+    meaning: the grand maximal function of f
+    concept: grand-maximal-function
+    volume: N13
+  - latex: 'M_\Phi f'
+    meaning: the maximal function of one kernel \Phi
+    concept: grand-maximal-function
+    volume: N13
+  - latex: '\ell_b'
+    meaning: the functional on the Hardy space that a function b of BMO gives
+    concept: h1-bmo-duality
+    volume: N13
   # N13 Harmonic Analysis, Chapter 9
   - latex: '[w]_{A_p}'
     meaning: the A_p characteristic of a weight w

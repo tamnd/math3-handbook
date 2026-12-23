@@ -11691,6 +11691,66 @@
   home: N12/03-bounded-spectral-theorem/06-spbd-types
   prerequisites: [spectral-measure, lebesgue-decomposition, singular-continuous-measure]
   mathlib: none
+- id: h1-atom
+  term:
+    en: $H^1$ atom
+    vi: nguyên tử $H^1$
+  forms:
+    en: [$H^1$ atoms]
+    vi: [các nguyên tử $H^1$]
+  home: N13/08-hardy-spaces/02-hhs-atoms
+  prerequisites: [lp-space]
+  mathlib: none
+- id: real-hardy-space
+  term:
+    en: real Hardy space
+    vi: không gian Hardy thực
+  forms:
+    en: [real Hardy spaces]
+    vi: [các không gian Hardy thực]
+  home: N13/08-hardy-spaces/02-hhs-atoms
+  prerequisites: [h1-atom]
+  mathlib: none
+- id: atomic-decomposition
+  term:
+    en: atomic decomposition
+    vi: phân tích nguyên tử
+  forms:
+    en: [atomic decompositions]
+    vi: [các phân tích nguyên tử]
+  home: N13/08-hardy-spaces/02-hhs-atoms
+  prerequisites: [h1-atom]
+  mathlib: none
+- id: grand-maximal-function
+  term:
+    en: grand maximal function
+    vi: hàm cực đại lớn
+  forms:
+    en: [grand maximal functions]
+    vi: [các hàm cực đại lớn]
+  home: N13/08-hardy-spaces/04-hhs-maximal
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: h1-bmo-duality
+  term:
+    en: duality of $H^1$ and BMO
+    vi: tính đối ngẫu của $H^1$ và BMO
+  forms:
+    en: [duality between $H^1$ and BMO]
+    vi: [tính đối ngẫu giữa $H^1$ và BMO]
+  home: N13/08-hardy-spaces/06-hhs-duality
+  prerequisites: [real-hardy-space, bmo-space]
+  mathlib: none
+- id: div-curl-hardy
+  term:
+    en: div-curl theorem in $H^1$
+    vi: định lý div-curl trong $H^1$
+  forms:
+    en: [div-curl theorem]
+    vi: [định lý div-curl]
+  home: N13/08-hardy-spaces/07-hhs-div-curl
+  prerequisites: [real-hardy-space]
+  mathlib: none
 - id: weight-function
   term:
     en: weight function
