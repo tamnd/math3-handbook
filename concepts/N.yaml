@@ -11976,10 +11976,10 @@
 - id: extension-operator-fourier
   term:
     en: extension operator of a surface
-    vi: toán tử mở rộng của một mặt
+    vi: toán tử thác triển của một mặt
   forms:
     en: [extension operators of surfaces]
-    vi: [các toán tử mở rộng của các mặt]
+    vi: [các toán tử thác triển của các mặt]
   home: N13/11-restriction/02-hrs-tt-star
   prerequisites: [surface-measure, restriction-problem-fourier]
   mathlib: none
