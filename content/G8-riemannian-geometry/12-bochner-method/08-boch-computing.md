@@ -42,7 +42,7 @@ func Below(a2 []float64, h, m, lam float64) int {
 }
 ```
 
-In step 3 we use a second fact of this theory, also without a proof: if $\lambda$ grows, the zeros of $u$ move to the first pole, and one more zero comes in at the second pole when $\lambda$ passes an eigenvalue.
+In step 3 we use a second fact of this theory, also without a proof. If $\lambda$ grows, then the zeros of $u$ move to the first pole. When $\lambda$ passes an eigenvalue, one more zero comes in at the second pole.
 
 For the unit sphere with $h = 0.02$ the program gives $\lambda_1 = 2$ up to $10^{-8}$. We take the spheroids with the half axes $1, 1, c$. By @ex:rcur-spheroid $K$ lies between $c^2$ and $c^{-2}$, so $nk = 2\min(c^2, c^{-2})$.
 
@@ -99,7 +99,7 @@ func (t Torus) Harmonic(w Form, tol float64) (Form, int) {
 }
 ```
 
-The sum around each square stays $0$ for every $f$. The result is the shortest form of its class on the grid, up to rounding. That it is near the harmonic form of the smooth metric is a second statement, which we test but do not prove.
+The sum around each square stays $0$ for every $f$. The result is the shortest form of its class on the grid, up to rounding. That it is near the harmonic form of the smooth metric we test but do not prove.
 
 As a test take the torus with the bump of @ex:hori-bump and the class of $dx$ (@fig:boch-torus-form). There $\|dx\|^2 = 1.06471$. The harmonic form $\eta$ has $\|\eta\|^2 = 1.00117$ for $N = 32$ and $1.00030$ for $N = 64$. The exact value is $1$. To see this let $\eta'$ be the harmonic form in the class of $dy$. The reflection $x \mapsto -x$ and the exchange of $x$ and $y$ are isometries, so $(\eta, \eta') = 0$ and $\|\eta\| = \|\eta'\|$. The form $\star\eta$ is harmonic (@exr:boch-star), orthogonal to $\eta$, and as long as $\eta$. So $\star\eta = \pm\eta'$, and $\|\eta\|^2 = \int \eta \wedge \star\eta = \pm\int \eta \wedge \eta' = \pm\int dx \wedge dy = 1$.
 

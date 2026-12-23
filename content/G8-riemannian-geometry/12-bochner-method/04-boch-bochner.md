@@ -26,13 +26,13 @@ $$ F^*\omega_i = \gamma^*F^*\omega_i = (F^*\omega_i) \circ A . $$ {#eq:boch-deck
 Since the $n$ forms $F^*\omega_i$ are a basis, $A = 1$. So $\Gamma$ consists of translations. By @thm:scc-bieberbach it is a lattice, and $M$ is a flat torus.
 :::
 
-Compare this with Section 7.6. If $\operatorname{Ric} > 0$ everywhere, then @cor:svar-finite-group gives more: $\pi_1(M)$ is finite, and $b_1 = 0$ follows without the theorem of Hodge. The new cases are $\operatorname{Ric} \ge 0$ and $\operatorname{Ric} > 0$ at one point only. There no uniform bound $k > 0$ exists. The form does not look for a shortest curve. It takes the mean over all of $M$.
+Compare this with Section 7.6. If $\operatorname{Ric} > 0$ everywhere, then @cor:svar-finite-group gives more: $\pi_1(M)$ is finite, and $b_1 = 0$ follows without the theorem of Hodge. The new cases are $\operatorname{Ric} \ge 0$ and $\operatorname{Ric} > 0$ at one point only. There no uniform bound $k > 0$ exists. @fig:boch-bochner shows eight cases.
 
 ::: figure fig:boch-bochner {fig=g8-boch-bochner width=1.0}
 The first Betti number of eight compact manifolds and the sign of $\operatorname{Ric}$ in a well known metric. The bars show the bound $n$ of @thm:boch-bochner, where it holds. $K$ is the Klein bottle, $HW$ the Hantzsche-Wendt manifold, $\Sigma_2$ the surface of genus $2$ and $N$ the nilmanifold of @ex:boch-nil. There $\operatorname{Ric}$ takes both signs.
 :::
 
-::: example ex:boch-list (The cases of @fig:boch-bochner)
+::: example ex:boch-list (Eight manifolds)
 - $S^3$ and $\mathbb{R}P^2$ have $\operatorname{Ric} > 0$ and $b_1 = 0$.
 - $S^1 \times S^2$ has $\operatorname{Ric} \ge 0$ and $b_1 = 1$. The form $d\theta$ of the circle is parallel. $\operatorname{Ric}$ is $0$ in its direction at every point, as part 2 demands.
 - Compact flat manifolds have $0 \le b_1 \le n$: $T^2$ has $2$, the Klein bottle $1$ (@exr:drc-klein), and the Hantzsche-Wendt manifold $0$ (@prop:scc-hantzsche-wendt). So $b_1 = 0$ does not imply that $\operatorname{Ric} > 0$ somewhere.
@@ -51,7 +51,7 @@ Let $N = \Gamma \backslash \mathbb{R}^3$, where $\mathbb{R}^3$ has the product $
 *No metric with $\operatorname{Ric} \ge 0$.* Suppose that $N$ has one. By @thm:boch-hodge there are two independent harmonic $1$-forms $\alpha$ and $\beta$. By @thm:boch-bochner they are parallel, so they are independent at each point. The star of an oriented manifold commutes with $\nabla$, because the volume form is parallel. So $\star(\alpha \wedge \beta)$ is a parallel $1$-form, and it is harmonic. It is not $0$, and it is orthogonal to $\alpha$ and $\beta$. So $b_1(N) \ge 3$, a contradiction.
 :::
 
-The same argument works for every compact orientable $M$ of dimension $3$: with $\operatorname{Ric} \ge 0$ the number $b_1$ is $0$, $1$ or $3$. Here it is important that the forms are parallel. Forms that are only closed do not give this.
+The same argument works for every compact orientable $M$ of dimension $3$: with $\operatorname{Ric} \ge 0$ the number $b_1$ is $0$, $1$ or $3$. Here it is important that the forms are parallel.
 
 ::: check chk:boch-bochner
 1. Has $T^3$ a metric with $\operatorname{Ric} \ge 0$ that is not flat?

@@ -49,12 +49,14 @@ So $\nabla X = 0$. A parallel field is known from its value at one point.
 3. We use the fact that Section 6.8 states without a proof: $\operatorname{Iso}(M)$ is a Lie group that acts smoothly on $M$. A one-parameter subgroup of it is the flow of a field $X$ on $M$. This flow consists of isometries, so $X$ is a Killing field, and by 2 $X = 0$. So $\operatorname{Iso}(M)$ has no one-parameter subgroups except the trivial one, and its dimension is $0$. By @prop:hori-isometry-compact it is compact. A compact discrete space is finite.
 :::
 
+@fig:boch-killing shows a Killing field on three surfaces.
+
 ::: figure fig:boch-killing {fig=g8-boch-killing width=1.0}
 Flow lines of Killing fields. (a) The sphere has a space of dimension $3$. Here is a rotation. It has two zeros, and its length changes. (b) A torus of revolution has dimension $1$. The length still changes. (c) The flat torus has dimension $2$. All Killing fields are parallel and have constant length.
 :::
 
 ::: example ex:boch-killing (Four surfaces)
-- On $S^2$ the Killing fields are the rotation fields (@thm:tlie-killing-sphere). No one is parallel except $0$, because each has a zero. Here $\operatorname{Ric} > 0$.
+- On $S^2$ the Killing fields are the rotation fields (@thm:tlie-killing-sphere). Each has a zero, so none is parallel except $0$. Here $\operatorname{Ric} > 0$.
 - A torus of revolution has the Killing fields $c \, \partial_u$ (@ex:tlie-killing-tori). They are not parallel. This is no contradiction, since $K$ is positive on the outer half.
 - On the flat torus they are parallel, as the theorem says.
 - A compact connected surface $\Sigma$ with $K < 0$ has no Killing field except $0$, and $\operatorname{Iso}(\Sigma)$ is finite. This holds for each genus $\ge 2$ with a hyperbolic metric (@ex:scc-octagon), and for each other metric with $K < 0$.
@@ -65,5 +67,5 @@ The finite group can be large, and it depends on the metric. A manifold with $\o
 ::: check chk:boch-killing
 1. Show that a compact $M$ with $\operatorname{Ric} \le 0$ and a Killing field $X \ne 0$ has $\chi(M) = 0$. You may use that a field without zeros gives $\chi(M) = 0$.
 2. Which part of the proof fails for $M = \mathbb{H}^n$?
-3. Can the circle act on $\Sigma_2$, not trivially, by isometries of some metric?
+3. Can the circle act on $\Sigma_2$ by isometries of some metric, such that not all of its elements act as the identity?
 :::

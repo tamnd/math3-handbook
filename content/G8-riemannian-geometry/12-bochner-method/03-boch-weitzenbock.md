@@ -62,7 +62,7 @@ For each $1$-form $\omega$
 $$ \tfrac12 \Delta|\omega|^2 = |\nabla\omega|^2 - \langle \Delta_H\omega, \omega \rangle + \operatorname{Ric}(\omega^\sharp, \omega^\sharp) . $$ {#eq:boch-formula}
 :::
 
-This is the **Bochner formula**. It follows from @eq:boch-rough and @eq:boch-weitzenbock. In particular it holds for $\omega = df$.
+This is the **Bochner formula**. It follows from @eq:boch-rough and @eq:boch-weitzenbock.
 
 ::: corollary cor:boch-functions (The formula for functions)
 For each function $f$, with $\nabla f = \operatorname{grad} f$,
@@ -73,7 +73,7 @@ $$ \tfrac12 \Delta|\nabla f|^2 = |\operatorname{Hess} f|^2 + \langle \nabla f, \
 Put $\omega = df$ in @eq:boch-formula. Then $\omega^\sharp = \nabla f$, $\nabla df = \operatorname{Hess} f$, and $\Delta_H \, df = d\Delta_H f = -d\Delta f$.
 :::
 
-In $\mathbb{R}^n$ there is no curvature, and @eq:boch-functions says $\frac12 \Delta |\nabla f|^2 = \sum_{i,j} (\partial_i\partial_j f)^2 + \sum_i \partial_i f \, \partial_i \Delta f$. This is the product rule and $\partial_i\partial_j = \partial_j\partial_i$. On $M$ the exchange of two derivatives costs the Ricci term. @exr:boch-normal does the computation in normal coordinates.
+In $\mathbb{R}^n$ this is the product rule and $\partial_i\partial_j = \partial_j\partial_i$. On $M$ the exchange of two derivatives costs the Ricci term (@exr:boch-normal).
 
 ::: check chk:boch-weitzenbock
 1. Check @eq:boch-functions for $f = \frac12 |x|^2$ in $\mathbb{R}^n$.

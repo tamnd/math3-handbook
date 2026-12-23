@@ -14,7 +14,7 @@ Weil gave the proof of the de Rham theorem with a good cover in 1952 [@weil1952]
 
 ## Where it goes
 
-Chapter 11 treats distributions and foliations, where closed forms reappear: a plane field $\ker\theta$ is integrable when $\theta \wedge d\theta = 0$. Chapter 12 states that the de Rham groups of a compact connected Lie group come from its invariant forms, as Cartan found, and computes them for $T^n$ and $S^3$. G8, on Riemannian geometry, proves the Hodge theorem: each class of a compact oriented Riemannian manifold has exactly one harmonic form. G11 uses the de Rham classes of curvature forms, the characteristic classes, and the generalization of @eq:drc-gauss-bonnet-class to all even dimensions.
+Chapter 11 treats distributions and foliations, where closed forms reappear: a plane field $\ker\theta$ is integrable when $\theta \wedge d\theta = 0$. Chapter 12 states that the de Rham groups of a compact connected Lie group come from its invariant forms, as Cartan found, and computes them for $T^n$ and $S^3$. The Hodge theorem says that each class of a compact Riemannian manifold has exactly one harmonic form. G8, on Riemannian geometry, states it and proves that each class has at most one. The planned volume G15 proves the rest. G11 uses the de Rham classes of curvature forms, the characteristic classes, and the generalization of @eq:drc-gauss-bonnet-class to all even dimensions.
 
 ## Other books
 

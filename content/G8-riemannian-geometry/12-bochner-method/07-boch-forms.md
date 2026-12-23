@@ -62,7 +62,7 @@ On $\Lambda^2$ we have $J^2 = 1$. Thus $\hat{R}$ is $0$ where $J\xi = -\xi$, for
 There is a parallel $2$-form, $\omega(X, Y) = \langle JX, Y \rangle$. The map $[z_0 : z'] \mapsto [z_0 : -z']$ is an isometry with a fixed point $p$, it keeps $\omega$, and it acts on $T_p$ as $-1$. So $(\nabla\omega)_p$, a form in three vectors, is equal to $-(\nabla\omega)_p$, and it is $0$. The isometry group is transitive, so $\nabla\omega = 0$. The powers $\omega, \omega \wedge \omega, \dots, \omega^n$ are parallel, so they are harmonic, and $\omega^n \ne 0$. Hence $b_{2j}(\mathbb{C}P^n) \ge 1$ for $0 \le j \le n$, by @prop:boch-shortest. With @thm:boch-meyer no metric on $\mathbb{C}P^n$, $n \ge 2$, has a curvature operator that is nonnegative everywhere and positive at one point.
 :::
 
-Thus the bound in part 1 needs the parallel forms, and the hypothesis in part 2 cannot be weakened to $K > 0$. What is between them? Petersen and Wink showed that the sum of the lowest eigenvalues is enough (@exr:boch-lowest).
+So the hypothesis in part 2 cannot be weakened to $K > 0$. Petersen and Wink showed that the sum of the lowest eigenvalues is enough (@exr:boch-lowest).
 
 ::: check chk:boch-forms
 1. What is $\mathcal{R}(\omega)$ for $k = n$? Use @eq:boch-operator-term.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G4-manifolds/10-de-rham/notes.md
-source_hash: "17285a56"
+source_hash: "e3cf85bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Năm 1952, Weil đưa ra chứng minh định lý de Rham bằng một phủ t�
 
 ## Đi tiếp từ đây
 
-Chương 11 nghiên cứu các phân bố và các phân lá, nơi các dạng đóng xuất hiện trở lại: một trường mặt phẳng $\ker\theta$ là khả tích khi $\theta \wedge d\theta = 0$. Chương 12 phát biểu rằng các nhóm de Rham của một nhóm Lie compact liên thông đến từ các dạng bất biến của nó, như Cartan đã tìm ra, và tính chúng cho $T^n$ và $S^3$. G8, về hình học Riemann, chứng minh định lý Hodge: mỗi lớp của một đa tạp Riemann compact được định hướng có đúng một dạng điều hòa. G11 dùng các lớp de Rham của các dạng độ cong, tức là các lớp đặc trưng, và tổng quát hóa của @eq:drc-gauss-bonnet-class cho mọi số chiều chẵn.
+Chương 11 nghiên cứu các phân bố và các phân lá, nơi các dạng đóng xuất hiện trở lại: một trường mặt phẳng $\ker\theta$ là khả tích khi $\theta \wedge d\theta = 0$. Chương 12 phát biểu rằng các nhóm de Rham của một nhóm Lie compact liên thông đến từ các dạng bất biến của nó, như Cartan đã tìm ra, và tính chúng cho $T^n$ và $S^3$. Định lý Hodge nói rằng mỗi lớp của một đa tạp Riemann compact có đúng một dạng điều hòa. G8, về hình học Riemann, phát biểu định lý này và chứng minh rằng mỗi lớp có nhiều nhất một dạng như vậy. Tập G15, đang được dự kiến, chứng minh phần còn lại. G11 dùng các lớp de Rham của các dạng độ cong, tức là các lớp đặc trưng, và tổng quát hóa của @eq:drc-gauss-bonnet-class cho mọi số chiều chẵn.
 
 ## Sách khác
 
