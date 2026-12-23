@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.08pt" height="147.63pt" viewBox="0 0 357.08 147.63">
 <!-- figure n20-hcov-density from figs/N20/n20-hcov-density.py, function draw; fig:hcov-density -->
-<metadata id="m3-figure">{"name": "n20-hcov-density", "source": "figs/N20/n20-hcov-density.py", "function": "draw", "labels": ["fig:hcov-density"], "sha256": "fe34da58920a03c66a478a6806f3234cf5ae549fc0be42cf0b36049b93dbc981"}</metadata>
+<metadata id="m3-figure">{"name": "n20-hcov-density", "source": "figs/N20/n20-hcov-density.py", "function": "draw", "labels": ["fig:hcov-density"], "sha256": "fe34da58920a03c66a478a6806f3234cf5ae549fc0be42cf0b36049b93dbc981", "alt": "(a) A horizontal segment with a shorter vertical segment at its right end. The left end is marked a, the middle b and the corner c, each with a small circle around it. (b) Three curves over r from 0 to 3. The curve of a begins at one half. The curves of b and c begin at 1, and after r = 1 the one of b rises a little and the one of c falls. For large r all three fall together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.31pt" height="142.05pt" viewBox="0 0 296.31 142.05">
 <!-- figure n20-hcov-constant from figs/N20/n20-hcov-constant.py, function draw; fig:hcov-constant -->
-<metadata id="m3-figure">{"name": "n20-hcov-constant", "source": "figs/N20/n20-hcov-constant.py", "function": "draw", "labels": ["fig:hcov-constant"], "sha256": "93d74bd7152757b076cdd02879c96f710e9b55b9c9be79f3cdc85f0acb71d2f4"}</metadata>
+<metadata id="m3-figure">{"name": "n20-hcov-constant", "source": "figs/N20/n20-hcov-constant.py", "function": "draw", "labels": ["fig:hcov-constant"], "sha256": "93d74bd7152757b076cdd02879c96f710e9b55b9c9be79f3cdc85f0acb71d2f4", "alt": "A curve over the numbers s from 0 to 6. It begins at height 1, rises a little, is at height 1 again for s = 1 and then falls to 0.79 at 2, 0.52 at 3, 0.31 at 4, 0.16 at 5 and 0.08 at 6. Dots mark these points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

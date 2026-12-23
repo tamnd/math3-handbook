@@ -381,8 +381,6 @@ symbols:
     concept: null-space
     volume: A1
     local:
-      - scope: N20/01-hausdorff-coverings
-        meaning: 'the count 9^n of families of disjoint balls that is enough in the covering theorem of Besicovitch in R^n, as N(n)'
       - meaning: the neighbourhood of a vertex v, the set of its neighbours
         scope: D1
       - meaning: the covering number, the least size of an ε-net of A with points of A
@@ -431,8 +429,14 @@ symbols:
         meaning: the neighborhood of a vertex v, the set of its neighbors
       - scope: G12/10-compact-classification
         meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
+      - scope: P8/06-random-matrices
+        meaning: 'the covering number of T for the distance d, with open balls and centres in T, as N(T, d, \varepsilon)'
       - scope: N12/09-min-max
         meaning: the eigenvalue counting function of A, as N(lambda, A)
+      - scope: D7/03-bipartite-turan
+        meaning: 'the norm x^2 - d y^2 of an element x + y sqrt(d) over the field with p elements, as N(X)'
+      - scope: N20/01-hausdorff-coverings
+        meaning: 'the count 9^n of families of disjoint balls that is enough in the covering theorem of Besicovitch in R^n, as N(n)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1448,8 +1452,6 @@ symbols:
     concept: modulus
     volume: S23
     local:
-      - scope: N20/01-hausdorff-coverings
-        meaning: 'the total variation of a vector Radon measure, as \lvert \nu \rvert; for a set it is Lebesgue measure and for a vector the length'
       - scope: T5/10-positive-characteristic
         meaning: 'the number q^(deg a) of the elements of A/(a) for a nonzero polynomial a over F_q'
       - scope: T5
@@ -1474,6 +1476,8 @@ symbols:
         meaning: 'the measure |omega| of a differential form omega of top degree without zeros'
       - scope: G17
         meaning: 'the word length of an element g of a group for the generators S, as |g| or |g|_S'
+      - scope: N20/01-hausdorff-coverings
+        meaning: 'the total variation of a vector Radon measure, as \lvert \nu \rvert; for a set it is Lebesgue measure and for a vector the length'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -2331,6 +2335,8 @@ symbols:
         meaning: a Hölder order
       - scope: N9/06-wave-equation
         meaning: the initial value of a radial wave as an even function of the distance from the origin; in Section 6 the height of a point of the upper half sphere
+      - scope: P8/06-random-matrices
+        meaning: 'the least distance of an eigenvalue from the others'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -2896,6 +2902,8 @@ symbols:
         meaning: 'the convex hull of U(x, A), as V(x, A)'
       - scope: G12/09-weyl-formulas
         meaning: 'the irreducible representation of a compact connected Lie group with the highest weight \lambda, as V(\lambda)'
+      - scope: P8/06-random-matrices
+        meaning: 'the number of points in a Hamming ball of radius r, as V(n, r)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -3463,6 +3471,8 @@ symbols:
         meaning: the Poisson kernel of the half-space, as P(x, y)
       - scope: N9/11-fourier-fundamental
         meaning: the differential operator with the constant coefficients of the polynomial P
+      - scope: P8/06-random-matrices
+        meaning: 'the packing number of T for the distance d, as P(T, d, \varepsilon)'
       - scope: N20
         meaning: 'the perimeter of a set E in R^n, as P(E), or in an open set U, as P(E; U)'
   - latex: 'P^n(.)'
@@ -5353,6 +5363,8 @@ symbols:
         meaning: the domination number of a graph G, the least size of a dominating set, as gamma(G)
       - scope: N16/07-spectral-theory
         meaning: 'the correlation of a sequence at the distance n, as \gamma(n)'
+      - scope: D7/03-bipartite-turan
+        meaning: 'the direction (1, z, ..., z^{k-1}) in F_p^k, as \gamma(z)'
   - latex: 'H(.)'
     meaning: the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g)
     concept: heawood-number
@@ -10548,6 +10560,8 @@ symbols:
         meaning: 'the set of the invertible maps of [0, 1) that keep Lebesgue measure'
       - scope: N16/06-continued-fraction-digits
         meaning: 'the Gauss map of continued fractions, x to the fractional part of 1/x'
+      - scope: P8/06-random-matrices
+        meaning: 'a square matrix of independent N(0, 1) entries'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -11090,6 +11104,9 @@ symbols:
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
     volume: C5
+    local:
+      - scope: D7
+        meaning: 'the Zarankiewicz function, the largest number of ones in an m by n matrix of zeros and ones without an s by t block of ones, as z(m, n; s, t)'
   # A8 Representations of Finite Groups, Chapter 11
   - latex: 'J_j'
     meaning: the module k[x]/((x - 1)^j) of C_p, a Jordan block of size j
@@ -13942,6 +13959,9 @@ symbols:
     meaning: the homogenized coefficient of a periodic matrix A
     concept: homogenized-coefficient
     volume: N11
+    local:
+      - scope: P8/06-random-matrices
+        meaning: 'the mean of the random table A of a network'
   # N11 Elliptic Equations, Chapter 10
   - latex: 'A : D^2 u'
     meaning: the sum of the products of the coefficients a_ij and the second derivatives of u
@@ -14709,30 +14729,30 @@ symbols:
   # N20 Geometric Measure Theory, the letters of the whole volume
   - latex: '\mathcal{S}^{.}'
     meaning: 'the spherical Hausdorff measure of dimension s, from covers by balls only, as \mathcal{S}^s'
-    concept: spherical-measure
     volume: N20
+    concept: spherical-measure
   - latex: '. \llcorner .'
     meaning: 'the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B)'
     volume: N20
   - latex: '\Theta^{.}(., .)'
     meaning: 'the density of dimension s of a measure at a point, the limit of \mu(B(x, r))/(\omega_s r^s) for r to 0, as \Theta^s(\mu, x)'
-    concept: measure-density
     volume: N20
+    concept: measure-density
   - latex: '\Theta^{*.}(., .)'
     meaning: 'the upper density of dimension s of a measure at a point, as \Theta^{*s}(\mu, x)'
-    concept: measure-density
     volume: N20
+    concept: measure-density
   - latex: '\Theta_*^{.}(., .)'
     meaning: 'the lower density of dimension s of a measure at a point, as \Theta_*^s(\mu, x)'
-    concept: measure-density
     volume: N20
+    concept: measure-density
   - latex: '\eta_{x,r}'
     meaning: 'the map y -> (y - x)/r, which blows up a neighborhood of the point x'
     volume: N20
   - latex: 'D_\mu\nu'
     meaning: 'the derivative of a Radon measure \nu by a Radon measure \mu, the limit of \nu(B(x, r))/\mu(B(x, r)) for r to 0'
-    concept: derivative-of-measure
     volume: N20
+    concept: derivative-of-measure
   - latex: '\partial^* .'
     meaning: 'the reduced boundary of a set E of locally finite perimeter, as \partial^* E'
     volume: N20
@@ -14763,6 +14783,24 @@ symbols:
   - latex: '\delta V'
     meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
     volume: N20
+  # D7 Extremal Combinatorics, Chapter 3
+  - latex: '\mathbb{F}_p[\sqrt d]'
+    meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
+    volume: D7
+  - latex: '\bar X'
+    meaning: 'the conjugate x - y \sqrt d of X = x + y \sqrt d'
+    volume: D7
+  - latex: '\theta_{.,.}'
+    meaning: 'the theta graph with l paths of length k between two vertices, as \theta_{k,l}'
+    concept: theta-graph
+    volume: D7
+  - latex: 'W_{.}(.)'
+    meaning: 'the graph of the points of F_p^k and the lines with a direction (1, z, ..., z^{k-1}), as W_k(p)'
+    volume: D7
+  - latex: 'u(.)'
+    meaning: 'the number of pairs of points of a finite set P in the plane at distance 1, as u(P), and the largest such number for n points, as u(n)'
+    concept: unit-distance-graph
+    volume: D7
   - latex: 'A^s'
     meaning: 'the Steiner symmetrization of a set A in a fixed direction'
     concept: steiner-symmetrization

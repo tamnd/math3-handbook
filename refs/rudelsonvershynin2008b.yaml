@@ -1,0 +1,12 @@
+key: rudelsonvershynin2008b
+type: article
+authors: [Mark Rudelson, Roman Vershynin]
+title: The Littlewood-Offord problem and invertibility of random matrices
+journal: Advances in Mathematics
+volume: 218
+number: 2
+year: 2008
+pages: 600-633
+doi: 10.1016/j.aim.2008.01.010
+open: true
+note: The smallest singular value of a square matrix with independent sub-Gaussian entries is of the order of the inverse square root of the size.

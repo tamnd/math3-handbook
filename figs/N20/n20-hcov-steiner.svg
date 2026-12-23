@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.36pt" height="125.87pt" viewBox="0 0 358.36 125.87">
 <!-- figure n20-hcov-steiner from figs/N20/n20-hcov-steiner.py, function draw; fig:hcov-steiner -->
-<metadata id="m3-figure">{"name": "n20-hcov-steiner", "source": "figs/N20/n20-hcov-steiner.py", "function": "draw", "labels": ["fig:hcov-steiner"], "sha256": "a2bbea0a999f7bd7dcf27328e2792bd404d5dd3a5f2cad35e8da7d017be73316"}</metadata>
+<metadata id="m3-figure">{"name": "n20-hcov-steiner", "source": "figs/N20/n20-hcov-steiner.py", "function": "draw", "labels": ["fig:hcov-steiner"], "sha256": "a2bbea0a999f7bd7dcf27328e2792bd404d5dd3a5f2cad35e8da7d017be73316", "alt": "(a) A triangle on a horizontal side of length 4 with its top at the left. A thick vertical chord of length 2 stands on the horizontal side. Its longest side has the length 4.243. (b) A kite, symmetric about the horizontal line. The thick chord has the same length and its midpoint is on the line. The kite is 4 long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

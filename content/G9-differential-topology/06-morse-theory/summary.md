@@ -11,7 +11,7 @@ title: Summary
 - A critical point of index $\lambda$ attaches a cell of dimension $\lambda$, up to homotopy (@thm:mrse-cell). So a closed manifold is homotopy equivalent to a CW complex with one cell for each critical point (@thm:mrse-cw).
 - The numbers $c_k$ of critical points and the Betti numbers satisfy $c_k \geq b_k$, the strong inequalities, and $\sum (-1)^k c_k = \chi(M)$ (@thm:mrse-inequalities). If no two indices differ by exactly $1$, then $H_k(M; \mathbb{Z})$ is free of rank $c_k$ (@cor:mrse-lacunary).
 - The function $\sum j|z_j|^2$ on $\mathbb{C}P^n$ has the indices $0, 2, \dots, 2n$ (@ex:mrse-cpn), and the trace $\operatorname{tr}(DX)$ on $SO(3)$ has the indices $0, 1, 2, 3$ (@ex:mrse-so3).
-- On an affine variety of complex dimension $n$ the squared distance has only indices up to $n$. So the variety is homotopy equivalent to a finite CW complex of dimension at most $n$ (@prop:mrse-half-index, @thm:mrse-affine-varieties).
+- On a nonsingular affine variety of complex dimension $n$ the squared distance has only indices up to $n$. So the variety is homotopy equivalent to a finite CW complex of dimension at most $n$ (@prop:mrse-half-index, @thm:mrse-affine-varieties).
 - A computer finds all critical points of a trigonometric polynomial with two tests on squares (@alg:mrse-critical-points). On a cell complex a discrete gradient replaces the function, and the critical cells give the homology (@thm:mrse-discrete, @alg:mrse-discrete-gradient).
 
 ## Symbols

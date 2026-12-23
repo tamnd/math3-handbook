@@ -65,7 +65,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-A few theorems are stated without proof, because their proofs need other tools or a book of their own. The convergence theorem of Host and Kra and the theorem of Lindenstrauss for tempered Følner sequences are two of them. The text marks each of them and says where to find its proof. Chapter 9 proves the theorems of Sinai and of Ornstein from one lemma that is stated with its source. Chapters 5, 6 and 11 end with a section whose title starts with "Link". It shows where the chapter meets another book: N10, T1 Elementary Number Theory and N43. No later section of this book uses a Link section.
+A few theorems are stated without proof, because their proofs need other tools or a book of their own. The convergence theorem of Host and Kra and the theorem of Lindenstrauss for tempered Følner sequences are two of them. The text marks each of them and says where to find its proof. Chapter 9 proves the theorems of Sinai and of Ornstein from one lemma that is stated with its source. Chapters 5, 6, 8, 9, 11 and 12 end with a section whose title starts with "Link". It shows where the chapter meets other books: N10, P3, T1 Elementary Number Theory, D5 Coding Theory, N43 and A3 Groups. No later section of this book uses a Link section.
 
 ## How to read
 
@@ -110,14 +110,14 @@ Part V, Chapter 12, replaces the time $\mathbb{Z}$ by a group. It finds the grou
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:n16-chapter-graph checks this section by section.
+You can read the book in order. The paths below are shorter. Each path holds every section that the definitions and proofs of its sections use, and the program of @fig:n16-chapter-graph checks this section by section. Some remarks and examples also name a result from outside the path. You can pass over them.
 
-- The milestone: Sections 1.1 to 1.4, 1.6 to 1.8, 2.6, 3.2, 3.4, 3.5 and 4.1 to 4.6. Then read Sections 10.1 to 10.4, 10.6, 10.8, 11.1 to 11.3 and 11.5 to 11.8.
-- The numbers: Sections 1.1 to 1.8, 2.5, 3.1 to 3.6, 4.1 to 4.5 and 5.1 to 5.6, and Chapter 6.
-- The entropy: Sections 1.1 to 1.8, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5, 3.7 and 4.1 to 4.6. Then read Sections 5.2, 6.1 to 6.4 and 7.2, and Chapters 8 and 9.
+- The milestone: Sections 1.1 to 1.4, 1.6 to 1.8, 2.6, 3.1, 3.2, 3.4, 3.5, 3.7 and 4.1 to 4.6. Then read Sections 10.1 to 10.4, 10.6, 10.8, 11.1 to 11.3 and 11.5 to 11.8.
+- The numbers: Sections 1.1 to 1.8, 2.2, 2.5, 3.1 to 3.6, 4.1 to 4.5 and 5.1 to 5.6, and Chapter 6.
+- The entropy: Sections 1.1 to 1.8, 2.2, 2.3, 3.1, 3.2, 3.4 to 3.7 and 4.1 to 4.6. Then read Sections 5.2, 6.1 to 6.4 and 7.2, and Chapters 8 and 9.
 - The path to N27 Smooth Dynamical Systems: Chapters 1 to 6 and 8, and Sections 10.1 to 10.5.
 - The path to N43 Ergodic Ramsey Theory: the milestone, Sections 5.1 to 5.6 and 7.1 to 7.7, the rest of Chapter 11, and Chapter 12.
-- The path to N37: Chapters 1 and 3, and Sections 2.5, 4.1 to 4.5, 5.1 to 5.6 and 7.1 to 7.5. Then read Sections 12.1 to 12.3, 12.6 and 12.7.
-- The path to N45: Chapters 1, 3, 4, 7, 10 and 12, and Sections 2.5, 5.1 to 5.7, 8.1 to 8.4 and 9.1 to 9.5.
-- The path to N47: Chapters 1 and 3, and Sections 2.5, 4.1 to 4.5, 5.1 to 5.4 and 7.1 to 7.5.
-- A course of one semester: Chapter 1, and Sections 2.1 to 2.5, 3.1 to 3.6, 4.1 to 4.5, 5.1 to 5.6 and 8.1 to 8.5. Chapter 6 can serve as a project.
+- The path to N37: Chapters 1 and 3, and Sections 2.2, 2.5, 4.1 to 4.5, 5.1 to 5.6 and 7.1 to 7.5. Then read Sections 12.1 to 12.3, 12.6 and 12.7.
+- The path to N45: Chapters 1, 3, 4, 7, 10 and 12, and Sections 2.2, 2.5, 5.1 to 5.7, 8.1 to 8.4 and 9.1 to 9.5.
+- The path to N47: Chapters 1 and 3, and Sections 2.2, 2.5, 4.1 to 4.5, 5.1 to 5.4 and 7.1 to 7.5.
+- A course of one semester: Chapter 1, and Sections 2.1 to 2.5, 3.1 to 3.7, 4.1 to 4.5, 5.1 to 5.6 and 8.1 to 8.5. Chapter 6 can serve as a project.

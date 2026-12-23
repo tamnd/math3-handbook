@@ -1,0 +1,12 @@
+key: tikhomirov2020
+type: article
+authors: [Konstantin Tikhomirov]
+title: Singularity of random Bernoulli matrices
+journal: Annals of Mathematics
+volume: 191
+number: 2
+year: 2020
+pages: 593-634
+doi: 10.4007/annals.2020.191.2.6
+open: false
+note: A square matrix of n times n random signs is singular with the probability (1/2 + o(1))^n.

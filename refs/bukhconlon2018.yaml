@@ -1,0 +1,12 @@
+key: bukhconlon2018
+type: article
+authors: [Boris Bukh, David Conlon]
+title: Rational exponents in extremal graph theory
+journal: Journal of the European Mathematical Society
+volume: 20
+number: 7
+year: 2018
+pages: 1747-1757
+doi: 10.4171/JEMS/798
+open: false
+note: Proves that for each rational number r from 1 to 2 there is a finite family of graphs whose extremal number has the order n^r.

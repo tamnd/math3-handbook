@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.02pt" height="122.55pt" viewBox="0 0 359.02 122.55">
 <!-- figure n20-hcov-opening from figs/N20/n20-hcov-opening.py, function draw; fig:hcov-opening -->
-<metadata id="m3-figure">{"name": "n20-hcov-opening", "source": "figs/N20/n20-hcov-opening.py", "function": "draw", "labels": ["fig:hcov-opening"], "sha256": "427275bbcb802acccc585cf70bb4ed09cc75c855c56758b7986d2af145d6dd4c"}</metadata>
+<metadata id="m3-figure">{"name": "n20-hcov-opening", "source": "figs/N20/n20-hcov-opening.py", "function": "draw", "labels": ["fig:hcov-opening"], "sha256": "427275bbcb802acccc585cf70bb4ed09cc75c855c56758b7986d2af145d6dd4c", "alt": "The same circle three times. (a) Small squares of a grid cover its disc and stick out a little. (b) Regular hexagons cover it like a honeycomb. (c) Small round discs in the same order leave dark gaps with three corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
