@@ -11,7 +11,7 @@ Cho $A$ là tập chứa sữa lúc đầu, và cho $B$ là một thìa ở mộ
 ::: example ex:wmx-translation (Một phép tịnh tiến mang một tập đi vòng quanh)
 Cho $R(x, y) = (x + \alpha, y + \beta)$ là một phép tịnh tiến của $\mathbb{T}^2$. Tập $R^{-n}A$ là $A$ được dời đi $-n\alpha$ theo tọa độ thứ nhất. Cho $\lVert t \rVert_{\mathbb{Z}}$ là khoảng cách từ $t$ tới số nguyên gần nhất. Hai nửa đường tròn lệch nhau một góc quay $t$ có phần chung dài $\frac12 - \lVert t \rVert_{\mathbb{Z}}$, nên
 $$ m(A \cap R^{-n}A) = \tfrac12 - \lVert n\alpha \rVert_{\mathbb{Z}} . $$ {#eq:wmx-translation}
-Với $\alpha$ vô tỉ, các số $n\alpha \bmod 1$ trù mật trong $[0, 1)$ (@thm:orb-irrational-rotation). Vậy độ đo của phần chung cứ lặp đi lặp lại việc tới gần $\frac12$ rồi tới gần $0$, và nó không có giới hạn.
+Với $\alpha$ vô tỉ, các số $n\alpha \bmod 1$ trù mật trong $[0, 1)$ (@thm:orb-irrational-rotation). Vậy độ đo của phần chung hết lần này đến lần khác tới gần $\frac12$ rồi lại tới gần $0$, và nó không có giới hạn.
 :::
 
 ::: example ex:wmx-cat (Ánh xạ con mèo trải một tập ra)

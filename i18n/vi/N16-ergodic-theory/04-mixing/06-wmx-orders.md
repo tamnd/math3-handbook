@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý Szemerédi hỏi về các điểm $x, T^n x, T^{2n} x, \dots$ cùng nằm trong một tập, tức là hỏi về nhiều thời điểm cùng một lúc. Trong một hệ trộn yếu, ta tìm được các trung bình của những tích như vậy. Công cụ ở đây dùng các sai phân của một dãy vectơ để kiểm soát trung bình của dãy.
+Định lý Szemerédi đòi hỏi các điểm $x, T^n x, T^{2n} x, \dots$ cùng nằm trong một tập, tức là xét nhiều thời điểm cùng một lúc. Trong một hệ trộn yếu, ta tìm được các trung bình của những tích như vậy. Công cụ ở đây dùng các sai phân của một dãy vectơ để kiểm soát trung bình của dãy.
 
 ::: lemma lem:wmx-van-der-corput (Van der Corput)
 Cho $H$ là một không gian Hilbert và $(u_n)_{n \ge 0}$ là một dãy trong $H$ với $\lVert u_n \rVert \le C$. Với $h \ge 0$ cho $\gamma_h$ là giới hạn trên của $\big\lvert \frac1N \sum_{n<N} \langle u_{n+h}, u_n \rangle \big\rvert$ khi $N \to \infty$. Nếu $\frac1L \sum_{h<L} \gamma_h \to 0$ khi $L \to \infty$, thì $\big\lVert \frac1N \sum_{n<N} u_n \big\rVert \to 0$ khi $N \to \infty$.
@@ -30,7 +30,7 @@ $$ \frac1N \sum_{n=0}^{N-1} (f_1 \circ T^n)(f_2 \circ T^{2n}) \cdots (f_k \circ 
 ::: proof
 Ta dùng quy nạp theo $k$. Trường hợp $k = 1$ là @thm:bkh-von-neumann, vì $T$ là ergodic. Cho $k \ge 2$.
 
-*Quy về trường hợp tích phân bằng không.* Đặt $a_j = \int f_j \, d\mu$ và $g_j = f_j - a_j$. Việc thay lần lượt từng thừa số cho
+*Quy về tích phân bằng không.* Đặt $a_j = \int f_j \, d\mu$ và $g_j = f_j - a_j$. Việc thay lần lượt từng thừa số cho
 $$ \prod_{j=1}^{k} f_j \circ T^{jn} - \prod_{j=1}^{k} a_j = \sum_{i=1}^{k} \Big( \prod_{j<i} a_j \Big) \, (g_i \circ T^{in}) \prod_{j>i} f_j \circ T^{jn} . $$
 Mỗi số hạng ở vế phải là một tích có cùng dạng, và thừa số thứ $i$ của nó có tích phân $0$. Vậy ta chỉ cần chứng tỏ rằng các trung bình trong @eq:wmx-multiple dần tới $0$ nếu $\int f_i \, d\mu = 0$ với một $i$ nào đó.
 
@@ -43,7 +43,7 @@ Bây giờ có $k - 1$ thừa số phụ thuộc vào $n$. Áp dụng giả thi�
 
 Lấy $f_1 = \dots = f_k = 1_A$ và tích vô hướng với $1_A$. Trong một hệ trộn yếu
 $$ \frac1N \sum_{n=0}^{N-1} \mu(A \cap T^{-n}A \cap \dots \cap T^{-kn}A) \to \mu(A)^{k+1} . $$ {#eq:wmx-szemeredi}
-Vậy nếu $\mu(A) > 0$, thì có một điểm nào đó của $A$ quay lại $A$ sau $n, 2n, \dots, kn$ bước, với một $n \ge 1$ nào đó. Chương 11 chứng minh điều này cho mọi hệ và từ đó suy ra định lý Szemerédi. Với @eq:wmx-multiple các hệ ergodic là không đủ. Với $R_\alpha$, $f_1 = e_2$ và $f_2 = e_{-1}$ mỗi số hạng là $e_{2}(x + n\alpha) e_{-1}(x + 2n\alpha) = e_1(x)$, nên giới hạn là $e_1$ chứ không phải $0$.
+Vậy nếu $\mu(A) > 0$, thì có một điểm nào đó của $A$ quay lại $A$ sau $n, 2n, \dots, kn$ bước, với một $n \ge 1$ nào đó. Chương 11 chứng minh điều này cho mọi hệ và từ đó suy ra định lý Szemerédi. Với @eq:wmx-multiple tính ergodic là chưa đủ. Với $R_\alpha$, $f_1 = e_2$ và $f_2 = e_{-1}$ mỗi số hạng là $e_{2}(x + n\alpha) e_{-1}(x + 2n\alpha) = e_1(x)$, nên giới hạn là $e_1$ chứ không phải $0$.
 
 ::: definition def:wmx-order-k (Trộn bậc k)
 Cho $k \ge 2$. Một hệ là **trộn bậc k** nếu $\mu(A_1 \cap T^{-n_2}A_2 \cap \dots \cap T^{-n_k}A_k) \to \mu(A_1) \cdots \mu(A_k)$ với mọi $A_1, \dots, A_k \in \mathcal{B}$ khi tất cả các khoảng hở $n_2, n_3 - n_2, \dots, n_k - n_{k-1}$ dần tới vô cực.

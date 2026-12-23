@@ -12,7 +12,7 @@ Hãy rót sữa vào một tách cà phê rồi khuấy. Chẳng bao lâu, mỗi
 Một đĩa tròn sau $0$, $2$, $4$ và $8$ bước. Trên: ánh xạ con mèo, với $4000$ điểm của đĩa trong hình vuông cuối. Dưới: một phép tịnh tiến của xuyến.
 :::
 
-Chương này so sánh tập $T^{-n}B$ gồm các điểm nằm trong $B$ tại thời điểm $n$ với một tập $A$ các điểm xuất phát. Tính ergodic nói rằng hai tập độc lập khi lấy trung bình theo $n$. Tính trộn nói rằng chúng trở nên độc lập khi $n$ tăng. Nằm giữa hai tính chất này là tính trộn yếu, khi sự độc lập đúng tại hầu hết các thời điểm. Tính chất này truyền được sang các tích và sang nhiều thời điểm cùng một lúc, và chứng minh định lý Szemerédi trong Chương 11 cần đến nó.
+Chương này so sánh tập $T^{-n}B$ gồm các điểm nằm trong $B$ tại thời điểm $n$ với một tập $A$ các điểm xuất phát. Tính ergodic nói rằng hai tập độc lập khi lấy trung bình theo $n$. Tính trộn nói rằng chúng trở nên độc lập khi $n$ tăng. Nằm giữa hai tính chất này là tính trộn yếu, trong đó sự độc lập đúng tại hầu hết các thời điểm. Tính chất này truyền được sang các tích và sang nhiều thời điểm cùng một lúc, và chứng minh định lý Szemerédi trong Chương 11 cần đến nó.
 
 ## Mục tiêu
 

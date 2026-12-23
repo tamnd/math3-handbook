@@ -9,7 +9,7 @@ reviewed_by: ""
 Với một phép tịnh tiến, độ đo $\mu(A \cap T^{-n}B)$ của phần chung không có giới hạn, nhưng trung bình của nó theo $n$ thì có. Điều này đặc trưng cho tính ergodic, và ta chỉ cần thử một họ nhỏ các hàm. Bổ đề sau cung cấp những họ như vậy.
 
 ::: lemma lem:wmx-pi-dense (Bao tuyến tính trù mật)
-Cho $\mathcal{C} \subseteq \mathcal{B}$ là một π-hệ với $X \in \mathcal{C}$ và sinh ra $\mathcal{B}$. Khi đó các tổ hợp tuyến tính của các hàm $1_C$ với $C \in \mathcal{C}$ trù mật trong $L^2(\mu)$.
+Cho $\mathcal{C} \subseteq \mathcal{B}$ là một π-hệ sinh ra $\mathcal{B}$ và có $X \in \mathcal{C}$. Khi đó các tổ hợp tuyến tính của các hàm $1_C$ với $C \in \mathcal{C}$ trù mật trong $L^2(\mu)$.
 :::
 
 ::: proof
@@ -41,7 +41,7 @@ Với mỗi hệ, khả nghịch hay không, các mệnh đề sau tương đư�
 
 ## Các phép dịch Markov
 
-Cho $P$ là một ma trận ngẫu nhiên với một phân phối dừng $\pi$. Các trạng thái có $\pi_i = 0$ xuất hiện với xác suất $0$, nên chỉ những trạng thái khác là đáng kể. Với các từ $u$ có độ dài $a$ và $v$, và với $n \ge a$, ta cộng độ đo của mọi từ bắt đầu bằng $u$ và có $v$ ở vị trí $n$. Theo @eq:mps-markov điều này cho
+Cho $P$ là một ma trận ngẫu nhiên với một phân phối dừng $\pi$. Các trạng thái có $\pi_i = 0$ xuất hiện với xác suất $0$, nên chỉ những trạng thái khác là đáng kể. Với một từ $u$ có độ dài $a$, một từ $v$ và với $n \ge a$, ta cộng độ đo của mọi từ bắt đầu bằng $u$ và có $v$ ở vị trí $n$. Theo @eq:mps-markov điều này cho
 $$ \mu([u] \cap \sigma^{-n}[v]) = \mu[u] \, (P^{n-a+1})_{u_{a-1} v_0} \, \frac{\mu[v]}{\pi_{v_0}} \qquad \text{nếu } \pi_{v_0} > 0 . $$ {#eq:wmx-markov-correlation}
 
 ::: theorem thm:wmx-markov (Các phép dịch Markov ergodic)
@@ -57,7 +57,7 @@ Cho $P$ là một ma trận ngẫu nhiên cỡ $k \times k$, $\pi P = \pi$ là m
 
    Cho $P$ bất khả quy, và cho $q_N$ là hàng $i$ của $\frac1N \sum_{n=1}^{N} P^n$. Đó là một vectơ xác suất. Vectơ $q_N P - q_N$ là $\frac1N$ nhân với hiệu giữa hàng $i$ của $P^{N+1}$ và hàng tương ứng của $P$, nên nó dần tới $0$. Do đó mỗi giới hạn của một dãy con của $(q_N)$ là một phân phối dừng. Theo @thm:stationary-exists-unique chỉ có một phân phối dừng, nên $q_N \to \pi$. Bây giờ lấy trung bình @eq:wmx-markov-correlation theo $n$. Hữu hạn số $n < a$ không ảnh hưởng gì, nên các trung bình của $\mu([u] \cap \sigma^{-n}[v])$ dần tới $\mu[u] \, \pi_{v_0} \mu[v] / \pi_{v_0} = \mu[u] \mu[v]$. Với phép dịch một phía, @lem:wmx-pi-dense và dạng 3 của @prop:wmx-cesaro kết thúc chứng minh. Với phép dịch hai phía, hãy dùng các tập trụ cố định các ký hiệu từ $-s$ đến $s$, với mọi $s \ge 0$. Đó là các tập $\sigma^s[u]$ với $u$ có độ dài $2s + 1$, và $\mu(\sigma^s[u] \cap \sigma^{-n} \sigma^t[v]) = \mu([u] \cap \sigma^{-(n+s-t)}[v])$ với $n \ge t$. Vậy các trung bình có cùng giới hạn.
 
-   Cho $P$ không bất khả quy. Khi đó có các trạng thái $i, j$ với $(P^n)_{ij} = 0$ với mọi $n \ge 1$. Theo @eq:wmx-markov-correlation $\mu([i] \cap \sigma^{-n}[j]) = \pi_i (P^n)_{ij} = 0$ với mọi $n \ge 1$, mặc dù $[i]$ và $[j]$ có độ đo dương. Điều này mâu thuẫn với dạng 5 của @thm:mps-ergodic-forms.
+   Cho $P$ không bất khả quy. Khi đó có các trạng thái $i, j$ sao cho $(P^n)_{ij} = 0$ với mọi $n \ge 1$. Theo @eq:wmx-markov-correlation $\mu([i] \cap \sigma^{-n}[j]) = \pi_i (P^n)_{ij} = 0$ với mọi $n \ge 1$, mặc dù $[i]$ và $[j]$ có độ đo dương. Điều này mâu thuẫn với dạng 5 của @thm:mps-ergodic-forms.
 :::
 
 ## Các ánh xạ của xuyến
@@ -69,7 +69,7 @@ Cho $M$ là một ma trận nguyên cỡ $d \times d$ với $\det M \ne 0$. Theo
 :::
 
 ::: proof
-Đặt $B = M^{\mathsf T}$. Ma trận này có cùng các trị riêng như $M$, nó ánh xạ $\mathbb{Z}^d$ vào chính nó một cách đơn ánh, và $e_k \circ T = e_{Bk}$ theo @eq:mps-wave-toral.
+Đặt $B = M^{\mathsf T}$. Ma trận này có cùng các trị riêng với $M$, nó ánh xạ $\mathbb{Z}^d$ vào chính nó một cách đơn ánh, và $e_k \circ T = e_{Bk}$ theo @eq:mps-wave-toral.
 
 Trước hết giả sử $B^p k \ne k$ với mọi $p \ge 1$ và mọi $k \in \mathbb{Z}^d \setminus \{0\}$. Cho $f \in L^2$ là hàm bất biến, với các hệ số Fourier $c_k$. Trong $f \circ T = \sum_k c_k e_{Bk}$ sóng $e_{Bk}$ có hệ số $c_k$, nên $c_{Bk} = c_k$. Cho $k \ne 0$. Các điểm $k, Bk, B^2k, \dots$ đều khác nhau, vì $B^i k = B^j k$ với $i < j$ cho $B^{j-i} k = k$. Tất cả chúng có hệ số $c_k$, và tổng của các $\lvert c_l \rvert^2$ là hữu hạn, nên $c_k = 0$. Như vậy $f = c_0$, và $T$ là ergodic.
 

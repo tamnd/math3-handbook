@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Năm 1932, Koopman và von Neumann nghiên cứu các hệ mà mọi hàm riêng đều là hằng số. Họ thấy rằng khi đó các tương quan hội tụ bên ngoài một tập thưa các thời điểm [@koopmanvonneumann1932]. Năm 1943, Halmos xét các tự đẳng cấu của các nhóm compact, một lớp chứa các ánh xạ khả nghịch của xuyến [@halmos1943]. Năm 1944 ông chứng minh rằng một ánh xạ tổng quát là trộn yếu [@halmos1944]. Tiêu đề bài báo của ông viết “trộn”, và ông muốn nói trộn yếu. Năm 1948, Rokhlin chứng minh rằng một ánh xạ tổng quát không trộn [@rokhlin1948]. Vậy những ánh xạ trộn yếu mà không trộn phải tồn tại từ lâu trước khi Chacon xây dựng một số ánh xạ như thế từ các chồng khoảng vào năm 1969 [@chacon1969].
+Năm 1932, Koopman và von Neumann nghiên cứu các hệ mà mọi hàm riêng đều là hằng số. Họ thấy rằng khi đó các tương quan hội tụ bên ngoài một tập thưa các thời điểm [@koopmanvonneumann1932]. Năm 1943, Halmos xét các tự đẳng cấu của các nhóm compact, một lớp chứa các ánh xạ khả nghịch của xuyến [@halmos1943]. Năm 1944 ông chứng minh rằng một ánh xạ điển hình là trộn yếu [@halmos1944]. Tiêu đề bài báo của ông viết “trộn”, nhưng ông muốn nói trộn yếu. Năm 1948, Rokhlin chứng minh rằng một ánh xạ điển hình không trộn [@rokhlin1948]. Vậy những ánh xạ trộn yếu mà không trộn phải tồn tại từ lâu trước khi Chacon xây dựng một số ánh xạ như thế từ các chồng khoảng vào năm 1969 [@chacon1969].
 
 @prop:wmx-renyi nằm trong bài báo năm 1958 của Rényi về các dãy tập trộn [@renyi1958]. Ý tưởng của @lem:wmx-van-der-corput đến từ công trình của van der Corput về các số modulo $1$ [@vandercorput1931]. Furstenberg dùng các trung bình dọc theo nhiều lũy thừa trong chứng minh định lý Szemerédi của ông năm 1977 [@furstenberg1977].
 

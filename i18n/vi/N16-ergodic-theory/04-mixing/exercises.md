@@ -19,7 +19,7 @@ Cho $\alpha$ là số vô tỉ. Nêu hai tập $A, B$ cho thấy trực tiếp r
 :::
 
 ::: exercise exr:wmx-three-states {level=1}
-Tìm một phép dịch Markov có ba trạng thái mà ergodic và không trộn.
+Tìm một phép dịch Markov có ba trạng thái, ergodic mà không trộn.
 :::
 
 ::: exercise exr:wmx-factor {level=2}
@@ -60,7 +60,7 @@ Cho $T$ là một phép đẳng cự của một không gian mêtric compact $X$
 
 ::: exercise exr:wmx-chacon-measure {level=3}
 1. Chứng minh công thức cho $h_n$ trong @eq:wmx-heights, và chứng minh rằng tổng độ đo của mọi tầng đệm của phép biến đổi Chacon bằng một nửa độ đo của tháp đầu tiên.
-2. Bắt đầu với một khoảng có độ dài $1$, cắt thành ba cột trong mỗi bước, và đặt $s_n \ge 0$ tầng đệm lên cột giữa trong bước $n = 0, 1, 2, \dots$. Với những dãy nào thì toàn không gian có độ đo hữu hạn? Điều gì xảy ra nếu số tầng đệm là chiều cao của tháp?
+2. Bắt đầu với một khoảng có độ dài $1$, cắt thành ba cột trong mỗi bước, và đặt $s_n \ge 0$ tầng đệm lên cột giữa trong bước $n = 0, 1, 2, \dots$. Với những dãy nào thì toàn không gian có độ đo hữu hạn? Điều gì xảy ra nếu số tầng đệm bằng chiều cao của tháp?
 :::
 
 ::: exercise exr:wmx-halmos {level=4 source=halmos1944}

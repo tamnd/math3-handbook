@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một ánh xạ có những tính chất nào trong các tính chất trên, nếu bạn chọn nó mà không theo một kế hoạch nào? Mục này phát biểu những điều đã biết, không chứng minh.
+Nếu bạn chọn một ánh xạ mà không theo kế hoạch nào, nó có những tính chất nào trong các tính chất trên? Mục này phát biểu những điều đã biết, không chứng minh.
 
 Cho $G$ là tập các ánh xạ khả nghịch của $[0, 1)$ bảo toàn $m$, trong đó các ánh xạ trùng nhau hầu khắp nơi được coi là một. Ta nói rằng $T_j \to T$ trong tôpô yếu của $G$ nếu $m(T_jA \mathbin{\triangle} TA) \to 0$ với mỗi tập Borel $A$. Đây là sự hội tụ theo một mêtric đầy đủ trên $G$, nên theo định lý Baire một giao đếm được của các tập mở trù mật là trù mật (@thm:baire-category). Đó là một [[g-delta-set|tập $G_\delta$]]. Một tập [[meagre-set|thuộc phạm trù thứ nhất]] nếu phần bù của nó chứa một giao như vậy.
 

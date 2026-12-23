@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giữa giới hạn của các trung bình và giới hạn của mọi số hạng có một trường hợp trung gian, trong đó bạn bỏ đi một tập thưa các thời điểm. Một tập $J \subseteq \{0, 1, 2, \dots\}$ có mật độ $0$ nếu $\frac1N \lvert J \cap [0, N) \rvert \to 0$. Các số chính phương có mật độ $0$, vì nhiều nhất $\sqrt N + 1$ số trong chúng nhỏ hơn $N$. Hợp của hai tập có mật độ $0$ có mật độ $0$.
+Giữa giới hạn của các trung bình và giới hạn của mọi số hạng có một trường hợp trung gian, trong đó bạn bỏ đi một tập thưa các thời điểm. Một tập $J \subseteq \{0, 1, 2, \dots\}$ có mật độ $0$ nếu $\frac1N \lvert J \cap [0, N) \rvert \to 0$. Các số chính phương có mật độ $0$, vì nhiều nhất $\sqrt N + 1$ số trong chúng nhỏ hơn $N$. Hợp của hai tập có mật độ $0$ cũng có mật độ $0$.
 
 ::: definition def:wmx-density (Hội tụ theo mật độ)
 Một dãy $(a_n)$ các số phức có giới hạn $a$ theo nghĩa **hội tụ theo mật độ** nếu có một tập $J$ có mật độ $0$ sao cho $a_n \to a$ khi $n \to \infty$ với $n \notin J$.
@@ -76,7 +76,7 @@ Hình vẽ $120$ điểm đầu tiên của một quỹ đạo trong xuyến. Tr
 :::
 
 ::: example ex:wmx-swap (Hai trạng thái luân phiên)
-Cho $P$ có các hàng $(0, 1)$ và $(1, 0)$, nên $\pi = (\frac12, \frac12)$. Độ đo tập trung trên hai dãy $0101\dots$ và $1010\dots$, và phép dịch đổi chỗ chúng. Ma trận $P$ bất khả quy, nên hệ là ergodic. Nhưng $\mu([0] \cap \sigma^{-n}[0])$ là $\frac12$ với $n$ chẵn và là $0$ với $n$ lẻ. Khoảng cách tới $\frac14$ luôn là $\frac14$, nên hệ không trộn yếu. Hầu khắp nơi $f(x) = (-1)^{x_0}$ thỏa mãn $f \circ \sigma = -f$.
+Cho $P$ có các hàng $(0, 1)$ và $(1, 0)$, nên $\pi = (\frac12, \frac12)$. Độ đo tập trung trên hai dãy $0101\dots$ và $1010\dots$, và phép dịch đổi chỗ chúng. Ma trận $P$ bất khả quy, nên hệ là ergodic. Nhưng $\mu([0] \cap \sigma^{-n}[0])$ là $\frac12$ với $n$ chẵn và là $0$ với $n$ lẻ. Khoảng cách tới $\frac14$ luôn là $\frac14$, nên hệ không trộn yếu. Hàm $f(x) = (-1)^{x_0}$ thỏa mãn $f \circ \sigma = -f$ hầu khắp nơi.
 :::
 
 ::: proposition prop:wmx-markov-weak (Các phép dịch Markov trộn yếu)
