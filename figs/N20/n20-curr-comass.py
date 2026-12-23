@@ -37,7 +37,7 @@ def draw(one, two):
     one.circle((0, 0), 1, color="ink", width=0.9)
     one.path([(1, 0), (0, 1), (-1, 0), (0, -1)], closed=True, color="series2", width=1.3)
     one.text((1.02, 0.86), "comass", pos="right", color="series1", gap=3)
-    one.text((0.3, -0.32), "mass norm", pos="left", color="series2", gap=1)
+    one.text((1.02, -0.6), "mass norm", pos="right", color="series2", gap=3)
     two.axes(0, math.pi, -1, 1, xlabel=r"\theta", ylabel="", xticks=(math.pi / 2, math.pi), yticks=(-1, 1),
              xticklabels=(r"\frac{\pi}{2}", r"\pi"), over=0.3, bare=("x" + "1.5708",))
     two.path([(0, 1), (math.pi, 1)], color="series1", width=1.4)

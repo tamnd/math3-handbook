@@ -177,20 +177,21 @@ import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 
 variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {k : ℕ}
 
-/-- The boundary of a linear functional `T` on `(k+1)`-forms. -/
-noncomputable def boundary (T : (E → E [⋀^Fin (k + 1)]→L[ℝ] ℝ) →ₗ[ℝ] ℝ)
+/-- The boundary of a function `T` of `(k+1)`-forms, a function of `k`-forms. -/
+noncomputable def boundary (T : (E → E [⋀^Fin (k + 1)]→L[ℝ] ℝ) → ℝ)
     (ω : E → E [⋀^Fin k]→L[ℝ] ℝ) : ℝ :=
   T (extDeriv ω)
 
-/-- The boundary of a boundary vanishes on forms of class `C^2`. -/
-theorem boundary_boundary (T : (E → E [⋀^Fin (k + 2)]→L[ℝ] ℝ) →ₗ[ℝ] ℝ)
+/-- The boundary of the boundary of a linear functional is `0` on forms of class `C^2`. -/
+theorem boundary_boundary (T : (E → E [⋀^Fin (k + 1 + 1)]→L[ℝ] ℝ) →ₗ[ℝ] ℝ)
     {ω : E → E [⋀^Fin k]→L[ℝ] ℝ} (hω : ContDiff ℝ 2 ω) :
-    boundary T (extDeriv ω) = 0 := by
+    boundary (boundary T) ω = 0 := by
   have h : extDeriv (extDeriv ω) = 0 :=
     extDeriv_extDeriv hω (by simp)
-  rw [boundary, h, map_zero]
+  simp only [boundary]
+  rw [h, map_zero]
 
-/-- The boundary is additive on differentiable forms. -/
+/-- The boundary of a linear functional is additive on differentiable forms. -/
 theorem boundary_add (T : (E → E [⋀^Fin (k + 1)]→L[ℝ] ℝ) →ₗ[ℝ] ℝ)
     {ω η : E → E [⋀^Fin k]→L[ℝ] ℝ}
     (hω : Differentiable ℝ ω) (hη : Differentiable ℝ η) :
@@ -198,8 +199,8 @@ theorem boundary_add (T : (E → E [⋀^Fin (k + 1)]→L[ℝ] ℝ) →ₗ[ℝ] �
   have h : extDeriv (ω + η) = extDeriv ω + extDeriv η := by
     funext x
     exact extDeriv_add (hω x) (hη x)
-  rw [boundary, h, map_add]
-  rfl
+  simp only [boundary]
+  rw [h, map_add]
 ```
 :::
 
