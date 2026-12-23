@@ -81,7 +81,7 @@ This is $1/d_V$ with $d_V = 2$.
 ::: solution exr:pewe-tensor
 The tensors $v \otimes w$ span $V \otimes W$. So the coefficients $\langle v \otimes w, g(v' \otimes w') \rangle = \langle v, gv' \rangle\langle w, gw' \rangle$ span $\mathcal{M}(V \otimes W)$. These are products $\varphi\psi$ of coefficients of $V$ and $W$. The functions $\varphi \in \mathcal{M}(V)$ and $\psi \in \mathcal{M}(W)$ are sums of such coefficients, so each product $\varphi\psi$ is in the span.
 
-For $V = W = \mathbb{C}^2$ the space is the span of the products of two of the entries $a$, $-\bar b$, $b$, $\bar a$. These are, up to sign, the ten functions
+For $V = W = \mathbb{C}^2$ the space is the span of the products of two of the entries $a$, $b$, $-\bar b$, $\bar a$. These are, up to sign, the ten functions
 $$ a^2, \; b^2, \; \bar a^2, \; \bar b^2, \; ab, \; a\bar b, \; \bar ab, \; \bar a\bar b, \; a\bar a, \; b\bar b . $$
 By @eq:pewe-chi the character of $V_1 \otimes V_1$ is $(2\cos\frac\theta2)^2 = 2 + 2\cos\theta = \chi_2 + \chi_0$. So $V_1 \otimes V_1 \cong V_2 \oplus V_0$, and $\mathcal{M}(V_1 \otimes V_1)$ has the dimension $9 + 1 = 10$. Hence the ten functions are a basis. The constant $1 = a\bar a + b\bar b$ is in the span, as it must be.
 :::
@@ -209,11 +209,11 @@ Let $h$ be one step, and $T = \operatorname{tr} h = n - 2a$. The law of $h$ does
 
 1\. The mean of $h$ on $\mathbb{C}^n$ commutes with $O(n)$. A matrix that commutes with all diagonal matrices with entries $\pm 1$ is diagonal. If it commutes with the permutation matrices too, it is a scalar. So the mean is $r_1I$ with $r_1 = 1 - \frac{2a}n$. The steps are independent, so the mean of the product is $r_1^mI$, and its trace $nr_1^m$ is the mean of $T_m$.
 
-2\. Identify $\mathbb{C}^n \otimes \mathbb{C}^n$ with the $n \times n$ matrices $X$, where $h$ acts by $hXh^{\top}$. The trace of this action is $T^2$. The three invariant parts are $\mathbb{C}I$, the antisymmetric matrices $\Lambda$ and the symmetric matrices $S$ of trace $0$. Let $M$ be the mean of the action of $h$.
+2\. Identify $\mathbb{C}^n \otimes \mathbb{C}^n$ with the $n \times n$ matrices $X$, where $h$ acts by $hXh^{\top}$. The trace of this action is $T^2$. The three invariant parts are $\mathbb{C}I$, the antisymmetric matrices $\Lambda$ and the symmetric matrices $S$ of trace $0$. Let $Q$ be the mean of the action of $h$.
 
-*$M$ is a scalar on $\Lambda$.* The diagonal matrix with the entries $\varepsilon_i = \pm 1$ multiplies $E_{ij} - E_{ji}$ by $\varepsilon_i\varepsilon_j$. These functions of $\varepsilon$ are different for different pairs $i < j$. So $M$ is diagonal in this basis. The permutation matrices permute the basis up to sign, so all diagonal entries are equal.
+*$Q$ is a scalar on $\Lambda$.* The diagonal matrix with the entries $\varepsilon_i = \pm 1$ multiplies $E_{ij} - E_{ji}$ by $\varepsilon_i\varepsilon_j$. These functions of $\varepsilon$ are different for different pairs $i < j$. So $Q$ is diagonal in this basis. The permutation matrices permute the basis up to sign, so all diagonal entries are equal.
 
-*$M$ is a scalar on $S$.* In the same way $M$ is a scalar $s$ on the span of the $E_{ij} + E_{ji}$ with $i < j$. The turn by $45^\circ$ in the plane of the first two coordinates takes $E_{11} - E_{22}$ to $E_{12} + E_{21}$. So $M = s$ on $E_{11} - E_{22}$ too, and by permutations on each $E_{ii} - E_{jj}$. These matrices span the diagonal matrices of trace $0$.
+*$Q$ is a scalar on $S$.* In the same way $Q$ is a scalar $s$ on the span of the $E_{ij} + E_{ji}$ with $i < j$. The turn by $45^\circ$ in the plane of the first two coordinates takes $E_{11} - E_{22}$ to $E_{12} + E_{21}$. So $Q = s$ on $E_{11} - E_{22}$ too, and by permutations on each $E_{ii} - E_{jj}$. These matrices span the diagonal matrices of trace $0$.
 
 *The scalars.* The eigenvalues of $h$ are $e^{i\theta}$, $e^{-i\theta}$ and $n - 2$ times $1$. The traces on $\Lambda$ and $S$ are the sums of products of two eigenvalues. With $d_\Lambda = \frac{n(n-1)}2$ and $d_S = \frac{(n-1)(n+2)}2$ they are $d_\Lambda - 2(n - 2)a$ and
 $$ d_S - 2(1 - \cos 2\theta) - 2(n - 2)a = d_S - 2a(n + 2 - 2a) , $$

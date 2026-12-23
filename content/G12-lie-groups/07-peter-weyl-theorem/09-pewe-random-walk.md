@@ -19,12 +19,12 @@ $$ p_n = \sum_{V \in \widehat G} d_V \, \overline{r_V}^{\,n}\chi_V \in L^2(G) , 
 :::
 
 ::: proof
-1\. The characters are orthonormal, so the series converges in $L^2(G)$ and $\lVert p_n - 1 \rVert^2 = B_n$. Let $\varphi(g) = \langle v, gw \rangle$ be a coefficient of $V$. Then $\int \varphi \, d\mu_n = r_V^n\langle v, w \rangle$. In $\int \varphi\,p_n \, dg$ only the term with the character $\overline{\chi_V}$ counts, by orthogonality. It belongs to $\overline V$, with the factor $r_{\overline V} = \overline{r_V}$. By @eq:pewe-orthogonality $\int \overline{\chi_V}\,\varphi \, dg = \langle v, w \rangle/d_V$. So $\int \varphi\,p_n \, dg = d_V \, r_V^n\langle v, w \rangle/d_V = r_V^n\langle v, w \rangle$. The two integrals agree on $\mathcal{R}(G)$. By @thm:pewe-peter-weyl they agree on $C(G)$. The function $p_n$ is real, because the terms of $V$ and $\overline V$ are conjugate. Write $p_n = p^+ - p^-$ with $p^\pm \ge 0$. Then the measures $\mu_n + p^- dg$ and $p^+ dg$ give each continuous function the same integral, so they are equal (@thm:rmk-riesz). Hence $\mu_n = p_n \, dg$. At last $\int |p_n - 1| \, dg \le \lVert p_n - 1 \rVert$.
+1\. The characters are orthonormal, so the series converges in $L^2(G)$ and $\lVert p_n - 1 \rVert^2 = B_n$. Let $\varphi(g) = \langle v, gw \rangle$ be a coefficient of $V$. Then $\int \varphi \, d\mu_n = r_V^n\langle v, w \rangle$. In $\int \varphi\,p_n \, dg$ only the term with the character $\overline{\chi_V}$ counts, by orthogonality. It belongs to $\overline V$, with the factor $r_{\overline V} = \overline{r_V}$. By @eq:pewe-orthogonality $\int \overline{\chi_V}\,\varphi \, dg = \langle v, w \rangle/d_V$. So $\int \varphi\,p_n \, dg = d_V \, r_V^n\langle v, w \rangle/d_V = r_V^n\langle v, w \rangle$. The two integrals agree on $\mathcal{R}(G)$. By @thm:pewe-peter-weyl they agree on $C(G)$. The function $p_n$ is real, because the terms of $V$ and $\overline V$ are conjugate. Write $p_n = p^+ - p^-$ with $p^\pm \ge 0$. Then the measures $\mu_n + p^- dg$ and $p^+ dg$ give each continuous function the same integral, so they are equal (@thm:rmk-regular and @thm:rmk-riesz). Hence $\mu_n = p_n \, dg$. At last $\int |p_n - 1| \, dg \le \lVert p_n - 1 \rVert$.
 
 2\. The function $\psi = \chi_V/d_V$ has $|\psi| \le 1$, $\int \psi \, d\mu_G = 0$ and $\int \psi \, d\mu_n = r_V^n$. For a suitable $c$ with $|c| = 1$ the real part $u$ of $c\psi$ has the means $0$ and $|r_V|^n$. Then $-1 \le u \le 1$. For $-1 < s < 1$ the sets $\{u > s\}$ have probabilities for $\mu_n$ and $\mu_G$ that differ by at most $d_{TV}$. As $\int u \, d\nu = -1 + \int_{-1}^1 \nu(u > s) \, ds$ for each probability measure $\nu$, we get $|r_V|^n \le 2\,d_{TV}$.
 :::
 
-So the largest $|r_V|$ with $V \ne 1$ decides the speed for large $n$.
+Suppose that $B_k$ is finite for some $k$. Then the factors with $V \ne 1$ have a largest absolute value $r$, and $B_n \le r^{2(n - k)}B_k$ for $n > k$. So the distance lies between $\frac12r^n$ and a constant times $r^n$, and $r$ decides the speed.
 
 ::: example ex:pewe-quarter (Turns by $90^\circ$)
 For a turn by $\alpha$ about a uniform random axis the factor of $V_{2l}$ is $r_l = \chi_{2l}(\alpha)/(2l + 1)$ (@eq:pewe-chi). For $\alpha = 90^\circ$ the factors are
@@ -38,7 +38,7 @@ because $\sin(2l + 1)45^\circ = \pm\sin 45^\circ$. So $B_n = \sum_{l \ge 1} (2l 
 | $4$ | $0.001447$ | $0.0190$ | $0.0143$ | $0.0062$ |
 | $5$ | $0.000155$ | $0.0062$ | $0.0054$ | $0.0021$ |
 
-After four turns no test of the position has an advantage of more than $0.0190$. Each further turn divides the distance by about $3$ (@fig:pewe-walk).
+After four turns no test of the position has an advantage of more than $0.0191$. In the long run each further turn divides the distance by about $3$ (@fig:pewe-walk).
 :::
 
 ::: figure fig:pewe-walk {fig=g12-pewe-walk width=0.9}

@@ -137,7 +137,7 @@ func TestAngle(t *testing.T) {
 		}
 		near(t, "c_l", c[l], want, 1e-8)
 	}
-	near(t, "three terms", c[0]*c[0]+c[1]*c[1]+c[2]*c[2], 5.2828, 2e-4)
+	near(t, "three terms", c[0]*c[0]+c[1]*c[1]+c[2]*c[2], 5.2830, 5e-5)
 	near(t, "mean square", math.Pi*math.Pi/3+2, 5.2899, 5e-5)
 }
 

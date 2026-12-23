@@ -46,7 +46,7 @@ The substitution $g \to x^{-1}gx$ gives $x\hat f(V)x^{-1} = \int f(g)\,(xgx^{-1}
 ::: example ex:pewe-angle (The angle of a rotation)
 Let $f$ be the angle $\theta \in [0, \pi]$ of a rotation. This is a class function on $SO(3)$. With the density $(1 - \cos\theta)/\pi$ and $\chi_{2l} = 1 + 2\cos\theta + \dots + 2\cos l\theta$, its coefficients $c_l = \langle \chi_{2l}, f \rangle$ are integrals of $\theta$ times a cosine. In $(1 - \cos\theta)\chi_{2l} = \cos l\theta - \cos(l + 1)\theta$ all other terms cancel. For $l \ge 1$ we have $\int_0^\pi \theta\cos l\theta \, d\theta = ((-1)^l - 1)/l^2$. So
 $$ c_0 = \frac\pi2 + \frac2\pi , \qquad c_l = -\frac{2}{\pi l^2} \; (l \text{ odd}) , \qquad c_l = \frac{2}{\pi(l + 1)^2} \; (l \ge 2 \text{ even}) . $$ {#eq:pewe-angle}
-The coefficient $c_0$ is the mean angle, $2.2074$ radians or $126.48^\circ$. The norm formula is a check: $\sum_l c_l^2$ must be the mean of $\theta^2$, which is $\frac{\pi^2}3 + 2 = 5.2899$. The terms with $l \le 2$ give already $5.2828$.
+The coefficient $c_0$ is the mean angle, $2.2074$ radians or $126.48^\circ$. The norm formula is a check: $\sum_l c_l^2$ must be the mean of $\theta^2$, which is $\frac{\pi^2}3 + 2 = 5.2899$. The terms with $l \le 2$ give already $5.2830$.
 :::
 
 ## Smooth functions

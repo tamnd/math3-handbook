@@ -73,7 +73,7 @@ Show that there is exactly one $g \in G$ with $u_V = g|_V$ for all $V$. Begin wi
 :::
 
 ::: exercise exr:pewe-planes {level=4 source=rosenthal1994}
-In $\mathbb{R}^n$ choose a uniform random plane and turn by a fixed angle $\theta \in (0, \pi]$ in this plane. Repeat this independently. Let $T_m$ be the trace of the product after $m$ steps, and $a = 1 - \cos\theta$.
+In $\mathbb{R}^n$ choose a uniform random plane and turn by a fixed angle $\theta \in (0, \pi]$ in this plane, with probability $\frac12$ in each direction. Repeat this independently. Let $T_m$ be the trace of the product after $m$ steps, and $a = 1 - \cos\theta$.
 
 1. Show that the mean of $T_m$ is $n(1 - \frac{2a}n)^m$.
 2. Find the mean of $T_m^2$ from the parts $\mathbb{C}$, $\Lambda^2$ and the symmetric matrices of trace $0$ of $\mathbb{C}^n \otimes \mathbb{C}^n$.

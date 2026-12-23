@@ -27,7 +27,7 @@ Then $\ell \mapsto S_\ell$ is a linear bijection from $\operatorname{Hom}_H(V, E
 ::: proof
 *The map $S_\ell$.* The function $F = S_\ell v$ is continuous, and $F(gh) = \ell(h^{-1}g^{-1}v) = h^{-1}F(g)$. Moreover $(S_\ell(av))(g) = \ell(g^{-1}av) = (S_\ell v)(a^{-1}g)$. So $S_\ell$ is a $G$-map into $\operatorname{Ind}_H^G E$. As $\ell(v) = (S_\ell v)(e)$, the map $\ell \mapsto S_\ell$ is injective.
 
-*Each $G$-map has continuous values.* Let $S \colon V \to \operatorname{Ind}_H^G E$ be a $G$-map. The mean $\int \overline{\chi_V(a)}\,av \, da$ is $v/d_V$, because by Schur's lemma it is $cv$ with $c \, d_V = \int |\chi_V|^2 dg = 1$. Apply $S$: it follows that $Sv = d_V\int \overline{\chi_V(a)}\,L_a(Sv) \, da = d_V \, \overline{\chi_V} * Sv$, for each coordinate of $Sv$ in $E$. By @prop:pewe-convolution it is a continuous function. So from now on $Sv$ is this continuous function. The relation $(Sv)(gh) = h^{-1}(Sv)(g)$ holds for almost all $g$, and by continuity for all $g$.
+*Each $G$-map has continuous values.* Let $S \colon V \to \operatorname{Ind}_H^G E$ be a $G$-map. The mean $\int \overline{\chi_V(a)}\,av \, da$ is $v/d_V$, because by Schur's lemma it is $cv$ with $c \, d_V = \int |\chi_V|^2 dg = 1$. Apply $S$: it follows that $Sv = d_V\int \overline{\chi_V(a)}\,L_a(Sv) \, da = d_V \, \overline{\chi_V} * Sv$, for each coordinate of $Sv$ in $E$. By Fubini's theorem the integral equals the convolution almost everywhere. By @prop:pewe-convolution the convolution is a continuous function. So from now on $Sv$ is this continuous function. The relation $(Sv)(gh) = h^{-1}(Sv)(g)$ holds for almost all $g$, and by continuity for all $g$.
 
 *Each $G$-map is some $S_\ell$.* Let $\ell(v) = (Sv)(e)$. Then $\ell(hv) = (L_hSv)(e) = (Sv)(h^{-1}) = h\,\ell(v)$, so $\ell$ is an $H$-map. And $(Sv)(g) = (L_{g^{-1}}Sv)(e) = (S(g^{-1}v))(e) = \ell(g^{-1}v)$.
 
@@ -39,7 +39,7 @@ Then $\ell \mapsto S_\ell$ is a linear bijection from $\operatorname{Hom}_H(V, E
 ::: example ex:pewe-sphere (The sphere $S^2$)
 By @eq:pewe-chi the turns by $\theta$ about the $z$-axis act on $V_{2l}$ with the eigenvalues $e^{ij\theta}$ for $j = -l, \dots, l$, each once. So $V_{2l}^{SO(2)}$ has the dimension $1$ (@fig:pewe-frobenius), and
 $$ L^2(S^2) = \bigoplus_{l=0}^\infty \mathcal{H}_l , \qquad \mathcal{H}_l \cong V_{2l} , \quad \dim\mathcal{H}_l = 2l + 1 . $$ {#eq:pewe-sphere}
-Each odd dimension occurs exactly once. In Chapter 6 these are the harmonic polynomials of degree $l$.
+Each odd dimension occurs exactly once. By @thm:sutw-harmonics these are the harmonic polynomials of degree $l$.
 
 Let $E_s = \mathbb{C}$ with the action of $SO(2)$ by $e^{is\theta}$, $s \in \mathbb{Z}$. Then $V_{2l}$ occurs once if $l \ge |s|$ and not at all if $l < |s|$. For $E = E_1 \oplus E_{-1}$ the sections are the tangent vector fields of $S^2$ with complex coefficients, because a turn acts on $T_{\mathbf{e}_3}S^2$ by this turn. So in the fields each $V_{2l}$ with $l \ge 1$ occurs twice, and $V_0$ does not occur: no field other than $0$ is invariant under all rotations.
 :::
@@ -60,7 +60,7 @@ The dimensions of the irreducible parts of $L^2(\mathbb{CP}^2)$ under $SU(3)$. T
 
 ## Computing the parts
 
-For $f \in L^2(S^2)$ the projection of @thm:pewe-plancherel becomes an integral over the sphere. Let $v_0 \in V_{2l}$ be a unit vector that $SO(2)$ fixes. For $f(gh) = f(g)$ we may replace $\chi_{2l}(x^{-1}g)$ in $f * \chi_{2l}$ by its mean over $x \to xh$. The mean of $h^{-1}$ on $V_{2l}$ is the projection onto $\mathbb{C}v_0$, so this mean is $\langle v_0, x^{-1}gv_0 \rangle$. By Chapter 6 it is $P_l(\cos\beta)$, where $\beta$ is the angle between $x\mathbf{e}_3$ and $g\mathbf{e}_3$ and $P_l$ is the Legendre polynomial. So the part $f_l \in \mathcal{H}_l$ of $f$ is
+For $f \in L^2(S^2)$ the projection of @thm:pewe-plancherel becomes an integral over the sphere. Let $v_0 \in V_{2l}$ be a unit vector that $SO(2)$ fixes. For $f(gh) = f(g)$ we may replace $\chi_{2l}(x^{-1}g)$ in $f * \chi_{2l}$ by its mean over $x \to xh$. The mean of $h^{-1}$ on $V_{2l}$ is the projection onto $\mathbb{C}v_0$, so this mean is $\langle v_0, x^{-1}gv_0 \rangle$. Write $x^{-1}g$ as a turn about the $z$-axis, a turn by $\beta$ about the $y$-axis and a turn about the $z$-axis (@sec:sutw-wigner). The outer turns fix $v_0$. So by @prop:sutw-middle the mean is $P_l(\cos\beta)$, where $\beta$ is the angle between $x\mathbf{e}_3$ and $g\mathbf{e}_3$ and $P_l$ is the Legendre polynomial. So the part $f_l \in \mathcal{H}_l$ of $f$ is
 $$ f_l(p) = (2l + 1)\int_{S^2} f(q)\,P_l(\langle p, q \rangle) \, d\sigma(q) , $$ {#eq:pewe-sphere-part}
 where $\sigma$ is the area divided by $4\pi$.
 

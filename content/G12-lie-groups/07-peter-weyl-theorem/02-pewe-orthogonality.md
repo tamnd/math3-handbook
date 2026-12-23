@@ -6,15 +6,15 @@ In this chapter a compact group is a compact [[metric-space|metric space]] $G$ w
 
 - A compact Lie group is a compact group, because by Whitney's theorem it is a submanifold of some $\mathbb{R}^N$ and takes its distance from there (@prop:pou-compact-embedding).
 - A closed subgroup of a compact group is a compact group.
-- The product of countably many circles and the $p$-adic integers $\mathbb{Z}_p$ are compact groups, and they are not Lie groups (@ex:gexp-small-subgroups).
+- The product of countably many circles, with the metric $\sum_i 2^{-i}|z_i - w_i|$, and the $p$-adic integers $\mathbb{Z}_p$ are compact groups, and they are not Lie groups (@ex:gexp-small-subgroups).
 
 Such a group has a left Haar measure. For a Lie group this is @thm:lhaa-haar. For the other compact groups we take existence and uniqueness from @thm:rmk-haar, which N6 states without proof. We scale the measure to the total mass $1$, call it $\mu_G$, and write $dg$ for it. So $\int_G f \, dg$ is the mean of $f$. Finitely many translates of a nonempty open set cover $G$, so such a set has a positive measure.
 
 This measure does not change under $g \mapsto ga$ or $g \mapsto g^{-1}$. For $a \in G$ the measure $A \mapsto \mu_G(Aa)$ is left-invariant of total mass $1$, so it is $\mu_G$ by the uniqueness. Therefore $A \mapsto \mu_G(A^{-1})$ is left-invariant too, and it is $\mu_G$ for the same reason.
 
-A representation of $G$ on $V$ is a continuous homomorphism $\rho \colon G \to GL(V)$, as in Chapter 6. Here $V$ is a complex vector space of finite dimension $d_V > 0$. We write $gv$ for $\rho(g)v$. A linear map $S \colon V \to V'$ between two representations is a $G$-map if $S(gv) = gS(v)$, and $V \cong V'$ means that there is a bijective $G$-map. The mean of a scalar product over $G$ is an invariant scalar product, by the proof of @thm:lhaa-averaging, which uses only $\mu_G$. So we always choose an invariant [[inner-product|scalar product]] on $V$, linear in the second place. As in @cor:lhaa-complete-reducibility, $V$ is an orthogonal sum of irreducible representations.
+A representation of $G$ on $V$ is a continuous homomorphism $\rho \colon G \to GL(V)$, as in @def:sutw-representation. Here $V$ is a complex vector space of finite dimension $d_V > 0$. We write $gv$ for $\rho(g)v$. A linear map $S \colon V \to V'$ between two representations is a $G$-map if $S(gv) = gS(v)$, and $V \cong V'$ means that there is a bijective $G$-map. The mean of a scalar product over $G$ is an invariant scalar product, by the proof of @thm:lhaa-averaging, which uses only $\mu_G$. So we always choose an invariant [[inner-product|scalar product]] on $V$, linear in the second place. As in @cor:lhaa-complete-reducibility, $V$ is an orthogonal sum of irreducible representations.
 
-We need [[schur-lemma|Schur's lemma]]. Let $V$ and $V'$ be irreducible, and let $S \colon V \to V'$ be a $G$-map. Kernel and image of $S$ are invariant, so $S = 0$ or $S$ is bijective. If $V = V'$, then $S$ has an eigenvalue $c$. The map $S - cI$ is a $G$-map with a kernel, so $S = cI$.
+We need [[schur-lemma|Schur's lemma]], with the proof of @prop:sutw-schur. Let $V$ and $V'$ be irreducible, and let $S \colon V \to V'$ be a $G$-map. Kernel and image of $S$ are invariant, so $S = 0$ or $S$ is bijective. If $V = V'$, then $S$ has an eigenvalue $c$. The map $S - cI$ is a $G$-map with a kernel, so $S = cI$.
 
 ## Entries as functions
 
@@ -59,12 +59,12 @@ The left invariance gives $a\tilde Aa^{-1} = \tilde A$ for $a \in G$, so $\tilde
 So for an orthonormal basis $e_i$ of $V$ the $d_V^2$ functions $\sqrt{d_V} \, \langle e_i, ge_j \rangle$ are orthonormal, and $\dim\mathcal{M}(V) = d_V^2$. A single entry has the mean square $1/d_V$, as it must be: the $d_V$ entries of a column have absolute squares with the sum $1$.
 
 ::: example ex:pewe-su2-entries (Entries of $SU(2)$)
-Let $SU(2)$ act on $\mathbb{C}^2$, with $g = \begin{pmatrix} a & -\bar b \\ b & \bar a \end{pmatrix}$ and $|a|^2 + |b|^2 = 1$. The theorem says that $a$, $b$, $\bar a$ and $\bar b$ are pairwise orthogonal, and that the mean of $|a|^2$ is $\frac12$.
+Let $SU(2)$ act on $\mathbb{C}^2$, with $g = \begin{pmatrix} a & b \\ -\bar b & \bar a \end{pmatrix}$ and $|a|^2 + |b|^2 = 1$. The theorem says that $a$, $b$, $\bar a$ and $\bar b$ are pairwise orthogonal, and that the mean of $|a|^2$ is $\frac12$.
 :::
 
 ## Characters
 
-The character of $V$ is $\chi_V(g) = \operatorname{tr}(g|_V) = \sum_i \langle e_i, ge_i \rangle$, as in Chapter 6. It is a class function, which means that $\chi_V(xgx^{-1}) = \chi_V(g)$, and $\chi_V(e) = d_V$. We have $\chi_{V \oplus V'} = \chi_V + \chi_{V'}$, $\chi_{V \otimes V'} = \chi_V\chi_{V'}$ and $\chi_V(g^{-1}) = \overline{\chi_V(g)}$, the character of $\overline V$. Let $V^G$ be the space of the vectors that $G$ fixes.
+The character of $V$ is $\chi_V(g) = \operatorname{tr}(g|_V) = \sum_i \langle e_i, ge_i \rangle$, as in @def:sutw-character. It is a class function, which means that $\chi_V(xgx^{-1}) = \chi_V(g)$, and $\chi_V(e) = d_V$. We have $\chi_{V \oplus V'} = \chi_V + \chi_{V'}$, $\chi_{V \otimes V'} = \chi_V\chi_{V'}$ and $\chi_V(g^{-1}) = \overline{\chi_V(g)}$, the character of $\overline V$. Let $V^G$ be the space of the vectors that $G$ fixes.
 
 Let $\widehat G$ be the set of the isomorphism classes of the irreducible representations of $G$. We choose one representation from each class. A sum over $V \in \widehat G$ is a sum over these.
 
@@ -95,7 +95,7 @@ $SU(2)$ acts on the complexification $\mathfrak{sl}(2, \mathbb{C})$ of its Lie a
 Over the real numbers part 4 is false. The group $SO(2)$ acts on $\mathbb{R}^2$ without an invariant line, but the mean of $(2\cos t)^2$ is $2$. Over $\mathbb{C}$ the space is a sum of two lines, with the characters $e^{it}$ and $e^{-it}$.
 :::
 
-From Chapter 6 we use the list for the rotation groups. $SU(2)$ has one irreducible representation $V_m$ in each dimension $m + 1$, with $m \ge 0$, and $-I$ acts on it by $(-1)^m$. So $\widehat{SO(3)}$ consists of the $V_{2l}$ with $l \ge 0$, of dimension $2l + 1$. A turn by $\theta$ has there the character
+From Chapter 6 we use the list for the rotation groups. By @thm:sutw-irreducible $SU(2)$ has, for each $m \ge 0$, one irreducible representation $V_m$ of dimension $m + 1$, and no others. It consists of the homogeneous polynomials of degree $m$, so $-I$ acts on it by $(-1)^m$. So $\widehat{SO(3)}$ consists of the $V_{2l}$ with $l \ge 0$, of dimension $2l + 1$. A turn by $\theta$ has there the character
 $$ \chi_{2l}(\theta) = 1 + 2\cos\theta + \dots + 2\cos l\theta = \frac{\sin(2l + 1)\frac\theta2}{\sin\frac\theta2} . $$ {#eq:pewe-chi}
 
 ::: check chk:pewe-orthogonality

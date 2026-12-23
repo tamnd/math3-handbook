@@ -20,7 +20,7 @@ For more turns the direct computation is hard. The law after $n$ turns is an $n$
 
 For the circle the functions $e^{im\varphi}$ do two things. Each is a homomorphism, $e^{im(\varphi + \psi)} = e^{im\varphi}e^{im\psi}$, and together they are an orthonormal basis of $L^2$. But $SO(3)$ has only the constant homomorphism into the circle, because each rotation is a commutator: it is a product of two half turns $A$ and $PAP^{-1}$. The way out is to let the numbers $e^{im\varphi}$ become matrices. The homomorphisms $SO(3) \to U(d)$ for all $d$ do the same two things. This is the theorem of Peter and Weyl for $SO(3)$.
 
-In Section 7.9 we return to the ball. There we show that no test of the final position after four turns can tell the walk from Haar measure with an advantage of more than $0.0190$ in probability.
+In Section 7.9 we return to the ball. There we show that no test of the final position after four turns can tell the walk from Haar measure with an advantage of more than $0.0191$ in probability.
 
 ::: check chk:pewe-opening
 1. Where can the marked point be after one turn by $90^\circ$ if the axis is horizontal?

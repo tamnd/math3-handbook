@@ -45,7 +45,7 @@ The pairs of the dimension and the number of components are $(2, 1)$ for the who
 :::
 
 ::: figure fig:pewe-chain {fig=g12-pewe-chain width=1.0}
-The chain of @eq:pewe-chain on the torus $U(1) \times U(1)$, drawn as a square with opposite sides glued: two closed curves, one closed curve, four points, one point.
+The chain of @eq:pewe-chain on the torus $U(1) \times U(1)$, drawn as a square with opposite sides glued: two closed curves, one closed curve, four points, one point. The black dot is the identity.
 :::
 
 Without the word "Lie" the corollary is false. In $\mathbb{Z}_p$ each representation has a kernel $\ne \{0\}$ (@ex:pewe-p-adic). The trouble is that $\mathbb{Z}_p$ has nontrivial subgroups in each neighborhood of $0$. As in Chapter 2, $G$ has no small subgroups if some neighborhood of $e$ contains no subgroup except $\{e\}$.
@@ -58,7 +58,7 @@ Let $G$ be a compact group with no small subgroups. Then $G$ is isomorphic, as a
 Let $U$ be a neighborhood of $e$ that contains no subgroup except $\{e\}$. By @lem:pewe-small-kernel some representation has a kernel in $U$. A kernel is a subgroup, so it is $\{e\}$. As in the last proof, this gives a homeomorphism of $G$ onto a closed subgroup of $U(n)$, which is a Lie group by @thm:gsub-closed-subgroup.
 :::
 
-Conversely, a Lie group has no small subgroups (@prop:gexp-no-small-subgroups). This is the compact case of @thm:gexp-gleason-yamabe, which Chapter 2 states without a proof.
+Conversely, a Lie group has no small subgroups (@prop:gexp-no-small-subgroups). The corollary is the compact case of part 2 of @thm:gexp-gleason-yamabe, which Chapter 2 states without a proof.
 
 ::: check chk:pewe-faithful
 1. Which representations $V_m$ of $SU(2)$ are faithful?
