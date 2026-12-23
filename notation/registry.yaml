@@ -846,6 +846,8 @@ symbols:
         meaning: 'the covariance matrix of the last L input samples'
       - scope: G7/11-cubic-surfaces
         meaning: 'the part of a cubic form with degree 1 in x, y and degree 2 in z, w, for two skew lines'
+      - scope: T3/06-zero-free-regions
+        meaning: 'the radius of the disc in the local formula'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1472,6 +1474,8 @@ symbols:
         meaning: the natural logarithm; for a complex z outside the negative axis its principal value
       - scope: T3/04-characters-l-functions
         meaning: the natural logarithm; for a complex z outside the negative axis its principal value
+      - scope: T3/06-zero-free-regions
+        meaning: 'the natural logarithm; for a complex z outside the negative axis its principal value'
       - scope: G12/02-exponential-map
         meaning: 'the inverse of the exponential map near the identity element, and the matching power series'
   - latex: '\mathrm{dB}'
@@ -1758,6 +1762,8 @@ symbols:
         meaning: the conductance of a vertex set S, w(S, complement of S) / min(vol S, vol of the complement), and of a graph, the least conductance of a set
       - scope: D5/13-list-decoding
         meaning: 'the vector in R^{qn} of a word of length n over q letters, as phi(x)'
+      - scope: T3/06-zero-free-regions
+        meaning: 'the logarithm of a bound for the size of zeta'
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -3645,6 +3651,8 @@ symbols:
         meaning: the root number w(E) of E, the sign of its functional equation
       - scope: G6/06-riemann-roch
         meaning: the weight w(p) of a point p of a compact Riemann surface, the sum of its gaps minus g(g + 1)/2
+      - scope: N13/09-weights
+        meaning: the weight w(E) of a set E, the integral of the weight w over E
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -4465,6 +4473,8 @@ symbols:
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
       - scope: T3/04-characters-l-functions
         meaning: the theta function of an even or an odd character, as \theta(t, \chi)
+      - scope: T3/06-zero-free-regions
+        meaning: 'the width of a strip with a bound for zeta'
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -5452,6 +5462,8 @@ symbols:
         meaning: 'the Casimir element of sl_2, ef + fe + h^2/2'
       - scope: N11/11-quasilinear-equations
         meaning: the number of a film between two rings, its vertical pull divided by 2 pi
+      - scope: T3/06-zero-free-regions
+        meaning: 'the constant of the zero-free region'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -6643,6 +6655,8 @@ symbols:
         meaning: 'a connecting morphism of a long exact sequence'
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the number 1 - n/q, where q is the exponent of the data
+      - scope: T3/06-zero-free-regions
+        meaning: '\sigma - 1, the distance from the line \sigma = 1'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -6745,6 +6759,8 @@ symbols:
         meaning: 'a line bundle on a variety'
       - scope: T3/04-characters-l-functions
         meaning: the logarithm of q(|t| + 2)
+      - scope: T3/06-zero-free-regions
+        meaning: 'the logarithm of q(|t| + 2)'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -7750,6 +7766,8 @@ symbols:
         meaning: a bound for a mean oscillation or the constant of a reverse Hölder inequality
       - scope: N11/10-krylov-safonov
         meaning: the largest value of the barrier, the height in the measure estimate
+      - scope: T3/06-zero-free-regions
+        meaning: 'the bound for log|f(s)/f(s_0)| in the local formula'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -7942,6 +7960,8 @@ symbols:
         meaning: 'the cohomology of degree i: of a cochain complex as H^i(C), of a space with values in a sheaf, and of a group with values in a module'
       - scope: N11
         meaning: the Sobolev space W^{k,2}(U) of an open set U
+      - scope: N13
+        meaning: the real Hardy space H^1(R^n), which consists of the sums of atoms
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -8737,6 +8757,9 @@ symbols:
     meaning: the weight of the mean of the gradients in Adam
     concept: adam-method
     volume: C4
+    local:
+      - scope: T3/06-zero-free-regions
+        meaning: 'the exceptional zero'
   - latex: '\beta_2'
     meaning: the weight of the mean of the squares of the gradients in Adam
     concept: adam-method
@@ -9558,6 +9581,8 @@ symbols:
         meaning: the density of a membrane, a function between two positive bounds
       - scope: T3/04-characters-l-functions
         meaning: a zero of L(s, \chi) in the critical strip
+      - scope: T3/06-zero-free-regions
+        meaning: 'a zero of zeta(s) or of L(s, \chi), written \rho = \beta + i\gamma'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -11625,6 +11650,9 @@ symbols:
     meaning: the number of the wrong positions of a word
     concept: bit-flipping-algorithm
     volume: D5
+    local:
+      - scope: N13/09-weights
+        meaning: the dual weight w^(1-p') of a weight w in A_p
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -13045,6 +13073,36 @@ symbols:
   - latex: 'A_L'
     meaning: the operator -d^2/dx^2 on a periodic box of length L
     volume: N12
+  # N13 Harmonic Analysis, Chapter 8
+  - latex: '\lVert f \rVert_{H^1}'
+    meaning: the infimum of the sums of the coefficients over all atomic decompositions of f
+    concept: real-hardy-space
+    volume: N13
+  - latex: '\mathcal{G} f'
+    meaning: the grand maximal function of f
+    concept: grand-maximal-function
+    volume: N13
+  - latex: 'M_\Phi f'
+    meaning: the maximal function of one kernel \Phi
+    concept: grand-maximal-function
+    volume: N13
+  - latex: '\ell_b'
+    meaning: the functional on the Hardy space that a function b of BMO gives
+    concept: h1-bmo-duality
+    volume: N13
+  # N13 Harmonic Analysis, Chapter 9
+  - latex: '[w]_{A_p}'
+    meaning: the A_p characteristic of a weight w
+    concept: muckenhoupt-weight
+    volume: N13
+  - latex: '\mathcal{R} h'
+    meaning: the sum of the Rubio de Francia algorithm for a function h
+    concept: rubio-de-francia-algorithm
+    volume: N13
+  - latex: '\mathcal{A}_{\mathcal{S}}'
+    meaning: the sparse operator of a sparse family S of cubes
+    concept: sparse-family
+    volume: N13
   # G12 Lie Groups, Chapter 1
   - latex: 'Sp(.)'
     meaning: 'the compact symplectic group of the quaternionic unitary n \times n matrices, as Sp(n); with a field, the symplectic group of the alternating form on R^{2n} or C^{2n}, as Sp(2n, R)'

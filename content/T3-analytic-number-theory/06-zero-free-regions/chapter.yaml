@@ -1,0 +1,5 @@
+title: Zero-free regions
+budget: 29
+concepts: [borel-caratheodory-lemma, zero-free-region, exceptional-zero, generalized-riemann-hypothesis]
+figures: [t3-anzr-opening, t3-anzr-borel, t3-anzr-local, t3-anzr-trigonometric, t3-anzr-exceptional, t3-anzr-repulsion, t3-anzr-regions, t3-anzr-argument, t3-anzr-real-zeros]
+sources: [davenport2000, ford2002, ford2002b, iwanieckowalski2004, kadiri2005, korobov1958, landau1918b, mathlib2026, montgomeryvaughan2007, page1935, siegel1935, titchmarsh1986, vallee1896, vallee1899, vinogradov1958]
