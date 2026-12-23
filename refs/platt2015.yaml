@@ -1,0 +1,12 @@
+key: platt2015
+type: article
+authors: [David J. Platt]
+title: "Computing π(x) analytically"
+journal: Mathematics of Computation
+volume: 84
+number: 293
+year: 2015
+pages: 1521-1535
+doi: 10.1090/S0025-5718-2014-02884-6
+open: true
+note: "The analytic method with rigorous bounds, and the value of π(x) for x = 10^24 without a hypothesis."
