@@ -40,7 +40,7 @@ Now let $\mu, \nu \in M(G, R_a)$. We integrate $f(xy) = f(yx)$ for $\mu$ in $x$ 
 *From 3 to 1.* Let $m$ be as in 3. A nonempty open set $U$ has $m(U) > 0$, since $G$ is the union of finitely many translates $gU$ with the same measure. By @thm:uqe-generic some $x \in G$ is generic for $m$. Then the points $a^n x$ with $n \ge 0$ meet each such $U$: if not, a continuous $f \ge 0$ that is $0$ outside $U$ and not $0$ everywhere has the averages $0$ and $\int f \, dm > 0$. So the points $a^n x$ are dense, and so are the powers $a^n = (a^n x) x^{-1}$. They lie in $H$, so $H = G$.
 :::
 
-In case 1 each orbit of $R_a$ is dense. So for rotations of compact groups the words [[minimal-set|minimal]], ergodic and uniquely ergodic mean the same.
+In case 1 each orbit of $R_a$ is dense. So for rotations of compact groups the words [[minimal-set|minimal]], ergodic for Haar measure, and uniquely ergodic mean the same.
 
 ::: example ex:uqe-torus (Rotations of the torus)
 Let $R_\alpha x = x + \alpha$ on $\mathbb{T}^d$. If $f \in L^2(m)$ has the Fourier coefficients $c_k$, then those of $f \circ R_\alpha$ are $e^{2\pi i k \cdot \alpha} c_k$. So $R_\alpha$ is ergodic for $m$ exactly if $k \cdot \alpha$ is no integer for each $k \in \mathbb{Z}^d$ with $k \ne 0$. By @thm:uqe-group-rotation this is also the condition for unique ergodicity. For $\alpha = (\sqrt2, \sqrt3)$ it holds: if $k_1 \sqrt2 + k_2 \sqrt3$ is an integer, its square shows that $2 k_1 k_2 \sqrt6$ is an integer, so $k_1$ or $k_2$ is $0$, and then both are.

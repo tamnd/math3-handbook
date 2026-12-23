@@ -15,7 +15,7 @@ The two theorems of the table are not proved in the text. The solutions of @exr:
 There are an irrational $\alpha$ and a continuous $c : \mathbb{T} \to \mathbb{T}$ such that the homeomorphism $F(x, y) = (x + \alpha, y + c(x))$ of $\mathbb{T}^2$ is minimal and not uniquely ergodic.
 :::
 
-The source is [@furstenberg1961]. The reason is a function $g : \mathbb{T} \to \mathbb{T}$ that is measurable but not equal to a continuous function, with $g(x + \alpha) - g(x) = c(x)$ for almost every $x$. Then $y - g(x)$ is invariant under $F$, and the graph of $g$, moved up by a constant, carries an ergodic measure. For each constant this is another measure. But the graph is so ragged that it comes close to each point of the torus.
+The source is [@furstenberg1961]. The reason is a measurable function $g : \mathbb{T} \to \mathbb{T}$ with $g(x + \alpha) - g(x) = c(x)$ for almost every $x$. No multiple $l g$ with $l \ne 0$ is equal almost everywhere to a continuous function. Then $y - g(x)$ is invariant under $F$, and the graph of $g$, moved up by a constant, carries an ergodic measure. For each constant this is another measure. But the graph is so ragged that it comes close to each point of the torus.
 
 ::: theorem thm:uqe-minimal-subshift (A minimal subshift, stated)
 There is a closed set $X \subseteq \Sigma_2^{\pm}$ with $\sigma(X) = X$ such that $\sigma$ is minimal on $X$ and has at least two ergodic measures.

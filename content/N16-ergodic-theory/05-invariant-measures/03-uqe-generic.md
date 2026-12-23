@@ -33,11 +33,11 @@ Let $x \notin E$, $f \in C(X)$ and $\varepsilon > 0$. Choose $g \in D$ with $\lV
 ::: example ex:uqe-doubling (Generic points of one map)
 Let $T$ be the doubling map. The point $0$ is generic for $\delta_0$, and $\frac13$ is generic for $\frac12(\delta_{1/3} + \delta_{2/3})$. A number is generic for $m$ exactly if it is [[normal-number|normal]] in base $2$. Each continuous function is a uniform limit of step functions on dyadic intervals, and the other direction is @lem:uqe-boundary.
 
-Write $x$ in base $2$ with independent digits that are $1$ with the probability $\frac14$. The law of $x$ is another ergodic measure (@exr:uqe-uncountable). On the right of @fig:uqe-generic we see a generic point of it.
+Write $x$ in base $2$ with independent digits that are $1$ with the probability $\frac14$. The law of $x$ is another ergodic measure (@exr:uqe-uncountable). The right part of @fig:uqe-generic shows the start of an orbit with such digits.
 :::
 
 ::: figure fig:uqe-generic {fig=n16-uqe-generic width=0.95}
-The first $10^5$ points of two orbits of the doubling map, sorted into $32$ intervals. The binary digits of the start are random. Left: the digit $1$ has the probability $\frac12$. Right: it has the probability $\frac14$, and each bar has close to the height $32 \cdot (\frac14)^j (\frac34)^{5 - j}$ for its word of length $5$ with $j$ ones.
+The first $10^5$ points of two orbits of the doubling map, sorted into $32$ intervals. The binary digits of the start are random. Left: the digit $1$ has the probability $\frac12$. Right: it has the probability $\frac14$. The black lines are the law: the height $1$ on the left, and on the right $32 \cdot (\frac14)^j (\frac34)^{5 - j}$ for a word of length $5$ with $j$ ones.
 :::
 
 @thm:uqe-generic needs an ergodic $\mu$: for $\mu = \frac12(\delta_0 + \delta_1)$ and the identity of $\{0, 1\}$ no point is generic. A map may also have points that are generic for no measure (@exr:uqe-no-limit).

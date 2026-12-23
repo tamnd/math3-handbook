@@ -28,7 +28,7 @@ So among the numbers $2^{n^2}$ the digit $1$ has the limit share $\log_{10} 2 = 
 
 ## How even are the squares?
 
-The star discrepancy $D_N^*$ of $u_1, \dots, u_N$ is the largest difference between the share of the points in $[0, t)$ and the length $t$, over all $t$ (@eq:erg-discrepancy). A sequence is equidistributed exactly if $D_N^* \to 0$.
+The star discrepancy $D_N^*$ of $u_1, \dots, u_N$ is the least upper bound over all $t$ of the difference between the share of the points in $[0, t)$ and the length $t$ (@eq:erg-discrepancy). A sequence is equidistributed exactly if $D_N^* \to 0$.
 
 | $N$ | $100$ | $1000$ | $10^4$ | $10^5$ |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ The star discrepancy $D_N^*$ of $u_1, \dots, u_N$ is the largest difference betw
 | $D_N^*$ of $n \sqrt2$ | $0.0147$ | $0.0017$ | $0.0003$ | $0.00003$ |
 | $\frac{1}{\sqrt N}$ | $0.1$ | $0.0316$ | $0.01$ | $0.0032$ |
 
-For the squares the discrepancy has the size of $\frac{1}{\sqrt N}$, as for random points (@fig:uqe-weyl). Weyl's theorem gives no rate, and no rate holds for all irrational $\alpha$. T19 treats the rate for numbers such as $\sqrt2$.
+In this table the discrepancy of the squares falls about like $\frac{1}{\sqrt N}$ (@fig:uqe-weyl). We do not prove this, and Weyl's theorem gives no rate. T19 treats the rate for numbers such as $\sqrt2$.
 
 ::: figure fig:uqe-weyl {fig=n16-uqe-weyl width=0.95}
 Left: the points $n^2\sqrt2 \bmod 1$ for $n \le 60$, joined in their order by chords of the circle. Right: the star discrepancy of $n^2\sqrt2$ and of $n\sqrt2$ for $N$ up to $10^4$, on logarithmic scales, with the dashed line $\frac{1}{\sqrt N}$.

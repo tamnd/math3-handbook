@@ -18,7 +18,7 @@ Let $\lambda = \nu \times m$, and let $E$ be the set of the generic points of $F
 *Conclusion.* For continuous $f$ the averages $A_N f$ converge to $\int f \, d\lambda$ on $E$, so almost everywhere for $\rho$. They are bounded, and $\int A_N f \, d\rho = \int f \, d\rho$ for each $N$. By dominated convergence $\int f \, d\rho = \int f \, d\lambda$. So $\rho = \lambda$.
 :::
 
-The same proof holds for maps $(x, y) \mapsto (Tx, y \, c(x))$ with $y$ in another compact metric group and its Haar measure.
+The same proof holds for maps $(x, y) \mapsto (Tx, y \, c(x))$ with $y$ in another compact metric group and its Haar measure. There $V_t(x, y) = (x, ty)$, and $F$ keeps $\lambda$ because Haar measure is invariant under right translations too.
 
 Both hypotheses are needed. If $T$ keeps two different measures $\nu, \nu'$, then $F$ keeps $\nu \times m$ and $\nu' \times m$. And $F(x, y) = (x + \alpha, y)$ keeps $m \times \delta_t$ for each $t$.
 
