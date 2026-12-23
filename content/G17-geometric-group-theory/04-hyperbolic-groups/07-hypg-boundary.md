@@ -78,6 +78,6 @@ Let $F$ be such a subgroup. It is finitely generated (@prop:qiso-first), so it h
 
 ::: check chk:hypg-boundary
 1. What is the boundary of a bounded space, and of $\mathbb{Z} \times \mathbb{Z}/2$?
-2. In $\mathbb{R}^2$ take the rays from $0$ modulo bounded distance. What is this set? Which part of @thm:hypg-boundary-map fails for the map $(x, y) \mapsto (x, 2y)$, if any?
+2. In $\mathbb{R}^2$ take the rays from $0$ modulo bounded distance. What is this set? The spiral of @prop:qiso-spiral is a quasi-geodesic. Which statement of @cor:hypg-rays fails for it?
 3. How far apart are the infinite words $ababab\cdots$ and $abbbbb\cdots$ at the time $t$?
 :::

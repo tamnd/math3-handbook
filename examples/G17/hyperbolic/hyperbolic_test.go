@@ -45,7 +45,7 @@ func TestExamples(t *testing.T) {
 		{"cabABDabABcddCDC", "", 2},
 		{"acAC", "acAC", 0},
 		{"dcDCbaBA", "", 1},
-		{"bcdCDabA", "", 1},
+		{"BcdCDabA", "", 1},
 		{"abABcdCDCD", "CD", 1},
 		{"BabABcdCDb", "", 1},
 		{"dBcdCDabAD", "", 1},
@@ -95,13 +95,23 @@ func TestFourPoints(t *testing.T) {
 			t.Errorf("grid %d: %v", n, x)
 		}
 	}
-	for n := 3; n <= 24; n++ {
-		t.Logf("cycle %d: %v", n, FourPoints(GraphTable(Cycle(n))))
+	for n := 4; n <= 24; n += 4 {
+		if x := FourPoints(GraphTable(Cycle(n))); x != float64(n/4) {
+			t.Errorf("cycle %d: %v", n, x)
+		}
 	}
 	for r := 1; r <= 2; r++ {
-		d := OctagonBall(r)
-		x := FourPoints(d)
-		t.Logf("octagon group, radius %d: %d points, constant %v", r, len(d), x)
+		if d := OctagonBall(r); len(d) != []int{0, 9, 65}[r] || FourPoints(d) != 0 {
+			t.Errorf("octagon group, radius %d: %d points, constant %v", r, len(d), FourPoints(d))
+		}
+	}
+}
+
+// The ball of radius 3 has 1.8 thousand million sets of four points: go test -bench=BallThree -benchtime=1x -run=none
+func BenchmarkBallThree(b *testing.B) {
+	d := OctagonBall(3)
+	for i := 0; i < b.N; i++ {
+		b.Logf("octagon group, radius 3: %d points, constant %v", len(d), FourPoints(d))
 	}
 }
 

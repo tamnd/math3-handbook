@@ -96,7 +96,7 @@ For another finite generating set $S'$ the graphs $\mathrm{Cay}(G, S)$ and $\mat
 2. If $G$ acts geometrically on a proper geodesic hyperbolic space, then $G$ is hyperbolic, by @thm:qiso-svarc-milnor. So $\pi_1(M_g)$ is hyperbolic for $g \geq 2$ (@thm:qiso-octagon).
 3. A subgroup of finite index in $G$ is hyperbolic exactly if $G$ is (@exr:hypg-finite-index).
 4. $\mathbb{Z}^2$ is not hyperbolic, by @ex:hypg-lattice.
-5. Let $G = \mathbb{Z}/2 * \mathbb{Z}/3$ with generators $s, u$ of the orders $2$ and $3$. In its Cayley graph each vertex lies on one triangle for $u$ and on one edge for $s$, and the graph becomes a tree $T$ if each triangle shrinks to a point (@exr:wmet-triangle-tree). Let $x, y$ be vertices with images at the distance $n$ in $T$. A shortest path from $x$ to $y$ has $n$ edges for $s$ and at most one edge in each of the $n + 1$ triangles. So $n \leq d(x, y) \leq 2n + 1$. The graph is quasi-isometric to a tree, and $G$ is hyperbolic.
+5. Let $G = \mathbb{Z}/2 * \mathbb{Z}/3$ with generators $c, u$ of the orders $2$ and $3$. In its Cayley graph each vertex lies on one triangle for $u$ and on one edge for $c$, and the graph becomes a tree $T$ if each triangle shrinks to a point (@exr:wmet-triangle-tree). Let $x, y$ be vertices with images at the distance $n$ in $T$. A shortest path from $x$ to $y$ has $n$ edges for $c$ and at most one edge in each of the $n + 1$ triangles. So $n \leq d(x, y) \leq 2n + 1$. The graph is quasi-isometric to a tree, and $G$ is hyperbolic.
 :::
 
 ## Paths that are geodesic on short pieces

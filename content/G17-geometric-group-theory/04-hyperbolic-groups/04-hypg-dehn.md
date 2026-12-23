@@ -97,7 +97,7 @@ The commutator $aca^{-1}c^{-1}$ has only $4$ letters. So it has no part with $6$
 :::
 
 ::: check chk:hypg-dehn
-1. Does $\langle a, b \mid [a, b] \rangle$ have the property of @def:hypg-dehn-presentation? Try $w = [a^2, b]$.
+1. Does $\langle a, b \mid [a, b] \rangle$ have the property of @def:hypg-dehn-presentation? Try $w = [a^2, b^2]$.
 2. Which words of length at most $5$ are $1$ in $\pi_1(M_2)$?
 3. Why does @prop:hypg-dehn-area give a presentation, although the definition asks only that the words of $R$ are $1$ in $G$?
 :::
