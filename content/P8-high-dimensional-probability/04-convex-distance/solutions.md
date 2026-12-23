@@ -34,7 +34,7 @@ The tour along the sides has the length $4$, and it is the shortest: each other 
 :::
 
 ::: answer chk:tcd-limits
-1. The martingale of bounded differences starts at the mean and ends at $f(X)$. The convex distance compares $\{f \le a\}$ with $\{f \ge a + t\}$, and one of them needs a known probability. The median gives $\frac12$.
+1. The martingale of bounded differences starts at the mean and ends at $f(X)$. The convex distance compares $\{f \le a\}$ with $\{f \ge a + t\}$, and one of them needs a known probability. The median gives at least $\frac12$.
 2. $n^{1/4} > 2n^{1/6}$ means $n^{1/12} > 2$, so $n > 2^{12} = 4{,}096$.
 :::
 

@@ -111,7 +111,7 @@ Let $f$ be a diffeomorphism of a manifold $M$ without boundary. Its *mapping tor
 
 ::: exercise exr:tubn-rn-isotopic {level=3}
 1. Show that each diffeomorphism $f$ of $\mathbb{R}^n$, $n \geq 1$, that preserves the orientation is isotopic to the identity through diffeomorphisms.
-2. Show that for the translation $f(x) = x + e_1$ no such isotopy has compact support, but that for each ball $B$ there is an ambient isotopy with compact support that agrees with $f$ on $B$.
+2. Show that for the translation $f(x) = x + \mathbf{e}_1$ no such isotopy has compact support, but that for each ball $B$ there is an ambient isotopy with compact support that agrees with $f$ on $B$.
 3. Prove part 2 for each $f$ as in part 1: for each ball $B$ there is an ambient isotopy $\Phi$ with compact support and $\Phi_1 = f$ on $B$.
 :::
 
