@@ -1,0 +1,20 @@
+code: T8
+title: Diophantine Approximation
+slug: diophantine-approximation
+level: graduate
+year: 5
+budget: 390
+prerequisites: [T2, N6]
+lean_lib: T8
+chapters:
+  - 01-dirichlet
+  - 02-continued-fractions
+  - 03-liouville-e-pi
+  - 04-lindemann-weierstrass
+  - 05-gelfond-schneider
+  - 06-linear-forms-in-logarithms
+  - 07-siegels-lemma
+  - 08-roth
+  - 09-subspace-theorem
+  - 10-thue-s-unit-equations
+  - 11-metric-approximation

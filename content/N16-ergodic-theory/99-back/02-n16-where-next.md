@@ -42,7 +42,7 @@ Szemerédi's theorem says that a dense set contains progressions, but the proof 
 
 ## T8 Diophantine Approximation
 
-Chapter 6 found how well almost every number is approximated by fractions. T8 asks this for one given number. Its milestone is Roth's theorem on algebraic irrational numbers, by the same Roth who proved the case of three terms. T8 needs T2 Algebraic Number Theory, and not this book.
+Chapter 6 found how well almost every number is approximated by fractions. T8 asks this for one given number. Its milestone is Roth's theorem on algebraic irrational numbers, by the same Roth who proved the case of three terms. T8 needs T2 Algebraic Number Theory and N6 Measure, and not this book.
 
 ## Other books
 
