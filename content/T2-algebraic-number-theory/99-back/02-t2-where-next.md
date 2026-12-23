@@ -22,7 +22,7 @@ The reduced forms of Section 8.4 also give the elliptic curves with complex mult
 
 ## T8 Diophantine Approximation
 
-An irrational algebraic number cannot be too close to many fractions. T8 turns this idea into theorems on equations. Its milestone is Roth's theorem on the approximation of algebraic numbers. It uses the absolute values of Section 11.2 and the places of Section 11.7 together. Its Chapter 10 treats the equation $x + y = 1$ in S-units, which Section 7.7 solved for two small sets of primes, and Thue equations such as $s^3 - 9st^2 - 2t^3 = 1$ of Section 3.8. T8 needs only this book.
+An irrational algebraic number cannot be too close to many fractions. T8 turns this idea into theorems on equations. Its milestone is Roth's theorem on the approximation of algebraic numbers. It uses the absolute values of Section 11.2 and the places of Section 11.7 together. Its Chapter 10 treats the equation $x + y = 1$ in S-units, which Section 7.7 solved for two small sets of primes, and Thue equations such as $s^3 - 9st^2 - 2t^3 = 1$ of Section 3.8. T8 needs this book and N6 Measure.
 
 ## C9 Cryptography
 

@@ -186,7 +186,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [T5](T-number-theory.md#t5-local-fields) | Local Fields | T2, G1 | 400 |
 | [T6](T-number-theory.md#t6-class-field-theory) | Class Field Theory | T5, A10 | 450 |
 | [T7](T-number-theory.md#t7-modular-forms) | Modular Forms | T3, G6 | 450 |
-| [T8](T-number-theory.md#t8-diophantine-approximation) | Diophantine Approximation | T2 | 350 |
+| [T8](T-number-theory.md#t8-diophantine-approximation) | Diophantine Approximation | T2, N6 | 350 |
 | [T10](T-number-theory.md#t10-abelian-varieties) | Abelian Varieties | T4, G14 | 400 |
 | [T11](T-number-theory.md#t11-automorphic-forms) | Automorphic Forms | T6, T7, G12, N12, A21 | 500 |
 | [T16](T-number-theory.md#t16-arithmetic-of-elliptic-curves) | Arithmetic of Elliptic Curves | T4, T6 | 400 |

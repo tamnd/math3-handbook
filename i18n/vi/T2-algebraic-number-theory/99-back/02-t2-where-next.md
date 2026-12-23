@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/T2-algebraic-number-theory/99-back/02-t2-where-next.md
-source_hash: "9b85c009"
+source_hash: "3fad1c57"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Các dạng rút gọn của Mục 8.4 cũng cho các đường cong eliptic có
 
 ## T8 Xấp xỉ Diophantus
 
-Một số vô tỉ đại số không thể ở quá gần nhiều phân số. T8 biến ý tưởng này thành các định lý về phương trình. Cột mốc của nó là định lý Roth về xấp xỉ các số đại số. Nó dùng cùng nhau các giá trị tuyệt đối của Mục 11.2 và các chỗ của Mục 11.7. Chương 10 của nó xét phương trình $x + y = 1$ trong các S-phần tử khả nghịch, mà Mục 7.7 đã giải cho hai tập số nguyên tố nhỏ, và các phương trình Thue như $s^3 - 9st^2 - 2t^3 = 1$ của Mục 3.8. T8 chỉ cần cuốn sách này.
+Một số vô tỉ đại số không thể ở quá gần nhiều phân số. T8 biến ý tưởng này thành các định lý về phương trình. Cột mốc của nó là định lý Roth về xấp xỉ các số đại số. Nó dùng cùng nhau các giá trị tuyệt đối của Mục 11.2 và các chỗ của Mục 11.7. Chương 10 của nó xét phương trình $x + y = 1$ trong các phần tử S-khả nghịch, mà Mục 7.7 đã giải cho hai tập số nguyên tố nhỏ, và các phương trình Thue như $s^3 - 9st^2 - 2t^3 = 1$ của Mục 3.8. T8 cần cuốn sách này và N6 Độ đo.
 
 ## C9 Mật mã học
 

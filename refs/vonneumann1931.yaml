@@ -1,0 +1,12 @@
+key: vonneumann1931
+type: article
+authors: [John von Neumann]
+title: "Die Eindeutigkeit der Schrödingerschen Operatoren"
+journal: Mathematische Annalen
+volume: 104
+number: 1
+year: 1931
+pages: 570-578
+doi: 10.1007/BF01457956
+open: false
+note: In German. Proves that every irreducible pair satisfying Weyl's form of the canonical commutation relations is unitarily equivalent to position and momentum on the line.
