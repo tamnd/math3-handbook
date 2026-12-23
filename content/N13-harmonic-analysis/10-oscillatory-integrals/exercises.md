@@ -19,7 +19,7 @@ Let $a \in C_c^\infty(\mathbb{R}^2)$. Find the signature of the critical point o
 :::
 
 ::: exercise exr:hos-monotone {level=2}
-For $\lambda = 1, 2, 3, \dots$ find a smooth $\varphi_\lambda$ on $[0, \frac{4\pi}{3}]$ with $\varphi_\lambda' \ge 1$ and $\int_0^{4\pi/3} e^{i\lambda\varphi_\lambda(x)} \, dx = \frac\pi3$. So @thm:hos-van-der-corput needs a monotone $\varphi'$ for $k = 1$. Use a wave that is slow where $\cos(\lambda\varphi) > 0$: let $\frac{dx}{ds} = \frac{1}{3\lambda} (2 + \cos s)$ for $s = \lambda\varphi_\lambda(x)$.
+For $\lambda = 1, 2, 3, \dots$ find a smooth $\varphi_\lambda$ on $[0, \frac{4\pi}{3}]$ with $\varphi_\lambda' \ge 1$ and $\int_0^{4\pi/3} e^{i\lambda\varphi_\lambda(x)} \, dx = \frac\pi3$. So @thm:hos-van-der-corput needs a monotone $\varphi'$ for $k = 1$. Let $\frac{dx}{ds} = \frac{1}{3\lambda} (2 + \cos s)$ for $s = \lambda\varphi_\lambda(x)$.
 :::
 
 ::: exercise exr:hos-amplitude {level=2}
@@ -31,11 +31,11 @@ Prove @eq:hos-bessel.
 :::
 
 ::: exercise exr:hos-dirichlet {level=2}
-Prove that $\big| \int_a^b \frac{\sin x}{x} \, dx \big| \le 8$ for all real $a < b$. Use @prop:hos-amplitude for the part with $|x| \ge 1$.
+Prove that $\big| \int_a^b \frac{\sin x}{x} \, dx \big| \le 8$ for all real $a < b$.
 :::
 
 ::: exercise exr:hos-segment {level=2}
-Let $\mu$ be the measure $\psi(t) \, dt$ on the segment $\{(t, 0) : 0 < t < 1\}$ in the plane, with $\psi \in C_c^\infty((0, 1))$ and $\int \psi \, dt \ne 0$. Find $\hat\mu$. Show that it has no decay in one direction, and that it falls faster than each power of $\frac{1}{|\xi|}$ in the set $|\xi_1| \ge c |\xi_2|$ for each $c > 0$.
+Let $\mu$ be the measure $\psi(t) \, dt$ on the segment $\{(t, 0) : 0 < t < 1\}$ in the plane, with $\psi \in C_c^\infty((0, 1))$ and $\int \psi \, dt \ne 0$. In which directions does $\hat\mu$ have no decay? Show that it falls faster than each power of $\frac{1}{|\xi|}$ in the set $|\xi_1| \ge c |\xi_2|$ for each $c > 0$.
 :::
 
 ::: exercise exr:hos-morse {level=3}
@@ -63,7 +63,7 @@ Prove that $N(R) = \pi R^2 + O(R^\theta)$ for some $\theta < \frac23$.
 :::
 
 ::: exercise exr:hos-stein-wainger {level=4 source=steinwainger1978}
-1. Prove that for each $d$ there is a constant $C_d$ with $\big| \int_{a < |x| < b} e^{iP(x)} \, \frac{dx}{x} \big| \le C_d$ for all $0 < a < b$ and all real polynomials $P$ of degree at most $d$. So the same holds for the integral of $\frac{\sin P(x)}{x}$.
+1. Prove that for each $d$ there is a constant $C_d$ with $\big| \int_{a < |x| < b} e^{iP(x)} \, \frac{dx}{x} \big| \le C_d$ for all $0 < a < b$ and all real polynomials $P$ of degree at most $d$.
 2. For $f \in C_c^\infty(\mathbb{R}^2)$ let $H_{a, b} f(x) = \int_{a < |t| < b} f(x_1 - t, x_2 - t^2) \, \frac{dt}{t}$. Prove that $\lVert H_{a, b} f \rVert_2 \le C \lVert f \rVert_2$ with a constant that does not depend on $a$ and $b$.
 :::
 
@@ -77,6 +77,6 @@ Prove in Lean that the disc of radius $10$ contains exactly $317$ integer points
 
 ## Talk about it
 
-- Explain to a friend with a picture of the spiral in the introduction why the point where the phase stands still gives the main part of the integral.
-- Discuss: in which proofs of this chapter does the curvature decide the result, and what replaces it on a flat piece?
+- Explain to a friend with the spiral of the introduction why the point where the phase stands still gives most of the integral.
+- Discuss: in which proofs of this chapter does the curvature decide the result?
 - Project: draw circles of radius $R$ on squared paper and count the points inside for $R = 1, \dots, 12$. Compare the errors with $R^{2/3}$.

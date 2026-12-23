@@ -13,7 +13,8 @@ title: Solutions
 ::: answer chk:hos-nonstationary
 1. Here $v = 1$ and $Da = i a'$. Integration by parts gives $\int e^{i\lambda x} a \, dx = -\frac{1}{i\lambda} \int e^{i\lambda x} a' \, dx = \frac1\lambda \int e^{i\lambda x} \, i a' \, dx$.
 2. For all $a \in C_c^\infty(\mathbb{R})$, because $\varphi' \ge 1$ everywhere.
-3. For fixed $\lambda$ the integral tends to $\int a \, dx \ne 0$ for $s \to 0$. With one constant this would give $|\int a \, dx| \le \frac{C_1}{\lambda}$ for all $\lambda$, which is false. The gradient $|\varphi_s'| = s$ has no common lower bound.
+3. The first integration by parts has no boundary term, because the amplitude is continuous. In the second one the jumps of its derivative remain. So a jump in the derivative of order $k$ allows only the decay $\lambda^{-k-1}$.
+4. For fixed $\lambda$ the integral tends to $\int a \, dx \ne 0$ for $s \to 0$. With one constant this would give $|\int a \, dx| \le \frac{C_1}{\lambda}$ for all $\lambda$, which is false. The gradient $|\varphi_s'| = s$ has no common lower bound.
 :::
 
 ::: answer chk:hos-van-der-corput
@@ -37,7 +38,7 @@ title: Solutions
 ::: answer chk:hos-surfaces
 1. The normal at $(y, |y|^2)$ is a multiple of $(-2y, 1)$. So all directions with $\omega_n \ne 0$ are normal at one point. For $\omega_n = 0$ and all directions near these, $\hat\mu$ falls faster than each power, because the normals over $\operatorname{supp} \psi$ stay away from $\omega_n = 0$.
 2. By scaling the transform is $r^{n-1} \hat\sigma(r\xi)$. So it is at most $C r^{n-1} (1 + r|\xi|)^{-(n-1)/2}$.
-3. For the finite covers, for the lower bound $c$ of the gradient, and for the common bounds of the derivatives.
+3. Let $E$ be the graph $X(y) = (y, h(y))$ over $A \subseteq V$. The cone is the image of $A \times (0, 1]$ under $(y, t) \mapsto t X(y)$. The Jacobian of this map is $t^{n-1} |{\det(DX, X)}|$. As $X$ is a unit vector that is orthogonal to the columns of $DX$, this is $t^{n-1} (\det DX^{\mathsf T} DX)^{1/2} = t^{n-1} (1 + |\nabla h|^2)^{1/2}$. The integral over $t$ gives the factor $\frac1n$.
 :::
 
 ::: answer chk:hos-lattice
@@ -49,7 +50,8 @@ title: Solutions
 ::: answer chk:hos-operators
 1. For $(x - y)^2$ it is $-2$, and the theorem applies for all $a$. For $(x + y)^3$ it is $6(x + y)$, and the theorem applies if $x + y \ne 0$ on $\operatorname{supp} a$.
 2. After the division the gradient is at least $c$ and the derivatives have common bounds, also for $y'$ close to $y$. So one constant holds for all pairs $y, y'$.
-3. Yes, if $\operatorname{supp} a$ is compact and $M$ is invertible there. The proof integrates by parts only in $x$. In $y$ it uses only absolute values.
+3. If $|x - x_0| \le \varepsilon$, then $\varphi(x, y) - \varphi(x_0, y)$ changes on the ball $|y - y_0| \le \frac\varepsilon\lambda$ by at most $C\varepsilon \cdot \frac\varepsilon\lambda$. So for small $\varepsilon$ and large $\lambda$ nothing cancels, and $|T_\lambda f(x)| \ge c \, (\frac\varepsilon\lambda)^n$. As $\lVert f \rVert_2 = \omega_n^{1/2} (\frac\varepsilon\lambda)^{n/2}$, the norm of $T_\lambda$ is at least $c_\varepsilon \lambda^{-n/2}$.
+4. Yes, if $\operatorname{supp} a$ is compact and $M$ is invertible there. The proof integrates by parts only in $x$. In $y$ it uses only absolute values.
 :::
 
 ::: answer chk:hos-spherical
@@ -101,7 +103,7 @@ As $|\frac{\sin x}{x}| \le 1$, the part with $|x| \le 1$ is at most $2$. Let $1 
 :::
 
 ::: solution exr:hos-segment
-We have $\hat\mu(\xi) = \int e^{-2\pi i t\xi_1} \, \psi(t) \, dt = \hat\psi(\xi_1)$. It does not depend on $\xi_2$, so $\hat\mu(0, \xi_2) = \int \psi \, dt$ has no decay. The function $\hat\psi$ falls faster than each power of $\frac{1}{|\xi_1|}$, and $|\xi| \le (1 + \frac1c) |\xi_1|$ in the given set.
+We have $\hat\mu(\xi) = \int e^{-2\pi i t\xi_1} \, \psi(t) \, dt = \hat\psi(\xi_1)$. It does not depend on $\xi_2$, so $\hat\mu(0, \xi_2) = \int \psi \, dt$ has no decay in the two directions $(0, \pm 1)$. The function $\hat\psi$ falls faster than each power of $\frac{1}{|\xi_1|}$, and $|\xi| \le (1 + \frac1c) |\xi_1|$ in the given set.
 :::
 
 ::: solution exr:hos-morse
@@ -169,7 +171,7 @@ We use cancellation in the sum over $k$, which the proof of @thm:hos-lattice ign
 :::
 
 ::: solution exr:hos-stein-wainger
-*Part 1.* We use induction on $d$. For $d = 0$ the integral is $0$, because $\frac1x$ is odd. Let $d \ge 1$, and let $P$ have the leading coefficient $\gamma \ne 0$ at $x^d$. The substitution $x = |\gamma|^{-1/d} y$ does not change $\frac{dx}{x}$, so we may assume that $|\gamma| = 1$. On an interval $[u, v]$ with $u \ge 1$ we have $|P^{(d)}| = d! \ge 1$, and for $d = 1$ the derivative $P'$ is constant. The amplitude $\frac1x$ has $\frac1v + V(\frac1x) = \frac1u \le 1$. So @prop:hos-amplitude with $\lambda = 1$ bounds the integral over $[u, v]$ by $c_d$, and the same holds on $[-v, -u]$. For $|x| \le 1$ we compare $P$ with $P_1 = P - \gamma x^d$. As $|e^{iP} - e^{iP_1}| \le |x|^d$, the change costs at most $2 \int_0^1 x^{d-1} \, dx = \frac2d$. The integral with $P_1$ is at most $C_{d-1}$. So $C_d \le 2c_d + \frac2d + C_{d-1}$.
+*Part 1.* The imaginary part gives the integral of $\frac{\sin P(x)}{x}$. We use induction on $d$. For $d = 0$ the integral is $0$, because $\frac1x$ is odd. Let $d \ge 1$, and let $P$ have the leading coefficient $\gamma \ne 0$ at $x^d$. The substitution $x = |\gamma|^{-1/d} y$ does not change $\frac{dx}{x}$, so we may assume that $|\gamma| = 1$. On an interval $[u, v]$ with $u \ge 1$ we have $|P^{(d)}| = d! \ge 1$, and for $d = 1$ the derivative $P'$ is constant. The amplitude $\frac1x$ has $\frac1v + V(\frac1x) = \frac1u \le 1$. So @prop:hos-amplitude with $\lambda = 1$ bounds the integral over $[u, v]$ by $c_d$, and the same holds on $[-v, -u]$. For $|x| \le 1$ we compare $P$ with $P_1 = P - \gamma x^d$. As $|e^{iP} - e^{iP_1}| \le |x|^d$, the change costs at most $2 \int_0^1 x^{d-1} \, dx = \frac2d$. The integral with $P_1$ is at most $C_{d-1}$. So $C_d \le 2c_d + \frac2d + C_{d-1}$.
 
 *Part 2.* By Fubini's theorem $\widehat{H_{a,b} f}(\xi) = m(\xi) \hat f(\xi)$ with
 $$ m(\xi) = \int_{a < |t| < b} e^{-2\pi i(\xi_1 t + \xi_2 t^2)} \, \frac{dt}{t} . $$
